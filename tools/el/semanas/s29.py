@@ -84,7 +84,7 @@ WEEK = {
             },
             {
                 "h": "Se construyeron, por los atenienses: las personas y el agente",
-                "r": "Las terminaciones son las del aoristo de siempre, y el acento va en la antepenúltima: *χτίστηκαν*, pero *χτιστήκαμε*. Como en la pasiva del presente (semana 28), el que hace la acción, si se nombra, va con **από** + acusativo: *από τους Αθηναίους*. Si el sujeto es plural, el verbo también: *Τα αγάλματα μεταφέρθηκαν* (las estatuas se trasladaron). Y con las personas la pasiva sale en todas las formas, como «me lastimé»: *τραυματίστηκα*.",
+                "r": "Las terminaciones son las del aoristo de siempre, y el acento va en la antepenúltima, así que se corre cuando la palabra crece: *χτίστηκαν*, *χτιστήκαμε*. Como en la pasiva del presente (semana 28), el que hace la acción, si se nombra, va con **από** + acusativo: *από τους Αθηναίους*. Si el sujeto es plural, el verbo también: *Τα αγάλματα μεταφέρθηκαν* (las estatuas se trasladaron). Y con las personas la pasiva sale en todas las formas, como «me lastimé»: *τραυματίστηκα*.",
                 "table": {"head": ["", "τραυματίζω → τραυματίστηκα", "En castellano"], "rows": [
                     ["εγώ", "τραυματίστηκα", "me lastimé, resulté herido"],
                     ["εσύ", "τραυματίστηκες", "te lastimaste"],
@@ -110,7 +110,7 @@ WEEK = {
             },
             {
                 "h": "Los irregulares: βρέθηκε, στάλθηκε, δόθηκε, ειπώθηκε",
-                "r": "Los verbos más usados tienen una pasiva que no sale de la regla y hay que saberla de memoria. Muchas cambian la vocal (*στέλνω* → *στάλθηκε*, *καταστρέφω* → *καταστράφηκε*) y otras pierden la θ (*κλάπηκε*, *χάθηκε*). Al lado va la forma de *θα*, que sale igual que siempre.",
+                "r": "Los verbos más usados tienen una pasiva que no sale de la regla y hay que saberla de memoria. Muchas cambian la vocal (*στέλνω* → *στάλθηκε*, *καταστρέφω* → *καταστράφηκε*) y otras pierden la θ (*κλάπηκε*, *μετατράπηκε*). Al lado va la forma de *θα*, que sale igual que siempre.",
                 "table": {"head": ["Presente", "Aoristo pasivo (eso)", "Con θα", "Castellano"], "rows": [
                     ["βρίσκω", "βρέθηκε", "θα βρεθεί", "se encontró, apareció"],
                     ["στέλνω", "στάλθηκε", "θα σταλεί", "se mandó"],
@@ -355,7 +355,7 @@ WEEK = {
             "text": """
 Ο Παρθενώνας χτίστηκε πάνω στον λόφο της Ακρόπολης ανάμεσα στο 447 και στο 432 π.Χ., την εποχή του Περικλή. Αρχιτέκτονες ήταν ο Ικτίνος και ο Καλλικράτης, και τα γλυπτά έγιναν με την επίβλεψη του Φειδία, του πιο διάσημου γλύπτη της Αθήνας. Ο ναός αφιερώθηκε στη θεά Αθηνά, την Παρθένο, και κατασκευάστηκε σχεδόν όλος από άσπρο μάρμαρο.
 
-Το κτίριο έζησε πολλές ζωές. Τον έκτο αιώνα μ.Χ. μετατράπηκε σε χριστιανική εκκλησία. Μετά το 1458, όταν η Ακρόπολη κατακτήθηκε από τους Οθωμανούς, μετατράπηκε σε τζαμί. Για δύο χιλιάδες χρόνια σώθηκε σχεδόν ολόκληρο, μαζί με τη στέγη του.
+Το κτίριο έζησε πολλές ζωές. Τον έκτο αιώνα μ.Χ. μετατράπηκε σε χριστιανική εκκλησία. Μετά το 1458, όταν η Ακρόπολη κατακτήθηκε από τους Οθωμανούς, μετατράπηκε σε τζαμί. Για δύο χιλιάδες χρόνια σώθηκε σχεδόν ολόκληρο.
 
 Το 1687 οι Βενετοί πολιόρκησαν την Ακρόπολη. Οι Οθωμανοί είχαν βάλει την πυρίτιδά τους μέσα στον Παρθενώνα. Στις 26 Σεπτεμβρίου μια βόμβα των Βενετών έπεσε πάνω στο κτίριο. Η έκρηξη ήταν τρομερή: σκοτώθηκαν περίπου τριακόσιοι άνθρωποι, και η στέγη και πολλοί τοίχοι καταστράφηκαν. Από τότε ο Παρθενώνας είναι ερείπιο.
 
@@ -429,6 +429,7 @@ WEEK = {
                 "ισόγειο": "planta baja",
                 "ιδιοκτήτη": "dueño (acusativo de ο ιδιοκτήτης)",
                 "απάντησε": "contestó",
+                "καινούρια": "nueva (de καινούριος)",
             },
             "questions": [
                 ["Πού βρέθηκε το αρχαίο άγαλμα;", ["εκεί όπου θα χτιστεί μια πολυκατοικία", "μέσα σε ένα μουσείο", "στο λιμάνι του Πειραιά"], "εκεί όπου θα χτιστεί μια πολυκατοικία"],
