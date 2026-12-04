@@ -110,7 +110,7 @@ WEEK = {
             },
             {
                 "h": "Το ένα τρίτο: las fracciones",
-                "r": "Las fracciones se arman casi como en castellano: arriba un número, abajo un ordinal (semana 18) en **neutro**: *ένα τρίτο* (1/3), *δύο τρίτα* (2/3), *ένα τέταρτο* (1/4, el mismo de *και τέταρτο*), *τρία τέταρτα* (3/4), *ένα πέμπτο* (1/5), *ένα δέκατο* (1/10). La diferencia con el castellano: la fracción **lleva artículo**, y lo que se divide va en **genitivo**, sin preposición. «Un tercio de los trabajadores» es *το ένα τρίτο των εργαζομένων*, literalmente «el un tercio de los trabajadores»; «dos tercios del presupuesto», *τα δύο τρίτα του προϋπολογισμού*. Con *το ένα τρίτο* el verbo va en singular (*το ένα τρίτο των νέων δεν έχει δουλειά*); con *τα δύο τρίτα*, en plural. La mitad es *το μισό*: *το μισό του μισθού μου*.",
+                "r": "Las fracciones se arman casi como en castellano: arriba un número, abajo un ordinal (semana 18) en **neutro**: *ένα τρίτο* (1/3), *δύο τρίτα* (2/3), *ένα τέταρτο* (1/4, el mismo de *και τέταρτο*), *τρία τέταρτα* (3/4), *ένα πέμπτο* (1/5), *ένα δέκατο* (1/10). La diferencia con el castellano: la fracción **lleva artículo**, y lo que se divide va en **genitivo**, sin preposición. «Un tercio de los trabajadores» es *το ένα τρίτο των εργαζομένων*, literalmente «el un tercio de los trabajadores»; «dos tercios del presupuesto», *τα δύο τρίτα του προϋπολογισμού*. Con *το ένα τρίτο* el verbo va normalmente en singular (*το ένα τρίτο των νέων δεν έχει δουλειά*; en la charla también se oye el plural); con *τα δύο τρίτα*, en plural. La mitad es *το μισό*: *το μισό του μισθού μου*.",
                 "table": {"head": ["Fracción", "Griego", "Ejemplo"], "rows": [
                     ["1/2", "το μισό", "το μισό του μισθού"],
                     ["1/3", "το ένα τρίτο", "το ένα τρίτο των κατοίκων"],
@@ -254,7 +254,7 @@ WEEK = {
         cz(0, NUM, "Το συνδικάτο έχει ___ χιλιάδες μέλη. (4)", "τέσσερις", note="*η χιλιάδα* es femenino: *τέσσερις χιλιάδες*, aunque *τα μέλη* sea neutro. Con millones sería *τέσσερα εκατομμύρια*."),
         ty(0, LET, "2.500.000 ευρώ", "δύο εκατομμύρια πεντακόσιες χιλιάδες ευρώ", ["δυόμισι εκατομμύρια ευρώ"], "*δύο εκατομμύρια* (neutro) + *πεντακόσιες χιλιάδες* (femenino, por χιλιάδες), sin «και». También vale *δυόμισι εκατομμύρια*."),
         ty(0, LET, "21.000 ευρώ", "είκοσι μία χιλιάδες ευρώ", note="El «uno» de 21 va en femenino, por *χιλιάδες*: *είκοσι μία χιλιάδες*. Con euros solos sería *είκοσι ένα ευρώ*."),
-        tr(0, "La deuda asciende a trescientos mil millones de euros.", "Το χρέος ανέρχεται σε τριακόσια δισεκατομμύρια ευρώ.", ["Το χρέος ανέρχεται σε 300 δισεκατομμύρια ευρώ.", "Το χρέος φτάνει τα τριακόσια δισεκατομμύρια ευρώ."], "«Mil millones» es *δισεκατομμύριο*, neutro: *τριακόσια δισεκατομμύρια*. «Asciende a» es *ανέρχεται σε*, con *σε* + acusativo."),
+        tr(0, "La deuda asciende a trescientos mil millones de euros.", "Το χρέος ανέρχεται σε τριακόσια δισεκατομμύρια ευρώ.", ["Το χρέος ανέρχεται σε 300 δισεκατομμύρια ευρώ.", "Το χρέος ανέρχεται στα τριακόσια δισεκατομμύρια ευρώ.", "Το χρέος φτάνει τα τριακόσια δισεκατομμύρια ευρώ."], "«Mil millones» es *δισεκατομμύριο*, neutro: *τριακόσια δισεκατομμύρια*. «Asciende a» es *ανέρχεται σε*, con *σε* + acusativo."),
         fx(0, "Η κυβέρνηση θα δανειστεί τρεις δισεκατομμύρια ευρώ.", "τρεις", "τρία", "concordancia", "*το δισεκατομμύριο* es neutro: *τρία δισεκατομμύρια*. *τρεις* va con femeninos, como *τρεις χιλιάδες*."),
         di(0, "Στην πόλη υπάρχουν τρεις χιλιάδες επιχειρήσεις.", note="*τρεις* con ει; *χιλιάδες* con ι en la primera sílaba; *επιχειρήσεις* con ει, η y ει al final."),
         # parte 1 — decimales, porcentajes y fracciones (18-34)
@@ -343,10 +343,10 @@ WEEK = {
             ],
             "vf": [
                 ["Η ανεργία των νέων ξεπέρασε το 50%.", "σωστό"],
-                ["Μετά το δημοψήφισμα η Ελλάδα βγήκε από την ευρωζώνη.", "λάθος"],
+                ["Μετά το δημοψήφισμα η κυβέρνηση δεν συμφώνησε σε νέο πρόγραμμα.", "λάθος"],
                 ["Πολλές μικρές επιχειρήσεις έκλεισαν στα χρόνια της κρίσης.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá las cifras escritas con letras: millones, miles y fracciones",
+            "hunt": {"label": "Tocá los sustantivos de cantidad (mil millones, miles, cientos) y las fracciones (un cuarto, la mitad); no los números sueltos",
                      "targets": ["δισεκατομμυρίων", "δισεκατομμύρια", "χιλιάδες", "τέταρτο", "μισό", "εκατοντάδες"]},
         },
         {
@@ -405,8 +405,8 @@ WEEK = {
                 ["Το 1981 το ΠΑΣΟΚ ήταν κατά της ΕΟΚ.", "σωστό"],
                 ["Τα ευρωπαϊκά ταμεία πλήρωσαν και νέα νοσοκομεία.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá las palabras de economía de esta semana",
-                     "targets": ["ένταξη", "ευρωζώνη", "έλλειμμα", "πληθωρισμό", "επιτόκια", "εισαγωγές", "εξαγωγές"]},
+            "hunt": {"label": "Tocá los sustantivos y verbos de la lista de economía de esta semana",
+                     "targets": ["ένταξη", "συνδικάτο", "κόστους", "ευρωζώνη", "έλλειμμα", "πληθωρισμό", "πληθωρισμός", "επιτόκια", "επιχειρήσεις", "δανείστηκαν", "εισαγωγές", "εξαγωγές", "ελλείμματα"]},
         },
     ],
 }

@@ -24,7 +24,7 @@ WEEK = {
     "keys": [
         "Una περίληψη va en tercera persona y en presente, con tus palabras y sin tu opinión: *Το άρθρο αναφέρεται σε…, Ο συγγραφέας υποστηρίζει ότι…, Εξηγεί…, Τονίζει ότι…, Καταλήγει ότι…*",
         "«Trata de» es *αναφέρεται σε* (+ acusativo): *Το άρθρο αναφέρεται στην κρίση*, no *αναφέρεται για*.",
-        "Los verbos cultos con prefijo llevan el aumento adentro, donde cae el acento: *παραλείπω → παρέλειψα*, *παραφράζω → παρέφρασα*, *αναλύω → ανέλυσα*, *αποδίδω → απέδωσα*.",
+        "Muchos verbos cultos con prefijo llevan el aumento adentro, donde cae el acento: *παραλείπω → παρέλειψα*, *παραφράζω → παρέφρασα*, *αναλύω → ανέλυσα*, *αποδίδω → απέδωσα*.",
         "Estilo nominal: el verbo se vuelve sustantivo y el objeto pasa al genitivo: *αύξησαν τους φόρους → η αύξηση των φόρων*. Para títulos, diapositivas y actas; para hablar, mejor el verbal.",
         "Mediar no es traducir palabra por palabra: *Σύμφωνα με το άρθρο…*, *κάτι που* para «lo cual», *το 2001* y *στην Αργεντινή*, con artículo.",
         "Para definir: *Με τον όρο «αυτονομία» εννοούμε…*; *ο όρος* es el término, *ο ορισμός* la definición.",
@@ -66,7 +66,7 @@ WEEK = {
             },
             {
                 "h": "Συνοψίζω, παραφράζω, παραλείπω: achicar un texto",
-                "r": "Para achicar un texto hacés tres cosas. **Παραλείπεις** (omitís) lo que sobra: ejemplos, cifras secundarias, repeticiones. **Παραφράζεις** (parafraseás): lo decís con tus palabras, no copiás frases enteras. Y **συνοψίζεις** (resumís): juntás varias ideas en una, a veces con una palabra general (*μήλα, πορτοκάλια και σταφύλια* → *φρούτα*). Para avisar que vas a ser breve: **εν συντομία** (en resumen; es del registro culto de la semana 40) o **συνοπτικά** (resumidamente); lo contrario es **αναλυτικά** (en detalle). Ojo con el aoristo de estos verbos cultos: el prefijo (*παρα-, ανα-, απο-*) se queda adelante y **el aumento entra adentro**, como en *περιέγραψα* (semana 48): *παραλείπω → παρέλειψα*. En general, ese aumento aparece cuando lleva el acento; si el acento se corre, se va: *παρέλειψα* pero *παραλείψαμε*.",
+                "r": "Para achicar un texto hacés tres cosas. **Παραλείπεις** (omitís) lo que sobra: ejemplos, cifras secundarias, repeticiones. **Παραφράζεις** (parafraseás): lo decís con tus palabras, no copiás frases enteras. Y **συνοψίζεις** (resumís): juntás varias ideas en una, a veces con una palabra general (*μήλα, πορτοκάλια και σταφύλια* → *φρούτα*). Para avisar que vas a ser breve: **εν συντομία** (en resumen; es del registro culto de la semana 40) o **συνοπτικά** (resumidamente); lo contrario es **αναλυτικά** (en detalle). Ojo con el aoristo de varios de estos verbos cultos: el prefijo (*παρα-, ανα-, απο-*) se queda adelante y **el aumento entra adentro**, como en *περιέγραψα* (semana 48): *παραλείπω → παρέλειψα*. En general, ese aumento aparece cuando lleva el acento; si el acento se corre, se va: *παρέλειψα* pero *παραλείψαμε*.",
                 "table": {"head": ["Presente", "Aoristo", "Con να", "Castellano"], "rows": [
                     ["συνοψίζω", "συνόψισα", "να συνοψίσω", "resumir"],
                     ["παραφράζω", "παρέφρασα", "να παραφράσω", "parafrasear"],

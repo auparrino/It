@@ -229,11 +229,11 @@
       parlaIn: "Γράψε στα ελληνικά…", send: "Enviar", hi: "Γεια σου! Τι κάνεις;", ok: "Entendido.",
       scriviIn: "Γράψε εδώ, στα ελληνικά…",
       switchTo: "Cambiar a Italiano 🇮🇹", switchCode: "it",
-      // The first season is there, not every module yet: the first start
-      // says what a week brings (inicio.js) and gives no date for C1.
+      // All 52 weeks are there, not every module (no boss, no exam): the
+      // first start says what a week brings (inicio.js) and gives no date.
       partial: {
-        pace: "Por ahora están las dos primeras temporadas: 26 semanas, del alfabeto al nivel B1. Con 20 minutos, 5 días por semana, son seis meses. Las temporadas 3 y 4 (hasta C1) se están escribiendo.",
-        path: "las 26 semanas de las dos primeras temporadas, del alfabeto a B1 (el resto, en construcción); cada semana trae sus palabras, sus misiones y más práctica.",
+        pace: "Son 52 semanas en cuatro temporadas, del alfabeto a la gramática de C1. Con 20 minutos, 5 días por semana, es un año. Al final leés textos de nivel B2 con soltura; para el C1 de verdad hace falta además leer y escuchar mucho fuera de la app.",
+        path: "las 52 semanas en cuatro temporadas, del alfabeto a C1; cada semana trae sus palabras, sus misiones, dos lecturas y más práctica.",
         weekSteps: "<li>📖 desde la semana 3, una lectura: historia, filosofía, política</li><li>☕ el διάλειμμα (el recreo) y el repaso</li>"
       }
     }

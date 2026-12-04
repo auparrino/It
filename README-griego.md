@@ -5,17 +5,19 @@ el selector del primer arranque o desde el perfil (*Εγώ*: «Cambiar a…»), 
 guarda su propio progreso, racha, meta y repaso (`dromosc1.save.v1`): cambiar
 de idioma no toca los otros. *Δρόμος* («drómos») es «camino».
 
-**Por ahora está la primera temporada: 13 semanas, del alfabeto al nivel
-A2.** El camino completo hasta C1 está planeado semana por semana (cuatro
-temporadas de 13) en `tools/el/TEMARIO.md`, y el orden en que se escribe,
-en `auditorias/PLAN-griego.md` («Seguí con el plan del griego»).
+**Están las 52 semanas: cuatro temporadas de 13, del alfabeto a la
+gramática de C1**, cada semana con dos lecturas (desde la 3) de historia,
+filosofía y política. El temario está en `tools/el/TEMARIO.md` y la
+bitácora, en `auditorias/PLAN-griego.md`. Promesa honesta: al terminar,
+la gramática de C1 está vista y practicada y se leen textos B2 con soltura;
+el C1 pleno pide además mucha lectura y escucha fuera de la app.
 
 | Temporada | Semanas | Nivel | Qué se ve |
 |---|---|---|---|
 | **Το λιμάνι** («el puerto») | 1-13 | A1 → A2 | El alfabeto y el acento, saludar, *είμαι*, los tres géneros y sus artículos, el presente, el acusativo, la ciudad, la hora, la familia y los posesivos, el plural, *μου αρέσει*, los verbos en *-μαι*, *να* y *θα*, el pasado (aoristo) |
-| Το πέλαγος («mar abierto») | 14-26 | A2 → B1 | *planeada*: genitivo, pronombres débiles, imperativo, imperfecto, comparar, relativas |
-| Τα νησιά («las islas») | 27-39 | B1 → B2 | *planeada*: la pasiva, el perfecto, condicionales, participios, discurso indirecto |
-| Η κορυφή («la cumbre») | 40-52 | B2 → C1 | *planeada*: registro culto, expresiones fijas, argumentar, la prensa, el examen |
+| **Το πέλαγος** («mar abierto») | 14-26 | A2 → B1 | genitivo, pronombres débiles, imperativo, imperfecto, comparar, relativas |
+| **Τα νησιά** («las islas») | 27-39 | B1 → B2 | la pasiva, el perfecto, condicionales, participios, discurso indirecto |
+| **Η κορυφή** («la cumbre») | 40-52 | B2 → C1 | registro culto, expresiones fijas, argumentar, la prensa, el examen |
 
 ## De dónde sale
 
@@ -71,9 +73,8 @@ la pausa (*διάλειμμα*), el desafío del día, el repaso con FSRS, la
 estrategia de la semana y el role-play con la IA (con tu clave).
 
 **Todavía no tiene** (el paquete los declara en `missing`, en
-`docs/js/boot.js`, y el núcleo anda sin ellos): las temporadas 2 a 4,
-conjugador y gimnasio de verbos, diagnóstico de errores por categoría,
-escritura libre, frases de conversación, lecturas, radio, sonidos,
+`docs/js/boot.js`, y el núcleo anda sin ellos): conjugador y gimnasio de verbos, diagnóstico de errores por categoría,
+escritura libre, frases de conversación, radio,
 dictogloss, duelos, banco, Biblioteca, el examen y los jefes de fin de
 temporada. Tampoco el color por género de los artículos que tiene el alemán.
 
