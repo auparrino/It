@@ -210,6 +210,14 @@ para una lengua que no se escribe con letras latinas:
 - **Lo que se lee en voz alta**: solo lo escrito en ese alfabeto (`sayOnly`
   en `app.js` y en `tools/audio/textos.js`): de «νερό (agua)» se dice
   *νερό*.
+- **Las lecturas** (la serie «Διαβάζω», desde la semana 3):
+  `tools/el/build_lecturas.py` (en `npm run build`) las controla y arma
+  `lang/el/letture_settimana.js` desde `tools/el/lecturas_t*.py` y el
+  `lecturas` opcional de cada semana. `lang/el/letture_data.js` le da a
+  `letture.js` las letras (`letters`: por defecto son las latinas), `fold`
+  (ς = σ al buscar una glosa o una forma de la caza) y `today`: «📖 Para
+  leer hoy» en Σήμερα, debajo del botón principal (`Inicio.leerHoy`), con
+  el tema de cada lectura. Test: `tools/el/test_lecturas.js`.
 - **Herramientas**: `tools/el/` (una semana por archivo, `check_semana.py`
   con los controles de la escritura griega, `sillabo.py`), su test
   (`tools/el/test_curso.js`) y su prueba en el navegador

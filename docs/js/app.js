@@ -241,8 +241,8 @@
       .replace(/«[^»]*»/g, function (m) { return own.test(m) ? m : " "; });
     if (!own.test(t)) return "";
     // a Latin tail or head around the sentence (the answer of «¿qué significa?»)
-    t = t.replace(/^[^\u0370-\u03ff\u1f00-\u1fff]*[a-zà-ÿ\u0370-\u03ff][^\u0370-\u03ff\u1f00-\u1fff]*(?=[\u0370-\u03ff\u1f00-\u1fff])/i, "")
-         .replace(/([\u0370-\u03ff\u1f00-\u1fff][.,;:!·…]*)[^\u0370-\u03ff\u1f00-\u1fff]*[a-zà-ÿ\u0370-\u03ff][^\u0370-\u03ff\u1f00-\u1fff]*$/i, "$1");
+    t = t.replace(/^[^\u0370-\u03ff\u1f00-\u1fff]*[a-zà-ÿ][^\u0370-\u03ff\u1f00-\u1fff]*(?=[\u0370-\u03ff\u1f00-\u1fff])/i, "")
+         .replace(/([\u0370-\u03ff\u1f00-\u1fff][.,;:!·…]*)[^\u0370-\u03ff\u1f00-\u1fff]*[a-zà-ÿ][^\u0370-\u03ff\u1f00-\u1fff]*$/i, "$1");
     return t.replace(/\s+/g, " ").trim();
   }
   function speak(text, force, rate, opts) {
@@ -1519,7 +1519,7 @@
     }
     if (asc) html += fold("lg:asc", "🎧 " + esc((TD && TD.names && TD.names.ascolto) || "Escuchas"), inp.listen + " min en 7 días", asc);
 
-    if (B) html += fold("lg:bib", "📚 " + esc(((window.BIBLIO_DATA || {}).ui || {}).name || "Biblioteca"), B.minutes ? B.minutes(state, 7) + " min en 7 días" : "",
+    if (B && window.BIBLIO_DATA) html += fold("lg:bib", "📚 " + esc(((window.BIBLIO_DATA || {}).ui || {}).name || "Biblioteca"), B.minutes ? B.minutes(state, 7) + " min en 7 días" : "",
       B.leggiCard().replace(/^<div class="card bx-entry"><h2>[\s\S]*?<\/h2>/, '<div class="bx-entry">'));
 
     // La velocidad: la curva del año y los textos para releer contra el reloj
@@ -1612,7 +1612,7 @@
     var rate = view.karRate || 1, enh = !!view.enh && !!ep.flood;
     if (!readClock || readClock.id !== ep.id) readClock = { id: ep.id, t0: Date.now(), hid: 0, hidAt: 0, kar: false };
     var best = Letture.speedStore ? Letture.speedStore(state).best[ep.id] : 0;
-    return '<button class="btn ghost" id="lback">' + (view.epFrom === "briefing" ? "← a la semana" : "← a " + UI.read) + "</button>" +
+    return '<button class="btn ghost" id="lback">' + (view.epFrom === "briefing" ? "← a la semana" : view.epFrom === "hoy" ? "← a " + UI.today : "← a " + UI.read) + "</button>" +
       "<h1>" + ep.emoji + " " + esc(ep.title) + "</h1>" +
       '<p class="lead">' + (ep.area ? esc(ep.area) + " · " : ep.series === "flood" ? UI.series.flood + " · " + esc(ep.grammar) + " · " :
         ep.series === "settimana" ? UI.series.settimana + " · " + esc(ep.grammar) + " · " :

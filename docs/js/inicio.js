@@ -204,6 +204,7 @@
      (LETTURE_DATA.today → H.readToday): reading is what brings this
      learner back, so it is never folded under «Más».  Three at most. */
   var LEER_MAX = 3;
+  var leerRun = false;     // the round on screen comes from this card
   function leerHoy() {
     var rt = H && H.readToday ? H.readToday() : null;
     if (!rt || !rt.title || !rt.list.length) return "";
@@ -454,6 +455,8 @@
   // On the result of a round started from the plan: the next step.
   function resultButton() {
     var st = S(), h = hoy(st);
+    // a reading opened from «Para leer hoy»: back to today, there is no plan to tick
+    if (leerRun && st.phase !== "mantenimiento") { leerRun = false; return '<button class="btn" id="hoyback">← ' + esc(UI().today || "Hoy") + "</button>"; }
     if (h.run) { h.fin[h.run] = true; h.run = null; H.persist(); }
     var nx = nextStep(h);
     return nx ? '<button class="btn" id="hoynext">▶︎ Sigue: ' + esc(short(nx.title)) + "</button>"
@@ -494,7 +497,7 @@
     });
     on("toprog2", function () { H.show("progreso"); });
     doc.querySelectorAll("[data-leer]").forEach(function (b) {
-      b.onclick = function () { H.openReading(b.dataset.leer); };
+      b.onclick = function () { leerRun = true; H.openReading(b.dataset.leer); };
     });
     doc.querySelectorAll("[data-hlater]").forEach(function (b) {
       b.onclick = function () {
