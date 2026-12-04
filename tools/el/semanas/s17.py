@@ -50,7 +50,7 @@ WEEK = {
                     ["*Κόψε* το ψωμί με το μαχαίρι.", "Cortá el pan con el cuchillo."],
                     ["*Δοκίμασε* τη σαλάτα.", "Probá la ensalada."],
                 ],
-                "warn": "*γράψε* no lleva la έ- del pasado: *έγραψε* es «escribió» y *γράψε* es «¡escribí!». En los verbos largos las dos formas se escriben igual: *αγόρασε* es «compró» y también «¡comprá!». Lo aclara la situación: si te están hablando a vos, es una orden.",
+                "warn": "*γράψε* no lleva la έ- del pasado: *έγραψε* es «escribió» y *γράψε* es «¡escribí!». En muchos verbos largos las dos formas se escriben igual: *αγόρασε* es «compró» y también «¡comprá!». Lo aclara la situación: si te están hablando a vos, es una orden.",
                 "tip": "El castellano rioplatense te ayuda: «escribí», «cortá», «probá» son una sola palabra corta, igual que *γράψε, κόψε, δοκίμασε*. Y *κόβω* viene del antiguo *κόπτω*: de ahí «síncopa» y «apócope», palabras «cortadas».",
                 "q": [
                     q("¿Cuál es el imperativo de *διαβάζω* (vos, una vez)?", "διάβασε", ["διάβασε", "διαβάσε", "διαβάσεις"]),
@@ -78,7 +78,7 @@ WEEK = {
                     ["*Γράψτε* τον αριθμό σας εδώ.", "Escriba su número acá."],
                 ],
                 "warn": "El acento cambia de lugar entre las dos formas: *διάβασε*, pero *διαβάστε*; *άνοιξε*, pero *ανοίξτε*. Y ojo con *περιμένετε*: es igual al presente («ustedes esperan»). Otra vez, lo aclara la situación.",
-                "tip": "En griego una orden a secas no suena mal educada, pero con *παρακαλώ* queda mejor: *Περιμένετε, παρακαλώ*. Las recetas de los libros y los carteles usan esta forma, la de *εσείς*.",
+                "tip": "En griego una orden a secas no suena mal educada, pero con *παρακαλώ* queda mejor: *Περιμένετε, παρακαλώ*. Muchas recetas escritas y muchos carteles usan esta forma, la de *εσείς*.",
                 "q": [
                     q("«Abran» es…", "ανοίξτε", ["ανοίξτε", "άνοιξε", "ανοίξουν"]),
                     q("A un señor que no conocés le decís «espere» con…", "περιμένετε", ["περιμένετε", "περίμενε", "περιμένει"]),
@@ -181,7 +181,7 @@ WEEK = {
                 "q": [
                     q("¿Cómo se dice «no vayas»?", "μην πας", ["μην πας", "μην πήγαινε", "δεν πήγαινε"]),
                     q("«No lo digas» es…", "μην το πεις", ["μην το πεις", "μην πες το", "μην πεις το"]),
-                    q("¿Qué forma del verbo va después de *μην*?", "la que va con *να*", ["la que va con *να*", "el imperativo", "el aoristo"]),
+                    q("¿Qué forma del verbo va después de *μην*?", "la que va con *να*", ["la que va con *να*", "el imperativo", "el pasado (*έφυγες*)"]),
                 ],
             },
             {
@@ -217,7 +217,7 @@ WEEK = {
             },
             {
                 "h": "En la cocina: la receta y el consejo",
-                "r": "Una receta (*η συνταγή*) es una fila de imperativos: *πάρε, κόψε, βάλε, πρόσθεσε, ανακάτεψε, βράσε, ψήσε, δοκίμασε*. Para ordenar los pasos: *πρώτα* (primero), *μετά* (después), *στο τέλος* (al final). Los libros escriben las recetas con *εσείς*; a un amigo se la contás con *εσύ*.",
+                "r": "Una receta (*η συνταγή*) es una fila de imperativos: *πάρε, κόψε, βάλε, πρόσθεσε, ανακάτεψε, βράσε, ψήσε, δοκίμασε*. Para ordenar los pasos: *πρώτα* (primero), *μετά* (después), *στο τέλος* (al final). Muchas recetas escritas van con *εσείς*; a un amigo se la contás con *εσύ*.",
                 "table": {"head": ["Verbo", "εσύ", "εσείς", "Castellano"], "rows": [
                     ["κόβω", "κόψε", "κόψτε", "cortá"],
                     ["προσθέτω", "πρόσθεσε", "προσθέστε", "agregá"],
@@ -233,10 +233,10 @@ WEEK = {
                     ["*Μετά* βράσε τις πατάτες σε μια κατσαρόλα.", "Después herví las papas en una olla."],
                     ["Πρόσθεσε αλάτι, πιπέρι και λίγο λεμόνι και ανακάτεψε *γρήγορα*.", "Agregá sal, pimienta y un poco de limón y revolvé rápido."],
                     ["*Στο τέλος* ψήσε το ψάρι στον φούρνο.", "Al final asá el pescado en el horno."],
-                    ["Μια συμβουλή: δοκίμασε το φαγητό πριν από το αλάτι.", "Un consejo: probá la comida antes de la sal."],
+                    ["Μια συμβουλή: πρώτα δοκίμασε το φαγητό και μετά βάλε αλάτι.", "Un consejo: primero probá la comida y después poné sal."],
                 ],
                 "warn": "*ο φούρνος* es el horno de la cocina y también la panadería: *πάω στον φούρνο* es «voy a la panadería». Y *η φέτα* es el queso, pero también una rodaja: *μια φέτα ψωμί* es una rodaja de pan, sin «de».",
-                "tip": "Varias palabras de la cocina tienen parientes en castellano: *το μαχαίρι* es de la familia de *μάχη*, «batalla» (tauromaquia); de *προσθέτω* sale «prótesis», lo que se agrega; de *ο θεός*, «teología» y «ateo»; de *ο τρόπος*, «tropo»; y *γρήγορα* es pariente del nombre Gregorio, «el que está despierto».",
+                "tip": "Varias palabras de la cocina tienen parientes en castellano: *το μαχαίρι* se suele emparentar con *μάχη*, «batalla» (tauromaquia); de *προσθέτω* sale «prótesis», lo que se agrega; de *ο θεός*, «teología» y «ateo»; de *ο τρόπος*, «tropo»; y *γρήγορα* es pariente del nombre Gregorio, «el que está despierto».",
                 "more": [
                     "Un consejo más suave se da con *να*: *Να προσέχεις!* (cuidate), *Να μου γράψεις* (escribime, ¿eh?). Es la forma de la semana 11, usada sola.",
                     "*το φαγητό* es «la comida»; *καλή όρεξη!* es «¡buen provecho!».",
@@ -332,7 +332,7 @@ WEEK = {
         ch(2, "Elegí.", "Κόβω το κρέας με ___.", "το μαχαίρι", ["το μαχαίρι", "το κουτάλι", "το ποτήρι"], "Se corta con el cuchillo: *το μαχαίρι*. *το κουτάλι* es la cuchara y *το ποτήρι*, el vaso."),
         li(2, "πρόσεχε", ["πρόσεχε", "πρόσεξε", "προσέχει"], "*πρόσεχε*, con χ: el imperativo de presente, «tené cuidado» (siempre). *πρόσεξε*, con ξ, es el de una vez."),
         cz(2, "Completá con el imperativo de presente (εσύ): es un consejo para todos los meses.", "Κάθε μήνα ___ ένα βιβλίο. (διαβάζω)", "διάβαζε", note="*κάθε μήνα*: se repite. Imperativo de presente, con el acento en la antepenúltima: *διάβαζε*."),
-        cz(2, "Completá la receta (εσείς, una sola vez).", "Μετά ___ το κρεμμύδι με ένα μαχαίρι. (κόβω)", "κόψτε", note="*κόβω* → *θα κόψω* → *κόψτε*. Las recetas de los libros van con *εσείς*."),
+        cz(2, "Completá la receta (εσείς, una sola vez).", "Μετά ___ το κρεμμύδι με ένα μαχαίρι. (κόβω)", "κόψτε", note="*κόβω* → *θα κόψω* → *κόψτε*. Muchas recetas escritas van con *εσείς*."),
         cz(2, "Completá la receta (εσύ, una sola vez).", "Στο τέλος ___ λίγο αλάτι και πιπέρι. (προσθέτω)", "πρόσθεσε", note="*προσθέτω* → *θα προσθέσω* → *πρόσθεσε*, con el acento en la antepenúltima."),
         tr(2, "Cortá el limón con el cuchillo.", "Κόψε το λεμόνι με το μαχαίρι.", ["Κόψε το λεμόνι με μαχαίρι.", "Κόψε το λεμόνι με ένα μαχαίρι.", "Με το μαχαίρι κόψε το λεμόνι."], "*κόβω* → *κόψε*. «Con» el cuchillo es *με* + acusativo."),
         tr(2, "Probá la torta. (a un amigo)", "Δοκίμασε την τούρτα.", ["Δοκίμασε την τούρτα!"], "*δοκιμάζω* → *θα δοκιμάσω* → *δοκίμασε*, con el acento en la antepenúltima."),
@@ -410,7 +410,7 @@ WEEK = {
                 "Στο τέλος ρίξε λάδι και λίγη ρίγανη. Μην βάλεις μαρούλι, και πρόσεξε: μην ανακατέψεις τη σαλάτα στην κουζίνα. "
                 "Φέρε τη σαλάτα στο τραπέζι έτσι και φάε με φρέσκο ψωμί.»\n\n"
                 "Και μια συμβουλή του παππού μου: στο τέλος πάρε λίγο ψωμί και βάλ' το μέσα στο λάδι του πιάτου. Οι Έλληνες το αγαπάνε πολύ.\n\n"
-                "Και μια μικρή ιστορία: η ντομάτα ήρθε από την Αμερική και έφτασε στην Ελλάδα μόνο τον 19ο αιώνα. "
+                "Και μια μικρή ιστορία: η ντομάτα ήρθε από την Αμερική και έφτασε στην Ελλάδα μόλις τον 19ο αιώνα. "
                 "Ο Σωκράτης και ο Πλάτων δεν έφαγαν ποτέ χωριάτικη! Καλή όρεξη!"
             ),
             "gloss": {
@@ -427,7 +427,7 @@ WEEK = {
                 "μαρούλι": "lechuga",
                 "ιστορία": "historia",
                 "μέσα": "adentro (μέσα σε: dentro de)",
-                "μόνο": "recién, solamente",
+                "μόλις": "recién, apenas",
                 "αιώνα": "siglo",
                 "όρεξη": "apetito (καλή όρεξη: buen provecho)",
             },

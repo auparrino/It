@@ -32,7 +32,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Una vez o seguido",
-                "r": "Mirá estas dos frases: *Αύριο θα σου γράψω* (mañana te escribo: una vez) y *Θα σου γράφω κάθε εβδομάδα* (te voy a escribir todas las semanas: muchas veces). Cada verbo griego tiene **dos temas**, y *θα* va con los dos. Con el tema que aprendiste con *να* (*γράψω*) decís una acción entera, de una vez. Con el tema del presente (*γράφω*) decís una costumbre o algo que dura. En castellano las dos son «voy a escribir»: la diferencia la ponés con «todos los días» o «mañana». En griego, además, cambia el verbo.",
+                "r": "Mirá estas dos frases: *Αύριο θα σου γράψω* (mañana te escribo: una vez) y *Θα σου γράφω κάθε εβδομάδα* (te voy a escribir todas las semanas: muchas veces). Casi todos los verbos griegos tienen **dos temas**, y *θα* va con los dos. Con el tema que aprendiste con *να* (*γράψω*) decís una acción entera, de una vez. Con el tema del presente (*γράφω*) decís una costumbre o algo que dura. En castellano las dos son «voy a escribir»: la diferencia la ponés con «todos los días» o «mañana». En griego, además, cambia el verbo.",
                 "table": {"head": ["Verbo", "Seguido: θα + presente", "Una vez: θα + el tema de να"], "rows": [
                     ["γράφω", "θα γράφω", "θα γράψω"],
                     ["διαβάζω", "θα διαβάζω", "θα διαβάσω"],
@@ -142,7 +142,7 @@ WEEK = {
             },
             {
                 "h": "Όταν φτάσω: «cuando llegue»",
-                "r": "Mirá: *Όταν φτάσω, θα σου τηλεφωνήσω* (cuando llegue, te llamo). Después de *όταν*, para algo que todavía no pasó, va el verbo con el tema de una vez, **sin θα y sin να**. Acá el castellano sí ayuda: nosotros tampoco decimos «cuando llegaré», decimos «cuando llegue». Lo mismo con *μόλις* (apenas, en cuanto) y *αφού* (después de que). En la otra mitad de la frase va el futuro o el imperativo.",
+                "r": "Mirá: *Όταν φτάσω, θα σου τηλεφωνήσω* (cuando llegue, te llamo). Después de *όταν*, para algo que todavía no pasó, lo normal es el verbo con el tema de una vez, **sin θα y sin να**. Acá el castellano sí ayuda: nosotros tampoco decimos «cuando llegaré», decimos «cuando llegue». Lo mismo con *μόλις* (apenas, en cuanto) y *αφού* (después de que). En la otra mitad de la frase va el futuro o el imperativo.",
                 "table": {"head": ["Palabra", "Ejemplo", "En castellano"], "rows": [
                     ["όταν", "Όταν φτάσω, θα σου τηλεφωνήσω.", "Cuando llegue, te llamo."],
                     ["όταν", "Όταν γυρίσεις, θα φάμε μαζί.", "Cuando vuelvas, comemos juntos."],
@@ -156,7 +156,7 @@ WEEK = {
                     ["Αφού *διαβάσω*, θα ξεκουραστώ.", "Después de estudiar, voy a descansar."],
                     ["Όταν *έρθει* ο Νίκος, θα ξεκινήσουμε.", "Cuando venga Nikos, arrancamos."],
                 ],
-                "warn": "Dos tentaciones. Una: poner *να* porque en castellano hay subjuntivo. No va: *όταν φτάσω*, no *όταν να φτάσω*. La otra: repetir *θα*. En el griego cuidado va sin *θα*: *όταν γυρίσω, θα φάμε*.",
+                "warn": "Dos tentaciones. Una: poner *να* porque en castellano hay subjuntivo. No va: *όταν φτάσω*, no *όταν να φτάσω*. La otra: repetir *θα*. *Όταν θα γυρίσω* se oye y no está mal, pero lo más común, y lo que vas a usar acá, es sin *θα*: *όταν γυρίσω, θα φάμε*.",
                 "tip": "*όταν* ya lo usaste con el pasado (*όταν ήμουν παιδί*). Con el presente habla de una costumbre: *Όταν τελειώνω τη δουλειά, πηγαίνω στο γυμναστήριο* (cuando termino de trabajar, voy al gimnasio). Otra vez la misma elección: *τελειώνω* para lo de siempre, *τελειώσω* para esa vez que todavía no llegó.",
                 "more": ["*μόλις* con el aoristo es «recién»: *μόλις έφτασα* (recién llego, acabo de llegar). Y *αφού* también puede ser «ya que»: *αφού δεν θέλεις, δεν θα πάμε* (ya que no querés, no vamos)."],
                 "q": [
@@ -271,7 +271,7 @@ WEEK = {
         cz(0, FUT, "Αύριο το πρωί ___ στις έξι: έχω πτήση. (σηκώνομαι, εγώ)", "θα σηκωθώ", note="Una mañana, por un vuelo: *θα σηκωθώ*, con el tema que viste en la semana 19 (*σηκώθηκα* → *να σηκωθώ*)."),
         cz(0, FUT, "Κάθε Κυριακή ___ στη μητέρα μου. (τηλεφωνώ, εγώ)", "θα τηλεφωνώ", note="*κάθε Κυριακή*: todos los domingos. *θα* + el presente, *θα τηλεφωνώ*."),
         tr(0, "De ahora en más voy a caminar todos los días.", "Στο εξής θα περπατάω κάθε μέρα.", ["Στο εξής θα περπατώ κάθε μέρα.", "Στο εξής κάθε μέρα θα περπατάω.", "Θα περπατάω κάθε μέρα στο εξής.", "Στο εξής εγώ θα περπατάω κάθε μέρα.", "Στο εξής κάθε μέρα θα περπατώ.", "Θα περπατώ κάθε μέρα στο εξής."], "«Todos los días» pide el presente detrás de *θα*: *θα περπατάω*. Con *θα περπατήσω* dirías una sola caminata."),
-        tr(0, "Mañana voy a caminar hasta el puerto.", "Αύριο θα περπατήσω μέχρι το λιμάνι.", ["Θα περπατήσω μέχρι το λιμάνι αύριο.", "Αύριο εγώ θα περπατήσω μέχρι το λιμάνι.", "Αύριο θα περπατήσω ως το λιμάνι."], "Una caminata, mañana, con principio y fin: *θα περπατήσω*. Y *μέχρι* + el lugar, sin preposición."),
+        tr(0, "Mañana voy a caminar hasta el puerto.", "Αύριο θα περπατήσω μέχρι το λιμάνι.", ["Θα περπατήσω μέχρι το λιμάνι αύριο.", "Αύριο εγώ θα περπατήσω μέχρι το λιμάνι.", "Αύριο θα περπατήσω ως το λιμάνι.", "Θα περπατήσω αύριο μέχρι το λιμάνι."], "Una caminata, mañana, con principio y fin: *θα περπατήσω*. Y *μέχρι* va directo con el lugar: *μέχρι το λιμάνι*, sin *σε*."),
         tr(0, "Te voy a escribir todas las semanas. (a un amigo)", "Θα σου γράφω κάθε εβδομάδα.", ["Κάθε εβδομάδα θα σου γράφω.", "Εγώ θα σου γράφω κάθε εβδομάδα."], "«Todas las semanas»: *θα γράφω*, con φ. Y *σου* delante del verbo, como en la semana 16."),
         ty(0, "Cambiá «αύριο» por «κάθε μέρα» y acomodá el verbo.", "Αύριο θα διαβάσω ελληνικά.", "Κάθε μέρα θα διαβάζω ελληνικά.", ["Θα διαβάζω ελληνικά κάθε μέρα.", "Κάθε μέρα θα διαβάζω τα ελληνικά.", "Κάθε μέρα εγώ θα διαβάζω ελληνικά."], "Con *κάθε μέρα* el verbo vuelve al tema del presente: *θα διαβάσω* → *θα διαβάζω*. La ζ es la del presente; la σ, la de una vez."),
         fx(0, "Στο εξής θα φάω φρούτα κάθε πρωί.", "φάω", "τρώω", "aspecto", "*στο εξής* y *κάθε πρωί* son una costumbre: *θα τρώω*. *θα φάω* es para una sola comida."),
@@ -309,7 +309,7 @@ WEEK = {
         tr(2, "Antes de irte, cerrá la puerta. (a un amigo)", "Πριν φύγεις, κλείσε την πόρτα.", ["Πριν να φύγεις, κλείσε την πόρτα.", "Κλείσε την πόρτα πριν φύγεις.", "Κλείσε την πόρτα πριν να φύγεις."], "No hay infinitivo: «antes de irte» es *πριν φύγεις* (o *πριν να φύγεις*), con la persona en el verbo."),
         tr(2, "Decidí arrancar el lunes.", "Αποφάσισα να ξεκινήσω τη Δευτέρα.", ["Αποφάσισα να αρχίσω τη Δευτέρα.", "Εγώ αποφάσισα να ξεκινήσω τη Δευτέρα.", "Αποφάσισα να ξεκινήσω από Δευτέρα.", "Αποφάσισα να ξεκινήσω από τη Δευτέρα."], "Arrancar es un momento, una vez: *να ξεκινήσω*. Y «el lunes» va en acusativo y sin preposición: *τη Δευτέρα*."),
         ty(2, "Uní las dos oraciones con «όταν».", "Θα τελειώσω τη δουλειά. Μετά θα πάω στο γυμναστήριο.", "Όταν τελειώσω τη δουλειά, θα πάω στο γυμναστήριο.", ["Θα πάω στο γυμναστήριο όταν τελειώσω τη δουλειά.", "Όταν τελειώσω τη δουλειά, μετά θα πάω στο γυμναστήριο."], "Detrás de *όταν* se cae el *θα*: *όταν τελειώσω*. El futuro queda solo en la otra mitad."),
-        fx(2, "Όταν θα γυρίσω, θα φάμε μαζί.", "θα γυρίσω", "γυρίσω", "subordinada", "Detrás de *όταν* va el verbo sin *θα*: *όταν γυρίσω*. Como en castellano: «cuando vuelva», no «cuando volveré»."),
+        fx(2, "Όταν να γυρίσω, θα φάμε μαζί.", "να γυρίσω", "γυρίσω", "subordinada", "Detrás de *όταν* no va *να*: *όταν γυρίσω*. El subjuntivo del castellano («cuando vuelva») tienta a poner *να*, pero el griego usa el verbo solo."),
         di(2, "Μόλις φτάσω, θα σου γράψω.", note="*μόλις* con ο e ι; *φτάσω* y *γράψω* terminan en ω, la de «yo»."),
     ],
     "lecturas": [

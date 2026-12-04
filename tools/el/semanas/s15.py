@@ -82,7 +82,7 @@ WEEK = {
                 "q": [
                     q("¿Cuál es el genitivo de *ο φίλος*?", "του φίλου", ["του φίλου", "του φίλος", "του φίλο"]),
                     q("¿Y el de *ο πατέρας*?", "του πατέρα", ["του πατέρα", "του πατέρου", "του πατέρας"]),
-                    q("¿Dónde va el acento en el genitivo de *ο άνθρωπος*?", "του ανθρώπου", ["του ανθρώπου", "του άνθρωπου", "του ανθρωπού"]),
+                    q("En la lengua cuidada, ¿dónde va el acento en el genitivo de *ο άνθρωπος*?", "του ανθρώπου", ["του ανθρώπου", "του άνθρωπου", "του ανθρωπού"]),
                 ],
             },
             {
@@ -202,7 +202,7 @@ WEEK = {
             },
             {
                 "h": "La fecha: στις 25 Μαρτίου",
-                "r": "La fecha se dice con *στις* + el número + **el mes en genitivo**: *στις 25 Μαρτίου*, «el 25 de marzo». Otra vez, el «de» lo pone el genitivo. Todos los meses terminan en *-ος*, así que todos hacen *-ου*, y en casi todos el acento baja: *ο Ιανουάριος* → *Ιανουαρίου*. Para el día 1 se dice *την πρώτη*: *την πρώτη Μαΐου*.",
+                "r": "La fecha se dice con *στις* + el número + **el mes en genitivo**: *στις 25 Μαρτίου*, «el 25 de marzo». Otra vez, el «de» lo pone el genitivo. Todos los meses terminan en *-ος*, así que todos hacen *-ου*, y en todos el acento baja una sílaba: *ο Ιανουάριος* → *Ιανουαρίου*. Para el día 1 se dice *την πρώτη*: *την πρώτη Μαΐου*.",
                 "table": {"head": ["Mes", "En la fecha", "Mes", "En la fecha"], "rows": [
                     ["ο Ιανουάριος", "Ιανουαρίου", "ο Ιούλιος", "Ιουλίου"],
                     ["ο Φεβρουάριος", "Φεβρουαρίου", "ο Αύγουστος", "Αυγούστου"],
@@ -302,7 +302,7 @@ WEEK = {
         ch(0, "¿Qué significa?", "Το σπίτι της Μαρίας είναι μεγάλο.", "La casa de María es grande.", ["La casa de María es grande.", "María va a la casa grande.", "La casa y María son grandes."], "*της Μαρίας* es genitivo: «de María». No hay ninguna palabra para «de»: lo dicen el artículo *της* y la ς del final."),
         ch(0, "Elegí el artículo.", "Το αυτοκίνητο ___ Νίκου είναι κόκκινο.", "του", ["του", "τον", "ο"], "El dueño va en genitivo: masculino, *του Νίκου*. *τον* es acusativo (a quién ves) y *ο*, nominativo (quién hace)."),
         ch(0, "Elegí.", "Η τσάντα ___ είναι στο σαλόνι.", "της Ελένης", ["της Ελένης", "την Ελένη", "η Ελένη"], "«De Eleni»: los femeninos suman una ς y el artículo es *της*. En castellano lo hace «de»; acá, la terminación."),
-        ch(0, "¿Cuál es el genitivo?", "ο άνθρωπος", "του ανθρώπου", ["του ανθρώπου", "του άνθρωπου", "του ανθρώπος"], "*-ος* → *-ου*, y el acento baja de la antepenúltima a la penúltima: *του ανθρώπου*."),
+        ch(0, "¿Cuál es el genitivo?", "ο άνθρωπος", "του ανθρώπου", ["του ανθρώπου", "του ανθρωπού", "του ανθρώπος"], "*-ος* → *-ου*, y el acento baja de la antepenúltima a la penúltima: *του ανθρώπου*."),
         ch(0, "Elegí.", "Το όνομα ___ είναι Κώστας.", "του γείτονα", ["του γείτονα", "του γείτονας", "του γείτονου"], "Los masculinos que no terminan en *-ος* solo pierden la ς: *ο γείτονας* → *του γείτονα*. El *-ου* es de los en *-ος*."),
         li(0, "του παιδιού", ["του παιδιού", "το παιδί", "τα παιδιά"], "*του παιδιού*: «del chico». Los neutros en *-ι* hacen *-ιού*, con el acento al final."),
         cz(0, GEN, "Η πόρτα ___ είναι πράσινη. (το σπίτι)", "του σπιτιού", note="Neutro en *-ι*: *το σπίτι* → *του σπιτιού*, con el acento al final. El artículo es *του*, como en masculino."),
@@ -379,6 +379,9 @@ WEEK = {
                 "κράτος": "en griego antiguo, fuerza, poder; hoy, el Estado",
                 "λαός": "el pueblo, la gente",
                 "αρχαία": "antiguo (αρχαίας: de la antigua)",
+                "αρχαίας": "de la antigua (genitivo de αρχαία)",
+                "χωριά": "pueblos (plural de το χωριό)",
+                "πολλά": "muchos",
                 "δύναμη": "la fuerza, el poder",
                 "κλεισθένης": "Clístenes, político ateniense",
                 "άλλαξε": "cambió",
@@ -406,7 +409,7 @@ WEEK = {
                 ["Οι γυναίκες ήταν πολίτες στην αρχαία Αθήνα.", "λάθος"],
                 ["Ο Κλεισθένης είχε τρία παιδιά.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá los genitivos (sin el artículo)", "targets": ["πόλης", "δήμου", "αθήνας", "πέτρου", "αχαρνών", "ηροδότου", "πολιτών", "ελλάδας"]},
+            "hunt": {"label": "Tocá los genitivos (sin el artículo)", "targets": ["πόλης", "αρχαίας", "δήμου", "αθήνας", "πέτρου", "αχαρνών", "ηροδότου", "πολιτών", "ελλάδας"]},
         },
         {
             "emoji": "🏠",
@@ -447,7 +450,7 @@ WEEK = {
             },
             "questions": [
                 ["¿En qué piso está el departamento de Katerina?", ["en el tercero", "en el primero", "en la planta baja"], "en el tercero"],
-                ["¿Qué hay adentro de la heladera?", ["una botella de agua", "nada", "leche y queso"], "una botella de agua"],
+                ["¿Qué hay adentro de la heladera?", ["una botella de agua", "una botella de leche", "leche y queso"], "una botella de agua"],
                 ["¿Qué tiene que comprar Katerina antes de la fiesta?", ["sillas", "un sofá", "una heladera"], "sillas"],
             ],
             "vf": [
@@ -455,7 +458,7 @@ WEEK = {
                 ["Οι βαλίτσες είναι μέσα στην ντουλάπα.", "λάθος"],
                 ["Η Κατερίνα πληρώνει 500 ευρώ νοίκι.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá los genitivos (sin el artículo)", "targets": ["πολυκατοικίας", "αθήνας", "διαμερίσματος", "ελπίδας", "σπιτιού", "ρεύματος", "γείτονα", "σπιτιών", "οκτωβρίου"]},
+            "hunt": {"label": "Tocá los genitivos (sin el artículo)", "targets": ["παλιάς", "πολυκατοικίας", "αθήνας", "διαμερίσματος", "ελπίδας", "σπιτιού", "ρεύματος", "γείτονα", "άλλων", "σπιτιών", "οκτωβρίου"]},
         },
     ],
 }

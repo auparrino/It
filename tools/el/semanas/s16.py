@@ -73,13 +73,13 @@ WEEK = {
                     ["Η Ελένη μιλάει *στους καλεσμένους*.", "Eleni les habla a los invitados."],
                     ["Έγραψα *στην Άννα*, αλλά δεν *της* είπα τίποτα.", "Le escribí a Anna, pero no le dije nada."],
                 ],
-                "warn": "El castellano repite: «**le** di el libro **a María**». El griego elige uno: *Έδωσα το βιβλίο στη Μαρία* o *Της έδωσα το βιβλίο*. No armes *Της έδωσα το βιβλίο στη Μαρία*.",
+                "warn": "El castellano repite: «**le** di el libro **a María**». El griego elige uno: *Έδωσα το βιβλίο στη Μαρία* o *Της έδωσα το βιβλίο*. Lo normal es no armar *Της έδωσα το βιβλίο στη Μαρία*: a veces se oye, con una pausa antes de *στη Μαρία*, pero vos elegí uno.",
                 "tip": "En plural hay un solo pronombre para ellos, ellas y los neutros: *τους*. *Τους γράφω* puede ser a mis amigos, a mis amigas o a los chicos.",
-                "more": ["También vas a oír el nombre en genitivo, sin *σε*: *Έδωσα της Μαρίας το βιβλίο.* Quiere decir lo mismo y es más coloquial. Vos usá *στη Μαρία*."],
+                "more": ["También vas a oír el nombre en genitivo, sin *σε*: *Έδωσα της Μαρίας το βιβλίο.* Quiere decir lo mismo, pero es menos común. Vos usá *στη Μαρία*."],
                 "q": [
                     q("«Le escribo a Nikos» es *Γράφω…*", "στον Νίκο", ["στον Νίκο", "ο Νίκος", "τον Νίκο"]),
                     q("*Δίνω το δώρο στις φίλες μου.* Con pronombre: *… δίνω το δώρο.*", "Τους", ["Τους", "Τις", "Της"]),
-                    q("¿Cuál está bien?", "Έδωσα το βιβλίο στη Μαρία.", ["Έδωσα το βιβλίο στη Μαρία.", "Της έδωσα το βιβλίο στη Μαρία.", "Έδωσα το βιβλίο η Μαρία."]),
+                    q("¿Cuál está bien?", "Έδωσα το βιβλίο στη Μαρία.", ["Έδωσα το βιβλίο στη Μαρία.", "Της έδωσα το βιβλίο στη Μαρία.", "Έδωσα το βιβλίο τη Μαρία."]),
                 ],
             },
             {
@@ -101,7 +101,7 @@ WEEK = {
                     ["Θα σας *δείξω* το σπίτι.", "Les voy a mostrar la casa."],
                     ["Της *δάνεισα* το αυτοκίνητό μου και δεν το *επέστρεψε* ακόμα.", "Le presté mi auto y todavía no lo devolvió."],
                 ],
-                "warn": "*στέλνω* y *φέρνω* pierden la ν en el pasado: *έστειλα*, *έφερα*. Y *επιστρέφω* lleva el aumento **adentro**: *επέστρεψα*. Es *επι-* + *στρέφω*, y la *έ-* va pegada al verbo de verdad. En *επιστρέψαμε* se cae, como todos los aumentos.",
+                "warn": "*στέλνω* y *φέρνω* pierden la ν en el pasado: *έστειλα*, *έφερα*. Y *επιστρέφω* lleva el aumento **adentro**: *επέστρεψα*. Es *επι-* + *στρέφω*, y la *έ-* va pegada al verbo de verdad. En *επιστρέψαμε* se cae, como la *έ-* de *δώσαμε*.",
                 "tip": "Los cuatro viven en el castellano. De *δίνω* salen «dosis» y «antídoto». De *στέλνω*, «apóstol» (el enviado) y «epístola». De *φέρνω*, «semáforo» (el que lleva la señal). De *δείχνω*, «paradigma» (lo que se muestra al lado).",
                 "more": ["*φέρνω* es traer y también llevar a donde está el otro: *Τι να φέρω στο πάρτι;* es «¿qué llevo a la fiesta?»."],
                 "q": [

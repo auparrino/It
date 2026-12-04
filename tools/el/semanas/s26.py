@@ -179,7 +179,7 @@ WEEK = {
                 "warn": "«Estaba leyendo» no se arma con dos verbos: es el imperfecto solo, *διάβαζα*. Y cuando el tiempo está cerrado (*δέκα ώρες*, *όλη μέρα*, *για δύο ώρες*) va el aoristo, igual que en castellano: «dormí diez horas», *κοιμήθηκα δέκα ώρες*.",
                 "tip": "Las palabras que avisan: *κάθε μέρα, πάντα, συχνά, ενώ, όταν ήμουν παιδί* llaman al imperfecto; *ξαφνικά, μια φορά, χθες στις οκτώ, τελικά* llaman al aoristo.",
                 "q": [
-                    q("*Διάβαζα όταν ___ το τηλέφωνο.*", "χτύπησε", ["χτύπησε", "χτυπούσε", "χτυπάει"]),
+                    q("*Διάβαζα όταν ξαφνικά ___ το τηλέφωνο.*", "χτύπησε", ["χτύπησε", "χτυπούσε", "χτυπάει"]),
                     q("«Íbamos todos los veranos» es *κάθε καλοκαίρι…*", "πηγαίναμε", ["πηγαίναμε", "πήγαμε", "θα πάμε"]),
                     q("«No vino nadie» es…", "δεν ήρθε κανείς", ["δεν ήρθε κανείς", "ήρθε κανείς", "δεν ήρθε κάποιος"]),
                 ],
@@ -304,32 +304,32 @@ WEEK = {
     "items": [
         # parte 0 — pronombres, genitivo, objeto indirecto, imperativo (1-17)
         ch(0, "Elegí el pronombre.", "Πού είναι τα γυαλιά μου; Δεν ___ βρίσκω.", "τα", ["τα", "τον", "τους"], "Repaso de la semana 14: *τα γυαλιά* es neutro plural, y su pronombre es *τα*. En castellano decís «los», pero el género es el del griego."),
-        ch(0, "Elegí el genitivo.", "Το όνομα ___ είναι Κώστας. (ο οδηγός)", "του οδηγού", ["του οδηγού", "τον οδηγό", "ο οδηγός"], "Repaso de la semana 15: «el nombre del guía»; el «de» es el genitivo, *του οδηγού*. *τον οδηγό* es el acusativo."),
+        ch(0, "Elegí el genitivo.", "Η βαλίτσα ___ είναι πολύ μεγάλη. (ο τουρίστας)", "του τουρίστα", ["του τουρίστα", "τον τουρίστα", "ο τουρίστας"], "Repaso de la semana 15: «la valija del turista»; el «de» es el genitivo, *του τουρίστα*: los masculinos en -ας pierden la -ς. *τον τουρίστα* es el acusativo."),
         ch(0, "Elegí el genitivo plural.", "Οι ιστορίες ___ είναι πάντα ωραίες. (οι ναύτες)", "των ναυτών", ["των ναυτών", "τους ναύτες", "του ναύτη"], "Repaso de la semana 15: en plural el artículo es *των* y la terminación, *-ων*: *των ναυτών*, con el acento al final."),
-        ch(0, "¿«Lo» o «le»?", "Είδα τον Πέτρο και ___ έδωσα το εισιτήριο.", "του", ["του", "τον", "το"], "Repaso de la semana 16: «le di» es el objeto indirecto, en genitivo: *του έδωσα*. *τον* sería «lo»."),
-        ch(0, "Elegí el imperativo (a un amigo).", "___ εδώ, Νίκο! (έρχομαι)", "Έλα", ["Έλα", "Ελάτε", "Έρθεις"], "Repaso de la semana 17: *έρχομαι* tiene imperativo irregular, *έλα*. *ελάτε* es para varios o de usted."),
+        ch(0, "¿«Lo» o «le»?", "Είδα τον Πέτρο και ___ έδωσα το εισιτήριο.", "του", ["του", "τον", "της"], "Repaso de la semana 16: «le di» es el objeto indirecto, en genitivo: *του έδωσα*. *τον* sería «lo»."),
+        ch(0, "Elegí el imperativo (a un amigo).", "___ γρήγορα, Νίκο, φεύγει το πλοίο! (έρχομαι)", "Έλα", ["Έλα", "Ελάτε", "Έρθεις"], "Repaso de la semana 17: *έρχομαι* tiene imperativo irregular, *έλα*. *ελάτε* es para varios o de usted."),
         ch(0, "¿Cómo se dice «No pierdas el pasaje»?", "(a un amigo)", "Μην χάσεις το εισιτήριο.", ["Μην χάσεις το εισιτήριο.", "Δεν χάσε το εισιτήριο.", "Μην χάσε το εισιτήριο."], "Repaso de la semana 17: la prohibición es *μην* + subjuntivo, *μην χάσεις*; como «no pierdas» en castellano. El imperativo no se niega."),
         li(0, "του εχθρού", ["του εχθρού", "τον εχθρό", "των εχθρών"], "Repaso de la semana 15: *του εχθρού* es el genitivo singular, «del enemigo». *τον εχθρό* es el acusativo y *των εχθρών*, el genitivo plural."),
         cz(0, "Completá con el pronombre.", "Η Μαρία; Ναι, ___ είδα χθες στο λιμάνι.", "την", note="Repaso de la semana 14: «la vi»; el pronombre de *η Μαρία* es *την* y va delante del verbo."),
         cz(0, AOR, "Χθες ___ στο πλοίο στις επτά. (μπαίνω, εμείς)", "μπήκαμε", note="Repaso de la semana 14: *μπαίνω* → *μπήκα*, irregular; nosotros, *μπήκαμε*."),
         cz(0, "Completá con el genitivo, con su artículo.", "Το ημερολόγιο ___ είναι πάνω στο τραπέζι. (η Ελένη)", "της Ελένης", note="Repaso de la semana 15: «de Eleni» es *της Ελένης*: artículo *της* y una -ς al final. Sin *από*."),
-        cz(0, "Completá con el genitivo plural, con su artículo.", "Τα ονόματα ___ είναι δύσκολα. (τα νησιά)", "των νησιών", note="Repaso de la semana 15: *το νησί* → *των νησιών*; en plural, *των* y *-ών* para los tres géneros."),
+        cz(0, "Completá con el genitivo plural, con su artículo.", "Τα ονόματα ___ είναι δύσκολα. (τα νησιά)", "των νησιών", note="Repaso de la semana 15: *το νησί* → *των νησιών*; en plural, *των* y *-ων* en los tres géneros; acá, con el acento al final: *-ών*."),
         cz(0, "Completá con los dos pronombres: «me lo».", "Το βιβλίο; ___ έδωσε ο Κώστας.", "Μου το", ["μου το"], "Repaso de la semana 16: primero el indirecto y después el directo, como en castellano: *μου το έδωσε*, «me lo dio»."),
         tr(0, "Le mandé un mensaje a Katerina.", "Έστειλα ένα μήνυμα στην Κατερίνα.", ["Έστειλα στην Κατερίνα ένα μήνυμα.", "Εγώ έστειλα ένα μήνυμα στην Κατερίνα.", "Έστειλα μήνυμα στην Κατερίνα.", "Στην Κατερίνα έστειλα ένα μήνυμα."], "Repaso de la semana 16: *στέλνω* → *έστειλα*, y «a Katerina» es *σε* + acusativo, *στην Κατερίνα*. El «le» del castellano no hace falta."),
-        tr(0, "No lo conozco. (a Nikos)", "Δεν τον ξέρω.", ["Δεν τον γνωρίζω.", "Εγώ δεν τον ξέρω.", "Εγώ δεν τον γνωρίζω."], "Repaso de la semana 14: el pronombre queda entre *δεν* y el verbo: *δεν τον ξέρω*."),
+        tr(0, "Ya no lo tengo. (el mapa, *ο χάρτης*)", "Δεν τον έχω πια.", ["Πια δεν τον έχω.", "Εγώ δεν τον έχω πια."], "Repaso de la semana 14: *ο χάρτης* → *τον*, y el pronombre queda entre *δεν* y el verbo: *δεν τον έχω*. «Ya no» es *δεν… πια*, de la semana 20."),
         tr(0, "Dame el mapa, por favor. (a un amigo)", "Δώσε μου τον χάρτη, παρακαλώ.", ["Δώσε μου τον χάρτη, σε παρακαλώ.", "Παρακαλώ, δώσε μου τον χάρτη.", "Σε παρακαλώ, δώσε μου τον χάρτη."], "Repaso de la semana 17: *δίνω* → *δώσε*, con el pronombre detrás: *δώσε μου*. Y *τον χάρτη*, en acusativo."),
         fx(0, "Αυτό είναι το σπίτι από τη Μαρία.", "από τη Μαρία", "της Μαρίας", "caso", "Repaso de la semana 15: el «de» de la posesión no es *από*: es el genitivo, *της Μαρίας*."),
         di(0, "Πάρε το ημερολόγιο και έλα μαζί μου.", note="Repaso de la semana 17: dos imperativos irregulares, *πάρε* y *έλα*. *ημερολόγιο* lleva η al principio y el acento en -λό-."),
         # parte 1 — los pasados: aoristos nuevos, imperfecto, imperfecto contra aoristo (18-35)
-        ch(1, "¿Cuál es el aoristo?", "σηκώνομαι (εγώ, χθες)", "σηκώθηκα", ["σηκώθηκα", "σηκωθώ", "σηκωνόμουν"], "Repaso de la semana 19: los verbos en -μαι hacen el aoristo en *-θηκα*: *σηκώθηκα*. *σηκωθώ* es la forma de *να* y *θα*; *σηκωνόμουν*, el imperfecto."),
+        ch(1, "¿Cuál es el aoristo?", "ντύνομαι (εγώ, χθες)", "ντύθηκα", ["ντύθηκα", "ντυθώ", "ντυνόμουν"], "Repaso de la semana 19: muchos verbos en -μαι hacen el aoristo en *-θηκα*: *ντύθηκα*. *ντυθώ* es la forma de *να* y *θα*; *ντυνόμουν*, el imperfecto."),
         ch(1, "Elegí.", "Χθες μου ___ ο Πέτρος από το αεροδρόμιο. (τηλεφωνώ)", "τηλεφώνησε", ["τηλεφώνησε", "τηλεφωνεί", "τηλεφωνήσει"], "Repaso de la semana 18: los verbos en -ώ hacen el aoristo en *-ησα*: *τηλεφώνησε*. Y «me llamó» va con *μου*: en griego se le telefonea «a alguien»."),
         ch(1, "¿Qué significa?", "Όταν ήμουν παιδί, πηγαίναμε κάθε καλοκαίρι στο χωριό.", "Cuando era chico, íbamos todos los veranos al pueblo.", ["Cuando era chico, íbamos todos los veranos al pueblo.", "Cuando era chico, fuimos un verano al pueblo.", "Cuando sea grande, vamos a ir todos los veranos al pueblo."], "Repaso de la semana 20: *πηγαίναμε* es el imperfecto de *πάω*: lo que se hacía seguido. «Fuimos» sería *πήγαμε*."),
-        ch(1, "¿Imperfecto o aoristo?", "Διάβαζα το ημερολόγιό μου όταν ___ το τηλέφωνο. (χτυπάω)", "χτύπησε", ["χτύπησε", "χτυπούσε", "χτυπάει"], "Repaso de la semana 21: leer duraba (*διάβαζα*); el teléfono sonó de golpe: aoristo, *χτύπησε*. Como «leía cuando sonó»."),
+        ch(1, "¿Imperfecto o aoristo?", "Κοιμόμουν ήσυχα όταν ξαφνικά ___ το ξυπνητήρι. (χτυπάω)", "χτύπησε", ["χτύπησε", "χτυπούσε", "χτυπάει"], "Repaso de la semana 21: dormir duraba (*κοιμόμουν*); el despertador sonó de golpe (*ξαφνικά*): aoristo, *χτύπησε*. Como «dormía cuando sonó»."),
         ch(1, "Elegí: «En la playa no había nadie».", "Στην παραλία δεν ήταν ___.", "κανείς", ["κανείς", "κάποιος", "όλος"], "Repaso de la semana 21: la doble negación, como en castellano: *δεν… κανείς*, «no… nadie»."),
         ch(1, "Elegí.", "Τα παιδιά ___ στο μουσείο και θέλουν να φύγουν. (βαριέμαι)", "βαριούνται", ["βαριούνται", "βαριέται", "βαριέμαι"], "Repaso de la semana 25: los verbos en -ιέμαι; «ellos», *βαριούνται*. *βαριέται* es «él, ella»."),
         li(1, "κοιμήθηκα", ["κοιμήθηκα", "κοιμήθηκε", "κοιμόμουν"], "Repaso de la semana 19: *κοιμήθηκα*, «dormí»; la -α final es la de «yo». *κοιμόμουν* es el imperfecto, «dormía»."),
         cz(1, AOR, "Προχθές ___ την Ακρόπολη. (επισκέπτομαι, εμείς)", "επισκεφτήκαμε", ["επισκεφθήκαμε"], "Repaso de la semana 19 con un verbo de esta: *επισκέπτομαι* → *επισκέφτηκα*; nosotros, *επισκεφτήκαμε*, con el acento en la antepenúltima."),
-        cz(1, "Completá con el imperfecto.", "Όταν ήμουν μικρός, ___ πολύ στη θάλασσα. (κολυμπάω, εγώ)", "κολυμπούσα", ["κολύμπαγα"], "Repaso de la semana 20: los verbos en -άω hacen el imperfecto en *-ούσα*: *κολυμπούσα*, «nadaba»."),
+        cz(1, "Completá con el imperfecto.", "Όταν ήμουν μικρή, η γιαγιά μου ___ κάθε βράδυ. (τραγουδάω)", "τραγουδούσε", ["τραγούδαγε"], "Repaso de la semana 20: los verbos en -άω hacen el imperfecto en *-ούσα*; ella, *τραγουδούσε*, «cantaba»."),
         cz(1, "¿Imperfecto o aoristo? Completá.", "Ενώ ___ στο λιμάνι, είδαμε τον Γιώργο. (περπατάω, εμείς)", "περπατούσαμε", ["περπατάγαμε"], "Repaso de la semana 21: *ενώ* (mientras) abre lo que duraba: imperfecto, *περπατούσαμε*. Lo que pasó en el medio va en aoristo: *είδαμε*."),
         cz(1, AOR, "Η ταινία δεν ήταν καλή και ___. (βαριέμαι, εγώ)", "βαρέθηκα", note="Repaso de la semana 25: *βαριέμαι* → *βαρέθηκα*, «me aburrí»."),
         tr(1, "Hoy me levanté a las seis.", "Σήμερα σηκώθηκα στις έξι.", ["Σηκώθηκα στις έξι σήμερα.", "Σήμερα εγώ σηκώθηκα στις έξι.", "Σήμερα σηκώθηκα στις έξι η ώρα.", "Σήμερα στις έξι σηκώθηκα."], "Repaso de la semana 19: *σηκώνομαι* → *σηκώθηκα*. El «me» del castellano ya está en la terminación."),
@@ -337,19 +337,19 @@ WEEK = {
         tr(1, "Ayer manejé cinco horas.", "Χθες οδήγησα πέντε ώρες.", ["Οδήγησα πέντε ώρες χθες.", "Χθες οδήγησα για πέντε ώρες.", "Οδήγησα για πέντε ώρες χθες.", "Εγώ χθες οδήγησα πέντε ώρες."], "Repaso de la semana 18: *οδηγώ* → *οδήγησα*. Con el tiempo cerrado («cinco horas») va el aoristo, no el imperfecto."),
         ty(1, "Poné los dos verbos en pasado: uno duraba y el otro pasó.", "(Κοιμάμαι, εγώ) όταν (φτάνω, εσύ).", "Κοιμόμουν όταν έφτασες.", ["Κοιμόμουνα όταν έφτασες.", "Εγώ κοιμόμουν όταν έφτασες.", "Κοιμόμουν όταν έφτασες εσύ.", "Κοιμόμουν, όταν έφτασες."], "Repaso de la semana 21: dormir duraba, *κοιμόμουν*; llegar pasó, *έφτασες*. «Dormía cuando llegaste»."),
         fx(1, "Χθες η Άννα σηκώθηκα πολύ νωρίς.", "σηκώθηκα", "σηκώθηκε", "conjugacion", "Repaso de la semana 19: con *η Άννα* el verbo va en tercera persona: *σηκώθηκε*, con -ε."),
-        fx(1, "Όταν ήμουν παιδί, έπαιξα κάθε μέρα στην αυλή.", "έπαιξα", "έπαιζα", "aspecto", "Repaso de la semana 20: *κάθε μέρα* es lo que se repetía: imperfecto, *έπαιζα* («jugaba»), no el aoristo *έπαιξα* («jugué»)."),
-        di(1, "Όταν ήμασταν παιδιά, πηγαίναμε κάθε καλοκαίρι στο νησί.", note="Repaso de la semana 20: *ήμασταν* y *πηγαίναμε* empiezan con η; *παιδιά* y *πηγαίναμε* llevan αι, que suena «e»."),
+        fx(1, "Όταν ζούσαμε στο χωριό, φάγαμε συχνά ψάρι.", "φάγαμε", "τρώγαμε", "aspecto", "Repaso de la semana 20: *συχνά* es lo que se repetía: imperfecto, *τρώγαμε* («comíamos»), no el aoristo *φάγαμε* («comimos»)."),
+        di(1, "Όταν ήμασταν παιδιά, πηγαίναμε κάθε καλοκαίρι στο νησί.", note="Repaso de la semana 20: *ήμασταν* empieza con η y *πηγαίναμε* la lleva en la primera sílaba; *παιδιά* y *πηγαίναμε* llevan αι, que suena «e»."),
         # parte 2 — aspecto, comparativo, los tres «que» (36-50)
         ch(2, "¿Una vez o seguido?", "Από αύριο ___ στο ημερολόγιό μου κάθε βράδυ. (γράφω)", "θα γράφω", ["θα γράφω", "θα γράψω", "έγραψα"], "Repaso de la semana 22: *κάθε βράδυ* es una costumbre: tema del presente, *θα γράφω*. *θα γράψω* sería una sola vez."),
-        ch(2, "Elegí.", "Όταν ___ στην Αθήνα, θα σου τηλεφωνήσω. (φτάνω, εγώ)", "φτάσω", ["φτάσω", "θα φτάσω", "έφτασα"], "Repaso de la semana 22: después de *όταν*, el futuro va en subjuntivo y sin *θα*: *όταν φτάσω*, como «cuando llegue»."),
+        ch(2, "Elegí.", "Μόλις ___ το πλοίο, θα σου στείλω μήνυμα. (βλέπω, εγώ)", "δω", ["δω", "θα δω", "είδα"], "Repaso de la semana 22: después de *μόλις*, el futuro va en subjuntivo y sin *θα*: *μόλις δω*, como «apenas vea»."),
         ch(2, "Elegí el «que» de la comparación.", "Η Αθήνα είναι μεγαλύτερη ___ Θεσσαλονίκη.", "από τη", ["από τη", "που η", "ότι η"], "Repaso de la semana 23: «más grande que» es *από* + acusativo: *από τη Θεσσαλονίκη*."),
-        ch(2, "¿*που*, *ότι* o *να*?", "Ο ναύτης ___ μας βοήθησε ήταν από την Κρήτη.", "που", ["που", "ότι", "να"], "Repaso de la semana 24: «el marinero que nos ayudó»; el «que» pega la oración a un sustantivo: *που*."),
+        ch(2, "¿*που*, *ότι* o *να*?", "Ο οδηγός ___ μας έδειξε την Ακρόπολη μιλούσε ισπανικά.", "που", ["που", "ότι", "να"], "Repaso de la semana 24: «el guía que nos mostró la Acrópolis»; el «que» pega la oración a un sustantivo: *που*."),
         ch(2, "¿*που*, *ότι* o *να*?", "Νομίζω ___ το πλοίο θα αργήσει.", "ότι", ["ότι", "που", "να"], "Repaso de la semana 24: después de *νομίζω* viene lo que creés: *ότι*. *να* no puede ir delante de *θα*."),
         li(2, "καλύτερος", ["καλύτερος", "καλύτερα", "χειρότερος"], "Repaso de la semana 23: *καλύτερος*, «mejor», el comparativo irregular de *καλός*. *χειρότερος* es «peor»."),
         cz(2, "Completá con el comparativo.", "Αυτό το ξενοδοχείο είναι ___ από το άλλο. (καλός)", "καλύτερο", ["πιο καλό"], "Repaso de la semana 23: *καλός* → *καλύτερος*; con *το ξενοδοχείο*, neutro: *καλύτερο*."),
         cz(2, "Completá: es una sola vez, mañana.", "Αύριο θα ___ νωρίς. (σηκώνομαι, εγώ)", "σηκωθώ", note="Repaso de la semana 22: una sola vez, tema del aoristo: *θα σηκωθώ*. Para «todos los días» sería *θα σηκώνομαι*."),
         cz(2, "Completá con *που*, *ότι* o *να*.", "Θέλω ___ δω το ηλιοβασίλεμα από την ακτή.", "να", note="Repaso de la semana 24: lo que se quiere va con *να*: *θέλω να δω*. Como «quiero ver», pero el griego no tiene infinitivo."),
-        tr(2, "Naxos es más grande que Paros.", "Η Νάξος είναι πιο μεγάλη από την Πάρο.", ["Η Νάξος είναι μεγαλύτερη από την Πάρο."], "Repaso de la semana 23: *πιο μεγάλη* o *μεγαλύτερη*, y el «que» es *από* + acusativo: *από την Πάρο*. Las islas en -ος son femeninas."),
+        tr(2, "Paros es más chica que Naxos.", "Η Πάρος είναι πιο μικρή από τη Νάξο.", ["Η Πάρος είναι μικρότερη από τη Νάξο."], "Repaso de la semana 23: *πιο μικρή* o *μικρότερη*, y el «que» es *από* + acusativo: *από τη Νάξο*. Las islas en -ος son femeninas."),
         tr(2, "Cuando termine, te voy a llamar por teléfono.", "Όταν τελειώσω, θα σου τηλεφωνήσω.", ["Θα σου τηλεφωνήσω όταν τελειώσω.", "Μόλις τελειώσω, θα σου τηλεφωνήσω.", "Όταν τελειώσω, θα σε πάρω τηλέφωνο.", "Όταν τελειώσω, εγώ θα σου τηλεφωνήσω."], "Repaso de la semana 22: *όταν τελειώσω*, sin *θα*; el *θα* va en la principal: *θα σου τηλεφωνήσω*."),
         tr(2, "Sé que el barco sale a las ocho.", "Ξέρω ότι το πλοίο φεύγει στις οκτώ.", ["Ξέρω πως το πλοίο φεύγει στις οκτώ.", "Ξέρω ότι το πλοίο φεύγει στις οκτώ η ώρα.", "Εγώ ξέρω ότι το πλοίο φεύγει στις οκτώ."], "Repaso de la semana 24: lo que se sabe va con *ότι* (o *πως*): *ξέρω ότι…*"),
         ty(2, "Pasá a una costumbre: cambiá *αύριο* por *κάθε μέρα* y el verbo al tema del presente.", "Αύριο θα γράψω στη Μαρία.", "Κάθε μέρα θα γράφω στη Μαρία.", ["Θα γράφω στη Μαρία κάθε μέρα.", "Θα γράφω κάθε μέρα στη Μαρία."], "Repaso de la semana 22: una vez, *θα γράψω*; todos los días, *θα γράφω*. El castellano dice «voy a escribir» en los dos casos."),
@@ -367,7 +367,7 @@ WEEK = {
 
 Δέκα χρόνια αργότερα ήρθε ο γιος του, ο Ξέρξης, με έναν στρατό πολύ μεγαλύτερο. Στις Θερμοπύλες, ένα στενό ανάμεσα στο βουνό και στη θάλασσα, τον περίμενε ο Λεωνίδας, ο βασιλιάς της Σπάρτης, με τριακόσιους Σπαρτιάτες και άλλους συμμάχους. Άντεξαν δύο μέρες. Μετά ένας ντόπιος, ο Εφιάλτης, έδειξε στους Πέρσες έναν δρόμο πάνω στο βουνό, και την τρίτη μέρα ο Λεωνίδας πέθανε εκεί με τους στρατιώτες του.
 
-Οι Πέρσες μπήκαν στην Αθήνα και την κατέστρεψαν, αλλά η πόλη ήταν άδεια: οι Αθηναίοι βρίσκονταν ήδη στα πλοία. Ο Θεμιστοκλής είχε ένα σχέδιο: στο στενό της Σαλαμίνας ο μεγάλος στόλος του εχθρού δεν είχε χώρο. Οι Έλληνες νίκησαν στη ναυμαχία, και ο Ξέρξης, που την έβλεπε από τη στεριά, γύρισε στην Ασία. Το 479 οι Έλληνες νίκησαν και στις Πλαταιές.
+Οι Πέρσες μπήκαν στην Αθήνα και την κατέστρεψαν, αλλά η πόλη ήταν σχεδόν άδεια: οι Αθηναίοι βρίσκονταν στα πλοία και στα νησιά. Ο Θεμιστοκλής είχε ένα σχέδιο: στο στενό της Σαλαμίνας ο μεγάλος στόλος του εχθρού δεν είχε χώρο. Οι Έλληνες νίκησαν στη ναυμαχία, και ο Ξέρξης, που την έβλεπε από τη στεριά, γύρισε στην Ασία. Το 479 οι Έλληνες νίκησαν και στις Πλαταιές.
 
 Όλα αυτά τα ξέρουμε από τον Ηρόδοτο. Έγραψε, όπως λέει ο ίδιος, επειδή δεν ήθελε να ξεχάσει ο κόσμος τα μεγάλα έργα των Ελλήνων και των βαρβάρων.
 """,
@@ -380,6 +380,7 @@ WEEK = {
                 "θερμοπύλες": "las Termópilas («las puertas calientes»)",
                 "τριακόσιους": "trescientos",
                 "ντόπιος": "lugareño, uno de la zona",
+                "σχεδόν": "casi",
                 "άδεια": "vacía",
                 "θεμιστοκλής": "Temístocles",
                 "χώρο": "lugar, espacio (ο χώρος)",
@@ -389,7 +390,7 @@ WEEK = {
             },
             "questions": [
                 ["¿Por qué pudieron los persas pasar las Termópilas?", ["Porque alguien de la zona les mostró un camino por la montaña", "Porque los espartanos se fueron a Atenas", "Porque llegaron con barcos por el mar"], "Porque alguien de la zona les mostró un camino por la montaña"],
-                ["¿Qué encontraron los persas cuando entraron en Atenas?", ["Una ciudad vacía", "Un ejército más grande que el de ellos", "La flota griega en el puerto"], "Una ciudad vacía"],
+                ["¿Qué encontraron los persas cuando entraron en Atenas?", ["Una ciudad casi vacía", "Un ejército más grande que el de ellos", "La flota griega en el puerto"], "Una ciudad casi vacía"],
                 ["Según el texto, ¿para qué servía pelear en el estrecho de Salamina?", ["Ahí la flota grande del enemigo no tenía lugar", "Ahí el mar era más tranquilo", "Desde ahí se veía mejor al enemigo"], "Ahí la flota grande del enemigo no tenía lugar"],
             ],
             "vf": [

@@ -126,7 +126,7 @@ WEEK = {
                     ["αυτός, αυτή", "ερχόταν", "σηκωνόταν", "κοιμόταν", "venía…"],
                     ["εμείς", "ερχόμασταν", "σηκωνόμασταν", "κοιμόμασταν", "veníamos…"],
                     ["εσείς", "ερχόσασταν", "σηκωνόσασταν", "κοιμόσασταν", "venían (ustedes)…"],
-                    ["αυτοί", "έρχονταν", "σηκώνονταν", "κοιμόνταν", "venían (ellos)…"],
+                    ["αυτοί", "έρχονταν", "σηκώνονταν", "κοιμούνταν / κοιμόνταν", "venían (ellos)…"],
                 ]},
                 "ex": [
                     ["Ο παππούς *καθόταν* στην αυλή κάθε βράδυ.", "El abuelo se sentaba en el patio todas las noches."],
@@ -135,13 +135,13 @@ WEEK = {
                     ["Οι φίλοι μου *έρχονταν* στο σπίτι κάθε Σάββατο.", "Mis amigos venían a casa todos los sábados."],
                     ["Δεν *θυμόσουν* ποτέ τα γενέθλιά μου!", "¡Nunca te acordabas de mi cumpleaños!"],
                 ],
-                "warn": "No confundas con el aoristo de la semana 19: *σηκώθηκα* es «me levanté» (una vez); *σηκωνόμουν* es «me levantaba». Y en «ellos» el acento va más atrás: *έρχονταν, σηκώνονταν*.",
+                "warn": "No confundas con el aoristo de la semana 19: *σηκώθηκα* es «me levanté» (una vez); *σηκωνόμουν* es «me levantaba». Y en «ellos», en los en -ομαι, el acento va más atrás: *έρχονταν, σηκώνονταν*.",
                 "tip": "Si dudás, pensá en *ήμουν*: *ήμουν* → *ερχόμουν*, *ήσουν* → *ερχόσουν*, *ήταν* → *ερχόταν*, *ήμασταν* → *ερχόμασταν*. Es la misma música.",
                 "more": ["Coloquialmente se oyen formas más largas: *ερχόμουνα, ερχόσουνα, ερχότανε*, y en «ellos», *ερχόντουσαν*. Son las mismas."],
                 "q": [
                     q("«Me levantaba» es…", "σηκωνόμουν", ["σηκωνόμουν", "σηκώθηκα", "σηκώνομαι"]),
                     q("¿Quién *καθόταν*?", "él o ella", ["él o ella", "yo", "ellos"]),
-                    q("«Dormíamos» es…", "κοιμόμασταν", ["κοιμόμασταν", "κοιμόμαστε", "κοιμόσασταν"]),
+                    q("«Dormíamos» es…", "κοιμόμασταν", ["κοιμόμασταν", "κοιμηθήκαμε", "κοιμόσασταν"]),
                 ],
             },
             {
@@ -257,7 +257,7 @@ WEEK = {
         ch(0, "Elegí el imperfecto: lo que hacían todos los domingos.", "Κάθε Κυριακή ___ στη γιαγιά. (πάω, εμείς)", "πηγαίναμε", ["πηγαίναμε", "πήγαμε", "πάμε"], "«Íbamos»: *πάω* usa su forma larga, *πηγαίνω* → *πήγαινα, πηγαίναμε*. *πήγαμε* es «fuimos»."),
         cz(0, IMP, "Τότε ο πατέρας μου ___ σε μια τράπεζα. (δουλεύω)", "δούλευε", note="«Él»: *δούλευε*. Como en castellano, lo que duraba va en imperfecto: «trabajaba»."),
         cz(0, IMP, "Κάθε απόγευμα τα παιδιά ___ μπάλα στην αυλή. (παίζω)", "έπαιζαν", ["παίζανε", "παίζαν"], "*παίζω* → *έπαιζα*; «ellos»: *έπαιζαν*, con el aumento que lleva el acento."),
-        cz(0, IMP, "Όταν ήμασταν μικροί, ___ στο χωριό. (μένω, εμείς)", "μέναμε", note="*μένω* → *έμενα*; en «nosotros» hay tres sílabas y el aumento se cae: *μέναμε*."),
+        cz(0, IMP, "Όταν ήμασταν μικροί, ___ στο χωριό. (μένω, εμείς)", "μέναμε", ["μένανε"], "*μένω* → *έμενα*; en «nosotros» hay tres sílabas y el aumento se cae: *μέναμε*."),
         cz(0, IMP, "Η γιαγιά μου ___ πάντα ένα παραμύθι το βράδυ. (λέω)", "έλεγε", note="*λέω* mete una γ: *έλεγα*; «ella»: *έλεγε*. El aoristo era *είπε*, «dijo»."),
         cz(0, IMP, "Το καλοκαίρι ___ ψάρι κάθε μέρα. (τρώω, εμείς)", "τρώγαμε", note="*τρώω* → *έτρωγα*, con γ; «nosotros»: *τρώγαμε*, sin aumento. *φάγαμε* sería «comimos»."),
         cz(0, IMP, "Τότε δεν ___ ελληνικά. (ξέρω, εγώ)", "ήξερα", note="*ξέρω* lleva el aumento con η: *ήξερα*, sabía. Igual que *θέλω* → *ήθελα*."),
@@ -359,6 +359,8 @@ WEEK = {
 Τώρα ο παππούς δεν ψαρεύει πια, και το σχολείο έκλεισε: στο χωριό δεν μένουν πια παιδιά. Η αυλή είναι άδεια. Το δέντρο, όμως, είναι ακόμα εκεί. Κάθε Αύγουστο γυρίζω και κάθομαι λίγο στη σκιά του.""",
             "gloss": {
                 "περνούσα": "pasaba (περνάω: pasar)",
+                "ξυπνούσε": "se despertaba (ξυπνάω)",
+                "χωριού": "del pueblo (το χωριό)",
                 "βάρκα": "bote, barca",
                 "ελεύθερα": "libremente, sueltos",
                 "βαριόμασταν": "nos aburríamos (βαριέμαι)",

@@ -186,7 +186,7 @@ WEEK = {
                 "warn": "*βγήκα* (salí) y *βρήκα* (encontré) se distinguen por una letra, γ o ρ. Y ojo con «salir»: *βγαίνω* es salir de un lugar o salir a pasear (*βγαίνω από το σπίτι*, *βγαίνω με φίλους*); *φεύγω* es irse (*φεύγω για την Κρήτη*).",
                 "tip": "Los temas cortos *βγω, μπω, βρω* van como *δω* y *πω*: *βγω, βγεις, βγει, βγούμε, βγείτε, βγουν*. Y fijate en las preposiciones: se entra y se sube *σε* (*μπαίνω στο σπίτι*, *ανεβαίνω στο λεωφορείο*); se sale y se baja *από* (*βγαίνω από το σπίτι*, *κατεβαίνω από το λεωφορείο*).",
                 "more": [
-                    "*ανεβαίνω* y *κατεβαίνω* son el mismo verbo con dos comienzos: *ανα-* (arriba) y *κατα-* (abajo). El castellano los tiene en «catarata», el agua que baja, y en «acróbata», el que anda en puntas de pie.",
+                    "*ανεβαίνω* y *κατεβαίνω* son el mismo verbo con dos comienzos: *ανα-* (arriba) y *κατα-* (abajo). El castellano los tiene en «ánodo» y «cátodo», el camino de subida y el de bajada; y el verbo de base, que es «andar», está en «acróbata», el que anda en puntas de pie.",
                     "*έμαθα* es «aprendí» y también «me enteré»: *Το έμαθες;* (¿te enteraste?).",
                 ],
                 "q": [
@@ -214,7 +214,7 @@ WEEK = {
                     ["Τι *κρατάς*; – Τα κλειδιά σου.", "¿Qué tenés en la mano? – Tus llaves."],
                 ],
                 "warn": "«Buscar a alguien» y «olvidarse de algo» no llevan preposición en griego: *ψάχνω τον Νίκο*, *ξέχασα τα κλειδιά*. Y hay dos «conocer»: *τον ξέρω* es «lo conozco» (ya sé quién es); *τον γνώρισα* es «lo conocí» (ese día lo vi por primera vez).",
-                "tip": "De *γνωρίζω* vienen «diagnóstico» y «agnóstico»; de *κόσμος*, «cosmos» y «cosmopolita»; de *αρχή* (principio), «arcaico» y «arqueología»; de *πρώτος*, «protagonista»; de *αριθμός*, «aritmética». Y *φιλόσοφος* es *φίλος* + *σοφός*: el amigo de la sabiduría.",
+                "tip": "De la raíz de *γνωρίζω* vienen «diagnóstico» y «agnóstico»; de *κόσμος*, «cosmos» y «cosmopolita»; de *αρχή* (principio), «arcaico» y «arqueología»; de *πρώτος*, «protagonista»; de *αριθμός*, «aritmética». Y *φιλόσοφος* es *φίλος* + *σοφός*: el amigo de la sabiduría.",
                 "more": [
                     "*ο κόσμος* es «el mundo» y también «la gente»: *Στην αγορά έχει πολύ κόσμο* (en el mercado hay mucha gente).",
                     "*ξεχνάω να* + tema es «olvidarse de» hacer algo: *Ξέχασα να πάρω ψωμί* (me olvidé de comprar pan).",
@@ -331,7 +331,7 @@ WEEK = {
 
 Ο Θαλής κοίταξε τον κόσμο και έκανε μια ερώτηση: από πού έρχονται όλα τα πράγματα; Ποια είναι η αρχή; Την απάντηση δεν την έψαξε στους θεούς: την έψαξε μέσα στον κόσμο. Και είπε: η αρχή είναι το νερό. Ο Θαλής δεν έγραψε βιβλία, ή δεν τα βρήκαμε ποτέ. Την ιδέα του την ξέρουμε από τον Αριστοτέλη.
 
-Ο Ηρόδοτος γράφει ότι το 585 π.Χ. οι Λυδοί και οι Μήδοι είχαν πόλεμο. Ξαφνικά η μέρα έγινε νύχτα. Οι στρατιώτες κοίταξαν τον ουρανό, άφησαν τα όπλα και έκαναν ειρήνη. Λέει ότι ο Θαλής το είπε πριν. Σήμερα πολλοί δεν το πιστεύουν.
+Ο Ηρόδοτος γράφει ότι οι Λυδοί και οι Μήδοι είχαν πόλεμο. Ξαφνικά η μέρα έγινε νύχτα (οι αστρονόμοι λένε ότι ήταν το 585 π.Χ.). Οι στρατιώτες κοίταξαν τον ουρανό, άφησαν τα όπλα και έκαναν ειρήνη. Λέει ότι ο Θαλής το είπε πριν. Σήμερα πολλοί δεν το πιστεύουν.
 
 Ο Πλάτων γράφει μια ιστορία, ίσως όχι αληθινή. Ένα βράδυ ο Θαλής περπατάει και κοιτάζει τα αστέρια. Δεν βλέπει ένα πηγάδι και πέφτει μέσα. Μια γυναίκα τον βλέπει και γελάει: θέλει να καταλάβει τον ουρανό και δεν βλέπει τα πόδια του! Ο Πλάτων λέει ότι ο κόσμος γελάει έτσι με όλους τους φιλοσόφους.
 """,
@@ -344,7 +344,7 @@ WEEK = {
                 "στρατιώτες": "soldados", "ουρανό": "cielo (ο ουρανός)", "όπλα": "armas",
                 "ειρήνη": "paz", "πιστεύουν": "creen", "ιστορία": "historia", "αληθινή": "verdadera",
                 "αστέρια": "estrellas", "πηγάδι": "pozo", "πέφτει": "se cae", "γελάει": "se ríe",
-                "έτσι": "así", "όλους": "todos",
+                "έτσι": "así", "όλους": "todos", "αστρονόμοι": "astrónomos",
             },
             "questions": [
                 ["¿Dónde buscó Tales la respuesta a su pregunta?", ["dentro del mundo", "en los dioses", "en los libros de Aristóteles"], "dentro del mundo"],

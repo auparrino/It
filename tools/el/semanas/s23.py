@@ -165,7 +165,7 @@ WEEK = {
                     ["Πρέπει να κοιμάσαι *περισσότερο*.", "Tenés que dormir más."],
                 ],
                 "warn": "El adverbio no concuerda con nadie: *Η Μαρία οδηγεί γρήγορα*, no *γρήγορη*. Y ojo con «mejor»: si es adjetivo, concuerda (*ο καλύτερος γιατρός*); si dice cómo se hace algo, es *καλύτερα* y no cambia (*μιλάει καλύτερα*).",
-                "tip": "El adverbio es igual al neutro plural del adjetivo (*γρήγορα αυτοκίνητα*, autos rápidos), y guarda el acento del adjetivo: *ήσυχος* → *ήσυχα*, *εύκολος* → *εύκολα*. Para «mal» se usa sobre todo *άσχημα*, de *άσχημος*: *αισθάνομαι άσχημα*.",
+                "tip": "En los adjetivos en *-ος*, el adverbio es igual al neutro plural (*γρήγορα αυτοκίνητα*, autos rápidos), y guarda el acento del adjetivo: *ήσυχος* → *ήσυχα*, *εύκολος* → *εύκολα*. Para «mal» se usa sobre todo *άσχημα*, de *άσχημος*: *αισθάνομαι άσχημα*.",
                 "more": [
                     "Con *εύκολος* y *δύσκολος* tenés dos prefijos que el castellano heredó: *ευ-* (bien: eufonía, euforia) y *δυσ-* (mal: dislexia, disfunción).",
                     "También vas a oír *πιο πολύ* y *πιο λίγο*, que valen lo mismo que *περισσότερο* y *λιγότερο*.",
@@ -178,7 +178,7 @@ WEEK = {
             },
             {
                 "h": "Πολύς, πολλή, πολύ",
-                "r": "*πολύ* ya lo usás desde la primera semana (*ευχαριστώ πολύ*). Pero «mucho» también es adjetivo y concuerda: «mucha gente», «muchos amigos». Tiene dos raíces: con **una λ y υ** en el masculino y el neutro singular (*πολύς, πολύ*), y con **dos λ** en todo lo demás (*πολλή, πολλοί, πολλές, πολλά*).",
+                "r": "*πολύ* ya lo usás desde la primera semana (*ευχαριστώ πολύ*). Pero «mucho» también es adjetivo y concuerda: «mucha gente», «muchos amigos». Tiene dos raíces: con **una λ y υ** en el nominativo y el acusativo singular del masculino y el neutro (*πολύς, πολύ*), y con **dos λ** en todo lo demás (*πολλή, πολλοί, πολλές, πολλά*).",
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["nominativo singular", "πολύς", "πολλή", "πολύ"],
                     ["acusativo singular", "πολύ", "πολλή", "πολύ"],
@@ -218,7 +218,7 @@ WEEK = {
                     ["Το σπίτι είναι *όπως* ήταν πριν από είκοσι χρόνια.", "La casa está como estaba hace veinte años."],
                     ["Η κόρη μου *μοιάζει με* τη γιαγιά της.", "Mi hija se parece a su abuela."],
                 ],
-                "warn": "Ninguno de los dos es *πώς*. *πώς*, con acento, es el «¿cómo?» de la pregunta (*πώς σε λένε;*). El «como» que compara es *σαν* u *όπως*. Y delante de un verbo no va *σαν*: «como dijiste» es *όπως είπες*.",
+                "warn": "Ninguno de los dos es *πώς*. *πώς*, con acento, es el «¿cómo?» de la pregunta (*πώς σε λένε;*). El «como» que compara es *σαν* u *όπως*. Y «como dijiste» no se dice con *σαν*: es *όπως είπες*.",
                 "tip": "Una regla que casi no falla: si en castellano podés decir «igual que un…», es *σαν*; si podés decir «tal como…», es *όπως*.",
                 "more": [
                     "Con *μοιάζω* vas a oír también *σε*: *μοιάζει στον πατέρα του*. Y «se parecen» es *μοιάζουν*: *Τα δύο αδέλφια μοιάζουν πολύ.*",
@@ -247,7 +247,7 @@ WEEK = {
                     ["Φάε *όσο* θέλεις.", "Comé cuanto quieras."],
                     ["Πού πας *τέτοια* ώρα;", "¿A dónde vas a esta hora?"],
                 ],
-                "warn": "Después de *όσο* no va el acusativo de *από*: va el nominativo, porque es otro sujeto. *πιο ψηλός από τον Πέτρο*, pero *τόσο ψηλός όσο ο Πέτρος*. Y no confundas *τόσο* (cuánto: «tanto») con *τέτοιο* (de qué clase: «así»): *τόσα προβλήματα* son tantos problemas; *τέτοια προβλήματα*, problemas como esos.",
+                "warn": "Después de *όσο* no va el acusativo de *από*: va el caso que pide la frase, y en «tan alto como Petros» Petros es sujeto («como es Petros»), así que va en nominativo. *πιο ψηλός από τον Πέτρο*, pero *τόσο ψηλός όσο ο Πέτρος*. Y no confundas *τόσο* (cantidad: «tanto») con *τέτοιο* (de qué clase: «así»): *τόσα προβλήματα* son tantos problemas; *τέτοια προβλήματα*, problemas como esos.",
                 "tip": "«Un día así», «una casa así»: en castellano el «así» va atrás; en griego *τέτοιος* va adelante, entre el artículo y el sustantivo: *μια τέτοια μέρα*, *ένα τέτοιο σπίτι*. Y para salir del paso, *κάτι τέτοιο*: «algo así».",
                 "more": [
                     "*τόσο… όσο* se usa sobre todo con *δεν*: *δεν είναι τόσο δύσκολο όσο φαίνεται*, «no es tan difícil como parece».",
@@ -296,7 +296,7 @@ WEEK = {
         ("Comparar dos cosas o dos personas: más, menos, mejor, peor que", [9, 14, 15, 16]),
         ("Decir cuál es el más grande, el mejor o el más barato de un grupo", [28, 33, 36, 37]),
         ("Decir cómo se hace algo (rápido, mejor) y usar «mucho» con la forma que corresponde", [29, 30, 31, 34, 35]),
-        ("Decir que algo es como otra cosa, tan… como otra, o «así»", [44, 46, 47, 48]),
+        ("Decir que algo es como otra cosa, tan… como otra, o «así»", [44, 45, 47, 48]),
     ],
     "items": [
         # parte 0 — el comparativo (1-20)
@@ -338,7 +338,7 @@ WEEK = {
         tr(1, "Tenemos muchos problemas.", "Έχουμε πολλά προβλήματα.", ["Εμείς έχουμε πολλά προβλήματα."], "«El problema» es masculino en castellano; *το πρόβλημα* es neutro y su plural es *τα προβλήματα*: *πολλά προβλήματα*."),
         tr(1, "Yorgos es el más alto de la familia.", "Ο Γιώργος είναι ο πιο ψηλός της οικογένειας.", ["Ο Γιώργος είναι ο ψηλότερος της οικογένειας.", "Ο Γιώργος είναι ο πιο ψηλός στην οικογένεια.", "Ο Γιώργος είναι ο ψηλότερος στην οικογένεια."], "*ο πιο ψηλός*, con el artículo; y «de la familia» en genitivo (*της οικογένειας*) o con *σε*."),
         ty(1, "Pasá al superlativo: «el más barato de la ciudad».", "Αυτό το εστιατόριο είναι φτηνό.", "Αυτό το εστιατόριο είναι το πιο φτηνό της πόλης.", ["Αυτό το εστιατόριο είναι το φτηνότερο της πόλης.", "Αυτό το εστιατόριο είναι το πιο φτηνό στην πόλη.", "Αυτό το εστιατόριο είναι το φτηνότερο στην πόλη."], "*το εστιατόριο* es neutro: *το πιο φτηνό* o *το φτηνότερο*. «De la ciudad»: *της πόλης*."),
-        fx(1, "Η Αθήνα είναι η πόλη πιο μεγάλη της Ελλάδας.", "η πόλη πιο μεγάλη", "η πιο μεγάλη πόλη", "orden", "En castellano el sustantivo va en el medio («la ciudad más grande»); en griego va al final: *η πιο μεγάλη πόλη*.", ["Η Αθήνα είναι η μεγαλύτερη πόλη της Ελλάδας."]),
+        fx(1, "Η Αθήνα είναι η πόλη πιο μεγάλη της Ελλάδας.", "η πόλη πιο μεγάλη", "η πιο μεγάλη πόλη", "orden", "En castellano el sustantivo va en el medio («la ciudad más grande»); en griego va al final: *η πιο μεγάλη πόλη*.", ["Η Αθήνα είναι η μεγαλύτερη πόλη της Ελλάδας.", "Η Αθήνα είναι η πόλη η πιο μεγάλη της Ελλάδας."]),
         di(1, "Πολλοί άνθρωποι δουλεύουν πολύ.", note="Suenan igual: *πολλοί* (muchos, con *άνθρωποι*) lleva dos λ y οι; *πολύ* (mucho, adverbio) lleva una λ y υ."),
         # parte 2 — como, tan… como, tal (40-50)
         ch(2, "Elegí el «como» que va.", "Ο Πέτρος τρώει ___ παιδί.", "σαν", ["σαν", "όπως", "πώς"], "Delante de un sustantivo, «como» es *σαν*: *σαν παιδί*. *πώς* es el «¿cómo?» de la pregunta."),
