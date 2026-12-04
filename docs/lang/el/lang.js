@@ -5,8 +5,8 @@
  * de guardado, dónde están los datos y todos los textos de la interfaz que
  * dependen de la lengua.  rules.js (LANG.rules) le agrega lo suyo después.
  * Lo que se ve está en griego y en castellano rioplatense, con las islas
- * del Egeo de fondo (el tema: theme.css).  El curso arranca con la primera
- * temporada (13 semanas, de A1 a A2) y el paquete todavía no trae todos los
+ * del Egeo de fondo (el tema: theme.css).  El curso trae las
+ * temporadas que estén escritas (tools/el/curso.py) y el paquete todavía no trae todos los
  * módulos (Boot.LANGS.el dice qué archivos le faltan).
  *
  * Lo propio del griego: otro alfabeto.  Los botones que hay que entender
@@ -232,8 +232,8 @@
       // The first season is there, not every module yet: the first start
       // says what a week brings (inicio.js) and gives no date for C1.
       partial: {
-        pace: "Por ahora está la primera temporada: 13 semanas, del alfabeto al nivel A2. Con 20 minutos, 5 días por semana, la terminás en tres meses. El resto del camino hasta C1 está en construcción.",
-        path: "las 13 semanas de la primera temporada, del alfabeto a A2 (el resto, en construcción); cada semana trae sus palabras, sus misiones y más práctica.",
+        pace: "Por ahora están las dos primeras temporadas: 26 semanas, del alfabeto al nivel B1. Con 20 minutos, 5 días por semana, son seis meses. Las temporadas 3 y 4 (hasta C1) se están escribiendo.",
+        path: "las 26 semanas de las dos primeras temporadas, del alfabeto a B1 (el resto, en construcción); cada semana trae sus palabras, sus misiones y más práctica.",
         weekSteps: "<li>📖 desde la semana 3, una lectura: historia, filosofía, política</li><li>☕ el διάλειμμα (el recreo) y el repaso</li>"
       }
     }

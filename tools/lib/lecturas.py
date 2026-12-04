@@ -121,6 +121,10 @@ def clean_text(text):
     return "\n\n".join(p for p in pars if p)
 
 
+# abbreviations every text may use (the lesson of week 12 explains π.Χ.)
+ABREV = {"π.χ", "μ.χ"}
+
+
 def tokens(text):
     return [t for p in text.split("\n") for t in p.split()]
 
@@ -279,6 +283,8 @@ def check(cfg, r, rid, week, lex, errs, warns):
         b0, c0 = bare(t), core(t)
         if fold(b0) in glossed or fold(c0) in glossed:
             continue
+        if fold(b0).rstrip(".") in ABREV:
+            continue                                   # π.Χ., μ.Χ.: abbreviations
         if cfg.caps_are_names and shown[:1].isupper() and not opens:
             continue                                   # a proper name
         for part in b0.split("'"):

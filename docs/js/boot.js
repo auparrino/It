@@ -42,7 +42,7 @@
                     "variaciones_data.js", "escritos_data.js", "desglose_data.js", "biblioteca_data.js", "radio_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json"] },
-    // El griego moderno: la primera temporada (13 semanas, del alfabeto a A2).
+    // El griego moderno: las temporadas que ya están escritas (tools/el/curso.py).
     el: { name: "Ελληνικά", flag: "🇬🇷", brand: "Δρόμος C1", storage: "dromosc1",
           blurb: "Griego moderno desde el alfabeto, con el blanco de cal y el azul de las islas del Egeo.",
           themeColor: { light: "#a9d8ee", dark: "#0c2238" }, bg: "#fbfcfd",

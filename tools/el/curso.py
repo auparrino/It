@@ -7,8 +7,8 @@ funciones chicas de base.py (q, ch, cz, tr, li, ty, fx, di), que devuelven
 dicts con el esquema del curso.  El temario, con sus fuentes, está en
 TEMARIO.md.
 
-Por ahora está la primera temporada (13 semanas, del alfabeto a A2); las
-otras tres están planeadas en el temario.
+Cuatro temporadas de 13 semanas (TEMARIO.md).  build_course.py publica solo
+las que ya tienen semanas escritas.
 """
 import importlib
 import os
@@ -21,6 +21,15 @@ SEASONS = [
      "blurb": "El puerto: leer y escribir el alfabeto, saludar, presentarte, nombrar cosas con su artículo, "
               "pedir en el café, moverte por la ciudad, decir la hora, hablar de tu familia y de tu día, "
               "hacer planes y contar lo que hiciste ayer."},
+    {"n": 2, "name": "Το πέλαγος", "weeks": [14, 26], "level": "A2 → B1",
+     "blurb": "Mar abierto: los pronombres, el genitivo, el imperativo, el imperfecto, el futuro que dura, "
+              "comparar y unir frases; leer a Tales, Solón, Sócrates, Heráclito y la Atenas de Clístenes."},
+    {"n": 3, "name": "Τα νησιά", "weeks": [27, 39], "level": "B1 → B2",
+     "blurb": "Las islas: el perfecto, la voz pasiva, el condicional, el estilo indirecto, los conectores "
+              "de un texto; leer de Pericles, de la Grecia moderna y de política de hoy."},
+    {"n": 4, "name": "Η κορυφή", "weeks": [40, 52], "level": "B2 → C1",
+     "blurb": "La cumbre: registros, prensa, economía, cartas formales, modismos y Kaváfis; "
+              "textos largos de historia, filosofía y política."},
 ]
 SEASON = SEASONS[0]
 

@@ -133,7 +133,7 @@ def build():
             "vocab": [list(v) for v in w.get("vocab", [])],
         })
     early(weeks, items)
-    course = {"title": "Δρόμος — griego moderno", "lang": "el", "seasons": curso.SEASONS,
+    course = {"title": "Δρόμος — griego moderno", "lang": "el", "seasons": [s for s in curso.SEASONS if any(s["weeks"][0] <= w["week"] <= s["weeks"][1] for w in curso.WEEKS)],
               "weeks": weeks, "items": items, "challenges": [], "sources": []}
     # los nombres que se escriben sin haberse enseñado (tools/lib/test_vocab_norma.py los lee de acá)
     course["names"] = list(curso.NOMBRES)
