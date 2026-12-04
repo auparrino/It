@@ -278,7 +278,7 @@ WEEK = {
         ["συμβάλλω", "contribuir", "Οι μετανάστες συμβάλλουν στην οικονομία της χώρας."],
     ],
     "can": [
-        ("Escribir en registro formal y de prensa: preposiciones cultas, ο οποίος, la pasiva de los carteles y las cifras", [1, 3, 7, 9, 10, 14, 16]),
+        ("Escribir en registro formal: preposiciones cultas, ο οποίος, la pasiva de los carteles y las cifras", [1, 3, 7, 9, 10, 14, 16]),
         ("Argumentar, conceder y suponer, con los conectores de un ensayo", [19, 20, 21, 29, 30, 31]),
         ("Elegir el registro: frases hechas y partículas en la charla, lo neutro en el texto formal", [22, 23, 24, 26, 27]),
         ("Leer lo literario, resumir, mediar y entender las consignas del examen", [35, 37, 41, 42, 43, 47]),

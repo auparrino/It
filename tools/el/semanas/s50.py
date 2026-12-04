@@ -539,7 +539,7 @@ WEEK = {
 
 WEEK["can"] = [
     ("Escribir una περίληψη: presentar el texto, su tesis y su conclusión, y achicarlo con mis palabras", [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]),
-    ("Pasar del estilo verbal al nominal y al revés", [16, 17, 19, 20, 21, 22, 23]),
+    ("Pasar del estilo verbal al nominal y al revés", [16, 19, 20, 21, 22, 23]),
     ("Contar en griego lo que dice un texto en castellano y definir un concepto", [24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]),
     ("Presentar un tema en público y escribir las actas de una reunión", [35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]),
 ]
