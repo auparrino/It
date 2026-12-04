@@ -284,8 +284,7 @@ WEEK = {
         ty(1, "Contá lo que dice Petros. Empezá con *Ο Πέτρος λέει ότι…*", "Ο Πέτρος: «Είμαι κουρασμένος.»", "Ο Πέτρος λέει ότι είναι κουρασμένος.", ["Ο Πέτρος λέει πως είναι κουρασμένος."], "Detrás de *λέει ότι* el verbo pasa a «él»: *είμαι* → *είναι*. Nada más cambia."),
         ty(1, "Meté la pregunta adentro de la oración. Empezá con *Δεν ξέρω…*", "Πού είναι τα γυαλιά μου;", "Δεν ξέρω πού είναι τα γυαλιά μου.", ["Δεν ξέρω πού είναι τα γυαλιά μου;", "Εγώ δεν ξέρω πού είναι τα γυαλιά μου."], "La palabra que pregunta se queda igual, con su acento (*πού*), y el orden no cambia."),
         fx(1, "Θέλω ότι πας στον γιατρό σήμερα.", "ότι", "να", "conector", "Lo que se quiere va con *να*: *θέλω να πας*. *ότι* es para lo que se sabe, se dice o se cree."),
-        di(1, "Νομίζω ότι έχεις δίκιο.", note="*ότι* es una sola palabra, sin coma. *δίκιο* con dos ι distintas: δί-κιο."),
-        di(1, "Δεν ξέρω αν είναι αλήθεια.", note="*αλήθεια* se escribe con η y con ει: α-λή-θει-α."),
+        di(1, "Νομίζω ότι έχεις δίκιο.", note="*ότι* es una sola palabra, sin coma. *δίκιο* se escribe con ι las dos veces."),
         # parte 2 — επειδή, γι' αυτό, ό,τι, όποιος, όπου (39-50)
         ch(2, "¿Causa o consecuencia?", "Ήμουν άρρωστος, ___ δεν ήρθα.", "γι' αυτό", ["γι' αυτό", "επειδή", "ότι"], "No venir es la consecuencia de estar enfermo: *γι' αυτό*, «por eso». *επειδή* presentaría la causa."),
         ch(2, "¿Cómo empieza? «Como llovía, nos quedamos en casa.»", "___ έβρεχε, μείναμε στο σπίτι.", "Επειδή", ["Επειδή", "Όπως", "Γι' αυτό"], "El «como» de causa es *επειδή*. *όπως* compara («tal como») y *γι' αυτό* presenta la consecuencia."),
@@ -315,6 +314,8 @@ WEEK = {
             "gloss": {
                 "ηράκλειτος": "Heráclito",
                 "γύρω": "alrededor de, hacia",
+                "π.χ": "antes de Cristo (προ Χριστού)",
+                "ό,τι": "lo que, todo lo que",
                 "χάθηκε": "se perdió",
                 "σκοτεινό": "oscuro",
                 "πολλοί": "muchos",
@@ -369,6 +370,7 @@ WEEK = {
                 "δίκιο": "razón (έχεις δίκιο: tenés razón)",
                 "εσένα": "a vos",
                 "πάντως": "de todos modos",
+                "ό,τι": "lo que, todo lo que",
             },
             "questions": [
                 ["¿Qué decidió el municipio?", ["Cerrar el centro a los autos los domingos", "Cerrar los negocios del centro los domingos", "Poner un subte nuevo hasta el centro"], "Cerrar el centro a los autos los domingos"],

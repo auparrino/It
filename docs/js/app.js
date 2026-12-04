@@ -5961,6 +5961,7 @@
     if (TABS.every(function (t) { return t[0] !== s; }) && !subEntry && window.history && history.pushState) {
       try { history.pushState({ sub: 1 }, ""); subEntry = true; } catch (e) { /* */ }
     }
+    applySobrio();
     app().innerHTML = sobText(html);
     // a save from before modo sobrio: said once, on a calm screen
     if (sobrioNote && s === "oggi") {

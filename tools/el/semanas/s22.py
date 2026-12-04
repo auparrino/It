@@ -253,9 +253,9 @@ WEEK = {
     ],
     "can": [
         ("Decir qué voy a hacer una vez y qué voy a hacer seguido, eligiendo entre θα γράψω y θα γράφω", [8, 11, 13, 14]),
-        ("Contar mis propósitos con να: empezar a, seguir, dejar de", [27, 31, 32, 48]),
-        ("Dar un consejo general o pedir algo para ahora con el imperativo que corresponde", [29, 30, 33]),
-        ("Decir qué voy a hacer cuando, apenas, antes de que o hasta que pase otra cosa", [44, 45, 46, 47]),
+        ("Contar mis propósitos con να: empezar a, seguir, dejar de", [25, 26, 31, 47]),
+        ("Dar un consejo general o pedir algo para ahora con el imperativo que corresponde", [28, 29, 32]),
+        ("Decir qué voy a hacer cuando, apenas, antes de que o hasta que pase otra cosa", [44, 45, 46, 48]),
     ],
     "items": [
         # parte 0 — dos futuros (1-17)
@@ -329,7 +329,7 @@ WEEK = {
                 "Θα ακούω τους άρχοντες και τους νόμους. Θα τιμώ τους θεούς των πατέρων μου.»\n\n"
                 "Και οι μάρτυρες; Οι θεοί, βέβαια. Αλλά και το σιτάρι, τα αμπέλια, οι ελιές και οι συκιές της πατρίδας. "
                 "Η πατρίδα, λοιπόν, δεν ήταν μόνο η πόλη με τους ναούς της: ήταν και τα δέντρα και το ψωμί της.\n\n"
-                "Μετά τον όρκο οι νέοι ήταν στρατιώτες για δύο χρόνια. Όταν τελείωναν, ζούσαν πια όπως οι άλλοι πολίτες."
+                "Μετά τον όρκο οι νέοι ήταν στρατιώτες για δύο χρόνια. Όταν τελείωναν, ζούσαν πια με τους άλλους πολίτες."
             ),
             "gloss": {
                 "αιώνα": "siglo",
@@ -346,7 +346,6 @@ WEEK = {
                 "σιτάρι": "trigo",
                 "αμπέλια": "viñas",
                 "συκιές": "higueras",
-                "όπως": "como",
             },
             "questions": [
                 ["¿Dónde se conserva el texto del juramento?", ["En una piedra hallada en Acarnas, cerca de Atenas", "En un libro que escribió un efebo", "En una pared de la Acrópolis"], "En una piedra hallada en Acarnas, cerca de Atenas"],
