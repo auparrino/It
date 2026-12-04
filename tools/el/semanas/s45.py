@@ -12,7 +12,7 @@ WEEK = {
     "title": "Τα έκανα θάλασσα",
     "level": "C1",
     "focus": "Un griego no dice «me fue mal en la entrevista»: dice *τα έκανα θάλασσα*, «las hice mar». Esta semana: las expresiones idiomáticas de todos los días, que se aprenden enteras y no se traducen palabra por palabra; cómo se conjugan (*έβαλα τα δυνατά μου, έβαλε τα δυνατά της*); el *τα* y el *τη* que no se refieren a nada (*τα βγάζω πέρα, μου τη δίνει*), como el «me las arreglo» y el «la embarré» del castellano; las que no cambian nunca (*του κουτιού, στο πι και φι, μια χαρά, άνω κάτω*); el registro de cada una y los refranes.",
-    "fare": "Entender a un griego cuando habla como se habla, usar las expresiones más comunes sin traducirlas del castellano, saber cuándo una expresión es de la charla y no va en un texto formal, y leer la historia de la Ocupación y la Resistencia (1941-1944) y de dónde salen cinco expresiones que el castellano también heredó.",
+    "fare": "Entender a un griego cuando habla como se habla, usar las expresiones más comunes sin traducirlas del castellano, saber cuándo una expresión es de la charla y no va en un texto formal, y leer la historia de la Ocupación y la Resistencia (1941-1944) y de dónde salen cinco expresiones, cuatro de ellas heredadas también por el castellano.",
     "tema": "Fraseología: η έκφραση, κυριολεκτικά / μεταφορικά; las expresiones con verbo que se conjuga (βάζω τα δυνατά μου, τρώω πόρτα → έφαγα πόρτα); τα y τη fijos (τα βγάζω πέρα, τα καταφέρνω, τα κάνω θάλασσα, μου τη δίνει, την πάτησα, την κάνω) y su lugar delante del verbo; expresiones que no cambian (του κουτιού, στο πι και φι, μια χαρά, άνω κάτω, δεν βαριέσαι); el registro (μου τη δίνει / με ενοχλεί); η παροιμία; léxico de la Ocupación y la Resistencia",
     "keys": [
         "Una expresión se aprende entera y no se traduce palabra por palabra: *βρέχει καρεκλοπόδαρα* es «llueve a cántaros», no «llueven patas de silla».",
@@ -144,7 +144,7 @@ WEEK = {
                     ["Έχασες το λεωφορείο; *Δεν βαριέσαι*, θα πάρεις το επόμενο.", "¿Perdiste el colectivo? Qué importa, tomás el próximo."],
                 ],
                 "warn": "*δεν βαριέσαι* no es «no te aburras» ni una pregunta: es una fórmula para sacarle peso a algo. Y no confundas *άνω κάτω* (patas para arriba) con *πάνω κάτω*, que es «más o menos»: *πάνω κάτω δέκα ευρώ* son unos diez euros.",
-                "tip": "*άνω* es el «arriba» del griego antiguo (hoy *πάνω*): está en «ánodo», el electrodo por donde la corriente «sube». Y *κάτω* está en «cátodo» y en «catástrofe», una vuelta (*στροφή*) hacia abajo.",
+                "tip": "*άνω* es el «arriba» del griego antiguo (hoy *πάνω*), pariente de *ανά* («hacia arriba»), la de «ánodo». Y *κάτω* es pariente de *κατά* («hacia abajo»), la de «cátodo» y «catástrofe», una vuelta (*στροφή*) hacia abajo.",
                 "q": [
                     q("«Patas para arriba» es…", "άνω κάτω", ["άνω κάτω", "πάνω κάτω", "του κουτιού"]),
                     q("*Το έφτιαξε στο πι και φι* quiere decir…", "lo arregló en un santiamén", ["lo arregló en un santiamén", "lo arregló con dos letras", "lo arregló mal"]),
@@ -191,7 +191,7 @@ WEEK = {
                     ["*Όπως λέει η παροιμία*, όποιος βιάζεται σκοντάφτει.", "Como dice el refrán, el que se apura tropieza."],
                 ],
                 "warn": "No traduzcas el refrán castellano: *ένα χελιδόνι δεν κάνει καλοκαίρι* es un calco; el refrán griego dice *φέρνει την άνοιξη*. Y no lo conjugues ni le cambies palabras: el refrán se cita igual, lo diga quien lo diga.",
-                "tip": "*η παροιμία* es la «paremia» del castellano culto (la paremiología estudia los refranes). Y el de la golondrina viene de Aristóteles.",
+                "tip": "*η παροιμία* es la «paremia» del castellano culto (la paremiología estudia los refranes). Y el de la golondrina ya lo cita Aristóteles como refrán.",
                 "q": [
                     q("«Más vale tarde que nunca» es…", "Κάλλιο αργά παρά ποτέ.", ["Κάλλιο αργά παρά ποτέ.", "Καλύτερα ποτέ παρά αργά.", "Αργά ή γρήγορα."]),
                     q("*Η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει* quiere decir…", "las palabras pueden lastimar mucho", ["las palabras pueden lastimar mucho", "hay que comer despacio", "el que habla mucho no sabe nada"]),
@@ -252,7 +252,7 @@ WEEK = {
     ],
     "items": [
         # parte 0 — expresiones y su verbo (1-16)
-        ch(0, SIG, "Χτες στη συνέντευξη τα έκανα θάλασσα.", "Ayer en la entrevista arruiné todo.", ["Ayer en la entrevista arruiné todo.", "Ayer en la entrevista me fue bárbaro.", "Ayer en la entrevista hablé del mar."], "*τα κάνω θάλασσα* es arruinarlo todo, la embarrar. El mar no tiene nada que ver: una expresión no se lee palabra por palabra."),
+        ch(0, SIG, "Χτες στη συνέντευξη τα έκανα θάλασσα.", "Ayer en la entrevista arruiné todo.", ["Ayer en la entrevista arruiné todo.", "Ayer en la entrevista me fue bárbaro.", "Ayer en la entrevista hablé del mar."], "*τα κάνω θάλασσα* es arruinarlo todo, embarrarla. El mar no tiene nada que ver: una expresión no se lee palabra por palabra."),
         ch(0, SIG, "Δεν βγαίνω τώρα· βρέχει καρεκλοπόδαρα.", "No salgo ahora: llueve a cántaros.", ["No salgo ahora: llueve a cántaros.", "No salgo ahora: llovizna.", "No salgo ahora: se rompió una silla."], "*βρέχει καρεκλοπόδαρα* («llueven patas de silla») es nuestro «llueve a cántaros». Cada idioma elige su imagen."),
         ch(0, SIG, "Έπεσα από τα σύννεφα όταν έμαθα ότι παντρεύονται.", "No lo podía creer cuando me enteré de que se casan.", ["No lo podía creer cuando me enteré de que se casan.", "Me caí cuando me enteré de que se casan.", "Me puse triste cuando me enteré de que se casan."], "*πέφτω από τα σύννεφα* («caerse de las nubes») es la sorpresa total, como nuestro «caerse de espaldas». Nadie se cayó de verdad."),
         li(0, "καρεκλοπόδαρα", ["καρεκλοπόδαρα", "καρέκλες", "πόδια"], "*καρεκλοπόδαρα*: patas de silla (*η καρέκλα* + *το πόδι*). Es la palabra de *βρέχει καρεκλοπόδαρα*."),
@@ -263,7 +263,7 @@ WEEK = {
         cz(0, "Completá con el aoristo de πέφτω.", "Όταν μου το είπε, ___ από τα σύννεφα.", "έπεσα", note="*πέφτω → έπεσα*, una vez: el momento en que me enteré. Lo demás (*από τα σύννεφα*) queda fijo."),
         cz(0, "Completá con el posesivo.", "Η Ελένη θα βάλει τα δυνατά ___ στον αγώνα.", "της", note="El sujeto es Eleni, así que *τα δυνατά της*. En castellano también cambia: «lo mejor de sí», no «de mí»."),
         cz(0, "Completá la expresión: «llueve a cántaros».", "Πάρε ομπρέλα· βρέχει ___.", "καρεκλοπόδαρα", note="«A cántaros» en griego son patas de silla: *καρεκλοπόδαρα*. Traducir «cántaros» no da la expresión."),
-        tr(0, "Ayer arruiné todo en la entrevista (usá τα κάνω θάλασσα).", "Χτες τα έκανα θάλασσα στη συνέντευξη.", ["Τα έκανα θάλασσα στη συνέντευξη χτες.", "Χτες στη συνέντευξη τα έκανα θάλασσα.", "Στη συνέντευξη χτες τα έκανα θάλασσα."], "Una vez, ayer: aoristo, *τα έκανα*. El *τα* va delante del verbo y no se cae: es parte de la expresión."),
+        tr(0, "Ayer arruiné todo en la entrevista (usá τα κάνω θάλασσα).", "Χτες τα έκανα θάλασσα στη συνέντευξη.", ["Τα έκανα θάλασσα στη συνέντευξη χτες.", "Χτες στη συνέντευξη τα έκανα θάλασσα.", "Στη συνέντευξη χτες τα έκανα θάλασσα.", "Τα έκανα θάλασσα χτες στη συνέντευξη.", "Στη συνέντευξη τα έκανα θάλασσα χτες."], "Una vez, ayer: aoristo, *τα έκανα*. El *τα* va delante del verbo y no se cae: es parte de la expresión."),
         tr(0, "Cuando lo escuché, no lo podía creer (usá πέφτω από τα σύννεφα).", "Όταν το άκουσα, έπεσα από τα σύννεφα.", ["Έπεσα από τα σύννεφα όταν το άκουσα."], "La sorpresa es un momento: aoristo, *έπεσα*. «No lo podía creer» no se traduce palabra por palabra: va la expresión griega."),
         ty(0, "Pasala al aoristo, con «ayer» (χτες) adelante.", "Βάζω τα δυνατά μου.", "Χτες έβαλα τα δυνατά μου.", note="*βάζω* tiene aoristo *έβαλα*. El posesivo no cambia porque el sujeto sigue siendo «yo»: *τα δυνατά μου*."),
         fx(0, "Τα παιδιά έβαλαν τα δυνατά του στον αγώνα.", "του", "τους", "concordancia", "Los que dieron todo son *τα παιδιά*, plural: *τα δυνατά τους*. El posesivo sigue al sujeto, como «lo mejor de sí»."),
@@ -284,7 +284,7 @@ WEEK = {
         tr(1, "No lo arruines otra vez (usá τα κάνω θάλασσα).", "Μην τα κάνεις θάλασσα πάλι.", ["Μην τα κάνεις πάλι θάλασσα.", "Μην τα ξανακάνεις θάλασσα."], "Prohibición: *μην* + subjuntivo. El *τα* va entre *μην* y el verbo; «lo» castellano no se traduce con *το*."),
         ty(1, "Pasala al futuro de una vez (θα + aoristo).", "Τα καταφέρνω.", "Θα τα καταφέρω.", ["Εγώ θα τα καταφέρω."], note="*καταφέρνω → κατάφερα, να καταφέρω*. El *τα* va después de *θα* y delante del verbo: *θα τα καταφέρω*."),
         ty(1, "Reescribila para «a ella».", "Μου τη δίνει όταν αργείς.", "Της τη δίνει όταν αργείς.", note="Cambia solo el pronombre de la persona: *μου → της*. El *τη* queda fijo."),
-        fx(1, "Δεν ξέρω αν θα καταφέρω τα μόνος μου.", "καταφέρω τα", "τα καταφέρω", "pronombre", "El pronombre va delante del verbo conjugado, después de *θα*: *θα τα καταφέρω*. Detrás del verbo va solo con el imperativo."),
+        fx(1, "Δεν ξέρω αν θα καταφέρω τα μόνος μου.", "καταφέρω τα", "τα καταφέρω", "pronombre", "El pronombre va delante del verbo conjugado, después de *θα*: *θα τα καταφέρω*. Con *θα*, *να*, *δεν* y *μην* va delante; detrás del verbo va, por ejemplo, con el imperativo."),
         fx(1, "Μου το δίνει όταν μου λένε ψέματα.", "το", "τη", "pronombre", "«Me saca» es *μου τη δίνει*, con *τη*. *μου το δίνει* es «me lo da»."),
         di(1, "Δεν τα βγάζω πέρα με τόσα έξοδα.", note="*βγάζω* con γ y ζ; *πέρα* con ε; *έξοδα* con ξ y ο. El *τα* va entre *δεν* y el verbo."),
         # parte 2 — expresiones fijas, registro, refranes (35-50)
@@ -297,7 +297,7 @@ WEEK = {
         cz(2, "Completá: «impecable, de punta en blanco».", "Στον γάμο ήταν ντυμένος του ___.", "κουτιού", note="*του κουτιού*, «de la caja»: como recién sacado de la caja. Va en genitivo y no cambia."),
         cz(2, "Completá: «relojeé».", "Πριν μπω στο μαγαζί, έκοψα ___ από το παράθυρο.", "κίνηση", note="*κόβω κίνηση* es mirar qué pasa antes de actuar. El verbo ya está en aoristo (*έκοψα*); *κίνηση* queda fijo."),
         cz(2, "Completá: «el refrán».", "«Κάλλιο αργά παρά ποτέ», λέει η ___.", "παροιμία", note="El refrán es *η παροιμία*, la «paremia» del castellano culto. *η έκφραση* es una expresión, que no es una frase entera."),
-        tr(2, "Lo arregló en un santiamén (usá στο πι και φι).", "Το έφτιαξε στο πι και φι.", ["Στο πι και φι το έφτιαξε.", "Το επισκεύασε στο πι και φι."], "«En un santiamén» es *στο πι και φι*, que no cambia. «Lo arregló», una vez: *το έφτιαξε*."),
+        tr(2, "Lo arregló en un santiamén (usá στο πι και φι).", "Το έφτιαξε στο πι και φι.", ["Στο πι και φι το έφτιαξε.", "Το επισκεύασε στο πι και φι.", "Στο πι και φι το επισκεύασε."], "«En un santiamén» es *στο πι και φι*, que no cambia. «Lo arregló», una vez: *το έφτιαξε*."),
         tr(2, "Una golondrina no hace verano (el refrán griego: golondrina, χελιδόνι; primavera, η άνοιξη).", "Ένα χελιδόνι δεν φέρνει την άνοιξη.", note="El refrán griego dice «no trae la primavera»: *δεν φέρνει την άνοιξη*. Traducir «no hace verano» da un calco."),
         ty(2, "Decilo en registro neutro, con εκνευρίζω (me irrita: με εκνευρίζει).", "Μου τη δίνει η κίνηση στον δρόμο.", "Με εκνευρίζει η κίνηση στον δρόμο.", ["Η κίνηση στον δρόμο με εκνευρίζει."], note="*μου τη δίνει* es de confianza; el neutro es *με εκνευρίζει*, con *με* en acusativo: «me irrita»."),
         ty(2, "Decilo sin la expresión, con αποτυγχάνω (aoristo: απέτυχα).", "Τα έκανα θάλασσα στις εξετάσεις.", "Απέτυχα στις εξετάσεις.", ["Στις εξετάσεις απέτυχα."], note="Para un mail al profesor, *απέτυχα* (fracasé). *τα έκανα θάλασσα* es de la charla."),
@@ -316,9 +316,9 @@ WEEK = {
 
 Λίγες εβδομάδες αργότερα, τη νύχτα της 30ής Μαΐου, δύο νέοι, ο Μανώλης Γλέζος και ο Απόστολος Σάντας, ανέβηκαν κρυφά στην Ακρόπολη και κατέβασαν τη γερμανική σημαία. Η πράξη τους έγινε το πρώτο σύμβολο της αντίστασης.
 
-Τον χειμώνα του 1941-1942 ήρθε η πείνα. Οι κατακτητές έπαιρναν τα τρόφιμα για τους στρατούς τους, ο βρετανικός αποκλεισμός δεν άφηνε τα πλοία με σιτάρι να φτάσουν, και στη μαύρη αγορά ένα κομμάτι ψωμί κόστιζε μια περιουσία. Στους δρόμους της Αθήνας άνθρωποι πέθαιναν κάθε μέρα από την πείνα και το κρύο, και οι δήμοι μάζευαν τους νεκρούς με κάρα. Οι εκτιμήσεις διαφέρουν, αλλά πολλοί ιστορικοί υπολογίζουν ότι σε όλη την Κατοχή ο λιμός σκότωσε περίπου εκατό χιλιάδες ανθρώπους. Η Εκκλησία και διάφορες οργανώσεις άνοιξαν συσσίτια, και από το καλοκαίρι του 1942 πλοία του Ερυθρού Σταυρού άρχισαν να φέρνουν σιτάρι.
+Τον χειμώνα του 1941-1942 ήρθε η πείνα. Οι κατακτητές έπαιρναν τα τρόφιμα για τους στρατούς τους, ο βρετανικός αποκλεισμός δεν άφηνε τα πλοία με σιτάρι να φτάσουν, και στη μαύρη αγορά ένα κομμάτι ψωμί κόστιζε μια περιουσία. Στους δρόμους της Αθήνας άνθρωποι πέθαιναν κάθε μέρα από την πείνα και το κρύο, και οι δήμοι μάζευαν τους νεκρούς με κάρα. Οι εκτιμήσεις διαφέρουν, αλλά πολλοί ιστορικοί υπολογίζουν ότι σε όλη την Κατοχή ο λιμός σκότωσε τουλάχιστον εκατό χιλιάδες ανθρώπους. Η Εκκλησία και διάφορες οργανώσεις άνοιξαν συσσίτια, και από το καλοκαίρι του 1942 πλοία του Ερυθρού Σταυρού άρχισαν να φέρνουν σιτάρι.
 
-Η αντίσταση μεγάλωνε στα βουνά. Τη νύχτα της 25ης Νοεμβρίου 1942 αντάρτες του ΕΛΑΣ και του ΕΔΕΣ, μαζί με μια μικρή ομάδα Βρετανών αξιωματικών, ανατίναξαν τη γέφυρα του Γοργοποτάμου, στη σιδηροδρομική γραμμή από τη Θεσσαλονίκη προς την Αθήνα. Το σαμποτάζ αυτό θεωρείται από τα μεγαλύτερα της κατεχόμενης Ευρώπης, και σε λίγες άλλες περιπτώσεις οι δύο μεγάλες οργανώσεις πολέμησαν μαζί. Οι κατακτητές απαντούσαν με αντίποινα: για κάθε επίθεση εκτελούσαν αμάχους και έκαιγαν χωριά. Στο Δίστομο, στις 10 Ιουνίου 1944, οι Γερμανοί σκότωσαν 218 ανθρώπους, ανάμεσά τους γυναίκες και μικρά παιδιά.
+Η αντίσταση μεγάλωνε στα βουνά. Τη νύχτα της 25ης Νοεμβρίου 1942 αντάρτες του ΕΛΑΣ και του ΕΔΕΣ, μαζί με μια μικρή ομάδα Βρετανών αξιωματικών, ανατίναξαν τη γέφυρα του Γοργοποτάμου, στη σιδηροδρομική γραμμή από τη Θεσσαλονίκη προς την Αθήνα. Το σαμποτάζ αυτό θεωρείται από τα μεγαλύτερα της κατεχόμενης Ευρώπης, και ήταν μία από τις λίγες φορές που οι δύο μεγάλες οργανώσεις πολέμησαν μαζί. Οι κατακτητές απαντούσαν με αντίποινα: για κάθε επίθεση εκτελούσαν αμάχους και έκαιγαν χωριά. Στο Δίστομο, στις 10 Ιουνίου 1944, οι Γερμανοί σκότωσαν 218 ανθρώπους, ανάμεσά τους γυναίκες και μικρά παιδιά.
 
 Στη Θεσσαλονίκη ζούσε τότε μία από τις μεγαλύτερες εβραϊκές κοινότητες της Ευρώπης, περίπου πενήντα χιλιάδες άνθρωποι. Οι περισσότεροι κατάγονταν από τους Εβραίους που έδιωξε η Ισπανία το 1492, και πολλοί μιλούσαν ακόμα ισπανοεβραϊκά. Από τον Μάρτιο ως τον Αύγουστο του 1943 τα τρένα πήγαν πάνω από σαράντα πέντε χιλιάδες από αυτούς στο στρατόπεδο του Άουσβιτς. Οι περισσότεροι δολοφονήθηκαν μόλις έφτασαν· ελάχιστοι γύρισαν.
 
@@ -373,9 +373,9 @@ WEEK = {
             "tema": "historia",
             "grammar": "El discurso indirecto (γράφει ότι, διηγείται ότι) y las expresiones que pasaron al castellano",
             "text": """
-Κάθε γλώσσα κρύβει μέσα στις εκφράσεις της κομμάτια από την ιστορία της. Στα ελληνικά μερικές φράσεις της καθημερινής ζωής έχουν πίσω τους δύο ή και τρεις χιλιάδες χρόνια, και πολλές πέρασαν και στα ισπανικά. Να πέντε από αυτές.
+Κάθε γλώσσα κρύβει μέσα στις εκφράσεις της κομμάτια από την ιστορία της. Στα ελληνικά μερικές φράσεις της καθημερινής ζωής έχουν πίσω τους δύο ή και τρεις χιλιάδες χρόνια, και πολλές πέρασαν και στα ισπανικά. Να πέντε φράσεις· οι τέσσερις πρώτες υπάρχουν και στα ισπανικά.
 
-Ένα χελιδόνι δεν φέρνει την άνοιξη. Η εικόνα είναι του Αριστοτέλη. Στα «Ηθικά Νικομάχεια» γράφει ότι ένα χελιδόνι δεν κάνει άνοιξη, ούτε μία μέρα· έτσι και μία μέρα ή λίγος χρόνος δεν κάνει κανέναν ευτυχισμένο. Για τον φιλόσοφο, την ευτυχία δεν τη μετράμε σε μια καλή στιγμή αλλά σε ολόκληρη τη ζωή. Στα ισπανικά το χελιδόνι έμεινε, αλλά η άνοιξη έγινε καλοκαίρι.
+Ένα χελιδόνι δεν φέρνει την άνοιξη. Η εικόνα υπάρχει ήδη στον Αριστοτέλη. Στα «Ηθικά Νικομάχεια» γράφει ότι ένα χελιδόνι δεν κάνει άνοιξη, ούτε μία μέρα· έτσι και μία μέρα ή λίγος χρόνος δεν κάνει κανέναν ευτυχισμένο. Για τον φιλόσοφο, την ευτυχία δεν τη μετράμε σε μια καλή στιγμή αλλά σε ολόκληρη τη ζωή. Στα ισπανικά το χελιδόνι έμεινε, αλλά η άνοιξη έγινε καλοκαίρι.
 
 Λακωνικός. Οι Σπαρτιάτες, οι κάτοικοι της Λακωνίας, ήταν γνωστοί για τα λίγα τους λόγια. Ο Πλούταρχος διηγείται ότι ο Φίλιππος, ο πατέρας του Μεγάλου Αλεξάνδρου, τους έστειλε ένα απειλητικό μήνυμα: αν μπει στη Λακωνία, θα τους διώξει. Οι Σπαρτιάτες απάντησαν με μία λέξη: «Αν». Η ιστορία μπορεί να μην είναι αληθινή, αλλά από εκεί βγαίνει η «λακωνική» απάντηση, στα ελληνικά και στα ισπανικά.
 

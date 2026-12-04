@@ -198,7 +198,7 @@ WEEK = {
                 "warn": "*άκυρος* no es «ilegal»: un contrato sin firma es *άκυρος* (no vale), no *παράνομος* (no está prohibido firmar mal). Y estos adjetivos concuerdan como cualquier otro: *η σύμβαση είναι άκυρη*, *το διαβατήριο είναι έγκυρο*. Con «es ilegal + verbo», neutro: *είναι παράνομο να…*.",
                 "tip": "*ά-κυρος* es «sin *κύρος*» (sin autoridad), con la *α-* que niega en «ateo», «anarquía» y «amorfo». *παρά-νομος* es lo que está «al costado de la ley», como «paranormal» está al costado de lo normal. Y *κοινοβούλιο* es *κοινός* (común) + *βουλή* (consejo): pariente de «cenobio», el convento donde se vive en común (*κοινός βίος*).",
                 "q": [
-                    q("Un voto que no vale es…", "άκυρος", ["άκυρος", "παράνομος", "εκτελεστικός"]),
+                    q("«Nulo, que no vale» (un voto, un contrato) es…", "άκυρος", ["άκυρος", "παράνομος", "εκτελεστικός"]),
                     q("El poder que hace las leyes es…", "η νομοθετική εξουσία", ["η νομοθετική εξουσία", "η εκτελεστική εξουσία", "η δικαστική εξουσία"]),
                 ],
             },

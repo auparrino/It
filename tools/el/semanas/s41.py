@@ -319,7 +319,7 @@ WEEK = {
         ch(2, "Elegí: «Es probable que el gobierno renuncie».", "Είναι πιθανό ___ παραιτηθεί η κυβέρνηση.", "να", ["να", "ότι", "αν"], "«Es probable que» + subjuntivo = *είναι πιθανό να*. Con *ότι* o *αν*, *παραιτηθεί* queda sin su *να*."),
         di(2, "Χωρίς αμφιβολία, αυτό είναι το καλύτερο επιχείρημα.", note="*αμφιβολία* con μφ y ι al final; *επιχείρημα* con ει y η."),
         li(2, "ενδέχεται", ["ενδέχεται", "επομένως", "εντούτοις"], "*ενδέχεται*: «puede que», con el acento en la segunda, «endéjete». *εντούτοις* es «no obstante»."),
-        cz(2, "Completá con «puede que» (formal).", "___ να αργήσει το πλοίο λόγω του καιρού.", "Ενδέχεται", ["Μπορεί", "ενδέχεται", "μπορεί"], note="«Puede que» formal es *ενδέχεται να*; *μπορεί να* es el de todos los días. Ninguno cambia con la persona."),
+        cz(2, "Completá con «puede que» (formal).", "___ να αργήσει το πλοίο λόγω του καιρού.", "Ενδέχεται", ["ενδέχεται"], note="«Puede que» formal es *ενδέχεται να*; *μπορεί να* es el de todos los días. Ninguno cambia con la persona."),
         cz(2, "Completá: «Dudo que el ministro diga la verdad».", "___ αν ο υπουργός λέει την αλήθεια.", "Αμφιβάλλω", ["αμφιβάλλω"], note="«Dudo» es *αμφιβάλλω*, con doble λ, y después *αν*, no *να*."),
         cz(2, "Completá con el aoristo de αμφιβάλλω.", "Για μια στιγμή ___ για την απόφασή μου.", "αμφέβαλα", note="«Dudé»: *αμφέβαλα*. El aumento va adentro (*αμφ-έ-βαλα*) y la λ queda simple, como en *έβαλα*."),
         cz(2, "Completá con «parece».", "___ ότι η αντιπολίτευση δεν έχει σχέδιο.", "Φαίνεται", ["φαίνεται"], note="«Parece que»: *φαίνεται ότι*, impersonal, en tercera persona. Es la familia de *προφανώς* y de «fenómeno»."),
