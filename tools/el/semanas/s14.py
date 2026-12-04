@@ -46,7 +46,7 @@ WEEK = {
                     ["Ωραίο το πορτοφόλι! Πού *το* αγόρασες;", "¡Linda la billetera! ¿Dónde la compraste?"],
                 ],
                 "warn": "El género es el de la palabra **griega**, no el de la castellana. «La llave» es *το κλειδί* y «la billetera» es *το πορτοφόλι*, neutros: *το έχασα* (la perdí). Y «el bolso» es *η τσάντα*: *την έχασα*.",
-                "tip": "Estos pronombres no llevan acento y se dicen pegados al verbo, como una sola palabra: *τον ξέρω* suena «tonxéro». La pregunta de la semana: *Τον ξέρεις;* (¿lo conocés?).",
+                "tip": "Estos pronombres no llevan acento y se dicen pegados al verbo, como si fueran una sola palabra con él. La pregunta de la semana: *Τον ξέρεις;* (¿lo conocés?).",
                 "q": [
                     q("¿Qué significa *Την ξέρω*?", "La conozco.", ["La conozco.", "Lo conozco.", "Me conoce."]),
                     q("Perdiste la billetera (*το πορτοφόλι*). «La perdí» es…", "Το έχασα.", ["Το έχασα.", "Την έχασα.", "Έχασα το."]),
@@ -126,7 +126,7 @@ WEEK = {
                     ["*Εμένα* με λένε Άννα. *Εσένα*;", "Yo me llamo Anna. ¿Y vos?"],
                     ["*Εσένα* σε αγαπάει, όχι *εμένα*.", "Te quiere a vos, no a mí."],
                     ["*Εμένα* δεν με ρώτησε.", "A mí no me preguntó."],
-                    ["Ποιος θέλει καφέ; – Εγώ! *Εμένα* μου αρέσει πολύ.", "¿Quién quiere café? – ¡Yo! A mí me gusta mucho."],
+                    ["Θέλεις καφέ; – Ναι! *Εμένα* μου αρέσει πολύ.", "¿Querés café? – ¡Sí! A mí me gusta mucho."],
                 ],
                 "warn": "*εγώ* es el que hace la acción y *εμένα*, el que la recibe: como «yo» y «a mí». Con *με λένε* va *εμένα*: *Εμένα με λένε Νίκο*. Decir *Εγώ με λένε* es el mismo error que «yo me dicen».",
                 "tip": "*εμένα* y *εσένα* sí se pueden decir solas, como respuesta: *Εσένα;* (¿y a vos?) – *Εμένα;* (¿a mí?).",
@@ -211,7 +211,7 @@ WEEK = {
                     ["Ίσως το *άφησες* στο γραφείο.", "Quizás la dejaste en la oficina."],
                     ["*Ξέχασα* τα γυαλιά μου στο σπίτι.", "Me olvidé los anteojos en casa."],
                     ["Τη Μαρία τη *γνώρισα* πέρσι σε ένα πάρτι.", "A María la conocí el año pasado en una fiesta."],
-                    ["Τι *κρατάς*; – Ένα μήνυμα για σένα.", "¿Qué tenés en la mano? – Un mensaje para vos."],
+                    ["Τι *κρατάς*; – Τα κλειδιά σου.", "¿Qué tenés en la mano? – Tus llaves."],
                 ],
                 "warn": "«Buscar a alguien» y «olvidarse de algo» no llevan preposición en griego: *ψάχνω τον Νίκο*, *ξέχασα τα κλειδιά*. Y hay dos «conocer»: *τον ξέρω* es «lo conozco» (ya sé quién es); *τον γνώρισα* es «lo conocí» (ese día lo vi por primera vez).",
                 "tip": "De *γνωρίζω* vienen «diagnóstico» y «agnóstico»; de *κόσμος*, «cosmos» y «cosmopolita»; de *αρχή* (principio), «arcaico» y «arqueología»; de *πρώτος*, «protagonista»; de *αριθμός*, «aritmética». Y *φιλόσοφος* es *φίλος* + *σοφός*: el amigo de la sabiduría.",
@@ -262,8 +262,8 @@ WEEK = {
     "can": [
         ("Decir «lo veo», «la busqué», «no los encuentro» sin repetir el nombre", [7, 8, 14, 17]),
         ("Poner el pronombre en su lugar con δεν, θα y να", [11, 13, 16, 18]),
-        ("Señalar «este» y «aquel» con el artículo", [29, 30, 31]),
-        ("Contar que saliste, entraste, buscaste y encontraste algo", [39, 42, 45, 49]),
+        ("Señalar «este» y «aquel» con el artículo", [28, 29, 30]),
+        ("Contar que saliste, entraste, buscaste y encontraste algo", [37, 40, 43, 47]),
     ],
     "items": [
         # parte 0 — los pronombres débiles (1-19)
@@ -294,7 +294,6 @@ WEEK = {
         ch(1, "Elegí: a quién conocés va en acusativo.", "Ξέρεις ___ άντρα;", "εκείνον τον", ["εκείνον τον", "εκείνος ο", "εκείνο το"], "Después del verbo, el acusativo: cambian *εκείνος* y el artículo, *εκείνον τον άντρα*. *εκείνο το* es neutro."),
         li(1, "εκείνος", ["εκείνος", "εκείνη", "εκείνο"], "*εκείνος*, con -ος: masculino. *εκείνη* es femenino y *εκείνο*, neutro."),
         cz(1, "Completá con *εκείνος* en la forma que corresponde.", "___ το σπίτι είναι πολύ μεγάλο.", "Εκείνο", ["εκείνο"], "*το σπίτι* es neutro: *εκείνο το σπίτι*. En castellano «casa» es femenino, pero manda el griego."),
-        cz(1, "Completá con el artículo que falta.", "Αυτή ___ πόλη είναι πολύ ωραία.", "η", note="El castellano dice «esta ciudad»; el griego deja el artículo: *αυτή η πόλη*."),
         cz(1, "Completá con *αυτός* en acusativo.", "Θέλω ___ τον χάρτη.", "αυτόν", note="*τον χάρτη* está en acusativo, y *αυτός* lo sigue: *αυτόν τον χάρτη*, con ν final."),
         tr(1, "Este libro es bueno.", "Αυτό το βιβλίο είναι καλό.", ["Το βιβλίο αυτό είναι καλό.", "Είναι καλό αυτό το βιβλίο."], "*το βιβλίο* es neutro: *αυτό*, y el artículo no se va: *αυτό το βιβλίο*."),
         tr(1, "Aquella mujer es mi madre.", "Εκείνη η γυναίκα είναι η μητέρα μου.", ["Εκείνη η γυναίκα είναι η μαμά μου.", "Η γυναίκα εκείνη είναι η μητέρα μου.", "Εκείνη η γυναίκα είναι μητέρα μου."], "*εκείνη η γυναίκα*: «aquella» + artículo + nombre. Y *η μητέρα μου* también lleva su artículo."),
@@ -311,7 +310,7 @@ WEEK = {
         cz(2, AOR, "___ από το λεωφορείο στην πλατεία. (κατεβαίνω, εμείς)", "Κατεβήκαμε", ["κατεβήκαμε"], "*κατέβηκα*, pero en «nosotros» hay una sílaba más y el acento queda en la antepenúltima: *κατεβήκαμε*."),
         cz(2, AOR, "Έψαξα παντού, αλλά δεν ___ το πορτοφόλι μου. (βρίσκω, εγώ)", "βρήκα", note="*βρίσκω* → *βρήκα*, con ρ: encontré."),
         cz(2, "Completá con el tema (la forma que va con *να*).", "Δεν μπορώ να ___ τα κλειδιά μου. (βρίσκω, εγώ)", "βρω", note="*βρίσκω* → *να βρω*: una sola sílaba, sin acento, como *να δω* y *να πω*."),
-        cz(2, AOR, "Συγγνώμη, δεν ___. Μιλάτε πολύ γρήγορα! (καταλαβαίνω, εγώ)", "κατάλαβα", note="*καταλαβαίνω* pierde el *-αίν-*: *κατάλαβα*, con el acento en la antepenúltima. (*γρήγορα*: rápido.)"),
+        cz(2, AOR, "Συγγνώμη, δεν ___. (καταλαβαίνω, εγώ)", "κατάλαβα", note="*καταλαβαίνω* pierde el *-αίν-*: *κατάλαβα*, con el acento en la antepenúltima."),
         tr(2, "Perdí mi billetera. La busqué en todas partes.", "Έχασα το πορτοφόλι μου. Το έψαξα παντού.", ["Έχασα το πορτοφόλι μου. Έψαξα παντού.", "Έχασα το πορτοφόλι μου. Παντού το έψαξα.", "Έχασα το πορτοφόλι μου, το έψαξα παντού.", "Εγώ έχασα το πορτοφόλι μου. Το έψαξα παντού."], "*το πορτοφόλι* es neutro: «la busqué» es *το έψαξα*. *ψάχνω* → *έψαξα*, con ξ."),
         tr(2, "¿Dónde pusiste las llaves?", "Πού έβαλες τα κλειδιά;", ["Πού τα έβαλες τα κλειδιά;", "Τα κλειδιά πού τα έβαλες;", "Εσύ πού έβαλες τα κλειδιά;", "Πού έβαλες εσύ τα κλειδιά;"], "*βάζω* → *έβαλα*; «vos»: *έβαλες*. *πού* de pregunta lleva acento."),
         tr(2, "La conocí el año pasado. (a María)", "Τη γνώρισα πέρσι.", ["Πέρσι τη γνώρισα.", "Τη Μαρία τη γνώρισα πέρσι.", "Εγώ τη γνώρισα πέρσι."], "«Conocí» (por primera vez) es *γνώρισα*, no una forma de *ξέρω*. El pronombre, delante: *τη γνώρισα* (o *την γνώρισα*)."),
@@ -328,11 +327,11 @@ WEEK = {
             "tema": "filosofía",
             "grammar": "el aoristo y los pronombres τον, την, το, τα delante del verbo",
             "text": """
-Η Μίλητος είναι σήμερα στην Τουρκία, κοντά στη θάλασσα. Πριν από 2.600 χρόνια ήταν μια μεγάλη ελληνική πόλη με λιμάνι. Από εκεί ήταν ο Θαλής. Πολλοί λένε ότι είναι ο πρώτος φιλόσοφος.
+Η Μίλητος είναι σήμερα στην Τουρκία. Πριν από 2.600 χρόνια ήταν μια μεγάλη ελληνική πόλη με λιμάνι. Από εκεί ήταν ο Θαλής. Πολλοί λένε ότι είναι ο πρώτος φιλόσοφος.
 
 Ο Θαλής κοίταξε τον κόσμο και έκανε μια ερώτηση: από πού έρχονται όλα τα πράγματα; Ποια είναι η αρχή; Την απάντηση δεν την έψαξε στους θεούς: την έψαξε μέσα στον κόσμο. Και είπε: η αρχή είναι το νερό. Ο Θαλής δεν έγραψε βιβλία, ή δεν τα βρήκαμε ποτέ. Την ιδέα του την ξέρουμε από τον Αριστοτέλη.
 
-Ο Ηρόδοτος γράφει και κάτι άλλο. Το 585 π.Χ. οι Λυδοί και οι Μήδοι είχαν πόλεμο. Ξαφνικά η μέρα έγινε νύχτα. Οι στρατιώτες κοίταξαν τον ουρανό, άφησαν τα όπλα και έκαναν ειρήνη. Ο Ηρόδοτος λέει ότι ο Θαλής το είπε πριν. Σήμερα πολλοί δεν το πιστεύουν.
+Ο Ηρόδοτος γράφει ότι το 585 π.Χ. οι Λυδοί και οι Μήδοι είχαν πόλεμο. Ξαφνικά η μέρα έγινε νύχτα. Οι στρατιώτες κοίταξαν τον ουρανό, άφησαν τα όπλα και έκαναν ειρήνη. Λέει ότι ο Θαλής το είπε πριν. Σήμερα πολλοί δεν το πιστεύουν.
 
 Ο Πλάτων γράφει μια ιστορία, ίσως όχι αληθινή. Ένα βράδυ ο Θαλής περπατάει και κοιτάζει τα αστέρια. Δεν βλέπει ένα πηγάδι και πέφτει μέσα. Μια γυναίκα τον βλέπει και γελάει: θέλει να καταλάβει τον ουρανό και δεν βλέπει τα πόδια του! Ο Πλάτων λέει ότι ο κόσμος γελάει έτσι με όλους τους φιλοσόφους.
 """,
@@ -340,7 +339,7 @@ WEEK = {
                 "ελληνική": "griega", "πολλοί": "muchos", "ότι": "que", "ερώτηση": "pregunta",
                 "όλα": "todas", "πράγματα": "cosas (plural de το πράγμα)", "ποια": "cuál",
                 "απάντηση": "respuesta", "θεούς": "dioses (ο θεός)", "μέσα": "adentro; μέσα σε: dentro de",
-                "άλλο": "otro; κάτι άλλο: otra cosa", "π.χ": "a. C. (προ Χριστού, antes de Cristo)",
+                "π.χ": "a. C. (προ Χριστού, antes de Cristo)",
                 "πόλεμο": "guerra (ο πόλεμος)", "έγινε": "se hizo, se volvió", "νύχτα": "noche",
                 "στρατιώτες": "soldados", "ουρανό": "cielo (ο ουρανός)", "όπλα": "armas",
                 "ειρήνη": "paz", "πιστεύουν": "creen", "ιστορία": "historia", "αληθινή": "verdadera",
