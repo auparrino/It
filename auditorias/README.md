@@ -8,6 +8,7 @@ haber cambiado después (por eso el test de rutas de los `.md`,
 | Documento | Versión | Qué mira |
 |---|---|---|
 | [PLAN.md](PLAN.md) | v3.4 → | **El plan vigente**: auditoría exhaustiva con registro, hábito y ruta de trabajo, didáctica. Se ejecuta paso a paso («Seguí con el plan») |
+| [2026-12-auditoria-y-griego.md](2026-12-auditoria-y-griego.md) | v3.32 | La app, el contenido del griego (temporada 1, con archivo y línea), engancharse sin rachas ni cofres, y el temario 14-52 |
 | [2026-11-aprendizaje-y-habito.md](2026-11-aprendizaje-y-habito.md) | v3.25 | Tres auditorías (recorrido, pedagogía con simulación de olvido, hábito) y propuestas ordenadas por costo |
 | [2026-10-portugues-contenido.md](2026-10-portugues-contenido.md) | v3.4 | Auditoría de contenido de *Rumo C1*, semana por semana |
 | [2026-09-semanal.md](2026-09-semanal.md) | v3.4 | Auditoría semanal de *La Via C1*, ejercicio por ejercicio |

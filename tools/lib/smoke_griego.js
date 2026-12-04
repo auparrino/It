@@ -119,12 +119,14 @@ function chromiumPath() {
     }
   }
   await page.evaluate(() => { window.__test.state().silent = false; });
-  for (let k = 0; k < 6; k++) {
-    await page.evaluate(() => window.__test.start("round", null, 1));
-    await page.waitForTimeout(150);
-    loud += await page.evaluate(() => (window.__test.round() || { items: [] }).items.filter(x => x.type === "listen").length);
-  }
-  note("modo silencioso: " + total + " ítems, " + ear + " de escuchar (sin él: " + loud + " de escuchar en 6 rondas)");
+  // The proof that the check above proves something: the same week does have
+  // exercises to listen to.  Asked by id, not counted in random rounds: which
+  // ones a round brings depends on what the round before happened to answer
+  // (it failed about one run in three).
+  await page.evaluate(() => window.__test.play(["el01-025", "el01-035"], 1));
+  await page.waitForTimeout(150);
+  loud = await page.evaluate(() => (window.__test.round() || { items: [] }).items.filter(x => x.type === "listen").length);
+  note("modo silencioso: " + total + " ítems, " + ear + " de escuchar (sin él: " + loud + " de escuchar pedidos por id)");
   if (ear) errors.push("modo silencioso: quedaron " + ear + " ejercicios de escuchar");
   if (!loud) errors.push("sin modo silencioso la semana 1 no trajo ejercicios de escuchar: la prueba no prueba nada");
   await page.evaluate(() => window.__test.start("pausa"));   // back to the pause, as before

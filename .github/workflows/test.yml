@@ -86,7 +86,7 @@ jobs:
   smoke:
     name: prueba de humo en Chromium
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # Playwright 1.56 no instala Chromium en ubuntu 26.04 (ubuntu-latest desde nov. 2026)
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4

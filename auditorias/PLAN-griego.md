@@ -42,37 +42,42 @@ los pasos de semanas van antes que cualquier módulo.
 
 | Paso | Qué | Modelo | Estado | PR / fecha |
 |---|---|---|---|---|
-| G0 | Preparar el terreno: cuatro temporadas, jefes y tests para 52 semanas | Sonnet | pendiente | |
-| R1 | Revisión de la temporada 1 (semanas 1-13) | Opus | pendiente | |
-| G1 | Semanas 14-17: pronombres débiles, genitivo, objeto indirecto, imperativo | Opus | pendiente | |
-| G2 | Semanas 18-21: verbos en -ώ, imperfecto, imperfecto/aoristo, aspecto | Opus | pendiente | |
-| G3 | Semanas 22-26: comparar, relativas, ότι/να/αν, aoristo de -μαι, indefinidos + jefe T2 | Opus | pendiente | |
-| M1 | Frases de conversación y lecturas graduadas, semanas 1-26 | Opus | pendiente | |
+| G0 | Preparar el terreno: cuatro temporadas, jefes, tests para 52 semanas, y el temario corregido | Opus | pendiente | |
+| R1 | Corregir la temporada 1 con la lista de diciembre y sumar los controles | Opus | pendiente | |
+| L1 | Leer desde la semana 1: carteles, lecturas e historia por entregas, semanas 1-13 | Opus | pendiente | |
+| G1 | Semanas 14-17: pronombres débiles, genitivo y plurales, objeto indirecto, imperativo | Opus | pendiente | |
+| G2 | Semanas 18-21: verbos en -ώ, aoristo de -μαι, imperfecto, imperfecto/aoristo | Opus | pendiente | |
+| M3 | Conjugador y gimnasio de verbos | Opus | pendiente | |
+| G3 | Semanas 22-26: aspecto, comparar, relativas, ότι/να/αν, indefinidos + jefe T2 | Opus | pendiente | |
 | M2 | Diagnóstico de errores por categoría (lo que tropieza el hispanohablante) | Opus | pendiente | |
 | R2 | Revisión de la temporada 2 (semanas 14-26) | Opus | pendiente | |
-| M3 | Conjugador y gimnasio de verbos | Opus | pendiente | |
 | G4 | Semanas 27-30: perfecto, pluscuamperfecto, aoristo pasivo, participio | Opus | pendiente | |
 | G5 | Semanas 31-35: condicionales, cortesía, discurso indirecto, declinaciones, conectores | Opus | pendiente | |
-| G6 | Semanas 36-39: formación de palabras, orden marcado, fiestas y -ούμαι + jefe T3 | Opus | pendiente | |
+| G6 | Semanas 36-39: formación de palabras, orden marcado, fiestas + jefe T3 | Opus | pendiente | |
 | M4 | Escritura libre, ruta de trabajo y role-play laboral | Opus | pendiente | |
 | R3 | Revisión de la temporada 3 (semanas 27-39) | Opus | pendiente | |
 | M5 | Sonidos (pares mínimos), dictogloss, radio y duelos | Opus | pendiente | |
-| G7 | Semanas 40-44: katharévousa, participios cultos, argumentar, prensa, registro formal | Opus | pendiente | |
+| G7 | Semanas 40-44: registro culto, argumentar, prensa, léxico por tema | Opus | pendiente | |
 | G8 | Semanas 45-48: fraseología, partículas, hipótesis, literatura | Opus | pendiente | |
-| G9 | Semanas 49-52: variedades, resumir y mediar, escritura C1 + examen final | Opus | pendiente | |
-| M6 | Frases y lecturas 27-52, Biblioteca (textos de dominio público) y banco | Opus | pendiente | |
+| G9 | Semanas 49-52: escucha larga, resumir y mediar, escritura C1 + examen final | Opus | pendiente | |
+| M6 | Biblioteca (textos de dominio público) y banco | Opus | pendiente | |
 | R4 | Revisión de la temporada 4 (semanas 40-52) y del examen | Opus | pendiente | |
 | C1 | Cierre: muestra aleatoria de 300 unidades con un auditor nuevo | Opus | pendiente | |
 
-**Por qué este orden.** G0 primero porque sin él el build no acepta más de
-13 semanas. R1 antes que la temporada 2 porque el alumno está usando la 1
-ahora y la 2 se apoya en ella: un error de la 1 se copiaría. La temporada 2
-entera antes de los módulos, para ir por delante del alumno. Los módulos
-van cuando ya hay contenido que los alimente: frases y lecturas con 26
-semanas escritas, el conjugador cuando ya están todos los tiempos
-simples (presente, aoristo, imperfecto, imperativo, -μαι), el diagnóstico
-cuando se sabe qué falla. Cada temporada se revisa entera antes de pasar a
-la siguiente.
+**Por qué este orden** (revisado en diciembre, ver
+`2026-12-auditoria-y-griego.md`). G0 primero porque sin él el build no acepta
+más de 13 semanas. R1 antes que la temporada 2 porque el alumno está usando la
+1 y la 2 se apoya en ella. **L1 antes de escribir semanas nuevas**: al alumno
+lo trae leer, no ejercitar, y hoy el griego no tiene nada para leer; además el
+vocabulario que hace falta solo se alcanza leyendo. Desde G1, **cada paso de
+semanas escribe también su lectura, su episodio y sus frases**: ya no hay un
+módulo de lecturas para después. El conjugador sube (después de G2, con todos
+los tiempos simples). Cada temporada se revisa entera antes de la siguiente.
+
+**Qué promete el curso.** En 52 semanas, toda la gramática hasta C1 y un B1
+firme, con B2 para leer. «C1 en un año» no es realista para el griego: ver la
+sección D de la auditoría de diciembre. G0 lo corrige en los textos de la app
+y en los README.
 
 ## Bitácora
 
@@ -81,12 +86,32 @@ la siguiente.
 - 2026-11-24 · plan creado, con el temario semana por semana de las
   temporadas 2 a 4 en `tools/el/TEMARIO.md`. Temporada 1 publicada en la
   v3.32 (13 semanas, 728 ejercicios, sin revisión independiente todavía).
+- 2026-12-04 · auditoría (`2026-12-auditoria-y-griego.md`): tres revisores
+  leyeron la temporada 1 (ninguna falta de griego; unas 45 respuestas,
+  distractores y explicaciones a corregir, listadas con archivo y línea). Plan
+  reordenado: paso L1 nuevo, lecturas dentro de cada paso G, conjugador antes,
+  temario a corregir en G0. Arreglado el CI (la prueba en Chromium no corría
+  desde el 24/11). Pendiente de causa: ejercicios de escuchar que no aparecen
+  en las rondas (A3 de la auditoría).
 
 ---
 
 ## Los pasos
 
-### G0 · Preparar el terreno (Sonnet)
+### G0 · Preparar el terreno (Opus)
+
+- **El temario corregido** (`tools/el/TEMARIO.md`), según la sección D de la
+  auditoría de diciembre: el aoristo de los -μαι a la 18-19; los plurales
+  *-ματα / -εις* a la 15; *-ούμαι / -ιέμαι* con la 25; lo que falta (*δικός
+  μου, εκείνος, ποιος / πόσος* declinados, *καφέδες*, numerales declinados,
+  segunda tanda de aoristos irregulares, pasiva en presente, impersonales,
+  *όταν / μόλις* con futuro, *σαν / όπως*) repartido en las temporadas 2 y 3;
+  40 y 41 fusionadas, el politónico como recuadro, la 49 en media semana, y
+  las semanas libres para léxico por tema y escucha larga; los niveles de las
+  semanas 29-31, B1. Lo que el curso promete, corregido en `lang.js`, los
+  README y `curso.py`.
+- Con la semana 13 hecha, la pantalla de hoy dice que la temporada 2 se está
+  escribiendo y ofrece repaso y lectura (hoy el camino termina sin aviso).
 
 - `tools/el/curso.py`: las cuatro temporadas en `SEASONS` (nombres, niveles,
   semanas y `blurb` del temario); lo que hoy da por hecho una sola temporada
@@ -102,7 +127,47 @@ la siguiente.
 - Que `sim_carriera.js el` simule el curso que haya, sea del largo que sea.
 - Sin contenido nuevo en griego. Versión de la app si cambia JS/CSS.
 
-### R1-R4 · Revisión de una temporada (Opus)
+### R1 · Corregir la temporada 1 (Opus)
+
+La lectura ya está hecha: la sección B de `2026-12-auditoria-y-griego.md`
+tiene los hallazgos con archivo y línea. Este paso:
+
+- confirma contra las fuentes los de confianza media y baja, y aplica todos
+  los que queden en pie;
+- suma a `check_semana.py` los nueve controles de esa sección (el primero, un
+  solo `var()` en `base.py`, antes que las correcciones);
+- arregla `sound()` en `docs/lang/el/rules.js` y le pone pruebas fijas;
+- alivia las semanas 2, 7 y 13 (lo que se mueve, según el temario de G0);
+- escribe los ejercicios del jefe de la semana 13;
+- busca la causa de A3 (ejercicios de escuchar que no aparecen);
+- deja el registro en `revisada-2` y el informe en
+  `auditorias/AAAA-MM-griego-t1.md` con lo dudoso para un hablante nativo.
+
+### L1 · Leer desde la semana 1 (Opus)
+
+Semanas 1 a 13, con las dos normas (nada antes de explicarse; nada de
+memoria). Todo grabado con Piper.
+
+- **El cartel del día**: 5 por semana. Textos reales y cortos que ya se pueden
+  descifrar: carteles (*ΦΑΡΜΑΚΕΙΟ, ΕΞΟΔΟΣ*), una carta de café, un boleto, un
+  titular, un refrán. Con una pregunta de una sola respuesta. Sin fotos de
+  terceros: el cartel se dibuja con el tema de la app.
+- **Una lectura graduada por semana** desde la 3 (cobertura ≥ 98 %, el resto
+  con glosa): `letture_settimana.js`.
+- **La historia por entregas**: 3 episodios por semana desde la 3, de 60 a 150
+  palabras, con el vocabulario y la gramática de esa semana, cada uno con un
+  final que deja una pregunta abierta. El siguiente se abre al otro día de
+  estudio. Dos o tres ejercicios de la ronda del día salen de sus oraciones.
+- **La palabra que ya sabías**: un campo `etimo` en cada palabra de la semana
+  (*δρόμος* → hipódromo), verificado contra el diccionario de la RAE; sin
+  hija clara, queda vacío. La tarjeta de palabra nueva lo muestra.
+- **Ítaca**: el poema de Kaváfis (dominio público) en *Εγώ*, con las palabras
+  ya conocidas encendidas.
+- **Frases de conversación** (`frasi_data.js`): 10-15 por semana.
+- La sesión termina leyendo: el episodio o el cartel va al final de «Seguir».
+- Salen de `missing` en `docs/js/boot.js` los módulos que se agreguen.
+
+### R2-R4 · Revisión de una temporada (Opus)
 
 Como la revisión del alemán (PR #84) y las listas de chequeo de
 `auditorias/PLAN.md` (fases 2-5):
@@ -155,6 +220,13 @@ temporada 1:
   o `ty` que use la semana para lo que dice «Para qué».
 - 3-4 objetivos «Ya puedo…» (`can`), un «¿Qué notás?» cuando la regla se
   puede descubrir mirando ejemplos.
+- **Lo de leer de cada semana**, en el mismo paso y con el formato de L1: la
+  lectura graduada, tres episodios de la historia, cinco carteles, las frases
+  de conversación y el `etimo` de cada palabra. Desde la temporada 3, la
+  lectura sube a 250-400 palabras y suma 30-40 palabras glosadas que entran al
+  repaso: es de donde sale el vocabulario que las listas no alcanzan.
+- Un «¿Te animás?» por semana: algo real un poco por encima del nivel, antes
+  de la lección.
 - **La semana de jefe** (26, 39, 52): repaso de la temporada con ejercicios
   nuevos (no copiados de semanas anteriores) y el jefe.
 - **Cómo se trabaja**: un agente con Opus por semana, en paralelo (archivos
@@ -169,7 +241,7 @@ temporada 1:
 - Actualizar `README-griego.md` (qué temporadas están) y las líneas de
   `tools/el/curso.py`.
 
-### M1-M6 · Los módulos que faltan (Opus)
+### M2-M6 · Los módulos que faltan (Opus)
 
 Hoy el paquete los declara en `missing` (`docs/js/boot.js`) y el núcleo anda
 sin ellos. Cada módulo que se agrega sale de `missing`, sigue el formato del
@@ -177,11 +249,6 @@ sin ellos. Cada módulo que se agrega sale de `missing`, sigue el formato del
 de explicarse; nada de memoria de un texto). Ver qué módulo es qué en
 `ARQUITECTURA.md`.
 
-- **M1 · Frases y lecturas (1-26).** `frasi_data.js`: 10-15 frases de
-  conversación por semana con su construcción, con la gramática y las
-  palabras de su semana. `letture_settimana.js` / `letture_data.js`: una
-  lectura graduada por semana desde la 3 (cobertura de palabras conocidas
-  ≥ 98 %, el resto con glosa), con preguntas de una sola respuesta.
 - **M2 · Diagnóstico** (`diagnosi.js`, `porque_data.js`): las categorías
   del error del hispanohablante en griego: el acento (que falta / en otra
   sílaba), la sigma final, el género que no coincide (*η θάλασσα* sí, *ο
@@ -203,7 +270,7 @@ de explicarse; nada de memoria de un texto). Ver qué módulo es qué en
   (*πότε / ποτέ*, *θ / τ*, *δ / ντ*, *γ / γκ*, *ζ / σ*, *χ / κ*), verificados
   contra el diccionario, no contra la intuición; dictogloss, radio y duelos
   con textos ya vistos. Todo grabado con Piper.
-- **M6 · Frases y lecturas 27-52, Biblioteca y banco.** La Biblioteca solo
+- **M6 · Biblioteca y banco.** La Biblioteca solo
   con textos de **dominio público** (autores muertos hace más de 70 años:
   Καβάφης, Σολωμός, Παπαδιαμάντης, Βιζυηνός, Καρκαβίτσας, Ψυχάρης; **no**
   Καζαντζάκης hasta 2028, ni Σεφέρης, Ελύτης o Ρίτσος), con glosas.
