@@ -182,7 +182,7 @@ WEEK = {
                     ["Η Μαρία τα ξέρει όλα. *Θα της τα είπε* ο Νίκος.", "María sabe todo. Se lo habrá contado Nikos."],
                     ["*Πρέπει να έχει φτάσει* στο Ηράκλειο.", "Ya debe de haber llegado a Heraclión."],
                 ],
-                "warn": "El error típico es dejar el subjuntivo por costumbre: *Θα πρέπει να φύγει* es «va a tener que irse», no «debe de haberse ido». Si hablás del pasado, el verbo después de *να* va en pasado: *έφυγε*, con la έ- del aumento. Y no busques un «haber + participio»: en griego no hay infinitivo.",
+                "warn": "El error típico es dejar el subjuntivo por costumbre: *Θα πρέπει να φύγει* es «va a tener que irse» o «debería irse», no «debe de haberse ido». Si hablás del pasado, el verbo después de *να* va en pasado: *έφυγε*, con la έ- del aumento. Y no busques un «haber + participio»: en griego no hay infinitivo.",
                 "tip": "En castellano también se mezclan «debe» (obligación) y «debe de» (suposición), y en el habla casi nadie los distingue. El griego usa el mismo *πρέπει να* para las dos cosas: lo que decide es el tiempo del verbo que sigue.",
                 "q": [
                     q("«Debe de haberse ido» es…", "Θα πρέπει να έφυγε.", ["Θα πρέπει να έφυγε.", "Θα πρέπει να φύγει.", "Θα πρέπει να φεύγει."]),
@@ -192,7 +192,7 @@ WEEK = {
             },
             {
                 "h": "Μπορεί να το είχε ξεχάσει: lo posible y lo imposible",
-                "r": "**μπορεί να** («puede que», semana 28) funciona igual. Con la forma de *να* mira adelante: *μπορεί να βρέξει* (puede que llueva). Con pasado, especula sobre lo que pasó: *μπορεί να το ξέχασε* (puede que se haya olvidado), *μπορεί να έβρεχε* (puede que estuviera lloviendo). Con pluscuamperfecto, sobre algo anterior a otro pasado: *Όταν τον πήρα, μπορεί να είχε φύγει ήδη* (puede que ya se hubiera ido). Donde el castellano necesita el subjuntivo compuesto («haya olvidado», «hubiera salido»), el griego pone el tiempo de siempre detrás de *να*. La negación sigue siendo **μην**, aunque el verbo esté en pasado: *μπορεί να μην το ήξερε* (puede que no lo supiera). Negado, **δεν μπορεί να** + pasado es «no puede ser que»: *Δεν μπορεί να το είπε αυτό!* Y **ίσως** (quizás) va con el verbo normal, sin *να*: *ίσως το ξέχασε*.",
+                "r": "**μπορεί να** («puede que», semana 28) funciona igual. Con la forma de *να* mira adelante: *μπορεί να βρέξει* (puede que llueva). Con pasado, especula sobre lo que pasó: *μπορεί να το ξέχασε* (puede que se haya olvidado), *μπορεί να έβρεχε* (puede que estuviera lloviendo). Con pluscuamperfecto, sobre algo anterior a otro pasado: *Όταν τον πήρα, μπορεί να είχε φύγει ήδη* (puede que ya se hubiera ido). Donde el castellano necesita el subjuntivo compuesto («haya olvidado», «hubiera salido»), el griego pone el tiempo de siempre detrás de *να*. La negación sigue siendo **μην**, aunque el verbo esté en pasado: *μπορεί να μην το ήξερε* (puede que no lo supiera). Negado, **δεν μπορεί να** + pasado es «no puede ser que»: *Δεν μπορεί να το είπε αυτό!* Y **ίσως** (quizás) va con el verbo normal, no necesita *να*: *ίσως το ξέχασε*.",
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Μπορεί να βρέξει.", "Puede que llueva."],
                     ["Μπορεί να έβρεξε.", "Puede que haya llovido."],
@@ -374,7 +374,7 @@ WEEK = {
            ["Μπορείς να ρωτήσεις οτιδήποτε.", "Οτιδήποτε μπορείς να με ρωτήσεις."],
            "«Cualquier cosa» es *οτιδήποτε*, sin coma y con un solo acento. «Preguntarme» una vez: *να με ρωτήσεις*."),
         tr(1, "Te guste o no, es así.", "Είτε σου αρέσει είτε όχι, έτσι είναι.",
-           ["Είτε σου αρέσει είτε όχι, είναι έτσι.", "Είτε σ' αρέσει είτε όχι, έτσι είναι."],
+           ["Είτε σου αρέσει είτε όχι, είναι έτσι.", "Είτε σ' αρέσει είτε όχι, έτσι είναι.", "Είτε σ' αρέσει είτε όχι, είναι έτσι."],
            "«… o no», cuando da igual: *είτε … είτε όχι*. Con *ή … ή* se diría otra cosa."),
         ty(1, "Cambiá «σε κάθε μέρος» por una sola palabra que diga «en cualquier lado».", "Αυτή την εφημερίδα τη βρίσκεις σε κάθε μέρος.", "Αυτή την εφημερίδα τη βρίσκεις οπουδήποτε.",
            ["Τη βρίσκεις οπουδήποτε αυτή την εφημερίδα."],
@@ -403,7 +403,7 @@ WEEK = {
         cz(2, "Completá: «Puede que no lo supiera».", "Μπορεί να ___ το ήξερε.", "μην",
            note="Después de *να* la negación es *μην*, aunque el verbo esté en pasado. Delante de *το*, con ν."),
         tr(2, "Debe de haberse ido.", "Θα πρέπει να έφυγε.",
-           ["Πρέπει να έφυγε.", "Θα πρέπει να έχει φύγει.", "Πρέπει να έχει φύγει.", "Θα έφυγε."],
+           ["Πρέπει να έφυγε.", "Θα πρέπει να έχει φύγει.", "Πρέπει να έχει φύγει.", "Θα έφυγε.", "Θα έχει φύγει."],
            "Sin infinitivo: *(θα) πρέπει να* + el pasado (*έφυγε*), o *πρέπει να έχει φύγει*. *Θα έφυγε* («se habrá ido») también vale."),
         tr(2, "Supongo que ya lo sabés.", "Υποθέτω ότι το ξέρεις ήδη.",
            ["Υποθέτω πως το ξέρεις ήδη.", "Υποθέτω ότι ήδη το ξέρεις.", "Υποθέτω πως ήδη το ξέρεις.", "Υποθέτω ότι το ξέρεις κιόλας.", "Υποθέτω πως το ξέρεις κιόλας."],
@@ -477,7 +477,7 @@ WEEK = {
                 ["Μετά την πτώση του Παπαδόπουλου η δικτατορία έγινε λιγότερο σκληρή.", "λάθος"],
                 ["Η Μαρία Δαμανάκη έγινε αργότερα βουλευτής.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá los 8 verbos en aoristo pasivo del indicativo (-θηκε, -στηκαν, -τηκε… y el culto συνελήφθησαν)",
+            "hunt": {"label": "Tocá los 8 verbos en aoristo pasivo del indicativo (los terminados en -θηκε/-θηκαν o -τηκε/-τηκαν, y el culto συνελήφθησαν)",
                      "targets": ["απαγορεύτηκε", "φυλακίστηκε", "εξορίστηκε", "συνελήφθησαν", "εξορίστηκαν", "μαζεύτηκαν", "συνεχίστηκε", "σκοτώθηκαν"]},
         },
         {
@@ -533,8 +533,8 @@ WEEK = {
                 ["Στο δημοψήφισμα του 1974 οι περισσότεροι ψήφισαν υπέρ της μοναρχίας.", "λάθος"],
                 ["Ο Μακάριος γύρισε στην Κύπρο τον Δεκέμβριο του 1974.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá los 9 verbos en imperfecto, sin contar ήταν ni el άφηναν de «θα άφηναν»",
-                     "targets": ["πίστευε", "έφταναν", "έβρισκαν", "ζούσε", "γιόρταζε", "μπορούσαν", "ήθελαν", "πίστευαν", "έπρεπε"]},
+            "hunt": {"label": "Tocá los 10 verbos en imperfecto, sin contar ήταν ni el άφηναν de «θα άφηναν»",
+                     "targets": ["πίστευε", "είχε", "έφταναν", "έβρισκαν", "ζούσε", "γιόρταζε", "μπορούσαν", "ήθελαν", "πίστευαν", "έπρεπε"]},
         },
     ],
 }
