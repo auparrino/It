@@ -3,7 +3,7 @@
 Mismo formato que el curso de italiano (tools/build_course.py), así el motor
 de la app lo juega igual: cuatro temporadas de 13 semanas, lección en partes,
 ejercicios con id, vocabulario de la semana.  Sin gimnasio de verbos, sin
-jefes por ahora.  Por ahora, la primera temporada (13 semanas, A1 → A2).
+jefes por ahora.  Publica las temporadas que ya tienen semanas (curso.py).
 
 Run: python3 tools/el/build_course.py
 """
