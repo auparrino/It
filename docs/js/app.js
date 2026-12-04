@@ -1220,10 +1220,12 @@
     g.font = "bold 22px Georgia, serif";
     g.fillText((LG.brand + " · " + UI.week).toUpperCase() + " " + weekNum(Math.min(state.unlocked, 52)), W / 2, K.head.y);
     g.fillStyle = K.text;
-    g.font = K.rank.font; g.fillText(Engine.rankFor(Engine.levelFor(state.xp).level).toUpperCase(), W / 2, K.rank.y);
+    // modo sobrio: no rank, level or streak on the card either
+    g.font = K.rank.font; g.fillText((sob() ? String(UI.langEs || LG.name || "") : Engine.rankFor(Engine.levelFor(state.xp).level)).toUpperCase(), W / 2, K.rank.y);
     var sg = Engine.subGoals(state), cov = window.Freq && Freq.loaded() ? Freq.coverage(knownWords()).fundamental[0] : null;
     g.font = "26px system-ui, sans-serif";
-    g.fillText("🔥 " + state.streak + " días · " + Engine.weekStreak(state) + " semanas · nivel " + Engine.levelFor(state.xp).level, W / 2, K.lines[0]);
+    g.fillText(sob() ? (state.totals.right || 0).toLocaleString("es-AR") + " respuestas correctas"
+      : "🔥 " + state.streak + " días · " + Engine.weekStreak(state) + " semanas · nivel " + Engine.levelFor(state.xp).level, W / 2, K.lines[0]);
     g.fillText(sg.nWords.toLocaleString("es-AR") + " palabras" + (cov != null ? " · " + cov + " de las 2.000 frecuentes" : ""), W / 2, K.lines[1]);
     g.font = "20px system-ui, sans-serif"; g.fillStyle = K.muted;
     var wkMin = window.Progreso ? Math.round(Progreso.thisWeek(state).sec / 60) : 0;
@@ -4855,7 +4857,8 @@
         "<tr><td>Racha</td><td>" + dias(state.streak) + " 🔥</td></tr>" +
       "</table>";
 
-    if (round.kind === "dos") html += '<p class="note">✅ Día cumplido. Dos minutos alcanzan para no cortar la cadena; si te quedan ganas, seguí.</p>';
+    if (round.kind === "dos") html += so ? '<p class="note">✅ Dos minutos alcanzan para que lo de ayer no se enfríe; si te quedan ganas, seguí.</p>'
+      : '<p class="note">✅ Día cumplido. Dos minutos alcanzan para no cortar la cadena; si te quedan ganas, seguí.</p>';
     html += planMovedHtml(round.plan0);
     (r.extras || []).forEach(function (x) { html += '<p class="note selfrepair">' + esc(x) + "</p>"; });
     if (round.boost && !so) html += '<p class="muted">🎟️ Ronda con doble xp.</p>';

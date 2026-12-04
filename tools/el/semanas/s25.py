@@ -129,7 +129,7 @@ WEEK = {
                 ],
                 "warn": "El acento es el del aoristo de siempre, en la antepenúltima: *βαρέθηκα*, pero *βαρεθήκαμε*, *βαρεθήκατε*. Y con *να* y *θα* salta a la última: *θα βαρεθώ*. No pongas *-ηκα* después de *θα*: *θα βαρέθηκα* no existe.",
                 "tip": "*Βαρέθηκα!*, solo, es «¡me harté!», «¡basta!». Y *γεννιέμαι* tiene la raíz de «génesis», «genética» y «generación»: *γεννήθηκα το 1990*, nací en 1990.",
-                "more": ["De *στενοχωριέμαι* vas a ver también *στενοχωρέθηκα*: las dos formas son correctas."],
+                "more": ["De *στενοχωριέμαι* vas a ver también *στενοχωρέθηκα*: es muy común en el habla, aunque el diccionario (ΛΚΝ) da *στενοχωρήθηκα*, que es la que conviene escribir."],
                 "q": [
                     q("«Me harté» es…", "βαρέθηκα", ["βαρέθηκα", "βαριόμουν", "βαρήθηκα"]),
                     q("«Nos quejamos» (ayer) es…", "παραπονεθήκαμε", ["παραπονεθήκαμε", "παραπονέθηκαμε", "παραπονιόμαστε"]),
