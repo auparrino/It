@@ -412,8 +412,8 @@ WEEK = {
 }
 
 WEEK["can"] = [
-    ("Leer y escribir los números grandes con su concordancia: χίλιοι / χίλιες / χίλια, τρεις χιλιάδες, τρία εκατομμύρια", [1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17]),
-    ("No confundir el δισεκατομμύριο (mil millones) con el billón del castellano", [5, 6, 15]),
+    ("Leer y escribir números grandes con su concordancia: χίλιες, τρεις χιλιάδες, τρία εκατομμύρια", [1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17]),
+    ("No confundir el δισεκατομμύριο (mil millones) con el billón del castellano", [5, 15]),
     ("Decir decimales, porcentajes y fracciones: δύο κόμμα πέντε, τρία τοις εκατό, το ένα τρίτο των εργαζομένων", [18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]),
     ("Decir el doble y el triple, y contar un cambio con κατά y con από … σε", [35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]),
 ]

@@ -182,7 +182,7 @@
 
     { id: "i-08", series: "idee", week: 8, level: "A2", emoji: "🔥", title: "Quanti mondi?",
       tema: "filosofía", grammar: "preguntas e interrogativos",
-      text: "Quanti mondi ci sono nell'universo? Uno solo, dice la Chiesa del Cinquecento: la Terra al centro, e intorno il cielo. Infiniti, risponde Giordano Bruno, un frate di Nola, vicino a Napoli. Per lui ogni stella è un sole, e intorno a ogni sole ci sono altri mondi, forse con altri abitanti.\n\n" +
+      text: "Quanti mondi ci sono nell'universo? Soltanto uno, dice la Chiesa del Cinquecento: la Terra al centro, e il cielo tutto intorno. Infiniti, risponde Giordano Bruno, un frate di Nola, vicino a Napoli. Per lui ogni stella è un sole, e intorno a ogni sole ci sono altri mondi, forse con altri abitanti.\n\n" +
         "Chi è questo frate? Perché fa paura? Bruno lascia il convento e viaggia per l'Europa: Ginevra, Parigi, Londra, Wittenberg, Praga. Insegna, scrive, discute con tutti, e non è mai d'accordo con nessuno.\n\n" +
         "Nel 1592 torna in Italia, a Venezia. È un errore: arriva l'Inquisizione. Il processo dura quasi otto anni. Bruno non cambia idea.\n\n" +
         "Il 17 febbraio 1600 Bruno muore sul rogo, a Roma, in Campo de' Fiori. Oggi nella piazza c'è la sua statua. Che cosa è più forte, il fuoco o un'idea?",
@@ -295,7 +295,7 @@
       text: "Il 2 giugno 1946 gli italiani hanno votato due volte: per la repubblica e per l'Assemblea Costituente. Nell'assemblea ci sono 556 persone: comunisti, socialisti, cattolici, liberali. Solo ventuno sono donne.\n\n" +
         "In politica sono avversari, ma hanno lavorato insieme per un anno e mezzo. Il 22 dicembre 1947 hanno approvato la Costituzione, e il primo gennaio 1948 è entrata in vigore.\n\n" +
         "Leggi l'articolo 1: «L'Italia è una Repubblica democratica, fondata sul lavoro.» Poi l'articolo 3: tutti i cittadini sono uguali davanti alla legge, senza distinzione di sesso, di razza, di lingua, di religione. E l'articolo 11: «L'Italia ripudia la guerra».\n\n" +
-        "Dopo vent'anni di dittatura, queste parole sono una promessa. Non ricordarle solo il 2 giugno: chiediti ogni giorno se sono vere.",
+        "Dopo vent'anni di dittatura, queste parole sono una promessa. Non ricordarle solo il 2 giugno: chiediti ogni giorno: sono vere?",
       gloss: { volte: "veces", ventuno: "veintiuna", donne: "mujeres", avversari: "adversarios", insieme: "juntos", mezzo: "medio",
                approvato: "aprobado", entrata: "entrado", vigore: "vigencia (entrare in vigore: entrar en vigencia)", fondata: "fundada",
                lavoro: "trabajo", uguali: "iguales", davanti: "delante de", legge: "ley", ripudia: "repudia, rechaza", guerra: "guerra",

@@ -541,8 +541,8 @@ WEEK = {
 
 WEEK["can"] = [
     ("Plantear una hipótesis que no cambia nada: ακόμα κι αν, και να, έστω κι αν, έστω και", [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]),
-    ("Decir «cualquiera», «hagas lo que hagas» y «vengas o no»: -δήποτε, ό,τι κι αν, όσο κι αν, όποτε, είτε … είτε, όπως και να 'χει",
+    ("Decir «cualquiera», «hagas lo que hagas» y «vengas o no»: -δήποτε, ό,τι κι αν, είτε … είτε",
      [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]),
     ("Suponer sobre el pasado: θα πρέπει να έφυγε, μπορεί να το είχε ξεχάσει, δεν μπορεί να το είπε", [36, 37, 38, 39, 41, 42, 43, 44, 45, 48, 49]),
-    ("Suponer, imaginar y sospechar en voz alta: υποθέτω, φαντάζομαι, υποψιάζομαι", [40, 46, 47, 50]),
+    ("Suponer, imaginar y sospechar en voz alta: υποθέτω, φαντάζομαι, υποψιάζομαι", [46, 47, 50]),
 ]

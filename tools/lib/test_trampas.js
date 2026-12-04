@@ -88,7 +88,7 @@ pack.ALL.forEach(function (code) {
   // the screen
   var html = Tr.page(ctx);
   ok(/Trampas del castellano/.test(html) && (html.match(/data-trround="/g) || []).length === ids.length, code + ": la pantalla con un botón de ronda por lista");
-  ok(/Ronda de 10/.test(html), code + ": «Ronda de 10»");
+  ok(/Ronda de (10|[1-9])</.test(html), code + ": «Ronda de N» (10, o menos si la lista es corta)");
   ok(/¿En qué se diferencia del castellano\?/.test(html), code + ": la nota de un toque");
   ok(/data-csub="trampas"/.test(Tr.entryButton(ctx)), code + ": la entrada en Consultar");
 });
