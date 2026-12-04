@@ -15,7 +15,8 @@
  * letture_data.js → window.LETTURE_DATA: EPISODI, SERIES, MC_SKIP, vf,
  * hunt; con otro alfabeto, además letters y fold; today, para ofrecer las
  * lecturas en la pantalla de hoy) más «La settimana» / «A semana» (letture_settimana.js →
- * window.LettureSettimana).  Cada texto: text, gloss {palabra: significado},
+ * window.LettureSettimana) e «Idee» / «Ideias» (idee_data.js →
+ * window.IDEE_DATA: historia, filosofía y política).  Cada texto: text, gloss {palabra: significado},
  * questions de comprensión (en castellano, sobre el sentido), vf opcional
  * (verdadero / falso / no se dice, en la lengua meta) y hunt {label,
  * targets}, donde targets son las palabras exactas (en minúscula) que hay
@@ -223,6 +224,14 @@
   // La settimana / A semana: one short text for each week that had none (letture_settimana.js).
   var LS = root.LettureSettimana || (typeof require === "function" ? require("./letture_settimana.js") : null);
   if (LS) LS.TESTI.slice().sort(function (a, b) { return a.week - b.week; }).forEach(function (e, k) { e.series = "settimana"; e.n = k + 1; EPISODI.push(e); });
+
+  // Idee / Ideias (idee_data.js → window.IDEE_DATA): history, philosophy and
+  // politics, the «idee» series.  Each text opens in the week it declares.
+  var IDEE = root.IDEE_DATA || null;
+  if (Array.isArray(IDEE)) IDEE.slice().sort(function (a, b) { return a.week - b.week; }).forEach(function (e, k) {
+    if (byId(e.id)) return;          // an id is one text
+    e.series = "idee"; e.n = k + 1; EPISODI.push(e);
+  });
 
   // Tramo C1 (tramo_data.js): the long reading of weeks 27-51, the «lunga»
   // series, with its questions in the target language (js/tramo.js has the

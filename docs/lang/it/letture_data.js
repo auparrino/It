@@ -1482,6 +1482,8 @@
       blurb: "Una historia por capítulos, de A1 a B2. Cada episodio usa la gramática que estás viendo y abre el siguiente." },
     { id: "cultura", name: "Cultura", emoji: "🏛️",
       blurb: "Historia, filosofía, sociología y literatura italianas en textos graduados, y desde la semana 27 la civiltà: cómo funcionan en Italia la escuela, la sanidad, el trabajo, la casa, las fiestas, la mesa, el Estado y los medios. Cada uno se abre con la gramática que usa; entre los abiertos, elegí el que te interese." },
+    { id: "idee", name: "Idee", emoji: "💡",
+      blurb: "Historia, filosofía y política: de la república romana a la Constitución, de Maquiavelo a Gramsci, en textos cortos para leer por gusto. Cada texto se abre en su semana, con la gramática que ya viste; las palabras nuevas están glosadas: tocalas." },
     { id: "settimana", name: "La settimana", emoji: "🗞️",
       blurb: "Un texto corto por semana con la gramática que estás viendo y palabras que ya conocés: para leer sin diccionario." },
     { id: "flood", name: "Inondazioni", emoji: "🌊",
@@ -1495,6 +1497,11 @@
     MC_SKIP: /^(molto|anche|ancora|sempre|poi|però|perché|quando|dove|come|questo|questa|quello|quella|mia|mio|tuo|tua|suo|sua)$/,
     // Comprehension in Italian (CILS, CELI): true, false or not said.
     vf: { prompt: "Vero, falso o non si dice?", options: ["vero", "falso", "non si dice"] },
-    hunt: "Caccia alle forme · "
+    hunt: "Caccia alle forme · ",
+    /* The today screen (app.js readTodayHtml): an unread text of the week or
+       of an earlier one, right under the main button; the «Idee» ones
+       (history, philosophy, politics) first. */
+    today: { title: "📖 Para leer hoy", prefer: "idee",
+             temas: { historia: "🏛️ historia", "filosofía": "🦉 filosofía", "política": "🗳️ política" } }
   };
 })(typeof window !== "undefined" ? window : globalThis);

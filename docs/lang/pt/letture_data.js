@@ -1663,6 +1663,8 @@
       blurb: "Un porteño se muda a Río de Janeiro: una historia por capítulos, de A1 a B2. Cada episodio usa la gramática que estás viendo y abre el siguiente." },
     { id: "cultura", name: "Cultura", emoji: "🏛️",
       blurb: "Música, literatura, arte, historia y pensamiento de Brasil, Portugal y el África lusófona, de B1 a C1. Cada texto se abre con la gramática que usa; entre los abiertos, elegí el que te interese." },
+    { id: "idee", name: "Ideias", emoji: "💡",
+      blurb: "Historia, filosofía y política: de la colonia a la república, de Vieira a Paulo Freire, en textos cortos para leer por gusto. Cada texto se abre en su semana, con la gramática que ya viste; las palabras nuevas están glosadas: tocalas." },
     { id: "settimana", name: "A semana", emoji: "🗞️",
       blurb: "Un texto corto por semana con la gramática que estás viendo y palabras que ya conocés: para leer sin diccionario." },
     { id: "flood", name: "Enchentes", emoji: "🌊",
@@ -1680,6 +1682,11 @@
           alias: { verdadeiro: "verdadeiro", v: "verdadeiro", vero: "verdadeiro", falso: "falso", f: "falso",
                    "não se diz": "não se diz", "nao se diz": "não se diz", "não diz": "não se diz",
                    "non si dice": "não se diz" } },
-    hunt: "Caça às formas · "
+    hunt: "Caça às formas · ",
+    /* The today screen (app.js readTodayHtml): an unread text of the week or
+       of an earlier one, right under the main button; the «Ideias» ones
+       (history, philosophy, politics) first. */
+    today: { title: "📖 Para leer hoy", prefer: "idee",
+             temas: { historia: "🏛️ historia", "filosofía": "🦉 filosofía", "política": "🗳️ política" } }
   };
 })(typeof window !== "undefined" ? window : globalThis);

@@ -1403,7 +1403,7 @@
       (open ? "" : " disabled") + ">" +
       '<span class="e">' + (open ? ep.emoji : "🔒") + "</span>" +
       "<span><b>" + esc(ep.title) + "</b>" +
-      '<span class="muted">' + (ep.tema ? esc(readTema(ep)) + " · " : "") + (ep.area ? esc(ep.area) + " · " : ep.series === "settimana" || ep.series === "lunga" ? "semana " + ep.week + " · " : "episodio " + ep.n + " · ") +
+      '<span class="muted">' + (ep.tema ? esc(readTema(ep)) + " · " : "") + (ep.area ? esc(ep.area) + " · " : ep.series === "settimana" || ep.series === "lunga" || ep.series === "idee" ? "semana " + ep.week + " · " : "episodio " + ep.n + " · ") +
         esc(ep.level) + " · " + (wait ? "se abre en la semana " + ep.week : esc(ep.grammar)) +
         "</span></span>" +
       (d ? '<span class="score">' + d.pct + "%</span>" : "") +
@@ -1492,6 +1492,10 @@
     var sett = ser.settimana ? Letture.ofSeries("settimana") : [];
     if (sett.length) html += fold("lg:sett", ser.settimana.emoji + " " + esc(ser.settimana.name), count(sett),
       '<p class="muted">' + esc(ser.settimana.blurb) + "</p>" + bySeason("lg:sett", sett));
+    // Idee / Ideias (idee_data.js): historia, filosofía y política, cada texto en su semana
+    var idee = ser.idee ? Letture.ofSeries("idee") : [];
+    if (idee.length) html += fold("lg:idee", ser.idee.emoji + " " + esc(ser.idee.name), count(idee),
+      '<p class="muted">' + esc(ser.idee.blurb) + "</p>" + bySeason("lg:idee", idee));
     var lunghe = Letture.ofSeries("lunga");
     if (lunghe.length && ser.lunga) html += fold("lg:lunga", ser.lunga.emoji + " " + esc(ser.lunga.name), week < 27 ? "🔒 desde la semana 27" : count(lunghe),
       '<p class="muted">' + esc(ser.lunga.blurb) + "</p>" + bySeason("lg:lunga", lunghe));
@@ -2454,7 +2458,7 @@
         // read with 70 %, or again with 40 %, or a third time (Engine.passed, 3.1)
         var readOk = !!d && Engine.passed(d, 70, d.n || 1);
         m({ kind: "ep", arg: ep.id, done: readOk, half: !!d && !readOk, ico: ep.emoji, opt: optional,
-            title: (ep.series === "settimana" ? "Lectura y comprensión: " : ep.series === "lunga" ? "Lectura larga: " : ep.series === "martin" ? "Lectura: " : "Cultura: ") + ep.title,
+            title: (ep.series === "settimana" ? "Lectura y comprensión: " : ep.series === "lunga" ? "Lectura larga: " : ep.series === "martin" ? "Lectura: " : ep.series === "idee" ? esc(sr.name) + ": " : "Cultura: ") + ep.title,
             sub: d ? "Leída · " + d.pct + "%" + (readOk ? "" : " · " + Engine.passMissing(d, 70, d.n || 1)) : esc(ep.level) + " · " + (ep.series === "lunga" ? esc(ep.genre) + " · " + Letture.allTokens(ep).length + " palabras, preguntas en " + UI.langEs
                    : (ep.tema ? esc(readTema(ep)) + " · " : "") + esc(ep.area || ep.grammar || "")) +
                  (optional ? " · opcional" : "") });
@@ -8622,7 +8626,10 @@
       var mine = open.filter(function (ep) { return readingWeek(ep) === week; });
       var owed = open.filter(function (ep) { return readingWeek(ep) < week && !done[ep.id]; })
         .sort(function (a, b) { return readingWeek(b) - readingWeek(a); });
-      out.list = mine.filter(function (ep) { return !done[ep.id]; }).concat(owed, mine.filter(function (ep) { return done[ep.id]; }))
+      var unread = mine.filter(function (ep) { return !done[ep.id]; }).concat(owed);
+      // a package can name the series it offers first (T.prefer: «Idee»), this week's and then the earlier ones
+      if (T.prefer) unread = unread.filter(function (ep) { return ep.series === T.prefer; }).concat(unread.filter(function (ep) { return ep.series !== T.prefer; }));
+      out.list = unread.concat(mine.filter(function (ep) { return done[ep.id]; }))
         .map(function (ep) {
           var d = done[ep.id];
           return { id: ep.id, emoji: ep.emoji, title: ep.title, tema: readTema(ep), week: readingWeek(ep), level: ep.level,
