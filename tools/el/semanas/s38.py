@@ -207,7 +207,7 @@ WEEK = {
                     ["Την Κυριακή του Πάσχα *τσουγκρίζουμε* τα κόκκινα αυγά.", "El domingo de Pascua chocamos los huevos rojos."],
                 ],
                 "warn": "*Τα Χριστούγεννα* es plural neutro, aunque el castellano diga «la Navidad»: *Καλά Χριστούγεννα!*, no *καλή Χριστούγεννα*. Y *το Πάσχα* es neutro: *Καλό Πάσχα!*",
-                "tip": "Casi todos los nombres te los da el castellano: *Πάσχα* es «Pascua»; *Ανάσταση* es «Anastasia» (la resucitada); *Σαρακοστή* es «cuarenta» (*σαράντα*), igual que «cuaresma»; *Χριστούγεννα* es Cristo + *γέννα*, «nacimiento», como *génesis*; y *Αποκριά* es *από* + *κρέας*, «dejar la carne», lo mismo que «carnaval».",
+                "tip": "Casi todos los nombres te los da el castellano: *Πάσχα* es «Pascua»; *Ανάσταση* («resurrección») es lo que dice el nombre «Anastasia»; *Σαρακοστή* es «cuarenta» (*σαράντα*), igual que «cuaresma»; *Χριστούγεννα* es Cristo + *γέννα*, «nacimiento», como *génesis*; y *Αποκριά* es *από* + *κρέας*, «dejar la carne», lo mismo que «carnaval».",
                 "q": [
                     q("— Χριστός ανέστη! — …", "Αληθώς ανέστη!", ["Αληθώς ανέστη!", "Χρόνια πολλά!", "Καλή όρεξη!"]),
                     q("«¡Feliz Navidad!» es…", "Καλά Χριστούγεννα!", ["Καλά Χριστούγεννα!", "Καλή Χριστούγεννα!", "Καλός Χριστούγεννα!"]),
@@ -326,7 +326,8 @@ WEEK = {
            ["Να ήξερες πόσο πολύ δούλεψα!", "Να ήξερες πόσο δούλευα!"],
            "«¡Si supieras!» es *Να ήξερες!*, con el imperfecto de *ξέρω*. Después, lo que pasó: *πόσο δούλεψα*."),
         ty(0, "Escribí lo que le decís al que cumple años: «¡que llegues a los cien!».", "Χρόνια πολλά! …", "Να τα εκατοστήσεις!",
-           note="Una fórmula fija: *Να τα εκατοστήσεις!*. *τα* son los años (*τα χρόνια*); *εκατό* es «cien»."),
+           ["Να τα εκατοστίσεις!"],
+           note="Una fórmula fija: *Να τα εκατοστήσεις!* (también se escribe *εκατοστίσεις*, de *εκατοστίζω*). *τα* son los años (*τα χρόνια*); *εκατό* es «cien»."),
         fx(0, "Να γίνεσαι γρήγορα καλά!", "γίνεσαι", "γίνεις", "aspecto",
            "Curarse es un cambio que pasa una vez: tema del aoristo, *να γίνεις*. El presente *γίνεσαι* sería algo que se repite."),
         fx(0, "Χρόνια πολλά, Ελένη! Να ζήσει!", "ζήσει", "ζήσεις", "persona",

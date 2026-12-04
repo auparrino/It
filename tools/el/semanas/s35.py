@@ -469,6 +469,7 @@ WEEK = {
                 "γύρω": "alrededor de (γύρω στο: hacia)",
                 "έμπαιναν": "entraban",
                 "εμάς": "nosotros (forma fuerte, después de preposición)",
+                "ζητούσαν": "buscaban (imperfecto de ζητάω)",
             },
             "questions": [
                 ["Πού μιλούσε ο Ζήνων στους μαθητές του;",
