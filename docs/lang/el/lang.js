@@ -162,9 +162,10 @@
       langEs: "griego",
       wordAdj: "griega",
       tabs: [["oggi", "☀️", "Σήμερα"], ["percorso", "🧭", "Δρόμος"], ["io", "👤", "Εγώ"]],
-      // Still no readings: only the training of every week (app.js allMaterialCard).
-      allTabs: [["frasi", "⛵", "Εξάσκηση"]],
-      allDesc: { frasi: "la práctica de todas las semanas: palabras, repaso y lo que ya viste" },
+      // The training of every week and the readings (app.js allMaterialCard).
+      allTabs: [["frasi", "⛵", "Εξάσκηση"], ["leggi", "📖", "Διάβασμα"]],
+      allDesc: { frasi: "la práctica de todas las semanas: palabras, repaso y lo que ya viste",
+                 leggi: "todas las lecturas (Διαβάζω: historia, filosofía, política) y tu velocidad de lectura" },
       today: "Σήμερα", train: "Εξάσκηση", read: "Διάβασμα", me: "Εγώ",
       path: "Ο Δρόμος", pathEl: "el Δρόμος", pathAl: "al Δρόμος", pathTu: "tu Δρόμος",
       // The logo is a street plate of the islands: white letters on Aegean blue.
@@ -194,7 +195,7 @@
       formeMission: "Artículos, plurales y casos, generados del banco.",
       scenes: "Frases",
       stories: "Historias de la semana", easyListen: "Escucha tranquila",
-      series: { flood: "Πλημμύρα", settimana: "Η εβδομάδα", main: "Ο Μαρτίν στην Ελλάδα" },
+      series: { flood: "Πλημμύρα", settimana: "Διαβάζω", main: "Ο Μαρτίν στην Ελλάδα" },
       karaoke: "Leer y escuchar",
       theoryBack: "← a la semana", theory: "Teoría · semana ",
       right: ["Σωστά!", "Μπράβο!", "Τέλεια!"], wasThis: "Era así:",
@@ -233,7 +234,7 @@
       partial: {
         pace: "Por ahora está la primera temporada: 13 semanas, del alfabeto al nivel A2. Con 20 minutos, 5 días por semana, la terminás en tres meses. El resto del camino hasta C1 está en construcción.",
         path: "las 13 semanas de la primera temporada, del alfabeto a A2 (el resto, en construcción); cada semana trae sus palabras, sus misiones y más práctica.",
-        weekSteps: "<li>☕ el διάλειμμα (el recreo) y el repaso</li>"
+        weekSteps: "<li>📖 desde la semana 3, una lectura: historia, filosofía, política</li><li>☕ el διάλειμμα (el recreo) y el repaso</li>"
       }
     }
   };

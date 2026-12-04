@@ -9,13 +9,25 @@ Lo propio del griego:
   - cada palabra de dos sílabas o más lleva su acento (y una sola vez, salvo
     el segundo acento de «το όνομά μου»);
   - la sigma final es ς y la de adentro σ; la pregunta termina en «;», no «?»;
-  - nada de griego politónico.
+  - nada de griego politónico;
+  - la ν final (τον, την, έναν, στον, στην, δεν, μην): delante de vocal y de
+    κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ no se acepta la forma sin ν; delante de
+    las demás consonantes se aceptan las dos (base.var) y ninguna es distractor;
+  - un distractor no puede ser una variante tolerada de su respuesta
+    (αδελφός / αδερφός, μία / μια…);
+  - en las semanas 1 a 4, cada «cómo suena» escrito a mano al lado de una
+    palabra griega es el que da la app (rules.js: sound);
+  - aviso (no es error): una oración para escribir, de tres palabras o más,
+    con una sola respuesta aceptada.
 
 Run: python3 tools/el/check_semana.py            (todas)
      python3 tools/el/check_semana.py 7 8 9      (solo esas semanas)
 """
+import difflib
+import json
 import os
 import re
+import subprocess
 import sys
 import unicodedata
 
@@ -23,6 +35,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 if sys.argv[1:]:
     os.environ["EL_SEMANAS"] = ",".join(sys.argv[1:])      # no carga las que se están escribiendo
+import base  # noqa: E402
 import curso  # noqa: E402
 
 TYPES = {"choice", "cloze", "translate", "listen", "typed", "fixerr", "dictation"}
@@ -98,12 +111,125 @@ def nfc(s):
     return not isinstance(s, str) or s == unicodedata.normalize("NFC", s)
 
 
-def check(w, errs):
+# ---------------------------------------------------------------- la ν final
+
+def sin_nu_mal(texto):
+    """Las formas sin ν (τη, στη, δε, μη) delante de un sonido que la pide."""
+    out = []
+    ws = GWORD.findall(str(texto or "").replace("*", ""))
+    for a, b in zip(ws, ws[1:]):
+        if a.lower() in base._SIN_NU and not base.nu_cae(b):
+            out.append("%s %s" % (a, b))
+    return out
+
+
+def variantes_de(it):
+    """Lo que vale igual que la respuesta: sus variantes toleradas y, en un
+    hueco, la ν que depende de la palabra que sigue."""
+    ans = it.get("answer") or ""
+    if re.search(r"_{3,}", it.get("stem") or ""):
+        return set(base._acc_hueco(it.get("stem"), ans, None)) - {ans}
+    return set(base.var(ans)) - {ans}
+
+
+# ---------------------------------------------------------------- cómo suena
+
+SOUND_UNTIL = 4          # las semanas con la ayuda de lectura (rules.js: sound.until)
+ROMAN = re.compile(r"«([^«»]+)»")
+_SOUND = {}
+
+
+def sonidos(palabras):
+    """{palabra: cómo suena}, con la función de la app (una sola llamada a node)."""
+    faltan = sorted(set(palabras) - set(_SOUND))
+    if faltan:
+        js = ("var p=require(%s);var f=p('el').LANG.rules.sound.of;var o={};"
+              "JSON.parse(require('fs').readFileSync(0,'utf8')).forEach(function(w){o[w]=f(w);});"
+              "process.stdout.write(JSON.stringify(o));") % json.dumps(os.path.join(HERE, "..", "lib", "pack.js"))
+        r = subprocess.run(["node", "-e", js], input=json.dumps(faltan), capture_output=True, text=True, timeout=60)
+        if r.returncode:
+            raise RuntimeError(r.stderr.strip()[-300:])
+        _SOUND.update(json.loads(r.stdout))
+    return _SOUND
+
+
+def _llano(s):
+    return strip(_sin_signos(s))
+
+
+def _sin_signos(s):
+    return re.sub(r"[-.,;:!?¿¡…()]", "", s.lower()).strip()
+
+
+def grupos_de_lectura(w):
+    """Los textos de la lección y de las notas donde puede haber un «cómo
+    suena» al lado de su palabra: cada fila, cada ejemplo, cada texto."""
+    les = w.get("lesson", {})
+    out = [les.get("intro")] + list(w.get("keys") or [])
+    for b in les.get("blocks", []):
+        out += [b.get("r"), b.get("warn"), b.get("tip")] + list(b.get("more") or [])
+        out += [" | ".join(e) for e in b.get("ex", [])]
+        out += [" | ".join(str(x) for x in r) for r in (b.get("table") or {}).get("rows", [])]
+        for qq in b.get("q", []) + b.get("qq", []):
+            out += [qq.get("prompt")]
+    for it in w.get("items", []):
+        out += [it.get("note"), it.get("prompt"), it.get("stem") if it["type"] in ("choice", "cloze", "typed") else None]
+    return [str(x) for x in out if x and "«" in str(x) and GREEK.search(str(x))]
+
+
+def check_sonido(w, bad, warn):
+    grupos = grupos_de_lectura(w)
+    if not grupos:
+        return
+    try:
+        snd = sonidos([x for g in grupos for x in GWORD.findall(g.replace("*", ""))])
+    except Exception as e:                                   # sin node no se puede comparar
+        warn("no pude comparar los «cómo suena» con la app (%s)" % e)
+        return
+    for g in grupos:
+        gw = GWORD.findall(g.replace("*", ""))
+        for m in ROMAN.finditer(g):
+            rom = m.group(1)
+            if GREEK.search(rom) or not re.search(r"[a-záéíóú]", rom):
+                continue
+            # una lectura equivocada, citada a propósito: «no es «oúzo» sino «úzo»»
+            if re.search(r"\b(?:no|ni|nunca)\s+(?:es\s+|se\s+lee\s+|suena\s+)?$", g[:m.start()]):
+                continue
+            want = _llano(rom).split()
+            if not want:
+                continue
+            best, cand = 0.0, None
+            hit = False
+            k = len(want)
+            for i in range(0, len(gw) - k + 1):
+                c = " ".join(snd[x] for x in gw[i:i + k])
+                if _sin_signos(c).split() == _sin_signos(rom).split():
+                    hit = True
+                    break
+                # palabra por palabra: una traducción no se parece («me dicen María»)
+                r = min(difflib.SequenceMatcher(None, a, b).ratio() for a, b in zip(_llano(c).split(), want))
+                if r > best:
+                    best, cand = r, (" ".join(gw[i:i + k]), c)
+            if hit or not cand:
+                continue
+            # parecido a cómo suena la palabra de al lado: es una lectura (no una traducción) y no coincide
+            if _llano(cand[1]) == " ".join(want) and not re.search(r"[áéíóú]", rom):
+                # solo cambia la tilde y lo escrito no la lleva: puede ser la palabra castellana («taxi»)
+                warn("cómo suena: ¿«%s» es la lectura de «%s»? La app dice «%s»" % (rom, cand[0], cand[1]))
+            elif best >= 0.8:
+                bad("cómo suena: «%s» al lado de «%s», y la app dice «%s»" % (rom, cand[0], cand[1]))
+
+
+def check(w, errs, warns=None):
     n = w.get("week")
     tag = "semana %s" % n
+    warns = [] if warns is None else warns
 
     def bad(msg):
         errs.append("%s: %s" % (tag, msg))
+
+    def warn(msg):
+        warns.append("aviso: %s: %s" % (tag, msg))
 
     for key in ("title", "level", "focus", "fare", "tema"):
         if not w.get(key):
@@ -136,6 +262,11 @@ def check(w, errs):
             o = qq["options"]
             if qq["answer"] not in o or len(set(o)) != len(o):
                 bad("bloque %d: chequeo %r" % (i, qq["prompt"]))
+            igual = variantes_de(qq) & set(o)
+            if igual:
+                bad("bloque %d: chequeo %r: el distractor %r también es correcto (es una variante de la respuesta)" % (i, qq["prompt"], sorted(igual)))
+            for x in sin_nu_mal((qq.get("stem") or qq["prompt"]).replace("___", qq["answer"]) if "___" in (qq.get("stem") or qq["prompt"]) else qq["answer"]):
+                bad("bloque %d: chequeo %r: falta la ν final en «%s»" % (i, qq["prompt"], x))
         t = b.get("table")
         if t:
             for r in t["rows"]:
@@ -178,6 +309,21 @@ def check(w, errs):
                 bad("%s: la respuesta no está entre las opciones" % t)
             if len({x.lower() for x in o}) != len(o):
                 bad("%s: opciones repetidas sin mirar mayúsculas %r" % (t, o))
+            igual = variantes_de(it) & set(o)
+            if igual:
+                bad("%s: el distractor %r también es correcto (es una variante de la respuesta)" % (t, sorted(igual)))
+        # la ν final: nunca sin ν donde se conserva, y las dos formas donde puede caer
+        hueco = re.search(r"_{3,}", it.get("stem") or "") and it["type"] in ("cloze", "choice")
+        for a in list(dict.fromkeys([it.get("answer")] + list(it.get("accept") or []))) if it["type"] != "listen" else []:
+            for x in sin_nu_mal(re.sub(r"_{3,}", a, it["stem"], count=1) if hueco else a):
+                bad("%s: falta la ν final en «%s» (%r)" % (t, x, a))
+        if it["type"] in ("translate", "typed", "cloze", "fixerr", "dictation"):
+            acc = list(it.get("accept") or [])
+            faltan = [v for v in (base._acc_hueco(it["stem"], it["answer"], acc) if it["type"] == "cloze" else base.var(acc)) if v not in acc]
+            if faltan:
+                bad("%s: no acepta la otra forma, igual de buena: %r (usá base.var)" % (t, faltan[:3]))
+        if it["type"] in ("translate", "typed") and len(GWORD.findall(it["answer"])) >= 3 and len(it.get("accept") or []) <= 1:
+            warn("%s: una oración con una sola respuesta aceptada: %r" % (t, it["answer"]))
         if it["type"] == "cloze" and not re.search(r"_{3,}", it["stem"]):
             bad("%s: hueco sin ___" % t)
         if it["type"] == "fixerr":
@@ -224,11 +370,13 @@ def check(w, errs):
         for x in v[:3]:
             for p in greek_problems(x):
                 bad("palabra %r: %s" % (v[0], p))
+    if isinstance(n, int) and n <= SOUND_UNTIL:
+        check_sonido(w, bad, warn)
 
 
 def main():
     only = {int(a) for a in sys.argv[1:]}
-    errs, words, nums = [], {}, []
+    errs, warns, words, nums = [], [], {}, []
     for w in curso.WEEKS:
         nums.append(w["week"])
         for v in w.get("vocab", []):
@@ -236,12 +384,12 @@ def main():
                 errs.append("semana %d: «%s» ya estaba en la semana %d" % (w["week"], v[0], words[v[0]]))
             words.setdefault(v[0], w["week"])
         if not only or w["week"] in only:
-            check(w, errs)
+            check(w, errs, warns)
     if not only and nums != list(range(1, len(nums) + 1)):
         errs.append("semanas fuera de orden o salteadas: %s" % nums)
-    for e in errs:
+    for e in warns + errs:
         print(e)
-    print("%s: %d problema(s)" % ("OK" if not errs else "MAL", len(errs)))
+    print("%s: %d problema(s)%s" % ("OK" if not errs else "MAL", len(errs), "   avisos: %d" % len(warns) if warns else ""))
     sys.exit(1 if errs else 0)
 
 

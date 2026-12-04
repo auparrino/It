@@ -80,7 +80,7 @@ WEEK = {
             },
             {
                 "h": "Otro tema, las terminaciones de siempre: -σω",
-                "r": "La buena noticia: el tema del aoristo lleva **las terminaciones del presente** que ya sabés (*-ω, -εις, -ει, -ουμε, -ετε, -ουν*). Lo único nuevo es el tema, que casi siempre se hace con una **σ**. El caso más simple: los verbos en *-ζω* y en *-νω* cambian esa consonante por *σ*.",
+                "r": "La buena noticia: el tema del aoristo lleva **las terminaciones del presente** que ya sabés (*-ω, -εις, -ει, -ουμε, -ετε, -ουν*). Lo único nuevo es el tema, que casi siempre se hace con una **σ**. El caso más simple: muchos verbos en *-ζω* y en *-νω* (todos los en *-ώνω*) cambian esa consonante por *σ*. No todos: *μένω* y *παίρνω* van por otro lado, y los ves enseguida.",
                 "table": {"head": ["Persona", "αγοράζω", "πληρώνω"], "rows": [
                     ["εγώ", "να αγοράσω", "να πληρώσω"],
                     ["εσύ", "να αγοράσεις", "να πληρώσεις"],
@@ -93,7 +93,7 @@ WEEK = {
                     ["Θέλω να *αγοράσω* ένα εισιτήριο.", "Quiero comprar un pasaje. (αγοράζω)"],
                     ["Θέλεις να *διαβάσεις* το βιβλίο;", "¿Querés leer el libro? (διαβάζω)"],
                     ["Θέλουμε να *πληρώσουμε*.", "Queremos pagar. (πληρώνω)"],
-                    ["Η Άννα θέλει να *κλείσει* την πόρτα.", "Ana quiere cerrar la puerta. (κλείνω)"],
+                    ["Η Άννα θέλει να *κλείσει* την πόρτα.", "Anna quiere cerrar la puerta. (κλείνω)"],
                 ],
                 "warn": "El acento no se mueve: *αγοράσω, αγοράσεις, αγοράσουμε*. Y como en el presente, «vos» y «él» solo se distinguen por la *ς* final: *αγοράσεις* / *αγοράσει*.",
                 "tip": "Tres para arrancar: *αγοράζω → αγοράσω*, *πληρώνω → πληρώσω*, *κλείνω → κλείσω*.",
@@ -152,7 +152,7 @@ WEEK = {
             },
             {
                 "h": "Los irregulares: φάω, πιω, δω, πω, έρθω, πάρω",
-                "r": "Los verbos más usados tienen un tema del aoristo que **no se parece** al presente. Son pocos y aparecen todo el tiempo: hay que saberlos de memoria. Los cortos (*φάω, πιω, δω, πω*) se conjugan como *πάω*; *έρθω* y *πάρω*, con las terminaciones de siempre.",
+                "r": "Los verbos más usados tienen un tema del aoristo que **no se parece** al presente. Son pocos y aparecen todo el tiempo: hay que saberlos de memoria. *Φάω* se conjuga como *πάω* (*φας, φάει, φάμε*); *πιω, δω* y *πω* son cortos y van por su cuenta (*δω, δεις, δει, δούμε, δείτε, δουν*: mirá la tabla); *έρθω* y *πάρω*, con las terminaciones de siempre.",
                 "table": {"head": ["Presente", "εγώ", "εσύ", "αυτός", "εμείς", "εσείς", "αυτοί"], "rows": [
                     ["τρώω", "φάω", "φας", "φάει", "φάμε", "φάτε", "φάνε"],
                     ["πίνω", "πιω", "πιεις", "πιει", "πιούμε", "πιείτε", "πιουν"],
@@ -173,7 +173,7 @@ WEEK = {
                 "tip": "*Πιω, δω, πω* son de una sílaba y van sin acento; *πιούμε, δούμε, πούμε* y *πιείτε, δείτε, πείτε* sí lo llevan.",
                 "more": [
                     "*Λέω* en presente va como *τρώω*: *λέω, λες, λέει, λέμε, λέτε, λένε*.",
-                    "*Παίρνω* es «tomar» un colectivo, un taxi o una cosa, y también «comprar, llevarse»: *παίρνω ένα εισιτήριο*. Una bebida no se «toma» con *παίρνω*: se *πίνει*.",
+                    "*Παίρνω* es «tomar» un colectivo, un taxi o una cosa, y también «comprar, llevarse»: *παίρνω ένα εισιτήριο*. Con una bebida, *παίρνω* es pedirla o llevársela (*παίρνω έναν καφέ*); tomársela es *πίνω*.",
                 ],
                 "q": [
                     q("¿De qué verbo es *δω*?", "βλέπω (ver)", ["βλέπω (ver)", "λέω (decir)", "πίνω (tomar)"]),
@@ -293,9 +293,9 @@ WEEK = {
         ch(0, TEMA, "αγοράζω", "αγοράσω", ["αγοράσω", "αγοράψω", "αγοράξω"], "*-ζω → -σω*: *αγοράζω → αγοράσω*."),
         ch(0, "¿Qué forma va? Es una acción entera, de una sola vez.", "Σήμερα θέλω να ___ αυτό το βιβλίο.", "διαβάσω", ["διαβάσω", "διαβάζω", "διαβάσει"], "Una vez, entera: tema del aoristo, *διαβάσω*. *Διαβάσει* sería «él»."),
         ch(0, "¿Qué forma va? Es una costumbre, algo que se repite.", "Θέλω να ___ ελληνικά κάθε μέρα.", "διαβάζω", ["διαβάζω", "διαβάσω", "διαβάξω"], "Con *κάθε μέρα* la acción se repite: tema del presente, *διαβάζω*."),
-        ch(0, "Elegí la forma.", "Σήμερα η Άννα θέλει να ___ ψωμί.", "αγοράσει", ["αγοράσει", "αγοράσεις", "αγοράσουν"], "Ana es «ella»: *αγοράσει*, sin *ς* final."),
+        ch(0, "Elegí la forma.", "Σήμερα η Άννα θέλει να ___ ψωμί.", "αγοράσει", ["αγοράσει", "αγοράσεις", "αγοράσουν"], "Anna es «ella»: *αγοράσει*, sin *ς* final."),
         li(0, "αγοράσω", ["αγοράσω", "αγοράζω", "αγοράσει"], "*αγοράσω*, con *σ*: el tema del aoristo de *αγοράζω*."),
-        cz(0, "Completá con el tema del aoristo de πληρώνω.", "Θέλω να ___ τον λογαριασμό.", "πληρώσω", note="*-νω → -σω*: *πληρώνω → πληρώσω*."),
+        cz(0, "Completá con el tema del aoristo de πληρώνω.", "Θέλω να ___ τον λογαριασμό.", "πληρώσω", note="*-ώνω → -ώσω*: *πληρώνω → πληρώσω*."),
         cz(0, "Completá con el tema del aoristo de κλείνω.", "Θέλεις να ___ το παράθυρο;", "κλείσεις", note="*Κλείνω → κλείσω*, y con «vos»: *κλείσεις*."),
         cz(0, "Completá con el tema del aoristo de αγοράζω.", "Η Ελένη και εγώ θέλουμε να ___ φρούτα.", "αγοράσουμε", note="«Eleni y yo» = nosotros: *αγοράσουμε*, con la terminación del presente."),
         ty(0, TEMA_YO, "διαβάζω → να …", "διαβάσω", ["διαβάσω", "να διαβάσω"], "*-ζω → -σω*: *διαβάσω*. El acento no se mueve."),
@@ -330,7 +330,7 @@ WEEK = {
         ch(2, "¿Qué significa?", "Δεν μπορώ να έρθω, πρέπει να δουλέψω.", "No puedo ir, tengo que trabajar.", ["No puedo ir, tengo que trabajar.", "No quiero ir, puedo trabajar.", "No puedo ir, quiero trabajar."], "*Δεν μπορώ* = no puedo; *πρέπει να δουλέψω* = tengo que trabajar."),
         ch(2, "Elegí la negación.", "Να ___ ανοίξεις την πόρτα!", "μην", ["μην", "δεν", "όχι"], "Después de *να*, «no» es *μην*."),
         ch(2, "Te invitan y no podés. ¿Qué contestás?", "Θέλεις να δούμε μια ταινία;", "Δεν μπορώ, πρέπει να διαβάσω.", ["Δεν μπορώ, πρέπει να διαβάσω.", "Ναι, γιατί όχι;", "Ναι, θέλω να δω μια ταινία."], "*Δεν μπορώ* y el motivo con *πρέπει να*: «no puedo, tengo que estudiar»."),
-        ch(2, "Elegí la palabra.", "Δεν θέλω να φάω ___.", "τίποτα", ["τίποτα", "κάτι", "ποτέ"], "Con *δεν*, «nada» es *τίποτα*. *Κάτι* es «algo»."),
+        ch(2, "Elegí la palabra: «No quiero comer nada.»", "Δεν θέλω να φάω ___.", "τίποτα", ["τίποτα", "κάτι", "ποτέ"], "Con *δεν*, «nada» es *τίποτα*. *Κάτι* es «algo»."),
         li(2, "μπορείς", ["μπορείς", "μπορεί", "μπορείτε"], "*μπορείς*: podés. Con *ς* al final; *μπορεί* es «puede»."),
         cz(2, "Completá con la forma de μπορώ.", "Εσύ ___ να έρθεις στις οκτώ;", "μπορείς", note="Con *εσύ*: *μπορείς*, con el acento al final."),
         cz(2, "Completá con el tema del aoristo de ξυπνάω (yo).", "Αύριο πρέπει να ___ νωρίς.", "ξυπνήσω", note="*Ξυπνάω → ξυπνήσω*. *Πρέπει* no cambia; la persona va acá."),

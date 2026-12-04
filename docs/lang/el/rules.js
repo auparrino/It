@@ -41,6 +41,13 @@
     var d = ch.normalize("NFD");
     return { b: d[0], acc: d.indexOf("\u0301") > 0, dia: d.indexOf("\u0308") > 0 };
   }
+  // the sound that starts at cs[j] is e or i (ε, η, ι, υ, and αι, οι as digraphs)
+  function frontAt(cs, j) {
+    var c = cs[j], nx = cs[j + 1];
+    if (!c) return false;
+    if (c.b === "ε" || c.b === "η" || c.b === "ι" || c.b === "υ") return true;
+    return (c.b === "α" || c.b === "ο") && !c.acc && !!nx && nx.b === "ι" && !nx.dia;
+  }
   function soundWord(word) {
     var cs = Array.prototype.map.call(word.toLowerCase().normalize("NFC"), parts), out = "", n = cs.length;
     for (var i = 0; i < n; i++) {
@@ -63,11 +70,19 @@
       // consonant digraphs
       // μπ, ντ, γκ: b, d, g at the start; inside the word, with a light nasal
       // (πέντε → pénde), except in words that also start with it (μπαμπάς → babás)
+      // after another consonant, without the nasal (καρμπόν → karbón); before a
+      // voiceless consonant only the nasal is left (Πέμπτη → pémti); and before
+      // the sounds e, i the g is written «gu», as in Spanish (γκέτο → guéto)
+      var after2 = cs[i + 2] ? cs[i + 2].b : "";
+      if (two === "ντ" && (after2 === "σ" || after2 === "ζ")) { out += "n"; continue; }   // ν + τσ, τζ (κοντσέρτο)
       if (two === "μπ" || two === "ντ" || two === "γκ") {
-        var plain = { "μπ": "b", "ντ": "d", "γκ": "g" }[two], nasal = { "μπ": "mb", "ντ": "nd", "γκ": "ng" }[two];
-        out += i === 0 || (n > 1 && cs[0].b + cs[1].b === two) ? plain : nasal; i++; continue;
+        var plain = { "μπ": "b", "ντ": "d", "γκ": "g" }[two], nasal = { "μπ": "m", "ντ": "n", "γκ": "n" }[two];
+        var first = i === 0 || (n > 1 && cs[0].b + cs[1].b === two) || !!CONS[cs[i - 1].b];
+        if (VOICELESS[after2]) out += first ? CONS[nb] : nasal + (two === "γκ" ? "k" : "");
+        else out += (first ? "" : nasal) + plain + (two === "γκ" && frontAt(cs, i + 2) ? "u" : "");
+        i++; continue;
       }
-      if (two === "γγ") { out += "ng"; i++; continue; }
+      if (two === "γγ") { out += "ng" + (frontAt(cs, i + 2) ? "u" : ""); i++; continue; }
       if (two === "γχ") { out += "nj"; i++; continue; }
       if (two === "τσ" || two === "τς") { out += "ts"; i++; continue; }
       if (two === "τζ") { out += "dz"; i++; continue; }
@@ -79,13 +94,16 @@
         if (len && !stressed && cs[i + 1 + len] && VOWEL[cs[i + 1 + len].b]) { out += "y"; i += len; continue; }
         // before the sounds e, i: «y» (γέρος → yéros, γυναίκα → yinéka)
         var third = cs[i + 2] && !cs[i + 2].dia ? cs[i + 2].b : "";
-        var front = nb === "ε" || nb === "ι" || nb === "η" || nb === "υ" || ((nb === "α" || nb === "ο") && third === "ι");
+        var front = nb === "ε" || nb === "ι" || nb === "η" || nb === "υ" || ((nb === "α" || nb === "ο") && third === "ι" && !cs[i + 1].acc);   // γάιδαρος → gáidaros
         out += front ? "y" : "g"; continue;
       }
       if (b === "σ" && (nb === "β" || nb === "γ" || nb === "δ" || nb === "μ")) { out += "z"; continue; }   // σμ = zm (κόσμος)
       if (CONS[b]) { out += CONS[b]; continue; }
       out += word[i] || "";
     }
+    // one syllable: no written accent in Spanish (πού → pu, πώς → pos, ή → i)
+    var vs = out.replace(/gu(?=[eiéí])/g, "g").match(/[aeiouáéíóú]/g);
+    if (vs && vs.length === 1) out = out.replace(/[áéíóú]/, function (x) { return "aeiou"["áéíóú".indexOf(x)]; });
     return out;
   }
   // The few words that are not said as they are written.

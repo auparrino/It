@@ -44,7 +44,7 @@ WEEK = {
                 "warn": "*μένεις* y *μένει* suenan casi igual («ménis», «méni»): la única diferencia es la *ς* final. Al escribir, no te la comas ni la pongas de más.",
                 "tip": "La *-ω* del «yo» es la misma o del castellano: viv**o**, trabaj**o**, quier**o** → *μένω, δουλεύω, θέλω*. Solo que se escribe con omega.",
                 "q": [
-                    q("¿Qué significa *μένω*?", "vivo", ["vivo", "vivir", "vive"]),
+                    q("¿Qué significa *μένω*?", "vivo", ["vivo", "vivís", "vive"]),
                     q("Completá: *Εσύ πού ___;*", "μένεις", ["μένεις", "μένει", "μένω"]),
                     q("Completá: *Ο Νίκος ___ εδώ.*", "δουλεύει", ["δουλεύει", "δουλεύεις", "δουλεύω"]),
                 ],
@@ -67,7 +67,7 @@ WEEK = {
                     ["Τι *γράφετε*;", "¿Qué escriben?: «gráfete»"],
                 ],
                 "warn": "Dos personas juntas piden plural, como en castellano: *Ο Νίκος και η Ελένη μένουν*, no «μένει». Y *εσείς* sirve para «ustedes» y también para tratar de usted a una sola persona: el verbo va igual, en *-ετε*.",
-                "tip": "En *-ουμε* y *-ουν* está el par *ου*, que suena «u»: «ménume», «ménun». Muchas veces vas a oír *μένουνε*, con una *-ε* de más al final: es lo mismo, más coloquial.",
+                "tip": "En *-ουμε* y *-ουν* está el par *ου*, que suena «u»: *μένουμε* «ménume», *μένουν* «ménun». Muchas veces vas a oír *μένουνε*, con una *-ε* de más al final: es lo mismo, más coloquial.",
                 "q": [
                     q("Completá: *Εμείς ___ ελληνικά.*", "μαθαίνουμε", ["μαθαίνουμε", "μαθαίνουν", "μαθαίνετε"]),
                     q("Completá: *Ο Νίκος και η Ελένη ___ εδώ.*", "μένουν", ["μένουν", "μένει", "μένουμε"]),
@@ -164,7 +164,7 @@ WEEK = {
                 "table": {"head": ["El lugar", "«en…»", "Suena"], "rows": [
                     ["η Αθήνα", "στην Αθήνα", "«stin athína»"],
                     ["η Ελλάδα", "στην Ελλάδα", "«stin eláda»"],
-                    ["η Αργεντινή", "στην Αργεντινή", "«stin aryentiní»"],
+                    ["η Αργεντινή", "στην Αργεντινή", "«stin aryendiní»"],
                     ["το Μπουένος Άιρες", "στο Μπουένος Άιρες", "«sto buénos áires»"],
                     ["το Μεξικό", "στο Μεξικό", "«sto mexikó»"],
                     ["ο Πειραιάς", "στον Πειραιά", "«ston pireá»"],
@@ -198,7 +198,7 @@ WEEK = {
                     ["Δεν ξέρω ελληνικά, αλλά μαθαίνω *τώρα*.", "No sé griego, pero estoy aprendiendo ahora."],
                 ],
                 "warn": "El castellano dice «el griego», en singular; el griego dice *τα ελληνικά*, en plural, y **sin mayúscula**. *η Ελλάδα* es el país; *ελληνικά*, el idioma.",
-                "tip": "En *αγγλικά*, el par *γγ* suena «ng», como en *συγγνώμη*: «angliká». Y los tres idiomas llevan el acento en la última: «eliniká, ispaniká, angliká».",
+                "tip": "En *αγγλικά*, el par *γγ* suena «ng», como en *Αγγλία* (Inglaterra): «angliká». Y los tres idiomas llevan el acento en la última: «eliniká, ispaniká, angliká».",
                 "more": ["«Un poco de griego» se dice de dos maneras: *Ξέρω λίγο ελληνικά* o *Ξέρω λίγα ελληνικά* (con *λίγα*, que concuerda con el plural). Las dos se usan."],
                 "q": [
                     q("¿Cómo decís «Aprendo griego»?", "Μαθαίνω ελληνικά.", ["Μαθαίνω ελληνικά.", "Μαθαίνω Ελλάδα.", "Μαθαίνω ελληνικός."]),
@@ -253,7 +253,7 @@ WEEK = {
     ],
     "items": [
         # parte 0 — el presente (1-20)
-        ch(0, "¿Qué significa?", "μένω", "vivo", ["vivo", "vivir", "vivís"], "El verbo griego se nombra por el «yo»: *μένω* «méno» es «vivo». No hay infinitivo."),
+        ch(0, "¿Qué significa?", "μένω", "vivo", ["vivo", "vive", "vivís"], "El verbo griego se nombra por el «yo»: *μένω* «méno» es «vivo». No hay infinitivo."),
         ch(0, FORMA, "Εσύ ___ στην Αθήνα.", "μένεις", ["μένεις", "μένει", "μένω"], "Con *εσύ*, la terminación es *-εις*: *μένεις* «ménis»."),
         ch(0, FORMA, "Η Μαρία ___ στο Μπουένος Άιρες.", "δουλεύει", ["δουλεύει", "δουλεύεις", "δουλεύω"], "*Η Μαρία* = *αυτή* → *-ει*: *δουλεύει* «dulévi», sin *ς*."),
         ch(0, FORMA, "Εμείς ___ ελληνικά.", "μαθαίνουμε", ["μαθαίνουμε", "μαθαίνουν", "μαθαίνετε"], "Con *εμείς* va *-ουμε*: *μαθαίνουμε* «mathénume»."),

@@ -13,7 +13,8 @@
  *
  * Los textos son del paquete de cada idioma (docs/lang/<código>/
  * letture_data.js → window.LETTURE_DATA: EPISODI, SERIES, MC_SKIP, vf,
- * hunt) más «La settimana» / «A semana» (letture_settimana.js →
+ * hunt; con otro alfabeto, además letters y fold; today, para ofrecer las
+ * lecturas en la pantalla de hoy) más «La settimana» / «A semana» (letture_settimana.js →
  * window.LettureSettimana).  Cada texto: text, gloss {palabra: significado},
  * questions de comprensión (en castellano, sobre el sentido), vf opcional
  * (verdadero / falso / no se dice, en la lengua meta) y hunt {label,

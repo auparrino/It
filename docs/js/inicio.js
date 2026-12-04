@@ -187,7 +187,38 @@
       (nm ? "<b>" + nm.ico + " " + esc(nm.title) + ' <span class="hs-min">' + min + "′</span></b>" +
             '<span class="muted">' + nm.sub + "</span>" +
             '<span class="row" style="margin-top:12px"><button class="btn" id="hoyfirst">▶︎ Empezar</button></span>' : "") +
-      '<span class="muted small" style="margin-top:10px">Después de esta lección aparece tu plan del día: el repaso de lo que viste, el paso siguiente y algo para leer.</span></div>';
+      '<span class="muted small" style="margin-top:10px">' + esc(firstNote(w.week)) + "</span></div>";
+  }
+  // What comes after the first lesson.  A course whose readings start
+  // later (Greek: week 3) says from when there is something to read.
+  function firstNote(week) {
+    var rt = H.readToday ? H.readToday() : null;
+    if (rt && rt.firstWeek > week) return "Después de esta lección aparece tu plan del día: el repaso de lo que viste y el paso siguiente. " +
+      "Desde la semana " + rt.firstWeek + ", también algo para leer.";
+    return "Después de esta lección aparece tu plan del día: el repaso de lo que viste, el paso siguiente y algo para leer.";
+  }
+
+  /* «Para leer hoy»: the readings of the week, and the ones of earlier
+     weeks still unread, as a card of Oggi right under the main button
+     (app.js renderOggi).  Only for a package that asks for it
+     (LETTURE_DATA.today → H.readToday): reading is what brings this
+     learner back, so it is never folded under «Más».  Three at most. */
+  var LEER_MAX = 3;
+  function leerHoy() {
+    var rt = H && H.readToday ? H.readToday() : null;
+    if (!rt || !rt.title || !rt.list.length) return "";
+    var w = H.week(), Pl = root.Plan;
+    var pend = rt.list.filter(function (r) { return !r.done; }).length;
+    return '<div class="card leerhoy" id="leerhoy"><b>' + esc(rt.title) + "</b>" +
+      '<span class="muted small"> · ' + (pend ? (pend === 1 ? "una sin leer" : pend + " sin leer") : "las de esta semana, leídas") + "</span>" +
+      '<div class="eps">' + rt.list.slice(0, LEER_MAX).map(function (r) {
+        var min = Pl ? Pl.readMinutes(r.words, Pl.levelOf({ level: r.level })) : 3;
+        return '<button class="ep' + (r.done ? " done" : "") + '" data-leer="' + esc(r.id) + '"><span class="e">' + r.emoji + "</span>" +
+          '<span><b lang="' + esc(r.lang || "") + '">' + esc(r.title) + "</b>" +
+          '<span class="muted">' + (r.tema ? esc(r.tema) + " · " : "") + (r.week === w.week ? "esta semana" : "semana " + r.week) +
+          " · " + r.words + " palabras · " + min + "′</span></span>" +
+          (r.done ? '<span class="score">' + r.pct + "%</span>" : "") + "</button>";
+      }).join("") + "</div></div>";
   }
 
   /* ------------------------------------------------------------- «Hoy» */
@@ -462,6 +493,9 @@
       if (nm) H.startMission(nm.kind, nm.arg, w.week);
     });
     on("toprog2", function () { H.show("progreso"); });
+    doc.querySelectorAll("[data-leer]").forEach(function (b) {
+      b.onclick = function () { H.openReading(b.dataset.leer); };
+    });
     doc.querySelectorAll("[data-hlater]").forEach(function (b) {
       b.onclick = function () {
         var id = b.dataset.hlater;
@@ -488,7 +522,7 @@
   function attach(host) { H = host; }
 
   var api = { attach: attach, owns: owns, render: render, wire: wire, boot: boot, needs: needs, firstMode: firstMode,
-              oggiTop: oggiTop, habit: habit, pickHabit: pickHabit, resultButton: resultButton, isDone: isDone,
+              oggiTop: oggiTop, leerHoy: leerHoy, habit: habit, pickHabit: pickHabit, resultButton: resultButton, isDone: isDone,
               plan: plan, hoy: hoy, checkPhase: checkPhase, shareYear: shareYear, moreOpen: moreOpen, SNOOZE: SNOOZE };
   if (typeof module === "object" && module.exports) module.exports = api;
   root.Inicio = api;

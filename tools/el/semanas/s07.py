@@ -1,34 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 7 — Τι ώρα είναι;  Los números hasta 100, la hora, los días y los verbos en -άω."""
-import re
-
-from base import q, ch, li, cz, tr, ty, fx, di  # noqa: F401
-
-# formas que valen las dos: επτά / εφτά, οκτώ / οχτώ, εννέα / εννιά, μία / μια, la ν final
-_PARES = [
-    (r"επτά", "εφτά"), (r"Επτά", "Εφτά"),
-    (r"οκτώ", "οχτώ"), (r"Οκτώ", "Οχτώ"),
-    (r"εννέα", "εννιά"), (r"Εννέα", "Εννιά"),
-    (r"(?<![Ͱ-Ͽ])μία(?![Ͱ-Ͽ])", "μια"),
-    (r"(?<![Ͱ-Ͽ])Μία(?![Ͱ-Ͽ])", "Μια"),
-    (r"στον σταθμό", "στο σταθμό"),
-    (r"έναν χυμό", "ένα χυμό"),
-    (r"Τη Δευτέρα", "Την Δευτέρα"), (r"τη Δευτέρα", "την Δευτέρα"),
-]
-
-
-def var(*frases):
-    """Las frases y sus variantes de escritura, para «accept»."""
-    out = []
-    for f in frases:
-        ops = [f]
-        for rx, b in _PARES:
-            ops += [re.sub(rx, b, o) for o in ops if re.search(rx, o)]
-        for o in ops:
-            if o not in out:
-                out.append(o)
-    return out
-
+from base import q, ch, li, cz, tr, ty, fx, di, var  # noqa: F401
 
 NUM = "¿Qué número es?"
 HORA = "¿Qué hora es?"
@@ -179,7 +151,7 @@ WEEK = {
                     ["Έχω *ραντεβού* στις τρεις.", "Tengo una cita a las tres."],
                 ],
                 "warn": "*στις* es «a las», no «son las». *Είναι πέντε* = son las cinco; *στις πέντε* = a las cinco. Y con la una, *στη μία*, nunca «στις μία».",
-                "tip": "*στις* es de la familia de *στον, στην, στο*: es *σε* + el artículo femenino en plural (las horas son varias; la una, una sola). El plural se ve la semana que viene; por ahora, aprendelo pegado a la hora.",
+                "tip": "*στις* es de la familia de *στον, στην, στο*: es *σε* + el artículo femenino en plural (las horas son varias; la una, una sola). El plural llega en la semana 8 y ese artículo, *τις*, en la 9; por ahora, aprendelo pegado a la hora.",
                 "more": [
                     "*το ραντεβού* es la cita o el turno: con un amigo, con el médico, en el banco. Es neutro y no cambia nunca: *Έχω ραντεβού στις πέντε*.",
                     "Para reconocer: «como a las cinco» es *κατά τις πέντε* y «hasta las cinco», *μέχρι τις πέντε*.",
@@ -284,11 +256,11 @@ WEEK = {
                     ["Τι ώρα *ξυπνάς*; – *Ξυπνάω* νωρίς, στις έξι.", "¿A qué hora te despertás? – Me despierto temprano, a las seis."],
                     ["Το παιδί *πεινάει*.", "El nene tiene hambre."],
                     ["*Διψάμε*. Θέλουμε νερό.", "Tenemos sed. Queremos agua."],
-                    ["Ο Πέτρος *αγαπάει* την Ελένη.", "Pedro quiere a Elena."],
+                    ["Ο Πέτρος *αγαπάει* την Ελένη.", "Petros quiere a Eleni."],
                     ["*Ρωτάω* πού είναι ο σταθμός.", "Pregunto dónde queda la estación."],
                 ],
                 "warn": "No traduzcas «tengo hambre» con *έχω*: se dice *πεινάω*, y «tengo sed», *διψάω*. Y *ξυπνάω* no lleva «me»: *Ξυπνάω στις επτά*, me despierto a las siete.",
-                "tip": "La persona a la que le preguntás va en acusativo, directa: *Ρωτάω τον Νίκο*, «le pregunto a Nico». Lo mismo con *αγαπάω*: *Αγαπάω την Ελλάδα*.",
+                "tip": "La persona a la que le preguntás va en acusativo, directa: *Ρωτάω τον Νίκο*, «le pregunto a Nikos». Lo mismo con *αγαπάω*: *Αγαπάω την Ελλάδα*.",
                 "q": [
                     q("¿Cómo se dice «tengo hambre»?", "Πεινάω.", ["Πεινάω.", "Έχω πεινάω.", "Διψάω."]),
                     q("Completá: *Το πρωί η Άννα ___ στις έξι.*", "ξυπνάει", ["ξυπνάει", "ξυπνάς", "ξυπνάω"]),
@@ -356,8 +328,8 @@ WEEK = {
         cz(1, "Completá: «a las nueve».", "Έχουμε ραντεβού ___ εννέα.", "στις", note="*στις* + hora: *στις εννέα*."),
         cz(1, "Completá con el artículo del día.", "___ Σάββατο δεν δουλεύω.", "Το", ["Το", "το"], "*το Σάββατο* es el único día neutro; para decir cuándo, queda igual."),
         cz(1, "Completá: «a la noche».", "Το ___ διαβάζω ένα βιβλίο.", "βράδυ", note="*το βράδυ*, sin preposición: «a la noche». Termina en *υ*."),
-        tr(1, "Hoy es lunes.", "Σήμερα είναι Δευτέρα.", note="Para decir qué día es, sin artículo y con mayúscula: *Δευτέρα*."),
-        tr(1, "La clase es a las seis y media.", "Το μάθημα είναι στις έξι και μισή.", note="*στις* + la hora, y después los minutos: *στις έξι και μισή*."),
+        tr(1, "Hoy es lunes.", "Σήμερα είναι Δευτέρα.", ["Είναι Δευτέρα σήμερα.", "Σήμερα έχουμε Δευτέρα."], note="Para decir qué día es, sin artículo y con mayúscula: *Δευτέρα*."),
+        tr(1, "La clase es a las seis y media.", "Το μάθημα είναι στις έξι και μισή.", ["Στις έξι και μισή είναι το μάθημα.", "Το μάθημα είναι στις εξίμισι."], note="*στις* + la hora, y después los minutos: *στις έξι και μισή*."),
         tr(1, "El sábado vamos a la playa.", "Το Σάββατο πάμε στην παραλία.", ["Το Σάββατο πάμε στην παραλία.", "Πάμε στην παραλία το Σάββατο.", "Το Σάββατο εμείς πάμε στην παραλία."], "El día, sin preposición: *το Σάββατο*."),
         tr(1, "¿Cuándo tenés clase?", "Πότε έχεις μάθημα;", ["Πότε έχεις μάθημα;", "Πότε έχεις μάθημα εσύ;", "Εσύ πότε έχεις μάθημα;"], "*Πότε* (¿cuándo?), con el acento en la primera."),
         ty(1, "Contestá en griego: el martes a las cuatro.", "Πότε έχεις ραντεβού; (el martes a las cuatro)", "Την Τρίτη στις τέσσερις.", ["Την Τρίτη στις τέσσερις.", "Έχω ραντεβού την Τρίτη στις τέσσερις.", "Την Τρίτη, στις τέσσερις."], "El día en acusativo (*την Τρίτη*) y la hora en femenino (*στις τέσσερις*)."),
@@ -368,7 +340,7 @@ WEEK = {
         ch(2, "Elegí la forma de ξυπνάω.", "Η Σοφία ___ νωρίς το πρωί.", "ξυπνάει", ["ξυπνάει", "ξυπνάω", "ξυπνάνε"], "Ella: *ξυπνάει*."),
         ch(2, "Elegí la forma de περπατάω.", "Εμείς ___ στην παραλία.", "περπατάμε", ["περπατάμε", "περπατάτε", "περπατάνε"], "Con *εμείς*: *περπατάμε*, como «caminamos»."),
         ch(2, "¿Cómo se dice?", "«Tengo sed.»", "Διψάω.", ["Διψάω.", "Έχω διψάω.", "Πεινάω."], "«Tener sed» es un verbo: *διψάω*. *πεινάω* es «tener hambre»."),
-        ch(2, SIG, "Ο Νίκος και η Άννα πεινάνε.", "Nico y Ana tienen hambre.", ["Nico y Ana tienen hambre.", "Nico y Ana tienen sed.", "Nico y Ana caminan."], "*πεινάνε*: ellos tienen hambre."),
+        ch(2, SIG, "Ο Νίκος και η Άννα πεινάνε.", "Nikos y Anna tienen hambre.", ["Nikos y Anna tienen hambre.", "Nikos y Anna tienen sed.", "Nikos y Anna caminan."], "*πεινάνε*: ellos tienen hambre."),
         li(2, "ρωτάω", ["ρωτάω", "περπατάω", "αγαπάω"], "*ρωτάω*: preguntar. Empieza con *ρ*, que es una r."),
         cz(2, "Completá con la forma de μιλάω.", "Ο Κώστας και η Ελένη ___ ισπανικά.", "μιλάνε", ["μιλάνε", "μιλούν", "μιλούνε", "μιλάν"], "Son dos, «ellos»: *μιλάνε*."),
         cz(2, "Completá con la forma de ξυπνάω.", "Τι ώρα ___ εσύ το πρωί;", "ξυπνάς", note="Con *εσύ*: *ξυπνάς*."),
@@ -383,6 +355,6 @@ WEEK = {
         cz(2, "Completá con στον, στην o στο.", "Το φαρμακείο είναι δίπλα ___ τράπεζα.", "στην", note="Repaso de la semana 6: *δίπλα* va con *σε*, y *η τράπεζα* es femenino: *στην τράπεζα*."),
         ch(2, "Elegí la forma de πάω.", "Η Άννα και ο Πέτρος ___ στο αεροδρόμιο με το ταξί.", "πάνε", ["πάνε", "πάει", "πάμε"], "Repaso de la semana 6: son dos, «ellos»: *πάνε*."),
         tr(2, "Quiero un jugo, por favor.", "Θέλω έναν χυμό, παρακαλώ.", var("Θέλω έναν χυμό, παρακαλώ.", "Εγώ θέλω έναν χυμό, παρακαλώ."), "Repaso de la semana 5: lo que querés va en acusativo: *έναν χυμό*."),
-        fx(2, "Πίνω ένας καφές το πρωί.", "ένας καφές", "έναν καφέ", "caso", "Repaso de la semana 5: lo que tomás va en acusativo: *έναν καφέ*.", ["Πίνω ένα καφέ το πρωί."]),
+        fx(2, "Πίνω ένας καφές το πρωί.", "ένας καφές", "έναν καφέ", "caso", "Repaso de la semana 5: lo que tomás va en acusativo: *έναν καφέ*, con la *ν* porque sigue una *κ*."),
     ],
 }

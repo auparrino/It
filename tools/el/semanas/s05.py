@@ -1,44 +1,16 @@
 # -*- coding: utf-8 -*-
 """Semana 5 — Έναν καφέ, παρακαλώ.  El acusativo singular, los números 0-10, pedir y pagar."""
-import re
-
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, ch, li, cz, tr, ty, fx, di, TON, var  # noqa: F401
 
 FORMA = "Elegí la forma correcta."
 ART = "Completá con el artículo (τον, την, το)."
 UN = "Completá con έναν, μία o ένα."
 
-# Las dos maneras de escribir lo mismo: todas valen en lo que el alumno escribe.
-_PARES = [("Μία", "Μια"), ("μία", "μια"), ("τη", "την"), ("μπίρα", "μπύρα"),
-          ("επτά", "εφτά"), ("οκτώ", "οχτώ"), ("εννέα", "εννιά"),
-          ("Επτά", "Εφτά"), ("Οκτώ", "Οχτώ"), ("Εννέα", "Εννιά")]
-
-
-def _otra(texto, a, b):
-    return re.sub(r"(?<![Ͱ-Ͽ])%s(?![Ͱ-Ͽ])" % a, b, texto)
-
-
-def var(*bases):
-    """Las variantes de escritura de cada respuesta (μία / μια, τη / την,
-    μπίρα / μπύρα, επτά / εφτά…, con coma o sin coma)."""
-    out = list(bases)
-    for a, b in _PARES:
-        for x in list(out):
-            for y in (_otra(x, a, b), _otra(x, b, a)):
-                if y not in out:
-                    out.append(y)
-    for x in list(out):
-        y = x.replace(", ", " ")
-        if y not in out:
-            out.append(y)
-    return out
-
-
 WEEK = {
     "week": 5,
     "title": "Έναν καφέ, παρακαλώ",
     "level": "A1",
-    "focus": "La primera vez que una palabra griega cambia según lo que hace en la oración: el acusativo. Es lo que necesitás para pedir, y solo se nota en el masculino.",
+    "focus": "La primera vez que una palabra griega cambia según lo que hace en la oración: el acusativo. Es lo que necesitás para pedir, y donde más se nota es en el masculino.",
     "fare": "Pedir algo de tomar y de comer, decir cómo lo querés, contar hasta diez, preguntar cuánto sale y pedir la cuenta.",
     "tema": "El acusativo singular (τον, την, το; έναν, μία, ένα), los números del 0 al 10, πόσο κάνει;, τρώω y πίνω, με / χωρίς",
     "keys": [
@@ -77,7 +49,7 @@ WEEK = {
                 "tip": "La receta del masculino: al artículo le ponés una *ν* (*ο → τον*) y al nombre le sacás la *ς* (*χυμός → χυμό*). El acento no se mueve.",
                 "q": [
                     q("Completá: *Θέλω ___ καφέ.*", "τον", ["τον", "ο", "το"]),
-                    q("¿Cuál es el acusativo de *ο χάρτης*?", "τον χάρτη", ["τον χάρτη", "τον χάρτης", "το χάρτη"]),
+                    q("¿Cuál es el acusativo de *ο χάρτης*?", "τον χάρτη", ["τον χάρτη", "τον χάρτης", "ο χάρτη"]),
                     q("Completá: *___ είναι καλός.*", "Ο χυμός", ["Ο χυμός", "Τον χυμό", "Ο χυμό"]),
                 ],
             },
@@ -191,7 +163,7 @@ WEEK = {
                 "tip": "Para pedir el café a tu gusto alcanza con tres palabras: *με γάλα*, *με ζάχαρη*, *χωρίς ζάχαρη*.",
                 "q": [
                     q("¿Qué significa *τσάι χωρίς ζάχαρη*?", "té sin azúcar", ["té sin azúcar", "té con azúcar", "té con leche"]),
-                    q("Completá: *Τρώω με ___ Νίκο.*", "τον", ["τον", "ο", "το"]),
+                    q("Completá: *Τρώω με ___ Νίκο.*", "τον", ["τον", "ο", "την"]),
                 ],
             },
             {
@@ -293,7 +265,7 @@ WEEK = {
     "items": [
         # parte 0 — el acusativo (1-20)
         ch(0, FORMA, "Θέλω ___ καφέ.", "έναν", ["έναν", "ένας", "ένα"], "Lo que querés va en acusativo: *ένας* → *έναν*. Y *καφές* ya perdió la *-ς*."),
-        ch(0, FORMA, "Ο Νίκος πίνει ___ χυμό.", "τον", ["τον", "ο", "το"], "*ο χυμός* es masculino y acá es lo que se toma: *τον χυμό*."),
+        ch(0, FORMA, "Ο Νίκος πίνει ___ χυμό.", "τον", ["τον", "ο", "την"], "*ο χυμός* es masculino y acá es lo que se toma: *τον χυμό*."),
         ch(0, FORMA, "Η Μαρία θέλει ___ σαλάτα.", "μία", ["μία", "έναν", "ένα"], "*η σαλάτα* es femenino: *μία*, igual que en nominativo."),
         ch(0, FORMA, "Έχεις ___ κλειδί;", "το", ["το", "τον", "την"], "*το κλειδί* es neutro, aunque «la llave» sea femenino: en acusativo no cambia."),
         ch(0, "Elegí la forma del nombre.", "Ξέρω τον ___.", "Νίκο", ["Νίκο", "Νίκος", "Νίκε"], "También los nombres pierden la *-ς*: *ο Νίκος* → *τον Νίκο*."),
@@ -304,8 +276,8 @@ WEEK = {
         cz(0, ART, "Ξέρεις ___ δρόμο;", "τον", note="*ο δρόμος* → *τον δρόμο*: el camino es lo que sabés."),
         cz(0, UN, "Θέλω ___ γλυκό.", "ένα", note="*το γλυκό* es neutro: *ένα*, sin cambios."),
         cz(0, "Poné en acusativo la palabra *ο φίλος*.", "Έχω έναν ___ στην Αθήνα.", "φίλο", note="*-ος* → *-ο*: *έναν φίλο*."),
-        ty(0, "Poné en acusativo, con su artículo.", "ο σερβιτόρος → Ξέρω …", "τον σερβιτόρο", ["τον σερβιτόρο", "Ξέρω τον σερβιτόρο."], "*ο* → *τον* y *-ος* → *-ο*: *τον σερβιτόρο*."),
-        cz(0, ART, "Θέλω ___ μπίρα, όχι το κρασί.", "την", ["την", "τη"], "*η μπίρα* → *την μπίρα*: en femenino solo cambia el artículo. Delante de *μπ* la *ν* se mantiene."),
+        ty(0, "Poné en acusativo, con su artículo.", "ο άντρας → Ξέρω …", "τον άντρα", ["τον άντρα", "Ξέρω τον άντρα."], "*ο* → *τον* y *-ας* → *-α*: *τον άντρα*."),
+        cz(0, ART, "Θέλω ___ μπίρα, όχι το κρασί.", "την", note="*η μπίρα* → *την μπίρα*: en femenino solo cambia el artículo. Delante de *μπ* la *ν* se mantiene."),
         tr(0, "Quiero un café.", "Θέλω έναν καφέ.", ["Θέλω έναν καφέ.", "Εγώ θέλω έναν καφέ."], "*ένας καφές* → *έναν καφέ*: el objeto de *θέλω* va en acusativo."),
         tr(0, "Conozco a María.", "Ξέρω τη Μαρία.", var("Ξέρω τη Μαρία.", "Εγώ ξέρω τη Μαρία.", "Τη Μαρία ξέρω."), "Sin «a»: el artículo en acusativo alcanza. *η Μαρία* → *τη Μαρία* (o *την Μαρία*)."),
         tr(0, "Nikos tiene la llave.", "Ο Νίκος έχει το κλειδί.", ["Ο Νίκος έχει το κλειδί.", "Το κλειδί έχει ο Νίκος.", "Το κλειδί το έχει ο Νίκος."], "*ο Νίκος* es el sujeto (nominativo) y *το κλειδί*, neutro, no cambia."),

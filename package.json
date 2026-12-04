@@ -12,7 +12,7 @@
     "test:de": "node tools/de/test_curso.js",
     "test:el": "python3 tools/el/check_semana.py && node tools/el/test_curso.js",
     "test:pt": "node tools/pt/test_conjugator.js && node tools/pt/test_game.js && node tools/pt/test_frasi.js && node tools/pt/test_diagnosi.js && node tools/pt/test_variantes.js && node tools/pt/test_registro.js && node tools/pt/test_scrivi.js && node tools/pt/test_memoria.js && node tools/pt/test_suoni.js",
-    "build": "python3 tools/it/build_bank.py && python3 tools/it/build_course.py && python3 tools/pt/build_bank.py && python3 tools/pt/build_course.py && python3 tools/de/build_course.py && python3 tools/el/build_course.py && python3 tools/lib/formule.py && node tools/lib/build_tramo.js && node tools/lib/build_radio.js && npm run build:biblioteca",
+    "build": "python3 tools/it/build_bank.py && python3 tools/it/build_course.py && python3 tools/pt/build_bank.py && python3 tools/pt/build_course.py && python3 tools/de/build_course.py && python3 tools/el/build_course.py && python3 tools/el/build_lecturas.py && python3 tools/lib/formule.py && node tools/lib/build_tramo.js && node tools/lib/build_radio.js && npm run build:biblioteca",
     "cobertura": "node tools/audit/cobertura.js",
     "sim": "node tools/lib/sim_carriera.js it && node tools/lib/sim_carriera.js pt && node tools/lib/sim_carriera.js de && node tools/lib/sim_carriera.js el",
     "smoke": "NODE_PATH=$(npm root -g) node tools/lib/smoke_browser.js && npm run smoke:correccion",

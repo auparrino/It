@@ -174,7 +174,7 @@ WEEK = {
                     ["Καλημέρα!", "«kaliméra»", "buen día, hasta el mediodía"],
                     ["Καλησπέρα!", "«kalispéra»", "buenas tardes, al llegar, desde la tarde"],
                     ["Καληνύχτα!", "«kaliníjta»", "buenas noches, al despedirte o antes de dormir"],
-                    ["Αντίο!", "«adío»", "adiós"],
+                    ["Αντίο!", "«andío»", "adiós"],
                     ["Τα λέμε!", "«ta léme»", "nos vemos"],
                 ]},
                 "ex": [
@@ -184,7 +184,7 @@ WEEK = {
                 ],
                 "warn": "*Καληνύχτα* no sirve para saludar al llegar de noche: eso es *Καλησπέρα*. *Καληνύχτα* es siempre una despedida.",
                 "tip": "*Καλημέρα* es *καλή* (buena) + *μέρα* (día), todo junto. Igual *καλησπέρα* y *καληνύχτα*: por eso empiezan los tres con *καλη-*.",
-                "more": ["En *Αντίο* aparece *ντ*: al principio de palabra suena «d», y adentro «nd» (o directamente «d»). Los pares de consonantes como este se ven en la semana 2."],
+                "more": ["En *Αντίο* aparece *ντ*: al principio de palabra suena «d», y adentro «nd» (mucha gente dice directamente «d»). Los pares de consonantes como este se ven en la semana 2."],
                 "q": [
                     q("Entrás a una taberna a las 21 h. ¿Qué decís?", "Καλησπέρα!", ["Καλησπέρα!", "Καληνύχτα!", "Καλημέρα!"]),
                     q("Saludás a una señora que no conocés. ¿Qué decís?", "Γεια σας!", ["Γεια σας!", "Γεια σου!", "Καληνύχτα!"]),

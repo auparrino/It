@@ -1,32 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 6 — Πού είναι;  σε + artículo, πάω, el transporte y las indicaciones."""
-import re
-
-from base import q, ch, li, cz, tr, ty, fx, di  # noqa: F401
-
-# formas que valen las dos: la ν final que se puede caer, μία / μια
-_PARES = [
-    (r"στον σταθμό", "στο σταθμό"),
-    (r"στη δουλειά", "στην δουλειά"),
-    (r"στη θάλασσα", "στην θάλασσα"),
-    (r"(?<![Ͱ-Ͽ])μία(?![Ͱ-Ͽ])", "μια"),
-    (r"(?<![Ͱ-Ͽ])Μία(?![Ͱ-Ͽ])", "Μια"),
-    (r"και ένα(?![Ͱ-Ͽ])", "κι ένα"),
-]
-
-
-def var(*frases):
-    """Las frases y sus variantes de escritura, para «accept»."""
-    out = []
-    for f in frases:
-        ops = [f]
-        for rx, b in _PARES:
-            ops += [re.sub(rx, b, o) for o in ops if re.search(rx, o)]
-        for o in ops:
-            if o not in out:
-                out.append(o)
-    return out
-
+from base import q, ch, li, cz, tr, ty, fx, di, var  # noqa: F401
 
 ART = "Completá con στον, στην o στο."
 PAO = "Completá con la forma de πάω."
@@ -44,7 +18,7 @@ WEEK = {
         "*σε* es «en» y también «a»: *Είμαι στο ξενοδοχείο* / *Πάω στο ξενοδοχείο*.",
         "*πάω* es irregular y corto: *πάω, πας, πάει, πάμε, πάτε, πάνε*.",
         "El transporte va con *με* + artículo: *με το λεωφορείο, με το πλοίο*; a pie, *με τα πόδια*.",
-        "*δίπλα* y *κοντά* piden *σε*; *απέναντι* y *μακριά* piden *από*: *δίπλα στην τράπεζα, απέναντι από τον σταθμό*.",
+        "*δίπλα* y *κοντά* van con *σε*; *απέναντι* y *μακριά*, con *από*: *δίπλα στην τράπεζα, απέναντι από τον σταθμό*.",
         "*Υπάρχει…;* pregunta si hay algo: *Υπάρχει φαρμακείο εδώ κοντά;*",
     ],
     "lesson": {
@@ -64,7 +38,7 @@ WEEK = {
                     ["neutro", "σε + το → στο", "στο λιμάνι", "en el puerto, al puerto"],
                 ]},
                 "ex": [
-                    ["Ο Νίκος είναι *στον* σταθμό.", "Nico está en la estación."],
+                    ["Ο Νίκος είναι *στον* σταθμό.", "Nikos está en la estación."],
                     ["Η Μαρία δουλεύει *στην* τράπεζα.", "María trabaja en el banco."],
                     ["Το πλοίο είναι *στο* λιμάνι.", "El barco está en el puerto."],
                     ["Τρώμε *στην* ταβέρνα.", "Comemos en la taberna."],
@@ -86,7 +60,7 @@ WEEK = {
                     ["*Πάω στο* αεροδρόμιο.", "Voy al aeropuerto."],
                     ["Μένουμε *σε ένα* ξενοδοχείο.", "Paramos en un hotel."],
                     ["Το κλειδί είναι *στο* τραπέζι.", "La llave está en la mesa."],
-                    ["Πάω *στον* Νίκο.", "Voy a lo de Nico."],
+                    ["Πάω *στον* Νίκο.", "Voy a lo de Nikos."],
                 ],
                 "warn": "No busques una palabra distinta para «a»: «Πάω σε το λιμάνι» y «Πάω το λιμάνι» no existen. Siempre *Πάω στο λιμάνι*.",
                 "tip": "*στο* también es «sobre» cuando hablás de un mueble: *στο τραπέζι*, en la mesa. Con una persona es «a lo de»: *στον Νίκο*, *στη Μαρία*.",
@@ -115,7 +89,7 @@ WEEK = {
                     ["Η τράπεζα είναι *στην* πλατεία.", "El banco está en la plaza."],
                     ["Δουλεύω *στο* φαρμακείο.", "Trabajo en la farmacia."],
                     ["Είμαστε *στον* σταθμό.", "Estamos en la estación."],
-                    ["Η Άννα είναι *στο* σούπερ μάρκετ.", "Ana está en el supermercado."],
+                    ["Η Άννα είναι *στο* σούπερ μάρκετ.", "Anna está en el supermercado."],
                 ],
                 "warn": "«La estación» es masculino (*ο σταθμός*), «el banco» es femenino (*η τράπεζα*) y «la farmacia» es neutro (*το φαρμακείο*). No traduzcas el artículo: aprendé cada lugar con el suyo.",
                 "tip": "Los lugares en *-είο* son siempre neutros y llevan el acento ahí: *φαρμακείο, ξενοδοχείο, γραφείο*. *Το σούπερ μάρκετ* es una palabra prestada: neutro, y no cambia nunca.",
@@ -138,7 +112,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["Πού *πας*; – *Πάω* στο σούπερ μάρκετ.", "¿Adónde vas? – Voy al supermercado."],
-                    ["Ο Γιώργος *πάει* στον σταθμό.", "Jorge va a la estación."],
+                    ["Ο Γιώργος *πάει* στον σταθμό.", "Yorgos va a la estación."],
                     ["*Πάμε* στην ταβέρνα;", "¿Vamos a la taberna?"],
                     ["Δεν *πάνε* στο γραφείο τώρα.", "No van a la oficina ahora."],
                 ],
@@ -197,7 +171,7 @@ WEEK = {
                     ["Το σούπερ μάρκετ είναι *εδώ κοντά*.", "El supermercado está acá cerca."],
                 ],
                 "warn": "*δεξιά* y *αριστερά* ya quieren decir «a la derecha» y «a la izquierda» enteros: no hace falta agregarles nada. *Πάτε δεξιά*, y listo.",
-                "tip": "Cuatro terminan con el acento en la última: *κοντά, μακριά, δεξιά, αριστερά*. *ευθεία* suena «efthía»: el par *ευ* es «ef», como en *ευχαριστώ*.",
+                "tip": "Seis de los siete llevan el acento en la última: *εδώ, εκεί, κοντά, μακριά, δεξιά, αριστερά*. El otro, *ευθεία*, suena «efthía»: el par *ευ* es «ef», como en *ευχαριστώ*.",
                 "q": [
                     q("¿Qué significa *αριστερά*?", "a la izquierda", ["a la izquierda", "a la derecha", "derecho"]),
                     q("El aeropuerto queda a 40 km. ¿Qué decís?", "Είναι μακριά.", ["Είναι μακριά.", "Είναι κοντά.", "Είναι εδώ."]),
@@ -205,7 +179,7 @@ WEEK = {
             },
             {
                 "h": "Al lado de, enfrente de, cerca de, lejos de",
-                "r": "Para ubicar una cosa respecto de otra, el adverbio se une con una preposición, y cada uno tiene la suya: *δίπλα* (al lado) y *κοντά* van con **σε**; *απέναντι* (enfrente) y *μακριά* van con **από**. Después, el acusativo.",
+                "r": "Para ubicar una cosa respecto de otra, el adverbio se une con una preposición: *δίπλα* (al lado) y *κοντά* van con **σε**; *απέναντι* (enfrente) y *μακριά*, con **από**. Después, el acusativo.",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["δίπλα σε", "al lado de", "δίπλα στην τράπεζα"],
                     ["κοντά σε", "cerca de", "κοντά στο λιμάνι"],
@@ -220,10 +194,13 @@ WEEK = {
                 ],
                 "warn": "En castellano todo va con «de»: al lado **de**, cerca **de**. En griego «cerca de» y «al lado de» van con *σε*: *κοντά στο λιμάνι*, no «κοντά από το λιμάνι».",
                 "tip": "Truco: lo que está **pegado o cerca** va con *σε* (*δίπλα, κοντά*); lo que está **separado** va con *από* (*απέναντι, μακριά*). Es el *από* de *Είμαι από την Αργεντινή*.",
-                "more": ["*από εδώ* es «de acá»: *Είναι μακριά από εδώ;*, «¿queda lejos de acá?»."],
+                "more": [
+                    "Dos de los cuatro aceptan las dos preposiciones: también se dice *δίπλα από την τράπεζα* y *απέναντι στον σταθμό*. *κοντά* va solo con *σε* y *μακριά*, solo con *από*. Usá las de la tabla y reconocé las otras.",
+                    "*από εδώ* es «de acá»: *Είναι μακριά από εδώ;*, «¿queda lejos de acá?».",
+                ],
                 "q": [
-                    q("Completá: *δίπλα ___ ξενοδοχείο* (al lado del hotel)", "στο", ["στο", "από το", "το"]),
-                    q("Completá: *απέναντι ___ τράπεζα* (enfrente del banco)", "από την", ["από την", "στην", "από η"]),
+                    q("Completá: *δίπλα ___ ξενοδοχείο* (al lado del hotel)", "στο", ["στο", "σε το", "το"]),
+                    q("Completá: *απέναντι ___ τράπεζα* (enfrente del banco)", "από την", ["από την", "με την", "από η"]),
                 ],
             },
             {
@@ -311,7 +288,7 @@ WEEK = {
         cz(0, ART, "Ο Κώστας μένει ___ Πειραιά.", "στον", note="*ο Πειραιάς* es masculino: *στον Πειραιά*, en acusativo y sin la *ς*."),
         cz(0, "Completá: «en un hotel».", "Μένουμε ___ ξενοδοχείο.", "σε ένα", ["σε ένα", "σ' ένα"], "Con *ένα* no hay contracción: *σε ένα ξενοδοχείο*."),
         tr(0, "Estoy en el hotel.", "Είμαι στο ξενοδοχείο.", ["Είμαι στο ξενοδοχείο.", "Εγώ είμαι στο ξενοδοχείο."], "*το ξενοδοχείο* es neutro: *στο ξενοδοχείο*."),
-        tr(0, "La farmacia está en la plaza.", "Το φαρμακείο είναι στην πλατεία.", note="*το φαρμακείο* es neutro y *η πλατεία*, femenino: *στην πλατεία*."),
+        tr(0, "La farmacia está en la plaza.", "Το φαρμακείο είναι στην πλατεία.", ["Στην πλατεία είναι το φαρμακείο."], note="*το φαρμακείο* es neutro y *η πλατεία*, femenino: *στην πλατεία*."),
         tr(0, "Trabajo en el banco.", "Δουλεύω στην τράπεζα.", ["Δουλεύω στην τράπεζα.", "Εγώ δουλεύω στην τράπεζα."], "«El banco» es femenino en griego: *στην τράπεζα*."),
         ty(0, "Escribí en griego.", "«en el puerto» (το λιμάνι)", "στο λιμάνι", note="*σε + το = στο*: *στο λιμάνι*."),
         fx(0, "Ο Γιώργος είναι στην σταθμό.", "στην", "στον", "genero", "*ο σταθμός* es masculino: *στον σταθμό*.", ["Ο Γιώργος είναι στο σταθμό."]),
@@ -332,13 +309,13 @@ WEEK = {
         tr(1, "¿Adónde vas?", "Πού πας;", ["Πού πας;", "Εσύ πού πας;", "Πού πας εσύ;"], "*Πού* con acento porque pregunta; *πας*, sin acento."),
         tr(1, "Vamos a la playa.", "Πάμε στην παραλία.", ["Πάμε στην παραλία.", "Εμείς πάμε στην παραλία."], "*πάμε* + *στην παραλία*: «a» y «en» son el mismo *σε*."),
         tr(1, "Voy al trabajo en colectivo.", "Πάω στη δουλειά με το λεωφορείο.", var("Πάω στη δουλειά με το λεωφορείο.", "Πάω με το λεωφορείο στη δουλειά.", "Πάω στη δουλειά με λεωφορείο.", "Εγώ πάω στη δουλειά με το λεωφορείο."), "*στη δουλειά* (delante de *δ* la *ν* se puede caer) y *με το λεωφορείο*."),
-        tr(1, "El aeropuerto está lejos.", "Το αεροδρόμιο είναι μακριά.", note="*μακριά* no cambia: es un adverbio."),
+        tr(1, "El aeropuerto está lejos.", "Το αεροδρόμιο είναι μακριά.", ["Είναι μακριά το αεροδρόμιο."], note="*μακριά* no cambia: es un adverbio."),
         ty(1, "Contestá en griego: a pie.", "Πώς πας στο γραφείο; (a pie)", "Με τα πόδια.", ["Με τα πόδια.", "Πάω με τα πόδια.", "Πάω στο γραφείο με τα πόδια."], "*με τα πόδια*: con los pies."),
         fx(1, "Εμείς πάνε στην ταβέρνα.", "πάνε", "πάμε", "conjugacion", "Con *εμείς* va *πάμε*; *πάνε* es de «ellos»."),
         di(1, "Πάμε στο λιμάνι με τα πόδια.", note="*λιμάνι* con *ι* las dos veces; *πόδια*, con el acento en la *ό*."),
         # parte 2 — preguntar el camino (37-56)
-        ch(2, "Elegí la preposición.", "Το φαρμακείο είναι δίπλα ___ τράπεζα.", "στην", ["στην", "από την", "με την"], "*δίπλα* va con *σε*: *δίπλα στην τράπεζα*."),
-        ch(2, "Elegí la preposición.", "Η ταβέρνα είναι απέναντι ___ ξενοδοχείο.", "από το", ["από το", "στο", "με το"], "*απέναντι* va con *από*: *απέναντι από το ξενοδοχείο*."),
+        ch(2, "Elegí la preposición.", "Το φαρμακείο είναι δίπλα ___ τράπεζα.", "στην", ["στην", "σε την", "με την"], "*δίπλα* va con *σε*, pegado al artículo: *δίπλα στην τράπεζα*."),
+        ch(2, "Elegí la preposición.", "Η ταβέρνα είναι απέναντι ___ ξενοδοχείο.", "από το", ["από το", "από ο", "με το"], "*απέναντι* va con *από* y el acusativo: *απέναντι από το ξενοδοχείο*."),
         ch(2, "¿Qué preguntás?", "Querés saber si hay una farmacia cerca.", "Υπάρχει φαρμακείο εδώ κοντά;", ["Υπάρχει φαρμακείο εδώ κοντά;", "Πώς είναι το φαρμακείο;", "Πού πάει το φαρμακείο;"], "*Υπάρχει…;* = ¿hay…?"),
         ch(2, "¿Qué contestás?", "Συγγνώμη, πού είναι ο σταθμός;", "Είναι εκεί, δεξιά.", ["Είναι εκεί, δεξιά.", "Πάω με το ταξί.", "Ναι, υπάρχει."], "*Πού είναι…;* pregunta dónde queda: se contesta con un lugar, *εκεί, δεξιά*."),
         ch(2, "Elegí la forma correcta.", "Υπάρχει ___ σταθμός κοντά στο λιμάνι.", "ένας", ["ένας", "έναν", "μία"], "Lo que hay es el sujeto: nominativo, *ένας σταθμός*."),
@@ -346,9 +323,9 @@ WEEK = {
         cz(2, "Completá: «cerca de la estación».", "Μένω κοντά ___ σταθμό.", "στον", ["στον", "στο"], "*κοντά* va con *σε*: *κοντά στον σταθμό*."),
         cz(2, "Completá: «lejos de la plaza».", "Το ξενοδοχείο είναι μακριά ___ την πλατεία.", "από", note="*μακριά* va con *από*: *μακριά από την πλατεία*."),
         cz(2, "Completá: «¿hay…?»", "___ σούπερ μάρκετ εδώ κοντά;", "Υπάρχει", ["Υπάρχει", "υπάρχει"], "*Υπάρχει*, con *υ* al principio: «ipárji»."),
-        tr(2, "Disculpe, ¿dónde queda la estación?", "Συγγνώμη, πού είναι ο σταθμός;", note="El lugar por el que preguntás es el sujeto: *ο σταθμός*, nominativo."),
-        tr(2, "¿Cómo voy al puerto?", "Πώς πάω στο λιμάνι;", note="*Πώς* (¿cómo?) + *πάω* + *στο λιμάνι*."),
-        tr(2, "El hotel está al lado del banco.", "Το ξενοδοχείο είναι δίπλα στην τράπεζα.", note="*δίπλα* + *σε*: *δίπλα στην τράπεζα*, no con *από*."),
+        tr(2, "Disculpe, ¿dónde queda la estación?", "Συγγνώμη, πού είναι ο σταθμός;", ["Συγγνώμη, ο σταθμός πού είναι;", "Συγγνώμη! Πού είναι ο σταθμός;", "Συγγνώμη. Πού είναι ο σταθμός;"], note="El lugar por el que preguntás es el sujeto: *ο σταθμός*, nominativo."),
+        tr(2, "¿Cómo voy al puerto?", "Πώς πάω στο λιμάνι;", ["Στο λιμάνι πώς πάω;", "Εγώ πώς πάω στο λιμάνι;"], note="*Πώς* (¿cómo?) + *πάω* + *στο λιμάνι*."),
+        tr(2, "El hotel está al lado del banco.", "Το ξενοδοχείο είναι δίπλα στην τράπεζα.", ["Το ξενοδοχείο είναι δίπλα από την τράπεζα.", "Δίπλα στην τράπεζα είναι το ξενοδοχείο."], "*δίπλα* + *σε*: *δίπλα στην τράπεζα*."),
         ty(2, "Contestá en griego: no, queda muy cerca.", "Είναι μακριά από εδώ; (no, queda muy cerca)", "Όχι, είναι πολύ κοντά.", ["Όχι, είναι πολύ κοντά.", "Όχι, πολύ κοντά.", "Όχι. Είναι πολύ κοντά."], "*πολύ κοντά*: muy cerca."),
         fx(2, "Η ταβέρνα είναι κοντά από το λιμάνι.", "από το", "στο", "preposicion", "«Cerca de» va con *σε*: *κοντά στο λιμάνι*."),
         di(2, "Υπάρχει φαρμακείο εδώ κοντά;", note="*Υπάρχει* empieza con *υ* y termina en *ει*; *φαρμακείο*, con *ει*."),

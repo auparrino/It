@@ -918,6 +918,9 @@
     // The week of the percorso and its next mission, on top (3.2: the
     // percorso organises the day, not a plan by minutes).
     if (!maint && !gentle) html += weekTopHtml(w, plan, doneN, nm);
+    // «Para leer hoy» (a package that asks for it: LETTURE_DATA.today),
+    // right under the main button, never under «Más»
+    if (!maint && window.Inicio && Inicio.leerHoy) html += Inicio.leerHoy();
     // the book in progress (libro.js): reading is a way into the session, not a corner of the profile
     if (window.Libro && Libro.oggiCard) html += Libro.oggiCard();
     if (!gentle) html += tareaCard() + otherLangsHtml();
@@ -1387,6 +1390,12 @@
 
   /* ----------------------------------------------------------------- ler */
 
+  // The theme of a reading that has one («tema»: Greek), as the package names it.
+  function readTema(ep) {
+    var T = Letture.TODAY;
+    return ep && ep.tema ? (T && T.temas && T.temas[ep.tema]) || ep.tema : "";
+  }
+
   function epButton(ep, done) {
     var d = done[ep.id], open = Letture.isOpen(ep, done, state.unlocked);
     var wait = !open && ep.week > state.unlocked;
@@ -1394,7 +1403,7 @@
       (open ? "" : " disabled") + ">" +
       '<span class="e">' + (open ? ep.emoji : "🔒") + "</span>" +
       "<span><b>" + esc(ep.title) + "</b>" +
-      '<span class="muted">' + (ep.area ? esc(ep.area) + " · " : ep.series === "settimana" || ep.series === "lunga" ? "semana " + ep.week + " · " : "episodio " + ep.n + " · ") +
+      '<span class="muted">' + (ep.tema ? esc(readTema(ep)) + " · " : "") + (ep.area ? esc(ep.area) + " · " : ep.series === "settimana" || ep.series === "lunga" ? "semana " + ep.week + " · " : "episodio " + ep.n + " · ") +
         esc(ep.level) + " · " + (wait ? "se abre en la semana " + ep.week : esc(ep.grammar)) +
         "</span></span>" +
       (d ? '<span class="score">' + d.pct + "%</span>" : "") +
@@ -2447,7 +2456,7 @@
         m({ kind: "ep", arg: ep.id, done: readOk, half: !!d && !readOk, ico: ep.emoji, opt: optional,
             title: (ep.series === "settimana" ? "Lectura y comprensión: " : ep.series === "lunga" ? "Lectura larga: " : ep.series === "martin" ? "Lectura: " : "Cultura: ") + ep.title,
             sub: d ? "Leída · " + d.pct + "%" + (readOk ? "" : " · " + Engine.passMissing(d, 70, d.n || 1)) : esc(ep.level) + " · " + (ep.series === "lunga" ? esc(ep.genre) + " · " + Letture.allTokens(ep).length + " palabras, preguntas en " + UI.langEs
-                   : esc(ep.area || ep.grammar || "")) +
+                   : (ep.tema ? esc(readTema(ep)) + " · " : "") + esc(ep.area || ep.grammar || "")) +
                  (optional ? " · opcional" : "") });
       });
     });
@@ -6342,7 +6351,13 @@
     karaoke = { ep: ep, rate: rate || 1, mode: mode || "full", par: 0, started: Date.now() };
     var pars = Letture.paragraphs(ep);
     var offsets = [], k = 0;
-    pars.forEach(function (p) { var toks = Letture.tokens(p), o = [], pos = 0; toks.forEach(function (t) { var at = p.indexOf(t, pos); o.push([at, k++]); pos = at + t.length; }); offsets.push(o); });
+    // the offsets are those of what is said (sayOnly: another alphabet drops
+    // what is not written in it; for the rest it is the paragraph itself)
+    pars.forEach(function (p) {
+      var said = sayOnly(p), toks = Letture.tokens(p), o = [], pos = 0;
+      toks.forEach(function (t) { var at = said.indexOf(t, pos), i = k++; if (at < 0) return; o.push([at, i]); pos = at + t.length; });
+      offsets.push(o);
+    });
     document.body.classList.toggle("kar-partial", karaoke.mode === "partial");
     document.body.classList.toggle("kar-audio", karaoke.mode === "audio");
     function next() {
@@ -8593,6 +8608,28 @@
     },
     due: function () { return Drills.dueCount(course, state, itemMap); },
     words: function (id) { var ep = Letture.byId(id); return ep ? Letture.allTokens(ep).length : 0; },
+    /* «Para leer hoy» (inicio.js leerHoy), when the package asks for it
+       (LETTURE_DATA.today): the readings of the week, then the ones of
+       earlier weeks still unread (the latest first).  firstWeek: the week
+       of the first reading of the course. */
+    readToday: function () {
+      var T = Letture.TODAY, done = state.letture || {}, week = Math.min(state.unlocked || 1, 52);
+      var all = Letture.EPISODI.filter(function (ep) { return ep.text && ep.questions; });
+      var first = all.reduce(function (m, ep) { return Math.min(m, readingWeek(ep)); }, 99);
+      var out = { title: T ? T.title : "", firstWeek: first < 99 ? first : 0, list: [] };
+      if (!T) return out;
+      var open = all.filter(function (ep) { return readingWeek(ep) <= week && Letture.isOpen(ep, done, state.unlocked); });
+      var mine = open.filter(function (ep) { return readingWeek(ep) === week; });
+      var owed = open.filter(function (ep) { return readingWeek(ep) < week && !done[ep.id]; })
+        .sort(function (a, b) { return readingWeek(b) - readingWeek(a); });
+      out.list = mine.filter(function (ep) { return !done[ep.id]; }).concat(owed, mine.filter(function (ep) { return done[ep.id]; }))
+        .map(function (ep) {
+          var d = done[ep.id];
+          return { id: ep.id, emoji: ep.emoji, title: ep.title, tema: readTema(ep), week: readingWeek(ep), level: ep.level,
+                   words: Letture.wordsOf(ep), done: !!d, pct: d ? d.pct : 0, lang: LG.tts };
+        });
+      return out;
+    },
     readingsDone: function () { return Object.keys(state.letture || {}).filter(function (id) { return Letture.byId(id); }).length; },
     canTranslate: function () { return Banca.loaded() && (state.unlocked || 1) >= (Banca.TR_WEEK || 99); },
     canPausa: function () { return Object.keys(state.read || {}).length > 0 || Object.keys(state.readSess || {}).length > 0 || state.unlocked > 1; },

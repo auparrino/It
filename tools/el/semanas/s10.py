@@ -87,7 +87,7 @@ WEEK = {
                     ["Πώς *λέγεσαι*; – *Λέγομαι* Νίκος.", "¿Cómo te llamás? – Me llamo Nikos."],
                 ],
                 "warn": "*Χρειάζομαι* funciona como *θέλω*: lo que necesitás va en acusativo. Es *Χρειάζομαι έναν καφέ*, no *ένας καφές*.",
-                "tip": "Estos verbos no tienen una forma en *-ω*: se aprenden así, con *-μαι*, que es como vienen en el diccionario. *Λέγομαι Άννα* y *Με λένε Άννα* dicen lo mismo.",
+                "tip": "*Έρχομαι, κάθομαι* y *χρειάζομαι* no tienen una forma en *-ω*: se aprenden así, con *-μαι*, que es como vienen en el diccionario. Los otros sí la tienen, y es «hacérselo a otro»: *πλένω* (lavo algo), *ντύνω* (visto a alguien). *Λέγομαι Άννα* y *Με λένε Άννα* dicen lo mismo.",
                 "q": [
                     q("¿Qué significa *Έρχονται αύριο*?", "Vienen mañana.", ["Vienen mañana.", "Se van mañana.", "Venimos mañana."]),
                     q("¿Cuál está bien?", "Χρειάζομαι τον χάρτη.", ["Χρειάζομαι τον χάρτη.", "Χρειάζομαι ο χάρτης.", "Χρειάζω τον χάρτη."]),
@@ -132,7 +132,7 @@ WEEK = {
                 "ex": [
                     ["*Πάντα* σηκώνομαι νωρίς.", "Siempre me levanto temprano."],
                     ["Σηκώνομαι *πάντα* νωρίς.", "Me levanto siempre temprano."],
-                    ["Η Άννα έρχεται *συχνά* εδώ.", "Ana viene seguido acá."],
+                    ["Η Άννα έρχεται *συχνά* εδώ.", "Anna viene seguido acá."],
                     ["*Σπάνια* πίνω κρασί.", "Rara vez tomo vino."],
                 ],
                 "warn": "*Συχνά* y *σπάνια* empiezan parecido y son contrarios: *συχνά* es «seguido» y *σπάνια* es «casi nunca».",

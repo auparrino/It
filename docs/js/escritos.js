@@ -51,6 +51,9 @@
   function allSources() {
     if (ALL) return ALL;
     var out = [];
+    // a package without its lists (escritos_data.js: the clues of «Ordená»,
+    // the connectors) has no guided writing on its texts yet
+    if (!root.ESCRITOS_DATA) return out;
     if (root.Letture) root.Letture.EPISODI.forEach(function (ep) {
       if (ep.text) out.push({ id: "ep:" + ep.id, ep: ep.id, title: ep.title, text: ep.text, week: ep.week || 1, emoji: ep.emoji || "📖",
                               kind: ep.series === "lunga" ? "larga" : "lectura" });
