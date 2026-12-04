@@ -210,7 +210,7 @@ tr(W, 2, T_CO, "La autora plantea una cuestión importante sobre el censo.",
       " sobre o censo."),
    "«Plantear una cuestión» es *levantar uma questão* (o *colocar*): *plantar* es solo sembrar. "
    "*Questão* (cuestión, asunto) no es *pergunta* (pregunta).", prompt=TRF)
-cl(W, 0, T_LE, "Promulgada em 5 de outubro de 1988, a atual Constituição brasileira marcou o ___ formal do período autoritário.",
+cl(W, 0, T_LE, "Promulgada em 5 de outubro de 1988, a atual Constituição brasileira marcou o ___ (cierre: de encerrar) formal do período autoritário.",
    "encerramento",
    "Nominalización de *encerrar* (cerrar, terminar): *o encerramento*, masculino en -mento. "
    "Es la primera frase de «A Constituição Cidadã».", prompt=LC, alt=["fim"])
@@ -282,7 +282,7 @@ tr(W, 2, T_CO, "Nadie había tenido en cuenta el tránsito.",
 tr(W, 2, T_CO, "El portero hizo la vista gorda y nos dejó entrar.",
    _x("O porteiro fez vista grossa e ", ["nos deixou", "deixou a gente", "deixou-nos"], " entrar."),
    "«Hacer la vista gorda» es *fazer vista grossa*, sin artículo: la vista es *grossa*, no «gorda».")
-cl(W, 0, T_LE, "Clarice ___ em 1920 na Ucrânia, numa família judia que fugira da guerra e da perseguição.",
+cl(W, 0, T_LE, "Clarice ___ (nascer, mais-que-perfeito simples) em 1920 na Ucrânia, numa família judia que fugira da guerra e da perseguição.",
    "nascera",
    "La lectura cuenta todo lo anterior a 1977 con el mais-que-perfeito simple: *nascera* = *tinha nascido*.",
    alt=["tinha nascido", "havia nascido"], prompt=LC)
@@ -337,7 +337,7 @@ tr(W, 2, T_CO, "Al llegar a la comisaría, hicimos la denuncia.",
        "uma denúncia"], "."),
    "«Hacer la denuncia» policial es *registrar um BO* (*boletim de ocorrência*). La comisaría es la "
    "*delegacia*, y *chegar a* lleva crase con femenino: *à delegacia*.")
-cl(W, 0, T_LE, "___ baixinho, quase falando, João Gilberto mudou a maneira de cantar no Brasil.",
+cl(W, 0, T_LE, "___ (cantar) baixinho, quase falando, João Gilberto mudou a maneira de cantar no Brasil.",
    "Cantando",
    "Reducida de gerundio al comienzo: *cantando baixinho* = cantando bajito, con ese modo. "
    "Es de la lectura «Chega de Saudade».", prompt=LC)
@@ -376,7 +376,7 @@ tr(W, 2, T_CO, "Le escribo para sacarme una duda sobre la inscripción.",
       " para ", ["esclarecer", "tirar"], " uma dúvida sobre a inscrição."),
    "«Sacarse una duda» es *esclarecer* (o *tirar*) *uma dúvida*. En un mail formal, *esclarecer*.",
    prompt=TRF)
-cl(W, 0, T_LE, "Venho por meio desta ___ autorização para consultar a primeira edição de Os Sertões.",
+cl(W, 0, T_LE, "Venho por meio desta ___ (solicitar) autorização para consultar a primeira edição de Os Sertões.",
    "solicitar",
    "*Venho por meio desta solicitar*: la fórmula del pedido formal va con infinitivo. Es la carta de "
    "Sofía a la Biblioteca Nacional.", alt=["pedir"], prompt=LC)
@@ -411,7 +411,7 @@ tr(W, 1, T_CO, "Hicimos una colecta para el regalo de la profesora.",
    _x(["Fizemos", "A gente fez"], " uma vaquinha ", ["para o", "pro"], " presente da professora."),
    "«Hacer una colecta» entre amigos es *fazer uma vaquinha* (como la «vaquita» rioplatense).",
    prompt=TRC)
-cl(W, 0, T_LE, "Para ele, a ___ não foi uma convivência pacífica, e sim um processo marcado pela violência.",
+cl(W, 0, T_LE, "Para ele, a ___ (el mestizaje: mestiço + -agem) não foi uma convivência pacífica, e sim um processo marcado pela violência.",
    "mestiçagem",
    "*Mestiço* + *-agem* → *a mestiçagem* (el mestizaje): femenina, como casi todas las palabras en "
    "-agem. Es de la lectura sobre Darcy Ribeiro.", prompt=LC)
@@ -646,7 +646,7 @@ tr(W, 1, T_CO, "La autora hace hincapié en la desigualdad.",
                      "dá ênfase à"], " desigualdade."),
    "«Hacer hincapié» no existe en portugués: *enfatizar*, *ressaltar*, *destacar* o *dar ênfase a*.",
    prompt=TRF)
-cl(W, 1, T_LE, "Ainda que o jeitinho ___ pequenos problemas do dia a dia, é possível que reforce desigualdades maiores.",
+cl(W, 1, T_LE, "Ainda que o jeitinho ___ (resolver) pequenos problemas do dia a dia, é possível que reforce desigualdades maiores.",
    "resolva",
    "*Ainda que* (aunque) va siempre con subjuntivo, aunque el hecho sea real: *resolva*.",
    prompt=LC)
@@ -715,7 +715,7 @@ tr(W, 2, T_CO, "La investigación sacó a la luz un caso de corrupción.",
    _x("A ", ["investigação", "apuração"], " trouxe à tona um caso de corrupção."),
    "«Sacar a la luz» es *trazer à tona* (con crase): lo que estaba debajo del agua sale a la superficie.",
    prompt=TRF)
-cl(W, 1, T_LE, "Em outras palavras, era o favor, e não o ___, que organizava a vida social.", "direito",
+cl(W, 1, T_LE, "Em outras palavras, era o favor, e não o ___ (el derecho), que organizava a vida social.", "direito",
    "*Em outras palavras* reformula: el favor ocupaba el lugar del derecho. Es la tesis de Schwarz.",
    prompt=LC)
 
@@ -779,7 +779,7 @@ tr(W, 1, T_CO, "No te descuides con el celular en el colectivo.",
     "Não dá mole com o celular no busão."],
    "«Descuidarse» (y quedar expuesto) es *dar mole* en la charla carioca; *vacilar* también sirve. "
    "Ojo: *mole* es blando, y *dar mole* también es «dar bola» a alguien.", prompt=TRC)
-cl(W, 2, T_LE, "Uma mulher, Celeste Caeiro, distribuiu cravos aos soldados, que os ___ nos canos das espingardas.",
+cl(W, 2, T_LE, "Uma mulher, Celeste Caeiro, distribuiu cravos aos soldados, que os ___ (pôr, pretérito perfeito) nos canos das espingardas.",
    "puseram",
    "*Pôr* en perfeito: *puseram* (pusieron). *Os* retoma *cravos*: *que os puseram*.",
    alt=["colocaram", "botaram", "enfiaram"], prompt=LC)
@@ -823,6 +823,6 @@ vo(W, 2, "Os ossos do dinossauro estão no Museu Nacional.", "ossos",
    OA, "Metafonía: *o osso* [ô] → *os ossos* [ó].")
 di(W, 0, "Se eu tivesse tempo, leria Guimarães Rosa de novo.",
    "Hipótesis: *se* + imperfeito do subjuntivo (*tivesse*) y futuro do pretérito (*leria*).")
-cl(W, 0, T_LE, "«Se ___ começado antes, teríamos conseguido verba», lamentou a Bia.", "tivéssemos",
+cl(W, 0, T_LE, "«Se ___ (ter, nós) começado antes, teríamos conseguido verba», lamentou a Bia.", "tivéssemos",
    "Pasado irreal: *se tivéssemos começado* (si hubiéramos empezado) + *teríamos conseguido*.",
    prompt=LC)
