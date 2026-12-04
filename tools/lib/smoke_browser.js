@@ -442,6 +442,32 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     note(code + " · " + h1 + ": " + (await page.$$eval("h2", els => els.map(e => e.textContent.trim()))).join(" | "));
     await snap(page, P("perfil-claro"));
 
+    // «Modo sobrio» (on by default): no streak, shields, xp ring or level in
+    // the header; a round ends with «Hoy sumaste», not with points; the
+    // switch in Ajustes brings everything back and takes it away again.
+    const hdr = () => page.evaluate(() => ({ cls: document.documentElement.classList.contains("sobrio"),
+      stats: document.querySelectorAll("#hdr .stat, #hdr .ring, #hdr .xpbar").length, text: document.querySelector("#hdr").textContent }));
+    let hd = await hdr();
+    if (!hd.cls || hd.stats || /racha|escudos/.test(hd.text)) errors.push(code + ": modo sobrio: el encabezado muestra racha/xp: " + JSON.stringify(hd));
+    if (await page.$eval("#sobrio", b => !b.checked).catch(() => true)) errors.push(code + ": modo sobrio: falta el ajuste, o no viene prendido");
+    await page.evaluate(() => window.__test.start("vocab", null, 2));
+    for (let i = 0; i < 80; i++) {
+      const r = await page.evaluate(() => window.__test.screen() === "gioco" ? window.__test.solve() : "end");
+      if (r === "end" || r === "none") break;
+    }
+    const res = (await page.textContent("#app")).replace(/\s+/g, " ");
+    if (!/Hoy sumaste/.test(res) || / xp\b/.test(res) || (await page.$(".scorebig"))) errors.push(code + ": modo sobrio: el resultado no empieza por «Hoy sumaste»: " + res.slice(0, 200));
+    else note(code + " · modo sobrio: " + res.slice(0, 120));
+    await snap(page, P("sobrio-resultado"), true);
+    await page.click("[data-tab='io']");
+    await page.$eval("#sobrio", b => b.click());
+    await page.waitForTimeout(300);
+    hd = await hdr();
+    if (hd.cls || !/racha/.test(hd.text) || !hd.stats) errors.push(code + ": modo sobrio apagado: el encabezado no volvió: " + JSON.stringify(hd));
+    await page.$eval("#sobrio", b => b.click());
+    await page.waitForTimeout(300);
+    if (!(await hdr()).cls) errors.push(code + ": modo sobrio: no se volvió a prender");
+
     // the C1 exam of week 52
     await page.evaluate(() => { const s = window.__test.state(); s.unlocked = 52; });
     await page.click("[data-tab='percorso']");
