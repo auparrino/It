@@ -19,7 +19,7 @@ WEEK = {
         "El objeto directo va sin preposición (*Τη Μαρία την ξέρω*); el indirecto lleva *σε* y se repite con el genitivo: *Στη Μαρία της είπα την αλήθεια.*",
         "Los pronombres fuertes son *εμένα, εσένα, αυτόν, αυτήν, αυτό, εμάς, εσάς, αυτούς*: se dicen solos, resaltan y van después de preposición (*για μένα, με σένα*).",
         "«A mí me gusta» es *Εμένα μου αρέσει*. «Te extraño» es *Μου λείπεις*: el que falta es el sujeto.",
-        "*ερωτεύομαι* y *εμπιστεύομαι* van con acusativo, sin preposición: *Ερωτεύτηκα την Άννα. Σε εμπιστεύομαι.*",
+        "*ερωτεύομαι* va con acusativo, sin preposición, y *εμπιστεύομαι* también, sobre todo con personas: *Ερωτεύτηκα την Άννα. Σε εμπιστεύομαι.*",
         "«A mí mismo» es *τον εαυτό μου* (masculino aunque hable una mujer); «uno al otro» es *ο ένας τον άλλο*.",
     ],
     "lesson": {
@@ -137,7 +137,7 @@ WEEK = {
             },
             {
                 "h": "Θυμώνω με, ερωτεύομαι, εμπιστεύομαι: con qué van",
-                "r": "Los verbos de las emociones no siempre llevan la preposición del castellano. Algunos coinciden: **θυμώνω με** (enojarse con), **τσακώνομαι με** y **μαλώνω με** (pelearse con), **ντρέπομαι για** (tener vergüenza por). Otros van con **acusativo, sin preposición**, aunque en castellano lleven «de» o «en»: **ερωτεύομαι** κάποιον (enamorarse de alguien), **εμπιστεύομαι** κάποιον (confiar en alguien), **ζηλεύω** κάποιον (tener celos de, envidiar a alguien). Y *μαλώνω* con acusativo es «retar»: *Η μητέρα μάλωσε το παιδί.* Con todos sirve el orden de esta semana: *Τη Μαρία την ερωτεύτηκε από την πρώτη μέρα.*",
+                "r": "Los verbos de las emociones no siempre llevan la preposición del castellano. Algunos coinciden: **θυμώνω με** (enojarse con), **τσακώνομαι με** y **μαλώνω με** (pelearse con), **ντρέπομαι για** (tener vergüenza por). Otros van con **acusativo, sin preposición**, aunque en castellano lleven «de» o «en»: **ερωτεύομαι** κάποιον (enamorarse de alguien), **εμπιστεύομαι** κάποιον (confiar en alguien; con cosas también se oye *εμπιστεύομαι σε κάτι*), **ζηλεύω** κάποιον (tener celos de, envidiar a alguien). Y *μαλώνω* con acusativo es «retar»: *Η μητέρα μάλωσε το παιδί.* Con todos sirve el orden de esta semana: *Τη Μαρία την ερωτεύτηκε από την πρώτη μέρα.*",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["θυμώνω με κάποιον", "enojarse con alguien", "Θύμωσα με τον Νίκο."],
                     ["τσακώνομαι / μαλώνω με κάποιον", "pelearse con alguien", "Τσακώθηκα με τη Μαρία."],
@@ -154,7 +154,7 @@ WEEK = {
                     ["Τα παιδιά *τσακώνονται* όλη την ώρα.", "Los chicos se pelean todo el tiempo."],
                     ["*Ντράπηκα για* αυτό που είπα.", "Me dio vergüenza lo que dije."],
                 ],
-                "warn": "El castellano te hace poner una preposición que el griego no quiere: «me enamoré de ella» es *την ερωτεύτηκα*, no *ερωτεύτηκα από αυτήν*; «confío en vos» es *σε εμπιστεύομαι*, no *εμπιστεύομαι σε σένα*. Pensalo como «la quiero», «te creo»: objeto directo.",
+                "warn": "El castellano te hace poner una preposición que el griego no quiere: «me enamoré de ella» es *την ερωτεύτηκα*, no *ερωτεύτηκα από αυτήν*; «confío en vos» es, lo más natural, *σε εμπιστεύομαι* (*εμπιστεύομαι σε* se usa más con cosas: *στην κρίση του*). Pensalo como «la quiero», «te creo»: objeto directo.",
                 "tip": "*ο έρωτας* es Eros, el dios del amor: de ahí «erótico». *η αγάπη* es el amor que se da, el de «ágape» (la comida que compartían los primeros cristianos). Y *η ζήλια* viene de la misma palabra antigua que el latín tomó y nos dejó en «celo» y «celos».",
                 "q": [
                     q("«Me enamoré de Anna» es…", "Ερωτεύτηκα την Άννα.", ["Ερωτεύτηκα την Άννα.", "Ερωτεύτηκα από την Άννα.", "Ερωτεύτηκα της Άννας."]),
@@ -267,10 +267,10 @@ WEEK = {
         ch(0, "¿Qué significa?", "Τον είδα χθες τον Πέτρο.", "Lo vi ayer a Petros.", ["Lo vi ayer a Petros.", "Petros me vio ayer.", "Ayer Petros lo vio a él."], "*είδα* es «vi» (yo) y *τον Πέτρο* está en acusativo: es el objeto, repetido atrás como en «lo vi a Petros». «Petros lo vio» sería *Τον είδε ο Πέτρος*."),
         li(0, "Τη Μαρία την ξέρω.", ["Τη Μαρία την ξέρω.", "Η Μαρία με ξέρει.", "Τη Μαρία δεν την ξέρω."], "*Τη Μαρία την ξέρω*: «A María la conozco». *Η Μαρία με ξέρει* es «María me conoce» (ella es el sujeto)."),
         cz(0, PD, "Το κρασί ___ έφερε ο Κώστας.", "το", note="*το κρασί* es neutro y va adelante: se repite con *το*. El que trajo el vino es *ο Κώστας*, el sujeto, que va al final."),
-        cz(0, PD, "Την πόλη ___ ξέρω καλά, γιατί έμενα εκεί.", "την", note="*η πόλη* es femenina (aunque «el pueblo» no lo sea): *την*. Antes de ξ la ν se queda."),
+        cz(0, PD, "Την πόλη ___ ξέρω καλά, γιατί έμενα εκεί.", "την", note="*η πόλη* es femenina, como «la ciudad»: *την*. Antes de ξ la ν se queda."),
         cz(0, PD, "Τα κλειδιά ___ βρήκα στην τσάντα μου.", "τα", note="*τα κλειδιά*, neutro plural: *τα*. En castellano «las llaves las encontré» es femenino; en griego, neutro."),
         cz(0, PD, "Στη Μαρία ___ είπα όλη την αλήθεια.", "της", note="«A María le dije»: indirecto, con *σε* adelante y el genitivo *της*. No *την*: eso sería «la»."),
-        tr(0, "A Nikos lo conozco desde chico.", "Τον Νίκο τον ξέρω από παιδί.", ["Τον Νίκο τον ξέρω από μικρός.", "Τον Νίκο τον ξέρω από μικρό παιδί.", "Τον Νίκο τον γνωρίζω από παιδί."], "Objeto adelante sin preposición (*Τον Νίκο*) y repetido con *τον*, como «A Nikos lo conozco». «Desde chico»: *από παιδί*."),
+        tr(0, "A Nikos lo conozco desde chico.", "Τον Νίκο τον ξέρω από παιδί.", ["Τον Νίκο τον ξέρω από μικρός.", "Τον Νίκο τον ξέρω από μικρό.", "Τον Νίκο τον ξέρω από μικρό παιδί.", "Τον Νίκο τον γνωρίζω από παιδί."], "Objeto adelante sin preposición (*Τον Νίκο*) y repetido con *τον*, como «A Nikos lo conozco». «Desde chico»: *από παιδί*."),
         tr(0, "El libro lo leí, pero no me gustó.", "Το βιβλίο το διάβασα, αλλά δεν μου άρεσε.", ["Το βιβλίο το διάβασα, όμως δεν μου άρεσε."], "*Το βιβλίο το διάβασα*: el mismo orden que el castellano, con *το* porque *βιβλίο* es neutro. «No me gustó»: aoristo, *δεν μου άρεσε*."),
         ty(0, "Poné el objeto adelante y repetilo con el pronombre.", "Ξέρω τη Μαρία.", "Τη Μαρία την ξέρω.", note="El objeto pasa adelante tal cual, en acusativo (*Τη Μαρία*), y al lado del verbo va el pronombre que concuerda: *την*."),
         fx(0, "Στη Μαρία την ξέρω από το σχολείο.", "Στη", "Τη", "preposicion", "Con *ξέρω* María es objeto directo: va sin *σε*, aunque el castellano diga «a María». *σε* es solo para el indirecto (*Στη Μαρία της είπα*)."),
@@ -288,7 +288,7 @@ WEEK = {
         cz(1, "Completá con el aoristo de λείπω.", "Μας ___ πολύ όταν ήσουν στην Κρήτη.", "έλειψες", note="«Te extrañamos» = «nos faltaste»: el sujeto es vos, *έλειψες*. El aoristo de *λείπω* es *έλειψα*."),
         cz(1, "Completá con el aoristo.", "Χθες ___ με τον αδερφό μου για τα λεφτά.", "τσακώθηκα", note="Aoristo de un verbo en -μαι: *τσακώνομαι → τσακώθηκα*. Y *με* como en castellano: «pelearse con»."),
         cz(1, "Completá con el aoristo.", "Ο Πέτρος ___ τη γυναίκα του από την πρώτη μέρα.", "ερωτεύτηκε", note="*ερωτεύομαι → ερωτεύτηκα, ερωτεύτηκε*. Y fijate: *τη γυναίκα του* va en acusativo, sin preposición, aunque el castellano diga «se enamoró de»."),
-        tr(1, "Confío en vos.", "Σε εμπιστεύομαι.", ["Εσένα σε εμπιστεύομαι.", "Εμπιστεύομαι εσένα."], "*εμπιστεύομαι* va con acusativo: «confío en vos» es *σε εμπιστεύομαι*, sin preposición."),
+        tr(1, "Confío en vos.", "Σε εμπιστεύομαι.", ["Εσένα σε εμπιστεύομαι.", "Εμπιστεύομαι εσένα.", "Εμπιστεύομαι σε σένα.", "Εμπιστεύομαι σε εσένα."], "*εμπιστεύομαι* va con acusativo: «confío en vos» es *σε εμπιστεύομαι*, sin preposición."),
         tr(1, "Extraño a mi mamá.", "Μου λείπει η μητέρα μου.", ["Μου λείπει η μαμά μου.", "Η μητέρα μου μου λείπει.", "Η μαμά μου μου λείπει."], "En griego la mamá es la que falta: sujeto en nominativo, *η μητέρα μου*, y a vos te falta: *μου λείπει*."),
         tr(1, "A mí no me gusta pelear.", "Εμένα δεν μου αρέσει να τσακώνομαι.", ["Εμένα δεν μου αρέσει να μαλώνω.", "Δεν μου αρέσει να τσακώνομαι.", "Δεν μου αρέσει να μαλώνω."], "«A mí me gusta» = *εμένα μου αρέσει*; con *δεν* en el medio: *Εμένα δεν μου αρέσει*. «Pelear» después de *αρέσει* va con *να*: *να τσακώνομαι* (en general, presente)."),
         ty(1, "Resaltá «a mí» con la forma fuerte adelante.", "Μου αρέσει η μουσική.", "Εμένα μου αρέσει η μουσική.", ["Εμένα μου αρέσει η μουσική"], note="La forma fuerte va adelante y el débil se queda: *Εμένα μου αρέσει*, como «A mí me gusta»."),
