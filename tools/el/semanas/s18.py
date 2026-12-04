@@ -60,7 +60,7 @@ WEEK = {
             },
             {
                 "h": "El aoristo: -ησα (y unos pocos en -εσα)",
-                "r": "El tema del aoristo se arma casi siempre con **-ησ-**, igual que en *μιλάω → μίλησα*: *τηλεφωνώ → τηλεφώνησα*, *οδηγώ → οδήγησα*, *αργώ → άργησα*. El acento sube a la antepenúltima, como en todo aoristo. Tres verbos de esta semana lo hacen con **-εσ-** y hay que saberlos: *μπορώ → μπόρεσα*, *καλώ → κάλεσα* y *πονάω → πόνεσα*. Con *να* y *θα*, el mismo tema: *να τηλεφωνήσω*, *θα μπορέσω*.",
+                "r": "El tema del aoristo se arma casi siempre con **-ησ-**, igual que en *μιλάω → μίλησα*: *τηλεφωνώ → τηλεφώνησα*, *οδηγώ → οδήγησα*, *αργώ → άργησα*. El acento sube a la antepenúltima, como en *μίλησα*. Tres verbos de esta semana lo hacen con **-εσ-** y hay que saberlos: *μπορώ → μπόρεσα*, *καλώ → κάλεσα* y *πονάω → πόνεσα*. Con *να* y *θα*, el mismo tema: *να τηλεφωνήσω*, *θα μπορέσω*.",
                 "table": {"head": ["Presente", "Con να / θα", "Aoristo (yo)", "Aoristo (nosotros)", "Castellano"], "rows": [
                     ["τηλεφωνώ", "να τηλεφωνήσω", "τηλεφώνησα", "τηλεφωνήσαμε", "llamé por teléfono"],
                     ["οδηγώ", "να οδηγήσω", "οδήγησα", "οδηγήσαμε", "manejé"],
@@ -69,7 +69,7 @@ WEEK = {
                     ["ζω", "να ζήσω", "έζησα", "ζήσαμε", "viví"],
                     ["μπορώ", "να μπορέσω", "μπόρεσα", "μπορέσαμε", "pude"],
                     ["καλώ", "να καλέσω", "κάλεσα", "καλέσαμε", "llamé, invité"],
-                    ["πονάω", "να πονέσω", "πόνεσα", "πονέσαμε", "me dolió"],
+                    ["πονάω", "να πονέσω", "πόνεσα", "πονέσαμε", "tuve dolor (με πόνεσε: me dolió)"],
                 ]},
                 "ex": [
                     ["Χθες *τηλεφώνησα* στον γιατρό.", "Ayer llamé al médico."],
@@ -106,14 +106,14 @@ WEEK = {
                     ["Χθες *με πόνεσε* πολύ το αυτί μου.", "Ayer me dolió mucho el oído."],
                     ["Έχω έναν *πόνο* εδώ, στην καρδιά.", "Tengo un dolor acá, en el corazón."],
                 ],
-                "warn": "El género te va a engañar: *το χέρι* (la mano), *το κεφάλι* (la cabeza), *το στόμα* (la boca) y *το αυτί* (la oreja) son neutros; *ο λαιμός* (la garganta) es masculino. Coinciden con el castellano *η πλάτη* y, a medias, *η καρδιά* (el corazón). Y el griego dice de quién es: *το κεφάλι μου*, donde el castellano dice «la cabeza».",
+                "warn": "El género te va a engañar: *το χέρι* (la mano), *το κεφάλι* (la cabeza), *το στόμα* (la boca) y *το αυτί* (la oreja) son neutros; *ο λαιμός* (la garganta) es masculino. Coincide con el castellano *η πλάτη*; *η καρδιά* es femenino, aunque «el corazón» no. Y el griego dice de quién es: *το κεφάλι μου*, donde el castellano dice «la cabeza».",
                 "tip": "El cuerpo en griego ya lo sabés por los médicos: *καρδιά* → cardiólogo, *κεφάλι* → cefalea, *δόντι* → odontólogo, *αυτί* → otitis, *στόμα* → estomatólogo, *πόδι* → podólogo, *χέρι* → quirófano y cirugía («trabajo de manos»), *σώμα* → psicosomático, *πυρετός* → antipirético.",
                 "more": [
                     "*το χέρι* es la mano y también el brazo; *το πόδι*, el pie y también la pierna. Los plurales: *τα χέρια, τα πόδια, τα μάτια, τα αυτιά, τα δόντια*.",
                     "A un enfermo se le desea *Περαστικά!* («que se te pase»).",
                 ],
                 "q": [
-                    q("«Me duelen los dientes» es…", "Με πονάνε τα δόντια μου.", ["Με πονάνε τα δόντια μου.", "Με πονάει τα δόντια μου.", "Πονάω τα δόντια μου."]),
+                    q("«Me duelen los dientes» es…", "Με πονάνε τα δόντια μου.", ["Με πονάνε τα δόντια μου.", "Με πονάει τα δόντια μου.", "Με πονάνε οι δόντια μου."]),
                     q("«La mano» en griego es…", "το χέρι", ["το χέρι", "η χέρι", "ο χέρι"]),
                     q("*Πού πονάς;* pregunta…", "dónde te duele", ["dónde te duele", "dónde vivís", "cuánto te duele"]),
                 ],
@@ -146,7 +146,7 @@ WEEK = {
             },
             {
                 "h": "Uno, tres y cuatro cambian con el género",
-                "r": "Fijate: *τρεις φορές*, pero *τρία χάπια*. Cuando contás en seco usás el neutro (*ένα, δύο, τρία, τέσσερα*), pero delante de un sustantivo el **1**, el **3** y el **4** toman su género. El castellano solo lo hace con «un / una»; el griego, con tres números. Los demás hasta cien no cambian: *δύο, πέντε, δέκα, είκοσι*.",
+                "r": "Fijate: *τρεις φορές*, pero *τρία χάπια*. Cuando contás en seco usás el neutro (*ένα, δύο, τρία, τέσσερα*), pero delante de un sustantivo el **1**, el **3** y el **4** toman su género. El castellano solo lo hace con «un / una»; el griego, con tres números. Los demás no cambian (*δύο, πέντε, δέκα, είκοσι*), salvo cuando terminan en *ένα, τρία* o *τέσσερα*: *είκοσι τρεις μέρες*.",
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["1", "ένας (acusativo: έναν)", "μία", "ένα"],
                     ["3", "τρεις", "τρεις", "τρία"],
@@ -226,7 +226,7 @@ WEEK = {
                     ["Το *δεύτερο* παιδί της είναι γιατρός.", "Su segundo hijo es médico."],
                     ["Ο Ιπποκράτης έζησε τον *πέμπτο* αιώνα π.Χ.", "Hipócrates vivió en el siglo V a. C. (ο αιώνας: el siglo)"],
                 ],
-                "warn": "No uses el número de contar donde va el ordinal: «el tercer piso» es *ο τρίτος όροφος*, no *ο τρία όροφος*. Y ojo con el femenino: «la segunda vez» es *η δεύτερη φορά*; *Δευτέρα*, con el acento corrido, quedó solo para el lunes.",
+                "warn": "No uses el número de contar donde va el ordinal: «el tercer piso» es *ο τρίτος όροφος*, no *ο τρία όροφος*. Y ojo con el femenino: «la segunda vez» es *η δεύτερη φορά*; *Δευτέρα*, con el acento corrido, quedó sobre todo para el lunes.",
                 "tip": "Para los griegos el domingo es el primer día: por eso el lunes es «el segundo» (*Δευτέρα*) y el jueves, «el quinto» (*Πέμπτη*). Y *δεύτερος* está en «Deuteronomio», la «segunda ley».",
                 "q": [
                     q("«La tercera vez» es…", "η τρίτη φορά", ["η τρίτη φορά", "η τρία φορά", "η τρεις φορά"]),
@@ -256,7 +256,7 @@ WEEK = {
                     ["*Πόσοι* άνθρωποι περιμένουν;", "¿Cuántas personas esperan?"],
                 ],
                 "warn": "«Quién» en castellano no cambia; en griego sí. Si preguntás por el objeto, va el acusativo: *Ποιον περιμένεις;*, no *Ποιος περιμένεις;* Y si sabés que es una mujer, *ποια*: *Ποια είναι αυτή;* En cambio *πόσο κάνει;* queda siempre igual: ahí *πόσο* es «cuánto» a secas.",
-                "tip": "*ποιος* se escribe con *οι* y sin acento, porque suena como una sola sílaba: «pios». *τι* pregunta «qué» y no cambia nunca; *ποιος* elige entre personas o cosas y cambia siempre.",
+                "tip": "*ποιος* se escribe con *οι* y sin acento, porque suena como una sola sílaba: «pios». *τι* pregunta «qué» y no cambia nunca; *ποιος* elige entre personas o cosas y cambia con aquello por lo que preguntás.",
                 "more": ["Para el genitivo vas a ver también las formas cortas *ποιου* y *ποιας*, y en plural *ποιων*: *Ποιανού* y *ποιου* valen lo mismo."],
                 "q": [
                     q("«¿A quién invitaste?» es…", "Ποιον κάλεσες;", ["Ποιον κάλεσες;", "Ποιος κάλεσες;", "Ποιανού κάλεσες;"]),
@@ -317,8 +317,8 @@ WEEK = {
         cz(0, PRES, "Εσείς πού ___; (ζω)", "ζείτε", note="«Ustedes»: -είτε, *ζείτε*, como *μπορείτε*."),
         cz(0, AOR, "Συγγνώμη, ___ λίγο. (αργώ, εγώ)", "άργησα", note="*αργώ* → *άργησα*: -ησ- y el acento en la antepenúltima. Es lo que decís cuando llegás tarde."),
         cz(0, AOR, "Το Σάββατο ___ τους φίλους μας στο σπίτι. (καλώ, εμείς)", "καλέσαμε", note="*καλώ* → *κάλεσα*, con -εσ-; en «nosotros» el acento queda en la antepenúltima: *καλέσαμε*."),
-        tr(0, "Hoy no puedo manejar.", "Σήμερα δεν μπορώ να οδηγήσω.", ["Δεν μπορώ να οδηγήσω σήμερα.", "Εγώ σήμερα δεν μπορώ να οδηγήσω.", "Σήμερα εγώ δεν μπορώ να οδηγήσω."], "*μπορώ να* + el tema: *οδηγώ* → *να οδηγήσω*, con -ησ-."),
-        tr(0, "Ayer llamé por teléfono a María.", "Χθες τηλεφώνησα στη Μαρία.", ["Τηλεφώνησα στη Μαρία χθες.", "Χθες εγώ τηλεφώνησα στη Μαρία.", "Εγώ χθες τηλεφώνησα στη Μαρία.", "Στη Μαρία τηλεφώνησα χθες."], "*τηλεφωνώ* pide *σε*: *στη Μαρία*, no *τη Μαρία*. El aoristo: *τηλεφώνησα*."),
+        tr(0, "Hoy no puedo manejar.", "Σήμερα δεν μπορώ να οδηγήσω.", ["Δεν μπορώ να οδηγήσω σήμερα.", "Δεν μπορώ σήμερα να οδηγήσω.", "Εγώ σήμερα δεν μπορώ να οδηγήσω.", "Σήμερα εγώ δεν μπορώ να οδηγήσω."], "*μπορώ να* + el tema: *οδηγώ* → *να οδηγήσω*, con -ησ-."),
+        tr(0, "Ayer llamé por teléfono a María.", "Χθες τηλεφώνησα στη Μαρία.", ["Τηλεφώνησα στη Μαρία χθες.", "Τηλεφώνησα χθες στη Μαρία.", "Χθες εγώ τηλεφώνησα στη Μαρία.", "Εγώ χθες τηλεφώνησα στη Μαρία.", "Στη Μαρία τηλεφώνησα χθες."], "*τηλεφωνώ* pide *σε*: *στη Μαρία*, no *τη Μαρία*. El aoristo: *τηλεφώνησα*."),
         ty(0, "Pasá el verbo al aoristo.", "Ο Πέτρος προσπαθεί να μάθει ελληνικά.", "Ο Πέτρος προσπάθησε να μάθει ελληνικά.", ["Ο Πέτρος προσπάθησε να μάθει τα ελληνικά."], "*προσπαθώ* → *προσπάθησα*; «él»: *προσπάθησε*. Lo que sigue a *να* no cambia."),
         fx(0, "Η γιαγιά μου ζάει στο χωριό.", "ζάει", "ζει", "conjugacion", "*ζω* es de los en -ώ: *ζω, ζεις, ζει*. La terminación -άει es de los en -άω (*μιλάει*)."),
         di(0, "Ζούμε στην Αθήνα και οδηγούμε κάθε μέρα.", note="El «u» de «nosotros» se escribe *ου*: *ζούμε, οδηγούμε*. Y *οδηγούμε* lleva *η* en el medio."),
@@ -372,7 +372,7 @@ WEEK = {
 
 Ένα βιβλίο μιλάει για την επιληψία, την «ιερή νόσο». Ο γιατρός γράφει: δεν είναι ιερή. Έχει φυσική αιτία, και η αιτία είναι στον εγκέφαλο του ανθρώπου. Σε ένα άλλο βιβλίο διαβάζουμε μια συμβουλή: ο γιατρός πρέπει να βοηθήσει τον άρρωστο ή, τουλάχιστον, να μην του κάνει κακό.
 
-Με το όνομά του έχουμε σήμερα περίπου εξήντα βιβλία. Δεν τα έγραψε όλα αυτός: τα έγραψαν πολλοί γιατροί. Και ο όρκος; Τον λέμε «όρκο του Ιπποκράτη», αλλά δεν ξέρουμε ποιος τον έγραψε. Οι γιατροί όμως τον λένε ακόμα, με άλλα λόγια, και τον Ιπποκράτη τον καλούμε «πατέρα της ιατρικής».
+Με το όνομά του έχουμε σήμερα περίπου εξήντα βιβλία. Δεν τα έγραψε όλα αυτός: τα έγραψαν πολλοί γιατροί. Και ο όρκος; Τον λέμε «όρκο του Ιπποκράτη», αλλά δεν ξέρουμε ποιος τον έγραψε. Οι γιατροί όμως τον λένε ακόμα, με άλλες λέξεις, και τον Ιπποκράτη τον καλούμε «πατέρα της ιατρικής».
 """,
             "gloss": {
                 "αιώνα": "siglo (ο αιώνας)", "πολλοί": "muchos", "αρρώστια": "enfermedad",
@@ -380,7 +380,6 @@ WEEK = {
                 "αιτία": "causa", "επιληψία": "epilepsia", "ιερή": "sagrada", "νόσο": "enfermedad (palabra culta: η νόσος)",
                 "φυσική": "natural", "εγκέφαλο": "cerebro (ο εγκέφαλος)", "τουλάχιστον": "por lo menos",
                 "κακό": "mal, daño", "περίπου": "más o menos", "όρκος": "juramento", "όρκο": "juramento (ο όρκος)", "π.χ": "a. C. (προ Χριστού: antes de Cristo)", "όμως": "sin embargo",
-                "λόγια": "palabras",
             },
             "questions": [
                 ["¿Qué hace Hipócrates de distinto?", ["Mira al enfermo y anota lo que ve", "Manda al enfermo al templo", "Les pregunta a los dioses"], "Mira al enfermo y anota lo que ve"],
@@ -407,7 +406,7 @@ WEEK = {
 
 — Εδώ, στον λαιμό. Με πονάει και το κεφάλι μου, και δεν μπορώ να φάω.
 
-— Πόσες μέρες έχετε πυρετό;
+— Πόσες μέρες πονάτε;
 
 — Δύο. Χθες πήρα ένα χάπι, αλλά δεν με βοήθησε.
 
