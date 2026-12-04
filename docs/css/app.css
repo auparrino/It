@@ -1248,3 +1248,17 @@ body.lb-docked #app { padding-bottom: 96px; }
 .tarea-fix { padding-left: 18px; }
 .tarea-fix li { margin: 6px 0; line-height: 1.4; }
 .tarea-fix s { opacity: .7; }
+
+/* «Modo sobrio» (state.sobrio → html.sobrio, app.js): no hearts, combos or
+   xp in sight; the end of a round leads with what was learnt */
+html.sobrio .hud .hearts, html.sobrio .hud .combo.pop, html.sobrio .xpgain, html.sobrio .xpfloat,
+html.sobrio .confetti, html.sobrio .hoy-chest, html.sobrio .xpbar { display: none !important; }
+.sumaste-h { margin: 0 0 8px; }
+.sumaste { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 12px; text-align: left; }
+.sumaste li { display: grid; gap: 3px; line-height: 1.4; }
+.sum-words { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.sum-words > span b { font-weight: 700; }
+.sum-sent { display: grid; }
+.sum-pct { margin: 0 0 4px; }
+.sum-next { margin: 14px 0 0; text-align: left; }
+.lesdone.sobres .sum-next, .lesdone.sobres .sum-pct { text-align: center; }

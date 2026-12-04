@@ -351,7 +351,7 @@
   // The daily chest (xp is the game's currency): in sight when it can be opened.
   function chestLine() {
     var st = S(), E = root.Engine;
-    if (!E) return "";
+    if (!E || st.sobrio !== false) return "";   // modo sobrio: no chest
     var reached = E.todayXp(st) >= E.goalFor(st), open = st.chest === E.dayKey();
     return reached && !open ? '<p class="hoy-chest"><button class="btn gold pulse" id="chest">🎁 Abrir el cofre del día</button></p>' : "";
   }

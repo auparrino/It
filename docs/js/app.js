@@ -848,6 +848,45 @@
     var want = Math.min(due + done, due > REV_BACKLOG ? 40 : 20);
     return { due: due, done: done, first: due > 0 && done < want, left: Math.max(0, Math.min(due, want - done)), backlog: due > REV_BACKLOG };
   }
+  /* An open reading of the current week or an earlier one, still unread
+     (this week's first, then the latest): what modo sobrio offers to close
+     a session with, and the dead end of a package. */
+  function unreadReading() {
+    if (!window.Letture || !Letture.EPISODI) return null;
+    var done = state.letture || {}, week = Math.min(state.unlocked || 1, 52);
+    return Letture.EPISODI.filter(function (ep) {
+      return ep.text && ep.questions && !done[ep.id] && readingWeek(ep) <= week && Letture.isOpen(ep, done, state.unlocked);
+    }).sort(function (a, b) { return readingWeek(b) - readingWeek(a); })[0] || null;
+  }
+  function readBtn(ep, label, cls) {
+    return '<button class="' + (cls || "btn") + '" data-sobread="' + esc(ep.id) + '">' + label + ' <span lang="' + esc(LG.tts || "") + '">' + esc(ep.title) + "</span></button>";
+  }
+  /* The dead end: every mission of the last written week is done and the
+     package has no more weeks (or it has the 52 and no exam).  The today
+     screen says so and offers the review and the readings, instead of only
+     an optional mission. */
+  function courseEnd() {
+    var n = NW(), w = course.weeks[n - 1];
+    if (!w || state.phase === "mantenimiento" || (state.unlocked || 1) < n) return false;
+    if (n >= 52 && window.EsameData) return false;
+    return !pendingToAdvance(w).length;
+  }
+  function courseEndHtml(w, nm, due) {
+    var ep = unreadReading(), hasRead = !!(window.Letture && Letture.EPISODI && Letture.EPISODI.length);
+    return '<div class="card weekcard hero fine" id="weektop">' +
+      '<span class="muted">🗺️ ' + UI.path + " · semana " + w.week + " · " + esc(w.level) + "</span>" +
+      "<b>Llegaste al final de lo que está escrito.</b>" +
+      '<span class="muted">Mientras llega lo que sigue: el repaso del día y lo que tengas para leer.</span>' +
+      '<span class="row" style="margin-top:10px">' +
+        (due ? '<button class="btn" id="herorev">🔁 Repasar' + " (" + Math.min(due, 20) + ")</button>" : "") +
+        (ep ? readBtn(ep, "📖 Leer:", due ? "btn ghost" : "btn")
+          : hasRead ? '<button class="btn' + (due ? " ghost" : "") + '" data-sobtab="leggi">📖 ' + esc(UI.read || "Leer") + "</button>" : "") +
+      "</span>" +
+      (!due ? '<span class="muted small">El repaso de hoy está al día.</span>' : "") +
+      (nm ? '<span class="muted small">Opcional: ' + nm.ico + " " + esc(nm.title) + ' <button class="tab" id="heronext">Hacerla</button></span>' : "") +
+      '<span class="muted small"><button class="tab" data-week="' + w.week + '">Ver la semana</button></span>' +
+      "</div>";
+  }
   function weekTopHtml(w, plan, doneN, nm) {
     var pc = onPc(), alt = deviceMission(plan, nm, pc), rv = reviewFirst();
     if (rv.first && nm) {
@@ -914,14 +953,16 @@
 
     var plan = weekPlan(w), doneN = plan.filter(function (x) { return x.done; }).length;
     var nm = nextMission(w);
+    var fine = courseEnd();   // nothing more is written: say so (the dead end)
     var nWords = Object.keys(state.cards).filter(function (id) { return id.indexOf("v:") === 0 || id.indexOf("b:voc:") === 0; }).length;
     // The top: the greeting and the plan of the day (inicio.js, plan.js).
     var top = window.Inicio ? Inicio.oggiTop() : { first: false, html: "" };
     var html = '<h1 class="hello">' + hello + '</h1>' +
       '<p class="lead">' + (top.first ? "Empezás hoy. Un paso por vez: lo primero es la lección." :
         maint ? "Terminaste el curso. Ahora, que no se pierda: poco y seguido."
-        : weekend ? "Fin de semana: meta a la mitad. Algo liviano alcanza." + (state.streak > 1 ? " Llevás <b>" + dias(state.streak) + "</b>." : "")
-        : state.streak > 1 ? "Llevás <b>" + dias(state.streak) + "</b> seguidos" + (state.streak >= 7 ? " y tu xp vale ×1,2" : "") + "."
+        : fine ? "Terminaste lo que hay escrito. Lo que sigue: repasar y leer."
+        : weekend && !sob() ? "Fin de semana: meta a la mitad. Algo liviano alcanza." + (state.streak > 1 ? " Llevás <b>" + dias(state.streak) + "</b>." : "")
+        : state.streak > 1 && !sob() ? "Llevás <b>" + dias(state.streak) + "</b> seguidos" + (state.streak >= 7 ? " y tu xp vale ×1,2" : "") + "."
         : "Seguí con tu semana: la próxima misión está acá abajo.") + "</p>";
 
     var pend = loadPending();
@@ -943,7 +984,7 @@
     html += top.html + pendHtml + (pend ? "" : dosCard(gentle));
     // The week of the percorso and its next mission, on top (3.2: the
     // percorso organises the day, not a plan by minutes).
-    if (!maint && !gentle) html += weekTopHtml(w, plan, doneN, nm);
+    if (!maint && !gentle) html += fine ? courseEndHtml(w, nm, due) : weekTopHtml(w, plan, doneN, nm);
     // «Para leer hoy» (a package that asks for it: LETTURE_DATA.today),
     // right under the main button, never under «Más»
     if (!maint && window.Inicio && Inicio.leerHoy) html += Inicio.leerHoy();
@@ -956,7 +997,7 @@
     // Everything else, folded: «Más».
     var more = "";
     // xp: the game's currency (the goal is in minutes, in the plan above)
-    more += '<div class="card goal">' +
+    if (!sob()) more += '<div class="card goal">' +
       '<div class="goalrow"><div><b>xp de hoy</b>' +
         '<span class="muted"> ' + (reached ? "✓ " + todayXp + " xp" : todayXp + " / " + goal + " xp") +
         "</span></div>" +
@@ -974,7 +1015,7 @@
       (anyLesson ? '<button class="bigbtn pausa" id="pausa"><span class="e">☕</span>' + UI.pausaBtn + "</button>" : "") +
       (anyLesson && !maint ? '<button class="bigbtn giorno" id="giorno"' + (dailyDone ? " disabled" : "") + '>' +
         '<span class="e">🎯</span><b>' + UI.daily + "</b><small>" +
-        (dailyDone ? "✓ hecha · mañana hay otra" : "6 preguntas · doble xp") + "</small></button>" : "") +
+        (dailyDone ? "✓ hecha · mañana hay otra" : sob() ? "6 preguntas" : "6 preguntas · doble xp") + "</small></button>" : "") +
       (due ? '<button class="bigbtn ripasso" id="rev"><span class="e">🔁</span><b>' + UI.review + "</b><small>" +
         "hoy: " + dueToday + (due > 20 ? " (quedan " + due + ")" : " para repasar") + "</small></button>" : "") +
       (state.unlocked >= 2 && Banca.loaded() ? '<button class="bigbtn parole" data-bank="b-voc"><span class="e">📚</span><b>' + UI.words + "</b><small>" +
@@ -1026,11 +1067,12 @@
     more += '<div class="card"><h3 style="margin-top:0">Tus últimas 4 semanas</h3>' +
       '<div class="heat">' + days.map(function (d) {
         var lvl = d.xp <= 0 ? 0 : d.xp < goal / 2 ? 1 : d.xp < goal ? 2 : 3;
-        return '<i class="h' + lvl + '" title="' + d.key + ": " + d.xp + ' xp"></i>';
+        return '<i class="h' + lvl + '" title="' + d.key + (sob() ? "" : ": " + d.xp + " xp") + '"></i>';
       }).join("") + "</div>" +
+      (sob() ? '<p class="muted" style="margin:8px 0 0">Cada cuadrado es un día; más oscuro, más estudiaste.</p></div>' :
       '<p class="muted" style="margin:8px 0 0">Cada cuadrado es un día. ' + UI.calendarGreen + " = meta cumplida. " +
       "Un día perdido por semana no corta la racha (🃏 comodín, " + (Engine.jokerLeft(state) ? "esta semana todavía lo tenés" : "esta semana ya lo usaste") + "). " +
-      "Cada 7 días de racha ganás además un 🛡️ escudo para los días de más.</p></div>";
+      "Cada 7 días de racha ganás además un 🛡️ escudo para los días de más.</p></div>");
 
     html += '</div><aside class="oggi-side"><details class="mas" id="masoggi"' + (wide || (window.Inicio && Inicio.moreOpen()) ? " open" : "") + '><summary><span class="mas-t">Más</span><span class="muted small">' +
       (maint ? "pausa, repaso, frase del día, calendario" : "pausa, desafío, repaso, frase del día, calendario") + "</span></summary>" + more + "</details>";
@@ -1067,7 +1109,7 @@
     if (away >= 3 && state.totals.attempts > 0) {
       out.push({ id: "ritorno", html: '<div class="card weekcard first ritorno"><span class="muted">👋 Volviste después de ' + away + " días</span>" +
         "<b>Lo que aprendiste no se borró: re-aprender lleva una fracción del tiempo.</b>" +
-        (state.streakBroken && state.streakBroken.n > 1 ? '<span class="muted small">La racha de ' + state.streakBroken.n + " días se cortó; tu mejor racha queda en " + (state.bestStreak || state.streakBroken.n) + ". Hoy empieza otra.</span>" : "") +
+        (!sob() && state.streakBroken && state.streakBroken.n > 1 ? '<span class="muted small">La racha de ' + state.streakBroken.n + " días se cortó; tu mejor racha queda en " + (state.bestStreak || state.streakBroken.n) + ". Hoy empieza otra.</span>" : "") +
         '<span class="muted">' + (fresh === "semana" ? "Y es lunes: buen día para retomar. " : fresh === "mes" ? "Y empieza el mes: buen momento para volver. " : "") +
           "Cinco minutos con lo que más se enfrió y seguimos" + (ideal ? " hacia lo tuyo: «" + esc(ideal) + "»" : "") + ".</span>" +
         '<span class="row" style="margin-top:10px"><button class="btn" id="ritorno">▶︎ 5 minutos para retomar</button>' +
@@ -1134,7 +1176,7 @@
     var sw = Engine.strandsLast(state, 7);
     var done = rf.change === "escucha" ? sw.input : rf.change === "escritura" ? sw.output : rf.change === "frases" ? sw.fluidez : null;
     return '<p class="muted small planline">📓 Dijiste: <b>' + esc(ch ? ch[1] : rf.change) + "</b>" +
-      (done != null ? " · llevás " + done + " xp de eso esta semana" : "") + ".</p>";
+      (done != null && !sob() ? " · llevás " + done + " xp de eso esta semana" : "") + ".</p>";
   }
 
   /* A five-minute restart after a pause: the ten cards with the lowest
@@ -2222,10 +2264,13 @@
       var psd = partsOf(w), ssd = sessionsOf(w), nextS = nextSession(w);
       // training when the part (or the lesson) is complete; else, the next session
       var partDone = les.part != null ? partRead(w.week, les.part) : lessonRead(w.week);
-      return cutButtons('<div class="card lesdone center"><div class="bigstar">★</div>' +
+      var lesH = ssd[les.sess] ? ssd[les.sess].h : w.title;
+      return cutButtons('<div class="card lesdone center' + (sob() ? ' sobres">' : '"><div class="bigstar">★</div>') +
         "<h1>" + (nextS == null ? "¡Lección completa!" : "¡Lección " + (les.sess + 1) + " de " + ssd.length + " lista!") + "</h1>" +
         '<p class="lead">Semana ' + w.week + " · " + esc(ssd[les.sess] ? ssd[les.sess].h : w.title) + "</p>" +
-        '<div class="scorebig"><b>' + les.right + "/" + les.asked + '</b><span>+' + les.xp + " xp</span></div>" +
+        (sob() ? sobSumHtml(lesH ? ["<b>📐 Una regla nueva</b><span>" + mk(lesH) + "</span>"] : []) +
+            (les.asked ? '<p class="muted small sum-pct">' + les.right + " de " + les.asked + " en los chequeos</p>" : "")
+          : '<div class="scorebig"><b>' + les.right + "/" + les.asked + '</b><span>+' + les.xp + " xp</span></div>") +
         (les.extras || []).map(function (x) { return '<p class="note selfrepair">' + esc(x) + "</p>"; }).join("") +
         (window.Referencia ? Referencia.lessonNote(w.week, ssd[les.sess] ? ssd[les.sess].blocks : null) : "") +
         (nextS == null && window.Esencial ? Esencial.offerHtml(state, w, "lesson") : "") +   // the week's summary, to complete (esencial.js)
@@ -2325,6 +2370,17 @@
     return runScreens >= LES_CUT ? '<p class="note cutnote">☕ Llevás ' + runScreens + " pantallas seguidas: buen punto para cortar. Lo que sigue te espera en la pantalla de inicio.</p>" : "";
   }
   function cutButtons(html) {
+    var rowOpen = '<div class="row centerrow" style="margin-top:14px">';
+    // modo sobrio: what comes next in one line, and a reading as the way on
+    if (sob()) {
+      var ep = unreadReading();
+      html = sobButtons(html, rowOpen);
+      if (runScreens >= LES_CUT && !ep) {
+        html = html.replace(/class="btn" id="(lesnextpart|lesplay|again)"/g, 'class="btn ghost" id="$1"')
+          .replace(rowOpen, rowOpen + '<button class="btn" id="cutstop">Listo por hoy</button>');
+      }
+      return html.replace(rowOpen, cutNote() + sobNextLine() + rowOpen);
+    }
     if (runScreens < LES_CUT) return html;
     // what goes on becomes the second choice
     return html.replace(/class="btn" id="(lesnextpart|lesplay|again)"/g, 'class="btn ghost" id="$1"')
@@ -4111,7 +4167,11 @@
     round.log.push({ id: it.id, verdict: verdict, given: given, answer: it.answer, retry: !!it.retry,
                      novel: !!it.novel, fixed: !!opts.fixed, skill: it.skill || "", old: !!it.old || oldRule,
                      rule: it.rule || "",
-                     es: it.frase ? it.frase.es : "", stem: it.stem || "", prompt: it.prompt || "" });
+                     es: it.frase ? it.frase.es : "", stem: it.stem || "", prompt: it.prompt || "",
+                     // for «Hoy sumaste» (modo sobrio): where it came from, a word that was new,
+                     // a sentence written right
+                     src: it.src || "", wk: it.wk || 0, isNew: !seenBefore,
+                     sent: q === 2 && wrote && !it.retry ? sentOf(it) : null });
 
     // The clock does not decide when a card comes back (the learner asked:
     // «no estoy apurado»): right is right, quick or slow.  The time is still
@@ -4713,11 +4773,11 @@
     if (total >= 5 && state.firstRound !== Engine.dayKey()) {
       state.firstRound = Engine.dayKey();
       gain(25);
-      extras.push("☀️ Primera ronda del día: +25 xp");
+      if (!sob()) extras.push("☀️ Primera ronda del día: +25 xp");
     }
     if (domExtra) extras.push(domExtra);
     if (duelExtra) extras.push(duelExtra);
-    extras = extras.concat(records);
+    if (!sob()) extras = extras.concat(records);
     extras = extras.concat(missionCheck(round.week, round.planDone));
 
     var won = Engine.checkBadges(state);
@@ -4774,8 +4834,9 @@
       ? (r.passed ? "⚔️ " + UI.Boss + " vencido" : UI.Boss + " no vencido")
       : r.pct >= 90 ? UI.great : r.pct >= 70 ? UI.good : "💪 Sesión terminada";
     var goal = Engine.goalFor(state), tx = Engine.todayXp(state);
+    var so = sob();
 
-    var html = '<h1>' + title + "</h1>" +
+    var html = so ? sobHead(r) : '<h1>' + title + "</h1>" +
       '<div class="card">' +
       '<div class="scorebig"><b>' + r.pct + '%</b><span>+' + round.xp + ' xp</span>' +
         (round.bestCombo > 2 ? '<span>✍️ racha de escritos ×' + round.bestCombo + "</span>" : "") + "</div>" +
@@ -4794,7 +4855,7 @@
     if (round.kind === "dos") html += '<p class="note">✅ Día cumplido. Dos minutos alcanzan para no cortar la cadena; si te quedan ganas, seguí.</p>';
     html += planMovedHtml(round.plan0);
     (r.extras || []).forEach(function (x) { html += '<p class="note selfrepair">' + esc(x) + "</p>"; });
-    if (round.boost) html += '<p class="muted">🎟️ Ronda con doble xp.</p>';
+    if (round.boost && !so) html += '<p class="muted">🎟️ Ronda con doble xp.</p>';
 
     // The prediction made before starting, against what came out.
     if (r.predicted) {
@@ -4844,7 +4905,7 @@
           "Repasá el briefing y volvé a intentarlo: si es hoy, con otras preguntas y otros textos.</p>";
     }
 
-    if (r.won && r.won.length) {
+    if (r.won && r.won.length && !so) {
       html += "<h3>Medallas nuevas</h3>" + r.won.map(function (b) {
         return "<p>🏅 <b>" + esc(b.name) + "</b> — " + esc(b.desc) + "</p>";
       }).join("");
@@ -4867,7 +4928,7 @@
         (wrong.length > 10 ? '<p class="muted">y ' + (wrong.length - 10) + " más en " + UI.reviewEl + ".</p>" : "");
     }
 
-    html += cutNote() + '<div class="row" style="margin-top:16px">' +
+    var rowH = cutNote() + '<div class="row" style="margin-top:16px">' +
       (runScreens >= LES_CUT ? '<button class="btn" id="cutstop">Listo por hoy</button>' : "") +
       (round.from === "hoy" && window.Inicio ? Inicio.resultButton() : "") +       // el plan de hoy sigue (inicio.js)
       (round.from === "briefing" ? '<button class="btn" id="backweek">← Seguir ' + UI.pathEl + "</button>" : "") +
@@ -4878,7 +4939,84 @@
       (round.kind === "trampas" ? '<button class="btn ghost" id="totrampas">← Trampas</button>' : "") +
       '<button class="btn ghost" id="toggi">Inicio</button>' +
       "</div></div>";
-    return html;
+    return html + (so ? sobNextLine() + sobButtons(rowH, '<div class="row" style="margin-top:16px">') : rowH);
+  }
+
+  /* ------------------------------------------------- modo sobrio: «Hoy sumaste» */
+
+  /* A sentence written right, whole, in the language (and its translation
+     when the item has it): a phrase, a translation, a dictation, or a gap
+     filled in a sentence.  null when the item is not a sentence. */
+  function sentOf(it) {
+    var ans = String(it.answer == null ? "" : it.answer), nw = function (s) { return String(s).trim().split(/\s+/).length; };
+    if (it.frase) return it.frase[LG.code] ? [it.frase[LG.code], it.frase.es || ""] : null;
+    if (it.src === "vocab" || it.multi || /\|/.test(ans)) return null;
+    var stem = String(it.stem || "");
+    if (/_{3,}/.test(stem)) {
+      if (/→/.test(stem) || stem.split(/_{3,}/).length !== 2 || nw(stem) < 4) return null;
+      return [stem.replace(/_{3,}\s*\([^)]*\)/, ans).replace(/_{3,}/, ans), ""];
+    }
+    if (it.type === "translate") return nw(ans) >= 2 ? [ans, /^traduc/i.test(it.prompt || "") ? stem : ""] : null;
+    if (it.type === "dictation" || it.type === "qa" || it.type === "fixerr") return nw(ans) >= 3 ? [ans, ""] : null;
+    return null;
+  }
+  /* What the round left, taken from the round itself (never invented; a
+     line with no data is left out): the words that entered the review, the
+     rule the items came from, a sentence or two written right. */
+  function sobSummary() {
+    var log = (round && round.log) || [], out = { words: [], rule: null, sents: [] }, seen = {}, byWk = {};
+    var voc = {};
+    log.forEach(function (l) {
+      if (l.isNew && /^v:/.test(l.id) && !seen[l.id] && state.cards[l.id]) {
+        seen[l.id] = 1;
+        if (!voc.ok) { voc.ok = 1; course.weeks.forEach(function (w) { (w.vocab || []).forEach(function (v) { voc["v:" + v[0]] = v; }); }); }
+        if (voc[l.id]) out.words.push(voc[l.id]);
+      }
+      if (l.wk && l.src !== "vocab" && l.src !== "frasi" && !/^v:/.test(l.id)) byWk[l.wk] = (byWk[l.wk] || 0) + 1;
+      if (l.sent && l.sent[0] && !seen["s:" + l.sent[0]]) { seen["s:" + l.sent[0]] = 1; out.sents.push(l.sent); }
+    });
+    var wk = Object.keys(byWk).sort(function (a, b) { return byWk[b] - byWk[a]; })[0], w = wk && course.weeks[wk - 1];
+    if (w && (w.keys || []).length) out.rule = { week: w.week, title: w.title, key: w.keys[0] };
+    return out;
+  }
+  function sobSumHtml(lines) {
+    return lines.length ? '<h3 class="sumaste-h">Hoy sumaste</h3><ul class="sumaste">' + lines.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" : "";
+  }
+  function sobHead(r) {
+    var total = round.right + round.close + round.wrong, s = sobSummary(), lines = [], lang = esc(LG.tts || "");
+    var name = KIND_NAME[round.kind] || "Ronda";
+    var title = round.kind === "boss" ? (r.passed ? "⚔️ " + UI.Boss + " vencido" : UI.Boss + " no vencido")
+      : "✓ " + name + (round.week && COUNT_KINDS[round.kind] ? " · semana " + round.week : "");
+    if (s.words.length) lines.push("<b>📚 " + (s.words.length === 1 ? "Una palabra nueva" : s.words.length + " palabras nuevas") + " en tu repaso</b>" +
+      '<span class="sum-words">' + s.words.slice(0, 5).map(function (v) {
+        return '<span><b lang="' + lang + '">' + esc(v[0]) + "</b> " + esc(v[1]) + "</span>";
+      }).join("") + (s.words.length > 5 ? '<span class="muted">y ' + (s.words.length - 5) + " más</span>" : "") + "</span>");
+    if (s.rule) lines.push("<b>📐 Una regla practicada</b>" +
+      '<span class="muted small">semana ' + s.rule.week + ' · <span lang="' + lang + '">' + esc(s.rule.title) + "</span></span><span>" + mk(s.rule.key) + "</span>");
+    if (s.sents.length) lines.push("<b>✍️ " + (s.sents.length === 1 ? "Una oración escrita por vos" : s.sents.length + " oraciones escritas por vos") + "</b>" +
+      s.sents.slice(0, 2).map(function (x) {
+        return '<span class="sum-sent"><span lang="' + lang + '">' + esc(x[0]) + "</span>" + (x[1] ? '<small class="muted">' + esc(x[1]) + "</small>" : "") + "</span>";
+      }).join(""));
+    return "<h1>" + title + "</h1>" + '<div class="card sobres">' + sobSumHtml(lines) +
+      '<p class="muted small sum-pct">' + r.pct + " % de aciertos · " + total + (total === 1 ? " respuesta" : " respuestas") +
+        (round.fixed ? " · " + round.fixed + (round.fixed === 1 ? " corregida por vos" : " corregidas por vos") : "") + "</p>";
+  }
+  // «Mañana: …»: the next mission of the week, in one line.
+  function sobNextLine() {
+    if (state.phase === "mantenimiento") return "";
+    var w = course.weeks[Math.min(state.unlocked, 52) - 1], nm = w && nextMission(w);
+    if (courseEnd()) return '<p class="sum-next"><b>Mañana:</b> el repaso del día y lo que tengas para leer.</p>';
+    return nm ? '<p class="sum-next"><b>Mañana:</b> ' + nm.ico + " " + esc(nm.title) + ' <span class="muted small">· semana ' + w.week + "</span></p>" : "";
+  }
+  /* The buttons of an end screen in modo sobrio: an unread reading first
+     (after thirteen screens in a row, as the way to close the session), and
+     what was the main button becomes the second choice. */
+  function sobButtons(html, rowOpen) {
+    var ep = unreadReading();
+    if (!ep || (round && round.kind === "lettura" && view.screen === "risultato" && round.arg === ep.id)) return html;
+    var cut = runScreens >= LES_CUT;
+    return html.replace(/class="btn" /g, 'class="btn ghost" ')
+      .replace(rowOpen, rowOpen + readBtn(ep, cut ? "Cerrá con una lectura:" : "📖 Leer:"));
   }
 
   /* ----------------------------------------------------------------- relâmpago */
@@ -5032,7 +5170,7 @@
       '<div class="card center"><div class="scorebig"><b>' + lampo.right +
       "</b><span>aciertos</span><span>+" + r.xp + " xp</span></div>" +
       '<p class="muted">Errores: ' + lampo.wrong + " · récord: " + state.best[LAMPO_KEYS[lampo.mode]] + "</p>" +
-      ((r.won || []).map(function (b) {
+      ((sob() ? [] : r.won || []).map(function (b) {
         return "<p>🏅 <b>" + esc(b.name) + "</b> — " + esc(b.desc) + "</p>";
       }).join("")) +
       '<div class="row centerrow"><button class="btn" id="lagain">Otra vez</button>' +
@@ -5115,16 +5253,16 @@
     var won = Engine.BADGES.filter(function (b) { return state.badges.indexOf(b.id) >= 0; }).length;
 
     return "<h1>" + UI.me + "</h1>" +
-      '<div class="card rank"><div class="rk">' + esc(Engine.rankFor(lv.level)) + "</div>" +
+      (sob() ? "" : '<div class="card rank"><div class="rk">' + esc(Engine.rankFor(lv.level)) + "</div>" +
         '<div class="muted">nivel ' + lv.level + " · " + state.xp + " xp totales" +
         (nextRank ? " · próximo rango: <b>" + esc(nextRank[1]) + "</b> en el nivel " +
-          nextRank[0] : "") + "</div></div>" +
+          nextRank[0] : "") + "</div></div>") +
       (window.Progreso ? Progreso.summaryCard() : "") +
       allMaterialCard() + (window.Libro ? Libro.card() : "") +
       switchCard() +
 
       '<div class="card"><h2>Ajustes</h2>' +
-        '<label class="set"><span>Minutos por día<small>tu meta principal; la xp sigue siendo la moneda del juego</small></span><select id="ritmo-min">' +
+        '<label class="set"><span>Minutos por día<small>tu meta principal' + (sob() ? "" : "; la xp sigue siendo la moneda del juego") + '</small></span><select id="ritmo-min">' +
           [10, 15, 20, 30, 45].map(function (m) {
             return '<option value="' + m + '"' + (R.min === m ? " selected" : "") + ">" + m + " min</option>";
           }).join("") + "</select></label>" +
@@ -5154,6 +5292,8 @@
           '<input type="checkbox" id="stratset"' + ((state.strat || {}).off ? "" : " checked") + "></label>" : "") +
         (window.AUDIO_DATA ? '<label class="set"><span>Voz del teléfono<small>apagado: la radio, las escuchas largas, los diálogos y los dictados suenan con voces grabadas (Piper), menos robóticas; prendido: con la voz que tenga el teléfono</small></span>' +
           '<input type="checkbox" id="phonevoice"' + (state.phoneVoice ? " checked" : "") + "></label>" : "") +
+        '<label class="set"><span>Modo sobrio<small>prendido: sin racha, escudos, cofre, niveles, xp ni confeti a la vista; al terminar, lo que aprendiste. El repaso y las misiones no cambian</small></span>' +
+          '<input type="checkbox" id="sobrio"' + (sob() ? " checked" : "") + "></label>" +
         '<label class="set"><span>Modo silencioso 🤫<small>nada suena solo y los ejercicios de escuchar se cambian por otros escritos; el 🔊 sigue andando si lo tocás</small></span>' +
           '<input type="checkbox" id="silent"' + (state.silent ? " checked" : "") + "></label>" +
         '<label class="set"><span>Agendar mi rato diario<small>' + (state.icsAt ? 'ya lo agregaste · de nuevo si cambiás la hora' : 'un evento en tu calendario, con alarma, que abre tu semana') + '</small></span>' +
@@ -5181,7 +5321,7 @@
       (window.Ubicacion ? Ubicacion.card(state) : "") +
 
       // Folded: the medals, the numbers and the credits.
-      '<details class="card fold"><summary><h2>🏅 Medallas <small class="muted">' + won + " / " + Engine.BADGES.length + "</small></h2></summary>" +
+      (sob() ? "" : '<details class="card fold"><summary><h2>🏅 Medallas <small class="muted">' + won + " / " + Engine.BADGES.length + "</small></h2></summary>" +
         '<div class="badges">' +
         Engine.BADGES.map(function (b) {
           var got = state.badges.indexOf(b.id) >= 0;
@@ -5189,14 +5329,14 @@
             '<div class="ico">' + (got ? "🏅" : "🔒") + "</div>" +
             "<b>" + esc(b.name) + "</b><span>" + esc(b.desc) + "</span></div>";
         }).join("") +
-      "</div></details>" +
+      "</div></details>") +
 
       '<details class="card fold"><summary><h2>Estadísticas y créditos</h2></summary><table class="res">' +
         "<tr><td>Frases de conversación vistas</td><td>" + phrasesKnown + " / " +
           Frasi.ALL.length + "</td></tr>" +
         "<tr><td>Frases escritas de memoria</td><td>" + (state.written || 0) + "</td></tr>" +
         "<tr><td>Récord " + UI.lampo + "</td><td>" + ((state.best || {}).lampo || 0) + "</td></tr>" +
-        "<tr><td>Mejor combo</td><td>" + ((state.best || {}).combo || 0) + "</td></tr>" +
+        (sob() ? "" : "<tr><td>Mejor combo</td><td>" + ((state.best || {}).combo || 0) + "</td></tr>") +
         "<tr><td>Respuestas totales</td><td>" + state.totals.attempts + "</td></tr>" +
         "<tr><td>Correctas</td><td>" + state.totals.right + "</td></tr>" +
         "<tr><td>Fichas en repaso</td><td>" + Object.keys(state.cards).length + "</td></tr>" +
@@ -5821,7 +5961,13 @@
     if (TABS.every(function (t) { return t[0] !== s; }) && !subEntry && window.history && history.pushState) {
       try { history.pushState({ sub: 1 }, ""); subEntry = true; } catch (e) { /* */ }
     }
-    app().innerHTML = html;
+    app().innerHTML = sobText(html);
+    // a save from before modo sobrio: said once, on a calm screen
+    if (sobrioNote && s === "oggi") {
+      sobrioNote = false;
+      persist();
+      toast("Saqué la racha, los cofres y el xp de la vista. Si los querés de vuelta: perfil → Ajustes → Modo sobrio.", 6500);
+    }
     langBoxes(app());   // before anything takes the focus: the keyboard reads the box's lang when it opens
     genderPaint(app(), ".blk, .wwords");
     document.body.classList.toggle("ingame", s === "gioco" || s === "lampo" || s === "lezione");
@@ -5995,7 +6141,7 @@
         var won = Engine.checkBadges(state);
         persist();
         renderHeader();
-        toast(won.length ? "🏅 " + won[0].name : "+" + Engine.XP.lesson + " xp");
+        toast(won.length && !sob() ? "🏅 " + won[0].name : "+" + Engine.XP.lesson + " xp");
       }
       view.screen = "briefing";
       render();
@@ -6035,6 +6181,11 @@
       missionTap(nm.kind, nm.arg, false, w.week, function () { view.tab = "percorso"; });
     });
     on("#herorev", function () { startRound("review"); });
+    // modo sobrio and the dead end: a reading as the way on
+    document.querySelectorAll("[data-sobread]").forEach(function (b) {
+      b.onclick = function () { view.ep = b.dataset.sobread; view.epFrom = "hoy"; showScreen("lettura"); };
+    });
+    document.querySelectorAll("[data-sobtab]").forEach(function (b) { b.onclick = function () { go(b.dataset.sobtab); }; });
     on("#tareago", tareaStart);
     document.querySelectorAll("[data-tareaback]").forEach(function (b) { b.onclick = function () { tarea = null; go("oggi"); }; });
     on("#tareasend", tareaSend);
@@ -7049,7 +7200,7 @@
         gain(Engine.XP.boss);
         var won = Engine.checkBadges(state);
         persist(); renderHeader(); confetti();
-        toast("🎓 C1 registrado" + (won.length ? " · 🏅 " + won[0].name : ""), 4000);
+        toast("🎓 C1 registrado" + (won.length && !sob() ? " · 🏅 " + won[0].name : ""), 4000);
         render();
       });
       return;
@@ -8218,6 +8369,14 @@
     if (kbq) kbq.onchange = function () { state.kbQuiet = kbq.checked; persist(); langBoxes(); };
     var sts = $("#stratset");
     if (sts) sts.onchange = function () { Estrategia.setOff(state, !sts.checked); persist(); };
+    var sbr = $("#sobrio");
+    if (sbr) sbr.onchange = function () {
+      state.sobrio = !!sbr.checked;
+      persist();
+      renderHeader();
+      render();
+      toast(sbr.checked ? "Modo sobrio: sin racha, cofres ni xp a la vista." : "Volvieron la racha, los cofres y el xp.", 2600);
+    };
     var silent = $("#silent");
     if (silent) silent.onchange = function () {
       state.silent = silent.checked;
