@@ -398,6 +398,8 @@ WEEK = {
                 "ενώπιον": "ante, delante de",
                 "άσυλο": "asilo, lugar inviolable",
                 "ορίζει": "establece, dispone (de ορίζω)",
+                "όποτε": "cuando sea, cada vez que",
+                "γραπτώς": "por escrito",
                 "δικαστικού": "de un funcionario judicial",
                 "απευθυνθεί": "dirigirse (de απευθύνομαι)",
                 "αρχές": "las autoridades (también «los principios»)",

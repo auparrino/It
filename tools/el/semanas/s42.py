@@ -252,7 +252,7 @@ WEEK = {
         cz(0, "Completá con el genitivo de «οι τιμές».", "Η αύξηση ___ ανησυχεί τον κόσμο.", "των τιμών", note="«El aumento de los precios»: genitivo plural, *των τιμών*. No *από τις τιμές*: el «de» del castellano acá es genitivo."),
         cz(0, SUS + " (υποχωρώ)", "Η ___ του στρατού άρχισε τον Αύγουστο.", "υποχώρηση", note="*υποχωρώ → η υποχώρηση*: la retirada. El aoristo es *υποχώρησα*, y el sustantivo guarda la misma -ησ-."),
         cz(0, SUS + " (εγκαταλείπω)", "Η ___ των χωριών είναι μεγάλο πρόβλημα.", "εγκατάλειψη", note="*εγκαταλείπω → η εγκατάλειψη*: el aoristo es *εγκατέλειψα* (con ψ), y el sustantivo usa la misma consonante: -ψη."),
-        tr(0, "Nuevo aumento del precio del pan (titular).", "Νέα αύξηση στην τιμή του ψωμιού", ["Νέα αύξηση της τιμής του ψωμιού", "Νέα αύξηση στην τιμή του ψωμιού.", "Νέα αύξηση της τιμής του ψωμιού.", "Νέα αύξηση στο ψωμί"], "Titular sin verbo y sin artículo al principio: *Νέα αύξηση…* El precio del pan: *η τιμή του ψωμιού*, con genitivo."),
+        tr(0, "Nuevo aumento del precio del pan (titular).", "Νέα αύξηση στην τιμή του ψωμιού", ["Νέα αύξηση της τιμής του ψωμιού", "Νέα αύξηση στην τιμή του ψωμιού.", "Νέα αύξηση της τιμής του ψωμιού."], "Titular sin verbo y sin artículo al principio: *Νέα αύξηση…* El precio del pan: *η τιμή του ψωμιού*, con genitivo."),
         tr(0, "Renunció el ministro (titular).", "Παραιτήθηκε ο υπουργός", ["Παραιτήθηκε ο υπουργός.", "Ο υπουργός παραιτήθηκε", "Ο υπουργός παραιτήθηκε."], "Aoristo de *παραιτούμαι* (semana 41): *παραιτήθηκε*. En el titular, el verbo suele ir adelante, como en castellano."),
         ty(0, "Pasalo a titular: un sustantivo en lugar del verbo, sin artículo al principio.", "Οι τιμές των φαρμάκων μειώθηκαν.", "Μείωση των τιμών των φαρμάκων", ["Μείωση των τιμών των φαρμάκων.", "Μείωση στις τιμές των φαρμάκων", "Μείωση στις τιμές των φαρμάκων."], "*μειώθηκαν → μείωση*, y el sujeto (*οι τιμές*) pasa a genitivo: *των τιμών*. El titular arranca sin artículo."),
         fx(0, "Η αύξηση από τις τιμές ανησυχεί τον κόσμο.", "από τις τιμές", "των τιμών", "caso", "«El aumento de los precios» no lleva *από*: el «de» que une dos sustantivos es el genitivo, *των τιμών*."),
@@ -345,7 +345,7 @@ WEEK = {
                 ["Οι περισσότεροι πρόσφυγες ταξίδεψαν με ελληνικά πλοία.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los sustantivos que nombran una acción (los que salen de un verbo: -ση, -ξη, -μός, -ή)",
-                     "targets": ["υποχώρηση", "εκτιμήσεις", "ανταλλαγή", "απογραφή", "ξεριζωμού", "καταστροφή"]},
+                     "targets": ["υποχώρηση", "εκτιμήσεις", "σύμβαση", "ανταλλαγή", "απογραφή", "ξεριζωμού", "καταστροφή"]},
         },
         {
             "emoji": "📰",
@@ -397,8 +397,8 @@ WEEK = {
                 ["Η δεύτερη εφημερίδα λέει ποιος εκτιμά ότι θα κλείσουν μαγαζιά.", "λάθος"],
                 ["Ο πρόεδρος των εμπόρων έχει μαγαζί στην πλατεία.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá las palabras que nombran una clase de información o su fuente",
-                     "targets": ["γεγονός", "ανακοίνωση", "δηλώσεις", "φήμη", "πηγή", "πληροφορίες", "δημοσκόπηση"]},
+            "hunt": {"label": "Tocá las palabras que nombran una clase de información (dato, declaración, rumor, desmentido…) o su fuente",
+                     "targets": ["γεγονός", "στοιχεία", "ανακοίνωση", "δηλώσεις", "δήλωση", "φήμη", "πηγή", "πληροφορίες", "δημοσκόπηση", "διάψευση"]},
         },
     ],
 }
