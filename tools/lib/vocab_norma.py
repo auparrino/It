@@ -155,7 +155,9 @@ def word_week(t, lex, visible, spanish, hints=()):
         return 1
     best = first.get(s, first.get(p, 99))
     # Greek past: the augment (έ-γραψα, έ-κανα → the stem of κάνω)
-    if best == 99 and lang == "el" and p[:1] == "ε" and len(p) >= 5:
+    # (a form in a later week's list must not hide an earlier word it also
+    # resembles: the approximate matches below run whenever best > 1)
+    if best > 1 and lang == "el" and p[:1] == "ε" and len(p) >= 5:
         best = min(first.get(stem(p[1:], lang), 99), first.get(p[1:], 99))
     # German participles: ge-zeig-t, ab-ge-lauf-en → the verb's stem
     if best == 99 and lang == "de":
@@ -163,13 +165,13 @@ def word_week(t, lex, visible, spanish, hints=()):
         if m:
             best = min(best, first.get(stem(m.group(1) + m.group(2), lang), 99), first.get(stem(m.group(2), lang), 99))
     # an inflected form of a taught word: the longest taught stem it starts with
-    if best == 99:
+    if best > 1:
         for n in range(len(p), 2, -1):
             k = p[:n]
             if k in first and len(p) - n <= 6:
                 best = min(best, first[k])
                 break
-    if best == 99 and lang == "el" and len(p) >= 5:
+    if best > 1 and lang == "el" and len(p) >= 5:
         # another form of a taught word: the same first letters (πόλη → πόλεις, μιλάω → μιλήσω)
         for k, wk in first.items():
             if len(k) >= 4 and k[:max(4, len(k) - 2)] == p[:max(4, len(k) - 2)]:

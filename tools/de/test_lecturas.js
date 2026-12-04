@@ -138,7 +138,7 @@ eps.forEach(function (ep) {
     eq(ep.level, (crs.weeks[ep.week - 1] || {}).level, T + "el nivel de su semana");
     ok(ep.emoji && ep.title && ep.grammar && Li.TODAY.temas[ep.tema], T + "emoji, título, gramática y un tema con nombre");
     ok(Li.byId(ep.id) === ep, T + "byId");
-    ok(Li.isOpen(ep, {}, ep.week) && !Li.isOpen(ep, {}, ep.week - 1), T + "se abre en su semana, no antes");
+    ok(Li.isOpen(ep, {}, ep.week) && (ep.week === 1 || !Li.isOpen(ep, {}, ep.week - 1)), T + "se abre en su semana, no antes");
     var toks = Li.allTokens(ep);
     Object.keys(ep.gloss).forEach(function (g) {
       ok(toks.some(function (t) { return Li.glossFor(ep, t) === ep.gloss[g]; }), T + "la glosa «" + g + "» se abre al tocar su palabra");

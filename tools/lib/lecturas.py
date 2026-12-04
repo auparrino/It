@@ -121,8 +121,9 @@ def clean_text(text):
     return "\n\n".join(p for p in pars if p)
 
 
-# abbreviations every text may use (the lesson of week 12 explains π.Χ.)
-ABREV = {"π.χ", "μ.χ"}
+# abbreviations every text may use (the lesson of week 12 explains π.Χ.),
+# and ό,τι (week 24), which the tokenizer cannot match to its list entry
+ABREV = {"π.χ", "μ.χ", "ό,τι", "ο,τι"}
 
 
 def tokens(text):
