@@ -254,7 +254,7 @@ WEEK = {
     "items": [
         # parte 0 — animales, comida, cuerpo
         ch(0, "Elegí la palabra.", "Wir haben den letzten Zug noch erwischt. Da haben wir ___ gehabt!", "Schwein", ["Schwein", "Hund", "Bär"], "*Schwein haben* = tener suerte."),
-        ch(0, "Elegí el verbo.", "Ich ___ dir morgen die Daumen.", "drücke", ["drücke", "kreuze", "halte"], "En alemán se aprietan los pulgares: *die Daumen drücken*."),
+        ch(0, "Elegí el verbo.", "Ich ___ dir morgen die Daumen.", "drücke", ["drücke", "kreuze", "presse"], "En alemán se aprietan los pulgares: *die Daumen drücken*."),
         ch(0, "Elegí la palabra.", "Hast du ___ auf den Augen? Der Schlüssel liegt doch vor dir!", "Tomaten", ["Tomaten", "Sand", "ein Brett"], "*Tomaten auf den Augen haben* = no ver lo evidente."),
         ch(0, "¿Qué significa?", "Ich habe die Nase voll.", "Estoy harto.", ["Estoy harto.", "Estoy resfriado.", "Estoy lleno."], "*die Nase voll haben* = estar harto."),
         ch(0, "Elegí el verbo.", "Auf der Party gestern ___ der Bär!", "steppte", ["steppte", "lief", "schlief"], "*Da steppt der Bär*: había fiesta en serio."),

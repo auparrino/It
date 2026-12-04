@@ -106,7 +106,7 @@ WEEK = {
                     ["Ich hänge das Bild an die Wand.", "Das Bild hängt an der Wand."],
                 ]},
                 "warn": "*Ich stelle die Flasche auf dem Tisch* está mal: con *stellen* siempre *auf den Tisch*. Acción → acusativo; estado → dativo.",
-                "tip": "Los verbos de acción tienen *e* o *ä* (*stellen, legen, setzen*); los de estado, otra vocal (*stehen, liegen, sitzen*).",
+                "tip": "En dos parejas la vocal te avisa: con *e* es la acción (*legen, setzen*); con *i*, el estado (*liegen, sitzen*). *stellen / stehen* se aprende aparte.",
                 "q": [
                     q("Completá: *Ich lege das Handy auf ___ Tisch.*", "den", ["den", "dem", "der"]),
                     q("Completá: *Das Handy ___ auf dem Tisch.*", "liegt", ["liegt", "legt", "stellt"]),

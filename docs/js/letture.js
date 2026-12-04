@@ -40,7 +40,29 @@
   // The bare word inside a token: lower case, no surrounding punctuation.
   // Hyphens inside the word stay (vende-se, contatá-lo, casa-grande); a
   // token that is only punctuation (the dialogue dash «—») comes back empty.
-  var LETTER = "a-zà-öø-ÿ";
+  // The letters come from the package (LETTURE_DATA.letters: another
+  // alphabet, as Greek); the default is Latin.
+  var LETTER = DATA.letters || "a-zà-öø-ÿ";
+  var HAS_LETTER = new RegExp("[" + LETTER + "]", "i");
+  // LETTURE_DATA.fold: letters that are the same one for looking a word up
+  // (the final sigma of Greek: ς = σ).  Without it, the word as it is.
+  var FOLD = typeof DATA.fold === "function" ? DATA.fold : null;
+  function same(w) { return FOLD ? FOLD(String(w)) : w; }
+  // Is w one of the forms of the list (hunt targets)?
+  function inList(list, w) {
+    if (list.indexOf(w) >= 0) return true;
+    if (!FOLD || !w) return false;
+    var f = FOLD(w);
+    return list.some(function (x) { return FOLD(String(x)) === f; });
+  }
+  // The meaning of a bare word in the gloss of a text.
+  function lookup(gloss, w) {
+    if (gloss[w]) return gloss[w];
+    if (!FOLD || !w) return null;
+    var f = FOLD(w), keys = Object.keys(gloss);
+    for (var i = 0; i < keys.length; i++) if (FOLD(keys[i]) === f) return gloss[keys[i]];
+    return null;
+  }
   var LEAD = new RegExp("^[^" + LETTER + "]+"), TRAIL = new RegExp("[^" + LETTER + "']+$");
   function bare(tok) {
     return String(tok).toLowerCase()
@@ -60,10 +82,10 @@
   // Gloss for a token.  Forms with an apostrophe (l'università, d'água)
   // look up the part after it too.
   function glossFor(ep, tok) {
-    var b = bare(tok);
-    if (ep.gloss[b]) return ep.gloss[b];
+    var b = bare(tok), g = lookup(ep.gloss, b);
+    if (g) return g;
     var k = b.lastIndexOf("'");
-    if (k >= 0 && ep.gloss[b.slice(k + 1)]) return ep.gloss[b.slice(k + 1)];
+    if (k >= 0) return lookup(ep.gloss, b.slice(k + 1));
     return null;
   }
 
@@ -136,8 +158,8 @@
   function huntTargets(ep) {
     var out = [];
     allTokens(ep).forEach(function (t, i) {
-      if (ep.hunt.targets.indexOf(bare(t)) >= 0 ||
-          ep.hunt.targets.indexOf(core(t)) >= 0) out.push(i);
+      if (inList(ep.hunt.targets, bare(t)) ||
+          inList(ep.hunt.targets, core(t))) out.push(i);
     });
     return out;
   }
@@ -262,7 +284,7 @@
     return s;
   }
   function wordsOf(ep) {
-    return allTokens(ep).filter(function (t) { return /[a-zà-öø-ÿ]/i.test(t); }).length;
+    return allTokens(ep).filter(function (t) { return HAS_LETTER.test(t); }).length;
   }
   // «Terminé»: the time of this reading waits for the questions.
   function speedNote(state, ep, ms, opts) {
@@ -318,6 +340,9 @@
     speedMinutes: speedMinutes,
     speedStore: speedStore,
     wordsOf: wordsOf,
+    same: same,
+    // «Para leer hoy» on the today screen (LETTURE_DATA.today: the package asks for it)
+    TODAY: DATA.today || null,
     EPISODI: EPISODI,
     SERIES: SERIES,
     ofSeries: ofSeries,

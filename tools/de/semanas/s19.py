@@ -229,7 +229,7 @@ WEEK = {
         ch(0, "Elegí el femenino.", "der Anwalt → ?", "die Anwältin", ["die Anwältin", "die Anwaltin", "die Anwalte"], "*die Anwältin*, con *ä*."),
         ch(0, "Elegí la preposición.", "Ich arbeite ___ Kellner.", "als", ["als", "wie", "bei"], "Profesión: *als*."),
         ch(0, "Elegí la preposición.", "Sie arbeitet ___ BMW.", "bei", ["bei", "in", "als"], "Empresa: *bei*."),
-        ch(0, "Elegí la preposición.", "Er arbeitet ___ einem Restaurant.", "in", ["in", "als", "bei"], "Lugar: *in* + dativo."),
+        ch(0, "Elegí la preposición.", "Er arbeitet ___ einem Restaurant.", "in", ["in", "als", "nach"], "Lugar: *in* + dativo."),
         ch(0, "¿Qué significa?", "Was machst du beruflich?", "¿De qué trabajás?", ["¿De qué trabajás?", "¿Qué estás haciendo ahora?", "¿Dónde trabajás?"], "*beruflich* = en lo laboral."),
         ch(0, "Elegí la forma correcta.", "«Es un buen cocinero.»", "Er ist ein guter Koch.", ["Er ist ein guter Koch.", "Er ist guter Koch.", "Er ist ein gute Koch."], "Con adjetivo vuelve el artículo, y *ein* + *-er*."),
         cz(0, "Escribí la preposición.", "Ich arbeite ___ Verkäuferin in einem Supermarkt.", "als", note="*als* + profesión, sin artículo."),

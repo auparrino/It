@@ -1489,7 +1489,7 @@ LESSONS = {
          ["Eles *abriram* a loja cedo.", "Abrieron el negocio temprano."],
          ["A gente *dançou* na Lapa.", "Bailamos en Lapa."]],
   "warn": "Tercera en *-ou*, *-eu*, *-iu*: *falou*, no «faló». Y "
-          "*falaram*, no «hablaron» calcado a «falaron».",
+          "*falaram*, no «falaron», calcado de «hablaron».",
   "tip": "*nós falamos* sirve para «hablamos» de hoy y de ayer: el "
          "contexto (*ontem*) decide."},
 

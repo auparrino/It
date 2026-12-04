@@ -55,7 +55,7 @@ WEEK = {
                 "tip": "En el examen, guardá los últimos cinco minutos de *Schreiben* para una sola pasada: buscá cada preposición y cada adjetivo y preguntate qué caso es.",
                 "q": [
                     q("Completá: *Wegen ___ Streiks fielen alle Züge aus.*", "des", ["des", "dem", "den"]),
-                    q("Completá: *Ich habe gestern mit ___ Nachbarn gesprochen.* (der Nachbar)", "dem", ["dem", "den", "der"]),
+                    q("Completá: *Ich habe gestern mit ___ Nachbarn gesprochen.* (der Nachbar, uno solo)", "dem", ["dem", "den", "der"]),
                 ],
             },
             {

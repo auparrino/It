@@ -113,7 +113,7 @@ li(8, 2, "Ele está chegando.", ["Ele está jogando."],
 li(9, 0, "A Bia mora no Leblon.", ["A Bia mora em Leblon."],
    "Leblon, como el Flamengo o el Centro, lleva artículo: no Leblon. Otros barrios no: em Copacabana, em Ipanema.")
 li(10, 0, "O carro dele é novo.", ["O carro dela é novo."],
-   "dele (de él): ê cerrada y la e final suena «i», «déli»; dela (de ella): é abierta, «déla».")
+   "dele (de él): ê cerrada y la e final suena «i», «dêli»; dela (de ella): é abierta, «déla».")
 li(10, 2, "Os meus avós moram em Recife.", ["Os meus avôs moram em Recife."],
    "avós (ó abierta): las abuelas, o los abuelos en general (abuela y abuelo); avôs (ô cerrada): solo abuelos varones.")
 li(11, 0, "Ela falou com a Bia.", ["Ela fala com a Bia."],

@@ -95,7 +95,7 @@ WEEK = {
                     ["Das Feuer hat die alte Bibliothek *zerstört*.", "El fuego destruyó la vieja biblioteca."],
                     ["Bitte *beantworten* Sie alle Fragen.", "Por favor, responda todas las preguntas."],
                 ],
-                "warn": "Con *be-* desaparece la preposición: *auf die Frage antworten* pero *die Frage beantworten* (nunca «auf die Frage beantworten»). Y los cuatro prefijos son inseparables: *beantwortet, zerstört, verbessert*, sin *ge-*.",
+                "warn": "Con *be-* desaparece la preposición: *auf die Frage antworten* pero *die Frage beantworten* (nunca «auf die Frage beantworten»). Y los tres prefijos son inseparables: *beantwortet, zerstört, verbessert*, sin *ge-*.",
                 "tip": "*sich verlaufen* (a pie) y *sich verfahren* (en auto): «perderse» depende de cómo ibas.",
                 "q": [
                     q("Completá: *Bitte ___ Sie die E-Mail bis Freitag.*", "beantworten", ["beantworten", "antworten", "verantworten"]),
