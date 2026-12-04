@@ -32,7 +32,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Παραιτήθηκε ο υπουργός: cómo se arma un titular",
-                "r": "Un titular griego, como uno de Buenos Aires, ahorra palabras. Tiene cuatro moldes. **Un sustantivo, sin verbo y sin artículo al principio**: *Νέα αύξηση στην τιμή του ψωμιού*, *Σεισμός στην Κρήτη*. **El verbo adelante y el sujeto atrás**: *Παραιτήθηκε ο υπουργός Υγείας*. **El presente para lo que va a pasar**, como en castellano: *Κλείνει το λιμάνι λόγω απεργίας* (la huelga: *η απεργία*). **Un adjetivo o un lugar sin *είναι***: *Κλειστά τα σχολεία λόγω χιονιού*, *Στους δρόμους οι αγρότες* (el agricultor: *ο αγρότης*). Y un quinto, el de la cita: **quién habla, dos puntos y la frase entre comillas**: *Υπουργός: «Δεν θα παραιτηθώ»*. Al leer, devolvele al titular lo que le falta: el artículo y el verbo.",
+                "r": "Un titular griego, como uno de Buenos Aires, ahorra palabras. Estos son los moldes más comunes. **Un sustantivo, sin verbo y sin artículo al principio**: *Νέα αύξηση στην τιμή του ψωμιού*, *Σεισμός στην Κρήτη*. **El verbo adelante y el sujeto atrás**: *Παραιτήθηκε ο υπουργός Υγείας*. **El presente para lo que va a pasar**, como en castellano: *Κλείνει το λιμάνι λόγω απεργίας* (la huelga: *η απεργία*). **Un adjetivo o un lugar sin *είναι***: *Κλειστά τα σχολεία λόγω χιονιού*, *Στους δρόμους οι αγρότες* (el agricultor: *ο αγρότης*). Y el de la cita: **quién habla, dos puntos y la frase entre comillas**: *Υπουργός: «Δεν θα παραιτηθώ»*. Al leer, devolvele al titular lo que le falta: el artículo y el verbo.",
                 "table": {"head": ["Molde", "Titular", "En castellano"], "rows": [
                     ["sustantivo, sin verbo", "Νέα αύξηση στην τιμή του ψωμιού", "Nuevo aumento del precio del pan"],
                     ["verbo adelante, sujeto atrás", "Παραιτήθηκε ο υπουργός Υγείας", "Renunció el ministro de Salud"],
@@ -88,7 +88,7 @@ WEEK = {
             },
             {
                 "h": "Λέγεται ότι, αναμένεται να: el «se dice» de la prensa",
-                "r": "El castellano tiene el «se» impersonal: «se dice que», «se cree que», «se estima que», «se espera que». La prensa griega usa para eso la **pasiva** en tercera persona (semana 28): *λέγεται ότι* (se dice que), *πιστεύεται ότι* (se cree que), *εκτιμάται ότι* (se estima que), *αναμένεται να* (se espera que), *θεωρείται* (se considera). Con *ότι* va lo que se dice o se calcula; con *να* + subjuntivo, lo que se espera que pase: *Αναμένεται να ανακοινωθεί αύριο* (se espera que se anuncie mañana). Si hay un sustantivo sujeto, el verbo concuerda con él, como en «se esperan lluvias»: *Αναμένονται βροχές*, *Εκτιμώνται ζημιές* (la ζημιά: el daño). Para el pasado: *ανακοινώθηκε ότι* (se anunció que) y *όπως αναμενόταν* (como se esperaba).",
+                "r": "El castellano tiene el «se» impersonal: «se dice que», «se cree que», «se estima que», «se espera que». La prensa griega usa para eso la **pasiva** en tercera persona (semana 28): *λέγεται ότι* (se dice que), *πιστεύεται ότι* (se cree que), *εκτιμάται ότι* (se estima que), *αναμένεται να* (se espera que), *θεωρείται* (se considera). Con *ότι* va lo que se dice o se calcula; con *να* + subjuntivo, lo que se espera que pase: *Αναμένεται να ανακοινωθεί αύριο* (se espera que se anuncie mañana). Si hay un sustantivo sujeto, el verbo concuerda con él, como en «se esperan lluvias»: *Αναμένονται βροχές*, *Εκτιμώνται ζημιές* (el daño: *η ζημιά*). Para el pasado: *ανακοινώθηκε ότι* (se anunció que) y *όπως αναμενόταν* (como se esperaba).",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["λέγεται ότι", "se dice que", "Λέγεται ότι ο υπουργός θα παραιτηθεί."],
                     ["πιστεύεται ότι", "se cree que", "Πιστεύεται ότι η φωτιά ξεκίνησε από ένα σπίτι."],
@@ -192,7 +192,7 @@ WEEK = {
         ["το άρθρο", "el artículo (del diario, de la gramática, de una ley)", "Διάβασα ένα ενδιαφέρον άρθρο για την Κρήτη."],
         ["ο αρθρογράφος", "el columnista", "Ο αρθρογράφος γράφει κάθε Κυριακή για την πολιτική."],
         ["ο συντάκτης", "el redactor", "Ο συντάκτης έγραψε το ρεπορτάζ σε δύο ώρες."],
-        ["ο ανταποκριτής", "el corresponsal", "Ο ανταποκριτής μας στις Βρυξέλλες μάς στέλνει νέα κάθε μέρα."],
+        ["ο ανταποκριτής", "el corresponsal", "Ο ανταποκριτής του καναλιού στέλνει νέα από τις Βρυξέλλες."],
         ["η πηγή", "la fuente (de agua; de una noticia)", "Ο δημοσιογράφος δεν είπε ποια ήταν η πηγή του."],
         ["το ρεπορτάζ", "el reportaje", "Είδα ένα ρεπορτάζ για τα νησιά στην τηλεόραση."],
         ["η δήλωση", "la declaración", "Η δήλωση του υπουργού έγινε το πρωί."],
@@ -250,7 +250,7 @@ WEEK = {
         cz(0, SUS + " (μειώνω)", "Η κυβέρνηση ανακοίνωσε ___ των φόρων.", "μείωση", ["τη μείωση"], note="*μειώνω → η μείωση*. Después, el genitivo: *των φόρων*, «de los impuestos»."),
         cz(0, SUS + " (δηλώνω)", "Η ___ του υπουργού έγινε το πρωί.", "δήλωση", note="*δηλώνω → η δήλωση*, con -ση. El artículo *Η* ya te dice que es femenino."),
         cz(0, "Completá con el genitivo de «οι τιμές».", "Η αύξηση ___ ανησυχεί τον κόσμο.", "των τιμών", note="«El aumento de los precios»: genitivo plural, *των τιμών*. No *από τις τιμές*: el «de» del castellano acá es genitivo."),
-        cz(0, SUS + " (υποχωρώ)", "Η ___ του στρατού άρχισε τον Αύγουστο.", "υποχώρηση", note="*υποχωρώ → η υποχώρηση*: la retirada. Como en *μπορώ → μπόρεσα*, la -η- del aoristo (*υποχώρησα*) está también en el sustantivo."),
+        cz(0, SUS + " (υποχωρώ)", "Η ___ του στρατού άρχισε τον Αύγουστο.", "υποχώρηση", note="*υποχωρώ → η υποχώρηση*: la retirada. El aoristo es *υποχώρησα*, y el sustantivo guarda la misma -ησ-."),
         cz(0, SUS + " (εγκαταλείπω)", "Η ___ των χωριών είναι μεγάλο πρόβλημα.", "εγκατάλειψη", note="*εγκαταλείπω → η εγκατάλειψη*: el aoristo es *εγκατέλειψα* (con ψ), y el sustantivo usa la misma consonante: -ψη."),
         tr(0, "Nuevo aumento del precio del pan (titular).", "Νέα αύξηση στην τιμή του ψωμιού", ["Νέα αύξηση της τιμής του ψωμιού", "Νέα αύξηση στην τιμή του ψωμιού.", "Νέα αύξηση της τιμής του ψωμιού.", "Νέα αύξηση στο ψωμί"], "Titular sin verbo y sin artículo al principio: *Νέα αύξηση…* El precio del pan: *η τιμή του ψωμιού*, con genitivo."),
         tr(0, "Renunció el ministro (titular).", "Παραιτήθηκε ο υπουργός", ["Παραιτήθηκε ο υπουργός.", "Ο υπουργός παραιτήθηκε", "Ο υπουργός παραιτήθηκε."], "Aoristo de *παραιτούμαι* (semana 41): *παραιτήθηκε*. En el titular, el verbo suele ir adelante, como en castellano."),
@@ -260,7 +260,7 @@ WEEK = {
         # parte 1 — la pasiva impersonal y φέρεται να (18-35)
         ch(1, "Elegí: «Se esperan lluvias en el norte de Grecia».", "___ βροχές στη βόρεια Ελλάδα.", "Αναμένονται", ["Αναμένονται", "Αναμένεται", "Αναμένει"], "El sujeto es *βροχές*, plural: el verbo va en plural, *αναμένονται*, como «se esperan». *Αναμένει* es activo: «(él) espera»."),
         ch(1, "Elegí: «Se dice que el canal va a cerrar».", "___ ότι το κανάλι θα κλείσει.", "Λέγεται", ["Λέγεται", "Λέει", "Λέγονται"], "El «se dice» es la pasiva, *λέγεται*. *Λέει* es «(él) dice». Y con *ότι* va en singular: *λέγονται* no."),
-        ch(1, "Elegí: «Se espera que hable el ministro».", "Αναμένεται ___ ο υπουργός.", "να μιλήσει", ["να μιλήσει", "ότι μιλήσει", "να μίλησε"], "Lo que se espera que pase va con *να* + subjuntivo: *να μιλήσει*. *ότι* no lleva subjuntivo, y el pasado después de *να* es solo de *φέρεται*."),
+        ch(1, "Elegí: «Se espera que hable el ministro».", "Αναμένεται ___ ο υπουργός.", "να μιλήσει", ["να μιλήσει", "ότι μιλήσει", "να μίλησε"], "Lo que se espera que pase va con *να* + subjuntivo: *να μιλήσει*. *ότι* no lleva subjuntivo, y lo que se espera todavía no pasó: *να μίλησε* no va."),
         ch(1, "¿Qué significa?", "Ο υπουργός φέρεται να παραιτήθηκε.", "El ministro habría renunciado.", ["El ministro habría renunciado.", "El ministro renunció.", "El ministro va a renunciar."], "*φέρεται να* marca el rumor: es el «habría» del periodismo. «Renunció», como dato, sería *Ο υπουργός παραιτήθηκε*."),
         ch(1, "Elegí.", "Οι δύο άντρες ___ να μπήκαν από το παράθυρο.", "φέρονται", ["φέρονται", "φέρεται", "φέρνουν"], "*φέρεται* concuerda con el sujeto: dos hombres, plural, *φέρονται*. *φέρνουν* es «traen»."),
         ch(1, "Elegí: «Como se esperaba, la propuesta fue rechazada».", "___, η πρόταση απορρίφθηκε.", "Όπως αναμενόταν", ["Όπως αναμενόταν", "Όπως αναμένεται", "Όπως αναμένονταν"], "«Se esperaba» es pasado: el imperfecto pasivo, *αναμενόταν*. *αναμένεται* es presente, y *αναμένονταν* es plural, pero acá no hay sujeto en plural."),
@@ -291,7 +291,7 @@ WEEK = {
         tr(2, "El canal desmintió el rumor.", "Το κανάλι διέψευσε τη φήμη.", ["Το κανάλι διέψευσε την φήμη."], "*διαψεύδω → διέψευσε*, con el aumento adentro. *η φήμη* es femenina: *τη φήμη*."),
         ty(2, "Pasalo a cita textual: la cita adelante, después el verbo y el sujeto.", "Ο δήμαρχος δήλωσε ότι δεν ήξερε τίποτα.", "«Δεν ήξερα τίποτα», δήλωσε ο δήμαρχος.", ["\"Δεν ήξερα τίποτα\", δήλωσε ο δήμαρχος.", "Δεν ήξερα τίποτα, δήλωσε ο δήμαρχος."], "En la cita habla él: la persona cambia (*ήξερε → ήξερα*, semana 33). El verbo de cita va después: *δήλωσε ο δήμαρχος*."),
         fx(2, "Σύμφωνα με του υπουργού, η απόφαση δεν θα αλλάξει.", "του υπουργού", "τον υπουργό", "caso", "*σύμφωνα με* pide acusativo: *σύμφωνα με τον υπουργό*. El genitivo no va después de *με*."),
-        di(2, "Σύμφωνα με πληροφορίες, το κανάλι θα κλείσει.", note="*Σύμφωνα* con υ y ω; *πληροφορίες* con ο, ο, ι, ε."),
+        di(2, "Σύμφωνα με πληροφορίες, το κανάλι θα κλείσει.", note="*Σύμφωνα* con υ y ω; *πληροφορίες* con η, dos ο y -ίες al final."),
     ],
     "lecturas": [
         {
@@ -319,20 +319,20 @@ WEEK = {
                 "άπιστη": "infiel",
                 "αποβιβάστηκε": "desembarcó",
                 "επιτέθηκε": "atacó",
-                "έσπασε": "se rompió",
                 "χωρικοί": "campesinos",
                 "μάρτυρες": "testigos",
-                "πλευρά": "lado, parte",
                 "υπέγραψαν": "firmaron",
                 "σύμβαση": "convenio",
                 "υποχρεωτική": "obligatoria",
                 "πληθυσμών": "poblaciones",
                 "εξαιρέθηκαν": "quedaron exceptuados",
-                "συνθήκη": "tratado",
-                "σύνορα": "fronteras",
                 "απογραφή": "censo",
                 "θυμίζουν": "recuerdan, traen a la memoria",
                 "χαμένες": "perdidas",
+                "αρμένικες": "armenios",
+                "εβραϊκές": "judíos",
+                "κριτήριο": "criterio",
+                "γύρω": "alrededor",
             },
             "questions": [
                 ["Πότε έσπασε το ελληνικό μέτωπο;", ["Στο τέλος του Αυγούστου του 1922", "Τον Μάιο του 1919", "Τον Ιανουάριο του 1923"], "Στο τέλος του Αυγούστου του 1922"],
@@ -341,7 +341,7 @@ WEEK = {
             ],
             "vf": [
                 ["Πολλοί πρόσφυγες από την Καππαδοκία μιλούσαν τουρκικά.", "σωστό"],
-                ["Οι ιστορικοί ξέρουν με ακρίβεια πόσοι σκοτώθηκαν στη Σμύρνη.", "λάθος"],
+                ["Ξέρουμε πόσοι άνθρωποι σκοτώθηκαν στη Σμύρνη.", "λάθος"],
                 ["Οι περισσότεροι πρόσφυγες ταξίδεψαν με ελληνικά πλοία.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los sustantivos que nombran una acción (los que salen de un verbo: -ση, -ξη, -μός, -ή)",
@@ -382,8 +382,9 @@ WEEK = {
                 "ψήφους": "votos",
                 "διάλεξε": "eligió",
                 "καθεμία": "cada una",
-                "ψέματα": "mentiras",
-                "διάψευση": "desmentida",
+                "απλό": "simple",
+                "γύρω": "alrededor",
+                "χάος": "caos",
                 "γραμμές": "renglones",
             },
             "questions": [
