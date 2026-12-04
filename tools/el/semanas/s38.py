@@ -318,6 +318,7 @@ WEEK = {
            ["Να μην"],
            "Lo que no querés que pase va con *να μη(ν)*, como cualquier *να*. Nunca *να δεν*."),
         tr(0, "¡Que la pasen bien! (ustedes)", "Να περάσετε καλά!",
+           ["Να περάσετε καλά."],
            note="El «¡que…!» es *να*, y una salida es una vez: *περάσετε*, tema del aoristo de *περνάω*, en la persona de *εσείς*."),
         tr(0, "¡Cuidate! (vos; con να)", "Να προσέχεις!",
            ["Να προσέχεις τον εαυτό σου!"],
