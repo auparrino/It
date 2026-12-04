@@ -15,7 +15,7 @@ WEEK = {
     "tema": "La lengua literaria: σαν temporal, elisión y apócope (νάναι, θάβγαινες), el plural largo (-ουνε, -ανε, ήσαν), formas cultas (σκέψις, της πόλεως, η Ιθάκες, τες), αφηγούμαι / περιγράφω / απαγγέλλω, los temas de los clásicos (ξενιτιά, νοσταλγία, παρακμή) y el politónico",
     "keys": [
         "En la lengua literaria, *σαν* (o *σα*) delante de un verbo es «cuando»: *Σα βγεις…* = *Όταν βγεις…*. Delante de un sustantivo sigue siendo «como».",
-        "Las vocales que se comen: *νάναι* = *να είναι*, *νάχεις* = *να έχεις*, *σ' έδωσε* = *σε έδωσε*, *απ' τους* = *από τους*. Para leer, devolvé la vocal.",
+        "Las vocales que se comen: *νάναι* = *να είναι*, *νάχεις* = *να έχεις*, *σ' έδωσε* = *σε έδωσε* (hoy, *σου έδωσε*), *απ' τους* = *από τους*. Para leer, devolvé la vocal.",
         "El plural largo dice lo mismo que el corto: *γράφουνε* = *γράφουν*, *λέγανε* = *έλεγαν*, *γράψανε* = *έγραψαν*; *ήσαν* es el viejo *ήταν*.",
         "Formas cultas: *η σκέψις* = *η σκέψη*, *της πόλεως* = *της πόλης*, *του ποιητού* = *του ποιητή*, *η Ιθάκες* = *οι Ιθάκες*, *τες* = *τις*.",
         "*αφηγούμαι* (narrar) es como *ασχολούμαι*: *αφηγείται, αφηγήθηκε*. *περιγράφω* → *περιέγραψα* y *απαγγέλλω* → *απήγγειλα*: el aumento va después del prefijo.",
@@ -54,12 +54,12 @@ WEEK = {
             },
             {
                 "h": "Νάναι, θάβγαινες, σ' έδωσε: las vocales que se comen",
-                "r": "Cuando una palabra termina en vocal y la que sigue empieza con vocal, el verso (y la charla) se come una de las dos y deja un apóstrofo: *να 'ναι* (= να είναι), *θα 'βγαινες* (= θα έβγαινες), *σ' έδωσε* (= σε έδωσε), *τ' ωραίο* (= το ωραίο), *απ' τους* (= από τους), *είν' ο* (= είναι ο), *κ' έβενους* (= και έβενους). Kavafis a veces lo escribe todo pegado: *νάναι, νάχεις, θάβγαινες*; la norma de hoy escribe *να 'ναι, να 'χεις, θα 'βγαινες*. Ya conocés casos: *όπως και να 'χει* (semana 47), *σ' αγαπώ*, *μ' αρέσει*. Para leer, devolvé la vocal que falta y la palabra aparece sola.",
+                "r": "Cuando una palabra termina en vocal y la que sigue empieza con vocal, el verso (y la charla) muchas veces se come una de las dos y deja un apóstrofo: *να 'ναι* (= να είναι), *θα 'βγαινες* (= θα έβγαινες), *σ' έδωσε* (= σε έδωσε; Kavafis usa *σε* donde hoy va *σου*: *σου έδωσε*), *τ' ωραίο* (= το ωραίο), *απ' τους* (= από τους), *είν' ο* (= είναι ο), *κ' έβενους* (= και έβενους). Kavafis a veces lo escribe todo pegado: *νάναι, νάχεις, θάβγαινες*; la norma de hoy escribe *να 'ναι, να 'χεις, θα 'βγαινες*. Ya conocés casos: *όπως και να 'χει* (semana 47), *σ' αγαπώ*, *μ' αρέσει*. Para leer, devolvé la vocal que falta y la palabra aparece sola.",
                 "table": {"head": ["Se lee", "Completo", "Castellano"], "rows": [
                     ["νάναι", "να είναι", "que sea"],
                     ["νάχεις", "να έχεις", "que tengas"],
                     ["θάβγαινες", "θα έβγαινες", "saldrías"],
-                    ["σ' έδωσε", "σε έδωσε", "te dio"],
+                    ["σ' έδωσε", "σε έδωσε (hoy: σου έδωσε)", "te dio"],
                     ["τ' ωραίο", "το ωραίο", "el lindo"],
                     ["απ' τους", "από τους", "de los"],
                 ]},
@@ -94,10 +94,10 @@ WEEK = {
                     ["Τι *κάνουνε* τα παιδιά;", "¿Qué hacen los chicos?"],
                     ["Πολλοί ποιητές *γράψανε* για τη θάλασσα.", "Muchos poetas escribieron sobre el mar."],
                     ["Οι άνθρωποι αυτοί *ήσαν* μια κάποια λύσις.", "Esa gente era una especie de solución. (Kavafis, 1904)"],
-                    ["Όλο το βράδυ *μιλούσανε* για ποίηση.", "Toda la noche hablaron de poesía."],
+                    ["Όλο το βράδυ *μιλούσανε* για ποίηση.", "Toda la noche estuvieron hablando de poesía."],
                 ],
                 "warn": "Ojo con *γράψανε* (escribieron) y *γράψαμε* (escribimos): cambia una sola letra, ν o μ. La -ε del final no cambia la persona. Y en un texto formal (una solicitud, una carta) va la forma corta: *έγραψαν*, *ήταν*.",
-                "tip": "Los romances viejos del castellano hacían lo mismo: le agregaban una -e al final del verso para que sonara («allá en Granada la rica / instrumentos oí tocare»). Es la «e paragógica»: un adorno de la voz, no de la gramática.",
+                "tip": "Los romances viejos del castellano hacían lo mismo: a veces le agregaban una -e al final del verso para que sonara (*mar* → *mare*, *verdad* → *verdade*). Es la «e paragógica»: un adorno de la voz, no de la gramática.",
                 "q": [
                     q("*γράψανε* es…", "escribieron", ["escribieron", "escribimos", "escriban"]),
                     q("*λέγανε* es lo mismo que…", "έλεγαν", ["έλεγαν", "λέγαμε", "λένε"]),
@@ -147,7 +147,7 @@ WEEK = {
                     ["Το μυθιστόρημα έχει απλή *πλοκή* και έναν περήφανο πρωταγωνιστή.", "La novela tiene una trama simple y un protagonista orgulloso."],
                     ["Σε αυτή την *παρομοίωση* η ζωή είναι σαν ταξίδι.", "En esta comparación la vida es como un viaje."],
                 ],
-                "warn": "No existe *αφηγώ*: «narro» es *αφηγούμαι*, «narra» *αφηγείται*. El aoristo de *περιγράφω* no es *περίγραψα* (esa forma es el imperativo, «describí»): en el pasado va *περιέγραψα*. Y *απήγγειλα* lleva η después del prefijo, no *απάγγειλα*.",
+                "warn": "No existe *αφηγώ*: «narro» es *αφηγούμαι*, «narra» *αφηγείται*. El aoristo de *περιγράφω* es *περιέγραψα*, con el aumento adentro; sin él, *περίγραψε* es el imperativo («describí»). Y *απήγγειλα* lleva η después del prefijo, no *απάγγειλα*.",
                 "tip": "Casi todo este vocabulario pasó al castellano: *η ποίηση* viene de *ποιώ*, «hacer» (el poeta es «el que hace»); *η στροφή* era el «giro» del coro en el teatro (estrofa); *περιγράφω* tiene el *γράφω* de «grafía»; *το σύμβολο* era una tablita partida en dos que se juntaba (*συμ-βάλλω*) para reconocerse; *το μυθιστόρημα* junta *μύθος* e *ιστορία*.",
                 "q": [
                     q("«Describió» es…", "περιέγραψε", ["περιέγραψε", "περίγραψε", "επεριγράφει"]),
@@ -208,7 +208,7 @@ WEEK = {
         ["η ποίηση", "la poesía", "Μου αρέσει πολύ η ποίηση του Καβάφη."],
         ["ο στίχος", "el verso", "Αυτός ο στίχος είναι ο πιο ωραίος του ποιήματος."],
         ["η στροφή", "la estrofa; la curva", "Το ποίημα έχει πέντε στροφές."],
-        ["η ομοιοκαταληξία", "la rima", "Οι στίχοι του Καβάφη σπάνια έχουν ομοιοκαταληξία."],
+        ["η ομοιοκαταληξία", "la rima", "Πολλοί στίχοι του Καβάφη δεν έχουν ομοιοκαταληξία."],
         ["το διήγημα", "el cuento", "Ο Παπαδιαμάντης έγραψε πάνω από εκατό διηγήματα."],
         ["το μυθιστόρημα", "la novela", "Διάβασα αυτό το μυθιστόρημα σε τρεις μέρες."],
         ["ο αφηγητής", "el narrador", "Ο αφηγητής του βιβλίου είναι ένα παιδί."],
@@ -275,20 +275,20 @@ WEEK = {
            "*θάβγαινες* es *θα έβγαινες*: *θα* + imperfecto, el condicional (semana 32). No es futuro (*θα βγεις*) ni una orden."),
         ch(0, "Elegí la frase completa, sin apóstrofos.", "Η Ιθάκη σ' έδωσε τ' ωραίο ταξείδι.", "Η Ιθάκη σε έδωσε το ωραίο ταξείδι.",
            ["Η Ιθάκη σε έδωσε το ωραίο ταξείδι.", "Η Ιθάκη σε έδωσε τα ωραία ταξείδια.", "Η Ιθάκη στο έδωσε το ωραίο ταξείδι."],
-           "*σ'* es *σε* y *τ'* es *το*: *ωραίο* está en singular, así que el artículo es *το*, no *τα*. (Kavafis escribe *ταξείδι* con ει: es nuestro *ταξίδι*.)"),
+           "*σ'* es *σε* y *τ'* es *το*: *ωραίο* está en singular, así que el artículo es *το*, no *τα*. (Kavafis escribe *ταξείδι* con ει: es nuestro *ταξίδι*; y usa *σε* donde hoy diríamos *σου έδωσε*.)"),
         cz(0, "Completá con la palabra de hoy para «cuando»: «Cuando llegue el verano, vamos a ir a la isla».", "___ έρθει το καλοκαίρι, θα πάμε στο νησί.", "Όταν",
            note="Hoy «cuando» es *όταν*. El *σαν* de esta frase lo vas a encontrar en un poema, pero la consigna pide la palabra de todos los días."),
         cz(0, "Completá la forma completa de νάναι.", "Να εύχεσαι να ___ μακρύς ο δρόμος.", "είναι",
            note="*νάναι* = *να είναι*: se comió la ε de *είναι*. Para leer a Kavafis, devolvé la vocal."),
-        cz(0, "Completá con la forma completa de απ'.", "Να μάθεις και να μαθαίνεις ___ τους σπουδασμένους.", "από",
+        cz(0, "Completá con la forma completa de απ'.", "Να μάθεις και να μάθεις ___ τους σπουδασμένους.", "από",
            note="*απ' τους* = *από τους*: en el verso, la ο final de *από* se cae. Completo, *από*."),
         ty(0, "Reescribí en griego corriente: cambiá σαν por όταν.", "Σαν έφυγε ο Νίκος, άρχισε η βροχή.", "Όταν έφυγε ο Νίκος, άρχισε η βροχή.",
            note="El *σαν* temporal con un pasado es «cuando»: *σαν έφυγε* = *όταν έφυγε*. Lo demás no cambia."),
         ty(0, "Escribí la frase con las palabras completas.", "Πάντα στον νου σου νάχεις την Ιθάκη.", "Πάντα στον νου σου να έχεις την Ιθάκη.",
            note="*νάχεις* = *να έχεις*: dos palabras pegadas. Lo demás queda igual."),
         ty(0, "Escribí la frase sin apóstrofos, con las palabras completas.", "Η Ιθάκη σ' έδωσε τ' ωραίο ταξείδι.", "Η Ιθάκη σε έδωσε το ωραίο ταξείδι.",
-           ["Η Ιθάκη σε έδωσε το ωραίο ταξίδι."],
-           "*σ'* = *σε*, *τ'* = *το*. Si escribís *ταξίδι* con la ortografía de hoy, también vale."),
+           ["Η Ιθάκη σε έδωσε το ωραίο ταξίδι.", "Η Ιθάκη σου έδωσε το ωραίο ταξείδι.", "Η Ιθάκη σου έδωσε το ωραίο ταξίδι."],
+           "*σ'* = *σε*, *τ'* = *το*. Si escribís *ταξίδι* con la ortografía de hoy, también vale, y también *σου έδωσε*, que es como se dice hoy (Kavafis usa *σε*)."),
         tr(0, "Cuando llegue la primavera, voy a volver a Ítaca.", "Όταν έρθει η άνοιξη, θα γυρίσω στην Ιθάκη.",
            ["Σαν έρθει η άνοιξη, θα γυρίσω στην Ιθάκη.", "Όταν έρθει η άνοιξη, θα επιστρέψω στην Ιθάκη.", "Σαν έρθει η άνοιξη, θα επιστρέψω στην Ιθάκη.",
             "Θα γυρίσω στην Ιθάκη όταν έρθει η άνοιξη.", "Θα επιστρέψω στην Ιθάκη όταν έρθει η άνοιξη."],
@@ -329,7 +329,7 @@ WEEK = {
            ["Ο αφηγητής περιγράφει την πλοκή στο μυθιστόρημα."],
            "«La trama de la novela»: el segundo sustantivo va en genitivo, *του μυθιστορήματος* (neutro en *-μα*, genitivo *-ματος*)."),
         ty(1, "Reescribí con la forma corriente del verbo.", "Όλο το βράδυ μιλούσανε για ποίηση.", "Όλο το βράδυ μιλούσαν για ποίηση.",
-           ["Μιλούσαν για ποίηση όλο το βράδυ."],
+           ["Μιλούσαν για ποίηση όλο το βράδυ.", "Μιλούσαν όλο το βράδυ για ποίηση."],
            "*μιλούσανε* = *μιλούσαν*: en el imperfecto de los verbos en *-άω / -ώ* la forma larga solo suma *-ε*."),
         ty(1, "Reescribí con las formas de hoy (cambian dos palabras).", "Οι άνθρωποι αυτοί ήσαν μια κάποια λύσις.", "Οι άνθρωποι αυτοί ήταν μια κάποια λύση.",
            ["Αυτοί οι άνθρωποι ήταν μια κάποια λύση."],
@@ -393,7 +393,7 @@ WEEK = {
             "text": """
 Ο Κωνσταντίνος Καβάφης γεννήθηκε στην Αλεξάνδρεια της Αιγύπτου το 1863 και πέθανε εκεί το 1933, την ημέρα των γενεθλίων του. Μετά τον θάνατο του πατέρα του η πλούσια οικογένεια έχασε σχεδόν τα πάντα. Ο νεαρός Κωνσταντίνος έζησε μερικά χρόνια στην Αγγλία και στην Κωνσταντινούπολη. Για τριάντα χρόνια δούλεψε ως υπάλληλος σε μια δημόσια υπηρεσία· τα βράδια έγραφε.
 
-Στα χρόνια του δεν έβγαλε ποτέ βιβλίο. Τύπωνε τα ποιήματά του σε φυλλάδια, τα έδινε σε φίλους και τα ξαναδούλευε για χρόνια. Η πρώτη συλλογή, με 154 ποιήματα, κυκλοφόρησε το 1935. Οι στίχοι του δεν έχουν ομοιοκαταληξία, και η γλώσσα του ανακατεύει τη δημοτική με τύπους της καθαρεύουσας: γράφει «σκέψις», «λύσις» και «ήσαν».
+Όσο ζούσε, δεν κυκλοφόρησε ποτέ βιβλίο του στα βιβλιοπωλεία. Τύπωνε τα ποιήματά του σε φυλλάδια, τα έδινε σε φίλους και τα ξαναδούλευε για χρόνια. Η πρώτη συλλογή, με 154 ποιήματα, κυκλοφόρησε το 1935. Οι περισσότεροι στίχοι του δεν έχουν ομοιοκαταληξία, και η γλώσσα του ανακατεύει τη δημοτική με τύπους της καθαρεύουσας: γράφει «σκέψις», «λύσις» και «ήσαν».
 
 Στο «Περιμένοντας τους βαρβάρους» (1904) μια ολόκληρη πόλη περιμένει τους βαρβάρους. Το βράδυ έρχονται κάποιοι από τα σύνορα «και είπανε πως βάρβαροι πια δεν υπάρχουν». Το ποίημα τελειώνει έτσι: «Και τώρα τι θα γένουμε χωρίς βαρβάρους. / Οι άνθρωποι αυτοί ήσαν μια κάποια λύσις.»
 
@@ -401,7 +401,7 @@ WEEK = {
 
 Σα βγεις στον πηγαιμό για την Ιθάκη, / να εύχεσαι νάναι μακρύς ο δρόμος, / γεμάτος περιπέτειες, γεμάτος γνώσεις. / Τους Λαιστρυγόνας και τους Κύκλωπας, / τον θυμωμένο Ποσειδώνα μη φοβάσαι, / τέτοια στον δρόμο σου ποτέ σου δεν θα βρεις, / αν μέν' η σκέψις σου υψηλή, αν εκλεκτή / συγκίνησις το πνεύμα και το σώμα σου αγγίζει. / Τους Λαιστρυγόνας και τους Κύκλωπας, / τον άγριο Ποσειδώνα δεν θα συναντήσεις, / αν δεν τους κουβανείς μες στην ψυχή σου, / αν η ψυχή σου δεν τους στήνει εμπρός σου.
 
-Να εύχεσαι νάναι μακρύς ο δρόμος. / Πολλά τα καλοκαιρινά πρωιά να είναι / που με τι ευχαρίστησι, με τι χαρά / θα μπαίνεις σε λιμένας πρωτοειδωμένους· / να σταματήσεις σ' εμπορεία Φοινικικά, / και τες καλές πραγμάτειες ν' αποκτήσεις, / σεντέφια και κοράλλια, κεχριμπάρια κ' έβενους, / και ηδονικά μυρωδικά κάθε λογής, / όσο μπορείς πιο άφθονα ηδονικά μυρωδικά· / σε πόλεις Αιγυπτιακές πολλές να πας, / να μάθεις και να μαθαίνεις απ' τους σπουδασμένους.
+Να εύχεσαι νάναι μακρύς ο δρόμος. / Πολλά τα καλοκαιρινά πρωιά να είναι / που με τι ευχαρίστησι, με τι χαρά / θα μπαίνεις σε λιμένας πρωτοειδωμένους· / να σταματήσεις σ' εμπορεία Φοινικικά, / και τες καλές πραγμάτειες ν' αποκτήσεις, / σεντέφια και κοράλλια, κεχριμπάρια κ' έβενους, / και ηδονικά μυρωδικά κάθε λογής, / όσο μπορείς πιο άφθονα ηδονικά μυρωδικά· / σε πόλεις Αιγυπτιακές πολλές να πας, / να μάθεις και να μάθεις απ' τους σπουδασμένους.
 
 Πάντα στον νου σου νάχεις την Ιθάκη. / Το φθάσιμον εκεί είν' ο προορισμός σου. / Αλλά μη βιάζεις το ταξείδι διόλου. / Καλλίτερα χρόνια πολλά να διαρκέσει· / και γέρος πια ν' αράξεις στο νησί, / πλούσιος με όσα κέρδισες στον δρόμο, / μη προσδοκώντας πλούτη να σε δώσει η Ιθάκη.
 

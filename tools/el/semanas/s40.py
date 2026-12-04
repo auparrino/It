@@ -111,7 +111,7 @@ WEEK = {
             },
             {
                 "h": "Λόγω, μέσω, βάσει, προς",
-                "r": "Tres sustantivos viejos se congelaron como preposiciones, y los tres piden **genitivo**: **λόγω** («debido a», literalmente «por razón de»: *λόγω της απεργίας*), **μέσω** («por medio de, vía»: *μέσω του υπουργείου, μέσω Αθήνας*) y **βάσει** («sobre la base de, según»: *βάσει του νόμου*). Con nombres de lugar y en frases cortas suelen ir sin artículo: *μέσω Αθήνας, λόγω καιρού*. **προς** es distinta: va con **acusativo** y quiere decir «hacia» (*προς τη θάλασσα*) o «para con, a» en las cartas formales (*Προς το Υπουργείο Παιδείας*). En la charla tenés las formas de siempre: *γιατί, από, σύμφωνα με* (semana 29).",
+                "r": "Tres palabras viejas se congelaron como preposiciones, y los tres piden **genitivo**: **λόγω** («debido a», literalmente «por razón de»: *λόγω της απεργίας*), **μέσω** («por medio de, vía»: *μέσω του υπουργείου, μέσω Αθήνας*) y **βάσει** («sobre la base de, según»: *βάσει του νόμου*). Con nombres de lugar y en frases cortas suelen ir sin artículo: *μέσω Αθήνας, λόγω καιρού*. **προς** es distinta: va con **acusativo** y quiere decir «hacia» (*προς τη θάλασσα*) o «para con, a» en las cartas formales (*Προς το Υπουργείο Παιδείας*). En la charla tenés las formas de siempre: *γιατί, από, σύμφωνα με* (semana 29).",
                 "table": {"head": ["Preposición", "Caso", "Castellano", "Ejemplo", "De todos los días"], "rows": [
                     ["λόγω", "genitivo", "debido a", "λόγω της απεργίας", "εξαιτίας, γιατί…"],
                     ["μέσω", "genitivo", "por medio de, vía", "μέσω Αθήνας", "από"],
@@ -182,7 +182,7 @@ WEEK = {
             },
             {
                 "h": "Ο εργαζόμενος, ο ενδιαφερόμενος: el participio en -όμενος / -ούμενος",
-                "r": "El participio en *-μένος* (semana 30) dice cómo quedó algo: *γραμμένος, κλεισμένος*. El culto en **-όμενος** dice quién **está haciendo** algo o a quién **le pasa** ahora: *ο εργαζόμενος* es «el que trabaja» (de *εργάζομαι*), *ο ενδιαφερόμενος* «el que se interesa» (de *ενδιαφέρομαι*). Se forma con los verbos en -ομαι: *εργάζομαι → εργαζόμενος, έρχομαι → ερχόμενος* (*την ερχόμενη εβδομάδα*, la semana que viene), *λέγομαι → λεγόμενος* (el llamado). Los verbos en -ώ / -άω, cuya pasiva es en -ούμαι, lo hacen en **-ούμενος**: *κατηγορούμαι → ο κατηγορούμενος* (el acusado, semana 33). Se declina como *καλός* (*η εργαζόμενη, οι εργαζόμενοι*), el acento no se mueve de *-ό-* / *-ού-*, y muchas veces funciona como sustantivo: *οι εργαζόμενοι* (los trabajadores), *οι ενδιαφερόμενοι* (los interesados).",
+                "r": "El participio en *-μένος* (semana 30) dice cómo quedó algo: *γραμμένος, κλεισμένος*. El culto en **-όμενος** dice quién **está haciendo** algo o a quién **le pasa** ahora: *ο εργαζόμενος* es «el que trabaja» (de *εργάζομαι*), *ο ενδιαφερόμενος* «el que se interesa» (de *ενδιαφέρομαι*). Se forma con los verbos en -ομαι: *εργάζομαι → εργαζόμενος, έρχομαι → ερχόμενος* (*την ερχόμενη εβδομάδα*, la semana que viene), *λέγομαι → λεγόμενος* (el llamado). Los verbos en -ώ cuya pasiva es en -ούμαι lo hacen en **-ούμενος**: *κατηγορούμαι → ο κατηγορούμενος* (el acusado, semana 33). Se declina como *καλός* (*η εργαζόμενη, οι εργαζόμενοι*), el acento se queda en *-ό-* / *-ού-* (en el genitivo plural vas a leer también la forma culta *των εργαζομένων*), y muchas veces funciona como sustantivo: *οι εργαζόμενοι* (los trabajadores), *οι ενδιαφερόμενοι* (los interesados).",
                 "table": {"head": ["Verbo", "Participio", "Castellano", "Ejemplo"], "rows": [
                     ["εργάζομαι", "ο εργαζόμενος", "el trabajador", "Οι εργαζόμενοι ζητούν αυξήσεις."],
                     ["ενδιαφέρομαι", "ο ενδιαφερόμενος", "el interesado", "Οι ενδιαφερόμενοι να τηλεφωνήσουν."],
@@ -268,11 +268,11 @@ WEEK = {
         li(0, "εν πάση περιπτώσει", ["εν πάση περιπτώσει", "εν τω μεταξύ", "εκ των υστέρων"], "*εν πάση περιπτώσει*: «en todo caso». Fijate en *πάση*, con una sola σ, y en *περιπτώσει*, con ει al final."),
         ch(0, "Elegí el genitivo culto de η πόλη.", "Οι κάτοικοι της ___ ψήφισαν υπέρ της πρότασης.", "πόλεως", ["πόλεως", "πόλεος", "πόλεις"], "El genitivo culto de los femeninos en -η es -εως, con ω: *της πόλεως*. *πόλεις* es el plural (οι πόλεις) y no va después de *της*."),
         ch(0, "¿Qué significa?", "Μείναμε σε ένα ξενοδοχείο πρώτης τάξεως.", "Paramos en un hotel de primera categoría.", ["Paramos en un hotel de primera categoría.", "Paramos en un hotel en el primer piso.", "Paramos en el primer hotel de la ciudad."], "*πρώτης τάξεως* es una frase fija con el genitivo culto de *η τάξη* (el orden, el grado): «de primera categoría». El piso sería *ο όροφος*."),
-        cz(0, "Completá: «En todo caso, les avisamos mañana».", "___, θα σας ενημερώσουμε αύριο.", "Εν πάση περιπτώσει", ["εν πάση περιπτώσει"], note="*εν πάση περιπτώσει* va entera y no cambia: es griego antiguo congelado, como «a posteriori» en castellano."),
+        cz(0, "Completá: «En todo caso, les avisamos mañana».", "___, θα σας ενημερώσουμε αύριο.", "Εν πάση περιπτώσει", ["εν πάση περιπτώσει", "Σε κάθε περίπτωση", "σε κάθε περίπτωση"], note="*εν πάση περιπτώσει* va entera y no cambia: es griego antiguo congelado, como «a posteriori» en castellano."),
         cz(0, EXP, "Η Μαρία μαγείρευε. Εν τω ___, ο Νίκος διάβαζε εφημερίδα.", "μεταξύ", note="*εν τω μεταξύ*, «mientras tanto»: dos cosas que pasaban a la vez, por eso los dos imperfectos."),
         cz(0, GEN, "Η εικόνα της ___ δεν είναι καλή. (η κατάσταση)", "καταστάσεως", note="*η κατάσταση → της καταστάσεως*: -εως con ω, y el acento en la sílaba justo antes de -εως (*στά*)."),
         cz(0, GEN, "Ο άνθρωπος είναι εκ ___ πολιτικό ζώο. (η φύση)", "φύσεως", note="*εκ φύσεως* es «por naturaleza», una frase fija con el genitivo culto de *η φύση*. Con ω, como todos los -εως."),
-        tr(0, "En todo caso, te llamo mañana.", "Εν πάση περιπτώσει, θα σου τηλεφωνήσω αύριο.", ["Εν πάση περιπτώσει, αύριο θα σου τηλεφωνήσω.", "Εν πάση περιπτώσει, θα σε πάρω τηλέφωνο αύριο.", "Εν πάση περιπτώσει, αύριο θα σε πάρω τηλέφωνο.", "Σε κάθε περίπτωση, θα σου τηλεφωνήσω αύριο.", "Σε κάθε περίπτωση, αύριο θα σου τηλεφωνήσω."], "«Te llamo mañana» habla del futuro: en griego, *θα* + aoristo (una vez). «En todo caso»: *εν πάση περιπτώσει* (o la de todos los días, *σε κάθε περίπτωση*)."),
+        tr(0, "En todo caso, te llamo mañana.", "Εν πάση περιπτώσει, θα σου τηλεφωνήσω αύριο.", ["Εν πάση περιπτώσει, αύριο θα σου τηλεφωνήσω.", "Εν πάση περιπτώσει, θα σε πάρω τηλέφωνο αύριο.", "Εν πάση περιπτώσει, αύριο θα σε πάρω τηλέφωνο.", "Σε κάθε περίπτωση, θα σου τηλεφωνήσω αύριο.", "Σε κάθε περίπτωση, αύριο θα σου τηλεφωνήσω.", "Σε κάθε περίπτωση, θα σε πάρω τηλέφωνο αύριο.", "Σε κάθε περίπτωση, αύριο θα σε πάρω τηλέφωνο."], "«Te llamo mañana» habla del futuro: en griego, *θα* + aoristo (una vez). «En todo caso»: *εν πάση περιπτώσει* (o la de todos los días, *σε κάθε περίπτωση*)."),
         ty(0, "Pasá al registro culto: cambiá «στο μεταξύ» por la expresión culta.", "Στο μεταξύ, η κυβέρνηση άλλαξε.", "Εν τω μεταξύ, η κυβέρνηση άλλαξε.", note="*στο μεταξύ* es la forma de todos los días; la culta es *εν τω μεταξύ*, con el dativo antiguo *τω*. El resto de la frase no cambia."),
         fx(0, "Ο Νίκος έφυγε εν το μεταξύ.", "το", "τω", "articulo", "La expresión está congelada: *εν τω μεταξύ*, con *τω* (un dativo que ya no existe). *εν το μεταξύ* mezcla lo viejo con lo nuevo; la forma de hoy sería *στο μεταξύ*."),
         di(0, "Εκ των υστέρων καταλάβαμε το λάθος μας.", note="*Εκ* con κ; *υστέρων* con υ y ω (un genitivo plural); *καταλάβαμε* con el acento en λά."),
@@ -379,7 +379,7 @@ WEEK = {
                 ["Η ιστορία με τις πατάτες είναι μάλλον θρύλος.", "σωστό"],
                 ["Ο Καποδίστριας μιλούσε πολλές ξένες γλώσσες.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá las formas de ο οποίος y las preposiciones cultas",
+            "hunt": {"label": "Tocá las formas de ο οποίος y las preposiciones λόγω y εναντίον",
                      "targets": ["οποία", "οποίοι", "οποίος", "εναντίον", "λόγω"]},
         },
         {
@@ -404,6 +404,7 @@ WEEK = {
 """,
             "gloss": {
                 "γλωσσικό": "lingüístico, de la lengua",
+                "λαού": "del pueblo (de ο λαός)",
                 "ονομάζεται": "se llama (de ονομάζομαι)",
                 "τουρκικές": "turcas",
                 "ιταλικές": "italianas",
