@@ -2264,7 +2264,10 @@
       var psd = partsOf(w), ssd = sessionsOf(w), nextS = nextSession(w);
       // training when the part (or the lesson) is complete; else, the next session
       var partDone = les.part != null ? partRead(w.week, les.part) : lessonRead(w.week);
-      var lesH = ssd[les.sess] ? ssd[les.sess].h : w.title;
+      // modo sobrio: the rule this lesson taught, in its own words (the
+      // heading is already in the lead line), else the week's first key
+      var lesB = w.lesson.blocks[ssd[les.sess] ? ssd[les.sess].blocks[0] : 0] || {};
+      var lesH = lesB.r || (w.keys || [])[0] || "";
       return cutButtons('<div class="card lesdone center' + (sob() ? ' sobres">' : '"><div class="bigstar">★</div>') +
         "<h1>" + (nextS == null ? "¡Lección completa!" : "¡Lección " + (les.sess + 1) + " de " + ssd.length + " lista!") + "</h1>" +
         '<p class="lead">Semana ' + w.week + " · " + esc(ssd[les.sess] ? ssd[les.sess].h : w.title) + "</p>" +
