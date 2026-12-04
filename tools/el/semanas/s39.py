@@ -205,7 +205,7 @@ WEEK = {
                 "r": "Semanas 35, 37 y 38. Los conectores llevan el verbo tal cual, sin el subjuntivo que pide el castellano: *παρόλο που / αν και* (aunque, con un hecho), *ενώ* (mientras que), *εκτός αν* (salvo que, como *αν*), *εφόσον* (siempre que), *για να* (para, para que), *ώστε* (de modo que), *άρα* (por lo tanto). Para subrayar algo, el griego lo pone adelante y lo repite con un pronombre: *το κατάλυμα το κλείσαμε*; *εμένα μου αρέσει*. Y para desear, *να*: *να 'σαι καλά*, *να ζήσετε*.",
                 "table": {"head": ["Conector", "Castellano", "Ejemplo"], "rows": [
                     ["παρόλο που / αν και", "aunque, a pesar de que", "παρόλο που έβρεχε, βγήκαμε"],
-                    ["ενώ", "mientras que", "εγώ θέλω Νάξο, ενώ εσύ θέλεις Μήλο"],
+                    ["ενώ", "mientras que", "εγώ θέλω τη Νάξο, ενώ εσύ τη Μήλο"],
                     ["εκτός αν", "salvo que", "θα πάμε, εκτός αν γίνει απεργία"],
                     ["εφόσον", "siempre que", "εφόσον έχει θέσεις, θα πάρουμε το πλοίο"],
                     ["για να", "para (que)", "ήρθαμε νωρίς για να βρούμε θέση"],
@@ -266,7 +266,7 @@ WEEK = {
         ["η απεργία", "el paro, la huelga", "Αύριο οι ναύτες κάνουν απεργία."],
         ["το απρόοπτο", "el imprevisto", "Στα ταξίδια υπάρχει πάντα κάποιο απρόοπτο."],
         ["αναβάλλω", "postergar", "Αναβάλαμε το ταξίδι για τον Σεπτέμβριο."],
-        ["ο προορισμός", "el destino de un viaje", "Η Νάξος ήταν ο τελευταίος προορισμός μας."],
+        ["ο προορισμός", "el destino de un viaje", "Η Νάξος ήταν ο πρώτος προορισμός μας."],
         ["το κατάλυμα", "el alojamiento", "Βρήκαμε ένα φτηνό κατάλυμα κοντά στο λιμάνι."],
     ],
     "can": [
