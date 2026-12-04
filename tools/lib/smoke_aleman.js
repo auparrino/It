@@ -3,7 +3,7 @@
    recorre Heute, el Weg, la semana 1 con su lección y su ronda, la pausa,
    el repaso e Ich, y cambia de idioma y vuelve: ningún error de la página,
    ningún archivo pedido que no exista, y lo que el paquete todavía no tiene
-   (frases, lecturas, examen…) no aparece.
+   (frases, examen…; las lecturas «Lesen» sí están) no aparece.
      NODE_PATH=$(npm root -g) node tools/lib/smoke_aleman.js
      SHOTS=dir   capturas a 390×844 */
 "use strict";

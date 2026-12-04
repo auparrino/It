@@ -218,6 +218,14 @@ para una lengua que no se escribe con letras latinas:
   (ς = σ al buscar una glosa o una forma de la caza) y `today`: «📖 Para
   leer hoy» en Σήμερα, debajo del botón principal (`Inicio.leerHoy`), con
   el tema de cada lectura. Test: `tools/el/test_lecturas.js`.
+  Lo común con el alemán («Lesen», desde la semana 2:
+  `tools/de/build_lecturas.py`, `tools/de/lecturas_t*.py`,
+  `lang/de/letture_data.js`, test `tools/de/test_lecturas.js`) está en
+  `tools/lib/lecturas.py`. En italiano y portugués, «Idee» / «Ideias»
+  (historia, filosofía y política) viven en `lang/<código>/idee_data.js`
+  (`window.IDEE_DATA`, que `letture.js` suma como la serie `idee`; cada
+  texto se abre en su semana y `today.prefer` lo ofrece primero en «Para
+  leer hoy»); control: `python3 tools/lib/check_idee.py [it|pt]`.
 - **Herramientas**: `tools/el/` (una semana por archivo, `check_semana.py`
   con los controles de la escritura griega, `sillabo.py`), su test
   (`tools/el/test_curso.js`) y su prueba en el navegador
