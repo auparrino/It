@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Βαριέμαι: el presente en -ιέμαι",
-                "r": "Mirá estas dos: *Συναντάω τον Νίκο* (me cruzo con Nikos) y *Συναντιέμαι με τον Νίκο* (me encuentro con Nikos). Los verbos en **-ιέμαι** son la otra cara de los verbos en -άω: *συναντάω* → *συναντιέμαι*, *κρατάω* → *κρατιέμαι*, *γεννάω* (parir) → *γεννιέμαι* (nacer). Las terminaciones: **-ιέμαι, -ιέσαι, -ιέται, -ιόμαστε, -ιέστε, -ιούνται**. Esa ι no hace sílaba: se pega a la vocal que sigue, que es la que lleva el acento.",
+                "r": "Mirá estas dos: *Συναντάω τον Νίκο* (me cruzo con Nikos) y *Συναντιέμαι με τον Νίκο* (me encuentro con Nikos). Muchos verbos en **-ιέμαι** son la otra cara de los verbos en -άω: *συναντάω* → *συναντιέμαι*, *κρατάω* → *κρατιέμαι*, *γεννάω* (parir) → *γεννιέμαι* (nacer). Las terminaciones: **-ιέμαι, -ιέσαι, -ιέται, -ιόμαστε, -ιέστε, -ιούνται**. Esa ι no hace sílaba: se pega a la vocal que sigue, que es la que lleva el acento.",
                 "table": {"head": ["", "βαριέμαι", "En castellano"], "rows": [
                     ["εγώ", "βαριέμαι", "me aburro"],
                     ["εσύ", "βαριέσαι", "te aburrís"],
@@ -46,7 +46,7 @@ WEEK = {
                     ["Δεν *βαριόμαστε* ποτέ μαζί σου.", "Con vos no nos aburrimos nunca."],
                     ["Τα παιδιά *βαριούνται* στο αυτοκίνητο.", "Los chicos se aburren en el auto."],
                 ],
-                "warn": "En «nosotros» y en «ellos» la ε se va: *βαριόμαστε*, *βαριούνται*. El error típico es seguir con la ε de las otras personas y decir *βαριέμαστε*, que no existe. Y el «me», «te», «se» del castellano no es una palabra aparte: ya está en la terminación.",
+                "warn": "En «nosotros» y en «ellos» la ε se va: *βαριόμαστε*, *βαριούνται*. El error típico es seguir con la ε de las otras personas y decir *βαριέμαστε*, que está mal. Y el «me», «te», «se» del castellano no es una palabra aparte: ya está en la terminación.",
                 "tip": "*βαριέμαι* viene de *βαρύς*, «pesado», la raíz de «barítono» (voz grave, pesada) y de «barómetro». Lo que te aburre «se te hace pesado».",
                 "more": ["En la calle vas a oír también *βαριόσαστε* por *βαριέστε*: es la misma persona, más coloquial."],
                 "q": [
@@ -102,10 +102,10 @@ WEEK = {
                 ],
                 "warn": "El presente tiene ε (*βαριέμαι*) y el imperfecto, ο (*βαριόμουν*). El error típico es arrastrar la ε y decir *βαριέμουν*. Fijate en la terminación: *-όμουν*, igual que en *ερχόμουν*.",
                 "tip": "Como en castellano, el imperfecto va con las palabras de la costumbre: *πάντα, συχνά, κάθε μέρα, όταν ήμουν παιδί*. «Me aburría» / «me aburrí» es el mismo contraste que *βαριόμουν* / *βαρέθηκα*.",
-                "more": ["Vas a oír también *βαριόμουνα, βαριόσουνα* y, para «ellos», *βαριούνταν* o *βαριόντουσαν*: son las mismas formas, más coloquiales."],
+                "more": ["Vas a oír también *βαριόμουνα, βαριόσουνα* y, para «ellos», *βαριούνταν* o *βαριόντουσαν*: son las mismas formas, más coloquiales. Para «nosotros» y «ustedes» también valen *βαριόμαστε* y *βαριόσαστε*, iguales que en el presente: el contexto dice cuándo."],
                 "q": [
                     q("«Me aburría» es…", "βαριόμουν", ["βαριόμουν", "βαριέμουν", "βαρέθηκα"]),
-                    q("«Nos encontrábamos» es…", "συναντιόμασταν", ["συναντιόμασταν", "συναντιόμαστε", "συναντιόσασταν"]),
+                    q("«Nos encontrábamos» es…", "συναντιόμασταν", ["συναντιόμασταν", "συναντηθήκαμε", "συναντιόσασταν"]),
                 ],
             },
             {
@@ -261,7 +261,7 @@ WEEK = {
         # parte 0 — los verbos en -ιέμαι, en presente (1-17)
         ch(0, "¿Qué significa?", "Βαριέμαι να μαγειρέψω.", "No tengo ganas de cocinar.", ["No tengo ganas de cocinar.", "Tengo que cocinar.", "Me gusta cocinar."], "*βαριέμαι να* + verbo: «no tengo ganas de», «me da fiaca». El castellano lo dice con «tener»; el griego, con un solo verbo."),
         ch(0, "Elegí.", "Ο Πέτρος ___ στο μάθημα. (βαριέμαι)", "βαριέται", ["βαριέται", "βαριέμαι", "βαριέσαι"], "«Él»: *-ιέται*, *βαριέται*. El «se» de «se aburre» ya está en la terminación."),
-        ch(0, "Elegí.", "Εμείς δεν ___ ποτέ μαζί σου. (βαριέμαι)", "βαριόμαστε", ["βαριόμαστε", "βαριέμαστε", "βαριούνται"], "En «nosotros» la ε se cambia por ο: *βαριόμαστε*. *βαριέμαστε* es el error típico: no existe."),
+        ch(0, "Elegí.", "Εμείς δεν ___ ποτέ μαζί σου. (βαριέμαι)", "βαριόμαστε", ["βαριόμαστε", "βαριέμαστε", "βαριούνται"], "En «nosotros» la ε se cambia por ο: *βαριόμαστε*. *βαριέμαστε* es el error típico: está mal."),
         ch(0, "Elegí.", "Οι γείτονες ___ για τη μουσική. (παραπονιέμαι)", "παραπονιούνται", ["παραπονιούνται", "παραπονιένται", "παραπονιέται"], "«Ellos»: *-ιούνται*, con ου. *παραπονιέται* es «él, ella»."),
         ch(0, "¿Qué preposición va?", "Η Ελένη παραπονιέται ___ τον καιρό.", "για", ["για", "από", "σε"], "«Quejarse de» es *παραπονιέμαι για*. El «de» del castellano tienta con *από*, pero no va."),
         ch(0, "¿*συναντάω* o *συναντιέμαι*?", "Αύριο ___ με τον Νίκο στις έξι.", "συναντιέμαι", ["συναντιέμαι", "συναντάω", "συναντάει"], "Con *με* va *συναντιέμαι*: «me encuentro con». *συναντάω* lleva el acusativo directo: *συναντάω τον Νίκο*."),
@@ -285,7 +285,7 @@ WEEK = {
         cz(1, AOR, "Χθες στο πάρτι ___ πολύ και έφυγα νωρίς. (βαριέμαι, εγώ)", "βαρέθηκα", note="*βαριέμαι* → *βαρέθηκα*, con ε antes de -θηκα. Es uno de los dos en *-έθηκα*."),
         cz(1, AOR, "Χθες το βράδυ οι γείτονες ___ για τη μουσική. (παραπονιέμαι)", "παραπονέθηκαν", ["παραπονεθήκανε"], "*παραπονιέμαι* → *παραπονέθηκα*; «ellos»: *παραπονέθηκαν*."),
         cz(1, AOR, "Προχθές ___ με την Κατερίνα στο λιμάνι. (συναντιέμαι, εμείς)", "συναντηθήκαμε", note="*συναντιέμαι* → *συναντήθηκα*; en «nosotros» el acento queda en la antepenúltima: *συναντηθήκαμε*."),
-        cz(1, "Completá con el imperfecto.", "Όταν μέναμε στο χωριό, δεν ___ ποτέ. (βαριέμαι, εμείς)", "βαριόμασταν", note="Lo que pasaba todo el tiempo: imperfecto. «Nosotros»: *-ιόμασταν*, como *ερχόμασταν*."),
+        cz(1, "Completá con el imperfecto.", "Όταν μέναμε στο χωριό, δεν ___ ποτέ. (βαριέμαι, εμείς)", "βαριόμασταν", ["βαριόμαστε"], "Lo que pasaba todo el tiempo: imperfecto. «Nosotros»: *-ιόμασταν*, como *ερχόμασταν* (también vale *βαριόμαστε*)."),
         cz(1, "Completá con el tema del aoristo (un viaje, una vez).", "Χωρίς βιβλίο θα ___ στο πλοίο. (βαριέμαι, εσύ)", "βαρεθείς", note="*βαρέθηκα* → sacás *-ηκα* y ponés *-ώ*: *θα βαρεθώ, θα βαρεθείς*. El acento va al final."),
         tr(1, "Ayer me aburrí en la clase.", "Χθες βαρέθηκα στο μάθημα.", ["Βαρέθηκα στο μάθημα χθες.", "Χθες στο μάθημα βαρέθηκα.", "Εγώ χθες βαρέθηκα στο μάθημα.", "Χθες εγώ βαρέθηκα στο μάθημα."], "Una vez, ayer: aoristo, *βαρέθηκα*. «Me aburría» sería *βαριόμουν*."),
         tr(1, "Nací en Buenos Aires.", "Γεννήθηκα στο Μπουένος Άιρες.", ["Εγώ γεννήθηκα στο Μπουένος Άιρες.", "Στο Μπουένος Άιρες γεννήθηκα."], "*γεννιέμαι* → *γεννήθηκα*. Ya lo usabas como fórmula; ahora sabés de dónde sale."),
@@ -319,7 +319,7 @@ WEEK = {
             "tema": "política",
             "grammar": "el imperfecto de lo que se hacía cada año y los verbos de la semana (θεωρώ, διηγούμαι, βαρέθηκα, παραπονέθηκα)",
             "text": """
-Στην αρχαία Αθήνα, μία φορά τον χρόνο, οι πολίτες αποφάσιζαν αν θα γίνει οστρακισμός. Η λέξη βγαίνει από το όστρακο: ένα κομμάτι από σπασμένο πιάτο. Τα όστρακα ήταν παντού και δεν κόστιζαν τίποτα.
+Στην αρχαία Αθήνα, μία φορά τον χρόνο, οι πολίτες αποφάσιζαν αν θα γίνει οστρακισμός. Η λέξη βγαίνει από το όστρακο: ένα κομμάτι από σπασμένο αγγείο. Τα όστρακα ήταν παντού και δεν κόστιζαν τίποτα.
 
 Κάθε πολίτης έγραφε πάνω στο όστρακο το όνομα ενός ανθρώπου που θεωρούσε επικίνδυνο για τη δημοκρατία. Έπρεπε να ψηφίσουν τουλάχιστον έξι χιλιάδες πολίτες. Όποιος έπαιρνε τις περισσότερες ψήφους έφευγε από την πόλη για δέκα χρόνια. Δεν έχανε ούτε το σπίτι του ούτε τα χρήματά του.
 
@@ -331,6 +331,7 @@ WEEK = {
                 "οστρακισμός": "ostracismo",
                 "κομμάτι": "pedazo",
                 "σπασμένο": "roto (de σπάω)",
+                "αγγείο": "vasija",
                 "κόστιζαν": "costaban",
                 "έπρεπε": "había que (el pasado de πρέπει)",
                 "χιλιάδες": "miles (έξι χιλιάδες: seis mil)",
@@ -353,8 +354,8 @@ WEEK = {
                 ["Όποιος έφευγε με οστρακισμό έχανε τα χρήματά του.", "λάθος"],
                 ["Ο χωρικός ψήφιζε για πρώτη φορά.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá los verbos en imperfecto (lo que se hacía cada año)",
-                     "targets": ["αποφάσιζαν", "έγραφε", "θεωρούσε", "έπαιρνε", "έφευγε", "έχανε", "έλεγαν"]},
+            "hunt": {"label": "Tocá los verbos en imperfecto",
+                     "targets": ["αποφάσιζαν", "ήταν", "κόστιζαν", "έγραφε", "θεωρούσε", "έπρεπε", "έπαιρνε", "έφευγε", "έχανε", "έλεγαν", "ήξερε", "προστάτευε"]},
         },
         {
             "emoji": "🌧️",
