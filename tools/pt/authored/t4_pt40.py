@@ -504,7 +504,7 @@ tr(W, 2, T_CO, "El portugués juega un papel central en Angola.",
       ["central", "fundamental", "importante"], " em Angola."),
    "«Jugar un papel» es *desempenhar um papel* (o *ter*, *exercer*): «jogar um papel» es calco.",
    prompt=TRF)
-cl(W, 0, T_LE, "A proposta pareceu ___ a muitos leitores.", "esquisita",
+cl(W, 0, T_LE, "A proposta pareceu ___ (rara, extraña) a muitos leitores.", "esquisita",
    "*Esquisito* es «raro, extraño»: el manifiesto de Oswald les pareció raro, no exquisito.",
    alt=["estranha"], prompt=LC)
 

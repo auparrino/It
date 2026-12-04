@@ -1656,7 +1656,7 @@ cl(2, "Quem ___ (mediar) o debate hoje?", "medeia",
    "mediar es de los MARIO: medeia.")
 cl(2, "Não ___ (caber) tudo na mala ontem.", "coube",
    "caber tiene perfeito irregular: coube.")
-cl(2, "Sempre ___ (perder) o metrô por um minuto.", "perco",
+cl(2, "Eu sempre ___ (perder) o metrô por um minuto.", "perco",
    "perder: eu perco (y que eu perca).")
 
 trv(0, "Ellos mantienen la casa.",

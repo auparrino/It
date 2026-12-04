@@ -47,8 +47,8 @@ def _may(como, w):
 def _nu(texto):
     """El texto con cada ν final que puede caer (o volver), una por vez."""
     out = []
-    for m in re.finditer(_B + r"([%s]+)(\s+)([%s]+)" % (_G, _G), texto):
-        w, sig = m.group(1), m.group(3)
+    for m in re.finditer(_B + r"([%s]+)(?=\s+([%s]+))" % (_G, _G), texto):
+        w, sig = m.group(1), m.group(2)
         low = w.lower()
         otra = None
         if low in _CON_NU and nu_cae(sig) and not (low == "τον" and _VERBO.match(sig.lower())):

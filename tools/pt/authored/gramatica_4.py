@@ -338,7 +338,7 @@ ch(18, 1, T_TRAT, "En el hotel, al recepcionista mayor: «___ poderia chamar um 
    ["O senhor", "Tu", "Vocês"], "O senhor",
    "Pedido cortés a un desconocido mayor: *o senhor poderia…?*, verbo en 3.ª. *tu poderia* mezcla "
    "personas y *vocês* es plural.", prompt=SIT)
-cl(28, None, T_TRAT, "___ ela vem hoje? Já são dez horas e nada.", "Será que",
+cl(28, None, T_TRAT, "___ ela vem hoje? Já são dez horas e nada. (duda: «¿vendrá?», dos palabras)", "Será que",
    "Duda en voz alta: *será que* + indicativo (*será que ela vem?*) = ¿vendrá? El portugués casi no "
    "usa el futuro para dudar.")
 tr(28, None, T_TRAT, "¿No me podrías ayudar con la mudanza?",

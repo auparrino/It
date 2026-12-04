@@ -38,7 +38,7 @@ ITEMS = [
          prompt="Elegí la forma correcta.",
          stem="Quanti fratelli hai? — ___ ho due.",
          options=["Ne", "Li", "Ci"], answer="Ne",
-         note="«Ne» partitivo: sustituye «di + cantidad». Obligatorio, aunque el "
+         note="«Ne» partitivo: retoma la cosa contada («di fratelli»). Obligatorio con una cantidad, aunque el "
               "español no diga nada («tengo dos»)."),
     dict(id="c1-ne-02", type="choice", topic="ne",
          prompt="Elegí la forma correcta.",

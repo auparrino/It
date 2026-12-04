@@ -265,7 +265,7 @@ EXTRA_BLOCKS = {
              ["fare notare", "hacer notar, señalar"], ["fare amicizia", "hacerse amigo"],
              ["un traduttore giurato", "un traductor público"]],
             [["Si va all'ufficio e si *compila un modulo*.", "Se va a la oficina y se llena un formulario."],
-             ["Fatevi sempre *rilasciare una ricevuta*.", "Hacé que te den siempre un comprobante."]]),
+             ["Fatevi sempre *rilasciare una ricevuta*.", "Hagan que les den siempre un comprobante."]]),
     ],
     41: [
         _fam("Formación: nombres de acción sin sufijo",

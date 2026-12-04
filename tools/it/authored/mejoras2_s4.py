@@ -362,7 +362,7 @@ ITEMS = [
          stem="___ piove, esco lo stesso.",
          options=["Anche se", "Benché", "Nonostante"], answer="Anche se",
          note="Anche se va con indicativo (piove). Benché y nonostante pedirían congiuntivo."),
-    _tr("mj-51-12", "ripasso", "C1", 51, "Los documentos? Se los hice firmar al director.",
+    _tr("mj-51-12", "ripasso", "C1", 51, "¿Los documentos? Se los hice firmar al director.",
         "I documenti? Li ho fatti firmare al direttore.",
         "Causativo con pronombre: li ho fatti firmare (el participio concuerda). También glieli ho fatti firmare.",
         alt=["I documenti? Glieli ho fatti firmare.", "I documenti? Li ho fatti firmare dal direttore.",

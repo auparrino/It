@@ -404,7 +404,7 @@
         ["Per quante persone basta la ricetta?", ["per una decina", "per sei", "per due", "per venti"], "per una decina"],
         ["Perché gli avanzi finiscono nel freezer?", ["sono in sei e la ricetta è per dieci", "il ragù non piace ai bambini di casa", "la nonna ne cucina ogni sera di più", "agli zii il ragù non piace per niente"], "sono in sei e la ricetta è per dieci"]
       ],
-      vf: [["Il ragù cuoce almeno tre ore.", "vero"], ["La famiglia è di dieci persone.", "falso"], ["La nonna usa carne di maiale.", "non si dice"]],
+      vf: [["Il ragù cuoce almeno tre ore.", "vero"], ["La famiglia è di dieci persone.", "falso"], ["La nonna abita in campagna.", "non si dice"]],
       hunt: { label: "Tocá las medidas y cantidades (mezzo, etto, decina…)", targets: ["mezzo", "chilo", "etto", "mezza", "litro", "decina", "terzo", "metà"] } },
 
     { id: "w-50", week: 50, n: 19, level: "C1", emoji: "🔤", title: "Parole che ingannano",

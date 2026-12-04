@@ -646,8 +646,8 @@ ITEMS += [
          note="Regla: el condizionale suaviza: vorrei (querría / quisiera), potrebbe (podría), dovresti (deberías). "
               "En un bar o una oficina «voglio» suena brusco; «vorrei» es lo normal."),
     dict(id="g2-sc-16-a", type="choice", topic="scopri-app", level="B1", w=20, set="g2-sc-16",
-         prompt="Aplicá la regla.", stem="Scusi, ___ ripetere, per favore?", options=["potrebbe", "può", "puoi"], answer="potrebbe",
-         note="Pedido cortés a un desconocido (Lei): potrebbe."),
+         prompt="Aplicá la regla.", stem="Scusi, ___ ripetere, per favore?", options=["potrebbe", "potresti", "puoi"], answer="potrebbe",
+         note="Pedido cortés a un desconocido (Lei): potrebbe. Potresti y puoi son de tu."),
     dict(id="g2-sc-16-b", type="choice", topic="scopri-app", level="B1", w=20, set="g2-sc-16",
          prompt="Aplicá la regla.", stem="(Noi) ___ un tavolo per due, per favore.", options=["Vorremmo", "Vogliamo", "Vorrei"], answer="Vorremmo",
          note="Nosotros, cortés: vorremmo."),

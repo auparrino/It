@@ -1682,7 +1682,9 @@
     "type": "cloze",
     "stem": "Ma perché ___ (lo ayudás)? Non è mica un bambino!",
     "answer": "lo aiuti",
-    "alt": [],
+    "alt": [
+     "l'aiuti"
+    ],
     "note": "El pronombre va delante del verbo conjugado: lo aiuti."
    },
    {
@@ -3901,7 +3903,8 @@
     "answer": "Non lo conosco affatto.",
     "alt": [
      "Non lo conosco per niente.",
-     "Non lo conosco per nulla."
+     "Non lo conosco per nulla.",
+     "Non lo conosco assolutamente."
     ],
     "note": "*non ... affatto* = «en absoluto, para nada»: *affatto* solo no niega, necesita *non*."
    },
@@ -3912,7 +3915,8 @@
     "answer": "Non è affatto antipatico.",
     "alt": [
      "Non è per niente antipatico.",
-     "Non è per nulla antipatico."
+     "Non è per nulla antipatico.",
+     "Non è assolutamente antipatico."
     ],
     "note": "Affatto va después del verbo."
    },
