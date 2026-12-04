@@ -77,7 +77,29 @@
     });
   }
 
+  /* «Modo sobrio» (state.sobrio, on unless the learner turns it off in the
+     profile): no streak, shields, chest, levels, xp or confetti in sight.
+     The learning logic is the same (xp is still counted inside); only what
+     is shown changes: a class on <html> for the css, sob() for the toasts
+     and animations, sobText() for the «+N xp» written into a screen. */
+  var sobrioNote = false;
+  function sob() { return !!state && state.sobrio !== false; }
+  function applySobrio() {
+    if (typeof state.sobrio !== "boolean") {
+      // a save from before the setting: on too, and it says so once
+      sobrioNote = (state.xp || 0) > 0 || ((state.totals || {}).attempts || 0) > 0;
+      state.sobrio = true;
+    }
+    document.documentElement.classList.toggle("sobrio", sob());
+  }
+  function sobText(s) {
+    if (!sob()) return s;
+    return String(s).replace(/<span(?: class="xpgain")?>\+\d+ xp<\/span>/g, "")
+      .replace(/\s*(?:[·:—]\s*|\()?\+\d+ xp\b\)?/g, "");
+  }
+
   function toast(msg, ms) {
+    if (sob()) { msg = sobText(msg).trim(); if (!msg) return; }
     var t = document.createElement("div");
     t.className = "toast";
     t.textContent = msg;
@@ -145,6 +167,7 @@
      gives colors (LANG.confetti.colors, CSS tokens), paper bits in the
      colors of the palette with an emoji now and then. */
   function confetti() {
+    if (sob()) return;
     // «Reduce motion» on the phone: no confetti falling
     if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     var cf = LG.confetti || { bits: ["🎉", "✨", "⭐"], n: 16, ms: 1900 };
@@ -184,6 +207,7 @@
 
   // «+10» rises from the answer towards the daily ring.
   function xpFly(n) {
+    if (sob()) return;
     var ring = document.querySelector(".ring");
     var fb = $("#fb");
     var y = fb && fb.getBoundingClientRect().top ? Math.min(window.innerHeight * 0.55, fb.getBoundingClientRect().top) : window.innerHeight * 0.4;
@@ -203,7 +227,7 @@
     var lvBefore = Engine.levelFor(state.xp).level;
     var hit = Engine.addXp(state, n);
     var lvAfter = Engine.levelFor(state.xp).level;
-    if (lvAfter > lvBefore) {
+    if (lvAfter > lvBefore && !sob()) {
       var rkB = Engine.rankFor(lvBefore), rkA = Engine.rankFor(lvAfter);
       setTimeout(function () {
         fx.goal();
@@ -212,7 +236,7 @@
       }, hit ? 3400 : 300);
     }
     Engine.touchStreak(state);
-    if (hit) {
+    if (hit && !sob()) {
       setTimeout(function () {
         fx.goal();
         confetti();
@@ -579,6 +603,8 @@
   /* --------------------------------------------------------------- header */
 
   function renderHeader() {
+    applySobrio();
+    var so = sob();
     var lv = Engine.levelFor(state.xp);
     var todayXp = Engine.todayXp(state);
     var goal = Engine.goalFor(state);
@@ -586,23 +612,23 @@
     $("#hdr").innerHTML =
       '<div class="bar">' +
         // The logo is a street sign of the language (LANG.ui.plate).
-        '<button class="brand ' + PL.cls + '" id="home" title="' + esc(Engine.rankFor(lv.level)) +
-          '"><span class="' + PL.sup + '">' + UI.level + " " + lv.level + '</span><span class="' + PL.main + '">' + UI.logo + "</span></button>" +
-        '<div class="stats">' +
+        '<button class="brand ' + PL.cls + '" id="home" title="' + esc(so ? UI.today || "" : Engine.rankFor(lv.level)) +
+          '"><span class="' + PL.sup + '">' + (so ? esc(UI.langEs || UI.level) : UI.level + " " + lv.level) + '</span><span class="' + PL.main + '">' + UI.logo + "</span></button>" +
+        '<div class="stats">' + (so ? "" :
           '<div class="stat' + (state.streak > 0 ? " hot" : "") + '"><b>' + state.streak + "<i>🔥</i></b><span>racha</span></div>" +
           '<div class="stat"><b>' + (state.shields || 0) + '🛡️</b><span>escudos</span></div>' +
           '<div class="ring" style="--p:' + pct + '" title="meta diaria">' +
-            '<b>' + (pct >= 100 ? "✓" : todayXp) + '</b></div>' +
-          (state.streak >= 7 ? '<div class="stat boost" title="racha de 7: xp ×1,2"><b>×1,2</b><span>xp</span></div>' : "") +
-          (state.boost > 0 ? '<div class="stat boost" title="doble xp en la próxima ronda"><b>🎟️' + state.boost + '</b><span>doble</span></div>' : "") +
+            '<b>' + (pct >= 100 ? "✓" : todayXp) + '</b></div>') +
+          (!so && state.streak >= 7 ? '<div class="stat boost" title="racha de 7: xp ×1,2"><b>×1,2</b><span>xp</span></div>' : "") +
+          (!so && state.boost > 0 ? '<div class="stat boost" title="doble xp en la próxima ronda"><b>🎟️' + state.boost + '</b><span>doble</span></div>' : "") +
           '<button class="mode" id="mode" title="modo silencioso" aria-label="Modo silencioso: sin sonido ni ejercicios de escuchar" aria-pressed="' + (state.silent ? "true" : "false") + '">' +
             (state.silent ? "🤫" : "🔊") + '</button>' +
           '<button class="mode" id="theme" title="tema claro u oscuro" aria-label="Tema oscuro" aria-pressed="' + (themeNow() === "dark" ? "true" : "false") + '">' +
             (themeNow() === "dark" ? "🌙" : "☀️") + '</button>' +
         '</div>' +
       '</div>' +
-      '<div class="xpbar"><i style="width:' +
-        Math.round(lv.into / lv.need * 100) + '%"></i></div>';
+      (so ? "" : '<div class="xpbar"><i style="width:' +
+        Math.round(lv.into / lv.need * 100) + '%"></i></div>');
     $("#home").onclick = function () { go("oggi"); };
     $("#theme").onclick = function () {
       state.theme = themeNow() === "dark" ? "light" : "dark";
