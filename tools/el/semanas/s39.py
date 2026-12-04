@@ -271,9 +271,9 @@ WEEK = {
     ],
     "can": [
         ("Contar lo que ya hice y lo que ya había pasado, y decir qué se hizo con la pasiva", [1, 4, 5, 6, 10, 13]),
-        ("Decir qué haría y qué habría hecho, y pedir o desear con cortesía", [20, 21, 22, 23, 29]),
+        ("Decir qué haría y qué habría hecho, y pedir o desear con cortesía", [21, 22, 23, 27, 29]),
         ("Pasar un mensaje: lo que me dijeron, me preguntaron o me pidieron", [30, 31, 32, 33, 34]),
-        ("Unir ideas y declinar las palabras de la historia y la política", [38, 42, 43, 44, 49]),
+        ("Unir ideas y declinar las palabras de la historia y la política", [37, 38, 41, 43, 44, 49]),
     ],
     "items": [
         # parte 0 — perfecto, pluscuamperfecto, pasiva, participio y gerundio (1-19)
