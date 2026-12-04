@@ -146,9 +146,10 @@
       langEs: "alemán",
       wordAdj: "alemana",
       tabs: [["oggi", "☀️", "Heute"], ["percorso", "🧭", "Weg"], ["io", "👤", "Ich"]],
-      // Still no readings: only the training of every week (app.js allMaterialCard).
-      allTabs: [["frasi", "🚋", "Training"]],
-      allDesc: { frasi: "la práctica de todas las semanas: palabras, repaso y lo que ya viste" },
+      // The training of every week and the readings («Lesen»: app.js allMaterialCard).
+      allTabs: [["frasi", "🚋", "Training"], ["leggi", "📖", "Lesen"]],
+      allDesc: { frasi: "la práctica de todas las semanas: palabras, repaso y lo que ya viste",
+                 leggi: "todas las lecturas («Lesen»: historia, filosofía, política y vida) y tu velocidad de lectura" },
       today: "Heute", train: "Training", read: "Lesen", me: "Ich",
       path: "Der Weg", pathEl: "el Weg", pathAl: "al Weg", pathTu: "tu Weg",
       // The logo is a Wirtshaus sign (carved wood, gold letters): «Weg» is the way.
