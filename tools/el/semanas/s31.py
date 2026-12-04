@@ -17,7 +17,7 @@ WEEK = {
         "Después de *αν* de condición no va *θα*: *αν έρθεις*, como «si venís» y no «si vendrás».",
         "Potencial: *αν* + imperfecto, *θα* + imperfecto: *αν είχα χρόνο, θα ερχόμουν* («si tuviera…, vendría»).",
         "Irreal del pasado: *αν το είχα μάθει, θα είχα έρθει* («si lo hubiera sabido, habría venido»).",
-        "Las dos mitades van del mismo tipo: *αν κέρδιζα, θα αγόραζα*, no *θα αγοράσω*.",
+        "Lo normal es que las dos mitades vayan del mismo tipo: *αν κέρδιζα, θα αγόραζα*, no *θα αγοράσω*.",
         "*αλλιώς* es «si no», «de otro modo»: *φύγε τώρα, αλλιώς θα χάσεις το πλοίο*.",
     ],
     "lesson": {
@@ -136,7 +136,7 @@ WEEK = {
                     ["Ένα δάνειο *θα ήταν* μεγάλο ρίσκο.", "Un préstamo sería un gran riesgo."],
                     ["Δεν *θα έλεγα* ποτέ τέτοιο πράγμα.", "Nunca diría una cosa así."],
                 ],
-                "warn": "En dos verbos el imperfecto y el aoristo se escriben igual: *έκανα* y *είχα*. Por eso *θα έκανα* es «haría», no «voy a hacer» (*θα κάνω*). Y la negación va adelante de todo: *δεν θα ερχόμουν*.",
+                "warn": "En dos verbos muy usados el imperfecto y el aoristo se escriben igual: *έκανα* y *είχα*. Por eso *θα έκανα* es «haría», no «voy a hacer» (*θα κάνω*). Y la negación va adelante de todo: *δεν θα ερχόμουν*.",
                 "tip": "Para pedir algo con cortesía vas a oír mucho *θα μπορούσες…;* (¿podrías…?). Se ve la semana que viene, pero ya la entendés.",
                 "q": [
                     q("«Ellos vendrían» es…", "θα έρχονταν", ["θα έρχονταν", "θα έρθουν", "θα ερχόταν"]),
@@ -166,7 +166,7 @@ WEEK = {
             },
             {
                 "h": "¿Cuál de los tres?",
-                "r": "Los tres condicionales dicen cuánto creés en la condición. **Real**: puede pasar (*αν κερδίσω, θα αγοράσω*). **Potencial**: no es así o lo ves difícil (*αν κέρδιζα, θα αγόραζα*). **Irreal del pasado**: ya no puede pasar (*αν είχα κερδίσει, θα είχα αγοράσει*). Las dos mitades van siempre del mismo tipo.",
+                "r": "Los tres condicionales dicen cuánto creés en la condición. **Real**: puede pasar (*αν κερδίσω, θα αγοράσω*). **Potencial**: no es así o lo ves difícil (*αν κέρδιζα, θα αγόραζα*). **Irreal del pasado**: ya no puede pasar (*αν είχα κερδίσει, θα είχα αγοράσει*). Lo normal es que las dos mitades vayan del mismo tipo.",
                 "table": {"head": ["", "Condición", "Resultado", "Castellano"], "rows": [
                     ["Real", "αν κερδίσω", "θα αγοράσω", "si gano, voy a comprar"],
                     ["Potencial", "αν κέρδιζα", "θα αγόραζα", "si ganara, compraría"],
@@ -200,7 +200,7 @@ WEEK = {
                 "ex": [
                     ["Αν *αρνηθούν*, θα τους *αναγκάσουμε*.", "Si se niegan, los vamos a obligar."],
                     ["Με *έπεισες*: έχεις *δίκιο*.", "Me convenciste: tenés razón."],
-                    ["Οι Μήλιοι δεν *παραδόθηκαν*: ήθελαν να μείνουν *ουδέτεροι*.", "Los melios no se rindieron: querían quedarse neutrales."],
+                    ["Οι Μήλιοι *αρνήθηκαν* να *παραδοθούν*: ήθελαν να μείνουν *ουδέτεροι*.", "Los melios se negaron a rendirse: querían quedarse neutrales."],
                     ["*Ξόδεψα* όλο το ποσό σε μία μέρα.", "Gasté todo el monto en un día."],
                 ],
                 "warn": "*έχω δίκιο* es «tengo razón», con *έχω* como en castellano y sin artículo. No lo confundas con *η δικαιοσύνη* (la justicia) ni con *δίκαιος* (justo, semana 16).",
@@ -283,7 +283,7 @@ WEEK = {
            note="*βρέχει* → *βρέξει*, con ξ, igual que en *θα βρέξει*."),
         cz(0, TEMA, "Αν ___ πολλά τώρα, δεν θα έχεις λεφτά για τις διακοπές. (ξοδεύω, εσύ)", "ξοδέψεις",
            note="*ξοδεύω* → *ξοδέψω*, como *δουλεύω* → *δουλέψω*. Vos: *ξοδέψεις*."),
-        cz(0, "Completá con el resultado: θα + tema.", "Αν δεν έρθεις, η Μαρία ___ πολύ. (στενοχωριέμαι)", "θα στενοχωρηθεί",
+        cz(0, "Completá con el resultado: θα + tema.", "Αν δεν έρθεις, η Μαρία ___ πολύ. (στενοχωριέμαι)", "θα στενοχωρηθεί", ["θα στεναχωρηθεί"],
            note="El resultado de algo que puede pasar va con *θα* + tema. *στενοχωριέμαι* → *στενοχωρήθηκα* → *θα στενοχωρηθεί*."),
         cz(0, "Completá con la palabra que dice «si no».", "Πρέπει να πληρώσεις το δάνειο, ___ θα έχεις πρόβλημα με την τράπεζα.", "αλλιώς",
            note="*αλλιώς*: «si no», «de otro modo». Reemplaza a *αν δεν το πληρώσεις*."),
@@ -293,7 +293,7 @@ WEEK = {
         tr(0, "Si llueve mañana, nos vamos a quedar en casa.", "Αν βρέξει αύριο, θα μείνουμε στο σπίτι.",
            ["Αν αύριο βρέξει, θα μείνουμε στο σπίτι.", "Θα μείνουμε στο σπίτι, αν βρέξει αύριο.", "Αύριο, αν βρέξει, θα μείνουμε στο σπίτι.",
             "Αν βρέξει αύριο, θα μείνουμε σπίτι.", "Αν αύριο βρέξει, θα μείνουμε σπίτι.", "Θα μείνουμε σπίτι, αν βρέξει αύριο."],
-           "El castellano dice «si llueve» con presente; el griego, para una vez en el futuro, usa el tema: *αν βρέξει*. Y nunca *αν θα*."),
+           "El castellano dice «si llueve» con presente; el griego, para una vez en el futuro, usa el tema: *αν βρέξει*. Y sin *θα* después de este *αν*."),
         tr(0, "Si ves a Nikos, decile que lo espero.", "Αν δεις τον Νίκο, πες του ότι τον περιμένω.",
            ["Αν δεις τον Νίκο, πες του πως τον περιμένω.", "Πες στον Νίκο ότι τον περιμένω, αν τον δεις.", "Αν δεις τον Νίκο, πες του ότι εγώ τον περιμένω."],
            "*αν δεις* (tema de *βλέπω*) y el imperativo *πες του*, con el pronombre detrás."),
@@ -340,7 +340,7 @@ WEEK = {
             "Αν ήμουνα πλούσιος, δεν θα δούλευα.", "Αν ήμουνα πλούσια, δεν θα δούλευα."],
            "*αν ήμουν* («si fuera») y *δεν θα δούλευα*: la negación va delante de *θα*."),
         tr(1, "Si lo hubiera sabido, te habría llamado.", "Αν το είχα μάθει, θα σου είχα τηλεφωνήσει.",
-           ["Θα σου είχα τηλεφωνήσει, αν το είχα μάθει.", "Αν το ήξερα, θα σου τηλεφωνούσα.", "Θα σου τηλεφωνούσα, αν το ήξερα.",
+           ["Θα σου είχα τηλεφωνήσει, αν το είχα μάθει.", "Αν το ήξερα, θα σου τηλεφωνούσα.", "Αν το ήξερα, θα σου είχα τηλεφωνήσει.", "Θα σου τηλεφωνούσα, αν το ήξερα.",
             "Αν το είχα μάθει, θα σε είχα πάρει τηλέφωνο.", "Αν το ήξερα, θα σε έπαιρνα τηλέφωνο."],
            "Irreal del pasado: *αν το είχα μάθει*, *θα σου είχα τηλεφωνήσει*. Como dice la lección, el imperfecto (*αν το ήξερα, θα σου τηλεφωνούσα*) también vale."),
         ty(1, "Pasá al potencial: lo mismo, pero como algo difícil («si ganara…»).", "Αν κερδίσω το λαχείο, θα αγοράσω ένα σπίτι.",
@@ -370,7 +370,7 @@ WEEK = {
         di(2, "Έχεις δίκιο: δεν έχουμε άλλη επιλογή.", ["Έχεις δίκιο, δεν έχουμε άλλη επιλογή.", "Έχεις δίκιο. Δεν έχουμε άλλη επιλογή."],
            "*δίκιο* con ι y *επιλογή* con η al final, acentuada."),
         tr(2, "Cada inversión tiene riesgo.", "Κάθε επένδυση έχει ρίσκο.", ["Κάθε επένδυση έχει ένα ρίσκο.", "Κάθε επένδυση έχει και ρίσκο."],
-           "*κάθε* no cambia nunca; *η επένδυση* es femenino y *το ρίσκο*, neutro, como en italiano."),
+           "*κάθε* no cambia nunca; *η επένδυση* es femenino y *το ρίσκο*, neutro."),
         tr(2, "Si se niegan, los vamos a obligar.", "Αν αρνηθούν, θα τους αναγκάσουμε.", ["Θα τους αναγκάσουμε, αν αρνηθούν."],
            "Real: *αν* + tema (*αρνηθούν*, de *αρνούμαι*) y *θα τους αναγκάσουμε*, con el pronombre entre *θα* y el verbo."),
         tr(2, "Me convenciste: voy a ir sí o sí.", "Με έπεισες: θα έρθω οπωσδήποτε.",
@@ -378,7 +378,7 @@ WEEK = {
             "Με έπεισες: θα πάω οπωσδήποτε.", "Με έπεισες, θα πάω οπωσδήποτε."],
            "*πείθω* → *έπεισα*, con aumento; vos, *έπεισες*. «Voy a ir» a algo de otro se dice con *θα έρθω*."),
         ty(2, "Contestá con una oración entera, en potencial.", "Τι θα έκανες, αν κέρδιζες το λαχείο; (ταξιδεύω σε όλο τον κόσμο)",
-           "Θα ταξίδευα σε όλο τον κόσμο.", ["Αν κέρδιζα το λαχείο, θα ταξίδευα σε όλο τον κόσμο.", "Θα ταξίδευα σε όλο τον κόσμο!"],
+           "Θα ταξίδευα σε όλο τον κόσμο.", ["Αν κέρδιζα το λαχείο, θα ταξίδευα σε όλο τον κόσμο.", "Αν κέρδιζα, θα ταξίδευα σε όλο τον κόσμο.", "Θα ταξίδευα σε όλο τον κόσμο!"],
            "Te preguntan *θα έκανες* (vos) y contestás *θα ταξίδευα* (yo): *θα* + el imperfecto de *ταξιδεύω*."),
         fx(2, "Αν κέρδιζα το λαχείο, θα ξοδέψω όλο το ποσό σε ταξίδια.", "θα ξοδέψω", "θα ξόδευα", "conjugacion",
            "Las mitades no se mezclan: con *αν κέρδιζα* va *θα ξόδευα* (gastaría)."),
@@ -390,7 +390,7 @@ WEEK = {
             "tema": "historia",
             "grammar": "los tres condicionales (αν παραδοθείτε, αν σας αφήναμε, αν είχαν υποχωρήσει)",
             "text": """
-Το 416 π.Χ. η Αθήνα και η Σπάρτη ήταν ακόμα σε πόλεμο. Η Μήλος, ένα μικρό νησί του Αιγαίου, ήταν ουδέτερη: δεν ήθελε να πάει ούτε με τη μία πόλη ούτε με την άλλη. Οι Αθηναίοι έστειλαν εκεί στρατό και πλοία, αλλά πριν από τη μάχη έστειλαν και πρέσβεις. Τη συζήτηση την περιγράφει ο ιστορικός Θουκυδίδης στο πέμπτο βιβλίο της Ιστορίας του. Δεν ήταν εκεί, και ο ίδιος λέει ότι στους λόγους δεν γράφει τα λόγια λέξη προς λέξη, αλλά αυτό που ταίριαζε να πει ο καθένας.
+Το 416 π.Χ. η Αθήνα και η Σπάρτη είχαν κάνει ειρήνη, αλλά ήταν ακόμα εχθροί. Η Μήλος, ένα μικρό νησί του Αιγαίου, ήταν ουδέτερη: δεν ήθελε να πάει ούτε με τη μία πόλη ούτε με την άλλη. Οι Αθηναίοι έστειλαν εκεί στρατό και πλοία, αλλά πριν από τη μάχη έστειλαν και πρέσβεις. Τη συζήτηση την περιγράφει ο ιστορικός Θουκυδίδης στο πέμπτο βιβλίο της Ιστορίας του. Δεν ήταν εκεί, και ο ίδιος λέει ότι στους λόγους δεν γράφει τα λόγια λέξη προς λέξη, αλλά αυτό που ταίριαζε να πει ο καθένας.
 
 Οι Αθηναίοι μιλούν καθαρά: «Αν παραδοθείτε, θα ζήσετε. Αν αρνηθείτε, θα σας καταστρέψουμε. Δεν θα μιλήσουμε για το δίκιο: το δίκιο υπάρχει μόνο ανάμεσα σε ίσους. Οι ισχυροί κάνουν αυτό που μπορούν και οι αδύναμοι υποχωρούν.» Είναι η πιο γνωστή φράση του διαλόγου.
 
@@ -400,7 +400,7 @@ WEEK = {
 
 Αν οι Μήλιοι είχαν υποχωρήσει, θα είχαν ζήσει; Ίσως. Ο Θουκυδίδης δεν απαντάει. Λίγους μήνες μετά, όμως, η Αθήνα ξεκίνησε τη μεγάλη εκστρατεία στη Σικελία, που τελείωσε το 413 π.Χ. με καταστροφή. Πολλοί ιστορικοί πιστεύουν ότι δεν είναι τυχαίο ότι ο Θουκυδίδης βάζει τον διάλογο ακριβώς πριν από αυτή την ιστορία.
 """,
-            "gloss": {"απαντάει": "responde", "απαντούν": "responden", "συζήτηση": "la discusión", 
+            "gloss": {"απαντάει": "responde", "ειρήνη": "la paz", "γνωστή": "conocida", "απαντούν": "responden", "συζήτηση": "la discusión", 
                 "π.χ": "antes de Cristo (προ Χριστού)",
                 "αιγαίου": "del (mar) Egeo",
                 "πρέσβεις": "embajadores (plural de ο πρέσβης)",
@@ -431,7 +431,7 @@ WEEK = {
                 ["Ο Θουκυδίδης ήταν στη Μήλο το 416 π.Χ.", "λάθος"],
                 ["Οι πρέσβεις των Αθηναίων ήταν τρεις.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá los verbos que van justo después de αν (las condiciones)",
+            "hunt": {"label": "Tocá los verbos de las condiciones con αν",
                      "targets": ["παραδοθείτε", "αρνηθείτε", "αφήσετε", "καταστρέψετε", "αφήναμε", "υποχωρήσει"]},
         },
         {

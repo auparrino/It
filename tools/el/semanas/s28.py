@@ -19,7 +19,7 @@ WEEK = {
         "El que hace la acción va con *από* + acusativo: *Οι νόμοι ψηφίζονται από τη Βουλή.*",
         "El imperfecto rima con *ερχόμουν*: *γραφόταν* (eso), *γράφονταν* (ellos), con el acento atrás.",
         "*Απαγορεύεται το κάπνισμα*: lo prohibido va en nominativo, porque es el sujeto; o *απαγορεύεται να* + verbo.",
-        "Impersonales, siempre en tercera del singular: *φαίνεται ότι, πρόκειται να / για, χρειάζεται να, αρκεί να, αξίζει να, μπορεί να* («puede que»).",
+        "Impersonales, en tercera del singular aunque hables de vos o de nosotros: *φαίνεται ότι, πρόκειται να / για, χρειάζεται να, αρκεί να, αξίζει να, μπορεί να* («puede que»).",
     ],
     "lesson": {
         "intro": "El castellano tiene un comodín para no decir quién hace algo: el «se» (se vende, se alquila, se prohíbe). El griego no tiene ese «se», pero tiene algo que ya conocés: las terminaciones de -μαι. Con ellas arma la pasiva, que llena las paredes de Grecia: *Ενοικιάζεται*, *Πωλείται*, *Απαγορεύεται το κάπνισμα*. Esta semana la usás para leer carteles y para contar cómo funcionaba la democracia de Atenas.",
@@ -123,7 +123,7 @@ WEEK = {
                     ["Για πολλούς Αθηναίους ο Σωκράτης *θεωρούνταν* επικίνδυνος.", "Para muchos atenienses Sócrates era considerado peligroso."],
                 ],
                 "warn": "Presente e imperfecto de «ellos» se separan por la última letra: *γράφονται* (se escriben) y *γράφονταν* (se escribían). En «eso» la diferencia se ve más: *γράφεται* / *γραφόταν*, con el acento que se corre a la ό.",
-                "tip": "Como en la semana 20, el acento de «ellos» va atrás: *έρχονταν, γράφονταν, εκλέγονταν*. En las demás personas cae en la ό: *γραφόταν, εκλεγόταν*.",
+                "tip": "Como en la semana 20, en los verbos como *γράφω* el acento de «ellos» va atrás: *έρχονταν, γράφονταν, εκλέγονταν*. En las demás personas cae en la ό: *γραφόταν, εκλεγόταν*. En los -ιέμαι y -ούμαι no se corre: *πουλιόνταν, θεωρούνταν*.",
                 "more": ["En la charla vas a oír también *γραφότανε* y, para «ellos», *γραφόντουσαν* o *πουλιούνταν*: son las mismas formas, más coloquiales. Y en los -ούμαι, a veces *θεωρείτο*, más formal."],
                 "q": [
                     q("«Se escribían» es…", "γράφονταν", ["γράφονταν", "γράφονται", "γραφόταν"]),
@@ -160,7 +160,7 @@ WEEK = {
             },
             {
                 "h": "Απαγορεύεται το κάπνισμα: los carteles",
-                "r": "*απαγορεύεται* (está prohibido) y *επιτρέπεται* (está permitido) son pasivas de *απαγορεύω* y *επιτρέπω*. Llevan dos cosas: un sustantivo, que es el sujeto y va en **nominativo** (*απαγορεύεται η είσοδος*), o *να* + verbo (*απαγορεύεται να παρκάρετε*). Si lo prohibido es plural, el verbo también: *απαγορεύονται τα ποδήλατα*. Los carteles de alquiler y venta usan la misma pasiva: *ενοικιάζεται, ενοικιάζονται δωμάτια, πωλείται*.",
+                "r": "*απαγορεύεται* (está prohibido) y *επιτρέπεται* (está permitido) son pasivas de *απαγορεύω* y *επιτρέπω*. Llevan una de dos cosas: un sustantivo, que es el sujeto y va en **nominativo** (*απαγορεύεται η είσοδος*), o *να* + verbo (*απαγορεύεται να παρκάρετε*). Si lo prohibido es plural, el verbo también: *απαγορεύονται τα ποδήλατα*. Los carteles de alquiler y venta usan la misma pasiva: *ενοικιάζεται, ενοικιάζονται δωμάτια, πωλείται*.",
                 "table": {"head": ["Cartel", "Castellano"], "rows": [
                     ["Απαγορεύεται το κάπνισμα", "Prohibido fumar"],
                     ["Απαγορεύεται η είσοδος", "Prohibida la entrada"],
@@ -267,7 +267,7 @@ WEEK = {
     ],
     "items": [
         # parte 0 — la pasiva en presente (1-19)
-        ch(0, "¿Qué significa?", "Πώς γράφεται το όνομά σας;", "¿Cómo se escribe su nombre?", ["¿Cómo se escribe su nombre?", "¿Cómo escribe usted su nombre?", "¿Quién escribió su nombre?"], "*γράφεται* es pasiva: «se escribe». «¿Cómo escribe usted?» sería *Πώς γράφετε;*, con -ετε. Las dos suenan casi igual: mirá la ται."),
+        ch(0, "¿Qué significa?", "Πώς γράφεται το όνομά σας;", "¿Cómo se escribe su nombre?", ["¿Cómo se escribe su nombre?", "¿Cómo escribe usted su nombre?", "¿Quién escribió su nombre?"], "*γράφεται* es pasiva: «se escribe». «¿Cómo escribe usted?» sería *Πώς γράφετε;*, con -ετε. Las dos suenan igual: mirá la ται."),
         ch(0, "Elegí la pasiva.", "Οι βουλευτές ___ κάθε τέσσερα χρόνια. (εκλέγω)", "εκλέγονται", ["εκλέγονται", "εκλέγουν", "εκλέγεται"], "Los diputados no eligen: son elegidos. Pasiva y plural, *εκλέγονται*. *εκλέγουν* sería «eligen ellos»."),
         ch(0, "Elegí.", "Πώς ___ αυτό στα ελληνικά;", "λέγεται", ["λέγεται", "λέει", "λέγονται"], "«¿Cómo se dice?»: *Πώς λέγεται;*. *Πώς λέει;* es «¿cómo dice él?», y *αυτό* es singular: no va *λέγονται*."),
         ch(0, "¿Activo o pasivo?", "Ο Νίκος ___ ένα γράμμα στη γιαγιά του.", "γράφει", ["γράφει", "γράφεται", "γράφονται"], "Acá Nikos hace la acción y *ένα γράμμα* es el objeto: activo, *γράφει*. La pasiva es para cuando lo escrito es el sujeto."),
@@ -309,10 +309,10 @@ WEEK = {
         ch(2, "Elegí: está previsto.", "Το μουσείο ___ να κλείσει για δύο μήνες.", "πρόκειται", ["πρόκειται", "αρκεί", "χρειάζεται"], "Lo que está previsto: *πρόκειται να*. *αρκεί να* es «basta con que» y *χρειάζεται να*, «hace falta que»."),
         li(2, "απαγορεύεται", ["απαγορεύεται", "απαγορεύονται", "απαγορευόταν"], "*απαγορεύεται*: está prohibido. Una sola cosa prohibida, ahora."),
         ch(2, "«Puede que llegue tarde; todavía no sé.»", "___ να έρθω αργά· δεν ξέρω ακόμα.", "Μπορεί", ["Μπορεί", "Μπορώ", "Μπορείς"], "«Puede que» es *μπορεί να*, que no cambia de persona. *Μπορώ να έρθω* es «puedo venir», soy capaz."),
-        cz(2, IMPERS, "___ να δεις το μουσείο: είναι πολύ ωραίο. (vale la pena)", "Αξίζει", note="«Vale la pena» es *αξίζει να*, siempre en tercera del singular."),
+        cz(2, IMPERS, "___ να δεις το μουσείο: είναι πολύ ωραίο. (vale la pena)", "Αξίζει", note="«Vale la pena» es *αξίζει να*, en tercera del singular: la persona va en *να δεις*."),
         cz(2, IMPERS, "Δεν ___ να πληρώσεις τώρα· πληρώνεις στο τέλος. (hace falta)", "χρειάζεται", note="«No hace falta» es *δεν χρειάζεται*. No cambia: la persona va en *να πληρώσεις*."),
         cz(2, "Completá con *απαγορεύεται* o *απαγορεύονται*.", "Στο μουσείο ___ οι φωτογραφίες.", "απαγορεύονται", note="*οι φωτογραφίες* es plural y es el sujeto: *απαγορεύονται*."),
-        tr(2, "Prohibido fumar.", "Απαγορεύεται το κάπνισμα.", ["Το κάπνισμα απαγορεύεται."], "*απαγορεύεται* + el sustantivo en nominativo, con su artículo: *το κάπνισμα*."),
+        tr(2, "Prohibido fumar.", "Απαγορεύεται το κάπνισμα.", ["Το κάπνισμα απαγορεύεται.", "Απαγορεύεται να καπνίζετε."], "*απαγορεύεται* + el sustantivo en nominativo, con su artículo: *το κάπνισμα*."),
         tr(2, "Se alquilan habitaciones.", "Ενοικιάζονται δωμάτια.", ["Νοικιάζονται δωμάτια."], "Plural: *ενοικιάζονται*. En la charla, *νοικιάζονται*, de *νοικιάζω*."),
         tr(2, "Basta con que muestres el pasaje.", "Αρκεί να δείξεις το εισιτήριο.", ["Αρκεί να δείξεις το εισιτήριό σου.", "Αρκεί να δείξεις εισιτήριο."], "«Basta con que» es *αρκεί να*; la persona va en el verbo: *να δείξεις*."),
         tr(2, "¿Qué pasa? ¿Por qué no funciona el teléfono?", "Τι συμβαίνει; Γιατί δεν λειτουργεί το τηλέφωνο;", ["Τι συμβαίνει; Γιατί το τηλέφωνο δεν λειτουργεί;", "Τι γίνεται; Γιατί δεν λειτουργεί το τηλέφωνο;", "Τι γίνεται; Γιατί το τηλέφωνο δεν λειτουργεί;"], "*Τι συμβαίνει;* es «¿qué pasa?». Y «funcionar» es activo: *λειτουργεί*."),
@@ -335,7 +335,7 @@ WEEK = {
 
 Και κάτι ακόμα: από τις αρχές του 4ου αιώνα οι πολίτες πληρώνονται για να πάνε στην Εκκλησία. Έτσι μπορούν να έρθουν και οι φτωχοί, που ζουν από τη δουλειά κάθε μέρας.
 
-Όμως αυτή η ισότητα έχει όρια. Πολίτες θεωρούνται μόνο οι άντρες με Αθηναίους γονείς, περίπου τριάντα χιλιάδες. Οι γυναίκες, οι δούλοι και οι μέτοικοι, οι ξένοι που ζουν στην πόλη, δεν ψηφίζουν. Η δημοκρατία είναι η εξουσία του δήμου, αλλά ο δήμος είναι ένα μικρό μέρος από τους ανθρώπους της πόλης.
+Όμως αυτή η ισότητα έχει όρια. Πολίτες θεωρούνται μόνο οι άντρες με Αθηναίους γονείς. Πόσοι είναι; Δεν το ξέρουμε σίγουρα· οι ιστορικοί σήμερα λένε περίπου τριάντα χιλιάδες. Οι γυναίκες, οι δούλοι και οι μέτοικοι, οι ξένοι που ζουν στην πόλη, δεν ψηφίζουν. Η δημοκρατία είναι η εξουσία του δήμου, αλλά ο δήμος είναι ένα μικρό μέρος από τους ανθρώπους της πόλης.
 """,
             "gloss": {"περίπου": "más o menos", 
                 "μέσα": "mediados (στα μέσα: a mediados)",
@@ -355,6 +355,8 @@ WEEK = {
                 "ολιγαρχική": "oligárquica (el poder de pocos)",
                 "όρια": "límites",
                 "χιλιάδες": "miles",
+                "ιστορικοί": "historiadores (ο ιστορικός)",
+                "σίγουρα": "con seguridad",
                 "μέτοικοι": "metecos, extranjeros residentes",
             },
             "questions": [
@@ -368,7 +370,7 @@ WEEK = {
                 ["Η Εκκλησία γίνεται πάντα το πρωί.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en pasiva en plural (-ονται, -ούνται)",
-                     "targets": ["παίρνονται", "γράφονται", "συζητιούνται", "ψηφίζονται", "εκλέγονται", "κληρώνονται", "πληρώνονται", "θεωρούνται"]},
+                     "targets": ["παίρνονται", "γράφονται", "συζητιούνται", "ψηφίζονται", "εκλέγονται", "κληρώνονται", "δίνονται", "πληρώνονται", "θεωρούνται"]},
         },
         {
             "emoji": "🏖️",
