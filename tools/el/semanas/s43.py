@@ -272,7 +272,7 @@ WEEK = {
         cz(1, "Completá: «dos tercios».", "Τα δύο ___ του προϋπολογισμού πάνε σε μισθούς και συντάξεις.", "τρίτα", note="*δύο* pide plural, y la fracción es neutra: *τα δύο τρίτα*."),
         tr(1, "La inflación es del dos por ciento.", "Ο πληθωρισμός είναι δύο τοις εκατό.", ["Ο πληθωρισμός είναι 2%.", "Ο πληθωρισμός είναι στο δύο τοις εκατό.", "Ο πληθωρισμός είναι στο 2%."], "«Por ciento» es *τοις εκατό*. Fijate que el griego no pone «del»: *είναι δύο τοις εκατό*."),
         tr(1, "Un tercio de los jubilados vive en Atenas.", "Το ένα τρίτο των συνταξιούχων ζει στην Αθήνα.", ["Το ένα τρίτο των συνταξιούχων μένει στην Αθήνα.", "Το ένα τρίτο των συνταξιούχων ζουν στην Αθήνα.", "Το ένα τρίτο των συνταξιούχων μένουν στην Αθήνα."], "Artículo + fracción + genitivo: *το ένα τρίτο των συνταξιούχων*. El verbo, como en castellano, en singular (*ζει*); en la charla también se oye el plural."),
-        ty(1, LET, "0,5%", "μηδέν κόμμα πέντε τοις εκατό", note="0 es *μηδέν*, la coma es *κόμμα* y el por ciento, *τοις εκατό*."),
+        ty(1, LET, "0,5%", "μηδέν κόμμα πέντε τοις εκατό", ["μισό τοις εκατό"], note="0 es *μηδέν*, la coma es *κόμμα* y el por ciento, *τοις εκατό*."),
         fx(1, "Η ανεργία είναι δώδεκα για εκατό.", "για", "τοις", "preposicion", "«Por ciento» no se traduce palabra por palabra: es *τοις εκατό*, fijo."),
         di(1, "Το ένα τρίτο των νέων δεν έχει δουλειά.", note="*τρίτο* con ί; *νέων* con έ y ω (genitivo plural); *δουλειά* con ει."),
         # parte 2 — el doble y los cambios (35-50)

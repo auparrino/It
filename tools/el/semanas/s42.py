@@ -372,6 +372,7 @@ WEEK = {
                 "συμβούλιο": "concejo",
                 "έμποροι": "comerciantes",
                 "εμπόρων": "comerciantes",
+                "προέδρου": "del presidente",
                 "κάγκελα": "rejas (στα κάγκελα: furiosos, en pie de guerra)",
                 "χαρίζει": "regala",
                 "πεζούς": "peatones",
