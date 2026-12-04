@@ -115,7 +115,7 @@ eps.forEach(function (ep) {
   eq(Li.bare("«vende-se»."), "vende-se", code + ": el guion dentro de la palabra");
   eq(Li.bare("Σωκράτης"), "", code + ": las letras por defecto son las latinas");
   eq(Li.bare("dell'"), "dell", code + ": el apóstrofo final se va");
-  ok(!Li.TODAY, code + ": sin «Para leer hoy»");
+  ok(Li.TODAY && Li.TODAY.prefer === "idee", code + ": «Para leer hoy», con «Idee» primero");
   eq(Li.same("casa"), "casa", code + ": sin fold");
   var ep = Li.EPISODI[0];
   ok(Li.huntTargets(ep).length > 0 && Li.wordsOf(ep) > 20, code + ": la caza y el conteo del primer texto");

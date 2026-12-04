@@ -82,7 +82,7 @@ WEEK = {
                     ["Δεν *ήξερα* ελληνικά τότε.", "En ese entonces no sabía griego."],
                     ["Το μικρό κορίτσι *έκλαιγε* συχνά.", "La nena lloraba seguido."],
                 ],
-                "warn": "*πήγα* es «fui» y *πήγαινα* es «iba»: no los mezcles. Y *ήθελα, ήξερα, είχα, ήμουν* no tienen otro pasado de uso corriente: sirven para «quería» y «quise», «sabía» y «supe», «tenía» y «tuve».",
+                "warn": "*πήγα* es «fui» y *πήγαινα* es «iba»: no los mezcles. Y *ήθελα, ήξερα, είχα, ήμουν* casi no usan otro pasado: sirven también para «quería» y «quise», «sabía» y «supe», «tenía» y «tuve».",
                 "tip": "*θα ήθελα* (quisiera), que usás desde la semana 9 para pedir, es este mismo *ήθελα* con *θα* delante. Ya lo tenías en la boca.",
                 "q": [
                     q("¿Cómo se dice «iba»?", "πήγαινα", ["πήγαινα", "πήγα", "πάω"]),
@@ -235,7 +235,7 @@ WEEK = {
         ["γελάω", "reírse", "Η Ελένη γελάει πολύ."],
         ["τραγουδάω", "cantar", "Η μητέρα μου τραγουδούσε στην κουζίνα."],
         ["χορεύω", "bailar", "Στο πάρτι χορέψαμε πολύ."],
-        ["πολεμάω", "combatir, pelear en la guerra", "Ο Σωκράτης πολέμησε ως στρατιώτης."],
+        ["πολεμάω", "combatir, pelear en la guerra", "Οι Αθηναίοι πολέμησαν στον Μαραθώνα."],
         ["παλιός", "viejo, de antes", "Μένουμε σε ένα παλιό σπίτι."],
         ["αρχαίος", "antiguo, de la Antigüedad", "Είδαμε έναν αρχαίο ναό."],
         ["τότε", "entonces, en ese entonces", "Τότε δεν είχαμε κινητά."],

@@ -379,7 +379,7 @@ WEEK = {
                 "όνειρο": "sueño (lo que se sueña)", "άλλο": "otro, distinto", "όλα": "todo, todos",
                 "αιτία": "causa", "επιληψία": "epilepsia", "ιερή": "sagrada", "νόσο": "enfermedad (palabra culta: η νόσος)",
                 "φυσική": "natural", "εγκέφαλο": "cerebro (ο εγκέφαλος)", "τουλάχιστον": "por lo menos",
-                "κακό": "mal, daño", "περίπου": "más o menos", "όρκος": "juramento", "όμως": "sin embargo",
+                "κακό": "mal, daño", "περίπου": "más o menos", "όρκος": "juramento", "όρκο": "juramento (ο όρκος)", "π.χ": "a. C. (προ Χριστού: antes de Cristo)", "όμως": "sin embargo",
                 "λόγια": "palabras",
             },
             "questions": [
