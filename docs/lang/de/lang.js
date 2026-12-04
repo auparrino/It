@@ -179,7 +179,7 @@
       formeMission: "Artículos, plurales y casos, generados del banco.",
       scenes: "Sätze",
       stories: "Geschichten der Woche", easyListen: "Ruhig zuhören",
-      series: { flood: "Flut", settimana: "Die Woche", main: "Martín in Berlin" },
+      series: { flood: "Flut", settimana: "Lesen", main: "Martín in Berlin" },
       karaoke: "Lesen und hören",
       theoryBack: "← a la semana", theory: "Theorie · semana ",
       right: ["Richtig!", "Super!", "Genau!"], wasThis: "Era así:",
