@@ -12,7 +12,7 @@ Cada semana está en `semanas/sNN.py` (un
 **Qué promete el curso.**  En 52 semanas, **toda la gramática hasta C1 y un
 B1 firme, con B2 para leer**.  «C1 en un año» no es realista para el griego:
 el vocabulario es el cuello de botella (las listas de este temario suman unas
-1.800 palabras; con las de las lecciones, algo más de 2.500), y lo que falta
+1.800 palabras; con las de las lecciones serán unas 2.500), y lo que falta
 hasta B2 solo se cubre leyendo.  Por eso cada semana, desde la 3, trae dos
 lecturas.  Las «semanas» son unidades: a tres días por semana, cada una lleva
 dos.
@@ -101,7 +101,7 @@ están más abajo, en «Cómo se escribe una semana».
 | 5 | «Το συμπόσιο»: en la Atenas antigua los amigos comen, toman vino con agua y hablan | «Στο καφενείο»: pedir y pagar |
 | 6 | «Η αρχαία αγορά»: dónde está (cerca de la Acrópolis), qué hay, quién va (Sócrates va todos los días) | «Πού είναι το φαρμακείο;»: una turista perdida |
 | 7 | «Ο Διογένης»: no tiene casa, vive en una tinaja (*πιθάρι*), camina por el mercado y habla con la gente (lo cuenta Diógenes Laercio, siglos después: se presenta como anécdota) | «Η εβδομάδα της Μαρίας»: horarios y días |
-| 8 | «Η οικογένεια του Αλέξανδρου»: el padre Filipo, la madre Olimpia, las hermanas Cleopatra y Tesalónica, el maestro Aristóteles | «Η οικογένειά μου»: una foto de familia |
+| 8 | «Η οικογένεια του Αλέξανδρου»: el padre Filipo, la madre Olimpia, la hermana Cleopatra y la media hermana Tesalónica, el maestro Aristóteles | «Η οικογένειά μου»: una foto de familia |
 | 9 | «Η αγορά: αγοράζω και μιλάω»: en la plaza antigua se compra y también se habla de la ciudad; de ahí *αγορά* y *αγοράζω* | «Στη λαϊκή»: la feria del barrio |
 | 10 | «Ο Κήπος του Επίκουρου»: Epicuro vive con sus amigos en un jardín; se levantan, comen pan, toman agua, conversan | «Κάθε μέρα»: la rutina de un estudiante |
 | 11 | «Ο πολίτης»: qué puede y qué tiene que hacer un ciudadano en la Atenas antigua (puede hablar en la asamblea, tiene que ir a la guerra) | «Θέλεις να πάμε σινεμά;»: una invitación |
