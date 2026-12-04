@@ -105,7 +105,7 @@ WEEK = {
             },
             {
                 "h": "Η πώληση, ο λογαριασμός: la acción hecha sustantivo",
-                "r": "Del verbo sale el nombre de la acción. El castellano usa «-ción» o «-sis» (reaccionar → reacción; crisis, análisis). El griego usa sobre todo **-ση**, femenino como *η λύση*, y **-μός**, masculino. El truco: se arman con el tema del aoristo, el de *να*. *να πωλήσω → η πώληση* (la venta), *να αντιδράσω → η αντίδραση*, *να δηλώσω → η δήλωση*, *να συζητήσω → η συζήτηση*. Con los verbos en -ίζω y -άζω sale muchas veces -μός: *να λογαριάσω → ο λογαριασμός*, *να ορίσω → ο ορισμός* (la definición). Y **-ισμός** es el «-ismo» del castellano: *ο τουρισμός, ο ρατσισμός*. Los -ση llevan el acento en la antepenúltima y se declinan como *η λύση*: *της πώλησης, οι πωλήσεις, των πωλήσεων*.",
+                "r": "Del verbo sale el nombre de la acción. El castellano usa «-ción» o «-sis» (reaccionar → reacción; crisis, análisis). El griego usa sobre todo **-ση**, femenino como *η λύση*, y **-μός**, masculino. El truco: se arman con el tema del aoristo, el de *να*. *να πωλήσω → η πώληση* (la venta), *να αντιδράσω → η αντίδραση*, *να δηλώσω → η δήλωση*, *να συζητήσω → η συζήτηση*. Con los verbos en -ίζω y -άζω sale muchas veces -μός: *να λογαριάσω → ο λογαριασμός*, *να ορίσω → ο ορισμός* (la definición). Y **-ισμός** es el «-ismo» del castellano: *ο τουρισμός, ο ρατσισμός*. Los -ση de tres sílabas o más llevan el acento en la antepenúltima, y todos se declinan como *η λύση*: *της πώλησης, οι πωλήσεις, των πωλήσεων*.",
                 "table": {"head": ["Verbo (να…)", "Sustantivo", "Castellano"], "rows": [
                     ["να πωλήσω", "η πώληση", "la venta"],
                     ["να αντιδράσω", "η αντίδραση", "la reacción"],
@@ -148,7 +148,7 @@ WEEK = {
                     ["Μια μικρή *ποσότητα* ζάχαρης φτάνει.", "Alcanza con una cantidad chica de azúcar."],
                 ],
                 "warn": "*ποιότητα* y *ποσότητα* se diferencian en una letra: *ποι-* viene de «cuál» (calidad) y *ποσ-* de «cuánto» (cantidad). Y la terminación se escribe con η: *-τητα*, no *-τιτα*.",
-                "tip": "No es casualidad: Cicerón cuenta que inventó en latín la palabra *qualitas* (de *qualis*, «cuál») para traducir el *ποιότης* de los filósofos griegos. De ahí sale «calidad», que es, letra por letra, *ποιότητα*.",
+                "tip": "No es casualidad: en un diálogo de Cicerón, la palabra latina *qualitas* (de *qualis*, «cuál») aparece como invento nuevo para traducir el *ποιότης* de los filósofos griegos. De ahí sale «calidad», que es, pieza por pieza, *ποιότητα*.",
                 "q": [
                     q("«La cantidad» es…", "η ποσότητα", ["η ποσότητα", "η ποιότητα", "η πόσητα"]),
                     q("«De buena calidad» es…", "καλής ποιότητας", ["καλής ποιότητας", "καλή ποιότητας", "καλής ποιότητα"]),
@@ -207,7 +207,7 @@ WEEK = {
             },
             {
                 "h": "Palabras compuestas: ασπρόμαυρος, μακρυμάλλης",
-                "r": "Una palabra compuesta (*μια σύνθετη λέξη*) pega dos raíces con una **-ο-** en el medio, como el castellano en «pelirrojo» o «agridulce»: *άσπρος + μαύρος → ασπρόμαυρος* (blanco y negro), *το αλάτι + το πιπέρι → το αλατοπίπερο*, *ο αέρας + ο δρόμος → το αεροδρόμιο*. A veces la -ο- no aparece: *μακρύς + τα μαλλιά → μακρυμάλλης* (de pelo largo; para reconocer). Algunas piezas se repiten mucho en internet: *τηλε-* (lejos: *η τηλεργασία*, el teletrabajo) e *ιστο-* (*ο ιστός*, la red, la telaraña: *η ιστοσελίδα*, la página web). El compuesto lleva **un solo acento**, y muchas veces en otro lugar que las piezas sueltas: *ασπρόμαυρος, αλατοπίπερο*.",
+                "r": "Una palabra compuesta (*μια σύνθετη λέξη*) pega dos raíces con una **-ο-** en el medio (el castellano hace lo mismo con una -i-: «pelirrojo», «agridulce»): *άσπρος + μαύρος → ασπρόμαυρος* (blanco y negro), *το αλάτι + το πιπέρι → το αλατοπίπερο*, *ο αέρας + ο δρόμος → το αεροδρόμιο*. A veces la -ο- no aparece: *μακρύς + τα μαλλιά → μακρυμάλλης* (de pelo largo; para reconocer). Algunas piezas se repiten mucho en internet: *τηλε-* (lejos: *η τηλεργασία*, el teletrabajo) e *ιστο-* (*ο ιστός*, la red, la telaraña: *η ιστοσελίδα*, la página web). El compuesto lleva **un solo acento**, y muchas veces en otro lugar que las piezas sueltas: *ασπρόμαυρος, αλατοπίπερο*.",
                 "table": {"head": ["Piezas", "Compuesto", "Castellano"], "rows": [
                     ["άσπρος + μαύρος", "ασπρόμαυρος", "blanco y negro"],
                     ["το αλάτι + το πιπέρι", "το αλατοπίπερο", "la sal y la pimienta"],
