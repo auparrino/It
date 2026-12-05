@@ -247,8 +247,8 @@ semanas, **toda la gramática hasta C1 y un B1 firme**, con B2 para leer. Las
   semanas 1-13) y «Lesen» (alemán, semanas 2-13); «Para leer hoy» en el
   inicio; modo sobrio por defecto.
 - **«Tocá las formas»**: la consigna ahora dice cuántas son, y los
-  revisores completaron las listas de las semanas 14-52. **Pendiente**: la
-  misma pasada sobre las lecturas de las semanas 3-13 y de las otras lenguas.
+  revisores completaron las listas de la temporada 4. **Pendiente**: la
+  misma pasada sobre las lecturas de las semanas 3-39 y de las otras lenguas.
 - **Dudas que quedaron** (menores, para un hablante nativo): *υπογράφηκε /
   υπογράφτηκε* (s43), *χιλιάδες ανθρώπων / άνθρωποι* (s43), la entonación
   de la pregunta (s46), *Έλα ντε!* (s46), *υπήρχε (η) άμεση δημοκρατία*
