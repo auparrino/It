@@ -82,6 +82,10 @@ function chromiumPath() {
           }
         });
       }
+      // the week's reading, where the course has one (Greek, German)
+      window.__test.plan(13).filter(x => x.kind === "ep" && !x.done).forEach(x => {
+        s.letture = s.letture || {}; s.letture[x.arg] = { pct: 100, n: 1, at: Date.now() };
+      });
       return window.__test.plan(13).filter(x => !x.done && !x.opt).map(x => x.kind + ":" + (x.arg || ""));
     });
     if (left.length) fail("quedan misiones en la semana 13: " + left.join(", "));

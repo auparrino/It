@@ -283,7 +283,7 @@ WEEK = {
         ch(1, "Tu amigo se va a vivir lejos. ¿Qué le decís?", "¡Escribime seguido!", "Γράφε μου συχνά!", ["Γράφε μου συχνά!", "Γράψε μου συχνά!", "Γράφω μου συχνά!"], "*συχνά* pide el imperativo de la costumbre: *γράφε*. *γράψε* es para una vez (*γράψε μου αύριο*)."),
         ch(1, "Tu amigo tiene sed ahora. ¿Qué le decís?", "Tomate un vaso de agua.", "Πιες ένα ποτήρι νερό.", ["Πιες ένα ποτήρι νερό.", "Πίνε ένα ποτήρι νερό.", "Πιω ένα ποτήρι νερό."], "Un vaso, ahora: el imperativo de una vez, *πιες*. *πίνε* es el consejo general (*πίνε πολύ νερό*)."),
         ch(1, "Elegí.", "Μην ___ γλυκά κάθε βράδυ! (τρώω, εσύ)", "τρως", ["τρως", "φας", "τρώγε"], "Prohibir una costumbre: *μην* + el presente, *μην τρως*. *μην φας* es para una vez. Y detrás de *μην* no va el imperativo (*τρώγε*)."),
-        li(1, "γράψε", ["γράψε", "γράφε", "γράψτε"], "*γράψε*, con ψ: escribí (una vez, a vos). *γράφε* es «escribí seguido» y *γράψτε*, «escriban»."),
+        li(1, "γράφε", ["γράφε", "γράψε", "γράφετε"], "*γράφε*, con φ: escribí seguido (a vos). *γράψε* es «escribí» una vez y *γράφετε*, «escriben» o «escriban seguido» (ustedes)."),
         cz(1, SUB, "Θέλω να ___ κάθε πρωί πριν από τη δουλειά. (γυμνάζομαι, εγώ)", "γυμνάζομαι", note="*κάθε πρωί*: una costumbre. Detrás de *να* va el presente, *να γυμνάζομαι*. Una sola vez sería *να γυμναστώ*."),
         cz(1, SUB, "Συνεχίζω να ___ ελληνικά. (μαθαίνω, εγώ)", "μαθαίνω", note="Después de *συνεχίζω να* va el presente: lo que sigue es algo en marcha. *να μαθαίνω*, no *να μάθω*."),
         cz(1, SUB, "Σήμερα θέλω να ___ νωρίς: είμαι πολύ κουρασμένος. (κοιμάμαι, εγώ)", "κοιμηθώ", note="Hoy, una vez: el tema de la semana 19, *κοιμήθηκα* → *να κοιμηθώ*."),
