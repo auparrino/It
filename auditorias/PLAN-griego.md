@@ -42,26 +42,26 @@ los pasos de semanas van antes que cualquier módulo.
 
 | Paso | Qué | Modelo | Estado | PR / fecha |
 |---|---|---|---|---|
-| G0 | Preparar el terreno: cuatro temporadas, jefes, tests para 52 semanas, y el temario corregido | Opus | pendiente | |
-| R1 | Corregir la temporada 1 con la lista de diciembre y sumar los controles | Opus | pendiente | |
-| L1 | Leer desde la semana 1: carteles, lecturas e historia por entregas, semanas 1-13 | Opus | pendiente | |
-| G1 | Semanas 14-17: pronombres débiles, genitivo y plurales, objeto indirecto, imperativo | Opus | pendiente | |
-| G2 | Semanas 18-21: verbos en -ώ, aoristo de -μαι, imperfecto, imperfecto/aoristo | Opus | pendiente | |
+| G0 | Preparar el terreno: cuatro temporadas, jefes, tests para 52 semanas, y el temario corregido | Opus | hecho, sin jefes (el griego no los tiene todavía) | v3.33, dic. 2026 |
+| R1 | Corregir la temporada 1 con la lista de diciembre y sumar los controles | Opus | hecho | v3.33, dic. 2026 |
+| L1 | Leer desde la semana 1: carteles, lecturas e historia por entregas, semanas 1-13 | Opus | hecho (22 lecturas, semanas 3-13) | v3.33, dic. 2026 |
+| G1 | Semanas 14-17: pronombres débiles, genitivo y plurales, objeto indirecto, imperativo | Opus | hecho | v3.33, dic. 2026 |
+| G2 | Semanas 18-21: verbos en -ώ, aoristo de -μαι, imperfecto, imperfecto/aoristo | Opus | hecho | v3.33, dic. 2026 |
 | M3 | Conjugador y gimnasio de verbos | Opus | pendiente | |
-| G3 | Semanas 22-26: aspecto, comparar, relativas, ότι/να/αν, indefinidos + jefe T2 | Opus | pendiente | |
+| G3 | Semanas 22-26: aspecto, comparar, relativas, ότι/να/αν, indefinidos + jefe T2 | Opus | hecho, sin jefe | v3.33, dic. 2026 |
 | M2 | Diagnóstico de errores por categoría (lo que tropieza el hispanohablante) | Opus | pendiente | |
-| R2 | Revisión de la temporada 2 (semanas 14-26) | Opus | pendiente | |
-| G4 | Semanas 27-30: perfecto, pluscuamperfecto, aoristo pasivo, participio | Opus | pendiente | |
-| G5 | Semanas 31-35: condicionales, cortesía, discurso indirecto, declinaciones, conectores | Opus | pendiente | |
-| G6 | Semanas 36-39: formación de palabras, orden marcado, fiestas + jefe T3 | Opus | pendiente | |
+| R2 | Revisión de la temporada 2 (semanas 14-26) | Opus | hecho | v3.33, dic. 2026 |
+| G4 | Semanas 27-30: perfecto, pluscuamperfecto, aoristo pasivo, participio | Opus | hecho | v3.33, dic. 2026 |
+| G5 | Semanas 31-35: condicionales, cortesía, discurso indirecto, declinaciones, conectores | Opus | hecho | v3.33, dic. 2026 |
+| G6 | Semanas 36-39: formación de palabras, orden marcado, fiestas + jefe T3 | Opus | hecho, sin jefe | v3.33, dic. 2026 |
 | M4 | Escritura libre, ruta de trabajo y role-play laboral | Opus | pendiente | |
-| R3 | Revisión de la temporada 3 (semanas 27-39) | Opus | pendiente | |
+| R3 | Revisión de la temporada 3 (semanas 27-39) | Opus | hecho | v3.33, dic. 2026 |
 | M5 | Sonidos (pares mínimos), dictogloss, radio y duelos | Opus | pendiente | |
-| G7 | Semanas 40-44: registro culto, argumentar, prensa, léxico por tema | Opus | pendiente | |
-| G8 | Semanas 45-48: fraseología, partículas, hipótesis, literatura | Opus | pendiente | |
-| G9 | Semanas 49-52: escucha larga, resumir y mediar, escritura C1 + examen final | Opus | pendiente | |
+| G7 | Semanas 40-44: registro culto, argumentar, prensa, léxico por tema | Opus | hecho | v3.33, dic. 2026 |
+| G8 | Semanas 45-48: fraseología, partículas, hipótesis, literatura | Opus | hecho | v3.33, dic. 2026 |
+| G9 | Semanas 49-52: escucha larga, resumir y mediar, escritura C1 + examen final | Opus | hecho, sin examen final | v3.33, dic. 2026 |
 | M6 | Biblioteca (textos de dominio público) y banco | Opus | pendiente | |
-| R4 | Revisión de la temporada 4 (semanas 40-52) y del examen | Opus | pendiente | |
+| R4 | Revisión de la temporada 4 (semanas 40-52) y del examen | Opus | hecho | v3.33, dic. 2026 |
 | C1 | Cierre: muestra aleatoria de 300 unidades con un auditor nuevo | Opus | pendiente | |
 
 **Por qué este orden** (revisado en diciembre, ver
@@ -80,6 +80,19 @@ sección D de la auditoría de diciembre. G0 lo corrige en los textos de la app
 y en los README.
 
 ## Bitácora
+
+- **Diciembre 2026 (v3.33).** Las 52 semanas escritas, cada una con dos
+  lecturas desde la 3 (historia, filosofía, política), y revisadas por un
+  segundo auditor independiente, semana por semana. Error estimado antes de
+  revisar: 1-5 % de las unidades en las temporadas 2-4, casi todo en notas en
+  castellano con absolutos falsos y en las listas de «tocá las formas» de las
+  lecturas; el griego en sí casi no tenía errores. Las semanas de repaso
+  traían ejercicios copiados de semanas anteriores: se reescribieron. El
+  simulador de carrera pasa las 52 semanas sin errores ni duplicados.
+  **Queda**: los pasos M (conjugador, diagnóstico, escritura libre, sonidos,
+  biblioteca), los jefes de temporada y el examen final, y la muestra C1 con
+  un auditor nuevo. Las dudas menores que dejaron los revisores están en sus
+  informes (resumen en la sección E de `2026-12-auditoria-y-griego.md`).
 
 (Cada sesión agrega una línea: fecha, paso, qué quedó pendiente.)
 

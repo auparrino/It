@@ -1,4 +1,4 @@
-# Auditoría de diciembre 2026: la app, el griego y las ganas de volver (v3.32)
+# Auditoría de diciembre 2026: la app, el griego y las ganas de volver (v3.32 → v3.33)
 
 Pedido del alumno: auditar la app y los contenidos, buscar errores, proponer
 mejoras y un plan para completar el griego. Dos condiciones: nada de hablar en
@@ -230,3 +230,27 @@ cada semana.
 400 para B1 y 800 o más para C1; el curso da 130 a 200. Lo honesto: en 52
 semanas, **toda la gramática hasta C1 y un B1 firme**, con B2 para leer. Las
 «semanas» son unidades: a tres días por semana, cada una lleva dos.
+
+## E. Lo que se hizo (v3.33)
+
+- **El griego, completo**: semanas 14 a 52 escritas sobre el temario
+  corregido, cuatro temporadas, 104 lecturas de historia, filosofía y
+  política (Tucídides, Pericles, la guerra civil, la dictadura, la crisis de
+  la deuda, Castoriadis…). Cada semana la revisó un auditor distinto del que
+  la escribió: datos de las lecturas verificados, distractores que también
+  eran correctos, accept incompletos, reglas que decían «siempre» o «nunca»
+  de más. Error estimado antes de la revisión: 1-5 % (la semana 52, 8-10 %,
+  por ejercicios copiados de semanas anteriores).
+- **Promesa honesta** en la app y el README: la gramática hasta C1 vista y
+  practicada, B2 para leer; el C1 pleno pide leer y escuchar fuera de la app.
+- **Las otras tres lenguas**: lecturas de ideas (italiano y portugués,
+  semanas 1-13) y «Lesen» (alemán, semanas 2-13); «Para leer hoy» en el
+  inicio; modo sobrio por defecto.
+- **«Tocá las formas»**: la consigna ahora dice cuántas son, y los
+  revisores completaron las listas de las semanas 14-52. **Pendiente**: la
+  misma pasada sobre las lecturas de las semanas 3-13 y de las otras lenguas.
+- **Dudas que quedaron** (menores, para un hablante nativo): *υπογράφηκε /
+  υπογράφτηκε* (s43), *χιλιάδες ανθρώπων / άνθρωποι* (s43), la entonación
+  de la pregunta (s46), *Έλα ντε!* (s46), *υπήρχε (η) άμεση δημοκρατία*
+  (s51), *αμφιβάλλω ότι* (s52: ahora se presenta como menos cuidado, no como
+  error en la explicación).
