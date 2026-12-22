@@ -240,6 +240,10 @@
        que falta (chama se por chama-se) también es «casi» (hyphen). */
     grade: { strictMarks: true, graveIsGrammar: true, hyphen: true },
 
+    // Leer eligiendo (eligiendo.js): la preposición con su artículo
+    elegir: root.Colores && Colores.fundidas({ otro: { o: "a", a: "o", os: "as", as: "os", um: "uma", uma: "um" },
+      gen: { o: ["m", 0], a: ["f", 0], os: ["m", 1], as: ["f", 1], um: ["m", 0], uma: ["f", 0] } }),
+
     /* Los dos pasados con color (colores.js), desde la semana que los
        contrasta: el pretérito perfeito y el imperfeito. */
     color: root.Colores && Colores.pasados({

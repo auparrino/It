@@ -1297,6 +1297,23 @@
       var rr = readingReview();
       if (rr) out.push({ kind: "repleer", arg: rr.ep.id, done: false, opt: true, ico: "📖", title: "Repasar leyendo: " + esc(rr.ep.title), sub: "Opcional · " + rr.targets.length + " palabras tuyas adentro de un texto" });
     }
+    // the card of each preposition the week teaches, before choosing among them
+    if (window.Prep) Prep.LISTA.forEach(function (d) {
+      if (d.week !== wk) return;
+      var b = (state.prep || {})[d.p];
+      out.push({ kind: "prep", arg: d.p, done: !!b && b.pct >= 80, opt: true, ico: "📘", title: "La preposición " + esc(d.p), sub: b ? "Tu mejor: " + b.pct + " %" : "Opcional · " + esc(d.es) + ": para qué se usa y con qué" });
+    });
+    if (window.Sentido && Sentido.deLaSemana(wk).length) {
+      var sb = (state.sentido || {})["s" + wk];
+      out.push({ kind: "sentido", arg: "", done: !!sb && sb.pct >= 80, opt: true, ico: "⚖️", title: "La misma frase, otro sentido", sub: sb ? "Tu mejor: " + sb.pct + " %" : "Opcional · dos frases casi iguales: cuál va en cada situación" });
+    }
+    // a reading of the week, choosing
+    if (window.Eligiendo && window.Letture) Letture.EPISODI.some(function (e) {
+      if (readingWeek(e) !== wk || !Eligiendo.sirve(e, state.unlocked || 1)) return false;
+      var eb = (state.eligiendo || {})[e.id];
+      out.push({ kind: "eligiendo", arg: e.id, done: !!eb, opt: true, ico: "📖", title: "Leer eligiendo: " + esc(e.title), sub: eb ? "Hecha · " + eb.pct + " % a la primera" : "Opcional · mientras leés, tocás la forma que va" });
+      return true;
+    });
     /* A week without a duel of its own brings back the one that cost most:
        the pair of forms still mixed up is the one that comes again. */
     if (cur && window.Duelli && !Duelli.DUELLI.some(function (d) { return d.week === wk; })) {
@@ -2061,6 +2078,7 @@
       (ep.flood && !enh ? '<button class="btn wide ghost" id="enh">🌊 Segunda lectura con la estructura resaltada</button>' : "") +
       '<p class="muted small speed-line">⏱️ El reloj corre desde que abriste el texto: cuando termines, tocá «Terminé». ' +
         (best ? "Tu mejor en este texto: <b>" + best + " palabras por minuto</b>." : "Cuenta si después entendiste el " + Letture.SPEED_MIN_PCT + " % o más.") + "</p>" +
+      (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide ghost" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas</button>' : "") +
       '<button class="btn wide" id="lquiz">Terminé → preguntas y caza de formas</button>';
   }
 
@@ -2217,6 +2235,19 @@
       wireColores();
       $("#colorsw").focus();
     });
+    document.querySelectorAll("[data-color]").forEach(function (b) {
+      b.onclick = function () {
+        var m = b.dataset.color;
+        state.color = m !== "no";
+        if (m !== "no") state.colorMode = m;
+        persist();
+        var old = $(".colores"), t = document.createElement("div");
+        t.innerHTML = Colores.barra(state);
+        old.parentNode.replaceChild(t.firstChild, old);
+        wireColores();
+        $('[data-color="' + m + '"]').focus();
+      };
+    });
     app().querySelectorAll(".text:not(.hunt) .w").forEach(function (w) {
       if (w.classList.contains("gl") || w.classList.contains("mcg")) return;
       if (w.dataset.why) w.onclick = function () { showGloss(w.dataset.cw); glossWhy(w); };
@@ -2230,8 +2261,17 @@
     p.className = "gw";
     p.textContent = w.dataset.why;
     box.appendChild(p);
+    // the pieces of «sul» lead to when «su» is used
+    if (w.dataset.prep && Prep.byId(w.dataset.prep)) {
+      var go = document.createElement("button");
+      go.className = "gw-go";
+      go.textContent = "Para qué se usa «" + w.dataset.prep + "» →";
+      go.onclick = function () { box.classList.remove("on"); view.ep = w.dataset.prep; showScreen("prep"); };
+      box.appendChild(document.createElement("br")); box.appendChild(go);
+      box.classList.add("has-ref");
+    }
     clearTimeout(showGloss.t);
-    showGloss.t = setTimeout(function () { box.classList.remove("on"); }, 6500);
+    showGloss.t = setTimeout(function () { box.classList.remove("on"); }, 8000);
   }
 
   function showGloss(txt) {
@@ -3139,6 +3179,9 @@
     else if (kind === "duello") startRound("duello", arg);
     else if (kind === "puntata" || kind === "debate" || kind === "reale") { view.ep = arg; showScreen(kind); }
     else if (kind === "repleer") startRepLeer(arg);
+    else if (kind === "sentido") startRound("sentido");
+    else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
+    else if (kind === "eligiendo") { view.ep = arg; showScreen("eligiendo"); }
     else if (window.Estacion && Estacion.handles(kind)) startRound("estacion", arg);
     else if (kind === "dictogloss") { dg = null; view.screen = "dictogloss"; render(); window.scrollTo(0, 0); }
     else if (kind === "parla") { view.screen = "parla"; render(); window.scrollTo(0, 0); }
@@ -3398,6 +3441,9 @@
     }
     else if (kind === "micro") items = Drills.buildReview(course, state, 5, drillOpts());
     else if (kind === "duello") items = window.Duelli ? Duelli.session(arg, state.cards) : [];
+    else if (kind === "sentido") items = Sentido.sesion(state.unlocked || 1, state.cards);
+    else if (kind === "prep") items = Prep.items(arg, state.unlocked || 1);
+    else if (kind === "fusion") items = Prep.fusion(state.unlocked || 1);
     // every three weeks: those three weeks interleaved, writing first (estacion.js)
     else if (kind === "estacion") items = window.Estacion ? Estacion.build(course, arg, state, { map: itemMap }) : [];
     // «¿Ya podés…?»: the items tied to the goal (puedo.js)
@@ -3743,14 +3789,14 @@
         '<button class="btn" id="send">' + UI.check + "</button></div>";
     }
 
-    var sayBtn = it.src === "frasi" || it.src === "lettura" || it.src === "lab" || it.src === "ascolto" || it.type === "scopri" || it.src === "mio" ? "" :
+    var sayBtn = it.stemEs || it.fusion || it.src === "frasi" || it.src === "lettura" || it.src === "lab" || it.src === "ascolto" || it.type === "scopri" || it.src === "mio" ? "" :
       ' <button class="tab" id="say" title="escuchar">🔊</button>';
 
     return hud() + fatigue +
       '<div class="card">' +
         prompt.replace("</div>", sayBtn + "</div>") +
         lead +
-        (stem ? '<div class="stem"' + (it.type === "translate" || it.src === "vocab" ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
+        (stem ? '<div class="stem"' + (it.type === "translate" || it.src === "vocab" || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
         body +
         // read aloud when it changes: the verdict and the correction
         '<div id="fb" aria-live="polite"></div>' +
@@ -4830,7 +4876,8 @@
 
     var spoken = it.frase ? it.frase.it : it.src === "lettura" ? "" : it.dir === "it-es" || it.type === "scopri" ? it.stem
       : filledStem(it) || it.answer;
-    if (SAY_TYPES[it.type] || it.dettato) spoken = it.say;
+    if (SAY_TYPES[it.type] || it.dettato || it.stemEs) spoken = it.say;
+    if (it.fusion) spoken = "";
     // False friends and structured input: read the prompt of the language aloud.
     if (it.lab === "falsi" || it.lab === "capire") spoken = it.stem;
     // A Spanish answer (¿Qué significa «saudade»? → nostalgia) is not
@@ -5064,7 +5111,7 @@
                     scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
-                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", estacion: "Estación", puedo: "¿Ya podés…?",
+                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
                     diag: "Mini diagnóstico" };
   function pendingTitle(p) {
     if (p.type === "lezione") return "Lección · semana " + p.week + " · " + (p.i + 1) + "/" + p.steps.length;
@@ -5248,6 +5295,11 @@
       var duelExtra = "⚔️ Forma elegida bien: " + dpct + " %" + (dC.length ? " · pista encontrada: " + Math.round(okD(dC) / dC.length * 100) + " %" : "");
     }
 
+    // the card of a preposition and the pairs with another meaning: the best round is kept
+    if (round.kind === "prep" || round.kind === "sentido") {
+      var box = round.kind === "prep" ? (state.prep = state.prep || {}) : (state.sentido = state.sentido || {}), bk = round.kind === "prep" ? round.arg : "s" + view.week, was = box[bk];
+      box[bk] = { pct: Math.max(pct, was ? was.pct : 0), last: pct, at: Date.now() };
+    }
     if (round.kind === "trabajo" && window.Trabajo) Trabajo.roundDone(state, round.arg, pct);
     // the station: its balance by week and by duel, kept (estacion.js)
     if (round.kind === "estacion" && window.Estacion) pct = Estacion.roundDone(state, round.arg, round.log, course).pct;
@@ -6407,6 +6459,8 @@
     else if (s === "frasi") html = renderFrasi();
     else if (s === "percorso") html = renderPercorso();
     else if (s === "io") html = renderIo();
+    else if (s === "prep") html = Prep.render(view.ep);                      // una ficha por preposición (preposiciones.js)
+    else if (s === "eligiendo") html = Eligiendo.render(Letture.byId(view.ep), state.unlocked || 1);   // leer eligiendo (eligiendo.js)
     else if (s === "biblio" && window.Buscador) html = Buscador.render();   // la biblioteca: todo, con buscador (buscador.js)
     else if (s === "briefing") html = renderBriefing(course.weeks[view.week - 1]);
     else if (s === "teoria") html = renderTeoria(course.weeks[view.week - 1]);
@@ -6729,6 +6783,9 @@
     if (window.Progreso) Progreso.wire(view.screen);
     if (window.Capas) Capas.wire(view.screen);
     if (window.Buscador) Buscador.wire(view.screen);
+    Prep.wire(view.screen, view.ep);
+    if (view.screen === "eligiendo") Eligiendo.wire(view.screen, Letture.byId(view.ep), state.unlocked || 1);
+    document.querySelectorAll("[data-eligiendo]").forEach(function (b) { b.onclick = function () { view.ep = b.dataset.eligiendo; showScreen("eligiendo"); }; });
     if (window.Fuera) Fuera.wire(view.screen);
     if (window.Trabajo) Trabajo.wire(view.screen);
     if (window.Esencial) Esencial.wire(view.screen);
@@ -9248,6 +9305,14 @@
     start: function (id) { startRound("trampas", id); }
   });
   // Las capas (capas.js): «Consultar» y las misiones de la Biblioteca y de Tres vueltas.
+  // the cards of the prepositions, and reading while choosing (4.0)
+  var backTo = function () { return view.tab === "percorso" ? "a la semana" : view.tab === "oggi" ? UI.today : TABS[1][2]; };
+  var leave = function () { if (view.tab === "percorso") { view.screen = "briefing"; render(); window.scrollTo(0, 0); } else go(view.tab === "oggi" ? "oggi" : "biblio"); };
+  Prep.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
+    open: function (p) { view.ep = p; showScreen("prep"); }, round: function (k, arg) { startRound(k, arg); }, speak: function (t) { speak(t, true); } });
+  Eligiendo.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
+    fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    done: function (ep, n, of) { state.eligiendo = state.eligiendo || {}; state.eligiendo[ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
   // the library (buscador.js): what it opens is what the week opens
   if (window.Buscador) Buscador.attach({
     state: function () { return state; }, course: function () { return course; }, ui: function () { return UI; }, tts: function () { return LG.tts; },

@@ -58,6 +58,38 @@ el género»).
 5. **Los duelos vuelven por confusión**: el par que más se falla es el que más
    aparece en el camino.
 
+Aprobadas después («todas acá»):
+
+6. **Leer eligiendo.** En una lectura, cada dos o tres líneas una palabra con
+   dos opciones; al elegir, se pinta y dice por qué. Solo donde la oración a la
+   vista decide: si las dos formas son posibles, no se pregunta.
+7. **La misma frase, otro sentido.** Dos frases casi iguales y una situación:
+   cuál va (in die / in der Schule; sapevo / ho saputo; era / foi).
+8. **Quién hace qué, con color** (alemán y griego): además del género, la
+   función: quién lo hace, qué recibe la acción, a quién.
+9. **Dibujos de las preposiciones** en alemán y griego (ya están en italiano y
+   portugués).
+10. **Alemán y griego a la par**: radio, dictogloss y escuchas, práctica de
+    verbos y libros.
+
+Preposiciones y contracciones (sul, às, im, στον), en los cuatro idiomas:
+
+11. **Fusionar piezas**: su + il → sul, y al revés: de qué está hecha nella.
+12. **Las contracciones a la vista** al leer: se toca y se abre (sul = su + il).
+13. **¿Se juntan o no?**: nel pero con il; no pero em um; im pero in dem Haus, das…
+14. **La crase en dos toques** (portugués): ¿pide a?, ¿lleva a? Contra a, as y há.
+15. **La preposición que pide el verbo**: pensare a, gostar de, warten auf.
+16. **La preposición que pide el lugar**: in Italia, a Roma, dal medico; nach, zu, in.
+17. **Una ficha por preposición**: «con qué se usan, cuándo y demás, porque si no
+    siento que no las aprendí». La idea de fondo, los usos con ejemplos, los
+    verbos y expresiones que la piden, con qué artículos se junta y la trampa del
+    castellano; al final, preguntas que dicen qué uso era. Primero se explica y
+    después se elige: los puntos 11 a 16 llevan siempre a su ficha.
+
+Descartadas por el alumno (diciembre de 2026): ver todas las formas al tocar un
+sustantivo, la pantalla de pares confundidos, los libros con color, las palabras
+buscadas marcadas en otros textos, «mostrame otro igual» y elegir por tema.
+
 ## Orden de trabajo
 
 1. Publicar la 3.36.

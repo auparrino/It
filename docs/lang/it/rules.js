@@ -282,6 +282,19 @@
        a silent pass (no strictMarks). */
     grade: {},
 
+    /* Leer eligiendo (eligiendo.js): la preposición con su artículo, y essere
+       con los verbos que no admiten otra cosa. */
+    elegir: root.Colores && (function () {
+      var f = Colores.fundidas({ otro: { il: "la", lo: "la", la: "il", i: "le", gli: "le", le: "i" },
+        gen: { il: ["m", 0], lo: ["m", 0], la: ["f", 0], i: ["m", 1], gli: ["m", 1], le: ["f", 1] } });
+      var otro = { "è": "ha", sono: "ho", sei: "hai", siamo: "abbiamo", siete: "avete", "È": "Ha", Sono: "Ho", Siamo: "Abbiamo" };
+      return function (t, week) {
+        var out = f(t, week);
+        if (week >= 12) LANG.rules.color.marcas(t).forEach(function (m) { if (m.solo && otro[m.aux]) out.push({ at: m.at, len: m.aux.length, bien: m.aux, mal: otro[m.aux], why: "*" + m.pp + "* va con *essere*: moverse, cambiar o quedarse." }); });
+        return out.sort(function (a, b) { return a.at - b.at; });
+      };
+    })(),
+
     /* Los dos pasados con color (colores.js), desde la semana que los
        contrasta: el passato prossimo y el remoto, y el imperfetto. */
     color: root.Colores && Colores.pasados({

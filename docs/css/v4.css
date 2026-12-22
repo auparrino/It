@@ -198,6 +198,35 @@ html[data-theme="dark"] { --gen-m: #82bdf5; --gen-n: #7fd68d; --gen-f: #ff8f85; 
 .glossbox .ref-gl { color: var(--prim); border-color: currentColor; background: none; }
 .gw { font-weight: 400; display: block; margin-top: 6px; font-size: .95rem; line-height: 1.4; opacity: .92; }
 
+/* --------------------------------- las preposiciones y leer eligiendo */
+
+.prs .prp { flex: 0 0 4.6rem; font-family: var(--serif); font-size: 1.5rem; color: var(--prim); overflow-wrap: anywhere; line-height: 1.1; }
+.prh small { font-family: var(--sans); font-size: 1.05rem; font-weight: 400; color: var(--gri); }
+.prcaso { margin: 0 0 14px; padding: 12px 16px; border-radius: 14px; background: color-mix(in srgb, var(--prim) 10%, transparent); }
+.prcon { margin: 4px 0; }
+#prfus { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 4px 0 18px; }
+.fus-r { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 14px 0 18px; font-size: 1.6rem; }
+.fus-r i { font-style: normal; color: var(--gri); }
+.pz { min-width: 58px; text-align: center; padding: 9px 16px; border-radius: 14px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil), 0 3px 0 1px var(--fil); }
+.pz.ok { color: var(--prim); } .pz.un { background: var(--prim); color: var(--hoja); box-shadow: none; animation: une .34s cubic-bezier(.2, 1.5, .4, 1); }
+@keyframes une { from { transform: scale(.6); opacity: .2; } }
+.text.el p { line-height: 2.15; }
+.el-h { display: inline-flex; gap: 5px; vertical-align: middle; }
+.el-h button { border: 0; border-radius: 10px; min-height: 40px; padding: 4px 13px; font: inherit; font-weight: 700; line-height: 1.2; background: color-mix(in srgb, var(--gri) 14%, transparent); color: var(--gri); }
+.el-h.now button { background: var(--hoja); color: var(--prim); box-shadow: 0 0 0 2px var(--prim), 0 3px 0 1px var(--prim); }
+.el-ok { border: 0; background: color-mix(in srgb, var(--bien) 16%, transparent); color: var(--bien); font: inherit; font-weight: 700; border-radius: 8px; padding: 1px 7px; }
+.el-ok.mal { background: color-mix(in srgb, var(--mal) 13%, transparent); color: var(--tin); } .el-ok s { color: var(--mal); font-weight: 400; margin-right: 4px; }
+.el-why { position: sticky; bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 5; margin-top: 14px; padding: 14px 18px; border-radius: 20px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil), 0 10px 30px rgba(10, 30, 60, .18); min-height: 56px; display: grid; gap: 10px; }
+.el-why p { margin: 0; line-height: 1.42; } .el-why .si b { color: var(--bien); } .el-why .no b { color: var(--mal); }
+.w.co-un, .co-un { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.text .w.co-un:not([class*="co-m"]):not([class*="co-f"]):not([class*="co-n"]):not([class*="co-pl"]):not([class*="co-ter"]):not([class*="co-dur"]) { font-weight: inherit; }
+.co-k-nom { color: #0f7a6e; } .co-k-ak { color: #b3541e; } .co-k-dat { color: #7b3f9e; } .co-k-gen { color: #7a5200; }
+html[data-theme="dark"] .co-k-nom { color: #6fd3c4; } html[data-theme="dark"] .co-k-ak { color: #ffb27a; } html[data-theme="dark"] .co-k-dat { color: #d3a6f0; } html[data-theme="dark"] .co-k-gen { color: #f2c54b; }
+.gw-go { display: inline-block; margin-top: 8px; border: 0; background: none; color: var(--prim); font: inherit; font-weight: 700; padding: 8px 0; }
+.seg3 { display: inline-flex; background: color-mix(in srgb, var(--gri) 13%, transparent); border-radius: 13px; padding: 3px; }
+.seg3 button { border: 0; background: none; color: var(--tin); font: inherit; font-size: .93rem; font-weight: 700; padding: 8px 13px; min-height: 40px; border-radius: 11px; }
+.seg3 button[aria-pressed="true"] { background: var(--hoja); color: var(--prim); box-shadow: 0 1px 4px rgba(10, 30, 60, .2); }
+
 /* ---------------------------------------------------------- los ejercicios */
 
 .fondo { display: none; }

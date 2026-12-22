@@ -1,0 +1,20 @@
+{
+ "name": "Ράδιο Λιμάνι",
+ "label": "Radio",
+ "blurb": "La radio de un barrio del Pireo, de la semana 6 a la 25: un programa corto por semana, a dos voces, con la gramática y las palabras de la semana. Κατερίνα y Στέλιος conducen «Καλημέρα, Πειραιά!»; llaman η κυρία Φωτεινή, Μαρτίν (un argentino que aprende griego) y Άρης, el corresponsal en moto. Dos escuchas con las preguntas a la vista y la transcripción al final.",
+ "metaFrom": 14,
+ "criterion": 60,
+ "info": {
+  "es": {"prompt": "¿Lo dice o no lo dice?", "yes": "Lo dice", "no": "No lo dice"},
+  "meta": {"prompt": "Το λέει ή δεν το λέει;", "yes": "Το λέει", "no": "Δεν το λέει"}
+ },
+ "personaggi": {
+  "Κατερίνα": "conduce «Καλημέρα, Πειραιά!»; nació en el Pireo, es puntual y pregunta todo",
+  "Στέλιος": "co-conductor; viene de la isla de Siros, extraña el mar de su isla y llega siempre tarde",
+  "κυρία Φωτεινή": "vecina de 76 años; conoce a todo el barrio, nada en invierno y llama casi todas las semanas",
+  "Μαρτίν": "argentino, vive en el Pireo y aprende griego; llama cuando tiene una duda o una novedad",
+  "Άρης": "estudiante de 20 años, corresponsal en moto",
+  "καπετάν Μανώλης": "capitán del barco que cruza a Salamina todos los días"
+ },
+ "nombres": "Κατερίνα Στέλιος Στέλιε Στέλιο Στέλιου Φωτεινή Φωτεινής Μαρτίν Άρης Άρη Μανώλης Μανώλη Πειραιάς Πειραιά"
+}

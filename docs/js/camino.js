@@ -17,12 +17,12 @@
 
   /* Los pasos, en orden, y qué misiones junta cada uno. */
   var PASOS = [
-    ["leccion", ["lez"]],
+    ["leccion", ["lez", "prep"]],
     ["palabras", ["vocab", "scene"]],
     ["practica", ["play", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var"]],
-    ["duelo", ["duello"]],
+    ["duelo", ["duello", "sentido"]],
     ["historia", ["puntata"]],
-    ["leer", ["ep", "repleer", "lib", "reale"]],
+    ["leer", ["ep", "eligiendo", "repleer", "lib", "reale"]],
     ["escucha", ["suoni", "dictogloss", "tr-asc", "tr-brv", "radio"]],
     ["escribir", ["scrivi", "tr-scr", "trabajo", "parla", "tre"]],
     ["dilema", ["debate"]],

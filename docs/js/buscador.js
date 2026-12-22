@@ -53,6 +53,8 @@
     });
     if (P.Suoni && P.Suoni.dgFor) for (var n = 1; n <= 52; n++) { var g = P.Suoni.dgFor(n); if (g) add("escucha", g.title, "Dictogloss", n, ["dictogloss", null], g.text); }
     if (P.Duelli) P.Duelli.DUELLI.forEach(function (d) { add("duelo", d.title, d.sub, d.week, ["duello", d.id]); });
+    if (P.Prep) P.Prep.LISTA.forEach(function (d) { add("leccion", d.p + " · " + d.es, "Preposición", d.week, ["prep", d.p], "preposicion contraccion " + d.idea + " " + (d.junta || []).map(function (j) { return j[1]; }).join(" ")); });
+    if (P.Sentido) P.Sentido.DATA.forEach(function (x) { add("duelo", x.a + " / " + x.b, "La misma frase, otro sentido", x.week, ["sentido", ""], x.tema + " " + x.why); });
     if (P.Lab) {
       (P.Lab.RULES || []).forEach(function (r, i) { add("practica", r.h, "Del español", +r.week || Math.min(10, 2 + i), ["ponte", r.id], r.body); });
       (P.Lab.CAPIRE || []).forEach(function (c) { add("practica", c.h, "Entender la gramática", c.week, ["capire", c.id], c.body); });
@@ -111,6 +113,7 @@
     return '<div class="estantes">' +
       sh('data-goto="leggi"', "leer", name("leggi", ui.read), (n.leer || 0) + " lecturas, las historias, las escuchas y los libros") +
       sh('data-goto="frasi"', "practica", name("frasi", ui.train), "Práctica de todas las semanas: palabras, duelos, escribir, el oído") +
+      (root.Prep && root.Prep.LISTA.length ? sh('data-bsprep="1"', "piezas", "Preposiciones", "Una ficha por cada una: para qué se usa, cuándo y con qué") : "") +
       sh('data-goto="consultar"', "buscar", "Consultar", "El diccionario, la gramática y cómo se usa una palabra") +
       sh('data-tab="percorso"', "camino", ui.path, "El curso entero, semana por semana") + "</div>";
   }
@@ -154,6 +157,7 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-bst]"), function (b) {
       b.onclick = function () { tipo = tipo === b.getAttribute("data-bst") ? "" : b.getAttribute("data-bst"); tope = 30; H.render(); };
     });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-bsprep]"), function (b) { b.onclick = function () { H.go("prep", null, H.state().unlocked || 1); }; });
     wireRows();
   }
 

@@ -232,14 +232,36 @@
     return n === 1 ? Object.keys(g)[0] : null;
   }
   var E_PREP = { "από": 1, "για": 1, "με": 1, "χωρίς": 1, "μέχρι": 1, "ως": 1, "προς": 1, "κατά": 1, "μετά": 1, "σαν": 1 };
-  function ePorque(art, g, prev) {
+  // «τον Αύγουστο», «την Κυριακή»: the accusative of time, with no preposition
+  var E_TIEMPO = /^(ιανουαρι|φεβρουαρι|μαρτι|απριλι|μαι|ιουνι|ιουλι|αυγουστ|σεπτεμβρι|οκτωβρι|νοεμβρι|δεκεμβρι|δευτερ|τριτη|τεταρτη|πεμπτη|παρασκευ|σαββατ|κυριακ|χειμων|καλοκαιρ|ανοιξ|φθινοπωρ|χρον|μηνα|βδομαδ|εβδομαδ|νυχτ|μερα|ημερα|ωρα|φορα|αιωνα|εποχη|βραδυ|πρωι|απογευμα|μεσημερ)/;
+  function ePorque(art, g, prev, noun) {
     var h = E_LABEL[g] + " · ", a = eSin(art);
+    if (noun && /^(τον|την|τη|το|τους|τις|τα)$/.test(a) && !E_PREP[prev] && E_TIEMPO.test(eSin(noun))) return h + (/^(τον|την|τη|τους|τις)$/.test(a) ? "acusativo de tiempo: cuándo, si no es lo que recibe la acción" : "igual en nominativo y en acusativo");
     if (/^στ/.test(a)) return h + "acusativo, porque va con «σε» (" + art + " = σε + " + art.slice(1) + ")";
     if (/^(του|της|των|ενος|μιας)$/.test(a)) return h + "genitivo: de quién";
     if (E_PREP[prev]) return h + "acusativo, porque va después de «" + prev + "»";
     if (/^(ο|η|οι|ενας)$/.test(a)) return h + "nominativo: quién lo hace o qué es";
     if (/^(τον|την|τη|τους|τις|εναν)$/.test(a)) return h + "acusativo: lo que recibe la acción";
     return h + "igual en nominativo y en acusativo";
+  }
+  function eCaso(art, prev) {
+    var a = eSin(art);
+    if (/^στ/.test(a) || E_PREP[prev] || /^(τον|την|τη|τους|τις|εναν)$/.test(a)) return "ak";
+    if (/^(του|της|των|ενος|μιας)$/.test(a)) return "gen";
+    return /^(ο|η|οι|ενας)$/.test(a) ? "nom" : "";
+  }
+  /* Leer eligiendo (eligiendo.js): ο o τον, η o την (quién hace, quién recibe)
+     y στον o στην (el género de lo que sigue). */
+  var E_OTRO = { "ο": "τον", "τον": "ο", "η": "την", "την": "η", "τη": "η", "οι": "τους", "τους": "οι", "τις": "οι", "στον": "στην", "στην": "στον", "στη": "στον", "στο": "στη", "στους": "στις", "στις": "στους", "ένας": "έναν", "έναν": "ένας" };
+  function eElegir(t, week) {
+    var out = [];
+    if (week < 6) return out;
+    eMarks(t).forEach(function (m) {
+      var a = m.art.toLowerCase(), mal = m.noun && E_OTRO[a];
+      if (!mal || (a === "οι" && m.c !== "m")) return;
+      out.push({ at: m.at, len: m.art.length, bien: m.art, mal: m.art === a ? mal : mal.charAt(0).toUpperCase() + mal.slice(1), why: m.why + "." });
+    });
+    return out;
   }
   function eMarks(texto) {
     var t = String(texto || ""), ws = [], out = [], m, re = /[\u0370-\u03ff\u1f00-\u1fff]+/g;
@@ -262,8 +284,8 @@
         if (name && E_ART[art].length === 1) { g = E_ART[art]; last = k; break; }
         if (E_SEG[art] && last < 0) { g = E_ART[art]; last = k; }
       }
-      if (!g) { if (E_SEG[art] && junto(i) && !E_ART[ws[i + 1].low]) out.push({ at: ws[i].at, len: ws[i].w.length, art: ws[i].w, c: E_ART[art], w: ws[i].w, why: ePorque(art, E_ART[art], i ? ws[i - 1].low : "") }); continue; }
-      out.push({ at: ws[i].at, len: ws[last].end - ws[i].at, art: ws[i].w, noun: ws[last].w, c: g, w: t.slice(ws[i].at, ws[last].end), why: ePorque(art, g, i && junto(i - 1) ? ws[i - 1].low : "") });
+      if (!g) { if (E_SEG[art] && junto(i) && !E_ART[ws[i + 1].low]) out.push({ at: ws[i].at, len: ws[i].w.length, art: ws[i].w, c: E_ART[art], k: eCaso(art, i ? ws[i - 1].low : ""), w: ws[i].w, why: ePorque(art, E_ART[art], i ? ws[i - 1].low : "") }); continue; }
+      out.push({ at: ws[i].at, len: ws[last].end - ws[i].at, art: ws[i].w, noun: ws[last].w, c: g, k: eCaso(art, i && junto(i - 1) ? ws[i - 1].low : ""), w: t.slice(ws[i].at, ws[last].end), why: ePorque(art, g, i && junto(i - 1) ? ws[i - 1].low : "", ws[last].low) });
       i = last;
     }
     return out;
@@ -294,7 +316,9 @@
 
   LANG.rules = {
     gender: { learn: eLearn, of: eOf, marks: eMarks, paint: ePaint, noticeHtml: function () { return ""; }, LABEL: E_LABEL, ARTS: ["ο", "η", "το"], size: function () { return Object.keys(E_LEX).length; } },
-    color: { nombre: "Género", marcas: eMarks, ley: [["m", "ο"], ["f", "η"], ["n", "το"]] },
+    elegir: eElegir,
+    color: { nombre: "Género", marcas: eMarks, ley: [["m", "ο"], ["f", "η"], ["n", "το"]],
+             fun: [["nom", "quién lo hace"], ["ak", "qué recibe"], ["gen", "de quién"]] },
 
     /* Corrección (engine.js grade).  El acento cuenta (πότε ≠ ποτέ): el que
        falta es «casi»; uno en otra sílaba es otra palabra (strictMarks).
