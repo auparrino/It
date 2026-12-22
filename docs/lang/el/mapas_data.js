@@ -32,6 +32,13 @@
       "apo-por":    { lm: "zona", mov: "por", label: "πλατεία", prep: "από", cap: "Το λεωφορείο περνάει *από* την πλατεία.", es: "Por dónde pasa: otra vez από." },
       "gia-rumbo":  { lm: "zona", mov: "rumbo", label: "Κρήτη", prep: "για", cap: "Το πλοίο φεύγει *για* την Κρήτη.", es: "El rumbo del viaje: sale para…" },
       "pros-rumbo": { lm: "zona", mov: "rumbo", label: "θάλασσα", prep: "προς", cap: "Περπατάω *προς* τη θάλασσα.", es: "Para ese lado, sin decir si llegás." },
+      // las que se arman con un adverbio: sus dibujos van en las fichas (js/preposiciones.js)
+      "kato-apo":    { lm: "superficie", pos: "debajo", label: "τραπέζι", prep: "κάτω από", cap: "Ο σκύλος είναι *κάτω από* το τραπέζι.", es: "Debajo." },
+      "piso-apo":    { lm: "caja", pos: "detras", label: "σπίτι", prep: "πίσω από", cap: "Ο κήπος είναι *πίσω από* το σπίτι.", es: "Detrás." },
+      "brosta-se":   { lm: "caja", pos: "delante", label: "μουσείο", prep: "μπροστά σε", cap: "Σε περιμένω *μπροστά στο* μουσείο.", es: "Delante, cerca." },
+      "dipla-se":    { lm: "caja", pos: "lado", label: "τράπεζα", prep: "δίπλα σε", cap: "Το φαρμακείο είναι *δίπλα στην* τράπεζα.", es: "Al lado." },
+      "pano-apo":    { lm: "superficie", pos: "encima", label: "τραπέζι", prep: "πάνω από", cap: "Το φως είναι *πάνω από* το τραπέζι.", es: "Arriba, sin tocar. Apoyado es πάνω σε." },
+      "anamesa-se":  { lm: "dos", label: "", prep: "ανάμεσα σε", cap: "Το μπάνιο είναι *ανάμεσα στην* κουζίνα και *στο* σαλόνι.", es: "Entre dos cosas." },
       // only for the exercises
       "q-grafeio":  { lm: "caja", label: "γραφείο" },
       "q-patra":    { lm: "punto", mov: "hacia", label: "Πάτρα" },

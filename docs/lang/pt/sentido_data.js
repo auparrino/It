@@ -138,6 +138,6 @@
           ["Discutieron, ella se fue furiosa y temblaron los vidrios.", "b"],
           ["Una vecina quería pedir azúcar y esperó en el pasillo a que la atendieran.", "a"],
           ["El bebé se despertó por el ruido que ella hizo al salir enojada.", "b"]],
-      why: "*Bater à porta* = llamar; *bater a porta* = cerrarla con fuerza." }
+      why: "*Bater à porta* = llamar (en la charla, *bater na porta*); *bater a porta* = cerrarla con fuerza." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

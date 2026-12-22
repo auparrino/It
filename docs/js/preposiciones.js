@@ -92,7 +92,10 @@
     if (!d) return lista();
     var wk = week(), us = usos(d, wk), later = d.usos.length - us.length, fig = "";
     if (root.Mapas && root.MAPAS_DATA) {
-      var ids = Object.keys(root.MAPAS_DATA.scenes).filter(function (k) { return root.MAPAS_DATA.scenes[k].prep === d.p; });
+      // a card can gather several («κάτω από, πίσω από…»): each one with its drawing
+      var ps = d.p.replace(/…/g, "").split(/\s*[,\/]\s*/);
+      var said = d.usos.map(function (u) { return u.t; }).join(" ") + " ";
+      var ids = Object.keys(root.MAPAS_DATA.scenes).filter(function (k) { var sp = root.MAPAS_DATA.scenes[k].prep; return sp && (ps.indexOf(sp) >= 0 || (sp.indexOf(" ") > 0 && ps.length > 1 && said.indexOf(sp) >= 0)); });
       if (ids.length && (root.MAPAS_DATA.week || 1) <= wk) fig = root.Mapas.figure(ids);
     }
     return '<button class="btn ghost" id="prlist">← Todas</button>' +

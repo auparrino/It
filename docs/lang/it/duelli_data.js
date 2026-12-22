@@ -657,7 +657,7 @@
       { s: "Viviamo ___ del sud, vicino a Bari.", a: "nell'Italia", b: "in Italia", cue: "del sud", no: ["Bari"], why: "No es toda Italia: el agregado trae el artículo, *nell'Italia del sud*.", k: 1 },
       { s: "Mio fratello lavora ___ Stati Uniti.", a: "negli", b: "in", cue: "Stati Uniti", why: "Un país en plural conserva el artículo: *negli Stati Uniti*.", k: 1 },
       { s: "Mio padre ha un conto ___ banca di via Roma.", a: "nella", b: "in", cue: "di via Roma", no: ["banca"], why: "Se dice cuál: *nella banca di via Roma*. Sin eso, *in banca*.", k: 1 },
-      { s: "Le valigie sono ___ macchina di Paolo.", a: "nella", b: "in", cue: "di Paolo", no: ["macchina"], why: "Un auto preciso: *nella macchina di Paolo*. Viajar es *in macchina*.", k: 1 },
+      { s: "Le valigie sono ___ macchina rossa di Paolo.", a: "nella", b: "in", cue: "rossa di Paolo", no: ["macchina"], why: "Un auto preciso: *nella macchina rossa di Paolo*. Viajar es *in macchina*.", k: 1 },
       { s: "___ 1492 Colombo arriva in America.", a: "Nel", b: "In", cue: "1492", why: "Los años llevan artículo: *nel 1492*.", k: 1 },
       { s: "Il concerto di stasera è ___ chiesa di San Marco.", a: "nella", b: "in", cue: "di San Marco", no: ["chiesa"], why: "Se dice qué iglesia: *nella chiesa di San Marco*.", k: 1 },
       { s: "Oggi studiamo ___ biblioteca dell'università.", a: "nella", b: "in", cue: "dell'università", no: ["biblioteca"], why: "Se dice cuál: *nella biblioteca dell'università*. Sin eso, *in biblioteca*.", k: 1 }

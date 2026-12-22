@@ -555,6 +555,375 @@
         { s: "Hier sind wir ___ Freunden, du kannst alles sagen.", a: "unter", o: ["unter", "zwischen", "aus"], u: 3, why: "Dentro de un grupo: *unter*. *zwischen* es en medio de dos." },
         { s: "___ den Gästen sind auch drei Lehrer aus Chile.", a: "Unter", o: ["Unter", "Durch", "Über"], u: 3, why: "Forman parte del grupo de invitados: *unter* + dativo." },
         { s: "Kinder ___ sechs Jahren müssen hier nichts bezahlen.", a: "unter", o: ["unter", "über", "um"], u: 2, why: "Menos de seis: *unter*, con edades en dativo (*Jahren*)." }
+      ] },
+
+    /* ------------------------------------------- más de dos casos */
+    { p: "zwischen", week: 14, es: "entre (dos)",
+      idea: "En el medio de dos: dos cosas, dos horas, dos personas.",
+      caso: "Dos casos en el espacio: dativo si está en el medio (wo?), acusativo si va a parar ahí (wohin?). Con tiempo y con personas, dativo. Vale para las dos cosas que une *und*.",
+      junta: [],
+      usos: [
+        { t: "Estar entre dos cosas", con: "muebles, edificios, ciudades: zwischen … und …", cuando: "Cuando algo está en el medio (wo?): dativo.", week: 14,
+          ex: [["Das Sofa steht *zwischen dem* Fenster und der Tür.", "El sillón está entre la ventana y la puerta."], ["Bonn liegt *zwischen* Köln und Koblenz.", "Bonn queda entre Colonia y Coblenza."]] },
+        { t: "Poner entre dos cosas", con: "los mismos lugares, con stellen, legen, setzen", cuando: "Cuando algo va a parar al medio (wohin?): acusativo.", week: 14,
+          ex: [["Ich stelle die Lampe *zwischen das* Bett und den Schrank.", "Pongo la lámpara entre la cama y el placard."], ["Leg das Foto *zwischen die* Bücher!", "¡Poné la foto entre los libros!"]] },
+        { t: "Entre dos momentos", con: "horas, días, años", cuando: "Cuando algo pasa en ese rato: dativo.", week: 14,
+          ex: [["Ich komme *zwischen* acht und neun Uhr.", "Llego entre las ocho y las nueve."], ["*Zwischen* Montag und Mittwoch habe ich keine Zeit.", "Entre el lunes y el miércoles no tengo tiempo."]] },
+        { t: "Entre dos personas o dos ideas", con: "der Unterschied (la diferencia), das Gespräch (la charla)", cuando: "Cuando comparás dos cosas o hablás de lo que hay entre dos: dativo.", week: 20,
+          ex: [["Was ist der Unterschied *zwischen* „seit“ und „vor“?", "¿Cuál es la diferencia entre «seit» y «vor»?"], ["Das bleibt *zwischen* dir und mir.", "Esto queda entre vos y yo."]] }
+      ],
+      verbos: [
+        ["wählen zwischen (+ Dat.)", "elegir entre", "Sie können *zwischen* Fleisch und Fisch wählen."],
+        ["unterscheiden zwischen (+ Dat.)", "distinguir entre", "Er unterscheidet nicht *zwischen* Arbeit und Freizeit."]
+      ],
+      fijas: [["zwischen Tür und Angel", "a las apuradas, de parado"], ["zwischen den Zeilen", "entre líneas"]],
+      ojo: "Nuestro «entre» son dos: en el medio de **dos** es *zwischen*; dentro de un **grupo**, *unter* (*unter Freunden*). Y «de lunes a viernes» no es *zwischen*, es *von Montag bis Freitag*.",
+      q: [
+        { s: "Der Stuhl steht ___ Bett und dem Schrank.", a: "zwischen dem", o: ["zwischen dem", "zwischen das", "zwischen den"], u: 0, why: "Ya está ahí, en el medio (wo?): dativo, *das Bett* → *dem*." },
+        { s: "Stell den Stuhl bitte ___ Bett und den Schrank!", a: "zwischen das", o: ["zwischen das", "zwischen dem", "zwischen der"], u: 1, why: "Va a parar al medio (wohin?): acusativo; *den Schrank* te lo confirma." },
+        { s: "Kannst du ___ drei und vier Uhr kommen?", a: "zwischen", o: ["zwischen", "von", "um"], u: 2, why: "En ese rato, entre las tres y las cuatro: *zwischen … und*. *von* pediría *bis*." },
+        { s: "Ich bin ___ Montag und Mittwoch in Wien.", a: "zwischen", o: ["zwischen", "von", "seit"], u: 2, why: "Con *und* en el medio, *zwischen*; con *bis* sería *von*." },
+        { s: "Was ist der Unterschied ___ „nach“ und „zu“?", a: "zwischen", o: ["zwischen", "unter", "von"], u: 3, why: "La diferencia entre dos cosas: *zwischen*." },
+        { s: "Sag es niemandem, das bleibt ___ dir und mir!", a: "zwischen", o: ["zwischen", "unter", "für"], u: 3, why: "Son dos personas, no un grupo: *zwischen*." }
+      ] },
+
+    { p: "neben", week: 14, es: "al lado de; además de",
+      idea: "Uno al lado del otro, en el espacio o sumado.",
+      caso: "Dos casos en el espacio: dativo si está al lado (wo?), acusativo si va a parar al lado (wohin?). «Además de», siempre dativo.",
+      junta: [],
+      usos: [
+        { t: "Estar al lado de", con: "muebles, edificios, personas", cuando: "Cuando algo está junto a otra cosa (wo?): dativo.", week: 14,
+          ex: [["Der Stuhl steht *neben dem* Schrank.", "La silla está al lado del placard."], ["Im Kino sitze ich immer *neben* dir.", "En el cine siempre me siento al lado tuyo."]] },
+        { t: "Poner o ir al lado de", con: "los mismos lugares, con stellen, legen, setzen", cuando: "Cuando algo va a parar al lado (wohin?): acusativo.", week: 14,
+          ex: [["Stell den Koffer *neben die* Tür!", "¡Poné la valija al lado de la puerta!"], ["Ich lege das Handy *neben das* Bett.", "Dejo el celular al lado de la cama."]] },
+        { t: "Además de", con: "un trabajo, un idioma, una actividad", cuando: "Cuando sumás una cosa a otra: dativo.", week: 20,
+          ex: [["*Neben der* Arbeit lernt sie Deutsch.", "Además de trabajar, estudia alemán."], ["*Neben* Spanisch spricht er auch Italienisch.", "Además de castellano, habla también italiano."]] }
+      ],
+      verbos: [],
+      fijas: [["neben der Spur sein", "estar perdido, no dar una (coloquial)"]],
+      ojo: "«Al lado mío» es *neben mir*, con el pronombre en dativo. Si solo queda cerca, es *in der Nähe von* o, con ciudades, *bei*. Si está pegado a un borde o a una pared, *an*. Y «el de al lado», sin nombrar qué, es *nebenan*.",
+      q: [
+        { s: "Die Lampe steht schon ___ Bett.", a: "neben dem", o: ["neben dem", "neben das", "neben der"], u: 0, why: "Ya está ahí (wo?): dativo, *das Bett* → *dem*." },
+        { s: "Wer sitzt am Tisch ___ dir?", a: "neben", o: ["neben", "zwischen", "gegen"], u: 0, why: "Al lado de una sola persona: *neben* + dativo. *zwischen* necesita dos." },
+        { s: "Stell die Flasche bitte ___ Lampe!", a: "neben die", o: ["neben die", "neben der", "neben den"], u: 1, why: "Va a parar al lado (wohin?): acusativo, *die Lampe* → *die*." },
+        { s: "Ich lege den Schlüssel immer ___ Telefon.", a: "neben das", o: ["neben das", "neben dem", "neben den"], u: 1, why: "Lo ponés ahí (wohin?): *legen* con acusativo, *das Telefon*." },
+        { s: "___ der Arbeit macht Eva noch einen Deutschkurs.", a: "Neben", o: ["Neben", "Zwischen", "Gegen"], u: 2, why: "Una cosa sumada a otra: *neben* + dativo, además de." },
+        { s: "___ Deutsch spricht Paul auch Spanisch und Italienisch.", a: "Neben", o: ["Neben", "Zwischen", "Ohne"], u: 2, why: "*auch* suma: además de alemán → *neben*." }
+      ] },
+
+    { p: "hinter", week: 14, es: "detrás de, atrás de",
+      idea: "Del lado de atrás: de una cosa, de una persona, o algo que ya dejaste atrás.",
+      caso: "Dos casos en el espacio: dativo si está atrás (wo?), acusativo si va a parar atrás (wohin?). En sentido figurado, casi siempre dativo.",
+      junta: [],
+      usos: [
+        { t: "Estar detrás de", con: "casas, puertas, muebles, personas", cuando: "Cuando algo está del lado de atrás (wo?): dativo.", week: 14,
+          ex: [["Der Garten ist *hinter dem* Haus.", "El jardín está detrás de la casa."], ["Im Bus sitzt Anna *hinter* mir.", "En el colectivo, Anna está sentada atrás mío."]] },
+        { t: "Ir o poner detrás de", con: "los mismos lugares, con stellen, legen, laufen", cuando: "Cuando algo va a parar atrás (wohin?): acusativo.", week: 14,
+          ex: [["Stell die Kartons *hinter die* Tür!", "¡Poné las cajas detrás de la puerta!"], ["Die Katze läuft *hinter das* Sofa.", "La gata se mete detrás del sillón."]] },
+        { t: "Ya pasó, o te apoyan", con: "etwas hinter sich haben (ya haberlo pasado), hinter jemandem stehen (apoyar a alguien)", cuando: "Cuando dejaste atrás algo difícil, o alguien te respalda: dativo.", week: 20,
+          ex: [["Den Umzug haben wir *hinter* uns.", "La mudanza ya la dejamos atrás."], ["Meine Familie steht *hinter* mir.", "Mi familia me apoya."]] }
+      ],
+      verbos: [
+        ["stehen hinter (+ Dat.)", "apoyar a", "Der Chef steht *hinter* seinen Leuten."],
+        ["stecken hinter (+ Dat.)", "estar detrás de, ser la causa", "Was steckt *hinter* dieser Idee?"]
+      ],
+      fijas: [["hinter den Kulissen", "entre bambalinas"], ["hinter meinem Rücken", "a mis espaldas"]],
+      ojo: "«Atrás», solo, sin decir de qué, es *hinten*: *Ich sitze hinten*. *hinter* siempre va con algo: *hinter dem Haus*. En el tiempo, «después de» no es *hinter*, es *nach*.",
+      q: [
+        { s: "Der Park ist direkt ___ Bahnhof.", a: "hinter dem", o: ["hinter dem", "hinter den", "hinter die"], u: 0, why: "Queda ahí (wo?): dativo, *der Bahnhof* → *dem*." },
+        { s: "Das Kind steht ___ Tür und wartet.", a: "hinter der", o: ["hinter der", "hinter die", "hinter dem"], u: 0, why: "Está ahí parado (wo?): dativo, *die Tür* → *der*." },
+        { s: "Leg die Tasche bitte ___ Stuhl!", a: "hinter den", o: ["hinter den", "hinter dem", "hinter das"], u: 1, why: "La ponés ahí (wohin?): acusativo, *der Stuhl* → *den*." },
+        { s: "Ich stelle den Koffer ___ Sofa, dann sieht ihn niemand.", a: "hinter das", o: ["hinter das", "hinter dem", "hinter den"], u: 1, why: "*stellen* lo lleva hasta ahí: acusativo, *das Sofa*." },
+        { s: "Die Reise war lang, aber jetzt haben wir sie ___ uns.", a: "hinter", o: ["hinter", "vor", "neben"], u: 2, why: "Ya pasó: *etwas hinter sich haben*. *vor uns* sería lo que falta." },
+        { s: "Meine Eltern helfen mir immer, sie stehen ___ mir.", a: "hinter", o: ["hinter", "gegen", "unter"], u: 2, why: "Te respaldan: *hinter jemandem stehen*, con dativo." }
+      ] },
+
+    /* -------------------------------------- más con acusativo */
+    { p: "gegen", week: 20, es: "contra, en contra de; a eso de (hora)",
+      idea: "De frente contra algo: una pared, un plan, un dolor… o una hora a la que te vas acercando.",
+      caso: "Siempre acusativo.",
+      junta: [],
+      usos: [
+        { t: "En contra de", con: "planes, leyes, personas, equipos", cuando: "Cuando no estás de acuerdo o jugás contra alguien. Lo contrario es für.", week: 20,
+          ex: [["Ich bin *gegen* den Plan.", "Estoy en contra del plan."], ["Argentinien spielt heute *gegen* Brasilien.", "Argentina juega hoy contra Brasil."]] },
+        { t: "Chocar contra", con: "un árbol, la pared, la puerta", cuando: "Cuando algo se mueve y da de lleno.", week: 20,
+          ex: [["Das Auto ist *gegen* einen Baum gefahren.", "El auto chocó contra un árbol."], ["Er läuft *gegen* die Tür.", "Se lleva por delante la puerta."]] },
+        { t: "Para un malestar", con: "Kopfschmerzen, Fieber, Husten (tos), con Tablette o helfen", cuando: "Cuando un remedio combate algo. En castellano decimos «para».", week: 20,
+          ex: [["Haben Sie etwas *gegen* Kopfschmerzen?", "¿Tiene algo para el dolor de cabeza?"], ["Diese Tablette hilft *gegen* Fieber.", "Esta pastilla es buena para la fiebre."]] },
+        { t: "A eso de", con: "horas y momentos del día: gegen acht, gegen Mittag", cuando: "Cuando la hora es aproximada. Sin artículo.", week: 20,
+          ex: [["Ich komme *gegen* acht.", "Llego a eso de las ocho."], ["*Gegen* Mittag wird es warm.", "Hacia el mediodía empieza a hacer calor."]] }
+      ],
+      verbos: [
+        ["sein gegen", "estar en contra de", "Sie ist *gegen* das neue Gesetz."],
+        ["etwas haben gegen", "tener algo en contra de", "Hast du etwas *gegen* meinen Bruder?"],
+        ["protestieren gegen", "protestar contra", "Viele protestieren *gegen* die Regierung."],
+        ["kämpfen gegen", "luchar contra", "Sie kämpfen *gegen* den Klimawandel."],
+        ["verstoßen gegen", "violar, infringir", "Das verstößt *gegen* die Regeln."]
+      ],
+      fijas: [["gegen Ende", "hacia el final"], ["gegen meinen Willen", "contra mi voluntad"]],
+      ojo: "Un remedio «para» la fiebre no es *für*, es *gegen*: combate la fiebre. *gegen acht* es aproximado; en punto es *um acht*. Y algo colgado o apoyado en la pared está *an der Wand*: *gegen* es dar contra ella.",
+      q: [
+        { s: "Bist du für den Plan oder ___ ihn?", a: "gegen", o: ["gegen", "ohne", "um"], u: 0, why: "Lo contrario de *für*: *gegen* + acusativo, *ihn*." },
+        { s: "Am Sonntag spielt Deutschland ___ Italien.", a: "gegen", o: ["gegen", "für", "um"], u: 0, why: "Un equipo contra el otro: *gegen*." },
+        { s: "Mein Vater ist mit dem Auto ___ Baum gefahren.", a: "gegen einen", o: ["gegen einen", "gegen einem", "gegen ein"], u: 1, why: "*gegen* pide siempre acusativo; *der Baum* → *einen*." },
+        { s: "Ich brauche eine Tablette ___ Kopfschmerzen.", a: "gegen", o: ["gegen", "um", "zu"], u: 2, why: "La pastilla combate el dolor: *gegen*." },
+        { s: "Ich komme nicht pünktlich um acht, sondern ___ acht.", a: "gegen", o: ["gegen", "am", "seit"], u: 3, why: "No es en punto sino a eso de las ocho: *gegen acht*." },
+        { s: "Viele Leute protestieren ___ die hohen Mieten.", a: "gegen", o: ["gegen", "ohne", "an"], u: 0, why: "*protestieren gegen* + acusativo: están en contra." }
+      ] },
+
+    { p: "ohne", week: 20, es: "sin",
+      idea: "Lo que falta: una cosa, una persona o una acción.",
+      caso: "Siempre acusativo: *ohne meinen Bruder, ohne dich*.",
+      junta: [],
+      usos: [
+        { t: "Sin algo, en general", con: "Zucker, Geld, Zeit, Ausweis", cuando: "Cuando falta algo y no importa cuál. Casi siempre sin artículo.", week: 20,
+          ex: [["Kaffee *ohne* Zucker, bitte!", "¡Café sin azúcar, por favor!"], ["*Ohne* Ausweis geht es leider nicht.", "Sin documento, lamentablemente, no se puede."]] },
+        { t: "Sin alguien o algo concreto", con: "pronombres, mein, dein, der", cuando: "Cuando sabés quién o qué falta: acusativo.", week: 20,
+          ex: [["Wir fahren nicht *ohne* dich.", "No nos vamos sin vos."], ["Er geht nie *ohne seinen* Hund aus dem Haus.", "Nunca sale de casa sin su perro."]] },
+        { t: "Sin hacer algo", con: "ohne … zu + infinitivo; con otro sujeto, ohne dass", cuando: "Cuando falta una acción. El infinitivo con *zu* va al final.", week: 34,
+          ex: [["Er ist gegangen, *ohne* ein Wort zu sagen.", "Se fue sin decir una palabra."], ["Sie ist gekommen, *ohne* dass ich sie eingeladen habe.", "Vino sin que yo la invitara."]] }
+      ],
+      verbos: [],
+      fijas: [["ohne Zweifel", "sin duda"], ["ohne Weiteres", "sin problema, así nomás"], ["nicht ohne Grund", "por algo es"]],
+      ojo: "Después de *ohne* no va *kein*: «sin plata» es *ohne Geld*. «Sin mí» es *ohne mich*, acusativo, aunque «conmigo» sea *mit mir*. Y «sin hablar» no es *ohne sprechen*: es *ohne zu sprechen*.",
+      q: [
+        { s: "Ich mag keinen Zucker. Einen Tee ___ Zucker, bitte!", a: "ohne", o: ["ohne", "mit", "gegen"], u: 0, why: "No le gusta el azúcar, así que lo pide sin: *ohne Zucker*." },
+        { s: "___ Geld kann man leider nichts kaufen.", a: "Ohne", o: ["Ohne", "Mit", "Für"], u: 0, why: "Si no se puede comprar nada, es que falta la plata: *ohne Geld*." },
+        { s: "Ich bin allein: Meine Freunde sind ___ mich ins Kino gegangen.", a: "ohne", o: ["ohne", "mit", "um"], u: 1, why: "Se fueron y vos quedaste solo: *ohne* + acusativo, *mich*." },
+        { s: "Meine Oma reist nie ohne ___ Koffer.", a: "ihren", o: ["ihren", "ihrem", "ihr"], u: 1, why: "*ohne* pide acusativo; *der Koffer* → *ihren*." },
+        { s: "Lukas war sauer und ist gegangen, ___ ein Wort zu sagen.", a: "ohne", o: ["ohne", "für", "gegen"], u: 2, why: "Falta la acción: *ohne … zu* + infinitivo, sin decir." },
+        { s: "Man kann hier gut essen, ___ viel Geld zu bezahlen.", a: "ohne", o: ["ohne", "für", "mit"], u: 2, why: "Con *zu bezahlen* al final, «sin pagar»: *ohne … zu*." }
+      ] },
+
+    { p: "bis", week: 1, es: "hasta",
+      idea: "El límite: hasta ahí llega algo, en el tiempo o en el camino.",
+      caso: "Acusativo, pero casi siempre va sin artículo y no se nota. Si hace falta el artículo, se suma *zu* y manda el dativo: *bis zum, bis zur*.",
+      junta: [],
+      usos: [
+        { t: "Hasta un momento, y para despedirte", con: "horas, días, meses, años; morgen, bald, jetzt", cuando: "Cuando decís cuándo termina algo o cuándo se vuelven a ver. Sin artículo.", week: 1,
+          ex: [["Tschüss, *bis* morgen!", "¡Chau, hasta mañana!"], ["Das Büro ist *bis* Freitag geschlossen.", "La oficina está cerrada hasta el viernes."]] },
+        { t: "De tal hora a tal hora", con: "von … bis, con horas, días, años", cuando: "Cuando decís cuándo empieza y cuándo termina.", week: 8,
+          ex: [["Ich arbeite von neun *bis* fünf.", "Trabajo de nueve a cinco."], ["Wir sind von Montag *bis* Mittwoch in Rom.", "Estamos en Roma de lunes a miércoles."]] },
+        { t: "Hasta un lugar o una fecha con artículo", con: "bis zum (der, das), bis zur (die)", cuando: "Cuando el límite lleva artículo.", week: 20,
+          ex: [["Gehen Sie *bis zur* Ampel!", "¡Siga hasta el semáforo!"], ["Ich bleibe *bis zum* 1. Mai.", "Me quedo hasta el 1.º de mayo."]] },
+        { t: "Hasta una ciudad", con: "ciudades y países sin artículo", cuando: "Cuando el viaje llega hasta ahí.", week: 20,
+          ex: [["Der Zug fährt nur *bis* Köln.", "El tren va solo hasta Colonia."], ["*Bis* Berlin sind es noch zwei Stunden.", "Hasta Berlín faltan dos horas."]] },
+        { t: "Hasta que", con: "una oración, con el verbo al final", cuando: "Cuando el límite es algo que tiene que pasar.", week: 28,
+          ex: [["Warte hier, *bis* ich zurückkomme!", "¡Esperá acá hasta que vuelva!"], ["Wir bleiben, *bis* der Regen aufhört.", "Nos quedamos hasta que pare la lluvia."]] }
+      ],
+      verbos: [],
+      fijas: [["Bis bald!", "¡Hasta pronto!"], ["Bis gleich!", "¡Nos vemos en un ratito!"], ["Bis später!", "¡Hasta luego!"], ["bis jetzt", "hasta ahora, por el momento"], ["bis auf + Akk.", "salvo, excepto"]],
+      ojo: "«Hasta» en el sentido de «incluso» no es *bis*, es *sogar*: *Sogar Oma tanzt*. Y «no llega hasta el lunes» es *Er kommt erst am Montag*, sin *bis*.",
+      q: [
+        { s: "Tschüss, Anna, ___ morgen!", a: "bis", o: ["bis", "um", "am"], u: 0, why: "Hasta que se vean de nuevo: *bis morgen*." },
+        { s: "Der Kurs ist von neun ___ elf Uhr.", a: "bis", o: ["bis", "um", "am"], u: 1, why: "*von* abre y *bis* cierra: de nueve a once." },
+        { s: "Gehen Sie geradeaus ___ Haltestelle!", a: "bis zur", o: ["bis zur", "bis zum", "bis die"], u: 2, why: "Con artículo se suma *zu*, en dativo: *die Haltestelle* → *bis zur*." },
+        { s: "Wir bleiben ___ 3. Mai in Wien.", a: "bis zum", o: ["bis zum", "bis zur", "bis den"], u: 2, why: "Una fecha lleva artículo, *der 3. Mai* → *bis zum*." },
+        { s: "Dieser Zug fährt nur ___ Hamburg. Dort müssen wir umsteigen.", a: "bis", o: ["bis", "aus", "seit"], u: 3, why: "El tren termina ahí: *bis Hamburg*, sin artículo." },
+        { s: "Bleib bitte im Bett, ___ das Fieber weg ist!", a: "bis", o: ["bis", "um", "gegen"], u: 4, why: "Hasta que pase algo, con el verbo al final: *bis*." }
+      ] },
+
+    /* ------------------------------------------ más con dativo */
+    { p: "ab", week: 20, es: "a partir de, desde",
+      idea: "Un punto de arranque: de ahí en adelante.",
+      caso: "Dativo: *ab dem 1. Mai*. Casi siempre va sin artículo, y entonces el caso no se ve.",
+      junta: [],
+      usos: [
+        { t: "A partir de un momento", con: "días, horas, fechas; morgen, heute, jetzt", cuando: "Cuando algo empieza ahora o más adelante.", week: 20,
+          ex: [["*Ab* Montag arbeite ich hier.", "A partir del lunes trabajo acá."], ["*Ab* acht Uhr gibt es Frühstück.", "Desde las ocho hay desayuno."]] },
+        { t: "A partir de una edad o un precio", con: "números: Jahre, Euro, Personen", cuando: "Cuando ese número es el mínimo.", week: 20,
+          ex: [["Der Film ist *ab* zwölf Jahren.", "La película es para mayores de doce."], ["Zimmer gibt es schon *ab* vierzig Euro.", "Hay habitaciones ya desde cuarenta euros."]] },
+        { t: "Saliendo de un lugar", con: "ciudades, estaciones, aeropuertos, con trenes y vuelos", cuando: "Cuando el viaje empieza ahí. Sin artículo.", week: 20,
+          ex: [["Der Zug fährt *ab* Köln.", "El tren sale de Colonia."], ["*Ab* Frankfurt fliegen wir direkt.", "Desde Fráncfort volamos directo."]] }
+      ],
+      verbos: [],
+      fijas: [["ab und zu", "de vez en cuando"], ["ab sofort", "desde ya, con efecto inmediato"], ["ab jetzt", "de ahora en más"]],
+      ojo: "Nuestro «desde» son tres: si todavía no empezó, *ab Montag*; si ya empezó y sigue, *seit Montag*; si decís también hasta cuándo, *von Montag bis Freitag*. El *ab* de *abfahren* o *abholen* es un prefijo: ese va al final.",
+      q: [
+        { s: "___ morgen stehe ich früh auf!", a: "Ab", o: ["Ab", "Seit", "Vor"], u: 0, why: "Todavía no empezó: a partir de mañana, *ab*. *seit* mira para atrás." },
+        { s: "Heute ist das Café noch geschlossen, aber ___ Montag ist es wieder offen.", a: "ab", o: ["ab", "seit", "vor"], u: 0, why: "Empieza el lunes que viene y sigue: *ab Montag*." },
+        { s: "Der Film ist ___ sechzehn Jahren. Meine Tochter ist zwölf, sie darf ihn nicht sehen.", a: "ab", o: ["ab", "unter", "vor"], u: 1, why: "Dieciséis es la edad mínima: *ab sechzehn Jahren*." },
+        { s: "Hier gibt es schon Zimmer ___ dreißig Euro, die großen kosten mehr.", a: "ab", o: ["ab", "seit", "aus"], u: 1, why: "Treinta es el precio mínimo: *ab dreißig Euro*." },
+        { s: "Wir fahren mit dem Bus nach Frankfurt, und ___ Frankfurt fliegen wir nach Buenos Aires.", a: "ab", o: ["ab", "bis", "nach"], u: 2, why: "El vuelo sale de ahí: *ab Frankfurt*." },
+        { s: "Unser Zug fährt um acht ___ Berlin, wir steigen also dort ein.", a: "ab", o: ["ab", "seit", "unter"], u: 2, why: "Berlín es el punto de salida: *ab Berlin*." }
+      ] },
+
+    { p: "gegenüber", week: 20, es: "enfrente de; hacia, con (el trato); en comparación con",
+      idea: "Cara a cara: dos lugares, dos personas o dos cosas que comparás.",
+      caso: "Siempre dativo. Con un sustantivo va adelante o atrás; con un pronombre, siempre atrás: *mir gegenüber*.",
+      junta: [],
+      usos: [
+        { t: "Enfrente de un lugar", con: "la estación, el correo, el banco, la iglesia", cuando: "Cuando dos lugares se miran, con la calle o algo en el medio.", week: 20,
+          ex: [["Die Post ist *gegenüber dem* Bahnhof.", "El correo está enfrente de la estación."], ["Wir wohnen *gegenüber der* Apotheke.", "Vivimos enfrente de la farmacia."]] },
+        { t: "Enfrente de una persona", con: "pronombres en dativo: mir, dir, ihm, ihr…", cuando: "Cuando alguien está cara a cara con otro. El pronombre va adelante.", week: 20,
+          ex: [["Sie sitzt mir *gegenüber*.", "Está sentada enfrente mío."], ["Im Zug sitzt ihm eine Frau *gegenüber*.", "En el tren hay una mujer sentada enfrente de él."]] },
+        { t: "Cómo tratás a alguien", con: "höflich, ehrlich, fair + una persona", cuando: "Cuando decís cómo es alguien con otro.", week: 25,
+          ex: [["Er ist mir *gegenüber* immer höflich.", "Conmigo siempre es amable."], ["Den Gästen *gegenüber* war sie sehr freundlich.", "Con los invitados fue muy simpática."]] },
+        { t: "En comparación con", con: "el año pasado, el mes pasado, otros países", cuando: "Cuando comparás números. Típico de los diarios.", week: 33,
+          ex: [["*Gegenüber dem* letzten Jahr sind die Preise gestiegen.", "En comparación con el año pasado, los precios subieron."], ["Die Miete ist *gegenüber dem* letzten Monat gleich geblieben.", "El alquiler quedó igual que el mes pasado."]] }
+      ],
+      verbos: [],
+      fijas: [["das Haus gegenüber", "la casa de enfrente"], ["schräg gegenüber", "en diagonal, casi enfrente"]],
+      ojo: "Con pronombre no va adelante: «gegenüber mir» está mal, es *mir gegenüber*. «Delante de» es *vor*: el auto *vor dem Haus* está de este lado de la calle; el café *gegenüber dem Haus*, del otro.",
+      q: [
+        { s: "Die Bank ist direkt gegenüber ___ Bahnhof.", a: "dem", o: ["dem", "den", "der"], u: 0, why: "*gegenüber* pide dativo; *der Bahnhof* → *dem*." },
+        { s: "Geh nur über die Straße: Das Hotel ist ___ der Post.", a: "gegenüber", o: ["gegenüber", "zwischen", "aus"], u: 0, why: "Del otro lado de la calle: enfrente, *gegenüber*. *zwischen* necesita dos." },
+        { s: "Im Restaurant sitzt mein Chef ___ gegenüber.", a: "mir", o: ["mir", "mich", "ich"], u: 1, why: "El pronombre va adelante y en dativo: *mir gegenüber*." },
+        { s: "Paul sitzt am Fenster und Anna sitzt ___ gegenüber.", a: "ihm", o: ["ihm", "ihn", "er"], u: 1, why: "Enfrente de él: dativo, *ihm gegenüber*." },
+        { s: "Alle mögen Lukas: Er ist den Kollegen ___ immer höflich.", a: "gegenüber", o: ["gegenüber", "zwischen", "gegen"], u: 2, why: "Cómo trata a los compañeros: dativo + *gegenüber*, detrás." },
+        { s: "___ dem letzten Jahr ist Brot zehn Prozent teurer.", a: "Gegenüber", o: ["Gegenüber", "Zwischen", "Unter"], u: 3, why: "Comparás los precios de dos años: *gegenüber* + dativo." }
+      ] },
+
+    /* ------------------------------------------------ con genitivo */
+    { p: "wegen", week: 26, es: "por, a causa de, por lo de",
+      idea: "La causa: algo pasó, y por eso pasa otra cosa.",
+      caso: "Genitivo, sobre todo por escrito: *wegen des Regens*. Hablando también se oye el dativo: *wegen dem Regen*.",
+      junta: [],
+      usos: [
+        { t: "A causa de", con: "el tiempo, una huelga, una demora, un trabajo", cuando: "Cuando un hecho explica lo que pasa.", week: 26,
+          ex: [["*Wegen des* Streiks fällt der Zug aus.", "Por la huelga se cancela el tren."], ["*Wegen der* Kinder bleiben wir heute zu Hause.", "Por los chicos hoy nos quedamos en casa."]] },
+        { t: "Por lo de", con: "un aviso, una factura, un turno, con anrufen, schreiben, kommen", cuando: "Cuando decís por qué tema llamás o escribís.", week: 26,
+          ex: [["Ich rufe *wegen der* Wohnung an.", "Llamo por lo del departamento."], ["Ich komme *wegen der* Anzeige.", "Vengo por el aviso."]] },
+        { t: "Por mi culpa, por vos", con: "formas especiales: meinetwegen, deinetwegen, seinetwegen, ihretwegen", cuando: "Cuando la causa es una persona. Hablando se oye también *wegen mir, wegen dir*.", week: 26,
+          ex: [["*Deinetwegen* sind wir zu spät!", "¡Por tu culpa llegamos tarde!"], ["Er ist nur *ihretwegen* nach Wien gezogen.", "Se mudó a Viena solo por ella."]] }
+      ],
+      verbos: [
+        ["sich streiten wegen", "pelearse por", "Sie streiten sich *wegen* des Geldes."],
+        ["sich Sorgen machen wegen", "preocuparse por", "Mach dir *wegen* der Prüfung keine Sorgen!"]
+      ],
+      fijas: [["meinetwegen", "por mí, está bien"], ["Von wegen!", "¡qué va!, ¡ni ahí!"], ["wegen Krankheit geschlossen", "cerrado por enfermedad (cartel)"]],
+      ojo: "*wegen* va con un sustantivo; con un verbo es *weil*: *wegen des Regens*, pero *weil es regnet*. Nuestro «por» de agradecer es *für* (*Danke für den Brief*) y el del camino, *durch* (*durch den Park*).",
+      q: [
+        { s: "Der Zug fällt heute ___ des Streiks aus.", a: "wegen", o: ["wegen", "trotz", "statt"], u: 0, why: "La huelga es la causa: *wegen*." },
+        { s: "___ der Verspätung haben wir den Anschluss verpasst.", a: "Wegen", o: ["Wegen", "Trotz", "Ohne"], u: 0, why: "Perdieron la combinación por la demora: *wegen*." },
+        { s: "___ es regnet, bleiben wir zu Hause.", a: "Weil", o: ["Weil", "Wegen", "Trotz"], u: 0, why: "Hay un verbo (*regnet*): *weil*. *wegen* solo va con un sustantivo." },
+        { s: "Guten Tag, ich rufe ___ der Anzeige an. Ist die Wohnung noch frei?", a: "wegen", o: ["wegen", "trotz", "während"], u: 1, why: "El tema por el que llama: *wegen der Anzeige*." },
+        { s: "Ich schreibe Ihnen ___ der Miete: Sie ist zu hoch.", a: "wegen", o: ["wegen", "trotz", "statt"], u: 1, why: "Por lo del alquiler, el motivo de la carta: *wegen*." },
+        { s: "Entschuldigt bitte! Ich habe zu lange geschlafen. ___ sind wir jetzt zu spät.", a: "Meinetwegen", o: ["Meinetwegen", "Deinetwegen", "Seinetwegen"], u: 2, why: "La culpa es de quien habla (*ich*): *meinetwegen*." }
+      ] },
+
+    { p: "trotz", week: 26, es: "a pesar de",
+      idea: "Había un obstáculo y no alcanzó: pasó igual.",
+      caso: "Genitivo, sobre todo por escrito: *trotz des Regens*. Hablando también se oye el dativo: *trotz dem Regen*.",
+      junta: [],
+      usos: [
+        { t: "A pesar de lo que pasa afuera", con: "el tiempo, una huelga, un precio alto", cuando: "Cuando algo de afuera no te frena.", week: 26,
+          ex: [["*Trotz des* Regens gehen wir spazieren.", "A pesar de la lluvia salimos a caminar."], ["*Trotz der* hohen Miete bleibt sie hier wohnen.", "A pesar del alquiler alto, se queda a vivir acá."]] },
+        { t: "A pesar de lo que le pasa a uno", con: "el miedo, una enfermedad, la edad, un problema", cuando: "Cuando alguien puede más que lo suyo.", week: 26,
+          ex: [["*Trotz ihrer* Angst ist sie geflogen.", "A pesar del miedo, viajó en avión."], ["*Trotz seiner* Probleme ist er immer freundlich.", "A pesar de sus problemas, siempre es amable."]] },
+        { t: "Sin artículo", con: "Regen, Fieber, Verspätung, Verbot (prohibición)", cuando: "Cuando nombrás el obstáculo en general.", week: 26,
+          ex: [["*Trotz* Fieber ist er zur Arbeit gegangen.", "Fue al trabajo con fiebre y todo."], ["*Trotz* Verspätung haben wir den Anschluss bekommen.", "A pesar de la demora, alcanzamos la combinación."]] }
+      ],
+      verbos: [],
+      fijas: [["trotz allem", "a pesar de todo"], ["trotzdem", "igual, aun así (solo, sin sustantivo)"]],
+      ojo: "Son tres para lo mismo: *trotz* + sustantivo (*trotz des Regens*), *obwohl* + oración (*obwohl es regnet*) y *trotzdem* solo (*Es regnet. Trotzdem gehen wir*).",
+      q: [
+        { s: "Wir sind ___ des Regens ans Meer gefahren, denn das Hotel war schon bezahlt.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 0, why: "La lluvia estaba en contra y fueron igual: *trotz*." },
+        { s: "___ des Streiks ist unser Zug heute pünktlich gefahren.", a: "Trotz", o: ["Trotz", "Wegen", "Statt"], u: 0, why: "Con huelga uno espera que no salga, y salió: *trotz*." },
+        { s: "Sie hat Angst vor Hunden, aber ___ ihrer Angst spielt sie mit unserem Hund.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 1, why: "*aber* avisa que pudo más que el miedo: *trotz*." },
+        { s: "___ seiner Krankheit arbeitet Opa jeden Tag im Garten.", a: "Trotz", o: ["Trotz", "Wegen", "Statt"], u: 1, why: "La enfermedad no lo frena: *trotz*." },
+        { s: "Anna ist ___ Fieber ins Büro gegangen. Ich finde das nicht gut.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 2, why: "La fiebre era un motivo para no ir, y fue igual: *trotz Fieber*." },
+        { s: "Das Kind hat ___ Verbot Fußball in der Wohnung gespielt.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 2, why: "Estaba prohibido y lo hizo igual: *trotz Verbot*." }
+      ] },
+
+    { p: "während", week: 26, es: "durante; mientras",
+      idea: "Al mismo tiempo: una cosa pasa adentro del tiempo de otra.",
+      caso: "Genitivo, sobre todo por escrito: *während des Fluges*. Hablando también se oye el dativo: *während dem Flug*. Con una oración no hay caso: el verbo va al final.",
+      junta: [],
+      usos: [
+        { t: "Durante un hecho", con: "un vuelo, un viaje, una pausa, una clase", cuando: "Cuando algo pasa mientras dura otra cosa.", week: 26,
+          ex: [["*Während des* Fluges habe ich geschlafen.", "Durante el vuelo dormí."], ["*Während der* Pause trinken wir Kaffee.", "Durante la pausa tomamos café."]] },
+        { t: "Durante un período", con: "las vacaciones, la semana, la guerra, el verano", cuando: "Cuando el período tiene nombre y artículo.", week: 26,
+          ex: [["*Während der* Ferien ist das Büro geschlossen.", "Durante las vacaciones la oficina está cerrada."], ["*Während des* Krieges lebte sie in der Schweiz.", "Durante la guerra vivió en Suiza."]] },
+        { t: "Mientras", con: "una oración, con el verbo al final", cuando: "Cuando hay dos acciones a la vez.", week: 28,
+          ex: [["*Während* ich koche, hört er Radio.", "Mientras yo cocino, él escucha la radio."], ["Das Telefon klingelte, *während* wir aßen.", "Sonó el teléfono mientras comíamos."]] },
+        { t: "Mientras que", con: "una oración que contrasta con la otra", cuando: "Cuando ponés dos cosas una frente a la otra.", week: 42,
+          ex: [["Paul ist sehr ruhig, *während* sein Bruder viel redet.", "Paul es muy tranquilo, mientras que su hermano habla mucho."], ["Die Mieten steigen, *während* die Löhne gleich bleiben.", "Los alquileres suben, mientras que los sueldos quedan igual."]] }
+      ],
+      verbos: [],
+      fijas: [["währenddessen", "mientras tanto (solo)"]],
+      ojo: "Si decís cuánto duró, no va: «durante dos horas» es *zwei Stunden* o *zwei Stunden lang*. *während* pide un hecho o un período con nombre: *während der Reise*. En la charla, «mientras cocino» es también *beim Kochen*.",
+      q: [
+        { s: "Bitte telefonieren Sie nicht ___ der Fahrt!", a: "während", o: ["während", "zwischen", "statt"], u: 0, why: "Mientras dura el viaje: *während der Fahrt*." },
+        { s: "___ des Fluges hat das Baby die ganze Zeit geschlafen.", a: "Während", o: ["Während", "Zwischen", "Statt"], u: 0, why: "El vuelo es lo que dura, y el bebé dormía al mismo tiempo: *während*." },
+        { s: "___ der Ferien arbeitet Lukas in einem Café.", a: "Während", o: ["Während", "Zwischen", "Um"], u: 1, why: "Un período con nombre y artículo: *während*." },
+        { s: "Du kannst einkaufen, ___ ich die Küche putze.", a: "während", o: ["während", "trotz", "um"], u: 2, why: "Dos acciones a la vez, con el verbo al final: *während*, mientras." },
+        { s: "___ Anna kocht, lesen die Kinder in der Küche.", a: "Während", o: ["Während", "Wegen", "Statt"], u: 2, why: "Hay un verbo conjugado (*kocht*): *während* sirve también de «mientras»." },
+        { s: "Eva verdient sehr gut, ___ ihr Bruder kaum Geld hat.", a: "während", o: ["während", "trotz", "wegen"], u: 3, why: "Contrasta a los dos hermanos, con el verbo al final: *während*, mientras que." }
+      ] },
+
+    { p: "statt", week: 34, es: "en lugar de, en vez de",
+      idea: "Una cosa ocupa el lugar de otra. *anstatt* es lo mismo, un poco más formal.",
+      caso: "Genitivo, sobre todo por escrito: *statt des Autos*. Hablando también se oye el dativo: *statt dem Auto*. Sin artículo no se nota.",
+      junta: [],
+      usos: [
+        { t: "En vez de hacer algo", con: "statt … zu + infinitivo", cuando: "Cuando la misma persona hace otra cosa.", week: 34,
+          ex: [["*Statt* zu lernen, spielt er am Computer.", "En vez de estudiar, juega en la computadora."], ["Sie hat geschrieben, *statt* anzurufen.", "Escribió en lugar de llamar."]] },
+        { t: "Una cosa por otra, sin artículo", con: "comidas, bebidas, nombres, materiales", cuando: "Cuando elegís una cosa en general y no la otra.", week: 41,
+          ex: [["Heute trinke ich Tee *statt* Kaffee.", "Hoy tomo té en vez de café."], ["Es gab Fisch *statt* Fleisch.", "Hubo pescado en lugar de carne."]] },
+        { t: "En lugar de algo concreto", con: "un sustantivo con ein, der, mein", cuando: "Cuando el sustantivo lleva artículo: genitivo.", week: 41,
+          ex: [["*Statt einer* Mail hat er einen Brief geschickt.", "En lugar de un mail mandó una carta."], ["*Statt des* Autos nehmen wir den Zug.", "En vez del auto tomamos el tren."]] },
+        { t: "En vez de que otro lo haga", con: "statt dass + una oración, con el verbo al final", cuando: "Cuando cambia el sujeto.", week: 41,
+          ex: [["*Statt* dass er mir hilft, muss ich ihm helfen.", "En vez de que él me ayude, lo tengo que ayudar yo."], ["*Statt* dass die Chefs sparen, sparen die Angestellten.", "En vez de que ahorren los jefes, ahorran los empleados."]] }
+      ],
+      verbos: [],
+      fijas: [["stattdessen", "en cambio, en su lugar (solo)"]],
+      ojo: "«En tu lugar», si fueras vos, es *an deiner Stelle*, no *statt*. Y si no nombrás lo reemplazado, va *stattdessen*: *Er lernt nicht. Stattdessen spielt er*. No confundir con *stattfinden*, tener lugar.",
+      q: [
+        { s: "Er sitzt die ganze Nacht am Computer, ___ zu schlafen.", a: "statt", o: ["statt", "trotz", "wegen"], u: 0, why: "Hace una cosa en vez de la otra: *statt … zu*." },
+        { s: "___ mit mir zu sprechen, hat sie eine Mail geschickt.", a: "Statt", o: ["Statt", "Trotz", "Während"], u: 0, why: "Con *zu sprechen* al final, «en vez de hablar»: *statt … zu*." },
+        { s: "Abends trinke ich Tee ___ Kaffee, dann schlafe ich besser.", a: "statt", o: ["statt", "trotz", "wegen"], u: 1, why: "El té ocupa el lugar del café: *statt*." },
+        { s: "___ eines Briefes hat das Amt eine Mail geschickt.", a: "Statt", o: ["Statt", "Während", "Innerhalb"], u: 2, why: "El mail llegó en lugar de la carta: *statt*." },
+        { s: "Nimm doch das Fahrrad ___ des Autos, das ist gesund!", a: "statt", o: ["statt", "trotz", "während"], u: 2, why: "Una cosa en lugar de la otra: *statt des Autos*." },
+        { s: "___ dass mein Bruder kocht, muss ich jeden Tag kochen.", a: "Statt", o: ["Statt", "Wegen", "Trotz"], u: 3, why: "Cambia el sujeto (él, yo) y hay una oración: *statt dass*." }
+      ] },
+
+    { p: "innerhalb", week: 41, es: "dentro de, en el plazo de",
+      idea: "Sin pasar el límite: de un plazo, de una zona, de un grupo.",
+      caso: "Genitivo: *innerhalb eines Jahres*. Con números y nombres sin artículo, *von* + dativo: *innerhalb von drei Tagen*. Hablando también se oye el dativo, casi siempre con *von*.",
+      junta: [],
+      usos: [
+        { t: "En un plazo, con artículo", con: "einer Woche, eines Monats, eines Jahres", cuando: "Cuando algo pasa o tiene que pasar antes de que venza.", week: 41,
+          ex: [["Bitte antworten Sie *innerhalb einer* Woche!", "¡Conteste en el plazo de una semana, por favor!"], ["*Innerhalb eines* Jahres hat sich der Preis verdoppelt.", "En un año el precio se duplicó."]] },
+        { t: "En un plazo, con un número", con: "innerhalb von + días, horas, meses", cuando: "Cuando el plazo es una cantidad: *von* + dativo.", week: 41,
+          ex: [["Die Rechnung ist *innerhalb von* 30 Tagen zu bezahlen.", "La factura debe pagarse dentro de los 30 días."], ["Der Arzt war *innerhalb von* zehn Minuten da.", "El médico llegó en menos de diez minutos."]] },
+        { t: "Dentro de una zona o un grupo", con: "la ciudad, la empresa, la familia, la Unión Europea", cuando: "Cuando algo no sale de esos límites.", week: 41,
+          ex: [["*Innerhalb der* Stadt fährt sie immer mit dem Rad.", "Dentro de la ciudad anda siempre en bici."], ["Das Problem bleibt *innerhalb der* Familie.", "El problema queda dentro de la familia."]] }
+      ],
+      verbos: [],
+      fijas: [["innerhalb kürzester Zeit", "en poquísimo tiempo"]],
+      ojo: "*innerhalb von drei Tagen* es un plazo: a más tardar en tres días. *in drei Tagen* es un momento: de acá a tres días. Y para «adentro» de un lugar cualquiera alcanza con *in*: *im Haus*.",
+      q: [
+        { s: "Sie müssen den Brief ___ eines Monats beantworten, nicht später.", a: "innerhalb", o: ["innerhalb", "außerhalb", "statt"], u: 0, why: "*nicht später*: es un plazo → *innerhalb*." },
+        { s: "Die Stadt ist schnell gewachsen: ___ eines Jahres sind tausend Menschen gekommen.", a: "Innerhalb", o: ["Innerhalb", "Außerhalb", "Statt"], u: 0, why: "Todo pasó adentro de ese año: *innerhalb*." },
+        { s: "Wir antworten Ihnen ___ von zwei Tagen.", a: "innerhalb", o: ["innerhalb", "während", "außerhalb"], u: 1, why: "Con un número, *innerhalb von*: a más tardar en dos días." },
+        { s: "Das kleine Haus wurde ___ sechs Monaten gebaut.", a: "innerhalb von", o: ["innerhalb von", "außerhalb von", "gegenüber von"], u: 1, why: "El plazo es una cantidad, sin artículo: *innerhalb von*." },
+        { s: "Sie bleibt bei uns, aber sie hat ___ der Firma eine neue Stelle bekommen.", a: "innerhalb", o: ["innerhalb", "außerhalb", "statt"], u: 2, why: "Se queda en la empresa: cambia de puesto dentro de sus límites, *innerhalb*." },
+        { s: "Dieses Ticket gilt nur ___ der Stadt, nicht auf dem Land.", a: "innerhalb", o: ["innerhalb", "außerhalb", "während"], u: 2, why: "Vale sin salir de la ciudad: *innerhalb der Stadt*." }
+      ] },
+
+    { p: "außerhalb", week: 41, es: "fuera de",
+      idea: "Del otro lado del límite: de una zona, de un horario, de un grupo.",
+      caso: "Genitivo: *außerhalb der Stadt*. Con nombres sin artículo, *von* + dativo: *außerhalb von Berlin*. Hablando también se oye el dativo, casi siempre con *von*.",
+      junta: [],
+      usos: [
+        { t: "Fuera de un lugar", con: "la ciudad, el edificio, el país; con nombres propios, außerhalb von", cuando: "Cuando algo queda más allá del límite.", week: 41,
+          ex: [["Der neue Standort liegt *außerhalb der* Stadt.", "La nueva sede está fuera de la ciudad."], ["Sie wohnen *außerhalb von* Berlin.", "Viven fuera de Berlín."]] },
+        { t: "Fuera de un horario", con: "die Arbeitszeit, die Öffnungszeiten (horario de atención), die Ferien", cuando: "Cuando pasa antes o después de ese horario.", week: 41,
+          ex: [["*Außerhalb der* Arbeitszeit liest er keine Mails.", "Fuera del horario de trabajo no lee mails."], ["*Außerhalb der* Ferien ist der Strand leer.", "Fuera de las vacaciones, la playa está vacía."]] },
+        { t: "Fuera de un grupo", con: "la familia, la empresa, el partido", cuando: "Cuando se trata de gente que no pertenece a él.", week: 41,
+          ex: [["Niemand *außerhalb der* Familie weiß davon.", "Nadie fuera de la familia lo sabe."], ["Sie hat viele Freunde *außerhalb der* Firma.", "Tiene muchos amigos fuera de la empresa."]] }
+      ],
+      verbos: [],
+      fijas: [["außerhalb wohnen", "vivir en las afueras"]],
+      ojo: "«Afuera», solo, es *draußen*: *Die Kinder spielen draußen*. «Salir afuera de» algo es *aus*: *aus dem Haus gehen*. Y «fuera de», cuando quiere decir «excepto», es *außer* + dativo: *alle außer mir*.",
+      q: [
+        { s: "Das Haus liegt ___ der Stadt, man fährt eine Stunde ins Zentrum.", a: "außerhalb", o: ["außerhalb", "innerhalb", "während"], u: 0, why: "Si hay una hora hasta el centro, queda más allá del límite: *außerhalb*." },
+        { s: "Der Flughafen liegt nicht in München, sondern ___ von München.", a: "außerhalb", o: ["außerhalb", "innerhalb", "statt"], u: 0, why: "No está en la ciudad: *außerhalb von*, con un nombre propio." },
+        { s: "Jetzt habe ich frei, und ___ der Arbeitszeit lese ich keine Mails vom Chef.", a: "außerhalb", o: ["außerhalb", "innerhalb", "wegen"], u: 1, why: "Está libre, o sea fuera del horario: *außerhalb der Arbeitszeit*." },
+        { s: "Die Praxis ist ___ der Öffnungszeiten natürlich geschlossen.", a: "außerhalb", o: ["außerhalb", "innerhalb", "statt"], u: 1, why: "Está cerrado cuando no es horario de atención: *außerhalb*." },
+        { s: "Er kennt nur seine Kollegen und hat keine Freunde ___ der Firma.", a: "außerhalb", o: ["außerhalb", "innerhalb", "während"], u: 2, why: "Los compañeros son de adentro; le faltan amigos de afuera: *außerhalb*." },
+        { s: "Das ist unser Geheimnis: Niemand ___ der Familie darf es wissen!", a: "außerhalb", o: ["außerhalb", "innerhalb", "wegen"], u: 2, why: "La familia lo sabe; los de afuera, no: *außerhalb der Familie*." }
       ] }
 
   ] };

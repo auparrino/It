@@ -173,8 +173,8 @@
       usos: [
         { t: "El rumbo de un viaje", con: "*φεύγω* y *ένα εισιτήριο*", cuando: "Cuando salís con destino a un lugar.", week: 12,
           ex: [["Μεθαύριο φεύγουμε *για* την Κρήτη.", "Pasado mañana salimos para Creta."], ["Θέλω ένα εισιτήριο *για* τη Νάξο.", "Quiero un pasaje para Naxos."]] },
-        { t: "Por cuánto tiempo", con: "una cantidad de tiempo", cuando: "Para decir cuánto dura. Muchas veces se puede sacar: *κοιμήθηκα (για) δύο ώρες*.", week: 12,
-          ex: [["Θα μείνω *για* δύο εβδομάδες.", "Me voy a quedar por dos semanas."], ["Κοιμήθηκα *για* τρεις ώρες.", "Dormí tres horas."]] },
+        { t: "Por cuánto tiempo", con: "una cantidad de tiempo", cuando: "Para decir cuánto dura. Muchas veces se puede sacar: *θα μείνω (για) δύο μέρες*.", week: 12,
+          ex: [["Θα μείνω *για* δύο εβδομάδες.", "Me voy a quedar por dos semanas."], ["Θα ταξιδέψουμε *για* τρεις μήνες.", "Vamos a viajar por tres meses."]] },
         { t: "Para quién, para qué", con: "personas, fiestas, comidas, un uso", cuando: "Con el destinatario de un regalo o el fin de una cosa.", week: 16,
           ex: [["Το δώρο είναι *για* τη Μαρία.", "El regalo es para María."], ["Θέλω ντομάτες *για* τη σαλάτα.", "Quiero tomates para la ensalada."]] },
         { t: "Sobre qué", con: "*μιλάω, διαβάζω, γράφω, ένα βιβλίο*", cuando: "Con el tema: «hablar de», «un libro sobre».", week: 24,
@@ -205,7 +205,7 @@
         { s: "Το πλοίο φεύγει ___ Νάξο από τον Πειραιά.", a: "για τη", o: ["για τη", "από τη", "στη"], u: 0, why: "Sale del Pireo; Naxos es el rumbo: *φεύγω για*." },
         { s: "Θα μείνουμε στο νησί ___ δύο εβδομάδες.", a: "για", o: ["για", "σε", "με"], u: 1, why: "Cuánto dura la estadía: *για*." },
         { s: "Τα λουλούδια είναι ___ γιαγιά: έχει γιορτή σήμερα.", a: "για τη", o: ["για τη", "με τη", "στη"], u: 2, why: "Es su santo: el regalo es para ella, *για*." },
-        { s: "Διάβασα ένα βιβλίο ___ ιστορία της Αθήνας.", a: "για την", o: ["για την", "στην", "με την"], u: 3, why: "El tema del libro: «sobre», *για*." },
+        { s: "Διάβασα ένα βιβλίο ___ ιστορία της Αθήνας.", a: "για την", o: ["για την", "στην", "από την"], u: 3, why: "El tema del libro: «sobre», *για*." },
         { s: "Σας ευχαριστώ ___ εξυπηρέτηση.", a: "για την", o: ["για την", "από την", "στην"], u: 4, why: "El motivo de las gracias: *ευχαριστώ για*." },
         { s: "Ήρθα στη Θεσσαλονίκη ___ δω τους γονείς μου.", a: "για να", o: ["για να", "για", "από"], u: 5, why: "Delante de un verbo, «para» es *για να*." }
       ]
@@ -388,9 +388,9 @@
       ojo: "«Hasta luego» no lleva *μέχρι*: es *τα λέμε*. «Hasta que no vengas» va sin «no»: *μέχρι να έρθεις*. Y el «hasta» de «hasta Nikos vino» es *ακόμα και ο Νίκος*.",
       q: [
         { s: "Μένω στο γραφείο ___ πέντε και μετά φεύγω.", a: "μέχρι τις", o: ["μέχρι τις", "από τις", "για τις"], u: 0, why: "A las cinco se termina: *μέχρι τις πέντε*." },
-        { s: "Το λεωφορείο δεν πάει στο λιμάνι: πάει μόνο ___ πλατεία.", a: "μέχρι την", o: ["μέχρι την", "από την", "με την"], u: 1, why: "La plaza es donde se corta el recorrido: *μέχρι*." },
-        { s: "Έχω μάθημα από τη Δευτέρα ___ Πέμπτη.", a: "μέχρι την", o: ["μέχρι την", "στην", "για την"], u: 2, why: "«De lunes **a** jueves»: *από… μέχρι*." },
-        { s: "Περπατήσαμε από το σπίτι ___ παραλία.", a: "μέχρι την", o: ["μέχρι την", "από την", "με την"], u: 2, why: "Los dos extremos del camino: *από… μέχρι*." },
+        { s: "Το λεωφορείο δεν πάει στο λιμάνι: πάει μόνο ___ πλατεία.", a: "μέχρι την", o: ["μέχρι την", "με την", "χωρίς την"], u: 1, why: "La plaza es donde se corta el recorrido: *μέχρι*." },
+        { s: "Έχω μάθημα από τη Δευτέρα ___ Πέμπτη.", a: "μέχρι την", o: ["μέχρι την", "από την", "χωρίς την"], u: 2, why: "«De lunes **a** jueves»: *από… μέχρι*." },
+        { s: "Περπατήσαμε από το σπίτι ___ παραλία.", a: "μέχρι την", o: ["μέχρι την", "με την", "χωρίς την"], u: 2, why: "Los dos extremos del camino: *από… μέχρι*." },
         { s: "Μη φύγεις! Περίμενε εδώ ___ γυρίσω.", a: "μέχρι να", o: ["μέχρι να", "μέχρι", "για να"], u: 3, why: "Delante de un verbo, «hasta que» es *μέχρι να*." },
         { s: "Μπορείς να φέρεις ___ δέκα φίλους, όχι έντεκα.", a: "μέχρι", o: ["μέχρι", "από", "για"], u: 4, why: "Diez es el tope: *μέχρι δέκα*." }
       ]

@@ -96,21 +96,21 @@
           ex: [["Dei o livro *ao* João.", "Le di el libro a João."], ["Contei tudo *aos* meus pais.", "Les conté todo a mis padres."]] },
         { t: "A qué distancia, cuánto falta", con: "*ficar a* + distancia; *daqui a* + tiempo", cuando: "Mide lo que hay hasta un lugar o hasta un momento futuro.", week: 7,
           ex: [["A praia fica *a* cem metros.", "La playa queda a cien metros."], ["O ônibus sai daqui *a* dez minutos.", "El colectivo sale dentro de diez minutos."]] },
-        { t: "Crase: cuándo va *à*, *às*", con: "algo que pide *a* + un femenino con *a* o *as*", cuando: "Hacen falta las dos. Truco: poné un masculino; si te sale *ao*, va *à*. También en las horas y en expresiones femeninas.", week: 36,
+        { t: "Crase: cuándo va *à*, *às*", con: "algo que pide *a* + un femenino con *a* o *as*; también *aquele*, *aquela*, *aquilo*", cuando: "Hacen falta las dos. Truco: poné un masculino; si te sale *ao*, va *à*. También en las horas y en expresiones femeninas.", week: 36,
           ex: [["Vou *à* feira.", "Voy a la feria. (Con masculino: *vou ao mercado*.)"], ["Os estudantes foram *às* ruas.", "Los estudiantes salieron a la calle."], ["Chego *às* três e saio *à* noite.", "Llego a las tres y salgo a la noche."]] },
-        { t: "Cuándo nunca hay crase", con: "masculino, verbo, *ela* o *você*, *esta* o *essa*, *uma*, plural sin artículo (*a pessoas*), lugar sin artículo", cuando: "Ahí no hay artículo *a* para sumar: queda *a* sola. Truco con lugares: si volvés *da*, va *à*; si volvés *de*, *a*.", week: 36,
+        { t: "Cuándo nunca hay crase", con: "sustantivo masculino, verbo, *ela* o *você*, *esta* o *essa*, *uma* (menos la hora: *à uma*), plural sin artículo (*a pessoas*), lugar sin artículo", cuando: "Ahí no hay artículo *a* para sumar: queda *a* sola. Truco con lugares: si volvés *da*, va *à*; si volvés *de*, *a*.", week: 36,
           ex: [["Fui *a* pé e começou *a* chover.", "Fui a pie y empezó a llover."], ["Dei a chave *a* ela, não *a* você.", "Le di la llave a ella, no a vos."], ["Vou *a* Copacabana e *a* uma festa.", "Voy a Copacabana y a una fiesta."]] }
       ],
       verbos: [["começar a", "empezar a", "Começou *a* chover."], ["voltar a", "volver a", "Voltei *a* estudar."], ["aprender a", "aprender a", "Ela aprendeu *a* nadar."], ["ensinar a", "enseñar a", "Ensinei o meu filho *a* ler."], ["obedecer a", "obedecer", "Obedeça *às* placas."], ["assistir a", "ver (un partido, una obra)", "Assistimos *ao* jogo."], ["preferir uma coisa a outra", "preferir una cosa a otra", "Prefiro samba *a* funk."], ["referir-se a", "referirse a", "Ele se refere *à* crise."]],
       fijas: [["às vezes", "a veces"], ["à vontade", "a gusto, cómodo"], ["às pressas", "a las apuradas"], ["à vista", "al contado"], ["à direita, à esquerda", "a la derecha, a la izquierda"], ["a pé", "a pie"], ["a partir de", "a partir de"], ["ao lado de", "al lado de"]],
-      ojo: "No hay «a» de persona: *conheço a Bia* y *conheço o João*; esa *a* es artículo. Y *vou viajar* va sin nada en el medio, nunca «vou a viajar». Ante posesivo femenino la crase es optativa: *vou à minha rua* o *vou a minha rua*.",
+      ojo: "No hay «a» de persona: *conheço a Bia* y *conheço o João*; esa *a* es artículo. Y *vou viajar* va sin nada en el medio, nunca «vou a viajar». Ante posesivo femenino en singular la crase es optativa: *vou à minha rua* o *vou a minha rua*.",
       q: [
         { s: "Amanhã eu vou ___ Maracanã ver o jogo.", a: "ao", o: ["ao", "à", "do"], u: 0, why: "*ir a + o Maracanã* = *ao Maracanã*." },
         { s: "O filme começa ___ nove da noite.", a: "às", o: ["às", "as", "em"], u: 1, why: "La hora: *a + as nove* = *às nove*." },
-        { s: "Contei a verdade ___ meu pai.", a: "ao", o: ["ao", "no", "à"], u: 2, why: "Contarle algo a alguien: *a + o meu pai* = *ao*." },
+        { s: "Contei a verdade ___ meu pai.", a: "ao", o: ["ao", "no", "à"], u: 2, why: "Contarle algo a alguien: *a + o meu pai* = *ao meu pai*." },
         { s: "A praia fica ___ dois quarteirões daqui.", a: "a", o: ["a", "há", "em"], u: 3, why: "Distancia: *a*. *Há* mira al pasado, «hace»." },
         { s: "Nas férias eu vou ___ Bahia.", a: "à", o: ["à", "a", "ao"], u: 4, why: "Volvés *da Bahia*: hay artículo, entonces *vou à Bahia*." },
-        { s: "Os motoristas devem obedecer ___ placas.", a: "às", o: ["às", "as", "à"], u: 4, why: "*obedecer a + as placas* = *às placas*. Con masculino: *obedecer aos sinais*." },
+        { s: "O professor deu os parabéns ___ alunas da turma.", a: "às", o: ["às", "as", "à"], u: 4, why: "*dar* algo *a + as alunas* = *às alunas*. Con masculino: *aos alunos*." },
         { s: "De repente, começou ___ chover.", a: "a", o: ["a", "à", "há"], u: 5, why: "Ante un verbo nunca hay crase: no hay artículo." },
         { s: "Dei o livro ___ ela ontem.", a: "a", o: ["a", "à", "na"], u: 5, why: "*ela* no lleva artículo: *a ela*, sin crase." }
       ] },
@@ -150,7 +150,7 @@
       usos: [
         { t: "Por dónde", con: "*passar*, *andar*, *passear* + un lugar", cuando: "Para el recorrido, no para el destino.", week: 9,
           ex: [["O metrô passa *por* Copacabana.", "El subte pasa por Copacabana."], ["um passeio *pelo* centro", "un paseo por el centro"]] },
-        { t: "Por qué", con: "gracias, disculpas, motivos, intereses", cuando: "Para la causa o lo que te mueve.", week: 9,
+        { t: "Por qué", con: "gracias, disculpas, motivos, intereses, amores", cuando: "Para la causa o lo que te mueve.", week: 9,
           ex: [["Obrigado *pela* ajuda!", "¡Gracias por la ayuda!"], ["Desculpa *pelo* atraso.", "Perdón por la demora."], ["Me interesso *por* política.", "Me interesa la política."]] },
         { t: "Por qué medio", con: "teléfono, mail, correo", cuando: "Para el canal: con artículo o sin él.", week: 9,
           ex: [["Falo com ela *por* telefone.", "Hablo con ella por teléfono."], ["Mando o texto *por* e-mail.", "Mando el texto por mail."]] },
@@ -161,7 +161,7 @@
         { t: "Quién lo hizo", con: "*ser* + participio", cuando: "En la voz pasiva, para nombrar al autor.", week: 22,
           ex: [["Brasília foi projetada *por* Lúcio Costa.", "Brasilia fue proyectada por Lúcio Costa."], ["O livro foi escrito *pela* minha tia.", "El libro fue escrito por mi tía."]] }
       ],
-      verbos: [["passar por", "pasar por", "Passo *pela* sua casa às seis."], ["interessar-se por", "interesarse por", "Ela se interessa *por* arte."], ["apaixonar-se por", "enamorarse de", "Ele se apaixonou *pela* Bia."], ["trocar por", "cambiar por", "Troquei o carro *por* uma moto."], ["torcer por", "hinchar por", "Torço *pelo* Flamengo."], ["ser responsável por", "ser responsable de", "Sou responsável *pela* equipe."]],
+      verbos: [["passar por", "pasar por", "Passo *pela* praça todo dia."], ["interessar-se por", "interesarse por", "Ela se interessa *por* arte."], ["apaixonar-se por", "enamorarse de", "Ele se apaixonou *pela* Bia."], ["trocar por", "cambiar por", "Troquei o carro *por* uma moto."], ["torcer por", "hinchar por", "Torço *pelo* Flamengo."], ["ser responsável por", "ser responsable de", "Sou responsável *pela* equipe."]],
       fijas: [["por favor", "por favor"], ["pelo menos", "por lo menos"], ["por volta de", "a eso de"], ["por acaso", "por casualidad"], ["por enquanto", "por ahora"], ["por exemplo", "por ejemplo"], ["por isso", "por eso"]],
       ojo: "«Por el» y «por la» son *pelo* y *pela*, nunca «por o», «por a». Y «enamorarse de» es *apaixonar-se por*.",
       q: [
@@ -171,7 +171,7 @@
         { s: "Ela corre três vezes ___ semana.", a: "por", o: ["por", "para", "em"], u: 3, why: "Cada cuánto: *três vezes por semana*." },
         { s: "Eles moraram em Recife ___ dez anos e depois voltaram.", a: "por", o: ["por", "para", "a"], u: 4, why: "Un período cerrado: *por dez anos*." },
         { s: "O Brasil foi governado ___ militares entre 1964 e 1985.", a: "por", o: ["por", "para", "a"], u: 5, why: "Quién lo hizo, en la pasiva: *por*." },
-        { s: "A Ana se apaixonou ___ um músico.", a: "por", o: ["por", "de", "com"], u: 1, why: "«Enamorarse de» = *apaixonar-se por*." }
+        { s: "A Ana está apaixonada ___ um músico.", a: "por", o: ["por", "de", "com"], u: 1, why: "«Enamorarse de» es *apaixonar-se por*; «enamorada de», *apaixonada por*." }
       ] },
 
     { p: "com", week: 1, es: "con",
@@ -219,7 +219,7 @@
       ojo: "Nunca se junta: *sem o*, *sem a*. Y «no tengo plata» suena más natural con *estou sem dinheiro* que con *não tenho dinheiro*, aunque las dos valen.",
       q: [
         { s: "Não gosto de coisas doces: um café ___ açúcar, por favor.", a: "sem", o: ["sem", "com", "de"], u: 0, why: "No lo querés dulce: *sem açúcar*." },
-        { s: "Esqueci a carteira em casa: estou ___ dinheiro.", a: "sem", o: ["sem", "com", "em"], u: 0, why: "No tenés plata: *estar sem dinheiro*." },
+        { s: "Hoje não posso pagar o almoço: estou ___ dinheiro.", a: "sem", o: ["sem", "com", "em"], u: 0, why: "No tenés plata: *estar sem dinheiro*." },
         { s: "Ele ficou quieto e foi embora ___ dizer nada.", a: "sem", o: ["sem", "por", "em"], u: 1, why: "No dijo nada: *sem dizer*." },
         { s: "Não dá para entender o Brasil ___ conhecer a história dele.", a: "sem", o: ["sem", "por", "em"], u: 1, why: "Si falta eso, no se entiende: *sem conhecer*." },
         { s: "Ela sempre sai ___ que a gente perceba.", a: "sem", o: ["sem", "por", "em"], u: 2, why: "Cambia la persona: *sem que* + subjuntivo." },
@@ -234,13 +234,13 @@
         { t: "Hasta dónde", con: "un lugar, con su artículo", cuando: "Para el final de un recorrido.", week: 9,
           ex: [["Vou a pé *até* a praia.", "Voy a pie hasta la playa."], ["O metrô vai *até* a Tijuca.", "El subte va hasta Tijuca."]] },
         { t: "Hasta cuándo", con: "horas, fechas, despedidas", cuando: "Para el final de un período y para decir «hasta…».", week: 9,
-          ex: [["O bar abre *até* meia-noite.", "El bar abre hasta medianoche."], ["*Até* amanhã!", "¡Hasta mañana!"], ["Fico aqui *até* domingo.", "Me quedo acá hasta el domingo."]] },
+          ex: [["O bar fica aberto *até* meia-noite.", "El bar está abierto hasta medianoche."], ["*Até* amanhã!", "¡Hasta mañana!"], ["Fico aqui *até* domingo.", "Me quedo acá hasta el domingo."]] },
         { t: "Incluso", con: "alguien o algo inesperado", cuando: "Para lo que sorprende: va delante de eso.", week: 34,
           ex: [["*Até* o juiz riu.", "Hasta el juez se rio."], ["Todo mundo dançou, *até* o meu avô.", "Bailaron todos, hasta mi abuelo."]] }
       ],
       verbos: [["ir até", "ir hasta", "Vou *até* a esquina."], ["esperar até", "esperar hasta", "Espero *até* as dez."]],
       fijas: [["até logo", "hasta luego"], ["até agora", "hasta ahora"], ["até que", "hasta que (con subjuntivo si es futuro)"], ["até mesmo", "incluso"]],
-      ojo: "En Brasil, *até o* y *até a*, sin otra preposición: *até o centro*. *Até ao centro* es de Portugal. Con las horas valen *até as dez* y *até às dez*.",
+      ojo: "En Brasil va directo: *até o centro*, *até a praia*; *até ao centro* es de Portugal. Ante femenino también se acepta la crase: *até à praia*, *até às dez*.",
       q: [
         { s: "Não tem ônibus: vou a pé ___ a praia.", a: "até", o: ["até", "em", "por"], u: 0, why: "El final del recorrido: *até a praia*." },
         { s: "O metrô vai de Botafogo ___ a Tijuca.", a: "até", o: ["até", "em", "desde"], u: 0, why: "De un lugar hasta otro: *de… até…*." },
@@ -264,7 +264,7 @@
       ],
       verbos: [["falar sobre", "hablar de, sobre", "Falamos *sobre* futebol."], ["escrever sobre", "escribir sobre", "Ela escreve *sobre* política."], ["refletir sobre", "reflexionar sobre", "O texto reflete *sobre* a cidade."]],
       fijas: [["sobre isso", "sobre eso"], ["sobretudo", "sobre todo"]],
-      ojo: "«Sobre las ocho» es *por volta das oito*, y «llamar la atención sobre algo», *chamar a atenção para*. Nunca se junta: *sobre o*, *sobre a*.",
+      ojo: "«A eso de las ocho» es *por volta das oito*, no «sobre as oito», y «llamar la atención sobre algo», *chamar a atenção para*. Nunca se junta: *sobre o*, *sobre a*.",
       q: [
         { s: "Estou lendo um livro ___ a escravidão no Brasil.", a: "sobre", o: ["sobre", "em", "para"], u: 0, why: "El tema del libro: *sobre*." },
         { s: "Na reunião, vamos falar ___ o projeto novo.", a: "sobre", o: ["sobre", "em", "a"], u: 0, why: "El tema de la charla: *falar sobre*." },
@@ -318,7 +318,7 @@
         { s: "Não como nada ___ ontem à noite.", a: "desde", o: ["desde", "há", "em"], u: 0, why: "El momento en que empezó: *desde ontem*." },
         { s: "___ que cheguei ao Brasil, falo português todo dia.", a: "Desde", o: ["Desde", "Até", "Há"], u: 1, why: "El momento de arranque: *desde que cheguei*." },
         { s: "Ela está mais feliz ___ que mora perto do mar.", a: "desde", o: ["desde", "até", "há"], u: 1, why: "Empezó cuando se mudó: *desde que mora*." },
-        { s: "Pode usar o meu carro, ___ que volte cedo.", a: "desde", o: ["desde", "até", "entre"], u: 2, why: "Una condición, con subjuntivo: *desde que volte*." },
+        { s: "Pode usar o meu carro, ___ que volte cedo.", a: "desde", o: ["desde", "sobre", "entre"], u: 2, why: "Una condición, con subjuntivo: *desde que volte*." },
         { s: "Eu faço o jantar, ___ que você lave a louça.", a: "desde", o: ["desde", "entre", "sobre"], u: 2, why: "Con tal de que laves: *desde que você lave*." }
       ] },
 
@@ -359,15 +359,15 @@
           ex: [["Vamos embora *antes que* chova.", "Vámonos antes de que llueva."], ["Fale com ela *antes que* seja tarde.", "Hablá con ella antes de que sea tarde."]] }
       ],
       verbos: [],
-      fijas: [["antes de tudo", "antes que nada"], ["antes de mais nada", "antes que nada"], ["antes disso", "antes de eso"], ["quanto antes", "cuanto antes"]],
+      fijas: [["antes de tudo", "antes que nada"], ["antes de mais nada", "antes que nada"], ["antes disso", "antes de eso"], ["o quanto antes", "cuanto antes"]],
       ojo: "Se da vuelta con el castellano: «antes de que llueva» es *antes que chova*, sin *de*.",
       q: [
         { s: "Todo dia eu chego em casa ___ oito.", a: "antes das", o: ["antes das", "antes as", "antes às"], u: 0, why: "*antes de + as oito* = *antes das oito*." },
         { s: "Preciso ir ao banco ___ almoço.", a: "antes do", o: ["antes do", "antes o", "antes ao"], u: 0, why: "*antes de + o almoço* = *antes do almoço*." },
         { s: "Eu sempre leio um pouco ___ dormir.", a: "antes de", o: ["antes de", "antes", "antes a"], u: 1, why: "Ante un verbo: *antes de dormir*." },
         { s: "Ela pensa muito ___ responder.", a: "antes de", o: ["antes de", "antes", "antes que"], u: 1, why: "La misma persona piensa y contesta: *antes de* + infinitivo." },
-        { s: "Vamos embora ___ chova.", a: "antes que", o: ["antes que", "antes de que", "antes de"], u: 2, why: "Con subjuntivo, *antes que*, sin *de*." },
-        { s: "Fale com o seu pai ___ seja tarde.", a: "antes que", o: ["antes que", "antes de que", "antes de"], u: 2, why: "«Antes de que sea» = *antes que seja*." }
+        { s: "Vamos embora ___ chova.", a: "antes que", o: ["antes que", "antes", "antes de"], u: 2, why: "Con subjuntivo, *antes que*, sin *de*." },
+        { s: "Fale com o seu pai ___ seja tarde.", a: "antes que", o: ["antes que", "antes", "antes de"], u: 2, why: "«Antes de que sea» = *antes que seja*." }
       ] },
 
     { p: "apesar de", week: 24, es: "a pesar de",
@@ -390,7 +390,7 @@
         { s: "O show foi ótimo, ___ calor.", a: "apesar do", o: ["apesar do", "apesar o", "embora"], u: 0, why: "*apesar de + o calor* = *apesar do calor*. *Embora* pide un verbo." },
         { s: "___ ser caro, o restaurante está sempre cheio.", a: "Apesar de", o: ["Apesar de", "Apesar", "Embora"], u: 1, why: "Con infinitivo, *apesar de*. *Embora* iría con *seja*." },
         { s: "Ela foi trabalhar ___ estar doente.", a: "apesar de", o: ["apesar de", "embora", "mesmo que"], u: 1, why: "*estar* es infinitivo: *apesar de estar*." },
-        { s: "Choveu muito; ___, a festa foi linda.", a: "apesar disso", o: ["apesar disso", "apesar isso", "por isso"], u: 2, why: "Las dos ideas chocan: *apesar de + isso* = *apesar disso*." },
+        { s: "Choveu muito e acabou a luz; ___, a festa foi linda.", a: "apesar disso", o: ["apesar disso", "apesar isso", "por isso"], u: 2, why: "Las dos ideas chocan: *apesar de + isso* = *apesar disso*." },
         { s: "Ele é rico e, ___, só anda de ônibus.", a: "apesar disso", o: ["apesar disso", "apesar isso", "por isso"], u: 2, why: "No es la consecuencia de ser rico, es lo inesperado: *apesar disso*." }
       ] },
 
@@ -408,7 +408,7 @@
       ],
       verbos: [],
       fijas: [["sob medida", "a medida"], ["sob controle", "bajo control"], ["sob pressão", "bajo presión"], ["sob pena de", "so pena de"], ["sob encomenda", "por encargo"]],
-      ojo: "Una letra cambia todo: *sob* es debajo y *sobre*, encima. Y nunca se junta: *sob o*, *sob a*.",
+      ojo: "Se parecen y son lo contrario: *sob* es debajo y *sobre*, encima. Y nunca se junta: *sob o*, *sob a*.",
       q: [
         { s: "Calma: os bombeiros dizem que o fogo já está ___ controle.", a: "sob", o: ["sob", "sobre", "entre"], u: 0, why: "«Bajo control» = *sob controle*." },
         { s: "Entre 1964 e 1985, o Brasil viveu ___ uma ditadura militar.", a: "sob", o: ["sob", "sobre", "entre"], u: 0, why: "El poder pesa desde arriba: *sob uma ditadura*." },
@@ -428,7 +428,7 @@
         { t: "Como se acordó o se manda", con: "*conforme* + *combinado*, la ley, un contrato", cuando: "En mails formales y documentos.", week: 43,
           ex: [["*Conforme* combinado, envio o texto.", "Según lo acordado, envío el texto."], ["Tudo foi feito *conforme* o contrato.", "Se hizo todo según el contrato."]] },
         { t: "A medida que", con: "*conforme* + un verbo", cuando: "Para dos cosas que avanzan a la par.", week: 48,
-          ex: [["*Conforme* o tempo passa, a gente aprende.", "A medida que pasa el tiempo, uno aprende."], ["A rua ficava vazia *conforme* a noite avançava.", "La calle se vaciaba a medida que avanzaba la noche."]] }
+          ex: [["*Conforme* o tempo passa, a gente aprende.", "A medida que pasa el tiempo, uno aprende."], ["A rua ia ficando vazia *conforme* a noite avançava.", "La calle se iba vaciando a medida que avanzaba la noche."]] }
       ],
       verbos: [],
       fijas: [["conforme combinado", "según lo acordado"], ["de acordo com", "de acuerdo con, según"], ["conforme o caso", "según el caso"]],
@@ -437,9 +437,9 @@
         { s: "___ o IBGE, o Brasil tem mais de duzentos milhões de habitantes.", a: "Segundo", o: ["Segundo", "Segundo de", "Sobre"], u: 0, why: "La fuente del dato: *segundo o IBGE*, sin *de*." },
         { s: "Não li o livro, mas, ___ ela, é ótimo.", a: "segundo", o: ["segundo", "segundo de", "sobre"], u: 0, why: "Es la opinión de ella: *segundo ela*." },
         { s: "Prezada Ana, ___ combinado, envio o relatório em anexo.", a: "conforme", o: ["conforme", "sobre", "entre"], u: 1, why: "«Según lo acordado» = *conforme combinado*." },
-        { s: "A obra foi feita ___ o contrato: ninguém pode reclamar.", a: "conforme", o: ["conforme", "contra", "sem"], u: 1, why: "Se respetó lo firmado: *conforme o contrato*." },
+        { s: "A obra foi feita ___ o contrato: a empresa cumpriu tudo.", a: "conforme", o: ["conforme", "contra", "entre"], u: 1, why: "Se respetó lo firmado: *conforme o contrato*." },
         { s: "___ o tempo passa, a gente aprende a esperar.", a: "Conforme", o: ["Conforme", "Sobre", "Desde"], u: 2, why: "Dos cosas a la par: *conforme o tempo passa*." },
-        { s: "A rua ficava mais vazia ___ a noite avançava.", a: "conforme", o: ["conforme", "sobre", "durante"], u: 2, why: "A medida que avanzaba: *conforme* + verbo." }
+        { s: "A rua ia ficando mais vazia ___ a noite avançava.", a: "conforme", o: ["conforme", "sobre", "durante"], u: 2, why: "A medida que avanzaba: *conforme* + verbo." }
       ] }
   ] };
 })(typeof window !== "undefined" ? window : globalThis);

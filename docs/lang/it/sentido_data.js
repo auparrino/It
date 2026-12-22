@@ -46,7 +46,7 @@
       q: [
         ["Recién llegás al hotel y te preguntan cuánto te quedás.", "a"],
         ["Llegaste el lunes, hoy es jueves y no sabés cuándo te vas.", "b"],
-        ["Hoy es tu primer día en Bari. Llegaste el viernes y el domingo a la noche volvés.", "a"],
+        ["Hoy es viernes, tu primer día en Bari, y el domingo a la noche volvés.", "a"],
         ["Te preguntan si acabás de llegar. No: ya pasaste tres noches acá.", "b"]
       ],
       why: "*per* mide todo el tiempo, con final; *da* cuenta desde que empezó, y sigue." },
@@ -57,15 +57,15 @@
         ["Te preguntan por el artículo para el diario: todavía no lo empezaste.", "a"],
         ["Te preguntan si ya le contestaste a tu hermano. Todavía no.", "b"],
         ["Tu jefa quiere saber cuándo va a estar el informe.", "a"],
-        ["Es el cumpleaños de un amigo y te olvidaste del mensaje. Lo vas a saludar mañana.", "b"]
+        ["Te preguntan por Paolo, que ayer cumplió años y todavía no tuvo noticias tuyas.", "b"]
       ],
       why: "*lo* es la cosa que escribís; *gli*, la persona que la recibe." },
     { id: "se-06", week: 11, tema: "terminó algo o se terminó",
       a: "Ha finito", b: "È finito",
-      ea: "terminó (él o ella) lo que estaba haciendo", eb: "se terminó (una cosa: la película, el vino)",
+      ea: "terminó (él o ella) lo que estaba haciendo", eb: "se terminó (una cosa: el concierto, el vino)",
       q: [
         ["Marta tenía que corregir veinte exámenes. Ya corrigió el último.", "a"],
-        ["Preguntan por el partido: el árbitro ya pitó y la gente se va.", "b"],
+        ["Preguntan por el concierto: los músicos ya saludaron y la gente se va.", "b"],
         ["El plomero ya arregló el baño y está guardando las herramientas.", "a"],
         ["Buscás vino en la heladera y la botella está vacía.", "b"]
       ],
@@ -111,8 +111,8 @@
       ],
       why: "En las noticias, el condizionale avisa que el dato no está confirmado." },
     { id: "se-11", week: 25, tema: "porque o para que",
-      a: "Le regalo un romanzo perché legge molto", b: "Le regalo un romanzo perché legga molto",
-      ea: "le regalo una novela porque lee mucho", eb: "le regalo una novela para que lea mucho",
+      a: "Le regalo dei libri perché legge molto", b: "Le regalo dei libri perché legga molto",
+      ea: "le regalo libros porque lee mucho", eb: "le regalo libros para que lea mucho",
       q: [
         ["Tu sobrina devora un libro por semana. Con ese regalo vas a lo seguro.", "a"],
         ["Tu sobrina vive con el teléfono y no abre un libro. Querés que eso cambie.", "b"],
@@ -126,7 +126,7 @@
       q: [
         ["Contás, sorprendido, cómo trabaja esa oficina: todavía usan lapicera y papel.", "a"],
         ["Alguien está por llenarlo en la computadora y le avisás que así no se lo aceptan.", "b"],
-        ["Describís paso a paso lo que hace el empleado cada mañana con los pedidos.", "a"],
+        ["Describís, sin opinar, lo que hace el empleado cada mañana cuando recibe el formulario.", "a"],
         ["Es la primera regla del cartel de instrucciones para el público.", "b"]
       ],
       why: "*venire* + participio cuenta lo que se hace; *andare* + participio, lo que se debe hacer." },
@@ -135,9 +135,9 @@
       ea: "en la cena se habla de política (todos, en general)", eb: "en la cena nos habla de política (él o ella, a nosotros)",
       q: [
         ["En tu familia es el tema de todas las noches: opinan todos y se arma lío.", "a"],
-        ["Tu abuelo fue diputado. Cada noche cuenta sus historias y ustedes escuchan.", "b"],
+        ["Tu abuelo fue diputado. Cada noche les cuenta historias del Congreso y ustedes escuchan.", "b"],
         ["Un amigo pregunta qué temas hay en la mesa de esa casa, sin pensar en nadie en especial.", "a"],
-        ["Te quejás de tu tía: apenas se sientan, les da un discurso.", "b"]
+        ["Te quejás de tu tía: apenas se sientan a comer, les da un discurso a vos y a tus hermanos.", "b"]
       ],
       why: "*si* es la gente en general; *ci* es «a nosotros», y hay alguien que habla." },
     { id: "se-14", week: 42, tema: "terminar de o terminar haciendo",
