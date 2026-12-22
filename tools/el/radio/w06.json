@@ -25,7 +25,7 @@
  },
  "questions": [
   ["¿Dónde está Stelios cuando empieza la charla?", ["En la puerta de la radio", "En la estación del metro", "En un hotel del puerto", "En la farmacia de la plaza"], "En la estación del metro"],
-  ["¿Quién le dice a Stelios dónde queda la radio?", ["Una señora, en la calle", "Katerina, desde la ventana de la radio", "El mozo de la taberna", "Un empleado del hotel"], "Una señora, en la calle"],
+  ["¿Quién le dice a Stelios que la radio está en la plaza?", ["Una señora, en la calle", "El farmacéutico de enfrente", "El mozo de la taberna", "Un empleado del hotel"], "Una señora, en la calle"],
   ["¿Qué hace Stelios al final?", ["Entra en la radio y saluda", "Vuelve a la estación", "Se toma un café en la taberna", "Toma un taxi"], "Se toma un café en la taberna"]
  ],
  "info": [

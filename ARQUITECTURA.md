@@ -530,7 +530,21 @@ Una lista vacía no se muestra; sin ninguna, la entrada no aparece.
 - **`js/colores.js`** y `LANG.rules.color`: el género en alemán y griego, los dos
   pasados en italiano y portugués, en las lecturas y las historias. Lo que no es
   seguro no se pinta. En griego, además, `LANG.rules.gender`.
-- **Tests**: `test_camino.js`, `test_buscador.js`, `test_colores.js`, y
+- **`js/preposiciones.js`** + `prep_data.js`: una ficha por preposición (idea,
+  usos con ejemplos, contracciones que se arman tocando, dibujos de `mapas.js`,
+  verbos que la piden, la trampa) y, después, elegir. El tercer elemento de
+  `junta` es la semana en que el curso explica esa contracción.
+- **`js/verbos.js`** + `verbos_data.js` (alemán y griego): una ficha por verbo;
+  `desde` (en el verbo) y `week` (en la pregunta) mandan sobre la semana del tiempo.
+- **`js/crase.js`** + `crase_data.js` (portugués): la crase con dos preguntas de sí o no.
+- **`js/sentido.js`** + `sentido_data.js`: dos frases casi iguales, cuál va en cada situación.
+- **`js/eligiendo.js`**: leer un texto eligiendo entre dos formas (`LANG.rules.elegir`).
+- **`solo`** en `boot.js` ORDER: un archivo que tienen solo algunos idiomas.
+- **Géneros del alemán**: `tools/de/generos.py` mira el curso y todo lo que se
+  lee; después, `build_course.py`. Los del griego que no son palabra de una
+  semana están en `E_MAS` (`lang/el/rules.js`).
+- **Tests**: `test_camino.js`, `test_buscador.js`, `test_colores.js`,
+  `test_preposiciones.js`, y
   `compara_acceso.js <url vieja> <url nueva>`, que abre dos versiones y falla si
   algo que se podía abrir en la vieja no está en la nueva.
 

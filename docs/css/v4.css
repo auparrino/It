@@ -208,6 +208,12 @@ html[data-theme="dark"] { --gen-m: #82bdf5; --gen-n: #7fd68d; --gen-f: #ff8f85; 
 .prh small { font-family: var(--sans); font-size: 1.05rem; font-weight: 400; color: var(--gri); }
 .prcaso { margin: 0 0 14px; padding: 12px 16px; border-radius: 14px; background: color-mix(in srgb, var(--prim) 10%, transparent); }
 .prcon { margin: 4px 0; }
+/* the examples of a card: the sentence in ink, and only what the card is about stands out */
+ul.exs.fic .it { color: var(--tin); font-weight: 400; font-style: normal; font-size: 1.1rem; line-height: 1.35; }
+ul.exs.fic .it i, ul.exs.fic .it b { color: var(--prim); font-style: normal; font-weight: 700; }
+ul.exs.fic .it i { border-bottom: 2.5px solid color-mix(in srgb, var(--prim) 45%, transparent); }
+ul.exs.fic .es { font-size: .92rem; } ul.exs.fic .es .it { font-size: inherit; color: var(--prim); font-weight: 700; }
+.call p b { display: inline; font: inherit; font-weight: 700; letter-spacing: 0; text-transform: none; color: inherit; margin: 0; }
 #prfus { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 4px 0 18px; }
 .fus-r { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 14px 0 18px; font-size: 1.6rem; }
 .fus-r i { font-style: normal; color: var(--gri); }
@@ -271,7 +277,7 @@ body.ingame .feedback #next, body.ingame .feedback #lesnext2 { background: var(-
   .cam-main { min-height: 100vh; }
   .hero { height: auto; aspect-ratio: 430 / 342; }
   .hero h1 { font-size: 2.6rem; max-width: 30rem; } html[data-lang] .hero h1.sm { font-size: 2.1rem; } html[data-lang] .hero h1.xs { font-size: 1.7rem; }
-  html body .nav { background: var(--hoja); border: 0; border-radius: 18px; box-shadow: 0 0 0 1.5px var(--fil); overflow: hidden; }
+  html body .nav { top: 12px; height: 56px; background: var(--hoja); border: 0; border-radius: 18px; box-shadow: 0 0 0 1.5px var(--fil); overflow: hidden; }
   .nav button.on { background: none; }
   .cam-side { margin: 0; padding: 78px 34px 40px 10px; max-width: 640px; }
   body[data-screen="oggi"] header.top .bar { max-width: none; }

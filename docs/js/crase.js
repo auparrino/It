@@ -38,7 +38,7 @@
     var top = '<button class="btn ghost" id="crback">← ' + esc(H.back()) + "</button><h1>La crase en dos toques</h1>";
     if (S.i >= S.q.length) {
       return top + '<div class="card"><div class="scorebig"><b>' + S.ok + " / " + S.q.length + "</b><span>con las dos bien a la primera</span></div>" +
-        (S.mal.length ? "<h3>Para mirar otra vez</h3><ul class=\"exs\">" + S.mal.map(function (x) { return '<li><span class="it" lang="' + esc(H.tts()) + '">' + esc(x.s).replace("___", "<b>" + x.w + "</b>") + '</span><span class="es">' + H.mk(x.why) + "</span></li>"; }).join("") + "</ul>" : "") +
+        (S.mal.length ? "<h3>Para mirar otra vez</h3><ul class=\"exs fic\">" + S.mal.map(function (x) { return '<li><span class="it" lang="' + esc(H.tts()) + '">' + esc(x.s).replace("___", "<b>" + x.w + "</b>") + '</span><span class="es">' + H.mk(x.why) + "</span></li>"; }).join("") + "</ul>" : "") +
         '<div class="row"><button class="btn" id="crfin">Listo</button><button class="btn ghost" id="crmas">Otra vuelta</button></div></div>';
     }
     var x = S.q[S.i], fin = S.l != null, good = fin && S.p === x.pide && S.l === x.lleva, pl = /s$/.test(x.w) ? "as" : "a";

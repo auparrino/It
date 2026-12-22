@@ -107,11 +107,11 @@
       fig +
       us.map(function (u, i) {
         return '<section class="blk"><h2>' + (i + 1) + ". " + mk(u.t) + "</h2>" + (u.con ? '<p class="prcon"><b>Con qué:</b> ' + mk(u.con) + "</p>" : "") + (u.cuando ? '<p class="prcon"><b>Cuándo:</b> ' + mk(u.cuando) + "</p>" : "") +
-          '<ul class="exs">' + u.ex.map(function (e) { return '<li><span class="it">' + lang(e[0]) + '</span><span class="es">' + mk(e[1]) + '</span><button class="say" data-say="' + esc(e[0].replace(/\*/g, "")) + '" aria-label="escuchar">🔊</button></li>'; }).join("") + "</ul></section>";
+          '<ul class="exs fic">' + u.ex.map(function (e) { return '<li><span class="it">' + lang(e[0]) + '</span><span class="es">' + mk(e[1]) + '</span><button class="say" data-say="' + esc(e[0].replace(/\*/g, "")) + '" aria-label="escuchar">🔊</button></li>'; }).join("") + "</ul></section>";
       }).join("") +
       (later ? '<p class="muted">Tiene ' + later + (later === 1 ? " uso más" : " usos más") + ": aparece" + (later === 1 ? "" : "n") + " cuando el curso llega a esa gramática.</p>" : "") +
-      ((d.verbos || []).length ? '<section class="blk"><h2>La piden estos verbos y adjetivos</h2><ul class="exs">' + d.verbos.map(function (v) { return '<li><span class="it"><b>' + lang(v[0]) + '</b></span><span class="es">' + esc(v[1]) + (v[2] ? " · " + lang(v[2]) : "") + "</span></li>"; }).join("") + "</ul></section>" : "") +
-      ((d.fijas || []).length ? '<section class="blk"><h2>Expresiones hechas</h2><ul class="exs">' + d.fijas.map(function (v) { return '<li><span class="it">' + lang(v[0]) + '</span><span class="es">' + esc(v[1]) + "</span></li>"; }).join("") + "</ul></section>" : "") +
+      ((d.verbos || []).length ? '<section class="blk"><h2>La piden estos verbos y adjetivos</h2><ul class="exs fic">' + d.verbos.map(function (v) { return '<li><span class="it"><b>' + lang(v[0]) + '</b></span><span class="es">' + esc(v[1]) + (v[2] ? " · " + lang(v[2]) : "") + "</span></li>"; }).join("") + "</ul></section>" : "") +
+      ((d.fijas || []).length ? '<section class="blk"><h2>Expresiones hechas</h2><ul class="exs fic">' + d.fijas.map(function (v) { return '<li><span class="it">' + lang(v[0]) + '</span><span class="es">' + esc(v[1]) + "</span></li>"; }).join("") + "</ul></section>" : "") +
       (d.ojo ? '<div class="call warn"><b>La trampa</b><p>' + mk(d.ojo) + "</p></div>" : "") +
       (d.p === "a" && root.Crase && root.Crase.abierta(wk) ? '<button class="btn wide ghost" id="prcr">La crase en dos toques</button>' : "") +
       '<button class="btn wide" id="prgo">Ahora elegí vos · ' + items(p, wk).length + " preguntas</button>";

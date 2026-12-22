@@ -78,7 +78,7 @@
     return '<button class="btn ghost" id="vlist">← Todos</button>' +
       '<h1 class="prh"><span lang="' + esc(H.tts()) + '">' + esc(x.v) + "</span> <small>" + esc(x.es) + "</small></h1>" +
       '<p class="lead">' + mk(x.clave) + "</p>" +
-      '<ul class="exs">' + x.ej.map(function (e) { return '<li><span class="it">' + lang(e[0]) + '</span><span class="es">' + mk(e[1]) + '</span><button class="say" data-say="' + esc(e[0].replace(/\*/g, "")) + '" aria-label="escuchar">🔊</button></li>'; }).join("") + "</ul>" +
+      '<ul class="exs fic">' + x.ej.map(function (e) { return '<li><span class="it">' + lang(e[0]) + '</span><span class="es">' + mk(e[1]) + '</span><button class="say" data-say="' + esc(e[0].replace(/\*/g, "")) + '" aria-label="escuchar">🔊</button></li>'; }).join("") + "</ul>" +
       open.map(function (t) {
         var f = x.f[t.id], ps = f.length === D.personas.length ? D.personas : t.personas || D.personas;
         return '<section class="blk"><h2>' + lang(t.n) + ' <small class="muted">' + esc(t.es) + "</small></h2>" + (t.para ? '<p class="prcon">' + mk(t.para) + "</p>" : "") +

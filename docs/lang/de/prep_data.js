@@ -560,7 +560,7 @@
     /* ------------------------------------------- más de dos casos */
     { p: "zwischen", week: 14, es: "entre (dos)",
       idea: "En el medio de dos: dos cosas, dos horas, dos personas.",
-      caso: "Dos casos en el espacio: dativo si está en el medio (wo?), acusativo si va a parar ahí (wohin?). Con tiempo y con personas, dativo. Vale para las dos cosas que une *und*.",
+      caso: "Dos casos en el espacio: dativo si está en el medio (wo?), acusativo si va a parar ahí (wohin?). Con tiempo, y cuando algo es entre dos personas o dos ideas, dativo. Vale para las dos cosas que une *und*.",
       junta: [],
       usos: [
         { t: "Estar entre dos cosas", con: "muebles, edificios, ciudades: zwischen … und …", cuando: "Cuando algo está en el medio (wo?): dativo.", week: 14,
@@ -583,7 +583,7 @@
         { s: "Stell den Stuhl bitte ___ Bett und den Schrank!", a: "zwischen das", o: ["zwischen das", "zwischen dem", "zwischen der"], u: 1, why: "Va a parar al medio (wohin?): acusativo; *den Schrank* te lo confirma." },
         { s: "Kannst du ___ drei und vier Uhr kommen?", a: "zwischen", o: ["zwischen", "von", "um"], u: 2, why: "En ese rato, entre las tres y las cuatro: *zwischen … und*. *von* pediría *bis*." },
         { s: "Ich bin ___ Montag und Mittwoch in Wien.", a: "zwischen", o: ["zwischen", "von", "seit"], u: 2, why: "Con *und* en el medio, *zwischen*; con *bis* sería *von*." },
-        { s: "Was ist der Unterschied ___ „nach“ und „zu“?", a: "zwischen", o: ["zwischen", "unter", "von"], u: 3, why: "La diferencia entre dos cosas: *zwischen*." },
+        { s: "Was ist der Unterschied ___ „nach“ und „zu“?", a: "zwischen", o: ["zwischen", "unter", "neben"], u: 3, why: "La diferencia entre dos cosas: *zwischen*." },
         { s: "Sag es niemandem, das bleibt ___ dir und mir!", a: "zwischen", o: ["zwischen", "unter", "für"], u: 3, why: "Son dos personas, no un grupo: *zwischen*." }
       ] },
 
@@ -726,7 +726,7 @@
     /* ------------------------------------------ más con dativo */
     { p: "ab", week: 20, es: "a partir de, desde",
       idea: "Un punto de arranque: de ahí en adelante.",
-      caso: "Dativo: *ab dem 1. Mai*. Casi siempre va sin artículo, y entonces el caso no se ve.",
+      caso: "Dativo: *ab dem 1. Mai*. Casi siempre va sin artículo, y entonces el caso no se ve. Con tiempo también se usa el acusativo: *ab nächste Woche*.",
       junta: [],
       usos: [
         { t: "A partir de un momento", con: "días, horas, fechas; morgen, heute, jetzt", cuando: "Cuando algo empieza ahora o más adelante.", week: 20,
@@ -741,10 +741,10 @@
       ojo: "Nuestro «desde» son tres: si todavía no empezó, *ab Montag*; si ya empezó y sigue, *seit Montag*; si decís también hasta cuándo, *von Montag bis Freitag*. El *ab* de *abfahren* o *abholen* es un prefijo: ese va al final.",
       q: [
         { s: "___ morgen stehe ich früh auf!", a: "Ab", o: ["Ab", "Seit", "Vor"], u: 0, why: "Todavía no empezó: a partir de mañana, *ab*. *seit* mira para atrás." },
-        { s: "Heute ist das Café noch geschlossen, aber ___ Montag ist es wieder offen.", a: "ab", o: ["ab", "seit", "vor"], u: 0, why: "Empieza el lunes que viene y sigue: *ab Montag*." },
+        { s: "Heute ist das Café noch geschlossen, aber ___ Montag ist es wieder offen.", a: "ab", o: ["ab", "seit", "von"], u: 0, why: "Empieza el lunes que viene y sigue: *ab Montag*." },
         { s: "Der Film ist ___ sechzehn Jahren. Meine Tochter ist zwölf, sie darf ihn nicht sehen.", a: "ab", o: ["ab", "unter", "vor"], u: 1, why: "Dieciséis es la edad mínima: *ab sechzehn Jahren*." },
         { s: "Hier gibt es schon Zimmer ___ dreißig Euro, die großen kosten mehr.", a: "ab", o: ["ab", "seit", "aus"], u: 1, why: "Treinta es el precio mínimo: *ab dreißig Euro*." },
-        { s: "Wir fahren mit dem Bus nach Frankfurt, und ___ Frankfurt fliegen wir nach Buenos Aires.", a: "ab", o: ["ab", "bis", "nach"], u: 2, why: "El vuelo sale de ahí: *ab Frankfurt*." },
+        { s: "Wir fahren mit dem Bus nach Frankfurt, und ___ Frankfurt fliegen wir nach Buenos Aires.", a: "ab", o: ["ab", "bis", "zu"], u: 2, why: "El vuelo sale de ahí: *ab Frankfurt*." },
         { s: "Unser Zug fährt um acht ___ Berlin, wir steigen also dort ein.", a: "ab", o: ["ab", "seit", "unter"], u: 2, why: "Berlín es el punto de salida: *ab Berlin*." }
       ] },
 
@@ -821,7 +821,7 @@
         { s: "Wir sind ___ des Regens ans Meer gefahren, denn das Hotel war schon bezahlt.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 0, why: "La lluvia estaba en contra y fueron igual: *trotz*." },
         { s: "___ des Streiks ist unser Zug heute pünktlich gefahren.", a: "Trotz", o: ["Trotz", "Wegen", "Statt"], u: 0, why: "Con huelga uno espera que no salga, y salió: *trotz*." },
         { s: "Sie hat Angst vor Hunden, aber ___ ihrer Angst spielt sie mit unserem Hund.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 1, why: "*aber* avisa que pudo más que el miedo: *trotz*." },
-        { s: "___ seiner Krankheit arbeitet Opa jeden Tag im Garten.", a: "Trotz", o: ["Trotz", "Wegen", "Statt"], u: 1, why: "La enfermedad no lo frena: *trotz*." },
+        { s: "Opa soll im Bett bleiben, aber ___ seiner Krankheit arbeitet er im Garten.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 1, why: "La enfermedad debería frenarlo y no lo frena: *trotz*." },
         { s: "Anna ist ___ Fieber ins Büro gegangen. Ich finde das nicht gut.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 2, why: "La fiebre era un motivo para no ir, y fue igual: *trotz Fieber*." },
         { s: "Das Kind hat ___ Verbot Fußball in der Wohnung gespielt.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 2, why: "Estaba prohibido y lo hizo igual: *trotz Verbot*." }
       ] },
@@ -868,7 +868,7 @@
       ],
       verbos: [],
       fijas: [["stattdessen", "en cambio, en su lugar (solo)"]],
-      ojo: "«En tu lugar», si fueras vos, es *an deiner Stelle*, no *statt*. Y si no nombrás lo reemplazado, va *stattdessen*: *Er lernt nicht. Stattdessen spielt er*. No confundir con *stattfinden*, tener lugar.",
+      ojo: "«En tu lugar», cuando quiere decir «yo que vos», es *an deiner Stelle*, no *statt*. Y si no nombrás lo reemplazado, va *stattdessen*: *Er lernt nicht. Stattdessen spielt er*. No confundir con *stattfinden*, tener lugar.",
       q: [
         { s: "Er sitzt die ganze Nacht am Computer, ___ zu schlafen.", a: "statt", o: ["statt", "trotz", "wegen"], u: 0, why: "Hace una cosa en vez de la otra: *statt … zu*." },
         { s: "___ mit mir zu sprechen, hat sie eine Mail geschickt.", a: "Statt", o: ["Statt", "Trotz", "Während"], u: 0, why: "Con *zu sprechen* al final, «en vez de hablar»: *statt … zu*." },

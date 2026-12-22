@@ -32,7 +32,7 @@
       { id: "pres", n: "Präsens", es: "presente", week: 4, para: "Lo de ahora, lo de siempre y también lo que viene, si decís cuándo: *Morgen fahre ich*." },
       { id: "imp", n: "Imperativ", es: "imperativo", week: 9, para: "Pedir, invitar o dar instrucciones: a uno (*du*), a varios (*ihr*) o de usted (*Sie*)." },
       { id: "perf", n: "Perfekt", es: "pasado de la charla", week: 12, para: "Contar lo que pasó, sobre todo hablando. Con *haben* casi siempre; con *sein*, si hay movimiento o cambio de estado." },
-      { id: "praet", n: "Präteritum", es: "pasado del relato", week: 21, para: "Contar por escrito: cuentos, biografías, noticias. Hablando, solo con *sein*, *haben*, los modales y *es gab*." },
+      { id: "praet", n: "Präteritum", es: "pasado del relato", week: 21, para: "Contar por escrito: cuentos, biografías, noticias. Hablando, sobre todo con *sein*, *haben*, los modales y *es gab*." },
       { id: "fut", n: "Futur I", es: "futuro", week: 23, para: "Anunciar, prometer o suponer algo que viene: *werden* + infinitivo al final." },
       { id: "k2", n: "Konjunktiv II", es: "condicional; «si tuviera»", week: 25, para: "Lo imaginado, lo deseado y lo amable: *würde* + infinitivo, o la forma propia de los verbos más usados." }
     ],
@@ -116,7 +116,7 @@
             why: "*es* pide *wird*; el infinitivo *heißen* queda al final." }] },
 
       { v: "haben", es: "tener; haber", week: 4,
-        clave: "*du hast* y *er hat* pierden la *b*. Hablando, el pasado es *hatte*. No se dice *würde haben* sino *hätte*.",
+        clave: "*du hast* y *er hat* pierden la *b*. Hablando, el pasado es *hatte*. En vez de *würde haben* se usa *hätte*.",
         f: {
           pres: ["habe", "hast", "hat", "haben", "habt", "haben"],
           imp: ["", "hab", "", "", "habt", "haben Sie"],
@@ -191,8 +191,8 @@
             why: "En el imperativo de *du* la *e* de apoyo se queda: *arbeite*." },
           { t: "perf", s: "Sie hat gestern bis neun Uhr ___.", a: "gearbeitet", o: ["gearbeit", "gearbeitet", "gearbeiten"],
             why: "Es regular, con *e* de apoyo: *gearbeitet*." },
-          { t: "praet", s: "Von 1950 bis 1980 ___ mein Großvater als Koch.", a: "arbeitete", o: ["arbeitet", "arbeiteten", "arbeitete"],
-            why: "Las fechas piden pasado: *arbeitete*, con las dos sílabas *-te-te*." },
+          { t: "praet", s: "Mein Großvater war Koch und ___ dreißig Jahre in einem Hotel.", a: "arbeitete", o: ["arbeitet", "arbeiteten", "arbeitete"],
+            why: "El *war* te pone en el pasado: *arbeitete*, con las dos sílabas *-te-te*." },
           { t: "k2", s: "Wenn ich reich wäre, ___ ich nicht mehr arbeiten.", a: "würde", o: ["würde", "werde", "wurde"],
             why: "Trabajaría (imaginado): *würde* + infinitivo." }] },
 
@@ -609,7 +609,7 @@
             why: "El cambio *e → i* se queda en el imperativo: *gib*." },
           { t: "perf", s: "Hast du Lisa den Schlüssel ___?", a: "gegeben", o: ["gegebt", "gegibt", "gegeben"],
             why: "Irregular en *-en*, con la vocal del infinitivo: *gegeben*." },
-          { t: "praet", s: "1950 ___ es in unserem Dorf noch kein Telefon.", a: "gab", o: ["gab", "gibt", "gaben"],
+          { t: "praet", s: "Als mein Großvater ein Kind war, ___ es in unserem Dorf noch kein Telefon.", a: "gab", o: ["gab", "gibt", "gaben"],
             why: "El pasado de *es gibt* es *es gab*, siempre en singular." },
           { t: "k2", s: "Wenn es keine Autos ___, wäre die Stadt ruhig.", a: "gäbe", o: ["gibt", "gäbe", "gab"],
             why: "Es imaginado (si no hubiera autos): *gäbe*, con *ä*." }] },
@@ -1013,7 +1013,7 @@
         ej: [
           ["Ich *denke* oft an meine Kindheit.", "Pienso seguido en mi infancia."],
           ["Das *habe* ich mir *gedacht*.", "Me lo imaginaba."],
-          ["Viele *dachten*, die Titanic ist sicher.", "Muchos pensaban que el Titanic era seguro."]],
+          ["Damals *dachte* niemand an das Klima.", "En esa época nadie pensaba en el clima."]],
         q: [
           { t: "pres", s: "Du ___ zu viel!", a: "denkst", o: ["denke", "denkst", "denkt"],
             why: "*du* lleva *-st*: *denkst*." },
@@ -1021,7 +1021,7 @@
             why: "Imperativo de *du*: sin *-st*, *denk*." },
           { t: "perf", s: "Das habe ich auch ___.", a: "gedacht", o: ["gedacht", "gedenkt", "gedenken"],
             why: "Mixto: *gedacht*, con *a* y *-t*." },
-          { t: "praet", s: "Ich ___, du kommst heute nicht. Aber hier bist du!", a: "dachte", o: ["dachten", "dachte", "denkte"],
+          { t: "praet", s: "Ich ___, du kommst heute nicht. Und jetzt bist du hier!", a: "dachte", o: ["dachten", "dachte", "denkte"],
             why: "Mixto: *dachte*; *denkte* no existe." },
           { t: "k2", s: "Was ___ deine Eltern denken, wenn sie das wüssten?", a: "würden", o: ["werden", "wurden", "würden"],
             why: "No lo saben: ¿qué pensarían?, *würden*." }] },
@@ -1063,7 +1063,7 @@
         ej: [
           ["Heute *bleibe* ich zu Hause.", "Hoy me quedo en casa."],
           ["Wie lange *seid* ihr in Rom *geblieben*?", "¿Cuánto se quedaron en Roma?"],
-          ["Die Berliner Mauer *blieb* 28 Jahre stehen.", "El Muro de Berlín siguió en pie 28 años."]],
+          ["Goethe *blieb* fast zwei Jahre in Italien.", "Goethe se quedó casi dos años en Italia."]],
         q: [
           { t: "pres", s: "Am Sonntag ___ wir zu Hause.", a: "bleiben", o: ["bleibt", "bleibst", "bleiben"],
             why: "*wir* va igual al infinitivo: *bleiben*." },
@@ -1447,7 +1447,7 @@
             why: "Irregular en *-en* y sin diéresis: *gewachsen*." },
           { t: "praet", s: "Im Garten ___ damals schöne Blumen.", a: "wuchsen", o: ["wuchs", "wachsten", "wuchsen"],
             why: "El sujeto es *schöne Blumen*, plural: *wuchsen*." },
-          { t: "fut", s: "Die Stadt ___ in Zukunft weiter wachsen.", a: "wird", o: ["wird", "werden", "wirst"],
+          { t: "fut", s: "Die Stadt ___ in den nächsten Jahren schnell wachsen.", a: "wird", o: ["wird", "werden", "wirst"],
             why: "*die Stadt* es una: *wird* + infinitivo." }] },
 
       { v: "schließen", es: "cerrar", week: 21,
@@ -1517,7 +1517,7 @@
           ["1949 *wurde* Adenauer Bundeskanzler.", "En 1949 Adenauer pasó a ser canciller."]],
         q: [
           { t: "pres", s: "Im Winter ___ es früh dunkel.", a: "wird", o: ["werdet", "wirst", "wird"],
-            why: "*es* pide *wird*, con *i* y una sola *d*." },
+            why: "*es* pide *wird*, con *i* y sin *-t*." },
           { t: "pres", s: "Du ___ bald Vater!", a: "wirst", o: ["wirst", "werdest", "wird"],
             why: "*du* pierde la *e* de la raíz: *wirst*." },
           { t: "perf", s: "Meine Schwester ___ Ärztin geworden.", a: "ist", o: ["sind", "ist", "hat"],
