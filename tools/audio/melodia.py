@@ -89,7 +89,7 @@ def after_stress(voice, sentence):
 
 
 def f0_of(x, sr, fast=False):
-    if fast:                                      # enough to see how a statement ends
+    if fast:                                      # enough to choose among versions
         return pw.dio(x, sr, f0_floor=65, f0_ceil=480)
     f, t = pw.harvest(x, sr, f0_floor=65, f0_ceil=480)
     return f, t
@@ -209,9 +209,11 @@ def say(voice, text, lang):
         final = FINAL[lang] if kd == "total" else None
         k = after_stress(voice, p) if final else 1
         tries = []
-        for _ in range(8 if final else 1):
+        for _ in range(6 if final else 1):
             x, sr = piper(voice, p)
-            m = miss(shape(x, sr), final, k) if final else 0
+            m = miss(shape(x, sr, True), final, k) if final else 0
+            if final and m <= 0.8:
+                m = miss(shape(x, sr), final, k)       # the quick look can be an octave off: confirmed
             tries.append((m, len(tries), x))
             if m <= 0.8:
                 break
@@ -219,9 +221,20 @@ def say(voice, text, lang):
         m, _, x = tries[0]
         if final and m > 0.8:
             # corrected, and measured again: the best of the three nearest ones
-            fixed = [bend(y, sr, final, k) for _, _, y in tries[:3]]
-            x = min(fixed, key=lambda y: miss(shape(y, sr), final, k))
-            did.append("corregida" if miss(shape(x, sr), final, k) <= 2 else "dudosa")
+            fixed = None
+            for turn in range(3):
+                for _, _, y in tries[:3]:
+                    z = bend(y, sr, final, k)
+                    mz = miss(shape(z, sr), final, k)
+                    if fixed is None or mz < fixed[0]:
+                        fixed = (mz, z)
+                    if mz <= 1:
+                        break
+                if fixed[0] <= 2:
+                    break
+                tries = [(0, i, piper(voice, p)[0]) for i in range(3)]      # another three to correct
+            x = fixed[1]
+            did.append("corregida" if fixed[0] <= 2 else "dudosa")
         elif final:
             did.append("elegida")
         if out:
