@@ -80,6 +80,11 @@ Preposiciones y contracciones (sul, às, im, στον), en los cuatro idiomas:
 14. **La crase en dos toques** (portugués): ¿pide a?, ¿lleva a? Contra a, as y há.
 15. **La preposición que pide el verbo**: pensare a, gostar de, warten auf.
 16. **La preposición que pide el lugar**: in Italia, a Roma, dal medico; nach, zu, in.
+17. **Una ficha por preposición**: «con qué se usan, cuándo y demás, porque si no
+    siento que no las aprendí». La idea de fondo, los usos con ejemplos, los
+    verbos y expresiones que la piden, con qué artículos se junta y la trampa del
+    castellano; al final, preguntas que dicen qué uso era. Primero se explica y
+    después se elige: los puntos 11 a 16 llevan siempre a su ficha.
 
 Descartadas por el alumno (diciembre de 2026): ver todas las formas al tocar un
 sustantivo, la pantalla de pares confundidos, los libros con color, las palabras
