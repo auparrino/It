@@ -1,0 +1,48 @@
+{
+ "week": 14,
+ "level": "A2",
+ "title": "Wohin mit dem Schrank?",
+ "genre": "Umzug live",
+ "es": "Lucía se muda por fin al departamento de Giesing y Jonas la ayuda, con el micrófono en la mano. Hay cajas por todas partes, un ropero pesado y una visita inesperada.",
+ "speakers": ["Jonas", "Lucía"],
+ "sexes": ["m", "f"],
+ "turns": [
+  ["A", "Hier ist Radio Kastanie, live aus Giesing! Lucía ist heute umgezogen, und ich helfe ihr. Lucía, wo sind wir?"],
+  ["B", "In meinem Wohnzimmer! Aber man sieht nur Kartons. Sie stehen auf dem Boden, auf dem Sofa und im Flur."],
+  ["A", "Und wo ist der Kaffee?"],
+  ["B", "Das weiß ich nicht. Komm, wir stellen zuerst den Schrank an die Wand, zwischen das Fenster und die Tür."],
+  ["A", "Puh, ist der schwer! So, jetzt steht er. Und der Spiegel? Hängen wir ihn über das Sofa?"],
+  ["B", "Nein, in den Flur, neben die Tür. Und den Teppich legen wir ins Schlafzimmer, vor das Bett."],
+  ["A", "Gut. Oh! Auf deinem Bett liegt schon jemand: eine Katze!"],
+  ["B", "Das ist die Katze von Herrn Huber. Sie kommt immer über den Balkon und legt sich auf mein Kissen."],
+  ["A", "Und wo ist Herr Huber?"],
+  ["B", "Er sitzt in der Küche und isst Kuchen. Er hat mir ein Geschenk gebracht: eine Lampe. Sie ist alt und sehr hässlich."],
+  ["A", "Und wohin hängst du sie? An die Decke?"],
+  ["B", "Pst, er kann uns hören! Ich stelle sie in die Ecke, hinter den Schrank."],
+  ["A", "Hinter den Schrank! Und was liegt hier in der Schublade?"],
+  ["B", "Mein Mate! Ich habe ihn zwei Tage gesucht! Komm, wir machen eine Pause. Die Stühle stehen noch im Auto, aber wir können auf den Kartons sitzen."]
+ ],
+ "gloss": {
+  "live": "en vivo",
+  "immer": "siempre",
+  "Puh": "uf",
+  "schwer": "pesado",
+  "legt sich": "se acuesta",
+  "hässlich": "feo, fea",
+  "hören": "oír, escuchar",
+  "gesucht": "busqué (suchen: buscar)",
+  "Pause": "pausa, descanso"
+ },
+ "questions": [
+  ["Wohin stellen Jonas und Lucía den Schrank?", ["Neben die Tür im Flur", "Zwischen das Fenster und die Tür", "Vor das Bett im Schlafzimmer", "Hinter das Sofa"], "Zwischen das Fenster und die Tür"],
+  ["Wie findet Lucía die Lampe von Herrn Huber?", ["Zu klein", "Sehr gemütlich", "Zu teuer", "Nicht schön"], "Nicht schön"],
+  ["Wo sitzen Jonas und Lucía in der Pause?", ["Auf den Stühlen", "Auf dem Sofa", "Auf den Kartons", "In der Küche"], "Auf den Kartons"]
+ ],
+ "info": [
+  ["Der Spiegel hängt jetzt über dem Sofa.", false],
+  ["Herr Huber isst in der Küche Kuchen.", true],
+  ["Der Mate liegt in der Schublade.", true]
+ ],
+ "grammatica": {"label": "las preposiciones de dos casos: wo? con dativo, wohin? con acusativo", "forme": ["In meinem Wohnzimmer", "auf dem Boden", "im Flur", "an die Wand", "zwischen das Fenster und die Tür", "in den Flur", "ins Schlafzimmer", "vor das Bett", "Auf deinem Bett", "über den Balkon", "auf mein Kissen", "in der Küche", "in die Ecke", "hinter den Schrank", "auf den Kartons"]},
+ "parole": [["stellen", "stellen"], ["stehen", "stehen"], ["legen", "legen"], ["liegt", "liegen"], ["hängen", "hängen"], ["umgezogen", "umziehen"], ["Kartons", "der Karton"], ["Wand", "die Wand"], ["Decke", "die Decke"], ["Boden", "der Boden"], ["Schublade", "die Schublade"], ["Kissen", "das Kissen"], ["Spiegel", "der Spiegel"], ["Teppich", "der Teppich"]]
+}

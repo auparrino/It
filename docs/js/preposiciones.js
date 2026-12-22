@@ -22,11 +22,14 @@
   var JUNTA = {};
   // a fused form that is also another word of the language: not opened in a text
   var DUDOSA = {}; ((root.PREP_DATA || {}).dudosas || []).forEach(function (w) { DUDOSA[w] = 1; });
-  L.forEach(function (d) { (d.junta || []).forEach(function (j) { if (!JUNTA[j[1].toLowerCase()]) JUNTA[j[1].toLowerCase()] = { p: d.p, art: j[0], w: j[1], week: d.week }; }); });
+  // «num (o em um)» → num; «depois do» is two words: the card shows it, a text does not open it
+  function una(j) { return String(j[1]).replace(/\s*\(.*\)\s*$/, ""); }
+  L.forEach(function (d) { (d.junta || []).forEach(function (j) { var w = una(j), k = w.toLowerCase(); if (!/\s/.test(k) && !JUNTA[k]) JUNTA[k] = { p: d.p, art: j[0], w: w, week: d.week }; }); });
 
   function byId(p) { return L.filter(function (d) { return d.p === p; })[0] || null; }
   function abierta(p, week) { var d = byId(p); return !!d && d.week <= (week || 1); }
-  function partes(w) { w = String(w || "").toLowerCase(); return DUDOSA[w] ? null : JUNTA[w] || null; }
+  // suelta: a word on its own, with nothing after it to tell «nos» (em + os) from «nos» (us)
+  function partes(w, suelta) { w = String(w || "").toLowerCase(); return suelta && DUDOSA[w] ? null : JUNTA[w] || null; }
   function mezcla(a, rnd) {
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor((rnd || Math.random)() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
@@ -48,7 +51,7 @@
   /* Both ways: the pieces give the word, the word gives its pieces. */
   function fusion(week, rnd, n) {
     var all = [];
-    L.forEach(function (d) { if (d.week <= (week || 1)) (d.junta || []).forEach(function (j) { all.push({ p: d.p, art: j[0], w: j[1] }); }); });
+    L.forEach(function (d) { if (d.week <= (week || 1)) (d.junta || []).forEach(function (j) { var w = una(j); if (!/\s/.test(w)) all.push({ p: d.p, art: j[0], w: w }); }); });
     if (all.length < 4) return [];
     var ws = all.map(function (x) { return x.w; }), sum = function (x) { return x.p + " + " + x.art; };
     var uniq = function (a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); };
@@ -76,7 +79,7 @@
     var wk = week(), junta = L.some(function (d) { return d.week <= wk && (d.junta || []).length; });
     return '<button class="btn ghost" id="prback">← ' + esc(H.back()) + "</button><h1>Preposiciones</h1>" +
       '<p class="lead">Una ficha por cada una: para qué se usa, cuándo y con qué. Al final, elegís.</p>' +
-      (junta ? '<button class="btn wide" id="prfus">' + svg("piezas", 22) + " Juntar las piezas: " + L.filter(function (d) { return d.week <= wk && (d.junta || []).length; }).slice(0, 2).map(function (d) { return esc(d.p + " + " + d.junta[0][0]) + " → " + esc(d.junta[0][1]); }).join(", ") + "…</button>" : "") +
+      (junta ? '<button class="btn wide" id="prfus">' + svg("piezas", 22) + " Juntar las piezas: " + L.filter(function (d) { return d.week <= wk && (d.junta || []).length > 1; }).sort(function (a, b) { return b.junta.length - a.junta.length; }).slice(0, 2).map(function (d) { return esc(d.p + " + " + d.junta[0][0]) + " → " + esc(d.junta[0][1]); }).join(", ") + "…</button>" : "") +
       '<div class="filas prs">' + L.map(function (d) {
         var open = d.week <= wk, b = best(d.p);
         return '<button class="fila" ' + (open ? 'data-prep="' + esc(d.p) + '"' : "disabled") + '><b class="prp" lang="' + esc(H.tts()) + '">' + esc(d.p) + "</b><span><b>" + esc(d.es) + "</b><small>" + mk(d.idea) + "</small></span><i>" +
@@ -100,10 +103,10 @@
       fig +
       us.map(function (u, i) {
         return '<section class="blk"><h2>' + (i + 1) + ". " + mk(u.t) + "</h2>" + (u.con ? '<p class="prcon"><b>Con qué:</b> ' + mk(u.con) + "</p>" : "") + (u.cuando ? '<p class="prcon"><b>Cuándo:</b> ' + mk(u.cuando) + "</p>" : "") +
-          '<ul class="exs">' + u.ex.map(function (e) { return '<li><span class="it">' + lang(e[0]) + '</span><span class="es">' + esc(e[1]) + '</span><button class="say" data-say="' + esc(e[0].replace(/\*/g, "")) + '" aria-label="escuchar">🔊</button></li>'; }).join("") + "</ul></section>";
+          '<ul class="exs">' + u.ex.map(function (e) { return '<li><span class="it">' + lang(e[0]) + '</span><span class="es">' + mk(e[1]) + '</span><button class="say" data-say="' + esc(e[0].replace(/\*/g, "")) + '" aria-label="escuchar">🔊</button></li>'; }).join("") + "</ul></section>";
       }).join("") +
       (later ? '<p class="muted">Tiene ' + later + (later === 1 ? " uso más" : " usos más") + ": aparece" + (later === 1 ? "" : "n") + " cuando el curso llega a esa gramática.</p>" : "") +
-      ((d.verbos || []).length ? '<section class="blk"><h2>La piden estos verbos y adjetivos</h2><ul class="exs">' + d.verbos.map(function (v) { return '<li><span class="it"><b>' + lang(v[0]) + "</b> · " + esc(v[1]) + '</span><span class="es">' + lang(v[2] || "") + "</span></li>"; }).join("") + "</ul></section>" : "") +
+      ((d.verbos || []).length ? '<section class="blk"><h2>La piden estos verbos y adjetivos</h2><ul class="exs">' + d.verbos.map(function (v) { return '<li><span class="it"><b>' + lang(v[0]) + '</b></span><span class="es">' + esc(v[1]) + (v[2] ? " · " + lang(v[2]) : "") + "</span></li>"; }).join("") + "</ul></section>" : "") +
       ((d.fijas || []).length ? '<section class="blk"><h2>Expresiones hechas</h2><ul class="exs">' + d.fijas.map(function (v) { return '<li><span class="it">' + lang(v[0]) + '</span><span class="es">' + esc(v[1]) + "</span></li>"; }).join("") + "</ul></section>" : "") +
       (d.ojo ? '<div class="call warn"><b>La trampa</b><p>' + mk(d.ojo) + "</p></div>" : "") +
       '<button class="btn wide" id="prgo">Ahora elegí vos · ' + items(p, wk).length + " preguntas</button>";

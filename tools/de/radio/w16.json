@@ -1,0 +1,61 @@
+{
+ "week": 16,
+ "level": "A2",
+ "title": "Der warme Wind aus den Alpen",
+ "genre": "Wetter live",
+ "es": "Leni sube los 306 escalones del «Alter Peter», la torre de la iglesia más vieja del centro, un día de Föhn: el viento cálido de los Alpes que en Múnich trae cielo azul, montañas a la vista y dolores de cabeza.",
+ "speakers": ["Vroni", "Leni"],
+ "sexes": ["f", "f"],
+ "turns": [
+  ["A", "Grüß Gott, liebe Hörer! Heute ist der Himmel über München ganz blau, und die Temperatur ist im November so hoch wie im Mai. Unsere Reporterin Leni steht auf dem Turm vom Alten Peter. Leni, wie ist das Wetter da oben?"],
+  ["B", "Servus, Vroni! Wunderbar! Der Turm hat dreihundertsechs Stufen, aber hier ist der schönste Platz in München!"],
+  ["A", "Was siehst du?"],
+  ["B", "Ich sehe die Alpen! Gestern war es bewölkt, und man hat nichts gesehen. Heute sind die Berge viel näher als gestern!"],
+  ["A", "Ja, das ist der Föhn, der warme Wind aus den Alpen. Er ist wärmer als die Luft in der Stadt. Siehst du auch die Zugspitze?"],
+  ["B", "Ja! Sie ist der höchste Berg in Deutschland, fast dreitausend Meter. Oben liegt schon Schnee."],
+  ["A", "Und wo ist das Wetter besser, in München oder in Hamburg?"],
+  ["B", "In München natürlich! In Hamburg gibt es viel mehr Regen."],
+  ["A", "Vorsicht! Das glauben alle, aber in München regnet es im Jahr mehr als in Hamburg."],
+  ["B", "Wirklich? Das darf Jonas nicht hören! Und welche Jahreszeit gefällt dir am besten?"],
+  ["A", "Der Frühling, denn dann öffnen die Biergärten. Und dir?"],
+  ["B", "Ich mag den Herbst am liebsten. Im Sommer gibt es zu viele Gewitter, und im Winter sind die Tage am kürzesten."],
+  ["A", "Aber der Föhn ist nicht für alle schön. Herr Huber hat mir heute geschrieben: „Mein Kopf ist größer als der Turm!“"],
+  ["B", "Der arme Herr Huber! Morgen geht es ihm besser: Es regnet, und es ist zehn Grad kälter."]
+ ],
+ "gloss": {
+  "Grüß Gott": "buen día (saludo del sur de Alemania y de Austria)",
+  "liebe Hörer": "queridos oyentes",
+  "Himmel": "cielo",
+  "Turm": "torre",
+  "vom": "del",
+  "da oben": "ahí arriba",
+  "Servus": "hola (en Baviera y en Austria)",
+  "Wunderbar": "maravilloso",
+  "Stufen": "escalones",
+  "Platz": "lugar",
+  "Föhn": "viento cálido y seco que baja de los Alpes",
+  "arme": "pobre",
+  "Luft": "aire",
+  "fast": "casi",
+  "natürlich": "por supuesto",
+  "Vorsicht": "cuidado",
+  "glauben": "creer",
+  "Wirklich": "¿en serio?",
+  "hören": "oír, escuchar",
+  "denn": "porque",
+  "öffnen": "abrir",
+  "Kopf": "cabeza"
+ },
+ "questions": [
+  ["Was hat man gestern vom Turm nicht gesehen?", ["Die Häuser", "Die Alpen", "Den Regen", "Die Straßen"], "Die Alpen"],
+  ["Was sagt Vroni über den Regen?", ["In Hamburg regnet es am meisten", "In München regnet es mehr als in Hamburg", "In München regnet es nie im Herbst", "Es regnet in München so viel wie in Hamburg"], "In München regnet es mehr als in Hamburg"],
+  ["Welche Jahreszeit mag Leni am liebsten?", ["Den Frühling", "Den Sommer", "Den Herbst", "Den Winter"], "Den Herbst"]
+ ],
+ "info": [
+  ["Auf der Zugspitze liegt schon Schnee.", true],
+  ["Morgen ist es wärmer als heute.", false],
+  ["Vroni mag den Winter am liebsten.", false]
+ ],
+ "grammatica": {"label": "comparar: -er als, so … wie, am …-sten y el superlativo delante del sustantivo", "forme": ["so hoch wie", "der schönste Platz", "viel näher als", "wärmer als", "der höchste Berg", "besser", "mehr als", "am besten", "am liebsten", "am kürzesten", "größer als", "kälter"]},
+ "parole": [["Wetter", "das Wetter"], ["Wind", "der Wind"], ["Regen", "der Regen"], ["regnet", "regnen"], ["Schnee", "der Schnee"], ["Gewitter", "das Gewitter"], ["Jahreszeit", "die Jahreszeit"], ["Frühling", "der Frühling"], ["Sommer", "der Sommer"], ["Herbst", "der Herbst"], ["Winter", "der Winter"], ["bewölkt", "bewölkt"], ["Temperatur", "die Temperatur"]]
+}

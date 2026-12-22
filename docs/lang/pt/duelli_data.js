@@ -900,6 +900,133 @@
       B("Caro João, ___ o convite para a palestra.", "agradeço-lhe", "lhe agradeço", "Caro João", "Tras el vocativo: *agradeço-lhe*."),
       B("Senhora presidente, ___ cordialmente em nome da equipe.", "cumprimento-a", "a cumprimento", "Senhora presidente", "Al principio, ênclise: *cumprimento-a*."),
       B("Prezados alunos, ___ para a cerimônia de formatura.", "convidamo-los", "os convidamos", "Prezados alunos", "Al principio, ênclise: *convidamo-los* (la *-s* de *-mos* cae ante *-los*).")
+    ] },
+
+    // Preposiciones (4.0).  Semana 9: cuáles se funden con el artículo (em,
+    // de, a, por) y cuáles nunca al escribir (com, para, sem, sobre, contra,
+    // entre).  *pra* y *pro* son del habla: por eso esas oraciones dicen que
+    // es un texto escrito.
+    { id: "junta", week: 9, title: "na o com a", sub: "las que se juntan con el artículo y las que no", items: [
+      A("A Bia trabalha ___ Biblioteca Nacional, no Centro do Rio.", "na", "em a", "Biblioteca Nacional", "*em + a* se junta siempre: *a biblioteca*, *na biblioteca*."),
+      A("O Palácio ___ Catete é um museu com um jardim lindo.", "do", "de o", "Catete", "*de + o* se junta siempre: *o Catete*, *do Catete*."),
+      A("No domingo a gente vai ___ Maracanã ver o jogo.", "ao", "a o", "Maracanã", "*a + o* se junta siempre: *o Maracanã*, *ao Maracanã*."),
+      A("Muitos turistas passeiam ___ ruas de Ouro Preto à noite.", "pelas", "por as", "ruas", "*por + as* = *pelas*. «Por as» no existe."),
+      A("Eu gosto muito ___ músicas do Chico Buarque.", "das", "de as", "músicas", "*gostar de* + *as músicas* = *das músicas*."),
+      A("À noite, os estudantes conversam ___ bares da Lapa.", "nos", "em os", "bares", "*em + os* = *nos*. «Em os» no existe."),
+      B("Todo domingo eu almoço ___ família da Bia em Niterói.", "com a", "coa", "família", "*com* no se junta con el artículo: *com a família*."),
+      B("Estou falando ___ garçom sobre a conta.", "com o", "co", "falando", "*falar com* + *o garçom*: *com o*, siempre en dos palabras."),
+      B("Num relatório: o ministro viaja ___ Argentina na quarta.", "para a", "pra", "Num relatório", "Al escribir, *para* no se junta: *para a Argentina*. *Pra* es del habla."),
+      B("Num jornal: o presidente vai ___ Chile amanhã.", "para o", "pro", "Num jornal", "En un texto, *para o Chile*. *Pro* se dice, pero no se escribe en un diario."),
+      B("Estou lendo um livro ___ história do Brasil.", "sobre a", "na", "livro", "El tema de un libro: *sobre*, que nunca se junta: *sobre a história*."),
+      B("Não posso entrar em casa ___ chave do João.", "sem a", "na", "Não posso entrar", "Falta la llave: *sem*, que nunca se junta: *sem a chave*."),
+      A("A Argentina e o Brasil ficam ___ América do Sul.", "na", "em a", "América", "*em + a* = *na*: *a América*, *na América*."),
+      A("O preço ___ livros é um problema para os estudantes.", "dos", "de os", "livros", "*de + os* = *dos*: *os livros*, *o preço dos livros*."),
+      A("Todo sábado eu corro ___ calçadão de Copacabana.", "pelo", "por o", "calçadão", "*por + o* = *pelo*. «Por o» no existe."),
+      A("Brasília é a capital ___ país desde 1960.", "do", "de o", "país", "*de + o* = *do*: *o país*, *a capital do país*."),
+      B("Numa carta: este dinheiro é ___ escola do bairro.", "para a", "pra", "Numa carta", "Al escribir, *para a escola*, en dos palabras. *Pra* queda para la charla."),
+      B("O Flamengo joga ___ Vasco no domingo.", "contra o", "no", "Flamengo", "Un club juega *contra* otro, y *contra* nunca se junta: *contra o Vasco*."),
+      B("A loja fica ___ banco e a farmácia.", "entre o", "no", "e a farmácia", "En medio de dos cosas: *entre*, que nunca se junta: *entre o banco e a farmácia*."),
+      B("A Bia mora ___ pais em Niterói.", "com os", "cos", "pais", "Compañía: *com os pais*, en dos palabras.")
+    ] },
+
+    // Semana 9: el artículo definido o el indefinido dentro de la
+    // contracción.  *num* y *em um* valen igual: el contraste es otro.
+    { id: "nonum", week: 9, title: "no o num", sub: "uno que ya se sabe cuál es, o uno cualquiera (num = em um)", items: [
+      A("Brasília fica ___ centro do Brasil.", "no", "num", "do Brasil", "Hay un solo centro del Brasil: *no centro*."),
+      A("O presidente argentino trabalha ___ Casa Rosada.", "na", "numa", "Casa Rosada", "Hay una sola: *a Casa Rosada*, *na Casa Rosada*."),
+      A("Tem um café e um bar na praça: eu estou ___ café, e a Bia, no bar.", "no", "num", "no bar", "El café ya se nombró, como el bar: *no café*, *no bar*."),
+      A("A Bia mora ___ primeiro andar, e eu, no terceiro.", "no", "num", "primeiro", "Hay un solo primer piso: *no primeiro andar*."),
+      A("___ dia 7 de setembro, o Brasil comemora a independência.", "No", "Num", "7 de setembro", "Una fecha precisa: *no dia 7*."),
+      A("Chove muito ___ Amazônia.", "na", "numa", "Amazônia", "Hay una sola: *a Amazônia*, *na Amazônia*."),
+      B("A Bia trabalha ___ livraria, mas eu não sei qual.", "numa", "na", "não sei qual", "No se sabe cuál: *numa livraria*, en una."),
+      B("Quero morar ___ cidade com praia: Salvador, Recife, Fortaleza…", "numa", "na", "Salvador, Recife", "Cualquiera de varias: *numa cidade*, en una."),
+      B("Eles moram ___ dos bairros mais antigos do Rio.", "num", "no", "dos bairros", "Uno entre varios: *um dos bairros*, *num dos bairros*."),
+      B("Um dia eu vou morar ___ casa com jardim, não sei onde.", "numa", "na", "não sei onde", "Todavía no existe para vos: *numa casa*, en una."),
+      B("A Bia mora ___ prédio, e o João mora em outro.", "num", "no", "em outro", "Uno y otro: *num prédio*, *em outro*."),
+      B("Hoje a gente janta ___ restaurante qualquer, sem reserva.", "num", "no", "qualquer", "*Qualquer* = cualquiera: *num restaurante qualquer*."),
+      A("O João está ___ cozinha da casa dele, fazendo café.", "na", "numa", "da casa dele", "La cocina de su casa es una: *na cozinha*."),
+      A("O Brasil joga hoje ___ mesmo estádio de ontem.", "no", "num", "mesmo", "El mismo de ayer: ya se sabe cuál es, *no mesmo estádio*."),
+      A("A gente passa o domingo ___ praia mais bonita do Rio.", "na", "numa", "mais bonita", "La más linda es una sola: *na praia mais bonita*."),
+      A("O Cristo Redentor fica ___ alto do Corcovado.", "no", "num", "do Corcovado", "El morro tiene una sola cima: *no alto do Corcovado*."),
+      B("O Pedro trabalha ___ empresa alemã, uma das muitas de São Paulo.", "numa", "na", "uma das muitas", "Una entre muchas: *numa empresa*."),
+      B("Vamos tomar um chope ___ desses bares?", "num", "no", "desses bares", "Uno de esos: *um desses bares*, *num desses bares*."),
+      B("Quero passar as férias ___ ilha sem carros. Tem várias no Brasil.", "numa", "na", "Tem várias", "Hay varias y no se dice cuál: *numa ilha*."),
+      B("Moro ___ rua tranquila. O nome é Rua das Flores.", "numa", "na", "O nome é", "Se nombra por primera vez: *numa rua*; después se dice cuál.")
+    ] },
+
+    // Semana 36: la crase en plural.  *as* si es sujeto u objeto directo, o
+    // si ya hay otra preposición (para as, desde as).  Sin «até as», que
+    // vale también con crase.
+    { id: "crasepl", week: 36, title: "às o as", sub: "las horas y los plurales: ¿hay una a más?", items: [
+      A("O debate começa ___ oito horas em ponto.", "às", "as", "começa", "A qué hora empieza: *a + as* = *às oito*."),
+      A("O Congresso vota o projeto ___ três da tarde.", "às", "as", "da tarde", "A qué hora: *às três da tarde*."),
+      A("Em 1984, milhões de brasileiros foram ___ ruas pedir eleições diretas.", "às", "as", "foram", "*ir a* + *as ruas* = *às ruas*. Truco: *foram ao centro*."),
+      A("Ninguém deu importância ___ palavras do velho.", "às", "as", "importância", "*dar importância a* + *as palavras* = *às palavras*."),
+      A("___ vezes eu penso em voltar para Rosário.", "Às", "As", "vezes", "«A veces» es una expresión hecha con crase: *às vezes*."),
+      A("Saímos ___ pressas para não perder o trem.", "às", "as", "pressas", "«A las apuradas»: *às pressas*, siempre con crase."),
+      B("Passei ___ oito horas da viagem lendo Machado de Assis.", "as", "às", "da viagem", "No dice a qué hora, dice cuánto duró: *passei as oito horas*."),
+      B("A gente está aqui desde ___ sete da manhã.", "as", "às", "desde", "Ya hay preposición, *desde*: queda solo el artículo, *desde as sete*."),
+      B("O jantar ficou para ___ nove.", "as", "às", "para", "Ya hay preposición, *para*: *para as nove*, sin crase."),
+      B("Em 1888, a Lei Áurea libertou ___ pessoas escravizadas.", "as", "às", "libertou", "*libertar* va sin *a*: queda solo el artículo, *as pessoas*."),
+      B("O povo ocupou ___ ruas depois do jogo.", "as", "às", "ocupou", "*ocupar* va sin *a*: *ocupou as ruas*. Truco: *ocupou o centro*, no «ao»."),
+      B("___ três horas de espera no posto de saúde foram um horror.", "As", "Às", "foram um horror", "Es el sujeto (¿qué fue un horror?): *as três horas*, sin crase."),
+      A("A biblioteca fecha ___ seis, de segunda a sexta.", "às", "as", "fecha", "A qué hora cierra: *às seis*."),
+      A("O presidente fez uma visita ___ cidades do Nordeste.", "às", "as", "uma visita", "*uma visita a* + *as cidades* = *às cidades*. Truco: *uma visita ao Recife antigo*."),
+      A("Nem todos têm acesso ___ universidades públicas.", "às", "as", "acesso", "*acesso a* + *as universidades* = *às universidades*."),
+      A("Ela só diz a verdade ___ amigas mais velhas.", "às", "as", "diz", "Decirle algo a alguien: *dizer a* + *as amigas* = *às amigas*."),
+      B("Perdi ___ duas primeiras horas do debate.", "as", "às", "Perdi", "¿Qué perdí? Las dos horas: *perder* va sin *a*."),
+      B("Os estudantes leram ___ crônicas da Clarice Lispector.", "as", "às", "leram", "*ler* va sin *a*: *leram as crônicas*."),
+      B("Ontem encontrei ___ amigas da minha mãe no teatro.", "as", "às", "encontrei", "No hay «a» de persona: *encontrei as amigas*, como *encontrei os amigos*."),
+      B("O professor corrigiu ___ provas no domingo.", "as", "às", "corrigiu", "*corrigir* va sin *a*: *corrigiu as provas*.")
+    ] },
+
+    // Semana 14: la preposición que pide el verbo.
+    { id: "deem", week: 14, title: "de o em", sub: "la que pide el verbo", items: [
+      A("Você gosta ___ política ou prefere futebol?", "de", "em", "gosta", "*gostar de*, siempre."),
+      A("O país precisa ___ mais professores.", "de", "em", "precisa", "*precisar de* algo = necesitar algo."),
+      A("Eu me lembro ___ nome daquele professor.", "do", "no", "me lembro", "*lembrar-se de* = acordarse de: *do nome*."),
+      A("A democracia depende ___ participação de todos.", "da", "na", "depende", "*depender de*: *da participação*."),
+      A("O Rafa se esqueceu ___ aniversário da própria mãe!", "do", "no", "se esqueceu", "*esquecer-se de* = olvidarse de: *do aniversário*."),
+      A("Meu avô gosta ___ contar histórias da guerra.", "de", "em", "gosta", "También con un verbo detrás: *gostar de contar*."),
+      B("Muita gente ainda não acredita ___ mudança do clima.", "na", "da", "acredita", "*acreditar em* = creer en: *na mudança*."),
+      B("Penso muito ___ minha avó, que mora longe.", "na", "da", "Penso", "*pensar em*: *na minha avó*."),
+      B("Você ainda confia ___ jornais do seu país?", "nos", "dos", "confia", "*confiar em*: *nos jornais*."),
+      B("Eu acredito ___ você, não no presidente.", "em", "de", "acredito", "*acreditar em*: *em você*, *no presidente*."),
+      B("Não confio ___ político que promete muito.", "em", "de", "confio", "*confiar em*, no «confiar de»."),
+      B("No trabalho, ela só pensa ___ férias.", "nas", "das", "pensa", "*pensar em*: *nas férias*."),
+      A("Hoje eu preciso ___ um bom livro e de silêncio.", "de", "em", "preciso", "*precisar de*: *de um livro*, *de silêncio*."),
+      A("A gente gostou muito ___ museu e do café.", "do", "no", "gostou", "*gostar de*: *do museu*, *do café*."),
+      A("O resultado da eleição depende ___ votos do interior.", "dos", "nos", "depende", "*depender de*: *dos votos*."),
+      A("Você não liga mais: já se esqueceu ___ mim?", "de", "em", "se esqueceu", "*esquecer-se de* alguien: *de mim*."),
+      B("Nas férias, eu só penso ___ dormir até tarde.", "em", "de", "penso", "También con un verbo detrás: *pensar em dormir*."),
+      B("Minha avó acredita ___ Deus e em Iemanjá.", "em", "de", "acredita", "*acreditar em*: *em Deus*."),
+      B("Depois de 2001, meu avô nunca mais confiou ___ bancos.", "em", "de", "confiou", "*confiar em*: *em bancos*."),
+      B("De noite, ele pensa ___ problemas do trabalho e não dorme.", "nos", "dos", "pensa", "*pensar em*: *nos problemas*.")
+    ] },
+
+    // Semana 15: a o para, solo donde la norma y el habla coinciden en una
+    // (con *ir* valen las dos, y al hablar también *ir no*: acá no está).
+    { id: "apara", week: 15, title: "a o para", sub: "empezar, distancia y hasta cuándo, o para qué y para quién", items: [
+      A("Em 1950, no fim do jogo, muita gente começou ___ chorar no Maracanã.", "a", "para", "começou", "Empezar a hacer algo: *começar a* + verbo."),
+      A("O céu abriu um pouco, mas já voltou ___ chover.", "a", "para", "voltou", "Hacer algo otra vez: *voltar a* + verbo."),
+      A("O museu abre de terça ___ domingo.", "a", "para", "de terça", "De un día a otro: *de… a…*."),
+      A("Hoje vou trabalhar ___ pé: o metrô está em greve.", "a", "para", "pé", "Caminando: *a pé*, siempre con *a*."),
+      A("As eleições são daqui ___ duas semanas.", "a", "para", "daqui", "Dentro de dos semanas: *daqui a duas semanas*."),
+      A("Aos setenta anos, minha avó aprendeu ___ ler e escrever.", "a", "para", "aprendeu", "*aprender a* + verbo, como en castellano."),
+      B("Ela economizou o ano todo ___ conhecer a Amazônia.", "para", "a", "economizou", "La meta de ese ahorro: *para* + verbo."),
+      B("Faltam dois meses ___ Carnaval.", "para o", "ao", "Faltam", "*faltar para*: *faltam dois meses para o Carnaval*."),
+      B("Esta carta é ___ você: é da sua avó.", "para", "a", "carta", "De quién va a ser algo: *é para você*."),
+      B("São dez ___ oito: corre, o filme já vai começar!", "para as", "às", "São dez", "Las ocho menos diez: *dez para as oito*."),
+      B("O professor quer o trabalho pronto ___ segunda-feira.", "para", "a", "segunda-feira", "La fecha de entrega: *para segunda-feira*."),
+      B("___ mim, esse é o melhor livro do Jorge Amado.", "Para", "A", "mim", "Tu opinión: *para mim*."),
+      A("Buenos Aires fica ___ três horas de avião do Rio.", "a", "para", "fica", "La distancia: *fica a três horas*."),
+      A("A livraria funciona das nove ___ seis.", "às", "para as", "das nove", "De una hora a otra: *das… às…*."),
+      A("___ partir de amanhã, o museu fecha mais cedo.", "A", "Para", "partir", "«A partir de» se dice igual: *a partir de*."),
+      A("Minha tia ensinou os netos ___ nadar no rio.", "a", "para", "ensinou", "*ensinar a* + verbo, como «enseñar a»."),
+      B("Esta sala é ___ reuniões, não para festas.", "para", "a", "para festas", "Para qué sirve: *para reuniões*."),
+      B("O Brasil é muito grande ___ uma viagem de dez dias.", "para", "a", "muito grande", "Demasiado grande para eso: *grande para*."),
+      B("Tenho um presente ___ Bia aqui na mala.", "para a", "à", "presente", "Quién lo recibe: *um presente para a Bia*."),
+      B("Não tenho tempo ___ ler o jornal de manhã.", "para", "a", "tempo", "*tempo para* + verbo.")
     ] }
   ];
 

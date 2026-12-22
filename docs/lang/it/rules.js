@@ -290,7 +290,7 @@
       var otro = { "è": "ha", sono: "ho", sei: "hai", siamo: "abbiamo", siete: "avete", "È": "Ha", Sono: "Ho", Siamo: "Abbiamo" };
       return function (t, week) {
         var out = f(t, week);
-        if (week >= 12) LANG.rules.color.marcas(t).forEach(function (m) { if (m.solo && otro[m.aux]) out.push({ at: m.at, len: m.aux.length, bien: m.aux, mal: otro[m.aux], why: "*" + m.pp + "* va con *essere*: moverse, cambiar o quedarse." }); });
+        if (week >= 12) LANG.rules.color.marcas(t).forEach(function (m) { if (m.solo && otro[m.aux]) out.push({ at: m.at, len: m.aux.length, bien: m.aux, mal: otro[m.aux], why: /^stat[oaie]$/i.test(m.pp) ? "*" + m.pp + "*, de *essere*, va siempre con *essere*." : "*" + m.pp + "* va con *essere*: moverse, cambiar o quedarse." }); });
         return out.sort(function (a, b) { return a.at - b.at; });
       };
     })(),

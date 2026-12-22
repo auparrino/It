@@ -14,10 +14,11 @@
 
   function abiertos(week) { return D.filter(function (x) { return x.week <= (week || 1); }); }
   function deLaSemana(week) { return D.filter(function (x) { return x.week === week; }); }
+  function sinPunto(s) { return String(s).replace(/[.\s]+$/, ""); }
   function item(x, k, rnd) {
     var q = x.q[k], ok = q[1] === "a" ? x.a : x.b, o = (rnd || Math.random)() < 0.5 ? [x.a, x.b] : [x.b, x.a];
     return { id: "sent:" + x.id + ":" + k, src: "sentido", type: "choice", topic: "sentido", prompt: "¿Cuál dirías?", stem: q[0], stemEs: true,
-             options: o, answer: ok, accept: [ok], note: "*" + x.a + "*: " + x.ea + ".\n*" + x.b + "*: " + x.eb + ".\n" + x.why, say: ok };
+             options: o, answer: ok, accept: [ok], note: "*" + sinPunto(x.a) + "*: " + sinPunto(x.ea) + ". *" + sinPunto(x.b) + "*: " + sinPunto(x.eb) + ". " + x.why, say: ok };
   }
   function sesion(week, cards, rnd, n) {
     var now = Date.now(), r = rnd || Math.random, l = [];

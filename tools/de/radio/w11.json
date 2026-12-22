@@ -1,0 +1,50 @@
+{
+ "week": 11,
+ "level": "A2",
+ "title": "Jonas hat gekocht",
+ "genre": "Was gibt's Neues?",
+ "es": "Ayer Jonas invitó a unos amigos y quiso hacer Knödel, las bolas de pan que en Baviera acompañan casi todo. Hoy cuenta cómo le fue, desde el mercado hasta la medianoche.",
+ "speakers": ["Vroni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Guten Morgen, Jonas! Bist du müde? Was hast du gestern gemacht?"],
+  ["B", "Ich habe Freunde eingeladen und gekocht! Ich habe Knödel gemacht."],
+  ["A", "Du? Knödel? Erzähl!"],
+  ["B", "Also, am Vormittag habe ich auf dem Viktualienmarkt eingekauft: Brot, Eier, Milch und Käse. Ich habe achtundzwanzig Euro bezahlt!"],
+  ["A", "Oje! Der Markt ist schön, aber teuer. Und dann?"],
+  ["B", "Dann habe ich meine Mutter angerufen. Sie hat gelacht und gesagt: „In Hamburg essen wir Fisch!“ Also habe ich ein Kochbuch gelesen, aber ich habe nicht alles verstanden. Und ich habe zu viel Wasser genommen."],
+  ["A", "Und die Knödel?"],
+  ["B", "Wir haben keine Knödel gegessen. Wir haben Suppe gegessen! Danach habe ich zwei Stunden die Küche geputzt."],
+  ["A", "Und deine Freunde? Haben sie Spaß gehabt?"],
+  ["B", "Ja! Sie haben Bier und Fleisch gebracht. Wir haben gegrillt, gesungen und viel fotografiert."],
+  ["A", "Und die Nachbarn? Haben sie geschlafen?"],
+  ["B", "Nein. Um halb zwölf hat mein Nachbar angerufen. Ich habe gedacht: Jetzt gibt es ein Problem! Aber er hat gefragt: „Habt ihr noch Suppe?“"],
+  ["A", "Das ist Giesing! Und Sie, liebe Hörer: Was haben Sie gestern gekocht? Schreiben Sie uns!"]
+ ],
+ "gloss": {
+  "Knödel": "bolas de pan o de papa, hervidas en agua",
+  "Eier": "huevos (das Ei)",
+  "Oje": "uy",
+  "gelacht": "se rió (lachen: reírse)",
+  "Fisch": "pescado",
+  "Kochbuch": "libro de cocina",
+  "Suppe": "sopa",
+  "Fleisch": "carne",
+  "Nachbar": "vecino",
+  "Nachbarn": "vecinos",
+  "gefragt": "preguntó (fragen: preguntar)",
+  "liebe Hörer": "queridos oyentes"
+ },
+ "questions": [
+  ["¿Qué dijo la mamá de Jonas?", ["Que los Knödel son facilísimos de hacer", "Que el mercado es muy caro", "Que en Hamburgo comen pescado", "Que llamara más tarde"], "Que en Hamburgo comen pescado"],
+  ["¿Por qué no hubo Knödel?", ["Porque Jonas puso demasiada agua", "Porque no encontró pan", "Porque se quemaron", "Porque los amigos no quisieron"], "Porque Jonas puso demasiada agua"],
+  ["¿Para qué llamó el vecino?", ["Para quejarse del ruido", "Para pedir sopa", "Para invitarlos a su casa", "Para preguntar la hora"], "Para pedir sopa"]
+ ],
+ "info": [
+  ["Jonas gastó veintiocho euros en el mercado.", true],
+  ["Los amigos trajeron vino y torta.", false],
+  ["Jonas limpió la cocina durante dos horas.", true]
+ ],
+ "grammatica": {"label": "el Perfekt con haben: participios regulares, irregulares, separables y sin ge-", "forme": ["Was hast du gestern gemacht", "eingeladen", "gekocht", "eingekauft", "bezahlt", "angerufen", "gesagt", "gelesen", "verstanden", "genommen", "gegessen", "geputzt", "gebracht", "gesungen", "gedacht"]},
+ "parole": [["gestern", "gestern"], ["bezahlt", "bezahlen"], ["fotografiert", "fotografieren"], ["geputzt", "putzen"], ["gegrillt", "grillen"], ["Spaß", "der Spaß"], ["schreiben", "schreiben"]]
+}

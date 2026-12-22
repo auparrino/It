@@ -30,7 +30,7 @@ module.exports = async function radio(page, ctx) {
   await page.waitForSelector("#trdeliver", { timeout: 5000 }).catch(() => fail("la misión no abre el episodio"));
   if (!(await page.$("#trdeliver"))) return;
   const h1 = (await page.textContent("h1")).trim();
-  if (!/📻/.test(h1)) fail("el episodio no se titula con 📻: " + h1);
+  if (!/📻/.test(h1) && !(await page.$("h1 .ic svg"))) fail("el episodio no lleva la señal de la radio en el título: " + h1);
   const ep = await page.evaluate(() => window.Radio.episode(6));
   const body = await page.textContent("#app");
   if (body.indexOf(ep.turns[1][1].slice(0, 25)) >= 0 && await page.evaluate(() => !!window.speechSynthesis)) fail("la transcripción se ve antes de entregar");

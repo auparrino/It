@@ -1,0 +1,54 @@
+{
+ "week": 20,
+ "level": "A2",
+ "title": "Ein Paket aus Rosario",
+ "genre": "Geschichten vom Amt",
+ "es": "La mamá de Lucía le mandó un paquete con yerba, y el paquete quedó retenido en la aduana. Lucía fue a buscarlo y le cuenta a Jonas cómo se convence a un empleado público.",
+ "speakers": ["Jonas", "Lucía"],
+ "sexes": ["m", "f"],
+ "turns": [
+  ["A", "Moin, liebe Hörer! Heute ist Lucía wieder bei uns. Lucía, woher kommst du gerade?"],
+  ["B", "Hallo, Jonas! Ich komme gerade vom Zoll. Meine Mutter hat mir vor fünf Wochen ein Paket aus Rosario geschickt, und bis gestern war es nicht da."],
+  ["A", "Und was ist in dem Paket?"],
+  ["B", "Yerba für meinen Mate, zwei Bücher und ein Pullover von meiner Oma. Gestern habe ich endlich einen Brief bekommen: Ich soll mit meinem Ausweis zum Zollamt gehen."],
+  ["A", "Also bist du heute früh zum Amt gefahren."],
+  ["B", "Genau, mit der U-Bahn und dann mit dem Bus. Am Schalter war ein Mann mit einer großen Brille. Er hat gesagt: „Ohne Rechnung geht es nicht.“"],
+  ["A", "Aber ein Geschenk von der Oma hat keine Rechnung!"],
+  ["B", "Das habe ich ihm auch gesagt! Dann hat er mir ein Formular gegeben, vier Seiten, und ich habe alles ausgefüllt. Und dann hat er das Paket geöffnet und die Yerba gesehen."],
+  ["A", "Oje! Und was hat er gesagt?"],
+  ["B", "Er hat eine Kollegin gerufen. Sie ist um den Tisch gelaufen und hat gefragt: „Ist das Tee für Pferde?“ Also habe ich für die zwei einen Mate gemacht."],
+  ["A", "Nein! Beim Zoll?"],
+  ["B", "Doch! Nach zehn Minuten waren alle Kollegen bei uns. Dann habe ich unterschrieben. Die Gebühr war sechs Euro, aber mit der Karte geht das dort nicht! Also bin ich durch das ganze Viertel zum Geldautomaten gelaufen und habe Geld abgehoben."],
+  ["A", "Und jetzt?"],
+  ["B", "Jetzt gehe ich nach Hause und schreibe meiner Mutter. Und hier, Jonas: Der Pullover ist für dich. Mir ist er zu groß, und du bist seit zwei Wochen erkältet!"]
+ ],
+ "gloss": {
+  "Moin": "hola (en el norte de Alemania)",
+  "liebe Hörer": "queridos oyentes",
+  "wieder": "de nuevo",
+  "gerade": "recién, justo ahora",
+  "Zoll": "aduana",
+  "endlich": "por fin",
+  "bekommen": "recibido (bekommen: recibir)",
+  "Zollamt": "oficina de la aduana",
+  "Genau": "exacto",
+  "Rechnung": "factura",
+  "Seiten": "páginas",
+  "geöffnet": "abrió (öffnen: abrir)",
+  "Oje": "uy",
+  "Pferde": "caballos",
+  "abgehoben": "saqué (abheben: sacar plata)"
+ },
+ "questions": [
+  ["Warum ist Lucía zum Zollamt gefahren?", ["Weil sie einen neuen Ausweis braucht", "Weil ihr Paket dort war", "Weil ihre Kollegin dort arbeitet", "Weil man dort Yerba kaufen kann"], "Weil ihr Paket dort war"],
+  ["Was hat Lucía für die Leute am Schalter gemacht?", ["Einen Mate", "Einen Kaffee", "Ein Foto", "Einen Kuchen"], "Einen Mate"],
+  ["Warum ist sie zum Geldautomaten gelaufen?", ["Weil die Gebühr zu hoch war", "Weil sie keine Karte hat", "Weil sie Geld für den Bus gebraucht hat", "Weil man beim Zoll nicht mit der Karte bezahlen kann"], "Weil man beim Zoll nicht mit der Karte bezahlen kann"]
+ ],
+ "info": [
+  ["Das Formular hat vier Seiten.", true],
+  ["Jonas bekommt den Pullover von der Oma.", true],
+  ["Der Mann am Schalter hat das Paket nicht geöffnet.", false]
+ ],
+ "grammatica": {"label": "preposiciones de un solo caso: für, ohne, um, durch con acusativo; aus, bei, mit, nach, seit, von, zu con dativo", "forme": ["bei uns", "vom Zoll", "aus Rosario", "für meinen Mate", "von meiner Oma", "mit meinem Ausweis", "zum Amt", "mit der U-Bahn", "mit einer großen Brille", "Ohne Rechnung", "um den Tisch", "Nach zehn Minuten", "durch das ganze Viertel", "nach Hause", "für dich", "seit zwei Wochen"]},
+ "parole": [["Paket", "das Paket"], ["Brief", "der Brief"], ["Ausweis", "der Ausweis"], ["Amt", "das Amt"], ["Schalter", "der Schalter"], ["Formular", "das Formular"], ["ausgefüllt", "ausfüllen"], ["unterschrieben", "unterschreiben"], ["Gebühr", "die Gebühr"], ["Geldautomaten", "der Geldautomat"], ["abgehoben", "abheben"]]
+}

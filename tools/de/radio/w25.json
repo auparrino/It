@@ -1,0 +1,54 @@
+{
+ "week": 25,
+ "level": "B1",
+ "title": "Wenn ich Bürgermeisterin wäre",
+ "genre": "Letzte Sendung vor dem Sommer",
+ "es": "Último programa de la temporada. La pregunta para los oyentes: ¿qué harían si fueran intendentes de Múnich por un día? Jonas lee las respuestas y Vroni opina.",
+ "speakers": ["Vroni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Servus, liebe Hörer! Das ist unsere letzte Sendung vor dem Sommer, und deshalb träumen wir heute. Unsere Frage war: Was würden Sie machen, wenn Sie einen Tag lang Bürgermeister von München wären? Jonas, könntest du bitte die Antworten vorlesen?"],
+  ["B", "Gern! Herr Huber schreibt: „Wenn ich Bürgermeister wäre, würde die U-Bahn nichts kosten. Und auf jedem Platz würde eine Bank stehen. Alle könnten dort sitzen und reden, und niemand müsste etwas kaufen. Eine Stadt sollte auch Orte haben, die nichts kosten.“ Und Leni hat einen anderen Wunsch: „Ich würde etwas gegen die hohen Mieten machen. Dann könnten meine Freunde in München bleiben. Jetzt ziehen viele weg, weil sie sich die Stadt nicht leisten können.“"],
+  ["A", "Das wäre sehr wichtig! Aber es ist nicht so einfach: Ein Bürgermeister kann nicht allein über die Mieten entscheiden."],
+  ["B", "Das stimmt. Und Lucía schlägt vor: „Ich würde die Restaurants bis zwei Uhr nachts öffnen. An deiner Stelle, lieber Jonas, würde ich dann jeden Abend bei uns essen!“"],
+  ["A", "Und was würdest du machen, Jonas?"],
+  ["B", "Ich? Wenn ich könnte, würde ich das Meer nach München bringen. Dann wäre die Stadt perfekt!"],
+  ["A", "Da habe ich einen besseren Vorschlag: Du könntest an der Isar in der Sonne faulenzen."],
+  ["B", "Auch gut. Und du, Vroni? Würdest du kündigen, wenn du reich wärst?"],
+  ["A", "Nie! Ohne das Radio wäre mir langweilig. Ich würde uns ein neues Mikrofon kaufen, und dir einen Wecker!"],
+  ["B", "Könntest du mir nicht lieber eine Weltreise schenken? Oder wenigstens ein Ticket nach Rosario?"],
+  ["A", "Du solltest sparen, Jonas! Das war doch dein Vorsatz. Und wenn du weniger Taxi fahren würdest, hättest du schon das Geld für den Flug."],
+  ["B", "Ja, ja, das ist ein guter Ratschlag. Ich wünschte, das Jahr hätte zwei Sommer!"],
+  ["A", "Liebe Hörer, vielen Dank für Ihre Wünsche und Träume! Im September sind wir wieder da, hoffentlich mit Ihnen. Pfiat euch!"]
+ ],
+ "gloss": {
+  "Servus": "hola (en Baviera y en Austria)",
+  "Bürgermeister": "intendente",
+  "vorlesen": "leer en voz alta",
+  "Platz": "plaza",
+  "Bank": "acá, banco de plaza",
+  "anderen": "otro",
+  "gegen": "contra",
+  "ziehen viele weg": "muchos se van a vivir a otro lado",
+  "einfach": "simple",
+  "entscheiden": "decidir",
+  "nachts": "de la noche, de la madrugada",
+  "Vorschlag": "propuesta",
+  "Wecker": "despertador",
+  "wenigstens": "por lo menos",
+  "wieder da": "de vuelta",
+  "Pfiat euch": "chau a todos (en Baviera y en Austria)"
+ },
+ "questions": [
+  ["Warum möchte Herr Huber mehr Bänke in der Stadt?", ["Damit man dort sitzen kann und nichts kaufen muss", "Damit die Touristen länger bleiben", "Damit er auf die U-Bahn warten kann", "Damit die Restaurants mehr Gäste haben"], "Damit man dort sitzen kann und nichts kaufen muss"],
+  ["Welches Problem haben die Freunde von Leni?", ["Sie finden keine Arbeit", "Die Restaurants schließen zu früh", "Die Mieten sind zu hoch für sie", "Sie dürfen nicht an der Isar sitzen"], "Die Mieten sind zu hoch für sie"],
+  ["Was würde Vroni machen, wenn sie reich wäre?", ["Sie würde mit Jonas eine Weltreise machen", "Sie würde weiter beim Radio arbeiten", "Sie würde ein Haus am Meer kaufen", "Sie würde Bürgermeisterin werden"], "Sie würde weiter beim Radio arbeiten"]
+ ],
+ "info": [
+  ["Jonas würde gern das Meer nach München bringen.", true],
+  ["Vroni sagt, dass Jonas sparen sollte.", true],
+  ["Im August kommt die nächste Sendung.", false]
+ ],
+ "grammatica": {"label": "el Konjunktiv II: würde + infinitivo, wäre, hätte, könnte, sollte, para lo imaginado, los deseos y los consejos", "forme": ["Was würden Sie machen, wenn Sie Bürgermeister von München wären", "könntest du bitte", "Wenn ich Bürgermeister wäre", "Alle könnten", "niemand müsste", "Eine Stadt sollte", "An deiner Stelle würde ich", "Wenn ich könnte, würde ich", "wenn du reich wärst", "Du solltest sparen", "hättest du", "Ich wünschte, das Jahr hätte zwei Sommer"]},
+ "parole": [["Wunsch", "der Wunsch"], ["Träume", "der Traum"], ["Ratschlag", "der Ratschlag"], ["Weltreise", "die Weltreise"], ["reich", "reich"], ["leisten", "sich leisten"], ["kündigen", "kündigen"], ["faulenzen", "faulenzen"], ["schlägt vor", "vorschlagen"], ["An deiner Stelle", "an deiner Stelle"], ["hoffentlich", "hoffentlich"]]
+}

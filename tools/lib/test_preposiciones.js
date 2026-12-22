@@ -1,0 +1,56 @@
+/* Las fichas de preposiciones (docs/lang/<código>/prep_data.js), la misma
+   frase con otro sentido (sentido_data.js) y leer eligiendo (eligiendo.js):
+   - cada ficha explica antes de preguntar: idea, usos con ejemplos, y cada uso
+     con su pregunta; la respuesta está entre las opciones, sin repetirse;
+   - nada se abre antes de su semana;
+   - una palabra fundida se abre en sus piezas, y las dudosas no;
+   - en cada par, las dos frases son distintas y cada una tiene su situación;
+   - leer eligiendo pregunta lo que está en el texto, con otra forma distinta,
+     y el texto queda igual.
+     node tools/lib/test_preposiciones.js */
+"use strict";
+var pack = require("./pack.js"), T = require("./testkit.js")("lib"), ok = T.ok, eq = T.eq;
+var DAR = { it: ["sul", "su", "il"], pt: ["às", "a", "as"], de: ["im", "in", "dem"], el: ["στον", "σε", "τον"] };
+
+pack.ALL.forEach(function (code) {
+  var x = pack(code), P = x.Prep, course = pack.data(code, "course.json");
+  if (x.LANG.rules.gender) x.LANG.rules.gender.learn(course);
+  if (x.Freq && (code === "it" || code === "pt")) x.Freq.load(pack.data(code, "frequenza.json"));
+  if (x.Banca && x.Banca.load && (code === "it" || code === "pt")) x.Banca.load(pack.data(code, "bank.json"));
+  ok(P.LISTA.length >= 12, code + ": " + P.LISTA.length + " fichas");
+  var seen = {};
+  P.LISTA.forEach(function (d) {
+    var id = code + " · " + d.p;
+    ok(!seen[d.p] && d.es && d.idea && d.week >= 1 && d.week <= 52, id + ": una vez, con su idea y su semana");
+    seen[d.p] = 1;
+    ok(d.usos.length >= 2 && d.usos.every(function (u) { return u.t && u.ex.length >= 1 && (u.week || d.week) >= d.week && u.ex.every(function (e) { return e[0] && e[1] && /\*/.test(e[0]); }); }), id + ": cada uso con ejemplos, y la forma marcada");
+    d.usos.forEach(function (u, k) { ok(d.q.some(function (q) { return q.u === k; }), id + ": el uso «" + u.t + "» tiene su pregunta"); });
+    d.q.forEach(function (q) {
+      ok(q.s.split("___").length === 2 && q.o.indexOf(q.a) >= 0 && q.o.length >= 2 && q.o.filter(function (o, i) { return q.o.indexOf(o) !== i; }).length === 0 && q.why && d.usos[q.u], id + ": «" + q.s + "»");
+    });
+    var early = P.items(d.p, d.week).every(function (it) { var q = d.q[+it.id.split(":").pop()]; return (d.usos[q.u].week || d.week) <= d.week; });
+    ok(early && P.items(d.p, 52).length === d.q.length, id + ": no pregunta un uso que todavía no se abrió");
+  });
+  var z = DAR[code], got = P.partes(z[0], true);
+  ok(got && got.p === z[1] && got.art === z[2], code + ": " + z[0] + " = " + z[1] + " + " + z[2]);
+  var f = P.fusion(52, Math.random, 20);
+  ok(f.length >= 4 && f.every(function (i) { return i.options.indexOf(i.answer) >= 0 && i.options.length >= 2 && !i.options.some(function (o, k) { return i.options.indexOf(o) !== k; }); }), code + ": juntar las piezas");
+  ok(!P.fusion(1).length || P.LISTA.some(function (d) { return d.week === 1; }), code + ": sin nada abierto, nada que juntar");
+
+  var S = x.Sentido;
+  ok(S.DATA.length >= 12, code + ": " + S.DATA.length + " pares");
+  S.DATA.forEach(function (d) {
+    ok(d.a !== d.b && d.ea && d.eb && d.why && d.week >= 2 && d.q.some(function (q) { return q[1] === "a"; }) && d.q.some(function (q) { return q[1] === "b"; }) && d.q.every(function (q) { return q[0] && /^[ab]$/.test(q[1]); }), code + " · " + d.id + ": dos frases, cada una con su situación");
+  });
+  eq(S.sesion(1, {}).length, S.abiertos(1).length ? S.sesion(1, {}).length : 0, code + ": nada antes de su semana");
+  ok(S.sesion(52, {}).length === 8 && S.sesion(52, {}).every(function (i) { return i.options.indexOf(i.answer) >= 0; }), code + ": una ronda de ocho");
+
+  var E = x.Eligiendo, n = 0, bad = [];
+  x.Letture.EPISODI.concat(x.Puntate.eps()).forEach(function (e) {
+    var hs = E.huecos(e, 52), ps = E.parrafos(e);
+    if (hs.length >= E.MIN) n++;
+    hs.forEach(function (h) { if (ps[h.p].substr(h.at, h.len) !== h.bien || h.mal === h.bien || !h.mal || !h.why || /undefined/.test(h.why)) bad.push(e.id + ":" + h.bien + "/" + h.mal); });
+  });
+  ok(n >= 15 && !bad.length, code + ": leer eligiendo en " + n + " lecturas (mal: " + bad.slice(0, 4).join(", ") + ")");
+});
+T.done();

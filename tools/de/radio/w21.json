@@ -1,0 +1,60 @@
+{
+ "week": 21,
+ "level": "B1",
+ "title": "Als der Fußball aus Strümpfen war",
+ "genre": "Erinnerungen",
+ "es": "Herr Huber nació en Giesing en 1947. Cuenta cómo era ser chico en la posguerra y el día en que todo el barrio quiso ver un solo televisor: la final del Mundial de 1954, Alemania contra Hungría, en Berna.",
+ "speakers": ["Vroni", "Herr Huber"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Grüß Gott, Herr Huber! Sie sind 1947 in Giesing geboren. Wie war das Viertel, als Sie klein waren?"],
+  ["B", "Ganz anders, Vroni! Der Krieg war erst seit zwei Jahren vorbei, und viele Häuser waren kaputt. Wir wohnten zu fünft in zwei Zimmern, aber wir Kinder fanden das normal."],
+  ["A", "Und wo spielten Sie? Gab es einen Spielplatz?"],
+  ["B", "Nein, damals spielten wir auf der Straße. Wir kletterten auf die alten Mauern, spielten Verstecken und machten aus Strümpfen einen Fußball."],
+  ["A", "Durften Sie das?"],
+  ["B", "Natürlich nicht! Meine Mutter hatte immer Angst. Wenn ich mit einer kaputten Hose nach Hause kam, musste ich sofort ins Bett."],
+  ["A", "Dann waren Sie sicher kein braves Kind!"],
+  ["B", "Sagen wir: Ich war ein bisschen frech. Aber ich konnte sehr schnell laufen!"],
+  ["A", "Und was ist Ihre schönste Erinnerung?"],
+  ["B", "Der vierte Juli 1954. Damals war ich sieben. Deutschland spielte in Bern gegen Ungarn, und niemand in unserem Haus hatte einen Fernseher. In der ganzen Straße gab es nur einen, im Wirtshaus an der Ecke, und das ganze Viertel wollte das Spiel sehen!"],
+  ["A", "Und Sie durften auch ins Wirtshaus?"],
+  ["B", "Nein, es war zu voll. Also stand ich draußen am Fenster. Ich konnte fast nichts sehen, aber ich hörte alles. Als das dritte Tor für Deutschland fiel, weinte sogar mein Vater."],
+  ["A", "Er war sicher sehr glücklich."],
+  ["B", "Ja, aber es war nicht nur der Fußball. Mein Vater war Soldat, und er sprach nie über den Krieg. Er war immer sehr still. Als wir an diesem Abend nach Hause gingen, sang er auf der Straße. Ich wusste nicht, dass er singen konnte. Das Lied habe ich nie vergessen."]
+ ],
+ "gloss": {
+  "Grüß Gott": "buen día (saludo del sur de Alemania y de Austria)",
+  "Krieg": "guerra",
+  "erst seit": "recién desde hace",
+  "vorbei": "terminado",
+  "kaputt": "roto, destruido",
+  "zu fünft": "de a cinco, entre cinco",
+  "Mauern": "paredes, muros",
+  "Strümpfen": "medias",
+  "Natürlich nicht": "por supuesto que no",
+  "Wirtshaus": "bodegón, cervecería",
+  "voll": "lleno",
+  "draußen": "afuera",
+  "fast": "casi",
+  "hörte": "oía (hören: oír)",
+  "Tor": "gol",
+  "weinte": "lloró (weinen: llorar)",
+  "glücklich": "feliz",
+  "Soldat": "soldado",
+  "still": "callado",
+  "sang": "cantó (singen: cantar)",
+  "Lied": "canción"
+ },
+ "questions": [
+  ["Was machte die Mutter, wenn die Hose kaputt war?", ["Sie kaufte eine neue Hose", "Sie schickte ihn ins Bett", "Sie spielte nicht mehr mit ihm", "Sie musste lachen"], "Sie schickte ihn ins Bett"],
+  ["Warum stand Herr Huber am Fenster?", ["Weil das Wirtshaus voll war", "Weil er das Spiel langweilig fand", "Weil sein Vater nicht kommen wollte", "Weil er zu Hause einen Fernseher hatte"], "Weil das Wirtshaus voll war"],
+  ["Was war an diesem Abend neu für Herrn Huber?", ["Sein Vater kaufte einen Fernseher", "Sein Vater sprach über den Krieg", "Sein Vater spielte mit ihm Fußball", "Sein Vater sang"], "Sein Vater sang"]
+ ],
+ "info": [
+  ["Die Kinder spielten auf der Straße.", true],
+  ["In der Straße gab es viele Fernseher.", false],
+  ["Herr Huber war 1954 zehn Jahre alt.", false]
+ ],
+ "grammatica": {"label": "el Präteritum de los recuerdos; als para una vez, wenn para cada vez", "forme": ["als Sie klein waren", "Wir wohnten", "wir Kinder fanden", "Gab es", "spielten wir", "kletterten", "Durften Sie das", "Wenn ich mit einer kaputten Hose nach Hause kam", "musste ich", "ich konnte", "stand ich", "Als das dritte Tor für Deutschland fiel", "Als wir an diesem Abend nach Hause gingen", "Ich wusste"]},
+ "parole": [["Erinnerung", "die Erinnerung"], ["damals", "damals"], ["Verstecken", "Verstecken spielen"], ["Spielplatz", "der Spielplatz"], ["kletterten", "klettern"], ["braves", "brav"], ["frech", "frech"]]
+}

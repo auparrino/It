@@ -1,0 +1,49 @@
+{
+ "week": 9,
+ "level": "A1",
+ "title": "Jonas sucht das Stadion",
+ "genre": "live aus dem Viertel",
+ "es": "Es sábado y juega el equipo del barrio. Leni, la corresponsal, ya está en el estadio; Jonas está perdido en algún lugar de Giesing y la llama. (Dato: en Giesing juega el 1860 München, los «azules»; el rojo es el color del Bayern.)",
+ "speakers": ["Leni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Servus, hier ist Leni für Radio Kastanie! Ich bin im Stadion, und das Spiel fängt um halb vier an. Aber wo ist Jonas? Jonas, wo bist du?"],
+  ["B", "Ich weiß es nicht! Hier ist eine Ampel, und hier ist eine Kreuzung."],
+  ["A", "Hier gibt es viele Ampeln, Jonas! Siehst du ein Café?"],
+  ["B", "Ja, an der Ecke."],
+  ["A", "Sehr gut! Nimm die Straßenbahn. Die Haltestelle ist an der Ecke. Steig am Bahnhof aus!"],
+  ["B", "Muss ich umsteigen?"],
+  ["A", "Nein. Geh geradeaus bis zur Ampel, und an der Ampel geh links. Das Stadion ist auf der rechten Seite."],
+  ["B", "Ist das weit?"],
+  ["A", "Zu Fuß nur fünf Minuten. Und bitte kauf zwei Brezen! Hast du einen Schal?"],
+  ["B", "Ja, er ist rot."],
+  ["A", "Rot? Nein! In Giesing ist ein Schal blau! Nimm ihn nicht mit!"],
+  ["B", "Gut, kein Schal. Da kommt die Straßenbahn. Ich steige ein!"],
+  ["A", "Endlich! Und Sie, liebe Hörer: Kommen Sie auch! Aber fahren Sie nicht mit dem Auto! Nehmen Sie die U-Bahn, oder kommen Sie mit dem Fahrrad!"]
+ ],
+ "gloss": {
+  "Servus": "hola (en Baviera y en Austria)",
+  "für": "para",
+  "Spiel": "partido",
+  "gibt es": "hay",
+  "Brezen": "pretzels (así se llaman en Baviera)",
+  "Schal": "bufanda",
+  "rot": "rojo",
+  "blau": "azul",
+  "Da kommt": "ahí viene",
+  "Endlich": "por fin",
+  "liebe Hörer": "queridos oyentes"
+ },
+ "questions": [
+  ["¿Qué tiene que hacer Jonas primero?", ["Caminar derecho hasta el estadio", "Tomar el tranvía en la esquina", "Tomar un taxi", "Volver al café"], "Tomar el tranvía en la esquina"],
+  ["¿Dónde está el estadio?", ["Al lado del café", "En la estación", "A la izquierda de la calle, lejos", "A cinco minutos a pie de la estación"], "A cinco minutos a pie de la estación"],
+  ["¿Por qué Jonas no tiene que llevar la bufanda?", ["Porque no hace frío", "Porque es del color equivocado", "Porque con ese sol no hace falta", "Porque es de Leni"], "Porque es del color equivocado"]
+ ],
+ "info": [
+  ["Jonas tiene que combinar una vez.", false],
+  ["El partido empieza a las tres y media.", true],
+  ["Leni quiere dos pretzels.", true]
+ ],
+ "grammatica": {"label": "el imperativo (du y Sie), mit dem / mit der y cómo indicar el camino", "forme": ["Nimm die Straßenbahn", "Steig am Bahnhof aus", "Geh geradeaus", "an der Ampel geh links", "kauf", "Kommen Sie", "fahren Sie nicht mit dem Auto", "Nehmen Sie die U-Bahn", "mit dem Fahrrad"]},
+ "parole": [["Bahnhof", "der Bahnhof"], ["Haltestelle", "die Haltestelle"], ["U-Bahn", "die U-Bahn"], ["Straßenbahn", "die Straßenbahn"], ["Fahrrad", "das Fahrrad"], ["Ampel", "die Ampel"], ["Kreuzung", "die Kreuzung"], ["Ecke", "die Ecke"], ["geradeaus", "geradeaus"], ["links", "links"], ["umsteigen", "umsteigen"], ["zu Fuß", "zu Fuß"]]
+}

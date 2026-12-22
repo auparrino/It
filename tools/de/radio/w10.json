@@ -1,0 +1,48 @@
+{
+ "week": 10,
+ "level": "A1",
+ "title": "Lucía sucht eine Wohnung",
+ "genre": "Wer hilft wem?",
+ "es": "Lucía es de Rosario, vive en Múnich hace poco y busca departamento, que en esa ciudad es casi un deporte. Vroni la invita al estudio para que cuente qué necesita.",
+ "speakers": ["Vroni", "Lucía"],
+ "sexes": ["f", "f"],
+ "turns": [
+  ["A", "Servus! Heute ist Lucía im Studio. Sie kommt aus Rosario, und sie sucht eine Wohnung. Lucía, wo wohnst du jetzt?"],
+  ["B", "Hallo, Vroni! Mein Zimmer ist in Schwabing. Es ist klein und dunkel, und mein Nachbar spielt in der Nacht Trompete!"],
+  ["A", "Oje! Und was suchst du?"],
+  ["B", "Ich suche eine Wohnung in Giesing: ein Schlafzimmer, eine Küche und ein Bad. Ich möchte auch einen Balkon, aber ich weiß: Die Miete ist hoch."],
+  ["A", "Das stimmt. Meine Wohnung ist auch teuer, und mein Flur ist sehr klein: Mein Fahrrad und ich, und schon ist er voll!"],
+  ["B", "Und dein Vermieter? Ist er nett?"],
+  ["A", "Ja, unser Vermieter ist super. Aber seine Katze kommt immer und isst meinen Käse."],
+  ["B", "Ich habe keine Katze, und ich bin ruhig. Aber am Abend singe ich Tango."],
+  ["A", "Liebe Hörer, hat jemand eine Wohnung, hell und gemütlich? Rufen Sie uns an! Da schreibt schon Herr Huber: „Meine Nachbarin hat eine Wohnung. Es gibt zwei Zimmer und einen Balkon.“"],
+  ["B", "Einen Balkon? Wann kann ich die Wohnung sehen?"],
+  ["A", "„Heute um sechs“, schreibt er. Und er schreibt auch: „Ich liebe Tango!“"]
+ ],
+ "gloss": {
+  "Servus": "hola (en Baviera y en Austria)",
+  "sucht": "busca",
+  "jetzt": "ahora",
+  "immer": "siempre",
+  "Nachbar": "vecino",
+  "Trompete": "trompeta",
+  "Oje": "uy, qué macana",
+  "Das stimmt": "es verdad",
+  "schon": "ya",
+  "voll": "lleno",
+  "Liebe Hörer": "queridos oyentes",
+  "Nachbarin": "vecina"
+ },
+ "questions": [
+  ["¿Qué problema tiene Lucía con su pieza de ahora?", ["Es demasiado cara", "Un vecino hace música de noche", "El dueño no la deja cantar a la noche", "No tiene cocina"], "Un vecino hace música de noche"],
+  ["¿Qué hace la gata del dueño de Vroni?", ["Duerme en su cama", "Vive en el pasillo", "Le come el queso", "Hace ruido"], "Le come el queso"],
+  ["¿Quién tiene un departamento para mostrar?", ["Una vecina de Herr Huber", "El dueño de Vroni", "Herr Huber, el suyo", "Un músico de Schwabing"], "Una vecina de Herr Huber"]
+ ],
+ "info": [
+  ["El departamento de Vroni es barato.", false],
+  ["El departamento que ofrecen tiene balcón.", true],
+  ["Lucía lo puede ver mañana a la mañana.", false]
+ ],
+ "grammatica": {"label": "los posesivos en nominativo y acusativo, es gibt y el adjetivo después de sein", "forme": ["Mein Zimmer", "Meine Wohnung", "mein Flur", "dein Vermieter", "unser Vermieter", "seine Katze", "meinen Käse", "Es gibt zwei Zimmer und einen Balkon"]},
+ "parole": [["Küche", "die Küche"], ["Bad", "das Bad"], ["Schlafzimmer", "das Schlafzimmer"], ["Balkon", "der Balkon"], ["Flur", "der Flur"], ["Miete", "die Miete"], ["Vermieter", "der Vermieter"], ["hell", "hell"], ["dunkel", "dunkel"], ["gemütlich", "gemütlich"], ["ruhig", "ruhig"]]
+}

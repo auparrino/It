@@ -746,6 +746,130 @@
       B("Ich war sehr müde. ___ konnte ich nicht schlafen.", "Trotzdem", "Obwohl", "konnte ich", "*konnte* en segundo lugar, con el sujeto detrás → *trotzdem*."),
       A("Er hilft mir immer, ___ er selbst wenig Zeit hat.", "obwohl", "trotzdem", "Zeit hat", "*hat* va al final → *obwohl*: lo de la falta de tiempo es el obstáculo."),
       B("Er hat wenig Zeit, ___ hilft er mir immer.", "trotzdem", "obwohl", "hilft er", "*hilft* pegado al hueco, sujeto detrás → *trotzdem*: primero el obstáculo, después lo que pasa igual.")
+    ] },
+
+    // Semana 24: con relativas.  Lo separado no compite nunca con lo junto en
+    // «A» (fechas, estaciones, ríos, superlativo) ni al revés: «in dem» es
+    // relativo, pronombre suelto, «en ese momento» o anuncia una relativa.
+    { id: "imindem", week: 24, title: "im o in dem", sub: "¿se junta (im, am) o va separado (in dem, an dem), porque señala o es «que»?", items: [
+      A("___ Winter wird es in Wien sehr früh dunkel.", "Im", "In dem", "Winter", "Una estación en general, sin señalar ninguna: se junta, *im Winter*."),
+      B("Das kleine Hotel, ___ wir gewohnt haben, ist heute ein Museum.", "in dem", "im", "wir gewohnt haben", "Verbo al final: es una relativa y *dem* es «que» (en el que). Un relativo nunca se junta."),
+      A("Die Stadt Köln liegt ___ Rhein, nicht in Bayern.", "am", "an dem", "Rhein", "Hay un solo Rin, no hace falta señalarlo: *am Rhein*, como *am Meer*."),
+      B("Ich erinnere mich gern an den Tag, ___ wir uns kennengelernt haben.", "an dem", "am", "kennengelernt haben", "El verbo se fue al final: relativa. *dem* es «que» (el día en que) → separado.", ["Tag"]),
+      A("Goethe wurde ___ 28. August 1749 in Frankfurt geboren.", "am", "an dem", "28. August", "Con una fecha siempre se junta: *am 28. August*."),
+      B("Anna wohnt nicht in diesem Haus, sondern ___ da hinten.", "in dem", "im", "da hinten", "*dem* está solo, sin sustantivo, y señala: «en **ese** de allá». *im* necesita un sustantivo detrás.", ["Haus", "diesem", "sondern"]),
+      A("___ Moment arbeitet sie bei einer Bank in Zürich.", "Im", "In dem", "arbeitet", "En presente, *im Moment* = por ahora, en este momento: fija y junta. *In dem Moment* cuenta «en ese momento», en pasado.", ["Moment"]),
+      B("Ich wollte gehen, und ___ Moment kam mein Chef.", "in dem", "im", "kam", "Estás contando algo en pasado: «en **ese** momento», señala → separado. *im Moment* es «ahora».", ["Moment", "wollte"]),
+      A("Kommst du ___ Samstag mit uns ins Theater?", "am", "an dem", "Samstag", "Los días van siempre con *am*: *am Samstag*."),
+      B("Siehst du das alte Haus dort? ___ bin ich geboren.", "In dem", "Im", "alte Haus", "Después del hueco no hay sustantivo: *dem* reemplaza a *das alte Haus* («en **esa** nací») → separado.", ["Siehst", "dort", "bin"]),
+      A("Er liegt seit gestern mit Fieber ___ Bett.", "im", "in dem", "Bett", "*im Bett liegen* = estar en cama: no señalás qué cama es, se junta.", ["liegt"]),
+      B("Dieser Tisch ist nicht frei, aber ___ dort sitzt noch niemand.", "an dem", "am", "dort", "*dem* va solo y señala con *dort*: «en **aquella**» → separado. *am* pide un sustantivo.", ["Dieser", "Tisch", "aber"]),
+      A("Wir machen jedes Jahr Urlaub ___ Meer.", "am", "an dem", "Meer", "El mar en general: *am Meer*, siempre junto."),
+      B("Nein, ich wohne nicht ___ Haus, das du meinst.", "in dem", "im", "das du meinst", "La relativa dice de cuál hablás: *dem* señala («en **la** casa que decís vos») → separado.", ["Haus"]),
+      A("Das habe ich gestern ___ Internet gelesen.", "im", "in dem", "Internet", "Hay un solo internet: *im Internet*, siempre junto."),
+      B("Wien ist der Ort, ___ ich alt werden möchte.", "in dem", "im", "alt werden möchte", "Verbo al final: relativa. «El lugar **en el que**» → *in dem*, separado.", ["Ort"]),
+      A("___ Abend lese ich gern noch eine Zeitung.", "Am", "An dem", "Abend", "«A la noche», como costumbre: *am Abend*, junto."),
+      B("Das Fenster, ___ Oma jeden Abend sitzt, ist immer offen.", "an dem", "am", "jeden Abend sitzt", "*sitzt* al final: relativa. «La ventana **junto a la que** se sienta» → *an dem*.", ["Fenster"]),
+      A("In Berlin ist es im Juli oft ___ heißesten.", "am", "an dem", "heißesten", "El superlativo después de *sein* va con *am …-sten*: nunca se separa."),
+      B("Das Jahr, ___ die Berliner Mauer fiel, war 1989.", "in dem", "im", "Mauer fiel", "*fiel* cierra la relativa: «el año **en que** cayó» → *in dem*, separado.", ["Jahr"])
+    ] },
+
+    // Semana 20: siempre zu + dativo; decide el género del sustantivo.
+    { id: "zumzur", week: 20, title: "zum o zur", sub: "¿el sustantivo es masculino o neutro (zu dem = zum) o femenino (zu der = zur)?", items: [
+      A("Vom Hotel ___ Strand sind es nur fünf Minuten.", "zum", "zur", "Strand", "*der Strand*, masculino: *zu dem* → *zum Strand*.", ["Hotel"]),
+      B("Mit Rückenschmerzen gehe ich lieber ___ Ärztin.", "zur", "zum", "Ärztin", "*die Ärztin*, femenino (*-in*): *zu der* → *zur Ärztin*."),
+      A("Ich schenke Eva ___ Geburtstag ein Buch von Borges.", "zum", "zur", "Geburtstag", "*der Geburtstag*, masculino → *zum Geburtstag*: para el cumpleaños."),
+      B("Kommst du auch ___ Hochzeit von Paul und Anna?", "zur", "zum", "Hochzeit", "*die Hochzeit*, femenino → *zur Hochzeit*."),
+      A("___ Frühstück trinke ich immer Kaffee mit Milch.", "Zum", "Zur", "Frühstück", "*das Frühstück*, neutro: *zu dem* → *zum*, igual que el masculino."),
+      B("Meine Schwester fährt mit dem Fahrrad ___ Arbeit.", "zur", "zum", "Arbeit", "*die Arbeit*, femenino → *zur Arbeit*. El *dem* de *Fahrrad* es de *mit*.", ["Fahrrad"]),
+      A("Entschuldigung, wie komme ich ___ Museum?", "zum", "zur", "Museum", "*das Museum*, neutro (*-um*) → *zum Museum*."),
+      B("Gehen Sie geradeaus bis ___ Ampel und dann links!", "zur", "zum", "Ampel", "*die Ampel*, femenino → *bis zur Ampel*."),
+      A("Der Bus ___ Flughafen fährt um sechs Uhr.", "zum", "zur", "Flughafen", "*der Flughafen*, masculino → *zum*. El que cuenta es el sustantivo de atrás, no *der Bus*.", ["Bus"]),
+      B("Geh mit diesem Rezept gleich ___ Apotheke!", "zur", "zum", "Apotheke", "*die Apotheke*, femenino → *zur Apotheke*.", ["Rezept"]),
+      A("Morgen muss Lukas ___ Vorstellungsgespräch nach Hamburg.", "zum", "zur", "Vorstellungsgespräch", "Manda la última parte de la palabra: *das Gespräch*, neutro → *zum*."),
+      B("Zu Fuß sind es zehn Minuten ___ Haltestelle.", "zur", "zum", "Haltestelle", "*die Haltestelle*, femenino → *zur Haltestelle*."),
+      A("Geh doch ___ Chef und sag deine Meinung!", "zum", "zur", "Chef", "*der Chef*, masculino → *zum Chef*. A la jefa sería *zur Chefin*."),
+      B("Am Sonntag fahren die Kinder ___ Oma aufs Land.", "zur", "zum", "Oma", "*die Oma*, femenino → *zur Oma*."),
+      A("Wann gehst du mit dem Hund ___ Tierarzt?", "zum", "zur", "Tierarzt", "*der Arzt*, y por eso *der Tierarzt*, masculino → *zum*.", ["Hund"]),
+      B("Bring den Gast bitte noch ___ Tür!", "zur", "zum", "Tür", "*die Tür*, femenino → *zur Tür*.", ["Gast"]),
+      A("Ich muss heute ___ Amt und ein Formular unterschreiben.", "zum", "zur", "Amt", "*das Amt*, neutro → *zum Amt*.", ["Formular"]),
+      B("Dieser Bus fährt direkt ___ Universität.", "zur", "zum", "Universität", "Las palabras en *-tät* son femeninas: *die Universität* → *zur*.", ["Bus"]),
+      A("Kommen am Samstag alle Nachbarn ___ Fest?", "zum", "zur", "Fest", "*das Fest*, neutro → *zum Fest*."),
+      B("Kommst du morgen auch ___ Diskussion im Museum?", "zur", "zum", "Diskussion", "Las palabras en *-ion* son femeninas: *die Diskussion* → *zur*.", ["Museum"])
+    ] },
+
+    // Semana 22: verbo (o adjetivo) + preposición fija, las dos con acusativo.
+    { id: "anauf", week: 22, title: "an o auf", sub: "¿qué preposición pide el verbo: an (denken, sich erinnern) o auf (warten, sich freuen, stolz)?", items: [
+      A("Ich denke oft ___ meine Großeltern in Italien.", "an", "auf", "denke", "*denken an* + acusativo = pensar **en**."),
+      B("Wir warten seit einer Stunde ___ den Zug nach Köln.", "auf", "an", "warten", "*warten auf* + acusativo: en castellano esperás el tren, sin preposición."),
+      A("Erinnerst du dich noch ___ deine erste Lehrerin?", "an", "auf", "Erinnerst", "*sich erinnern an* + acusativo = acordarse **de**."),
+      B("Die Kinder freuen sich schon ___ die Ferien im Juli.", "auf", "an", "freuen", "*sich freuen auf* + acusativo: esperar con ganas algo que viene."),
+      A("___ denkst du gerade? Du bist so ruhig.", "Woran", "Worauf", "denkst", "Pregunta por una cosa: *denken an* → *woran?*, «¿en qué?»."),
+      B("___ wartest du noch? Ruf sie doch an!", "Worauf", "Woran", "wartest", "Pregunta por una cosa: *warten auf* → *worauf?*. El *an* del final es de *anrufen*.", ["Ruf"]),
+      A("Denk bitte ___ die Milch, wenn du einkaufst!", "an", "auf", "Denk", "*denken an*: también es «no olvidarse de»."),
+      B("Meine Eltern sind sehr stolz ___ meine Schwester.", "auf", "an", "stolz", "*stolz auf* + acusativo = orgulloso **de**."),
+      A("Die Reise war sehr anstrengend. Ich erinnere mich nicht gern ___.", "daran", "darauf", "erinnere", "*sich erinnern an* + una cosa ya nombrada (*die Reise*) → *daran*."),
+      B("Am Samstag ist das Konzert. Ich freue mich sehr ___!", "darauf", "daran", "freue", "*sich freuen auf* + una cosa ya nombrada (*das Konzert*) → *darauf*."),
+      A("Im Urlaub will ich nicht ___ die Arbeit denken.", "an", "auf", "denken", "*denken an*: el verbo está al final, pero la preposición la pone él.", ["will"]),
+      B("Anna ist sauer ___ ihren Chef und will nicht mit ihm sprechen.", "auf", "an", "sauer", "*sauer auf* + acusativo = enojado **con**."),
+      A("Erinnert ihr euch ___ unseren Ausflug nach Potsdam?", "an", "auf", "Erinnert", "*sich erinnern an* + acusativo: *unseren Ausflug*."),
+      B("Wartet bitte noch fünf Minuten ___ mich!", "auf", "an", "Wartet", "*warten auf* + acusativo: *auf mich*."),
+      A("Mein Bruder denkt immer nur ___ sich.", "an", "auf", "denkt", "*denken an*: solo piensa **en** él mismo."),
+      B("Oma freut sich ___ unseren Besuch am Sonntag.", "auf", "an", "freut", "La visita todavía no llegó y ya está contenta: *sich freuen auf*."),
+      A("Viele Berliner erinnern sich noch gut ___ das Jahr 1989.", "an", "auf", "erinnern", "*sich erinnern an* + acusativo: *an das Jahr*."),
+      B("Du hast viel gelernt. Sei ruhig stolz ___ dich!", "auf", "an", "stolz", "*stolz auf* + acusativo: *auf dich*, orgulloso de vos.", ["gelernt"]),
+      A("Denkst du auch so oft ___ unsere Reise nach Peru?", "an", "auf", "Denkst", "*denken an* + acusativo = pensar **en**."),
+      B("Viele Leute warten lange ___ eine Antwort vom Amt.", "auf", "an", "warten", "*warten auf* + acusativo: *auf eine Antwort*.")
+    ] },
+
+    // Semana 14: adónde.  Solo femeninos y plurales, para que compitan
+    // in die y nach; los países con artículo vienen de la semana 12.
+    { id: "indienach", week: 14, title: "in die o nach", sub: "¿un lugar con artículo (in die) o una ciudad o un país sin artículo, o a casa (nach)?", items: [
+      A("Meine Eltern fliegen im Mai ___ Schweiz.", "in die", "nach", "Schweiz", "Suiza lleva artículo, *die Schweiz* → *in die*, acusativo porque vas."),
+      B("Meine Eltern fliegen im Juli ___ Argentinien.", "nach", "in die", "Argentinien", "País sin artículo, como casi todos → *nach*."),
+      A("Ich möchte im April ___ Türkei reisen.", "in die", "nach", "Türkei", "*die Türkei* lleva artículo → *in die Türkei*."),
+      B("Ich möchte im Oktober ___ Japan reisen.", "nach", "in die", "Japan", "*Japan* va sin artículo → *nach Japan*."),
+      A("Mein Opa ist 1950 ___ USA gegangen.", "in die", "nach", "USA", "*die USA* es plural y lleva artículo → *in die USA*."),
+      B("Mein Opa ist 1950 ___ Chile gegangen.", "nach", "in die", "Chile", "País sin artículo → *nach Chile*."),
+      A("Am Wochenende fahren wir ___ Berge.", "in die", "nach", "Berge", "*die Berge* no es un nombre de ciudad ni de país: lugar con artículo → *in die*."),
+      B("Am Wochenende fahren wir ___ München.", "nach", "in die", "München", "Una ciudad → *nach München*."),
+      A("Heute Nachmittag fahre ich mit der U-Bahn ___ Stadt.", "in die", "nach", "Stadt", "*die Stadt* es un sustantivo común con artículo → *in die Stadt*, al centro.", ["U-Bahn"]),
+      B("Es ist sehr spät, wir gehen jetzt ___ Hause.", "nach", "in die", "Hause", "*nach Hause* = a casa: fija y sin artículo. No confundir con *in das Haus*, adentro de la casa."),
+      A("Von Köln fährt man mit dem Auto schnell ___ Niederlande.", "in die", "nach", "Niederlande", "Los Países Bajos son plural con artículo, *die Niederlande* → *in die*."),
+      B("Von Köln fährt man mit dem Zug schnell ___ Brüssel.", "nach", "in die", "Brüssel", "Una ciudad → *nach Brüssel*."),
+      A("Bring die Flasche bitte ___ Küche!", "in die", "nach", "Küche", "Una habitación, con artículo → *in die Küche*. *nach* no va con lugares de la casa."),
+      B("Goethe ist 1786 ___ Italien gereist.", "nach", "in die", "Italien", "País sin artículo → *nach Italien*."),
+      A("Die Kinder gehen um acht Uhr ___ Schule.", "in die", "nach", "Schule", "*die Schule*, un lugar con artículo → *in die Schule*."),
+      B("Dieser Zug fährt direkt ___ Zürich.", "nach", "in die", "Zürich", "Suiza lleva artículo, pero Zúrich es una ciudad → *nach Zürich*."),
+      A("Von Wien fahren viele Busse ___ Slowakei.", "in die", "nach", "Slowakei", "*die Slowakei*, como *die Türkei*, lleva artículo → *in die*.", ["Wien"]),
+      B("Von Berlin fahren viele Züge ___ Polen.", "nach", "in die", "Polen", "*Polen* es un país sin artículo → *nach Polen*.", ["Berlin"]),
+      A("Meine Schwester ist gestern ___ Ukraine gefahren.", "in die", "nach", "Ukraine", "*die Ukraine* lleva artículo → *in die Ukraine*."),
+      B("Meine Schwester ist 2015 ___ Deutschland gekommen.", "nach", "in die", "Deutschland", "País sin artículo → *nach Deutschland*.")
+    ] },
+
+    // Semana 20: las dos son «de», con dativo.  Nada de lugares que aceptan
+    // las dos (der Zug aus / von Hamburg; aus dem / vom Büro).
+    { id: "ausvon", week: 20, title: "aus o von", sub: "¿de dónde sos o de adentro de algo (aus), o de quién y desde qué punto (von)?", items: [
+      A("Viele Familien in Argentinien kommen ___ Italien.", "aus", "von", "Italien", "El origen, de qué país son → *aus*.", ["Argentinien"]),
+      B("Dieser Brief hier ist ___ meiner Oma.", "von", "aus", "Oma", "De quién es, quién lo escribió → *von*."),
+      A("Sie nimmt den Ausweis ___ der Tasche.", "aus", "von", "Tasche", "Estaba **adentro** del bolso y sale → *aus*."),
+      B("Meine Frau kommt um sechs Uhr ___ der Arbeit.", "von", "aus", "Arbeit", "El trabajo como punto de partida, no un lugar cerrado → *von der Arbeit*."),
+      A("Unsere Nachbarin kommt ___ der Türkei.", "aus", "von", "Türkei", "Es su país de origen → *aus*; con artículo, *aus der Türkei*."),
+      B("Wie lange fährt man ___ Köln nach Berlin?", "von", "aus", "nach Berlin", "Un trayecto, desde un punto hasta otro → *von … nach*.", ["Köln"]),
+      A("Die Katze trinkt Wasser ___ meinem Glas!", "aus", "von", "Glas", "El agua está **adentro** del vaso → *aus*. Por eso «tomar de un vaso» es *aus einem Glas trinken*."),
+      B("Das Geschenk ist ___ meinem Bruder.", "von", "aus", "Bruder", "De parte de quién → *von*."),
+      A("Nimm bitte die Milch ___ dem Kühlschrank!", "aus", "von", "Kühlschrank", "La leche está **adentro** de la heladera → *aus*."),
+      B("Ich komme gerade ___ Anna; sie ist krank.", "von", "aus", "Anna", "Venís de lo de una persona → *von Anna*. De una persona nunca se viene con *aus*."),
+      A("Dieser Wein kommt ___ Argentinien.", "aus", "von", "Argentinien", "Dónde se hizo, su origen → *aus*."),
+      B("Das Buch „Faust“ ist ___ Goethe.", "von", "aus", "Goethe", "Quién lo escribió → *von*, como en *ein Film von…*."),
+      A("Geh bitte nicht ohne Jacke ___ dem Haus!", "aus", "von", "Haus", "Salir de adentro de la casa → *aus dem Haus*."),
+      B("___ der Haltestelle bis zum Hotel sind es fünf Minuten.", "Von", "Aus", "bis zum Hotel", "Desde un punto hasta otro → *von … bis zu*.", ["Haltestelle"]),
+      A("Unser neuer Kollege kommt ___ Rosario, wie Messi.", "aus", "von", "Rosario", "La ciudad de donde es → *aus*.", ["Messi", "wie"]),
+      B("Die Kinder kommen müde ___ Strand zurück.", "vom", "aus dem", "Strand", "La playa es un lugar abierto, no se sale de adentro → *von dem* = *vom Strand*."),
+      A("Hol bitte noch zwei Stühle ___ der Küche!", "aus", "von", "Küche", "Están **adentro** de una habitación → *aus der Küche*."),
+      B("Ich komme gerade ___ Zahnarzt und kann nicht essen.", "vom", "aus dem", "Zahnarzt", "Venís de lo de una persona → *von dem* = *vom Zahnarzt*."),
+      A("Seine Kollegin ist Deutsche, aber er kommt ___ der Schweiz.", "aus", "von", "Schweiz", "El país de origen → *aus*, y con artículo *aus der Schweiz*.", ["Deutsche"]),
+      B("Hier ist eine Postkarte ___ deinem Freund Lukas.", "von", "aus", "Freund Lukas", "Quién la mandó → *von*. *aus* diría de qué ciudad o país viene.")
     ] }
   ];
 

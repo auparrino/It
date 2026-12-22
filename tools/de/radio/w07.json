@@ -1,0 +1,52 @@
+{
+ "week": 7,
+ "level": "A1",
+ "title": "Darf ein Hamburger das tanzen?",
+ "genre": "Hobbys im Viertel",
+ "es": "Vroni y Jonas hablan del tiempo libre. Ella baila Schuhplattler, un baile de Baviera; él es de Hamburgo y no sabe qué es, pero se entusiasma.",
+ "speakers": ["Vroni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Servus, liebe Hörer! Heute fragen wir: Was machen Sie in der Freizeit? Jonas, hast du ein Hobby?"],
+  ["B", "Ja, ich koche gern. Aber ich kann nicht gut kochen."],
+  ["A", "Und kannst du tanzen?"],
+  ["B", "Nur ein bisschen. Und du?"],
+  ["A", "Ich tanze Schuhplattler! Das ist ein Tanz aus Bayern. Man muss springen, und die Hände müssen sehr schnell sein."],
+  ["B", "Das will ich lernen! Darf ein Hamburger das tanzen?"],
+  ["A", "Natürlich darfst du! Der Kurs ist am Mittwoch um halb acht."],
+  ["B", "Muss ich eine Lederhose haben?"],
+  ["A", "Nein, das musst du nicht. Eine Jeans ist auch gut. Aber der Lehrer sagt immer: Alle sollen viel Wasser trinken!"],
+  ["B", "Gut, ich komme am Mittwoch. Kann man da auch singen?"],
+  ["A", "Ja, aber du sollst nicht singen, Jonas. Ich kenne dich!"],
+  ["B", "Schade! Dann spiele ich Gitarre."],
+  ["A", "Und Sie, liebe Hörer? Was können Sie gut? Was wollen Sie lernen? Sie können bis zehn Uhr schreiben!"]
+ ],
+ "gloss": {
+  "Servus": "hola (en Baviera y en Austria)",
+  "liebe Hörer": "queridos oyentes",
+  "fragen": "preguntar",
+  "Tanz": "baile",
+  "Nur": "solo",
+  "Schuhplattler": "baile de Baviera: se salta y se golpean las piernas y los zapatos con las manos",
+  "da": "ahí",
+  "springen": "saltar",
+  "schnell": "rápido",
+  "Natürlich": "por supuesto",
+  "Lederhose": "pantalón corto de cuero, típico de Baviera",
+  "immer": "siempre",
+  "Schade": "qué lástima",
+  "Dann": "entonces"
+ },
+ "questions": [
+  ["¿Qué dice Jonas de su hobby?", ["Que cocina muy bien", "Que le gusta, pero no le sale bien", "Que ya no tiene tiempo", "Que es muy caro"], "Que le gusta, pero no le sale bien"],
+  ["¿Qué ropa hace falta para el curso?", ["Un pantalón de cuero, sí o sí", "Zapatos nuevos", "Un jean alcanza", "Ropa de Hamburgo"], "Un jean alcanza"],
+  ["¿Qué le pide Vroni a Jonas?", ["Que no cante", "Que llegue temprano", "Que cocine para todos", "Que traiga agua"], "Que no cante"]
+ ],
+ "info": [
+  ["El curso es el miércoles a las ocho y media.", false],
+  ["En el Schuhplattler las manos tienen que ser muy rápidas.", true],
+  ["Jonas toca la guitarra.", true]
+ ],
+ "grammatica": {"label": "los verbos modales: können, müssen, wollen, dürfen, sollen, con el infinitivo al final", "forme": ["ich kann nicht gut kochen", "kannst du tanzen", "Man muss springen", "will ich lernen", "darfst du", "das musst du nicht", "sollen", "Was können Sie", "Was wollen Sie"]},
+ "parole": [["kann", "können"], ["muss", "müssen"], ["will", "wollen"], ["darf", "dürfen"], ["sollen", "sollen"], ["Freizeit", "die Freizeit"], ["Hobby", "das Hobby"], ["tanzen", "tanzen"], ["kochen", "kochen"], ["singen", "singen"], ["Gitarre", "die Gitarre"]]
+}

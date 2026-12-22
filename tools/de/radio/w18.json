@@ -1,0 +1,54 @@
+{
+ "week": 18,
+ "level": "A2",
+ "title": "Eine Straße ohne Autos?",
+ "genre": "Diskussion im Viertel",
+ "es": "En Giesing se discute si una calle del barrio tiene que quedar cerrada a los autos. Vroni, que está a favor, habla con Herr Huber, que maneja desde hace cincuenta años.",
+ "speakers": ["Vroni", "Herr Huber"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Grüß Gott, Herr Huber! Im Viertel gibt es eine große Diskussion: Wollen wir eine Straße ohne Autos? Was ist Ihre Meinung?"],
+  ["B", "Grüß Gott, Vroni! Ich finde, dass das keine gute Idee ist. Ich brauche mein Auto, weil ich nicht mehr so gut zu Fuß bin."],
+  ["A", "Das verstehe ich. Aber viele Eltern hoffen, dass die Kinder dann wieder draußen spielen können."],
+  ["B", "Das ist ein gutes Argument. Als Kind habe ich auch auf der Straße gespielt, denn es hat fast keine Autos gegeben."],
+  ["A", "Sehen Sie! Und wenn dort keine Autos fahren, ist es auch ruhiger. Das ist ein Vorteil für alle."],
+  ["B", "Da muss ich widersprechen. Wenn unsere Straße geschlossen ist, fahren die Autos durch die nächste Straße. Dann ist es dort laut!"],
+  ["A", "Da haben Sie recht, das ist ein Nachteil. Aber ich glaube, dass dann mehr Leute das Fahrrad nehmen."],
+  ["B", "Und im Winter, wenn es schneit? Ich bin fast achtzig, Vroni!"],
+  ["A", "Und wenn alle zehn Minuten ein Bus kommt? Stimmen Sie dann zu?"],
+  ["B", "Vielleicht. Aber die Stadt sagt immer, dass ein Bus kommt, und dann kommt keiner."],
+  ["A", "Und was meint Ihre Frau?"],
+  ["B", "Rosi ist überzeugt, dass die Idee gut ist. Sie sagt: „Wenn keine Autos fahren, stellen wir Tische auf die Straße und essen alle zusammen.“ Deshalb diskutieren wir jeden Morgen beim Frühstück! Und sie hat immer recht, weil sie den Kaffee macht."],
+  ["A", "Liebe Hörer, am Donnerstag um sieben diskutieren wir im Biergarten. Kommen Sie unbedingt, denn Ihre Meinung ist uns nicht egal!"]
+ ],
+ "gloss": {
+  "Grüß Gott": "buen día (saludo del sur de Alemania y de Austria)",
+  "ohne": "sin",
+  "mehr": "más; ya (nicht mehr: ya no)",
+  "gut zu Fuß": "ágil para caminar",
+  "wieder": "de nuevo",
+  "draußen": "afuera",
+  "fast": "casi",
+  "geschlossen": "cerrada",
+  "durch": "por, a través de",
+  "nächste": "próxima, siguiente",
+  "Leute": "gente",
+  "alle zehn Minuten": "cada diez minutos",
+  "Vielleicht": "quizás",
+  "diskutieren": "discutir",
+  "beim": "en el, durante el",
+  "Liebe Hörer": "queridos oyentes"
+ },
+ "questions": [
+  ["Warum braucht Herr Huber sein Auto?", ["Weil er jeden Tag in der Stadt arbeitet", "Weil er nicht mehr gut gehen kann", "Weil der Bus zu teuer ist", "Weil Rosi nicht Fahrrad fährt"], "Weil er nicht mehr gut gehen kann"],
+  ["Welchen Nachteil sieht Herr Huber?", ["Die Autos fahren dann durch eine andere Straße", "Die Kinder sind zu laut", "Der Bus ist nie pünktlich", "Am Abend kommt kein Bus"], "Die Autos fahren dann durch eine andere Straße"],
+  ["Was möchte Rosi auf der Straße machen?", ["Fahrrad fahren", "Mit den Kindern spielen", "Mit den Nachbarn essen", "Blumen verkaufen"], "Mit den Nachbarn essen"]
+ ],
+ "info": [
+  ["Rosi findet die Idee gut.", true],
+  ["Herr Huber hat als Kind auf der Straße gespielt.", true],
+  ["Die Diskussion ist am Montag im Studio.", false]
+ ],
+ "grammatica": {"label": "weil, dass y wenn con el verbo al final; denn y deshalb", "forme": ["dass das keine gute Idee ist", "weil ich nicht mehr so gut zu Fuß bin", "dass die Kinder dann wieder draußen spielen können", "denn es hat fast keine Autos gegeben", "wenn dort keine Autos fahren", "dass dann mehr Leute das Fahrrad nehmen", "Deshalb diskutieren wir", "weil sie den Kaffee macht"]},
+ "parole": [["Meinung", "die Meinung"], ["glaube", "glauben"], ["meint", "meinen"], ["hoffen", "hoffen"], ["Stimmen", "zustimmen"], ["widersprechen", "widersprechen"], ["recht", "recht haben"], ["Vorteil", "der Vorteil"], ["Nachteil", "der Nachteil"], ["Argument", "das Argument"], ["Diskussion", "die Diskussion"], ["überzeugt", "überzeugt"], ["egal", "egal"], ["unbedingt", "unbedingt"]]
+}

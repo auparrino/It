@@ -133,7 +133,7 @@
     var P = root.Prep, b = String(w).replace(/^[^A-Za-zÀ-ÿ\u0370-\u03ff\u1f00-\u1fff]+/, "").toLowerCase(), m = /^[^'’]+['’]/.exec(b);
     if (!P) return null;
     b = m ? m[0].replace("’", "'") : b.replace(/[^A-Za-zÀ-ÿ\u0370-\u03ff\u1f00-\u1fff]+$/, "");
-    var x = P.partes(b);
+    var x = P.partes(b, true);
     return x && P.abierta(x.p, state.unlocked || 1) ? x : null;
   }
 

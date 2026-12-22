@@ -1,0 +1,44 @@
+{
+ "week": 8,
+ "level": "A1",
+ "title": "Jonas, stehst du nicht auf?",
+ "genre": "Telefon am Morgen",
+ "es": "Son las siete y cuarto, el programa ya empezó y Jonas no está. Vroni lo llama por teléfono, en vivo.",
+ "speakers": ["Vroni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Guten Morgen, liebe Hörer! Es ist Viertel nach sieben, und die Sendung fängt an. Aber wo ist Jonas? Ich rufe ihn an."],
+  ["B", "Hallo? Vroni? Wie spät ist es?"],
+  ["A", "Viertel nach sieben! Stehst du nicht auf?"],
+  ["B", "Oh nein! Doch, ich stehe jetzt auf! Am Abend sehe ich immer lange fern, und dann kann ich nicht früh aufstehen."],
+  ["A", "Du hast um neun einen Termin: Die Bürgermeisterin kommt ins Studio!"],
+  ["B", "Um neun? Das passt. Ich nehme den Bus um halb acht."],
+  ["A", "Gut. Und kannst du auch einkaufen? Wir haben keinen Kaffee."],
+  ["B", "Ja, ich kaufe Kaffee und Brötchen ein. Und heute Abend lade ich dich ein! Wir gehen ins Kino. Kommst du mit?"],
+  ["A", "Leider kann ich nicht. Ich besuche heute Oma. Aber am Freitag habe ich Zeit."],
+  ["B", "Super! Am Freitag fängt der Film um Viertel vor neun an. Ich hole dich um acht Uhr ab."],
+  ["A", "Um acht? Pünktlich?"],
+  ["B", "Natürlich pünktlich! Oder um zehn nach acht."]
+ ],
+ "gloss": {
+  "liebe Hörer": "queridos oyentes",
+  "Sendung": "programa (de radio o de tele)",
+  "jetzt": "ahora",
+  "immer": "siempre",
+  "dann": "después",
+  "Bürgermeisterin": "intendenta",
+  "Natürlich": "por supuesto"
+ },
+ "questions": [
+  ["¿Por qué Jonas no se levanta temprano?", ["Porque trabaja de noche", "Porque mira tele hasta tarde", "Porque está enfermo", "Porque hoy no trabaja"], "Porque mira tele hasta tarde"],
+  ["¿Qué pasa a las nueve en la radio?", ["Empieza una película", "Llega la abuela de Vroni", "Termina el programa", "Viene la intendenta"], "Viene la intendenta"],
+  ["¿Por qué Vroni no va al cine esta noche?", ["Porque visita a la abuela", "Porque ya vio la película", "Porque tiene que hacer las compras", "Porque se acuesta temprano"], "Porque visita a la abuela"]
+ ],
+ "info": [
+  ["En la radio no hay café.", true],
+  ["El viernes la película empieza a las nueve y cuarto.", false],
+  ["Jonas pasa a buscar a Vroni el viernes.", true]
+ ],
+ "grammatica": {"label": "los verbos separables y la hora de la calle", "forme": ["die Sendung fängt an", "Ich rufe ihn an", "Stehst du nicht auf", "sehe ich immer lange fern", "früh aufstehen", "ich kaufe Kaffee und Brötchen ein", "lade ich dich ein", "Kommst du mit", "Ich hole dich um acht Uhr ab", "Viertel nach sieben", "Viertel vor neun"]},
+ "parole": [["aufstehen", "aufstehen"], ["rufe", "anrufen"], ["einkaufen", "einkaufen"], ["fern", "fernsehen"], ["mit", "mitkommen"], ["fängt", "anfangen"], ["lade", "einladen"], ["hole", "abholen"], ["Termin", "der Termin"], ["Viertel", "das Viertel"], ["leider", "leider"], ["pünktlich", "pünktlich"], ["passt", "passen"]]
+}

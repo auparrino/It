@@ -41,6 +41,10 @@ TOL = 0.12
 # palabras que un hispanohablante reconoce cuando ya lee el alfabeto
 TRANSPARENTES = set("""ράδιο ράδιου μουσική μουσικής θέατρο θεάτρου σινεμά ταξί μετρό τηλέφωνο τηλέφωνα
 κιθάρα κιλά σούπα κρουαζιέρα πιλότος""".split())
+# formas de una palabra enseñada tan cortas que vocab_norma no les saca la terminación
+FORMAS = {"νέους": 8, "ζώα": 20}
+# palabras que sin acento son otra (vocab_norma no mira los acentos): «που» no es «πού»
+ACENTO = {"που": 24, "πως": 24}
 NOMBRES = set()                               # se completa con serie.json: "nombres"
 
 
@@ -73,6 +77,10 @@ def vocab(text, week, gloss, lex):
     unknown, approx = {}, {}
     for t in vn.words(text):
         p = vn.plain(t)
+        if ACENTO.get(t.lower(), 0) > week and t.lower() not in {g.lower() for g in gloss}:
+            unknown[t] = ACENTO[t.lower()]
+        if FORMAS.get(t.lower(), 99) <= week:
+            continue
         if p in gl or p in NOMBRES or p in {vn.plain(x) for x in TRANSPARENTES}:
             continue
         exact = min(lex["first"].get(p, 99), lex["first"].get(vn.stem(t, "el"), 99))

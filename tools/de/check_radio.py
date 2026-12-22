@@ -49,7 +49,7 @@ N_DICTO = 20
 NOMBRES = set(vn.plain(x) for x in """
 Vroni Jonas Huber Lucía Leni Rosi Kastanie Giesing Haidhausen Schwabing Isar München Münchens Hamburg Hamburger Rosario
 Argentinien Berlin Italien Gardasee Brenner Alpen Zugspitze Bern Ungarn Deutschland Bayern Viktualienmarkt Linde Carl
-Levi Strauss Buttenheim Amerika Mozart Oktoberfest Alter Peter Garmisch Europa Leipzig Weimar Österreich
+Levi Strauss Buttenheim Amerika Oktoberfest Österreich Sepp Peter Fernández Clara Diego Karl Karls Julia Wien Tomás
 """.split())
 
 # transparentes para quien habla castellano: se entienden al oírlas
@@ -57,6 +57,8 @@ TRANSP = set(vn.plain(x) for x in """
 Radio Musik Film Filme Kilometer Kilo Kaktus Meter Museum Museen Kamera Hotel Problem Probleme Programm Sport Fußball
 Restaurant Restaurants Park Parks Bus Taxi Auto Autos Telefon Tomate Tomaten Minister Konzert Reporter Reporterin
 Interview Mikrofon Studio Idee Ideen Tango Gitarre Motor Balkon Internet Foto Fotos Million Millionen Jeans
+Mama Super Theater Liter Familie Stadion Professor Maschine Computer normal Kopie Papier perfekt Solidarität Moment
+Quiz Tourist Touristen Thema September November Februar Yerba oh pst äh na bravo
 """.split())
 
 
@@ -97,7 +99,13 @@ def unknown_words(text, week, gloss, lex, dudas):
         p = vn.plain(t)
         if len(p) < 2 or p in gl or p in NOMBRES or p in TRANSP:
             continue
-        if vn.word_week(t, lex, set(), [], ()) > week:
+        if any(len(g) >= 4 and p.startswith(g) and p[len(g):] in ("e", "n", "en", "in", "s", "es") for g in gl):
+            continue                           # otra forma de una palabra con glosa: Hörer → Hörern
+        wk = vn.word_week(t, lex, set(), [], ())
+        m = re.match(r"^([a-z]*?)ge([a-z]{3,})$", p)
+        if wk > week and m:                    # el participio de un verbo enseñado antes: gesagt, gegeben
+            wk = min(wk, min(lex["first"].get(k, 99) for k in (vn.stem(m.group(1) + m.group(2), "de"), vn.stem(m.group(2), "de"))))
+        if wk > week:
             out.append(t)
         elif dudas is not None and not vn.NUMBER["de"].match(p):
             exact = min(lex["first"].get(p, 99), lex["first"].get(vn.stem(t, "de"), 99))
@@ -185,7 +193,7 @@ def check_ep(e, week, meta_from, course, lex, dudas):
             bad("«%s» no es de las palabras de la semana" % lemma)
     text = script
     if meta:
-        text += "\n" + "\n".join([e["title"]] + [s for q in e["questions"] for s in [q[0]] + q[1]] + [v[0] for v in e["info"]])
+        text += "\n" + ".\n".join([e["title"]] + [s for q in e["questions"] for s in [q[0]] + q[1]] + [v[0] for v in e["info"]])
     late = check_gram(text, week)
     if late:
         bad("gramática tardía: %s" % late)
