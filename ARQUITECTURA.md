@@ -66,6 +66,28 @@ entren en las listas de cada semana. `state.puntate[id] = {at, q, g}`: cuándo s
 leyó, los aciertos y la predicción. Control del contenido (gramática y palabras
 de la semana, largo, forma): `tools/lib/check_puntate.py`. Test:
 `tools/lib/test_puntate.js`.
+Hay dos historias por idioma: la segunda (`puntate2_data.js`, veinte episodios,
+semanas 8 a 26) se abre cuando termina la primera.
+
+**Para discutir** (`docs/js/debate.js`, `docs/lang/<código>/debate_data.js`).
+Cuatro episodios terminan en un dilema: elegir una postura, defenderla por
+escrito y recibir el argumento contrario. Con la clave de IA, contesta y corrige
+la IA (`Debate.valid` descarta lo que no sirve); sin clave, el argumento y un
+modelo ya están escritos. `state.debate[id] = {at, side, text, back}`. Test:
+`tools/lib/test_debate.js`.
+
+**Un texto de verdad por mes** (`docs/js/reale.js`,
+`docs/lang/<código>/reale_data.js`). Doce párrafos literales de Wikipedia por
+idioma, parejos en largo y dificultad, uno cada 28 días desde la semana 4. El
+alumno toca lo que no entiende; `state.reale[id] = {at, pct, q, miss}`, con
+`pct` = palabras distintas que no marcó. El texto no se corrige: es literal.
+Test: `tools/lib/test_reale.js`.
+
+**Para escuchar** (`docs/js/escuchar.js`). Las lecturas ya leídas, seguidas, por
+párrafos; `state.escuchar = {id, par}` es donde quedó. Todas las lecturas están
+grabadas (`tools/audio/textos.js <código> --lecturas`, lugar «lec» en
+`grabar.py`). El karaoke de una grabación calcula la palabra por el tiempo. Test:
+`tools/lib/test_escuchar.js`, que falla si a una lectura le falta el audio.
 
 **¿Por qué va así?** (`docs/lang/<código>/gramlet_data.js`). Preguntas de
 gramática sobre una palabra de una lectura: `t` la palabra, `n` cuál de sus

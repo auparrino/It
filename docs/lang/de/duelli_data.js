@@ -10,10 +10,12 @@
  * «¿qué te lo dijo?».  Cada duelo se abre cuando las dos formas ya se
  * enseñaron («week», según docs/lang/de/data/course.json).
  *
- * Los ocho duelos del alemán para hispanohablantes: nicht/kein (semana 4),
+ * Los ocho primeros duelos del alemán para hispanohablantes: nicht/kein (semana 4),
  * haben/sein en el Perfekt (12), dem/den con las preposiciones de dos casos
  * (14), weil/denn (18), seit/vor (20), als/wenn (21), dass/das (24, con el
- * relativo) y wurde/würde (27, con la pasiva).
+ * relativo) y wurde/würde (27, con la pasiva).  Los que siguen van sobre todo
+ * a los casos: qué caso piden la función, el verbo o la preposición, el género
+ * en dativo, el adjetivo, el relativo y el genitivo.
  */
 (function (root) {
   "use strict";
@@ -22,8 +24,14 @@
   // cue: lo que decide (un pedazo de la oración); why: la regla en una línea;
   // k: el lado del duelo (0 = la primera forma del título, 1 = la segunda).
   // Los ítems nuevos van al final: el repaso guarda las tarjetas por índice.
-  function A(s, a, b, cue, why) { return { s: s, a: a, b: b, cue: cue, why: why, k: 0 }; }
-  function B(s, a, b, cue, why) { return { s: s, a: a, b: b, cue: cue, why: why, k: 1 }; }
+  // no: palabras que también podrían pasar por pista (no se ofrecen como error).
+  function item(s, a, b, cue, why, no, k) {
+    var x = { s: s, a: a, b: b, cue: cue, why: why, k: k };
+    if (no) x.no = no;
+    return x;
+  }
+  function A(s, a, b, cue, why, no) { return item(s, a, b, cue, why, no, 0); }
+  function B(s, a, b, cue, why, no) { return item(s, a, b, cue, why, no, 1); }
 
   var DUELLI = [
     // Semana 4: «kein niega sustantivos con ein o sin artículo; nicht, todo
@@ -225,6 +233,519 @@
       B("Wir ___ gern ein Haus am Meer kaufen.", "würden", "wurden", "kaufen", "Infinitivo al final (*kaufen*) y un deseo: *würden* = compraríamos."),
       A("Die Stadt ___ im Krieg zerstört.", "wurde", "würde", "zerstört", "Participio (*zerstört*): pasiva en pasado, *wurde* = fue destruida."),
       B("Mit mehr Geld ___ ich eine Weltreise machen.", "würde", "wurde", "machen", "Infinitivo (*machen*) y algo imaginado (*mit mehr Geld*): *würde* = haría.")
+    ] },
+
+    // ---- Los casos y otras parejas (22-12-2026).  Van al final: el orden de
+    // los de arriba no se toca.  Dentro de cada uno, la semana manda el léxico.
+
+    // Semana 4: solo masculinos, que son los únicos que cambian.  En los de
+    // «den», el sujeto es un pronombre o un plural: con die, das o un nombre
+    // propio, «der» también daría una oración posible (Die Mutter liebt der
+    // Hund = a la madre la quiere el perro).
+    { id: "derden", week: 4, title: "der o den", sub: "el masculino, ¿es el sujeto (der) o el objeto directo (den)?", items: [
+      A("___ Hund liebt mich.", "Der", "Den", "mich", "*mich* ya es el objeto (a mí): el que quiere es el perro, el sujeto → *der Hund*."),
+      B("Ich brauche heute ___ Schlüssel.", "den", "der", "Ich brauche", "El sujeto es *ich*; la llave es lo que necesito, el objeto → *den Schlüssel*."),
+      A("Arbeitet ___ Lehrer heute in Köln?", "der", "den", "Arbeitet", "*arbeiten* no lleva objeto: el profesor es el que trabaja, aunque en la pregunta vaya detrás del verbo → *der*."),
+      B("Wir kaufen ___ Tisch und die Lampe.", "den", "der", "Wir kaufen", "Compramos nosotros (*wir*, sujeto); la mesa es lo comprado → *den Tisch*."),
+      A("___ Mann hat zwei Kinder und einen Hund.", "Der", "Den", "einen Hund", "Lo que tiene es *einen Hund*, el objeto; el que tiene es el hombre, el sujeto → *der Mann*."),
+      B("Brauchst du ___ Stuhl hier?", "den", "der", "Brauchst du", "El sujeto es *du*; la silla es lo que necesitás → *den Stuhl*."),
+      A("In Berlin wohnt ___ Bruder, in Wien die Schwester.", "der", "den", "wohnt", "*wohnen* no lleva objeto: el hermano es el que vive ahí. Va detrás del verbo porque *in Berlin* ocupa el primer lugar."),
+      B("Die Kinder lieben ___ Hund sehr.", "den", "der", "Die Kinder lieben", "El verbo en plural (*lieben*) señala al sujeto, *die Kinder*; el perro es el querido → *den Hund*."),
+      A("Wie heißt ___ Lehrer aus Köln?", "der", "den", "heißt", "Con *heißen*, el que se llama así es el sujeto: *der Lehrer*. No hay objeto."),
+      B("Er hat ___ Schlüssel, nicht die Tasche.", "den", "der", "Er hat", "El que tiene es *er*; la llave es lo que tiene, el objeto → *den Schlüssel*."),
+      A("___ Stuhl ist sehr klein.", "Der", "Den", "ist", "*sein* (ser, estar) nunca lleva objeto: la silla es el sujeto → *der Stuhl*."),
+      B("Ihr habt ___ Hund und wir die Katze.", "den", "der", "Ihr habt", "Los que tienen son ustedes (*ihr*); el perro es el objeto → *den Hund*."),
+      A("Braucht ___ Bruder einen Tisch?", "der", "den", "einen Tisch", "*einen Tisch* es lo que hace falta, el objeto; el que necesita es el hermano, sujeto aunque vaya detrás del verbo → *der Bruder*."),
+      B("Ich möchte ___ Tisch und die Stühle.", "den", "der", "Ich möchte", "Quiero yo (*ich*); la mesa es lo que quiero, el objeto → *den Tisch*."),
+      A("Hier ist ___ Schlüssel, Anna!", "der", "den", "ist", "«Acá está la llave»: con *sein* no hay objeto, la llave es el sujeto aunque vaya después → *der Schlüssel*."),
+      B("Wir brauchen ___ Lehrer heute.", "den", "der", "Wir brauchen", "Los que necesitamos somos nosotros (*wir*, sujeto); el profesor es a quien necesitamos, el objeto → *den Lehrer*."),
+      A("Heute braucht mich ___ Lehrer.", "der", "den", "mich", "*mich* es el objeto (me necesita a mí): el profesor es el sujeto, aunque venga al final → *der Lehrer*."),
+      B("Liebst du ___ Mann, Eva?", "den", "der", "Liebst du", "La que quiere es *du*, el sujeto; el hombre es el querido, el objeto → *den Mann*."),
+      A("Heute kommt ___ Vater aus Chile.", "der", "den", "kommt", "*kommen* no lleva objeto: el que viene es el padre, sujeto. *Heute* ocupó el primer lugar y él pasó detrás del verbo."),
+      B("Hast du ___ Kaffee, Anna?", "den", "der", "Hast du", "El sujeto es *du*; el café es lo que tenés, el objeto → *den Kaffee*.")
+    ] },
+
+    // Semana 4: lado «ein», neutro como objeto o masculino como sujeto; lado
+    // «einen», masculino como objeto.
+    { id: "eineinen", week: 4, title: "ein o einen", sub: "¿es un masculino que hace de objeto (einen), o un neutro o un sujeto (ein)?", items: [
+      A("Das ist ___ Stuhl und kein Tisch.", "ein", "einen", "Das ist", "Después de *das ist* no hay objeto, se dice qué es: nominativo, *ein Stuhl*.", ["kein", "Stuhl"]),
+      B("Wir brauchen hier ___ Stuhl.", "einen", "ein", "Stuhl", "*der Stuhl* es masculino y es lo que necesitamos, el objeto → *einen Stuhl*.", ["brauchen"]),
+      A("Wir brauchen heute ___ Auto.", "ein", "einen", "Auto", "También es objeto, pero *das Auto* es neutro, y el neutro no cambia: *ein Auto*.", ["brauchen"]),
+      B("Hat Anna auch ___ Bruder?", "einen", "ein", "Bruder", "*der Bruder*, masculino, y es lo que Anna tiene → *einen Bruder*.", ["Hat"]),
+      A("Hier wohnt ___ Lehrer aus Chile.", "ein", "einen", "wohnt", "*Lehrer* es masculino, pero es el que vive ahí: sujeto → *ein Lehrer*. *wohnen* no lleva objeto.", ["Lehrer"]),
+      B("Anna hat in Köln ___ Freund.", "einen", "ein", "Freund", "*der Freund*, masculino y objeto de *hat* → *einen Freund*.", ["hat"]),
+      A("Anna hat in Wien ___ Zimmer.", "ein", "einen", "Zimmer", "*das Zimmer* es neutro: aunque sea el objeto de *hat*, queda *ein Zimmer*.", ["hat"]),
+      B("Ich möchte bitte ___ Kaffee.", "einen", "ein", "Kaffee", "*der Kaffee*, masculino, y es lo que pedís → *einen Kaffee*.", ["möchte"]),
+      A("Ich möchte bitte ___ Bier.", "ein", "einen", "Bier", "*das Bier* es neutro: al pedirlo no cambia, *ein Bier*.", ["möchte"]),
+      B("Das Zimmer hat ___ Tisch und zwei Stühle.", "einen", "ein", "Tisch", "*der Tisch*, masculino, y es lo que el cuarto tiene → *einen Tisch*.", ["hat"]),
+      A("Ist das hier ___ Schlüssel, Max?", "ein", "einen", "Ist das", "Con *sein* no hay objeto: preguntás qué es eso. Nominativo, *ein Schlüssel*.", ["Schlüssel"]),
+      B("Ihr braucht heute ___ Schlüssel.", "einen", "ein", "Schlüssel", "*der Schlüssel*, masculino, y es lo que les hace falta → *einen Schlüssel*.", ["braucht"]),
+      A("Das Mädchen hat ___ Handy und eine Tasche.", "ein", "einen", "Handy", "*das Handy* es neutro: como objeto queda igual, *ein Handy*.", ["hat", "eine"]),
+      B("Eva hat ___ Sohn und zwei Töchter.", "einen", "ein", "Sohn", "*der Sohn*, masculino y objeto de *hat* → *einen Sohn*.", ["hat"]),
+      A("Anna hat ___ Kind und ich habe zwei.", "ein", "einen", "Kind", "*das Kind* es neutro, sea nena o varón: como objeto, *ein Kind*.", ["hat", "habe"]),
+      B("Habt ihr ___ Lehrer aus Berlin?", "einen", "ein", "Lehrer", "*der Lehrer*, masculino, y acá es el objeto de *habt* → *einen Lehrer*.", ["Habt"]),
+      A("Heute kommt ___ Freund aus Chile.", "ein", "einen", "kommt", "*Freund* es masculino, pero es el que viene: sujeto → *ein Freund*.", ["Freund"]),
+      B("Die Eltern kaufen ___ Computer.", "einen", "ein", "Computer", "*der Computer*, masculino, y es lo que compran → *einen Computer*.", ["kaufen"]),
+      A("Die Eltern haben ___ Haus in Spanien.", "ein", "einen", "Haus", "*das Haus* es neutro: objeto y todo, *ein Haus*.", ["haben"]),
+      B("Max hat ___ Hund und drei Katzen.", "einen", "ein", "Hund", "*der Hund*, masculino y objeto de *hat* → *einen Hund*.", ["hat"])
+    ] },
+
+    // Semana 7: la negación da vuelta el sentido.  Cada oración trae el
+    // contexto que descarta la otra; «will / möchte» aparece en los dos lados
+    // (no quiere y no hace falta / quiere y no lo dejan), para que no delate.
+    { id: "muessenduerfen", week: 7, title: "nicht müssen o nicht dürfen", sub: "¿no hace falta (nicht müssen) o está prohibido (nicht dürfen)?", items: [
+      A("Du ___ nicht tanzen, aber du kannst gern.", "musst", "darfst", "du kannst gern", "Si podés cuando quieras, prohibido no está: no hace falta que bailes → *nicht müssen*. Con *darfst* se contradiría.", ["aber"]),
+      B("Kann ich hier parken? Nein, hier ___ man nicht parken.", "darf", "muss", "Kann ich", "Preguntás si se puede y te dicen que no: está prohibido → *nicht dürfen*. *Man muss nicht parken* sería «no es obligatorio estacionar».", ["Nein"]),
+      A("Sie ___ nicht um acht Uhr kommen, neun Uhr ist auch gut.", "müssen", "dürfen", "auch gut", "A las nueve **también** está bien: las ocho no son obligatorias → *nicht müssen*. Con *dürfen* las ocho estarían prohibidas, y el *auch* no cerraría.", ["neun"]),
+      B("Max möchte im Kino rauchen, aber das ___ man nicht.", "darf", "muss", "Max möchte", "Quiere y no se puede: falta el permiso → *nicht dürfen*. «Quiere, pero no es obligatorio» no tiene sentido.", ["aber", "Kino", "rauchen"]),
+      A("Muss ich heute kochen? Nein, du ___ nicht.", "musst", "darfst", "Muss ich", "La pregunta es por la obligación (*Muss ich…?*), y el *Nein* la saca: no hace falta → *nicht müssen*.", ["Nein"]),
+      B("Wir wollen hier Fußball spielen, aber die Polizei sagt: Hier ___ ihr nicht spielen!", "dürft", "müsst", "die Polizei sagt", "La policía los frena: está prohibido → *nicht dürfen*. *Ihr müsst nicht* sería «no están obligados», y ustedes querían jugar.", ["wollen", "aber", "hier"]),
+      A("Das Wasser ist hier gratis. Wir ___ nicht zahlen.", "müssen", "dürfen", "gratis", "Es gratis: pagar no hace falta → *nicht müssen*. Prohibido no está.", ["Wasser"]),
+      B("Stopp, das ist privat! Sie ___ hier nicht wandern!", "dürfen", "müssen", "privat", "Es privado y te frenan: está prohibido → *nicht dürfen*. *Sie müssen nicht* solo diría que no hace falta.", ["Stopp"]),
+      A("Du willst heute nicht schwimmen? Kein Problem, du ___ nicht.", "musst", "darfst", "Kein Problem", "No querés, y no pasa nada: nadie te obliga → *nicht müssen*. Prohibirte algo que no querés hacer no tendría sentido.", ["willst", "nicht"]),
+      B("Max will den Film sehen, aber er ___ nicht. Er ist zehn.", "darf", "muss", "Max will", "Quiere verlo y por la edad no lo dejan: prohibición → *nicht dürfen*.", ["aber", "zehn"]),
+      A("Eva möchte kein Bier trinken. Das ist okay, sie ___ nicht.", "muss", "darf", "möchte kein Bier", "No quiere, y está bien: no está obligada → *nicht müssen*. Con *darf* se lo estarían prohibiendo.", ["okay"]),
+      B("Wir wollen ins Kino gehen, aber der Vater sagt Nein: Wir ___ nicht.", "dürfen", "müssen", "sagt Nein", "Queremos ir y el padre dijo que no: no hay permiso → *nicht dürfen*.", ["wollen", "aber"]),
+      A("Sie ___ nicht Deutsch sprechen, Frau López. Ich spreche auch Spanisch.", "müssen", "dürfen", "Ich spreche auch Spanisch", "Pueden hablar en castellano: el alemán no es obligatorio → *nicht müssen*."),
+      B("Die Kinder wollen schwimmen. Die Mutter sagt: Nein, ihr ___ nicht!", "dürft", "müsst", "Nein", "Quieren nadar y la madre no los deja: falta el permiso → *nicht dürfen*. *Ihr müsst nicht* no contesta lo que piden.", ["wollen", "sagt", "Mutter"]),
+      A("Müssen wir heute lernen, Frau Weber? Nein, heute ___ ihr nicht.", "müsst", "dürft", "Müssen wir", "La pregunta es por la obligación (*Müssen wir…?*) y el *Nein* la saca: no hace falta → *nicht müssen*.", ["Nein"]),
+      B("Ich möchte so gern Kaffee trinken, aber der Arzt sagt, ich ___ nicht.", "darf", "muss", "der Arzt sagt", "Tenés ganas y el médico no te deja → *nicht dürfen*. *Ich muss nicht* sería «no estoy obligado», y vos querías.", ["möchte", "gern", "aber", "ich"]),
+      A("Die Kinder wollen nicht singen? Gut, sie ___ nicht.", "müssen", "dürfen", "wollen nicht", "No quieren, y se acepta (*Gut*): nadie los obliga → *nicht müssen*. Prohibido no está.", ["Gut"]),
+      B("Die Lehrerin sagt: Kein Handy! Wir ___ nicht telefonieren.", "dürfen", "müssen", "Kein Handy", "Es una orden: nada de celular. Está prohibido → *nicht dürfen*.", ["Lehrerin", "sagt"]),
+      A("Du ___ nicht perfekt kochen, wir sind Freunde!", "musst", "darfst", "wir sind Freunde", "Entre amigos no hace falta que salga perfecto → *nicht müssen*. *Du darfst nicht* te lo prohibiría."),
+      B("Du willst hier singen? Nein, das ___ du nicht!", "darfst", "musst", "Nein", "El *Nein* niega un permiso: está prohibido → *nicht dürfen*. Con *musst* sería «no estás obligado», y vos querías cantar.", ["willst"])
+    ] },
+
+    // Semana 13: el verbo decide.  Sin reflexivos (llegan en la 17).
+    { id: "michmir", week: 13, title: "mich o mir", sub: "¿el verbo pide acusativo (mich, dich) o dativo (mir, dir)?", items: [
+      A("Meine Mutter ruft ___ jeden Abend an.", "mich", "mir", "ruft", "*anrufen* (llamar por teléfono) lleva acusativo: a quien llaman es el objeto directo → *mich*."),
+      B("Kannst du ___ bitte helfen?", "mir", "mich", "helfen", "*helfen* pide siempre dativo, aunque digamos «lo ayudo» → *mir*."),
+      A("Verstehst du ___ oder spreche ich zu schnell?", "mich", "mir", "Verstehst", "*verstehen* lleva acusativo: a mí me entienden, soy el objeto directo → *mich*."),
+      B("Der Film gefällt ___ nicht.", "mir", "mich", "gefällt", "*gefallen* es nuestro «gustar»: la película es el sujeto y la persona va en dativo → *mir*."),
+      A("Ich habe ___ gestern im Supermarkt gesehen.", "dich", "dir", "gesehen", "*sehen* lleva acusativo: vos sos lo que vi → *dich*."),
+      B("Das Fahrrad hier gehört ___.", "mir", "mich", "gehört", "*gehören* (ser de alguien) pide el dueño en dativo → *mir*: es mía."),
+      A("Paul besucht ___ am Wochenende in Wien.", "mich", "mir", "besucht", "*besuchen* lleva acusativo: el visitado es el objeto directo → *mich*."),
+      B("Meine Oma schenkt ___ zum Geburtstag ein Buch.", "mir", "mich", "ein Buch", "El objeto directo ya es *ein Buch*; el que lo recibe va en dativo → *mir*.", ["schenkt"]),
+      A("Hat Anna ___ nicht eingeladen? Das ist nicht nett.", "dich", "dir", "eingeladen", "*einladen* lleva acusativo: el invitado es el objeto directo → *dich*."),
+      B("Ich danke ___ sehr, Peter.", "dir", "dich", "danke", "*danken* pide dativo, como «te agradezco **a vos**» → *dir*."),
+      A("Der Lehrer fragt ___ immer zuerst.", "mich", "mir", "fragt", "«Me pregunta» suena a dativo, pero *fragen* lleva acusativo → *mich*."),
+      B("Wann antwortest du ___, Paul?", "mir", "mich", "antwortest", "*antworten* pide dativo (al revés que *fragen*) → *mir*."),
+      A("Ich liebe ___ sehr, Anna.", "dich", "dir", "liebe", "*lieben* lleva acusativo: la persona querida es el objeto directo → *dich*."),
+      B("Schmeckt ___ der Kuchen, Eva?", "dir", "dich", "Schmeckt", "*schmecken* funciona como «gustar»: la torta es el sujeto y a quien le gusta va en dativo → *dir*."),
+      A("Kannst du ___ um acht Uhr abholen?", "mich", "mir", "abholen", "*abholen* (pasar a buscar) lleva acusativo: el buscado soy yo → *mich*."),
+      B("Passt es ___ am Montag um zehn?", "dir", "dich", "Passt", "*passen* (venirle bien a alguien) pide dativo → *dir*, como «¿**te** viene bien?»."),
+      A("Unser Nachbar kennt ___ sehr gut.", "mich", "mir", "kennt", "*kennen* lleva acusativo: a quien conoce es a mí → *mich*."),
+      B("Zeigst du ___ morgen die Fotos aus Rom?", "mir", "mich", "die Fotos", "Lo que se muestra son *die Fotos*, el objeto directo; a quien se las mostrás va en dativo → *mir*.", ["Zeigst"]),
+      A("Meine Kinder brauchen ___ heute zu Hause.", "mich", "mir", "brauchen", "*brauchen* (necesitar) lleva acusativo: lo que necesitan es a mí → *mich*."),
+      B("Ich gratuliere ___ zum Geburtstag!", "dir", "dich", "gratuliere", "*gratulieren* pide dativo, aunque digamos «**lo** felicito» → *dir*.")
+    ] },
+
+    { id: "ihnihm", week: 13, title: "ihn o ihm", sub: "¿lo (acusativo: ihn) o le (dativo: ihm)? Vale también para las cosas con der", items: [
+      A("Wo ist der Schlüssel? Ich finde ___ nicht.", "ihn", "ihm", "finde", "*finden* lleva acusativo: la llave (*der Schlüssel*) es lo que no encontrás → *ihn*."),
+      B("Mein Freund hat viel Arbeit. Wir helfen ___ heute.", "ihm", "ihn", "helfen", "*helfen* pide dativo → *ihm*, aunque en castellano digas «**lo** ayudamos»."),
+      A("Kennst du Paul? Ich treffe ___ morgen.", "ihn", "ihm", "treffe", "*treffen* (encontrarse con alguien) lleva acusativo en alemán → *ihn*.", ["Kennst"]),
+      B("Paul hat Geburtstag. Ich schenke ___ ein Buch.", "ihm", "ihn", "ein Buch", "*ein Buch* ya es el objeto directo; Paul es quien lo recibe, dativo → *ihm*.", ["schenke"]),
+      A("Der Kuchen ist sehr gut. Hast du ___ gekauft?", "ihn", "ihm", "gekauft", "La torta (*der Kuchen*) es lo que se compró, objeto directo → *ihn*."),
+      B("Max isst noch ein Brötchen. Das Frühstück schmeckt ___.", "ihm", "ihn", "schmeckt", "Con *schmecken*, lo rico es el sujeto y la persona va en dativo → *ihm* (**le** gusta)."),
+      A("Mein Vater kommt um acht. Ich hole ___ am Bahnhof ab.", "ihn", "ihm", "hole", "*abholen* (pasar a buscar) lleva acusativo → *ihn*."),
+      B("Das ist Peter. Das Auto hier gehört ___.", "ihm", "ihn", "gehört", "*gehören* pide el dueño en dativo → *ihm*: el auto es de él."),
+      A("Der Film war super. Hast du ___ auch gesehen?", "ihn", "ihm", "gesehen", "*der Film* es lo que se ve, objeto directo de *sehen* → *ihn*."),
+      B("Das Kind hat Hunger. Ich gebe ___ einen Apfel.", "ihm", "ihn", "einen Apfel", "La manzana es el objeto directo; el nene la recibe, dativo → *ihm* (el neutro *das Kind* también da *ihm*).", ["gebe"]),
+      A("Der Nachbar ist nett. Wir laden ___ am Samstag ein.", "ihn", "ihm", "laden", "*einladen* lleva acusativo: el invitado es el objeto directo → *ihn*."),
+      B("Der Nachbar war sehr nett. Wir haben ___ gedankt.", "ihm", "ihn", "gedankt", "*danken* pide dativo → *ihm*: **le** agradecimos."),
+      A("Herr Weber kann das erklären. Frag ___!", "ihn", "ihm", "Frag", "Decimos «pregunta**le**», pero *fragen* lleva acusativo → *ihn*. Es uno de los que más engañan."),
+      B("Tom hat geschrieben. Hast du ___ schon geantwortet?", "ihm", "ihn", "geantwortet", "*antworten* pide dativo → *ihm*: ¿ya **le** contestaste?"),
+      A("Dein Koffer ist hier. Möchtest du ___ mitnehmen?", "ihn", "ihm", "mitnehmen", "La valija es *der Koffer*, y es lo que te llevás: objeto directo → *ihn*, no «sie»."),
+      B("Mein Bruder war im Konzert. Es hat ___ gut gefallen.", "ihm", "ihn", "gefallen", "*gefallen* = gustar: el concierto (*es*) es el sujeto y la persona va en dativo → *ihm*."),
+      A("Mein Bruder wohnt in Wien. Ich besuche ___ jedes Jahr.", "ihn", "ihm", "besuche", "*besuchen* lleva acusativo → *ihn*: **lo** visito."),
+      B("Mein Vater ist in Chile. Ich schreibe ___ eine Postkarte.", "ihm", "ihn", "eine Postkarte", "Lo que escribís es la postal, objeto directo; tu papá la recibe, dativo → *ihm*.", ["schreibe"]),
+      A("Der Kaffee ist nicht gut. Ich trinke ___ nicht.", "ihn", "ihm", "trinke", "El café (*der Kaffee*) es lo que se toma, objeto directo → *ihn*."),
+      B("Herr Weber hat heute keine Zeit. Passt es ___ am Montag?", "ihm", "ihn", "Passt", "*passen* (venirle bien a alguien) pide dativo → *ihm*.")
+    ] },
+
+    // Semana 13: el verbo (o mit + transporte, semana 9) ya pide dativo en
+    // todas; lo que decide es el género del sustantivo.
+    { id: "demder", week: 13, title: "dem o der", sub: "todo en dativo: ¿el sustantivo es masculino o neutro (dem), o femenino (der)?", items: [
+      A("Ich helfe ___ Kind heute nicht.", "dem", "der", "Kind", "*das Kind*, neutro: en dativo, *dem Kind*.", ["helfe"]),
+      B("Wir helfen ___ Oma heute in der Küche.", "der", "dem", "Oma", "*die Oma*, femenino: el dativo de *die* es *der*. No es el *der* masculino.", ["helfen", "Küche"]),
+      A("Das Auto gehört ___ Vermieter.", "dem", "der", "Vermieter", "*der Vermieter*, masculino: en dativo, *dem Vermieter*.", ["gehört"]),
+      B("Die Tasche gehört ___ Lehrerin.", "der", "dem", "Lehrerin", "*die Lehrerin*, femenino (*-in*): en dativo, *der Lehrerin*.", ["gehört"]),
+      A("Das Hotel gefällt ___ Mädchen sehr.", "dem", "der", "Mädchen", "Es una nena, pero la palabra es neutra (*das Mädchen*, por el *-chen*): en dativo, *dem*.", ["gefällt"]),
+      B("Die Wohnung gefällt ___ Frau nicht.", "der", "dem", "Frau", "*die Frau* en dativo es *der Frau*: a ella no le gusta.", ["gefällt"]),
+      A("Kannst du ___ Hund Wasser geben?", "dem", "der", "Hund", "*der Hund*, masculino, y es quien recibe el agua: *dem Hund*.", ["geben"]),
+      B("Gibst du ___ Katze bitte die Milch?", "der", "dem", "Katze", "*die Katze*, femenino, y es quien recibe la leche: *der Katze*.", ["Gibst"]),
+      A("Wir gratulieren ___ Vater zum Geburtstag.", "dem", "der", "Vater", "*der Vater*, masculino: *gratulieren* + dativo, *dem Vater*.", ["gratulieren"]),
+      B("Max dankt ___ Nachbarin sehr.", "der", "dem", "Nachbarin", "*die Nachbarin*, femenino: *danken* + dativo, *der Nachbarin*.", ["dankt"]),
+      A("Anna fährt jeden Tag mit ___ Zug.", "dem", "der", "Zug", "*der Zug*, masculino: con *mit*, *dem Zug*.", ["mit"]),
+      B("Ich fahre heute mit ___ Straßenbahn.", "der", "dem", "Straßenbahn", "*die Straßenbahn*, femenino (como *die Bahn*): con *mit*, *der Straßenbahn*.", ["mit"]),
+      A("Das Essen schmeckt ___ Gast sehr gut.", "dem", "der", "Gast", "*der Gast*, masculino: *schmecken* + dativo, *dem Gast*.", ["schmeckt"]),
+      B("Die Torte schmeckt ___ Familie sehr gut.", "der", "dem", "Familie", "*die Familie*, femenino: *schmecken* + dativo, *der Familie*.", ["schmeckt"]),
+      A("Fahrt ihr mit ___ Auto ans Meer?", "dem", "der", "Auto", "*das Auto*, neutro: con *mit*, *dem Auto*, igual que el masculino.", ["mit"]),
+      B("Kommst du mit ___ U-Bahn oder zu Fuß?", "der", "dem", "U-Bahn", "*die U-Bahn*, femenino: con *mit*, *der U-Bahn*.", ["mit"]),
+      A("Wir zeigen ___ Freund aus Chile die Stadt.", "dem", "der", "Freund", "*der Freund*, masculino, y es a quien le muestran la ciudad: *dem Freund*.", ["zeigen"]),
+      B("Ich schreibe ___ Freundin aus Köln eine Postkarte.", "der", "dem", "Freundin", "*die Freundin*, femenino, y es quien recibe la postal: *der Freundin*.", ["schreibe"]),
+      A("Der Arzt antwortet ___ Mann nicht.", "dem", "der", "Mann", "*der Mann*, masculino: *antworten* + dativo, *dem Mann*.", ["antwortet"]),
+      B("Tom schenkt ___ Mutter eine Torte.", "der", "dem", "Mutter", "*die Mutter*, femenino, y es quien recibe la torta: *der Mutter*.", ["schenkt"])
+    ] },
+
+    // Semana 13: siempre un masculino, para que decida el verbo.  En los de
+    // «dem», ningún sustantivo con el plural igual en dativo (gehört den
+    // Nachbarn = a los vecinos sería correcto).
+    { id: "verbocaso", week: 13, title: "den Mann o dem Mann", sub: "¿qué caso pide el verbo: acusativo (den) o dativo (dem)?", items: [
+      A("Ich frage ___ Lehrer morgen.", "den", "dem", "frage", "*fragen* lleva acusativo, aunque digamos «**le** pregunto» → *den Lehrer*."),
+      B("Ich antworte ___ Lehrer morgen.", "dem", "den", "antworte", "*antworten* pide dativo: le contesto **a él** → *dem Lehrer*."),
+      A("Wir besuchen ___ Vater am Sonntag.", "den", "dem", "besuchen", "*besuchen* lleva acusativo: el visitado es el objeto directo → *den Vater*."),
+      B("Wir gratulieren ___ Freund zum Geburtstag.", "dem", "den", "gratulieren", "*gratulieren* pide dativo, aunque digamos «**lo** felicitamos» → *dem Freund*."),
+      A("Kennst du ___ Mann hier?", "den", "dem", "Kennst", "*kennen* lleva acusativo → *den Mann*."),
+      B("Hilfst du bitte ___ Mann hier?", "dem", "den", "Hilfst", "*helfen* pide siempre dativo → *dem Mann*."),
+      A("Hast du ___ Arzt schon angerufen?", "den", "dem", "angerufen", "*anrufen* lleva acusativo: el llamado es el objeto directo → *den Arzt*."),
+      B("Der Hund gehört ___ Vermieter.", "dem", "den", "gehört", "*gehören* pide el dueño en dativo → *dem Vermieter*."),
+      A("Das Kind liebt ___ Hund sehr.", "den", "dem", "liebt", "*lieben* lleva acusativo: el querido es el perro → *den Hund*."),
+      B("Die Wohnung gefällt ___ Vater nicht.", "dem", "den", "gefällt", "*gefallen* = gustar: el departamento es el sujeto y la persona va en dativo → *dem Vater*."),
+      A("Sucht ihr ___ Bahnhof oder das Hotel?", "den", "dem", "Sucht", "*suchen* lleva acusativo: la estación es lo que buscan → *den Bahnhof*."),
+      B("Ich danke ___ Arzt sehr.", "dem", "den", "danke", "*danken* pide dativo: le agradecés **a él** → *dem Arzt*."),
+      A("Ich zeige der Frau ___ Zug nach Köln.", "den", "dem", "der Frau", "El dativo ya está ocupado por *der Frau* (a ella); el tren es lo que mostrás, objeto directo → *den Zug*.", ["zeige"]),
+      B("Er zeigt ___ Gast am Abend das Zimmer.", "dem", "den", "das Zimmer", "Lo que muestra es *das Zimmer*; el huésped es a quien se lo muestra, dativo → *dem Gast*.", ["zeigt"]),
+      A("Wir haben ___ Freund aus Köln eingeladen.", "den", "dem", "eingeladen", "*einladen* lleva acusativo: el invitado es el objeto directo → *den Freund*."),
+      B("Ich schenke ___ Freund aus Köln ein Buch.", "dem", "den", "ein Buch", "El regalo es *ein Buch*, objeto directo; quien lo recibe va en dativo → *dem Freund*.", ["schenke"]),
+      A("Holst du ___ Gast um neun Uhr ab?", "den", "dem", "Holst", "*abholen* lleva acusativo: el que pasás a buscar es el objeto directo → *den Gast*."),
+      B("Schmeckt ___ Gast die Torte?", "dem", "den", "Schmeckt", "Con *schmecken*, la torta es el sujeto y a quien le gusta va en dativo → *dem Gast*."),
+      A("Ich verstehe ___ Vermieter nicht gut.", "den", "dem", "verstehe", "*verstehen* lleva acusativo → *den Vermieter*."),
+      B("Passt der Termin auch ___ Lehrer?", "dem", "den", "Passt", "*passen* (venirle bien a alguien) pide dativo → *dem Lehrer*.")
+    ] },
+
+    // Semana 14: las contracciones, que quedaron afuera de «dem o den».
+    { id: "imins", week: 14, title: "im o ins", sub: "¿dónde está? (im, am) o ¿adónde va? (ins, ans)", items: [
+      A("Wir sitzen heute ___ Café.", "im", "ins", "sitzen", "*sitzen* = estar sentado en un lugar (*wo?*): dativo, *in dem* → *im*."),
+      B("Wir gehen heute ___ Kino.", "ins", "im", "gehen", "*gehen* te lleva hacia un lugar (*wohin?*): acusativo, *in das* → *ins*."),
+      A("Liegst du noch ___ Bett?", "im", "ins", "Liegst", "*liegen* = estar acostado (*wo?*): dativo → *im Bett*."),
+      B("Ich bringe das Kind jetzt ___ Bett.", "ins", "im", "bringe", "Llevás al nene hacia la cama (*wohin?*): acusativo → *ins Bett*."),
+      A("Unser Hotel liegt direkt ___ Meer.", "am", "ans", "liegt", "El hotel queda ahí, quieto (*wo?*): dativo, *an dem* → *am Meer*."),
+      B("Kommst du am Samstag mit ___ Meer?", "ans", "am", "Kommst", "*mitkommen* es ir hacia un lugar (*wohin?*): acusativo, *an das* → *ans Meer*.", ["mit"]),
+      A("Die Gäste essen heute ___ Wohnzimmer.", "im", "ins", "essen", "Comer pasa adentro de un lugar, sin ir hacia él (*wo?*): dativo → *im*."),
+      B("Stell die Blumen bitte ___ Wasser!", "ins", "im", "Stell", "*stellen* = poner: las flores van hacia el agua (*wohin?*), acusativo → *ins Wasser*."),
+      A("Der Stuhl steht jetzt ___ Fenster.", "am", "ans", "steht", "*stehen*: la silla ya está ahí, quieta (*wo?*): dativo → *am Fenster*."),
+      B("Stell den Stuhl bitte ___ Fenster!", "ans", "am", "Stell", "La silla va hacia la ventana (*wohin?*): acusativo → *ans Fenster*."),
+      A("Ich habe Eva gestern ___ Theater getroffen.", "im", "ins", "getroffen", "El encuentro pasó adentro del teatro (*wo?*): dativo → *im Theater*."),
+      B("Meine Eltern sind gestern ___ Theater gegangen.", "ins", "im", "gegangen", "*gehen* hacia el teatro (*wohin?*): acusativo → *ins Theater*."),
+      A("Arbeitest du morgen ___ Café oder zu Hause?", "im", "ins", "Arbeitest", "Trabajar pasa en un lugar (*wo?*): dativo → *im Café*.", ["Hause"]),
+      B("Kannst du mich morgen früh ___ Hotel fahren?", "ins", "im", "fahren", "Acá *fahren* es llevar a alguien en auto hacia un lugar (*wohin?*): acusativo → *ins Hotel*."),
+      A("Die Flasche steht noch ___ Auto.", "im", "ins", "steht", "*stehen*: la botella está ahí, nadie la mueve (*wo?*): dativo → *im Auto*."),
+      B("Legst du das Buch bitte ___ Regal?", "ins", "im", "Legst", "*legen* = poner: el libro va hacia el estante (*wohin?*), acusativo → *ins Regal*."),
+      A("Meine Schwester wohnt jetzt ___ Zentrum.", "im", "ins", "wohnt", "*wohnen* es estar en un lugar (*wo?*): dativo → *im Zentrum*."),
+      B("Wie komme ich schnell ___ Zentrum?", "ins", "im", "komme", "Preguntás cómo llegar (*wohin?*): acusativo → *ins Zentrum*."),
+      A("Die Kinder schlafen heute ___ Wohnzimmer.", "im", "ins", "schlafen", "Dormir es estar quieto en un lugar (*wo?*): dativo → *im Wohnzimmer*."),
+      B("Es ist spät, Kinder: Kommt jetzt ___ Haus!", "ins", "im", "Kommt", "Los llamás para que entren (*wohin?*): acusativo → *ins Haus*.")
+    ] },
+
+    { id: "legenliegen", week: 14, title: "legen o liegen", sub: "¿poner (legen, stellen, setzen) o estar (liegen, stehen, sitzen)?", items: [
+      A("Meine Mutter ___ das Handy auf den Tisch.", "legt", "liegt", "auf den Tisch", "Acusativo (*auf den Tisch*) y un objeto (*das Handy*): alguien lo pone → *legen*.", ["das", "Handy"]),
+      B("Dein Handy ___ dort auf dem Tisch.", "liegt", "legt", "auf dem Tisch", "Dativo (*auf dem Tisch*) y ningún objeto: el celular está ahí → *liegen*."),
+      A("Ich ___ die Flasche später in den Kühlschrank.", "stelle", "stehe", "in den Kühlschrank", "Acusativo (*in den*): la botella va hacia la heladera, la ponés parada → *stellen*.", ["die", "Flasche"]),
+      B("Ich ___ schon lange an der Haltestelle.", "stehe", "stelle", "an der Haltestelle", "Dativo (*an der*): estás parado ahí, no ponés nada → *stehen*."),
+      A("Wir ___ das Baby jetzt ins Bett.", "legen", "liegen", "ins Bett", "*ins* es acusativo: al bebé lo llevan a la cama → *legen*, acostar.", ["das", "Baby"]),
+      B("Wir ___ am Sonntag lange im Bett.", "liegen", "legen", "im Bett", "*im* es dativo: están acostados, sin poner nada → *liegen*."),
+      A("Paul und Eva ___ das Bett an die Wand.", "stellen", "stehen", "an die Wand", "Acusativo (*an die Wand*) y objeto (*das Bett*): lo ponen ahí → *stellen*.", ["das", "Bett"]),
+      B("Das Bett ___ jetzt an der Wand.", "steht", "stellt", "an der Wand", "Dativo (*an der Wand*): la cama es el sujeto y ya está ahí → *stehen*."),
+      A("Paul, du ___ die Jacke immer auf den Stuhl!", "legst", "liegst", "auf den Stuhl", "Acusativo (*auf den Stuhl*) y objeto (*die Jacke*): la pone → *legen*.", ["die", "Jacke"]),
+      B("Paul, du ___ schon drei Stunden auf dem Sofa!", "liegst", "legst", "auf dem Sofa", "Dativo (*auf dem Sofa*): está tirado ahí → *liegen*."),
+      A("Der Vater ___ das Kind auf den Stuhl.", "setzt", "sitzt", "auf den Stuhl", "Acusativo (*auf den Stuhl*) y objeto (*das Kind*): lo sienta → *setzen*.", ["das", "Kind"]),
+      B("Der Vater ___ müde auf dem Sofa.", "sitzt", "setzt", "auf dem Sofa", "Dativo (*auf dem Sofa*): ya está sentado → *sitzen*."),
+      A("Zuerst ___ wir den Teppich in den Flur.", "legen", "liegen", "in den Flur", "Acusativo (*in den Flur*): la alfombra va hacia el pasillo → *legen*.", ["Teppich"]),
+      B("Der Teppich ___ jetzt im Flur.", "liegt", "legt", "im Flur", "*im* es dativo y la alfombra es el sujeto: está ahí → *liegen*."),
+      A("Morgen ___ ich die Bücher ins Regal.", "stelle", "stehe", "ins Regal", "*ins* es acusativo y *die Bücher* es el objeto: los ponés parados → *stellen*.", ["die", "Bücher"]),
+      B("Die Bücher ___ schon im Regal.", "stehen", "stellen", "im Regal", "*im* es dativo: los libros ya están, parados → *stehen*."),
+      A("___ Sie den Koffer bitte neben die Tür!", "Stellen", "Stehen", "neben die Tür", "Acusativo (*neben die Tür*) y objeto (*den Koffer*): que la ponga ahí → *stellen*.", ["den", "Koffer"]),
+      B("___ der Koffer noch neben der Tür?", "Steht", "Stellt", "neben der Tür", "Dativo (*neben der Tür*): la valija sigue ahí, quieta → *stehen*."),
+      A("Eva ___ die Schlüssel immer in die Schublade.", "legt", "liegt", "in die Schublade", "Acusativo (*in die Schublade*): las llaves van hacia el cajón → *legen*.", ["Schlüssel"]),
+      B("Die Schlüssel ___ immer in der Schublade.", "liegen", "legen", "in der Schublade", "Dativo (*in der Schublade*): las llaves están ahí → *liegen*.")
+    ] },
+
+    // Semana 15: solo tras artículo definido (y dieser); el indefinido llega
+    // en la 19.
+    { id: "neueneuen", week: 15, title: "neue o neuen", sub: "tras der, die, das: ¿-e (nominativo singular; acusativo femenino y neutro) o -en (todo lo demás)?", items: [
+      A("Der ___ Pullover gefällt mir nicht.", "blaue", "blauen", "Der", "*Der Pullover* es el sujeto, nominativo singular → *-e*: *der blaue Pullover*.", ["Pullover", "gefällt"]),
+      B("Ich nehme bitte den ___ Pullover.", "blauen", "blaue", "den", "*den* es acusativo masculino: dos marcas, *den … -en* → *den blauen Pullover*.", ["Pullover", "nehme"]),
+      A("Das ___ Hemd ist zu eng.", "weiße", "weißen", "Das", "*Das Hemd*, neutro, sujeto en singular → *-e*: *das weiße Hemd*.", ["Hemd"]),
+      B("Die ___ Schuhe sind sehr bequem.", "neuen", "neue", "Schuhe", "*Schuhe* es plural, y en plural siempre va *-en*: *die neuen Schuhe*.", ["Die", "sind"]),
+      A("Möchtest du die ___ Jacke anprobieren?", "grüne", "grünen", "Jacke", "*Jacke* es femenino singular: en acusativo no cambia nada → *-e*, *die grüne Jacke*.", ["die"]),
+      B("Sie kommt mit der ___ Jacke ins Restaurant.", "roten", "rote", "mit der", "*mit der* es dativo, y en dativo siempre va *-en*: *mit der roten Jacke*.", ["Jacke"]),
+      A("Wie viel kostet das ___ Kleid?", "rote", "roten", "das", "*das Kleid*, neutro singular y sujeto de *kostet* → *-e*: *das rote Kleid*.", ["Kleid"]),
+      B("Das Fahrrad gehört dem ___ Mädchen.", "kleinen", "kleine", "dem", "*dem* es dativo → *-en* siempre: *dem kleinen Mädchen*.", ["Mädchen", "gehört"]),
+      A("Die ___ Bluse ist leider zu teuer.", "schwarze", "schwarzen", "Bluse", "*Bluse* está en singular (*ist*): nominativo femenino → *-e*, *die schwarze Bluse*.", ["Die", "ist"]),
+      B("Die ___ Blusen sind leider zu teuer.", "schwarzen", "schwarze", "Blusen", "*Blusen* es plural (*sind*) → *-en*: *die schwarzen Blusen*. El *die* es el mismo; cambia el número.", ["Die", "sind"]),
+      A("Dieser ___ Mantel ist sehr warm.", "lange", "langen", "Dieser", "*dieser* se porta como *der*: nominativo singular → *-e*, *dieser lange Mantel*.", ["Mantel"]),
+      B("Ich finde diesen ___ Mantel sehr schön.", "langen", "lange", "diesen", "*diesen* es acusativo masculino, como *den* → *-en*: *diesen langen Mantel*.", ["Mantel", "finde"]),
+      A("Wir suchen das ___ Hotel am Bahnhof.", "kleine", "kleinen", "das", "Es objeto, pero neutro: el acusativo es igual al nominativo → *-e*, *das kleine Hotel*.", ["Hotel"]),
+      B("Wir wohnen im ___ Hotel am Bahnhof.", "kleinen", "kleine", "im", "*im* = *in dem*, dativo → *-en*: *im kleinen Hotel*.", ["Hotel"]),
+      A("Der ___ Rock kostet zwanzig Euro.", "graue", "grauen", "Der", "*Der Rock* es el sujeto, nominativo singular → *-e*: *der graue Rock*.", ["Rock"]),
+      B("Hast du den ___ Rock schon anprobiert?", "grauen", "graue", "den", "*den* es acusativo masculino → *-en*: *den grauen Rock*.", ["Rock", "anprobiert"]),
+      A("Ich nehme heute die ___ Tasche.", "große", "großen", "Tasche", "*Tasche*, femenino singular: en acusativo queda *-e*, *die große Tasche*.", ["die", "nehme"]),
+      B("Mein Bruder hilft der ___ Frau im Supermarkt.", "alten", "alte", "hilft der", "*helfen* pide dativo: ese *der* es el femenino en dativo → *-en*, *der alten Frau*.", ["Frau"]),
+      A("Hier liegt das ___ Handy.", "neue", "neuen", "das", "*das Handy*, neutro singular y sujeto de *liegt* → *-e*: *das neue Handy*.", ["Handy"]),
+      B("Der Film gefällt den ___ Kindern.", "kleinen", "kleine", "den", "*den … Kindern* es dativo plural → *-en*: *den kleinen Kindern*.", ["Kindern", "gefällt"])
+    ] },
+
+    { id: "alswie", week: 16, title: "als o wie", sub: "al comparar: ¿más o menos que (als) o igual que (wie)?", items: [
+      A("Berlin ist größer ___ Wien.", "als", "wie", "größer", "Comparativo en *-er* (*größer*): «más grande **que**» → *als*. *größer wie* se oye, pero no es el estándar."),
+      B("Berlin ist nicht so teuer ___ London.", "wie", "als", "nicht so", "*nicht so … wie* = no tan … como. El adjetivo está en su forma base, sin *-er*.", ["teuer"]),
+      A("Heute ist es kälter ___ gestern.", "als", "wie", "kälter", "*kälter* es comparativo (*-er*): hay diferencia → *als*."),
+      B("Heute ist es so heiß ___ gestern.", "wie", "als", "so heiß", "*so* + forma base (*heiß*): es igual que ayer → *wie*."),
+      A("Ich trinke lieber Tee ___ Kaffee.", "als", "wie", "lieber", "*lieber* es el comparativo de *gern*: preferís una cosa **a** otra → *als*."),
+      B("Ich trinke genauso viel Tee ___ du.", "wie", "als", "genauso viel", "*genauso viel* = la misma cantidad: igualdad → *wie*."),
+      A("Meine Schwester ist älter ___ ich.", "als", "wie", "älter", "*älter* es el comparativo de *alt*, con diéresis: más grande que yo → *als*."),
+      B("Mein Bruder ist so alt ___ du.", "wie", "als", "so alt", "*so alt* = igual de grande, sin *-er* → *wie*."),
+      A("Im Winter regnet es hier mehr ___ im Sommer.", "als", "wie", "mehr", "*mehr* es el comparativo de *viel*: más **que** → *als*."),
+      B("Im Herbst regnet es so viel ___ im Winter.", "wie", "als", "so viel", "*so viel* = tanto: igualdad → *wie*."),
+      A("Das Essen war besser ___ im Hotel.", "als", "wie", "besser", "*besser* es el comparativo irregular de *gut* → *als*."),
+      B("Das Wetter ist genauso gut ___ am Montag.", "wie", "als", "genauso gut", "*genauso gut* = igual de bueno, con la forma base → *wie*."),
+      A("Die Jacke ist teurer ___ der Mantel.", "als", "wie", "teurer", "*teurer* es comparativo (*teuer* + *-er*): cuesta más **que** → *als*."),
+      B("Der Rock ist nicht so eng ___ die Hose.", "wie", "als", "nicht so", "*nicht so eng wie* = no tan ajustada **como**: la forma base pide *wie*, aunque el resultado sea una diferencia.", ["eng"]),
+      A("Mit dem Zug geht es schneller ___ mit dem Bus.", "als", "wie", "schneller", "*schneller* es comparativo: más rápido **que** → *als*.", ["mit"]),
+      B("Mit dem Fahrrad bin ich so schnell ___ mit dem Bus.", "wie", "als", "so schnell", "*so schnell* = igual de rápido, sin *-er* → *wie*.", ["mit"]),
+      A("Dieses Zimmer ist nicht heller ___ die Küche.", "als", "wie", "heller", "*heller* = más luminoso, comparativo. El *nicht* no cambia nada: con *-er* siempre → *als*.", ["nicht"]),
+      B("Das Schlafzimmer ist nicht so hell ___ das Wohnzimmer.", "wie", "als", "nicht so", "*nicht so hell* = no tan luminoso: forma base → *wie*.", ["hell", "das"]),
+      A("Der Frühling ist hier schöner ___ der Sommer.", "als", "wie", "schöner", "*schöner* es comparativo: más lindo **que** → *als*.", ["der"]),
+      B("Kannst du so gut ___ Eva kochen?", "wie", "als", "so gut", "*so gut* = tan bien, con la forma base → *wie*.")
+    ] },
+
+    // Semana 17: el mismo mich/mir, pero reflexivo: se cuentan los objetos.
+    { id: "dichdir", week: 17, title: "dich o dir", sub: "reflexivos: ¿sos el único objeto (dich, mich) o hay otro más (dir, mir)?", items: [
+      A("Wie fühlst du ___ heute?", "dich", "dir", "fühlst", "*sich fühlen*: no hay ningún otro objeto → acusativo, *dich*."),
+      B("Wäschst du ___ bitte die Hände?", "dir", "dich", "die Hände", "Ya hay un objeto en acusativo, *die Hände*: el reflexivo pasa al dativo → *dir*."),
+      A("Ich wasche ___ jeden Morgen im Bad.", "mich", "mir", "wasche", "Te lavás vos, entero: sos el único objeto → *mich*."),
+      B("Ich wasche ___ jeden Abend die Haare.", "mir", "mich", "die Haare", "Lo que lavás es *die Haare*, el objeto: el reflexivo va en dativo → *mir*."),
+      A("Ich habe ___ gestern erkältet.", "mich", "mir", "erkältet", "*sich erkälten* (resfriarse) no lleva otro objeto → *mich*."),
+      B("Ich habe ___ gestern das Bein gebrochen.", "mir", "mich", "das Bein", "Lo roto es *das Bein*, el objeto: a quien le pasó va en dativo → *mir*.", ["gebrochen"]),
+      A("Ruh ___ ein bisschen aus!", "dich", "dir", "Ruh", "*sich ausruhen* (descansar) no lleva otro objeto → *dich*.", ["aus"]),
+      B("Putz ___ jetzt die Zähne!", "dir", "dich", "die Zähne", "El objeto es *die Zähne*: el reflexivo va en dativo → *dir*, como «lavate **los dientes**»."),
+      A("Du musst ___ beeilen, der Bus kommt!", "dich", "dir", "beeilen", "*sich beeilen* (apurarse) no lleva otro objeto → *dich*."),
+      B("Mach ___ keine Sorgen, Oma!", "dir", "dich", "keine Sorgen", "El objeto es *keine Sorgen*: el reflexivo pasa al dativo → *dir*."),
+      A("Setz ___ bitte auf das Sofa!", "dich", "dir", "Setz", "*sich setzen*: a quien sentás es a vos, el único objeto. *auf das Sofa* es un lugar, no un objeto → *dich*."),
+      B("Ich mache ___ einen Tee.", "mir", "mich", "einen Tee", "Lo que hacés es *einen Tee*; para quién es, va en dativo → *mir*."),
+      A("Ich erhole ___ langsam im Urlaub.", "mich", "mir", "erhole", "*sich erholen* (recuperarse) no lleva otro objeto → *mich*."),
+      B("Ich kaufe ___ am Samstag ein Fahrrad.", "mir", "mich", "ein Fahrrad", "Lo que comprás es *ein Fahrrad*, el objeto; vos sos quien lo recibe, dativo → *mir*."),
+      A("Hast du ___ schon gewaschen, Paul?", "dich", "dir", "gewaschen", "No dice qué parte del cuerpo: el único objeto sos vos → *dich*."),
+      B("Hast du ___ schon die Haare gewaschen?", "dir", "dich", "die Haare", "Apareció otro objeto, *die Haare*: el reflexivo pasa al dativo → *dir*.", ["gewaschen"]),
+      A("Ich möchte ___ am Wochenende ausruhen.", "mich", "mir", "ausruhen", "*sich ausruhen*: ningún otro objeto → *mich*. *am Wochenende* solo dice cuándo."),
+      B("Hast du ___ in den Bergen den Arm gebrochen?", "dir", "dich", "den Arm", "Lo que se rompió es *den Arm*, el objeto → reflexivo en dativo, *dir*.", ["gebrochen"]),
+      A("Ich fühle ___ heute viel besser.", "mich", "mir", "fühle", "*sich fühlen* no lleva otro objeto → *mich*. *viel besser* dice cómo."),
+      B("Ich putze ___ zuerst die Zähne.", "mir", "mich", "die Zähne", "El objeto es *die Zähne* → reflexivo en dativo, *mir*.")
+    ] },
+
+    // Semana 19: los tres casilleros en que ein no muestra el género.
+    { id: "neueneuer", week: 19, title: "neue o neuer", sub: "¿el artículo ya muestra el género (der neue) o lo muestra el adjetivo (ein neuer, ein neues)?", items: [
+      A("Der ___ Chef ist sehr nett.", "neue", "neuer", "Der", "*Der* ya muestra que es masculino: al adjetivo le alcanza con *-e*.", ["Chef"]),
+      B("Ein ___ Chef hilft seinen Kollegen.", "guter", "gute", "Ein", "*Ein* no dice si es masculino o neutro: lo muestra el adjetivo con la *r* de *der* → *guter*.", ["Chef"]),
+      A("Das ___ Büro liegt im Zentrum.", "neue", "neues", "Das", "*Das* ya muestra el neutro: adjetivo con *-e*.", ["Büro"]),
+      B("Wir haben jetzt ein ___ Büro.", "neues", "neue", "ein", "*ein* no muestra el neutro: el adjetivo pone la *s* de *das* → *neues*.", ["Büro"]),
+      A("Wo ist der ___ Kollege aus Chile?", "nette", "netter", "der", "*der* ya marca el masculino → *-e*.", ["Kollege"]),
+      B("Paul ist auch ein ___ Kollege.", "netter", "nette", "ein", "*ein* sin terminación: la *r* del masculino aparece en el adjetivo → *netter*.", ["Kollege"]),
+      A("Dieses ___ Hemd trage ich im Büro.", "weiße", "weißes", "Dieses", "*dieses* ya tiene la *s* del neutro, como *das* → adjetivo con *-e*.", ["Hemd"]),
+      B("Ich trage heute ein ___ Hemd.", "weißes", "weiße", "ein", "*ein* no muestra el género: el adjetivo lleva la *s* de *das* → *weißes*.", ["Hemd"]),
+      A("Das ___ Kind heißt Emma.", "kleine", "kleines", "Das", "*Das* ya muestra el neutro → *-e*.", ["Kind"]),
+      B("Mein ___ Bruder ist Koch von Beruf.", "kleiner", "kleine", "Mein", "*mein* funciona como *ein*, sin marca de género: la *r* la pone el adjetivo → *kleiner*.", ["Bruder"]),
+      A("Dieser ___ Koch verdient sehr gut.", "junge", "junger", "Dieser", "*dieser* ya tiene la *r* del masculino, como *der* → *-e*.", ["Koch"]),
+      B("Unser ___ Koch verdient sehr gut.", "junger", "junge", "Unser", "Ojo: la *r* de *unser* es de la palabra, no una terminación. Es un posesivo, como *mein* → *junger*.", ["Koch"]),
+      A("Ich finde das ___ Restaurant besser.", "alte", "altes", "das", "*das* ya marca el neutro → *-e*.", ["Restaurant"]),
+      B("Das ist ein ___ Restaurant.", "gutes", "gute", "ein", "El *Das* del principio es «eso», no el artículo. El artículo es *ein*, que no muestra el género → *gutes*.", ["Restaurant"]),
+      A("Der ___ Job gefällt mir nicht mehr.", "alte", "alter", "Der", "*Der* ya marca el masculino → *-e*.", ["Job"]),
+      B("Das war leider kein ___ Job.", "guter", "gute", "kein", "*kein* se comporta como *ein*: no muestra el masculino, lo muestra el adjetivo → *guter*.", ["Job"]),
+      A("Wann ist das ___ Zimmer frei?", "große", "großes", "das", "*das* ya marca el neutro → *-e*.", ["Zimmer"]),
+      B("Unsere Wohnung hat ein ___ Bad.", "schönes", "schöne", "ein", "*ein* no muestra el neutro (*das Bad*): lo pone el adjetivo → *schönes*.", ["Bad"]),
+      A("Der ___ Kaffee steht auf dem Tisch.", "heiße", "heißer", "Der", "*Der* ya marca el masculino → *-e*.", ["Kaffee"]),
+      B("Mein ___ Lehrer wohnt jetzt in Wien.", "alter", "alte", "Mein", "*mein* no tiene marca de género: la *r* de *der* pasa al adjetivo → *alter*.", ["Lehrer"])
+    ] },
+
+    // Semana 20: la preposición decide, haya movimiento o no.
+    { id: "meinenmeinem", week: 20, title: "meinen o meinem", sub: "¿la preposición pide acusativo (für, ohne, gegen, durch, um) o dativo (mit, bei, von, zu, aus, nach, seit)?", items: [
+      A("Das Geschenk ist für ___ Bruder.", "meinen", "meinem", "für", "*für* pide siempre acusativo → *meinen*, aunque en castellano parezca un «a quién»."),
+      B("Ich wohne noch bei ___ Bruder.", "meinem", "meinen", "bei", "*bei* (en lo de) pide siempre dativo → *meinem*."),
+      A("Ohne ___ Ausweis gehe ich nie auf das Amt.", "meinen", "meinem", "Ohne", "*ohne* pide acusativo → *meinen*."),
+      B("Nach ___ Termin trinken wir einen Kaffee.", "meinem", "meinen", "Nach", "*nach* (después de) pide dativo → *meinem*."),
+      A("Haben Sie etwas gegen ___ Plan?", "meinen", "meinem", "gegen", "*gegen* (contra) pide acusativo → *meinen*."),
+      B("Gehst du am Montag zu ___ Arzt?", "deinem", "deinen", "zu", "Hay movimiento, pero no importa: *zu* pide siempre dativo → *deinem*."),
+      A("Der Hund läuft um ___ Tisch.", "unseren", "unserem", "um", "*um* (alrededor de) pide acusativo → *unseren*."),
+      B("Er kommt gerade aus ___ Büro.", "seinem", "seinen", "aus", "*aus* (salir de) pide dativo: *das Büro* → *seinem Büro*."),
+      A("Fährst du ohne ___ Hund in den Urlaub?", "deinen", "deinem", "ohne", "*ohne* pide acusativo → *deinen*. (*mit* sería *mit deinem Hund*.)"),
+      B("Ich gehe jeden Abend mit ___ Hund in den Park.", "meinem", "meinen", "mit", "*mit* pide dativo → *meinem*. El *den* de *in den Park* es de otra preposición."),
+      A("Vielen Dank für ___ Brief, Frau Weber!", "Ihren", "Ihrem", "für", "*Dank für* + acusativo → *Ihren Brief*."),
+      B("Dieser Brief ist von ___ Vermieter.", "meinem", "meinen", "von", "*von* (de parte de) pide dativo → *meinem*."),
+      A("Er ist mit dem Auto gegen ___ Bus gefahren.", "einen", "einem", "gegen", "*gegen* pide acusativo → *einen Bus*. El *mit* rige solo a *dem Auto*."),
+      B("Seit ___ Umzug wohne ich in Köln.", "meinem", "meinen", "Seit", "*seit* (desde) pide dativo → *meinem*."),
+      A("Geht bitte nicht durch ___ Garten!", "meinen", "meinem", "durch", "*durch* (por, a través de) pide acusativo → *meinen*."),
+      B("Ich fahre am Samstag zu ___ Freund nach Köln.", "einem", "einen", "zu", "*zu* + persona, siempre en dativo → *einem Freund*."),
+      A("Ich brauche ein Formular für ___ Sohn.", "meinen", "meinem", "für", "*für* pide acusativo → *meinen Sohn*."),
+      B("Ich überweise das Geld von ___ Konto.", "meinem", "meinen", "von", "*von* pide dativo: *das Konto* → *meinem Konto*."),
+      A("Nach der Arbeit laufe ich gern durch ___ Park.", "einen", "einem", "durch", "*durch* (por, a través de) pide acusativo → *einen Park*. El *nach* rige solo a *der Arbeit*."),
+      B("Bei ___ Chef muss man pünktlich sein.", "meinem", "meinen", "Bei", "*bei* pide dativo → *meinem Chef*.")
+    ] },
+
+    { id: "nachzu", week: 20, title: "nach o zu", sub: "¿una ciudad, un país o nach Hause (nach), o una persona, un lugar o estar en casa (zu)?", items: [
+      A("Wir fliegen im August ___ Spanien.", "nach", "zu", "Spanien", "País sin artículo → *nach*."),
+      B("Ich muss heute noch ___ Arzt.", "zum", "nach", "Arzt", "A lo de una persona → *zu*: *zu dem Arzt* = *zum Arzt*."),
+      A("Dieser Zug fährt ___ Berlin.", "nach", "zu", "Berlin", "Una ciudad → *nach Berlin*."),
+      B("Dieser Bus fährt ___ Bahnhof.", "zum", "nach", "Bahnhof", "Un lugar de la ciudad → *zu*: *zu dem Bahnhof* = *zum Bahnhof*."),
+      A("Es ist spät, ich gehe jetzt ___ Hause.", "nach", "zu", "gehe", "*gehen* te lleva **a** casa → *nach Hause*. *zu Hause* es estar **en** casa.", ["Hause"]),
+      B("Heute bleibe ich den ganzen Tag ___ Hause.", "zu", "nach", "bleibe", "*bleiben* = quedarse **en** casa → *zu Hause*. *nach Hause* es ir hacia ahí.", ["Hause"]),
+      A("Morgen fahren wir ___ Österreich.", "nach", "zu", "Österreich", "País sin artículo → *nach Österreich*."),
+      B("Morgen fahren wir ___ Anna.", "zu", "nach", "Anna", "A lo de una persona → *zu Anna*, sin artículo con el nombre."),
+      A("Wann bist du gestern ___ Hause gekommen?", "nach", "zu", "gekommen", "*kommen*: llegaste **a** casa, hay movimiento → *nach Hause*.", ["Hause"]),
+      B("Bist du morgen Abend ___ Hause?", "zu", "nach", "Bist", "*sein*: preguntás si va a **estar** en casa → *zu Hause*.", ["Hause"]),
+      A("Ich habe ein Paket ___ Argentinien geschickt.", "nach", "zu", "Argentinien", "País sin artículo → *nach*, también para lo que mandás."),
+      B("Kannst du bitte ___ Post gehen?", "zur", "nach", "Post", "Un lugar → *zu*; *die Post* en dativo es *der Post*: *zu der* = *zur*."),
+      A("Wie komme ich mit dem Zug ___ Zürich?", "nach", "zu", "Zürich", "Una ciudad → *nach Zürich*."),
+      B("Wie komme ich mit dem Bus ___ Bank?", "zur", "nach", "Bank", "Un lugar de la ciudad → *zu*; *die Bank* → *zur Bank*."),
+      A("Meine Tochter fährt am Samstag ___ Hamburg.", "nach", "zu", "Hamburg", "Va a una ciudad → *nach Hamburg*."),
+      B("Meine Tochter fährt am Samstag ___ ihrem Freund.", "zu", "nach", "ihrem Freund", "Va a lo de una persona → *zu* + dativo, *zu ihrem Freund*."),
+      A("Fahren Sie oft ___ Italien, Frau Weber?", "nach", "zu", "Italien", "País sin artículo → *nach Italien*."),
+      B("Kommst du am Sonntag ___ mir?", "zu", "nach", "mir", "A mi casa, a lo de una persona → *zu mir*."),
+      A("Ist das der Bus ___ Köln?", "nach", "zu", "Köln", "El destino es una ciudad → *nach Köln*."),
+      B("Gehen Sie mit dem Formular ___ Schalter 3!", "zu", "nach", "Schalter 3", "Un lugar puntual, la ventanilla → *zu*. Con número va sin artículo.")
+    ] },
+
+    { id: "umdamit", week: 23, title: "um … zu o damit", sub: "¿«para» con el mismo sujeto (um … zu) o «para que» con otro (damit)?", items: [
+      A("Ich lerne Deutsch, ___ in Wien zu arbeiten.", "um", "damit", "zu arbeiten", "Aprendo yo y trabajo yo: mismo sujeto, y el infinitivo con *zu* cierra → *um*."),
+      B("Ich spreche langsam, ___ du mich verstehst.", "damit", "um", "du mich verstehst", "Hablo yo, entendés vos: otro sujeto y verbo conjugado al final → *damit*."),
+      A("Sie spart Geld, ___ ein Auto zu kaufen.", "um", "damit", "zu kaufen", "Ella ahorra y ella compra: *zu* + infinitivo → *um*."),
+      B("Sie spart Geld, ___ ihre Tochter studieren kann.", "damit", "um", "ihre Tochter", "Ahorra ella, estudia la hija: cambia el sujeto → *damit*.", ["studieren", "kann"]),
+      A("Er steht früh auf, ___ in Ruhe zu lesen.", "um", "damit", "zu lesen", "Se levanta y lee la misma persona → *um … zu*."),
+      B("Er kocht jeden Abend, ___ seine Frau sich ausruhen kann.", "damit", "um", "seine Frau", "Cocina él, descansa ella: otro sujeto → *damit*.", ["ausruhen", "kann", "sich"]),
+      A("Ich rufe dich an, ___ dir alles zu erklären.", "um", "damit", "zu erklären", "Llamo yo y explico yo. *dir* es a quién, no un sujeto → *um … zu*."),
+      B("Gib mir deine Nummer, ___ ich dich anrufen kann.", "damit", "um", "ich dich", "La das vos, llamo yo: aparece otro sujeto, *ich* → *damit*.", ["anrufen", "kann"]),
+      A("___ fit zu bleiben, schwimme ich viel.", "Um", "Damit", "zu bleiben", "Aunque vaya adelante, el grupo cierra con *zu bleiben* y no tiene sujeto propio → *um*."),
+      B("___ die Kinder schlafen können, sind wir ganz ruhig.", "Damit", "Um", "die Kinder", "Los que duermen son *die Kinder*; los callados, nosotros: dos sujetos → *damit*.", ["schlafen", "können"]),
+      A("Wir brauchen mehr Zeit, ___ das Ziel zu erreichen.", "um", "damit", "zu erreichen", "Necesitamos y llegamos nosotros → *um … zu*."),
+      B("Wir helfen ihm, ___ er sein Ziel erreicht.", "damit", "um", "er sein Ziel erreicht", "Ayudamos nosotros, llega él: sujeto nuevo y verbo conjugado → *damit*."),
+      A("Sie geht zur Bank, ___ Geld abzuheben.", "um", "damit", "abzuheben", "En los separables el *zu* va adentro: *abzuheben*. Mismo sujeto → *um*."),
+      B("Ich schreibe alles auf, ___ wir nichts vergessen.", "damit", "um", "wir nichts vergessen", "Anoto yo, no nos olvidamos **nosotros**: el sujeto es otro y tiene su verbo → *damit*."),
+      A("Er macht eine Ausbildung, ___ Koch zu werden.", "um", "damit", "zu werden", "Estudia él y va a ser cocinero él → *um … zu*."),
+      B("Mach bitte das Fenster zu, ___ es nicht kalt wird.", "damit", "um", "es nicht kalt wird", "*es* es un sujeto nuevo, con su verbo conjugado (*wird*) → *damit*. El *zu* de antes es de *zumachen*."),
+      A("Ich bin gekommen, ___ mit dir zu sprechen.", "um", "damit", "zu sprechen", "Vine yo y hablo yo → *um … zu*."),
+      B("Der Lehrer erklärt es noch einmal, ___ alle es verstehen.", "damit", "um", "alle es verstehen", "Explica el profesor, entienden todos: otro sujeto → *damit*."),
+      A("Man muss viel lernen, ___ die Prüfung zu bestehen.", "um", "damit", "zu bestehen", "El que estudia es el que aprueba → *um … zu*."),
+      B("Ich helfe dir, ___ du die Prüfung bestehst.", "damit", "um", "du die Prüfung bestehst", "Ayudo yo, aprobás vos: sujeto nuevo, verbo conjugado → *damit*.")
+    ] },
+
+    // Semana 24: siempre un antecedente masculino; en los de «der», a veces
+    // el antecedente está en acusativo, para que no decida la principal.
+    { id: "relativo", week: 24, title: "…, der o …, den", sub: "dentro de la relativa, ¿«que» es el sujeto (der) o el objeto (den)?", items: [
+      A("Der Mann, ___ dort steht, ist mein Chef.", "der", "den", "steht", "Suelta: *Der Mann steht dort*. En la relativa, el hombre es el sujeto → *der*."),
+      B("Der Mann, ___ du dort siehst, ist mein Chef.", "den", "der", "du", "En la relativa el sujeto ya es *du*; el hombre es lo que ves → *den*.", ["siehst"]),
+      A("Das ist der Zug, ___ um sechs Uhr abfährt.", "der", "den", "abfährt", "*Der Zug fährt ab*: el tren es el que sale, sujeto → *der*."),
+      B("Das ist der Zug, ___ wir nehmen müssen.", "den", "der", "wir", "El sujeto es *wir*; el tren es lo que tomamos → *den*.", ["nehmen"]),
+      A("Ich habe einen Nachbarn, ___ jeden Abend Musik macht.", "der", "den", "Musik macht", "*einen Nachbarn* es acusativo en la principal, pero en la relativa el vecino es el que hace la música: sujeto → *der*."),
+      B("Der Nachbar, ___ ich gestern getroffen habe, ist nett.", "den", "der", "ich", "El sujeto de la relativa es *ich*; el vecino es a quien encontré → *den*.", ["getroffen", "habe"]),
+      A("Kennst du den Kollegen, ___ mich angerufen hat?", "der", "den", "mich", "*mich* es el objeto: el colega es el que llamó, sujeto → *der*. El *den* de la principal no cuenta.", ["angerufen"]),
+      B("Kennst du den Kollegen, ___ ich angerufen habe?", "den", "der", "ich", "Llamé yo (*ich*); el colega es el llamado, objeto → *den*.", ["angerufen", "habe"]),
+      A("Ich suche einen Computer, ___ nicht so viel kostet.", "der", "den", "kostet", "*Der Computer kostet nicht viel*: es el sujeto de *kostet* → *der*, aunque en la principal sea *einen*."),
+      B("Der Computer, ___ ich gekauft habe, ist sehr gut.", "den", "der", "ich", "Compré yo; la computadora es lo comprado, objeto → *den*, aunque en la principal sea el sujeto.", ["gekauft", "habe"]),
+      A("Der Film, ___ heute im Kino läuft, ist sehr lang.", "der", "den", "läuft", "*Der Film läuft heute*: la película es el sujeto de *läuft* → *der*."),
+      B("Der Film, ___ wir gesehen haben, war langweilig.", "den", "der", "wir", "La vimos nosotros (*wir*, sujeto); la película es el objeto → *den*.", ["gesehen", "haben"]),
+      A("Sie hat einen Sohn, ___ in Berlin studiert.", "der", "den", "studiert", "*Der Sohn studiert in Berlin*: es el sujeto → *der*."),
+      B("Der Kuchen, ___ meine Oma gemacht hat, schmeckt sehr gut.", "den", "der", "meine Oma", "La hizo mi abuela, el sujeto de la relativa; la torta es el objeto → *den*. Que en la principal sea el sujeto de *schmeckt* no cuenta.", ["gemacht", "hat", "schmeckt"]),
+      A("Wo ist der Schlüssel, ___ immer hier hängt?", "der", "den", "hängt", "*Der Schlüssel hängt hier*: cuelga él, sujeto → *der*."),
+      B("Wo ist der Schlüssel, ___ ich dir gegeben habe?", "den", "der", "ich", "Te la di yo (*ich*); la llave es lo que di, objeto → *den*. *dir* es a quién.", ["gegeben", "habe", "dir"]),
+      A("Mein Bruder ist ein Mensch, ___ mir immer hilft.", "der", "den", "hilft", "El que ayuda es él, sujeto de *hilft* → *der*. *mir* es a quién.", ["mir"]),
+      B("Mein Opa ist ein Mensch, ___ alle lieben.", "den", "der", "alle lieben", "*lieben* está en plural: los que quieren son *alle*; el abuelo es el querido → *den*. *Der alle liebt* sería «que quiere a todos»."),
+      A("Der Brief, ___ heute gekommen ist, ist von der Bank.", "der", "den", "gekommen ist", "*Der Brief ist gekommen*: la carta es el sujeto → *der*."),
+      B("Der Text, ___ man hier schreiben muss, ist kurz.", "den", "der", "man", "*man* es siempre sujeto: el texto es lo que se escribe, objeto → *den*.", ["schreiben"])
+    ] },
+
+    // Semana 26: el sustantivo con -s o -es está siempre a la vista, así que
+    // «wegen dem…» (coloquial) no compite: *dem Streiks* no existe.
+    { id: "desdem", week: 26, title: "des o dem", sub: "¿genitivo (des, meines, y el sustantivo con -s) o dativo (dem, meinem)?", items: [
+      A("Das Ende ___ Films war nicht gut.", "des", "dem", "Films", "*Films* lleva la *-s* del genitivo: el final **de la** película → *des*.", ["Ende"]),
+      B("Nach ___ Film gehen wir essen.", "dem", "des", "Nach", "*nach* pide dativo, y *Film* va sin *-s* → *dem*.", ["Film"]),
+      A("Wegen ___ Streiks fährt heute kein Zug.", "des", "dem", "Streiks", "*wegen* va con genitivo, y se ve en la *-s* de *Streiks* → *des*.", ["Wegen"]),
+      B("Seit ___ Streik fahren weniger Züge.", "dem", "des", "Seit", "*seit* pide dativo, y *Streik* no lleva *-s* → *dem*.", ["Streik"]),
+      A("Hier steht das Auto ___ Bruders.", "meines", "meinem", "Bruders", "El auto **de** mi hermano: genitivo, con *-s* en *Bruders* → *meines*.", ["Auto"]),
+      B("Das Auto gehört ___ Bruder.", "meinem", "meines", "gehört", "La misma idea con *gehören*, que pide dativo: *Bruder* sin *-s* → *meinem*.", ["Bruder"]),
+      A("Trotz ___ Regens sind wir ans Meer gefahren.", "des", "dem", "Regens", "*trotz* + genitivo, con la *-s* en *Regens* → *des*.", ["Trotz"]),
+      B("Bei ___ Regen bleiben wir zu Hause.", "dem", "des", "Bei", "*bei* pide dativo: *Regen* sin *-s* → *dem*.", ["Regen"]),
+      A("Während ___ Fluges habe ich geschlafen.", "des", "dem", "Fluges", "*während* + genitivo: *Flug* suma *-es* → *des Fluges*.", ["Während"]),
+      B("Mit ___ Bus gab es heute ein Problem.", "dem", "des", "Mit", "*mit* pide dativo → *dem*. Ojo: la *-s* de *Bus* es de la palabra, no del genitivo, que sería *des Busses*.", ["Bus"]),
+      A("Die Farbe ___ Hemdes gefällt mir nicht.", "des", "dem", "Hemdes", "El color **de la** camisa: genitivo, *-es* en *Hemdes* → *des*. El dativo de *gefällt* es *mir*.", ["Farbe"]),
+      B("Die Schuhe passen gut zu ___ Hemd.", "dem", "des", "zu", "*zu* pide dativo: *Hemd* sin terminación → *dem*.", ["Hemd"]),
+      A("Ich habe den Namen ___ Hotels vergessen.", "des", "dem", "Hotels", "El nombre **del** hotel: genitivo, con *-s* → *des Hotels*.", ["Namen"]),
+      B("Ich habe ___ Hotel eine Mail geschrieben.", "dem", "des", "eine Mail", "El objeto es *eine Mail*; el hotel es quien la recibe, dativo → *dem Hotel*.", ["Hotel", "geschrieben"]),
+      A("Der Koffer ___ Fahrgastes steht noch am Gleis.", "eines", "einem", "Fahrgastes", "La valija **de un** pasajero: genitivo, *-es* en *Fahrgastes* → *eines*.", ["Koffer"]),
+      B("Wir helfen ___ Fahrgast am Schalter.", "einem", "eines", "helfen", "*helfen* pide dativo: *Fahrgast* sin terminación → *einem*.", ["Fahrgast"]),
+      A("Die Wohnung ___ Vaters ist sehr klein.", "seines", "seinem", "Vaters", "El departamento **de** su papá: genitivo, *-s* en *Vaters* → *seines*.", ["Wohnung"]),
+      B("Mein Freund wohnt jetzt bei ___ Vater.", "seinem", "seines", "bei", "*bei* pide dativo: *Vater* sin *-s* → *seinem*.", ["Vater"]),
+      A("Am Ende ___ Monats bezahle ich die Miete.", "des", "dem", "Monats", "A fin **de** mes: genitivo, *-s* en *Monats* → *des*.", ["Ende"]),
+      B("Ich warte seit ___ Monat auf mein Geld.", "einem", "eines", "seit", "*seit* pide dativo: *Monat* sin *-s* → *einem*.", ["Monat"])
+    ] },
+
+    { id: "wennob", week: 26, title: "wenn o ob", sub: "«si»: ¿una condición (wenn) o una pregunta de sí o no (ob)?", items: [
+      A("___ es morgen regnet, bleiben wir zu Hause.", "Wenn", "Ob", "bleiben wir", "Hay una consecuencia (*bleiben wir*): es una condición → *wenn*.", ["Hause"]),
+      B("Ich weiß nicht, ___ es morgen regnet.", "ob", "wenn", "Ich weiß nicht", "Podés agregar «o no»: no sé si llueve **o no** → *ob*."),
+      A("Was machst du, ___ der Flug ausfällt?", "wenn", "ob", "Was machst du", "La pregunta es qué hacés; el vuelo cancelado es la condición, «en caso de que» → *wenn*."),
+      B("Ich frage mich, ___ der Flug wirklich ausfällt.", "ob", "wenn", "Ich frage mich", "Es la pregunta *Fällt der Flug aus?* metida en otra oración → *ob*."),
+      A("Ich komme nicht mit, ___ es zu teuer ist.", "wenn", "ob", "Ich komme nicht mit", "Ser caro es la condición; no ir, la consecuencia → *wenn*. El *nicht* niega el ir: no hay ninguna duda."),
+      B("Er möchte wissen, ___ ich Kinder habe.", "ob", "wenn", "wissen", "Quiere saber si tengo hijos **o no**: pregunta indirecta → *ob*."),
+      A("___ du willst, kann ich dich abholen.", "Wenn", "Ob", "kann ich", "Te paso a buscar con esa condición → *wenn*.", ["abholen"]),
+      B("___ das Zimmer noch frei ist, weiß ich leider nicht.", "Ob", "Wenn", "weiß ich leider nicht", "La pregunta va adelante, pero depende de *weiß ich nicht*: libre **o no** → *ob*."),
+      A("Ich bin immer müde, ___ ich schlecht schlafe.", "wenn", "ob", "immer müde", "Cada vez que duermo mal: *immer* + una situación que se repite → *wenn*.", ["ich"]),
+      B("Ich bin nicht sicher, ___ ich die Tür zugemacht habe.", "ob", "wenn", "nicht sicher", "La duda es si la cerré **o no** → *ob*."),
+      A("___ der Bus Verspätung hat, nehmen wir ein Taxi.", "Wenn", "Ob", "nehmen wir", "El taxi es la consecuencia; el retraso, la condición → *wenn*.", ["Taxi"]),
+      B("Wissen Sie, ___ der Zug heute Verspätung hat?", "ob", "wenn", "Wissen Sie", "La pregunta directa es de sí o no (*Hat der Zug heute Verspätung?*) → *ob*."),
+      A("Sie bekommen kein Geld zurück, ___ Sie die Reise heute stornieren.", "wenn", "ob", "bekommen kein Geld", "Cancelar es la condición; que no te devuelvan la plata, la consecuencia → *wenn*."),
+      B("Er hat noch nicht geschrieben, ___ er mitkommt.", "ob", "wenn", "nicht geschrieben", "Falta el dato: ¿viene **o no**? Pregunta indirecta → *ob*."),
+      A("Ich freue mich immer, ___ du mich besuchst.", "wenn", "ob", "immer", "*immer*: cada vez que venís, algo que se repite → *wenn*.", ["freue"]),
+      B("Weiß jemand, ___ hier noch ein Platz frei ist?", "ob", "wenn", "Weiß jemand", "Alguien puede contestar sí o no: pregunta indirecta → *ob*."),
+      A("Nimm eine Jacke mit, ___ es dort kalt ist.", "wenn", "ob", "Nimm eine Jacke mit", "Llevate la campera con esa condición: que haga frío → *wenn*."),
+      B("Sie hat mich gestern gefragt, ___ ich Hunger habe.", "ob", "wenn", "gefragt", "*fragen* + una pregunta de sí o no (*Hast du Hunger?*) → *ob*."),
+      A("Es ist schön, ___ man am Sonntag lange schlafen kann.", "wenn", "ob", "Es ist schön", "No hay ninguna duda: decís qué situación es linda → *wenn*."),
+      B("Wissen deine Eltern schon, ___ sie am Sonntag kommen?", "ob", "wenn", "Wissen deine Eltern", "Lo que saben o no es la respuesta: vienen **o no** → *ob*.")
+    ] },
+
+    // Semana 27: con werden, el sujeto decide.  Ningún verbo con el
+    // infinitivo igual al participio.
+    { id: "futuropasiva", week: 27, title: "putzen o geputzt", sub: "werden + infinitivo (futuro: el sujeto lo hace) o + participio (pasiva: se lo hacen)", items: [
+      A("Wir werden morgen die Fenster ___.", "putzen", "geputzt", "Wir", "*wir* limpiamos: el sujeto hace la acción → infinitivo, futuro.", ["Fenster", "die"]),
+      B("Die Fenster werden morgen ___.", "geputzt", "putzen", "Die Fenster", "Las ventanas no limpian nada: se limpian → participio, pasiva."),
+      A("Ich werde dich morgen ___.", "anrufen", "angerufen", "dich", "*dich* es el objeto: el que llama soy yo → infinitivo, futuro.", ["Ich"]),
+      B("Ich werde oft von meiner Mutter ___.", "besucht", "besuchen", "von meiner Mutter", "*von meiner Mutter* dice quién lo hace: a mí me visitan → participio, pasiva."),
+      A("Die Stadt wird hier einen Park ___.", "bauen", "gebaut", "einen Park", "*einen Park* es acusativo, un objeto: la ciudad construye → infinitivo, futuro.", ["Stadt"]),
+      B("Hier wird ein Park ___.", "gebaut", "bauen", "ein Park", "*ein Park* es nominativo, el sujeto, y un parque no construye: lo construyen → participio, pasiva."),
+      A("Paul wird das Auto morgen ___.", "waschen", "gewaschen", "Paul", "Paul es el que lava; el auto es el objeto → infinitivo, futuro.", ["das", "Auto"]),
+      B("Das Auto wird heute noch ___.", "gewaschen", "waschen", "Das Auto", "El auto es el sujeto y no lava: lo lavan → participio, pasiva."),
+      A("Ich werde den Müll ab jetzt ___.", "trennen", "getrennt", "den Müll", "*den Müll* es acusativo, el objeto: separo yo → infinitivo, futuro.", ["Ich"]),
+      B("Der Müll wird bei uns ___.", "getrennt", "trennen", "Der Müll", "*Der Müll* es nominativo, el sujeto: la basura se separa → participio, pasiva."),
+      A("Du wirst deine Ziele sicher ___.", "erreichen", "erreicht", "Du", "El que llega sos vos; *deine Ziele* es el objeto → infinitivo, futuro.", ["deine", "Ziele"]),
+      B("Du wirst um acht Uhr von Eva ___.", "abgeholt", "abholen", "von Eva", "*von Eva* dice quién: a vos te pasan a buscar → participio, pasiva."),
+      A("Unsere Firma wird bald mehr Papier ___.", "recyceln", "recycelt", "Unsere Firma", "La empresa es la que recicla; *mehr Papier* es el objeto → infinitivo, futuro.", ["Papier", "mehr"]),
+      B("In dieser Firma wird viel Papier ___.", "recycelt", "recyceln", "viel Papier", "El sujeto es *viel Papier*: el papel se recicla. *In dieser Firma* es solo dónde → participio, pasiva."),
+      A("Wer wird am Samstag für uns ___?", "kochen", "gekocht", "Wer", "*wer* pregunta quién hace la acción → infinitivo, futuro."),
+      B("Das Frühstück wird jeden Morgen um sechs Uhr ___.", "gemacht", "machen", "Das Frühstück", "El desayuno no hace nada: se hace → participio, pasiva."),
+      A("Die Kinder werden im Garten ___.", "spielen", "gespielt", "Die Kinder", "Los chicos juegan ellos: hacen la acción → infinitivo, futuro."),
+      B("Viele Flaschen werden leider nicht ___.", "gesammelt", "sammeln", "Viele Flaschen", "Las botellas no juntan nada: se juntan → participio, pasiva."),
+      A("Meine Eltern werden das Haus bald ___.", "verkaufen", "verkauft", "Meine Eltern", "Venden mis padres; *das Haus* es el objeto → infinitivo, futuro.", ["das", "Haus"]),
+      B("Dieses Haus wird leider nicht ___.", "verkauft", "verkaufen", "Dieses Haus", "La casa es el sujeto, y no vende: no se vende → participio, pasiva.")
+    ] },
+
+    { id: "obwohltrotzdem", week: 34, title: "obwohl o trotzdem", sub: "¿«aunque» (verbo al final) o «igual, sin embargo» (el verbo, enseguida detrás)?", items: [
+      A("Er geht zur Arbeit, ___ er krank ist.", "obwohl", "trotzdem", "krank ist", "*ist* está al final y después del hueco viene el sujeto: subordinada → *obwohl*. *trotzdem er krank ist* se oye en la charla, pero no es el estándar."),
+      B("Er ist krank, ___ geht er zur Arbeit.", "trotzdem", "obwohl", "geht er", "El verbo viene enseguida y el sujeto detrás: el hueco ocupa la posición 1 → *trotzdem*."),
+      A("___ die Wohnung teuer ist, nehmen wir sie.", "Obwohl", "Trotzdem", "teuer ist", "*ist* cierra su parte y después choca con *nehmen*: verbo, coma, verbo → *obwohl*."),
+      B("Die Wohnung ist teuer. ___ nehmen wir sie.", "Trotzdem", "Obwohl", "nehmen wir", "Oración principal con el verbo pegado al hueco → *trotzdem*: igual la tomamos."),
+      A("Sie fühlt sich fremd, ___ sie seit zehn Jahren hier lebt.", "obwohl", "trotzdem", "hier lebt", "*lebt* va al final → *obwohl*. Trae el dato que debería impedir lo otro.", ["sie"]),
+      B("Sie lebt seit zehn Jahren hier, ___ fühlt sie sich fremd.", "trotzdem", "obwohl", "fühlt sie", "Verbo y después sujeto (*fühlt sie*) → *trotzdem*."),
+      A("Ich habe die Prüfung nicht bestanden, ___ ich viel gelernt habe.", "obwohl", "trotzdem", "gelernt habe", "En el Perfekt, *habe* se fue detrás del participio: verbo al final → *obwohl*.", ["ich"]),
+      B("Ich habe viel gelernt, ___ habe ich die Prüfung nicht bestanden.", "trotzdem", "obwohl", "habe ich die Prüfung", "*habe* va enseguida, con el sujeto detrás → *trotzdem*."),
+      A("___ er einen guten Job hat, ist er nicht zufrieden.", "Obwohl", "Trotzdem", "Job hat", "*hat* cierra la subordinada y la principal arranca con *ist* → *obwohl*."),
+      B("Er hat einen guten Job. ___ ist er nicht zufrieden.", "Trotzdem", "Obwohl", "ist er", "Después del punto, el verbo está en segundo lugar → *trotzdem*."),
+      A("Wir sind spazieren gegangen, ___ es geregnet hat.", "obwohl", "trotzdem", "geregnet hat", "*hat* al final, detrás del participio → *obwohl*."),
+      B("Es hat den ganzen Tag geregnet, ___ sind wir spazieren gegangen.", "trotzdem", "obwohl", "sind wir", "*sind* pegado al hueco y el sujeto detrás → *trotzdem*."),
+      A("Sie kauft das Kleid, ___ es ihr nicht passt.", "obwohl", "trotzdem", "nicht passt", "*passt* va al final → *obwohl*."),
+      B("Das Kleid ist zu eng, aber sie kauft es ___.", "trotzdem", "obwohl", "aber", "*aber* ya une las dos oraciones; en el medio o al final solo cabe un adverbio → *trotzdem*, nuestro «igual»."),
+      A("Viele Leute haben Vorurteile, ___ sie keine Zuwanderer kennen.", "obwohl", "trotzdem", "Zuwanderer kennen", "*kennen* cierra la oración → *obwohl*."),
+      B("Der Kaffee ist kalt, aber ich trinke ihn ___.", "trotzdem", "obwohl", "aber", "Está al final, sin oración detrás: no puede ser conjunción. Es el adverbio → *trotzdem*."),
+      A("___ ich sehr müde war, konnte ich nicht schlafen.", "Obwohl", "Trotzdem", "müde war", "*war* al final de su parte y enseguida *konnte* → *obwohl*."),
+      B("Ich war sehr müde. ___ konnte ich nicht schlafen.", "Trotzdem", "Obwohl", "konnte ich", "*konnte* en segundo lugar, con el sujeto detrás → *trotzdem*."),
+      A("Er hilft mir immer, ___ er selbst wenig Zeit hat.", "obwohl", "trotzdem", "Zeit hat", "*hat* va al final → *obwohl*: lo de la falta de tiempo es el obstáculo."),
+      B("Er hat wenig Zeit, ___ hilft er mir immer.", "trotzdem", "obwohl", "hilft er", "*hilft* pegado al hueco, sujeto detrás → *trotzdem*: primero el obstáculo, después lo que pasa igual.")
     ] }
   ];
 

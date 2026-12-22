@@ -125,6 +125,18 @@ intriga: decís qué creés que va a pasar y al otro día lo comprobás. Al fina
 cada uno hay una idea de historia, política, filosofía o sociología, y al
 terminar, las fuentes. Está arriba de todo en la pantalla de hoy.
 
+Cuando termina, sigue otra de veinte episodios (semanas 8 a 26): el secuestro de
+Matteotti (italiano), la psiquiatra Nise da Silveira (portugués), el Círculo de
+Viena y el asesinato de Moritz Schlick (alemán) y el barco *Mataroa* (griego).
+
+- **💬 Para discutir**: cuatro episodios dejan un dilema. Elegís una postura, la
+  defendés en tres o cuatro oraciones y te contestan con el argumento contrario;
+  con tu clave de IA, además te corrige.
+- **📰 Un texto de verdad por mes**: un párrafo real, sin adaptar. Tocás lo que
+  no entendés y ves qué parte entendiste, comparada con los meses anteriores.
+- **🎧 Para escuchar** (en Leer): las lecturas que ya leíste, una atrás de la
+  otra, con voces grabadas; retoma donde quedaste.
+
 ## Repasar leyendo
 
 Si un texto ya abierto junta cuatro o más palabras vencidas, el repaso del día se

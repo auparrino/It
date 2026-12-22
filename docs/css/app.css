@@ -218,6 +218,26 @@ body.ingame:has(.feedback:not(.prompt)) .wrap { padding-bottom: 62vh; }
 #puafter .card p { margin: 6px 0 0; }
 .pu-idea { border-left: 4px solid var(--k-line, rgba(0, 0, 0, .2)); }
 .pu-hit b { font-size: 1.05rem; }
+/* Para discutir (debate.js) */
+.db-card { border-left: 4px solid var(--k-acc); }
+.db-card .btn { margin-top: 10px; }
+.db-q { font-size: 1.15rem; line-height: 1.4; }
+.db-es { display: block; font-weight: 400; margin-top: 3px; }
+.opt.picked { outline: 3px solid var(--k-acc); outline-offset: -3px; }
+.opt.picked:disabled { opacity: 1; }
+/* Un texto de verdad (reale.js) */
+.re-card { border-left: 5px solid var(--k-acc); }
+.re-text .w { cursor: pointer; border-radius: 5px; padding: 1px 2px; }
+.re-text.re-open .w { cursor: auto; }
+.re-text .re-miss { background: color-mix(in srgb, var(--k-acc) 30%, transparent); }
+.re-big { font-size: 1.3rem; }
+.re-gl { padding-left: 18px; }
+.re-gl li { margin: 5px 0; line-height: 1.4; }
+.re-curve { display: grid; gap: 6px; margin: 12px 0; }
+.re-row { display: grid; grid-template-columns: 7.5em 1fr 3.5em; align-items: center; gap: 10px; background: none; border: 0; padding: 6px 0; min-height: 32px; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.re-row b { text-align: right; }
+.re-bar { height: 12px; border-radius: 6px; background: color-mix(in srgb, currentColor 12%, transparent); overflow: hidden; }
+.re-bar i { display: block; height: 100%; background: var(--k-acc); border-radius: 6px; }
 
 /* La corrección breve: el veredicto, la respuesta y una línea; el resto, plegado */
 .feedback .fb-tool { transition: none; }

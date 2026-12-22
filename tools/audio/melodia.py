@@ -181,6 +181,8 @@ def bend(x, sr, final, k):
 
 
 def piper(voice, text):
+    if hasattr(voice, "samples"):              # Kokoro (grabar.py)
+        return voice.samples(text)
     with tempfile.NamedTemporaryFile(suffix=".wav") as f:
         with wave.open(f.name, "wb") as w:
             voice.synthesize_wav(text, w)
@@ -196,7 +198,7 @@ def say(voice, text, lang):
     if "total" not in kinds:
         # statements: only a second chance for one that ends like a question
         best = None
-        for _ in range(4):
+        for _ in range(min(4, getattr(voice, "tries", 4))):
             x, sr = piper(voice, text)
             m = miss(shape(x, sr, True), "baja") if kinds and kinds[-1] == "afirma" else 0
             if best is None or m < best[0]:
@@ -209,7 +211,7 @@ def say(voice, text, lang):
         final = FINAL[lang] if kd == "total" else None
         k = after_stress(voice, p) if final else 1
         tries = []
-        for _ in range(6 if final else 1):
+        for _ in range(getattr(voice, "tries", 6) if final else 1):
             x, sr = piper(voice, p)
             m = miss(shape(x, sr, True), final, k) if final else 0
             if final and m <= 0.8:
@@ -232,7 +234,7 @@ def say(voice, text, lang):
                         break
                 if fixed[0] <= 2:
                     break
-                tries = [(0, i, piper(voice, p)[0]) for i in range(3)]      # another three to correct
+                tries = [(0, i, piper(voice, p)[0]) for i in range(3)]          # another three to correct
             x = fixed[1]
             did.append("corregida" if fixed[0] <= 2 else "dudosa")
         elif final:

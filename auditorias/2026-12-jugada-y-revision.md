@@ -181,3 +181,27 @@ que decía la voz era una pregunta o una afirmación.
 
 **Queda**: escuchar las preguntas griegas con un hablante; medir con una copia
 nueva si la historia hace volver; una segunda historia por idioma si engancha.
+
+## v3.36: cinco mejoras más y los duelos que faltaban
+
+- **Segunda historia por entregas**, veinte episodios por idioma. La segunda
+  lectura, de otro que no la escribió, sacó gestos y frases inventados y corrigió
+  hechos (Velia Matteotti no viajó en el tren del féretro; fue Nise quien aplicó
+  la insulina que después rechazó; Schlick no murió en el acto). Lo que los
+  historiadores discuten se cuenta como discutido.
+- **Para discutir**: cuatro dilemas por idioma, por escrito.
+- **Un texto de verdad por mes**: 48 párrafos literales de Wikipedia, comprobados
+  palabra por palabra contra el artículo.
+- **Para escuchar**: todas las lecturas grabadas y seguidas.
+- **Duelos**: alemán de 8 a 29 y griego de 0 a 26, con el peso en los casos y el
+  aspecto. El alumno dijo que elegir entre formas parecidas es lo que más le
+  sirve, y era lo que faltaba justo en esos dos idiomas. La segunda lectura cambió
+  83 oraciones, casi todas porque la otra forma también se podía aceptar.
+- **Voces**: hombre en italiano y mujer en portugués pasan a Kokoro-82M, y también
+  quien lee las lecturas en esos dos idiomas. Medido con un reconocedor sobre las
+  mismas lecturas: 98 y 99 % de las palabras, contra 93 % de las anteriores.
+
+**Sin verificar**: ningún nativo leyó los textos ni escuchó las voces; varios
+datos menudos de las historias salen de una sola fuente; algunas ideas de autores
+se revisaron de memoria; la escucha con la pantalla apagada no se probó en un
+teléfono; la corrección del dilema con IA no se probó con una clave real.

@@ -184,7 +184,9 @@ function modulos(c, code) {
   c.add("lectura-serie", byId(mod("letture_data.js").LETTURE_DATA.EPISODI));
   c.add("lectura-semana", byId(mod("letture_settimana.js").LettureSettimana.TESTI));
   // la historia por entregas y los «¿por qué va así?» de las lecturas
-  c.add("puntate", byId(mod("puntate_data.js").PUNTATE_DATA.episodes));
+  c.add("puntate", byId(mod("puntate_data.js").PUNTATE_DATA.episodes).concat(byId(mod("puntate2_data.js").PUNTATE2_DATA.episodes)));
+  c.add("debate", entries(mod("debate_data.js").DEBATE_DATA));
+  c.add("reale", byId(mod("reale_data.js").REALE_DATA));
   c.add("gramlet", entries(mod("gramlet_data.js").GRAMLET_DATA));
 
   var m = mod("mapas_data.js").MAPAS_DATA;

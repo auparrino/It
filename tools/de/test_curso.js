@@ -126,7 +126,7 @@ ok(Engine.grade("die Kaffee", { answer: "der Kaffee", accept: ["der Kaffee"] }) 
 
 // Los duelos (duelli_data.js) y el input estructurado (lab_data.js, solo CAPIRE)
 var Duelli = ctx.Duelli, Lab = ctx.Lab;
-ok(Duelli && Duelli.DUELLI.length >= 8, "ocho duelos o más");
+ok(Duelli && Duelli.DUELLI.length >= 29, "veintinueve duelos o más");
 Duelli.DUELLI.forEach(function (d) {
   var sides = [0, 0];
   ok(d.items.length >= 20 && d.week >= 1 && d.week <= 52, "duelo " + d.id + ": 20 oraciones y su semana");

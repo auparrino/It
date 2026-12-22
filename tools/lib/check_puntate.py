@@ -26,8 +26,11 @@ window.PUNTATE_DATA = {
   }, … ]
 }
 
-Largo: 80-160 palabras en italiano y portugués; 50-120 en alemán y griego
-(semanas 1-13).  Gramática y vocabulario: los mismos controles que las otras
+La segunda historia va en puntate2_data.js (window.PUNTATE2_DATA), con la
+misma forma: veinte episodios, pu-11 a pu-30, semanas 8 a 26.
+
+Largo: 80-160 palabras en italiano y portugués, 50-120 en alemán y griego
+(semanas 1-13); 120-240 y 100-200 en las semanas 14-26.  Gramática y vocabulario: los mismos controles que las otras
 lecturas de cada idioma (check_idee.py; lecturas.py y sillabo.py).
 """
 import importlib.util
@@ -56,12 +59,16 @@ def module(path, name):
     return mod
 
 
-def load(code):
+# file, global, first episode, how many, first and last week
+STORIES = [("puntate_data.js", "PUNTATE_DATA", 1, 10, 1, 13), ("puntate2_data.js", "PUNTATE2_DATA", 11, 20, 8, 26)]
+
+
+def load(code, which):
     js = ("var g = {}, fs = require('fs'), p = %r; new Function('window', fs.readFileSync(p, 'utf8'))(g);"
           "var c = JSON.parse(fs.readFileSync(%r, 'utf8'));"
-          "console.log(JSON.stringify({ d: g.PUNTATE_DATA || null, levels: c.weeks.map(function (w) { return w.level; }) }))") % (
-              os.path.join(ROOT, "docs/lang", code, "puntate_data.js"),
-              os.path.join(ROOT, "docs/lang", code, "data/course.json"))
+          "console.log(JSON.stringify({ d: g.%s || null, levels: c.weeks.map(function (w) { return w.level; }) }))") % (
+              os.path.join(ROOT, "docs/lang", code, which[0]),
+              os.path.join(ROOT, "docs/lang", code, "data/course.json"), which[1])
     return json.loads(subprocess.check_output(["node", "-e", js]))
 
 
@@ -76,8 +83,9 @@ def romance(code, story):
         probs, toks = [], ep["text"].split()
         words = [t for t in toks if ci.HAS.search(t)]
         in_text = {ci.bare(t) for t in toks} | {ci.core(t) for t in toks}
-        if not 80 <= len(words) <= 160:
-            probs.append("%d palabras: van de 80 a 160" % len(words))
+        lo, hi = (80, 160) if ep["week"] <= 13 else (120, 240)
+        if not lo <= len(words) <= hi:
+            probs.append("%d palabras: van de %d a %d" % (len(words), lo, hi))
         for what, forms in (("glosa", ep["gloss"]), ("caza", ep["hunt"].get("targets") or [])):
             for f in forms:
                 if f != f.lower() or ci.bare(f) != f or f not in in_text:
@@ -120,7 +128,7 @@ def others(code, story):
     return check
 
 
-def form(code, story, levels):
+def form(code, story, levels, which):
     """What every language shares: [(id, problem)]."""
     out, last = [], 0
     for k in ("title", "titleEs", "emoji", "blurb"):
@@ -129,12 +137,14 @@ def form(code, story, levels):
     if not story.get("src") or any(len(s) != 2 or not s[1].startswith("http") for s in story["src"]):
         out.append(("historia", "src: van [nombre, url]"))
     eps = story.get("episodes") or []
+    if len(eps) != which[3]:
+        out.append(("historia", "van %d episodios (hay %d)" % (which[3], len(eps))))
     for n, ep in enumerate(eps, 1):
         rid = ep.get("id") or "episodio %d" % n
         def err(m):
             out.append((rid, m))
-        if ep.get("id") != "pu-%02d" % n:
-            err("id: va pu-%02d" % n)
+        if ep.get("id") != "pu-%02d" % (n + which[2] - 1):
+            err("id: va pu-%02d" % (n + which[2] - 1))
         for k in ("level", "emoji", "title", "tema", "grammar", "text"):
             if not isinstance(ep.get(k), str) or not ep[k].strip():
                 err("falta «%s»" % k)
@@ -142,8 +152,8 @@ def form(code, story, levels):
         if extra:
             err("campos que no se conocen: " + ", ".join(extra))
         wk = ep.get("week")
-        if not isinstance(wk, int) or not 1 <= wk <= 13 or wk < last:
-            err("week: de 1 a 13, sin bajar")
+        if not isinstance(wk, int) or not which[4] <= wk <= which[5] or wk < last:
+            err("week: de %d a %d, sin bajar" % which[4:6])
             continue
         last = wk
         if ep.get("level") != levels[wk - 1]:
@@ -174,23 +184,27 @@ def form(code, story, levels):
 
 
 def check_lang(code, verbose):
-    if not os.path.exists(os.path.join(ROOT, "docs/lang", code, "puntate_data.js")):
-        print("%s: sin historia por entregas" % code)
-        return 1
-    got = load(code)
-    story = got["d"]
-    probs = form(code, story, got["levels"])
-    if not any("falta" in p[1] or "week" in p[1] for p in probs):
-        one = (romance if code in ("it", "pt") else others)(code, story)
-        for ep in story["episodes"]:
-            errs, warns = one(ep)
-            probs += [(ep["id"], e) for e in errs]
-            if verbose and warns:
-                print("  aviso %s: %s" % (ep["id"], " ".join(warns)))
-    for rid, p in probs:
-        print("  %s: %s" % (rid, p))
-    print("%s: «%s», %d episodios, con problemas: %d" % (code, story.get("title"), len(story["episodes"]), len(probs)))
-    return 1 if probs else 0
+    rc = 0
+    for which in STORIES:
+        if not os.path.exists(os.path.join(ROOT, "docs/lang", code, which[0])):
+            print("%s: falta %s" % (code, which[0]))
+            rc = 1
+            continue
+        got = load(code, which)
+        story = got["d"]
+        probs = form(code, story, got["levels"], which)
+        if not any("falta" in p[1] or "week" in p[1] for p in probs):
+            one = (romance if code in ("it", "pt") else others)(code, story)
+            for ep in story["episodes"]:
+                errs, warns = one(ep)
+                probs += [(ep["id"], e) for e in errs]
+                if verbose and warns:
+                    print("  aviso %s: %s" % (ep["id"], " ".join(warns)))
+        for rid, p in probs:
+            print("  %s: %s" % (rid, p))
+        print("%s: «%s», %d episodios, con problemas: %d" % (code, story.get("title"), len(story["episodes"]), len(probs)))
+        rc |= bool(probs)
+    return rc
 
 
 def main():

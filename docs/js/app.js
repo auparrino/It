@@ -361,6 +361,11 @@
       a.onended = a.onerror = a.onplay = null;
       ttsSpeak(text, rate, chained(opts));
     };
+    // where it goes, for the karaoke: a recording has no word marks, so the
+    // place is worked out from the time (the voice reads at an even pace)
+    a.ontimeupdate = opts.onboundary ? function () {
+      if (!settled && a.duration > 0.4) opts.onboundary({ name: "word", charIndex: Math.min(text.length - 1, Math.floor(text.length * (a.currentTime + 0.12) / (a.duration - 0.25))) });
+    } : null;
     a.onplay = opts.onstart ? function () { a.onplay = null; opts.onstart({}); } : null;
     a.src = file;
     a.defaultPlaybackRate = a.playbackRate = Math.max(0.5, Math.min(2, (rate || 0.95) / 0.95));
@@ -1181,6 +1186,7 @@
     html += top.html + pendHtml + (ret ? ret.html : pend ? "" : dosCard(gentle));
     // the serial (puntate.js): today's episode is the first thing to do; once read, a line that says what comes tomorrow
     if (!maint && window.Puntate) html += Puntate.card();
+    if (!maint && window.Reale) html += Reale.card();       // once a month
     // The week of the percorso and its next mission, on top (3.2: the
     // percorso organises the day, not a plan by minutes).
     if (!maint && !gentle) html += fine ? courseEndHtml(w, nm, due) : weekTopHtml(w, plan, doneN, nm, !!ret);
@@ -1737,6 +1743,10 @@
     if (C) html += C.entryHtml(true);
 
     if (window.Puntate && Puntate.eps().length) html += fold("lg:puntate", "🎬 Por entregas", Object.keys(state.puntate || {}).length + " / " + Puntate.eps().length, Puntate.list());
+
+    if (window.Escuchar) html += fold("lg:escuchar", "🎧 Para escuchar", "lo que ya leíste, seguido", Escuchar.panel());
+
+    if (window.Reale && Reale.DATA.length) html += fold("lg:reale", "📰 Un texto de verdad por mes", Object.keys(state.reale || {}).length + " / " + Reale.DATA.length, Reale.list());
 
     // Historias: Martín, los cuentos con tus palabras, la cultura y las inundaciones
     var ser = {};
@@ -6281,6 +6291,8 @@
     else if (s === "lettura") html = renderLettura(Letture.byId(view.ep));
     else if (s === "repleer") html = renderRepLeer();
     else if (s === "puntata" && window.Puntate) html = Puntate.render(view.ep);
+    else if (s === "debate" && window.Debate) html = Debate.render(view.ep);
+    else if (s === "reale" && window.Reale) html = Reale.render(view.ep);
     else if (s === "lezione") html = renderLezione();
     else if (s === "scrivi") html = renderScrivi(course.weeks[view.week - 1]);
     else if (s === "eplus" && window.EscrituraPlus) html = EscrituraPlus.render(epHost());
@@ -6574,6 +6586,9 @@
     if (window.Biblioteca) Biblioteca.wire(view.screen, view);
     if (window.Libro) Libro.wire(view.screen);
     if (window.Puntate) Puntate.wire(view.screen, view.ep);
+    if (window.Debate) Debate.wire(view.screen, view.ep);
+    if (window.Reale) Reale.wire(view.screen, view.ep);
+    if (window.Escuchar) Escuchar.wire();
     if (window.Tramo) Tramo.wire(view.screen);
     if (window.Inicio) Inicio.wire(view.screen);
     if (window.Progreso) Progreso.wire(view.screen);
@@ -6927,8 +6942,8 @@
     if (!("mediaSession" in navigator)) return;
     try {
       navigator.mediaSession.metadata = new MediaMetadata({ title: title, artist: LG.brand, album: UI.karaoke });
-      navigator.mediaSession.setActionHandler("pause", function () { speechSynthesis.pause(); });
-      navigator.mediaSession.setActionHandler("play", function () { speechSynthesis.resume(); });
+      navigator.mediaSession.setActionHandler("pause", function () { if (player && pqOn && !player.paused) player.pause(); else speechSynthesis.pause(); });
+      navigator.mediaSession.setActionHandler("play", function () { if (player && pqOn && player.paused && player.src) player.play(); else speechSynthesis.resume(); });
       navigator.mediaSession.setActionHandler("stop", function () { onStop && onStop(); });
     } catch (e) { /* nada */ }
   }
@@ -9269,9 +9284,30 @@
     renderText: function (ep) { return renderText(ep, "read", false); },
     open: function (id) { view.ep = id; view.epFrom = "hoy"; showScreen("puntata"); },
     go: go, shuffle: Drills.shuffle, quiet: function () { var b = $("#mcbox"); if (b) b.classList.remove("on"); try { speechSynthesis.cancel(); } catch (e) { /* */ } },
-    speak: function (t) { speak(t, true); }, sound: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    speak: function (t, more) { speak(t, true, null, more ? { keep: true } : null); }, sound: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     gain: function (n) { gain(n); Engine.addStrand(state, "input", n); renderHeader(); },
     quiz: function (id) { startRound("lettura", id); }
+  });
+  if (window.Debate) Debate.init({
+    state: function () { return state; }, persist: persist, render: render, esc: esc, ui: function () { return UI; }, tts: function () { return LG.tts; },
+    open: function (id) { view.ep = id; showScreen("debate"); }, back: function (id) { view.ep = id; showScreen("puntata"); },
+    keys: function () { return window.IA && aiKey() ? aiKeys() : null; }, ctx: tareaCtx,
+    llm: function (p, k, f) { IA.llm(p, k, f); },
+    gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "output", n); renderHeader(); }
+  });
+  if (window.Escuchar) Escuchar.init({
+    state: function () { return state; }, persist: persist, esc: esc, tts: function () { return LG.tts; },
+    all: function () { return Letture.EPISODI.concat(window.Puntate ? Puntate.eps() : []); },
+    speak: function (t, end) { speak(t, true, 0.95, { keep: true, onend: end }); },
+    quiet: function () { pqStop(); if (window.speechSynthesis) speechSynthesis.cancel(); },
+    busy: function () { return pqOn || !!(window.speechSynthesis && speechSynthesis.speaking); },
+    session: mediaSession, listened: noteListening
+  });
+  if (window.Reale) Reale.init({
+    state: function () { return state; }, persist: persist, render: render, esc: esc, tts: function () { return LG.tts; }, shuffle: Drills.shuffle,
+    open: function (id) { view.ep = id; view.reFrom = view.tab; showScreen("reale"); }, back: function () { go(view.reFrom || "oggi"); },
+    sound: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
   });
   if (window.Libro) Libro.init({
     state: function () { return state; }, view: function () { return view; }, persist: persist, render: render, go: go,

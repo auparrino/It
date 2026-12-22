@@ -149,4 +149,19 @@ ok("αβγδεζηθικλμνξοπρστυφχψως".split("").every(function
 ok(Object.keys(M).filter(function (k) { return /^[a-z]$/.test(k) && k !== "q"; }).every(function (k) { return rows.indexOf(M[k]) >= 0; }), "las teclas físicas escriben letras del teclado de la app");
 ok(["ά", "έ", "ή", "ί", "ό", "ύ", "ώ"].every(function (c) { return LANG.ui.keys.indexOf(c) >= 0 && Object.keys(D.to).some(function (k) { return D.to[k] === c; }); }), "las siete vocales con acento: en la fila de arriba y con la tecla del acento");
 
+/* ---------------------------------------- los duelos (duelli_data.js) */
+var Duelli = ctx.Duelli;
+ok(Duelli && Duelli.DUELLI.length >= 26, "veintiséis duelos o más");
+Duelli.DUELLI.forEach(function (d) {
+  var sides = [0, 0];
+  ok(d.items.length >= 20 && d.week >= 1 && d.week <= 52, "duelo " + d.id + ": 20 oraciones y su semana");
+  d.items.forEach(function (x, k) {
+    sides[Duelli.side(d, x)]++;
+    ok(x.a !== x.b && x.s.split("___").length === 2, "duelo " + d.id + " " + k + ": formas o hueco");
+    ok(Duelli.filled(x).indexOf(x.cue) >= 0 && x.cue !== x.a, "duelo " + d.id + " " + k + ": la pista");
+    ok(!!Duelli.cueItem(d, k) && x.why && x.why.length <= 320, "duelo " + d.id + " " + k + ": «¿qué te lo dijo?» y la regla");
+  });
+  ok(Math.abs(sides[0] - sides[1]) <= 2, "duelo " + d.id + ": lados desparejos " + sides);
+});
+
 T.done();

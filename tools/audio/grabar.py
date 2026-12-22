@@ -5,11 +5,11 @@ escuchar y de dictado del curso, para que no dependan de la voz del teléfono.
 En alemán y en griego (TODO_EL_CURSO), además, todo lo que la app lee del curso: las
 respuestas, los ejemplos de la lección y las palabras (tools/audio/textos.js).
 
-    python3 -m venv /tmp/piper && /tmp/piper/bin/pip install piper-tts numpy pyworld "setuptools<80"
-    /tmp/piper/bin/python tools/audio/grabar.py [it pt de el] [--solo-listar] [--preguntas]
+    python3 -m venv /tmp/piper && /tmp/piper/bin/pip install piper-tts kokoro-onnx numpy pyworld "setuptools<80"
+    /tmp/piper/bin/python tools/audio/grabar.py [it pt de el] [--solo-listar] [--preguntas] [--voz=kokoro/im_nicola]
 
 Las preguntas suenan a pregunta por tools/audio/melodia.py (--preguntas:
-vuelve a grabar las que ya estaban).  En italiano y portugués, donde el
+vuelve a grabar las que ya estaban; --voz=…: las de esa voz, si cambió).  En italiano y portugués, donde el
 teléfono suele traer buena voz, del curso solo se graban las preguntas: es lo
 que el teléfono dice sin entonación.
 
@@ -44,19 +44,21 @@ import wave
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 DOCS = os.path.join(ROOT, "docs")
 HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main/"
+KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 CACHE = os.environ.get("PIPER_VOICES", os.path.expanduser("~/.cache/piper-voices"))
 
-# Las voces de Piper por idioma y lugar: (modelo, altura).  Piper no tiene
-# voz de mujer en portugués de Brasil: las mujeres usan otra voz de hombre,
-# un poco más aguda, para que por lo menos se distingan.  Las licencias (para
-# los créditos de la app) van en CREDITS.
+# Las voces por idioma y lugar: (modelo, altura).  «kokoro/…» es Kokoro-82M:
+# las de hombre en italiano y las de mujer en portugués de Brasil, donde Piper
+# tenía una muy pobre o ninguna.  Medido con un reconocedor de voz sobre las
+# mismas frases: Riccardo 37 de 43 palabras y Nicola 43; una voz de hombre
+# aguda 37 de 44 y Dora 44.  Las licencias (para los créditos) van en CREDITS.
 VOICES = {
-    "it": {"": ("it_IT-paola-medium", 1.0),
+    "it": {"": ("it_IT-paola-medium", 1.0), "lec": ("kokoro/if_sara", 1.0),
            "f1": ("it_IT-paola-medium", 1.0), "f2": ("it_IT-serena-medium", 1.0), "f3": ("it_IT-paola-medium", 1.1),
-           "m1": ("it_IT-riccardo-x_low", 1.0), "m2": ("it_IT-riccardo-x_low", 0.92), "m3": ("it_IT-riccardo-x_low", 1.08)},
-    "pt": {"": ("pt_BR-faber-medium", 1.0),
+           "m1": ("kokoro/im_nicola", 1.0), "m2": ("kokoro/im_nicola", 0.93), "m3": ("kokoro/im_nicola", 1.07)},
+    "pt": {"": ("pt_BR-faber-medium", 1.0), "lec": ("kokoro/pm_alex", 1.0),
            "m1": ("pt_BR-faber-medium", 1.0), "m2": ("pt_BR-cadu-medium", 1.0), "m3": ("pt_BR-jeff-medium", 1.0),
-           "f1": ("pt_BR-jeff-medium", 1.12), "f2": ("pt_BR-cadu-medium", 1.12), "f3": ("pt_BR-faber-medium", 1.12)},
+           "f1": ("kokoro/pf_dora", 1.0), "f2": ("kokoro/pf_dora", 0.94), "f3": ("kokoro/pf_dora", 1.06)},
     "de": {"": ("de_DE-thorsten-medium", 1.0),
            "m1": ("de_DE-thorsten-medium", 1.0), "m2": ("de_DE-thorsten-medium", 0.92), "m3": ("de_DE-thorsten-medium", 1.08),
            "f1": ("de_DE-kerstin-low", 1.0), "f2": ("de_DE-kerstin-low", 1.1), "f3": ("de_DE-kerstin-low", 0.94)},
@@ -72,7 +74,10 @@ TODO_EL_CURSO = ("de", "el")
 CREDITS = {
     "it_IT-paola-medium": "Paola (Piper, datos CC0)",
     "it_IT-serena-medium": "Serena (Piper, datos CC BY 4.0, committa/serena-synthetic-it)",
-    "it_IT-riccardo-x_low": "Riccardo (Piper, datos M-AILABS)",
+    "kokoro/im_nicola": "Nicola (Kokoro-82M, Apache 2.0)",
+    "kokoro/if_sara": "Sara (Kokoro-82M, Apache 2.0)",
+    "kokoro/pf_dora": "Dora (Kokoro-82M, Apache 2.0)",
+    "kokoro/pm_alex": "Alex (Kokoro-82M, Apache 2.0)",
     "pt_BR-faber-medium": "Faber (Piper, CC0)",
     "pt_BR-cadu-medium": "Cadu (Piper, CC0)",
     "pt_BR-jeff-medium": "Jeff (Piper, CC0)",
@@ -190,11 +195,13 @@ def collect(lang):
             jobs.append(("", it.get("stem")))
         elif it.get("type") == "dictation":
             jobs.append(("", it.get("answer")))
-    # la historia por entregas, en los cuatro idiomas: cada episodio entero
-    pu = os.path.join(DOCS, "lang", lang, "puntate_data.js")
-    if os.path.exists(pu):
-        for e in _js(pu, "window.PUNTATE_DATA").get("episodes", []):
-            jobs.append(("", e["text"]))
+    # las lecturas y las historias por entregas, en los cuatro idiomas, por
+    # párrafos (el karaoke, «Escucharlo» y «Para escuchar» van así).  «lec» es
+    # solo quién las lee: en la app son una frase suelta (clave sin lugar)
+    out = subprocess.run(["node", os.path.join(ROOT, "tools", "audio", "textos.js"), lang, "--lecturas"],
+                         capture_output=True, text=True, check=True).stdout
+    for t in json.loads(out):
+        jobs.append(("lec", t))
     # El alemán: el teléfono casi nunca trae voz alemana, así que se graba
     # todo lo que la app lee del curso (tools/audio/textos.js).
     if lang in TODO_EL_CURSO:
@@ -211,7 +218,7 @@ def collect(lang):
     out, seen = [], set()
     for slot, text in jobs:
         t = norm(text)
-        k = key(t, slot)
+        k = key(t, "" if slot == "lec" else slot)
         if t and k not in seen:
             seen.add(k)
             out.append((k, slot, t))
@@ -222,7 +229,47 @@ def collect(lang):
 _loaded = {}
 
 
+class Kokoro:
+    """A voice of Kokoro-82M (Apache 2.0) with the two methods of Piper that
+    melodia.py uses.  It says a sentence always the same way, and never lifts a
+    yes/no question by itself: one version is enough, and the ending is
+    corrected.  If that is not enough, the next ones change the pace a little."""
+    tries = 1
+    PACE = (1.0, 0.95, 1.05, 0.92, 1.02, 0.97)
+    model = None
+
+    def __init__(self, name):
+        from kokoro_onnx import Kokoro as K
+        paths = [fetch(KOKORO + f, f) for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin")]
+        if Kokoro.model is None:
+            Kokoro.model = K(*paths)
+        self.id, self.n, self.last = name, 0, None
+        self.lang = {"i": "it", "p": "pt-br"}[name[0]]
+
+    def phonemize(self, text):
+        return [list(Kokoro.model.tokenizer.phonemize(text, self.lang))]
+
+    def samples(self, text):
+        import numpy as np
+        self.n = self.n + 1 if text == self.last else 0
+        self.last = text
+        x, sr = Kokoro.model.create(text, voice=self.id, speed=self.PACE[self.n % len(self.PACE)], lang=self.lang)
+        return np.asarray(x, dtype=np.float64), sr
+
+
+def fetch(url, name):
+    p = os.path.join(CACHE, name)
+    if not os.path.exists(p):
+        os.makedirs(CACHE, exist_ok=True)
+        print("bajando", url)
+        urllib.request.urlretrieve(url, p + ".part")
+        os.replace(p + ".part", p)
+    return p
+
+
 def voice(name):
+    if name not in _loaded and name.startswith("kokoro/"):
+        _loaded[name] = Kokoro(name.split("/")[1])
     if name not in _loaded:
         from piper import PiperVoice
         os.makedirs(CACHE, exist_ok=True)
@@ -238,7 +285,7 @@ def voice(name):
     return _loaded[name]
 
 
-def render(slot_voice, text, out, lang="it"):
+def render(slot_voice, text, out, lang="it", rate="32k"):
     name, pitch = slot_voice
     v = voice(name)
     import numpy as np
@@ -254,7 +301,7 @@ def render(slot_voice, text, out, lang="it"):
         if pitch != 1.0:
             af = "asetrate=%d,aresample=%d,atempo=%.4f,%s" % (int(sr * pitch), sr, 1 / pitch, af)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp.name, "-af", af,
-                        "-ac", "1", "-ar", "22050", "-b:a", "32k", out + ".tmp.mp3"], check=True)
+                        "-ac", "1", "-ar", "22050", "-b:a", rate, out + ".tmp.mp3"], check=True)
     os.replace(out + ".tmp.mp3", out)          # never half a file, even if it is stopped
     return did
 
@@ -306,11 +353,13 @@ def main(args):
             import melodia
             again = {k for k, _, x in jobs if "total" in [melodia.kind(p, lang) for p in melodia.split(x, lang)]}
             have -= again
+        for m in [a[6:] for a in args_ if a.startswith("--voz=")]:     # a voice that changed
+            have -= {k for k, s, _ in jobs if VOICES[lang][s if s in VOICES[lang] else ""][0] == m}
         todo = [j for j in jobs if j[0] not in have]
         print("%s: %d textos, %d ya grabados, %d por grabar" % (lang, len(jobs), len(jobs) - len(todo), len(todo)))
         if only_list:
             continue
-        args = [(VOICES[lang][slot if slot in VOICES[lang] else ""], text, os.path.join(d, k + ".mp3"), lang) for k, slot, text in todo]
+        args = [(VOICES[lang][slot if slot in VOICES[lang] else ""], text, os.path.join(d, k + ".mp3"), lang, "24k" if slot == "lec" else "32k") for k, slot, text in todo]
         for n in {a[0][0] for a in args}:
             voice(n)                             # downloaded once, before the workers start
         _loaded.clear()
