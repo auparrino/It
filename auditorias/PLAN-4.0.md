@@ -7,6 +7,8 @@ Lo que pidió el alumno (diciembre de 2026), en sus palabras:
   alemán o griego, el verbo.
 - **Que esté todo**: «que contenga toda la info y contenidos, ordenado a lo
   sumo». No se saca ningún contenido ni ningún modo.
+- **Un rediseño estético completo**: «que mantenga la estética que me gusta en
+  cada idioma, pero mejorada totalmente».
 
 ## Cómo queda
 
@@ -17,6 +19,30 @@ Lo que pidió el alumno (diciembre de 2026), en sus palabras:
    cada lección, lectura, gimnasio, escucha y ejercicio que le toca.
 3. **La biblioteca.** El mismo contenido entero, buscable por tema.
 4. **Cada cuatro semanas**, el texto real del mes: cuánto se entiende.
+
+## El rediseño
+
+- Cada idioma conserva su mundo (ver la tabla de estéticas del README): los
+  colores, el paisaje y los adornos se reconocen al abrirlo. Lo que cambia es
+  cómo está hecho, no de qué trata.
+- Se rehace todo lo demás: jerarquía de cada pantalla, tipografía, espacios,
+  botones, tarjetas, el dibujo del camino, los íconos, las animaciones y el modo
+  oscuro.
+- Una sola estructura para los cuatro idiomas; el tema solo cambia los tokens y
+  las ilustraciones (`docs/lang/<código>/theme.css`).
+- Se lee cómodo en el teléfono y en la computadora, con contraste suficiente de
+  día y de noche, y respeta «menos movimiento».
+
+## Orden de trabajo
+
+1. Publicar la 3.36.
+2. Diseño de muestra: el camino y un ejercicio, en los cuatro idiomas, de día y
+   de noche. **El alumno los aprueba antes de seguir.**
+3. El camino y la semana.
+4. El resto de las pantallas con el diseño nuevo.
+5. La biblioteca buscable.
+6. La prueba de que todo sigue accesible, todas las demás, y publicar con su
+   visto bueno.
 
 ## Condiciones
 
