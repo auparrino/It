@@ -67,10 +67,10 @@ WEEK = {
                     ["Es gibt zwei Optionen: mieten oder kaufen. *Ersteres* ist flexibler, *Letzteres* langfristig günstiger.", "Hay dos opciones: alquilar o comprar. Lo primero es más flexible; lo segundo, más barato a largo plazo."],
                     ["Wir kommen immer wieder zu *demselben* Ergebnis.", "Siempre llegamos al mismo resultado."],
                 ],
-                "warn": "*letzterer* retoma lo **último mencionado**, no «el último de una serie» en el tiempo. Y concuerda en género con aquello a lo que remite: *die Assistentin* → *letztere*.",
+                "warn": "*Letzterer* retoma lo **último mencionado**, no «el último de una serie» en el tiempo. Y concuerda en género con aquello a lo que remite: *die Assistentin* → *Letztere*.",
                 "more": ["*derselbe* se escribe junto y declina las dos partes: *demselben, derselben, denselben*. En registro neutro, *der gleiche* se usa a menudo igual (*das gleiche Auto*), aunque en sentido estricto *derselbe* es «el mismo ejemplar»."],
                 "q": [
-                    q("*Paris und Rom sind schön; ___ ist aber teurer.* (Rom; los nombres de ciudad son neutros)", "letzteres", ["letzteres", "letzterer", "letztere"]),
+                    q("*Paris und Rom sind schön; ___ ist aber teurer.* (Rom; los nombres de ciudad son neutros)", "Letzteres", ["Letzteres", "Letzterer", "Letztere"]),
                     q("*Kaffee oder Tee? ___ macht mich nervös.* (el café)", "Ersterer", ["Ersterer", "Erstere", "Letzterer"]),
                 ],
             },

@@ -135,7 +135,7 @@ WEEK = {
                     ["Meine Oma *las* uns jeden Abend ein Märchen vor.", "Mi abuela nos leía un cuento todas las noches."],
                     ["Ich *wusste* nicht, dass du hier wohnst.", "No sabía que vivías acá."],
                 ],
-                "warn": "*es gab* es «había» (de *es gibt*), no «hubo un regalo»: *Früher gab es hier keinen Supermarkt* = antes acá no había supermercado. Y *gehte*, *kommte* no existen: *ich ging, er kam* (verbos irregulares).",
+                "warn": "*es gab* es «había» o «hubo» (el pasado de *es gibt*), no «dio»: *Früher gab es hier keinen Supermarkt* = antes acá no había supermercado. Y *gehte*, *kommte* no existen: *ich ging, er kam* (verbos irregulares).",
                 "tip": "A veces el Präteritum comparte la vocal con el participio (*bleiben – blieb – geblieben*) y a veces no (*finden – fand – gefunden*): aprendelos siempre de a tres.",
                 "more": [
                     "Hay familias que ayudan a memorizar: ***ei → ie*** (*bleiben – blieb, schreiben – schrieb*); ***i → a*** (*finden – fand, trinken – trank, beginnen – begann*); ***e → a*** (*sprechen – sprach, nehmen – nahm, treffen – traf*); ***a / au / u → ie*** (*schlafen – schlief, laufen – lief, rufen – rief*); ***ie → o*** (*fliegen – flog, verlieren – verlor, schließen – schloss*).",
@@ -242,7 +242,7 @@ WEEK = {
             },
             {
                 "h": "schon, noch, erst, nur, sogar",
-                "r": "Estas palabritas cambian todo el sentido y van de a **pares opuestos**. La trampa más grande: «recién» o «apenas» con tiempo o edad es ***erst*** (antes de lo esperado o «todavía no más que»), no *nur* (solo, poca cantidad).",
+                "r": "Estas palabritas cambian todo el sentido y van de a **pares opuestos**. La trampa más grande: «recién» o «apenas» con tiempo o edad es ***erst*** (más tarde de lo esperado, o «todavía no más que»), no *nur* (solo, poca cantidad).",
                 "table": {"head": ["Sí", "No", "Castellano"], "rows": [
                     ["schon", "noch nicht", "ya / todavía no"],
                     ["noch", "nicht mehr", "todavía / ya no"],
@@ -346,7 +346,7 @@ WEEK = {
         cz(2, "Escribí *als* o *wenn*.", "___ ich Student war, hatte ich nie Geld.", "Als", note="Un período cerrado del pasado: *als*."),
         cz(2, "Escribí el verbo al final (Präteritum de *sein*).", "Als ich ein Kind ___, wohnten wir in Salta.", "war", note="*als* + verbo al final."),
         cz(2, "Escribí la palabra.", "___ gab es noch kein Internet. (en aquel entonces)", "Damals", note="*damals* = en aquel entonces."),
-        tr(2, "Cuando era chico, vivía en Mendoza.", "Als ich klein war, wohnte ich in Mendoza.", ["Als ich klein war, wohnte ich in Mendoza.", "Als ich klein war, lebte ich in Mendoza.", "Als ich klein war, habe ich in Mendoza gewohnt.", "Als ich klein war, habe ich in Mendoza gelebt.", "Als ich ein Kind war, wohnte ich in Mendoza.", "Als ich ein Kind war, lebte ich in Mendoza.", "Ich wohnte in Mendoza, als ich klein war.", "Ich lebte in Mendoza, als ich klein war."], "Un período: *als*; después, verbo de la principal."),
+        tr(2, "Cuando era chico, vivía en Mendoza.", "Als ich klein war, wohnte ich in Mendoza.", ["Als ich klein war, wohnte ich in Mendoza.", "Als Kind wohnte ich in Mendoza.", "Als Kind lebte ich in Mendoza.", "Als Kind habe ich in Mendoza gewohnt.", "Als Kind habe ich in Mendoza gelebt.", "Als ich klein war, lebte ich in Mendoza.", "Als ich klein war, habe ich in Mendoza gewohnt.", "Als ich klein war, habe ich in Mendoza gelebt.", "Als ich ein Kind war, wohnte ich in Mendoza.", "Als ich ein Kind war, lebte ich in Mendoza.", "Ich wohnte in Mendoza, als ich klein war.", "Ich lebte in Mendoza, als ich klein war."], "Un período: *als*; después, verbo de la principal."),
         tr(2, "Siempre que llovía, jugábamos adentro.", "Immer wenn es regnete, spielten wir drinnen.", ["Immer wenn es regnete, spielten wir drinnen.", "Immer wenn es geregnet hat, haben wir drinnen gespielt.", "Wenn es regnete, spielten wir immer drinnen.", "Jedes Mal, wenn es regnete, spielten wir drinnen."], "Repetido: *wenn*, con *immer*."),
         tr(2, "Antes no había celulares.", "Früher gab es keine Handys.", ["Früher gab es keine Handys.", "Es gab früher keine Handys.", "Damals gab es keine Handys."], "*früher* en posición 1 → *gab es*."),
         ty(2, "Escribí en alemán, con artículo.", "«la infancia»", "die Kindheit", note="*das Kind* + *-heit*: femenino. " + MAY),
@@ -371,7 +371,7 @@ WEEK = {
         # parte 2 — schon, noch, erst, nur, sogar
         tr(2, "Ya no vivo acá.", "Ich wohne nicht mehr hier.", ["Ich wohne nicht mehr hier.", "Ich lebe nicht mehr hier.", "Ich wohne hier nicht mehr.", "Ich lebe hier nicht mehr."], "«Ya no» = *nicht mehr*. «schon nicht» no existe con este sentido."),
         tr(2, "Todavía no comí.", "Ich habe noch nicht gegessen.", ["Ich habe noch nicht gegessen.", "Ich habe noch nichts gegessen."], "«Todavía no» = *noch nicht* (lo contrario de *schon*). *noch nichts* = todavía nada."),
-        tr(2, "Recién llegué a las diez.", "Ich bin erst um zehn angekommen.", ["Ich bin erst um zehn angekommen.", "Ich bin erst um zehn Uhr angekommen.", "Ich bin erst um 10 angekommen.", "Ich bin erst um 10 Uhr angekommen.", "Ich kam erst um zehn an.", "Ich kam erst um zehn Uhr an.", "Erst um zehn bin ich angekommen."], "«Recién» (más tarde de lo esperado) = *erst*. Con *nur* sería «solamente a las diez», que no tiene sentido."),
+        tr(2, "Recién llegué a las diez.", "Ich bin erst um zehn angekommen.", ["Ich bin erst um zehn angekommen.", "Ich bin erst um zehn Uhr angekommen.", "Ich bin erst um 10 angekommen.", "Ich bin erst um 10 Uhr angekommen.", "Ich kam erst um zehn an.", "Ich kam erst um zehn Uhr an.", "Erst um zehn bin ich angekommen.", "Ich bin erst um zehn gekommen.", "Ich bin erst um zehn Uhr gekommen.", "Ich kam erst um zehn.", "Ich kam erst um zehn Uhr."], "«Recién» (más tarde de lo esperado) = *erst*. Con *nur* sería «solamente a las diez», que no tiene sentido."),
         tr(2, "Ya no tengo plata.", "Ich habe kein Geld mehr.", ["Ich habe kein Geld mehr."], "Con sustantivo sin artículo: *kein … mehr*. «Ich habe nicht mehr Geld» es «no tengo más plata (que otro)»."),
         ch(2, "Elegí.", "Mein Bruder ist ___ sechs, er kann noch nicht lesen.", "erst", ["erst", "nur", "schon"], "Edad, «todavía es chico»: *erst sechs*. *nur* es para cantidades («solo cinco euros»)."),
         ch(2, "Elegí.", "Ich habe ___ zehn Euro, das reicht nicht.", "nur", ["nur", "erst", "noch nicht"], "Poca cantidad, y punto: *nur*."),

@@ -50,10 +50,32 @@ var pack = require("./pack.js"), T = require("./testkit.js")("es"), ok = T.ok;
       var a = low(s.q.answer);
       s.q.options.forEach(function (o) {
         o = low(o);
-        var W = function (s) { return " " + s.replace(/[^a-zà-ÿ\u0370-\u03ff]+/g, " ").trim() + " "; };
+        var W = function (s) { return " " + s.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ").trim() + " "; };
         if (o !== a && o.length >= 4 && a.length >= 4 && W(o).trim() && W(a).trim()) ok(W(a).indexOf(W(o)) < 0 && W(o).indexOf(W(a)) < 0, code + " sem " + w.week + ": una opción contiene a la otra: " + s.q.options.join(" / "));
       });
     });
+  });
+});
+
+/* Dos palabras nuevas parecidas (schenken / schmecken) no entran en la misma
+   ronda; en las siguientes entran todas. */
+["it", "pt", "de", "el"].forEach(function (code) {
+  var x = pack(code), course = pack.data(code, "course.json");
+  course.weeks.forEach(function (w) {
+    if (!(w.vocab || []).length) return;
+    var st = { cards: {} }, left = w.vocab.length, n = 0;
+    while (left && n++ < 30) {
+      var nw = {};
+      x.Drills.vocabSession(course, w, st, 14).forEach(function (it) { if (it.id.indexOf("v:") === 0 && !st.cards[it.id]) nw[it.id.slice(2)] = 1; });
+      var ks = Object.keys(nw);
+      ks.forEach(function (a, i) { ks.slice(i + 1).forEach(function (b) {
+        ok(!x.Drills.lookalike(a, b), code + " sem " + w.week + ": parecidas en la misma ronda: " + a + " / " + b);
+      }); });
+      ks.forEach(function (k) { st.cards["v:" + k] = { prod: 1, due: Date.now() + 864e5 }; });
+      left = w.vocab.filter(function (v) { return !st.cards["v:" + v[0]]; }).length;
+      if (!ks.length) break;
+    }
+    ok(!left, code + " sem " + w.week + ": entran todas las palabras (faltan " + left + ")");
   });
 });
 

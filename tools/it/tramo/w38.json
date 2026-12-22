@@ -112,7 +112,7 @@
     ],
     "hunt": {
       "label": "Tocá los verbos que cambian de tiempo o de modo en el discurso indirecto (en los tiempos compuestos, el auxiliar)",
-      "targets": ["fosse", "aveva", "era", "erano", "trattava", "lavoravano", "considerava", "provasse", "capisse", "faceva", "esistevano", "diffidava", "presentava", "sarebbe", "avesse", "avrebbe", "avrebbero"]
+      "targets": ["fosse", "aveva", "era", "erano", "trattava", "lavoravano", "considerava", "provasse", "capisse", "faceva", "esistevano", "diffidava", "presentava", "sarebbe", "avesse", "avrebbe", "avrebbero", "vivevano", "temevano"]
     }
   },
   "ascolto": {

@@ -307,12 +307,12 @@ WEEK = {
         ty(2, "Escribí la conjunción alemana.", "«si» (condición: si llueve…)", "wenn", note="*Wenn es regnet…*"),
         li(2, "weil", ["weil", "wenn", "will"], "*weil* = porque; *will* es de *wollen*."),
         # parte 0 — denn, mal, doch como partículas
-        cz(0, "Escribí la partícula que hace más amable la pregunta.", "Wie heißt du ___?", "denn", note="En preguntas, *denn* sin acento suaviza: «¿y cómo te llamás?». No es el *denn* = porque."),
+        cz(0, "Escribí la partícula de cuatro letras que hace más amable la pregunta.", "Wie heißt du ___?", "denn", note="En preguntas, *denn* sin acento suaviza: «¿y cómo te llamás?». No es el *denn* = porque."),
         cz(0, "Escribí la partícula del pedido amable («un toque»).", "Komm ___ her!", "mal", ["mal", "doch"], "*mal* suaviza el imperativo: *Komm mal her!* (*Komm doch her!* también suena natural, más insistente)."),
         ch(0, "¿Qué *denn* es partícula y no «porque»?", "Elegí la oración.", "Was ist denn los?", ["Was ist denn los?", "Ich bleibe zu Hause, denn ich bin krank.", "Wir nehmen ein Taxi, denn es ist spät."], "Dentro de una pregunta, *denn* es partícula. Entre dos oraciones, es «porque»."),
         ch(0, "Elegí la posición.", "(Dale, vení con nosotros.)", "Komm doch mit!", ["Komm doch mit!", "Doch komm mit!", "Komm mit doch!"], "La partícula va en el medio: después del verbo, antes de la parte separable *mit*."),
-        tr(0, "¿Y vos qué hacés acá?", "Was machst du denn hier?", ["Was machst du denn hier?", "Was machst du denn da?"], "*denn* en la pregunta hace el «¿y vos…?» de interés o sorpresa. Va después del verbo y del sujeto."),
-        tr(0, "¿Me das una mano un toque?", "Kannst du mir mal helfen?", ["Kannst du mir mal helfen?", "Kannst du mal helfen?", "Hilfst du mir mal?", "Könntest du mir mal helfen?"], "*mal* = «un toque»: suaviza el pedido. Va después de los pronombres (*mir mal*)."),
+        tr(0, "¿Y vos qué hacés acá?", "Was machst du denn hier?", ["Was machst du denn hier?", "Was machst du denn da?", "Und was machst du hier?", "Was machst du hier?", "Und was machst du denn hier?"], "*denn* en la pregunta hace el «¿y vos…?» de interés o sorpresa. Va después del verbo y del sujeto."),
+        tr(0, "¿Me das una mano un toque?", "Kannst du mir mal helfen?", ["Kannst du mir mal helfen?", "Kannst du mal helfen?", "Hilfst du mir mal?", "Könntest du mir mal helfen?", "Kannst du mir kurz helfen?", "Kannst du mir mal kurz helfen?", "Könntest du mir kurz helfen?", "Hilfst du mir kurz?"], "*mal* = «un toque»: suaviza el pedido. Va después de los pronombres (*mir mal*)."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error
         fx(0, "Ich bleibe zu Hause, weil ich bin krank.", "ich bin krank", "ich krank bin", "orden", "Después de *weil* el verbo conjugado va al final: *weil ich krank bin*. Con *denn* sí queda como en castellano: *denn ich bin krank*.", ["Ich bleibe zu Hause, denn ich bin krank."]),

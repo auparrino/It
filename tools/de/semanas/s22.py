@@ -218,7 +218,7 @@ WEEK = {
                     ["Bist du *mit* dem Ergebnis *zufrieden*?", "¿Estás conforme con el resultado?"],
                     ["Ich bin noch nicht *mit* den Hausaufgaben *fertig*.", "Todavía no terminé la tarea."],
                 ],
-                "warn": "En castellano casi todo es «de» u «con», y en esta lista **no hay ni un *von***: «orgulloso **de**» es *stolz **auf***, «enamorado **de**» es *verliebt **in***. Y ojo con *interessiert **an*** (adjetivo) frente a *sich interessieren **für*** (verbo).",
+                "warn": "En castellano casi todo es «de» o «con», y en esta lista **no hay ni un *von***: «orgulloso **de**» es *stolz **auf***, «enamorado **de**» es *verliebt **in***. Y ojo con *interessiert **an*** (adjetivo) frente a *sich interessieren **für*** (verbo).",
                 "tip": "Las preguntas y respuestas funcionan igual que con los verbos: *Worauf bist du stolz? – Darauf, dass ich die Prüfung bestanden habe*.",
                 "more": ["La lista larga (*abhängig von, neidisch auf, gespannt auf…*) llega en la semana 48."],
                 "q": [
@@ -301,7 +301,7 @@ WEEK = {
         cz(2, "Escribí el compuesto con da-.", "Es geht ___, dass alle pünktlich sind.", "darum", note="*es geht um* → *Es geht darum, dass…*"),
         cz(2, "Escribí el compuesto con da-.", "Träumst du von einem eigenen Haus? – Ja, ich träume ___.", "davon", note="*träumen von* + cosa → *davon*."),
         cz(2, "Escribí la preposición.", "Ich beschwere mich ___ die laute Musik.", "über", note="*sich beschweren über* + acusativo."),
-        tr(2, "Me alegra que estés acá.", "Ich freue mich, dass du hier bist.", ["Ich freue mich, dass du hier bist.", "Ich freue mich, dass du da bist.", "Ich freue mich darüber, dass du hier bist.", "Ich freue mich darüber, dass du da bist.", "Ich freue mich dass du hier bist.", "Ich freue mich dass du da bist."], "Algo que ya pasa: *sich freuen (darüber), dass…*, con el verbo al final."),
+        tr(2, "Me alegra que estés acá.", "Ich freue mich, dass du hier bist.", ["Ich freue mich, dass du hier bist.", "Ich freue mich, dass du da bist.", "Ich freue mich darüber, dass du hier bist.", "Ich freue mich darüber, dass du da bist.", "Ich freue mich dass du hier bist.", "Ich freue mich dass du da bist.", "Es freut mich, dass du hier bist.", "Es freut mich, dass du da bist.", "Es freut mich dass du hier bist.", "Es freut mich dass du da bist."], "Algo que ya pasa: *sich freuen (darüber), dass…*, con el verbo al final."),
         tr(2, "Sí, me acuerdo (no me lo olvido).", "Ja, ich denke daran.", accept=["Ja, ich denke daran.", "Ja, ich denke dran.", "Ja, ich vergesse es nicht.", "Ja, ich werde daran denken."], note="*Ich denke daran* = lo tengo presente, no me olvido."),
         tr(2, "Chateo con mi hermana.", "Ich chatte mit meiner Schwester.", note="*chatten mit* + dativo: *mit meiner Schwester*."),
         ty(2, "Escribí el compuesto con da- de *über*.", "da + über", "darüber", note="*über* empieza con vocal: se agrega *r*."),
@@ -316,7 +316,7 @@ WEEK = {
         ch(0, "Elegí la preposición.", "Ich bin sehr ___ dem Job interessiert.", "an", ["an", "für", "in"], "Adjetivo: *interessiert an* + dativo. El verbo es distinto: *sich interessieren für*."),
         ch(0, "Elegí la preposición.", "Sie ist total sauer ___ ihren Bruder.", "auf", ["auf", "mit", "gegen"], "*sauer auf* + acusativo = enojado con. «mit» es un calco del castellano."),
         tr(0, "Él está enamorado de Ana.", "Er ist in Ana verliebt.", ["Er ist in Ana verliebt.", "Er ist in Anna verliebt.", "Er hat sich in Ana verliebt.", "Er hat sich in Anna verliebt."], "«enamorado de» = *verliebt in* + acusativo. Nada de «von»."),
-        tr(0, "Todavía no terminé el trabajo.", "Ich bin mit der Arbeit noch nicht fertig.", ["Ich bin mit der Arbeit noch nicht fertig.", "Ich bin noch nicht mit der Arbeit fertig.", "Ich bin noch nicht fertig mit der Arbeit.","Ich habe die Arbeit noch nicht fertig."], "«terminar algo» se dice muchas veces *mit etwas fertig sein* (+ dativo)."),
+        tr(0, "Todavía no terminé el trabajo.", "Ich bin mit der Arbeit noch nicht fertig.", ["Ich bin mit der Arbeit noch nicht fertig.", "Ich bin noch nicht mit der Arbeit fertig.", "Ich bin noch nicht fertig mit der Arbeit.","Ich habe die Arbeit noch nicht fertig.", "Ich habe die Arbeit noch nicht beendet.", "Ich habe die Arbeit noch nicht fertig gemacht.", "Ich habe die Arbeit noch nicht fertiggemacht."], "«terminar algo» se dice muchas veces *mit etwas fertig sein* (+ dativo)."),
         # parte 2 — repaso: preposiciones de dos casos y Woher/Wo/Wohin (semanas 14 y 20)
         cz(2, "Escribí el artículo.", "Ich hänge die Jacke an ___ Haken. (der Haken)", "den", note="*hängen* con objeto (colgar algo): destino, acusativo: *an den Haken*."),
         cz(2, "Escribí el artículo.", "Die Jacke hängt an ___ Haken. (der Haken)", "dem", note="*hängen* sin objeto (estar colgado): dónde, dativo: *an dem Haken* (*am Haken*)."),
@@ -332,7 +332,7 @@ WEEK = {
         cz(2, "Escribí *als* o *wenn*.", "Immer ___ ich Werbung sehe, ärgere ich mich.", "wenn", note="Repaso (semana 21): «cada vez que» (algo que se repite) → *wenn*. *als* es solo para una vez en el pasado."),
         cz(2, "Escribí *als* o *wenn*.", "___ ich gestern nach Hause kam, war die Sendung schon vorbei.", "Als", note="Repaso (semana 21): una sola vez en el pasado («ayer») → *als*."),
         tr(2, "Hace una semana que espero tu respuesta.", "Ich warte seit einer Woche auf deine Antwort.", ["Seit einer Woche warte ich auf deine Antwort."], "Repaso (semana 20): *seit* + dativo (*einer Woche*) y el verbo en presente. «Hace una semana que…» no lleva pasado ni *vor*."),
-        cz(2, "Escribí el conector.", "Ich lese keine Zeitung, ___ ich alles im Internet lese.", "weil", note="Repaso (semana 18): el verbo está al final (*lese*), así que va *weil*. Con *denn* sería *denn ich lese alles…*."),
+        cz(2, "Escribí weil o denn.", "Ich lese keine Zeitung, ___ ich alles im Internet lese.", "weil", note="Repaso (semana 18): el verbo está al final (*lese*), así que va *weil*. Con *denn* sería *denn ich lese alles…*."),
         # producción
         ty(2, "Escribí dos oraciones: que esperás con ganas el fin de semana y que te enoja la publicidad en internet.", "(Lo que te alegra y lo que te enoja)", "Ich freue mich auf das Wochenende. Ich ärgere mich über die Werbung im Internet.",
            [a + " " + b for a in ("Ich freue mich auf das Wochenende.", "Ich freue mich aufs Wochenende.", "Ich freue mich schon auf das Wochenende.", "Ich freue mich schon aufs Wochenende.")

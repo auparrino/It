@@ -280,7 +280,7 @@ cl(20, 0, IN, "___ um paga o seu, tá?", "Cada",
    "*cada* no varía: *cada um*, *cada uma*, *cada dia*. Igual que en español.")
 tr(20, 0, IN, "Quiero otra cerveza.",
    _x(["Quero", "Eu quero"], [" outra cerveja", " mais uma cerveja"]),
-   "*outro / outra* concuerda y va sin *um*, como en español: *outra cerveja*. En el bar se dice "
+   "*outro / outra* concuerda y suele ir sin *um* (*uma outra cerveja* también es correcto, al revés que en español): *outra cerveja*. En el bar se dice "
    "mucho *mais uma*.")
 fx(20, 0, IN, "Já fui a Salvador vários vezes.", "vários", "várias", "concordancia",
    "*vários / várias* concuerda con el sustantivo: *vez* es femenino, *várias vezes*.")
@@ -315,8 +315,8 @@ tr(23, None, IN, "Cualquier cosa, me llamás.",
    _x("Qualquer coisa", ["", ","], [" me liga", " me ligue", " você me liga", " liga pra mim", " é só me ligar"]),
    "*qualquer coisa* es la fórmula de despedida; *me liga* (habla). Con *qu*: nunca «cualquer».")
 cl(23, None, IN, "Me dá ___ (otro) pão de queijo?", "outro",
-   "*outro* va sin *um*, como en español: *outro pão de queijo*. Concuerda: *outra coxinha*.",
-   alt=["mais um"])
+   "*outro* suele ir sin *um*: *outro pão de queijo* (*um outro* también es correcto). Concuerda: *outra coxinha*.",
+   alt=["mais um", "um outro"])
 cl(26, None, TT, "Ele acha que sabe ___, mas não sabe nada.", "tudo",
    "Sin sustantivo, *tudo*. Igual que *nada*, es invariable.")
 tr(26, None, TT, "Como acá todos los días.",

@@ -110,18 +110,8 @@
     ],
     "hunt": {
       "label": "Toque nas formas do registro coloquial (reduções, abreviações e palavras típicas da conversa informal)",
-      "targets": [
-        "vc",
-        "tô",
-        "tá",
-        "pra",
-        "cê",
-        "né",
-        "cadê",
-        "beleza",
-        "bora",
-        "blz"
-      ]
+      "targets": ["vc", "tô", "tá", "pra", "cê", "né", "cadê", "beleza", "bora", "blz", "bjs"],
+      "neutral": ["relaxa", "tipo", "oi"]
     }
   },
   "ascolto": {

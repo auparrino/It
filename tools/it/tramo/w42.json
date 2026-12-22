@@ -118,7 +118,8 @@
     ],
     "hunt": {
       "label": "Tocá los verbos que rigen una preposición fija (provvedere a, dipendere da, accorgersi di…)",
-      "targets": ["provvedere", "procedere", "procede", "procederà", "provvede", "dipende", "rifugia", "rifarsi", "limitano", "accorge", "abusa", "ricorre", "rinuncia", "tratti", "tratta", "rivolgersi", "avvalersi", "attenuti", "fidarsi"]
+      "targets": ["provvedere", "procedere", "procede", "procederà", "provvede", "dipende", "rifugia", "rifarsi", "limitano", "accorge", "abusa", "ricorre", "rinuncia", "tratti", "tratta", "rivolgersi", "avvalersi", "attenuti", "fidarsi"],
+      "neutral": ["invita", "serviva", "fatica", "aiuta", "spinge", "cominciato", "accetta", "richiede", "tiene"]
     }
   },
   "ascolto": {

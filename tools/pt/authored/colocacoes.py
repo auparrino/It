@@ -34,7 +34,7 @@ except Exception:
 _C = [
  (14, "Eu ___ questão de pagar o almoço: você é minha convidada.", "faço", ["faço", "tenho", "dou"],
   "Insistir en (o tener el gusto de) → fazer questão de. No es «hacer cuestión».", "fazer questão de", "insistir en", "cotidiano"),
- (14, "Meu irmão ___ pelo Flamengo desde criança.", "torce", ["torce", "incha", "joga"],
+ (14, "Meu irmão ___ pelo Flamengo desde criança.", "torce", ["torce", "incha", "hincha"],
   "Hinchar por un equipo → torcer por (o torcer para). Inchar es hincharse un pie; la hinchada es a torcida.", "torcer por", "hinchar por", "futebol"),
  (15, "Quando eu era criança, a gente ___ banho de mar todo domingo.", "tomava", ["tomava", "fazia", "dava"],
   "Bañarse (en el mar, en la ducha) → tomar banho (de mar, de chuveiro): el baño se «toma».", "tomar banho", "bañarse", "cotidiano"),

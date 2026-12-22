@@ -1420,7 +1420,7 @@ LESSONS = {
   "warn": "Sin artículo: «la chica a la que conocí» es *a moça que conheci*. "
           "No hay «a» personal ni «la que» cuando hay antecedente.",
   "q": [{"prompt": "«El amigo que conocí en Lapa.»", "stem": "O amigo ___ conheci na Lapa.",
-         "answer": "que", "options": ["que", "a quem", "o que"]}]},
+         "answer": "que", "options": ["que", "ao que", "o que"]}]},
 
  {"h": "quem, tras preposición",
   "r": "Para personas tras preposición: *de quem*, *com quem*, *para "
@@ -1448,7 +1448,7 @@ LESSONS = {
   "r": "«lo que» es *o que*: *não entendi o que ele disse*; «todo lo "
        "que», *tudo o que*. *O que* también pregunta: *o que é isso?*",
   "ex": [["Não entendi *o que* ele disse.", "No entendí lo que dijo."],
-         ["*Do que* eu mais gosto no Rio é a praia.", "Lo que más me gusta de Río es la playa."],
+         ["*Do que* eu mais gosto no Rio é da praia.", "Lo que más me gusta de Río es la playa."],
          ["Fiz *tudo o que* você pediu.", "Hice todo lo que pediste."],
          ["Ele chegou tarde, *o que* é normal.", "Llegó tarde, lo que es normal."]],
   "warn": "Nunca «lo que»: es español puro. «Lo» no existe en portugués: "

@@ -215,10 +215,10 @@ gd(0, _L27, "estar → ___", "estiver", "estar",
 sc(0, ["Quando eu falar com ela, te conto.", "Quando eu fizer o bolo, te chamo.", "Quando eu tiver tempo, vou.",
        "Quando eu for ao Rio, te ligo.", "Quando eu puder, ajudo.", "Quando eu souber, aviso."],
    "¿De dónde sale la forma del verbo después de «quando» (futuro)?",
-   ["De la 3.ª persona plural del perfeito sin -ram (fizeram → fizer).",
+   ["De la 3.ª persona plural del perfeito sin -am (fizeram → fizer).",
     "Del presente de subjuntivo (faça → faça).",
     "Del infinitivo, siempre igual (fazer → fazer, ter → ter, poder → poder)."],
-   "De la 3.ª persona plural del perfeito sin -ram (fizeram → fizer).",
+   "De la 3.ª persona plural del perfeito sin -am (fizeram → fizer).",
    "Regla: tronco de eles en el perfeito: falaram → falar, fizeram → fizer, tiveram → tiver, foram → for. En los regulares coincide con el infinitivo.")
 sc(2, ["Se você quiser, a gente vai.", "Se chover, fico em casa.", "Quando ele chegar, jantamos.",
        "Quando ele chega, sempre janta.", "Se você quer, pode ir agora.", "Quando cheguei, ele saiu."],
@@ -315,7 +315,7 @@ trv(0, "Si tuviera plata, viajaría a Bahía.",
     ["viajaria", "eu viajaria", "viajava", "eu viajava", "iria", "ia"], " ", ["para a Bahia", "pra Bahia", "à Bahia"])
 trv(0, "Si fuéramos ricos, viviríamos en Leblon.",
     "fôssemos lleva circunflejo; «vivir en un lugar» = morar: moraríamos no Leblon.",
-    ["Se nós fôssemos", "Se fôssemos", "Se a gente fosse"], " ricos, ",
+    ["Se nós fôssemos ricos", "Se fôssemos ricos", "Se a gente fosse rico", "Se a gente fosse rica"], ", ",
     ["moraríamos", "viveríamos", "a gente moraria", "morávamos", "a gente morava", "nós moraríamos"], " no Leblon")
 trv(1, "Si pudiera, iría al Maracaná hoy.",
     "se + pudesse; la otra mitad, iria (o ia, en el habla).",
@@ -469,7 +469,7 @@ trv(1, "Es bueno que lleguen temprano.",
 trv(1, "Es importante que sepamos nuestros derechos.",
     "É importante sabermos / nós sabermos, o é importante que saibamos.",
     ["É importante sabermos", "É importante nós sabermos", "É importante que saibamos",
-     "É importante que nós saibamos", "É importante a gente saber", "É importante conhecermos",
+     "É importante que nós saibamos", "É importante a gente saber", "É importante que a gente saiba", "É importante que a gente conheça", "É importante conhecermos",
      "É importante nós conhecermos"], " ", ["os nossos", "nossos"], " direitos")
 trv(1, "Se fueron sin que supiéramos.",
     "sem + sujeto + infinitivo pessoal: sem nós sabermos.",
@@ -521,11 +521,11 @@ sc(0, ["falar → falarem", "ser → serem", "fazer → fazerem", "ter → terem
 sc(2, ["É bom vocês chegarem cedo.", "É hora de irmos.", "Trouxe isso para eles verem.",
        "Queremos viajar.", "Eles podem sair.", "Vocês precisam estudar."],
    "¿Cuándo lleva terminación el infinitivo?",
-   ["Cuando tiene un sujeto propio o va tras preposición; no tras querer, poder o precisar con el mismo sujeto.",
+   ["Cuando tiene un sujeto propio (tras preposición con el mismo sujeto, es opcional); no tras querer, poder o precisar con el mismo sujeto.",
     "Siempre que el sujeto es plural.",
     "Solo después de la preposición «para»."],
-   "Cuando tiene un sujeto propio o va tras preposición; no tras querer, poder o precisar con el mismo sujeto.",
-   "Regla: si el infinitivo depende de un verbo con el mismo sujeto (queremos viajar), queda simple; si tiene sujeto propio o va tras preposición, se flexiona.")
+   "Cuando tiene un sujeto propio (tras preposición con el mismo sujeto, es opcional); no tras querer, poder o precisar con el mismo sujeto.",
+   "Regla: si el infinitivo depende de un verbo con el mismo sujeto (queremos viajar), queda simple; si tiene sujeto propio, se flexiona; tras preposición con el mismo sujeto es opcional (saímos cedo para pegar / pegarmos lugar).")
 
 ty(0, "Escribí el infinitivo pessoal (nós) de «ser».", "É hora de ___ sinceros.", "sermos",
    "ser → sermos: infinitivo + -mos.")
@@ -582,28 +582,30 @@ cl(0, "Se tivesse chovido, nós ___ (ficar) em casa.", "teríamos ficado",
    "Consecuencia en el pasado: teria + participio (teríamos ficado). En el habla: tínhamos ficado.",
    alt=["tínhamos ficado"])
 cl(0, "Se eu ___ (saber) antes, teria comprado o ingresso.", "tivesse sabido",
-   "Condición sobre el pasado: se + tivesse + participio.")
+   "Condición sobre el pasado: se + tivesse + participio. Al hablar también se oye *se eu soubesse antes*.",
+   alt=["soubesse"])
 cl(0, "Se Tiradentes não ___ (ser) delatado, a Inconfidência Mineira teria dado certo?", "tivesse sido",
    "se + tivesse + participio (sido). Tiradentes fue delatado por Joaquim Silvério dos Reis y ejecutado en 1792.")
 cl(0, "Se vocês tivessem visto o jogo, ___ (entender) a minha raiva.", "teriam entendido",
-   "Otra mitad: futuro do pretérito composto, teriam entendido.",
-   alt=["tinham entendido"])
+   "Otra mitad: futuro do pretérito composto, teriam entendido. Si la consecuencia es de hoy, entenderiam.",
+   alt=["tinham entendido", "entenderiam", "entendiam"])
 cl(0, "Se eu tivesse estudado música, hoje ___ (tocar) no Beco das Garrafas.", "tocaria",
    "Hipótesis mixta: pasado que afecta al presente (hoje) → tocaria. El Beco das Garrafas, en Copacabana, fue cuna de la bossa nova.",
    alt=["tocava"])
 cl(0, "Se o Brasil não ___ (ter) escravidão por mais de três séculos, seria o mesmo país?", "tivesse tido",
    "se + tivesse + participio (tido). Brasil fue el último país de América en abolir la esclavitud (1888).")
-cl(1, "Espero que ela ___ (chegar) bem a Salvador.", "tenha chegado",
+cl(1, "O voo já pousou: espero que ela ___ (chegar) bem a Salvador. (que haya llegado)", "tenha chegado",
    "Deseo de hoy sobre algo que ya pasó: subjuntivo perfeito (tenha chegado).")
 cl(1, "Quando vocês ___ (ler) o livro, a gente discute.", "tiverem lido",
    "Acción futura ya terminada antes de otra: quando + tiver + participio.")
-cl(1, "Às oito o bloco já ___ (passar).", "terá passado",
+cl(1, "Amanhã, às oito, o bloco já ___ (passar). (habrá pasado)", "terá passado",
    "Futuro composto: habrá pasado. En el habla, já vai ter passado.",
    alt=["vai ter passado"])
-cl(1, "É bom que você ___ (vir).", "tenha vindo",
+cl(1, "É bom que você ___ (vir) ontem. (que hayas venido)", "tenha vindo",
    "Principal en presente, hecho pasado: tenha + participio. vir → vindo.")
 cl(1, "Se até sexta você não ___ (receber) o boleto, me liga.", "tiver recebido",
-   "Condición futura ya cumplida para un momento: se + tiver + participio.")
+   "Condición futura ya cumplida para un momento: se + tiver + participio. El simple (*não receber*) también vale.",
+   alt=["receber"])
 cl(1, "Se ela tivesse ligado, eu ___ (buscar) ela no aeroporto.", "tinha buscado",
    "En el habla, tinha + participio reemplaza a teria + participio. Las dos se aceptan.",
    alt=["teria buscado"], prompt="Completá como se dice en el habla (imperfeito en lugar del condicional).")

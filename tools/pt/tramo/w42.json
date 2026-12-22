@@ -108,20 +108,8 @@
     ],
     "hunt": {
       "label": "Toque nos verbos que formam orações reduzidas de gerúndio ou particípio (Terminada a leitura…, Chegando aqui…)",
-      "targets": [
-        "terminada",
-        "chegando",
-        "acordando",
-        "perguntando",
-        "sabendo",
-        "arrumando",
-        "vista",
-        "ajudando",
-        "desmontada",
-        "sendo",
-        "voltando",
-        "publicada"
-      ]
+      "targets": ["terminada", "chegando", "acordando", "perguntando", "sabendo", "arrumando", "vista", "ajudando", "desmontada", "sendo", "voltando", "publicada"],
+      "neutral": ["fazendo", "empilhados", "convencido", "lida", "espremida", "zumbindo", "anunciando", "dizendo-se", "interrompendo", "disputando", "piscando", "carregando", "montadas"]
     }
   },
   "ascolto": {

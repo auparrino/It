@@ -74,7 +74,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Repaso: las formas del genitivo",
-                "r": "Ya usaste *wegen, trotz* y *während*. Las preposiciones de esta semana piden el mismo caso: **genitivo**. Masculino y neutro llevan *des / eines* y el sustantivo suma **-s** (o **-es** si tiene una sílaba o termina en *-s, -z, -sch*). Femenino y plural, *der*. El adjetivo, casi siempre **-en**; sin artículo, el plural toma **-er**.",
+                "r": "Ya usaste *wegen, trotz* y *während*. Las preposiciones de esta semana piden el mismo caso: **genitivo**. Masculino y neutro llevan *des / eines* y el sustantivo suma **-s** (**-es** si termina en *-s, -ß, -z, -sch*; si tiene una sílaba, muchas veces valen las dos, *des Tages / des Tags*, pero *des Streiks, des Films*). Femenino y plural, *der*. El adjetivo, casi siempre **-en**; sin artículo, el femenino y el plural toman **-er**.",
                 "table": {"head": ["Género", "Con artículo", "Sin artículo"], "rows": [
                     ["masculino", "des starken Wettbewerbs / eines Fehlers", "starken Wettbewerbs"],
                     ["femenino", "der hohen Inflation / einer Krise", "hoher Inflation"],

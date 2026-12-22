@@ -124,6 +124,9 @@ Las que no recordaste vuelven mañana. «Con fichas» sigue al lado, y es el cam
 para la gramática. Después de tres días sin entrar, la pantalla de hoy empieza
 por ahí.
 
+Al leer, una palabra que ya buscaste otro día primero se pregunta («¿te
+acordás?») y con otro toque se ve.
+
 ## El repaso, primero
 
 Si hay fichas vencidas, el botón principal de la pantalla de hoy es el repaso

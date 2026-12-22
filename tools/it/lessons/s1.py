@@ -186,7 +186,7 @@ LESSONS = {
             "rows": [["-ca, -ga (femeninos)", "-che, -ghe (siempre)", "amica → amiche (amigas); riga → righe (renglones)"],
                      ["-co, -go (llanas)", "-chi, -ghi", "banco → banchi (bancos); lago → laghi (lagos)"],
                      ["-co (esdrújulas)", "-ci (salvo carichi, incarichi)", "medico → medici (médicos)"],
-                     ["-go (esdrújulas)", "personas: -gi; cosas: -ghi", "biologo → biologi (biólogos); catalogo → cataloghi (catálogos)"],
+                     ["-go (esdrújulas)", "personas: -gi; cosas: casi siempre -ghi (pero asparago → asparagi)", "biologo → biologi (biólogos); catalogo → cataloghi (catálogos)"],
                      ["-cia, -gia (vocal antes)", "-cie, -gie", "camicia → camicie (camisas); valigia → valigie (valijas)"],
                      ["-cia, -gia (consonante antes, i átona)", "-ce, -ge", "arancia → arance (naranjas); spiaggia → spiagge (playas)"],
                      ["-io (i átona)", "-i", "figlio → figli (hijos)"],
@@ -520,8 +520,8 @@ LESSONS = {
          ["il treno *dalla* stazione", "el tren desde la estación (da: desde)"],
          ["*nella* borsa", "en la cartera (in: en)"],
          ["*sul* tavolo", "sobre la mesa (su: sobre)"]],
-  "tip": "*con* y *per* no se funden en el italiano de hoy: *con il treno*, "
-         "*per la mamma*.",
+  "tip": "*per* no se funde: *per la mamma*. *con* se escribe casi siempre "
+         "separado (*con il treno*), pero *col* y *coi* también son correctos y se oyen.",
   "more": ["Para armarla sin mirar la tabla: elegí el artículo (*lo studio*); "
            "*di* pasa a *de-*, *in* a *ne-*; pegalos y doblá la *l*: *nello "
            "studio*, *della macchina*, *dei miei figli*, *all'amico*. *da* es "
@@ -1316,7 +1316,7 @@ LESSONS = {
          ["Il treno parte *dalla* stazione.", "El tren sale de la estación."],
          ["Abito *nel* centro di Torino.", "Vivo en el centro de Turín."],
          ["Vengo *dall'*aeroporto.", "Vengo del aeropuerto."]],
-  "warn": "*con, per, tra / fra* no se funden: *con il treno*, *per il centro*. "
+  "warn": "*per, tra / fra* no se funden; *con*, casi nunca (*con il treno*; *col* se oye). "
           "Sin artículo la preposición queda sola: *in banca*, pero *nella "
           "banca di via Roma*."},
 
@@ -1328,8 +1328,8 @@ LESSONS = {
                      ["da", "empezó y sigue", "Abito qui da tre anni."],
                      ["tra / fra", "a partir de ahora", "Parto tra tre giorni."],
                      ["fa (va detrás)", "hace, mirando al pasado", "Sono arrivato due anni fa."],
-                     ["entro", "antes de, a más tardar", "Finisco entro venerdì."]]},
-  "q": [{"prompt": "«Termino antes del viernes, a más tardar.»", "stem": "Finisco ___ venerdì.", "answer": "entro", "options": ["entro", "tra", "per"]},
+                     ["entro", "a más tardar", "Finisco entro venerdì."]]},
+  "q": [{"prompt": "«Termino el viernes, a más tardar.»", "stem": "Finisco ___ venerdì.", "answer": "entro", "options": ["entro", "tra", "per"]},
         {"prompt": "«Estudio italiano desde hace dos años (y sigo).»", "stem": "Studio italiano ___ due anni.", "answer": "da", "options": ["da", "fa", "per"]}],
   "ex": [["Resto a Roma *per* una settimana.", "Me quedo en Roma una semana."],
          ["*Da* quanto tempo studi italiano?", "¿Desde hace cuánto estudiás italiano?"],
@@ -1338,7 +1338,7 @@ LESSONS = {
   "warn": "*da quanto tempo* pide una duración (*da due anni*); *da quando*, un "
           "momento (*da marzo*). «Hace dos años» en pasado es *due anni fa*.",
   "tip": "«Hace» tiene dos traducciones: si sigue, *da* (*abito qui da due anni*); "
-         "si ya pasó, *fa*, detrás del número (*due anni fa*). *Entro* = «antes de», con fecha límite."},
+         "si ya pasó, *fa* (*due anni fa*). *Entro venerdì* = el viernes, a más tardar."},
 
  {"h": "Repaso: di + artículo = el partitivo",
   "q": [{"prompt": "Completá", "stem": "Al mercato compro ___ uova.", "answer": "delle", "options": ["delle", "dei", "degli"]},
@@ -1503,7 +1503,7 @@ LESSONS = {
   "ex": [["Marco è partit*o*. / Anna è partit*a*.", "Marco se fue. / Ana se fue."],
          ["Siamo arrivat*i* tardi.", "Llegamos tarde."],
          ["Le ragazze sono uscit*e*.", "Las chicas salieron."]],
-  "warn": "En castellano el participio no cambia nunca. En italiano, con "
+  "warn": "En castellano, con «haber», el participio no cambia nunca. En italiano, con "
           "*essere*, sí: si sos mujer, *sono andata*, no «sono andato».",
   "tip": "Con *piacere, servire, bastare, succedere* el sujeto es la cosa: "
          "concuerda con ella. *Mi è servita la chiave*, *mi sono bastati i "
@@ -1693,7 +1693,8 @@ LESSONS = {
           "accomodi*, *Lo faccia*. En negativo, *non* delante: *Non si "
           "preoccupi!* (¡no se preocupe!).",
   "tip": "*rimanere → rimanga*, *sedersi → si sieda*, *uscire → esca*: si "
-         "sabés el *io* del presente, tenés el formal.",
+         "sabés el *io* del presente, casi siempre tenés el formal. Aparte: *dia, "
+         "stia, sia, abbia, sappia*.",
   "qq": [{"prompt": "Imperativo de Lei", "stem": "___ più piano, per favore! (parlare)", "answer": "Parli", "options": ["Parli", "Parla", "Parlate"]},
          {"prompt": "Imperativo de Lei", "stem": "___ subito! (partire)", "answer": "Parta", "options": ["Parta", "Parti", "Parte"]},
          {"prompt": "Imperativo de Lei", "stem": "___ dentro, signora! (venire)", "answer": "Venga", "options": ["Venga", "Vieni", "Viene"]}]},

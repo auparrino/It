@@ -593,7 +593,7 @@ fp(51, 5, "In manutenzione la ___ delle urgenze è complicata. (gestire)", "gest
 fp(51, 6, "Il primo fattore è la ___: le squadre hanno eliminato i tempi morti. (concentrarsi)", "concentrazione", "*Concentrarsi* → *concentrazione*.")
 cv(51, 1, "La sperimentazione è stata ___ con i sindacati.", "concordata", "*Concordare con* = acordar con.")
 cv(51, 2, "Si è dovuto ___ a un sistema di reperibilità.", "ricorrere", "*Ricorrere a* = recurrir a.")
-cv(51, 3, "Il venerdì Luca ___ le commissioni che prima rimandava.", "sbriga", "*Sbrigare le commissioni* = hacer los trámites, los mandados.")
+cv(51, 3, "Il venerdì Luca ___ le commissioni che prima rimandava.", "sbriga", "*Sbrigare le commissioni* = hacer los mandados, las diligencias (los trámites son *le pratiche*).")
 cv(51, 4, "Anche i clienti si sono dovuti ___.", "ricredere", "*Ricredersi* = cambiar de opinión.")
 cv(51, 5, "Una fabbrica di provincia ___ in discussione questa tendenza.", "rimette", "*Rimettere in discussione* = volver a cuestionar.")
 ce(51, 6, "Nessuno si era mai preso la ___ di misurare i tempi morti.", ["briga", "brigata", "noia"], "briga",

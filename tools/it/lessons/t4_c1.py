@@ -25,8 +25,8 @@ _H = ["Forma", "Ejemplo", "Registro"]
 EXTRA_BLOCKS = {
     42: [
         {"h": "Latinismos del registro formal",
-         "r": "El italiano formal usa latinismos **invariables** que el castellano casi no usa: *una tantum*, "
-              "*ad hoc*, *pro capite*, *in extremis*.",
+         "r": "El italiano formal usa latinismos **invariables**. Algunos los conocés del castellano (*ad hoc*, "
+              "*in extremis*, *a priori*); otros no: *una tantum*, *pro capite*.",
          "table": {"head": ["Latinismo", "Castellano", "Ejemplo"],
                    "rows": [["una tantum", "por única vez", "un contributo una tantum"],
                             ["ad hoc", "hecho para eso", "una commissione ad hoc"],

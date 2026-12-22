@@ -116,20 +116,8 @@
     ],
     "hunt": {
       "label": "Toque nos modalizadores: advérbios, verbos e expressões que matizam a certeza, a probabilidade ou a obrigação",
-      "targets": [
-        "supostamente",
-        "convém",
-        "talvez",
-        "inegável",
-        "evidentemente",
-        "provavelmente",
-        "certamente",
-        "dificilmente",
-        "poderia",
-        "deveríamos",
-        "parece-me",
-        "possível"
-      ]
+      "targets": ["supostamente", "convém", "talvez", "inegável", "evidentemente", "provavelmente", "certamente", "dificilmente", "poderia", "deveríamos", "parece-me", "possível", "poderiam", "deveria"],
+      "neutral": ["pode", "parece", "sugerem", "tende", "seria", "dúvida"]
     }
   },
   "ascolto": {

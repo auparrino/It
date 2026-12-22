@@ -188,8 +188,8 @@ LESSONS = {
                      ["essere seduto a + infinitivo", "estar sentado haciendo algo", "Erano seduti a giocare a carte."],
                      ["eccolo / eccola che + presente", "ahí está, haciendo algo", "Eccolo che arriva."]]},
   "warn": "El castellano pone gerundio («se pasó el día leyendo»); el "
-          "italiano, *a* + infinitivo: *ha passato la giornata a leggere*, "
-          "no «leggendo».",
+          "italiano prefiere *a* + infinitivo: *ha passato la giornata a leggere* "
+          "(con *passare* también vale *leggendo*).",
   "qq": [{"prompt": "Traducí: «Se pasa el día mirando la tele.»", "answer": "Passa la giornata a guardare la tv.", "options": ["Passa la giornata a guardare la tv.", "Passa la giornata guardare la tv.", "Passa la giornata di guardare la tv."]},
          {"prompt": "¿Qué significa «Eccola che arriva»?", "answer": "Ahí viene.", "options": ["Ahí viene.", "Ya llegó.", "Va a llegar."]}]},
 ]},
@@ -246,9 +246,9 @@ LESSONS = {
                      ["pedir o decir a otro", "chiedere di (pedir), dire di (decir que), ordinare di, pregare di (rogar), proibire di (prohibir)", "Gli ho detto di venire."],
                      ["sentimientos", "vergognarsi di (darle vergüenza), stufarsi di (hartarse), sforzarsi di (esforzarse)", "Mi sono stufato di aspettare."],
                      ["expresiones", "avere bisogno di, avere voglia di, avere paura di, essere contento di", "Ho paura di sbagliare."]]},
-  "warn": "Donde el castellano no pone nada, el italiano pone *di*: «decidí "
-          "irme» → *ho deciso di partire*; «espero verte» → *spero di "
-          "vederti*. Pero no con los modales: *voglio partire*.",
+  "warn": "Donde el castellano no pone nada, suele ir *di*: *ho deciso di "
+          "partire*, *spero di vederti*. Pero no con los modales (*voglio partire*) ni con "
+          "*riuscire* y *provare*: piden *a*.",
   "more": ["«Pedirle a alguien que haga» no lleva *che*: persona con *a* "
            "(indirecto) + *di* + infinitivo: *le ho chiesto di rimanere*, "
            "*gli ho detto di venire*. Con *convincere*, *costringere*, "
@@ -887,8 +887,8 @@ LESSONS = {
          "hace el italiano en el habla, la literatura y el periodismo.",
 "blocks": [
  {"h": "Dislocación a la izquierda",
-  "r": "El objeto va **al principio** y se retoma con un pronombre. Es la "
-       "estructura más frecuente del italiano hablado.",
+  "r": "El objeto va **al principio** y se retoma con un pronombre. Es "
+       "muy frecuente en el italiano hablado.",
   "ex": [["*Il pane lo* compro io.", "El pan lo compro yo."],
          ["*A Marco* non *gli* ho detto niente.", "A Marco no le dije nada."],
          ["*Di soldi* non *ne* ho.", "Plata no tengo."],
@@ -1068,7 +1068,7 @@ LESSONS = {
   "ex": [["*Qualora ci fossero* problemi, avvisateci.", "En caso de que hubiera problemas, avísennos."],
          ["È uscito *senza che* nessuno lo *vedesse*.", "Salió sin que nadie lo viera."]],
   "table": {"head": ["Conector nuevo", "Significa", "Ejemplo"],
-            "rows": [["qualora, nel caso in cui", "en caso de que", "Qualora piovesse, restiamo."],
+            "rows": [["qualora, nel caso in cui", "en caso de que", "Qualora piovesse, resteremmo a casa."],
                      ["a condizione che", "con la condición de que", "Vengo a condizione che tu venga."],
                      ["senza che", "sin que", "È uscito senza che lo vedessi."],
                      ["mettiamo che, supponiamo che", "supongamos que", "Mettiamo che tu vinca."]]},
@@ -1408,7 +1408,7 @@ LESSONS = {
   "r": "Causativo: *fare* + infinitivo. Pasivas: *essere*, *venire* o *andare* + participio, o *si* + verbo.",
   "ex": [["*Ho fatto riparare* il tetto dal muratore.", "Mandé a arreglar el techo al albañil."],
          ["Il lavoro *è stato consegnato* ieri.", "El trabajo fue entregado ayer."],
-         ["Il modulo *va compilato* entro venerdì.", "El formulario debe completarse antes del viernes."],
+         ["Il modulo *va compilato* entro venerdì.", "El formulario debe completarse el viernes, a más tardar."],
          ["*Si vendono* case in centro.", "Se venden casas en el centro."]],
   "table": {"head": ["Forma", "Valor", "Ejemplo"],
             "rows": [["fare + infinito", "hacer hacer, mandar a hacer", "Ho fatto riparare l'auto."],

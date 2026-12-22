@@ -69,7 +69,7 @@ WEEK = {
                     ["*Es lässt sich feststellen*, dass die Kosten gesunken sind.", "Se puede constatar que los costos bajaron."],
                 ],
                 "warn": "*Der Text handelt sich um …* está mal. O *Der Text **handelt von** …* (trata de, cuenta), o *Bei dem Text **handelt es sich um** einen Essay* (el texto es un ensayo). En *sich handeln um*, el sujeto es siempre *es*.",
-                "tip": "*Es geht um …* es la versión neutra y oral de *es handelt sich um*: en un trabajo escrito, preferí la segunda.",
+                "tip": "No las confundas: *In dem Text geht es um …* dice el **tema** (el texto trata de…); *Bei dem Text handelt es sich um …* dice **qué es** (el texto es un ensayo, una carta…). Las dos sirven en un trabajo escrito.",
                 "q": [
                     q("Completá: *Bei dem Artikel handelt ___ sich um eine Glosse.*", "es", ["es", "er", "man"]),
                     q("¿Cuál es correcta?", "Der Roman handelt von einer Familie in Wien.", ["Der Roman handelt von einer Familie in Wien.", "Der Roman handelt sich um eine Familie in Wien.", "Der Roman handelt es um eine Familie in Wien."]),
@@ -89,7 +89,7 @@ WEEK = {
                 "warn": "*Es sei* no es «es sea» ni un subjuntivo de duda: es una orden suave, impersonal, típica del registro escrito. En el habla nadie dice *Man beachte*.",
                 "q": [
                     q("Completá: *Es ___ darauf hingewiesen, dass …*", "sei", ["sei", "wäre", "würde"]),
-                    q("¿Qué significa *Man beachte die Tabelle 3*?", "Obsérvese la tabla 3.", ["Obsérvese la tabla 3.", "Se respetó la tabla 3.", "Uno debería haber mirado la tabla 3."]),
+                    q("¿Qué significa *Man beachte Tabelle 3*?", "Obsérvese la tabla 3.", ["Obsérvese la tabla 3.", "Se respetó la tabla 3.", "Uno debería haber mirado la tabla 3."]),
                 ],
             },
             {

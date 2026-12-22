@@ -304,7 +304,7 @@
         "Laura ha pianto mentre la leggeva. Sapeva che i nonni si erano sposati nel 1963, " +
         "ma non immaginava che fosse stato così difficile.",
       gloss: { riordinava: "ordenaba", soffitta: "altillo", temevo: "temía", proibito: "prohibido",
-               prometto: "prometo", sposerò: "me casaré con", entro: "dentro de", pianto: "llorado",
+               prometto: "prometo", sposerò: "me casaré con", entro: "en el plazo de (entro un anno = antes de que pase un año; «dentro de un año» es tra un anno)", pianto: "llorado",
                immaginava: "imaginaba" },
       questions: [
         ["Dove ha trovato la lettera Laura?", ["in soffitta", "in un libro", "nella posta", "in cucina"], "in soffitta"],
@@ -460,7 +460,7 @@
         "La sera cucina qualcosa di semplice, guarda un film o telefona alla madre. " +
         "Dorme poco, perché legge sempre fino a tardi. \"I libri sono la mia vita\", dice Carla.",
       gloss: { qualcosa: "algo (qualcosa di semplice = algo simple)", libreria: "librería", giornale: "diario", clienti: "clientes",
-               mezzogiorno: "mediodía", panino: "sándwich", collega: "compañera de trabajo", ordina: "ordena",
+               mezzogiorno: "mediodía", panino: "sándwich", collega: "compañera de trabajo", ordina: "encarga, pide",
                risponde: "responde", finisce: "termina", cucina: "cocina", semplice: "simple", tardi: "tarde" },
       questions: [
         ["¿Dónde trabaja Carla?", ["en una librería del centro", "en un diario", "en una escuela del barrio, como maestra", "en un bar"], "en una librería del centro"],
@@ -642,7 +642,7 @@
       text:
         "Il sabato vado al mercato di piazza delle Erbe: ci vado da dieci anni. Compro sempre la frutta " +
         "dal signor Bepi. \"Quante mele vuole?\" \"Ne prendo un chilo.\"\n\n" +
-        "Poi passo dal formaggio. \"Il parmigiano? Ne vorrei due etti.\" Al banco del pesce c'è sempre " +
+        "Poi passo al banco dei formaggi. \"Il parmigiano? Ne vorrei due etti.\" Al banco del pesce c'è sempre " +
         "la fila, ma ci resto volentieri perché le persone chiacchierano.\n\n" +
         "A volte ci trovo anche la mia amica Lucia. Parliamo del lavoro e dei figli, e ne ridiamo insieme. " +
         "Quando torno a casa la borsa è pesante: ci sono troppe cose! Ma è il mio momento preferito della settimana.",
@@ -797,7 +797,7 @@
         ["Perché alla fine Paolo è tranquillo?", ["il cliente non è arrabbiato", "ha preso il treno successivo", "il cliente ha annullato tutto", "è arrivato in orario"], "il cliente non è arrabbiato"]
       ],
       vf: [["Paolo ha perso il treno delle sette.", "vero"], ["Il cliente si è arrabbiato.", "falso"], ["Paolo lavora a Roma.", "non si dice"]],
-      hunt: { label: "Tocá los condizionali passati (avrebbe voluto, sarei dovuto…)", targets: ["avrebbe", "sarei", "avrei"] } },
+      hunt: { label: "Tocá los auxiliares del condizionale passato (avrebbe, sarei…)", targets: ["avrebbe", "sarei", "avrei"] } },
 
     { id: "w-33", week: 33, level: "B2", emoji: "🏛️", title: "Se fossi sindaco",
       grammar: "periodo ipotetico",
@@ -899,7 +899,7 @@
         ["Perché Anna chiede di non dire niente dello stipendio?", ["non è ancora sicura di averlo", "vuole farne una sorpresa al marito", "il capo le ha chiesto il segreto", "teme l'invidia dei vecchi colleghi"], "non è ancora sicura di averlo"]
       ],
       vf: [["Anna ha trovato un lavoro a Milano.", "vero"], ["Il narratore è libero il sabato.", "falso"], ["Anna si trasferisce con il fidanzato.", "non si dice"]],
-      hunt: { label: "Tocá los condizionali passati del discurso indirecto", targets: ["sarebbe", "avrebbe", "avrei"] } },
+      hunt: { label: "Tocá los auxiliares del condizionale passato en el discurso indirecto (sarebbe, avrebbe…)", targets: ["sarebbe", "avrebbe", "avrei"] } },
 
     { id: "w-39", week: 39, level: "B2", emoji: "🚢", title: "Il nonno emigrante",
       grammar: "ripasso: passato remoto, periodo ipotetico, congiuntivo",
@@ -981,7 +981,7 @@
         ["Perché Luca finge di non sentire la domanda della moglie?", ["ha smesso di correre", "non ha capito la domanda", "è diventato sordo", "sta ascoltando la musica"], "ha smesso di correre"]
       ],
       vf: [["Luca ha smesso di fumare.", "vero"], ["Luca si è iscritto a un corso di chitarra.", "falso"], ["Luca ha perso cinque chili.", "non si dice"]],
-      hunt: { label: "Tocá las preposiciones que siguen al verbo (di, a)", targets: ["di", "a"], skip: ["a gennaio", "a marzo", "di chitarra"] } },
+      hunt: { label: "Tocá las preposiciones que siguen al verbo (di, a)", targets: ["di", "a"], skip: ["a gennaio", "a marzo", "di chitarra", "di sera", "a casa"] } },
 
     { id: "w-44", week: 44, level: "C1", emoji: "🌉", title: "Tornando a casa",
       grammar: "gerundio e participio",
@@ -1041,7 +1041,7 @@
         ["Perché il narratore non ha mai detto a Gino la verità sui cornetti?", ["per non offenderlo", "perché Gino è di un'altra squadra", "perché non lo sa", "perché non è vero"], "per non offenderlo"]
       ],
       vf: [["Il narratore conosce Gino da vent'anni.", "vero"], ["Il narratore compra i cornetti da Gino.", "falso"], ["Gino tifa per la Juventus.", "vero"]],
-      hunt: { label: "Tocá los pronombres que retoman lo dislocado (lo, la, ne, l')", targets: ["lo", "la", "ne", "l'ho"], skip: ["la juve", "lo scudetto"] } },
+      hunt: { label: "Tocá los pronombres que retoman lo dislocado (lo, la, ne, l')", targets: ["lo", "la", "ne", "l'ho", "gliel'ho"], skip: ["la juve", "lo scudetto"] } },
 
     { id: "w-49", week: 49, level: "C1", emoji: "📢", title: "Avviso ai condomini",
       grammar: "registro alto e coesione",

@@ -873,7 +873,7 @@
     var week = Math.min(state.unlocked || 1, 52), read = state.letture || {};
     return RepasoLeer.pick(Letture.EPISODI.filter(function (ep) {
       return ep.text && readingWeek(ep) <= week && Letture.isOpen(ep, read, state.unlocked);
-    }), RepasoLeer.due(state.cards, openVocab()), glossario, { done: state.repLeer, read: read });
+    }), RepasoLeer.due(state.cards, openVocab()), glossario, { done: state.repLeer, read: read, last: state.repLeerW });
   }
   function readingReviewBtn(rr, cls) {
     return '<button class="' + cls + '" id="repleer" data-rep="' + esc(rr.ep.id) + '">📖 Repasar leyendo: <span lang="' + esc(LG.tts || "") + '">' + esc(rr.ep.title) + "</span></button>";
@@ -944,6 +944,9 @@
         });
         if (ok) fx.right(); else fx.wrong();
         repLeer.done[j] = ok; repLeer.n++; if (ok) repLeer.ok++;
+        // where it was met: next time, another sentence (RepasoLeer.pick)
+        if (!state.repLeerW || typeof state.repLeerW !== "object") state.repLeerW = {};
+        state.repLeerW[t.id] = repLeer.ep.id;
         // choosing among three is easier than writing: «Hard», not «Good»
         state.cards[t.id] = Engine.schedule(state.cards[t.id], ok ? 2 : 0, { id: t.id, state: state, kind: ok ? null : "vocab", hint: ok });
         var rd = state.revDay && state.revDay.d === Engine.dayKey() ? state.revDay : { d: Engine.dayKey(), n: 0 };
@@ -1944,6 +1947,27 @@
         setTimeout(function () { box.classList.remove("on"); }, ok ? 900 : 1800);
       };
     });
+  }
+
+  /* A word looked up on an earlier day: first a second to remember it, then
+     the meaning with another tap.  Seeing word and meaning together is not a
+     retrieval; trying to recall first is (Nation 2014, ch. 7). */
+  function lookUp(txt, word) {
+    var lk = state.looked && typeof state.looked === "object" ? state.looked : (state.looked = {});
+    var today = Math.floor(Date.now() / 864e5), k = String(word || "").toLowerCase();
+    var asked = lookUp.wait === k && $("#glossbox.on");
+    lookUp.wait = "";
+    if (k && lk[k] && lk[k] < today && !asked) {
+      lookUp.wait = k;
+      return showGloss(word + " · ya la buscaste: ¿te acordás? Tocala de nuevo y la ves.");
+    }
+    if (k) {
+      lk[k] = today;
+      var ks = Object.keys(lk);
+      if (ks.length > 1500) ks.sort(function (a, b) { return lk[a] - lk[b]; }).slice(0, 300).forEach(function (x) { delete lk[x]; });
+      persist();
+    }
+    showGloss(txt);
   }
 
   function showGloss(txt) {
@@ -6551,7 +6575,7 @@
     });
     document.querySelectorAll("[data-gl]").forEach(function (b) {
       b.onclick = function () {
-        showGloss(glossIndex[+b.dataset.gl]);
+        lookUp(glossIndex[+b.dataset.gl], Letture.bare(b.textContent));
         speak(Letture.bare(b.textContent), false);
       };
     });

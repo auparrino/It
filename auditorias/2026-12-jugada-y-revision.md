@@ -11,11 +11,19 @@ ejercicio, «muy útil, pero muy extensa», se pueda condensar.
   pasos cada una, fallando una de cada cuatro) y la vuelta de un alumno en la
   semana 7 con unas 300 fichas vencidas y 8 días sin entrar, que es como
   estaban las copias reales de noviembre. No hay copias nuevas.
-- **Italiano**: tres revisores independientes leyeron la teoría, los 52 textos
-  semanales, los 47 dictogloss, los duelos y el examen **de una versión vieja
-  (v1.55)**. Se aplicó solo lo que seguía igual en la v3.33. Lo escrito después
-  en italiano, y todo el portugués, el alemán y el griego, **no** se releyó.
-- **Investigación**: búsquedas y resúmenes, no los textos completos.
+- **Contenido**: nueve lectores independientes, sin ver las conclusiones de
+  los otros, leyeron enteros los bloques nuevos o cambiados del italiano desde
+  la v1.55, todas las lecturas del italiano y del portugués, todas las lecciones
+  del portugués y del alemán, y los ejercicios de las semanas 1 a 30 de
+  portugués y alemán. El italiano viejo ya había tenido tres lectores. El griego
+  se había revisado semana por semana en la v3.33 y **no** se releyó. Tampoco los
+  ejercicios de las semanas 31 a 52 ni, en italiano, los ejercicios sueltos.
+- **Manuales e investigación**: entero, *What do you need to know to learn a
+  foreign language?* de Paul Nation
+  ([PDF, 2014](https://www.wgtn.ac.nz/lals/resources/paul-nations-resources/paul-nations-publications/publications/documents/foreign-language_1125.pdf)),
+  la guía para quien estudia solo; del estudio de PNAS, los resultados; de los
+  demás, el resumen. Los manuales de curso de portugués y alemán ya se habían
+  comparado en octubre (`2026-10-*-revision.md`).
 
 ## Fallas encontradas y corregidas
 
@@ -74,6 +82,52 @@ Tras tres días o más había cinco comienzos en pantalla y «Tenés 344
 atrasadas». Ahora hay uno: el texto corto con tus palabras. Hecho ese repaso,
 la pantalla no pide otro.
 
+### 4. Lo que salió del manual de Nation
+
+La app ya hacía casi todo lo que propone para quien estudia solo: las cuatro
+partes en equilibrio, tarjetas espaciadas, palabra clave, relectura, dictado,
+leer escuchando, escribir sobre lo leído. Faltaban tres cosas:
+
+- **Acordarse antes de buscar.** «Si ya la buscaste antes, dedicá unos segundos
+  a recordarla»: ver palabra y significado juntos no es recordar. Al tocar una
+  palabra que ya buscaste otro día, la app primero te pregunta; otro toque la
+  muestra. (`lookUp`)
+- **Las parecidas, separadas.** Aprender juntas *schenken / schmecken* o
+  *deferir / indeferir* hace que se mezclen. En la misma ronda ya no entran dos
+  palabras nuevas de forma parecida. Había 49 pares en los cuatro idiomas.
+  (`apart`, `docs/js/drills.js`) Las de sentido parecido no se separan: ahí los
+  estudios se contradicen.
+- **Otra oración cada vez.** «Repasar leyendo» prefiere un texto distinto del
+  que ya usaste con esas palabras.
+
+No se tomaron la lectura contra el reloj como hábito ni las charlas grabadas:
+el alumno pidió nada de rapidez y nada de hablar.
+
+## El contenido: qué se corrigió
+
+Los lectores marcaron 272 puntos y casi todos se confirmaron y aplicaron:
+algunos con otro arreglo que el propuesto.
+
+- **Reglas demasiado absolutas**, con un contraejemplo de todos los días: «los
+  *-ieren* son todos regulares» (*verlieren → verloren*), «donde el castellano no
+  pone nada va *di*» (*riesco a*), «los *-anos* van a *-ãos*» (*verão → verões*),
+  «cosas: *-ghi*» (*asparagi*), «de + medio, menos a pé» (*a cavalo*), «el
+  futuro sale de quitar *-ram*» (es *-am*).
+- **Respuestas correctas que se marcaban mal**: *Ich kenne seine Nummer nicht*,
+  *Es freut mich, dass…*, *O ladrão foi detido*, *Espera até ele chegar*.
+- **Huecos sin pista de tiempo**: «Eu ___ (comer) açaí todo dia» admitía *como* y
+  *comia*. Una veintena en portugués y el discurso indirecto en alemán.
+- **Cazas de formas** que no contaban formas que sí estaban en el texto (unas
+  60). En las muy largas, lo agregado vale si se toca y no se exige.
+- **Datos**: en 1808 llegó a Río el príncipe regente, no el rey; el banco Médici
+  tuvo sucursales después de 1430; las italianas ya habían votado en marzo de
+  1946; Zimbabue no es lusófono; el seguro de accidentes de Bismarck lo pagaban
+  los patrones; antes de Lutero ya había Biblias en alemán.
+- **Falsos amigos en los glosarios**: *entro un anno* no es «dentro de un año»;
+  *anagrafe* no es el registro civil; *estranha* no es «extraña».
+
+Los textos cambiados suenan con la voz del teléfono hasta volver a grabarlos.
+
 ## Lo que la investigación no respalda, o que ya se descartó
 
 - Leer y escuchar a la vez no mostró una ventaja clara sobre solo leer para
@@ -86,8 +140,8 @@ la pantalla no pide otro.
 
 1. **Una historia por entregas** (C3 de la auditoría anterior): un episodio por
    día que corta en un punto de intriga. Es lo que más promete y es contenido.
-2. **Portugués, alemán y griego**: la misma lectura independiente que se hizo
-   acá con el italiano.
+2. **Los ejercicios de las semanas 31 a 52** de portugués y alemán, y los
+   sueltos del italiano, con la misma lectura.
 3. **Repasar leyendo con gramática**: hoy lleva palabras, no reglas.
 4. **Medir**: una copia nueva de cada idioma dice si esto cambió los días de
    estudio y los repasos hechos. Sin eso, el efecto es una apuesta razonada.

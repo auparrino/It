@@ -272,8 +272,8 @@ WEEK = {
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error
         fx(0, "Berlin ist größer wie Köln.", "wie", "als", "comparación", "Para una diferencia (*größer*) va *als*: *größer als*. *wie* es para la igualdad: *so groß wie*. Pensalo así: «más… que» → *als*; «tan… como» → *wie*."),
-        fx(0, "Heute ist es mehr kalt als gestern.", "mehr kalt", "kälter", "calco", "Calco de «más frío»: en alemán el comparativo se arma con *-er* en el adjetivo, nunca con *mehr*. Y los cortos con *a, o, u* suman diéresis: *kalt → kälter*."),
-        fx(1, "Im Sommer ist es am wärmste.", "wärmste", "wärmsten", "terminación", "Con *am* el superlativo termina siempre en *-sten*: *am wärmsten*. *der wärmste* aparece solo delante de un sustantivo: *der wärmste Monat*."),
+        fx(0, "Heute ist es mehr kalt als gestern.", "mehr kalt", "kälter", "calco", "Calco de «más frío»: en alemán el comparativo se arma con *-er* en el adjetivo, nunca con *mehr*. Y muchos cortos con *a, o, u* suman diéresis (no todos: *klar → klarer*, *voll → voller*): *kalt → kälter*."),
+        fx(1, "Im Sommer ist es am wärmste.", "wärmste", "wärmsten", "terminación", "Con *am* el superlativo termina siempre en *-sten*: *am wärmsten*. *der wärmste* va con un sustantivo, dicho o sobreentendido: *der wärmste Monat*."),
         # dictado
         di(0, "Im Winter ist es kälter als im Herbst.", note="*kälter* (con *ä*) y *als*. Con las estaciones va *im*: *im Winter, im Herbst*."),
         di(1, "Der Juli ist der wärmste Monat.", note="Delante del sustantivo el superlativo se declina como cualquier adjetivo: *der wärmste Monat* (*-e* después de *der*). Sin sustantivo sería *am wärmsten*."),

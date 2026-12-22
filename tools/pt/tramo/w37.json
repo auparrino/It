@@ -46,7 +46,7 @@
     ],
     "hunt": {
       "label": "Toque nas formas dos verbos irregulares e seus derivados (propor, prever, manter, deter, obter, intervir) e dos verbos em -ear/-iar",
-      "targets": ["propôs", "preveem", "manteve", "detém", "obtiveram", "receiam", "propõe", "intervenha", "medeia", "rastreia", "mantido", "prevê"]
+      "targets": ["propôs", "preveem", "manteve", "detém", "obtiveram", "receiam", "propõe", "intervenha", "medeia", "rastreia", "mantido", "prevê", "prever"]
     }
   },
   "ascolto": {

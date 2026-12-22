@@ -512,7 +512,7 @@ LESSONS = {
          ["Non è *ancora* arrivato.", "Todavía no llegó."],
          ["Non mi piace *neanche* un po'.", "No me gusta ni un poco."],
          ["*Non* ho *che* dieci euro.", "Solo tengo diez euros."]],
-  "warn": "*Non ho che dieci euro* = «solo tengo diez euros», no «no tengo diez euros». Y *non devi* prohíbe; «no hace falta» es *non c'è bisogno che…*.",
+  "warn": "*Non ho che dieci euro* = «solo tengo diez euros». *Non devi* prohíbe o es «no hace falta» (*non devi pagare, offro io*); más claro: *non c'è bisogno*.",
   "more": ["Para responder corto: *niente* (nada), *mai!* (¡nunca!), *per "
            "niente!* / *nient'affatto!* (¡para nada!), *assolutamente no!* "
            "(¡de ninguna manera!). «Creo que no», «espero que no»: *credo di "
@@ -1045,7 +1045,7 @@ LESSONS = {
          ["*Continua a* piovere.", "Sigue lloviendo."],
          ["*Spero di* vederti presto.", "Espero verte pronto."],
          ["*Voglio* partire domani.", "Quiero irme mañana."]],
-  "warn": "Donde el castellano no pone nada, va *di*: «decidí irme» → *ho deciso di partire*. Y «sigue lloviendo» es *continua a piovere*, no gerundio.",
+  "warn": "Donde el castellano no pone nada, suele ir *di* (*ho deciso di partire*); *riuscire* y *provare* piden *a* (*riesco a dormire*). «Sigue lloviendo» es *continua a piovere*, no gerundio.",
   "tip": "*a* delante de vocal suele volverse *ad*: *riesco ad aprire*. La lista larga (*convincere a*, *pregare di*) llega en la semana 42.",
   "q": [{"prompt": "«Dejé de fumar.»", "stem": "Ho smesso ___ fumare.", "answer": "di", "options": ["di", "a", "—"]},
         {"prompt": "«No logro entender.»", "stem": "Non riesco ___ capire.", "answer": "a", "options": ["a", "di", "—"]}]},
@@ -1328,7 +1328,7 @@ LESSONS = {
          ["È possibile che *piova*.", "Puede que llueva."]]},
 
  {"h": "«Creo que es»: congiuntivo",
-  "q": [{"prompt": "¿Cuál está bien? «Creo que tiene razón.»", "answer": "Credo che abbia ragione.", "options": ["Credo che abbia ragione.", "Credo che ha ragione.", "Credo che avrà ragione."]}, {"prompt": "Elegí la que va", "stem": "Penso che ___ una buona idea.", "answer": "sia", "options": ["sia", "è", "sarà"]}, {"prompt": "Elegí la que va", "stem": "Mi sembra che Marco ___ stanco.", "answer": "sia", "options": ["sia", "è", "sta"]}],
+  "q": [{"prompt": "¿Cuál está bien? «Creo que tiene razón.»", "answer": "Credo che abbia ragione.", "options": ["Credo che abbia ragione.", "Credo che ha ragione.", "Credo che avrà ragione."]}, {"prompt": "Elegí la que va", "stem": "Penso che ___ una buona idea.", "answer": "sia", "options": ["sia", "è", "siano"]}, {"prompt": "Elegí la que va", "stem": "Mi sembra che Marco ___ stanco.", "answer": "sia", "options": ["sia", "è", "sta"]}],
   "r": "*credere*, *pensare*, *sembrare* piden **congiuntivo**, aunque en "
        "castellano vayan con indicativo: *Credo che sia tardi*.",
   "ex": [["Credo che *abbia* ragione.", "Creo que tiene razón."],
@@ -1366,7 +1366,7 @@ LESSONS = {
            "*è chiaro che*, *dico che*, *sono sicuro che*."]},
 
  {"h": "Mismo sujeto: infinitivo",
-  "q": [{"prompt": "¿Cuál está bien? «Creo que tengo razón.»", "answer": "Credo di avere ragione.", "options": ["Credo di avere ragione.", "Credo che io abbia ragione.", "Credo avere ragione."]}, {"prompt": "¿Cuál está bien? «Quiero irme mañana.»", "answer": "Voglio partire domani.", "options": ["Voglio partire domani.", "Voglio di partire domani.", "Voglio che parta domani."]}, {"prompt": "Elegí la que va", "stem": "Spero ___ in tempo.", "answer": "di arrivare", "options": ["di arrivare", "che arrivi", "arrivare"]}],
+  "q": [{"prompt": "¿Cuál está bien? «Creo que tengo razón.»", "answer": "Credo di avere ragione.", "options": ["Credo di avere ragione.", "Credo che io abbia ragione.", "Credo avere ragione."]}, {"prompt": "¿Cuál está bien? «Quiero irme mañana.»", "answer": "Voglio partire domani.", "options": ["Voglio partire domani.", "Voglio di partire domani.", "Voglio che parta domani."]}, {"prompt": "«Espero llegar a tiempo.» (yo)", "stem": "Spero ___ in tempo.", "answer": "di arrivare", "options": ["di arrivare", "che arrivi", "arrivare"]}],
   "r": "Si el sujeto es **el mismo**, nada de *che*: *di* + infinitivo. "
        "Castellano: «creo que tengo»; italiano: *credo di avere*.",
   "ex": [["Credo *di avere* ragione.", "Creo que tengo razón. (mismo sujeto)"],
@@ -1565,7 +1565,7 @@ LESSONS = {
   "r": "Italia tiene **tres grandes zonas** de habla: norte, centro y sur. El "
        "italiano es el mismo; cambian el acento y algunos usos.",
   "table": {"head": ["Zona", "Qué se oye", "Ejemplo"],
-            "rows": [["Norte (Milano, Torino, Venezia)", "e y o cerradas; s sonora; passato prossimo siempre", "Ieri sono andato: nunca «andai»"],
+            "rows": [["Norte (Milano, Torino, Venezia)", "e y o abiertas o cerradas distinto que en el estándar; s sonora entre vocales (casa); passato prossimo casi siempre", "Ieri sono andato: nunca «andai»"],
                      ["Centro (Firenze, Roma)", "la c aspirada en Toscana; si por noi", "la hasa; noi si va"],
                      ["Sur (Napoli, Bari, Palermo)", "stare por essere; tenere por avere; passato remoto hablado", "sto stanco; tengo fame; ieri andai"]]},
   "ex": [["*Ho* fame.", "Tengo hambre. En el sur se oye «tengo fame»."],

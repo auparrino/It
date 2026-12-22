@@ -47,7 +47,8 @@
     ],
     "hunt": {
       "label": "Toque nos verbos que introduzem o discurso indireto",
-      "targets": ["contou", "explicou", "perguntei", "respondeu", "afirmou", "acrescentou", "lembrou", "perguntamos"]
+      "targets": ["contou", "explicou", "perguntei", "respondeu", "afirmou", "acrescentou", "lembrou", "perguntamos", "disse"],
+      "skip": ["disse sem"]
     }
   },
   "ascolto": {

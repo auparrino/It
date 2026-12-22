@@ -112,7 +112,7 @@ fx(W, "Como vocês prefiram, a gente marca.", "prefiram", "preferirem", "futuro_
    "«Como prefieran» se dice *como vocês preferirem*: con *como* y algo por decidir va el futuro "
    "do subjuntivo (regular: infinitivo + -em). *Prefiram* es el calco del presente de subjuntivo.",
    part=2)
-cl(W, "Quem ___ (ter) dúvidas pode me mandar uma mensagem.", "tiver",
+cl(W, "A aula é amanhã. Quem ___ (ter) dúvidas depois da aula pode me mandar uma mensagem.", "tiver",
    "Indefinido con mirada al futuro: *quem tiver* (el que tenga). *ter → tiveram → tiver*. "
    "No «quem tenha», que es el calco de «quien tenga».",
    part=2)

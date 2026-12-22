@@ -141,7 +141,7 @@ WEEK = {
                     ["Das war ein schöner Abend, *gell*?", "Fue una linda noche, ¿no?"],
                     ["Berlinés: *Ick hab keene Zeit.* → Ich habe keine Zeit.", "No tengo tiempo."],
                 ],
-                "warn": "*Moin* no viene de *Morgen*: en el norte se dice a **cualquier hora**, también a la noche. Y *Grüß Gott* no tiene nada de religioso en el uso diario: es el «buen día» del sur.",
+                "warn": "*Moin* no quiere decir «buenos días» (el origen se discute: quizás el bajo alemán *moi*, «lindo», quizás *Morgen*): en el norte se dice a **cualquier hora**, también a la noche. Y *Grüß Gott* no tiene nada de religioso en el uso diario: es el «buen día» del sur.",
                 "tip": "En Berlín *ick* = *ich*, *wat* = *was*, *dit / det* = *das*, *keene* = *keine*. En el Ruhr: *wat* y *dat*. Al norte, el bajo alemán (*Plattdeutsch*) es casi otra lengua.",
                 "q": [
                     q("Son las 20 h en Hamburgo y te dicen *Moin!*. ¿Está bien?", "Sí, *Moin* sirve a cualquier hora.", ["Sí, *Moin* sirve a cualquier hora.", "No, *Moin* es solo a la mañana.", "No, *Moin* es una despedida."]),
@@ -193,7 +193,7 @@ WEEK = {
                 "tip": "Un amigo verdadero que el inglés no tiene: *die Billion* = **billón** (un millón de millones), igual que en castellano. *die Milliarde* = mil millones.",
                 "q": [
                     q("*die Firma* es…", "la empresa", ["la empresa", "la firma (en un documento)", "la marca"]),
-                    q("*Ich gehe ins Gymnasium* lo dice…", "un alumno de secundaria", ["un alumno de secundaria", "alguien que va a entrenar", "un profesor de gimnasia"]),
+                    q("*Ich gehe aufs Gymnasium* lo dice…", "un alumno de secundaria", ["un alumno de secundaria", "alguien que va a entrenar", "un profesor de gimnasia"]),
                 ],
             },
         ],

@@ -142,7 +142,7 @@
         ["¿Qué hacen de tarde?", ["estudian juntas", "van a la playa", "duermen", "trabajan en la escuela"], "estudian juntas"]
       ],
       vf: [["A Bia trabalha em casa.", "falso"], ["A Sofía estuda português.", "verdadeiro"], ["A escola da Bia é grande.", "não se diz"]],
-      hunt: { label: "Tocá los verbos regulares en presente", targets: ["trabalha", "desenha", "acorda", "abre", "olha", "bebe", "começa", "ensina", "almoça", "volta", "estuda", "fala", "escreve", "cozinham", "comem", "conversam", "moram"] } },
+      hunt: { label: "Tocá los verbos regulares en presente", targets: ["trabalha", "desenha", "acorda", "abre", "olha", "bebe", "começa", "ensina", "almoça", "volta", "estuda", "fala", "escreve", "cozinham", "comem", "conversam", "moram", "estudam"] } },
 
     { id: "w-06", week: 6, n: 6, level: "A1", emoji: "🏄", title: "Sábado no Arpoador",
       grammar: "presente dos verbos irregulares",
@@ -163,7 +163,7 @@
         ["¿Qué hace la gente cuando se pone el sol?", ["aplaude", "canta", "se va a casa", "se mete al mar"], "aplaude"]
       ],
       vf: [["A Sofía sabe surfar.", "falso"], ["O João vai ao Arpoador de bicicleta.", "verdadeiro"], ["A Bia surfa também.", "não se diz"]],
-      hunt: { label: "Tocá los verbos irregulares (sai, vai, põe, diz…)", targets: ["sai", "vai", "põe", "diz", "sabe", "quer", "vem", "traz", "fazem", "veem", "pede", "pode", "posso"] } },
+      hunt: { label: "Tocá los verbos irregulares (sai, vai, põe, diz…)", targets: ["sai", "vai", "põe", "diz", "sabe", "quer", "vem", "traz", "fazem", "veem", "pede", "pode", "posso", "é"] } },
 
     { id: "w-07", week: 7, n: 7, level: "A1", emoji: "📅", title: "A agenda de janeiro",
       grammar: "números, horas e datas",
@@ -186,7 +186,7 @@
         ["¿Por qué el 20 de enero es feriado en Río?", ["es el día del santo patrono", "es el cumpleaños de la ciudad", "es carnaval", "es fin de año"], "es el día del santo patrono"]
       ],
       vf: [["A reunião é às nove e meia.", "verdadeiro"], ["O aniversário da Bia é na sexta-feira.", "falso"], ["O show na Lapa é de samba.", "não se diz"]],
-      hunt: { label: "Tocá los números escritos en letras", targets: ["quinze", "nove", "duas", "oitenta", "trinta", "um", "dois", "meia", "quatro", "sete", "vinte", "cento", "dez"] } },
+      hunt: { label: "Tocá los números escritos en letras", targets: ["quinze", "nove", "duas", "oitenta", "trinta", "um", "dois", "meia", "quatro", "sete", "vinte", "cento", "dez"], skip: ["um bolo", "um show"] } },
 
     { id: "w-08", week: 8, n: 8, level: "A1", emoji: "💬", title: "Mensagens de sexta-feira",
       grammar: "perguntas, ir + infinitivo e estar + gerúndio",
@@ -329,7 +329,7 @@
     { id: "w-14", week: 14, n: 14, level: "A2", emoji: "🍲", title: "Feijoada de sábado",
       grammar: "gostar de e verbos com preposição",
       text:
-        "No Rio, a feijoada é um ritual de quarta-feira e de sábado. O seu Manuel faz uma no boteco " +
+        "No Rio, a feijoada é um ritual de sexta-feira e de sábado. O seu Manuel faz uma no boteco " +
         "todo sábado, e a Sofía adora. Ela gosta do feijão preto, gosta da couve e da farofa, " +
         "mas não gosta muito do torresmo. A Bia gosta de tudo e sempre pede uma caipirinha.\n\n" +
         "O seu Manuel lembra de Portugal: \"Lá a gente come cozido à portuguesa, que também leva " +
@@ -388,7 +388,7 @@
         ["¿Dónde está la torta?", ["en la heladera", "en la feria", "en la casa de João", "no hay torta"], "en la heladera"]
       ],
       vf: [["A Sofía comprou uma bolsa de couro.", "verdadeiro"], ["A Sofía esqueceu o bolo na feira.", "falso"], ["A bolsa custou cem reais.", "não se diz"]],
-      hunt: { label: "Tocá los pronombres objeto (y el verbo al que van pegados)", targets: ["comprou-a", "mostrou-lhe", "me", "buscá-lo"] } },
+      hunt: { label: "Tocá los pronombres objeto (y el verbo al que van pegados)", targets: ["comprou-a", "mostrou-lhe", "me", "buscá-lo", "o"], skip: ["o joão", "o cartão", "o pacote", "o bolo"], neutral: ["ele"] } },
 
     { id: "w-17", week: 17, n: 17, level: "B1", emoji: "🎆", title: "Réveillon em Copacabana",
       grammar: "futuro do presente",
@@ -476,7 +476,7 @@
         ["¿Quién la esperaba en la puerta?", ["Bia, con una pizza y un vino", "João", "doña Lúcia, con un bizcochuelo", "nadie"], "Bia, con una pizza y un vino"]
       ],
       vf: [["Havia uma mesa livre no café.", "falso"], ["A Bia levou uma pizza.", "verdadeiro"], ["O João estava no trabalho.", "não se diz"]],
-      hunt: { label: "Tocá los indefinidos y las palabras negativas", targets: ["nada", "nem", "ninguém", "nenhuma", "nenhum", "alguém", "tudo", "todo"] } },
+      hunt: { label: "Tocá los indefinidos y las palabras negativas", targets: ["nada", "nem", "ninguém", "nenhuma", "nenhum", "alguém", "tudo", "todo", "não"], neutral: ["sem"] } },
 
     { id: "w-21", week: 21, n: 21, level: "B1", emoji: "✉️", title: "Carta para a mãe",
       grammar: "pretérito perfeito composto e mais-que-perfeito composto",
@@ -566,7 +566,7 @@
         ["¿Adónde va el dinero del guía?", ["queda en la comunidad", "a la ciudad", "a João", "a una empresa de turismo"], "queda en la comunidad"]
       ],
       vf: [["A trilha começa no Vidigal.", "verdadeiro"], ["A subida é fácil e plana.", "falso"], ["O guia se chama Marcos.", "não se diz"]],
-      hunt: { label: "Tocá las conjunciones que piden subjuntivo (desde que, antes que, caso…)", targets: ["desde", "antes", "caso", "embora", "sem"] } },
+      hunt: { label: "Tocá las conjunciones que piden subjuntivo (desde que, antes que, caso…)", targets: ["desde", "antes", "caso", "embora", "sem", "para"], skip: ["para outro"], neutral: ["que"] } },
 
     { id: "w-25", week: 25, n: 25, level: "B1", emoji: "🎶", title: "A garota de Ipanema",
       grammar: "pronomes relativos",
@@ -587,7 +587,7 @@
         ["¿Qué pidió Sofía en el bar?", ["un chopp", "una caipirinha", "un café", "agua de coco"], "un chopp"]
       ],
       vf: [["A melodia é de Tom Jobim.", "verdadeiro"], ["A canção é de 1972.", "falso"], ["A Sofía foi ao bar com o João.", "não se diz"]],
-      hunt: { label: "Tocá los pronombres relativos", targets: ["onde", "cuja", "quem", "qual"] } },
+      hunt: { label: "Tocá los pronombres relativos", targets: ["onde", "cuja", "quem", "qual", "que"], skip: ["que coisa"] } },
 
     { id: "w-26", week: 26, n: 26, level: "B1", emoji: "🌅", title: "Seis meses de Rio",
       grammar: "revisão B1",
@@ -831,7 +831,7 @@
         ["O que a Sofía fez na semana passada?", ["assistiu a uma palestra sobre o livro", "leu o livro inteiro numa tradução para o espanhol", "conheceu Chico Buarque", "escreveu sobre a Argentina"], "assistiu a uma palestra sobre o livro"]
       ],
       vf: [["Sérgio Buarque é o pai de Chico Buarque.", "verdadeiro"], ["Para o autor, cordial quer dizer bondoso.", "falso"], ["A palestra foi muito longa.", "não se diz"]],
-      hunt: { label: "Toque nos verbos cuja regência é diferente do espanhol (assistir a, namorar…)", targets: ["referiu-se", "aludia", "prefere", "obedecer", "assistiu", "namorou", "lembrou-se"] } },
+      hunt: { label: "Toque nos verbos cuja regência estudamos nesta semana (assistir a, obedecer a, namorar…)", targets: ["referiu-se", "aludia", "prefere", "obedecer", "assistiu", "namorou", "lembrou-se", "resiste"] } },
 
     { id: "w-36", week: 36, n: 36, level: "B2", emoji: "🎨", title: "Uma noite na Lapa",
       grammar: "crase",
@@ -933,7 +933,7 @@
         ["Quem acabou governando?", ["José Sarney", "Tancredo Neves", "Leonel Brizola", "Ulysses Guimarães"], "José Sarney"]
       ],
       vf: [["Tancredo Neves morreu antes de assumir.", "verdadeiro"], ["A emenda foi aprovada em 1984.", "falso"], ["A Dona Lúcia foi à Candelária com o marido.", "não se diz"]],
-      hunt: { label: "Toque nas formas do B2: futuro do subjuntivo, infinitivo pessoal e tempos compostos", targets: ["tivesse", "teria", "forem", "votarem"] } },
+      hunt: { label: "Toque nas formas do B2: futuro do subjuntivo, infinitivo pessoal e tempos compostos", targets: ["tivesse", "teria", "forem", "votarem"], neutral: ["sido", "aprovada", "votado"] } },
 
     // ------------------------------------------------ Estação 4 (B2 → C1)
     { id: "w-40", week: 40, n: 40, level: "B2", emoji: "📜", title: "A Constituição Cidadã",
@@ -961,7 +961,7 @@
         ["O que se critica no texto?", ["a extensão", "que é muito curto", "que não tem direitos sociais", "que é de 1964"], "a extensão"]
       ],
       vf: [["O voto é facultativo aos 16 e 17 anos.", "verdadeiro"], ["A Constituição tem menos de cem artigos.", "falso"], ["Os alunos da Bia leram a Constituição inteira.", "não se diz"]],
-      hunt: { label: "Toque nas nominalizações (substantivos em -ção, -mento, -são…)", targets: ["encerramento", "ocasião", "inovações", "ampliação", "criação", "definição", "reconhecimento", "extensão", "aplicação", "aprovação", "distinção"] } },
+      hunt: { label: "Toque nas nominalizações (substantivos em -ção, -mento, -são…)", targets: ["encerramento", "inovações", "ampliação", "criação", "definição", "reconhecimento", "extensão", "aplicação", "aprovação", "distinção", "constituição"], neutral: ["ocasião"] } },
 
     { id: "w-41", week: 41, n: 41, level: "C1", emoji: "⭐", title: "Clarice no Leme",
       grammar: "pretérito mais-que-perfeito simples e narrativa",
@@ -1011,7 +1011,7 @@
         ["O que a Sofía fez ao chegar em casa?", ["pôs o disco e fechou os olhos", "ligou para a dona Lúcia", "foi ao Beco das Garrafas ouvir música", "tocou violão"], "pôs o disco e fechou os olhos"]
       ],
       vf: [["Elizeth Cardoso gravou a canção com João Gilberto ao violão.", "verdadeiro"], ["O disco Getz/Gilberto foi gravado no Rio.", "falso"], ["A Dona Lúcia conheceu João Gilberto.", "não se diz"]],
-      hunt: { label: "Toque nas formas das orações reduzidas (gerúndio, particípio, ao + infinitivo)", targets: ["lançada", "composta", "ouvindo", "cantando", "falando", "passados", "passar", "chegando", "fechados"] } },
+      hunt: { label: "Toque nas formas das orações reduzidas (gerúndio, particípio, ao + infinitivo)", targets: ["lançada", "composta", "ouvindo", "cantando", "falando", "passados", "passar", "chegando", "fechados", "gravado"] } },
 
     { id: "w-43", week: 43, n: 43, level: "C1", emoji: "🏛️", title: "Carta à Biblioteca Nacional",
       grammar: "correspondência formal",
@@ -1092,7 +1092,7 @@
         ["Onde está hoje o quadro?", ["no MALBA, em Buenos Aires", "no MASP, na cidade de São Paulo", "no Rio", "em Paris"], "no MALBA, em Buenos Aires"]
       ],
       vf: [["O Abaporu foi um presente de aniversário.", "verdadeiro"], ["Em português, apelido quer dizer sobrenome.", "falso"], ["Oswald e Tarsila se conheceram em Paris.", "não se diz"]],
-      hunt: { label: "Toque nos falsos amigos (palavras que em espanhol significam outra coisa)", targets: ["brincadeira", "esquisito", "escritório", "apelido", "polvo"] } },
+      hunt: { label: "Toque nos falsos amigos (palavras que em espanhol significam outra coisa)", targets: ["esquisito", "escritório", "apelido", "polvo"] } },
 
     { id: "w-46", week: 46, n: 46, level: "C1", emoji: "🎩", title: "O poeta é um fingidor",
       grammar: "variação: Brasil, Portugal e África",
@@ -1118,7 +1118,7 @@
         ["Por que Mia Couto é famoso?", ["por inventar palavras novas", "por ser português", "por traduzir Pessoa para o inglês", "por morar no Rio"], "por inventar palavras novas"]
       ],
       vf: [["Em Portugal se diz \"autocarro\" para ônibus.", "verdadeiro"], ["Álvaro de Campos é o poeta clássico.", "falso"], ["O seu Manuel conheceu Mia Couto.", "não se diz"]],
-      hunt: { label: "Toque nas formas típicas de Portugal", targets: ["heterónimos", "autocarro", "disse-lhe", "conheci-o"] } },
+      hunt: { label: "Toque nas formas típicas de Portugal", targets: ["heterónimos", "autocarro", "disse-lhe", "conheci-o", "ler"], neutral: ["estou", "a", "fala-se"] } },
 
     { id: "w-47", week: 47, n: 47, level: "C1", emoji: "⚖️", title: "O jeitinho: virtude ou vício?",
       grammar: "argumentação e modalização",
@@ -1241,7 +1241,7 @@
         "A intelectual Lélia Gonzalez, que tem sido cada vez mais lida nas universidades, propôs o conceito " +
         "de amefricanidade para pensar as culturas negras das Américas.\n\n" +
         "Na escola, a Bia lançou um projeto: \"Quando vocês forem à Serra da Barriga, quero que tragam fotos " +
-        "para a gente montar uma exposição. Se eu pudesse, iria com vocês.\" Os alunos pediram para fazerem " +
+        "para a gente montar uma exposição. Se eu pudesse, iria com vocês.\" Os alunos pediram para fazer " +
         "a viagem em novembro, a tempo de estarem lá no dia 20. \"Se tivéssemos começado antes, teríamos " +
         "conseguido verba\", lamentou a Bia.",
       gloss: { serra: "sierra", quilombo: "comunidad de esclavos fugados", fugidas: "fugadas", sucessivas: "sucesivas",
@@ -1254,7 +1254,7 @@
         ["Do que a Bia se arrepende?", ["de não ter começado antes a buscar recursos", "de não ir à viagem", "de os alunos não quererem ir à viagem a Alagoas", "de chover em novembro"], "de não ter começado antes a buscar recursos"]
       ],
       vf: [["Zumbi foi morto em 1695.", "verdadeiro"], ["Palmares resistiu apenas dez anos.", "falso"], ["Lélia Gonzalez nasceu em Minas Gerais.", "não se diz"]],
-      hunt: { label: "Toque nas formas que mais custam: futuro do subjuntivo, infinitivo pessoal, tempos compostos…", targets: ["forem", "tragam", "pudesse", "iria", "fazerem", "estarem", "tivéssemos", "teríamos", "sido"] } },
+      hunt: { label: "Toque nas formas que mais custam: futuro do subjuntivo, infinitivo pessoal, tempos compostos…", targets: ["forem", "tragam", "pudesse", "iria", "estarem", "tivéssemos", "teríamos", "sido", "tem", "começado", "conseguido"] } },
 
     { id: "w-52", week: 52, n: 52, level: "C1", emoji: "🎓", title: "O mar da nossa língua",
       grammar: "exame final: todo o ano",

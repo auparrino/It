@@ -88,7 +88,7 @@ WEEK = {
             },
             {
                 "h": "Infinitivo con zu",
-                "r": "Después de muchos verbos y expresiones, el segundo verbo va **al final con *zu* delante**: *Ich versuche, mehr **zu** lesen.* En castellano no hay nada en ese lugar: «trato de leer más». Antes del grupo con *zu*, poné coma: a veces es obligatoria y nunca está mal.",
+                "r": "Después de muchos verbos y expresiones, el segundo verbo va **al final con *zu* delante**: *Ich versuche, mehr **zu** lesen.* En castellano no hay nada en ese lugar: «trato de leer más». Antes del grupo con *zu*, poné coma: con los verbos y expresiones de esta tabla siempre podés ponerla, y a veces es obligatoria (no va en *Ich habe viel zu tun* ni en *Du brauchst nicht zu kommen*).",
                 "table": {"head": ["Verbo o expresión", "Ejemplo"], "rows": [
                     ["versuchen", "Ich versuche, jeden Tag Deutsch zu sprechen."],
                     ["vergessen", "Vergiss nicht, Brot zu kaufen!"],
@@ -182,7 +182,7 @@ WEEK = {
                     ["Mein *Ziel* ist es, im Juni das B1-Zertifikat *zu* machen.", "Mi meta es sacar el certificado B1 en junio."],
                 ],
                 "warn": "*sich vornehmen* lleva el reflexivo en **dativo**: *Ich nehme **mir** vor…*, *Du nimmst **dir** vor…*; en Perfekt, *Ich habe mir vorgenommen…*.",
-                "tip": "En Alemania la *Ausbildung* (formación profesional en una empresa y una escuela) es tan prestigiosa como la universidad: muchos oficios se aprenden así.",
+                "tip": "En Alemania la *Ausbildung* (formación profesional en una empresa y una escuela) está muy bien vista y es una alternativa real a la universidad: muchos oficios se aprenden así.",
                 "q": [
                     q("Completá: *___ gehst du in die Bibliothek? – Um in Ruhe zu lernen.*", "Wozu", ["Wozu", "Wohin", "Wann"]),
                     q("Completá: *Ich nehme ___ vor, mehr Sport zu machen.*", "mir", ["mir", "mich", "mein"]),
@@ -280,7 +280,7 @@ WEEK = {
         cz(2, "Escribí la conjunción.", "Sprich bitte lauter, ___ alle dich hören.", "damit", note="Otro sujeto (*alle*): *damit*."),
         cz(2, "Escribí el pronombre.", "Ich nehme ___ vor, weniger zu arbeiten.", "mir", note="*sich vornehmen* con dativo: *ich nehme mir vor*."),
         cz(2, "Escribí el modal en presente.", "Er arbeitet viel, damit seine Kinder studieren ___.", "können", note="Con *damit*, el verbo conjugado va al final."),
-        tr(2, "Ahorro para comprar una bici.", "Ich spare, um ein Fahrrad zu kaufen.", ["Ich spare, um ein Fahrrad zu kaufen.", "Ich spare Geld, um ein Fahrrad zu kaufen.", "Ich spare um ein Fahrrad zu kaufen.", "Ich spare Geld um ein Fahrrad zu kaufen."], "Mismo sujeto: *um … zu*."),
+        tr(2, "Ahorro para comprar una bici.", "Ich spare, um ein Fahrrad zu kaufen.", ["Ich spare, um ein Fahrrad zu kaufen.", "Ich spare Geld, um ein Fahrrad zu kaufen.", "Ich spare um ein Fahrrad zu kaufen.", "Ich spare Geld um ein Fahrrad zu kaufen.", "Ich spare, um mir ein Fahrrad zu kaufen.", "Ich spare um mir ein Fahrrad zu kaufen.", "Ich spare Geld, um mir ein Fahrrad zu kaufen.", "Ich spare, damit ich mir ein Fahrrad kaufen kann.", "Ich spare, um ein Fahrrad kaufen zu können."], "Mismo sujeto: *um … zu*."),
         tr(2, "Lo anoto para no olvidarlo.", "Ich schreibe es auf, um es nicht zu vergessen.", ["Ich schreibe es auf, um es nicht zu vergessen.", "Ich schreibe es auf um es nicht zu vergessen.", "Ich schreibe es auf, damit ich es nicht vergesse.", "Ich schreibe es auf damit ich es nicht vergesse.", "Ich notiere es, um es nicht zu vergessen."], "*aufschreiben* + *um es nicht zu vergessen*."),
         tr(2, "Me propuse leer todos los días.", "Ich habe mir vorgenommen, jeden Tag zu lesen.", ["Ich habe mir vorgenommen, jeden Tag zu lesen.", "Ich habe mir vorgenommen jeden Tag zu lesen.", "Ich nehme mir vor, jeden Tag zu lesen.", "Ich nehme mir vor jeden Tag zu lesen."], "*sich vornehmen* (dativo) + *zu*."),
         ty(2, "Escribí en alemán.", "«¿Para qué?»", "Wozu?", ["Wozu?", "Wozu"], "*Wozu?* pregunta por la finalidad."),

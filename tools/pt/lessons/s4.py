@@ -14,8 +14,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "-ção y -mento: el verbo hecho sustantivo",
-  "r": "Muchos verbos dan un sustantivo en *-ção* (femenino) o en *-mento* "
-       "(masculino): *decidir → a decisão*, *aumentar → o aumento*.",
+  "r": "Muchos verbos dan un sustantivo en *-ção* o *-são* (femeninos) o en *-mento* "
+       "(masculino): *informar → a informação*, *decidir → a decisão*, *aumentar → o aumento*.",
   "table": {"head": ["Verbo", "Sustantivo", "Español"],
             "rows": [["decidir", "a decisão", "la decisión"],
                      ["reduzir", "a redução", "la reducción"],
@@ -27,7 +27,7 @@ LESSONS = {
   "ex": [["A *decisão* da prefeitura saiu ontem.", "La decisión de la intendencia salió ayer."],
          ["O *aumento* da passagem do metrô preocupa.", "El aumento del boleto del metro preocupa."],
          ["O *pagamento* deve ser feito até sexta.", "El pago debe hacerse hasta el viernes."]],
-  "warn": "*-ción* → *-ção*, plural *-ções* (*as decisões*); *-miento* → "
+  "warn": "*-ción* → *-ção*, plural *-ções* (*as informações*); *-sión* → *-são*, *-sões* (*as decisões*); *-miento* → "
           "*-mento*, sin i: *o investimento*, nunca «investimiento»."},
 
  {"h": "Los que no siguen el molde",
@@ -733,7 +733,8 @@ LESSONS = {
          ["Comprei dois *guarda-chuvas*.", "Compré dos paraguas: compuesto con guion, plural solo en el sustantivo."]],
   "warn": "Excepción: *co-* y *re-* se pegan siempre: *cooperar*, "
           "*coordenar*, *reeleger*. Y los compuestos de verbo + sustantivo "
-          "llevan guion: *guarda-chuva*, *beija-flor*, *para-brisa*.",
+          "suelen llevar guion: *guarda-chuva*, *beija-flor*, *para-brisa* (pero juntos: "
+          "*paraquedas*, *girassol*).",
   "tip": "¿Por qué *ss*? Entre vocales una *s* sola suena z (*casa*): "
          "*antissocial* conserva el sonido de s. Igual con *rr*: "
          "*contrarregra*."},
@@ -915,7 +916,7 @@ LESSONS = {
   "ex": [["Falta a *rubrica* em cada página.", "Falta la media firma en cada página (ru-BRI-ca)."],
          ["A entrada é *gratuita*.", "La entrada es gratis (gra-TUI-ta)."],
          ["Saramago ganhou o *Nobel* em 1998.", "Saramago ganó el Nobel en 1998 (no-BÉL)."]],
-  "warn": "Sin tilde, la palabra es llana si termina en vocal (*rubrica*, "
+  "warn": "Sin tilde, la palabra es llana si termina en *-a, -e, -o* (*rubrica*, "
           "*recorde*) y aguda si termina en *-l* o *-im* (*Nobel*, *ruim*)."},
 ]},
 
@@ -1531,7 +1532,7 @@ LESSONS = {
          "*quem não tem cão...*: el resto se sobreentiende."},
 
  {"h": "Colocaciones formales",
-  "q": [{"prompt": "«Hay que tener en cuenta el clima.»", "stem": "É preciso ___ em conta o clima.", "answer": "levar", "options": ["levar", "tomar", "pôr"]}],
+  "q": [{"prompt": "«Hay que tener en cuenta el clima.»", "stem": "É preciso ___ em conta o clima.", "answer": "levar", "options": ["levar", "fazer", "pôr"]}],
   "r": "En el informe y el mail: *tomar providências*, *levar em conta*, "
        "*dar início a*, *pôr em prática*, *chegar a um acordo*.",
   "table": {"head": ["Portugués", "Español"],

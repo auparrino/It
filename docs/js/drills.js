@@ -76,7 +76,7 @@
   function sameKey(it) {
     var stem = String(it.stem || "").toLowerCase();
     // a bare «___» says nothing: there the question is in the prompt
-    if (!/[a-zà-ÿ\u0370-\u03ff]/.test(stem)) stem += "|" + String(it.prompt || "").toLowerCase();
+    if (!/[a-zß-ÿ\u0370-\u03ff]/.test(stem)) stem += "|" + String(it.prompt || "").toLowerCase();
     return "=" + stem + "|" + String(it.answer || "").toLowerCase();
   }
 
@@ -386,7 +386,7 @@
     // diagnosis would then talk about agreement.  Verb items keep the pool
     // of other persons (step 3).
     var nominal = it.type === "plural" || /plural|singular|concordan|adjetiv|femenin|masculin|sustantiv|artículo/i.test(it.prompt || "");
-    var BR = DR.baseRe || [/([a-zà-ÿ\u0370-\u03ff']+)\s*→/i, /\(([a-zà-ÿ\u0370-\u03ff']+)\)/i];
+    var BR = DR.baseRe || [/([a-zß-ÿ\u0370-\u03ff']+)\s*→/i, /\(([a-zß-ÿ\u0370-\u03ff']+)\)/i];
     var m = BR[0].exec(it.stem || "") || BR[1].exec(it.stem || "");
     var base = m ? m[1] : null;
     if (it.type === "conjugate" || (!nominal && !base)) return out;
@@ -488,7 +488,7 @@
     var ownOpts = opts.length;
     if (opts.length < 2 && pool && !gv) {
       // a gap inside a word (___schmerzen, Kind___) asks for a piece of a word
-      var inWord = function (x) { return /[a-zà-ÿ\u0370-\u03ff]_{3,}|_{3,}[a-zà-ÿ\u0370-\u03ff]/i.test(x.stem || ""); }, piece = inWord(it);
+      var inWord = function (x) { return /[a-zß-ÿ\u0370-\u03ff]_{3,}|_{3,}[a-zß-ÿ\u0370-\u03ff]/i.test(x.stem || ""); }, piece = inWord(it);
       var len = answer.length, short = len <= 4 && answer.indexOf(" ") < 0;
       var words = function (x) { return norm(x).split(" "); };
       var aw = words(answer);
@@ -684,13 +684,39 @@
      With a small size (two words inside a round, shuffled) there is no
      pair: the new ones are only recognised, as before. */
   var VOCAB_NEW = 7;
+  /* Two new words that look alike (schenken / schmecken, madre / padre) are
+     not met in the same round: they get mixed up (Nation 2014, ch. 5).  The
+     second one stays new, for the next session. */
+  function lookalike(a, b) {
+    var bare = function (s) {
+      var p = String(s).toLowerCase().split(/\s+/);
+      return p[p.length - 1].replace(/[^a-zß-ÿ\u0370-\u03ff]/g, "");
+    };
+    a = bare(a); b = bare(b);
+    var m = Math.min(a.length, b.length), max = Math.max(1, Math.floor(m / 4));
+    if (m < 4 || Math.abs(a.length - b.length) > max) return false;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      for (j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length] <= max;
+  }
+  function apart(list) {
+    return list.reduce(function (now, w) {
+      if (!now.some(function (x) { return lookalike(x, w); })) now.push(w);
+      return now;
+    }, []);
+  }
   function vocabSession(course, week, state, size) {
     if (!VOC) indexVocab(course);
     size = size || 14;
     var cards = (state && state.cards) || {}, now = Date.now();
     var own = (week.vocab || []).map(function (v) { return v[0]; }).filter(function (w) { return VOC[w]; });
     var pair = size >= 6;
-    var fresh = own.filter(function (w) { return !cards["v:" + w]; }).slice(0, pair ? Math.min(VOCAB_NEW, Math.floor(size / 2)) : size);
+    var fresh = apart(own.filter(function (w) { return !cards["v:" + w]; })).slice(0, pair ? Math.min(VOCAB_NEW, Math.floor(size / 2)) : size);
     var unwritten = shuffle(own.filter(function (w) { return cards["v:" + w] && !cards["v:" + w].prod; }));
     var written = shuffle(own.filter(function (w) { return cards["v:" + w] && cards["v:" + w].prod; }));
     var due = shuffle(Object.keys(VOC).filter(function (w) {
@@ -1351,6 +1377,7 @@
     firstRecognize: firstRecognize,
     vocabSession: vocabSession,
     vocabItem: vocabItem,
+    lookalike: lookalike,
     pickFresh: pickFresh,
     buildBoss: buildBoss,
     buildWeak: buildWeak,

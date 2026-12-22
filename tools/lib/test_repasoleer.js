@@ -34,6 +34,11 @@ var NOW = 1.7e12, DAY = 86400000;
     var used = {}; used[p.ep.id] = NOW - 3600000;
     var p2 = R.pick(eps, due, G, { now: NOW, done: used });
     ok(!p2 || p2.ep.id !== p.ep.id || eps.length < 3, code + ": al rato ofrece otro texto (" + p.ep.id + " → " + (p2 && p2.ep.id) + ")");
+    // las palabras ya vistas en ese texto pesan menos: la próxima, otra oración
+    var last = {}; p.targets.forEach(function (t) { last[t.id] = p.ep.id; });
+    var p3 = R.pick(eps, due, G, { now: NOW, last: last });
+    ok(p3 && p3.score <= p.score, code + ": un texto con las mismas palabras no gana de nuevo por defecto");
+    ok(R.pick([p.ep], due, G, { now: NOW, last: last }).score < R.pick([p.ep], due, G, { now: NOW }).score, code + ": la misma oración vale menos");
   }
 });
 T.done();

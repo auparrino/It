@@ -88,7 +88,10 @@
       var ts = targets(ep, dueWords, glossario);
       if (ts.length < MIN) return;
       var last = (o.done || {})[ep.id] || 0;
-      var score = ts.length - (last ? Math.max(0, 6 - (now - last) / 86400000) : 0) + ((o.read || {})[ep.id] ? 0 : 1.5);
+      // a word already met in this very text counts less: the gain comes from
+      // recalling it in another sentence (Butowska-Buczyńska et al. 2024)
+      var fresh = ts.reduce(function (n, t) { return n + ((o.last || {})[t.id] === ep.id ? 0.4 : 1); }, 0);
+      var score = fresh - (last ? Math.max(0, 6 - (now - last) / 86400000) : 0) + ((o.read || {})[ep.id] ? 0 : 1.5);
       if (!best || score > best.score) best = { ep: ep, targets: ts, score: score };
     });
     return best;

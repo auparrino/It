@@ -110,19 +110,8 @@
     ],
     "hunt": {
       "label": "Toque nas palavras próprias do português europeu ou africano (as que no Brasil se dizem de outro jeito)",
-      "targets": [
-        "telemóvel",
-        "autocarro",
-        "comboio",
-        "pequeno-almoço",
-        "ecrã",
-        "frigorífico",
-        "bué",
-        "kota",
-        "candengue",
-        "machimbombo",
-        "maningue"
-      ]
+      "targets": ["telemóvel", "autocarro", "comboio", "pequeno-almoço", "ecrã", "frigorífico", "bué", "kota", "candengue", "machimbombo", "maningue", "rapariga", "facto"],
+      "neutral": ["casa", "de", "banho"]
     }
   },
   "ascolto": {

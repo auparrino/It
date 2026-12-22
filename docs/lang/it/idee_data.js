@@ -44,13 +44,13 @@
       vf: [
         ["Plinio il Giovane ha diciassette anni.", "vero"],
         ["Plinio il Vecchio torna a casa.", "falso"],
-        ["A Pompei ci sono tre teatri.", "non si dice"]
+        ["Plinio il Giovane ha un fratello.", "non si dice"]
       ],
       hunt: { label: "Tocá las formas de essere y avere (è, ha, hanno, abbiamo)", targets: ["è", "ha", "hanno", "abbiamo"] } },
 
     { id: "i-02", series: "idee", week: 2, level: "A1", emoji: "💰", title: "I banchieri di Firenze",
       tema: "historia", grammar: "sustantivos: género y plural",
-      text: "Firenze, anno 1430. Nelle strade ci sono mercanti, artigiani, pittori e banchieri. La città è ricca: la lana e la seta vanno in tutta Europa.\n\n" +
+      text: "Firenze, anno 1450. Nelle strade ci sono mercanti, artigiani, pittori e banchieri. La città è ricca: la lana e la seta vanno in tutta Europa.\n\n" +
         "I Medici sono banchieri. Hanno banche a Roma, a Venezia, a Londra e a Bruges. Prestano soldi ai mercanti, ai re e anche ai papi. Ma Firenze è una repubblica: i Medici non sono re né principi.\n\n" +
         "Cosimo de' Medici è un uomo prudente. Non ha una corona, ma ha amici in tutti i consigli della città. Gli uomini di Cosimo decidono molte cose, e tutti a Firenze sanno chi comanda.\n\n" +
         "Con i soldi arrivano gli artisti: architetti, scultori, pittori. Le chiese e i palazzi di Firenze diventano opere d'arte. Ancora oggi milioni di turisti visitano le città d'arte della Toscana.",
@@ -68,7 +68,7 @@
         ["Cosimo de' Medici ha una corona.", "falso"],
         ["Cosimo ha cinque figli.", "non si dice"]
       ],
-      hunt: { label: "Tocá los plurales en -i y en -e", targets: ["mercanti", "pittori", "banchieri", "banche", "papi", "uomini", "chiese", "palazzi"] } },
+      hunt: { label: "Tocá los sustantivos en plural en -i y en -e", targets: ["mercanti", "pittori", "banchieri", "banche", "papi", "uomini", "chiese", "palazzi"], neutral: ["medici", "tutti", "molte", "strade", "artigiani", "soldi", "principi", "amici", "consigli", "cose", "artisti", "architetti", "scultori", "opere", "milioni", "turisti"] } },
 
     { id: "i-03", series: "idee", week: 3, level: "A1", emoji: "📜", title: "Dante, l'uomo senza casa",
       tema: "historia", grammar: "artículos y preposiciones articuladas",
@@ -88,9 +88,9 @@
       vf: [
         ["Dante è con i Neri.", "falso"],
         ["Nell'Inferno di Dante ci sono persone di Firenze.", "vero"],
-        ["A Ravenna Dante ha una casa grande.", "non si dice"]
+        ["Dante ha tre figli.", "non si dice"]
       ],
-      hunt: { label: "Tocá los artículos lo, l' y gli, y las preposiciones articuladas", targets: ["lo", "l'esilio", "gli", "nell'inferno", "nel", "della", "dal", "del"] } },
+      hunt: { label: "Tocá los artículos lo, l' y gli, y las preposiciones articuladas", targets: ["lo", "l'esilio", "gli", "nell'inferno", "nel", "della", "dal", "del", "l'ospite", "l'uomo", "nell'esilio", "dei", "alla", "all'altra"] } },
 
     { id: "i-04", series: "idee", week: 4, level: "A1", emoji: "🦊", title: "Il leone e la volpe",
       tema: "filosofía", grammar: "adjetivos: concordancia, bello y buono",
@@ -113,7 +113,7 @@
         ["Machiavelli è vivo quando il libro è pubblicato.", "falso"],
         ["Machiavelli ha molti figli.", "non si dice"]
       ],
-      hunt: { label: "Tocá los adjetivos que concuerdan con su sustantivo", targets: ["intelligente", "piccola", "noioso", "belli", "eleganti", "grandi", "antichi", "breve", "scandaloso", "buon", "furbo", "vera", "ideale"] } },
+      hunt: { label: "Tocá los adjetivos que concuerdan con su sustantivo", targets: ["intelligente", "piccola", "noioso", "belli", "eleganti", "grandi", "antichi", "breve", "scandaloso", "buon", "furbo", "vera", "ideale", "curioso", "ironico", "lungo", "famosa", "piccolo", "buono", "forte"] } },
 
     { id: "i-05", series: "idee", week: 5, level: "A1", emoji: "⚖️", title: "Un libro contro la tortura",
       tema: "filosofía", grammar: "presente de los verbos regulares",
@@ -157,7 +157,7 @@
         ["Ad Arcetri Galileo non fa più niente.", "falso"],
         ["Galileo ha molti amici a Roma.", "non si dice"]
       ],
-      hunt: { label: "Tocá los verbos irregulares y los modales", targets: ["sta", "dice", "vuole", "ha", "deve", "andare", "sa", "può", "va", "rimane", "fa"] } },
+      hunt: { label: "Tocá los verbos irregulares y los modales", targets: ["sta", "dice", "vuole", "ha", "deve", "andare", "sa", "può", "va", "rimane", "fa", "è", "uscire"] } },
 
     { id: "i-07", series: "idee", week: 7, level: "A2", emoji: "🗳️", title: "Il re di maggio",
       tema: "política", grammar: "números y fechas",
@@ -178,7 +178,7 @@
         ["Il Sud vota in gran parte repubblica.", "falso"],
         ["Umberto II ha due figli.", "non si dice"]
       ],
-      hunt: { label: "Tocá las palabras de los números", targets: ["dodici", "milioni", "settecentomila", "dieci", "due"] } },
+      hunt: { label: "Tocá las palabras de los números", targets: ["dodici", "milioni", "settecentomila", "dieci", "due", "vent'anni"] } },
 
     { id: "i-08", series: "idee", week: 8, level: "A2", emoji: "🔥", title: "Quanti mondi?",
       tema: "filosofía", grammar: "preguntas e interrogativos",
@@ -270,7 +270,7 @@
     { id: "i-12", series: "idee", week: 12, level: "A2", emoji: "📓", title: "Istruitevi!",
       tema: "política", grammar: "reflexivos e imperativo",
       text: "Torino, 1919. Antonio Gramsci, un giovane sardo, scrive su un nuovo giornale, L'Ordine Nuovo. Il giornale si rivolge agli operai delle fabbriche, e sotto il titolo ha tre imperativi: «Istruitevi. Agitatevi. Organizzatevi.»\n\n" +
-        "Per Gramsci un operaio non deve solo lavorare: deve anche studiare, leggere, capire. Il potere, dice, non si tiene solo con la forza, ma anche con le idee, la scuola, i giornali. Lui la chiama «egemonia».\n\n" +
+        "Per Gramsci un operaio non deve solo lavorare: deve anche studiare, leggere, capire. Il potere, dice, non si tiene solo con la forza, ma anche con le idee, la scuola, i giornali. Lui chiama questo «egemonia».\n\n" +
         "Nel 1926 il regime fascista lo arresta e nel 1928 un tribunale lo condanna a vent'anni di carcere. In prigione Gramsci si ammala, ma non si ferma: scrive migliaia di pagine, i Quaderni del carcere, e molte lettere ai figli e alla famiglia.\n\n" +
         "Muore a Roma nel 1937. Oggi i suoi quaderni si leggono in tutto il mondo.",
       gloss: { giornale: "diario", giornali: "diarios", rivolge: "se dirige (si rivolge)", operai: "obreros", operaio: "obrero", fabbriche: "fábricas",
@@ -288,7 +288,7 @@
         ["In prigione Gramsci smette di scrivere.", "falso"],
         ["L'Ordine Nuovo costa poco.", "non si dice"]
       ],
-      hunt: { label: "Tocá los imperativos y los verbos reflexivos (con si)", targets: ["istruitevi", "agitatevi", "organizzatevi", "rivolge", "ammala", "ferma", "si"] } },
+      hunt: { label: "Tocá los imperativos y los verbos reflexivos (con si)", targets: ["istruitevi", "agitatevi", "organizzatevi", "rivolge", "ammala", "ferma", "si"], skip: ["si tiene", "si leggono"] } },
 
     { id: "i-13", series: "idee", week: 13, level: "A2", emoji: "📕", title: "Fondata sul lavoro",
       tema: "política", grammar: "repaso: presente, passato prossimo, pronombres e imperativo",
@@ -310,6 +310,6 @@
         ["La Costituzione è entrata in vigore nel 1946.", "falso"],
         ["L'assemblea si riunisce a Milano.", "non si dice"]
       ],
-      hunt: { label: "Tocá los verbos en passato prossimo y los imperativos", targets: ["votato", "lavorato", "approvato", "entrata", "leggi", "ricordarle", "chiediti"] } }
+      hunt: { label: "Tocá los participios del passato prossimo y los imperativos", targets: ["votato", "lavorato", "approvato", "entrata", "leggi", "ricordarle", "chiediti"] } }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

@@ -443,8 +443,7 @@
         ["¿Qué imitaba su ropa de «baiana»?", ["la ropa de las mujeres negras que vendían comida en Salvador", "la ropa de Hollywood", "un traje portugués", "la ropa de las bailarinas de los casinos de Río en los años treinta"], "la ropa de las mujeres negras que vendían comida en Salvador"],
         ["¿Qué le criticaron al volver en 1940?", ["que se había americanizado", "que cantaba mal", "que había engordado", "que ya no bailaba"], "que se había americanizado"]
       ],
-      hunt: { label: "Tocá los lugares (Portugal, Lapa, Salvador, Hollywood…)", targets:
-        ["portugal", "rio", "lapa", "salvador", "hollywood", "flamengo"] } },
+      hunt: { label: "Tocá los lugares (Portugal, Lapa, Salvador, Hollywood…)", targets: ["portugal", "rio", "lapa", "salvador", "hollywood", "flamengo", "broadway", "beverly", "hills"], neutral: ["estados", "unidos", "brasil", "aterro"] } },
 
     { id: "c-machado", week: 25, series: "cultura", area: "Literatura", n: 4, level: "B1", emoji: "🪶",
       title: "Machado de Assis", grammar: "perfeito, imperfeito e passiva",
@@ -613,8 +612,7 @@
         ["O que o Manifesto Antropófago propunha?", ["«devorar» a cultura europeia e transformá-la em algo próprio", "copiar os modelos europeus", "voltar à cultura indígena e rejeitar tudo o que vinha da Europa", "proibir a arte estrangeira"], "«devorar» a cultura europeia e transformá-la em algo próprio"],
         ["Onde está hoje o Abaporu?", ["no MALBA, em Buenos Aires", "no Theatro Municipal", "em Lisboa", "na casa de Tarsila"], "no MALBA, em Buenos Aires"]
       ],
-      hunt: { label: "Toque nos nomes dos artistas (Mário, Oswald, Anita, Tarsila…)", targets:
-        ["mário", "oswald", "anita", "cavalcanti", "villa-lobos", "tarsila"] } },
+      hunt: { label: "Toque nos nomes dos artistas (Mário, Oswald, Anita, Tarsila…)", targets: ["mário", "oswald", "anita", "cavalcanti", "villa-lobos", "tarsila"], neutral: ["andrade", "malfatti", "di", "amaral", "caetano", "veloso", "gilberto", "gil", "shakespeare"] } },
 
     { id: "c-clarice", week: 33, series: "cultura", area: "Literatura", n: 9, level: "B2", emoji: "⭐",
       title: "Clarice Lispector", grammar: "perfeito, imperfeito e futuro do subjuntivo",
@@ -680,8 +678,7 @@
         ["Que jogo de palavras há em «Cálice»?", ["soa igual a «cale-se»", "é o nome de uma mulher", "significa «vinho» em latim", "é uma palavra inventada"], "soa igual a «cale-se»"],
         ["Para que Chico inventou Julinho da Adelaide?", ["para os censores não reconhecerem as canções dele", "para vender mais discos com um nome novo e mais jovem", "para cantar na Itália", "para escrever romances"], "para os censores não reconhecerem as canções dele"]
       ],
-      hunt: { label: "Toque nas palavras da censura (censura, censores, proibida, vetar…)", targets:
-        ["censura", "censores", "proibida", "vetar", "recolhido", "silêncio"] } },
+      hunt: { label: "Toque nas palavras da censura (censura, censores, proibida, vetar…)", targets: ["censura", "censores", "proibida", "vetar", "recolhido", "silêncio", "censor"] } },
 
     { id: "c-freire", week: 38, series: "cultura", area: "Educação", n: 11, level: "B2", emoji: "📖",
       title: "Paulo Freire", grammar: "passiva, subjuntivo e citações",
@@ -797,8 +794,7 @@
         ["Quem é o herói do poema?", ["um povo, os portugueses", "Vasco da Gama sozinho", "Adamastor", "o próprio Camões"], "um povo, os portugueses"],
         ["O que faz o Velho do Restelo?", ["condena a ambição das viagens", "ameaça os navegantes com uma tempestade", "guia a frota", "escreve o poema"], "condena a ambição das viagens"]
       ],
-      hunt: { label: "Toque nos lugares da viagem (Ceuta, Calecute, Índia, Mekong…)", targets:
-        ["ceuta", "calecute", "índia", "brasil", "oriente", "mekong", "taprobana", "restelo"] } },
+      hunt: { label: "Toque nos lugares da viagem (Ceuta, Calecute, Índia, Mekong…)", targets: ["ceuta", "calecute", "índia", "brasil", "oriente", "mekong", "taprobana", "restelo", "áfrica", "atlântico", "esperança"], neutral: ["cabo", "boa", "tormentas", "lisboa", "europa"] } },
 
     { id: "c-sergio", week: 42, series: "cultura", area: "Sociologia", n: 14, level: "C1", emoji: "❤️",
       title: "Sérgio Buarque e o homem cordial", grammar: "mais-que-perfeito e argumentação",
@@ -925,8 +921,7 @@
         ["O que se sabe da frase «enterrar os mortos e cuidar dos vivos»?", ["não há provas de que Pombal a tenha dito", "Pombal a disse num discurso", "é de Voltaire", "está escrita na lei da reconstrução"], "não há provas de que Pombal a tenha dito"],
         ["Qual é a relação de Pombal com o Rio de Janeiro?", ["no governo dele, o Rio passou a ser a capital do Brasil", "nasceu no Rio", "reconstruiu o Rio depois de um terremoto que o destruiu", "expulsou os cariocas"], "no governo dele, o Rio passou a ser a capital do Brasil"]
       ],
-      hunt: { label: "Toque nas palavras da catástrofe (abalos, tsunami, incêndios…)", targets:
-        ["abalos", "desabamentos", "tsunami", "incêndios", "ruínas", "catástrofe", "tremores", "terremoto"] } },
+      hunt: { label: "Toque nas palavras da catástrofe (abalos, tsunami, incêndios…)", targets: ["abalos", "desabamentos", "tsunami", "incêndios", "ruínas", "catástrofe", "tremores", "terremoto", "abalo", "desastre"], neutral: ["tremeu", "ondas", "mortos"] } },
 
     { id: "c-darcy", week: 45, series: "cultura", area: "Antropologia", n: 17, level: "C1", emoji: "🌎",
       title: "Darcy Ribeiro e o povo brasileiro", grammar: "argumentação e condicional",
@@ -968,7 +963,7 @@
         ["O que é a «ninguendade»?", ["não se reconhecer nem como indígena, nem como português, nem como africano", "a falta de escolas", "o exílio de Darcy", "um povo indígena"], "não se reconhecer nem como indígena, nem como português, nem como africano"],
         ["O que alguns criticam hoje no livro?", ["que generaliza e fala por povos que observava de fora", "que é curto demais e deixa de fora os povos indígenas do Sul", "que não fala do Brasil", "que não tem humor"], "que generaliza e fala por povos que observava de fora"]
       ],
-      hunt: { label: "Toque nos «Brasis» regionais e nas três matrizes", targets:
+      hunt: { label: "Toque nos «Brasis» regionais e nas três matrizes (a palavra «indígena» conta sempre que aparece)", targets:
         ["indígena", "portuguesa", "africana", "crioulo", "caboclo", "sertanejo", "caipira", "sulino"] } },
 
     { id: "c-pessoa", week: 46, series: "cultura", area: "Literatura", n: 18, level: "C1", emoji: "🎩",
@@ -1132,7 +1127,7 @@
                figueira: "higuera", neto: "nieto", camponeses: "campesinos",
                "formou-se": "se recibió", serralheiro: "cerrajero", tradutor: "traductor",
                romancista: "novelista", "chão": "suelo", anônimos: "anónimos",
-               questão: "(fazer questão de) empeñarse en", estranha: "extraña", pontuação: "puntuación",
+               questão: "(fazer questão de) empeñarse en", estranha: "(estranhar algo) le resulta raro, le choca; no es «extrañar» (sentir falta)", pontuação: "puntuación",
                travessão: "raya (de diálogo)", aspas: "comillas", vírgulas: "comas",
                vetou: "vetó", alegando: "alegando", ofendia: "ofendía", cegueira: "ceguera",
                comboio: "tren (en Portugal)", rapariga: "chica (en Portugal); ofensivo en Brasil" },
@@ -1233,8 +1228,7 @@
         ["O que o título «Estórias Abensonhadas» junta?", ["«abençoadas» e «sonhadas»", "«histórias» e «estrelas»", "duas línguas bantas", "português e inglês"], "«abençoadas» e «sonhadas»"],
         ["Como se diz «estou lendo» em Maputo?", ["estou a ler", "estou lendo", "estou ler", "leio agora"], "estou a ler"]
       ],
-      hunt: { label: "Toque nos países e cidades da lusofonia", targets:
-        ["brasil", "angola", "moçambique", "beira", "lisboa", "zimbábue", "cabo", "verde", "maputo", "rio"] } },
+      hunt: { label: "Toque nos países e cidades da lusofonia", targets: ["brasil", "angola", "moçambique", "beira", "lisboa", "cabo", "verde", "maputo", "rio"] } },
 
     /* ---------------------------------------------- Enchentes.
        Input flood + realce textual (Trahey & White 1993; Lee & Huang 2008):
@@ -1275,8 +1269,7 @@
         ["¿Qué extraña el vendedor de coco?", ["la comida de su tierra", "a su familia", "el frío", "el mar de Bahía"], "la comida de su tierra"],
         ["¿Qué hace la gente al final de la tarde en el Arpoador?", ["aplaude la puesta del sol", "se va a su casa antes de que oscurezca", "baila samba", "surfea"], "aplaude la puesta del sol"]
       ],
-      hunt: { label: "Tocá todas las contracciones (no, na, do, da, num, dela…)", targets:
-        ["no", "na", "nas", "do", "da", "dos", "num", "numa", "neste", "dela"] } },
+      hunt: { label: "Tocá todas las contracciones (no, na, do, da, num, dela…)", targets: ["no", "na", "nas", "do", "da", "dos", "num", "numa", "neste", "dela", "às"] } },
 
     { id: "fl-agente", week: 6, series: "flood", n: 2, level: "A1", emoji: "🏠",
       title: "A gente, lá em casa", grammar: "a gente + verbo no singular",
@@ -1582,8 +1575,7 @@
         ["Por que às vezes o verbo vai para o plural?", ["porque concorda com a coisa: pranchas são vendidas", "porque há muitos vendedores: os que vendem pranchas", "porque é mais educado", "porque é um erro"], "porque concorda com a coisa: pranchas são vendidas"],
         ["Como se chama o cachorro perdido?", ["Pipoca", "Pranchas", "Botafogo", "Catete"], "Pipoca"]
       ],
-      hunt: { label: "Toque em todos os verbos com se (aluga-se, vendem-se…)", targets:
-        ["aluga-se", "vendem-se", "consertam-se", "fazem-se", "aceitam-se", "se", "vende-se", "procura-se", "precisa-se"] } },
+      hunt: { label: "Toque em todos os verbos com se (aluga-se, vendem-se…)", targets: ["aluga-se", "vendem-se", "consertam-se", "fazem-se", "aceitam-se", "se", "vende-se", "procura-se", "precisa-se"], skip: ["se é", "se como", "se venden"], neutral: ["aceitam"] } },
 
     { id: "fl-crase", week: 36, series: "flood", n: 11, level: "B2", emoji: "🗺️",
       title: "O roteiro da mãe", grammar: "crase",

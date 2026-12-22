@@ -195,7 +195,7 @@ WEEK = {
                 "warn": "«Sé nadar» no es «Ich weiß schwimmen»: una habilidad va con *können*. Y «Conozco a Anna» no es «Ich weiß Anna»: personas y lugares van con *kennen*. Ojo también con «er weißt»: es *er weiß*, sin -t, como *er kann*.",
                 "tip": "Preguntate qué viene después: ¿un infinitivo (nadar, cocinar)? → *können*. ¿Una persona, un lugar, una cosa conocida? → *kennen*. ¿Un dato o una pregunta (*wo, wann, ob*)? → *wissen*.",
                 "q": [
-                    q("Completá: *Er ___ die Antwort.*", "weiß", ["weiß", "weißt", "kennt"]),
+                    q("Completá: *Er ___ die Antwort.*", "weiß", ["weiß", "weißt", "wisst"]),
                     q("«Conozco a tu hermano» es…", "Ich kenne deinen Bruder.", ["Ich kenne deinen Bruder.", "Ich weiß deinen Bruder.", "Ich kann deinen Bruder."]),
                     q("«¿Sabés cocinar?» es…", "Kannst du kochen?", ["Kannst du kochen?", "Weißt du kochen?", "Kennst du kochen?"]),
                 ],
@@ -266,7 +266,7 @@ WEEK = {
         cz(0, "Escribí la forma de *wissen*.", "Ich ___ es nicht.", "weiß", note="*ich weiß*: sin -e ni -t, como los modales."),
         cz(0, "Escribí la forma de *kennen* o *wissen*.", "___ du meine Schwester?", "Kennst", note="Una persona: *kennen* → *du kennst*."),
         tr(0, "Conozco a Anna.", "Ich kenne Anna.", note="Conocer a una persona es *kennen*, sin «a»: el alemán no marca a la persona con preposición."),
-        tr(0, "No sé su número.", "Ich weiß seine Nummer nicht.", ["Ich weiß seine Nummer nicht.", "Ich weiß ihre Nummer nicht.", "Seine Nummer weiß ich nicht.", "Ihre Nummer weiß ich nicht."], "Un dato: *wissen*. *nicht* va al final, después del objeto."),
+        tr(0, "No sé su número.", "Ich weiß seine Nummer nicht.", ["Ich weiß seine Nummer nicht.", "Ich weiß ihre Nummer nicht.", "Seine Nummer weiß ich nicht.", "Ihre Nummer weiß ich nicht.", "Ich kenne seine Nummer nicht.", "Ich kenne ihre Nummer nicht."], "Un dato: *wissen*. *nicht* va al final, después del objeto."),
         # parte 1 — wollen, möchten, dürfen, sollen
         ch(1, "Elegí la forma correcta.", "Er ___ Musik machen.", "will", ["will", "willt", "wollt"], "*wollen* → *er will*, sin terminación."),
         ch(1, "¿Qué significa?", "Ich will Deutsch lernen.", "Quiero aprender alemán.", ["Quiero aprender alemán.", "Voy a aprender alemán.", "Debo aprender alemán."], "*will* es «quiero», no futuro."),
@@ -281,10 +281,10 @@ WEEK = {
         cz(1, "Escribí la forma de *sollen*.", "Der Arzt sagt, ich ___ viel Wasser trinken.", "soll", note="Consejo de otro: *ich soll*."),
         cz(1, "Escribí la forma de *wollen*.", "Wir ___ heute tanzen.", "wollen", note="*wir wollen*."),
         cz(1, "Escribí la forma de *dürfen*.", "Hier ___ man nicht parken.", "darf", note="*man* va con la forma de *er*: *man darf*."),
-        tr(1, "¿Puedo fumar acá?", "Darf ich hier rauchen?", note="Permiso: *dürfen*."),
+        tr(1, "¿Puedo fumar acá?", "Darf ich hier rauchen?", ["Darf ich hier rauchen?", "Kann ich hier rauchen?"], "Permiso: *dürfen* (*Kann ich…?* también se oye)."),
         tr(1, "Quiero aprender alemán.", "Ich will Deutsch lernen.", ["Ich will Deutsch lernen.", "Ich möchte Deutsch lernen."], "*wollen* o, más suave, *möchten*."),
         tr(1, "Acá no se puede estacionar.", "Hier darf man nicht parken.", ["Hier darf man nicht parken.", "Man darf hier nicht parken."], "Regla general: *man* + *nicht dürfen*."),
-        tr(1, "Acá se habla alemán.", "Hier spricht man Deutsch.", ["Hier spricht man Deutsch.", "Man spricht hier Deutsch."], "El «se» impersonal es *man* + verbo en 3.ª singular: *spricht*. No se traduce con *sich*."),
+        tr(1, "Acá se habla alemán.", "Hier spricht man Deutsch.", ["Hier spricht man Deutsch.", "Man spricht hier Deutsch.", "Hier wird Deutsch gesprochen."], "El «se» impersonal es *man* + verbo en 3.ª singular: *spricht*. No se traduce con *sich*."),
         ch(1, "Elegí la forma correcta.", "(Eso no se hace.)", "Das macht man nicht.", ["Das macht man nicht.", "Das machen man nicht.", "Das macht sich nicht."], "*man* va con la forma de *er*: *macht*. El «se» castellano acá es *man*, no *sich*."),
         ty(1, "Escribí en alemán.", "«¿Querés que vaya?» (con *sollen*, a un amigo)", "Soll ich kommen?", note="*Soll ich…?* para ofrecerte."),
         # parte 1 — mögen y gern

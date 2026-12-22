@@ -140,7 +140,7 @@ LESSONS = {
   "tip": "*insomma* solo, con tono dudoso, es «más o menos, no tanto»: "
          "*Ti piace? — Insomma...*",
   "qq": [{"prompt": "¿Qué significa «tutt'al più»?", "answer": "a lo sumo", "options": ["a lo sumo", "sobre todo", "más que nada"]},
-         {"prompt": "Elegí el marcador (en todo caso).", "stem": "Non devo scusarmi io: ___ sei tu.", "answer": "semmai", "options": ["semmai", "insomma", "dunque"]}]},
+         {"prompt": "Elegí el marcador (en todo caso).", "stem": "Non sono io che devo scusarmi: ___ sei tu.", "answer": "semmai", "options": ["semmai", "insomma", "dunque"]}]},
 
  {"h": "forse o può darsi che",
   "q": [{"prompt": "Elegí la que va.", "stem": "Forse Anna ___ a casa.", "answer": "è", "options": ["è", "sia", "stia"]},
@@ -287,9 +287,8 @@ LESSONS = {
                      ["mentre", "mientras", "Mentre cucino, ascolto la radio."],
                      ["poi", "después, luego", "Prima studio, poi esco."],
                      ["alla fine", "al final", "Alla fine ha accettato."]]},
-  "tip": "En *finché non arrivi* el *non* no niega nada: es como el «hasta "
-         "que no llegues» que se oye en castellano. Con o sin *non*, significa "
-         "lo mismo.",
+  "tip": "En *finché non arrivi* el *non* no niega: es «hasta que llegues», y se puede omitir. "
+         "Con algo que dura, *finché* solo es «mientras»: *finché piove, resto qui*.",
   "more": ["Ojo con el modo: donde el castellano pone subjuntivo (*apenas "
            "llegue*, *hasta que vuelvas*, *después de que hable*), el italiano "
            "pone indicativo: *appena arriverò*, *finché non torni*, *dopo che "
@@ -624,7 +623,7 @@ LESSONS = {
   "r": "Un reclamo tiene **tres pasos**: el hecho, lo que esperabas y lo que "
        "pedís. Firme, sin gritos ni disculpas de más.",
   "ex": [["*Mi scusi, ma* la lavatrice che ho comprato non funziona.", "Disculpe, pero el lavarropas que compré no funciona."],
-         ["*Mi aspettavo che* arrivasse entro venerdì.", "Esperaba que llegara antes del viernes."],
+         ["*Mi aspettavo che* arrivasse entro venerdì.", "Esperaba que llegara el viernes, a más tardar."],
          ["*Vorrei segnalare* un problema con la fattura.", "Quisiera señalar un problema con la factura."],
          ["*Non è possibile che* nessuno mi abbia avvisato.", "No puede ser que nadie me haya avisado."]],
   "warn": "*È una vergogna!* o *esigo* (exijo) suben el conflicto y te dejan sin "
@@ -674,8 +673,8 @@ LESSONS = {
   "more": ["Con el principal en condizionale, lo simultáneo y lo posterior "
            "van en imperfetto: *vorrei che tu venissi domani* (me gustaría "
            "que vinieras mañana), *sarebbe meglio che lo dicesse lui* (sería "
-           "mejor que lo dijera él). Lo anterior, en trapassato: *non si "
-           "direbbe che avesse studiato*.",
+           "mejor que lo dijera él). Lo anterior, en trapassato: "
+           "*vorrei che tu avessi studiato di più*.",
            "Con el principal en presente, lo anterior que **describe o dura** "
            "(lo que en indicativo sería imperfetto) va en congiuntivo "
            "imperfetto: *credo che da giovane fosse timido*, *penso che allora "
@@ -1150,8 +1149,9 @@ LESSONS = {
  {"h": "Las formas regulares",
   "r": "Cada conjugación tiene sus terminaciones. En *-ere*, tres personas "
        "tienen **dos formas**, y valen las dos.",
-  "warn": "Los verbos con raíz en *-t* solo tienen la primera forma: "
-          "*ripetei*, *battei*, no «ripetetti».",
+  "warn": "Muchos verbos con raíz en *-t* usan solo la primera forma: "
+          "*ripetei*, *battei*, no «ripetetti». Los en *-sistere* admiten las dos: "
+          "*assistei / assistetti*.",
   "ex": [["Mario *parlò* a lungo.", "Mario habló un buen rato."],
          ["Quella notte *dormii* poco.", "Esa noche dormí poco."],
          ["*Vendettero* la casa e *partirono*.", "Vendieron la casa y se fueron."]],

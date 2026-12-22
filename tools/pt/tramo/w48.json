@@ -117,20 +117,8 @@
     ],
     "hunt": {
       "label": "Toque nos verbos de dizer que atribuem com precisão o que cada fonte diz",
-      "targets": [
-        "ressalta",
-        "esclarece",
-        "admite",
-        "pondera",
-        "reconhece",
-        "adverte",
-        "alega",
-        "sustente",
-        "critica",
-        "rebate",
-        "destacar",
-        "conclui"
-      ]
+      "targets": ["ressalta", "esclarece", "admite", "pondera", "reconhece", "adverte", "alega", "sustente", "critica", "rebate", "destacar", "conclui"],
+      "neutral": ["resume", "lembram", "defende", "afirma", "recomenda", "sugerem", "indica", "afirmar"]
     }
   },
   "ascolto": {

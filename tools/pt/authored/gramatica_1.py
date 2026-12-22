@@ -163,7 +163,7 @@ tr(26, 1, "A menos que llueva, vamos al partido.",
 
 CASE = (" *Caso* va con presente do subjuntivo; *se* con algo futuro, con futuro do subjuntivo. "
         "Dicen lo mismo: «caso se» no existe, y «se + presente do subjuntivo», tampoco.")
-cl(30, None, "Caso ___ (chover), fico em casa. / Se ___ (chover), fico em casa.", "chova | chover",
+cl(30, None, "Caso ___ (chover), fico em casa. / Se ___ (chover) amanhã, fico em casa.", "chova | chover",
    "*Caso chova* (chovo → chova) / *se chover* (igual al infinitivo)." + CASE, T2)
 cl(33, None, "Caso você ___ (precisar) de algo, me avise. / Se você ___ (precisar) de algo, me avise.",
    "precise | precisar", "*Caso precise* / *se precisar*." + CASE, T2)
