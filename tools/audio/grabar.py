@@ -49,16 +49,17 @@ KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-fi
 CACHE = os.environ.get("PIPER_VOICES", os.path.expanduser("~/.cache/piper-voices"))
 
 # Las voces por idioma y lugar: (modelo, altura).  «kokoro/…» es Kokoro-82M:
-# las de hombre en italiano y las de mujer en portugués de Brasil, donde Piper
-# tenía una muy pobre o ninguna.  Medido con un reconocedor de voz sobre las
+# las de hombre en italiano y todas en portugués de Brasil, donde Piper tenía
+# una muy pobre o ninguna.  Medido con un reconocedor de voz sobre las
 # mismas frases: Riccardo 37 de 43 palabras y Nicola 43; una voz de hombre
-# aguda 37 de 44 y Dora 44.  Las licencias (para los créditos) van en CREDITS.
+# aguda 37 de 44 y Dora 44.  Y las preguntas en portugués oídas como pregunta:
+# Faber 4 de 8, Cadu 3, Jeff 5, Alex 7 y Dora 7.  Las licencias (para los créditos) van en CREDITS.
 VOICES = {
     "it": {"": ("it_IT-paola-medium", 1.0), "lec": ("kokoro/if_sara", 1.0),
            "f1": ("it_IT-paola-medium", 1.0), "f2": ("it_IT-serena-medium", 1.0), "f3": ("it_IT-paola-medium", 1.1),
            "m1": ("kokoro/im_nicola", 1.0), "m2": ("kokoro/im_nicola", 0.93), "m3": ("kokoro/im_nicola", 1.07)},
-    "pt": {"": ("pt_BR-faber-medium", 1.0), "lec": ("kokoro/pm_alex", 1.0),
-           "m1": ("pt_BR-faber-medium", 1.0), "m2": ("pt_BR-cadu-medium", 1.0), "m3": ("pt_BR-jeff-medium", 1.0),
+    "pt": {"": ("kokoro/pm_alex", 1.0), "lec": ("kokoro/pm_alex", 1.0),
+           "m1": ("kokoro/pm_alex", 1.0), "m2": ("kokoro/pm_alex", 0.93), "m3": ("kokoro/pm_alex", 1.07),
            "f1": ("kokoro/pf_dora", 1.0), "f2": ("kokoro/pf_dora", 0.94), "f3": ("kokoro/pf_dora", 1.06)},
     "de": {"": ("de_DE-thorsten-medium", 1.0),
            "m1": ("de_DE-thorsten-medium", 1.0), "m2": ("de_DE-thorsten-medium", 0.92), "m3": ("de_DE-thorsten-medium", 1.08),
