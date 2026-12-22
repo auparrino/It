@@ -31,9 +31,9 @@
 
   function indice(P, course) {
     var out = [];
-    var add = function (k, t, d, w, go, mas) {
+    var add = function (k, t, d, w, go, mas, texto) {
       t = limpio(t); d = limpio(d);
-      if (t) out.push({ k: k, t: t, d: d, w: w || 1, go: go, a: norma(t), b: norma(d + " " + (mas || "")) });
+      if (t) out.push({ k: k, t: t, d: d, w: w || 1, go: go, a: norma(t), b: norma(d + " " + (mas || "")), c: texto || "" });
     };
     ((course && course.weeks) || []).forEach(function (w) {
       ((w.lesson && w.lesson.blocks) || []).forEach(function (b, i) { add("leccion", b.h || w.title, w.title, w.week, ["bloque", String(i)], b.r + " " + (b.warn || "") + " " + w.focus); });
@@ -42,9 +42,9 @@
     var L = P.Letture, ser = {};
     if (L) {
       L.SERIES.forEach(function (s) { ser[s.id] = s.name; });
-      L.EPISODI.forEach(function (e) { add("leer", e.title, ser[e.series] + (e.grammar ? " · " + e.grammar : ""), e.week, ["ep", e.id], (e.area || "") + " " + (e.tema || "")); });
+      L.EPISODI.forEach(function (e) { add("leer", e.title, ser[e.series] + (e.grammar ? " · " + e.grammar : ""), e.week, ["ep", e.id], (e.area || "") + " " + (e.tema || ""), e.text); });
     }
-    if (P.Puntate) P.Puntate.eps().forEach(function (e) { add("leer", e.title, e.story.title + " · episodio " + e.n, e.week, ["puntata", e.id], e.story.titleEs + " " + e.story.blurb + " " + (e.idea ? e.idea.who + " " + e.idea.title : "")); });
+    if (P.Puntate) P.Puntate.eps().forEach(function (e) { add("leer", e.title, e.story.title + " · episodio " + e.n, e.week, ["puntata", e.id], e.story.titleEs + " " + e.story.blurb + " " + (e.idea ? e.idea.who + " " + e.idea.title : ""), e.text); });
     if (P.Reale) (P.Reale.DATA || []).forEach(function (t, i) { add("leer", t.title, "Un texto de verdad", 4 * (i + 1), ["reale", t.id], t.es || t.about || ""); });
     if (P.RADIO_DATA) (P.RADIO_DATA.EPISODI || []).forEach(function (e) { add("escucha", e.title, e.genre, e.week, ["radio", String(e.week)], e.es); });
     if (P.TRAMO_DATA) (P.TRAMO_DATA.SETTIMANE || []).forEach(function (s) {
@@ -74,6 +74,8 @@
         if (at === 0) s += e.a.length === ws[j].length ? 12 : 8;
         else if (at > 0) s += /[^\wͰ-Ͽ]/.test(e.a[at - 1]) ? 6 : 3;
         else if (e.b.indexOf(ws[j]) >= 0) s += new RegExp("(^|[^\\wͰ-Ͽ])" + ws[j].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(e.b) ? 2 : 0.5;
+        // a name inside a text (Matteotti): the last to come
+        else if (ws[j].length > 4 && e.c) { if (!e.cn) e.cn = norma(e.c); if (e.cn.indexOf(ws[j]) < 0) return; s += 0.2; }
         else return;
       }
       // «dem» is a word one looks for as a rule before as a dictionary entry

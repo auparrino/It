@@ -282,6 +282,21 @@
        a silent pass (no strictMarks). */
     grade: {},
 
+    /* Los dos pasados con color (colores.js), desde la semana que los
+       contrasta: el passato prossimo y el remoto, y el imperfetto. */
+    color: root.Colores && Colores.pasados({
+      semana: 15, inf: /(are|ere|ire|rre)$/, pres: "presente", otros: ["futuro", "condizionale", "congiuntivo", "congImperfetto"], imperf: "imperfetto", perf: "passatoRemoto",
+      si: { ero: "dur", eri: "dur", era: "dur", eravamo: "dur", erano: "dur" }, fuera: /[aei]tevi$/,
+      aux: { ho: "avere", hai: "avere", ha: "avere", abbiamo: "avere", avete: "avere", hanno: "avere",
+             sono: "essere", sei: "essere", "è": "essere", siamo: "essere", siete: "essere" },
+      refl: { mi: 1, ti: 1, si: 1, ci: 1, vi: 1, se: 1, "s": 1 },
+      medio: { "già": 1, non: 1, mai: 1, ancora: 1, sempre: 1, appena: 1, anche: 1, subito: 1, "più": 1, quasi: 1, proprio: 1, solo: 1 },
+      antes: { avevo: 1, avevi: 1, aveva: 1, avevamo: 1, avevate: 1, avevano: 1, ero: 1, eri: 1, era: 1, eravamo: 1, eravate: 1, erano: 1 },
+      // look like a past and are not (or not always)
+      no: { operai: 1, ridai: 1, stai: 1, dai: 1, sai: 1, fai: 1, vai: 1, mai: 1, "sì": 1, "così": 1, "lì": 1, "né": 1, "perché": 1, voi: 1 },
+      why: { ter: "Pasó y terminó: un hecho con principio y fin.", dur: "Venía pasando: cómo era, qué se hacía, el fondo de lo que pasa." }
+    }),
+
     /* The save (engine.js): extra fields of a new save, the renumbering of
        the old syllabus and the old goal scale. */
     save: {

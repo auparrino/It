@@ -240,6 +240,16 @@
        que falta (chama se por chama-se) también es «casi» (hyphen). */
     grade: { strictMarks: true, graveIsGrammar: true, hyphen: true },
 
+    /* Los dos pasados con color (colores.js), desde la semana que los
+       contrasta: el pretérito perfeito y el imperfeito. */
+    color: root.Colores && Colores.pasados({
+      semana: 15, inf: /[aeioôó]r$/, pres: "presente", imperf: "imperfeito", perf: "perfeito", fuera: /(áveis|íveis|íeis)$/,
+      antes: { tinha: 1, tinhas: 1, "tínhamos": 1, tinham: 1, havia: 1, haviam: 1 },
+      pp: /(ado|ido|ído|to|sto|erto|eito|ito|osto|indo|go|ue)$/,
+      no: { dia: 1, tia: 1, mia: 1, para: 1, dai: 1, vai: 1, sai: 1, cai: 1 },
+      why: { ter: "Pasó y terminó: un hecho con principio y fin.", dur: "Venía pasando: cómo era, qué se hacía, el fondo de lo que pasa." }
+    }),
+
     save: {
       blank: { syllabusV: 1 },
       syllabus: migrateSyllabus

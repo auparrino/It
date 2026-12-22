@@ -43,9 +43,9 @@ function chromiumPath() {
   }
   // the week's page: Path, then the week's dot
   async function week(page, n) {
-    await page.click('[data-tab="percorso"]');
+    await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]");
     await page.waitForSelector('[data-week="' + n + '"]', { timeout: 5000 });
-    await page.click('[data-week="' + n + '"]');
+    await page.click('[data-week="' + n + '"]'); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForSelector(".wwords", { timeout: 5000 });
   }
 

@@ -22,7 +22,7 @@ ok(Boot.coreFiles().indexOf("js/estrategia.js") >= 0, "el service worker guarda 
 var APP = fs.readFileSync(path.join(pack.DOCS, "js", "app.js"), "utf8");
 ok(/Estrategia\.before\(wk, kind, done, start\)/.test(APP), "la misión tocada pasa por la estrategia");
 ok(/data-m\][\s\S]{0,200}missionTap\(b\.dataset\.m, b\.dataset\.arg/.test(APP), "los botones de misión del percorso usan missionTap");
-ok(/missionTap\(nm\.kind, nm\.arg, false, w\.week, function \(\) \{ view\.tab = "percorso"; \}\)/.test(APP), "«Seguir» en Oggi también, y cambia de pestaña solo al empezar (cerrar la hoja deja en Oggi)");
+ok(/missionTap\(nm\.kind, nm\.arg, false, view\.week, function \(\) \{ view\.tab = "percorso"; \}\)/.test(APP), "«Seguir» en Oggi también, y cambia de pestaña solo al empezar (cerrar la hoja deja en Oggi)");
 ok(/Estrategia\.reflectLine\(state, prevWk\)/.test(APP), "el cierre semanal muestra los 👍/👎");
 ok(/id="stratset"/.test(APP) && /Estrategia\.setOff\(state, !sts\.checked\)/.test(APP), "Ajustes las prende y apaga");
 ok(/Estrategia\.init\(/.test(APP), "app.js le pasa el estado");

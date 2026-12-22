@@ -93,7 +93,7 @@ function fakeGitHub() {
   const pc = await open("pc", { width: 1366, height: 768 }, "ghp_prueba");
   const nav = await pc.evaluate(() => { const r = document.querySelector("#nav").getBoundingClientRect(); return { top: r.top, bottom: r.bottom, h: innerHeight }; });
   check(nav.bottom < 120, "las pestañas no están arriba (bottom " + nav.bottom + ")");
-  await pc.click('#nav [data-tab="percorso"]');
+  await pc.click("#nav [data-tab=oggi]"); await pc.click("#app [data-tab=percorso]");
   check(await pc.evaluate(() => window.__test.screen() === "percorso"), "la pestaña de arriba no cambia de pantalla");
   await pc.click('#nav [data-tab="oggi"]');
   await snap(pc, "pc-hoy");
@@ -227,10 +227,10 @@ function fakeGitHub() {
   await pc.click("#quit").catch(() => {});
   await pc.waitForTimeout(300);
   await pc.evaluate(() => { const s = window.__test.state(); s.read[1] = Date.now(); window.Frasi.ALL.slice(0, 14).forEach((f) => { s.cards[f.id] = s.cards[f.id] || { s: 3, d: 5, last: Date.now(), seen: 2, ok: 2, reps: 2, interval: 3, due: Date.now() + 3 * 864e5 }; }); });
-  await pc.click('#nav [data-tab="percorso"]');
+  await pc.click("#nav [data-tab=oggi]"); await pc.click("#app [data-tab=percorso]");
   await pc.click('#nav [data-tab="oggi"]');
   await pc.waitForSelector("#lamposcritto", { timeout: 5000 }).catch(() => errors.push("en la computadora no aparece el Lampo escrito"));
-  const cols = await pc.evaluate(() => { const a = document.querySelector(".oggi-main"), b = document.querySelector(".oggi-side"); if (!a || !b) return null; const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect(); return { side: rb.left >= ra.right, open: !!document.querySelector("#masoggi").open }; });
+  const cols = await pc.evaluate(() => { const a = document.querySelector(".cam-main"), b = document.querySelector(".cam-side"); if (!a || !b) return null; const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect(); return { side: rb.left >= ra.right, open: !!document.querySelector("#masoggi").open }; });
   check(!!cols && cols.side && cols.open, "Oggi no quedó en dos columnas con «Más» abierto: " + JSON.stringify(cols));
   await snap(pc, "pc-hoy-dos-columnas");
   await pc.click("#lamposcritto");

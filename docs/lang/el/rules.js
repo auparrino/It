@@ -179,7 +179,123 @@
   // What is left after the common stem when the difference is an ending.
   var ENDING = /^(|ς|ν|ω|ώ|ει|εις|α|ας|ες|ε|η|ης|ο|ος|ου|οι|ων|ους|ουμε|ετε|ουν|άω|άς|άει|άμε|άτε|άνε|αμε|ατε|αν|ι|ια)$/;
 
+  /* ------------------------------------------------------ el color del género */
+
+  /* El género en griego, con color (colores.js y app.js genderPaint): el
+     artículo y lo que lo sigue hasta el sustantivo.  Los sustantivos salen de
+     las palabras del curso (ο δρόμος, η πόλη, το παιδί) y se reconocen en
+     cualquier caso por su raíz; de los que no están, solo se pinta lo que el
+     artículo asegura.  τον, την, το, τα, τις, τους, του y της también son
+     pronombres (τον βλέπω, το σπίτι του): sin un sustantivo conocido detrás,
+     no se pintan. */
+  var E_LEX = {};
+  var E_ART = { "ο": "m", "η": "f", "το": "n", "τον": "m", "την": "f", "τη": "f", "του": "mn", "της": "f", "οι": "mf", "τα": "n", "τους": "m", "τις": "f", "των": "mfn",
+                "στον": "m", "στην": "f", "στη": "f", "στο": "n", "στους": "m", "στις": "f", "στα": "n", "ένας": "m", "έναν": "m", "ένα": "n", "ενός": "mn", "μια": "f", "μία": "f", "μιας": "f" };
+  // never a pronoun: the gender is sure even with a noun the course does not teach
+  var E_SEG = { "ο": 1, "η": 1, "στον": 1, "στην": 1, "στη": 1, "στο": 1, "στους": 1, "στις": 1, "στα": 1, "ένας": 1 };
+  // how a word that agrees can end after each article
+  var E_FIN = { "ο": /(ς|ων|υ)$/, "η": /[ηαωυ]$/, "το": /([οιυα]|ος|ν)$/, "τον": /[οαηεω]ν?$/, "την": /[ηαωο]$/, "τη": /[ηαωο]$/, "του": /(ου|η|α|ος|ους|εα)$/, "της": /ς$/, "οι": /(οι|ες|εις)$/, "τα": /[αη]$/,
+                "τους": /(ους|ες|εις)$/, "τις": /(ες|εις|ους)$/, "των": /ων$/ };
+  E_FIN["στον"] = E_FIN["έναν"] = E_FIN["τον"]; E_FIN["στην"] = E_FIN["στη"] = E_FIN["μια"] = E_FIN["μία"] = E_FIN["την"]; E_FIN["στο"] = E_FIN["ένα"] = E_FIN["το"];
+  E_FIN["στους"] = E_FIN["τους"]; E_FIN["στις"] = E_FIN["τις"]; E_FIN["στα"] = E_FIN["τα"]; E_FIN["ένας"] = E_FIN["ο"]; E_FIN["ενός"] = E_FIN["του"]; E_FIN["μιας"] = E_FIN["της"];
+  // words that never go between an article and its noun
+  var E_NO = { "και": 1, "κι": 1, "που": 1, "να": 1, "δεν": 1, "δε": 1, "μην": 1, "θα": 1, "αλλά": 1, "ότι": 1, "πως": 1, "όταν": 1, "αν": 1, "ή": 1, "από": 1, "για": 1, "με": 1, "σε": 1, "ως": 1, "προς": 1, "μέχρι": 1, "χωρίς": 1,
+               "είναι": 1, "ήταν": 1, "έχει": 1, "έχω": 1, "έχουν": 1, "είχε": 1, "μου": 1, "σου": 1, "μας": 1, "σας": 1, "όμως": 1, "γιατί": 1, "ακόμα": 1, "πάνω": 1, "κάτω": 1, "μέσα": 1, "έξω": 1, "τώρα": 1, "πολύ": 1, "λοιπόν": 1 };
+  var E_LABEL = { m: "masculino", f: "femenino", n: "neutro" };
+  var E_END = ["ματος", "ματων", "ματα", "μα", "αδες", "αδων", "εων", "εις", "εας", "εα", "εις", "ους", "ος", "ου", "οι", "ων", "ας", "ες", "ης", "ια", "ιου", "ιων", "ο", "ε", "α", "η", "ι", "υ", "ω", "ς", ""];
+  function eSin(w) { return String(w || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function eRaices(w) {
+    var s = eSin(w), out = [];
+    E_END.forEach(function (e) { if (s.length - e.length >= 3 && s.slice(s.length - e.length) === e) { var r = s.slice(0, s.length - e.length); if (out.indexOf(r) < 0) out.push(r); } });
+    return out;
+  }
+  var E_ART1 = { "ο": "m", "η": "f", "το": "n" };
+  function eAdd(art, noun) {
+    var g = E_ART1[art], r = eRaices(noun)[0];
+    if (!g || !r || /\s/.test(noun)) return;
+    // the root of the noun as the dictionary gives it: one ending off, the longest
+    var x = E_LEX[r] || (E_LEX[r] = {});
+    x[g] = 1;
+  }
+  function eLearn(course) {
+    ((course && course.weeks) || []).forEach(function (w) {
+      (w.vocab || []).forEach(function (v) {
+        String(v[0]).split(/\s*\/\s*/).forEach(function (one) { var m = /^(ο|η|το)\s+([\u0370-\u03ff\u1f00-\u1fff]+)$/.exec(one.trim()); if (m) eAdd(m[1], m[2]); });
+      });
+    });
+    return Object.keys(E_LEX).length;
+  }
+  // The gender of a noun of the course among those its article allows, or null.
+  function eOf(art, noun) {
+    var ok = E_ART[art] || "", g = {}, n = 0;
+    eRaices(noun).forEach(function (r) { Object.keys(E_LEX[r] || {}).forEach(function (k) { if (ok.indexOf(k) >= 0 && !g[k]) { g[k] = 1; n++; } }); });
+    return n === 1 ? Object.keys(g)[0] : null;
+  }
+  var E_PREP = { "από": 1, "για": 1, "με": 1, "χωρίς": 1, "μέχρι": 1, "ως": 1, "προς": 1, "κατά": 1, "μετά": 1, "σαν": 1 };
+  function ePorque(art, g, prev) {
+    var h = E_LABEL[g] + " · ", a = eSin(art);
+    if (/^στ/.test(a)) return h + "acusativo, porque va con «σε» (" + art + " = σε + " + art.slice(1) + ")";
+    if (/^(του|της|των|ενος|μιας)$/.test(a)) return h + "genitivo: de quién";
+    if (E_PREP[prev]) return h + "acusativo, porque va después de «" + prev + "»";
+    if (/^(ο|η|οι|ενας)$/.test(a)) return h + "nominativo: quién lo hace o qué es";
+    if (/^(τον|την|τη|τους|τις|εναν)$/.test(a)) return h + "acusativo: lo que recibe la acción";
+    return h + "igual en nominativo y en acusativo";
+  }
+  function eMarks(texto) {
+    var t = String(texto || ""), ws = [], out = [], m, re = /[\u0370-\u03ff\u1f00-\u1fff]+/g;
+    while ((m = re.exec(t))) ws.push({ w: m[0], low: m[0].toLowerCase(), at: m.index, end: m.index + m[0].length });
+    var junto = function (i) { return ws[i + 1] && /^[ \u00a0]+$/.test(t.slice(ws[i].end, ws[i + 1].at)); };
+    for (var i = 0; i < ws.length; i++) {
+      var art = ws[i].low, g = null, last = -1, k = i;
+      if (!E_ART[art]) continue;
+      // «Η» in capitals and «ή» (or) are not the same word: ή has its accent
+      while (k < i + 3 && junto(k)) {
+        k++;
+        var w = ws[k];
+        if (E_ART[w.low] || E_NO[w.low]) break;
+        // «το γράφει»: a verb, however much it looks like το γραφείο
+        if (/ει$/.test(eSin(w.low)) && !/^(τις|τους|οι|στις|στους)$/.test(art)) break;
+        var name = /^[\u0391-\u03ab\u0386-\u038f]/.test(w.w), sure = eOf(art, w.low);
+        if (sure && E_FIN[art].test(eSin(w.low))) { g = sure; last = k; break; }
+        if (!E_FIN[art].test(eSin(w.low))) break;
+        // a name (ο Νίκος, στην Αθήνα): the article says it
+        if (name && E_ART[art].length === 1) { g = E_ART[art]; last = k; break; }
+        if (E_SEG[art] && last < 0) { g = E_ART[art]; last = k; }
+      }
+      if (!g) { if (E_SEG[art] && junto(i) && !E_ART[ws[i + 1].low]) out.push({ at: ws[i].at, len: ws[i].w.length, art: ws[i].w, c: E_ART[art], w: ws[i].w, why: ePorque(art, E_ART[art], i ? ws[i - 1].low : "") }); continue; }
+      out.push({ at: ws[i].at, len: ws[last].end - ws[i].at, art: ws[i].w, noun: ws[last].w, c: g, w: t.slice(ws[i].at, ws[last].end), why: ePorque(art, g, i && junto(i - 1) ? ws[i - 1].low : "") });
+      i = last;
+    }
+    return out;
+  }
+  // The words of the week, the lesson and what was already answered (app.js genderPaint).
+  function ePaint(el) {
+    if (!el || !el.ownerDocument) return 0;
+    var doc = el.ownerDocument, nodes = [], n = 0;
+    (function walk(x) {
+      for (var c = x.firstChild; c; c = c.nextSibling) {
+        if (c.nodeType === 3) { if (/[\u0370-\u03ff]/.test(c.nodeValue)) nodes.push(c); }
+        else if (c.nodeType === 1 && !/^(SCRIPT|STYLE|TEXTAREA|INPUT|SELECT|OPTION|svg)$/.test(c.nodeName) && !/\bgen\b/.test(c.getAttribute("class") || "")) walk(c);
+      }
+    })(el);
+    nodes.forEach(function (nd) {
+      eMarks(nd.nodeValue).reverse().forEach(function (mk) {
+        var mid = nd.splitText(mk.at), s = doc.createElement("span");
+        mid.splitText(mk.len);
+        s.className = "gen gen-" + mk.c;
+        s.setAttribute("title", E_LABEL[mk.c]);
+        s.textContent = mid.nodeValue;
+        mid.parentNode.replaceChild(s, mid);
+        n++;
+      });
+    });
+    return n;
+  }
+
   LANG.rules = {
+    gender: { learn: eLearn, of: eOf, marks: eMarks, paint: ePaint, noticeHtml: function () { return ""; }, LABEL: E_LABEL, ARTS: ["ο", "η", "το"], size: function () { return Object.keys(E_LEX).length; } },
+    color: { nombre: "Género", marcas: eMarks, ley: [["m", "ο"], ["f", "η"], ["n", "το"]] },
+
     /* Corrección (engine.js grade).  El acento cuenta (πότε ≠ ποτέ): el que
        falta es «casi»; uno en otra sílaba es otra palabra (strictMarks).
        Las mayúsculas no cuentan.  La sigma final (ς) y la otra (σ) son la

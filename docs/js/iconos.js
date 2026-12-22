@@ -61,6 +61,10 @@
     pc: '<rect x="4" y="5" width="16" height="10.5" rx="1.5"/><path d="M2.5 19h19"/>',
     celu: '<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>',
     estrella: '<path d="M12 3.5l2.6 5.5 6 .8-4.4 4.2 1.1 6L12 17.1 6.7 20l1.1-6L3.4 9.800l6-.8z"/>',
+    progreso: '<path d="M4 19h16M6 15l4-5 3.5 3L19 6M19 6h-4M19 6v4"/>',
+    frasco: '<path d="M9.5 3h5M10.5 3v6L5 18.5A1.5 1.5 0 0 0 6.3 21h11.4a1.5 1.5 0 0 0 1.3-2.5L13.5 9V3M7.5 15h9"/>',
+    banco: '<path d="M4 9l8-5 8 5zM6 9v8M10 9v8M14 9v8M18 9v8M3.5 20h17"/>',
+    ajustes: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/>',
     ficha: '<path d="M5 4h14v16H5zM8.5 9h7M8.5 13h7M8.5 17h4"/>'
   };
   var E = {
@@ -69,7 +73,7 @@
     "🔁": "repaso", "🔒": "cerrado", "🔓": "abierto", "☕": "pausa", "⚡": "rayo", "⌨️": "pc", "🧠": "idea", "💡": "idea", "⏱️": "reloj", "📅": "calendario",
     "🧩": "piezas", "🔧": "llave", "🌉": "puente", "🪤": "cambio", "🔍": "buscar", "🔎": "buscar", "💼": "maletin", "🗣️": "charla", "🗺️": "mapa", "🧭": "camino",
     "💾": "guardar", "📂": "carpeta", "📬": "carta", "📻": "radio", "📰": "diario", "📦": "caja", "🔀": "cambio", "🧰": "caja", "▶︎": "seguir", "▶": "seguir",
-    "💻": "pc", "📱": "celu", "📲": "celu", "📄": "ficha", "🏋️": "practica", "⏸️": "pausa", "🎬": "historia", "📤": "carta", "👤": "yo", "🃏": "ficha", "🎻": "meta"
+    "💻": "pc", "📱": "celu", "📲": "celu", "📄": "ficha", "🏋️": "practica", "⏸️": "pausa", "🎬": "historia", "📤": "carta", "👤": "yo", "🃏": "ficha", "🎻": "meta", "📈": "progreso", "📊": "progreso", "🧪": "frasco", "🏦": "banco", "💬": "charla", "⚙️": "ajustes", "🏅": "copa", "🧬": "piezas", "🤖": "idea", "✨": "estrella", "⭐": "estrella"
   };
 
   function svg(k, size, cls) {
@@ -90,7 +94,7 @@
   }
 
   // Where the interface writes a sign, not content.
-  var SEL = ".mi, .bigbtn .e, .lab .e, .mode, .say, .btn, .tab, h1, h2, h3, summary, .capa-t, .mas-t, .weekcard > .muted, .bigplay, .install b, .fare";
+  var SEL = ".mi, .bigbtn .e, .lab .e, .mode, .say, .btn, .tab, h1, h2, h3, summary, .capa-t, .mas-t, .weekcard > .muted, .capa-m, .capa-input, .badge-new, .bigplay, .install b, .fare";
   function pinta(raiz) {
     if (!raiz || !raiz.querySelectorAll) return 0;
     var n = 0;

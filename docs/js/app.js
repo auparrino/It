@@ -1134,8 +1134,8 @@
     var pendHtml = pend ? '<div class="card tira"><span><small>Dejaste a medias</small><b>' + esc(pendingTitle(pend)) + "</b></span>" +
         '<button class="btn" id="resume">Seguir</button><button class="mode" id="discard" aria-label="Descartar lo que quedó a medias">' + Iconos.svg("x") + "</button></div>" : "";
 
-    // Until the first lesson: the card that starts it, and the path below.
-    if (top.first) return caminoHtml(w, { today: true, top: pendHtml + top.html, side: "" }) + versionLine();
+    // Until the first lesson: the path alone, with one line that says how it goes.
+    if (top.first) return caminoHtml(w, { today: true, top: pendHtml + (pend ? "" : '<p class="lead">Un paso por vez: el primero es la lección. Lo demás del día aparece después.</p>'), side: "" }) + versionLine();
     // «Never two days in a row» (plan 1.3): if yesterday had nothing and today
     // has nothing yet, the top is only the 2-minute button (the return card,
     // after three days away, has its own).
@@ -1334,7 +1334,7 @@
     var rv = reviewFirst(), html = "";
     if (rv.first && nm && !back) {
       var tanda = Math.min(20, rv.left), rr = readingReview();
-      html += '<div class="card aviso" id="weektop"><b>🔁 Primero, el repaso de hoy: ' + tanda + (tanda === 1 ? " ficha" : " fichas") + "</b>" +
+      html += '<div class="card aviso"><b>🔁 Primero, el repaso de hoy: ' + tanda + (tanda === 1 ? " ficha" : " fichas") + "</b>" +
         '<span class="muted">' + (rv.backlog ? "Con dos tandas por día de estudio te ponés al día en unos " + Math.ceil(rv.due / 40) + " días."
           : rv.done ? "Ya hiciste " + rv.done + " hoy; con esta tanda queda al día." : "Unos " + Math.max(2, Math.round(tanda / 4)) + " minutos. Lo que repasás a tiempo no se olvida.") + "</span>" +
         '<span class="row">' + (rr ? readingReviewBtn(rr, "btn") : "") + '<button class="btn' + (rr ? " ghost" : "") + '" id="herorev">' + (rr ? "Con fichas" : "Repasar") + "</button></span></div>";
@@ -1361,7 +1361,7 @@
         go: 'id="heronext"', label: name + ": " + plainText(nx.title) + (st === "ya" ? ", hecho" : st === "ac" ? ", el que sigue" : "") };
     });
     return '<div class="cam">' +
-      '<div class="cam-main">' + Camino.hero({ title: w.title, kick: kick, night: night() }) +
+      '<div class="cam-main" id="weektop">' + Camino.hero({ title: w.title, kick: kick, night: night() }) +
         (o.top ? '<div class="over">' + o.top + "</div>" : "") +
         Camino.sendero(nodes, { w: trailWidth(), night: night() }) + "</div>" +
       '<div class="cam-side">' + todoHtml(w, o) + (o.side || "") + "</div></div>";
@@ -1685,7 +1685,7 @@
     var week = Math.min(state.unlocked || 1, 52), C = window.Capas;
     var fold = C ? C.fold : function (k, t, m, body) { return "<h2>" + t + "</h2>" + body; };
     var noH2 = function (h) { return String(h || "").replace(/^\s*<h2>[\s\S]*?<\/h2>/, ""); };
-    var html = '<button class="btn ghost" id="toio">← ' + UI.me + "</button>" + "<h1>" + UI.train + "</h1>" +
+    var html = '<button class="btn ghost" id="tobib">← ' + TABS[1][2] + "</button>" + "<h1>" + UI.train + "</h1>" +
       '<p class="lead">Forma y fluidez: bloques listos para hablar, el oído, los errores que más te cuestan. ' +
       "Arriba, lo de esta semana; lo demás, en las secciones.</p>";
 
@@ -1839,7 +1839,7 @@
       return C ? C.seasons(key, items, week, sNames) : '<div class="eps">' + items.map(function (x) { return x.html; }).join("") + "</div>";
     };
     var count = function (list) { return list.filter(function (ep) { return done[ep.id]; }).length + " / " + list.length; };
-    var html = '<button class="btn ghost" id="toio">← ' + UI.me + "</button>" + "<h1>" + UI.read + "</h1>" +
+    var html = '<button class="btn ghost" id="tobib">← ' + TABS[1][2] + "</button>" + "<h1>" + UI.read + "</h1>" +
       '<p class="lead">Leer y escuchar mucho, entendiendo casi todo, es de lo que más hace crecer una lengua. ' +
       "Tocá las palabras subrayadas para ver qué significan.</p>";
 
@@ -1984,7 +1984,7 @@
     if (mode !== "hunt" && Letture.mcTargets) Letture.mcTargets(ep).forEach(function (i) { mc[i] = 1; });
     var toks0 = Letture.allTokens(ep);
     Object.keys(mc).forEach(function (i) { if (mcDone[Letture.core(toks0[i])]) delete mc[i]; });
-    return '<div class="text' + (mode === "hunt" ? " hunt" : "") + (enh ? " enh" : "") + '" lang="' + LG.tts + '">' +
+    return (mode === "hunt" ? "" : Colores.barra(state)) + '<div class="text' + (mode === "hunt" ? " hunt" : "") + (enh ? " enh" : "") + '" lang="' + LG.tts + '">' +
       Letture.paragraphs(ep).map(function (par) {
         return "<p>" + Letture.tokens(par).map(function (t) {
           var i = k++;
@@ -2198,6 +2198,38 @@
     box.classList.add("has-ref");
     clearTimeout(showGloss.t);
     showGloss.t = setTimeout(function () { box.classList.remove("on"); }, 7000);
+  }
+
+  /* Reading with colors (colores.js): the marks go on the words of the text
+     already drawn, and a marked word tells why it is that way. */
+  function wireColores() {
+    if (!Colores.hay(state)) return;
+    // nothing to color in this text: no switch either
+    var n = Colores.lectura(app(), state), bar = $(".colores");
+    if (bar && Colores.prendido(state)) bar.hidden = !n;
+    on("#colorsw", function () {
+      state.color = !Colores.prendido(state);
+      persist();
+      var old = $(".colores"), t = document.createElement("div");
+      t.innerHTML = Colores.barra(state);
+      old.parentNode.replaceChild(t.firstChild, old);
+      wireColores();
+      $("#colorsw").focus();
+    });
+    app().querySelectorAll(".text:not(.hunt) .w").forEach(function (w) {
+      if (w.classList.contains("gl") || w.classList.contains("mcg")) return;
+      w.onclick = w.dataset.why ? function () { showGloss(w.dataset.cw); glossWhy(w); } : null;
+    });
+  }
+  function glossWhy(w) {
+    var box = $("#glossbox"), p;
+    if (!box || !w || !w.dataset.why || !Colores.prendido(state)) return;
+    p = document.createElement("small");
+    p.className = "gw";
+    p.textContent = w.dataset.why;
+    box.appendChild(p);
+    clearTimeout(showGloss.t);
+    showGloss.t = setTimeout(function () { box.classList.remove("on"); }, 6500);
   }
 
   function showGloss(txt) {
@@ -5693,27 +5725,6 @@
 
   /* ------------------------------------------------------------------- eu */
 
-  /* «Todo el material» (3.4): Allena and Leggi left the bar (their things
-     live in each week of the percorso), but the whole library stays one
-     tap away: every reading and listening, the Library, your stories, the
-     reading speed, all the practice, and «Consultar». */
-  function allMaterialCard() {
-    var all = UI.allTabs || [["frasi", "🚣", UI.train], ["leggi", "📖", UI.read]];
-    var desc = { frasi: "la práctica de todas las semanas: frases, Laboratorio, duelos, Banco, escritura guiada, " +
-                   (window.Trabajo && Trabajo.scenes().length ? "las escenas de trabajo, " : "") + "Tres lenguas",
-                 leggi: "todas las lecturas y escuchas, la Biblioteca, tus cuentos y tu velocidad de lectura" };
-    // optional: a package can say what its tabs hold (German, under construction)
-    var own = UI["allDesc"] || {};
-    Object.keys(own).forEach(function (k) { desc[k] = own[k]; });
-    return '<div class="card allmat"><h2>📦 Todo el material</h2>' +
-      '<p class="muted small">Lo de cada semana está en la página de esa semana. Acá, todo junto:</p>' +
-      '<div class="labs">' + all.map(function (t) {
-        return '<button class="lab" data-goto="' + t[0] + '"><span class="e">' + t[1] + "</span><b>" + esc(t[2]) + '</b><span class="muted">' + desc[t[0]] + "</span></button>";
-      }).join("") +
-      (window.Capas ? '<button class="lab" data-goto="consultar"><span class="e">🔎</span><b>Consultar</b><span class="muted">diccionario, «Mi gramática» y cómo se usa una palabra</span></button>' : "") +
-      "</div></div>";
-  }
-
   function renderIo() {
     var lv = Engine.levelFor(state.xp);
     var phrasesKnown = Object.keys(state.cards).filter(function (k) {
@@ -5730,7 +5741,7 @@
         (nextRank ? " · próximo rango: <b>" + esc(nextRank[1]) + "</b> en el nivel " +
           nextRank[0] : "") + "</div></div>") +
       (window.Progreso ? Progreso.summaryCard() : "") +
-      allMaterialCard() + (window.Libro ? Libro.card() : "") +
+      (window.Libro ? Libro.card() : "") +
       switchCard() +
 
       '<div class="card"><h2>Ajustes</h2>' +
@@ -6462,6 +6473,7 @@
     renderNav();
     wire();
     Iconos.pinta(app());
+    wireColores();
     if (s === "ubicacion" && window.Ubicacion) Ubicacion.wire(app());
     growBoxes();
     // a round just ended, or a calm screen: the moment to sync (nubeTick)
@@ -6584,7 +6596,7 @@
 
     on("#back", function () { go("percorso"); });
     on("#toggi", function () { go("oggi"); });
-    on("#toio", function () { go("io"); });
+    on("#tobib", function () { go("biblio"); });
     on("#ubicgo", function () { startUbicacion(); });
     on("#ubicno", function () { state.ubicacion = { at: Date.now(), no: true }; persist(); render(); });
     if (window.TresLenguas) TresLenguas.wire(app(), {
@@ -6798,6 +6810,7 @@
     document.querySelectorAll("[data-gl]").forEach(function (b) {
       b.onclick = function () {
         lookUp(glossIndex[+b.dataset.gl], Letture.bare(b.textContent), +b.dataset.gl);
+        glossWhy(b);
         speak(Letture.bare(b.textContent), false);
       };
     });

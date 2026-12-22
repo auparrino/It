@@ -46,7 +46,7 @@ function chromiumPath() {
       window.__test.fast = true;   // no double-tap guard between the taps of the test
       const s = window.__test.state();
       s.unlocked = w; s.onboard = { step: 3, at: Date.now() }; s.xp = 500; s.totals.attempts = 300;
-      const b = document.querySelector("[data-tab='percorso']"); if (b) b.click();
+      const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click();
     }, W);
     await page.waitForTimeout(300);
     if (!(await click('.dot[data-week="' + W + '"]')) && !(await click('[data-week="' + W + '"]'))) { errors.push(code + ": no encontré la semana " + W); continue; }
@@ -76,7 +76,7 @@ function chromiumPath() {
     const scr = await page.evaluate(() => window.__test.screen());
     if (scr !== "gioco") errors.push(code + ": «Empezar» no abrió la misión (" + scr + ")");
     // back to the week: the same mission goes straight on
-    await page.evaluate((w) => { const b = document.querySelector("[data-tab='percorso']"); if (b) b.click(); }, W);
+    await page.evaluate((w) => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); }, W);
     await page.waitForTimeout(300);
     await click('.dot[data-week="' + W + '"]') || await click('[data-week="' + W + '"]');
     await page.waitForTimeout(300);
@@ -84,7 +84,7 @@ function chromiumPath() {
     await page.waitForTimeout(300);
     if (await page.$("#stratsheet")) errors.push(code + ": la estrategia volvió a aparecer la misma semana");
     const toWeek = async () => {
-      await page.evaluate(() => { const b = document.querySelector("[data-tab='percorso']"); if (b) b.click(); });
+      await page.evaluate(() => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); });
       await page.waitForTimeout(300);
       await click('.dot[data-week="' + W + '"]');
       await page.waitForTimeout(300);
@@ -109,7 +109,7 @@ function chromiumPath() {
     } else errors.push(code + ": la semana no tiene «Superá la semana»");
     // turned off in the settings: Dominala, not seen yet, goes straight on
     await page.evaluate(() => { window.Estrategia.setOff(window.__test.state(), true); });
-    await page.evaluate(() => { const b = document.querySelector("[data-tab='percorso']"); if (b) b.click(); });
+    await page.evaluate(() => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); });
     await page.waitForTimeout(300);
     await click('.dot[data-week="' + W + '"]') || await click('[data-week="' + W + '"]');
     await page.waitForTimeout(300);

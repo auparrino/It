@@ -14,7 +14,7 @@ module.exports = async function radio(page, ctx) {
   // Allena / Leggi left the bar in 3.4: reached from Io → «Todo el material»
   const tab = async (t) => {
     if (await page.$("[data-tab='" + t + "']")) await page.click("[data-tab='" + t + "']");
-    else { await page.click("[data-tab='io']"); await page.waitForTimeout(250); await page.click("[data-goto='" + t + "']"); }
+    else { await page.click("[data-tab='biblio']"); await page.waitForTimeout(250); await page.click("[data-goto='" + t + "']"); }
     await page.waitForTimeout(350);
   };
   const prev = await page.evaluate(() => window.__test.state().unlocked);
@@ -22,7 +22,7 @@ module.exports = async function radio(page, ctx) {
 
   // the mission of week 6, from the percorso
   await tab("percorso");
-  await page.click("[data-week='6']");
+  await page.click("[data-week='6']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
   await page.waitForSelector(".missions");
   if (!(await page.$("[data-m='radio']"))) { fail("la semana 6 no tiene la misión de la radio"); return; }
   const title = (await page.textContent("[data-m='radio'] b")).trim();
