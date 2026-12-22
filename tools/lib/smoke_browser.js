@@ -40,7 +40,7 @@ function chromiumPath() {
 
 // What each language calls things (the first tab, the profile), to check that
 // the right package is on screen.
-const NAMES = { it: { today: "Oggi", me: "Io", other: "pt" }, pt: { today: "Hoje", me: "Eu", other: "it" } };
+const NAMES = { it: { today: "Percorso", me: "Io", other: "pt" }, pt: { today: "Trilha", me: "Eu", other: "it" } };
 
 /* The C1 exam, from its screen: the first version, every prova answered
    with the data (escucha con el monólogo y su tabla, lectura con la
@@ -228,10 +228,10 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     const onbTabs = await page.$$eval(".onb-tabs li", els => els.length);
     if (onbTabs !== 3) errors.push(code + ": «Cómo funciona» no nombra las tres pestañas (" + onbTabs + ")");
     await page.click("#obgo");
-    // Until the first lesson, a single card.
-    await page.waitForSelector("#hoyfirst", { timeout: 5000 });
-    const firstCards = await page.$$eval("#app .card", els => els.length);
-    if (firstCards !== 1) errors.push(code + ": el primer día Oggi tiene " + firstCards + " tarjetas, no una");
+    // Until the first lesson, a single thing to do.
+    await page.waitForSelector("#heronext", { timeout: 5000 });
+    const firstCards = await page.$$eval("#app .cam-main .btn", els => els.length);
+    if (firstCards !== 1) errors.push(code + ": el primer día Oggi tiene " + firstCards + " botones para empezar, no uno");
     const r0 = await page.evaluate(() => { const s = window.__test.state(); return [s.ritmo && s.ritmo.min, s.onboard && !!s.onboard.at, s.ideal && s.ideal.why]; });
     if (r0[0] !== 15 || !r0[1] || !r0[2]) errors.push(code + ": el primer arranque no guardó la meta: " + JSON.stringify(r0));
     note(code + " · primer arranque: meta " + r0[0] + " min, para qué «" + r0[2] + "»");
@@ -585,16 +585,16 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     const before = await page.evaluate(() => { const s = window.__test.state(); return [s.xp, s.unlocked]; });
     await page.waitForSelector("#switchlang");
     await page.click("#switchlang");
-    await page.waitForSelector("#obnext, #weektop, #hoyfirst", { timeout: 20000 });
+    await page.waitForSelector("#obnext, #weektop", { timeout: 20000 });
     const other = NAMES[N.other];
     if (!(await tabs(page)).includes(other.today)) errors.push(code + " → " + N.other + ": el cambio de idioma no cambió las pestañas: " + (await tabs(page)));
     note(code + " → " + N.other + ": " + (await tabs(page)));
     await snap(page, P("cambiado-claro"));
-    if (await page.$("#obskip")) { await page.click("#obskip"); await page.waitForSelector("#hoyfirst, #weektop"); }
+    if (await page.$("#obskip")) { await page.click("#obskip"); await page.waitForSelector("#weektop"); }
     await page.click("[data-tab='io']");
     await page.waitForSelector("#switchlang");
     await page.click("#switchlang");
-    await page.waitForSelector("#weektop, #hoyfirst", { timeout: 20000 });
+    await page.waitForSelector("#weektop", { timeout: 20000 });
     const back = await saved();
     if (!(await tabs(page)).includes(N.today) || JSON.stringify(back) !== JSON.stringify(before)) errors.push(code + ": al volver no está el progreso: " + before + " → " + back);
     note(code + " · vuelta con el progreso intacto (xp, semana: " + back + ")");
@@ -607,7 +607,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
       await dark.waitForSelector("#obnext", { timeout: 20000 });
       await snap(dark, P("inicio-oscuro"));
       await dark.click("#obskip");
-      await dark.waitForSelector("#hoyfirst");
+      await dark.waitForSelector("#heronext");
       await dark.evaluate(() => { const s = window.__test.state(); s.unlocked = 3; s.readSess = { 3: { 0: Date.now() } }; });
       await dark.click("[data-tab='io']"); await dark.click("[data-tab='oggi']");
       await dark.waitForSelector("#weektop");

@@ -9,6 +9,13 @@ Una sola app para hispanohablantes rioplatenses con dos cursos completos y dos q
 | 🇩🇪 **Weg C1** | Alemán desde cero hasta C1 en 52 semanas (los niveles del Goethe-Zertifikat, A1 a C1) | Baviera y Múnich: los rombos celestes y blancos, los Alpes, el Brezel, el cartel de madera del Wirtshaus, Grenze Gotisch | [README-aleman.md](README-aleman.md) |
 | 🇬🇷 **Δρόμος C1** | Griego moderno desde el alfabeto: la primera temporada, 13 semanas de A1 a A2 (el resto hasta C1, planeado) | Las islas del Egeo: el blanco de cal, el azul de las cúpulas, la greca, GFS Didot | [README-griego.md](README-griego.md) |
 
+**La 4.0: todo el contenido en un solo camino.** Al abrir la app está tu semana,
+con el paisaje de cada idioma y los pasos en orden; siempre se ve cuál sigue.
+Debajo, «Todo lo de esta semana», por si querés más. En la **biblioteca** está
+todo lo que trae el curso, con un buscador. Y al leer, **lo que más se confunde va
+con color**: el género en alemán y en griego, los dos pasados en italiano y en
+portugués; tocando una palabra se ve por qué está así.
+
 Los cuatro comparten el mismo motor y la misma didáctica (el alemán y el griego, por ahora, con lo esencial): 52 semanas en cuatro
 estaciones con jefes, lecciones en pasos cortos con chequeos, repaso
 espaciado con FSRS, diagnóstico de los errores típicos del hispanohablante

@@ -3239,7 +3239,7 @@
     if (window.TresLenguas) groups.push(["Las tres lenguas", [btn('data-tres="menu"', "🔀", "Tres lenguas", "Las tres lenguas que manejás: dónde se parecen y dónde te traicionan.")]]);
     if (!groups.length) return "";
     return '<div class="card wextras"><h2>🧰 Para practicar más</h2>' +
-      '<p class="muted small">Opcional: no hace falta para abrir la semana siguiente. Todo junto, de todas las semanas, está en ' + esc(UI.me) + " → Todo el material.</p>" +
+      '<p class="muted small">Opcional: no hace falta para abrir la semana siguiente. Todo junto, de todas las semanas, está en la pestaña ' + esc(TABS[1][2]) + ".</p>" +
       groups.map(function (g) { return "<h3>" + g[0] + '</h3><div class="labs">' + g[1].join("") + "</div>"; }).join("") + "</div>";
   }
 

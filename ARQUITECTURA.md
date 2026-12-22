@@ -15,6 +15,8 @@ docs/
                         nube (la copia en un GitHub Gist), app (y los
                         módulos de «Las capas y los módulos»)
   css/app.css           la estructura (usa los tokens del tema)
+  css/v4.css            el diseño de la 4.0, encima de los dos: no nombra un color
+                        de un idioma, los toma del tema
   fonts/, icons/        lo común (Atkinson Hyperlegible, el ícono de la app)
   sw.js                 un service worker para todo: el núcleo siempre,
                         el paquete del idioma en uso (el otro, a demanda)
@@ -26,6 +28,8 @@ docs/
                         los ejercicios, las lecciones y el banco
                         (normalización, trampas, distractores, artículos…)
     theme.css           la estética: tokens de color, tipografía, ornamentos
+    escena.js           window.ESCENA: el paisaje (de día y de noche), de qué está
+                        hecho el camino y la forma de cada paso
     conjugator.js       el conjugador (window.Conj, misma API)
     diagnosi.js         el diagnóstico de errores (window.Diagnosi)
     scrivi.js           la escritura libre (window.Scrivi)
@@ -505,8 +509,33 @@ Una lista vacía no se muestra; sin ninguna, la entrada no aparece.
   `trampa:gen:…`, que vuelven al repaso por `Drills.reviewItem`.
 - **Tests**: `tools/lib/test_trampas.js`.
 
-**Oggi, el primer arranque y el progreso.** Durante el curso, arriba de Oggi / Hoje va la semana
-del percorso con su próxima misión (`weekTopHtml` en `app.js`, «▶︎ Seguir»): el percorso organiza
+**El camino, la biblioteca y los colores (4.0).** Tres pestañas: el camino
+(`oggi`), la biblioteca (`biblio`) y el perfil (`io`). El curso entero
+(`percorso`) se abre tocando «Semana N de 52»; leer y practicar (`leggi`,
+`frasi`) y «Consultar», desde la biblioteca.
+
+- **`js/camino.js`**: `Camino.pasos(plan, extra)` junta las misiones de
+  `weekPlan` en pasos (`PASOS`: lección, palabras, práctica, duelo, historia,
+  leer, escucha, escribir, dilema, repaso y prueba) sin perder ninguna: un tipo
+  nuevo va a «practica» hasta que se anote. `toca()` da el primero con algo
+  obligatorio sin hacer. La semana de hoy y la página de cualquier otra son la
+  misma pantalla (`caminoHtml` en `app.js`): paisaje, camino, «Todo lo de esta
+  semana» (`todoHtml`) y «También hoy». `caminoExtra` agrega lo que no es misión
+  (historia, dilema, texto real, repaso leyendo) y, si la semana no trae duelo,
+  el que más costó. Un paso con varias piezas abre su hoja (`openPaso`).
+- **`js/iconos.js`**: los módulos siguen escribiendo emojis como señal y
+  `Iconos.pinta` los cambia por el dibujo al mostrarlos.
+- **`js/buscador.js`**: el índice de todo el curso (`indice`) y la búsqueda. Lo
+  que abre es la misma misión que abre la semana.
+- **`js/colores.js`** y `LANG.rules.color`: el género en alemán y griego, los dos
+  pasados en italiano y portugués, en las lecturas y las historias. Lo que no es
+  seguro no se pinta. En griego, además, `LANG.rules.gender`.
+- **Tests**: `test_camino.js`, `test_buscador.js`, `test_colores.js`, y
+  `compara_acceso.js <url vieja> <url nueva>`, que abre dos versiones y falla si
+  algo que se podía abrir en la vieja no está en la nueva.
+
+**El día, el primer arranque y el progreso.** Durante el curso, lo primero es el camino de la semana
+con el paso que sigue (`caminoHtml` en `app.js`): el percorso organiza
 el día. El plan por minutos se probó en la 3.0 y desde la 3.2 queda solo para después del curso.
 - **Plan del día**: `js/plan.js` (`Plan.today(course, state, minutos, ctx)`, sin DOM): 5, 15 o
   30 minutos con lo vencido del repaso (nunca más de la mitad), el paso siguiente de la semana, un

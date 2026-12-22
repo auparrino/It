@@ -199,6 +199,33 @@
     });
   }
 
+  /* Each card shows the landscape of its language (lang/<código>/escena.js,
+     drawn by js/camino.js).  They come after the page, one by one: with no
+     network or an old browser the cards stay with their plain color. */
+  function landscapes(app) {
+    var night = !!(root.matchMedia && root.matchMedia("(prefers-color-scheme: dark)").matches), codes = Object.keys(LANGS);
+    var one = function (file, then) {
+      var s = document.createElement("script");
+      s.src = file; s.onload = then; s.onerror = function () { /* the plain card */ };
+      document.body.appendChild(s);
+    };
+    one("js/camino.js", function next() {
+      var c = codes.shift();
+      if (!c || !root.Camino) return;
+      one("lang/" + c + "/escena.js", function () {
+        var b = app.querySelector(".pick-lang." + c);
+        if (b && root.ESCENA) {
+          var d = document.createElement("span");
+          d.className = "vista"; d.setAttribute("aria-hidden", "true");
+          d.innerHTML = '<svg viewBox="0 0 430 342" preserveAspectRatio="xMidYMax slice">' + root.ESCENA.hero(root.Camino.kit, night).replace(/cielo/g, "cielo-" + c) + "</svg>";
+          b.insertBefore(d, b.firstChild);
+          b.className += " con-vista";
+        }
+        next();
+      });
+    });
+  }
+
   /* El selector: una tarjeta por idioma, cada una con su mundo (el cielo
      de una plaza italiana y su placa de travertino; el mar de Ipanema, las
      ondas del calçadão y la placa azul de Río; el cielo de Baviera con sus
@@ -219,6 +246,7 @@
           '<span class="blurb">' + L.blurb + "</span></button>";
       }).join("") +
       '<p class="pick-foot">Hecha para hispanohablantes rioplatenses. Anda sin internet.</p></div>';
+    landscapes(app);
     Array.prototype.forEach.call(app.querySelectorAll(".pick-lang"), function (b) {
       b.addEventListener("click", function () {
         var code = b.getAttribute("data-lang");

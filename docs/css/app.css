@@ -437,6 +437,16 @@ html[data-lang="pick"] header.top, html[data-lang="pick"] nav.nav { display: non
   box-shadow: inset 0 0 0 2px #134f9c, inset 0 0 0 3.25px rgba(255,255,255,.92), 0 2px 6px rgba(10,40,90,.3); }
 .pick-lang.el .plate small { text-transform: none; letter-spacing: .1em; }
 .pick-lang.el .plate b { text-transform: none; letter-spacing: .03em; font-weight: 400; }
+/* the card with its landscape (boot.js landscapes) */
+.pick .pick-lang.con-vista { background: var(--pk-papel, #fffdf9); color: #172437; padding: 176px 18px 18px; display: block; text-align: left; overflow: hidden; position: relative; border: 0; box-shadow: 0 0 0 1.5px rgba(20, 40, 80, .16); text-shadow: none; }
+.pick .pick-lang.con-vista::before, .pick .pick-lang.con-vista::after { content: none; }
+.pick .con-vista .flag { display: none; }
+.pick .con-vista .name, .pick .con-vista .blurb { display: block; }
+.pick-lang .vista { position: absolute; left: 0; right: 0; top: 0; height: 162px; overflow: hidden; }
+.pick-lang .vista svg { width: 100%; height: 100%; display: block; }
+.pick .pick-lang.con-vista .plate { position: absolute; left: 14px; top: 14px; margin: 0; }
+.pick .pick-lang.con-vista .blurb { color: #4b5768; opacity: 1; }
+@media (prefers-color-scheme: dark) { .pick .pick-lang.con-vista { background: #132031; color: #eef2f6; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .14); } .pick .pick-lang.con-vista .blurb { color: #a6b0bd; } }
 .pick-foot { text-align: center; color: var(--pk-gris); font-size: .85rem; margin-top: 18px; }
 
 /* «Cómo se arma»: la frase palabra por palabra (docs/js/desglose.js) */
