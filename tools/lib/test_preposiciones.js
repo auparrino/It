@@ -35,6 +35,16 @@ pack.ALL.forEach(function (code) {
   ok(got && got.p === z[1] && got.art === z[2], code + ": " + z[0] + " = " + z[1] + " + " + z[2]);
   var f = P.fusion(52, Math.random, 20);
   ok(f.length >= 4 && f.every(function (i) { return i.options.indexOf(i.answer) >= 0 && i.options.length >= 2 && !i.options.some(function (o, k) { return i.options.indexOf(o) !== k; }); }), code + ": juntar las piezas");
+  // nada se pide antes de explicarse: la contracción ya está en una lección
+  var les = course.weeks.map(function (w) { return JSON.stringify(w.lesson).toLowerCase().normalize("NFC"); }), tarde = [];
+  P.LISTA.forEach(function (d) {
+    (d.junta || []).forEach(function (j) {
+      var w = j[1].replace(/\s*\(.*/, "").toLowerCase(), wk = j[2] || d.week;
+      if (/\s/.test(w)) return;
+      if (!les.slice(0, wk).some(function (t) { return new RegExp("(^|[^\\p{L}])" + w + "(?![\\p{L}])", "u").test(t); })) tarde.push(w + " (" + wk + ")");
+    });
+  });
+  ok(!tarde.length, code + ": contracciones que ninguna lección mostró todavía: " + tarde.join(", "));
   ok(!P.fusion(1).length || P.LISTA.some(function (d) { return d.week === 1; }), code + ": sin nada abierto, nada que juntar");
 
   var S = x.Sentido;

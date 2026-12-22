@@ -19,12 +19,13 @@
   "use strict";
 
   var L = ((root.PREP_DATA || {}).preps || []).slice().sort(function (a, b) { return a.week - b.week; }), H = null;
+  // junta: [article, fused form, the week the course explains it (without it, the card's)]
   var JUNTA = {};
   // a fused form that is also another word of the language: not opened in a text
   var DUDOSA = {}; ((root.PREP_DATA || {}).dudosas || []).forEach(function (w) { DUDOSA[w] = 1; });
   // «num (o em um)» → num; «depois do» is two words: the card shows it, a text does not open it
   function una(j) { return String(j[1]).replace(/\s*\(.*\)\s*$/, ""); }
-  L.forEach(function (d) { (d.junta || []).forEach(function (j) { var w = una(j), k = w.toLowerCase(); if (!/\s/.test(k) && !JUNTA[k]) JUNTA[k] = { p: d.p, art: j[0], w: w, week: d.week }; }); });
+  L.forEach(function (d) { (d.junta || []).forEach(function (j) { var w = una(j), k = w.toLowerCase(); if (!/\s/.test(k) && !JUNTA[k]) JUNTA[k] = { p: d.p, art: j[0], w: w, week: j[2] || d.week }; }); });
 
   function byId(p) { return L.filter(function (d) { return d.p === p; })[0] || null; }
   function abierta(p, week) { var d = byId(p); return !!d && d.week <= (week || 1); }
@@ -51,7 +52,7 @@
   /* Both ways: the pieces give the word, the word gives its pieces. */
   function fusion(week, rnd, n) {
     var all = [];
-    L.forEach(function (d) { if (d.week <= (week || 1)) (d.junta || []).forEach(function (j) { var w = una(j); if (!/\s/.test(w)) all.push({ p: d.p, art: j[0], w: w }); }); });
+    L.forEach(function (d) { if (d.week <= (week || 1)) (d.junta || []).forEach(function (j) { var w = una(j); if (!/\s/.test(w) && (j[2] || d.week) <= (week || 1)) all.push({ p: d.p, art: j[0], w: w }); }); });
     if (all.length < 4) return [];
     var ws = all.map(function (x) { return x.w; }), sum = function (x) { return x.p + " + " + x.art; };
     var uniq = function (a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); };

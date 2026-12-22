@@ -49,9 +49,9 @@
           fonts: ["fonts/gfs-didot-greek.woff2", "fonts/gfs-didot-latin.woff2", "fonts/noto-greek-400.woff2", "fonts/noto-greek-700.woff2", "fonts/noto-greek-400-italic.woff2"],
           missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js", "lab_data.js",
                     "tramo_data.js", "idee_data.js", "diagnosi.js",
-                    "freq_data.js", "ascolto_data.js", "dictogloss_data.js", "esame_data.js",
+                    "freq_data.js", "ascolto_data.js", "esame_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
-                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "biblioteca_data.js", "radio_data.js", "mediacion_data.js",
+                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "biblioteca_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json"] }
   };
@@ -73,7 +73,7 @@
     { core: "suoni.js" },
     { core: "ubicacion.js" },
     { lang: "duelli_data.js" }, { core: "duelli.js" },
-    { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { core: "eligiendo.js" },
+    { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { core: "eligiendo.js" }, { lang: "verbos_data.js", solo: ["de", "el"] }, { core: "verbos.js" },
     { lang: "devolucion_data.js" }, { core: "devolucion.js" },
     { lang: "porque_data.js" }, { core: "porque.js" },
     { lang: "escritura_plus_data.js" }, { core: "escritura_plus.js" },
@@ -115,7 +115,10 @@
   /* Every file of the core (docs/js/) and of one package, relative to
      docs/: what the service worker keeps for offline use. */
   // Does the package have this file?  (missing: not yet, see LANGS.de)
-  function has(entry, code) { return !(entry.lang && LANGS[code] && (LANGS[code].missing || []).indexOf(entry.lang) >= 0); }
+  function has(entry, code) {
+    if (entry.solo && entry.solo.indexOf(code) < 0) return false;       // solo: the languages it was made for
+    return !(entry.lang && LANGS[code] && (LANGS[code].missing || []).indexOf(entry.lang) >= 0);
+  }
 
   function coreFiles() {
     return ORDER.filter(function (e) { return e.core || e.shared; }).map(function (e) { return src(e); });

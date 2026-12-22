@@ -25,7 +25,7 @@
     { p: "in", week: 2, es: "en, adentro de, a",
       idea: "Adentro: de un lugar, de un período o de un plazo.",
       caso: "Dos casos: dativo si estás adentro (wo?: *im Park*), acusativo si vas hacia adentro (wohin?: *in den Park*). Con tiempo, siempre dativo.",
-      junta: [["dem", "im"], ["das", "ins"]],
+      junta: [["dem", "im", 14], ["das", "ins", 14]],
       usos: [
         { t: "Estar en una ciudad o un país", con: "ciudades y países sin artículo", cuando: "Cuando vivís o estás ahí. Va sin artículo.", week: 2,
           ex: [["Meine Schwester wohnt *in* Wien.", "Mi hermana vive en Viena."], ["*In* Argentinien isst man spät zu Abend.", "En Argentina se cena tarde."]] },
@@ -57,7 +57,7 @@
     { p: "an", week: 6, es: "en, junto a, a",
       idea: "Pegado a algo: a un borde, a una pared, a un día.",
       caso: "Dos casos: dativo si estás ahí (wo?: *am Fenster*), acusativo si vas hasta ahí (wohin?: *ans Fenster*). Con tiempo, dativo; con un verbo, el caso se aprende con el verbo.",
-      junta: [["dem", "am"], ["das", "ans"]],
+      junta: [["dem", "am", 14], ["das", "ans", 14]],
       usos: [
         { t: "El día y la parte del día", con: "días, fechas, el fin de semana, am Morgen, am Abend", cuando: "Para decir qué día o en qué momento del día. Siempre *am*.", week: 6,
           ex: [["*Am* Montag arbeite ich nicht.", "El lunes no trabajo."], ["*Am* Abend lese ich gern.", "A la noche me gusta leer."]] },
@@ -131,7 +131,7 @@
     { p: "zu", week: 9, es: "a, a lo de, para",
       idea: "Hacia una persona, un lugar o una ocasión: la meta, no el adentro.",
       caso: "Siempre dativo, haya movimiento o no.",
-      junta: [["dem", "zum"], ["der", "zur"]],
+      junta: [["dem", "zum", 20], ["der", "zur", 20]],
       usos: [
         { t: "A un lugar de la ciudad", con: "la estación, el banco, el correo, la parada, el trabajo", cuando: "Cuando vas a un punto de la ciudad: zum (der, das) o zur (die).", week: 9,
           ex: [["Wie komme ich *zum* Bahnhof?", "¿Cómo llego a la estación?"], ["Ich fahre mit dem Bus *zur* Arbeit.", "Voy al trabajo en colectivo."]] },
@@ -231,7 +231,7 @@
     { p: "von", week: 8, es: "de, desde; por (pasiva)",
       idea: "El punto de partida: de quién viene algo, o desde dónde y desde cuándo.",
       caso: "Siempre dativo.",
-      junta: [["dem", "vom"]],
+      junta: [["dem", "vom", 20]],
       usos: [
         { t: "De quién viene o quién lo hizo", con: "personas: el que manda, regala, escribe", cuando: "Para el autor o el que te da algo.", week: 20,
           ex: [["Der Brief ist *von* meiner Oma.", "La carta es de mi abuela."], ["Das Buch „Faust“ ist *von* Goethe.", "El libro «Fausto» es de Goethe."]] },
@@ -308,7 +308,7 @@
     { p: "bei", week: 19, es: "en lo de, en, cerca de, durante",
       idea: "Al lado de alguien o de algo, sin moverse hacia ahí: estás ahí o pasa en ese momento.",
       caso: "Siempre dativo. Nunca responde a «adónde»: para eso está *zu*.",
-      junta: [["dem", "beim"]],
+      junta: [["dem", "beim", 20]],
       usos: [
         { t: "En lo de una persona", con: "familia, amigos, médicos, el panadero", cuando: "Cuando estás o vivís en la casa o el negocio de alguien.", week: 20,
           ex: [["Ich wohne noch *bei* meinen Eltern.", "Todavía vivo con mis viejos."], ["Anna ist gerade *beim* Arzt.", "Anna está en el médico."]] },

@@ -26,7 +26,7 @@
     { p: "de", week: 3, es: "de, desde (un lugar)",
       idea: "De dónde sale algo: su dueño, su origen, su materia, su comienzo.",
       caso: "",
-      junta: [["o", "do"], ["a", "da"], ["os", "dos"], ["as", "das"], ["ele", "dele"], ["ela", "dela"], ["este", "deste"], ["esse", "desse"], ["aquele", "daquele"]],
+      junta: [["o", "do"], ["a", "da"], ["os", "dos"], ["as", "das"], ["ele", "dele"], ["ela", "dela"], ["este", "deste", 10], ["esse", "desse", 10], ["aquele", "daquele", 10]],
       usos: [
         { t: "De quién o de qué es", con: "personas, lugares, cosas", cuando: "Para decir a quién o a qué pertenece algo.", week: 3,
           ex: [["A casa *da* Bia é perto da praia.", "La casa de Bia está cerca de la playa."], ["São Paulo é a maior cidade *do* país.", "San Pablo es la ciudad más grande del país."], ["O carro *dele* é azul.", "El auto de él es azul."]] },
@@ -57,7 +57,7 @@
     { p: "em", week: 3, es: "en",
       idea: "Dentro de un marco: un lugar, un tiempo, un estado.",
       caso: "",
-      junta: [["o", "no"], ["a", "na"], ["os", "nos"], ["as", "nas"], ["um", "num (o em um)"], ["uma", "numa (o em uma)"], ["ele", "nele"], ["este", "neste"], ["esse", "nesse"], ["aquele", "naquele"]],
+      junta: [["o", "no"], ["a", "na"], ["os", "nos"], ["as", "nas"], ["um", "num (o em um)"], ["uma", "numa (o em uma)"], ["ele", "nele", 14], ["este", "neste", 10], ["esse", "nesse", 10], ["aquele", "naquele", 10]],
       usos: [
         { t: "Dónde está algo o alguien", con: "*estar*, *morar*, *ficar*, *trabalhar* + un lugar", cuando: "Para el lugar donde se está. Si el lugar lleva artículo, se funde.", week: 5,
           ex: [["Moro *no* Brasil.", "Vivo en Brasil."], ["Ela trabalha *em* Copacabana.", "Trabaja en Copacabana."], ["A chave está *na* mesa.", "La llave está en la mesa."]] },
@@ -86,7 +86,7 @@
     { p: "a", week: 3, es: "a",
       idea: "Un punto al que se llega o se apunta: un lugar, una hora, una persona.",
       caso: "",
-      junta: [["o", "ao"], ["a", "à"], ["os", "aos"], ["as", "às"], ["aquele", "àquele"], ["aquela", "àquela"], ["aquilo", "àquilo"]],
+      junta: [["o", "ao"], ["a", "à"], ["os", "aos"], ["as", "às"], ["aquele", "àquele", 10], ["aquela", "àquela", 10], ["aquilo", "àquilo", 10]],
       usos: [
         { t: "Adónde vas", con: "*ir*, *chegar*, *voltar* + un lugar", cuando: "Al escribir, para el destino. En la charla compite con *para* y *em*.", week: 6,
           ex: [["Vou *ao* Maracanã.", "Voy al Maracaná."], ["Vamos *à* praia!", "¡Vamos a la playa!"], ["O ônibus chega *a* Salvador às dez.", "El micro llega a Salvador a las diez."]] },
@@ -177,7 +177,7 @@
     { p: "com", week: 1, es: "con",
       idea: "Dos cosas que van juntas: una persona y otra, o una persona y lo que siente, usa o lleva.",
       caso: "",
-      junta: [["mim", "comigo"], ["ti", "contigo"], ["nós", "conosco"]],
+      junta: [["mim", "comigo", 16], ["ti", "contigo", 16], ["nós", "conosco", 16]],
       usos: [
         { t: "Con quién", con: "personas", cuando: "Para la compañía. *Eu* y *nós* tienen forma propia: *comigo*, *conosco*.", week: 5,
           ex: [["Moro *com* os meus pais.", "Vivo con mis padres."], ["Vem *comigo* ao cinema!", "¡Vení conmigo al cine!"]] },

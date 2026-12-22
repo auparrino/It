@@ -1307,6 +1307,11 @@
       var sb = (state.sentido || {})["s" + wk];
       out.push({ kind: "sentido", arg: "", done: !!sb && sb.pct >= 80, opt: true, ico: "⚖️", title: "La misma frase, otro sentido", sub: sb ? "Tu mejor: " + sb.pct + " %" : "Opcional · dos frases casi iguales: cuál va en cada situación" });
     }
+    // the verbs of the week, or the tense it teaches (German and Greek)
+    if (window.Verbos && (Verbos.DATA.verbos.some(function (x) { return x.week === wk; }) || Verbos.DATA.tiempos.some(function (t) { return t.week === wk; }))) {
+      var vb = (state.verbos || {})["s" + wk];
+      out.push({ kind: "verbos", arg: "", done: !!vb && vb.pct >= 80, opt: true, ico: "🏋️", title: "Elegir la forma del verbo", sub: vb ? "Tu mejor: " + vb.pct + " %" : "Opcional · los verbos de la semana, entre formas que se parecen" });
+    }
     // a reading of the week, choosing
     if (window.Eligiendo && window.Letture) Letture.EPISODI.some(function (e) {
       if (readingWeek(e) !== wk || !Eligiendo.sirve(e, state.unlocked || 1)) return false;
@@ -3180,6 +3185,7 @@
     else if (kind === "puntata" || kind === "debate" || kind === "reale") { view.ep = arg; showScreen(kind); }
     else if (kind === "repleer") startRepLeer(arg);
     else if (kind === "sentido") startRound("sentido");
+    else if (kind === "verbos") startRound("verbos", arg);
     else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
     else if (kind === "eligiendo") { view.ep = arg; showScreen("eligiendo"); }
     else if (window.Estacion && Estacion.handles(kind)) startRound("estacion", arg);
@@ -3443,6 +3449,7 @@
     else if (kind === "duello") items = window.Duelli ? Duelli.session(arg, state.cards) : [];
     else if (kind === "sentido") items = Sentido.sesion(state.unlocked || 1, state.cards);
     else if (kind === "prep") items = Prep.items(arg, state.unlocked || 1);
+    else if (kind === "verbos") items = arg ? Verbos.items(arg, state.unlocked || 1) : Verbos.semana(state.unlocked || 1, state.cards);
     else if (kind === "fusion") items = Prep.fusion(state.unlocked || 1);
     // every three weeks: those three weeks interleaved, writing first (estacion.js)
     else if (kind === "estacion") items = window.Estacion ? Estacion.build(course, arg, state, { map: itemMap }) : [];
@@ -3891,7 +3898,7 @@
      trap in it (drills.recognitionOf keeps apart the other answers). */
   function choiceInLanguage(it, given) {
     if (it.choiceDiag || it.src === "coniugatore") return true;
-    if (it.src === "sentido" || it.src === "prep") return false;   // the note says which use or which meaning it was
+    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos") return false;   // the note says which use or which meaning it was
     if (it.recog) {
       if (it.dir === "it-es") return false;
       var other = (it.otherAnswers || []).map(Engine.normalise);
@@ -5112,7 +5119,7 @@
                     scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
-                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
+                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
                     diag: "Mini diagnóstico" };
   function pendingTitle(p) {
     if (p.type === "lezione") return "Lección · semana " + p.week + " · " + (p.i + 1) + "/" + p.steps.length;
@@ -5297,8 +5304,8 @@
     }
 
     // the card of a preposition and the pairs with another meaning: the best round is kept
-    if (round.kind === "prep" || round.kind === "sentido") {
-      var box = round.kind === "prep" ? (state.prep = state.prep || {}) : (state.sentido = state.sentido || {}), bk = round.kind === "prep" ? round.arg : "s" + view.week, was = box[bk];
+    if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos") {
+      var box = state[round.kind] = state[round.kind] || {}, bk = round.arg || "s" + view.week, was = box[bk];
       box[bk] = { pct: Math.max(pct, was ? was.pct : 0), last: pct, at: Date.now() };
     }
     if (round.kind === "trabajo" && window.Trabajo) Trabajo.roundDone(state, round.arg, pct);
@@ -6461,6 +6468,7 @@
     else if (s === "percorso") html = renderPercorso();
     else if (s === "io") html = renderIo();
     else if (s === "prep") html = Prep.render(view.ep);                      // una ficha por preposición (preposiciones.js)
+    else if (s === "verbos") html = Verbos.render(view.ep);                  // una ficha por verbo (verbos.js)
     else if (s === "eligiendo") html = Eligiendo.render(Letture.byId(view.ep), state.unlocked || 1);   // leer eligiendo (eligiendo.js)
     else if (s === "biblio" && window.Buscador) html = Buscador.render();   // la biblioteca: todo, con buscador (buscador.js)
     else if (s === "briefing") html = renderBriefing(course.weeks[view.week - 1]);
@@ -6785,6 +6793,7 @@
     if (window.Capas) Capas.wire(view.screen);
     if (window.Buscador) Buscador.wire(view.screen);
     Prep.wire(view.screen, view.ep);
+    Verbos.wire(view.screen, view.ep);
     if (view.screen === "eligiendo") Eligiendo.wire(view.screen, Letture.byId(view.ep), state.unlocked || 1);
     document.querySelectorAll("[data-eligiendo]").forEach(function (b) { b.onclick = function () { view.ep = b.dataset.eligiendo; showScreen("eligiendo"); }; });
     if (window.Fuera) Fuera.wire(view.screen);
@@ -6811,7 +6820,7 @@
       if (round.from === "briefing") { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
       else if (round.from === "hoy") go("oggi");
       else if (round.kind === "lettura") go("leggi");
-      else if (["ponte", "falsi", "capire", "scene", "b-voc", "b-forme", "b-tr", "b-gap", "b-err", "b-ident", "b-freq", "clinica", "suoni", "duello", "variaciones"].indexOf(round.kind) >= 0) go("frasi");
+      else if (["ponte", "falsi", "capire", "scene", "b-voc", "b-forme", "b-tr", "b-gap", "b-err", "b-ident", "b-freq", "clinica", "suoni", "duello", "sentido", "prep", "fusion", "verbos", "variaciones"].indexOf(round.kind) >= 0) go("frasi");
       else if (round.kind === "pausa" || round.kind === "review" || round.kind === "giorno" || round.kind === "ritorno" || round.kind === "micro" || round.kind === "dos") go("oggi");
       else if (round.kind === "sfida") { view.screen = "sfide"; render(); }
       else if (round.kind === "esame") { view.screen = "esame"; render(); }
@@ -9311,13 +9320,15 @@
   var leave = function () { if (view.tab === "percorso") { view.screen = "briefing"; render(); window.scrollTo(0, 0); } else go(view.tab === "oggi" ? "oggi" : "biblio"); };
   Prep.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
     open: function (p) { view.ep = p; showScreen("prep"); }, round: function (k, arg) { startRound(k, arg); }, speak: function (t) { speak(t, true); } });
+  Verbos.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
+    open: function (v) { view.ep = v; showScreen("verbos"); }, round: function (k, arg) { startRound(k, arg); } });
   Eligiendo.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
     fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     done: function (ep, n, of) { state.eligiendo = state.eligiendo || {}; state.eligiendo[ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
   // the library (buscador.js): what it opens is what the week opens
   if (window.Buscador) Buscador.attach({
     state: function () { return state; }, course: function () { return course; }, ui: function () { return UI; }, tts: function () { return LG.tts; },
-    render: render, word: function (w) { Capas.open(w); },
+    render: render, word: function (w) { Capas.open(w); }, verbo: function (v) { view.ep = v; showScreen("verbos"); },
     go: function (kind, arg, week) {
       var w = course.weeks[week - 1];
       view.week = week;

@@ -42,7 +42,7 @@
         ["Cuando te sentás a la mesa ya tenés el pelo mojado.", "a"],
         ["Cuando entrás al baño ya comiste pan con queso.", "b"]
       ],
-      why: "*πριν από* es «antes de» y *μετά*, «después de»: *μετά* va directo al sustantivo, sin *από*." },
+      why: "*πριν από* es «antes de» y *μετά*, «después de»: *μετά* no necesita *από*." },
 
     { id: "se-04", week: 12, tema: "dentro de cuánto o por cuánto tiempo",
       a: "Θα πάω στη Νάξο σε τρεις μέρες.", b: "Θα πάω στη Νάξο για τρεις μέρες.",
@@ -73,7 +73,7 @@
         ["Te dan la noticia, pero para vos no es nueva: María te la había contado hace un mes.", "a"],
         ["Hasta ayer no tenías idea. Ayer te llamó María y te lo contó.", "b"],
         ["Todos se sorprenden menos vos: hacía rato que estabas al tanto.", "a"],
-        ["Te preguntan cómo te llegó la noticia, en qué momento la supiste.", "b"]
+        ["Te preguntan cómo te enteraste, y contás quién te dio la noticia.", "b"]
       ],
       why: "*ήξερα* es tener el dato desde antes («sabía»); *έμαθα*, el momento en que te llega («supe, me enteré»)." },
 
@@ -136,7 +136,7 @@
       a: "Ήρθε μόνος ο Πέτρος.", b: "Ήρθε μόνο ο Πέτρος.",
       ea: "Petros vino solo, sin compañía.", eb: "Vino solamente Petros.",
       q: [
-        ["Esperabas a Petros con la novia, pero ella se quedó en casa.", "a"],
+        ["Ya estaban todos en el bar. Petros, que siempre cae con la novia, llegó sin ella.", "a"],
         ["Invitaste a diez personas. Llegó una.", "b"],
         ["La sala estaba llena. Petros, por una vez, apareció sin sus amigos.", "a"],
         ["Hiciste comida para veinte y sobró casi todo: los demás faltaron.", "b"]

@@ -24,13 +24,13 @@
       es: "en, a",
       idea: "El punto donde algo está o adonde llega: si es «en» o «a» lo dice el verbo, no la preposición.",
       caso: "Siempre acusativo: *στον σταθμό, σε έναν φίλο*.",
-      junta: [["τον", "στον"], ["την", "στην"], ["το", "στο"], ["τους", "στους"], ["τις", "στις"], ["τα", "στα"]],
+      junta: [["τον", "στον", 9], ["την", "στην", 9], ["το", "στο", 9], ["τους", "στους", 9], ["τις", "στις", 9], ["τα", "στα", 9]],
       usos: [
         { t: "Dónde está", con: "un lugar, con *είμαι, μένω, δουλεύω, κάθομαι*", cuando: "Cuando no hay movimiento: es nuestro «en».", week: 4,
           ex: [["Μένω *στην* Αθήνα.", "Vivo en Atenas."], ["Η Μαρία δουλεύει *στο* Μπουένος Άιρες.", "María trabaja en Buenos Aires."]] },
         { t: "Adónde va", con: "un lugar o una persona, con *πάω, έρχομαι, φτάνω, μπαίνω*", cuando: "Cuando llegás a un lugar, y también «a lo de» alguien.", week: 6,
           ex: [["Πάω *στο* λιμάνι.", "Voy al puerto."], ["Πάμε *στη* θάλασσα με το λεωφορείο;", "¿Vamos al mar en colectivo?"], ["Πάω *στον* Νίκο.", "Voy a lo de Nikos."]] },
-        { t: "A qué hora, qué día del mes", con: "la hora y la fecha con número (*στις 25 Μαρτίου*)", cuando: "Con la hora y el número del día. Los días de la semana, los meses y las estaciones van sin nada.", week: 7,
+        { t: "A qué hora, qué día del mes", con: "la hora y la fecha con número (*στις 25 Μαρτίου*)", cuando: "Con la hora y el número del día. Los días de la semana, los meses y las estaciones van sin *σε*, solo con el artículo.", week: 7,
           ex: [["Το μάθημα είναι *στις* έξι.", "La clase es a las seis."], ["Τρώμε *στη* μία.", "Comemos a la una."]] },
         { t: "Dentro de cuánto, en cuánto tiempo", con: "una cantidad de tiempo, sin artículo", cuando: "Para decir cuánto falta o cuánto tardaste.", week: 12,
           ex: [["Φεύγω *σε* δύο μέρες.", "Me voy dentro de dos días."], ["Θα γυρίσω *σε* έναν μήνα.", "Vuelvo dentro de un mes."]] },
@@ -56,16 +56,16 @@
         ["στο εξής", "de ahora en más"],
         ["στην υγειά μας!", "¡salud! (al brindar)"]
       ],
-      ojo: "El «a» de «veo **a** Nikos» no se traduce: *βλέπω τον Νίκο*. «El lunes» y «en verano» van sin nada: *τη Δευτέρα, το καλοκαίρι*. Y con *ένας*, con un número o con *αυτός* no se junta: *σε ένα σπίτι, σε αυτό το σπίτι*.",
+      ojo: "El «a» de «veo **a** Nikos» no se traduce: *βλέπω τον Νίκο*. «El lunes» y «en verano» van sin *σε*, solo con el artículo: *τη Δευτέρα, το καλοκαίρι*. Y con *ένας*, con un número o con *αυτός* no se junta: *σε ένα σπίτι, σε αυτό το σπίτι*.",
       q: [
         { s: "Η Άννα μένει ___ Αθήνα.", a: "στην", o: ["στην", "από την", "την"], u: 0, why: "Dónde vivís: *μένω σε*, y *σε + την = στην*." },
         { s: "Ο Νίκος δουλεύει ___ γραφείο.", a: "στο", o: ["στο", "το", "στην"], u: 0, why: "Dónde trabaja: *δουλεύω σε*, y *γραφείο* es neutro, *στο*." },
-        { s: "Πάμε ___ θάλασσα με το αυτοκίνητο;", a: "στη", o: ["στη", "τη", "από τη"], u: 1, why: "Adónde vas: *πάω σε*, *στη θάλασσα*." },
+        { s: "Πάμε ___ θάλασσα με το αυτοκίνητο;", a: "στη", o: ["στη", "τη", "με τη"], u: 1, why: "Adónde vas: *πάω σε*, *στη θάλασσα*." },
         { s: "Το πλοίο έφτασε ___ λιμάνι.", a: "στο", o: ["στο", "το", "για το"], u: 1, why: "«Llegó **al** puerto»: *φτάνω σε*." },
         { s: "Το μάθημα είναι ___ έξι το απόγευμα.", a: "στις", o: ["στις", "τις", "σε"], u: 2, why: "La hora lleva *σε* con artículo: *στις έξι*." },
         { s: "Θα γυρίσω στην Αργεντινή ___ έναν μήνα.", a: "σε", o: ["σε", "στον", "από"], u: 3, why: "Cuánto falta: *σε*, y con *έναν* no se junta." },
         { s: "Έδωσα το βιβλίο ___ Μαρία.", a: "στη", o: ["στη", "τη", "με τη"], u: 4, why: "Lo dado es el libro; María es a quién: *στη Μαρία*." },
-        { s: "Έστειλα ένα μήνυμα ___ γείτονα.", a: "στον", o: ["στον", "τον", "με τον"], u: 4, why: "A quién se lo mandaste: *στέλνω σε*, *στον γείτονα*." }
+        { s: "Έστειλα ένα μήνυμα ___ γείτονα.", a: "στον", o: ["στον", "τον", "στην"], u: 4, why: "A quién se lo mandaste: *στέλνω σε*, *στον γείτονα*." }
       ]
     },
     {
@@ -87,7 +87,7 @@
         { t: "Más… que", con: "*πιο* y los adjetivos en *-τερος*", cuando: "Al comparar: el «que» de «más alto que».", week: 23,
           ex: [["Η Αθήνα είναι πιο μεγάλη *από* τη Θεσσαλονίκη.", "Atenas es más grande que Salónica."], ["Η αδελφή μου είναι μικρότερη *από* μένα.", "Mi hermana es más chica que yo."]] },
         { t: "Quién lo hizo, de qué está hecho", con: "la pasiva (*χτίστηκε, ιδρύθηκε*) y los materiales", cuando: "Con el «por» de «fue hecho por» y con el material.", week: 29,
-          ex: [["Η Αλεξάνδρεια ιδρύθηκε *από* τον Μέγα Αλέξανδρο.", "Alejandría fue fundada por Alejandro Magno."], ["Ο ναός χτίστηκε *από* μάρμαρο.", "El templo se construyó de mármol."]] }
+          ex: [["Η Αλεξάνδρεια ιδρύθηκε *από* τον Μέγα Αλέξανδρο.", "Alejandría fue fundada por Alejandro Magno."], ["Ο ναός είναι *από* μάρμαρο.", "El templo es de mármol."]] }
       ],
       verbos: [
         ["φεύγω από", "irse de", "Φεύγω *από* το γραφείο στις πέντε."],
@@ -159,7 +159,7 @@
         { s: "Πώς πας στη δουλειά; – ___ μετρό.", a: "Με το", o: ["Με το", "Στο", "Από το"], u: 2, why: "Preguntan cómo vas: el transporte es *με* + artículo." },
         { s: "Πάμε στην Κρήτη ___ πλοίο.", a: "με το", o: ["με το", "στο", "για το"], u: 2, why: "El barco es en lo que viajás: *με το πλοίο*." },
         { s: "Κόβω το ψωμί ___ μαχαίρι.", a: "με το", o: ["με το", "στο", "από το"], u: 3, why: "El cuchillo es la herramienta: *με*." },
-        { s: "Η γιαγιά διαβάζει ___ γυαλιά της.", a: "με τα", o: ["με τα", "στα", "για τα"], u: 3, why: "Los anteojos son con lo que lee: *με*." },
+        { s: "Η γιαγιά διαβάζει ___ γυαλιά της.", a: "με τα", o: ["με τα", "στα", "από τα"], u: 3, why: "Los anteojos son con lo que lee: *με*." },
         { s: "Σύμφωνα ___ αστυνομία, ο κλέφτης ήταν μόνος.", a: "με την", o: ["με την", "στην", "της"], u: 4, why: "«Según» es *σύμφωνα με* + acusativo." }
       ]
     },
@@ -200,11 +200,11 @@
         ["για λίγο", "por un rato"],
         ["πάμε για καφέ;", "¿vamos a tomar un café?"]
       ],
-      ojo: "Nuestro «por» no siempre es *για*. «Por la ventana» (el paso) y «hecho por» son *από*; «por la mañana» va sin nada, *το πρωί*. Y delante de un verbo, *για* solo no alcanza: *για να*.",
+      ojo: "Nuestro «por» no siempre es *για*. «Por la ventana» (el paso) y «hecho por» son *από*; «por la mañana» va sin preposición, *το πρωί*. Y delante de un verbo, *για* solo no alcanza: *για να*.",
       q: [
         { s: "Το πλοίο φεύγει ___ Νάξο από τον Πειραιά.", a: "για τη", o: ["για τη", "από τη", "στη"], u: 0, why: "Sale del Pireo; Naxos es el rumbo: *φεύγω για*." },
         { s: "Θα μείνουμε στο νησί ___ δύο εβδομάδες.", a: "για", o: ["για", "σε", "με"], u: 1, why: "Cuánto dura la estadía: *για*." },
-        { s: "Τα λουλούδια είναι ___ γιαγιά: έχει γιορτή σήμερα.", a: "για τη", o: ["για τη", "με τη", "στη"], u: 2, why: "Es su santo: el regalo es para ella, *για*." },
+        { s: "Τα λουλούδια είναι ___ γιαγιά: έχει γιορτή σήμερα.", a: "για τη", o: ["για τη", "με τη", "τη"], u: 2, why: "Es su santo: el regalo es para ella, *για*." },
         { s: "Διάβασα ένα βιβλίο ___ ιστορία της Αθήνας.", a: "για την", o: ["για την", "στην", "από την"], u: 3, why: "El tema del libro: «sobre», *για*." },
         { s: "Σας ευχαριστώ ___ εξυπηρέτηση.", a: "για την", o: ["για την", "από την", "στην"], u: 4, why: "El motivo de las gracias: *ευχαριστώ για*." },
         { s: "Ήρθα στη Θεσσαλονίκη ___ δω τους γονείς μου.", a: "για να", o: ["για να", "για", "από"], u: 5, why: "Delante de un verbo, «para» es *για να*." }
@@ -226,7 +226,7 @@
           ex: [["Το γάλα είναι *μέσα στο* ψυγείο.", "La leche está adentro de la heladera."], ["Έβαλα το πορτοφόλι *μέσα στην* τσάντα.", "Puse la billetera adentro de la cartera."]] },
         { t: "Delante: μπροστά σε", con: "edificios, puertas, personas", cuando: "Con lo que está del lado del frente. También se oye *μπροστά από*.", week: 15,
           ex: [["Το αυτοκίνητο είναι *μπροστά στην* πόρτα.", "El auto está delante de la puerta."], ["Σε περιμένω *μπροστά στο* μουσείο.", "Te espero delante del museo."]] },
-        { t: "Entre dos: ανάμεσα σε… και σε…", con: "dos cosas o dos personas", cuando: "Cuando algo está en el medio: *σε* va las dos veces.", week: 15,
+        { t: "Entre dos: ανάμεσα σε… και σε…", con: "dos cosas o dos personas", cuando: "Cuando algo está en el medio. Lo más claro es repetir *σε*; también se oye *ανάμεσα στην κουζίνα και το σαλόνι*.", week: 15,
           ex: [["Το μπάνιο είναι *ανάμεσα στην* κουζίνα και *στο* υπνοδωμάτιο.", "El baño está entre la cocina y el dormitorio."], ["Κάθομαι *ανάμεσα στη* Μαρία και *στον* Νίκο.", "Estoy sentado entre María y Nikos."]] },
         { t: "En menos de: μέσα σε + tiempo", con: "una cantidad de tiempo", cuando: "Para un plazo que no se pasa.", week: 43,
           ex: [["Οι τιμές αυξήθηκαν πολύ *μέσα σε* έναν χρόνο.", "Los precios subieron mucho en un año."], ["Όλα άλλαξαν *μέσα σε* λίγες μέρες.", "Todo cambió en pocos días."]] }
@@ -243,7 +243,7 @@
         { s: "Το φαρμακείο είναι δίπλα ___ τράπεζα.", a: "στην", o: ["στην", "της", "την"], u: 0, why: "«Al lado **de**» es *δίπλα σε*: ni genitivo ni artículo solo." },
         { s: "Μένω κοντά ___ σταθμό.", a: "στον", o: ["στον", "από τον", "τον"], u: 0, why: "«Cerca **de**» es *κοντά σε*." },
         { s: "Το ψωμί και το κρασί είναι ___ τραπέζι: τρώμε!", a: "πάνω στο", o: ["πάνω στο", "κάτω από το", "πίσω από το"], u: 1, why: "La comida servida está apoyada encima: *πάνω σε*." },
-        { s: "Το γάλα είναι ___ ψυγείο, δίπλα στο τυρί.", a: "μέσα στο", o: ["μέσα στο", "κάτω από το", "έξω από το"], u: 2, why: "La leche se guarda adentro: *μέσα σε*." },
+        { s: "Το γάλα είναι κρύο: ήταν ___ ψυγείο όλη τη μέρα.", a: "μέσα στο", o: ["μέσα στο", "κάτω από το", "έξω από το"], u: 2, why: "Está fría porque estuvo adentro: *μέσα σε*." },
         { s: "Το ταξί είναι ___ πόρτα του σπιτιού και μας περιμένει.", a: "μπροστά στην", o: ["μπροστά στην", "μέσα στην", "πάνω στην"], u: 3, why: "Un taxi espera delante de la puerta: *μπροστά σε*." },
         { s: "Το σαλόνι είναι ___ κουζίνα και στο υπνοδωμάτιο.", a: "ανάμεσα στην", o: ["ανάμεσα στην", "έξω από την", "μέσα στην"], u: 4, why: "Hay dos cosas, y *σε* se repite: *ανάμεσα σε… και σε…*." },
         { s: "Όλα άλλαξαν ___ λίγες μέρες.", a: "μέσα σε", o: ["μέσα σε", "πάνω σε", "κοντά σε"], u: 5, why: "Con tiempo, «en menos de» es *μέσα σε*." }
@@ -253,7 +253,7 @@
       p: "κάτω από, πίσω από, έξω από…",
       week: 6,
       es: "debajo de, detrás de, afuera de, lejos de, enfrente de, por encima de",
-      idea: "El adverbio dice la posición y *από* marca que las dos cosas están separadas.",
+      idea: "El adverbio dice la posición y *από* marca que una cosa queda aparte de la otra: abajo, atrás, afuera, lejos.",
       caso: "Acusativo, porque termina en *από*: *πίσω από τον καναπέ*.",
       junta: [],
       usos: [
@@ -277,7 +277,7 @@
         ["κάτω από το μηδέν", "bajo cero"],
         ["τα λέω έξω από τα δόντια", "digo las cosas sin pelos en la lengua"]
       ],
-      ojo: "Un truco: lo que se toca o está cerca va con *σε* (*πάνω στο, δίπλα στο*); lo separado, con *από* (*κάτω από, πίσω από, μακριά από*). Fijate en el par: *πάνω στο τραπέζι*, apoyado; *πάνω από το τραπέζι*, en el aire.",
+      ojo: "Un truco: lo que se toca o está cerca va con *σε* (*πάνω στο, δίπλα στο*); lo que queda aparte, con *από* (*κάτω από, πίσω από, μακριά από*). Fijate en el par: *πάνω στο τραπέζι*, apoyado; *πάνω από το τραπέζι*, en el aire.",
       q: [
         { s: "Το χωριό είναι μακριά ___ πόλη.", a: "από την", o: ["από την", "στην", "της"], u: 0, why: "«Lejos **de**» es *μακριά από*." },
         { s: "Η τράπεζα είναι απέναντι ___ φαρμακείο.", a: "από το", o: ["από το", "του", "το"], u: 0, why: "«Enfrente **de**» es *απέναντι από* + acusativo." },
@@ -326,11 +326,11 @@
       p: "πριν από, μετά",
       week: 10,
       es: "antes de, después de, hace (dos días)",
-      idea: "Lo que viene antes y lo que viene después de un momento: *πριν* necesita *από*, *μετά* va directo.",
+      idea: "Lo que viene antes y lo que viene después de un momento: con un sustantivo, *πριν* lleva *από* y *μετά* va directo.",
       caso: "Acusativo las dos: *πριν από τη δουλειά, μετά τη δουλειά*.",
       junta: [],
       usos: [
-        { t: "Antes de: πριν από", con: "sustantivos: comidas, clases, el trabajo", cuando: "Con el momento que viene después.", week: 10,
+        { t: "Antes de: πριν από", con: "sustantivos: comidas, clases, el trabajo", cuando: "Con el momento que viene después. Hablando también se oye sin *από*: *πριν τη δουλειά*.", week: 10,
           ex: [["Πλένομαι *πριν από* το πρωινό.", "Me lavo antes del desayuno."], ["Τρώω πάντα *πριν από* τη δουλειά.", "Siempre como antes del trabajo."]] },
         { t: "Después de: μετά", con: "los mismos sustantivos, sin otra preposición", cuando: "Con el momento que ya pasó. También se oye *μετά από*.", week: 10,
           ex: [["*Μετά* τη δουλειά πάω στο σπίτι.", "Después del trabajo voy a casa."], ["Τι κάνεις *μετά* το μάθημα;", "¿Qué hacés después de la clase?"]] },
@@ -354,7 +354,7 @@
         { s: "Στις οκτώ τρώμε πρωινό και στις εννέα έχουμε μάθημα: το μάθημα είναι ___ πρωινό.", a: "μετά το", o: ["μετά το", "πριν από το", "με το"], u: 1, why: "Las nueve vienen después de las ocho: *μετά* + acusativo." },
         { s: "___ δουλειά είμαι κουρασμένος και πάω στο σπίτι.", a: "Μετά τη", o: ["Μετά τη", "Πριν από τη", "Χωρίς τη"], u: 1, why: "Estás cansado porque ya trabajaste: *μετά τη δουλειά*." },
         { s: "Σήμερα είναι Τετάρτη. Ο Νίκος έφυγε τη Δευτέρα, ___ δύο μέρες.", a: "πριν από", o: ["πριν από", "μετά από", "σε"], u: 2, why: "Del lunes al miércoles: se fue **hace** dos días, *πριν από*." },
-        { s: "Το πρωί δουλεύω και ___ πάω στην παραλία.", a: "μετά", o: ["μετά", "πριν", "πριν από"], u: 3, why: "Primero la mañana, después la playa: *μετά*, suelto." },
+        { s: "Το πρωί δουλεύω και ___, το απόγευμα, πάω στην παραλία.", a: "μετά", o: ["μετά", "πριν", "πριν από"], u: 3, why: "Primero el trabajo y a la tarde la playa: *μετά*, suelto." },
         { s: "Φάε κάτι ___ φύγεις!", a: "πριν", o: ["πριν", "πριν από", "μετά"], u: 4, why: "Delante de un verbo, «antes de» es *πριν*, sin *από*." }
       ]
     },
@@ -387,7 +387,7 @@
       ],
       ojo: "«Hasta luego» no lleva *μέχρι*: es *τα λέμε*. «Hasta que no vengas» va sin «no»: *μέχρι να έρθεις*. Y el «hasta» de «hasta Nikos vino» es *ακόμα και ο Νίκος*.",
       q: [
-        { s: "Μένω στο γραφείο ___ πέντε και μετά φεύγω.", a: "μέχρι τις", o: ["μέχρι τις", "από τις", "για τις"], u: 0, why: "A las cinco se termina: *μέχρι τις πέντε*." },
+        { s: "Στις πέντε φεύγω από το γραφείο: δουλεύω ___ πέντε.", a: "μέχρι τις", o: ["μέχρι τις", "από τις", "για τις"], u: 0, why: "A las cinco se termina: *μέχρι τις πέντε*." },
         { s: "Το λεωφορείο δεν πάει στο λιμάνι: πάει μόνο ___ πλατεία.", a: "μέχρι την", o: ["μέχρι την", "με την", "χωρίς την"], u: 1, why: "La plaza es donde se corta el recorrido: *μέχρι*." },
         { s: "Έχω μάθημα από τη Δευτέρα ___ Πέμπτη.", a: "μέχρι την", o: ["μέχρι την", "από την", "χωρίς την"], u: 2, why: "«De lunes **a** jueves»: *από… μέχρι*." },
         { s: "Περπατήσαμε από το σπίτι ___ παραλία.", a: "μέχρι την", o: ["μέχρι την", "με την", "χωρίς την"], u: 2, why: "Los dos extremos del camino: *από… μέχρι*." },
@@ -440,7 +440,7 @@
       usos: [
         { t: "Según: κατά + acusativo", con: "un autor, una opinión, una ley", cuando: "Para citar a alguien. De todos los días, *σύμφωνα με*.", week: 40,
           ex: [["*Κατά* τον Αριστοτέλη, ο άνθρωπος είναι πολιτικό ζώο.", "Según Aristóteles, el ser humano es un animal político."], ["*Κατά* τη γνώμη μου, έχεις δίκιο.", "En mi opinión, tenés razón."]] },
-        { t: "Durante: κατά + acusativo", con: "una guerra, una crisis, un viaje", cuando: "Con algo que dura, en un registro cuidado.", week: 40,
+        { t: "Durante: κατά + acusativo", con: "una guerra, una crisis, un viaje", cuando: "Con algo que dura, en un registro cuidado. Lo más común es *κατά τη διάρκεια* + genitivo.", week: 40,
           ex: [["*Κατά* τον πόλεμο η οικογένειά του έμενε στο εξωτερικό.", "Durante la guerra su familia vivía en el exterior."], ["*Κατά* το ταξίδι γνώρισε πολλούς ανθρώπους.", "Durante el viaje conoció a mucha gente."]] },
         { t: "A eso de: κατά + acusativo", con: "horas y partes del día", cuando: "Cuando la hora es aproximada.", week: 40,
           ex: [["Θα έρθω *κατά* τις πέντε.", "Voy a venir a eso de las cinco."], ["Θα φύγουμε *κατά* το μεσημέρι.", "Nos vamos a ir cerca del mediodía."]] },
@@ -477,12 +477,12 @@
       p: "λόγω, μέσω, βάσει",
       week: 40,
       es: "debido a, por medio de (vía), según",
-      idea: "Tres palabras cultas que quedaron congeladas: el motivo, el medio y la base de algo.",
+      idea: "Palabras cultas que quedaron congeladas: el motivo, el medio y la base de algo.",
       caso: "Siempre genitivo: *λόγω της απεργίας, μέσω Αθήνας, βάσει του νόμου*.",
       junta: [],
       usos: [
         { t: "Debido a: λόγω", con: "el clima, una huelga, una crisis", cuando: "En carteles, avisos y noticias. Hablando, *επειδή* o *γιατί* + verbo.", week: 40,
-          ex: [["Το σχολείο έκλεισε *λόγω* της απεργίας.", "La escuela cerró debido a la huelga."], ["Η πτήση άργησε *λόγω* καιρού.", "El vuelo se demoró por el tiempo."]] },
+          ex: [["Το σχολείο έκλεισε *λόγω* της απεργίας.", "La escuela cerró debido a la huelga."], ["Η πτήση καθυστέρησε *λόγω* καιρού.", "El vuelo se demoró por el tiempo."]] },
         { t: "Por culpa de: εξαιτίας", con: "personas y problemas; con pronombre, *εξαιτίας σου*", cuando: "Cuando el motivo es algo malo o alguien tiene la culpa.", week: 40,
           ex: [["Χάσαμε το πλοίο *εξαιτίας* σου!", "¡Perdimos el barco por tu culpa!"], ["Μείναμε στο σπίτι *εξαιτίας* της βροχής.", "Nos quedamos en casa por culpa de la lluvia."]] },
         { t: "Por medio de, vía: μέσω", con: "ciudades de paso, internet, una oficina", cuando: "Para el camino o el canal por el que algo llega.", week: 40,
@@ -536,7 +536,7 @@
         { s: "Δουλεύω κάθε μέρα ___ Κυριακή: τότε ξεκουράζομαι.", a: "εκτός από την", o: ["εκτός από την", "εκτός αν", "μαζί με την"], u: 0, why: "El domingo descansa: *εκτός από την Κυριακή*." },
         { s: "Εκτός από ελληνικά, ο Μαρτίν ξέρει ___ ισπανικά.", a: "και", o: ["και", "ούτε", "αν"], u: 1, why: "Sabe los dos idiomas: «además de… también», con *και*." },
         { s: "Θα πάμε στην παραλία, ___ βρέξει.", a: "εκτός αν", o: ["εκτός αν", "εκτός από", "εκτός"], u: 2, why: "Delante de un verbo, «salvo que» es *εκτός αν*." },
-        { s: "Θα έρθω στις οκτώ, ___ χάσω το λεωφορείο.", a: "εκτός αν", o: ["εκτός αν", "εκτός από", "εκτός και"], u: 2, why: "La excepción es algo que puede pasar, con verbo: *εκτός αν*." },
+        { s: "Θα έρθω στις οκτώ, ___ χάσω το λεωφορείο.", a: "εκτός αν", o: ["εκτός αν", "εκτός από", "εκτός"], u: 2, why: "La excepción es algo que puede pasar, con verbo: *εκτός αν*." },
         { s: "Δεν μένουμε στην Αθήνα: μένουμε εκτός ___.", a: "πόλης", o: ["πόλης", "πόλη", "στην πόλη"], u: 3, why: "«Fuera de» es *εκτός* + genitivo: *πόλης*." }
       ]
     },

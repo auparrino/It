@@ -201,6 +201,8 @@ html[data-theme="dark"] { --gen-m: #82bdf5; --gen-n: #7fd68d; --gen-f: #ff8f85; 
 /* --------------------------------- las preposiciones y leer eligiendo */
 
 .prs .prp { flex: 0 0 4.6rem; font-family: var(--serif); font-size: 1.5rem; color: var(--prim); overflow-wrap: anywhere; line-height: 1.1; }
+.vbs .vb { font-family: var(--serif); font-size: 1.32rem; }
+table.vt { width: 100%; max-width: 420px; } table.vt td { padding: 9px 8px; font-size: 1.08rem; } table.vt td.k { color: var(--gri); font-weight: 400; width: 42%; }
 .prh small { font-family: var(--sans); font-size: 1.05rem; font-weight: 400; color: var(--gri); }
 .prcaso { margin: 0 0 14px; padding: 12px 16px; border-radius: 14px; background: color-mix(in srgb, var(--prim) 10%, transparent); }
 .prcon { margin: 4px 0; }
