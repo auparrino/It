@@ -33,6 +33,30 @@ Lo que pidió el alumno (diciembre de 2026), en sus palabras:
   las ilustraciones (`docs/lang/<código>/theme.css`).
 - Se lee cómodo en el teléfono y en la computadora, con contraste suficiente de
   día y de noche, y respeta «menos movimiento».
+- La muestra está en `auditorias/muestra-4.0/` (servir la raíz del repo y abrir
+  `auditorias/muestra-4.0/index.html?l=de&n=0&s=cam`; `n=1` es de noche; `s`:
+  `cam`, `ej` o `leer`). Cada camino es de su lugar: escalera de azulejos
+  (Amalfi), calçadão (Río), Maibaum celeste y blanco (Baviera), empedrado
+  encalado (las islas).
+
+## Mejoras de funcionamiento
+
+Las pidió el alumno junto con el rediseño («por ejemplo en el alemán, el colorear
+el género»).
+
+1. **El género con color en toda la app**, en alemán y también en griego: hoy
+   solo está en alemán, en las lecciones, las palabras de la semana y la
+   corrección (`genderPaint`). Pasa a las lecturas, las historias y los duelos,
+   siempre los mismos tres colores y con una forma (cuadrado, círculo,
+   triángulo) para no depender del color. Nunca antes de contestar si delata la
+   respuesta. Se apaga con un botón.
+2. **Lo mismo con lo que más se confunde en italiano y portugués**: los dos
+   pasados (lo que pasó y terminó, lo que venía pasando).
+3. **Tocar una palabra** al leer dice qué es, su género y por qué está en ese
+   caso, y se puede guardar.
+4. **La corrección en una línea**, con «Ver más» para el resto.
+5. **Los duelos vuelven por confusión**: el par que más se falla es el que más
+   aparece en el camino.
 
 ## Orden de trabajo
 
