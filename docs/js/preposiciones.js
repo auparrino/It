@@ -113,6 +113,7 @@
       ((d.verbos || []).length ? '<section class="blk"><h2>La piden estos verbos y adjetivos</h2><ul class="exs">' + d.verbos.map(function (v) { return '<li><span class="it"><b>' + lang(v[0]) + '</b></span><span class="es">' + esc(v[1]) + (v[2] ? " · " + lang(v[2]) : "") + "</span></li>"; }).join("") + "</ul></section>" : "") +
       ((d.fijas || []).length ? '<section class="blk"><h2>Expresiones hechas</h2><ul class="exs">' + d.fijas.map(function (v) { return '<li><span class="it">' + lang(v[0]) + '</span><span class="es">' + esc(v[1]) + "</span></li>"; }).join("") + "</ul></section>" : "") +
       (d.ojo ? '<div class="call warn"><b>La trampa</b><p>' + mk(d.ojo) + "</p></div>" : "") +
+      (d.p === "a" && root.Crase && root.Crase.abierta(wk) ? '<button class="btn wide ghost" id="prcr">La crase en dos toques</button>' : "") +
       '<button class="btn wide" id="prgo">Ahora elegí vos · ' + items(p, wk).length + " preguntas</button>";
   }
 
@@ -121,6 +122,7 @@
     if (screen !== "prep") return;
     var $ = function (s) { return document.querySelector(s); }, all = function (s, f) { Array.prototype.forEach.call(document.querySelectorAll(s), f); };
     all("[data-prep]", function (b) { b.onclick = function () { H.open(b.getAttribute("data-prep")); }; });
+    if ($("#prcr")) $("#prcr").onclick = function () { H.crase(); };
     if ($("#prback")) $("#prback").onclick = function () { H.leave(); };
     if ($("#prlist")) $("#prlist").onclick = function () { H.open(null); };
     if ($("#prfus")) $("#prfus").onclick = function () { H.round("fusion"); };

@@ -784,7 +784,7 @@
       B("Meine Schwester fährt mit dem Fahrrad ___ Arbeit.", "zur", "zum", "Arbeit", "*die Arbeit*, femenino → *zur Arbeit*. El *dem* de *Fahrrad* es de *mit*.", ["Fahrrad"]),
       A("Entschuldigung, wie komme ich ___ Museum?", "zum", "zur", "Museum", "*das Museum*, neutro (*-um*) → *zum Museum*."),
       B("Gehen Sie geradeaus bis ___ Ampel und dann links!", "zur", "zum", "Ampel", "*die Ampel*, femenino → *bis zur Ampel*."),
-      A("Der Bus ___ Flughafen fährt um sechs Uhr.", "zum", "zur", "Flughafen", "*der Flughafen*, masculino → *zum*. El que cuenta es el sustantivo de atrás, no *der Bus*.", ["Bus"]),
+      A("Der Bus ___ Flughafen fährt um sechs Uhr.", "zum", "zur", "Flughafen", "*der Flughafen*, masculino → *zum*. El que cuenta es el sustantivo que viene después, no *der Bus*.", ["Bus"]),
       B("Geh mit diesem Rezept gleich ___ Apotheke!", "zur", "zum", "Apotheke", "*die Apotheke*, femenino → *zur Apotheke*.", ["Rezept"]),
       A("Morgen muss Lukas ___ Vorstellungsgespräch nach Hamburg.", "zum", "zur", "Vorstellungsgespräch", "Manda la última parte de la palabra: *das Gespräch*, neutro → *zum*."),
       B("Zu Fuß sind es zehn Minuten ___ Haltestelle.", "zur", "zum", "Haltestelle", "*die Haltestelle*, femenino → *zur Haltestelle*."),

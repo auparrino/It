@@ -592,7 +592,7 @@
    "level": "A1",
    "title": "Jonas sucht das Stadion",
    "genre": "live aus dem Viertel",
-   "es": "Es sábado y juega el equipo del barrio. Leni, la corresponsal, ya está en el estadio; Jonas está perdido en algún lugar de Giesing y la llama. (Dato: en Giesing juega el 1860 München, los «azules»; el rojo es el color del Bayern.)",
+   "es": "Es sábado y juega el equipo del barrio. Leni, la corresponsal, ya está en el estadio; Jonas está perdido en algún lugar de Giesing y la llama. (Dato: en Giesing juega el 1860 München, que va de blanco y azul; el rojo es el color del Bayern.)",
    "speakers": [
     "Leni",
     "Jonas"
@@ -620,7 +620,7 @@
     ],
     [
      "A",
-     "Sehr gut! Nimm die Straßenbahn. Die Haltestelle ist an der Ecke. Steig am Bahnhof aus!"
+     "Sehr gut! Nimm die Straßenbahn. Die Haltestelle ist an der Ecke. Steig am Wettersteinplatz aus!"
     ],
     [
      "B",
@@ -644,7 +644,7 @@
     ],
     [
      "A",
-     "Rot? Nein! In Giesing ist ein Schal blau! Nimm ihn nicht mit!"
+     "Rot? Nein! In Giesing ist ein Schal blau! Pack ihn ein!"
     ],
     [
      "B",
@@ -666,7 +666,8 @@
     "rot": "rojo",
     "blau": "azul",
     "Da kommt": "ahí viene",
-    "Nimm ihn nicht mit": "no la traigas (mitnehmen: llevar con uno)",
+    "Pack ihn ein": "guardala (einpacken: guardar en el bolso)",
+    "Wettersteinplatz": "plaza de Giesing con parada de tranvía y de subte, cerca del estadio",
     "Endlich": "por fin",
     "liebe Hörer": "queridos oyentes"
    },
@@ -682,17 +683,17 @@
      "Tomar el tranvía en la esquina"
     ],
     [
-     "¿Dónde está el estadio?",
+     "¿Dónde está el estadio cuando Jonas baja del tranvía?",
      [
       "Al lado del café",
-      "En la estación",
+      "En la misma esquina",
       "A la izquierda de la calle, lejos",
-      "A cinco minutos a pie de la estación"
+      "A cinco minutos a pie de la parada"
      ],
-     "A cinco minutos a pie de la estación"
+     "A cinco minutos a pie de la parada"
     ],
     [
-     "¿Por qué Jonas no tiene que llevar la bufanda?",
+     "¿Por qué Jonas tiene que guardar la bufanda?",
      [
       "Porque no hace frío",
       "Porque es del color equivocado",
@@ -720,7 +721,7 @@
     "label": "el imperativo (du y Sie), mit dem / mit der y cómo indicar el camino",
     "forme": [
      "Nimm die Straßenbahn",
-     "Steig am Bahnhof aus",
+     "Steig am Wettersteinplatz aus",
      "Geh geradeaus",
      "bis zur Ampel",
      "kauf",
@@ -731,10 +732,6 @@
     ]
    },
    "parole": [
-    [
-     "Bahnhof",
-     "der Bahnhof"
-    ],
     [
      "Haltestelle",
      "die Haltestelle"
@@ -826,7 +823,7 @@
     ],
     [
      "A",
-     "Ja, unser Vermieter ist super. Aber seine Katze kommt immer und isst meinen Käse."
+     "Ja, unser Vermieter ist super. Aber seine Katze kommt immer und frisst meinen Käse."
     ],
     [
      "B",
@@ -850,6 +847,7 @@
     "sucht": "busca",
     "jetzt": "ahora",
     "immer": "siempre",
+    "frisst": "come (fressen: comer, los animales)",
     "Nachbar": "vecino",
     "Trompete": "trompeta",
     "Oje": "uy, qué macana",
@@ -871,7 +869,7 @@
      "Un vecino hace música de noche"
     ],
     [
-     "¿Qué hace la gata del dueño de Vroni?",
+     "¿Qué hace la gata del que le alquila a Vroni?",
      [
       "Duerme en su cama",
       "Vive en el pasillo",
@@ -884,7 +882,7 @@
      "¿Quién tiene un departamento para mostrar?",
      [
       "Una vecina de Herr Huber",
-      "El dueño de Vroni",
+      "El que le alquila a Vroni",
       "Herr Huber, el suyo",
       "Un músico de Schwabing"
      ],
@@ -1387,7 +1385,7 @@
     ],
     [
      "B",
-     "Das ist die Katze von Herrn Huber. Sie kommt immer über den Balkon und legt sich auf mein Kissen."
+     "Das ist die Katze von Herrn Huber. Sie ist heute schon zwei Mal über den Balkon gekommen. Sie legt sich immer auf mein Kissen."
     ],
     [
      "A",
@@ -1419,6 +1417,7 @@
     "immer": "siempre",
     "Puh": "uf",
     "schwer": "pesado",
+    "zwei Mal": "dos veces",
     "legt sich": "se acuesta",
     "hässlich": "feo, fea",
     "hören": "oír, escuchar",
@@ -1559,7 +1558,7 @@
    "level": "A2",
    "title": "Die alte Lederhose",
    "genre": "Mode vor dem Fest",
-   "es": "Faltan dos semanas para el Oktoberfest y Jonas no tiene qué ponerse. Vroni lo lleva a un negocio de ropa usada del barrio, y ahí aparece un pantalón con historia.",
+   "es": "Faltan dos semanas para el Oktoberfest y Jonas no tiene qué ponerse. Vroni lo lleva a un negocio de ropa del barrio, que vende nueva y usada, y ahí aparece un pantalón con historia.",
    "speakers": [
     "Vroni",
     "Jonas"
@@ -1611,7 +1610,7 @@
     ],
     [
      "A",
-     "Ich trage das grüne Dirndl von meiner Oma. Weißt du, vor hundert Jahren haben viele Frauen das Dirndl bei der Arbeit getragen. Heute tragen es alle auf dem Fest."
+     "Ich trage das grüne Dirndl von meiner Oma. Weißt du, vor hundert Jahren war das Dirndl billig, und viele Frauen in der Stadt haben es im Sommer getragen. Heute tragen es alle auf dem Fest."
     ],
     [
      "B",
@@ -1637,7 +1636,6 @@
     "jede": "cada, todo",
     "weich": "blando, suave",
     "Dirndl": "vestido tradicional de Baviera y de Austria",
-    "bei der Arbeit": "en el trabajo, para trabajar",
     "Hut": "sombrero",
     "Feder": "pluma"
    },
@@ -1648,7 +1646,7 @@
       "Sie ist zu lang",
       "Sie ist zu eng",
       "Die Farbe steht Jonas nicht",
-      "Sie ist zu teuer"
+      "Sie ist zu groß"
      ],
      "Sie ist zu eng"
     ],
@@ -1679,7 +1677,7 @@
      false
     ],
     [
-     "Früher haben viele Frauen das Dirndl bei der Arbeit getragen.",
+     "Vor hundert Jahren war das Dirndl billig.",
      true
     ],
     [
@@ -2817,7 +2815,7 @@
     ],
     [
      "B",
-     "Ganz anders, Vroni! Der Krieg war erst seit zwei Jahren vorbei, und viele Häuser waren kaputt. Wir wohnten zu fünft in zwei Zimmern, aber wir Kinder fanden das normal."
+     "Ganz anders, Vroni! Der Krieg war noch nicht lange vorbei, und viele Häuser waren kaputt. Wir wohnten zu fünft in zwei Zimmern, aber wir Kinder fanden das normal."
     ],
     [
      "A",
@@ -2871,7 +2869,6 @@
    "gloss": {
     "Grüß Gott": "buen día (saludo del sur de Alemania y de Austria)",
     "Krieg": "guerra",
-    "erst seit": "recién desde hace",
     "vorbei": "terminado",
     "kaputt": "roto, destruido",
     "zu fünft": "de a cinco, entre cinco",
@@ -3036,7 +3033,7 @@
     ],
     [
      "B",
-     "Über die Werbung an der Haltestelle! Darüber haben wir uns beide geärgert. Danach hat sie mir von ihrer Arbeit am Theater erzählt. Ich interessiere mich nicht fürs Theater, aber sie war so lustig, dass ich fast die Straßenbahn verpasst habe. Ich erinnere mich an jedes Wort."
+     "Über die Werbung an der Haltestelle! Darüber haben wir uns beide geärgert. Danach hat sie mir von ihrer Arbeit am Theater erzählt. Ich interessiere mich nicht fürs Theater, aber sie war so lustig, dass ich die Straßenbahn verpasst habe. Ich erinnere mich an jedes Wort."
     ],
     [
      "A",
@@ -3076,7 +3073,6 @@
     "Dame": "señora",
     "beide": "las dos, los dos",
     "lustig": "graciosa",
-    "fast": "casi",
     "verpasst": "perdí (verpassen: perder un tren, un colectivo)",
     "Wort": "palabra",
     "Ehrlich gesagt": "para ser sincera",
@@ -3263,7 +3259,7 @@
     ],
     [
      "A",
-     "Ich habe mir nichts vorgenommen. So kann ich auch nichts vergessen. Aber eins verspreche ich euch, liebe Hörer: Am ersten Februar werden wir Herrn Huber anrufen und ihn fragen, wie oft Jonas gelaufen ist!"
+     "Ich habe mir nichts vorgenommen. So kann ich auch nichts vergessen. Aber eins verspreche ich Ihnen, liebe Hörer: Am ersten Februar werden wir Herrn Huber anrufen und ihn fragen, wie oft Jonas gelaufen ist!"
     ]
    ],
    "gloss": {

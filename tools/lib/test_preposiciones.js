@@ -63,4 +63,14 @@ pack.ALL.forEach(function (code) {
   });
   ok(n >= 15 && !bad.length, code + ": leer eligiendo en " + n + " lecturas (mal: " + bad.slice(0, 4).join(", ") + ")");
 });
+// la crase en dos toques: la forma es la suma de las dos respuestas
+var C = pack("pt").Crase;
+ok(C.DATA.q.length >= 24 && !pack("it").Crase.abierta(52) && !C.abierta(35) && C.abierta(36), "crase: solo en portugués, desde la semana 36");
+C.DATA.q.forEach(function (_, k) {
+  var x = C.item(k), pl = /s$/.test(x.w);
+  ok(x.s.split("___").length === 2 && (x.pide || x.lleva) && x.w === (x.pide && x.lleva ? (pl ? "às" : "à") : x.lleva && pl ? "as" : "a") &&
+    x.s.toLowerCase().indexOf(x.antes) >= 0 && x.s.indexOf(x.despues) > x.s.indexOf("___") && x.why && x.es, "crase: «" + x.s + "»");
+});
+var rc = C.ronda();
+ok(rc.length === 9 && [[1, 1], [1, 0], [0, 1]].every(function (t) { return rc.filter(function (x) { return +x.pide === t[0] && +x.lleva === t[1]; }).length === 3; }), "crase: una vuelta con tres de cada clase");
 T.done();

@@ -162,11 +162,12 @@
 
     { week: 38, level: "B2", title: "Eine Straße ohne Lärm",
       es: "Una universidad estudió qué pasó en una calle después de cerrarla a los autos: los comercios, el aire, el ruido y un problema sin resolver.",
-      text: "Nach der Sperrung der Straße für Autos begann eine Untersuchung der Universität. Das Ergebnis überrascht: Trotz der Sorgen vieler Verkäufer gab es keinen Rückgang des Umsatzes. Durch die Verbesserung der Luft ist auch die Zahl der Spaziergänger gestiegen. Nur bei Regen bleibt die Straße leer. Zur Lösung dieses Problems plant die Stadt jetzt den Bau eines langen Daches. Die Messung des Lärms zeigt übrigens etwas, womit niemand gerechnet hatte: Man hört wieder die Vögel.",
+      text: "Nach der Sperrung der Straße für Autos begann eine Untersuchung der Universität. Das Ergebnis überrascht: Trotz der Sorgen vieler Händler gab es keinen Rückgang des Umsatzes. Durch die Verbesserung der Luft ist auch die Zahl der Spaziergänger gestiegen. Nur bei Regen bleibt die Straße leer. Zur Lösung dieses Problems plant die Stadt jetzt den Bau eines langen Daches. Die Messung des Lärms zeigt übrigens etwas, womit niemand gerechnet hatte: Man hört wieder die Vögel.",
       chunks: ["eine Untersuchung der Universität", "keinen Rückgang des Umsatzes", "die Verbesserung der Luft", "nur bei Regen", "zur Lösung dieses Problems", "die Messung des Lärms"],
-      keywords: ["Autos", "Ergebnis", "Verkäufer", "Luft", "Spaziergänger", "Regen", "Vögel"],
+      keywords: ["Autos", "Ergebnis", "Händler", "Luft", "Spaziergänger", "Regen", "Vögel"],
       gloss: {
         "Sperrung": "cierre, corte (de una calle)",
+        "Händler": "comerciantes",
         "Umsatzes": "facturación, ventas (der Umsatz)",
         "Spaziergänger": "gente que pasea",
         "leer": "vacía",
@@ -221,7 +222,7 @@
 
     { week: 48, level: "C1", title: "Respekt statt Mitleid",
       es: "Retrato de una abuela de ochenta años: de qué estaba orgullosa, qué la enojaba, a qué le tenía miedo y qué le envidiaban los nietos.",
-      text: "Meine Großmutter war ihr Leben lang stolz auf ihre Unabhängigkeit. Mit achtzig Jahren war sie noch neugierig auf jede neue Nachbarin, und mit dem Alter war sie durchaus einverstanden. Nur eines machte sie wütend: wenn jemand sie wie ein Kind behandelte. „Ich bin an Respekt gewöhnt, nicht an Mitleid“, sagte sie dann. Ihre Angst vor Ärzten war allerdings berühmt, und ihre Sehnsucht nach dem Dorf ihrer Kindheit wurde mit den Jahren stärker. Wir Enkel waren oft neidisch auf ihre Ruhe. Erst heute bin ich mir bewusst, wie viel Mut dahinter steckte.",
+      text: "Meine Großmutter war ihr Leben lang stolz auf ihre Unabhängigkeit. Mit achtzig Jahren war sie noch neugierig auf jede neue Nachbarin, und mit dem Alter war sie durchaus einverstanden. Nur eines machte sie wütend: wenn jemand sie wie ein Kind behandelte. „Ich bin an Respekt gewöhnt, nicht an Mitleid“, sagte sie dann. Ihre Angst vor Ärzten war allerdings berühmt, und ihre Sehnsucht nach dem Dorf ihrer Kindheit wurde mit den Jahren stärker. Wir Enkel waren oft neidisch auf ihre Ruhe. Erst heute bin ich mir bewusst, wie viel Mut dahintersteckte.",
       chunks: ["stolz auf ihre Unabhängigkeit", "wie ein Kind behandelte", "an Respekt gewöhnt", "Angst vor Ärzten", "Sehnsucht nach dem Dorf", "neidisch auf ihre Ruhe"],
       keywords: ["Leben", "Nachbarin", "Alter", "Mitleid", "Kindheit", "Enkel", "Mut"],
       gloss: {
@@ -229,17 +230,19 @@
         "Mitleid": "lástima, compasión",
         "Enkel": "nietos",
         "Mut": "coraje",
-        "dahinter steckte": "había detrás"
+        "dahintersteckte": "había detrás (dahinterstecken)"
       } },
 
     { week: 51, level: "C1", title: "Drei Wörter für ein Brötchen",
       es: "Un viaje en tren de Hamburgo a Zúrich, con una parada en Múnich: en cada desayuno cambian el saludo y el nombre del pan.",
-      text: "Auf der Reise von Hamburg nach Zürich habe ich gelernt, dass es nicht nur ein Deutsch gibt. Im Norden hieß es noch „Moin“, und ich bestellte ein Brötchen. In München wünschte mir ein älterer Herr „Grüß Gott“, und aus dem Brötchen wurde eine Semmel. In der Schweiz verstand ich zunächst gar nichts: Zwei Frauen unterhielten sich auf Mundart, und erst als ich sie ansprach, wechselten sie ins Hochdeutsche. Früher hätte mich das verunsichert. Inzwischen finde ich, dass gerade diese Vielfalt den Reiz der Sprache ausmacht. Und wer alle Wörter für Brötchen kennt, muss schließlich nirgends hungern.",
+      text: "Auf der Reise von Hamburg nach Zürich habe ich gelernt, dass es nicht nur ein Deutsch gibt. Im Norden hieß es noch „Moin“, und ich bestellte ein Brötchen. In München begrüßte mich ein älterer Herr mit „Grüß Gott“, und aus dem Brötchen wurde eine Semmel. In der Schweiz hieß sie dann Weggli, und auch sonst verstand ich zunächst gar nichts: Zwei Frauen unterhielten sich auf Mundart, und erst als ich sie ansprach, wechselten sie ins Hochdeutsche. Früher hätte mich das verunsichert. Inzwischen finde ich, dass gerade diese Vielfalt den Reiz der Sprache ausmacht. Und wer alle Wörter für Brötchen kennt, muss schließlich nirgends hungern.",
       chunks: ["nicht nur ein Deutsch", "ein älterer Herr", "verstand ich zunächst gar nichts", "unterhielten sich auf Mundart", "den Reiz der Sprache", "nirgends hungern"],
       keywords: ["Reise", "Hamburg", "Norden", "München", "Semmel", "Schweiz", "Hochdeutsche", "Vielfalt"],
       gloss: {
         "hieß es": "se decía",
         "zunächst": "al principio",
+        "Weggli": "pancito (en Suiza)",
+        "auch sonst": "tampoco en lo demás",
         "ansprach": "les hablé (ansprechen: dirigirle la palabra a alguien)",
         "wechselten": "pasaron, cambiaron",
         "Hochdeutsche": "alemán estándar",

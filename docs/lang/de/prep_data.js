@@ -194,7 +194,7 @@
         { s: "Es ist spät. Wir gehen jetzt ___ Hause.", a: "nach", o: ["nach", "zu", "in"], u: 2, why: "Se van **a** casa: *nach Hause*. *zu Hause* es estar." },
         { s: "Gehen Sie hier bitte ___ links!", a: "nach", o: ["nach", "zu", "an"], u: 2, why: "Hacia un lado: *nach links*." },
         { s: "___ dem Film gehen wir noch etwas trinken.", a: "Nach", o: ["Nach", "In", "Seit"], u: 1, why: "Cuando termina la película: *nach* + dativo, después de." },
-        { s: "Der Kurs ist um neun, und es ist schon Viertel ___ neun! Wo ist der Lehrer?", a: "nach", o: ["nach", "vor", "um"], u: 3, why: "*schon* te dice que ya es tarde: pasó un cuarto de las nueve → *Viertel nach*." },
+        { s: "Der Kurs fängt um neun an, und du kommst um Viertel ___ neun. Das ist zu spät!", a: "nach", o: ["nach", "vor", "um"], u: 3, why: "*zu spät* te dice que llegás tarde, un cuarto después de las nueve: *Viertel nach*." },
         { s: "Ein Mann hat mich ___ dem Weg gefragt.", a: "nach", o: ["nach", "für", "um"], u: 4, why: "*fragen nach* + dativo: preguntar **por**." }
       ] },
 
@@ -513,7 +513,7 @@
           ex: [["Wir gehen *durch den* Park.", "Pasamos por el parque."], ["Die Katze ist *durch das* Fenster gekommen.", "La gata entró por la ventana."]] },
         { t: "Recorrer", con: "ciudades, países; muchas veces con ganz (todo)", cuando: "Cuando andás por todo un lugar, sin un destino.", week: 20,
           ex: [["Wir sind *durch* ganz Chile gereist.", "Viajamos por todo Chile."], ["Am Sonntag laufe ich gern *durch die* Stadt.", "Los domingos me gusta caminar por la ciudad."]] },
-        { t: "Por medio de, a causa de", con: "una tormenta, un invento, un error, un trabajo", cuando: "Para el medio o la causa, no para la persona; muy común en la pasiva.", week: 27,
+        { t: "Por medio de, a causa de", con: "una tormenta, un invento, un error, un trabajo", cuando: "Para el medio o la causa, no para quien hace la acción; muy común en la pasiva.", week: 27,
           ex: [["Das Dorf wurde *durch* einen Sturm zerstört.", "El pueblo fue destruido por una tormenta."], ["*Durch* die Arbeit hat sie viele Leute kennengelernt.", "Por el trabajo conoció a mucha gente."]] }
       ],
       verbos: [],
@@ -551,7 +551,7 @@
       q: [
         { s: "Der Hund schläft gern ___ Tisch.", a: "unter dem", o: ["unter dem", "unter den", "unter das"], u: 0, why: "Está ahí, durmiendo (wo?): dativo." },
         { s: "Stell die Kartons bitte ___ Bett!", a: "unter das", o: ["unter das", "unter dem", "unter den"], u: 1, why: "Van a parar ahí (wohin?): acusativo, *das Bett*." },
-        { s: "Das Hotel ist sehr billig: ein Zimmer ___ 40 Euro!", a: "unter", o: ["unter", "über", "vor"], u: 2, why: "Es barato, menos de 40: *unter*. *über* sería más de." },
+        { s: "Das Hotel ist sehr billig: Ein Zimmer kostet ___ 40 Euro!", a: "unter", o: ["unter", "über", "vor"], u: 2, why: "Es barato, menos de 40: *unter*. *über* sería más de." },
         { s: "Hier sind wir ___ Freunden, du kannst alles sagen.", a: "unter", o: ["unter", "zwischen", "aus"], u: 3, why: "Dentro de un grupo: *unter*. *zwischen* es en medio de dos." },
         { s: "___ den Gästen sind auch drei Lehrer aus Chile.", a: "Unter", o: ["Unter", "Durch", "Über"], u: 3, why: "Forman parte del grupo de invitados: *unter* + dativo." },
         { s: "Kinder ___ sechs Jahren müssen hier nichts bezahlen.", a: "unter", o: ["unter", "über", "um"], u: 2, why: "Menos de seis: *unter*, con edades en dativo (*Jahren*)." }
@@ -681,7 +681,7 @@
         { t: "Sin alguien o algo concreto", con: "pronombres, mein, dein, der", cuando: "Cuando sabés quién o qué falta: acusativo.", week: 20,
           ex: [["Wir fahren nicht *ohne* dich.", "No nos vamos sin vos."], ["Er geht nie *ohne seinen* Hund aus dem Haus.", "Nunca sale de casa sin su perro."]] },
         { t: "Sin hacer algo", con: "ohne … zu + infinitivo; con otro sujeto, ohne dass", cuando: "Cuando falta una acción. El infinitivo con *zu* va al final.", week: 34,
-          ex: [["Er ist gegangen, *ohne* ein Wort zu sagen.", "Se fue sin decir una palabra."], ["Sie ist gekommen, *ohne* dass ich sie eingeladen habe.", "Vino sin que yo la invitara."]] }
+          ex: [["Er ist gegangen, *ohne* ein Wort zu sagen.", "Se fue sin decir una palabra."], ["Sie ist gekommen, *ohne* dass ich sie eingeladen hatte.", "Vino sin que yo la invitara."]] }
       ],
       verbos: [],
       fijas: [["ohne Zweifel", "sin duda"], ["ohne Weiteres", "sin problema, así nomás"], ["nicht ohne Grund", "por algo es"]],
@@ -809,7 +809,7 @@
       usos: [
         { t: "A pesar de lo que pasa afuera", con: "el tiempo, una huelga, un precio alto", cuando: "Cuando algo de afuera no te frena.", week: 26,
           ex: [["*Trotz des* Regens gehen wir spazieren.", "A pesar de la lluvia salimos a caminar."], ["*Trotz der* hohen Miete bleibt sie hier wohnen.", "A pesar del alquiler alto, se queda a vivir acá."]] },
-        { t: "A pesar de lo que le pasa a uno", con: "el miedo, una enfermedad, la edad, un problema", cuando: "Cuando alguien puede más que lo suyo.", week: 26,
+        { t: "A pesar de lo que le pasa a uno", con: "el miedo, una enfermedad, la edad, un problema", cuando: "Cuando uno sigue adelante igual, aunque algo le pase.", week: 26,
           ex: [["*Trotz ihrer* Angst ist sie geflogen.", "A pesar del miedo, viajó en avión."], ["*Trotz seiner* Probleme ist er immer freundlich.", "A pesar de sus problemas, siempre es amable."]] },
         { t: "Sin artículo", con: "Regen, Fieber, Verspätung, Verbot (prohibición)", cuando: "Cuando nombrás el obstáculo en general.", week: 26,
           ex: [["*Trotz* Fieber ist er zur Arbeit gegangen.", "Fue al trabajo con fiebre y todo."], ["*Trotz* Verspätung haben wir den Anschluss bekommen.", "A pesar de la demora, alcanzamos la combinación."]] }
@@ -916,7 +916,7 @@
       ],
       verbos: [],
       fijas: [["außerhalb wohnen", "vivir en las afueras"]],
-      ojo: "«Afuera», solo, es *draußen*: *Die Kinder spielen draußen*. «Salir afuera de» algo es *aus*: *aus dem Haus gehen*. Y «fuera de», cuando quiere decir «excepto», es *außer* + dativo: *alle außer mir*.",
+      ojo: "«Afuera», solo, es *draußen*: *Die Kinder spielen draußen*. «Salir de» un lugar es *aus*: *aus dem Haus gehen*. Y «fuera de», cuando quiere decir «excepto», es *außer* + dativo: *alle außer mir*.",
       q: [
         { s: "Das Haus liegt ___ der Stadt, man fährt eine Stunde ins Zentrum.", a: "außerhalb", o: ["außerhalb", "innerhalb", "während"], u: 0, why: "Si hay una hora hasta el centro, queda más allá del límite: *außerhalb*." },
         { s: "Der Flughafen liegt nicht in München, sondern ___ von München.", a: "außerhalb", o: ["außerhalb", "innerhalb", "statt"], u: 0, why: "No está en la ciudad: *außerhalb von*, con un nombre propio." },

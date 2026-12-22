@@ -13,8 +13,9 @@
  * Escena: lm (caja | zona | superficie | punto | casa), mov ("" | hacia |
  * idaVuelta | desde | por | rumbo | lazo), label (el lugar, en griego),
  * prep, cap (el ejemplo) y es (la idea en castellano) para el epígrafe.
- * No hay escena para «debajo, detrás, al lado, enfrente»: el núcleo todavía
- * no dibuja esas posiciones.
+ * pos (debajo | encima | delante | detras | lado) la ubica respecto del
+ * fondo; lm "dos" es el espacio entre dos cosas.  Esas escenas van en las
+ * fichas de preposiciones (docs/js/preposiciones.js).
  */
 (function (root) {
   "use strict";

@@ -49,10 +49,10 @@
       a: "Die Kinder laufen in den Park.", b: "Die Kinder laufen im Park.",
       ea: "Los chicos corren al parque: van hacia ahí.", eb: "Los chicos corren por el parque: ya están adentro.",
       q: [
-        ["Suena el timbre de la escuela y los chicos salen disparados hacia la plaza de enfrente.", "a"],
-        ["Sentado en un banco de la plaza, mirás cómo los chicos dan vueltas alrededor del lago.", "b"],
+        ["Suena el timbre de la escuela y los chicos salen disparados hacia el parque de enfrente.", "a"],
+        ["Sentado en un banco del parque, mirás cómo los chicos dan vueltas alrededor del lago.", "b"],
         ["Los chicos están en la vereda, ven los juegos del otro lado y entran corriendo.", "a"],
-        ["Todos los sábados los chicos entrenan ahí: tres vueltas completas sin salir de la plaza.", "b"]
+        ["Todos los sábados los chicos entrenan ahí: tres vueltas completas sin salir del parque.", "b"]
       ],
       why: "*in den* (acusativo) = adónde van; *im* (dativo) = dónde están, aunque se muevan." },
 
@@ -61,7 +61,7 @@
       ea: "El padre se lava.", eb: "El padre lo lava (a otro).",
       q: [
         ["El papá volvió de arreglar el auto, todo engrasado, y se metió en el baño.", "a"],
-        ["El bebé se volcó la papilla encima y el papá lo mete en la bañera.", "b"],
+        ["El hijo más chico se volcó el puré encima y el papá lo mete en la bañera.", "b"],
         ["Son las siete: el papá se levanta y, antes de vestirse, va a la ducha.", "a"],
         ["El perro volvió embarrado y el papá lo agarra con la manguera.", "b"]
       ],
@@ -115,7 +115,7 @@
       a: "Wenn ich Zeit habe, helfe ich dir.", b: "Wenn ich Zeit hätte, würde ich dir helfen.",
       ea: "Si tengo tiempo, te ayudo.", eb: "Si tuviera tiempo, te ayudaría (pero no tengo).",
       q: [
-        ["Todavía no sabés cómo viene el sábado. Si se libera, contá con vos para la mudanza.", "a"],
+        ["Todavía no sabés cómo viene el sábado. Si se te libera, vas a la mudanza a dar una mano.", "a"],
         ["Tenés examen el lunes y no podés ir a la mudanza. Te disculpás.", "b"],
         ["Quizás salgas temprano del trabajo. En ese caso, le das una mano con el formulario.", "a"],
         ["Trabajás toda la semana hasta la noche: imposible. Pero querés que sepa que lo harías con gusto.", "b"]
@@ -159,7 +159,7 @@
       a: "Sie hat das Schild umfahren.", b: "Sie hat das Schild umgefahren.",
       ea: "Rodeó el cartel con el auto (lo esquivó).", eb: "Volteó el cartel con el auto.",
       q: [
-        ["Había un cartel en el medio de la calle. Dobló a tiempo, lo pasó por al lado y siguió.", "a"],
+        ["Había un cartel en el medio de la calle. Dobló a tiempo, le pasó por al lado y siguió.", "a"],
         ["Dio marcha atrás sin mirar y ahora el cartel está en el piso.", "b"],
         ["El auto no tiene ni un rasguño y el cartel sigue parado donde estaba.", "a"],
         ["Se quedó dormida al volante. El municipio le va a cobrar un cartel nuevo.", "b"]

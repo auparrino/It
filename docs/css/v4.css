@@ -276,3 +276,14 @@ body.ingame .feedback #next, body.ingame .feedback #lesnext2 { background: var(-
   .hoja { align-items: center; } .hoja-in { border-radius: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { .paso.ac .dot svg, .hoja, .hoja-in { animation: none; } }
+
+/* La crase en dos toques (js/crase.js) */
+.cr-exp { margin: 0 0 14px; } .cr-exp p { margin: 8px 0; line-height: 1.45; }
+.cr-s { font-family: var(--serif); font-size: 1.5rem; line-height: 1.35; margin: 4px 0 6px; } .cr-es { margin: 0 0 18px; }
+.cr-g { display: inline-block; width: 46px; height: 1em; vertical-align: -2px; border-bottom: 3px solid var(--prim); } .cr-w { color: var(--prim); }
+.cr-q { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--fil); } .cr-q.wait { opacity: .45; }
+.cr-sn { display: flex; gap: 8px; flex: none; }
+.cr-b { min-width: 56px; min-height: 46px; border: 0; border-radius: 14px; font: inherit; font-weight: 700; background: var(--hoja); color: var(--prim); box-shadow: 0 0 0 1.5px var(--prim), 0 3px 0 1px var(--prim); }
+.cr-q.wait .cr-b, .cr-b.off { color: var(--gri); box-shadow: 0 0 0 1.5px var(--fil); }
+.cr-b.si { background: var(--bien); color: var(--hoja); box-shadow: none; } .cr-b.no { background: color-mix(in srgb, var(--mal) 14%, transparent); color: var(--mal); box-shadow: none; }
+.pz.cr-x { opacity: .4; text-decoration: line-through; }

@@ -1312,6 +1312,7 @@
       var vb = (state.verbos || {})["s" + wk];
       out.push({ kind: "verbos", arg: "", done: !!vb && vb.pct >= 80, opt: true, ico: "🏋️", title: "Elegir la forma del verbo", sub: vb ? "Tu mejor: " + vb.pct + " %" : "Opcional · los verbos de la semana, entre formas que se parecen" });
     }
+    if (Crase.DATA.week === wk) out.push({ kind: "crase", arg: "", done: !!state.crase, opt: true, ico: "🧩", title: "La crase en dos toques", sub: state.crase ? "Tu mejor: " + state.crase.pct + " %" : "Opcional · dos preguntas chicas y la *à* sale sola".replace(/\*/g, "") });
     // a reading of the week, choosing
     if (window.Eligiendo && window.Letture) Letture.EPISODI.some(function (e) {
       if (readingWeek(e) !== wk || !Eligiendo.sirve(e, state.unlocked || 1)) return false;
@@ -3187,6 +3188,7 @@
     else if (kind === "sentido") startRound("sentido");
     else if (kind === "verbos") startRound("verbos", arg);
     else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
+    else if (kind === "crase") showScreen("crase");
     else if (kind === "eligiendo") { view.ep = arg; showScreen("eligiendo"); }
     else if (window.Estacion && Estacion.handles(kind)) startRound("estacion", arg);
     else if (kind === "dictogloss") { dg = null; view.screen = "dictogloss"; render(); window.scrollTo(0, 0); }
@@ -6469,6 +6471,7 @@
     else if (s === "io") html = renderIo();
     else if (s === "prep") html = Prep.render(view.ep);                      // una ficha por preposición (preposiciones.js)
     else if (s === "verbos") html = Verbos.render(view.ep);                  // una ficha por verbo (verbos.js)
+    else if (s === "crase") html = Crase.render();                           // a + a = à (crase.js)
     else if (s === "eligiendo") html = Eligiendo.render(Letture.byId(view.ep), state.unlocked || 1);   // leer eligiendo (eligiendo.js)
     else if (s === "biblio" && window.Buscador) html = Buscador.render();   // la biblioteca: todo, con buscador (buscador.js)
     else if (s === "briefing") html = renderBriefing(course.weeks[view.week - 1]);
@@ -6794,6 +6797,7 @@
     if (window.Buscador) Buscador.wire(view.screen);
     Prep.wire(view.screen, view.ep);
     Verbos.wire(view.screen, view.ep);
+    Crase.wire(view.screen);
     if (view.screen === "eligiendo") Eligiendo.wire(view.screen, Letture.byId(view.ep), state.unlocked || 1);
     document.querySelectorAll("[data-eligiendo]").forEach(function (b) { b.onclick = function () { view.ep = b.dataset.eligiendo; showScreen("eligiendo"); }; });
     if (window.Fuera) Fuera.wire(view.screen);
@@ -9319,9 +9323,12 @@
   var backTo = function () { return view.tab === "percorso" ? "a la semana" : view.tab === "oggi" ? UI.today : TABS[1][2]; };
   var leave = function () { if (view.tab === "percorso") { view.screen = "briefing"; render(); window.scrollTo(0, 0); } else go(view.tab === "oggi" ? "oggi" : "biblio"); };
   Prep.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
-    open: function (p) { view.ep = p; showScreen("prep"); }, round: function (k, arg) { startRound(k, arg); }, speak: function (t) { speak(t, true); } });
+    open: function (p) { view.ep = p; showScreen("prep"); }, round: function (k, arg) { startRound(k, arg); }, speak: function (t) { speak(t, true); }, crase: function () { showScreen("crase"); } });
   Verbos.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
     open: function (v) { view.ep = v; showScreen("verbos"); }, round: function (k, arg) { startRound(k, arg); } });
+  Crase.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
+    first: function () { return !state.crase; }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    done: function (n, of) { var was = state.crase; state.crase = { pct: Math.max(Math.round(n / of * 100), was ? was.pct : 0), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
   Eligiendo.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
     fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     done: function (ep, n, of) { state.eligiendo = state.eligiendo || {}; state.eligiendo[ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });

@@ -8,7 +8,7 @@
  "sexes": ["f", "m"],
  "turns": [
   ["A", "Grüß Gott, Herr Huber! Sie sind 1947 in Giesing geboren. Wie war das Viertel, als Sie klein waren?"],
-  ["B", "Ganz anders, Vroni! Der Krieg war erst seit zwei Jahren vorbei, und viele Häuser waren kaputt. Wir wohnten zu fünft in zwei Zimmern, aber wir Kinder fanden das normal."],
+  ["B", "Ganz anders, Vroni! Der Krieg war noch nicht lange vorbei, und viele Häuser waren kaputt. Wir wohnten zu fünft in zwei Zimmern, aber wir Kinder fanden das normal."],
   ["A", "Und wo spielten Sie? Gab es einen Spielplatz?"],
   ["B", "Nein, damals spielten wir auf der Straße. Wir kletterten auf die alten Mauern, spielten Verstecken und machten aus Strümpfen einen Fußball."],
   ["A", "Durften Sie das?"],
@@ -25,7 +25,6 @@
  "gloss": {
   "Grüß Gott": "buen día (saludo del sur de Alemania y de Austria)",
   "Krieg": "guerra",
-  "erst seit": "recién desde hace",
   "vorbei": "terminado",
   "kaputt": "roto, destruido",
   "zu fünft": "de a cinco, entre cinco",
