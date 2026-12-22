@@ -6,7 +6,7 @@ Una sola app para hispanohablantes rioplatenses con dos cursos completos y dos q
 |---|---|---|---|
 | 🇮🇹 **La Via C1** | Italiano, de cero a C1 (CILS / CELI / PLIDA) | La Costiera Amalfitana: mayólicas, limones, Playfair Display | [README-italiano.md](README-italiano.md) |
 | 🇧🇷 **Rumo C1** | Portugués de Brasil, de cero a C1 (Celpe-Bras) | Carioca: el calçadão, el mar de Ipanema, el Pão de Açúcar | [README-portugues.md](README-portugues.md) |
-| 🇩🇪 **Weg C1** | Alemán desde cero hasta C1 en 52 semanas (los niveles del Goethe-Zertifikat, A1 a C1) | Berlín: el rojo, el negro y el oro, el azul del Spree | [README-aleman.md](README-aleman.md) |
+| 🇩🇪 **Weg C1** | Alemán desde cero hasta C1 en 52 semanas (los niveles del Goethe-Zertifikat, A1 a C1) | Baviera y Múnich: los rombos celestes y blancos, los Alpes, el Brezel, el cartel de madera del Wirtshaus, Grenze Gotisch | [README-aleman.md](README-aleman.md) |
 | 🇬🇷 **Δρόμος C1** | Griego moderno desde el alfabeto: la primera temporada, 13 semanas de A1 a A2 (el resto hasta C1, planeado) | Las islas del Egeo: el blanco de cal, el azul de las cúpulas, la greca, GFS Didot | [README-griego.md](README-griego.md) |
 
 Los cuatro comparten el mismo motor y la misma didáctica (el alemán y el griego, por ahora, con lo esencial): 52 semanas en cuatro

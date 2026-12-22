@@ -24,7 +24,8 @@ Lo que pidió el alumno (diciembre de 2026), en sus palabras:
 
 - Cada idioma conserva su mundo (ver la tabla de estéticas del README): los
   colores, el paisaje y los adornos se reconocen al abrirlo. Lo que cambia es
-  cómo está hecho, no de qué trata.
+  cómo está hecho, no de qué trata. El alemán es Baviera y Múnich, celeste y
+  blanco: lo pidió el alumno.
 - Se rehace todo lo demás: jerarquía de cada pantalla, tipografía, espacios,
   botones, tarjetas, el dibujo del camino, los íconos, las animaciones y el modo
   oscuro.
