@@ -538,7 +538,7 @@
   "d10-035": {
    "consigna": "Completá con piacere en pasado: passato prossimo (è piaciuto/a, sono piaciuti/e: una vez, «gustó») o imperfetto (piaceva, piacevano: costumbre o estado, «gustaba»).",
    "type": "conjugate",
-   "stem": "Ogni estate ci ___ visitare la nonna.",
+   "stem": "Ogni estate ci ___ andare a trovare la nonna.",
    "answer": "piaceva",
    "alt": [],
    "drop": false,
@@ -1804,9 +1804,12 @@
    "type": "translate",
    "stem": "No me gustan tantos.",
    "answer": "Non mi piacciono tanti.",
-   "alt": [],
+   "alt": [
+    "Non me ne piacciono tanti.",
+    "Non me ne piacciono molti."
+   ],
    "drop": false,
-   "note": "*tanti* como pronombre plural; el verbo concuerda: *non mi piacciono tanti*."
+   "note": "*tanti* como pronombre plural; el verbo concuerda: *non mi piacciono tanti*. Con *ne* («de esos») es lo más natural: *non me ne piacciono tanti*."
   },
   "d13-023": {
    "consigna": "Traducí al italiano usando un pronombre indefinido (pochi, nessuno, ognuno, qualcosa, alcuni…).",
@@ -1876,7 +1879,8 @@
    "stem": "Hay varios para considerar.",
    "answer": "Ce ne sono vari da considerare.",
    "alt": [
-    "Ce ne sono diversi da considerare."
+    "Ce ne sono diversi da considerare.",
+    "Ce ne sono parecchi da considerare."
    ],
    "drop": false,
    "note": "Cantidad sin sustantivo → *ne*; *ci* + *ne* = *ce ne sono*; «para considerar» = *da considerare*."
@@ -1886,7 +1890,10 @@
    "type": "translate",
    "stem": "Muchos piensan que sí.",
    "answer": "Molti pensano di sì.",
-   "alt": [],
+   "alt": [
+    "Tanti pensano di sì.",
+    "Molti credono di sì."
+   ],
    "drop": false,
    "note": "«Pensar que sí» = *pensare di sì*: el italiano pone *di* delante de *sì/no*, igual que *dire di sì*, *credere di no*."
   },
@@ -2057,7 +2064,7 @@
    "answer": "la sua",
    "alt": [],
    "drop": false,
-   "note": "Con pronombre posesivo siempre va el artículo, aunque sea un familiar."
+   "note": "El posesivo sin sustantivo lleva artículo, aunque sea un familiar: *la sua*. (Después de *essere* es optativo: *è sua*.)"
   },
   "d13-049": {
    "consigna": "Completá con el pronombre posesivo en italiano, con su artículo, según la pista entre paréntesis.",
@@ -2178,7 +2185,9 @@
    "stem": "Il professore è di Firenze, ___ (o sea) è fiorentino.",
    "answer": "cioè",
    "alt": [
-    "ossia"
+    "ossia",
+    "ovvero",
+    "vale a dire"
    ],
    "drop": false,
    "note": "*cioè* introduce una aclaración de lo que se acaba de decir: «o sea, es decir»."
@@ -2203,7 +2212,10 @@
     "da quanto",
     "da quel che",
     "da quello che",
-    "a quanto"
+    "a quanto",
+    "per quel che",
+    "per quello che",
+    "a quel che"
    ],
    "drop": false,
    "note": "*per quanto* + verbo = «por lo que»: *per quanto so io*, «por lo que yo sé»; es una fórmula de restricción, no de causa."
@@ -2403,7 +2415,7 @@
    "answer": "tristemente",
    "alt": [],
    "drop": false,
-   "note": "Adjetivo en -e: se agrega *-mente* directamente: *tristemente*."
+   "note": "Adjetivo en -e: se agrega *-mente* directamente: *tristemente*. Con vocal + *-le* o *-re*, la e se cae: *facilmente*."
   },
   "d15-003": {
    "consigna": "Formá el adverbio en -mente a partir del adjetivo.",
@@ -2475,7 +2487,7 @@
    "answer": "sensibilmente",
    "alt": [],
    "drop": false,
-   "note": "Adjetivos en -le y -re pierden la -e: sensibile → sensibilmente."
+   "note": "Adjetivos en vocal + -le o -re pierden la -e: sensibile → sensibilmente."
   },
   "d15-011": {
    "consigna": "Traducí el adverbio al italiano.",
@@ -2483,7 +2495,9 @@
    "stem": "dentro de un rato",
    "answer": "fra poco",
    "alt": [
-    "tra poco"
+    "tra poco",
+    "fra un po'",
+    "tra un po'"
    ],
    "drop": false,
    "note": "«Dentro de un rato» = *fra poco* (o *tra poco*): *fra/tra* + tiempo marca el futuro."
@@ -2602,7 +2616,11 @@
     "Il professore è più intelligente di quel che credevo.",
     "Il professore è più intelligente di quanto credevo.",
     "Il professore è più intelligente di quello che credevo.",
-    "Il professore è più intelligente di quanto credessi."
+    "Il professore è più intelligente di quanto credessi.",
+    "L'insegnante è più intelligente di quanto pensassi.",
+    "L'insegnante è più intelligente di quanto pensavo.",
+    "Il professore è più intelligente di quanto pensassi.",
+    "Il professore è più intelligente di quanto pensavo."
    ],
    "drop": false,
    "note": "«Más ... de lo que» + verbo = *più ... di quel che* (o *di quanto*)."

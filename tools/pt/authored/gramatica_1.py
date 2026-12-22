@@ -220,21 +220,21 @@ cl(34, None, "Tenho um colega que ___ (falar) japonês. / Preciso de um colega q
 # ===========================================================================
 T4 = "imperfeito do subjuntivo: deseo"
 
-cl(41, 2, "Ele diz que vai devolver o dinheiro, mas não acredito. Tomara que ___ (ser) verdade! "
+cl(41, 2, "Ele diz que vai devolver o dinheiro, mas não acredito. Quem me dera que ___ (ser) verdade! "
           "(= ojalá fuera)",
    "fosse",
-   "Deseo que vemos difícil o irreal: *tomara que* + imperfeito do subjuntivo, *fosse* (ojalá "
+   "Deseo que vemos difícil o irreal: *quem me dera que* + imperfeito do subjuntivo, *fosse* (ojalá "
    "fuera). *Tomara que seja* (ojalá sea) es para lo que puede pasar.", T4)
 cl(41, 2, "Quem me dera que ele ___ (vir) com a gente para Salvador!", "viesse",
    "*Quem me dera que* + imperfeito do subjuntivo: *viesse* (vieram → viesse), como «¡ojalá "
    "viniera!». No «venha»: el deseo se ve lejano.", T4)
 tr(41, 2, "¡Ojalá estuvieras acá!",
-   _x(["Quem me dera que ", "Quem me dera ", "Tomara que "], ["você estivesse aqui!"]) +
+   _x(["Quem me dera que ", "Quem me dera ", "Quem dera ", "Quem dera que ", "Tomara que "], ["você estivesse aqui!"]) +
    ["Queria que você estivesse aqui!", "Eu queria que você estivesse aqui!"],
    "Algo que no es (no estás acá): imperfeito do subjuntivo, *estivesse*. *Quem me dera* o "
    "*tomara que*; nunca «esteja», que sería un deseo posible.", T4)
 cl(39, 0, "Ele fala como se ___ (ser) o dono da empresa.", "fosse",
-   "*Como se* va siempre con imperfeito do subjuntivo: *fosse*, igual que «como si fuera». "
+   "Tras *como se*, subjuntivo en pasado; acá, el imperfeito: *fosse*, igual que «como si fuera». "
    "Nunca «como se é» ni «como se seja».", T4)
 fx(47, None, "O governo age como se a crise não existe.", "existe", "existisse", "subjuntivo",
    "*Como se* + imperfeito do subjuntivo: *como se não existisse*. Tras *como se* el "
@@ -310,9 +310,9 @@ cl(47, None, "Caso o cliente já ___ (pagar: ter + particípio) a fatura, descon
    "pagado*). Con *ter*, el participio *pago* también vale, y en Brasil es el más común.",
    T6, alt=["tenha pago | tiver pago", "tenha pago | tiver pagado", "tenha pagado | tiver pago"])
 tr(51, 0, "Cuando hayan leído el informe, lo discutimos.",
-   _x("Quando vocês tiverem lido o relatório, ",
+   _x(["Quando vocês tiverem lido o relatório, ", "Quando tiverem lido o relatório, "],
       ["a gente discute.", "discutimos.", "nós discutimos.", "a gente conversa.",
-       "vamos discutir.", "a gente vai discutir."]) +
+       "vamos discutir.", "a gente vai discutir.", "vamos discuti-lo."]) +
    _x(["A gente discute", "Discutimos", "Vamos discutir"], " o relatório quando vocês tiverem lido."),
    "«Cuando hayan leído» = *quando vocês tiverem lido*: *tiver* en futuro do subjuntivo + "
    "participio. No «tenham lido» (eso es para *espero que*).", T6)
@@ -393,7 +393,7 @@ T9 = "discurso indireto"
 cl(34, None, "«Vou sair mais cedo amanhã.» → Ela disse que ___ (ir) sair mais cedo no dia seguinte.",
    "ia",
    "Con *disse* en pasado, *vou* retrocede a *ia*; y *amanhã* pasa a *no dia seguinte*. «Disse "
-   "que vai» solo si se cuenta el mismo día.", T9)
+   "que vai» solo si se cuenta el mismo día.", T9, alt=["iria"])
 tr(37, None, "Me pidió que la llame.",
    _x(["Ela me pediu ", "Ela pediu ", "Me pediu ", "Pediu "],
       ["que eu ligasse ", "para eu ligar ", "pra eu ligar "], ["para ela.", "pra ela."]) +
@@ -411,8 +411,8 @@ cl(40, None, "«Vamos investir em escolas amanhã.» → O ministro afirmou que 
    alt=["iam investir", "iriam investir", "investiria", "ia investir"])
 cl(43, None, "«Envie o contrato hoje.» → O diretor pediu que eu ___ (enviar) o contrato naquele dia.",
    "enviasse",
-   "El imperativo pasa a imperfeito do subjuntivo tras *pediu*: *enviasse*. Nunca «que eu envie» "
-   "con el verbo de decir en pasado.", T9)
+   "El imperativo pasa a imperfeito do subjuntivo tras *pediu*: *enviasse*. Con *naquele dia* "
+   "el pedido ya quedó atrás: «que eu envie» no va.", T9)
 cl(46, None, "«Você já esteve em Lisboa?» → Ela me perguntou ___ eu já ___ (estar) em Lisboa.",
    "se | tinha estado",
    "Pregunta de sí o no → *perguntou se* (nunca «que se»); el perfeito retrocede a *tinha* + "

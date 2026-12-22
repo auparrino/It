@@ -200,7 +200,11 @@
     "alt": [
      "Devo telefonare a mia cugina in Italia a Roma.",
      "Devo chiamare mia cugina in Italia, a Roma.",
-     "Devo chiamare mia cugina in Italia a Roma."
+     "Devo chiamare mia cugina in Italia a Roma.",
+     "Devo telefonare a mia cugina che è in Italia, a Roma.",
+     "Devo chiamare mia cugina che è in Italia, a Roma.",
+     "Devo telefonare a mia cugina che sta in Italia, a Roma.",
+     "Devo chiamare mia cugina che sta in Italia, a Roma."
     ],
     "note": "Países con in (in Italia), ciudades con a (a Roma)."
    },
@@ -1062,7 +1066,9 @@
     "stem": "___ preferisco Luciano. (De todos mis primos, prefiero a Luciano.)",
     "answer": "Fra i miei cugini",
     "alt": [
-     "Tra i miei cugini"
+     "Tra i miei cugini",
+     "Fra tutti i miei cugini",
+     "Tra tutti i miei cugini"
     ],
     "note": "*fra* = «de entre» dentro de un grupo: *fra i miei cugini*."
    },
@@ -1728,7 +1734,8 @@
      "anziché mandargli un'email",
      "invece di mandare una mail",
      "invece di mandargli una mail",
-     "anziché mandare una mail"
+     "anziché mandare una mail",
+     "anziché mandargli una mail"
     ],
     "note": "*invece di* (o *anziché*) + infinitivo = «en vez de»: *invece di mandare*."
    }
@@ -2398,9 +2405,11 @@
     "alt": [
      "zero due trentanove ventiquattro ottantuno | sette cinque zero",
      "zero due, trentanove, ventiquattro, ottantuno | settecentocinquanta",
-     "zero due, trentanove, ventiquattro, ottantuno | sette cinque zero"
+     "zero due, trentanove, ventiquattro, ottantuno | sette cinque zero",
+     "zero due tre nove due quattro otto uno | sette cinque zero",
+     "zero due tre nove due quattro otto uno | settecentocinquanta"
     ],
-    "note": "Los números de teléfono se leen de a dos cifras."
+    "note": "Los números de teléfono se leen cifra por cifra o en grupos de dos o de tres."
    }
   ]
  },
@@ -3589,7 +3598,11 @@
      "Mando dei fiori a mia mamma.",
      "Manderò dei fiori a mia mamma.",
      "Mando dei fiori alla mamma.",
-     "Mando fiori a mia madre."
+     "Mando fiori a mia madre.",
+     "Manderò fiori a mia madre.",
+     "Mando fiori a mia mamma.",
+     "Manderò fiori a mia mamma.",
+     "Manderò dei fiori alla mamma."
     ],
     "note": "‘Voy a + infinitivo’ no se traduce con andare: presente o futuro."
    }
@@ -3869,13 +3882,13 @@
   ]
  },
  "r19-04b": {
-  "consigna": "Convertí las frases anteriores en promesas firmes con appena (registro coloquial: presente y passato prossimo).",
+  "consigna": "Completá estas promesas firmes con appena, según la pista (registro coloquial: presente y passato prossimo).",
   "interactive": true,
   "items": [
    {
     "label": "a",
     "type": "cloze",
-    "stem": "Passo a prenderti ___.",
+    "stem": "Passo a prenderti ___. (apenas termine la tarea: finire i compiti)",
     "answer": "appena ho finito i compiti",
     "alt": [
      "appena avrò finito i compiti",
@@ -3887,7 +3900,7 @@
    {
     "label": "b",
     "type": "cloze",
-    "stem": "Ti restituisco il libro ___.",
+    "stem": "Ti restituisco il libro ___. (apenas lo lea: leggere)",
     "answer": "appena l'ho letto",
     "alt": [
      "appena lo ho letto",
@@ -3900,7 +3913,7 @@
    {
     "label": "c",
     "type": "cloze",
-    "stem": "Ti invito da me ___.",
+    "stem": "Ti invito da me ___. (apenas arregle el departamento: sistemare l'appartamento)",
     "answer": "appena ho sistemato l'appartamento",
     "alt": [
      "appena avrò sistemato l'appartamento",
@@ -3911,7 +3924,7 @@
    {
     "label": "d",
     "type": "cloze",
-    "stem": "Ti vengo a trovare ___.",
+    "stem": "Ti vengo a trovare ___. (apenas haga las compras: fare la spesa)",
     "answer": "appena ho fatto la spesa",
     "alt": [
      "appena avrò fatto la spesa",
@@ -4872,10 +4885,10 @@
    {
     "label": "b",
     "type": "cloze",
-    "stem": "Mio fratello ___ in medicina ma non ha mai voluto fare il medico. (laurearsi)",
+    "stem": "Mio fratello ___ in medicina l'anno prima, ma non voleva fare il medico. (laurearsi)",
     "answer": "si era laureato",
     "alt": [],
-    "note": "Reflexivo → essere: si era laureato."
+    "note": "Se recibió antes de otro momento pasado (*l'anno prima*): trapassato. Reflexivo → *essere*: *si era laureato*."
    },
    {
     "label": "c",

@@ -177,7 +177,7 @@ tr(48, T_IND, "¿Se habrá olvidado?",
    IND + " La duda va con *che* + congiuntivo passato (*che se ne sia dimenticato?*) o, como en "
    "castellano, con futuro anteriore (*se ne sarà dimenticato?*). Las dos valen.")
 tr(48, T_IND, "Que espere (él): estoy ocupado.",
-   _combo("Che aspetti", [": ", ", "], ["sono occupato", "sono occupata"], ["", "."]),
+   _combo("Che aspetti", [": ", ", "], ["sono occupato", "sono occupata", "sono impegnato", "sono impegnata"], ["", "."]),
    IND + " «Que espere» = *che aspetti*: congiuntivo, igual que en castellano, pero sin principal.")
 cz(50, T_IND, CZ, "Che ___ (essere) già arrivati? Non vedo la macchina.", "siano",
    IND + " Duda: «¿habrán llegado ya?». *Che siano già arrivati?* (o *saranno già arrivati?*).")
@@ -316,7 +316,8 @@ AND = ("En pasado, *andare* + *perso*, *distrutto*, *smarrito* dice que algo se 
        "en presente (*va fatto*), es obligación.")
 
 tr(35, T_AND, "Se perdió la valija.",
-   _combo("La valigia ", ["è andata persa", "è andata perduta", "si è persa"], ["", "."])
+   _combo("La valigia ", ["è andata persa", "è andata perduta", "si è persa", "è andata smarrita", "si è smarrita",
+                          "è stata smarrita", "è stata persa"], ["", "."])
    + ["Si è persa la valigia", "È andata persa la valigia"],
    AND + " «Se me perdió» también se dice *mi si è persa*, pero *è andata persa* es lo más común.")
 ch(36, T_AND, "Con il terremoto molte case ___.",

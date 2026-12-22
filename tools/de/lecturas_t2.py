@@ -1,0 +1,520 @@
+# -*- coding: utf-8 -*-
+"""Lecturas de la segunda temporada del alemán (serie «Lesen»): una por
+semana, de la 14 a la 26, sobre historia, filosofía, política y sociología
+del mundo de habla alemana.  El formato y los controles están en
+tools/de/build_lecturas.py.
+"""
+
+# Nombres propios que no se glosan (en alemán no se reconocen por la mayúscula).
+NOMBRES = """
+Frankfurt Paulskirche Germania Hof Milani Casino Preußen Bundestag
+Georg Simmel Berlin Straßburg
+Tambora Indonesien Europa Schweizer Württemberg Russland Amerika Katharina Alexander Wilhelm Hohenheim Cannstatt Oktoberfest München
+Wien Ignaz Semmelweis
+Arthur Schopenhauer Hegel Deutschland
+Max Weber
+Voigt Köpenick
+Marie Juchacz Landsberg Weimar SPD
+Marienthal Jahoda Österreich
+Ludwig Wittgenstein Trattenbach Cambridge
+Norbert Elias London Erasmus
+Friedrich Nietzsche
+Wolfgang Kapp Dresden Stuttgart Schweden
+"""
+
+LECTURAS = {
+    14: [
+        {
+            "emoji": "⛪",
+            "title": "Ein Parlament in der Kirche",
+            "tema": "política",
+            "grammar": "las preposiciones de dos casos (in, auf, über, vor, hinter) y stellen / stehen, setzen / sitzen, hängen",
+            "text": """
+Frankfurt, 18. Mai 1848. In vielen Städten gibt es Revolutionen, und jetzt hat Deutschland ein Parlament. Aber wohin gehen die Abgeordneten? In die Paulskirche: Dort ist viel Platz.
+
+Eine Kirche ist kein Parlament. Der Altar muss weg. Vor die Wand stellt man einen Tisch für den Präsidenten, und über den Tisch hängt man ein Bild. Die Frau auf dem Bild hat eine Fahne und ein Schwert: Sie heißt Germania und ist das Symbol für Deutschland. Die Orgel sieht man nicht mehr, sie ist hinter dem Bild. Auf der Galerie sitzen die Zuschauer.
+
+Und wo sitzen die Abgeordneten? Links sitzen die Demokraten: Viele wollen eine Republik. Rechts sitzen die Konservativen, und in der Mitte sitzen die Liberalen.
+
+Am Abend gehen sie ins Gasthaus oder ins Café. Die Demokraten gehen in den «Deutschen Hof», die Konservativen ins «Café Milani», viele Liberale ins «Casino». Parteien gibt es noch nicht. Darum heißen die Gruppen wie ihre Lokale.
+
+1849 möchte das Parlament dem König von Preußen die Krone geben. Der König sagt Nein, und bald ist das Parlament am Ende. Aber noch heute sitzen die Parteien im Bundestag links, rechts oder in der Mitte.
+""",
+            "gloss": {
+                "revolutionen": "revoluciones", "abgeordneten": "diputados", "altar": "altar", "weg": "afuera (muss weg: hay que sacarlo)",
+                "fahne": "bandera", "schwert": "espada", "symbol": "símbolo", "darum": "por eso", "orgel": "órgano (de iglesia)", "galerie": "galería, balcón interior",
+                "zuschauer": "espectadores", "demokraten": "demócratas", "republik": "república", "konservativen": "conservadores",
+                "liberalen": "liberales", "liberale": "liberales", "mitte": "centro", "parlament": "parlamento", "platz": "lugar", "kirche": "iglesia", "parteien": "partidos políticos", "gruppen": "grupos",
+                "gasthaus": "fonda", "lokale": "bares, locales", "krone": "corona", "könig": "rey", "ende": "(am Ende sein: estar terminado)",
+            },
+            "questions": [
+                ["¿Por qué el parlamento va a la Paulskirche?", ["porque hay mucho lugar", "porque ahí vive el presidente", "porque es una orden del rey"], "porque hay mucho lugar"],
+                ["¿Qué tapa el cuadro de Germania?", ["el órgano", "el altar", "la mesa del presidente"], "el órgano"],
+                ["¿De dónde sacan su nombre los grupos políticos?", ["del café o la fonda donde se juntan", "de sus ciudades", "de sus líderes"], "del café o la fonda donde se juntan"],
+            ],
+            "vf": [
+                ["Die Konservativen sitzen in der Kirche links.", "falsch"],
+                ["Das Bild hängt über dem Tisch.", "richtig"],
+                ["Der Präsident kommt aus Berlin.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá las preposiciones de dos casos, solas o pegadas al artículo (in, ins, im, am, auf, über, vor, hinter)",
+                     "targets": ["in", "ins", "im", "am", "auf", "über", "vor", "hinter"]},
+        },
+    ],
+    15: [
+        {
+            "emoji": "👗",
+            "title": "Wer macht die Mode?",
+            "tema": "sociología",
+            "grammar": "el adjetivo entre el artículo definido (o dieser, welcher) y el sustantivo: das neue Kleid, den alten Mantel",
+            "text": """
+Berlin, um 1900. Georg Simmel hält an der Universität Vorlesungen, und der Saal ist immer voll. Aber ein Gehalt hat er nicht: Seine Familie ist jüdisch, und das gefällt den konservativen Kollegen nicht.
+
+1905 schreibt er ein Buch über die Mode. Warum trägt man in diesem Jahr den engen Rock und im nächsten den weiten? Der enge Rock ist nicht bequem, und der weite ist nicht praktisch. Simmel sagt: Darum geht es nicht.
+
+Die Mode beginnt oben, bei den reichen Familien. Die reiche Frau kauft das neue Kleid und zeigt damit ihren Platz in der Gesellschaft. Die Nachbarin sieht das neue Kleid und möchte auch so aussehen. Sie kauft den gleichen Rock und die gleichen Schuhe. Und dann? Dann gefällt der reichen Frau das Kleid nicht mehr, und sie sucht die nächste Mode. So beginnt das alte Spiel noch einmal.
+
+Und der Mann ohne Mode? Er trägt immer den alten Mantel. Ist er frei? Nein: Auch er schaut zuerst auf die Mode und macht dann das Gegenteil.
+
+Welchen Pullover trägst du heute? Und wer hat diese Farbe gewählt: du oder die Mode?
+""",
+            "gloss": {
+                "mode": "moda", "schaut": "mira", "hält": "(Vorlesungen halten: dar clases)", "vorlesungen": "clases en la universidad", "saal": "sala", "voll": "llena",
+                "gehalt": "sueldo", "jüdisch": "judía", "konservativen": "conservadores", "kollegen": "colegas", "weiten": "ancho", "weite": "ancho",
+                "praktisch": "práctico", "darum": "(darum geht es nicht: no se trata de eso)", "reichen": "rica, ricas", "reiche": "rica",
+                "damit": "con eso", "gesellschaft": "sociedad", "gleichen": "mismo, mismos",
+                "nächste": "siguiente", "nächsten": "que viene", "ohne": "sin", "gegenteil": "contrario", "frei": "libre", "familie": "familia", "familien": "familias",
+                "warum": "por qué", "beginnt": "empieza", "bei": "en, entre", "platz": "lugar", "nachbarin": "vecina", "aussehen": "verse",
+                "einmal": "(noch einmal: otra vez)", "gewählt": "elegido",
+            },
+            "questions": [
+                ["¿Por qué Simmel no tiene sueldo?", ["porque a sus colegas no les gusta que sea de familia judía", "porque nadie va a sus clases", "porque escribe sobre la moda"], "porque a sus colegas no les gusta que sea de familia judía"],
+                ["¿Qué hace la señora rica cuando la vecina se viste igual?", ["busca otra moda", "le presta los zapatos", "vuelve a usar el sobretodo viejo"], "busca otra moda"],
+                ["¿Por qué el hombre del sobretodo viejo tampoco es libre?", ["porque mira la moda para hacer lo contrario", "porque no tiene plata", "porque su mujer le elige la ropa"], "porque mira la moda para hacer lo contrario"],
+            ],
+            "vf": [
+                ["Simmel schreibt 1905 ein Buch über die Mode.", "richtig"],
+                ["Die Mode beginnt bei der Nachbarin.", "falsch"],
+                ["Simmel trägt gern den schwarzen Mantel.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá los adjetivos con terminación que van después del artículo (también si falta el sustantivo)",
+                     "targets": ["konservativen", "engen", "weiten", "enge", "weite", "reichen", "reiche", "neue", "gleichen", "nächste", "nächsten", "alte", "alten"]},
+        },
+    ],
+    16: [
+        {
+            "emoji": "🌋",
+            "title": "Der kalte Sommer 1816",
+            "tema": "historia",
+            "grammar": "el comparativo y el superlativo (kälter als, so viel wie, der größte)",
+            "text": """
+Indonesien, April 1815. Der Vulkan Tambora bricht aus. Es ist der größte Ausbruch in der modernen Geschichte. Asche und Gase steigen sehr hoch in den Himmel und bleiben lange dort.
+
+In Europa kennt fast niemand den Vulkan. Aber der Sommer 1816 ist viel kälter und nasser als normal. In den Schweizer Bergen schneit es sogar im Juli.
+
+In Württemberg ist die Ernte schlecht. 1817 kostet das Getreide fast dreimal so viel wie 1815. Am schlimmsten ist es für die Armen: Sie backen Brot mit Stroh und essen Gras. Viele Familien gehen nach Russland oder nach Amerika. Dort, hoffen sie, ist das Leben besser.
+
+Die Königin heißt Katharina. Sie ist jünger als der König und kennt die mächtigsten Leute in Europa: Zar Alexander ist ihr Bruder. Jetzt organisiert sie Suppe und Arbeit für die Armen.
+
+1818 gründet König Wilhelm in Hohenheim eine Schule für die Landwirtschaft. Heute ist sie eine Universität. Im gleichen Jahr gibt es in Cannstatt ein Fest für die Bauern. Die Bauern mit den schönsten Tieren bekommen einen Preis. Das Fest gibt es noch heute: Es ist kleiner als das Oktoberfest in München, aber fast so alt wie das Oktoberfest.
+""",
+            "gloss": {
+                "vulkan": "volcán", "bricht": "(bricht aus: entra en erupción)", "ausbruch": "erupción", "modernen": "moderna",
+                "asche": "ceniza", "gase": "gases", "steigen": "suben", "himmel": "cielo", "nasser": "más lluvioso (nass: mojado)", "sogar": "hasta, incluso", "ernte": "cosecha",
+                "getreide": "cereal", "dreimal": "tres veces", "schlimmsten": "(am schlimmsten: lo peor)",
+                "armen": "pobres", "gras": "pasto", "stroh": "paja", "hoffen": "esperan", "königin": "reina", "könig": "rey",
+                "mächtigsten": "más poderosos", "zar": "zar", "organisiert": "organiza", "gründet": "funda", "landwirtschaft": "agricultura",
+                "gleichen": "mismo", "bauern": "campesinos", "preis": "premio", "schlecht": "mala",
+                "familien": "familias", "leben": "vida", "leute": "gente", "tieren": "animales", "fast": "casi",
+            },
+            "questions": [
+                ["¿Por qué en 1816 casi no hay verano en Europa?", ["por la ceniza y los gases de un volcán", "por una guerra", "por un invierno muy largo en Rusia"], "por la ceniza y los gases de un volcán"],
+                ["¿Qué hace la reina Katharina?", ["organiza sopa y trabajo para los pobres", "se va a América con los campesinos", "funda el Oktoberfest de Múnich"], "organiza sopa y trabajo para los pobres"],
+                ["¿Quién recibe un premio en la fiesta de Cannstatt?", ["los campesinos con los animales más lindos", "las familias más pobres", "los mejores estudiantes"], "los campesinos con los animales más lindos"],
+            ],
+            "vf": [
+                ["1817 ist das Getreide billiger als 1815.", "falsch"],
+                ["Katharina ist jünger als der König.", "richtig"],
+                ["Katharina hat drei Kinder.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá los comparativos y los superlativos (la palabra sola, sin am ni als)",
+                     "targets": ["größte", "kälter", "nasser", "schlimmsten", "besser", "jünger", "mächtigsten", "schönsten", "kleiner"]},
+        },
+    ],
+    17: [
+        {
+            "emoji": "🧼",
+            "title": "Wasch dir die Hände!",
+            "tema": "historia",
+            "grammar": "los reflexivos en acusativo y en dativo (sich fragen, sich die Hände waschen) y sollen",
+            "text": """
+Wien, 1846. Das große Krankenhaus hat zwei Kliniken für Geburten. In der ersten Klinik arbeiten Ärzte und Studenten, in der zweiten arbeiten Hebammen. In der ersten Klinik sterben viel mehr Mütter als in der zweiten: Sie bekommen Fieber und Schmerzen, und ein paar Tage später sind sie tot. Viele Frauen fürchten sich und möchten lieber in die zweite Klinik.
+
+Der junge Arzt Ignaz Semmelweis fragt sich: Was ist hier anders? 1847 verletzt ein Student bei einer Autopsie einen Arzt am Finger. Auch der Arzt bekommt Fieber und stirbt.
+
+Jetzt versteht Semmelweis das Problem. Die Ärzte kommen oft direkt von den Toten zu den Müttern. Sie waschen sich die Hände nur mit Seife, und das ist nicht genug. Semmelweis sagt, alle sollen sich die Hände mit Chlorkalk waschen. 1848 stirbt in der ersten Klinik nur noch etwa eine von hundert Müttern.
+
+Aber viele Kollegen ärgern sich. Sind die Ärzte schuld am Fieber? Das möchten sie nicht hören. 1850 geht Semmelweis aus Wien weg.
+
+Heute sagt jeder Arzt: Fühlst du dich krank? Dann ruh dich aus, und wasch dir die Hände!
+""",
+            "gloss": {
+                "kliniken": "clínicas", "klinik": "clínica", "geburten": "partos", "hebammen": "parteras", "sterben": "mueren", "stirbt": "muere",
+                "krankenhaus": "hospital", "paar": "(ein paar: unos pocos)", "hören": "oír", "tot": "muertas", "fürchten": "(fürchten sich: tienen miedo)", "anders": "distinto",
+                "verletzt": "lastima, hiere", "autopsie": "autopsia", "finger": "dedo", "direkt": "directamente", "toten": "muertos",
+                "seife": "jabón", "genug": "suficiente", "chlorkalk": "cal clorada (un desinfectante)", "etwa": "más o menos",
+                "kollegen": "colegas", "ärgern": "(ärgern sich: se enojan)", "schuld": "(schuld sein an: tener la culpa de)", "weg": "(geht weg: se va)",
+            },
+            "questions": [
+                ["¿Quiénes trabajan en la clínica donde mueren menos madres?", ["las parteras", "los estudiantes", "los médicos"], "las parteras"],
+                ["¿Qué hace que Semmelweis entienda el problema?", ["un médico sale lastimado de una autopsia y muere con la misma fiebre", "una madre le escribe una carta", "lee un libro sobre el jabón"], "un médico sale lastimado de una autopsia y muere con la misma fiebre"],
+                ["¿Por qué se enojan muchos colegas?", ["no quieren oír que la culpa es de los médicos", "la cal clorada es muy cara", "quieren trabajar con las parteras"], "no quieren oír que la culpa es de los médicos"],
+            ],
+            "vf": [
+                ["Viele Frauen möchten lieber in die zweite Klinik.", "richtig"],
+                ["1848 sterben in der ersten Klinik mehr Mütter als 1846.", "falsch"],
+                ["Semmelweis hat drei Kinder.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá los pronombres reflexivos (sich, dich, dir)",
+                     "targets": ["sich", "dich", "dir"]},
+        },
+    ],
+    18: [
+        {
+            "emoji": "🎓",
+            "title": "Zwei Philosophen, eine Stunde",
+            "tema": "filosofía",
+            "grammar": "weil, dass y wenn (verbo al final) y denn",
+            "text": """
+Berlin, 1820. Hegel ist der bekannteste Philosoph in Deutschland. Wenn er an der Universität spricht, ist der Saal voll.
+
+Arthur Schopenhauer ist 32 Jahre alt und hat schon ein Buch mit 700 Seiten geschrieben, aber fast niemand kauft es. Jetzt darf er in Berlin Vorlesungen halten, und er kann die Stunde wählen. Er wählt genau die Stunde von Hegel. Warum? Er meint, dass Hegel ein Scharlatan ist. Und wahrscheinlich hofft er, dass die Studenten zu ihm kommen, wenn sie beide vergleichen können.
+
+Aber es kommen nur wenige. Man weiß nicht genau, wie viele; in manchen Büchern steht, dass es fünf waren. Im Winter gibt es keine Vorlesung, weil zu wenige Studenten zu Schopenhauer wollen.
+
+Schopenhauer braucht kein Gehalt, denn er hat Geld von seinem Vater. Deshalb kann er später ganz offen schreiben, dass viele Professoren nicht für die Philosophie leben, sondern von der Philosophie.
+
+Erst 1851 hat ein Buch von ihm Erfolg. Hegel kann das nicht mehr sehen, weil er schon zwanzig Jahre tot ist.
+
+Und was meinst du? Hat man recht, wenn der Saal voll ist?
+""",
+            "gloss": {
+                "philosoph": "filósofo", "bekannteste": "más conocido", "saal": "sala", "voll": "llena",
+                "vorlesungen": "clases en la universidad", "vorlesung": "clase en la universidad", "halten": "(Vorlesungen halten: dar clases)", "scharlatan": "charlatán, farsante",
+                "wahrscheinlich": "probablemente", "vergleichen": "comparar", "wenige": "pocos", "manchen": "algunos", "gehalt": "sueldo", "offen": "abiertamente", "fast": "casi", "wählen": "elegir", "wählt": "elige",
+                "genau": "exactamente, justo", "beide": "a los dos", "leben": "viven",
+                "professoren": "profesores", "philosophie": "filosofía", "erst": "recién", "erfolg": "éxito", "tot": "muerto",
+            },
+            "questions": [
+                ["¿Qué horario elige Schopenhauer para sus clases?", ["el mismo que Hegel", "uno bien temprano", "uno en que Hegel no está"], "el mismo que Hegel"],
+                ["¿Qué pasa en el invierno?", ["no hay clase porque van muy pocos", "Hegel va a escucharlo", "la sala se llena"], "no hay clase porque van muy pocos"],
+                ["¿Qué critica Schopenhauer de muchos profesores?", ["que viven de la filosofía y no para la filosofía", "que escriben libros gordos", "que son demasiado viejos"], "que viven de la filosofía y no para la filosofía"],
+            ],
+            "vf": [
+                ["Schopenhauer hat Geld von seinem Vater.", "richtig"],
+                ["1820 kaufen viele Studenten das Buch von Schopenhauer.", "falsch"],
+                ["Hegel findet, dass Schopenhauer recht hat.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá las conjunciones wenn, dass, weil y denn",
+                     "targets": ["wenn", "dass", "weil", "denn"]},
+        },
+    ],
+    19: [
+        {
+            "emoji": "🧪",
+            "title": "Kein sicherer Beruf",
+            "tema": "sociología",
+            "grammar": "el adjetivo después de ein / kein / sein y sin artículo (ein kleiner Saal, mit guter Arbeit)",
+            "text": """
+München, 7. November 1917. Es ist Krieg. In einem kleinen Saal wartet ein junges Publikum: Studenten haben den Soziologen Max Weber eingeladen. Sein Thema ist «Wissenschaft als Beruf». Die Studenten suchen einen neuen Weg für ihr Leben. Sie hoffen, dass Weber ihnen eine klare Antwort gibt.
+
+Aber Weber beginnt mit dem Geld. Ein junger Wissenschaftler in Amerika bekommt ein kleines, aber festes Gehalt. In Deutschland bekommt er zuerst gar kein Gehalt. Und auch mit guter Arbeit findet er vielleicht nie eine feste Stelle, weil der Zufall eine große Rolle spielt. Eine wissenschaftliche Karriere, sagt Weber, ist «ein wilder Hazard».
+
+Dann kommt ein harter Satz: Ein guter Professor ist kein Prophet. Er kann den Studenten klares Denken beibringen, aber keinen neuen Glauben geben. Die Frage «Wie sollen wir leben?» muss jeder selbst beantworten.
+
+Warum geht man dann in die Wissenschaft? Nur mit echter Leidenschaft, meint Weber. Am Ende gibt er einen einfachen Rat: Macht eure tägliche Arbeit!
+
+Das ist vielleicht keine schöne Antwort. Aber es ist eine ehrliche Antwort, und man liest sie noch heute.
+""",
+            "gloss": {
+                "krieg": "guerra", "saal": "sala", "publikum": "público", "soziologen": "sociólogo", "wissenschaft": "ciencia, vida académica",
+                "klare": "clara", "klares": "claro", "wissenschaftler": "científico, académico", "festes": "fijo", "feste": "fijo, estable", "zufall": "azar",
+                "rolle": "papel (eine Rolle spielen: jugar un papel)", "wissenschaftliche": "académica", "karriere": "carrera", "wilder": "salvaje", "hazard": "juego de azar (palabra de Weber)",
+                "prophet": "profeta", "denken": "pensar (das Denken: el pensamiento)", "glauben": "fe", "beibringen": "enseñar", "beantworten": "contestar", "echter": "verdadera", "leidenschaft": "pasión",
+                "rat": "consejo", "tägliche": "diario", "ehrliche": "honesta", "thema": "tema", "weg": "camino", "leben": "vida, vivir", "beginnt": "empieza",
+                "vielleicht": "quizás", "harter": "duro", "satz": "frase", "selbst": "(jeder selbst: cada uno por su cuenta)", "professor": "profesor", "ende": "final", "einfachen": "simple",
+            },
+            "questions": [
+                ["¿Qué esperan los estudiantes de Weber?", ["una respuesta clara para su vida", "un trabajo en Estados Unidos", "plata para estudiar"], "una respuesta clara para su vida"],
+                ["Según Weber, ¿por qué un buen académico quizás no consigue un puesto fijo?", ["porque el azar pesa mucho", "porque trabaja poco", "porque es muy joven"], "porque el azar pesa mucho"],
+                ["¿Qué no puede dar un profesor?", ["una fe nueva", "un pensamiento claro", "un consejo simple"], "una fe nueva"],
+            ],
+            "vf": [
+                ["In Deutschland bekommt ein junger Wissenschaftler zuerst ein gutes Gehalt.", "falsch"],
+                ["Studenten haben Weber eingeladen.", "richtig"],
+                ["Weber trinkt am Abend mit den Studenten Bier.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá los adjetivos con terminación (todos van después de ein, kein, eure… o sin artículo)",
+                     "targets": ["kleinen", "junges", "neuen", "klare", "junger", "kleines", "harter", "festes", "guter", "feste", "große",
+                                 "wissenschaftliche", "wilder", "klares", "echter", "einfachen", "tägliche", "schöne", "ehrliche"]},
+        },
+    ],
+    20: [
+        {
+            "emoji": "🪖",
+            "title": "Der falsche Hauptmann",
+            "tema": "historia",
+            "grammar": "las preposiciones con acusativo (für, ohne, gegen, durch) y con dativo (seit, nach, bei, aus, mit, von, zu)",
+            "text": """
+1906 ist Wilhelm Voigt 57 Jahre alt. Seit ein paar Monaten ist er frei, nach fünfzehn Jahren im Gefängnis. Er wohnt bei seiner Schwester in der Nähe von Berlin und arbeitet als Schuhmacher in einer Fabrik. Aber für die Polizei ist er ein gefährlicher Mann: Seit August darf er dort nicht mehr wohnen. Einen Pass hat er auch nicht.
+
+Voigt kauft eine gebrauchte Uniform. Am 16. Oktober geht er mit der Uniform durch Berlin, trifft Soldaten auf der Straße und gibt ihnen einen Befehl. Etwa zehn Männer fahren mit ihm nach Köpenick. Kein Soldat fragt nach seinem Ausweis.
+
+Im Rathaus verhaftet er den Bürgermeister. Dann geht er zur Kasse und nimmt 3557 Mark. Er unterschreibt sogar eine Quittung, mit einem falschen Namen. Gegen fünf Uhr ist er weg.
+
+Zehn Tage später findet ihn die Polizei. Voigt sagt, dass er nur einen Pass gesucht hat. Aber in diesem Rathaus gibt es gar keine Pässe, und die Richter glauben ihm nicht: Er muss für vier Jahre ins Gefängnis.
+
+Ganz Deutschland lacht. Ohne Uniform ist Voigt niemand, mit Uniform kann er alles. 1908 lässt ihn der Kaiser frei. Seit 1996 steht vor dem Rathaus ein Hauptmann aus Bronze.
+""",
+            "gloss": {
+                "hauptmann": "capitán", "frei": "libre (lässt ihn frei: lo deja libre)", "gefängnis": "cárcel", "nähe": "(in der Nähe von: cerca de)",
+                "schuhmacher": "zapatero", "gefährlicher": "peligroso", "gebrauchte": "usado", "uniform": "uniforme",
+                "trifft": "encuentra", "soldaten": "soldados", "soldat": "soldado", "befehl": "orden", "rathaus": "municipalidad", "verhaftet": "arresta",
+                "bürgermeister": "intendente", "mark": "marcos (moneda)", "sogar": "hasta, incluso", "quittung": "recibo", "falschen": "falso",
+                "richter": "jueces", "gegen": "a eso de (con una hora)", "weg": "(ist weg: ya no está)", "etwa": "unos, más o menos", "paar": "(ein paar: unos pocos)",
+                "fabrik": "fábrica", "polizei": "policía", "kasse": "caja", "lacht": "se ríe", "lässt": "(lässt ihn frei: lo deja libre)", "kaiser": "emperador", "bronze": "bronce",
+            },
+            "questions": [
+                ["¿Por qué los soldados le hacen caso a Voigt?", ["porque tiene puesto un uniforme", "porque lo conocen", "porque les paga"], "porque tiene puesto un uniforme"],
+                ["¿Qué dice Voigt cuando lo encuentra la policía?", ["que solo buscaba un pasaporte", "que la plata era suya", "que es capitán de verdad"], "que solo buscaba un pasaporte"],
+                ["¿Por qué no le creen los jueces?", ["en esa municipalidad no se dan pasaportes", "él ya tenía pasaporte", "los soldados lo contaron todo"], "en esa municipalidad no se dan pasaportes"],
+            ],
+            "vf": [
+                ["Voigt unterschreibt mit seinem richtigen Namen.", "falsch"],
+                ["Voigt wohnt bei seiner Schwester.", "richtig"],
+                ["Der Bürgermeister bekommt einen Brief von Voigt.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá las preposiciones que siempre van con el mismo caso (für, ohne, gegen, durch; seit, nach, bei, von, aus, mit, zur)",
+                     "targets": ["für", "ohne", "gegen", "durch", "seit", "nach", "bei", "von", "aus", "mit", "zur"]},
+        },
+    ],
+    21: [
+        {
+            "emoji": "🎙️",
+            "title": "Meine Herren und Damen!",
+            "tema": "política",
+            "grammar": "el Präteritum (durfte, musste, ging, sprach) y als / wenn",
+            "text": """
+Als Marie Juchacz ein Kind war, durften Frauen in Deutschland nicht wählen. In Preußen durften sie nicht einmal Mitglied in einer Partei sein. Ihre Familie wohnte in Landsberg und hatte wenig Geld. Nach der Schule musste Marie arbeiten: zuerst als Dienstmädchen, dann in einer Fabrik und in der Krankenpflege. Später nähte sie Kleider.
+
+Ihre Ehe war nicht glücklich. Sie nahm ihre zwei Kinder und ging nach Berlin. Als Frauen 1908 endlich in die Parteien durften, ging sie in die SPD.
+
+Im November 1918 war der Krieg zu Ende, und der Kaiser musste gehen. Jetzt bekamen die Frauen das Wahlrecht, und im Januar 1919 wählten sie zum ersten Mal.
+
+Am 19. Februar 1919 ging Marie Juchacz im Parlament in Weimar nach vorn. Zum ersten Mal sprach eine Frau im nationalen Parlament. Sie sagte: «Meine Herren und Damen!» Da lachten viele. Aber sie sprach ruhig weiter. Die Frauen mussten der Regierung nicht danken, sagte sie: Das Wahlrecht war kein Geschenk, es war selbstverständlich.
+
+Damals saßen 37 Frauen im Parlament. Heute lacht niemand mehr, wenn eine Frau im Parlament spricht.
+""",
+            "gloss": {
+                "einmal": "(nicht einmal: ni siquiera)", "wählen": "votar", "wählten": "votaron", "mitglied": "miembro", "familie": "familia",
+                "partei": "partido político", "parteien": "partidos políticos", "dienstmädchen": "mucama", "krankenpflege": "cuidado de enfermos", "nähte": "cosía",
+                "ehe": "matrimonio", "endlich": "por fin", "krieg": "guerra", "ende": "(zu Ende sein: terminarse)", "kaiser": "emperador", "wahlrecht": "derecho al voto",
+                "bekamen": "recibieron", "parlament": "parlamento", "vorn": "(nach vorn: al frente)", "damen": "señoras", "lachten": "se rieron", "lacht": "se ríe", "ruhig": "tranquila",
+                "weiter": "(sprach weiter: siguió hablando)", "regierung": "gobierno", "nationalen": "nacional", "selbstverständlich": "lo más natural, lo que corresponde",
+            },
+            "questions": [
+                ["¿Qué no podían hacer las mujeres en Prusia cuando Marie era chica?", ["entrar en un partido", "trabajar en una fábrica", "ir a la escuela"], "entrar en un partido"],
+                ["¿Qué pasa cuando ella empieza su discurso?", ["muchos se ríen", "todos aplauden", "el presidente la interrumpe"], "muchos se ríen"],
+                ["¿Por qué las mujeres no tenían que agradecerle al gobierno?", ["votar no era un regalo, era lo que correspondía", "el gobierno estaba en contra", "ya votaban desde 1908"], "votar no era un regalo, era lo que correspondía"],
+            ],
+            "vf": [
+                ["Marie Juchacz ging mit ihren Kindern nach Berlin.", "richtig"],
+                ["Im November 1918 wählten die Frauen zum ersten Mal.", "falsch"],
+                ["Marie Juchacz sprach im Parlament eine Stunde lang.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá todos los verbos en Präteritum",
+                     "targets": ["war", "durften", "wohnte", "hatte", "musste", "nähte", "nahm", "ging", "bekamen", "wählten",
+                                 "sprach", "sagte", "lachten", "mussten", "saßen"]},
+        },
+    ],
+    22: [
+        {
+            "emoji": "⌚",
+            "title": "Worauf warten die Männer?",
+            "tema": "sociología",
+            "grammar": "los verbos con preposición (warten auf, sich interessieren für, sprechen über) y worauf / daran",
+            "text": """
+Marienthal war ein Dorf in Österreich mit einer großen Textilfabrik. 1930 machte die Fabrik zu. In 367 von 478 Familien hatte bald niemand mehr Arbeit.
+
+Ende 1931 kam eine Gruppe aus Wien. Marie Jahoda, eine junge Psychologin, und ihre Kollegen interessierten sich für eine einfache Frage: Was machen Menschen mit so viel freier Zeit? Lesen sie mehr? Kümmern sie sich mehr um Politik?
+
+Das Gegenteil war der Fall. Die Bibliothek kostete nichts mehr, aber die Leute nahmen nur noch halb so viele Bücher mit nach Hause wie früher. Sie sprachen weniger über Politik. Die Zeitung war für Arbeitslose billiger, trotzdem verzichteten viele auf sie.
+
+Die Forscher standen auch mit einer Uhr hinter einem Fenster und achteten auf die Dorfstraße. Die Frauen gingen schneller als die Männer, denn zu Hause wartete viel Arbeit auf sie. Die Männer blieben oft stehen. Worauf warteten sie? Auf nichts. Von hundert Männern trugen 88 keine Uhr.
+
+1933 erschien das Buch «Die Arbeitslosen von Marienthal». Es erinnert uns daran, dass Arbeit nicht nur Geld bringt. Sie gibt dem Tag auch eine Form.
+""",
+            "gloss": {
+                "textilfabrik": "fábrica textil", "familien": "familias", "ende": "a fines de", "gruppe": "grupo", "psychologin": "psicóloga", "einfache": "simple",
+                "menschen": "personas", "kümmern": "(sich kümmern um: ocuparse de)", "politik": "política", "gegenteil": "contrario", "fall": "(der Fall sein: ser así)", "bibliothek": "biblioteca", "halb": "la mitad (halb so viele: la mitad)",
+                "weniger": "menos", "verzichteten": "(verzichten auf: renunciar a, dejar)", "arbeitslose": "desocupados", "arbeitslosen": "desocupados",
+                "forscher": "investigadores", "trugen": "llevaban puesto", "dorfstraße": "calle del pueblo", "achteten": "(achten auf: prestar atención a, observar)", "erschien": "salió, se publicó", "form": "forma",
+            },
+            "questions": [
+                ["¿Qué pasó con la biblioteca cuando la gente tuvo más tiempo?", ["se llevaban la mitad de los libros que antes", "se llenó de lectores", "cerró porque era cara"], "se llevaban la mitad de los libros que antes"],
+                ["¿Por qué las mujeres caminaban más rápido?", ["en casa las esperaba mucho trabajo", "tenían reloj", "no querían hablar con los investigadores"], "en casa las esperaba mucho trabajo"],
+                ["¿Qué muestra lo de los relojes?", ["que para muchos hombres la hora ya no importaba", "que los relojes eran caros", "que los hombres eran puntuales"], "que para muchos hombres la hora ya no importaba"],
+            ],
+            "vf": [
+                ["Die Männer in Marienthal gingen schneller als die Frauen.", "falsch"],
+                ["Die Leute sprachen weniger über Politik als früher.", "richtig"],
+                ["Marie Jahoda wohnte als Kind in Marienthal.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá los verbos que van con una preposición fija (el verbo, no la preposición) y los compuestos worauf y daran",
+                     "targets": ["interessierten", "kümmern", "sprachen", "verzichteten", "achteten", "wartete", "warteten", "worauf", "erinnert", "daran"]},
+        },
+    ],
+    23: [
+        {
+            "emoji": "🏔️",
+            "title": "Der Millionär wird Lehrer",
+            "tema": "filosofía",
+            "grammar": "werden (llegar a ser y futuro), el infinitivo con zu, um … zu y damit",
+            "text": """
+1919 kommt Ludwig Wittgenstein aus dem Krieg nach Wien zurück. Er ist dreißig Jahre alt, und durch das Erbe von seinem Vater ist er einer von den reichsten Männern in Österreich. Er hat auch ein kurzes Buch über Logik geschrieben und glaubt, dass es für die Philosophie jetzt nichts mehr zu tun gibt.
+
+Was wird er nun machen? Er beschließt, sein ganzes Geld seinen Geschwistern zu geben und Lehrer zu werden. Um in einer Volksschule zu arbeiten, muss er zuerst selbst wieder lernen: Er macht eine Ausbildung mit viel jüngeren Leuten.
+
+1920 beginnt er, in Trattenbach zu unterrichten, einem kleinen Dorf in den Bergen. Damit die Kinder besser schreiben, macht er später mit ihnen ein eigenes Wörterbuch. Aber er ist ungeduldig, und manchmal schlägt er die Kinder. 1926 schlägt er einen Jungen auf den Kopf, und der Junge wird ohnmächtig. Danach will Wittgenstein nie wieder Lehrer sein.
+
+Er arbeitet als Gärtner und plant mit einem Freund ein Haus für seine Schwester. Langsam versteht er, dass sein Buch doch nicht alle Probleme löst. 1929 geht er nach Cambridge zurück, um noch einmal anzufangen. Seine neuen Ideen werden die Philosophie verändern.
+""",
+            "gloss": {
+                "krieg": "guerra", "erbe": "herencia", "logik": "lógica", "philosophie": "filosofía", "ganzes": "toda", "volksschule": "escuela primaria",
+                "unterrichten": "dar clases", "eigenes": "propio", "wörterbuch": "diccionario", "schlägt": "les pega, golpea", "ohnmächtig": "(ohnmächtig werden: desmayarse)",
+                "gärtner": "jardinero", "löst": "resuelve", "verändern": "cambiar", "reichsten": "más ricos", "nun": "ahora", "selbst": "él mismo", "wieder": "de nuevo (nie wieder: nunca más)", "ungeduldig": "impaciente", "manchmal": "a veces",
+            },
+            "questions": [
+                ["¿Qué hace Wittgenstein con su herencia?", ["se la da a sus hermanos", "compra una escuela", "la pierde en la guerra"], "se la da a sus hermanos"],
+                ["¿Para qué hace un diccionario con los chicos?", ["para que escriban mejor", "para ganar plata", "para volver a Cambridge"], "para que escriban mejor"],
+                ["¿Por qué vuelve a la filosofía?", ["entiende que su libro no resuelve todos los problemas", "su hermana se lo pide", "necesita un sueldo"], "entiende que su libro no resuelve todos los problemas"],
+            ],
+            "vf": [
+                ["Wittgenstein wird Lehrer, um reich zu werden.", "falsch"],
+                ["1929 geht Wittgenstein nach Cambridge zurück.", "richtig"],
+                ["Die Kinder in Trattenbach lernen mit Wittgenstein Englisch.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá las formas de werden y las palabritas um, zu y damit",
+                     "targets": ["wird", "werden", "um", "zu", "damit"]},
+        },
+    ],
+    24: [
+        {
+            "emoji": "🍴",
+            "title": "Mit drei Fingern essen",
+            "tema": "sociología",
+            "grammar": "las oraciones de relativo (der, die, das, dem, wo, was) con el verbo al final",
+            "text": """
+Norbert Elias war ein Soziologe, den lange fast niemand kannte. 1933 musste er aus Deutschland weg, weil er Jude war. In London saß er oft in der Bibliothek und las alte Bücher, die gutes Benehmen erklärten.
+
+In einem Buch, das Erasmus 1530 für Kinder schrieb, fand er zum Beispiel diese Regel: Man soll das Fleisch mit drei Fingern nehmen, nicht mit der ganzen Hand. Damals stand oft nur eine Schüssel auf dem Tisch, aus der alle aßen. Eine Gabel war etwas, was nur wenige Leute benutzten.
+
+Warum änderte sich das? Elias suchte die Antwort am Hof, wo viele Menschen eng zusammenlebten. Dort beobachtete jeder den anderen. Langsam schämten sich die Leute für Dinge, die früher normal waren. Und eine Regel, die zuerst von außen kam, war am Ende im eigenen Kopf. Das ist der Prozess, dem Elias den Namen «Zivilisation» gab.
+
+1939 druckte ein Verlag in der Schweiz das Buch, aber dann begann der Krieg, und kaum jemand las es. Die Nazis ermordeten seine Mutter, der er aus England nicht helfen konnte. Erst das Taschenbuch, das 1976 erschien, machte ihn berühmt. Da war Elias fast achtzig.
+""",
+            "gloss": {
+                "soziologe": "sociólogo", "bibliothek": "biblioteca", "benehmen": "comportamiento, modales", "jude": "judío",
+                "regel": "regla", "fingern": "dedos", "ganzen": "toda", "schüssel": "fuente, bol", "benutzten": "usaban", "hof": "corte", "menschen": "personas",
+                "änderte": "(änderte sich: cambió)", "zusammenlebten": "convivían", "beobachtete": "observaba", "schämten": "(schämten sich für: les daba vergüenza)", "außen": "afuera", "eigenen": "propia", "prozess": "proceso",
+                "zivilisation": "civilización", "druckte": "imprimió", "verlag": "editorial", "gabel": "tenedor", "fast": "casi", "anderen": "otro", "dinge": "cosas", "ende": "final", "begann": "empezó", "krieg": "guerra", "kaum": "casi (kaum jemand: casi nadie)", "nazis": "nazis",
+                "ermordeten": "asesinaron", "erst": "recién", "taschenbuch": "edición de bolsillo", "erschien": "salió, se publicó", "berühmt": "famoso",
+            },
+            "questions": [
+                ["¿Qué leía Elias en Londres?", ["libros viejos de buenos modales", "novelas sobre reyes", "diarios alemanes"], "libros viejos de buenos modales"],
+                ["¿Dónde buscó Elias la causa del cambio?", ["en la corte, donde todos se observaban", "en las escuelas", "en las iglesias"], "en la corte, donde todos se observaban"],
+                ["¿Qué pasa al final con las reglas que venían de afuera?", ["cada uno las lleva en la cabeza", "nadie las respeta", "desaparecen con la guerra"], "cada uno las lleva en la cabeza"],
+            ],
+            "vf": [
+                ["Elias war 1939 schon berühmt.", "falsch"],
+                ["Elias ging aus Deutschland weg, weil er Jude war.", "richtig"],
+                ["Elias aß immer mit einer Gabel aus Silber.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá el verbo conjugado que cierra cada oración de relativo",
+                     "targets": ["kannte", "erklärten", "schrieb", "aßen", "benutzten", "zusammenlebten", "waren", "kam", "gab", "konnte", "erschien"]},
+        },
+    ],
+    25: [
+        {
+            "emoji": "⏳",
+            "title": "Noch einmal, genau so",
+            "tema": "filosofía",
+            "grammar": "el Konjunktiv II (würde, wäre, hätte, könnte, sollte) y wenn irreal",
+            "text": """
+Im August 1881 ging Friedrich Nietzsche in den Schweizer Bergen an einem See spazieren. Neben einem großen Stein blieb er stehen, denn plötzlich kam ihm ein Gedanke. Ein Jahr später machte er daraus eine Frage:
+
+Was wäre, wenn nachts ein Dämon in dein Zimmer kommen würde? Er würde dir sagen, dass du dieses Leben noch einmal leben musst, und nicht nur einmal, sondern unendlich oft. Nichts wäre neu. Jeder Schmerz und jede Freude würden zurückkommen, auch diese Spinne und dieses Mondlicht zwischen den Bäumen.
+
+Was würdest du tun? Würdest du den Dämon hassen? Oder könntest du ihm sagen, dass du noch nie etwas Schöneres gehört hast?
+
+Nietzsche hatte kein leichtes Leben: Er war oft krank und oft allein. Auch seine Kopfschmerzen würden unendlich oft zurückkommen. Trotzdem wollte er Ja sagen können.
+
+Die Frage ist wie eine Prüfung. Wenn alles zurückkommen würde, hätte jede kleine Entscheidung ein großes Gewicht. Willst du diesen Abend, diesen Streit, diese Arbeit wirklich noch einmal? Wenn deine Antwort Nein wäre, solltest du vielleicht etwas ändern. Du könntest morgen anfangen.
+""",
+            "gloss": {
+                "see": "lago", "stein": "piedra", "gedanke": "idea", "plötzlich": "de golpe", "zurückkommen": "volver", "ändern": "cambiar", "daraus": "de eso", "dämon": "demonio",
+                "unendlich": "infinitamente", "schmerz": "dolor", "freude": "alegría", "spinne": "araña", "mondlicht": "luz de la luna", "bäumen": "árboles", "hassen": "odiar",
+                "schöneres": "más lindo", "prüfung": "prueba, examen", "entscheidung": "decisión", "gewicht": "peso", "streit": "pelea",
+            },
+            "questions": [
+                ["¿Qué diría el demonio?", ["que vas a vivir la misma vida infinitas veces", "que vas a morir mañana", "que podés elegir otra vida"], "que vas a vivir la misma vida infinitas veces"],
+                ["¿Por qué era difícil para Nietzsche decir que sí?", ["también volverían sus dolores de cabeza", "le tenía miedo a la noche", "quería una vida distinta en la ciudad"], "también volverían sus dolores de cabeza"],
+                ["¿Para qué sirve la pregunta?", ["para ver cuánto pesa cada decisión", "para adivinar el futuro", "para dormir mejor"], "para ver cuánto pesa cada decisión"],
+            ],
+            "vf": [
+                ["In dem neuen Leben wäre alles anders.", "falsch"],
+                ["Nietzsche war oft krank.", "richtig"],
+                ["Nietzsche hätte gern ein Haus am See.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá las formas del Konjunktiv II (würde, wäre, hätte, könnte, sollte…)",
+                     "targets": ["wäre", "würde", "würden", "würdest", "könntest", "hätte", "solltest"]},
+        },
+    ],
+    26: [
+        {
+            "emoji": "🚋",
+            "title": "Ein Putsch ohne Strom",
+            "tema": "política",
+            "grammar": "el genitivo (des, der) con wegen, trotz, während, y las preguntas indirectas con ob y wie",
+            "text": """
+In der Nacht zum 13. März 1920 marschierten Soldaten nach Berlin. Sie waren gegen die Regierung der jungen Republik. Die Minister fragten die Generäle, ob die Armee ihnen helfen würde. Die meisten Generäle wollten nicht. So musste die Regierung noch in der Nacht fliehen, zuerst nach Dresden, dann nach Stuttgart.
+
+Am Morgen saß der Nationalist Wolfgang Kapp im Büro des Kanzlers. Er hatte Soldaten und Waffen, aber wusste er auch, wie man ein Land regiert?
+
+Die Gewerkschaften riefen die Arbeiter zum Streik auf, und etwa zwölf Millionen Menschen machten mit. Während des Streiks fuhren fast keine Züge, und es gab keine Zeitungen. Wegen des Streiks hatte Berlin auch kein Wasser, kein Gas und keinen Strom. Kapp brauchte Geld, aber die Beamten der Reichsbank gaben ihm nichts. In den Ministerien wollten viele nicht für ihn arbeiten.
+
+Trotz der Soldaten war der Putsch nach vier Tagen zu Ende. Am 17. März gab Kapp auf, und später floh er nach Schweden. Dieses Mal war die Macht des Militärs kleiner als die Macht der Arbeiter.
+
+Die Regierung kam zurück, aber eine Frage blieb offen: ob die Republik ihrer eigenen Armee vertrauen konnte.
+""",
+            "gloss": {
+                "putsch": "golpe de Estado", "strom": "electricidad", "marschierten": "marcharon", "soldaten": "soldados", "regierung": "gobierno", "republik": "república",
+                "minister": "ministros", "generäle": "generales", "armee": "ejército", "fliehen": "huir", "floh": "huyó", "fast": "casi", "gab": "(gab … auf: abandonó; es gab: había)", "nationalist": "nacionalista", "kanzlers": "canciller", "waffen": "armas", "regiert": "gobierna",
+                "gewerkschaften": "sindicatos", "riefen": "(riefen … auf: llamaron a)", "arbeiter": "obreros", "menschen": "personas", "gas": "gas", "beamten": "empleados públicos", "reichsbank": "banco central",
+                "ministerien": "ministerios", "macht": "poder", "militärs": "ejército, militares", "offen": "abierta", "eigenen": "propio", "vertrauen": "confiar en",
+            },
+            "questions": [
+                ["¿Por qué tuvo que huir el gobierno?", ["la mayoría de los generales no quiso ayudarlo", "no había trenes", "los obreros lo echaron"], "la mayoría de los generales no quiso ayudarlo"],
+                ["¿Qué hizo el Banco Central?", ["no le dio plata a Kapp", "les pagó a los soldados", "se mudó a Stuttgart"], "no le dio plata a Kapp"],
+                ["¿Cómo terminó el golpe?", ["Kapp abandonó y después huyó a Suecia", "los generales arrestaron a Kapp", "Kapp ganó las elecciones"], "Kapp abandonó y después huyó a Suecia"],
+            ],
+            "vf": [
+                ["Während des Streiks fuhren in Berlin alle Züge.", "falsch"],
+                ["Die Regierung ging zuerst nach Dresden.", "richtig"],
+                ["Kapp fragte in Schweden, ob er dort Arbeit finden könnte.", "steht nicht im Text"],
+            ],
+            "hunt": {"label": "Tocá wegen, trotz y während, el artículo des y las palabras que abren una pregunta indirecta (ob, wie)",
+                     "targets": ["wegen", "trotz", "während", "des", "ob", "wie"]},
+        },
+    ],
+}

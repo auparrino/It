@@ -421,10 +421,10 @@ cl(W, 0, T_LE, "Para ele, a ___ (el mestizaje: mestiço + -agem) não foi uma co
 # partes: 0 falsos amigos · 1 mesa y trabajo · 2 género y acento
 # ===========================================================================
 W = 45
-cl(W, 0, T_HS, "Cuidado com ele: é muito ___ (vivo, astuto) e sempre leva vantagem.",
+cl(W, 0, T_HS, "Cuidado com ele: é muito ___ (piola, avivado) e sempre leva vantagem.",
    "esperto",
    "*Esperto* es «vivo, astuto, listo», no «experto». El experto es *especialista* o *perito*.",
-   alt=["espertinho"])
+   alt=["espertinho", "astuto", "vivo", "malandro"])
 tr(W, 0, T_HS, "Tengo pensado viajar a Recife en julio.",
    _x(["Pretendo", "Eu pretendo"], " ", ["viajar para", "ir para", "ir a", "viajar a"], " Recife em julho."),
    "*Pretender* = tener la intención, tener pensado: *pretendo viajar*. Es muy común en Brasil, "
@@ -597,7 +597,7 @@ cl(W, 0, T_PR, "«Me manda o arquivo agora.» → Você ___ me mandar o arquivo 
    "al otro. *Pode* también es cortés, un poco menos suave.", alt=["podia", "pode"], prompt=AT)
 cl(W, 0, T_PR, "«Você está enganado.» → Acho que não é bem ___.", "assim",
    "*Acho que não é bem assim* corrige sin acusar: no dice que el otro se equivoca, dice que la cosa "
-   "es distinta.", prompt=AT)
+   "es distinta. También *não é bem isso*.", alt=["isso"], prompt=AT)
 ch(W, 0, T_PR, "Nota de uma prefeitura à imprensa, com a investigação ainda em andamento: «___, a obstrução dos bueiros agravou o alagamento.»",
    ["Ao que tudo indica", "Sem sombra de dúvida", "Na boa"], "Ao que tudo indica",
    "Si la investigación sigue abierta, una institución no afirma de más: *ao que tudo indica* (según "
@@ -712,8 +712,8 @@ tr(W, 0, T_CO, "El estudio llama la atención sobre la falta de saneamiento.",
    _x("O estudo chama ", ["a atenção", "atenção"], " para a falta de saneamento."),
    "«Llamar la atención **sobre**» es *chamar a atenção **para***: otra preposición.", prompt=TRF)
 tr(W, 2, T_CO, "La investigación sacó a la luz un caso de corrupción.",
-   _x("A ", ["investigação", "apuração"], " trouxe à tona um caso de corrupção."),
-   "«Sacar a la luz» es *trazer à tona* (con crase): lo que estaba debajo del agua sale a la superficie.",
+   _x("A ", ["investigação", "apuração"], [" trouxe à tona", " trouxe à luz", " revelou"], " um caso de corrupção."),
+   "«Sacar a la luz» es *trazer à tona* o *trazer à luz* (con crase). *À tona*: lo que estaba debajo del agua sale a la superficie.",
    prompt=TRF)
 cl(W, 1, T_LE, "Em outras palavras, era o favor, e não o ___ (el derecho), que organizava a vida social.", "direito",
    "*Em outras palavras* reformula: el favor ocupaba el lugar del derecho. Es la tesis de Schwarz.",
@@ -752,7 +752,7 @@ fx(W, 1, T_VI, "Este é o livro onde o autor fala da seca no Nordeste.", "onde",
    "Un libro no es un lugar: *em que* (o *no qual*). *Onde* queda para los lugares: *a cidade onde nasci*.",
    goodAlt=["no qual"])
 cl(W, 1, T_VI, "O período ___ vivi no Recife foi o melhor da minha vida.", "em que",
-   "Para tiempo, *em que* (o *no qual*), no *onde*: *o período em que vivi*.", alt=["no qual"])
+   "Para tiempo, *em que* (o *no qual*), no *onde*: *o período em que vivi*.", alt=["no qual", "que"])
 li(W, 1, T_LI, "Encontrei-o ontem no centro da cidade.",
    ["Encontrei-o", "Encontrei ele", "Encontrei-a"], "Encontrei-o",
    "*Encontrei-o* (la o suena «u»: en-con-TREI-u) es lo escrito y formal; *encontrei ele*, lo de la "
@@ -776,7 +776,10 @@ tr(W, 2, T_CO, "Por fin logramos saldar la deuda con el banco.",
 tr(W, 1, T_CO, "No te descuides con el celular en el colectivo.",
    ["Não dá mole com o celular no ônibus.", "Não dê mole com o celular no ônibus.",
     "Não vacila com o celular no ônibus.", "Não vacile com o celular no ônibus.",
-    "Não dá mole com o celular no busão."],
+    "Não dá mole com o celular no busão.",
+    "Não se descuide do celular no ônibus.", "Não se descuide com o celular no ônibus.",
+    "Não se descuida do celular no ônibus.", "Não descuida do celular no ônibus.",
+    "Não bobeia com o celular no ônibus.", "Não bobeie com o celular no ônibus."],
    "«Descuidarse» (y quedar expuesto) es *dar mole* en la charla carioca; *vacilar* también sirve. "
    "Ojo: *mole* es blando, y *dar mole* también es «dar bola» a alguien.", prompt=TRC)
 cl(W, 2, T_LE, "Uma mulher, Celeste Caeiro, distribuiu cravos aos soldados, que os ___ (pôr, pretérito perfeito) nos canos das espingardas.",
@@ -802,7 +805,7 @@ vo(W, 1, "Os poços da região secaram.", "poços",
 di(W, 2, "A prefeitura tomou providências para ampliar o saneamento básico.",
    "Colocación de la semana: *tomar providências* (tomar medidas). *Saneamento básico* (agua y "
    "cloacas) es un tema fijo de la prensa brasileña.")
-cl(W, 1, T_LE, "Enquanto o poder público tomava providências, milhares de voluntários ___ as mangas (arregaçar, pretérito).",
+cl(W, 1, T_LE, "Enquanto o poder público tomava providências, milhares de voluntários ___ as mangas (arregaçar, pretérito perfeito).",
    "arregaçaram",
    "*Arregaçar as mangas* es arremangarse, ponerse a trabajar en serio. Es de la lectura «Depois da "
    "tempestade».", prompt=LC)

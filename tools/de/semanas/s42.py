@@ -213,7 +213,7 @@ WEEK = {
         cz(0, "Escribí el conector («por un lado»).", "___ ist das Auto bequem, andererseits verschmutzt es die Luft.", "Einerseits", note="*einerseits … andererseits*: por un lado…, por el otro."),
         cz(0, "Escribí el conector («por el otro»).", "Einerseits will ich sparen, ___ möchte ich reisen.", "andererseits", note="*andererseits* ocupa la posición 1: el verbo (*möchte*) va detrás."),
         cz(0, "Escribí un conector subordinante de contraste.", "Die Mieten steigen, ___ die Löhne stagnieren.", "wohingegen", ["wohingegen", "während"], "Verbo al final (*stagnieren*): *wohingegen* o *während*."),
-        cz(0, "Escribí un adverbio de contraste («en cambio»).", "Die Befürworter sind optimistisch. Die Gegner ___ warnen vor hohen Kosten.", "hingegen", ["hingegen", "dagegen", "jedoch"], "Después del sujeto que se contrasta: *hingegen* (o *dagegen*, *jedoch*)."),
+        cz(0, "Escribí un adverbio de contraste («en cambio»).", "Die Befürworter sind optimistisch. Die Gegner ___ warnen vor hohen Kosten.", "hingegen", ["hingegen", "dagegen", "jedoch", "aber"], "Después del sujeto que se contrasta: *hingegen* (o *dagegen*, *jedoch*)."),
         cz(0, "Escribí la forma de *diskutieren*.", "Während Peter gern ___, schweigt seine Frau lieber.", "diskutiert", note="*während* subordina: el verbo va al final de su oración."),
         tr(0, "Mientras que mi hermano vive en el campo, yo vivo en la ciudad.", "Während mein Bruder auf dem Land wohnt, wohne ich in der Stadt.",
            V("Während mein Bruder auf dem Land ", ["wohnt, wohne", "lebt, lebe"], " ich in der Stadt.")
@@ -237,9 +237,9 @@ WEEK = {
         ch(1, "Elegí la continuación correcta.", "Der Plan ist sinnvoll, zudem …", "kostet er wenig.", ["kostet er wenig.", "er kostet wenig.", "er wenig kostet."], "*zudem* ocupa la posición 1: verbo y después sujeto."),
         ch(1, "¿Qué significa *Allerdings!* como respuesta?", "– Ist das schwierig? – Allerdings!", "¡Ya lo creo!", ["¡Ya lo creo!", "Para nada.", "Sin embargo."], "Solo, como respuesta, *Allerdings!* confirma con énfasis."),
         ch(1, "Elegí el conector.", "Die Regierung hielt am Plan fest, ___ die Kritik heftig war.", "obwohl", ["obwohl", "dennoch", "trotzdem"], "Verbo al final (*war*): subordinante *obwohl*. *dennoch* y *trotzdem* piden el verbo en 2.º lugar."),
-        cz(1, "Escribí un conector de restricción («eso sí, sin embargo»).", "Die Idee ist gut, ___ fehlt das Geld.", "allerdings", ["allerdings", "jedoch"], "*allerdings* o *jedoch*, con el verbo (*fehlt*) en 2.º lugar. (*aber* pediría *aber das Geld fehlt*.)"),
-        cz(1, "Escribí un conector formal («aun así»).", "Das Projekt war teuer und riskant. ___ wurde es umgesetzt.", "Dennoch", ["Dennoch", "Trotzdem", "Nichtsdestotrotz"], "Concesión con verbo en 2.º lugar: *dennoch* (o *trotzdem*)."),
-        cz(1, "Escribí un conector aditivo formal («además»).", "Das Auto ist zu teuer. ___ verbraucht es viel Benzin.", "Zudem", ["Zudem", "Außerdem", "Überdies", "Darüber hinaus", "Ferner"], "Se suma un argumento: *zudem*, *außerdem*, *darüber hinaus*…"),
+        cz(1, "Escribí un conector de restricción («eso sí, sin embargo»).", "Die Idee ist gut, ___ fehlt das Geld.", "allerdings", ["allerdings", "jedoch", "doch", "nur"], "*allerdings* o *jedoch*, con el verbo (*fehlt*) en 2.º lugar. (*aber* pediría *aber das Geld fehlt*.)"),
+        cz(1, "Escribí un conector formal («aun así»).", "Das Projekt war teuer und riskant. ___ wurde es umgesetzt.", "Dennoch", ["Dennoch", "Trotzdem", "Nichtsdestotrotz", "Nichtsdestoweniger", "Gleichwohl"], "Concesión con verbo en 2.º lugar: *dennoch* (o *trotzdem*)."),
+        cz(1, "Escribí un conector aditivo formal («además»).", "Das Auto ist zu teuer. ___ verbraucht es viel Benzin.", "Zudem", ["Zudem", "Außerdem", "Überdies", "Darüber hinaus", "Ferner", "Des Weiteren"], "Se suma un argumento: *zudem*, *außerdem*, *darüber hinaus*…"),
         cz(1, "Escribí la forma de *haben*.", "Die Wohnung ist hell; außerdem ___ sie einen Balkon.", "hat", note="*außerdem* en posición 1: el verbo va justo detrás."),
         tr(1, "Es una buena idea; eso sí, es cara.", "Das ist eine gute Idee, allerdings ist sie teuer.",
            V(["Das", "Es"], " ist eine gute Idee, ", ["allerdings", "jedoch"], " ist sie teuer.")
@@ -269,7 +269,7 @@ WEEK = {
         cz(2, "Escribí la partícula separable («admito»).", "Ich gebe ___, dass das Argument nicht ganz falsch ist.", "zu", note="*zugeben* es separable: *Ich gebe zu, dass…*"),
         cz(2, "Escribí la preposición.", "Was halten Sie ___ dem Vorschlag?", "von", note="En la pregunta: *Was halten Sie von…?* (+ dativo)."),
         cz(2, "Escribí la preposición.", "Ich halte das ___ übertrieben.", "für", note="Al opinar: *etwas für … halten*."),
-        cz(2, "Escribí la palabra que falta («estoy totalmente de acuerdo con usted»).", "Ich bin ganz Ihrer ___.", "Meinung", note="*Ich bin ganz Ihrer Meinung.* " + MAY),
+        cz(2, "Escribí la palabra que falta («estoy totalmente de acuerdo con usted»).", "Ich bin ganz Ihrer ___.", "Meinung", ["Meinung", "Ansicht", "Auffassung"], note="*Ich bin ganz Ihrer Meinung.* " + MAY),
         tr(2, "En mi opinión, el proyecto es demasiado caro.", "Meiner Meinung nach ist das Projekt zu teuer.",
            V(["Meiner Meinung nach", "Meiner Ansicht nach", "Meines Erachtens"], " ist das Projekt zu teuer.")
            + V("Ich bin der ", ["Meinung", "Ansicht"], ", dass das Projekt zu teuer ist.")

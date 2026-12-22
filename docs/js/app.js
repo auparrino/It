@@ -871,9 +871,11 @@
   function readingReview() {
     if (!window.RepasoLeer || !window.Letture || !Letture.EPISODI) return null;
     var week = Math.min(state.unlocked || 1, 52), read = state.letture || {};
-    return RepasoLeer.pick(Letture.EPISODI.filter(function (ep) {
+    var pu = window.Puntate ? Puntate.eps().filter(function (ep) { return read[ep.id]; }) : [];   // the serial: only what was read
+    return RepasoLeer.pick(Letture.EPISODI.concat(pu).filter(function (ep) {
       return ep.text && readingWeek(ep) <= week && Letture.isOpen(ep, read, state.unlocked);
-    }), RepasoLeer.due(state.cards, openVocab()), glossario, { done: state.repLeer, read: read, last: state.repLeerW });
+    }), RepasoLeer.due(state.cards, openVocab()), glossario, { done: state.repLeer, read: read, last: state.repLeerW,
+        data: window.GRAMLET_DATA || null, store: state.gramlet });
   }
   function readingReviewBtn(rr, cls) {
     return '<button class="' + cls + '" id="repleer" data-rep="' + esc(rr.ep.id) + '">📖 Repasar leyendo: <span lang="' + esc(LG.tts || "") + '">' + esc(rr.ep.title) + "</span></button>";
@@ -883,6 +885,9 @@
     var ep = id && Letture.byId(id), ts = ep ? RepasoLeer.targets(ep, RepasoLeer.due(state.cards, openVocab()), glossario) : [];
     var rr = ts.length ? { ep: ep, targets: ts } : readingReview();
     if (!rr) return toast("Hoy no hay un texto con bastantes palabras para repasar.");
+    // up to three «¿por qué va así?» of the same text, on words not asked already
+    var gs = window.GRAMLET_DATA ? RepasoLeer.grams(rr.ep, GRAMLET_DATA, state.gramlet).filter(function (g) { return !rr.targets.some(function (t) { return t.i === g.i; }); }) : [];
+    rr.targets = rr.targets.concat(gs).sort(function (a, b) { return a.i - b.i; });
     repLeer = { ep: rr.ep, targets: rr.targets, vocab: openVocab(), done: {}, n: 0, ok: 0, closed: false };
     view.ep = rr.ep.id; view.epFrom = "hoy";
     showScreen("repleer");
@@ -896,25 +901,26 @@
       return "<p>" + Letture.tokens(par).map(function (t) {
         var i = k++, g = Letture.glossFor(ep, t), j = mine[i];
         if (j != null && repLeer.done[j] == null)
-          return '<span class="w mcg" data-rl="' + j + '" role="button" tabindex="0">' + esc(t) + "</span>";
-        if (j != null) glossIndex[i] = repLeer.targets[j].w + " — " + repLeer.targets[j].es;
+          return '<span class="w ' + (repLeer.targets[j].gram ? "rlg" : "mcg") + '" data-rl="' + j + '" role="button" tabindex="0">' + esc(t) + "</span>";
+        if (j != null) glossIndex[i] = repLeer.targets[j].gram ? Letture.bare(t) + " — " + plain(repLeer.targets[j].gram.x) : repLeer.targets[j].w + " — " + repLeer.targets[j].es;
         else if (g) glossIndex[i] = Letture.bare(t) + " — " + g;
         else return '<span class="w">' + esc(t) + "</span>";
         return '<span class="w gl' + (j != null ? repLeer.done[j] ? " rlok" : " rlno" : "") + '" data-gl="' + i + '" role="button" tabindex="0">' + esc(t) + "</span>";
       }).join(" ") + "</p>";
     }).join("");
-    var tot = repLeer.targets.length, left = tot - repLeer.n;
-    var missed = repLeer.targets.filter(function (t, j) { return repLeer.done[j] === false; });
+    var tot = repLeer.targets.length, left = tot - repLeer.n, nG = repLeer.targets.filter(function (t) { return t.gram; }).length;
+    var missed = repLeer.targets.filter(function (t, j) { return repLeer.done[j] === false && !t.gram; }), missG = repLeer.targets.filter(function (t, j) { return repLeer.done[j] === false && t.gram; });
     return '<button class="btn ghost" id="rlback">← a ' + UI.today + "</button>" +
       "<h1>" + ep.emoji + " " + esc(ep.title) + "</h1>" +
-      '<p class="lead">Repaso leyendo · ' + tot + " palabras tuyas que se estaban enfriando</p>" +
-      '<div class="card"><p class="muted small">Leé de corrido. Cuando llegues a una palabra <span class="w mcg">así</span>, tratá de acordarte antes de tocarla. Las <span class="w gl">subrayadas</span> te las digo.</p>' +
+      '<p class="lead">Repaso leyendo · ' + (tot - nG) + " palabras tuyas que se estaban enfriando" + (nG ? " y " + nG + (nG === 1 ? " por qué" : " porqués") : "") + "</p>" +
+      '<div class="card"><p class="muted small">Leé de corrido. Cuando llegues a una palabra <span class="w mcg">así</span>, tratá de acordarte antes de tocarla.' + (nG ? ' En las <span class="w rlg">así</span> te pregunto por qué van de esa forma.' : "") + ' Las <span class="w gl">subrayadas</span> te las digo.</p>' +
         '<div class="text" lang="' + LG.tts + '">' + body + "</div>" +
         '<p class="muted small" id="rlcount" aria-live="polite">' + (left ? repLeer.n + " de " + tot + " repasadas" : "✓ Las " + tot + ", repasadas") + "</p></div>" +
       (left && !repLeer.closed ? (repLeer.n ? '<button class="btn wide ghost" id="rldone">Terminé acá</button>' : "")
-        : '<div class="card rlend"><h2>✓ Repasaste ' + repLeer.n + (repLeer.n === 1 ? " palabra" : " palabras") + " leyendo</h2>" +
-          "<p>Te acordaste de <b>" + repLeer.ok + "</b>." + (missed.length ? " Mañana vuelven: " + missed.map(function (t) {
-            return '<b lang="' + LG.tts + '">' + esc(t.w) + "</b> (" + esc(t.es) + ")"; }).join(", ") + "." : " Todas se alejan unos días.") + "</p>" +
+        : '<div class="card rlend"><h2>✓ Repasaste ' + repLeer.n + (repLeer.n === 1 ? " cosa" : " cosas") + " leyendo</h2>" +
+          "<p>Te salieron <b>" + repLeer.ok + "</b>." + (missed.length ? " Mañana vuelven: " + missed.map(function (t) {
+            return '<b lang="' + LG.tts + '">' + esc(t.w) + "</b> (" + esc(t.es) + ")"; }).join(", ") + "." : missG.length ? "" : " Todas se alejan unos días.") + "</p>" +
+          missG.map(function (t) { return '<p class="muted"><b lang="' + LG.tts + '">' + esc(t.w) + "</b>: " + mk(t.gram.x) + "</p>"; }).join("") +
           '<div class="row"><button class="btn" id="rlhome">Listo por hoy</button>' +
           (ep.questions && !(state.letture || {})[ep.id] ? '<button class="btn ghost" id="rlquiz">Preguntas del texto</button>' : "") +
           '<button class="btn ghost" id="rlmore">Repasar con fichas</button></div></div>');
@@ -925,7 +931,47 @@
     return '<p class="it insent" lang="' + LG.tts + '">' + esc(s[0]) + " <mark>" + esc(s[1]) + "</mark> " + esc(s[2]) + "</p>";
   }
   // The word asked in its sentence: recall first, then the card.
+  function plain(s) { return String(s || "").replace(/\*/g, ""); }
+  /* «¿Por qué va así?»: the reason of a form, in its sentence.  Right or
+     wrong, the rule stays on the sheet until the learner goes on. */
+  function askRepGram(j) {
+    var t = repLeer.targets[j], q = t.gram, order = Drills.shuffle([0, 1, 2]), box = $("#mcbox");
+    if (!box) { box = document.createElement("div"); box.id = "mcbox"; box.className = "mcbox"; document.body.appendChild(box); }
+    box.innerHTML = '<p class="muted small">' + mk(q.q) + "</p>" + inSentence(repLeer.ep, t.i) +
+      '<div class="options">' + order.map(function (k) { return '<button class="opt" data-mco="' + k + '">' + mk(q.o[k]) + "</button>"; }).join("") + "</div>" +
+      '<p class="small" id="rgx" hidden>' + mk(q.x) + '</p><button class="tab" id="mcclose">cerrar</button>';
+    box.classList.add("on");
+    var done = false;
+    on("#mcclose", function () { box.classList.remove("on"); if (done) after(); });
+    function after() {
+      if (view.screen !== "repleer") return;
+      var el = document.querySelector('[data-rl="' + j + '"]'), left = repLeer.targets.length - repLeer.n;
+      if (!el || !left) return repLeerDone();
+      el.className = "w gl " + (repLeer.done[j] ? "rlok" : "rlno");
+      el.removeAttribute("data-rl");
+      el.onclick = function () { showGloss(plain(q.x)); };
+      $("#rlcount").textContent = repLeer.n + " de " + repLeer.targets.length + " repasadas";
+    }
+    box.querySelectorAll("[data-mco]").forEach(function (b) {
+      b.onclick = function () {
+        if (done || repLeer.done[j] != null) return;
+        done = true;
+        var ok = +b.dataset.mco === q.a;
+        box.querySelectorAll("[data-mco]").forEach(function (x) { x.disabled = true; if (+x.dataset.mco === q.a) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
+        if (ok) fx.right(); else fx.wrong();
+        repLeer.done[j] = ok; repLeer.n++; if (ok) repLeer.ok++;
+        if (!state.gramlet || typeof state.gramlet !== "object" || Array.isArray(state.gramlet)) state.gramlet = {};
+        state.gramlet[t.key] = Engine.schedule(state.gramlet[t.key], ok ? 2 : 0, { id: t.key, kind: ok ? null : "rule", hint: ok });
+        Engine.addStrand(state, "forma", 3);
+        gain(ok ? 4 : 1);
+        if (repLeer.n === repLeer.targets.length) closeRepLeer();
+        persist();
+        $("#rgx").hidden = false; $("#mcclose").textContent = "Seguir leyendo →";
+      };
+    });
+  }
   function askRepLeer(j) {
+    if (repLeer.targets[j].gram) return askRepGram(j);
     var t = repLeer.targets[j], opts = RepasoLeer.options(t, repLeer.vocab);
     var box = $("#mcbox");
     if (!box) { box = document.createElement("div"); box.id = "mcbox"; box.className = "mcbox"; document.body.appendChild(box); }
@@ -1133,6 +1179,8 @@
     var habits = gentle ? [] : oggiHabitCards();
     var ret = back ? habits.filter(function (c) { return c.id === "ritorno"; })[0] : null;
     html += top.html + pendHtml + (ret ? ret.html : pend ? "" : dosCard(gentle));
+    // the serial (puntate.js): today's episode is the first thing to do; once read, a line that says what comes tomorrow
+    if (!maint && window.Puntate) html += Puntate.card();
     // The week of the percorso and its next mission, on top (3.2: the
     // percorso organises the day, not a plan by minutes).
     if (!maint && !gentle) html += fine ? courseEndHtml(w, nm, due) : weekTopHtml(w, plan, doneN, nm, !!ret);
@@ -1445,7 +1493,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v3.34";
+  var APP_VERSION = "v3.35";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -1687,6 +1735,8 @@
         (inp.out ? " · <b>" + inp.out + " min</b> fuera de la app" : "") +
         (lastSpeed ? " · leés a ~" + lastSpeed + " palabras por minuto" : "") + "</p></div>";
     if (C) html += C.entryHtml(true);
+
+    if (window.Puntate && Puntate.eps().length) html += fold("lg:puntate", "🎬 Por entregas", Object.keys(state.puntate || {}).length + " / " + Puntate.eps().length, Puntate.list());
 
     // Historias: Martín, los cuentos con tus palabras, la cultura y las inundaciones
     var ser = {};
@@ -1952,7 +2002,7 @@
   /* A word looked up on an earlier day: first a second to remember it, then
      the meaning with another tap.  Seeing word and meaning together is not a
      retrieval; trying to recall first is (Nation 2014, ch. 7). */
-  function lookUp(txt, word) {
+  function lookUp(txt, word, i) {
     var lk = state.looked && typeof state.looked === "object" ? state.looked : (state.looked = {});
     var today = Math.floor(Date.now() / 864e5), k = String(word || "").toLowerCase();
     var asked = lookUp.wait === k && $("#glossbox.on");
@@ -1961,6 +2011,7 @@
       lookUp.wait = k;
       return showGloss(word + " · ya la buscaste: ¿te acordás? Tocala de nuevo y la ves.");
     }
+    var again = !!(k && lk[k] && lk[k] < today);
     if (k) {
       lk[k] = today;
       var ks = Object.keys(lk);
@@ -1968,6 +2019,37 @@
       persist();
     }
     showGloss(txt);
+    if (again) offerCard(txt, word, i);
+  }
+  /* Looked up on two different days: it is stopping you, so the app offers
+     to put it in the review, asked inside the sentence where you met it.
+     Never by itself: the learner chooses what to add.  A word of the course
+     already has its card. */
+  function offerCard(txt, word, i) {
+    var ep = Letture.byId(view.ep), box = $("#glossbox");
+    if (!ep || !box || !window.RepasoLeer || i == null) return;
+    var es = String(txt).split(" — ").slice(1).join(" — "), w = String(word).toLowerCase(), id = "own:look:" + w;
+    var known = state.cards[id] || openVocab().some(function (v) { return String(v[0]).toLowerCase() === w && state.cards["v:" + v[0]]; });
+    var others = Object.keys(ep.gloss || {}).map(function (g) { return ep.gloss[g]; }).filter(function (g) { return g !== es && g.length < 40 && !RepasoLeer.akin(g, es); });
+    // the same word in Spanish (barba): nothing to learn
+    var flat = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
+    if (known || !es || others.length < 2 || flat(es) === flat(w)) return;
+    // wrong answers of about the same length
+    others = others.sort(function (a, b) { return Math.abs(a.length - es.length) - Math.abs(b.length - es.length); }).slice(0, 5);
+    var b = document.createElement("button");
+    b.className = "ref-go ref-gl"; b.id = "lookadd"; b.textContent = "＋ Sumarla a mi repaso";
+    b.onclick = function (e) {
+      e.stopPropagation();
+      var opts = Drills.shuffle([es].concat(Drills.shuffle(others).slice(0, 2)));
+      Engine.enqueue(state, id, { src: "looked", type: "choice", topic: "vocabolario", prompt: "La buscaste leyendo. En esta oración, ¿qué significa «" + word + "»?",
+        stem: RepasoLeer.sentence(ep, i).join(" ").trim(), options: opts, answer: es, accept: [es], note: "De «" + ep.title + "».", from: "Lo que buscaste", week: ep.week }, { src: "looked", week: ep.week });
+      persist();
+      b.disabled = true; b.textContent = "✓ Mañana te la pregunto";
+    };
+    box.appendChild(document.createTextNode(" ")); box.appendChild(b);
+    box.classList.add("has-ref");
+    clearTimeout(showGloss.t);
+    showGloss.t = setTimeout(function () { box.classList.remove("on"); }, 7000);
   }
 
   function showGloss(txt) {
@@ -6198,6 +6280,7 @@
     else if (s === "leggi") html = renderLeggi();
     else if (s === "lettura") html = renderLettura(Letture.byId(view.ep));
     else if (s === "repleer") html = renderRepLeer();
+    else if (s === "puntata" && window.Puntate) html = Puntate.render(view.ep);
     else if (s === "lezione") html = renderLezione();
     else if (s === "scrivi") html = renderScrivi(course.weeks[view.week - 1]);
     else if (s === "eplus" && window.EscrituraPlus) html = EscrituraPlus.render(epHost());
@@ -6490,6 +6573,7 @@
     if (window.Escritos) Escritos.wire(view.screen);
     if (window.Biblioteca) Biblioteca.wire(view.screen, view);
     if (window.Libro) Libro.wire(view.screen);
+    if (window.Puntate) Puntate.wire(view.screen, view.ep);
     if (window.Tramo) Tramo.wire(view.screen);
     if (window.Inicio) Inicio.wire(view.screen);
     if (window.Progreso) Progreso.wire(view.screen);
@@ -6575,7 +6659,7 @@
     });
     document.querySelectorAll("[data-gl]").forEach(function (b) {
       b.onclick = function () {
-        lookUp(glossIndex[+b.dataset.gl], Letture.bare(b.textContent));
+        lookUp(glossIndex[+b.dataset.gl], Letture.bare(b.textContent), +b.dataset.gl);
         speak(Letture.bare(b.textContent), false);
       };
     });
@@ -9180,6 +9264,15 @@
   });
 
   // La lectura guiada (libro.js): una novela que el alumno carga, oración por oración.
+  if (window.Puntate) Puntate.init({
+    state: function () { return state; }, persist: persist, esc: esc, ui: function () { return UI; }, tts: function () { return LG.tts; },
+    renderText: function (ep) { return renderText(ep, "read", false); },
+    open: function (id) { view.ep = id; view.epFrom = "hoy"; showScreen("puntata"); },
+    go: go, shuffle: Drills.shuffle, quiet: function () { var b = $("#mcbox"); if (b) b.classList.remove("on"); try { speechSynthesis.cancel(); } catch (e) { /* */ } },
+    speak: function (t) { speak(t, true); }, sound: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    gain: function (n) { gain(n); Engine.addStrand(state, "input", n); renderHeader(); },
+    quiz: function (id) { startRound("lettura", id); }
+  });
   if (window.Libro) Libro.init({
     state: function () { return state; }, view: function () { return view; }, persist: persist, render: render, go: go,
     show: showScreen, toast: toast, speak: speak, esc: esc, ui: function () { return UI; },

@@ -326,7 +326,9 @@
     "stem": "La madre de Leonardo está enferma.",
     "answer": "La madre di Leonardo è malata.",
     "alt": [
-     "La mamma di Leonardo è malata."
+     "La mamma di Leonardo è malata.",
+     "La madre di Leonardo è ammalata.",
+     "La mamma di Leonardo è ammalata."
     ],
     "note": "El poseedor va después con di: la madre di Leonardo."
    },
@@ -467,8 +469,10 @@
     "type": "cloze",
     "stem": "Piove, devi prendere ___ (tu paraguas).",
     "answer": "l'ombrello",
-    "alt": [],
-    "note": "Cuando el dueño es obvio, alcanza con el artículo: l'ombrello."
+    "alt": [
+     "il tuo ombrello"
+    ],
+    "note": "Cuando el dueño es obvio, alcanza con el artículo: *l'ombrello*. *Il tuo ombrello* no es error, pero marca de quién es."
    },
    {
     "label": "b",
@@ -484,7 +488,8 @@
     "stem": "Fa freddo, perché non ti metti ___ (tu pulóver)?",
     "answer": "il maglione",
     "alt": [
-     "il golf"
+     "il golf",
+     "il pullover"
     ],
     "note": "Con ropa y verbo reflexivo (mettersi) basta el artículo."
    },
@@ -846,7 +851,11 @@
     "answer": "Ecco perché sono in ritardo.",
     "alt": [
      "È per questo che sono in ritardo.",
-     "Per questo sono in ritardo."
+     "Per questo sono in ritardo.",
+     "Ecco perché arrivo in ritardo.",
+     "Ecco perché arrivo tardi.",
+     "Per questo arrivo in ritardo.",
+     "È per questo che arrivo in ritardo."
     ],
     "note": "*ecco perché* presenta la explicación de algo recién dicho («por eso»): *ecco* señala, como «he ahí»."
    },
@@ -1070,7 +1079,9 @@
     "answer": "Partono lunedì, vero?",
     "alt": [
      "Partono lunedì, no?",
-     "Partono lunedì, non è vero?"
+     "Partono lunedì, non è vero?",
+     "Se ne vanno lunedì, vero?",
+     "Se ne vanno lunedì, no?"
     ],
     "note": "Vero? no cambia según el verbo, a diferencia del inglés."
    },
@@ -1109,7 +1120,9 @@
     "answer": "quand'è che parti",
     "alt": [
      "quando è che parti",
-     "quando parti"
+     "quando parti",
+     "quand'è che te ne vai",
+     "quando te ne vai"
     ],
     "note": "Quand'è che… pide precisión: 'cuándo es que…'."
    },
@@ -1133,7 +1146,9 @@
     "answer": "da quand'è che aspetti",
     "alt": [
      "da quando è che aspetti",
-     "da quando aspetti"
+     "da quando aspetti",
+     "da quando stai aspettando",
+     "da quand'è che stai aspettando"
     ],
     "note": "Da quando + presente: la acción sigue en curso."
    }
@@ -1187,7 +1202,9 @@
     "type": "translate",
     "stem": "¿Por qué te reís? (tu)",
     "answer": "Perché ridi?",
-    "alt": [],
+    "alt": [
+     "Perché stai ridendo?"
+    ],
     "note": "Perché + verbo."
    },
    {
@@ -1274,7 +1291,9 @@
     "stem": "¿Qué tal tu nuevo trabajo? (tu)",
     "answer": "Com'è il tuo nuovo lavoro?",
     "alt": [
-     "Come è il tuo nuovo lavoro?"
+     "Come è il tuo nuovo lavoro?",
+     "Come va il tuo nuovo lavoro?",
+     "Come va il nuovo lavoro?"
     ],
     "note": "Para pedir una descripción: com'è…?"
    },
@@ -1364,7 +1383,9 @@
      "Dove è che lavora tuo padre?",
      "Dove lavora esattamente tuo padre?",
      "Dov'è che lavora tuo papà?",
-     "Dove lavora esattamente tuo papà?"
+     "Dove lavora esattamente tuo papà?",
+     "Dove lavora tuo padre esattamente?",
+     "Dove lavora tuo papà esattamente?"
     ],
     "note": "Dov'è che… precisa el lugar; tuo padre sin artículo."
    }
@@ -1528,7 +1549,9 @@
     "type": "translate",
     "stem": "¿Cuántos son? (voi)",
     "answer": "Quanti siete?",
-    "alt": [],
+    "alt": [
+     "In quanti siete?"
+    ],
     "note": "Para preguntar cuántas personas hay: quanti siete?"
    },
    {
@@ -2299,7 +2322,7 @@
    {
     "label": "a",
     "type": "cloze",
-    "stem": "C'è ___ che non capisco.",
+    "stem": "C'è ___ che non capisco. (algo)",
     "answer": "qualcosa",
     "alt": [],
     "note": "«Algo» = *qualcosa*, una sola palabra; con *c'è* («hay»)."
@@ -2335,8 +2358,10 @@
     "type": "cloze",
     "stem": "C'è ___ in casa?",
     "answer": "qualcuno",
-    "alt": [],
-    "note": "En preguntas, «alguien» también es *qualcuno* (*nessuno* sería «nadie»)."
+    "alt": [
+     "nessuno"
+    ],
+    "note": "«Alguien» en una pregunta es *qualcuno*. También se dice *c'è nessuno in casa?*: sin *non* y en pregunta, *nessuno* vale «alguien»."
    },
    {
     "label": "f",
@@ -2990,7 +3015,7 @@
   ]
  },
  "r12-01d": {
-  "consigna": "Completá con el equivalente italiano de 'los/las tres…'.",
+  "consigna": "Completá con el equivalente italiano de «los/las tres…», en el sentido de «todos, sin que falte ninguno».",
   "interactive": true,
   "items": [
    {
@@ -3048,7 +3073,8 @@
     "answer": "Andiamo da qualche altra parte.",
     "alt": [
      "Andiamo da un'altra parte.",
-     "Andiamo altrove."
+     "Andiamo altrove.",
+     "Andiamo in un altro posto."
     ],
     "note": "Para «lado, lugar» indefinido el italiano usa *da* + *parte*: *da qualche altra parte*; también vale *altrove*."
    },
@@ -3127,7 +3153,8 @@
     "answer": "Andiamo da qualche altra parte?",
     "alt": [
      "Andiamo altrove?",
-     "Andiamo da un'altra parte?"
+     "Andiamo da un'altra parte?",
+     "Andiamo in un altro posto?"
     ],
     "note": "«A otro lado» = *da qualche altra parte*: *da* + *parte*."
    },
@@ -3930,7 +3957,11 @@
      "Non devi assolutamente andartene.",
      "Non devi andartene assolutamente.",
      "Non devi assolutamente andare via.",
-     "Non devi andare via assolutamente."
+     "Non devi andare via assolutamente.",
+     "Non puoi assolutamente partire.",
+     "Non puoi assolutamente andartene.",
+     "Non puoi assolutamente andare via.",
+     "Non te ne puoi assolutamente andare."
     ],
     "note": "Non … assolutamente refuerza una prohibición."
    }
@@ -4013,7 +4044,8 @@
      "Non è rimasto più nulla.",
      "Non rimane più niente.",
      "Non c'è rimasto più niente.",
-     "Non è rimasto più nient'altro."
+     "Non è rimasto più nient'altro.",
+     "Non è rimasto nient'altro."
     ],
     "note": "Non … più niente."
    },
@@ -4023,7 +4055,9 @@
     "stem": "Todavía no encontré nada.",
     "answer": "Non ho ancora trovato niente.",
     "alt": [
-     "Non ho ancora trovato nulla."
+     "Non ho ancora trovato nulla.",
+     "Non ho trovato ancora niente.",
+     "Non ho trovato ancora nulla."
     ],
     "note": "Non … ancora niente."
    },

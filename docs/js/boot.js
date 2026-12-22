@@ -64,7 +64,7 @@
     { lang: "frasi_data.js" }, { lang: "trabajo_data.js" }, { core: "frasi.js" },
     { lang: "formule_data.js" }, { core: "formule.js" },
     { lang: "lab_data.js" }, { core: "lab.js" },
-    { lang: "letture_settimana.js" }, { lang: "tramo_data.js" }, { lang: "letture_data.js" }, { lang: "idee_data.js" }, { core: "letture.js" },
+    { lang: "letture_settimana.js" }, { lang: "tramo_data.js" }, { lang: "letture_data.js" }, { lang: "idee_data.js" }, { lang: "puntate_data.js" }, { core: "letture.js" }, { core: "puntate.js" },
     { lang: "notar_data.js" }, { core: "lezione.js" },
     { lang: "mapas_data.js" }, { core: "mapas.js" },
     { lang: "diagnosi.js" }, { lang: "scrivi.js" },
@@ -96,7 +96,7 @@
     { core: "plan.js" }, { core: "progreso.js" }, { core: "inicio.js" },
     { core: "capas.js" }, { core: "nube.js" }, { core: "qr.js" }, { core: "rol.js" }, { core: "tarea.js" }, { core: "teclado.js" },
     { lang: "estrategia_data.js" }, { core: "estrategia.js" },
-    { core: "libro.js" }, { core: "repasoleer.js" },
+    { core: "libro.js" }, { lang: "gramlet_data.js" }, { core: "repasoleer.js" },
     { core: "app.js" }
   ];
 

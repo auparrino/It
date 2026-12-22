@@ -632,7 +632,7 @@ di(50, "Prima di usare una parola nuova, la controllo sul dizionario.",
 # condición
 ty(51, "p", T_PP, "Se l'avessi saputo, sarei venuto. → ___, sarei venuto.", "A saperlo",
    "*a* + infinitivo = si: *a saperlo* (de haberlo sabido). Calca el «de saberlo» castellano, pero con *a*.",
-   alt=["Sapendolo", "Avendolo saputo"], prompt=P_IMP)
+   alt=["Sapendolo", "Avendolo saputo", "Ad averlo saputo"], prompt=P_IMP)
 ty(51, "p", T_PP, "A pensarci bene, hai ragione tu. → Se ___ bene, hai ragione tu.", "ci penso",
    "Al revés: *a pensarci bene* = si lo pienso bien. *Se ci si pensa* (impersonal) también vale.",
    alt=["ci si pensa", "ci pensi"], prompt=P_ESP)
@@ -641,7 +641,7 @@ ty(51, "p", T_PP, "Se parti presto, eviti il traffico. → ___ presto, eviti il 
 ty(51, "p", T_PP, "In caso di pioggia, la festa si farà in casa. → ___ piova, la festa si farà in casa.",
    "Qualora",
    "De la forma nominal a la explícita: *qualora* (o *nel caso in cui*) + congiuntivo, *qualora piova*.",
-   alt=["Nel caso in cui", "Nel caso che", "Casomai"], prompt=P_ESP)
+   alt=["Nel caso in cui", "Nel caso che", "Casomai", "Nel caso", "Caso mai"], prompt=P_ESP)
 ty(51, "p", T_PP, "Qualora ci fossero problemi, chiamatemi. → In caso di ___, chiamatemi.", "problemi",
    "*in caso di* + sustantivo, sin verbo: la forma de los avisos y los reglamentos.",
    prompt="Reescribí con un sustantivo: escribí solo lo que falta.")

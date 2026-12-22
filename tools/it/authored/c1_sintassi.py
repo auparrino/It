@@ -199,7 +199,8 @@ ITEMS = [
          prompt="Traducí al italiano.",
          stem="No logro terminar a tiempo. (a tiempo: «in tempo»)",
          answer="Non riesco a finire in tempo",
-         alt=["Non riesco a terminare in tempo"],
+         alt=["Non riesco a terminare in tempo", "Non ce la faccio a finire in tempo",
+              "Non ce la faccio a terminare in tempo"],
          note="«riuscire A» + infinitivo: riesco a finire, no «riesco finire»."),
 
     # --- comparativi e superlativi (cap. 5) ---

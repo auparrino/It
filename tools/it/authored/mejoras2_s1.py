@@ -24,7 +24,7 @@ ITEMS = [
     dict(id="mj-04-04", type="fixerr", topic="plurali in -co/-go", level="A1", w=4, prompt=FX,
          cat="plurali_co_go", stem="Marco e Luca sono simpatichi.", bad="simpatichi", good="simpatici",
          answer="Marco e Luca sono simpatici.",
-         note="Los esdrújulos en -co hacen -ci: simpatici. La h solo aparece en las llanas (stanchi) y en el femenino (simpatiche)."),
+         note="Casi todos los esdrújulos en -co hacen -ci: simpatici. La h va en casi todas las llanas (stanchi) y siempre en el femenino (simpatiche)."),
     dict(id="mj-04-05", type="choice", topic="molto", level="A1", w=4, prompt=CE,
          stem="Le ragazze sono ___ stanche.", options=["molto", "molte", "molti"], answer="molto",
          note="Ante un adjetivo, molto es adverbio («muy») y no cambia."),
@@ -63,7 +63,7 @@ ITEMS = [
          note="Oficio con essere y sin artículo; edad con avere. Si sos mujer, studentessa."),
     dict(id="mj-04-14", type="typed", topic="professioni", level="A1", w=4, prompt=TR,
          stem="Es cocinera y es muy simpática.", answer="È cuoca ed è molto simpatica",
-         alt=["Lei è cuoca ed è molto simpatica", "È cuoca ed è molto simpatica."],
+         alt=["Lei è cuoca ed è molto simpatica", "È cuoca ed è molto simpatica.", "Fa la cuoca ed è molto simpatica", "È una cuoca ed è molto simpatica"],
          note="Cuoco/cuoca cambia con el género; molto ante adjetivo no cambia; simpatica concuerda."),
 
     # ================= Settimana 12: Riflessivi e imperativo =================
@@ -99,7 +99,7 @@ ITEMS = [
     dict(id="mj-12-08", type="translate", topic="farmacia", level="A2", w=12, prompt=TR,
          stem="Tomá una pastilla y descansá.", answer="Prendi una pastiglia e riposati",
          alt=["Prendi una compressa e riposati", "Prendi una pastiglia e riposati.",
-              "Prendi una compressa e riposati."],
+              "Prendi una compressa e riposati.", "Prendi una pillola e riposati"],
          note="Imperativo de tu: prendi; y con el reflexivo pegado, riposati."),
     dict(id="mj-12-09", type="choice", topic="imperativo irregolare", level="A2", w=12, prompt=CE,
          stem="Marco, ___ gentile con la nonna!", options=["sii", "sei", "sia"], answer="sii",

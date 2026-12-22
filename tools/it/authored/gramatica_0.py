@@ -223,7 +223,9 @@ IMP_N = ("tu afirmativo: en *-are*, *-a* (*parla*); en *-ere/-ire*, igual que el
 tr(26, IMP, "Tomá el paraguas y no te olvides las llaves.",
    _combo("Prendi l'ombrello e ", ["non dimenticare le chiavi", "non dimenticarti le chiavi",
                                    "non ti dimenticare le chiavi", "non scordarti le chiavi",
-                                   "non ti scordare le chiavi"]),
+                                   "non ti scordare le chiavi", "non scordare le chiavi",
+                                   "non dimenticarti delle chiavi", "non ti dimenticare delle chiavi",
+                                   "non scordarti delle chiavi", "non ti scordare delle chiavi"]),
    "Afirmativo de tu: *prendi*. Negativo de tu: *non* + infinitivo (*non dimenticare*), "
    "nunca «non dimentichi», que es de usted.")
 tr(26, IMP, "Chicos, no hagan ruido: duerman un poco.",
@@ -306,7 +308,7 @@ tr(26, LEI, "Señora, ¿usted llegó ayer?",
    "*Arrivare* va con *essere*: el participio concuerda con la persona real (*arrivata*, una señora).")
 tr(48, LEI, "Señor Conti, lo llamo mañana.",
    ["Signor Conti, La chiamo domani", "Signor Conti, la chiamo domani",
-    "Signor Conti, La richiamo domani", "Signor Conti, la richiamo domani"],
+    "Signor Conti, La richiamo domani", "Signor Conti, la richiamo domani", "Signor Conti, Le telefono domani"],
    "El pronombre directo formal es *La* también para un hombre: *La chiamo domani*. «Lo chiamo» "
    "para un hombre es antiguo; hoy, en un mail o una llamada de trabajo, va *La*.")
 fx(48, LEI, "pronome", "Ingegnere, Le ringrazio per la Sua pazienza.", "Le", "La",
@@ -329,7 +331,7 @@ tr(22, NEG, "No lo toques, está caliente.",
    NEG_N + " Si quema de verdad, *scotta*.")
 tr(22, NEG, "No te vayas todavía.",
    ["Non andartene ancora", "Non te ne andare ancora", "Non andare via ancora", "Non andartene ancora!",
-    "Non te ne andare ancora!"],
+    "Non te ne andare ancora!", "Non andare ancora via"],
    "«Irse» es *andarsene*: en negativo, *non andartene* o *non te ne andare*. También *non andare via*.")
 fx(22, NEG, "posizione_pronome", "Non dirlomi, non lo voglio sapere!", "dirlomi", "dirmelo",
    "Con dos pronombres, primero el indirecto, que pasa a *me*: *dirmelo*, en el mismo orden que "

@@ -348,7 +348,7 @@ tr(28, None, T_TRAT, "¿No me podrías ayudar con la mudanza?",
    "Para un pedido grande, *será que você poderia…?* suaviza mucho. «¿No me podrías…?» con *não* "
    "también vale.")
 tr(38, None, T_TRAT, "¿Vendrá Bia hoy?",
-   _x("Será que a Bia ", ["vem", "vai vir"], " hoje"),
+   _x("Será que a Bia ", ["vem", "vai vir", "virá"], " hoje"),
    "La duda en presente o futuro va con *será que* + indicativo: *será que a Bia vem hoje?* «Virá a "
    "Bia hoje?» suena a libro.", prompt=TRC)
 
@@ -447,7 +447,7 @@ ch(46, None, T_GUI, "No teatro, o ___ cuida do cenário durante a peça.",
    "sola sonaría suave.", prompt=GR)
 fx(46, None, T_GUI, "Depois da terapia, a auto-estima dele melhorou muito.", "auto-estima", "autoestima",
    "ortografia",
-   "*auto* + *estima*: vocales distintas → junto, *autoestima*. Con prefijo en vocal, guion solo si "
+   "*auto* + *estima*: vocales distintas → junto, *autoestima*. Con *auto-, anti-, micro-*, guion solo si "
    "sigue la misma vocal (*micro-ondas*) o una *h* (*anti-higiênico*).")
 fx(49, None, T_GUI, "Ontem fiz um ultra-som do joelho.", "ultra-som", "ultrassom", "ortografia",
    "*ultra* + *som*: prefijo en vocal + *s* → junto y *ss*. Como *antissocial*, *minissaia*.")

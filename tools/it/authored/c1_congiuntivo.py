@@ -156,7 +156,7 @@ ITEMS = [
          prompt="¿Cuál es INCORRECTA en italiano estándar?",
          stem="Se ___ ricco, comprerei una casa al mare.",
          options=["sarei", "fossi", "diventassi"], answer="sarei",
-         note="Nunca condizionale detrás de «se». En español tampoco, pero el "
+         note="Nunca condizionale detrás del «se» que pone una condición. En español tampoco, pero el "
               "calco «si sería» aparece igual: cuidado."),
     dict(id="c1-ipot-05", type="cloze", topic="periodo ipotetico",
          prompt="Completá el periodo ipotetico misto.",
@@ -192,7 +192,7 @@ ITEMS = [
          prompt="Completá con el verbo adecuado.",
          stem="Nel caso in cui ___ (piovere), la festa sarà rimandata.",
          answer="piova",
-         note="«Nel caso in cui», «a patto che», «purché», «a meno che (non)» → congiuntivo."),
+         note="«Nel caso in cui», «a patto che», «purché», «a meno che (non)» → congiuntivo.", alt=["piovesse"]),
     dict(id="c1-ipot-10", type="choice", topic="periodo ipotetico",
          prompt="Elegí la forma correcta.",
          stem="Verrò, a meno che non ___ troppo tardi.",

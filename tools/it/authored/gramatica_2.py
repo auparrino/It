@@ -193,7 +193,8 @@ tr(22, "po", PO, "Si querés, dormí en mi casa.",
    _combo("Se vuoi", [", ", " "], "dormi ", ["a casa mia", "da me"], ["", "."]),
    "*A casa mia* o *da me*, sin artículo. Y el imperativo de tu de *dormire* es *dormi*.")
 tr(24, "po", PO, "Yo también quiero dar mi opinión.",
-   _combo(["Anch'io", "Anche io"], " ", ["voglio", "vorrei"], " dire la mia", ["", "."]),
+   _combo(["Anch'io", "Anche io"], " ", ["voglio", "vorrei"],
+          [" dire la mia", " dare la mia opinione", " esprimere la mia opinione"], ["", "."]),
    "*Dire la mia / la tua / la sua* es dar la propia opinión: el posesivo va en femenino porque se sobreentiende *opinione*.")
 
 
@@ -259,7 +260,7 @@ ch(27, "su", SU, "«È una storia arcinota.»",
    "*arci-* + adjetivo = superlativo: *arcinoto* = conocidísimo. Mezclalo con *-issimo*: "
    "*notissimo* dice lo mismo.", prompt=QQ)
 tr(27, "su", SU, "Despacito, vas a ver que lo lográs.",
-   _combo("Piano piano", [", ", " "], ["vedrai che ce la fai", "vedrai che ce la farai"], ["", "."]),
+   _combo(["Piano piano", "Pian piano"], [", ", " "], ["vedrai che ce la fai", "vedrai che ce la farai"], ["", "."]),
    "*Piano piano* = despacito, de a poco: la repetición intensifica. *Farcela* = lograrlo.")
 
 
@@ -289,8 +290,8 @@ tr(17, "re", RE, "El motivo por el que vengo es simple.",
    "Después de preposición, el relativo es *cui*: «por el que» es *per cui*, sin artículo. *Per cui* al principio de frase también es «por eso».")
 fx(17, "re", RE, "pronome", "Questa è la collega con che lavoro.", "che", "cui",
    "Detrás de *con* nunca va *che*: *con cui*. " + RE_N, ["la quale"])
-fx(17, "re", RE, "pronome", "Il paese in che sono nato è in Calabria.", "che", "cui",
-   "*In* + relativo = *in cui* (también *dove*: *il paese dove sono nato*). ✗ «in che».")
+fx(17, "re", RE, "pronome", "Il paese in che sono nato è in Calabria.", "in che", "in cui",
+   "*In* + relativo = *in cui* (también *dove*: *il paese dove sono nato*). ✗ «in che».", good_alt=["dove", "nel quale"])
 fx(17, "re", RE, "pronome", "La casa cui ho comprato è vecchia.", "cui", "che",
    "*Comprare qualcosa* no lleva preposición: el relativo es *che*. *cui* va detrás de una preposición.")
 ch(17, "re", RE, "L'amico ___ scrivo vive a Roma.", ["a cui", "che", "a che"], "a cui",
@@ -300,8 +301,8 @@ ch(17, "re", RE, "L'amico ___ scrivo vive a Roma.", ["a cui", "che", "a che"], "
 tr(20, "re", RE, "La casa en la que vivo es chica.",
    _combo("La casa ", ["in cui", "dove", "nella quale"], " vivo è piccola", ["", "."]),
    "«En la que» = *in cui* (o *dove*). Sin artículo: ✗ «nella che». " + RE_N)
-fx(20, "re", RE, "pronome", "Questo è il collega a che ho chiesto aiuto.", "che", "cui",
-   "*Chiedere aiuto a qualcuno*: *a cui*. Detrás de preposición, nunca *che*.")
+fx(20, "re", RE, "pronome", "Questo è il collega a che ho chiesto aiuto.", "a che", "a cui",
+   "*Chiedere aiuto a qualcuno*: *a cui* (o *al quale*). Detrás de preposición, nunca *che*.", good_alt=["al quale"])
 cz(23, "re", RE, "Completá con preposición + cui.", "La persona ___ mi fido di più è mia madre.", "di cui",
    "*Fidarsi di qualcuno*: la preposición del verbo va delante del relativo, *di cui*. "
    "(*Della quale* también es correcto, más formal.)", ["della quale"])

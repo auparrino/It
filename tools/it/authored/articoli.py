@@ -30,7 +30,7 @@ ITEMS = [
          note="«foto» es «fotografia» acortada: femenino, la foto."),
     dict(id="ar-g-05", type="choice", topic="articoli", level="A1", w=3, prompt=EA,
          stem="___ stazione (la estación)", options=["la", "il", "l'"], answer="la",
-         note="Las palabras en -ione son femeninas: la stazione, la lezione."),
+         note="Las palabras en -zione, -sione y -gione son femeninas: la stazione, la lezione."),
     dict(id="ar-g-06", type="choice", topic="articoli", level="A1", w=3, prompt=EA,
          stem="___ città", options=["la", "il", "l'"], answer="la",
          note="Las palabras en -tà son femeninas: la città, l'università."),

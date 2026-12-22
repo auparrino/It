@@ -1017,6 +1017,3986 @@
           "allen"
         ]
       }
+    },
+    {
+      "id": "w-14",
+      "week": 14,
+      "n": 13,
+      "level": "A2",
+      "emoji": "⛪",
+      "title": "Ein Parlament in der Kirche",
+      "tema": "política",
+      "grammar": "las preposiciones de dos casos (in, auf, über, vor, hinter) y stellen / stehen, setzen / sitzen, hängen",
+      "text": "Frankfurt, 18. Mai 1848. In vielen Städten gibt es Revolutionen, und jetzt hat Deutschland ein Parlament. Aber wohin gehen die Abgeordneten? In die Paulskirche: Dort ist viel Platz.\n\nEine Kirche ist kein Parlament. Der Altar muss weg. Vor die Wand stellt man einen Tisch für den Präsidenten, und über den Tisch hängt man ein Bild. Die Frau auf dem Bild hat eine Fahne und ein Schwert: Sie heißt Germania und ist das Symbol für Deutschland. Die Orgel sieht man nicht mehr, sie ist hinter dem Bild. Auf der Galerie sitzen die Zuschauer.\n\nUnd wo sitzen die Abgeordneten? Links sitzen die Demokraten: Viele wollen eine Republik. Rechts sitzen die Konservativen, und in der Mitte sitzen die Liberalen.\n\nAm Abend gehen sie ins Gasthaus oder ins Café. Die Demokraten gehen in den «Deutschen Hof», die Konservativen ins «Café Milani», viele Liberale ins «Casino». Parteien gibt es noch nicht. Darum heißen die Gruppen wie ihre Lokale.\n\n1849 möchte das Parlament dem König von Preußen die Krone geben. Der König sagt Nein, und bald ist das Parlament am Ende. Aber noch heute sitzen die Parteien im Bundestag links, rechts oder in der Mitte.",
+      "gloss": {
+        "revolutionen": "revoluciones",
+        "abgeordneten": "diputados",
+        "altar": "altar",
+        "weg": "afuera (muss weg: hay que sacarlo)",
+        "fahne": "bandera",
+        "schwert": "espada",
+        "symbol": "símbolo",
+        "darum": "por eso",
+        "orgel": "órgano (de iglesia)",
+        "galerie": "galería, balcón interior",
+        "zuschauer": "espectadores",
+        "demokraten": "demócratas",
+        "republik": "república",
+        "konservativen": "conservadores",
+        "liberalen": "liberales",
+        "liberale": "liberales",
+        "mitte": "centro",
+        "parlament": "parlamento",
+        "platz": "lugar",
+        "kirche": "iglesia",
+        "parteien": "partidos políticos",
+        "gruppen": "grupos",
+        "gasthaus": "fonda",
+        "lokale": "bares, locales",
+        "krone": "corona",
+        "könig": "rey",
+        "ende": "(am Ende sein: estar terminado)"
+      },
+      "questions": [
+        [
+          "¿Por qué el parlamento va a la Paulskirche?",
+          [
+            "porque hay mucho lugar",
+            "porque ahí vive el presidente",
+            "porque es una orden del rey"
+          ],
+          "porque hay mucho lugar"
+        ],
+        [
+          "¿Qué tapa el cuadro de Germania?",
+          [
+            "el órgano",
+            "el altar",
+            "la mesa del presidente"
+          ],
+          "el órgano"
+        ],
+        [
+          "¿De dónde sacan su nombre los grupos políticos?",
+          [
+            "del café o la fonda donde se juntan",
+            "de sus ciudades",
+            "de sus líderes"
+          ],
+          "del café o la fonda donde se juntan"
+        ]
+      ],
+      "vf": [
+        [
+          "Die Konservativen sitzen in der Kirche links.",
+          "falsch"
+        ],
+        [
+          "Das Bild hängt über dem Tisch.",
+          "richtig"
+        ],
+        [
+          "Der Präsident kommt aus Berlin.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las preposiciones de dos casos, solas o pegadas al artículo (in, ins, im, am, auf, über, vor, hinter)",
+        "targets": [
+          "in",
+          "ins",
+          "im",
+          "am",
+          "auf",
+          "über",
+          "vor",
+          "hinter"
+        ]
+      }
+    },
+    {
+      "id": "w-15",
+      "week": 15,
+      "n": 14,
+      "level": "A2",
+      "emoji": "👗",
+      "title": "Wer macht die Mode?",
+      "tema": "sociología",
+      "grammar": "el adjetivo entre el artículo definido (o dieser, welcher) y el sustantivo: das neue Kleid, den alten Mantel",
+      "text": "Berlin, um 1900. Georg Simmel hält an der Universität Vorlesungen, und der Saal ist immer voll. Aber ein Gehalt hat er nicht: Seine Familie ist jüdisch, und das gefällt den konservativen Kollegen nicht.\n\n1905 schreibt er ein Buch über die Mode. Warum trägt man in diesem Jahr den engen Rock und im nächsten den weiten? Der enge Rock ist nicht bequem, und der weite ist nicht praktisch. Simmel sagt: Darum geht es nicht.\n\nDie Mode beginnt oben, bei den reichen Familien. Die reiche Frau kauft das neue Kleid und zeigt damit ihren Platz in der Gesellschaft. Die Nachbarin sieht das neue Kleid und möchte auch so aussehen. Sie kauft den gleichen Rock und die gleichen Schuhe. Und dann? Dann gefällt der reichen Frau das Kleid nicht mehr, und sie sucht die nächste Mode. So beginnt das alte Spiel noch einmal.\n\nUnd der Mann ohne Mode? Er trägt immer den alten Mantel. Ist er frei? Nein: Auch er schaut zuerst auf die Mode und macht dann das Gegenteil.\n\nWelchen Pullover trägst du heute? Und wer hat diese Farbe gewählt: du oder die Mode?",
+      "gloss": {
+        "mode": "moda",
+        "schaut": "mira",
+        "hält": "(Vorlesungen halten: dar clases)",
+        "vorlesungen": "clases en la universidad",
+        "saal": "sala",
+        "voll": "llena",
+        "gehalt": "sueldo",
+        "jüdisch": "judía",
+        "konservativen": "conservadores",
+        "kollegen": "colegas",
+        "weiten": "ancho",
+        "weite": "ancho",
+        "praktisch": "práctico",
+        "darum": "(darum geht es nicht: no se trata de eso)",
+        "reichen": "rica, ricas",
+        "reiche": "rica",
+        "damit": "con eso",
+        "gesellschaft": "sociedad",
+        "gleichen": "mismo, mismos",
+        "nächste": "siguiente",
+        "nächsten": "que viene",
+        "ohne": "sin",
+        "gegenteil": "contrario",
+        "frei": "libre",
+        "familie": "familia",
+        "familien": "familias",
+        "warum": "por qué",
+        "beginnt": "empieza",
+        "bei": "en, entre",
+        "platz": "lugar",
+        "nachbarin": "vecina",
+        "aussehen": "verse",
+        "einmal": "(noch einmal: otra vez)",
+        "gewählt": "elegido"
+      },
+      "questions": [
+        [
+          "¿Por qué Simmel no tiene sueldo?",
+          [
+            "porque a sus colegas no les gusta que sea de familia judía",
+            "porque nadie va a sus clases",
+            "porque escribe sobre la moda"
+          ],
+          "porque a sus colegas no les gusta que sea de familia judía"
+        ],
+        [
+          "¿Qué hace la señora rica cuando la vecina se viste igual?",
+          [
+            "busca otra moda",
+            "le presta los zapatos",
+            "vuelve a usar el sobretodo viejo"
+          ],
+          "busca otra moda"
+        ],
+        [
+          "¿Por qué el hombre del sobretodo viejo tampoco es libre?",
+          [
+            "porque mira la moda para hacer lo contrario",
+            "porque no tiene plata",
+            "porque su mujer le elige la ropa"
+          ],
+          "porque mira la moda para hacer lo contrario"
+        ]
+      ],
+      "vf": [
+        [
+          "Simmel schreibt 1905 ein Buch über die Mode.",
+          "richtig"
+        ],
+        [
+          "Die Mode beginnt bei der Nachbarin.",
+          "falsch"
+        ],
+        [
+          "Simmel trägt gern den schwarzen Mantel.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los adjetivos con terminación que van después del artículo (también si falta el sustantivo)",
+        "targets": [
+          "konservativen",
+          "engen",
+          "weiten",
+          "enge",
+          "weite",
+          "reichen",
+          "reiche",
+          "neue",
+          "gleichen",
+          "nächste",
+          "nächsten",
+          "alte",
+          "alten"
+        ]
+      }
+    },
+    {
+      "id": "w-16",
+      "week": 16,
+      "n": 15,
+      "level": "A2",
+      "emoji": "🌋",
+      "title": "Der kalte Sommer 1816",
+      "tema": "historia",
+      "grammar": "el comparativo y el superlativo (kälter als, so viel wie, der größte)",
+      "text": "Indonesien, April 1815. Der Vulkan Tambora bricht aus. Es ist der größte Ausbruch in der modernen Geschichte. Asche und Gase steigen sehr hoch in den Himmel und bleiben lange dort.\n\nIn Europa kennt fast niemand den Vulkan. Aber der Sommer 1816 ist viel kälter und nasser als normal. In den Schweizer Bergen schneit es sogar im Juli.\n\nIn Württemberg ist die Ernte schlecht. 1817 kostet das Getreide fast dreimal so viel wie 1815. Am schlimmsten ist es für die Armen: Sie backen Brot mit Stroh und essen Gras. Viele Familien gehen nach Russland oder nach Amerika. Dort, hoffen sie, ist das Leben besser.\n\nDie Königin heißt Katharina. Sie ist jünger als der König und kennt die mächtigsten Leute in Europa: Zar Alexander ist ihr Bruder. Jetzt organisiert sie Suppe und Arbeit für die Armen.\n\n1818 gründet König Wilhelm in Hohenheim eine Schule für die Landwirtschaft. Heute ist sie eine Universität. Im gleichen Jahr gibt es in Cannstatt ein Fest für die Bauern. Die Bauern mit den schönsten Tieren bekommen einen Preis. Das Fest gibt es noch heute: Es ist kleiner als das Oktoberfest in München, aber fast so alt wie das Oktoberfest.",
+      "gloss": {
+        "vulkan": "volcán",
+        "bricht": "(bricht aus: entra en erupción)",
+        "ausbruch": "erupción",
+        "modernen": "moderna",
+        "asche": "ceniza",
+        "gase": "gases",
+        "steigen": "suben",
+        "himmel": "cielo",
+        "nasser": "más lluvioso (nass: mojado)",
+        "sogar": "hasta, incluso",
+        "ernte": "cosecha",
+        "getreide": "cereal",
+        "dreimal": "tres veces",
+        "schlimmsten": "(am schlimmsten: lo peor)",
+        "armen": "pobres",
+        "gras": "pasto",
+        "stroh": "paja",
+        "hoffen": "esperan",
+        "königin": "reina",
+        "könig": "rey",
+        "mächtigsten": "más poderosos",
+        "zar": "zar",
+        "organisiert": "organiza",
+        "gründet": "funda",
+        "landwirtschaft": "agricultura",
+        "gleichen": "mismo",
+        "bauern": "campesinos",
+        "preis": "premio",
+        "schlecht": "mala",
+        "familien": "familias",
+        "leben": "vida",
+        "leute": "gente",
+        "tieren": "animales",
+        "fast": "casi"
+      },
+      "questions": [
+        [
+          "¿Por qué en 1816 casi no hay verano en Europa?",
+          [
+            "por la ceniza y los gases de un volcán",
+            "por una guerra",
+            "por un invierno muy largo en Rusia"
+          ],
+          "por la ceniza y los gases de un volcán"
+        ],
+        [
+          "¿Qué hace la reina Katharina?",
+          [
+            "organiza sopa y trabajo para los pobres",
+            "se va a América con los campesinos",
+            "funda el Oktoberfest de Múnich"
+          ],
+          "organiza sopa y trabajo para los pobres"
+        ],
+        [
+          "¿Quién recibe un premio en la fiesta de Cannstatt?",
+          [
+            "los campesinos con los animales más lindos",
+            "las familias más pobres",
+            "los mejores estudiantes"
+          ],
+          "los campesinos con los animales más lindos"
+        ]
+      ],
+      "vf": [
+        [
+          "1817 ist das Getreide billiger als 1815.",
+          "falsch"
+        ],
+        [
+          "Katharina ist jünger als der König.",
+          "richtig"
+        ],
+        [
+          "Katharina hat drei Kinder.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los comparativos y los superlativos (la palabra sola, sin am ni als)",
+        "targets": [
+          "größte",
+          "kälter",
+          "nasser",
+          "schlimmsten",
+          "besser",
+          "jünger",
+          "mächtigsten",
+          "schönsten",
+          "kleiner"
+        ]
+      }
+    },
+    {
+      "id": "w-17",
+      "week": 17,
+      "n": 16,
+      "level": "A2",
+      "emoji": "🧼",
+      "title": "Wasch dir die Hände!",
+      "tema": "historia",
+      "grammar": "los reflexivos en acusativo y en dativo (sich fragen, sich die Hände waschen) y sollen",
+      "text": "Wien, 1846. Das große Krankenhaus hat zwei Kliniken für Geburten. In der ersten Klinik arbeiten Ärzte und Studenten, in der zweiten arbeiten Hebammen. In der ersten Klinik sterben viel mehr Mütter als in der zweiten: Sie bekommen Fieber und Schmerzen, und ein paar Tage später sind sie tot. Viele Frauen fürchten sich und möchten lieber in die zweite Klinik.\n\nDer junge Arzt Ignaz Semmelweis fragt sich: Was ist hier anders? 1847 verletzt ein Student bei einer Autopsie einen Arzt am Finger. Auch der Arzt bekommt Fieber und stirbt.\n\nJetzt versteht Semmelweis das Problem. Die Ärzte kommen oft direkt von den Toten zu den Müttern. Sie waschen sich die Hände nur mit Seife, und das ist nicht genug. Semmelweis sagt, alle sollen sich die Hände mit Chlorkalk waschen. 1848 stirbt in der ersten Klinik nur noch etwa eine von hundert Müttern.\n\nAber viele Kollegen ärgern sich. Sind die Ärzte schuld am Fieber? Das möchten sie nicht hören. 1850 geht Semmelweis aus Wien weg.\n\nHeute sagt jeder Arzt: Fühlst du dich krank? Dann ruh dich aus, und wasch dir die Hände!",
+      "gloss": {
+        "kliniken": "clínicas",
+        "klinik": "clínica",
+        "geburten": "partos",
+        "hebammen": "parteras",
+        "sterben": "mueren",
+        "stirbt": "muere",
+        "krankenhaus": "hospital",
+        "paar": "(ein paar: unos pocos)",
+        "hören": "oír",
+        "tot": "muertas",
+        "fürchten": "(fürchten sich: tienen miedo)",
+        "anders": "distinto",
+        "verletzt": "lastima, hiere",
+        "autopsie": "autopsia",
+        "finger": "dedo",
+        "direkt": "directamente",
+        "toten": "muertos",
+        "seife": "jabón",
+        "genug": "suficiente",
+        "chlorkalk": "cal clorada (un desinfectante)",
+        "etwa": "más o menos",
+        "kollegen": "colegas",
+        "ärgern": "(ärgern sich: se enojan)",
+        "schuld": "(schuld sein an: tener la culpa de)",
+        "weg": "(geht weg: se va)"
+      },
+      "questions": [
+        [
+          "¿Quiénes trabajan en la clínica donde mueren menos madres?",
+          [
+            "las parteras",
+            "los estudiantes",
+            "los médicos"
+          ],
+          "las parteras"
+        ],
+        [
+          "¿Qué hace que Semmelweis entienda el problema?",
+          [
+            "un médico sale lastimado de una autopsia y muere con la misma fiebre",
+            "una madre le escribe una carta",
+            "lee un libro sobre el jabón"
+          ],
+          "un médico sale lastimado de una autopsia y muere con la misma fiebre"
+        ],
+        [
+          "¿Por qué se enojan muchos colegas?",
+          [
+            "no quieren oír que la culpa es de los médicos",
+            "la cal clorada es muy cara",
+            "quieren trabajar con las parteras"
+          ],
+          "no quieren oír que la culpa es de los médicos"
+        ]
+      ],
+      "vf": [
+        [
+          "Viele Frauen möchten lieber in die zweite Klinik.",
+          "richtig"
+        ],
+        [
+          "1848 sterben in der ersten Klinik mehr Mütter als 1846.",
+          "falsch"
+        ],
+        [
+          "Semmelweis hat drei Kinder.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los pronombres reflexivos (sich, dich, dir)",
+        "targets": [
+          "sich",
+          "dich",
+          "dir"
+        ]
+      }
+    },
+    {
+      "id": "w-18",
+      "week": 18,
+      "n": 17,
+      "level": "A2",
+      "emoji": "🎓",
+      "title": "Zwei Philosophen, eine Stunde",
+      "tema": "filosofía",
+      "grammar": "weil, dass y wenn (verbo al final) y denn",
+      "text": "Berlin, 1820. Hegel ist der bekannteste Philosoph in Deutschland. Wenn er an der Universität spricht, ist der Saal voll.\n\nArthur Schopenhauer ist 32 Jahre alt und hat schon ein Buch mit 700 Seiten geschrieben, aber fast niemand kauft es. Jetzt darf er in Berlin Vorlesungen halten, und er kann die Stunde wählen. Er wählt genau die Stunde von Hegel. Warum? Er meint, dass Hegel ein Scharlatan ist. Und wahrscheinlich hofft er, dass die Studenten zu ihm kommen, wenn sie beide vergleichen können.\n\nAber es kommen nur wenige. Man weiß nicht genau, wie viele; in manchen Büchern steht, dass es fünf waren. Im Winter gibt es keine Vorlesung, weil zu wenige Studenten zu Schopenhauer wollen.\n\nSchopenhauer braucht kein Gehalt, denn er hat Geld von seinem Vater. Deshalb kann er später ganz offen schreiben, dass viele Professoren nicht für die Philosophie leben, sondern von der Philosophie.\n\nErst 1851 hat ein Buch von ihm Erfolg. Hegel kann das nicht mehr sehen, weil er schon zwanzig Jahre tot ist.\n\nUnd was meinst du? Hat man recht, wenn der Saal voll ist?",
+      "gloss": {
+        "philosoph": "filósofo",
+        "bekannteste": "más conocido",
+        "saal": "sala",
+        "voll": "llena",
+        "vorlesungen": "clases en la universidad",
+        "vorlesung": "clase en la universidad",
+        "halten": "(Vorlesungen halten: dar clases)",
+        "scharlatan": "charlatán, farsante",
+        "wahrscheinlich": "probablemente",
+        "vergleichen": "comparar",
+        "wenige": "pocos",
+        "manchen": "algunos",
+        "gehalt": "sueldo",
+        "offen": "abiertamente",
+        "fast": "casi",
+        "wählen": "elegir",
+        "wählt": "elige",
+        "genau": "exactamente, justo",
+        "beide": "a los dos",
+        "leben": "viven",
+        "professoren": "profesores",
+        "philosophie": "filosofía",
+        "erst": "recién",
+        "erfolg": "éxito",
+        "tot": "muerto"
+      },
+      "questions": [
+        [
+          "¿Qué horario elige Schopenhauer para sus clases?",
+          [
+            "el mismo que Hegel",
+            "uno bien temprano",
+            "uno en que Hegel no está"
+          ],
+          "el mismo que Hegel"
+        ],
+        [
+          "¿Qué pasa en el invierno?",
+          [
+            "no hay clase porque van muy pocos",
+            "Hegel va a escucharlo",
+            "la sala se llena"
+          ],
+          "no hay clase porque van muy pocos"
+        ],
+        [
+          "¿Qué critica Schopenhauer de muchos profesores?",
+          [
+            "que viven de la filosofía y no para la filosofía",
+            "que escriben libros gordos",
+            "que son demasiado viejos"
+          ],
+          "que viven de la filosofía y no para la filosofía"
+        ]
+      ],
+      "vf": [
+        [
+          "Schopenhauer hat Geld von seinem Vater.",
+          "richtig"
+        ],
+        [
+          "1820 kaufen viele Studenten das Buch von Schopenhauer.",
+          "falsch"
+        ],
+        [
+          "Hegel findet, dass Schopenhauer recht hat.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las conjunciones wenn, dass, weil y denn",
+        "targets": [
+          "wenn",
+          "dass",
+          "weil",
+          "denn"
+        ]
+      }
+    },
+    {
+      "id": "w-19",
+      "week": 19,
+      "n": 18,
+      "level": "A2",
+      "emoji": "🧪",
+      "title": "Kein sicherer Beruf",
+      "tema": "sociología",
+      "grammar": "el adjetivo después de ein / kein / sein y sin artículo (ein kleiner Saal, mit guter Arbeit)",
+      "text": "München, 7. November 1917. Es ist Krieg. In einem kleinen Saal wartet ein junges Publikum: Studenten haben den Soziologen Max Weber eingeladen. Sein Thema ist «Wissenschaft als Beruf». Die Studenten suchen einen neuen Weg für ihr Leben. Sie hoffen, dass Weber ihnen eine klare Antwort gibt.\n\nAber Weber beginnt mit dem Geld. Ein junger Wissenschaftler in Amerika bekommt ein kleines, aber festes Gehalt. In Deutschland bekommt er zuerst gar kein Gehalt. Und auch mit guter Arbeit findet er vielleicht nie eine feste Stelle, weil der Zufall eine große Rolle spielt. Eine wissenschaftliche Karriere, sagt Weber, ist «ein wilder Hazard».\n\nDann kommt ein harter Satz: Ein guter Professor ist kein Prophet. Er kann den Studenten klares Denken beibringen, aber keinen neuen Glauben geben. Die Frage «Wie sollen wir leben?» muss jeder selbst beantworten.\n\nWarum geht man dann in die Wissenschaft? Nur mit echter Leidenschaft, meint Weber. Am Ende gibt er einen einfachen Rat: Macht eure tägliche Arbeit!\n\nDas ist vielleicht keine schöne Antwort. Aber es ist eine ehrliche Antwort, und man liest sie noch heute.",
+      "gloss": {
+        "krieg": "guerra",
+        "saal": "sala",
+        "publikum": "público",
+        "soziologen": "sociólogo",
+        "wissenschaft": "ciencia, vida académica",
+        "klare": "clara",
+        "klares": "claro",
+        "wissenschaftler": "científico, académico",
+        "festes": "fijo",
+        "feste": "fijo, estable",
+        "zufall": "azar",
+        "rolle": "papel (eine Rolle spielen: jugar un papel)",
+        "wissenschaftliche": "académica",
+        "karriere": "carrera",
+        "wilder": "salvaje",
+        "hazard": "juego de azar (palabra de Weber)",
+        "prophet": "profeta",
+        "denken": "pensar (das Denken: el pensamiento)",
+        "glauben": "fe",
+        "beibringen": "enseñar",
+        "beantworten": "contestar",
+        "echter": "verdadera",
+        "leidenschaft": "pasión",
+        "rat": "consejo",
+        "tägliche": "diario",
+        "ehrliche": "honesta",
+        "thema": "tema",
+        "weg": "camino",
+        "leben": "vida, vivir",
+        "beginnt": "empieza",
+        "vielleicht": "quizás",
+        "harter": "duro",
+        "satz": "frase",
+        "selbst": "(jeder selbst: cada uno por su cuenta)",
+        "professor": "profesor",
+        "ende": "final",
+        "einfachen": "simple"
+      },
+      "questions": [
+        [
+          "¿Qué esperan los estudiantes de Weber?",
+          [
+            "una respuesta clara para su vida",
+            "un trabajo en Estados Unidos",
+            "plata para estudiar"
+          ],
+          "una respuesta clara para su vida"
+        ],
+        [
+          "Según Weber, ¿por qué un buen académico quizás no consigue un puesto fijo?",
+          [
+            "porque el azar pesa mucho",
+            "porque trabaja poco",
+            "porque es muy joven"
+          ],
+          "porque el azar pesa mucho"
+        ],
+        [
+          "¿Qué no puede dar un profesor?",
+          [
+            "una fe nueva",
+            "un pensamiento claro",
+            "un consejo simple"
+          ],
+          "una fe nueva"
+        ]
+      ],
+      "vf": [
+        [
+          "In Deutschland bekommt ein junger Wissenschaftler zuerst ein gutes Gehalt.",
+          "falsch"
+        ],
+        [
+          "Studenten haben Weber eingeladen.",
+          "richtig"
+        ],
+        [
+          "Weber trinkt am Abend mit den Studenten Bier.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los adjetivos con terminación (todos van después de ein, kein, eure… o sin artículo)",
+        "targets": [
+          "kleinen",
+          "junges",
+          "neuen",
+          "klare",
+          "junger",
+          "kleines",
+          "harter",
+          "festes",
+          "guter",
+          "feste",
+          "große",
+          "wissenschaftliche",
+          "wilder",
+          "klares",
+          "echter",
+          "einfachen",
+          "tägliche",
+          "schöne",
+          "ehrliche"
+        ]
+      }
+    },
+    {
+      "id": "w-20",
+      "week": 20,
+      "n": 19,
+      "level": "A2",
+      "emoji": "🪖",
+      "title": "Der falsche Hauptmann",
+      "tema": "historia",
+      "grammar": "las preposiciones con acusativo (für, ohne, gegen, durch) y con dativo (seit, nach, bei, aus, mit, von, zu)",
+      "text": "1906 ist Wilhelm Voigt 57 Jahre alt. Seit ein paar Monaten ist er frei, nach fünfzehn Jahren im Gefängnis. Er wohnt bei seiner Schwester in der Nähe von Berlin und arbeitet als Schuhmacher in einer Fabrik. Aber für die Polizei ist er ein gefährlicher Mann: Seit August darf er dort nicht mehr wohnen. Einen Pass hat er auch nicht.\n\nVoigt kauft eine gebrauchte Uniform. Am 16. Oktober geht er mit der Uniform durch Berlin, trifft Soldaten auf der Straße und gibt ihnen einen Befehl. Etwa zehn Männer fahren mit ihm nach Köpenick. Kein Soldat fragt nach seinem Ausweis.\n\nIm Rathaus verhaftet er den Bürgermeister. Dann geht er zur Kasse und nimmt 3557 Mark. Er unterschreibt sogar eine Quittung, mit einem falschen Namen. Gegen fünf Uhr ist er weg.\n\nZehn Tage später findet ihn die Polizei. Voigt sagt, dass er nur einen Pass gesucht hat. Aber in diesem Rathaus gibt es gar keine Pässe, und die Richter glauben ihm nicht: Er muss für vier Jahre ins Gefängnis.\n\nGanz Deutschland lacht. Ohne Uniform ist Voigt niemand, mit Uniform kann er alles. 1908 lässt ihn der Kaiser frei. Seit 1996 steht vor dem Rathaus ein Hauptmann aus Bronze.",
+      "gloss": {
+        "hauptmann": "capitán",
+        "frei": "libre (lässt ihn frei: lo deja libre)",
+        "gefängnis": "cárcel",
+        "nähe": "(in der Nähe von: cerca de)",
+        "schuhmacher": "zapatero",
+        "gefährlicher": "peligroso",
+        "gebrauchte": "usado",
+        "uniform": "uniforme",
+        "trifft": "encuentra",
+        "soldaten": "soldados",
+        "soldat": "soldado",
+        "befehl": "orden",
+        "rathaus": "municipalidad",
+        "verhaftet": "arresta",
+        "bürgermeister": "intendente",
+        "mark": "marcos (moneda)",
+        "sogar": "hasta, incluso",
+        "quittung": "recibo",
+        "falschen": "falso",
+        "richter": "jueces",
+        "gegen": "a eso de (con una hora)",
+        "weg": "(ist weg: ya no está)",
+        "etwa": "unos, más o menos",
+        "paar": "(ein paar: unos pocos)",
+        "fabrik": "fábrica",
+        "polizei": "policía",
+        "kasse": "caja",
+        "lacht": "se ríe",
+        "lässt": "(lässt ihn frei: lo deja libre)",
+        "kaiser": "emperador",
+        "bronze": "bronce"
+      },
+      "questions": [
+        [
+          "¿Por qué los soldados le hacen caso a Voigt?",
+          [
+            "porque tiene puesto un uniforme",
+            "porque lo conocen",
+            "porque les paga"
+          ],
+          "porque tiene puesto un uniforme"
+        ],
+        [
+          "¿Qué dice Voigt cuando lo encuentra la policía?",
+          [
+            "que solo buscaba un pasaporte",
+            "que la plata era suya",
+            "que es capitán de verdad"
+          ],
+          "que solo buscaba un pasaporte"
+        ],
+        [
+          "¿Por qué no le creen los jueces?",
+          [
+            "en esa municipalidad no se dan pasaportes",
+            "él ya tenía pasaporte",
+            "los soldados lo contaron todo"
+          ],
+          "en esa municipalidad no se dan pasaportes"
+        ]
+      ],
+      "vf": [
+        [
+          "Voigt unterschreibt mit seinem richtigen Namen.",
+          "falsch"
+        ],
+        [
+          "Voigt wohnt bei seiner Schwester.",
+          "richtig"
+        ],
+        [
+          "Der Bürgermeister bekommt einen Brief von Voigt.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las preposiciones que siempre van con el mismo caso (für, ohne, gegen, durch; seit, nach, bei, von, aus, mit, zur)",
+        "targets": [
+          "für",
+          "ohne",
+          "gegen",
+          "durch",
+          "seit",
+          "nach",
+          "bei",
+          "von",
+          "aus",
+          "mit",
+          "zur"
+        ]
+      }
+    },
+    {
+      "id": "w-21",
+      "week": 21,
+      "n": 20,
+      "level": "B1",
+      "emoji": "🎙️",
+      "title": "Meine Herren und Damen!",
+      "tema": "política",
+      "grammar": "el Präteritum (durfte, musste, ging, sprach) y als / wenn",
+      "text": "Als Marie Juchacz ein Kind war, durften Frauen in Deutschland nicht wählen. In Preußen durften sie nicht einmal Mitglied in einer Partei sein. Ihre Familie wohnte in Landsberg und hatte wenig Geld. Nach der Schule musste Marie arbeiten: zuerst als Dienstmädchen, dann in einer Fabrik und in der Krankenpflege. Später nähte sie Kleider.\n\nIhre Ehe war nicht glücklich. Sie nahm ihre zwei Kinder und ging nach Berlin. Als Frauen 1908 endlich in die Parteien durften, ging sie in die SPD.\n\nIm November 1918 war der Krieg zu Ende, und der Kaiser musste gehen. Jetzt bekamen die Frauen das Wahlrecht, und im Januar 1919 wählten sie zum ersten Mal.\n\nAm 19. Februar 1919 ging Marie Juchacz im Parlament in Weimar nach vorn. Zum ersten Mal sprach eine Frau im nationalen Parlament. Sie sagte: «Meine Herren und Damen!» Da lachten viele. Aber sie sprach ruhig weiter. Die Frauen mussten der Regierung nicht danken, sagte sie: Das Wahlrecht war kein Geschenk, es war selbstverständlich.\n\nDamals saßen 37 Frauen im Parlament. Heute lacht niemand mehr, wenn eine Frau im Parlament spricht.",
+      "gloss": {
+        "einmal": "(nicht einmal: ni siquiera)",
+        "wählen": "votar",
+        "wählten": "votaron",
+        "mitglied": "miembro",
+        "familie": "familia",
+        "partei": "partido político",
+        "parteien": "partidos políticos",
+        "dienstmädchen": "mucama",
+        "krankenpflege": "cuidado de enfermos",
+        "nähte": "cosía",
+        "ehe": "matrimonio",
+        "endlich": "por fin",
+        "krieg": "guerra",
+        "ende": "(zu Ende sein: terminarse)",
+        "kaiser": "emperador",
+        "wahlrecht": "derecho al voto",
+        "bekamen": "recibieron",
+        "parlament": "parlamento",
+        "vorn": "(nach vorn: al frente)",
+        "damen": "señoras",
+        "lachten": "se rieron",
+        "lacht": "se ríe",
+        "ruhig": "tranquila",
+        "weiter": "(sprach weiter: siguió hablando)",
+        "regierung": "gobierno",
+        "nationalen": "nacional",
+        "selbstverständlich": "lo más natural, lo que corresponde"
+      },
+      "questions": [
+        [
+          "¿Qué no podían hacer las mujeres en Prusia cuando Marie era chica?",
+          [
+            "entrar en un partido",
+            "trabajar en una fábrica",
+            "ir a la escuela"
+          ],
+          "entrar en un partido"
+        ],
+        [
+          "¿Qué pasa cuando ella empieza su discurso?",
+          [
+            "muchos se ríen",
+            "todos aplauden",
+            "el presidente la interrumpe"
+          ],
+          "muchos se ríen"
+        ],
+        [
+          "¿Por qué las mujeres no tenían que agradecerle al gobierno?",
+          [
+            "votar no era un regalo, era lo que correspondía",
+            "el gobierno estaba en contra",
+            "ya votaban desde 1908"
+          ],
+          "votar no era un regalo, era lo que correspondía"
+        ]
+      ],
+      "vf": [
+        [
+          "Marie Juchacz ging mit ihren Kindern nach Berlin.",
+          "richtig"
+        ],
+        [
+          "Im November 1918 wählten die Frauen zum ersten Mal.",
+          "falsch"
+        ],
+        [
+          "Marie Juchacz sprach im Parlament eine Stunde lang.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá todos los verbos en Präteritum",
+        "targets": [
+          "war",
+          "durften",
+          "wohnte",
+          "hatte",
+          "musste",
+          "nähte",
+          "nahm",
+          "ging",
+          "bekamen",
+          "wählten",
+          "sprach",
+          "sagte",
+          "lachten",
+          "mussten",
+          "saßen"
+        ]
+      }
+    },
+    {
+      "id": "w-22",
+      "week": 22,
+      "n": 21,
+      "level": "B1",
+      "emoji": "⌚",
+      "title": "Worauf warten die Männer?",
+      "tema": "sociología",
+      "grammar": "los verbos con preposición (warten auf, sich interessieren für, sprechen über) y worauf / daran",
+      "text": "Marienthal war ein Dorf in Österreich mit einer großen Textilfabrik. 1930 machte die Fabrik zu. In 367 von 478 Familien hatte bald niemand mehr Arbeit.\n\nEnde 1931 kam eine Gruppe aus Wien. Marie Jahoda, eine junge Psychologin, und ihre Kollegen interessierten sich für eine einfache Frage: Was machen Menschen mit so viel freier Zeit? Lesen sie mehr? Kümmern sie sich mehr um Politik?\n\nDas Gegenteil war der Fall. Die Bibliothek kostete nichts mehr, aber die Leute nahmen nur noch halb so viele Bücher mit nach Hause wie früher. Sie sprachen weniger über Politik. Die Zeitung war für Arbeitslose billiger, trotzdem verzichteten viele auf sie.\n\nDie Forscher standen auch mit einer Uhr hinter einem Fenster und achteten auf die Dorfstraße. Die Frauen gingen schneller als die Männer, denn zu Hause wartete viel Arbeit auf sie. Die Männer blieben oft stehen. Worauf warteten sie? Auf nichts. Von hundert Männern trugen 88 keine Uhr.\n\n1933 erschien das Buch «Die Arbeitslosen von Marienthal». Es erinnert uns daran, dass Arbeit nicht nur Geld bringt. Sie gibt dem Tag auch eine Form.",
+      "gloss": {
+        "textilfabrik": "fábrica textil",
+        "familien": "familias",
+        "ende": "a fines de",
+        "gruppe": "grupo",
+        "psychologin": "psicóloga",
+        "einfache": "simple",
+        "menschen": "personas",
+        "kümmern": "(sich kümmern um: ocuparse de)",
+        "politik": "política",
+        "gegenteil": "contrario",
+        "fall": "(der Fall sein: ser así)",
+        "bibliothek": "biblioteca",
+        "halb": "la mitad (halb so viele: la mitad)",
+        "weniger": "menos",
+        "verzichteten": "(verzichten auf: renunciar a, dejar)",
+        "arbeitslose": "desocupados",
+        "arbeitslosen": "desocupados",
+        "forscher": "investigadores",
+        "trugen": "llevaban puesto",
+        "dorfstraße": "calle del pueblo",
+        "achteten": "(achten auf: prestar atención a, observar)",
+        "erschien": "salió, se publicó",
+        "form": "forma"
+      },
+      "questions": [
+        [
+          "¿Qué pasó con la biblioteca cuando la gente tuvo más tiempo?",
+          [
+            "se llevaban la mitad de los libros que antes",
+            "se llenó de lectores",
+            "cerró porque era cara"
+          ],
+          "se llevaban la mitad de los libros que antes"
+        ],
+        [
+          "¿Por qué las mujeres caminaban más rápido?",
+          [
+            "en casa las esperaba mucho trabajo",
+            "tenían reloj",
+            "no querían hablar con los investigadores"
+          ],
+          "en casa las esperaba mucho trabajo"
+        ],
+        [
+          "¿Qué muestra lo de los relojes?",
+          [
+            "que para muchos hombres la hora ya no importaba",
+            "que los relojes eran caros",
+            "que los hombres eran puntuales"
+          ],
+          "que para muchos hombres la hora ya no importaba"
+        ]
+      ],
+      "vf": [
+        [
+          "Die Männer in Marienthal gingen schneller als die Frauen.",
+          "falsch"
+        ],
+        [
+          "Die Leute sprachen weniger über Politik als früher.",
+          "richtig"
+        ],
+        [
+          "Marie Jahoda wohnte als Kind in Marienthal.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos que van con una preposición fija (el verbo, no la preposición) y los compuestos worauf y daran",
+        "targets": [
+          "interessierten",
+          "kümmern",
+          "sprachen",
+          "verzichteten",
+          "achteten",
+          "wartete",
+          "warteten",
+          "worauf",
+          "erinnert",
+          "daran"
+        ]
+      }
+    },
+    {
+      "id": "w-23",
+      "week": 23,
+      "n": 22,
+      "level": "B1",
+      "emoji": "🏔️",
+      "title": "Der Millionär wird Lehrer",
+      "tema": "filosofía",
+      "grammar": "werden (llegar a ser y futuro), el infinitivo con zu, um … zu y damit",
+      "text": "1919 kommt Ludwig Wittgenstein aus dem Krieg nach Wien zurück. Er ist dreißig Jahre alt, und durch das Erbe von seinem Vater ist er einer von den reichsten Männern in Österreich. Er hat auch ein kurzes Buch über Logik geschrieben und glaubt, dass es für die Philosophie jetzt nichts mehr zu tun gibt.\n\nWas wird er nun machen? Er beschließt, sein ganzes Geld seinen Geschwistern zu geben und Lehrer zu werden. Um in einer Volksschule zu arbeiten, muss er zuerst selbst wieder lernen: Er macht eine Ausbildung mit viel jüngeren Leuten.\n\n1920 beginnt er, in Trattenbach zu unterrichten, einem kleinen Dorf in den Bergen. Damit die Kinder besser schreiben, macht er später mit ihnen ein eigenes Wörterbuch. Aber er ist ungeduldig, und manchmal schlägt er die Kinder. 1926 schlägt er einen Jungen auf den Kopf, und der Junge wird ohnmächtig. Danach will Wittgenstein nie wieder Lehrer sein.\n\nEr arbeitet als Gärtner und plant mit einem Freund ein Haus für seine Schwester. Langsam versteht er, dass sein Buch doch nicht alle Probleme löst. 1929 geht er nach Cambridge zurück, um noch einmal anzufangen. Seine neuen Ideen werden die Philosophie verändern.",
+      "gloss": {
+        "krieg": "guerra",
+        "erbe": "herencia",
+        "logik": "lógica",
+        "philosophie": "filosofía",
+        "ganzes": "toda",
+        "volksschule": "escuela primaria",
+        "unterrichten": "dar clases",
+        "eigenes": "propio",
+        "wörterbuch": "diccionario",
+        "schlägt": "les pega, golpea",
+        "ohnmächtig": "(ohnmächtig werden: desmayarse)",
+        "gärtner": "jardinero",
+        "löst": "resuelve",
+        "verändern": "cambiar",
+        "reichsten": "más ricos",
+        "nun": "ahora",
+        "selbst": "él mismo",
+        "wieder": "de nuevo (nie wieder: nunca más)",
+        "ungeduldig": "impaciente",
+        "manchmal": "a veces"
+      },
+      "questions": [
+        [
+          "¿Qué hace Wittgenstein con su herencia?",
+          [
+            "se la da a sus hermanos",
+            "compra una escuela",
+            "la pierde en la guerra"
+          ],
+          "se la da a sus hermanos"
+        ],
+        [
+          "¿Para qué hace un diccionario con los chicos?",
+          [
+            "para que escriban mejor",
+            "para ganar plata",
+            "para volver a Cambridge"
+          ],
+          "para que escriban mejor"
+        ],
+        [
+          "¿Por qué vuelve a la filosofía?",
+          [
+            "entiende que su libro no resuelve todos los problemas",
+            "su hermana se lo pide",
+            "necesita un sueldo"
+          ],
+          "entiende que su libro no resuelve todos los problemas"
+        ]
+      ],
+      "vf": [
+        [
+          "Wittgenstein wird Lehrer, um reich zu werden.",
+          "falsch"
+        ],
+        [
+          "1929 geht Wittgenstein nach Cambridge zurück.",
+          "richtig"
+        ],
+        [
+          "Die Kinder in Trattenbach lernen mit Wittgenstein Englisch.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las formas de werden y las palabritas um, zu y damit",
+        "targets": [
+          "wird",
+          "werden",
+          "um",
+          "zu",
+          "damit"
+        ]
+      }
+    },
+    {
+      "id": "w-24",
+      "week": 24,
+      "n": 23,
+      "level": "B1",
+      "emoji": "🍴",
+      "title": "Mit drei Fingern essen",
+      "tema": "sociología",
+      "grammar": "las oraciones de relativo (der, die, das, dem, wo, was) con el verbo al final",
+      "text": "Norbert Elias war ein Soziologe, den lange fast niemand kannte. 1933 musste er aus Deutschland weg, weil er Jude war. In London saß er oft in der Bibliothek und las alte Bücher, die gutes Benehmen erklärten.\n\nIn einem Buch, das Erasmus 1530 für Kinder schrieb, fand er zum Beispiel diese Regel: Man soll das Fleisch mit drei Fingern nehmen, nicht mit der ganzen Hand. Damals stand oft nur eine Schüssel auf dem Tisch, aus der alle aßen. Eine Gabel war etwas, was nur wenige Leute benutzten.\n\nWarum änderte sich das? Elias suchte die Antwort am Hof, wo viele Menschen eng zusammenlebten. Dort beobachtete jeder den anderen. Langsam schämten sich die Leute für Dinge, die früher normal waren. Und eine Regel, die zuerst von außen kam, war am Ende im eigenen Kopf. Das ist der Prozess, dem Elias den Namen «Zivilisation» gab.\n\n1939 druckte ein Verlag in der Schweiz das Buch, aber dann begann der Krieg, und kaum jemand las es. Die Nazis ermordeten seine Mutter, der er aus England nicht helfen konnte. Erst das Taschenbuch, das 1976 erschien, machte ihn berühmt. Da war Elias fast achtzig.",
+      "gloss": {
+        "soziologe": "sociólogo",
+        "bibliothek": "biblioteca",
+        "benehmen": "comportamiento, modales",
+        "jude": "judío",
+        "regel": "regla",
+        "fingern": "dedos",
+        "ganzen": "toda",
+        "schüssel": "fuente, bol",
+        "benutzten": "usaban",
+        "hof": "corte",
+        "menschen": "personas",
+        "änderte": "(änderte sich: cambió)",
+        "zusammenlebten": "convivían",
+        "beobachtete": "observaba",
+        "schämten": "(schämten sich für: les daba vergüenza)",
+        "außen": "afuera",
+        "eigenen": "propia",
+        "prozess": "proceso",
+        "zivilisation": "civilización",
+        "druckte": "imprimió",
+        "verlag": "editorial",
+        "gabel": "tenedor",
+        "fast": "casi",
+        "anderen": "otro",
+        "dinge": "cosas",
+        "ende": "final",
+        "begann": "empezó",
+        "krieg": "guerra",
+        "kaum": "casi (kaum jemand: casi nadie)",
+        "nazis": "nazis",
+        "ermordeten": "asesinaron",
+        "erst": "recién",
+        "taschenbuch": "edición de bolsillo",
+        "erschien": "salió, se publicó",
+        "berühmt": "famoso"
+      },
+      "questions": [
+        [
+          "¿Qué leía Elias en Londres?",
+          [
+            "libros viejos de buenos modales",
+            "novelas sobre reyes",
+            "diarios alemanes"
+          ],
+          "libros viejos de buenos modales"
+        ],
+        [
+          "¿Dónde buscó Elias la causa del cambio?",
+          [
+            "en la corte, donde todos se observaban",
+            "en las escuelas",
+            "en las iglesias"
+          ],
+          "en la corte, donde todos se observaban"
+        ],
+        [
+          "¿Qué pasa al final con las reglas que venían de afuera?",
+          [
+            "cada uno las lleva en la cabeza",
+            "nadie las respeta",
+            "desaparecen con la guerra"
+          ],
+          "cada uno las lleva en la cabeza"
+        ]
+      ],
+      "vf": [
+        [
+          "Elias war 1939 schon berühmt.",
+          "falsch"
+        ],
+        [
+          "Elias ging aus Deutschland weg, weil er Jude war.",
+          "richtig"
+        ],
+        [
+          "Elias aß immer mit einer Gabel aus Silber.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá el verbo conjugado que cierra cada oración de relativo",
+        "targets": [
+          "kannte",
+          "erklärten",
+          "schrieb",
+          "aßen",
+          "benutzten",
+          "zusammenlebten",
+          "waren",
+          "kam",
+          "gab",
+          "konnte",
+          "erschien"
+        ]
+      }
+    },
+    {
+      "id": "w-25",
+      "week": 25,
+      "n": 24,
+      "level": "B1",
+      "emoji": "⏳",
+      "title": "Noch einmal, genau so",
+      "tema": "filosofía",
+      "grammar": "el Konjunktiv II (würde, wäre, hätte, könnte, sollte) y wenn irreal",
+      "text": "Im August 1881 ging Friedrich Nietzsche in den Schweizer Bergen an einem See spazieren. Neben einem großen Stein blieb er stehen, denn plötzlich kam ihm ein Gedanke. Ein Jahr später machte er daraus eine Frage:\n\nWas wäre, wenn nachts ein Dämon in dein Zimmer kommen würde? Er würde dir sagen, dass du dieses Leben noch einmal leben musst, und nicht nur einmal, sondern unendlich oft. Nichts wäre neu. Jeder Schmerz und jede Freude würden zurückkommen, auch diese Spinne und dieses Mondlicht zwischen den Bäumen.\n\nWas würdest du tun? Würdest du den Dämon hassen? Oder könntest du ihm sagen, dass du noch nie etwas Schöneres gehört hast?\n\nNietzsche hatte kein leichtes Leben: Er war oft krank und oft allein. Auch seine Kopfschmerzen würden unendlich oft zurückkommen. Trotzdem wollte er Ja sagen können.\n\nDie Frage ist wie eine Prüfung. Wenn alles zurückkommen würde, hätte jede kleine Entscheidung ein großes Gewicht. Willst du diesen Abend, diesen Streit, diese Arbeit wirklich noch einmal? Wenn deine Antwort Nein wäre, solltest du vielleicht etwas ändern. Du könntest morgen anfangen.",
+      "gloss": {
+        "see": "lago",
+        "stein": "piedra",
+        "gedanke": "idea",
+        "plötzlich": "de golpe",
+        "zurückkommen": "volver",
+        "ändern": "cambiar",
+        "daraus": "de eso",
+        "dämon": "demonio",
+        "unendlich": "infinitamente",
+        "schmerz": "dolor",
+        "freude": "alegría",
+        "spinne": "araña",
+        "mondlicht": "luz de la luna",
+        "bäumen": "árboles",
+        "hassen": "odiar",
+        "schöneres": "más lindo",
+        "prüfung": "prueba, examen",
+        "entscheidung": "decisión",
+        "gewicht": "peso",
+        "streit": "pelea"
+      },
+      "questions": [
+        [
+          "¿Qué diría el demonio?",
+          [
+            "que vas a vivir la misma vida infinitas veces",
+            "que vas a morir mañana",
+            "que podés elegir otra vida"
+          ],
+          "que vas a vivir la misma vida infinitas veces"
+        ],
+        [
+          "¿Por qué era difícil para Nietzsche decir que sí?",
+          [
+            "también volverían sus dolores de cabeza",
+            "le tenía miedo a la noche",
+            "quería una vida distinta en la ciudad"
+          ],
+          "también volverían sus dolores de cabeza"
+        ],
+        [
+          "¿Para qué sirve la pregunta?",
+          [
+            "para ver cuánto pesa cada decisión",
+            "para adivinar el futuro",
+            "para dormir mejor"
+          ],
+          "para ver cuánto pesa cada decisión"
+        ]
+      ],
+      "vf": [
+        [
+          "In dem neuen Leben wäre alles anders.",
+          "falsch"
+        ],
+        [
+          "Nietzsche war oft krank.",
+          "richtig"
+        ],
+        [
+          "Nietzsche hätte gern ein Haus am See.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las formas del Konjunktiv II (würde, wäre, hätte, könnte, sollte…)",
+        "targets": [
+          "wäre",
+          "würde",
+          "würden",
+          "würdest",
+          "könntest",
+          "hätte",
+          "solltest"
+        ]
+      }
+    },
+    {
+      "id": "w-26",
+      "week": 26,
+      "n": 25,
+      "level": "B1",
+      "emoji": "🚋",
+      "title": "Ein Putsch ohne Strom",
+      "tema": "política",
+      "grammar": "el genitivo (des, der) con wegen, trotz, während, y las preguntas indirectas con ob y wie",
+      "text": "In der Nacht zum 13. März 1920 marschierten Soldaten nach Berlin. Sie waren gegen die Regierung der jungen Republik. Die Minister fragten die Generäle, ob die Armee ihnen helfen würde. Die meisten Generäle wollten nicht. So musste die Regierung noch in der Nacht fliehen, zuerst nach Dresden, dann nach Stuttgart.\n\nAm Morgen saß der Nationalist Wolfgang Kapp im Büro des Kanzlers. Er hatte Soldaten und Waffen, aber wusste er auch, wie man ein Land regiert?\n\nDie Gewerkschaften riefen die Arbeiter zum Streik auf, und etwa zwölf Millionen Menschen machten mit. Während des Streiks fuhren fast keine Züge, und es gab keine Zeitungen. Wegen des Streiks hatte Berlin auch kein Wasser, kein Gas und keinen Strom. Kapp brauchte Geld, aber die Beamten der Reichsbank gaben ihm nichts. In den Ministerien wollten viele nicht für ihn arbeiten.\n\nTrotz der Soldaten war der Putsch nach vier Tagen zu Ende. Am 17. März gab Kapp auf, und später floh er nach Schweden. Dieses Mal war die Macht des Militärs kleiner als die Macht der Arbeiter.\n\nDie Regierung kam zurück, aber eine Frage blieb offen: ob die Republik ihrer eigenen Armee vertrauen konnte.",
+      "gloss": {
+        "putsch": "golpe de Estado",
+        "strom": "electricidad",
+        "marschierten": "marcharon",
+        "soldaten": "soldados",
+        "regierung": "gobierno",
+        "republik": "república",
+        "minister": "ministros",
+        "generäle": "generales",
+        "armee": "ejército",
+        "fliehen": "huir",
+        "floh": "huyó",
+        "fast": "casi",
+        "gab": "(gab … auf: abandonó; es gab: había)",
+        "nationalist": "nacionalista",
+        "kanzlers": "canciller",
+        "waffen": "armas",
+        "regiert": "gobierna",
+        "gewerkschaften": "sindicatos",
+        "riefen": "(riefen … auf: llamaron a)",
+        "arbeiter": "obreros",
+        "menschen": "personas",
+        "gas": "gas",
+        "beamten": "empleados públicos",
+        "reichsbank": "banco central",
+        "ministerien": "ministerios",
+        "macht": "poder",
+        "militärs": "ejército, militares",
+        "offen": "abierta",
+        "eigenen": "propio",
+        "vertrauen": "confiar en"
+      },
+      "questions": [
+        [
+          "¿Por qué tuvo que huir el gobierno?",
+          [
+            "la mayoría de los generales no quiso ayudarlo",
+            "no había trenes",
+            "los obreros lo echaron"
+          ],
+          "la mayoría de los generales no quiso ayudarlo"
+        ],
+        [
+          "¿Qué hizo el Banco Central?",
+          [
+            "no le dio plata a Kapp",
+            "les pagó a los soldados",
+            "se mudó a Stuttgart"
+          ],
+          "no le dio plata a Kapp"
+        ],
+        [
+          "¿Cómo terminó el golpe?",
+          [
+            "Kapp abandonó y después huyó a Suecia",
+            "los generales arrestaron a Kapp",
+            "Kapp ganó las elecciones"
+          ],
+          "Kapp abandonó y después huyó a Suecia"
+        ]
+      ],
+      "vf": [
+        [
+          "Während des Streiks fuhren in Berlin alle Züge.",
+          "falsch"
+        ],
+        [
+          "Die Regierung ging zuerst nach Dresden.",
+          "richtig"
+        ],
+        [
+          "Kapp fragte in Schweden, ob er dort Arbeit finden könnte.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá wegen, trotz y während, el artículo des y las palabras que abren una pregunta indirecta (ob, wie)",
+        "targets": [
+          "wegen",
+          "trotz",
+          "während",
+          "des",
+          "ob",
+          "wie"
+        ]
+      }
+    },
+    {
+      "id": "w-27",
+      "week": 27,
+      "n": 26,
+      "level": "B1",
+      "emoji": "🌹",
+      "title": "Papier aus der Luft",
+      "tema": "historia",
+      "grammar": "la voz pasiva en presente y Präteritum (y quién lo hace, con von)",
+      "text": "München, 1942. Eine Gruppe von Studenten will nicht mehr schweigen. Nachts schreiben sie Texte gegen Hitler und gegen den Krieg. Diese Flugblätter werden heimlich gedruckt, in Umschläge gesteckt und mit der Post verschickt. Die Gruppe nennt sich «Weiße Rose». Bald macht auch Sophie Scholl mit, 21 Jahre alt, Studentin der Biologie und der Philosophie.\n\nAm 18. Februar 1943 gehen Sophie und ihr Bruder Hans mit einem Koffer in die Universität. Während der Vorlesungen sind die Flure leer, und die Flugblätter werden schnell vor die Türen gelegt. Am Ende ist noch ein Stapel Papier im Koffer. Sophie wirft ihn vom zweiten Stock in die große Halle hinunter. Das sieht der Hausmeister. Die Geschwister werden von ihm festgehalten und dann von der Gestapo verhaftet.\n\nVier Tage später stehen sie vor Gericht, zusammen mit ihrem Freund Christoph Probst. Der Prozess dauert nur wenige Stunden. Die drei werden zum Tode verurteilt und noch am selben Tag hingerichtet.\n\nWar alles umsonst? Nein. Ein Flugblatt wurde aus Deutschland geschmuggelt und kam über Skandinavien nach England. Dort wurde der Text noch einmal gedruckt, und im Sommer 1943 wurde er von britischen Flugzeugen über deutschen Städten abgeworfen. So kamen die Worte der «Weißen Rose» zurück: durch die Luft. An der Universität in München wird bis heute an die Gruppe erinnert.",
+      "gloss": {
+        "schweigen": "callar, quedarse callados",
+        "krieg": "guerra",
+        "flugblätter": "volantes, panfletos",
+        "flugblatt": "volante, panfleto",
+        "heimlich": "en secreto",
+        "gedruckt": "impreso",
+        "umschläge": "sobres",
+        "gesteckt": "metido",
+        "verschickt": "enviado",
+        "rose": "rosa",
+        "vorlesungen": "clases (en la universidad)",
+        "stapel": "pila",
+        "wirft": "tira",
+        "halle": "hall",
+        "hinunter": "hacia abajo",
+        "hausmeister": "portero, encargado",
+        "festgehalten": "retenido",
+        "gestapo": "la policía secreta nazi",
+        "verhaftet": "detenido, arrestado",
+        "gericht": "tribunal",
+        "prozess": "juicio",
+        "tode": "(zum Tode: a muerte)",
+        "verurteilt": "condenado",
+        "hingerichtet": "ejecutado",
+        "umsonst": "en vano",
+        "geschmuggelt": "sacado de contrabando",
+        "gruppe": "grupo",
+        "texte": "textos",
+        "text": "texto",
+        "biologie": "biología",
+        "philosophie": "filosofía",
+        "selben": "mismo",
+        "britischen": "británicos",
+        "abgeworfen": "lanzado desde el aire",
+        "worte": "palabras"
+      },
+      "questions": [
+        [
+          "¿Cómo se repartían los volantes en 1942?",
+          [
+            "por correo, en sobres",
+            "desde un avión",
+            "en los tranvías"
+          ],
+          "por correo, en sobres"
+        ],
+        [
+          "¿Quién retiene a los hermanos en la universidad?",
+          [
+            "el portero",
+            "un profesor",
+            "un estudiante"
+          ],
+          "el portero"
+        ],
+        [
+          "¿Qué pasó con uno de los volantes después de las ejecuciones?",
+          [
+            "aviones británicos lo lanzaron sobre ciudades alemanas",
+            "la Gestapo lo publicó en un diario",
+            "quedó escondido en la universidad"
+          ],
+          "aviones británicos lo lanzaron sobre ciudades alemanas"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Text wurde in England noch einmal gedruckt.",
+          "richtig"
+        ],
+        [
+          "Der Prozess dauerte viele Tage.",
+          "falsch"
+        ],
+        [
+          "Der Hausmeister bekam Geld für seine Hilfe.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los participios de la pasiva (lo que se hace, con werden o wurde)",
+        "targets": [
+          "gedruckt",
+          "gesteckt",
+          "verschickt",
+          "gelegt",
+          "festgehalten",
+          "verhaftet",
+          "verurteilt",
+          "hingerichtet",
+          "geschmuggelt",
+          "abgeworfen",
+          "erinnert"
+        ]
+      }
+    },
+    {
+      "id": "w-28",
+      "week": 28,
+      "n": 27,
+      "level": "B1",
+      "emoji": "🧱",
+      "title": "Tunnel 29",
+      "tema": "historia",
+      "grammar": "el Plusquamperfekt y los conectores de tiempo (nachdem, bevor, während, bis, sobald)",
+      "text": "Bevor die Mauer kam, fuhren viele Berliner jeden Tag mit der U-Bahn von Ost nach West. In der Nacht zum 13. August 1961 wurde die Grenze geschlossen. Familien und Freunde lebten plötzlich in zwei Welten.\n\nHasso Herschel war noch 1961 in den Westen geflohen, aber seine Schwester Anita war mit ihrem Mann im Osten geblieben, und nun hatten die beiden ein Baby. Im Frühling 1962 lernte er zwei italienische Studenten kennen, die einen Plan hatten: einen Tunnel. Nachdem sie in der Bernauer Straße, direkt an der Mauer, einen Keller gefunden hatten, begannen sie zu graben.\n\nEtwa dreißig Helfer gruben monatelang. Während oben die Soldaten standen, lagen die Studenten unten in der nassen Erde. Oft kam Wasser in den Tunnel, und sie mussten warten, bis es weg war. Auch das Geld war knapp, bis ein amerikanischer Fernsehsender die Filmrechte kaufte. Siebzehn Helfer protestierten später öffentlich: Sie fanden dieses Geschäft falsch.\n\nAm 14. September 1962 war der Tunnel etwa 130 Meter lang. Sobald die Helfer im Osten den Boden eines Kellers geöffnet hatten, kamen die ersten Flüchtlinge. Auf den Knien krochen sie durch die Erde. Nach zwei Tagen waren 29 Menschen im Westen angekommen, auch Anita, ihr Mann und die kleine Astrid.\n\nHeute erinnert eine Tafel in der Schönholzer Straße an den «Tunnel 29». Und Astrid, die als Baby durch die Erde gekommen war, machte 2011 einen Dokumentarfilm über ihren Onkel Hasso.",
+      "gloss": {
+        "mauer": "muro",
+        "grenze": "frontera",
+        "geschlossen": "cerrado",
+        "welten": "mundos",
+        "westen": "Oeste",
+        "osten": "Este",
+        "geflohen": "huido",
+        "keller": "sótano",
+        "kellers": "sótano",
+        "graben": "cavar",
+        "gruben": "cavaron",
+        "helfer": "ayudantes",
+        "monatelang": "durante meses",
+        "soldaten": "soldados",
+        "nassen": "mojada",
+        "erde": "tierra",
+        "knapp": "escaso",
+        "fernsehsender": "canal de televisión",
+        "filmrechte": "derechos de filmación",
+        "ost": "este",
+        "west": "oeste",
+        "plötzlich": "de repente",
+        "nun": "ahora",
+        "beiden": "dos",
+        "direkt": "justo",
+        "amerikanischer": "estadounidense",
+        "protestierten": "protestaron",
+        "falsch": "incorrecto, mal",
+        "öffentlich": "públicamente",
+        "geschäft": "negocio",
+        "flüchtlinge": "fugitivos, refugiados",
+        "knien": "rodillas",
+        "krochen": "se arrastraron, gatearon",
+        "tafel": "placa",
+        "dokumentarfilm": "documental",
+        "onkel": "tío"
+      },
+      "questions": [
+        [
+          "¿Por qué Hasso Herschel se suma al plan del túnel?",
+          [
+            "su hermana quedó en el Este",
+            "quiere filmar una película",
+            "quiere volver al Este"
+          ],
+          "su hermana quedó en el Este"
+        ],
+        [
+          "¿Qué critican diecisiete de los que ayudaron?",
+          [
+            "que se vendieran los derechos de la filmación",
+            "que el túnel fuera demasiado corto",
+            "que participaran italianos"
+          ],
+          "que se vendieran los derechos de la filmación"
+        ],
+        [
+          "¿De dónde sale el nombre «Tunnel 29»?",
+          [
+            "del número de personas que escaparon",
+            "del número de la casa",
+            "de los metros de largo"
+          ],
+          "del número de personas que escaparon"
+        ]
+      ],
+      "vf": [
+        [
+          "Anita war 1961 mit ihrem Bruder geflohen.",
+          "falsch"
+        ],
+        [
+          "Der Tunnel begann in einem Keller in der Bernauer Straße.",
+          "richtig"
+        ],
+        [
+          "Hasso und Anita haben noch einen Bruder.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los conectores de tiempo que mandan el verbo al final (después de que, antes de que, mientras, hasta que, en cuanto)",
+        "targets": [
+          "nachdem",
+          "bevor",
+          "während",
+          "bis",
+          "sobald"
+        ]
+      }
+    },
+    {
+      "id": "w-29",
+      "week": 29,
+      "n": 28,
+      "level": "B1",
+      "emoji": "🌾",
+      "title": "Getreide, Geld und Theorie",
+      "tema": "sociología",
+      "grammar": "los conectores dobles (entweder … oder, weder … noch, sowohl … als auch, zwar … aber, je … desto)",
+      "text": "Felix Weil kam 1898 in Buenos Aires zur Welt. Sein Vater Hermann, ein Kaufmann aus Deutschland, war dort mit Getreide sehr reich geworden. Mit neun Jahren kam Felix nach Frankfurt, ging dort zur Schule und wurde später Marxist. Er hatte also sowohl Millionen als auch linke Ideen.\n\n1923 gründeten Vater und Sohn in Frankfurt ein Institut, das die Gesellschaft erforschen sollte. Die Behörden bekamen zwar einen langen Plan, aber von Marxismus stand darin kein Wort. Von 1931 an leitete der Philosoph Max Horkheimer das Institut. Er wollte nicht nur Philosophen, sondern auch Ökonomen und Psychologen an einen Tisch bringen. Eine ihrer Fragen war: Warum gehorchen so viele Menschen, wenn sie dafür weder Brot noch Freiheit bekommen?\n\n1933 schlossen die Nazis das Institut. Viele Mitarbeiter kamen aus jüdischen Familien. Sie konnten entweder fliehen oder ihr Leben riskieren. Horkheimer war aber vorsichtig gewesen: Das Geld des Instituts lag schon im Ausland, und so konnte die Arbeit in New York weitergehen.\n\nIm Exil schrieb Horkheimer mit Theodor W. Adorno ein dunkles Buch: «Dialektik der Aufklärung». Eine seiner Ideen ist: Je besser die Menschen die Natur beherrschen, desto leichter beherrschen sie auch andere Menschen. Der Fortschritt bringt also nicht nur Freiheit, sondern auch neue Gewalt.\n\n1951 war das Institut wieder in Frankfurt. Heute kennt man diese Philosophen als «Frankfurter Schule». Ihr Startkapital kam vom Getreide aus Argentinien.",
+      "gloss": {
+        "getreide": "granos, cereales",
+        "kaufmann": "comerciante",
+        "linke": "de izquierda",
+        "millionen": "millones",
+        "marxist": "marxista",
+        "marxismus": "marxismo",
+        "gesellschaft": "sociedad",
+        "erforschen": "investigar",
+        "behörden": "autoridades (oficinas del Estado)",
+        "leitete": "dirigió",
+        "ökonomen": "economistas",
+        "psychologen": "psicólogos",
+        "gehorchen": "obedecen",
+        "freiheit": "libertad",
+        "schlossen": "cerraron",
+        "jüdischen": "judías",
+        "fliehen": "huir",
+        "ausland": "extranjero",
+        "exil": "exilio",
+        "welt": "(zur Welt kommen: nacer)",
+        "wort": "palabra",
+        "philosoph": "filósofo",
+        "philosophen": "filósofos",
+        "nazis": "nazis",
+        "riskieren": "arriesgar",
+        "weitergehen": "seguir",
+        "wieder": "de nuevo",
+        "darin": "ahí (adentro)",
+        "dialektik": "dialéctica",
+        "aufklärung": "Ilustración, Iluminismo",
+        "natur": "naturaleza",
+        "beherrschen": "dominan",
+        "fortschritt": "progreso",
+        "gewalt": "violencia",
+        "startkapital": "capital inicial"
+      },
+      "questions": [
+        [
+          "¿De dónde salió la plata del instituto?",
+          [
+            "del comercio de granos en la Argentina",
+            "del Estado alemán",
+            "de una universidad de Nueva York"
+          ],
+          "del comercio de granos en la Argentina"
+        ],
+        [
+          "¿Qué no decía el plan que recibieron las autoridades?",
+          [
+            "que el instituto iba a ser marxista",
+            "que hacía falta plata",
+            "que el padre era comerciante"
+          ],
+          "que el instituto iba a ser marxista"
+        ],
+        [
+          "¿Por qué el trabajo pudo seguir en Nueva York?",
+          [
+            "la plata ya estaba en el extranjero",
+            "los nazis lo permitieron",
+            "Weil vendió su casa"
+          ],
+          "la plata ya estaba en el extranjero"
+        ]
+      ],
+      "vf": [
+        [
+          "Im Institut arbeiteten nur Philosophen.",
+          "falsch"
+        ],
+        [
+          "Horkheimer und Adorno schrieben ein Buch zusammen.",
+          "richtig"
+        ],
+        [
+          "Felix Weil hatte viele Geschwister.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá la primera palabra de cada conector doble (sowohl … als auch → sowohl)",
+        "targets": [
+          "sowohl",
+          "zwar",
+          "nicht",
+          "weder",
+          "entweder",
+          "je"
+        ]
+      }
+    },
+    {
+      "id": "w-30",
+      "week": 30,
+      "n": 29,
+      "level": "B1",
+      "emoji": "🧳",
+      "title": "Ein Tag zu spät",
+      "tema": "filosofía",
+      "grammar": "el Konjunktiv II del pasado (wäre gekommen, hätte gewusst) y los irreales",
+      "text": "Im September 1940 war der deutsche Philosoph Walter Benjamin in Frankreich nicht mehr sicher. Er war Jude und musste vor den Nazis fliehen. Ein Visum für die USA hatte er schon, aber Frankreich ließ ihn nicht gehen.\n\nEine junge Frau, Lisa Fittko, zeigte ihm einen geheimen Weg über die Pyrenäen. Benjamin war 48 Jahre alt und hatte ein krankes Herz. Alle zehn Minuten machte er eine kurze Pause. In der Hand trug er eine schwere Tasche. Darin war ein Manuskript, das bis heute niemand gefunden hat.\n\nAm Abend erreichte er mit einer kleinen Gruppe das spanische Dorf Portbou. Dort hörten sie, dass die Polizei seit diesem Tag keine Flüchtlinge mehr ins Land ließ: Am nächsten Morgen sollten sie zurück nach Frankreich. In dieser Nacht nahm sich Benjamin im Hotel wahrscheinlich das Leben. Danach durften die anderen weiterreisen.\n\nHannah Arendt, die ihn aus Paris kannte, hat später über diesen Zufall geschrieben. Wäre Benjamin einen Tag früher gekommen, wäre er ohne Probleme weitergereist. Und einen Tag später? Dann hätten die Leute in Marseille schon von der neuen Regel gehört, und Benjamin wäre gar nicht losgegangen. Nur an diesem einen Tag war die Katastrophe möglich.\n\nEinen seiner letzten Texte, «Über den Begriff der Geschichte», hatte Benjamin vorher Arendt gegeben. Sie kam 1941 über Spanien nach New York und brachte den Text mit. Welche Bücher hätte Benjamin dort noch geschrieben? Wäre er in Amerika glücklich geworden? Das weiß niemand.",
+      "gloss": {
+        "jude": "judío",
+        "fliehen": "huir",
+        "visum": "visa",
+        "geheimen": "secreto",
+        "herz": "corazón",
+        "schwere": "pesada",
+        "manuskript": "manuscrito",
+        "flüchtlinge": "refugiados",
+        "polizei": "policía",
+        "philosoph": "filósofo",
+        "nazis": "nazis",
+        "trug": "llevaba",
+        "darin": "ahí adentro",
+        "gruppe": "grupo",
+        "spanische": "español",
+        "texte": "textos",
+        "text": "texto",
+        "regel": "regla",
+        "leben": "(sich das Leben nehmen: quitarse la vida)",
+        "wahrscheinlich": "probablemente",
+        "losgegangen": "salido, puesto en marcha",
+        "katastrophe": "catástrofe",
+        "geschichte": "historia"
+      },
+      "questions": [
+        [
+          "¿Qué pasa en Portbou?",
+          [
+            "desde ese día la policía no deja entrar refugiados",
+            "Benjamin pierde la visa",
+            "la guía los abandona"
+          ],
+          "desde ese día la policía no deja entrar refugiados"
+        ],
+        [
+          "¿Qué hicieron los otros del grupo después de esa noche?",
+          [
+            "pudieron seguir viaje",
+            "volvieron a París",
+            "se quedaron en el pueblo"
+          ],
+          "pudieron seguir viaje"
+        ],
+        [
+          "¿Qué idea de Arendt cuenta el texto?",
+          [
+            "un día antes o un día después se habría salvado",
+            "Benjamin no quería irse de Francia",
+            "la culpa fue de la guía"
+          ],
+          "un día antes o un día después se habría salvado"
+        ]
+      ],
+      "vf": [
+        [
+          "Man hat das Manuskript aus der Tasche später gefunden.",
+          "falsch"
+        ],
+        [
+          "Benjamin hatte ein Visum für die USA.",
+          "richtig"
+        ],
+        [
+          "Lisa Fittko hat Benjamin vorher in Berlin kennengelernt.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los auxiliares del Konjunktiv II (lo que no pasó); ojo: hatte, sin diéresis, sí pasó",
+        "targets": [
+          "wäre",
+          "hätte",
+          "hätten"
+        ]
+      }
+    },
+    {
+      "id": "w-31",
+      "week": 31,
+      "n": 30,
+      "level": "B1",
+      "emoji": "⏱️",
+      "title": "Eine Küche mit der Stoppuhr",
+      "tema": "sociología",
+      "grammar": "la pasiva con modales (muss gebaut werden), en Perfekt (ist gebaut worden) y de estado (ist geplant)",
+      "text": "Frankfurt, 1926. In der Stadt fehlen Wohnungen. Tausende müssen schnell gebaut werden, und die Miete darf nicht hoch sein. Für die Küche wird eine junge Architektin aus Wien geholt: Margarete Lihotzky.\n\nIhre Idee ist politisch. Immer mehr Frauen arbeiten im Büro oder in der Fabrik, aber zu Hause wartet die zweite Arbeit. Auch diese Arbeit, findet Lihotzky, kann wie in einer modernen Fabrik geplant werden. Mit der Stoppuhr wird jede Bewegung gemessen. Kein Schritt soll umsonst gemacht werden.\n\nDie fertige Küche ist nur 1,9 Meter breit und 3,4 Meter lang. Hier ist alles geplant: Die Schränke sind fest eingebaut, für Mehl, Reis und Zucker gibt es kleine Schubladen aus Metall, und das Holz ist blaugrün gestrichen, weil man glaubt, dass Fliegen diese Farbe nicht mögen. In wenigen Jahren sind in Frankfurt rund zehntausend solche Küchen gebaut worden. Unsere moderne Einbauküche hat hier ihren Anfang.\n\nAber die Küche ist auch kritisiert worden. Die Schubladen konnten leicht von Kindern geöffnet werden, und für zwei Personen war der Raum zu klein. Fünfzig Jahre später sagten Feministinnen: In dieser Küche ist die Hausfrau allein gelassen worden. Was muss also geändert werden, die Küche oder die Familie?\n\nUnd Lihotzky? 1941 ist sie als Kommunistin von der Gestapo verhaftet worden, und erst 1945 war sie wieder frei. Sie ist fast 103 Jahre alt geworden. Mit hundert Jahren erzählte sie, dass sie vor 1926 nie selbst gekocht hatte. In Wien kochte ihre Mutter, und in Frankfurt ging sie ins Gasthaus.",
+      "gloss": {
+        "architektin": "arquitecta",
+        "politisch": "política",
+        "stoppuhr": "cronómetro",
+        "bewegung": "movimiento",
+        "gemessen": "medido",
+        "schritt": "paso",
+        "umsonst": "en vano",
+        "breit": "de ancho",
+        "eingebaut": "empotrados",
+        "mehl": "harina",
+        "reis": "arroz",
+        "zucker": "azúcar",
+        "metall": "metal",
+        "holz": "madera",
+        "blaugrün": "verde azulado",
+        "gestrichen": "pintado",
+        "fliegen": "moscas",
+        "rund": "unas, alrededor de",
+        "solche": "como esas",
+        "einbauküche": "cocina con muebles a medida",
+        "kritisiert": "criticado",
+        "feministinnen": "feministas",
+        "hausfrau": "ama de casa",
+        "geändert": "cambiado",
+        "kommunistin": "comunista",
+        "gestapo": "la policía secreta nazi",
+        "verhaftet": "detenido, arrestado",
+        "selbst": "ella misma",
+        "gasthaus": "fonda, taberna",
+        "wieder": "de nuevo"
+      },
+      "questions": [
+        [
+          "¿Qué quería lograr Lihotzky con su cocina?",
+          [
+            "que el trabajo de la casa llevara menos movimientos",
+            "que cocinara toda la familia junta",
+            "que las mujeres dejaran la fábrica"
+          ],
+          "que el trabajo de la casa llevara menos movimientos"
+        ],
+        [
+          "¿Qué criticaron las feministas cincuenta años después?",
+          [
+            "que el ama de casa quedaba sola ahí adentro",
+            "que el color era feo",
+            "que la cocina era demasiado grande"
+          ],
+          "que el ama de casa quedaba sola ahí adentro"
+        ],
+        [
+          "¿Cuál es la ironía del final?",
+          [
+            "la arquitecta nunca había cocinado",
+            "la arquitecta trabajaba en una fonda",
+            "su madre no sabía cocinar"
+          ],
+          "la arquitecta nunca había cocinado"
+        ]
+      ],
+      "vf": [
+        [
+          "In der Küche hatten zwei Personen viel Platz.",
+          "falsch"
+        ],
+        [
+          "In Frankfurt sind rund zehntausend solche Küchen gebaut worden.",
+          "richtig"
+        ],
+        [
+          "Lihotzky hatte in ihrer eigenen Wohnung auch so eine Küche.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá werden y worden: cierran la pasiva con modal y la pasiva en Perfekt (geworden no: es «llegar a ser»)",
+        "targets": [
+          "werden",
+          "worden"
+        ]
+      }
+    },
+    {
+      "id": "w-32",
+      "week": 32,
+      "n": 31,
+      "level": "B1",
+      "emoji": "🕯️",
+      "title": "Vierzehn Sekunden",
+      "tema": "política",
+      "grammar": "sustantivo + verbo que dicen una sola cosa (eine Entscheidung treffen, in Kraft treten, eine Rolle spielen)",
+      "text": "Am 7. Dezember 1970 war Bundeskanzler Willy Brandt in Warschau. Ein Vertrag mit Polen sollte endlich den Dialog zwischen den beiden Ländern in Gang bringen. Fünfundzwanzig Jahre nach dem Krieg war das Misstrauen noch groß.\n\nVor der Unterschrift besuchte Brandt das Denkmal für die Helden des Warschauer Ghettos. Vor dem Denkmal lagen schon Blumen. Brandt ging einen Schritt zurück und fiel plötzlich auf die Knie. Etwa vierzehn Sekunden lang blieb er so, ohne ein Wort. Niemand hatte vorher Bescheid gewusst. Später schrieb Brandt, dass er nichts geplant hatte: Er traf die Entscheidung in diesem Moment, weil Worte nicht genug waren. Er selbst war 1933 vor den Nazis nach Norwegen geflohen. Nicht seine eigene Schuld brachte er zum Ausdruck, sondern die Schuld seines Landes.\n\nIn Deutschland stellten viele Menschen die Frage: Durfte ein Kanzler das tun? In einer Umfrage des «Spiegel» fanden 41 Prozent die Geste richtig, 48 Prozent fanden sie übertrieben. Die Opposition übte scharfe Kritik an dem Vertrag. Und in Polen kam der Kniefall kaum zur Sprache: Einige Zeitungen zeigten nur ein kleines Foto, auf dem man Brandt fast nicht sah.\n\n1971 bekam Brandt den Friedensnobelpreis, und 1972 trat der Vertrag in Kraft. Was hat bei der Versöhnung die größere Rolle gespielt, das Papier oder die Geste? An den Text des Vertrags erinnert sich heute kaum jemand. An die vierzehn Sekunden erinnern sich sehr viele.",
+      "gloss": {
+        "bundeskanzler": "canciller federal",
+        "kanzler": "canciller",
+        "vertrag": "tratado",
+        "vertrags": "tratado",
+        "krieg": "guerra",
+        "misstrauen": "desconfianza",
+        "denkmal": "monumento",
+        "helden": "héroes",
+        "ghettos": "gueto (barrio donde los nazis encerraron a los judíos)",
+        "schritt": "paso",
+        "knie": "rodillas",
+        "geflohen": "huido",
+        "schuld": "culpa",
+        "umfrage": "encuesta",
+        "geste": "gesto",
+        "übertrieben": "exagerado",
+        "opposition": "oposición",
+        "scharfe": "dura",
+        "kniefall": "el acto de arrodillarse",
+        "friedensnobelpreis": "premio Nobel de la Paz",
+        "versöhnung": "reconciliación",
+        "worte": "palabras",
+        "beiden": "dos",
+        "plötzlich": "de repente",
+        "sekunden": "segundos",
+        "wort": "palabra",
+        "selbst": "(er selbst: él mismo)",
+        "nazis": "nazis",
+        "kaum": "casi no, apenas",
+        "text": "texto",
+        "dialog": "diálogo",
+        "prozent": "por ciento"
+      },
+      "questions": [
+        [
+          "¿Cuándo decidió Brandt arrodillarse, según lo que escribió?",
+          [
+            "en ese mismo momento",
+            "antes de viajar",
+            "después de una encuesta"
+          ],
+          "en ese mismo momento"
+        ],
+        [
+          "¿Por qué no se trataba de una culpa personal?",
+          [
+            "en 1933 había huido de los nazis",
+            "era demasiado joven",
+            "había nacido en Noruega"
+          ],
+          "en 1933 había huido de los nazis"
+        ],
+        [
+          "¿Qué mostró la encuesta?",
+          [
+            "a casi la mitad le pareció exagerado",
+            "casi todos estaban a favor",
+            "nadie conocía el tratado"
+          ],
+          "a casi la mitad le pareció exagerado"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Vertrag trat noch 1970 in Kraft.",
+          "falsch"
+        ],
+        [
+          "Brandt bekam den Friedensnobelpreis ein Jahr nach dem Kniefall.",
+          "richtig"
+        ],
+        [
+          "Brandt hat am Abend mit seiner Frau telefoniert.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá el sustantivo de cada pareja sustantivo + verbo (el que pone el significado: Kritik üben → Kritik)",
+        "targets": [
+          "gang",
+          "bescheid",
+          "entscheidung",
+          "ausdruck",
+          "frage",
+          "kritik",
+          "sprache",
+          "kraft",
+          "rolle"
+        ]
+      }
+    },
+    {
+      "id": "w-33",
+      "week": 33,
+      "n": 32,
+      "level": "B2",
+      "emoji": "🗿",
+      "title": "Trauernde Eltern",
+      "tema": "historia",
+      "grammar": "los participios como adjetivo (der gefallene Sohn, eine kniende Mutter)",
+      "text": "Im August 1914 will Peter Kollwitz unbedingt in den Krieg. Er ist achtzehn und braucht die Erlaubnis seiner Eltern. Der Vater sagt zuerst Nein. Aber die Mutter, die berühmte Künstlerin Käthe Kollwitz, hilft dem Sohn, bis der Vater Ja sagt. Im Oktober stirbt Peter in Belgien.\n\nSchon im Dezember beginnt Kollwitz, an einem Denkmal für den gefallenen Sohn zu arbeiten. Sie plant drei Figuren: einen liegenden Soldaten und seine Eltern. Aber die Arbeit gelingt ihr lange nicht. Am Ende hat sie achtzehn Jahre gebraucht, so viele Jahre, wie Peter gelebt hat.\n\n1932 wird das Werk auf einem Friedhof in Belgien aufgestellt. Der tote Sohn fehlt. Man sieht nur noch einen knienden Vater und, ein Stück daneben, eine kniende Mutter. Er blickt mit geschlossenen Lippen nach unten. Sie hält mit beiden Händen ihren Mantel fest. Es sind die Gesichter von Karl und Käthe Kollwitz. Zwischen den schweigenden Eltern ist ein leerer Platz.\n\nHier gibt es keine kämpfenden Helden und keine triumphierenden Generäle. Einer Zeitung der Nazis gefiel das nicht: Eine deutsche Mutter sieht zum Glück anders aus, schrieb sie.\n\n1942, in einem neuen Krieg, starb auch Käthes Enkel als Soldat. Er hieß Peter, wie der verlorene Sohn. Heute stehen die trauernden Eltern in Vladslo, vor den Gräbern von mehr als 25 000 Soldaten. Eins davon ist das Grab ihres Kindes.",
+      "gloss": {
+        "krieg": "guerra",
+        "erlaubnis": "permiso",
+        "denkmal": "monumento",
+        "gefallenen": "caído (en la guerra)",
+        "figuren": "figuras",
+        "stirbt": "muere",
+        "soldaten": "soldado, soldados",
+        "soldat": "soldado",
+        "gelingt": "(gelingt ihr nicht: no le sale)",
+        "werk": "obra",
+        "friedhof": "cementerio",
+        "aufgestellt": "colocado",
+        "knienden": "arrodillado",
+        "kniende": "arrodillada",
+        "blickt": "mira",
+        "lippen": "labios",
+        "geschlossenen": "cerrados",
+        "schweigenden": "callados, silenciosos",
+        "kämpfenden": "que combaten",
+        "helden": "héroes",
+        "triumphierenden": "triunfantes",
+        "generäle": "generales",
+        "enkel": "nieto",
+        "verlorene": "perdido",
+        "trauernden": "de luto, dolientes",
+        "gräbern": "tumbas",
+        "grab": "tumba",
+        "tote": "muerto",
+        "künstlerin": "artista",
+        "beiden": "ambas",
+        "gesichter": "caras",
+        "nazis": "nazis",
+        "hieß": "se llamaba",
+        "daneben": "al lado",
+        "liegenden": "tendido, acostado"
+      },
+      "questions": [
+        [
+          "¿Qué papel tuvo la madre en 1914?",
+          [
+            "ayudó al hijo a conseguir el sí del padre",
+            "le prohibió ir a la guerra",
+            "no se enteró de nada"
+          ],
+          "ayudó al hijo a conseguir el sí del padre"
+        ],
+        [
+          "¿Qué cambió en la obra durante esos años?",
+          [
+            "desapareció la figura del hijo",
+            "se sumó un general",
+            "pasó de piedra a pintura"
+          ],
+          "desapareció la figura del hijo"
+        ],
+        [
+          "¿De quién son las caras de las figuras?",
+          [
+            "de la artista y su marido",
+            "de dos vecinos belgas",
+            "de los padres de otro soldado"
+          ],
+          "de la artista y su marido"
+        ]
+      ],
+      "vf": [
+        [
+          "Kollwitz hat achtzehn Jahre für das Denkmal gebraucht.",
+          "richtig"
+        ],
+        [
+          "Der Zeitung der Nazis gefiel das Werk sehr.",
+          "falsch"
+        ],
+        [
+          "Peter wollte vor dem Krieg Maler werden.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los participios que van delante de un sustantivo, como adjetivos",
+        "targets": [
+          "gefallenen",
+          "liegenden",
+          "knienden",
+          "kniende",
+          "geschlossenen",
+          "schweigenden",
+          "kämpfenden",
+          "triumphierenden",
+          "verlorene",
+          "trauernden"
+        ]
+      }
+    },
+    {
+      "id": "w-34",
+      "week": 34,
+      "n": 33,
+      "level": "B2",
+      "emoji": "🛵",
+      "title": "Ein Moped für den Millionsten",
+      "tema": "sociología",
+      "grammar": "obwohl, trotzdem, deshalb, folglich, weil y so … dass",
+      "text": "Köln-Deutz, 10. September 1964. Aus einem Zug steigen müde Arbeiter aus Portugal und Spanien. Plötzlich hört Armando Rodrigues de Sá, Zimmermann, 38 Jahre alt, seinen Namen. Obwohl er kaum etwas versteht, geht er nach vorne. Dort warten Fotografen, und jemand gibt ihm Blumen und ein Moped: Er ist der millionste Gastarbeiter! Ein schönes Geschenk, obwohl er gar keinen Führerschein hat.\n\nDie deutsche Wirtschaft wuchs damals so schnell, dass überall Arbeiter fehlten. Deshalb hatte die Regierung seit 1955 Verträge mit Italien, Spanien, der Türkei, Portugal und anderen Ländern geschlossen. Schon das Wort sagt, was man wollte: Ein Gast geht wieder nach Hause. Folglich dachte fast niemand an Sprachkurse, Schulen oder Wohnungen für Familien. Etwa vierzehn Millionen Menschen kamen, bis die Regierung 1973 damit aufhörte. Die meisten gingen zurück, trotzdem blieben rund drei Millionen. Aus Gästen wurden Nachbarn.\n\nUnd der Mann mit dem Moped? Rodrigues arbeitete in mehreren Firmen und schickte den größten Teil seines Lohns nach Portugal, weil seine Familie dort lebte. Anfang der Siebzigerjahre wurde er krank und blieb in seinem Dorf. Er hatte Krebs. Die Behandlung war so teuer, dass die Familie ihr Geld dafür ausgeben musste. Durch seine Arbeit in Deutschland war er versichert, aber das wusste er wahrscheinlich gar nicht. 1979 starb er mit 53 Jahren.\n\nDas Foto von 1964 ist trotzdem berühmt geblieben, und das Moped steht heute im Museum. Die zweite Hälfte der Geschichte kennen nur wenige, weil sie nicht so gut zu dem schönen Bild passt.",
+      "gloss": {
+        "zimmermann": "carpintero (de obra)",
+        "gastarbeiter": "trabajador invitado (extranjero)",
+        "wirtschaft": "economía",
+        "wuchs": "crecía",
+        "regierung": "gobierno",
+        "verträge": "acuerdos (Verträge schließen: firmar acuerdos)",
+        "geschlossen": "firmado",
+        "lohns": "sueldo",
+        "siebzigerjahre": "años setenta",
+        "plötzlich": "de repente",
+        "kaum": "casi no, apenas",
+        "überall": "en todas partes",
+        "krebs": "cáncer",
+        "behandlung": "tratamiento",
+        "versichert": "asegurado",
+        "wahrscheinlich": "probablemente",
+        "hälfte": "mitad",
+        "geschichte": "historia",
+        "rund": "unos, alrededor de",
+        "millionste": "número un millón",
+        "moped": "ciclomotor",
+        "museum": "museo",
+        "ausgeben": "gastar"
+      },
+      "questions": [
+        [
+          "¿Por qué recibe un ciclomotor?",
+          [
+            "porque es el trabajador invitado número un millón",
+            "porque ganó un concurso de trabajo",
+            "porque se lo regala su familia"
+          ],
+          "porque es el trabajador invitado número un millón"
+        ],
+        [
+          "¿Qué consecuencia tuvo pensar en «invitados»?",
+          [
+            "casi no se previeron cursos, escuelas ni viviendas",
+            "todos recibieron la ciudadanía",
+            "nadie quiso ir a Alemania"
+          ],
+          "casi no se previeron cursos, escuelas ni viviendas"
+        ],
+        [
+          "¿En qué se fue la plata de la familia Rodrigues?",
+          [
+            "en el tratamiento de la enfermedad",
+            "en un viaje a Colonia",
+            "en comprar el ciclomotor"
+          ],
+          "en el tratamiento de la enfermedad"
+        ]
+      ],
+      "vf": [
+        [
+          "Alle Gastarbeiter gingen zurück in ihre Länder.",
+          "falsch"
+        ],
+        [
+          "Rodrigues schickte viel Geld nach Portugal.",
+          "richtig"
+        ],
+        [
+          "Rodrigues hat in Deutschland einen Deutschkurs besucht.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los conectores de causa, consecuencia y «a pesar de» (obwohl, trotzdem, deshalb, folglich, weil)",
+        "targets": [
+          "obwohl",
+          "trotzdem",
+          "deshalb",
+          "folglich",
+          "weil"
+        ]
+      }
+    },
+    {
+      "id": "w-35",
+      "week": 35,
+      "n": 34,
+      "level": "B2",
+      "emoji": "⚖️",
+      "title": "Vier Arten von Schuld",
+      "tema": "filosofía",
+      "grammar": "el discurso indirecto con Konjunktiv I (er sei, er habe, es gebe) y II de reemplazo",
+      "text": "Heidelberg, Winter 1945/46. Deutschland ist zerstört, und im Hörsaal sitzen Studenten, die gerade noch Soldaten waren. Vorne steht der Philosoph Karl Jaspers. 1937 hatten ihm die Nazis die Stelle genommen, weil seine Frau Gertrud Jüdin war. Im April 1945 sollten beide in ein Lager gebracht werden. Die Amerikaner kamen zwei Wochen früher.\n\nJetzt spricht Jaspers über ein Thema, das kaum jemand hören will. Viele Deutsche sagen, sie hätten von nichts gewusst. Andere behaupten, das ganze Volk sei kriminell. Jaspers antwortet, beides sei zu einfach. Es gebe nicht nur eine Art von Schuld, sondern vier.\n\nKriminell schuldig sei nur, wer ein Gesetz gebrochen habe; darüber entscheide ein Gericht. Für die politische Schuld müssten alle Bürger zahlen, denn jeder trage Verantwortung für seinen Staat. Die moralische Schuld finde jeder nur in seinem eigenen Gewissen. Die vierte nennt Jaspers metaphysisch: Wer überlebt habe, während andere ermordet worden seien, könne sich nicht unschuldig fühlen. Auch sich selbst meint er damit: Dass wir leben, sei unsere Schuld.\n\nEin Volk als Ganzes, sagt Jaspers, könne man nicht moralisch verurteilen; das gehe nur bei einzelnen Menschen. 1946 wurde daraus ein kleines Buch, «Die Schuldfrage». Es fand wenig Interesse, und manche lasen nur, was ihnen gefiel: Es gebe keine kollektive Schuld. Die schwierigen Fragen an das eigene Gewissen lasen sie nicht so gern. Zwei Jahre später ging Jaspers in die Schweiz.",
+      "gloss": {
+        "schuld": "culpa",
+        "art": "tipo, clase",
+        "zerstört": "destruido",
+        "hörsaal": "aula (de la universidad)",
+        "soldaten": "soldados",
+        "jüdin": "judía",
+        "lager": "campo (de concentración)",
+        "volk": "pueblo",
+        "kriminell": "criminal, penalmente",
+        "schuldig": "culpable",
+        "gesetz": "ley",
+        "gebrochen": "violado, roto",
+        "gericht": "tribunal",
+        "bürger": "ciudadanos",
+        "verantwortung": "responsabilidad",
+        "staat": "Estado",
+        "moralische": "moral",
+        "moralisch": "moralmente",
+        "gewissen": "conciencia",
+        "metaphysisch": "metafísica",
+        "ermordet": "asesinados",
+        "unschuldig": "inocente",
+        "ganzes": "(als Ganzes: en su conjunto)",
+        "verurteilen": "condenar",
+        "schuldfrage": "la cuestión de la culpa",
+        "kollektive": "colectiva",
+        "manche": "algunos",
+        "überlebt": "sobrevivido",
+        "philosoph": "filósofo",
+        "nazis": "nazis",
+        "beide": "los dos",
+        "beides": "las dos cosas",
+        "amerikaner": "estadounidenses",
+        "kaum": "casi no, apenas",
+        "politische": "política",
+        "daraus": "de ahí",
+        "einzelnen": "individuales, tomados de a uno",
+        "gefiel": "gustaba"
+      },
+      "questions": [
+        [
+          "¿Por qué Jaspers había perdido su puesto en 1937?",
+          [
+            "porque su mujer era judía",
+            "porque criticó a sus alumnos",
+            "porque se fue a Suiza"
+          ],
+          "porque su mujer era judía"
+        ],
+        [
+          "¿Quiénes responden por la culpa política?",
+          [
+            "todos los ciudadanos",
+            "solo los jueces",
+            "solo los que rompieron una ley"
+          ],
+          "todos los ciudadanos"
+        ],
+        [
+          "¿Qué leyeron algunos con gusto en el libro?",
+          [
+            "que no hay culpa colectiva",
+            "que todo el pueblo es criminal",
+            "que hay que examinar la propia conciencia"
+          ],
+          "que no hay culpa colectiva"
+        ]
+      ],
+      "vf": [
+        [
+          "Über die kriminelle Schuld entscheidet ein Gericht.",
+          "richtig"
+        ],
+        [
+          "Jaspers sagt, dass er selbst keine Schuld habe.",
+          "falsch"
+        ],
+        [
+          "Einige Studenten haben den Hörsaal verlassen.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos del discurso indirecto (Konjunktiv I, y Konjunktiv II cuando lo reemplaza)",
+        "targets": [
+          "hätten",
+          "sei",
+          "gebe",
+          "habe",
+          "entscheide",
+          "müssten",
+          "trage",
+          "finde",
+          "seien",
+          "könne",
+          "gehe"
+        ]
+      }
+    },
+    {
+      "id": "w-36",
+      "week": 36,
+      "n": 35,
+      "level": "B2",
+      "emoji": "☁️",
+      "title": "Die Wolke fragt nicht nach dem Pass",
+      "tema": "sociología",
+      "grammar": "los atributos de participio extendidos (eine vom Wind getragene Wolke)",
+      "text": "Im Frühling 1986 hat der in Bamberg lehrende Soziologe Ulrich Beck gerade ein Buch fertig geschrieben. Der von ihm gewählte Titel klingt seltsam: «Risikogesellschaft». Dann, am 26. April, explodiert der Reaktor von Tschernobyl. Eine vom Wind getragene Wolke zieht über halb Europa. Der Anfang Mai in Süddeutschland gefallene Regen ist radioaktiv, und viele Eltern fragen sich, ob ihre Kinder noch Milch trinken dürfen.\n\nBeck schreibt noch im Mai ein neues Vorwort. Seine am Schreibtisch entstandene Theorie steht plötzlich jeden Tag in der Zeitung.\n\nFrüher, sagt Beck, hat man vor allem über das Geld gestritten: Wer bekommt wie viel? Jetzt streitet man auch über die Gefahren: Wer muss mit ihnen leben? Das Neue ist: Viele von der Industrie produzierte Gefahren kann man weder sehen noch riechen. Ob ein Salat giftig ist, sagt uns kein Auge, sondern nur ein Experte. Und oft sagt der nächste Experte das Gegenteil.\n\n«Not ist hierarchisch, Smog ist demokratisch», schreibt Beck. Das heißt: Arm sind nicht alle, aber die von Autos und Fabriken verschmutzte Luft atmen auch die Reichen.\n\nStimmt das immer? Die direkt an der Autobahn wohnende Familie atmet schlechtere Luft als der am Waldrand lebende Chef. Auch die Gefahren sind also nicht für alle gleich groß. Trotzdem wird das 1986 erschienene Buch bis heute gelesen. Denn eine Frage bleibt: Wer entscheidet, wie viel Risiko normal ist?",
+      "gloss": {
+        "lehrende": "que enseña (en la universidad)",
+        "soziologe": "sociólogo",
+        "gewählte": "elegido",
+        "titel": "título",
+        "klingt": "suena",
+        "seltsam": "raro",
+        "risikogesellschaft": "sociedad del riesgo",
+        "explodiert": "explota",
+        "reaktor": "reactor (de una central nuclear)",
+        "tschernobyl": "Chernóbil (hoy Ucrania)",
+        "getragene": "llevada",
+        "radioaktiv": "radiactiva",
+        "vorwort": "prólogo",
+        "entstandene": "surgida, nacida",
+        "plötzlich": "de repente",
+        "gefahren": "peligros",
+        "industrie": "industria",
+        "produzierte": "producidos",
+        "riechen": "oler",
+        "giftig": "tóxica",
+        "experte": "experto",
+        "gegenteil": "lo contrario",
+        "not": "miseria, necesidad",
+        "hierarchisch": "jerárquica",
+        "smog": "smog",
+        "demokratisch": "democrático",
+        "atmen": "respiran",
+        "atmet": "respira",
+        "direkt": "justo",
+        "autobahn": "autopista",
+        "waldrand": "borde del bosque",
+        "erschienene": "publicado"
+      },
+      "questions": [
+        [
+          "¿Qué pasó justo después de que Beck terminara el libro?",
+          [
+            "explotó el reactor de Chernóbil",
+            "perdió su puesto en Bamberg",
+            "se mudó al extranjero"
+          ],
+          "explotó el reactor de Chernóbil"
+        ],
+        [
+          "¿Qué tienen de nuevo estos riesgos, según Beck?",
+          [
+            "no se ven ni se huelen: dependemos de expertos",
+            "solo afectan a los pobres",
+            "vienen siempre de otros países"
+          ],
+          "no se ven ni se huelen: dependemos de expertos"
+        ],
+        [
+          "¿Qué duda plantea el final sobre la frase del smog?",
+          [
+            "no todos respiran el mismo aire",
+            "los ricos respiran peor aire",
+            "los autos ya no ensucian el aire"
+          ],
+          "no todos respiran el mismo aire"
+        ]
+      ],
+      "vf": [
+        [
+          "Beck schrieb nach Tschernobyl ein neues Vorwort.",
+          "richtig"
+        ],
+        [
+          "Beck meint, dass man die neuen Gefahren leicht sehen kann.",
+          "falsch"
+        ],
+        [
+          "Beck hat selbst in der Nähe einer Autobahn gewohnt.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los participios que van justo delante de su sustantivo (die … wohnende Familie)",
+        "targets": [
+          "lehrende",
+          "gewählte",
+          "getragene",
+          "gefallene",
+          "entstandene",
+          "produzierte",
+          "verschmutzte",
+          "wohnende",
+          "lebende",
+          "erschienene"
+        ]
+      }
+    },
+    {
+      "id": "w-37",
+      "week": 37,
+      "n": 36,
+      "level": "B2",
+      "emoji": "🕵️",
+      "title": "Der Junge ohne Geschichte",
+      "tema": "historia",
+      "grammar": "los modales que suponen (muss, dürfte, könnte, kann nicht) y los que cuentan lo que dicen otros (soll, will)",
+      "text": "Am 26. Mai 1828 steht in Nürnberg ein fremder Junge auf der Straße. Er ist etwa sechzehn, spricht nur wenige Worte und hat einen Brief in der Hand. Bei der Polizei schreibt er einen Namen auf: Kaspar Hauser.\n\nBald redet halb Europa über ihn. Kaspar will sein ganzes Leben allein in einem dunklen Raum verbracht haben, nur mit Wasser und Brot. Neugierige kommen, um ihn zu sehen, und ein Gerücht macht ihn berühmt: Er soll der Prinz von Baden sein. Gleich nach der Geburt soll man ihn gegen ein sterbendes Kind getauscht haben.\n\n1829 findet man ihn mit einer Wunde am Kopf. Ein maskierter Mann soll ihn verletzt haben. Im Dezember 1833 kommt er in Ansbach mit einer Stichwunde nach Hause. Ein Unbekannter mit Bart soll es gewesen sein. Drei Tage später ist Kaspar tot. Der König bietet viel Geld für den Täter, aber niemand wird gefunden.\n\nWar es Mord? Es könnte ein politisches Verbrechen gewesen sein, meinten seine Freunde. Heute sehen es viele Forscher anders: Kaspar dürfte sich selbst verletzt haben, weil sich immer weniger Leute für ihn interessierten. Vielleicht wollte er gar nicht sterben.\n\n2024 haben Wissenschaftler in Innsbruck Haare von ihm untersucht. Das Ergebnis: Er kann nicht der Prinz von Baden gewesen sein. Woher er wirklich kam, bleibt ein Geheimnis. Sicher ist nur eins: Die Leute müssen dieses Rätsel geliebt haben. Ein armer Junge war ihnen nicht genug. Sie wollten einen Prinzen.",
+      "gloss": {
+        "fremder": "desconocido",
+        "worte": "palabras",
+        "polizei": "policía",
+        "verbracht": "pasado (tiempo)",
+        "neugierige": "curiosos",
+        "prinz": "príncipe",
+        "prinzen": "príncipe",
+        "sterbendes": "moribundo",
+        "geburt": "nacimiento",
+        "getauscht": "cambiado, intercambiado",
+        "wunde": "herida",
+        "maskierter": "enmascarado",
+        "verletzt": "herido",
+        "stichwunde": "herida de arma blanca",
+        "unbekannter": "desconocido",
+        "bart": "barba",
+        "tot": "muerto",
+        "könig": "rey",
+        "bietet": "ofrece",
+        "mord": "asesinato",
+        "verbrechen": "crimen",
+        "forscher": "investigadores",
+        "wissenschaftler": "científicos",
+        "untersucht": "analizado",
+        "ergebnis": "resultado",
+        "politisches": "político",
+        "haare": "pelos, cabellos"
+      },
+      "questions": [
+        [
+          "¿Qué contaba Kaspar de su vida?",
+          [
+            "que la había pasado encerrado en un cuarto oscuro",
+            "que era hijo de un rey",
+            "que venía de Innsbruck"
+          ],
+          "que la había pasado encerrado en un cuarto oscuro"
+        ],
+        [
+          "¿Qué creen hoy muchos investigadores sobre la herida de 1833?",
+          [
+            "que se la hizo él mismo",
+            "que fue un soldado de Baden",
+            "que nunca existió"
+          ],
+          "que se la hizo él mismo"
+        ],
+        [
+          "¿Qué mostró el análisis de 2024?",
+          [
+            "que no era el príncipe de Baden",
+            "quién fue el asesino",
+            "en qué pueblo nació"
+          ],
+          "que no era el príncipe de Baden"
+        ]
+      ],
+      "vf": [
+        [
+          "Man hat den Täter von 1833 gefunden.",
+          "falsch"
+        ],
+        [
+          "Kaspar starb drei Tage nach der Stichwunde.",
+          "richtig"
+        ],
+        [
+          "Kaspar konnte gut zeichnen.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los modales de rumor o suposición (no wollte / wollten: esos quieren algo de verdad)",
+        "targets": [
+          "will",
+          "soll",
+          "könnte",
+          "dürfte",
+          "kann",
+          "müssen"
+        ]
+      }
+    },
+    {
+      "id": "w-38",
+      "week": 38,
+      "n": 37,
+      "level": "B2",
+      "emoji": "❄️",
+      "title": "Die Lösung im Schnee",
+      "tema": "historia",
+      "grammar": "el estilo nominal (nach der Flucht, die Lösung des Problems, trotz ihrer Leistung)",
+      "text": "Im Juli 1938 verließ die Physikerin Lise Meitner heimlich Berlin. Mehr als dreißig Jahre hatte sie dort gelebt, und lange hatte sie mit dem Chemiker Otto Hahn geforscht. Aber sie kam aus einer jüdischen Familie, und seit dem Anschluss Österreichs schützte ihr österreichischer Pass sie nicht mehr. Nach der Flucht über Holland lebte sie in Stockholm, fast ohne Geld und ohne ein gutes Labor.\n\nDie Verbindung zu Hahn blieb, per Post. Kurz vor Weihnachten kam ein Brief von ihm: Bei einer Untersuchung von Uran war Barium entstanden, ein viel leichteres Element. Für dieses Ergebnis hatte er keine Erklärung.\n\nMeitner war gerade mit ihrem Neffen, dem Physiker Otto Frisch, in dem Dorf Kungälv. Während eines Spaziergangs im Schnee fanden die beiden die Lösung des Problems. Der Kern des Urans hatte sich geteilt, wie ein großer Tropfen Wasser. Auf einem Stück Papier machte Meitner die Berechnung der Energie: Sie war riesig. Im Februar 1939 folgte die Veröffentlichung in der Zeitschrift «Nature». Frisch gab dem Prozess auch einen englischen Namen: «fission», auf Deutsch Kernspaltung.\n\nUnd dann? Den Chemie-Nobelpreis für das Jahr 1944 bekam Otto Hahn allein. Trotz ihrer Leistung bekam Meitner ihn nie, obwohl man sie fast fünfzig Mal vorschlug. Die Einladung zum Bau der Atombombe lehnte sie 1943 ab. Nach der Zerstörung von Hiroshima nannten Journalisten sie trotzdem «Mutter der Atombombe». Das war das Letzte, was sie sein wollte.",
+      "gloss": {
+        "verließ": "dejó, abandonó",
+        "physikerin": "física (científica)",
+        "heimlich": "en secreto",
+        "chemiker": "químico",
+        "jüdischen": "judía",
+        "anschluss": "anexión (de Austria, 1938)",
+        "schützte": "protegía",
+        "flucht": "huida",
+        "uran": "uranio",
+        "urans": "uranio",
+        "barium": "bario",
+        "entstanden": "surgido",
+        "element": "elemento",
+        "neffen": "sobrino",
+        "physiker": "físico",
+        "kern": "núcleo",
+        "geteilt": "dividido",
+        "tropfen": "gota",
+        "berechnung": "cálculo",
+        "riesig": "enorme",
+        "veröffentlichung": "publicación",
+        "fission": "fisión (en inglés)",
+        "kernspaltung": "fisión nuclear",
+        "chemie-nobelpreis": "premio Nobel de Química",
+        "leistung": "logro",
+        "atombombe": "bomba atómica",
+        "lehnte": "(lehnte … ab: rechazó)",
+        "zerstörung": "destrucción",
+        "verbindung": "contacto",
+        "weihnachten": "Navidad",
+        "österreichischer": "austríaco",
+        "leichteres": "más liviano",
+        "beiden": "dos",
+        "prozess": "proceso",
+        "nannten": "llamaron",
+        "journalisten": "periodistas",
+        "vorschlug": "propuso",
+        "geforscht": "investigado",
+        "erklärung": "explicación"
+      },
+      "questions": [
+        [
+          "¿Por qué Meitner tuvo que irse de Berlín?",
+          [
+            "venía de una familia judía",
+            "la llamaron de Hiroshima",
+            "se peleó con Hahn"
+          ],
+          "venía de una familia judía"
+        ],
+        [
+          "¿Con qué comparan el núcleo de uranio?",
+          [
+            "con una gota de agua",
+            "con una bola de nieve",
+            "con un trozo de papel"
+          ],
+          "con una gota de agua"
+        ],
+        [
+          "¿Qué hizo Meitner en 1943?",
+          [
+            "rechazó trabajar en la bomba atómica",
+            "recibió el Nobel de Química",
+            "volvió a Berlín"
+          ],
+          "rechazó trabajar en la bomba atómica"
+        ]
+      ],
+      "vf": [
+        [
+          "Meitner und Hahn bekamen den Nobelpreis zusammen.",
+          "falsch"
+        ],
+        [
+          "Der Name «fission» kommt von Otto Frisch.",
+          "richtig"
+        ],
+        [
+          "Hahn hat Meitner nach dem Krieg in Stockholm besucht.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los sustantivos en -ung: cada uno esconde un verbo (die Lösung ← lösen)",
+        "targets": [
+          "verbindung",
+          "untersuchung",
+          "erklärung",
+          "lösung",
+          "berechnung",
+          "veröffentlichung",
+          "kernspaltung",
+          "leistung",
+          "einladung",
+          "zerstörung"
+        ]
+      }
+    },
+    {
+      "id": "w-39",
+      "week": 39,
+      "n": 38,
+      "level": "B2",
+      "emoji": "🏛️",
+      "title": "Einsamkeit und Freiheit",
+      "tema": "filosofía",
+      "grammar": "la formación de palabras (-heit, -keit, -schaft, -bar, -los)",
+      "text": "1806 verliert Preußen gegen Napoleon, den Kaiser der Franzosen. Er schließt auch die Universität in Halle. Das Land ist besiegt, arm und fast hoffnungslos. Was macht ein Staat in dieser Lage? Preußen beginnt etwas, das kaum machbar scheint: Es gründet eine neue Universität, in Berlin.\n\nDie Verantwortung bekommt 1809 Wilhelm von Humboldt. Er ist kein Professor. Als Kind ging er nie in eine öffentliche Schule, und sein Studium hat er ohne Abschluss beendet. Er ist Diplomat und liebt alte Sprachen. Nach nur sechzehn Monaten gibt er das Amt wieder ab, aber in dieser kurzen Zeit verändert er die Idee der Universität.\n\nIn einem kurzen Text erklärt er, was dort herrschen soll: «Einsamkeit und Freiheit». Einsamkeit, weil niemand für einen anderen denken kann. Freiheit, weil der Staat sich möglichst wenig einmischen soll. Für Humboldt ist die Wissenschaft kein fertiges Paket, sondern ein Problem, das nie ganz lösbar ist. Deshalb ist der Professor nicht für die Studenten da: Beide sind für die Wissenschaft da.\n\nIm Oktober 1810 fängt der Unterricht an, mit nur 256 Studenten. Aber die Freiheit war nicht für alle erreichbar: Frauen durften in Preußen erst fast hundert Jahre später offiziell studieren.\n\nUnd heute? Die Hörsäle sind voll, und jedes Semester bringt neue Prüfungen. Kritiker sagen, dass von Humboldts Freiheit wenig übrig ist. Die Einsamkeit aber kennt jeder, der schon einmal nachts allein vor einer leeren Seite gesessen hat.",
+      "gloss": {
+        "preußen": "Prusia (un Estado alemán, con capital en Berlín)",
+        "verliert": "pierde",
+        "franzosen": "franceses",
+        "kaiser": "emperador",
+        "schließt": "cierra",
+        "besiegt": "derrotado",
+        "staat": "Estado",
+        "lage": "situación",
+        "verantwortung": "responsabilidad",
+        "öffentliche": "pública",
+        "beendet": "terminado",
+        "diplomat": "diplomático",
+        "amt": "cargo",
+        "verändert": "cambia",
+        "herrschen": "reinar",
+        "einsamkeit": "soledad",
+        "einmischen": "meterse, entrometerse",
+        "möglichst": "lo más … posible (möglichst wenig: lo menos posible)",
+        "lösbar": "que se puede resolver",
+        "beide": "ambos",
+        "offiziell": "oficialmente",
+        "semester": "semestre",
+        "kritiker": "críticos",
+        "übrig": "de sobra (übrig sein: quedar)",
+        "scheint": "parece",
+        "fertiges": "terminado, listo",
+        "hoffnungslos": "sin esperanza"
+      },
+      "questions": [
+        [
+          "¿En qué situación funda Prusia la nueva universidad?",
+          [
+            "después de perder una guerra",
+            "después de una gran victoria",
+            "cuando el país era muy rico"
+          ],
+          "después de perder una guerra"
+        ],
+        [
+          "¿Qué tiene de curioso Humboldt para ese cargo?",
+          [
+            "no había terminado sus estudios",
+            "no sabía idiomas",
+            "había sido profesor en Halle"
+          ],
+          "no había terminado sus estudios"
+        ],
+        [
+          "¿Qué es la ciencia para Humboldt?",
+          [
+            "un problema que nunca se resuelve del todo",
+            "un paquete de conocimientos listos",
+            "un servicio al Estado"
+          ],
+          "un problema que nunca se resuelve del todo"
+        ]
+      ],
+      "vf": [
+        [
+          "Humboldt hatte das Amt viele Jahre lang.",
+          "falsch"
+        ],
+        [
+          "Am Anfang gab es in Berlin nur 256 Studenten.",
+          "richtig"
+        ],
+        [
+          "Humboldts Bruder hat in Berlin Vorlesungen gehalten.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras formadas con -heit, -keit, -schaft, -bar y -los",
+        "targets": [
+          "hoffnungslos",
+          "machbar",
+          "einsamkeit",
+          "freiheit",
+          "wissenschaft",
+          "lösbar",
+          "erreichbar"
+        ]
+      }
+    },
+    {
+      "id": "w-40",
+      "week": 40,
+      "n": 39,
+      "level": "B2",
+      "emoji": "⚖️",
+      "title": "Unantastbar",
+      "tema": "política",
+      "grammar": "las alternativas a la pasiva: sich lassen, -bar, sein + zu, haben + zu y man",
+      "text": "«Die Würde des Menschen ist unantastbar.» Mit diesem Satz beginnt die deutsche Verfassung, das Grundgesetz vom 23. Mai 1949. Er ist kurz, und er ist seltsam. Vier Jahre nach dem Ende der Diktatur wusste jeder, wie leicht sich die Würde von Menschen verletzen lässt. Warum schrieb man also «unantastbar»?\n\nDer Satz beschreibt nicht, was ist. Er sagt, was zu achten ist: Der Staat hat die Würde aller Menschen zu schützen. Und die Autoren, unter ihnen nur vier Frauen, gingen noch weiter. Fast alles in der Verfassung ist änderbar, wenn zwei Drittel des Parlaments zustimmen. Die Grundsätze des ersten Artikels sind es nicht: Sie lassen sich auch mit hundert Prozent der Stimmen nicht abschaffen.\n\nWas bedeutet das in der Praxis? Nach dem 11. September 2001 wollte man besser vorbereitet sein. Ein Gesetz von 2005 gab der Armee das Recht, ein entführtes Flugzeug abzuschießen, wenn es als Waffe benutzt wird. Die Rechnung sah einfach aus: wenige Passagiere gegen viele Menschen am Boden. Doch 2006 erklärte das Verfassungsgericht dieses Gesetz für ungültig. Ein Staat, der unschuldige Passagiere tötet, um andere zu retten, behandelt sie wie Dinge. Menschenleben sind nicht verrechenbar.\n\nÜberzeugt das? 2015 brachte der Autor Ferdinand von Schirach den Fall ins Theater. In seinem Stück «Terror» schießt ein Pilot eine Maschine mit 164 Passagieren ab, um ein volles Stadion zu retten, und das Publikum hat zu entscheiden: schuldig oder nicht? An den meisten Abenden wurde der Pilot freigesprochen. Als das Fernsehen 2016 den Film zeigte, stimmten sogar 86,9 Prozent für «nicht schuldig».\n\nIst das Gericht also weltfremd? Man kann es auch anders sehen. Ein Grundrecht braucht man gerade dann, wenn es die Mehrheit stört. Was man selbst als Pilot tun würde, lässt sich zu Hause auf dem Sofa kaum beantworten. Eine andere Frage ist leichter lösbar: Soll es ein Gesetz geben, in dem schon vorher steht, wen der Staat opfern darf? «Unantastbar» heißt hier nur: Diese Tür bleibt zu.",
+      "gloss": {
+        "würde": "dignidad (en «tun würde»: haría)",
+        "unantastbar": "intangible, inviolable",
+        "verfassung": "constitución",
+        "grundgesetz": "Ley Fundamental (la constitución alemana)",
+        "verletzen": "vulnerar",
+        "achten": "respetar",
+        "änderbar": "modificable",
+        "drittel": "tercios",
+        "grundsätze": "principios",
+        "abschaffen": "abolir",
+        "entführtes": "secuestrado",
+        "abzuschießen": "derribar (a tiros)",
+        "waffe": "arma",
+        "verfassungsgericht": "Tribunal Constitucional",
+        "ungültig": "nula, sin validez",
+        "unschuldige": "inocentes",
+        "tötet": "mata",
+        "retten": "salvar",
+        "verrechenbar": "que se puede compensar (una con otra)",
+        "schießt": "(schießt … ab:) derriba",
+        "schuldig": "culpable",
+        "freigesprochen": "absuelto",
+        "weltfremd": "alejado de la realidad",
+        "grundrecht": "derecho fundamental",
+        "lösbar": "que se puede resolver",
+        "opfern": "sacrificar",
+        "stück": "obra (de teatro)",
+        "satz": "frase",
+        "seltsam": "raro",
+        "diktatur": "dictadura",
+        "staat": "Estado",
+        "bedeutet": "significa",
+        "behandelt": "trata",
+        "publikum": "público",
+        "gericht": "tribunal",
+        "stört": "molesta",
+        "vorbereitet": "preparado",
+        "dinge": "cosas",
+        "theater": "teatro",
+        "pilot": "piloto",
+        "parlaments": "parlamento"
+      },
+      "questions": [
+        [
+          "¿Por qué al texto le parece rara la primera frase de la constitución?",
+          [
+            "porque en 1949 todos sabían qué fácil es vulnerar la dignidad",
+            "porque es demasiado larga y solemne para abrir una ley",
+            "porque en 1949 nadie sabía qué significaba la palabra"
+          ],
+          "porque en 1949 todos sabían qué fácil es vulnerar la dignidad"
+        ],
+        [
+          "¿Qué permitía la ley de 2005?",
+          [
+            "derribar un avión secuestrado que se usa como arma",
+            "juzgar a un piloto en un teatro",
+            "cambiar el primer artículo de la constitución"
+          ],
+          "derribar un avión secuestrado que se usa como arma"
+        ],
+        [
+          "¿Cómo defiende el autor al tribunal al final?",
+          [
+            "la ley no puede fijar de antemano a quién sacrificar",
+            "la mayoría del público casi siempre tiene razón",
+            "un piloto entrenado sabe decidir mejor que un juez"
+          ],
+          "la ley no puede fijar de antemano a quién sacrificar"
+        ]
+      ],
+      "vf": [
+        [
+          "2006 erklärte das Verfassungsgericht das Gesetz von 2005 für ungültig.",
+          "richtig"
+        ],
+        [
+          "Mit zwei Dritteln der Stimmen lassen sich auch die Grundsätze des ersten Artikels abschaffen.",
+          "falsch"
+        ],
+        [
+          "Ferdinand von Schirach war früher selbst Pilot.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los adjetivos en -bar y las formas de lassen (se puede / no se puede)",
+        "targets": [
+          "unantastbar",
+          "änderbar",
+          "verrechenbar",
+          "lösbar",
+          "lässt",
+          "lassen"
+        ]
+      }
+    },
+    {
+      "id": "w-41",
+      "week": 41,
+      "n": 40,
+      "level": "B2",
+      "emoji": "🦴",
+      "title": "Der Bruch unter der Haut",
+      "tema": "sociología",
+      "grammar": "las preposiciones con genitivo del registro escrito (aufgrund, infolge, angesichts…) y zufolge con dativo",
+      "text": "Am 3. Oktober 1990 wurde Deutschland wieder ein Land. Auf dem Papier war alles innerhalb eines Jahres erledigt: Im November 1989 fiel die Mauer, im Herbst danach gab es die DDR nicht mehr. Angesichts dieses Tempos sprechen viele bis heute von einem Wunder. Der Soziologe Steffen Mau, 1968 in Rostock geboren, spricht lieber von Knochen.\n\nIn seinem Buch «Lütten Klein» (2019) kehrt er in die Plattenbausiedlung zurück, in der er aufgewachsen ist. Er beschreibt den Osten als eine Gesellschaft mit Frakturen. Ein gebrochener Knochen kann heilen. Aber manchmal wächst er schief zusammen, und man bewegt sich ein Leben lang anders, obwohl außen nichts zu sehen ist.\n\nWoher kommen diese Brüche? 1990 übernahm eine Behörde, die Treuhand, etwa 8500 Betriebe der DDR mit mehr als vier Millionen Beschäftigten, um sie zu verkaufen. Ende 1994 gab es in den privatisierten Firmen noch rund 1,5 Millionen Arbeitsplätze. Infolge dieses Umbaus verloren viele nicht nur ihr Einkommen, sondern auch ihren Platz. Außerdem kamen die neuen Chefs oft aus dem Westen. Aufgrund dieser Erfahrung, so Mau, fanden sich die Ostdeutschen über Nacht auf den unteren Stufen der neuen Gesellschaft wieder, und das kurz nachdem sie selbst eine Regierung gestürzt hatten.\n\nEs wäre bequem, alles der Treuhand vorzuwerfen. Mau tut das nicht. Seiner Analyse zufolge haben die Frakturen zwei Ursachen: die DDR, in der der Aufstieg am Ende schwer geworden war, und die Art der Vereinigung. Auch hinsichtlich der Erfolge ist er genau: Materiell geht es den meisten besser als früher.\n\nUnd wie sehen es die Leute selbst? In einer Umfrage, die Mau zitiert, sieht sich mehr als ein Drittel der Ostdeutschen als Bürger zweiter Klasse. In einer anderen nennen rund zwei Drittel die Einheit einen Erfolg. Die einen zeigen auf Löhne, Renten, neue Straßen und freie Wahlen. Mittels einer Tabelle lässt sich das gut beweisen. Die anderen wollen statt einer Rechnung eine Geschichte hören: Wer durfte entscheiden, und wessen Leben zählte plötzlich nichts mehr? Vielleicht haben beide recht. Ein Knochen heilt nicht schneller, weil man dem Patienten erklärt, dass die Operation ein Erfolg war. Aber ohne Operation heilt mancher Knochen gar nicht.",
+      "gloss": {
+        "wunder": "milagro",
+        "knochen": "huesos, hueso",
+        "plattenbausiedlung": "barrio de monoblocks",
+        "frakturen": "fracturas",
+        "heilen": "sanar",
+        "wächst": "(wächst … zusammen:) suelda",
+        "schief": "torcido",
+        "brüche": "quiebres, fracturas",
+        "übernahm": "se hizo cargo de",
+        "behörde": "organismo público",
+        "betriebe": "empresas",
+        "umbaus": "reconversión",
+        "stufen": "escalones",
+        "gestürzt": "derrocado",
+        "vorzuwerfen": "reprochar",
+        "aufstieg": "ascenso social",
+        "vereinigung": "unificación",
+        "einheit": "unidad",
+        "zählte": "valía",
+        "drittel": "tercio",
+        "renten": "jubilaciones",
+        "mauer": "muro",
+        "tempos": "ritmo, velocidad",
+        "soziologe": "sociólogo",
+        "osten": "Este",
+        "westen": "Oeste",
+        "einkommen": "ingresos",
+        "ostdeutschen": "alemanes del Este",
+        "art": "manera",
+        "umfrage": "encuesta",
+        "bürger": "ciudadanos",
+        "klasse": "clase (zweiter Klasse: de segunda)",
+        "tabelle": "tabla, planilla",
+        "plötzlich": "de golpe",
+        "kehrt": "(kehrt … zurück:) vuelve",
+        "außen": "por fuera",
+        "beschäftigten": "empleados",
+        "löhne": "sueldos",
+        "beweisen": "demostrar",
+        "beide": "los dos",
+        "privatisierten": "privatizadas",
+        "außerdem": "además",
+        "ursachen": "causas",
+        "patienten": "paciente",
+        "wahlen": "elecciones"
+      },
+      "questions": [
+        [
+          "¿Para qué sirve la imagen del hueso roto?",
+          [
+            "para mostrar que algo puede sanar mal sin que se note",
+            "para contar un accidente que tuvo Mau de chico",
+            "para decir que el Este ya está sano del todo"
+          ],
+          "para mostrar que algo puede sanar mal sin que se note"
+        ],
+        [
+          "¿De dónde salen las fracturas, según Mau?",
+          [
+            "de la RDA y de la manera de unificar el país",
+            "solo del trabajo de la Treuhand después de 1990",
+            "solo de los últimos años de la RDA"
+          ],
+          "de la RDA y de la manera de unificar el país"
+        ],
+        [
+          "¿Qué sugiere el último párrafo?",
+          [
+            "que los logros y las quejas pueden ser ciertos a la vez",
+            "que los números prueban que las quejas no tienen razón",
+            "que la mayoría del Este preferiría volver a la RDA"
+          ],
+          "que los logros y las quejas pueden ser ciertos a la vez"
+        ]
+      ],
+      "vf": [
+        [
+          "Steffen Mau ist in Lütten Klein aufgewachsen.",
+          "richtig"
+        ],
+        [
+          "Für Mau ist allein die Treuhand an den Frakturen schuld.",
+          "falsch"
+        ],
+        [
+          "Maus Eltern verloren nach 1990 ihre Arbeit.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las preposiciones del registro escrito (las de genitivo, como aufgrund, y zufolge, que va detrás y con dativo)",
+        "targets": [
+          "innerhalb",
+          "angesichts",
+          "infolge",
+          "aufgrund",
+          "zufolge",
+          "hinsichtlich",
+          "mittels",
+          "statt"
+        ]
+      }
+    },
+    {
+      "id": "w-42",
+      "week": 42,
+      "n": 41,
+      "level": "B2",
+      "emoji": "🪧",
+      "title": "Eine Straße wechselt den Namen",
+      "tema": "historia",
+      "grammar": "los conectores para debatir: einerseits … andererseits, hingegen, während, wohingegen, allerdings, dennoch, zudem",
+      "text": "Am 23. August 2025 wird in Berlin gefeiert: Mehrere Hundert Menschen stehen auf einem Platz und warten auf ein Straßenschild. Über dreihundert Jahre lang hieß die Straße Mohrenstraße. «Mohr» ist ein altes Wort für schwarze Menschen, und viele empfinden es heute als Beleidigung. Jetzt trägt die Straße den Namen eines Philosophen: Anton Wilhelm Amo.\n\nWer war das? Amo wurde um 1700 im heutigen Ghana geboren und kam als Kind an den Hof eines deutschen Herzogs, vermutlich nicht freiwillig. Er studierte in Halle, schrieb 1729 über die Rechte schwarzer Menschen in Europa und unterrichtete später an drei Universitäten. Der Text von 1729 ist allerdings verloren. 1747 kehrte Amo nach Afrika zurück.\n\nUm das Schild wurde jahrelang gestritten. Ein Name im Stadtplan, sagen die Befürworter, ist nicht neutral, er ist eine Ehrung. Um 1700 mussten junge Afrikaner in Berlin als Diener und Musiker am Hof arbeiten. An sie soll man erinnern, aber mit dem Namen eines Menschen und nicht mit seiner Hautfarbe.\n\nDie Gegner hingegen warnen davor, die Geschichte einfach aufzuräumen. Der Historiker Götz Aly ging vor Gericht; der alte Name, so sein Argument, sei nie böse gemeint gewesen. Das Gericht wies die Klage 2023 ab, aber aus rechtlichen Gründen: Über Straßennamen entscheidet der Bezirk, solange er nicht willkürlich handelt. Ob das Wort rassistisch ist, hatte das Gericht nicht zu entscheiden. Außerdem ärgerten sich Anwohner über den Weg zum neuen Namen: Man hatte sie informiert, aber nicht gefragt.\n\nEinerseits verschwindet mit dem alten Schild ein Stück Vergangenheit, über das man sprechen konnte. Andererseits macht ein neuer Name Fragen möglich, die vorher kaum jemand stellte. Den Philosophen Amo kannten lange nur Spezialisten, während heute jeder Taxifahrer seinen Namen eintippt. Dennoch wäre es naiv zu glauben, dass ein Schild allein genügt. Ein Name erklärt nichts, wohingegen eine gute Tafel daneben viel erklären kann.\n\nZudem gibt es ein Detail, das beiden Seiten gefallen dürfte. Das alte Schild blieb noch sechs Monate hängen, rot durchgestrichen, aber lesbar. Vielleicht war das die ehrlichste Lösung: Man sah, dass die Stadt ihre Meinung geändert hatte.",
+      "gloss": {
+        "straßenschild": "cartel de la calle",
+        "mohrenstraße": "calle de los moros (los negros)",
+        "mohr": "moro, negro (hoy ofensivo)",
+        "empfinden": "sienten",
+        "beleidigung": "insulto",
+        "hof": "corte",
+        "herzogs": "duque",
+        "freiwillig": "por propia voluntad",
+        "gestritten": "discutido",
+        "ehrung": "homenaje",
+        "diener": "sirvientes",
+        "hautfarbe": "color de piel",
+        "aufzuräumen": "ordenar, limpiar",
+        "klage": "demanda",
+        "gericht": "tribunal",
+        "wies": "(wies … ab:) rechazó",
+        "gemeint": "(böse gemeint:) dicho con mala intención",
+        "rechtlichen": "legales",
+        "rassistisch": "racista",
+        "anwohner": "vecinos de la calle",
+        "vergangenheit": "pasado",
+        "eintippt": "teclea",
+        "naiv": "ingenuo",
+        "genügt": "alcanza",
+        "tafel": "placa (con una explicación)",
+        "durchgestrichen": "tachado",
+        "philosophen": "filósofo",
+        "historiker": "historiador",
+        "spezialisten": "especialistas",
+        "böse": "mal",
+        "stück": "pedazo",
+        "beiden": "ambos",
+        "hieß": "se llamaba",
+        "detail": "detalle",
+        "unterrichtete": "dio clases",
+        "jahrelang": "durante años",
+        "daneben": "al lado",
+        "willkürlich": "de manera arbitraria",
+        "bezirk": "distrito (de la ciudad)",
+        "handelt": "actúa"
+      },
+      "questions": [
+        [
+          "¿Qué argumento dan los que quieren cambiar el nombre?",
+          [
+            "que un nombre en el mapa es un homenaje",
+            "que el nombre viejo confundía a los taxistas",
+            "que Amo vivió varios años en esa calle"
+          ],
+          "que un nombre en el mapa es un homenaje"
+        ],
+        [
+          "¿Por qué el tribunal rechazó la demanda?",
+          [
+            "porque el nombre de una calle lo decide el distrito",
+            "porque decidió que la palabra vieja es racista",
+            "porque Aly no vivía cerca de la calle"
+          ],
+          "porque el nombre de una calle lo decide el distrito"
+        ],
+        [
+          "¿Por qué al autor le gusta el cartel tachado?",
+          [
+            "porque dejaba ver que la ciudad había cambiado de opinión",
+            "porque era más barato que poner una placa nueva",
+            "porque el nombre viejo ya no se podía leer"
+          ],
+          "porque dejaba ver que la ciudad había cambiado de opinión"
+        ]
+      ],
+      "vf": [
+        [
+          "Der Text, den Amo 1729 schrieb, ist verloren.",
+          "richtig"
+        ],
+        [
+          "Die Anwohner durften über den neuen Namen abstimmen.",
+          "falsch"
+        ],
+        [
+          "Götz Aly wohnt noch heute in dieser Straße.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los conectores que contraponen, matizan o suman (einerseits, andererseits, hingegen, während, wohingegen, allerdings, dennoch, außerdem, zudem)",
+        "targets": [
+          "allerdings",
+          "hingegen",
+          "außerdem",
+          "einerseits",
+          "andererseits",
+          "während",
+          "dennoch",
+          "wohingegen",
+          "zudem"
+        ]
+      }
+    },
+    {
+      "id": "w-43",
+      "week": 43,
+      "n": 42,
+      "level": "C1",
+      "emoji": "✂️",
+      "title": "Als hätte er es selbst geschrieben",
+      "tema": "filosofía",
+      "grammar": "als ob y als + Konjunktiv II, hätte + doble infinitivo, es sei denn y zu …, als dass",
+      "text": "Zwischen 1932 und 1934 besuchte Hitler mehrmals ein Haus in Weimar. Dort empfing ihn eine alte Frau, als wäre er ein Freund der Familie: Elisabeth Förster-Nietzsche, die Schwester des Philosophen. Nietzsche selbst war seit 1900 tot, und seit seinem Zusammenbruch 1889 konnte er sich nicht mehr wehren.\n\nDie Schwester besaß sein Archiv, und sie hatte einen Plan. Aus seinen Notizen ließ sie ein Buch machen, «Der Wille zur Macht». Es erschien 1901 und fünf Jahre später noch einmal, viel dicker, und es wurde verkauft, als hätte Nietzsche sein Hauptwerk noch selbst beendet. Auch Briefe fälschte sie: Man sollte sehen, wie sehr der Bruder sie bewunderte.\n\nDabei hätte gerade sie wissen müssen, was ihr Bruder von Antisemiten hielt. Ihr Mann, Bernhard Förster, war ein bekannter Antisemit; mit ihm hatte sie in Paraguay eine «deutsche» Kolonie gegründet, Nueva Germania. Nietzsche kam 1885 nicht einmal zur Hochzeit. Ein Jahr später schlug er in «Jenseits von Gut und Böse» vor, «die antisemitischen Schreihälse des Landes zu verweisen».\n\nDamit scheint der Fall klar: ein freier Geist, eine böse Schwester, eine Fälschung. Diese Version ist beliebt, denn sie ist bequem. Sie klingt so, als ob Nietzsche ohne Elisabeth ein harmloser Autor wäre. So einfach ist es nicht, es sei denn, man liest nur die Hälfte. Das Lob der Sklaverei, der Spott über das Mitleid, die harten Worte über die Schwachen: Das alles steht in Büchern, die er selbst veröffentlicht hat. Darauf hat der italienische Philosoph Domenico Losurdo hingewiesen.\n\nWas hätte man also tun sollen? Die Nazis hätten ihn nicht so leicht benutzen können, wenn man genauer gelesen hätte, denn über den Nationalismus und jede «Herde» spottete er. Umgekehrt hätten seine Verteidiger die dunklen Seiten nicht verschweigen dürfen.\n\nHeute gibt es die Ausgabe der Italiener Colli und Montinari. Sie druckt die Notizen so, wie sie im Heft stehen, und nicht als Buch, das es nie gab. Ein Freispruch ist das nicht. Nietzsche ist zu widersprüchlich, als dass ihn ein politisches Lager für sich allein haben könnte. Vielleicht hilft eine einfache Regel: Misstrauisch sollte man werden, sobald ein Philosoph genau das sagt, was man hören möchte.",
+      "gloss": {
+        "empfing": "recibía",
+        "zusammenbruch": "colapso",
+        "wehren": "defenderse",
+        "besaß": "poseía",
+        "wille": "voluntad",
+        "macht": "poder",
+        "erschien": "se publicó",
+        "hauptwerk": "obra principal",
+        "fälschte": "falsificó",
+        "bewunderte": "admiraba",
+        "jenseits": "más allá",
+        "böse": "mal (en el título); mala",
+        "schreihälse": "gritones, vociferantes",
+        "verweisen": "expulsar (des Landes: del país)",
+        "beliebt": "popular",
+        "harmloser": "inofensivo",
+        "sklaverei": "esclavitud",
+        "spott": "burla",
+        "mitleid": "compasión",
+        "herde": "rebaño",
+        "verteidiger": "defensores",
+        "verschweigen": "callar, ocultar",
+        "freispruch": "absolución",
+        "widersprüchlich": "contradictorio",
+        "lager": "bando",
+        "misstrauisch": "desconfiado",
+        "antisemitischen": "antisemitas",
+        "antisemiten": "antisemitas",
+        "hielt": "(von … hielt:) pensaba de",
+        "lob": "elogio",
+        "ausgabe": "edición",
+        "philosoph": "filósofo",
+        "tot": "muerto",
+        "notizen": "notas",
+        "beendet": "terminado",
+        "hingewiesen": "señalado (darauf hinweisen: hacer notar)",
+        "heft": "cuaderno",
+        "regel": "regla",
+        "mehrmals": "varias veces",
+        "schlug": "(schlug … vor:) propuso",
+        "umgekehrt": "a la inversa",
+        "philosophen": "filósofo",
+        "archiv": "archivo",
+        "nazis": "nazis",
+        "nationalismus": "nacionalismo",
+        "spottete": "se burlaba"
+      },
+      "questions": [
+        [
+          "¿Qué es «Der Wille zur Macht»?",
+          [
+            "un libro que la hermana mandó armar con notas de él",
+            "la última obra que Nietzsche llegó a terminar",
+            "una biografía de Nietzsche que escribió la hermana"
+          ],
+          "un libro que la hermana mandó armar con notas de él"
+        ],
+        [
+          "¿Por qué no alcanza con echarle la culpa a la hermana?",
+          [
+            "porque hay ideas duras en libros que publicó el propio Nietzsche",
+            "porque al final se probó que ella no falsificó nada",
+            "porque Nietzsche apoyó la colonia de Paraguay"
+          ],
+          "porque hay ideas duras en libros que publicó el propio Nietzsche"
+        ],
+        [
+          "¿Qué hace distinta a la edición de Colli y Montinari?",
+          [
+            "imprime las notas como están, sin inventar un libro",
+            "saca las partes oscuras para defender a Nietzsche",
+            "ordena las notas para formar un libro nuevo"
+          ],
+          "imprime las notas como están, sin inventar un libro"
+        ]
+      ],
+      "vf": [
+        [
+          "Nietzsche fehlte 1885 bei der Hochzeit seiner Schwester.",
+          "richtig"
+        ],
+        [
+          "Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.",
+          "falsch"
+        ],
+        [
+          "Hitler hat in Weimar Nietzsches Notizen gelesen.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá todos los verbos en Konjunktiv II de haben, sein y können (el «como si» y los reproches)",
+        "targets": [
+          "wäre",
+          "hätte",
+          "hätten",
+          "könnte"
+        ]
+      }
+    },
+    {
+      "id": "w-44",
+      "week": 44,
+      "n": 43,
+      "level": "C1",
+      "emoji": "🪲",
+      "title": "Tomaten, Käfer und andere Wörter",
+      "tema": "filosofía",
+      "grammar": "los modismos: Bahnhof verstehen, Tomaten auf den Augen haben, um den heißen Brei herumreden…",
+      "text": "Stellen Sie sich jemanden vor, der erst seit Kurzem Deutsch lernt. Er sitzt in Wien in der Straßenbahn und hört hinter sich: «Ich verstehe nur Bahnhof.» Er schaut aus dem Fenster und sucht die Züge. Jedes Wort dieses Satzes steht in seinem Wörterbuch, und trotzdem fehlt ihm das Wichtigste. Was genau fehlt ihm?\n\nÜber diese Frage hat Ludwig Wittgenstein, 1889 in Wien geboren, sein Leben lang nachgedacht. Als junger Mann glaubte er, ein Satz sei ein Bild der Wirklichkeit. Das war elegant. Später merkte er, dass er Tomaten auf den Augen gehabt hatte: Er hatte übersehen, was wir mit Wörtern alles tun. Wir befehlen, bitten, danken, grüßen, fluchen, erzählen Witze. In den «Philosophischen Untersuchungen», die 1953, zwei Jahre nach seinem Tod, erschienen, redet er nicht um den heißen Brei herum: In sehr vielen Fällen sei die Bedeutung eines Wortes «sein Gebrauch in der Sprache».\n\nBei den Redewendungen trifft das den Nagel auf den Kopf. Wer nur das Tier kennt, der versteht nicht, warum man jemandem gratuliert, der Schwein gehabt hat. Das Wort hat keinen geheimen Inhalt. Es hat eine Rolle in einem Spiel, das die anderen schon spielen. Wittgenstein nennt das ein Sprachspiel. Eine Sprache lernt man also weniger wie eine Liste und mehr wie Fußball: Man spielt mit.\n\nUnd wenn es um etwas geht, was nur ich fühle? Auch dafür hat er ein Bild. Angenommen, jeder hätte eine Schachtel, in die kein anderer schauen kann, und jeder würde den Inhalt «Käfer» nennen. Dann könnte in jeder Schachtel etwas anderes liegen; sie könnte sogar leer sein. Für das Gespräch wäre das gleichgültig. Mit dem Wort «Schmerz» ist es ähnlich. Es funktioniert nicht, weil wir in die anderen hineinsehen, sondern weil wir weinen, trösten, einen Arzt rufen.\n\nManchen Lesern kommt das spanisch vor: Ist mein Schmerz also nichts? Nein, antwortet Wittgenstein, er ist kein Etwas, aber auch nicht ein Nichts.\n\nWer Deutsch lernt, darf sich über diese Philosophie freuen. Eine Redewendung lernt man nicht, indem man sie auswendig lernt. Der Groschen fällt erst, wenn man sie zum ersten Mal im richtigen Moment benutzt und niemand sich wundert.",
+      "gloss": {
+        "käfer": "escarabajo",
+        "wirklichkeit": "realidad",
+        "übersehen": "pasado por alto",
+        "befehlen": "damos órdenes",
+        "fluchen": "puteamos, maldecimos",
+        "witze": "chistes",
+        "untersuchungen": "investigaciones",
+        "erschienen": "se publicaron",
+        "gebrauch": "uso",
+        "geheimen": "secreto",
+        "inhalt": "contenido",
+        "sprachspiel": "juego de lenguaje",
+        "schachtel": "caja",
+        "hineinsehen": "miramos adentro de",
+        "trösten": "consolamos",
+        "indem": "(indem man …:) por el solo hecho de",
+        "wundert": "se extraña",
+        "bedeutung": "significado",
+        "angenommen": "supongamos que",
+        "tod": "muerte",
+        "satzes": "frase",
+        "satz": "frase",
+        "wörterbuch": "diccionario",
+        "wichtigste": "más importante",
+        "philosophischen": "filosóficas",
+        "tier": "animal",
+        "philosophie": "filosofía",
+        "schaut": "mira",
+        "nachgedacht": "reflexionado",
+        "auswendig": "de memoria"
+      },
+      "questions": [
+        [
+          "¿Qué le falta al que busca los trenes por la ventanilla?",
+          [
+            "saber cómo se usa esa frase",
+            "un diccionario mejor",
+            "saber qué quiere decir «Bahnhof»"
+          ],
+          "saber cómo se usa esa frase"
+        ],
+        [
+          "¿Qué muestra la caja con el escarabajo?",
+          [
+            "que la palabra funciona aunque nadie vea lo que tiene el otro",
+            "que todos sentimos exactamente lo mismo por dentro",
+            "que el dolor es una palabra sin ningún sentido"
+          ],
+          "que la palabra funciona aunque nadie vea lo que tiene el otro"
+        ],
+        [
+          "¿Cuándo se aprende de verdad un modismo, según el texto?",
+          [
+            "cuando lo usás en el momento justo y nadie se extraña",
+            "cuando lo repetís hasta saberlo de memoria",
+            "cuando encontrás la traducción en el diccionario"
+          ],
+          "cuando lo usás en el momento justo y nadie se extraña"
+        ]
+      ],
+      "vf": [
+        [
+          "Die «Philosophischen Untersuchungen» erschienen erst nach Wittgensteins Tod.",
+          "richtig"
+        ],
+        [
+          "Der ältere Wittgenstein glaubte noch immer, dass jeder Satz ein Bild der Wirklichkeit ist.",
+          "falsch"
+        ],
+        [
+          "Wittgenstein spielte in Wien gern Fußball.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los sustantivos que forman parte de un modismo (como Bahnhof en «Ich verstehe nur Bahnhof»)",
+        "targets": [
+          "bahnhof",
+          "tomaten",
+          "augen",
+          "brei",
+          "nagel",
+          "kopf",
+          "schwein",
+          "groschen"
+        ]
+      }
+    },
+    {
+      "id": "w-45",
+      "week": 45,
+      "n": 44,
+      "level": "C1",
+      "emoji": "🗂️",
+      "title": "Betreff: Einsicht in meine Akte",
+      "tema": "política",
+      "grammar": "el registro formal: la carta, los verbos de oficina (beantragen, erhalten, mitteilen) y zu + infinitivo perfecto",
+      "text": "«Sehr geehrte Damen und Herren, hiermit beantrage ich Einsicht in meine Akte.» So oder ähnlich dürften 1990 viele Briefe in der Schweiz begonnen haben. Mehr als 300 000 Anfragen erhielten die Behörden damals. Die Bürger wollten wissen, ob es über sie eine «Fiche» gab, eine Karteikarte der politischen Polizei.\n\nIm November 1989 hatte ein Bericht des Parlaments das Land erschüttert: Die Bundespolizei hatte etwa 900 000 solche Karten angelegt. In Berlin fiel die Mauer, und in Bern erfuhr man, dass auch die neutrale Schweiz ihre Bürger beobachtet hatte. Ein Name konnte aufgrund einer Rede, einer Reise oder einer Demonstration auf eine solche Karte kommen.\n\nAuch der Schriftsteller Max Frisch bekam Post. Am 1. August 1990, ausgerechnet am Nationalfeiertag, erhielt er die Kopie seiner Fiche: dreizehn Seiten über vierzig Jahre seines Lebens. Die Polizei war überzeugt, den Staat geschützt zu haben. Frisch reagierte wie ein strenger Lehrer. Er las die Einträge, korrigierte Fehler und ergänzte, was fehlte. Seinen Text nannte er «Ignoranz als Staatsschutz?». Er starb 1991, ohne ihn veröffentlicht zu haben; als Buch erschien er erst 2015.\n\nDer Titel ist klug, denn er fragt nicht, ob der Staat zu viel wusste. Er fragt, ob der Staat überhaupt etwas verstanden hatte. Eine Karteikarte kann mitteilen, wann jemand wohin gefahren ist. Den Grund kann sie nicht mitteilen.\n\nUnd die Neutralität? Neutral zu sein heißt, im Streit der anderen nicht Partei zu ergreifen. Die Polizei aber hatte vor allem Linke beobachtet. Nach außen neutral, nach innen parteiisch, sagten deshalb die Kritiker. Andere erinnerten an den Kalten Krieg: Jeder Staat müsse sich schützen, und eine Diktatur sei die Schweiz nie gewesen. Gestritten wurde darüber offen. Im März 1990 protestierten in Bern rund 30 000 Menschen gegen den «Schnüffelstaat», und niemand konnte ihnen verbieten, Anträge einzureichen.\n\nVielleicht liegt hier der Unterschied. Eine Demokratie erkennt man nicht daran, dass ihre Behörden keine Fehler machen. Man erkennt sie daran, dass man ihnen schreiben kann: «Ich bitte Sie, mir umgehend eine Kopie zuzusenden», und dass jemand antworten muss. Mit freundlichen Grüßen.",
+      "gloss": {
+        "einsicht": "acceso, consulta",
+        "akte": "expediente",
+        "karteikarte": "ficha",
+        "fiche": "ficha (palabra suiza)",
+        "erschüttert": "conmocionado",
+        "angelegt": "abierto, hecho (fichas)",
+        "erfuhr": "se enteró",
+        "mauer": "muro",
+        "nationalfeiertag": "fiesta nacional",
+        "einträge": "anotaciones",
+        "ergänzte": "completó, agregó",
+        "ignoranz": "ignorancia",
+        "staatsschutz": "protección del Estado",
+        "partei": "(Partei ergreifen:) tomar partido",
+        "ergreifen": "tomar",
+        "linke": "gente de izquierda",
+        "schnüffelstaat": "Estado que husmea, Estado espía",
+        "erschien": "salió, se publicó",
+        "strenger": "severo",
+        "erhielten": "recibieron (de erhalten)",
+        "erhielt": "recibió (de erhalten)",
+        "parlaments": "parlamento",
+        "demonstration": "manifestación",
+        "ausgerechnet": "justamente",
+        "staat": "Estado",
+        "nannte": "llamó",
+        "diktatur": "dictadura",
+        "unterschied": "diferencia",
+        "demokratie": "democracia",
+        "erkennt": "reconoce",
+        "zuzusenden": "enviar(me)",
+        "überhaupt": "en realidad, siquiera",
+        "außen": "(nach außen:) hacia afuera",
+        "innen": "(nach innen:) puertas adentro",
+        "parteiisch": "parcial, que toma partido",
+        "kalten": "(Kalter Krieg:) Guerra Fría",
+        "gestritten": "discutido",
+        "bundespolizei": "policía federal",
+        "titel": "título"
+      },
+      "questions": [
+        [
+          "¿Qué querían saber los que escribían a las autoridades?",
+          [
+            "si la policía política tenía una ficha sobre ellos",
+            "si podían votar en contra de la policía",
+            "si había espías de Berlín en la Suiza neutral"
+          ],
+          "si la policía política tenía una ficha sobre ellos"
+        ],
+        [
+          "¿Qué hizo Frisch con su ficha?",
+          [
+            "la corrigió y la completó",
+            "la quemó en una plaza",
+            "la devolvió sin leerla"
+          ],
+          "la corrigió y la completó"
+        ],
+        [
+          "Según el final, ¿en qué se reconoce una democracia?",
+          [
+            "en que las autoridades tienen que contestarle a la gente",
+            "en que las autoridades no se equivocan nunca",
+            "en que no hay policía"
+          ],
+          "en que las autoridades tienen que contestarle a la gente"
+        ]
+      ],
+      "vf": [
+        [
+          "Frischs Text über seine Fiche erschien erst nach seinem Tod als Buch.",
+          "richtig"
+        ],
+        [
+          "Die Polizei beobachtete alle politischen Gruppen gleich stark.",
+          "falsch"
+        ],
+        [
+          "Max Frisch nahm im März 1990 an der Demonstration in Bern teil.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos formales de cartas y oficinas (beantragen, erhalten, mitteilen, einreichen, zusenden), en la forma en que aparecen",
+        "targets": [
+          "beantrage",
+          "erhielten",
+          "erhielt",
+          "mitteilen",
+          "einzureichen",
+          "zuzusenden"
+        ]
+      }
+    },
+    {
+      "id": "w-46",
+      "week": 46,
+      "n": 45,
+      "level": "C1",
+      "emoji": "☕",
+      "title": "Wer hört hier eigentlich zu?",
+      "tema": "política",
+      "grammar": "las partículas modales: ja, doch, mal, eben, halt, denn, eigentlich, wohl, ruhig",
+      "text": "Samstagabend, das Handy liegt auf dem Tisch. Unter einem Artikel über Radwege stehen zweitausend Kommentare, und nach zehn Minuten fragt man sich: Was ist hier eigentlich los? Und wer hört denn hier noch zu?\n\nMit solchen Fragen hat sich Jürgen Habermas ein Leben lang beschäftigt; im März 2026 ist er mit 96 Jahren gestorben. 1962 erschien sein Buch «Strukturwandel der Öffentlichkeit». Das klingt ja furchtbar abstrakt, gemeint ist aber etwas Einfaches. In den Londoner Kaffeehäusern des 18. Jahrhunderts saßen Leute zusammen, lasen Zeitung und stritten über Politik. Dort zählte das bessere Argument und nicht der Titel, jedenfalls in der Theorie. Was wichtig war, bestimmte nicht mehr allein der Hof, sondern auch das Publikum.\n\nMoment mal, wer durfte denn da überhaupt hinein? Frauen saßen dort kaum, Arbeiter auch nicht. Die amerikanische Philosophin Nancy Fraser hat das 1990 deutlich gesagt: Der Ausschluss sei kein Unfall gewesen, er habe zu dieser Öffentlichkeit gehört. Habermas hat Schwächen seines Modells später zugegeben. Wegwerfen muss man es ja trotzdem nicht. Auch ein Ideal, das nie erfüllt wurde, kann man doch benutzen, um die Wirklichkeit zu kritisieren.\n\nMit 93 Jahren kam er auf das Thema zurück. Sein kleines Buch von 2022 handelt von den digitalen Plattformen. Sie haben uns alle zu möglichen Autoren gemacht, und das ist erst einmal eine gute Nachricht. Nur: Eine Zeitung prüft, kürzt und haftet für ihre Texte. Eine Plattform macht das eben meistens nicht. So entstehen Räume, in denen man sich gegenseitig recht gibt und die anderen gar nicht mehr hört.\n\nStimmt das? Die Forschung ist vorsichtiger, die Blasen sind wohl weniger dicht, als er glaubte. Und die Leute im Kaffeehaus waren sicher auch nicht immer höflich. So sind Menschen halt.\n\nSeine Frage bleibt trotzdem die richtige. Alle können reden, aber eine Demokratie braucht auch Leute, die zuhören. Bevor Sie also den nächsten Kommentar schreiben: Lesen Sie doch mal einen, der Ihnen nicht gefällt, bis zum letzten Satz. Zustimmen müssen Sie ja nicht. Und dann antworten Sie ruhig. Dafür ist die Öffentlichkeit ja da.",
+      "gloss": {
+        "radwege": "bicisendas",
+        "strukturwandel": "cambio estructural",
+        "furchtbar": "terriblemente",
+        "stritten": "discutían",
+        "zählte": "contaba, valía",
+        "hof": "corte (del rey)",
+        "ausschluss": "exclusión",
+        "schwächen": "puntos débiles",
+        "erfüllt": "cumplido",
+        "wirklichkeit": "realidad",
+        "kürzt": "acorta",
+        "entstehen": "surgen",
+        "gegenseitig": "mutuamente",
+        "blasen": "burbujas",
+        "dicht": "cerradas, herméticas",
+        "lasen": "leían",
+        "gemeint": "(gemeint ist:) se refiere a",
+        "abstrakt": "abstracto",
+        "bestimmte": "decidía",
+        "erschien": "salió, se publicó",
+        "kaffeehäusern": "cafés",
+        "zugegeben": "admitido",
+        "beschäftigt": "ocupado (de un tema)",
+        "plattformen": "plataformas",
+        "plattform": "plataforma",
+        "titel": "título",
+        "publikum": "público",
+        "philosophin": "filósofa",
+        "digitalen": "digitales",
+        "demokratie": "democracia",
+        "satz": "frase",
+        "jahrhunderts": "siglo",
+        "überhaupt": "en definitiva, siquiera",
+        "wegwerfen": "tirar",
+        "jedenfalls": "al menos",
+        "handelt": "trata"
+      },
+      "questions": [
+        [
+          "¿Qué era nuevo en los cafés de Londres?",
+          [
+            "importaba el mejor argumento, no el título",
+            "se podía entrar sin pagar",
+            "el rey leía el diario en público"
+          ],
+          "importaba el mejor argumento, no el título"
+        ],
+        [
+          "¿Qué objeta Nancy Fraser?",
+          [
+            "que excluir gente era parte de esa esfera pública",
+            "que en los cafés no se hablaba de política",
+            "que Habermas nunca vio un café"
+          ],
+          "que excluir gente era parte de esa esfera pública"
+        ],
+        [
+          "¿Qué diferencia hay entre un diario y una plataforma?",
+          [
+            "el diario controla los textos y responde por ellos",
+            "el diario tiene más autores",
+            "la plataforma acorta los comentarios"
+          ],
+          "el diario controla los textos y responde por ellos"
+        ]
+      ],
+      "vf": [
+        [
+          "Habermas hat später Schwächen seines Modells zugegeben.",
+          "richtig"
+        ],
+        [
+          "In den Londoner Kaffeehäusern saßen genauso viele Frauen wie Männer.",
+          "falsch"
+        ],
+        [
+          "Habermas hatte selbst kein Konto bei den großen Plattformen.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las partículas modales, las palabritas que dan el tono (ja, doch, mal, denn, eigentlich, eben, halt, wohl, ruhig)",
+        "targets": [
+          "eigentlich",
+          "denn",
+          "ja",
+          "mal",
+          "doch",
+          "eben",
+          "wohl",
+          "halt",
+          "ruhig"
+        ]
+      }
+    },
+    {
+      "id": "w-47",
+      "week": 47,
+      "n": 46,
+      "level": "C1",
+      "emoji": "✍️",
+      "title": "Ein Satz am linken Rand",
+      "tema": "política",
+      "grammar": "el orden fino de la oración: la posición de nicht, nicht … sondern, y qué va en el Vorfeld",
+      "text": "«Freiheit ist immer nur Freiheit des anders Denkenden.» Kaum ein politischer Satz wird in Deutschland öfter zitiert. Er steht auf Plakaten, in Reden, in Schulbüchern. Geschrieben hat ihn Rosa Luxemburg 1918 im Gefängnis in Breslau. Wo genau? Nicht im Haupttext, sondern am linken Rand, als Bemerkung ohne Hinweis, wohin sie gehört. Das ist keineswegs unwichtig.\n\nDer Text handelt von der russischen Revolution. Eine Liberale war Luxemburg nicht. Lenin und Trotzki lobt sie ausdrücklich: Sie seien mit gutem Beispiel vorangegangen. Trotzdem macht sie ihnen einen Vorwurf: Das gewählte Parlament haben sie aufgelöst, die Presse und die Versammlungen unterdrückt. Ohne Wahlen, ohne Presse, ohne freien Kampf der Meinungen aber, so ihr Argument, stirbt das öffentliche Leben, und übrig bleibt lediglich die Bürokratie.\n\nWem gehört der Satz also? Die einen machen aus Luxemburg eine Liberale von heute. Die anderen erinnern daran, dass sie nicht die bürgerliche, sondern eine sozialistische Demokratie wollte. Beide Seiten sollten einfach weiterlesen. Den Grund für die Freiheit nennt sie selbst: Es gehe ihr nicht um «Gerechtigkeit», sondern um die Wirkung. Die politische Freiheit belehre und heile, und das tue sie nicht mehr, sobald sie zum Privileg werde. Das ist keine freundliche Bitte, sondern eine Warnung: Eine Macht, die keinen Widerspruch mehr hört, wird nicht stärker, sondern dümmer.\n\nBeenden konnte Luxemburg den Text nicht. Am 15. Januar 1919 wurde sie in Berlin von Soldaten ermordet. Veröffentlicht hat das Manuskript erst 1922 ihr früherer Anwalt Paul Levi.\n\nDie DDR ehrte sie jedes Jahr im Januar mit einer großen Demonstration. 1988 wollten Bürgerrechtler dort mit ihren eigenen Plakaten mitlaufen. Auf einigen stand ausgerechnet dieser Satz. Weit kamen sie nicht: Die Plakate wurden heruntergerissen, die Leute festgenommen. Einen besseren Beweis für ihre Bemerkung am Rand hätte sie sich kaum ausdenken können.",
+      "gloss": {
+        "denkenden": "que piensa (anders Denkenden: del que piensa distinto)",
+        "gefängnis": "cárcel",
+        "rand": "margen",
+        "lobt": "elogia",
+        "vorangegangen": "(mit gutem Beispiel vorangegangen:) dado el ejemplo",
+        "aufgelöst": "disuelto",
+        "versammlungen": "reuniones, asambleas",
+        "unterdrückt": "reprimido",
+        "übrig": "(übrig bleibt:) queda",
+        "bürgerliche": "burguesa",
+        "gerechtigkeit": "justicia",
+        "wirkung": "efecto",
+        "belehre": "enseña",
+        "heile": "cura",
+        "macht": "poder",
+        "dümmer": "más tonto",
+        "ermordet": "asesinada",
+        "ehrte": "homenajeaba",
+        "bürgerrechtler": "activistas por los derechos civiles",
+        "heruntergerissen": "arrancados",
+        "festgenommen": "detenida",
+        "beweis": "prueba",
+        "ausdenken": "inventar, imaginar",
+        "wahlen": "elecciones",
+        "bürokratie": "burocracia",
+        "liberale": "liberal",
+        "privileg": "privilegio",
+        "manuskript": "manuscrito",
+        "stirbt": "muere",
+        "plakate": "carteles",
+        "satz": "frase",
+        "hinweis": "indicación",
+        "russischen": "rusa",
+        "demokratie": "democracia",
+        "beide": "ambos",
+        "beenden": "terminar",
+        "demonstration": "manifestación",
+        "handelt": "trata",
+        "kampf": "lucha",
+        "warnung": "advertencia",
+        "presse": "prensa",
+        "unwichtig": "sin importancia",
+        "revolution": "revolución",
+        "sozialistische": "socialista"
+      },
+      "questions": [
+        [
+          "¿Dónde está la frase en el manuscrito?",
+          [
+            "en el margen, sin aclarar adónde va",
+            "en el título",
+            "en la última línea del texto principal"
+          ],
+          "en el margen, sin aclarar adónde va"
+        ],
+        [
+          "¿Qué les reprocha Luxemburg a Lenin y Trotsky?",
+          [
+            "haber disuelto el parlamento y reprimido la prensa",
+            "haber hecho la revolución demasiado temprano",
+            "haber copiado la democracia burguesa"
+          ],
+          "haber disuelto el parlamento y reprimido la prensa"
+        ],
+        [
+          "¿Por qué lo de 1988 «demuestra» la frase?",
+          [
+            "porque detuvieron a gente que la llevaba en un cartel",
+            "porque la RDA puso la frase en sus propios carteles",
+            "porque ese año nadie quiso ir a la manifestación"
+          ],
+          "porque detuvieron a gente que la llevaba en un cartel"
+        ]
+      ],
+      "vf": [
+        [
+          "Das Manuskript wurde erst nach Luxemburgs Tod veröffentlicht.",
+          "richtig"
+        ],
+        [
+          "Luxemburg lehnte die russische Revolution ganz und gar ab.",
+          "falsch"
+        ],
+        [
+          "Lenin las das Manuskript und schrieb eine wütende Antwort.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá nicht, keineswegs y sondern, y fijate qué niega cada uno: toda la oración o una sola parte",
+        "targets": [
+          "nicht",
+          "keineswegs",
+          "sondern"
+        ]
+      }
+    },
+    {
+      "id": "w-48",
+      "week": 48,
+      "n": 47,
+      "level": "C1",
+      "emoji": "🕯️",
+      "title": "Kann ein Land trauern?",
+      "tema": "historia",
+      "grammar": "adjetivos y sustantivos con preposición (stolz auf, abhängig von, Angst vor) y verbos con genitivo (gedenken, bedürfen)",
+      "text": "1967 erschien ein Buch, dessen Titel berühmter wurde als sein Inhalt: «Die Unfähigkeit zu trauern». Alexander und Margarete Mitscherlich, beide Psychoanalytiker, wollten etwas erklären, was sie jeden Tag sahen. Warum waren die Westdeutschen so stolz auf ihre neuen Autos und Fabriken, und warum schwiegen sie über die Jahre davor?\n\nIhre Antwort war unbequem. Millionen hatten Hitler nicht nur gehorcht, sie hatten ihn geliebt, und sie waren abhängig von diesem Gefühl. 1945 war der geliebte «Führer» tot und wertlos. Auf einen solchen Verlust folgt normalerweise Trauer. Stattdessen, so das Buch, wachten die Leute wie aus einem Rausch auf, waren zu keiner Trauer fähig und stürzten sich in den Wiederaufbau. Heute wird das Buch oft zitiert, als ginge es nur um das fehlende Mitleid mit den Opfern. Zuerst ging es aber um den Abschied von Hitler, über den niemand sprach.\n\nKann man ein ganzes Volk auf die Couch legen? Schon damals hatten manche Leser Zweifel daran. 1983 drehte der Philosoph Hermann Lübbe das Argument um: Man habe die Vergangenheit nicht verdrängt, sondern beschwiegen, und dieses Schweigen sei nötig gewesen, damit aus Hitlers Anhängern Bürger einer Demokratie werden konnten. Zufrieden mit dem Schweigen waren aber vor allem die, die etwas zu verbergen hatten. Die Überlebenden waren darauf angewiesen, dass endlich jemand sprach.\n\nAm 8. Mai 1985, vierzig Jahre nach dem Kriegsende, tat es der Bundespräsident. «Der 8. Mai war ein Tag der Befreiung», sagte Richard von Weizsäcker im Bundestag. Für viele Konservative war er bis dahin ein Tag der Niederlage gewesen. Dann gedachte Weizsäcker der Toten: der sechs Millionen Juden, der Menschen aus der Sowjetunion und Polen, der Sinti und Roma, der Homosexuellen.\n\nIst eine solche Rede schon Trauer? Der Historiker Norbert Frei ist davon nicht überzeugt. Weizsäcker habe zu viel über Hitler gesprochen und zu wenig über die Verantwortung der Eliten. Vielleicht sollte man sich dessen bewusst sein: Gedenken ist leichter als Erinnern. Für das eine genügt eine Kerze. Das andere bedarf einer Frage, die am Familientisch schwerer fällt als im Parlament: Und wo warst du?",
+      "gloss": {
+        "trauern": "hacer un duelo",
+        "trauer": "duelo",
+        "erschien": "se publicó",
+        "inhalt": "contenido",
+        "unfähigkeit": "incapacidad",
+        "schwiegen": "callaban",
+        "gehorcht": "obedecido",
+        "rausch": "borrachera",
+        "stürzten": "(se) lanzaron",
+        "wiederaufbau": "reconstrucción",
+        "mitleid": "compasión",
+        "opfern": "víctimas",
+        "abschied": "despedida",
+        "volk": "pueblo",
+        "couch": "diván",
+        "vergangenheit": "pasado",
+        "verdrängt": "reprimido (en psicología)",
+        "beschwiegen": "callado",
+        "schweigen": "silencio",
+        "anhängern": "seguidores",
+        "verbergen": "esconder",
+        "überlebenden": "sobrevivientes",
+        "befreiung": "liberación",
+        "niederlage": "derrota",
+        "drehte": "(drehte … um:) dio vuelta",
+        "führer": "líder (Hitler)",
+        "genügt": "alcanza con",
+        "dessen": "cuyo (dessen Titel); de esto (dessen bewusst)",
+        "gedachte": "recordó, homenajeó",
+        "juden": "judíos",
+        "bundespräsident": "presidente federal",
+        "konservative": "conservadores",
+        "titel": "título",
+        "beide": "los dos",
+        "westdeutschen": "alemanes occidentales",
+        "philosoph": "filósofo",
+        "nötig": "necesario",
+        "demokratie": "democracia",
+        "historiker": "historiador",
+        "wachten": "(wachten … auf:) se despertaron",
+        "zweifel": "dudas",
+        "dahin": "(bis dahin:) hasta entonces",
+        "verantwortung": "responsabilidad",
+        "psychoanalytiker": "psicoanalistas",
+        "unbequem": "incómoda",
+        "homosexuellen": "homosexuales",
+        "eliten": "élites"
+      },
+      "questions": [
+        [
+          "¿De qué duelo hablaba en primer lugar el libro de 1967?",
+          [
+            "del que no se hizo por el Hitler que habían querido",
+            "del que las familias hicieron por sus soldados",
+            "del que hicieron los sobrevivientes por las víctimas"
+          ],
+          "del que no se hizo por el Hitler que habían querido"
+        ],
+        [
+          "¿Qué sostiene Lübbe?",
+          [
+            "que el silencio hizo falta para tener ciudadanos democráticos",
+            "que había que hablar de todo apenas terminó la guerra",
+            "que casi nadie había apoyado de verdad a Hitler"
+          ],
+          "que el silencio hizo falta para tener ciudadanos democráticos"
+        ],
+        [
+          "¿Qué le critica Norbert Frei al discurso de 1985?",
+          [
+            "que habla mucho de Hitler y poco de las élites",
+            "que no nombra a los muertos de Polonia",
+            "que habla de derrota y no de liberación"
+          ],
+          "que habla mucho de Hitler y poco de las élites"
+        ]
+      ],
+      "vf": [
+        [
+          "Weizsäcker nannte den 8. Mai einen Tag der Befreiung.",
+          "richtig"
+        ],
+        [
+          "Vor 1985 sahen alle Konservativen im 8. Mai einen Tag der Befreiung.",
+          "falsch"
+        ],
+        [
+          "Margarete Mitscherlich saß 1985 bei der Rede im Bundestag.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los adjetivos que piden una preposición fija o el genitivo (como stolz auf)",
+        "targets": [
+          "stolz",
+          "abhängig",
+          "fähig",
+          "zufrieden",
+          "angewiesen",
+          "überzeugt",
+          "bewusst"
+        ]
+      }
+    },
+    {
+      "id": "w-49",
+      "week": 49,
+      "n": 48,
+      "level": "C1",
+      "emoji": "🖼️",
+      "title": "Was fehlt der besten Kopie?",
+      "tema": "filosofía",
+      "grammar": "la lengua académica: es wird erörtert, es ist davon auszugehen, es sei darauf hingewiesen, zur Diskussion stellen, in Betracht ziehen",
+      "text": "Im Folgenden wird eine Frage erörtert, die im Zeitalter der künstlichen Intelligenz wieder aktuell ist: Was verliert ein Kunstwerk, wenn man es beliebig oft kopieren kann? Zur Diskussion gestellt wurde sie schon 1936 von Walter Benjamin. Sein Aufsatz «Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit» erschien zuerst auf Französisch, denn der Autor lebte als Flüchtling in Paris.\n\nZunächst ist der wichtigste Begriff zu klären. Auch der besten Kopie, so Benjamin, fehlt eines: «das Hier und Jetzt des Kunstwerks», seine Existenz an einem bestimmten Ort. Was durch die Technik verkümmert, nennt er «Aura». Definiert wird sie als «einmalige Erscheinung einer Ferne, so nah sie sein mag». Es ist davon auszugehen, dass Benjamin diesen Verlust spürte. Es sei jedoch darauf hingewiesen, dass er ihn nicht nur beklagte. Die ältesten Kunstwerke standen im Dienst des Rituals, zuerst der Magie, dann der Religion. Erst die Kopie befreit sie davon, denn sie kommt zu den Leuten nach Hause.\n\nDaraus werden politische Schlüsse gezogen. Eine Kunst ohne Kult, etwa das Kino, könnte den Massen dienen. Der Faschismus geht den umgekehrten Weg: Die Massen kommen bei ihm zum Ausdruck, aber ihre Rechte bekommen sie nicht. Es handelt sich um das, was Benjamin die «Ästhetisierung der Politik» nennt. Am Ende, so schreibt er, stehe immer der Krieg.\n\nGegen diese Thesen lässt sich vieles einwenden. Theodor W. Adorno nahm schon im März 1936 in einem Brief Stellung und warnte: Das Lachen des Publikums im Kino sei keineswegs revolutionär. Außerdem ist die Aura offenbar zäher als erwartet. Vor der «Mona Lisa» stehen täglich Tausende, gerade weil sie das Bild von so vielen Kopien kennen. Es ist also in Betracht zu ziehen, dass die Kopie die Aura nicht zerstört, sondern erst herstellt.\n\nAbschließend sei auf die heute zu lösende Aufgabe hingewiesen. Eine Maschine, die Bilder erzeugt, kopiert kein Original mehr; ein solches hat es nie gegeben. Ob der Begriff der Aura hier noch Anwendung findet, bleibt zu prüfen. Kaum zu bestreiten ist dagegen Benjamins Einsicht, dass Technik nie nur Technik ist: Sie verändert, wie wir sehen, und damit auch, wem wir glauben.",
+      "gloss": {
+        "zeitalter": "época, era",
+        "künstlichen": "artificial",
+        "kunstwerk": "obra de arte",
+        "beliebig": "cuantas veces se quiera",
+        "aufsatz": "ensayo",
+        "reproduzierbarkeit": "reproductibilidad",
+        "erschien": "se publicó",
+        "flüchtling": "refugiado",
+        "klären": "aclarar",
+        "verkümmert": "se atrofia",
+        "einmalige": "única, irrepetible",
+        "erscheinung": "aparición",
+        "ferne": "lejanía",
+        "mag": "(so nah sie sein mag:) por cerca que esté",
+        "beklagte": "lamentaba",
+        "rituals": "ritual",
+        "befreit": "libera",
+        "kult": "culto",
+        "massen": "masas",
+        "dienen": "servir",
+        "faschismus": "fascismo",
+        "ästhetisierung": "estetización",
+        "zäher": "más resistente",
+        "erzeugt": "genera",
+        "bestreiten": "discutir, negar",
+        "einsicht": "idea, comprensión",
+        "revolutionär": "revolucionaria",
+        "spürte": "sentía",
+        "dienst": "servicio",
+        "umgekehrten": "inverso",
+        "intelligenz": "inteligencia",
+        "technischen": "técnica",
+        "zunächst": "en primer lugar",
+        "publikums": "público",
+        "abschließend": "para terminar",
+        "einwenden": "objetar",
+        "warnte": "advirtió",
+        "offenbar": "al parecer",
+        "verliert": "pierde",
+        "aura": "aura",
+        "religion": "religión"
+      },
+      "questions": [
+        [
+          "¿Qué le falta a la mejor copia, según Benjamin?",
+          [
+            "estar en un lugar determinado, el «aquí y ahora»",
+            "los colores exactos que eligió el pintor",
+            "un público que la mire en silencio"
+          ],
+          "estar en un lugar determinado, el «aquí y ahora»"
+        ],
+        [
+          "¿Por qué Benjamin no solo lamenta que se pierda el aura?",
+          [
+            "porque la copia libera al arte del ritual",
+            "porque las copias son más lindas",
+            "porque el original deja de existir"
+          ],
+          "porque la copia libera al arte del ritual"
+        ],
+        [
+          "¿Para qué usa el texto el caso de la «Mona Lisa»?",
+          [
+            "para sugerir que las copias pueden crear el aura",
+            "para probar que nadie mira los originales",
+            "para mostrar que Adorno no conocía el Louvre"
+          ],
+          "para sugerir que las copias pueden crear el aura"
+        ]
+      ],
+      "vf": [
+        [
+          "Benjamins Aufsatz erschien zuerst auf Französisch.",
+          "richtig"
+        ],
+        [
+          "Adorno hielt das Lachen des Publikums im Kino für revolutionär.",
+          "falsch"
+        ],
+        [
+          "Benjamin besuchte in Paris jede Woche das Kino.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá el sustantivo de cada construcción fija con verbo: zur … stellen, … ziehen (2), zum … kommen, … nehmen, … finden",
+        "targets": [
+          "diskussion",
+          "schlüsse",
+          "ausdruck",
+          "stellung",
+          "betracht",
+          "anwendung"
+        ]
+      }
+    },
+    {
+      "id": "w-50",
+      "week": 50,
+      "n": 49,
+      "level": "C1",
+      "emoji": "🏘️",
+      "title": "Dorf oder Großstadt?",
+      "tema": "sociología",
+      "grammar": "las remisiones: dies, Ersterer / Letzterer, wobei, womit, wodurch, weshalb; resumir y referir tesis",
+      "text": "Die Geschichte der deutschen Soziologie lässt sich auch als Streit um zwei Wörter erzählen. Er beginnt 1887 mit einem Buch von Ferdinand Tönnies: «Gemeinschaft und Gesellschaft». Erstere findet man in der Familie, im Dorf, unter Freunden. Man gehört dazu, ohne zu fragen, ob es sich lohnt. Letztere ist die Welt der Verträge, des Geldes und der Großstadt, das heißt, jeder benutzt den anderen als Mittel für seine Zwecke.\n\nTönnies, selbst auf einem Bauernhof geboren, vertritt die These, dass sich die Geschichte vom Dorf zur Großstadt bewegt, wobei er betont, dass beide Formen in der Wirklichkeit immer gemischt vorkommen. Viele Leser überlasen dies. Nach dem Ersten Weltkrieg träumte ein Teil der Jugend von einer warmen Gemeinschaft, womit vor allem eines gemeint war: Schluss mit der kalten modernen Welt.\n\n1924 widerspricht der Philosoph Helmuth Plessner. Sein Essay «Grenzen der Gemeinschaft» befasst sich mit einer überraschenden Frage: Wie viel Nähe hält ein Mensch aus? In der totalen Gemeinschaft muss jeder sein Inneres zeigen, wodurch er schutzlos wird. Takt, Höflichkeit, sogar eine Maske seien deshalb keine Lügen, sondern Formen des Respekts. Plessner räumt ein, dass es ohne Familie und Freunde nicht geht. Falsch sei es aber, einen ganzen Staat nach diesem Modell zu bauen.\n\nNeun Jahre später versprachen die Nationalsozialisten eine «Volksgemeinschaft», aus der sie von Anfang an Menschen ausschlossen. Plessners Vater kam aus einer jüdischen Familie, weshalb der Sohn 1933 seine Stelle an der Universität verlor und schließlich in die Niederlande floh.\n\nDemnach hätte Plessner recht und Tönnies unrecht? So einfach ist es nicht. Ersterer erklärt, warum wir nicht ins Dorf zurückwollen, wo jeder alles über uns weiß. Letzterer erklärt, warum uns die Großstadt trotzdem müde macht. Kurz gesagt: Wir wollen beides, oft am selben Abend. In der U-Bahn sind wir froh, dass uns niemand anspricht, und gleichzeitig schreiben wir der Familiengruppe, dass wir bald da sind.\n\nDies ist vielleicht kein Widerspruch, sondern eine Kunst: Nähe, in der man noch atmen kann, und Freiheit, in der man nicht friert.",
+      "gloss": {
+        "gemeinschaft": "comunidad",
+        "zwecke": "fines, propósitos",
+        "wirklichkeit": "realidad",
+        "überlasen": "pasaron por alto (al leer)",
+        "weltkrieg": "guerra mundial",
+        "nähe": "cercanía",
+        "hält": "(hält … aus:) aguanta",
+        "inneres": "interior",
+        "schutzlos": "indefenso",
+        "takt": "tacto",
+        "volksgemeinschaft": "«comunidad del pueblo» (término nazi)",
+        "ausschlossen": "excluían",
+        "jüdischen": "judía",
+        "floh": "huyó",
+        "atmen": "respirar",
+        "friert": "pasa frío",
+        "mittel": "medio",
+        "lohnt": "conviene, vale la pena",
+        "gemischt": "mezcladas",
+        "anspricht": "dirige la palabra",
+        "stelle": "puesto",
+        "versprachen": "prometieron",
+        "gemeint": "(gemeint war:) se quería decir",
+        "nationalsozialisten": "nazis",
+        "soziologie": "sociología",
+        "welt": "mundo",
+        "philosoph": "filósofo",
+        "grenzen": "límites",
+        "staat": "Estado",
+        "niederlande": "Países Bajos",
+        "unrecht": "(hätte unrecht:) estaría equivocado",
+        "verträge": "contratos",
+        "überraschenden": "sorprendente"
+      },
+      "questions": [
+        [
+          "¿Qué caracteriza a la «Gesellschaft» de Tönnies?",
+          [
+            "los contratos, la plata y el interés propio",
+            "la familia, los amigos y la confianza",
+            "la vida de pueblo y las tradiciones"
+          ],
+          "los contratos, la plata y el interés propio"
+        ],
+        [
+          "¿Por qué Plessner defiende la cortesía y hasta la máscara?",
+          [
+            "porque protegen y son una forma de respeto",
+            "porque sirven para engañar mejor a los demás",
+            "porque unen al pueblo en una comunidad total"
+          ],
+          "porque protegen y son una forma de respeto"
+        ],
+        [
+          "En el párrafo que empieza con «Demnach», ¿quién es «Letzterer»?",
+          [
+            "Tönnies",
+            "Plessner",
+            "el padre de Plessner"
+          ],
+          "Tönnies"
+        ]
+      ],
+      "vf": [
+        [
+          "Plessner verlor 1933 seine Stelle an der Universität.",
+          "richtig"
+        ],
+        [
+          "Für Tönnies gibt es in der Wirklichkeit nur reine Gemeinschaften.",
+          "falsch"
+        ],
+        [
+          "Tönnies und Plessner haben sich an der Universität kennengelernt.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras que remiten a lo ya dicho (dies, erstere, letztere, ersterer, letzterer, wobei, womit, wodurch, weshalb)",
+        "targets": [
+          "erstere",
+          "letztere",
+          "wobei",
+          "dies",
+          "womit",
+          "wodurch",
+          "weshalb",
+          "ersterer",
+          "letzterer"
+        ]
+      }
+    },
+    {
+      "id": "w-51",
+      "week": 51,
+      "n": 50,
+      "level": "C1",
+      "emoji": "🥔",
+      "title": "Erdäpfelsalat bleibt Erdäpfelsalat",
+      "tema": "sociología",
+      "grammar": "el léxico de Austria y de Suiza (Jänner, Paradeiser, Grüezi) y la relación entre dialecto y estándar",
+      "text": "Kann man wegen eines Salats über Europa streiten? In Österreich schon. Im Juni 1994 stimmte das Land über den Beitritt zur Europäischen Union ab, und viele hatten Angst, darin zu verschwinden. Der Wiener Bürgermeister Helmut Zilk ließ Plakate kleben, auf denen stand: «Erdäpfelsalat bleibt Erdäpfelsalat.» Das war witzig und ernst zugleich. Es ging um Kartoffeln, gemeint war die Identität.\n\nDer Satz bekam sogar eine juristische Form. Zum Vertrag, der im Jänner 1995 in Kraft trat, gehört ein eigenes Protokoll mit 23 österreichischen Wörtern, darunter Erdäpfel, Paradeiser, Marille und Topfen. Sie gelten in der EU genauso viel wie die Ausdrücke aus Deutschland. Kritiker merkten an, dass auf der Liste nur Essen steht; Wörter aus Recht und Verwaltung fehlen. Als ob die Identität eines Landes in der Küche wohnte.\n\nWarum so viel Lärm um ein paar Vokabeln? Nach 1945 brauchte Österreich eine Grenze. Sieben Jahre lang hatte es zu Hitlers Reich gehört, und nicht wenige hatten 1938 gejubelt. Nach dem Krieg wollte man möglichst nichts mehr mit den Deutschen zu tun haben. Dafür war ein eigenes Wort nützlich. Es schützte vor dem großen Nachbarn und manchmal auch vor der eigenen Geschichte.\n\nIn der Schweiz liegt die Sache anders. Dort schreibt man Hochdeutsch, im Alltag aber spricht man Mundart, im Spital genauso wie in der Bank. Im Mai 2011 stimmte der Kanton Zürich darüber ab, welche Sprache im Kindergarten gelten soll. Knapp 54 Prozent waren für die Mundart: Sie gehöre zur Kultur und stärke die Identität. Die Gegner fanden, man nehme den Kindern so den frühen, spielerischen Zugang zur Sprache der Schule. Für ein Kind, das zu Hause Spanisch spricht, ist das keine kleine Frage. Das «Grüezi» öffnet ihm den Spielplatz, das Hochdeutsch später das Gymnasium.\n\nWem gehört also die deutsche Sprache? Sie hat mehrere Zentren, sagt die Linguistik, und das Deutsch aus Wien ist kein Fehler. Wer aus Buenos Aires kommt, der kennt das: Um «vos» zu sagen, hat dort niemand auf eine Erlaubnis aus Madrid gewartet. Wenn Sie also heuer nach Wien fahren, bestellen Sie ruhig Erdäpfel. Mit «Kartoffeln» wird man Sie auch verstehen. Aber lächeln wird man nur beim anderen Wort.",
+      "gloss": {
+        "beitritt": "ingreso",
+        "bürgermeister": "intendente",
+        "plakate": "carteles",
+        "kleben": "pegar",
+        "gemeint": "(gemeint war:) en realidad se hablaba de",
+        "erdäpfelsalat": "ensalada de papas",
+        "erdäpfel": "papas",
+        "verwaltung": "administración",
+        "reich": "imperio, Reich",
+        "gejubelt": "festejado, vitoreado",
+        "hochdeutsch": "alemán estándar",
+        "spielerischen": "a través del juego",
+        "zugang": "acceso",
+        "zentren": "centros",
+        "linguistik": "lingüística",
+        "merkten": "(merkten an:) señalaron",
+        "kanton": "cantón",
+        "stärke": "fortalece (cita indirecta)",
+        "identität": "identidad",
+        "juristische": "jurídica",
+        "vokabeln": "palabras",
+        "witzig": "gracioso",
+        "kraft": "(in Kraft trat:) entró en vigor",
+        "gelten": "valen; rigen",
+        "paar": "(ein paar:) unas",
+        "grenze": "frontera",
+        "darunter": "entre ellas",
+        "zugleich": "a la vez",
+        "möglichst": "en lo posible",
+        "nützlich": "útil",
+        "schützte": "protegía",
+        "darin": "ahí adentro"
+      },
+      "questions": [
+        [
+          "¿Qué quería decir el cartel del intendente?",
+          [
+            "que Austria seguiría siendo Austria dentro de Europa",
+            "que la ensalada de papas iba a estar más barata",
+            "que había que votar en contra de la Unión Europea"
+          ],
+          "que Austria seguiría siendo Austria dentro de Europa"
+        ],
+        [
+          "¿Qué les critican a las 23 palabras del protocolo?",
+          [
+            "que todas son de comida",
+            "que son palabras suizas",
+            "que nadie las usa en Austria"
+          ],
+          "que todas son de comida"
+        ],
+        [
+          "¿Qué compara el texto con el «vos» de Buenos Aires?",
+          [
+            "el alemán de Viena, que tampoco es un error",
+            "el alemán de Berlín, que es el único correcto",
+            "el alemán de los contratos de la Unión Europea"
+          ],
+          "el alemán de Viena, que tampoco es un error"
+        ]
+      ],
+      "vf": [
+        [
+          "Im Kanton Zürich war 2011 eine Mehrheit für die Mundart im Kindergarten.",
+          "richtig"
+        ],
+        [
+          "Auf der Liste stehen vor allem Wörter aus Recht und Verwaltung.",
+          "falsch"
+        ],
+        [
+          "Helmut Zilk aß selbst am liebsten Erdäpfelsalat.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá las palabras propias de Austria y de Suiza (las que en Alemania se dicen de otra manera)",
+        "targets": [
+          "erdäpfelsalat",
+          "erdäpfel",
+          "jänner",
+          "paradeiser",
+          "marille",
+          "topfen",
+          "heuer",
+          "spital",
+          "grüezi"
+        ]
+      }
+    },
+    {
+      "id": "w-52",
+      "week": 52,
+      "n": 51,
+      "level": "C1",
+      "emoji": "🎙️",
+      "title": "Zumutbar",
+      "tema": "vida",
+      "grammar": "repaso final: discurso indirecto con Konjunktiv I, irreales, pasiva y alternativas, conectores",
+      "text": "Im März 1959 stand in Bonn eine 32-jährige Autorin vor Männern, die im Krieg das Augenlicht verloren hatten. Der Bund der Kriegsblinden verlieh jedes Jahr einen Preis für das beste Hörspiel, und diesmal ging er an Ingeborg Bachmann für «Der gute Gott von Manhattan». Man hätte eine höfliche Dankrede erwarten können. Stattdessen sprach sie über die Wahrheit.\n\nDer Schriftsteller, erklärte sie, ermutige die anderen zur Wahrheit; umgekehrt werde er von seinem Publikum ermutigt, das die Wahrheit von ihm fordere und wolle, dass ihm die Augen aufgehen. Ausgerechnet vor Blinden von offenen Augen zu reden, klingt taktlos. Es war das Gegenteil: Sie nahm ihre Zuhörer ernst. Dann fiel der Satz, der bis heute zitiert wird: «Die Wahrheit nämlich ist dem Menschen zumutbar.»\n\nDas Wort «zumutbar» verdient einen zweiten Blick. Es kommt aus der Sprache der Ämter: Ein Arbeitsweg von einer Stunde kann zumutbar sein. In «zumuten» steckt aber auch «Mut». Bachmann sagt nicht, die Wahrheit sei schön oder mache glücklich. Sie sagt nur, man könne sie ertragen.\n\nWelche Wahrheit war gemeint? Bachmann, 1926 in Klagenfurt geboren, war elf, als Hitlers Soldaten einmarschierten. Ihr Vater war schon Jahre früher in die NSDAP eingetreten. In ihrer Erzählung «Unter Mördern und Irren» trifft sich in Wien nach dem Krieg eine Männerrunde, zu der ehemalige Nazis gehören, aber auch Juden. An einem Abend fehlen zwei von ihnen, und bald schwärmen einige vom Krieg. Deutlicher lässt sich kaum zeigen, was Höflichkeit alles verdecken kann.\n\nDennoch ist dem Satz etwas entgegenzuhalten. Ist jede Wahrheit zu jeder Zeit zumutbar? Ein Arzt würde einwenden, es komme darauf an, wie man sie sage. Und wer seine Grobheit gern «Ehrlichkeit» nennt, der könnte glauben, Bachmann habe ihm die Erlaubnis dazu gegeben. Das hat sie nicht. Zumutbar ist die Wahrheit nur, wenn man sie zuerst sich selbst zumutet.\n\n1973 starb Bachmann in Rom, mit 47 Jahren. Trotz aller Fälle, Verben und Vorsilben haben Sie diesen Text bis hierher gelesen; vor einem Jahr hätten Sie es nicht gekonnt. Auch eine fremde Sprache ist eine Zumutung, und offensichtlich eine zumutbare.",
+      "gloss": {
+        "zumutbar": "exigible, que se le puede pedir a uno",
+        "zumuten": "exigirle a alguien (algo difícil)",
+        "zumutung": "exigencia, abuso",
+        "augenlicht": "vista",
+        "bund": "asociación",
+        "kriegsblinden": "ciegos de guerra",
+        "blinden": "ciegos",
+        "verlieh": "otorgaba",
+        "hörspiel": "radioteatro",
+        "ermutige": "alienta",
+        "taktlos": "falto de tacto",
+        "ämter": "oficinas públicas",
+        "mut": "coraje",
+        "steckt": "se esconde",
+        "einmarschierten": "entraron marchando",
+        "mördern": "asesinos",
+        "irren": "locos",
+        "männerrunde": "grupo de hombres",
+        "schwärmen": "(se) entusiasman (hablando de)",
+        "verdecken": "tapar",
+        "grobheit": "grosería",
+        "ehrlichkeit": "sinceridad",
+        "vorsilben": "prefijos",
+        "juden": "judíos",
+        "gemeint": "(war gemeint:) se quería decir",
+        "wahrheit": "verdad",
+        "blick": "mirada",
+        "ehemalige": "antiguos, ex",
+        "offensichtlich": "evidentemente",
+        "umgekehrt": "a la inversa",
+        "aufgehen": "(die Augen aufgehen:) se le abran los ojos",
+        "gegenteil": "contrario",
+        "eingetreten": "entrado (en un partido)",
+        "erzählung": "cuento",
+        "einwenden": "objetar",
+        "ermutigt": "alentado",
+        "nazis": "nazis"
+      },
+      "questions": [
+        [
+          "¿Quiénes formaban el público de Bachmann en Bonn?",
+          [
+            "hombres que habían quedado ciegos en la guerra",
+            "estudiantes de literatura de la universidad",
+            "funcionarios austríacos de visita en Bonn"
+          ],
+          "hombres que habían quedado ciegos en la guerra"
+        ],
+        [
+          "¿Qué muestra la escena de «Unter Mördern und Irren»?",
+          [
+            "que la cortesía tapa lo que algunos piensan de la guerra",
+            "que en Viena ya nadie se acuerda de la guerra",
+            "que los judíos de la mesa no quieren volver más"
+          ],
+          "que la cortesía tapa lo que algunos piensan de la guerra"
+        ],
+        [
+          "¿Qué condición pone el texto para la frase de Bachmann?",
+          [
+            "exigirse la verdad primero a uno mismo",
+            "decirla siempre sin cuidado",
+            "guardarla para los médicos"
+          ],
+          "exigirse la verdad primero a uno mismo"
+        ]
+      ],
+      "vf": [
+        [
+          "Bachmanns Vater war schon in der NSDAP, bevor Hitlers Soldaten einmarschierten.",
+          "richtig"
+        ],
+        [
+          "Bachmann sagt, die Wahrheit mache den Menschen glücklich.",
+          "falsch"
+        ],
+        [
+          "Bachmann hat mit dem Geld aus dem Preis eine Wohnung in Rom gekauft.",
+          "steht nicht im Text"
+        ]
+      ],
+      "hunt": {
+        "label": "Tocá los verbos en Konjunktiv I (lo que dice otro: sei, habe, könne…)",
+        "targets": [
+          "ermutige",
+          "werde",
+          "fordere",
+          "wolle",
+          "sei",
+          "mache",
+          "könne",
+          "komme",
+          "sage",
+          "habe"
+        ]
+      }
     }
   ];
 

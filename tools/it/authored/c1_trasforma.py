@@ -136,12 +136,12 @@ tf(31, 3, "Prometteva sempre: «Ti scriverò». → Prometteva sempre che mi ___
 tf(31, 4, "Dovevi dirmelo prima! → ___ dirmelo prima!", "Avresti dovuto",
    "El reproche por algo que no se hizo: *avresti dovuto* + infinitivo («tendrías que haber…»).")
 tf(31, 5, "Era possibile arrivare in tempo, ma non l'abbiamo fatto. → ___ arrivare in tempo.", "Avremmo potuto",
-   "Posibilidad no aprovechada: *avremmo potuto* + infinitivo («podríamos haber llegado»).")
+   "Posibilidad no aprovechada: *avremmo potuto* + infinitivo («podríamos haber llegado»). En el habla, también *potevamo*.", alt=["Saremmo potuti", "Saremmo potute", "Potevamo"])
 tf(31, 6, "Ho fatto male a non ascoltarti. → ___ ascoltarti.", "Avrei dovuto",
-   "Arrepentimiento: *avrei dovuto* + infinitivo = «tendría que haberte escuchado».")
+   "Arrepentimiento: *avrei dovuto* + infinitivo = «tendría que haberte escuchado». En el habla, también *dovevo*.", alt=["Dovevo"])
 tf(31, 7, "Volevo venire, ma non ho potuto. → ___ venire, ma non ho potuto.", "Avrei voluto",
    "Deseo no cumplido: *avrei voluto* o *sarei voluto venire* (con un verbo de movimiento, el auxiliar puede ser *essere*).",
-   alt=["Sarei voluto", "Sarei voluta"])
+   alt=["Sarei voluto", "Sarei voluta", "Mi sarebbe piaciuto"])
 tf(31, 8, "Secondo la polizia, il ladro è fuggito in moto. → Il ladro ___ in moto, secondo la polizia.", "sarebbe fuggito",
    "En la prensa, el *condizionale passato* marca una noticia no confirmada: *sarebbe fuggito* = «habría huido».")
 tf(31, 9, "Secondo alcune fonti, il ministro ha dato le dimissioni. → Il ministro ___ le dimissioni, secondo alcune fonti.", "avrebbe dato",
@@ -179,7 +179,7 @@ tf(33, 1, "Non ho tempo, quindi non ti aiuto. → Se ___ tempo, ti aiuterei.", "
 tf(33, 2, "Non sei venuto e non l'hai conosciuta. → Se ___ venuto, l'avresti conosciuta.", "fossi",
    "Irreal en el pasado: *se* + congiuntivo trapassato (*fossi venuto*) + condizionale passato.")
 tf(33, 3, "Piove: non usciamo. → Se non ___, usciremmo.", "piovesse",
-   "Tipo II: *se non piovesse, usciremmo*. Nunca condicional después de *se*.")
+   "Tipo II: *se non piovesse, usciremmo*. Nunca condicional después del *se* que pone una condición.")
 tf(33, 4, "Non ha studiato; adesso non trova lavoro. → Se ___, adesso troverebbe lavoro.", "avesse studiato",
    "Período mixto: condición pasada (trapassato) y consecuencia presente (condizionale presente).")
 tf(33, 5, "Con più soldi comprerei una casa. → Se ___ più soldi, comprerei una casa.", "avessi",
@@ -204,9 +204,9 @@ tf(34, 3, "Ti presento Marco. Lavoro con Marco. → Ti presento Marco, ___ lavor
 tf(34, 4, "È arrivato tardi, e questo mi ha fatto arrabbiare. → È arrivato tardi, ___ mi ha fatto arrabbiare.", "il che",
    "*Il che* retoma toda la frase anterior, como «lo cual»: sin preposición, y siempre con el artículo.", alt=["cosa che"], prompt=_P34)
 tf(34, 5, "Non capisco la cosa che dici. → Non capisco ___ dici.", "quello che",
-   "«Lo que» se dice *quello che* o *ciò che*: el calco «lo che» no existe.", alt=["ciò che", "quel che"])
+   "«Lo que» se dice *quello che* o *ciò che*: el calco «lo che» no existe.", alt=["ciò che", "quel che", "cosa", "che cosa"])
 tf(34, 6, "La ragazza a cui ho scritto non ha risposto. → La ragazza ___ ho scritto non ha risposto.", "alla quale",
-   "*A cui* = *alla quale*: preposición + artículo que concuerda con *ragazza*.")
+   "*A cui* = *alla quale*: preposición + artículo que concuerda con *ragazza*. En la lengua escrita también vale *cui* sin *a*.", alt=["cui"])
 tf(34, 7, "Il motivo per il quale sono qui è semplice. → Il motivo ___ sono qui è semplice.", "per cui",
    "Con preposición, *il quale* y *cui* se alternan: *per il quale* o *per cui*. *Il motivo per cui* es la forma más frecuente.")
 tf(34, 8, "Le persone che hanno partecipato riceveranno un attestato. → Chi ___ riceverà un attestato.", "ha partecipato",
@@ -271,7 +271,7 @@ tf(37, 1, "Nel 1946 gli italiani hanno votato per la Repubblica. → Nel 1946 gl
 tf(37, 2, "Dante è nato a Firenze nel 1265. → Dante ___ a Firenze nel 1265.", "nacque",
    "*Nascere* es irregular: *nacqui, nascesti, nacque*.", prompt=P_REM)
 tf(37, 3, "Quando ha finito, è uscito. → Appena ___, uscì.", "ebbe finito",
-   "Trapassato remoto: solo después de *appena, dopo che, quando* y con la principal en passato remoto.", prompt=P_REM)
+   "Trapassato remoto: solo después de *appena, dopo che, quando* y con la principal en passato remoto.", prompt=P_REM, alt=["finì"])
 tf(37, 4, "Colombo ha scoperto l'America nel 1492. → Colombo ___ l'America nel 1492.", "scoprì",
    "*Scoprire*: regular en el remoto, *scoprì*, con tilde.", prompt=P_REM)
 tf(37, 5, "Garibaldi è partito da Quarto con mille volontari. → Garibaldi ___ da Quarto con mille volontari.", "partì",
@@ -288,13 +288,13 @@ tf(37, 9, "La guerra è finita nel 1945. → La guerra ___ nel 1945.", "finì",
 # --------------------------------------------------------------------------
 # 38 · discorso diretto ↔ indiretto
 # --------------------------------------------------------------------------
-tf(38, 1, "Luca: «Sono stanco». → Luca ha detto che ___ stanco.", "era",
+tf(38, 1, "Luca, ieri: «Sono stanco». → Ieri Luca ha detto che ___ stanco.", "era",
    "Presente del directo → imperfetto en el indirecto con verbo introductor en pasado.", prompt=P_IND)
 tf(38, 2, "Anna: «Ho perso il treno». → Anna ha detto che ___ il treno.", "aveva perso",
    "Passato prossimo → trapassato prossimo: *aveva perso*.", prompt=P_IND)
 tf(38, 3, "Il capo: «Domani non verrò». → Il capo ha detto che ___ non sarebbe venuto.", "il giorno dopo",
    "Los deícticos cambian: *domani* → *il giorno dopo* (o *l'indomani*); el futuro → *sarebbe venuto*.",
-   alt=["l'indomani", "il giorno seguente"], prompt=P_IND)
+   alt=["l'indomani", "il giorno seguente", "il giorno successivo"], prompt=P_IND)
 tf(38, 4, "Mia madre: «Chiudi la finestra!» → Mia madre mi ha detto ___ la finestra.", "di chiudere",
    "Imperativo del directo → *di* + infinitivo.", prompt=P_IND)
 tf(38, 5, "Marta: «Che ore sono?» → Marta mi ha chiesto che ore ___.", "fossero",
@@ -321,18 +321,18 @@ tf(40, 2, "Il parrucchiere mi ha tagliato i capelli. → Mi ___ tagliare i capel
 tf(40, 3, "Ho permesso a mio figlio di uscire. → ___ uscire mio figlio.", "Ho lasciato",
    "*Lasciare* + infinitivo = permitir: *ho lasciato uscire mio figlio*.")
 tf(40, 4, "Il professore ci obbliga a studiare tutti i giorni. → Il professore ci ___ tutti i giorni.", "fa studiare",
-   "*Fare* + infinitivo también es obligar: *ci fa studiare*.")
+   "*Fare* + infinitivo también es obligar: *ci fa studiare*.", alt=["costringe a studiare"])
 tf(40, 5, "Ho fatto leggere la lettera a Luca. → (con dos pronombres) ___ fatta leggere.", "Gliel'ho",
    "Con dos complementos, la persona pasa a indirecto (*gli*) y se combina: *gliel'ho fatta leggere* (el participio concuerda con *la lettera*).",
    alt=["Gliela ho"])
 tf(40, 6, "Non permettono ai clienti di entrare con il cane. → Non ___ entrare i clienti con il cane.", "lasciano",
-   "Permiso (o prohibición) → *lasciare*, no *fare*.")
+   "Permiso (o prohibición) → *lasciare*. En negativo también se dice *non fanno entrare*.", alt=["fanno"])
 tf(40, 7, "L'impiegato mi ha costretto ad aspettare un'ora. → L'impiegato mi ___ un'ora.", "ha fatto aspettare",
    "*Fare aspettare qualcuno* = hacer esperar. El pronombre va delante de *fare*: *mi ha fatto aspettare*.")
 tf(40, 8, "Un architetto costruirà la nostra casa (su nostro incarico). → ___ costruire la casa da un architetto.", "Faremo",
    "Encargar un trabajo: *faremo costruire la casa*. Quien la construye, con *da*.")
 tf(40, 9, "Lascia che ti aiuti. → ___ aiutare.", "Lasciati",
-   "*Lasciarsi* + infinitivo: *lasciati aiutare* = «dejate ayudar». En el imperativo, el pronombre va pegado.")
+   "*Lasciarsi* + infinitivo: *lasciati aiutare* = «dejate ayudar». En el imperativo, el pronombre va pegado.", alt=["Fatti"])
 tf(40, 10, "Dimmi com'è andata. → ___ sapere com'è andata.", "Fammi",
    "*Fammi sapere* = «avisame, contame»: literalmente, «hacé que yo sepa».")
 
@@ -353,7 +353,7 @@ tf(41, 5, "Abbiamo guardato i bambini che giocavano. → Abbiamo guardato ___ i 
 tf(41, 6, "Ho visto che qualcuno entrava in cortile. → Ho visto ___ qualcuno in cortile.", "entrare",
    "*Ho visto entrare qualcuno*: con percepción directa, el infinitivo reemplaza la completiva.", prompt=_P41)
 tf(41, 7, "Li ho sentiti cantare. → Ho sentito che ___.", "cantavano",
-   "Al revés: el infinitivo vuelve a ser un verbo conjugado, en imperfetto (acción en curso).", prompt=_P41)
+   "Al revés: el infinitivo vuelve a ser un verbo conjugado, en imperfetto (acción en curso).", alt=["stavano cantando"], prompt=_P41)
 tf(41, 8, "Ascoltavo la pioggia che cadeva sul tetto. → Ascoltavo la pioggia ___ sul tetto.", "cadere",
    "*Ascoltare* + infinitivo: *ascoltavo la pioggia cadere*.", prompt=_P41)
 
@@ -389,7 +389,7 @@ tf(43, 3, "È importante che si mangi bene. → ___ bene è importante.", "Mangi
 tf(43, 4, "Prima che tu esca, chiudi la finestra. → Prima ___, chiudi la finestra.", "di uscire",
    "Mismo sujeto (tú): *prima di* + infinitivo.", prompt=P_IMP)
 tf(43, 5, "È uscito e non ha detto niente. → È uscito senza ___ niente.", "dire",
-   "*Senza* + infinitivo, como «sin decir»: con *senza* ya no hace falta *non*.")
+   "*Senza* + infinitivo, como «sin decir»: con *senza* ya no hace falta *non*.", alt=["aver detto", "avere detto"])
 tf(43, 6, "L'hanno punito perché era arrivato tardi. → L'hanno punito per ___ arrivato tardi.", "essere",
    "Causal implícita: *per* + infinitivo compuesto (*per essere arrivato*).")
 tf(43, 7, "Si prega di non toccare le opere. → Non ___ le opere.", "toccare",
@@ -404,13 +404,13 @@ tf(44, 1, "Siccome era stanco, è andato a letto presto. → ___ stanco, è anda
    "Causal implícita con gerundio: *essendo stanco*.", prompt=P_IMP)
 tf(44, 2, "Dopo che ebbe finito i compiti, uscì. → ___ i compiti, uscì.", "Finiti",
    "Participio absoluto: concuerda con el objeto (*i compiti* → *finiti*). También *avendo finito*.",
-   alt=["Avendo finito"], prompt=P_IMP)
+   alt=["Avendo finito", "Dopo aver finito", "Dopo avere finito", "Una volta finiti"], prompt=P_IMP)
 tf(44, 3, "Mentre tornavo a casa, ho visto un incidente. → ___ a casa, ho visto un incidente.", "Tornando",
    "Simultaneidad con el mismo sujeto: gerundio simple.", prompt=P_IMP)
 tf(44, 4, "Anche se sa la verità, non dice niente. → Pur ___ la verità, non dice niente.", "sapendo",
    "Concesiva implícita: *pur* + gerundio.", prompt=P_IMP)
-tf(44, 5, "Quando la riunione è finita, tutti sono usciti. → ___ la riunione, tutti sono usciti.", "Finita",
-   "Participio absoluto con su propio sujeto: *finita la riunione*.")
+tf(44, 5, "Quando la riunione è finita, tutti sono usciti. → ___ la riunione, tutti sono usciti. (con un participio)", "Finita",
+   "Participio absoluto con su propio sujeto: *finita la riunione*.", alt=["Terminata", "Conclusa"])
 tf(44, 6, "Se studi un po' ogni giorno, impari presto. → ___ un po' ogni giorno, impari presto.", "Studiando",
    "Condición implícita con gerundio: *studiando un po' ogni giorno*.", prompt=P_IMP)
 tf(44, 7, "Poiché aveva perso le chiavi, ha dormito da un'amica. → ___ le chiavi, ha dormito da un'amica.", "Avendo perso",
@@ -452,7 +452,7 @@ tf(46, 2, "una parola volgare → una ___", "parolaccia", "*-accio/-accia*: desp
 tf(46, 3, "un libro grande e pesante → un ___", "librone", "*-one*: aumentativo, casi siempre en masculino.", prompt=_P46)
 tf(46, 4, "un tempo brutto → un ___", "tempaccio", "*-accio*: despectivo, *tempaccio* es un tiempo feo, de perros.", prompt=_P46)
 tf(46, 5, "un ragazzo grande e grosso → un ___", "ragazzone", "*Ragazzone*: un muchacho grandote.", prompt=_P46)
-tf(46, 6, "una piccola pausa → una ___", "pausetta", "Diminutivo coloquial: *una pausetta*, *un caffettino*.", prompt=_P46)
+tf(46, 6, "una piccola pausa → una ___", "pausetta", "Diminutivo coloquial: *una pausetta*, *un caffettino*.", prompt=_P46, alt=["pausina"])
 
 # --------------------------------------------------------------------------
 # 47 · numerali, misure e quantità
@@ -544,8 +544,8 @@ tf(51, 4, "Non abbiamo prenotato e ora non c'è posto. → Se ___, ora ci sarebb
    "Período mixto: trapassato en la condición, condicional presente en la consecuencia.")
 tf(51, 5, "Il tecnico ha installato la caldaia su nostra richiesta. → ___ installare la caldaia dal tecnico.", "Abbiamo fatto",
    "Causativo en passato prossimo: *abbiamo fatto installare*.")
-tf(51, 6, "Quando la lezione è finita, gli studenti sono usciti. → ___ la lezione, gli studenti sono usciti.", "Finita",
-   "Participio absoluto concordado con *la lezione*.", alt=["Terminata"])
+tf(51, 6, "Quando la lezione è finita, gli studenti sono usciti. → ___ la lezione, gli studenti sono usciti. (con un participio)", "Finita",
+   "Participio absoluto concordado con *la lezione*.", alt=["Terminata", "Conclusa"])
 tf(51, 7, "Le vendite sono crollate e l'azienda chiude. → Il ___ delle vendite porta l'azienda alla chiusura.", "crollo",
    "Nominalización: *crollare* → *il crollo*.", prompt=_P49)
 tf(51, 8, "Credo che abbiano già deciso. → Credevo che ___ già deciso.", "avessero",
@@ -628,8 +628,8 @@ er(9, 42, "preposizione", "Mio padre ha smesso a fumare dieci anni fa.", "a", "d
 er(10, 42, "preposizione", "La riunione la quale ho partecipato è durata tre ore.", "la quale", "alla quale",
    "*Partecipare a* → *alla quale* (o *a cui*). El relativo conserva la preposición del verbo.")
 er(11, 43, "tempo_verbale", "Dopo mangiare siamo andati a fare una passeggiata.", "Dopo mangiare", "Dopo aver mangiato",
-   "*Dopo* + infinitivo compuesto: *dopo aver mangiato*. «Después de comer» no se calca.",
-   goodAlt=["Dopo avere mangiato", "Dopo pranzo"])
+   "*Dopo* + infinitivo compuesto: *dopo aver mangiato* (o la frase hecha *dopo mangiato*). «Después de comer» no se calca.",
+   goodAlt=["Dopo avere mangiato", "Dopo mangiato", "Dopo pranzo"])
 er(12, 43, "congiuntivo", "Aspetto che mi rispondi entro domani.", "rispondi", "risponda",
    "*Aspettare che* + congiuntivo: *aspetto che tu mi risponda*.")
 er(13, 44, "parola_spagnola", "Nonostante la pioggia, la gente segue camminando in centro.", "segue camminando", "continua a camminare",
@@ -648,7 +648,7 @@ er(19, 48, "pronome", "È qui dove abito da dieci anni.", "dove", "che",
    "La frase escindida lleva siempre *che*: *è qui che abito*. «Es aquí donde vivo» no se calca.")
 er(20, 48, "persona_verbale", "Sono stata io che ha rotto il vaso.", "ha", "ho",
    "En la escindida con *che*, el verbo concuerda con el foco: *sono stata io che ho rotto* (o *io a rompere*).")
-er(21, 49, "congiuntivo", "Ti lascio le chiavi affinché puoi entrare quando vuoi.", "puoi", "possa",
+er(21, 49, "congiuntivo", "Ti lascio le chiavi affinché tu puoi entrare quando vuoi.", "puoi", "possa",
    "*Affinché* (= *perché* final) rige congiuntivo: *affinché tu possa entrare*.")
 er(22, 49, "congiuntivo", "Qualora avete bisogno di aiuto, chiamate questo numero.", "avete", "abbiate",
    "*Qualora* («en caso de que») rige congiuntivo: *qualora abbiate bisogno* (o *aveste*).", goodAlt=["aveste"])
@@ -659,5 +659,5 @@ er(24, 50, "falso_amico", "Il suo discorso è stato troppo largo e noioso.", "la
 er(25, 51, "lessico", "Dai dati dell'indagine possiamo togliere alcune conclusioni.", "togliere", "trarre",
    "La colocación es *trarre conclusioni* (sacar conclusiones). *Togliere* es sacar en el sentido de quitar.")
 er(26, 51, "lessico", "In questo progetto la scuola ha fatto un ruolo fondamentale.", "fatto", "svolto",
-   "Colocación: *svolgere* (o *avere*) *un ruolo*, «desempeñar un papel». *Fare la parte* es solo del teatro.",
+   "Colocación: *svolgere* (o *avere*) *un ruolo*, «desempeñar un papel». *Fare un ruolo* es calco: con *fare* se dice *fare la propria parte*.",
    goodAlt=["avuto", "giocato"])

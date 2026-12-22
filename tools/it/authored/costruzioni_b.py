@@ -211,7 +211,8 @@ ty(40, T_RISP, "Quante bottiglie di vino hanno bevuto a cena? (tre)",
    ["Ne hanno bevute tre", "Hanno bevuto tre bottiglie"],
    NE_PART + "*bottiglie*, femenino plural: *ne hanno bevute tre*. Concuerda con lo contado, no con el *vino*.")
 ty(40, T_RISP, "Ti sei ricordato del compleanno di Anna? (sì, per fortuna)",
-   yn("Sì", "per fortuna me ne sono ricordato") + yn("Sì", "me ne sono ricordato, per fortuna"),
+   yn("Sì", "per fortuna me ne sono ricordato") + yn("Sì", "me ne sono ricordato, per fortuna") +
+   yn("Sì", "per fortuna me ne sono ricordata") + yn("Sì", "me ne sono ricordata, per fortuna"),
    "*ricordarsi di* algo: el reflexivo *mi* + *ne* (de eso) dan *me ne*. Como es reflexivo, auxiliar *essere* "
    "y participio con el sujeto: *me ne sono ricordato* (*ricordata* si sos mujer).")
 ty(40, T_RISP, "Sei riuscito a finire il progetto? (sì, alla fine)",
@@ -228,10 +229,11 @@ ANDAR = ("*andarsene* (irse) lleva los dos pronombres y en pasado va con *essere
 # --- 22 -------------------------------------------------------------------
 tr(22, T_PRON, "Me fui temprano de la fiesta.",
    _combo("Me ne sono ", ["andato", "andata"], " presto dalla festa") +
-   _combo("Dalla festa me ne sono ", ["andato", "andata"], " presto"),
+   _combo("Dalla festa me ne sono ", ["andato", "andata"], " presto") +
+   ["Sono andato via presto dalla festa", "Sono andata via presto dalla festa"],
    ANDAR + " ✗ «Mi sono andato» no existe: el *ne* no se cae.")
 tr(22, T_PRON, "¡Lo logramos!",
-   ["Ce l'abbiamo fatta!", "Ce l'abbiamo fatta"],
+   ["Ce l'abbiamo fatta!", "Ce l'abbiamo fatta", "Ci siamo riusciti!", "Ci siamo riuscite!"],
    "«Lograrlo» es *farcela*: *ce la facciamo* → *ce l'abbiamo fatta*. La *la* se apostrofa ante *abbiamo* y el participio "
    "termina en *-a*. ✗ «L'abbiamo fatto» es «lo hicimos», otra cosa.")
 ty(22, T_PRON, "Me ne vado.",
@@ -240,10 +242,12 @@ ty(22, T_PRON, "Me ne vado.",
 
 # --- 30 -------------------------------------------------------------------
 tr(30, T_PRON, "Se fueron sin saludar.",
-   _combo("Se ne sono ", ["andati", "andate"], " senza salutare"),
+   _combo("Se ne sono ", ["andati", "andate"], " senza salutare") +
+   ["Sono andati via senza salutare", "Sono andate via senza salutare"],
    ANDAR + " En tercera persona, *se ne sono andati* (*andate* si son todas mujeres). Y *senza* + infinitivo, como en castellano.")
 tr(30, T_PRON, "¿Al final pudiste? (a una amiga que tenía un examen difícil)",
-   ["Alla fine ce l'hai fatta?", "Ce l'hai fatta alla fine?", "Ce l'hai fatta?"],
+   ["Alla fine ce l'hai fatta?", "Ce l'hai fatta alla fine?", "Ce l'hai fatta?",
+    "Alla fine ci sei riuscita?", "Ci sei riuscita alla fine?", "Ci sei riuscita?"],
    "*farcela* en passato prossimo: *ce l'hai fatta*, con *avere* y el participio en *-a*, que concuerda con esa *la* fija, "
    "no con tu amiga.")
 fx(30, T_PRON, "participio_accordo", "Era difficilissimo, ma alla fine ce l'ho fatto.", "fatto", "fatta",
@@ -251,14 +255,15 @@ fx(30, T_PRON, "participio_accordo", "Era difficilissimo, ma alla fine ce l'ho f
    "lo diga un hombre o una mujer.")
 tr(30, T_PRON, "No te lo tomes a mal.",
    ["Non prendertela", "Non te la prendere", "Non prendertela!", "Non te la prendere!",
-    "Non prendertela a male", "Non te la prendere a male"],
+    "Non prendertela a male", "Non te la prendere a male", "Non prenderla male", "Non la prendere male"],
    "«Tomárselo a mal» es *prendersela*. En el imperativo negativo de *tu* los pronombres van delante (*non te la prendere*) "
    "o pegados al infinitivo (*non prendertela*): valen las dos.")
 
 # --- 38 -------------------------------------------------------------------
 tr(38, T_PRON, "Me dijo que se había ido temprano.",
    _combo(["Mi ha detto che ", "Mi disse che "], ["se ne era andato", "se n'era andato", "se ne era andata", "se n'era andata"],
-          " presto"),
+          " presto") +
+   ["Mi ha detto che era andato via presto", "Mi ha detto che era andata via presto", "Mi disse che era andato via presto", "Mi disse che era andata via presto"],
    "En el discurso indirecto el pasado retrocede al trapassato: *se ne era andato*. Los pronombres de *andarsene* "
    "quedan delante del auxiliar, y *ne* se puede apostrofar: *se n'era andato*.")
 ty(38, T_PRON, "Non ce la faccio.",
@@ -266,7 +271,8 @@ ty(38, T_PRON, "Non ce la faccio.",
    "*farcela* va con *avere*: *ce la faccio* → *ce l'ho fatta*. ✗ «Non ce l'ho fatto»: el participio concuerda "
    "con la *la* y termina siempre en *-a*.", prompt=PP)
 tr(38, T_PRON, "Se ofendió porque no la invité.",
-   ["Se l'è presa perché non l'ho invitata", "Se l'è presa perché non l'avevo invitata"],
+   ["Se l'è presa perché non l'ho invitata", "Se l'è presa perché non l'avevo invitata",
+    "Si è offesa perché non l'ho invitata", "Si è offesa perché non l'avevo invitata"],
    "*prendersela* (ofenderse) es reflexivo: va con *essere* (*se l'è presa*) y el participio en *-a*. "
    "Y *l'ho invitata* concuerda con *la* (ella).")
 
@@ -276,11 +282,11 @@ ty(45, T_PRON, "Me la cavo da sola.",
    "*cavarsela* (arreglárselas) es reflexivo: va con *essere* y el participio concuerda con la *la* fija: "
    "*me la sono cavata*. ✗ «Me l'ho cavata» mezcla el auxiliar de *avere*.", prompt=PP)
 tr(45, T_PRON, "¿Estás enojado conmigo?",
-   ["Ce l'hai con me?", "Ce l'hai con me"],
-   "«Estar enojado con alguien» es *avercela con qualcuno*: *ce l'hai con me?*. No se arma con *arrabbiato*: "
-   "es una de esas expresiones que se aprenden enteras.")
+   ["Ce l'hai con me?", "Ce l'hai con me", "Sei arrabbiato con me?", "Sei arrabbiata con me?"],
+   "«Estar enojado con alguien» es *avercela con qualcuno*: *ce l'hai con me?*. También vale *sei arrabbiato con me?*, "
+   "pero *avercela* es la expresión de todos los días: se aprende entera.")
 tr(45, T_PRON, "No me animé a decírselo.",
-   ["Non me la sono sentita di dirglielo"],
+   ["Non me la sono sentita di dirglielo", "Non ho avuto il coraggio di dirglielo", "Non ho osato dirglielo"],
    "«Animarse a» es *sentirsela di*: reflexivo, con *essere* y participio en *-a* (*me la sono sentita*). "
    "Y «decírselo» a él o a ella es *dirglielo*, pegado al infinitivo.")
 fx(45, T_PRON, "ausiliare", "Ieri Marco se l'ha presa con me per niente.", "l'ha", "l'è",
@@ -290,7 +296,8 @@ fx(45, T_PRON, "ausiliare", "Ieri Marco se l'ha presa con me per niente.", "l'ha
 # --- 48 -------------------------------------------------------------------
 tr(48, T_PRON, "Nos fuimos antes del final.",
    _combo("Ce ne siamo ", ["andati", "andate"], " prima della fine") +
-   _combo("Ce ne siamo ", ["andati", "andate"], " prima che finisse"),
+   _combo("Ce ne siamo ", ["andati", "andate"], " prima che finisse") +
+   ["Siamo andati via prima della fine", "Siamo andate via prima della fine"],
    ANDAR + " Con *noi*, el *ci* pasa a *ce* delante de *ne*: *ce ne siamo andati*.")
 tr(48, T_PRON, "Al final se las arreglaron solos.",
    ["Alla fine se la sono cavata da soli", "Se la sono cavata da soli"],

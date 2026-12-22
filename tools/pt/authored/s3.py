@@ -596,7 +596,7 @@ cl(0, "Se o Brasil não ___ (ter) escravidão por mais de três séculos, seria 
    "se + tivesse + participio (tido). Brasil fue el último país de América en abolir la esclavitud (1888).")
 cl(1, "O voo já pousou: espero que ela ___ (chegar) bem a Salvador. (que haya llegado)", "tenha chegado",
    "Deseo de hoy sobre algo que ya pasó: subjuntivo perfeito (tenha chegado).")
-cl(1, "Quando vocês ___ (ler) o livro, a gente discute.", "tiverem lido",
+cl(1, "Quando vocês ___ (ler, «hayan leído») o livro, a gente discute.", "tiverem lido",
    "Acción futura ya terminada antes de otra: quando + tiver + participio.")
 cl(1, "Amanhã, às oito, o bloco já ___ (passar). (habrá pasado)", "terá passado",
    "Futuro composto: habrá pasado. En el habla, já vai ter passado.",
@@ -736,7 +736,7 @@ ch(2, "O ministro ___ que não haveria aumento de impostos.", ["afirmou", "pergu
 cl(0, "«Saio da vida para entrar na história.» → Na carta-testamento, Vargas escreveu que ___ (sair) da vida para entrar na história.", "saía",
    "Presente → imperfeito: saio → saía. La frase es real: cierra la carta-testamento de Getúlio Vargas (1954).")
 cl(0, "«Não vou ao ensaio.» → A Bia avisou que não ___ (ir) ao ensaio.", "ia",
-   "vou → ia.")
+   "vou → ia (también vale *iria*).", alt=["iria"])
 cl(0, "«Já vi esse filme.» → O Lucas disse que já ___ (ver) aquele filme.", "tinha visto",
    "vi → tinha visto (y esse → aquele).",
    alt=["havia visto"])
@@ -912,7 +912,8 @@ cl(1, "___ (contar) que D. Pedro gritou «Independência ou morte!» às margens
 tr(0, "Se alquilan departamentos.", "Alugam-se apartamentos",
    "Pasiva con se en plural: alugam-se.")
 tr(0, "Se necesitan mozos.", "Precisa-se de garçons",
-   "precisar de: singular aunque sean varios.")
+   "precisar de: singular aunque sean varios. En los carteles también: *procuram-se garçons*.",
+   alt=["Necessita-se de garçons", "Procuram-se garçons"])
 trv(0, "Acá se habla español.",
     "Con «aqui» delante, el se va antes del verbo: aqui se fala.",
     ["Aqui se fala espanhol", "Fala-se espanhol aqui", "Aqui se fala castelhano"])
@@ -927,7 +928,8 @@ trv(1, "Me robaron el celular.",
     ["Roubaram", "Me roubaram"], " ", ["o meu celular", "meu celular", "o celular"])
 trv(1, "Te llamaron del banco.",
     "ligar para alguém: ligaram pra você (o te ligaram).",
-    ["Ligaram pra você", "Ligaram para você", "Te ligaram", "Ligaram-te"], " do banco")
+    ["Ligaram pra você do banco", "Ligaram para você do banco", "Ligaram do banco pra você",
+     "Ligaram do banco para você", "Te ligaram do banco", "Ligaram-te do banco"])
 trv(1, "Se vive bien en Río.",
     "Impersonal: vive-se bem; en el habla, a gente vive / você vive.",
     ["Vive-se bem", "Se vive bem", "A gente vive bem", "Você vive bem"], " no Rio")
@@ -1081,7 +1083,7 @@ trv(1, "(Texto formal) Tengo que venderlo.",
     ["Tenho de", "Tenho que", "Preciso"], " vendê-lo")
 trv(1, "(Texto formal) Le diré la verdad.",
     "Futuro sin atractor: dir-lhe-ei. Con el pronombre sujeto delante se admite eu lhe direi.",
-    ["Dir-lhe-ei", "Eu lhe direi", "Direi a ele", "Direi a ela"], " a verdade")
+    ["Dir-lhe-ei", "Eu lhe direi", "Direi a ele", "Direi a ela", "Vou lhe dizer", "Eu vou lhe dizer", "Vou dizer-lhe"], " a verdade")
 trv(2, "(Habla) Te voy a llamar mañana.",
     "En Brasil: vou te ligar (el pronombre antes del verbo principal).",
     ["Vou te ligar", "Eu vou te ligar", "Vou ligar pra você", "Vou ligar para você", "Eu vou ligar pra você"], " amanhã")
@@ -1207,9 +1209,9 @@ cl(1, "Desmataram a encosta; ___ (por lo tanto), houve deslizamento.", "portanto
 cl(1, "Não trouxe dinheiro; ___ (por eso), não comprei nada.", "por isso",
    "Consecuencia: por isso.", alt=["portanto", "então", "logo"], prompt=_CO34)
 cl(1, "___ (dado que) o esgoto não é tratado, a baía sofre.", "Uma vez que",
-   "Causa al inicio: uma vez que, visto que, já que, como.", alt=["Visto que", "Já que", "Como"], prompt=_CO34)
+   "Causa al inicio: uma vez que, visto que, dado que, já que, como.", alt=["Visto que", "Dado que", "Já que", "Como"], prompt=_CO34)
 cl(1, "Fica mais um pouco, ___ (que, pues) ainda é cedo.", "pois",
-   "Explicativo: pois (al inicio de la explicación) = porque.", alt=["porque", "já que"], prompt=_CO34)
+   "Explicativo: pois (al inicio de la explicación) = porque. Al hablar, también *que*.", alt=["porque", "já que", "que"], prompt=_CO34)
 cl(2, "Ela é carioca, ___ (o sea), ama praia.", "ou seja",
    "Reformulación: ou seja, isto é, quer dizer.", alt=["isto é", "quer dizer"], prompt=_CO34)
 cl(2, "É barato e, ___ (además), fica perto do metrô.", "além disso",
@@ -1319,7 +1321,7 @@ ch(0, "Assistimos ___ jogo no Maracanã.", ["ao", "o", "no"], "ao",
 ch(0, "Os motoristas devem obedecer ___ sinais de trânsito.", ["aos", "os", "nos"], "aos",
    "obedecer a: obedecer aos sinais.")
 ch(0, "Prefiro samba ___ funk.", ["a", "do que", "que"], "a",
-   "preferir X a Y: prefiro samba a funk. «Do que» es calco de «más que».")
+   "preferir X a Y: prefiro samba a funk. «Do que» es del habla; la norma pide *a*.")
 ch(0, "A Bia namora ___ Rafa há dois anos.", ["o", "com o", "ao"], "o",
    "namorar alguém, sin preposición en la norma: namora o Rafa (o = artículo). Al hablar, «namorar com» es muy común.",
    prompt="Elegí la forma de la norma culta.")
@@ -1348,12 +1350,13 @@ cl(0, "Assistimos ___ desfile das escolas de samba na Sapucaí.", "ao",
    "*Assistir* con el sentido de «ver un espectáculo» pide *a*: *assistir ao desfile*. Sin preposición (*assistir o paciente*) es «asistir, atender».", prompt=_CP)
 cl(0, "Os filhos devem obedecer ___ pais?", "aos",
    "*Obedecer* pide *a* (objeto indirecto), que se contrae con el artículo: *obedecer aos pais*. En español también «obedecer a los padres».", prompt=_CP)
-cl(0, "Prefiro cinema ___ teatro.", "ao",
-   "preferir X a Y: a + o teatro = ao teatro.", prompt=_CP)
+cl(0, "Prefiro o cinema ___ teatro.", "ao",
+   "preferir X a Y: o cinema lleva artículo, o teatro también: a + o = ao teatro.", prompt=_CP)
 cl(0, "Clarice Lispector casou ___ um diplomata e morou anos fora do Brasil.", "com",
    "casar com. Clarice vivió en Italia, Suiza, Inglaterra y Estados Unidos por el trabajo de su marido.", prompt=_CP)
 cl(1, "Espero ___ ônibus há meia hora.", "o",
-   "esperar lleva objeto directo: espero o ônibus. Lo que falta es el artículo.",
+   "esperar lleva objeto directo: espero o ônibus. También existe *esperar por*: espero pelo ônibus.",
+   alt=["pelo", "um"],
    prompt="Completá con la palabra que falta (preposición o artículo).")
 cl(1, "Convidei ___ Lucas para o churrasco.", "o",
    "convidar alguém: sin «a» personal. Delante del nombre, artículo: o Lucas.",
@@ -1374,7 +1377,7 @@ trv(0, "Prefiero la playa a la montaña.",
     "Prefiro ", ["praia a montanha", "a praia à montanha", "a praia a montanha"])
 trv(0, "Bia está de novia con Rafa.",
     "namorar alguém: sin «com».",
-    ["A Bia namora o Rafa", "Bia namora Rafa", "A Bia namora Rafa", "Bia namora o Rafa"])
+    ["A Bia ", "Bia "], ["namora ", "está namorando "], ["o Rafa", "Rafa"])
 trv(0, "Vimos el partido en el Maracaná.",
     "Norma: assistir ao jogo; habla: assistir o jogo o ver o jogo.",
     ["Assistimos ao jogo", "Nós assistimos ao jogo", "A gente assistiu ao jogo", "Assistimos o jogo",
@@ -1504,7 +1507,7 @@ cl(0, "Voltamos ___ meio-dia.", "ao",
    "meio-dia es masculino: ao meio-dia (pero à meia-noite).", prompt=_CRC)
 cl(1, "Disse isso ___ ela.", "a",
    "Ante pronombre personal nunca hay crase: a ela.", prompt=_CRC)
-cl(1, "Falou ___ pessoas importantes.", "a",
+cl(1, "Falou ___ pessoas importantes. (a algunas, sin decir cuáles)", "a",
    "Plural sin artículo: a pessoas (si hubiera artículo, sería às pessoas).", prompt=_CRC)
 cl(1, "Nunca fui ___ Salvador.", "a",
    "Salvador va sin artículo (volto de Salvador): a Salvador.", prompt=_CRC)
@@ -1529,7 +1532,9 @@ trv(1, "Le di el libro a ella.",
      "Eu dei o livro para ela", "Eu lhe dei o livro"])
 trv(1, "Mañana voy a Lapa y después a Copacabana.",
     "à Lapa (volto da Lapa), a Copacabana (volto de Copacabana).",
-    "Amanhã ", ["vou", "eu vou"], " à Lapa e depois ", ["", "vou "], "a Copacabana")
+    "Amanhã ", ["vou", "eu vou"],
+    [" à Lapa e depois a Copacabana", " à Lapa e depois vou a Copacabana",
+     " para a Lapa e depois para Copacabana", " pra Lapa e depois pra Copacabana"])
 trv(2, "Ponete cómodo.",
     "Locución: à vontade.",
     ["Fique", "Fica"], " à vontade")
@@ -1648,11 +1653,11 @@ cl(1, "Agora eu ___ (propor) um brinde aos noivos!", "proponho",
    "Presente como pôr: ponho → proponho.")
 cl(1, "Se você ___ (supor) que é fácil, vai se enganar.", "supuser",
    "Futuro do subjuntivo como pôr: puser → supuser.")
-cl(1, "Chico Buarque ___ (compor) canções contra a censura durante a ditadura.", "compôs",
+cl(1, "Chico Buarque ___ (compor, perfeito) canções contra a censura durante a ditadura.", "compôs",
    "Perfeito como pôr: pôs → compôs. «Cálice» y «Apesar de você» son de esa época.")
 cl(1, "Espero que o aplicativo ___ (prever) o trânsito.", "preveja",
    "Subjuntivo presente como ver: veja → preveja.")
-cl(2, "Eles ___ (passear) pelo Aterro do Flamengo.", "passeiam",
+cl(2, "Hoje em dia eles ___ (passear) pelo Aterro do Flamengo todo domingo.", "passeiam",
    "-ear: passeiam (eles), pero passeamos (nós).")
 cl(2, "Quem ___ (mediar) o debate hoje?", "medeia",
    "mediar es de los MARIO: medeia.")
@@ -1678,10 +1683,10 @@ trv(2, "Paseamos por la costanera. (costanera: orla)",
     ["Passeamos", "Nós passeamos", "A gente passeou", "A gente passeia", "Passeamos"], " pela orla")
 trv(2, "Odio el tránsito.",
     "odiar → odeio.",
-    ["Odeio", "Eu odeio"], " o trânsito")
+    ["Odeio", "Eu odeio"], [" o trânsito", " trânsito"])
 trv(2, "No entró todo en la valija.",
     "«entrar en» (caber) = caber; perfeito coube.",
-    ["Não coube tudo na mala"])
+    ["Não coube tudo na mala", "Nem tudo coube na mala"])
 trv(2, "Siempre pierdo las llaves.",
     "perder → perco.",
     ["Sempre perco", "Eu sempre perco", "Perco sempre"], " as chaves")
@@ -1840,7 +1845,8 @@ fx(0, "Esse presente é pra cê.", "pra cê", "pra você",
    "«cê» solo va antes del verbo (cê vem?); después de preposición, você: pra você.")
 fx(2, "Vi ele na reunião de ontem.", "Vi ele", "Vi-o",
    "Vi-o na reunião de ontem.", "pronome",
-   "En el habla se dice vi ele, pero en una carta formal el objeto directo es o: vi-o.")["prompt"] = \
+   "En el habla se dice vi ele, pero en una carta formal el objeto directo es o: vi-o (o *eu o vi*).",
+   goodAlt=["Eu o vi"], alt=["Eu o vi na reunião de ontem."])["prompt"] = \
     "Carta formal. Encontrá el error de registro: tocá la palabra que está mal y corregila."
 
 _L38 = [["estou", "tô"], ["está", "tá"], ["você", "cê"]]

@@ -179,7 +179,7 @@ tr(33, 2, PF, "Llegué a pensar que no venías.",
    "con *a*; lo que cambia es *você* con el verbo en tercera: *você não vinha*.")
 cl(33, 2, PF, "Anos depois, aquele menino tímido ___ (vir) a ser presidente do clube.", "veio",
    "*Vir a* + infinitivo = llegar a, terminar (con el tiempo): *veio a ser presidente*. Es más del "
-   "relato escrito; en la charla, *acabou virando presidente*.")
+   "relato escrito; en la charla, *acabou virando presidente*.", ["viria"])
 cl(33, 2, PF, "Ultimamente eu ___ (andar) dormindo mal.", "ando",
    "*Andar* + gerúndio, como en castellano: *ando dormindo mal* = ando durmiendo mal, algo que se repite "
    "en estos días. Dice lo mismo que *tenho dormido mal*.", alt=["tenho andado"])
@@ -247,7 +247,7 @@ tr(35, 1, IP, "Es mejor que lo hablemos en persona.",
    "conversar*). Y «hablar algo» no lleva objeto directo: *conversar sobre isso*.")
 tr(35, 1, IP, "Antes de que se vayan, firmen acá.",
    _x(["Antes de vocês irem embora", "Antes de irem embora", "Antes que vocês vão embora",
-       "Antes de vocês saírem", "Antes de saírem"], ", assinem aqui"),
+       "Antes de vocês saírem", "Antes de saírem", "Antes de ir embora", "Antes de sair"], ", assinem aqui"),
    "«Antes de que + subjuntivo» → *antes de* + sujeto + infinitivo pessoal: *antes de vocês irem "
    "embora*. «Irse» es *ir embora*; el infinitivo pessoal de *ir* es regular: *irem*.")
 

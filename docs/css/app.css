@@ -208,6 +208,17 @@ body.ingame .feedback .row { flex-direction: column; align-items: stretch; }
 body.ingame .feedback #say2 { align-self: center; color: inherit; opacity: .75; }
 body.ingame:has(.feedback:not(.prompt)) .wrap { padding-bottom: 62vh; }
 .feedback.prompt .verdict { font-size: 1.05rem; font-weight: 800; }
+/* Por entregas (puntate.js) */
+.pu-card { border-left: 5px solid var(--k-acc); }
+.pu-card.done { border-left-color: transparent; }
+.pu-kick { margin: 10px 0 0; }
+.pu-prev { margin: 4px 0 12px; }
+#puafter { margin-top: 14px; }
+#puafter .card { margin-bottom: 12px; }
+#puafter .card p { margin: 6px 0 0; }
+.pu-idea { border-left: 4px solid var(--k-line, rgba(0, 0, 0, .2)); }
+.pu-hit b { font-size: 1.05rem; }
+
 /* La corrección breve: el veredicto, la respuesta y una línea; el resto, plegado */
 .feedback .fb-tool { transition: none; }
 .feedback.brief .fb-tool { display: none; }
@@ -325,6 +336,7 @@ body.kar-audio .text { filter: blur(6px); pointer-events: none; }
 .mcbox .insent { margin: 6px 0 2px; line-height: 1.5; max-height: 7.6em; overflow: auto; }
 .mcbox .insent mark { background: color-mix(in srgb, var(--oro) 45%, transparent); color: inherit; font-weight: 700; padding: 0 3px; border-radius: 4px; }
 /* Repasar leyendo: la palabra recordada y la que vuelve mañana */
+.text .w.rlg, .muted .w.rlg { border-bottom: 2px solid var(--k-in); background: color-mix(in srgb, var(--k-in) 12%, transparent); cursor: pointer; font-style: normal; }
 .text .w.rlok { color: var(--verde); font-weight: 700; }
 .text .w.rlno { color: var(--terracotta); font-weight: 700; }
 .mcbox.on { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }

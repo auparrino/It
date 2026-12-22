@@ -159,7 +159,7 @@ ch(2, T_SEG, "En un bar, el mozo se acerca y te dice: «Prego?»",
 
 # --- 8: prego y ecco --------------------------------------------------------
 ty(8, T_SEG, "Golpean la puerta de tu oficina. Decí, cortés: ¡Pase!",
-   ["Prego!", "Avanti!", "Prego, avanti!"],
+   ["Prego!", "Avanti!", "Prego, avanti!", "Entri!", "Entri pure!", "Prego, entri!", "Si accomodi!", "Prego, si accomodi!"],
    "*Prego* también es «pase, adelante»: invita a hacer algo. *Avanti!* es lo mismo, más directo. "
    "El mismo *prego* de «de nada»: en italiano sirve para las dos cosas.")
 ty(8, T_SEG, "Tu amigo busca las llaves y vos las encontrás. Dáselas y decí: ¡Acá están las llaves!",
@@ -237,7 +237,7 @@ ty(30, T_SEG, "Te invitan al cine y no podés. Rechazá sin cerrar la puerta: Lo
 
 # --- 39: magari -------------------------------------------------------------
 ty(39, T_SEG, "Pasalo al italiano con *magari*: Capaz que mañana llueve.",
-   ["Magari domani piove.", "Magari domani pioverà."],
+   ["Magari domani piove.", "Magari domani pioverà.", "Magari piove domani.", "Domani magari piove."],
    "*magari* + indicativo es «a lo mejor, capaz que»: *magari domani piove*. Con congiuntivo imperfetto "
    "sería un deseo (*magari piovesse*, ¡ojalá lloviera!).")
 ty(39, T_SEG, "Pasalo al italiano con *magari*: ¡Ojalá lo hubiera sabido antes!",
@@ -287,7 +287,7 @@ tr(25, T_NEG, "Para la inscripción hacen falta dos fotos.",
    "*foto* es femenino e invariable: *una foto, due foto*.")
 tr(25, T_NEG, "Hace falta que vengas mañana.",
    ["Occorre che tu venga domani.", "Bisogna che tu venga domani.", "È necessario che tu venga domani.",
-    "Occorre che venga domani.", "Bisogna che venga domani."],
+    "Occorre che venga domani.", "Bisogna che venga domani.", "C'è bisogno che tu venga domani.", "Serve che tu venga domani."],
    "Con una oración detrás (*che* + verbo), *occorre* queda en singular y pide congiuntivo: "
    "*occorre che tu venga*. El *tu* ayuda, porque *venga* sirve para tres personas.")
 
@@ -315,7 +315,8 @@ tr(31, T_NEG, "Tendrías que haberme avisado.",
    "«Tendrías que haber» + participio es *avresti dovuto* + infinitivo simple: el pasado lo lleva el modal, "
    "no el infinitivo. Al hablar también se oye *dovevi avvisarmi*. ✗ «dovresti avermi avvisato» es el calco.")
 tr(31, T_NEG, "Me hubiera gustado ir, pero no pude.",
-   _combo(["Sarei voluto", "Sarei voluta", "Avrei voluto", "Mi sarebbe piaciuto"], " andare, ma non ho potuto."),
+   _combo(["Sarei voluto", "Sarei voluta", "Avrei voluto", "Mi sarebbe piaciuto"], [" andare", " andarci"], ", ma non ho potuto.") +
+   ["Ci sarei voluto andare, ma non ho potuto.", "Ci sarei voluta andare, ma non ho potuto."],
    "*andare* lleva *essere*, así que lo estándar es *sarei voluto andare*; *avrei voluto* también se acepta. "
    "Solo, sin infinitivo, el modal va con *avere*: *non ho potuto*.")
 
@@ -379,16 +380,18 @@ fx(22, T_VOL, "accordo", "Da qui a Milano ci vuole tre ore.", "vuole", "vogliono
    "Con *un'ora* sí iría *ci vuole*.")
 fx(22, T_VOL, "falso_amico", "Di solito tardo venti minuti ad arrivare al lavoro.", "tardo", "ci metto",
    "*tardare* es llegar tarde o demorarse más de la cuenta (*scusa, ho tardato*). El tiempo que te lleva algo "
-   "es *metterci*: *ci metto venti minuti*.")
+   "es *metterci*: *ci metto venti minuti* (o *impiego venti minuti*).", good_alt=["impiego"])
 
 # --- 27 ---------------------------------------------------------------------
 tr(27, T_VOL, "¿Cuánto tardás en llegar a la facultad?",
-   _combo("Quanto ", ["", "tempo "], "ci metti ", ["ad arrivare", "per arrivare", "a arrivare"], " all'università?"),
+   _combo("Quanto ", ["", "tempo "], "ci metti ", ["ad arrivare", "per arrivare", "a arrivare"], [" all'università?", " in facoltà?"]),
    "El que tarda es *tu*: *metterci* concuerda con la persona, *ci metti*. La tarea va con *a* "
    "(o *ad* ante vocal) o con *per* + infinitivo.")
 tr(27, T_VOL, "Con los chicos hace falta mucha paciencia.",
    _combo("Con i ", ["bambini", "ragazzi"], " ci vuole ", ["molta", "tanta"], " pazienza.")
-   + _combo("Ci vuole ", ["molta", "tanta"], " pazienza con i ", ["bambini", "ragazzi"], "."),
+   + _combo("Ci vuole ", ["molta", "tanta"], " pazienza con i ", ["bambini", "ragazzi"], ".")
+   + _combo("Con i ", ["bambini", "ragazzi"], [" serve ", " occorre "], ["molta", "tanta"], " pazienza.")
+   + _combo(["Serve ", "Occorre "], ["molta", "tanta"], " pazienza con i ", ["bambini", "ragazzi"], "."),
    "*volerci* no es solo tiempo: es «hace falta» cualquier cosa. *pazienza* es singular, así que *ci vuole*; "
    "*ci vogliono* sería para un plural.")
 fx(27, T_VOL, "ausiliare", "Ieri ci sono messo due ore per tornare a casa.", "sono", "ho",
