@@ -54,6 +54,7 @@ function chromiumPath() {
     // the vocabulary mission (every language has it)
     const sel = '.mission[data-m="vocab"]';
     if (!(await page.$(sel))) { errors.push(code + ": la semana " + W + " no tiene la misión de palabras (" + await page.evaluate(() => window.__test.screen() + " " + Array.from(document.querySelectorAll("[data-m]")).map(b => b.dataset.m).join(",")) + ")"); continue; }
+    await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.click(sel);
     await page.waitForTimeout(300);
     const sheet = await page.$("#stratsheet");
@@ -79,7 +80,9 @@ function chromiumPath() {
     await page.evaluate((w) => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); }, W);
     await page.waitForTimeout(300);
     await click('.dot[data-week="' + W + '"]') || await click('[data-week="' + W + '"]');
+    await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForTimeout(300);
+    await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.click(sel);
     await page.waitForTimeout(300);
     if (await page.$("#stratsheet")) errors.push(code + ": la estrategia volvió a aparecer la misma semana");
@@ -112,6 +115,7 @@ function chromiumPath() {
     await page.evaluate(() => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); });
     await page.waitForTimeout(300);
     await click('.dot[data-week="' + W + '"]') || await click('[data-week="' + W + '"]');
+    await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForTimeout(300);
     if (await page.$('.mission[data-m="play2"]:not(.done)')) {
       await page.click('.mission[data-m="play2"]');

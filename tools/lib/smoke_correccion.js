@@ -142,7 +142,7 @@ function aiAnswer(body) {
   if (await page.$("#quit")) { await page.click("#quit"); await page.waitForTimeout(300); }
 
   // 4. Scrivi by union (week 3): the local marks and the AI's added
-  await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]"); await page.waitForTimeout(300);
+  await page.click("#nav [data-tab=oggi]"); await page.waitForTimeout(400); await page.click("#app [data-tab=percorso]"); await page.waitForTimeout(300);
   await page.click("[data-week='3']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; })); await page.waitForSelector(".missions");
   if (await page.$("[data-m='scrivi']")) {
     await page.$eval("[data-m='scrivi']", b => b.click());

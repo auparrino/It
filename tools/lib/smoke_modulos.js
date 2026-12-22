@@ -110,7 +110,7 @@ module.exports = async function modulos(page, ctx) {
   }
 
   /* ------------------- el percorso: Biblioteca, Tres vueltas, escritura guiada */
-  await tab("percorso");
+  await tab("oggi"); await page.click("#app [data-tab=percorso]");
   await page.click("[data-week='30']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
   await page.waitForSelector(".missions");
   const ms = await page.$$eval("[data-m]", (els) => els.map((e) => e.dataset.m));

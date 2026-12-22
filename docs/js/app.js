@@ -2203,7 +2203,8 @@
   /* Reading with colors (colores.js): the marks go on the words of the text
      already drawn, and a marked word tells why it is that way. */
   function wireColores() {
-    if (!Colores.hay(state)) return;
+    // only where the switch is: the books of the library have their own card for each word
+    if (!Colores.hay(state) || !$(".colores")) return;
     // nothing to color in this text: no switch either
     var n = Colores.lectura(app(), state), bar = $(".colores");
     if (bar && Colores.prendido(state)) bar.hidden = !n;
@@ -2218,7 +2219,8 @@
     });
     app().querySelectorAll(".text:not(.hunt) .w").forEach(function (w) {
       if (w.classList.contains("gl") || w.classList.contains("mcg")) return;
-      w.onclick = w.dataset.why ? function () { showGloss(w.dataset.cw); glossWhy(w); } : null;
+      if (w.dataset.why) w.onclick = function () { showGloss(w.dataset.cw); glossWhy(w); };
+      else if (w.onclick) w.onclick = null;      // the switch was turned off
     });
   }
   function glossWhy(w) {

@@ -27,7 +27,7 @@ module.exports = async function trabajo(page, ctx) {
   const prev = await page.evaluate(() => window.__test.state().unlocked);
   await page.evaluate((w) => { const s = window.__test.state(); s.unlocked = Math.max(s.unlocked, w); delete s.trabajo; }, first.week);
 
-  await tab("percorso");
+  await tab("oggi"); await page.click("#app [data-tab=percorso]");
   await page.click("[data-week='" + first.week + "']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
   await page.waitForSelector(".missions");
   if (!(await page.$("[data-m='trabajo']"))) { fail("la semana " + first.week + " no tiene la misión de trabajo"); return; }

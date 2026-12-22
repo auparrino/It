@@ -21,7 +21,7 @@ module.exports = async function radio(page, ctx) {
   await page.evaluate(() => { const s = window.__test.state(); s.unlocked = Math.max(s.unlocked, 14); delete s.radio; });
 
   // the mission of week 6, from the percorso
-  await tab("percorso");
+  await tab("oggi"); await page.click("#app [data-tab=percorso]");
   await page.click("[data-week='6']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
   await page.waitForSelector(".missions");
   if (!(await page.$("[data-m='radio']"))) { fail("la semana 6 no tiene la misión de la radio"); return; }
