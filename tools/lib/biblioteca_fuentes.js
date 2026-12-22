@@ -198,7 +198,8 @@ module.exports = {
 
   de: [
     {
-      id: "hebel", title: "Kannitverstan und andere Geschichten", author: "Johann Peter Hebel", died: 1826, year: 1811,
+      id: "hebel", fix: [["er sei er wär", "er sei, er wär"], ['einer sagte. "', 'einer sagte: "'], ['sagte: Yon Bruchsal"', 'sagte: "Von Bruchsal"'], ["von Bretten`, sagte", 'von Bretten", sagte'],
+        ["dachte er. Wenn ihnen", 'dachte er. "Wenn ihnen'], ["sagte er, wenn nur Ihr", 'sagte er, "wenn nur Ihr'], ["Feuersbrunst aus die bald", "Feuersbrunst aus, die bald"], ["unter der Spiegelrahmen", "unter dem Spiegelrahmen"]], title: "Kannitverstan und andere Geschichten", author: "Johann Peter Hebel", died: 1826, year: 1811,
       kind: "cuentos", src: [7810], ss: true, auto: "gap", names: ["egetmeier", "segringen", "brienne", "rotterdam", "falun", "neisse", "pensa", "hersfeld", "franziska", "klingenberger", "leiden", "mendelssohn", "amsterdam", "schliengen", "napoleon"], verse: true,
       note: "historias de una o dos páginas",
       noteLong: "Elegimos las más cortas y divertidas del «Schatzkästlein des rheinischen Hausfreundes», que se vendía en un almanaque popular. Kafka las adoraba.",
@@ -252,7 +253,7 @@ module.exports = {
       end: /^GEDRUCKT/
     },
     {
-      id: "immensee", title: "Immensee", author: "Theodor Storm", died: 1888, year: 1850,
+      id: "immensee", fix: [["Wenn, das alles ist", "Wenn das alles ist"]], title: "Immensee", author: "Theodor Storm", died: 1888, year: 1850,
       kind: "novela corta", src: [6651], names: ["reinhard", "reinhards", "elisabeth", "elisabeths", "erich", "immensee", "elisabethen"],
       units: [["Der Alte · Die Kinder", [["DER ALTE", "Der Alte"], ["DIE KINDER", "Die Kinder"]]], ["Im Walde", "IM WALDE"], ["Da stand das Kind am Wege", "DA STAND DAS KIND AM WEGE"],
         ["Daheim · Ein Brief", [["DAHEIM", "Daheim"], ["EIN BRIEF", "Ein Brief"]]], ["Immensee", "IMMENSEE"], ["Meine Mutter hat’s gewollt", "MEINE MUTTER HAT’S GEWOLLT"],

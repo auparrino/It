@@ -1,7 +1,8 @@
 /*
  * La ortografía de los libros alemanes de la Biblioteca, a la de hoy
  * (reglas de 1996/2006): daß → dass, Schloß → Schloss, Thür → Tür, giebt →
- * gibt, seyn → sein, Ueberschrift → Überschrift, heute abend → heute Abend;
+ * gibt, seyn → sein, Ueberschrift → Überschrift, heute abend → heute Abend,
+ * rauh → rau, zum erstenmal → zum ersten Mal, aufs neue → aufs Neue;
  * y al revés, la edición sin ß de Hebel (gross, weiss → groß, weiß).
  *
  * Solo la grafía: las palabras, las terminaciones (dem Manne) y la sintaxis
@@ -27,8 +28,24 @@ var EXPL = {
   seyn: "sein", sey: "sei", seyd: "seid", seyen: "seien", seye: "sei", bey: "bei", beym: "beim", freylich: "freilich", eilf: "elf", itzt: "jetzt", ueber: "über", uebel: "übel",
   zwey: "zwei", drey: "drei", nöthig: "nötig", alsdenn: "alsdann", giebts: "gibt's", gibts: "gibt's", sämmtlich: "sämtlich", hieng: "hing", gieng: "ging",
   heurathen: "heiraten", verlohren: "verloren", nahme: "name", wieviel: "wie viel", zuviel: "zu viel", mißtrauen: "Misstrauen", todt: "tot", kayser: "kaiser", mishelligkeit: "misshelligkeit",
-  mislingen: "misslingen", itztlebend: "jetztlebend"
+  mislingen: "misslingen", itztlebend: "jetztlebend",
+  blos: "bloß", gewis: "gewiss", ungewis: "ungewiss", gemäs: "gemäß", sammt: "samt", allmählig: "allmählich", läugnen: "leugnen", läugne: "leugne",
+  wiederfahren: "widerfahren", unverholen: "unverhohlen", mannichfaltig: "mannigfaltig", eingebohrnen: "eingebornen", ächter: "echter", ächtrepublikanische: "echtrepublikanische",
+  tötlichste: "tödlichste", satyre: "satire", zieraten: "zierraten", telephon: "telefon", telephonisch: "telefonisch", elephant: "elefant", kameel: "kamel", cameel: "kamel",
+  wallrosse: "walrosse", wallfische: "walfische", nordlichsten: "nördlichsten", getödtet: "getötet", unterthan: "untertan", eigenthümliches: "eigentümliches", zerstöhrenden: "zerstörenden",
+  geäusserten: "geäußerten", lustparthie: "lustpartie", staatseigenthümer: "staatseigentümer", creditsystem: "kreditsystem", jesuitencasuistik: "jesuitenkasuistik", chicane: "schikane",
+  deduction: "deduktion", publicität: "publizität", publicums: "publikums", princips: "prinzips", principien: "prinzipien", staatsprincip: "staatsprinzip", staatsprincipien: "staatsprinzipien",
+  rechtsprincip: "rechtsprinzip", rechtsprincipien: "rechtsprinzipien", freyheitsprincipien: "freiheitsprinzipien", existire: "existiere", abstrahire: "abstrahiere", organisirter: "organisierter",
+  constituirenden: "konstituierenden", continuirlichen: "kontinuierlichen", prädeterminirenden: "prädeterminierenden", paciscirenden: "paziszierenden", despotisirende: "despotisierende", moralisirende: "moralisierende",
+  greulich: "gräulich", greuliche: "gräuliche", greulicher: "gräulicher", behend: "behänd", behenden: "behänden", behendiglich: "behändiglich", stengel: "stängel", maiblumenstengel: "maiblumenstängel",
+  überschwenglich: "überschwänglich", überschwenglicher: "überschwänglicher", allzuoft: "allzu oft", allzugroße: "allzu große", allzugroßem: "allzu großem", allzukurze: "allzu kurze",
+  jedesmal: "jedes Mal", einemmal: "einem Mal", einemmale: "einem Male",
+  transscendentale: "transzendentale", transscendentalen: "transzendentalen", transscendentales: "transzendentales",
+  yon: "von", vonbretten: "von Bretten", agypten: "ägypten", mongalisches: "mongolisches"      // erratas de las ediciones de Gutenberg
 };
+["", "e", "en", "er", "es", "em"].forEach(function (x) { EXPL["rauh" + x] = "rau" + x; });
+// zum erstenmal → zum ersten Mal
+["erste", "zweite", "dritte", "vierte", "letzte", "nächste"].forEach(function (x) { EXPL[x + "mal"] = x + " Mal"; EXPL[x + "nmal"] = x + "n Mal"; });
 
 var UP = /^[A-ZÄÖÜ]/;
 function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
@@ -97,10 +114,18 @@ function modernizer(lex) {
   function text(p, b) {
     b = b || {};
     p = p.replace(/[A-Za-zÄÖÜäöüß]+/g, function (w) { return w.length < 2 || /^[A-ZÄÖÜ]{2,}$/.test(w) ? w : word(w, b); });
-    p = p.replace(/\b(heute|gestern|vorgestern|morgen) (abend|mittag|nachmittag|vormittag|nacht|morgen)\b/g, function (m, a, z) { return a + " " + cap(z); })
-      .replace(/\b([Ii]m) (allgemeinen|übrigen|folgenden|wesentlichen|einzelnen)(?=[,.;:!?]| [a-zäöü])/g, function (m, a, z) { return a + " " + cap(z); })
+    p = p.replace(/\ba112n\b/g, "allen").replace(/(^|[\s»«])0 (?=du\b)/g, "$1O ");      // erratas de la edición de Hebel
+    p = p.replace(/\b([Hh]eute?|[Gg]estern|[Vv]orgestern|[Mm]orgen) (abend|mittag|nachmittag|vormittag|nacht|morgen)\b/g, function (m, a, z) { return a + " " + cap(z); })
+      .replace(/\b([Ii]m) (allgemeinen|übrigen|folgenden|wesentlichen|einzelnen|geheimen|stillen|voraus)(?=[,.;:!?]| [a-zäöü])/g, function (m, a, z) { return a + " " + cap(z); })
+      .replace(/\b([Ii]m) (großen|ganzen) (?=betrachtet|genommen)/g, function (m, a, z) { return a + " " + cap(z) + " "; })
+      .replace(/\baufs neue\b/g, "aufs Neue").replace(/\b([Dd]as) (einzige|nämliche|beste)(?=[,.;:!?])/g, function (m, a, z) { return a + " " + cap(z); })
+      // neben einander → nebeneinander; «, so lange er» → solange; una j minúscula tras el punto es del escaneo de Hebel
+      .replace(/\b([Aa]n|[Aa]uf|[Aa]us|[Bb]ei|[Dd]urch|[Ff]ür|[Gg]egen|[Hh]inter|[Ii]n|[Mm]it|[Nn]ach|[Nn]eben|[Üü]ber|[Uu]m|[Uu]nter|[Vv]on|[Vv]or|[Zz]u) einander\b/g, "$1einander")
+      .replace(/([,;(]|\bund) so lange (?=(er|sie|es|man|ich|wir|die|der|das)\b)/g, "$1 solange ")
+      .replace(/([a-zäöüß]{2}\. )(je(?:tzt|de[nrs]?))\b/g, function (m, a, z) { return a + cap(z); })
       .replace(/\birgend (etwas|jemand|jemandem|jemanden)\b/g, "irgend$1").replace(/\bstatt dessen\b/g, "stattdessen")
       .replace(/\b([A-ZÄÖÜ])([A-ZÄÖÜ]{3,})\b/g, function (m, a, z) { return /[AEIOUÄÖÜY]/.test(z) && !/^[IVXLCM]+$/.test(m) ? a + z.toLowerCase() : m; });
+    if (b.old) p = p.replace(/\bso fern\b/g, "sofern").replace(/\bso gar\b/g, "sogar").replace(/\bstatt (find|fand|fänd)/g, "statt$1").replace(/\bob zwar\b/g, "obzwar").replace(/\bwenn gleich\b/g, "wenngleich");
     return p;
   }
   return { text: text, word: word, changed: function () { return Object.keys(log).sort(function (a, z) { return log[z] - log[a]; }).map(function (k) { return log[k] + "\t" + k; }); } };
