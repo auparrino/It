@@ -16,9 +16,12 @@ Para cada oración:
 
 El final de una pregunta total, por lengua:
   «sube»     italiano y alemán: el tono sube hasta el final;
-  «sube-cae» portugués de Brasil y griego: sube en la última sílaba
-             acentuada y después cae (Moraes 2008; Arvaniti, Ladd y Mennen
-             2006).  Leerla con la subida del castellano sonaría extranjero.
+  «sube-cae» griego: sube en la última sílaba acentuada y después cae
+             (Arvaniti, Ladd y Mennen 2006), pero no hasta abajo;
+  «sube-queda» portugués de Brasil: sube en la última sílaba acentuada
+             (Moraes 2006) y se queda arriba.  Lo más común es que después
+             caiga; con la caída el alumno no distinguía la pregunta (3.36),
+             y entender qué es va primero.
 Las parciales y las alternas quedan como salen: la palabra que pregunta ya
 dice qué son, y en estas lenguas suelen terminar bajando.
 
@@ -32,7 +35,7 @@ import numpy as np
 import pyworld as pw
 
 STRETCH = 1.25
-FINAL = {"it": "sube", "de": "sube", "pt": "sube-cae", "el": "sube-cae"}
+FINAL = {"it": "sube", "de": "sube", "pt": "sube-queda", "el": "sube-cae"}
 MARK = {"it": "?", "de": "?", "pt": "?", "el": ";"}
 W = {
     "it": r"chi|che|cosa|cos'|come|com'|dove|dov'|quando|quand'|quant[oaie]|quant'|quali?|qual|perché|perchè|come mai",
@@ -122,6 +125,8 @@ def miss(h, final, k=1):
         return 20.0                                 # a croak or an octave off, not a rise
     if final == "sube":
         return max(0, 8.5 - h["p20"]) + max(0, 7.0 - h["end"])
+    if final == "sube-queda":
+        return max(0, 8.5 - h["p45"]) + max(0, 8.0 - h["p20"]) + max(0, 7.0 - h["end"])
     if final == "sube-cae":
         # up high, and a fall that does not go all the way down: if it ends as
         # low as a statement, a Spanish ear hears a statement
@@ -140,8 +145,12 @@ def bend(x, sr, final, k):
     if final == "sube":
         a = end - 0.42
         pts = [(a, None), (a + 0.1, -3.0), (a + 0.16, -3.0), (end - 0.06, 10.0), (end + 0.2, 11.0)]
-    elif final == "sube-cae":
-        if k == 0:
+    elif final in ("sube-cae", "sube-queda"):
+        if final == "sube-queda" and k:
+            p = end - (k + 0.4) * syl * 1.15
+            a = p - 0.26
+            pts = [(a, -3.0), (p - 0.14, -3.0), (p, 9.0), (end - 0.02, 11.0), (end + 0.3, 11.0)]
+        elif k == 0:
             # it ends on the stressed syllable (português): there is no room to fall
             p = end - 0.07
             a = p - 0.32
@@ -164,7 +173,7 @@ def bend(x, sr, final, k):
             old, u = 12 * np.log2(f[i] / med), np.interp(t[i], xs, ys)
             b = min(1.0, (t[i] - t[i0]) / 0.08)                    # comes in little by little
             g[i] = med * 2 ** ((old * (1 - b) + u * b) / 12)
-    if final == "sube-cae":
+    if final in ("sube-cae", "sube-queda"):
         # before the jump the tone stays low and flat (L* and its plateau):
         # that is what makes the last rise stand out
         a0 = t[v[0]] + 0.3 * (end - t[v[0]])
@@ -189,7 +198,7 @@ def bend(x, sr, final, k):
     y = pw.synthesize(g, sp, ap, sr)[:len(x)]
     if len(y) < len(x):
         y = np.concatenate([y, np.zeros(len(x) - len(y))])
-    if final == "sube-cae":
+    if final in ("sube-cae", "sube-queda"):
         return y                                                    # the whole sentence was drawn again
     c, n = int(max(a, 0) * sr), int(0.03 * sr)                      # 30 ms from one to the other
     ramp = np.clip((np.arange(len(x)) - c) / float(n), 0, 1)

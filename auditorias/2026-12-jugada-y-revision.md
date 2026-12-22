@@ -211,6 +211,6 @@ teléfono; la corrección del dilema con IA no se probó con una clave real.
 El alumno, con la 3.35 publicada: «no hay suficiente entonación, no se entiende si es pregunta o afirmación». Dos causas:
 
 - **El teléfono seguía con los audios viejos.** Cada grabación se guarda para siempre la primera vez que suena, y las 2265 que la 3.35 regrabó tenían el mismo nombre. Ahora cada una lleva su versión en la dirección (`AUDIO_DATA.rev`, `?v=`): si cambia, se baja la nueva, y sin red sirve la que haya. `test_audio.js` controla que la versión esté al día.
-- **La subida era corta.** Se aceptaban 4 semitonos, y en portugués y griego el final caía tan abajo como en una afirmación. Ahora una pregunta de sí o no sube al menos 8,5, su final dura un cuarto más y la caída del portugués y del griego se queda arriba de la voz media. Una afirmación que termina alta también se corrige.
+- **La subida era corta.** Se aceptaban 4 semitonos, y en portugués y griego el final caía tan abajo como en una afirmación. Ahora una pregunta de sí o no sube al menos 8,5, su final dura un cuarto más y la caída del griego se queda arriba de la voz media. En portugués, con la caída propia del brasileño, el alumno seguía sin distinguirla: ahora la voz se queda arriba hasta el final. Una afirmación que termina alta también se corrige.
 
 Es una melodía más marcada que la de un hablante tranquilo, a propósito: primero hay que entender qué es. La última palabra la tiene el oído del alumno.
