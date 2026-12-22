@@ -50,9 +50,9 @@ function chromiumPath() {
     await page.waitForFunction(() => window.__test && window.__test.state && window.Esencial, null, { timeout: 20000 });
     // taps in a row, without the guard against a double tap (the gap, then its chip)
     await page.evaluate(() => { window.__test.fast = true; });
-    await page.click("[data-tab='percorso']").catch(() => {});
+    await page.click("#nav [data-tab=oggi]").catch(() => {}); await page.click("#app [data-tab=percorso]").catch(() => {});
     await page.waitForTimeout(300);
-    await page.click("[data-week='5']");
+    await page.click("[data-week='5']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForSelector("[data-esencial='5']", { timeout: 5000 }).catch(() => fail("la semana 5 no ofrece «Lo esencial»"));
     if (!(await page.$("[data-esencial='5']"))) { await ctx.close(); continue; }
     await page.$eval("[data-esencial='5']", b => b.click());
@@ -101,18 +101,18 @@ function chromiumPath() {
     await page.waitForTimeout(600);
     if (!(await page.$("[data-refblock]"))) fail("«teoría →» no abre Mi gramática");
     // back to the week: now the sheet
-    await page.click("[data-tab='percorso']").catch(() => {});
+    await page.click("#nav [data-tab=oggi]").catch(() => {}); await page.click("#app [data-tab=percorso]").catch(() => {});
     await page.waitForTimeout(300);
-    await page.click("[data-week='5']");
+    await page.click("[data-week='5']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForTimeout(300);
     const label = await page.$eval("[data-esencial='5']", b => b.textContent).catch(() => "");
     if (!/hoja de repaso/.test(label)) fail("jugada, la semana no la ofrece como hoja de repaso: " + label);
     // the station's week: its three weeks
     const sw = await page.evaluate(() => { const c = window.__course; const e = window.Estacion.ends(c)[0]; return e + 1; });
     await page.evaluate((w) => { const s = window.__test.state(); s.unlocked = Math.max(s.unlocked, w); for (let k = 1; k < w; k++) s.read[k] = Date.now(); }, sw);
-    await page.click("[data-tab='percorso']").catch(() => {});
+    await page.click("#nav [data-tab=oggi]").catch(() => {}); await page.click("#app [data-tab=percorso]").catch(() => {});
     await page.waitForTimeout(300);
-    await page.click("[data-week='" + sw + "']");
+    await page.click("[data-week='" + sw + "']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForTimeout(300);
     const st = await page.$$eval(".esstation [data-esencial]", els => els.length).catch(() => 0);
     if (st !== 3) fail("la semana " + sw + " (Estación) ofrece " + st + " tarjetas, no 3");

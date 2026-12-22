@@ -1,0 +1,56 @@
+{
+ "week": 22,
+ "level": "B1",
+ "title": "Ein Tag ohne Handy",
+ "genre": "Selbstversuch",
+ "es": "Leni pasó veinticuatro horas sin celular y viene a contar en qué pensó, qué la enojó y con quién terminó hablando en la parada del tranvía.",
+ "speakers": ["Vroni", "Leni"],
+ "sexes": ["f", "f"],
+ "turns": [
+  ["A", "Servus, Leni! Du hast vierundzwanzig Stunden ohne Handy gelebt. Warum denn das?"],
+  ["B", "Weil ich mich über mich selbst geärgert habe! Letzte Woche saß ich mit drei Freunden im Café, und keiner sprach mit den anderen. Alle warteten auf eine Nachricht und schauten auf den Bildschirm."],
+  ["A", "Und wie war dein Morgen?"],
+  ["B", "Schrecklich! Mein Handy ist auch mein Wecker, also bin ich zu spät aufgestanden. Dann habe ich auf die Straßenbahn gewartet und wusste nicht, wann sie kommt."],
+  ["A", "Und woran hast du in dieser Zeit gedacht?"],
+  ["B", "Zuerst nur an meine Nachrichten. Ich habe mir Sorgen um meine Freunde gemacht: Vielleicht warten sie auf mich! Aber dann habe ich mit einer alten Dame gesprochen."],
+  ["A", "Worüber denn?"],
+  ["B", "Über die Werbung an der Haltestelle! Darüber haben wir uns beide geärgert. Danach hat sie mir von ihrer Arbeit am Theater erzählt. Ich interessiere mich nicht fürs Theater, aber sie war so lustig, dass ich die Straßenbahn verpasst habe. Ich erinnere mich an jedes Wort."],
+  ["A", "Und am Abend?"],
+  ["B", "Am Abend habe ich eine Zeitschrift gelesen, von der ersten bis zur letzten Seite. Und in der Nacht habe ich vom Meer geträumt, nicht von E-Mails!"],
+  ["A", "Hast du dich trotzdem auf dein Handy gefreut?"],
+  ["B", "Ehrlich gesagt: ja. Ich hatte dreiundachtzig Nachrichten. Aber nur zwei davon waren wichtig, und beide waren von meiner Mutter!"],
+  ["A", "Und wofür brauchst du das Handy wirklich?"],
+  ["B", "Für die Karte, für Musik und für meine Mutter. Aber am Sonntag bleibt es jetzt immer aus. Ich freue mich schon darauf! Und ich bin neugierig: Wer macht mit? Schreibt mir! Aber bitte einen Brief, keine Mail."]
+ ],
+ "gloss": {
+  "Servus": "hola (en Baviera y en Austria)",
+  "gelebt": "vivido (leben: vivir)",
+  "mich selbst": "mí misma",
+  "den anderen": "los otros",
+  "Nachricht": "mensaje",
+  "schauten": "miraban (schauen: mirar)",
+  "Schrecklich": "horrible",
+  "Wecker": "despertador",
+  "Vielleicht": "quizás",
+  "Dame": "señora",
+  "beide": "las dos, los dos",
+  "lustig": "graciosa",
+  "verpasst": "perdí (verpassen: perder un tren, un colectivo)",
+  "Wort": "palabra",
+  "Ehrlich gesagt": "para ser sincera",
+  "wirklich": "de verdad",
+  "aus": "apagado"
+ },
+ "questions": [
+  ["Worüber hat sich Leni im Café geärgert?", ["Über den schlechten Kaffee", "Über die laute Musik", "Über sich selbst und ihre Freunde", "Über eine Nachricht von ihrer Mutter"], "Über sich selbst und ihre Freunde"],
+  ["Mit wem hat Leni an der Haltestelle gesprochen?", ["Mit einer Frau vom Theater", "Mit ihrer Mutter", "Mit einem Kollegen vom Radio", "Mit drei Freunden"], "Mit einer Frau vom Theater"],
+  ["Worauf freut sich Leni jetzt?", ["Auf ein neues Handy", "Auf den Sonntag ohne Handy", "Auf einen Urlaub am Meer", "Auf einen Abend im Theater"], "Auf den Sonntag ohne Handy"]
+ ],
+ "info": [
+  ["Leni ist zu spät aufgestanden.", true],
+  ["Alle Nachrichten waren sehr wichtig.", false],
+  ["Leni möchte keine Mails, sondern Briefe.", true]
+ ],
+ "grammatica": {"label": "verbos con preposición fija y sus preguntas y respuestas: woran, worüber, darauf", "forme": ["ich mich über mich selbst geärgert habe", "warteten auf eine Nachricht", "auf die Straßenbahn gewartet", "woran hast du", "an meine Nachrichten", "Sorgen um meine Freunde", "Worüber", "Darüber", "Ich interessiere mich nicht", "Ich erinnere mich an jedes Wort", "vom Meer geträumt", "wofür", "Ich freue mich schon darauf"]},
+ "parole": [["warteten auf", "warten auf"], ["freue mich darauf", "sich freuen auf"], ["geärgert", "sich ärgern über"], ["interessiere", "sich interessieren für"], ["erinnere", "sich erinnern an"], ["geträumt", "träumen von"], ["Sorgen", "sich Sorgen machen um"], ["Zeitschrift", "die Zeitschrift"], ["Bildschirm", "der Bildschirm"], ["Werbung", "die Werbung"], ["neugierig", "neugierig"]]
+}

@@ -13,7 +13,7 @@
  * js/radio.js (misiones, lista en Leggi) y js/tramo.js (el reproductor);
  * lo controlan tools/lib/test_radio.js y tools/<código>/check_radio.py.
  *
- *   node tools/lib/build_radio.js          los dos idiomas
+ *   node tools/lib/build_radio.js          los idiomas que la tienen escrita
  *   node tools/lib/build_radio.js it       uno
  */
 "use strict";
@@ -58,6 +58,7 @@ function build(code) {
 module.exports = { compile: compile, read: read };
 if (require.main === module) {
   var codes = process.argv.slice(2);
-  if (!codes.length) codes = ["it", "pt"];
+  // every language that has its series written
+  if (!codes.length) codes = ["it", "pt", "de", "el"].filter(function (c) { var d = path.join(ROOT, "tools", c, "radio"); return fs.existsSync(path.join(d, "serie.json")) && fs.readdirSync(d).some(function (f) { return /^w\d\d\.json$/.test(f); }); });
   codes.forEach(function (c) { console.log("radio " + c + ": " + build(c) + " episodios"); });
 }

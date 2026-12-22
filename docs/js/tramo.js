@@ -83,9 +83,9 @@
 
   /* ------------------------------------------------------------ texto */
 
-  function words(s) { return String(s || "").split(/\s+/).filter(function (x) { return /[A-Za-zÀ-ÿ]/.test(x); }).length; }
-  function plain(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
-  function tokens(s) { return plain(s).replace(/[^a-z'\s-]/g, " ").split(/[\s']+/).filter(Boolean); }
+  function words(s) { return String(s || "").split(/\s+/).filter(function (x) { return /[A-Za-zÀ-ÿ\u0370-\u03ff\u1f00-\u1fff]/.test(x); }).length; }
+  function plain(s) { return String(s || "").toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function tokens(s) { return plain(s).replace(/[^a-z\u03b1-\u03c9'\s-]/g, " ").split(/[\s']+/).filter(Boolean); }
   function paragraphs(s) { return String(s || "").split(/\n\s*\n|\n/).map(function (p) { return p.trim(); }).filter(Boolean); }
   function scriptWords(a) { return words(a.turns.map(function (t) { return t[1]; }).join(" ")); }
   function breveWords(b) { return words((b.text || []).join(" ")); }

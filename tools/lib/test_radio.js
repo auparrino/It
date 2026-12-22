@@ -28,20 +28,20 @@ var WEEKS = [6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24,
 function target(w) { return 120 + (w - 6) * 180 / 19; }
 var TOL = 0.12;
 
-function words(s) { return String(s).split(/\s+/).filter(function (x) { return /[A-Za-zÀ-ÿ]/.test(x); }).length; }
+function words(s) { return String(s).split(/\s+/).filter(function (x) { return /[A-Za-zÀ-ÿ\u0370-\u03ff\u1f00-\u1fff]/.test(x); }).length; }
 function toks(s) {
-  return String(s).toLowerCase().replace(/[’]/g, "'").split(/[^a-zà-öø-ÿ'-]+/)
+  return String(s).toLowerCase().replace(/[’]/g, "'").split(/[^a-zà-öø-ÿ\u0370-\u03ff\u1f00-\u1fff'-]+/)
     .map(function (t) { return t.replace(/^['-]+|['-]+$/g, ""); }).filter(Boolean)
     .reduce(function (a, t) { a.push(t); if (t.indexOf("'") > 0) a.push(t.slice(t.lastIndexOf("'") + 1)); return a; }, []);
 }
 function lemmaKeys(v) {
   return String(v).toLowerCase().split("/").map(function (x) {
-    return x.trim().replace(/^(il|lo|la|i|gli|le|l'|un|una|uno|o|a|os|as|um|uma)\s+/, "").replace(/^l'/, "").replace(/!$/, "").trim();
+    return x.trim().replace(/^(il|lo|la|i|gli|le|l'|un|una|uno|o|a|os|as|um|uma|der|die|das|ein|eine|ο|η|το|οι|τα)\s+/, "").replace(/^l'/, "").replace(/!$/, "").trim();
   });
 }
 function stripTags(h) { return h.replace(/<[^>]+>/g, " ").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim(); }
 
-pack.LANGS.forEach(function (code) {
+pack.ALL.filter(function (c) { return !!pack(c).RADIO_DATA; }).forEach(function (code) {
   var L = code + " · ";
   // generated data up to date with the sources
   var gen = fs.readFileSync(path.join(pack.DOCS, "lang", code, "radio_data.js"), "utf8");
@@ -78,7 +78,7 @@ pack.LANGS.forEach(function (code) {
     var longest = 0;
     e.questions.forEach(function (q, i) {
       ok(q[1].length >= 3 && q[1].length <= 4 && q[1].indexOf(q[2]) >= 0 && new Set(q[1]).size === q[1].length, W + "pregunta " + (i + 1) + ": la respuesta entre 3-4 opciones distintas");
-      ok(es ? /^¿.*\?$/.test(q[0]) : /\?$/.test(q[0]) && !/[¿ñ]/.test(q[0] + q[1].join(" ")), W + "pregunta " + (i + 1) + " en " + (es ? "castellano" : "la lengua meta") + ": " + q[0]);
+      ok(es ? /^¿.*\?$/.test(q[0]) : (code === "el" ? /[;;]$/ : /\?$/).test(q[0]) && !/[¿ñ]/.test(q[0] + q[1].join(" ")), W + "pregunta " + (i + 1) + " en " + (es ? "castellano" : "la lengua meta") + ": " + q[0]);
       var Ls = q[1].map(function (o) { return o.length; }), max = Math.max.apply(null, Ls);
       if (q[2].length === max && Ls.filter(function (x) { return x === max; }).length === 1) longest++;
     });

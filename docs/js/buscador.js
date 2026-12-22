@@ -1,0 +1,172 @@
+/*
+ * La biblioteca (4.0): todo lo que trae el curso, en un solo lugar y con un
+ * buscador.  «dativo», «subjuntivo», «Matteotti»: la lección, la lectura, el
+ * duelo, la escucha o la palabra, y de ahí se abre.
+ *
+ *   Buscador.indice(pack, course)      las entradas (sin DOM: se prueba en node)
+ *   Buscador.buscar(indice, q, tipo)   las que tienen todas las palabras, la
+ *                                      que mejor cae primero
+ *   Buscador.render() / wire()         la pantalla de la pestaña
+ *
+ * Una entrada: { k: tipo, t: título, d: detalle, w: semana, go: [misión, arg] }.
+ * go es lo mismo que abre su botón en la semana (goMission de app.js): el
+ * buscador no abre nada por su cuenta.  Lo de una semana que todavía no se
+ * abrió se ve, cerrado y con su semana.
+ */
+(function (root) {
+  "use strict";
+
+  var H = null, IDX = null, q = "", tipo = "", tope = 30;
+  // tipo → [nombre, ícono]
+  var TIPOS = [["leccion", "Lecciones", "leccion"], ["leer", "Lecturas", "leer"], ["escucha", "Escuchas", "escucha"],
+               ["duelo", "Duelos", "duelo"], ["practica", "Práctica", "practica"], ["palabra", "Palabras", "palabras"]];
+  var ICO = {}; TIPOS.forEach(function (t) { ICO[t[0]] = t[2]; });
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
+  }
+  function limpio(s) { return String(s == null ? "" : s).replace(/\*+/g, "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim(); }
+  // Without accents and in lower case: «dativo» finds «Dativo», «ερχομαι» finds «έρχομαι».
+  function norma(s) { return limpio(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/ς/g, "σ"); }
+
+  function indice(P, course) {
+    var out = [];
+    var add = function (k, t, d, w, go, mas, texto) {
+      t = limpio(t); d = limpio(d);
+      if (t) out.push({ k: k, t: t, d: d, w: w || 1, go: go, a: norma(t), b: norma(d + " " + (mas || "")), c: texto || "" });
+    };
+    ((course && course.weeks) || []).forEach(function (w) {
+      ((w.lesson && w.lesson.blocks) || []).forEach(function (b, i) { add("leccion", b.h || w.title, w.title, w.week, ["bloque", String(i)], b.r + " " + (b.warn || "") + " " + w.focus); });
+      (w.vocab || []).forEach(function (v) { add("palabra", v[0], v[1], w.week, ["palabra", v[0]], v[2]); });
+    });
+    var L = P.Letture, ser = {};
+    if (L) {
+      L.SERIES.forEach(function (s) { ser[s.id] = s.name; });
+      L.EPISODI.forEach(function (e) { add("leer", e.title, ser[e.series] + (e.grammar ? " · " + e.grammar : ""), e.week, ["ep", e.id], (e.area || "") + " " + (e.tema || ""), e.text); });
+    }
+    if (P.Puntate) P.Puntate.eps().forEach(function (e) { add("leer", e.title, e.story.title + " · episodio " + e.n, e.week, ["puntata", e.id], e.story.titleEs + " " + e.story.blurb + " " + (e.idea ? e.idea.who + " " + e.idea.title : ""), e.text); });
+    if (P.Reale) (P.Reale.DATA || []).forEach(function (t, i) { add("leer", t.title, "Un texto de verdad", 4 * (i + 1), ["reale", t.id], t.es || t.about || ""); });
+    if (P.RADIO_DATA) (P.RADIO_DATA.EPISODI || []).forEach(function (e) { add("escucha", e.title, e.genre, e.week, ["radio", String(e.week)], e.es); });
+    if (P.TRAMO_DATA) (P.TRAMO_DATA.SETTIMANE || []).forEach(function (s) {
+      if (s.ascolto) add("escucha", s.ascolto.title, s.ascolto.genre, s.week, ["tr-asc", String(s.week)]);
+      if (s.breve) add("escucha", s.breve.title, s.breve.genre, s.week, ["tr-brv", String(s.week)]);
+    });
+    if (P.Suoni && P.Suoni.dgFor) for (var n = 1; n <= 52; n++) { var g = P.Suoni.dgFor(n); if (g) add("escucha", g.title, "Dictogloss", n, ["dictogloss", null], g.text); }
+    if (P.Duelli) P.Duelli.DUELLI.forEach(function (d) { add("duelo", d.title, d.sub, d.week, ["duello", d.id]); });
+    if (P.Prep) P.Prep.LISTA.forEach(function (d) { add("leccion", d.p + " · " + d.es, "Preposición", d.week, ["prep", d.p], "preposicion contraccion " + d.idea + " " + (d.junta || []).map(function (j) { return j[1]; }).join(" ")); });
+    if (P.Crase && P.Crase.DATA.q.length) add("leccion", "La crase en dos toques", "à o a", P.Crase.DATA.week, ["crase", ""], "crase a + a acento grave ás as");
+    if (P.Verbos) P.Verbos.DATA.verbos.forEach(function (x) { add("leccion", x.v + " · " + x.es, "Verbo", x.week, ["verbo", x.v], "verbo conjugacion " + x.clave + " " + Object.keys(x.f).map(function (t) { return x.f[t].join(" "); }).join(" ")); });
+    if (P.Sentido) P.Sentido.DATA.forEach(function (x) { add("duelo", x.a + " / " + x.b, "La misma frase, otro sentido", x.week, ["sentido", ""], x.tema + " " + x.why); });
+    if (P.Lab) {
+      (P.Lab.RULES || []).forEach(function (r, i) { add("practica", r.h, "Del español", +r.week || Math.min(10, 2 + i), ["ponte", r.id], r.body); });
+      (P.Lab.CAPIRE || []).forEach(function (c) { add("practica", c.h, "Entender la gramática", c.week, ["capire", c.id], c.body); });
+    }
+    if (P.Drills && P.Drills.scenesOfWeek) for (n = 1; n <= 52; n++) P.Drills.scenesOfWeek(n).forEach(function (sc) { add("practica", sc.name, "Frases de conversación", n, ["scene", sc.id], sc.blurb); });
+    if (P.Trabajo && P.Trabajo.scenes) P.Trabajo.scenes().forEach(function (sc) { add("practica", sc.title || sc.name, "Para el trabajo", sc.week, ["trabajo", sc.id], sc.es || ""); });
+    return out;
+  }
+
+  function buscar(I, texto, k) {
+    var ws = norma(texto).split(/\s+/).filter(Boolean);
+    if (!ws.length && !k) return [];
+    var hits = [];
+    I.forEach(function (e, i) {
+      if (k && e.k !== k) return;
+      var s = 0;
+      for (var j = 0; j < ws.length; j++) {
+        var at = e.a.indexOf(ws[j]);
+        if (at === 0) s += e.a.length === ws[j].length ? 12 : 8;
+        else if (at > 0) s += /[^\wͰ-Ͽ]/.test(e.a[at - 1]) ? 6 : 3;
+        else if (e.b.indexOf(ws[j]) >= 0) s += new RegExp("(^|[^\\wͰ-Ͽ])" + ws[j].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(e.b) ? 2 : 0.5;
+        // a name inside a text (Matteotti): the last to come
+        else if (ws[j].length > 4 && e.c) { if (!e.cn) e.cn = norma(e.c); if (e.cn.indexOf(ws[j]) < 0) return; s += 0.2; }
+        else return;
+      }
+      // «dem» is a word one looks for as a rule before as a dictionary entry
+      hits.push([s + (e.k === "leccion" ? 0.4 : 0), i, e]);
+    });
+    return hits.sort(function (a, b) { return b[0] - a[0] || a[2].w - b[2].w || a[1] - b[1]; }).map(function (h) { return h[2]; });
+  }
+
+  /* -------------------------------------------------------------- pantalla */
+
+  function idx() { return IDX || (IDX = indice(root, H.course())); }
+  function svg(k, n) { return root.Iconos ? root.Iconos.svg(k, n) : ""; }
+
+  function row(e, week) {
+    var open = e.w <= week;
+    return '<button class="fila"' + (open ? ' data-bs="' + idx().indexOf(e) + '"' : " disabled") + ">" + svg(open ? ICO[e.k] : "cerrado", 24) +
+      "<span><b" + (e.k === "leccion" || e.k === "duelo" || e.k === "practica" ? "" : ' lang="' + esc(H.tts()) + '"') + ">" + esc(e.t) + "</b><small>" + esc(e.d) + "</small></span>" +
+      "<i>" + (open ? "sem. " + e.w : "semana " + e.w) + "</i></button>";
+  }
+  function results() {
+    var week = H.state().unlocked || 1, l = buscar(idx(), q, tipo);
+    if (!q.trim() && !tipo) return "";
+    if (!l.length) return '<p class="muted">No encontré «' + esc(q) + "». Probá con otra palabra, en español o en " + esc(H.ui().langEs) + '.</p><button class="btn ghost" id="bsword">Buscarla en el diccionario</button>';
+    return '<p class="muted small">' + l.length + (l.length === 1 ? " resultado" : " resultados") + "</p>" +
+      '<div class="filas">' + l.slice(0, tope).map(function (e) { return row(e, week); }).join("") + "</div>" +
+      (l.length > tope ? '<button class="btn ghost" id="bsmas">Ver más</button>' : "");
+  }
+  function shelves() {
+    var n = {}, ui = H.ui();
+    idx().forEach(function (e) { n[e.k] = (n[e.k] || 0) + 1; });
+    var all = ui.allTabs || [], name = function (id, d) { var t = all.filter(function (x) { return x[0] === id; })[0]; return t ? t[2] : d; };
+    var sh = function (attr, ico, t, d) { return '<button class="estante" ' + attr + ">" + svg(ico, 30) + "<b>" + esc(t) + "</b><span>" + esc(d) + "</span></button>"; };
+    return '<div class="estantes">' +
+      sh('data-goto="leggi"', "leer", name("leggi", ui.read), (n.leer || 0) + " lecturas, las historias, las escuchas y los libros") +
+      sh('data-goto="frasi"', "practica", name("frasi", ui.train), "Práctica de todas las semanas: palabras, duelos, escribir, el oído") +
+      (root.Prep && root.Prep.LISTA.length ? sh('data-bsprep="1"', "piezas", "Preposiciones", "Una ficha por cada una: para qué se usa, cuándo y con qué") : "") +
+      (root.Verbos && root.Verbos.DATA.verbos.length ? sh('data-bsverb="1"', "llave", "Verbos", "Una ficha por verbo: sus formas y qué tiene de particular") : "") +
+      sh('data-goto="consultar"', "buscar", "Consultar", "El diccionario, la gramática y cómo se usa una palabra") +
+      sh('data-tab="percorso"', "camino", ui.path, "El curso entero, semana por semana") + "</div>";
+  }
+  function render() {
+    return "<h1>" + esc((H.ui().tabs.filter(function (t) { return t[0] === "biblio"; })[0] || [0, 0, "Biblioteca"])[2]) + "</h1>" +
+      '<label class="busca">' + svg("buscar", 24) + '<input id="bsq" type="search" value="' + esc(q) + '" placeholder="dativo, viajar, una lectura…" aria-label="Buscar en todo el curso" autocomplete="off" enterkeyhint="search"></label>' +
+      '<div class="chips" role="group" aria-label="Qué buscar">' + TIPOS.filter(function (t) { return idx().some(function (e) { return e.k === t[0]; }); }).map(function (t) {
+        return '<button class="tab' + (tipo === t[0] ? " on" : "") + '" data-bst="' + t[0] + '" aria-pressed="' + (tipo === t[0]) + '">' + t[1] + "</button>";
+      }).join("") + "</div>" +
+      '<div id="bsr" aria-live="polite">' + results() + "</div>" + (q.trim() || tipo ? "" : shelves());
+  }
+
+  function open(e) {
+    if (e.go[0] === "palabra") return H.word(e.go[1]);
+    if (e.go[0] === "verbo") return H.verbo(e.go[1]);
+    H.go(e.go[0], e.go[1], e.w);
+  }
+  function wireRows() {
+    var all = function (s, f) { Array.prototype.forEach.call(document.querySelectorAll(s), f); };
+    all("[data-bs]", function (b) { b.onclick = function () { open(idx()[+b.getAttribute("data-bs")]); }; });
+    var m = document.getElementById("bsmas"), w = document.getElementById("bsword");
+    if (m) m.onclick = function () { tope += 60; document.getElementById("bsr").innerHTML = results(); wireRows(); };
+    if (w) w.onclick = function () { H.word(q.trim()); };
+  }
+  function wire(screen) {
+    if (screen !== "biblio") return;
+    var inp = document.getElementById("bsq");
+    inp.oninput = function () {
+      var had = !!(q.trim() || tipo);
+      q = inp.value; tope = 30;
+      if (had !== !!(q.trim() || tipo)) {        // the shelves come and go
+        var at = inp.selectionStart;
+        H.render();
+        inp = document.getElementById("bsq");
+        inp.focus();
+        try { inp.setSelectionRange(at, at); } catch (e) { /* type=search in an old browser */ }
+        return;
+      }
+      document.getElementById("bsr").innerHTML = results();
+      wireRows();
+    };
+    Array.prototype.forEach.call(document.querySelectorAll("[data-bst]"), function (b) {
+      b.onclick = function () { tipo = tipo === b.getAttribute("data-bst") ? "" : b.getAttribute("data-bst"); tope = 30; H.render(); };
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-bsprep]"), function (b) { b.onclick = function () { H.go("prep", null, H.state().unlocked || 1); }; });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-bsverb]"), function (b) { b.onclick = function () { H.verbo(null); }; });
+    wireRows();
+  }
+
+  var api = { indice: indice, buscar: buscar, norma: norma, render: render, wire: wire, TIPOS: TIPOS, attach: function (h) { H = h; IDX = null; } };
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  root.Buscador = api;
+})(typeof window !== "undefined" ? window : globalThis);

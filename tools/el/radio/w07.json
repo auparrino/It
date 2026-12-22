@@ -1,0 +1,45 @@
+{
+ "week": 7,
+ "level": "A1",
+ "title": "Η εβδομάδα στον Πειραιά",
+ "genre": "agenda de la semana",
+ "es": "Es lunes y Katerina llama a Aris, el corresponsal de veinte años, que está en la puerta del Teatro Municipal del Pireo. Aris le cuenta qué hay esta semana en el barrio, con días y horarios.",
+ "speakers": ["Κατερίνα", "Άρης"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Καλημέρα! Σήμερα είναι Δευτέρα και η ώρα είναι εννέα ακριβώς. Τώρα μιλάω με τον Άρη. Άρη, πού είσαι;"],
+  ["B", "Καλημέρα, Κατερίνα! Είμαι στο Δημοτικό Θέατρο. Την Τετάρτη το βράδυ έχει μουσική, με κιθάρα και μπουζούκι."],
+  ["A", "Τι ώρα;"],
+  ["B", "Στις οκτώ και μισή. Το εισιτήριο κάνει δεκαπέντε ευρώ."],
+  ["A", "Ωραία! Και την Πέμπτη;"],
+  ["B", "Την Πέμπτη το απόγευμα περπατάμε στην Καστέλλα με έναν αρχιτέκτονα. Αυτός μιλάει για την πόλη και εσύ ρωτάς."],
+  ["A", "Πότε, στις έξι;"],
+  ["B", "Στις έξι και τέταρτο, στην πλατεία."],
+  ["A", "Και το Σάββατο; Ο Στέλιος αγαπάει τον Ολυμπιακό…"],
+  ["B", "Το Σάββατο ο Ολυμπιακός παίζει στις εννέα παρά τέταρτο το βράδυ."],
+  ["A", "Και την Κυριακή; Η κυρία Φωτεινή περπατάει στην παραλία στις επτά το πρωί."],
+  ["B", "Στις επτά; Όχι, Κατερίνα! Την Κυριακή δεν ξυπνάω νωρίς. Στις επτά πεινάω, διψάω και δεν μιλάω!"],
+  ["A", "Καλά, Άρη. Καλή εβδομάδα!"]
+ ],
+ "gloss": {
+  "Δημοτικό": "municipal",
+  "μπουζούκι": "buzuki, el instrumento de cuerdas del rebético",
+  "εισιτήριο": "la entrada",
+  "αρχιτέκτονα": "arquitecto",
+  "για": "sobre, de",
+  "Ολυμπιακό": "Olympiakós, el club de fútbol del Pireo",
+  "παίζει": "juega"
+ },
+ "questions": [
+  ["¿Qué hay el miércoles a la noche en el teatro?", ["Un concierto", "Una charla con un arquitecto", "Una película", "Una reunión del barrio"], "Un concierto"],
+  ["¿A qué hora empieza la caminata del jueves?", ["A las seis en punto", "A las seis y media", "A las seis y cuarto", "A las seis menos cuarto"], "A las seis y cuarto"],
+  ["¿Por qué Aris no va a caminar el domingo a la mañana?", ["Porque trabaja en la radio", "Porque juega al fútbol con Stelios", "Porque ese día no madruga", "Porque la playa le queda lejos"], "Porque ese día no madruga"]
+ ],
+ "info": [
+  ["La entrada del miércoles cuesta quince euros.", true],
+  ["El partido del sábado es a las nueve y cuarto.", false],
+  ["La señora Foteiní camina por la playa los domingos.", true]
+ ],
+ "grammatica": {"label": "la hora, los días de la semana y los verbos en -άω", "forme": ["μιλάω", "στις οκτώ και μισή", "την Πέμπτη το απόγευμα", "περπατάμε", "μιλάει", "ρωτάς", "έξι και τέταρτο", "αγαπάει", "εννέα παρά τέταρτο", "ξυπνάω", "πεινάω", "διψάω"]},
+ "parole": [["ώρα", "η ώρα"], ["σήμερα", "σήμερα"], ["μιλάω", "μιλάω"], ["βράδυ", "το βράδυ"], ["απόγευμα", "το απόγευμα"], ["περπατάμε", "περπατάω"], ["ρωτάς", "ρωτάω"], ["πότε", "πότε"], ["πρωί", "το πρωί"], ["ξυπνάω", "ξυπνάω"], ["νωρίς", "νωρίς"], ["πεινάω", "πεινάω"], ["εβδομάδα", "η εβδομάδα"]]
+}

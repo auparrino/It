@@ -36,10 +36,10 @@
           themeColor: { light: "#bfdcf3", dark: "#13253c" }, bg: "#f7f5f0",
           fonts: ["fonts/grenze-gotisch.woff2"],
           missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js",
-                    "tramo_data.js", "idee_data.js", "mapas_data.js", "diagnosi.js",
-                    "freq_data.js", "ascolto_data.js", "dictogloss_data.js", "esame_data.js",
+                    "tramo_data.js", "idee_data.js", "diagnosi.js",
+                    "freq_data.js", "ascolto_data.js", "esame_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
-                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "biblioteca_data.js", "radio_data.js", "mediacion_data.js",
+                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json"] },
     // El griego moderno: las temporadas que ya están escritas (tools/el/curso.py).
@@ -48,10 +48,10 @@
           themeColor: { light: "#a9d8ee", dark: "#0c2238" }, bg: "#fbfcfd",
           fonts: ["fonts/gfs-didot-greek.woff2", "fonts/gfs-didot-latin.woff2", "fonts/noto-greek-400.woff2", "fonts/noto-greek-700.woff2", "fonts/noto-greek-400-italic.woff2"],
           missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js", "lab_data.js",
-                    "tramo_data.js", "idee_data.js", "mapas_data.js", "diagnosi.js",
-                    "freq_data.js", "ascolto_data.js", "dictogloss_data.js", "esame_data.js",
+                    "tramo_data.js", "idee_data.js", "diagnosi.js",
+                    "freq_data.js", "ascolto_data.js", "esame_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
-                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "biblioteca_data.js", "radio_data.js", "mediacion_data.js",
+                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json"] }
   };
@@ -59,8 +59,8 @@
   // {lang: archivo} vive en docs/lang/<código>/; {core: archivo} en docs/js/;
   // {shared: archivo} en docs/lang/ (datos de los dos idiomas, van con el núcleo).
   var ORDER = [
-    { lang: "lang.js" }, { lang: "rules.js" }, { lang: "conjugator.js" },
-    { core: "engine.js" }, { core: "voces.js" }, { core: "ia.js" }, { core: "errores.js" },
+    { lang: "lang.js" }, { lang: "escena.js" }, { core: "colores.js" }, { lang: "rules.js" }, { lang: "conjugator.js" },
+    { core: "iconos.js" }, { core: "camino.js" }, { core: "engine.js" }, { core: "voces.js" }, { core: "ia.js" }, { core: "errores.js" },
     { lang: "frasi_data.js" }, { lang: "trabajo_data.js" }, { core: "frasi.js" },
     { lang: "formule_data.js" }, { core: "formule.js" },
     { lang: "lab_data.js" }, { core: "lab.js" },
@@ -73,6 +73,7 @@
     { core: "suoni.js" },
     { core: "ubicacion.js" },
     { lang: "duelli_data.js" }, { core: "duelli.js" },
+    { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { core: "eligiendo.js" }, { lang: "crase_data.js", solo: ["pt"] }, { core: "crase.js" }, { lang: "verbos_data.js", solo: ["de", "el"] }, { core: "verbos.js" },
     { lang: "devolucion_data.js" }, { core: "devolucion.js" },
     { lang: "porque_data.js" }, { core: "porque.js" },
     { lang: "escritura_plus_data.js" }, { core: "escritura_plus.js" },
@@ -97,6 +98,7 @@
     { core: "capas.js" }, { core: "nube.js" }, { core: "qr.js" }, { core: "rol.js" }, { core: "tarea.js" }, { core: "teclado.js" },
     { lang: "estrategia_data.js" }, { core: "estrategia.js" },
     { core: "libro.js" }, { lang: "gramlet_data.js" }, { core: "repasoleer.js" },
+    { core: "buscador.js" },
     { core: "app.js" }
   ];
 
@@ -113,7 +115,10 @@
   /* Every file of the core (docs/js/) and of one package, relative to
      docs/: what the service worker keeps for offline use. */
   // Does the package have this file?  (missing: not yet, see LANGS.de)
-  function has(entry, code) { return !(entry.lang && LANGS[code] && (LANGS[code].missing || []).indexOf(entry.lang) >= 0); }
+  function has(entry, code) {
+    if (entry.solo && entry.solo.indexOf(code) < 0) return false;       // solo: the languages it was made for
+    return !(entry.lang && LANGS[code] && (LANGS[code].missing || []).indexOf(entry.lang) >= 0);
+  }
 
   function coreFiles() {
     return ORDER.filter(function (e) { return e.core || e.shared; }).map(function (e) { return src(e); });
@@ -163,6 +168,11 @@
     css.rel = "stylesheet";
     css.href = "lang/" + code + "/theme.css";
     doc.head.appendChild(css);
+    // the look of the 4.0, over the colors and the letters of the theme
+    var v4 = doc.createElement("link");
+    v4.rel = "stylesheet";
+    v4.href = "css/v4.css";
+    doc.head.appendChild(v4);
   }
 
   /* All the scripts at once with async = false: the browser downloads them
@@ -193,6 +203,33 @@
     });
   }
 
+  /* Each card shows the landscape of its language (lang/<código>/escena.js,
+     drawn by js/camino.js).  They come after the page, one by one: with no
+     network or an old browser the cards stay with their plain color. */
+  function landscapes(app) {
+    var night = !!(root.matchMedia && root.matchMedia("(prefers-color-scheme: dark)").matches), codes = Object.keys(LANGS);
+    var one = function (file, then) {
+      var s = document.createElement("script");
+      s.src = file; s.onload = then; s.onerror = function () { /* the plain card */ };
+      document.body.appendChild(s);
+    };
+    one("js/camino.js", function next() {
+      var c = codes.shift();
+      if (!c || !root.Camino) return;
+      one("lang/" + c + "/escena.js", function () {
+        var b = app.querySelector(".pick-lang." + c);
+        if (b && root.ESCENA) {
+          var d = document.createElement("span");
+          d.className = "vista"; d.setAttribute("aria-hidden", "true");
+          d.innerHTML = '<svg viewBox="0 0 430 342" preserveAspectRatio="xMidYMax slice">' + root.ESCENA.hero(root.Camino.kit, night).replace(/cielo/g, "cielo-" + c) + "</svg>";
+          b.insertBefore(d, b.firstChild);
+          b.className += " con-vista";
+        }
+        next();
+      });
+    });
+  }
+
   /* El selector: una tarjeta por idioma, cada una con su mundo (el cielo
      de una plaza italiana y su placa de travertino; el mar de Ipanema, las
      ondas del calçadão y la placa azul de Río; el cielo de Baviera con sus
@@ -213,6 +250,7 @@
           '<span class="blurb">' + L.blurb + "</span></button>";
       }).join("") +
       '<p class="pick-foot">Hecha para hispanohablantes rioplatenses. Anda sin internet.</p></div>';
+    landscapes(app);
     Array.prototype.forEach.call(app.querySelectorAll(".pick-lang"), function (b) {
       b.addEventListener("click", function () {
         var code = b.getAttribute("data-lang");

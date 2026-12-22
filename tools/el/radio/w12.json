@@ -1,0 +1,46 @@
+{
+ "week": 12,
+ "level": "A2",
+ "title": "Θα φύγει το πλοίο;",
+ "genre": "llamada en vivo",
+ "es": "Un oyente nuevo llama desde el puerto: Martín, un argentino que vive en Atenas y aprende griego. Tiene el pasaje y la valija, el barco está ahí… pero no sale. Katerina le explica por qué.",
+ "speakers": ["Κατερίνα", "Μαρτίν"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Ράδιο Λιμάνι, καλημέρα!"],
+  ["B", "Καλημέρα! Με λένε Μαρτίν και είμαι από την Αργεντινή. Μένω στην Αθήνα και μαθαίνω ελληνικά. Τώρα είμαι στο λιμάνι και δεν καταλαβαίνω κάτι. Το πλοίο είναι εδώ, η βαλίτσα μου είναι εδώ, αλλά δεν φεύγουμε! Τι είναι το «απαγορευτικό»;"],
+  ["A", "Α, Μαρτίν! Σήμερα τα πλοία δεν μπορούν να φύγουν. Στο Αιγαίο έχει αέρα, εννέα μποφόρ!"],
+  ["B", "Αλλά εδώ έχει ήλιο! Δεν βρέχει και δεν κάνει κρύο."],
+  ["A", "Εδώ, ναι. Αλλά στη θάλασσα ο καιρός δεν είναι καλός. Πού θέλεις να πας;"],
+  ["B", "Στη Σύρο, για τέσσερις μέρες. Πότε θα φύγουμε;"],
+  ["A", "Αύριο το πρωί. Δεν θα έχει αέρα και θα κάνει ζέστη."],
+  ["B", "Και το εισιτήριό μου; Θα πληρώσω πάλι;"],
+  ["A", "Όχι, δεν θα πληρώσεις. Θα ταξιδέψεις με αυτό το εισιτήριο. Αλλά πρέπει να μιλήσεις με το ξενοδοχείο."],
+  ["B", "Εντάξει, θα μιλήσω τώρα. Και τι θα κάνω σήμερα στον Πειραιά με μια βαλίτσα;"],
+  ["A", "Θα έρθεις εδώ, στο ράδιο! Ο Στέλιος είναι από τη Σύρο. Θα πιούμε έναν καφέ, θα φάμε κάτι και μεθαύριο θα κολυμπήσεις στο νησί του!"],
+  ["B", "Τέλεια! Θα έρθω με τα πόδια. Σε είκοσι λεπτά θα είμαι εκεί. Ευχαριστώ!"],
+  ["A", "Και εσείς, φίλοι μας; Θα ταξιδέψετε την άνοιξη ή θα περιμένετε το καλοκαίρι; Αλλά προσοχή: και τον Αύγουστο έχει αέρα!"]
+ ],
+ "gloss": {
+  "απαγορευτικό": "prohibición de zarpar por mal tiempo",
+  "αέρα": "viento",
+  "μποφόρ": "grados de viento en la escala Beaufort (con 8 o más, muchos barcos no salen)",
+  "πάλι": "otra vez",
+  "Εντάξει": "está bien, dale",
+  "Τέλεια": "bárbaro",
+  "λεπτά": "minutos",
+  "προσοχή": "atención, cuidado"
+ },
+ "questions": [
+  ["¿Por qué no sale el barco?", ["Porque se rompió", "Porque hay huelga en el puerto", "Porque hay mucho viento en el mar", "Porque llueve en el Pireo"], "Porque hay mucho viento en el mar"],
+  ["¿Qué tiene que hacer Martín con el pasaje?", ["Nada: le sirve para mañana", "Comprar otro para mañana", "Devolverlo en el puerto", "Cambiarlo por uno a otra isla"], "Nada: le sirve para mañana"],
+  ["¿Qué va a hacer Martín hoy?", ["Volver a Atenas en taxi", "Ir a la radio a tomar un café", "Esperar en el puerto hasta la noche", "Buscar un hotel en el Pireo"], "Ir a la radio a tomar un café"]
+ ],
+ "info": [
+  ["Martín quiere quedarse cuatro días en Siros.", true],
+  ["En el Pireo está lloviendo.", false],
+  ["Katerina dice que en agosto también hay viento.", true]
+ ],
+ "grammatica": {"label": "el futuro con θα, el clima y las estaciones", "forme": ["θα φύγουμε", "δεν θα έχει", "θα κάνει ζέστη", "θα πληρώσω", "θα ταξιδέψεις", "θα μιλήσω", "θα έρθεις", "θα πιούμε", "θα φάμε", "θα κολυμπήσεις", "θα είμαι", "θα ταξιδέψετε"]},
+ "parole": [["βαλίτσα", "η βαλίτσα"], ["φεύγουμε", "φεύγω"], ["βρέχει", "βρέχει"], ["κρύο", "το κρύο"], ["καιρός", "ο καιρός"], ["ζέστη", "η ζέστη"], ["ταξιδέψεις", "ταξιδεύω"], ["μεθαύριο", "μεθαύριο"], ["κολυμπήσεις", "κολυμπάω"], ["άνοιξη", "η άνοιξη"], ["καλοκαίρι", "το καλοκαίρι"]]
+}

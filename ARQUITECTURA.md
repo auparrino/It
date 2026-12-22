@@ -15,6 +15,8 @@ docs/
                         nube (la copia en un GitHub Gist), app (y los
                         módulos de «Las capas y los módulos»)
   css/app.css           la estructura (usa los tokens del tema)
+  css/v4.css            el diseño de la 4.0, encima de los dos: no nombra un color
+                        de un idioma, los toma del tema
   fonts/, icons/        lo común (Atkinson Hyperlegible, el ícono de la app)
   sw.js                 un service worker para todo: el núcleo siempre,
                         el paquete del idioma en uso (el otro, a demanda)
@@ -26,6 +28,8 @@ docs/
                         los ejercicios, las lecciones y el banco
                         (normalización, trampas, distractores, artículos…)
     theme.css           la estética: tokens de color, tipografía, ornamentos
+    escena.js           window.ESCENA: el paisaje (de día y de noche), de qué está
+                        hecho el camino y la forma de cada paso
     conjugator.js       el conjugador (window.Conj, misma API)
     diagnosi.js         el diagnóstico de errores (window.Diagnosi)
     scrivi.js           la escritura libre (window.Scrivi)
@@ -304,6 +308,18 @@ precachea).  Los arma `tools/lib/build_biblioteca.js` con la lista de
 (qué hace y cómo está documentado en su encabezado).  Test:
 `tools/lib/test_biblioteca.js`.
 
+El alemán y el griego no tienen `frequenza.json` ni `glossario.json`: los
+arma `tools/lib/build_biblioteca_deel.js` (lo llama el mismo
+`build_biblioteca.js de el`), que baja de www.gutenberg.org, actualiza la
+grafía (`tools/de/ortografia.js`, `tools/el/ortografia.js`) y escribe además
+`biblioteca/glosario.json`, el glosario propio que usa el lector
+(`BIBLIO_DATA.glosario`). Los significados salen de las palabras de las
+semanas y de `tools/de/biblioteca_glosario.txt` y `tools/el/biblioteca_glosario.txt`, escritos a mano; de qué
+lema viene cada forma, del Wikcionario (`tools/lib/biblioteca_lexico.js`; se
+baja al armar y no se versiona). La cobertura cuenta solo lo que el curso
+enseñó o mostró en tres lecturas, así que ningún libro llega al 95 %: se
+recomienda desde `BIBLIO_DATA.target` (80 %).
+
 **Tramo C1.** Las semanas 27-51 suman una lectura larga, una escucha larga
 y una tarea integrada.
 - **Datos**: `tools/<código>/tramo/wNN.json` y `generi.json`. Los junta
@@ -505,8 +521,47 @@ Una lista vacía no se muestra; sin ninguna, la entrada no aparece.
   `trampa:gen:…`, que vuelven al repaso por `Drills.reviewItem`.
 - **Tests**: `tools/lib/test_trampas.js`.
 
-**Oggi, el primer arranque y el progreso.** Durante el curso, arriba de Oggi / Hoje va la semana
-del percorso con su próxima misión (`weekTopHtml` en `app.js`, «▶︎ Seguir»): el percorso organiza
+**El camino, la biblioteca y los colores (4.0).** Tres pestañas: el camino
+(`oggi`), la biblioteca (`biblio`) y el perfil (`io`). El curso entero
+(`percorso`) se abre tocando «Semana N de 52»; leer y practicar (`leggi`,
+`frasi`) y «Consultar», desde la biblioteca.
+
+- **`js/camino.js`**: `Camino.pasos(plan, extra)` junta las misiones de
+  `weekPlan` en pasos (`PASOS`: lección, palabras, práctica, duelo, historia,
+  leer, escucha, escribir, dilema, repaso y prueba) sin perder ninguna: un tipo
+  nuevo va a «practica» hasta que se anote. `toca()` da el primero con algo
+  obligatorio sin hacer. La semana de hoy y la página de cualquier otra son la
+  misma pantalla (`caminoHtml` en `app.js`): paisaje, camino, «Todo lo de esta
+  semana» (`todoHtml`) y «También hoy». `caminoExtra` agrega lo que no es misión
+  (historia, dilema, texto real, repaso leyendo) y, si la semana no trae duelo,
+  el que más costó. Un paso con varias piezas abre su hoja (`openPaso`).
+- **`js/iconos.js`**: los módulos siguen escribiendo emojis como señal y
+  `Iconos.pinta` los cambia por el dibujo al mostrarlos.
+- **`js/buscador.js`**: el índice de todo el curso (`indice`) y la búsqueda. Lo
+  que abre es la misma misión que abre la semana.
+- **`js/colores.js`** y `LANG.rules.color`: el género en alemán y griego, los dos
+  pasados en italiano y portugués, en las lecturas y las historias. Lo que no es
+  seguro no se pinta. En griego, además, `LANG.rules.gender`.
+- **`js/preposiciones.js`** + `prep_data.js`: una ficha por preposición (idea,
+  usos con ejemplos, contracciones que se arman tocando, dibujos de `mapas.js`,
+  verbos que la piden, la trampa) y, después, elegir. El tercer elemento de
+  `junta` es la semana en que el curso explica esa contracción.
+- **`js/verbos.js`** + `verbos_data.js` (alemán y griego): una ficha por verbo;
+  `desde` (en el verbo) y `week` (en la pregunta) mandan sobre la semana del tiempo.
+- **`js/crase.js`** + `crase_data.js` (portugués): la crase con dos preguntas de sí o no.
+- **`js/sentido.js`** + `sentido_data.js`: dos frases casi iguales, cuál va en cada situación.
+- **`js/eligiendo.js`**: leer un texto eligiendo entre dos formas (`LANG.rules.elegir`).
+- **`solo`** en `boot.js` ORDER: un archivo que tienen solo algunos idiomas.
+- **Géneros del alemán**: `tools/de/generos.py` mira el curso y todo lo que se
+  lee; después, `build_course.py`. Los del griego que no son palabra de una
+  semana están en `E_MAS` (`lang/el/rules.js`).
+- **Tests**: `test_camino.js`, `test_buscador.js`, `test_colores.js`,
+  `test_preposiciones.js`, y
+  `compara_acceso.js <url vieja> <url nueva>`, que abre dos versiones y falla si
+  algo que se podía abrir en la vieja no está en la nueva.
+
+**El día, el primer arranque y el progreso.** Durante el curso, lo primero es el camino de la semana
+con el paso que sigue (`caminoHtml` en `app.js`): el percorso organiza
 el día. El plan por minutos se probó en la 3.0 y desde la 3.2 queda solo para después del curso.
 - **Plan del día**: `js/plan.js` (`Plan.today(course, state, minutos, ctx)`, sin DOM): 5, 15 o
   30 minutos con lo vencido del repaso (nunca más de la mitad), el paso siguiente de la semana, un

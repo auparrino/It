@@ -20,7 +20,7 @@ module.exports = async function modulos(page, ctx) {
   // Allena / Leggi left the bar in 3.4: reached from Io → «Todo el material»
   const tab = async (t) => {
     if (await page.$("[data-tab='" + t + "']")) await page.click("[data-tab='" + t + "']");
-    else { await page.click("[data-tab='io']"); await page.waitForTimeout(250); await page.click("[data-goto='" + t + "']"); }
+    else { await page.click("[data-tab='biblio']"); await page.waitForTimeout(250); await page.click("[data-goto='" + t + "']"); }
     await page.waitForTimeout(350);
   };
   const height = () => page.evaluate(() => document.documentElement.scrollHeight);
@@ -110,8 +110,8 @@ module.exports = async function modulos(page, ctx) {
   }
 
   /* ------------------- el percorso: Biblioteca, Tres vueltas, escritura guiada */
-  await tab("percorso");
-  await page.click("[data-week='30']");
+  await tab("oggi"); await page.click("#app [data-tab=percorso]");
+  await page.click("[data-week='30']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
   await page.waitForSelector(".missions");
   const ms = await page.$$eval("[data-m]", (els) => els.map((e) => e.dataset.m));
   ["lib", "esc-ordenar", "b-ident", "b-err"].forEach((k) => { if (ms.indexOf(k) < 0) fail("la semana 30 no tiene la misión «" + k + "»"); });

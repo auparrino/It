@@ -191,8 +191,9 @@
   /* ------------------------------------------------------- dictogloss */
 
   function norm(s) {
-    return String(s || "").toLowerCase().replace(/[’‘`´]/g, "'").normalize("NFD").replace(/[̀-ͯ]/g, "")
-      .replace(/[^a-z' ]+/g, " ").replace(/\s+/g, " ").trim();
+    // ß as ss, the final sigma as any other: «Straße» = «strasse», «δρόμος» = «δρομοσ»
+    return String(s || "").toLowerCase().replace(/[’‘`´]/g, "'").replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ς/g, "σ")
+      .replace(/[^a-z\u03b1-\u03c9' ]+/g, " ").replace(/\s+/g, " ").trim();
   }
   function dgFor(week) {
     if (!Dg) return null;

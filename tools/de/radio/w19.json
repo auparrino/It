@@ -1,0 +1,53 @@
+{
+ "week": 19,
+ "level": "A2",
+ "title": "Lucía und das Vorstellungsgespräch",
+ "genre": "Arbeit und Beruf",
+ "es": "Lucía es cocinera, pero en Múnich trabaja de moza. Hoy tiene una entrevista en un restaurante, y Vroni hace de jefa para que practique.",
+ "speakers": ["Vroni", "Lucía"],
+ "sexes": ["f", "f"],
+ "turns": [
+  ["A", "Servus, Lucía! Heute trägst du ein weißes Hemd und eine schwarze Hose. Was ist passiert?"],
+  ["B", "Hallo, Vroni! Ich habe um elf ein Vorstellungsgespräch. Ein kleines Restaurant an der Isar sucht eine neue Köchin. Ich bin total nervös!"],
+  ["A", "Dann üben wir jetzt! Ich bin die Chefin, und du bewirbst dich. Guten Tag, Frau Fernández! Was sind Sie von Beruf?"],
+  ["B", "Guten Tag! Ich bin Köchin. In Rosario habe ich fünf Jahre in einem großen Hotel gearbeitet, und hier in München arbeite ich als Kellnerin in einem netten Café."],
+  ["A", "Und warum möchten Sie eine andere Stelle?"],
+  ["B", "Weil ich wieder kochen will! Im Café habe ich gute Kollegen, aber ich mache nur Kaffee. Und ich verdiene nicht viel."],
+  ["A", "Vorsicht! Sprich nicht sofort über das Gehalt! Sag lieber: „Ich suche eine neue Aufgabe.“"],
+  ["B", "Gut. Ich suche eine neue Aufgabe, und ich habe viel Erfahrung mit frischem Fisch und gutem Fleisch."],
+  ["A", "Sehr schön! Können Sie auch bayerisches Essen kochen?"],
+  ["B", "Ja! Mein netter Nachbar, Herr Huber, hat mir sein altes Rezept für Knödel gegeben. Jetzt schmecken meine Knödel besser als seine!"],
+  ["A", "Ein gutes Argument! Und die Arbeitszeit? Unsere Gäste bleiben oft bis elf Uhr."],
+  ["B", "Das ist kein Problem. In Argentinien fangen wir um zehn Uhr mit dem Abendessen an!"],
+  ["A", "Perfekt! Also, ich gebe dir die Stelle. Hast du auch deinen Lebenslauf?"],
+  ["B", "Ja, hier. Oh nein! Da ist ein großer grüner Fleck. Das ist Mate! Zum Glück habe ich noch eine zweite Kopie. Danke, Vroni! Wenn ich die Stelle bekomme, koche ich für das ganze Radio!"]
+ ],
+ "gloss": {
+  "Servus": "hola (en Baviera y en Austria)",
+  "üben": "practicar",
+  "wieder": "de nuevo",
+  "Vorsicht": "cuidado",
+  "sofort": "enseguida, de entrada",
+  "Aufgabe": "tarea, desafío",
+  "Fisch": "pescado",
+  "Fleisch": "carne",
+  "bayerisches": "bávaro",
+  "Knödel": "bolas de pan o de papa, hervidas en agua",
+  "Abendessen": "cena",
+  "Fleck": "mancha",
+  "Zum Glück": "por suerte",
+  "bekomme": "consigo (bekommen: recibir, conseguir)"
+ },
+ "questions": [
+  ["Warum sucht Lucía eine neue Stelle?", ["Weil die Kollegen nicht nett sind", "Weil das Café zu klein ist", "Weil sie wieder als Köchin arbeiten will", "Weil sie nach Rosario fahren möchte"], "Weil sie wieder als Köchin arbeiten will"],
+  ["Was soll Lucía nicht sofort sagen?", ["Dass sie mehr verdienen will", "Dass sie Kellnerin ist", "Dass sie aus Argentinien kommt", "Dass sie nervös ist"], "Dass sie mehr verdienen will"],
+  ["Was ist mit dem Lebenslauf passiert?", ["Er liegt noch zu Hause", "Er ist zu kurz", "Lucía hat ihn nicht geschrieben", "Es ist Mate auf dem Papier"], "Es ist Mate auf dem Papier"]
+ ],
+ "info": [
+  ["Lucía hat in Rosario in einem Hotel gearbeitet.", true],
+  ["Das Restaurant sucht einen Kellner.", false],
+  ["Herr Huber hat Lucía ein Rezept gegeben.", true]
+ ],
+ "grammatica": {"label": "el adjetivo después de ein, kein, mein y sin artículo; arbeiten als / in", "forme": ["ein weißes Hemd", "eine schwarze Hose", "Ein kleines Restaurant", "eine neue Köchin", "in einem großen Hotel", "als Kellnerin", "in einem netten Café", "gute Kollegen", "mit frischem Fisch und gutem Fleisch", "Mein netter Nachbar", "sein altes Rezept", "Ein gutes Argument", "ein großer grüner Fleck"]},
+ "parole": [["Beruf", "der Beruf"], ["Köchin", "der Koch / die Köchin"], ["Chefin", "der Chef / die Chefin"], ["Kollegen", "der Kollege / die Kollegin"], ["Stelle", "die Stelle"], ["bewirbst", "sich bewerben"], ["Vorstellungsgespräch", "das Vorstellungsgespräch"], ["Lebenslauf", "der Lebenslauf"], ["Erfahrung", "die Erfahrung"], ["Arbeitszeit", "die Arbeitszeit"], ["Gehalt", "das Gehalt"], ["verdiene", "verdienen"]]
+}

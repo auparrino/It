@@ -1,0 +1,38 @@
+{
+ "week": 9,
+ "level": "A1",
+ "title": "Είκοσι ευρώ στην αγορά",
+ "genre": "móvil desde el mercado",
+ "es": "Hoy en la radio se almuerza en el estudio. Aris está en el mercado con veinte euros y Katerina, desde la radio, le dice qué comprar. En el puesto de pescado aparece una vieja conocida.",
+ "speakers": ["Κατερίνα", "Άρης"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Άρη, πού είσαι; Το μεσημέρι τρώμε στο ράδιο!"],
+  ["B", "Είμαι στην αγορά, Κατερίνα. Έχω είκοσι ευρώ. Εδώ τα ψάρια είναι πολύ φρέσκα!"],
+  ["A", "Πόσο κάνουν;"],
+  ["B", "Δεκαοκτώ ευρώ το κιλό."],
+  ["A", "Δεκαοκτώ; Όχι, είναι πολύ ακριβά! Αγοράζουμε λαχανικά. Πόσο κάνουν οι ντομάτες;"],
+  ["B", "Δύο ευρώ το κιλό. Είναι κόκκινες και φτηνές."],
+  ["A", "Ωραία! Θέλουμε ένα κιλό ντομάτες, δύο κιλά πατάτες και μισό κιλό ελιές. Σου αρέσουν οι ελιές;"],
+  ["B", "Μου αρέσουν πολύ! Τις πράσινες ή τις μαύρες;"],
+  ["A", "Τις μαύρες. Και ένα ψωμί."],
+  ["B", "Και ο Στέλιος; Δεν του αρέσουν τα λαχανικά, του αρέσει το κρέας… Κατερίνα, εδώ είναι η κυρία Φωτεινή! Ξέρει τους άντρες με τα ψάρια. Μιλάει, ρωτάει… Τώρα το ψάρι κάνει οκτώ ευρώ το κιλό!"],
+  ["A", "Οκτώ; Πώς;"],
+  ["B", "Δεν ξέρω! Με την κυρία Φωτεινή τα ψάρια είναι φτηνά."],
+  ["A", "Μου αρέσει πολύ αυτή η γυναίκα! Ένα κιλό ψάρια, παρακαλώ. Πόσο πληρώνεις;"],
+  ["B", "Πληρώνω δεκαοκτώ ευρώ. Και με τα δύο ευρώ πίνω έναν καφέ!"]
+ ],
+ "gloss": {},
+ "questions": [
+  ["¿Por qué Katerina no quiere pescado al principio?", ["Porque no está fresco", "Porque es demasiado caro", "Porque a Stelios no le gusta", "Porque prefiere la carne"], "Porque es demasiado caro"],
+  ["¿Qué aceitunas elige Katerina?", ["Las verdes", "Medio kilo de cada una", "Las negras", "Las más baratas"], "Las negras"],
+  ["¿Qué cambia cuando llega la señora Foteiní?", ["Baja el precio del pescado", "Aris se queda sin plata para el pan", "Se terminan los tomates", "Compran carne para Stelios"], "Baja el precio del pescado"]
+ ],
+ "info": [
+  ["Los tomates cuestan dos euros el kilo.", true],
+  ["A Stelios le encantan las verduras.", false],
+  ["Las compras cuestan veinte euros en total.", false]
+ ],
+ "grammatica": {"label": "el acusativo plural y μου αρέσει / μου αρέσουν", "forme": ["δύο κιλά πατάτες", "σου αρέσουν οι ελιές", "μου αρέσουν", "τις πράσινες", "τις μαύρες", "του αρέσουν τα λαχανικά", "του αρέσει το κρέας", "τους άντρες", "μου αρέσει"]},
+ "parole": [["αγορά", "η αγορά"], ["ψάρια", "το ψάρι"], ["φρέσκα", "φρέσκος"], ["κιλό", "το κιλό"], ["ακριβά", "ακριβός"], ["λαχανικά", "το λαχανικό"], ["ντομάτες", "η ντομάτα"], ["κόκκινες", "κόκκινος"], ["φτηνές", "φτηνός"], ["πατάτες", "η πατάτα"], ["ελιές", "η ελιά"], ["κρέας", "το κρέας"], ["πληρώνω", "πληρώνω"]]
+}

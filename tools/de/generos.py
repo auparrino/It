@@ -5,7 +5,7 @@ artículos (LANG.rules.gender en docs/lang/de/rules.js).
 Sin esto, la app solo pintaba los sustantivos de «Palabras de la semana» y
 de las tablas de género de las lecciones: cualquier otro (die Rechnung, das
 Fenster…) quedaba sin color.  Acá se arma tools/de/generos.json: cada forma
-de cada sustantivo que aparece en el curso (Tisch, Tisches, Tische,
+de cada sustantivo que aparece en el curso y en lo que se lee (Tisch, Tisches, Tische,
 Tischen) con su género (m, f, n) o «pl» si es una forma de plural.
 build_course.py lo copia en course.json («genders») y la app lo aprende con
 el resto (gender.learn).
@@ -25,6 +25,7 @@ import csv
 import json
 import os
 import re
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,6 +42,10 @@ OVERRIDE = {"Monat": "m", "Monats": "m", "Monate": "pl", "Monaten": "pl", "Mensc
             "Moment": "m", "Uni": "f", "Mail": "f", "Mails": "pl", "E-Mail": "f", "Bar": "f", "Laptop": "m",
             "Euro": "m", "Kilo": "n", "Handy": "n", "Handys": "pl", "Auto": "n", "Autos": "pl",
             "Infos": "pl", "Kosten": "pl", "Leute": "pl", "Ferien": "pl", "Eltern": "pl", "Geschwister": "pl",
+            "Fall": "m", "Falls": "m", "Fälle": "pl", "Fällen": "pl", "Schild": "n", "Schilder": "pl", "Schildern": "pl", "Tor": "n", "Tore": "pl",
+            "Bund": "m", "Teil": "m", "Teile": "pl", "Teilen": "pl", "Boot": "n", "Boote": "pl", "Boots": "n", "Hut": "m", "Hüte": "pl",
+            "Militär": "n", "Militärs": "n", "Luft": "f", "Pyrenäen": "pl", "Lob": "n", "Couch": "f", "Ort": "m", "Orte": "pl", "Orten": "pl",
+            "Orts": "m", "Furunkel": "m", "Sinn": "m", "Hochdeutsch": "n", "Drittel": "n", "Latein": "n", "Siedlung": "f",
             "Kartons": "pl", "Taxi": "n", "Rock": "m", "Kontakt": "m", "Kontakte": "pl"}
 WORD = re.compile(r"[A-ZÄÖÜ][a-zäöüßé]+(?:-[A-ZÄÖÜ]?[a-zäöüßé]+)*")
 
@@ -59,6 +64,10 @@ def course_words():
             for y in x.values():
                 walk(y)
     walk(json.load(open(COURSE, encoding="utf-8")))
+    # y lo que se lee: las lecturas, las historias por entregas, la radio, los textos de verdad
+    js = ("var x=require('./tools/lib/pack.js')('de');process.stdout.write(JSON.stringify([x.Letture.EPISODI,x.Puntate.eps(),"
+          "x.RADIO_DATA||0,(x.Reale||{}).DATA||0,x.PREP_DATA||0,x.SENTIDO_DATA||0,x.VERBOS_DATA||0]))")
+    walk(json.loads(subprocess.run(["node", "-e", js], cwd=ROOT, capture_output=True, text=True, check=True).stdout))
     return out
 
 

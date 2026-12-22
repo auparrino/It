@@ -14,15 +14,15 @@ module.exports = async function radio(page, ctx) {
   // Allena / Leggi left the bar in 3.4: reached from Io → «Todo el material»
   const tab = async (t) => {
     if (await page.$("[data-tab='" + t + "']")) await page.click("[data-tab='" + t + "']");
-    else { await page.click("[data-tab='io']"); await page.waitForTimeout(250); await page.click("[data-goto='" + t + "']"); }
+    else { await page.click("[data-tab='biblio']"); await page.waitForTimeout(250); await page.click("[data-goto='" + t + "']"); }
     await page.waitForTimeout(350);
   };
   const prev = await page.evaluate(() => window.__test.state().unlocked);
   await page.evaluate(() => { const s = window.__test.state(); s.unlocked = Math.max(s.unlocked, 14); delete s.radio; });
 
   // the mission of week 6, from the percorso
-  await tab("percorso");
-  await page.click("[data-week='6']");
+  await tab("oggi"); await page.click("#app [data-tab=percorso]");
+  await page.click("[data-week='6']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
   await page.waitForSelector(".missions");
   if (!(await page.$("[data-m='radio']"))) { fail("la semana 6 no tiene la misión de la radio"); return; }
   const title = (await page.textContent("[data-m='radio'] b")).trim();
@@ -30,7 +30,7 @@ module.exports = async function radio(page, ctx) {
   await page.waitForSelector("#trdeliver", { timeout: 5000 }).catch(() => fail("la misión no abre el episodio"));
   if (!(await page.$("#trdeliver"))) return;
   const h1 = (await page.textContent("h1")).trim();
-  if (!/📻/.test(h1)) fail("el episodio no se titula con 📻: " + h1);
+  if (!/📻/.test(h1) && !(await page.$("h1 .ic svg"))) fail("el episodio no lleva la señal de la radio en el título: " + h1);
   const ep = await page.evaluate(() => window.Radio.episode(6));
   const body = await page.textContent("#app");
   if (body.indexOf(ep.turns[1][1].slice(0, 25)) >= 0 && await page.evaluate(() => !!window.speechSynthesis)) fail("la transcripción se ve antes de entregar");

@@ -1,0 +1,51 @@
+{
+ "week": 11,
+ "level": "A2",
+ "title": "Μια ταινία στον Πειραιά",
+ "genre": "sección de cine",
+ "es": "Es verano y los cines al aire libre están abiertos. Katerina quiere ver «Ποτέ την Κυριακή» («Nunca en domingo»), la película con Melina Merkouri filmada en el Pireo. Stelios no está muy convencido.",
+ "speakers": ["Κατερίνα", "Στέλιος"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Στέλιε, το Σάββατο το βράδυ πρέπει να πάμε σινεμά!"],
+  ["B", "Πρέπει; Γιατί;"],
+  ["A", "Γιατί έχω δύο εισιτήρια για το θερινό σινεμά και θέλω να δω μια παλιά ταινία."],
+  ["B", "Παλιά; Όχι, Κατερίνα! Δεν μπορώ να δω παλιές ταινίες. Κοιμάμαι!"],
+  ["A", "Σε αυτή την ταινία δεν μπορείς να κοιμηθείς. Είναι «Ποτέ την Κυριακή», με τη Μελίνα Μερκούρη. Τη βλέπεις και είσαι στο λιμάνι μας!"],
+  ["B", "Α, ξέρω τη μουσική! Μπορώ να τραγουδήσω κάτι;"],
+  ["A", "Όχι, Στέλιε, παρακαλώ! Στο ράδιο δεν πρέπει!"],
+  ["B", "Καλά, καλά. Και τι κάνει η Μελίνα στην ταινία;"],
+  ["A", "Μένει στον Πειραιά και αγαπάει το λιμάνι, τη μουσική και τους φίλους της. Μια μέρα έρχεται ένας Αμερικανός με πολλά βιβλία. Θέλει να βοηθήσει αυτή τη γυναίκα: πρέπει να διαβάσει φιλοσοφία!"],
+  ["B", "Και αυτή θέλει να διαβάσει;"],
+  ["A", "Δεν λέω τίποτα! Πρέπει να έρθεις και να δεις."],
+  ["B", "Εντάξει. Μπορούμε να φάμε κάτι πριν; Δεν μπορώ να δω ταινία και να πεινάω."],
+  ["A", "Ναι, μπορούμε να πάρουμε σουβλάκια και να πάμε μαζί. Αλλά να μην έρθεις αργά! Το σινεμά ανοίγει στις οκτώ και μισή. Εγώ δεν περιμένω."],
+  ["B", "Στις εννέα είμαι εκεί!"]
+ ],
+ "gloss": {
+  "θερινό σινεμά": "cine de verano, al aire libre",
+  "για": "para",
+  "παλιά": "vieja, antigua",
+  "παλιές": "viejas",
+  "κοιμηθείς": "dormirte (de κοιμάμαι; con να)",
+  "Τη βλέπεις": "la ves",
+  "να τραγουδήσω": "cantar (τραγουδάω)",
+  "Αμερικανός": "estadounidense",
+  "πολλά": "muchos",
+  "φιλοσοφία": "filosofía",
+  "Εντάξει": "está bien, dale",
+  "σουβλάκια": "suvlakis: carne al pincho, muchas veces en pan pita"
+ },
+ "questions": [
+  ["¿Por qué Stelios no quiere ir al principio?", ["Porque ya vio la película", "Porque las películas viejas le dan sueño", "Porque el sábado trabaja en la radio", "Porque las entradas son caras"], "Porque las películas viejas le dan sueño"],
+  ["¿Qué quiere el estadounidense de la película?", ["Que la protagonista lea filosofía", "Comprar un barco en el Pireo", "Aprender música griega", "Llevarse a la protagonista a su país"], "Que la protagonista lea filosofía"],
+  ["¿Qué van a hacer antes de la película?", ["Pasar por la radio", "Caminar por el puerto", "Comer algo", "Cantar con los amigos"], "Comer algo"]
+ ],
+ "info": [
+  ["Katerina ya tiene las entradas.", true],
+  ["Katerina cuenta el final de la película.", false],
+  ["Stelios dice que llega a las ocho y media.", false]
+ ],
+ "grammatica": {"label": "θέλω να, μπορώ να, πρέπει να y να μην", "forme": ["πρέπει να πάμε", "θέλω να δω", "δεν μπορώ να δω", "θέλει να βοηθήσει", "πρέπει να διαβάσει", "να έρθεις", "να δεις", "μπορούμε να φάμε", "να πάρουμε", "να μην έρθεις"]},
+ "parole": [["πρέπει", "πρέπει"], ["γιατί", "γιατί"], ["εισιτήρια", "το εισιτήριο"], ["ταινία", "η ταινία"], ["μπορώ", "μπορώ"], ["κάτι", "κάτι"], ["βοηθήσει", "βοηθάω"], ["λέω", "λέω"], ["τίποτα", "τίποτα"], ["πάρουμε", "παίρνω"], ["μαζί", "μαζί"], ["ανοίγει", "ανοίγω"], ["περιμένω", "περιμένω"]]
+}

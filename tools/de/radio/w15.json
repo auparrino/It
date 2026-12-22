@@ -1,0 +1,51 @@
+{
+ "week": 15,
+ "level": "A2",
+ "title": "Die alte Lederhose",
+ "genre": "Mode vor dem Fest",
+ "es": "Faltan dos semanas para el Oktoberfest y Jonas no tiene qué ponerse. Vroni lo lleva a un negocio de ropa del barrio, que vende nueva y usada, y ahí aparece un pantalón con historia.",
+ "speakers": ["Vroni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Servus, liebe Hörer! Wir sind heute in einem kleinen Geschäft in Giesing. In zwei Wochen fängt das Oktoberfest an, und Jonas braucht etwas zum Anziehen."],
+  ["B", "Warum? Ich habe schon die blaue Jeans und das weiße Hemd!"],
+  ["A", "Das weiße Hemd ist gut. Aber die blaue Jeans? Nein! Probier diese braune Lederhose an!"],
+  ["B", "Welche Größe ist das? Gut, ich gehe in die Umkleidekabine. So, hier bin ich. Aber die Hose ist zu eng! Ich kann nicht sitzen."],
+  ["A", "Das ist normal, am Anfang ist jede Lederhose eng. Aber die Farbe steht dir gut!"],
+  ["B", "Und was kostet sie?"],
+  ["A", "Die neue kostet vierhundert Euro. Aber die alte hier kostet nur achtzig."],
+  ["B", "Warum ist die alte so billig?"],
+  ["A", "Sie hat schon viele Feste gesehen! Herr Huber hat sie zwanzig Jahre getragen."],
+  ["B", "Die alte Hose von Herrn Huber? Die nehme ich! Sie ist weich und bequem. Und was trägst du, Vroni?"],
+  ["A", "Ich trage das grüne Dirndl von meiner Oma. Weißt du, vor hundert Jahren war das Dirndl billig, und viele Frauen in der Stadt haben es im Sommer getragen. Heute tragen es alle auf dem Fest."],
+  ["B", "Interessant! Und der Hut mit der großen Feder? Den kaufe ich auch!"],
+  ["A", "Nein, Jonas! Diesen Hut tragen nur Touristen."],
+  ["B", "Kein Problem! Ich komme aus Hamburg. In Bayern bin ich immer ein Tourist!"]
+ ],
+ "gloss": {
+  "Servus": "hola (en Baviera y en Austria)",
+  "liebe Hörer": "queridos oyentes",
+  "zum Anziehen": "para ponerse",
+  "Warum": "por qué",
+  "braune": "marrón",
+  "Lederhose": "pantalón corto de cuero, típico de Baviera",
+  "Anfang": "principio",
+  "jede": "cada, todo",
+  "weich": "blando, suave",
+  "Dirndl": "vestido tradicional de Baviera y de Austria",
+  "Hut": "sombrero",
+  "Feder": "pluma"
+ },
+ "questions": [
+  ["Was ist das Problem mit der neuen Lederhose?", ["Sie ist zu lang", "Sie ist zu eng", "Die Farbe steht Jonas nicht", "Sie ist zu groß"], "Sie ist zu eng"],
+  ["Warum ist die alte Hose so billig?", ["Sie ist zu kurz", "Sie ist zu klein", "Herr Huber hat sie schon lange getragen", "Sie ist nicht bequem"], "Herr Huber hat sie schon lange getragen"],
+  ["Welchen Hut möchte Jonas kaufen?", ["Den grünen Hut von der Oma", "Den alten Hut von Herrn Huber", "Den Hut mit der großen Feder", "Den billigen für achtzig Euro"], "Den Hut mit der großen Feder"]
+ ],
+ "info": [
+  ["Vroni trägt ein neues Dirndl.", false],
+  ["Vor hundert Jahren war das Dirndl billig.", true],
+  ["Das weiße Hemd von Jonas gefällt Vroni nicht.", false]
+ ],
+ "grammatica": {"label": "el adjetivo después de der, die, das (-e / -en), dieser y welcher", "forme": ["die blaue Jeans", "das weiße Hemd", "diese braune Lederhose", "Welche Größe", "Die neue", "die alte", "Die alte Hose", "das grüne Dirndl", "mit der großen Feder", "Diesen Hut"]},
+ "parole": [["Hemd", "das Hemd"], ["Hose", "die Hose"], ["Größe", "die Größe"], ["Farbe", "die Farbe"], ["Probier", "anprobieren"], ["trage", "tragen"], ["Umkleidekabine", "die Umkleidekabine"], ["eng", "eng"], ["bequem", "bequem"]]
+}

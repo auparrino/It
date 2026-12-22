@@ -7,7 +7,8 @@
  * (tools/pt/ortografia.js) y calcula la cobertura léxica de cada unidad
  * para cada semana del curso (docs/js/biblioteca.js, Model).
  *
- *   node tools/lib/build_biblioteca.js            los dos idiomas
+ *   node tools/lib/build_biblioteca.js            los cuatro idiomas (el alemán y
+ *                                                 el griego: build_biblioteca_deel.js)
  *   node tools/lib/build_biblioteca.js pt         uno
  *   node tools/lib/build_biblioteca.js pt --only dom-casmurro --show
  *   node tools/lib/build_biblioteca.js pt --report     las palabras que la
@@ -41,7 +42,10 @@ var LEARN_AFTER = 3;
 
 var args = process.argv.slice(2);
 var LANGS = args.filter(function (a) { return pack.LANGS.indexOf(a) >= 0; });
-if (!LANGS.length) LANGS = pack.LANGS.slice();
+// German and Greek have no frequenza.json: another builder (build_biblioteca_deel.js)
+var DEEL = args.filter(function (a) { return a === "de" || a === "el"; });
+LANGS = LANGS.filter(function (c) { return DEEL.indexOf(c) < 0; });
+if (!LANGS.length && !DEEL.length) { LANGS = ["it", "pt"]; DEEL = ["de", "el"]; }
 var ONLY = args.indexOf("--only") >= 0 ? args[args.indexOf("--only") + 1] : null;
 var SHOW = args.indexOf("--show") >= 0, REPORT = args.indexOf("--report") >= 0;
 
@@ -425,3 +429,7 @@ function build(code) {
 }
 
 LANGS.forEach(build);
+if (DEEL.length) {
+  var Deel = require("./build_biblioteca_deel.js");
+  DEEL.forEach(function (c) { Deel.build(c, { show: SHOW, report: REPORT }); });
+}
