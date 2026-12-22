@@ -308,6 +308,18 @@ precachea).  Los arma `tools/lib/build_biblioteca.js` con la lista de
 (qué hace y cómo está documentado en su encabezado).  Test:
 `tools/lib/test_biblioteca.js`.
 
+El alemán y el griego no tienen `frequenza.json` ni `glossario.json`: los
+arma `tools/lib/build_biblioteca_deel.js` (lo llama el mismo
+`build_biblioteca.js de el`), que baja de www.gutenberg.org, actualiza la
+grafía (`tools/de/ortografia.js`, `tools/el/ortografia.js`) y escribe además
+`biblioteca/glosario.json`, el glosario propio que usa el lector
+(`BIBLIO_DATA.glosario`). Los significados salen de las palabras de las
+semanas y de `tools/de/biblioteca_glosario.txt` y `tools/el/biblioteca_glosario.txt`, escritos a mano; de qué
+lema viene cada forma, del Wikcionario (`tools/lib/biblioteca_lexico.js`; se
+baja al armar y no se versiona). La cobertura cuenta solo lo que el curso
+enseñó o mostró en tres lecturas, así que ningún libro llega al 95 %: se
+recomienda desde `BIBLIO_DATA.target` (80 %).
+
 **Tramo C1.** Las semanas 27-51 suman una lectura larga, una escucha larga
 y una tarea integrada.
 - **Datos**: `tools/<código>/tramo/wNN.json` y `generi.json`. Los junta

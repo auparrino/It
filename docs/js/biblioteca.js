@@ -31,6 +31,14 @@
  * a las que se les dedicó el tiempo mínimo de leerlas.  «Leer en voz alta»
  * usa el karaoke de las lecturas (escucha, no producción oral).
  *
+ * Un idioma sin data/frequenza.json ni glossario.json (BIBLIO_DATA.glosario)
+ * trae su propio glosario con los libros, biblioteca/glosario.json
+ * ({forma: [lema, castellano, semana]}, con la mayúscula de los sustantivos
+ * si la lengua la usa), y la cobertura y la semana de cada palabra vienen
+ * hechas de tools/lib/build_biblioteca_deel.js, solo con lo que enseña el
+ * curso.  BIBLIO_DATA.target es la cobertura con la que conviene empezar si
+ * los libros no llegan al 95 %.
+ *
  * La lógica (páginas, cobertura, estadísticas, recomendación, tarjetas)
  * no toca el DOM: se prueba en node (tools/lib/test_biblioteca.js).  La
  * interfaz la llama app.js: Biblioteca.init(host), owns(pantalla),
@@ -45,19 +53,24 @@
   var RANK_PER_WEEK = 150;     // lemmas de frecuencia que se suman por semana de curso
   var COG_WEEK = 10;           // un cognado transparente raro se lee solo desde esta semana
   var PAGE_WORDS = 130;        // una pantalla de teléfono con letra de lectura
-  var TARGET = 95;             // cobertura recomendada para empezar (Hu y Nation 2000)
+  var TARGET = BD.target || 95;   // cobertura recomendada para empezar (Hu y Nation 2000)
+  var MID = BD.target ? BD.target - 8 : 90;   // hasta acá, el color del medio
   var MAX_WPM = 350;           // más rápido que esto no es leer: la página no cuenta
   var XP_PAGE = 2, XP_DAY = 40;
   var KEEP_DAYS = 90;
 
   /* ------------------------------------------------------------ el texto */
 
+  var LET = "A-Za-zÀ-ÖØ-öø-ÿ\\u0370-\\u03ff\\u1f00-\\u1fff";
+  var HAS = BD.glosario ? new RegExp("[" + LET + "]") : /[A-Za-zÀ-ÿ]/;
+  // a word with its elisions (ist's, hab', τ', 'λεγε): as tools/lib/biblioteca_lexico.js
+  var WORD = new RegExp("'?[" + LET + "]+(?:'(?:[" + LET + "](?![" + LET + "]{2}))?)?", "g");
   function isHeading(p) { return /^## /.test(p); }
   function isBreak(p) { return p === "⁂"; }
   function headingText(p) { return String(p).replace(/^## /, ""); }
   function wordCount(s) {
     var n = 0;
-    String(s || "").split(/\s+/).forEach(function (t) { if (/[A-Za-zÀ-ÿ]/.test(t)) n++; });
+    String(s || "").split(/\s+/).forEach(function (t) { if (HAS.test(t)) n++; });
     return n;
   }
   function chapterWords(ch) {
@@ -456,7 +469,8 @@
   function pin(state, word, env) {
     env = env || {};
     var b = ensure(state), E = env.Engine || root.Engine;
-    var lemma = String(word.lemma || word.w || "").toLowerCase();
+    var lemma = String(word.lemma || word.w || "");
+    if (!BD.glosario) lemma = lemma.toLowerCase();     // der Hund keeps its capital
     if (!lemma) return null;
     var id = cardIdFor(lemma, env);
     if (id.indexOf("lib:") === 0) {
@@ -538,6 +552,9 @@
   }
   function loadModel() {
     if (DATA.model) return Promise.resolve(DATA.model);
+    // the library's own glossary: everything else is already in the books
+    if (BD.glosario) return load("gloss", base() + "biblioteca/glosario.json", function (x) { DATA.gloss = x; })
+      .then(function () { return (DATA.model = makeModel(null, {})); });
     // what the app already has in memory is not downloaded again
     var hg = H && H.glossary && H.glossary(), hf = H && H.freq && H.freq();
     if (hg) DATA.gloss = hg;
@@ -554,7 +571,7 @@
   function setData(d) {
     if (d.index) DATA.index = d.index;
     Object.keys(d.books || {}).forEach(function (k) { DATA.books[k] = d.books[k]; });
-    if (d.freq || d.gloss) { DATA.freq = d.freq || DATA.freq; DATA.gloss = d.gloss || DATA.gloss; DATA.model = makeModel(DATA.freq, DATA.gloss); }
+    if (d.freq || d.gloss) { DATA.freq = d.freq || DATA.freq; DATA.gloss = d.gloss || DATA.gloss; DATA.model = BD.glosario ? makeModel(null, {}) : makeModel(DATA.freq, DATA.gloss); }
   }
 
   /* --------------------------------------------------------- la interfaz */
@@ -579,7 +596,7 @@
   }
 
   function covBadge(cov) {
-    var cls = cov >= TARGET ? "ok" : cov >= 90 ? "mid" : "hard";
+    var cls = cov >= TARGET ? "ok" : cov >= MID ? "mid" : "hard";
     return '<span class="bx-cov ' + cls + '">~' + pct(cov) + "</span>";
   }
 
@@ -625,16 +642,16 @@
     html += '<div class="card">' + statsLine(s) +
       '<p class="muted small">Tu nivel de lectura: <b>semana ' + week + "</b>" +
       (b.adj ? " (tu semana " + (s.unlocked || 1) + (b.adj > 0 ? " + " : " − ") + Math.abs(Math.round(b.adj * 10) / 10) + " por lo que contestaste al terminar capítulos)" : "") +
-      ". Te recomiendo empezar donde entiendas <b>95 % o más</b>: con eso se lee con gusto y se aprende de paso (Hu y Nation 2000).</p>";
+      ". " + (TX.tip || "Te recomiendo empezar donde entiendas <b>95 % o más</b>: con eso se lee con gusto y se aprende de paso (Hu y Nation 2000).") + "</p>";
     if (rec) {
       var rc = rec.book.chapters[rec.ch];
       html += '<div class="bx-rec"><span>' + (rec.ok ? "Para vos ahora" : "Lo más accesible por ahora") + "</span><b>" + esc(rec.book.title) + "</b>" +
         '<span class="muted">' + esc(rc.t) + " · entendés " + covBadge(rec.cov) + "</span>" +
         '<button class="btn" data-bxread="' + esc(rec.book.id) + '" data-bxch="' + rec.ch + '">' + (ensure(s).pos[rec.book.id] ? "Seguir leyendo" : "Empezar") + " →</button></div>";
-      if (!rec.ok) html += '<p class="muted small">Todavía ningún capítulo llega al 95 % para tu semana: podés leer igual tocando las palabras, o volver en unas semanas.</p>';
+      if (!rec.ok) html += '<p class="muted small">Todavía ningún capítulo llega al ' + TARGET + ' % para tu semana: podés leer igual tocando las palabras, o volver en unas semanas.</p>';
     }
     html += "</div>";
-    var groups = [["cuentos", "Cuentos: para empezar"], ["novela corta", "Novela corta"], ["novela", "Novelas"]];
+    var groups = [["cuentos", "Cuentos: para empezar"], ["novela corta", "Novela corta"], ["novela", "Novelas"], ["ensayo", "Ensayos, cartas e historia"]];
     groups.forEach(function (g) {
       var list = idx.books.filter(function (bk) { return bk.kind === g[0]; });
       if (!list.length) return;
@@ -644,12 +661,12 @@
         html += '<button class="ep bx-book' + (n >= bk.chapters.length ? " done" : "") + '" data-bxbook="' + esc(bk.id) + '">' +
           '<span class="e">' + (bk.kind === "cuentos" ? "📗" : "📕") + "</span><span><b>" + esc(bk.title) + "</b>" +
           '<span class="muted">' + esc(bk.author) + " · " + bk.year + (bk.note ? " · " + esc(bk.note) : "") + " · " + fmtNum(bk.words) + " palabras · " +
-          bk.chapters.length + " " + (bk.kind === "cuentos" ? "textos" : "capítulos") + (n ? " · leídos " + n : "") + "</span></span>" +
+          bk.chapters.length + " " + (bk.kind === "cuentos" || bk.kind === "ensayo" ? "textos" : "capítulos") + (n ? " · leídos " + n : "") + "</span></span>" +
           covBadge(cov) + "</button>";
       });
       html += "</div>";
     });
-    html += '<p class="muted science">🔬 Lectura extensiva (Nation y Waring 2020): mucho texto, fácil, por gusto. Con 95 % de palabras conocidas ' +
+    html += TX.science ? '<p class="muted science">🔬 ' + TX.science + "</p>" : '<p class="muted science">🔬 Lectura extensiva (Nation y Waring 2020): mucho texto, fácil, por gusto. Con 95 % de palabras conocidas ' +
       "se entiende con ayuda; con 98 %, solo. La cobertura es una estimación con tu semana del curso, la frecuencia de cada palabra y los cognados.</p>";
     return html;
   }
@@ -686,10 +703,11 @@
   function wordWeek(book, w) { return (book && book.wk && book.wk[w]) || 1; }
   function toks(t) {
     var F = root.Freq;
+    if (BD.glosario) return (String(t).match(WORD) || []).map(function (w) { return w.toLowerCase(); });
     return F && F.tokens ? F.tokens(t) : (String(t).toLowerCase().match(/[a-zà-öø-ÿ']+/g) || []);
   }
   function tokenSpans(par, k0, book) {
-    var i = k0, W = /[A-Za-zÀ-ÖØ-öø-ÿ]/;
+    var i = k0, W = BD.glosario ? HAS : /[A-Za-zÀ-ÖØ-öø-ÿ]/;
     var s = st(), b = ensure(s), week = readingWeek(s);
     var html = par.split(/\s+/).filter(Boolean).map(function (t) {
       var k = i++;
@@ -771,7 +789,19 @@
     return toks.slice(Math.max(a, k - 18), Math.min(z + 1, k + 18)).join(" ");
   }
 
+  /* The word touched, in the library's own glossary: as it is written
+     (Weg, el camino), then in small letters (weg, afuera; the first word of
+     a sentence), then with a capital. */
+  function lookupOwn(raw) {
+    var gloss = DATA.gloss || {}, ws = String(raw).replace(/’/g, "'").match(WORD) || [], w = ws[ws.length - 1] || "", e = null;
+    var find = function (x) { var l = x.toLowerCase(); return gloss[x] || gloss[l] || gloss[l.charAt(0).toUpperCase() + l.slice(1)] || null; };
+    for (var i = ws.length - 1; i >= 0 && !e; i--) { e = find(ws[i]); if (e) w = ws[i]; }
+    var book = reading && DATA.books[reading.book], wk = wordWeek(book, w.toLowerCase());
+    return { w: w, lemma: e ? e[0] : w, es: e ? e[1] : "", level: "", zipf: 0, week: wk, taught: e && +e[2] < 99 ? +e[2] : 0,
+             name: !!e && +e[2] === 0, own: true, lines: [] };
+  }
   function lookup(raw) {
+    if (BD.glosario) return lookupOwn(raw);
     var model = DATA.model, F = root.Freq, gloss = DATA.gloss || {};
     var toks = F ? F.tokens(raw) : [String(raw).toLowerCase()];
     var w = toks.filter(function (x) { return !(model && model.stop[x]); }).pop() || toks[toks.length - 1] || "";
@@ -810,12 +840,15 @@
     var box = doc.getElementById("bxbox");
     if (!box) { box = doc.createElement("div"); box.id = "bxbox"; box.className = "mcbox bx-box"; doc.body.appendChild(box); }
     var s = st(), id = cardIdFor(x.lemma), has = !!(s.cards && s.cards[id]);
-    box.innerHTML = '<p class="it"><b>' + esc(x.w) + "</b>" + (x.lemma && x.lemma !== x.w ? ' <span class="muted">(de <i>' + esc(x.lemma) + "</i>)</span>" : "") +
+    // its own glossary: no frequencies, only the week that teaches the word
+    var about = x.own ? (!x.taught ? "" : x.taught <= (s.unlocked || 1) ? "Del curso: semana " + x.taught + "." : "La vas a ver en la semana " + x.taught + ".")
+      : "Palabra " + freqWord(x.zipf) + (x.level ? " · nivel " + esc(x.level) : "");
+    box.innerHTML = '<p class="it"><b>' + esc(x.w) + "</b>" + (x.lemma && x.lemma.toLowerCase() !== x.w.toLowerCase() ? ' <span class="muted">(de <i>' + esc(x.lemma) + "</i>)</span>" : "") +
       ' <button class="tab" id="bx-say" aria-label="escuchar">🔊</button></p>' +
-      (x.es ? '<p class="bx-es">' + esc(x.es) + "</p>" : '<p class="muted small">No está en el glosario del curso.</p>') +
+      (x.es ? '<p class="bx-es">' + esc(x.es) + "</p>" : '<p class="muted small">' + (x.own ? "Esta no la tengo en el glosario." : "No está en el glosario del curso.") + "</p>") +
       (x.lines.length ? '<p class="small">' + x.lines.map(mk).join("<br>") + "</p>" : "") +
-      '<p class="muted small">Palabra ' + freqWord(x.zipf) + (x.level ? " · nivel " + esc(x.level) : "") + "</p>" +
-      (has ? '<p class="small">📌 Ya está en tu repaso.</p>' :
+      (about ? '<p class="muted small">' + about + "</p>" : "") +
+      (x.name ? "" : has ? '<p class="small">📌 Ya está en tu repaso.</p>' :
         (x.es || id.indexOf("lib:") !== 0 ? '<button class="btn" id="bx-pin">📌 al repaso</button>' :
           '<div class="typed"><input id="bx-mine" maxlength="60" placeholder="¿qué creés que significa?"><button class="tab" id="bx-pin">📌 al repaso</button></div>')) +
       ' <button class="tab" id="bxclose">cerrar</button>';

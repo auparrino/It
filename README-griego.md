@@ -75,7 +75,7 @@ estrategia de la semana y el role-play con la IA (con tu clave).
 **Todavía no tiene** (el paquete los declara en `missing`, en
 `docs/js/boot.js`, y el núcleo anda sin ellos): conjugador y gimnasio de verbos, diagnóstico de errores por categoría,
 escritura libre, frases de conversación, radio,
-dictogloss, duelos, banco, Biblioteca, el examen y los jefes de fin de
+dictogloss, duelos, banco, el examen y los jefes de fin de
 temporada. Tampoco el color por género de los artículos que tiene el alemán.
 
 ## Dónde está

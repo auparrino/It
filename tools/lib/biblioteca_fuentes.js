@@ -26,6 +26,28 @@
  *                        se parte en sus capítulos
  *   drop                 renglones que se tiran (FIM DA…, numeración de
  *                        los cuentos…)
+ *
+ * El alemán y el griego (de, el) salen directo de www.gutenberg.org (no
+ * todos están en GITenberg) y los arma tools/lib/build_biblioteca_deel.js.
+ * Ahí cada obra dice:
+ *   src                  los números de Gutenberg; el .txt es
+ *                        www.gutenberg.org/cache/epub/<n>/pg<n>.txt
+ *   units                en el orden de la app: [título, encabezado(s), src]:
+ *                        el encabezado es el bloque entero (sus renglones
+ *                        unidos por un espacio); con una lista se juntan
+ *                        varios textos cortos en una unidad, cada uno con su
+ *                        subtítulo ([encabezado, subtítulo] para darlo a mano,
+ *                        «» para ninguno); src es el índice en la lista «src»
+ *   auto                 cómo reconocer los encabezados de los textos que NO
+ *                        se eligieron, para cortar ahí: «gap» (tres renglones
+ *                        en blanco antes) o «ilus» (una lámina antes)
+ *   end                  el primer renglón que ya no es cuerpo (regex)
+ *   sub                  renglones que son subtítulos dentro de una unidad
+ *   max                  una unidad más larga se parte cerca de «cut» palabras
+ *   verse                los bloques con sangría son versos: un renglón, un
+ *                        párrafo
+ *   fix                  erratas de la digitalización: [mal, bien]
+ *   names                nombres propios que el texto no delata solo
  */
 "use strict";
 
@@ -171,6 +193,200 @@ module.exports = {
       from: ["I.", 1], to: /^FINE\.$/,
       parts: /^PARTE (PRIMA|SECONDA)$/,
       chapter: new RegExp("^" + ROMAN + "\\.$"), subtitle: 0, group: 0, drop: [/^FINE DELLA PARTE/, /^G\. D\.$/]
+    }
+  ],
+
+  de: [
+    {
+      id: "hebel", title: "Kannitverstan und andere Geschichten", author: "Johann Peter Hebel", died: 1826, year: 1811,
+      kind: "cuentos", src: [7810], ss: true, auto: "gap", names: ["egetmeier", "segringen", "brienne", "rotterdam", "falun", "neisse", "pensa", "hersfeld", "franziska", "klingenberger", "leiden", "mendelssohn", "amsterdam", "schliengen", "napoleon"], verse: true,
+      note: "historias de una o dos páginas",
+      noteLong: "Elegimos las más cortas y divertidas del «Schatzkästlein des rheinischen Hausfreundes», que se vendía en un almanaque popular. Kafka las adoraba.",
+      units: [
+        ["Kannitverstan · Der kluge Richter · Drei Wünsche", ["Kannitverstan", "Der kluge Richter", "Drei Wünsche"]],
+        ["Der Barbierjunge von Segringen · Der Star von Segringen · Das seltsame Rezept",
+          ["Der Barbierjunge von Segringen", "Der Star von Segringen", "Das seltsame Rezept"]],
+        ["Unverhofftes Wiedersehen · Kaiser Napoleon und die Obstfrau", ["Unverhofftes Wiedersehen", "Kaiser Napoleon und die Obstfrau in Brienne"]],
+        ["Der geheilte Patient · Der silberne Löffel", ["Der geheilte Patient", "Der silberne Löffel"]],
+        ["König Friedrich und sein Nachbar · Moses Mendelssohn · Seltsamer Spazierritt · Der kluge Sultan",
+          ["König Friedrich und sein Nachbar", "Moses Mendelssohn", "Seltsamer Spazierritt", "Der kluge Sultan"]],
+        ["Das wohlfeile Mittagessen · Der Zahnarzt · Die Ohrfeige · Das Mittagessen im Hof",
+          ["Das wohlfeile Mittagessen", "Der Zahnarzt", "Die Ohrfeige", "Das Mittagessen im Hof"]],
+        ["Der Husar in Neisse · Der Kommandant und die badischen Jäger", ["Der Husar in Neisse", "Der Kommandant und die badischen Jäger in Hersfeld"]],
+        ["Das Bombardement von Kopenhagen · Unglück der Stadt Leiden", ["Das Bombardement von Kopenhagen", "Unglück der Stadt Leiden"]],
+        ["Merkwürdige Gespenstergeschichte", ["Merkwürdige Gespenstergeschichte"]],
+        ["Der Schneider in Pensa", ["Der Schneider in Pensa"]],
+        ["Franziska · Die gute Mutter", ["Franziska", "Die gute Mutter"]]
+      ],
+      end: /^$^/
+    },
+    {
+      id: "grimm", title: "Märchen", author: "Jacob und Wilhelm Grimm", died: 1863, diedNote: "Wilhelm Grimm murió en 1859 y Jacob en 1863", year: 1812,
+      kind: "cuentos", src: [77905], verse: true,
+      units: [
+        ["Der Froschkönig", "Der Froschkönig oder der eiserne Heinrich"],
+        ["Die Wichtelmänner · Die Lebenszeit", ["Die Wichtelmänner", "Die Lebenszeit"]],
+        ["Die Bremer Stadtmusikanten", "Die Bremer Stadtmusikanten"], ["Rotkäppchen", "Rotkäppchen"],
+        ["Der Wolf und die sieben jungen Geißlein", "Der Wolf und die sieben jungen Geisslein"],
+        ["Frau Holle", "Frau Holle"], ["Dornröschen", "Dornröschen"], ["Rapunzel", "Rapunzel"],
+        ["Rumpelstilzchen", "Rumpelstilzchen"], ["Hans im Glück", "Hans im Glück"], ["Der Gevatter Tod", "Der Gevatter Tod"],
+        ["Hänsel und Gretel", "Hänsel und Gretel"], ["Schneewittchen", "Sneewittchen"], ["Aschenputtel", "Aschenputtel"],
+        ["König Drosselbart", "König Drosselbart"], ["Die kluge Bauerntochter", "Die kluge Bauerntochter"],
+        ["Der Geist im Glas", "Der Geist im Glas"], ["Das tapfere Schneiderlein", "Das tapfere Schneiderlein"],
+        ["Sechse kommen durch die ganze Welt", "Sechse kommen durch die ganze Welt"],
+        ["Von einem, der auszog, das Fürchten zu lernen", "Märchen von einem, der auszog das Fürchten zu lernen"],
+        ["Der Teufel mit den drei goldenen Haaren", "Der Teufel mit den drei goldenen Haaren"]
+      ],
+      auto: "ilus", heads: ["Tischchen Goldesel, Knüppel aus deck dich, und dem Sack"],
+      sub: /^(Erstes|Zweites|Drittes) Märchen\.$/, end: /^Inhalt$/
+    },
+    {
+      id: "kafka-landarzt", title: "Ein Landarzt", author: "Franz Kafka", died: 1924, year: 1919,
+      kind: "cuentos", src: [21989], names: ["bucephalus", "bukephalus", "alexander", "alexanders", "philipp", "rosa", "schmar", "wese", "pallas", "odradek", "hagenbeck", "peter", "josef", "macedonien"],
+      note: "«Ante la ley» y otros textos cortos",
+      units: [["Vor dem Gesetz", "Vor dem Gesetz."], ["Das nächste Dorf · Eine kaiserliche Botschaft · Die Sorge des Hausvaters", ["Das nächste Dorf.", "Eine kaiserliche Botschaft.", "Die Sorge des Hausvaters."]],
+        ["Der neue Advokat · Auf der Galerie · Ein altes Blatt", ["Der neue Advokat.", "Auf der Galerie.", "Ein altes Blatt."]],
+        ["Ein Brudermord · Ein Traum", ["Ein Brudermord.", "Ein Traum."]], ["Schakale und Araber", "Schakale und Araber."],
+        ["Elf Söhne", "Elf Söhne."], ["Ein Besuch im Bergwerk", "Ein Besuch im Bergwerk."],
+        ["Ein Bericht für eine Akademie", "Ein Bericht für eine Akademie."], ["Ein Landarzt", "Ein Landarzt."]],
+      end: /^GEDRUCKT/
+    },
+    {
+      id: "immensee", title: "Immensee", author: "Theodor Storm", died: 1888, year: 1850,
+      kind: "novela corta", src: [6651], names: ["reinhard", "reinhards", "elisabeth", "elisabeths", "erich", "immensee", "elisabethen"],
+      units: [["Der Alte · Die Kinder", [["DER ALTE", "Der Alte"], ["DIE KINDER", "Die Kinder"]]], ["Im Walde", "IM WALDE"], ["Da stand das Kind am Wege", "DA STAND DAS KIND AM WEGE"],
+        ["Daheim · Ein Brief", [["DAHEIM", "Daheim"], ["EIN BRIEF", "Ein Brief"]]], ["Immensee", "IMMENSEE"], ["Meine Mutter hat’s gewollt", "MEINE MUTTER HAT’S GEWOLLT"],
+        ["Elisabeth · Der Alte", [["ELISABETH", "Elisabeth"], ["DER ALTE#2", "Der Alte"]]]],
+      end: /^THE END$|^\*\*\*/, verse: true
+    },
+    {
+      id: "verwandlung", title: "Die Verwandlung", author: "Franz Kafka", died: 1924, year: 1915,
+      kind: "novela corta", src: [22367], names: ["gregor", "gregors", "grete", "gretes", "samsa", "samsas", "anna", "charlottenstraße"],
+      units: [["I", "I."], ["II", "II."], ["III", "III."]], max: 3600, cut: 3200, end: /^\*\*\*/
+    },
+    {
+      id: "brennendes-geheimnis", title: "Brennendes Geheimnis", author: "Stefan Zweig", died: 1942, year: 1911,
+      kind: "novela", src: [24173], names: ["edgar", "edgars", "semmering", "othello", "baden", "karl", "wien"],
+      units: ["Der Partner", "Rasche Freundschaft", "Terzett", "Angriff", "Die Elefanten", "Geplänkel", "Brennendes Geheimnis", "Schweigen", "Die Lügner",
+        "Spuren im Mondlicht", "Der Überfall", "Gewitter", "Erste Einsicht", "Verwirrende Finsternis", "Der letzte Traum"].map(function (t) { return [t, t]; }),
+      end: /^Druck von/
+    },
+    {
+      id: "luxemburg-briefe", title: "Briefe aus dem Gefängnis", author: "Rosa Luxemburg", died: 1919, year: 1920,
+      kind: "ensayo", src: [26964],
+      note: "cartas desde la cárcel, 1916–1918",
+      noteLong: "Cartas a Sonia Liebknecht, la mujer de Karl. Está presa por oponerse a la guerra y le escribe sobre pájaros, libros, la política y cómo no caerse.",
+      names: ["sonitschka", "sonjuscha", "sonja", "karl", "karls", "mathilde", "liebknecht", "luise", "wronke", "hugo", "shakespeare", "mephistopholes", "brienne", "südende", "barnimstraße", "holl", "sonja", "breslau", "leipzig", "goethe", "goethes", "korolenko", "galsworthy", "rosa", "clara"],
+      units: [["Leipzig, Berlín, Wronke, 1916", [["AUS LEIPZIG", ""], ["AUS BERLIN", ""], ["AUS WRONKE", ""]]], ["Wronke, enero a abril de 1917", [["Wronke, 15. 1. 17.", "Wronke, 15. 1. 17."]]],
+        ["Wronke, mayo de 1917", [["Wronke, 2. 5. 17.", "Wronke, 2. 5. 17."]]], ["Wronke, junio y julio de 1917", [["Wronke, den 1. 6. 1917.", "Wronke, den 1. 6. 1917."]]],
+        ["Breslau, agosto y noviembre de 1917", [["Breslau, den 2. 8. 1917.", "Breslau, den 2. 8. 1917."]]], ["Breslau, diciembre de 1917 y enero de 1918", [["Breslau, Mitte Dezember 1917.", "Breslau, Mitte Dezember 1917."]]],
+        ["Breslau, marzo a octubre de 1918", [["Breslau, den 24. 3. 1918.", "Breslau, den 24. 3. 1918."]]]],
+      sub: /^(Leipzig|Berlin|Wronke|Breslau), .*\d\.$/, drop: [/^_Postkarte\._/, /^AUS BRESLAU$/], end: /^Anmerkungen$/
+    },
+    {
+      id: "kant", title: "Was ist Aufklärung? · Zum ewigen Frieden", author: "Immanuel Kant", died: 1804, year: 1795,
+      kind: "ensayo", src: [30821, 46873], old: true, indentDrop: true,
+      note: "dos clásicos de la filosofía política; difícil",
+      noteLong: "Frases larguísimas y vocabulario de filosofía: es para leer despacio y de a poco. «Was ist Aufklärung?» son unas diez páginas y es lo mejor para empezar. Sin las notas al pie.",
+      units: [["Was ist Aufklärung?", "Beantwortung der Frage: Was ist Aufklärung?", 0],
+        ["Zum ewigen Frieden: Erster Abschnitt", "Zum ewigen Frieden.#2", 1],
+        ["Zweiter Abschnitt: la república", [["Zweyter Abschnitt,", ""], "Erster Definitivartikel zum ewigen Frieden."], 1],
+        ["La federación de Estados y la hospitalidad", ["Zweyter Definitivartikel zum ewigen Frieden.", "Dritter Definitivartikel zum ewigen Frieden."], 1],
+        ["Von der Garantie des ewigen Friedens", "Zusatz.", 1], ["Anhang I: moral y política", "I.", 1], ["Anhang II: lo que se puede decir en público", "II.", 1]],
+      drop: [/^Anhang\.$/, /^=?I\. Kant\.=?$/, /^\* +\*/], sub: /^(Erster|Zweyter|Dritter) Definitivartikel/, end: /^Lesarten$|^Druckfehler|^Verbesserungen|^\[TN|^Anmerkungen zur|^Verzeichni/
+    }
+  ],
+
+  el: [
+    {
+      id: "voskopoula", title: "Η βοσκοπούλα με τα μαργαριτάρια", author: "Παύλος Νιρβάνας", died: 1937, year: 1914,
+      kind: "cuentos", src: [32179], note: "cuentos de hadas y relatos muy cortos",
+      units: [["Το ατέλειωτο παραμύθι", "ΤΟ ΑΤΕΛΕΙΩΤΟ ΠΑΡΑΜΥΘΙ"],
+        ["Το βασιλόπουλο που χαμογελούσε · Ο πλούσιος, ο φτωχός και ο φιλόσοφος", [["ΤΟ ΒΑΣΙΛΟΠΟΥΛΟ ΠΟΥ ΧΑΜΟΓΕΛΟΥΣΕ", "Το βασιλόπουλο που χαμογελούσε"], ["Ο ΠΛΟΥΣΙΟΣ, Ο ΦΤΩΧΟΣ ΚΑΙ Ο ΦΙΛΟΣΟΦΟΣ", "Ο πλούσιος, ο φτωχός και ο φιλόσοφος"]]],
+        ["Οι μενεξέδες · Ψεύτρα αγάπη", [["ΟΙ ΜΕΝΕΞΕΔΕΣ", "Οι μενεξέδες"], ["ΨΕΥΤΡΑ ΑΓΑΠΗ", "Ψεύτρα αγάπη"]]],
+        ["Η βοσκοπούλα με τα μαργαριτάρια", "Η ΒΟΣΚΟΠΟΥΛΑ ΜΕ ΤΑ ΜΑΡΓΑΡΙΤΑΡΙΑ"],
+        ["Το φιλί · Στις όχθες του ποταμού", [["ΤΟ ΦΙΛΙ", "Το φιλί"], ["ΣΤΙΣ ΟΧΘΕΣ ΤΟΥ ΠΟΤΑΜΟΥ", "Στις όχθες του ποταμού"]]],
+        ["Η στερνή αγάπη της Δροσούλας", "Η ΣΤΕΡΝΗ ΑΓΑΠΗ ΤΗΣ ΔΡΟΣΟΥΛΑΣ"],
+        ["Η καρδιά της κούκλας", "Η ΚΑΡΔΙΑ ΤΗΣ ΚΟΥΚΛΑΣ"],
+        ["Ο καμπούρης · Η αγάπη του σκιάχτρου", [["Ο ΚΑΜΠΟΥΡΗΣ", "Ο καμπούρης"], ["Η ΑΓΑΠΗ ΤΟΥ ΣΚΙΑΧΤΡΟΥ", "Η αγάπη του σκιάχτρου"]]],
+        ["Η πολιτεία της σιωπής", "Η ΠΟΛΙΤΕΙΑ ΤΗΣ ΣΙΩΠΗΣ"],
+        ["Ο ανθρώπινος πόνος · Ο προφήτης", [["Ο ΑΝΘΡΩΠΙΝΟΣ ΠΟΝΟΣ", "Ο ανθρώπινος πόνος"], ["Ο ΠΡΟΦΗΤΗΣ", "Ο προφήτης"]]],
+        ["Το δρομαλάκι της ευτυχίας", [["ΤΟ ΔΡΟΜΑΛΑΚΙ ΤΗΞ ΕΥΤΥΧΙΑΣ", ""]]],
+        ["Τα μάτια του τυφλού · Όμορφος κόσμος", [["ΤΑ ΜΑΤΙΑ ΤΟΥ ΤΥΦΛΟΥ", "Τα μάτια του τυφλού"], ["ΟΜΟΡΦΟΣ ΚΟΣΜΟΣ", "Όμορφος κόσμος"]]]],
+      heads: ["ΤΟ ΑΓΑΠΗΜΕΝΟ ΑΝΤΡΟΓΥΝΟ", "Ο ΓΑΜΟΣ ΤΗΣ ΠΕΝΤΑΜΟΡΦΗΣ", "Η ΕΚΔΙΚΗΣΗ ΤΟΥ ΚΑΜΠΟΥΡΗ"],
+      sub: /^(Ι|ΙΙ|III)$/, end: /^ΠΕΡΙΕΧΟΜΕΝΑ$/
+    },
+    {
+      id: "kata-marko", title: "Κατά Μάρκον", author: "Αλέξανδρος Πάλλης (traductor)", died: 1935, year: 1902,
+      kind: "novela corta", src: [31802], hyphen: true, gospel: true, fix: [["τον Κυρίου", "του Κυρίου"], ["ΚΑΤΑ ΤΟ ΜΑΡΚΟ", ""]],
+      note: "el Evangelio según Marcos en griego del pueblo",
+      noteLong: "Traducir el Evangelio a la lengua hablada fue un escándalo: en noviembre de 1901, cuando un diario publicó el de Mateo, hubo disturbios en Atenas, murieron ocho personas y cayó el gobierno. Como la historia ya la conocés, se lee mejor de lo que parece.",
+      credit: "La traducción es de Alexandros Pallis, que murió en 1935; el original es antiguo.",
+      units: [["Κατά Μάρκον", "ΚΑΤΑ ΤΟ ΜΑΡΚΟ"]], max: 2200, cut: 1900, end: /^ΚΑΤΑ ΤΟ (ΛΟΥΚΑ|ΜΑΡΚΟ)$/
+    },
+    {
+      id: "thanatos-palikariou", title: "Θάνατος παλικαριού", author: "Κωστής Παλαμάς", died: 1943, year: 1901,
+      kind: "novela corta", src: [42512], units: [["Θάνατος παλικαριού", "ΘΑΝΑΤΟΣ ΠΑΛΛΗΚΑΡΙΟΥ"]], max: 2400, cut: 2000, end: /^ΤΕΛΟΣ|^End of/
+    },
+    {
+      id: "paramythi", title: "Παραμύθι χωρίς όνομα", author: "Πηνελόπη Δέλτα", died: 1941, year: 1910,
+      kind: "novela", src: [42962], note: "una fábula política: un príncipe levanta un país en ruinas",
+      noteLong: "Un reino saqueado por sus propios funcionarios y un chico que decide arreglarlo. Es de 1910 y habla de Grecia, pero se lee como si hablara de cualquier lado. La lengua es la más cercana al griego de hoy de toda esta biblioteca.",
+      units: [["Α΄. Το δάσος", "A'. ΤΟ ΔΑΣΟΣ"], ["Β΄. Παλάτι και παλατιανοί", "Β'. ΠΑΛΑΤΙ ΚΑΙ ΠΑΛΑΤΙΑΝΟΙ"], ["Γ΄. Στο φτωχικό της κυρα-Φρόνησης", "Γ'. ΣΤΟ ΦΤΩΧΙΚΟ ΤΗΣ ΚΥΡΑ-ΦΡΟΝΗΣΗΣ"],
+        ["Δ΄. Στο γυρισμό", "Δ'. ΣΤΟ ΓΥΡΙΣΜΟ"], ["Ε΄. Το δώρο του θείου Βασιλιά", "Ε'. ΤΟ ΔΩΡΟ ΤΟΥ ΘΕΙΟΥ ΒΑΣΙΛΙΑ"], ["ΣΤ΄. Στρατός και στόλος παρών!", "ΣΤ'. ΣΤΡΑΤΟΣ ΚΑΙ ΣΤΟΛΟΣ ΠΑΡΩΝ!"],
+        ["Ζ΄. Καινούριες αποκαλύψεις", "Ζ'. ΚΑΙΝΟΥΡΙΕΣ ΑΠΟΚΑΛΥΨΕΙΣ"], ["Η΄. Η κορώνα του Βασιλιά", "Η'. Η ΚΟΡΩΝΑ ΤΟΥ ΒΑΣΙΛΙΑ"], ["Θ΄. Στη θέση όπου μας έβαλε η μοίρα…", "Θ'. ΣΤΗ ΘΕΣΗ ΟΠΟΥ ΜΑΣ ΕΒΑΛΕ Η ΜΟΙΡΑ..."],
+        ["Ι΄. Στην ταβέρνα", "Ι'. ΣΤΗΝ ΤΑΒΕΡΝΑ"], ["ΙΑ΄. Χωροφύλακας ή ξυλοκόπος;", "ΙΑ'. ΧΩΡΟΦΥΛΑΚΑΣ Ή ΞΥΛΟΚΟΠΟΣ;"], ["ΙΒ΄. Πανικός", "IB'. ΠΑΝΙΚΟΣ"], ["ΙΓ΄. Πολύδωρος και Μονοχέρης", "ΙΓ'. ΠΟΛΥΔΩΡΟΣ ΚΑΙ ΜΟΝΟΧΕΡΗΣ"],
+        ["ΙΔ΄. Η μάχη", "ΙΔ'. Η ΜΑΧΗ"], ["ΙΕ΄. Δικαιοσύνη", "IE'. ΔΙΚΑΙΟΣΥΝΗ"], ["ΙΣΤ΄. Η ζώνη του Πολύδωρου", "ΙΣΤ'. Η ΖΩΝΗ ΤΟΥ ΠΟΛΥΔΩΡΟΥ"], ["ΙΖ΄. Δουλειά", "ΙΖ'. ΔΟΥΛΕΙΑ"], ["ΙΗ΄. Ο εξάδελφος Βασιλιάς", "ΙΗ'. Ο ΕΞΑΔΕΛΦΟΣ ΒΑΣΙΛΙΑΣ"],
+        ["ΙΘ΄. Ο θείος Βασιλιάς", "ΙΘ'. Ο ΘΕΙΟΣ ΒΑΣΙΛΙΑΣ"], ["Κ΄. Συνετός Β΄", "Κ'. ΣΥΝΕΤΟΣ Β'"]],
+      end: /^ΠΕΡΙΕΧΟΜΕΝΑ$/
+    },
+    {
+      id: "logia-tis-ploris", title: "Λόγια της πλώρης", author: "Ανδρέας Καρκαβίτσας", died: 1922, year: 1899,
+      kind: "cuentos", src: [31865], note: "quince cuentos de marineros; vocabulario de barco",
+      units: [["Η γοργόνα", "Η ΓΟΡΓΟΝΑ"], ["Ο εκδικητής", "Ο ΕΚΔΙΚΗΤΗΣ"], ["Ναυάγια", "ΝΑΥΑΓΙΑ"], ["Το βασιλόπουλο", "ΤΟ ΒΑΣΙΛΟΠΟΥΛΟ"], ["Θάλασσα", "ΘΑΛΑΣΣΑ"],
+        ["Οι φρεγάδες", "ΟΙ ΦΡΕΓΑΔΕΣ"], ["Βιοπαλαιστής", "ΒΙΟΠΑΛΑΙΣΤΗΣ"], ["Οι σφουγγαράδες", "ΟΙ ΣΦΟΥΓΓΑΡΑΔΕΣ"], ["Καβομαλιάς", "ΚΑΒΟΜΑΛΙΑΣ"], ["Η καπετάνισσα", "Η ΚΑΠΕΤΑΝΙΣΑ"],
+        ["Γιούσουρι", "ΓΙΟΥΣΟΥΡΙ"], ["Οι κουρσάροι", "ΟΙ ΚΟΥΡΣΑΡΟΙ"], ["Τελώνια", "ΤΕΛΩΝΙΑ"], ["Κάτω Κόσμος", "ΚΑΤΩ ΚΟΣΜΟΣ"], ["Πειράγματα", "ΠΕΙΡΑΓΜΑΤΑ"]],
+      heads: ["Η ΔΙΚΑΙΟΣΥΝΗ ΤΗΣ", "ΘΕΙΟΝ ΟΡΑΜΑ", "ΚΑΚΟΤΥΧΟΣ", "ΓΕΡΑΚΑΣ", "ΚΑΚΟΣΗΜΑΔΙΑ"], end: /^ΠΕΡΙΕΧΟΜΕΝΑ$/, max: 5200, cut: 3500
+    },
+    {
+      id: "dragoumis-meletes", fix: [["εα υτό", "εαυτό"]], title: "Μελέτες", author: "Ίων Δραγούμης", died: 1920, year: 1912,
+      kind: "ensayo", src: [36129], note: "seis ensayos políticos de 1905 a 1912: nación, clases, socialismo",
+      noteLong: "Dragoumis fue diplomático y diputado, nacionalista y defensor de la lengua del pueblo; lo mataron en 1920, en plena pelea entre los partidarios de Venizelos y los del rey. Vas a estar en desacuerdo con más de una cosa.",
+      units: [["Τι είναι το γλωσσικό ζήτημα", "ΤΙ ΕΙΝΑΙ ΤΟ ΓΛΩΣΣΙΚΟ ΖΗΤΗΜΑ"], ["Το έθνος, οι τάξεις και ο ένας", "ΤΟ ΕΘΝΟΣ, ΟΙ ΤΑΞΕΣ ΚΑΙ Ο ΕΝΑΣ"],
+        ["Η μικρή πατρίδα", "Η ΜΙΚΡΗ ΠΑΤΡΙΔΑ"], ["Κοινωνισμός και κοινωνιολογία", "ΚΟΙΝΩΝΙΣΜΟΣ ΚΑΙ ΚΟΙΝΩΝΙΟΛΟΓΙΑ"], ["Στρατός και άλλα", "ΣΤΡΑΤΟΣ ΚΑΙ ΑΛΛΑ"], ["Στην Πόλη", "ΣΤΗΝ ΠΟΛΗ"]],
+      heads: ["“Ο ΔΩΔΕΚΑΛΟΓΟΣ TOΥ ΓΥΦΤΟΥ„", "Ο ΕΥΓΕΝΙΚΩΤΕΡΑ ΠΟΛΙΤΙΣΜΕΝΟΣ ΛΑΟΣ", "ΤΙΜΗ ΚΑΙ ΑΝΑΘΕΜΑ"], drop: [/^_?Δημοσιεύτηκε/, /^_?Είναι η «Γ'/], end: /^ΠΙΝΑΚΑΣ$/, max: 5200, cut: 3500
+    },
+    {
+      id: "romiosyni", fix: [["τω!!", "των"], ["Βασιλεία τον", "Βασιλεία του"], ["ταφήσουρε", "ταφήσουμε"]], title: "Ιστορία της Ρωμιοσύνης", author: "Αργύρης Εφταλιώτης", died: 1923, year: 1901,
+      kind: "ensayo", src: [32215], note: "de la conquista romana a Teodosio, contada como un cuento",
+      noteLong: "La primera historia de Grecia escrita en la lengua del pueblo. Acá está la mitad del primer tomo: de Sila a Teodosio (87 a. C. – 395). Es una historia de hace más de un siglo, con partido tomado; las formas son muy populares (είτανε, τονέ, μήτε).",
+      units: [
+        ["Αριστίωνας και Σύλλας", "1 Αριστίωνας και Σύλλας"],
+        ["Ρωμαϊκός φιλελληνισμός", "2 Ρωμαϊκός φιλελληνισμός"],
+        ["Νέρωνας", "3 Νέρωνας"],
+        ["Άλλοι ψεύτικοι κι αληθινοί καλοθελητάδες", "4 Άλλοι ψεύτικοι κι αληθινοί καλοθελητάδες"],
+        ["Αεροκοπανίσματα", "5 Αεροκοπανίσματα"],
+        ["Ηρώδης. Καλλιτεχνήματα. Γλώσσα", "6 Ηρώδης. Καλλιτεχνήματα. Γλώσσα"],
+        ["Μερικοί στοχασμοί", "7 Μερικοί στοχασμοί"],
+        ["Γότθοι", "8 Γότθοι"],
+        ["Η γη που ριζοβόλησε ο Χριστιανισμός", "9 Η γη που ριζοβόλησε ο Χριστιανισμός"],
+        ["Ο Χριστιανισμός", "10 Ο Χριστιανισμός"],
+        ["Πρωτοφαίνεται ο Μέγας Κωσταντίνος", "ΠΡΩΤΟ ΚΕΦΑΛΑΙΟ Πρωτοφαίνεται ο Μέγας Κωσταντίνος"],
+        ["Κανονίζουνται τα θρησκευτικά", "ΔΕΥΤΕΡΟ ΚΕΦΑΛΑΙΟ Κανονίζουνται τα θρησκευτικά"],
+        ["Χτίζεται η Κωνσταντινούπολη", "ΤΡΙΤΟ ΚΕΦΑΛΑΙΟ Χτίζεται η Κωνσταντινούπολη"],
+        ["Αρχίζει και βράζει το λεβέτι της Ρωμιοσύνης", "ΤΕΤΑΡΤΟ ΚΕΦΑΛΑΙΟ Αρχίζει και βράζει το λεβέτι της Ρωμιοσύνης"],
+        ["Τα υστερνά του Κωσταντίνου", "ΠΕΜΤΟ ΚΕΦΑΛΑΙΟ Τα υστερνά του Κωσταντίνου"],
+        ["Βιογραφικά συμπληρώματα", "ΕΧΤΟ ΚΕΦΑΛΑΙΟ Βιογραφικά συμπληρώματα"],
+        ["Ο Κωστάντιος", "ΠΡΩΤΟ ΚΕΦΑΛΑΙΟ Ο Κωστάντιος"],
+        ["Τα πρώτα χρόνια του Ιουλιανού", "ΔΕΥΤΕΡΟ ΚΕΦΑΛΑΙΟ Τα πρώτα χρόνια τον Ιουλιανού"],
+        ["Η Βασιλεία του Ιουλιανού", "ΤΡΙΤΟ ΚΕΦΑΛΑΙΟ Η Βασιλεία τον Ιουλιανού"],
+        ["Ιοβιανός και Βάλεντας", "ΤΕΤΑΡΤΟ ΚΕΦΑΛΑΙΟ Ιοβιανός και Βάλεντας"],
+        ["Θρησκευτικοί αρχηγοί", "ΠΕΜΤΟ ΚΕΦΑΛΑΙΟ Θρησκευτικοί αρχηγοί"],
+        ["Ούννοι και Γότθοι", "ΕΧΤΟ ΚΕΦΑΛΑΙΟ Ούννοι και Γότθοι"],
+        ["Ο Μέγας Θεοδόσιος κι οι Γότθοι", "ΕΒΔΟΜΟ ΚΕΦΑΛΑΙΟ Ο Μέγας Θεοδόσιος κ' οι Γότθοι"],
+        ["Θεοδόσιος κι Ορθοδοξία", "ΟΓΔΟΟ ΚΕΦΑΛΑΙΟ Θεοδόσιος κι Ορθοδοξία"],
+        ["Άλλα καμώματα του Θεοδοσίου", "ΕΝΑΤΟ ΚΕΦΑΛΑΙΟ Άλλα καμώματα του Θεοδοσίου"]],
+      drop: [/^(ΠΡΩΤΟ|ΔΕΥΤΕΡΟ) ΜΕΡΟΣ|^ΑΠΟ |^ΤΕΛΟΣ ΤΗΣ ΕΙΣΑΓΩΓΗΣ/], end: /^ΤΡΙΤΟ ΜΕΡΟΣ/
     }
   ]
 };

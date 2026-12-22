@@ -34,7 +34,7 @@ lo que cambia es un artículo, un pronombre o una terminación (*ein/einen*,
 **Todavía no tiene** (el paquete los declara en `missing`, en `docs/js/boot.js`,
 y el núcleo anda sin ellos): conjugador y gimnasio de verbos, diagnóstico de
 errores por categoría, escritura libre (*Scrivi*) y la IA, frases de
-conversación, lecturas, radio, sonidos, dictogloss, duelos, banco, Biblioteca,
+conversación, lecturas, radio, sonidos, dictogloss, duelos, banco,
 el tramo C1, el examen y los jefes de fin de temporada.
 
 **En los tres idiomas**: el 🤫 modo silencioso (nada suena y los ejercicios
