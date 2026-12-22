@@ -1,0 +1,40 @@
+{
+ "week": 8,
+ "level": "A1",
+ "title": "Η οικογένεια στο τηλέφωνο",
+ "genre": "llamada en vivo",
+ "es": "Stelios charla por teléfono con la señora Foteiní, una vecina de 76 años. Como en tantas familias griegas, sus hijos se fueron a vivir lejos, y ella cuenta quién está dónde.",
+ "speakers": ["Στέλιος", "κυρία Φωτεινή"],
+ "sexes": ["m", "f"],
+ "turns": [
+  ["A", "Καλημέρα! Σήμερα μιλάμε με την κυρία Φωτεινή. Κυρία Φωτεινή, πόσων χρονών είστε;"],
+  ["B", "Εβδομήντα έξι, Στέλιε. Αλλά είμαι νέα!"],
+  ["A", "Πολύ νέα! Και η οικογένειά σας είναι μεγάλη;"],
+  ["B", "Ναι. Έχω τρία παιδιά: έναν γιο και δύο κόρες. Αλλά τα παιδιά μου δεν μένουν στον Πειραιά."],
+  ["A", "Πού μένουν;"],
+  ["B", "Ο γιος μου μένει στην Αυστραλία, στη Μελβούρνη, με τη γυναίκα του και τα παιδιά τους. Οι κόρες μου είναι στη Γερμανία. Είναι παντρεμένες και δουλεύουν σε ένα νοσοκομείο."],
+  ["A", "Και τα παιδιά στην Αυστραλία μιλάνε ελληνικά;"],
+  ["B", "Ναι, με εμένα, στο τηλέφωνο! Εδώ είναι πρωί και εκεί είναι βράδυ. Αλλά με τη μητέρα τους μιλάνε αγγλικά."],
+  ["A", "Και ποιος είναι εδώ, στον Πειραιά;"],
+  ["B", "Ο άντρας μου και τα αδέλφια μου. Οι αδελφοί μου είναι ψηλοί και παντρεμένοι. Εσύ, Στέλιε, έχεις οικογένεια εδώ;"],
+  ["A", "Οι γονείς μου και ο αδελφός μου είναι στη Σύρο. Εδώ έχω τη γάτα μου."],
+  ["B", "Μόνο μία γάτα; Στέλιε, το Σάββατο τρως στο σπίτι μας!"]
+ ],
+ "gloss": {
+  "νοσοκομείο": "hospital",
+  "ποιος": "quién",
+  "Μόνο": "solamente"
+ },
+ "questions": [
+  ["¿Dónde vive el hijo de la señora Foteiní?", ["En Alemania", "En Australia", "En la isla de Siros", "En el Pireo, con ella"], "En Australia"],
+  ["¿Qué sabemos de las hijas?", ["Trabajan en un hospital, en Alemania", "Son maestras de griego en Melbourne", "Viven solas en el Pireo", "Todavía estudian y no están casadas"], "Trabajan en un hospital, en Alemania"],
+  ["¿Qué hace la señora Foteiní al final?", ["Le regala un gato a Stelios", "Le pide a Stelios el teléfono de los padres", "Se despide porque es tarde", "Invita a Stelios a comer"], "Invita a Stelios a comer"]
+ ],
+ "info": [
+  ["Los nietos de Australia hablan griego con ella por teléfono.", true],
+  ["Los hermanos de la señora Foteiní viven en Alemania.", false],
+  ["Stelios tiene a sus padres en Siros.", true]
+ ],
+ "grammatica": {"label": "los posesivos y el plural con οι y τα", "forme": ["η οικογένειά σας", "τα παιδιά μου", "ο γιος μου", "τη γυναίκα του", "τα παιδιά τους", "οι κόρες μου", "παντρεμένες", "τα αδέλφια μου", "οι αδελφοί μου", "ψηλοί", "οι γονείς μου", "στο σπίτι μας"]},
+ "parole": [["οικογένειά", "η οικογένεια"], ["νέα", "νέος"], ["γιο", "ο γιος"], ["κόρες", "η κόρη"], ["παντρεμένες", "παντρεμένος"], ["μητέρα", "η μητέρα"], ["αδελφοί", "ο αδελφός"], ["ψηλοί", "ψηλός"], ["γάτα", "η γάτα"]]
+}

@@ -22,7 +22,7 @@ ok(Boot.coreFiles().indexOf("js/estrategia.js") >= 0, "el service worker guarda 
 var APP = fs.readFileSync(path.join(pack.DOCS, "js", "app.js"), "utf8");
 ok(/Estrategia\.before\(wk, kind, done, start\)/.test(APP), "la misión tocada pasa por la estrategia");
 ok(/data-m\][\s\S]{0,200}missionTap\(b\.dataset\.m, b\.dataset\.arg/.test(APP), "los botones de misión del percorso usan missionTap");
-ok(/missionTap\(nm\.kind, nm\.arg, false, w\.week, function \(\) \{ view\.tab = "percorso"; \}\)/.test(APP), "«Seguir» en Oggi también, y cambia de pestaña solo al empezar (cerrar la hoja deja en Oggi)");
+ok(/missionTap\(nm\.kind, nm\.arg, false, view\.week, function \(\) \{ view\.tab = "percorso"; \}\)/.test(APP), "«Seguir» en Oggi también, y cambia de pestaña solo al empezar (cerrar la hoja deja en Oggi)");
 ok(/Estrategia\.reflectLine\(state, prevWk\)/.test(APP), "el cierre semanal muestra los 👍/👎");
 ok(/id="stratset"/.test(APP) && /Estrategia\.setOff\(state, !sts\.checked\)/.test(APP), "Ajustes las prende y apaga");
 ok(/Estrategia\.init\(/.test(APP), "app.js le pasa el estado");
@@ -91,9 +91,12 @@ pack.ALL.forEach(function (code) {
   ok(E.shouldShow(st, 10, "vocab", false), L + "palabras, semana 10: aparece");
   ok(!E.shouldShow(st, 10, "vocab", true), L + "no aparece si la misión ya está hecha");
   ok(!E.shouldShow(null, 10, "vocab", false), L + "sin estado, no aparece");
-  E.seen(st, 10, "vocab");
+  var dia = function (n) { return Date.now() + n * 864e5; };
+  E.seen(st, 10, "vocab", dia(-2));
+  E.seen(st, 11, "play2", dia(-3)); E.seen(st, 11, "play2", dia(-3));
+  ok(!E.shouldShow(st, 10, "lez", false, dia(-3)), L + "una por día como mucho: la del paso siguiente espera");
   ok(E.shouldShow(st, 10, "vocab", false), L + "vista una vez sin 👍/👎: vuelve una vez más («¿Te sirvió?»)");
-  E.seen(st, 10, "vocab");
+  E.seen(st, 10, "vocab", dia(-1));
   ok(!E.shouldShow(st, 10, "vocab", false), L + "vista dos veces esa semana: no vuelve");
   ok(E.shouldShow(st, 11, "vocab", false), L + "la semana siguiente, sí");
   ok(E.shouldShow(st, 10, "play2", false), L + "otro grupo la misma semana, sí");

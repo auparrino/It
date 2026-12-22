@@ -1,0 +1,38 @@
+{
+ "week": 6,
+ "level": "A1",
+ "title": "Πού είσαι, Στέλιε;",
+ "genre": "programa de la mañana",
+ "es": "Primera mañana de «Καλημέρα, Πειραιά!» en Ράδιο Λιμάνι. Katerina ya está en el estudio; Stelios, su compañero nuevo, viene de la isla de Siros y todavía no conoce las calles del Pireo.",
+ "speakers": ["Κατερίνα", "Στέλιος"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Καλημέρα, Πειραιά! Εδώ Ράδιο Λιμάνι. Εγώ είμαι η Κατερίνα. Αλλά πού είναι ο Στέλιος; Στέλιε, πού είσαι;"],
+  ["B", "Καλημέρα, Κατερίνα! Είμαι στον σταθμό."],
+  ["A", "Στον σταθμό; Εδώ, στο ράδιο;"],
+  ["B", "Όχι, όχι! Στον σταθμό, στο μετρό. Τώρα πάω στο στούντιο με τα πόδια, αλλά δεν ξέρω τον δρόμο."],
+  ["A", "Δεν είναι μακριά. Πας ευθεία και αριστερά. Το στούντιο είναι απέναντι από το φαρμακείο."],
+  ["B", "Εδώ υπάρχει ένα φαρμακείο. Αλλά απέναντι είναι ένα ξενοδοχείο…"],
+  ["A", "Ξενοδοχείο; Στέλιε, πού πας; Εδώ δεν υπάρχει ξενοδοχείο!"],
+  ["B", "Συγγνώμη, κυρία, πού είναι το Ράδιο Λιμάνι; Ευχαριστώ πολύ! Κατερίνα, η κυρία ξέρει: είναι δεξιά, στην πλατεία, δίπλα στην ταβέρνα."],
+  ["A", "Ναι, στην πλατεία! Είμαι στο παράθυρο. Πού είσαι τώρα;"],
+  ["B", "Είμαι στην ταβέρνα. Πίνω έναν καφέ και πάω στο στούντιο."],
+  ["A", "Έναν καφέ; Τώρα; Στέλιε!"]
+ ],
+ "gloss": {
+  "στούντιο": "estudio (de radio)",
+  "σταθμό": "estación; en griego, también una radio es un «σταθμός», y de ahí la confusión"
+ },
+ "questions": [
+  ["¿Dónde está Stelios cuando empieza la charla?", ["En la puerta de la radio", "En la estación del metro", "En un hotel del puerto", "En la farmacia de la plaza"], "En la estación del metro"],
+  ["¿Quién le dice a Stelios que la radio está en la plaza?", ["Una señora, en la calle", "El farmacéutico de enfrente", "El mozo de la taberna", "Un empleado del hotel"], "Una señora, en la calle"],
+  ["¿Qué hace Stelios al final?", ["Entra en la radio y saluda", "Vuelve a la estación", "Se toma un café en la taberna", "Toma un taxi"], "Se toma un café en la taberna"]
+ ],
+ "info": [
+  ["La radio está al lado de la taberna.", true],
+  ["Stelios va a la radio en colectivo.", false],
+  ["Enfrente de la radio hay un hotel.", false]
+ ],
+ "grammatica": {"label": "σε + artículo (στον, στην, στο), πάω, υπάρχει y los lugares", "forme": ["στον σταθμό", "στο μετρό", "πάω στο στούντιο", "με τα πόδια", "πας ευθεία", "απέναντι από το φαρμακείο", "υπάρχει", "δίπλα στην ταβέρνα", "στην πλατεία"]},
+ "parole": [["σταθμό", "ο σταθμός"], ["πάω", "πάω"], ["μακριά", "μακριά"], ["αριστερά", "αριστερά"], ["φαρμακείο", "το φαρμακείο"], ["ξενοδοχείο", "το ξενοδοχείο"], ["δεξιά", "δεξιά"], ["πλατεία", "η πλατεία"], ["ταβέρνα", "η ταβέρνα"]]
+}

@@ -629,9 +629,9 @@
           (!so && state.streak >= 7 ? '<div class="stat boost" title="racha de 7: xp ×1,2"><b>×1,2</b><span>xp</span></div>' : "") +
           (!so && state.boost > 0 ? '<div class="stat boost" title="doble xp en la próxima ronda"><b>🎟️' + state.boost + '</b><span>doble</span></div>' : "") +
           '<button class="mode" id="mode" title="modo silencioso" aria-label="Modo silencioso: sin sonido ni ejercicios de escuchar" aria-pressed="' + (state.silent ? "true" : "false") + '">' +
-            (state.silent ? "🤫" : "🔊") + '</button>' +
+            Iconos.svg(state.silent ? "mudo" : "voz") + '</button>' +
           '<button class="mode" id="theme" title="tema claro u oscuro" aria-label="Tema oscuro" aria-pressed="' + (themeNow() === "dark" ? "true" : "false") + '">' +
-            (themeNow() === "dark" ? "🌙" : "☀️") + '</button>' +
+            Iconos.svg(themeNow() === "dark" ? "luna" : "sol") + '</button>' +
         '</div>' +
       '</div>' +
       (so ? "" : '<div class="xpbar"><i style="width:' +
@@ -642,7 +642,8 @@
       persist();
       applyTheme();
       renderHeader();
-      if (view.screen === "io") render();
+      // the landscapes have a day and a night
+      if (["io", "oggi", "briefing", "percorso"].indexOf(view.screen) >= 0) { var y = window.scrollY; render(); window.scrollTo(0, y); }
     };
     $("#mode").onclick = function () {
       state.silent = !state.silent;
@@ -669,6 +670,7 @@
 
   function go(tab) {
     stopLampo();
+    if (tab === "percorso") trailW = 0;
     if (karaoke) { stopKaraoke(); document.body.classList.remove("kar-partial", "kar-audio"); }
     view.tab = view.screen = tab;
     if (tab === "oggi") runScreens = 0;
@@ -676,8 +678,8 @@
     window.scrollTo(0, 0);
     // The path opens at the week you are in, not at week 1 (52 nodes).
     if (tab === "percorso") {
-      var cur = document.querySelector(".node.current") || document.querySelector(".node:not(.locked):last-of-type");
-      if (cur) try { cur.scrollIntoView({ block: "center" }); } catch (e) { /* */ }
+      var cur = document.querySelector(".sem.current") || document.querySelector(".sem:not(.locked):last-of-type");
+      if (cur) try { cur.querySelector(".dot").scrollIntoView({ block: "center" }); } catch (e) { /* */ }
     }
   }
 
@@ -1080,41 +1082,6 @@
       '<span class="muted small"><button class="tab" data-week="' + w.week + '">Ver la semana</button></span>' +
       "</div>";
   }
-  function weekTopHtml(w, plan, doneN, nm, back) {
-    var pc = onPc(), alt = deviceMission(plan, nm, pc), rv = reviewFirst();
-    // back after some days: the return card above has the review already
-    if (rv.first && nm && !back) {
-      var tanda = Math.min(20, rv.left), dias2 = Math.ceil(rv.due / 40), rr = readingReview();
-      return '<div class="card weekcard hero" id="weektop">' +
-        '<span class="muted">🔁 Primero, el repaso de hoy · después, lo nuevo</span>' +
-        "<b>" + tanda + (tanda === 1 ? " ficha" : " fichas") + " para repasar</b>" +
-        '<span class="muted">' + (rv.backlog
-          ? "Con dos tandas por día de estudio te ponés al día en unos " + dias2 + " días; cada ficha que recordás se aleja semanas."
-          : rv.done ? "Ya hiciste " + rv.done + " hoy; con esta tanda queda al día." : "Unos " + Math.max(2, Math.round(tanda / 4)) + " minutos. Lo que repasás a tiempo no se olvida.") + "</span>" +
-        // reading is what brings this learner back: when a text holds enough
-        // of what is due, that is the first way to review
-        '<span class="row" style="margin-top:10px">' + (rr ? readingReviewBtn(rr, "btn") : "") +
-        '<button class="btn' + (rr ? " ghost" : "") + '" id="herorev">🔁 ' + (rr ? "Con fichas" : "Repasar") + "</button>" +
-        '<button class="btn ghost" id="heronext">Seguir con lo nuevo: ' + nm.ico + " " + esc(nm.title) + "</button></span>" +
-        '<span class="muted small">🗺️ semana ' + w.week + " · " + doneN + " / " + plan.length + ' misiones · <button class="tab" data-week="' + w.week + '">ver la semana</button></span>' +
-        "</div>";
-    }
-    return '<div class="card weekcard hero" id="weektop">' +
-      '<span class="muted">🗺️ ' + UI.path + " · semana " + w.week + " · " + esc(w.level) + " · " + doneN + " / " + plan.length + " misiones</span>" +
-      "<b>" + esc(w.title) + "</b>" +
-      '<span class="prog"><i style="width:' + Math.round(doneN / Math.max(1, plan.length) * 100) + '%"></i></span>' +
-      (nm
-        ? '<span class="muted">Siguiente: <b>' + nm.ico + " " + nm.title + "</b>" + (nm.sub ? " · " + nm.sub.split(" · ")[0] : "") + "</span>" +
-          '<span class="row" style="margin-top:10px"><button class="btn" id="heronext">▶︎ Seguir</button>' +
-          '<button class="tab" data-week="' + w.week + '">Ver la semana</button></span>' +
-          (alt ? '<span class="muted devalt">' + (pc ? "💻 Ya que estás en la compu, con teclado rinde más: " : "📱 Eso es para escribir largo; en el celu queda más cómodo: ") +
-            "<b>" + alt.ico + " " + esc(alt.title) + '</b> <button class="tab" id="heroalt">Hacer esta</button></span>' : "")
-        : '<span class="muted">Semana completa. ' + (state.unlocked > w.week ? "Seguí con la siguiente." : "Repasá o entrená para abrir la siguiente.") + "</span>" +
-          '<span class="row" style="margin-top:10px"><button class="btn" data-week="' + w.week + '">Ver la semana</button>' +
-          '<button class="tab" id="topercorso">' + UI.path + "</button></span>") +
-      "</div>";
-  }
-
   /* The phrase of the day; a package without phrases yet: a word of the
      weeks already open (the same one all day), with its example. */
   function phraseOfTheDay() {
@@ -1154,46 +1121,44 @@
     var nWords = Object.keys(state.cards).filter(function (id) { return id.indexOf("v:") === 0 || id.indexOf("b:voc:") === 0; }).length;
     // The top: the greeting and the plan of the day (inicio.js, plan.js).
     var top = window.Inicio ? Inicio.oggiTop() : { first: false, html: "" };
-    var html = '<h1 class="hello">' + hello + '</h1>' +
+    var html = '<h2 class="hello">' + hello + '</h2>' +
       '<p class="lead">' + (top.first ? "Empezás hoy. Un paso por vez: lo primero es la lección." :
         maint ? "Terminaste el curso. Ahora, que no se pierda: poco y seguido."
         : fine ? "Terminaste lo que hay escrito. Lo que sigue: repasar y leer."
         : weekend && !sob() ? "Fin de semana: meta a la mitad. Algo liviano alcanza." + (state.streak > 1 ? " Llevás <b>" + dias(state.streak) + "</b>." : "")
         : state.streak > 1 && !sob() ? "Llevás <b>" + dias(state.streak) + "</b> seguidos" + (state.streak >= 7 ? " y tu xp vale ×1,2" : "") + "."
         : Engine.daysAway(state) >= 3 && state.totals.attempts > 0 ? "Qué bueno verte de nuevo."
-        : "Seguí con tu semana: la próxima misión está acá abajo.") + "</p>";
+        : "Lo que sigue está en el camino. Esto es por si querés más.") + "</p>";
 
     var pend = loadPending();
-    var pendHtml = pend ? '<div class="card weekcard first"><span class="muted">⏸️ Dejaste algo a medias</span>' +
-        "<b>" + esc(pendingTitle(pend)) + "</b>" +
-        '<span class="row" style="margin-top:10px"><button class="btn" id="resume">Seguir donde estaba</button>' +
-        '<button class="tab" id="discard">Descartar</button></span></div>' : "";
+    var pendHtml = pend ? '<div class="card tira"><span><small>Dejaste a medias</small><b>' + esc(pendingTitle(pend)) + "</b></span>" +
+        '<button class="btn" id="resume">Seguir</button><button class="mode" id="discard" aria-label="Descartar lo que quedó a medias">' + Iconos.svg("x") + "</button></div>" : "";
 
-    // Until the first lesson: a single card (and what was left half done).
-    if (top.first) return html + pendHtml + top.html + versionLine();
+    // Until the first lesson: the path alone, with one line that says how it goes.
+    if (top.first) return caminoHtml(w, { today: true, top: pendHtml + (pend ? "" : '<p class="lead">Un paso por vez: el primero es la lección. Lo demás del día aparece después.</p>'), side: "" }) + versionLine();
     // «Never two days in a row» (plan 1.3): if yesterday had nothing and today
     // has nothing yet, the top is only the 2-minute button (the return card,
     // after three days away, has its own).
     var gentle = Engine.daysAway(state) >= 2 && Engine.daysAway(state) < 3 && state.totals.attempts > 0 && Engine.todayXp(state) <= 0;
-    // On a wide screen: the plan on the left, everything else on the right
-    // (css: .oggi-cols), open instead of folded under «Más».
+    // On a wide screen the rest of the day is open, at the side of the path.
     var wide = !!(window.matchMedia && matchMedia("(min-width: 1000px)").matches);
-    html += '<div class="oggi-cols"><div class="oggi-main">';
     /* Back after three days or more: one way in, not five.  The return card
        goes first (with a text, when there is one to review in) and the
        two-minute button and the habit card of the day wait. */
     var back = Engine.daysAway(state) >= 3 && state.totals.attempts > 0 && !maint;
     var habits = gentle ? [] : oggiHabitCards();
     var ret = back ? habits.filter(function (c) { return c.id === "ritorno"; })[0] : null;
-    html += top.html + pendHtml + (ret ? ret.html : pend ? "" : dosCard(gentle));
-    // the serial (puntate.js): today's episode is the first thing to do; once read, a line that says what comes tomorrow
-    if (!maint && window.Puntate) html += Puntate.card();
-    if (!maint && window.Reale) html += Reale.card();       // once a month
-    // The week of the percorso and its next mission, on top (3.2: the
-    // percorso organises the day, not a plan by minutes).
-    if (!maint && !gentle) html += fine ? courseEndHtml(w, nm, due) : weekTopHtml(w, plan, doneN, nm, !!ret);
-    // «Para leer hoy» (a package that asks for it: LETTURE_DATA.today),
-    // right under the main button, never under «Más»
+    // Over the path: only what comes before the next step (4.0).
+    var over = top.html + pendHtml + (ret ? ret.html : gentle && !pend ? dosCard(gentle) : "") +
+      (maint || gentle ? "" : fine ? courseEndHtml(w, nm, due) : avisosHtml(w, plan, nm, !!ret));
+    // Beside it (under it on a phone): the rest of the day.
+    html += pend || gentle || ret ? "" : dosCard(gentle);
+    // the serial and the real text are steps of the path; here, when they have something to say
+    // (when they are open to do, the path has them: not twice)
+    var onPath = maint ? {} : caminoExtra(w, true).reduce(function (o, x) { if (!x.done) o[x.kind] = 1; return o; }, {});
+    if (!maint && window.Puntate && !onPath.puntata) html += Puntate.card();
+    if (!maint && window.Reale && !onPath.reale) html += Reale.card();
+    // «Para leer hoy» (a package that asks for it: LETTURE_DATA.today)
     if (!maint && window.Inicio && Inicio.leerHoy) html += Inicio.leerHoy();
     // the book in progress (libro.js): reading is a way into the session, not a corner of the profile
     if (window.Libro && Libro.oggiCard) html += Libro.oggiCard();
@@ -1281,7 +1246,7 @@
       "Un día perdido por semana no corta la racha (🃏 comodín, " + (Engine.jokerLeft(state) ? "esta semana todavía lo tenés" : "esta semana ya lo usaste") + "). " +
       "Cada 7 días de racha ganás además un 🛡️ escudo para los días de más.</p></div>");
 
-    html += '</div><aside class="oggi-side"><details class="mas" id="masoggi"' + (wide || (window.Inicio && Inicio.moreOpen()) ? " open" : "") + '><summary><span class="mas-t">Más</span><span class="muted small">' +
+    html += '<details class="mas" id="masoggi"' + (wide || (window.Inicio && Inicio.moreOpen()) ? " open" : "") + '><summary><span class="mas-t">Más</span><span class="muted small">' +
       (maint ? "pausa, repaso, frase del día, calendario" : "pausa, desafío, repaso, frase del día, calendario") + "</span></summary>" + more + "</details>";
 
     // Instalación
@@ -1295,8 +1260,202 @@
             "Android: menú ⋮ → <b>Instalar app</b>.</p>") +
         "</div>";
     }
-    return html + "</aside></div>" + versionLine();
+    return caminoHtml(w, { today: true, top: over, side: '<section class="hoy"><h2 class="sec">También hoy</h2>' + html + "</section>" }) + versionLine();
   }
+
+  /* ------------------------------------------------------- el camino (4.0)
+     One screen for a week: the landscape with its title, the steps in order
+     (camino.js) and, under them, everything the week has.  Today's week
+     and the page of any other week are this same screen. */
+
+  // What is not a mission of the week but belongs on its path: always optional.
+  function caminoExtra(w, cur) {
+    var out = [], wk = w.week, seen = {};
+    if (w.boss) return out;
+    if (window.Puntate) {
+      var now = Puntate.now(state, Math.min(state.unlocked || 1, 52));
+      Puntate.eps().forEach(function (e) {
+        var open = Puntate.isOpen(state, e.id, state.unlocked || 1), mine = e.week === wk && open;
+        if (cur && now && now.ep === e && now.st === "open") mine = true;
+        if (!mine) return;
+        seen[e.id] = 1;
+        var d = !!(state.puntate || {})[e.id];
+        out.push({ kind: "puntata", arg: e.id, done: d, opt: true, ico: e.emoji, title: esc(e.title),
+          sub: (d ? "Leído · " : "") + esc(e.story.title) + " · episodio " + e.n + " de " + e.of });
+      });
+    }
+    if (window.Debate) Object.keys(Debate.DATA).forEach(function (id) {
+      var d = !!(state.debate || {})[id], ep = window.Puntate ? Puntate.byId(id) : null;
+      if (!ep || !(state.puntate || {})[id] || !(seen[id] || (cur && !d))) return;
+      out.push({ kind: "debate", arg: id, done: d, opt: true, ico: "⚖️", title: UI.steps && UI.steps.dilema || "El dilema", sub: "Opcional · tomás partido y lo defendés por escrito · " + esc(ep.title) });
+    });
+    if (cur && window.Reale) {
+      var rn = Reale.now(state, state.unlocked || 1);
+      if (rn && rn.t && rn.st === "open") out.push({ kind: "reale", arg: rn.t.id, done: false, opt: true, ico: "📰", title: esc(rn.t.title), sub: "Opcional · el texto de verdad del mes: cuánto entendés" });
+    }
+    if (cur) {
+      var rr = readingReview();
+      if (rr) out.push({ kind: "repleer", arg: rr.ep.id, done: false, opt: true, ico: "📖", title: "Repasar leyendo: " + esc(rr.ep.title), sub: "Opcional · " + rr.targets.length + " palabras tuyas adentro de un texto" });
+    }
+    // the card of each preposition the week teaches, before choosing among them
+    if (window.Prep) Prep.LISTA.forEach(function (d) {
+      if (d.week !== wk) return;
+      var b = (state.prep || {})[d.p];
+      out.push({ kind: "prep", arg: d.p, done: !!b && b.pct >= 80, opt: true, ico: "📘", title: "La preposición " + esc(d.p), sub: b ? "Tu mejor: " + b.pct + " %" : "Opcional · " + esc(d.es) + ": para qué se usa y con qué" });
+    });
+    if (window.Sentido && Sentido.deLaSemana(wk).length) {
+      var sb = (state.sentido || {})["s" + wk];
+      out.push({ kind: "sentido", arg: "", done: !!sb && sb.pct >= 80, opt: true, ico: "🔀", title: "La misma frase, otro sentido", sub: sb ? "Tu mejor: " + sb.pct + " %" : "Opcional · dos frases casi iguales: cuál va en cada situación" });
+    }
+    // the verbs of the week, or the tense it teaches (German and Greek)
+    if (window.Verbos && Verbos.DATA.verbos.some(function (x) { return x.q.some(function (q, k) { return Verbos.semanaDe(x, k) === wk; }); })) {
+      var vb = (state.verbos || {})["s" + wk];
+      out.push({ kind: "verbos", arg: "", done: !!vb && vb.pct >= 80, opt: true, ico: "🏋️", title: "Elegir la forma del verbo", sub: vb ? "Tu mejor: " + vb.pct + " %" : "Opcional · los verbos de la semana, entre formas que se parecen" });
+    }
+    if (Crase.DATA.week === wk) out.push({ kind: "crase", arg: "", done: !!state.crase, opt: true, ico: "🧩", title: "La crase en dos toques", sub: state.crase ? "Tu mejor: " + state.crase.pct + " %" : "Opcional · dos preguntas chicas y la *à* sale sola".replace(/\*/g, "") });
+    // a reading of the week, choosing
+    if (window.Eligiendo && window.Letture) Letture.EPISODI.some(function (e) {
+      if (readingWeek(e) !== wk || !Eligiendo.sirve(e, state.unlocked || 1)) return false;
+      var eb = (state.eligiendo || {})[e.id];
+      out.push({ kind: "eligiendo", arg: e.id, done: !!eb, opt: true, ico: "📖", title: "Leer eligiendo: " + esc(e.title), sub: eb ? "Hecha · " + eb.pct + " % a la primera" : "Opcional · mientras leés, tocás la forma que va" });
+      return true;
+    });
+    /* A week without a duel of its own brings back the one that cost most:
+       the pair of forms still mixed up is the one that comes again. */
+    if (cur && window.Duelli && !Duelli.DUELLI.some(function (d) { return d.week === wk; })) {
+      var log = state.duelli || {};
+      var old = Duelli.DUELLI.filter(function (d) { return d.week < wk; }).map(function (d) { return { d: d, p: log[d.id] ? log[d.id].pct : -1 }; })
+        .filter(function (x) { return x.p < 80; }).sort(function (a, b) { return (b.p >= 0) - (a.p >= 0) || a.p - b.p || b.d.week - a.d.week; })[0];
+      if (old) out.push({ kind: "duello", arg: old.d.id, done: false, opt: true, ico: "⚔️", title: "Duelo: " + old.d.title,
+        sub: old.p >= 0 ? "Vuelve porque te costó: " + old.p + " %" : "Opcional · " + old.d.sub });
+    }
+    return out;
+  }
+  function pasosOf(w, cur) { return Camino.pasos(weekPlan(w), caminoExtra(w, cur)); }
+  function isCurrent(w) { return w.week === Math.min(state.unlocked || 1, NW()); }
+  // The mission of the step to do now (the button of the path).
+  function nextStep(w) {
+    var ps = pasosOf(w, isCurrent(w)), i = Camino.toca(ps);
+    return i >= 0 ? ps[i].next : nextMission(w);
+  }
+  function stepName(k) { return (UI.steps || {})[k] || k; }
+  function night() { return themeNow() === "dark"; }
+  function trailWidth() { return Math.max(320, Math.min(430, document.documentElement.clientWidth || 390)); }
+  function plainText(h) { return String(h == null ? "" : h).replace(/<[^>]*>/g, ""); }
+
+  // The missions of a step, as buttons (the sheet of the step and the whole list).
+  function missionHtml(x, k) {
+    return '<button class="mission' + (x.done ? " done" : x.half ? " half" : "") + (x.cls ? " " + x.cls : "") +
+      '" data-m="' + x.kind + '"' + (x.arg ? ' data-arg="' + esc(x.arg) + '"' : "") + ">" +
+      '<span class="mi">' + (x.done ? "★" : x.half ? '<span class="halfstar" title="a medias">☆</span>' : x.ico) + "</span><span><b>" + (k == null ? "" : k + 1 + ". ") + x.title +
+        (x.half ? ' <em class="muted">· a medias</em>' : "") + "</b><small>" + x.sub + "</small></span>" +
+      '<span class="go">›</span></button>';
+  }
+
+  // One line before the path: the review that is due, or the mission that suits this device.
+  function avisosHtml(w, plan, nm, back) {
+    var rv = reviewFirst(), html = "";
+    if (rv.first && nm && !back) {
+      var tanda = Math.min(20, rv.left), rr = readingReview();
+      html += '<div class="card aviso"><b>🔁 Primero, el repaso de hoy: ' + tanda + (tanda === 1 ? " ficha" : " fichas") + "</b>" +
+        '<span class="muted">' + (rv.backlog ? "Con dos tandas por día de estudio te ponés al día en unos " + Math.ceil(rv.due / 40) + " días."
+          : rv.done ? "Ya hiciste " + rv.done + " hoy; con esta tanda queda al día." : "Unos " + Math.max(2, Math.round(tanda / 4)) + " minutos. Lo que repasás a tiempo no se olvida.") + "</span>" +
+        '<span class="row">' + (rr ? readingReviewBtn(rr, "btn") : "") + '<button class="btn' + (rr ? " ghost" : "") + '" id="herorev">' + (rr ? "Con fichas" : "Repasar") + "</button></span></div>";
+    }
+    var pc = onPc(), alt = deviceMission(plan, nm, pc);
+    if (alt) html += '<p class="devalt">' + (pc ? "💻 Ya que estás en la compu, con teclado rinde más: " : "📱 Lo que sigue es para escribir largo; en el celu queda más cómodo: ") +
+      "<b>" + alt.title + '</b> <button class="tab" id="heroalt">Hacer esta</button></p>';
+    return html;
+  }
+
+  function caminoHtml(w, o) {
+    o = o || {};
+    view.week = w.week;
+    var cur = isCurrent(w), ps = pasosOf(w, cur), ac = Camino.toca(ps);
+    if (ac < 0 && !w.boss && cur) ps.some(function (p, i) { if (!p.done) ac = i; return !p.done; });
+    var started = weekStat(w.week).attempts || lessonRead(w.week) || nextSession(w) > 0;
+    var kick = '<button class="kick" data-tab="percorso">' + "Semana " + w.week + " de " + NW() + " · " + esc(w.level) + ' <span aria-hidden="true">▾</span><span class="sr"> · ver el curso entero</span></button>';
+    var nodes = ps.map(function (p, i) {
+      var st = p.done && i !== ac ? "ya" : i === ac ? "ac" : "", nx = p.next, name = stepName(p.key);
+      return { key: p.key, st: st, cls: p.req ? "" : "libre", title: esc(name),
+        // the name of the step says what it is: «Lección 2/5: …» loses its first word
+        sub: st === "ya" ? (p.items.length > 1 ? p.n + " de " + p.items.length : "Hecho") : nx.title.replace(p.key === "leccion" ? /^Lección:? / : /^(Lectura y comprensión|Lectura larga|Lectura|Cultura|Duelo|Frases|Escucha larga|Escucha corta|Dictogloss): /, "") + (p.req || st === "ac" ? "" : ' <i class="op">opcional</i>'),
+        attr: 'data-paso="' + p.key + '"', btn: i === ac ? (started ? "Seguir" : "Empezar") : "",
+        go: 'id="heronext"', label: name + ": " + plainText(nx.title) + (st === "ya" ? ", hecho" : st === "ac" ? ", el que sigue" : "") };
+    });
+    return '<div class="cam">' +
+      '<div class="cam-main" id="weektop">' + Camino.hero({ title: w.title, kick: kick, night: night() }) +
+        (o.top ? '<div class="over">' + o.top + "</div>" : "") +
+        Camino.sendero(nodes, { w: trailWidth(), night: night() }) + "</div>" +
+      '<div class="cam-side">' + todoHtml(w, o) + (o.side || "") + "</div></div>";
+  }
+
+  // «Todo lo de esta semana»: every piece, folded by what it is.
+  function todoHtml(w, o) {
+    var F = window.Capas ? Capas.fold : function (k, t, m, b) { return "<h3>" + t + "</h3>" + b; };
+    var plan = weekPlan(w), nChal = (w.challenges || []).length, refs = refsOf(w);
+    var wide = !!(window.matchMedia && matchMedia("(min-width: 1000px)").matches);
+    var prod = (w.vocab || []).filter(function (v) { return (state.cards["v:" + v[0]] || {}).prod; }).length;
+    var can = window.Puedo && Puedo.list(w).length ? Puedo.introHtml(w, state) :
+      w.fare ? '<p class="fare">🎯 Al final de la semana: <b>' + esc(w.fare) + "</b>" + (w.tema ? ' <span class="muted">· ' + esc(w.tema) + "</span>" : "") + "</p>" : "";
+    var done = window.Puedo ? Puedo.cardHtml(w, state, !pendingToAdvance(w).length) : "";   // the missions done: «¿Ya podés…?»
+    var extras = weekExtrasHtml(w, o.today);
+    return '<section class="todo"><h2 class="sec">Todo lo de esta semana</h2><p class="muted">' + mk(w.focus) + "</p>" + done +
+      F("wk:mis", "Las misiones", plan.filter(function (x) { return x.done; }).length + " de " + plan.length, missions(w, weekStat(w.week), nChal), wide || !o.today) +
+      (w.vocab && w.vocab.length ? F("wk:voc", "Las palabras", prod + " de " + w.vocab.length, vocabCard(w), !o.today) : "") +
+      F("wk:key", "Lo que se juega", "", can + '<div class="card"><ul class="keys">' + w.keys.map(function (k) { return "<li>" + esc(k) + "</li>"; }).join("") + "</ul>" +
+        (window.Esencial ? Esencial.offerHtml(state, w) : "") +   // the week in ten lines (esencial.js)
+        (refs.length ? '<h3>Lectura de apoyo</h3><p class="refs">' + refs.join(" · ") + "</p>" : "") + "</div>" +
+        // the week of a station: the summaries of the three weeks it reviews
+        (window.Esencial && window.Estacion ? esencialStation(w) : ""), !o.today) +
+      (extras ? F("wk:mas", "Para practicar más", "", extras) : "") + "</section>";
+  }
+
+  // The landscape behind the exercises: drawn once for the day and once for the night.
+  function fondo() {
+    var f = $("#fondo"), key = night() ? "n" : "d";
+    if (!f) { f = document.createElement("div"); f.id = "fondo"; f.className = "fondo"; f.setAttribute("aria-hidden", "true"); document.body.insertBefore(f, document.body.firstChild); }
+    if (f.dataset.k === key || !window.ESCENA) return;
+    f.dataset.k = key;
+    f.innerHTML = '<svg viewBox="0 0 430 342" preserveAspectRatio="xMidYMax slice">' + ESCENA.hero(Camino.kit, night()).replace(/cielo/g, "cielo2") + "</svg>";
+  }
+
+  /* The sheet of a step with more than one piece: all of them, the one that
+     follows first. */
+  function closeHoja() {
+    var h = $("#hoja");
+    if (h) h.parentNode.removeChild(h);
+    document.removeEventListener("keydown", hojaKey);
+  }
+  function hojaKey(e) { if (e.key === "Escape") closeHoja(); }
+  function openPaso(key) {
+    var w = course.weeks[view.week - 1], p = pasosOf(w, isCurrent(w)).filter(function (x) { return x.key === key; })[0], from = document.activeElement;
+    if (!p) return;
+    if (p.items.length === 1) return missionTap(p.next.kind, p.next.arg, p.next.done);
+    closeHoja();
+    var items = [p.next].concat(p.items.filter(function (x) { return x !== p.next; }));
+    var d = document.createElement("div");
+    d.id = "hoja"; d.className = "hoja";
+    d.innerHTML = '<div class="hoja-in" role="dialog" aria-modal="true" aria-labelledby="hoja-t"><div class="hoja-h"><h2 id="hoja-t">' + Iconos.svg(key, 28) + esc(stepName(key)) + "</h2>" +
+      '<button class="mode" id="hoja-x" aria-label="Cerrar">' + Iconos.svg("x") + "</button></div>" +
+      '<p class="muted">' + p.n + " de " + p.items.length + " hechas" + (p.req ? "" : " · todo este paso es opcional") + "</p>" +
+      '<div class="missions">' + items.map(function (x) { return missionHtml(x); }).join("") + "</div></div>";
+    app().appendChild(d);
+    Iconos.pinta(d);
+    d.onclick = function (e) { if (e.target === d) { closeHoja(); if (from && from.focus) from.focus(); } };
+    $("#hoja-x").onclick = function () { closeHoja(); if (from && from.focus) from.focus(); };
+    d.querySelectorAll("[data-m]").forEach(function (b) { b.onclick = function () { var m = b.dataset.m, a = b.dataset.arg, dn = b.classList.contains("done"); closeHoja(); missionTap(m, a, dn); }; });
+    document.addEventListener("keydown", hojaKey);
+    var f = d.querySelector(".mission"); if (f) f.focus();
+  }
+  // The trail is drawn for a width: another one, drawn again.
+  var trailT = 0, trailW = 0;
+  window.addEventListener("resize", function () {
+    clearTimeout(trailT);
+    trailT = setTimeout(function () {
+      if (["oggi", "briefing", "percorso"].indexOf(view.screen) >= 0 && trailWidth() !== trailW && !$("#hoja")) { var y = window.scrollY; render(); window.scrollTo(0, y); }
+    }, 250);
+  });
 
   /* ------------------------------------------------ hábito y metas */
 
@@ -1501,7 +1660,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v3.36";
+  var APP_VERSION = "v4.0";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -1549,7 +1708,7 @@
     var week = Math.min(state.unlocked || 1, 52), C = window.Capas;
     var fold = C ? C.fold : function (k, t, m, body) { return "<h2>" + t + "</h2>" + body; };
     var noH2 = function (h) { return String(h || "").replace(/^\s*<h2>[\s\S]*?<\/h2>/, ""); };
-    var html = '<button class="btn ghost" id="toio">← ' + UI.me + "</button>" + "<h1>" + UI.train + "</h1>" +
+    var html = '<button class="btn ghost" id="tobib">← ' + TABS[1][2] + "</button>" + "<h1>" + UI.train + "</h1>" +
       '<p class="lead">Forma y fluidez: bloques listos para hablar, el oído, los errores que más te cuestan. ' +
       "Arriba, lo de esta semana; lo demás, en las secciones.</p>";
 
@@ -1703,7 +1862,7 @@
       return C ? C.seasons(key, items, week, sNames) : '<div class="eps">' + items.map(function (x) { return x.html; }).join("") + "</div>";
     };
     var count = function (list) { return list.filter(function (ep) { return done[ep.id]; }).length + " / " + list.length; };
-    var html = '<button class="btn ghost" id="toio">← ' + UI.me + "</button>" + "<h1>" + UI.read + "</h1>" +
+    var html = '<button class="btn ghost" id="tobib">← ' + TABS[1][2] + "</button>" + "<h1>" + UI.read + "</h1>" +
       '<p class="lead">Leer y escuchar mucho, entendiendo casi todo, es de lo que más hace crecer una lengua. ' +
       "Tocá las palabras subrayadas para ver qué significan.</p>";
 
@@ -1739,7 +1898,7 @@
     var lastSpeed = curve.length ? curve[curve.length - 1].wpm : 0;
     html += '<div class="card capa-week"><h2>Esta semana <small class="muted">· semana ' + week + "</small></h2>" +
       (wk.length ? '<div class="eps">' + wk.join("") + "</div>" : '<p class="muted">Esta semana no trae lectura nueva: elegí una de abajo.</p>') +
-      '<p class="small muted capa-input">⏱️ Input en 7 días: <b>' + inp.read + " min</b> leyendo · <b>" + inp.listen + " min</b> escuchando" +
+      '<p class="small muted capa-input">⏱️ En 7 días: <b>' + inp.read + " min</b> leyendo · <b>" + inp.listen + " min</b> escuchando" +
         (inp.out ? " · <b>" + inp.out + " min</b> fuera de la app" : "") +
         (lastSpeed ? " · leés a ~" + lastSpeed + " palabras por minuto" : "") + "</p></div>";
     if (C) html += C.entryHtml(true);
@@ -1848,7 +2007,7 @@
     if (mode !== "hunt" && Letture.mcTargets) Letture.mcTargets(ep).forEach(function (i) { mc[i] = 1; });
     var toks0 = Letture.allTokens(ep);
     Object.keys(mc).forEach(function (i) { if (mcDone[Letture.core(toks0[i])]) delete mc[i]; });
-    return '<div class="text' + (mode === "hunt" ? " hunt" : "") + (enh ? " enh" : "") + '" lang="' + LG.tts + '">' +
+    return (mode === "hunt" ? "" : Colores.barra(state)) + '<div class="text' + (mode === "hunt" ? " hunt" : "") + (enh ? " enh" : "") + '" lang="' + LG.tts + '">' +
       Letture.paragraphs(ep).map(function (par) {
         return "<p>" + Letture.tokens(par).map(function (t) {
           var i = k++;
@@ -1901,7 +2060,7 @@
     var rate = view.karRate || 1, enh = !!view.enh && !!ep.flood;
     if (!readClock || readClock.id !== ep.id) readClock = { id: ep.id, t0: Date.now(), hid: 0, hidAt: 0, kar: false };
     var best = Letture.speedStore ? Letture.speedStore(state).best[ep.id] : 0;
-    return '<button class="btn ghost" id="lback">' + (view.epFrom === "briefing" ? "← a la semana" : view.epFrom === "hoy" ? "← a " + UI.today : "← a " + UI.read) + "</button>" +
+    return '<button class="btn ghost" id="lback">' + (view.epFrom === "briefing" ? "← a la semana" : view.epFrom === "hoy" ? "← a " + UI.today : view.epFrom === "biblio" ? "← a " + TABS[1][2] : "← a " + UI.read) + "</button>" +
       "<h1>" + ep.emoji + " " + esc(ep.title) + "</h1>" +
       '<p class="lead">' + (ep.area ? esc(ep.area) + " · " : ep.series === "flood" ? UI.series.flood + " · " + esc(ep.grammar) + " · " :
         ep.series === "settimana" ? UI.series.settimana + " · " + esc(ep.grammar) + " · " :
@@ -1925,6 +2084,7 @@
       (ep.flood && !enh ? '<button class="btn wide ghost" id="enh">🌊 Segunda lectura con la estructura resaltada</button>' : "") +
       '<p class="muted small speed-line">⏱️ El reloj corre desde que abriste el texto: cuando termines, tocá «Terminé». ' +
         (best ? "Tu mejor en este texto: <b>" + best + " palabras por minuto</b>." : "Cuenta si después entendiste el " + Letture.SPEED_MIN_PCT + " % o más.") + "</p>" +
+      (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide ghost" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas</button>' : "") +
       '<button class="btn wide" id="lquiz">Terminé → preguntas y caza de formas</button>';
   }
 
@@ -2064,6 +2224,62 @@
     showGloss.t = setTimeout(function () { box.classList.remove("on"); }, 7000);
   }
 
+  /* Reading with colors (colores.js): the marks go on the words of the text
+     already drawn, and a marked word tells why it is that way. */
+  function wireColores() {
+    // only where the switch is: the books of the library have their own card for each word
+    if (!Colores.hay(state) || !$(".colores")) return;
+    // nothing to color in this text: no switch either
+    var n = Colores.lectura(app(), state), bar = $(".colores");
+    if (bar && Colores.prendido(state)) bar.hidden = !n;
+    on("#colorsw", function () {
+      state.color = !Colores.prendido(state);
+      persist();
+      var old = $(".colores"), t = document.createElement("div");
+      t.innerHTML = Colores.barra(state);
+      old.parentNode.replaceChild(t.firstChild, old);
+      wireColores();
+      $("#colorsw").focus();
+    });
+    document.querySelectorAll("[data-color]").forEach(function (b) {
+      b.onclick = function () {
+        var m = b.dataset.color;
+        state.color = m !== "no";
+        if (m !== "no") state.colorMode = m;
+        persist();
+        var old = $(".colores"), t = document.createElement("div");
+        t.innerHTML = Colores.barra(state);
+        old.parentNode.replaceChild(t.firstChild, old);
+        wireColores();
+        $('[data-color="' + m + '"]').focus();
+      };
+    });
+    app().querySelectorAll(".text:not(.hunt) .w").forEach(function (w) {
+      if (w.classList.contains("gl") || w.classList.contains("mcg")) return;
+      if (w.dataset.why) w.onclick = function () { showGloss(w.dataset.cw); glossWhy(w); };
+      else if (w.onclick) w.onclick = null;      // the switch was turned off
+    });
+  }
+  function glossWhy(w) {
+    var box = $("#glossbox"), p;
+    if (!box || !w || !w.dataset.why || !Colores.prendido(state)) return;
+    p = document.createElement("small");
+    p.className = "gw";
+    p.textContent = w.dataset.why;
+    box.appendChild(p);
+    // the pieces of «sul» lead to when «su» is used
+    if (w.dataset.prep && Prep.byId(w.dataset.prep)) {
+      var go = document.createElement("button");
+      go.className = "gw-go";
+      go.textContent = "Para qué se usa «" + w.dataset.prep + "» →";
+      go.onclick = function () { box.classList.remove("on"); view.ep = w.dataset.prep; showScreen("prep"); };
+      box.appendChild(document.createElement("br")); box.appendChild(go);
+      box.classList.add("has-ref");
+    }
+    clearTimeout(showGloss.t);
+    showGloss.t = setTimeout(function () { box.classList.remove("on"); }, 8000);
+  }
+
   function showGloss(txt) {
     var box = $("#glossbox");
     if (!box) {
@@ -2088,34 +2304,29 @@
   function renderPercorso() {
     var total = 0, got = 0;
     course.weeks.forEach(function (w) { total += 3; got += weekStars(w); });
-    var html = "<h1>" + UI.path + "</h1>" +
+    var html = '<button class="btn ghost" id="toggi">← A mi semana</button><h1>' + UI.path + "</h1>" +
       '<p class="lead">' + UI.pathLead + "</p>" +
       '<div class="card pathsum"><b>' + got + ' / ' + total + ' ★</b>' +
       '<span class="goalbar"><i style="width:' + Math.round(got / total * 100) + '%"></i></span></div>';
 
     course.seasons.forEach(function (s) {
-      html += '<div class="season"><div class="banner s' + s.n + '"><span class="lvl">' + esc(s.level) + "</span>" +
-        "<h2>" + esc(s.name) + "</h2><p>" + esc(s.blurb) + '</p></div><div class="path">';
-      course.weeks.filter(function (w) { return w.season === s.n; }).forEach(function (w, k) {
+      var nodes = course.weeks.filter(function (w) { return w.season === s.n; }).map(function (w) {
         // Una semana ya jugada sigue abierta aunque, si el programa se
         // reordena, quede después de la desbloqueada.
         var open = w.week <= state.unlocked || !!state.weekStats[w.week] || lessonRead(w.week);
-        var stars = weekStars(w);
-        var current = w.week === Math.min(state.unlocked, 52) && stars < 3;
-        var x = Math.round(Math.sin(k * 0.9) * 32);
-        html += '<div class="node' + (w.boss ? " boss" : "") + (open ? "" : " locked") +
-            (current ? " current" : "") + (stars === 3 ? " full" : "") + '" style="--x:' + x + '%">' +
-          (current ? '<span class="bubble">' + (weekStat(w.week).attempts || lessonRead(w.week) ? "SEGUÍ" : "EMPEZÁ") + "</span>" : "") +
-          '<button class="dot" data-week="' + w.week + '"' + (open ? "" : " disabled") +
-            ' aria-label="' + esc((w.boss ? UI.Boss + " · " : "") + UI.week + " " + w.week + ": " + w.title + " · " + stars + " de 3 estrellas" + (open ? "" : " · cerrada") + (current ? " · la actual" : "")) + '">' +
-            (w.boss ? "⚔️" : open ? w.week : "🔒") + "</button>" +
+        var stars = weekStars(w), current = w.week === Math.min(state.unlocked, 52) && stars < 3, pl = open && !w.boss ? weekPlan(w) : null;
+        return {
+          key: w.boss ? "jefe" : String(w.week), st: current ? "ac" : stars === 3 ? "ya" : "",
+          cls: "sem" + (w.boss ? " boss" : "") + (open ? "" : " locked") + (current ? " current" : "") + (stars === 3 ? " full" : ""),
+          title: esc(w.title), off: !open,
           // the boss: a fourth star with 70 % in the sentences never seen
-          '<span class="nt">' + esc(w.title) + "</span>" + (w.boss && weekStat(w.week).star4 ? starsHtml(4, 4) : starsHtml(stars)) +
-          (open && !w.boss ? (function () { var pl = weekPlan(w); return '<span class="nm">' +
-            pl.filter(function (x) { return x.done; }).length + "/" + pl.length + " misiones</span>"; })() : "") +
-          "</div>";
+          sub: open ? (w.boss && weekStat(w.week).star4 ? starsHtml(4, 4) : starsHtml(stars)) + (pl ? ' <span class="nm">' + pl.filter(function (x) { return x.done; }).length + " de " + pl.length + "</span>" : "") : "Semana " + w.week,
+          attr: 'data-week="' + w.week + '"', btn: current ? (weekStat(w.week).attempts || lessonRead(w.week) ? "Seguir" : "Empezar") : "",
+          label: (w.boss ? UI.Boss + " · " : "") + UI.week + " " + w.week + ": " + w.title + " · " + stars + " de 3 estrellas" + (open ? "" : " · cerrada") + (current ? " · la actual" : "")
+        };
       });
-      html += "</div></div>";
+      html += '<div class="season"><div class="banner s' + s.n + '"><span class="lvl">' + esc(s.level) + "</span>" +
+        "<h2>" + esc(s.name) + "</h2><p>" + esc(s.blurb) + "</p></div>" + Camino.sendero(nodes, { w: trailWidth() - 32, night: night(), tight: true }) + "</div>";
     });
     return html;
   }
@@ -2900,7 +3111,7 @@
     if (window.Duelli) Duelli.DUELLI.filter(function (d) { return d.week === w.week; }).forEach(function (d) {
       var best = (state.duelli || {})[d.id];
       m({ kind: "duello", arg: d.id, done: !!best && best.pct >= 80, ico: "⚔️", title: "Duelo: " + d.title, opt: true,
-          sub: best ? "Tu mejor: " + best.pct + " %" + (best.pct >= 80 ? "" : " · Te falta: 80 %") : "Opcional · " + d.sub + ": las dos formas mezcladas y «¿qué te lo dijo?»" });
+          sub: best ? "Tu mejor: " + best.pct + " %" + (best.pct >= 80 ? "" : " · Te falta: 80 %") : "Opcional · " + d.sub });
     });
     if (window.Estacion) Estacion.missions(w, state, course).forEach(m);   // repaso de las tres semanas anteriores, opcional (estacion.js)
     if (window.Escritos) Escritos.missions(w, state).forEach(m);   // escritura guiada (escritos.js), opcionales
@@ -2972,6 +3183,13 @@
     else if (kind === "ep") { view.ep = arg; view.epFrom = "briefing"; view.screen = "lettura"; render(); window.scrollTo(0, 0); }
     else if (kind === "suoni") startRound("suoni", w.week);
     else if (kind === "duello") startRound("duello", arg);
+    else if (kind === "puntata" || kind === "debate" || kind === "reale") { view.ep = arg; showScreen(kind); }
+    else if (kind === "repleer") startRepLeer(arg);
+    else if (kind === "sentido") startRound("sentido");
+    else if (kind === "verbos") startRound("verbos", arg);
+    else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
+    else if (kind === "crase") showScreen("crase");
+    else if (kind === "eligiendo") { view.ep = arg; showScreen("eligiendo"); }
     else if (window.Estacion && Estacion.handles(kind)) startRound("estacion", arg);
     else if (kind === "dictogloss") { dg = null; view.screen = "dictogloss"; render(); window.scrollTo(0, 0); }
     else if (kind === "parla") { view.screen = "parla"; render(); window.scrollTo(0, 0); }
@@ -2995,7 +3213,7 @@
   function missions(w, st, nChal) {
     var plan = weekPlan(w), doneN = plan.filter(function (x) { return x.done; }).length;
     var left = pendingToAdvance(w);
-    var html = '<div class="card"><h2>Misiones ' + starsHtml(weekStars(w)) +
+    var html = '<div class="card mis"><h2>Misiones ' + starsHtml(weekStars(w)) +
       ' <small class="muted">' + doneN + " / " + plan.length + "</small></h2>" +
       (w.boss ? (w.week < NW() ? '<p class="muted">⚔️ El ' + UI.boss + " abre la semana " + (w.week + 1) + ". Los repasos por tema y tus puntos débiles son opcionales: sirven para llegar preparado.</p>" : "")
         : w.week < NW() && state.unlocked <= w.week
@@ -3003,13 +3221,7 @@
           (w.week >= DOMINA_GATE ? " (Dominala incluida)." : " (todas menos Dominala).") + " ☆ = a medias: falta el criterio de la tarjeta.</p>"
         : '<p class="muted">🔓 Semana ' + (w.week + 1) + " abierta.</p>") +
       "<div class=\"missions\">";
-    plan.forEach(function (x, k) {
-      html += '<button class="mission' + (x.done ? " done" : x.half ? " half" : "") + (x.cls ? " " + x.cls : "") +
-        '" data-m="' + x.kind + '"' + (x.arg ? ' data-arg="' + esc(x.arg) + '"' : "") + ">" +
-        '<span class="mi">' + (x.done ? "★" : x.half ? '<span class="halfstar" title="a medias">☆</span>' : x.ico) + "</span><span><b>" + (k + 1) + ". " + x.title +
-          (x.half ? ' <em class="muted">· a medias</em>' : "") + "</b><small>" + x.sub + "</small></span>" +
-        '<span class="go">›</span></button>';
-    });
+    plan.forEach(function (x, k) { html += missionHtml(x, k); });
     html += "</div>";
     html += '<div class="row" style="margin-top:12px">' +
       (w.lesson ? '<button class="tab" id="teo">📄 Ver la teoría entera</button>' : "") +
@@ -3042,7 +3254,7 @@
      mission brings, inside the week of the percorso (3.3: the percorso
      organises the app, and what sat in another tab went unseen).  Optional:
      it does not count to open the week.  The same buttons as in the tabs. */
-  function weekExtrasHtml(w) {
+  function weekExtrasHtml(w, today) {
     if (!w || w.week > (state.unlocked || 1)) return "";
     var U = state.unlocked || 1, groups = [];
     var btn = function (attr, emoji, name, desc) {
@@ -3055,9 +3267,10 @@
     if (Banca.loaded() && U >= Banca.ERR_WEEK) errs.push(btn('data-bank="b-err"', "🔍", esc(UI.err), "Encontrá y corregí el error típico de un hispanohablante."));
     if (errs.length) groups.push(["Tus errores", errs]);
     var words = [];
-    if (Banca.loaded() && U >= 2) words.push(btn('data-bank="b-voc"', "📚", UI.words, "Vocabulario de tu nivel: primero reconocer, después escribir."));
-    if (matureWords().length >= 30) words.push(btn('id="lampoparole"', "🧠", UI.wordOrNot, "Reconocer en un segundo · récord: " + ((state.best || {}).lampoParole || 0)));
-    if (Frasi.ALL.filter(function (x) { return state.cards[x.id]; }).length >= 12)
+    // (today's page has these three under «Más»)
+    if (!today && Banca.loaded() && U >= 2) words.push(btn('data-bank="b-voc"', "📚", UI.words, "Vocabulario de tu nivel: primero reconocer, después escribir."));
+    if (!today && matureWords().length >= 30) words.push(btn('id="lampoparole"', "🧠", UI.wordOrNot, "Reconocer en un segundo · récord: " + ((state.best || {}).lampoParole || 0)));
+    if (!today && Frasi.ALL.filter(function (x) { return state.cards[x.id]; }).length >= 12)
       words.push(btn('id="lampo"', "⚡", UI.lampo + " 60″", "Frases a toda velocidad · récord: " + ((state.best || {}).lampo || 0)));
     if (words.length) groups.push(["Palabras y frases", words]);
     var write = [];
@@ -3079,12 +3292,11 @@
     if (window.TresLenguas) groups.push(["Las tres lenguas", [btn('data-tres="menu"', "🔀", "Tres lenguas", "Las tres lenguas que manejás: dónde se parecen y dónde te traicionan.")]]);
     if (!groups.length) return "";
     return '<div class="card wextras"><h2>🧰 Para practicar más</h2>' +
-      '<p class="muted small">Opcional: no hace falta para abrir la semana siguiente. Todo junto, de todas las semanas, está en ' + esc(UI.me) + " → Todo el material.</p>" +
+      '<p class="muted small">Opcional: no hace falta para abrir la semana siguiente. Todo junto, de todas las semanas, está en la pestaña ' + esc(TABS[1][2]) + ".</p>" +
       groups.map(function (g) { return "<h3>" + g[0] + '</h3><div class="labs">' + g[1].join("") + "</div>"; }).join("") + "</div>";
   }
 
-  function renderBriefing(w) {
-    var st = weekStat(w.week);
+  function refsOf(w) {
     // Reference reading, when the course brings any (build_course.py:
     // week.refs, { manual: [chapters] } or a list of strings).
     var refs = [], R = w.refs || {};
@@ -3098,30 +3310,13 @@
       var objs = Array.isArray(v) && v.some(function (x) { return x && typeof x === "object"; });
       refs.push(name + (Array.isArray(v) ? (objs ? ": " : ", cap. ") + v.map(one).filter(Boolean).join(", ") : " · " + esc(v)));
     });
+    return refs;
+  }
 
-    var nChal = (w.challenges || []).length;
-
-    return '<button class="btn ghost" id="back">← ' + UI.pathAl + "</button>" +
-      plate(UI.week + " " + weekNum(w.week) + " · " + esc(w.level), esc(w.title), true) +
-      '<p class="lead">' + esc(w.focus) + '</p>' +
-      // «Ya puedo…»: the week's goals as actions (puedo.js); before, one line
-      (window.Puedo && Puedo.list(w).length ? Puedo.introHtml(w, state) :
-      w.fare ? '<p class="fare">🎯 Al final de la semana: <b>' + esc(w.fare) + '</b>' +
-        (w.tema ? ' <span class="muted">· ' + esc(w.tema) + '</span>' : '') + '</p>' : '') +
-      vocabCard(w) +
-      missions(w, st, nChal) +
-      // the missions done: «¿Ya podés…?», and «sí» is tested (puedo.js)
-      (window.Puedo ? Puedo.cardHtml(w, state, !pendingToAdvance(w).length) : "") +
-      weekExtrasHtml(w) +
-      '<div class="card"><h2>Lo que se juega esta semana</h2>' +
-        '<ul class="keys">' +
-          w.keys.map(function (k) { return "<li>" + esc(k) + "</li>"; }).join("") +
-        '</ul>' +
-        (window.Esencial ? Esencial.offerHtml(state, w) : "") +   // the week in ten lines (esencial.js)
-        (refs.length ? '<h3>Lectura de apoyo</h3><p class="refs">' + refs.join(" · ") + "</p>" : "") +
-      '</div>' +
-      // the week of a station: the summaries of the three weeks it reviews
-      (window.Esencial && window.Estacion ? esencialStation(w) : "");
+  // The page of a week that is not today's: the same path, and the way back.
+  function renderBriefing(w) {
+    if (isCurrent(w) && !courseEnd()) return renderOggi();
+    return caminoHtml(w, { top: '<button class="btn ghost" id="back">← ' + UI.pathAl + "</button>" });
   }
 
   // the summaries of the weeks a station reviews (esencial.js): no empty card
@@ -3254,6 +3449,10 @@
     }
     else if (kind === "micro") items = Drills.buildReview(course, state, 5, drillOpts());
     else if (kind === "duello") items = window.Duelli ? Duelli.session(arg, state.cards) : [];
+    else if (kind === "sentido") items = Sentido.sesion(state.unlocked || 1, state.cards);
+    else if (kind === "prep") items = Prep.items(arg, state.unlocked || 1);
+    else if (kind === "verbos") items = arg ? Verbos.items(arg, state.unlocked || 1) : Verbos.semana(state.unlocked || 1, state.cards);
+    else if (kind === "fusion") items = Prep.fusion(state.unlocked || 1);
     // every three weeks: those three weeks interleaved, writing first (estacion.js)
     else if (kind === "estacion") items = window.Estacion ? Estacion.build(course, arg, state, { map: itemMap }) : [];
     // «¿Ya podés…?»: the items tied to the goal (puedo.js)
@@ -3599,14 +3798,14 @@
         '<button class="btn" id="send">' + UI.check + "</button></div>";
     }
 
-    var sayBtn = it.src === "frasi" || it.src === "lettura" || it.src === "lab" || it.src === "ascolto" || it.type === "scopri" || it.src === "mio" ? "" :
+    var sayBtn = it.stemEs || it.fusion || it.src === "frasi" || it.src === "lettura" || it.src === "lab" || it.src === "ascolto" || it.type === "scopri" || it.src === "mio" ? "" :
       ' <button class="tab" id="say" title="escuchar">🔊</button>';
 
     return hud() + fatigue +
       '<div class="card">' +
         prompt.replace("</div>", sayBtn + "</div>") +
         lead +
-        (stem ? '<div class="stem"' + (it.type === "translate" || it.src === "vocab" ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
+        (stem ? '<div class="stem"' + (it.type === "translate" || it.src === "vocab" || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
         body +
         // read aloud when it changes: the verdict and the correction
         '<div id="fb" aria-live="polite"></div>' +
@@ -3701,6 +3900,7 @@
      trap in it (drills.recognitionOf keeps apart the other answers). */
   function choiceInLanguage(it, given) {
     if (it.choiceDiag || it.src === "coniugatore") return true;
+    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos") return false;   // the note says which use or which meaning it was
     if (it.recog) {
       if (it.dir === "it-es") return false;
       var other = (it.otherAnswers || []).map(Engine.normalise);
@@ -4686,7 +4886,8 @@
 
     var spoken = it.frase ? it.frase.it : it.src === "lettura" ? "" : it.dir === "it-es" || it.type === "scopri" ? it.stem
       : filledStem(it) || it.answer;
-    if (SAY_TYPES[it.type] || it.dettato) spoken = it.say;
+    if (SAY_TYPES[it.type] || it.dettato || it.stemEs) spoken = it.say;
+    if (it.fusion) spoken = "";
     // False friends and structured input: read the prompt of the language aloud.
     if (it.lab === "falsi" || it.lab === "capire") spoken = it.stem;
     // A Spanish answer (¿Qué significa «saudade»? → nostalgia) is not
@@ -4920,7 +5121,7 @@
                     scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
-                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", estacion: "Estación", puedo: "¿Ya podés…?",
+                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
                     diag: "Mini diagnóstico" };
   function pendingTitle(p) {
     if (p.type === "lezione") return "Lección · semana " + p.week + " · " + (p.i + 1) + "/" + p.steps.length;
@@ -5104,6 +5305,11 @@
       var duelExtra = "⚔️ Forma elegida bien: " + dpct + " %" + (dC.length ? " · pista encontrada: " + Math.round(okD(dC) / dC.length * 100) + " %" : "");
     }
 
+    // the card of a preposition and the pairs with another meaning: the best round is kept
+    if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos") {
+      var box = state[round.kind] = state[round.kind] || {}, bk = round.arg || "s" + view.week, was = box[bk];
+      box[bk] = { pct: Math.max(pct, was ? was.pct : 0), last: pct, at: Date.now() };
+    }
     if (round.kind === "trabajo" && window.Trabajo) Trabajo.roundDone(state, round.arg, pct);
     // the station: its balance by week and by duel, kept (estacion.js)
     if (round.kind === "estacion" && window.Estacion) pct = Estacion.roundDone(state, round.arg, round.log, course).pct;
@@ -5583,27 +5789,6 @@
 
   /* ------------------------------------------------------------------- eu */
 
-  /* «Todo el material» (3.4): Allena and Leggi left the bar (their things
-     live in each week of the percorso), but the whole library stays one
-     tap away: every reading and listening, the Library, your stories, the
-     reading speed, all the practice, and «Consultar». */
-  function allMaterialCard() {
-    var all = UI.allTabs || [["frasi", "🚣", UI.train], ["leggi", "📖", UI.read]];
-    var desc = { frasi: "la práctica de todas las semanas: frases, Laboratorio, duelos, Banco, escritura guiada, " +
-                   (window.Trabajo && Trabajo.scenes().length ? "las escenas de trabajo, " : "") + "Tres lenguas",
-                 leggi: "todas las lecturas y escuchas, la Biblioteca, tus cuentos y tu velocidad de lectura" };
-    // optional: a package can say what its tabs hold (German, under construction)
-    var own = UI["allDesc"] || {};
-    Object.keys(own).forEach(function (k) { desc[k] = own[k]; });
-    return '<div class="card allmat"><h2>📦 Todo el material</h2>' +
-      '<p class="muted small">Lo de cada semana está en la página de esa semana. Acá, todo junto:</p>' +
-      '<div class="labs">' + all.map(function (t) {
-        return '<button class="lab" data-goto="' + t[0] + '"><span class="e">' + t[1] + "</span><b>" + esc(t[2]) + '</b><span class="muted">' + desc[t[0]] + "</span></button>";
-      }).join("") +
-      (window.Capas ? '<button class="lab" data-goto="consultar"><span class="e">🔎</span><b>Consultar</b><span class="muted">diccionario, «Mi gramática» y cómo se usa una palabra</span></button>' : "") +
-      "</div></div>";
-  }
-
   function renderIo() {
     var lv = Engine.levelFor(state.xp);
     var phrasesKnown = Object.keys(state.cards).filter(function (k) {
@@ -5620,7 +5805,7 @@
         (nextRank ? " · próximo rango: <b>" + esc(nextRank[1]) + "</b> en el nivel " +
           nextRank[0] : "") + "</div></div>") +
       (window.Progreso ? Progreso.summaryCard() : "") +
-      allMaterialCard() + (window.Libro ? Libro.card() : "") +
+      (window.Libro ? Libro.card() : "") +
       switchCard() +
 
       '<div class="card"><h2>Ajustes</h2>' +
@@ -6266,9 +6451,11 @@
     if (!nav) return;
     var inGame = ["gioco", "lampo", "lezione", "inicio"].indexOf(view.screen) >= 0;
     nav.hidden = inGame;
+    // three places: the path (its week and the whole course), the library and the profile
+    var LIB = { frasi: 1, leggi: 1, biblio: 1 }, at = LIB[view.tab] ? "biblio" : view.tab === "io" ? "io" : "oggi", ICO = { oggi: "camino", biblio: "biblio", io: "yo" };
     nav.innerHTML = TABS.map(function (t) {
-      return '<button class="' + (view.tab === t[0] ? "on" : "") + '" data-tab="' + t[0] + '"' + (view.tab === t[0] ? ' aria-current="page"' : "") + ">" +
-        '<span>' + t[1] + "</span>" + t[2] + "</button>";
+      return '<button class="' + (at === t[0] ? "on" : "") + '" data-tab="' + t[0] + '"' + (at === t[0] ? ' aria-current="page"' : "") + ">" +
+        "<span>" + (Iconos.svg(ICO[t[0]], 26) || t[1]) + "</span>" + t[2] + "</button>";
     }).join("");
     nav.querySelectorAll("[data-tab]").forEach(function (b) {
       b.onclick = function () { go(b.dataset.tab); };
@@ -6282,6 +6469,11 @@
     else if (s === "frasi") html = renderFrasi();
     else if (s === "percorso") html = renderPercorso();
     else if (s === "io") html = renderIo();
+    else if (s === "prep") html = Prep.render(view.ep);                      // una ficha por preposición (preposiciones.js)
+    else if (s === "verbos") html = Verbos.render(view.ep);                  // una ficha por verbo (verbos.js)
+    else if (s === "crase") html = Crase.render();                           // a + a = à (crase.js)
+    else if (s === "eligiendo") html = Eligiendo.render(Letture.byId(view.ep), state.unlocked || 1);   // leer eligiendo (eligiendo.js)
+    else if (s === "biblio" && window.Buscador) html = Buscador.render();   // la biblioteca: todo, con buscador (buscador.js)
     else if (s === "briefing") html = renderBriefing(course.weeks[view.week - 1]);
     else if (s === "teoria") html = renderTeoria(course.weeks[view.week - 1]);
     else if (s === "sfide") html = renderSfide(course.weeks[view.week - 1]);
@@ -6342,8 +6534,14 @@
     document.body.classList.toggle("ingame", s === "gioco" || s === "lampo" || s === "lezione");
     var pl = document.querySelector(".progressline i[data-to]");
     if (pl) requestAnimationFrame(function () { requestAnimationFrame(function () { pl.style.width = pl.dataset.to + "%"; }); });
+    // what the look of each screen hangs from (css/v4.css)
+    document.body.setAttribute("data-screen", s === "briefing" ? "oggi" : s);
+    fondo();
+    trailW = trailWidth();
     renderNav();
     wire();
+    Iconos.pinta(app());
+    wireColores();
     if (s === "ubicacion" && window.Ubicacion) Ubicacion.wire(app());
     growBoxes();
     // a round just ended, or a calm screen: the moment to sync (nubeTick)
@@ -6394,7 +6592,9 @@
     }
     backWarned = 0;
     if (view.screen === "gioco") toast("Ronda interrumpida. Lo que respondiste ya quedó guardado.");
-    go(view.tab || "oggi");
+    // a mission of the path: back to the page of its week, not to the whole course
+    if (view.tab === "percorso" && view.screen !== "briefing" && view.screen !== "percorso") { view.screen = "briefing"; render(); window.scrollTo(0, 0); return; }
+    go(view.tab === "percorso" ? "oggi" : view.tab || "oggi");
   });
 
   /* Another tab (or the installed app next to the browser) saved: take its
@@ -6464,7 +6664,7 @@
 
     on("#back", function () { go("percorso"); });
     on("#toggi", function () { go("oggi"); });
-    on("#toio", function () { go("io"); });
+    on("#tobib", function () { go("biblio"); });
     on("#ubicgo", function () { startUbicacion(); });
     on("#ubicno", function () { state.ubicacion = { at: Date.now(), no: true }; persist(); render(); });
     if (window.TresLenguas) TresLenguas.wire(app(), {
@@ -6543,12 +6743,11 @@
       };
     });
     on("#heronext", function () {
-      var w = course.weeks[Math.min(state.unlocked, 52) - 1];
-      var nm = nextMission(w);
-      if (!nm) return;
-      // the tab changes only when the mission starts: closing the sheet stays in Oggi
-      missionTap(nm.kind, nm.arg, false, w.week, function () { view.tab = "percorso"; });
+      var nm = nextStep(course.weeks[view.week - 1]);
+      if (nm) missionTap(nm.kind, nm.arg, false, view.week, function () { view.tab = "percorso"; });
     });
+    document.querySelectorAll("[data-paso]").forEach(function (b) { b.onclick = function () { openPaso(b.dataset.paso); }; });
+    app().querySelectorAll("[data-tab]").forEach(function (b) { b.onclick = function () { go(b.dataset.tab); }; });
     on("#herorev", function () { startRound("review"); });
     document.querySelectorAll("#repleer").forEach(function (b) { b.onclick = function () { startRepLeer(b.dataset.rep); }; });
     wireRepLeer();
@@ -6572,8 +6771,8 @@
     on("#topercorso", function () { go("percorso"); });
     on("#backweek", function () {
       view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0);
-      // the page of a week is long: land on the mission that follows
-      var nextM = app().querySelector("button.mission:not(.done)");
+      // land on the step that follows
+      var nextM = app().querySelector(".paso.ac");
       if (nextM && nextM.scrollIntoView) nextM.scrollIntoView({ block: "center" });
     });
     on("#lesnext", lesNext);
@@ -6595,6 +6794,12 @@
     if (window.Inicio) Inicio.wire(view.screen);
     if (window.Progreso) Progreso.wire(view.screen);
     if (window.Capas) Capas.wire(view.screen);
+    if (window.Buscador) Buscador.wire(view.screen);
+    Prep.wire(view.screen, view.ep);
+    Verbos.wire(view.screen, view.ep);
+    Crase.wire(view.screen);
+    if (view.screen === "eligiendo") Eligiendo.wire(view.screen, Letture.byId(view.ep), state.unlocked || 1);
+    document.querySelectorAll("[data-eligiendo]").forEach(function (b) { b.onclick = function () { view.ep = b.dataset.eligiendo; showScreen("eligiendo"); }; });
     if (window.Fuera) Fuera.wire(view.screen);
     if (window.Trabajo) Trabajo.wire(view.screen);
     if (window.Esencial) Esencial.wire(view.screen);
@@ -6619,7 +6824,7 @@
       if (round.from === "briefing") { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
       else if (round.from === "hoy") go("oggi");
       else if (round.kind === "lettura") go("leggi");
-      else if (["ponte", "falsi", "capire", "scene", "b-voc", "b-forme", "b-tr", "b-gap", "b-err", "b-ident", "b-freq", "clinica", "suoni", "duello", "variaciones"].indexOf(round.kind) >= 0) go("frasi");
+      else if (["ponte", "falsi", "capire", "scene", "b-voc", "b-forme", "b-tr", "b-gap", "b-err", "b-ident", "b-freq", "clinica", "suoni", "duello", "sentido", "prep", "fusion", "verbos", "variaciones"].indexOf(round.kind) >= 0) go("frasi");
       else if (round.kind === "pausa" || round.kind === "review" || round.kind === "giorno" || round.kind === "ritorno" || round.kind === "micro" || round.kind === "dos") go("oggi");
       else if (round.kind === "sfida") { view.screen = "sfide"; render(); }
       else if (round.kind === "esame") { view.screen = "esame"; render(); }
@@ -6650,6 +6855,7 @@
       readClock = null;
       if (view.epFrom === "briefing") { view.epFrom = null; view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
       else if (view.epFrom === "hoy") { view.epFrom = null; go("oggi"); }
+      else if (view.epFrom === "biblio") { view.epFrom = null; go("biblio"); }
       else go("leggi");
     });
     on("#lquiz", function () {
@@ -6677,6 +6883,7 @@
     document.querySelectorAll("[data-gl]").forEach(function (b) {
       b.onclick = function () {
         lookUp(glossIndex[+b.dataset.gl], Letture.bare(b.textContent), +b.dataset.gl);
+        glossWhy(b);
         speak(Letture.bare(b.textContent), false);
       };
     });
@@ -9112,6 +9319,35 @@
     start: function (id) { startRound("trampas", id); }
   });
   // Las capas (capas.js): «Consultar» y las misiones de la Biblioteca y de Tres vueltas.
+  // the cards of the prepositions, and reading while choosing (4.0)
+  var backTo = function () { return view.tab === "percorso" ? "a la semana" : view.tab === "oggi" ? UI.today : TABS[1][2]; };
+  var leave = function () { if (view.tab === "percorso") { view.screen = "briefing"; render(); window.scrollTo(0, 0); } else go(view.tab === "oggi" ? "oggi" : "biblio"); };
+  Prep.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
+    open: function (p) { view.ep = p; showScreen("prep"); }, round: function (k, arg) { startRound(k, arg); }, speak: function (t) { speak(t, true); }, crase: function () { showScreen("crase"); } });
+  Verbos.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, state: function () { return state; }, back: backTo, leave: leave,
+    open: function (v) { view.ep = v; showScreen("verbos"); }, round: function (k, arg) { startRound(k, arg); } });
+  Crase.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
+    first: function () { return !state.crase; }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    done: function (n, of) { var was = state.crase; state.crase = { pct: Math.max(Math.round(n / of * 100), was ? was.pct : 0), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
+  Eligiendo.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
+    fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    done: function (ep, n, of) { state.eligiendo = state.eligiendo || {}; state.eligiendo[ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
+  // the library (buscador.js): what it opens is what the week opens
+  if (window.Buscador) Buscador.attach({
+    state: function () { return state; }, course: function () { return course; }, ui: function () { return UI; }, tts: function () { return LG.tts; },
+    render: render, word: function (w) { Capas.open(w); }, verbo: function (v) { view.ep = v; showScreen("verbos"); },
+    go: function (kind, arg, week) {
+      var w = course.weeks[week - 1];
+      view.week = week;
+      if (kind === "bloque") {                       // the session of the lesson that has this rule
+        var ss = sessionsOf(w), k = 0;
+        ss.forEach(function (x, n) { if (x.blocks.indexOf(+arg) >= 0) k = n; });
+        return startLezione(k);
+      }
+      if (kind === "ep") { view.ep = arg; view.epFrom = "biblio"; return showScreen("lettura"); }
+      goMission(kind, arg);
+    }
+  });
   if (window.Capas) Capas.attach({
     state: function () { return state; }, persist: persist, speak: speak, glossary: function () { return glossario; },
     show: function (sc) { view.screen = sc; render(); window.scrollTo(0, 0); },

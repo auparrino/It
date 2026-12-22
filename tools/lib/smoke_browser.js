@@ -40,7 +40,7 @@ function chromiumPath() {
 
 // What each language calls things (the first tab, the profile), to check that
 // the right package is on screen.
-const NAMES = { it: { today: "Oggi", me: "Io", other: "pt" }, pt: { today: "Hoje", me: "Eu", other: "it" } };
+const NAMES = { it: { today: "Percorso", me: "Io", other: "pt" }, pt: { today: "Trilha", me: "Eu", other: "it" } };
 
 /* The C1 exam, from its screen: the first version, every prova answered
    with the data (escucha con el monólogo y su tabla, lectura con la
@@ -228,10 +228,10 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     const onbTabs = await page.$$eval(".onb-tabs li", els => els.length);
     if (onbTabs !== 3) errors.push(code + ": «Cómo funciona» no nombra las tres pestañas (" + onbTabs + ")");
     await page.click("#obgo");
-    // Until the first lesson, a single card.
-    await page.waitForSelector("#hoyfirst", { timeout: 5000 });
-    const firstCards = await page.$$eval("#app .card", els => els.length);
-    if (firstCards !== 1) errors.push(code + ": el primer día Oggi tiene " + firstCards + " tarjetas, no una");
+    // Until the first lesson, a single thing to do.
+    await page.waitForSelector("#heronext", { timeout: 5000 });
+    const firstCards = await page.$$eval("#app .cam-main .btn", els => els.length);
+    if (firstCards !== 1) errors.push(code + ": el primer día Oggi tiene " + firstCards + " botones para empezar, no uno");
     const r0 = await page.evaluate(() => { const s = window.__test.state(); return [s.ritmo && s.ritmo.min, s.onboard && !!s.onboard.at, s.ideal && s.ideal.why]; });
     if (r0[0] !== 15 || !r0[1] || !r0[2]) errors.push(code + ": el primer arranque no guardó la meta: " + JSON.stringify(r0));
     note(code + " · primer arranque: meta " + r0[0] + " min, para qué «" + r0[2] + "»");
@@ -379,7 +379,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     note(code + " · últimos errores: " + elog.slice(0, 2).join(" / "));
 
     // Allena / Treino → Suoni / Sons
-    await page.click("[data-tab='io']"); await page.waitForTimeout(250); await page.click("[data-goto='frasi']");  // out of the bar since 3.4
+    await page.click("[data-tab='biblio']"); await page.waitForTimeout(250); await page.click("[data-goto='frasi']");  // out of the bar since 3.4
     await page.waitForSelector(".capa-week");
     await snap(page, P("entrenar-claro"), true);
     if (await page.$("[data-lab='suoni']")) {
@@ -394,7 +394,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     } else errors.push(code + ": no hay Suoni/Sons en entrenar");
 
     // Leggi / Ler → the first open reading, with karaoke
-    await page.click("[data-tab='io']"); await page.waitForTimeout(250); await page.click("[data-goto='leggi']");  // out of the bar since 3.4
+    await page.click("[data-tab='biblio']"); await page.waitForTimeout(250); await page.click("[data-goto='leggi']");  // out of the bar since 3.4
     await page.waitForSelector(".eps");
     await snap(page, P("leer-claro"));
     const ep = await page.$("[data-ep]:not([disabled])");
@@ -408,10 +408,10 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     } else errors.push(code + ": ninguna lectura abierta");
 
     // the path → week 1, its lesson
-    await page.click("[data-tab='percorso']");
-    await page.waitForSelector(".path");
+    await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]");
+    await page.waitForSelector(".sendero");
     await snap(page, P("camino-claro"));
-    await page.click("[data-week='1']");
+    await page.click("[data-week='1']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForSelector(".missions");
     await snap(page, P("semana1-claro"), true);
     note(code + " · misiones de la semana 1: " + (await page.$$eval(".mission b", els => els.map(e => e.textContent))).join(" | "));
@@ -430,7 +430,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     await page.evaluate(() => { const s = window.__test.state(); s.strat = Object.assign(s.strat || {}, { off: true }); });
     // the dictogloss of week 2
     await page.evaluate(() => { const s = window.__test.state(); s.unlocked = 2; });
-    await page.click("[data-tab='percorso']"); await page.click("[data-week='2']");
+    await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]"); await page.click("[data-week='2']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     if (await page.$("[data-m='dictogloss']")) { await page.click("[data-m='dictogloss']"); await page.waitForSelector("#dgplay"); note(code + " · dictogloss ok"); }
 
     // Io / Eu, with the button to the other language
@@ -470,9 +470,9 @@ async function smokeEsame(page, code, P, snap, note, errors) {
 
     // the C1 exam of week 52
     await page.evaluate(() => { const s = window.__test.state(); s.unlocked = 52; });
-    await page.click("[data-tab='percorso']");
+    await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]");
     await page.waitForTimeout(500);
-    await page.click("[data-week='52']");
+    await page.click("[data-week='52']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForSelector("[data-m='play']", { state: "attached" });
     for (let k = 0; k < 4 && !(await page.$("[data-prova='ascolto']")); k++) { await page.click("[data-m='play']"); await page.waitForTimeout(600); }
     if (await page.$("[data-prova='lettura']")) {
@@ -487,7 +487,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     await page.waitForSelector("#weektop", { timeout: 5000 });
     if (await page.$("#hoyplan")) errors.push(code + ": durante el curso Oggi todavía muestra el plan «Hoy»");
     const wt = (await page.textContent("#weektop")).replace(/\s+/g, " ").trim();
-    if (!/semana 5/.test(wt) || !/Siguiente:/.test(wt)) errors.push(code + ": la tarjeta de arriba no es la semana 5 con su próxima misión: " + wt);
+    if (!/Semana 5 de/.test(wt) || !(await page.$(".paso.ac #heronext"))) errors.push(code + ": arriba no está la semana 5 con el paso que sigue: " + wt);
     note(code + " · Oggi arriba: " + wt.slice(0, 110));
     await snap(page, P("oggi-semana"));
     if (await page.$eval("#masoggi", d => d.open)) errors.push(code + ": «Más» abierto de entrada");
@@ -505,8 +505,8 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     else if (await page.$("#lback")) { await page.click("#lback"); await page.waitForTimeout(300); }
     // «Para practicar más» inside the week (3.3): what lived only in Allena
     // and Leggi, and a round started there comes back to the week
-    await page.click("[data-tab='percorso']");
-    await page.click("[data-week='5']");
+    await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]");
+    await page.click("[data-week='5']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForSelector(".missions");
     const extras = await page.$$eval(".wextras .lab", els => els.map(e => (e.querySelector("b") || e).textContent.trim()));
     if (!extras.length) errors.push(code + ": la semana 5 no tiene «Para practicar más»");
@@ -585,16 +585,16 @@ async function smokeEsame(page, code, P, snap, note, errors) {
     const before = await page.evaluate(() => { const s = window.__test.state(); return [s.xp, s.unlocked]; });
     await page.waitForSelector("#switchlang");
     await page.click("#switchlang");
-    await page.waitForSelector("#obnext, #weektop, #hoyfirst", { timeout: 20000 });
+    await page.waitForSelector("#obnext, #weektop", { timeout: 20000 });
     const other = NAMES[N.other];
     if (!(await tabs(page)).includes(other.today)) errors.push(code + " → " + N.other + ": el cambio de idioma no cambió las pestañas: " + (await tabs(page)));
     note(code + " → " + N.other + ": " + (await tabs(page)));
     await snap(page, P("cambiado-claro"));
-    if (await page.$("#obskip")) { await page.click("#obskip"); await page.waitForSelector("#hoyfirst, #weektop"); }
+    if (await page.$("#obskip")) { await page.click("#obskip"); await page.waitForSelector("#weektop"); }
     await page.click("[data-tab='io']");
     await page.waitForSelector("#switchlang");
     await page.click("#switchlang");
-    await page.waitForSelector("#weektop, #hoyfirst", { timeout: 20000 });
+    await page.waitForSelector("#weektop", { timeout: 20000 });
     const back = await saved();
     if (!(await tabs(page)).includes(N.today) || JSON.stringify(back) !== JSON.stringify(before)) errors.push(code + ": al volver no está el progreso: " + before + " → " + back);
     note(code + " · vuelta con el progreso intacto (xp, semana: " + back + ")");
@@ -607,14 +607,14 @@ async function smokeEsame(page, code, P, snap, note, errors) {
       await dark.waitForSelector("#obnext", { timeout: 20000 });
       await snap(dark, P("inicio-oscuro"));
       await dark.click("#obskip");
-      await dark.waitForSelector("#hoyfirst");
+      await dark.waitForSelector("#heronext");
       await dark.evaluate(() => { const s = window.__test.state(); s.unlocked = 3; s.readSess = { 3: { 0: Date.now() } }; });
       await dark.click("[data-tab='io']"); await dark.click("[data-tab='oggi']");
       await dark.waitForSelector("#weektop");
       await snap(dark, P("oggi-oscuro"), true);
-      await dark.click("[data-tab='percorso']"); await dark.waitForSelector(".path");
+      await dark.click("#nav [data-tab=oggi]"); await dark.click("#app [data-tab=percorso]"); await dark.waitForSelector(".sendero");
       await snap(dark, P("camino-oscuro"));
-      await dark.click("[data-week='1']"); await dark.waitForSelector(".missions");
+      await dark.click("[data-week='1']"); await dark.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; })); await dark.waitForSelector(".missions");
       await snap(dark, P("semana1-oscuro"));
       await dark.click("[data-tab='oggi']"); await dark.waitForSelector("#weektop");
       await dark.evaluate(() => window.__test.start("pausa")); await dark.waitForSelector(".card");

@@ -1,0 +1,43 @@
+{
+ "week": 6,
+ "level": "A1",
+ "title": "Was machst du am Samstag?",
+ "genre": "Morgensendung",
+ "es": "Es viernes a la mañana en Radio Kastanie, la radio del barrio de Giesing, en Múnich. Vroni, la conductora, le pregunta a Jonas, su compañero de Hamburgo, qué hace el fin de semana.",
+ "speakers": ["Vroni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Guten Morgen! Hier ist Radio Kastanie aus Giesing. Ich bin Vroni, und das ist Jonas. Heute ist Freitag!"],
+  ["B", "Moin, Vroni! In Hamburg sagt man „Moin“."],
+  ["A", "Und in München sagt man „Servus“! Was machst du am Samstag?"],
+  ["B", "Am Samstag schlafe ich lange. Um halb elf esse ich zwei Brötchen, und dann lese ich ein Buch."],
+  ["A", "Um halb elf? Das ist spät! Ich arbeite am Samstag. Um sechs Uhr bin ich auf dem Markt."],
+  ["B", "So früh? Und was machst du am Sonntag?"],
+  ["A", "Am Sonntag fahre ich Fahrrad. Leni kommt auch. Sie fährt sehr schnell!"],
+  ["B", "Ich nehme am Sonntag den Zug nach Hamburg. Mama hat Geburtstag, und wir essen Kuchen."],
+  ["A", "Wie schön! Und wann arbeitest du?"],
+  ["B", "Am Montag um acht Uhr bin ich hier."],
+  ["A", "Und Sie, liebe Hörer? Was machen Sie am Wochenende? Tschüss und bis Montag!"]
+ ],
+ "gloss": {
+  "Moin": "hola (en el norte de Alemania, a cualquier hora)",
+  "sagt man": "se dice",
+  "Servus": "hola y chau (en Baviera y en Austria)",
+  "dann": "después",
+  "schnell": "rápido",
+  "Zug": "tren",
+  "liebe Hörer": "queridos oyentes"
+ },
+ "questions": [
+  ["¿Qué hace Jonas el sábado a las diez y media?", ["Trabaja en el mercado", "Desayuna", "Toma el tren", "Anda en bici"], "Desayuna"],
+  ["¿Por qué Vroni madruga el sábado?", ["Porque anda en bici con Leni", "Porque viaja a Hamburgo", "Porque trabaja en el mercado", "Porque tiene que leer un libro"], "Porque trabaja en el mercado"],
+  ["¿Para qué va Jonas a Hamburgo?", ["Para el cumpleaños de la mamá", "Para trabajar en otra radio", "Para comprarse una bicicleta", "Para ver a Leni"], "Para el cumpleaños de la mamá"]
+ ],
+ "info": [
+  ["Leni anda muy rápido en bici.", true],
+  ["Jonas viaja a Hamburgo en auto.", false],
+  ["El lunes Jonas está en la radio a las ocho.", true]
+ ],
+ "grammatica": {"label": "verbos que cambian la vocal, los días y las horas; el tiempo adelante y el verbo segundo", "forme": ["Am Samstag schlafe ich", "Um halb elf esse ich", "fahre", "fährt", "nehme", "lese", "am Wochenende"]},
+ "parole": [["schlafe", "schlafen"], ["esse", "essen"], ["lese", "lesen"], ["fährt", "fahren"], ["nehme", "nehmen"], ["früh", "früh"], ["spät", "spät"], ["heute", "heute"], ["Montag", "der Montag"], ["Wochenende", "das Wochenende"], ["Uhr", "die Uhr"], ["wann", "wann"]]
+}

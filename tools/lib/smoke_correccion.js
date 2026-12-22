@@ -142,8 +142,8 @@ function aiAnswer(body) {
   if (await page.$("#quit")) { await page.click("#quit"); await page.waitForTimeout(300); }
 
   // 4. Scrivi by union (week 3): the local marks and the AI's added
-  await page.click("[data-tab='percorso']"); await page.waitForTimeout(300);
-  await page.click("[data-week='3']"); await page.waitForSelector(".missions");
+  await page.click("#nav [data-tab=oggi]"); await page.waitForTimeout(400); await page.click("#app [data-tab=percorso]"); await page.waitForTimeout(300);
+  await page.click("[data-week='3']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; })); await page.waitForSelector(".missions");
   if (await page.$("[data-m='scrivi']")) {
     await page.$eval("[data-m='scrivi']", b => b.click());
     // the first mission of the week opens «💡 Estrategia de la semana» first
@@ -182,8 +182,8 @@ function aiAnswer(body) {
 
   // 6. the tramo task: the structures of the week, and Scrivi optional
   await page.evaluate(() => { const s = window.__test.state(); s.unlocked = 30; });
-  await page.click("[data-tab='percorso']"); await page.waitForTimeout(300);
-  await page.click("[data-week='30']"); await page.waitForSelector(".missions");
+  await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]"); await page.waitForTimeout(300);
+  await page.click("[data-week='30']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; })); await page.waitForSelector(".missions");
   const msc = await page.$$eval("[data-m='scrivi']", els => els.map(e => e.textContent));
   if (!msc.length || !/opcional/.test(msc[0])) fail("semana 30: el Scrivi corto no dice «opcional»: " + msc.join("|"));
   await page.$eval("[data-m='tr-scr']", b => b.click());

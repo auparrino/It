@@ -1,0 +1,54 @@
+{
+ "week": 23,
+ "level": "B1",
+ "title": "Jonas und seine drei Ziele",
+ "genre": "Neues Jahr, neue Pläne",
+ "es": "Es enero, tiempo de propósitos. Jonas tiene tres: subir a la Zugspitze (la montaña más alta de Alemania), entender el dialecto de sus vecinos y uno más, que le cuesta confesar.",
+ "speakers": ["Vroni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Ein gutes neues Jahr, liebe Hörer! Unser Thema heute: Vorsätze. Jonas, was hast du dir vorgenommen?"],
+  ["B", "Ich habe drei Ziele, Vroni! Das erste: Im Sommer werde ich auf die Zugspitze gehen. Zu Fuß!"],
+  ["A", "Du? Du nimmst doch den Aufzug, um in den ersten Stock zu kommen!"],
+  ["B", "Genau deshalb habe ich beschlossen, jeden Tag die Treppe zu nehmen. Und ab Montag werde ich früher aufstehen, um vor der Arbeit zu laufen."],
+  ["A", "Das hast du letztes Jahr auch versucht. Nach vier Tagen hast du aufgehört!"],
+  ["B", "Ja, aber jetzt habe ich einen Plan. Herr Huber wird jeden Morgen um sechs an meine Tür klopfen, damit ich nicht im Bett bleibe. Und das zweite Ziel: Ich werde an der Volkshochschule einen Kurs machen: Bairisch für Anfänger. Ich lebe seit drei Jahren hier und habe keine Lust mehr, nur zu lächeln, wenn ich nichts verstehe."],
+  ["A", "Eine gute Idee! Und das dritte?"],
+  ["B", "Das ist ein bisschen peinlich. Na gut: Ich habe vor, jeden Monat hundert Euro zu sparen, um im Herbst nach Rosario zu fliegen. Lucía hat mich eingeladen."],
+  ["A", "Nach Argentinien! Und wozu fliegst du so weit? Um Fleisch zu essen?"],
+  ["B", "Nein, um ihre Familie kennenzulernen. Und um endlich einen richtigen Mate zu trinken!"],
+  ["A", "Oh, Jonas, du wirst ja rot!"],
+  ["B", "Das ist nur die Heizung! Und du? Was planst du für die Zukunft?"],
+  ["A", "Ich habe mir nichts vorgenommen. So kann ich auch nichts vergessen. Aber eins verspreche ich Ihnen, liebe Hörer: Am ersten Februar werden wir Herrn Huber anrufen und ihn fragen, wie oft Jonas gelaufen ist!"]
+ ],
+ "gloss": {
+  "Aufzug": "ascensor",
+  "Stock": "piso",
+  "Genau deshalb": "justamente por eso",
+  "Treppe": "escalera",
+  "klopfen": "golpear (la puerta)",
+  "Bairisch": "el dialecto de Baviera",
+  "Anfänger": "principiantes",
+  "lebe": "vivo (leben: vivir)",
+  "lächeln": "sonreír",
+  "peinlich": "que da vergüenza",
+  "Fleisch": "carne",
+  "endlich": "por fin",
+  "richtigen": "verdadero, de verdad",
+  "du wirst ja rot": "¡te estás poniendo colorado!",
+  "Heizung": "calefacción",
+  "verspreche": "prometo (versprechen: prometer)"
+ },
+ "questions": [
+  ["Wozu wird Jonas ab Montag früher aufstehen?", ["Um pünktlich im Studio zu sein", "Um mit Herrn Huber zu frühstücken", "Um vor der Arbeit zu laufen", "Um mehr Deutsch zu lernen"], "Um vor der Arbeit zu laufen"],
+  ["Warum möchte Jonas einen Kurs machen?", ["Weil er seine Nachbarn oft nicht versteht", "Weil Lucía den Kurs auch macht", "Weil er Lehrer werden will", "Weil der Kurs nichts kostet"], "Weil er seine Nachbarn oft nicht versteht"],
+  ["Was hat sich Vroni vorgenommen?", ["Mehr Geld zu sparen", "Nichts", "Nach Argentinien zu fliegen", "Jonas jeden Tag anzurufen"], "Nichts"]
+ ],
+ "info": [
+  ["Letztes Jahr hat Jonas nach vier Tagen aufgehört.", true],
+  ["Lucía hat Jonas nach Rosario eingeladen.", true],
+  ["Jonas wird mit dem Zug auf die Zugspitze fahren.", false]
+ ],
+ "grammatica": {"label": "el Futur I con werden, el infinitivo con zu, um … zu y damit", "forme": ["werde ich auf die Zugspitze gehen", "um in den ersten Stock zu kommen", "habe ich beschlossen", "die Treppe zu nehmen", "werde ich früher aufstehen", "Herr Huber wird jeden Morgen", "damit ich nicht im Bett bleibe", "Ich habe vor", "zu sparen", "um im Herbst nach Rosario zu fliegen", "kennenzulernen", "du wirst", "werden wir Herrn Huber anrufen"]},
+ "parole": [["Vorsätze", "der Vorsatz"], ["vorgenommen", "sich vornehmen"], ["habe vor", "vorhaben"], ["versucht", "versuchen"], ["beschlossen", "beschließen"], ["aufgehört", "aufhören"], ["Zukunft", "die Zukunft"], ["Ziel", "das Ziel"], ["Volkshochschule", "die Volkshochschule"], ["planst", "planen"], ["wozu", "wozu"]]
+}

@@ -1,0 +1,55 @@
+{
+ "week": 12,
+ "level": "A2",
+ "title": "Mit dem Motorrad nach Italien",
+ "genre": "Reisegeschichten",
+ "es": "Herr Huber, de 79 años, cuenta su primer viaje: en 1969, él y un amigo cruzaron los Alpes en moto hasta el lago de Garda. No salió como lo habían planeado.",
+ "speakers": ["Vroni", "Herr Huber"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Grüß Gott, Herr Huber! Unser Thema heute: Reisen. Wie war Ihr erster Urlaub?"],
+  ["B", "Grüß Gott, Vroni! Das war 1969. Mein Freund Sepp und ich sind nach Italien gefahren."],
+  ["A", "Mit dem Zug?"],
+  ["B", "Nein, mit dem Motorrad! Wir hatten wenig Geld und nur einen Koffer. Um fünf Uhr sind wir aufgestanden, und dann sind wir über die Alpen gefahren."],
+  ["A", "Und war das Wetter gut?"],
+  ["B", "Nein! In den Bergen hat es geregnet, und dann war das Motorrad kaputt. Wir sind drei Stunden zu Fuß gegangen!"],
+  ["A", "Oje! Und dann? Was ist passiert?"],
+  ["B", "Dann ist ein Mann gekommen, ein Italiener. Er hat das Motorrad repariert, und am Abend sind wir am Gardasee angekommen. Die Jugendherberge war voll, also haben wir am Strand geschlafen."],
+  ["A", "Und wie war der See?"],
+  ["B", "Wunderbar! Wir sind jeden Tag geschwommen. Wir hatten nur drei Tage Zeit, aber wir sind zwei Wochen geblieben!"],
+  ["A", "Zwei Wochen? Warum?"],
+  ["B", "Ich habe am Strand eine Frau getroffen. Sie war auch aus Giesing! In Giesing habe ich sie nie gesehen. Sie heißt Rosi."],
+  ["A", "Rosi? Ihre Frau?"],
+  ["B", "Ja! 1971 war die Hochzeit. Und das Motorrad habe ich immer noch."]
+ ],
+ "gloss": {
+  "Grüß Gott": "buen día (saludo del sur de Alemania y de Austria)",
+  "Thema": "tema",
+  "erster": "primer, primero",
+  "Motorrad": "moto",
+  "wenig": "poco",
+  "Geld": "plata, dinero",
+  "über": "por encima de, cruzando",
+  "kaputt": "roto",
+  "Oje": "uy",
+  "repariert": "arregló (reparieren: arreglar)",
+  "See": "lago",
+  "voll": "lleno, llena",
+  "Wunderbar": "maravilloso",
+  "Warum": "por qué",
+  "Hochzeit": "casamiento",
+  "immer noch": "todavía"
+ },
+ "questions": [
+  ["¿Por qué caminaron tres horas?", ["Porque perdieron el tren", "Porque se les rompió la moto", "Porque querían ver las montañas", "Porque no tenían plata para nafta"], "Porque se les rompió la moto"],
+  ["¿Dónde durmieron en el lago?", ["En el albergue", "En lo de un italiano", "En un hotel barato", "En la playa"], "En la playa"],
+  ["¿Por qué se quedaron dos semanas?", ["Porque Herr Huber conoció a Rosi", "Porque la moto seguía rota", "Porque encontraron trabajo", "Porque no dejaba de llover"], "Porque Herr Huber conoció a Rosi"]
+ ],
+ "info": [
+  ["Un italiano les arregló la moto.", true],
+  ["Rosi es italiana.", false],
+  ["Herr Huber vendió la moto en 1971.", false]
+ ],
+ "grammatica": {"label": "el Perfekt con sein, war y hatte, y adónde / dónde en un viaje", "forme": ["sind nach Italien gefahren", "sind wir aufgestanden", "Wir sind drei Stunden zu Fuß gegangen", "Was ist passiert", "ist ein Mann gekommen", "angekommen", "geschwommen", "geblieben", "Wir hatten", "Das war"]},
+ "parole": [["Urlaub", "der Urlaub"], ["Reisen", "die Reise"], ["Koffer", "der Koffer"], ["Strand", "der Strand"], ["Bergen", "der Berg"], ["Jugendherberge", "die Jugendherberge"], ["geblieben", "bleiben"], ["passiert", "passieren"]]
+}

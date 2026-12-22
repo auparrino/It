@@ -1,0 +1,18 @@
+{
+ "name": "Radio Kastanie",
+ "label": "Radio",
+ "blurb": "La radio del barrio de Giesing, en Múnich (die Kastanie: el castaño, el árbol que da sombra en los Biergärten), de la semana 6 a la 25: un programa corto por semana, a dos voces, con la gramática y las palabras de la semana. Vroni y Jonas conducen «Servus, Giesing!»; pasan por el micrófono Herr Huber (el vecino que se acuerda de todo), Lucía (rosarina, recién llegada) y Leni, la corresponsal en bicicleta. Dos escuchas con las preguntas a la vista y la transcripción al final.",
+ "metaFrom": 14,
+ "criterion": 60,
+ "info": {
+  "es": {"prompt": "¿Lo dice o no lo dice?", "yes": "Lo dice", "no": "No lo dice"},
+  "meta": {"prompt": "Sagen sie das oder nicht?", "yes": "Ja, das sagen sie", "no": "Nein, das sagen sie nicht"}
+ },
+ "personaggi": {
+  "Vroni": "conduce «Servus, Giesing!»; muniquesa, puntual, los sábados ayuda en el puesto de quesos de la familia",
+  "Jonas": "co-conductor; de Hamburgo, vive en Múnich hace unos años, duerme mucho y llega tarde",
+  "Herr Huber": "nacido en Giesing en 1947, casado con Rosi, dueño de una gata y de una moto vieja",
+  "Lucía": "cocinera de Rosario; busca departamento, trabajo y yerba en Múnich",
+  "Leni": "estudiante de 20 años, corresponsal en bicicleta"
+ }
+}

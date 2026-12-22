@@ -18,7 +18,7 @@
  * las viejas de esta misma app (La Via C1: «laviac1-v…») se borran las
  * versiones; las voces ya descargadas («laviac1-voci») se siguen leyendo.
  */
-var VERSION = "c1-v3.36";
+var VERSION = "c1-v4.0";
 var PREFIX = "c1-";
 var VOCI = "c1-voci";
 var LEGACY = /^laviac1-v\d/;          // the old versions of this same app
@@ -29,6 +29,7 @@ var SHELL = [
   "index.html",
   "manifest.webmanifest",
   "css/app.css",
+  "css/v4.css",
   "js/boot.js",
   "fonts/atkinson-400-normal.woff2",
   "fonts/atkinson-400-italic.woff2",

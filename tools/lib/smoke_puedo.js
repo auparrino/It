@@ -52,9 +52,9 @@ function chromiumPath() {
     await page.waitForFunction(() => window.__test && window.__test.state && window.Puedo, null, { timeout: 20000 });
     await page.evaluate(() => { window.__test.fast = true; });
     const openWeek = async (n) => {
-      await page.click("[data-tab='percorso']").catch(() => {});
+      await page.click("#nav [data-tab=oggi]").catch(() => {}); await page.click("#app [data-tab=percorso]").catch(() => {});
       await page.waitForTimeout(300);
-      await page.click("[data-week='" + n + "']");
+      await page.click("[data-week='" + n + "']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
       await page.waitForTimeout(400);
     };
 

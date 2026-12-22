@@ -159,7 +159,7 @@ const NEEDS_DAYS = { scene: 1 };
         else notes.push(key + ": " + (m.done ? "hecha" : "se mueve") + " en " + plays + " · " + m.sub.slice(0, 70));
       }
       // back to the week, clean
-      await page.evaluate(() => { const b = document.querySelector("[data-tab='percorso']"); if (b) b.click(); });
+      await page.evaluate(() => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); });
       await page.waitForTimeout(100);
     }
     await ctx.close();

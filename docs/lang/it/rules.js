@@ -282,6 +282,34 @@
        a silent pass (no strictMarks). */
     grade: {},
 
+    /* Leer eligiendo (eligiendo.js): la preposición con su artículo, y essere
+       con los verbos que no admiten otra cosa. */
+    elegir: root.Colores && (function () {
+      var f = Colores.fundidas({ otro: { il: "la", lo: "la", la: "il", i: "le", gli: "le", le: "i" },
+        gen: { il: ["m", 0], lo: ["m", 0], la: ["f", 0], i: ["m", 1], gli: ["m", 1], le: ["f", 1] } });
+      var otro = { "è": "ha", sono: "ho", sei: "hai", siamo: "abbiamo", siete: "avete", "È": "Ha", Sono: "Ho", Siamo: "Abbiamo" };
+      return function (t, week) {
+        var out = f(t, week);
+        if (week >= 12) LANG.rules.color.marcas(t).forEach(function (m) { if (m.solo && otro[m.aux]) out.push({ at: m.at, len: m.aux.length, bien: m.aux, mal: otro[m.aux], why: /^stat[oaie]$/i.test(m.pp) ? "*" + m.pp + "*, de *essere*, va siempre con *essere*." : "*" + m.pp + "* va con *essere*: moverse, cambiar o quedarse." }); });
+        return out.sort(function (a, b) { return a.at - b.at; });
+      };
+    })(),
+
+    /* Los dos pasados con color (colores.js), desde la semana que los
+       contrasta: el passato prossimo y el remoto, y el imperfetto. */
+    color: root.Colores && Colores.pasados({
+      semana: 15, inf: /(are|ere|ire|rre)$/, pres: "presente", otros: ["futuro", "condizionale", "congiuntivo", "congImperfetto"], imperf: "imperfetto", perf: "passatoRemoto",
+      si: { ero: "dur", eri: "dur", era: "dur", eravamo: "dur", erano: "dur" }, fuera: /[aei]tevi$/,
+      aux: { ho: "avere", hai: "avere", ha: "avere", abbiamo: "avere", avete: "avere", hanno: "avere",
+             sono: "essere", sei: "essere", "è": "essere", siamo: "essere", siete: "essere" },
+      refl: { mi: 1, ti: 1, si: 1, ci: 1, vi: 1, se: 1, "s": 1 },
+      medio: { "già": 1, non: 1, mai: 1, ancora: 1, sempre: 1, appena: 1, anche: 1, subito: 1, "più": 1, quasi: 1, proprio: 1, solo: 1 },
+      antes: { avevo: 1, avevi: 1, aveva: 1, avevamo: 1, avevate: 1, avevano: 1, ero: 1, eri: 1, era: 1, eravamo: 1, eravate: 1, erano: 1 },
+      // look like a past and are not (or not always)
+      no: { operai: 1, ridai: 1, stai: 1, dai: 1, sai: 1, fai: 1, vai: 1, mai: 1, "sì": 1, "così": 1, "lì": 1, "né": 1, "perché": 1, voi: 1 },
+      why: { ter: "Pasó y terminó: un hecho con principio y fin.", dur: "Venía pasando: cómo era, qué se hacía, el fondo de lo que pasa." }
+    }),
+
     /* The save (engine.js): extra fields of a new save, the renumbering of
        the old syllabus and the old goal scale. */
     save: {

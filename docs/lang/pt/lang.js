@@ -163,10 +163,13 @@
     ui: {
       langEs: "portugués",
       wordAdj: "portuguesa",
-      tabs: [["oggi", "☀️", "Hoje"], ["percorso", "🧭", "Trilha"], ["io", "👤", "Eu"]],
+      // Three places (4.0): the path of the week, the library with everything, and the profile
+      tabs: [["oggi", "🧭", "Trilha"], ["biblio", "📚", "Biblioteca"], ["io", "👤", "Eu"]],
+      // The steps of the path (docs/js/camino.js)
+      steps: { leccion: "Lição", palabras: "Palavras e frases", practica: "Prática", duelo: "Duelo", historia: "A história", leer: "Leia", escucha: "Escuta", escribir: "Escreva", dilema: "O dilema", repaso: "Revisão", jefe: "A prova" },
       // Treino and Ler left the bar in 3.4 (their content lives in each week); still screens, reached from Eu
       allTabs: [["frasi", "🏄", "Treino"], ["leggi", "📖", "Ler"]],
-      today: "Hoje", train: "Treino", read: "Ler", me: "Eu",
+      today: "Trilha", train: "Treino", read: "Ler", me: "Eu",
       path: "A trilha", pathEl: "la trilha", pathAl: "a la trilha", pathTu: "tu trilha",
       // The logo is a street sign of Rio (blue enamel, white letters): «Rumo» is the course.
       plate: { cls: "placa", sup: "p-sup", main: "p-rua" },

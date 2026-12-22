@@ -1,0 +1,51 @@
+{
+ "week": 17,
+ "level": "A2",
+ "title": "Jonas liegt im Bett",
+ "genre": "Telefon am Morgen",
+ "es": "Vroni está sola en el estudio: Jonas se metió en el río Isar en marzo y ahora está en cama. Lo llama para saber qué le dijo la médica, y qué remedio casero le recomendó Herr Huber.",
+ "speakers": ["Vroni", "Jonas"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Guten Morgen, liebe Hörer! Heute bin ich allein im Studio. Jonas ist krank, und wir rufen ihn jetzt an. Jonas, wie fühlst du dich?"],
+  ["B", "Schlecht, Vroni. Mir tut alles weh: der Kopf, der Hals und die Ohren! Und seit gestern habe ich auch Fieber."],
+  ["A", "Oje! Hast du dich erkältet?"],
+  ["B", "Ja, am Sonntag. Ich bin in der Isar geschwommen."],
+  ["A", "Im März? Das Wasser hat acht Grad! Warst du schon in der Praxis?"],
+  ["B", "Ja, gestern. Die Ärztin sagt, ich soll im Bett bleiben und mich ausruhen. Ich soll viel Tee trinken, dreimal am Tag eine Tablette nehmen und nicht so viel sprechen."],
+  ["A", "Nicht sprechen? Das ist für dich am schwersten! Und hat sie dir ein Rezept gegeben?"],
+  ["B", "Ja, Herr Huber ist für mich in die Apotheke gegangen. Aber er sagt, ich brauche keine Tabletten. Ich soll warmes Bier mit Honig trinken!"],
+  ["A", "Warmes Bier? Und? Hast du es getrunken?"],
+  ["B", "Ja, einen Liter. Jetzt tut mir auch der Bauch weh, und mir ist schlecht."],
+  ["A", "Armer Jonas! Und was macht dein Rücken?"],
+  ["B", "Der ist ganz steif. Ich liege seit drei Tagen im Bett, und mir ist so langweilig! Ich höre den ganzen Tag Radio. Du hast gestern übrigens einen Fehler gemacht: In Hamburg waren es zwölf Grad, nicht zehn!"],
+  ["A", "Ich glaube, du fühlst dich schon besser! Putz dir die Zähne, wasch dir die Hände und leg dich wieder hin. Wir machen uns Sorgen: Im Studio ist es so ruhig! Gute Besserung, Jonas!"],
+  ["B", "Danke, Vroni. Aber sag mal: Ist „ruhig“ gut oder schlecht?"]
+ ],
+ "gloss": {
+  "liebe Hörer": "queridos oyentes",
+  "höre": "escucho (hören: escuchar)",
+  "allein": "solo, sola",
+  "Oje": "uy",
+  "am schwersten": "lo más difícil",
+  "warmes": "caliente, tibio",
+  "Honig": "miel",
+  "Armer": "pobre",
+  "übrigens": "por cierto, a propósito",
+  "Fehler": "error",
+  "glaube": "creo",
+  "wieder": "de nuevo"
+ },
+ "questions": [
+  ["Wo hat sich Jonas erkältet?", ["In der Praxis", "Im Studio", "In der Isar", "In den Bergen"], "In der Isar"],
+  ["Was soll Jonas nicht machen?", ["Tee trinken", "Im Bett bleiben", "Viel sprechen", "Sich ausruhen"], "Viel sprechen"],
+  ["Was hat Herr Huber gemacht?", ["Er hat Jonas zur Ärztin gebracht", "Er hat Tee gekocht", "Er ist in die Apotheke gegangen", "Er hat im Studio angerufen"], "Er ist in die Apotheke gegangen"]
+ ],
+ "info": [
+  ["Jonas hat warmes Bier getrunken.", true],
+  ["Jonas liegt seit einer Woche im Bett.", false],
+  ["Vroni ist heute allein im Studio.", true]
+ ],
+ "grammatica": {"label": "wehtun con dativo, los reflexivos (mich / mir) y sollen para el consejo de otro", "forme": ["wie fühlst du dich", "Mir tut alles weh", "Hast du dich erkältet", "ich soll im Bett bleiben und mich ausruhen", "Ich soll viel Tee trinken", "tut mir auch der Bauch weh", "mir ist schlecht", "Putz dir die Zähne", "wasch dir die Hände", "leg dich", "Wir machen uns Sorgen"]},
+ "parole": [["Kopf", "der Kopf"], ["Hals", "der Hals"], ["Bauch", "der Bauch"], ["Rücken", "der Rücken"], ["Fieber", "das Fieber"], ["Ärztin", "der Arzt / die Ärztin"], ["Praxis", "die Praxis"], ["Rezept", "das Rezept"], ["Apotheke", "die Apotheke"], ["Tablette", "die Tablette"], ["weh", "wehtun"], ["fühlst", "sich fühlen"], ["erkältet", "sich erkälten"], ["ausruhen", "sich ausruhen"]]
+}

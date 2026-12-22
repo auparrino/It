@@ -402,7 +402,95 @@
                  traps: gTraps, ARTS: ["der", "die", "das"],
                  size: function () { return Object.keys(G_LEX).length; } };
 
+  /* Leer con el género en color (colores.js): el artículo, lo que va en el
+     medio y el sustantivo, y también las contracciones (am, im, zum, zur…).
+     El «por qué» dice el caso, y la preposición cuando es ella la que manda. */
+  var G_CON = { am: "dem", im: "dem", zum: "dem", vom: "dem", beim: "dem", zur: "der", ins: "das", ans: "das", aufs: "das", "fürs": "das" };
+  var G_CON_PREP = { am: "an", im: "in", zum: "zu", vom: "von", beim: "bei", zur: "zu", ins: "in", ans: "an", aufs: "auf", "fürs": "für" };
+  var G_CON_RE = new RegExp("(^|[^A-Za-zÄÖÜäöüß])([Aa]m|[Ii]m|[Zz]um|[Vv]om|[Bb]eim|[Zz]ur|[Ii]ns|[Aa]ns|[Aa]ufs|[Ff]ürs)([ \\u00a0]+)((?:[a-zäöüß]+(?:e|en|er|es|em),?[ \\u00a0]+){0,2})(" + G_NOUN + ")(?![A-Za-zÄÖÜäöüßé])", "g");
+  var P_DAT = /^(aus|bei|mit|nach|seit|von|zu|ab)$/, P_AK = /^(durch|für|gegen|ohne|um|bis)$/, P_DOS = /^(an|auf|hinter|in|neben|über|unter|vor|zwischen)$/, P_GEN = /^(wegen|während|trotz|statt|anstatt|innerhalb|außerhalb)$/;
+  // The cases an article can be in for a gender.
+  function gCaso(art, g) {
+    var e = art.replace(/^(k?ein|der|die|das|den|dem|des)$/, "$1");
+    if (/^(d|k?ein)em$/.test(e)) return ["dat"];
+    if (e === "des" || /^k?eines$/.test(e)) return ["gen"];
+    if (e === "den" || /^k?einen$/.test(e)) return [g === "pl" ? "dat" : "ak"];
+    if (e === "der" || /^k?einer$/.test(e)) return g === "m" ? ["nom"] : ["dat", "gen"];
+    if (/^k?ein$/.test(e) && g === "m") return ["nom"];
+    return ["nom", "ak"];
+  }
+  // The case, only when the form or the preposition says it; "" when it could be two.
+  function gCual(art, g, prep, prev) {
+    var cs = gCaso(art, g), has = function (c) { return cs.indexOf(c) >= 0; };
+    if (prep && P_DAT.test(prep) && has("dat")) return "dat";
+    if (prep && P_AK.test(prep) && has("ak")) return "ak";
+    if (prep && P_GEN.test(prep) && has("gen")) return "gen";
+    if (prep && P_DOS.test(prep)) return has("dat") ? "dat" : has("ak") ? "ak" : "";
+    if (cs.length === 1) return cs[0];
+    return has("gen") ? (/^[A-ZÄÖÜ]/.test(prev || "") ? "gen" : "dat") : "";
+  }
+  function gPorque(art, g, prep, prev) {
+    var cs = gCaso(art, g), has = function (c) { return cs.indexOf(c) >= 0; }, q = "«" + prep + "»";
+    var head = G_LABEL[g] + " · ";
+    if (prep && P_DAT.test(prep) && has("dat")) return head + "dativo, porque va después de " + q;
+    if (prep && P_AK.test(prep) && has("ak")) return head + "acusativo, porque va después de " + q;
+    if (prep && P_GEN.test(prep) && (has("gen") || has("dat"))) return head + (has("gen") ? "genitivo" : "dativo") + ", porque va después de " + q;
+    if (prep && P_DOS.test(prep)) return head + (has("dat") ? "dativo después de " + q + ": sin movimiento hacia otro lugar" : has("ak") ? "acusativo después de " + q + ": con destino, o porque el verbo lo pide" : "");
+    if (cs.length === 1) return head + { nom: "nominativo: quién lo hace o qué es", ak: "acusativo: lo que recibe la acción", dat: "dativo: a quién, o porque el verbo lo pide", gen: "genitivo: de quién" }[cs[0]];
+    if (has("gen")) return head + (/^[A-ZÄÖÜ]/.test(prev || "") ? "genitivo: de quién" : "dativo: a quién, o porque el verbo lo pide");
+    return head + "igual en nominativo y en acusativo";
+  }
+  // «den ganzen Tag»: the accusative of time, with no preposition
+  var G_TIEMPO = /^(Tag|Abend|Morgen|Vormittag|Nachmittag|Monat|Sommer|Winter|Herbst|Frühling|Moment|Augenblick|\w+tag)$/;
+  function gCuando(k, prev) {
+    return /^(den|einen)$/i.test(k.art) && k.g === "m" && G_TIEMPO.test(k.noun) && !P_DOS.test(prev.toLowerCase()) && !P_AK.test(prev.toLowerCase()) ? G_LABEL[k.g] + " · acusativo de tiempo: cuándo o cuánto dura" : "";
+  }
+  function gLectura(texto) {
+    var t = String(texto || ""), out = [], m;
+    var antes = function (at) { var w = /([A-Za-zÄÖÜäöüß]+)[ \u00a0]+$/.exec(t.slice(Math.max(0, at - 40), at)); return w ? w[1] : ""; };
+    gMarks(t).forEach(function (k) {
+      var i = t.indexOf(k.noun, k.at + k.len + k.adj.length), end = i + k.noun.length, prev = antes(k.at);
+      if (i < 0) return;
+      // «die Macht der Arbeiter»: the genitive of a plural that looks like the singular
+      if (k.art.toLowerCase() === "der" && k.g === "m" && /^[A-ZÄÖÜ]/.test(prev)) return;
+      out.push({ at: k.at, len: end - k.at, c: k.g, k: gCual(k.art.toLowerCase(), k.g, prev.toLowerCase(), prev), art: k.art, prep: prev.toLowerCase(), w: t.slice(k.at, end), why: gCuando(k, prev) || gPorque(k.art.toLowerCase(), k.g, prev.toLowerCase(), prev) });
+    });
+    G_CON_RE.lastIndex = 0;
+    while ((m = G_CON_RE.exec(t))) {
+      var con = m[2].toLowerCase(), g = gOf(G_CON[con], m[5]), at = m.index + m[1].length;
+      if (g === "pl" || !g || !gLookup(m[5])) { G_CON_RE.lastIndex = at + m[2].length; continue; }
+      out.push({ at: at, len: m[0].length - m[1].length, c: g, k: gCual(G_CON[con], g, G_CON_PREP[con], ""), con: m[2], w: t.slice(at, m.index + m[0].length), why: gPorque(G_CON[con], g, G_CON_PREP[con], "") + " (" + con + " = " + G_CON_PREP[con] + " + " + G_CON[con] + ")" });
+      G_CON_RE.lastIndex = m.index + m[0].length;
+    }
+    return out.sort(function (a, b) { return a.at - b.at; });
+  }
+
+  /* Leer eligiendo (eligiendo.js): el artículo en su caso, donde la oración lo
+     decide: la preposición que pide uno solo, o el masculino, que muestra quién
+     hace y quién recibe.  Con las de dos casos no se pregunta. */
+  var E_NOM = { der: "den", ein: "einen", kein: "keinen" }, E_AK = { den: "der", einen: "ein", keinen: "kein" };
+  var E_DAT = { m: { dem: "den", einem: "einen", keinem: "keinen" }, n: { dem: "das", einem: "ein", keinem: "kein" }, f: { der: "die", einer: "eine", keiner: "keine" }, pl: { den: "die", keinen: "keine" } };
+  var E_PAK = { m: { den: "dem", einen: "einem", keinen: "keinem" }, n: { das: "dem", ein: "einem", kein: "keinem" }, f: { die: "der", eine: "einer", keine: "keiner" }, pl: { die: "den", keine: "keinen" } };
+  function gElegir(t, week) {
+    var out = [];
+    gLectura(t).forEach(function (m) {
+      var bien = m.art || m.con, a = bien.toLowerCase(), mal = "";
+      if (m.con) mal = week >= 14 ? { zum: "zur", zur: "zum" }[a] : "";
+      else if (P_DAT.test(m.prep)) mal = week >= 14 && m.k === "dat" ? E_DAT[m.c][a] : "";
+      else if (P_AK.test(m.prep)) mal = week >= 20 && m.k === "ak" ? E_PAK[m.c][a] : "";
+      else if (P_DOS.test(m.prep) || P_GEN.test(m.prep) || m.c !== "m" || week < 5) mal = "";
+      else mal = m.k === "nom" ? E_NOM[a] : m.k === "ak" ? E_AK[a] : "";
+      if (!mal) return;
+      out.push({ at: m.at, len: bien.length, bien: bien, mal: bien === a ? mal : mal.charAt(0).toUpperCase() + mal.slice(1), why: m.why.replace(/ \(.*\)$/, "") + "." });
+    });
+    return out;
+  }
+
   LANG.rules = {
+    elegir: gElegir,
+    color: { nombre: "Género", marcas: gLectura, ley: [["m", "der"], ["f", "die"], ["n", "das"], ["pl", "plural"]],
+             fun: [["nom", "quién lo hace"], ["ak", "acusativo"], ["dat", "dativo"], ["gen", "de quién"]] },
+
     /* Corrección (engine.js grade).  Las diéresis cuentan (schon ≠ schön):
        la que falta es «casi»; una en otro lugar es otra palabra
        (strictMarks).  Las mayúsculas no cuentan (la corrección no las mira:

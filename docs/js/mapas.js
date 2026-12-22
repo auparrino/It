@@ -70,10 +70,34 @@
         '<path class="pin" d="M' + (cx + 3) + " " + (CY + 24) + " Q" + (cx + 3) + " " + (CY + 8) + " " + (cx + 12) + " " + (CY + 8) +
         " Q" + (cx + 21) + " " + (CY + 8) + " " + (cx + 21) + " " + (CY + 24) + ' Z"/>';
       at = { x: cx - 11, y: CY + 12 }; left = cx - 30; right = cx + 30;
+    } else if (kind === "pared") {
+      // the edge of something: the figure touches it from outside (am Fenster, an der Wand)
+      s = '<rect class="lm" x="' + (cx + 2) + '" y="' + (CY - 34) + '" width="13" height="68" rx="3"/>';
+      at = { x: cx + 2 - TR_R - 1.5, y: CY }; left = cx - 14; right = cx + 15; ly = CY + 48;
+    } else if (kind === "dos") {
+      // two things, and the space between them
+      s = '<rect class="lm" x="' + (cx - 46) + '" y="' + (CY - 18) + '" width="30" height="42" rx="7"/><rect class="lm" x="' + (cx + 16) + '" y="' + (CY - 18) + '" width="30" height="42" rx="7"/>';
+      at = { x: cx, y: CY + 14 }; left = cx - 46; right = cx + 46;
     }
     if (label) s += '<text class="lbl" x="' + cx + '" y="' + ly + '">' + esc(label) + "</text>";
     return { svg: s, at: at, left: left, right: right };
   }
+
+  /* Where the figure is, seen from the ground: debajo, encima (without
+     touching), delante, detras, lado.  Returns the ground with its spot moved. */
+  function place(g, sc, cx) {
+    var p = sc.pos, low = sc.lm === "superficie";
+    if (!p) return g;
+    g.pos = p;
+    if (p === "debajo") g.at = { x: cx, y: low ? CY + 22 : CY + 37 };
+    else if (p === "encima") g.at = { x: cx, y: low ? CY - 26 : CY - 38 };
+    else if (p === "lado") g.at = { x: (low ? cx - 38 : g.left) - 13, y: CY + 16 };
+    else if (p === "delante") g.at = { x: cx - 14, y: CY + 24 };
+    else if (p === "detras") g.at = { x: cx + 14, y: CY - 29 };
+    return g;
+  }
+  // The figure on its ground: behind it, the ground is drawn over the figure.
+  function put(g) { return g.pos === "detras" ? '<g class="atras">' + dot(g.at) + "</g>" + g.svg : g.svg + dot(g.at); }
 
   function dot(p, ghost) {
     return '<circle class="' + (ghost ? "ghost" : "tr") + '" cx="' + n(p.x) + '" cy="' + n(p.y) + '" r="' + TR_R + '"/>';
@@ -103,12 +127,15 @@
   function draw(sc) {
     var mov = sc.mov || "", body = "", g;
     if (!mov) {
-      g = ground(sc.lm, 100, sc.label);
-      body = g.svg + dot(g.at);
+      g = place(ground(sc.lm, 100, sc.label), sc, 100);
+      body = put(g);
     } else if (mov === "hacia" || mov === "idaVuelta") {
-      g = ground(sc.lm, 146, sc.label);
+      g = place(ground(sc.lm, 146, sc.label), sc, 146);
       var start = { x: 26, y: CY };
-      if (mov === "hacia") {
+      if (mov === "hacia" && (sc.pos || sc.lm === "dos")) {
+        // the arrow ends where the figure stays
+        body = dot(start, true) + put(g) + curve(start.x + 10, CY - 3, (start.x + g.at.x) / 2, g.at.y < CY ? CY - 44 : CY + (g.at.y - CY) * 0.4, g.at.x - 12, g.at.y - 1);
+      } else if (mov === "hacia") {
         body = g.svg + dot(start, true) + line(start.x + 11, CY, g.left - 5, CY) + dot(g.at);
       } else {
         // there and back: the figure ends where it started
@@ -148,10 +175,12 @@
   }
 
   // What the picture shows, for screen readers (the scene may bring its own).
-  var GROUND = { caja: "un lugar cerrado", zona: "una zona del mapa", superficie: "una superficie",
+  var POS = { debajo: "debajo de", encima: "encima, sin tocar, de", delante: "delante de", detras: "detrás de", lado: "al lado de" };
+  var GROUND = { pared: "una pared o un borde", dos: "dos cosas", caja: "un lugar cerrado", zona: "una zona del mapa", superficie: "una superficie",
                  punto: "un punto del mapa", casa: "la casa de alguien" };
   function describe(sc) {
-    var g = (GROUND[sc.lm] || "un lugar") + (sc.label ? " (" + sc.label + ")" : "");
+    var g = (GROUND[sc.lm] || "un lugar") + (sc.label ? " (" + sc.label + ")" : ""), P = POS[sc.pos] || (sc.lm === "dos" ? "entre" : sc.lm === "pared" ? "contra" : "");
+    if (P) return (sc.mov === "hacia" ? "Algo va a parar " : "Algo está ") + P + " " + g;
     return ({ "": "Algo está en " + g, hacia: "Algo va hacia " + g + " y se queda",
               idaVuelta: "Algo va hasta " + g + " y vuelve", desde: "Algo sale de " + g,
               por: "Algo pasa a través de " + g, rumbo: "Algo salió con rumbo a " + g + ", todavía en camino",

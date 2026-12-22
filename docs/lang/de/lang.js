@@ -145,12 +145,15 @@
     ui: {
       langEs: "alemán",
       wordAdj: "alemana",
-      tabs: [["oggi", "☀️", "Heute"], ["percorso", "🧭", "Weg"], ["io", "👤", "Ich"]],
+      // Three places (4.0): the path of the week, the library with everything, and the profile
+      tabs: [["oggi", "🧭", "Weg"], ["biblio", "📚", "Bibliothek"], ["io", "👤", "Ich"]],
+      // The steps of the path (docs/js/camino.js)
+      steps: { leccion: "Lektion", palabras: "Wörter", practica: "Übung", duelo: "Duell", historia: "Die Geschichte", leer: "Lesen", escucha: "Hören", escribir: "Schreiben", dilema: "Das Dilemma", repaso: "Wiederholung", jefe: "Die Probe" },
       // The training of every week and the readings («Lesen»: app.js allMaterialCard).
       allTabs: [["frasi", "🚋", "Training"], ["leggi", "📖", "Lesen"]],
       allDesc: { frasi: "la práctica de todas las semanas: palabras, repaso y lo que ya viste",
                  leggi: "todas las lecturas («Lesen»: historia, filosofía, política y vida) y tu velocidad de lectura" },
-      today: "Heute", train: "Training", read: "Lesen", me: "Ich",
+      today: "Weg", train: "Training", read: "Lesen", me: "Ich",
       path: "Der Weg", pathEl: "el Weg", pathAl: "al Weg", pathTu: "tu Weg",
       // The logo is a Wirtshaus sign (carved wood, gold letters): «Weg» is the way.
       plate: { cls: "placa", sup: "p-sup", main: "p-rua" },

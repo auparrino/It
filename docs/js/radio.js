@@ -55,7 +55,7 @@
   function weeks() { return episodes().map(function (e) { return e.week; }); }
   function words(e) {
     return String((e.turns || []).map(function (t) { return t[1]; }).join(" ")).split(/\s+/)
-      .filter(function (x) { return /[A-Za-zÀ-ÿ]/.test(x); }).length;
+      .filter(function (x) { return /[A-Za-zÀ-ÿ\u0370-\u03ff\u1f00-\u1fff]/.test(x); }).length;
   }
   // The transcript as plain text, one turn per line: «Nome: battuta».
   function transcript(e) {

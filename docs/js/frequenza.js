@@ -197,7 +197,7 @@
     return null;
   }
 
-  var api = { load: load, loaded: loaded, LEVELS: LEVELS, tokens: tokens, lemma: lemma, info: info, zipf: zipf, level: level,
+  var api = { load: load, loaded: loaded, data: function () { return D; }, LEVELS: LEVELS, tokens: tokens, lemma: lemma, info: info, zipf: zipf, level: level,
               pos: pos, known: known, knownLemmas: knownLemmas, coverage: coverage, nextWords: nextWords, missRate: missRate,
               sameBand: sameBand, pseudo: pseudo, STOP: STOP };
   if (typeof module === "object" && module.exports) module.exports = api;

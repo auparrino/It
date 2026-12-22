@@ -14,7 +14,7 @@ module.exports = async function trabajo(page, ctx) {
   const fail = (m) => errors.push(code + " · trabajo: " + m);
   const tab = async (t) => {
     if (await page.$("[data-tab='" + t + "']")) await page.click("[data-tab='" + t + "']");
-    else { await page.click("[data-tab='io']"); await page.waitForTimeout(250); await page.click("[data-goto='" + t + "']"); }
+    else { await page.click("[data-tab='biblio']"); await page.waitForTimeout(250); await page.click("[data-goto='" + t + "']"); }
     await page.waitForTimeout(350);
   };
   const first = await page.evaluate(() => { const l = window.Trabajo ? window.Trabajo.scenes() : []; return l.length ? { id: l[0].id, week: l[0].week, model: l[0].compito.model } : null; });
@@ -27,8 +27,8 @@ module.exports = async function trabajo(page, ctx) {
   const prev = await page.evaluate(() => window.__test.state().unlocked);
   await page.evaluate((w) => { const s = window.__test.state(); s.unlocked = Math.max(s.unlocked, w); delete s.trabajo; }, first.week);
 
-  await tab("percorso");
-  await page.click("[data-week='" + first.week + "']");
+  await tab("oggi"); await page.click("#app [data-tab=percorso]");
+  await page.click("[data-week='" + first.week + "']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
   await page.waitForSelector(".missions");
   if (!(await page.$("[data-m='trabajo']"))) { fail("la semana " + first.week + " no tiene la misión de trabajo"); return; }
   await page.$eval("[data-m='trabajo']", (b) => b.click());

@@ -17,6 +17,10 @@
  *   palabras leídas y minutos (una página pasada de largo no cuenta, la xp
  *   tiene tope), autoevaluación que corre el nivel, recomendación ≥ 95 %,
  *   📌 al repaso con su ejercicio, y las pantallas se dibujan;
+ * - alemán y griego, que no tienen lista de frecuencias ni glosario del
+ *   curso: su biblioteca trae glosario.json; se controla que casi todo lo
+ *   que se toca tenga significado, que la cobertura no prometa de más, la
+ *   ortografía de hoy y que la biblioteca pese menos de 6 MB;
  * - el núcleo no nombra ningún idioma. */
 "use strict";
 var fs = require("fs"), path = require("path");
@@ -43,9 +47,12 @@ Orto.OLD.forEach(function (w) { OLD[w] = 1; });
 var LICENSE = /Project Gutenberg|gutenberg\.(org|net)|\bPG\b|\*\*\* ?(START|END)|\bE-?book\b|\bLicen[sc]e\b|www\.|http|Produced by|Distributed Proofread|\[Illustra|End of (the )?Project/i;
 var MARKUP = /(^|[\s(«"])_[^_\s]|[^_\s]_([\s.,;:!?»")]|$)|\[\d+\]|\^\{|\{\}|<\/?[a-z]/;
 var WORD = /[a-zà-öø-ÿ]+(?:-[a-zà-öø-ÿ]+)*/g;
-var KINDS = ["cuentos", "novela corta", "novela"];
+var KINDS = ["cuentos", "novela corta", "novela", "ensayo"];
+// The languages whose library brings its own glossary (BIBLIO_DATA.glosario).
+var OWN = { de: { tap: ["Häuser", "sagte", "Königs"], old: /(^|[^A-Za-zÄÖÜäöüß])(daß|muß|mußte|läßt|Thür|Theil|seyn|bey|giebt|Schloß|gewiß|grosse|weiss)(?![A-Za-zÄÖÜäöüß])/ },
+            el: { tap: ["σπίτια", "είπε", "βασιλιά"], old: /[ἀ-῿]|(^|[^Ͱ-Ͽ])(είνε|τόρα|είταν|καλλίτερ[οα]|κ'|κι')(?![Ͱ-Ͽ])/ } };
 
-pack.LANGS.forEach(function (code) {
+pack.LANGS.concat(Object.keys(OWN)).forEach(function (code) {
   console.log("— " + code);
   var dir = path.join(pack.langDir(code), "biblioteca");
   ok(fs.existsSync(path.join(dir, "index.json")), code + ": hay biblioteca/index.json");
@@ -53,8 +60,10 @@ pack.LANGS.forEach(function (code) {
   var index = JSON.parse(fs.readFileSync(path.join(dir, "index.json"), "utf8"));
   var ctx = pack(code), B = ctx.Biblioteca;
   ok(!!B, code + ": window.Biblioteca existe");
-  ok(!!ctx.BIBLIO_DATA && (ctx.BIBLIO_DATA.stems || []).length > 5, code + ": BIBLIO_DATA con las reglas del idioma");
+  var own = OWN[code], BD = ctx.BIBLIO_DATA || {};
+  ok(own ? BD.glosario === true && BD.target < 95 && BD.ui.tip : (BD.stems || []).length > 5, code + ": BIBLIO_DATA con lo que necesita el idioma");
   if (!B) return;
+  var glos = own ? JSON.parse(fs.readFileSync(path.join(dir, "glosario.json"), "utf8")) : null;
   B.setData({ index: index });
 
   /* ------------------------------------------------------------ índice */
@@ -64,7 +73,7 @@ pack.LANGS.forEach(function (code) {
   books.forEach(function (bk) {
     var tag = code + "/" + bk.id;
     ok(!ids[bk.id], tag + ": id único"); ids[bk.id] = 1;
-    ok(bk.title && bk.author && bk.year > 1800 && bk.year < 1956, tag + ": título, autor y año");
+    ok(bk.title && bk.author && bk.year > 1780 && bk.year < 1956, tag + ": título, autor y año");
     ok(bk.died && bk.died < new Date().getFullYear() - 70, tag + ": autor muerto hace más de 70 años (dominio público)");
     ok(/Project Gutenberg/.test(bk.credit || "") && /dominio público/.test(bk.credit || ""), tag + ": crédito de Project Gutenberg y dominio público");
     ok(KINDS.indexOf(bk.kind) >= 0, tag + ": tipo conocido");
@@ -75,7 +84,9 @@ pack.LANGS.forEach(function (code) {
       return Array.isArray(cov) && cov.length === 52 && cov.every(function (x, i) { return x >= 0 && x <= 1000 && (!i || x >= cov[i - 1]); });
     };
     ok(covOk(bk.cov), tag + ": cobertura del libro por semana (52, sin bajar)");
-    ok(B.covAt(bk, 52) > 85 && B.covAt(bk, 1) < B.covAt(bk, 52), tag + ": la cobertura crece con las semanas y es verosímil");
+    // German and Greek count only what the course teaches: 70 to 90 % at the end
+    ok((own ? B.covAt(bk, 52) > 70 && B.covAt(bk, 52) < 92 : B.covAt(bk, 52) > 85) && B.covAt(bk, 1) < B.covAt(bk, 52),
+       tag + ": la cobertura crece con las semanas y es verosímil (" + B.covAt(bk, 52) + " %)");
     ok((bk.chapters || []).length >= 5, tag + ": al menos 5 capítulos o cuentos");
     ok((bk.chapters || []).every(function (c) { return c.t && c.w > 30 && covOk(c.cov); }), tag + ": cada capítulo con título, palabras y cobertura");
     var sum = bk.chapters.reduce(function (a, c) { return a + c.w; }, 0);
@@ -89,13 +100,18 @@ pack.LANGS.forEach(function (code) {
     var book = JSON.parse(fs.readFileSync(file, "utf8"));
     ok(book.id === bk.id && book.chapters.length === bk.chapters.length, tag + ": el libro coincide con su ficha");
     ok(book.wk && typeof book.wk === "object" && Object.keys(book.wk).length > 100, tag + ": trae la semana de sus palabras difíciles (wk)");
-    var bad = [], markup = [], old = {}, empty = 0;
+    var bad = [], markup = [], old = {}, empty = 0, oldOwn = [], tapN = 0, tapOk = 0;
     book.chapters.forEach(function (ch, i) {
       if (!ch.p || !ch.p.length || B.chapterWords(ch) < 30) empty++;
       ok(B.chapterWords(ch) === bk.chapters[i].w, tag + " cap. " + (i + 1) + ": las palabras coinciden con el índice");
       [ch.t].concat(ch.p).forEach(function (p) {
         if (LICENSE.test(p)) bad.push(p.slice(0, 80));
         if (MARKUP.test(p)) markup.push(p.slice(0, 80));
+        if (own) {
+          if (own.old.test(p)) oldOwn.push(own.old.exec(p)[0]);
+          B.setData({ gloss: glos });
+          if (!B.isHeading(p)) p.split(/\s+/).forEach(function (t) { if (B.wordCount(t)) { tapN++; if (B.lookup(t).es) tapOk++; } });
+        }
         if (code === "pt") (p.toLowerCase().match(WORD) || []).forEach(function (w) { if (OLD[w]) old[w] = (old[w] || 0) + 1; });
       });
     });
@@ -103,17 +119,28 @@ pack.LANGS.forEach(function (code) {
     ok(!bad.length, tag + ": sin restos de la licencia de Gutenberg: " + bad.slice(0, 2).join(" | "));
     ok(markup.length <= 2, tag + ": sin marcas de edición (" + markup.length + "): " + markup.slice(0, 2).join(" | "));
     if (code === "pt") ok(!Object.keys(old).length, tag + ": ortografía modernizada, sin grafías antiguas: " + JSON.stringify(old));
+    if (own) {
+      ok(!oldOwn.length, tag + ": ortografía de hoy, sin grafías viejas: " + oldOwn.slice(0, 5).join(" "));
+      ok(tapOk / tapN > 0.88, tag + ": casi todo lo que se toca tiene significado (" + Math.round(1000 * tapOk / tapN) / 10 + " %)");
+      ok(bk.chapters.every(function (c) { return c.w <= 5200; }), tag + ": ninguna unidad pasa las 5.200 palabras");
+    }
     size += fs.statSync(file).size;
     B.setData({ books: (function () { var o = {}; o[bk.id] = book; return o; })() });
   });
   size += fs.statSync(path.join(dir, "index.json")).size;
-  ok(total >= 250000, code + ": cientos de miles de palabras para leer (" + total + ")");
+  if (own) {
+    size += fs.statSync(path.join(dir, "glosario.json")).size;
+    ok(size <= 6 * 1048576, code + ": la biblioteca pesa menos de 6 MB");
+    var gk = Object.keys(glos);
+    ok(gk.length > 5000 && gk.every(function (k) { var e = glos[k]; return e.length === 3 && e[0] && e[1] && e[2] >= 0 && e[2] <= 99; }), code + ": el glosario tiene {forma: [lema, castellano, semana]} (" + gk.length + ")");
+  }
+  ok(total >= (own ? 100000 : 250000), code + ": cientos de miles de palabras para leer (" + total + ")");
   ok(size <= 15 * 1048576, code + ": la biblioteca pesa ≤ 15 MB (" + (size / 1048576).toFixed(1) + " MB)");
-  ok(fs.readdirSync(dir).every(function (f) { return f === "index.json" || ids[f.replace(/\.json$/, "")]; }), code + ": ningún libro fuera del índice");
+  ok(fs.readdirSync(dir).every(function (f) { return f === "index.json" || (own && f === "glosario.json") || ids[f.replace(/\.json$/, "")]; }), code + ": ningún libro fuera del índice");
   console.log("  " + books.length + " obras, " + total + " palabras, " + (size / 1048576).toFixed(1) + " MB");
 
   /* ---------------------------------------------------------- el lector */
-  var freq = pack.data(code, "frequenza.json"), gloss = pack.data(code, "glossario.json");
+  var freq = own ? null : pack.data(code, "frequenza.json"), gloss = own ? glos : pack.data(code, "glossario.json");
   B.setData({ freq: freq, gloss: gloss });
   var first = books[0], book0 = JSON.parse(fs.readFileSync(path.join(dir, first.id + ".json"), "utf8"));
 
@@ -125,12 +152,15 @@ pack.LANGS.forEach(function (code) {
   ok(pgs.every(function (pg) { return !B.isHeading(pg[pg.length - 1]) || pg.length === 1; }), code + ": un subtítulo no queda solo al pie de una página");
 
   // the model: coverage computed, a known text is well covered
+  var sample = own ? own.tap : { it: ["tutti", "domandò", "casa"], pt: ["casinhas", "falou", "cidades"] }[code];
+  if (own) sample.forEach(function (w) { var x = B.lookup(w); ok(x.es && x.lemma, code + ": tocar «" + w + "» da su significado (" + x.lemma + ": " + x.es + ")"); });
+  else (function () {
   var model = new B.Model({ lemmi: freq.lemmi, gloss: gloss, stop: ctx.FREQ_DATA.STOP, lemma: (ctx.Freq.load(freq), ctx.Freq.lemma),
     tokens: ctx.Freq.tokens, transparent: ctx.Desglose.transparent, cognates: ctx.BIBLIO_DATA.cognates, stems: ctx.BIBLIO_DATA.stems });
   var cov = B.coverageOf(model.histogram(ch0.p));
   ok(cov.length === 52 && cov[51] >= cov[0] && cov[51] > 800, code + ": la cobertura se calcula en node (" + cov[51] / 10 + " % en la semana 52)");
-  var sample = { it: ["tutti", "domandò", "casa"], pt: ["casinhas", "falou", "cidades"] }[code];
   sample.forEach(function (w) { ok(model.week(w) <= 52, code + ": «" + w + "» llega a su lema (semana " + model.week(w) + ")"); });
+  })();
 
   // state: pages read, minutes, xp capped, fast pages do not count
   var state = { cards: {}, unlocked: 20 };
@@ -168,7 +198,7 @@ pack.LANGS.forEach(function (code) {
   var anyOk = books.some(function (bk) { return bk.chapters.some(function (c) { return B.covAt(c, 52) >= B.TARGET; }); });
   ok(!anyOk || rec.ok, code + ": con algo ≥ 95 % para la semana, lo recomendado llega al 95 %");
   var s1 = { cards: {}, unlocked: 1 }, rec1 = B.recommend(index, s1);
-  ok(rec1 && !rec1.ok, code + ": en la semana 1 no hay nada al 95 % y lo dice");
+  ok(rec1 && !rec1.ok, code + ": en la semana 1 no hay nada que llegue y lo dice");
 
   // 📌 al repaso
   var st2 = { cards: {}, unlocked: 10 };

@@ -1,0 +1,45 @@
+{
+ "week": 10,
+ "level": "A2",
+ "title": "Κάθε μέρα στη θάλασσα",
+ "genre": "entrevista «La gente del puerto»",
+ "es": "El capitán Manolis maneja el barco que cruza de Pérama a la isla de Salamina: un cuarto de hora de ida, un cuarto de hora de vuelta, todo el día. Katerina le pregunta cómo es su rutina.",
+ "speakers": ["Κατερίνα", "καπετάν Μανώλης"],
+ "sexes": ["f", "m"],
+ "turns": [
+  ["A", "Καλημέρα! Σήμερα έρχεται στο ράδιο ο καπετάν Μανώλης. Καπετάν Μανώλη, τι ώρα σηκώνεστε;"],
+  ["B", "Καλημέρα. Σηκώνομαι κάθε μέρα στις τέσσερις και μισή. Πλένομαι, ντύνομαι και πίνω έναν καφέ."],
+  ["A", "Δεν τρώτε πρωινό;"],
+  ["B", "Ποτέ! Το πρωί δεν πεινάω ποτέ. Τρώω μετά, στο πλοίο."],
+  ["A", "Και πού πάει το πλοίο σας;"],
+  ["B", "Στη Σαλαμίνα. Από το Πέραμα είναι δεκαπέντε λεπτά. Πάμε και ερχόμαστε, πάμε και ερχόμαστε, κάθε μέρα."],
+  ["A", "Το βράδυ είστε κουρασμένος;"],
+  ["B", "Συχνά, ναι. Αλλά μου αρέσει η δουλειά μου. Κάθομαι στο παράθυρο και βλέπω τη θάλασσα. Δεν χρειάζομαι γραφείο!"],
+  ["A", "Φοβάστε τη θάλασσα;"],
+  ["B", "Πάντα φοβάμαι λίγο. Και… δεν ξέρω κολύμπι!"],
+  ["A", "Τι; Ένας καπετάνιος χωρίς κολύμπι;"],
+  ["B", "Κυρία Κατερίνα, ένας καλός καπετάνιος δεν χρειάζεται κολύμπι. Χρειάζεται ένα καλό πλοίο!"],
+  ["A", "Σωστό! Και τι ώρα κοιμάστε;"],
+  ["B", "Εγώ κοιμάμαι στις εννέα. Η γυναίκα μου δουλεύει σε ταβέρνα και έρχεται στο σπίτι στη μία το βράδυ. Το πρωί εγώ σηκώνομαι και αυτή κοιμάται. Μιλάμε κάθε Κυριακή!"]
+ ],
+ "gloss": {
+  "καπετάν": "capitán (delante del nombre)",
+  "καπετάνιος": "capitán",
+  "λεπτά": "minutos",
+  "βλέπω": "miro, veo",
+  "κολύμπι": "natación (δεν ξέρω κολύμπι: no sé nadar)",
+  "Σωστό": "cierto, correcto"
+ },
+ "questions": [
+  ["¿Qué hace el capitán antes de salir de su casa?", ["Desayuna con su mujer", "Toma un café", "Lee el pronóstico del tiempo", "Nada un rato"], "Toma un café"],
+  ["¿Qué descubre Katerina que la sorprende?", ["Que el capitán no sabe nadar", "Que el capitán odia su trabajo", "Que el barco es muy viejo", "Que el viaje dura una hora"], "Que el capitán no sabe nadar"],
+  ["¿Por qué él y su mujer hablan los domingos?", ["Porque ella vive en Salamina", "Porque él está siempre de mal humor", "Porque los domingos van juntos a la taberna", "Porque en la semana tienen horarios opuestos"], "Porque en la semana tienen horarios opuestos"]
+ ],
+ "info": [
+  ["El capitán se levanta a las cuatro y media.", true],
+  ["El capitán le tiene un poco de miedo al mar.", true],
+  ["El capitán trabaja en una oficina del puerto.", false]
+ ],
+ "grammatica": {"label": "los verbos en -μαι, la frecuencia y δεν… ποτέ", "forme": ["έρχεται", "σηκώνεστε", "σηκώνομαι", "πλένομαι", "ντύνομαι", "δεν πεινάω ποτέ", "ερχόμαστε", "κάθομαι", "δεν χρειάζομαι", "φοβάστε", "πάντα φοβάμαι", "κοιμάμαι", "κοιμάται"]},
+ "parole": [["έρχεται", "έρχομαι"], ["σηκώνομαι", "σηκώνομαι"], ["κάθε", "κάθε"], ["πλένομαι", "πλένομαι"], ["ντύνομαι", "ντύνομαι"], ["πρωινό", "το πρωινό"], ["ποτέ", "ποτέ"], ["μετά", "μετά"], ["κουρασμένος", "κουρασμένος"], ["συχνά", "συχνά"], ["κάθομαι", "κάθομαι"], ["χρειάζομαι", "χρειάζομαι"], ["πάντα", "πάντα"], ["κοιμάμαι", "κοιμάμαι"]]
+}

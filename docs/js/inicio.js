@@ -103,11 +103,9 @@
   function onbStep3() {
     var st = S(), U = UI(), tabs = U.tabs || [];
     var TAB = {
-      oggi: "la próxima misión de tu semana, el repaso y atajos.",
-      frasi: "para practicar más: frases, palabras, sonidos, la Clínica de tus errores.",
-      leggi: "lecturas y escuchas de tu nivel, y la Biblioteca de libros enteros.",
-      percorso: (U.partial || {}).path || "las 52 semanas en cuatro estaciones; cada semana trae sus palabras, sus misiones y más práctica; cada estación termina con un " + esc(U.boss || "jefe") + ".",
-      io: "tu progreso, tus ajustes, la copia de seguridad y todo el material junto: lecturas, Biblioteca, práctica, Consultar."
+      oggi: "tu semana, paso por paso: siempre se ve cuál sigue. Tocando el título, el curso entero: " + ((U.partial || {}).path || "las 52 semanas en cuatro estaciones; cada semana trae sus palabras, sus misiones y más práctica; cada estación termina con un " + esc(U.boss || "jefe") + "."),
+      biblio: "todo lo que trae el curso, con un buscador: lecciones, lecturas, escuchas, duelos y palabras.",
+      io: "tu progreso, tus ajustes y la copia de seguridad."
     };
     var start = st.unlocked > 1 ? "Arrancás en la semana " + st.unlocked + "." : "Arrancás en la semana 1.";
     return dots(3) + '<h1 class="onb-h">Cómo funciona</h1>' +
@@ -116,9 +114,9 @@
       '<ol class="onb-week"><li>📘 la lección, en pasos cortos</li><li>📚 las palabras</li><li>🎯 entrenar hasta 20 respuestas bien</li>' +
       ((U.partial || {}).weekSteps || "<li>✍️ un texto tuyo</li><li>💬 frases para usar</li><li>📖 una lectura</li>") +
       "<li>🏆 «Dominala»: una sesión que muestra que la sabés</li></ol>" +
-      '<p class="muted small">Cuando terminás las misiones se abre la semana siguiente. En ' + esc(U.today || "Hoy") + " siempre está la próxima misión de tu semana.</p></div>" +
+      '<p class="muted small">Cuando terminás las misiones se abre la semana siguiente.</p></div>' +
       '<div class="card onb"><h2>Las ' + (tabs.length === 3 ? "tres" : tabs.length) + ' pestañas</h2><ul class="onb-tabs">' +
-      tabs.map(function (t) { return "<li><span>" + t[1] + "</span><span><b>" + esc(t[2]) + "</b> · " + (TAB[t[0]] || "") + "</span></li>"; }).join("") + "</ul></div>" +
+      tabs.map(function (t) { return "<li><span>" + (root.Iconos ? root.Iconos.svg({ oggi: "camino", biblio: "biblio", io: "yo" }[t[0]], 26) : t[1]) + "</span><span><b>" + esc(t[2]) + "</b> · " + (TAB[t[0]] || "") + "</span></li>"; }).join("") + "</ul></div>" +
       '<p class="muted onb-start">' + esc(start) + "</p>" +
       '<div class="row onb-foot"><button class="btn" id="obgo">Empezar</button>' +
       (ob.time ? '<button class="btn ghost" id="obics">📅 Recordatorio a las ' + esc(ob.time) + "</button>" : "") + "</div>";

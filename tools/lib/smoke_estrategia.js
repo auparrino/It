@@ -46,7 +46,7 @@ function chromiumPath() {
       window.__test.fast = true;   // no double-tap guard between the taps of the test
       const s = window.__test.state();
       s.unlocked = w; s.onboard = { step: 3, at: Date.now() }; s.xp = 500; s.totals.attempts = 300;
-      const b = document.querySelector("[data-tab='percorso']"); if (b) b.click();
+      const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click();
     }, W);
     await page.waitForTimeout(300);
     if (!(await click('.dot[data-week="' + W + '"]')) && !(await click('[data-week="' + W + '"]'))) { errors.push(code + ": no encontré la semana " + W); continue; }
@@ -54,6 +54,7 @@ function chromiumPath() {
     // the vocabulary mission (every language has it)
     const sel = '.mission[data-m="vocab"]';
     if (!(await page.$(sel))) { errors.push(code + ": la semana " + W + " no tiene la misión de palabras (" + await page.evaluate(() => window.__test.screen() + " " + Array.from(document.querySelectorAll("[data-m]")).map(b => b.dataset.m).join(",")) + ")"); continue; }
+    await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.click(sel);
     await page.waitForTimeout(300);
     const sheet = await page.$("#stratsheet");
@@ -76,27 +77,32 @@ function chromiumPath() {
     const scr = await page.evaluate(() => window.__test.screen());
     if (scr !== "gioco") errors.push(code + ": «Empezar» no abrió la misión (" + scr + ")");
     // back to the week: the same mission goes straight on
-    await page.evaluate((w) => { const b = document.querySelector("[data-tab='percorso']"); if (b) b.click(); }, W);
+    await page.evaluate((w) => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); }, W);
     await page.waitForTimeout(300);
     await click('.dot[data-week="' + W + '"]') || await click('[data-week="' + W + '"]');
+    await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForTimeout(300);
+    await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.click(sel);
     await page.waitForTimeout(300);
     if (await page.$("#stratsheet")) errors.push(code + ": la estrategia volvió a aparecer la misma semana");
     const toWeek = async () => {
-      await page.evaluate(() => { const b = document.querySelector("[data-tab='percorso']"); if (b) b.click(); });
-      await page.waitForTimeout(300);
+      await page.evaluate(() => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); });
+      await page.waitForTimeout(700);
       await click('.dot[data-week="' + W + '"]');
-      await page.waitForTimeout(300);
+      await page.waitForTimeout(700);
     };
     // «Superá la semana»: without a vote the first time, it asks «¿Te sirvió?» once more
     const ps = '.mission[data-m="play"]';
     await toWeek();
+    const otroDia = () => page.evaluate(() => { window.__test.state().strat.day = ""; });      // one a day at most: as if it were tomorrow
     if (await page.$(ps)) {
+      await otroDia();
       await page.click(ps); await page.waitForTimeout(300);
       if (!(await page.$("#stratsheet"))) errors.push(code + ": «Superá la semana» sin estrategia");
       else { await page.click("#stratgo"); await page.waitForTimeout(300); }
       await toWeek();
+      await otroDia();
       await page.click(ps); await page.waitForTimeout(300);
       const again = await page.$eval("#stratsheet .strat-vote", e => e.textContent).catch(() => "");
       if (!/¿Te sirvió\?/.test(again)) errors.push(code + ": sin voto, no volvió a preguntar «¿Te sirvió?» (" + again + ")");
@@ -109,9 +115,10 @@ function chromiumPath() {
     } else errors.push(code + ": la semana no tiene «Superá la semana»");
     // turned off in the settings: Dominala, not seen yet, goes straight on
     await page.evaluate(() => { window.Estrategia.setOff(window.__test.state(), true); });
-    await page.evaluate(() => { const b = document.querySelector("[data-tab='percorso']"); if (b) b.click(); });
+    await page.evaluate(() => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); });
     await page.waitForTimeout(300);
     await click('.dot[data-week="' + W + '"]') || await click('[data-week="' + W + '"]');
+    await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; }));
     await page.waitForTimeout(300);
     if (await page.$('.mission[data-m="play2"]:not(.done)')) {
       await page.click('.mission[data-m="play2"]');
