@@ -338,7 +338,7 @@ WEEKS = [
     # ---------------- Estação 3: Mar Aberto (B1 -> B2) ----------------
     dict(w=27, title="Futuro do subjuntivo", level="B1",
          focus="La forma que el español perdió: quando eu for, se você quiser.",
-         keys=["Raíz de la 3.ª plural del perfeito sin -ram: fizeram → fizer, foram → for.",
+         keys=["Raíz de la 3.ª plural del perfeito sin -am: fizeram → fizer, foram → for.",
                "quando, se, assim que, enquanto, como, onde + futuro próximo.",
                "Se você quiser, a gente vai (si querés…); quando eu chegar, te ligo.",
                "Regulares: falar → quando eu falar (igual al infinitivo)."],

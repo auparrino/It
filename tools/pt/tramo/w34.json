@@ -105,16 +105,8 @@
     ],
     "hunt": {
       "label": "Toque nos conectores (adversativos, explicativos, conclusivos…)",
-      "targets": [
-        "entanto",
-        "aliás",
-        "conseguinte",
-        "contudo",
-        "todavia",
-        "porém",
-        "embora",
-        "portanto"
-      ]
+      "targets": ["entanto", "aliás", "conseguinte", "contudo", "todavia", "porém", "embora", "portanto", "mas"],
+      "neutral": ["no", "por", "ou", "seja", "além", "disso", "dessa", "forma", "afinal", "inclusive"]
     }
   },
   "ascolto": {

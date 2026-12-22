@@ -1277,7 +1277,7 @@
    "type": "cloze",
    "stem": "L'abito è ___ lana.",
    "answer": "di",
-   "alt": [],
+   "alt": ["in"],
    "drop": false,
    "note": "El material va con *di*: *di lana*, como en castellano."
   },
@@ -2522,9 +2522,7 @@
    "type": "translate",
    "stem": "muy",
    "answer": "molto",
-   "alt": [
-    "assai"
-   ],
+   "alt": ["assai", "tanto"],
    "drop": false,
    "note": "*molto* delante de un adjetivo o adverbio no cambia (*molto bene*); delante de un sustantivo concuerda (*molti amici*)."
   },

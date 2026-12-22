@@ -3695,7 +3695,11 @@
       "afirmou",
       "acrescentou",
       "lembrou",
-      "perguntamos"
+      "perguntamos",
+      "disse"
+     ],
+     "skip": [
+      "disse sem"
      ]
     }
    },
@@ -4119,7 +4123,9 @@
       "diz-se",
       "discute-se",
       "perde-se",
-      "procura-se"
+      "procura-se",
+      "passa-se",
+      "gratifica-se"
      ]
     }
    },
@@ -4963,7 +4969,20 @@
       "todavia",
       "porém",
       "embora",
-      "portanto"
+      "portanto",
+      "mas"
+     ],
+     "neutral": [
+      "no",
+      "por",
+      "ou",
+      "seja",
+      "além",
+      "disso",
+      "dessa",
+      "forma",
+      "afinal",
+      "inclusive"
      ]
     }
    },
@@ -5377,7 +5396,12 @@
       "namora",
       "confiava",
       "gostam",
-      "pensa"
+      "pensa",
+      "confia",
+      "esqueceu",
+      "lembra",
+      "recorreu",
+      "desconfiava"
      ]
     }
    },
@@ -6239,7 +6263,8 @@
       "medeia",
       "rastreia",
       "mantido",
-      "prevê"
+      "prevê",
+      "prever"
      ]
     }
    },
@@ -7145,6 +7170,49 @@
       "implementação",
       "fortalecimento",
       "acompanhamento"
+     ],
+     "neutral": [
+      "decisão",
+      "escolha",
+      "escuta",
+      "abandono",
+      "abandonos",
+      "exigência",
+      "relação",
+      "situação",
+      "pertencimento",
+      "isolamento",
+      "sentimento",
+      "permanência",
+      "discussão",
+      "apresentação",
+      "recomendações",
+      "limitações",
+      "motivações",
+      "avaliações",
+      "investigação",
+      "compreensão",
+      "concentração",
+      "sobreposição",
+      "desistência",
+      "adaptação",
+      "produção",
+      "orientação",
+      "divulgação",
+      "constatação",
+      "construção",
+      "percepção",
+      "criação",
+      "reformulação",
+      "inclusão",
+      "participação",
+      "replicação",
+      "generalização",
+      "restrição",
+      "acolhimento",
+      "nivelamento",
+      "trancamento",
+      "consentimento"
      ]
     }
    },
@@ -7584,6 +7652,25 @@
       "escrevera",
       "cumprira",
       "quisera"
+     ],
+     "neutral": [
+      "viera",
+      "chegara",
+      "reconhecera",
+      "apresentara",
+      "pedira",
+      "deixara",
+      "tirara",
+      "fora",
+      "durara",
+      "recebera",
+      "concluíra",
+      "tornara",
+      "passara",
+      "confessara",
+      "encontrara",
+      "aprendera",
+      "dera"
      ]
     }
    },
@@ -8015,6 +8102,21 @@
       "sendo",
       "voltando",
       "publicada"
+     ],
+     "neutral": [
+      "fazendo",
+      "empilhados",
+      "convencido",
+      "lida",
+      "espremida",
+      "zumbindo",
+      "anunciando",
+      "dizendo-se",
+      "interrompendo",
+      "disputando",
+      "piscando",
+      "carregando",
+      "montadas"
      ]
     }
    },
@@ -8471,7 +8573,13 @@
       "venho",
       "respeitosamente",
       "atenciosamente",
-      "cordialmente"
+      "cordialmente",
+      "senhores"
+     ],
+     "neutral": [
+      "vossa",
+      "olá",
+      "sa"
      ]
     }
    },
@@ -8933,6 +9041,40 @@
       "concurseiro",
       "cicloativista",
       "maratonar"
+     ],
+     "neutral": [
+      "filhinho",
+      "trabalhinho",
+      "cedinho",
+      "quentinho",
+      "obrigadinho",
+      "minutinho",
+      "salgadinha",
+      "jeitinho",
+      "calcinha",
+      "folhinha",
+      "filmão",
+      "jantarzão",
+      "narigão",
+      "livrão",
+      "espertalhão",
+      "cartão",
+      "portão",
+      "salão",
+      "desligar",
+      "descongelar",
+      "desmatar",
+      "reler",
+      "refazer",
+      "pré-estreia",
+      "pós-graduação",
+      "hipercomplicado",
+      "megaliquidação",
+      "lacração",
+      "padeiro",
+      "sapateiro",
+      "printar",
+      "zapear"
      ]
     }
    },
@@ -9382,7 +9524,8 @@
       "vaso",
       "larga",
       "propina",
-      "brincar"
+      "brincar",
+      "esquisita"
      ]
     }
    },
@@ -9826,7 +9969,14 @@
       "kota",
       "candengue",
       "machimbombo",
-      "maningue"
+      "maningue",
+      "rapariga",
+      "facto"
+     ],
+     "neutral": [
+      "casa",
+      "de",
+      "banho"
      ]
     }
    },
@@ -10296,7 +10446,17 @@
       "poderia",
       "deveríamos",
       "parece-me",
-      "possível"
+      "possível",
+      "poderiam",
+      "deveria"
+     ],
+     "neutral": [
+      "pode",
+      "parece",
+      "sugerem",
+      "tende",
+      "seria",
+      "dúvida"
      ]
     }
    },
@@ -10730,6 +10890,16 @@
       "rebate",
       "destacar",
       "conclui"
+     ],
+     "neutral": [
+      "resume",
+      "lembram",
+      "defende",
+      "afirma",
+      "recomenda",
+      "sugerem",
+      "indica",
+      "afirmar"
      ]
     }
    },
@@ -11182,7 +11352,13 @@
       "cadê",
       "beleza",
       "bora",
-      "blz"
+      "blz",
+      "bjs"
+     ],
+     "neutral": [
+      "relaxa",
+      "tipo",
+      "oi"
      ]
     }
    },
@@ -11641,7 +11817,15 @@
       "linguiça",
       "dentes",
       "galho",
-      "letra"
+      "letra",
+      "vaquinha",
+      "eira",
+      "beira"
+     ],
+     "neutral": [
+      "língua",
+      "pé",
+      "sono"
      ]
     }
    },

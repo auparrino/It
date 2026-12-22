@@ -131,7 +131,7 @@ WEEK = {
                     ["Wenn die Zahlung nicht eingeht, …", "Sollte die Zahlung nicht eingehen, …"],
                 ]},
                 "ex": [
-                    ["Ich *wäre* Ihnen dankbar, wenn Sie mir die Unterlagen bis Freitag zusenden *könnten*.", "Le agradecería que me enviara la documentación antes del viernes."],
+                    ["Ich *wäre* Ihnen dankbar, wenn Sie mir die Unterlagen bis Freitag zusenden *könnten*.", "Le agradecería que me enviara la documentación a más tardar el viernes."],
                     ["*Hiermit beantrage ich* die Verlängerung meiner Aufenthaltserlaubnis.", "Por la presente solicito la prórroga de mi permiso de residencia."],
                     ["*Sollten Sie* weitere Unterlagen *benötigen*, lassen Sie es mich bitte wissen.", "Si necesitara más documentación, hágamelo saber, por favor."],
                     ["Für Rückfragen *stehe ich Ihnen* gern *zur Verfügung*.", "Quedo a su disposición para cualquier consulta."],

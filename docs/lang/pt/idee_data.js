@@ -75,7 +75,7 @@
 
     { id: "i-03", series: "idee", week: 3, level: "A1", emoji: "🌊", title: "Lisboa, 1755: a terra treme",
       tema: "historia", grammar: "artículos y contracciones (do, da, no, na, nas, das, dos)",
-      text: "Lisboa, sábado, 1 de novembro de 1755, dia de Todos os Santos. É de manhã, e as igrejas da cidade estão cheias.\n\n" +
+      text: "Lisboa, sábado, 1º de novembro de 1755, dia de Todos os Santos. É de manhã, e as igrejas da cidade estão cheias.\n\n" +
         "De repente, a terra treme. As casas caem, e o pânico está nas ruas. Muitas pessoas correm para o rio, mas o rio não é um lugar seguro: pouco depois chega uma onda enorme. E depois, o fogo.\n\n" +
         "Os mortos são dezenas de milhares. Lisboa, a capital de um império, é uma ruína.\n\n" +
         "O ministro Sebastião José de Carvalho e Melo, o futuro Marquês de Pombal, está no centro da reconstrução. A Baixa nova é racional: ruas retas, casas iguais e uma estrutura de madeira contra os terremotos.\n\n" +
@@ -235,14 +235,14 @@
 
     { id: "i-10", series: "idee", week: 10, level: "A2", emoji: "👑", title: "O rei que mora no Rio",
       tema: "historia", grammar: "el presente, los posesivos y los demostrativos",
-      text: "Em 1808 a cidade do Rio de Janeiro recebe uma visita que ninguém espera: o rei de Portugal, sua família e toda a sua corte. Eles fogem de Napoleão, que invade o seu país.\n\n" +
-        "Este fato muda a história do Brasil. Naquele tempo o Brasil é uma colônia e não pode ter fábricas, jornais nem universidades. Agora o rei mora aqui, e esta cidade é a capital do império português. Dom João abre os portos aos navios de outros países, cria um banco, uma biblioteca e um jardim botânico.\n\n" +
+      text: "Em 1808 a cidade do Rio de Janeiro recebe uma visita que ninguém espera: o príncipe regente de Portugal (o futuro rei Dom João), sua família e toda a sua corte. Eles fogem de Napoleão, que invade o seu país.\n\n" +
+        "Este fato muda a história do Brasil. Naquele tempo o Brasil é uma colônia e não pode ter fábricas, jornais nem universidades. Agora o príncipe mora aqui, e esta cidade é a capital do império português. Dom João abre os portos aos navios de outros países, cria um banco, uma biblioteca e um jardim botânico.\n\n" +
         "Muitos brasileiros pensam: «Esta terra é nossa. Por que as decisões vêm de Lisboa?» Em 1821 o rei volta para Portugal, mas seu filho Pedro fica. Um ano depois, o Brasil é um país independente, e aquele filho é o seu primeiro imperador.",
-      gloss: { ninguém: "nadie", rei: "rey", corte: "corte (la gente que vive con el rey)", fogem: "huyen", fato: "hecho",
+      gloss: { ninguém: "nadie", rei: "rey", príncipe: "príncipe", regente: "regente (gobierna en nombre de su madre, la reina)", corte: "corte (la gente que vive con el rey)", fogem: "huyen", fato: "hecho",
                jornais: "diarios", portos: "puertos", navios: "barcos", cria: "crea", terra: "tierra", fica: "se queda",
                muda: "cambia", mora: "vive", vêm: "vienen", imperador: "emperador", fábricas: "fábricas", espera: "espera" },
       questions: [
-        ["¿Por qué el rey de Portugal va a Río?", ["porque Napoleón invade su país", "porque quiere conocer Brasil", "porque los brasileños lo llaman"], "porque Napoleón invade su país"],
+        ["¿Por qué el príncipe regente de Portugal va a Río?", ["porque Napoleón invade su país", "porque quiere conocer Brasil", "porque los brasileños lo llaman"], "porque Napoleón invade su país"],
         ["¿Qué hace Dom João en Brasil?", ["abre los puertos y crea un banco", "cierra los diarios", "declara la independencia"], "abre los puertos y crea un banco"],
         ["¿Quién es el primer emperador de Brasil?", ["Pedro, el hijo del rey", "Dom João", "Napoleón"], "Pedro, el hijo del rey"]
       ],

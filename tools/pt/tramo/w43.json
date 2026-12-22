@@ -48,7 +48,8 @@
     ],
     "hunt": {
       "label": "Toque nas fórmulas de saudação, tratamento e despedida da correspondência formal",
-      "targets": ["prezado", "prezada", "prezados", "caro", "senhoria", "excelência", "senhor", "senhora", "venho", "respeitosamente", "atenciosamente", "cordialmente"]
+      "targets": ["prezado", "prezada", "prezados", "caro", "senhoria", "excelência", "senhor", "senhora", "venho", "respeitosamente", "atenciosamente", "cordialmente", "senhores"],
+      "neutral": ["vossa", "olá", "sa"]
     }
   },
   "ascolto": {

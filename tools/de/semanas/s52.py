@@ -77,7 +77,7 @@ WEEK = {
                 ],
                 "warn": "*hätte … sollen*: con dos infinitivos, el auxiliar va **antes** en la subordinada: *…, dass du mich **hättest** anrufen sollen*. Y no mezcles los dos irreales: *Wenn ich Zeit gehabt hätte* (pasado) no es *Wenn ich Zeit hätte* (presente).",
                 "q": [
-                    q("Completá: *Die Politiker sagten, sie ___ keine Lösung gefunden.*", "hätten", ["hätten", "haben", "habe"]),
+                    q("Completá como en un diario (Konjunktiv de reemplazo): *Die Politiker sagten, sie ___ keine Lösung gefunden.*", "hätten", ["hätten", "haben", "habe"]),
                     q("Completá: *Du ___ mich anrufen sollen!*", "hättest", ["hättest", "würdest", "wärst"]),
                 ],
             },

@@ -66,7 +66,7 @@ LESSONS = {
 
  {"h": "La trampa: ver, vir, ser e ir",
   "q": [{"prompt": "«Cuando veas a Bia, dale un beso.» → Quando você ___ a Bia, dá um beijo nela.", "answer": "vir", "options": ["vir", "ver", "vier"]},
-        {"prompt": "«Si venís al Río…» → Se você ___ ao Rio…", "answer": "vier", "options": ["vier", "vir", "vem"]}],
+        {"prompt": "«Si venís a Río…» → Se você ___ ao Rio…", "answer": "vier", "options": ["vier", "vir", "vem"]}],
   "r": "*ver → viram → vir*; *vir → vieram → vier*. Y *ser* e *ir* "
        "comparten *for*: *quando eu for rico*, *quando eu for ao Rio*.",
   "ex": [["Se você *vir* o Rafa, fala com ele.", "Si ves a Rafa, hablá con él."],
@@ -126,7 +126,7 @@ LESSONS = {
   "more": ["En presente, *dá para* (*dá pra*) + infinitivo = se puede: "
            "*dá pra ir a pé*, *não dá para mudar*.",
            "Este tiempo aparece en contratos y leyes (*quem infringir…*, "
-           "*caso haja…*), y el español jurídico todavía tiene su gemelo: "
+           "*se houver…*), y el español jurídico todavía tiene su gemelo: "
            "«el que infringiere». En portugués está vivo en la calle: *se "
            "Deus quiser*, *quando der*, *seja o que for*."]},
 ]},
@@ -996,7 +996,7 @@ LESSONS = {
           "ya compara. Decí *prefiro praia a montanha*."},
 
  {"h": "namorar, casar, sonhar, pensar",
-  "q": [{"prompt": "«Bia está de novia con Rafa.» → A Bia ___ o Rafa.", "answer": "namora", "options": ["namora", "namora com", "namora a"]},
+  "q": [{"prompt": "Norma culta: «Bia está de novia con Rafa.» → A Bia ___ o Rafa.", "answer": "namora", "options": ["namora", "namora com", "namora a"]},
         {"prompt": "«Sueño con una casa en Río.» → Sonho ___ uma casa no Rio.", "answer": "com", "options": ["em", "com", "de"]}],
   "r": "*namorar alguém* (sin *com*), *casar com*, *sonhar com* (alguien, "
        "algo, o + infinitivo), *sonhar em* + infinitivo también, *pensar em*.",
@@ -1506,7 +1506,7 @@ LESSONS = {
 
  {"h": "Regencia y crase",
   "q": [{"prompt": "Vou ___ Lapa hoje à noite.", "answer": "à", "options": ["à", "a", "na"]},
-        {"prompt": "A Bia namora ___ Rafa.", "answer": "o", "options": ["o", "com o", "ao"]}],
+        {"prompt": "Norma culta: A Bia namora ___ Rafa.", "answer": "o", "options": ["o", "com o", "ao"]}],
   "r": "*assistir a, obedecer a, preferir X a Y, namorar alguém, casar "
        "com*. Crase = *a* + *a*: si con masculino queda *ao*, va *à*.",
   "ex": [["Assisti *ao* jogo.", "Vi el partido."],

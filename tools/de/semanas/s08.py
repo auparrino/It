@@ -40,7 +40,7 @@ WEEK = {
                     ["Am Montag *kaufe* ich *ein*.", "El lunes hago las compras."],
                     ["Wann *rufst* du Anna *an*?", "¿Cuándo llamás a Anna?"],
                 ],
-                "warn": "«Ich aufstehe» no existe. En presente el prefijo nunca queda pegado: *Ich stehe auf*. Y va realmente al **final**, después de todo lo demás: *Ich stehe am Montag um sechs Uhr auf*.",
+                "warn": "«Ich aufstehe» no existe. En una oración simple en presente el prefijo no queda pegado: *Ich stehe auf*. Y va realmente al **final**, después de todo lo demás: *Ich stehe am Montag um sechs Uhr auf*.",
                 "tip": "En el diccionario y en el infinitivo se ven juntos: *aufstehen*. El acento cae siempre en el prefijo: *AUFstehen, EINkaufen*.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich stehe um sieben Uhr auf.", ["Ich stehe um sieben Uhr auf.", "Ich aufstehe um sieben Uhr.", "Ich stehe auf um sieben Uhr."]),
@@ -229,7 +229,7 @@ WEEK = {
         cz(0, "Escribí el verbo entero en infinitivo.", "Kannst du heute ___? (hacer las compras)", "einkaufen", note="Con modal: infinitivo entero al final."),
         cz(0, "Escribí la forma de *abholen* (la parte que se conjuga).", "Ich ___ dich um acht Uhr ab.", "hole", note="*abholen* → *ich hole … ab*."),
         tr(0, "Me levanto a las siete.", "Ich stehe um sieben Uhr auf.", ["Ich stehe um sieben Uhr auf.", "Um sieben Uhr stehe ich auf.", "Ich stehe um sieben auf.", "Um sieben stehe ich auf."], "*aufstehen*: *auf* al final."),
-        tr(0, "Él mira tele a la noche.", "Er sieht am Abend fern.", ["Er sieht am Abend fern.", "Am Abend sieht er fern."], "*fernsehen* → *er sieht … fern*."),
+        tr(0, "Él mira tele a la noche.", "Er sieht am Abend fern.", ["Er sieht am Abend fern.", "Am Abend sieht er fern.", "Er sieht abends fern.", "Abends sieht er fern."], "*fernsehen* → *er sieht … fern*."),
         tr(0, "El sábado hacemos las compras.", "Am Samstag kaufen wir ein.", ["Am Samstag kaufen wir ein.", "Wir kaufen am Samstag ein."], "Tiempo, verbo, sujeto… prefijo al final."),
         li(0, "einkaufen", ["einkaufen", "verkaufen", "abkaufen"], "*einkaufen* = hacer las compras; *verkaufen* = vender."),
         # parte 0 — más verbos que cambian la vocal

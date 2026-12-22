@@ -662,7 +662,7 @@
      ]
     ],
     "hunt": {
-     "label": "Tocá los conectores",
+     "label": "Tocá los conectores de una sola palabra",
      "targets": [
       "eppure",
       "innanzitutto",
@@ -5079,7 +5079,9 @@
       "sarebbe",
       "avesse",
       "avrebbe",
-      "avrebbero"
+      "avrebbero",
+      "vivevano",
+      "temevano"
      ]
     }
    },
@@ -5425,7 +5427,7 @@
      "asseverate": "juradas (ante un funcionario)",
      "file": "filas",
      "timbri": "sellos",
-     "anagrafe": "registro civil",
+     "anagrafe": "padrón de residentes (la oficina del Comune que lo lleva)",
      "sportello": "ventanilla",
      "prenotare": "sacar turno",
      "scoraggiare": "desanimar",
@@ -6501,6 +6503,17 @@
       "avvalersi",
       "attenuti",
       "fidarsi"
+     ],
+     "neutral": [
+      "invita",
+      "serviva",
+      "fatica",
+      "aiuta",
+      "spinge",
+      "cominciato",
+      "accetta",
+      "richiede",
+      "tiene"
      ]
     }
    },
@@ -9222,6 +9235,10 @@
       "l'hanno",
       "l'abbiamo",
       "l'ha"
+     ],
+     "neutral": [
+      "ce",
+      "ne"
      ]
     }
    },
@@ -9751,7 +9768,7 @@
      ]
     ],
     "hunt": {
-     "label": "Tocá los conectores textuales (dunque, pertanto, tuttavia…)",
+     "label": "Tocá los conectores textuales de una sola palabra (dunque, pertanto, tuttavia…)",
      "targets": [
       "dunque",
       "pertanto",

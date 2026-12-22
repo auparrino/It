@@ -394,7 +394,7 @@ le(W, 0, "Independência ou morte?",
    "tivesse vindo",
    "Hipótesis sobre el pasado: *se* + *tivesse* + participio. El participio de *vir* es *vindo* (igual "
    "que el gerundio): *tivesse vindo*.")
-le(W, 1, "Independência ou morte?", "Espero que você não ___ (arrepender-se) de ter vindo.",
+le(W, 1, "Independência ou morte?", "Espero que você não ___ (arrepender-se) de ter vindo. (que no te hayas arrepentido)",
    "tenha se arrependido",
    "*Espero que* + algo ya pasado: perfeito do subjuntivo, *tenha* + participio. El *se* va entre los "
    "dos verbos, como se habla en Brasil.", alt=["se tenha arrependido", "tenha-se arrependido"])

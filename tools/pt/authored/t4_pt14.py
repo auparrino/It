@@ -607,7 +607,7 @@ li(W, 1, T_LI, "Esse é o cara de quem eu te falei.", ["de quem", "que"], "de qu
 di(W, 0, "A rua onde eu moro tem um sobrado azul.",
    "*Onde* = en el que: el relativo de lugar, como «donde». Un *sobrado* es una casa de dos plantas.")
 tr(W, None, T_FA, "Vivimos en un dúplex cerca de la playa.",
-   _x(["A gente mora", "Nós moramos", "Moramos"], [" num sobrado", " em um sobrado"], [" perto da praia"]),
+   _x(["A gente mora", "Nós moramos", "Moramos"], [" num sobrado", " em um sobrado", " num duplex", " num dúplex"], [" perto da praia"]),
    "Una casa de dos plantas es *sobrado*; no tiene nada que ver con «sobrar» (*sobra*). *Em* + *um* = *num*.")
 tr(W, 0, T_FA, "La cartuchera que me regalaste es hermosa.",
    _x(["O estojo que você me deu", "O estojo que você me deu de presente", "O estojo que você me presenteou"],

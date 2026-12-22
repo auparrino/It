@@ -198,7 +198,7 @@ WEEK = {
                     ["Wir fragen *den Polizisten*.", "Le preguntamos al policía."],
                     ["Ich schreibe *Herrn* Müller eine Mail.", "Le escribo un mail al señor Müller."],
                 ],
-                "warn": "*Ich frage den Kollege* está mal: la *-n* va también en el sustantivo, no alcanza con el artículo: *den Kollegen*. Y *Herr* la lleva siempre fuera del sujeto, también en sobres y mails: *an Herrn Weber*, *Ich danke Herrn Weber*; solo el sujeto es *Herr Weber*.",
+                "warn": "*Ich frage den Kollege* está mal: la *-n* va también en el sustantivo, no alcanza con el artículo: *den Kollegen*. Y *Herr* la lleva siempre fuera del sujeto, también en sobres y mails: *an Herrn Weber*, *Ich danke Herrn Weber*; solo el sujeto y el saludo son *Herr Weber* (*Guten Tag, Herr Weber!*, *Sehr geehrter Herr Weber*).",
                 "tip": "Si es un masculino de persona terminado en *-e*, casi seguro es de este grupo. En el diccionario aparecen así: *der Kollege, -n, -n*.",
                 "more": ["*der Name* va casi igual (*den Namen, dem Namen*), pero en genitivo es *des Namens*: lo ves en la semana 26."],
                 "q": [
@@ -242,7 +242,7 @@ WEEK = {
         cz(0, "Escribí el plural en dativo.", "Wir geben den ___ Geschenke. (Kinder)", "Kindern", note="Dativo plural: *-n*. " + MAY),
         cz(0, "Escribí el plural en dativo.", "Ich danke meinen ___. (Freunde)", "Freunden", note="*die Freunde → den Freunden*."),
         tr(0, "Le regalo un libro a mi mamá.", "Ich schenke meiner Mutter ein Buch.", ["Ich schenke meiner Mutter ein Buch.", "Ich schenke meiner Mama ein Buch."], "Persona en dativo (*meiner Mutter*) antes de la cosa."),
-        tr(0, "Ayudamos a los chicos.", "Wir helfen den Kindern.", note="*helfen* + dativo plural: *den Kindern*."),
+        tr(0, "Ayudamos a los chicos.", "Wir helfen den Kindern.", ["Wir helfen den Kindern.", "Wir haben den Kindern geholfen."], "*helfen* + dativo plural: *den Kindern*."),
         tr(0, "¿A quién le das la llave?", "Wem gibst du den Schlüssel?", note="*Wem?* + verbo + sujeto + acusativo."),
         ty(0, "Escribí la pregunta del dativo.", "«¿A quién?» (le das algo)", "Wem?", ["Wem?", "Wem"], "*Wem?* termina en *-m*, como *dem*."),
         ch(0, "Elegí la pregunta.", "___ besuchst du am Sonntag? – Meine Oma.", "Wen", ["Wen", "Wem", "Wer"], "*besuchen* lleva objeto directo (acusativo): *Wen?*, como *den*. El «a quién» castellano no distingue; el alemán sí."),
@@ -256,7 +256,7 @@ WEEK = {
         ch(0, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich frage den Kollege.", ["Ich frage den Kollege.", "Ich frage den Kollegen.", "Der Kollege fragt mich."], "Objeto → *den Kollegen*: la *-n* también va en el sustantivo. Solo el sujeto queda *der Kollege*."),
         ch(0, "Elegí la forma.", "Ich schreibe ___ Müller eine Mail.", "Herrn", ["Herrn", "Herr", "Herren"], "Dativo singular de *der Herr*: *Herrn*. *Herren* es el plural («señores»)."),
         tr(0, "Le escribo al señor Müller.", "Ich schreibe Herrn Müller.", ["Ich schreibe Herrn Müller.", "Ich schreibe Herrn Müller eine Mail.", "Ich schreibe Herrn Müller eine E-Mail.", "Ich schreibe an Herrn Müller."], "«al señor» = dativo: *Herrn* (con *-n*), sin artículo delante del apellido."),
-        tr(0, "Le preguntamos al turista.", "Wir fragen den Touristen.", None,"*fragen* va con acusativo (aunque en castellano digas «le») y *der Tourist* suma *-en*: *den Touristen*."),
+        tr(0, "Le preguntamos al turista.", "Wir fragen den Touristen.", ["Wir fragen den Touristen.", "Wir haben den Touristen gefragt."],"*fragen* va con acusativo (aunque en castellano digas «le») y *der Tourist* suma *-en*: *den Touristen*."),
         # parte 1 — pronombres y verbos con dativo
         ch(1, "Elegí el pronombre.", "Kannst du ___ helfen? (a mí)", "mir", ["mir", "mich", "ich"], "*helfen* + dativo: *mir*."),
         ch(1, "Elegí el pronombre.", "Ich danke ___. (a usted)", "Ihnen", ["Ihnen", "Sie", "Ihr"], "*danken* + dativo; usted en dativo: *Ihnen*."),
@@ -281,7 +281,7 @@ WEEK = {
         cz(1, "Escribí la forma de *helfen*.", "Mein Bruder ___ mir immer bei den Hausaufgaben.", "hilft", note="*helfen* cambia *e → i* con *er*: *er hilft*. Y va con dativo: *mir*."),
         tr(1, "¡Ayudame! (a un amigo)", "Hilf mir!", ["Hilf mir!", "Hilf mir bitte!", "Bitte hilf mir!"], "Imperativo con *du*: *du hilfst → Hilf!* (el *e → i* se queda). En castellano «ayudame» lleva «me», pero en alemán es dativo: *mir*, no «mich»."),
         ch(1, "Encontrá el error.", "¿Qué oración tiene un error?", "Hilf mich, bitte!", ["Hilf mich, bitte!", "Hilf mir, bitte!", "Er hilft uns."], "*helfen* va con dativo: *Hilf mir!*. «Hilf mich» calca el «ayudame» castellano."),
-        tr(1, "¿Te gusta la torta?", "Schmeckt dir die Torte?", ["Schmeckt dir die Torte?", "Schmeckt dir der Kuchen?"], "Para la comida, *schmecken* + dativo."),
+        tr(1, "¿Te gusta la torta?", "Schmeckt dir die Torte?", ["Schmeckt dir die Torte?", "Schmeckt dir der Kuchen?", "Magst du die Torte?", "Magst du den Kuchen?", "Magst du Torte?", "Magst du Kuchen?"], "Para la comida, *schmecken* + dativo."),
         tr(1, "La valija es mía.", "Der Koffer gehört mir.", ["Der Koffer gehört mir.", "Das ist mein Koffer.", "Der Koffer ist meiner."], "*gehören* + dativo: *mir*."),
         # parte 2 — dos objetos
         ch(2, "Elegí el orden correcto.", "(Le regalo flores a mi novia.)", "Ich schenke meiner Freundin Blumen.", ["Ich schenke meiner Freundin Blumen.", "Ich schenke meine Freundin Blumen.", "Ich schenke Blumen zu meiner Freundin."], "Persona en dativo (*meiner*) antes de la cosa."),

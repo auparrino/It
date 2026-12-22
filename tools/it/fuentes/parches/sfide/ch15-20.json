@@ -787,8 +787,8 @@
     "type": "cloze",
     "stem": "un cappello ___ paglia (un sombrero de paja)",
     "answer": "di",
-    "alt": [],
-    "note": "Di indica el material: di paglia."
+    "alt": ["in"],
+    "note": "Di indica el material: di paglia. También se dice in paglia."
    },
    {
     "label": "e",
@@ -1247,8 +1247,8 @@
     "type": "cloze",
     "stem": "Le chiavi sono dietro ___ te.",
     "answer": "di",
-    "alt": [],
-    "note": "Delante de un pronombre, dietro lleva di."
+    "alt": ["a"],
+    "note": "Delante de un pronombre, dietro lleva di; también se dice dietro a te."
    },
    {
     "label": "e",
@@ -1743,8 +1743,8 @@
     "type": "cloze",
     "stem": "Io studio legge ___ mia sorella studia architettura. (pero)",
     "answer": "ma",
-    "alt": [],
-    "note": "*ma* opone dos ideas, como «pero»."
+    "alt": ["però"],
+    "note": "Ma y però valen los dos: oponen una cosa a la otra, como «pero»."
    },
    {
     "label": "b",

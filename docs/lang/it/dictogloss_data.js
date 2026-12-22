@@ -292,8 +292,8 @@
 
     { week: 30, level: "B2", title: "Quello che volevano i miei",
       es: "Lo que los padres querían para el narrador cuando era chico, lo que él deseaba, y lo que hoy desea para sus hijos.",
-      text: "Da piccolo i miei genitori volevano che studiassi medicina e che diventassi un bravo dottore, come lo zio. Mia madre sperava che imparassi il pianoforte e mi mandava a lezione ogni pomeriggio. Io, invece, desideravo che mi lasciassero giocare a calcio con gli amici fino a sera. Non sapevo che avessero già parlato con un'insegnante di musica. Oggi vorrei che i miei figli scegliessero da soli, senza pressioni, e che fossero felici. Magari avessi avuto io la stessa libertà!",
-      chunks: ["da piccolo", "volevano che studiassi", "fino a sera", "non sapevo che avessero", "vorrei che", "magari avessi avuto"],
+      text: "Quando ero piccolo, i miei genitori volevano che studiassi medicina e che diventassi un bravo dottore, come lo zio. Mia madre sperava che imparassi il pianoforte e mi mandava a lezione ogni pomeriggio. Io, invece, desideravo che mi lasciassero giocare a calcio con gli amici fino a sera. Non sapevo che avessero già parlato con un'insegnante di musica. Oggi vorrei che i miei figli scegliessero da soli, senza pressioni, e che fossero felici. Magari avessi avuto io la stessa libertà!",
+      chunks: ["quando ero piccolo", "volevano che studiassi", "fino a sera", "non sapevo che avessero", "vorrei che", "magari avessi avuto"],
       keywords: ["genitori", "medicina", "dottore", "pianoforte", "calcio", "musica", "figli", "libertà"],
       gloss: {
         "da soli": "solos, por su cuenta",
@@ -399,8 +399,8 @@
 
     { week: 40, level: "C1", title: "Fare e lasciar fare",
       es: "Lo que el narrador hace hacer a otros (el auto, el pelo) y lo que deja hacer a sus hijos en casa (*arrangiarsi* = arreglárselas).",
-      text: "Quando la macchina si rompe, la faccio riparare dal meccanico sotto casa, perché io di motori non ne capisco niente. Ogni mese mi faccio tagliare i capelli da Gino, un barbiere che conosco da anni e che mi fa sempre ridere. A casa, invece, lascio fare molte cose ai miei figli: li lascio cucinare il sabato e faccio apparecchiare la tavola al più piccolo. Mia moglie dice che li faccio lavorare troppo, ma io penso che imparare ad arrangiarsi sia la cosa migliore. In fondo, nessuno mi ha mai fatto fare niente da piccolo, e me ne sono pentito.",
-      chunks: ["la faccio riparare", "non ne capisco niente", "mi faccio tagliare", "mi fa sempre ridere", "lascio fare", "me ne sono pentito"],
+      text: "Quando la macchina si rompe, la faccio riparare dal meccanico sotto casa, perché io di motori non ne capisco niente. Ogni mese mi faccio tagliare i capelli da Gino, un barbiere che conosco da anni e che mi fa sempre ridere. A casa, invece, lascio fare molte cose ai miei figli: li lascio cucinare il sabato e faccio apparecchiare la tavola al più piccolo. Mia moglie dice che li faccio lavorare troppo, ma io penso che imparare ad arrangiarsi sia la cosa migliore. In fondo, nessuno mi ha mai fatto fare niente da piccolo, e ne ho pagato le conseguenze.",
+      chunks: ["la faccio riparare", "non ne capisco niente", "mi faccio tagliare", "mi fa sempre ridere", "lascio fare", "ne ho pagato le conseguenze"],
       keywords: ["macchina", "meccanico", "capelli", "barbiere", "figli", "cucinare", "tavola", "moglie"],
       gloss: {
         "di motori non ne capisco niente": "de motores no entiendo nada",

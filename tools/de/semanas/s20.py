@@ -91,7 +91,7 @@ WEEK = {
                     ["*Nach der* Arbeit gehe ich *zur* Bank.", "Después del trabajo voy al banco."],
                     ["Kann ich *mit der* Karte bezahlen?", "¿Puedo pagar con tarjeta?"],
                 ],
-                "tip": "Se canta con la melodía de «El Danubio azul»: *aus-bei-mit, nach-seit-von-zu*. Y *gegenüber* (enfrente de) también va con dativo: *Die Post ist gegenüber **dem** Bahnhof*. Con pronombre va **detrás**: *Sie sitzt **mir gegenüber*** (se sienta enfrente mío), nunca «gegenüber mir».",
+                "tip": "Se canta con la melodía de «El Danubio azul»: *aus-bei-mit, nach-seit-von-zu*. Y *gegenüber* (enfrente de) también va con dativo: *Die Post ist gegenüber **dem** Bahnhof*. Con pronombre va **detrás**: *Sie sitzt **mir gegenüber*** (está sentada enfrente mío), nunca «gegenüber mir».",
                 "warn": "«Vivo con mis padres» (en su casa) es *bei meinen Eltern*, no «mit»: *mit* es compañía, *bei* es «en lo de».",
                 "q": [
                     q("Completá: *Ich fahre mit ___ Zug.*", "dem", ["dem", "den", "der"]),
@@ -346,7 +346,7 @@ WEEK = {
         ch(1, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich mache das für dir.", ["Ich mache das für dir.", "Ich komme mit dir.", "Ich gehe ohne dich."], "*für* es acusativo: *für dich*. *mit dir* (dativo) y *ohne dich* (acusativo) están bien."),
         tr(1, "Este regalo es de mi abuela y es para vos.", "Dieses Geschenk ist von meiner Oma und für dich.", ["Dieses Geschenk ist von meiner Oma und für dich.", "Das Geschenk ist von meiner Oma und für dich.", "Dieses Geschenk ist von meiner Großmutter und für dich.", "Das Geschenk ist von meiner Großmutter und für dich.", "Dieses Geschenk ist von meiner Oma und es ist für dich.", "Das Geschenk ist von meiner Oma und es ist für dich."], "«de» (de parte de) = *von* + dativo (*meiner*); «para vos» = *für* + acusativo (*dich*)."),
         cz(1, "Escribí el artículo.", "Die Post ist gegenüber ___ Bahnhof. (der Bahnhof)", "dem", note="*gegenüber* + dativo: *dem Bahnhof*."),
-        tr(1, "Ella se sienta enfrente mío.", "Sie sitzt mir gegenüber.", ["Sie sitzt mir gegenüber.", "Sie sitzt gegenüber von mir."], "Con pronombre, *gegenüber* va detrás: *mir gegenüber* (dativo). En el habla también se oye *gegenüber von mir*; «gegenüber mir» suena mal."),
+        tr(1, "Ella está sentada enfrente mío.", "Sie sitzt mir gegenüber.", ["Sie sitzt mir gegenüber.", "Sie sitzt gegenüber von mir."], "Con pronombre, *gegenüber* va detrás: *mir gegenüber* (dativo). En el habla también se oye *gegenüber von mir*; «gegenüber mir» suena mal."),
         # parte 1 — Wohin? Wo? Woher?
         cz(1, "Escribí la contracción.", "Ich kann nicht telefonieren, ich bin gerade ___ Arzt. (wo?)", "beim", note="Dónde, con persona o médico: *bei* → *beim Arzt*. Adónde sería *zum*; de dónde, *vom*."),
         ch(1, "Elegí.", "Woher kommt Lukas? – ___ Österreich.", "Aus", ["Aus", "Von", "Nach"], "País sin artículo: *nach* (adónde), *in* (dónde), *aus* (de dónde)."),
@@ -363,7 +363,7 @@ WEEK = {
         ch(2, "Elegí la preposición.", "Ich lerne ___ einem Jahr Deutsch.", "seit", ["seit", "vor", "für"], "Empezó hace un año y sigue: *seit* + presente."),
         ch(2, "Elegí la preposición.", "Das Büro ist ___ Freitag geschlossen. (hasta)", "bis", ["bis", "ab", "seit"], "Límite: *bis Freitag*. *ab Freitag* sería «a partir del viernes»."),
         cz(2, "Escribí la preposición.", "___ Montag ist das Büro wieder offen. (a partir del lunes)", "Ab", ["Ab", "ab"], "*ab* = a partir de. Con *seit* no: *seit* mira hacia atrás."),
-        cz(2, "Escribí la preposición.", "Der Termin ist ___ halb zehn.", "um", note="Hora exacta: *um*. Día: *am*; mes o estación: *im*."),
+        cz(2, "Escribí la preposición.", "Der Termin ist ___ halb zehn. (a las nueve y media en punto)", "um", note="Hora exacta: *um*. Día: *am*; mes o estación: *im*."),
         cz(2, "Escribí la preposición con artículo.", "___ Juli habe ich Urlaub.", "Im", ["Im", "im"], "Meses y estaciones: *im* (*in dem*): *im Juli, im Sommer*."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error

@@ -157,26 +157,35 @@
   }
 
   // Indices of the tokens the hunt is after.
+  // hunt.skip: «palabra siguiente» pairs that are homographs of a target (the
+  // article in «la nonna» when the hunt is after the pronoun «la»).
   function huntTargets(ep) {
-    var out = [];
-    allTokens(ep).forEach(function (t, i) {
+    var out = [], toks = allTokens(ep), skip = ep.hunt.skip || [];
+    toks.forEach(function (t, i) {
+      if (skip.length && skip.indexOf(bare(t) + " " + bare(toks[i + 1] || "")) >= 0) return;
       if (inList(ep.hunt.targets, bare(t)) ||
           inList(ep.hunt.targets, core(t))) out.push(i);
     });
     return out;
   }
 
+  // hunt.neutral: words one could defend (neither asked for nor an error).
+  function huntNeutral(ep) {
+    var n = ep.hunt.neutral || [];
+    return allTokens(ep).reduce(function (o, t, i) { if (n.indexOf(bare(t)) >= 0) o.push(i); return o; }, []);
+  }
+
   /* Caza: selected is a list of token indices.  Every miss and every false
      hit costs; the verdict follows the net share found. */
   function gradeHunt(ep, selected) {
-    var want = huntTargets(ep);
+    var want = huntTargets(ep), free = huntNeutral(ep);
     var hit = 0, wrong = 0;
     selected.forEach(function (i) {
-      if (want.indexOf(i) >= 0) hit++; else wrong++;
+      if (want.indexOf(i) >= 0) hit++; else if (free.indexOf(i) < 0) wrong++;
     });
     var score = Math.max(0, hit - wrong) / want.length;
     return {
-      score: score, hit: hit, wrong: wrong, total: want.length, targets: want,
+      score: score, hit: hit, wrong: wrong, total: want.length, targets: want, neutral: free,
       // the verdicts are the engine's keys (Engine.grade), shared by every exercise
       verdict: score >= 0.85 ? "giusto" : score >= 0.5 ? "quasi" : "sbagliato"
     };

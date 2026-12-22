@@ -211,7 +211,7 @@ W = 2
 ch(W, 0, "o limão → os ___", ["limões", "limãos", "limães"], "limões",
    "La mayoría de las palabras en -ão hacen -ões. Pista: en español es -ones (limones).")
 ch(W, 0, "o pão → os ___", ["pães", "pões", "pãos"], "pães",
-   "Pão → pães, como pan → panes. Cuando el español dice -anes, el portugués dice -ães.")
+   "Pão → pães, como pan → panes. Muchas veces, cuando el español dice -anes, el portugués dice -ães (ojo: vulcão → vulcões).")
 ch(W, 0, "a mão → as ___", ["mãos", "mões", "mães"], "mãos",
    "Mão → mãos, como mano → manos. Mães es otra palabra: las madres.")
 ch(W, 0, "o homem → os ___", ["homens", "homems", "homes"], "homens",
@@ -299,7 +299,7 @@ fx(W, 2, "espanol", "Hay um boteco aqui.", "Hay", "Tem",
 gd(W, 0, [["limão", "limões"], ["estação", "estações"], ["avião", "aviões"]], "pão → ___", "pães", "pões",
    "La mayoría hace -ões, pero pão → pães. El español te da la pista: pan → panes.")
 gd(W, 0, [["limão", "limões"], ["canção", "canções"], ["lição", "lições"]], "mão → ___", "mãos", "mões",
-   "Mão → mãos, como mano → manos. Los que en español hacen -anos van a -ãos.")
+   "Mão → mãos, como mano → manos. Casi todos los que en español hacen -anos van a -ãos (ojo: verão → verões).")
 gd(W, 0, [["animal", "animais"], ["jornal", "jornais"], ["hospital", "hospitais"]], "papel → ___", "papéis", "papais",
    "-al → -ais, pero -el → -éis, con tilde: papel → papéis. Papais son los papás.")
 
@@ -315,7 +315,7 @@ sc(W, 0, ["pão → pães (pan → panes)", "mão → mãos (mano → manos)", "
     "Depende del género: los femeninos hacen -ãos y los masculinos, -ões o -ães (limões, pães).",
     "Las palabras cortas hacen -ães y las largas -ões."],
    "Si en español el plural es -anes, -ães; si es -anos, -ãos; si es -ones, -ões.",
-   "El plural de -ão refleja la palabra latina, igual que el español: panes → pães, manos → mãos, limones → limões.")
+   "El plural de -ão suele coincidir con el español: panes → pães, manos → mãos, limones → limões. Es una pista, no una ley: verão → verões, vulcão → vulcões.")
 
 ty(W, 0, "Escribí el plural de «capitão» (capitán).", "capitão → ___", "capitães",
    "capitán → capitanes, como pan → panes: capitão → capitães, con -ães. La pista está en el plural español.")
@@ -822,7 +822,7 @@ cz(W, 1, "Sexta-___ tem samba.", "feira", "Los días de lunes a viernes llevan -
 cz(W, 2, "___ duas horas. (ser)", "São", "Con más de una hora: são duas horas.")
 cz(W, 2, "O museu abre ___ uma. (a la)", "à", "«A la una» es *à uma*: la preposición *a* se funde con el artículo femenino *a* (*crase*). Las demás horas van en plural: *às duas*.")
 cz(W, 2, "É meio-dia e ___. (12:30)", "meia", "Y media = e meia (meia hora): meio-dia e meia.")
-cz(W, 2, "Quanto ___ o mate? (custar)", "custa", "Para preguntar el precio se usa *custar*: *quanto custa o mate?* «¿cuánto sale / cuesta?». No se usa *sair* en este sentido.")
+cz(W, 2, "Quanto ___ o mate? (custar)", "custa", "Para preguntar el precio se usa *custar*: *quanto custa o mate?* «¿cuánto sale / cuesta?». Lo neutro es *custar*; en el habla también se oye *quanto sai?*")
 
 tr(W, 0, "Tengo veintiún años.", "Tenho vinte e um anos.", ["Eu tenho vinte e um anos."],
    "21 = vinte e um; ano es masculino.")
@@ -887,7 +887,7 @@ ch(W, 0, "___ é ele? — É o meu irmão.", ["Quem", "Quê", "Que"], "Quem",
    "«¿Quién?» es *quem*, invariable (no tiene plural como «quiénes»); la *m* final solo nasaliza la vocal.")
 ch(W, 0, "___ você é? — De Mendoza.", ["De onde", "Onde", "Aonde"], "De onde",
    "Origen: de onde você é?")
-ch(W, 0, "___ você está aqui? — Porque tenho férias.", ["Por que", "Porque", "Por quê"], "Por que",
+ch(W, 0, "___ você está aqui? — Porque estou de férias.", ["Por que", "Porque", "Por quê"], "Por que",
    "Pregunta al comienzo: por que, separado.")
 ch(W, 0, "Você não vem? ___?", ["Por quê", "Por que", "Porque"], "Por quê",
    "Al final de la frase, antes del signo: por quê, con circunflejo.")
@@ -1010,7 +1010,7 @@ ch(W, 2, "Vou a pé ___ a praia.", ["até", "ate", "a"], "até",
    "«Hasta» se dice *até*, con tilde en la *e*: *vou a pé até a praia*. «Desde» es *desde* o *de*.")
 ch(W, 2, "Saio ___ casa às sete.", ["de", "em", "desde"], "de",
    "Salir de casa (la propia): sair de casa, sin artículo.")
-ch(W, 2, "Você vira ___ direita.", ["à", "a", "na"], "à",
+ch(W, 2, "Você vira ___ direita.", ["à", "a", "em"], "à",
    "«A la derecha» es *à direita*: la preposición *a* + el artículo *a* dan *à* (*crase*). Lo mismo con *à esquerda*.")
 ch(W, 2, "Você segue em ___.", ["frente", "direito", "diante"], "frente",
    "«Seguir derecho» se dice *seguir em frente* (o *seguir reto*). *Direito* es «derecho» como ley o como lado, pero no para indicar el camino.",
@@ -1062,16 +1062,16 @@ gd(W, 0, [["em + a Lapa", "na Lapa"], ["em + o Leblon", "no Leblon"], ["em + a T
    "em + Copacabana → ___", "em Copacabana", "na Copacabana",
    "Algunos barrios llevan artículo (a Lapa, o Leblon) y otros no: em Copacabana, em Ipanema, em Botafogo.")
 gd(W, 1, [["carro", "de carro"], ["ônibus", "de ônibus"], ["metrô", "de metrô"]], "pé → ___", "a pé", "de pé",
-   "Todos los medios van con de, menos a pé. De pé significa «parado».")
+   "Los medios de transporte van con de; con a van a pé y a cavalo. De pé significa «parado».")
 gd(W, 0, [["a Argentina", "na Argentina"], ["o Brasil", "no Brasil"], ["o Uruguai", "no Uruguai"]], "Portugal → ___", "em Portugal", "no Portugal",
    "La mayoría de los países lleva artículo, pero Portugal no: em Portugal, de Portugal.")
 
 sc(W, 1, ["Vou de carro.", "Vou de ônibus.", "Vou de metrô.", "Vou de bicicleta.", "Vou de avião.", "Vou a pé."],
    "¿Cómo se dice el medio de transporte?",
-   ["«de» + el medio, sin artículo; solo «a pé» es distinto.", "«em» + el medio, como en español.",
+   ["«de» + el medio, sin artículo; con «a» van «a pé» y «a cavalo».", "«em» + el medio, como en español.",
     "«de» + artículo + el medio (do carro, do ônibus); «a pé» también."],
-   "«de» + el medio, sin artículo; solo «a pé» es distinto.",
-   "El medio de transporte va con *de* sin artículo: *vou de ônibus* «voy en colectivo», *de carro*, *de metrô*. La única excepción es *a pé*.")
+   "«de» + el medio, sin artículo; con «a» van «a pé» y «a cavalo».",
+   "El medio de transporte va con *de* sin artículo: *vou de ônibus* «voy en colectivo», *de carro*, *de metrô*. Las excepciones son *a pé* y *a cavalo*.")
 sc(W, 0, ["Chego ao aeroporto às dez. (norma)", "Chego no aeroporto às dez. (habla)", "Vou ao mercado. (norma)",
           "Vou no mercado. (habla)", "Chegamos à praia. (norma)", "Chegamos na praia. (habla)"],
    "¿Qué diferencia hay entre «a» y «em» con verbos de movimiento?",
@@ -1381,7 +1381,7 @@ tr(W, 1, "¿Cómo te llamás?", "Como você se chama?", ["Qual é o seu nome?", 
    "Con você: se chama.")
 tr(W, 1, "Me olvidé la llave.", "Esqueci a chave.",
    ["Eu esqueci a chave.", "Esqueci da chave.", "Eu esqueci da chave.", "Me esqueci da chave.", "Eu me esqueci da chave."],
-   "«Olvidarse» es *esquecer*, en el habla sin pronombre: *esqueci a chave*. La forma *esquecer-se de* es escrita y formal.")
+   "«Olvidarse» es *esquecer*, en el habla sin pronombre: *esqueci a chave*. También se dice *me esqueci da chave*, con pronombre y *de*.")
 tr(W, 2, "Me duele la cabeza.", "Estou com dor de cabeça.",
    ["Eu estou com dor de cabeça.", "Tô com dor de cabeça.", "Dói a cabeça.", "Minha cabeça dói.", "A minha cabeça dói.",
     "Minha cabeça está doendo.", "Está doendo a cabeça."],

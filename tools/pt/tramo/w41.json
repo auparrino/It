@@ -46,7 +46,8 @@
     ],
     "hunt": {
       "label": "Toque nos verbos no pretérito mais-que-perfeito simples (partira, dissera…)",
-      "targets": ["partira", "esperara", "parara", "dissera", "falara", "respondera", "costurara", "houvera", "detestara", "escrevera", "cumprira", "quisera"]
+      "targets": ["partira", "esperara", "parara", "dissera", "falara", "respondera", "costurara", "houvera", "detestara", "escrevera", "cumprira", "quisera"],
+      "neutral": ["viera", "chegara", "reconhecera", "apresentara", "pedira", "deixara", "tirara", "fora", "durara", "recebera", "concluíra", "tornara", "passara", "confessara", "encontrara", "aprendera", "dera"]
     }
   },
   "ascolto": {

@@ -64,12 +64,12 @@ Das ist Martin Luther. Er kommt aus Deutschland und wohnt in Wittenberg. Wittenb
 
 Die Bibel ist ein Buch. Aber sie ist auf Latein, und Latein ist schwer. Ein Kind, eine Frau, ein Mann aus Wittenberg: sie lesen kein Latein. Luther sagt: «Das ist nicht gut. Das Buch ist für alle.»
 
-Luther übersetzt die Bibel. Jetzt ist sie auf Deutsch. Das ist neu! Das Buch ist sehr bekannt, und Luther auch.
+Luther übersetzt die Bibel. Jetzt ist sie auf Deutsch, und das Deutsch ist nicht schwer. Das Buch ist sehr bekannt, und Luther auch.
 """,
             "gloss": {
                 "große": "grande", "mönch": "monje", "alt": "viejo", "klein": "chico", "bibel": "Biblia",
                 "aber": "pero", "auf": "en (un idioma)", "schwer": "difícil", "lesen": "leen", "sagt": "dice",
-                "für": "para", "alle": "todos", "übersetzt": "traduce", "jetzt": "ahora", "neu": "nuevo",
+                "für": "para", "alle": "todos", "übersetzt": "traduce", "jetzt": "ahora",
                 "bekannt": "conocido", "nicht": "no",
             },
             "questions": [
@@ -259,7 +259,8 @@ Um halb zwölf macht der Offizier Harald Jäger das Tor auf. Die Menschen gehen 
                 ["Schabowski hat zwei Kinder.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá las dos partes de los verbos separables (fängt … an, sehen … fern, liest … vor, macht … auf)",
-                     "targets": ["fängt", "an", "sehen", "fern", "liest", "vor", "macht", "auf"]},
+                     "targets": ["fängt", "an", "sehen", "fern", "liest", "vor", "macht", "auf"],
+                     "skip": ["an der", "vor sieben"]},
         },
     ],
     9: [
@@ -344,7 +345,7 @@ Deutschland, um 1880. Die Arbeiter arbeiten viel, und das Leben ist hart. Ein Ar
 
 Kanzler Otto von Bismarck hat die Sozialdemokraten nicht gemocht. 1878 hat er ihre Vereine und Zeitungen verboten. Aber die Arbeiter haben die Partei weiter gewählt.
 
-Dann hat Bismarck einen Plan gehabt: der Staat hilft, und die Arbeiter wollen keine Revolution. 1883 hat der Reichstag die Krankenversicherung beschlossen, 1884 die Unfallversicherung, 1889 die Rente. Arbeiter und Chefs haben zusammen bezahlt.
+Dann hat Bismarck einen Plan gehabt: der Staat hilft, und die Arbeiter wollen keine Revolution. 1883 hat der Reichstag die Krankenversicherung beschlossen, 1884 die Unfallversicherung, 1889 die Rente. Die Krankenversicherung und die Rente haben Arbeiter und Chefs zusammen bezahlt, die Unfallversicherung nur die Chefs.
 
 Hat der Plan funktioniert? Die Sozialdemokraten haben weiter gewonnen. Aber die Idee hat überlebt: Deutschland hat das System noch heute.
 """,
@@ -358,7 +359,7 @@ Hat der Plan funktioniert? Die Sozialdemokraten haben weiter gewonnen. Aber die 
             "questions": [
                 ["¿Qué pasa con un obrero enfermo hacia 1880?", ["se queda sin plata", "va gratis a un buen hospital", "cobra una jubilación"], "se queda sin plata"],
                 ["¿Qué hace Bismarck en 1878?", ["prohíbe las asociaciones y los diarios socialdemócratas", "crea el seguro de salud", "funda un partido"], "prohíbe las asociaciones y los diarios socialdemócratas"],
-                ["¿Quién paga los seguros?", ["los obreros y los patrones juntos", "solo el Estado", "solo los obreros"], "los obreros y los patrones juntos"],
+                ["¿Quién paga el seguro de salud?", ["los obreros y los patrones juntos", "solo el Estado", "solo los obreros"], "los obreros y los patrones juntos"],
             ],
             "vf": [
                 ["1883 hat der Reichstag die Krankenversicherung beschlossen.", "richtig"],
@@ -432,8 +433,8 @@ Sie hat sechzehn Kinder. Sie sucht ihren Töchtern Männer in ganz Europa: Marie
                 ["Friedrich II. hilft Maria Theresia.", "falsch"],
                 ["Maria Theresia spricht gut Französisch.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá los dativos (seiner, vielen, ihr, ihren, dem, allen)",
-                     "targets": ["seiner", "vielen", "ihr", "ihren", "dem", "allen"]},
+            "hunt": {"label": "Tocá los dativos (seiner, vielen, ihr, ihren, dem, den, allen)",
+                     "targets": ["seiner", "vielen", "ihr", "ihren", "dem", "den", "allen"], "skip": ["den dauphin"]},
         },
     ],
 }

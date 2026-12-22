@@ -1438,7 +1438,7 @@ WEEKS.append({
             },
             {
                 "h": "Cientos, miles y años",
-                "r": "Más de 100 se arma **de mayor a menor**, todo en una palabra: *hundert* (100), *tausend* (1000), y lo que sigue igual que del 1 al 99, con la unidad antes de la decena. Los **años** hasta 1999 se dicen en **centenas**: 1985 = «diecinueve cientos ochenta y cinco»; desde 2000, con *tausend*. Para decir cuándo naciste hay una **fórmula fija**: *Ich bin* + año + *geboren* = «nací en…» (*geboren* = nacido, va al final).",
+                "r": "Más de 100 se arma **de mayor a menor**, todo en una palabra: *hundert* (100), *tausend* (1000), y lo que sigue igual que del 1 al 99, con la unidad antes de la decena. Los **años** de 1100 a 1999 se dicen en **centenas**: 1985 = «diecinueve cientos ochenta y cinco»; desde 2000, con *tausend*. Para decir cuándo naciste hay una **fórmula fija**: *Ich bin* + año + *geboren* = «nací en…» (*geboren* = nacido, va al final).",
                 "table": {"head": ["Número", "Alemán"], "rows": [
                     ["101", "hunderteins"],
                     ["250", "zweihundertfünfzig"],
@@ -1501,7 +1501,7 @@ WEEKS.append({
         cz(0, "Escribí el número en letras.", "63 = ___", "dreiundsechzig", note="*sechzig* sin s en el medio."),
         cz(0, "Escribí el número en letras.", "8 = ___", "acht", note="*acht*: la *ch* tras a suena como nuestra j."),
         # parte 0 — cientos, miles y años
-        ch(0, "¿Cómo se dice el año?", "1998", "neunzehnhundertachtundneunzig", ["neunzehnhundertachtundneunzig", "tausendneunhundertachtundneunzig", "neunzehnhundertneunundachtzig"], "Hasta 1999, el año va en centenas: *neunzehnhundert* + *achtundneunzig*. «Mil novecientos» es el calco del castellano."),
+        ch(0, "¿Cómo se dice el año?", "1998", "neunzehnhundertachtundneunzig", ["neunzehnhundertachtundneunzig", "tausendneunhundertachtundneunzig", "neunzehnhundertneunundachtzig"], "De 1100 a 1999, el año va en centenas: *neunzehnhundert* + *achtundneunzig*. «Mil novecientos» es el calco del castellano."),
         ch(0, "Elegí la forma correcta.", "(Nací en 1990.)", "Ich bin 1990 geboren.", ["Ich bin 1990 geboren.", "Ich bin in 1990 geboren.", "Ich bin am 1990 geboren."], "El año va solo o con *im Jahr*: nunca «in 1990»."),
         ch(0, "¿Qué número es?", "dreihundertzwölf", "312", ["312", "320", "3012"], "*dreihundert* (300) + *zwölf* (12)."),
         cz(0, "Escribí el número en letras.", "250 = ___", "zweihundertfünfzig", note="Cientos + el resto, todo junto: *zweihundert* + *fünfzig*."),
@@ -1865,7 +1865,7 @@ WEEKS.append({
         tr(2, "El sábado duermo mucho.", "Am Samstag schlafe ich viel.", ["Am Samstag schlafe ich viel.", "Ich schlafe am Samstag viel.", "Am Samstag schlafe ich lange.", "Ich schlafe am Samstag lange."], "Si empezás con *Am Samstag*, el verbo va segundo."),
         tr(2, "A las ocho como.", "Um acht Uhr esse ich.", ["Um acht Uhr esse ich.", "Ich esse um acht Uhr.", "Um acht esse ich.", "Ich esse um acht."], "Tiempo, verbo, sujeto."),
         tr(2, "¿Cuándo trabajás?", "Wann arbeitest du?", note="*Wann* + verbo + sujeto."),
-        tr(2, "A la noche leo.", "Am Abend lese ich.", ["Am Abend lese ich.", "Ich lese am Abend."], "«A la noche» (cena, lectura) = *am Abend*."),
+        tr(2, "A la noche leo.", "Am Abend lese ich.", ["Am Abend lese ich.", "Ich lese am Abend.", "Abends lese ich.", "Ich lese abends."], "«A la noche» (cena, lectura) = *am Abend*."),
         tr(2, "El domingo no trabajo.", "Am Sonntag arbeite ich nicht.", ["Am Sonntag arbeite ich nicht.", "Ich arbeite am Sonntag nicht."], "*nicht* al final."),
         tr(2, "Hoy él va en bici.", "Heute fährt er Fahrrad.", ["Heute fährt er Fahrrad.", "Er fährt heute Fahrrad.", "Heute fährt er mit dem Fahrrad.", "Er fährt heute mit dem Fahrrad."], "*Fahrrad fahren* = andar en bici."),
         ty(2, "Escribí en alemán.", "«¿Cuándo?»", "Wann?", ["Wann?", "Wann"], "*Wann?*"),

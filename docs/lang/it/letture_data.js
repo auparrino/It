@@ -181,7 +181,7 @@
         "«Allora stasera festeggiamo lo stesso. Compro una pizza e te la porto a casa.»\n" +
         "«Portamene due, ho una fame da lupo!»",
       gloss: { subito: "enseguida", ancora: "todavía", chiesto: "pedido",
-               spiegato: "explicado", entro: "a más tardar, dentro de",
+               spiegato: "explicado", entro: "a más tardar (entro venerdì = el viernes, a más tardar)",
                festeggiamo: "festejamos", stesso: "(lo stesso) igual, de todos modos" },
       questions: [
         ["¿Qué le pidió el director?", ["el currículum, otra vez", "una carta de recomendación", "que hablara en inglés", "el pasaporte"], "el currículum, otra vez"],
@@ -433,8 +433,7 @@
         ["¿Cuándo pasa Roma a ser capital?", ["en 1871", "en 1861", "en 1860", "en 1946"], "en 1871"],
         ["¿Qué quiere decir la frase de d'Azeglio?", ["que faltaba crear una identidad común", "que los italianos no querían la unidad", "que Italia era demasiado grande", "que había que hacer la guerra"], "que faltaba crear una identidad común"]
       ],
-      hunt: { label: "Tocá los lugares geográficos", targets:
-        ["quarto", "genova", "marsala", "sicilia", "teano", "italia", "roma"] } },
+      hunt: { label: "Tocá los lugares geográficos", targets: ["quarto", "genova", "marsala", "sicilia", "teano", "italia", "roma", "sicilie"], neutral: ["due", "sud", "regno"] } },
 
     { id: "c-gramsci", week: 45, series: "cultura", area: "Sociologia", n: 5, level: "B2", emoji: "📓",
       title: "Gramsci e l'egemonia", grammar: "passato remoto",
@@ -557,8 +556,7 @@
         ["¿Qué desalienta el crimen, según él?", ["la certeza de la pena", "la crueldad de la pena", "la religión", "la pobreza"], "la certeza de la pena"],
         ["¿Qué pasó en Toscana en 1786?", ["abolió la pena de muerte", "prohibió el libro", "coronó a Beccaria", "invadió Milán"], "abolió la pena de muerte"]
       ],
-      hunt: { label: "Tocá las palabras del derecho penal", targets:
-        ["delitti", "pene", "tortura", "pena", "crimine"] } },
+      hunt: { label: "Tocá las palabras del derecho penal", targets: ["delitti", "pene", "tortura", "pena", "crimine", "colpevole", "innocente"], neutral: ["confessare", "morte", "capitale"] } },
 
     { id: "c-ginzburg", week: 48, series: "cultura", area: "Letteratura", n: 10, level: "B1", emoji: "🍽️",
       title: "Natalia Ginzburg, Lessico famigliare", grammar: "imperfetto",
@@ -639,7 +637,7 @@
         "lascia niente nel piatto. Giulia ride: «Non avevi mica fame, eh?» «Non tanto» " +
         "risponde Martín. «Mica tanto.»",
       gloss: { uovo: "huevo", spesa: "(fare la spesa) hacer las compras",
-               mica: "para nada, ni (refuerza la negación)", orologio: "reloj", tardi: "tarde",
+               mica: "para nada (refuerza la negación); en una pregunta, «por casualidad»", orologio: "reloj", tardi: "tarde",
                voglia: "(avere voglia di) tener ganas de", piove: "llueve", soldi: "plata",
                stipendio: "sueldo", arrabbia: "(si arrabbia) se enoja", lamenta: "(si lamenta) se queja",
                piatti: "platos", lascia: "deja", ride: "se ríe" },
@@ -668,12 +666,12 @@
         "Silenzio. «Non ne ho neanche uno.» Giulia ride: «Ne ho io, tranquillo.»\n\n" +
         "Alle otto arrivano gli amici, tutti con fame. Alla fine della cena Paola chiede: «Sono rimasti " +
         "tortellini?» Martín guarda la pentola: «No, non ne è rimasto nemmeno uno. Ma di " +
-        "dolce ne ho fatti due!»",
+        "dolci ne ho fatti due!»",
       gloss: { banco: "puesto (del mercado)", metà: "mitad", pesanti: "pesados", fornaio: "panadero",
                filoni: "(filone) pan largo, flauta", buste: "bolsas", pezzo: "pedazo",
                tovaglioli: "servilletas", neanche: "ni siquiera", tranquillo: "quedate tranquilo",
                rimasti: "quedado (rimanere = quedar, sobrar)", pentola: "olla", nemmeno: "ni siquiera",
-               dolce: "postre" },
+               dolci: "postres" },
       questions: [
         ["¿Cuántos tortellini compra al final?", ["medio kilo", "un kilo", "dos kilos", "ninguno"], "medio kilo"],
         ["¿Qué se olvidó de comprar?", ["las servilletas", "el vino", "el pan", "el queso"], "las servilletas"],
@@ -687,7 +685,7 @@
                es: "Mirá «ci» = ahí/allá: reemplaza el lugar ya nombrado («ci vado», «ci lavora»). En castellano lo omitimos («voy», «trabaja»); en italiano casi siempre hace falta." },
       text:
         "Martín ha scoperto una biblioteca in via del Piombo. Ci va quasi ogni pomeriggio, " +
-        "perché a casa non riesce a studiare. Ci sono lunghe tavole di legno, luce calda e " +
+        "perché a casa non riesce a studiare. Ci sono lunghi tavoli di legno, luce calda e " +
         "silenzio.\n\n" +
         "«Ci vieni anche tu?» chiede a Paola. «Io ci sono già stata, ma non ci torno: ci " +
         "fa troppo freddo d'inverno.» «Freddo? Io ci sto benissimo. Ci resto fino alle sette " +
@@ -699,7 +697,7 @@
         "quattro ci passa la cugina di Giulia con un piatto di cornetti. Alle cinque Martín " +
         "chiude il libro: non ha letto nemmeno una pagina.\n\n" +
         "Il giorno dopo torna in biblioteca. Al bar ci andrà la domenica, per i cornetti.",
-      gloss: { scoperto: "descubierto", riesce: "(riuscire a) logra", tavole: "mesas grandes",
+      gloss: { scoperto: "descubierto", riesce: "(riuscire a) logra", tavoli: "mesas",
                legno: "madera", freddo: "frío", disturba: "molesta", posto: "lugar",
                portici: "soportales", cugina: "prima", prova: "(ci prova) lo intenta",
                finestra: "ventana", forte: "(parlare forte) hablar alto", cornetti: "medialunas",
@@ -793,7 +791,7 @@
         "Giulia ride, ma poi diventa seria. «Avresti dovuto chiamarlo dal treno. Ti avrebbe " +
         "aspettato dieci minuti.»\n" +
         "«Lo so. Avrei dovuto chiamare, avrei dovuto scrivere, avrei dovuto fare qualcosa. Invece " +
-        "ho guardato il finestrino per quaranta minuti.»\n" +
+        "ho guardato fuori dal finestrino per quaranta minuti.»\n" +
         "«Ti saresti sentito meglio?»\n" +
         "«No. Ma almeno sarei stato una persona che ci prova.»\n\n" +
         "Giulia gli passa il suo cornetto. «Sai cosa avrei fatto io? La stessa cosa. E poi avrei " +
@@ -810,8 +808,7 @@
         ["¿Qué pasó en la reunión?", ["el director presentó el proyecto sin él", "la cancelaron", "Martín llegó tarde pero presentó igual el proyecto", "el director no fue"], "el director presentó el proyecto sin él"],
         ["¿Qué habría hecho Giulia en su lugar?", ["lo mismo, y comer dos medialunas", "llamar desde el tren", "renunciar", "escribir un mail"], "lo mismo, y comer dos medialunas"]
       ],
-      hunt: { label: "Tocá los verbos del condizionale passato (avrei dovuto, sarei arrivato…)", targets:
-        ["avrei", "avresti", "avrebbe", "avremmo", "sarei", "saresti", "dovuto", "potuto", "voluto"] } },
+      hunt: { label: "Tocá los verbos del condizionale passato (avrei dovuto, sarei arrivato…)", targets: ["avrei", "avresti", "avrebbe", "avremmo", "sarei", "saresti", "dovuto", "potuto", "voluto", "arrivato", "aspettato", "sentito", "stato", "fatto", "mangiato"], skip: ["stato un"] } },
 
     { id: "fl-relativi", week: 34, series: "flood", n: 8, level: "B2", emoji: "🏛️",
       title: "La città in cui vivo", grammar: "pronomi relativi cui e il quale",
@@ -1008,7 +1005,7 @@
         "sanità. Per questo un ospedale in Lombardia non funziona esattamente come uno in Calabria.\n\n" +
         "E le Province? Esistono ancora, però contano meno di prima: si occupano soprattutto di strade e di scuole " +
         "superiori. Insomma, per un documento vai in Comune; per il medico, invece, dipende dalla Regione.",
-      gloss: { rifiuti: "residuos", gestisce: "maneja, administra", anagrafe: "registro civil", guida: "(alla guida) al frente",
+      gloss: { rifiuti: "residuos", gestisce: "maneja, administra", anagrafe: "padrón de residentes (la oficina del Comune que lo lleva)", guida: "(alla guida) al frente",
                sindaco: "intendente", eleggono: "eligen", statuto: "estatuto", compito: "tarea, función", sanità: "salud pública",
                contano: "pesan, cuentan" },
       questions: [
@@ -1022,7 +1019,7 @@
       title: "Il referendum", grammar: "congiuntivo passato",
       text:
         "Il referendum è uno strumento che gli italiani conoscono bene. Il più famoso è quello del 2 giugno 1946, quando " +
-        "i cittadini hanno scelto tra monarchia e repubblica, e per la prima volta hanno votato anche le donne.\n\n" +
+        "i cittadini hanno scelto tra monarchia e repubblica, e per la prima volta in un voto nazionale hanno votato anche le donne.\n\n" +
         "Oggi il referendum più comune è quello abrogativo: i cittadini possono cancellare una legge o una parte di una " +
         "legge. Per chiederlo servono cinquecentomila firme. Però attenzione al quorum: il risultato vale solo se ha " +
         "votato più della metà degli elettori.\n\n" +
@@ -1046,11 +1043,11 @@
         "del giovedì. Negli anni Sessanta un maestro, Alberto Manzi, ha insegnato a leggere agli adulti con il programma " +
         "Non è mai troppo tardi: lo Stato voleva che anche chi non era andato a scuola imparasse l'italiano. Ancora " +
         "oggi chi ha un televisore paga il canone Rai, che arriva con la bolletta della luce.\n\n" +
-        "Anche i giornali hanno una lunga storia. I quotidiani più letti sono il Corriere della Sera e la Repubblica, " +
-        "ma per molto tempo il più venduto è stato un giornale sportivo, la Gazzetta dello Sport, su carta rosa. Molti " +
+        "Anche i giornali hanno una lunga storia. I quotidiani più venduti sono il Corriere della Sera e la Repubblica, " +
+        "ma per molto tempo il più letto è stato un giornale sportivo, la Gazzetta dello Sport, su carta rosa. Molti " +
         "lettori, però, vorrebbero che i giornali online fossero gratis.",
       gloss: { televisore: "televisor", quiz: "programa de preguntas", maestro: "maestro de escuela", tardi: "tarde",
-               canone: "abono, tasa", bolletta: "factura", quotidiani: "diarios", venduto: "vendido", gratis: "gratis" },
+               canone: "abono, tasa", bolletta: "factura", quotidiani: "diarios", venduti: "vendidos", gratis: "gratis" },
       questions: [
         ["Perché negli anni Cinquanta i vicini andavano al bar?", ["per vedere la televisione insieme", "per leggere il giornale", "per ascoltare la radio", "per giocare a carte con gli amici"], "per vedere la televisione insieme"],
         ["Che cosa voleva lo Stato con il programma di Manzi?", ["che gli adulti imparassero a leggere", "che i bambini guardassero la tv", "che la gente comprasse un televisore", "che i giornali costassero meno"], "che gli adulti imparassero a leggere"],
@@ -1098,13 +1095,13 @@
         ["Quanti caratteri ha il codice fiscale?", ["sedici", "dieci", "otto", "venti"], "sedici"],
         ["A che cosa serve la tessera in farmacia?", ["a scaricare le spese dalle tasse", "a pagare meno le medicine subito", "a comprare medicine senza ricetta", "a vedere il medico di base"], "a scaricare le spese dalle tasse"]
       ],
-      hunt: { label: "Tocá los verbos de la concordancia en pasado", targets: ["bastasse", "doveva", "servisse", "avrebbe", "aveva"] } },
+      hunt: { label: "Tocá los verbos que dependen de otro en pasado (bastasse, doveva…)", targets: ["bastasse", "doveva", "servisse", "avrebbe"], neutral: ["pensava", "sapeva", "aveva", "l'aveva"] } },
 
     { id: "cv-33", week: 33, series: "cultura", area: "Civiltà", n: 17, level: "B2", emoji: "🎓",
       title: "L'università italiana", grammar: "periodo ipotetico",
       text:
         "L'università italiana ha due livelli: la laurea triennale, di tre anni, e la laurea magistrale, di altri due. " +
-        "Medicina e Giurisprudenza, invece, durano cinque o sei anni tutte insieme.\n\n" +
+        "Medicina e Giurisprudenza, invece, hanno un ciclo unico: sei anni la prima, cinque la seconda.\n\n" +
         "Una differenza che sorprende gli argentini sono gli esami. Molti sono orali: lo studente si siede davanti al " +
         "professore e risponde alle domande per venti minuti. Il voto va da diciotto a trenta, e i più bravi prendono " +
         "«trenta e lode». Se il voto non ti piace, puoi rifiutarlo e ripetere l'esame alla sessione successiva.\n\n" +
@@ -1232,7 +1229,7 @@
         "in una cabina o da un fotografo. La carta arriva per posta dopo circa sei giorni.\n\n" +
         "«Il primo giorno volevo sbrigare tutto da sola», racconta Camila, venezuelana, «ma l'impiegata mi ha lasciato " +
         "parlare dieci minuti in spagnolo senza capire niente. Alla fine mi sono fatta aiutare da una vicina.»",
-      gloss: { residenza: "domicilio legal", anagrafe: "registro civil", registrare: "registrar", vigile: "agente municipal",
+      gloss: { residenza: "domicilio legal", anagrafe: "padrón de residentes (la oficina del Comune que lo lleva)", registrare: "registrar", vigile: "agente municipal",
                sportello: "ventanilla", impronte: "huellas", modulo: "formulario", cabina: "cabina (de fotos)",
                sbrigare: "resolver (un trámite)", impiegata: "empleada" },
       questions: [
@@ -1283,13 +1280,13 @@
         ["Che valore ha un messaggio PEC?", ["quello di una raccomandata", "nessun valore legale", "quello di una firma dal notaio", "quello di una telefonata"], "quello di una raccomandata"],
         ["Che cosa fanno molti stranieri alla fine?", ["si rivolgono a un patronato", "chiedono aiuto al sindaco", "rinunciano alla residenza", "pagano un avvocato"], "si rivolgono a un patronato"]
       ],
-      hunt: { label: "Tocá los verbos que piden a o di", targets: ["permette", "serve", "chiedono", "rifiutano", "invita", "provvedere", "ricorda", "attenersi", "finiscono", "rivolgersi"] } },
+      hunt: { label: "Tocá los verbos que piden a, di o per", targets: ["permette", "serve", "chiedono", "rifiutano", "invita", "provvedere", "ricorda", "attenersi", "finiscono", "rivolgersi"] } },
 
     { id: "cv-43", week: 43, series: "cultura", area: "Civiltà", n: 26, level: "C1", emoji: "🩺",
       title: "Il medico di base", grammar: "l'infinito",
       text:
         "Scegliere il medico di base è una delle prime cose da fare dopo aver preso la residenza. Il medico si sceglie " +
-        "alla ASL o online, da un elenco di medici della zona, e visitarlo non costa niente.\n\n" +
+        "alla ASL o online, da un elenco di medici della zona, e farsi visitare non costa niente.\n\n" +
         "Ma attenzione: il medico di base non fa tutto. Per un esame del sangue o per vedere uno specialista bisogna " +
         "farsi scrivere prima la ricetta, chiamata anche impegnativa. Poi si prenota attraverso il CUP, il centro unico " +
         "di prenotazione, e si paga il ticket. Aspettare mesi per una visita specialistica, purtroppo, non è raro.\n\n" +
@@ -1303,7 +1300,7 @@
         ["Che cosa serve per vedere uno specialista?", ["la ricetta del medico di base", "solo la tessera sanitaria", "una lettera firmata dall'ospedale", "il permesso del Comune"], "la ricetta del medico di base"],
         ["Che cosa pensa oggi Lucía del medico di base?", ["che è comodo e rassicurante", "che è inutile e lento", "che costa troppo", "che non conosce la sua storia"], "che è comodo e rassicurante"]
       ],
-      hunt: { label: "Tocá los infinitivos", targets: ["scegliere", "fare", "aver", "visitarlo", "vedere", "farsi", "scrivere", "prenotare", "aspettare", "passare", "sapere"] } },
+      hunt: { label: "Tocá los infinitivos", targets: ["scegliere", "fare", "aver", "vedere", "farsi", "scrivere", "prenotare", "aspettare", "passare", "sapere", "visitare"] } },
 
     { id: "cv-44", week: 44, series: "cultura", area: "Civiltà", n: 27, level: "C1", emoji: "🚑",
       title: "Al pronto soccorso", grammar: "gerundio e participio",
@@ -1365,7 +1362,7 @@
         ["Chi cucina alla sagra?", ["i volontari del paese", "i ristoranti vicini", "un cuoco famoso", "le scuole"], "i volontari del paese"],
         ["Qual è l'unico difetto della sagra?", ["il parcheggio", "i prezzi alti", "la musica", "il cibo freddo"], "il parcheggio"]
       ],
-      hunt: { label: "Tocá las palabras con sufijo (-ino, -etto, -one, -ello…)", targets: ["paesino", "piazzetta", "tavoloni", "vinello", "formaggini", "salamini", "dolcetti", "orchestrina", "ragazzini", "palloncino"] } },
+      hunt: { label: "Tocá las palabras con sufijo (-ino, -etto, -one, -ello…)", targets: ["paesino", "piazzetta", "tavoloni", "vinello", "formaggini", "salamini", "dolcetti", "orchestrina", "ragazzini", "palloncino"], neutral: ["tortellino", "porchetta", "bancarelle", "lontanissimo"] } },
 
     { id: "cv-47", week: 47, series: "cultura", area: "Civiltà", n: 30, level: "C1", emoji: "🔑",
       title: "Cercare casa in affitto", grammar: "numerali, misure e quantità",
@@ -1376,8 +1373,8 @@
         "Alla firma il proprietario chiede di solito una caparra di due o tre mensilità, che restituisce alla fine se la " +
         "casa è in buone condizioni. A questa somma si aggiungono le spese condominiali, spesso tra i cinquanta e i cento " +
         "euro al mese, e, se c'è un'agenzia, una provvigione pari a circa una mensilità.\n\n" +
-        "In una grande città una stanza per studenti fuorisede può costare più di cinquecento euro. Non a caso, quasi un " +
-        "giovane su due vive ancora con i genitori.",
+        "In una grande città una stanza per studenti fuorisede può costare più di cinquecento euro. Non a caso, circa " +
+        "due giovani su tre, tra i 18 e i 34 anni, vivono ancora con i genitori.",
       gloss: { affitto: "alquiler", rinnova: "renueva", canone: "monto del alquiler", concordato: "acordado (regulado)",
                caparra: "depósito de garantía", mensilità: "mes (de alquiler)", restituisce: "devuelve",
                condominiali: "(spese condominiali) expensas", provvigione: "comisión",
@@ -1385,7 +1382,7 @@
       questions: [
         ["Quanto dura il primo periodo del contratto «quattro più quattro»?", ["quattro anni", "otto anni", "due anni", "un anno"], "quattro anni"],
         ["Che cos'è la caparra?", ["un deposito restituito alla fine", "una tassa del Comune che non si recupera", "il costo dell'agenzia", "l'affitto del primo mese"], "un deposito restituito alla fine"],
-        ["Quanti giovani vivono ancora con i genitori?", ["quasi uno su due", "uno su dieci", "quasi tutti", "pochissimi"], "quasi uno su due"]
+        ["Quanti giovani vivono ancora con i genitori?", ["circa due su tre", "uno su dieci", "quasi tutti", "pochissimi"], "circa due su tre"]
       ],
       hunt: { label: "Tocá los números", targets: ["quattro", "tre", "due", "cinquanta", "cento", "cinquecento"] } },
 
@@ -1408,7 +1405,7 @@
         ["Che cosa succede se il governo perde la fiducia?", ["cade", "cambia nome", "va al Senato", "resta per un anno"], "cade"],
         ["Ogni quanti anni viene eletto il presidente della Repubblica?", ["sette", "cinque", "quattro", "dieci"], "sette"]
       ],
-      hunt: { label: "Tocá los pronombres que retoman lo ya dicho", targets: ["lo"] } },
+      hunt: { label: "Tocá los pronombres que retoman lo ya dicho (lo, la, le)", targets: ["lo", "le", "la"], skip: ["le leggi", "le idee", "le camere", "la camera"] } },
 
     { id: "cv-49", week: 49, series: "cultura", area: "Civiltà", n: 32, level: "C1", emoji: "🏫",
       title: "La scuola in Italia", grammar: "registro alto e coesione testuale",

@@ -119,20 +119,8 @@
     ],
     "hunt": {
       "label": "Toque nas palavras formadas com sufixos ou prefixos (diminutivos, aumentativos, des-, re-, super-, -mento…)",
-      "targets": [
-        "cafezinho",
-        "rapidinho",
-        "casinha",
-        "golaço",
-        "casarão",
-        "desfazer",
-        "reescrever",
-        "superprodutiva",
-        "desmatamento",
-        "concurseiro",
-        "cicloativista",
-        "maratonar"
-      ]
+      "targets": ["cafezinho", "rapidinho", "casinha", "golaço", "casarão", "desfazer", "reescrever", "superprodutiva", "desmatamento", "concurseiro", "cicloativista", "maratonar"],
+      "neutral": ["filhinho", "trabalhinho", "cedinho", "quentinho", "obrigadinho", "minutinho", "salgadinha", "jeitinho", "calcinha", "folhinha", "filmão", "jantarzão", "narigão", "livrão", "espertalhão", "cartão", "portão", "salão", "desligar", "descongelar", "desmatar", "reler", "refazer", "pré-estreia", "pós-graduação", "hipercomplicado", "megaliquidação", "lacração", "padeiro", "sapateiro", "printar", "zapear"]
     }
   },
   "ascolto": {

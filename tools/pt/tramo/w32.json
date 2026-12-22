@@ -107,19 +107,7 @@
     ],
     "hunt": {
       "label": "Toque nas formas com “-se” de passiva sintética ou de sujeito indeterminado",
-      "targets": [
-        "aluga-se",
-        "vende-se",
-        "sabe-se",
-        "precisa-se",
-        "conserta-se",
-        "fazem-se",
-        "compra-se",
-        "diz-se",
-        "discute-se",
-        "perde-se",
-        "procura-se"
-      ]
+      "targets": ["aluga-se", "vende-se", "sabe-se", "precisa-se", "conserta-se", "fazem-se", "compra-se", "diz-se", "discute-se", "perde-se", "procura-se", "passa-se", "gratifica-se"]
     }
   },
   "ascolto": {

@@ -93,6 +93,45 @@
     return out;
   }
 
+  var PREPS = ["a", "di", "da", "in", "su", "con", "per", "tra"];
+  var CONNECTORS = ["ma", "però", "quindi", "perché", "invece", "infatti", "anche", "mentre", "siccome", "perciò", "comunque", "dunque", "tuttavia", "allora", "cioè", "oppure"];
+  // «Completá con a, da o in»: the prepositions the prompt itself names.
+  function namedPreps(prompt) {
+    var p = String(prompt || "").replace(/\([^)]*\)/g, "").replace(/,? con art[íi]culo.*$/, "").replace(/^.*?(?:Completá|Elegí)[^:]*? con /, "");
+    var m = /((?:\b(?:a|di|da|in|su|con|per|tra)\b,? ?(?:o |y )?){2,})/.exec(p);
+    var l = m ? m[1].match(/\b(a|di|da|in|su|con|per|tra)\b/g) || [] : [];
+    return l.length >= 2 ? l : [];
+  }
+  /* The gaps whose distractors depend on the sentence, not only on the word
+     (drills.js wordVariants).  Returns { list, traps } or null:
+     - glued to a word (compra___, pe___e, comprar___): letters or a pronoun,
+       never «voi» or «dal»;
+     - «con a, da o in»: those prepositions, not «con» («Vado con Franco» is
+       good Italian);
+     - an object pronoun against the other pronouns, not against «uno»;
+     - a connector with no gloss: several would do, so only its misspellings
+       are wrong for sure. */
+  function variants(it, low) {
+    var stem = String(it.stem || ""), prompt = String(it.prompt || "");
+    if (/[a-zà-ù]_{3,}|_{3,}[a-zà-ù]/i.test(stem)) {
+      var l = /^(lo|la|li|le|ne|gli|ci|mi|ti|vi)$/.test(low) && /r_{3,}/i.test(stem) ? ["lo", "la", "li", "le", "ne"]
+        : low === "l'" ? ["lo", "la", "gli"] : low === "sc" ? ["s", "ch", "sch"]
+        : /^[a-zà-ù]?[aeio]$/.test(low) ? ["a", "e", "i", "o"].map(function (v) { return low.slice(0, -1) + v; }) : [];
+      return { list: l, traps: false };
+    }
+    if (PREPS.indexOf(low) >= 0) {
+      var np = namedPreps(prompt);
+      if (np.indexOf(low) < 0) return low.length < 2 ? { list: PREPS, traps: false } : null;
+      // only two in play: the articulated forms complete the options
+      if (np.length < 3) np = np.concat({ a: ["al", "alla"], di: ["del", "della"], da: ["dal", "dalla"], in: ["nel", "nella"], su: ["sul", "sulla"] }[low] || []);
+      return { list: np, traps: false };
+    }
+    if (/pronombre|cl[íi]tic|retoma/i.test(prompt) && /^(lo|la|li|le|l'|gli|ne|ci)$/.test(low))
+      return { list: ["lo", "la", "li", "le", "gli", "ne"], traps: true };
+    if (CONNECTORS.indexOf(low) >= 0 && !/\([^)]+\)/.test(stem)) return { list: [], traps: true };
+    return null;
+  }
+
   // The word in the stem («fantasma → ___», «(parco)»): left unchanged, or
   // with the Spanish plural; then the answer with another ending vowel,
   // then without its double consonant.
@@ -134,6 +173,39 @@
                buona: "buena", buono: "bueno", scusa: "disculpa", scusi: "disculpe", ho: "he", sto: "estoy" };
   var DEACC = { "à": "a", "è": "e", "é": "e", "ì": "i", "ò": "o", "ù": "u" };
 
+  /* With essere and nobody named, the gender of the participle is open:
+     «Fui al cine» is sono andato and sono andata, «Se fue» è partito and è
+     partita.  Another gender there is not a mistake, so it is no trap. */
+  var ESSERE = /^(sono|sei|è|siamo|siete|ero|eri|era|eravamo|eravate|erano|sarò|sarai|sarà|saremo|sarete|saranno|sarei|saresti|sarebbe|saremmo|sareste|sarebbero|sia|siate|siano|fossi|fosse|fossimo|foste|fossero|essere|essermi|esserti|essersi|esserci|essendo|essendomi)$/;
+  var PARTICIPLE = /(at|ut|it|st|rt|es|ss|[iu]nt|ls|rs|as|os|tt|us)[oaie]$/;
+  var DETS = /^(il|lo|la|l'.*|i|gli|le|un|uno|una|un'.*|mio|mia|miei|mie|tuo|tua|suo|sua|suoi|sue|nostro|nostra|questo|questa|questi|queste|quel|quella|quello|quei|quegli|quelle|lui|lei|tutti|tutte|ogni)$/;
+  function bareTok(t) { return String(t || "").toLowerCase().replace(/^[^a-zà-ÿ]+|[^a-zà-ÿ']+$/g, ""); }
+  function openGender(toks, i) {
+    if (!PARTICIPLE.test(bareTok(toks[i]))) return false;
+    var k = -1;
+    for (var j = i - 1; j >= 0 && j >= i - 4; j--) if (ESSERE.test(bareTok(toks[j]))) { k = j; break; }
+    if (k < 0) return false;
+    var aux = bareTok(toks[k]);
+    // «me la sono messa»: the participle follows the object
+    if (/^(lo|la|li|le|ne)$/.test(bareTok(toks[k - 1])) || /^(l'|gliel'|ne )/.test(aux)) return false;
+    if (/^(sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarai|saremo|sarete|sarei|saresti|saremmo|sareste|fossi|fossimo|foste)$/.test(aux)) return true;
+    if (aux === "sono" && /[oa]$/.test(bareTok(toks[i]))) return true;
+    // third person: open only if no subject is in sight
+    return !toks.some(function (t, x) {
+      if (x >= k && x <= i) return false;
+      return DETS.test(bareTok(t)) || (x > 0 && /^[«"(]*[A-ZÀ-Ý]/.test(t) && !/[.!?—]$/.test(toks[x - 1])) ||
+        (x === 0 && !/^(credo|penso|spero|ieri|oggi|domani|non|si|se|quando|dopo|prima|poi|perché|dove|come|chi|che|forse|sembra|pare|credevo|pensavo|ci|vi|mi|ti|era|è|sono|purtroppo|finalmente|già|stamattina|stasera|appena)$/.test(bareTok(t)));
+    });
+  }
+  var MONTHS = /^(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)$/;
+  // Another preposition that is just as right in that place (a / in casa, a /
+  // in marzo, per / a + infinitive): not a trap either.
+  function prepAlso(low, alt, next) {
+    next = bareTok(next);
+    if ((low === "a" && alt === "in") || (low === "in" && alt === "a")) return MONTHS.test(next) || /^(casa|teatro)$/.test(next);
+    return low === "per" && alt === "a" && /(are|ere|ire|rre|rsi|r[mtvc]i|rl[oaie])$/.test(next);
+  }
+
   /* One word of the sentence (c: see lezione.js traps).  safe: only the
      changes that are always an error (article, preposition, è/e, accents,
      double consonants).  Another ending, person or auxiliary can be good
@@ -141,10 +213,14 @@
   function trapWord(c) {
     var low = c.low, w = c.w, i = c.i, toks = c.toks, week = c.week, safe = c.safe, rnd = c.rnd, put = c.put;
     var next = (toks[i + 1] || "").toLowerCase();
-    if (!safe && week >= 11 && AUX[low] && /(at|ut|it|ss|tt|rt|st|nt|ls|lt)[oaie]\b/.test(next)) put(AUX[low]);
+    // piovere takes either auxiliary, and with a modal so does everyday speech
+    if (!safe && week >= 11 && AUX[low] && !/^(piovut|nevicat|grandinat|vissut|potut|dovut|volut)[oaie]\b/.test(next) && /(at|ut|it|ss|tt|rt|st|nt|ls|lt)[oaie]\b/.test(next)) put(AUX[low]);
     if (week >= 3 && ART[low] && toks[i + 1]) put(ART[low]);
     if (week >= 3 && SPLIT[low]) put(SPLIT[low]);
-    if (PREP_SWAP[low] && toks[i + 1] && !(safe && low === "per")) put(PREP_SWAP[low][Math.floor(rnd() * PREP_SWAP[low].length)]);
+    if (PREP_SWAP[low] && toks[i + 1] && !(safe && low === "per")) {
+      var ps = PREP_SWAP[low].filter(function (x) { return !prepAlso(low, x, next); });
+      if (ps.length) put(ps[Math.floor(rnd() * ps.length)]);
+    }
     if (!safe && PRON_SWAP[low]) put(PRON_SWAP[low][Math.floor(rnd() * PRON_SWAP[low].length)]);
     if (week >= 3) PREP_FAM.forEach(function (fam) {
       if (fam.indexOf(low) < 0) return;
@@ -162,8 +238,8 @@
     if (low === "è") put("e");
     if (/[àèéìòù]$/.test(low) && low.length > 2) put(low.slice(0, -1) + DEACC[low.slice(-1)]);
     if (/([bcdfglmnprstvz])\1/.test(low) && low.length > 4) put(low.replace(/([bcdfglmnprstvz])\1/, "$1"));
-    var done = false;
-    if (!safe && low.length > 4) for (var k = 0; k < ENDS.length; k++) {
+    var done = !safe && openGender(toks, i);
+    if (!safe && !done && low.length > 4) for (var k = 0; k < ENDS.length; k++) {
       if (low.slice(-ENDS[k][0].length) === ENDS[k][0]) { put(low.slice(0, -ENDS[k][0].length) + ENDS[k][1]); done = true; break; }
     }
     // The same word with the other ending (pane → pana, simpatiche →
@@ -312,13 +388,17 @@
         ["me", "te", "lui", "lei", "noi", "voi", "loro", "sé"],
         ["mio", "mia", "miei", "mie", "tuo", "tua", "tuoi", "tue", "suo", "sua", "suoi", "sue", "nostro", "nostra", "nostri", "nostre", "vostro", "vostra", "vostri", "vostre", "loro"],
         ["questo", "questa", "questi", "queste", "quel", "quello", "quella", "quei", "quegli", "quelle"],
-        ["ma", "però", "quindi", "perché", "invece", "infatti", "anche", "mentre", "siccome", "perciò", "comunque", "dunque", "tuttavia", "allora", "cioè", "oppure"],
+        CONNECTORS,
         ["che", "cui", "chi", "il quale", "la quale"],
         ["niente", "nessuno", "mai", "più", "neanche", "affatto", "mica"],
         ["molto", "molta", "molti", "molte", "tanto", "troppo", "poco", "poca", "pochi", "poche"],
         ["sempre", "mai", "spesso", "già", "ancora", "appena", "ormai", "subito"]
       ],
+      // words as good as the accepted one: never offered as a mistake
+      same: [["ma", "però", "tuttavia"], ["quindi", "perciò", "dunque", "allora", "così", "pertanto"], ["niente", "nulla"],
+             ["affatto", "mica"], ["molto", "tanto", "assai"], ["mentre", "invece"], ["tra", "fra"], ["comunque", "tuttavia"]],
       minLen: 2,
+      variants: variants,
       glued: glued,
       // the word to transform in the stem: «fantasma → ___», «(parco)»
       baseRe: [/([a-zà-ù']+)\s*→/i, /\(([a-zà-ù']+)\)/i],

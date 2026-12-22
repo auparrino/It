@@ -48,7 +48,7 @@
     ],
     "hunt": {
       "label": "Toque nos verbos cuja regência exige atenção (assistir a, obedecer a, visar a, namorar alguém, confiar em…)",
-      "targets": ["assiste", "obedecer", "depender", "preferia", "aspira", "visa", "implica", "simpatiza", "namora", "confiava", "gostam", "pensa"]
+      "targets": ["assiste", "obedecer", "depender", "preferia", "aspira", "visa", "implica", "simpatiza", "namora", "confiava", "gostam", "pensa", "confia", "esqueceu", "lembra", "recorreu", "desconfiava"]
     }
   },
   "ascolto": {

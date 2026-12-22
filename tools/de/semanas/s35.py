@@ -68,7 +68,7 @@ WEEK = {
                 "warn": "Nada de cambio vocálico: *er fahre*, *er spreche*, *er nehme*, aunque en indicativo sea *er fährt, er spricht, er nimmt*. Y los modales pierden la irregularidad: *er könne, er müsse, er wolle, er dürfe*.",
                 "q": [
                     q("Konjunktiv I de *er fährt*:", "er fahre", ["er fahre", "er führe", "er fähre"]),
-                    q("Completá: *Er sagt, er ___ heute arbeiten.* (müssen)", "müsse", ["müsse", "muss", "musse"]),
+                    q("Completá con el Konjunktiv I: *Er sagt, er ___ heute arbeiten.* (müssen)", "müsse", ["müsse", "muss", "musse"]),
                 ],
             },
             {
@@ -89,8 +89,8 @@ WEEK = {
                 ],
                 "warn": "*sie seien* (Konjunktiv I) nunca se confunde con *sie sind*: por eso acá no hace falta reemplazo. Y no confundas *seid* (indicativo de *ihr*: *ihr seid*) con *seit* (desde hace): suenan igual.",
                 "q": [
-                    q("Completá: *Er sagt, das Hotel ___ zu teuer.*", "sei", ["sei", "ist", "seie"]),
-                    q("Completá: *Sie sagen, sie ___ müde.*", "seien", ["seien", "sind", "seiet"]),
+                    q("Completá con el Konjunktiv I: *Er sagt, das Hotel ___ zu teuer.*", "sei", ["sei", "ist", "seie"]),
+                    q("Completá con el Konjunktiv I: *Sie sagen, sie ___ müde.*", "seien", ["seien", "sind", "seiet"]),
                 ],
             },
             {
@@ -112,8 +112,8 @@ WEEK = {
                 "tip": "Receta: probá el Konjunktiv I; si suena igual al indicativo, pasá al II; si el II suena igual al Präteritum, *würde* + infinitivo.",
                 "more": ["*kämen* sale del Präteritum *kamen* + diéresis. Así se forma el Konjunktiv II de todos los verbos irregulares (*ging → ginge*, *blieb → bliebe*): lo ves en el bloque «Leer el Konjunktiv II de los irregulares», al final de esta parte."],
                 "q": [
-                    q("Completá: *Die Nachbarn sagen, sie ___ nichts gehört.*", "hätten", ["hätten", "haben", "habe"]),
-                    q("Completá: *Die Firmen sagen, sie ___ keine Fachkräfte finden.* (können)", "könnten", ["könnten", "können", "könne"]),
+                    q("Completá como en un diario (con el reemplazo): *Die Nachbarn sagen, sie ___ nichts gehört.*", "hätten", ["hätten", "haben", "habe"]),
+                    q("Completá como en un diario (con el reemplazo): *Die Firmen sagen, sie ___ keine Fachkräfte finden.* (können)", "könnten", ["könnten", "können", "könne"]),
                 ],
             },
             {
@@ -132,8 +132,8 @@ WEEK = {
                 ],
                 "warn": "«*Er sagte, er war krank gewesen*» o «*er sei krank war*» están mal. La forma es siempre auxiliar en Konjunktiv + participio: *er sei krank gewesen*. Elegí *haben* o *sein* como en el Perfekt (semanas 11 y 12).",
                 "q": [
-                    q("„Ich ging nach Hause.“ → *Er sagt, er ___ nach Hause gegangen.*", "sei", ["sei", "habe", "ist"]),
-                    q("„Ich kaufte ein Auto.“ → *Sie sagt, sie ___ ein Auto gekauft.*", "habe", ["habe", "sei", "hat"]),
+                    q("„Ich ging nach Hause.“ → *Er sagt, er ___ nach Hause gegangen.* (Konjunktiv I)", "sei", ["sei", "habe", "ist"]),
+                    q("„Ich kaufte ein Auto.“ → *Sie sagt, sie ___ ein Auto gekauft.* (Konjunktiv I)", "habe", ["habe", "sei", "hat"]),
                 ],
             },
             {
@@ -151,8 +151,8 @@ WEEK = {
                 ],
                 "warn": "En castellano el pedido indirecto va en subjuntivo («me dijo que esperara»). En alemán **no** se conjuga el verbo del pedido: va *sollen* en Konjunktiv + infinitivo al final: *Er sagte, ich solle warten.*",
                 "q": [
-                    q("„Warte hier!“ → *Sie sagte, ich ___ hier warten.*", "solle", ["solle", "soll", "wolle"]),
-                    q("„Ich werde helfen.“ → *Er sagt, er ___ helfen.*", "werde", ["werde", "wird", "wurde"]),
+                    q("„Warte hier!“ → *Sie sagte, ich ___ hier warten.* (Konjunktiv I)", "solle", ["solle", "soll", "wolle"]),
+                    q("„Ich werde helfen.“ → *Er sagt, er ___ helfen.* (Konjunktiv I)", "werde", ["werde", "wird", "wurde"]),
                 ],
             },
             {
@@ -173,7 +173,7 @@ WEEK = {
                 ],
                 "warn": "Con *dass*, el verbo se va al final: *Er sagt, dass er krank sei*. Sin *dass*, queda en 2.º lugar: *Er sagt, er sei krank*. Mezclarlos («*Er sagt, dass er sei krank*») es un error muy frecuente.",
                 "q": [
-                    q("Completá: *Er sagt, dass er keine Zeit ___.*", "habe", ["habe", "hat", "haben"]),
+                    q("Completá con el Konjunktiv I: *Er sagt, dass er keine Zeit ___.*", "habe", ["habe", "hat", "haben"]),
                     q("„Ich komme morgen.“ (dicho hace un mes) → *Sie sagte, sie komme ___.*", "am nächsten Tag", ["am nächsten Tag", "morgen", "am Tag davor"]),
                 ],
             },
@@ -205,10 +205,10 @@ WEEK = {
                 "ex": [
                     ["Der Sprecher *betonte*, die Firma *habe* keine Fehler gemacht. Man *werde* die Vorwürfe prüfen.", "El vocero subrayó que la empresa no había cometido errores. Que se iban a examinar las acusaciones."],
                     ["Die Ministerin *dementierte*, dass sie zurücktreten *wolle*.", "La ministra desmintió que quisiera renunciar."],
-                    ["Laut Polizei *sei* niemand verletzt worden.", "Según la policía, nadie resultó herido."],
+                    ["Die Polizei teilte mit, es *sei* niemand verletzt worden. (traducción: «La policía informó que nadie resultó herido.»)", "Según la policía, nadie resultó herido."],
                 ],
                 "warn": "El Konjunktiv I **no** expresa duda del periodista ni que la frase sea falsa: es una cita neutra. Si el diario quiere marcar duda, lo dice con el verbo: *behaupten* (afirmar sin pruebas) ya sugiere «eso dice él».",
-                "tip": "En los titulares se ve a menudo la versión corta con dos puntos: *Minister: Lage sei unter Kontrolle.*",
+                "tip": "En los titulares se ve a menudo la versión corta con dos puntos: *Minister: Lage unter Kontrolle.* (los dos puntos ya marcan la cita, sin Konjunktiv)",
                 "q": [
                     q("*Er dementierte den Bericht* significa…", "Desmintió el informe.", ["Desmintió el informe.", "Confirmó el informe.", "Escribió el informe."]),
                     q("En una charla con amigos, lo más natural es…", "Er hat gesagt, dass er krank ist.", ["Er hat gesagt, dass er krank ist.", "Er hat gesagt, dass er ist krank.", "Er hat gesagt, er seie krank."]),

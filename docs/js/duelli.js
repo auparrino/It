@@ -41,7 +41,8 @@
     var ans = x.a.toLowerCase().split(" ");
     var toks = full.replace(/[.,;:!?]/g, "").split(/\s+/).filter(function (t) {
       var l = t.toLowerCase();
-      return l.length >= 3 && cue.split(" ").indexOf(l) < 0 && ans.indexOf(l) < 0 && cue.indexOf(l) < 0;
+      return l.length >= 3 && cue.split(" ").indexOf(l) < 0 && ans.indexOf(l) < 0 && cue.indexOf(l) < 0 &&
+        !(x.no || []).some(function (n) { return n.toLowerCase() === l; });
     });
     var others = shuffle(toks, rnd).filter(function (t, i, a) { return a.indexOf(t) === i; }).slice(0, 2);
     if (others.length < 2) return null;

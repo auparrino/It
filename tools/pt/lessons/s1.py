@@ -215,7 +215,7 @@ LESSONS = {
           "ortografía, el sonido nasal no cambia.",
   "more": ["Al contar, *um* y *dois* tienen femenino: *um quarto, uma "
            "sala*; *dois irmãos, duas irmãs*; *dois quartos, duas "
-           "cadeiras*. Del tres en adelante no cambian: *três janelas*, "
+           "cadeiras*. Del tres al veinte no cambian: *três janelas*, "
            "*quatro livros*. Los números completos llegan en la semana 7."]},
 
  {"h": "Los plurales de -ão",
@@ -239,7 +239,7 @@ LESSONS = {
        "y *-s* tónica se agrega *-es*: *mar → mares*.",
   "table": {"head": ["Termina en", "Plural", "Ejemplo"],
             "rows": [["-al, -ul", "-ais, -uis", "jornal → jornais, azul → azuis"],
-                     ["-el, -ol", "-éis, -óis", "papel → papéis, lençol → lençóis"],
+                     ["-el, -ol (tónica)", "-éis, -óis", "papel → papéis, lençol → lençóis (átona: nível → níveis)"],
                      ["-il (tónica)", "-is", "barril → barris"],
                      ["-r, -z", "-es", "mulher → mulheres, luz → luzes"],
                      ["-s (tónica)", "-es", "mês → meses, país → países"],
@@ -391,7 +391,7 @@ LESSONS = {
   "table": {"head": ["", "Forma", "Significa", "Ejemplo"],
             "rows": [["a + o", "ao", "al", "uma visita *ao* Cristo"],
                      ["a + a", "à", "a la", "um passeio *à* praia"],
-                     ["a + os", "aos", "a los", "fotos *aos* amigos"],
+                     ["a + os", "aos", "a los", "uma visita *aos* amigos"],
                      ["a + as", "às", "a las", "uma viagem *às* praias do Sul"],
                      ["por + o", "pelo", "por el", "*pelo* calçadão"],
                      ["por + a", "pela", "por la", "*pela* manhã"],
@@ -592,8 +592,9 @@ LESSONS = {
          ["o *bolo* [ô], os *bolos* [ô]", "la torta, las tortas: no cambia"]],
   "warn": "En español la o no cambia nunca. Acá *ovos*, *olhos*, *novos* "
           "suenan con ó abierta, como *avó*: si la cerrás, se nota el acento.",
-  "tip": "Pasa con una lista corta: *ovo, olho, porto, corpo, jogo, fogo, "
-         "povo, novo, grosso*. Las demás, como *bolo* o *gosto*, quedan cerradas."},
+  "tip": "Pasa con *ovo, olho, porto, corpo, jogo, fogo, povo, novo, grosso*, y también "
+         "con *osso, porco, posto, esforço* y los adjetivos en *-oso* (*famoso → famosos, famosa*). "
+         "Otras, como *bolo* o *gosto*, quedan cerradas: se aprenden de a una."},
 
  {"h": "Comparar: mais... do que, maior, melhor",
   "q": [{"prompt": "«Río es más grande que Niterói.»", "answer": "O Rio é maior do que Niterói.", "options": ["O Rio é maior do que Niterói.", "O Rio é mais grande do que Niterói.", "O Rio é más grande que Niterói."]}],
@@ -1063,7 +1064,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Las palabras para preguntar",
-  "q": [{"prompt": "«¿Qué hacés?»", "answer": "O que você faz?", "options": ["O que você faz?", "Que você faz?", "Qué você faz?"]},
+  "q": [{"prompt": "«¿Qué hacés?»", "answer": "O que você faz?", "options": ["O que você faz?", "Lo que você faz?", "Qué você faz?"]},
         {"prompt": "«¿Cuál es tu nombre?»", "answer": "Qual é o seu nome?", "options": ["Qual é o seu nome?", "O que é o seu nome?", "Cuál é o seu nome?"]}],
   "r": "Casi como en español, pero **sin tilde** (salvo *quê* al final). "
        "«¿Qué…?» suele ser *o que…?*.",
@@ -1189,8 +1190,9 @@ LESSONS = {
          ["*Onde é que* fica o metrô?", "¿Dónde queda el subte?"],
          ["Você vai vender *o quê*?!", "¿¡Vas a vender qué!?"],
          ["Você é de Rosário, *né*?", "Sos de Rosario, ¿no?"]],
-  "warn": "Después de *é que*, sujeto + verbo: *onde é que você mora?*, "
-          "nunca «onde é que mora você». Al final, *quê* lleva "
+  "warn": "Después de *é que*, con pronombre va sujeto + verbo: *onde é que você mora?*, "
+          "no «onde é que mora você». Con un sustantivo, el sujeto puede ir detrás: "
+          "*onde é que fica o metrô?* Al final, *quê* lleva "
           "circunflejo: *o quê?*",
   "tip": "*né?* = ¿no?, ¿cierto? Ojo: el «¿viste?» porteño no es *viu?*, "
          "que en Brasil remata un aviso: *se cuida, viu?*"},
@@ -1744,7 +1746,7 @@ LESSONS = {
           "costa del mar. Y *a dor* es femenino: *uma dor forte*."},
 
  {"h": "Palavras que não estão no dicionário (2): imagina, pode deixar, poxa, nossa",
-  "q": [{"prompt": "—Obrigada pela ajuda! ¿Qué respondés?", "answer": "Imagina!", "options": ["Imagina!", "Imagine!", "Nossa!"]}],
+  "q": [{"prompt": "—Obrigada pela ajuda! ¿Qué respondés?", "answer": "Imagina!", "options": ["Imagina!", "Poxa!", "Nossa!"]}],
   "r": "Respuestas cortas bien brasileñas: *imagina!* (de nada), *pode deixar!* (yo me ocupo), *poxa* (lástima, fastidio), *nossa!* (sorpresa).",
   "ex": [["— Obrigada pela ajuda! — *Imagina!*", "—¡Gracias por la ayuda! —¡De nada!"], ["— Leva o lixo? — *Pode deixar!*", "—¿Sacás la basura? —¡Dejá, yo me ocupo!"], ["*Poxa*, que pena!", "¡Uh, qué lástima!"], ["*Nossa*, que calor!", "¡Uy, qué calor!"]],
   "warn": "*imagina* después de un «gracias» no es «imaginá»: es «de nada, no es nada».",

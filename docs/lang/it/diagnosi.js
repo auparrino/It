@@ -2262,11 +2262,42 @@
     var v = w.slice(-1);
     return v === "o" ? "ms" : v === "i" ? "mp" : v === "a" ? "fs" : v === "e" ? "fp" : null;
   }
+  /* «Mi sono raffreddata», «Sono andata al mare con degli amici»: io, tu,
+     noi and voi with essere say nothing about gender, whatever else the
+     sentence has.  Not if someone is called by name (Marta, sei arrivata?)
+     nor when the participle follows an object (me la sono messa). */
+  var ESSERE12 = /^(sono|sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarai|saremo|sarete|sarei|saresti|saremmo|sareste|fossi|fossimo|foste)$/;
+  var NOT_PART = /^(affatt|tant|molt|tutt|quant|tropp|poc|soltant|pront|cert)[oaie]$/;
+  function speakerGender(g, e, target) {
+    if (g.length !== e.length || names(String(target).replace(/^\s*\S+/, "")).length || /^\s*[A-ZÀ-Ý][a-zà-ù]+,/.test(String(target)) && !DATA.lex[e[0]] && CLOSED.indexOf(e[0]) < 0) return false;
+    var diff = 0, sex = null;
+    for (var i = 0; i < e.length; i++) {
+      if (g[i] === e[i]) continue;
+      var a = g[i], b = e[i];
+      if (a.length < 4 || a.slice(0, -1) !== b.slice(0, -1) || ["oa", "ao", "ie", "ei"].indexOf(a.slice(-1) + b.slice(-1)) < 0) return false;
+      if (!/(at|ut|it|st|rt|es|ss|nt|ls|rs|as|os|tt|us)[oaie]$/.test(b) || NOT_PART.test(b)) return false;
+      var k = -1;
+      for (var j = i - 1; j >= 0 && j >= i - 4; j--) if (ESSERE12.test(e[j])) { k = j; break; }
+      if (k < 0 || /^(lo|la|li|le|ne)$/.test(e[k - 1] || "")) return false;
+      // only adverbs or stato, dovuto… between them (not «sono felice di averlo visto»)
+      for (j = k + 1; j < i; j++) if (!PRED_ADV.test(e[j]) && !/^(stat|dovut|potut|volut)[oaie]$/.test(e[j]) && !/mente$/.test(e[j])) return false;
+      if (e[k] === "sono" && !/[oa]$/.test(b)) return false;
+      // «Ero stanca, quindi sono andato»: the learner's own words keep the other gender
+      var gb = gendered(b), clash = function (w, m) { var x = gendered(w); return m !== i && g[m] === w && x && gb && x === gb &&
+        (COPULA.test(e[m - 1] || "") || PRED_ADV.test(e[m - 1] || "") && COPULA.test(e[m - 2] || "")); };
+      if (e.some(clash)) return false;
+      var s = /[oi]$/.test(a) ? "m" : "f";
+      if (sex && sex !== s) return false;
+      sex = s; diff++;
+    }
+    return diff > 0;
+  }
   function genderFree(g, e, target, ctx) {
     if (g.length !== e.length) return false;
     // The prompt names who it is: «(Él) se habría quedado».
     var stem = String(ctx && ctx.stem || "");
     if (/(^|[^a-záéíóúñ])(él|ellos|ella|ellas)([^a-záéíóúñ]|$)/i.test(stem)) return false;
+    if (speakerGender(g, e, target) && !/_{3,}/.test(stem)) return true;
     // Italian words of the sentence around a gap that already show a gender
     // («Sono contento di ___»), or the learner's own words that keep the
     // expected one («Ero stanca che mi sono addormentato»).

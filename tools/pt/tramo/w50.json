@@ -53,19 +53,8 @@
     ],
     "hunt": {
       "label": "Toque na palavra-chave (o substantivo que dá a imagem) de cada expressão idiomática",
-      "targets": [
-        "balde",
-        "botas",
-        "jeito",
-        "bola",
-        "jaca",
-        "ficha",
-        "pato",
-        "linguiça",
-        "dentes",
-        "galho",
-        "letra"
-      ]
+      "targets": ["balde", "botas", "jeito", "bola", "jaca", "ficha", "pato", "linguiça", "dentes", "galho", "letra", "vaquinha", "eira", "beira"],
+      "neutral": ["língua", "pé", "sono"]
     }
   },
   "ascolto": {

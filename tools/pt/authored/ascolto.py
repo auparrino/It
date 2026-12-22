@@ -31,7 +31,7 @@ PAIRS = {
         ("filha", ["fila"], "lh es una consonante palatal, como la «ll» antigua: filha es hija; fila, fila."),
         ("sonho", ["sono"], "nh es la ñ: sonho («soño») es lo que soñás; sono, las ganas de dormir."),
         ("velha", ["vela"], "velha (vieja) con lh palatal; vela, con l."),
-        ("casa", ["caça"], "casa suena «caza»: la s entre vocales es sonora. caça (caza), con s sorda."),
+        ("casa", ["caça"], "en casa la s entre vocales es sonora: una s con zumbido, como la z del inglés *zoo*. caça (caza), con s sorda."),
         ("chá", ["já"], "chá (té) suena como la «sh» de *show*, sorda; já (ya), como la «y» de *yo* en un rioplatense que la hace zumbar, sonora."),
         ("tia", ["dia"], "tia suena «chía»; dia, «yía»: ti y di se palatalizan en Brasil."),
         ("dia", ["tia"], "dia suena «yía», con un toque de d: la d delante de i."),

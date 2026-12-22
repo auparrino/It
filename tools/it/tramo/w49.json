@@ -114,7 +114,7 @@
       ]
     ],
     "hunt": {
-      "label": "Tocá los conectores textuales (dunque, pertanto, tuttavia…)",
+      "label": "Tocá los conectores textuales de una sola palabra (dunque, pertanto, tuttavia…)",
       "targets": ["dunque", "pertanto", "infatti", "d'altronde", "beninteso", "tuttavia", "ciononostante", "invece", "peraltro", "anzi", "laddove", "qualora", "inoltre", "semmai", "anziché", "nondimeno", "infine", "piuttosto"]
     }
   },

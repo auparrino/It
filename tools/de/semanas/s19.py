@@ -108,7 +108,7 @@ WEEK = {
                     ["Ich spreche mit *meinem neuen* Chef.", "Hablo con mi jefe nuevo."],
                     ["Wir arbeiten in *einem modernen* Büro.", "Trabajamos en una oficina moderna."],
                 ],
-                "warn": "*bei, mit, in* (dónde) piden dativo: «bei eine große Firma» está mal; es *bei **einer großen** Firma*. Y en dativo plural el sustantivo suma *-n* (si no termina ya en *-n* o *-s*): *mit meinen neuen Freunde**n***, *mit den Kinder**n***. Ojo: *der Kollege* suma *-n* también en singular, fuera del nominativo: *mit einem netten Kollege**n*** (la regla, en la semana 26).",
+                "warn": "*bei, mit, in* (dónde) piden dativo: «bei eine große Firma» está mal; es *bei **einer großen** Firma*. Y en dativo plural el sustantivo suma *-n* (si no termina ya en *-n* o *-s*): *mit meinen neuen Freunde**n***, *mit den Kinder**n***. Ojo: *der Kollege* suma *-n* también en singular, fuera del nominativo: *mit einem netten Kollege**n*** (la regla, en la semana 13).",
                 "tip": "Regla corta: si el artículo termina en *-em, -er* (dativo) o *-en*, el adjetivo lleva *-en*.",
                 "q": [
                     q("Completá: *Ich habe einen gut___ Chef.*", "guten", ["guten", "guter", "gutes"]),
@@ -236,7 +236,7 @@ WEEK = {
         cz(0, "Escribí la preposición.", "Mein Vater arbeitet ___ der Post.", "bei", note="*bei der Post*: la empresa, con *bei*."),
         cz(0, "Escribí el femenino.", "Sie ist ___ von Beruf. (cocinera)", "Köchin", note="*der Koch → die Köchin*. " + MAY),
         tr(0, "Soy enfermera.", "Ich bin Krankenpflegerin.", ["Ich bin Krankenpflegerin.", "Ich bin Krankenschwester."], "Sin artículo. (*Krankenschwester* es la palabra tradicional.)"),
-        tr(0, "¿De qué trabaja usted?", "Was sind Sie von Beruf?", ["Was sind Sie von Beruf?", "Was machen Sie beruflich?"], "La pregunta fija: *von Beruf*."),
+        tr(0, "¿De qué trabaja usted?", "Was sind Sie von Beruf?", ["Was sind Sie von Beruf?", "Was machen Sie beruflich?", "Was ist Ihr Beruf?", "Was arbeiten Sie?", "Als was arbeiten Sie?"], "La pregunta fija: *von Beruf*."),
         tr(0, "Trabajo en una empresa chica.", "Ich arbeite bei einer kleinen Firma.", ["Ich arbeite bei einer kleinen Firma.", "Ich arbeite in einer kleinen Firma."], "*bei* + dativo: *einer kleinen*."),
         ty(0, "Escribí en alemán, con artículo.", "«la profesión»", "der Beruf", note="*Was sind Sie von Beruf?* " + MAY),
         # parte 1 — adjetivo tras ein/kein/mein
@@ -280,7 +280,7 @@ WEEK = {
         ch(2, "Elegí la terminación.", "Ich habe mit vielen nett___ Kunden gesprochen.", "netten", ["netten", "nette", "nettem"], "Dativo plural: *vielen* y el adjetivo, los dos con *-en*."),
         ch(2, "Elegí el cierre de una carta formal.", "Mit ___ Grüßen", "freundlichen", ["freundlichen", "freundliche", "freundlicher"], "*mit* + dativo plural sin artículo → *-en*: *mit freundlichen Grüßen*."),
         # parte 2 — adjetivos sustantivados
-        cz(2, "Escribí la nacionalidad.", "Er kommt aus Hamburg. Er ist ___.", "Deutscher", note="Adjetivo sustantivado, sin artículo, masculino → *-er*: *Er ist Deutscher*. Una mujer: *Sie ist Deutsche*. " + MAY),
+        cz(2, "Escribí la nacionalidad como sustantivo.", "Er kommt aus Hamburg. Er ist ___.", "Deutscher", note="Adjetivo sustantivado, sin artículo, masculino → *-er*: *Er ist Deutscher*. Una mujer: *Sie ist Deutsche*. " + MAY),
         cz(2, "Escribí *neu* como sustantivo.", "Gibt es etwas ___?", "Neues", note="Después de *etwas*: mayúscula y *-es*: *etwas Neues*. «etwas neu» es el calco de «algo nuevo». " + MAY),
         cz(2, "Escribí *besonder-* como sustantivo.", "Im Urlaub haben wir nichts ___ gemacht.", "Besonderes", note="*nichts* + adjetivo con mayúscula y *-es*: *nichts Besonderes* (nada especial). " + MAY),
         ch(2, "Elegí la forma.", "Das ist ein ___ von mir. (conocido)", "Bekannter", ["Bekannter", "Bekannte", "Bekannten"], "Se declina como adjetivo: con *ein*, masculino nominativo *-er*: *ein Bekannter*."),
@@ -308,7 +308,7 @@ WEEK = {
         di(1, "Ich habe einen netten Chef und eine nette Kollegin.", note="*einen netten* (acusativo masculino, *-en*) frente a *eine nette* (femenino, *-e*). Las *-n* finales se oyen poco: escuchalo lento."),
         di(1, "Mein neuer Kollege kommt aus Spanien.", note="*mein neuer*: nominativo masculino. *mein* no muestra el género, así que lo muestra el adjetivo con *-er*."),
         # repaso intercalado
-        cz(2, "Escribí el conector («por eso»).", "Ich spreche gut Englisch, ___ habe ich die Stelle bekommen.", "deshalb", ["darum", "deswegen"], note="Repaso (semana 18): lo que sigue es la consecuencia y el verbo va enseguida (*habe ich*): *deshalb*. Con *weil* el verbo iría al final."),
+        cz(2, "Escribí el conector («por eso»).", "Ich spreche gut Englisch, ___ habe ich die Stelle bekommen.", "deshalb", ["darum", "deswegen", "daher"], note="Repaso (semana 18): lo que sigue es la consecuencia y el verbo va enseguida (*habe ich*): *deshalb*. Con *weil* el verbo iría al final."),
         cz(2, "Escribí el pronombre reflexivo.", "Bewirbst du ___ bei der Firma?", "dich", note="Repaso (semana 17): *sich bewerben* con *du* → *dich*. El reflexivo cambia con la persona, igual que «te postulás»."),
         tr(2, "Gano menos que mi hermana.", "Ich verdiene weniger als meine Schwester.", note="Repaso (semana 16): «menos que» = *weniger als*. Después de un comparativo va siempre *als*, nunca *wie*."),
         tr(2, "Mañana tengo que llamar a la empresa.", "Morgen muss ich die Firma anrufen.", ["Ich muss morgen die Firma anrufen.", "Ich muss morgen bei der Firma anrufen.", "Morgen muss ich bei der Firma anrufen."], "Repaso (semanas 7-8): con modal, el separable va entero al final: *anrufen*. *jemanden anrufen* lleva acusativo, sin preposición (o *bei der Firma anrufen*)."),

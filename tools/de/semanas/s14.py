@@ -42,7 +42,7 @@ WEEK = {
                 ],
                 "warn": "En castellano «en» sirve para las dos cosas: «pongo el libro en la mesa», «el libro está en la mesa». En alemán cambia el caso: *auf den Tisch* (adónde) / *auf dem Tisch* (dónde).",
                 "tip": "¿Hay un destino? Acusativo. ¿Está quieto, o se mueve **dentro** del mismo lugar? Dativo: *Wir laufen im Park* (corremos por el parque).",
-                "more": ["Ojo: la regla *wo/wohin* es solo para **lugares**. Cuando estas preposiciones hablan de **tiempo**, van **siempre con dativo**: *am Montag, im Mai, vor einer Woche, in einem Monat, zwischen 8 und 9 Uhr*. «In einen Monat» está mal aunque «vaya hacia el futuro»."],
+                "more": ["Ojo: la regla *wo/wohin* es solo para **lugares**. Cuando estas preposiciones hablan de **tiempo**, van **con dativo** (salvo *über*: *übers Wochenende*, con acusativo): *am Montag, im Mai, vor einer Woche, in einem Monat, zwischen 8 und 9 Uhr*. «In einen Monat» está mal aunque «vaya hacia el futuro»."],
                 "q": [
                     q("Completá: *Das Buch liegt auf ___ Tisch.*", "dem", ["dem", "den", "der"]),
                     q("Completá: *Ich gehe in ___ Küche.*", "die", ["die", "der", "dem"]),

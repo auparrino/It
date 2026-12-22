@@ -311,7 +311,8 @@ ch(20, None, T_LOC, "«Estava tudo calmo e, de repente, começou a chover.» Ac�
 tr(24, None, T_LOC, "Capaz que mañana vamos a la playa.",
    _x("De repente ", ["a gente vai", "nós vamos"], [" à praia", " na praia"], " amanhã")
    + _x("De repente amanhã ", ["a gente vai", "nós vamos"], [" à praia", " na praia"])
-   + _x("Talvez ", ["a gente vá", "nós vamos"], [" à praia", " na praia"], " amanhã"),
+   + _x("Talvez ", ["a gente vá", "nós vamos"], [" à praia", " na praia"], " amanhã")
+   + _x("Talvez amanhã ", ["a gente vá", "nós vamos"], [" à praia", " na praia"]),
    "Al hablar, «capaz que» = *de repente* (o *talvez*). Con *talvez* delante del verbo va subjuntivo: "
    "*talvez a gente vá*.", prompt=TRC)
 
@@ -509,7 +510,7 @@ tr(22, 2, T_FIC, "Me dio vergüenza.",
    "*ficar com* + sensación = «me dio»: *fiquei com vergonha*, *fiquei com medo*. «Me deu vergonha» "
    "también se oye.")
 tr(23, None, T_FIC, "Ojalá salga bien.",
-   _x("Tomara que ", ["dê certo", "tudo dê certo"]),
+   _x("Tomara que ", ["dê certo", "tudo dê certo", "dê tudo certo"]),
    "«Salir bien» = *dar certo*; con *tomara que*, subjuntivo: *dê certo*. «Salga bem» no se dice.")
 ch(24, None, T_FIC, "«A Bia ficou com o Rafa na festa.» ¿Qué pasó?",
    ["Estuvieron juntos, sin compromiso.", "Bia se quedó esperando a Rafa.", "Bia se peleó con Rafa."],

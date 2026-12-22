@@ -165,7 +165,7 @@ WEEK = {
                     ["bedürfen", "Das bedarf einer Erklärung.", "Das braucht eine Erklärung."],
                     ["sich annehmen", "Sie nahm sich des Problems an.", "Sie kümmerte sich um das Problem."],
                     ["sich bedienen", "Er bediente sich eines Tricks.", "Er benutzte einen Trick."],
-                    ["sich enthalten", "Zwei Abgeordnete enthielten sich der Stimme.", "Sie stimmten nicht ab."],
+                    ["sich enthalten", "Zwei Abgeordnete enthielten sich der Stimme.", "Sie stimmten weder dafür noch dagegen."],
                     ["sich vergewissern", "Sie vergewisserte sich der Fakten.", "Sie prüfte die Fakten."],
                     ["anklagen, beschuldigen", "Er wurde des Diebstahls beschuldigt.", "Man warf ihm Diebstahl vor."],
                 ]},
@@ -197,7 +197,7 @@ WEEK = {
                     ["Die Reise war *der Mühe* wert.", "El viaje valió la pena."],
                 ],
                 "warn": "*sich bewusst sein* lleva **dos** cosas: el reflexivo en dativo (*mir, dir, sich*) y la cosa en genitivo: *Ich bin **mir des** Problems bewusst.* Nada de *von* ni *über*.",
-                "more": ["*wert* también va con acusativo en el habla: *Das ist einen Versuch wert* (vale la pena intentarlo), *Es ist die Mühe wert*. En expresiones fijas como *nicht der Rede wert*, genitivo."],
+                "more": ["Lo normal con *wert*, también por escrito, es el acusativo: *Das ist einen Versuch wert* (vale la pena intentarlo), *Es ist die Mühe wert*. En expresiones fijas como *nicht der Rede wert*, genitivo."],
                 "q": [
                     q("Completá: *Ich bin mir ___ bewusst.*", "der Gefahr", ["der Gefahr", "die Gefahr", "von der Gefahr"]),
                     q("¿Qué significa *Das ist nicht der Rede wert*?", "No hay de qué; no vale la pena mencionarlo.", ["No hay de qué; no vale la pena mencionarlo.", "No vale la pena discutir.", "El discurso no sirvió."]),

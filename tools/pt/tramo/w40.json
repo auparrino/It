@@ -47,7 +47,8 @@
     ],
     "hunt": {
       "label": "Toque nos substantivos que nominalizam uma ação (evasão, análise, identificação…)",
-      "targets": ["evasão", "análise", "realização", "identificação", "interpretação", "conciliação", "reprovação", "concessão", "ampliação", "implementação", "fortalecimento", "acompanhamento"]
+      "targets": ["evasão", "análise", "realização", "identificação", "interpretação", "conciliação", "reprovação", "concessão", "ampliação", "implementação", "fortalecimento", "acompanhamento"],
+      "neutral": ["decisão", "escolha", "escuta", "abandono", "abandonos", "exigência", "relação", "situação", "pertencimento", "isolamento", "sentimento", "permanência", "discussão", "apresentação", "recomendações", "limitações", "motivações", "avaliações", "investigação", "compreensão", "concentração", "sobreposição", "desistência", "adaptação", "produção", "orientação", "divulgação", "constatação", "construção", "percepção", "criação", "reformulação", "inclusão", "participação", "replicação", "generalização", "restrição", "acolhimento", "nivelamento", "trancamento", "consentimento"]
     }
   },
   "ascolto": {

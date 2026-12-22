@@ -276,7 +276,7 @@ tr(W, 2, "Bia nos llamó ayer. (en el habla, con «a gente»)",
 # ===========================================================================
 # Semana 18 · Cortesía en el restaurante: «pois não» = cómo no
 # ===========================================================================
-cl(18, 1, "— Garçom, a conta, por favor. — ___, senhor. Já trago.", "Pois não",
+cl(18, 1, "— — Garçom, a conta, por favor. — ___, senhor. Já trago. (¡cómo no!: la fórmula de dos palabras con «não»)", "Pois não",
    "Ante un pedido, *pois não* es «¡cómo no!», «enseguida»: dice que sí, aunque tenga *não*. "
    "Es la respuesta típica de quien atiende (mozo, recepción, farmacia).",
    ["Pois não!"])
@@ -295,7 +295,7 @@ tr(W, 1, "No me gustó, no. (habla)",
    ["Não gostei não", "Gostei não", "Não gostei, não"],
    "*Não gostei não*: la persona es el sujeto (*gostei*, no «me gostou») y la negación va "
    "adelante y al final. En un texto escrito, solo *não gostei*.")
-cl(W, 2, "— Que calor, hein? — ___, e amanhã vai ser pior. (le das la razón)", "Pois é",
+cl(W, 2, "— Que calor, hein? — ___, e amanhã vai ser pior. (le das la razón: «y sí», dos palabras, con «pois»)", "Pois é",
    "*Pois é* es «y sí», «así es»: para dar la razón o llenar la pausa. No lo confundas con "
    "*pois não*, que es «¿en qué lo ayudo?» o «¡cómo no!».",
    ["Pois é…"])

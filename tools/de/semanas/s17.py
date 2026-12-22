@@ -316,7 +316,7 @@ WEEK = {
         # parte 2 — sollen, en el médico
         ch(2, "Elegí la forma de *sollen*.", "Der Arzt sagt, ich ___ viel schlafen.", "soll", ["soll", "sollst", "sollen"], "*ich soll*, sin terminación."),
         ch(2, "Elegí la forma de *sollen*.", "Ihr ___ die Tabletten nehmen.", "sollt", ["sollt", "sollen", "soll"], "*ihr sollt*."),
-        ch(2, "Elegí el verbo.", "Der Arzt sagt, du ___ nicht arbeiten.", "sollst", ["sollst", "musst", "kannst"], "La indicación viene de otro (el médico): *sollen*."),
+        ch(2, "Elegí el verbo: el médico dice que no trabajes.", "Der Arzt sagt, du ___ nicht arbeiten.", "sollst", ["sollst", "musst", "kannst"], "La indicación viene de otro (el médico): *sollen*."),
         ch(2, "¿Qué significa?", "Soll ich das Fenster aufmachen?", "¿Abro la ventana?", ["¿Abro la ventana?", "¿Tengo que cerrar la ventana?", "¿Puedo abrir la ventana?"], "*Soll ich…?* ofrece ayuda: «¿querés que…?»."),
         ch(2, "¿Adónde llevás la receta?", "Mit dem Rezept gehe ich ___.", "in die Apotheke", ["in die Apotheke", "in die Drogerie", "ins Wartezimmer"], "Los remedios con receta, en *die Apotheke*."),
         ch(2, "¿Qué le decís a alguien enfermo?", "…", "Gute Besserung!", ["Gute Besserung!", "Gesundheit!", "Gute Verbesserung!"], "*Gute Besserung!* = ¡que te mejores!"),
@@ -341,7 +341,7 @@ WEEK = {
         # parte 0 — mir ist kalt, das ist mir egal
         ch(0, "Elegí.", "(Estoy aburrido.)", "Mir ist langweilig.", ["Mir ist langweilig.", "Ich bin langweilig.", "Ich habe langweilig."], "Lo que sentís: dativo, *mir ist langweilig*. *Ich bin langweilig* = soy un plomo."),
         cz(0, "Escribí el posesivo.", "Er ist ___ Vater sehr ähnlich. (su = de él)", "seinem", note="*ähnlich* pide dativo: *seinem Vater* (der Vater). En castellano «se parece **a** su papá»: el «a» te avisa del dativo."),
-        tr(0, "Me da vergüenza.", "Das ist mir peinlich.", ["Das ist mir peinlich.", "Es ist mir peinlich.", "Mir ist das peinlich.", "Mir ist es peinlich."], "*peinlich* + dativo de la persona: *mir*. «Ich bin peinlich» sería «soy vergonzoso» (hago pasar vergüenza)."),
+        tr(0, "Me da vergüenza.", "Das ist mir peinlich.", ["Das ist mir peinlich.", "Es ist mir peinlich.", "Mir ist das peinlich.", "Mir ist es peinlich.", "Ich schäme mich."], "*peinlich* + dativo de la persona: *mir*. «Ich bin peinlich» sería «soy vergonzoso» (hago pasar vergüenza)."),
         tr(0, "¿Tenés frío?", "Ist dir kalt?", ["Ist dir kalt?", "Ist dir auch kalt?"], "*dir* (dativo) + *ist kalt*. «Bist du kalt?» pregunta si sos frío de carácter."),
         ch(0, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich bin schlecht, ich gehe nach Hause.", ["Ich bin schlecht, ich gehe nach Hause.", "Mir ist schlecht, ich gehe nach Hause.", "Das ist mir egal."], "«Estoy descompuesto» = *Mir ist schlecht*. *Ich bin schlecht* es «soy malo»."),
         # parte 2 — repaso: wo o wohin (semana 14)

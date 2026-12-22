@@ -140,7 +140,7 @@ WEEK = {
             },
             {
                 "h": "Sin ge-: be-, ver-, er- y -ieren",
-                "r": "Dos grupos **no llevan *ge-***: los verbos con prefijo inseparable (*be-, ver-, er-, ent-, emp-, ge-, zer-*) y los verbos terminados en ***-ieren***. Todos los *-ieren* son regulares: terminan en *-t*.",
+                "r": "Dos grupos **no llevan *ge-***: los verbos con prefijo inseparable (*be-, ver-, er-, ent-, emp-, ge-, zer-*) y los verbos terminados en ***-ieren***. Los *-ieren* de origen extranjero (*telefonieren, studieren*: acento en *-IE-*) son todos regulares: terminan en *-t*. Ojo: *verlieren* (→ *verloren*) y *frieren* (→ *gefroren*) solo se parecen: son irregulares.",
                 "table": {"head": ["Infinitivo", "Participio", "Castellano"], "rows": [
                     ["besuchen", "besucht", "visitar"],
                     ["bezahlen", "bezahlt", "pagar"],
@@ -234,7 +234,7 @@ WEEK = {
         cz(0, "Escribí la forma de *haben*.", "___ ihr schon gefrühstückt?", "Habt", note="Pregunta de sí o no: *haben* primero; *ihr habt*."),
         tr(0, "Ayer cociné.", "Gestern habe ich gekocht.", ["Gestern habe ich gekocht.", "Ich habe gestern gekocht."], "*haben* segundo, *gekocht* al final."),
         tr(0, "¿Qué hiciste el fin de semana?", "Was hast du am Wochenende gemacht?", note="W-Frage: *Was* + *hast* + *du* … *gemacht*."),
-        tr(0, "Esperamos una hora.", "Wir haben eine Stunde gewartet.", ["Wir haben eine Stunde gewartet.", "Eine Stunde haben wir gewartet."], "*warten* → *gewartet*."),
+        tr(0, "Ayer esperamos una hora.", "Gestern haben wir eine Stunde gewartet.", ["Gestern haben wir eine Stunde gewartet.", "Wir haben gestern eine Stunde gewartet."], "*warten* → *gewartet*."),
         # parte 1 — irregulares y mixtos
         ch(1, "Elegí el participio.", "Ich habe ein Buch ___. (lesen)", "gelesen", ["gelesen", "gelest", "geliesen"], "Irregular, misma vocal: *gelesen*."),
         ch(1, "Elegí el participio.", "Hast du Wasser ___? (trinken)", "getrunken", ["getrunken", "getrinkt", "getrinken"], "Familia *i → u*: *getrunken*."),

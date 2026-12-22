@@ -49,7 +49,7 @@
       ["Chi compra una casa a un euro non ha alcun obbligo.", "falso"]
     ],
     "hunt": {
-      "label": "Tocá los conectores",
+      "label": "Tocá los conectores de una sola palabra",
       "targets": ["eppure", "innanzitutto", "anzi", "inoltre", "tuttavia", "piuttosto", "bensì", "cioè", "insomma", "altrimenti", "però", "infine"]
     }
   },

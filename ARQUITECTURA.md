@@ -59,6 +59,13 @@ repaso, las rondas, las misiones, las pantallas), va en el núcleo y lee del
 paquete lo que necesita (`LANG`, `LANG.rules`, `Conj`, `Diagnosi`, los
 `*_DATA`). El núcleo no nombra un idioma nunca.
 
+**Repasar leyendo** (`docs/js/repasoleer.js`). Elige, entre los textos abiertos,
+el que junta más palabras vencidas (`pick`, mínimo 4, máximo 10), dice qué
+palabra del texto corresponde a cada ficha (`targets`: forma exacta o la del
+glosario, si el significado coincide) y arma las opciones. La pantalla es
+`renderRepLeer` en `app.js`; `state.repLeer[id]` guarda cuándo se usó cada texto.
+Test: `tools/lib/test_repasoleer.js`.
+
 **Lectura guiada** (`docs/js/libro.js`). Una novela entera en el original,
 oración por oración (traducción, glosas, nota, estándar si es dialecto,
 palabra por palabra), en tramos de ≈1500 palabras con contexto,

@@ -246,7 +246,7 @@ WEEK = {
         cz(0, "Escribí el participio de *herstellen*.", "Diese Taschen werden aus Plastikflaschen ___.", "hergestellt", note="Verbo separable: el *ge-* va en el medio: *her-ge-stellt*."),
         cz(0, "Escribí la forma de *werden* en presente.", "Hier ___ alte Batterien gesammelt.", "werden", note="Sujeto *alte Batterien*, plural → *werden*."),
         cz(0, "Escribí el participio de *schützen*.", "Die Tiere werden in diesem Park ___.", "geschützt", note="*schützen* → *geschützt*."),
-        tr(0, "La basura se separa.", "Der Müll wird getrennt.", ["Der Müll wird getrennt.", "Der Abfall wird getrennt."], "«se» + verbo = pasiva con *werden*."),
+        tr(0, "La basura se separa.", "Der Müll wird getrennt.", ["Der Müll wird getrennt.", "Der Abfall wird getrennt.", "Man trennt den Müll.", "Man trennt den Abfall."], "«se» + verbo = pasiva con *werden*."),
         tr(0, "Acá se recicla vidrio.", "Hier wird Glas recycelt.", ["Hier wird Glas recycelt.", "Glas wird hier recycelt.", "Hier wird Altglas recycelt.", "Altglas wird hier recycelt.", "Hier recycelt man Glas."], "*Hier* adelante, *wird* segundo, participio al final."),
         ty(0, "Pasá a pasiva.", "Man schützt die Umwelt.", "Die Umwelt wird geschützt.", note="*die Umwelt* (acusativo femenino) pasa a sujeto: no cambia la forma, pero el verbo es *wird*."),
         li(0, "getrennt", ["getrennt", "gerannt", "gekannt"], "*getrennt* = separado, de *trennen*."),

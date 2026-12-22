@@ -122,19 +122,7 @@
     ],
     "hunt": {
       "label": "Toque nos falsos amigos do espanhol (palavras que parecem iguais, mas significam outra coisa)",
-      "targets": [
-        "esquisito",
-        "polvo",
-        "borracha",
-        "oficina",
-        "escritório",
-        "apelido",
-        "embaraçada",
-        "vaso",
-        "larga",
-        "propina",
-        "brincar"
-      ]
+      "targets": ["esquisito", "polvo", "borracha", "oficina", "escritório", "apelido", "embaraçada", "vaso", "larga", "propina", "brincar", "esquisita"]
     }
   },
   "ascolto": {

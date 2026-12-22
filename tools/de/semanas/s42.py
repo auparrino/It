@@ -103,7 +103,7 @@ WEEK = {
             },
             {
                 "h": "dennoch: el trotzdem del registro alto",
-                "r": "Ya viste *trotzdem* en la semana 34: «aun así». *dennoch* significa lo mismo y es más formal; *nichtsdestotrotz* es todavía más culto. Los tres son adverbios: **posición 1 + verbo**, o campo medio. Esta tabla ordena lo que viste hasta ahora según el orden de la oración.",
+                "r": "Ya viste *trotzdem* en la semana 34: «aun así». *dennoch* significa lo mismo y es más formal; *nichtsdestotrotz* dice lo mismo (nació como mezcla en broma y muchos lo sienten coloquial; en un texto muy formal va *nichtsdestoweniger*). Los tres son adverbios: **posición 1 + verbo**, o campo medio. Esta tabla ordena lo que viste hasta ahora según el orden de la oración.",
                 "table": {"head": ["Idea", "Subordinante (verbo al final)", "Adverbio (verbo en 2.º lugar)"], "rows": [
                     ["concesión: aunque / aun así", "obwohl", "trotzdem, dennoch, nichtsdestotrotz"],
                     ["contraste: mientras que / en cambio", "während, wohingegen", "hingegen, dagegen"],

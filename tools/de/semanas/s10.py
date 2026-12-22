@@ -86,7 +86,7 @@ WEEK = {
                 "warn": "*euer* pierde la segunda *e* cuando lleva terminación: *eure Küche, euren Balkon*: lo normal es *eure*, *euren*; *euere* existe pero casi no se usa. *unser* en cambio la mantiene: *unsere, unseren*.",
                 "q": [
                     q("Completá: *Ich suche ___ Schlüssel.* (mi)", "meinen", ["meinen", "mein", "meine"]),
-                    q("Completá: *Habt ihr ___ Balkon?* (de ustedes)", "euren", ["euren", "eure", "euer"]),
+                    q("Completá: *Findet ihr ___ Balkon schön?* (de ustedes)", "euren", ["euren", "eure", "euer"]),
                 ],
             },
             {
@@ -235,7 +235,7 @@ WEEK = {
         # parte 1 — adjetivo predicativo y es gibt
         ch(1, "Elegí la forma correcta.", "Die Zimmer sind ___.", "klein", ["klein", "kleine", "kleinen"], "Después de *sein*, el adjetivo no cambia."),
         ch(1, "Elegí el contrario.", "hell ↔ ?", "dunkel", ["dunkel", "ruhig", "laut"], "*hell* (luminoso) ↔ *dunkel* (oscuro)."),
-        ch(1, "Elegí la forma correcta.", "Es ___ zwei Schlafzimmer.", "gibt", ["gibt", "geben", "sind"], "Siempre *es gibt*, en singular."),
+        ch(1, "Elegí la forma correcta.", "Es ___ zwei Schlafzimmer.", "gibt", ["gibt", "geben", "gebt"], "Siempre *es gibt*, en singular."),
         ch(1, "Elegí la forma correcta.", "Es gibt ___ Balkon.", "einen", ["einen", "ein", "eine"], "*es gibt* + acusativo: *einen Balkon*."),
         ch(1, "Elegí la respuesta negativa.", "Gibt es hier einen Supermarkt?", "Nein, hier gibt es keinen Supermarkt.", ["Nein, hier gibt es keinen Supermarkt.", "Nein, hier gibt es kein Supermarkt.", "Nein, hier gibt es nicht Supermarkt."], "*kein* en acusativo masculino: *keinen*."),
         ch(1, "¿Qué significa?", "Die Wohnung ist zu teuer.", "El departamento es demasiado caro.", ["El departamento es demasiado caro.", "El departamento es muy caro.", "El departamento también es caro."], "*zu* + adjetivo = demasiado."),
