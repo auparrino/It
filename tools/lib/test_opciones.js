@@ -76,6 +76,8 @@ var pack = require("./pack.js"), T = require("./testkit.js")("es"), ok = T.ok;
       if (!ks.length) break;
     }
     ok(!left, code + " sem " + w.week + ": entran todas las palabras (faltan " + left + ")");
+    var min = Math.ceil(w.vocab.length / 7);
+    ok(n <= min, code + " sem " + w.week + ": separar las parecidas no pide rondas de más (" + n + " en vez de " + min + ")");
   });
 });
 

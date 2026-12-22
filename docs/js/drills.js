@@ -690,7 +690,8 @@
   function lookalike(a, b) {
     var bare = function (s) {
       var p = String(s).toLowerCase().split(/\s+/);
-      return p[p.length - 1].replace(/[^a-zß-ÿ\u0370-\u03ff]/g, "");
+      // an article and its noun: the noun; a whole expression («die Daumen drücken»), whole
+      return (p.length > 2 ? p.join("") : p[p.length - 1]).replace(/[^a-zß-ÿ\u0370-\u03ff]/g, "");
     };
     a = bare(a); b = bare(b);
     var m = Math.min(a.length, b.length), max = Math.max(1, Math.floor(m / 4));
@@ -704,8 +705,11 @@
     }
     return prev[b.length] <= max;
   }
+  // The pairs are split from the first round (one of the two goes in front):
+  // left for the last one, the week would need a round more.
   function apart(list) {
-    return list.reduce(function (now, w) {
+    var paired = function (w) { return list.some(function (x) { return x !== w && lookalike(x, w); }); };
+    return list.filter(paired).concat(list.filter(function (w) { return !paired(w); })).reduce(function (now, w) {
       if (!now.some(function (x) { return lookalike(x, w); })) now.push(w);
       return now;
     }, []);
