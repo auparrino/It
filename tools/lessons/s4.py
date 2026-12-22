@@ -16,7 +16,9 @@ LESSONS = {
 "blocks": [
  {"h": "fare + infinito",
   "r": "*fare* conjugado + infinitivo = hacer que alguien haga, o mandar a "
-       "hacer. **Nada en el medio**: van pegados.",
+       "hacer. **El objeto no va en el medio**.",
+  "tip": "Un adverbio sí puede ir en el medio: *mi fa sempre ridere*, *non "
+         "mi fa più ridere*.",
   "ex": [["*Ho fatto riparare* la macchina.", "Mandé a arreglar el auto."],
          ["Mi *fai ridere*.", "Me hacés reír."],
          ["Il professore ci *fa studiare* molto.", "El profesor nos hace estudiar mucho."],
@@ -30,9 +32,9 @@ LESSONS = {
   "ex": [["*Si è fatto tagliare* i capelli.", "Se cortó el pelo (en la peluquería)."],
          ["*Mi sono fatto fare* un vestito.", "Me mandé a hacer un traje."],
          ["*Si è fatta operare* al ginocchio.", "Se operó la rodilla."]],
-  "warn": "*Mi sono tagliato i capelli* = me corté el pelo yo mismo, con la "
-          "tijera. Si fuiste a la peluquería: *mi sono fatto tagliare i "
-          "capelli*."},
+  "warn": "*Mi sono tagliato i capelli* deja la duda de si fuiste vos con la "
+          "tijera. Para decir que fue la peluquería: *mi sono fatto tagliare "
+          "i capelli*."},
 
  {"h": "Quién hace qué",
   "q": [{"prompt": "Reemplazá «il libro» y «a Marco».", "stem": "Faccio leggere il libro a Marco → ___ faccio leggere.", "answer": "Glielo", "options": ["Glielo", "Lo gli", "Gli"]}, {"prompt": "Reemplazá «Marco».", "stem": "Faccio lavorare Marco → ___ faccio lavorare.", "answer": "Lo", "options": ["Lo", "Gli", "Le"]}],
@@ -53,8 +55,9 @@ LESSONS = {
          ["*Te lo* faccio vedere.", "Te lo muestro."],
          ["*Fallo* entrare.", "Hacelo entrar."],
          ["Devo *farlo* venire.", "Tengo que hacerlo venir."]],
-  "warn": "Solo se pegan a *fare* cuando *fare* está en imperativo informal "
-          "o infinitivo: *fallo entrare*, *devo farlo venire*."},
+  "warn": "Solo se pegan a *fare* en imperativo informal, infinitivo o "
+          "gerundio: *fallo entrare*, *devo farlo venire*, *facendolo "
+          "entrare*."},
 
  {"h": "lasciare: permitir en vez de obligar",
   "r": "*lasciare* + infinitivo = «dejar que», y se arma igual que *fare*. "
@@ -92,8 +95,8 @@ LESSONS = {
          "una sola.",
 "blocks": [
  {"h": "Las tres opciones",
-  "r": "Tras *vedere, sentire, guardare, ascoltare*: infinitivo, *che* + "
-       "indicativo o relativa con *che*. En el habla gana el **infinitivo**.",
+  "r": "Tras *vedere* y *sentire*: infinitivo, *che* + indicativo o "
+       "relativa con *che*. En el habla gana el **infinitivo**.",
   "ex": [["Ho visto Maria *uscire*.", "Vi a María salir."],
          ["Ho visto *che* Maria *usciva*.", "Vi que María estaba saliendo."],
          ["Ho visto Maria *che usciva*.", "Vi a María que salía."]],
@@ -103,6 +106,7 @@ LESSONS = {
                      ["+ che (relativa)", "la acción en curso, sorprendida", "Ho visto Maria che usciva."]]},
   "warn": "Sin *a* delante de la persona: *ho visto Maria uscire*, no «ho "
           "visto a Maria uscire».",
+  "tip": "Con *guardare* y *ascoltare*, solo infinitivo o relativa: *guardo i bambini giocare*, *guardo i bambini che giocano*.",
   "more": ["*udire* (oír) funciona igual, pero es de registro escrito."]},
 
  {"h": "Dónde va el objeto",
@@ -153,7 +157,7 @@ LESSONS = {
 "blocks": [
  {"h": "Verbos con a + infinitivo",
   "r": "Empezar, seguir, lograr, aprender, ayudar y empujar a otro llevan "
-       "**a** (*ad* ante vocal).",
+       "**a** (*ad* ante otra *a*).",
   "ex": [["Ho *cominciato a* studiare italiano.", "Empecé a estudiar italiano."],
          ["Non *riesco a* capire.", "No logro entender."],
          ["Mi sono *messo a* ridere.", "Me puse a reír."],
@@ -168,8 +172,10 @@ LESSONS = {
           "con *a*: *mi ha convinto a restare*."},
 
  {"h": "Verbos con di + infinitivo",
-  "r": "Terminar, dejar, tratar, decidir, pensar, recordar, prometer y las "
-       "expresiones con *avere* o *essere* llevan **di**.",
+  "r": "Terminar, dejar, tratar, decidir, pensar, recordar, prometer y "
+       "muchas expresiones con *avere* o *essere* llevan **di**.",
+  "tip": "Con *a*, en cambio: *essere pronto a*, *essere abituato a*, "
+         "*essere disposto a* (*sono pronto a partire*).",
   "ex": [["Ho *smesso di* fumare.", "Dejé de fumar."],
          ["*Cerca di* capire.", "Tratá de entender."],
          ["Ho *deciso di* partire.", "Decidí irme."],
@@ -298,14 +304,15 @@ LESSONS = {
   "tip": "*pur* + gerundio = «aunque»: *pur sapendolo* = aunque lo sabía."},
 
  {"h": "El gerundio exige el mismo sujeto",
-  "r": "El sujeto del gerundio tiene que ser **el mismo** que el de la frase "
-       "principal.",
+  "r": "Si el gerundio no lleva sujeto propio, se entiende que es **el "
+       "mismo** que el de la frase principal.",
+  "tip": "Con sujeto propio o impersonal sí puede ser otro: *Essendo "
+         "domenica, i negozi sono chiusi*.",
   "ex": [["*Uscendo* di casa, ho incontrato Marco.", "Al salir de casa, me encontré con Marco."],
          ["*Tornando* a casa, ho visto Luca.", "Volviendo a casa, vi a Luca."],
          ["*Mentre uscivo* di casa, ha cominciato a piovere.", "Cuando salía de casa, empezó a llover."]],
   "warn": "«Uscendo di casa, ha cominciato a piovere» está mal: la lluvia no "
-          "salió de casa. Con sujetos distintos, usá *mentre* + verbo "
-          "conjugado."},
+          "salió de casa. Ahí usá *mentre* + verbo conjugado."},
 
  {"h": "El gerundio compuesto",
   "r": "*avendo* o *essendo* + participio: expresa **anterioridad**. "
@@ -381,7 +388,7 @@ LESSONS = {
  {"h": "Cómo se conjugan",
   "r": "El reflexivo cambia con la persona; *la*, *ne*, *ci* **quedan "
        "fijos**. Compuestos con *essere*, salvo *farcela, avercela, "
-       "metterci*.",
+       "metterci, smetterla, piantarla*.",
   "ex": [["*Me ne sono andato* / *Ce ne siamo andati*.", "Me fui / Nos fuimos."],
          ["*Ce l'ho fatta*!", "¡Lo logré!"],
          ["*Se l'è presa*.", "Se ofendió."],
@@ -398,13 +405,13 @@ LESSONS = {
           "repitiendo *ce l'ho fatta* hasta que salga solo."},
 
  {"h": "averci: el ci de apoyo",
-  "r": "En el habla, *avere* delante de *lo, la, li, le, ne* suma un *ci* sin "
-       "significado: *ce l'ho*.",
+  "r": "En el habla, *avere* (tener) con *lo, la, li, le, ne* suma un *ci* "
+       "sin significado: *ce l'ho*.",
   "ex": [["Hai una penna? — Sì, *ce l'ho*.", "¿Tenés una lapicera? — Sí, tengo."],
          ["Le chiavi? Non *ce le ho*.", "¿Las llaves? No las tengo."],
          ["*Ce n'hai* ancora?", "¿Te queda?"]],
-  "warn": "Sin el *ce*, «l'ho» suena antinatural. *Ci ho fame* también se "
-          "oye, pero es regional: no lo escribas."},
+  "warn": "Como auxiliar no lleva *ce*: *l'ho visto*. Y *ci ho fame* también "
+          "se oye, pero es regional: no lo escribas."},
 
  {"h": "Otras construcciones fijas de nivel",
   "r": "Perífrasis frecuentes: **aspecto** (a punto de, empezar, seguir) y "
@@ -505,8 +512,9 @@ LESSONS = {
                      ["un paio / paia", "un par / pares", "un paio di scarpe"],
                      ["circa / all'incirca", "aproximadamente", "circa dieci"],
                      ["più o meno", "más o menos", "più o meno alle tre"]]},
-  "warn": "No te olvides el *di*: *una decina di amici*. Y el plural es "
-          "femenino en *-a*: *le centinaia*, *le migliaia*, *due paia*."},
+  "warn": "No te olvides el *di*: *una decina di amici*. Plurales femeninos "
+          "en *-a*: *le centinaia*, *le migliaia*, *due paia*; pero *decina → "
+          "decine*."},
 
  {"h": "Fracciones",
   "r": "*la metà* (la mitad), *un terzo*, *un quarto*, *tre quarti*, *due "
@@ -736,9 +744,10 @@ LESSONS = {
                      ["rubare", "robar", "robarle algo a alguien = rubare qualcosa a qualcuno"],
                      ["andare via", "irse", "también andarsene"]]}},
 
- {"h": "Palabras que el castellano no distingue",
+ {"h": "Pares que se confunden",
   "q": [{"prompt": "¿Cuál está bien? «¿Venís a la fiesta? — Sí, voy.»", "answer": "Sì, vengo.", "options": ["Sì, vengo.", "Sì, vado.", "Sì, sto."]}, {"prompt": "¿Cuál está bien? «¿Conocés a Marco?»", "answer": "Conosci Marco?", "options": ["Conosci Marco?", "Sai Marco?", "Conosci a Marco?"]}],
-  "r": "Donde el castellano usa una palabra, el italiano **elige entre dos**.",
+  "r": "El italiano y el castellano **no reparten igual** el significado: "
+       "mirá qué cubre cada palabra del par.",
   "ex": [["*Conosci* Marco?", "¿Conocés a Marco?"],
          ["*Sai* dov'è la stazione?", "¿Sabés dónde está la estación?"],
          ["Stasera *vengo* da te.", "Esta noche voy a tu casa."],
@@ -804,7 +813,7 @@ LESSONS = {
   "table": {"head": ["Si...", "Entonces"],
             "rows": [["verbo de opinión, duda, deseo, emoción o voluntad", "congiuntivo"],
                      ["sujetos distintos", "che + congiuntivo"],
-                     ["mismo sujeto", "di + infinito"],
+                     ["mismo sujeto", "di + infinito (sin di con volere, preferire, desiderare)"],
                      ["principal en pasado", "congiuntivo imperfetto o trapassato"],
                      ["benché, affinché, nonostante, prima che, senza che, a meno che non", "congiuntivo sí o sí"],
                      ["superlativo relativo o l'unico che", "congiuntivo"]]}},
@@ -899,7 +908,7 @@ LESSONS = {
                      ["Congiuntivo", "presente, passato, imperfetto, trapassato"],
                      ["Condizionale", "presente, passato"],
                      ["Imperativo", "tu, noi, voi (informal); Lei (= congiuntivo)"],
-                     ["Formas no finitas", "infinito, gerundio, participio (simples y compuestos)"]]}},
+                     ["Formas no finitas", "infinito y gerundio (simples y compuestos), participio (presente y passato)"]]}},
 
  {"h": "Las cinco reglas que sostienen todo",
   "q": [{"prompt": "Futuro visto desde el pasado.", "stem": "Disse che ___.", "answer": "sarebbe venuto", "options": ["sarebbe venuto", "verrebbe", "verrà"]}, {"prompt": "Completá el período hipotético.", "stem": "Se ___ tempo, verrei.", "answer": "avessi", "options": ["avessi", "avrei", "ho avuto"]}],

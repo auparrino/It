@@ -19,6 +19,17 @@ function ok(cond, what) {
   if (!cond) { fails++; console.log("FAIL " + what); }
 }
 
+/* Io, tu, noi, voi con essere: el género es de quien habla. */
+[["Mi sono raffreddata.", "Mi sono raffreddato."], ["Sono andata al mare con degli amici.", "Sono andato al mare con degli amici."],
+ ["Ci sono stata l'anno scorso.", "Ci sono stato l'anno scorso."], ["Se l'avessi saputo, sarei rimasta a casa.", "Se l'avessi saputo, sarei rimasto a casa."],
+ ["Ci siamo fatte una risata.", "Ci siamo fatti una risata."]].forEach(function (p) {
+  ok(D.diagnose(p[0], [p[1]], {}).verdict === "giusto", "género de quien habla: " + p[0]);
+});
+[["Maria è arrivato.", "Maria è arrivata."], ["Le ragazze sono arrivati.", "Le ragazze sono arrivate."], ["Me la sono messo.", "Me la sono messa."],
+ ["Paolo crede di essere malata.", "Paolo crede di essere malato."]].forEach(function (p) {
+  ok(D.diagnose(p[0], [p[1]], {}).verdict !== "giusto", "concordancia que sí es error: " + p[0]);
+});
+
 /* ------------------------------------------------ casi scritti a mano */
 
 var CASES = [

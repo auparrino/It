@@ -32,7 +32,10 @@ LESSONS = {
 
  {"h": "Adjetivo o adverbio",
   "r": "El adjetivo acompaña al sustantivo (*un buon libro*); el adverbio, "
-       "al verbo (*scrive bene*). Se dice *sto bene*, nunca «sto buono».",
+       "al verbo (*scrive bene*). De salud, *sto bene*, no «sto "
+       "buono».",
+  "more": ["*Stai buono!* existe, pero significa otra cosa: «quedate quieto», "
+          "«portate bien»."],
   "ex": [["Questo vino è *buono*.", "Este vino es bueno."],
          ["Oggi sto *bene*.", "Hoy estoy bien."],
          ["È un *buon* libro, scritto *bene*.", "Es un buen libro, bien escrito."],
@@ -214,8 +217,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Imperfetto: la forma",
-  "r": "Raíz del infinitivo + *-assi*, *-essi*, *-issi*. El único irregular "
-       "de verdad es *essere → fossi*.",
+  "r": "Raíz del infinitivo + *-assi*, *-essi*, *-issi*. *essere* hace "
+       "*fossi*; los otros irregulares, en el bloque siguiente.",
   "ex": [["Volevo che tu *parlassi* con lei.", "Quería que hablaras con ella."],
          ["Pensavo che *dormisse*.", "Pensaba que dormía."],
          ["Credevo che *fosse* tardi.", "Creía que era tarde."]],
@@ -345,6 +348,9 @@ LESSONS = {
   "q": [{"prompt": "Principal en pasado, acción anterior.", "stem": "Credevo che Marco ___ già partito.", "answer": "fosse", "options": ["fosse", "sia", "sarebbe"]}, {"prompt": "Principal en pasado, acción posterior.", "stem": "Credevo che Marco ___ il giorno dopo.", "answer": "sarebbe partito", "options": ["sarebbe partito", "partirà", "parta"]}],
   "r": "Elegí la forma según **el principal** (presente o pasado) y **el "
        "momento** de la subordinada (antes, a la vez, después).",
+  "warn": "Con verbos de voluntad o deseo, lo posterior también va en "
+          "congiuntivo imperfetto: *volevo che venisse*, no «volevo che "
+          "sarebbe venuto».",
   "ex": [["Credo che *sia partito* ieri.", "Creo que se fue ayer."],
          ["Credo che *parta* domani.", "Creo que se va mañana."],
          ["Credevo che *fosse partito*.", "Creía que se había ido."],
@@ -366,7 +372,7 @@ LESSONS = {
            "completa y sus otros usos los viste en la semana 31."]},
 
  {"h": "Con indicativo, la misma lógica",
-  "q": [{"prompt": "Principal en pasado, acción simultánea.", "stem": "Sapevo che Luca ___ a Milano.", "answer": "abitava", "options": ["abitava", "abita", "abiterà"]}, {"prompt": "Principal en presente, acción posterior.", "stem": "So che domani Luca ___.", "answer": "partirà", "options": ["partirà", "partiva", "sarebbe partito"]}],
+  "q": [{"prompt": "Principal en pasado, acción simultánea.", "stem": "Sapevo che Luca ___ a Milano.", "answer": "abitava", "options": ["abitava", "abiti", "abiterà"]}, {"prompt": "Principal en presente, acción posterior.", "stem": "So che domani Luca ___.", "answer": "partirà", "options": ["partirà", "partiva", "sarebbe partito"]}],
   "r": "Sin congiuntivo, igual. Principal en presente: passato prossimo, "
        "presente, futuro. En pasado: trapassato, imperfetto, condizionale "
        "passato.",
@@ -490,8 +496,11 @@ LESSONS = {
            "*la casa nel cui giardino...* (la casa en cuyo jardín...)."]},
 
  {"h": "il quale: el relativo formal",
-  "r": "*il quale* (*la quale, i quali, le quali*) reemplaza a *che* o "
-       "*cui*: concuerda, deshace ambigüedades y sube el registro.",
+  "r": "*il quale* (*la quale, i quali, le quali*) reemplaza a *cui* tras "
+       "preposición, y a *che* solo como sujeto y tras coma.",
+  "more": ["Concuerda con el sustantivo, deshace ambigüedades y sube el "
+          "registro. Como objeto no sirve: *il libro che ho letto*, no «il "
+          "libro il quale ho letto»."],
   "ex": [["Ho parlato con la sorella di Marco, *la quale* è medico.", "Hablé con la hermana de Marco, que es médica."],
          ["Il progetto *al quale* lavoro.", "El proyecto en el que trabajo."],
          ["Sono le ragioni *per le quali* ho rinunciato.", "Son las razones por las que renuncié."]],
@@ -543,8 +552,10 @@ LESSONS = {
            "solicitudes se examinan dentro de los treinta días)."]},
 
  {"h": "andare: la pasiva de obligación",
-  "r": "*andare* + participio = **debe ser** hecho. Muy usado en "
-       "instrucciones, recetas y normas.",
+  "r": "*andare* + participio = **debe ser** hecho, solo en tiempos "
+       "simples. Muy usado en instrucciones, recetas y normas.",
+  "warn": "Con *perdere* y *distruggere* no es obligación: *i documenti sono "
+          "andati persi* = se perdieron.",
   "ex": [["Il modulo *va compilato* in stampatello.", "El formulario tiene que llenarse en imprenta."],
          ["La pasta *va scolata* al dente.", "La pasta hay que colarla al dente."],
          ["Questi errori *andrebbero corretti*.", "Estos errores deberían corregirse."]],
@@ -623,6 +634,8 @@ LESSONS = {
  {"h": "Las formas regulares",
   "r": "Cada conjugación tiene sus terminaciones. En *-ere*, tres personas "
        "tienen **dos formas**, y valen las dos.",
+  "warn": "Los verbos con raíz en *-t* solo tienen la primera forma: "
+          "*ripetei*, *battei*, no «ripetetti».",
   "ex": [["Mario *parlò* a lungo.", "Mario habló un buen rato."],
          ["Quella notte *dormii* poco.", "Esa noche dormí poco."],
          ["*Vendettero* la casa e *partirono*.", "Vendieron la casa y se fueron."]],
@@ -651,8 +664,10 @@ LESSONS = {
                      ["fare", "feci", "facesti", "fece", "facemmo", "faceste", "fecero"],
                      ["venire", "venni", "venisti", "venne", "venimmo", "veniste", "vennero"],
                      ["avere", "ebbi", "avesti", "ebbe", "avemmo", "aveste", "ebbero"]]},
-  "tip": "*essere* es el único irregular entero: *fui, fosti, fu, fummo, "
-         "foste, furono*. Y *dare*: *diedi / detti*; *stare*: *stetti*."},
+  "tip": "*essere* es irregular entero: *fui, fosti, fu, fummo, foste, "
+         "furono*. También *dare* (*diedi, desti, diede, demmo, deste, "
+         "diedero*) y *stare* (*stetti, stesti, stette, stemmo, steste, "
+         "stettero*)."},
 
  {"h": "Cuándo se usa",
   "r": "Para hechos **cerrados y sin lazo con el presente**: historia y "
@@ -745,8 +760,9 @@ LESSONS = {
                      ["proponer", "suggerire, proporre"],
                      ["comprometer o amenazar", "promettere, minacciare"],
                      ["quejarse o señalar", "lamentarsi, far notare"]]},
-  "warn": "Varios piden congiuntivo: *nega che sia vero*, *ammette che sia "
-          "difficile*."},
+  "warn": "Algunos piden congiuntivo: *nega che sia vero*, *propone che si "
+          "parta subito*. *ammettere* (reconocer) va con indicativo: *ammette "
+          "che è difficile*."},
 ]},
 
 39: {
@@ -762,8 +778,8 @@ LESSONS = {
 "blocks": [
  {"h": "Los cuatro congiuntivos",
   "q": [{"prompt": "Principal en presente, acción anterior.", "stem": "Penso che Anna ___ ieri.", "answer": "sia partita", "options": ["sia partita", "partisse", "fosse partita"]}, {"prompt": "Principal en pasado, acción simultánea.", "stem": "Pensavo che Anna ___ a casa.", "answer": "fosse", "options": ["fosse", "sia", "sarà"]}],
-  "r": "Elegí por **el tiempo del principal** y **el momento de la acción**. "
-       "Lo posterior a un pasado va en condizionale passato.",
+  "r": "Elegí por **el tiempo del principal** y **el momento de la "
+       "acción**. Lo posterior a un pasado va en condizionale passato.",
   "ex": [["Credo che Luca *abbia* ragione.", "Creo que Luca tiene razón."],
          ["Credo che *sia* già *uscito*.", "Creo que ya salió."],
          ["Credevo che *fosse* a casa.", "Creía que estaba en casa."],

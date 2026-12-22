@@ -162,8 +162,8 @@
 
     { week: 30, level: "B2", title: "Quello che volevano i miei",
       es: "Lo que los padres querían para el narrador cuando era chico, lo que él deseaba, y lo que hoy desea para sus hijos.",
-      text: "Da piccolo i miei genitori volevano che studiassi medicina e che diventassi un bravo dottore, come lo zio. Mia madre sperava che imparassi il pianoforte e mi mandava a lezione ogni pomeriggio. Io, invece, desideravo che mi lasciassero giocare a calcio con gli amici fino a sera. Non sapevo che avessero già parlato con un'insegnante di musica. Oggi vorrei che i miei figli scegliessero da soli, senza pressioni, e che fossero felici. Magari avessi avuto io la stessa libertà!",
-      chunks: ["da piccolo", "volevano che studiassi", "fino a sera", "non sapevo che avessero", "vorrei che", "magari avessi avuto"],
+      text: "Quando ero piccolo, i miei genitori volevano che studiassi medicina e che diventassi un bravo dottore, come lo zio. Mia madre sperava che imparassi il pianoforte e mi mandava a lezione ogni pomeriggio. Io, invece, desideravo che mi lasciassero giocare a calcio con gli amici fino a sera. Non sapevo che avessero già parlato con un'insegnante di musica. Oggi vorrei che i miei figli scegliessero da soli, senza pressioni, e che fossero felici. Magari avessi avuto io la stessa libertà!",
+      chunks: ["quando ero piccolo", "volevano che studiassi", "fino a sera", "non sapevo che avessero", "vorrei che", "magari avessi avuto"],
       keywords: ["genitori", "medicina", "dottore", "pianoforte", "calcio", "musica", "figli", "libertà"] },
 
     { week: 31, level: "B2", title: "Rimpianti",
@@ -216,8 +216,8 @@
 
     { week: 40, level: "C1", title: "Fare e lasciar fare",
       es: "Lo que el narrador hace hacer a otros (el auto, el pelo) y lo que deja hacer a sus hijos en casa.",
-      text: "Quando la macchina si rompe, la faccio riparare dal meccanico sotto casa, perché io di motori non ne capisco niente. Ogni mese mi faccio tagliare i capelli da Gino, un barbiere che conosco da anni e che mi fa sempre ridere. A casa, invece, lascio fare molte cose ai miei figli: li lascio cucinare il sabato e faccio apparecchiare la tavola al più piccolo. Mia moglie dice che li faccio lavorare troppo, ma io penso che imparare ad arrangiarsi sia la cosa migliore. In fondo, nessuno mi ha mai fatto fare niente da piccolo, e me ne sono pentito.",
-      chunks: ["la faccio riparare", "non ne capisco niente", "mi faccio tagliare", "mi fa sempre ridere", "lascio fare", "me ne sono pentito"],
+      text: "Quando la macchina si rompe, la faccio riparare dal meccanico sotto casa, perché io di motori non ne capisco niente. Ogni mese mi faccio tagliare i capelli da Gino, un barbiere che conosco da anni e che mi fa sempre ridere. A casa, invece, lascio fare molte cose ai miei figli: li lascio cucinare il sabato e faccio apparecchiare la tavola al più piccolo. Mia moglie dice che li faccio lavorare troppo, ma io penso che imparare ad arrangiarsi sia la cosa migliore. In fondo, nessuno mi ha mai fatto fare niente da piccolo, e ne ho pagato le conseguenze.",
+      chunks: ["la faccio riparare", "non ne capisco niente", "mi faccio tagliare", "mi fa sempre ridere", "lascio fare", "ne ho pagato le conseguenze"],
       keywords: ["macchina", "meccanico", "capelli", "barbiere", "figli", "cucinare", "tavola", "moglie"] },
 
     { week: 41, level: "C1", title: "Dalla finestra",
@@ -276,9 +276,9 @@
 
     { week: 50, level: "C1", title: "Una serie di figuracce",
       es: "Los papelones de una hispanohablante recién llegada a Italia por culpa de los falsos amigos: burro, salire, imbarazzata.",
-      text: "Quando sono arrivata in Italia ho fatto una serie di figuracce con i falsi amici. Al ristorante ho rifiutato il burro, convinta che mi offrissero un asino, e il cameriere ha riso di gusto. Una sera ho detto che dovevo salire perché era tardi, e i miei amici mi hanno risposto che al primo piano non c'era niente. Ho raccontato di essere imbarazzata per un regalo, e una signora mi ha fatto gli auguri per il bambino. Col tempo ho imparato a prendere una decisione, a fare una domanda quando ho un dubbio e, soprattutto, a non dare niente per scontato. Sbagliando si impara.",
-      chunks: ["una serie di figuracce", "ha riso di gusto", "fatto gli auguri", "prendere una decisione", "fare una domanda", "sbagliando si impara"],
-      keywords: ["Italia", "figuracce", "burro", "asino", "cameriere", "salire", "imbarazzata", "regalo"] },
+      text: "Quando sono arrivata in Italia ho fatto una serie di figuracce con i falsi amici. Al ristorante ho rifiutato il burro, convinta che mi offrissero un asino, e il cameriere ha riso di gusto. Una sera ho detto che dovevo salire perché era tardi, e i miei amici mi hanno risposto che al primo piano non c'era niente. Ho detto che mia sorella era imbarazzata, al quinto mese, e una signora mi ha chiesto di che cosa si vergognasse. Col tempo ho imparato a prendere una decisione, a fare una domanda quando ho un dubbio e, soprattutto, a non dare niente per scontato. Sbagliando si impara.",
+      chunks: ["una serie di figuracce", "ha riso di gusto", "di che cosa si vergognasse", "prendere una decisione", "fare una domanda", "sbagliando si impara"],
+      keywords: ["Italia", "figuracce", "burro", "asino", "cameriere", "salire", "imbarazzata", "sorella"] },
 
     { week: 51, level: "C1", title: "Bilancio di un anno",
       es: "Balance de un año de italiano: el primer libro terminado sin diccionario, los errores que quedan y la constancia que hizo falta.",

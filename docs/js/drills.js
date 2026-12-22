@@ -189,6 +189,7 @@
                    da: ["dal", "dallo", "dalla", "dall'", "dai", "dagli", "dalle"],
                    in: ["nel", "nello", "nella", "nell'", "nei", "negli", "nelle"],
                    su: ["sul", "sullo", "sulla", "sull'", "sui", "sugli", "sulle"] };
+  var CONNECTORS = ["ma", "però", "quindi", "perché", "invece", "infatti", "anche", "mentre", "siccome", "perciò", "comunque", "dunque", "tuttavia", "allora", "cioè", "oppure"];
   var WORD_CLASSES = [
     ["chi", "che", "cosa", "come", "dove", "quando", "quanto", "quanta", "quanti", "quante", "quale", "quali", "perché"],
     ["a", "di", "da", "in", "su", "con", "per", "tra"],
@@ -200,16 +201,59 @@
     ["me", "te", "lui", "lei", "noi", "voi", "loro", "sé"],
     ["mio", "mia", "miei", "mie", "tuo", "tua", "tuoi", "tue", "suo", "sua", "suoi", "sue", "nostro", "nostra", "nostri", "nostre", "vostro", "vostra", "vostri", "vostre", "loro"],
     ["questo", "questa", "questi", "queste", "quel", "quello", "quella", "quei", "quegli", "quelle"],
-    ["ma", "però", "quindi", "perché", "invece", "infatti", "anche", "mentre", "siccome", "perciò", "comunque", "dunque", "tuttavia", "allora", "cioè", "oppure"],
+    CONNECTORS,
     ["che", "cui", "chi", "il quale", "la quale"],
     ["niente", "nessuno", "mai", "più", "neanche", "affatto", "mica"],
     ["molto", "molta", "molti", "molte", "tanto", "troppo", "poco", "poca", "pochi", "poche"],
     ["sempre", "mai", "spesso", "già", "ancora", "appena", "ormai", "subito"]
   ];
+  // Words that are as good as the accepted one: never offered as a mistake.
+  var SAME = [["ma", "però", "tuttavia"], ["quindi", "perciò", "dunque", "allora", "così", "pertanto"], ["niente", "nulla"],
+              ["affatto", "mica"], ["molto", "tanto", "assai"], ["mentre", "invece"], ["tra", "fra"], ["comunque", "tuttavia"]];
+  function sameAs(o, accepted) {
+    return SAME.some(function (g) { return g.indexOf(o) >= 0 && g.some(function (x) { return accepted[x]; }); });
+  }
+  var PREPS = ["a", "di", "da", "in", "su", "con", "per", "tra"];
+  // «Completá con a, da o in»: the prepositions the prompt itself names.
+  function namedPreps(prompt) {
+    var m = /((?:\b(?:a|di|da|in|su|con|per|tra)\b(?: \([^)]*\))?,? ?(?:o |y )?){2,})/.exec(String(prompt || "").replace(/\([^)]*\)/g, "").replace(/,? con art[íi]culo.*$/, "").replace(/^.*?(?:Completá|Elegí)[^:]*? con /, ""));
+    var l = m ? m[1].match(/\b(a|di|da|in|su|con|per|tra)\b/g) || [] : [];
+    return l.length >= 2 ? l : [];
+  }
+  /* A gap glued to a word (compra___, pe___e, comprar___) asks for letters or
+     a pronoun, never for «voi» or «dal». */
+  function gluedVariants(it, low) {
+    var stem = String(it.stem || "");
+    if (!/[a-zà-ù]_{3,}|_{3,}[a-zà-ù]/i.test(stem)) return null;
+    if (/^(lo|la|li|le|ne|gli|ci|mi|ti|vi)$/.test(low) && /(ar|er|ir|r)_{3,}/i.test(stem)) return ["lo", "la", "li", "le", "ne"];
+    if (low === "l'") return ["lo", "la", "gli"];
+    if (low === "sc") return ["s", "ch", "sch"];
+    if (/^[a-zà-ù]{1,2}$/.test(low) && /[aeio]$/.test(low)) return ["a", "e", "i", "o"].map(function (v) { return low.slice(0, -1) + v; });
+    return [];
+  }
   function wordVariants(it) {
     var ans = String(it.answer || "").trim().replace(/’/g, "'"), low = ans.toLowerCase(), out = [];
-    if (!ans || /\s/.test(ans) || ans.length < 2) return out;
     var push = function (v) { if (v && v.toLowerCase() !== low && out.indexOf(v) < 0) out.push(v); };
+    var glued = gluedVariants(it, low);
+    if (glued) { shuffle(glued).forEach(push); return out; }
+    if (PREPS.indexOf(low) >= 0) {
+      var np = namedPreps(it.prompt);
+      if (np.indexOf(low) >= 0) {
+        shuffle(np).forEach(push);
+        // only two in play: the articulated forms complete the options
+        if (out.length < 2 && PREP_ART[low]) PREP_ART[low].filter(function (x) { return !/'$/.test(x); }).slice(0, 3).forEach(push);
+        return out;
+      }
+    }
+    if (!ans || /\s/.test(ans) || (ans.length < 2 && PREPS.indexOf(low) < 0)) return out;
+    // An object pronoun is told apart from the other pronouns, not from «uno».
+    if (/pronombre|cl[íi]tic|retoma/i.test(it.prompt || "") && /^(lo|la|li|le|l'|gli|ne|ci)$/.test(low)) {
+      shuffle(["lo", "la", "li", "le", "gli", "ne"]).forEach(push);
+      return out;
+    }
+    // A connector with no gloss in the stem: several would do, so only its
+    // misspellings are wrong for sure.
+    if (CONNECTORS.indexOf(low) >= 0 && !/\([^)]+\)/.test(it.stem || "")) return out;
     if (ART_SG.indexOf(low) >= 0) shuffle(ART_SG).forEach(push);
     else if (ART_PL.indexOf(low) >= 0) shuffle(ART_PL).forEach(push);
     Object.keys(PREP_ART).forEach(function (p) { if (PREP_ART[p].indexOf(low) >= 0) shuffle(PREP_ART[p]).forEach(push); });
@@ -260,7 +304,7 @@
     (it.accept || [answer]).forEach(function (a) { accepted[norm(a)] = 1; });
     var opts = [];
     function add(o) {
-      if (o && !accepted[norm(o)] && opts.every(function (x) { return norm(x) !== norm(o); })) opts.push(o);
+      if (o && !accepted[norm(o)] && !sameAs(norm(o), accepted) && opts.every(function (x) { return norm(x) !== norm(o); })) opts.push(o);
     }
     // 0. the alternatives the prompt itself names («o» (conjunción) o «ho»
     //    (verbo)): that contrast is the whole point of the exercise
@@ -269,6 +313,7 @@
     if (answer.trim().split(/\s+/).length <= 2)
       (String(it.prompt || "").match(/«([^»]{1,20})»/g) || []).forEach(function (q) {
         q = q.replace(/[«»]/g, "");
+        if (/(…|\.\.\.)$/.test(q)) return;          // «Vado…»: the start of the sentence, not an option
         // «vos», «usted»: Spanish named in the prompt is not an option
         if (q.split(/\s+/).every(function (w) { return itaQ(w.toLowerCase().replace(/’/g, "'")); })) add(q);
       });
@@ -308,7 +353,8 @@
       }
     }
     // 2. the typical errors on the answer itself
-    if (opts.length < 3 && Lez) {
+    var glued = gluedVariants(it, norm(answer));
+    if (opts.length < 3 && Lez && !glued) {
       var itaOk = root.Diagnosi && root.Diagnosi.util ? root.Diagnosi.util.isItalian : null;
       var tr = Lez.traps(answer, Math.random, week || 52, itaOk);
       tr.slice(0, 3).forEach(add);
@@ -324,7 +370,7 @@
     //    group against letter groups, never «ho» against «sc»), same topic
     //    when there is one, and the sentences that share most words first
     //    («Paolo ha caldo» against «Micia ha sete», not «La città è bella»).
-    if (opts.length < 2 && pool) {
+    if (opts.length < 2 && pool && !glued) {
       var len = answer.length, short = len <= 4 && answer.indexOf(" ") < 0;
       var words = function (x) { return norm(x).split(" "); };
       var aw = words(answer);
@@ -376,6 +422,13 @@
   function itemsById(course) {
     var map = {};
     course.items.forEach(function (it) { map[it.id] = it; });
+    /* home: the week that teaches the exercise (the first one that lists it).
+       Not «wk», which is the first week whose theory is enough to understand
+       it: «Tornano ___ mezzogiorno» is understood in week 1 and belongs to
+       the prepositions of week 9. */
+    (course.weeks || []).forEach(function (w) {
+      (w.items || []).concat(w.extra || []).forEach(function (id) { if (map[id] && !map[id].home) map[id].home = w.week; });
+    });
     indexVocab(course);
     return map;
   }
@@ -648,7 +701,7 @@
       (w.items || []).concat(w.extra || []).forEach(function (id) {
         var it = map[id];
         if (!it) return;
-        var wk = it.wk || w.week;
+        var wk = it.home || w.week;
         (wk >= lo ? pools.own : wk >= prevLo ? pools.prev : pools.old).push(it);
       });
     });
@@ -662,7 +715,7 @@
     };
     var byWeek = function (pool, n) {
       var groups = {};
-      pool.forEach(function (it) { (groups[it.wk || 0] = groups[it.wk || 0] || []).push(it); });
+      pool.forEach(function (it) { (groups[it.home || 0] = groups[it.home || 0] || []).push(it); });
       var keys = shuffle(Object.keys(groups)), picked = [], turns = [];
       keys.forEach(function (key) {
         groups[key] = shuffle(groups[key]).sort(function (a, b) { return weakness(state, a.id) - weakness(state, b.id); });
@@ -749,7 +802,7 @@
       if (!knownId(map, id) || !card.due || card.due > now) return;
       var isMaint = card.state === "maint" || (card.s == null && Engine && Engine.retired && Engine.retired(card));
       var pri = (card.night && card.night === today) || card.hyper ? -1
-              : card.reps === 0 ? 0 : (map[id] && map[id].wk === week) ? 1 : isMaint ? 3 : 2;
+              : card.reps === 0 ? 0 : (map[id] && map[id].home === week) ? 1 : isMaint ? 3 : 2;
       due.push({ id: id, due: card.due, pri: pri, maint: isMaint });
     });
     due.sort(function (a, b) { return a.pri - b.pri || a.due - b.due; });

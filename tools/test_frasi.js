@@ -284,7 +284,18 @@ ok(Engine.openChest(g, null, now) === null, "un forziere al giorno");
 ok(Engine.lastDays(g, 28, now).length === 28, "calendario di 28 giorni");
 ok(Engine.lastDays(g, 28, now)[27].xp === 80, "oggi è l'ultimo giorno del calendario");
 
-ok(Engine.rankFor(1) === "Turista" && Engine.rankFor(60) === "Madrelingua", "gradi");
+ok(Engine.rankFor(1) === "Turista" && Engine.rankOf({ unlocked: 27, xp: 9e9, weekStats: {} }) === "Oratore" &&
+   Engine.rankOf({ unlocked: 52, weekStats: { 52: { bossPassed: true } } }) === "Madrelingua", "gradi: dal corso, non dagli xp");
+/* Le cacce: gli omografi non sono bersagli, le parole difendibili non penalizzano. */
+(function () {
+  var L = require(path.join(ROOT, "docs/js/letture.js")), ep = L.byId("w-10"), toks = L.allTokens(ep);
+  L.huntTargets(ep).forEach(function (i) { ok(!(/^la$/i.test(toks[i]) && /^(nonna|festa)/.test(toks[i + 1])), "caccia w-10: l'articolo «la»"); });
+  var e2 = L.byId("w-46"), t2 = L.allTokens(e2), want = L.huntTargets(e2);
+  ok(L.gradeHunt(e2, want.concat([t2.findIndex(function (t) { return /panchina/.test(t); })])).verdict === "giusto", "caccia w-46: panchina non penalizza");
+  L.EPISODI.forEach(function (e) { ((e.hunt || {}).skip || []).concat((e.hunt || {}).neutral || []).forEach(function (s) {
+    ok(e.text.toLowerCase().replace(/[^a-zà-ù' ]/g, "").indexOf(s) >= 0, e.id + ": «" + s + "» non è nel testo");
+  }); });
+})();
 
 // A save from the old version loads with the new fields filled in.
 var old = { xp: 10, cards: {}, badges: [], totals: { attempts: 1, right: 1, close: 0, wrong: 0 } };

@@ -82,6 +82,24 @@ ok(!day.night && day.due > NOON + 2 * DAY, "di giorno niente notte");
 var hy = Engine.schedule({ s: 30, d: 4, reps: 3, due: NOON, last: NOON - 30 * DAY }, 0, { now: NOON, conf: "seguro" });
 ok(hy.hyper === 1 && new Date(hy.due).getHours() === 7 && new Date(hy.due).getDate() === 11, "sicuro e sbagliato: domattina");
 
+/* --------------------------------- la seconda volta, più facile */
+var er = Engine.schedule({ s: 40, d: 5, reps: 4, lapses: 0, due: NOON, last: NOON - 40 * DAY }, 0, { now: NOON, notte: false });
+var dueErr = er.due;
+var rt = Engine.schedule(er, 2, { now: NOON + 60000, notte: false, retry: true });
+ok(rt.due === dueErr && dueErr === NOON + DAY, "il ripasso facile non sposta la data dell'errore: domani");
+var en = Engine.schedule(null, 0, { now: NIGHT }), enDue = en.due;
+ok(Engine.schedule(en, 2, { now: NIGHT + 60000, retry: true }).due === enDue && en.night, "di sera resta per domattina");
+
+/* ------------------------------------------------------- il ritmo */
+var sp = Engine.blankSave(), pr;
+for (var q0 = 0; q0 < 40; q0++) pr = Engine.notePace(sp, 6000, 10);
+ok(!pr.slow && Engine.notePace(sp, 20000, 10).slow, "giusto ma lento: più del doppio del solito");
+ok(Engine.notePace(sp, 90000, 10) === null, "più di un minuto: era altrove");
+for (q0 = 0; q0 < 45; q0++) Engine.notePace(sp, 3000, 10);
+ok(Engine.paceGain(sp) === 50, "metà del tempo: " + Engine.paceGain(sp));
+ok(Engine.ratingFor(2, { slow: true }) === 2 && Engine.ratingFor(2, {}) === 3, "lento vale Hard");
+ok(Engine.subGoals({ unlocked: 12, cards: {} }).wordsPerWeek === 60, "la quota settimanale resta raggiungibile");
+
 /* ------------------------------------------------ registro e velocità */
 var s2 = Engine.blankSave();
 s2.cards["v:casa"] = Engine.schedule(null, 2, { now: NOON, state: s2, id: "v:casa", notte: false });

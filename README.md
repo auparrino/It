@@ -65,7 +65,11 @@ tu teléfono**. No usa cuentas ni servidores; la IA es opcional, con una clave g
   escudo).
 - **🔥 Racha con 🛡️ escudos**: cada 7 días de racha ganás un escudo, y cada
   escudo salva la racha por un día que no pudiste jugar (máximo 3).
-- **Rangos**, de *Turista* a *Madrelingua*, además del nivel.
+- **Rangos**, de *Turista* a *Madrelingua*: el nivel cuenta cuánto jugaste
+  (xp); el rango, hasta dónde llegaste en el curso. *Madrelingua* es el
+  examen final aprobado.
+- **Aviso de copia**: si hace más de un mes que no guardás una copia de tu
+  progreso, Oggi te lo recuerda.
 - **Calendario** de tus últimas 4 semanas, combos, confeti, sonidos y vibración.
 - **Repaso espaciado sin deuda**: lo que fallás, las frases y las palabras
   entran en la cola; lo que sale bien a la primera en el entrenamiento vuelve
@@ -185,6 +189,11 @@ mejor que SM-2 y que el algoritmo de Duolingo. Cada ficha tiene una
   vocabulario y gramática que el promedio, y ajusta los intervalos.
 - **Cada regla es una ficha**: la semana cuenta sus días de práctica
   productiva y la regla se da por consolidada a los tres.
+- **Bien pero lento**: en lo que escribís, un acierto que tarda más del doble
+  de tu ritmo habitual (por letra) vuelve antes: la regla está, pero
+  todavía no es automática. *Io* muestra cuánto más rápido escribís.
+- **La segunda vuelta no borra el error**: acertar la versión fácil un
+  minuto después no corre la fecha; lo fallado vuelve al día siguiente.
 - **Corte por fatiga**: si la precisión de las últimas ocho respuestas cae
   veinte puntos, la ronda ofrece cerrar ahí.
 
@@ -265,6 +274,19 @@ más una estructura que el español no tiene (*ne*, *ci*, *da* + tiempo,
 marcas; segunda con la estructura resaltada y la pregunta de por qué está
 así (Trahey & White 1993; Rassaei & Jabbarpoor 2025).
 
+### ⏱️ Velocidad de lectura y 📺 Fuori dalla app
+
+Cada lectura en silencio mide **palabras por minuto**, desde que abrís el
+texto hasta «Lo leí» (sin contar el tiempo con la app oculta, ni si usaste el
+audio). Vale desde el 70 % de comprensión. *Leggi* muestra cómo cambia y te
+invita a releer, que es lo que más la sube. En la misma pantalla, *Fuori
+dalla app* suma los minutos de series, podcasts o diarios en italiano que
+hacés por tu cuenta, con una sugerencia para tu nivel.
+
+En la **caza de formas**, `hunt.skip` descarta homógrafos (el artículo de «la
+nonna» cuando se buscan pronombres) y `hunt.neutral` marca palabras
+defendibles que ni se piden ni restan.
+
 ### ⚔️ Duelos: dos formas que se confunden
 
 Ocho duelos en *Allena* (y como misión opcional en la semana en que se
@@ -283,6 +305,8 @@ Cada jefe suma un 20 % de oraciones del banco que **nunca viste**, sobre
 gramática ya enseñada. No cuentan para aprobar ni para la tabla por
 *abilità*, pero el resultado las muestra aparte: «con lo que practicaste:
 88 %; con frases nuevas: 71 %». Si hay distancia, te lo dice.
+Al terminar, **Dónde repasar** lista las semanas en las que más fallaste, y si
+no pasaste ofrece practicar justo eso antes de volver a intentarlo.
 
 ### 🎯 «Adiviná» con opciones parecidas
 
@@ -462,6 +486,9 @@ celdas más parecidas a la respuesta (y nunca la única que repite palabras de
 la fila), en «Completá la regla» formas de la misma clase, en «¿Qué
 significa?» palabras del mismo campo (*fratello*: hermano / hija / tío) y del
 mismo tipo, en las escuchas y en el Lampo las frases que más se parecen.
+Y ninguna opción «incorrecta» puede ser también correcta: el género libre
+(*siamo arrivati / arrivate*), los sinónimos (*ma / però*, *mica / affatto*) y
+las preposiciones equivalentes (*a / in casa*) no se ofrecen como error.
 `test_game.js` lo controla en las lecciones y en las versiones de
 reconocimiento.
 

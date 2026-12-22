@@ -2326,8 +2326,11 @@
     "type": "cloze",
     "stem": "Non c'è ___ in giro. (por ahí)",
     "answer": "nessuno",
-    "alt": [],
-    "note": "Nadie con non: nessuno."
+    "alt": [
+     "niente",
+     "nulla"
+    ],
+    "note": "Nadie con non: nessuno. Con niente también es italiano, pero dice «no hay nada por ahí»."
    },
    {
     "label": "e",

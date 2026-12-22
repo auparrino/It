@@ -364,7 +364,7 @@ course.weeks.forEach(function (w) {
   var lv = Engine.levelFor(state.xp);
   Object.assign(W, {
     days: day - day0, missions: missions, minutes: Math.round((totalSec - t0) / 60), xp: state.xp - xp0,
-    level: lv.level, rank: Engine.rankFor(lv.level), unlockedAfter: state.unlocked, dueMax: dueMax,
+    level: lv.level, rank: Engine.rankOf(state), unlockedAfter: state.unlocked, dueMax: dueMax,
     dailyExtrasMinutes: Math.round(extraSec / 60), dailyExtrasAsked: extraAsked,
     streak: state.streak, pool: pool.length
   });
@@ -381,7 +381,7 @@ course.challenges.forEach(function (c) { (c.play || []).forEach(function (id) { 
 
 var summary = {
   days: day, hours: Math.round(totalSec / 3600), xp: state.xp, level: Engine.levelFor(state.xp).level,
-  rank: Engine.rankFor(Engine.levelFor(state.xp).level), streak: state.streak, shields: state.shields,
+  rank: Engine.rankOf(state), streak: state.streak, shields: state.shields,
   badges: state.badges, badgesTotal: Engine.BADGES.length, unlocked: state.unlocked,
   bossPassed: course.weeks.filter(function (w) { return w.boss; }).map(function (w) { return { week: w.week, passed: !!(state.weekStats[w.week] || {}).bossPassed }; }),
   cards: Object.keys(state.cards).length,

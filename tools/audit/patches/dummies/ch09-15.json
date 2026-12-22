@@ -1162,7 +1162,9 @@
    "type": "cloze",
    "stem": "L'abito è ___ lana.",
    "answer": "di",
-   "alt": [],
+   "alt": [
+    "in"
+   ],
    "drop": false
   },
   "d12-009": {
@@ -2316,7 +2318,8 @@
    "stem": "muy",
    "answer": "molto",
    "alt": [
-    "assai"
+    "assai",
+    "tanto"
    ],
    "drop": false
   },

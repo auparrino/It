@@ -74,6 +74,39 @@
                questo: "esto", questa: "esta", dove: "donde", quando: "cuando", sempre: "siempre", tutto: "todo",
                buona: "buena", buono: "bueno", scusa: "disculpa", scusi: "disculpe", ho: "he", sto: "estoy" };
   var DEACC = { "à": "a", "è": "e", "é": "e", "ì": "i", "ò": "o", "ù": "u" };
+  /* With essere and nobody named, the gender of the participle is open:
+     «Fui al cine» is sono andato and sono andata, «Se fue» è partito and è
+     partita.  Another gender there is not a mistake, so it is no trap. */
+  var ESSERE = /^(sono|sei|è|siamo|siete|ero|eri|era|eravamo|eravate|erano|sarò|sarai|sarà|saremo|sarete|saranno|sarei|saresti|sarebbe|saremmo|sareste|sarebbero|sia|siate|siano|fossi|fosse|fossimo|foste|fossero|essere|essermi|esserti|essersi|esserci|essendo|essendomi)$/;
+  var PARTICIPLE = /(at|ut|it|st|rt|es|ss|[iu]nt|ls|rs|as|os|tt|us)[oaie]$/;
+  var DETS = /^(il|lo|la|l'.*|i|gli|le|un|uno|una|un'.*|mio|mia|miei|mie|tuo|tua|suo|sua|suoi|sue|nostro|nostra|questo|questa|questi|queste|quel|quella|quello|quei|quegli|quelle|lui|lei|tutti|tutte|ogni)$/;
+  function bareTok(t) { return String(t || "").toLowerCase().replace(/^[^a-zà-ÿ]+|[^a-zà-ÿ']+$/g, ""); }
+  function openGender(toks, i) {
+    if (!PARTICIPLE.test(bareTok(toks[i]))) return false;
+    var k = -1;
+    for (var j = i - 1; j >= 0 && j >= i - 4; j--) if (ESSERE.test(bareTok(toks[j]))) { k = j; break; }
+    if (k < 0) return false;
+    var aux = bareTok(toks[k]);
+    // «me la sono messa»: the participle follows the object
+    if (/^(lo|la|li|le|ne)$/.test(bareTok(toks[k - 1])) || /^(l'|gliel'|ne )/.test(aux)) return false;
+    if (/^(sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarai|saremo|sarete|sarei|saresti|saremmo|sareste|fossi|fossimo|foste)$/.test(aux)) return true;
+    if (aux === "sono" && /[oa]$/.test(bareTok(toks[i]))) return true;
+    // third person: open only if no subject is in sight
+    return !toks.some(function (t, x) {
+      if (x >= k && x <= i) return false;
+      return DETS.test(bareTok(t)) || (x > 0 && /^[«"(]*[A-ZÀ-Ý]/.test(t) && !/[.!?—]$/.test(toks[x - 1])) ||
+        (x === 0 && !/^(credo|penso|spero|ieri|oggi|domani|non|si|se|quando|dopo|prima|poi|perché|dove|come|chi|che|forse|sembra|pare|credevo|pensavo|ci|vi|mi|ti|era|è|sono|purtroppo|finalmente|già|stamattina|stasera|appena)$/.test(bareTok(t)));
+    });
+  }
+  var MONTHS = /^(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)$/;
+  // Another preposition that is just as right in that place (a / in casa, a /
+  // in marzo, per / a + infinitive): not a trap either.
+  function prepAlso(low, alt, next) {
+    next = bareTok(next);
+    if ((low === "a" && alt === "in") || (low === "in" && alt === "a")) return MONTHS.test(next) || /^(casa|teatro)$/.test(next);
+    return low === "per" && alt === "a" && /(are|ere|ire|rre|rsi|r[mtvc]i|rl[oaie])$/.test(next);
+  }
+
   /* safe: only the changes that are always an error (article, preposition,
      è/e, accents, double consonants).  Another ending, person or auxiliary
      can be good Italian too (mi piaci, sono stanca, chiudono). */
@@ -91,10 +124,14 @@
         var c = toks.slice(); c[i] = m[1] + nw + m[3]; (bag || rule).push(c.join(" "));
       };
       var next = (toks[i + 1] || "").toLowerCase();
-      if (!safe && week >= 11 && AUX[low] && /(at|ut|it|ss|tt|rt|st|nt|ls|lt)[oaie]\b/.test(next)) put(AUX[low]);
+      // piovere takes either auxiliary, and with a modal so does everyday speech
+      if (!safe && week >= 11 && AUX[low] && !/^(piovut|nevicat|grandinat|vissut|potut|dovut|volut)[oaie]\b/.test(next) && /(at|ut|it|ss|tt|rt|st|nt|ls|lt)[oaie]\b/.test(next)) put(AUX[low]);
       if (week >= 3 && ART[low] && toks[i + 1]) put(ART[low]);
       if (week >= 3 && SPLIT[low]) put(SPLIT[low]);
-      if (PREP_SWAP[low] && toks[i + 1] && !(safe && low === "per")) put(PREP_SWAP[low][Math.floor(rnd() * PREP_SWAP[low].length)]);
+      if (PREP_SWAP[low] && toks[i + 1] && !(safe && low === "per")) {
+        var ps = PREP_SWAP[low].filter(function (x) { return !prepAlso(low, x, next); });
+        if (ps.length) put(ps[Math.floor(rnd() * ps.length)]);
+      }
       if (!safe && PRON_SWAP[low]) put(PRON_SWAP[low][Math.floor(rnd() * PRON_SWAP[low].length)]);
       if (week >= 3) PREP_FAM.forEach(function (fam) {
         if (fam.indexOf(low) < 0) return;
@@ -112,8 +149,8 @@
       if (low === "è") put("e");
       if (/[àèéìòù]$/.test(low) && low.length > 2) put(low.slice(0, -1) + DEACC[low.slice(-1)]);
       if (/([bcdfglmnprstvz])\1/.test(low) && low.length > 4) put(low.replace(/([bcdfglmnprstvz])\1/, "$1"));
-      var done = false;
-      if (!safe && low.length > 4) for (var k = 0; k < ENDS.length; k++) {
+      var done = !safe && openGender(toks, i);
+      if (!safe && !done && low.length > 4) for (var k = 0; k < ENDS.length; k++) {
         if (low.slice(-ENDS[k][0].length) === ENDS[k][0]) { put(low.slice(0, -ENDS[k][0].length) + ENDS[k][1]); done = true; break; }
       }
       // The same word with the other ending (pane → pana, simpatiche →
@@ -362,7 +399,7 @@
     return out;
   }
 
-  var api = { steps: steps, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
+  var api = { steps: steps, traps: traps, openGender: openGender, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Lezione = api;
 })(this);

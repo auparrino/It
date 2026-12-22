@@ -28,7 +28,7 @@
         ["¿Quién es Otto?", ["el perro", "el abuelo", "un primo", "el rey de Italia"], "el perro"]
       ],
       vf: [["Nella cucina ci sono quattro sedie.", "vero"], ["Il frigorifero è vuoto.", "falso"], ["Anna ha una cucina grande.", "falso"]],
-      hunt: { label: "Tocá los sustantivos en plural", targets: ["sedie", "bicchieri", "piatti", "fiori", "uova", "formaggi", "verdure", "foto", "nonni", "zii", "cugini"] } },
+      hunt: { label: "Tocá los sustantivos en plural", targets: ["sedie", "bicchieri", "piatti", "fiori", "uova", "formaggi", "verdure", "foto", "nonni", "zii", "cugini"], skip: ["foto c'è"] } },
 
     { id: "w-03", week: 3, n: 2, level: "A1", emoji: "🏘️", title: "La mia via",
       grammar: "articoli e preposizioni articolate",
@@ -51,7 +51,7 @@
         ["¿Cómo está la calle de noche?", ["vacía y tranquila", "llena de gente", "con música", "con tráfico"], "vacía y tranquila"]
       ],
       vf: [["Il barista è un amico.", "vero"], ["Il mercato c'è la domenica.", "falso"], ["La fontana è molto antica.", "non si dice"]],
-      hunt: { label: "Tocá las preposiciones articuladas (alla, al, nella…)", targets: ["alla", "al", "nella", "della", "del", "dei", "degli", "dalla"] } },
+      hunt: { label: "Tocá las preposiciones articuladas (alla, al, nella…)", targets: ["alla", "al", "nella", "della", "del", "dei", "degli", "dalla", "all'angolo", "dell'acqua"] } },
 
     { id: "w-04", week: 4, n: 3, level: "A1", emoji: "👯", title: "Due sorelle diverse",
       grammar: "aggettivi",
@@ -94,7 +94,7 @@
         ["¿Por qué no puede quedarse hasta tarde?", ["mañana trabaja temprano", "está enferma", "no le gusta el cine", "no tiene plata"], "mañana trabaja temprano"]
       ],
       vf: [["Sara fa l'infermiera.", "vero"], ["Sara esce di casa alle otto.", "falso"], ["Laura lavora con Sara in ospedale.", "non si dice"]],
-      hunt: { label: "Tocá los verbos irregulares (fa, esce, va, dice…)", targets: ["fa", "esce", "va", "dice", "può", "deve", "beve", "viene", "vuoi", "vengo", "devo"] } },
+      hunt: { label: "Tocá los verbos irregulares (fa, esce, va, dice…)", targets: ["fa", "esce", "va", "dice", "può", "deve", "beve", "viene", "vuoi", "vengo", "devo", "è"] } },
 
     { id: "w-07", week: 7, n: 5, level: "A1", emoji: "📅", title: "L'agenda di Paolo",
       grammar: "numeri, date e ora",
@@ -139,7 +139,7 @@
         ["¿Por qué hace este trabajo?", ["ama el mar y a la gente", "gana mucho", "no tiene otra opción", "por su padre"], "ama el mar y a la gente"]
       ],
       vf: [["Luca è un cuoco di Palermo.", "vero"], ["Il ristorante apre alle otto.", "falso"], ["Luca ha due figli.", "non si dice"]],
-      hunt: { label: "Tocá las palabras interrogativas", targets: ["chi", "dove", "quando", "che", "quanti", "perché", "come"] } },
+      hunt: { label: "Tocá las palabras interrogativas", targets: ["chi", "dove", "quando", "che", "quanti", "perché", "come", "cosa"], skip: ["perché amo"] } },
 
     { id: "w-10", week: 10, n: 7, level: "A2", emoji: "🎁", title: "Il regalo per la nonna",
       grammar: "pronomi personali",
@@ -161,7 +161,7 @@
         ["¿Qué hace la abuela?", ["sonríe y les dice que los quiere", "llora", "se enoja", "no abre el paquete"], "sonríe y les dice que los quiere"]
       ],
       vf: [["La nonna ha già molti libri.", "vero"], ["I nipoti regalano un libro alla nonna.", "falso"], ["L'orchidea costa molto.", "non si dice"]],
-      hunt: { label: "Tocá los pronombres de objeto (le, la, li, gli, mi, vi)", targets: ["le", "la", "li", "gli", "mi", "vi"] } },
+      hunt: { label: "Tocá los pronombres de objeto (le, la, li, gli, mi, vi)", targets: ["le", "la", "li", "gli", "mi", "vi"], skip: ["la festa", "la nonna"] } },
 
     { id: "w-14", week: 14, n: 8, level: "A2", emoji: "🍕", title: "Gusti di famiglia",
       grammar: "piacere e verbi simili",
@@ -291,7 +291,7 @@
         ["¿Qué cambió con el trabajo desde casa?", ["algunos jóvenes vuelven a los pueblos", "nadie vuelve", "las ciudades se vaciaron", "subieron los alquileres del campo"], "algunos jóvenes vuelven a los pueblos"]
       ],
       vf: [["In città gli affitti sono alti.", "vero"], ["In campagna ci sono molti servizi.", "falso"], ["Il lavoro da casa ha aiutato alcuni giovani a tornare nei paesi.", "vero"]],
-      hunt: { label: "Tocá los conectores (infatti, inoltre, tuttavia…)", targets: ["infatti", "inoltre", "tuttavia", "quindi", "invece", "però", "insomma", "comunque"] } },
+      hunt: { label: "Tocá los conectores (infatti, inoltre, tuttavia…)", targets: ["infatti", "inoltre", "tuttavia", "quindi", "invece", "però", "insomma", "comunque"], neutral: ["poi", "anche", "se"] } },
 
     { id: "w-32", week: 32, n: 14, level: "B2", emoji: "✉️", title: "La lettera del nonno",
       grammar: "concordanza dei tempi",
@@ -335,7 +335,7 @@
         ["¿Para qué el experto golpea la horma?", ["para oír si está perfecta", "para cortarla", "para limpiarla", "para darla vuelta"], "para oír si está perfecta"]
       ],
       vf: [["Il parmigiano si stagiona almeno dodici mesi.", "vero"], ["Il latte si lavora in caldaie di plastica.", "falso"], ["Un chilo di parmigiano costa venti euro.", "non si dice"]],
-      hunt: { label: "Tocá los participios de la pasiva (prodotto, munto…)", targets: ["prodotto", "munto", "lavorato", "immersa", "sistemate", "girate", "controllate", "stagionato", "esaminata", "citato"] } },
+      hunt: { label: "Tocá los participios de la pasiva (prodotto, munto…)", targets: ["prodotto", "munto", "lavorato", "immersa", "sistemate", "girate", "controllate", "stagionato", "esaminata", "citato", "apprezzato"] } },
 
     { id: "w-43", week: 43, n: 16, level: "C1", emoji: "🎓", title: "Imparare da adulti",
       grammar: "l'infinito",
@@ -359,7 +359,7 @@
         ["¿Qué enseña más?", ["corregirse solo", "recibir la respuesta correcta", "no equivocarse nunca", "estudiar de memoria"], "corregirse solo"]
       ],
       vf: [["Studiare un po' ogni giorno è più utile che studiare molto la domenica.", "vero"], ["Secondo il testo, sbagliare non serve a niente.", "falso"], ["Il testo consiglia di usare un'app.", "non si dice"]],
-      hunt: { label: "Tocá los infinitivos usados como sustantivo o después de preposición", targets: ["imparare", "studiare", "passare", "aver", "andare", "dormire", "ripassare", "ricordarle", "avere", "sbagliare", "perdere", "fissarsi", "festeggiare"] } },
+      hunt: { label: "Tocá los infinitivos usados como sustantivo o después de preposición", targets: ["imparare", "studiare", "passare", "aver", "andare", "dormire", "ripassare", "ricordarle", "avere", "sbagliare", "perdere", "fissarsi", "festeggiare", "ripetere", "capire", "correggersi", "ricevere", "riassumerlo"] } },
 
     { id: "w-46", week: 46, n: 17, level: "C1", emoji: "🐱", title: "Il gattino del vicino",
       grammar: "suffissi e alterazione",
@@ -382,7 +382,7 @@
         ["¿Cómo festejó Bruno?", ["los invitó a un cafecito", "hizo una fiesta", "compró una torta", "no festejó"], "los invitó a un cafecito"]
       ],
       vf: [["Il signor Bruno ha un gattino e un cagnolino.", "vero"], ["Il gattino si era perso in strada.", "falso"], ["Il signor Bruno vive al primo piano.", "non si dice"]],
-      hunt: { label: "Tocá las palabras con sufijo (-ino, -etto, -one…)", targets: ["palazzone", "vecchietto", "gattino", "cagnolino", "cappellino", "giornalino", "giardinetto", "briciolina", "passerotti", "angolino", "scatolone", "furbacchione", "caffettino"] } },
+      hunt: { label: "Tocá las palabras con sufijo (-ino, -etto, -one…)", targets: ["palazzone", "vecchietto", "gattino", "cagnolino", "cappellino", "giornalino", "giardinetto", "briciolina", "passerotti", "angolino", "scatolone", "furbacchione", "caffettino"], neutral: ["panchina", "maglione", "simpaticissimo"] } },
 
     { id: "w-47", week: 47, n: 18, level: "C1", emoji: "🧮", title: "La ricetta della nonna",
       grammar: "numerali, misure e quantità",
@@ -404,8 +404,8 @@
         ["¿Para cuántas personas alcanza la receta?", ["unas diez", "seis", "dos", "veinte"], "unas diez"],
         ["¿Qué hacen con lo que sobra?", ["va al freezer y a los tíos", "lo tiran", "lo venden", "lo comen al día siguiente"], "va al freezer y a los tíos"]
       ],
-      vf: [["Il ragù cuoce almeno tre ore.", "vero"], ["La famiglia è di dieci persone.", "falso"], ["La nonna usa carne di maiale.", "non si dice"]],
-      hunt: { label: "Tocá las medidas y cantidades (mezzo, etto, decina…)", targets: ["mezzo", "chilo", "etto", "mezza", "litro", "decina", "terzo", "metà"] } },
+      vf: [["Il ragù cuoce almeno tre ore.", "vero"], ["La famiglia è di dieci persone.", "falso"], ["La nonna compra la carne al mercato.", "non si dice"]],
+      hunt: { label: "Tocá las medidas y cantidades (mezzo, etto, decina…)", targets: ["mezzo", "chilo", "etto", "mezza", "litro", "decina", "terzo", "metà", "bicchiere", "cucchiai"], neutral: ["costa", "sei"] } },
 
     { id: "w-50", week: 50, n: 19, level: "C1", emoji: "🔤", title: "Parole che ingannano",
       grammar: "lessico avanzato e falsi amici",
@@ -413,20 +413,20 @@
         "Appena arrivata a Roma, Valeria ha detto al suo coinquilino che era \"molto imbarazzata\", " +
         "volendo dire che si vergognava. Lui ha capito subito, ma altre parole sono state più insidiose.\n\n" +
         "In un negozio ha chiesto una \"salsa\" per la pasta e le hanno dato del ketchup: " +
-        "in italiano si dice \"sugo\". Poi ha raccontato che il suo capo era \"molto largo\", " +
-        "pensando alla generosità, e i colleghi si sono messi a ridere.\n\n" +
+        "in italiano si dice \"sugo\". Poi ha raccontato che il viaggio era stato \"molto largo\", " +
+        "pensando alla durata, e i colleghi si sono messi a ridere.\n\n" +
         "Ormai Valeria ha imparato la lezione: prima di usare una parola che somiglia allo spagnolo, " +
         "la controlla sul dizionario. \"Le parole più pericolose\", dice, " +
         "\"sono quelle che sembrano facili\".",
       gloss: { imbarazzata: "avergonzada, incómoda", vergognava: "le daba vergüenza", coinquilino: "compañero de departamento",
                insidiose: "traicioneras", negozio: "negocio", sugo: "salsa (para pasta)", largo: "ancho",
-               generosità: "generosidad", ormai: "a esta altura", somiglia: "se parece", pericolose: "peligrosas" },
+               durata: "duración", ormai: "a esta altura", somiglia: "se parece", pericolose: "peligrosas" },
       questions: [
         ["¿Qué le dieron cuando pidió «salsa»?", ["ketchup", "salsa de tomate", "aceite", "queso"], "ketchup"],
-        ["¿Por qué se rieron los compañeros?", ["dijo «largo» pensando en «generoso»", "llegó tarde", "habló en español", "se equivocó de oficina"], "dijo «largo» pensando en «generoso»"],
+        ["¿Por qué se rieron los compañeros?", ["dijo «largo» en vez de «lungo»", "llegó tarde", "habló en español", "se equivocó de oficina"], "dijo «largo» en vez de «lungo»"],
         ["¿Qué hace ahora Valeria?", ["controla en el diccionario las palabras parecidas al español", "habla solo en inglés", "no usa palabras nuevas", "pregunta al jefe"], "controla en el diccionario las palabras parecidas al español"]
       ],
-      vf: [["Valeria ha chiesto una salsa e le hanno dato il ketchup.", "vero"], ["I colleghi hanno capito subito cosa voleva dire con largo.", "falso"], ["Valeria studia medicina.", "non si dice"]],
+      vf: [["Valeria ha chiesto una salsa e le hanno dato il ketchup.", "vero"], ["Adesso Valeria usa le parole simili allo spagnolo senza controllarle.", "falso"], ["Valeria studia medicina.", "non si dice"]],
       hunt: { label: "Tocá los falsos amigos del texto", targets: ["imbarazzata", "salsa", "largo"] } },
 
     { id: "w-01", week: 1, level: "A1", emoji: "👋", title: "Sono Lucia",
@@ -467,8 +467,8 @@
         ["¿A qué hora termina de trabajar?", ["a las siete", "a las nueve", "al mediodía", "a las ocho"], "a las siete"],
         ["¿Por qué duerme poco?", ["lee hasta tarde", "trabaja de noche", "mira películas", "habla con la madre"], "lee hasta tarde"]
       ],
-      vf: [["Carla lavora in una libreria.", "vero"], ["Carla va al lavoro in bicicletta.", "falso"], ["Marta è la sorella di Carla.", "falso"]],
-      hunt: { label: "Tocá los verbos en presente de la tercera persona (abita, lavora…)", targets: ["abita", "lavora", "prende", "legge", "apre", "parla", "mangia", "ordina", "risponde", "finisce", "cucina", "guarda", "telefona", "dorme"] } },
+      vf: [["Carla lavora in una libreria.", "vero"], ["Carla va al lavoro in bicicletta.", "falso"], ["Marta è la sorella di Carla.", "non si dice"]],
+      hunt: { label: "Tocá los verbos en presente de la tercera persona (abita, lavora…)", targets: ["abita", "lavora", "prende", "legge", "apre", "parla", "mangia", "ordina", "risponde", "finisce", "cucina", "guarda", "telefona", "dorme", "dice", "sono"] } },
 
     { id: "w-09", week: 9, level: "A2", emoji: "🚆", title: "Da Genova a Lugano",
       grammar: "preposizioni",
@@ -655,7 +655,7 @@
         ["¿Por qué no le molesta la fila del pescado?", ["la gente charla", "es corta", "no compra pescado", "va con Lucia"], "la gente charla"]
       ],
       vf: [["Il narratore va al mercato da dieci anni.", "vero"], ["Compra un chilo di parmigiano.", "falso"], ["Lucia vende il pesce al mercato.", "non si dice"]],
-      hunt: { label: "Tocá ci y ne", targets: ["ci", "ne"] } },
+      hunt: { label: "Tocá ci y ne", targets: ["ci", "ne", "c'è"] } },
 
     { id: "w-22", week: 22, level: "B1", emoji: "📕", title: "Il libro prestato",
       grammar: "pronomi combinati",
@@ -676,7 +676,7 @@
         ["¿Qué pide la hermana al final?", ["que se lo preste otra vez", "otro libro", "perdón", "nada"], "que se lo preste otra vez"]
       ],
       vf: [["Giorgio ha dato il libro a sua sorella.", "vero"], ["Il libro è di Giorgio.", "falso"], ["La sorella di Giorgio fa la scrittrice.", "non si dice"]],
-      hunt: { label: "Tocá los pronombres combinados (me lo, te lo, glielo…)", targets: ["gliel'ho", "me", "te", "glielo"] } },
+      hunt: { label: "Tocá los pronombres combinados (me lo, te lo, glielo…)", targets: ["gliel'ho", "me", "te", "glielo", "lo", "l'ha"] } },
 
     { id: "w-24", week: 24, level: "B1", emoji: "🎂", title: "Il nuovo collega",
       grammar: "congiuntivo presente",
@@ -776,7 +776,7 @@
         ["¿Qué descubrió después?", ["que su madre había tocado en una orquesta", "que su padre era músico", "que el mar estaba lejos", "que no le gustaba el piano"], "que su madre había tocado en una orquesta"],
         ["¿Qué hizo esa noche?", ["volvió a abrir el piano", "fue al mar", "llamó a su padre", "lloró"], "volvió a abrir el piano"]
       ],
-      vf: [["Da piccola Marta amava il mare.", "vero"], ["Il padre voleva che Marta suonasse il pianoforte.", "falso"], ["La madre suonava il violino.", "non si dice"]],
+      vf: [["Da piccola Marta amava il mare.", "vero"], ["Da piccola Marta amava suonare il pianoforte.", "falso"], ["La madre suonava il violino.", "non si dice"]],
       hunt: { label: "Tocá los congiuntivi imperfetti y trapassati", targets: ["portasse", "finisse", "durasse", "studiasse", "piacesse", "avesse"] } },
 
     { id: "w-31", week: 31, level: "B2", emoji: "🚕", title: "Il treno perso",
@@ -940,7 +940,7 @@
         ["¿Qué sueña el marido?", ["vivir como un campesino", "volver a la ciudad", "vender la casa", "ser pintor"], "vivir como un campesino"]
       ],
       vf: [["La casa è in campagna.", "vero"], ["Hanno rifatto il tetto da soli.", "falso"], ["La signora Rosa vive da sola.", "non si dice"]],
-      hunt: { label: "Tocá fare y lasciare seguidos de infinitivo", targets: ["fare", "fatto", "lasciato", "farà", "lascio"] } },
+      hunt: { label: "Tocá fare y lasciare seguidos de infinitivo", targets: ["fare", "fatto", "lasciato", "farà", "lascio", "facciamo"], skip: ["fare niente", "fare tutto"] } },
 
     { id: "w-41", week: 41, level: "C1", emoji: "🌙", title: "Una notte in campagna",
       grammar: "verbi di percezione",
@@ -961,7 +961,7 @@
         ["¿Cómo termina la noche?", ["se duerme mientras oye el viento", "no duerme nada", "llama a la policía", "se va a la ciudad"], "se duerme mientras oye el viento"]
       ],
       vf: [["La prima notte la narratrice non riusciva a dormire.", "vero"], ["In giardino c'era un ladro.", "falso"], ["Il cane dormiva in casa.", "non si dice"]],
-      hunt: { label: "Tocá los verbos de percepción (sentivo, vedevo, ho visto…)", targets: ["sentivo", "vedevo", "sentito", "visto"] } },
+      hunt: { label: "Tocá los verbos de percepción (sentivo, vedevo, ho visto…)", targets: ["sentivo", "vedevo", "sentito", "visto", "guardato"] } },
 
     { id: "w-42", week: 42, level: "C1", emoji: "🏃", title: "Buoni propositi",
       grammar: "verbi e preposizioni",
@@ -981,7 +981,7 @@
         ["¿Qué pasa en marzo?", ["finge no oír si sigue corriendo", "sigue corriendo", "vuelve a fumar", "empieza guitarra"], "finge no oír si sigue corriendo"]
       ],
       vf: [["Luca ha smesso di fumare.", "vero"], ["Luca si è iscritto a un corso di chitarra.", "falso"], ["Luca ha perso cinque chili.", "non si dice"]],
-      hunt: { label: "Tocá las preposiciones que siguen al verbo (di, a)", targets: ["di", "a"] } },
+      hunt: { label: "Tocá las preposiciones que siguen al verbo (di, a)", targets: ["di", "a"], skip: ["a gennaio", "a marzo", "di chitarra"] } },
 
     { id: "w-44", week: 44, level: "C1", emoji: "🌉", title: "Tornando a casa",
       grammar: "gerundio e participio",
@@ -1002,7 +1002,7 @@
         ["¿Qué se prometieron?", ["volver a verse pronto", "escribirse", "viajar juntas", "nada"], "volver a verse pronto"]
       ],
       vf: [["Silvia e l'amica non si vedevano da dieci anni.", "vero"], ["Si sono salutate al ponte.", "falso"], ["L'amica abita in un'altra città.", "non si dice"]],
-      hunt: { label: "Tocá los gerundios y participios (tornando, finita…)", targets: ["tornando", "parlando", "finita", "ridendo", "arrivate", "pensando", "sorridendo", "vedendoti", "conoscendole"] } },
+      hunt: { label: "Tocá los gerundios y los participios sin auxiliar (tornando, finita…)", targets: ["tornando", "parlando", "finita", "ridendo", "arrivate", "pensando", "sorridendo", "vedendoti", "conoscendole"], neutral: ["incontrato", "accorte", "camminato", "fermate", "detto", "preso", "promesse"] } },
 
     { id: "w-45", week: 45, level: "C1", emoji: "🏅", title: "La maratona",
       grammar: "costruzioni verbali speciali",
@@ -1022,7 +1022,7 @@
         ["¿Qué promete para el año próximo?", ["tardar menos", "no correr", "correr con su hija", "entrenar menos"], "tardar menos"]
       ],
       vf: [["Paolo ci ha messo quattro ore e mezza.", "vero"], ["Paolo si è ritirato al trentesimo chilometro.", "falso"], ["La figlia di Paolo ha corso con lui.", "non si dice"]],
-      hunt: { label: "Tocá las partículas de los verbos pronominales (ce, ci, se, te)", targets: ["ce", "ci", "se", "te"] } },
+      hunt: { label: "Tocá las partículas de los verbos pronominales (ce, ci, se, te)", targets: ["ce", "ci", "se", "te"], skip: ["se ce"] } },
 
     { id: "w-48", week: 48, level: "C1", emoji: "☕", title: "Il barista Gino",
       grammar: "ordine delle parole e dislocazioni",
@@ -1041,7 +1041,7 @@
         ["¿Qué nunca le dijo?", ["que sus medialunas son duras", "que es de otro equipo", "que no le gusta el café", "que se muda"], "que sus medialunas son duras"]
       ],
       vf: [["Il narratore conosce Gino da vent'anni.", "vero"], ["Il narratore compra i cornetti da Gino.", "falso"], ["Gino tifa per la Juventus.", "vero"]],
-      hunt: { label: "Tocá los pronombres que retoman lo dislocado (lo, la, ne, l')", targets: ["lo", "la", "ne", "l'ho"] } },
+      hunt: { label: "Tocá los pronombres que retoman lo dislocado (lo, la, ne, l')", targets: ["lo", "la", "ne", "l'ho"], skip: ["la juve", "lo scudetto"] } },
 
     { id: "w-49", week: 49, level: "C1", emoji: "📢", title: "Avviso ai condomini",
       grammar: "registro alto e coesione",
@@ -1063,7 +1063,7 @@
         ["¿Quién debe contactar a la administración?", ["quien tenga necesidades específicas", "todos", "nadie", "los niños"], "quien tenga necesidades específicas"]
       ],
       vf: [["I lavori riguardano l'ascensore.", "vero"], ["I lavori durano un mese.", "falso"], ["I lavori costano mille euro.", "non si dice"]],
-      hunt: { label: "Tocá los conectores formales (pertanto, qualora, durante…)", targets: ["pertanto", "qualora", "durante", "tale"] } },
+      hunt: { label: "Tocá los conectores formales (pertanto, qualora, durante…)", targets: ["pertanto", "qualora", "durante"], neutral: ["tale"] } },
 
     { id: "w-51", week: 51, level: "C1", emoji: "✉️", title: "Lettera a me stesso",
       grammar: "ripasso generale C1",

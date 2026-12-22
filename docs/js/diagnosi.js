@@ -1451,8 +1451,33 @@
     "perché", "dopo", "prima", "stamattina", "stasera", "stanotte", "finalmente", "purtroppo", "davvero", "molto", "troppo",
     "tanto", "tutto", "ci", "mi", "ti", "si", "vi", "ne", "ecco"];
   var GENDER_FIXERS = ["lui", "lei", "la", "lo", "li", "le", "l'", "gli", "esso", "essa", "essi", "esse"];
+  /* «Mi sono raffreddata», «Sono andata al mare con degli amici»: io, tu,
+     noi and voi with essere say nothing about gender, whatever else the
+     sentence has.  Not if someone is called by name (Marta, sei arrivata?)
+     nor when the participle follows an object (me la sono messa). */
+  var ESSERE12 = /^(sono|sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarai|saremo|sarete|sarei|saresti|saremmo|sareste|fossi|fossimo|foste)$/;
+  var NOT_PART = /^(affatt|tant|molt|tutt|quant|tropp|poc|soltant|pront|cert)[oaie]$/;
+  function speakerGender(g, e, target) {
+    if (g.length !== e.length || names(String(target).replace(/^\s*\S+/, "")).length || /^\s*[A-ZÀ-Ý][a-zà-ù]+,/.test(String(target)) && !DATA.lex[e[0]] && CLOSED.indexOf(e[0]) < 0) return false;
+    var diff = 0, sex = null;
+    for (var i = 0; i < e.length; i++) {
+      if (g[i] === e[i]) continue;
+      var a = g[i], b = e[i];
+      if (a.length < 4 || a.slice(0, -1) !== b.slice(0, -1) || ["oa", "ao", "ie", "ei"].indexOf(a.slice(-1) + b.slice(-1)) < 0) return false;
+      if (!/(at|ut|it|st|rt|es|ss|nt|ls|rs|as|os|tt|us)[oaie]$/.test(b) || NOT_PART.test(b)) return false;
+      var k = -1;
+      for (var j = i - 1; j >= 0 && j >= i - 4; j--) if (ESSERE12.test(e[j])) { k = j; break; }
+      if (k < 0 || /^(lo|la|li|le|ne)$/.test(e[k - 1] || "")) return false;
+      if (e[k] === "sono" && !/[oa]$/.test(b)) return false;
+      var s = /[oi]$/.test(a) ? "m" : "f";
+      if (sex && sex !== s) return false;
+      sex = s; diff++;
+    }
+    return diff > 0;
+  }
   function genderFree(g, e, target) {
     if (g.length !== e.length) return false;
+    if (speakerGender(g, e, target)) return true;
     var named = names(String(target).replace(/^\s*\S+/, ""));
     var first = e[0];
     if (/^\s*[A-ZÀ-Ý]/.test(String(target)) && !DATA.lex[first] && !verbForms(first).length &&

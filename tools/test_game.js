@@ -114,6 +114,47 @@ course.weeks.forEach(function (w) {
   ok(b.length >= 20, "boss " + n + " troppo corto: " + b.length);
 });
 
+/* Auditoría 3: el jefe reparte por la semana que ENSEÑA cada ejercicio
+   (home), no por la primera en que se entendería (wk). */
+[13, 26, 39].forEach(function (n) {
+  var map = Drills.itemsById(course), hits = {};
+  for (var r = 0; r < 40; r++) Drills.buildBoss(course, course.weeks[n - 1], Engine.blankSave(), { map: map })
+    .forEach(function (it) { if (!it.novel && it.home) hits[it.home] = (hits[it.home] || 0) + 1; });
+  for (var k = n - 12; k < n; k++) ok(hits[k] >= 4, "jefe " + n + ": la semana " + k + " casi no aparece (" + (hits[k] || 0) + " en 40 jefes)");
+  Object.keys(hits).forEach(function (k) { ok(+k <= n, "jefe " + n + ": pregunta de la semana " + k); });
+});
+/* Una opción «incorrecta» no puede ser también correcta: con essere y sin
+   sujeto a la vista, el género del participio es libre. */
+(function () {
+  var Lezione = require(path.join(ROOT, "docs/js/lezione.js"));
+  var both = [["Siamo arrivati tardi.", "Siamo arrivate tardi."], ["Non ci sono mai stato.", "Non ci sono mai stata."],
+              ["Sono dovuto partire presto.", "Sono dovuta partire presto."], ["Stasera sto a casa.", "Stasera sto in casa."],
+              ["È partito ieri.", "È partita ieri."], ["Ieri ha piovuto.", "Ieri è piovuto."]];
+  both.forEach(function (p) {
+    for (var i = 0; i < 25; i++) ok(Lezione.traps(p[0], Math.random, 52, null).indexOf(p[1]) < 0, "trampa que también está bien: " + p[1]);
+  });
+  var some = false;
+  for (var i = 0; i < 25; i++) some = some || Lezione.traps("Maria è arrivata tardi.", Math.random, 52, null).indexOf("Maria è arrivato tardi.") >= 0;
+  ok(some, "con sujeto, el género del participio sigue siendo una trampa");
+  var map = Drills.itemsById(course);
+  [["c1-part-01", /^(ta|te|ti|to)$/], ["s:r15-06:j", /^(a|da|in)$/], ["d12-006", /./]].forEach(function (x) {
+    var r = Drills.recognitionOf(map[x[0]], [], 11);
+    ok(r && r.options.every(function (o) { return x[1].test(o); }), "opciones de " + x[0] + ": " + (r && r.options.join(" / ")));
+  });
+  ["l2-d-04", "s:r16-01c:a"].forEach(function (id) {
+    for (var i = 0; i < 15; i++) {
+      var r = Drills.recognitionOf(map[id], [], 11);
+      ok(!r || !r.options.some(function (o) { return o !== map[id].answer && /^(affatto|mica|però|tuttavia)$/.test(o); }), "sinónimo ofrecido como error en " + id);
+    }
+  });
+})();
+/* Una lección o una ronda retomadas saben qué sesión y qué semana eran. */
+(function () {
+  var src = fs.readFileSync(path.join(ROOT, "docs/js/app.js"), "utf8");
+  ok(/sess: les\.sess/.test(src) && /sess: pendingSession\(p\)/.test(src), "la lección a medias guarda y recupera su sesión");
+  ok(/week: round\.week, planDone: round\.planDone/.test(src), "la ronda a medias guarda su semana");
+})();
+
 /* ---------------------------------------------- il coniugatore nei drill */
 
 var seen = {};

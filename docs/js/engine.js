@@ -142,7 +142,7 @@
     o = o || {};
     if (q === 0) return 1;
     if (q === 1) return o.kind === "slip" ? 3 : 2;
-    if (o.retry || o.hint || o.conf === "adivino") return 2;
+    if (o.retry || o.hint || o.slow || o.conf === "adivino") return 2;
     if (o.light || (o.conf === "seguro" && o.fast)) return 4;
     return 3;
   }
@@ -193,6 +193,17 @@
     var elapsed = card && card.last ? Math.max(0, (now - card.last) / DAY) : 0;
     var sameDay = !!(card && card.last && daysBetween(dayKey(new Date(card.last)), dayKey(new Date(now))) === 0);
     var sBefore = card ? card.s : 0;
+    /* The second, easier pass after a miss teaches, but it is not proof of
+       recall (two options, the rule in sight, a minute later): the card keeps
+       the date the error gave it (tomorrow). */
+    if (opts.retry && r > 1 && sameDay && card.lapses && !card.reps) {
+      card.last = now;
+      card.reps = 1;
+      if (card.s >= 3) card.state = "rev";
+      card.seen = (card.seen || 0) + 1;
+      if (st && opts.id) logReview(st, opts.id, now, r, elapsed, sBefore, kind);
+      return card;
+    }
     if (!card) {
       card = { s: initS(r), d: initD(r), reps: 0, lapses: 0, seen: 0, ok: 0, state: "learn" };
     } else if (sameDay) {
@@ -240,6 +251,36 @@
   // In maintenance: known.  It still comes back, months apart, capped a day.
   function retired(card) {
     return !!card && (card.state === "maint" || (card.s == null && ((card.interval || 0) >= 45 || ((card.ok || 0) >= 3 && (card.ease || 0) >= 2.5))));
+  }
+
+  /* ------------------------------------------------ velocità di risposta */
+
+  /* Automatised knowledge shows in the time it takes (DeKeyser & Suzuki
+     2025).  Only what is written and right the first time counts, per
+     letter, so a long sentence is not «slow»; over a minute the learner was
+     away.  Right but at twice the usual pace: known, not yet automatic
+     (rated «Hard», it comes back sooner). */
+  function notePace(state, ms, letters) {
+    if (!(ms > 300) || ms > 60000) return null;
+    var pace = Math.round(ms / (12 + Math.max(1, letters || 1)));
+    var p = isObj(state.pace) ? state.pace : (state.pace = {});
+    if (!Array.isArray(p.first)) p.first = [];
+    if (!Array.isArray(p.last)) p.last = [];
+    var slow = p.last.length >= 15 && pace > 2 * median(p.last);
+    if (p.first.length < 40) p.first.push(pace);
+    p.last = p.last.concat([pace]).slice(-40);
+    p.n = (p.n || 0) + 1;
+    return { pace: pace, slow: slow };
+  }
+  function median(l) {
+    var s = l.slice().sort(function (a, b) { return a - b; }), n = s.length;
+    return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : 0;
+  }
+  // How much faster than in the first forty answers, in %; null if too few.
+  function paceGain(state) {
+    var p = state.pace || {};
+    if (!(p.n >= 80)) return null;
+    return Math.round((1 - median(p.last) / median(p.first)) * 100);
   }
 
   /* ------------------------------------------------ registro dei ripassi */
@@ -396,7 +437,9 @@
     var wordGoal = boss === 13 ? 800 : boss === 26 ? 1800 : boss === 39 ? 2800 : 3800;
     var nWords = Object.keys(state.cards || {}).filter(function (id) { return id.indexOf("v:") === 0 || id.indexOf("b:voc:") === 0; }).length;
     var weeksLeft = Math.max(1, boss - wk + 1);
-    var perWeek = Math.max(10, Math.ceil(Math.max(0, wordGoal - nWords) / weeksLeft));
+    // A near goal has to be within reach: sixty words a week at most, even
+    // when the learner is far behind the stage's total.
+    var perWeek = Math.min(60, Math.max(10, Math.ceil(Math.max(0, wordGoal - nWords) / weeksLeft)));
     return { boss: boss, level: boss === 13 ? "A2" : boss === 26 ? "B1" : boss === 39 ? "B2" : "C1", wordGoal: wordGoal, nWords: nWords,
              weeksLeft: weeksLeft, wordsPerWeek: perWeek, wordsThisWeek: newWordsThisWeek(state, now) };
   }
@@ -528,6 +571,8 @@
       reflect: {},        // chiusura settimanale: "aaaa-w" -> { hard, change, when }
       records: {},        // record personali per metrica
       pauses: [],         // pause di 3+ giorni: { from, to, why }
+      pace: {},           // tempo per lettera delle risposte scritte: { first, last, n }
+      backupAt: 0,        // ultima copia salvata
       keywords: {}        // parola -> immagine mnemonica scritta dall'alunno
     };
   }
@@ -778,18 +823,24 @@
   }
 
   /* I gradi: un titolo per ogni tappa, da turista a madrelingua. */
+  /* The level measures how much you played (xp); the rank, how far you got:
+     it goes by the week reached in the course, not by xp (with xp, a B1
+     learner was already «Madrelingua» in week 27).  Madrelingua is the final
+     exam passed. */
   var RANKS = [
-    // Calibrati su una carriera intera: chi gioca tutto il corso arriva al
-    // livello 40 (tools/sim_carriera.js).  Madrelingua è la fine del corso.
     [1, "Turista"], [3, "Viaggiatore"], [6, "Studente Erasmus"],
-    [10, "Pendolare"], [14, "Cittadino"], [18, "Chiacchierone"],
-    [23, "Oratore"], [28, "Poeta"], [34, "Dantesco"], [40, "Madrelingua"]
+    [10, "Pendolare"], [14, "Cittadino"], [20, "Chiacchierone"],
+    [27, "Oratore"], [33, "Poeta"], [40, "Dantesco"], [53, "Madrelingua"]
   ];
-  function rankFor(level) {
+  function rankWeek(state) {
+    return ((state.weekStats || {})[52] || {}).bossPassed ? 53 : Math.min(52, state.unlocked || 1);
+  }
+  function rankFor(week) {
     var r = RANKS[0][1];
-    RANKS.forEach(function (x) { if (level >= x[0]) r = x[1]; });
+    RANKS.forEach(function (x) { if (week >= x[0]) r = x[1]; });
     return r;
   }
+  function rankOf(state) { return rankFor(rankWeek(state)); }
 
   /* ----------------------------------------------------------------- badge */
 
@@ -935,6 +986,10 @@
     lastDays: lastDays,
     openChest: openChest,
     rankFor: rankFor,
+    rankOf: rankOf,
+    rankWeek: rankWeek,
+    notePace: notePace,
+    paceGain: paceGain,
     RANKS: RANKS,
     checkBadges: checkBadges,
     STORAGE_KEY: KEY

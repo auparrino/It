@@ -148,18 +148,20 @@ LESSONS = {
   "warn": "El plural nunca lleva *-s*: *le case*, no «le casas». Y los "
           "femeninos en *-a* van a *-e*, no a *-i*.",
   "tip": "Femeninas: *-zione, -sione, -tà, -tù*, casi siempre *-trice* (*la "
-         "stazione, la città, l'attrice*). Masculinas: *-ore, -ale, -ame* "
-         "(*il dottore, il giornale*)."},
+         "stazione, la città, l'attrice*). Masculinas: *-ore, -ame* (*il "
+         "dottore, il rame*). En *-ale* hay de los dos: *il giornale, la "
+         "capitale*."},
 
  {"h": "Plurales con h: -chi, -ghi",
   "r": "Para no ablandar *c* y *g*, muchos plurales agregan **h**: *amica → "
        "amiche*. Es ortografía: el sonido no cambia.",
   "table": {"head": ["Terminación", "Plural", "Ejemplos"],
-            "rows": [["-ca, -ga", "-che, -ghe (siempre)", "amica → amiche; riga → righe"],
+            "rows": [["-ca, -ga (femeninos)", "-che, -ghe (siempre)", "amica → amiche; riga → righe"],
                      ["-co, -go (llanas)", "-chi, -ghi", "banco → banchi; lago → laghi"],
-                     ["-co, -go (esdrújulas)", "-ci, -gi (salvo dialoghi, carichi)", "medico → medici; biologo → biologi"],
+                     ["-co (esdrújulas)", "-ci (salvo carichi, incarichi)", "medico → medici"],
+                     ["-go (esdrújulas)", "personas: -gi; cosas: -ghi", "biologo → biologi; catalogo → cataloghi"],
                      ["-cia, -gia (vocal antes)", "-cie, -gie", "camicia → camicie; valigia → valigie"],
-                     ["-cia, -gia (consonante antes)", "-ce, -ge", "arancia → arance; spiaggia → spiagge"],
+                     ["-cia, -gia (consonante antes, i átona)", "-ce, -ge", "arancia → arance; spiaggia → spiagge"],
                      ["-io (i átona)", "-i", "figlio → figli"],
                      ["-io (i tónica)", "-ii", "zio → zii"]]},
   "ex": [["ami*ca* → ami*che*", "amiga → amigas"],
@@ -167,7 +169,8 @@ LESSONS = {
          ["ban*co* → ban*chi*", "banco → bancos"],
          ["medi*co* → medi*ci*", "médico → médicos (esdrújula: sin h)"]],
   "warn": "Excepciones llanas sin *h*: *amico → amici*, *greco → greci*, "
-          "*nemico → nemici*."},
+          "*nemico → nemici*. Y la *i* tónica no se pierde: *allergia → "
+          "allergie*, *energia → energie*."},
 
  {"h": "Los que no cambian",
   "r": "**Invariables**: terminados en consonante, en vocal con tilde, "
@@ -206,7 +209,7 @@ LESSONS = {
          ["*il* fiore", "la flor"],
          ["*il* sale", "la sal"],
          ["*la* fine", "el fin"]],
-  "warn": "*il sangue* (la sangre), *il costume* (la costumbre), *il "
+  "warn": "*il sangue* (la sangre), *il costume* (la costumbre; también, el traje de baño), *il "
           "carcere* (la cárcel), *l'analisi* (f., el análisis). Son las que "
           "más puntos hacen perder.",
   "more": ["Más de la lista: *il miele* (la miel), *l'arte* (f., el arte), "
@@ -260,7 +263,7 @@ LESSONS = {
             "rows": [["-o", "masc.", "il libro, il vino"],
                      ["-a", "fem.", "la casa, la pizza"],
                      ["-e", "los dos", "il pane, la chiave"],
-                     ["-tà, -ione", "fem.", "la città, la stazione"],
+                     ["-tà, -zione, -sione", "fem.", "la città, la stazione"],
                      ["consonante", "masc.", "il bar, il film"]]},
   "ex": [["il vin*o*", "el vino"],
          ["la pizz*a*", "la pizza"],
@@ -409,15 +412,18 @@ LESSONS = {
          ["*Roma* è bella.", "Roma es linda."],
          ["*Il* Canada è grande.", "Canadá es grande."],
          ["*Le* Filippine sono in Asia.", "Filipinas está en Asia."]],
-  "warn": "Las islas chicas y los países-ciudad van como las ciudades, sin "
-          "artículo: *Malta*, *Cuba*, *Capri*. Las islas grandes lo llevan: "
-          "*la Sicilia*, *la Sardegna*.",
+  "warn": "Muchas islas y los países-ciudad van sin artículo, como las "
+          "ciudades: *Malta*, *Cuba*, *Cipro*, *Capri*. Pero *la Sicilia*, "
+          "*la Sardegna* y *l'Elba* lo llevan.",
   "qq": [{"prompt": "Completá", "stem": "___ Francia è grande.", "answer": "La", "options": ["La", "(nada)", "Il"]},
          {"prompt": "Completá", "stem": "___ Milano è in Lombardia.", "answer": "(nada)", "options": ["(nada)", "Il", "La"]}]},
 
  {"h": "Lo general, los idiomas, los días",
   "r": "Llevan artículo lo general (*la musica*), los idiomas "
        "(*l'italiano*), los días que se repiten (*il lunedì*) y los años.",
+  "more": ["Después de *parlare* y *studiare*, el artículo del idioma puede "
+          "faltar: *parlo italiano*, *studio italiano* o *studio l'italiano*. "
+          "Las dos formas están bien."],
   "ex": [["Mi piace *la* musica classica.", "Me gusta la música clásica."],
          ["Studio *l'*italiano.", "Estudio italiano."],
          ["*Il* sabato lavoro.", "Los sábados trabajo."],
@@ -467,13 +473,13 @@ LESSONS = {
   "warn": "Con *in*, países y regiones femeninos van sin artículo (*in "
           "Toscana*), salvo si llevan algo más (*nell'Italia del sud*). Los "
           "plurales lo conservan: *negli Stati Uniti*.",
-  "more": ["Los masculinos dudan: se dice *in Piemonte* y también *nel "
-           "Lazio*. Con *di*, en cambio, el artículo vuelve siempre: *il "
-           "capoluogo del Piemonte*, *la capitale della Francia*. Los "
-           "apellidos de familias nobles van sin artículo: *Carlo Alberto di "
-           "Savoia*."],
+  "more": ["Los masculinos dudan: se dice *in Piemonte* y también *nel Lazio*. "
+          "Con *di* el artículo suele volver (*il capoluogo del Piemonte*, "
+          "*la capitale della Francia*), aunque hay combinaciones fijas sin "
+          "él: *la città più bella d'Italia*, *il re di Spagna*. Los "
+          "apellidos nobles van sin artículo: *Carlo Alberto di Savoia*."],
   "qq": [{"prompt": "Completá", "stem": "Lavoro ___ Francia.", "answer": "in", "options": ["in", "nella", "alla"]},
-         {"prompt": "Completá", "stem": "La capitale ___ Italia è Roma.", "answer": "dell'", "options": ["dell'", "di", "della"]},
+         {"prompt": "Completá", "stem": "La capitale ___ Italia è Roma.", "answer": "dell'", "options": ["dell'", "nell'", "della"]},
          {"prompt": "Completá", "stem": "La capitale ___ Cuba è L'Avana.", "answer": "di", "options": ["di", "della", "del"]}]},
 
  # ---------------------------------------------------------------- parte 6
@@ -624,7 +630,7 @@ LESSONS = {
             "rows": [["cercare, pagare", "se agrega h: sonido duro", "cerchi, paghi", "cerchiamo, paghiamo"],
                      ["cominciare, mangiare", "cae la i de la raíz", "cominci, mangi", "cominciamo, mangiamo"],
                      ["studiare (i átona)", "se funden las dos i", "studi", "studiamo"],
-                     ["sciare (i tónica)", "se conservan las dos", "scii", "sciamo"]]},
+                     ["sciare (i tónica)", "en tu se conservan las dos", "scii", "sciamo"]]},
   "ex": [["Cosa cer*chi*?", "¿Qué buscás?"],
          ["Pa*ghi* tu?", "¿Pagás vos?"],
          ["Man*gi* la pizza?", "¿Comés pizza?"],
@@ -703,14 +709,14 @@ LESSONS = {
          "*esco → escono*, *dico → dicono*."},
 
  {"h": "El italiano no diptonga",
-  "r": "Donde el castellano rompe la vocal (*puedo, duermo, pienso*), el "
-       "italiano **la deja entera**: *posso, dormo, penso*.",
+  "r": "En los verbos, donde el castellano rompe la vocal (*puedo, duermo, "
+       "pienso*), el italiano **la deja entera**: *posso, dormo, penso*.",
   "ex": [["Non *posso* venire.", "No puedo venir."],
          ["*Dormo* poco.", "Duermo poco."],
          ["*Penso* di sì.", "Pienso que sí."],
          ["Quanto *costa*?", "¿Cuánto cuesta?"]],
-  "warn": "Excepciones pocas: *vieni, vuole, può*. En *gioco* la *i* es solo "
-          "gráfica. Si tu instinto quiere diptongar, frenalo."},
+  "warn": "Excepciones: *vieni, tieni, vuole, può, siede, muore*. En "
+          "sustantivos y adjetivos sí hay diptongo: *nuovo, buono, piede*."},
 
  {"h": "essere o stare",
   "r": "*stare* = «estar» **de salud** y «quedarse». Estados, cualidades y "
@@ -777,8 +783,8 @@ LESSONS = {
          ["il *decimo* piano", "el décimo piso"],
          ["il *ventesimo* anniversario", "el vigésimo aniversario"]],
   "tip": "Del 1 al 10: *primo, secondo, terzo, quarto, quinto, sesto, "
-         "settimo, ottavo, nono, decimo*. Los terminados en *tre* conservan "
-         "la *e*: *ventitreesimo*."},
+         "settimo, ottavo, nono, decimo*. Los terminados en *tre* y *sei* "
+         "conservan la vocal: *ventitreesimo*, *ventiseiesimo*."},
 
  {"h": "Fechas",
   "r": "*il* + número + mes, **sin «de»**. Cardinal para todos los días "
@@ -866,8 +872,11 @@ LESSONS = {
           "correctores."},
 
  {"h": "El sujeto va al final",
-  "r": "Si la pregunta tiene sujeto explícito, va **después del verbo**, al "
-       "final.",
+  "r": "Con *dove, che cosa, quando, quanto, come*, el sujeto explícito va "
+       "**después del verbo**, al final.",
+  "warn": "Con *perché* y *come mai* también puede ir delante: *Perché Marco "
+          "non viene?* Y sin palabra interrogativa no se invierte: *Marco è a "
+          "casa?*",
   "ex": [["Dove abita *Marco*?", "¿Dónde vive Marco?"],
          ["Che cosa dice *il professore*?", "¿Qué dice el profesor?"],
          ["Quanto costano *queste scarpe*?", "¿Cuánto cuestan estos zapatos?"]]},
@@ -911,7 +920,8 @@ LESSONS = {
          ["Sono *in* ufficio fino alle sei.", "Estoy en la oficina hasta las seis."],
          ["Stasera vado *al* cinema.", "Esta noche voy al cine."]],
   "warn": "«Vivo en Roma» es *vivo a Roma*: con ciudades, *a* aunque el "
-          "castellano diga «en».",
+          "castellano diga «en». Los países-isla sin artículo también: *a "
+          "Cuba*, *a Malta*.",
   "tip": "Con *in*: *banca, centro, ufficio, montagna, chiesa, piazza, "
          "farmacia*. Con *a*: *al cinema, al mare, al ristorante, a teatro, "
          "a scuola, a casa, a letto*."},
@@ -1137,7 +1147,8 @@ LESSONS = {
 
 12: {
 "intro": "Reflexivos e imperativo: la rutina diaria y las órdenes. Comparten "
-         "un rasgo clave: el pronombre se pega al final del verbo.",
+         "un rasgo: el pronombre se pega al final del infinitivo (*alzarsi*) "
+         "y del imperativo informal (*alzati!*).",
 "parts": [
  {"h": "Reflexivos y recíprocos", "blocks": [0, 1],
   "match": r"reflexiv|recíproc"},
@@ -1188,6 +1199,7 @@ LESSONS = {
          ["*Prendi* il treno!", "¡Tomá el tren!"],
          ["*Chiamami*!", "¡Llamame!"],
          ["*Alzati*!", "¡Levantate!"]],
+  "tip": "*essere* y *avere* son irregulares: *sii* / *siate*, *abbi* / *abbiate* (*Abbi pazienza!* = ¡Tené paciencia!).",
   "warn": "El voseo engaña: «hablá» lleva el acento al final, *parla* no: "
           "*PAR-la*, *MAN-gia*. Y el pronombre va pegado: *chiamami*."},
 

@@ -130,11 +130,9 @@
     var hit = Engine.addXp(state, n);
     var lvAfter = Engine.levelFor(state.xp).level;
     if (lvAfter > lvBefore) {
-      var rkB = Engine.rankFor(lvBefore), rkA = Engine.rankFor(lvAfter);
       setTimeout(function () {
         fx.goal();
-        toast(rkA !== rkB ? "🎖️ ¡Nuevo rango: " + rkA + "! (nivel " + lvAfter + ")"
-                          : "⬆️ ¡Nivel " + lvAfter + "!", 2600);
+        toast("⬆️ ¡Nivel " + lvAfter + "!", 2600);
       }, hit ? 3400 : 300);
     }
     Engine.touchStreak(state);
@@ -288,7 +286,7 @@
     $("#hdr").innerHTML =
       '<div class="bar">' +
         // El logo es una placa de calle romana: «La Via» es el camino.
-        '<button class="brand targa" id="home" title="' + esc(Engine.rankFor(lv.level)) +
+        '<button class="brand targa" id="home" title="' + esc(Engine.rankOf(state)) +
           '"><span class="t-sup">livello ' + lv.level + '</span><span class="t-via">Via C1</span></button>' +
         '<div class="stats">' +
           '<div class="stat' + (state.streak > 0 ? " hot" : "") + '"><b>' + state.streak + "<i>🔥</i></b><span>racha</span></div>" +
@@ -385,7 +383,8 @@
         '<button class="tab" id="discard">Descartar</button></span></div>';
     }
 
-    html += oggiHabitCards();
+    // After a pause of days, the restart goes first; otherwise the next step.
+    html += ritornoCard();
 
     // Il percorso davanti a tutto: la settimana in corso e la prossima missione.
     html += '<div class="card weekcard first hero">' +
@@ -400,6 +399,8 @@
           '<span class="row" style="margin-top:10px"><button class="btn" data-week="' + w.week + '">Ver la semana</button>' +
           '<button class="tab" id="topercorso">Il percorso</button></span>') +
       "</div>";
+
+    html += backupCard() + oggiHabitCards();
 
     // Obiettivo del giorno + forziere
     html += '<div class="card goal">' +
@@ -501,9 +502,8 @@
      (implementation intention, Gollwitzer & Sheeran 2006, d = 0,65), the
      ideal self (Dörnyei), the weekly sub-goal (Bandura & Schunk 1981) and
      the weekly reflective close. */
-  function oggiHabitCards() {
+  function ritornoCard() {
     var html = "", away = Engine.daysAway(state), fresh = Engine.freshStart();
-    var sg = Engine.subGoals(state), ses = Engine.sessionsToday(state);
     var ideal = state.ideal && state.ideal.text ? state.ideal.text : "";
     if (away >= 3 && state.totals.attempts > 0) {
       html += '<div class="card weekcard first ritorno"><span class="muted">👋 Volviste después de ' + away + " días</span>" +
@@ -515,6 +515,21 @@
           '<button class="tab" data-why="dificil">se puso difícil</button> <button class="tab" data-why="aburrido">me aburrí</button> ' +
           '<button class="tab" data-why="olvide">me olvidé</button></span>' : "") + "</div>";
     }
+    return html;
+  }
+  /* Everything lives in this phone: with weeks of work in it, a copy every
+     month.  «Ahora no» hides it for a week. */
+  function backupCard() {
+    var DAY = 86400000, now = Date.now();
+    if (state.totals.attempts < 200 || now - (state.backupAt || 0) < 30 * DAY || now < (state.backupLater || 0)) return "";
+    return '<div class="card weekcard"><span class="muted">💾 Tu copia</span><b>' +
+      (state.backupAt ? "Hace más de un mes que no guardás una copia." : "Todavía no guardaste ninguna copia.") + "</b>" +
+      '<span class="muted">Tu progreso vive solo en este teléfono: si se pierde o se borran los datos, no se recupera.</span>' +
+      '<span class="row" style="margin-top:10px"><button class="btn" id="bknow">Guardar copia</button><button class="tab" id="bklater">Ahora no</button></span></div>';
+  }
+  function oggiHabitCards() {
+    var html = "";
+    var sg = Engine.subGoals(state);
     if (!state.ideal && state.totals.attempts >= 10) {
       html += '<div class="card weekcard"><span class="muted">🎯 ¿Para qué querés italiano?</span>' +
         '<span class="chips">' + WHY.map(function (w) { return '<button class="tab" data-why2="' + w[0] + '">' + w[1] + "</button>"; }).join("") + "</span>" +
@@ -525,7 +540,7 @@
       html += '<div class="card goalweek"><b>🪜 Esta semana</b> <span class="muted">· hacia el ' + esc(sg.level) + " en la semana " + sg.boss + "</span>" +
         '<div class="goalbar" style="margin:8px 0 4px"><i style="width:' + Math.min(100, Math.round(sg.wordsThisWeek / Math.max(1, sg.wordsPerWeek) * 100)) + '%"></i></div>' +
         '<p class="muted" style="margin:0">' + sg.wordsThisWeek + " / " + sg.wordsPerWeek + " palabras nuevas" +
-          (left ? " · faltan " + left : " ✓") + " · " + sg.nWords.toLocaleString("es-AR") + " / " + sg.wordGoal.toLocaleString("es-AR") + " para el jefe" +
+          (left ? " · faltan " + left : " ✓") + " · " + sg.nWords.toLocaleString("es-AR") + " / " + sg.wordGoal.toLocaleString("es-AR") + " de la etapa" +
           (sg.weeksLeft > 1 ? " en " + sg.weeksLeft + " semanas" : "") + ". La cuota se recalcula sola si te atrasás.</p></div>";
     }
     // weekly close: on the first visit of a new week, about the week before
@@ -571,7 +586,7 @@
     g.strokeStyle = "#1f2630"; g.lineWidth = 6; g.strokeRect(40, 40, W - 80, H - 80);
     g.fillStyle = "#1f2630"; g.textAlign = "center";
     g.font = "bold 22px Georgia, serif"; g.fillText("LA VIA C1 · SETTIMANA " + romano(Math.min(state.unlocked, 52)), W / 2, 90);
-    g.font = "bold 64px Georgia, serif"; g.fillText(Engine.rankFor(Engine.levelFor(state.xp).level).toUpperCase(), W / 2, 170);
+    g.font = "bold 64px Georgia, serif"; g.fillText(Engine.rankOf(state).toUpperCase(), W / 2, 170);
     var sg = Engine.subGoals(state), cov = window.Freq && Freq.loaded() ? Freq.coverage(knownWords()).fundamental[0] : null;
     g.font = "26px system-ui, sans-serif";
     g.fillText("🔥 " + state.streak + " días · " + Engine.weekStreak(state) + " semanas · nivel " + Engine.levelFor(state.xp).level, W / 2, 230);
@@ -589,6 +604,8 @@
   }
 
   function wireHabit() {
+    on("#bknow", function () { exportSave(); render(); });
+    on("#bklater", function () { state.backupLater = Date.now() + 7 * 86400000; persist(); render(); });
     on("#ritorno", function () { state.pauseAsk = Engine.dayKey(); persist(); startRound("ritorno"); });
     document.querySelectorAll("[data-why]").forEach(function (b) {
       b.onclick = function () {
@@ -631,7 +648,7 @@
 
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION in sw.js: test_game checks it). */
-  var APP_VERSION = "v1.55";
+  var APP_VERSION = "v1.56";
   function versionLine() {
     return '<p class="muted small version">La Via C1 · versión ' + APP_VERSION + "</p>";
   }
@@ -749,7 +766,7 @@
           '<span class="muted">' + (ep.area ? esc(ep.area) + " · " : ep.series === "settimana" ? "semana " + ep.week + " · " : "episodio " + ep.n + " · ") +
             esc(ep.level) + " · " + (wait ? "se abre en la semana " + ep.week : esc(ep.grammar)) +
             "</span></span>" +
-          (d ? '<span class="score">' + d.pct + "%</span>" : "") +
+          (d ? '<span class="score">' + d.pct + "%" + (d.wpm ? "<small>" + d.wpm[d.wpm.length - 1] + " ppm</small>" : "") + "</span>" : "") +
           "</button>";
       });
       html += "</div>";
@@ -768,10 +785,35 @@
         "material conocido a velocidad normal es lo que hace crecer la fluidez del oído (Chang & Millett 2014). Esta semana: " + listeningWeek() + " min.</p>" +
         '<button class="btn" id="playlib">▶ Escuchar todas</button></div>';
     }
+    html += speedCard(done) + fuoriCard();
     html += '<p class="muted science">🔬 Input comprensible (Krashen) con glosario para cubrir ' +
       "el ~98% del vocabulario (Hu y Nation); después, la caza de formas te hace notar la " +
       "gramática dentro de un texto que ya entendiste (Schmidt).</p>";
     return html;
+  }
+
+  // The reading speed of the last texts, oldest first.
+  function speedCard(done) {
+    var l = [];
+    Object.keys(done).forEach(function (id) { ((done[id] || {}).wpm || []).forEach(function (v, k, a) { if (k === a.length - 1) l.push({ at: done[id].at || 0, v: v }); }); });
+    if (l.length < 2) return "";
+    l.sort(function (a, b) { return a.at - b.at; });
+    var avg = function (a) { return Math.round(a.reduce(function (s, x) { return s + x.v; }, 0) / a.length); };
+    var n = Math.min(3, Math.floor(l.length / 2)), a0 = avg(l.slice(0, n)), a1 = avg(l.slice(-n));
+    return '<div class="card"><b>⏱️ Tu velocidad de lectura</b><p class="muted">Ahora: <b>' + a1 + "</b> palabras por minuto · al principio: <b>" + a0 +
+      "</b>. Se mide leyendo en silencio, sin audio, y con 70 % o más en las preguntas. Volver a leer un texto que ya entendiste es lo que más la sube.</p></div>";
+  }
+  /* Input outside the app: series, radio, papers.  Self-reported minutes go
+     to the same count as the app's listening. */
+  function fuoriCard() {
+    var wk = state.unlocked || 1;
+    var tip = wk <= 13 ? "una serie que ya viste, doblada al italiano y con subtítulos en italiano; canciones con la letra a la vista"
+      : wk <= 26 ? "podcasts para estudiantes y videos cortos con subtítulos en italiano"
+      : wk <= 39 ? "series italianas con subtítulos en italiano; un podcast sobre un tema que ya conocés"
+      : "RaiPlay, radio en vivo, un diario por día, una novela corta";
+    return '<div class="card"><b>📺 Fuori dalla app</b><p class="muted">Lo que mirás, escuchás o leés en italiano por tu cuenta también cuenta como input. Para tu nivel: ' + tip +
+      ". Los subtítulos, en italiano, no en castellano. Esta semana: " + listeningWeek() + ' min.</p><div class="row">' +
+      [10, 20, 40].map(function (m) { return '<button class="btn ghost" data-fuori="' + m + '">+' + m + " min</button>"; }).join("") + "</div></div>";
   }
 
   var glossIndex = [];
@@ -1277,7 +1319,7 @@
     var hudH = '<div class="hud"><span class="progressline"><i style="width:' +
       Math.round(Math.max(0, les.i - 1) / n * 100) + '%" data-to="' + Math.round(les.i / n * 100) + '"></i></span>' +
       '<span class="muted">' + (les.i + 1) + " di " + n + "</span>" + dai(les.i, n) +
-      '<button class="btn ghost" id="lesquit">✕</button></div>';
+      '<button class="btn ghost" id="lesquit" aria-label="Salir de la lección">✕</button></div>';
     if (!st) {
       var pct = les.asked ? Math.round(les.right / les.asked * 100) : 100;
       var psd = partsOf(w), ssd = sessionsOf(w), nextS = nextSession(w);
@@ -1782,6 +1824,14 @@
   }
 
   function currentItem() { return round.items[round.i]; }
+  /* The week an exercise counts for: the one being played if it is hers;
+     a review item mixed into the round counts for its own week. */
+  function statWeek(it) {
+    var w = course.weeks[view.week - 1];
+    if (!w || !it.home || it.home === view.week || (!w.boss &&
+        (w.items || []).indexOf(it.id) >= 0 || (w.extra || []).indexOf(it.id) >= 0)) return view.week;
+    return it.home;
+  }
 
   function hud() {
     var hearts = "";
@@ -1798,7 +1848,7 @@
         '<span class="muted">' + (round.i + 1) + " di " + round.items.length + "</span>" +
         dai(round.i, round.items.length) +
         (round.combo > 1 ? '<span class="combo pop">🔥×' + round.combo + "</span>" : "") +
-        '<button class="btn ghost" id="quit">✕</button>' +
+        '<button class="btn ghost" id="quit" aria-label="Salir de la ronda">✕</button>' +
       "</div>";
   }
 
@@ -1883,7 +1933,7 @@
         '<div class="text hunt fixerr">' + it.stem.split(/\s+/).map(function (t, k) {
           return '<span class="w" data-ft="' + k + '">' + esc(t) + "</span>";
         }).join(" ") + "</div>" +
-        '<div id="fixbox"></div><div id="fb"></div></div>';
+        '<div id="fixbox"></div><div id="fb" aria-live="polite"></div></div>';
     }
 
     if (it.type === "hunt") {
@@ -1894,7 +1944,7 @@
         renderText(ep, "hunt") +
         '<div class="row"><button class="btn" id="hcheck">Controlla</button>' +
         '<span class="muted" id="hcount" style="align-self:center">0 marcadas</span></div>' +
-        '<div id="fb"></div></div>';
+        '<div id="fb" aria-live="polite"></div></div>';
     }
 
     var lead = "";
@@ -1986,7 +2036,7 @@
         lead +
         (stem ? '<div class="stem">' + stem + "</div>" : "") +
         body +
-        '<div id="fb"></div>' +
+        '<div id="fb" aria-live="polite"></div>' +
       "</div>";
   }
 
@@ -2123,7 +2173,7 @@
         settle("quasi", given, '<div class="note selfrepair">🎯 ¡Lo corregiste vos! Autocorregirse es lo que más fija.</div>',
                { label: "¡Eso es!", fixed: true });
       } else {
-        if (it.frase && it.type === "write") state.written = (state.written || 0) + 1;
+        if (it.frase && it.type === "write" && !round.hinted) state.written = (state.written || 0) + 1;
         settle("giusto", given);
       }
       return;
@@ -2207,6 +2257,7 @@
     state.errs[cat].fixed = (state.errs[cat].fixed || 0) + 1;
   }
 
+  var WRITTEN = { cloze: 1, translate: 1, conjugate: 1, typed: 1, write: 1, plural: 1, numbers: 1, combina: 1 };
   // Record a verdict: SRS, stats, xp, feedback panel.
   function settle(verdict, given, extra, opts) {
     if (round.answered) return;
@@ -2253,8 +2304,13 @@
       var dg = round.lastDiag; round.lastDiag = null;
       var ekind = q === 1 && (!dg || dg.slip) ? "slip"
         : q === 0 && dg && LEXICAL[dg.cat] ? "vocab" : q === 0 ? "rule" : null;
+      // Written and right at the first try: how long it took says whether it
+      // is automatic already.
+      var pace = q === 2 && WRITTEN[it.type] && !it.recog && !it.retry && !round.tried && !round.hinted && round.shownAt
+        ? Engine.notePace(state, performance.now() - round.shownAt, String(it.answer || "").length) : null;
       state.cards[it.id] = Engine.schedule(state.cards[it.id], q, {
-        light: light, kind: ekind, id: it.id, state: state, retry: !!it.retry, hint: !!round.tried || !!opts.fixed,
+        light: light, kind: ekind, id: it.id, state: state, retry: !!it.retry, hint: !!round.tried || !!round.hinted || !!opts.fixed,
+        slow: !!(pace && pace.slow),
         notte: state.notte !== false });
       Engine.maybeFit(state);
     }
@@ -2262,7 +2318,7 @@
     // card of its own: three days of writing it right consolidate it).
     if (q === 2 && !it.recog && !it.options && !it.frase && it.src !== "coniugatore" && it.src !== "vocab" &&
         it.src !== "lab" && it.src !== "lettura" && it.src !== "banca" && COUNT_KINDS[round.kind]) {
-      Engine.noteProduction(state, view.week);
+      Engine.noteProduction(state, statWeek(it));
     }
 
     /* Successive relearning (Rawson & Dunlosky 2011): what you miss comes
@@ -2284,8 +2340,9 @@
     // not the words (that is how a week got «mastered» after seeing 7 items).
     if (!it.frase && it.src !== "lab" && it.src !== "lettura" && it.src !== "banca" &&
         it.src !== "coniugatore" && it.src !== "vocab" && COUNT_KINDS[round.kind]) {
-      var ws = state.weekStats[view.week] ||
-        (state.weekStats[view.week] = { attempts: 0, right: 0, bossPassed: false });
+      var sw = statWeek(it);
+      var ws = state.weekStats[sw] ||
+        (state.weekStats[sw] = { attempts: 0, right: 0, bossPassed: false });
       ws.attempts++;
       if (q === 2) ws.right++;
       // What you fixed yourself counts as learnt here too (Metcalfe 2017).
@@ -2324,6 +2381,7 @@
       '</div><div id="aiexpout"></div></div>';
 
     $("#fb").innerHTML = fb;
+    var nb = $("#next"); if (nb && KEYS) nb.focus({ preventScroll: true });
     wireKeyword();
     $("#fb").querySelectorAll("[data-sg]").forEach(function (b) {
       b.onclick = function (e) { e.stopPropagation(); showGloss(stemGloss[+b.dataset.sg]); };
@@ -2492,9 +2550,9 @@
                        right: round.right, close: round.close, wrong: round.wrong, fixed: round.fixed || 0,
                        combo: round.combo, bestCombo: round.bestCombo,
                        lives: round.lives === Infinity ? null : round.lives, maxLives: round.maxLives,
-                       xp: round.xp, again: round.again, log: round.log } };
+                       xp: round.xp, again: round.again, log: round.log, week: round.week, planDone: round.planDone, boost: round.boost, wpm: round.wpm } };
       } else if (view.screen === "lezione" && les && les.i < les.steps.length) {
-        p = { type: "lezione", week: les.w.week, part: les.part, at: Date.now(), steps: les.steps, i: les.i, right: les.right, asked: les.asked };
+        p = { type: "lezione", week: les.w.week, part: les.part, sess: les.sess, at: Date.now(), steps: les.steps, i: les.i, right: les.right, asked: les.asked };
       }
       if (p) localStorage.setItem(PENDING_KEY, JSON.stringify(p));
       else localStorage.removeItem(PENDING_KEY);
@@ -2519,15 +2577,24 @@
     if (p.type === "lezione") return "Lección · semana " + p.week + " · " + (p.i + 1) + "/" + p.steps.length;
     return (KIND_NAME[p.round.kind] || "Ronda") + " · " + (p.round.i + 1) + "/" + p.round.items.length;
   }
+  // Which session of the lesson was left halfway: saved with it, or (copies
+  // from before v1.56) the one that holds the blocks of its steps.
+  function pendingSession(p) {
+    if (p.sess != null) return p.sess;
+    var bl = p.steps.map(function (s) { return s.i != null ? s.i : s.q ? s.q.block : null; }).filter(function (x) { return x != null; });
+    var ss = sessionsOf(course.weeks[p.week - 1]);
+    for (var k = 0; k < ss.length; k++) if (ss[k].blocks.indexOf(bl[0]) >= 0) return k;
+    return 0;
+  }
   function resumePending() {
     var p = loadPending();
     if (!p) return;
     if (p.type === "round") {
-      round = Object.assign({ answered: false, picked: [], tried: false, lastGiven: null, firstCat: null }, p.round);
+      round = Object.assign({ answered: false, picked: [], tried: false, lastGiven: null, firstCat: null, week: p.week }, p.round);
       if (round.lives === null) round.lives = Infinity;
       view.week = p.week; view.tab = p.tab || "oggi"; view.screen = "gioco";
     } else {
-      les = { w: course.weeks[p.week - 1], part: p.part == null ? null : p.part, steps: p.steps, i: p.i, right: p.right, asked: p.asked, answered: false };
+      les = { w: course.weeks[p.week - 1], sess: pendingSession(p), part: p.part == null ? null : p.part, steps: p.steps, i: p.i, right: p.right, asked: p.asked, answered: false };
       view.week = p.week; view.tab = "percorso"; view.screen = "lezione";
     }
     render();
@@ -2538,6 +2605,7 @@
     round.i++;
     round.answered = false;
     round.tried = false;
+    round.hinted = false;
     round.lastGiven = null;
     round.firstCat = null;
     round.picked = [];
@@ -2640,7 +2708,16 @@
     if (round.kind === "lettura") {
       if (!state.letture) state.letture = {};
       var prev = state.letture[round.arg];
+      var speeds = (prev && prev.wpm) || [];
+      var readExtra = null;
+      // Speed without understanding is skimming: it counts from 70 % on.
+      if (round.wpm && pct >= 70) {
+        readExtra = "⏱️ Leíste a " + round.wpm + " palabras por minuto" + (speeds.length ? " (la vez anterior, " + speeds[speeds.length - 1] + ")" : "") + ". Releerlo es lo que más sube la velocidad.";
+        speeds = speeds.concat([round.wpm]).slice(-6);
+        if (Engine.noteRecord(state, "lettura", round.wpm)) records.push("🏅 Récord personal: " + round.wpm + " palabras por minuto leyendo");
+      } else if (round.wpm) readExtra = "⏱️ La velocidad cuenta desde el 70 % de comprensión: esta vez, mejor más despacio.";
       state.letture[round.arg] = { pct: Math.max(pct, prev ? prev.pct : 0), at: Date.now() };
+      if (speeds.length) state.letture[round.arg].wpm = speeds;
       if (!prev) gain(20);
     }
 
@@ -2656,6 +2733,7 @@
     }
     if (domExtra) extras.push(domExtra);
     if (duelExtra) extras.push(duelExtra);
+    if (readExtra) extras.push(readExtra);
     extras = extras.concat(records);
     extras = extras.concat(missionCheck(round.week, round.planDone));
 
@@ -2679,8 +2757,10 @@
       out.push("★ Misión completada · " + now + " / " + plan.length + " de la semana " + w.week);
     }
     var before2 = state.unlocked;
+    var rank0 = Engine.rankOf(state);
     if (tryAdvance(w.week) && state.unlocked > before2) {
       out.push("🔓 ¡Semana " + state.unlocked + " abierta!");
+      if (Engine.rankOf(state) !== rank0) out.push("🎖️ Nuevo rango: " + Engine.rankOf(state));
     } else if (w.week === state.unlocked && !w.boss) {
       var left = pendingToAdvance(w);
       if (left.length && now > (before || 0)) out.push("Para abrir la semana " + (w.week + 1) + ": " + left.join(", ") + ".");
@@ -2726,7 +2806,8 @@
         "<tr><td>Con lo que practicaste</td><td>" + r.pct + " %</td></tr>" +
         "<tr><td>Con " + r.transfer.n + " frases nuevas</td><td>" + r.transfer.pct + " %</td></tr></table>" +
         '<p class="muted">Las frases nuevas no las viste nunca: no cuentan para aprobar, pero dicen si sabés la regla o te ' +
-        (r.transfer.pct + 15 < r.pct ? "acordás de las frases. <b>Acá hay distancia</b>: la Clínica y los duelos ayudan a generalizar.</p>" : "acordás de las frases. Van parejas: la regla está.</p>");
+        (r.transfer.pct + 15 < r.pct ? "acordás de las frases. <b>Acá hay distancia</b>: la Clínica y los duelos ayudan a generalizar.</p>" : "acordás de las frases. " +
+          (r.transfer.pct >= 70 ? "Van parejas: la regla está.</p>" : "Van parejas, pero bajas: todavía falta la regla.</p>"));
     }
     if (round.kind === "boss") {
       // Like the CILS: one mark per ability, each one has to pass.
@@ -2747,11 +2828,26 @@
       }).join("") + "</table>";
     }
     if (round.kind === "boss") {
+      // Mastery learning: the result says which weeks to go back to, and the
+      // way there is one tap (Bloom; Kulik et al. 1990).
+      var byW = {};
+      round.log.forEach(function (l) {
+        var bi = itemMap[l.id];
+        if (l.novel || !bi || !bi.home) return;
+        var g = byW[bi.home] || (byW[bi.home] = { wk: bi.home, n: 0, bad: 0 });
+        g.n++; if (l.verdict !== Engine.VERDICT.RIGHT && !l.fixed) g.bad++;
+      });
+      var weakW = Object.keys(byW).map(function (k) { return byW[k]; }).filter(function (g) { return g.bad; })
+        .sort(function (a, b) { return b.bad - a.bad || b.bad / b.n - a.bad / a.n; }).slice(0, 4);
+      if (weakW.length) html += "<h3>Dónde repasar</h3>" + weakW.map(function (g) {
+        return '<button class="mission" data-week="' + g.wk + '"><span class="mi">📘</span><span><b>Semana ' + g.wk + ": " + esc(course.weeks[g.wk - 1].title) +
+          "</b><small>" + g.bad + (g.bad === 1 ? " error" : " errores") + " en " + g.n + (g.n === 1 ? " pregunta" : " preguntas") + '</small></span><span class="go">›</span></button>';
+      }).join("") + (r.passed ? "" : '<div class="row" style="margin-top:10px"><button class="btn" id="bossweak">🩹 Practicar lo que falló</button></div>');
       html += r.passed
         ? '<p style="margin-top:14px">Semana ' + Math.min(52, view.week + 1) +
           " desbloqueada. +" + Engine.XP.boss + " xp</p>"
         : '<p style="margin-top:14px">Hace falta <b>85%</b> de aciertos. ' +
-          "Repasá el briefing y volvé a intentarlo.</p>";
+          "Practicá primero lo que falló y volvé a intentarlo.</p>";
     }
 
     if (r.won && r.won.length) {
@@ -2950,13 +3046,14 @@
       return k.indexOf("frase:") === 0;
     }).length;
     var nextRank = null;
-    Engine.RANKS.forEach(function (r) { if (!nextRank && r[0] > lv.level) nextRank = r; });
+    Engine.RANKS.forEach(function (r) { if (!nextRank && r[0] > Engine.rankWeek(state)) nextRank = r; });
 
     return "<h1>Io</h1>" +
-      '<div class="card rank"><div class="rk">' + esc(Engine.rankFor(lv.level)) + "</div>" +
+      '<div class="card rank"><div class="rk">' + esc(Engine.rankOf(state)) + "</div>" +
         '<div class="muted">nivel ' + lv.level + " · " + state.xp + " xp totales" +
-        (nextRank ? " · próximo rango: <b>" + esc(nextRank[1]) + "</b> en el nivel " +
-          nextRank[0] : "") + "</div></div>" +
+        (nextRank ? " · próximo rango: <b>" + esc(nextRank[1]) + "</b> " +
+          (nextRank[0] > 52 ? "al aprobar el examen final" : "al llegar a la semana " + nextRank[0]) : "") +
+        "<br><small>El nivel cuenta cuánto jugaste; el rango, hasta dónde llegaste en el curso.</small>" + "</div></div>" +
 
       '<div class="card"><h2>Ajustes</h2>' +
         '<label class="set"><span>Meta diaria</span><select id="goal">' +
@@ -3094,6 +3191,11 @@
         "<tr><td>Probabilidad media de recordarlas hoy</td><td>" + m.recall + " %</td></tr>" +
       "</table>" +
       '<p class="muted small">' + speedLine("v", "Vocabulario") + " " + speedLine("g", "Gramática") + "</p>" +
+      (function () {
+        var g = Engine.paceGain(state);
+        return g == null ? "" : '<p class="muted small">⚡ ' + (g >= 5 ? "Escribís las respuestas un <b>" + g + " % más rápido</b> que al principio: la regla se está volviendo automática."
+          : "Tu ritmo al escribir se mantiene. Los ejercicios que te salen bien pero lentos vuelven antes.") + "</p>";
+      })() +
       '<label class="set"><span>Qué tan seguro querés recordar<small>menos = menos repasos por día</small></span><select id="retention">' +
         [[0.85, "Relajado · 85 %"], [0.9, "Normal · 90 %"], [0.95, "Examen · 95 %"]].map(function (r) {
           return '<option value="' + r[0] + '"' + ((state.retention || 0.9) === r[0] ? " selected" : "") + ">" + r[1] + "</option>";
@@ -3166,6 +3268,8 @@
   }
 
   function exportSave() {
+    state.backupAt = Date.now();
+    persist();
     var name = "italiano-copia-" + stamp() + ".json";
     var blob = new Blob([JSON.stringify(state)], { type: "application/json" });
     // On phones, the share sheet lets you drop the file in Drive, mail or chat.
@@ -3250,7 +3354,7 @@
     var inGame = ["gioco", "lampo", "lezione"].indexOf(view.screen) >= 0;
     nav.hidden = inGame;
     nav.innerHTML = TABS.map(function (t) {
-      return '<button class="' + (view.tab === t[0] ? "on" : "") + '" data-tab="' + t[0] + '">' +
+      return '<button class="' + (view.tab === t[0] ? "on" : "") + '"' + (view.tab === t[0] ? ' aria-current="page"' : "") + ' data-tab="' + t[0] + '">' +
         '<span>' + t[1] + "</span>" + t[2] + "</button>";
     }).join("");
     nav.querySelectorAll("[data-tab]").forEach(function (b) {
@@ -3347,6 +3451,22 @@
     }
   }, true);
 
+  /* With a keyboard: 1-6 pick an option, Enter goes on. */
+  var KEYS = false;
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Tab" || /^[1-6]$/.test(e.key)) KEYS = true;
+    if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test((e.target || {}).tagName) && !/^[1-6]$/.test(e.key)) return;
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test((e.target || {}).tagName) && !e.target.disabled) return;
+    if (["gioco", "lezione", "lampo"].indexOf(view.screen) < 0) return;
+    if (/^[1-6]$/.test(e.key)) {
+      var o = document.querySelectorAll("#app .options .opt")[+e.key - 1];
+      if (o && !o.disabled) { e.preventDefault(); o.click(); }
+    } else if (e.key === "Enter") {
+      var n = $("#next") || $("#lesnext2") || $("#lesnext");
+      if (n) { e.preventDefault(); n.click(); }
+    }
+  });
+
   function wire() {
     document.querySelectorAll("[data-week]").forEach(function (b) {
       b.onclick = function () {
@@ -3361,8 +3481,17 @@
       b.onclick = function () { startRound("scene", b.dataset.scene); };
     });
 
+    document.querySelectorAll("[data-fuori]").forEach(function (b) {
+      b.onclick = function () {
+        noteListening(+b.dataset.fuori * 60);
+        toast("📺 +" + b.dataset.fuori + " min de italiano fuera de la app.");
+        renderHeader();
+        var y = window.scrollY; render(); window.scrollTo(0, y);
+      };
+    });
     on("#back", function () { go("percorso"); });
     on("#toggi", function () { go("oggi"); });
+    on("#bossweak", function () { view.week = round.week; view.screen = "briefing"; startRound("debil"); });
 
     // oggi
     on("#pausa", function () { startRound("pausa"); });
@@ -3485,7 +3614,11 @@
       if (view.epFrom === "briefing") { view.epFrom = null; view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
       else go("leggi");
     });
-    on("#lquiz", function () { startRound("lettura", view.ep); });
+    on("#lquiz", function () {
+      var wpm = readingPace(Letture.byId(view.ep));
+      startRound("lettura", view.ep);
+      if (round && round.kind === "lettura") { round.wpm = wpm; savePending(); }
+    });
     on("#playlib", function () {
       var ids = Object.keys(state.letture || {}).filter(function (id) { return Letture.byId(id); });
       if (!ids.length) return toast("Todavía no terminaste ninguna lectura.");
@@ -3757,16 +3890,34 @@
       speak(ep.text, true, 1, { onend: next });
     })();
   }
+  /* Silent reading speed (timed and repeated reading: Reading in a Foreign
+     Language 2018): from opening the text to «Lo leí», without the time the
+     app was hidden.  Not when it was listened to, and a pace nobody reads at
+     (skipped, or left open) does not count. */
+  var reading = null;
+  function readingPace(ep) {
+    if (!ep || !reading || reading.ep !== ep.id || reading.heard) return null;
+    var min = (Date.now() - reading.from - reading.away) / 60000;
+    var wpm = Math.round(Letture.allTokens(ep).length / Math.max(0.01, min));
+    return wpm >= 15 && wpm <= 350 ? wpm : null;
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (!reading) return;
+    if (document.hidden) reading.hid = Date.now();
+    else if (reading.hid) { reading.away += Date.now() - reading.hid; reading.hid = 0; }
+  });
   function wireLettura() {
-    if (view.screen !== "lettura") return;
+    if (view.screen !== "lettura") { reading = null; return; }
     var ep = Letture.byId(view.ep);
     if (!ep) return;
+    if (!reading || reading.ep !== ep.id) reading = { ep: ep.id, from: Date.now(), away: 0, hid: 0, heard: false };
     var rate = view.karRate || 1;
     on("#karplay", function () {
       var b = $("#karplay");
       if (karaoke) { stopKaraoke(); document.body.classList.remove("kar-partial", "kar-audio"); if (b) b.textContent = "🎧 Leggi e ascolta"; return; }
       var mode = (document.querySelector("[data-karmode].on") || {}).dataset ? document.querySelector("[data-karmode].on").dataset.karmode : "full";
       if (b) b.textContent = "⏹ Parar";
+      if (reading) reading.heard = true;
       startKaraoke(ep, rate, mode);
     });
     document.querySelectorAll("[data-rate]").forEach(function (b) {
@@ -4534,6 +4685,7 @@
   function wireGioco() {
     if (view.screen !== "gioco" || !round) return;
     var it = currentItem();
+    round.shownAt = performance.now();
     on("#stophere", function () {
       round.items = round.items.slice(0, round.i);
       finishRound();
@@ -4614,7 +4766,7 @@
           w.classList.remove("on");
           if (want && got) w.classList.add("hit");
           else if (want) w.classList.add("missed");
-          else if (got) w.classList.add("bad");
+          else if (got && r.neutral.indexOf(k) < 0) w.classList.add("bad");
         });
         settle(r.verdict, sel.join(","),
           '<div class="note">Encontraste ' + r.hit + " de " + r.total +
@@ -4658,7 +4810,7 @@
     if (it.type === "listen") {
       on("#play1", function () { speak(it.stem, true); });
       on("#slow", function () { speak(it.stem, true, 0.6); });
-      on("#peek", function () { $("#peektxt").hidden = false; });
+      on("#peek", function () { round.hinted = true; $("#peektxt").hidden = false; });
       setTimeout(function () { speak(it.stem); }, 250);
     }
     if (SAY_TYPES[it.type]) {
@@ -4703,6 +4855,7 @@
       };
       w.focus();
       on("#hint", function () {
+        round.hinted = true;
         var t = $("#hinttxt");
         var ws = Frasi.tiles(it.answer);
         t.textContent = ws.slice(0, Math.max(1, Math.ceil(ws.length / 3))).join(" ") + " …";

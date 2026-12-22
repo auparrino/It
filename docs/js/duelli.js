@@ -12,13 +12,14 @@
   "use strict";
 
   // s: la oración con ___; a: la forma correcta; b: la que compite;
-  // cue: lo que decide (un pedazo de la oración); why: la regla en una línea.
+  // cue: lo que decide (un pedazo de la oración); why: la regla en una línea;
+  // no: palabras que también podrían ser la pista: no se ofrecen como error.
   var DUELLI = [
     { id: "ausiliare", week: 11, title: "essere o avere", sub: "el auxiliar del passato prossimo", items: [
       { s: "Ieri ___ andato al cinema.", a: "sono", b: "ho", cue: "andato", why: "«andare» es movimiento: essere." },
-      { s: "Ieri ___ visto un bel film.", a: "ho", b: "sono", cue: "visto", why: "«vedere» tiene objeto: avere." },
+      { s: "Ieri ___ visto un bel film.", a: "ho", b: "sono", cue: "un bel film", why: "«vedere» tiene objeto: avere." },
       { s: "Maria ___ partita alle otto.", a: "è", b: "ha", cue: "partita", why: "«partire» es movimiento: essere, y el participio concuerda (-a)." },
-      { s: "Maria ___ mangiato una pizza.", a: "ha", b: "è", cue: "mangiato", why: "«mangiare» tiene objeto: avere." },
+      { s: "Maria ___ mangiato una pizza.", a: "ha", b: "è", cue: "una pizza", why: "«mangiare» tiene objeto: avere." },
       { s: "Noi ___ rimasti a casa.", a: "siamo", b: "abbiamo", cue: "rimasti", why: "«rimanere» (quedarse): essere." },
       { s: "Noi ___ dormito poco.", a: "abbiamo", b: "siamo", cue: "dormito", why: "«dormire»: avere, aunque no tenga objeto." },
       { s: "Il film ___ finito tardi.", a: "è", b: "ha", cue: "Il film", why: "«finire» sin objeto (la cosa termina): essere." },
@@ -43,15 +44,15 @@
       { s: "Vengo ___ Roma in treno.", a: "da", b: "di", cue: "Vengo", why: "«venire da»: de dónde llegás." },
       { s: "Studio italiano ___ tre anni.", a: "da", b: "di", cue: "tre anni", why: "«da» + tiempo: desde hace." },
       { s: "Il libro ___ Marco è sul tavolo.", a: "di", b: "da", cue: "Il libro", why: "Posesión: di." },
-      { s: "Stasera vado ___ Luca.", a: "da", b: "di", cue: "vado", why: "A casa de alguien: da + persona." },
+      { s: "Stasera vado ___ Luca a cena.", a: "da", b: "di", cue: "Luca", no: ["vado"], why: "A casa de alguien: da + persona." },
       { s: "È la macchina ___ mio padre.", a: "di", b: "da", cue: "la macchina", why: "Posesión: di." },
       { s: "Abito qui ___ gennaio.", a: "da", b: "di", cue: "gennaio", why: "«da»: desde un momento." },
       { s: "Domani parto ___ Milano.", a: "da", b: "di", cue: "parto", why: "«partire da»: el punto de partida." },
-      { s: "Oggi vado ___ medico.", a: "dal", b: "del", cue: "vado", why: "Ir a lo de un profesional: da + artículo, dal medico." },
+      { s: "Oggi pomeriggio vado ___ medico.", a: "dal", b: "del", cue: "medico", no: ["vado"], why: "Ir a lo de un profesional: da + artículo, dal medico." },
       { s: "Stasera ho voglia ___ un gelato.", a: "di", b: "da", cue: "voglia", why: "«avere voglia di»: ganas de." }
     ] },
     { id: "passato", week: 15, title: "passato prossimo o imperfetto", sub: "el hecho o el fondo", items: [
-      { s: "Da bambino ___ sempre a calcio.", a: "giocavo", b: "ho giocato", cue: "sempre", why: "Hábito en el pasado: imperfetto." },
+      { s: "Da bambino ___ a calcio nel cortile.", a: "giocavo", b: "ho giocato", cue: "Da bambino", why: "Hábito en el pasado: imperfetto." },
       { s: "Ieri ___ a calcio con gli amici.", a: "ho giocato", b: "giocavo", cue: "Ieri", why: "Un hecho puntual y terminado: passato prossimo." },
       { s: "Mentre ___, è suonato il telefono.", a: "cucinavo", b: "ho cucinato", cue: "Mentre", why: "La acción en curso que otra interrumpe: imperfetto." },
       { s: "All'improvviso ___ il telefono di casa.", a: "è suonato", b: "suonava", cue: "All'improvviso", why: "Lo que pasa de golpe: passato prossimo." },
@@ -59,14 +60,14 @@
       { s: "Nel 2010 ___ in Italia per un mese.", a: "sono stato", b: "stavo", cue: "per un mese", why: "Un período cerrado, con duración: passato prossimo." },
       { s: "Ogni estate ___ al mare con i nonni.", a: "andavamo", b: "siamo andati", cue: "Ogni estate", why: "Lo que se repetía: imperfetto." },
       { s: "Sabato scorso ___ al mare con Luca.", a: "siamo andati", b: "andavamo", cue: "Sabato scorso", why: "Una vez, en un momento dado: passato prossimo." },
-      { s: "Non sono uscito perché ___ la febbre.", a: "avevo", b: "ho avuto", cue: "perché", why: "La causa, el estado de fondo: imperfetto." },
+      { s: "Quando è arrivato il medico, ___ ancora la febbre.", a: "avevo", b: "ho avuto", cue: "ancora", no: ["Quando"], why: "Un estado que seguía en ese momento: imperfetto." },
       { s: "___ il libro di Eco in due giorni.", a: "Ho letto", b: "Leggevo", cue: "in due giorni", why: "Una acción completa, con su límite: passato prossimo." }
     ] },
     { id: "futcond", week: 20, title: "futuro o condizionale", sub: "lo que va a pasar o lo que pasaría", items: [
-      { s: "Domani ___ alle otto.", a: "partirò", b: "partirei", cue: "Domani", why: "Un hecho futuro: futuro." },
+      { s: "Ho già il biglietto: domani ___ alle otto.", a: "partirò", b: "partirei", cue: "Ho già il biglietto", no: ["domani"], why: "Un hecho futuro ya decidido: futuro." },
       { s: "___ un caffè macchiato, per favore.", a: "Vorrei", b: "Vorrò", cue: "per favore", why: "Un pedido cortés: condizionale." },
       { s: "Al posto tuo ___ con lui.", a: "parlerei", b: "parlerò", cue: "Al posto tuo", why: "Un consejo: condizionale." },
-      { s: "L'anno prossimo ___ a Roma con mia sorella.", a: "andrò", b: "andrei", cue: "L'anno prossimo", why: "Un plan futuro: futuro." },
+      { s: "È deciso: l'anno prossimo ___ a Roma con mia sorella.", a: "andrò", b: "andrei", cue: "È deciso", no: ["anno", "l'anno", "prossimo"], why: "Un plan ya decidido: futuro." },
       { s: "Con più soldi ___ una casa al mare.", a: "comprerei", b: "comprerò", cue: "Con più soldi", why: "Una hipótesis: condizionale." },
       { s: "Stasera ___ tardi dal lavoro.", a: "tornerò", b: "tornerei", cue: "Stasera", why: "Un hecho futuro: futuro." },
       { s: "___ volentieri alla festa, ma non posso.", a: "Verrei", b: "Verrò", cue: "ma non posso", why: "Un deseo que no se cumple: condizionale." },
@@ -76,12 +77,12 @@
     ] },
     { id: "cine", week: 21, title: "ci o ne", sub: "el lugar o «de eso»", items: [
       { s: "Vai a Roma? Sì, ___ vado domani.", a: "ci", b: "ne", cue: "a Roma", why: "«ci» reemplaza un lugar: a Roma." },
-      { s: "Quanti fratelli hai? ___ ho due.", a: "Ne", b: "Ci", cue: "Quanti", why: "«ne» con una cantidad: de eso, dos." },
+      { s: "Hai fratelli? Sì, ___ ho due.", a: "ne", b: "ci", cue: "due", why: "«ne» con una cantidad: de eso, dos." },
       { s: "Pensi all'esame? Sì, ___ penso sempre.", a: "ci", b: "ne", cue: "all'esame", why: "«pensare a qualcosa»: ci." },
       { s: "Parli del problema? Sì, ___ parlo domani.", a: "ne", b: "ci", cue: "del problema", why: "«parlare di qualcosa»: ne." },
       { s: "Vuoi del pane? Sì, ___ voglio un po'.", a: "ne", b: "ci", cue: "un po'", why: "«ne» con una cantidad." },
       { s: "Sei mai stato in Sicilia? Sì, ___ sono stato l'anno scorso.", a: "ci", b: "ne", cue: "in Sicilia", why: "«ci» reemplaza un lugar." },
-      { s: "Quanti caffè bevi? ___ bevo tre al giorno.", a: "Ne", b: "Ci", cue: "tre", why: "«ne» con una cantidad." },
+      { s: "Bevi molto caffè? Sì, ___ bevo tre al giorno.", a: "ne", b: "ci", cue: "tre", no: ["molto"], why: "«ne» con una cantidad." },
       { s: "Credi ai fantasmi? No, non ___ credo.", a: "ci", b: "ne", cue: "ai fantasmi", why: "«credere a qualcosa»: ci." },
       { s: "Che ___ pensi di questo film?", a: "ne", b: "ci", cue: "di questo film", why: "«pensare di» (qué opinás de): ne." },
       { s: "Vivi a Milano? Sì, ___ vivo da due anni.", a: "ci", b: "ne", cue: "a Milano", why: "«ci» reemplaza un lugar." }
@@ -92,7 +93,7 @@
       { s: "Spero che tu ___ bene in Italia.", a: "stia", b: "stai", cue: "Spero che", why: "Un deseo: congiuntivo." },
       { s: "È vero che Anna ___ a Roma.", a: "abita", b: "abiti", cue: "È vero che", why: "Una certeza: indicativo." },
       { s: "Credo che ___ tardi per uscire.", a: "sia", b: "è", cue: "Credo che", why: "Una opinión: congiuntivo." },
-      { s: "Sono sicuro che Marco ___ ragione.", a: "ha", b: "abbia", cue: "Sono sicuro che", why: "Una certeza: indicativo." },
+      { s: "È chiaro che Marco ___ ragione.", a: "ha", b: "abbia", cue: "È chiaro che", why: "Una certeza: indicativo." },
       { s: "Voglio che tu ___ con me al cinema.", a: "venga", b: "vieni", cue: "Voglio che", why: "Querer que otro haga algo: congiuntivo." },
       { s: "Vedo che oggi ___ molto stanco.", a: "sei", b: "sia", cue: "Vedo che", why: "Lo que ves: indicativo." },
       { s: "Benché ___ tardi, esco.", a: "sia", b: "è", cue: "Benché", why: "«benché» pide siempre congiuntivo." },
@@ -134,7 +135,8 @@
     var ans = x.a.toLowerCase().split(" ");
     var toks = full.replace(/[.,;:!?]/g, "").split(/\s+/).filter(function (t) {
       var l = t.toLowerCase();
-      return l.length >= 3 && cue.split(" ").indexOf(l) < 0 && ans.indexOf(l) < 0 && cue.indexOf(l) < 0;
+      return l.length >= 3 && cue.split(" ").indexOf(l) < 0 && ans.indexOf(l) < 0 && cue.indexOf(l) < 0 &&
+        !(x.no || []).some(function (n) { return n.toLowerCase() === l; });
     });
     var others = shuffle(toks, rnd).filter(function (t, i, a) { return a.indexOf(t) === i; }).slice(0, 2);
     if (others.length < 2) return null;

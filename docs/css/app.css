@@ -222,7 +222,7 @@ p.version { text-align: center; margin: 18px 0 8px; opacity: .8; }
 .goalbar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--oro), var(--terracotta)); transition: width .5s ease; }
 
 /* le insegne: tinta piatta, un filetto chiaro dentro, come un'insegna dipinta */
-.big { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0; }
+.big { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: dense; gap: 12px; margin: 14px 0; }
 .bigbtn { border: none; border-radius: 14px; padding: 16px 16px 14px; text-align: left; color: #fff;
   display: flex; flex-direction: column; gap: 2px; min-height: 118px; position: relative;
   box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 6px 16px color-mix(in srgb, var(--tinta, #000) 28%, transparent);
@@ -374,6 +374,7 @@ h2 .stars i { font-size: 1.2rem; }
 .ep b { display: block; }
 .ep .muted { font-size: .76rem; }
 .ep .score { margin-left: auto; font-weight: 700; color: var(--verde); font-family: var(--mono); }
+.ep .score small { display: block; font-size: .7rem; font-weight: 600; color: var(--grigio); text-align: right; }
 .ep:disabled { opacity: .45; }
 
 .badges { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }

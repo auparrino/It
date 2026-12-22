@@ -121,7 +121,7 @@ LESSONS = {
   "ex": [["*Sapevo* la verità. / *Ho saputo* la verità.", "Sabía la verdad. / Me enteré de la verdad."],
          ["*Conoscevo* Marco. / *Ho conosciuto* Marco.", "Conocía a Marco. / Conocí a Marco."],
          ["*Potevo* farlo. / *Ho potuto* farlo.", "Podía hacerlo. / Pude (y lo hice)."],
-         ["*Volevo* uscire. / *Ho voluto* uscire.", "Quería salir. / Quise salir (y salí)."],
+         ["*Volevo* pagare. / *Ho voluto* pagare.", "Quería pagar. / Quise pagar (y pagué)."],
          ["*Doveva* partire. / *È dovuto* partire.", "Tenía que irse. / Tuvo que irse (y se fue)."]],
   "tip": "Es la misma diferencia que entre «podía» y «pude»: el castellano ya "
          "te la da."},
@@ -230,7 +230,7 @@ LESSONS = {
   "more": ["*codesto* (ese, cerca de quien escucha) existe, pero es toscano "
            "o burocrático: no lo vas a necesitar."]},
 
- {"h": "Posesivos: siempre con artículo",
+ {"h": "Posesivos: con artículo",
   "r": "El posesivo lleva **artículo** y concuerda con lo poseído, no con el "
        "dueño: *la sua macchina*. *loro* no cambia.",
   "table": {"head": ["", "m.sg", "f.sg", "m.pl", "f.pl"],
@@ -462,7 +462,7 @@ LESSONS = {
   "ex": [["*Vorrei* un caffè, per favore.", "Quisiera un café, por favor."],
          ["*Potresti* aiutarmi?", "¿Podrías ayudarme?"],
          ["Mi *piacerebbe* andare in Italia.", "Me gustaría ir a Italia."],
-         ["*Dovresti* riposare.", "Deberías descansar."],
+         ["*Dovresti* riposarti.", "Deberías descansar."],
          ["*Saprebbe* dirmi dov'è la stazione?", "¿Sabría decirme dónde está la estación?"]],
   "tip": "*Vorrei* es la forma educada por defecto en un bar, un negocio o "
          "una oficina. *Voglio un caffè* suena a orden."},
@@ -503,8 +503,9 @@ LESSONS = {
   "ex": [["Quanti libri hai? — *Ne* ho tre.", "¿Cuántos libros tenés? — Tengo tres."],
          ["Vuoi del pane? — Sì, *ne* prendo un po'.", "¿Querés pan? — Sí, agarro un poco."],
          ["Hai sigarette? — No, non *ne* ho.", "¿Tenés cigarrillos? — No, no tengo."]],
-  "warn": "*Ho tre* sin *ne* es agramatical. Cada vez que respondas con una "
-          "cantidad, *ne* tiene que estar.",
+  "warn": "*Ho tre* sin *ne* es agramatical. Si respondés con una cantidad "
+          "**sin repetir el sustantivo**, *ne* tiene que estar: *ne ho tre*, "
+          "pero *ho tre libri*.",
   "tip": "En tiempos compuestos, el participio concuerda con lo contado: *ne "
          "ho comprati tre* (libros), *ne ho comprate due* (revistas)."},
 
@@ -681,8 +682,9 @@ LESSONS = {
   "ex": [["Sono *stanchissimo*.", "Estoy cansadísimo."],
          ["È *bravissima*.", "Es buenísima (en lo que hace)."],
          ["Le case sono *molto belle*.", "Las casas son muy lindas."]],
-  "tip": "Los terminados en *-co* / *-go* suman *h*: *ricco → ricchissimo*, "
-         "*lungo → lunghissimo*."},
+  "tip": "Los terminados en *-co* / *-go* siguen a su plural: *ricchi → "
+         "ricchissimo*, *lunghi → lunghissimo*, pero *simpatici → "
+         "simpaticissimo*."},
 
  {"h": "Las formas irregulares",
   "r": "*buono, cattivo, grande, piccolo* tienen comparativo propio: "
@@ -742,8 +744,8 @@ LESSONS = {
           "vos o él."},
 
  {"h": "La vocal que confunde",
-  "r": "Al revés que en castellano: *-are* hace **-i** (*che parli*); *-ere* "
-       "e *-ire* hacen **-a** (*che prenda*, *che dorma*).",
+  "r": "Casi como en castellano, pero *-are* hace **-i**, no *-e* (*che "
+       "parli*); *-ere* e *-ire* hacen **-a** (*che prenda*, *che dorma*).",
   "ex": [["Credo che lui *parli* bene.", "Creo que él habla bien."],
          ["Credo che lui *prenda* il treno.", "Creo que toma el tren."],
          ["Spero che tu *dorma* bene.", "Espero que duermas bien."],
@@ -788,7 +790,7 @@ LESSONS = {
   "ex": [["*Scusi*, dov'è la stazione?", "Disculpe, ¿dónde está la estación?"],
          ["Mi *dica*!", "¡Dígame!"],
          ["*Prenda* pure!", "¡Tome nomás! (usted)"],
-         ["Si *accomodi*!", "¡Póngase cómodo!"]]},
+         ["Si *accomodi*!", "¡Pase! / ¡Siéntese!"]]},
 ]},
 
 25: {
@@ -888,8 +890,9 @@ LESSONS = {
          "mangiato*, *ero uscito*."},
 
  {"h": "Auxiliar: la decisión de cada frase",
-  "r": "*essere*: desplazamiento (*andare, uscire*), cambio de estado, "
-       "reflexivos y familia de *piacere*. *avere*: todo lo demás.",
+  "r": "*essere*: desplazamiento (*andare*), permanencia (*stare, "
+       "rimanere, essere*), cambio de estado, reflexivos y familia de "
+       "*piacere*. *avere*: casi todo lo demás.",
   "ex": [["Anna *è uscita* presto.", "Ana salió temprano."],
          ["*Sono diventato* papà.", "Me convertí en papá."],
          ["*Ho camminato* tanto.", "Caminé mucho."],
@@ -918,7 +921,7 @@ LESSONS = {
   "ex": [["*Verrò* alla festa.", "Voy a ir a la fiesta."],
          ["*Verrei*, ma non posso.", "Iría, pero no puedo."],
          ["Domani *dovrò* lavorare.", "Mañana voy a tener que trabajar."],
-         ["*Dovresti* riposare.", "Deberías descansar."]]},
+         ["*Dovresti* riposarti.", "Deberías descansar."]]},
 
  {"h": "Pronombres combinados, ne y ci",
   "r": "Indirecto primero y *-i* → **-e**: *me lo*; *gli* + *lo* → "
