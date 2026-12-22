@@ -50,7 +50,7 @@
           missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js", "lab_data.js",
                     "tramo_data.js", "idee_data.js", "mapas_data.js", "diagnosi.js",
                     "freq_data.js", "ascolto_data.js", "dictogloss_data.js", "esame_data.js",
-                    "voci_cv_data.js", "duelli_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
+                    "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
                     "variaciones_data.js", "escritos_data.js", "desglose_data.js", "biblioteca_data.js", "radio_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json"] }
@@ -64,7 +64,7 @@
     { lang: "frasi_data.js" }, { lang: "trabajo_data.js" }, { core: "frasi.js" },
     { lang: "formule_data.js" }, { core: "formule.js" },
     { lang: "lab_data.js" }, { core: "lab.js" },
-    { lang: "letture_settimana.js" }, { lang: "tramo_data.js" }, { lang: "letture_data.js" }, { lang: "idee_data.js" }, { lang: "puntate_data.js" }, { core: "letture.js" }, { core: "puntate.js" },
+    { lang: "letture_settimana.js" }, { lang: "tramo_data.js" }, { lang: "letture_data.js" }, { lang: "idee_data.js" }, { lang: "puntate_data.js" }, { lang: "puntate2_data.js" }, { lang: "debate_data.js" }, { lang: "reale_data.js" }, { core: "letture.js" }, { core: "puntate.js" }, { core: "debate.js" }, { core: "reale.js" }, { core: "escuchar.js" },
     { lang: "notar_data.js" }, { core: "lezione.js" },
     { lang: "mapas_data.js" }, { core: "mapas.js" },
     { lang: "diagnosi.js" }, { lang: "scrivi.js" },

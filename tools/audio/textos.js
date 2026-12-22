@@ -19,6 +19,15 @@ var pack = require("../lib/pack.js");
 
 var code = process.argv[2] || "de";
 var ctx = pack(code, { upTo: "app.js" });
+if (process.argv[3] === "--lecturas") {
+  var eps = ctx.Puntate.eps(), out = [];
+  ctx.Letture.EPISODI.concat(eps).forEach(function (e) {
+    if (!e.text) return;
+    ctx.Letture.paragraphs(e).forEach(function (p) { if (/\S/.test(p)) out.push(p); });
+  });
+  require("fs").writeFileSync(1, JSON.stringify(out));      // sync: exit() would cut a long output short
+  process.exit(0);
+}
 var LG = ctx.LANG, SP = LG.spanish || {}, strip = ctx.Lezione.strip;
 var course = pack.data(code, "course.json");
 var glossario = null;
@@ -100,6 +109,7 @@ function add(t) {
   if (it.type === "listen" || it.type === "dictation") return;      // grabar.py ya los junta
   add(spoken(it));
 });
+((ctx.Duelli || {}).DUELLI || []).forEach(function (d) { d.items.forEach(function (x, k) { add(spoken(ctx.Duelli.item(d, k))); }); });
 (course.weeks || []).forEach(function (w) {
   (w.vocab || []).forEach(function (v) { add(v[0]); add(v[2]); });
   var les = w.lesson || {};

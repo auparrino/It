@@ -229,7 +229,7 @@
   function byId(id) {
     for (var i = 0; i < EPISODI.length; i++) if (EPISODI[i].id === id) return EPISODI[i];
     // the serial (puntate_data.js, js/puntate.js): readings too, but out of the lists of the week
-    var P = (root.PUNTATE_DATA || {}).episodes || [];
+    var P = ((root.PUNTATE_DATA || {}).episodes || []).concat((root.PUNTATE2_DATA || {}).episodes || []);
     for (var k = 0; k < P.length; k++) if (P[k].id === id) return P[k];
     return null;
   }

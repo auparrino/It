@@ -14,6 +14,10 @@
  * preguntas, caza de formas, «Repasar leyendo») pero no entran en las listas
  * de cada semana: se abren en orden, el siguiente al otro día.
  *
+ * Hay dos historias por idioma: la segunda (puntate2_data.js) empieza cuando
+ * termina la primera, nunca antes de su semana.  e.story es la historia de
+ * cada episodio, e.n su número dentro de ella y e.of cuántos tiene.
+ *
  *   state.puntate = { "pu-01": { at: cuándo se terminó, q: aciertos, g: predicción } }
  *   state.letture["pu-01"] = el registro común de una lectura leída
  *
@@ -23,10 +27,10 @@
 (function (root) {
   "use strict";
 
-  var D = root.PUNTATE_DATA || null, H = null;
+  var S = [root.PUNTATE_DATA, root.PUNTATE2_DATA].filter(function (d) { return d && d.episodes; }), H = null;
   var DAY = 86400000;
 
-  function eps() { return D && D.episodes || []; }
+  function eps() { return S.reduce(function (a, d) { return a.concat(d.episodes); }, []); }
   function byId(id) { return eps().filter(function (e) { return e.id === id; })[0] || null; }
   function key(at) { return root.Engine && root.Engine.dayKey ? root.Engine.dayKey(new Date(at)) : new Date(at).toISOString().slice(0, 10); }
   function rec(state, id) { return ((state && state.puntate) || {})[id] || null; }
@@ -41,14 +45,14 @@
     for (i = 0; i < list.length && rec(state, list[i].id); i++) last = rec(state, list[i].id);
     if (i >= list.length) return { ep: null, st: "end", n: list.length, total: list.length };
     var st = list[i].week > (week || 1) ? "week" : last && key(last.at) === key(at) ? "tomorrow" : "open";
-    return { ep: list[i], st: st, n: i, total: list.length };
+    return { ep: list[i], st: st, n: list[i].n - 1, total: list[i].of, last: i ? list[i - 1] : null };
   }
   function isOpen(state, id, week, at) {
     if (rec(state, id)) return true;
     var n = now(state, week, at);
     return !!(n && n.ep && n.ep.id === id && n.st === "open");
   }
-  function before(ep) { return ep.n > 1 ? eps()[ep.n - 2] : null; }
+  function before(ep) { return ep.n > 1 ? ep.story.episodes[ep.n - 2] : null; }
 
   /* ------------------------------------------------------------ pantallas */
 
@@ -61,7 +65,12 @@
     var n = now(H.state(), week());
     if (!n) return "";
     if (n.st === "end") return "";                       // finished: it stays in «Leer»
-    var e = n.ep, first = e.n === 1, prev = before(e), g = prev && rec(H.state(), prev.id);
+    var e = n.ep, D = e.story, first = e.n === 1, prev = before(e), g = prev && rec(H.state(), prev.id);
+    if (first && n.last && n.st !== "open") {             // one story ended and the other waits
+      var L = n.last.story;
+      return '<div class="card weekcard pu-card done" id="puntata"><span class="muted">' + esc(L.emoji) + " " + lang(L.title) + "</span>" +
+        '<span class="small">✓ Terminaste la historia. ' + (n.st === "week" ? "La próxima se abre en la semana " + e.week : "Mañana empieza otra") + ": <b>" + lang(D.title) + "</b>.</span></div>";
+    }
     if (n.st === "week" && first) return "";              // not yet: nothing to announce
     var head = '<span class="muted">' + esc(D.emoji) + " " + (first ? "Una historia real, por entregas" : "Por entregas · episodio " + e.n + " de " + n.total) + "</span>";
     if (n.st !== "open") return '<div class="card weekcard pu-card done" id="puntata"><span class="muted">' + esc(D.emoji) + " " + lang(D.title) + "</span>" +
@@ -74,17 +83,22 @@
   // The list of «Leer»: what was read, what is open and what waits.
   function list() {
     if (!H || !eps().length) return "";
+    return S.slice().sort(function (a, b) { return started(b) - started(a); }).map(one).join("");
+  }
+  // the story one is reading goes first
+  function started(d) { return d.episodes.some(function (e) { return rec(H.state(), e.id); }) && d.episodes.some(function (e) { return !rec(H.state(), e.id); }) ? 1 : 0; }
+  function one(D) {
     var st = H.state(), wk = week(), n = now(st, wk);
     return '<p class="muted"><b>' + lang(D.title) + "</b> · " + esc(D.titleEs) + ". " + esc(D.blurb) + "</p>" +
-      '<div class="eps">' + eps().map(function (e) {
+      '<div class="eps">' + D.episodes.map(function (e) {
         var r = rec(st, e.id), open = isOpen(st, e.id, wk);
         return '<button class="ep' + (r ? " done" : "") + '" data-pu="' + e.id + '"' + (open ? "" : " disabled") + '><span class="e">' + (open ? e.emoji : "🔒") + "</span><span><b>" +
           (open || r ? lang(e.title) : "Episodio " + e.n) + '</b><span class="muted">' + (r ? esc(e.idea.title) : open ? "para leer hoy" :
             e.week > wk ? "se abre en la semana " + e.week : n && n.ep === e ? "mañana" : "después del anterior") + "</span></span></button>";
       }).join("") + "</div>" +
-      (n && n.st === "end" ? sources() : "");
+      (D.episodes.every(function (e) { return rec(st, e.id); }) ? sources(D) : "");
   }
-  function sources() {
+  function sources(D) {
     return '<p class="muted small">Todo lo que cuenta pasó. Fuentes: ' + (D.src || []).map(function (s) {
       return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + "</a>";
     }).join(" · ") + "</p>";
@@ -93,9 +107,9 @@
   function render(id) {
     var e = byId(id);
     if (!e) return "";
-    var r = rec(H.state(), e.id);
+    var r = rec(H.state(), e.id), D = e.story;
     return '<button class="btn ghost" id="puback">← a ' + esc(H.ui().today) + "</button>" +
-      '<p class="muted small pu-kick">' + esc(D.emoji) + " " + lang(D.title) + " · episodio " + e.n + " de " + eps().length + "</p>" +
+      '<p class="muted small pu-kick">' + esc(D.emoji) + " " + lang(D.title) + " · episodio " + e.n + " de " + e.of + "</p>" +
       "<h1>" + e.emoji + " " + lang(e.title) + "</h1>" +
       (e.prev ? '<p class="muted pu-prev"><b>Hasta acá:</b> ' + esc(e.prev) + "</p>" : "") +
       '<div class="card">' + H.renderText(e) + "</div>" +
@@ -111,20 +125,21 @@
   }
 
   function after(e, r) {
-    var st = H.state(), p = before(e), pr = p && rec(st, p.id), html = "", nx = eps()[e.n];
+    var st = H.state(), p = before(e), pr = p && rec(st, p.id), html = "", nx = e.story.episodes[e.n];
     if (p && p.guess && pr && pr.g != null) {
       var ok = pr.g === p.guess.right;
       html += '<div class="card pu-hit"><b>' + (ok ? "🎯 Acertaste" : "No era eso") + "</b><p>" + esc(p.guess.q) + " " +
         (ok ? "Dijiste «" + esc(p.guess.options[pr.g]) + "», y así fue." : "Dijiste «" + esc(p.guess.options[pr.g]) + "»; fue «" + esc(p.guess.options[p.guess.right]) + "».") + "</p></div>";
     }
     html += '<div class="card pu-idea"><p class="muted small">💡 La idea detrás · ' + esc(e.idea.who) + "</p><b>" + esc(e.idea.title) + "</b><p>" + esc(e.idea.text) + "</p></div>";
+    if (root.Debate) html += root.Debate.box(e);
     if (e.guess && nx) {
       if (r.g == null) html += '<div class="card pu-guess"><p class="muted small">Para mañana</p><b>' + esc(e.guess.q) + '</b><div class="options">' +
         e.guess.options.map(function (x, k) { return '<button class="opt" data-pug="' + k + '">' + esc(x) + "</button>"; }).join("") + "</div></div>";
       else html += '<div class="card pu-guess"><b>' + (rec(st, nx.id) ? "Dijiste: «" + esc(e.guess.options[r.g]) + "»." : "Dijiste: «" + esc(e.guess.options[r.g]) + "». Mañana lo sabés.") + "</b>" +
         (rec(st, nx.id) ? "" : '<p class="muted">Sigue en «' + lang(nx.title) + "»" + (nx.week > week() ? ", que se abre en la semana " + nx.week : "") + ".</p>") + "</div>";
     }
-    if (!nx) html += '<div class="card"><b>Fin.</b>' + sources() + "</div>";
+    if (!nx) html += '<div class="card"><b>Fin.</b>' + sources(e.story) + "</div>";
     return html + '<div class="row"><button class="btn ghost" id="puhome">Listo por hoy</button>' +
       '<button class="tab" data-pumore="' + e.id + '">Practicar con este texto</button></div>';
   }
@@ -148,9 +163,10 @@
     if (!e) return;
     var out = function () { H.quiet(); H.go("oggi"); };
     if ($("#puback")) $("#puback").onclick = out;
-    if ($("#pulisten")) $("#pulisten").onclick = function () { H.speak(e.text); };
+    if ($("#pulisten")) $("#pulisten").onclick = function () { e.text.split(/\n+/).filter(Boolean).forEach(function (p, k) { H.speak(p, k > 0); }); };
     function tail() {
       if ($("#puhome")) $("#puhome").onclick = out;
+      if (root.Debate) root.Debate.wire("puntata", e.id);
       all("[data-pumore]", function (b) { b.onclick = function () { H.quiet(); H.quiz(b.dataset.pumore); }; });
       all("[data-pug]", function (b) {
         b.onclick = function () {
@@ -185,9 +201,14 @@
     tail();
   }
 
-  var api = { DATA: D, DAY: DAY, eps: eps, byId: byId, now: now, isOpen: isOpen, rec: rec,
+  var api = { STORIES: S, DAY: DAY, eps: eps, byId: byId, now: now, isOpen: isOpen, rec: rec,
               init: function (h) { H = h; }, card: card, list: list, render: render, wire: wire };
-  eps().forEach(function (e, k) { e.n = k + 1; e.series = "puntate"; });
+  S.forEach(function (d) {
+    d.episodes.forEach(function (e, k) {
+      e.n = k + 1; e.of = d.episodes.length; e.series = "puntate";
+      Object.defineProperty(e, "story", { value: d, enumerable: false });
+    });
+  });
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.Puntate = api;
 })(typeof window !== "undefined" ? window : globalThis);

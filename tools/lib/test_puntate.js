@@ -9,7 +9,8 @@ var DAY = 864e5, T0 = new Date(2026, 11, 22, 10).getTime();
 
 pack.ALL.forEach(function (code) {
   var x = pack(code), P = x.Puntate, L = x.Letture, eps = P.eps(), st = { puntate: {} };
-  ok(eps.length === 10, code + ": diez episodios (" + eps.length + ")");
+  ok(eps.length === 30, code + ": diez episodios y veinte más (" + eps.length + ")");
+  ok(eps[0].of === 10 && eps[10].n === 1 && eps[10].of === 20 && eps[10].story !== eps[0].story, code + ": dos historias, cada una con su cuenta");
   var n = P.now(st, eps[0].week - 1, T0);
   ok(n.st === "week", code + ": antes de su semana, no se abre");
   // un alumno que ya pasó esas semanas: uno por día, en orden

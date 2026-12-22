@@ -1,0 +1,680 @@
+/*
+ * Duelos de Δρόμος C1: dos formas que compiten.  Solo los datos: la lógica
+ * (sesión, pista, lados) está en el núcleo, docs/js/duelli.js, que lee
+ * window.DUELLI_DATA.
+ *
+ * Intercalar funciona cuando las categorías se parecen entre sí (Brunmair &
+ * Richter 2019, g = 0,42, y más cuanto más parecidas); pedir que expliques
+ * por qué suma (Bisra et al. 2018, g = 0,55).  Cada oración trae la pista
+ * que decide («cue», un pedazo de la oración): después de elegir la forma,
+ * «¿qué te lo dijo?».  Cada duelo se abre cuando las dos formas ya se
+ * enseñaron («week», según docs/lang/el/data/course.json).
+ *
+ * Los veintiséis duelos del griego para hispanohablantes, con el peso en los
+ * casos y en el aspecto:
+ *   casos: ο/τον, η/την, ένας/έναν, φίλος/φίλο (5), οι/τους-τις (9),
+ *     τον/του y την Άννα/της Άννας (15), ποιος/ποιον y -ματα/-ματος (18);
+ *   género: στην/στο (6), τον/το, «lo» (14);
+ *   pronombres: του/της, «su» (8), με/μου y τον/του, «lo/le» (16);
+ *   aspecto: έγραφα/έγραψα (21), θα γράφω/θα γράψω, να γράφω/να γράψω y
+ *     γράφε/γράψε (22);
+ *   palabras chicas y voz: σε/από (15), δεν/μην (17), πολύ/πολλοί (23),
+ *     που/ότι, ότι/να y πού-πώς/που-πως (24), έχτισε/χτίστηκε (29),
+ *     αν/όταν (31).
+ */
+(function (root) {
+  "use strict";
+
+  // s: la oración con ___; a: la forma correcta; b: la que compite;
+  // cue: lo que decide (un pedazo de la oración); why: la regla en una línea;
+  // k: el lado del duelo (0 = la primera forma del título, 1 = la segunda);
+  // no: otras palabras que también podrían pasar por pista (no se ofrecen).
+  // Los ítems nuevos van al final: el repaso guarda las tarjetas por índice.
+  function mk(k, s, a, b, cue, why, no) {
+    var x = { s: s, a: a, b: b, cue: cue, why: why, k: k };
+    if (no) x.no = no;
+    return x;
+  }
+  function A(s, a, b, cue, why, no) { return mk(0, s, a, b, cue, why, no); }
+  function B(s, a, b, cue, why, no) { return mk(1, s, a, b, cue, why, no); }
+
+  var DUELLI = [
+    // ── Semana 5: el acusativo singular ──────────────────────────────────
+    // La lección ya enseña que el orden se puede dar vuelta (*Τον Γιώργο
+    // ξέρει η Άννα*): por eso hay sujetos detrás del verbo y objetos delante.
+    { id: "oton", week: 5, title: "ο o τον", sub: "¿es el que hace la acción (-ς) o el que la recibe (sin -ς)?", items: [
+      A("Εδώ μένει ___ Γιώργος με τη Μαρία.", "ο", "τον", "Γιώργος", "*Γιώργος* es el que vive acá: sujeto, con su *-ς* y con *ο*, aunque venga después del verbo.", ["μένει"]),
+      B("Η Ελένη δεν ξέρει ___ Κώστα.", "τον", "ο", "Κώστα", "La que conoce es Eleni; *Κώστα*, sin *-ς*, es el conocido: acusativo, *τον*.", ["ξέρει"]),
+      A("Τώρα ___ Πέτρος πίνει έναν χυμό.", "ο", "τον", "Πέτρος", "El que toma es Petros: sujeto, *-ς* y *ο*. Lo que toma (*έναν χυμό*) es lo que va en acusativo.", ["πίνει"]),
+      B("___ Γιώργο ξέρει καλά η Μαρία, όχι την Ελένη.", "Τον", "Ο", "Γιώργο", "Va primero, pero *Γιώργο* no tiene *-ς*: es a quien conoce María. Acusativo: *τον*.", ["ξέρει", "Μαρία", "την", "Ελένη"]),
+      A("Δεν είναι εδώ ___ χάρτης.", "ο", "τον", "χάρτης", "El mapa es el que no está: sujeto. *χάρτης*, con *-ς*, pide *ο*.", ["είναι"]),
+      B("Δεν καταλαβαίνω καλά ___ χάρτη.", "τον", "ο", "χάρτη", "Yo no entiendo; el mapa es lo que no entiendo. *χάρτης* perdió la *-ς*: *τον χάρτη*.", ["καταλαβαίνω"]),
+      A("___ καφές με γάλα είναι πολύ καλός.", "Ο", "Τον", "καφές", "Del café decís cómo es: es el sujeto de *είναι*. *καφές* conserva la *-ς*: *ο*.", ["είναι", "καλός"]),
+      B("Πίνω ___ καφέ χωρίς ζάχαρη.", "τον", "ο", "καφέ", "El café es lo que tomás: *καφές* → *τον καφέ*.", ["Πίνω"]),
+      A("___ κύριος θέλει ένα τσάι και ένα νερό.", "Ο", "Τον", "κύριος", "El señor es el que quiere: sujeto, *ο κύριος*.", ["θέλει"]),
+      B("Θέλουμε ___ λογαριασμό τώρα, παρακαλώ.", "τον", "ο", "λογαριασμό", "La cuenta es lo que pedís: acusativo. *λογαριασμός* → *τον λογαριασμό*.", ["Θέλουμε"]),
+      A("Πόσο κάνει ___ χυμός εδώ;", "ο", "τον", "χυμός", "«¿Cuánto sale el jugo?»: el jugo es el sujeto de *κάνει*. *χυμός*, con *-ς*: *ο*.", ["κάνει"]),
+      B("Η Κατερίνα τρώει με ___ Πέτρο.", "τον", "ο", "Πέτρο", "Detrás de *με* va siempre acusativo: *με τον Πέτρο*.", ["με"]),
+      A("Στην Αθήνα δουλεύει ___ Νίκος, όχι η Άννα.", "ο", "τον", "Νίκος", "El que trabaja en Atenas es Nikos: sujeto, *ο Νίκος*, aunque la oración empiece por el lugar.", ["δουλεύει", "Άννα"]),
+      B("Συγγνώμη, εσείς ξέρετε ___ δρόμο;", "τον", "ο", "δρόμο", "El camino es lo que sabés: *δρόμος* → *τον δρόμο*.", ["ξέρετε"]),
+      A("___ Κώστας μαθαίνει ελληνικά και αγγλικά.", "Ο", "Τον", "Κώστας", "Kostas es el que aprende: sujeto. Los masculinos en *-ας* también llevan *ο* y *-ς*.", ["μαθαίνει"]),
+      B("Η Μαρία ξέρει ___ Γιάννη από την Κρήτη.", "τον", "ο", "Γιάννη", "María conoce a Yanis: *Γιάννης* sin *-ς*, acusativo, *τον*. No hace falta ninguna «a».", ["ξέρει"]),
+      A("Τι πίνει ___ μπαμπάς, κρασί ή μπίρα;", "ο", "τον", "μπαμπάς", "El que toma es papá: sujeto, con *-ς*. Lo que toma es *τι*.", ["πίνει"]),
+      B("Εσύ έχεις ___ χάρτη τώρα;", "τον", "ο", "χάρτη", "El que tiene sos vos (*έχεις*); el mapa es lo tenido: *τον χάρτη*.", ["έχεις"]),
+      A("Από πού είναι ___ σερβιτόρος, από την Ιταλία;", "ο", "τον", "σερβιτόρος", "Preguntás de dónde es el mozo: él es el sujeto de *είναι*. Con *-ς*, *ο*.", ["είναι"]),
+      B("Χωρίς ___ Νίκο δεν τρώμε.", "τον", "ο", "Νίκο", "*χωρίς* (sin) pide acusativo, como *με*: *χωρίς τον Νίκο*.", ["Χωρίς"])
+    ] },
+
+    // En femenino el nombre no cambia: solo el papel en la oración decide.
+    // La forma sin -ν (τη) va donde la lección la pone; no es lo que se elige.
+    { id: "itin", week: 5, title: "η o την", sub: "el nombre queda igual: ¿hace la acción o la recibe?", items: [
+      A("Εδώ δουλεύει ___ Άννα με τον Νίκο.", "η", "την", "δουλεύει", "¿Quién trabaja acá? Anna: es el sujeto de *δουλεύει*, aunque venga detrás. Nominativo, *η*."),
+      B("Ο Γιάννης ξέρει καλά ___ Ελένη.", "την", "η", "Ο Γιάννης", "*Ο Γιάννης* ya es el sujeto: Eleni es la conocida, acusativo, *την*.", ["ξέρει"]),
+      A("Τον Κώστα ξέρει ___ Μαρία, όχι τον Νίκο.", "η", "τη", "Τον Κώστα", "*Τον Κώστα* es acusativo, así que el conocido es él y la que conoce es María: *η Μαρία*.", ["ξέρει", "Νίκο"]),
+      B("Θέλουμε ___ σαλάτα με τυρί.", "τη", "η", "Θέλουμε", "Nosotros queremos (*θέλουμε*); la ensalada es lo querido: *τη σαλάτα*."),
+      A("Είναι καλή ___ σαλάτα εδώ;", "η", "τη", "Είναι", "Con *είναι* no hay objeto: la ensalada es de lo que hablás. Sujeto, *η σαλάτα*.", ["καλή"]),
+      B("Πίνουμε ___ μπίρα με τυρί και ψωμί.", "την", "η", "Πίνουμε", "La cerveza es lo que tomamos: acusativo, *την μπίρα*."),
+      A("Τι διαβάζει ___ κυρία με το παιδί;", "η", "την", "διαβάζει", "La señora es la que lee; lo leído es *τι*. Sujeto: *η κυρία*."),
+      B("___ Άννα ξέρει ο Πέτρος, όχι τη Μαρία.", "Την", "Η", "ο Πέτρος", "El sujeto es *ο Πέτρος*, en nominativo: Anna, aunque vaya primera, es a quien conoce. *Την Άννα*.", ["ξέρει", "Μαρία"]),
+      A("Πόσο κάνει ___ μπίρα;", "η", "την", "κάνει", "«¿Cuánto sale la cerveza?»: la cerveza es el sujeto de *κάνει*. *η μπίρα*."),
+      B("Εσύ ξέρεις καλά ___ Αθήνα;", "την", "η", "ξέρεις", "El que conoce sos vos (*ξέρεις*); Atenas es lo conocido: *την Αθήνα*.", ["Εσύ"]),
+      A("Είναι μικρή ___ πόλη, αλλά πολύ ωραία.", "η", "την", "Είναι", "Decís cómo es la ciudad: con *είναι*, nominativo, *η πόλη*, aunque quede detrás.", ["μικρή", "ωραία"]),
+      B("Ο Κώστας τρώει με ___ Κατερίνα.", "την", "η", "με", "Detrás de *με* (con) va acusativo: *με την Κατερίνα*."),
+      A("Στον Πειραιά μένει ___ Ελένη, όχι στην Αθήνα.", "η", "την", "μένει", "¿Quién vive en el Pireo? Eleni: sujeto de *μένει*, *η Ελένη*."),
+      B("Έχω εδώ ___ καρέκλα και το τραπέζι.", "την", "η", "Έχω", "La silla es lo que tengo: *έχω* pide acusativo, *την καρέκλα*."),
+      A("___ μαμά πίνει τσάι χωρίς ζάχαρη.", "Η", "Τη", "πίνει", "Mamá es la que toma; lo que toma es *τσάι*. Sujeto: *η μαμά*.", ["τσάι"]),
+      B("Ο κύριος δεν θέλει ___ ζάχαρη, θέλει το γάλα.", "τη", "η", "Ο κύριος", "El que no quiere es *ο κύριος*: el azúcar es lo que no quiere, *τη ζάχαρη*.", ["θέλει"]),
+      A("Πού μένει τώρα ___ Σοφία;", "η", "τη", "μένει", "Sofía es la que vive en algún lado: sujeto de *μένει*, *η Σοφία*."),
+      B("Δεν καταλαβαίνω καλά ___ Κατερίνα.", "την", "η", "καταλαβαίνω", "El que no entiende soy yo (*καταλαβαίνω*); Katerina es a quien no entiendo: *την*."),
+      A("Δεν είναι εδώ ___ Δήμητρα, είναι στην Κρήτη.", "η", "τη", "είναι", "Dimitra es la que no está: con *είναι*, nominativo, *η Δήμητρα*."),
+      B("Συγγνώμη, πώς λένε ___ κυρία;", "την", "η", "λένε", "*πώς λένε…* es «¿cómo la llaman a…?»: los que llaman son otros y la señora va en acusativo, *την κυρία*.")
+    ] },
+
+    { id: "enas", week: 5, title: "ένας o έναν", sub: "un masculino: ¿sujeto (-ς) o lo que querés, tenés, pedís?", items: [
+      A("Εδώ μένει ___ φίλος από την Κρήτη.", "ένας", "έναν", "φίλος", "El amigo es el que vive acá: *φίλος*, con *-ς*, es sujeto y va con *ένας*.", ["μένει"]),
+      B("Έχω ___ φίλο στην Αθήνα.", "έναν", "ένας", "φίλο", "El amigo es lo que tenés: *φίλο*, sin *-ς*, acusativo, *έναν*.", ["Έχω"]),
+      A("___ κύριος θέλει τον λογαριασμό.", "Ένας", "Έναν", "κύριος", "El que quiere es el señor: *ένας κύριος*. Lo querido es *τον λογαριασμό*.", ["θέλει"]),
+      B("___ καφέ χωρίς ζάχαρη, παρακαλώ.", "Έναν", "Ένας", "καφέ", "Un pedido es «(quiero) un café»: acusativo aunque no digas *θέλω*.", ["παρακαλώ"]),
+      A("Ο Νίκος είναι ___ φίλος από το Μεξικό.", "ένας", "έναν", "φίλος", "Detrás de *είναι* va nominativo, no acusativo: *είναι ένας φίλος*.", ["Νίκος", "είναι"]),
+      B("Το παιδί θέλει ___ χυμό με ψωμί και τυρί.", "έναν", "ένας", "χυμό", "El que quiere es el chico; el jugo es lo querido: *χυμός* → *έναν χυμό*.", ["θέλει"]),
+      A("Είναι ___ μικρός δρόμος, αλλά πολύ ωραίος.", "ένας", "έναν", "μικρός δρόμος", "Con *είναι*, nominativo: el adjetivo y el nombre conservan la *-ς*, y va *ένας*.", ["είναι", "ωραίος"]),
+      B("Η Άννα ξέρει ___ άντρα από τη Χιλή.", "έναν", "ένας", "άντρα", "Anna es la que conoce; él es el conocido: *άντρας* → *έναν άντρα*.", ["ξέρει"]),
+      A("Πόσο κάνει ___ καφές με γάλα;", "ένας", "έναν", "καφές", "«¿Cuánto sale un café?»: el café es el sujeto. Acá no lo pedís, preguntás por él.", ["κάνει"]),
+      B("Συγγνώμη, έχετε ___ χάρτη εδώ;", "έναν", "ένας", "χάρτη", "El mapa es lo que tienen: *χάρτης* → *έναν χάρτη*.", ["Έχετε"]),
+      A("___ μικρός καφές κάνει δύο ευρώ.", "Ένας", "Έναν", "μικρός καφές", "El café es el que «hace» dos euros: sujeto, *ένας μικρός καφές*, todo con *-ς*.", ["κάνει"]),
+      B("Ο Πέτρος πίνει ___ καφέ και τρώει ένα γλυκό.", "έναν", "ένας", "καφέ", "Petros toma, el café es lo tomado: *έναν καφέ*.", ["πίνει"]),
+      A("Τώρα τρώει εδώ ___ κύριος από την Ισπανία.", "ένας", "έναν", "κύριος", "El señor es el que come, aunque venga después de *τρώει*: *κύριος*, con *-ς*, *ένας*.", ["τρώει"]),
+      B("Μαθαίνουμε ελληνικά με ___ κύριο από την Αθήνα.", "έναν", "ένας", "κύριο", "Detrás de *με* va acusativo: *με έναν κύριο*.", ["με"]),
+      A("___ φίλος και μία φίλη μένουν στην Κρήτη.", "Ένας", "Έναν", "φίλος", "Los dos son los que viven allá: sujeto. En femenino no se nota (*μία*); en masculino sí: *ένας*.", ["μένουν"]),
+      B("Τρώω με ___ φίλο και μία φίλη.", "έναν", "ένας", "φίλο", "*με* pide acusativo: *έναν φίλο*. *μία φίλη* también está en acusativo, pero no cambia."),
+      A("Εδώ μαθαίνει ισπανικά ___ άντρας από την Ιταλία.", "ένας", "έναν", "άντρας", "El que aprende es él: *άντρας*, con *-ς*, *ένας*. Lo aprendido es *ισπανικά*.", ["μαθαίνει"]),
+      B("Ένα τσάι και ___ χυμό, παρακαλώ.", "έναν", "ένας", "χυμό", "Es un pedido: acusativo. El té, neutro, no cambia (*ένα*); el jugo, masculino, sí (*έναν χυμό*).", ["παρακαλώ"]),
+      A("Και ___ μεγάλος χυμός πόσο κάνει;", "ένας", "έναν", "μεγάλος χυμός", "Preguntás cuánto sale el jugo: es el sujeto de *κάνει*. *ένας μεγάλος χυμός*.", ["κάνει"]),
+      B("Θέλω ___ μικρό χάρτη και ένα βιβλίο, παρακαλώ.", "έναν", "ένας", "μικρό χάρτη", "El mapa es lo que querés: adjetivo y nombre sin *-ς*, y *έναν*. El libro, neutro, no cambia.", ["θέλω", "παρακαλώ"])
+    ] },
+
+    // El hueco es el nombre: decide el verbo (o la preposición, o el artículo).
+    { id: "filos", week: 5, title: "φίλος o φίλο", sub: "un nombre masculino: ¿con -ς o sin -ς?", items: [
+      A("Ο Πέτρος είναι πολύ καλός ___, αλλά δεν ξέρει αγγλικά.", "σερβιτόρος", "σερβιτόρο", "είναι", "Detrás de *είναι* no hay objeto: lo que uno es va en nominativo, con *-ς*.", ["Πέτρος", "καλός"]),
+      B("Πίνω ___ με γάλα και ζάχαρη.", "καφέ", "καφές", "Πίνω", "Lo que tomás va en acusativo, también sin artículo: *πίνω καφέ*."),
+      A("Αυτό δεν είναι ___, είναι τσάι.", "καφές", "καφέ", "είναι", "«Esto no es café»: con *είναι* va nominativo, *καφές*."),
+      B("Δεν θέλω ___, θέλω νερό.", "χυμό", "χυμός", "θέλω", "Lo que querés (o no querés) va en acusativo: *χυμός* → *χυμό*."),
+      A("Πόσο κάνει εδώ ο μεγάλος ___;", "χυμός", "χυμό", "ο μεγάλος", "*ο* y *μεγάλος* están en nominativo: el nombre los acompaña, *χυμός*.", ["κάνει"]),
+      B("Έχουμε έναν καλό ___ στην Κρήτη.", "φίλο", "φίλος", "έναν καλό", "*έναν* y *καλό* ya perdieron la forma de sujeto: el nombre también, *φίλο*.", ["Έχουμε"]),
+      A("Ο κύριος Παπαδόπουλος είναι ___ στην Αθήνα.", "ταμίας", "ταμία", "είναι", "El oficio detrás de *είναι* va en nominativo y sin artículo: *είναι ταμίας*.", ["κύριος", "Παπαδόπουλος"]),
+      B("Γεια σου, με λένε ___!", "Γιώργο", "Γιώργος", "με λένε", "*με λένε* es «me llaman»: el nombre va en acusativo, sin *-ς*. *Με λένε Γιώργο*."),
+      A("Γεια σας, είμαι ο ___!", "Γιώργος", "Γιώργο", "είμαι ο", "Con *είμαι* no te llaman: sos. Nominativo, *ο Γιώργος*. Compará: *με λένε Γιώργο*."),
+      B("Η Άννα και η Ελένη ξέρουν τον ___.", "Κώστα", "Κώστας", "τον", "*τον* es acusativo: el nombre pierde la *-ς*, *τον Κώστα*.", ["ξέρουν"]),
+      A("Μένει εδώ ο ___ με τη Μαρία;", "Γιάννης", "Γιάννη", "Μένει", "Yanis es el que vive acá: sujeto de *μένει*, con *ο* y con *-ς*."),
+      B("Τρώμε με τον ___ και την Άννα.", "Πέτρο", "Πέτρος", "με τον", "*με* pide acusativo: *με τον Πέτρο*.", ["την"]),
+      A("Πού είναι τώρα ο ___;", "ήλιος", "ήλιο", "είναι", "Preguntás dónde está el sol: es el sujeto de *είναι*, *ο ήλιος*."),
+      B("Ένα νερό και έναν ___, παρακαλώ.", "καφέ", "καφές", "έναν", "Un pedido va en acusativo, y *έναν* te lo confirma: *έναν καφέ*.", ["παρακαλώ"]),
+      A("Εδώ ο ___ είναι μεγάλος, αλλά το σπίτι είναι μικρό.", "δρόμος", "δρόμο", "είναι μεγάλος", "De la calle decís cómo es: sujeto, *ο δρόμος είναι μεγάλος*, todo con *-ς*."),
+      B("Συγγνώμη, δεν ξέρω καλά τον ___.", "δρόμο", "δρόμος", "τον", "El camino es lo que no sabés: *τον* y sin *-ς*, *τον δρόμο*.", ["ξέρω"]),
+      A("Ο Αλέξης είναι ένας ___ από την Κέρκυρα.", "φίλος", "φίλο", "είναι ένας", "Detrás de *είναι* sigue el nominativo: *ένας φίλος*.", ["Αλέξης"]),
+      B("Η κυρία θέλει τώρα τον ___.", "λογαριασμό", "λογαριασμός", "τον", "La cuenta es lo que quiere la señora: *τον λογαριασμό*, sin *-ς*.", ["θέλει"]),
+      A("Το τσάι κάνει ένα ευρώ, αλλά ο ___ κάνει δύο.", "καφές", "καφέ", "κάνει", "El café es el que cuesta: sujeto de *κάνει*, *ο καφές*."),
+      B("Τώρα διαβάζουμε τον ___ με την Ελένη.", "χάρτη", "χάρτης", "τον", "El mapa es lo que leemos: *χάρτης* → *τον χάρτη*.", ["διαβάζουμε", "την"])
+    ] },
+
+    // ── Semana 6: el género del castellano no sirve ───────────────────────
+    { id: "stinsto", week: 6, title: "στην o στο", sub: "«en la, en el, a la, al»: ¿la palabra griega es femenina o neutra?", items: [
+      A("Πάω ___ τράπεζα με τα πόδια.", "στην", "στο", "τράπεζα", "En castellano es «el banco», pero en griego es *η τράπεζα*: femenino, *στην*."),
+      B("Πάω ___ φαρμακείο με τον Νίκο.", "στο", "στη", "φαρμακείο", "«La farmacia» es *το φαρμακείο*: termina en *-ο*, neutro, *στο*."),
+      A("Τώρα είμαι ___ δουλειά.", "στη", "στο", "δουλειά", "«El trabajo» es *η δουλειά*: femenino, *στη δουλειά*."),
+      B("Τώρα είμαι ___ σπίτι με τη Μαρία.", "στο", "στη", "σπίτι", "«La casa» es *το σπίτι*: termina en *-ι*, neutro, *στο*.", ["Μαρία"]),
+      A("Πάμε ___ θάλασσα με το λεωφορείο;", "στη", "στο", "θάλασσα", "«El mar» es *η θάλασσα*: femenino, *στη θάλασσα*."),
+      B("Πάμε ___ νησί με το πλοίο.", "στο", "στη", "νησί", "«La isla» es *το νησί*: neutro, *στο*."),
+      A("Τρώμε ___ ταβέρνα δίπλα στο λιμάνι.", "στην", "στο", "ταβέρνα", "*η ταβέρνα* es femenino: *στην*. El *στο* que sigue es del puerto, *το λιμάνι*.", ["λιμάνι"]),
+      B("Το κλειδί είναι ___ τραπέζι.", "στο", "στην", "τραπέζι", "«La mesa» es *το τραπέζι*: neutro, *στο*. No la confundas con *η τράπεζα*, el banco."),
+      A("Το ξενοδοχείο είναι κοντά ___ παραλία.", "στην", "στο", "παραλία", "*κοντά* va con *σε*, y *η παραλία* es femenino: *στην*. El hotel no decide nada."),
+      B("Η ταβέρνα είναι κοντά ___ λιμάνι.", "στο", "στη", "λιμάνι", "Manda el puerto, *το λιμάνι*, neutro: *στο*. La taberna es de lo que hablás."),
+      A("Το φαρμακείο είναι δίπλα ___ πλατεία.", "στην", "στο", "πλατεία", "Al lado de la plaza: *η πλατεία*, femenino, *στην*."),
+      B("Η Άννα δουλεύει ___ αεροδρόμιο.", "στο", "στην", "αεροδρόμιο", "*το αεροδρόμιο* termina en *-ο*: neutro, *στο*, trabaje quien trabaje."),
+      A("Το βιβλίο είναι ___ καρέκλα, όχι εδώ.", "στην", "στο", "καρέκλα", "*η καρέκλα* es femenino: *στην*. El libro, neutro, no cuenta: decide el lugar."),
+      B("Δεν μένω ___ χωριό, μένω μακριά.", "στο", "στη", "χωριό", "«El pueblo» es *το χωριό*, terminado en *-ό*: neutro, *στο*."),
+      A("Ο Κώστας είναι ___ πόρτα, πού είσαι εσύ;", "στην", "στο", "πόρτα", "*η πόρτα* termina en *-α*: femenino, *στην*."),
+      B("Ο Γιάννης διαβάζει ___ λεωφορείο.", "στο", "στη", "λεωφορείο", "*το λεωφορείο*, neutro: *στο*."),
+      A("Έχω ένα μικρό γραφείο ___ πόλη.", "στην", "στο", "πόλη", "*η πόλη* termina en *-η*: femenino, *στην*."),
+      B("Η κυρία Παπαδοπούλου είναι ___ γραφείο.", "στο", "στη", "γραφείο", "«La oficina» es *το γραφείο*: neutro, *στο*, aunque adentro esté una señora."),
+      A("Πάτε ___ Θεσσαλονίκη με το αυτοκίνητο;", "στη", "στο", "Θεσσαλονίκη", "Casi todas las ciudades griegas son femeninas: *η Θεσσαλονίκη*, *στη*."),
+      B("Ο Μαρτίν μένει ___ Μπουένος Άιρες.", "στο", "στην", "Μπουένος Άιρες", "Las ciudades extranjeras que no terminan como un femenino griego son neutras: *το Μπουένος Άιρες*, *στο*.")
+    ] },
+
+    // ── Semana 8: «su» se reparte según el dueño ──────────────────────────
+    { id: "toutis", week: 8, title: "του o της", sub: "«su»: ¿el dueño es él (o eso) o es ella?", items: [
+      A("Αυτός είναι ο Νίκος και αυτή είναι η αδελφή ___.", "του", "της", "Νίκος", "La hermana es de Nikos: el dueño es él, *του*. Que ella sea mujer no cuenta.", ["Αυτός"]),
+      B("Αυτή είναι η Άννα και αυτός είναι ο αδελφός ___.", "της", "του", "Άννα", "El hermano es de Anna: la dueña es ella, *της*, aunque *αδελφός* sea masculino.", ["Αυτή"]),
+      A("Ο παππούς αγαπάει πολύ τη γάτα ___.", "του", "της", "παππούς", "La gata es del abuelo: *του*. Mirá al dueño, no a la gata."),
+      B("Η γιαγιά μιλάει με τον σκύλο ___.", "της", "του", "γιαγιά", "El perro es de la abuela: *της*, aunque el perro sea masculino."),
+      A("Ο Κώστας ξυπνάει νωρίς και πάει στη δουλειά ___.", "του", "της", "Κώστας", "El trabajo (femenino en griego) es de Kostas: *του*."),
+      B("Η Ελένη είναι τριάντα χρονών και ο γιος ___ είναι πέντε.", "της", "του", "Ελένη", "El hijo es de Eleni: *ο γιος της*."),
+      A("Ο πατέρας μου και ο αδελφός ___ έχουν μία ταβέρνα.", "του", "της", "πατέρας", "El hermano de mi papá: el dueño es él, *του*."),
+      B("Η μητέρα μου και η αδελφή ___ μένουν στην Κρήτη.", "της", "του", "μητέρα", "La hermana de mi mamá: la dueña es ella, *της*."),
+      A("Το κινητό ___ είναι εδώ, αλλά πού είναι ο Γιάννης;", "του", "της", "Γιάννης", "El celular es de Yanis, aunque lo nombres después: *του*."),
+      B("Τα κλειδιά ___ είναι στο τραπέζι, αλλά η Μαρία δεν είναι εδώ.", "της", "του", "Μαρία", "Las llaves son de María, aunque la nombres después: *της*. Da lo mismo que sean una o varias."),
+      A("Δεν ξέρω τον Αλέξη, αλλά ξέρω τη μητέρα ___.", "του", "της", "Αλέξη", "La madre es la de Alexis: *του*, aunque la que conozco sea ella."),
+      B("Δεν ξέρω τη Σοφία, αλλά ξέρω τον πατέρα ___.", "της", "του", "Σοφία", "El padre es el de Sofía: *της*."),
+      A("Το παιδί περπατάει με τη μαμά ___.", "του", "της", "παιδί", "*το παιδί* es neutro, y el neutro comparte *του* con el masculino: *η μαμά του*, sea nene o nena."),
+      B("Η κόρη μου αγαπάει τον παππού ___.", "της", "του", "κόρη", "El abuelo es de mi hija: *της*."),
+      A("Ο γιος μου έχει το γραφείο ___ κοντά στην πλατεία.", "του", "της", "γιος", "La oficina es de mi hijo: *του*."),
+      B("Η κυρία Παπαδοπούλου είναι εδώ με τον άντρα ___.", "της", "του", "κυρία Παπαδοπούλου", "El marido es de la señora: *ο άντρας της*."),
+      A("Αυτός είναι ο σκύλος μου και αυτό είναι το σπίτι ___.", "του", "της", "σκύλος", "La casita es del perro, *ο σκύλος*: *του*.", ["Αυτός"]),
+      B("Η φίλη μου μένει μακριά από τη δουλειά ___.", "της", "του", "φίλη", "El trabajo es de mi amiga: *της*."),
+      A("Ο σερβιτόρος μιλάει ισπανικά με τη φίλη ___.", "του", "της", "σερβιτόρος", "La amiga (o novia) es del mozo: *του*."),
+      B("Η πόλη είναι μικρή, αλλά η πλατεία ___ είναι μεγάλη.", "της", "του", "πόλη", "Las cosas también son «él» o «ella»: la plaza es de *η πόλη*, femenino, *της*.", ["μικρή", "μεγάλη"])
+    ] },
+
+    // ── Semana 9: el acusativo plural ─────────────────────────────────────
+    { id: "oitous", week: 9, title: "οι o τους / τις", sub: "en plural: ¿hacen la acción o la reciben?", items: [
+      A("Εδώ μένουν ___ φίλοι μου.", "οι", "τους", "μένουν", "Tus amigos son los que viven acá: sujeto de *μένουν*, *οι φίλοι*, aunque vayan detrás.", ["φίλοι"]),
+      B("Ξέρω ___ φίλους σου από την Κρήτη.", "τους", "οι", "Ξέρω", "El que conoce soy yo; los amigos son los conocidos: *τους φίλους*.", ["φίλους"]),
+      A("Πόσο κάνουν ___ ντομάτες σήμερα;", "οι", "τις", "κάνουν", "Los tomates son los que cuestan: sujeto de *κάνουν*, *οι ντομάτες*."),
+      B("Αγοράζω ___ ντομάτες στην αγορά.", "τις", "οι", "Αγοράζω", "Los tomates son lo que compro: acusativo. *ντομάτες* no cambia, el artículo sí: *τις*."),
+      A("Δεν μου αρέσουν ___ ελιές.", "οι", "τις", "αρέσουν", "Las aceitunas son las que (no) gustan: con *αρέσουν* son el sujeto, *οι ελιές*, igual que en castellano."),
+      B("Η Άννα τρώει ___ ελιές με λίγο ψωμί.", "τις", "οι", "τρώει", "Anna come y las aceitunas son lo comido: *τις ελιές*.", ["Άννα"]),
+      A("Πού είναι ___ γονείς σου;", "οι", "τους", "είναι", "Con *είναι*, tus padres son el sujeto: *οι γονείς*. La palabra es igual en los dos casos: decide el verbo."),
+      B("Αγαπάμε πολύ ___ γονείς μας.", "τους", "οι", "Αγαπάμε", "Los que queremos somos nosotros; los padres son los queridos: *τους γονείς*."),
+      A("___ γυναίκες μιλάνε με τον σερβιτόρο.", "Οι", "Τις", "μιλάνε", "Las mujeres son las que hablan: sujeto de *μιλάνε*, *οι γυναίκες*."),
+      B("Σήμερα ο παππούς πληρώνει ___ μπίρες.", "τις", "οι", "ο παππούς", "El que paga es *ο παππούς*: las cervezas son lo pagado, *τις μπίρες*.", ["πληρώνει"]),
+      A("Είναι φρέσκες σήμερα ___ πατάτες;", "οι", "τις", "Είναι", "Preguntás cómo son las papas: con *είναι*, nominativo, *οι πατάτες*.", ["φρέσκες"]),
+      B("Δεν θέλω ___ πράσινες ντομάτες.", "τις", "οι", "θέλω", "Los tomates verdes son lo que no quiero: acusativo, *τις*."),
+      A("Στην πλατεία περπατάνε ___ φίλες μου.", "οι", "τις", "περπατάνε", "Las que caminan son mis amigas: sujeto detrás del verbo, *οι φίλες μου*."),
+      B("Ρωτάω ___ φίλες μου πού είναι η αγορά.", "τις", "οι", "Ρωτάω", "Yo pregunto y a quien le pregunto va en acusativo: *ρωτάω τις φίλες μου*."),
+      A("Δεν είναι ακριβοί ___ χυμοί εδώ.", "οι", "τους", "είναι", "Decís cómo son los jugos: nominativo, *οι χυμοί*.", ["ακριβοί", "χυμοί"]),
+      B("Μου αρέσει η πόλη, αλλά δεν ξέρω ___ δρόμους.", "τους", "οι", "ξέρω", "Las calles son lo que no conozco: *οι δρόμοι* → *τους δρόμους*.", ["δρόμους"]),
+      A("___ αδελφές σου ξέρουν ελληνικά;", "Οι", "Τις", "ξέρουν", "Las que saben son ellas: *ξέρουν*, en plural, tiene de sujeto a *οι αδελφές σου*."),
+      B("___ αδελφές σου ξέρει ο Νίκος, όχι τη μητέρα σου.", "Τις", "Οι", "ο Νίκος", "El que conoce es *ο Νίκος*, y el verbo está en singular: tus hermanas son las conocidas, *τις*.", ["ξέρει", "μητέρα"]),
+      A("Τι ώρα ξυπνάνε ___ γιοι σου;", "οι", "τους", "ξυπνάνε", "Los que se despiertan son tus hijos: sujeto, *οι γιοι σου*.", ["γιοι"]),
+      B("Ο Γιώργος μιλάει με ___ αδελφούς του.", "τους", "οι", "με", "*με* pide acusativo, también en plural: *με τους αδελφούς του*.", ["αδελφούς"])
+    ] },
+
+    // ── Semana 14: «lo, la» según la palabra griega ───────────────────────
+    { id: "tonto", week: 14, title: "τον o το", sub: "«lo, la»: ¿la cosa es masculina o neutra en griego?", items: [
+      A("Πού είναι ο χάρτης; Δεν ___ βρίσκω.", "τον", "το", "χάρτης", "*ο χάρτης* es masculino: «no lo encuentro» es *δεν τον βρίσκω*."),
+      B("Πού είναι το κλειδί; Δεν ___ βρίσκω.", "το", "τον", "κλειδί", "«La llave» es *το κλειδί*, neutro: *το*."),
+      A("Ο λογαριασμός είναι εδώ. ___ πληρώνω εγώ.", "Τον", "Το", "λογαριασμός", "«La cuenta» es *ο λογαριασμός*, masculino: *τον πληρώνω*."),
+      B("Ωραίο πορτοφόλι! Πού ___ αγόρασες;", "το", "τον", "πορτοφόλι", "«La billetera» es *το πορτοφόλι*, neutro: *το*.", ["Ωραίο"]),
+      A("Ο καφές σου είναι στο τραπέζι. Δεν ___ θέλεις;", "τον", "το", "καφές", "Lo que no querés es el café, *ο καφές*: *τον*. La mesa no cuenta."),
+      B("Το γάλα είναι στο τραπέζι. ___ θέλεις ή όχι;", "Το", "Τον", "γάλα", "*το γάλα* es neutro aunque termine en *-α*: *το*."),
+      A("Ο αριθμός σου; Ναι, ___ έχω στο κινητό μου.", "τον", "το", "αριθμός", "Lo que tengo es el número, *ο αριθμός*: *τον*. El celular es donde lo tengo."),
+      B("Το μήνυμά σου; Ναι, ___ διάβασα χθες.", "το", "τον", "μήνυμά", "«El mensaje» es *το μήνυμα*: las palabras en *-μα* son neutras, *το*."),
+      A("Ο Πέτρος δεν ήρθε ακόμα. ___ περιμένουμε στην πλατεία.", "Τον", "Το", "Πέτρος", "A Petros, *ο Πέτρος*, lo esperamos: *τον*."),
+      B("Το πλοίο είναι στο λιμάνι. ___ βλέπεις;", "Το", "Τον", "πλοίο", "«El barco» es masculino en castellano, pero *το πλοίο* es neutro: *το*."),
+      A("Αυτός ο χυμός είναι πολύ καλός. Πού ___ αγόρασες;", "τον", "το", "χυμός", "*ο χυμός* es masculino: *τον αγόρασες*.", ["Αυτός", "καλός"]),
+      B("Αυτό το κρέας είναι πολύ ακριβό. Δεν θα ___ πάρω.", "το", "τον", "κρέας", "*το κρέας* termina en *-ας*, pero es neutro: *το*.", ["Αυτό", "ακριβό"]),
+      A("Ο σκύλος μου βγήκε από το σπίτι και τώρα ___ ψάχνω.", "τον", "το", "σκύλος", "Busco al perro, *ο σκύλος*, no a la casa: *τον*."),
+      B("Έχασα ένα βιβλίο και τώρα ___ ψάχνω παντού.", "το", "τον", "βιβλίο", "Busco el libro, *το βιβλίο*: neutro, *το*.", ["ένα"]),
+      A("Ένας άνθρωπος περιμένει στην πόρτα, αλλά δεν ___ ξέρω.", "τον", "το", "άνθρωπος", "«La persona» es *ο άνθρωπος*, masculino: *δεν τον ξέρω*.", ["Ένας"]),
+      B("Το ξενοδοχείο είναι κοντά, αλλά δεν ___ βλέπω από εδώ.", "το", "τον", "ξενοδοχείο", "*το ξενοδοχείο* es neutro: *το*."),
+      A("Ο δρόμος είναι μικρός, αλλά ___ ξέρω καλά.", "τον", "το", "δρόμος", "«La calle» es *ο δρόμος*, masculino: *τον ξέρω*.", ["μικρός"]),
+      B("Αυτό το νησί είναι μικρό, αλλά θέλω να ___ δω.", "το", "τον", "νησί", "«La isla» es *το νησί*, neutro: *να το δω*.", ["Αυτό", "μικρό"]),
+      A("Ο αδελφός μου είναι στην Πάρο. Θα ___ δω το καλοκαίρι.", "τον", "το", "αδελφός", "A mi hermano, *ο αδελφός*, lo voy a ver: *τον*."),
+      B("Το πρόβλημα είναι μεγάλο, αλλά ___ κατάλαβα.", "το", "τον", "πρόβλημα", "«El problema» es *το πρόβλημα*: en *-μα*, neutro, *το*.", ["μεγάλο"])
+    ] },
+
+    // ── Semana 15: el genitivo ────────────────────────────────────────────
+    // Casi todos los nombres son de los que tienen igual el acusativo y el
+    // genitivo (Κώστα, πατέρα, Γιάννη…): la terminación no delata nada.
+    { id: "tontou", week: 15, title: "τον o του", sub: "¿lo que recibe la acción o «de», el dueño?", items: [
+      A("Ξέρω ___ πατέρα σου από το χωριό.", "τον", "του", "Ξέρω", "Tu papá es el conocido: *ξέρω* pide acusativo, *τον πατέρα*."),
+      B("Αυτό είναι το αυτοκίνητο ___ πατέρα μου.", "του", "τον", "το αυτοκίνητο", "«El auto de mi papá»: detrás de la cosa va el dueño, en genitivo, *του πατέρα μου*.", ["Αυτό"]),
+      A("Χθες είδα ___ Κώστα στην αγορά.", "τον", "του", "είδα", "Kostas es a quien viste: acusativo, *τον Κώστα*."),
+      B("Χθες φάγαμε στο σπίτι ___ Κώστα.", "του", "τον", "στο σπίτι", "«En la casa de Kostas»: el «de» lo pone el genitivo, *του Κώστα*."),
+      A("Περιμένουμε ___ γείτονα μπροστά στην πόρτα.", "τον", "του", "Περιμένουμε", "El vecino es a quien esperamos: *τον γείτονα*."),
+      B("Η κόρη ___ γείτονα μένει στο Μεξικό.", "του", "τον", "Η κόρη", "«La hija del vecino»: genitivo, *του γείτονα*."),
+      A("Το παιδί αγαπάει πολύ ___ παππού.", "τον", "του", "αγαπάει", "El abuelo es el querido: acusativo, *τον παππού*."),
+      B("Πότε είναι τα γενέθλια ___ παππού;", "του", "τον", "τα γενέθλια", "«El cumpleaños del abuelo»: *του παππού*. *παππού* es igual en los dos casos; el artículo, no."),
+      A("Έβαλα το βιβλίο κάτω από ___ καναπέ.", "τον", "του", "από", "«Debajo del sofá» no es un «de» de dueño: *από* pide acusativo, *τον καναπέ*.", ["κάτω"]),
+      B("Ο αδελφός ___ Γιάννη είναι ταμίας.", "του", "τον", "Ο αδελφός", "«El hermano de Yanis»: genitivo, *του Γιάννη*."),
+      A("Το Σάββατο πάω στο μουσείο με ___ Γιάννη.", "τον", "του", "με", "*με* (con) pide acusativo: *με τον Γιάννη*."),
+      B("Τίνος είναι το πορτοφόλι; ___ άντρα σου;", "Του", "Τον", "Τίνος", "*Τίνος* pregunta de quién es: se contesta en genitivo, *του άντρα σου*."),
+      A("Εγώ ξέρω ___ άντρα της Ελένης.", "τον", "του", "ξέρω", "El marido es el conocido, *τον άντρα*; la dueña del «de» es Eleni, *της Ελένης*.", ["Εγώ"]),
+      B("Η Μαρία ξέρει την αδελφή ___ Αλέξη.", "του", "τον", "την αδελφή", "María conoce a la hermana; Alexis solo dice de quién es hermana: *του Αλέξη*.", ["ξέρει"]),
+      A("Διαβάζω ___ χάρτη της πόλης.", "τον", "του", "Διαβάζω", "El mapa es lo que leés: *τον χάρτη*. «De la ciudad» es *της πόλης*."),
+      B("Δεν ξέρω το όνομα ___ ταμία.", "του", "τον", "το όνομα", "Lo que no sé es el nombre; «del cajero» es genitivo: *του ταμία*.", ["ξέρω"]),
+      A("Ξέρει η μητέρα σου ___ Κώστα;", "τον", "του", "Ξέρει", "La que conoce es *η μητέρα σου*; Kostas es el conocido, no el dueño de nada: acusativo, *τον Κώστα*."),
+      B("Το γραφείο ___ κυρίου Παπαδόπουλου είναι δεξιά.", "του", "τον", "Το γραφείο", "«La oficina del señor Papadópulos»: genitivo, *του κυρίου*.", ["κυρίου", "Παπαδόπουλου"]),
+      A("Δεν θα πάμε στο πάρτι χωρίς ___ Γιάννη.", "τον", "του", "χωρίς", "*χωρίς* (sin) pide acusativo: *χωρίς τον Γιάννη*."),
+      B("Οι γονείς ___ Κώστα έχουν μία ταβέρνα.", "του", "τον", "Οι γονείς", "«Los padres de Kostas»: el dueño del «de» va en genitivo, *του Κώστα*.")
+    ] },
+
+    { id: "tintis", week: 15, title: "την Άννα o της Άννας", sub: "un femenino: ¿acusativo o genitivo («de»)?", items: [
+      A("Περιμένω ___ στην πλατεία.", "την Άννα", "της Άννας", "Περιμένω", "Anna es a quien espero: acusativo, *την Άννα*."),
+      B("Το διαμέρισμα ___ έχει μεγάλο μπαλκόνι.", "της Άννας", "την Άννα", "Το διαμέρισμα", "«El departamento de Anna»: genitivo. El femenino suma una *-ς*: *της Άννας*."),
+      A("Χθες είδε ο γιος μου ___ στον δρόμο.", "τη Μαρία", "της Μαρίας", "είδε", "El que vio es *ο γιος μου*; María es a quien vio: acusativo, *τη Μαρία*, sin *-ς*."),
+      B("Χθες ήταν τα γενέθλια ___.", "της Μαρίας", "τη Μαρία", "τα γενέθλια", "«El cumpleaños de María»: genitivo, *της Μαρίας*."),
+      A("Θα πάω στο πάρτι με ___.", "την αδελφή μου", "της αδελφής μου", "με", "*με* pide acusativo: *με την αδελφή μου*."),
+      B("Το αυτοκίνητο ___ είναι άσπρο.", "της αδελφής μου", "την αδελφή μου", "Το αυτοκίνητο", "«El auto de mi hermana»: el dueño va en genitivo, *της αδελφής μου*."),
+      A("Ψάχνω ___ παντού, αλλά δεν τη βρίσκω.", "την τσάντα μου", "της τσάντας μου", "Ψάχνω", "La cartera es lo que busco: acusativo, *την τσάντα μου*.", ["βρίσκω"]),
+      B("Πού έβαλες το κλειδί ___;", "της πόρτας", "την πόρτα", "το κλειδί", "«La llave de la puerta»: genitivo, *της πόρτας*."),
+      A("Δεν ξέρω καλά ___.", "την πόλη", "της πόλης", "ξέρω", "La ciudad es lo que no conozco: *την πόλη*."),
+      B("Δεν ξέρω καλά τους δρόμους ___.", "της πόλης", "την πόλη", "τους δρόμους", "Lo que no conozco son las calles; «de la ciudad» va en genitivo: *της πόλης*.", ["ξέρω"]),
+      A("Το καλοκαίρι βοηθάω ___ στον κήπο.", "τη γιαγιά", "της γιαγιάς", "βοηθάω", "La abuela es a quien ayudo: *τη γιαγιά*."),
+      B("Ο κήπος ___ είναι μικρός, αλλά ωραίος.", "της γιαγιάς", "τη γιαγιά", "Ο κήπος", "«El jardín de la abuela»: genitivo, *της γιαγιάς*.", ["μικρός", "ωραίος"]),
+      A("Μπορείς να ρωτήσεις ___ πού είναι η τράπεζα;", "την κυρία", "της κυρίας", "ρωτήσεις", "En castellano es «preguntarle **a**», pero *ρωτάω* lleva acusativo: *την κυρία*."),
+      B("Τίνος είναι τα γυαλιά; Είναι ___;", "της μητέρας σου", "τη μητέρα σου", "Τίνος", "*Τίνος* pregunta de quién: se contesta en genitivo, *της μητέρας σου*."),
+      A("Εμείς μένουμε απέναντι από ___.", "την τράπεζα", "της τράπεζας", "από", "«Enfrente del banco» no lleva genitivo: *από* pide acusativo, *την τράπεζα*.", ["απέναντι"]),
+      B("Η πόρτα ___ είναι πράσινη.", "της κουζίνας", "την κουζίνα", "Η πόρτα", "«La puerta de la cocina»: genitivo, *της κουζίνας*."),
+      A("Δεν κατάλαβα ___ στο μήνυμά σου.", "την ημερομηνία", "της ημερομηνίας", "κατάλαβα", "La fecha es lo que no entendí: acusativo, *την ημερομηνία*."),
+      B("Ο αριθμός ___ είναι στο κινητό μου.", "της Ελένης", "την Ελένη", "Ο αριθμός", "«El número de Eleni»: *η Ελένη* → *της Ελένης*."),
+      A("Χωρίς ___ δεν μπορώ να δουλέψω.", "την Ελένη", "της Ελένης", "Χωρίς", "*χωρίς* pide acusativo: *χωρίς την Ελένη*."),
+      B("Η γειτονιά ___ έχει δύο ταβέρνες.", "της Σοφίας", "τη Σοφία", "Η γειτονιά", "«El barrio de Sofía»: genitivo, *της Σοφίας*.")
+    ] },
+
+    // Quedan afuera los pares que valen los dos (πάνω σε/από, μπροστά σε/από,
+    // δίπλα σε/από, απέναντι από/σε, πάω σε/από).
+    { id: "seapo", week: 15, title: "σε o από", sub: "¿estar adentro, cerca, en? ¿O irse, estar lejos, debajo, detrás?", items: [
+      A("Τα κλειδιά είναι μέσα ___ τσάντα μου.", "στην", "από την", "μέσα", "«Adentro **de**» es *μέσα σε*: *μέσα στην τσάντα*."),
+      B("Το εισιτήριό σου είναι κάτω ___ βιβλίο.", "από το", "στο", "κάτω", "«Debajo de» es *κάτω από*: *κάτω από το βιβλίο*."),
+      A("Το σπίτι μου είναι κοντά ___ πλατεία.", "στην", "από την", "κοντά", "«Cerca **de**» es *κοντά σε*: el «de» del castellano engaña."),
+      B("Το χωριό είναι μακριά ___ πόλη.", "από την", "στην", "μακριά", "«Lejos de» es *μακριά από*: *από την πόλη*."),
+      A("Κάθομαι ανάμεσα ___ Μαρία και στον Νίκο.", "στη", "από τη", "ανάμεσα", "«Entre… y…» es *ανάμεσα σε… και σε…*: *στη Μαρία και στον Νίκο*.", ["στον"]),
+      B("Το φαρμακείο είναι πίσω ___ τράπεζα.", "από την", "στην", "πίσω", "«Detrás de» es *πίσω από*: *πίσω από την τράπεζα*."),
+      A("Μένουμε ___ διαμέρισμα του Πέτρου.", "στο", "από το", "Μένουμε", "*μένω* es vivir **en**: *στο διαμέρισμα*."),
+      B("Σε περιμένω έξω ___ σπίτι σου.", "από το", "στο", "έξω", "«Afuera de» es *έξω από*: *έξω από το σπίτι σου*."),
+      A("Σήμερα θέλω να μείνω ___ σπίτι.", "στο", "από το", "μείνω", "Quedarse es *μένω σε*: *να μείνω στο σπίτι*."),
+      B("Ο Νίκος φεύγει ___ γραφείο στις πέντε.", "από το", "στο", "φεύγει", "*φεύγω* es irse **de** un lugar: *από το γραφείο*."),
+      A("Ο παππούς κάθεται ___ μπαλκόνι και διαβάζει.", "στο", "από το", "κάθεται", "Está sentado **en** el balcón: *κάθομαι σε*, *στο μπαλκόνι*."),
+      B("Στις οκτώ βγήκαμε ___ σπίτι και πήγαμε στην πλατεία.", "από το", "στο", "βγήκαμε", "*βγαίνω από* es salir **de**: *βγήκαμε από το σπίτι*. A la plaza, en cambio, fuimos: *στην*.", ["πήγαμε", "στην"]),
+      A("Υπάρχει ψυγείο ___ δωμάτιο;", "στο", "από το", "Υπάρχει", "«¿Hay heladera **en** la pieza?»: el lugar donde hay algo va con *σε*, *στο δωμάτιο*."),
+      B("Πλένομαι πάντα πριν ___ πρωινό.", "από το", "στο", "πριν", "«Antes de» + sustantivo es *πριν από*: *πριν από το πρωινό*."),
+      A("Το αυτοκίνητο είναι μέσα ___ πλοίο.", "στο", "από το", "μέσα", "*μέσα σε*: *μέσα στο πλοίο*, «adentro del barco»."),
+      B("Το πλοίο έφυγε ___ Πειραιά στις επτά.", "από τον", "στον", "έφυγε", "El barco salió **del** Pireo: *φεύγω από*."),
+      A("Το ξενοδοχείο είναι ανάμεσα ___ τράπεζα και στο φαρμακείο.", "στην", "από την", "ανάμεσα", "*ανάμεσα* va con *σε* las dos veces: *στην τράπεζα και στο φαρμακείο*.", ["στο"]),
+      B("Η γάτα κοιμάται πίσω ___ ψυγείο.", "από το", "στο", "πίσω", "*πίσω από*: la gata está **detrás de** la heladera."),
+      A("Μένω κοντά ___ γονείς μου.", "στους", "από τους", "κοντά", "Cerca de alguien, también con *σε*: *κοντά στους γονείς μου*."),
+      B("Μένουμε μακριά ___ γονείς μας.", "από τους", "στους", "μακριά", "Lejos de alguien, con *από*: *μακριά από τους γονείς μας*.")
+    ] },
+
+    // ── Semana 16: el objeto directo y el indirecto ───────────────────────
+    // Los de με no llevan un sustantivo delante: «η γιαγιά μου αγαπάει» se
+    // leería como «mi abuela quiere».
+    { id: "memou", week: 16, title: "με o μου", sub: "«me»: ¿me (a mí, directo) o me… algo (a mí, indirecto)?", items: [
+      A("Τώρα ___ περιμένει ο Νίκος στον σταθμό.", "με", "μου", "περιμένει", "Esperar **a** alguien: yo soy el esperado, objeto directo, *με*."),
+      B("Ο Νίκος ___ έστειλε ένα μήνυμα.", "μου", "με", "έστειλε", "Lo mandado es el mensaje; yo soy a quién: *μου*.", ["μήνυμα"]),
+      A("Εσύ ___ αγαπάς πολύ;", "με", "μου", "αγαπάς", "El querido soy yo: objeto directo, *με αγαπάς*."),
+      B("Η γιαγιά ___ έδωσε λίγα χρήματα.", "μου", "με", "έδωσε", "Dio plata, y me la dio a mí: *δίνω* pide *μου*.", ["χρήματα"]),
+      A("Δεν ___ καταλαβαίνεις ποτέ!", "με", "μου", "καταλαβαίνεις", "El (no) entendido soy yo: objeto directo, *με*."),
+      B("Δεν ___ αρέσει αυτή η τούρτα.", "μου", "με", "αρέσει", "*αρέσει* va siempre con *μου*: «me gusta» es «gusta a mí»."),
+      A("Μπορείς να ___ βοηθήσεις με τη βαλίτσα;", "με", "μου", "βοηθήσεις", "Ayudar **a** alguien, en griego, es objeto directo: *να με βοηθήσεις*."),
+      B("Μπορείς να ___ δανείσεις είκοσι ευρώ;", "μου", "με", "δανείσεις", "Lo prestado son los veinte euros; yo soy a quién: *μου*.", ["ευρώ"]),
+      A("Χθες ___ ρώτησε η Ελένη πού μένω.", "με", "μου", "ρώτησε", "¡Ojo! «Me preguntó» parece indirecto, pero *ρωτάω* lleva objeto directo: *με ρώτησε*."),
+      B("Χθες ___ είπε η Ελένη πού μένει.", "μου", "με", "είπε", "*λέω* dice algo **a** alguien: *μου είπε*. *ρωτάω*, en cambio, va con *με*."),
+      A("Χθες ___ είδε η Άννα στην αγορά.", "με", "μου", "είδε", "El visto soy yo: *με είδε*."),
+      B("Χθες ___ έδειξε η Άννα το διαμέρισμά της.", "μου", "με", "έδειξε", "Lo mostrado es el departamento; yo soy a quién: *μου έδειξε*.", ["διαμέρισμά"]),
+      A("___ ψάχνει ο σερβιτόρος; Εδώ είμαι.", "Με", "Μου", "ψάχνει", "El buscado soy yo: *με ψάχνει*."),
+      B("___ χρωστάς δέκα ευρώ, θυμάσαι;", "Μου", "Με", "χρωστάς", "Lo debido son los diez euros; a quién, a mí: *μου χρωστάς*.", ["ευρώ"]),
+      A("Εμένα ___ λένε Πέτρο, εσένα;", "με", "μου", "λένε", "*με λένε* es «me llaman»: el llamado soy yo, objeto directo. *μου λένε* sería «me dicen (algo)».", ["Εμένα"]),
+      B("Αύριο θα ___ φέρει τα βιβλία ο Κώστας.", "μου", "με", "φέρει", "Trae los libros, y me los trae a mí: *μου φέρει*.", ["βιβλία"]),
+      A("Δεν ___ ξέρετε, αλλά είμαι ο γιος της Μαρίας.", "με", "μου", "ξέρετε", "El conocido (o no) soy yo: *δεν με ξέρετε*."),
+      B("Στο πάρτι ___ χάρισαν ένα ωραίο βιβλίο.", "μου", "με", "χάρισαν", "Lo regalado es el libro; a quién, a mí: *μου χάρισαν*.", ["βιβλίο"]),
+      A("Από εδώ δεν ___ ακούει ο Γιώργος.", "με", "μου", "ακούει", "Yo soy el que no es escuchado: *με ακούει*, objeto directo."),
+      B("Γιατί δεν ___ μιλάς σήμερα;", "μου", "με", "μιλάς", "Hablarle **a** alguien es indirecto: *μου μιλάς*.")
+    ] },
+
+    { id: "lole", week: 16, title: "τον o του (lo, le)", sub: "«lo» o «le»: ¿a él lo… o a él le… algo?", items: [
+      A("Ο Πέτρος είναι στην πλατεία. ___ βλέπεις;", "Τον", "Του", "βλέπεις", "«¿Lo ves?»: objeto directo, *τον*."),
+      B("Ο Πέτρος έχει γενέθλια. ___ έστειλες μήνυμα;", "Του", "Τον", "έστειλες", "«¿Le mandaste un mensaje?»: lo mandado es el mensaje, él es a quién. *του*.", ["μήνυμα"]),
+      A("Δεν ξέρω πού μένει ο Γιάννης. Θα ___ ρωτήσω αύριο.", "τον", "του", "ρωτήσω", "En castellano es «**le** voy a preguntar», pero *ρωτάω* lleva objeto directo: *τον ρωτάω*."),
+      B("Ο Γιάννης δεν ξέρει πού μένω. Θα ___ το πω αύριο.", "του", "τον", "πω", "«Se lo voy a decir»: *το* es lo dicho y *του*, a quién."),
+      A("Ο παππούς είναι κουρασμένος. Πρέπει να ___ βοηθήσουμε.", "τον", "του", "βοηθήσουμε", "*βοηθάω* (ayudar) lleva objeto directo: *να τον βοηθήσουμε*."),
+      B("Ο παππούς έχει γιορτή. Πρέπει να ___ φέρουμε ένα γλυκό.", "του", "τον", "φέρουμε", "Traemos el postre; él es a quién: *να του φέρουμε*.", ["ένα", "γλυκό"]),
+      A("Πού είναι ο Νίκος; Μισή ώρα ___ περιμένουμε εδώ.", "τον", "του", "περιμένουμε", "«Lo esperamos»: objeto directo, *τον*."),
+      B("Ο Νίκος δεν έχει λεφτά. ___ δάνεισα δέκα ευρώ.", "Του", "Τον", "δάνεισα", "«Le presté»: lo prestado son los euros, a quién es él. *του*.", ["ευρώ"]),
+      A("Αυτός είναι ο Γιώργος. ___ γνώρισα πέρσι στην Κρήτη.", "Τον", "Του", "γνώρισα", "«Lo conocí»: el conocido es él, *τον*."),
+      B("Αυτός είναι ο Γιώργος. ___ χρωστάω είκοσι ευρώ.", "Του", "Τον", "χρωστάω", "«Le debo veinte euros»: a quién, *του*.", ["ευρώ"]),
+      A("Ο σκύλος μου βγήκε στον δρόμο και τώρα ___ ψάχνω.", "τον", "του", "ψάχνω", "«Lo busco»: *ψάχνω* lleva objeto directo, *τον*."),
+      B("Ο σκύλος μου είναι κουρασμένος, αλλά ___ αρέσει η βόλτα.", "του", "τον", "αρέσει", "«Le gusta»: *αρέσει* va con *του*."),
+      A("Ο μπαμπάς είναι στο μπαλκόνι, αλλά δεν ___ ακούω.", "τον", "του", "ακούω", "«No lo escucho»: objeto directo, *τον ακούω*."),
+      B("Ο μπαμπάς είναι στο μπαλκόνι, αλλά δεν ___ μιλάω.", "του", "τον", "μιλάω", "«No le hablo»: *μιλάω* a alguien, *του μιλάω*."),
+      A("Ο Αλέξης έχει πρόβλημα, αλλά δεν ___ καταλαβαίνω.", "τον", "του", "καταλαβαίνω", "«No lo entiendo»: el no entendido es él, *τον*."),
+      B("Ο Αλέξης περιμένει, αλλά δεν ___ έφερα τα βιβλία.", "του", "τον", "έφερα", "«No le traje los libros»: lo traído son los libros; a quién, *του*.", ["βιβλία"]),
+      A("Ο γείτονας έφυγε. ___ είδα με μία βαλίτσα.", "Τον", "Του", "είδα", "«Lo vi»: objeto directo, *τον*."),
+      B("Ήρθε ο γείτονας και ___ έδειξα τον κήπο.", "του", "τον", "έδειξα", "«Le mostré el jardín»: lo mostrado es *τον κήπο*; a quién, *του*.", ["κήπο"]),
+      A("Έχω έναν γιο και ___ αγαπάω πολύ.", "τον", "του", "αγαπάω", "«Lo quiero mucho»: el querido es él, *τον*.", ["έναν"]),
+      B("Έχω έναν γιο και ___ αγόρασα ένα κινητό.", "του", "τον", "αγόρασα", "«Le compré un celular»: lo comprado es el celular, para quién es *του*.", ["έναν", "ένα", "κινητό"])
+    ] },
+
+    // ── Semana 17: prohibir ───────────────────────────────────────────────
+    // Con μην solo hay formas que no existen con δεν (πιεις, κόψεις…) o un
+    // να delante; con πάτε o περιμένεις solas valdrían las dos.  Detrás de μην,
+    // vocal o κ, π, τ, ξ, ψ: ahí la ν se escribe siempre (nada de μη/μην φας).
+    { id: "denmin", week: 17, title: "δεν o μην", sub: "¿contás algo que no es o pedís que no pase?", items: [
+      A("___ θυμάμαι πού έβαλα τα γυαλιά μου.", "Δεν", "Μην", "θυμάμαι", "Contás un hecho, en presente: *δεν θυμάμαι*."),
+      B("___ ξεχάσεις τα γυαλιά σου!", "Μην", "Δεν", "ξεχάσεις", "«¡No te olvides!»: prohibís, con la forma de *να* (*ξεχάσεις*). *μην*."),
+      A("Αύριο ___ θα ξυπνήσω νωρίς.", "δεν", "μην", "θα", "Con *θα*, siempre *δεν*, y va delante: *δεν θα ξυπνήσω*."),
+      B("Αύριο μπορείς να ___ ξυπνήσεις νωρίς.", "μην", "δεν", "να", "Después de *να*, «no» es *μην*: *να μην ξυπνήσεις*."),
+      A("Γιατί ___ έρχεσαι μαζί μας;", "δεν", "μην", "έρχεσαι", "Preguntás por un hecho, en presente: *δεν έρχεσαι*. No le estás prohibiendo nada."),
+      B("___ έρθεις ακόμα, το φαγητό δεν είναι έτοιμο.", "Μην", "Δεν", "έρθεις", "*έρθεις* es la forma de *να*, no el presente (*έρχεσαι*): le pedís que no venga, *μην έρθεις*."),
+      A("Ο Γιάννης ___ θέλει να πάει στη δουλειά.", "δεν", "μην", "θέλει", "Negás *θέλει*, un presente: *δεν*. El *να* viene después."),
+      B("Θέλω να ___ πας στη δουλειά σήμερα.", "μην", "δεν", "να", "Lo negado está después de *να*: «quiero que no vayas», *να μην πας*."),
+      A("Χθες το βράδυ ___ άνοιξα το παράθυρο.", "δεν", "μην", "άνοιξα", "Un pasado se niega con *δεν*: *δεν άνοιξα*.", ["Χθες"]),
+      B("Παιδιά, ___ ανοίξετε το παράθυρο!", "μην", "δεν", "ανοίξετε", "«¡Chicos, no abran!»: prohibición, *μην* + la forma de *να*."),
+      A("Το κρέας ___ έχει αλάτι!", "δεν", "μην", "έχει", "Decís cómo es la cosa: *δεν έχει*. Con «!» y todo, no prohibís nada."),
+      B("___ αγοράσεις κρέας, έχουμε ψάρι.", "Μην", "Δεν", "αγοράσεις", "*αγοράσεις* sola, sin *θα*, es la forma de *να*: «no compres», *μην αγοράσεις*."),
+      A("Αυτό το κρασί ___ μου αρέσει πολύ.", "δεν", "μην", "αρέσει", "Un hecho en presente: *δεν μου αρέσει*. El pronombre queda en el medio."),
+      B("Είναι η μπίρα του Νίκου, ___ την πιεις!", "μην", "δεν", "πιεις", "«¡No te la tomes!»: *μην* + *πιεις*, y el pronombre va delante del verbo."),
+      A("Ο φούρνος ___ ανοίγει την Κυριακή.", "δεν", "μην", "ανοίγει", "Contás un hecho: la panadería no abre. *δεν ανοίγει*."),
+      B("Πρέπει να ___ πείτε τίποτα στον Κώστα.", "μην", "δεν", "να", "Después de *να*, *μην*: *να μην πείτε τίποτα*.", ["τίποτα"]),
+      A("Εμείς ___ πήγαμε στο πάρτι της Σοφίας.", "δεν", "μην", "πήγαμε", "Un hecho pasado: *δεν πήγαμε*."),
+      B("___ κόψεις το ψωμί με αυτό το μαχαίρι.", "Μην", "Δεν", "κόψεις", "*κόψεις* es la forma de *να* (el presente es *κόβεις*): prohibís, *μην κόψεις*."),
+      A("Μαμά, ___ πεινάω τώρα!", "δεν", "μην", "πεινάω", "Contás cómo estás: *δεν πεινάω*."),
+      B("Μαμά, ___ κλείσεις την πόρτα, έρχομαι!", "μην", "δεν", "κλείσεις", "«¡No cierres!»: *μην* + la forma de *να*, *κλείσεις*.", ["έρχομαι"])
+    ] },
+
+    // ── Semana 18 ─────────────────────────────────────────────────────────
+    { id: "poios", week: 18, title: "ποιος o ποιον", sub: "«quién»: ¿el que hace o a quién (con quién, de quién)?", items: [
+      A("___ έφαγε το γλυκό μου;", "Ποιος", "Ποιον", "έφαγε", "Buscás al que comió: sujeto, *ποιος*. Lo comido es el postre."),
+      B("___ είδες στο νοσοκομείο;", "Ποιον", "Ποιος", "είδες", "El que vio sos vos (*είδες*); preguntás a quién viste: *ποιον*."),
+      A("___ είναι ο γιατρός σου;", "Ποιος", "Ποιον", "είναι", "Con *είναι* no hay objeto: nominativo, *ποιος*."),
+      B("Με ___ θα πας στο νησί;", "ποιον", "ποιος", "Με", "Detrás de *με* va acusativo: «¿con quién?» es *με ποιον;*"),
+      A("___ σου έδωσε αυτή την κάρτα;", "Ποιος", "Ποιον", "έδωσε", "Buscás al que la dio: sujeto, *ποιος*."),
+      B("___ περιμένει η γιαγιά στον σταθμό;", "Ποιον", "Ποιος", "η γιαγιά", "La que espera es *η γιαγιά*, en nominativo; preguntás a quién espera: *ποιον*.", ["περιμένει"]),
+      A("___ πήρε τα κλειδιά μου από εδώ;", "Ποιος", "Ποιον", "πήρε", "Buscás al que las agarró: *ποιος πήρε*."),
+      B("___ ξέρει ο Νίκος στη Θεσσαλονίκη;", "Ποιον", "Ποιος", "ο Νίκος", "El que conoce ya está dicho, *ο Νίκος*: «¿a quién conoce?», *ποιον*.", ["ξέρει"]),
+      A("___ θέλει καφέ με λίγο γάλα;", "Ποιος", "Ποιον", "θέλει", "Buscás al que quiere; lo querido es *καφέ*. Sujeto: *ποιος*.", ["καφέ"]),
+      B("___ θέλεις να καλέσεις στο πάρτι;", "Ποιον", "Ποιος", "καλέσεις", "El que invita sos vos; el invitado es por quien preguntás: *ποιον*.", ["θέλεις"]),
+      A("___ οδηγεί το αυτοκίνητο του Πέτρου;", "Ποιος", "Ποιον", "οδηγεί", "Preguntás por el que maneja: sujeto, *ποιος*."),
+      B("Από ___ πήρες αυτό το δώρο;", "ποιον", "ποιος", "Από", "*από* pide acusativo: «¿de quién lo recibiste?», *από ποιον;*"),
+      A("___ γιατρός δουλεύει σήμερα στο νοσοκομείο;", "Ποιος", "Ποιον", "δουλεύει", "El médico es el que trabaja: *ποιος γιατρός*, los dos en nominativo.", ["γιατρός"]),
+      B("Σε ___ γιατρό πήγες χθες;", "ποιον", "ποιος", "Σε", "*σε* pide acusativo: *σε ποιον γιατρό*, los dos juntos.", ["γιατρό"]),
+      A("___ ζει σε αυτό το σπίτι;", "Ποιος", "Ποιον", "ζει", "Preguntás por el que vive ahí: sujeto de *ζει*, *ποιος*."),
+      B("___ βοήθησες χθες με τις βαλίτσες;", "Ποιον", "Ποιος", "βοήθησες", "El que ayudó sos vos; *βοηθάω* lleva objeto directo: *ποιον βοήθησες;*"),
+      A("___ ξέρει πού είναι το νοσοκομείο;", "Ποιος", "Ποιον", "ξέρει", "Buscás a alguien que sepa: es el sujeto, *ποιος ξέρει*."),
+      B("Και ___ αγαπάει τώρα η Ελένη;", "ποιον", "ποιος", "η Ελένη", "La que quiere es *η Ελένη*, en nominativo: preguntás a quién quiere, *ποιον*.", ["αγαπάει"]),
+      A("___ άργησε στο μάθημα σήμερα;", "Ποιος", "Ποιον", "άργησε", "Preguntás por el que llegó tarde: *ποιος*."),
+      B("Για ___ είναι αυτό το φάρμακο;", "ποιον", "ποιος", "Για", "*για* pide acusativo: «¿para quién?», *για ποιον;* Aunque el verbo sea *είναι*.", ["είναι"])
+    ] },
+
+    // Los -μα piden vocabulario (σώμα, γράμμα): por eso no va en la 15.
+    { id: "matamatos", week: 18, title: "μαθήματα o μαθήματος", sub: "las palabras en -μα: ¿son varias o es «del»?", items: [
+      A("Σήμερα έχω δύο ___ με τον Πέτρο.", "μαθήματα", "μαθήματος", "δύο", "Son dos clases: plural, *μαθήματα*."),
+      B("Δεν ξέρω την ώρα του ___.", "μαθήματος", "μαθήματα", "του", "«La hora **de la** clase»: *του* es genitivo singular, *μαθήματος*."),
+      A("Έχω τρία ___ από τη Μαρία.", "μηνύματα", "μηνύματος", "τρία", "Tres mensajes: plural en *-ματα*."),
+      B("Διάβασα μόνο την αρχή του ___.", "μηνύματος", "μηνύματα", "του", "«El principio **del** mensaje»: *του μηνύματος*."),
+      A("Στο θέατρο είδαμε δύο ___.", "δράματα", "δράματος", "δύο", "Dos dramas: plural, *δράματα*."),
+      B("Το νοίκι του ___ είναι πολύ ακριβό.", "διαμερίσματος", "διαμερίσματα", "του", "«El alquiler **del** departamento»: genitivo, *του διαμερίσματος*."),
+      A("Άφησα τα ___ στην πόρτα.", "πράγματα", "πράγματος", "τα", "*τα* es plural: «las cosas», *τα πράγματα*."),
+      B("Στην αρχή του ___ δεν ήμουν εδώ.", "προβλήματος", "προβλήματα", "του", "«Al principio **del** problema»: *του προβλήματος*."),
+      A("Έχουμε μεγάλα ___ με το νοίκι.", "προβλήματα", "προβλήματος", "μεγάλα", "*μεγάλα* está en plural: *μεγάλα προβλήματα*."),
+      B("Ο γιατρός μιλάει για την υγεία του ___.", "σώματος", "σώματα", "του", "«La salud **del** cuerpo»: *το σώμα* → *του σώματος*."),
+      A("Πόσο κάνουν τα ___ στη γειτονιά σου;", "διαμερίσματα", "διαμερίσματος", "τα", "*τα* (y *κάνουν*) hablan de varios: *διαμερίσματα*.", ["κάνουν"]),
+      B("Ο αριθμός του ___ είναι στην πόρτα.", "διαμερίσματος", "διαμερίσματα", "του", "«El número **del** departamento»: genitivo, *του διαμερίσματος*."),
+      A("Του έγραψα δύο ___, αλλά δεν τα διάβασε.", "γράμματα", "γράμματος", "δύο", "Dos cartas: plural, *γράμματα*. Ese *Του* es «le» (a él), no «del».", ["Του"]),
+      B("Γράψε την ημερομηνία στην αρχή του ___.", "γράμματος", "γράμματα", "του", "«Al principio **de la** carta»: *του γράμματος*."),
+      A("Πόσα ___ έχεις στο κινητό;", "μηνύματα", "μηνύματος", "Πόσα", "*Πόσα* es «cuántos»: pide plural, *μηνύματα*."),
+      B("Κατάλαβα την αρχή, αλλά όχι το τέλος του ___.", "δράματος", "δράματα", "του", "«El final **del** drama»: genitivo, *του δράματος*."),
+      A("Δεν θυμάμαι ποτέ τα ___ των γειτόνων μου.", "ονόματα", "ονόματος", "τα", "*τα* es plural: «los nombres», *τα ονόματα*. El «de» está después, en *των γειτόνων*.", ["των"]),
+      B("Ποιο είναι το πρώτο γράμμα του ___;", "ονόματος", "ονόματα", "του", "«La primera letra **del** nombre»: *το όνομα* → *του ονόματος*, con el acento una sílaba más adelante."),
+      A("Τα ___ είναι τη Δευτέρα και την Πέμπτη.", "μαθήματα", "μαθήματος", "Τα", "*Τα* es plural: «las clases», *τα μαθήματα*."),
+      B("Μετά το τέλος του ___ πήγαμε για καφέ.", "μαθήματος", "μαθήματα", "του", "«Después del final **de la** clase»: el genitivo va con *του*, *του μαθήματος*.")
+    ] },
+
+    // ── Semana 21: el aspecto en el pasado ────────────────────────────────
+    { id: "egrafa", week: 21, title: "έγραφα o έγραψα", sub: "¿duraba o se repetía, o pasó una vez y terminó?", items: [
+      A("Όταν ήμουν παιδί, ___ γράμματα στον παππού μου κάθε μήνα.", "έγραφα", "έγραψα", "κάθε μήνα", "*κάθε μήνα*: se repetía. «Escribía», imperfecto, *έγραφα*.", ["Όταν", "ήμουν", "παιδί"]),
+      B("Χθες ___ ένα γράμμα και το έστειλα αμέσως.", "έγραψα", "έγραφα", "το έστειλα", "La terminaste y la mandaste: dos hechos enteros, uno detrás del otro. Aoristo, *έγραψα*.", ["Χθες", "αμέσως"]),
+      A("Ενώ ___, χτύπησε το τηλέφωνο δύο φορές.", "μαγείρευα", "μαγείρεψα", "Ενώ", "*Ενώ* («mientras») abre el fondo, lo que duraba: imperfecto, *μαγείρευα*.", ["χτύπησε"]),
+      B("Ξαφνικά ___ το ποτήρι και έσπασε.", "έπεσε", "έπεφτε", "Ξαφνικά", "*Ξαφνικά* («de repente») trae un hecho de golpe: aoristo, *έπεσε*.", ["έσπασε"]),
+      A("Τότε ___ κάθε Κυριακή στο σπίτι της γιαγιάς.", "τρώγαμε", "φάγαμε", "κάθε Κυριακή", "Todos los domingos: costumbre, imperfecto, *τρώγαμε*.", ["Τότε"]),
+      B("Μόνο μία φορά ___ σε αυτή την ταβέρνα.", "φάγαμε", "τρώγαμε", "μία φορά", "Una sola vez: hecho entero, aoristo, *φάγαμε*.", ["Μόνο"]),
+      A("Κάθε καλοκαίρι οι γονείς μου ___ ένα σπίτι στην Πάρο.", "νοίκιαζαν", "νοίκιασαν", "Κάθε καλοκαίρι", "Se repetía todos los veranos: «alquilaban», imperfecto, *νοίκιαζαν*."),
+      B("Ο παππούς μου ___ το 2010.", "πέθανε", "πέθαινε", "το 2010", "Un hecho único, con su fecha: aoristo, *πέθανε*."),
+      A("Ο Νίκος ___ ακόμα όταν φύγαμε για το αεροδρόμιο.", "κοιμόταν", "κοιμήθηκε", "ακόμα", "«Todavía dormía»: *ακόμα* muestra algo que seguía. Imperfecto, *κοιμόταν*.", ["όταν", "φύγαμε"]),
+      B("Ήταν ωραίο το βιβλίο και το ___ σε μία μέρα.", "διάβασα", "διάβαζα", "σε μία μέρα", "*σε μία μέρα* dice cuánto tardaste en terminarlo: hecho completo, *διάβασα*.", ["Ήταν"]),
+      A("Καθώς ___ στην πλατεία, είδαμε τον γείτονα.", "περπατούσαμε", "περπατήσαμε", "Καθώς", "*Καθώς* («mientras») abre el fondo: imperfecto, *περπατούσαμε*. El hecho es *είδαμε*.", ["είδαμε"]),
+      B("Χθες ___ τρεις φορές στον γιατρό.", "τηλεφώνησα", "τηλεφωνούσα", "τρεις φορές", "Tres veces contadas y cerradas: aoristo, *τηλεφώνησα*. «Se repetía» sin número sería imperfecto."),
+      A("Πάντα ___ νωρίς όταν δούλευα στην τράπεζα.", "ξυπνούσα", "ξύπνησα", "Πάντα", "*Πάντα* («siempre»): costumbre de esa época, imperfecto, *ξυπνούσα*.", ["όταν", "δούλευα"]),
+      B("Σήμερα το ξυπνητήρι δεν χτύπησε και ___ στις δέκα.", "ξύπνησα", "ξυπνούσα", "Σήμερα", "Pasó hoy, una vez: aoristo, *ξύπνησα*.", ["χτύπησε", "δέκα"]),
+      A("Καθώς ___ στο μπαλκόνι, τα παιδιά έπαιζαν στην αυλή.", "διάβαζα", "διάβασα", "Καθώς", "Dos cosas que duraban a la vez, unidas por *καθώς* («mientras»): las dos en imperfecto, *διάβαζα* y *έπαιζαν*.", ["έπαιζαν"]),
+      B("Περπατούσα στον δρόμο και ξαφνικά ___ τη Μαρία.", "είδα", "έβλεπα", "ξαφνικά", "Caminar era el fondo; *ξαφνικά* trae el hecho que lo corta: aoristo, *είδα*.", ["Περπατούσα"]),
+      A("Στο σχολείο ο Γιώργος ___ συχνά στην αυλή.", "έπαιζε", "έπαιξε", "συχνά", "*συχνά* («seguido»): se repetía, imperfecto, *έπαιζε*."),
+      B("Ο δικαστής άνοιξε την πόρτα, ___ και κάθισε.", "μπήκε", "έμπαινε", "και κάθισε", "Abrió, entró y se sentó: hechos en fila, todos en aoristo.", ["άνοιξε"]),
+      A("Τι ___ στη δουλειά κάθε πρωί, καφέ ή τσάι;", "έπινες", "ήπιες", "κάθε πρωί", "Todas las mañanas: costumbre, «tomabas», *έπινες*."),
+      B("Χθες το πρωί ___ έναν καφέ και έφυγα για τη δουλειά.", "ήπια", "έπινα", "και έφυγα", "Primero el café, después te fuiste: dos hechos terminados, aoristo, *ήπια*.", ["Χθες", "πρωί"])
+    ] },
+
+    // ── Semana 22: el aspecto hacia adelante ──────────────────────────────
+    // Sin πάω, κάνω, έχω, είμαι ni περιμένω: tienen un solo tema.
+    { id: "thagrafo", week: 22, title: "θα γράφω o θα γράψω", sub: "«voy a escribir»: ¿seguido o una vez?", items: [
+      A("Στο εξής θα σου ___ κάθε εβδομάδα.", "γράφω", "γράψω", "κάθε εβδομάδα", "Todas las semanas: se repite, *θα* + presente, *θα γράφω*.", ["εξής"]),
+      B("Αύριο θα ___ το γράμμα και θα το στείλω αμέσως.", "γράψω", "γράφω", "θα το στείλω", "Primero la carta entera y después la mandás: una vez, *θα γράψω*. *Αύριο* solo no alcanza para decidir.", ["Αύριο", "αμέσως"]),
+      A("Από Δευτέρα θα ___ τρεις φορές την εβδομάδα.", "γυμνάζομαι", "γυμναστώ", "τρεις φορές την εβδομάδα", "Es una costumbre nueva: *θα* + presente, *θα γυμνάζομαι*."),
+      B("Σήμερα θα ___ το πλοίο, γιατί φύγαμε αργά από το σπίτι.", "χάσουμε", "χάνουμε", "Σήμερα", "Perder el barco de hoy pasa una sola vez: *θα χάσουμε*. *θα χάνουμε* sería perderlo siempre.", ["φύγαμε"]),
+      A("Το καλοκαίρι θα ___ κάθε μέρα στη θάλασσα.", "κολυμπάμε", "κολυμπήσουμε", "κάθε μέρα", "Todos los días: *θα* + presente, *θα κολυμπάμε*.", ["καλοκαίρι"]),
+      B("Το Σάββατο θα ___ μέχρι το νησί και θα γυρίσουμε με το πλοίο.", "κολυμπήσουμε", "κολυμπάμε", "μέχρι το νησί", "Un recorrido con final, y después la vuelta: acción entera, *θα κολυμπήσουμε*.", ["Σάββατο", "γυρίσουμε"]),
+      A("Στο εξής θα ___ φρούτα και σαλάτες.", "τρώμε", "φάμε", "Στο εξής", "«De ahora en más»: costumbre, *θα* + presente, *θα τρώμε*."),
+      B("Θα ___ μία σαλάτα και μετά θα φύγω.", "φάω", "τρώω", "μετά", "Primero eso, entero, y después me voy: una vez, *θα φάω*.", ["φύγω"]),
+      A("Με τη νέα δουλειά η Άννα θα ___ πάντα στις έξι.", "ξυπνάει", "ξυπνήσει", "πάντα", "*πάντα* («siempre»): costumbre, *θα ξυπνάει*."),
+      B("Αύριο η Άννα θα ___ στις έξι, γιατί έχει πτήση.", "ξυπνήσει", "ξυπνάει", "Αύριο", "Mañana, solo por el vuelo: una vez, *θα ξυπνήσει*.", ["πτήση"]),
+      A("Θα σου ___ συχνά από το νησί.", "τηλεφωνώ", "τηλεφωνήσω", "συχνά", "*συχνά* («seguido»): se repite, *θα* + presente, *θα τηλεφωνώ*."),
+      B("Μόλις φτάσω στο νησί, θα σου ___.", "τηλεφωνήσω", "τηλεφωνώ", "Μόλις φτάσω", "«Apenas llegue»: un llamado, en ese momento. *θα τηλεφωνήσω*."),
+      A("Θα ___ το ψωμί εγώ κάθε πρωί.", "φέρνω", "φέρω", "κάθε πρωί", "Todas las mañanas: *θα* + presente, *θα φέρνω*."),
+      B("Δεν έχω το βιβλίο μαζί μου, θα σου το ___ αύριο.", "φέρω", "φέρνω", "αύριο", "Un libro, mañana, y listo: una vez, *θα φέρω*."),
+      A("Το γυμναστήριο θα ___ κάθε Κυριακή στις εννέα.", "ανοίγει", "ανοίξει", "κάθε Κυριακή", "Un horario se repite: *θα ανοίγει*."),
+      B("Το νέο γυμναστήριο θα ___ στις 10 Ιανουαρίου.", "ανοίξει", "ανοίγει", "στις 10 Ιανουαρίου", "La inauguración es un solo día: *θα ανοίξει*."),
+      A("Τον χειμώνα θα ___ ελληνικά μισή ώρα τη μέρα.", "διαβάζεις", "διαβάσεις", "τη μέρα", "Media hora **por día**: costumbre, *θα διαβάζεις*.", ["μισή", "ώρα", "χειμώνα"]),
+      B("Θα ___ όλο το βιβλίο μέχρι αύριο, σου το υπόσχομαι.", "διαβάσω", "διαβάζω", "μέχρι αύριο", "Lo vas a leer entero y terminar mañana: *θα διαβάσω*.", ["όλο"]),
+      A("Ο παππούς θα ___ το φάρμακο κάθε βράδυ.", "παίρνει", "πάρει", "κάθε βράδυ", "Todas las noches: *θα* + presente, *θα παίρνει*."),
+      B("Ο παππούς θα ___ το φάρμακο μόνο μία φορά, το βράδυ.", "πάρει", "παίρνει", "μία φορά", "Una sola vez: *θα πάρει*.", ["μόνο"])
+    ] },
+
+    // σταματάω να queda afuera: con el tema de una vez sería «parar para…».
+    { id: "nagrafo", week: 22, title: "να γράφω o να γράψω", sub: "después de να: ¿algo que sigue o se repite, o una sola vez?", items: [
+      A("Άρχισα να ___ ελληνικά πέρσι.", "μαθαίνω", "μάθω", "Άρχισα", "*αρχίζω να* pide siempre el presente: es algo que se pone en marcha. *να μαθαίνω*."),
+      B("Πώς το λένε; Θέλω να ___ αυτή τη λέξη.", "μάθω", "μαθαίνω", "αυτή τη λέξη", "Una palabra, de una vez: *να μάθω*."),
+      A("Ο παππούς συνεχίζει να ___ στο γραφείο του.", "δουλεύει", "δουλέψει", "συνεχίζει", "*συνεχίζω να* («seguir») pide el presente: *να δουλεύει*."),
+      B("Πρέπει να ___ αυτό το γράμμα σήμερα.", "στείλω", "στέλνω", "σήμερα", "Una carta, hoy: una vez, *να στείλω*.", ["αυτό"]),
+      A("Πρέπει να ___ νερό κάθε μέρα.", "πίνεις", "πιεις", "κάθε μέρα", "Todos los días: costumbre, *να πίνεις*."),
+      B("Διψάς; Μπορείς να ___ ένα ποτήρι νερό.", "πιεις", "πίνεις", "ένα ποτήρι", "Un vaso, ahora, entero: *να πιεις*."),
+      A("Αποφασίσαμε να ___ τρεις φορές την εβδομάδα στην παραλία.", "τρέχουμε", "τρέξουμε", "τρεις φορές την εβδομάδα", "Decidimos una costumbre: *να τρέχουμε*."),
+      B("Η Άννα και ο Νίκος αποφάσισαν να ___ τον Μάιο.", "παντρευτούν", "παντρεύονται", "τον Μάιο", "Se casan una vez, en mayo: *να παντρευτούν*."),
+      A("Τα παιδιά άρχισαν να ___ στην αυλή.", "παίζουν", "παίξουν", "άρχισαν", "Detrás de *αρχίζω να*, presente: *να παίζουν*."),
+      B("Τα παιδιά μπορούν να ___ μία φορά και μετά θα φύγουμε.", "παίξουν", "παίζουν", "μία φορά", "Una vez y nos vamos: *να παίξουν*.", ["μετά"]),
+      A("Στο εξής πρέπει να ___ νωρίς.", "κοιμάσαι", "κοιμηθείς", "Στο εξής", "«De ahora en más»: costumbre, *να κοιμάσαι*."),
+      B("Σήμερα είμαι κουρασμένη και θέλω να ___ νωρίς.", "κοιμηθώ", "κοιμάμαι", "Σήμερα", "Hoy, esta noche: una vez, *να κοιμηθώ*.", ["κουρασμένη"]),
+      A("Μπορείς να μου ___ κάθε βράδυ;", "τηλεφωνείς", "τηλεφωνήσεις", "κάθε βράδυ", "Todas las noches: se repite, *να τηλεφωνείς*."),
+      B("Μπορείς να μου ___ σε δέκα λεπτά;", "τηλεφωνήσεις", "τηλεφωνείς", "σε δέκα λεπτά", "Dentro de diez minutos, un llamado: *να τηλεφωνήσεις*."),
+      A("Ο δάσκαλος συνέχισε να ___ για δύο ώρες.", "μιλάει", "μιλήσει", "συνέχισε", "*συνέχισε να* pide el presente: seguía hablando, *να μιλάει*."),
+      B("Ο δάσκαλος πρέπει να ___ αύριο με τους γονείς σου.", "μιλήσει", "μιλάει", "αύριο", "Una charla, mañana: *να μιλήσει*."),
+      A("Σου υπόσχομαι να σε ___ τακτικά με τα μαθήματα.", "βοηθάω", "βοηθήσω", "τακτικά", "*τακτικά* («regularmente»): se repite, *να βοηθάω*."),
+      B("Μπορείς να με ___ τώρα με τη βαλίτσα;", "βοηθήσεις", "βοηθάς", "τώρα", "Ahora, con esta valija: una vez, *να βοηθήσεις*."),
+      A("Το βράδυ άρχισε να ___ πολύ.", "βρέχει", "βρέξει", "άρχισε", "«Empezó a llover»: después de *αρχίζω να*, presente, *να βρέχει*, aunque haya pasado una sola noche."),
+      B("Πριν φάμε, θέλω να ___ το παράθυρο.", "ανοίξω", "ανοίγω", "Πριν φάμε", "Una ventana, una vez, antes de comer: *να ανοίξω*.")
+    ] },
+
+    // Del lado de una vez no hay verbos en -άω: *ρώτα*, *περπάτα*, *μίλα* se
+    // usan también para un pedido de ahora.  Tampoco *τρέξε*: «¡corré, que se
+    // va!» se dice igual *τρέχε* o *τρέχα*.
+    { id: "grafe", week: 22, title: "γράφε o γράψε", sub: "le pedís algo: ¿como costumbre o ahora, una vez?", items: [
+      A("___ μου συχνά από την Αθήνα!", "Γράφε", "Γράψε", "συχνά", "«Escribime seguido»: costumbre, imperativo del presente, *γράφε*."),
+      B("___ το όνομά σου εδώ, παρακαλώ.", "Γράψε", "Γράφε", "το όνομά σου", "El nombre se escribe una vez y ya está: *γράψε*.", ["σου"]),
+      A("___ λίγο κάθε μέρα και θα μάθεις γρήγορα.", "Διάβαζε", "Διάβασε", "κάθε μέρα", "Todos los días: *διάβαζε*, con el tema del presente."),
+      B("Μαρία, ___ τώρα αυτό το μήνυμα.", "διάβασε", "διάβαζε", "τώρα", "Un mensaje, ahora: una vez, *διάβασε*.", ["αυτό"]),
+      A("___ πάντα ένα ποτήρι νερό το πρωί.", "Πίνε", "Πιες", "πάντα", "*πάντα*: es un consejo para siempre, *πίνε*. *Πιες* sería ahora mismo.", ["πρωί"]),
+      B("___ αυτό το ποτήρι νερό και θα είσαι καλά.", "Πιες", "Πίνε", "αυτό το ποτήρι", "Este vaso, entero, ahora: *πιες*."),
+      A("___ κάθε πρωί μέχρι το λιμάνι.", "Περπάτα", "Περπάτησε", "κάθε πρωί", "Todas las mañanas: costumbre, *περπάτα*."),
+      B("Άννα, ___ το παράθυρο, κάνει κρύο.", "κλείσε", "κλείνε", "κάνει κρύο", "Hace frío ahora: cerrala una vez, *κλείσε*."),
+      A("___ πάντα την πόρτα όταν φεύγεις.", "Κλείνε", "Κλείσε", "πάντα", "Cada vez que salís: regla, *κλείνε*.", ["όταν", "φεύγεις"]),
+      B("___ ένα κιλό ντομάτες για το βράδυ.", "Αγόρασε", "Αγόραζε", "ένα κιλό", "Una compra concreta, para esta noche: *αγόρασε*.", ["βράδυ"]),
+      A("___ φρέσκα φρούτα κάθε εβδομάδα.", "Αγόραζε", "Αγόρασε", "κάθε εβδομάδα", "Todas las semanas: *αγόραζε*, con el tema del presente."),
+      B("___ αυτό το γλυκό, είναι πολύ καλό!", "Δοκίμασε", "Δοκίμαζε", "αυτό το γλυκό", "Probar este postre es una vez: *δοκίμασε*."),
+      A("___ τακτικά και θα είσαι δυνατός.", "Τρέχε", "Τρέξε", "τακτικά", "*τακτικά* («regularmente»): costumbre, *τρέχε*."),
+      B("Ελένη, ___ μου ένα μήνυμα όταν φτάσεις στο σπίτι.", "στείλε", "στέλνε", "όταν φτάσεις", "«Cuando llegues», esta vez: un mensaje, *στείλε*. Para todas las veces dirías *όταν φτάνεις*.", ["ένα"]),
+      A("___ στο σπίτι δύο φορές την εβδομάδα.", "Μαγείρευε", "Μαγείρεψε", "δύο φορές την εβδομάδα", "Dos veces **por semana** es una costumbre: *μαγείρευε*."),
+      B("___ εσύ σήμερα, εγώ είμαι κουρασμένη.", "Μαγείρεψε", "Μαγείρευε", "σήμερα", "Hoy te toca a vos: una vez, *μαγείρεψε*.", ["κουρασμένη"]),
+      A("Στο εξής ___ σαλάτα και όχι γλυκά.", "τρώγε", "φάε", "Στο εξής", "«De ahora en más»: costumbre, *τρώγε*."),
+      B("___ ένα αυγό τώρα, το ταξίδι είναι μεγάλο.", "Φάε", "Τρώγε", "τώρα", "Un huevo, ahora, antes de salir: una vez, *φάε*.", ["ένα", "αυγό"]),
+      A("___ το φάρμακο κάθε βράδυ στις εννέα.", "Παίρνε", "Πάρε", "κάθε βράδυ", "Todas las noches: *παίρνε*, con el tema del presente."),
+      B("___ το κινητό σου, χτυπάει!", "Πάρε", "Παίρνε", "χτυπάει", "Está sonando: agarralo ahora, una vez, *πάρε*.")
+    ] },
+
+    // ── Semana 23 ─────────────────────────────────────────────────────────
+    // Sin πολύ/πολλά + adjetivo + sustantivo («πολύ/πολλά ωραία δωμάτια»):
+    // valdrían las dos.
+    { id: "poly", week: 23, title: "πολύ o πολλοί, πολλές, πολλά", sub: "¿«muy» o «mucho» con un verbo, o «mucha, muchos» con un sustantivo?", items: [
+      A("Αυτά τα παπούτσια είναι ___ άνετα.", "πολύ", "πολλά", "άνετα", "«Muy cómodos»: delante de un adjetivo es adverbio y no cambia, *πολύ*.", ["Αυτά"]),
+      B("Η πόλη έχει ___ μουσεία.", "πολλά", "πολύ", "μουσεία", "«Muchos museos»: concuerda con *μουσεία*, neutro plural, *πολλά*."),
+      A("Οι φίλες μου είναι ___ κουρασμένες.", "πολύ", "πολλές", "κουρασμένες", "«Muy cansadas»: el adjetivo concuerda, *πολύ* no."),
+      B("Έχω ___ φίλες στη Θεσσαλονίκη.", "πολλές", "πολύ", "φίλες", "«Muchas amigas»: con un sustantivo, concuerda. Femenino plural, *πολλές*."),
+      A("Οι γονείς μου δουλεύουν ___.", "πολύ", "πολλοί", "δουλεύουν", "«Trabajan mucho»: con un verbo, adverbio, *πολύ*."),
+      B("Στον σταθμό περίμεναν ___ άνθρωποι.", "πολλοί", "πολύ", "άνθρωποι", "«Muchas personas»: *άνθρωποι* es masculino plural, *πολλοί*."),
+      A("Η Μαρία κουράστηκε ___ στη δουλειά.", "πολύ", "πολλή", "κουράστηκε", "«Se cansó mucho»: con un verbo no concuerda con nadie, *πολύ*."),
+      B("Σήμερα η Μαρία έχει ___ δουλειά.", "πολλή", "πολύ", "δουλειά", "«Mucho trabajo», pero *η δουλειά* es femenino: *πολλή*, con dos λ y η. Suena igual que *πολύ*."),
+      A("Η δουλειά μου είναι ___ δύσκολη.", "πολύ", "πολλή", "δύσκολη", "«Muy difícil»: delante de un adjetivo, *πολύ*, aunque hables de *η δουλειά*."),
+      B("Πίνω τον καφέ με ___ ζάχαρη.", "πολλή", "πολύ", "ζάχαρη", "*η ζάχαρη* es femenino: «mucha azúcar», *πολλή*."),
+      A("Οι δρόμοι της Αθήνας είναι ___ μεγάλοι.", "πολύ", "πολλοί", "μεγάλοι", "«Muy grandes»: adverbio delante de adjetivo, *πολύ*."),
+      B("___ κάτοικοι θέλουν ήσυχους δρόμους.", "Πολλοί", "Πολύ", "κάτοικοι", "«Muchos habitantes»: concuerda con el sustantivo, masculino plural."),
+      A("Αυτές οι ντομάτες είναι ___ φτηνές.", "πολύ", "πολλές", "φτηνές", "«Muy baratos»: *φτηνές* es adjetivo, así que *πολύ* no cambia.", ["Αυτές"]),
+      B("Αγόρασα ___ ντομάτες στην αγορά.", "πολλές", "πολύ", "ντομάτες", "«Muchos tomates»: *η ντομάτα* es femenino, *πολλές*."),
+      A("Μου αρέσουν ___ τα ρούχα και τα παπούτσια σου.", "πολύ", "πολλά", "αρέσουν", "«Me gustan mucho»: va con el verbo, *πολύ*. Lo que concuerda con *τα ρούχα* es el verbo."),
+      B("Αγόρασα ___ ρούχα και τώρα δεν έχω λεφτά.", "πολλά", "πολύ", "ρούχα", "«La ropa» es *τα ρούχα*, neutro plural: *πολλά ρούχα*."),
+      A("Τα δωμάτια είναι ___ καθαρά.", "πολύ", "πολλά", "καθαρά", "«Muy limpias»: con adjetivo, *πολύ*."),
+      B("Χθες ήπια ___ καφέδες.", "πολλούς", "πολύ", "καφέδες", "«Muchos cafés»: masculino plural y objeto, acusativo, *πολλούς*."),
+      A("Ο γιος μου μοιάζει ___ στον παππού του.", "πολύ", "πολύς", "μοιάζει", "«Se parece mucho»: con un verbo, adverbio, *πολύ*."),
+      B("Ο βασιλιάς είχε ___ στρατιώτες.", "πολλούς", "πολύ", "στρατιώτες", "«Muchos soldados»: masculino plural, y es lo que tenía: *πολλούς*.")
+    ] },
+
+    // ── Semana 24: los tres «que» ─────────────────────────────────────────
+    { id: "pouoti", week: 24, title: "που o ότι", sub: "«que»: ¿describe a un sustantivo o cuenta lo que se sabe, dice o cree?", items: [
+      A("Το βιβλίο ___ διαβάζω είναι πολύ ωραίο.", "που", "ότι", "Το βιβλίο", "El «que» viene detrás de un sustantivo y dice cuál es: *που*."),
+      B("Νομίζω ___ το βιβλίο είναι πολύ ωραίο.", "ότι", "που", "Νομίζω", "El «que» viene detrás de *νομίζω* y dice lo que creés: *ότι*."),
+      A("Ο άνθρωπος ___ μένει δίπλα είναι δικαστής.", "που", "ότι", "Ο άνθρωπος", "¿Qué persona? La que vive al lado: *που*."),
+      B("Η Άννα λέει ___ ο γείτονας είναι δικαστής.", "ότι", "που", "λέει", "Lo que Anna **dice**: *λέω ότι*."),
+      A("Ξέρω ένα εστιατόριο ___ έχει φρέσκο ψάρι.", "που", "ότι", "ένα εστιατόριο", "Empieza con *ξέρω*, pero el «que» describe al restaurante: *που*.", ["Ξέρω"]),
+      B("Ξέρω ___ αυτό το εστιατόριο έχει φρέσκο ψάρι.", "ότι", "που", "Ξέρω", "El «que» va pegado a *ξέρω*: lo que sé, *ότι*."),
+      A("Τα λεφτά ___ μου χρωστάς είναι διακόσια ευρώ.", "που", "ότι", "Τα λεφτά", "¿Qué plata? La que me debés: describe, *που*."),
+      B("Η εφημερίδα γράφει ___ θα βρέξει αύριο.", "ότι", "που", "γράφει", "Lo que el diario **escribe**: una información, *ότι*."),
+      A("Ο φίλος ___ του έγραψα μένει στη Ρόδο.", "που", "ότι", "Ο φίλος", "«El amigo **al que** le escribí»: describe al amigo, *που*, y *του* hace el resto."),
+      B("Ο γιατρός πιστεύει ___ δεν είναι σοβαρό.", "ότι", "που", "πιστεύει", "Lo que el médico **cree**: *πιστεύω ότι*."),
+      A("Δεν μου αρέσουν οι ειδήσεις ___ βλέπω στο ίντερνετ.", "που", "ότι", "οι ειδήσεις", "¿Qué noticias? Las que veo en internet: *που*.", ["αρέσουν"]),
+      B("Διάβασα στο ίντερνετ ___ έγινε ένα ατύχημα.", "ότι", "που", "Διάβασα", "Lo que leí: una información, *ότι*. No describe a internet."),
+      A("Θυμάσαι τη μέρα ___ φτάσαμε στην Κρήτη;", "που", "ότι", "τη μέρα", "«El día que llegamos»: describe al día, *που*.", ["Θυμάσαι"]),
+      B("Αυτό σημαίνει ___ συμφωνείς μαζί μου.", "ότι", "που", "σημαίνει", "«Significa que…»: *σημαίνει ότι*."),
+      A("Έχασα τα γυαλιά ___ μου χάρισε η κόρη μου.", "που", "ότι", "τα γυαλιά", "¿Qué anteojos? Los que me regaló: *που*."),
+      B("Μου είπαν ___ ο Πέτρος έχασε τα γυαλιά του.", "ότι", "που", "είπαν", "Lo que me **dijeron**: *ότι*."),
+      A("Ποιος είναι αυτός ___ σου τηλεφώνησε χθες;", "που", "ότι", "αυτός", "«Ese que te llamó»: describe a *αυτός*, *που*.", ["Ποιος"]),
+      B("Ελπίζω ___ θα έρθεις στο πάρτι.", "ότι", "που", "Ελπίζω", "Lo que espero, con *θα*: *ελπίζω ότι θα έρθεις*. No hay ningún sustantivo que describir."),
+      A("Το πλοίο ___ φεύγει στις οκτώ πάει στη Νάξο.", "που", "ότι", "Το πλοίο", "¿Qué barco? El que sale a las ocho: *που*."),
+      B("Είδα στην οθόνη ___ το πλοίο φεύγει στις οκτώ.", "ότι", "που", "Είδα", "Lo que **vi**: una información, *ότι*. No describe a la pantalla.")
+    ] },
+
+    { id: "otina", week: 24, title: "ότι o να", sub: "«que»: ¿una información o algo que se quiere, se pide, se intenta?", items: [
+      A("Νομίζω ___ έχεις δίκιο.", "ότι", "να", "Νομίζω", "Es lo que creés: información, *ότι*."),
+      B("Θέλω ___ έρθεις μαζί μου.", "να", "ότι", "Θέλω", "«Quiero que vengas»: un deseo, *να*. *Θέλω ότι* no existe."),
+      A("Η Μαρία λέει ___ θα έρθει αύριο.", "ότι", "να", "θα έρθει", "Con *θα* es una información sobre el futuro: *ότι*. *να* y *θα* no van juntos.", ["λέει"]),
+      B("Η Μαρία μου είπε ___ μην έρθω αύριο.", "να", "ότι", "μην", "*μην* solo va con *να*: es un pedido, «me dijo que no fuera».", ["είπε"]),
+      A("Ξέρω ___ διαβάζεις κάθε βράδυ.", "ότι", "να", "Ξέρω", "Es lo que sé: información, *ότι*."),
+      B("Ο γιατρός θέλει ___ πίνεις πολύ νερό.", "να", "ότι", "θέλει", "Es lo que el médico quiere que hagas: *να*."),
+      A("Διάβασα ___ η θάλασσα εκεί είναι πολύ καθαρή.", "ότι", "να", "Διάβασα", "Lo que leí: información, *ότι*."),
+      B("Μπορείς ___ μου εξηγήσεις αυτή τη φράση;", "να", "ότι", "Μπορείς", "*μπορώ* va siempre con *να*: «¿podés explicarme…?»."),
+      A("Πιστεύω ___ ο Νίκος βρήκε δουλειά.", "ότι", "να", "Πιστεύω", "Lo que creés que pasó: información, *ότι*.", ["βρήκε"]),
+      B("Ελπίζω ___ βρεις δουλειά σύντομα.", "να", "ότι", "βρεις", "*βρεις* sola, sin *θα*, pide *να*. Con *ότι* sería *ότι θα βρεις*.", ["Ελπίζω"]),
+      A("Μου είπαν ___ το μουσείο ανοίγει στις εννέα.", "ότι", "να", "ανοίγει", "Te dieron un dato: el museo abre a las nueve. *ότι*.", ["είπαν"]),
+      B("Πρέπει ___ αλλάξουμε τον υπολογιστή.", "να", "ότι", "Πρέπει", "*πρέπει* va siempre con *να*: «tenemos que cambiar»."),
+      A("Συμφωνώ μαζί σου ___ ήταν λάθος.", "ότι", "να", "Συμφωνώ", "Es una opinión sobre algo que pasó: información, *ότι ήταν*.", ["ήταν"]),
+      B("Προσπαθώ ___ καταλάβω τη γνώμη σου.", "να", "ότι", "Προσπαθώ", "Intentar **hacer** algo: *προσπαθώ να*.", ["καταλάβω"]),
+      A("Φοβάμαι ___ θα χάσουμε το πλοίο.", "ότι", "να", "θα χάσουμε", "*φοβάμαι* admite los dos, pero *θα* solo va con *ότι*: «me temo que vamos a perderlo»."),
+      B("Η Ελένη φοβάται ___ ταξιδέψει μόνη της.", "να", "ότι", "ταξιδέψει", "*ταξιδέψει* sin *θα* pide *να*: «le da miedo viajar».", ["φοβάται"]),
+      A("Αυτό σημαίνει ___ δεν είναι αλήθεια.", "ότι", "να", "σημαίνει", "*σημαίνει ότι*: explica un hecho. Y con *να* el «no» sería *μην*.", ["δεν"]),
+      B("Ο Κώστας μου υποσχέθηκε ___ με βοηθήσει.", "να", "ότι", "βοηθήσει", "*βοηθήσει* sin *θα* pide *να*: «me prometió ayudarme». Con *ότι* sería *ότι θα με βοηθήσει*.", ["υποσχέθηκε"]),
+      A("Κατάλαβα ___ κάναμε ένα λάθος.", "ότι", "να", "Κατάλαβα", "Lo que entendiste es un hecho: *ότι*.", ["κάναμε"]),
+      B("Αποφασίσαμε ___ μείνουμε στο σπίτι.", "να", "ότι", "Αποφασίσαμε", "Decidir **hacer** algo: *αποφασίζω να*.", ["μείνουμε"])
+    ] },
+
+    // Suenan igual: lo único que cambia es el acento escrito.
+    { id: "tonos", week: 24, title: "πού, πώς o που, πως", sub: "suenan igual: ¿pregunta («dónde», «cómo») o es «que»?", items: [
+      A("Δεν ξέρω ___ έβαλα τα γυαλιά μου.", "πού", "που", "έβαλα", "Poner pide un lugar: «no sé **dónde** los puse». Pregunta, aunque no haya «;»: *πού*.", ["ξέρω"]),
+      B("Πόσο έκαναν τα γυαλιά ___ αγόρασες;", "που", "πού", "τα γυαλιά", "«Los anteojos **que** compraste»: describe a un sustantivo, sin acento, *που*. Lo que se pregunta es *πόσο*.", ["αγόρασες"]),
+      A("___ σε λένε, παιδί μου;", "Πώς", "Πως", "λένε", "«¿**Cómo** te llamás?»: pregunta, con acento, *πώς*."),
+      B("Νομίζω ___ σε λένε Γιώργο.", "πως", "πώς", "Νομίζω", "«Creo **que** te llamás Yorgos»: *πως* es otro *ότι*, sin acento."),
+      A("Ρώτησα έναν κύριο ___ είναι η τράπεζα.", "πού", "που", "Ρώτησα", "Preguntaste **dónde** queda: con acento, *πού*. No describe al señor.", ["κύριο"]),
+      B("Μίλησα με έναν κύριο ___ δουλεύει στην τράπεζα.", "που", "πού", "έναν κύριο", "«Un señor **que** trabaja en el banco»: describe al señor, *που*."),
+      A("___ γράφουμε αυτή τη λέξη στα ελληνικά;", "Πώς", "Πως", "γράφουμε", "«¿**Cómo** se escribe?»: pregunta, *πώς*."),
+      B("Η εφημερίδα γράφει ___ θα βρέξει το Σάββατο.", "πως", "πώς", "γράφει", "«El diario dice **que** va a llover»: una información, *πως* sin acento."),
+      A("Και ___ πάει αυτό το λεωφορείο;", "πού", "που", "πάει", "«¿Y a **dónde** va?»: pregunta, *πού*."),
+      B("Πού είναι το λεωφορείο ___ πάει στον Πειραιά;", "που", "πού", "το λεωφορείο", "«El colectivo **que** va al Pireo»: describe, *που*. El que pregunta es el *πού* del principio.", ["Πού", "πάει"]),
+      A("Από ___ είσαι; Μιλάς τέλεια ελληνικά.", "πού", "που", "Από", "«¿De **dónde** sos?»: *από πού*, con acento.", ["είσαι"]),
+      B("Η φίλη μου ___ είναι από τη Χιλή μιλάει τέλεια ελληνικά.", "που", "πού", "Η φίλη μου", "«Mi amiga **que** es de Chile»: describe a la amiga, *που*."),
+      A("___ ήταν το ταξίδι σας στην Κρήτη;", "Πώς", "Πως", "ήταν", "«¿**Cómo** estuvo el viaje?»: pregunta, *πώς*."),
+      B("Πιστεύεις ___ θα σου αρέσει το ταξίδι στην Κρήτη;", "πως", "πώς", "Πιστεύεις", "«¿Creés **que** te va a gustar?»: hay «;», pero *πως* no pregunta nada, es otro *ότι*."),
+      A("Πες μου ___ μένεις και θα έρθω.", "πού", "που", "μένεις", "«Decime **dónde** vivís»: una pregunta adentro de otra oración conserva el acento, *πού*.", ["Πες"]),
+      B("Το σπίτι ___ μένω δεν έχει μπαλκόνι.", "που", "πού", "Το σπίτι", "Acá el castellano dice «la casa **donde** vivo», pero describe a un sustantivo: *που*, sin acento."),
+      A("___ αισθάνεσαι σήμερα, καλύτερα;", "Πώς", "Πως", "αισθάνεσαι", "«¿**Cómo** te sentís?»: pregunta, *πώς*."),
+      B("Η Άννα είπε ___ δεν αισθάνεται καλά.", "πως", "πώς", "είπε", "«Anna dijo **que** no se siente bien»: *πως*, sin acento."),
+      A("Δεν ξέρουν ακόμα ___ θα πάνε διακοπές.", "πού", "που", "θα πάνε", "«No saben a **dónde** van a ir»: pregunta indirecta, *πού*.", ["ξέρουν"]),
+      B("Δεν ξέρω κανέναν ___ μένει σε νησί.", "που", "πού", "κανέναν", "«Nadie **que** viva en una isla»: describe a *κανέναν*, *που*. El *ξέρω* no pregunta nada.", ["ξέρω"])
+    ] },
+
+    // ── Semana 29: activa o pasiva ────────────────────────────────────────
+    { id: "xtise", week: 29, title: "έχτισε o χτίστηκε", sub: "¿el sujeto lo hace o se lo hacen?", items: [
+      A("Οι Αθηναίοι ___ τον Παρθενώνα πάνω σε έναν λόφο.", "έχτισαν", "χτίστηκαν", "τον Παρθενώνα", "Hay un objeto, *τον Παρθενώνα*: los atenienses hacen algo. Activa, *έχτισαν*.", ["Αθηναίοι"]),
+      B("Ο Παρθενώνας ___ τον πέμπτο αιώνα από τους Αθηναίους.", "χτίστηκε", "έχτισε", "από τους Αθηναίους", "El que lo hizo va con *από*: al Partenón lo construyeron. Pasiva, *χτίστηκε*.", ["Παρθενώνας"]),
+      A("Η αστυνομία ___ το πορτοφόλι μου στο μετρό.", "βρήκε", "βρέθηκε", "το πορτοφόλι μου", "La policía encontró algo, *το πορτοφόλι*: activa, *βρήκε*."),
+      B("Η τσάντα μου ___ στο μετρό.", "βρέθηκε", "βρήκε", "Η τσάντα", "La cartera no encontró nada: apareció, la encontraron. Pasiva, *βρέθηκε*."),
+      A("Πέρσι ένας σεισμός ___ το κάστρο του νησιού.", "κατέστρεψε", "καταστράφηκε", "το κάστρο", "El terremoto destruyó algo, *το κάστρο*: activa, *κατέστρεψε*.", ["σεισμός", "ένας"]),
+      B("Το κάστρο του νησιού ___ από έναν σεισμό.", "καταστράφηκε", "κατέστρεψε", "από έναν σεισμό", "*από έναν σεισμό* dice quién lo hizo: el castillo fue destruido, *καταστράφηκε*."),
+      A("Ο διευθυντής μας ___ χθες ένα σοβαρό μήνυμα.", "έστειλε", "στάλθηκε", "ένα σοβαρό μήνυμα", "El director mandó algo, un mensaje: activa, *έστειλε*.", ["διευθυντής"]),
+      B("Οι κάρτες ___ χθες από το γραφείο μας.", "στάλθηκαν", "έστειλαν", "Οι κάρτες", "Las tarjetas no mandan nada: las mandaron. Pasiva, *στάλθηκαν*.", ["από"]),
+      A("Οι κλέφτες ___ δύο αγάλματα από το μουσείο.", "έκλεψαν", "κλάπηκαν", "δύο αγάλματα", "Los ladrones robaron algo, dos estatuas: activa. Ese *από* es «del museo», no el que lo hizo.", ["κλέφτες"]),
+      B("Χθες ___ η τσάντα της Άννας.", "κλάπηκε", "έκλεψε", "η τσάντα", "*η τσάντα* está en nominativo: es el sujeto, y se la robaron. Pasiva, *κλάπηκε*."),
+      A("Η πυρκαγιά στο κτίριο ___ πέντε ανθρώπους.", "τραυμάτισε", "τραυματίστηκε", "πέντε ανθρώπους", "*πέντε ανθρώπους* es acusativo, el objeto: el incendio los hirió. Activa, *τραυμάτισε*.", ["πυρκαγιά"]),
+      B("Στο ατύχημα ___ ο οδηγός του λεωφορείου.", "τραυματίστηκε", "τραυμάτισε", "ο οδηγός", "*ο οδηγός*, en nominativo y sin ningún objeto: el herido es él. Pasiva, *τραυματίστηκε*."),
+      A("Ο αρχαιολόγος ___ έναν αρχαίο ναό κοντά στο χωριό.", "ανακάλυψε", "ανακαλύφθηκε", "έναν αρχαίο ναό", "Descubrió algo, *έναν αρχαίο ναό*: activa, *ανακάλυψε*.", ["αρχαιολόγος"]),
+      B("Ο αρχαίος ναός ___ πριν από δύο χρόνια.", "ανακαλύφθηκε", "ανακάλυψε", "Ο αρχαίος ναός", "El templo es el descubierto: pasiva, *ανακαλύφθηκε*. Este *από* es de *πριν από*, «hace».", ["από"]),
+      A("Ο βασιλιάς ___ το πανεπιστήμιο το 1837.", "ίδρυσε", "ιδρύθηκε", "το πανεπιστήμιο", "El rey fundó algo, la universidad: activa, *ίδρυσε*."),
+      B("Η εταιρεία μας ___ το 1990 στον Πειραιά.", "ιδρύθηκε", "ίδρυσε", "Η εταιρεία", "La empresa no fundó nada: la fundaron. Pasiva, *ιδρύθηκε*."),
+      A("Ο γιατρός ___ τη ζωή του παππού μου.", "έσωσε", "σώθηκε", "τη ζωή", "El médico salvó algo, *τη ζωή*: activa, *έσωσε*.", ["γιατρός"]),
+      B("Ευτυχώς οι κάτοικοι ___ από την πυρκαγιά.", "σώθηκαν", "έσωσαν", "οι κάτοικοι", "Los vecinos no salvaron a nadie: se salvaron ellos. Pasiva, *σώθηκαν*.", ["από"]),
+      A("Τότε οι κάτοικοι ___ την εκκλησία σε σχολείο.", "μετέτρεψαν", "μετατράπηκαν", "την εκκλησία", "Los vecinos convirtieron algo, *την εκκλησία*: activa, *μετέτρεψαν*.", ["κάτοικοι"]),
+      B("Η εκκλησία ___ σε μουσείο πριν από δέκα χρόνια.", "μετατράπηκε", "μετέτρεψε", "Η εκκλησία", "La iglesia es la convertida, y está en nominativo: pasiva, *μετατράπηκε*.")
+    ] },
+
+    // ── Semana 31 ─────────────────────────────────────────────────────────
+    { id: "anotan", week: 31, title: "αν o όταν", sub: "¿«si», no se sabe o no es así, o «cuando», pasa o pasó?", items: [
+      A("Δεν ξέρω ___ θα έρθει ο Νίκος.", "αν", "όταν", "Δεν ξέρω", "«No sé **si** viene»: una duda, *αν*. (*όταν* no sirve para preguntar; eso es *πότε*.)"),
+      B("___ ήμουν παιδί, έμενα στο χωριό.", "Όταν", "Αν", "έμενα", "*έμενα* sin *θα*: pasó de verdad, «cuando era chico». Con *αν* sería *θα έμενα*.", ["ήμουν", "παιδί"]),
+      A("___ ήμουν πλούσιος, θα ταξίδευα όλο τον χρόνο.", "Αν", "Όταν", "θα ταξίδευα", "*θα* + imperfecto: no es así, lo imaginás. «Si fuera rico, viajaría»: *αν*.", ["ήμουν", "πλούσιος"]),
+      B("Χθες, ___ γύρισα στο σπίτι, βρήκα το γράμμα.", "όταν", "αν", "Χθες", "Pasó ayer, no hay duda: *όταν*.", ["γύρισα", "βρήκα"]),
+      A("Η Μαρία με ρώτησε ___ μου αρέσει το ψάρι.", "αν", "όταν", "ρώτησε", "«Me preguntó **si**…»: pregunta indirecta, *αν*."),
+      B("Η Μαρία ήταν πέντε χρονών ___ είδε για πρώτη φορά τη θάλασσα.", "όταν", "αν", "πέντε χρονών", "Con la edad decís en qué momento pasó: «**cuando** vio el mar», *όταν*.", ["ήταν", "είδε"]),
+      A("___ κέρδιζα το λαχείο, θα αγόραζα ένα σπίτι στην Πάρο.", "Αν", "Όταν", "θα αγόραζα", "«Compraría»: lo imaginás. *αν* + imperfecto, *θα* + imperfecto.", ["κέρδιζα", "λαχείο"]),
+      B("___ κέρδισα το λαχείο, αγόρασα ένα σπίτι στην Πάρο.", "Όταν", "Αν", "αγόρασα", "«Compré»: pasó de verdad, aoristo sin *θα*. *όταν*.", ["κέρδισα", "λαχείο"]),
+      A("___ είχες πάρει ταξί, δεν θα είχες χάσει το πλοίο.", "Αν", "Όταν", "θα είχες χάσει", "«No lo habrías perdido»: no pasó, es irreal. *αν* + *είχες πάρει*.", ["πάρει"]),
+      B("___ φτάσαμε στο λιμάνι, το πλοίο είχε φύγει.", "Όταν", "Αν", "είχε φύγει", "«Cuando llegamos, ya se había ido»: dos hechos reales, *όταν*.", ["φτάσαμε"]),
+      A("___ δεν βρέξει, θα πάμε στην παραλία.", "Αν", "Όταν", "δεν βρέξει", "Puede llover o no: es una condición, *αν*."),
+      B("___ τελειώσει ο χειμώνας, θα πάμε στο νησί.", "Όταν", "Αν", "τελειώσει ο χειμώνας", "El invierno termina seguro: solo falta el momento, *όταν*."),
+      A("Δεν θυμάμαι ___ πλήρωσα το νοίκι του Μαΐου.", "αν", "όταν", "Δεν θυμάμαι", "«No me acuerdo **si** lo pagué»: una duda, *αν*.", ["πλήρωσα"]),
+      B("Τι ώρα ήταν ___ άρχισε ο σεισμός;", "όταν", "αν", "Τι ώρα", "Preguntás por el momento de algo que pasó: *όταν*.", ["άρχισε"]),
+      A("Τι θα έκανες ___ έβρισκες ένα πορτοφόλι στον δρόμο;", "αν", "όταν", "θα έκανες", "«¿Qué **harías si** encontraras…?»: imaginado, *αν*.", ["έβρισκες"]),
+      B("Τι έκανες ___ βρήκες το πορτοφόλι στον δρόμο;", "όταν", "αν", "έκανες", "«¿Qué **hiciste cuando** la encontraste?»: pasó, *όταν*.", ["βρήκες"]),
+      A("Φύγε τώρα ___ δεν θέλεις να χάσεις το πλοίο.", "αν", "όταν", "δεν θέλεις", "«Andate ya, **si** no querés perderlo»: una condición, *αν*."),
+      B("Το 2010, ___ γεννήθηκε η κόρη μου, μέναμε στην Αθήνα.", "όταν", "αν", "Το 2010", "Un hecho con su fecha: *όταν*.", ["γεννήθηκε", "μέναμε"]),
+      A("___ ήξερα την απάντηση, θα σου την έλεγα τώρα.", "Αν", "Όταν", "θα σου την έλεγα", "«Te la diría»: no la sé, lo imagino. *αν* + imperfecto.", ["ήξερα"]),
+      B("Κάθε πρωί, ___ ξυπνάει, ο Πέτρος πίνει έναν καφέ.", "όταν", "αν", "Κάθε πρωί", "Se despierta todas las mañanas, no hay duda: *όταν* + presente.", ["ξυπνάει", "πίνει"])
+    ] }
+  ];
+
+  root.DUELLI_DATA = { DUELLI: DUELLI };
+})(typeof window !== "undefined" ? window : globalThis);

@@ -41,12 +41,19 @@ pack.LANGS.forEach(function (code) {
   var missing = have.filter(function (k) { return !set[k]; }), extra = files.filter(function (f) { return have.indexOf(f.replace(/\.mp3$/, "")) < 0; });
   ok(!missing.length, code + ": cada clave del manifiesto tiene su archivo (faltan " + missing.length + ")");
   ok(!extra.length, code + ": ningún archivo fuera del manifiesto (" + extra.slice(0, 3).join(", ") + ")");
+  // la versión de cada archivo (?v=): si una grabación cambia y su versión no,
+  // el teléfono sigue tocando la vieja para siempre
+  var rev = String(AD.rev || ""), stale = have.filter(function (k, i) {
+    return set[k] && require("crypto").createHash("md5").update(fs.readFileSync(path.join(dir, k + ".mp3"))).digest("hex").slice(0, 4) !== rev.substr(i * 4, 4);
+  });
+  ok(rev.length === have.length * 4 && !stale.length, code + ": la versión de cada archivo está al día (viejas: " + stale.length + "; tools/audio/grabar.py --manifiesto)");
   var bytes = files.reduce(function (n, f) { return n + fs.statSync(path.join(dir, f)).size; }, 0);
   total += bytes;
   ok((AD.credits || []).length > 0, code + ": los créditos de las voces");
   console.log(code + ": " + have.length + " audios, " + (bytes / 1048576).toFixed(1) + " MB");
 });
-ok(total < 120 * 1048576, "los audios grabados pesan menos de 120 MB en total: " + (total / 1048576).toFixed(1) + " MB");
+// con las lecturas de los dos idiomas (3.36); GitHub Pages admite 1 GB y el sitio entero no llega a la mitad
+ok(total < 170 * 1048576, "los audios grabados pesan menos de 170 MB en total: " + (total / 1048576).toFixed(1) + " MB");
 
 // los textos que esperan su audio (aviso, no error)
 var ls = cp.spawnSync("python3", ["tools/audio/grabar.py", "--solo-listar"], { cwd: ROOT, encoding: "utf8" });
