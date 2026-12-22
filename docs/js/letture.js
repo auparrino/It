@@ -135,7 +135,8 @@
     rnd = rnd || Math.random;
     var right = glossFor(ep, tok), me = core(tok);
     var pool = Object.keys(ep.gloss).filter(function (w) { return w !== me && cleanMeaning(w, ep.gloss[w]) && ep.gloss[w] !== right; })
-      .map(function (w) { return ep.gloss[w]; });
+      .map(function (w) { return ep.gloss[w]; })
+      .filter(function (x, k, a) { return a.indexOf(x) === k; });    // two forms of a word, one meaning: once
     if (pool.length < 2) EPISODI.forEach(function (e) {
       Object.keys(e.gloss).forEach(function (w) { if (cleanMeaning(w, e.gloss[w]) && e.gloss[w] !== right && pool.indexOf(e.gloss[w]) < 0) pool.push(e.gloss[w]); });
     });
@@ -227,6 +228,9 @@
 
   function byId(id) {
     for (var i = 0; i < EPISODI.length; i++) if (EPISODI[i].id === id) return EPISODI[i];
+    // the serial (puntate_data.js, js/puntate.js): readings too, but out of the lists of the week
+    var P = (root.PUNTATE_DATA || {}).episodes || [];
+    for (var k = 0; k < P.length; k++) if (P[k].id === id) return P[k];
     return null;
   }
 

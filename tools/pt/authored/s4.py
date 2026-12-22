@@ -124,7 +124,7 @@ cl(W, 0, "A ___ (perder) do acervo do Museu Nacional, em 2018, foi irreparável.
    "perder → a perda (la pérdida), sin sufijo. El Museu Nacional, en la Quinta da Boa Vista, se incendió en 2018.")
 cl(W, 0, "O ___ (fechar) do Canecão entristeceu os cariocas.", "fechamento",
    "fechar → o fechamento (el cierre). Muy usado en noticias: o fechamento da praia, do museu.")
-cl(W, 0, "A ___ (vender) de ingressos para o Rock in Rio esgotou em horas.", "venda",
+cl(W, 0, "A ___ (vender) de ingressos para o Rock in Rio terminou em poucas horas.", "venda",
    "vender → a venda (la venta), sin sufijo y femenino.")
 cl(W, 1, "Em 1808, com a chegada da corte, ___ (haver, perfeito) uma mudança radical no Rio.", "houve",
    "Perfeito de haver existencial: houve. La corte portuguesa llegó a Río en 1808 huyendo de Napoleón.")
@@ -138,7 +138,7 @@ cl(W, 2, "Os dados foram coletados e, depois, nós ___ analisamos.", "os",
    "Para no repetir «os dados», el pronombre directo os. En la escritura cuidada de Brasil, «nós os analisamos».")
 cl(W, 2, "___ (realizar-se, perfeito) duas audiências públicas sobre o VLT.", "Realizaram-se",
    "Pasiva con se: concuerda con audiências (plural) y, al inicio, el pronombre va después: Realizaram-se.")
-cl(W, 2, "Neste artigo, ___ (discutir, nós) o conceito de «homem cordial».", "discutimos",
+cl(W, 2, "Neste artigo, ___ (discutir, nós, presente) o conceito de «homem cordial».", "discutimos",
    "El nós de modestia es típico del texto académico: discutimos, analisamos, propomos.")
 
 tr(W, 0, "El aumento de los precios preocupa al gobierno.",
@@ -208,7 +208,7 @@ sc(W, 0, ["decidir → a decisão", "informar → a informação", "reduzir → 
     "Los dos son masculinos, como el español «el».",
     "Depende del género del verbo."],
    "-ção es femenino y -mento, masculino.",
-   "Regla: a decisão, as informações (femeninos); o pagamento, o crescimento (masculinos).")
+   "Regla: a redução, as informações (femeninos); o pagamento, o crescimento (masculinos). Vale para los que salen de un verbo: *o coração* es masculino.")
 sc(W, 1, ["Há muitos turistas no Rio.", "Havia dois bondes em Santa Teresa.", "Houve protestos em 2013.",
           "Haverá eleições em outubro.", "Pode haver atrasos.", "Deve haver outra saída."],
    "¿Cómo se conjuga «haver» cuando significa «existir»?",
@@ -359,7 +359,8 @@ tr(W, 1, "Machado ya había fundado la Academia cuando publicó Dom Casmurro.",
     "Machado já fundara a Academia quando publicou Dom Casmurro"],
    "La Academia Brasileira de Letras es de 1897 y Dom Casmurro, de 1899: anterioridad con tinha fundado o fundara.")
 tr(W, 2, "¡Ojalá llueva mañana!", "Tomara que chova amanhã!",
-   ["Tomara que amanhã chova", "Espero que chova amanhã", "Quem dera chovesse amanhã"],
+   ["Tomara que amanhã chova", "Oxalá chova amanhã", "Oxalá que chova amanhã", "Espero que chova amanhã",
+    "Quem dera chovesse amanhã"],
    "tomara que + subjuntivo presente: chova.")
 tr(W, 2, "¡Quién pudiera vivir en Lisboa!", "Quem me dera morar em Lisboa!",
    ["Quem me dera viver em Lisboa", "Quem dera morar em Lisboa", "Quem dera viver em Lisboa"],
@@ -382,7 +383,8 @@ fx(W, 0, "Quando chegamos ao bar, o Léo já saísse.", "saísse", "tinha saído
 fx(W, 2, "Tomara que você vem ao ensaio da Mangueira.", "vem", "venha", "subjuntivo",
    "tomara que pide subjuntivo: tomara que você venha.")
 fx(W, 1, "Quando cheguei, o filme já tem começado.", "tem começado", "tinha começado", "tempo",
-   "Para lo anterior a otro pasado: tinha começado. tem começado sería una acción repetida hasta hoy.")
+   "Para lo anterior a otro pasado: tinha começado. tem começado sería una acción repetida hasta hoy.",
+   goodAlt=["havia começado", "começara"])
 
 ch(W, 0, "«Ela me contou que fora ao médico na véspera.» «Fora» vem de…",
    ["ir: tinha ido", "ser: tinha sido", "fora: lá fora"], "ir: tinha ido",
@@ -549,7 +551,9 @@ tr(W, 1, "Hechas las cuentas, sobró poco dinero.",
 tr(W, 2, "Aunque es caro, el teleférico vale la pena.",
    "Embora seja caro, o bondinho vale a pena.",
    ["Apesar de ser caro, o bondinho vale a pena", "Embora seja caro, o teleférico vale a pena",
-    "Apesar de ser caro, o teleférico vale a pena"],
+    "Apesar de ser caro, o teleférico vale a pena", "Mesmo sendo caro, o bondinho vale a pena",
+    "Mesmo sendo caro, o teleférico vale a pena", "Ainda que seja caro, o bondinho vale a pena",
+    "Ainda que seja caro, o teleférico vale a pena"],
    "*Embora* («aunque») pide subjuntivo: *embora seja caro*. También se puede reducir: *apesar de ser caro*.")
 tr(W, 2, "Derrotado en 1578, el rey Sebastián nunca volvió.",
    "Derrotado em 1578, o rei D. Sebastião nunca voltou.",
@@ -655,16 +659,16 @@ ch(W, 2, "Fico ___ disposição para qualquer esclarecimento.",
    "à disposição lleva crase siempre.")
 ch(W, 2, "Solicito ___ Vossa Excelência a revisão do processo.",
    ["a", "à", "ao"], "a",
-   "Los pronombres de tratamiento no llevan artículo, así que no hay crase: a Vossa Excelência.")
+   "*Vossa Excelência* no lleva artículo, así que no hay crase. *A senhora* sí lo lleva: *à senhora*.")
 
 cl(W, 0, "___ Senhor Coordenador, (apertura formal)", "Prezado",
-   "Prezado + tratamiento, concordado en masculino.")
+   "Prezado + tratamiento, concordado en masculino: es la apertura más usual.", ["Estimado", "Caro", "Ilustríssimo"])
 cl(W, 0, "Desde já, ___ (agradecer, eu) a atenção.", "agradeço",
    "agradecer → agradeço (c → ç ante o). Fórmula de cierre muy usada.")
 cl(W, 1, "Venho, por meio ___, solicitar uma declaração de matrícula.", "desta",
-   "*Venho, por meio desta* es la fórmula de apertura de una carta formal: «por la presente». *Desta* es *de + esta* (carta).")
+   "*Venho, por meio desta* es la fórmula de apertura de una carta formal: «por la presente». *Desta* es *de + esta* (carta); en un e-mail, también *deste*.", ["deste"])
 cl(W, 1, "Conforme ___ (combinar), envio o contrato assinado.", "combinado",
-   "*Conforme combinado* es «según lo acordado»: *combinar* es «acordar, quedar en algo» y el participio va solo, sin artículo.")
+   "*Conforme combinado* es «según lo acordado»: *combinar* es «acordar, quedar en algo» y el participio va solo, sin artículo. También *conforme combinamos*.", ["combinamos"])
 cl(W, 1, "Segue ___ anexo o currículo.", "em",
    "segue em anexo: anexo queda invariable tras em.")
 cl(W, 1, "Seguem ___ (anexo) as fotos do evento.", "anexas",
@@ -679,7 +683,7 @@ cl(W, 2, "Em relação ___ sua solicitação, informo que foi deferida.", "à",
    "Ante un posesivo femenino la *crase* es facultativa: *em relação à* (o *a*) *sua solicitação*. Ante un sustantivo sin posesivo es obligatoria: *em relação à proposta*.",
    alt=["a"])
 cl(W, 2, "Encaminho o pedido ___ setor de matrículas.", "ao",
-   "encaminhar algo a alguém: a + o setor = ao setor.")
+   "encaminhar algo a alguém: a + o setor = ao setor. También *para o setor*.", ["para o"])
 cl(W, 2, "Informo ___ V. Sa. que o prazo foi prorrogado.", "a",
    "Ante V. Sa. no hay artículo, así que no hay crase: informo a V. Sa.")
 
@@ -708,13 +712,15 @@ tr(W, 2, "Quisiera solicitar una prórroga del plazo.",
    ["Gostaria de solicitar a prorrogação do prazo", "Eu gostaria de solicitar uma prorrogação do prazo",
     "Eu gostaria de solicitar a prorrogação do prazo"],
    "Para pedir con cortesía se usa *gostaria de* (futuro do pretérito), no un subjuntivo como «quisiera». «Prórroga» es *prorrogação*.")
-tr(W, 2, "Le agradecería si pudiera responder hasta el viernes.",
+tr(W, 2, "Le agradecería si pudiera responder a más tardar el viernes.",
    "Agradeceria se pudesse responder até sexta.",
    ["Agradeceria se o senhor pudesse responder até sexta", "Agradeceria se a senhora pudesse responder até sexta",
     "Agradeceria se pudesse responder até sexta-feira", "Eu agradeceria se pudesse responder até sexta",
+    "Agradeceria se pudesse responder no máximo até sexta", "Agradeceria se pudesse responder no máximo até sexta-feira",
+    "Agradeceria se pudesse responder o mais tardar na sexta",
     "Agradeceria se o senhor pudesse responder até sexta-feira",
     "Agradeceria se a senhora pudesse responder até sexta-feira"],
-   "agradeceria se + imperfeito do subjuntivo: pudesse.")
+   "agradeceria se + imperfeito do subjuntivo: pudesse. El plazo va con *até*: *até sexta*.")
 tr(W, 2, "Quedo a disposición para cualquier aclaración.",
    "Fico à disposição para qualquer esclarecimento.",
    ["Estou à disposição para qualquer esclarecimento", "Fico à disposição para quaisquer esclarecimentos",
@@ -728,8 +734,9 @@ fx(W, 1, "Vossa Senhoria deveis assinar o requerimento.", "deveis", "deve", "per
 fx(W, 2, "Fico a disposição para qualquer dúvida.", "a disposição", "à disposição", "crase",
    "à disposição: preposición a + artículo a.")
 fx(W, 0, "Saudos cordiais, Martín", "Saudos cordiais", "Atenciosamente", "espanol",
-   "«Saludos cordiales» no se calca: en un mail formal, Atenciosamente o Cordialmente.",
-   goodAlt=["Cordialmente"], alt=["Cordialmente, Martín"])
+   "«Saudos» no existe: es *saudações*. En un mail formal lo usual es Atenciosamente o Cordialmente.",
+   goodAlt=["Cordialmente", "Saudações cordiais", "Cordiais saudações"],
+   alt=["Cordialmente, Martín", "Saudações cordiais, Martín", "Cordiais saudações, Martín"])
 
 gd(W, 2, [["poder", "poderia"], ["gostar", "gostaria"], ["agradecer", "agradeceria"]],
    "desfazer → ___", "desfaria", "desfazeria",
@@ -1025,11 +1032,11 @@ ch(W, 2, "___ viagem para Portugal foi ___.",
 cl(W, 0, "Meu ___ (apodo) na escola era «Magrelo».", "apelido",
    "Falso amigo: *apelido* es «apodo». El apellido se dice *sobrenome*.")
 cl(W, 0, "O cachorro do vizinho ___ (ladrar, perfeito) a noite toda.", "latiu",
-   "latir = ladrar. Ojo: cachorro = perro, no cría.")
+   "latir = ladrar (*ladrar* existe, pero se usa menos). Ojo: cachorro = perro, no cría.", ["ladrou"])
 cl(W, 0, "O advogado ___ (cuestionar, perfeito) a multa.", "contestou",
-   "Falso amigo: *contestar* es «cuestionar, impugnar». «Contestar» (responder) se dice *responder*.")
-cl(W, 0, "Ela pintou o cabelo de ___ (violeta).", "roxo",
-   "Falso amigo de colores: *roxo* es «violeta, morado», no «rojo», que se dice *vermelho*. *Pintar o cabelo de roxo* es teñirse de violeta.")
+   "Falso amigo: *contestar* es «cuestionar, impugnar». «Contestar» (responder) se dice *responder*.", ["questionou", "impugnou"])
+cl(W, 0, "Ela pintou o cabelo de ___ (morado).", "roxo",
+   "Falso amigo de colores: *roxo* es «violeta, morado», no «rojo», que se dice *vermelho*. *Pintar o cabelo de roxo* es teñirse de violeta.", ["violeta"])
 cl(W, 1, "Trabalho num ___ (oficina) no Centro.", "escritório",
    "La oficina donde se trabaja es o escritório.")
 cl(W, 1, "Brindamos com uma ___ (copa) de vinho do Porto.", "taça",
@@ -1049,14 +1056,16 @@ cl(W, 2, "A ___ (policía) fechou a rua.", "polícia",
 
 tr(W, 0, "La comida era rara, no exquisita.", "A comida era esquisita, não deliciosa.",
    ["A comida era esquisita e não deliciosa", "A comida estava esquisita, não deliciosa",
-    "A comida era estranha, não deliciosa", "A comida estava estranha, não deliciosa"],
+    "A comida era estranha, não deliciosa", "A comida estava estranha, não deliciosa",
+    "A comida era esquisita, não gostosa", "A comida estava esquisita, não gostosa",
+    "A comida era estranha, não gostosa", "A comida estava estranha, não gostosa"],
    "Falso amigo: *esquisito* es «raro, extraño»; lo exquisito se dice *delicioso* o *requintado*.")
 tr(W, 0, "Mi apellido es Silva y mi apodo, Tuca.", "Meu sobrenome é Silva e meu apelido, Tuca.",
    ["O meu sobrenome é Silva e o meu apelido, Tuca", "Meu sobrenome é Silva e meu apelido é Tuca",
     "O meu sobrenome é Silva e o meu apelido é Tuca"],
    "Falsos amigos cruzados: el apellido es *sobrenome* y el apodo *apelido*. «Mi apellido es Silva» se dice *meu sobrenome é Silva*.")
-tr(W, 0, "La calle es ancha y larga.", "A rua é larga e comprida.", [],
-   "Falso amigo: *largo* es «ancho» y «largo» (longitud) se dice *comprido*: *a rua é larga e comprida*.")
+tr(W, 0, "La calle es ancha y larga.", "A rua é larga e comprida.", ["A rua é larga e longa"],
+   "Falso amigo: *largo* es «ancho» y «largo» (longitud) se dice *comprido* o *longo*: *a rua é larga e comprida*.")
 tr(W, 1, "¿Me das un vaso de agua?", "Me dá um copo d'água?",
    ["Me dá um copo de água", "Você me dá um copo d'água", "Você me dá um copo de água",
     "Pode me dar um copo d'água", "Pode me dar um copo de água", "Me vê um copo d'água",
@@ -1199,13 +1208,13 @@ cl(W, 0, "(PT) «Apanhei o comboio para o Porto.» → (BR) «Peguei o ___ para 
    "El tren es *comboio* en Portugal y *trem* en Brasil; *apanhar* (PT) es *pegar* (BR). En Brasil "
    "*comboio* es solo una caravana de vehículos.")
 cl(W, 1, "(Nordeste) ___, que calor!", "Oxente",
-   "oxente (u oxe) es la interjección nordestina de sorpresa.", alt=["Oxe", "Ôxe"])
+   "oxente (u oxe) es la interjección nordestina de sorpresa. También *vixe* y *eita*.", alt=["Oxe", "Ôxe", "Vixe", "Vixe Maria", "Eita"])
 cl(W, 1, "(Minas) ___, cadê o pão de queijo?", "Uai",
    "uai es la marca de Minas Gerais: sorpresa, obviedad.")
-cl(W, 1, "(Sur) O ___ (niño) está brincando no pátio.", "guri",
+cl(W, 1, "(Rio Grande do Sul) O ___ (niño) está brincando no pátio.", "guri",
    "En Rio Grande do Sul, *guri / guria* es «nene, pibe, chica», como en el Uruguay vecino. En el resto de Brasil, *menino / menina*.")
-cl(W, 1, "No Rio, «mesmo» soa «meshmo»: é o ___ carioca.", "chiado",
-   "El chiado: la s ante consonante o al final suena «sh», como en Lisboa.")
+cl(W, 1, "No Rio, «festa» soa «feshta»: esse som se chama ___.", "chiado",
+   "El chiado: la s final o ante consonante sorda suena «sh», como en Lisboa. Ante sonora (*mesmo*) suena como la j francesa.")
 cl(W, 2, "(Angola) «Havia bué de gente no comício.» → (BR) «Tinha ___ gente no comício.»", "muita",
    "*Bué (de)* es «mucho, muchísimo» en Angola y entre los jóvenes de Lisboa. En Brasil: *muita gente*, "
    "*um monte de gente*. Y el *haver* de lo escrito pasa a *ter* en la charla.",
@@ -1371,7 +1380,7 @@ cl(W, 0, "É provável que a tarifa ___ (subir) em janeiro.", "suba",
    "é provável que + subjuntivo: suba.")
 cl(W, 0, "Tudo indica que a economia ___ (crescer, presente) pouco.", "cresce",
    "tudo indica que + indicativo: cresce.")
-cl(W, 0, "Não creio que Darcy Ribeiro ___ (estar) errado sobre isso.", "esteja",
+cl(W, 0, "Não creio que Darcy Ribeiro ___ (estar, presente) errado sobre isso.", "esteja",
    "não creio que + subjuntivo: esteja.")
 cl(W, 0, "Ao que ___ (parecer), o VLT funciona bem.", "parece",
    "*Ao que parece* es una fórmula fija con indicativo: «al parecer». El verbo no cambia: *ao que parece*.")
@@ -1383,13 +1392,13 @@ cl(W, 1, "Por mais que o governo ___ (prometer), as obras não saem.", "prometa"
    "por mais que + subjuntivo: prometa.")
 cl(W, 1, "É verdade que o turismo gera emprego; ___ entanto, também encarece a cidade.", "no",
    "*No entanto* es «sin embargo», con *no* (*em + o*) obligatorio. Es de registro escrito, como *porém* y *contudo*.")
-cl(W, 2, "Em ___ lugar, é preciso ouvir os moradores.", "primeiro",
+cl(W, 2, "Em ___ (1.º) lugar, é preciso ouvir os moradores.", "primeiro",
    "em primeiro lugar abre la serie de argumentos.")
 cl(W, 2, "Por um lado, a obra é útil; por ___, é caríssima.", "outro",
    "por um lado... por outro (lado).", alt=["outro lado"])
-cl(W, 2, "Em ___, a cidade precisa de mais árvores.", "suma",
-   "*Em suma* es «en suma, en resumen»: sirve para cerrar un argumento, igual que en español.", alt=["resumo"])
-cl(W, 2, "___ forma, seria possível reduzir o lixo nas praias.", "Dessa",
+cl(W, 2, "Em ___ (para cerrar), a cidade precisa de mais árvores.", "suma",
+   "*Em suma* es «en suma, en resumen»: sirve para cerrar un argumento, igual que en español.", alt=["resumo", "síntese", "conclusão"])
+cl(W, 2, "___ (de esa) forma, seria possível reduzir o lixo nas praias.", "Dessa",
    "*Dessa forma* es «de esa manera»: *de + essa* se contrae. También *desse modo*, *dessa maneira*.", alt=["Desta"])
 
 tr(W, 0, "Es posible que la tarifa aumente.", "É possível que a tarifa aumente.",
@@ -1407,7 +1416,8 @@ tr(W, 0, "Al parecer, el museo va a reabrir.", "Ao que parece, o museu vai reabr
 tr(W, 1, "Aunque la playa está sucia, está llena.", "Embora a praia esteja suja, está cheia.",
    ["Embora a praia esteja suja, ela está cheia", "Apesar de a praia estar suja, está cheia",
     "Apesar de a praia estar suja, ela está cheia", "A praia está suja, mas está cheia",
-    "Embora esteja suja, a praia está cheia"],
+    "Embora esteja suja, a praia está cheia", "Ainda que a praia esteja suja, está cheia",
+    "Ainda que a praia esteja suja, ela está cheia", "Mesmo estando suja, a praia está cheia"],
    "embora + subjuntivo, aunque sea un hecho.")
 tr(W, 1, "Por más que estudie, siempre me equivoco con la crase.", "Por mais que eu estude, sempre erro a crase.",
    ["Por mais que eu estude, sempre erro na crase", "Por mais que estude, sempre erro a crase",
@@ -1417,7 +1427,9 @@ tr(W, 1, "Por más que estudie, siempre me equivoco con la crase.", "Por mais qu
 tr(W, 1, "Aunque llueva, vamos a Petrópolis.", "Mesmo que chova, vamos a Petrópolis.",
    ["Ainda que chova, vamos a Petrópolis", "Mesmo que chova, a gente vai a Petrópolis",
     "Mesmo que chova, vamos para Petrópolis", "Ainda que chova, vamos para Petrópolis",
-    "Mesmo que chova, iremos a Petrópolis", "Mesmo que chova, a gente vai para Petrópolis"],
+    "Mesmo que chova, iremos a Petrópolis", "Mesmo que chova, a gente vai para Petrópolis",
+    "Mesmo se chover, vamos a Petrópolis", "Mesmo se chover, vamos para Petrópolis",
+    "Mesmo se chover, a gente vai a Petrópolis", "Mesmo se chover, a gente vai para Petrópolis"],
    "mesmo que / ainda que + subjuntivo.")
 tr(W, 2, "Además, el presupuesto se duplicó.", "Além disso, o orçamento dobrou.",
    ["Ademais, o orçamento dobrou", "Além disso, o orçamento duplicou", "Ademais, o orçamento duplicou"],
@@ -1435,7 +1447,7 @@ fx(W, 0, "En minha opinião, a reforma é necessária.", "En minha", "Na minha",
 fx(W, 2, "Además, o projeto não resolve nada.", "Además", "Além disso", "espanol",
    "«Además» se dice *além disso* (o *ademais*, formal). *Además* no existe en portugués.", goodAlt=["Ademais"])
 fx(W, 1, "A pesar de que é caro, vale a pena.", "A pesar de que é", "Apesar de ser", "espanol",
-   "En portugués es una sola palabra: apesar. Mejor apesar de + infinitivo o embora + subjuntivo.", goodAlt=["Embora seja"])
+   "En portugués es una sola palabra: apesar. Mejor apesar de + infinitivo o embora + subjuntivo.", goodAlt=["Embora seja", "Apesar de que é"])
 
 gd(W, 1, [["estudar", "por mais que eu estude"], ["correr", "por mais que eu corra"], ["tentar", "por mais que eu tente"]],
    "fazer → ___", "por mais que eu faça", "por mais que eu faza",
@@ -1620,7 +1632,7 @@ sc(W, 0, ["O autor afirma que...", "A autora defende que...", "O réu alega que.
    "alegar sugiere una justificación dudosa; los otros solo señalan o destacan.")
 
 ty(W, 1, "Escribí la expresión portuguesa de «o sea».", "___", "ou seja",
-   "ou seja, con u y con el subjuntivo seja.")
+   "ou seja, con u y con el subjuntivo seja. También *isto é* y *quer dizer*.", ["isto é", "quer dizer"])
 ty(W, 0, "Escribí la preposición.", "O texto chama a atenção ___ a desigualdade.", "para",
    "chamar a atenção para.")
 
@@ -1847,18 +1859,18 @@ ch(W, 2, "É preciso levar ___ conta o custo da obra.",
    ["em", "na", "a"], "em",
    "«Tener en cuenta» se dice *levar em conta*: el verbo es *levar* (llevar) y *em conta* va sin artículo.")
 
-cl(W, 0, "Vou tomar ___ e já desço.", "banho",
-   "*Tomar banho* es «bañarse, ducharse», sin pronombre reflexivo: *vou tomar banho*.")
+cl(W, 0, "Vou tomar ___ (ducharse) e já desço.", "banho",
+   "*Tomar banho* es «bañarse, ducharse», sin pronombre reflexivo: *vou tomar banho*.", ["um banho", "uma ducha"])
 cl(W, 0, "O Rio me ___ (fazer, presente) muita falta.", "faz",
    "fazer falta = echar de menos: o Rio me faz falta.")
 cl(W, 0, "Ela deu ___ luz em março.", "à",
    "dar à luz: a + a luz, con crase.")
 cl(W, 0, "Não leve isso ___ sério.", "a",
    "levar a sério, sin artículo: a.")
-cl(W, 1, "Hoje vou ficar de ___ em casa.", "boa",
-   "*Ficar de boa* (coloquial) es «quedarse tranqui, sin hacer nada». *Ficar* reemplaza a «quedarse», sin pronombre.")
+cl(W, 1, "Hoje vou ficar de ___ (tranqui, sin hacer nada) em casa.", "boa",
+   "*Ficar de boa* (coloquial) es «quedarse tranqui, sin hacer nada». *Ficar* reemplaza a «quedarse», sin pronombre.", ["boas", "bobeira"])
 cl(W, 1, "Ele me deu um ___ e não apareceu.", "bolo",
-   "*Dar um bolo* (coloquial) es «dejar plantado»: literalmente «dar una torta». *Levar um bolo* es quedar plantado.")
+   "*Dar um bolo* (coloquial) es «dejar plantado»: literalmente «dar una torta». *Levar um bolo* es quedar plantado.", ["cano", "perdido"])
 cl(W, 1, "Só depois caiu a ___.", "ficha",
    "*Cair a ficha* es «caer la ficha, darse cuenta», como en el Río de la Plata. El sujeto va detrás: *caiu a ficha*.")
 cl(W, 1, "Paguei ___ cantando no karaokê.", "mico",
@@ -1867,7 +1879,7 @@ cl(W, 2, "De grão em grão, a galinha enche o ___.", "papo",
    "Refrán: *de grão em grão, a galinha enche o papo* (*papo* «buche»). Equivale a «de a poco se llega lejos».")
 cl(W, 2, "Água mole em pedra dura, tanto bate até que ___.", "fura",
    "Refrán: *água mole em pedra dura, tanto bate até que fura* (*furar* «agujerear»). Equivale a «la gota horada la piedra».")
-cl(W, 2, "A prefeitura prometeu tomar ___ (medidas).", "providências",
+cl(W, 2, "A prefeitura prometeu tomar ___ (medidas; empieza con «p»).", "providências",
    "«Tomar medidas» se dice *tomar providências*: *providência* es «medida, disposición», no la providencia divina.")
 cl(W, 2, "As partes chegaram ___ um acordo.", "a",
    "*Chegar a um acordo* es «llegar a un acuerdo», con la misma preposición *a*. *Chegar* siempre pide *a* (en el habla, *em*).")
@@ -1883,14 +1895,18 @@ tr(W, 0, "El Cristo cumplió 90 años en 2021.", "O Cristo fez 90 anos em 2021."
     "O Cristo Redentor completou 90 anos em 2021"],
    "fazer / completar anos, nunca «cumprir». El Cristo Redentor se inauguró en octubre de 1931.")
 tr(W, 1, "Metí la pata con mi jefe.", "Pisei na bola com o meu chefe.",
-   ["Pisei na bola com meu chefe", "Eu pisei na bola com o meu chefe", "Eu pisei na bola com meu chefe"],
+   ["Pisei na bola com meu chefe", "Eu pisei na bola com o meu chefe", "Eu pisei na bola com meu chefe",
+    "Dei uma mancada com o meu chefe", "Dei uma mancada com meu chefe",
+    "Dei um fora com o meu chefe", "Dei um fora com meu chefe"],
    "«Meter la pata» se dice *pisar na bola*, con el verbo *pisar* y *na* (*em + a*). Registro coloquial.")
 tr(W, 1, "Nos las arreglamos para entrar.", "A gente deu um jeito de entrar.",
    ["Demos um jeito de entrar", "Nós demos um jeito de entrar", "A gente deu um jeito para entrar",
-    "Demos um jeito para entrar", "Nós demos um jeito para entrar"],
+    "Demos um jeito para entrar", "Nós demos um jeito para entrar",
+    "A gente se virou para entrar", "Nós nos viramos para entrar"],
    "«Arreglárselas para» es *dar um jeito de* + infinitivo: *a gente deu um jeito de entrar*.")
 tr(W, 1, "Me dejó plantado.", "Ele me deu um bolo.",
-   ["Me deu um bolo", "Ela me deu um bolo"],
+   ["Me deu um bolo", "Ela me deu um bolo", "Ele me deixou plantado", "Ela me deixou plantado",
+    "Me deixou plantado"],
    "«Dejar plantado» es *dar um bolo* (coloquial): *ele me deu um bolo*. Quien queda plantado *leva um bolo*.")
 tr(W, 2, "Hay que tener en cuenta el clima.", "É preciso levar em conta o clima.",
    ["É preciso levar o clima em conta", "Tem que levar em conta o clima",
@@ -1906,14 +1922,16 @@ fx(W, 0, "Faz falta reservar mesa no sábado.", "Faz falta", "É preciso", "espa
    "«Hace falta + infinitivo» = é preciso; faz falta es echar de menos.",
    goodAlt=["É necessário"])
 fx(W, 2, "É preciso ter em cuenta o orçamento.", "ter em cuenta", "levar em conta", "espanol",
-   "«Tener en cuenta» es *levar em conta*: el verbo es *levar* y la palabra es *conta*, no *cuenta*.")
+   "«Tener en cuenta» es *levar em conta*: la palabra es *conta*, no *cuenta*. *Ter em conta* también existe, pero en Brasil se usa menos.",
+   goodAlt=["ter em conta"])
 fx(W, 1, "Estou com a mosca atrás da orelha.", "mosca", "pulga", "espanol",
    "En portugués: estar com a pulga atrás da orelha.")
 
 gd(W, 0, [["hacer una pregunta", "fazer uma pergunta"], ["hacer una fiesta", "fazer uma festa"],
           ["hacer ejercicio", "fazer exercício"]],
    "hacer falta (es necesario) → ___", "é preciso", "fazer falta",
-   "El calco con fazer funciona muchas veces, pero no acá: «hace falta reservar» = é preciso reservar.")
+   "El calco con fazer funciona muchas veces, pero no acá: «hace falta reservar» = é preciso reservar.",
+   ["é necessário", "ser preciso", "ser necessário"])
 gd(W, 0, [["cumplir una promesa", "cumprir uma promessa"], ["cumplir un plazo", "cumprir um prazo"],
           ["cumplir la ley", "cumprir a lei"]],
    "cumplir 30 años → ___", "fazer 30 anos", "cumprir 30 anos",
@@ -1985,7 +2003,7 @@ ch(W, 0, "Ultimamente ___ muito calor em São Paulo.",
    "Repetición hasta hoy: perfeito composto (tem feito = viene haciendo). *Tinha feito* sería anterior a otro pasado, y *ultimamente* llega hasta hoy.")
 ch(W, 1, "Vou ___ feira ___ oito.",
    ["à / às", "a / as", "à / as"], "à / às",
-   "à feira (a + a) y às oito (a + as): las horas siempre con crase.")
+   "à feira (a + a) y às oito (a + as): «a las» lleva crase. Tras *para* o *desde*, no: *desde as oito*.")
 ch(W, 2, "(Ofício) ___ o resultado assim que possível.",
    ["Informar-lhe-emos", "Lhe informaremos", "Informaremos-lhe"], "Informar-lhe-emos",
    "Al comienzo de la oración y con futuro, la norma pide mesóclise: *informar-lhe-emos*. Nunca se "

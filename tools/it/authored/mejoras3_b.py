@@ -192,7 +192,7 @@ ITEMS = [
         "Abbiamo bevuto un ___ senza pretese, ma buono.",
         "vinello",
         "*Vinello*: vino liviano, de mesa, dicho con simpatía. Con *-accio* el juicio se da vuelta: "
-        "*vinaccio* es un vino malo."),
+        "*vinaccio* es un vino malo.", alt=["vinetto"]),
     _fx("m3-46-10", 46, S46, "parola_spagnola",
         "Aspettami un momentito, finisco di scrivere e arrivo.",
         "momentito", "momentino",
@@ -220,7 +220,7 @@ ITEMS = [
         "duplicado del castellano no se calca: con *a tuo fratello* alcanza."),
     _tr("m3-48-02", 48, D48,
         "Fue la directora la que propuso cambiar el horario de las clases.",
-        ["È stata la direttrice {a proporre|che ha proposto} di {cambiare|modificare} l'orario delle lezioni."],
+        ["È stata la {direttrice|preside} {a proporre|che ha proposto} di {cambiare|modificare} l'orario delle lezioni."],
         "Frase escindida: *è stata* + sujeto + *a* + infinitivo (o *che ha proposto*). *Essere* "
         "concuerda con el sujeto: *è stata la direttrice*."),
     _tr("m3-48-03", 48, D48,
@@ -407,7 +407,7 @@ ITEMS = [
         "Quest'anno assisto all'università di Bologna.",
         "assisto all'università", "frequento l'università",
         "Ir a la universidad o a un curso es *frequentare*: *frequento l'università*. *Assistere a* es "
-        "presenciar, como espectador: *assistere a una lezione*."),
+        "presenciar, como espectador: *assistere a una lezione*.", goodAlt=["vado all'università"]),
     _fx("m3-50-10", 50, L50, "falso_amico",
         "Mi hanno licenziato in giurisprudenza nel 2019.",
         "hanno licenziato", "sono laureato",

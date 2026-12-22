@@ -68,7 +68,7 @@ ITEMS = [
        alt=["Ne parlo con Marco", "Io ne parlo con Marco."], typed=True),
     tr("mj-21-12", 21, T21, "B1", "¡No lo logro!", "Non ce la faccio!",
        "farcela: ci + la, y ci pasa a ce: non ce la faccio.",
-       alt=["Non ce la faccio", "Io non ce la faccio!"], typed=True),
+       alt=["Non ce la faccio", "Io non ce la faccio!", "Non ci riesco!"], typed=True),
     fx("mj-21-13", 21, T21, "B1", "Hai dei biscotti? — Sì, ho tre.", "ho tre", "ne ho tre",
        "Hai dei biscotti? — Sì, ne ho tre.",
        "Cantidad sin nombrar la cosa: falta ne (ne ho tre)."),

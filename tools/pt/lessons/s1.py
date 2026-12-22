@@ -592,9 +592,8 @@ LESSONS = {
          ["o *bolo* [ô], os *bolos* [ô]", "la torta, las tortas: no cambia"]],
   "warn": "En español la o no cambia nunca. Acá *ovos*, *olhos*, *novos* "
           "suenan con ó abierta, como *avó*: si la cerrás, se nota el acento.",
-  "tip": "Pasa con *ovo, olho, porto, corpo, jogo, fogo, povo, novo, grosso*, y también "
-         "con *osso, porco, posto, esforço* y los adjetivos en *-oso* (*famoso → famosos, famosa*). "
-         "Otras, como *bolo* o *gosto*, quedan cerradas: se aprenden de a una."},
+  "tip": "Pasa con *ovo, olho, porto, corpo, jogo, fogo, povo, novo, osso* y los adjetivos en *-oso* "
+         "(*famosos, famosa*). *Bolo* y *gosto* quedan cerradas: se aprenden de a una."},
 
  {"h": "Comparar: mais... do que, maior, melhor",
   "q": [{"prompt": "«Río es más grande que Niterói.»", "answer": "O Rio é maior do que Niterói.", "options": ["O Rio é maior do que Niterói.", "O Rio é mais grande do que Niterói.", "O Rio é más grande que Niterói."]}],
@@ -1190,10 +1189,8 @@ LESSONS = {
          ["*Onde é que* fica o metrô?", "¿Dónde queda el subte?"],
          ["Você vai vender *o quê*?!", "¿¡Vas a vender qué!?"],
          ["Você é de Rosário, *né*?", "Sos de Rosario, ¿no?"]],
-  "warn": "Después de *é que*, con pronombre va sujeto + verbo: *onde é que você mora?*, "
-          "no «onde é que mora você». Con un sustantivo, el sujeto puede ir detrás: "
-          "*onde é que fica o metrô?* Al final, *quê* lleva "
-          "circunflejo: *o quê?*",
+  "warn": "Después de *é que*, el pronombre va antes del verbo: *onde é que você mora?* "
+          "Un sustantivo puede ir detrás: *onde é que fica o metrô?* Al final, *quê* lleva circunflejo: *o quê?*",
   "tip": "*né?* = ¿no?, ¿cierto? Ojo: el «¿viste?» porteño no es *viu?*, "
          "que en Brasil remata un aviso: *se cuida, viu?*"},
 

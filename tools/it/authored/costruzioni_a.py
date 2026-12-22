@@ -149,7 +149,8 @@ fx(16, T, "tempo_verbale", "Stamattina mi alzai alle sei.", "alzai", "sono alzat
 tr(38, T, "Anoche hablé con mi hermana por teléfono.",
    ["Ieri sera ho parlato con mia sorella al telefono", "Ieri sera ho sentito mia sorella al telefono",
     "Ieri sera ho telefonato a mia sorella", "Ho parlato con mia sorella al telefono ieri sera",
-    "Ieri sera ho parlato al telefono con mia sorella", "Ho sentito mia sorella al telefono ieri sera"],
+    "Ieri sera ho parlato al telefono con mia sorella", "Ho sentito mia sorella al telefono ieri sera",
+    "Ieri sera ho parlato con mia sorella per telefono", "Ieri sera ho parlato per telefono con mia sorella"],
    "Ya viste el remoto, pero para ayer o anoche el italiano estándar sigue con el *prossimo*: "
    "*ho parlato*. «Parlai» para ayer se oye en el sur y en Toscana, pero en el resto suena raro.")
 tr(38, T, "¿Ya almorzaste?",
@@ -183,7 +184,7 @@ tr(25, T, "Sí, estuve el año pasado.",
 tr(25, T, "Sí, quedan algunos.",
    ["Sì, ce ne sono ancora alcuni", "Sì, ce ne sono alcuni", "Sì, ne sono rimasti alcuni",
     "Sì, ne restano alcuni", "Sì, ne rimangono alcuni", "Sì, ce ne sono ancora un po'",
-    "Sì, ne sono rimasti un po'"],
+    "Sì, ne sono rimasti un po'", "Sì, ce n'è ancora qualcuno", "Sì, ne è rimasto qualcuno", "Sì, ne resta qualcuno"],
    NE + " Con *ci sono*, el *ci* se vuelve *ce* delante de *ne*: *ce ne sono*.",
    prompt=ctx("Ci sono ancora biscotti?"))
 
@@ -243,7 +244,7 @@ tr(40, T, "Es la persona más generosa que conozco.",
    ["È la persona più generosa che io conosca", "È la persona più generosa che conosca"],
    SUP + " En presente: *che io conosca*. El *io* ayuda porque *conosca* sirve para tres personas.")
 cz(40, T, "Completá con el verbo entre paréntesis.",
-   "È l'unico ristorante che ___ (essere) aperto la domenica.", "sia",
+   "È l'unico ristorante che ___ (essere) aperto la domenica. (en registro cuidado)", "sia",
    "*L'unico che*, como el superlativo, pide congiuntivo en el registro cuidado: *che sia aperto*.")
 
 tr(48, T, "Es el libro más difícil que leí.",
@@ -263,11 +264,11 @@ tr(21, CI, "Dejá, yo me encargo.",
    ["Lascia, ci penso io", "Lascia stare, ci penso io", "Lascia perdere, ci penso io", "Ci penso io"],
    "«Yo me encargo» es *ci penso io* (pienso en eso yo). " + CIA)
 tr(21, CI, "¡No lo puedo creer!",
-   ["Non ci posso credere!", "Non posso crederci!"],
+   ["Non ci posso credere!", "Non posso crederci!", "Non ci credo!"],
    "*Credere a qualcosa* → *ci credo*. Por eso «no lo puedo creer» es *non ci posso credere*: "
    "nunca «non lo posso credere».")
 tr(21, CI, "Lo intenté, pero no pude.",
-   _combo("Ci ho provato, ma non ci sono ", ["riuscito", "riuscita"]),
+   _combo("Ci ho provato, ma non ", ["ci sono riuscito", "ci sono riuscita", "ce l'ho fatta"]),
    CIA + " *Riuscire* va con *essere*: *ci sono riuscito/a*.")
 tr(21, CI, "Sí, puedo.",
    ["Sì, ci riesco", "Sì, ci riesco!"],
@@ -288,7 +289,7 @@ tr(21, CI, "Todavía no, lo pienso esta noche.",
    ["Non ancora, ci penso stasera", "Ancora no, ci penso stasera", "Non ancora, ci penso questa sera"],
    CIA, prompt=ctx("Hai pensato al regalo per la mamma?"))
 tr(21, CI, "Yo sí creo.",
-   ["Io sì, ci credo", "Io ci credo", "Sì, io ci credo", "Io invece ci credo"],
+   ["Io sì, ci credo", "Io ci credo", "Sì, io ci credo", "Io invece ci credo", "Io sì", "Io sì che ci credo"],
    "*Credere ai fantasmi* → *ci credo*. " + CIA,
    prompt=ctx("Non credo ai fantasmi. E tu?"))
 ch(21, CI, "Il tuo progetto? ___ penso spesso.", ["Ci", "Lo", "Ne"], "Ci",
@@ -301,7 +302,7 @@ ch(21, CI, "Il tuo progetto? ___ trovo molto interessante.", ["Lo", "Ci", "Ne"],
 
 tr(28, CI, "Lo intenté varias veces, pero al final no pude.",
    _combo("Ci ho provato ", ["più volte", "diverse volte", "varie volte", "molte volte"],
-          ", ma alla fine non ci sono ", ["riuscito", "riuscita"]),
+          ", ma alla fine non ", ["ci sono riuscito", "ci sono riuscita", "ce l'ho fatta"]),
    CIA + " *Alla fine* (al final) cierra la frase; *ma* contrasta.")
 tr(28, CI, "Pensalo bien, ya que después no podés cambiar de idea.",
    _combo("Pensaci bene, ", ["dato che", "visto che", "perché", "poiché"], " dopo non puoi cambiare idea") +
@@ -369,7 +370,9 @@ fx(34, ACC, "preposizione", "Il ragazzo a cui ho incontrato ieri è il fratello 
    "*Incontrare qualcuno* es directo, así que el relativo es *che*. *A cui* va con verbos de «a»: "
    "*il ragazzo a cui ho telefonato*.")
 tr(34, ACC, "Le pregunté la hora a Luca.",
-   ["Ho chiesto l'ora a Luca", "Ho domandato l'ora a Luca", "A Luca ho chiesto l'ora"],
+   ["Ho chiesto l'ora a Luca", "Ho domandato l'ora a Luca", "A Luca ho chiesto l'ora",
+    "Ho chiesto a Luca l'ora", "Ho chiesto a Luca che ora è", "Ho chiesto a Luca che ore sono",
+    "Ho chiesto a Luca che ora era", "Ho chiesto a Luca che ore erano"],
    "Acá la «a» sí va: *chiedere qualcosa a qualcuno*. Lo que preguntás es directo (*l'ora*); "
    "a quién, indirecto (*a Luca*).")
 
@@ -385,7 +388,7 @@ ch(42, ACC, "Le pedí a Paolo que me esperara.", ["Ho chiesto a Paolo di aspetta
    "*invitare*, *ringraziare*, no: son directos.")
 
 tr(48, ACC, "A Marco no lo vi más.",
-   ["Marco non l'ho più visto", "Non ho più visto Marco"],
+   ["Marco non l'ho più visto", "Non ho più visto Marco", "Marco non l'ho visto più", "Non ho visto più Marco"],
    "Al adelantar el objeto (dislocación), el italiano lo retoma con *lo*, pero sin «a»: "
    "*Marco non l'ho più visto*. «A Marco» sería indirecto.")
 fx(48, ACC, "a_personale", "A Giulia la conosco da anni.", "A Giulia", "Giulia",

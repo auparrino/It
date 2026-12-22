@@ -232,7 +232,7 @@ WEEK = {
         ch(0, "Elegí el caso.", "Sie ist an ___ interessiert.", "dem Projekt", ["dem Projekt", "das Projekt", "des Projekts"], "*interessiert an* + dativo."),
         ch(0, "Elegí el caso.", "Ich bin an ___ gewöhnt.", "den Lärm", ["den Lärm", "dem Lärm", "des Lärms"], "*gewöhnt an* + acusativo (a diferencia de *interessiert an* + Dat.)."),
         ch(0, "Elegí el adjetivo.", "Wer ist hier für die Organisation ___?", "zuständig", ["zuständig", "abhängig", "einverstanden"], "*zuständig für* + Akk. = a cargo de."),
-        cz(0, "Escribí la preposición.", "Ich bin ___ dir enttäuscht.", "von", note="*enttäuscht von* + persona; *über* + hecho."),
+        cz(0, "Escribí la preposición.", "Ich bin ___ dir enttäuscht.", "von", note="*enttäuscht von* + persona o cosa (*von dir*, *vom Film*); con un hecho, también *über* + acusativo."),
         cz(0, "Escribí la preposición.", "Die Kinder sind ___ den Ausflug gespannt.", "auf", note="*gespannt auf* + Akk. = expectante por."),
         cz(0, "Escribí la preposición.", "Die Eltern sind sehr besorgt ___ ihren Sohn.", "um", note="*besorgt um* + Akk. = preocupado por."),
         cz(0, "Escribí la preposición.", "Viele Rentner sind ___ Hilfe angewiesen.", "auf", note="*angewiesen auf* + Akk. = depender de algo para arreglárselas."),

@@ -103,8 +103,8 @@ ty(W, 0, "Parece que o prefeito desistiu da reeleição. → Pode ser que o pref
 ty(W, 1, "Os moradores protestaram muito; mesmo assim, a obra continuou. → Por mais que os moradores ___, a obra continuou.",
    "protestassem",
    "*Por mais que* va siempre con subjuntivo; con la principal en pasado, imperfeito: "
-   "*protestassem*. *Tenham protestado* también vale.",
-   alt=["tenham protestado"])
+   "*protestassem*. *Tenham protestado* y *tivessem protestado* también valen.",
+   alt=["tenham protestado", "tivessem protestado"])
 ty(W, 2, "A orla ficou mais segura, mas o comércio local perdeu clientes. → A orla ficou mais segura; ___ perdeu clientes.",
    "em contrapartida, o comércio local",
    "Para contrastar dos efectos de una misma medida: *em contrapartida* (en cambio). "

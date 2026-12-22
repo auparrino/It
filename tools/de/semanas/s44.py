@@ -267,8 +267,10 @@ WEEK = {
         tr(0, "¡Cruzo los dedos por vos!", "Ich drücke dir die Daumen!", ["Ich drücke dir die Daumen!", "Ich drück dir die Daumen!"], "*jemandem die Daumen drücken*, con dativo."),
         tr(0, "Estoy harto de este ruido.", "Ich habe die Nase voll von diesem Lärm.",
            V(["Ich habe", "Ich hab"], " die Nase voll von ", ["diesem", "dem"], " Lärm.")
-           + V(["Ich habe", "Ich hab"], " von ", ["diesem", "dem"], " Lärm die Nase voll."),
-           "*die Nase voll haben von* + dativo."),
+           + V(["Ich habe", "Ich hab"], " von ", ["diesem", "dem"], " Lärm die Nase voll.")
+           + V(["Ich habe", "Ich hab"], [" diesen", " den"], " Lärm satt.")
+           + V(["Ich habe", "Ich hab"], " genug von ", ["diesem", "dem"], " Lärm."),
+           "*die Nase voll haben von* + dativo. También *etwas satthaben* + acusativo: *Ich habe diesen Lärm satt*."),
         tr(0, "¡Tuvimos suerte!", "Wir haben Schwein gehabt!",
            ["Wir haben Schwein gehabt!", "Wir hatten Schwein!", "Da haben wir Schwein gehabt!", "Wir haben Glück gehabt!", "Wir hatten Glück!", "Da haben wir Glück gehabt!"],
            "Coloquial: *Schwein haben*; neutro: *Glück haben*."),

@@ -1027,10 +1027,14 @@
    "stem": "Son las 12 y cuarto de la noche (pasada la medianoche).",
    "answer": "È mezzanotte e un quarto.",
    "alt": [
-    "È mezzanotte e quindici."
+    "È mezzanotte e quindici.",
+    "Sono le dodici e un quarto di notte.",
+    "Sono le dodici e un quarto.",
+    "Sono le dodici e quindici.",
+    "Sono le zero e quindici."
    ],
    "drop": false,
-   "note": "Mezzogiorno y mezzanotte van con è, en singular."
+   "note": "Mezzogiorno y mezzanotte van con *è*, en singular; con *le dodici*, plural: *sono le dodici e un quarto*."
   },
   "d04-040": {
    "consigna": "Escribí la hora en italiano, con los números en letras.",
@@ -1797,7 +1801,9 @@
    "stem": "Entiendo.",
    "answer": "Capisco.",
    "alt": [
-    "Io capisco."
+    "Io capisco.",
+    "Comprendo.",
+    "Io comprendo."
    ],
    "drop": false,
    "note": "*capire* («entender») lleva -isc-: *capisco*. El sujeto se omite, como en castellano."
@@ -2113,7 +2119,7 @@
    "answer": "siamo",
    "alt": [],
    "drop": false,
-   "note": "Si en el sujeto estás vos (*io ed Emilio*), el verbo va en *noi*: *siamo*. Delante de vocal, *e* suele volverse *ed*."
+   "note": "Si en el sujeto estás vos (*io ed Emilio*), el verbo va en *noi*: *siamo*. Delante de otra *e*, la conjunción *e* suele volverse *ed*."
   },
   "d07-010": {
    "consigna": "Completá con la forma correcta de essere en presente.",
@@ -3092,7 +3098,9 @@
    "type": "translate",
    "stem": "¿Está Francesca?",
    "answer": "C’è Francesca?",
-   "alt": [],
+   "alt": [
+    "Francesca c'è?"
+   ],
    "drop": false,
    "note": "«Estar» en un lugar, presente, se dice *esserci*: *C’è Francesca?* (*ci* = «ahí»), no *è*."
   },
@@ -3123,7 +3131,9 @@
    "type": "translate",
    "stem": "No hay (de eso).",
    "answer": "Non ce n’è.",
-   "alt": [],
+   "alt": [
+    "Non ce ne sono."
+   ],
    "drop": false,
    "note": "«No hay de eso» = *non ce n’è*: *ci* pasa a *ce* ante *ne*, y *ne* se apostrofa ante *è*."
   }

@@ -115,7 +115,9 @@
    "type": "cloze",
    "stem": "Riccardo ___ (perdere) i documenti.",
    "answer": "ha perso",
-   "alt": [],
+   "alt": [
+    "ha perduto"
+   ],
    "drop": false,
    "note": "*perdere* tiene participio irregular *perso* (también *perduto*): *ha perso*."
   },
@@ -1041,7 +1043,7 @@
   "d18-020": {
    "consigna": "Completá con el futuro simple del verbo entre paréntesis.",
    "type": "cloze",
-   "stem": "Chiara e Laura ci ___ (visitare)?",
+   "stem": "Chiara e Laura ___ (visitare) il museo?",
    "answer": "visiteranno",
    "alt": [],
    "drop": false,
@@ -1174,7 +1176,9 @@
     "Non appena lo sapranno, ce lo diranno.",
     "Non appena lo sapranno ce lo diranno",
     "Appena sapranno, ce lo diranno.",
-    "Appena sapranno ce lo diranno"
+    "Appena sapranno ce lo diranno",
+    "Appena lo avranno saputo, ce lo diranno.",
+    "Appena l'avranno saputo, ce lo diranno."
    ],
    "drop": false,
    "note": "Tras *appena* con acción futura, el italiano pone futuro: *appena lo sapranno* (no subjuntivo como «apenas lo sepan»)."
@@ -1187,7 +1191,9 @@
    "alt": [
     "Quando arriverete mangeremo",
     "Quando arriverete, noi mangeremo.",
-    "Quando arriverete noi mangeremo"
+    "Quando arriverete noi mangeremo",
+    "Quando sarete arrivati, mangeremo.",
+    "Quando sarete arrivate, mangeremo."
    ],
    "drop": false,
    "note": "Tras *quando* con acción futura: futuro, *quando arriverete*, donde decimos «cuando lleguen»."
@@ -1427,7 +1433,7 @@
   "d18-055": {
    "consigna": "Completá con el condizionale presente del verbo entre paréntesis.",
    "type": "cloze",
-   "stem": "Chiara e Laura ci ___ (visitare)?",
+   "stem": "Chiara e Laura ___ (visitare) il castello?",
    "answer": "visiterebbero",
    "alt": [],
    "drop": false,
@@ -1569,9 +1575,11 @@
    "type": "cloze",
    "stem": "Se tu ___ (volere) sapere, gli ho telefonato.",
    "answer": "vuoi",
-   "alt": [],
+   "alt": [
+    "volevi"
+   ],
    "drop": false,
-   "note": "*se* + presente: *se vuoi sapere*, «si querés saber»."
+   "note": "*se* + presente: *se vuoi sapere*, «si querés saber». Con el imperfetto, *se volevi sapere*, «por si querías saber»."
   },
   "d19-010": {
    "consigna": "Completá la parte con «se» usando el indicativo (presente, futuro o imperfetto) según la otra parte de la frase. Puede haber más de una respuesta.",
@@ -1821,7 +1829,8 @@
    "alt": [
     "se lo incontri per caso",
     "se per caso tu lo incontri",
-    "se per caso lo incroci"
+    "se per caso lo incroci",
+    "se lo incroci per caso"
    ],
    "drop": false,
    "note": "*se per caso* («si por casualidad») va con presente para una posibilidad real; «cruzarse con alguien» es *incontrare* + directo."
@@ -1853,7 +1862,8 @@
    "stem": "si no me equivoco",
    "answer": "se non sbaglio",
    "alt": [
-    "se non mi sbaglio"
+    "se non mi sbaglio",
+    "se non erro"
    ],
    "drop": false,
    "note": "*sbagliare* = «equivocarse», sin pronombre: *se non sbaglio*."
@@ -1973,7 +1983,7 @@
   "d20-011": {
    "consigna": "Completá con el congiuntivo presente del verbo entre paréntesis.",
    "type": "cloze",
-   "stem": "È importante che loro ___ (imparare) la verità.",
+   "stem": "È importante che loro ___ (imparare) le regole.",
    "answer": "imparino",
    "alt": [],
    "drop": false,
@@ -2795,7 +2805,7 @@
   "d22-018": {
    "consigna": "Completá con el congiuntivo trapassato. El auxiliar está indicado (auxiliar/verbo).",
    "type": "cloze",
-   "stem": "Vi avrei visitato se mi ___ (avere/dare) l’indirizzo.",
+   "stem": "Vi avrei visitato se voi mi ___ (avere/dare) l’indirizzo.",
    "answer": "aveste dato",
    "alt": [],
    "drop": false,
@@ -2902,13 +2912,13 @@
   "d22-029": {
    "consigna": "Completá con el congiuntivo passato o trapassato según la concordancia de tiempos (o con el infinitivo pasado si no hay «che»). El auxiliar está indicado.",
    "type": "cloze",
-   "stem": "Speravo di ___ (avere/visitare) tutti i musei prima di partire.",
+   "stem": "Ero contento di ___ (avere/visitare) tutti i musei prima di partire.",
    "answer": "avere visitato",
    "alt": [
     "aver visitato"
    ],
    "drop": false,
-   "note": "Mismo sujeto → *di* + infinitivo pasado: *di avere visitato*."
+   "note": "Mismo sujeto y acción anterior → *di* + infinitivo pasado: *di avere visitato*."
   },
   "d22-030": {
    "consigna": "Completá con el congiuntivo passato o trapassato según la concordancia de tiempos (o con el infinitivo pasado si no hay «che»). El auxiliar está indicado.",

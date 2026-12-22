@@ -478,7 +478,7 @@ cl(W, 2, "Esse relatório, a diretoria já leu. → A diretoria já ___.", "leu 
 # ===========================================================================
 # Semana 46 · Preguntar en Brasil, de vuelta
 # ===========================================================================
-cl(46, None, "— Comprei um apartamento em Lisboa. — Você comprou ___?! (no lo podés creer)",
+cl(46, None, "— Comprei um apartamento em Lisboa. — Você comprou ___?! (no lo podés creer: ¿qué cosa?)",
    "o quê",
    "La palabra de pregunta al final, con circunflejo, muestra sorpresa: *você comprou o "
    "quê?* Es del habla de Brasil; en Portugal la pregunta con palabra al final también existe "
@@ -493,7 +493,7 @@ cb(W, 2, "Os dados são incompletos. Não é possível concluir nada. (de forma 
    _x("Os dados são incompletos", [", ", " "], ["de forma que", "de modo que"], " não é possível concluir nada"),
    "*de forma que* + indicativo presenta la consecuencia en un texto argumentativo («de modo "
    "que, así que»). Con subjuntivo sería finalidad.", T_CONS)
-cl(W, 2, "O governo anunciou cortes na educação. ___ cortes provocaram protestos em todo o país.",
+cl(W, 2, "O governo anunciou cortes na educação. ___ (esos) cortes provocaram protestos em todo o país.",
    "Tais",
    "*tal* retoma lo dicho y concuerda en número: *tal corte*, *tais cortes*. También *esses "
    "cortes*. Evitá *os mesmos*.", T_COHE, alt=["Esses", "Os referidos", "Estes"])
@@ -518,7 +518,8 @@ cb(W, 2, "A pesquisa ouviu dois mil jovens. Os resultados da pesquisa saem amanh
 cl(W, 2, "O desmatamento cresceu 15% no último ano. ___ mostra que a fiscalização falhou.",
    "Isso",
    "*isso* retoma la oración entera. También un sustantivo resumen: *esse aumento*, *tal "
-   "dado*.", T_COHE, alt=["Esse dado", "Esse aumento", "Tal aumento", "Esse número"])
+   "dado*.", T_COHE, alt=["Isto", "Esse dado", "Esse aumento", "Tal aumento", "Esse número", "Tal dado",
+                       "Esse crescimento", "Tal crescimento", "O aumento"])
 cl(W, 2, "O Rio e São Paulo disputam turistas: ___ tem praia; o segundo, museus.",
    "o primeiro",
    "*o primeiro… o segundo* ordena dos referentes ya nombrados, en el orden en que aparecieron. "

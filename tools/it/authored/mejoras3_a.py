@@ -13,6 +13,7 @@ P29 = "Empezá con lo que está entre paréntesis y usá el congiuntivo passato.
 P32 = "Reescribí la frase empezando como se indica."
 P33 = "Reescribí la situación como hipótesis con «se»."
 P37 = "Pasá la frase al passato remoto."
+TR37 = "Traducí al italiano con el passato remoto, como en un relato escrito."
 P38 = "Pasá la frase al discurso indirecto."
 
 
@@ -115,7 +116,7 @@ ITEMS = [
          stem="Por lo que sé, el negocio abre a las nueve.",
          answer="Per quanto ne so, il negozio apre alle nove",
          alt=["Per quanto so, il negozio apre alle nove",
-              "Che io sappia, il negozio apre alle nove"],
+              "Che io sappia, il negozio apre alle nove", "Per quel che ne so, il negozio apre alle nove", "Per quello che ne so, il negozio apre alle nove", "Da quel che so, il negozio apre alle nove", "Da quello che so, il negozio apre alle nove"],
          note="*per quanto ne so* limita lo que afirmás: «por lo que sé». También se dice *che io sappia*, "
               "con congiuntivo."),
 
@@ -140,7 +141,7 @@ ITEMS = [
               "Mi fa piacere che tu abbia superato l'esame",
               "Sono contento che tu abbia passato l'esame",
               "Sono contenta che tu abbia passato l'esame",
-              "Mi fa piacere che tu abbia passato l'esame"],
+              "Mi fa piacere che tu abbia passato l'esame", "Sono felice che tu abbia passato l'esame"],
          note="Una emoción (*sono contento che*, *mi fa piacere che*) pide congiuntivo; el examen ya pasó, "
               "así que va el passato: *abbia superato*."),
     dict(id="m3-29-03", type="translate", topic="congiuntivo passato", level="B2", w=29, prompt=TR,
@@ -296,7 +297,7 @@ ITEMS = [
          alt=["Se io fossi in te, non accetterei quel lavoro",
               "Al posto tuo, non accetterei quel lavoro",
               "Se fossi al posto tuo, non accetterei quel lavoro",
-              "Se fossi in te, quel lavoro non lo accetterei"],
+              "Se fossi in te, quel lavoro non lo accetterei", "Al tuo posto, non accetterei quel lavoro", "Se fossi al tuo posto, non accetterei quel lavoro"],
          note="«Si yo fuera vos» se dice *se fossi in te* (o *al posto tuo*). Tipo II: congiuntivo imperfetto "
               "con el *se*, condizionale en la otra parte."),
     dict(id="m3-33-02", type="translate", topic="periodo ipotetico", level="B2", w=33, prompt=TR,
@@ -375,7 +376,7 @@ ITEMS = [
         "Corregir de más también es un error."),
 
     # ================= Settimana 37: Passato remoto =================
-    dict(id="m3-37-01", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR,
+    dict(id="m3-37-01", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR37,
          stem="Leonardo pintó la Última Cena en Milán.",
          answer="Leonardo dipinse l'Ultima Cena a Milano",
          alt=["Leonardo da Vinci dipinse l'Ultima Cena a Milano",
@@ -383,7 +384,7 @@ ITEMS = [
               "A Milano Leonardo dipinse l'Ultima Cena"],
          note="Hecho histórico cerrado: passato remoto. *dipingere* sigue el patrón 1-3-6: *dipinsi, dipinse, "
               "dipinsero*."),
-    dict(id="m3-37-02", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR,
+    dict(id="m3-37-02", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR37,
          stem="Los romanos construyeron muchos puentes.",
          answer="I romani costruirono molti ponti",
          alt=["I Romani costruirono molti ponti",
@@ -391,7 +392,7 @@ ITEMS = [
               "I romani costruirono tanti ponti"],
          note="*costruire* es regular en *-ire*: *costruirono*. En un texto escrito sobre historia antigua, "
               "lo normal es el passato remoto."),
-    dict(id="m3-37-03", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR,
+    dict(id="m3-37-03", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR37,
          stem="Mi abuelo nació en Sicilia y vino a la Argentina en 1950.",
          answer="Mio nonno nacque in Sicilia e venne in Argentina nel 1950",
          alt=["Mio nonno nacque in Sicilia e arrivò in Argentina nel 1950",
@@ -399,12 +400,12 @@ ITEMS = [
               "Mio nonno nacque in Sicilia ed emigrò in Argentina nel 1950"],
          note="Dos irregulares del patrón 1-3-6: *nascere → nacque*, *venire → venne*. "
               "Con países, *in Argentina*, sin artículo; con años, *nel 1950*."),
-    dict(id="m3-37-04", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR,
+    dict(id="m3-37-04", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR37,
          stem="Esa noche nadie durmió.",
          answer="Quella notte nessuno dormì",
          alt=["Nessuno dormì quella notte"],
          note="Verbo regular en *-ire*: *dormì*, con tilde. Sin tilde, *dormi* es «dormís» o «dormí» (imperativo)."),
-    dict(id="m3-37-05", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR,
+    dict(id="m3-37-05", type="translate", topic="passato remoto", level="B2", w=37, prompt=TR37,
          stem="Apenas lo supo, llamó a su madre.",
          answer="Appena lo seppe, chiamò sua madre",
          alt=["Non appena lo seppe, chiamò sua madre",
@@ -496,14 +497,16 @@ ITEMS = [
          alt=["Marco ha detto che sarebbe andato a Roma il giorno dopo",
               "Marco ha detto che l'indomani sarebbe andato a Roma",
               "Marco ha detto che il giorno dopo andava a Roma",
-              "Marco ha detto che sarebbe andato a Roma il giorno seguente"],
+              "Marco ha detto che sarebbe andato a Roma il giorno seguente", "Marco ha detto che il giorno successivo sarebbe andato a Roma", "Marco ha detto che sarebbe andato a Roma il giorno successivo", "Marco ha detto che il giorno seguente sarebbe andato a Roma", "Marco ha detto che sarebbe andato a Roma l'indomani"],
          note="Dos cambios: *domani → il giorno dopo* y el presente con valor de futuro → condizionale "
               "passato (*sarebbe andato*). En el habla también se oye *andava*."),
     dict(id="m3-38-07", type="typed", topic="discorso indiretto", level="B2", w=38, prompt=P38,
          stem="Lucia: «Ieri ho visto un film bellissimo». → Lucia ha detto che…",
          answer="Lucia ha detto che il giorno prima aveva visto un film bellissimo",
-         alt=["Lucia ha detto che aveva visto un film bellissimo il giorno prima"],
-         note="*ieri → il giorno prima*, y el passato prossimo retrocede al trapassato: *ho visto → aveva visto*."),
+         alt=["Lucia ha detto che aveva visto un film bellissimo il giorno prima",
+              "Lucia ha detto che il giorno precedente aveva visto un film bellissimo",
+              "Lucia ha detto che aveva visto un film bellissimo il giorno precedente"],
+         note="*ieri → il giorno prima* (o *precedente*), y el passato prossimo retrocede al trapassato: *ho visto → aveva visto*."),
     dict(id="m3-38-08", type="typed", topic="discorso indiretto", level="B2", w=38, prompt=P38,
          stem="Il medico: «Bevi molta acqua!» → Il medico mi ha detto…",
          answer="Il medico mi ha detto di bere molta acqua",

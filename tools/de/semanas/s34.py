@@ -229,7 +229,7 @@ WEEK = {
         ch(0, "¿obwohl o auch wenn?", "___ es morgen regnet, machen wir das Fest. (no sabemos si va a llover)", "Auch wenn", ["Auch wenn", "Obwohl", "Trotzdem"], "Hipótesis, no hecho: *auch wenn*."),
         cz(0, "Escribí el conector.", "___ er seit zehn Jahren hier lebt, spricht er kaum Deutsch.", "Obwohl", note="Subordinada al principio, verbo *lebt* al final: *Obwohl*."),
         cz(0, "Escribí la forma de *haben*.", "Obwohl sie keine Zeit ___, hilft sie uns.", "hat", note="Con *obwohl*, el verbo conjugado al final."),
-        cz(0, "Escribí el conector.", "Die Wohnung ist teuer. Wir nehmen sie ___.", "trotzdem", note="Adverbio en el campo medio: «igual»."),
+        cz(0, "Escribí el conector.", "Die Wohnung ist teuer. Wir nehmen sie ___.", "trotzdem", ["trotzdem", "dennoch"], note="Adverbio en el campo medio: «igual»."),
         cz(0, "Escribí el artículo en genitivo.", "Trotz ___ Kritik hält die Regierung an dem Plan fest.", "der", note="*die Kritik* → genitivo *der Kritik*."),
         cz(0, "Escribí la forma de *sein* en pasado.", "Er ging zur Arbeit, obwohl er krank ___.", "war", note="Präteritum de *sein*, al final por *obwohl*."),
         tr(0, "Aunque está cansada, trabaja.", "Obwohl sie müde ist, arbeitet sie.", _nc("Obwohl sie müde ist, arbeitet sie.", "Sie arbeitet, obwohl sie müde ist."), "Verbo al final en la subordinada; verbo, coma, verbo."),

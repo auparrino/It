@@ -115,6 +115,16 @@ que escribiste y una línea con el porqué. «Ver más» abre el resto (la regla
 entera, las otras opciones, palabra por palabra, «No lo entiendo», «Mi respuesta
 es válida»). Con *Corrección completa*, en el perfil, sale siempre larga.
 
+## Una historia por entregas
+
+En cada idioma hay una historia real en diez episodios, uno por día de estudio:
+la condena de Giordano Bruno (italiano), la guerra de Canudos (portugués), el
+carpintero Georg Elser (alemán) y el caso Lambrakis (griego). Cada episodio se
+lee en tres minutos con la gramática de su semana (3 a 7) y corta en un punto de
+intriga: decís qué creés que va a pasar y al otro día lo comprobás. Al final de
+cada uno hay una idea de historia, política, filosofía o sociología, y al
+terminar, las fuentes. Está arriba de todo en la pantalla de hoy.
+
 ## Repasar leyendo
 
 Si un texto ya abierto junta cuatro o más palabras vencidas, el repaso del día se
@@ -125,7 +135,11 @@ para la gramática. Después de tres días sin entrar, la pantalla de hoy empiez
 por ahí.
 
 Al leer, una palabra que ya buscaste otro día primero se pregunta («¿te
-acordás?») y con otro toque se ve.
+acordás?») y con otro toque se ve. Si la buscaste en dos días distintos, podés
+sumarla a tu repaso, con la oración donde la encontraste.
+
+Algunas palabras del texto traen otra pregunta: por qué van de esa forma
+(«¿por qué *gli studenti* y no «i studenti»?»). Son tres por texto como mucho.
 
 ## El repaso, primero
 

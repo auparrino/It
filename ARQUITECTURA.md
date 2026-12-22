@@ -59,6 +59,26 @@ repaso, las rondas, las misiones, las pantallas), va en el núcleo y lee del
 paquete lo que necesita (`LANG`, `LANG.rules`, `Conj`, `Diagnosi`, los
 `*_DATA`). El núcleo no nombra un idioma nunca.
 
+**Por entregas** (`docs/js/puntate.js`, `docs/lang/<código>/puntate_data.js`).
+Diez episodios en orden, el siguiente al otro día (`Puntate.now`). Son lecturas
+(`Letture.byId` los conoce) pero no están en `Letture.EPISODI`, para que no
+entren en las listas de cada semana. `state.puntate[id] = {at, q, g}`: cuándo se
+leyó, los aciertos y la predicción. Control del contenido (gramática y palabras
+de la semana, largo, forma): `tools/lib/check_puntate.py`. Test:
+`tools/lib/test_puntate.js`.
+
+**¿Por qué va así?** (`docs/lang/<código>/gramlet_data.js`). Preguntas de
+gramática sobre una palabra de una lectura: `t` la palabra, `n` cuál de sus
+apariciones, `w` la semana de su regla, `q` la pregunta, `o` tres razones, `a` la
+buena, `x` la regla. Salen en «Repasar leyendo» (`RepasoLeer.grams`) y tienen sus
+tarjetas aparte, en `state.gramlet`: no suman deuda al repaso. Si cambia el texto
+de una lectura, `n` puede señalar otra aparición: hay que mirarlo. Test:
+`tools/lib/test_gramlet.js`.
+
+**Lo que buscás** (`lookUp`, `offerCard` en `app.js`). `state.looked[palabra]` es
+el último día en que se buscó; en la segunda vez de otro día se ofrece una ficha
+`own:look:<palabra>`.
+
 **Repasar leyendo** (`docs/js/repasoleer.js`). Elige, entre los textos abiertos,
 el que junta más palabras vencidas (`pick`, mínimo 4, máximo 10), dice qué
 palabra del texto corresponde a cada ficha (`targets`: forma exacta o la del

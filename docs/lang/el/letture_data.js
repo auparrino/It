@@ -46,6 +46,6 @@
        and one of an earlier week still unread, right under the main button,
        each with its theme (the reading's «tema»). */
     today: { title: "📖 Para leer hoy",
-             temas: { historia: "🏛️ historia", "filosofía": "🦉 filosofía", "política": "🗳️ política", vida: "🌿 vida" } }
+             temas: { historia: "🏛️ historia", "filosofía": "🦉 filosofía", "política": "🗳️ política", "sociología": "👥 sociología", vida: "🌿 vida" } }
   };
 })(typeof window !== "undefined" ? window : globalThis);

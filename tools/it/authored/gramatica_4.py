@@ -105,11 +105,11 @@ TI = "preposizioni di tempo"
 DAFA = ("«Hace» tiene dos traducciones. Si la acción **sigue**, presente + *da* "
         "(*abito qui da tre anni*). Si ya **pasó**, pasado + *fa*, que va detrás del "
         "número (*sono arrivato tre anni fa*).")
-ENTRO = "*entro* = antes de, a más tardar: marca una fecha límite (*entro venerdì*)."
+ENTRO = "*entro* = a más tardar: marca una fecha límite, que queda incluida (*entro venerdì*)."
 
-tr(9, "ti", TI, "Tengo que terminar antes del viernes.",
-   _combo(["Devo finire ", "Devo finirlo ", "Devo finire tutto "], ["entro venerdì", "prima di venerdì"]),
-   ENTRO + " *Prima di venerdì* también vale. Lo que no va es *per* + duración ni *tra*, "
+tr(9, "ti", TI, "Tengo que terminar para el viernes, a más tardar.",
+   _combo(["Devo finire ", "Devo finirlo ", "Devo finire tutto "], ["entro venerdì", "per venerdì", "al più tardi venerdì"]),
+   ENTRO + " *Prima di venerdì* es otra cosa: deja afuera el viernes. Tampoco va *tra*, "
    "que es «dentro de».")
 ch(9, "ti", TI, "Devi consegnare la domanda ___ il 30 giugno.", ["entro", "tra", "da"], "entro",
    ENTRO + " *Tra* sería «dentro de» un plazo (*tra due giorni*), no una fecha; *da*, «desde».")
@@ -153,10 +153,10 @@ ch(15, "ti", TI, "Quando l'ho conosciuto, Luca lavorava in banca ___ due anni.",
 fx(15, "ti", TI, "preposizione", "Abito in questa casa fa dieci anni.", "fa", "da",
    "Seguís viviendo ahí: *da dieci anni*. " + DAFA)
 
-cz(19, "ti", TI, es("Voy a terminar el proyecto antes de fin de mes."), "Finirò il progetto ___ la fine del mese.",
-   "entro", ENTRO + " *Prima della fine del mese* dice lo mismo con más palabras.")
-tr(19, "ti", TI, "Te contesto antes del lunes.",
-   _combo(["Ti rispondo ", "Ti risponderò "], ["entro lunedì", "prima di lunedì"]),
+cz(19, "ti", TI, es("Voy a terminar el proyecto para fin de mes, a más tardar."), "Finirò il progetto ___ la fine del mese.",
+   "entro", ENTRO + " *Per la fine del mese* también vale.", alt=["per"])
+tr(19, "ti", TI, "Te contesto para el lunes, a más tardar.",
+   _combo(["Ti rispondo ", "Ti risponderò "], ["entro lunedì", "per lunedì", "al più tardi lunedì"]),
    ENTRO + " El presente sirve para un futuro cercano, como en castellano.")
 fx(19, "ti", TI, "preposizione", "Il treno parte da dieci minuti: sbrighiamoci!", "da", "tra",
    "Todavía no salió: «dentro de diez minutos» = *tra* (o *fra*) *dieci minuti*. *Da* sería "
@@ -192,7 +192,7 @@ tr(22, "re", RE, "Decidí estudiar italiano.",
    ["Ho deciso di studiare italiano", "Ho deciso di studiare l'italiano"],
    "*decidere di* + infinitivo. «Decidí estudiar» no lleva nada en castellano: por eso se olvida.")
 tr(22, "re", RE, "Tratá de dormir un poco.",
-   ["Cerca di dormire un po'", "Prova a dormire un po'", "Cerca di dormire un pochino"],
+   ["Cerca di dormire un po'", "Prova a dormire un po'", "Cerca di dormire un pochino", "Cerca di dormire un poco", "Prova a dormire un poco"],
    "«Tratar de» = *cercare di*; «intentar» también es *provare a*. Fijate: *di* con uno, *a* con el otro.")
 tr(22, "re", RE, "Espero verte pronto.",
    ["Spero di vederti presto", "Spero di vederti presto!", "Spero di rivederti presto"],
@@ -222,7 +222,7 @@ tr(22, "re", RE, "Estoy cansado de esperar.",
    "*stanco di* + infinitivo, nunca *da*. " + ADJ)
 tr(22, "re", RE, "Me alegra mucho verte.",
    ["Sono molto contento di vederti", "Sono molto contenta di vederti",
-    "Sono contentissimo di vederti", "Sono contentissima di vederti", "Mi fa molto piacere vederti"],
+    "Sono contentissimo di vederti", "Sono contentissima di vederti", "Mi fa molto piacere vederti", "Sono molto felice di vederti", "Sono felicissimo di vederti", "Sono felicissima di vederti"],
    "«Me alegra» + verbo se dice con *contento di* + infinitivo: *sono contento di vederti*.")
 
 # vuelta: 24, 25, 26
@@ -269,7 +269,7 @@ LUN = ("«Cerca de» = *vicino a*; «lejos de» = *lontano da*; «al lado de» =
        "funde con el artículo.")
 
 cz(17, "lu", LU, es("La farmacia está al lado del banco."), "La farmacia è ___ alla banca.", "accanto",
-   "«Al lado de» = *accanto a*: *accanto alla banca*. " + LUN)
+   "«Al lado de» = *accanto a* (o *di fianco a*): *accanto alla banca*. " + LUN, alt=["di fianco", "a fianco"])
 cz(17, "lu", LU, es("Vivo cerca del centro."), "Abito ___ centro.", "vicino al",
    "«Cerca **de**» = *vicino **a***, y *a* + *il* = *al*. " + LUN)
 cz(17, "lu", LU, es("El mar está lejos de la ciudad."), "Il mare è lontano ___ città.", "dalla",
@@ -286,7 +286,7 @@ tr(17, "lu", LU, "Te espero frente a la estación.",
    _combo("Ti aspetto ", ["davanti alla", "di fronte alla"], " stazione"),
    "*davanti a* / *di fronte a* + *la* = *alla*. " + LUN)
 fx(17, "lu", LU, "preposizione", "La scuola è vicino della stazione.", "della", "alla",
-   "«Cerca de» = *vicino a*: *vicino alla stazione*. *Vicino di* se usa solo en *il vicino di casa* (el vecino).")
+   "«Cerca de» = *vicino a*: *vicino alla stazione*. *Vicino di* es otra cosa, el sustantivo «vecino»: *il vicino di casa*, *il vicino di banco*.")
 fx(17, "lu", LU, "preposizione", "Il supermercato è lontano del centro.", "del", "dal",
    "«Lejos de» = *lontano da*: *lontano dal centro*. " + LUN)
 fx(17, "lu", LU, "preposizione", "Il gatto dorme accanto del divano.", "del", "al",
@@ -306,14 +306,17 @@ fx(19, "lu", LU, "preposizione", "Il parcheggio è di fronte del supermercato.",
    "«Enfrente de» = *di fronte a*: *di fronte al supermercato*. " + LUN)
 tr(21, "lu", LU, "¿El correo? Está al lado del banco.",
    ["La posta? È accanto alla banca", "La posta? È proprio accanto alla banca",
-    "L'ufficio postale? È accanto alla banca"],
+    "L'ufficio postale? È accanto alla banca", "La posta? È di fianco alla banca",
+    "L'ufficio postale? È di fianco alla banca"],
    "*accanto a* + *la* = *accanto alla*. Y para ubicar una cosa, *essere*: *è accanto alla banca*.")
 fx(21, "lu", LU, "preposizione", "Ci vediamo davanti del museo?", "del", "al",
    "*davanti a*: *davanti al museo*. " + LUN)
 fx(26, "lu", LU, "preposizione", "Abitiamo lontano della città, in campagna.", "della", "dalla",
    "*lontano da*: *lontano dalla città*. " + LUN)
 tr(26, "lu", LU, "Hay un árbol en el medio del patio.",
-   ["C'è un albero in mezzo al cortile", "In mezzo al cortile c'è un albero"],
+   ["C'è un albero in mezzo al cortile", "In mezzo al cortile c'è un albero",
+    "C'è un albero nel mezzo del cortile", "Nel mezzo del cortile c'è un albero",
+    "C'è un albero al centro del cortile", "Al centro del cortile c'è un albero"],
    "*In mezzo a* se contrae con el artículo: *in mezzo al cortile*. Y «hay» con un singular es *c'è*, no «ha».")
 
 # ===========================================================================
@@ -436,7 +439,7 @@ ch(48, "al", AL, "«Il fumetto»", ["la historieta", "un humo chico", "un fumado
    "*fumetto* nació de *fumo* (el globito de humo donde hablan los personajes), pero hoy es palabra propia: la historieta.",
    prompt=QQ)
 tr(49, "al", AL, "Tiene un auto enorme.",
-   ["Ha una macchinona", "Ha una macchina enorme", "Ha un macchinone", "Ha una macchina grandissima"],
+   ["Ha una macchinona", "Ha una macchina enorme", "Ha un macchinone", "Ha una macchina grandissima", "Ha un'auto enorme", "Ha un'auto grandissima", "Ha un'automobile enorme"],
    "*macchina* + *-one*: *macchinona* (en el habla, también *macchinone*). " + ALN)
 ch(51, "al", AL, "Quando gli ho detto di no, ha fatto una ___ davanti a tutti.",
    ["figuraccia", "figurona", "figurina"], "figuraccia",

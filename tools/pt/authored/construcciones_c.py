@@ -376,8 +376,8 @@ cl(51, 0, "Duvido que ela ___ (fazer) isso. / Se ela ___ (fazer) isso, vai se ar
 # Semana 32 · Sujeto indeterminado y el habla: a gente se
 # ===========================================================================
 tr(32, 1, "Acá nos levantamos temprano.",
-   _x("Aqui a gente ", ["se levanta", "acorda"], " cedo") +
-   _x("A gente ", ["se levanta", "acorda"], " cedo aqui"),
+   _x("Aqui a gente ", ["se levanta", "acorda", "levanta"], " cedo") +
+   _x("A gente ", ["se levanta", "acorda", "levanta"], " cedo aqui"),
    NOS + "En el habla, el «nosotros» de costumbre es *a gente*: *aqui a gente se levanta "
    "cedo*. *Acordar* (despertarse) va sin *se* en Brasil.",
    topic=T_GENTE, prompt=TRC)
@@ -400,7 +400,7 @@ W = 38
 cl(W, 0, "— Cê vai na festa hoje? — ___. Tô morto de cansaço. (que no, con el «não» al final)",
    "Vou não",
    "*Vou não* (o *não vou não*): la negación al final, típica del habla de Río y del Nordeste. "
-   "Se contesta con el verbo de la pregunta (*vai → vou*), nunca con un «não» suelto.",
+   "Se contesta con el verbo de la pregunta (*vai → vou*): suena más natural que un «não» solo, que también se oye.",
    ["Não vou não", "Não vou, não"], prompt=CH)
 cl(W, 0, "— Garçom, por favor! — ___, senhor? (te atiende)", "Pois não",
    "*Pois não?* es lo que dice quien atiende: «¿qué desea?», «¿en qué lo ayudo?». No niega "
@@ -421,7 +421,7 @@ ch(W, 2, "«Disse que vai.» Sin más contexto, ¿quién va?",
    topic=T_GENTE)
 tr(W, 2, "¿Nos vemos después del laburo?",
    _x(["A gente se vê", "A gente se encontra", "Nos vemos"], " depois do ",
-      ["trabalho", "serviço", "expediente"], "?"),
+      ["trabalho", "serviço", "expediente", "trampo"], "?"),
    NOS + "En el habla, *a gente se vê depois do trabalho?* «Laburo» se dice *trabalho* o "
    "*serviço* (*trampo*, en São Paulo).",
    topic=T_GENTE, prompt=TRC)

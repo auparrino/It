@@ -219,7 +219,7 @@ ITEMS = [
     dict(id="rf2-38-07", type="cloze", topic="discorso indiretto", level="B2",
          prompt="Completá el discurso indirecto: ¿cómo queda «domani»?",
          stem="«Domani parto», disse Gianni. → Gianni disse che sarebbe partito ___.",
-         answer="il giorno dopo", alt=["l'indomani", "il giorno seguente"],
+         answer="il giorno dopo", alt=["l'indomani", "il giorno seguente", "il giorno successivo"],
          note="domani → il giorno dopo (o l'indomani)."),
     dict(id="rf2-38-08", type="choice", topic="discorso indiretto", level="B2",
          prompt="Pasalo a pregunta indirecta.",

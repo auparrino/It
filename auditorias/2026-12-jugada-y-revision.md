@@ -138,10 +138,46 @@ Los textos cambiados suenan con la voz del teléfono hasta volver a grabarlos.
 
 ## Lo que sigue, por efecto sobre costo
 
-1. **Una historia por entregas** (C3 de la auditoría anterior): un episodio por
+1. **Una historia por entregas** (C3 de la auditoría anterior): hecha en la v3.35. Un episodio por
    día que corta en un punto de intriga. Es lo que más promete y es contenido.
 2. **Los ejercicios de las semanas 31 a 52** de portugués y alemán, y los
    sueltos del italiano, con la misma lectura.
 3. **Repasar leyendo con gramática**: hoy lleva palabras, no reglas.
 4. **Medir**: una copia nueva de cada idioma dice si esto cambió los días de
    estudio y los repasos hechos. Sin eso, el efecto es una apuesta razonada.
+
+## v3.35: las mejoras que seguían, hechas
+
+El alumno pidió hacer todas las de la lista, y agregó una: no se entendía si lo
+que decía la voz era una pregunta o una afirmación.
+
+- **Una historia por entregas, en los cuatro idiomas.** Hechos reales, diez
+  episodios, uno por día: Giordano Bruno, Canudos, Georg Elser, Lambrakis. Cada
+  una la escribió un autor y la corrigió otro que no la había escrito; los hechos
+  discutidos se cuentan como discutidos. Lo que se encontró al revisar: gestos y
+  adjetivos inventados, un porcentaje electoral de otra fecha (1894: votó el 2 %
+  de la población, no el 5,6), una idea mal atribuida a Averroes.
+- **Alemán: 39 lecturas nuevas**, semanas 14 a 52 (antes había 12, hasta la 13):
+  sociología (Simmel, Weber, Elias, Jahoda, Beck, Tönnies), filosofía, historia y
+  política, con segunda lectura.
+- **«¿Por qué va así?»**: 510 preguntas de gramática sobre palabras de las
+  lecturas de las semanas 1 a 26, dentro de «Repasar leyendo».
+- **Lo que buscás dos veces** se puede sumar al repaso.
+- **Ejercicios revisados**: los que faltaban (portugués y alemán, semanas 31 a
+  52; italiano, todos). Un lector marcó 548 puntos y otro docente verificó cada
+  uno antes de aplicarlo: unos 500 se aplicaron; los demás ya estaban resueltos o
+  no se sostenían.
+- **Voces.** El griego se regrabó con una voz más clara: un reconocedor de voz le
+  entiende 32 de 38 palabras, contra 18 de 38 a la anterior.
+- **Las preguntas suenan a pregunta** (`tools/audio/melodia.py`). Medido: en casi
+  todas las voces la pregunta de sí o no terminaba igual que la afirmación. Con
+  frases que se escriben igual, el reconocedor oía pregunta en 2 de 8 en italiano
+  y en 1 de 8 en portugués; ahora, en 7 y en 5, y ninguna afirmación de más en
+  portugués. En griego el reconocedor no distingue preguntas por el tono ni con
+  una subida exagerada, así que no sirve de prueba: ahí el tono se controló con
+  las mediciones y con lo que describen los estudios (Arvaniti, Ladd y Mennen
+  2006). **Nadie nativo lo escuchó todavía.** Las preguntas de italiano y
+  portugués, que decía el teléfono, ahora también están grabadas.
+
+**Queda**: escuchar las preguntas griegas con un hablante; medir con una copia
+nueva si la historia hace volver; una segunda historia por idioma si engancha.

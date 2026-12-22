@@ -32,7 +32,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-TEMAS = ("historia", "filosofía", "política")
+TEMAS = ("historia", "filosofía", "política", "sociología")
 LARGO = [(1, 13, 80, 160), (14, 26, 120, 240), (27, 39, 180, 350), (40, 52, 250, 500)]
 MAX = 3
 KEYS = {"id", "series", "week", "level", "emoji", "title", "tema", "grammar", "text", "gloss", "questions", "vf", "hunt", "n"}

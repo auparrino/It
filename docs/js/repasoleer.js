@@ -17,6 +17,7 @@
  *
  *   RepasoLeer.due(cards, vocab, now)         { palabra: {id, w, es, ex, due} }
  *   RepasoLeer.targets(ep, due, glossario)    [{i, id, w, es, ex}] en orden de lectura
+ *   RepasoLeer.grams(ep, data, store, now)    hasta tres «¿por qué va así?» de ese texto
  *   RepasoLeer.pick(eps, due, glossario, o)   { ep, targets } o null (menos de MIN)
  *   RepasoLeer.options(t, vocab, rnd)         tres significados, uno bien
  *   RepasoLeer.sentence(ep, i)                la oración de esa palabra, en tres pedazos
@@ -79,20 +80,39 @@
 
   /* o.done: { id: time read this way }.  The text with most due words; an
      unread one, or one not used for this lately, wins a near tie. */
+  /* Grammar in the text (gramlet_data.js → GRAMLET_DATA): why this form and
+     not the one Spanish would choose, with the sentence in sight.  Each
+     question has its own card, in its own store (never a debt in the daily
+     review): the due ones first, then new ones.  Three at most: reading
+     comes first. */
+  var GRAMS = 3;
+  function grams(ep, data, store, now) {
+    var qs = (data || {})[ep.id] || [], toks = null;
+    if (!qs.length) return [];
+    now = now || Date.now();
+    return qs.map(function (q, k) {
+      var c = (store || {})[ep.id + "#" + k];
+      if (c && c.due > now) return null;
+      toks = toks || L().allTokens(ep).map(function (t) { return L().core(t); });
+      for (var i = 0, n = 0; i < toks.length; i++) if (toks[i] === q.t && ++n === (q.n || 1)) return { i: i, key: ep.id + "#" + k, w: q.t, gram: q, was: c ? 0 : 1 };
+      return null;
+    }).filter(Boolean).sort(function (a, b) { return a.was - b.was; }).slice(0, GRAMS);
+  }
+
   function pick(eps, dueWords, glossario, o) {
     o = o || {};
     var now = o.now || Date.now(), best = null;
-    if (!Object.keys(dueWords).length) return null;
     (eps || []).forEach(function (ep) {
       if (!ep || !ep.text) return;
       var ts = targets(ep, dueWords, glossario);
-      if (ts.length < MIN) return;
+      var gs = o.data ? grams(ep, o.data, o.store, now) : [];
+      if (ts.length + gs.length < MIN || !ts.length) return;
       var last = (o.done || {})[ep.id] || 0;
       // a word already met in this very text counts less: the gain comes from
       // recalling it in another sentence (Butowska-Buczyńska et al. 2024)
       var fresh = ts.reduce(function (n, t) { return n + ((o.last || {})[t.id] === ep.id ? 0.4 : 1); }, 0);
-      var score = fresh - (last ? Math.max(0, 6 - (now - last) / 86400000) : 0) + ((o.read || {})[ep.id] ? 0 : 1.5);
-      if (!best || score > best.score) best = { ep: ep, targets: ts, score: score };
+      var score = fresh + gs.length * 0.5 - (last ? Math.max(0, 6 - (now - last) / 86400000) : 0) + ((o.read || {})[ep.id] ? 0 : 1.5);
+      if (!best || score > best.score) best = { ep: ep, targets: ts, grams: gs, score: score };
     });
     return best;
   }
@@ -131,7 +151,7 @@
     return shuffle(out, rnd);
   }
 
-  var api = { MIN: MIN, MAX: MAX, due: due, targets: targets, pick: pick, options: options, akin: akin, sentence: sentence };
+  var api = { MIN: MIN, MAX: MAX, due: due, targets: targets, pick: pick, grams: grams, options: options, akin: akin, sentence: sentence };
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.RepasoLeer = api;
 })(typeof window !== "undefined" ? window : globalThis);

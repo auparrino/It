@@ -1679,6 +1679,6 @@
        of an earlier one, right under the main button; the «Ideias» ones
        (history, philosophy, politics) first. */
     today: { title: "📖 Para leer hoy", prefer: "idee",
-             temas: { historia: "🏛️ historia", "filosofía": "🦉 filosofía", "política": "🗳️ política" } }
+             temas: { historia: "🏛️ historia", "filosofía": "🦉 filosofía", "política": "🗳️ política", "sociología": "👥 sociología" } }
   };
 })(typeof window !== "undefined" ? window : globalThis);

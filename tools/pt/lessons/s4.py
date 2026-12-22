@@ -260,13 +260,13 @@ LESSONS = {
          ["*Tomara que* não chova no desfile.", "Ojalá no llueva en el desfile."],
          ["Ele está cansado. — *Pudera!* Trabalhou o dia todo.", "Está cansado. — ¡Con razón! Trabajó todo el día."],
          ["*Quem me dera* ter tempo!", "¡Ojalá tuviera tiempo!"],
-         ["*Tomara que fosse* verdade! / *Quem me dera que* ele *viesse*!", "¡Ojalá fuera verdad! / ¡Ojalá viniera!"]],
+         ["*Quem me dera que fosse* verdade! / *Quem me dera que* ele *viesse*!", "¡Ojalá fuera verdad! / ¡Ojalá viniera!"]],
   "warn": "*tomara que* pide subjuntivo: *tomara que chova*, *tomara que "
           "você venha*. Nunca «tomara que vem».",
   "more": ["Deseo posible: presente do subjuntivo (*tomara que seja "
            "verdade*, ojalá sea). Deseo difícil o irreal: imperfeito do "
-           "subjuntivo (*tomara que fosse verdade*, ojalá fuera; *quem me dera "
-           "que ele viesse*). Es la misma diferencia que «ojalá venga» / "
+           "subjuntivo (*quem me dera que fosse verdade*, ojalá fuera; con "
+           "*tomara que fosse* también se oye). Es la misma diferencia que «ojalá venga» / "
            "«ojalá viniera»."]},
 
  {"h": "Narrar con tres pasados",
@@ -987,7 +987,7 @@ LESSONS = {
   "r": "El *chiado* carioca (*s* final = «sh»), el *tu* del Sur y del "
        "Norte, y palabras regionales: *aipim*, *macaxeira*, *mandioca*.",
   "table": {"head": ["Región", "Rasgo", "Ejemplo"],
-            "rows": [["Rio de Janeiro", "s final = «sh»; tu con verbo de você", "«meshmo»; tu vai?"],
+            "rows": [["Rio de Janeiro", "s final = «sh»; tu con verbo de você", "«feshta»; tu vai?"],
                      ["Sul (Porto Alegre)", "tu; bah, tchê, guri", "Bah, tchê, tu viste?"],
                      ["Nordeste", "oxente, arretado, macaxeira", "Oxente, que calor!"],
                      ["Minas Gerais", "uai; trem (= cosa)", "Uai, que trem é esse?"],

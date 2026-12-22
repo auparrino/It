@@ -431,7 +431,9 @@
     "type": "translate",
     "stem": "No tendría que haber comprado esos zapatos.",
     "answer": "Non avrei dovuto comprare quelle scarpe.",
-    "alt": [],
+    "alt": [
+     "Non dovevo comprare quelle scarpe."
+    ],
     "note": "El arrepentimiento se arma con *avrei dovuto* + infinitivo simple: *non avrei dovuto comprare*; el castellano pone el «haber» en el infinitivo."
    },
    {
@@ -439,7 +441,9 @@
     "type": "translate",
     "stem": "No tendrías que haber pagado en efectivo. (tu – in contanti)",
     "answer": "Non avresti dovuto pagare in contanti.",
-    "alt": [],
+    "alt": [
+     "Non dovevi pagare in contanti."
+    ],
     "note": "Condizionale passato de dovere + infinitivo simple: avresti dovuto pagare."
    },
    {
@@ -459,7 +463,9 @@
     "type": "translate",
     "stem": "Ellos no tendrían que haber tomado ese vino.",
     "answer": "Non avrebbero dovuto bere quel vino.",
-    "alt": [],
+    "alt": [
+     "Non dovevano bere quel vino."
+    ],
     "note": "Condizionale passato de dovere (avrebbero dovuto) + infinitivo."
    }
   ]
@@ -774,7 +780,9 @@
     "type": "cloze",
     "stem": "Terminalo. / Termínenlo. → tu: ___ · voi: ___",
     "answer": "finiscilo | finitelo",
-    "alt": [],
+    "alt": [
+     "terminalo | terminatelo"
+    ],
     "note": "El pronombre objeto va pegado al imperativo afirmativo: finìscilo, finìtelo."
    },
    {
@@ -1185,7 +1193,11 @@
     "type": "translate",
     "stem": "Paolo cree que está enfermo.",
     "answer": "Paolo crede di essere malato.",
-    "alt": [],
+    "alt": [
+     "Paolo crede di essere ammalato.",
+     "Paolo pensa di essere malato.",
+     "Paolo pensa di essere ammalato."
+    ],
     "note": "Con el mismo sujeto, credere di + infinitivo en lugar de che + congiuntivo."
    },
    {
@@ -1194,7 +1206,8 @@
     "stem": "Manuela no cree que pueda venir.",
     "answer": "Manuela non crede di poter venire.",
     "alt": [
-     "Manuela non crede di potere venire."
+     "Manuela non crede di potere venire.",
+     "Manuela non pensa di poter venire."
     ],
     "note": "Mismo sujeto: non credere di + infinitivo."
    },
@@ -1206,7 +1219,10 @@
     "alt": [
      "Peccato dover partire.",
      "Che peccato dovermene andare.",
-     "Che peccato dover andare via."
+     "Che peccato dover andare via.",
+     "Che peccato dover andarmene.",
+     "Peccato dover andare via.",
+     "Peccato dovermene andare."
     ],
     "note": "Che peccato + infinitivo directo."
    },
@@ -1436,7 +1452,11 @@
     "stem": "Creo que me voy el lunes.",
     "answer": "Credo di partire lunedì.",
     "alt": [
-     "Penso di partire lunedì."
+     "Penso di partire lunedì.",
+     "Credo di andarmene lunedì.",
+     "Penso di andarmene lunedì.",
+     "Credo di andare via lunedì.",
+     "Penso di andare via lunedì."
     ],
     "note": "Infinitivo simple: acción posterior o simultánea."
    },
@@ -1465,7 +1485,10 @@
     "type": "translate",
     "stem": "Estoy feliz de haberlo visto ayer.",
     "answer": "Sono felice di averlo visto ieri.",
-    "alt": [],
+    "alt": [
+     "Sono contento di averlo visto ieri.",
+     "Sono contenta di averlo visto ieri."
+    ],
     "note": "Infinitivo compuesto para el pasado."
    },
    {
@@ -1623,7 +1646,11 @@
     "alt": [
      "Una volta riparata la macchina",
      "Aggiustata la macchina",
-     "Riparata l'auto"
+     "Riparata l'auto",
+     "Una volta aggiustata la macchina",
+     "Una volta riparata l'auto",
+     "Una volta aggiustata l'auto",
+     "Aggiustata l'auto"
     ],
     "note": "Participio absoluto concordado con el objeto: riparata la macchina."
    },
@@ -1633,9 +1660,11 @@
     "stem": "___, sono tutti tornati a casa. (Cuando zarpó el barco…)",
     "answer": "Partita la barca",
     "alt": [
-     "Partita la nave"
+     "Partita la nave",
+     "Salpata la nave",
+     "Salpata la barca"
     ],
-    "note": "Partire va con essere: el participio concuerda con el sujeto (la barca)."
+    "note": "*Partire* y *salpare* van con *essere*: el participio concuerda con el sujeto (*la barca*)."
    },
    {
     "label": "c",
@@ -2046,7 +2075,9 @@
     "type": "translate",
     "stem": "Me imagino que fue difícil.",
     "answer": "Immagino che sia stato difficile.",
-    "alt": [],
+    "alt": [
+     "Mi immagino che sia stato difficile."
+    ],
     "note": "Immaginare che + congiuntivo passato."
    },
    {
@@ -2404,8 +2435,10 @@
     "type": "cloze",
     "stem": "Se piove ti lascio l'ombrello. → Caso mai ___, ti lascio l'ombrello.",
     "answer": "piova",
-    "alt": [],
-    "note": "Caso mai (por si acaso) rige congiuntivo."
+    "alt": [
+     "piovesse"
+    ],
+    "note": "*Caso mai* (por si acaso) rige congiuntivo: *piova* o, más usado, *piovesse*."
    },
    {
     "label": "h",
@@ -3575,9 +3608,14 @@
      "Farò innaffiare il giardino ai ragazzi.",
      "Lascerò innaffiare il giardino ai ragazzi.",
      "Farò annaffiare il giardino ai bambini.",
-     "Lascerò che i bambini innaffino il giardino."
+     "Lascerò che i bambini innaffino il giardino.",
+     "Farò annaffiare il giardino ai ragazzi.",
+     "Farò innaffiare il giardino dai bambini.",
+     "Farò innaffiare il giardino dai ragazzi.",
+     "Farò annaffiare il giardino dai bambini.",
+     "Farò annaffiare il giardino dai ragazzi."
     ],
-    "note": "Con objeto directo, quien realiza la acción va con a."
+    "note": "Con objeto directo, quien realiza la acción va con *a* (o con *da*)."
    },
    {
     "label": "c",
@@ -3617,9 +3655,11 @@
     "stem": "Deberías hacer que los demás elijan los colores.",
     "answer": "Dovresti far scegliere i colori agli altri.",
     "alt": [
-     "Dovresti fare scegliere i colori agli altri."
+     "Dovresti fare scegliere i colori agli altri.",
+     "Dovresti far scegliere i colori dagli altri.",
+     "Dovresti fare scegliere i colori dagli altri."
     ],
-    "note": "Con objeto directo (i colori), quien elige va con a."
+    "note": "Con objeto directo (i colori), quien elige va con *a* (o con *da*)."
    }
   ]
  },
@@ -3722,8 +3762,10 @@
     "type": "cloze",
     "stem": "Non ho voglia di fare la cena. – Falla preparare ___ figli, allora.",
     "answer": "ai",
-    "alt": [],
-    "note": "Fare + infinitivo + objeto: quien realiza la acción va con a."
+    "alt": [
+     "dai"
+    ],
+    "note": "Fare + infinitivo + objeto: quien realiza la acción va con a; también se oye con da (dai figli)."
    },
    {
     "label": "b",
@@ -3754,8 +3796,10 @@
     "type": "cloze",
     "stem": "La bolletta del gas è molto salata. – Scusa, dovresti farla pagare ___ inquilini.",
     "answer": "agli",
-    "alt": [],
-    "note": "Fare + infinitivo + objeto (la): quien paga va con a."
+    "alt": [
+     "dagli"
+    ],
+    "note": "Fare + infinitivo + objeto (la): quien paga va con *a* (o con *da*: *dagli inquilini*)."
    },
    {
     "label": "f",
@@ -3846,7 +3890,7 @@
   ]
  },
  "r27-01": {
-  "consigna": "Necesitás ayuda para prepararlo todo: elegí a o da.",
+  "consigna": "Necesitás ayuda para prepararlo todo: elegí la preposición que presenta a quien lo hace.",
   "interactive": true,
   "items": [
    {
@@ -3855,11 +3899,12 @@
     "stem": "Farò fare la spesa ___ Massimo.",
     "options": [
      "a",
-     "da"
+     "in",
+     "su"
     ],
     "answer": "a",
     "alt": [],
-    "note": "Fare + infinitivo + objeto: quien lo hace va con a."
+    "note": "Fare + infinitivo + objeto: quien lo hace va con *a*. También se dice *da Massimo*."
    },
    {
     "label": "b",
@@ -3867,11 +3912,12 @@
     "stem": "Farò decidere il menù ___ Cristina.",
     "options": [
      "a",
-     "da"
+     "in",
+     "su"
     ],
     "answer": "a",
     "alt": [],
-    "note": "Quien decide el menú va con a."
+    "note": "Quien decide el menú va con *a* (o con *da*)."
    },
    {
     "label": "c",
@@ -3891,11 +3937,12 @@
     "stem": "Farò scegliere il vino ___ Aldo.",
     "options": [
      "a",
-     "da"
+     "in",
+     "su"
     ],
     "answer": "a",
     "alt": [],
-    "note": "Quien elige va con a."
+    "note": "Quien elige va con *a* (o con *da*)."
    }
   ]
  },
@@ -3906,14 +3953,14 @@
    {
     "label": "a",
     "type": "choice",
-    "stem": "Faremo sgomberare la cantina ___ Daniele.",
+    "stem": "Faremo sgomberare la cantina ___ Daniele. (un amigo, de favor)",
     "options": [
      "a",
      "da"
     ],
     "answer": "a",
     "alt": [],
-    "note": "Un amigo o familiar al que le pedimos algo: a."
+    "note": "Un favor de un amigo: lo más común es *a*. *Da Daniele* también es correcto."
    },
    {
     "label": "b",
@@ -4134,7 +4181,10 @@
     "type": "translate",
     "stem": "Hice pasar a Giuliano.",
     "answer": "Ho fatto entrare Giuliano.",
-    "alt": [],
+    "alt": [
+     "Ho fatto passare Giuliano.",
+     "Ho fatto accomodare Giuliano."
+    ],
     "note": "Causativo: *far entrare* = «hacer pasar»; la persona va directa, sin «a»: *ho fatto entrare Giuliano*."
    },
    {
@@ -4220,7 +4270,10 @@
     "stem": "___ e poi ___ in cucina. (lo escucho bañarse; bajar)",
     "answer": "lo sento fare la doccia | scendere",
     "alt": [
-     "lo sento farsi la doccia | scendere"
+     "lo sento farsi la doccia | scendere",
+     "lo sento fare il bagno | scendere",
+     "lo sento farsi il bagno | scendere",
+     "lo sento lavarsi | scendere"
     ],
     "note": "Sentire + pronombre + infinitivo."
    },
@@ -4401,7 +4454,10 @@
     "answer": "Eccoli che arrivano adesso",
     "alt": [
      "Eccoli che arrivano ora",
-     "Eccoli che arrivano"
+     "Eccoli che arrivano",
+     "Eccoli lì che arrivano adesso",
+     "Eccoli, stanno arrivando adesso",
+     "Eccoli, stanno arrivando ora"
     ],
     "note": "Ecco + pronombre + che + presente para la acción en curso."
    },
@@ -4410,7 +4466,11 @@
     "type": "translate",
     "stem": "Anna, dov'è andata a finire? – ___ (Ahí está, hablando con Nina.)",
     "answer": "Eccola che parla con Nina",
-    "alt": [],
+    "alt": [
+     "Eccola lì che parla con Nina",
+     "Eccola là che parla con Nina",
+     "Eccola, sta parlando con Nina"
+    ],
     "note": "Eccola che + presente."
    },
    {
@@ -4907,7 +4967,7 @@
     "alt": [
      "Non ti vergogni a imbrogliare la gente?"
     ],
-    "note": "Vergognarsi di + infinitivo (a es coloquial)."
+    "note": "*Vergognarsi di* + infinitivo; con *a* también es correcto: *mi vergogno a dirlo*."
    },
    {
     "label": "d",
@@ -5233,7 +5293,8 @@
     "stem": "Pedí informes sobre él.",
     "answer": "Mi sono informato su di lui.",
     "alt": [
-     "Mi sono informata su di lui."
+     "Mi sono informata su di lui.",
+     "Ho chiesto informazioni su di lui."
     ],
     "note": "Informarsi su; ante pronombre, su di."
    },
@@ -5290,7 +5351,11 @@
     "alt": [
      "Grazie di tutto. Sono contenta di poter contare su di te.",
      "Grazie per tutto. Sono contento di poter contare su di te.",
-     "Grazie per tutto. Sono contenta di poter contare su di te."
+     "Grazie per tutto. Sono contenta di poter contare su di te.",
+     "Grazie di tutto. Mi fa piacere poter contare su di te.",
+     "Grazie di tutto. Sono felice di poter contare su di te.",
+     "Grazie per tutto. Mi fa piacere poter contare su di te.",
+     "Grazie per tutto. Sono felice di poter contare su di te."
     ],
     "note": "Grazie di; contare su (su di ante pronombre)."
    },

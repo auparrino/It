@@ -295,7 +295,9 @@ course.weeks.forEach(function (w) {
     var pct = bacc.asked ? bacc.right / bacc.asked : 0;
     var ws0 = state.weekStats[w.week] || (state.weekStats[w.week] = { attempts: 0, right: 0, bossPassed: false });
     var tries = 1;
-    while (pct < 0.85 && tries < 4) { tries++; bacc = play(Drills.buildBoss(course, w, state, { map: map }), "boss", w.week); pct = bacc.asked ? bacc.right / bacc.asked : 0; }
+    // the same ceiling as «Dominala» (below, and why): the simulated player does
+    // not learn, and with 4 tries a boss failed by bad luck in 1 run of 15
+    while (pct < 0.85 && tries < DOMINA_TRIES) { tries++; bacc = play(Drills.buildBoss(course, w, state, { map: map }), "boss", w.week); pct = bacc.asked ? bacc.right / bacc.asked : 0; }
     ws0.bossPassed = pct >= 0.85;
     if (ws0.bossPassed) { Engine.addXp(state, Engine.XP.boss, new FakeDate()); state.unlocked = Math.min(52, w.week + 1); }
     // composición: de qué semanas vienen los ítems del jefe

@@ -427,13 +427,13 @@ li(W, 2, T_NU, "O ministro afirmou que o aumento seria de trezentos e vinte reai
 di(W, 1, "Ela pediu que eu chegasse cedo no dia seguinte.",
    "Pedido en el pasado: *pediu que* + imperfeito do subjuntivo (*chegasse*). *Amanhã* pasa a *no dia "
    "seguinte*.")
-tr(W, None, T_FA, "La obra tuvo mucho éxito en San Pablo.",
+tr(W, None, T_FA, "La obra (de teatro) tuvo mucho éxito en San Pablo.",
    _x("A peça ", ["fez muito sucesso", "teve muito sucesso", "foi um grande sucesso", "foi um sucesso"],
       " em São Paulo"),
    "Vuelve *sucesso* = éxito. Y la obra de teatro es *a peça* (*a obra* es la de construcción o de arte).")
 le(W, 1, "Quarto de despejo", "Na aula, a Bia pediu que os alunos ___ (ler) alguns trechos.", "lessem",
    "*Pediu que* + imperfeito do subjuntivo. *Ler* → *leram* → *lessem*.")
-le(W, 2, "Quarto de despejo", "Outro aluno perguntou se ela ___ (ficar) rica.", "tinha ficado",
+le(W, 2, "Quarto de despejo", "Outro aluno perguntou se ela ___ (ficar, «se había hecho») rica.", "tinha ficado",
    "Pregunta indirecta sobre algo anterior: *perguntou se* + *tinha* + participio («si se había hecho "
    "rica»). *Ficar rica* = hacerse rica.", alt=["havia ficado", "ficou"])
 
@@ -657,7 +657,7 @@ le(W, 0, "O homem cordial", "Sérgio Buarque ___ (referir-se) ao brasileiro como
    "delante, *se referiu* también vale).", alt=["se referiu"])
 le(W, 0, "O homem cordial", "O homem cordial prefere a intimidade ___ distância.", "à",
    "*Preferir* X *a* Y: *a* + *a distância* = *à distância*. «Prefere a intimidade do que a distância» es "
-   "el calco de «más que».")
+   "del habla; la norma pide *a*.")
 
 # ===========================================================================
 # Semana 36 — crase
@@ -694,7 +694,7 @@ li(W, 0, T_NU, "O show começa às vinte e uma e trinta.", ["21h30", "20h30", "2
 li(W, 0, T_NU, "A loja abre de segunda a sábado, das nove às seis.",
    ["das 9h às 18h", "das 19h às 16h", "das 9h às 16h"], "das 9h às 18h",
    "*Das nove às seis*: de 9 a 18 (las seis de la tarde). *Dezesseis* sería 16. Y *de segunda a sábado*, "
-   "sin crase: *sábado* es masculino.", prompt=LH)
+   "sin crase: entre días, *de… a…* va sin artículo (*de segunda a sexta*).", prompt=LH)
 tr(W, None, T_FA, "Este artista no necesita presentación.",
    _x(["Esse artista", "Este artista"], " dispensa apresentação") +
    _x(["Esse artista", "Este artista"], " não precisa de apresentação"),

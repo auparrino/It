@@ -335,7 +335,7 @@ rb(30, "Il pianoforte",
    "Principal en pasado (*voleva*, *sperava*) y a la vez: congiuntivo imperfetto.")
 rb(30, "Il pianoforte",
    "Non immaginava che sua madre ___ (avere) quel sogno e che ci ___ (rinunciare) per la famiglia.",
-   [["avesse avuto"], ["avesse rinunciato"]],
+   [["avesse avuto", "avesse"], ["avesse rinunciato"]],
    "Principal en pasado y lo anterior a él: congiuntivo trapassato (*avesse* + participio).")
 
 

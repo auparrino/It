@@ -55,7 +55,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import vocab_norma  # noqa: E402
 
-TEMAS = ("historia", "filosofía", "política", "vida")
+TEMAS = ("historia", "filosofía", "política", "sociología", "vida")
 SUFIJOS = ["", "b", "c", "d"]
 # After these a capital letter only opens a sentence (it is not a name).
 SENTENCE_END = re.compile(r"[.!;:…·»«\"“”„(—–-]$")

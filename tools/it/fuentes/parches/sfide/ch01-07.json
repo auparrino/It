@@ -1459,9 +1459,11 @@
     "stem": "Il suo matrimonio andrà male, ___ ho detto tante volte.",
     "answer": "l'",
     "alt": [
-     "gliel'"
+     "gliel'",
+     "te l'",
+     "ve l'"
     ],
-    "note": "«Lo» reemplaza la idea anterior y se apostrofa delante de «ho»: l'ho detto."
+    "note": "«Lo» reemplaza la idea anterior y se apostrofa delante de «ho»: l'ho detto. Si decís a quién, se combina: *te l'ho detto*, *gliel'ho detto*."
    },
    {
     "label": "c",
@@ -1516,7 +1518,10 @@
     "type": "translate",
     "stem": "Da quanto tempo aspetti il treno? – (Lo espero desde hace una hora.)",
     "answer": "Lo aspetto da un'ora.",
-    "alt": [],
+    "alt": [
+     "L'aspetto da un'ora.",
+     "È un'ora che lo aspetto."
+    ],
     "note": "«Aspettare» rige objeto directo, sin preposición; «da» + presente para algo que sigue."
    },
    {
@@ -3061,7 +3066,8 @@
      "Se non potete venire, ce lo direte?",
      "Se non potete venire, ce lo fate sapere?",
      "Se non potete venire, ci avvisate?",
-     "Se non potete venire, ci avviserete?"
+     "Se non potete venire, ci avviserete?",
+     "Se non potete venire, ci fate sapere?"
     ],
     "note": "Ci + lo = ce lo; «lo» reemplaza el hecho de no poder venir."
    },

@@ -5,8 +5,13 @@ escuchar y de dictado del curso, para que no dependan de la voz del teléfono.
 En alemán y en griego (TODO_EL_CURSO), además, todo lo que la app lee del curso: las
 respuestas, los ejemplos de la lección y las palabras (tools/audio/textos.js).
 
-    python3 -m venv /tmp/piper && /tmp/piper/bin/pip install piper-tts
-    /tmp/piper/bin/python tools/audio/grabar.py [it pt de el] [--solo-listar]
+    python3 -m venv /tmp/piper && /tmp/piper/bin/pip install piper-tts numpy pyworld "setuptools<80"
+    /tmp/piper/bin/python tools/audio/grabar.py [it pt de el] [--solo-listar] [--preguntas]
+
+Las preguntas suenan a pregunta por tools/audio/melodia.py (--preguntas:
+vuelve a grabar las que ya estaban).  En italiano y portugués, donde el
+teléfono suele traer buena voz, del curso solo se graban las preguntas: es lo
+que el teléfono dice sin entonación.
 
 Las voces se bajan solas a PIPER_VOICES (por defecto ~/.cache/piper-voices)
 desde huggingface.co/rhasspy/piper-voices.  Necesita ffmpeg.
@@ -27,6 +32,7 @@ tools/lib/test_audio.js controla que el manifiesto y los archivos coincidan
 y avisa cuántos textos esperan su audio.
 """
 import json
+import multiprocessing
 import os
 import subprocess
 import sys
@@ -55,9 +61,9 @@ VOICES = {
            "m1": ("de_DE-thorsten-medium", 1.0), "m2": ("de_DE-thorsten-medium", 0.92), "m3": ("de_DE-thorsten-medium", 1.08),
            "f1": ("de_DE-kerstin-low", 1.0), "f2": ("de_DE-kerstin-low", 1.1), "f3": ("de_DE-kerstin-low", 0.94)},
     # Piper tiene una sola voz griega (de mujer): los hombres, la misma más grave.
-    "el": {"": ("el_GR-rapunzelina-low", 1.0),
-           "f1": ("el_GR-rapunzelina-low", 1.0), "f2": ("el_GR-rapunzelina-low", 1.08), "f3": ("el_GR-rapunzelina-low", 0.95),
-           "m1": ("el_GR-rapunzelina-low", 0.84), "m2": ("el_GR-rapunzelina-low", 0.8), "m3": ("el_GR-rapunzelina-low", 0.88)},
+    "el": {"": ("el_GR-rapunzelina-medium", 1.0),
+           "f1": ("el_GR-rapunzelina-medium", 1.0), "f2": ("el_GR-rapunzelina-medium", 1.08), "f3": ("el_GR-rapunzelina-medium", 0.95),
+           "m1": ("el_GR-rapunzelina-medium", 0.84), "m2": ("el_GR-rapunzelina-medium", 0.8), "m3": ("el_GR-rapunzelina-medium", 0.88)},
 }
 # Los idiomas en los que se graba todo lo que la app lee del curso, no solo
 # la escucha: los que el teléfono no suele tener instalados.
@@ -72,7 +78,7 @@ CREDITS = {
     "pt_BR-jeff-medium": "Jeff (Piper, CC0)",
     "de_DE-thorsten-medium": "Thorsten (Piper, Thorsten-Voice, CC0)",
     "de_DE-kerstin-low": "Kerstin (Piper, CC0)",
-    "el_GR-rapunzelina-low": "Rapunzelina (Piper, datos CC0)",
+    "el_GR-rapunzelina-medium": "Rapunzelina (Piper, datos CC0)",
 }
 
 
@@ -184,6 +190,11 @@ def collect(lang):
             jobs.append(("", it.get("stem")))
         elif it.get("type") == "dictation":
             jobs.append(("", it.get("answer")))
+    # la historia por entregas, en los cuatro idiomas: cada episodio entero
+    pu = os.path.join(DOCS, "lang", lang, "puntate_data.js")
+    if os.path.exists(pu):
+        for e in _js(pu, "window.PUNTATE_DATA").get("episodes", []):
+            jobs.append(("", e["text"]))
     # El alemán: el teléfono casi nunca trae voz alemana, así que se graba
     # todo lo que la app lee del curso (tools/audio/textos.js).
     if lang in TODO_EL_CURSO:
@@ -191,6 +202,12 @@ def collect(lang):
                              capture_output=True, text=True, check=True).stdout
         for t in json.loads(out):
             jobs.append(("", t))
+    else:
+        out = subprocess.run(["node", os.path.join(ROOT, "tools", "audio", "textos.js"), lang],
+                             capture_output=True, text=True, check=True).stdout
+        for t in json.loads(out):
+            if "?" in t:
+                jobs.append(("", t))
     out, seen = [], set()
     for slot, text in jobs:
         t = norm(text)
@@ -221,18 +238,39 @@ def voice(name):
     return _loaded[name]
 
 
-def render(slot_voice, text, out):
+def render(slot_voice, text, out, lang="it"):
     name, pitch = slot_voice
     v = voice(name)
+    import numpy as np
+    import melodia
+    x, sr, did = melodia.say(v, text, lang)
     with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
         with wave.open(tmp.name, "wb") as w:
-            v.synthesize_wav(text, w)
-        sr = v.config.sample_rate
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(sr)
+            w.writeframes((np.clip(x, -1, 1) * 32767).astype("<i2").tobytes())
         af = "apad=pad_dur=0.25"
         if pitch != 1.0:
             af = "asetrate=%d,aresample=%d,atempo=%.4f,%s" % (int(sr * pitch), sr, 1 / pitch, af)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp.name, "-af", af,
-                        "-ac", "1", "-ar", "22050", "-b:a", "32k", out], check=True)
+                        "-ac", "1", "-ar", "22050", "-b:a", "32k", out + ".tmp.mp3"], check=True)
+    os.replace(out + ".tmp.mp3", out)          # never half a file, even if it is stopped
+    return did
+
+
+def _one_core(counter):
+    """Each worker on its own core: more audios a minute than one with all."""
+    with counter.get_lock():
+        k = counter.value
+        counter.value += 1
+    if hasattr(os, "sched_setaffinity"):
+        cores = sorted(os.sched_getaffinity(0))
+        os.sched_setaffinity(0, {cores[k % len(cores)]})
+
+
+def _job(a):
+    return render(*a)
 
 
 def manifest(lang, keys, used):
@@ -256,6 +294,7 @@ def manifest(lang, keys, used):
 
 
 def main(args):
+    args_ = args
     langs = [a for a in args if a in VOICES] or list(VOICES)
     only_list = "--solo-listar" in args
     for lang in langs:
@@ -263,16 +302,26 @@ def main(args):
         d = os.path.join(DOCS, "lang", lang, "audio", "piper")
         os.makedirs(d, exist_ok=True)
         have = {f[:-4] for f in os.listdir(d) if f.endswith(".mp3")}
+        if "--preguntas" in args_:
+            import melodia
+            again = {k for k, _, x in jobs if "total" in [melodia.kind(p, lang) for p in melodia.split(x, lang)]}
+            have -= again
         todo = [j for j in jobs if j[0] not in have]
         print("%s: %d textos, %d ya grabados, %d por grabar" % (lang, len(jobs), len(jobs) - len(todo), len(todo)))
         if only_list:
             continue
-        for i, (k, slot, text) in enumerate(todo):
-            render(VOICES[lang][slot if slot in VOICES[lang] else ""], text, os.path.join(d, k + ".mp3"))
-            if (i + 1) % 100 == 0:
-                print("  %s: %d / %d" % (lang, i + 1, len(todo)))
+        args = [(VOICES[lang][slot if slot in VOICES[lang] else ""], text, os.path.join(d, k + ".mp3"), lang) for k, slot, text in todo]
+        for n in {a[0][0] for a in args}:
+            voice(n)                             # downloaded once, before the workers start
+        _loaded.clear()
+        done = {}
+        with multiprocessing.get_context("spawn").Pool(os.cpu_count() or 2, _one_core, (multiprocessing.get_context("spawn").Value("i", 0),)) as pool:
+            for i, did in enumerate(pool.imap_unordered(_job, args, chunksize=4)):
+                done[did] = done.get(did, 0) + 1
+                if (i + 1) % 100 == 0:
+                    print("  %s: %d / %d %s" % (lang, i + 1, len(todo), done), flush=True)
         keep = {j[0] for j in jobs}
-        for k in have - keep:
+        for k in {f[:-4] for f in os.listdir(d) if f.endswith(".mp3")} - keep:
             os.remove(os.path.join(d, k + ".mp3"))
         used = {VOICES[lang][s if s in VOICES[lang] else ""][0] for _, s, _ in jobs}
         manifest(lang, keep, used)

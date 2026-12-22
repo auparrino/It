@@ -216,14 +216,14 @@ tr(28, T_TEM, "Hasta que no termines, no salís.",
 tr(28, T_TEM, "Te espero hasta que llegues.",
    ["Ti aspetto finché non arrivi", "Ti aspetto finché arrivi", "Ti aspetto finché non arriverai",
     "Ti aspetto fino a quando non arrivi", "Ti aspetto fino a quando arrivi",
-    "Ti aspetto finché non sarai arrivato", "Ti aspetto finché non sarai arrivata"],
+    "Ti aspetto finché non sarai arrivato", "Ti aspetto finché non sarai arrivata", "Ti aspetto fino a che non arrivi", "Ti aspetto fino a che arrivi"],
    FIN + " «llegues» → *arrivi* (indicativo), no congiuntivo.")
 fx(28, T_TEM, "tempo_verbale", "Appena finisca il corso, cercherò lavoro.", "finisca", "finirò",
    SUBJ + " «Apenas termine el curso» → *appena finirò* (o *finisco*); si el que termina es el "
    "curso, *appena finirà*.", good_alt=["finisco", "avrò finito", "finirà", "finisce", "sarà finito"])
 fx(29, T_TEM, "lessico", "Resto a casa fino che non smette di piovere.", "fino che", "finché",
    "«Hasta que» = *finché* (o *fino a quando*), en una palabra; «fino che» no es italiano estándar.",
-   good_alt=["fino a quando"])
+   good_alt=["fino a quando", "fino a che"])
 ch(29, T_TEM, "Ti chiamo dopo che ___ con il direttore.",
    ["ho parlato", "abbia parlato", "parli"], "ho parlato",
    "*dopo che* va con indicativo, aunque el castellano diga «después de que hable». El único "
@@ -249,7 +249,7 @@ cz(28, T_CON, CZ, "Nonostante ___ (essere) stanca, Anna continua a lavorare.", "
 fx(29, T_CON, "tempo_verbale", "Nonostante fa freddo, Luca esce in maglietta.", "fa", "faccia",
    NON + " *fare* → *faccia*. Con indicativo, *anche se fa freddo*.")
 cz(30, T_CON, CZ, "Nonostante ___ (piovere), siamo usciti lo stesso.", "piovesse",
-   NON + " Con la principal en pasado, congiuntivo imperfetto: *piovesse*.", ["fosse piovuto"])
+   NON + " Con la principal en pasado, congiuntivo imperfetto: *piovesse*.", ["fosse piovuto", "avesse piovuto"])
 tr(39, T_CON, "A pesar de que estaba cansado, terminó el trabajo.",
    _combo(["Nonostante fosse stanco", "Benché fosse stanco", "Sebbene fosse stanco",
            "Anche se era stanco"], [", ", " "], ["ha finito il lavoro", "ha terminato il lavoro"]),
@@ -259,7 +259,7 @@ PUR = ("*pur* + gerundio = aunque / aun + gerundio, con el **mismo sujeto** en l
 tr(46, T_CON, "Aunque vive en Roma, no habla italiano.",
    ["Pur vivendo a Roma, non parla italiano", "Anche se vive a Roma, non parla italiano",
     "Benché viva a Roma, non parla italiano", "Sebbene viva a Roma, non parla italiano",
-    "Nonostante viva a Roma, non parla italiano", "Pur abitando a Roma, non parla italiano"],
+    "Nonostante viva a Roma, non parla italiano", "Pur abitando a Roma, non parla italiano", "Anche se abita a Roma, non parla italiano", "Benché abiti a Roma, non parla italiano", "Sebbene abiti a Roma, non parla italiano", "Nonostante abiti a Roma, non parla italiano"],
    PUR + " Todas valen; *pur vivendo* es la más compacta.")
 ty(51, T_CON, "Reescribí con pur + gerundio.", "Anche se sapeva la verità, ha taciuto.",
    ["Pur sapendo la verità, ha taciuto", "Pur conoscendo la verità, ha taciuto"],
@@ -386,7 +386,7 @@ ch(34, T_REL, "«I turisti, che avevano il biglietto, sono entrati.»",
     "No entró ningún turista."],
    "Todos los turistas tenían entrada y entraron.", COM, prompt=QQ)
 ch(35, T_REL, CH, ["La ragazza che parla è mia sorella.", "La ragazza la quale parla è mia sorella.",
-                   "La ragazza cui parla è mia sorella."],
+                   "La ragazza quale parla è mia sorella."],
    "La ragazza che parla è mia sorella.",
    COM + " Sin comas, *che*; *cui* va con preposición.", prompt="Elegí la frase correcta.")
 tr(36, T_REL, "Es la única que sabe la verdad.",
