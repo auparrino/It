@@ -351,6 +351,10 @@
     var elapsed = card && card.last ? Math.max(0, (now - card.last) / DAY) : 0;
     var sameDay = !!(card && card.last && daysBetween(dayKey(new Date(card.last)), dayKey(new Date(now))) === 0);
     var sBefore = card ? card.s : 0;
+    // Missed a moment ago and now right on the easier pass: that teaches, but
+    // it is no proof of recall, so the date the error gave stays (tomorrow).
+    var relearn = !!(opts.retry && r > 1 && sameDay && card.lapses && !card.reps);
+    var dueBefore = card ? card.due : 0, nightBefore = card ? card.night : null;
     if (!card) {
       card = { s: initS(r), d: initD(r), reps: 0, lapses: 0, seen: 0, ok: 0, state: "learn" };
     } else if (sameDay) {
@@ -385,6 +389,7 @@
     if (opts.notte !== false && hour >= 20 && isNew) {
       card.due = nextMorning(now); card.night = dayKey(new Date(card.due));
     }
+    if (relearn && dueBefore > now && dueBefore < card.due) { card.due = dueBefore; if (nightBefore) card.night = nightBefore; }
     delete card.light; delete card.ease;
     card.last = now;
     card.seen = (card.seen || 0) + 1;

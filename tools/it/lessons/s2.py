@@ -175,7 +175,7 @@ LESSONS = {
   "ex": [["*Sapevo* la verità. / *Ho saputo* la verità.", "Sabía la verdad. / Me enteré de la verdad."],
          ["*Conoscevo* Marco. / *Ho conosciuto* Marco.", "Conocía a Marco. / Conocí a Marco."],
          ["*Potevo* farlo. / *Ho potuto* farlo.", "Podía hacerlo. / Pude (y lo hice)."],
-         ["*Volevo* uscire. / *Ho voluto* uscire.", "Quería salir. / Quise salir (y salí)."],
+         ["*Volevo* pagare. / *Ho voluto* pagare.", "Quería pagar. / Quise pagar (y pagué)."],
          ["*Doveva* partire. / *È dovuto* partire.", "Tenía que irse. / Tuvo que irse (y se fue)."]],
   "tip": "Es la misma diferencia que entre «podía» y «pude»: el castellano ya "
          "te la da."},
@@ -692,7 +692,7 @@ LESSONS = {
                      ["venire", "verrò", "verrei"],
                      ["bere", "berrò", "berrei"],
                      ["dare / fare / stare", "darò / farò / starò", "darei / farei / starei"]]},
-  "ex": [["*Dovresti* riposare.", "Deberías descansar."],
+  "ex": [["*Dovresti* riposarti.", "Deberías descansar."],
          ["*Verrei* volentieri.", "Vendría con gusto."],
          ["*Potrebbe* aiutarmi?", "¿Podría ayudarme?"],
          ["*Andremmo* al mare.", "Iríamos al mar."]],
@@ -735,7 +735,7 @@ LESSONS = {
   "ex": [["*Vorrei* un caffè, per favore.", "Quisiera un café, por favor."],
          ["*Potresti* aiutarmi?", "¿Podrías ayudarme?"],
          ["Mi *piacerebbe* andare in Italia.", "Me gustaría ir a Italia."],
-         ["*Dovresti* riposare.", "Deberías descansar."],
+         ["*Dovresti* riposarti.", "Deberías descansar."],
          ["*Saprebbe* dirmi dov'è la stazione?", "¿Sabría decirme dónde está la estación?"]],
   "tip": "*Vorrei* es la forma educada por defecto en un bar, un negocio o "
          "una oficina. *Voglio un caffè* suena a orden.",
@@ -1134,8 +1134,9 @@ LESSONS = {
   "ex": [["Sono *stanchissimo*.", "Estoy cansadísimo."],
          ["È *bravissima*.", "Es buenísima (en lo que hace)."],
          ["Le case sono *molto belle*.", "Las casas son muy lindas."]],
-  "tip": "Los terminados en *-co* / *-go* suman *h*: *ricco → ricchissimo*, "
-         "*lungo → lunghissimo*.",
+  "tip": "Los terminados en *-co* / *-go* siguen a su plural: *ricchi → "
+         "ricchissimo*, *lunghi → lunghissimo*, pero *simpatici → "
+         "simpaticissimo*.",
   "more": ["En el habla, *stra-* y *super-* hacen de «re» o «súper»: "
            "*strapieno* (lleno hasta el tope), *straricco*, *superveloce*. "
            "*arci-* es más culto: *arcistufo* (hartísimo), *arcinoto* "
@@ -1273,7 +1274,7 @@ LESSONS = {
   "ex": [["*Scusi*, dov'è la stazione?", "Disculpe, ¿dónde está la estación?"],
          ["Mi *dica*!", "¡Dígame!"],
          ["*Prenda* pure!", "¡Tome nomás! (usted)"],
-         ["Si *accomodi*!", "¡Póngase cómodo!"]]},
+         ["Si *accomodi*!", "¡Pase! / ¡Siéntese!"]]},
 
  {"h": "Ortografía: la h y la i que sobra",
   "r": "**-care / -gare** ponen *h* antes de *i*. **-ciare / -giare** "
@@ -1485,8 +1486,9 @@ LESSONS = {
          "mangiato*, *ero uscito*."},
 
  {"h": "Auxiliar: la decisión de cada frase",
-  "r": "*essere*: desplazamiento (*andare, uscire*), cambio de estado, "
-       "reflexivos y familia de *piacere*. *avere*: todo lo demás.",
+  "r": "*essere*: desplazamiento (*andare*), permanencia (*stare, "
+       "rimanere, essere*), cambio de estado, reflexivos y familia de "
+       "*piacere*. *avere*: casi todo lo demás.",
   "ex": [["Anna *è uscita* presto.", "Ana salió temprano."],
          ["*Sono diventato* papà.", "Me convertí en papá."],
          ["*Ho camminato* tanto.", "Caminé mucho."],
@@ -1515,7 +1517,7 @@ LESSONS = {
   "ex": [["*Verrò* alla festa.", "Voy a ir a la fiesta."],
          ["*Verrei*, ma non posso.", "Iría, pero no puedo."],
          ["Domani *dovrò* lavorare.", "Mañana voy a tener que trabajar."],
-         ["*Dovresti* riposare.", "Deberías descansar."]]},
+         ["*Dovresti* riposarti.", "Deberías descansar."]]},
 
  {"h": "Pronombres combinados, ne y ci",
   "r": "Indirecto primero y *-i* → **-e**: *me lo*; *gli* + *lo* → "

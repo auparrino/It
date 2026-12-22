@@ -846,7 +846,10 @@
     var due = Drills.dueCount(course, state, itemMap);
     var done = state.revDay && state.revDay.d === Engine.dayKey() ? state.revDay.n : 0;
     var want = Math.min(due + done, due > REV_BACKLOG ? 40 : 20);
-    return { due: due, done: done, first: due > 0 && done < want, left: Math.max(0, Math.min(due, want - done)), backlog: due > REV_BACKLOG };
+    // Reviewed inside a text today: that was the review of the day, and
+    // «Listo por hoy» means it.  The cards stay one tap away, under «Más».
+    var read = Object.keys(state.repLeer || {}).some(function (id) { return Engine.dayKey(new Date(state.repLeer[id])) === Engine.dayKey(); });
+    return { due: due, done: done, first: due > 0 && done < want && !read, left: Math.max(0, Math.min(due, want - done)), backlog: due > REV_BACKLOG };
   }
   /* An open reading of the current week or an earlier one, still unread
      (this week's first, then the latest): what modo sobrio offers to close
@@ -857,6 +860,140 @@
     return Letture.EPISODI.filter(function (ep) {
       return ep.text && ep.questions && !done[ep.id] && readingWeek(ep) <= week && Letture.isOpen(ep, done, state.unlocked);
     }).sort(function (a, b) { return readingWeek(b) - readingWeek(a); })[0] || null;
+  }
+  /* «Repasar leyendo» (repasoleer.js): the open reading with most due words. */
+  var repLeer = null;            // { ep, targets, vocab, done: {i: ok}, asked }
+  function openVocab() {
+    var out = [];
+    course.weeks.slice(0, Math.min(state.unlocked || 1, course.weeks.length)).forEach(function (w) { (w.vocab || []).forEach(function (v) { out.push(v); }); });
+    return out;
+  }
+  function readingReview() {
+    if (!window.RepasoLeer || !window.Letture || !Letture.EPISODI) return null;
+    var week = Math.min(state.unlocked || 1, 52), read = state.letture || {};
+    return RepasoLeer.pick(Letture.EPISODI.filter(function (ep) {
+      return ep.text && readingWeek(ep) <= week && Letture.isOpen(ep, read, state.unlocked);
+    }), RepasoLeer.due(state.cards, openVocab()), glossario, { done: state.repLeer, read: read });
+  }
+  function readingReviewBtn(rr, cls) {
+    return '<button class="' + cls + '" id="repleer" data-rep="' + esc(rr.ep.id) + '">📖 Repasar leyendo: <span lang="' + esc(LG.tts || "") + '">' + esc(rr.ep.title) + "</span></button>";
+  }
+  function startRepLeer(id) {
+    // the text the button named, even if another one would win by now
+    var ep = id && Letture.byId(id), ts = ep ? RepasoLeer.targets(ep, RepasoLeer.due(state.cards, openVocab()), glossario) : [];
+    var rr = ts.length ? { ep: ep, targets: ts } : readingReview();
+    if (!rr) return toast("Hoy no hay un texto con bastantes palabras para repasar.");
+    repLeer = { ep: rr.ep, targets: rr.targets, vocab: openVocab(), done: {}, n: 0, ok: 0, closed: false };
+    view.ep = rr.ep.id; view.epFrom = "hoy";
+    showScreen("repleer");
+  }
+  function renderRepLeer() {
+    if (!repLeer) return "";
+    var ep = repLeer.ep, mine = {}, k = 0;
+    repLeer.targets.forEach(function (t, j) { mine[t.i] = j; });
+    glossIndex = [];
+    var body = Letture.paragraphs(ep).map(function (par) {
+      return "<p>" + Letture.tokens(par).map(function (t) {
+        var i = k++, g = Letture.glossFor(ep, t), j = mine[i];
+        if (j != null && repLeer.done[j] == null)
+          return '<span class="w mcg" data-rl="' + j + '" role="button" tabindex="0">' + esc(t) + "</span>";
+        if (j != null) glossIndex[i] = repLeer.targets[j].w + " — " + repLeer.targets[j].es;
+        else if (g) glossIndex[i] = Letture.bare(t) + " — " + g;
+        else return '<span class="w">' + esc(t) + "</span>";
+        return '<span class="w gl' + (j != null ? repLeer.done[j] ? " rlok" : " rlno" : "") + '" data-gl="' + i + '" role="button" tabindex="0">' + esc(t) + "</span>";
+      }).join(" ") + "</p>";
+    }).join("");
+    var tot = repLeer.targets.length, left = tot - repLeer.n;
+    var missed = repLeer.targets.filter(function (t, j) { return repLeer.done[j] === false; });
+    return '<button class="btn ghost" id="rlback">← a ' + UI.today + "</button>" +
+      "<h1>" + ep.emoji + " " + esc(ep.title) + "</h1>" +
+      '<p class="lead">Repaso leyendo · ' + tot + " palabras tuyas que se estaban enfriando</p>" +
+      '<div class="card"><p class="muted small">Leé de corrido. Cuando llegues a una palabra <span class="w mcg">así</span>, tratá de acordarte antes de tocarla. Las <span class="w gl">subrayadas</span> te las digo.</p>' +
+        '<div class="text" lang="' + LG.tts + '">' + body + "</div>" +
+        '<p class="muted small" id="rlcount" aria-live="polite">' + (left ? repLeer.n + " de " + tot + " repasadas" : "✓ Las " + tot + ", repasadas") + "</p></div>" +
+      (left && !repLeer.closed ? (repLeer.n ? '<button class="btn wide ghost" id="rldone">Terminé acá</button>' : "")
+        : '<div class="card rlend"><h2>✓ Repasaste ' + repLeer.n + (repLeer.n === 1 ? " palabra" : " palabras") + " leyendo</h2>" +
+          "<p>Te acordaste de <b>" + repLeer.ok + "</b>." + (missed.length ? " Mañana vuelven: " + missed.map(function (t) {
+            return '<b lang="' + LG.tts + '">' + esc(t.w) + "</b> (" + esc(t.es) + ")"; }).join(", ") + "." : " Todas se alejan unos días.") + "</p>" +
+          '<div class="row"><button class="btn" id="rlhome">Listo por hoy</button>' +
+          (ep.questions && !(state.letture || {})[ep.id] ? '<button class="btn ghost" id="rlquiz">Preguntas del texto</button>' : "") +
+          '<button class="btn ghost" id="rlmore">Repasar con fichas</button></div></div>');
+  }
+  // The sheet covers the text: the sentence goes in it, with the word marked.
+  function inSentence(ep, i) {
+    var s = window.RepasoLeer ? RepasoLeer.sentence(ep, i) : ["", Letture.allTokens(ep)[i], ""];
+    return '<p class="it insent" lang="' + LG.tts + '">' + esc(s[0]) + " <mark>" + esc(s[1]) + "</mark> " + esc(s[2]) + "</p>";
+  }
+  // The word asked in its sentence: recall first, then the card.
+  function askRepLeer(j) {
+    var t = repLeer.targets[j], opts = RepasoLeer.options(t, repLeer.vocab);
+    var box = $("#mcbox");
+    if (!box) { box = document.createElement("div"); box.id = "mcbox"; box.className = "mcbox"; document.body.appendChild(box); }
+    box.innerHTML = '<p class="muted small">En esta oración, ¿qué significa?</p>' + inSentence(repLeer.ep, t.i) +
+      '<div class="options">' + opts.map(function (x, k) { return '<button class="opt" data-mco="' + k + '">' + esc(x) + "</button>"; }).join("") + "</div>" +
+      '<button class="tab" id="mcclose">cerrar</button>';
+    box.classList.add("on");
+    on("#mcclose", function () { box.classList.remove("on"); });
+    box.querySelectorAll("[data-mco]").forEach(function (b) {
+      b.onclick = function () {
+        if (repLeer.done[j] != null) return;
+        var ok = opts[+b.dataset.mco] === t.es;
+        box.querySelectorAll("[data-mco]").forEach(function (x) {
+          x.disabled = true;
+          if (opts[+x.dataset.mco] === t.es) x.classList.add("right"); else if (x === b) x.classList.add("wrong");
+        });
+        if (ok) fx.right(); else fx.wrong();
+        repLeer.done[j] = ok; repLeer.n++; if (ok) repLeer.ok++;
+        // choosing among three is easier than writing: «Hard», not «Good»
+        state.cards[t.id] = Engine.schedule(state.cards[t.id], ok ? 2 : 0, { id: t.id, state: state, kind: ok ? null : "vocab", hint: ok });
+        var rd = state.revDay && state.revDay.d === Engine.dayKey() ? state.revDay : { d: Engine.dayKey(), n: 0 };
+        rd.n++; state.revDay = rd;
+        var tt = state.totals; tt.attempts++; if (ok) tt.right++; else tt.wrong++;
+        Engine.addStrand(state, "input", ok ? 4 : 1);
+        gain(ok ? 4 : 1);
+        if (repLeer.n === repLeer.targets.length) closeRepLeer();
+        persist();
+        setTimeout(function () {
+          box.classList.remove("on");
+          if (view.screen !== "repleer") return;
+          // the word changes in place: drawing the page again would lose the thread
+          var el = document.querySelector('[data-rl="' + j + '"]'), left = repLeer.targets.length - repLeer.n;
+          if (el && left) {
+            el.className = "w gl " + (ok ? "rlok" : "rlno");
+            el.removeAttribute("data-rl");
+            el.onclick = function () { showGloss(t.w + " — " + t.es); speak(Letture.bare(el.textContent), false); };
+            $("#rlcount").textContent = repLeer.n + " de " + repLeer.targets.length + " repasadas";
+            if (!$("#rldone")) {
+              var bt = document.createElement("button");
+              bt.className = "btn wide ghost"; bt.id = "rldone"; bt.textContent = "Terminé acá";
+              app().appendChild(bt); bt.onclick = repLeerDone;
+            }
+          } else repLeerDone();
+        }, ok ? 700 : 1700);
+      };
+    });
+  }
+  function closeRepLeer() {
+    if (!repLeer || repLeer.closed || !repLeer.n) return;
+    repLeer.closed = true;
+    if (!state.repLeer || typeof state.repLeer !== "object") state.repLeer = {};
+    state.repLeer[repLeer.ep.id] = Date.now();
+    Engine.touchStreak(state); Engine.noteSession(state);
+    persist(); renderHeader();
+  }
+  function repLeerDone() {
+    closeRepLeer(); render();
+    var e = document.querySelector(".rlend"); if (e) e.scrollIntoView({ block: "center" });
+  }
+  function wireRepLeer() {
+    if (view.screen !== "repleer" || !repLeer) return;
+    var out = function () { closeRepLeer(); var b = $("#mcbox"); if (b) b.classList.remove("on"); };
+    document.querySelectorAll("[data-rl]").forEach(function (b) { b.onclick = function () { askRepLeer(+b.dataset.rl); }; });
+    on("#rldone", repLeerDone);
+    on("#rlback", function () { out(); go("oggi"); });
+    on("#rlhome", function () { out(); go("oggi"); });
+    on("#rlquiz", function () { out(); startRound("lettura", repLeer.ep.id); });
+    on("#rlmore", function () { out(); startRound("review"); });
   }
   function readBtn(ep, label, cls) {
     return '<button class="' + (cls || "btn") + '" data-sobread="' + esc(ep.id) + '">' + label + ' <span lang="' + esc(LG.tts || "") + '">' + esc(ep.title) + "</span></button>";
@@ -887,17 +1024,21 @@
       '<span class="muted small"><button class="tab" data-week="' + w.week + '">Ver la semana</button></span>' +
       "</div>";
   }
-  function weekTopHtml(w, plan, doneN, nm) {
+  function weekTopHtml(w, plan, doneN, nm, back) {
     var pc = onPc(), alt = deviceMission(plan, nm, pc), rv = reviewFirst();
-    if (rv.first && nm) {
-      var tanda = Math.min(20, rv.left), dias2 = Math.ceil(rv.due / 40);
+    // back after some days: the return card above has the review already
+    if (rv.first && nm && !back) {
+      var tanda = Math.min(20, rv.left), dias2 = Math.ceil(rv.due / 40), rr = readingReview();
       return '<div class="card weekcard hero" id="weektop">' +
         '<span class="muted">🔁 Primero, el repaso de hoy · después, lo nuevo</span>' +
         "<b>" + tanda + (tanda === 1 ? " ficha" : " fichas") + " para repasar</b>" +
         '<span class="muted">' + (rv.backlog
-          ? "Tenés " + rv.due + " atrasadas. Con dos tandas por día de estudio te ponés al día en unos " + dias2 + " días; cada ficha que recordás se aleja semanas."
+          ? "Con dos tandas por día de estudio te ponés al día en unos " + dias2 + " días; cada ficha que recordás se aleja semanas."
           : rv.done ? "Ya hiciste " + rv.done + " hoy; con esta tanda queda al día." : "Unos " + Math.max(2, Math.round(tanda / 4)) + " minutos. Lo que repasás a tiempo no se olvida.") + "</span>" +
-        '<span class="row" style="margin-top:10px"><button class="btn" id="herorev">🔁 Repasar</button>' +
+        // reading is what brings this learner back: when a text holds enough
+        // of what is due, that is the first way to review
+        '<span class="row" style="margin-top:10px">' + (rr ? readingReviewBtn(rr, "btn") : "") +
+        '<button class="btn' + (rr ? " ghost" : "") + '" id="herorev">🔁 ' + (rr ? "Con fichas" : "Repasar") + "</button>" +
         '<button class="btn ghost" id="heronext">Seguir con lo nuevo: ' + nm.ico + " " + esc(nm.title) + "</button></span>" +
         '<span class="muted small">🗺️ semana ' + w.week + " · " + doneN + " / " + plan.length + ' misiones · <button class="tab" data-week="' + w.week + '">ver la semana</button></span>' +
         "</div>";
@@ -963,6 +1104,7 @@
         : fine ? "Terminaste lo que hay escrito. Lo que sigue: repasar y leer."
         : weekend && !sob() ? "Fin de semana: meta a la mitad. Algo liviano alcanza." + (state.streak > 1 ? " Llevás <b>" + dias(state.streak) + "</b>." : "")
         : state.streak > 1 && !sob() ? "Llevás <b>" + dias(state.streak) + "</b> seguidos" + (state.streak >= 7 ? " y tu xp vale ×1,2" : "") + "."
+        : Engine.daysAway(state) >= 3 && state.totals.attempts > 0 ? "Qué bueno verte de nuevo."
         : "Seguí con tu semana: la próxima misión está acá abajo.") + "</p>";
 
     var pend = loadPending();
@@ -981,10 +1123,16 @@
     // (css: .oggi-cols), open instead of folded under «Más».
     var wide = !!(window.matchMedia && matchMedia("(min-width: 1000px)").matches);
     html += '<div class="oggi-cols"><div class="oggi-main">';
-    html += top.html + pendHtml + (pend ? "" : dosCard(gentle));
+    /* Back after three days or more: one way in, not five.  The return card
+       goes first (with a text, when there is one to review in) and the
+       two-minute button and the habit card of the day wait. */
+    var back = Engine.daysAway(state) >= 3 && state.totals.attempts > 0 && !maint;
+    var habits = gentle ? [] : oggiHabitCards();
+    var ret = back ? habits.filter(function (c) { return c.id === "ritorno"; })[0] : null;
+    html += top.html + pendHtml + (ret ? ret.html : pend ? "" : dosCard(gentle));
     // The week of the percorso and its next mission, on top (3.2: the
     // percorso organises the day, not a plan by minutes).
-    if (!maint && !gentle) html += fine ? courseEndHtml(w, nm, due) : weekTopHtml(w, plan, doneN, nm);
+    if (!maint && !gentle) html += fine ? courseEndHtml(w, nm, due) : weekTopHtml(w, plan, doneN, nm, !!ret);
     // «Para leer hoy» (a package that asks for it: LETTURE_DATA.today),
     // right under the main button, never under «Más»
     if (!maint && window.Inicio && Inicio.leerHoy) html += Inicio.leerHoy();
@@ -992,7 +1140,7 @@
     if (window.Libro && Libro.oggiCard) html += Libro.oggiCard();
     if (!gentle) html += tareaCard() + otherLangsHtml();
     // One habit card a day at most, that can be put off (the return first).
-    if (!gentle) html += window.Inicio ? Inicio.habit(oggiHabitCards()) : oggiHabitCards().map(function (c) { return c.html; }).join("");
+    if (!gentle && !ret) html += window.Inicio ? Inicio.habit(habits) : habits.map(function (c) { return c.html; }).join("");
 
     // Everything else, folded: «Más».
     var more = "";
@@ -1107,12 +1255,14 @@
     var ideal = state.ideal && state.ideal.text ? state.ideal.text : "";
     var maint = state.phase === "mantenimiento";
     if (away >= 3 && state.totals.attempts > 0) {
+      var rr0 = readingReview();
       out.push({ id: "ritorno", html: '<div class="card weekcard first ritorno"><span class="muted">👋 Volviste después de ' + away + " días</span>" +
         "<b>Lo que aprendiste no se borró: re-aprender lleva una fracción del tiempo.</b>" +
         (!sob() && state.streakBroken && state.streakBroken.n > 1 ? '<span class="muted small">La racha de ' + state.streakBroken.n + " días se cortó; tu mejor racha queda en " + (state.bestStreak || state.streakBroken.n) + ". Hoy empieza otra.</span>" : "") +
         '<span class="muted">' + (fresh === "semana" ? "Y es lunes: buen día para retomar. " : fresh === "mes" ? "Y empieza el mes: buen momento para volver. " : "") +
-          "Cinco minutos con lo que más se enfrió y seguimos" + (ideal ? " hacia lo tuyo: «" + esc(ideal) + "»" : "") + ".</span>" +
-        '<span class="row" style="margin-top:10px"><button class="btn" id="ritorno">▶︎ 5 minutos para retomar</button>' +
+          (rr0 ? "Un texto corto con " + rr0.targets.length + " palabras tuyas adentro, y seguimos" : "Cinco minutos con lo que más se enfrió y seguimos") + (ideal ? " hacia lo tuyo: «" + esc(ideal) + "»" : "") + ".</span>" +
+        '<span class="row" style="margin-top:10px">' + (rr0 ? readingReviewBtn(rr0, "btn") : "") +
+          '<button class="btn' + (rr0 ? " ghost" : "") + '" id="ritorno">▶︎ 5 minutos' + (rr0 ? " con fichas" : " para retomar") + "</button>" +
           (state.icsAt ? "" : '<button class="tab" id="agendar" data-t="' + esc(state.remind || "13:30") + '">📅 Agendar mi rato diario</button>') + "</span>" +
         (state.pauseAsk !== Engine.dayKey() ? '<span class="muted small">¿Qué pasó? <button class="tab" data-why="tiempo">sin tiempo</button> ' +
           '<button class="tab" data-why="dificil">se puso difícil</button> <button class="tab" data-why="aburrido">me aburrí</button> ' +
@@ -1292,7 +1442,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v3.33";
+  var APP_VERSION = "v3.34";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -1766,7 +1916,7 @@
     var o = Letture.mcOptions(ep, tok);
     var box = $("#mcbox");
     if (!box) { box = document.createElement("div"); box.id = "mcbox"; box.className = "mcbox"; document.body.appendChild(box); }
-    box.innerHTML = '<p class="muted small">Por el contexto, ¿qué significa?</p><p class="it"><b>' + esc(Letture.bare(tok)) + "</b></p>" +
+    box.innerHTML = '<p class="muted small">Por el contexto, ¿qué significa?</p>' + inSentence(ep, i) +
       '<div class="options">' + o.options.map(function (x, k) { return '<button class="opt" data-mco="' + k + '">' + esc(x) + "</button>"; }).join("") + "</div>" +
       '<button class="tab" id="mcclose">cerrar</button>';
     box.classList.add("on");
@@ -2319,9 +2469,9 @@
     }
     var q = st.q;
     return hudH + '<div class="card lescard quiz"><div class="badge-new">⚡ Chequeo rápido</div>' +
-      '<div class="prompt">' + esc(q.prompt) + "</div>" +
+      '<div class="prompt">' + mk(q.prompt) + "</div>" +
       (q.fig && window.Mapas ? Mapas.figure(q.fig, { bare: true }) : "") +
-      (q.stem ? '<div class="stem">' + esc(q.stem) + "</div>" : "") +
+      (q.stem ? '<div class="stem">' + mk(q.stem) + "</div>" : "") +
       '<div class="options">' + q.options.map(function (o, k) {
         return '<button class="opt" data-lq="' + k + '">' + esc(o) + "</button>";
       }).join("") + '</div><div id="lesfb"></div></div>';
@@ -3744,6 +3894,81 @@
      category has come up (state.errs[cat].n): the first time, the rule and
      the contrast with Spanish; from the fifth, only the hint, with the
      explanation folded and a link to the rule; in between, as it comes. */
+  /* The correction, short (asked for by the learner: «muy útil, pero muy
+     extensa»).  In sight: the verdict, the right form, what you wrote and one
+     line of why; everything else (the full rule, the other options, word by
+     word, the questions to the AI) is one tap away and nothing is lost.
+     Feedback that is read is short and says the why first (Shute 2008).
+     state.fbFull: always the long one, chosen here or in the profile. */
+  function firstSentence(el) {
+    if (!el || !document.createTreeWalker) return null;
+    var full = el.textContent, m = /[.!?…]["»”)]*(?=\s+["«¿¡(“]?[A-ZÁÉÍÓÚÑÀ-ÝΑ-ΩΆ-Ώ])/.exec(full.slice(18));
+    var end = m ? 18 + m.index + m[0].length : full.length;
+    var w = document.createTreeWalker(el, 4), node, seen = 0, r = document.createRange();
+    r.setStart(el, 0); r.setEnd(el, el.childNodes.length);
+    while ((node = w.nextNode())) {
+      if (seen + node.length >= end) { r.setEnd(node, end - seen); break; }
+      seen += node.length;
+    }
+    var p = document.createElement("p");
+    p.className = "fb-why";
+    p.appendChild(r.cloneContents());
+    p.querySelectorAll("[id]").forEach(function (x) { x.removeAttribute("id"); });
+    return p.textContent.trim() ? { el: p, cut: end < full.trim().length } : null;
+  }
+  function condense(q) {
+    var box = $("#fb .feedback"), row = box && box.querySelector(":scope > .row");
+    if (!box || !row || box.classList.contains("prompt")) return;
+    var link = document.createElement("button");
+    link.type = "button"; link.className = "linkish fb-mode";
+    link.textContent = state.fbFull ? "Mostrar siempre la corrección breve" : "Mostrar siempre la corrección completa";
+    link.onclick = function () {
+      state.fbFull = !state.fbFull; persist();
+      link.textContent = state.fbFull ? "Listo: desde la próxima, completa" : "Listo: desde la próxima, breve";
+      link.disabled = true;
+    };
+    if (state.fbFull) { row.parentNode.insertBefore(link, row.nextSibling); return; }
+    var rest = document.createElement("div"), sol = box.querySelector(":scope > .sol");
+    rest.className = "fb-rest"; rest.id = "fbrest"; rest.hidden = true;
+    // the why: of the mistake when there is one, else of the exercise
+    var src = (q < 2 && box.querySelector(".diag:not(.far) p")) || box.querySelector(".note:not(.gen-note)") || box.querySelector(".diag p");
+    var why = firstSentence(src), diff = q < 2 ? box.querySelector(".diff") : null;
+    [].slice.call(box.children).forEach(function (el) {
+      if (el === row || el === sol || el.classList.contains("verdict") || /^(aiexpout|claimout)$/.test(el.id)) return;
+      rest.appendChild(el);
+    });
+    var short = document.createElement("div");
+    short.className = "fb-short";
+    if (diff) {
+      // only what you wrote: the right form is already above
+      var mine = diff.cloneNode(true), br = mine.querySelector("br");
+      while (br && br.nextSibling) mine.removeChild(br.nextSibling);
+      if (br) mine.removeChild(br);
+      short.appendChild(mine);
+    }
+    if (why) short.appendChild(why.el);
+    var tabs = [].slice.call(row.children).filter(function (el) { return el.id !== "next" && el.id !== "unamas" && !el.hidden; });
+    // nothing to unfold: one short note and no tools
+    if (!tabs.length && rest.children.length < 2 && !(why && why.cut)) return void row.parentNode.insertBefore(rest, row), rest.hidden = false;
+    rest.appendChild(link);
+    box.insertBefore(rest, row);
+    if (short.childNodes.length) box.insertBefore(short, rest);
+    tabs.forEach(function (el) { el.classList.add("fb-tool"); });
+    box.classList.add("brief");
+    var more = document.createElement("button");
+    more.type = "button"; more.id = "fbmore"; more.className = "tab"; more.textContent = "Ver más ▾";
+    more.setAttribute("aria-expanded", "false"); more.setAttribute("aria-controls", "fbrest");
+    var next = row.querySelector("#next");
+    row.insertBefore(more, next ? next.nextSibling : row.firstChild);
+    more.onclick = function () {
+      var open = rest.hidden;
+      rest.hidden = !open; short.hidden = open;
+      box.classList.toggle("brief", !open);
+      more.textContent = open ? "Ver menos ▴" : "Ver más ▾";
+      more.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+  }
+
   function diagHtml(d, withDiff, brief) {
     var diff = withDiff && d.given && d.given.length <= 24
       ? '<div class="diff"><span class="k">vos</span> ' + tokHtml(d.given, "bad") +
@@ -4352,12 +4577,15 @@
     $("#next").onclick = nextAfterFeedback();
     on("#unamas", function () { if (UnaMas.take(round, oneMore)) nextItem(); });
     var fbTextOf = function () {
-      var t = ($("#fb") || {}).innerText || "";
+      // all of it, folded or not
+      var t = [].slice.call(document.querySelectorAll("#fb .feedback > .verdict, #fb .feedback > .sol, #fb .fb-rest > *, #fb .feedback > .diag, #fb .feedback > .note"))
+        .map(function (e) { return e.textContent; }).join(" ");
       return t.split(UI.next)[0].replace(/\s+/g, " ").slice(0, 600);
     };
     on("#aiexp", function () { aiExplainMore(it, claimGiven || given, sol, dg || round.firstDiag, fbTextOf(), q); });
     on("#claim", function () { claimValid(it, claimGiven, sol, fbTextOf(), dg || round.firstDiag); });
     $("#say2").onclick = function () { if (it.audio) speakItem(it, true); else speak(spoken, true); };
+    condense(q);
     if (!spoken && !it.audio) $("#say2").hidden = true;
     else if (q === 2 || it.frase) { if (it.audio) speakItem(it); else speak(spoken); }
     $("#fb").scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -4522,6 +4750,7 @@
     });
     $("#next").onclick = nextAfterFeedback();
     if (window.Porque) Porque.after(it, { q: q, given: given, round: round });   // 📖 ¿Por qué? · 🧐 ¿Qué tenía de malo?
+    condense(q);
     try { $("#next").focus({ preventScroll: true }); } catch (e) { /* */ }
   }
 
@@ -4553,7 +4782,7 @@
                        xp: round.xp, again: round.again, log: round.log, askPredict: !!round.askPredict, predict: round.predict,
                        week: round.week, planDone: round.planDone } };
       } else if (view.screen === "lezione" && les && les.i < les.steps.length) {
-        p = { type: "lezione", week: les.w.week, part: les.part, at: Date.now(), steps: les.steps, i: les.i, right: les.right, asked: les.asked };
+        p = { type: "lezione", week: les.w.week, part: les.part, sess: les.sess, at: Date.now(), steps: les.steps, i: les.i, right: les.right, asked: les.asked };
       }
       if (p) localStorage.setItem(PENDING_KEY, JSON.stringify(p));
       else localStorage.removeItem(PENDING_KEY);
@@ -4579,6 +4808,15 @@
     if (p.type === "lezione") return "Lección · semana " + p.week + " · " + (p.i + 1) + "/" + p.steps.length;
     return (KIND_NAME[p.round.kind] || "Ronda") + " · " + (p.round.i + 1) + "/" + p.round.items.length;
   }
+  // Which session of the lesson was left halfway: saved with it, or (copies
+  // from before v3.34) the one that holds the blocks of its steps.
+  function pendingSession(p) {
+    if (p.sess != null) return p.sess;
+    var bl = p.steps.map(function (s) { return s.i != null ? s.i : s.q ? s.q.block : null; }).filter(function (x) { return x != null; });
+    var ss = sessionsOf(course.weeks[p.week - 1]);
+    for (var k = 0; k < ss.length; k++) if (ss[k].blocks.indexOf(bl[0]) >= 0) return k;
+    return 0;
+  }
   function resumePending() {
     var p = loadPending();
     if (!p) return;
@@ -4587,7 +4825,7 @@
       if (round.lives === null) round.lives = Infinity;
       view.week = p.week; view.tab = p.tab || "oggi"; view.screen = "gioco";
     } else {
-      les = { w: course.weeks[p.week - 1], part: p.part == null ? null : p.part, steps: p.steps, i: p.i, right: p.right, asked: p.asked, answered: false };
+      les = { w: course.weeks[p.week - 1], sess: pendingSession(p), part: p.part == null ? null : p.part, steps: p.steps, i: p.i, right: p.right, asked: p.asked, answered: false };
       view.week = p.week; view.tab = "percorso"; view.screen = "lezione";
     }
     render();
@@ -4877,7 +5115,7 @@
         '<p class="muted">Las frases nuevas no las viste nunca: no cuentan para aprobar, pero dicen si sabés la regla o te acordás de las frases' +
         (r.transfer.gap > 0 ? " (brecha de " + r.transfer.gap + " puntos)" : "") + ". " +
         (r.transfer.gap > 15 ? "<b>Acá hay distancia</b>: la Clínica y los duelos ayudan a generalizar."
-          : "Van parejas: la regla está.") +
+          : r.transfer.pct >= 70 ? "Van parejas: la regla está." : "Van parejas, pero bajas: todavía falta la regla.") +
         (r.passed && r.transfer.pct >= 70 ? " <b>⭐ Cuarta estrella</b>: con 70 % o más en las frases nuevas." :
           r.passed ? " La cuarta estrella pide 70 % en las frases nuevas." : "") + "</p>";
     }
@@ -5302,6 +5540,8 @@
           '<input type="checkbox" id="sobrio"' + (sob() ? " checked" : "") + "></label>" +
         '<label class="set"><span>Modo silencioso 🤫<small>nada suena solo y los ejercicios de escuchar se cambian por otros escritos; el 🔊 sigue andando si lo tocás</small></span>' +
           '<input type="checkbox" id="silent"' + (state.silent ? " checked" : "") + "></label>" +
+        '<label class="set"><span>Corrección completa<small>apagado: la respuesta y una línea con el porqué; el resto, en «Ver más»</small></span>' +
+          '<input type="checkbox" id="fbfull"' + (state.fbFull ? " checked" : "") + "></label>" +
         '<label class="set"><span>Agendar mi rato diario<small>' + (state.icsAt ? 'ya lo agregaste · de nuevo si cambiás la hora' : 'un evento en tu calendario, con alarma, que abre tu semana') + '</small></span>' +
           '<span class="row"><input type="time" id="remtime" value="' +
             esc(state.remind || "13:30") + '"><button class="btn ghost" id="remind">📅 Agregar</button></span></label>' +
@@ -5933,6 +6173,7 @@
     else if (s === "lampofine") html = renderLampoFine();
     else if (s === "leggi") html = renderLeggi();
     else if (s === "lettura") html = renderLettura(Letture.byId(view.ep));
+    else if (s === "repleer") html = renderRepLeer();
     else if (s === "lezione") html = renderLezione();
     else if (s === "scrivi") html = renderScrivi(course.weeks[view.week - 1]);
     else if (s === "eplus" && window.EscrituraPlus) html = EscrituraPlus.render(epHost());
@@ -6188,6 +6429,8 @@
       missionTap(nm.kind, nm.arg, false, w.week, function () { view.tab = "percorso"; });
     });
     on("#herorev", function () { startRound("review"); });
+    document.querySelectorAll("#repleer").forEach(function (b) { b.onclick = function () { startRepLeer(b.dataset.rep); }; });
+    wireRepLeer();
     // modo sobrio and the dead end: a reading as the way on
     document.querySelectorAll("[data-sobread]").forEach(function (b) {
       b.onclick = function () { view.ep = b.dataset.sobread; view.epFrom = "hoy"; showScreen("lettura"); };
@@ -8092,7 +8335,7 @@
           w.classList.remove("on");
           if (want && got) w.classList.add("hit");
           else if (want) w.classList.add("missed");
-          else if (got) w.classList.add("bad");
+          else if (got && r.neutral.indexOf(k) < 0) w.classList.add("bad");
         });
         settle(r.verdict, sel.join(","),
           '<div class="note">Encontraste ' + r.hit + " de " + r.total +
@@ -8384,6 +8627,8 @@
       render();
       toast(sbr.checked ? "Modo sobrio: sin racha, cofres ni xp a la vista." : "Volvieron la racha, los cofres y el xp.", 2600);
     };
+    var fbfull = $("#fbfull");
+    if (fbfull) fbfull.onchange = function () { state.fbFull = fbfull.checked; persist(); };
     var silent = $("#silent");
     if (silent) silent.onchange = function () {
       state.silent = silent.checked;

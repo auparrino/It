@@ -113,6 +113,10 @@ function aiAnswer(body) {
   await page.click("#giveup"); await page.waitForTimeout(400);
   if (!(await page.$("#aiexp"))) fail("la hoja final no tiene «Explicame más»");
   if (!(await page.$("#claim"))) fail("la hoja de error no tiene «🙋 Mi respuesta es válida»");
+  // la corrección llega breve: lo demás está en «Ver más»
+  if (!(await page.$(".feedback.brief .fb-why"))) fail("la corrección breve no dice el porqué en una línea");
+  if (await page.isVisible("#aiexp")) fail("en la corrección breve, las herramientas van plegadas");
+  await page.click("#fbmore");
   await page.click("#aiexp");
   await page.waitForSelector("#aiexpout .aiout", { timeout: 8000 }).catch(() => fail("«Explicame más» no llega"));
   const errsBefore = await page.evaluate(() => (window.__test.state().errLog || []).length);
@@ -142,6 +146,8 @@ function aiAnswer(body) {
   await page.click("[data-week='3']"); await page.waitForSelector(".missions");
   if (await page.$("[data-m='scrivi']")) {
     await page.$eval("[data-m='scrivi']", b => b.click());
+    // the first mission of the week opens «💡 Estrategia de la semana» first
+    if (await page.waitForSelector("#stratgo", { timeout: 1500 }).catch(() => null)) await page.click("#stratgo");
     await page.waitForSelector("#stext");
     await page.fill("#stext", "No sábado eu estava na praia com a minha família. A água estava muy fria, mas o dia foi bonito. Depois comemos peixe no restaurante do porto e voltamos pelo centro.");
     await page.click("#scheck");
@@ -181,6 +187,7 @@ function aiAnswer(body) {
   const msc = await page.$$eval("[data-m='scrivi']", els => els.map(e => e.textContent));
   if (!msc.length || !/opcional/.test(msc[0])) fail("semana 30: el Scrivi corto no dice «opcional»: " + msc.join("|"));
   await page.$eval("[data-m='tr-scr']", b => b.click());
+  if (await page.waitForSelector("#stratgo", { timeout: 1500 }).catch(() => null)) await page.click("#stratgo");
   await page.waitForTimeout(500);
   if (await page.$("#trfskip")) { await page.click("#trfskip"); await page.waitForTimeout(300); }
   await page.waitForSelector("#trtext");

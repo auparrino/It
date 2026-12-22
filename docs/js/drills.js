@@ -344,9 +344,20 @@
   var WORD_CLASSES = DR.classes || [];
   // The dictionary of the language's words (Diagnosi.util), or null.
   function wordTest() { return R.isWord ? R.isWord() : null; }
+  // What the sentence says about the gap (LANG.rules.distract.variants): its
+  // own distractors, { list, traps }, or null when only the word matters.
+  function gapVariants(it) {
+    var low = String(it.answer || "").trim().replace(/’/g, "'").toLowerCase();
+    return DR.variants && low && !/\s/.test(low) ? DR.variants(it, low) : null;
+  }
+  // A word as good as the accepted one (ma / però, mas / porém) is never a distractor.
+  function sameAs(o, accepted) {
+    return (DR.same || []).some(function (g) { return g.indexOf(o) >= 0 && g.some(function (x) { return accepted[x]; }); });
+  }
   function wordVariants(it) {
     var ans = String(it.answer || "").trim().replace(/’/g, "'"), low = ans.toLowerCase(), out = [];
-    if (!ans || /\s/.test(ans) || ans.length < (DR.minLen || 1)) return out;
+    var gv = gapVariants(it);
+    if (!ans || /\s/.test(ans) || (!gv && ans.length < (DR.minLen || 1))) return out;
     // Every option starts like the answer (capital or not): the capital
     // must not give the answer away (Tisch / tische, Woher / wer).
     var up = ans[0] !== low[0];
@@ -355,6 +366,7 @@
       v = up ? v.charAt(0).toUpperCase() + v.slice(1) : v.charAt(0).toLowerCase() + v.slice(1);
       if (v.toLowerCase() !== low && out.indexOf(v) < 0) out.push(v);
     };
+    if (gv) { shuffle(gv.list).forEach(push); return out; }
     if (ART_SG.indexOf(low) >= 0) shuffle(ART_SG).forEach(push);
     else if (ART_PL.indexOf(low) >= 0) shuffle(ART_PL).forEach(push);
     Object.keys(PREP_ART).forEach(function (p) { if (PREP_ART[p].indexOf(low) >= 0) shuffle(PREP_ART[p]).forEach(push); });
@@ -392,11 +404,13 @@
     if (!it || !TYPED[it.type] || /\|/.test(it.answer || "") || !it.answer) return null;
     var answer = String(it.answer);
     if (answer.length > 90) return null;
+    // «Copiá con el teclado: παρακαλώ»: among options it asks nothing
+    if (norm(it.stem || "") === norm(answer)) return null;
     var accepted = {};
     (it.accept || [answer]).forEach(function (a) { accepted[norm(a)] = 1; });
     var opts = [];
     function add(o) {
-      if (o && !accepted[norm(o)] && opts.every(function (x) { return norm(x) !== norm(o); })) opts.push(o);
+      if (o && !accepted[norm(o)] && !sameAs(norm(o), accepted) && opts.every(function (x) { return norm(x) !== norm(o); })) opts.push(o);
     }
     // 0. the alternatives the prompt itself names («o» (conjunción) o «ho»
     //    (verbo)): that contrast is the whole point of the exercise
@@ -406,6 +420,7 @@
     if (answer.trim().split(/\s+/).length <= 2)
       (String(it.prompt || "").match(/«([^»]{1,20})»/g) || []).forEach(function (q) {
         q = q.replace(/[«»]/g, "");
+        if (/(…|\.\.\.)$/.test(q)) return;          // «Vado…»: the start of the sentence, not an option
         // «vos», «usted»: Spanish named in the prompt is not an option
         if (q.split(/\s+/).every(function (w) { return inLang(w.toLowerCase().replace(/’/g, "'")); })) add(q);
       });
@@ -450,7 +465,8 @@
       }
     }
     // 2. the typical errors on the answer itself
-    if (opts.length < 3 && Lez) {
+    var gv = gapVariants(it);
+    if (opts.length < 3 && Lez && (!gv || gv.traps)) {
       var tr = Lez.traps(answer, Math.random, week || 52, W0);
       tr.slice(0, 3).forEach(add);
       // Only one mistake possible: the next option carries two.
@@ -470,7 +486,9 @@
     // wrong in it.  What comes next is another answer of the week, where
     // there is no rule to name (app.js, answer).
     var ownOpts = opts.length;
-    if (opts.length < 2 && pool) {
+    if (opts.length < 2 && pool && !gv) {
+      // a gap inside a word (___schmerzen, Kind___) asks for a piece of a word
+      var inWord = function (x) { return /[a-zà-ÿ\u0370-\u03ff]_{3,}|_{3,}[a-zà-ÿ\u0370-\u03ff]/i.test(x.stem || ""); }, piece = inWord(it);
       var len = answer.length, short = len <= 4 && answer.indexOf(" ") < 0;
       var words = function (x) { return norm(x).split(" "); };
       var aw = words(answer);
@@ -480,6 +498,7 @@
         if (!x || x.id === it.id || x.type !== it.type || !x.answer || /\|/.test(x.answer)) return false;
         var xa = String(x.answer);
         if (it.topic && x.topic && x.topic !== it.topic) return false;
+        if (piece !== inWord(x)) return false;
         if (short) return xa.indexOf(" ") < 0 && Math.abs(xa.length - len) <= 2;
         // One word in a gap tests a rule: only a near miss of the same word.
         if (nWords === 1 && /_{3,}/.test(it.stem || "") && xa.indexOf(" ") < 0 &&

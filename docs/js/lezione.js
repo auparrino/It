@@ -115,7 +115,7 @@
     var opts = pk[0].slice();
     var others = shuffle(pairs.filter(function (p) { return p !== pk; }), rnd);
     if (others.length) opts.push(others[0][0][Math.floor(rnd() * 2)]);
-    return { kind: "pair", prompt: "¿Cuál significa «" + pk[1][k] + "»?", stem: "", answer: pk[0][k],
+    return { kind: "pair", prompt: "¿Cuál significa «" + (pk[1][k].replace(/\s*\([^)]*\)\s*$/, "") || pk[1][k]) + "»?", stem: "", answer: pk[0][k],
              options: shuffle(opts, rnd) };
   }
 
@@ -348,6 +348,14 @@
     });
     return n;
   }
+  // A row label made of letters (gli, ß, «ei, ai») that can be read in the
+  // example itself, wherever it falls in the word.
+  function shows(label, cell) {
+    var parts = strip(label).toLowerCase().split(/\s*[,\/]\s*/).filter(Boolean), c = strip(cell).toLowerCase();
+    return parts.length > 0 && parts.every(function (x) { return x.length <= 4 && !/\s/.test(x); }) && parts.some(function (x) { return c.indexOf(x) >= 0; });
+  }
+  // a inside b as whole words (not fünf in fünfzehn)
+  function within(a, b) { return a.length >= 4 && a !== b && (" " + b.replace(/[^a-zà-ÿ\u0370-\u03ff]+/g, " ") + " ").indexOf(" " + a.replace(/[^a-zà-ÿ\u0370-\u03ff]+/g, " ").trim() + " ") >= 0; }
   function tableQuestion(b, rnd, avoid) {
     var t = b.table;
     if (!t || !t.rows || !t.rows.length) return null;
@@ -397,6 +405,13 @@
         var ov = overlap(p.cell, rowLabel);
         col = p.col.filter(function (x) { return overlap(x, rowLabel) >= Math.min(ov, 1); });
       }
+      // An option that is part of the answer (or the other way round) is right
+      // too: «vocal larga» beside «vocal larga; la h no suena».
+      var ansL = p.answer.toLowerCase();
+      col = col.filter(function (x) { x = x.toLowerCase(); return !within(x, ansL) && !within(ansL, x); });
+      // The example that shows the letters asked for (figlio, aglio → gli)
+      // gives them away, unless every option is in it.
+      if (p.rev && shows(p.answer, p.cell)) col = col.filter(function (x) { return shows(x, p.cell); });
       if (col.length < 2) continue;
       col = shuffle(col, rnd).sort(function (a, b) {
         return Math.abs(a.length - p.answer.length) - Math.abs(b.length - p.answer.length) ||

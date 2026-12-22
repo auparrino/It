@@ -208,6 +208,16 @@ body.ingame .feedback .row { flex-direction: column; align-items: stretch; }
 body.ingame .feedback #say2 { align-self: center; color: inherit; opacity: .75; }
 body.ingame:has(.feedback:not(.prompt)) .wrap { padding-bottom: 62vh; }
 .feedback.prompt .verdict { font-size: 1.05rem; font-weight: 800; }
+/* La corrección breve: el veredicto, la respuesta y una línea; el resto, plegado */
+.feedback .fb-tool { transition: none; }
+.feedback.brief .fb-tool { display: none; }
+.feedback.brief .verdict { margin-bottom: 4px; }
+.fb-short .fb-why { margin: 6px 0 0; font-size: .98rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.fb-short .diff { margin-top: 4px; }
+body.ingame .feedback.brief .row { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; }
+body.ingame .feedback #fbmore { align-self: center; color: inherit; opacity: .85; }
+body.ingame:has(.feedback.brief) .wrap { padding-bottom: 42vh; }
+.fb-mode { display: block; margin: 12px auto 0; font-size: .85rem; color: inherit; opacity: .75; }
 @keyframes xpfly { 0% { opacity: 0; transform: translateY(10px) scale(.6); } 25% { opacity: 1; transform: translateY(0) scale(1.15); }
   100% { opacity: 0; transform: translateY(-70px) scale(.9); } }
 
@@ -311,6 +321,12 @@ body.kar-audio .text { filter: blur(6px); pointer-events: none; }
 .dgnotes { display: block; margin: 12px 0; }
 .dgnotes[hidden] { display: none; }
 .muted .w.mcg, .muted .w.gl { font-style: normal; }
+/* La oración dentro de la hoja que pregunta (la hoja tapa el texto) */
+.mcbox .insent { margin: 6px 0 2px; line-height: 1.5; max-height: 7.6em; overflow: auto; }
+.mcbox .insent mark { background: color-mix(in srgb, var(--oro) 45%, transparent); color: inherit; font-weight: 700; padding: 0 3px; border-radius: 4px; }
+/* Repasar leyendo: la palabra recordada y la que vuelve mañana */
+.text .w.rlok { color: var(--verde); font-weight: 700; }
+.text .w.rlno { color: var(--terracotta); font-weight: 700; }
 .mcbox.on { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
 .mcbox .options { margin: 8px 0; }
 ul.exs.look li { padding: 12px 0; }

@@ -108,6 +108,22 @@ principal pasa a ser «Listo por hoy» y lo que sigue queda como segunda opción
 Una lección de dieciocho pasos o más ofrece además cortar por la mitad, y queda
 guardada donde estabas.
 
+## La corrección, en una línea
+
+Después de cada respuesta se ve lo justo: si estuvo bien, la forma correcta, lo
+que escribiste y una línea con el porqué. «Ver más» abre el resto (la regla
+entera, las otras opciones, palabra por palabra, «No lo entiendo», «Mi respuesta
+es válida»). Con *Corrección completa*, en el perfil, sale siempre larga.
+
+## Repasar leyendo
+
+Si un texto ya abierto junta cuatro o más palabras vencidas, el repaso del día se
+ofrece dentro de ese texto (`docs/js/repasoleer.js`): las palabras aparecen
+marcadas, tocás una, elegís qué significa en esa oración y su ficha se mueve.
+Las que no recordaste vuelven mañana. «Con fichas» sigue al lado, y es el camino
+para la gramática. Después de tres días sin entrar, la pantalla de hoy empieza
+por ahí.
+
 ## El repaso, primero
 
 Si hay fichas vencidas, el botón principal de la pantalla de hoy es el repaso

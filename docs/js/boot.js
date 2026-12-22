@@ -96,7 +96,7 @@
     { core: "plan.js" }, { core: "progreso.js" }, { core: "inicio.js" },
     { core: "capas.js" }, { core: "nube.js" }, { core: "qr.js" }, { core: "rol.js" }, { core: "tarea.js" }, { core: "teclado.js" },
     { lang: "estrategia_data.js" }, { core: "estrategia.js" },
-    { core: "libro.js" },
+    { core: "libro.js" }, { core: "repasoleer.js" },
     { core: "app.js" }
   ];
 

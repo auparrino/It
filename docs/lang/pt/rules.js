@@ -364,6 +364,8 @@
         ["era", "estava", "tinha", "ficava", "havia"], ["foi", "esteve", "teve", "ficou", "houve"],
         ["bom", "boa", "bem", "melhor"], ["mau", "má", "mal", "pior"]
       ],
+      // words as good as the accepted one: never offered as a mistake
+      same: [["mas", "porém", "contudo", "todavia", "entretanto"], ["portanto", "então", "logo"], ["porque", "pois"], ["nunca", "jamais"]],
       minLen: 1,
       glued: glued,
       baseRe: [/([a-zà-ÿ]+)\s*→/i, /\(([a-zà-ÿ]+)\)/i],

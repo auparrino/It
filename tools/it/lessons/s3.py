@@ -64,7 +64,9 @@ LESSONS = {
 
  {"h": "Adjetivo o adverbio",
   "r": "El adjetivo acompaña al sustantivo (*un buon libro*); el adverbio, "
-       "al verbo (*scrive bene*). Se dice *sto bene*, nunca «sto buono».",
+       "al verbo (*scrive bene*). De salud, *sto bene*, no «sto buono».",
+  "more": ["*Stai buono!* existe, pero significa otra cosa: «quedate quieto», "
+          "«portate bien»."],
   "ex": [["Questo vino è *buono*.", "Este vino es bueno."],
          ["Oggi sto *bene*.", "Hoy estoy bien."],
          ["È un *buon* libro, scritto *bene*.", "Es un buen libro, bien escrito."],
@@ -658,6 +660,9 @@ LESSONS = {
   "q": [{"prompt": "Principal en pasado, acción anterior.", "stem": "Credevo che Marco ___ già partito.", "answer": "fosse", "options": ["fosse", "sia", "sarebbe"]}, {"prompt": "Principal en pasado, acción posterior.", "stem": "Credevo che Marco ___ il giorno dopo.", "answer": "sarebbe partito", "options": ["sarebbe partito", "partirà", "parta"]}],
   "r": "Elegí la forma según **el principal** (presente o pasado) y **el "
        "momento** de la subordinada (antes, a la vez, después).",
+  "warn": "Con verbos de voluntad o deseo, lo posterior también va en "
+          "congiuntivo imperfetto: *volevo che venisse*, no «volevo che "
+          "sarebbe venuto».",
   "ex": [["Credo che *sia partito* ieri.", "Creo que se fue ayer."],
          ["Credo che *parta* domani.", "Creo que se va mañana."],
          ["Credevo che *fosse partito*.", "Creía que se había ido."],
@@ -690,7 +695,7 @@ LESSONS = {
            "completa y sus otros usos los viste en la semana 31."]},
 
  {"h": "Con indicativo, la misma lógica",
-  "q": [{"prompt": "Principal en pasado, acción simultánea.", "stem": "Sapevo che Luca ___ a Milano.", "answer": "abitava", "options": ["abitava", "abita", "abiterà"]}, {"prompt": "Principal en presente, acción posterior.", "stem": "So che domani Luca ___.", "answer": "partirà", "options": ["partirà", "partiva", "sarebbe partito"]}],
+  "q": [{"prompt": "Principal en pasado, acción simultánea.", "stem": "Sapevo che Luca ___ a Milano.", "answer": "abitava", "options": ["abitava", "abiti", "abiterà"]}, {"prompt": "Principal en presente, acción posterior.", "stem": "So che domani Luca ___.", "answer": "partirà", "options": ["partirà", "partiva", "sarebbe partito"]}],
   "r": "Sin congiuntivo, igual. Principal en presente: passato prossimo, "
        "presente, futuro. En pasado: trapassato, imperfetto, condizionale "
        "passato.",
@@ -841,8 +846,8 @@ LESSONS = {
            "*la casa nel cui giardino...* (la casa en cuyo jardín...)."]},
 
  {"h": "il quale: el relativo formal",
-  "r": "*il quale* (*la quale, i quali, le quali*) reemplaza a *che* o "
-       "*cui*: concuerda, deshace ambigüedades y sube el registro.",
+  "r": "*il quale* (*la quale, i quali, le quali*) reemplaza a *cui* tras "
+       "preposición, y a *che* solo como sujeto y entre comas.",
   "ex": [["Ho parlato con la sorella di Marco, *la quale* è medico.", "Hablé con la hermana de Marco, que es médica."],
          ["Il progetto *al quale* lavoro.", "El proyecto en el que trabajo."],
          ["Sono le ragioni *per le quali* ho rinunciato.", "Son las razones por las que renuncié."]],
@@ -910,7 +915,7 @@ LESSONS = {
   "q": [{"prompt": "Elegí la que va", "stem": "È stato il primo ___ arrivare.", "answer": "ad", "options": ["ad", "in", "di"]},
         {"prompt": "¿Cuál está bien? «Es la única que lo sabe.»", "answer": "È l'unica a saperlo.", "options": ["È l'unica a saperlo.", "È l'unica in saperlo.", "È l'unica di saperlo."]}],
   "r": "Tras *il primo*, *l'ultimo*, *l'unico*, la relativa se acorta: "
-       "**a + infinitivo** (*ad* ante vocal).",
+       "**a + infinitivo** (*ad* ante otra *a*).",
   "ex": [["È stato *il primo ad arrivare*.", "Fue el primero en llegar."],
          ["Sono stata *l'ultima a uscire*.", "Fui la última en salir."],
          ["È *l'unico a sapere* la verità.", "Es el único que sabe la verdad."]],
@@ -976,8 +981,10 @@ LESSONS = {
            "Esta sí va en tiempos compuestos."]},
 
  {"h": "andare: la pasiva de obligación",
-  "r": "*andare* + participio = **debe ser** hecho. Muy usado en "
-       "instrucciones, recetas y normas.",
+  "r": "*andare* + participio = **debe ser** hecho, solo en tiempos "
+       "simples. Muy usado en instrucciones, recetas y normas.",
+  "warn": "Con *perdere* y *distruggere* no es obligación: *i documenti sono "
+          "andati persi* = se perdieron.",
   "ex": [["Il modulo *va compilato* in stampatello.", "El formulario tiene que llenarse en imprenta."],
          ["La pasta *va scolata* al dente.", "La pasta hay que colarla al dente."],
          ["Questi errori *andrebbero corretti*.", "Estos errores deberían corregirse."]],
@@ -1143,6 +1150,8 @@ LESSONS = {
  {"h": "Las formas regulares",
   "r": "Cada conjugación tiene sus terminaciones. En *-ere*, tres personas "
        "tienen **dos formas**, y valen las dos.",
+  "warn": "Los verbos con raíz en *-t* solo tienen la primera forma: "
+          "*ripetei*, *battei*, no «ripetetti».",
   "ex": [["Mario *parlò* a lungo.", "Mario habló un buen rato."],
          ["Quella notte *dormii* poco.", "Esa noche dormí poco."],
          ["*Vendettero* la casa e *partirono*.", "Vendieron la casa y se fueron."]],
@@ -1309,8 +1318,9 @@ LESSONS = {
                      ["proponer", "suggerire (sugerir), proporre (proponer)", "Ha proposto di partire."],
                      ["comprometer o amenazar", "promettere (prometer), minacciare (amenazar)", "Ha minacciato di andarsene."],
                      ["quejarse o señalar", "lamentarsi (quejarse), far notare (hacer notar)", "Si è lamentato del rumore."]]},
-  "warn": "Varios piden congiuntivo: *nega che sia vero*, *ammette che sia "
-          "difficile*."},
+  "warn": "Algunos piden congiuntivo: *nega che sia vero*, *propone che si "
+          "parta subito*. *ammettere* (reconocer) va con indicativo: *ammette "
+          "che è difficile*."},
 
  {"h": "Reconocer el gerundio en lo que leés",
   "r": "En relatos y diarios aparece el **gerundio solo**, sin *stare*. "
