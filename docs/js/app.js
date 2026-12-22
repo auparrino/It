@@ -1898,7 +1898,7 @@
     var lastSpeed = curve.length ? curve[curve.length - 1].wpm : 0;
     html += '<div class="card capa-week"><h2>Esta semana <small class="muted">· semana ' + week + "</small></h2>" +
       (wk.length ? '<div class="eps">' + wk.join("") + "</div>" : '<p class="muted">Esta semana no trae lectura nueva: elegí una de abajo.</p>') +
-      '<p class="small muted capa-input">⏱️ Input en 7 días: <b>' + inp.read + " min</b> leyendo · <b>" + inp.listen + " min</b> escuchando" +
+      '<p class="small muted capa-input">⏱️ En 7 días: <b>' + inp.read + " min</b> leyendo · <b>" + inp.listen + " min</b> escuchando" +
         (inp.out ? " · <b>" + inp.out + " min</b> fuera de la app" : "") +
         (lastSpeed ? " · leés a ~" + lastSpeed + " palabras por minuto" : "") + "</p></div>";
     if (C) html += C.entryHtml(true);
