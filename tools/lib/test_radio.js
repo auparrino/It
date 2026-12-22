@@ -41,7 +41,7 @@ function lemmaKeys(v) {
 }
 function stripTags(h) { return h.replace(/<[^>]+>/g, " ").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim(); }
 
-pack.LANGS.forEach(function (code) {
+pack.ALL.filter(function (c) { return !!pack(c).RADIO_DATA; }).forEach(function (code) {
   var L = code + " · ";
   // generated data up to date with the sources
   var gen = fs.readFileSync(path.join(pack.DOCS, "lang", code, "radio_data.js"), "utf8");

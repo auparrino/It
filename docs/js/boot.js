@@ -37,9 +37,9 @@
           fonts: ["fonts/grenze-gotisch.woff2"],
           missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js",
                     "tramo_data.js", "idee_data.js", "diagnosi.js",
-                    "freq_data.js", "ascolto_data.js", "dictogloss_data.js", "esame_data.js",
+                    "freq_data.js", "ascolto_data.js", "esame_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
-                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "biblioteca_data.js", "radio_data.js", "mediacion_data.js",
+                    "variaciones_data.js", "escritos_data.js", "desglose_data.js", "biblioteca_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
           data: ["course.json"] },
     // El griego moderno: las temporadas que ya están escritas (tools/el/curso.py).

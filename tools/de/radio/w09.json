@@ -13,7 +13,7 @@
   ["B", "Ja, an der Ecke."],
   ["A", "Sehr gut! Nimm die Straßenbahn. Die Haltestelle ist an der Ecke. Steig am Bahnhof aus!"],
   ["B", "Muss ich umsteigen?"],
-  ["A", "Nein. Geh geradeaus bis zur Ampel, und an der Ampel geh links. Das Stadion ist auf der rechten Seite."],
+  ["A", "Nein. Geh geradeaus bis zur Ampel und dann links. Das Stadion ist auf der rechten Seite."],
   ["B", "Ist das weit?"],
   ["A", "Zu Fuß nur fünf Minuten. Und bitte kauf zwei Brezen! Hast du einen Schal?"],
   ["B", "Ja, er ist rot."],
@@ -26,11 +26,13 @@
   "für": "para",
   "Spiel": "partido",
   "gibt es": "hay",
+  "dann": "después",
   "Brezen": "pretzels (así se llaman en Baviera)",
   "Schal": "bufanda",
   "rot": "rojo",
   "blau": "azul",
   "Da kommt": "ahí viene",
+  "Nimm ihn nicht mit": "no la traigas (mitnehmen: llevar con uno)",
   "Endlich": "por fin",
   "liebe Hörer": "queridos oyentes"
  },
@@ -44,6 +46,6 @@
   ["El partido empieza a las tres y media.", true],
   ["Leni quiere dos pretzels.", true]
  ],
- "grammatica": {"label": "el imperativo (du y Sie), mit dem / mit der y cómo indicar el camino", "forme": ["Nimm die Straßenbahn", "Steig am Bahnhof aus", "Geh geradeaus", "an der Ampel geh links", "kauf", "Kommen Sie", "fahren Sie nicht mit dem Auto", "Nehmen Sie die U-Bahn", "mit dem Fahrrad"]},
+ "grammatica": {"label": "el imperativo (du y Sie), mit dem / mit der y cómo indicar el camino", "forme": ["Nimm die Straßenbahn", "Steig am Bahnhof aus", "Geh geradeaus", "bis zur Ampel", "kauf", "Kommen Sie", "fahren Sie nicht mit dem Auto", "Nehmen Sie die U-Bahn", "mit dem Fahrrad"]},
  "parole": [["Bahnhof", "der Bahnhof"], ["Haltestelle", "die Haltestelle"], ["U-Bahn", "die U-Bahn"], ["Straßenbahn", "die Straßenbahn"], ["Fahrrad", "das Fahrrad"], ["Ampel", "die Ampel"], ["Kreuzung", "die Kreuzung"], ["Ecke", "die Ecke"], ["geradeaus", "geradeaus"], ["links", "links"], ["umsteigen", "umsteigen"], ["zu Fuß", "zu Fuß"]]
 }
