@@ -6,7 +6,7 @@ En alemán y en griego (TODO_EL_CURSO), además, todo lo que la app lee del curs
 respuestas, los ejemplos de la lección y las palabras (tools/audio/textos.js).
 
     python3 -m venv /tmp/piper && /tmp/piper/bin/pip install piper-tts kokoro-onnx numpy pyworld "setuptools<80"
-    /tmp/piper/bin/python tools/audio/grabar.py [it pt de el] [--solo-listar] [--preguntas] [--voz=kokoro/im_nicola]
+    /tmp/piper/bin/python tools/audio/grabar.py [it pt de el] [--solo-listar] [--manifiesto] [--preguntas] [--voz=kokoro/im_nicola]
 
 Las preguntas suenan a pregunta por tools/audio/melodia.py (--preguntas:
 vuelve a grabar las que ya estaban; --voz=…: las de esa voz, si cambió).  En italiano y portugués, donde el
@@ -31,6 +31,7 @@ texto se borran.  Ni el build ni el CI lo corren (no tienen Piper):
 tools/lib/test_audio.js controla que el manifiesto y los archivos coincidan
 y avisa cuántos textos esperan su audio.
 """
+import hashlib
 import json
 import multiprocessing
 import os
@@ -320,6 +321,12 @@ def _job(a):
     return render(*a)
 
 
+def rev(path):
+    """The version of a recording: it goes in its address (?v=…), so a phone that
+    keeps the old one asks for the new one when it is recorded again."""
+    return hashlib.md5(open(path, "rb").read()).hexdigest()[:4]
+
+
 def manifest(lang, keys, used):
     path = os.path.join(DOCS, "lang", lang, "audio_data.js")
     keys = sorted(keys)
@@ -328,12 +335,15 @@ def manifest(lang, keys, used):
         " * Los audios grabados con Piper (TTS neuronal): " + str(len(keys)) + " archivos en",
         " * audio/piper/<clave>.mp3.  Lo escribe tools/audio/grabar.py; no editar a mano.",
         " * app.js (speak) toca el archivo de la clave (Voces.key) si está, y si no",
-        " * usa la voz del teléfono.  credits: las voces, para el perfil.",
+        " * usa la voz del teléfono.  rev: la versión de cada archivo (cuatro letras",
+        " * por clave, en el orden de have): si se regraba, el teléfono baja el nuevo.",
+        " * credits: las voces, para el perfil.",
         " */",
         "window.AUDIO_DATA = {",
         '  dir: "audio/piper/",',
         "  credits: " + json.dumps([CREDITS[v] for v in sorted(used)], ensure_ascii=False) + ",",
-        '  have: "' + " ".join(keys) + '"',
+        '  have: "' + " ".join(keys) + '",',
+        '  rev: "' + "".join(rev(os.path.join(DOCS, "lang", lang, "audio", "piper", k + ".mp3")) for k in keys) + '"',
         "};",
         "",
     ]
@@ -358,6 +368,9 @@ def main(args):
         todo = [j for j in jobs if j[0] not in have]
         print("%s: %d textos, %d ya grabados, %d por grabar" % (lang, len(jobs), len(jobs) - len(todo), len(todo)))
         if only_list:
+            continue
+        if "--manifiesto" in args_:            # only the manifest, from the files there are
+            manifest(lang, have & {j[0] for j in jobs}, {VOICES[lang][s if s in VOICES[lang] else ""][0] for _, s, _ in jobs})
             continue
         args = [(VOICES[lang][slot if slot in VOICES[lang] else ""], text, os.path.join(d, k + ".mp3"), lang, "24k" if slot == "lec" else "32k") for k, slot, text in todo]
         for n in {a[0][0] for a in args}:

@@ -205,3 +205,12 @@ nueva si la historia hace volver; una segunda historia por idioma si engancha.
 datos menudos de las historias salen de una sola fuente; algunas ideas de autores
 se revisaron de memoria; la escucha con la pantalla apagada no se probó en un
 teléfono; la corrección del dilema con IA no se probó con una clave real.
+
+### Las preguntas, otra vez (3.36)
+
+El alumno, con la 3.35 publicada: «no hay suficiente entonación, no se entiende si es pregunta o afirmación». Dos causas:
+
+- **El teléfono seguía con los audios viejos.** Cada grabación se guarda para siempre la primera vez que suena, y las 2265 que la 3.35 regrabó tenían el mismo nombre. Ahora cada una lleva su versión en la dirección (`AUDIO_DATA.rev`, `?v=`): si cambia, se baja la nueva, y sin red sirve la que haya. `test_audio.js` controla que la versión esté al día.
+- **La subida era corta.** Se aceptaban 4 semitonos, y en portugués y griego el final caía tan abajo como en una afirmación. Ahora una pregunta de sí o no sube al menos 8,5, su final dura un cuarto más y la caída del portugués y del griego se queda arriba de la voz media. Una afirmación que termina alta también se corrige.
+
+Es una melodía más marcada que la de un hablante tranquilo, a propósito: primero hay que entender qué es. La última palabra la tiene el oído del alumno.

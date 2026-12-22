@@ -310,18 +310,20 @@
   /* The recorded voices (Piper, lang/<código>/audio_data.js: AUDIO_DATA.have,
      the keys of Voces.key): the file of this text in this voice, or of the
      text in the voice of sentences on their own, or null.  «Voz del
-     teléfono» in the profile (state.phoneVoice) turns them off. */
+     teléfono» in the profile (state.phoneVoice) turns them off.  ?v= is the
+     version of the recording (AUDIO_DATA.rev): the phone keeps each one for
+     good, and without it a sentence recorded again would sound as before. */
   var adHave = null;
   function recorded(text, slot) {
     var AD = window.AUDIO_DATA;
     if (!AD || !window.Voces || state.phoneVoice || !text) return null;
     if (!adHave) {
       adHave = {};
-      String(AD.have || "").split(" ").forEach(function (k) { if (k) adHave[k] = 1; });
+      String(AD.have || "").split(" ").forEach(function (k, i) { if (k) adHave[k] = String(AD.rev || "").substr(i * 4, 4) || "1"; });
     }
     var k = slot ? Voces.key(text, slot) : "";
     if (!(k && adHave[k])) k = Voces.key(text, "");
-    return adHave[k] ? (LG.base || "") + AD.dir + k + ".mp3" : null;
+    return adHave[k] ? (LG.base || "") + AD.dir + k + ".mp3?v=" + adHave[k] : null;
   }
   // The queue: a recording plays, then the next turn (a recording or the
   // phone's voice); speechSynthesis.cancel() (what every «stop» calls)

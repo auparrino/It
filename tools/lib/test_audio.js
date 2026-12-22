@@ -41,6 +41,12 @@ pack.LANGS.forEach(function (code) {
   var missing = have.filter(function (k) { return !set[k]; }), extra = files.filter(function (f) { return have.indexOf(f.replace(/\.mp3$/, "")) < 0; });
   ok(!missing.length, code + ": cada clave del manifiesto tiene su archivo (faltan " + missing.length + ")");
   ok(!extra.length, code + ": ningún archivo fuera del manifiesto (" + extra.slice(0, 3).join(", ") + ")");
+  // la versión de cada archivo (?v=): si una grabación cambia y su versión no,
+  // el teléfono sigue tocando la vieja para siempre
+  var rev = String(AD.rev || ""), stale = have.filter(function (k, i) {
+    return set[k] && require("crypto").createHash("md5").update(fs.readFileSync(path.join(dir, k + ".mp3"))).digest("hex").slice(0, 4) !== rev.substr(i * 4, 4);
+  });
+  ok(rev.length === have.length * 4 && !stale.length, code + ": la versión de cada archivo está al día (viejas: " + stale.length + "; tools/audio/grabar.py --manifiesto)");
   var bytes = files.reduce(function (n, f) { return n + fs.statSync(path.join(dir, f)).size; }, 0);
   total += bytes;
   ok((AD.credits || []).length > 0, code + ": los créditos de las voces");

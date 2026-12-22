@@ -31,6 +31,7 @@ import wave
 import numpy as np
 import pyworld as pw
 
+STRETCH = 1.25
 FINAL = {"it": "sube", "de": "sube", "pt": "sube-cae", "el": "sube-cae"}
 MARK = {"it": "?", "de": "?", "pt": "?", "el": ";"}
 W = {
@@ -115,12 +116,17 @@ def miss(h, final, k=1):
     """How far it is from the ending it should have (0: right)."""
     if h is None:
         return 99.0
+    # The bar is high on purpose: with a rise of 4 or 5 semitones the ear of
+    # the learner did not tell a question from a statement (3.35).
+    if final != "baja" and max(h["end"], h["p45"]) > 15:
+        return 20.0                                 # a croak or an octave off, not a rise
     if final == "sube":
-        return max(0, 4.0 - h["p20"]) + max(0, 2.5 - h["end"])
+        return max(0, 8.5 - h["p20"]) + max(0, 7.0 - h["end"])
     if final == "sube-cae":
-        # on a last stressed syllable the tone may stay up
-        return max(0, 5.0 - h["p45"]) + (0 if k == 0 else max(0, 3.0 - (h["p45"] - h["end"])))
-    return max(0, h["p20"] - 2.5) + max(0, h["end"] - 1.0)        # a statement does not end high
+        # up high, and a fall that does not go all the way down: if it ends as
+        # low as a statement, a Spanish ear hears a statement
+        return max(0, 8.5 - h["p45"]) + max(0, 1.0 - h["end"]) + (0 if k == 0 else max(0, 2.0 - (h["p45"] - h["end"])))
+    return max(0, h["p20"] - 2.5) + max(0, h["end"] - 0.5)        # a statement does not end high
 
 
 def bend(x, sr, final, k):
@@ -133,17 +139,17 @@ def bend(x, sr, final, k):
     syl = float(np.clip((end - t[v[0]]) / 9.0, 0.13, 0.2))
     if final == "sube":
         a = end - 0.42
-        pts = [(a, None), (a + 0.12, -1.5), (end - 0.05, 6.5), (end + 0.2, 7.0)]
+        pts = [(a, None), (a + 0.1, -3.0), (a + 0.16, -3.0), (end - 0.06, 10.0), (end + 0.2, 11.0)]
     elif final == "sube-cae":
         if k == 0:
             # it ends on the stressed syllable (português): there is no room to fall
             p = end - 0.07
             a = p - 0.32
-            pts = [(a, -3.0), (p - 0.18, -3.0), (p, 9.0), (end + 0.2, 6.5)]
+            pts = [(a, -3.0), (p - 0.18, -3.0), (p, 11.0), (end + 0.2, 9.0)]
         else:
             p = end - (k + 0.4) * syl * 1.15
             a = p - 0.26
-            pts = [(a, -3.0), (p - 0.14, -3.0), (p - 0.03, 9.0), (p + 0.06, 9.0), (min(p + 0.24 + 0.05 * k, end + 0.08), -1.0), (end + 0.3, -3.0)]
+            pts = [(a, -3.0), (p - 0.14, -3.0), (p - 0.03, 11.0), (p + 0.07, 11.0), (max(end - 0.02, p + 0.12), 3.0), (end + 0.3, 2.0)]
     else:
         a = end - 0.45
         pts = [(a, None), (end - 0.05, -3.5), (end + 0.2, -4.0)]
@@ -170,6 +176,16 @@ def bend(x, sr, final, k):
         a = 0.0
     sp = pw.cheaptrick(x, f, t, sr)
     ap = pw.d4c(x, f, t, sr)
+    if final != "baja":
+        # the end of a question, a little longer: a jump this big in a tenth of
+        # a second is not heard as a rise
+        j = np.concatenate([np.arange(i0), np.arange(i0, len(f) - 1, 1 / STRETCH)])
+        lo = j.astype(int)
+        w = (j - lo)[:, None]
+        hi = np.minimum(lo + 1, len(f) - 1)
+        g = np.where((g[lo] > 0) & (g[hi] > 0), g[lo] * (1 - w[:, 0]) + g[hi] * w[:, 0], g[lo])
+        sp, ap = [np.ascontiguousarray(m[lo] * (1 - w) + m[hi] * w) for m in (sp, ap)]
+        x = np.concatenate([x, np.zeros(int(len(g) * 0.005 * sr) - len(x))]) if int(len(g) * 0.005 * sr) > len(x) else x
     y = pw.synthesize(g, sp, ap, sr)[:len(x)]
     if len(y) < len(x):
         y = np.concatenate([y, np.zeros(len(x) - len(y))])
@@ -201,10 +217,16 @@ def say(voice, text, lang):
         for _ in range(min(4, getattr(voice, "tries", 4))):
             x, sr = piper(voice, text)
             m = miss(shape(x, sr, True), "baja") if kinds and kinds[-1] == "afirma" else 0
+            if m <= 0.5 and kinds and kinds[-1] == "afirma":
+                m = miss(shape(x, sr), "baja")
             if best is None or m < best[0]:
                 best = (m, x, sr)
             if best[0] <= 0.5:
                 break
+        if best[0] > 0.5:
+            z = bend(best[1], best[2], "baja", 1)
+            if miss(shape(z, best[2]), "baja") < best[0]:
+                return z, best[2], "bajada"
         return best[1], best[2], "igual"
     out, sr, did = [], 22050, []
     for p, kd in zip(parts, kinds):

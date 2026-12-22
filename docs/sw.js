@@ -120,11 +120,21 @@ self.addEventListener("message", function (e) {
 
 // A lasting cache for the voices: a word heard once plays offline.  It is
 // looked up first in any cache (the old «laviac1-voci» of La Via C1 too).
+// A recording made again comes with another ?v=: the new one replaces the old
+// one, which is still good when there is no network.
 function lasting(req, key, ok) {
   return caches.match(key || req).then(function (hit) {
     return hit || fetch(key || req).then(function (res) {
-      if (res && ok(res)) caches.open(VOCI).then(function (c) { return c.put(key || req, res.clone()); }).catch(function () {});
+      if (res && ok(res)) {
+        var copy = res.clone();
+        caches.open(VOCI).then(function (c) {
+          return (key ? c.delete(key, { ignoreSearch: true }) : Promise.resolve()).then(function () { return c.put(key || req, copy); });
+        }).catch(function () {});
+      }
       return res;
+    }).catch(function (err) {
+      if (!key) throw err;
+      return caches.match(key, { ignoreSearch: true }).then(function (old) { if (old) return old; throw err; });
     });
   });
 }

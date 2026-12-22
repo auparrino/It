@@ -87,7 +87,7 @@ function fakeVoices(list) {
     await page.waitForTimeout(1500);
     const played = await page.evaluate(() => window.__played), spoken = await page.evaluate(() => window.__spoken);
     note("radio 6 grabada: " + played.length + " archivos de " + r.want.length + " turnos (" + r.have + " audios en el manifiesto), " + spoken.length + " con la voz del teléfono");
-    if (played.join() !== r.want.join()) errors.push("la radio no tocó los archivos de cada hablante en orden: " + played.slice(0, 3).join(", "));
+    if (played.map(f => f.replace(/\?v=[0-9a-f]{4}$/, "")).join() !== r.want.join() || !played.every(f => /\?v=[0-9a-f]{4}$/.test(f))) errors.push("la radio no tocó los archivos de cada hablante en orden: " + played.slice(0, 3).join(", "));
     if (spoken.length) errors.push("con todo grabado, igual usó la voz del teléfono: " + spoken.length);
     // a file that does not exist: the phone's voice, and the turns go on
     await page.evaluate(() => { window.__played = []; window.__spoken = []; window.__test.speak("Questa frase non è registrata.", true); });
