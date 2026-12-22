@@ -88,18 +88,21 @@ function chromiumPath() {
     if (await page.$("#stratsheet")) errors.push(code + ": la estrategia volvió a aparecer la misma semana");
     const toWeek = async () => {
       await page.evaluate(() => { const b = document.querySelector("#nav [data-tab=oggi]"); if (b) b.click(); const c = document.querySelector("#app [data-tab=percorso]"); if (c) c.click(); });
-      await page.waitForTimeout(300);
+      await page.waitForTimeout(700);
       await click('.dot[data-week="' + W + '"]');
-      await page.waitForTimeout(300);
+      await page.waitForTimeout(700);
     };
     // «Superá la semana»: without a vote the first time, it asks «¿Te sirvió?» once more
     const ps = '.mission[data-m="play"]';
     await toWeek();
+    const otroDia = () => page.evaluate(() => { window.__test.state().strat.day = ""; });      // one a day at most: as if it were tomorrow
     if (await page.$(ps)) {
+      await otroDia();
       await page.click(ps); await page.waitForTimeout(300);
       if (!(await page.$("#stratsheet"))) errors.push(code + ": «Superá la semana» sin estrategia");
       else { await page.click("#stratgo"); await page.waitForTimeout(300); }
       await toWeek();
+      await otroDia();
       await page.click(ps); await page.waitForTimeout(300);
       const again = await page.$eval("#stratsheet .strat-vote", e => e.textContent).catch(() => "");
       if (!/¿Te sirvió\?/.test(again)) errors.push(code + ": sin voto, no volvió a preguntar «¿Te sirvió?» (" + again + ")");

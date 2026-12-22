@@ -135,16 +135,19 @@
   }
   /* Before a mission not done yet, unless turned off: the first time that
      week for its group; and once more, «¿Te sirvió?», if it got no 👍/👎
-     the first time (the learner has tried it by then). */
-  function shouldShow(state, week, kind, done) {
+     the first time (the learner has tried it by then).  One a day at most:
+     four sheets in a row, one per step, are a toll and not an advice. */
+  function hoy(now) { var d = new Date(now || Date.now()); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+  function shouldShow(state, week, kind, done, now) {
     if (!state || done || !pick(week, kind)) return false;
-    if (state.strat && state.strat.off) return false;
+    if (state.strat && (state.strat.off || state.strat.day === hoy(now))) return false;
     var n = times(state, week, kind);
     return n === 0 || (n === 1 && !voted(state, week, kind));
   }
-  function seen(state, week, kind) {
+  function seen(state, week, kind, now) {
     var s = ensure(state), k = key(week, kind);
     s.seen[k] = (+s.seen[k] || 0) + 1;
+    s.day = hoy(now);
   }
   // 👍 (+1) / 👎 (-1): one vote per strategy, the last one counts.
   function vote(state, week, kind, v) {

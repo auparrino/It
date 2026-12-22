@@ -28,7 +28,10 @@
     return { id: "verb:" + x.v + ":" + k, src: "verbos", type: "choice", topic: "verbos", prompt: "¿Qué forma va? · " + x.v + ", " + x.es, stem: q.s,
              options: mezcla(q.o, rnd), answer: q.a, accept: [q.a], note: (t ? "**" + t.n + ".** " : "") + q.why };
   }
-  function abre(x, k, week) { var t = tiempo(x.q[k].t); return x.week <= week && !!t && t.week <= week; }
+  // The week a verb opens a tense: the one of the tense, or its own (x.desde: σηκώθηκα is taught after έγραψα).
+  function desde(x, t) { return Math.max(x.week, (x.desde || {})[t.id] || t.week); }
+  function semanaDe(x, k) { var q = x.q[k], t = tiempo(q.t); return t ? q.week || desde(x, t) : 99; }
+  function abre(x, k, week) { return semanaDe(x, k) <= week; }
   function items(v, week, rnd) {
     var x = byId(v);
     if (!x) return [];
@@ -42,7 +45,7 @@
         if (!abre(x, k, week)) return;
         var c = cards["verb:" + x.v + ":" + k];
         // due first, then what is new this week (the verb or the tense), then the rest
-        l.push({ x: x, k: k, s: (c ? (c.due <= now ? 0 : 6) : x.week === week || tiempo(q.t).week === week ? 1 : 3) + r() });
+        l.push({ x: x, k: k, s: (c ? (c.due <= now ? 0 : 6) : semanaDe(x, k) === week ? 1 : 3) + r() });
       });
     });
     l.sort(function (a, b) { return a.s - b.s; });
@@ -71,7 +74,7 @@
   function ficha(v) {
     var x = byId(v), wk = week();
     if (!x) return lista();
-    var ts = D.tiempos.filter(function (t) { return x.f[t.id]; }), open = ts.filter(function (t) { return t.week <= wk; }), n = items(v, wk).length;
+    var ts = D.tiempos.filter(function (t) { return x.f[t.id]; }), open = ts.filter(function (t) { return desde(x, t) <= wk; }), n = items(v, wk).length;
     return '<button class="btn ghost" id="vlist">← Todos</button>' +
       '<h1 class="prh"><span lang="' + esc(H.tts()) + '">' + esc(x.v) + "</span> <small>" + esc(x.es) + "</small></h1>" +
       '<p class="lead">' + mk(x.clave) + "</p>" +
@@ -79,7 +82,8 @@
       open.map(function (t) {
         var f = x.f[t.id], ps = f.length === D.personas.length ? D.personas : t.personas || D.personas;
         return '<section class="blk"><h2>' + lang(t.n) + ' <small class="muted">' + esc(t.es) + "</small></h2>" + (t.para ? '<p class="prcon">' + mk(t.para) + "</p>" : "") +
-          '<div class="tw"><table class="gram vt"><tbody>' + f.map(function (w, i) { return w ? '<tr><td class="k" lang="' + esc(H.tts()) + '">' + esc(ps[i] || "") + "</td><td>" + lang(w) + "</td></tr>" : ""; }).join("") + "</tbody></table></div></section>";
+          // singular on the left, plural on the right
+          '<dl class="vt' + (f.every(Boolean) ? "" : " po") + '">' + f.map(function (w, i) { return w ? '<div><dt lang="' + esc(H.tts()) + '">' + esc(ps[i] || "") + "</dt><dd>" + lang(w) + "</dd></div>" : ""; }).join("") + "</dl></section>";
       }).join("") +
       (ts.length > open.length ? '<p class="muted">Falta' + (ts.length - open.length > 1 ? "n " : " ") + (ts.length - open.length) + (ts.length - open.length > 1 ? " tiempos" : " tiempo") + ": aparece" + (ts.length - open.length > 1 ? "n" : "") + " cuando el curso lo" + (ts.length - open.length > 1 ? "s" : "") + " enseña.</p>" : "") +
       (n ? '<button class="btn wide" id="vgo">Ahora elegí vos · ' + n + (n === 1 ? " pregunta" : " preguntas") + "</button>" : "");
@@ -95,7 +99,7 @@
     if ($("#vgo")) $("#vgo").onclick = function () { H.round("verbos", v); };
   }
 
-  var api = { DATA: D, byId: byId, tiempo: tiempo, abiertos: abiertos, tiempos: tiempos, items: items, semana: semana, render: render, wire: wire, attach: function (h) { H = h; } };
+  var api = { DATA: D, byId: byId, tiempo: tiempo, abiertos: abiertos, tiempos: tiempos, items: items, semana: semana, semanaDe: semanaDe, render: render, wire: wire, attach: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Verbos = api;
 })(typeof window !== "undefined" ? window : globalThis);

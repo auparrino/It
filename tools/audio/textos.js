@@ -10,7 +10,9 @@
  *     castellano; nunca un texto en castellano (spanishText);
  *   - los ejemplos de la lección (b.ex, «¿Qué notás?», la columna «ejemplo»
  *     de las tablas: sayIndex), con «A → B» leído como «A, B»;
- *   - las palabras de la semana y su ejemplo (la frase del día, el repaso).
+ *   - las palabras de la semana y su ejemplo (la frase del día, el repaso);
+ *   - las fichas de preposiciones y de verbos, «La misma frase, otro sentido»
+ *     y el dictogloss.
  * Si app.js cambia lo que lee, cambiar esto también: lo que no esté grabado
  * suena con la voz del teléfono, así que un desfase no rompe nada.
  */
@@ -124,4 +126,15 @@ function add(t) {
     }
   });
 });
+// las fichas (preposiciones, verbos), la misma frase con otro sentido, la crase y el dictogloss
+((ctx.Prep || {}).LISTA || []).forEach(function (d) {
+  d.usos.forEach(function (u) { u.ex.forEach(function (e) { add(strip(e[0])); }); });
+  ctx.Prep.items(d.p, 52).forEach(function (it) { add(spoken(it)); });
+});
+((ctx.Verbos || {}).DATA || { verbos: [] }).verbos.forEach(function (x) {
+  x.ej.forEach(function (e) { add(strip(e[0])); });
+  ctx.Verbos.items(x.v, 52).forEach(function (it) { add(spoken(it)); });
+});
+((ctx.Sentido || {}).DATA || []).forEach(function (x) { add(strip(x.a)); add(strip(x.b)); });
+if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) add(dgt.text); }
 process.stdout.write(JSON.stringify(out));

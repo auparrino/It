@@ -202,7 +202,9 @@ html[data-theme="dark"] { --gen-m: #82bdf5; --gen-n: #7fd68d; --gen-f: #ff8f85; 
 
 .prs .prp { flex: 0 0 4.6rem; font-family: var(--serif); font-size: 1.5rem; color: var(--prim); overflow-wrap: anywhere; line-height: 1.1; }
 .vbs .vb { font-family: var(--serif); font-size: 1.32rem; }
-table.vt { width: 100%; max-width: 420px; } table.vt td { padding: 9px 8px; font-size: 1.08rem; } table.vt td.k { color: var(--gri); font-weight: 400; width: 42%; }
+.vt { display: grid; grid-template-rows: repeat(3, auto); grid-auto-flow: column; grid-auto-columns: 1fr; column-gap: 18px; margin: 8px 0 0; }
+.vt.po { grid-template-rows: none; grid-auto-flow: row; }
+.vt div { padding: 7px 0; border-bottom: 1px solid var(--fil); } .vt dt { color: var(--gri); font-size: .84rem; line-height: 1.2; } .vt dd { margin: 0; font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
 .prh small { font-family: var(--sans); font-size: 1.05rem; font-weight: 400; color: var(--gri); }
 .prcaso { margin: 0 0 14px; padding: 12px 16px; border-radius: 14px; background: color-mix(in srgb, var(--prim) 10%, transparent); }
 .prcon { margin: 4px 0; }

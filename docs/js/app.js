@@ -1305,10 +1305,10 @@
     });
     if (window.Sentido && Sentido.deLaSemana(wk).length) {
       var sb = (state.sentido || {})["s" + wk];
-      out.push({ kind: "sentido", arg: "", done: !!sb && sb.pct >= 80, opt: true, ico: "⚖️", title: "La misma frase, otro sentido", sub: sb ? "Tu mejor: " + sb.pct + " %" : "Opcional · dos frases casi iguales: cuál va en cada situación" });
+      out.push({ kind: "sentido", arg: "", done: !!sb && sb.pct >= 80, opt: true, ico: "🔀", title: "La misma frase, otro sentido", sub: sb ? "Tu mejor: " + sb.pct + " %" : "Opcional · dos frases casi iguales: cuál va en cada situación" });
     }
     // the verbs of the week, or the tense it teaches (German and Greek)
-    if (window.Verbos && (Verbos.DATA.verbos.some(function (x) { return x.week === wk; }) || Verbos.DATA.tiempos.some(function (t) { return t.week === wk; }))) {
+    if (window.Verbos && Verbos.DATA.verbos.some(function (x) { return x.q.some(function (q, k) { return Verbos.semanaDe(x, k) === wk; }); })) {
       var vb = (state.verbos || {})["s" + wk];
       out.push({ kind: "verbos", arg: "", done: !!vb && vb.pct >= 80, opt: true, ico: "🏋️", title: "Elegir la forma del verbo", sub: vb ? "Tu mejor: " + vb.pct + " %" : "Opcional · los verbos de la semana, entre formas que se parecen" });
     }
@@ -3111,7 +3111,7 @@
     if (window.Duelli) Duelli.DUELLI.filter(function (d) { return d.week === w.week; }).forEach(function (d) {
       var best = (state.duelli || {})[d.id];
       m({ kind: "duello", arg: d.id, done: !!best && best.pct >= 80, ico: "⚔️", title: "Duelo: " + d.title, opt: true,
-          sub: best ? "Tu mejor: " + best.pct + " %" + (best.pct >= 80 ? "" : " · Te falta: 80 %") : "Opcional · " + d.sub + ": las dos formas mezcladas y «¿qué te lo dijo?»" });
+          sub: best ? "Tu mejor: " + best.pct + " %" + (best.pct >= 80 ? "" : " · Te falta: 80 %") : "Opcional · " + d.sub });
     });
     if (window.Estacion) Estacion.missions(w, state, course).forEach(m);   // repaso de las tres semanas anteriores, opcional (estacion.js)
     if (window.Escritos) Escritos.missions(w, state).forEach(m);   // escritura guiada (escritos.js), opcionales
