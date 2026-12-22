@@ -161,12 +161,15 @@
     ui: {
       langEs: "griego",
       wordAdj: "griega",
-      tabs: [["oggi", "☀️", "Σήμερα"], ["percorso", "🧭", "Δρόμος"], ["io", "👤", "Εγώ"]],
+      // Three places (4.0): the path of the week, the library with everything, and the profile
+      tabs: [["oggi", "🧭", "Δρόμος"], ["biblio", "📚", "Βιβλιοθήκη"], ["io", "👤", "Εγώ"]],
+      // The steps of the path (docs/js/camino.js)
+      steps: { leccion: "Μάθημα", palabras: "Λέξεις", practica: "Εξάσκηση", duelo: "Μονομαχία", historia: "Η ιστορία", leer: "Διάβασμα", escucha: "Ακρόαση", escribir: "Γράψιμο", dilema: "Το δίλημμα", repaso: "Επανάληψη", jefe: "Η δοκιμασία" },
       // The training of every week and the readings (app.js allMaterialCard).
       allTabs: [["frasi", "⛵", "Εξάσκηση"], ["leggi", "📖", "Διάβασμα"]],
       allDesc: { frasi: "la práctica de todas las semanas: palabras, repaso y lo que ya viste",
                  leggi: "todas las lecturas (Διαβάζω: historia, filosofía, política) y tu velocidad de lectura" },
-      today: "Σήμερα", train: "Εξάσκηση", read: "Διάβασμα", me: "Εγώ",
+      today: "Δρόμος", train: "Εξάσκηση", read: "Διάβασμα", me: "Εγώ",
       path: "Ο Δρόμος", pathEl: "el Δρόμος", pathAl: "al Δρόμος", pathTu: "tu Δρόμος",
       // The logo is a street plate of the islands: white letters on Aegean blue.
       plate: { cls: "placa", sup: "p-sup", main: "p-rua" },

@@ -1,0 +1,219 @@
+/*
+ * El diseño de la 4.0, encima de css/app.css (la estructura) y del tema de
+ * cada idioma (docs/lang/<código>/theme.css: sus colores, su letra de título,
+ * su placa y su friso).  Acá no hay un color de un idioma: todo sale de los
+ * nombres de abajo, que toman los del tema.  Los paisajes y los caminos se
+ * dibujan en js/camino.js con docs/lang/<código>/escena.js.
+ */
+:root {
+  --suelo: var(--areia, var(--intonaco));
+  --hoja: var(--papel, var(--carta));
+  --tin: var(--tinta, var(--inchiostro));
+  --gri: var(--cinza, var(--grigio));
+  --fil: var(--cinza-claro, var(--grigio-chiaro));
+  --prim: var(--mar, var(--azzurro));
+  --ac: var(--boton, var(--terracotta));
+  --act: var(--boton-tinta, #fff);
+  --bien: var(--mata, var(--verde));
+  --mal: var(--coral, var(--terracotta));
+  --cinta: var(--maibaum, var(--egeo, var(--prim)));
+}
+html[data-lang="it"] { --cinta: var(--cenefa) 0 50% / 44px 14px; }
+html[data-lang="pt"] { --cinta: var(--calcadao) 0 50% / 52px 14px; }
+html[data-lang="el"] { --cinta: var(--meandros) 0 50% / 19.6px 14px; }
+html[data-lang="it"][data-theme="dark"] { --ac: #ff9068; --act: #2a0d02; }
+
+/* ------------------------------------------------------------------- base */
+
+body { background: var(--suelo); }
+.ico { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.ic { display: inline-flex; vertical-align: -.22em; margin-right: .15em; }
+.ic .ico { width: 1.25em; height: 1.25em; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+h1, h2.sec, h2.hello { font-family: var(--serif); text-wrap: balance; }
+h2.sec { font-size: 1.6rem; line-height: 1.12; margin: 30px 0 4px; letter-spacing: 0; }
+h2.hello { font-size: 1.35rem; margin: 6px 0 2px; }
+html[data-lang="el"] h2.sec, html[data-lang="el"] h2.hello { font-weight: 400; }
+:focus-visible { outline: 3px solid var(--prim); outline-offset: 2px; }
+
+.card { border: 0; border-radius: 18px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil); }
+.btn { border-radius: 14px; min-height: 48px; font-weight: 700; box-shadow: none; }
+.btn:not(.ghost):not(.gold) { background: var(--ac); color: var(--act); }
+.btn.ghost { background: transparent; box-shadow: inset 0 0 0 1.5px var(--fil); border-color: transparent; }
+.tab { border-radius: 12px; min-height: 44px; }
+.nav { background: var(--hoja); border-top: 0; box-shadow: 0 -1px 0 var(--fil); backdrop-filter: none; }
+.nav button { font-size: .85rem; font-weight: 700; color: var(--gri); min-height: 58px; }
+.nav button span { filter: none; opacity: 1; height: 28px; }
+.nav button.on { color: var(--prim); }
+.nav button.on::after { display: none; }
+.nav button.on .ico { fill: color-mix(in srgb, var(--prim) 22%, transparent); }
+.mode { width: 44px; height: 44px; border-radius: 50%; border: 0; display: grid; place-items: center; padding: 0;
+  color: var(--tin); background: color-mix(in srgb, var(--hoja) 78%, transparent); }
+.mode .ico { width: 22px; height: 22px; }
+
+/* -------------------------------------------------------------- el paisaje */
+
+body.ingame header.top { pointer-events: none; }
+body.ingame header.top::before, body.ingame .brand, body.ingame #theme, body.ingame .stat, body.ingame .ring, body.ingame .xpbar { display: none; }
+body.ingame header.top .mode { pointer-events: auto; }
+body[data-screen="oggi"] header.top, body.ingame header.top { position: absolute; left: 0; right: 0; background: none; border: 0; box-shadow: none; backdrop-filter: none; }
+body[data-screen="oggi"] .wrap { max-width: none; padding-left: 0; padding-right: 0; }
+.hero { position: relative; height: 342px; margin: 0; z-index: 3; pointer-events: none; overflow: hidden; background: none; border: 0; padding: 0; box-shadow: none; }
+.hero > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.hero .tit { position: absolute; left: 20px; right: 20px; top: 66px; pointer-events: auto; }
+.hero h1 { margin: 0; font-size: 2.05rem; line-height: 1.08; max-width: 19rem; color: var(--tin); }
+html[data-lang="it"] .hero h1 { font-style: italic; }
+html[data-lang="de"] .hero h1 { font-size: 2.3rem; }
+html .hero h1.sm { font-size: 1.6rem; max-width: 21rem; }
+html .hero h1.xs { font-size: 1.32rem; max-width: 22rem; }
+.kick { border: 0; background: none; padding: 9px 0; min-height: 44px; margin-bottom: -7px; color: var(--tin); font-size: .92rem; font-weight: 700; opacity: .84; }
+.over { position: relative; z-index: 4; max-width: 430px; margin: 0 auto; padding: 8px 16px 14px; }
+.over .card { margin: 10px 0 0; }
+.aviso { display: grid; gap: 6px; padding: 16px 18px; }
+.aviso .row { margin-top: 6px; }
+.tira { display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 18px; }
+.tira > span { flex: 1; min-width: 0; } .tira small { display: block; color: var(--gri); font-size: .88rem; } .tira b { display: block; line-height: 1.25; }
+.devalt { margin: 12px 2px 0; font-size: .95rem; color: var(--gri); }
+
+/* --------------------------------------------------------------- el camino */
+
+.cam-main { position: relative; }
+.sendero { position: relative; margin: -6px auto 0; z-index: 1; max-width: 100%; }
+.sendero > .via { position: absolute; left: 0; top: 0; overflow: visible; }
+.sendero ol { list-style: none; margin: 0; padding: 0; }
+.paso { position: absolute; left: 0; right: 0; height: 0; }
+.paso .dot { position: absolute; top: 0; transform: translate(-50%, -50%); z-index: 2; width: auto; height: auto; min-width: 48px; min-height: 48px;
+  border: 0; background: none; box-shadow: none; padding: 0; border-radius: 50%; line-height: 0; animation: none; color: inherit; }
+.paso.der .dot { transform: translate(50%, -50%); }
+.paso .dot svg { display: block; overflow: visible; transition: transform .18s ease; }
+.paso .dot:hover:not(:disabled) svg { transform: scale(1.05); }
+.paso .dot:active:not(:disabled) svg { transform: scale(.94); }
+.paso.ac .dot svg { animation: late 2.6s ease-in-out infinite; }
+@keyframes late { 50% { transform: scale(1.045); } }
+.paso .eti { position: absolute; top: 0; transform: translateY(-50%); z-index: 2; width: calc(100% - 148px); }
+.paso.der .eti { text-align: right; }
+.paso.ac .eti { transform: translateY(-46px); }
+.eti b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 1.08rem; line-height: 1.24; }
+.eti > span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: .92rem; line-height: 1.34; color: var(--gri); margin-top: 1px; }
+.eti .op { font-style: normal; opacity: .8; } .eti .op::before { content: "· "; }
+.paso.ya .eti b { font-weight: 400; }
+.eti .ir { margin-top: 9px; padding: 11px 20px; font-size: 1rem; }
+.paso.locked .dot { cursor: default; } .paso.locked .dot svg { filter: saturate(.35) opacity(1) contrast(.72) brightness(1.14); }
+html[data-theme="dark"] .paso.locked .dot svg { filter: saturate(.4) brightness(.62); }
+.paso.locked .eti { opacity: .72; }
+.season { margin: 34px 0 0; }
+.season .banner { border-radius: 18px; }
+.season .sendero { margin-top: 14px; }
+
+/* ------------------------------------------------ todo lo de esta semana */
+
+.cam-side { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+.cam-side > section { padding-bottom: 8px; }
+.todo > .muted { margin: 0 0 12px; }
+details.capa, details.mas { border: 0; border-radius: 0; background: none; box-shadow: none; border-top: 1.5px solid var(--fil); margin: 0; padding: 0; }
+details.capa > summary, details.mas > summary { min-height: 56px; padding: 12px 30px 12px 2px; display: flex; align-items: center; gap: 12px; position: relative; list-style: none; cursor: pointer; }
+details.capa > summary::-webkit-details-marker, details.mas > summary::-webkit-details-marker { display: none; }
+details.capa > summary::before, details.mas > summary::before { content: none; }
+details.capa > summary::after, details.mas > summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 9px; height: 9px; margin-top: -7px;
+  border: solid var(--gri); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); transition: transform .2s; }
+details.capa[open] > summary::after, details.mas[open] > summary::after { transform: rotate(225deg); margin-top: -2px; }
+.capa-t, .mas-t { font-size: 1.1rem; font-weight: 700; }
+.capa-m { margin-left: auto; color: var(--gri); font-size: .92rem; text-align: right; }
+.capa-b { padding: 0 0 16px; }
+.todo .capa-b > .card { box-shadow: none; background: none; padding: 0; margin: 0 0 14px; border-radius: 0; }
+.todo .mis > h2, .todo .wwords > h2, .todo .wextras > h2 { display: none; }
+
+.mission { border: 0; border-radius: 14px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil); padding: 12px 14px; }
+.mission b { font-size: 1.03rem; font-weight: 700; line-height: 1.28; }
+.mission small { font-size: .88rem; font-weight: 400; line-height: 1.38; color: var(--gri); }
+.mission .mi { background: color-mix(in srgb, var(--prim) 12%, transparent); color: var(--prim); }
+.mission .mi .ico { width: 24px; height: 24px; } .mission .mi .ic { margin: 0; vertical-align: 0; }
+.mission.done .mi { background: var(--bien); color: var(--hoja); }
+.mission .go { color: var(--gri); }
+.missions { gap: 9px; }
+
+/* ----------------------------------------------------- la hoja de un paso */
+
+.hoja { position: fixed; inset: 0; z-index: 60; background: rgba(8, 20, 40, .5); display: flex; align-items: flex-end; justify-content: center; animation: velo .18s ease; }
+@keyframes velo { from { background: transparent; } }
+.hoja-in { background: var(--suelo); color: var(--tin); width: 100%; max-width: 560px; max-height: 86vh; overflow: auto; overscroll-behavior: contain; border-radius: 24px 24px 0 0;
+  padding: 18px 18px calc(24px + env(safe-area-inset-bottom)); animation: sheet .24s cubic-bezier(.2, .8, .2, 1); }
+.hoja-h { display: flex; justify-content: space-between; align-items: center; }
+.hoja h2 { margin: 0; font-family: var(--serif); font-size: 1.7rem; display: flex; align-items: center; gap: 10px; }
+.hoja h2 .ico { color: var(--prim); } html[data-lang="el"] .hoja h2 { font-weight: 400; }
+.hoja p { margin: 4px 0 14px; }
+
+/* ------------------------------------------------------------ la biblioteca */
+
+.busca { display: flex; align-items: center; gap: 10px; margin: 14px 0 12px; padding: 0 16px; border-radius: 16px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil); color: var(--gri); }
+.busca:focus-within { box-shadow: 0 0 0 3px var(--prim); }
+.busca input { flex: 1; min-width: 0; border: 0; background: none; padding: 16px 0; font-size: 1.1rem; color: var(--tin); outline: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips .tab { background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil); padding: 9px 15px; color: var(--tin); }
+.chips .tab.on { background: var(--prim); color: var(--hoja); box-shadow: none; }
+.estantes { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 22px; }
+.estante { text-align: left; border: 0; border-radius: 18px; padding: 18px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil); color: var(--tin); display: grid; gap: 4px; align-content: start; }
+.estante .ico { color: var(--prim); margin-bottom: 6px; }
+.estante b { font-family: var(--serif); font-size: 1.32rem; line-height: 1.15; } html[data-lang="el"] .estante b { font-weight: 400; }
+.estante span { font-size: .92rem; line-height: 1.38; color: var(--gri); }
+.filas { margin-top: 4px; }
+.fila { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; border: 0; border-top: 1.5px solid var(--fil); background: none; color: var(--tin); padding: 12px 2px; min-height: 60px; }
+.fila .ico { color: var(--prim); }
+.fila > span { flex: 1; min-width: 0; } .fila b { display: block; font-size: 1.05rem; line-height: 1.28; } .fila small { display: block; font-size: .9rem; line-height: 1.36; color: var(--gri); }
+.fila i { font-style: normal; color: var(--gri); font-size: .85rem; white-space: nowrap; }
+.fila:disabled { opacity: .6; } .fila:disabled .ico { color: var(--gri); }
+
+/* ------------------------------------------------- listas y tarjetas sueltas */
+
+.lab, .ep, .scene { border: 0; border-radius: 16px; box-shadow: 0 0 0 1.5px var(--fil); background: var(--hoja); }
+.lab .e .ic, .bigbtn .e .ic { margin: 0; }
+.lab .e .ico, .bigbtn .e .ico { width: 28px; height: 28px; } .lab .e { color: var(--prim); }
+.lab b, .ep b { font-weight: 700; }
+.lab .muted, .ep .muted { font-size: .9rem; line-height: 1.38; }
+.weekcard, .weekcard.first { border-left: 0; }
+.pu-idea, .db-card, .re-card { border-left: 0; }
+.set small { font-size: .88rem; }
+
+/* ---------------------------------------------------------- los ejercicios */
+
+.fondo { display: none; }
+body.ingame .fondo { display: block; position: absolute; left: 0; right: 0; top: 0; height: 214px; overflow: hidden; z-index: 0; }
+.fondo svg { position: absolute; left: 0; bottom: 0; width: 100%; height: 342px; }
+.fondo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 55%, var(--suelo)); }
+body.ingame .wrap { position: relative; z-index: 1; padding-top: 10px; }
+body.ingame .hud { padding-right: 50px; margin: 0 0 84px; min-height: 44px; flex-wrap: nowrap; }
+.hud > span:not(.progressline), .hud > b { background: color-mix(in srgb, var(--hoja) 84%, transparent); color: var(--tin); border-radius: 99px; padding: 5px 11px; font-style: normal; font-size: .9rem; white-space: nowrap; }
+.hud .btn.ghost { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; border: 0; box-shadow: none; background: color-mix(in srgb, var(--hoja) 78%, transparent); }
+@media (max-height: 700px) { body.ingame .hud { margin-bottom: 16px; } }
+body.ingame { min-height: 100vh; }
+.progressline { height: 14px; background: var(--hoja); box-shadow: 0 0 0 1.5px var(--fil); }
+.progressline i { background: var(--cinta); }
+body.ingame #app > .card { border-radius: 22px; box-shadow: 0 0 0 1.5px var(--fil), 0 10px 30px rgba(10, 30, 60, .1); }
+body.ingame #app > .card::before { content: none; }
+.stem { font-size: 1.55rem; line-height: 1.38; font-weight: 700; text-wrap: balance; }
+.stem.long, .stem.small { font-size: 1.2rem; }
+.prompt { color: var(--prim); }
+.opt { border: 0; border-radius: 16px; background: var(--hoja); color: var(--tin); min-height: 58px; font-size: 1.14rem;
+  box-shadow: 0 0 0 1.5px var(--fil), 0 3px 0 1px var(--fil); }
+.opt:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 0 0 1.5px var(--fil), 0 1px 0 1px var(--fil); }
+.opt.right { background: var(--bien); color: var(--hoja); box-shadow: none; }
+.opt.right::before { background: color-mix(in srgb, var(--hoja) 25%, transparent); border-color: transparent; color: inherit; }
+.opt.wrong { background: color-mix(in srgb, var(--mal) 14%, var(--hoja)); color: var(--mal); box-shadow: 0 0 0 1.5px var(--mal); }
+.opt.wrong::before { background: var(--mal); border-color: var(--mal); color: var(--hoja); }
+body.ingame .feedback:not(.prompt) { background: var(--hoja); color: var(--tin); border: 0; border-radius: 24px 24px 0 0; box-shadow: 0 0 0 1.5px var(--fil), 0 -10px 34px rgba(10, 30, 60, .14); }
+body.ingame .feedback .verdict { font-size: 1.62rem; text-transform: none; letter-spacing: 0; }
+body.ingame .feedback.giusto .verdict { color: var(--bien); } body.ingame .feedback.sbagliato .verdict { color: var(--mal); }
+body.ingame .feedback .note, body.ingame .feedback .diag { color: var(--tin); }
+body.ingame .feedback #next, body.ingame .feedback #lesnext2 { background: var(--ac); color: var(--act); border-radius: 14px; }
+
+/* ------------------------------------------------------------- en la compu */
+
+@media (min-width: 1000px) {
+  .cam { display: grid; grid-template-columns: minmax(430px, 1fr) minmax(400px, 1fr); }
+  .cam-main { min-height: 100vh; }
+  .hero { height: 380px; }
+  .cam-side { margin: 0; padding: 78px 34px 40px 10px; max-width: 640px; }
+  body[data-screen="oggi"] header.top .bar { max-width: none; }
+  .hoja { align-items: center; } .hoja-in { border-radius: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .paso.ac .dot svg, .hoja, .hoja-in { animation: none; } }

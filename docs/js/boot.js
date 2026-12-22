@@ -59,8 +59,8 @@
   // {lang: archivo} vive en docs/lang/<código>/; {core: archivo} en docs/js/;
   // {shared: archivo} en docs/lang/ (datos de los dos idiomas, van con el núcleo).
   var ORDER = [
-    { lang: "lang.js" }, { lang: "rules.js" }, { lang: "conjugator.js" },
-    { core: "engine.js" }, { core: "voces.js" }, { core: "ia.js" }, { core: "errores.js" },
+    { lang: "lang.js" }, { lang: "escena.js" }, { lang: "rules.js" }, { lang: "conjugator.js" },
+    { core: "iconos.js" }, { core: "camino.js" }, { core: "engine.js" }, { core: "voces.js" }, { core: "ia.js" }, { core: "errores.js" },
     { lang: "frasi_data.js" }, { lang: "trabajo_data.js" }, { core: "frasi.js" },
     { lang: "formule_data.js" }, { core: "formule.js" },
     { lang: "lab_data.js" }, { core: "lab.js" },
@@ -97,6 +97,7 @@
     { core: "capas.js" }, { core: "nube.js" }, { core: "qr.js" }, { core: "rol.js" }, { core: "tarea.js" }, { core: "teclado.js" },
     { lang: "estrategia_data.js" }, { core: "estrategia.js" },
     { core: "libro.js" }, { lang: "gramlet_data.js" }, { core: "repasoleer.js" },
+    { core: "buscador.js" },
     { core: "app.js" }
   ];
 
@@ -163,6 +164,11 @@
     css.rel = "stylesheet";
     css.href = "lang/" + code + "/theme.css";
     doc.head.appendChild(css);
+    // the look of the 4.0, over the colors and the letters of the theme
+    var v4 = doc.createElement("link");
+    v4.rel = "stylesheet";
+    v4.href = "css/v4.css";
+    doc.head.appendChild(v4);
   }
 
   /* All the scripts at once with async = false: the browser downloads them
