@@ -113,7 +113,8 @@ function fakeVoices(list) {
         if (!it) break;
         if (await page.$("[data-opt]")) await page.click("[data-opt] >> nth=0").catch(() => {});
         else if (await page.$("#ans")) { await page.fill("#ans", it.answer); await page.click("#send"); }
-        if (await page.$("#next")) await page.click("#next");
+        // the notice may come up right now, over the button: then the next turn sees it
+        if (await page.$("#next")) await page.click("#next", { timeout: 2000 }).catch(() => {});
       }
     }
     const txt = shown ? await page.textContent("#novoice") : "";
