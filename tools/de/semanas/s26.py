@@ -267,7 +267,7 @@ WEEK = {
         ch(2, "Elegí la palabra.", "Können Sie mir sagen, ___ Gleis 7 ist?", "wo", ["wo", "ob", "wohin"], "*Wo ist Gleis 7?* → *…, wo Gleis 7 ist?*"),
         ch(2, "Elegí la conjunción.", "Der Kellner fragt, ___ wir einen Tisch reserviert haben.", "ob", ["ob", "wenn", "dass"], "Pregunta de sí o no indirecta: *ob*."),
         ch(2, "Elegí la preposición.", "Ich möchte mich ___ den Service beschweren.", "über", ["über", "für", "an"], "*sich beschweren über* + acusativo."),
-        ch(2, "¿Cuál es la más cortés?", "(en la ventanilla)", "Könnten Sie mir bitte sagen, ob der Zug Verspätung hat?", ["Könnten Sie mir bitte sagen, ob der Zug Verspätung hat?", "Hat der Zug Verspätung oder nicht?", "Sagen Sie mir, ob hat der Zug Verspätung!"], "Konjunktiv II + pregunta indirecta con *ob*."),
+        ch(2, "¿Cuál es la más cortés?", "(en la ventanilla)", "Könnten Sie mir bitte sagen, ob der Zug Verspätung hat?", ["Könnten Sie mir bitte sagen, ob der Zug Verspätung hat?", "Hat der Zug jetzt Verspätung oder hat er keine?", "Sagen Sie mir bitte sofort, ob der Zug Verspätung hat!"], "Konjunktiv II + pregunta indirecta con *ob*."),
         cz(2, "Escribí la palabra interrogativa.", "Wissen Sie, ___ lange die Fahrt dauert?", "wie", note="*Wie lange dauert…?* → *…, wie lange die Fahrt dauert?*"),
         cz(2, "Escribí la conjunción.", "Ich weiß nicht, ___ ich den Anschluss noch schaffe.", "ob", note="Sí o no: *ob*."),
         cz(2, "Escribí *ausfallen* en presente.", "Können Sie mir sagen, warum der Flug ___?", "ausfällt", note="Verbo al final y separable junto: *ausfällt*."),

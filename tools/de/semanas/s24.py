@@ -224,7 +224,7 @@ WEEK = {
         tr(1, "La empresa para la que trabajo es grande.", "Die Firma, für die ich arbeite, ist groß.", ["Die Firma, für die ich arbeite, ist groß."], "*für* + acusativo: *für die*."),
         ty(1, "Escribí el relativo.", "dativo plural (a los que, a quienes)", "denen", note="Dativo plural: *denen*, no *den*."),
         # parte 1 — repaso: der/die/das demostrativo (semana 15) y adjetivo
-        ch(1, "¿Relativo o demostrativo?", "Kennst du Tom? – Ja, den kenne ich gut.", "demostrativo: verbo segundo, «a ese»", ["demostrativo: verbo segundo, «a ese»", "relativo: verbo al final", "artículo de un sustantivo"], "Mismas formas que el relativo, pero acá abre una oración principal (verbo en 2.º lugar). El relativo manda el verbo al final: *Tom, den ich gut kenne*."),
+        ch(1, "¿Relativo o demostrativo?", "Kennst du Tom? – Ja, den kenne ich gut.", "demostrativo: verbo segundo, «a ese»", ["demostrativo: verbo segundo, «a ese»", "relativo: verbo al final, «al que»", "artículo: acompaña a un sustantivo"], "Mismas formas que el relativo, pero acá abre una oración principal (verbo en 2.º lugar). El relativo manda el verbo al final: *Tom, den ich gut kenne*."),
         cz(1, "Escribí el demostrativo.", "Die Nachbarn? Mit ___ rede ich nicht mehr.", "denen", note="Dativo plural, igual que el relativo: *denen*. «mit den» sin sustantivo está mal."),
         cz(1, "Escribí el relativo.", "Das ist der Kollege, ___ ich jeden Tag helfe.", "dem", note="*helfen* + dativo → *dem*. Y ojo: *der Kollege* → *dem Kollegen* si lo nombrás en dativo."),
         cz(1, "Escribí *schwarz* con su terminación.", "Das ist der Mann mit dem ___ Hut.", "schwarzen", note="Dativo tras *dem*: *-en*."),

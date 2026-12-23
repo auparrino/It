@@ -261,7 +261,7 @@ WEEK = {
         tr(1, "Por si llueve, llevá un paraguas.", "Falls es regnet, nimm einen Schirm mit.", ["Falls es regnet, nimm einen Schirm mit.", "Nimm einen Schirm mit, falls es regnet.", "Falls es regnet, nimm einen Regenschirm mit.", "Nimm einen Regenschirm mit, falls es regnet.", "Falls es regnet, nimm einen Schirm.", "Nimm einen Schirm, falls es regnet."], "«por si» = *falls*, en indicativo."),
         # parte 2 — consejos, pedidos y sueños
         ch(2, "Consejo. Elegí la forma.", "Du ___ zum Arzt gehen.", "solltest", ["solltest", "sollst", "solltet"], "Consejo amable: *du solltest*."),
-        ch(2, "¿Cuál es la más cortés?", "(Le pedís que cierre la ventana.)", "Würden Sie bitte das Fenster schließen?", ["Würden Sie bitte das Fenster schließen?", "Schließen Sie das Fenster!", "Sie schließen jetzt das Fenster."], "*Würden Sie bitte…?* suaviza el pedido."),
+        ch(2, "¿Cuál es la más cortés?", "(Le pedís que cierre la ventana.)", "Würden Sie bitte das Fenster schließen?", ["Würden Sie bitte das Fenster schließen?", "Schließen Sie bitte sofort das Fenster!", "Sie schließen jetzt bitte das Fenster."], "*Würden Sie bitte…?* suaviza el pedido."),
         ch(2, "Elegí la forma correcta.", "An deiner Stelle ___ ich mehr schlafen.", "würde", ["würde", "werde", "wäre"], "*An deiner Stelle würde ich…*"),
         ch(2, "Elegí la forma correcta.", "___ es möglich, morgen zu kommen?", "Wäre", ["Wäre", "Würde", "Hätte"], "*Wäre es möglich, … zu…?*"),
         ch(2, "Elegí la preposición.", "Wie wäre es ___ einem Kaffee?", "mit", ["mit", "für", "von"], "*Wie wäre es mit* + dativo = ¿qué tal…?"),

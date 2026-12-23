@@ -15,7 +15,8 @@
  * (14), weil/denn (18), seit/vor (20), als/wenn (21), dass/das (24, con el
  * relativo) y wurde/würde (27, con la pasiva).  Los que siguen van sobre todo
  * a los casos: qué caso piden la función, el verbo o la preposición, el género
- * en dativo, el adjetivo, el relativo y el genitivo.
+ * en dativo, el adjetivo, el relativo y el genitivo.  Cada semana sin duelo
+ * propio tiene el suyo desde la 4.2 (1 a 3, 8 a 11, 38 y 49 a 52).
  */
 (function (root) {
   "use strict";
@@ -34,6 +35,82 @@
   function B(s, a, b, cue, why, no) { return item(s, a, b, cue, why, no, 1); }
 
   var DUELLI = [
+    // Semana 1: vos o usted.  Solo saludos y las dos fórmulas de la lección;
+    // decide a quién se le habla (Frau/Herr + apellido, o el nombre solo),
+    // no el saludo: *Guten Tag* y *Hallo* aparecen de los dos lados.
+    { id: "dirihnen", week: 1, title: "dir o Ihnen", sub: "«¿cómo andás?» o «¿cómo está?»: ¿a quién le hablás, a alguien de vos (dir) o de usted (Ihnen)?", items: [
+      A("Hallo, Lukas! Wie geht's ___?", "dir", "Ihnen", "Lukas", "Le hablás a *Lukas*, por el nombre solo: es de *du*, y la pregunta lleva *dir*.", ["Hallo"]),
+      B("Guten Tag, Frau Weber! Wie geht es ___?", "Ihnen", "dir", "Frau Weber", "*Frau* + apellido es trato de *Sie*: la pregunta lleva *Ihnen*, con mayúscula.", ["Guten", "Tag"]),
+      A("Guten Morgen, Anna! Wie geht es ___?", "dir", "Ihnen", "Anna", "*Guten Morgen* sirve para todos; lo que decide es el nombre solo, *Anna*: *du* → *dir*."),
+      B("Hallo, Herr Müller! Wie geht es ___?", "Ihnen", "dir", "Herr Müller", "*Hallo* suena informal, pero *Herr* + apellido manda: *Sie* → *Ihnen*.", ["Hallo"]),
+      A("Danke, gut, Max. Und ___?", "dir", "Ihnen", "Max", "Le devolvés la pregunta a *Max*, un amigo: *Und dir?* (¿y vos?)."),
+      B("Sehr gut, danke, Herr Klein. Und ___?", "Ihnen", "dir", "Herr Klein", "Le devolvés la pregunta a *Herr Klein*: *Und Ihnen?* (¿y usted?)."),
+      A("Guten Abend, Mama! Wie geht's ___?", "dir", "Ihnen", "Mama", "En la familia, siempre *du*: *Wie geht's dir?* El *Guten Abend* no lo vuelve formal.", ["Guten", "Abend"]),
+      B("Guten Abend, Frau Klein! Wie geht es ___?", "Ihnen", "dir", "Frau Klein", "*Frau Klein*, con el apellido: *Sie* → *Ihnen*.", ["Guten", "Abend"]),
+      A("Und ___, Paul? Auch gut?", "dir", "Ihnen", "Paul", "*Paul*, por el nombre: *du* → *dir*. «¿Y vos, Paul?»"),
+      B("Und ___, Herr Weber? Auch gut?", "Ihnen", "dir", "Herr Weber", "*Herr Weber*: *Sie* → *Ihnen*. «¿Y usted, señor Weber?»"),
+      A("Es geht, Lisa. Und ___?", "dir", "Ihnen", "Lisa", "*Es geht* (más o menos) se lo podés decir a cualquiera; *Lisa*, por el nombre, es de *du*: *dir*."),
+      B("Es geht, Frau Müller. Und ___?", "Ihnen", "dir", "Frau Müller", "*Frau Müller*: trato de *Sie*, y entonces *Ihnen*."),
+      A("Guten Tag, Tim! Wie geht es ___?", "dir", "Ihnen", "Tim", "*Guten Tag* es neutro; el nombre solo, *Tim*, dice que es de *du*: *dir*.", ["Guten", "Tag"]),
+      B("Guten Morgen, Herr Schmidt! Wie geht es ___?", "Ihnen", "dir", "Herr Schmidt", "*Herr Schmidt*, con el apellido: *Ihnen*. El *Guten Morgen* iría igual con un amigo."),
+      A("Wie geht es ___? – Sehr gut, Papa!", "dir", "Ihnen", "Papa", "El que contesta dice *Papa*: pregunta el padre, y en la familia es *du* → *dir*."),
+      B("Wie geht es ___, Frau Weber? – Danke, sehr gut!", "Ihnen", "dir", "Frau Weber", "Le preguntás a *Frau Weber*: *Wie geht es Ihnen?*"),
+      A("Nicht so gut, Lukas. Und ___?", "dir", "Ihnen", "Lukas", "Hablás con *Lukas*, por el nombre: *Und dir?*"),
+      B("Nicht so gut, Frau Schmidt. Und ___?", "Ihnen", "dir", "Frau Schmidt", "Hablás con *Frau Schmidt*: *Und Ihnen?*"),
+      A("Wie geht es ___, Anna? – Gut, danke. Tschüss, bis morgen!", "dir", "Ihnen", "Anna", "*Anna*, por el nombre, y se despiden con *Tschüss*: es de *du*, *dir*.", ["Tschüss"]),
+      B("Wie geht es ___, Herr Müller? – Gut, danke. Auf Wiedersehen!", "Ihnen", "dir", "Herr Müller", "*Herr Müller*, y se despiden con *Auf Wiedersehen*: es de *Sie*, *Ihnen*.", ["Auf", "Wiedersehen"])
+    ] },
+
+    // Semana 2: *sie* es ella y ellos, y *Sie* es usted: lo que los separa es
+    // el verbo.  Los cuatro de la lección: kommen, wohnen, heißen, sein.
+    { id: "kommtkommen", week: 2, title: "kommt o kommen", sub: "con sie o Sie: ¿es ella (kommt, ist), o son ellos o usted (kommen, sind)?", items: [
+      A("Das ist Anna. Sie ___ aus Köln.", "kommt", "kommen", "Anna", "*Sie* es *Anna*, una sola: ella → *kommt*, con *-t*.", ["ist"]),
+      B("Das sind Anna und Paul. Sie ___ aus Köln.", "kommen", "kommt", "Anna und Paul", "*Sie* son *Anna und Paul*: ellos → *kommen*, con *-en*.", ["sind"]),
+      A("Wo ist Lisa? – Sie ___ hier.", "ist", "sind", "Lisa", "*Sie* es *Lisa*: ella está → *ist*."),
+      B("Frau Weber, ___ Sie aus Wien?", "kommen", "kommt", "Frau Weber", "Le hablás a *Frau Weber*: es *Sie* (usted), y el verbo va como con ellos: *kommen*.", ["Sie"]),
+      A("Julia ist Lehrerin. Sie ___ in Berlin.", "wohnt", "wohnen", "Julia", "*Sie* es *Julia*: ella vive → *wohnt*.", ["ist", "Lehrerin"]),
+      B("Guten Tag, Herr Klein! Wo ___ Sie?", "wohnen", "wohnt", "Herr Klein", "Le hablás a *Herr Klein* de usted: *Wo wohnen Sie?* El verbo de *Sie* termina en *-en*.", ["Sie"]),
+      A("Wer ist Frau Klein? – Sie ___ Lehrerin.", "ist", "sind", "Frau Klein", "Acá no le hablás a *Frau Klein*: hablás **de** ella. Ella es → *ist*.", ["Lehrerin"]),
+      B("Wer sind Tim und Max? – Sie ___ Studenten.", "sind", "ist", "Tim und Max", "*Sie* son *Tim und Max*: ellos son → *sind*.", ["Studenten"]),
+      A("Das ist die Lehrerin. Sie ___ Weber.", "heißt", "heißen", "die Lehrerin", "*Sie* es *die Lehrerin*, una sola: ella se llama → *heißt*.", ["ist"]),
+      B("Entschuldigung, wie ___ Sie?", "heißen", "heißt", "Sie", "*Sie* con mayúscula en el medio de la oración es «usted»: *heißen*. «¿Cómo se llama ella?» sería *Wie heißt sie?*, con minúscula."),
+      A("Marta kommt aus Spanien. Sie ___ in München.", "wohnt", "wohnen", "Marta", "*Sie* es *Marta*: ella vive → *wohnt*.", ["kommt"]),
+      B("Paul und Lisa sind Freunde. Sie ___ in Hamburg.", "wohnen", "wohnt", "Paul und Lisa", "*Sie* son los dos, *Paul und Lisa*: ellos viven → *wohnen*.", ["sind", "Freunde"]),
+      A("Die Freundin ist sehr nett. Sie ___ Marta.", "heißt", "heißen", "Die Freundin", "*Sie* es *die Freundin*: ella se llama → *heißt*.", ["ist"]),
+      B("Das sind Freunde aus Chile. Sie ___ in Rosario.", "wohnen", "wohnt", "Freunde", "*Freunde* son varios: ellos viven → *wohnen*.", ["sind"]),
+      A("Woher ___ sie? – Anna? Aus Chile.", "kommt", "kommen", "Anna", "Preguntan por *Anna*: ella → *kommt*. El *sie* solo no alcanza para saberlo."),
+      B("Woher ___ sie? – Tim und Anna? Aus Chile.", "kommen", "kommt", "Tim und Anna", "Preguntan por dos, *Tim und Anna*: ellos → *kommen*."),
+      A("Ist das Frau Weber? – Ja, sie ___ hier.", "ist", "sind", "Frau Weber", "Hablan **de** *Frau Weber*, y *sie* va con minúscula: ella está → *ist*."),
+      B("Guten Abend, Frau Weber! ___ Sie Lehrerin?", "Sind", "Ist", "Frau Weber", "Le hablás **a** *Frau Weber*: *Sie* (usted) → *Sind Sie…?*", ["Sie"]),
+      A("Das ist Sofia. ___ sie in Köln? – Nein, in Bonn.", "Wohnt", "Wohnen", "Sofia", "*sie*, con minúscula, es *Sofia*: *Wohnt sie…?*", ["ist"]),
+      B("Wo sind Anna und Max? – Sie ___ in Wien.", "sind", "ist", "Anna und Max", "*Sie* son *Anna und Max*: ellos están → *sind*.")
+    ] },
+
+    // Semana 3: el pronombre sigue al artículo alemán, no al género nuestro.
+    // Casi todos los sustantivos cambian de género al traducirlos.
+    { id: "ersie", week: 3, title: "er o sie", sub: "una cosa también es «él» o «ella»: ¿la palabra es der (er) o die (sie)?", items: [
+      A("Wo ist der Schlüssel? – ___ ist hier.", "Er", "Sie", "der Schlüssel", "*der Schlüssel* → *er*. «La llave» es femenina para nosotros; en alemán, masculina."),
+      B("Wo ist die Tasche? – ___ ist hier.", "Sie", "Er", "die Tasche", "*die Tasche* → *sie*, aunque pienses en «el bolso»."),
+      A("Das ist der Mond. ___ ist sehr schön.", "Er", "Sie", "der Mond", "*der Mond* → *er*: la luna es masculina en alemán."),
+      B("Das ist die Sonne. ___ ist sehr schön.", "Sie", "Er", "die Sonne", "*die Sonne* → *sie*: el sol es femenino en alemán."),
+      A("Das ist ein Stuhl. ___ ist neu.", "Er", "Sie", "ein Stuhl", "*ein*, sin *-e*, nunca es femenino: *der Stuhl* → *er*, aunque sea «la silla»."),
+      B("Das ist eine Wohnung. ___ ist neu.", "Sie", "Er", "eine Wohnung", "*eine* es de las palabras con *die*: *die Wohnung* → *sie*. Y *-ung* siempre es femenino."),
+      A("Der Tisch ist schön. Ist ___ neu?", "er", "sie", "Der Tisch", "*der Tisch* → *er*, aunque digamos «la mesa».", ["ist"]),
+      B("Die Zeitung ist hier. Ist ___ neu?", "sie", "er", "Die Zeitung", "*die Zeitung* → *sie*, aunque digamos «el diario».", ["ist"]),
+      A("Wo ist der Handschuh? – ___ ist hier, und die Tasche auch.", "Er", "Sie", "der Handschuh", "Preguntan por *der Handschuh* → *er*. *die Tasche* aparece después y no cambia nada.", ["ist"]),
+      B("Wo ist die Lampe? – ___ ist hier, und der Stuhl auch.", "Sie", "Er", "die Lampe", "Preguntan por *die Lampe* → *sie*. *der Stuhl* aparece después y no cambia nada.", ["ist"]),
+      A("Das ist der Hausschlüssel. ___ ist neu.", "Er", "Sie", "der Hausschlüssel", "Manda la última parte: *das Haus* + *der Schlüssel* = *der Hausschlüssel* → *er*."),
+      B("Das ist die Haustür. ___ ist neu.", "Sie", "Er", "die Haustür", "Manda la última parte: *das Haus* + *die Tür* = *die Haustür* → *sie*."),
+      A("Der Lehrer ist nett. Wie heißt ___?", "er", "sie", "Der Lehrer", "*der Lehrer* → *er*: con personas, igual que en castellano."),
+      B("Die Lehrerin ist nett. Wie heißt ___?", "sie", "er", "Die Lehrerin", "*die Lehrerin* → *sie*. La terminación *-in* es de mujeres."),
+      A("Wie heißt der Buchstabe? – ___ heißt Eszett.", "Er", "Sie", "der Buchstabe", "*der Buchstabe* → *er*. Termina en *-e* y es «la letra», pero es masculino: manda el artículo."),
+      B("Wie heißt die Straße? – ___ heißt Goethestraße.", "Sie", "Er", "die Straße", "*die Straße* → *sie*, como «la calle»."),
+      A("Ist der Tee gut? – Ja, ___ ist sehr gut.", "er", "sie", "der Tee", "*der Tee* → *er*.", ["ist"]),
+      B("Ist die Musik gut? – Ja, ___ ist sehr gut.", "sie", "er", "die Musik", "*die Musik* → *sie*.", ["ist"]),
+      A("Wie ist der Abend? – ___ ist sehr schön.", "Er", "Sie", "der Abend", "*der Abend* → *er*, aunque para nosotros sea «la noche» o «la tarde»."),
+      B("Wie ist die Stadt? – ___ ist sehr schön.", "Sie", "Er", "die Stadt", "*die Stadt* → *sie*, como «la ciudad».")
+    ] },
+
     // Semana 4: «kein niega sustantivos con ein o sin artículo; nicht, todo
     // lo demás».  Solo presente, haben, sein y möchte; nada de posesivos ni
     // de es gibt (llegan en la 10).
@@ -58,6 +135,106 @@
       B("Wir trinken ___ Bier.", "kein", "nicht", "Bier", "*Bier* sin artículo (*Wir trinken Bier*) → *kein Bier*. «Nicht Bier» solo sirve para corregir: *nicht Bier, sondern Wein*."),
       A("Ich kenne den Mann dort ___.", "nicht", "kein", "den Mann", "*den Mann* lleva artículo determinado: no conocés a ese hombre → *nicht*, al final.", ["kenne"]),
       B("Heute brauchst du ___ Jacke.", "keine", "nicht", "Jacke", "*eine Jacke* → *keine Jacke* (no te hace falta ninguna campera): sustantivo con *ein* → *kein*.")
+    ] },
+
+    // Semana 8: el prefijo solo al final, o el verbo entero porque hay un
+    // modal.  Sin *mitkommen* del lado del modal: *Willst du mit?* se dice.
+    { id: "ananrufen", week: 8, title: "an o anrufen", sub: "al final: ¿el prefijo solo (ya está el resto del verbo) o el verbo entero (hay un modal)?", items: [
+      A("Ich kaufe am Samstag ___.", "ein", "einkaufen", "kaufe", "*kaufe* ya está en la posición 2: al final falta solo su prefijo, *ein*."),
+      B("Ich muss am Samstag ___.", "einkaufen", "ein", "muss", "*muss* es un modal: el separable va entero al final, *einkaufen*."),
+      A("Paul steht jeden Tag um sechs Uhr ___.", "auf", "aufstehen", "steht", "*steht … auf*: el verbo ya está conjugado y al final va el prefijo solo."),
+      B("Anna steht früh auf, aber Paul will nicht ___.", "aufstehen", "auf", "will", "En la segunda oración el verbo conjugado es *will*, un modal: el otro va entero, *aufstehen*."),
+      A("Wann fängt der Film ___?", "an", "anfangen", "fängt", "*fängt … an*: *anfangen* se partió, y al final queda *an*."),
+      B("Wann kann der Kurs ___?", "anfangen", "an", "kann", "Con *kann*, el verbo no se parte: *anfangen*, entero, al final."),
+      A("Rufst du Anna heute Abend ___?", "an", "anrufen", "Rufst", "*Rufst … an*: la primera parte abre la pregunta y el prefijo la cierra."),
+      B("Kannst du Anna heute Abend ___?", "anrufen", "an", "Kannst", "*Kannst* es el verbo conjugado: *anrufen* va entero al final."),
+      A("Ich muss arbeiten, aber Paul sieht ___.", "fern", "fernsehen", "sieht", "El *muss* es de la primera oración. En la de Paul está *sieht*: le falta solo *fern*."),
+      B("Am Abend möchten wir ___.", "fernsehen", "fern", "möchten", "*möchten* funciona como un modal: *fernsehen* va entero al final."),
+      A("Ich hole dich um halb acht ___.", "ab", "abholen", "hole", "*hole … ab*: te paso a buscar. El prefijo cierra la oración."),
+      B("Ich soll Lisa um halb acht ___.", "abholen", "ab", "soll", "Con *soll*, el separable vuelve a juntarse: *abholen*."),
+      A("Wir gehen ins Kino. Kommst du ___?", "mit", "mitkommen", "Kommst", "*Kommst … mit?*: la segunda oración ya tiene su verbo, falta el prefijo."),
+      B("Ich möchte alle Freunde ___.", "einladen", "ein", "möchte", "*möchte* está conjugado: *einladen* va entero, al final."),
+      A("Lisa lädt uns zum Essen ___.", "ein", "einladen", "lädt", "*lädt … ein*: es *einladen* partido (con la *a* que pasa a *ä*)."),
+      B("Am Sonntag muss ich nicht früh ___.", "aufstehen", "auf", "muss", "*muss* → infinitivo entero al final: *aufstehen*."),
+      A("Am Sonntag stehe ich spät ___.", "auf", "aufstehen", "stehe", "*stehe … auf*: el verbo ya está, falta el prefijo."),
+      B("Müsst ihr heute noch ___?", "einkaufen", "ein", "Müsst", "*Müsst* es el modal: *einkaufen*, entero, al final."),
+      A("Kauft ihr heute noch ___?", "ein", "einkaufen", "Kauft", "*Kauft … ein?*: el verbo abre la pregunta y el prefijo la cierra."),
+      B("Du darfst mich morgen ___.", "anrufen", "an", "darfst", "*darfst* es un modal: *anrufen* no se parte.")
+    ] },
+
+    // Semana 9: la orden a uno (du) o a varios (ihr).  Con tuteo de los dos
+    // lados; el usted (Gehen Sie) se distingue solo.
+    { id: "kommkommt", week: 9, title: "komm o kommt", sub: "la orden, ¿es para uno (du: komm) o para varios (ihr: kommt)?", items: [
+      A("Paul, ___ bitte schnell!", "komm", "kommt", "Paul", "Le hablás a uno, *Paul*: *du kommst* sin *du* ni *-st* → *komm!*"),
+      B("Kinder, ___ bitte schnell!", "kommt", "komm", "Kinder", "*Kinder* son varios: la forma de *ihr*, sin *ihr* → *kommt!*"),
+      A("Max, ___ nicht so schnell!", "fahr", "fahrt", "Max", "A *Max* solo: *du fährst* → *fahr!* La *ä* se va en el imperativo."),
+      B("Julia und Tim, ___ nicht so schnell!", "fahrt", "fahr", "Julia und Tim", "Les hablás a dos: *ihr fahrt* → *fahrt!*"),
+      A("Lisa, ___ die U-Bahn!", "nimm", "nehmt", "Lisa", "A *Lisa* sola: *du nimmst* → *nimm!* El cambio *e → i* se queda."),
+      B("Anna und Max, ___ den Bus!", "nehmt", "nimm", "Anna und Max", "A dos: *ihr nehmt* → *nehmt!* Con *ihr* la vocal no cambia."),
+      A("Du bist zu laut. ___ bitte leise!", "Sei", "Seid", "Du", "*Du*, uno solo: el imperativo de *sein* es *sei!*", ["bist"]),
+      B("Ihr seid zu laut. ___ bitte leise!", "Seid", "Sei", "Ihr", "*Ihr*, varios: *seid!*, igual que *ihr seid*."),
+      A("___ den Text und schreib eine E-Mail!", "Lies", "Lest", "schreib", "La otra orden es *schreib*, sin *-t*: es para uno. *du liest* → *lies!*"),
+      B("___ den Text und schreibt eine E-Mail!", "Lest", "Lies", "schreibt", "La otra orden es *schreibt*, con *-t*: es para varios. *ihr lest* → *lest!*"),
+      A("Du musst zum Bahnhof? ___ hier aus!", "Steig", "Steigt", "Du", "Le hablás a uno (*Du*): *du steigst aus* → *steig aus!*", ["musst"]),
+      B("Ihr müsst zum Bahnhof? ___ hier aus!", "Steigt", "Steig", "Ihr", "Les hablás a varios (*Ihr*): *ihr steigt aus* → *steigt aus!*", ["müsst"]),
+      A("Tim, ___ mich bitte heute Abend an!", "ruf", "ruft", "Tim", "A *Tim* solo: *du rufst an* → *ruf … an!*"),
+      B("Tim und Lisa, ___ mich bitte heute Abend an!", "ruft", "ruf", "Tim und Lisa", "A los dos: *ihr ruft an* → *ruft … an!*"),
+      A("Mama, ___ bitte an der Ecke!", "warte", "wartet", "Mama", "A *Mama* sola: *warte!* Con raíz en *-t*, el imperativo de *du* lleva *-e*."),
+      B("Kinder, ___ bitte an der Ecke!", "wartet", "warte", "Kinder", "A varios: *ihr wartet* → *wartet!*"),
+      A("___ geradeaus und nimm dann die Straße links!", "Geh", "Geht", "nimm", "La otra orden es *nimm*, para uno: *geh!*"),
+      B("___ geradeaus und nehmt dann die Straße links!", "Geht", "Geh", "nehmt", "La otra orden es *nehmt*, para varios: *geht!*"),
+      A("___ doch mit, Papa! Der Film fängt an.", "Komm", "Kommt", "Papa", "Le hablás a *Papa*, uno solo: *komm mit!*"),
+      B("___ doch mit, Kinder! Der Film fängt an.", "Kommt", "Komm", "Kinder", "*Kinder*, varios: *kommt mit!*")
+    ] },
+
+    // Semana 10: nuestro «su».  El dueño está siempre dicho; la terminación
+    // es la misma en las dos opciones, para que decida solo el dueño.
+    { id: "seinihr", week: 10, title: "sein o ihr", sub: "«su»: ¿el dueño es él o algo neutro (sein), o es ella o son varios (ihr)?", items: [
+      A("Paul hat eine Wohnung. ___ Wohnung ist klein.", "Seine", "Ihre", "Paul", "El dueño es *Paul*, él: *sein*. La *-e* la pone *die Wohnung*."),
+      B("Anna hat ein Sofa. ___ Sofa ist alt.", "Ihr", "Sein", "Anna", "La dueña es *Anna*, ella: *ihr*. Que *das Sofa* sea neutro no cambia de quién es."),
+      A("Mein Vater hat ein Auto. ___ Auto ist sehr alt.", "Sein", "Ihr", "Mein Vater", "El auto es de él (*mein Vater*): *sein Auto*."),
+      B("Meine Mutter hat einen Balkon. ___ Balkon ist sehr schön.", "Ihr", "Sein", "Meine Mutter", "El balcón es de ella (*meine Mutter*): *ihr Balkon*, aunque *Balkon* sea masculino."),
+      A("Tim hat eine Schwester. ___ Schwester heißt Julia.", "Seine", "Ihre", "Tim", "Es la hermana de *Tim*, de él: *seine Schwester*. No mires si la hermana es mujer, mirá de quién es."),
+      B("Anna hat einen Bruder. ___ Bruder heißt Max.", "Ihr", "Sein", "Anna", "Es el hermano de *Anna*, de ella: *ihr Bruder*. No mires si el hermano es varón, mirá de quién es."),
+      A("Das ist Herr Klein, und das ist ___ Frau.", "seine", "ihre", "Herr Klein", "La mujer de él (*Herr Klein*): *seine Frau*.", ["das"]),
+      B("Das ist Frau Weber, und das ist ___ Mann.", "ihr", "sein", "Frau Weber", "El marido de ella (*Frau Weber*): *ihr Mann*.", ["das"]),
+      A("Das Kind hat ein Zimmer. ___ Zimmer ist hell.", "Sein", "Ihr", "Das Kind", "*das Kind* es neutro: lo de *es* también es *sein*."),
+      B("Die Kinder haben ein Zimmer. ___ Zimmer ist hell.", "Ihr", "Sein", "Die Kinder", "*Die Kinder* son varios, ellos: *ihr Zimmer*. Uno solo, *das Kind*, sería *sein*.", ["haben"]),
+      A("Max wohnt in Köln. ___ Küche ist sehr dunkel.", "Seine", "Ihre", "Max", "La cocina de *Max*, de él: *seine Küche*."),
+      B("Lisa wohnt in Wien. ___ Miete ist sehr hoch.", "Ihre", "Seine", "Lisa", "El alquiler de *Lisa*, de ella: *ihre Miete*."),
+      A("Lukas ist müde. ___ Bett ist neu, aber zu klein.", "Sein", "Ihr", "Lukas", "La cama de *Lukas*, de él: *sein Bett*."),
+      B("Julia ist müde. ___ Bett ist neu, aber zu klein.", "Ihr", "Sein", "Julia", "La cama de *Julia*, de ella: *ihr Bett*."),
+      A("Mein Bruder ist nicht da. Ich habe ___ Handy.", "sein", "ihr", "Mein Bruder", "El celular de él (*mein Bruder*): *sein Handy*."),
+      B("Meine Schwester ist nicht da. Ich habe ___ Handy.", "ihr", "sein", "Meine Schwester", "El celular de ella (*meine Schwester*): *ihr Handy*."),
+      A("Der Vermieter wohnt hier. Das ist ___ Balkon.", "sein", "ihr", "Der Vermieter", "El balcón del dueño, de él: *sein Balkon*."),
+      B("Meine Eltern wohnen hier. Das ist ___ Schlafzimmer.", "ihr", "sein", "Meine Eltern", "El dormitorio de los dos (*meine Eltern*), de ellos: *ihr Schlafzimmer*.", ["wohnen"]),
+      A("Herr Weber hat eine Katze und einen Hund. Ich finde ___ Hund schön.", "seinen", "ihren", "Herr Weber", "El perro de *Herr Weber*, de él: *sein*; en acusativo masculino, *seinen Hund*."),
+      B("Paul und Lisa haben eine Katze und einen Hund. Ich finde ___ Hund schön.", "ihren", "seinen", "Paul und Lisa", "El perro de los dos, de ellos: *ihr*; en acusativo masculino, *ihren Hund*.", ["haben"])
+    ] },
+
+    // Semana 11: el verbo en segundo lugar, con el Perfekt.  *Gestern ich
+    // habe* es el error de siempre; und y aber no cuentan como posición 1.
+    { id: "ichhabe", week: 11, title: "ich habe o habe ich", sub: "¿ya hay algo en la posición 1 (gestern, dann: habe ich) o no, porque und y aber no cuentan (ich habe)?", items: [
+      A("___ gestern Pizza gegessen.", "Ich habe", "Habe ich", "gestern", "Adelante no hay nada: *gestern* va después. El sujeto ocupa la posición 1: *Ich habe*."),
+      B("Gestern ___ Pizza gegessen.", "habe ich", "ich habe", "Gestern", "*Gestern* ocupa la posición 1: el verbo va enseguida y el sujeto, detrás. *Gestern ich habe* no se dice."),
+      A("Paul hat gekocht, und ___ geputzt.", "ich habe", "habe ich", "und", "*und* une y no cuenta como posición: después empieza todo de nuevo, sujeto y verbo."),
+      B("Paul hat geputzt, und dann ___ gegessen.", "haben wir", "wir haben", "dann", "*und* no cuenta, pero *dann* sí: ocupa la posición 1 y el verbo va enseguida."),
+      A("Lisa hat getanzt, aber ___ nicht getanzt.", "wir haben", "haben wir", "aber", "*aber* no ocupa la posición 1: *wir haben*."),
+      B("Zuerst ___ eingekauft und dann gekocht.", "habe ich", "ich habe", "Zuerst", "*Zuerst* ocupa la posición 1: *habe ich*.", ["dann"]),
+      A("___ am Samstag Fußball gespielt.", "Wir haben", "Haben wir", "am Samstag", "*am Samstag* va en el medio, así que la posición 1 es para el sujeto: *Wir haben*."),
+      B("Am Samstag ___ Fußball gespielt.", "haben wir", "wir haben", "Am Samstag", "*Am Samstag* son dos palabras, pero una sola pieza: ocupa la posición 1 y sigue el verbo."),
+      A("Ich habe Anna gesucht, aber ___ geschlafen.", "sie hat", "hat sie", "aber", "*aber* no cuenta como posición: *sie hat*."),
+      B("Am Abend ___ lange ferngesehen.", "hat sie", "sie hat", "Am Abend", "*Am Abend* ocupa la posición 1: primero *hat* y después *sie*."),
+      A("Max hat eine Stunde gewartet, und ___ gearbeitet.", "Paul hat", "hat Paul", "und", "Después de *und* arranca otra oración: sujeto en la posición 1 y verbo en la 2."),
+      B("Letzte Woche ___ einen Ausflug gemacht.", "hat Paul", "Paul hat", "Letzte Woche", "*Letzte Woche* ocupa la posición 1: *hat* va antes que *Paul*."),
+      A("___ den Film schon gesehen.", "Ich habe", "Habe ich", "den Film", "*den Film* está después del verbo, en su lugar de siempre: el sujeto abre la oración."),
+      B("Den Film ___ schon gesehen.", "habe ich", "ich habe", "Den Film", "Si lo que abre es el objeto (*Den Film*), el sujeto también pasa detrás del verbo."),
+      A("Gestern habe ich gekocht, und ___ aufgeräumt.", "ihr habt", "habt ihr", "und", "*Gestern* mandaba en la primera oración. Después de *und* empieza otra, con su sujeto adelante."),
+      B("Um acht Uhr ___ Brot gekauft und gefrühstückt.", "haben wir", "wir haben", "Um acht Uhr", "La hora entera (*Um acht Uhr*) es una sola pieza en la posición 1: sigue *haben*."),
+      A("Er hat viel geschrieben, aber ___ nichts verstanden.", "ich habe", "habe ich", "aber", "*aber* no mueve nada: *ich habe*."),
+      B("Danach ___ Paul angerufen.", "habe ich", "ich habe", "Danach", "*Danach* (después de eso) es un adverbio y ocupa la posición 1: *habe ich*."),
+      A("___ heute zwei Stunden gelernt.", "Wir haben", "Haben wir", "heute", "*heute* va después del verbo: la posición 1 es del sujeto. Con *Haben wir* sería una pregunta."),
+      B("Heute ___ zwei Stunden gelernt.", "haben wir", "wir haben", "Heute", "*Heute* abre la oración: el verbo sigue segundo y *wir* pasa detrás.")
     ] },
 
     // Semana 12: movimiento de un lugar a otro o cambio de estado → sein
@@ -1046,6 +1223,56 @@
       B("Vor Gericht sprach der Fahrer selbst: Er ___ die Ampel nicht gesehen haben.", "will", "soll", "sprach der Fahrer selbst", "Habla el propio conductor → *will*: dice que no vio el semáforo.")
     ] },
 
+    // Semana 38: el estilo nominal contra el verbal.  La preposición lleva
+    // un sustantivo; la conjunción, una oración entera con su verbo al final.
+    { id: "nachnachdem", week: 38, title: "nach o nachdem", sub: "¿sigue solo un sustantivo (nach, vor) o una oración con su verbo al final (nachdem, bevor)?", items: [
+      A("___ der Auswertung der Daten veröffentlichten die Forscher das Ergebnis.", "Nach", "Nachdem", "der Auswertung", "Detrás hay un sustantivo en dativo (*der Auswertung*) y enseguida el verbo principal: estilo nominal, *nach*."),
+      B("___ die Forscher die Daten ausgewertet hatten, veröffentlichten sie das Ergebnis.", "Nachdem", "Nach", "ausgewertet hatten", "Hay sujeto y verbo al final (*ausgewertet hatten*): es una oración, y la abre *nachdem*."),
+      A("Kurz ___ der Entdeckung begann die Herstellung des Medikaments.", "nach", "nachdem", "der Entdeckung", "*der Entdeckung* es un sustantivo en dativo, sin verbo propio (*begann* es el principal): *kurz nach*."),
+      B("Kurz ___ man das Mittel entdeckt hatte, begann die Herstellung.", "nachdem", "nach", "entdeckt hatte", "*man … entdeckt hatte* es una oración con su verbo al final: *kurz nachdem*."),
+      A("___ der Zulassung wird das Medikament an Patienten getestet.", "Vor", "Bevor", "der Zulassung", "*der Zulassung* es un sustantivo en dativo: *vor*. Con verbo sería *bevor es zugelassen wird*."),
+      B("___ das Medikament zugelassen wird, testet man es an Patienten.", "Bevor", "Vor", "zugelassen wird", "*zugelassen wird* cierra una subordinada: la abre *bevor*, no *vor*."),
+      A("___ dem Anstieg der Temperatur musste man die Messung wiederholen.", "Nach", "Nachdem", "dem Anstieg", "*dem Anstieg* es *steigen* hecho sustantivo, en dativo: *nach*."),
+      B("___ die Temperatur im Labor gestiegen war, musste man die Messung wiederholen.", "Nachdem", "Nach", "gestiegen war", "*gestiegen war* es un verbo conjugado al final: *nachdem*."),
+      A("___ einer langen Untersuchung der Proben wurde der Versuch beendet.", "Nach", "Nachdem", "einer langen Untersuchung", "Un sustantivo con su adjetivo, en dativo: *nach*. Lo que sigue (*wurde*) ya es la principal."),
+      B("___ man die Proben lange untersucht hatte, wurde der Versuch beendet.", "Nachdem", "Nach", "untersucht hatte", "*man … untersucht hatte*: sujeto y verbo al final → *nachdem*."),
+      A("Die Wissenschaftler diskutieren ___ jeder Messung über das Ergebnis.", "nach", "nachdem", "jeder Messung", "*jeder Messung* es solo un sustantivo en dativo: *nach*."),
+      B("Die Wissenschaftler diskutieren lange, ___ sie ein Ergebnis veröffentlichen.", "bevor", "vor", "veröffentlichen", "Después de la coma hay sujeto (*sie*) y verbo al final (*veröffentlichen*): *bevor*.", ["sie"]),
+      A("___ Beginn der Messung muss das Gerät gereinigt werden.", "Vor", "Bevor", "Beginn", "*Beginn* es el sustantivo de *beginnen*, acá sin artículo: *vor Beginn*. El *muss* es de la principal."),
+      B("___ die Messung beginnt, muss das Gerät gereinigt werden.", "Bevor", "Vor", "beginnt", "*beginnt*, con minúscula y *-t*, es verbo: hay una oración y va *bevor*."),
+      A("___ der Veröffentlichung des Berichts, der viele Fehler enthielt, trat der Direktor zurück.", "Nach", "Nachdem", "der Veröffentlichung", "*enthielt* es el verbo de la relativa (*der viele Fehler enthielt*), no de lo que abre la frase: ahí hay solo un sustantivo, *nach*."),
+      B("___ der Bericht, der viele Fehler enthielt, veröffentlicht worden war, trat der Direktor zurück.", "Nachdem", "Nach", "veröffentlicht worden war", "Sacá la relativa del medio y queda *der Bericht … veröffentlicht worden war*: una oración, *nachdem*.", ["enthielt"]),
+      A("Erst ___ Abschluss der Forschung darf die Firma das Mittel verkaufen.", "nach", "nachdem", "Abschluss", "*Abschluss* (de *abschließen*) es un sustantivo: *erst nach Abschluss*. El *darf* es de la principal."),
+      B("Erst ___ die Forschung abgeschlossen ist, darf die Firma das Mittel verkaufen.", "nachdem", "nach", "abgeschlossen ist", "*abgeschlossen ist* cierra la subordinada: *erst nachdem*."),
+      A("Der Verbrauch ist ___ der Einführung der neuen Technik deutlich gesunken.", "nach", "nachdem", "der Einführung", "*der Einführung* va en dativo y no tiene verbo propio: *nach*. *ist … gesunken* es la principal."),
+      B("Der Verbrauch sank deutlich, ___ man die neue Technik eingeführt hatte.", "nachdem", "nach", "eingeführt hatte", "*man … eingeführt hatte*: hay verbo al final → *nachdem*.", ["man"])
+    ] },
+
+    // Semana 38: al nominalizar, el adverbio se vuelve adjetivo y se declina.
+    // Con un participio delante del sustantivo (semanas 33 y 36), no.
+    { id: "schnellschnelle", week: 38, title: "schnell o schnelle", sub: "¿dice cómo es la acción o el adjetivo (schnell, sin terminación) o describe a un sustantivo que sigue (schnelle, schneller…)?", items: [
+      A("Die Preise steigen seit einem Jahr ___.", "schnell", "schnelle", "steigen", "Dice cómo **suben**: acompaña al verbo (*steigen*) y no lleva terminación."),
+      B("Der ___ Anstieg der Preise überrascht die Forscher.", "schnelle", "schnell", "Anstieg", "El verbo se volvió sustantivo (*der Anstieg*), y el adverbio, adjetivo: *der schnelle Anstieg*.", ["der"]),
+      A("Die Temperatur ist in zwei Stunden ___ gestiegen.", "stark", "starke", "gestiegen", "*stark gestiegen*: dice cuánto subió, con el verbo. Sin terminación."),
+      B("Ein ___ Anstieg der Temperatur zerstört die Probe.", "starker", "stark", "Anstieg", "Delante de *Anstieg* se declina: *ein* no muestra el masculino, lo muestra el adjetivo, *starker*."),
+      A("Die Daten wurden im Labor ___ ausgewertet.", "sorgfältig", "sorgfältige", "ausgewertet", "Dice cómo los analizaron (*ausgewertet*): adverbio, sin terminación."),
+      B("Für eine ___ Auswertung der Daten braucht man Zeit.", "sorgfältige", "sorgfältig", "Auswertung", "*Auswertung* es un sustantivo femenino: *eine sorgfältige Auswertung*."),
+      A("Das ist eine ___ wachsende Stadt.", "schnell", "schnelle", "wachsende", "La que describe a *Stadt* es *wachsende*; *schnell* dice cómo crece y queda sin terminación. Ojo: que haya un sustantivo después no alcanza."),
+      B("Das ___ Wachstum der Stadt bringt auch Probleme.", "schnelle", "schnell", "Wachstum", "Acá sí describe al sustantivo (*das Wachstum*): *das schnelle Wachstum*."),
+      A("Die Firma hat ___ auf die Kritik reagiert.", "ruhig", "ruhige", "reagiert", "Cómo reaccionó (*reagiert*): con el verbo, sin terminación.", ["die"]),
+      B("Die ___ Reaktion der Firma auf die Kritik war klug.", "ruhige", "ruhig", "Reaktion", "*reagieren* pasó a *die Reaktion*: el adverbio se vuelve adjetivo, *die ruhige Reaktion*.", ["die"]),
+      A("Das neue Gerät arbeitet sehr ___.", "genau", "genaue", "arbeitet", "Dice cómo **trabaja** (*arbeitet*), no cómo es el aparato: sin terminación."),
+      B("Nur eine ___ Messung führt zu einem sicheren Ergebnis.", "genaue", "genau", "Messung", "Delante de *Messung*, femenino: *eine genaue Messung*."),
+      A("Die Untersuchung der Proben war sehr ___.", "gründlich", "gründliche", "war", "Después de *sein* (*war*), el adjetivo no se declina, aunque hable de un sustantivo."),
+      B("Nach einer ___ Untersuchung der Proben war alles klar.", "gründlichen", "gründlich", "Untersuchung", "Delante de *Untersuchung* y en dativo, tras *einer*: *gründlichen*."),
+      A("Der Verbrauch von Strom ist ___ zurückgegangen.", "deutlich", "deutliche", "zurückgegangen", "*deutlich zurückgegangen*: cuánto bajó. Va con el verbo, sin terminación."),
+      B("Der ___ Rückgang des Verbrauchs ist ein Fortschritt.", "deutliche", "deutlich", "Rückgang", "*zurückgehen* → *der Rückgang*; el adverbio → *der deutliche Rückgang*."),
+      A("Der Impfstoff wurde ___ entwickelt.", "erfolgreich", "erfolgreiche", "entwickelt", "Cómo lo desarrollaron (*entwickelt*): adverbio, sin terminación."),
+      B("Die ___ Entwicklung des Impfstoffs dauerte zwei Jahre.", "erfolgreiche", "erfolgreich", "Entwicklung", "*entwickeln* → *die Entwicklung*; *erfolgreich* pasa a adjetivo y suma la *-e*."),
+      A("Die ___ entwickelte Methode spart viel Zeit.", "neu", "neue", "entwickelte", "*neu* va con *entwickelte*: «recién desarrollado». El participio lleva la terminación; el adverbio, no."),
+      B("Die ___ Methode spart viel Zeit.", "neue", "neu", "Methode", "Sin participio en el medio, describe directamente a *Methode*: *die neue Methode*.")
+    ] },
+
     // Semana 48: en castellano, casi todo es «de» (orgulloso de, dependiente
     // de, ganas de); en alemán hay que saber cuál.
     { id: "aufvon", week: 48, title: "auf o von", sub: "«orgulloso de, dependiente de, ganas de»: ¿la palabra pide auf (stolz) o von (abhängig)?", items: [
@@ -1069,6 +1296,106 @@
       B("___ wem bist du finanziell abhängig?", "Von", "Auf", "abhängig", "*abhängig von* + dativo: *von wem?* Con *auf* sería *auf wen?*", ["wem"]),
       A("Ihre Lust ___ neue Reisen ist riesig.", "auf", "von", "Lust", "*die Lust auf* + acusativo: las ganas **de** viajar."),
       B("Er träumt immer noch ___ einem Haus am Meer.", "von", "auf", "träumt", "«Soñar con» es *träumen von* + dativo.", ["einem", "Haus"])
+    ] },
+
+    // Semana 49: sein + zu es pasivo (se puede, se debe); haben + zu, activo
+    // (tener que).  De los dos lados hay un infinitivo con zu.
+    { id: "istzuhatzu", week: 49, title: "ist … zu o hat … zu", sub: "¿el sujeto recibe la acción (ist zu: se puede, se debe) o la tiene que hacer (hat zu)?", items: [
+      A("Die Arbeit ___ bis Juni abzugeben.", "ist", "hat", "Die Arbeit", "El trabajo no entrega nada: **es entregado**. *ist abzugeben* = *muss abgegeben werden*."),
+      B("Die Studierenden ___ die Arbeit bis Juni abzugeben.", "haben", "sind", "Die Studierenden", "Los que entregan son ellos (*die Studierenden*): *haben … abzugeben* = *müssen … abgeben*.", ["Arbeit"]),
+      A("Dieser Befund ___ nicht leicht zu erklären.", "ist", "hat", "Dieser Befund", "Al hallazgo lo explican otros: *ist zu erklären* = *kann erklärt werden*."),
+      B("Der Autor ___ seine Quellen vollständig anzugeben.", "hat", "ist", "Der Autor", "El que cita es *der Autor*, y *seine Quellen* es lo que cita: *hat … anzugeben* = *muss … angeben*.", ["seine", "Quellen"]),
+      A("Die Quellen ___ vollständig anzugeben.", "sind", "haben", "Die Quellen", "Las fuentes son citadas, no citan: *sind anzugeben* = *müssen angegeben werden*."),
+      B("Alle Teilnehmenden ___ den Fragebogen bis Freitag auszufüllen.", "haben", "sind", "Alle Teilnehmenden", "Los que completan son *alle Teilnehmenden*: activo, *haben … auszufüllen*.", ["Fragebogen"]),
+      A("Der Fragebogen ___ bis Freitag auszufüllen.", "ist", "hat", "Der Fragebogen", "Al cuestionario lo completa alguien que no se nombra: *ist auszufüllen*."),
+      B("Wer an der Studie teilnimmt, ___ sich vorher anzumelden.", "hat", "ist", "Wer", "El que se inscribe es el sujeto, *wer …*: *hat sich anzumelden* = *muss sich anmelden*.", ["teilnimmt", "sich"]),
+      A("Es ___ davon auszugehen, dass die Zahlen stimmen.", "ist", "hat", "Es", "Nadie hace la acción: el sujeto es un *es* vacío. *Es ist davon auszugehen* = hay que partir de la base."),
+      B("Du ___ hier nichts zu sagen.", "hast", "bist", "Du", "El que habla (o no) sos vos: *du hast nichts zu sagen*. *ist* sería para lo dicho: *Dazu ist nichts zu sagen*.", ["nichts"]),
+      A("In diesem Fall ___ zwei Ursachen zu unterscheiden.", "sind", "haben", "zwei Ursachen", "El sujeto está detrás, *zwei Ursachen*, y es lo que se distingue: *sind zu unterscheiden*."),
+      B("In diesem Fall ___ wir zwei Ursachen zu unterscheiden.", "haben", "sind", "wir", "Ahora el sujeto es *wir*, que distingue; *zwei Ursachen* pasa a objeto: *haben … zu unterscheiden*.", ["zwei", "Ursachen"]),
+      A("Das Gerät ___ nach jedem Versuch zu reinigen.", "ist", "hat", "Das Gerät", "El aparato es limpiado: *ist zu reinigen* = *muss gereinigt werden*."),
+      B("Der Assistent ___ das Gerät nach jedem Versuch zu reinigen.", "hat", "ist", "Der Assistent", "El que limpia es *der Assistent*: *hat … zu reinigen* = *muss … reinigen*.", ["Gerät"]),
+      A("Die Ergebnisse ___ mit Vorsicht zu lesen.", "sind", "haben", "Die Ergebnisse", "Los resultados no leen: se leen. *sind zu lesen* = *müssen gelesen werden*."),
+      B("Die Forscher ___ die Ergebnisse bis Ende Mai vorzulegen.", "haben", "sind", "Die Forscher", "Los que presentan son *die Forscher*: *haben … vorzulegen*.", ["Ergebnisse"]),
+      A("Diese Hypothese ___ durch weitere Daten zu belegen.", "ist", "hat", "Diese Hypothese", "La hipótesis es respaldada **por** los datos (*durch weitere Daten*): sentido pasivo, *ist*.", ["durch"]),
+      B("Wir ___ noch viele Fragen zu klären.", "haben", "sind", "Wir", "Los que aclaran somos nosotros (*wir*): *haben … zu klären*.", ["viele", "Fragen"]),
+      A("Viele Fragen ___ noch zu klären.", "sind", "haben", "Viele Fragen", "Las preguntas no aclaran nada: quedan por aclarar. *sind … zu klären*."),
+      B("Die Autorin ___ zu der Kritik Stellung zu nehmen.", "hat", "ist", "Die Autorin", "La que opina es *die Autorin*: *hat Stellung zu nehmen* = *muss Stellung nehmen*.", ["Stellung"])
+    ] },
+
+    // Semana 50: was retoma toda la oración (o alles, nichts, das Beste);
+    // das, un sustantivo neutro.  Del lado de was no hay ningún neutro cerca.
+    { id: "wasdas", week: 50, title: "was o das", sub: "¿«lo cual, lo que» (retoma toda la oración, o alles, nichts, das Beste) o «que» (retoma un sustantivo neutro)?", items: [
+      A("Er kommt nie pünktlich, ___ alle sehr nervt.", "was", "das", "kommt nie pünktlich", "No molesta una cosa, molesta que nunca llegue a horario: retoma toda la oración → *was*."),
+      B("Das Kapitel, ___ mich am meisten überzeugt hat, ist das letzte.", "das", "was", "Das Kapitel", "«El capítulo que…»: retoma un sustantivo neutro, *das Kapitel* → *das*."),
+      A("Die Mieten steigen seit Jahren, ___ viele Familien belastet.", "was", "das", "Die Mieten steigen", "«Lo cual pesa sobre muchas familias»: retoma el hecho entero → *was*. *Die Mieten* es plural y no podría ser *das*."),
+      B("Das Thema, ___ der Artikel behandelt, ist sehr aktuell.", "das", "was", "Das Thema", "Retoma *das Thema*, neutro aunque termine en *-a* → *das*."),
+      A("Alles, ___ die Autorin schreibt, ist gut belegt.", "was", "das", "Alles", "Después de *alles* va *was*: «todo lo que»."),
+      B("Jedes Argument, ___ die Autorin nennt, ist gut belegt.", "das", "was", "Jedes Argument", "Hay un sustantivo neutro, *Argument*: «cada argumento que» → *das*."),
+      A("In dem Text steht nichts, ___ wir nicht schon wussten.", "was", "das", "nichts", "Después de *nichts* va *was*: «nada que»."),
+      B("Der Text nennt kein Beispiel, ___ wir nicht schon kannten.", "das", "was", "kein Beispiel", "Retoma *Beispiel*, un sustantivo neutro → *das*, aunque esté negado."),
+      A("Das Beste, ___ man jetzt tun kann, ist warten.", "was", "das", "Das Beste", "*Das Beste* no nombra una cosa: es «lo mejor». Con un superlativo sin sustantivo va *was*."),
+      B("Das beste Buch, ___ ich dieses Jahr gelesen habe, hat nur hundert Seiten.", "das", "was", "Buch", "El superlativo acá acompaña a un sustantivo, *Buch*, neutro: «el mejor libro que» → *das*.", ["beste"]),
+      A("Sie hat die Prüfung bestanden, ___ niemand erwartet hatte.", "was", "das", "bestanden", "Lo que nadie esperaba es que aprobara: toda la oración → *was*. *die Prüfung* es femenino y pediría *die*.", ["Prüfung"]),
+      B("Das Ergebnis, ___ niemand erwartet hatte, überraschte sogar die Forscher.", "das", "was", "Das Ergebnis", "Lo inesperado es *das Ergebnis*, un neutro con nombre → *das*."),
+      A("Die Autorin hat ihre These zurückgenommen, ___ viele überrascht hat.", "was", "das", "zurückgenommen", "Sorprendió que la retirara: retoma toda la oración → *was*. *ihre These* pediría *die*.", ["These"]),
+      B("Ich suche ein Fazit, ___ den ganzen Text in einem Satz wiedergibt.", "das", "was", "ein Fazit", "«Una conclusión que resuma el texto»: retoma *das Fazit* → *das*."),
+      A("Vieles, ___ in dem Artikel steht, stimmt leider nicht.", "was", "das", "Vieles", "Después de *vieles* (muchas cosas, sin nombrarlas) va *was*, como después de *alles*."),
+      B("Ein Detail, ___ in dem Artikel fehlt, ist der Preis.", "das", "was", "Ein Detail", "*Das Detail* es un sustantivo neutro: «un detalle que» → *das*."),
+      A("Der Autor nennt keine Quellen, ___ ich problematisch finde.", "was", "das", "nennt keine Quellen", "Lo problemático es que no las nombre: toda la oración → *was*."),
+      B("Ein Problem, ___ der Autor nicht nennt, sind die Kosten.", "das", "was", "Ein Problem", "Retoma *das Problem*, que es neutro aunque «el problema» sea masculino → *das*."),
+      A("Das Wichtigste, ___ ich aus dem Text gelernt habe, steht im Fazit.", "was", "das", "Das Wichtigste", "«Lo más importante que…»: superlativo sin sustantivo → *was*."),
+      B("Das Wort, ___ ich nicht verstanden habe, steht im dritten Absatz.", "das", "was", "Das Wort", "Retoma una palabra concreta, *das Wort* → *das*.")
+    ] },
+
+    // Semana 51: los falsos amigos de la lección, cada uno contra la palabra
+    // que de verdad significa lo que parece.  k = 0: la parecida es la buena.
+    { id: "firmaunterschrift", week: 51, title: "Firma o Unterschrift", sub: "falsos amigos: ¿sirve la palabra que se parece a la nuestra, o la otra?", items: [
+      A("Meine ___ hat dreihundert Mitarbeiter.", "Firma", "Unterschrift", "Mitarbeiter", "La que tiene empleados es la empresa: *die Firma*. Lo que ponés al pie es *die Unterschrift*."),
+      B("Bitte setzen Sie Ihre ___ mit dem blauen Stift unter den Vertrag.", "Unterschrift", "Firma", "unter den Vertrag", "Lo que va abajo del contrato es la firma: *die Unterschrift*. *Die Firma* es la empresa.", ["Stift", "blauen"]),
+      A("Mein Opa ist fünfundsechzig und geht jetzt in ___.", "Rente", "Einkommen", "fünfundsechzig", "*in Rente gehen* = jubilarse. La renta, lo que uno gana, es *das Einkommen*.", ["Opa", "geht"]),
+      B("Mit zwei Jobs hat Lisa jetzt ein gutes ___.", "Einkommen", "Rente", "zwei Jobs", "Lo que ganás trabajando es *das Einkommen*. *Die Rente* es la jubilación.", ["gutes"]),
+      A("Nach der Grundschule geht Max aufs ___ und macht später das Abitur.", "Gymnasium", "Fitnessstudio", "Abitur", "*Das Gymnasium* es el secundario que termina con el *Abitur*; ahí no se levantan pesas.", ["Grundschule"]),
+      B("Nach der Arbeit geht Max ins ___ und trainiert eine Stunde.", "Fitnessstudio", "Gymnasium", "trainiert", "Se entrena en *das Fitnessstudio*. *Das Gymnasium* es una escuela."),
+      A("Die Rechnungen liegen in der blauen ___ auf dem Schreibtisch.", "Mappe", "Landkarte", "Rechnungen", "Las facturas se guardan en una carpeta: *die Mappe*. El mapa es *die Landkarte*.", ["Schreibtisch", "liegen"]),
+      B("Auf dieser ___ sieht man alle Flüsse und Berge.", "Landkarte", "Mappe", "Flüsse und Berge", "Ríos y montañas se ven en un mapa: *die Landkarte*. *Die Mappe* es la carpeta."),
+      A("Bezahlbare Wohnungen sind in München ___: Man sucht monatelang.", "rar", "seltsam", "sucht monatelang", "Se buscan durante meses porque hay pocas: *rar* = escaso. «Raro» es *seltsam*."),
+      B("Er redet mit seinen Schuhen. Das finde ich ziemlich ___.", "seltsam", "rar", "mit seinen Schuhen", "Hablar con los zapatos es raro, extraño: *seltsam*. *rar* es «escaso».", ["redet"]),
+      A("Die Firma kann ihre Schulden nicht zahlen und meldet ___ an.", "Konkurs", "Wettbewerb", "Schulden", "Con deudas que no se pueden pagar llega la quiebra: *Konkurs anmelden*. El concurso es *der Wettbewerb*.", ["zahlen", "meldet"]),
+      B("Beim ___ hat ihr Lied den ersten Preis gewonnen.", "Wettbewerb", "Konkurs", "den ersten Preis", "Donde se ganan premios es un concurso: *der Wettbewerb*. *Der Konkurs* es la quiebra.", ["gewonnen"]),
+      A("Ich habe am Dienstag um zehn einen ___ beim Zahnarzt.", "Termin", "Begriff", "beim Zahnarzt", "Con el dentista tenés un turno: *der Termin*. Un término, una palabra, es *der Begriff*.", ["Dienstag", "zehn"]),
+      B("Diglossie ist ein ___ aus der Sprachwissenschaft.", "Begriff", "Termin", "Sprachwissenschaft", "Es un término de la lingüística: *der Begriff*. *Der Termin* es la cita, el turno.", ["Diglossie"]),
+      A("Unsere ___ verkauft das gleiche Produkt viel billiger.", "Konkurrenz", "Publikum", "verkauft", "Los que venden lo mismo son la competencia: *die Konkurrenz*. La concurrencia es *das Publikum*.", ["Produkt", "billiger", "gleiche"]),
+      B("Nach dem Konzert klatschte das ganze ___ zehn Minuten lang.", "Publikum", "Konkurrenz", "klatschte", "La que aplaude es la concurrencia, el público: *das Publikum*. *Die Konkurrenz* es la competencia.", ["Konzert"]),
+      A("Während der Vorlesung macht sie sich viele ___.", "Notizen", "Nachrichten", "Vorlesung", "En clase se toman apuntes: *sich Notizen machen*. Las noticias son *die Nachrichten*.", ["macht", "sich"]),
+      B("Um acht Uhr sehen wir im Fernsehen die ___.", "Nachrichten", "Notizen", "Fernsehen", "En la tele se ven las noticias: *die Nachrichten*. *Die Notizen* son los apuntes.", ["sehen"]),
+      A("Beim Gericht liegt über ihn eine dicke ___ mit allen Dokumenten.", "Akte", "Protokoll", "mit allen Dokumenten", "Todos los papeles de un caso, juntos, son el expediente: *die Akte*. El acta de una reunión es *das Protokoll*.", ["Gericht", "dicke"]),
+      B("Wer schreibt heute das ___ der Sitzung?", "Protokoll", "Akte", "der Sitzung", "De una reunión se escribe el acta: *das Protokoll*. *Die Akte* es el expediente.", ["schreibt"])
+    ] },
+
+    // Semana 52: la n-Deklination, uno de los tres chequeos del examen.
+    // Todo en singular; el orden de la oración no siempre ayuda.
+    { id: "kollegekollegen", week: 52, title: "Kollege o Kollegen", sub: "uno solo, de los que suman -n o -en: ¿es el sujeto (der Kollege) o está en otro caso (den, dem, des Kollegen)?", items: [
+      A("Unser neuer ___ kommt aus Zürich.", "Kollege", "Kollegen", "Unser neuer", "*Unser neuer* es nominativo: es el sujeto, y va la forma del diccionario, *Kollege*."),
+      B("Kennst du schon unseren neuen ___?", "Kollegen", "Kollege", "unseren neuen", "*unseren neuen* es acusativo: fuera del nominativo suma *-n*, *Kollegen*. Sigue siendo uno solo."),
+      A("Heute kommt ___ Weber später.", "Herr", "Herrn", "kommt", "El que llega (*kommt*) es *Herr Weber*: sujeto, aunque vaya detrás del verbo."),
+      B("Haben Sie heute schon mit ___ Weber gesprochen?", "Herrn", "Herr", "mit", "*mit* pide dativo, y *Herr* también es de este grupo: *mit Herrn Weber*."),
+      A("Der ___ fragt den Arzt nach dem Ergebnis.", "Patient", "Patienten", "Der", "*Der* es nominativo: el que pregunta es el paciente, *der Patient*.", ["fragt"]),
+      B("Der Arzt fragt den ___ nach seinen Schmerzen.", "Patienten", "Patient", "den", "*den* es acusativo: al paciente le preguntan, *den Patienten*."),
+      A("Neben mir wohnt ein sehr netter ___.", "Nachbar", "Nachbarn", "ein sehr netter", "*ein netter*, con *-er*, es nominativo: el sujeto está al final y no suma nada, *Nachbar*."),
+      B("Das Auto meines ___ steht vor der Tür.", "Nachbarn", "Nachbar", "meines", "*meines* es genitivo: *meines Nachbarn*, con *-n* y sin *-s*."),
+      A("Sein ___ fällt mir einfach nicht ein.", "Name", "Namen", "Sein", "*Sein*, sin terminación, es nominativo: lo que no se me ocurre es el sujeto, *sein Name*.", ["fällt"]),
+      B("Ich kann mir seinen ___ einfach nicht merken.", "Namen", "Name", "seinen", "*seinen* es acusativo: *seinen Namen*. *Der Name* es de los que suman *-n* sin ser una persona."),
+      A("Als ___ hatte er wenig Geld.", "Student", "Studenten", "er", "*Als* + profesión va en el caso de quien se habla: *er*, el sujeto → nominativo, *als Student*."),
+      B("Dem ___ fehlen noch zwei Punkte.", "Studenten", "Student", "Dem", "*Dem* es dativo: *fehlen* dice a quién le falta algo, *dem Studenten*. Estar primero no lo hace sujeto."),
+      A("Wenn der ___ zufrieden ist, kommt er wieder.", "Kunde", "Kunden", "der", "*der* es nominativo, y después lo retoma *er*: el sujeto, *der Kunde*.", ["ist", "kommt"]),
+      B("Wegen eines ___ musste das Geschäft länger offen bleiben.", "Kunden", "Kunde", "eines", "*wegen* + genitivo: *eines Kunden*, con *-n* y no con *-s*.", ["Wegen"]),
+      A("Kein ___ ist perfekt, auch du nicht.", "Mensch", "Menschen", "Kein", "*Kein*, sin terminación, es nominativo: *kein Mensch*.", ["ist"]),
+      B("Ohne einen ___, der mir hilft, schaffe ich die Prüfung nicht.", "Menschen", "Mensch", "einen", "*ohne* pide acusativo: *einen Menschen*. El *der* que sigue es de la relativa y no cambia nada acá.", ["Ohne"]),
+      A("Den Vertrag hat der neue ___ unterschrieben.", "Präsident", "Präsidenten", "der neue", "Lo que abre es el objeto (*Den Vertrag*); el que firma es *der neue Präsident*, nominativo."),
+      B("Den neuen ___ haben die meisten nicht gewählt.", "Präsidenten", "Präsident", "Den neuen", "Está primero, pero *Den neuen* es acusativo: al presidente no lo votaron. *Den Präsidenten*."),
+      A("Gestern hat mich ein ___ nach dem Weg gefragt.", "Tourist", "Touristen", "ein", "*ein* es nominativo: el que preguntó es el turista; *mich* es el objeto.", ["mich"]),
+      B("Gestern habe ich einem ___ den Weg erklärt.", "Touristen", "Tourist", "einem", "*einem* es dativo: le expliqué a él, *einem Touristen*.")
     ] }
   ];
 
