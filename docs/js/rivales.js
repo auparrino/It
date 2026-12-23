@@ -197,7 +197,8 @@
     var key = RV.marks ? low : fold, no = {}; no[key(l)] = 1;
     (o.not || []).forEach(function (x) { no[key(x)] = 1; });
     var up = String(word).charAt(0) !== l.charAt(0);
-    var same = (DR.same || []).concat(RV.alike || []).filter(function (g) { return g.indexOf(l) >= 0; });
+    // what means the same as the answer, or as any other answer that is right (tuttavia, invece: mentre)
+    var same = (DR.same || []).concat(RV.alike || []).filter(function (g) { return g.indexOf(l) >= 0 || (o.not || []).some(function (x) { return g.indexOf(low(x)) >= 0; }); });
     var push = function (f) {
       f = low(f).trim();
       if (/'$/.test(f) && !/'$/.test(l)) return;             // «l'» only against another elision
