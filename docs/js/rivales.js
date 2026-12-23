@@ -221,7 +221,8 @@
     var seen = function (f) { return !o.week || !FIRST[low(f)] || FIRST[low(f)] <= o.week; };
     // the infinitive is written beside the gap: the tenses of that verb, not «é / está»
     if (o.verb && l.indexOf(" ") < 0 && isVerb(l)) pairs = closed = [];
-    var noun = !!NOUNS[l] && !o.verb;
+    // (where nouns take a capital, one without it is not a noun: wart, of sein)
+    var noun = !!NOUNS[l] && !o.verb && !(RV.capitals && !up && isVerb(l));
     var vf = pairs.length || closed.length || noun ? null : verbForms(l, o);
     shuffle(pairs, rnd).filter(seen).forEach(push);
     if (closed.length && l.indexOf(" ") < 0) shuffle(closed.filter(function (f) { return f.indexOf(" ") < 0 && seen(f); }), rnd).sort(function (a, b) { return Math.abs(a.length - l.length) - Math.abs(b.length - l.length); }).forEach(push);
@@ -251,7 +252,8 @@
       // a noun, an adjective: its other endings, and never the form of a verb
       var fam = (RV.paradigm && adjective(l) && RV.paradigm(l, real)) || [];
       fam.concat(shuffle(family(l), rnd).sort(function (a, b) { return lev(fold(a), fold(l)) - lev(fold(b), fold(l)); }))
-        .filter(function (f) { return seen(f) && (NOUNS[f] || !isVerb(f)); }).forEach(push);
+        // («wart», of sein, is not a form of warten)
+        .filter(function (f) { return seen(f) && (NOUNS[f] || !isVerb(f)) && (noun || !isVerb(l)); }).forEach(push);
     }
     return out.slice(0, n);
   }

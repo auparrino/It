@@ -14,6 +14,19 @@
   "use strict";
   var D = root.VERBOS_DATA || { personas: [], tiempos: [], verbos: [] }, H = null;
 
+  /* Italian and Portuguese bring no tables: the conjugator of the language
+     (coniugatore.js) makes them, so there is one place where a form is written. */
+  (function () {
+    var C = root.Conj;
+    if (!C || !C.conjugate) return;
+    D.verbos.forEach(function (x) {
+      if (x.f) return;
+      x.f = {};
+      D.tiempos.forEach(function (t) {
+        try { var f = C.conjugate(x.v, t.id); if (f && f.some(Boolean)) x.f[t.id] = f.map(function (y) { return y || ""; }); } catch (e) { /* a tense this verb has not */ }
+      });
+    });
+  })();
   function byId(v) { return D.verbos.filter(function (x) { return x.v === v; })[0] || null; }
   function tiempo(id) { return D.tiempos.filter(function (t) { return t.id === id; })[0] || null; }
   function abiertos(week) { return D.verbos.filter(function (x) { return x.week <= (week || 1); }); }
