@@ -340,7 +340,8 @@ LESSONS = {
          ["*Proclamada* a República, a família imperial partiu para o exílio.", "Proclamada la República, la familia imperial partió al exilio."]],
   "tip": "Leela como «una vez que»: *uma vez terminada a reunião*."},
 
- {"h": "El participio concuerda con su sujeto",
+ {"q": [{"prompt": "«Hechas las cuentas, sobró poco.»", "stem": "___ as contas, sobrou pouco.", "answer": "Feitas", "options": ["Feitas", "Feita", "Feito"]}, {"prompt": "«Resuelto el problema, seguimos.»", "stem": "___ o problema, continuamos.", "answer": "Resolvido", "options": ["Resolvido", "Resolvida", "Resolvendo"]}, {"prompt": "«Abiertos los portones, entró la gente.»", "stem": "___ os portões, o povo entrou.", "answer": "Abertos", "options": ["Abertos", "Abertas", "Aberto"]}],
+  "h": "El participio concuerda con su sujeto",
   "r": "El participio concuerda en género y número con el sustantivo que "
        "sigue: *feitas as contas*, *abertas as inscrições*.",
   "table": {"head": ["Masc. sing.", "Fem. sing.", "Masc. pl.", "Fem. pl."],
@@ -551,7 +552,8 @@ LESSONS = {
  {"h": "Formá la palabra", "blocks": [8]},
 ],
 "blocks": [
- {"h": "-dade, -eza, -ice, -ura",
+ {"q": [{"prompt": "De «triste» sale el sustantivo…", "answer": "tristeza", "options": ["tristeza", "tristura", "tristice"]}, {"prompt": "De «rápido» sale el sustantivo…", "answer": "rapidez", "options": ["rapidez", "rapideza", "rapidice"]}, {"prompt": "«Que ___ esse trânsito!» (de chato)", "answer": "chatice", "options": ["chatice", "chateza", "chatura"]}],
+  "h": "-dade, -eza, -ice, -ura",
   "r": "De un adjetivo salen sustantivos abstractos: *feliz → felicidade*, "
        "*belo → beleza*, *velho → velhice*, *louco → loucura*.",
   "table": {"head": ["Sufijo", "Ejemplos", "Español"],

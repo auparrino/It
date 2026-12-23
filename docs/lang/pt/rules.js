@@ -347,6 +347,17 @@
        articles of the same number, the other forms of a contraction (no →
        na, nos, nas).  «pães / mãos / cães» next to «limões» gives itself
        away by mere resemblance. */
+    // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
+    rivals: {
+      // en Brasil se usan uno por otro
+      alike: [["este", "esse"], ["esta", "essa"], ["estes", "esses"], ["estas", "essas"], ["isto", "isso"]],
+      gender: [["o", "a"], ["os", "as"], ["or", "ora"], ["ores", "oras"]], me: /(^|[^a-zà-ÿ])(sou|estou|somos|estamos|era|estava|fui|fiquei|ficamos|fico|ando|você|vocês|a gente|obrigad[oa])([^a-zà-ÿ]|$)/,
+      endings: ["ões", "ães", "ãos", "oes", "aes", "aos", "mente", "as", "os", "es", "ns", "is", "a", "o", "e", "s", "m", "l"],
+      // tiempos que en una oración suelta pueden estar bien los dos
+      swap: { presente: ["futuro"], futuro: ["presente"], imperfeito: ["perfeito", "condicional", "maisQuePerfeito"], perfeito: ["imperfeito", "maisQuePerfeito"],
+              condicional: ["imperfeito", "futuro"], maisQuePerfeito: ["perfeito", "imperfeito"], infPessoal: ["subjFuturo"], subjFuturo: ["infPessoal"] },
+      tenseWords: /presente|perfeito|futuro|condicional|subj|imperativ|ger[uú]ndio|partic[ií]pi|infinitiv|pretérito|imperfecto/i
+    },
     distract: {
       artSg: ["o", "a", "um", "uma"],
       artPl: ["os", "as", "uns", "umas"],

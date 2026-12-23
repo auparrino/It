@@ -85,7 +85,7 @@
     { core: "ordenar.js" },
     { core: "escritos.js" },
     { lang: "desglose_data.js" },
-    { core: "voci.js" }, { core: "drills.js" }, { core: "desglose.js" },
+    { core: "voci.js" }, { core: "rivales.js" }, { core: "drills.js" }, { core: "rondas.js" }, { core: "desglose.js" },
     { core: "referencia.js" },
     { core: "reglas.js" }, { core: "unamas.js" }, { core: "estacion.js" }, { core: "esencial.js" }, { core: "puedo.js" },
     { lang: "biblioteca_data.js" }, { core: "biblioteca.js" },

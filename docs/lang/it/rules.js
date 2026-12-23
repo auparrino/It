@@ -397,6 +397,15 @@
        other articles of the same number, the other forms of an articulated
        preposition.  «cani / temi / baci» next to «fantasmi» gives itself
        away by mere resemblance. */
+    // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
+    rivals: {
+      gender: [["o", "a"], ["i", "e"]], me: /(^|[^a-zà-ÿ])(sono|sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarei|sarai|saresti|saremo|saremmo|sia|fossi|fossimo|essermi|mi sento|ci sentiamo)([^a-zà-ÿ]|$)/,
+      endings: ["amente", "mente", "issimo", "issima", "a", "e", "i", "o"],
+      // tiempos que en una oración suelta pueden estar bien los dos
+      swap: { presente: ["futuro"], futuro: ["presente", "futuroAnteriore"], imperfetto: ["passatoRemoto", "condizionale"],
+              passatoRemoto: ["imperfetto"], condizionale: ["imperfetto", "futuro"], futuroAnteriore: ["futuro"], congiuntivo: ["congImperfetto"] },
+      tenseWords: /presente|imperfetto|futuro|passato|condizionale|congiuntivo|imperativ|gerundi|particip|subjuntiv|condicional/i
+    },
     distract: {
       artSg: ["il", "lo", "la", "l'", "un", "uno", "una", "un'"],
       artPl: ["i", "gli", "le"],

@@ -228,9 +228,10 @@ ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
   course.weeks.forEach(function (w) {
     if (!w.lesson) return;
     for (var r = 0; r < 4; r++) Lez.steps(w.lesson, rnd, w.week, null).forEach(function (st) {
-      if (st.kind !== "quiz" || (st.q.kind !== "ex" && st.q.kind !== "trap")) return;
+      if (st.kind !== "quiz" || (st.q.kind !== "ex" && st.q.kind !== "trap" && st.q.kind !== "gap")) return;
       seen++;
       var need = Math.ceil(words(st.q.answer).length / 2);
+      if (st.q.kind === "gap") { if (st.q.stem.indexOf("___") < 0 || st.q.options.length < 3) bad++; return; }   // la oración con un hueco (rivales.js)
       if (words(st.q.answer).length === 1) return;   // una palabra: la trampa es otra forma de ella
       st.q.options.forEach(function (o) { if (o !== st.q.answer && shared(o, st.q.answer) < need) { bad++; if (bad < 4) console.log("  lejana: " + st.q.answer + " / " + o); } });
     });
@@ -246,6 +247,8 @@ ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
       var q = Drills.firstRecognize([it], { cards: {} }, w.week, pool)[0];
       if (!q || !q.recog) return;
       n++;
+      // una oración para armar: sus palabras y dos o tres piezas que compiten
+      if (q.type === "tiles") { if (q.spare < 2 || words(q.tiles.join(" ")).length < words(it.answer).length + 2) far++; return; }
       q.options.forEach(function (o) { if (o !== it.answer && shared(o, it.answer) < Math.ceil(words(it.answer).length / 3)) { far++; console.log("  lejana: " + it.answer + " / " + o); } });
     });
   });

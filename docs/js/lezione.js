@@ -158,6 +158,31 @@
     return false;
   }
 
+  /* «Completá»: an example of the block with a gap where its form goes, and
+     two real forms that compete with it (rivales.js).  The Spanish of the
+     example says which one it is; nothing can be ruled out by its looks. */
+  function gapQuestion(b, rnd, week, avoid) {
+    var Rv = root.Rivales, fs = forms(b);
+    if (!Rv || ACCENT_BLOCK.test([b.h, b.r].join(" "))) return null;
+    var own = {};
+    (b.ex || []).forEach(function (p) { own[strip(p[0]).toLowerCase()] = 1; });
+    var mine = shuffle((b.ex || []).map(function (p) { return { raw: p[0], p: [strip(p[0]), strip(p[1])] }; })
+      .filter(function (e) { return translation(e.p) && e.p[0].split(/\s+/).length > 1; }), rnd);
+    for (var k = 0; k < mine.length; k++) {
+      var pick = mine[k].p, toks = pick[0].split(/\s+/), mk = marked(mine[k].raw), marks = Object.keys(mk).length > 0;
+      var at = toks.map(function (t, i) { return i; }).filter(function (i) { return marks ? mk[i] : isForm(fs, toks[i]); });
+      at = shuffle(at, rnd);
+      for (var j = 0; j < at.length; j++) {
+        var g = Rv.gap(pick[0], at[j], { week: week, rnd: rnd, text: "" });
+        if (!g) continue;
+        var clash = g.options.some(function (o) { return o !== g.answer && own[g.stem.replace("___", o).toLowerCase()]; });
+        if (clash || (avoid && avoid[qkey({ prompt: "Completá: «" + pick[1] + "»", stem: g.stem, answer: g.answer })])) continue;
+        return { kind: "gap", prompt: "Completá: «" + pick[1] + "»", stem: g.stem, answer: g.answer, options: g.options };
+      }
+    }
+    return null;
+  }
+
   // «¿Cuál está bien?»: one example of the block and two versions of it with
   // the error the block warns about.
   function trapQuestion(lesson, b, rnd, week, isWord, avoid) {
@@ -172,7 +197,7 @@
       if (avoid && avoid[prompt + "||" + pick[0]]) continue;
       var bare = function (t) { return fold(t) === fold(pick[0]); };
       var tr = traps(pick[0], rnd, week, isWord).filter(function (t) {
-        return !known[t.toLowerCase()] && onBlock(pick[0], t, fs, mk);
+        return !known[t.toLowerCase()] && onBlock(pick[0], t, fs, mk) && (accents || !root.Rivales || root.Rivales.fair(pick[0], [t]));
       });
       // Not two options that only lose or change an accent, unless the
       // block is about accents: the rule, not the eye for a tilde.
@@ -184,7 +209,7 @@
         var t2 = traps(tr[0], rnd, week, isWord).filter(function (t) {
           // two mistakes in two words is another sentence: half of it stays
           var same = t.split(" ").filter(function (w, j) { return w === toks[j]; }).length;
-          return t !== pick[0] && t.toLowerCase() !== tr[0].toLowerCase() && !known[t.toLowerCase()] &&
+          return t !== pick[0] && (accents || !root.Rivales || root.Rivales.fair(pick[0], [t])) && t.toLowerCase() !== tr[0].toLowerCase() && !known[t.toLowerCase()] &&
                  same >= Math.ceil(toks.length / 2) && (accents || !bare(t) || !bare(tr[0]));
         })[0];
         if (t2) tr.push(t2);
@@ -356,7 +381,14 @@
   }
   // a inside b as whole words (not fünf in fünfzehn)
   function within(a, b) { return a.length >= 4 && a !== b && (" " + b.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ") + " ").indexOf(" " + a.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ").trim() + " ") >= 0; }
-  function tableQuestion(b, rnd, avoid) {
+  // The beginning of a word of the row label is in the cell («mangiare →
+  // mangeresti»): among cells of other verbs it is found by its looks.
+  function kin(label, cell) {
+    var pre = function (x) { return fold(strip(x)).split(/[^a-z\u0370-\u03ff]+/).filter(function (w) { return w.length >= 4; }).map(function (w) { return w.slice(0, 4); }); };
+    var a = pre(label);
+    return pre(cell).some(function (w) { return a.indexOf(w) >= 0; });
+  }
+  function tableQuestion(b, rnd, avoid, week) {
     var t = b.table;
     if (!t || !t.rows || !t.rows.length) return null;
     var list = listQuestion(t, rnd, avoid);
@@ -412,6 +444,12 @@
       // The example that shows the letters asked for (figlio, aglio → gli)
       // gives them away, unless every option is in it.
       if (p.rev && shows(p.answer, p.cell)) col = col.filter(function (x) { return shows(x, p.cell); });
+      // the row's own word gives the cell away: only among cells that have
+      // it too, or among other forms of the same word (rivales.js)
+      if (!p.rev && kin(rowLabel, p.cell) && col.filter(function (x) { return kin(rowLabel, x); }).length < 2) {
+        col = root.Rivales && !/\s/.test(p.cell) ? root.Rivales.of(p.cell, { week: week || 52, rnd: rnd, named: true, n: 3 }) : [];
+      }
+      if (!p.rev && (fold(p.cell) === fold(rowLabel) || fold(p.cell) === fold(colLabel))) continue;       // the heading is the answer
       if (col.length < 2) continue;
       col = shuffle(col, rnd).sort(function (a, b) {
         return Math.abs(a.length - p.answer.length) - Math.abs(b.length - p.answer.length) ||
@@ -513,7 +551,7 @@
           var from = c * size, to = Math.min(rows.length, from + size);
           out.push({ kind: "table", i: i, from: from, to: to, chunk: c, chunks: n });
           if (n > 1 && c < n - 1) {
-            var cq = tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to) } }, rnd, asked);
+            var cq = tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to) } }, rnd, asked, week);
             if (cq) { cq.block = i; ask(cq); }
           }
         }
@@ -521,11 +559,15 @@
       if (b.warn || b.tip || (b.more && b.more.length)) out.push({ kind: "trap", i: i });
       // The first generator with a check not asked yet in this lesson (the
       // whole table after its parts, a «q» already seen).
+      // The form in its sentence before the table cell: every other block, so
+      // that a lesson does not ask the same way every time.
       var gens = [
-        function () { return b.table && tableQuestion(b, rnd, asked); },
         // a «q» written by hand tests the block by construction: before the
-        // automatic trap, which can only guess where the point is
+        // automatic ones, which can only guess where the point is
         function () { return handQuestion(b, rnd, asked); },
+        function () { return (i % 2 === 0 || !b.table) && gapQuestion(b, rnd, week, asked); },
+        function () { return b.table && tableQuestion(b, rnd, asked, week); },
+        function () { return gapQuestion(b, rnd, week, asked); },
         function () { return b.ex && exQuestion(lesson, b, rnd, week, isWord, asked, "trap"); },
         function () { return !b.table && ruleQuestion(lesson, b, rnd, isWord); },
         // other examples of the lesson as options: a check of meaning, the

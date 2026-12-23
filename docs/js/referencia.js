@@ -27,7 +27,7 @@
  *   Referencia.concordance("andato", { week: 12 })
  *     → { term, lemma, es, forms, hits: [{ t, es, w, src, label, marks }], total, later }
  *   Referencia.grammar(12)  → [{ id, week, h, r, table, forms, … }]
- *   Referencia.exercise({ forms, hits }, 12, rnd) → { right, wrong, why, good, bad }
+ *   Referencia.exercises(q, 12, rnd) → hasta tres [{ stem, answer, options, es, right }]
  *   Referencia.blockStats(block, state) → { ok, ko, status }
  */
 (function (root) {
@@ -449,62 +449,55 @@
     return a;
   }
 
-  // The first word that differs between two versions of a sentence.
-  function diff(a, b) {
-    var x = a.split(" "), y = b.split(" "), i = 0, j;
-    while (i < x.length && i < y.length && x[i] === y[i]) i++;
-    var ex = x.length - 1, ey = y.length - 1;
-    while (ex > i && ey > i && x[ex] === y[ey]) { ex--; ey--; }
-    j = { good: x.slice(i, ex + 1).join(" "), bad: y.slice(i, ey + 1).join(" ") };
-    j.good = j.good.replace(/^[^a-zà-öø-ÿ\u0370-\u03ff']+|[^a-zà-öø-ÿ\u0370-\u03ff']+$/gi, "");
-    j.bad = j.bad.replace(/^[^a-zà-öø-ÿ\u0370-\u03ff']+|[^a-zà-öø-ÿ\u0370-\u03ff']+$/gi, "");
-    return j;
-  }
-
-  /* Two uses, one right: an error of the bank's clinic whose right sentence
-     has the form (the typical error of a Spanish speaker, with its why), or
-     one of the concordance sentences with a trap of the lessons
-     (Lezione.traps, only the changes that are always wrong) on the form. */
-  function exercise(q, week, rnd, opts) {
+  /* The exercises of a sheet: other uses of the course, with their Spanish (it
+     says which form it is: nothing is asked from memory) and a gap where the
+     form goes, to choose among real forms (rivales.js).
+     Always about the word or the construction of the sheet, never about
+     another word of the sentence; at most three, each on another sentence.
+     A word with no form to get wrong («sud») has none: it is looked up, not
+     asked.  For a construction, also the typical error of the week (the
+     bank's clinic) when it is a real sentence against a real sentence. */
+  var EX_MAX = 3;
+  function exercises(q, week, rnd, opts) {
     rnd = rnd || Math.random;
     opts = opts || {};
     week = week || 52;
-    var forms = q.forms || [], hits = q.hits || [];
-    var B = bank(), errs = [];
-    ((B && B.errors) || []).forEach(function (e) {
-      if (!e || !e.right || !e.wrong || (e.w || 1) > week) return;
-      if (!forms.length || !textHas(e.right, forms)) return;
-      errs.push(e);
+    var Rv = root.Rivales, forms = q.forms || [], out = [], used = {};
+    if (Rv && D.course) Rv.learn(D.course);
+    var add = function (x) {
+      var k = x && plain(x.right);
+      if (!x || used[k] || out.length >= EX_MAX) return;
+      used[k] = 1;
+      out.push(x);
+    };
+    if (opts.blockWeek) {
+      var B = bank();
+      shuffle(((B && B.errors) || []).filter(function (e) {
+        return e && e.right && e.wrong && e.w === opts.blockWeek && textHas(e.right, forms) && forms.some(function (f) { return f === lower(e.good || "") || f === lower(e.bad || ""); });
+      }), rnd).slice(0, 1).forEach(function (e) {
+        if (Rv && !Rv.fair(e.right, [e.wrong])) return;
+        add({ right: e.right, wrong: e.wrong, options: [e.right, e.wrong], stem: "", answer: e.right, why: e.why || "", good: e.good || "", bad: e.bad || "", src: "banco" });
+      });
+    }
+    var shown = {}, more = [];
+    (q.hits || []).forEach(function (h) { shown[h.t] = 1; });
+    try { more = pickHits(forms, { week: week, max: 60, exact: q.term ? [lower(q.term)] : [] }).hits; } catch (e) { more = []; }
+    var pool = shuffle(more, rnd).concat(q.hits || []);
+    // the ones not on the sheet first, then the exact form that was looked up
+    if (Rv) pool.filter(function (h) { return h.es; }).sort(function (a, b) {
+      return (shown[a.t] ? 1 : 0) - (shown[b.t] ? 1 : 0) || (b.exact ? 1 : 0) - (a.exact ? 1 : 0);
+    }).forEach(function (h) {
+      if (out.length >= EX_MAX) return;
+      var m = (h.marks || [])[0];
+      if (!m) return;
+      var word = h.t.slice(m[0], m[1]);
+      if (/\s/.test(word)) return;
+      var i = h.t.slice(0, m[0]).split(/\s+/).length - 1, g = null;
+      try { g = Rv.gap(h.t, i, { week: week, rnd: rnd, n: 3 }); } catch (e) { g = null; }
+      if (!g) return;
+      add({ right: h.t, stem: g.stem, answer: g.answer, options: g.options, es: h.es || "", why: "", src: h.src });
     });
-    var own = opts.blockWeek ? errs.filter(function (e) { return e.w === opts.blockWeek; }) : [];
-    var fromErr = function (list) {
-      if (!list.length) return null;
-      var e = shuffle(list, rnd)[0];
-      return { right: e.right, wrong: e.wrong, why: e.why || "", good: e.good || "", bad: e.bad || "", src: "banco" };
-    };
-    var fromTraps = function (onForm) {
-      var LZ = root.Lezione, g = D.gloss || {};
-      if (!LZ || !LZ.traps) return null;
-      var isWord = function (w) { return !!g[lower(w)]; };
-      // the exact form the learner tapped first
-      var hs = shuffle(hits, rnd).sort(function (a, b) { return (b.exact ? 1 : 0) - (a.exact ? 1 : 0); });
-      for (var i = 0; i < hs.length; i++) {
-        var t = hs[i].t, tr;
-        try { tr = LZ.traps(t, rnd, week, isWord, true) || []; } catch (e) { tr = []; }
-        for (var k = 0; k < tr.length; k++) {
-          if (tr[k] === t) continue;
-          var d = diff(t, tr[k]);
-          if (!d.good || !d.bad || lower(d.good) === lower(d.bad)) continue;
-          var g2 = " " + lower(d.good) + " ";
-          var touches = forms.some(function (f) { return (" " + f + " ").indexOf(g2) >= 0 || g2.indexOf(" " + f + " ") >= 0; });
-          if (onForm && !touches) continue;
-          return { right: t, wrong: tr[k], why: "", good: d.good, bad: d.bad, src: hs[i].src };
-        }
-      }
-      return null;
-    };
-    var r = fromErr(own) || fromTraps(true) || fromErr(errs) || fromTraps(false);
-    return r && r.right !== r.wrong ? r : null;
+    return out;
   }
 
   /* The id of a lesson block given the block itself (the lesson and the
@@ -686,13 +679,29 @@
     try { refresh(); return concordance(term, { week: curWeek(), max: 1 }).total > 0; } catch (e) { return false; }
   }
 
-  function exHtml(ex) {
-    if (!ex) return '<p class="muted small">Todavía no hay un ejercicio para esto con lo que ya podés leer.</p>';
-    var opts = [[ex.right, 1], [ex.wrong, 0]];
-    if (Math.random() < 0.5) opts.reverse();
-    return '<div class="ref-ex"><h3>¿Cuál está bien?</h3><div class="options ref-opts">' +
-      opts.map(function (o) { return '<button class="opt" data-refans="' + o[1] + '">' + esc(o[0]) + "</button>"; }).join("") +
+  /* One exercise at a time, «1 de 3», and an end: the count is known from
+     the start and the last one closes with how it went. */
+  function exHtml(q) {
+    var n = (q.exs || []).length;
+    if (!n) return "";
+    if (q.at >= n) {
+      return '<div class="ref-ex ref-end"><h3>Listo: ' + q.good + " de " + n + "</h3><p class=\"muted\">" +
+        (q.good === n ? "Todas bien." : "Arriba están los usos, para volver a mirarlos.") + "</p>" +
+        '<div class="row"><button class="btn" id="refdone">Cerrar</button></div></div>';
+    }
+    var ex = q.exs[q.at];
+    return '<div class="ref-ex"><h3>' + (ex.stem ? "¿Qué forma va?" : "¿Cuál está bien?") + ' <span class="ref-n">' + (q.at + 1) + " de " + n + "</span></h3>" +
+      (ex.stem ? '<p class="ref-stem">' + esc(ex.stem) + "</p>" : "") + (ex.stem && ex.es ? '<p class="ref-es">' + esc(ex.es) + "</p>" : "") +
+      '<div class="options ref-opts">' +
+      ex.options.map(function (o) { return '<button class="opt" data-refans="' + esc(o) + '">' + esc(o) + "</button>"; }).join("") +
       '</div><div class="ref-why" hidden></div></div>';
+  }
+
+  // The uses are to be read; the exercises wait for a tap, and say how many.
+  function startHtml(q) {
+    var n = (q.exs || []).length;
+    if (!n) return "";
+    return '<div id="refex"><div class="row"><button class="btn ghost" id="refgo">Probarme con ' + (n === 1 ? "1 pregunta" : n + " preguntas") + "</button></div></div>";
   }
 
   function sheetHtml(q) {
@@ -716,9 +725,9 @@
     }
     if (q.hits.length) {
       var one = q.hits.length === 1 && q.total <= 1;
-      body = '<p class="muted small">' + q.hits.length + (q.total > q.hits.length ? " de " + q.total : "") +
+      body = '<p class="muted small ref-hits-n">' + q.hits.length + (q.total > q.hits.length ? " de " + q.total : "") +
         (one ? " oración del curso que ya podés leer:" : " oraciones del curso que ya podés leer:") + "</p>" +
-        hitsHtml(q.hits) + exHtml(q.ex);
+        hitsHtml(q.hits) + startHtml(q);
     } else {
       body = '<p class="muted">Todavía no aparece en lo que ya podés leer.' +
         (q.later ? " La vas a ver en la semana " + q.later + "." : "") + "</p>";
@@ -730,7 +739,7 @@
     refresh();
     if (!D.course) return;
     var q = concordance(term, { week: curWeek() });
-    q.ex = q.hits.length ? exercise(q, curWeek()) : null;
+    ready(q, exercises(q, curWeek()));
     showSheet(q);
   }
   function openBlock(id) {
@@ -738,9 +747,10 @@
     var b = blockById(id);
     if (!b) return;
     var q = blockConcordance(b, { week: curWeek() });
-    q.ex = exercise(q, curWeek(), null, { blockWeek: b.week });
+    ready(q, exercises(q, curWeek(), null, { blockWeek: b.week }));
     showSheet(q);
   }
+  function ready(q, list) { q.exs = list; q.at = 0; q.good = 0; }
 
   function showSheet(q) {
     sheetQ = q;
@@ -754,6 +764,7 @@
       document.body.appendChild(box);
     }
     box.innerHTML = sheetHtml(q);
+    box.classList.remove("probando");
     box.scrollTop = 0;
     box.classList.add("on");
     document.body.classList.add("ref-open");
@@ -767,36 +778,39 @@
     sheetQ = null;
   }
 
+  function drawEx() {
+    var q = sheetQ, box = document.getElementById("refex");
+    if (!q || !box) return;
+    // while asking, the uses step aside; they come back at the end
+    document.getElementById("refsheet").classList.toggle("probando", q.at < q.exs.length);
+    box.innerHTML = exHtml(q);
+    var last = box.querySelector("#refdone") || box.querySelector(".ref-opts");
+    if (last && last.scrollIntoView) last.scrollIntoView({ block: "nearest" });
+  }
+
   function answer(btn) {
-    var q = sheetQ, box = document.getElementById("refsheet");
-    if (!q || !q.ex || !box) return;
-    var ok = btn.getAttribute("data-refans") === "1";
+    var q = sheetQ, box = document.getElementById("refsheet"), ex = q && q.exs && q.exs[q.at];
+    if (!ex || !box) return;
+    var given = btn.getAttribute("data-refans"), ok = given === ex.answer, end = q.at === q.exs.length - 1;
     box.querySelectorAll("[data-refans]").forEach(function (b) {
       b.disabled = true;
-      if (b.getAttribute("data-refans") === "1") b.classList.add("right");
+      if (b.getAttribute("data-refans") === ex.answer) b.classList.add("right");
       else if (b === btn) b.classList.add("wrong");
     });
-    var ex = q.ex, why = box.querySelector(".ref-why");
+    if (ok) q.good++;
+    var why = box.querySelector(".ref-why");
     if (why) {
       why.hidden = false;
       why.innerHTML = (ok ? "<b>¡Bien!</b> " : "<b>Era la otra.</b> ") +
-        (ex.good && ex.bad ? "Se dice <i class=\"it\">" + esc(ex.good) + "</i>, no <i class=\"it\">" + esc(ex.bad) + "</i>. " : "") +
+        (ex.good && ex.bad ? "Se dice <i class=\"it\">" + esc(ex.good) + "</i>, no <i class=\"it\">" + esc(ex.bad) + "</i>. " : ok ? "" : 'Va <i class="it">' + esc(ex.answer) + "</i>. ") +
         (ex.why ? esc(ex.why) : "") +
-        ' <button class="tab" id="refagain">Otro ↻</button>';
+        '<div class="row"><button class="btn" id="refnext">' + (end ? "Terminar" : "Siguiente") + "</button></div>";
       if (why.scrollIntoView) why.scrollIntoView({ block: "nearest" });
     }
     var s = st();
     if (q.kind === "block") record(s, "b", q.id, ok); else record(s, "w", q.lemma || q.term, ok);
     if (H && H.fx) try { H.fx(ok); } catch (e) { /* sin sonido */ }
     if (H && H.persist) H.persist();
-  }
-
-  function again() {
-    var q = sheetQ;
-    if (!q) return;
-    var b = q.kind === "block" ? blockById(q.id) : null;
-    q.ex = exercise(q, curWeek(), null, b ? { blockWeek: b.week } : null);
-    showSheet(q);
   }
 
   /* The glossary box: «¿Cómo se usa?» under the meaning, when the word has
@@ -977,13 +991,16 @@
     } else if ((el = t.closest("[data-ref-gram]"))) {
       e.preventDefault(); e.stopPropagation();
       openGram(el.getAttribute("data-ref-gram"));
-    } else if (t.closest("#refclose")) {
+    } else if (t.closest("#refclose") || t.closest("#refdone")) {
       e.preventDefault(); closeSheet();
     } else if ((el = t.closest("[data-refans]"))) {
       e.preventDefault(); e.stopPropagation();
       if (!el.disabled) answer(el);
-    } else if (t.closest("#refagain")) {
-      e.preventDefault(); e.stopPropagation(); again();
+    } else if (t.closest("#refgo")) {
+      e.preventDefault(); e.stopPropagation(); drawEx();
+    } else if (t.closest("#refnext")) {
+      e.preventDefault(); e.stopPropagation();
+      if (sheetQ) { sheetQ.at++; drawEx(); }
     } else if (t.closest("#refback")) {
       e.preventDefault();
       if (H && H.back) H.back();
@@ -1020,7 +1037,7 @@
   var api = {
     setData: setData, corpus: corpus, tokenize: tokenize, formsOf: formsOf, concordance: concordance,
     blocks: blocks, grammar: grammar, blockById: blockById, blockForms: blockForms, blockConcordance: blockConcordance,
-    search: search, blockStats: blockStats, exercise: exercise, record: record, diff: diff,
+    search: search, blockStats: blockStats, exercises: exercises, record: record,
     blockIdOf: blockIdOf, lookup: lookup, suggest: suggest, collocations: collocations, bankEntry: bankEntry,
     // pantalla
     attach: attach, onGloss: onGloss, button: button, entry: entry, page: page,

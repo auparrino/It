@@ -470,7 +470,7 @@ html[data-lang="pick"] header.top, html[data-lang="pick"] nav.nav { display: non
   overflow-y: auto; overscroll-behavior: contain; z-index: 66; box-sizing: border-box; }
 .refsheet h2 { margin: 2px 0 4px; font-size: 1.2rem; }
 .refsheet h3 { margin: 14px 0 6px; font-size: 1rem; }
-.ref-top { display: flex; justify-content: flex-end; margin: -4px -6px 0 0; }
+.ref-top { display: flex; justify-content: flex-end; margin: -4px -6px 0 0; position: sticky; top: -6px; z-index: 1; }
 .ref-gloss { margin: 0 0 6px; }
 ol.ref-hits { margin: 6px 0 4px; padding-left: 22px; }
 ol.ref-hits li { margin: 8px 0; line-height: 1.4; }
@@ -481,7 +481,9 @@ mark.ref-hl { background: color-mix(in srgb, #f5c531 50%, transparent); color: i
   font-weight: 700; }
 .ref-opts .opt { text-align: left; white-space: normal; line-height: 1.35; width: 100%; }
 .ref-why { margin-top: 8px; font-size: .92rem; line-height: 1.4; }
-.ref-why .tab { margin-left: 4px; }
+.ref-n { float: right; font-weight: 400; opacity: .7; }
+.ref-stem { font-size: 1.18rem; line-height: 1.4; margin: 4px 0 2px; }
+.refsheet.probando .ref-hits, .refsheet.probando .ref-hits-n { display: none; }
 .ref-counts { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 10px; }
 .ref-st { display: inline-block; font-size: .74rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap;
   background: color-mix(in srgb, currentColor 8%, transparent); }

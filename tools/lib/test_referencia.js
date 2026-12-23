@@ -6,8 +6,8 @@
  *   palabras, todo en la lengua meta;
  * - una concordancia trae de 5 a 8 oraciones con la forma resaltada, solo de
  *   semanas que el alumno ya puede leer, y avisa en qué semana llega si no hay;
- * - el mini ejercicio da dos versiones distintas y la correcta es una oración
- *   del curso (o del banco de errores);
+ * - las preguntas (tres a lo sumo) son sobre la palabra de la ficha, con
+ *   opciones que existen;
  * - «Mi gramática»: los bloques hasta la semana, con formas de la lengua,
  *   buscables, con aciertos, fallos y estado;
  * - el núcleo no nombra ningún idioma. */
@@ -67,8 +67,12 @@ pack.LANGS.forEach(function (code) {
     var srcs = {};
     q.hits.forEach(function (h) { srcs[h.src] = 1; });
     ok(Object.keys(srcs).length >= 3, code + ": «" + w + "» mezcla fuentes (" + Object.keys(srcs).join(", ") + ")");
-    var ex = R.exercise(q, week, rng(7));
-    ok(ex && ex.right && ex.wrong && ex.right !== ex.wrong, code + ": «" + w + "» tiene mini ejercicio");
+    R.exercises(q, week, rng(7)).forEach(function (ex, i, l) {
+      ok(l.length <= 3, code + ": «" + w + "»: a lo sumo tres preguntas");
+      ok(ex.options.indexOf(ex.answer) >= 0 && ex.options.length >= 3, code + ": «" + w + "»: tres opciones con la respuesta (" + ex.options.join(" / ") + ")");
+      ok(q.forms.indexOf(ex.answer.toLowerCase().replace(/’/g, "'")) >= 0, code + ": «" + w + "»: la pregunta es sobre la palabra (" + ex.answer + ")");
+      ok(ctx.Rivales.fair(ex.answer, ex.options), code + ": «" + w + "»: opciones que existen (" + ex.options.join(" / ") + ")");
+    });
   });
 
   // Week filter: a word that is in the course only after week 3 is not shown
@@ -96,16 +100,18 @@ pack.LANGS.forEach(function (code) {
     if (q.hits.length) {
       withUses++;
       if (q.hits.length >= 5) five++;
-      var ex = R.exercise(q, 20, rnd);
-      if (ex) {
-        withEx++;
-        if (ex.right === ex.wrong) ok(false, code + ": ejercicio con dos versiones iguales para «" + k + "»");
-      }
+      var exs = R.exercises(q, 20, rnd);
+      if (exs.length) withEx++;
+      exs.forEach(function (ex) {
+        if (ex.options.filter(function (o, i, l) { return l.indexOf(o) === i; }).length !== ex.options.length) ok(false, code + ": opciones repetidas para «" + k + "»");
+        if (q.forms.indexOf(ex.answer.toLowerCase().replace(/’/g, "'")) < 0) ok(false, code + ": «" + k + "»: la pregunta es sobre otra palabra (" + ex.answer + ")");
+      });
     }
   });
   console.log("  palabras legibles (semana ≤ 20): " + sample.length + ", con usos: " + withUses + ", con 5 o más: " + five + ", con ejercicio: " + withEx);
   ok(withUses === sample.length, code + ": toda palabra legible tiene usos (" + withUses + "/" + sample.length + ")");
-  ok(withEx / Math.max(1, withUses) > 0.9, code + ": más del 90 % tiene ejercicio (" + withEx + "/" + withUses + ")");
+  // a word without another form to mix it up with is only looked up
+  ok(withEx / Math.max(1, withUses) > 0.4, code + ": más del 40 % tiene preguntas (" + withEx + "/" + withUses + ")");
 
   // «Mi gramática»
   var all = R.grammar(52), g15 = R.grammar(15);
@@ -119,11 +125,11 @@ pack.LANGS.forEach(function (code) {
     var q = R.blockConcordance(b, { week: 52 });
     if (q.hits.length) withHits++;
     if (q.hits.some(function (h) { return h.ref === b.id; })) ok(false, code + ": " + b.id + " se cita a sí mismo");
-    if (R.exercise(q, 52, rnd, { blockWeek: b.week })) withBEx++;
+    if (R.exercises(q, 52, rnd, { blockWeek: b.week }).length) withBEx++;
   });
   console.log("  construcciones con ejemplos: " + withHits + "/" + all.length + ", con ejercicio: " + withBEx);
   ok(withHits / all.length > 0.75, code + ": más del 75 % de las construcciones tiene ejemplos (" + withHits + "/" + all.length + ")");
-  ok(withBEx / all.length > 0.7, code + ": más del 70 % de las construcciones tiene ejercicio (" + withBEx + "/" + all.length + ")");
+  ok(withBEx / all.length > 0.5, code + ": más de la mitad de las construcciones tiene preguntas (" + withBEx + "/" + all.length + ")");
 
   // search
   ok(R.search(all, "gerundio").length > 0, code + ": buscar «gerundio» encuentra algo");

@@ -426,6 +426,13 @@
     },
 
     /* Distractors that test the rule, not the eye (drills.js wordVariants). */
+    // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
+    rivals: {
+      gender: [["οσ", "η"], ["οσ", "α"], ["οι", "εσ"]], me: /(^|[^\u0370-\u03ff])(είμαι|είσαι|είμαστε|είστε|ήμουν|ήσουν|ήμασταν|ήσασταν|νιώθω|έγινα)([^\u0370-\u03ff]|$)/,
+      endings: ["ματων", "ματοσ", "ματα", "ουμε", "ετε", "ουν", "ουσ", "ων", "οσ", "ου", "οι", "ησ", "εσ", "ασ", "αν", "εισ", "ει", "αμε", "ατε", "η", "α", "ο", "ε", "ω", "ι"],
+      swap: { pres: ["tha1", "tha2"], tha1: ["tha2", "pres"], tha2: ["tha1", "pres"], aor: ["impf", "perf"], impf: ["aor"], perf: ["aor"], na1: ["na2"], na2: ["na1"], imp: ["impc"], impc: ["imp"] },
+      tenseWords: /ενεστώτα|αόριστ|μέλλοντα|παρατατικ|υποτακτικ|προστακτικ|παρακείμεν|presente|aoristo|imperfecto|futuro|subjuntivo|imperativo|perfecto/i
+    },
     distract: {
       artSg: ["ο", "η", "το", "ένας", "μία", "ένα"],
       artPl: ["οι", "τα"],
