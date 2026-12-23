@@ -38,8 +38,9 @@
   var ACCENT_BLOCK = R.accentBlock || /tilde|acento|acentu|circunflej|diacr|cedilla/i;
   // Table columns that hold a comment on the row, not the form it teaches.
   var COMMENT_COL = R.commentCols || /^(ejemplos?|notas?|ojo( con)?|qué pasa|pista del español|dónde|no es|no significa|calco a evitar|diferencia)$/i;
+  var BESIDE_COL = /^(en )?(castellano|español|significado|significa|matiz|equivale a|qué quiere decir)$/i;
   var EXAMPLE_COL = /^ejemplos?(\s.*)?$/i,   // «Ejemplo», «Ejemplo en plural»…
-      SPANISH_COL = R.spanishCols || /^(castellano|español)$/i;
+      SPANISH_COL = R.spanishCols || /^(en )?(castellano|español)$/i;
 
   function usable(s) { return s && s.length <= 60 && s.indexOf(" / ") < 0 && !/^[-—–…]*$/.test(s); }
   // An example is a real pair only if the right side translates the left one:
@@ -427,7 +428,18 @@
     // options repeat them too.  The options closest in shape go first.
     tries = shuffle(tries, rnd);
     for (var k = 0; k < tries.length; k++) {
-      var p = tries[k], rowLabel = strip(t.rows[p.ri][0]), colLabel = strip(head[p.c] || ""), col;
+      var p = tries[k], rowLabel = strip(t.rows[p.ri][0]), colLabel = strip(head[p.c] || ""), col, name0 = strip(head[0]);
+      // Another row with the same label is another right answer («neutro →
+      // sujeto»: το ψωμί, το κρασί); a dash asks nothing.
+      if (!/[a-zß-ÿ\u0370-\u03ff\d]/i.test(rowLabel)) continue;
+      if (!p.rev && t.rows.some(function (x, i) { return i !== p.ri && fold(strip(x[0])) === fold(rowLabel); })) continue;
+      if (p.rev && t.rows.some(function (x, i) { return i !== p.ri && fold(strip(x[p.c])) === fold(p.cell); })) continue;
+      // The Spanish of a table (or its nuance) is the one of the form beside
+      // it («das Unglück → la desgracia»), not always of the first column:
+      // asked only when they are neighbours.
+      if (!p.rev && p.c > 1 && BESIDE_COL.test(colLabel)) continue;
+      // Two lists side by side, or the pieces of a sentence: nothing to know.
+      if (/^(posici[oó]n|pos\.|orden)/i.test(name0) || /^(medio|resto|final|complementos)$/i.test(colLabel)) continue;
       if (p.rev) {
         // «Ejemplo: casa, cosa, cubo → Se escribe»: only if the example
         // does not spell its row out (ca, co, cu).
@@ -449,7 +461,8 @@
       if (!p.rev && kin(rowLabel, p.cell) && col.filter(function (x) { return kin(rowLabel, x); }).length < 2) {
         col = root.Rivales && !/\s/.test(p.cell) ? root.Rivales.of(p.cell, { week: week || 52, rnd: rnd, named: true, n: 3 }) : [];
       }
-      if (!p.rev && (fold(p.cell) === fold(rowLabel) || fold(p.cell) === fold(colLabel))) continue;       // the heading is the answer
+      // the heading is the answer («θα αγοράσω», «Nominativo singular: …»)
+      if (!p.rev && (fold(p.cell) === fold(rowLabel) || (fold(colLabel).length >= fold(p.cell).length && fold(" " + colLabel + " ").indexOf(fold(" " + p.cell + " ")) >= 0))) continue;
       if (col.length < 2) continue;
       col = shuffle(col, rnd).sort(function (a, b) {
         return Math.abs(a.length - p.answer.length) - Math.abs(b.length - p.answer.length) ||
@@ -459,7 +472,7 @@
         ? { kind: "table", prompt: "Completá la tabla", stem: colLabel + ": " + p.cell + " → " + strip(head[0]),
             answer: p.answer, options: shuffle([p.answer].concat(col.slice(0, 2)), rnd) }
         : { kind: "table", prompt: "Completá la tabla",
-            stem: (strip(head[0]) ? strip(head[0]) + ": " : "") + rowLabel + (colLabel ? " → " + colLabel : ""),
+            stem: (name0 ? name0 + ": " : "") + rowLabel + (colLabel ? " → " + colLabel : ""),
             answer: p.cell, options: shuffle([p.cell].concat(col.slice(0, 2)), rnd) };
       if (avoid && avoid[key(q)]) continue;
       return q;
@@ -551,12 +564,14 @@
           var from = c * size, to = Math.min(rows.length, from + size);
           out.push({ kind: "table", i: i, from: from, to: to, chunk: c, chunks: n });
           if (n > 1 && c < n - 1) {
-            var cq = tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to) } }, rnd, asked, week);
+            // one of the block's own checks, while there is another left for the end
+            var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; }).length;
+            var cq = left > 1 ? handQuestion(b, rnd, asked) : tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to) } }, rnd, asked, week);
             if (cq) { cq.block = i; ask(cq); }
           }
         }
       }
-      if (b.warn || b.tip || (b.more && b.more.length)) out.push({ kind: "trap", i: i });
+      if (b.warn || b.tip) out.push({ kind: "trap", i: i });
       // The first generator with a check not asked yet in this lesson (the
       // whole table after its parts, a «q» already seen).
       // The form in its sentence before the table cell: every other block, so

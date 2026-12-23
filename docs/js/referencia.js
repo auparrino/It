@@ -53,7 +53,20 @@
   function lower(s) { return String(s == null ? "" : s).replace(/[’`]/g, "'").toLowerCase(); }
   function plain(s) { return lower(s).normalize("NFD").replace(/[̀-ͯ]/g, ""); }
   function strip(s) {
-    return String(s == null ? "" : s).replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1").trim();
+    return String(s == null ? "" : s).replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1").trim();
+  }
+
+  /* A language without a glossary file: the words of its weeks and the forms
+     of its verb cards, with what they mean. */
+  function ownGloss(course) {
+    var g = {};
+    (course.weeks || []).forEach(function (w) {
+      (w.vocab || []).forEach(function (v) { var k = bareTerm(v[0]); if (!g[k]) g[k] = [v[0], v[1], w.week]; });
+    });
+    ((root.VERBOS_DATA || {}).verbos || []).forEach(function (v) {
+      Object.keys(v.f || {}).forEach(function (t) { v.f[t].forEach(function (x) { var k = lower(x); if (x && !/ /.test(k) && !g[k]) g[k] = [v.v, v.es, v.week]; }); });
+    });
+    return g;
   }
 
   function setData(d) {
@@ -62,7 +75,8 @@
     // after the course: the corpus stays)
     if (d.course !== undefined && d.course !== D.course) { D.course = d.course; CORPUS = INDEX = BLOCKS = ITEMS_BY_WEEK = null; COLL = null; }
     if (d.bank !== undefined && d.bank !== D.bank) { D.bank = d.bank; CORPUS = INDEX = BLOCKS = null; }
-    if (d.gloss !== undefined && d.gloss !== D.gloss) { D.gloss = d.gloss; LEMMA = null; }
+    if (d.gloss !== undefined && d.gloss !== D.gloss && (d.gloss || !D.own)) { D.gloss = d.gloss; D.own = false; LEMMA = null; }
+    if (!D.gloss && D.course) { D.gloss = ownGloss(D.course); D.own = true; LEMMA = null; }
   }
   function bank() { return D.bank || (root.Banca && root.Banca.loaded && root.Banca.loaded() ? root.Banca.bank() : null); }
 
@@ -204,7 +218,9 @@
     (lemmaIndex()[lower(e ? e[0] : t)] || []).forEach(push);
     if (lemma !== lower(e ? e[0] : t)) (lemmaIndex()[lemma] || []).forEach(push);
     verbForms(lemma).forEach(push);
-    return { term: t, lemma: lemma, es: e ? e[1] : "", forms: out };
+    // how it is written: with its article, and its capital (der Auftrag)
+    var name = D.own && e && bareTerm(e[0]) === t ? e[0] : t;
+    return { term: t, name: name, lemma: lemma, es: e ? e[1] : "", forms: out };
   }
 
   /* ------------------------------------------------------- concordancias */
@@ -288,7 +304,7 @@
     opts = opts || {};
     var f = formsOf(term);
     var r = pickHits(f.forms, { week: opts.week, max: opts.max, exact: [f.term] });
-    return { kind: "word", term: f.term, lemma: f.lemma, es: f.es, forms: f.forms, hits: r.hits, total: r.total, later: r.later };
+    return { kind: "word", term: f.term, name: f.name, lemma: f.lemma, es: f.es, forms: f.forms, hits: r.hits, total: r.total, later: r.later };
   }
 
   /* ------------------------------------------------------ las construcciones */
@@ -585,7 +601,7 @@
     if (De && De.lines) { try { lines = De.lines(f.term, { gloss: g, week: week, max: 3 }) || []; } catch (x) { lines = []; } }
     var r = pickHits(f.forms, { week: week, max: opts.max || 5, exact: [f.term] });
     var bk = bankEntry(f.lemma) || bankEntry(f.term);
-    return { term: f.term, lemma: f.lemma, es: f.es || (bk && bk.es) || "", taught: e ? +e[2] || 0 : 0,
+    return { term: f.term, name: f.name, lemma: f.lemma, es: f.es || (bk && bk.es) || "", taught: e ? +e[2] || 0 : 0,
              level: info ? info[2] || "" : (bk && bk.level) || "", zipf: info ? Math.max(info[0], info[1]) : 0,
              lines: lines, colloc: collocations(f.forms), bank: bk, hits: r.hits, total: r.total, later: r.later,
              forms: f.forms, known: !!(e || info || bk || r.total) };
@@ -644,7 +660,7 @@
     });
   }
   function mk(text) {
-    return esc(text).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, '<i class="it">$1</i>');
+    return esc(text).replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, '<i class="it">$1</i>');
   }
   function st() { return (H && H.state && H.state()) || {}; }
   function curWeek() { return Math.min(Math.max(st().unlocked || 1, 1), 52); }
@@ -709,7 +725,7 @@
     if (q.kind === "block") {
       head = '<p class="muted small">¿Cómo se usa de verdad?</p><h2>' + mk(q.term) + "</h2>";
     } else {
-      head = '<p class="muted small">¿Cómo se usa de verdad?</p><h2><i class="it">' + esc(q.term) + "</i>" +
+      head = '<p class="muted small">¿Cómo se usa de verdad?</p><h2><i class="it">' + esc(q.name || q.term) + "</i>" +
         (q.lemma && q.lemma !== q.term ? ' <small class="muted">de <i class="it">' + esc(q.lemma) + "</i></small>" : "") + "</h2>" +
         (q.es ? '<p class="ref-gloss">' + esc(q.es) + "</p>" : "");
     }

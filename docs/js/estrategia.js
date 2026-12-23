@@ -140,6 +140,8 @@
   function hoy(now) { var d = new Date(now || Date.now()); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
   function shouldShow(state, week, kind, done, now) {
     if (!state || done || !pick(week, kind)) return false;
+    // the first day is for starting: an advice means something once there is work to look back on
+    if ((week || 1) <= 1 && !((state.totals || {}).attempts >= 30)) return false;
     if (state.strat && (state.strat.off || state.strat.day === hoy(now))) return false;
     var n = times(state, week, kind);
     return n === 0 || (n === 1 && !voted(state, week, kind));

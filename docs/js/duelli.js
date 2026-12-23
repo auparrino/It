@@ -56,8 +56,9 @@
     return x && x.k ? 1 : 0;
   }
 
-  // A session: eight sentences, four of each side, each one followed by its
-  // cue; what was failed and what is due come first.
+  // A session: eight sentences, four of each side; what was failed and what
+  // is due come first.  The cue («¿Qué te lo dijo?») after the first two; after
+  // the others only when the form was missed (app.js), where it teaches.
   function session(id, cards, rnd) {
     var d = byId(id);
     if (!d) return [];
@@ -71,9 +72,9 @@
     d.items.forEach(function (x, k) { (side(d, x) === 0 ? even : odd).push(k); });
     var pick = function (l) { return l.map(function (k) { return { k: k, r: rank(k) }; }).sort(function (a, b) { return a.r - b.r; }).slice(0, 4).map(function (o) { return o.k; }); };
     var ks = shuffle(pick(even).concat(pick(odd)), rnd), out = [];
-    ks.forEach(function (k) {
+    ks.forEach(function (k, i) {
       out.push(item(d, k));
-      var c = cueItem(d, k, rnd);
+      var c = i < 2 ? cueItem(d, k, rnd) : null;
       if (c) out.push(c);
     });
     return out;

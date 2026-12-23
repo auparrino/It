@@ -29,6 +29,9 @@
   // Without accents and in lower case: «dativo» finds «Dativo», «ερχομαι» finds «έρχομαι».
   function norma(s) { return limpio(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/ς/g, "σ"); }
 
+  // The questions of a reading are in Spanish: who and what it is about.
+  function preguntas(e) { return (e.questions || []).map(function (q) { return q[0]; }).join(" "); }
+
   function indice(P, course) {
     var out = [];
     var add = function (k, t, d, w, go, mas, texto) {
@@ -42,7 +45,7 @@
     var L = P.Letture, ser = {};
     if (L) {
       L.SERIES.forEach(function (s) { ser[s.id] = s.name; });
-      L.EPISODI.forEach(function (e) { add("leer", e.title, ser[e.series] + (e.grammar ? " · " + e.grammar : ""), e.week, ["ep", e.id], (e.area || "") + " " + (e.tema || ""), e.text); });
+      L.EPISODI.forEach(function (e) { add("leer", e.title, ser[e.series] + (e.grammar ? " · " + e.grammar : ""), e.week, ["ep", e.id], (e.area || "") + " " + (e.tema || "") + " " + preguntas(e), e.text); });
     }
     if (P.Puntate) P.Puntate.eps().forEach(function (e) { add("leer", e.title, e.story.title + " · episodio " + e.n, e.week, ["puntata", e.id], e.story.titleEs + " " + e.story.blurb + " " + (e.idea ? e.idea.who + " " + e.idea.title : ""), e.text); });
     if (P.Reale) (P.Reale.DATA || []).forEach(function (t, i) { add("leer", t.title, "Un texto de verdad", 4 * (i + 1), ["reale", t.id], t.es || t.about || ""); });
@@ -66,6 +69,15 @@
     return out;
   }
 
+  // Where a word is in a text: 3 whole, 2 the beginning of a word, 1 inside one, 0 nowhere.
+  function lugar(t, w) {
+    var best = 0, letra = /[a-z0-9\u00df-\u00ff\u0370-\u03ff]/;
+    for (var at = t.indexOf(w); at >= 0 && best < 3; at = t.indexOf(w, at + 1)) {
+      var open = !at || !letra.test(t[at - 1]), shut = at + w.length >= t.length || !letra.test(t[at + w.length]);
+      best = Math.max(best, open && shut ? 3 : open ? 2 : 1);
+    }
+    return best;
+  }
   function buscar(I, texto, k) {
     var ws = norma(texto).split(/\s+/).filter(Boolean);
     if (!ws.length && !k) return [];
@@ -74,17 +86,22 @@
       if (k && e.k !== k) return;
       var s = 0;
       for (var j = 0; j < ws.length; j++) {
-        var at = e.a.indexOf(ws[j]);
-        if (at === 0) s += e.a.length === ws[j].length ? 12 : 8;
-        else if (at > 0) s += /[^\wͰ-Ͽ]/.test(e.a[at - 1]) ? 6 : 3;
-        else if (e.b.indexOf(ws[j]) >= 0) s += new RegExp("(^|[^\\wͰ-Ͽ])" + ws[j].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(e.b) ? 2 : 0.5;
+        // a whole word before the beginning of one, and that before a piece («mar»: el mar, not María)
+        var p = lugar(e.a, ws[j]), q2;
+        if (p === 3) s += e.a.length === ws[j].length ? 14 : e.a.indexOf(ws[j]) === 0 ? 11 : 9;
+        else if ((q2 = lugar(e.b, ws[j])) === 3) s += e.k === "palabra" ? 8 : 4;
+        else if (p === 2) s += 5;
+        else if (p === 1) s += ws[j].length >= 4 ? 2 : 0.4;
+        else if (q2) s += q2 === 2 ? 1.5 : ws[j].length >= 4 ? 0.5 : 0.2;
         // a name inside a text (Matteotti): the last to come
-        else if (ws[j].length > 4 && e.c) { if (!e.cn) e.cn = norma(e.c); if (e.cn.indexOf(ws[j]) < 0) return; s += 0.2; }
+        else if (ws[j].length >= 4 && e.c) { if (!e.cn) e.cn = norma(e.c); if (e.cn.indexOf(ws[j]) < 0) return; s += 0.2; }
         else return;
       }
       // «dem» is a word one looks for as a rule before as a dictionary entry
       hits.push([s + (e.k === "leccion" ? 0.4 : 0), i, e]);
     });
+    // what only names it in its text, only when nothing is about it
+    if (hits.filter(function (h) { return h[0] >= 3; }).length >= 5) hits = hits.filter(function (h) { return h[0] >= 1; });
     return hits.sort(function (a, b) { return b[0] - a[0] || a[2].w - b[2].w || a[1] - b[1]; }).map(function (h) { return h[2]; });
   }
 
@@ -122,7 +139,7 @@
   }
   function render() {
     return "<h1>" + esc((H.ui().tabs.filter(function (t) { return t[0] === "biblio"; })[0] || [0, 0, "Biblioteca"])[2]) + "</h1>" +
-      '<label class="busca">' + svg("buscar", 24) + '<input id="bsq" type="search" value="' + esc(q) + '" placeholder="dativo, viajar, una lectura…" aria-label="Buscar en todo el curso" autocomplete="off" enterkeyhint="search"></label>' +
+      '<label class="busca">' + svg("buscar", 24) + '<input id="bsq" type="search" value="' + esc(q) + '" placeholder="' + esc(H.ui().searchEx || "un tema, una palabra, una lectura…") + '" aria-label="Buscar en todo el curso" autocomplete="off" enterkeyhint="search"></label>' +
       '<div class="chips" role="group" aria-label="Qué buscar">' + TIPOS.filter(function (t) { return idx().some(function (e) { return e.k === t[0]; }); }).map(function (t) {
         return '<button class="tab' + (tipo === t[0] ? " on" : "") + '" data-bst="' + t[0] + '" aria-pressed="' + (tipo === t[0]) + '">' + t[1] + "</button>";
       }).join("") + "</div>" +
@@ -166,7 +183,7 @@
     wireRows();
   }
 
-  var api = { indice: indice, buscar: buscar, norma: norma, render: render, wire: wire, TIPOS: TIPOS, attach: function (h) { H = h; IDX = null; } };
+  var api = { reset: function () { q = ""; tipo = ""; }, indice: indice, buscar: buscar, norma: norma, render: render, wire: wire, TIPOS: TIPOS, attach: function (h) { H = h; IDX = null; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Buscador = api;
 })(typeof window !== "undefined" ? window : globalThis);

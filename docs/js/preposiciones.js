@@ -76,14 +76,23 @@
   function svg(k, n) { return root.Iconos ? root.Iconos.svg(k, n) : ""; }
   function best(p) { return ((H.state().prep || {})[p] || {}).pct; }
 
+  // By the case they ask, where the language has cases (d.caso says it in
+  // words): it is the first thing one wants to know of a German preposition.
+  var RIGE = ["", "Dos casos: dativo (¿dónde?) o acusativo (¿adónde?)", "Siempre dativo", "Siempre acusativo", "Genitivo", "Otras"];
+  function rige(d) {
+    if ((root.LANG || {}).code !== "de") return "";
+    var c = String(d.caso || "").toLowerCase();
+    return /^dos casos/.test(c) ? RIGE[1] : /^(siempre )?dativo/.test(c) ? RIGE[2] : /^(siempre )?acusativo/.test(c) ? RIGE[3] : /^genitivo|^(siempre )?genitivo/.test(c) ? RIGE[4] : RIGE[5];
+  }
   function lista() {
     var wk = week(), junta = L.some(function (d) { return d.week <= wk && (d.junta || []).length; });
     return '<button class="btn ghost" id="prback">← ' + esc(H.back()) + "</button><h1>Preposiciones</h1>" +
       '<p class="lead">Una ficha por cada una: para qué se usa, cuándo y con qué. Al final, elegís.</p>' +
       (junta ? '<button class="btn wide" id="prfus">' + svg("piezas", 22) + " Juntar las piezas: " + L.filter(function (d) { return d.week <= wk && (d.junta || []).length > 1; }).sort(function (a, b) { return b.junta.length - a.junta.length; }).slice(0, 2).map(function (d) { return esc(d.p + " + " + d.junta[0][0]) + " → " + esc(d.junta[0][1]); }).join(", ") + "…</button>" : "") +
-      '<div class="filas prs">' + L.map(function (d) {
+      '<div class="filas prs">' + L.slice().sort(function (a, b) { return RIGE.indexOf(rige(a)) - RIGE.indexOf(rige(b)); }).map(function (d, i, all) {
+        var g = rige(d), h = g && (!i || rige(all[i - 1]) !== g) ? '<h2 class="sec prs-h">' + esc(g) + "</h2>" : "";
         var open = d.week <= wk, b = best(d.p);
-        return '<button class="fila" ' + (open ? 'data-prep="' + esc(d.p) + '"' : "disabled") + '><b class="prp" lang="' + esc(H.tts()) + '">' + esc(d.p) + "</b><span><b>" + esc(d.es) + "</b><small>" + mk(d.idea) + "</small></span><i>" +
+        return h + '<button class="fila" ' + (open ? 'data-prep="' + esc(d.p) + '"' : "disabled") + '><b class="prp" lang="' + esc(H.tts()) + '">' + esc(d.p) + "</b><span><b>" + esc(d.es) + "</b><small>" + mk(d.idea) + "</small></span><i>" +
           (open ? (b != null ? b + " %" : "") : "semana " + d.week) + "</i></button>";
       }).join("") + "</div>";
   }

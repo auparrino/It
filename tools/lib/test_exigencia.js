@@ -11,6 +11,7 @@
  *   cantidad exacta, sin repetidos, en todas las semanas;
  * - la ronda de elegir se elige o se arma, la de escribir se escribe, y la de
  *   mezclar trae semanas anteriores;
+ * - la respuesta correcta puede caer en cualquier lugar;
  * - una ronda se cierra con 60 % o a la segunda vez, y tres cierran la práctica;
  * - quien ya había superado la semana la conserva;
  * - las preguntas de la ficha de una palabra son sobre esa palabra, tres a lo
@@ -73,6 +74,16 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
   var old = x.Engine.blankSave(); old.weekStats = { 5: { attempts: 30, right: 24 } };
   ok(R.plan(old, 5).all, code + ": una semana ya superada sigue superada");
 
+  /* 2b. The right answer in any place: the course lists it first. */
+  var place = [0, 0, 0, 0], many = 0;
+  course.items.forEach(function (it) {
+    if (!it.options || it.options.length !== 3) return;
+    var m = D.mixOptions(it);
+    ok(m.options.slice().sort().join() === it.options.slice().sort().join(), code + " " + it.id + ": mezclar no cambia las opciones");
+    place[m.options.indexOf(it.answer)]++; many++;
+  });
+  ok(many < 50 || Math.max.apply(null, place) / many < 0.42, code + ": la correcta cae siempre en el mismo lugar: " + place.join(" / "));
+
   /* 3. The lessons: the gap questions among real forms. */
   var gaps = 0;
   course.weeks.forEach(function (w) {
@@ -86,5 +97,8 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
   // (German and Greek have a check written by hand in each block)
   if (code === "it" || code === "pt") ok(gaps > 50, code + ": chequeos con hueco en las lecciones: " + gaps);
 });
+// app.js mixes them when a round starts (nothing shows them as the course lists them)
+var app = require("fs").readFileSync(require("path").join(pack.DOCS, "js", "app.js"), "utf8");
+ok(/items = items\.map\(Drills\.mixOptions\)/.test(app), "app.js: startRound mezcla las opciones");
 console.log("\ncontroles: " + checks + "   errores: " + fails);
 process.exit(fails ? 1 : 0);

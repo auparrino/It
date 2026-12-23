@@ -89,7 +89,7 @@
 
     refNames: {},
 
-    why: [["viaje", "🧳 Viajar"], ["vivir", "🏠 Vivir en Brasil"], ["trabajo", "💼 Trabajo"],
+    why: [["leer", "📚 Leer historia, política y filosofía"], ["viaje", "🧳 Viajar"], ["vivir", "🏠 Vivir en Brasil"], ["trabajo", "💼 Trabajo"],
           ["musica", "🎶 Samba, bossa nova, MPB"], ["pareja", "❤️ Pareja, amigos, familia"], ["estudio", "🎓 Estudiar allá"],
           ["celpe", "📜 El Celpe-Bras"]],
 
@@ -161,6 +161,8 @@
                 colors: ["--mar", "--coral", "--sol", "--mata", "--ceu", "--coral-claro", "--mar-claro"], fallback: "#f2643d" },
 
     ui: {
+
+      searchEx: "crase, viajar, Machado…",
       langEs: "portugués",
       wordAdj: "portuguesa",
       // Three places (4.0): the path of the week, the library with everything, and the profile

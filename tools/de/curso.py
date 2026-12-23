@@ -877,8 +877,8 @@ WEEKS.append({
         cz(2, "Escribí el plural.", "die Frau → die ___", "Frauen", note="*-en*: *die Frauen*."),
         cz(2, "Escribí el plural.", "das Haus → die ___", "Häuser", note="Diéresis + *-er*: *die Häuser*."),
         cz(2, "Escribí el plural.", "das Handy → die ___", "Handys", note="Palabra extranjera: *-s*. *Handy* es «celular» (no se usa así en inglés)."),
-        cz(2, "Escribí el artículo.", "der Tisch + die Lampe = ___ Tischlampe", "die", note="Manda *die Lampe*."),
-        cz(2, "Escribí el artículo.", "die Hand + die Tasche = ___ Handtasche (la cartera)", "die", note="Manda *die Tasche*."),
+        cz(2, "Escribí der, die o das.", "der Tisch + die Lampe = ___ Tischlampe", "die", note="Manda *die Lampe*."),
+        cz(2, "Escribí der, die o das.", "die Hand + die Tasche = ___ Handtasche (la cartera)", "die", note="Manda *die Tasche*."),
         tr(2, "Son nenes (niños).", "Das sind Kinder.", ["Das sind Kinder.", "Sie sind Kinder."], note="En plural: *Das sind…* y sin artículo indefinido."),
         tr(2, "Las llaves están acá.", "Die Schlüssel sind hier.", note="*der Schlüssel* → *die Schlüssel*, sin cambio."),
         tr(2, "No son libros.", "Das sind keine Bücher.", note="Plural negado: *keine*."),
@@ -1135,8 +1135,7 @@ WEEKS.append({
                 "h": "ja, nein, doch",
                 "r": "A una pregunta **negativa** («¿No venís?», «¿No tenés tiempo?») el «sí» que contradice la negación es **doch**, no *ja*. *nein* confirma lo negativo: «no, no vengo».",
                 "table": {"head": ["Pregunta", "Respuesta", "Quiere decir"], "rows": [
-                    ["Kommst du?", "Ja.", "Sí, vengo."],
-                    ["Kommst du?", "Nein.", "No, no vengo."],
+                    ["Kommst du?", "Ja. / Nein.", "Sí, vengo. / No, no vengo."],
                     ["Kommst du nicht?", "*Doch!*", "Sí, sí vengo."],
                     ["Kommst du nicht?", "Nein.", "No, no vengo."],
                     ["Hast du keine Zeit?", "*Doch*, ich habe Zeit.", "Sí, tengo tiempo."],
@@ -1271,7 +1270,7 @@ WEEKS.append({
         cz(2, "Escribí el pronombre (er, sie o es).", "Wo ist die Tasche? – ___ ist hier.", "Sie", note="Repaso de la semana 3: *die Tasche* → *sie*, aunque sea una cosa. El pronombre copia el artículo alemán."),
         tr(2, "¿Dónde vive usted, señora Weber?", "Wo wohnen Sie, Frau Weber?", ["Wo wohnen Sie, Frau Weber?", "Frau Weber, wo wohnen Sie?"], "Repaso: W-Frage con el verbo segundo y, con *Sie*, la forma de *wir*: *wohnen*."),
         tr(2, "No es una mesa, es una silla.", "Das ist kein Tisch, das ist ein Stuhl.", ["Das ist kein Tisch, das ist ein Stuhl.", "Das ist kein Tisch. Das ist ein Stuhl.", "Das ist kein Tisch, sondern ein Stuhl."], "Repaso de la semana 3: «no es un» = *kein*, no *nicht ein*. *Tisch* y *Stuhl* son masculinos."),
-        cz(2, "Escribí el artículo.", "___ Mädchen heißt Lea.", "Das", note="Repaso de la semana 3: todo lo que termina en *-chen* es neutro, aunque sea una chica."),
+        cz(2, "Escribí el artículo.", "___ Mädchen da heißt Lea. (la chica de allá)", "Das", note="Repaso de la semana 3: todo lo que termina en *-chen* es neutro, aunque sea una chica."),
     ],
 })
 

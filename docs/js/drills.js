@@ -41,6 +41,18 @@
     return a;
   }
 
+  /* The options of an item in any order.  The course lists the right one
+     first, so nothing shows them as they come; only true / false / not said
+     keep theirs.  A copy: the item of the course is not touched. */
+  function mixOptions(it) {
+    if (!it || !it.options || it.options.length < 2 || it.mixed) return it;
+    var yes = String((root.LANG && root.LANG.exam && root.LANG.exam.yes) || "").toLowerCase();
+    if (yes && it.options.some(function (o) { return String(o).toLowerCase() === yes; })) return it;
+    var c = {};
+    Object.keys(it).forEach(function (k) { c[k] = it[k]; });
+    c.options = shuffle(it.options); c.mixed = 1;
+    return c;
+  }
   function sample(a, n) { return shuffle(a).slice(0, n); }
 
   /* Variety: never-seen items first, then the ones due, then those seen
@@ -417,7 +429,7 @@
   var VOC = null;           // word → { v, week }
 
   function indexVocab(course) {
-    VOC = {};
+    VOC = {}; SAME_ES = null;
     (course.weeks || []).forEach(function (w) {
       (w.vocab || []).forEach(function (v) { VOC[v[0]] = { v: v, week: w.week }; });
     });
@@ -427,7 +439,9 @@
   function wordKind(it, es) {
     var D = root.Diagnosi && root.Diagnosi.DATA;
     var first = String(es || "").split(/[,;/(]/)[0].trim().toLowerCase();
-    if (CR.verbRe && CR.verbRe.test(it) && /(ar|er|ir|ír)(se|lo|la|le)?$/.test(first)) return "v";
+    if ((!CR.verbRe || CR.verbRe.test(it) || !D) && /^[a-záéíóúñü]+(ar|er|ir|ír)(se|lo|la|le)?$/.test(first) && !/^(mujer|ayer|lugar|hogar|mar|taller|bar|poder|deber|placer|alquiler|militar|familiar|popular|similar|particular|primer|tercer)$/.test(first)) return "v";
+    var art = (R.vocab || {}).article;
+    if (art && art.test(it)) return "n";
     if (/^[¡¿]/.test(es || "")) return "x";
     if (/mente$/.test(it)) return "adv";
     if (D && D.nouns && (D.nouns[it] || (D.nounsByPlural && D.nounsByPlural[it]))) return "n";
@@ -443,6 +457,18 @@
     ["hora", /^(mañana|tarde|noche|mediodía|medianoche|madrugada|hoy|ayer|anteayer|pasado mañana|esta noche)\b/],
     ["dir", /^(norte|sur|este|oeste|derecha|izquierda|derecho|arriba|abajo|adelante|atrás)\b/],
     ["color", /^(rojo|azul|verde|amarillo|blanco|negro|gris|marrón|rosa|violeta|celeste|naranja)\b/],
+    ["cortesia", /^(sí|no|gracias|por favor|perdón|disculp|permiso|hola|chau|adiós|buen día|buenos días|buenas|bienvenid|de nada|salud|quizás|tal vez|claro|bueno,|ojalá)/],
+    ["enlace", /^(y|o|pero|sino|porque|aunque|sin embargo|entonces|además|también|tampoco|mientras|cuando|si|como|así que|por eso|es decir|o sea|en cambio|a pesar|ya que|apenas|hasta que|para que)\b/],
+    ["tiempo", /^(ahora|ya|todavía|después|antes|luego|pronto|siempre|nunca|a veces|a menudo|enseguida|recién|temprano|tarde|hace|desde|durante|de golpe|de repente|al final|primero|una vez|dentro de)\b/],
+    ["persona", /^(yo|vos|él|ella|nosotros|ustedes|ellos|ellas|usted|alguien|nadie|cada uno|todos|algo|nada|cualquier|ningún|algún|otro)/],
+    ["cantidad", /^(mucho|poco|un poco|bastante|demasiado|más|menos|casi|apenas|muy|tan|tanto|medio|la mitad|todo|solo)\b/],
+    ["pregunta", /^¿/],
+    ["comida", /^(el |la |los |las )?(pan|agua|café|té|vino|cerveza|leche|queso|carne|pollo|pescado|fruta|verdura|manzana|naranja|tomate|papa|arroz|huevo|sal|azúcar|aceite|manteca|sopa|ensalada|postre|torta|helado|desayuno|almuerzo|cena|plato|vaso|taza|cuchillo|tenedor|cuchara|jugo|jamón|limón|ajo|cebolla)\b/],
+    ["lugar", /^(el |la |los |las )?(casa|calle|plaza|ciudad|pueblo|barrio|escuela|oficina|hospital|farmacia|banco|correo|estación|aeropuerto|puerto|playa|mar|montaña|río|bosque|iglesia|museo|mercado|supermercado|tienda|negocio|restaurante|hotel|cocina|baño|dormitorio|habitación|jardín|puente|isla|campo|biblioteca|teatro|cine)\b/],
+    ["cuerpo", /^(el |la |los |las )?(cabeza|mano|pie|ojo|boca|nariz|oreja|brazo|pierna|espalda|panza|estómago|corazón|pelo|cara|diente|dedo|rodilla|garganta|piel|sangre)/],
+    ["ropa", /^(el |la |los |las )?(ropa|camisa|remera|pantalón|pollera|vestido|zapato|campera|abrigo|saco|sombrero|bufanda|medias|anteojos|paraguas)/],
+    ["trabajo", /^(el |la |los |las )?(médic|doctor|enfermer|abogad|maestr|profesor|ingenier|vendedor|cociner|moz|periodist|escritor|obrer|emplead|jef|director|estudiante|alumn|panader|polic|soldad|president|ministr|alcalde|rey|reina)/],
+    ["clima", /^(el |la |los |las )?(sol|lluvia|nieve|viento|nube|tormenta|calor|frío|niebla|hielo|llover|nevar)\b/],
     ["fam", /^(madre|padre|hermano|hermana|hijo|hija|tío|tía|abuel[oa]|prim[oa]|espos[oa]|marido|mujer|novi[oa]|sobrin[oa]|niet[oa]|suegr[oa]|cuñad[oa]|mamá|papá|padres|parientes)\b/]];
   function fieldOf(es) {
     var e = String(es || "").toLowerCase().trim();
@@ -473,6 +499,32 @@
     return [v[3] || "", v[2] ? "Ejemplo: *" + v[2] + "*" : ""].filter(Boolean).join(" ");
   }
 
+  /* What is right when a word is written from its Spanish: the entry whole or
+     each of its sides («obrigado / obrigada», «el (la)»), its synonyms
+     (LANG.rules.vocab.same) and any other word of the course with the very
+     same Spanish («gracias»: obrigado, valeu). */
+  var SAME_ES = null;
+  function sides(w) {
+    var out = [w].concat(String(w).indexOf(" / ") > 0 ? String(w).split(" / ") : []);
+    // «o / a personagem»: the article has two, the noun one
+    if (/^\S+ \/ \S+ \S+$/.test(w)) { var m = /^(\S+) \/ (\S+) (.+)$/.exec(w); out = [w, m[1] + " " + m[3], m[2] + " " + m[3]]; }
+    return out;
+  }
+  function wordAccept(v) {
+    if (!SAME_ES) {
+      SAME_ES = {};
+      Object.keys(VOC || {}).forEach(function (k) { var e = VOC[k].v, s = esKey(e[1]); (SAME_ES[s] = SAME_ES[s] || []).push(e[0]); });
+    }
+    var out = [], syn = ((R.vocab || {}).same || []);
+    [v[0]].concat(SAME_ES[esKey(v[1])] || []).forEach(function (w) { out = out.concat(sides(w)); });
+    syn.forEach(function (g) { if (g.some(function (x) { return out.indexOf(x) >= 0; })) out = out.concat(g); });
+    var art = (R.vocab || {}).article;
+    return out.filter(function (x, i) { return x && out.indexOf(x) === i; }).sort(function (a, b) { return (b === v[0]) - (a === v[0]); })
+      // the noun with its article is what is learnt; without it, «casi» (engine)
+      .filter(function (x) { return !art || !art.test(v[0]) || art.test(x); });
+  }
+  function esKey(es) { return String(es || "").toLowerCase().replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim(); }
+
   function vocabItem(word, state, write) {
     var e = VOC && VOC[word];
     if (!e) return null;
@@ -501,7 +553,7 @@
     }
     return { id: id, src: "vocab", type: "cloze", topic: "vocabolario",
              prompt: TX.howSay || "¿Cómo se dice?", stem: "«" + v[1] + "» → ___", answer: v[0],
-             accept: [v[0]], note: wordNote(v), say: v[0] };
+             accept: wordAccept(v), note: wordNote(v), say: v[0] };
   }
 
   /* A word is met before it is asked (as the phrases are): a card with the
@@ -581,7 +633,8 @@
     // the new words written after all the recognitions, in another order
     var writeNew = pair ? shuffle(fresh).map(function (w) { return vocabItem(w, state, true); }) : [];
     var room = Math.max(0, size - recog.length - writeNew.length);
-    var rest = unwritten.concat(written, due).slice(0, Math.max(room, fresh.length ? 0 : size))
+    // something of the week still to write: only that (one word left is a round of one, not of twelve)
+    var rest = unwritten.concat(fresh.length || unwritten.length ? [] : written, due).slice(0, Math.max(room, fresh.length ? 0 : size))
       .map(function (w) { return vocabItem(w, state); });
     return recog.concat(writeNew, rest).filter(Boolean).slice(0, size);
   }
@@ -1039,7 +1092,8 @@
   /* Dominala: one long session over the whole week, no lives, the unseen
      exercises first (so one pass also covers the week).  Written items stay
      written: mastering is producing, not recognising. */
-  var DOMINA_SIZE = 30;
+  var DOMINA_SIZE = 20;         // the whole mission: 16 of the week and 4 of a month ago or more
+  var DOMINA_OLD = 4;
   /* An attempt that fell short leaves ws.domShort (the right answers it
      lacked); the next attempt is then a short one, three questions per
      missing answer, between 10 and the full 30, with the same 85 %. */
@@ -1057,7 +1111,9 @@
   }
   function buildDomina(course, week, state, opts) {
     opts = opts || {};
-    var size = opts.size || DOMINA_SIZE;
+    var full = !opts.size || opts.size >= DOMINA_SIZE;
+    var old = full && !opts.noOld && root.Reglas && root.Reglas.oldItems && state ? root.Reglas.oldItems(state, week.week, DOMINA_OLD) : [];
+    var size = (opts.size || DOMINA_SIZE) - old.length;
     var map = opts.map || itemsById(course);
     var pool = (week.items || []).map(function (id) { return map[id]; })
       .filter(function (it) { return it && !(opts.silent && it.type === "listen"); });
@@ -1073,14 +1129,9 @@
     // A few rules of a month ago or more, written, with new sentences
     // (it.old: reported apart, they do not count for the 85 %).  Not in
     // the short attempt: that one only confirms the week.
-    if (root.Reglas && root.Reglas.oldItems && state && size >= DOMINA_SIZE) {
-      root.Reglas.oldItems(state, week.week, DOMINA_OLD).forEach(function (it, k) {
-        out.splice(Math.floor((k + 1) * out.length / (DOMINA_OLD + 1)), 0, it);
-      });
-    }
+    old.forEach(function (it, k) { out.splice(Math.floor((k + 1) * out.length / (DOMINA_OLD + 1)), 0, it); });
     return out;
   }
-  var DOMINA_OLD = 4;
   // The week is mastered by passing that session, or (saves from before it
   // existed) by 85 % over the last 30 answers with the week covered.
   function dominated(ws, week, state) {
@@ -1218,6 +1269,7 @@
 
   var api = {
     shuffle: shuffle,
+    mixOptions: mixOptions,
     sample: sample,
     itemsById: itemsById,
     conjugationDrill: conjugationDrill,

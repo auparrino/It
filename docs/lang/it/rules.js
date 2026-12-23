@@ -446,6 +446,7 @@
 
     /* The words of the week (drills.js wordKind, wordTopic). */
     vocab: {
+      same: [["ciao", "salve"], ["piacere", "molto piacere"], ["scusa", "scusi"], ["grazie", "grazie mille"]],
       adj: [/(at|ut|it)[oaie]$/, /(oso|osa|ivo|iva|ico|ica)$/],
       article: /^(il|lo|la|l'|i|gli|le)\s+/
     },

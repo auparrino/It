@@ -227,7 +227,7 @@
     var base = { week: o.week, known: o.known, rnd: o.rnd, text: text(it), not: acc, sentence: toks.length === 1 ? it.stem || "" : ans };
     // what the sentence says about the gap (LANG.rules.distract.variants)
     var gv = toks.length === 1 && DR.variants && DR.variants(it, low(ans));
-    if (gv && gv.list) opts = shuffle(gv.list.filter(function (x) { return !acc.some(function (a) { return fold(a) === fold(x); }) && fold(x) !== fold(ans) && (piece || real(x)); }), o.rnd).slice(0, 3);
+    if (gv && gv.list) opts = shuffle(gv.list.filter(function (x) { return !(DR.same || []).some(function (g) { return g.indexOf(low(x)) >= 0 && acc.some(function (a) { return g.indexOf(low(a)) >= 0; }); }) && !acc.some(function (a) { return fold(a) === fold(x); }) && fold(x) !== fold(ans) && (piece || real(x)); }), o.rnd).slice(0, 3);
     if (piece && opts.length < 2) return null;
     if (toks.length === 1 && opts.length < 2) opts = of(ans, Object.assign({ n: 3, it: it }, base));
     else if (toks.length === 1) opts = opts.map(function (x) { return ans.charAt(0) !== low(ans).charAt(0) ? x.charAt(0).toUpperCase() + x.slice(1) : x; });

@@ -18,8 +18,41 @@
   function regla() { return ((root.LANG || {}).rules || {}).elegir || null; }
   function parrafos(ep) { return String(ep.text || "").split(/\n+/).filter(function (p) { return /\S/.test(p); }); }
 
-  /* Spaced: about one every CADA words, no two of the same word together. */
+  /* The places written by hand for a reading (docs/lang/<código>/eligiendo_data.js):
+     the grammar of its week, where the sentence in sight decides.
+       ELIGIENDO_DATA[id] = [["temevo che *fosse* tardi", "era", "porqué"], …]
+     The piece is copied from the text, with the word between asterisks; the
+     second is the form that competes (or two, in a list). */
+  function propios(ep) {
+    var D = (root.ELIGIENDO_DATA || {})[ep.id] || [], ps = parrafos(ep), out = [];
+    D.forEach(function (x) {
+      var m = /^([^*]*)\*([^*]+)\*([^*]*)$/.exec(x[0]);
+      if (!m) return;
+      var piece = m[1] + m[2] + m[3];
+      for (var p = 0; p < ps.length; p++) {
+        var at = ps[p].indexOf(piece);
+        if (at < 0) continue;
+        out.push({ p: p, at: at + m[1].length, len: m[2].length, bien: m[2], mal: [].concat(x[1]), why: x[2], propio: 1 });
+        return;
+      }
+    });
+    return out;
+  }
+
+  var MAX = 8, CERCA = 45;        // at most eight; none closer than this many letters to another
   function huecos(ep, week) {
+    var own = propios(ep), out = own.slice(0, MAX);
+    // the general rule of the language (the article) fills what is left, two at most beside the own ones
+    var more = delTexto(ep, week), room = own.length ? Math.min(2, MAX - out.length) : MAX;
+    more.forEach(function (h) {
+      if (room <= 0 || out.some(function (o) { return o.p === h.p && Math.abs(o.at - h.at) < CERCA; })) return;
+      out.push(h); room--;
+    });
+    return out.sort(function (a, b) { return a.p - b.p || a.at - b.at; });
+  }
+
+  /* Spaced: about one every CADA words, no two of the same word together. */
+  function delTexto(ep, week) {
     var R = regla(), out = [], since = CADA, last = "";
     if (!R) return out;
     parrafos(ep).forEach(function (t, p) {
@@ -39,7 +72,7 @@
   function esc(s) { return H.esc(s); }
   function start(ep, week) {
     var h = huecos(ep, week);
-    S = { id: ep.id, h: h.map(function (x) { return Object.assign({ o: Math.random() < 0.5 ? [x.bien, x.mal] : [x.mal, x.bien], pick: null }, x); }) };
+    S = { id: ep.id, h: h.map(function (x) { return Object.assign({ o: [x.bien].concat(x.mal).map(function (o) { return [Math.random(), o]; }).sort(function (a, b) { return a[0] - b[0]; }).map(function (o) { return o[1]; }), pick: null }, x); }) };
   }
   // The next one to choose: what comes after it waits, to read in order.
   function toca() { for (var i = 0; i < S.h.length; i++) if (S.h[i].pick == null) return i; return -1; }
@@ -60,7 +93,7 @@
         S.h.forEach(function (x, i) { if (x.p !== p) return; o += esc(t.slice(at, x.at)) + hueco(x, i, now); at = x.at + x.len; });
         return "<p>" + o + esc(t.slice(at)) + "</p>";
       }).join("") + "</div></div>" +
-      '<div class="el-why" id="elwhy" aria-live="polite">' + (now < 0 ? "<b>" + good + " de " + S.h.length + " a la primera</b>" + '<button class="btn" id="elfin">Listo</button>' : "") +
+      '<div class="el-why" id="elwhy" aria-live="polite">' + (now < 0 ? "<b>" + good + " de " + S.h.length + " a la primera</b>" + '<button class="btn" id="elfin">Seguir con las preguntas</button>' : "") +
         (w ? '<p class="' + (w.pick === w.bien ? "si" : "no") + '"><b lang="' + esc(H.tts()) + '">' + esc(w.bien) + "</b> " + H.mk(w.why) + "</p>" : now === 0 ? "<p>Tocá la forma que va en el primer lugar.</p>" : "") + "</div>";
   }
   function wire(screen, ep, week) {
@@ -84,7 +117,7 @@
     if (q("#elfin")) q("#elfin").onclick = out;
   }
 
-  var api = { huecos: huecos, sirve: sirve, render: render, wire: wire, parrafos: parrafos, MIN: MIN, attach: function (h) { H = h; } };
+  var api = { huecos: huecos, propios: propios, sirve: sirve, render: render, wire: wire, parrafos: parrafos, MIN: MIN, attach: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Eligiendo = api;
 })(typeof window !== "undefined" ? window : globalThis);

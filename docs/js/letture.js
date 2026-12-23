@@ -219,7 +219,8 @@
                  note: a === NOT_SAID ? "El texto no lo dice: no alcanza con que sea posible." : "" });
     });
     out.push({ id: "caccia:" + ep.id, src: "lettura", ep: ep.id, type: "hunt",
-               prompt: (DATA.hunt || "Caza de formas · ") + ep.grammar,
+               // (without naming the forms: ep.grammar lists some of the ones to find)
+               prompt: String(DATA.hunt || "Caza de formas").replace(/[\s·:]+$/, ""),
                // say how many: a correct form the list left out does not look like a miss
                stem: ep.text ? ep.hunt.label + " (" + huntTargets(ep).length + ")" : ep.hunt.label,
                answer: ep.hunt.targets.join(", ") });

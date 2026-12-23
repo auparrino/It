@@ -463,7 +463,7 @@ html[data-lang="pick"] header.top, html[data-lang="pick"] nav.nav { display: non
 .ref-go { font: inherit; font-size: .78rem; font-weight: 700; padding: 1px 8px; margin-left: 2px; border-radius: 999px;
   border: 1px solid color-mix(in srgb, currentColor 35%, transparent); background: transparent; color: inherit;
   cursor: pointer; vertical-align: 1px; white-space: nowrap; }
-.glossbox.has-ref { pointer-events: auto; }
+.glossbox.on.has-ref { pointer-events: auto; }
 .glossbox .ref-gl { display: inline-block; margin: 6px 0 0; font-size: .85rem; padding: 3px 10px;
   border-color: currentColor; }
 .refsheet { width: min(94vw, 480px); max-height: calc(100vh - 150px); max-height: calc(100dvh - 150px);

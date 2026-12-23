@@ -502,7 +502,7 @@ _RAW = [
      "Una vez, hoy: perdi a chave."),
     (21, "perfeito_composto", "Ontem tenho trabalhado até tarde.", "tenho trabalhado", "trabalhei",
      "Ontem pide perfeito simple: trabalhei. Tenho trabalhado = vengo trabajando."),
-    (21, "perfeito_composto", "Nas últimas semanas estudei muito todos os dias.", "estudei", "tenho estudado",
+    (21, "perfeito_composto", "Nas últimas semanas estudei muito e continuo estudando.", "estudei", "tenho estudado",
      "Una repetición que llega hasta hoy va en perfeito composto: tenho estudado muito."),
 
     # ------------------------------------------------------------------
@@ -946,7 +946,7 @@ _RAW = [
      "Acordar = despertarse. Acordarse = lembrar(-se)."),
     (3, "falso_amigo", "A tenda está fechada hoje.", "tenda", "loja",
      "Tenda = carpa. La tienda = a loja."),
-    (8, "falso_amigo", "Vou ao sótão buscar o vinho.", "sótão", "porão",
+    (8, "falso_amigo", "Vou descer ao sótão para buscar o vinho.", "sótão", "porão",
      "Sótão = altillo. El sótano = o porão."),
     (11, "falso_amigo", "Coloquei salsa de tomate no macarrão.", "salsa", "molho",
      "Salsa = perejil. La salsa = o molho."),
@@ -1311,7 +1311,7 @@ ALT = {
     "Espero que você gostou do presente.": [],
     "Comprei o livro para eles leiam.": [],
     "Ontem tenho trabalhado até tarde.": [],
-    "Nas últimas semanas estudei muito todos os dias.": [],
+    "Nas últimas semanas estudei muito e continuo estudando.": [],
     "Me olvidei da reunião de ontem.": ["Esqueci-me", "Eu me esqueci", "Esqueci"],
     "Ontem fomos a estreia da peça no Theatro Municipal.": ["na estreia"],
     "Entregue a chave a portaria do condomínio.": ["na portaria"],

@@ -73,7 +73,7 @@
       '<p class="muted small">Tener la meta a la vista ayuda a sostener el esfuerzo. Podés cambiarla en ' + esc(UI().me) + ".</p>" +
       '<span class="chips">' + why.map(function (w) { return chip("data-obwhy", w[0], esc(w[1]), ob.why === w[0]); }).join("") + "</span></div>" +
       '<div class="card onb"><h2>¿Cuánto tiempo por día?</h2>' +
-      '<p class="muted small">' + esc((UI().partial || {}).pace || "Con 20 minutos, 5 días por semana, el curso lleva un año. Menos también sirve: tarda más.") + "</p>" +
+      '<p class="muted small">' + esc((UI().partial || {}).pace || "Lo que importa es volver, más que el rato. Abajo ves cuándo llegás.") + "</p>" +
       '<span class="chips">' + [10, 15, 20, 30, 45].map(function (m) { return chip("data-obmin", m, m + " min", ob.min === m); }).join("") + "</span>" +
       '<p class="muted small" style="margin-top:10px">¿Cuántos días por semana?</p>' +
       '<span class="chips">' + [3, 4, 5, 6, 7].map(function (d) { return chip("data-obdays", d, d + " días", ob.days === d); }).join("") + "</span>" +
@@ -209,7 +209,7 @@
     var w = H.week(), Pl = root.Plan;
     var pend = rt.list.filter(function (r) { return !r.done; }).length;
     return '<div class="card leerhoy" id="leerhoy"><b>' + esc(rt.title) + "</b>" +
-      '<span class="muted small"> · ' + (pend ? (pend === 1 ? "una sin leer" : pend + " sin leer") : "las de esta semana, leídas") + "</span>" +
+      '<span class="muted small"> · ' + (pend ? "para elegir" : "las de esta semana, leídas") + "</span>" +
       '<div class="eps">' + rt.list.slice(0, LEER_MAX).map(function (r) {
         var min = Pl ? Pl.readMinutes(r.words, Pl.levelOf({ level: r.level })) : 3;
         return '<button class="ep' + (r.done ? " done" : "") + '" data-leer="' + esc(r.id) + '"><span class="e">' + r.emoji + "</span>" +

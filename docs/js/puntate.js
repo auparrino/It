@@ -193,7 +193,12 @@
           if (ok) right++;
           all("[data-puq]", function (x) { x.disabled = true; if (x.dataset.puq === e.questions[k][2]) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
           H.sound(ok);
-          setTimeout(function () { if (box.isConnected) step(k + 1); }, ok ? 650 : 1600);
+          if (ok) { setTimeout(function () { if (box.isConnected) step(k + 1); }, 650); return; }
+          // missed: time to look at it (and at the text, above), and on with a tap
+          var nx = document.createElement("button");
+          nx.className = "btn"; nx.textContent = "Seguir"; nx.style.marginTop = "10px";
+          nx.onclick = function () { step(k + 1); };
+          b.parentNode.parentNode.appendChild(nx); nx.focus();
         };
       });
     }

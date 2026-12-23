@@ -296,6 +296,8 @@
       due.forEach(function (t) {
         part = part.replace(t.re, function (m) {
           var r = t.plain;
+          // «+…»: the word stays as it was written, with its gloss behind
+          if (r.charAt(0) === "+") { changed = true; return m + " (" + r.slice(1) + ")"; }
           var lead = m.charAt(0);
           if (lead && lead === lead.toUpperCase() && lead !== lead.toLowerCase()) r = r.charAt(0).toUpperCase() + r.slice(1);
           changed = true;

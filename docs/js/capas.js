@@ -41,7 +41,7 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
-  function mk(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, '<i class="it">$1</i>'); }
+  function mk(s) { return esc(s).replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, '<i class="it">$1</i>'); }
   function UI() { return (root.LANG && root.LANG.ui) || {}; }
   function st() { return H && H.state ? H.state() : { unlocked: 1, cards: {} }; }
   function curWeek(s) { return Math.min(Math.max((s || st()).unlocked || 1, 1), 52); }
@@ -173,7 +173,7 @@
         bk.kind === "verb" && bk.aux ? ", pasado compuesto con <i class=\"it\">" + esc(bk.aux === "both" ? "avere / essere" : bk.aux) + "</i>" :
         bk.kind === "adj" && bk.forms ? ": <i class=\"it\">" + esc(bk.forms.join(", ")) + "</i>" : "");
     }
-    return '<div class="card cq-word" id="cqword"><div class="cq-head"><h2><i class="it">' + esc(x.term) + "</i>" +
+    return '<div class="card cq-word" id="cqword"><div class="cq-head"><h2><i class="it">' + esc(x.name || x.term) + "</i>" +
         (x.lemma && x.lemma !== x.term ? ' <small class="muted">de <i class="it">' + esc(x.lemma) + "</i></small>" : "") + "</h2>" +
         '<button class="tab" data-csay="' + esc(x.term) + '" aria-label="escuchar">🔊</button></div>' +
       (x.es ? '<p class="cq-es">' + esc(x.es) + "</p>" : "") +

@@ -30,4 +30,7 @@ ok(first("de", "dativo").length > 3 && first("de", "dativo").slice(0, 3).every(f
 ok(first("el", "ερχομαι").length > 0, "el: sin tildes también");
 ok(first("it", "matteotti").length > 0 && first("it", "Matteotti").length === first("it", "matteotti").length, "it: un nombre, con o sin mayúscula");
 ok(first("pt", "subjuntivo").length > 3, "pt: un tema en español");
+ok(/mar\b/.test(first("el", "mar")[0].d), "el: «mar» trae primero θάλασσα: " + first("el", "mar")[0].t);
+ok(first("de", "Kant").slice(0, 4).some(function (e) { return e.k === "leer"; }), "de: «Kant» encuentra sus lecturas");
+ok(first("el", "Sócrates").some(function (e) { return e.k === "leer"; }), "el: «Sócrates», escrito en castellano, encuentra su lectura");
 T.done();

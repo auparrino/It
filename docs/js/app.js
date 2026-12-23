@@ -670,6 +670,7 @@
 
   function go(tab) {
     stopLampo();
+    if (tab === "biblio" && window.Buscador) Buscador.reset();       // the shelves, not the last search
     if (tab === "percorso") trailW = 0;
     if (karaoke) { stopKaraoke(); document.body.classList.remove("kar-partial", "kar-audio"); }
     view.tab = view.screen = tab;
@@ -1403,7 +1404,7 @@
     return '<section class="todo"><h2 class="sec">Todo lo de esta semana</h2><p class="muted">' + mk(w.focus) + "</p>" + done +
       F("wk:mis", "Las misiones", plan.filter(function (x) { return x.done; }).length + " de " + plan.length, missions(w, weekStat(w.week), nChal), wide || !o.today) +
       (w.vocab && w.vocab.length ? F("wk:voc", "Las palabras", prod + " de " + w.vocab.length, vocabCard(w), !o.today) : "") +
-      F("wk:key", "Lo que se juega", "", can + '<div class="card"><ul class="keys">' + w.keys.map(function (k) { return "<li>" + esc(k) + "</li>"; }).join("") + "</ul>" +
+      F("wk:key", "Lo que se juega", "", can + '<div class="card"><ul class="keys">' + w.keys.map(function (k) { return "<li>" + mk(k) + "</li>"; }).join("") + "</ul>" +
         (window.Esencial ? Esencial.offerHtml(state, w) : "") +   // the week in ten lines (esencial.js)
         (refs.length ? '<h3>Lectura de apoyo</h3><p class="refs">' + refs.join(" · ") + "</p>" : "") + "</div>" +
         // the week of a station: the summaries of the three weeks it reviews
@@ -1979,6 +1980,7 @@
     html += fold("lg:speed", "⏱️ Tu velocidad de lectura", lastSpeed ? "~" + lastSpeed + " palabras por minuto" : "todavía sin medir",
       '<p class="muted">Cada lectura se cronometra sola: desde que abrís el texto hasta «Terminé». Cuenta si después contestás bien el 70 % o más ' +
         "(leer rápido sin entender no es leer).</p>" +
+      '<div class="row"><button class="tab" id="relojset">' + (state.reloj ? "No mostrarme el reloj al leer" : "Mostrarme el reloj al leer") + "</button></div>" +
       (curve.length ? (C ? C.curveSvg(curve) : "") + '<p class="muted small">Palabras por minuto en la primera lectura de cada semana del curso.</p>'
         : '<p class="muted small">Todavía no hay lecturas medidas.</p>') +
       (bestIds.length ? "<h3>Releé para bajar el tiempo</h3><div class=\"eps\">" + bestIds.slice(0, 5).map(function (id) {
@@ -2045,6 +2047,7 @@
     var r = Letture.speedCommit(state, round.arg, view.result.pct);
     if (r.why === "none") return;
     persist();
+    if (!state.reloj) return;                    // the clock is not shown unless it was turned on
     var msg = r.counted ? "⏱️ Leíste a <b>" + r.wpm + " palabras por minuto</b>" +
         (r.re && r.prev ? (r.wpm > r.prev ? ": ¡más rápido que tu mejor (" + r.prev + ")!" : " (tu mejor: " + r.prev + ").") : ".") +
         " Releelo cuando quieras para bajar el tiempo."
@@ -2082,8 +2085,8 @@
         '<p class="muted small">Primera pasada con el texto a 0,8×, segunda a 1× solo con las palabras clave, tercera solo audio: la escucha ' +
         "cuenta como input y suma xp. Esta semana llevás " + listeningWeek() + " min de escucha.</p></div>" +
       (ep.flood && !enh ? '<button class="btn wide ghost" id="enh">🌊 Segunda lectura con la estructura resaltada</button>' : "") +
-      '<p class="muted small speed-line">⏱️ El reloj corre desde que abriste el texto: cuando termines, tocá «Terminé». ' +
-        (best ? "Tu mejor en este texto: <b>" + best + " palabras por minuto</b>." : "Cuenta si después entendiste el " + Letture.SPEED_MIN_PCT + " % o más.") + "</p>" +
+      (!state.reloj ? "" : '<p class="muted small speed-line">⏱️ El reloj corre desde que abriste el texto: cuando termines, tocá «Terminé». ' +
+        (best ? "Tu mejor en este texto: <b>" + best + " palabras por minuto</b>." : "Cuenta si después entendiste el " + Letture.SPEED_MIN_PCT + " % o más.") + "</p>") +
       (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide ghost" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas</button>' : "") +
       '<button class="btn wide" id="lquiz">Terminé → preguntas y caza de formas</button>';
   }
@@ -2388,7 +2391,7 @@
   /* *palabra* marca una forma de la lengua, **texto** una regla clave. */
   function mk(text) {
     return esc(text)
-      .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+      .replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "<b>$1</b>")       // an italic may sit inside
       .replace(/\*([^*]+)\*/g, '<i class="it">$1</i>');
   }
 
@@ -2642,6 +2645,8 @@
     // «¿Qué notás?» with its own examples took the place of «Mirá»: the block's, here
     var nst = les ? les.steps.filter(function (x) { return x.kind === "notice" && x.i === i; })[0] : null;
     if (nst && nst.n.own && b.ex && b.ex.length) html += '<details class="more"><summary>Los ejemplos de la lección</summary>' + lookList(b, b.ex, String(i)) + "</details>";
+    // the «why» of a block without a trap or a shortcut of its own
+    if (b.more && b.more.length && !b.warn && !b.tip) html += renderBlock({ more: b.more }, i).replace(/^<section class="blk">|<\/section>$/g, "");
     return html + "</section>";
   }
   // 🗂️ A big table as cards, one row each, to swipe.
@@ -2760,7 +2765,7 @@
         (nextS == null && window.Esencial ? Esencial.offerHtml(state, w, "lesson") : "") +   // the week's summary, to complete (esencial.js)
         '<p class="muted">' + (pct === 100 ? "Perfecta: ni un error en los chequeos." :
           pct >= 70 ? "Bien. Lo que fallaste vuelve mañana en el repaso, con su regla." :
-          "Lo que fallaste vuelve mañana en el repaso, con su regla. Antes de seguir, entrená esta parte: el entrenamiento pasa adelante en la semana.") + "</p>" +
+          "Lo que fallaste vuelve mañana en el repaso, con su regla. La práctica de la semana la vuelve a pedir.") + "</p>" +
         '<div class="row centerrow" style="margin-top:14px">' +
         (nextS != null && !partDone ? '<button class="btn" id="lesnextpart" data-part="' + nextS + '">📘 Lección ' + (nextS + 1) + " →</button>" :
           '<button class="btn" id="lesplay">🎯 A entrenar' + (psd ? " esta parte" : "") + "</button>" +
@@ -3109,11 +3114,12 @@
       // (The AI story of the week gave way to a text written by hand for
       // every week: «La settimana» / «A semana», in Leggi / Ler and as the week's reading.)
     }
-    // The duel that opens this week (both forms taught by now): optional.
+    // The duel that opens this week (both forms taught by now): choosing
+    // between two forms is the core of the practice, so it is part of the week.
     if (window.Duelli) Duelli.DUELLI.filter(function (d) { return d.week === w.week; }).forEach(function (d) {
       var best = (state.duelli || {})[d.id];
-      m({ kind: "duello", arg: d.id, done: !!best && best.pct >= 80, ico: "⚔️", title: "Duelo: " + d.title, opt: true,
-          sub: best ? "Tu mejor: " + best.pct + " %" + (best.pct >= 80 ? "" : " · Te falta: 80 %") : "Opcional · " + d.sub });
+      m({ kind: "duello", arg: d.id, done: !!best && (best.pct >= 80 || best.n >= 2), ico: "⚔️", title: "Duelo: " + d.title,
+          sub: best ? "Tu mejor: " + best.pct + " %" + (best.pct >= 80 || best.n >= 2 ? "" : " · con 80 %, o a la segunda, queda") : d.sub });
     });
     if (window.Estacion) Estacion.missions(w, state, course).forEach(m);   // repaso de las tres semanas anteriores, opcional (estacion.js)
     if (window.Escritos) Escritos.missions(w, state).forEach(m);   // escritura guiada (escritos.js), opcionales
@@ -3123,11 +3129,19 @@
         sub: domDone ? "Dominada" + (st.domPct ? " · " + st.domPct + " %" : "")
           : w.lesson && !lessonRead(w.week) ? "Se abre cuando termines la lección: pregunta toda la semana"
           : st.domShort > 0
-          ? "Te faltaron " + st.domShort + " para el 85 %: ahora es una ronda corta de " + Drills.dominaSize(st) +
+          ? (st.domShort === 1 ? "Te faltó 1" : "Te faltaron " + st.domShort) + " para el 85 %: ahora es una ronda corta de " + Drills.dominaSize(st) +
             " preguntas, con 85 % la ganás" + (w.week >= DOMINA_GATE ? " · abre la semana siguiente" : "")
           : "Una sola sesión de " + Drills.DOMINA_SIZE + " preguntas de toda la semana, sin vidas: con 85 % la ganás" +
             (w.week >= DOMINA_GATE ? " · abre la semana siguiente" : "") +
             (st.domBest ? " · tu mejor intento: " + st.domBest + " % · Te falta: 85 %" : "") });
+    /* What a week asks, and nothing else: its lessons, its words, the three
+       rounds of the practice, its duel, its reading and Dominala.  The rest
+       is all there, optional: a week of twenty compulsory missions was a debt
+       from its first day (audit, December 2026). */
+    out.forEach(function (x) {
+      if (CORE[x.kind] || (x.kind === "ep" && (Letture.byId(x.arg) || {}).series === "settimana")) return;
+      if (!x.opt) { x.opt = true; if (!x.done && !/^Opcional/.test(x.sub || "")) x.sub = "Opcional · " + x.sub; }
+    });
     // A lesson with less than 70 % in its checks: its training comes right
     // after the lesson, before the rest.
     if ((state.lessonScore || {})[w.week] != null && state.lessonScore[w.week] < 70) {
@@ -3141,6 +3155,7 @@
     }
     return out;
   }
+  var CORE = { lez: 1, vocab: 1, play: 1, play2: 1, duello: 1 };
   // From this week on, Dominala opens the next one (before, the lesson and
   // the twenty right answers, so as not to scare anyone off).
   var DOMINA_GATE = 5;
@@ -3287,7 +3302,7 @@
     var doneIds = Object.keys(state.letture || {}).filter(function (id) { return Letture.byId(id); });
     if (doneIds.length) input.push(btn('id="playlib"', "🎧", UI.easyListen, "Re-escuchá las " + doneIds.length + " lecturas que ya hiciste, solo audio, una tras otra."));
     var sp = Letture.speedStore ? Letture.speedStore(state) : null, best = sp ? Object.keys(sp.best).filter(function (id) { return Letture.byId(id); }) : [];
-    if (best.length) {
+    if (best.length && state.reloj) {
       var id0 = best[best.length - 1], ep0 = Letture.byId(id0);
       input.push(btn('data-ep="' + esc(id0) + '"', "⏱️", "Releé contra el reloj", esc(ep0.title) + " · tu mejor: " + sp.best[id0] + " palabras por minuto"));
     }
@@ -3494,6 +3509,8 @@
       if (!items.length) { toast("🤫 Modo silencioso: esto es todo de escuchar. Sacalo (🤫 arriba) para practicarlo."); return; }
     }
     if (!items.length) { toast("No hay preguntas para este modo todavía."); return; }
+    // the options in any order (the course lists the right one first)
+    items = items.map(Drills.mixOptions);
     // the real voices of the pairs, looked up while the round starts
     if (window.Voci) Voci.prefetch(items.filter(function (x) { return x.type === "coppia" && !(LG.realVoiceSkip || {})[x.cat]; })
       .map(function (x) { return x.say; }));
@@ -3507,6 +3524,7 @@
             (view.screen === "lettura" && view.epFrom === "briefing") ? "briefing" :
             view.screen === "lettura" && view.epFrom === "hoy" ? "hoy" : null,
       items: items,
+      n: items.length,         // what the round is; the misses to go over come after
       i: 0,
       right: 0,
       close: 0,
@@ -3527,7 +3545,7 @@
       // the week's missions before the round: the result says what moved (3.1)
       plan0: planSnap(course.weeks[view.week - 1]),
       // «¿Cuánto creés que vas a sacar?» before Dominala and the boss
-      askPredict: kind === "domina" || kind === "boss",
+      askPredict: kind === "boss",
       predict: null,
       // A chest ticket or the daily challenge: double xp for this round.
       boost: kind === "giorno" || (state.boost > 0 && kind !== "review" && kind !== "pausa")
@@ -3538,7 +3556,13 @@
     savePending();
   }
 
+  var REPASAR = 3;             // the misses asked again at the end of a round, at most
   function currentItem() { return round.items[round.i]; }
+  // «4 de 12», and after the last one, «Para revisar 1 de 2».
+  function countLabel() {
+    var n = round.n || round.items.length;
+    return round.i < n ? (round.i + 1) + UI.of + n : "Para revisar " + (round.i - n + 1) + UI.of + (round.items.length - n);
+  }
 
   // What this round is: its name, and in the practice of the week which of
   // the three it is and what it is for.
@@ -3558,10 +3582,10 @@
         (hearts ? '<span class="hearts">' + hearts + "</span>" : "") +
         // Drawn at the previous step and grown after paint, so it visibly advances.
         '<span class="progressline"><i style="width:' +
-          Math.round(Math.max(0, round.i - 1) / round.items.length * 100) + '%" data-to="' +
-          Math.round(round.i / round.items.length * 100) + '"></i></span>' +
-        '<span class="muted">' + (round.i + 1) + UI.of + round.items.length + "</span>" +
-        dai(round.i, round.items.length) +
+          Math.round(Math.min(1, Math.max(0, round.i - 1) / (round.n || round.items.length)) * 100) + '%" data-to="' +
+          Math.round(Math.min(1, round.i / (round.n || round.items.length)) * 100) + '"></i></span>' +
+        '<span class="muted">' + countLabel() + "</span>" +
+        dai(round.i, round.n || round.items.length) +
         (round.combo > 1 ? '<span class="combo pop" title="Racha de respuestas escritas">✍️×' + round.combo + "</span>" : "") +
         '<button class="btn ghost" id="quit">✕</button>' +
       "</div>" + roundName();
@@ -3641,7 +3665,7 @@
       : glossify(it, it.stem).replace(/_{3,}/g, function () {
         return multi ? '<span class="gap n">' + (++gi) + "</span>" : '<span class="gap">&nbsp;</span>';
       });
-    var prompt = (it.retry ? '<div class="badge-new">🔁 Segunda vez, más fácil</div>' : "") +
+    var prompt = (it.retry ? '<div class="badge-new">🔁 Para revisar</div>' : "") +
       (it.unamas && window.UnaMas ? UnaMas.badge(it) : "") +
       (it.mio && !it.retry ? '<div class="badge-new">\u270d\ufe0f Tu frase, tal cual la escribiste</div>' : "") +
       '<div class="prompt">' + esc(DV ? DV.plain(it.prompt || "") : it.prompt || "") + "</div>" +
@@ -3685,7 +3709,7 @@
         (wv[2] ? '<div class="note">' + esc(wv[2]) + "</div>" : "") +
         desgloseHtml(wv[2], false) +
         '<div class="row" style="margin-top:14px"><button class="btn ghost" id="sayit">🔊 Escuchar</button></div>' +
-        '<p class="muted">Decila en voz alta: en un rato te pregunto qué significa.</p>' +
+        '<p class="muted">En un rato te pregunto qué significa.</p>' +
         keywordBox(wv[0]) +
         '<button class="btn wide" id="next">La tengo →</button>' +
         "</div>";
@@ -3915,7 +3939,7 @@
      trap in it (drills.recognitionOf keeps apart the other answers). */
   function choiceInLanguage(it, given) {
     if (it.choiceDiag || it.src === "coniugatore") return true;
-    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos") return false;   // the note says which use or which meaning it was
+    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello") return false;   // the note says which use or which meaning it was
     if (it.recog) {
       if (it.dir === "it-es") return false;
       var other = (it.otherAnswers || []).map(Engine.normalise);
@@ -4235,8 +4259,13 @@
      state.fbFull: always the long one, chosen here or in the profile. */
   function firstSentence(el) {
     if (!el || !document.createTreeWalker) return null;
-    var full = el.textContent, m = /[.!?…]["»”)]*(?=\s+["«¿¡(“]?[A-ZÁÉÍÓÚÑÀ-ÝΑ-ΩΆ-Ώ])/.exec(full.slice(18));
-    var end = m ? 18 + m.index + m[0].length : full.length;
+    var full = el.textContent, re = /[.!?…]["»”)]*(?=\s+["«¿¡(“]?[A-ZÁÉÍÓÚÑÀ-ÝΑ-ΩΆ-Ώ])/g, m, end = full.length;
+    // not the dot of a date or of an abbreviation (am 15. Juli, m. E.), nor inside a parenthesis
+    while ((m = re.exec(full))) {
+      var head = full.slice(0, m.index);
+      if (m.index < 18 || /(^|[\s(])(\d+|[A-Za-zÀ-ÿ]|bzw|usw|Nr|Dr|Sr|Sra|ej|etc)$/.test(head) || head.split("(").length > (head + m[0]).split(")").length) continue;
+      end = m.index + m[0].length; break;
+    }
     var w = document.createTreeWalker(el, 4), node, seen = 0, r = document.createRange();
     r.setStart(el, 0); r.setEnd(el, el.childNodes.length);
     while ((node = w.nextNode())) {
@@ -4617,7 +4646,7 @@
     for (var k = round.i + 1; k < round.items.length; k++) {
       if (round.items[k] && round.items[k].retry && round.items[k].id === it.id) { round.items.splice(k, 1); break; }
     }
-    Array.prototype.forEach.call(document.querySelectorAll("#fb .note"), function (n) { if (/Te la vuelvo a preguntar/.test(n.textContent)) n.remove(); });
+    Array.prototype.forEach.call(document.querySelectorAll("#fb .note"), function (n) { if (/te la vuelvo a preguntar/.test(n.textContent)) n.remove(); });
     if (round.lives !== Infinity && round.lives < round.maxLives) round.lives++;
     var last = round.log[round.log.length - 1];
     if (last && last.id === it.id) last.claimed = true;
@@ -4769,15 +4798,26 @@
       Engine.noteProduction(state, view.week);
     }
 
+    // a duel missed: now, what told it (the cue), right after
+    if (q < 2 && it.src === "duello" && !it.cue && !it.retry && window.Duelli) {
+      var dk = /^duel:([^:]+):(\d+)$/.exec(it.id), nxt = round.items[round.i + 1];
+      if (dk && !(nxt && nxt.id === it.id + ":cue")) {
+        var cueIt = Duelli.cueItem(Duelli.byId(dk[1]), +dk[2]);
+        if (cueIt) { round.items.splice(round.i + 1, 0, cueIt); round.n++; }
+      }
+    }
     /* Successive relearning (Rawson & Dunlosky 2011): what you miss comes
        back later in the same session, until you get it (at most twice). */
     var relearn = "";
-    if (q < 2 && round.kind !== "boss" && round.kind !== "esame" && it.src !== "lettura" && !it.retry && !it.unamas && !(round.again[it.id])) {
+    if (q < 2 && round.kind !== "boss" && round.kind !== "esame" && it.src !== "lettura" && !it.cue && !it.retry && !it.unamas && !(round.again[it.id])) {
       round.again[it.id] = 1;
-      // five or six items later: far enough to have to recall it, not to copy it
-      var back = retryVersion(it), at = Math.min(round.items.length, round.i + (back.written ? 5 : 3));
-      round.items.splice(at, 0, back);
-      relearn = '<div class="note">🔁 Te la vuelvo a preguntar en un rato' + (back.written ? ", otra vez para escribir, con una pista." : ", más fácil.") + "</div>";
+      /* At the end of the round, when the rest is done, and apart from its
+         count: «1 de 12» ends in 12.  Three at most: the others are already
+         in the review. */
+      if (round.items.length - round.n < REPASAR) {
+        round.items.push(retryVersion(it));
+        relearn = '<div class="note">🔁 Al final de la ronda te la vuelvo a preguntar.</div>';
+      }
     }
     // «Ahora vos: una más» (unamas.js): after a mistake of a rule, one new
     // item of the same rule with other words, optional, as the next question.
@@ -4972,15 +5012,18 @@
     return null;
   }
 
+  // «empieza con «d»» says nothing of «der Abend»: the letter of the noun.
+  function hintOf(ans) {
+    var art = ((LG.rules || {}).vocab || {}).article, bare = art ? ans.replace(art, "") : ans;
+    return bare !== ans && bare ? "«" + ans.slice(0, ans.length - bare.length).trim() + " " + bare.charAt(0) + "…»" : "empieza con «" + ans.charAt(0) + "»";
+  }
   function retryVersion(it) {
     var copy;
     if (it.retryAs) copy = Object.assign({}, it.retryAs);       // the item says its easier version (variaciones.js)
     else if (it.frase) copy = Frasi.pickItem(it.frase, { silent: state.silent, fresh: true });
     else if (it.options && it.options.length > 2) {
-      var wrong = Drills.shuffle(it.options.filter(function (o) {
-        return Engine.normalise(o) !== Engine.normalise(it.answer);
-      }));
-      copy = Object.assign({}, it, { options: Drills.shuffle([it.answer, wrong[0]]) });
+      // the same options in another order: with two it is a coin toss
+      copy = Drills.mixOptions(it);
     } else if (!it.options) {
       /* What was to be written comes back to be written (recalling teaches
          more than recognising: Kang, McDermott & Roediger 2007; relearning
@@ -4989,7 +5032,7 @@
       var ansR = String(it.answer == null ? "" : it.answer).trim();
       var special = { listen: 1, garden: 1, dictation: 1, coppia: 1, scopri: 1, hunt: 1, guess: 1, intro: 1, fixerr: 1, word: 1, tiles: 1, flash: 1, card: 1, write: 1 };
       if (ansR.length > 3 && typeof it.answer === "string" && !it.tiles && !special[it.type]) {
-        copy = Object.assign({}, it, { written: true, prompt: (it.prompt || "") + " (pista: empieza con «" + ansR.charAt(0) + "»)" });
+        copy = Object.assign({}, it, { written: true, prompt: (it.prompt || "") + " (pista: " + hintOf(ansR) + ")" });
       } else copy = Drills.recognitionOf(it, round.items, view.week) || Object.assign({}, it);
     } else copy = Object.assign({}, it, { options: Drills.shuffle(it.options) });
     copy.retry = true;
@@ -5296,6 +5339,7 @@
       var dp = firsts.length ? Math.round(okN / firsts.length * 100) : 0;
       var dws = state.weekStats[view.week] || (state.weekStats[view.week] = { attempts: 0, right: 0, bossPassed: false });
       dws.domBest = Math.max(dws.domBest || 0, dp);
+      pct = dp;                                  // one number on the screen: the one that decides
       // (the short attempt has fewer than 20 questions: all of them count)
       var domN = round.items.filter(function (x) { return !x.old; }).length;
       if (dp >= 85 && firsts.length >= Math.min(20, domN)) {
@@ -5305,7 +5349,7 @@
         domExtra = "🏆 ¡Semana dominada! " + dp + " % en " + firsts.length + " preguntas";
       } else if (firsts.length) {
         dws.domShort = Drills.dominaMissing(okN, firsts.length);
-        domExtra = "🏆 Dominala: " + okN + " de " + firsts.length + " (" + dp + " %). Te faltaron " + dws.domShort +
+        domExtra = "🏆 Dominala: " + okN + " de " + firsts.length + " (" + dp + " %). " + (dws.domShort === 1 ? "Te faltó 1" : "Te faltaron " + dws.domShort) +
           " para el 85 %: la próxima es una ronda corta de " + Drills.dominaSize(dws) + " preguntas.";
       } else domExtra = "🏆 Dominala: " + dp + " % (hace falta 85 %). Tu mejor intento: " + dws.domBest + " %.";
     }
@@ -5315,9 +5359,10 @@
       var dC = round.log.filter(function (x) { return !x.retry && /:cue$/.test(x.id); });
       var okD = function (l) { return l.filter(function (x) { return x.verdict === Engine.VERDICT.RIGHT; }).length; };
       var dpct = dF.length ? Math.round(okD(dF) / dF.length * 100) : 0;
+      pct = dpct;
       if (!state.duelli) state.duelli = {};
       var prevD = state.duelli[round.arg];
-      state.duelli[round.arg] = { pct: Math.max(dpct, prevD ? prevD.pct : 0), last: dpct, at: Date.now() };
+      state.duelli[round.arg] = { pct: Math.max(dpct, prevD ? prevD.pct : 0), last: dpct, at: Date.now(), n: ((prevD && prevD.n) || (prevD ? 1 : 0)) + 1 };
       var duelExtra = "⚔️ Forma elegida bien: " + dpct + " %" + (dC.length ? " · pista encontrada: " + Math.round(okD(dC) / dC.length * 100) + " %" : "");
     }
 
@@ -5555,7 +5600,7 @@
       return [stem.replace(/_{3,}\s*\([^)]*\)/, ans).replace(/_{3,}/, ans), ""];
     }
     if (it.type === "translate") return nw(ans) >= 2 ? [ans, /^traduc/i.test(it.prompt || "") ? stem : ""] : null;
-    if (it.type === "dictation" || it.type === "qa" || it.type === "fixerr") return nw(ans) >= 3 ? [ans, ""] : null;
+    if (it.type === "qa") return nw(ans) >= 3 ? [ans, ""] : null;       // a dictation or a corrected word is not a sentence of one's own
     return null;
   }
   /* What the round left, taken from the round itself (never invented; a
@@ -6545,6 +6590,9 @@
 
     var gb = $("#glossbox");
     if (gb) gb.classList.remove("on");
+    // the card of a word belongs to its page: it does not follow to another
+    var bb = $("#bxbox");
+    if (bb) bb.classList.remove("on");
     guardUntil = Date.now() + 300;
     guardAt = lastTap;
     // Inside a game or a text, the phone's back button returns to the tab
@@ -6849,8 +6897,11 @@
     on("#again", function () { startRound(round.kind, round.arg); });
     on("#ronda2", function () { var from = round.from; view.week = round.week; goMission("play"); if (round) round.from = from; });
     on("#totrampas", function () { if (window.Capas) Capas.openSub("trampas"); });
+    on("#relojset", function () { state.reloj = !state.reloj; persist(); render(); });
     on("#quit", function () {
-      clearPending();
+      // half done: it stays to go on from there (Oggi offers it, and it can be thrown away)
+      if (round.i > 0 && round.kind !== "boss" && round.kind !== "esame") toast("Queda por la mitad: la retomás cuando quieras.");
+      else clearPending();
       if (round.kind === "trabajo" && window.Trabajo && Trabajo.reopen(round.arg)) return;   // back to the scene (trabajo.js)
       if (round.kind === "trampas" && window.Capas) { Capas.openSub("trampas"); return; }   // back to the lists (trampas.js)
       if (round.from === "briefing") { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
@@ -8871,7 +8922,16 @@
         var goods = [it.good].concat(it.goodAlt || []).filter(Boolean);
         // a word that is left over: good is "" (or null in the German package)
         // without a diagnosis (German), the plain grader decides
-        var right = !it.good ? val === "" : window.Diagnosi ?
+        // Just the word that changes («muito» of «muito simpáticas»), or the
+        // sentence written again whole, are the same correction.
+        if (it.good) {
+          var ba = it.bad.split(/\s+/), go = it.good.split(/\s+/);
+          while (ba.length > 1 && go.length > 1 && core(ba[0]) === core(go[0])) { ba.shift(); go.shift(); }
+          while (ba.length > 1 && go.length > 1 && core(ba[ba.length - 1]) === core(go[go.length - 1])) { ba.pop(); go.pop(); }
+          if (go.length < it.good.split(/\s+/).length) goods.push(go.join(" "));
+          goods.push(it.answer);
+        }
+        var right = !it.good ? val === "" || Engine.grade(val, { answer: it.answer, accept: [it.answer] }) === Engine.VERDICT.RIGHT : window.Diagnosi ?
           Diagnosi.diagnose(val, goods, { registro: "formal" }).verdict === Engine.VERDICT.RIGHT :
           Engine.grade(val, { answer: it.good, accept: goods }) === Engine.VERDICT.RIGHT;
         if (right) {

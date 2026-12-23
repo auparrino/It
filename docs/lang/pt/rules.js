@@ -402,6 +402,7 @@
     },
 
     vocab: {
+      same: [["oi", "olá"], ["prazer", "muito prazer"], ["desculpa", "desculpe", "perdão"], ["tchau", "até logo"], ["obrigado / obrigada", "obrigado", "obrigada", "muito obrigado", "muito obrigada"]],
       adj: [/(ad|id)[oa]s?$/, /(oso|osa|ivo|iva|ico|ica|vel|nte)$/],
       article: /^(o|a|os|as)\s+/
     },

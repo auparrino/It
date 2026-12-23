@@ -145,8 +145,8 @@ WEEK = {
                 "h": "seit + presente",
                 "r": "*seit* (dativo) dice **desde cuándo** pasa algo que **todavía sigue**. Va con **presente**, igual que nuestro «hace»: «vivo acá **hace** tres años» = *Ich wohne **seit** drei Jahren hier*. En dativo plural, el sustantivo suma **-n**: *seit drei Tag**en***, *seit zwei Monat**en***.",
                 "table": {"head": ["Castellano", "Alemán"], "rows": [
-                    ["hace un año", "seit einem Jahr"],
-                    ["hace una semana", "seit einer Woche"],
+                    ["desde hace un año", "seit einem Jahr"],
+                    ["desde hace una semana", "seit einer Woche"],
                     ["hace tres meses", "seit drei Monaten"],
                     ["desde el lunes", "seit Montag"],
                     ["desde 2020", "seit 2020"],

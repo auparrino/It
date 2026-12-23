@@ -102,7 +102,7 @@ ch(W, 1, "___", ["noite", "nota", "nove"], "noite",
    "En Brasil ti y te final suenan «chi»: noite suena «nóichi». En nota y nove la t y la v no cambian.",
    prompt="¿En cuál de estas palabras se oye «ch» como en «chico»?")
 ch(W, 1, "___", ["casa", "sala", "passo"], "casa",
-   "La s entre vocales es sonora, como un zumbido: casa suena «caza». Al principio (sala) y la ss (passo) son sordas.",
+   "La s entre vocales es sonora, con un zumbido de abeja que en el Río de la Plata no tenemos ni en «casa» ni en «caza». Al principio (sala) y la ss (passo) son sordas.",
    prompt="¿En cuál la s suena como una z zumbada?")
 ch(W, 2, "Eu ___ com fome.", ["estou", "tenho", "sou"], "estou",
    "Hambre, sed, frío y sueño van con estar com: estou com fome.")
