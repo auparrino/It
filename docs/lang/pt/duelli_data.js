@@ -17,7 +17,8 @@
  * subjuntivo, futuro do subjuntivo/infinitivo pessoal, la crase (à/a),
  * presente/futuro do subjuntivo (chegue/chegar), la correlación de tiempos
  * (venha/viesse y tiver/tivesse) y los conectores.  La Tanda 4 suma los
- * pares de cada temporada: muito/muita, tem/têm, no/em, fui/foi, vi/vim,
+ * pares de cada temporada: o/a, de/do, mora/moramos, dois/duas, vendo/vindo,
+ * muito/muita, tem/têm, no/em, fui/foi, vi/vim,
  * fale/fala (T1); o/lhe, falará/vai falar, tudo/todo, foi/está + participio,
  * tinha prendido/foi preso, estar/ficar (T2); tivesse/teria, ia/iria,
  * vende-se/vendem-se, há/a (T3); saíra/saísse, tinha/tenho feito, o/lhe en
@@ -350,6 +351,57 @@
     // repaso.
     // ---------------------------------------------------------------
 
+    // Semana 2: el género que no es el del castellano (o leite, a ponte), con
+    // unos pocos que sí coinciden para que no alcance con dar vuelta.
+    { id: "generooa", week: 2, title: "o o a", sub: "o leite, a ponte: el género que tiene en portugués", items: [
+      A("___ leite está quente.", "O", "A", "leite", "«La leche» cambia de género: *o leite*."),
+      A("Tem arroz, mas ___ sal não está aqui.", "o", "a", "sal", "«La sal» cambia de género: *o sal*."),
+      A("___ sangue tem uma cor forte.", "O", "A", "sangue", "«La sangre» cambia de género: *o sangue*."),
+      A("Aqui ___ mel é excelente.", "o", "a", "mel", "«La miel» cambia de género: *o mel*."),
+      A("O Martín tem ___ nariz grande.", "o", "a", "nariz", "«La nariz» cambia de género: *o nariz*."),
+      A("Aqui ___ costume é diferente.", "o", "a", "costume", "«La costumbre» cambia: las que terminan en *-ume* son masculinas, *o costume*."),
+      A("___ legume é bom com arroz.", "O", "A", "legume", "«La legumbre» cambia: *o legume*, como *o costume*.", ["bom"]),
+      A("Não é a casa: ___ problema é o rato.", "o", "a", "problema", "Termina en *-a*, pero es masculino, igual que en castellano: *o problema*."),
+      A("Hoje tem sol: ___ dia está excelente.", "o", "a", "dia", "Este coincide con el castellano: *o dia*, masculino."),
+      A("___ mapa é grande, e o hotel está aqui.", "O", "A", "mapa", "Termina en *-a*, pero es masculino, igual que en castellano: *o mapa*."),
+      B("Aqui ___ árvore é muito grande.", "a", "o", "árvore", "«El árbol» cambia de género: *a árvore*."),
+      B("___ ponte Rio-Niterói é muito grande.", "A", "O", "ponte", "«El puente» cambia de género: *a ponte*."),
+      B("Hoje ___ dor é muito forte.", "a", "o", "dor", "«El dolor» cambia de género: *a dor*."),
+      B("Azul ou verde? ___ cor é importante.", "A", "O", "cor", "«El color» cambia de género: *a cor*."),
+      B("Hoje não, ___ viagem é amanhã.", "a", "o", "viagem", "«El viaje» cambia: las que terminan en *-agem* son casi siempre femeninas, *a viagem*."),
+      B("___ garagem é grande e tem dois carros.", "A", "O", "garagem", "«El garaje» cambia: *a garagem*, como casi todas las de *-agem*."),
+      B("___ mensagem é de uma amiga.", "A", "O", "mensagem", "«El mensaje» cambia: *a mensagem*, como casi todas las de *-agem*."),
+      B("Aqui ___ origem é importante.", "a", "o", "origem", "«El origen» cambia de género: *a origem*."),
+      B("Estou com frio: ___ mão está azul.", "a", "o", "mão", "Termina en *-o*, pero es femenino, igual que en castellano: *a mão*."),
+      B("Somos três amigos: ___ foto é de Ipanema.", "a", "o", "foto", "Termina en *-o*, pero es femenino, igual que en castellano: *a foto*.")
+    ] },
+
+    // Semana 3: de solo o de + artículo.  En los lugares, la regla de no / em
+    // (semana 9); acá, además, qué tipo de cosa es (copo de leite) frente a
+    // una cosa que se sabe cuál es (perto do metrô).
+    { id: "dedo", week: 3, title: "de o do", sub: "de sola, o pegada al artículo: do, da, dos", items: [
+      A("Eu sou argentino, ___ Buenos Aires.", "de", "do", "Buenos Aires", "Casi todas las ciudades van sin artículo: *de Buenos Aires*."),
+      A("O João não é carioca, é ___ São Paulo.", "de", "do", "São Paulo", "La ciudad de *São Paulo* no lleva artículo: *de São Paulo*."),
+      A("A Ana e o Rafa são ___ Portugal.", "de", "do", "Portugal", "*Portugal* es de los pocos países sin artículo: *de Portugal*."),
+      A("Ela é ___ Lisboa, mas está no Rio.", "de", "da", "Lisboa", "Casi todas las ciudades van sin artículo: *de Lisboa*."),
+      A("A Bia não é carioca: é ___ Salvador, na Bahia.", "de", "do", "Salvador", "La ciudad va sin artículo, *de Salvador*; el estado lo lleva: *a Bahia*.", ["Bahia"]),
+      A("Tem um copo ___ leite aqui.", "de", "do", "leite", "Dice qué hay en el vaso, no cuál es: *copo de leite*, sin artículo.", ["copo"]),
+      A("Tem uma garrafa ___ vinho na mesa.", "de", "do", "vinho", "Dice de qué es la botella: *garrafa de vinho*, sin artículo.", ["garrafa"]),
+      A("É um suco ___ limão com açúcar.", "de", "do", "limão", "Dice de qué es el jugo: *suco de limão*, sin artículo.", ["suco"]),
+      A("Hoje tem uma aula ___ português.", "de", "do", "português", "Dice de qué es la clase: *aula de português*, sin artículo.", ["aula"]),
+      A("O ponto ___ ônibus está na praça grande.", "de", "do", "ônibus", "Dice qué clase de parada es: *ponto de ônibus*, sin artículo.", ["ponto"]),
+      B("Eu não sou ___ Brasil, sou argentino.", "do", "de", "Brasil", "Casi todos los países llevan artículo: *o Brasil → do Brasil*."),
+      B("A Bia é ___ Rio, uma cidade linda.", "do", "de", "Rio", "*o Rio* es de las pocas ciudades con artículo: *do Rio*."),
+      B("O Rafa não é carioca: é ___ Bahia, de Salvador.", "da", "de", "Bahia", "*a Bahia* lleva artículo: *da Bahia*. La ciudad, no: *de Salvador*.", ["Salvador"]),
+      B("Eu e a Ana somos ___ Argentina.", "da", "de", "Argentina", "Casi todos los países llevan artículo: *a Argentina → da Argentina*."),
+      B("Os amigos da Bia são ___ Estados Unidos.", "dos", "de", "Estados Unidos", "*os Estados Unidos* lleva artículo: *dos Estados Unidos*."),
+      B("O hotel é bom e está perto ___ praia.", "da", "de", "praia", "Una playa que se sabe cuál es: *perto de* + *a praia* = *perto da praia*.", ["perto"]),
+      B("A padaria nova é ao lado ___ banco.", "do", "de", "banco", "Un banco que se sabe cuál es: *ao lado de* + *o banco* = *ao lado do banco*.", ["lado"]),
+      B("A escola é atrás ___ hotel, na praça.", "do", "de", "hotel", "«Detrás del hotel»: *de* + *o* no se puede separar, *do*.", ["atrás"]),
+      B("O bar é longe ___ Centro, em Botafogo.", "do", "de", "Centro", "*o Centro* de la ciudad lleva artículo: *longe do Centro*.", ["longe"]),
+      B("O João está perto ___ metrô agora.", "do", "de", "metrô", "Un lugar que se sabe cuál es: *perto de* + *o metrô* = *perto do metrô*.", ["perto"])
+    ] },
+
     // Semana 4: muito delante de un adjetivo (muy, no cambia) o de un
     // sustantivo (mucho, concuerda).  Solo ser, estar y ter: el presente
     // regular llega en la 5.
@@ -376,6 +428,30 @@
       B("Estou com ___ saudade do Rio.", "muita", "muito", "saudade", "*saudade* es femenino: *muita saudade*.")
     ] },
 
+    // Semana 5: a gente y nós quieren decir lo mismo, pero el verbo cambia.
+    { id: "agentenos", week: 5, title: "mora o moramos", sub: "a gente o nós: los dos son «nosotros», pero el verbo cambia", items: [
+      A("A gente ___ em Niterói, perto da praia.", "mora", "moramos", "A gente", "*A gente* es «nosotros», con el verbo en singular: *a gente mora*."),
+      A("No domingo a gente nunca ___ em casa.", "come", "comemos", "a gente", "Aunque sean varios, *a gente* lleva singular: *a gente come*."),
+      A("A gente não ___ no sábado.", "trabalha", "trabalhamos", "A gente", "*A gente* + tercera del singular: *trabalha*."),
+      A("Eu e a Bia estudamos juntos, mas a gente ___ longe.", "mora", "moramos", "a gente", "Cambió el sujeto: con *eu e a Bia*, *estudamos*; con *a gente*, *mora*.", ["Bia", "estudamos", "juntos"]),
+      A("Somos argentinos, mas a gente ___ português no trabalho.", "fala", "falamos", "a gente", "*Somos* es de *nós*; después el sujeto es *a gente*: *fala*.", ["Somos"]),
+      A("De manhã a gente ___ a loja bem cedo.", "abre", "abrimos", "a gente", "*A gente* va siempre en singular: *a gente abre*."),
+      A("À noite a gente ___ com os meus pais.", "janta", "jantamos", "a gente", "El verbo es de *a gente*, no de *os meus pais*: *janta*, en singular.", ["pais"]),
+      A("A gente ___ cedo todo dia.", "acorda", "acordamos", "A gente", "*A gente* + tercera del singular: *acorda*."),
+      A("Hoje a gente ___ no boteco da praça?", "almoça", "almoçamos", "a gente", "También en la pregunta, *a gente* lleva singular: *almoça*."),
+      A("A gente ___ na mesma escola, no Centro.", "estuda", "estudamos", "A gente", "*A gente* es «nosotros», con el verbo en singular: *estuda*."),
+      B("Nós ___ num prédio antigo do Centro.", "moramos", "mora", "Nós", "Con *nós*, el verbo lleva *-mos*: *moramos*."),
+      B("A Bia e eu ___ na mesma rua.", "moramos", "mora", "A Bia e eu", "«Bia y yo» es *nós*: *moramos*."),
+      B("O meu irmão e eu ___ em casa ao meio-dia.", "almoçamos", "almoça", "O meu irmão e eu", "«Mi hermano y yo» es *nós*: *almoçamos*."),
+      B("Eu e o João ___ espanhol em casa.", "falamos", "fala", "Eu e o João", "«João y yo» es *nós*, aunque *eu* vaya primero: *falamos*."),
+      B("Nós dois ___ na mesma escola, no Centro.", "estudamos", "estuda", "Nós dois", "«Nosotros dos» sigue siendo *nós*: *estudamos*."),
+      B("Você e eu ___ pão com queijo todo dia.", "comemos", "come", "Você e eu", "*Você* solo lleva *come*, pero «vos y yo» es *nós*: *comemos*."),
+      B("No domingo os meus pais e eu ___ em casa.", "jantamos", "janta", "os meus pais e eu", "«Mis viejos y yo» es *nós*: *jantamos*."),
+      B("No sábado nós não ___ a loja.", "abrimos", "abre", "nós", "Con *nós*, en los verbos en *-ir*: *abrimos*."),
+      B("Nós, os cariocas, ___ mate na praia.", "bebemos", "bebe", "Nós", "Con *nós*, en los verbos en *-er*: *bebemos*.", ["cariocas"]),
+      B("A minha amiga e eu ___ cedo todo dia.", "acordamos", "acorda", "A minha amiga e eu", "«Mi amiga y yo» es *nós*: *acordamos*.")
+    ] },
+
     // Semana 6: tem / têm, vem / vêm.  El circunflejo marca el plural.
     { id: "temtem", week: 6, title: "tem o têm", sub: "uno o varios: también vem / vêm", items: [
       A("A Bia ___ dois irmãos.", "tem", "têm", "A Bia", "Una persona (*a Bia*): *tem*, sin tilde."),
@@ -398,6 +474,56 @@
       B("As amigas da Ana ___ de avião.", "vêm", "vem", "amigas", "Sujeto en plural (*as amigas*): *vêm*."),
       B("Os turistas ___ muitas dúvidas sobre o Rio.", "têm", "tem", "turistas", "Sujeto en plural (*os turistas*): *têm*."),
       B("O João e a Bia ___ de táxi hoje.", "vêm", "vem", "O João e a Bia", "Dos sujetos (*o João e a Bia*) = ellos: *vêm*.")
+    ] },
+
+    // Semana 7: el dos tiene femenino, y manda el género del portugués (duas
+    // pontes, dois legumes), también en 22, en 2.000 y en la hora.
+    { id: "doisduas", week: 7, title: "dois o duas", sub: "el dos concuerda con lo que se cuenta", items: [
+      A("Compro ___ legumes na feira.", "dois", "duas", "legumes", "*o legume* es masculino, al revés que en castellano: *dois legumes*."),
+      A("O João tem ___ mapas do Rio.", "dois", "duas", "mapas", "*o mapa* termina en *-a*, pero es masculino: *dois mapas*."),
+      A("Temos ___ problemas com o hotel.", "dois", "duas", "problemas", "*o problema* termina en *-a*, pero es masculino: *dois problemas*."),
+      A("Faltam ___ dias para o carnaval.", "dois", "duas", "dias", "*o dia* es masculino: *dois dias*."),
+      A("Hoje é dia ___ de maio, feriado.", "dois", "duas", "dia", "Las fechas van en masculino: *dia dois*, *dois de maio*.", ["maio"]),
+      A("O café custa ___ reais e cinquenta.", "dois", "duas", "reais", "*o real, os reais*: masculino, *dois reais*."),
+      A("O apartamento custa ___ mil reais por mês.", "dois", "duas", "reais", "También delante de *mil* manda lo que se cuenta: *dois mil reais*.", ["mil"]),
+      A("Bebo ___ litros de água por dia.", "dois", "duas", "litros", "Se cuentan los litros, no el agua: *dois litros*.", ["água"]),
+      A("Um chope? Não, ___, por favor!", "dois", "duas", "chope", "El sustantivo no se repite, pero manda igual: *dois* (*chopes*)."),
+      A("Ela faz vinte e ___ anos no sábado.", "dois", "duas", "anos", "Dentro de un número grande también concuerda: *vinte e dois anos*.", ["vinte"]),
+      B("A festa começa às ___ da tarde.", "duas", "dois", "às", "Se sobreentiende *horas*, femenino: *às duas*.", ["tarde"]),
+      B("São ___ horas, e a Bia não chega.", "duas", "dois", "horas", "*a hora* es femenino: *duas horas*.", ["São"]),
+      B("A cidade tem ___ pontes.", "duas", "dois", "pontes", "*a ponte* es femenino, al revés que en castellano: *duas pontes*."),
+      B("Faço ___ viagens por ano.", "duas", "dois", "viagens", "*a viagem* es femenino, al revés que en castellano: *duas viagens*."),
+      B("Tem ___ árvores na praça.", "duas", "dois", "árvores", "*a árvore* es femenino, al revés que en castellano: *duas árvores*."),
+      B("A camisa tem ___ cores.", "duas", "dois", "cores", "*a cor* es femenino, al revés que en castellano: *duas cores*."),
+      B("Tenho ___ mensagens da Bia.", "duas", "dois", "mensagens", "*a mensagem* es femenino, como casi todas las de *-agem*: *duas mensagens*."),
+      B("Tem vinte e ___ pessoas na fila.", "duas", "dois", "pessoas", "Dentro de un número grande también concuerda: *vinte e duas pessoas*.", ["vinte"]),
+      B("Mais de ___ mil pessoas moram no morro.", "duas", "dois", "pessoas", "También delante de *mil* manda lo que se cuenta: *duas mil pessoas*.", ["mil"]),
+      B("Quero ___ cervejas e um chope, por favor.", "duas", "dois", "cervejas", "*a cerveja* es femenino; *um chope* es otra cuenta: *duas cervejas*.", ["chope"])
+    ] },
+
+    // Semana 8: el gerúndio de ver y el de vir.  El castellano engaña: vindo
+    // se parece a «viendo».
+    { id: "vendovindo", week: 8, title: "vendo o vindo", sub: "«viendo» (de ver) o «viniendo» (de vir)", items: [
+      A("A gente está ___ um filme em casa.", "vendo", "vindo", "um filme", "«Viendo» es *vendo*, de *ver*: hay algo que se mira."),
+      A("Não posso falar agora: estou ___ o jogo.", "vendo", "vindo", "o jogo", "Un partido se mira: *vendo*, «viendo»."),
+      A("As crianças estão ___ o mar pela primeira vez.", "vendo", "vindo", "o mar", "Ven el mar: *vendo*. «Viniendo» pediría *do mar*."),
+      A("Você está ___ a lua? Que linda!", "vendo", "vindo", "a lua", "La luna se mira: *vendo*, de *ver*."),
+      A("Estou ___ as fotos da viagem.", "vendo", "vindo", "as fotos", "Las fotos se miran: *vendo*, de *ver*."),
+      A("O João está no sofá, ___ novela.", "vendo", "vindo", "novela", "La novela se mira: *vendo novela*."),
+      A("Vocês estão ___ o bondinho lá em cima?", "vendo", "vindo", "o bondinho", "Pregunta si lo ven: *vendo*, de *ver*."),
+      A("Está escuro e eu não estou ___ nada.", "vendo", "vindo", "nada", "«No veo nada» = *não estou vendo nada*.", ["escuro"]),
+      A("O que você está ___ no celular?", "vendo", "vindo", "no celular", "En el celular se miran cosas: *vendo*, de *ver*.", ["que"]),
+      A("O médico está ___ o resultado agora.", "vendo", "vindo", "o resultado", "El resultado se mira: *vendo*, de *ver*."),
+      B("Os meus pais estão ___ de Recife.", "vindo", "vendo", "de Recife", "«Viniendo» es *vindo*, de *vir*: dice de dónde."),
+      B("Corre, o ônibus da praia está ___!", "vindo", "vendo", "ônibus", "El colectivo viene: *vindo*, aunque se parezca a «viendo».", ["Corre"]),
+      B("A Bia está ___ a pé do trabalho.", "vindo", "vendo", "a pé", "A pie se viene: *vindo*, de *vir*.", ["trabalho"]),
+      B("Eles estão ___ para cá agora.", "vindo", "vendo", "para cá", "«Para acá»: vienen, *vindo*."),
+      B("Tem uma chuva forte ___ do mar.", "vindo", "vendo", "do mar", "La lluvia viene del mar: *vindo*. «Viendo» el mar sería *vendo o mar*."),
+      B("O João está ___ de carro com a Ana.", "vindo", "vendo", "de carro", "En auto se viene: *vindo*, de *vir*."),
+      B("Os turistas estão ___ do aeroporto de táxi.", "vindo", "vendo", "do aeroporto", "Dice de dónde vienen: *vindo*, de *vir*.", ["táxi"]),
+      B("A minha irmã está ___ morar com a gente.", "vindo", "vendo", "morar", "«Se viene a vivir» = *vindo morar*, sin «a»."),
+      B("Quem está ___ jantar hoje?", "vindo", "vendo", "jantar", "«¿Quién viene a cenar?»: *vindo jantar*, sin «a»."),
+      B("O garçom está ___ com a conta.", "vindo", "vendo", "com a conta", "El mozo viene con la cuenta: *vindo*, de *vir*.")
     ] },
 
     // Semana 9: lugares con artículo (no Leblon, na Lapa, no Brasil) o sin

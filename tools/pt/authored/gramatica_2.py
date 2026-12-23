@@ -385,7 +385,7 @@ ch(33, 0, CL, "Texto formal, al empezar la oración: «___ que o prazo terminou.
    "Sin sujeto delante y al comienzo, la norma pide ênclise: *Informaram-me*, con guion. «Me "
    "informaram» es del habla.", prompt=EF)
 ch(33, 0, CL, "Texto formal: «O governo ___ que o prazo terminou.» ¿Qué vale?",
-   ["las dos: nos informou / informou-nos", "solo informou-nos", "solo nos informou"],
+   ["las dos: nos informou / informou-nos", "solo informou-nos, porque es formal", "solo nos informou, porque hay sujeto"],
    "las dos: nos informou / informou-nos",
    "Con sujeto expreso delante, la norma brasileña acepta la próclise (*O governo nos informou*), y es "
    "lo más común en la prensa. La ênclise también vale. Lo obligatorio es la ênclise al empezar.",

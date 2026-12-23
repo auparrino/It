@@ -65,8 +65,9 @@ pack.ALL.forEach(function (code) {
   });
   ok(n >= 15 && !bad.length, code + ": leer eligiendo en " + n + " lecturas (mal: " + bad.slice(0, 4).join(", ") + ")");
 });
-// las fichas de verbos (alemán y griego): la tabla completa antes de preguntar
-["de", "el"].forEach(function (code) {
+// las fichas de verbos: la tabla completa antes de preguntar (en italiano y
+// portugués la arma el conjugador, y las tres opciones existen)
+["it", "pt", "de", "el"].forEach(function (code) {
   var V = pack(code).Verbos, D = V.DATA, seen = {}, tw = {}, last = 0;
   ok(D.verbos.length >= 50 && D.personas.length === 6, code + ": " + D.verbos.length + " verbos");
   D.tiempos.forEach(function (t) { ok(t.id && t.n && t.es && t.week >= last && !tw[t.id], code + ": el tiempo " + t.n + ", en orden"); tw[t.id] = last = t.week; });
@@ -77,6 +78,10 @@ pack.ALL.forEach(function (code) {
     ok(x.ej.length >= 2 && x.ej.every(function (e) { return /\*/.test(e[0]) && e[1]; }) && x.q.length >= 3, id + ": ejemplos y preguntas");
     x.q.forEach(function (q) {
       ok(tw[q.t] && x.f[q.t] && q.s.split("___").length === 2 && q.o.indexOf(q.a) >= 0 && q.o.length >= 2 && !q.o.some(function (o, i) { return q.o.indexOf(o) !== i; }) && q.why, id + ": «" + q.s + "»");
+    });
+    if (code === "it" || code === "pt") x.q.forEach(function (q) {
+      var tabla = x.f[q.t].map(function (f) { return f.toLowerCase(); }), a = q.a.toLowerCase(), pas = /ssato|composto/i.test(q.t);
+      ok(q.o.length === 3 && (tabla.some(function (f) { return f === a || f.replace(/^(mi|ti|si|ci|vi|me|te|se|nos|vos) /, "") === a; }) || pas && a.split(" ").length >= 1), id + ": «" + q.a + "» sale de su tiempo (" + q.t + ")");
     });
     var wk = Math.max(x.week, 9);
     ok(V.items(x.v, wk).every(function (it) { return V.semanaDe(x, +it.id.split(":").pop()) <= wk; }) && V.items(x.v, 52).length === x.q.length, id + ": ninguna antes de su semana, ningún tiempo antes de su semana");

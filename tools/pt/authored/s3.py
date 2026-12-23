@@ -223,10 +223,10 @@ sc(0, ["Quando eu falar com ela, te conto.", "Quando eu fizer o bolo, te chamo."
 sc(2, ["Se você quiser, a gente vai.", "Se chover, fico em casa.", "Quando ele chegar, jantamos.",
        "Quando ele chega, sempre janta.", "Se você quer, pode ir agora.", "Quando cheguei, ele saiu."],
    "¿Cuándo va futuro do subjuntivo y cuándo indicativo?",
-   ["Futuro do subjuntivo si la condición o el momento están en el futuro; indicativo si es un hábito, algo actual o pasado.",
-    "Futuro do subjuntivo siempre después de «se» y «quando».",
-    "Futuro do subjuntivo solo con verbos irregulares."],
-   "Futuro do subjuntivo si la condición o el momento están en el futuro; indicativo si es un hábito, algo actual o pasado.",
+   ["Futuro do subjuntivo para lo que todavía no pasó; indicativo para lo actual, el hábito y el pasado.",
+    "Futuro do subjuntivo siempre después de «se» y «quando»; indicativo después de los demás.",
+    "Futuro do subjuntivo con los verbos irregulares; indicativo con los regulares."],
+   "Futuro do subjuntivo para lo que todavía no pasó; indicativo para lo actual, el hábito y el pasado.",
    "Regla: lo que todavía no pasó va en futuro do subjuntivo (quando ele chegar); lo habitual (quando ele chega, janta) o pasado (quando cheguei), en indicativo.")
 
 ty(0, "Escribí el futuro do subjuntivo (eu) de «querer».", "querer → quando eu ___", "quiser",
@@ -363,7 +363,7 @@ gd(0, _L28, "dar → ___", "déssemos", "dássemos",
 sc(0, ["fizeram → se eu fizesse", "tiveram → se eu tivesse", "puderam → se eu pudesse",
        "foram → se eu fosse", "disseram → se eu dissesse", "quiseram → se eu quisesse"],
    "¿Cómo se forma el imperfeito do subjuntivo?",
-   ["3.ª plural del perfeito sin -ram + -sse.", "Infinitivo + -sse.", "Presente de subjuntivo + -sse."],
+   ["3.ª plural del perfeito sin -ram + -sse.", "Infinitivo sin -r + -sse, en todas las personas.", "1.ª del presente do subjuntivo + -sse."],
    "3.ª plural del perfeito sin -ram + -sse.",
    "Regla: mismo tronco que el futuro do subjuntivo: fizeram → fize- → fizesse. Vale para todos los verbos, regulares e irregulares.")
 sc(1, ["Se eu tivesse tempo, viajaria.", "Se ele pudesse, ajudaria.", "Se chovesse, ficaríamos em casa.",
@@ -521,10 +521,10 @@ sc(0, ["falar → falarem", "ser → serem", "fazer → fazerem", "ter → terem
 sc(2, ["É bom vocês chegarem cedo.", "É hora de irmos.", "Trouxe isso para eles verem.",
        "Queremos viajar.", "Eles podem sair.", "Vocês precisam estudar."],
    "¿Cuándo lleva terminación el infinitivo?",
-   ["Cuando tiene un sujeto propio (tras preposición con el mismo sujeto, es opcional); no tras querer, poder o precisar con el mismo sujeto.",
-    "Siempre que el sujeto es plural.",
-    "Solo después de la preposición «para»."],
-   "Cuando tiene un sujeto propio (tras preposición con el mismo sujeto, es opcional); no tras querer, poder o precisar con el mismo sujeto.",
+   ["Cuando tiene sujeto propio; no, si depende de un verbo con el mismo sujeto.",
+    "Siempre que el sujeto es plural, también después de querer y poder.",
+    "Solo después de una preposición; en los demás casos queda simple."],
+   "Cuando tiene sujeto propio; no, si depende de un verbo con el mismo sujeto.",
    "Regla: si el infinitivo depende de un verbo con el mismo sujeto (queremos viajar), queda simple; si tiene sujeto propio, se flexiona; tras preposición con el mismo sujeto es opcional (saímos cedo para pegar / pegarmos lugar).")
 
 ty(0, "Escribí el infinitivo pessoal (nós) de «ser».", "É hora de ___ sinceros.", "sermos",
@@ -675,8 +675,8 @@ sc(1, ["Espero que tenham gostado.", "Talvez ele tenha saído.", "Esperava que t
        "Quando tiver terminado, aviso.", "Se até sexta não tiver chegado, reclamo.", "Duvido que ela tenha dito isso."],
    "¿Cuándo va tenha, tivesse o tiver + participio?",
    ["tenha con principal en presente; tivesse con principal en pasado; tiver tras quando / se con futuro.",
-    "tenha siempre tras talvez; tiver siempre tras espero.",
-    "Los tres son intercambiables."],
+    "tenha con principal en pasado; tivesse con principal en presente; tiver tras espero / duvido.",
+    "tenha en el texto formal; tivesse y tiver en la charla, siempre con el mismo sentido."],
    "tenha con principal en presente; tivesse con principal en pasado; tiver tras quando / se con futuro.",
    "Regla: es la misma correlación de los tiempos simples (seja / fosse / for), con ter como auxiliar.")
 
@@ -814,8 +814,8 @@ sc(0, ["«Moro aqui.» → Disse que morava lá.", "«Vou sair.» → Disse que 
        "«Farei.» → Disse que faria.", "«Estou bem.» → Disse que estava bem.", "«Tenho fome.» → Disse que tinha fome."],
    "¿Qué pasa con los tiempos cuando «disse» está en pasado?",
    ["Retroceden un paso: presente → imperfeito, perfeito → tinha + participio, futuro → futuro do pretérito.",
-    "Se mantienen igual que en el discurso directo.",
-    "Todos pasan al perfeito."],
+    "No cambian: quedan igual que en el discurso directo, y solo cambian las personas y los lugares.",
+    "Pasan todos al perfeito, tanto el presente como el futuro; solo el infinitivo no cambia."],
    "Retroceden un paso: presente → imperfeito, perfeito → tinha + participio, futuro → futuro do pretérito.",
    "Regla: correlación de tiempos. Si el verbo de decir está en presente (diz que), no cambia nada.")
 sc(2, ["«Você vem?» → Perguntou se eu ia.", "«Onde você mora?» → Perguntou onde eu morava.",
@@ -823,8 +823,8 @@ sc(2, ["«Você vem?» → Perguntou se eu ia.", "«Onde você mora?» → Pergu
        "«Tá com fome?» → Perguntou se eu estava com fome.", "«Quem é?» → Perguntou quem era."],
    "¿Cuándo se usa «se» en la pregunta indirecta?",
    ["En las preguntas de sí o no; con interrogativo (onde, quando, quem) se conserva el interrogativo.",
-    "Siempre, delante de cualquier pregunta.",
-    "Solo cuando la pregunta tiene «você»."],
+    "Siempre, delante de cualquier pregunta; el interrogativo (onde, quando, quem) va después.",
+    "Solo cuando la pregunta directa tiene «você»; con las demás personas se usa «que»."],
    "En las preguntas de sí o no; con interrogativo (onde, quando, quem) se conserva el interrogativo.",
    "Regla: sí/no → perguntou se; pregunta con interrogativo → perguntou onde / quando / quem, sin «que».")
 
@@ -1120,17 +1120,17 @@ gd(1, _L33, "pôr + a → ___", "pô-la", "pôr-la",
 sc(0, ["Disse-me a verdade.", "Não me disse a verdade.", "Entregou-lhe a carta.",
        "Quem lhe entregou a carta?", "Chamo-me Ana.", "Já me chamaram."],
    "¿Cuándo el pronombre va antes del verbo en la escritura formal?",
-   ["Cuando hay delante una palabra que lo atrae: negación, interrogativo o relativo, ciertos adverbios.",
-    "Cuando el verbo está en pasado.",
-    "Cuando el pronombre es «me»."],
-   "Cuando hay delante una palabra que lo atrae: negación, interrogativo o relativo, ciertos adverbios.",
+   ["Cuando delante hay una palabra que lo atrae: una negación, un interrogativo, un relativo, «já»…",
+    "Cuando el verbo está en pasado; con el presente y el futuro, el pronombre va detrás.",
+    "Cuando el pronombre es «me» o «lhe»; «o» y «a» van siempre detrás del verbo."],
+   "Cuando delante hay una palabra que lo atrae: una negación, un interrogativo, un relativo, «já»…",
    "Regla: ênclise por defecto (disse-me); próclise con atractores (não, quem, que, já, nunca, quando…).")
 sc(1, ["comprar + o → comprá-lo", "vender + a → vendê-la", "partir + os → parti-los",
        "fiz + o → fi-lo", "dão + o → dão-no", "fazem + as → fazem-nas"],
    "¿Qué pasa con o / a detrás del verbo?",
    ["Tras -r, -s, -z se vuelven lo / la y la consonante cae; tras nasal, no / na.",
-    "Siempre se escriben o / a sin cambios.",
-    "Se vuelven lhe delante de vocal."],
+    "Se escriben siempre igual, con guion: no cambian ellos ni cambia el verbo.",
+    "Tras -r, -s, -z se vuelven lhe; tras nasal, quedan como o / a."],
    "Tras -r, -s, -z se vuelven lo / la y la consonante cae; tras nasal, no / na.",
    "Regla: comprá-lo, vendê-la, fi-lo; dão-no, fazem-nas. Con otras terminaciones, sin cambios: comprou-o.")
 
@@ -1277,16 +1277,16 @@ sc(0, ["Queria ir, mas choveu.", "Queria ir; choveu, porém.", "Queria ir; a chu
        "Queria ir; no entanto, choveu.", "O plano, porém, falhou.", "O prazo, contudo, é curto."],
    "¿Qué diferencia a «mas» de «porém / contudo / no entanto»?",
    ["«mas» va siempre al principio de su oración; los otros pueden ir en el medio o al final.",
-    "«mas» es formal y los otros coloquiales.",
-    "No hay diferencia: se usan igual."],
+    "«mas» es formal y va en textos escritos; los otros son de la charla de todos los días.",
+    "«mas» une oraciones; los otros solo unen palabras, y no se pueden mover."],
    "«mas» va siempre al principio de su oración; los otros pueden ir en el medio o al final.",
    "Regla: mas encabeza; porém, contudo, no entanto, todavia y entretanto pueden desplazarse entre comas.")
 sc(1, ["Choveu; portanto, ficamos.", "Está tarde, logo vamos embora.", "Não estudou, por isso reprovou.",
        "Fica, pois está chovendo.", "Já que você veio, fica.", "Visto que ninguém veio, cancelamos."],
    "¿Qué conectores introducen una causa y cuáles una consecuencia?",
    ["Consecuencia: portanto, logo, por isso. Causa: pois (al inicio), já que, visto que.",
-    "Todos introducen una causa.",
-    "Consecuencia: pois, já que. Causa: portanto, logo."],
+    "Todos introducen una causa: solo cambia lo formal que suena cada uno.",
+    "Consecuencia: pois (al inicio), já que, visto que. Causa: portanto, logo, por isso."],
    "Consecuencia: portanto, logo, por isso. Causa: pois (al inicio), já que, visto que.",
    "Regla: conclusivos (portanto, logo, por isso, então) presentan el resultado; explicativos (pois, já que, uma vez que, visto que), la razón.")
 
@@ -1440,8 +1440,8 @@ sc(0, ["Assisti ao jogo.", "Assistimos a um show.", "O médico assiste o pacient
 sc(1, ["Espero o ônibus.", "Ajudei a Ana.", "Visitei meus avós.", "Convidei o Rafa.", "Conheço a Bia.", "Vi o João."],
    "¿Hay «a» personal en portugués?",
    ["No: con estos verbos la persona va sin preposición; la «a» que aparece es artículo.",
-    "Sí, igual que en español.",
-    "Solo con nombres propios."],
+    "Sí, igual que en español: delante de toda persona, como en «ajudei a Ana».",
+    "Solo con nombres de mujer («a Ana», «a Bia»); con los demás, no."],
    "No: con estos verbos la persona va sin preposición; la «a» que aparece es artículo.",
    "Regla: esperar, ajudar, visitar, convidar, conhecer, ver + persona sin preposición. En «ajudei a Ana», a es el artículo femenino.")
 
@@ -1577,8 +1577,8 @@ sc(0, ["Vou ao mercado. / Vou à feira.", "Fui ao cinema. / Fui à praia.", "Ref
        "Conheço o Rafa. / Conheço a Bia.", "Vi o filme. / Vi a novela.", "Cheguei ao bar. / Cheguei à festa."],
    "¿Cuándo va crase?",
    ["Cuando con una palabra masculina aparecería «ao»: preposición a + artículo a.",
-    "Siempre delante de palabras femeninas.",
-    "Cuando el verbo está en pasado."],
+    "Siempre delante de una palabra femenina, también después de ver y conhecer.",
+    "Cuando el verbo está en pasado («fui à», «cheguei à»); en presente, no."],
    "Cuando con una palabra masculina aparecería «ao»: preposición a + artículo a.",
    "Regla: si el verbo pide «a» y la palabra lleva artículo «a», se funden en à. Conhecer y ver no piden «a»: conheço a Bia, sin crase.")
 sc(1, ["Vou à Lapa. / Volto da Lapa.", "Vou à Bahia. / Volto da Bahia.", "Vou a Copacabana. / Volto de Copacabana.",
@@ -1725,7 +1725,7 @@ sc(0, ["ter → tenho / manter → mantenho", "ter → teve / obter → obteve",
 sc(2, ["passear → passeio", "frear → freio", "odiar → odeio", "mediar → medeio", "copiar → copio", "anunciar → anuncio"],
    "¿Qué verbos toman -ei- en las formas acentuadas en la raíz?",
    ["Todos los -ear y cinco -iar (mediar, ansiar, remediar, incendiar, odiar).",
-    "Todos los verbos en -iar.",
+    "Todos los -ear y todos los -iar, sin excepción: también copiar y anunciar.",
     "Solo los verbos en -ear, y solo en la 1.ª persona."],
    "Todos los -ear y cinco -iar (mediar, ansiar, remediar, incendiar, odiar).",
    "Regla: -ear siempre (passeio); -iar regular (copio), salvo MARIO (odeio, medeio).")
@@ -1869,8 +1869,8 @@ sc(0, ["Tá quente hoje, né?", "Você vem, né?", "Ele é carioca, né?", "Tá 
 sc(1, ["Cadê o Rafa?", "Cadê meu celular?", "Cadê vocês?", "Cadê as chaves?", "Cadê a Bia?", "Cadê o biscoito?"],
    "¿Qué significa «cadê» y cómo se usa?",
    ["«¿Dónde está / están?», sin verbo, en singular o plural.",
-    "«¿Cuándo?», con verbo conjugado.",
-    "«¿Qué es?», solo con cosas."],
+    "«¿Cuándo?», con el verbo conjugado al final.",
+    "«¿Qué es?», solo con cosas, nunca con personas."],
    "«¿Dónde está / están?», sin verbo, en singular o plural.",
    "Regla: cadê + sustantivo o pronombre, sin verbo. Es del habla; por escrito formal, onde está.")
 

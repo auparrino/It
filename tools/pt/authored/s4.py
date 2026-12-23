@@ -412,8 +412,8 @@ sc(W, 2, ["Era uma noite quente.", "Joana abriu a janela.", "Ninguém dormira al
           "A rua estava vazia.", "Ela saiu de casa.", "Esquecera as chaves."],
    "¿Qué tiempo usa el relato para lo que ocurrió ANTES de la acción principal?",
    ["El mais-que-perfeito (dormira, esquecera).",
-    "El imperfeito (era, estava).",
-    "El perfeito (abriu, saiu)."],
+    "El imperfeito do indicativo (era, estava).",
+    "El pretérito perfeito (abriu, saiu)."],
    "El mais-que-perfeito (dormira, esquecera).",
    "En un relato, el perfeito hace avanzar la acción, el imperfeito pinta el fondo y el mais-que-perfeito (*dormira, esquecera*) salta hacia atrás.")
 
@@ -594,8 +594,8 @@ sc(W, 0, ["Ao chegar, liguei.", "Ao chegarmos, ligamos.", "Ao chegarem, ligaram.
           "Para chegarmos cedo, saímos às seis."],
    "¿Cuándo se agrega -mos o -em al infinitivo?",
    ["Cuando hay que marcar el sujeto (nós, eles), sobre todo si es plural o distinto.",
-    "Solo después de «ao».",
-    "Nunca en la escritura formal."],
+    "Solo después de «ao»; con las demás preposiciones, el infinitivo no cambia.",
+    "Solo en la charla: en la escritura formal, el infinitivo nunca cambia."],
    "Cuando hay que marcar el sujeto (nós, eles), sobre todo si es plural o distinto.",
    "El infinitivo pessoal marca quién hace la acción; es muy frecuente en la escritura formal.")
 
@@ -761,8 +761,8 @@ sc(W, 2, ["Informo à senhora que...", "Envio à diretora o relatório.", "Infor
           "Solicito a Vossa Excelência...", "Peço a você que...", "Encaminho ao senhor o contrato."],
    "¿Por qué «à senhora» lleva crase y «a V. Sa.» no?",
    ["«A senhora» lleva artículo; los tratamientos como V. Sa. no.",
-    "Porque V. Sa. es masculino.",
-    "La crase es opcional ante tratamientos."],
+    "Porque «V. Sa.» es masculino y se dirige a un señor.",
+    "La crase es opcional delante de los tratamientos."],
    "«A senhora» lleva artículo; los tratamientos como V. Sa. no.",
    "Crase = preposición a + artículo a. Vossa Senhoria, Vossa Excelência y você no admiten artículo.")
 
@@ -927,15 +927,15 @@ sc(W, 2, ["casa → casinha", "livro → livrinho", "mesa → mesinha", "café �
    "¿Cuándo va -zinho en lugar de -inho?",
    ["Tras vocal tónica, nasal o -r / -l; -inho con -o / -a átonas y tras -s / -z.",
     "Con palabras masculinas (cafezinho, pãozinho); -inho con femeninas.",
-    "Con palabras cortas; -inho con largas."],
+    "Con palabras de una o dos sílabas; -inho con las más largas."],
    "Tras vocal tónica, nasal o -r / -l; -inho con -o / -a átonas y tras -s / -z.",
    "casa → casinha (a átona); café → cafezinho (é tónica); pão → pãozinho (nasal).")
 sc(W, 1, ["pão → padeiro", "pedra → pedreiro", "carta → carteiro", "laranja → laranjeira",
           "coco → coqueiro", "cinza → cinzeiro"],
    "¿Qué nombra el sufijo -eiro / -eira?",
    ["Oficios, árboles y recipientes relacionados con la base.",
-    "Solo profesiones.",
-    "Lugares donde se vende la cosa."],
+    "Solo profesiones: la persona que hace o vende la cosa.",
+    "Lugares donde se vende o se guarda la cosa."],
    "Oficios, árboles y recipientes relacionados con la base.",
    "padeiro (oficio), laranjeira (árbol), cinzeiro (recipiente).")
 
@@ -1108,8 +1108,8 @@ sc(W, 2, ["o leite quente", "o sangue vermelho", "o mel doce", "a dor forte", "a
           "a viagem longa"],
    "¿Qué pasa con estos sustantivos?",
    ["Tienen el género contrario al español, y el adjetivo concuerda con el género portugués.",
-    "Tienen el mismo género que en español.",
-    "Son neutros y aceptan los dos artículos."],
+    "Tienen el mismo género que en español; lo que cambia es la forma del adjetivo.",
+    "Son neutros: aceptan los dos artículos, y el adjetivo va siempre en masculino."],
    "Tienen el género contrario al español, y el adjetivo concuerda con el género portugués.",
    "Heterogenéricos: cambian artículo y adjetivo: o leite frio, a dor forte.")
 sc(W, 2, ["polícia (po-LÍ-cia)", "academia (a-ca-de-MI-a)", "alergia (a-ler-GI-a)",
@@ -1305,8 +1305,8 @@ sc(W, 1, ["Rio: aipim", "Nordeste: macaxeira", "São Paulo: mandioca", "Sul: gur
           "Nordeste: oxente"],
    "¿Qué muestran estos datos?",
    ["El léxico varía por región dentro de Brasil.",
-    "Son errores frente a la norma culta.",
-    "Son palabras de Portugal."],
+    "Son errores del habla frente a la norma culta.",
+    "Son palabras que hoy solo se usan en Portugal."],
    "El léxico varía por región dentro de Brasil.",
    "Brasil es enorme: el léxico cotidiano cambia de región a región sin que ninguna forma sea un error.")
 
@@ -1472,8 +1472,8 @@ sc(W, 0, ["É possível que chova.", "Pode ser que chova.", "É provável que ch
           "Tudo indica que vai chover.", "Parece que vai chover.", "Ao que parece, vai chover."],
    "¿Qué modo pide cada modalizador?",
    ["«É possível / provável que» y «pode ser que»: subjuntivo; «tudo indica que», «parece que»: indicativo.",
-    "Todos piden subjuntivo porque expresan duda.",
-    "Todos piden indicativo."],
+    "Todos piden subjuntivo, porque ninguno afirma un hecho: todos expresan duda o posibilidad.",
+    "Todos piden indicativo; el subjuntivo solo hace falta después de «talvez» y de «embora»."],
    "«É possível / provável que» y «pode ser que»: subjuntivo; «tudo indica que», «parece que»: indicativo.",
    "Los que evalúan una posibilidad piden subjuntivo; los que informan una evidencia, indicativo.")
 
@@ -1778,8 +1778,8 @@ sc(W, 1, ["Disseram-me a verdade.", "Não me disseram nada.", "Quem me contou fo
           "Já lhe enviei o documento.", "Enviei-lhe o documento.", "Dir-lhe-ei amanhã."],
    "¿Cuándo va el pronombre antes del verbo en la escritura formal?",
    ["Tras palabras que lo atraen: não, quem, já, que...",
-    "Siempre, como en el habla de Brasil.",
-    "Solo con el futuro."],
+    "Siempre, como en el habla de todos los días en Brasil.",
+    "Solo con el futuro y con el condicional."],
    "Tras palabras que lo atraen: não, quem, já, que...",
    "Sin atractor: ênclise (enviei-lhe) o mesóclise (dir-lhe-ei). Con atractor: próclise (não me disseram).")
 sc(W, 0, ["Tem gente. → Há pessoas.", "Tinha fila. → Havia fila.", "Teve festa. → Houve festa.",

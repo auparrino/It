@@ -190,10 +190,10 @@ sc(W, 0, ["Você é argentino?", "Você está cansada?", "Você tem irmãos?", "
    "Você nació de una fórmula de respeto (vossa mercê) y por eso conjuga en tercera persona: você é, você está, você tem.")
 sc(W, 2, ["Estou com fome.", "Ela está com sede.", "Estamos com frio.", "Eles estão com sono.", "Tenho trinta anos.", "Ela tem vinte anos."],
    "¿Cuándo va «estar com» y cuándo «ter»?",
-   ["Con hambre, sed, frío y sueño se usa sobre todo «estar com» («ter» también se oye); la edad va siempre con «ter».",
-    "La edad va con «estar com» (estou com trinta anos).",
-    "«estar com» en plural y «ter» en singular."],
-   "Con hambre, sed, frío y sueño se usa sobre todo «estar com» («ter» también se oye); la edad va siempre con «ter».",
+   ["«Estar com» con hambre, sed, frío y sueño; «ter» con la edad.",
+    "«Estar com» con la edad; «ter» con hambre, sed, frío y sueño.",
+    "«Estar com» con varias personas; «ter» con una sola."],
+   "«Estar com» con hambre, sed, frío y sueño; «ter» con la edad.",
    "En Brasil lo normal es estou com fome / com frio; tenho fome también existe. La edad, como en español, con ter.")
 
 ty(W, 1, "Escribí «no» en portugués.", "«no» → ___", "não",
@@ -543,7 +543,7 @@ sc(W, 0, ["O Pedro é alto; a Bia é alta.", "O carro é branco; a casa é branc
           "O menino é feliz; a menina é feliz.", "O exercício é fácil; a lição é fácil.", "O bairro é tranquilo; a rua é tranquila."],
    "¿Qué adjetivos cambian del masculino al femenino?",
    ["Los terminados en -o; los en -e y casi todos los en consonante tienen una sola forma.",
-    "Todos los adjetivos cambian en el femenino: -o → -a, -e → -a, consonante + -a.", "Solo los de colores."],
+    "Todos los adjetivos cambian en el femenino: -o → -a, -e → -a, consonante + -a.", "Solo los de color; los de carácter y los de lugar tienen una sola forma."],
    "Los terminados en -o; los en -e y casi todos los en consonante tienen una sola forma.",
    "Como en español: alto/alta, pero alegre, feliz, fácil sirven para los dos géneros.")
 
@@ -758,13 +758,13 @@ gd(W, 1, [["abrir", "eu abro"], ["partir", "eu parto"], ["decidir", "eu decido"]
 
 sc(W, 2, ["Eu durmo cedo.", "Ela dorme cedo.", "Eu prefiro praia.", "Ele prefere praia.", "Eu sinto frio.", "Você sente frio."],
    "¿Dónde cambia la vocal de la raíz?",
-   ["En estos verbos, solo en «eu» (durmo, prefiro, sinto); ele y você conservan la del infinitivo.",
-    "En todas las personas, como en español: eu durmo, ele durme, você sinte.", "Solo en «ele»."],
-   "En estos verbos, solo en «eu» (durmo, prefiro, sinto); ele y você conservan la del infinitivo.",
+   ["Solo en «eu»: durmo, prefiro, sinto.",
+    "En ninguna: queda la del infinitivo.", "Solo en «ele»: dorme, prefere, sente."],
+   "Solo en «eu»: durmo, prefiro, sinto.",
    "El portugués no diptonga: ela dorme, ele prefere. En dormir, preferir y sentir la vocal cambia solo en eu. Ojo: subir va al revés (eu subo, ele sobe), igual que fugir (fujo, foge).")
 sc(W, 0, ["Eu faço.", "Ele faz.", "Eu digo.", "Ele diz.", "Eu trago.", "Ele traz."],
    "¿Qué tienen en común fazer, dizer y trazer?",
-   ["El «eu» es irregular y el «ele» termina en -z.", "Son regulares, como comer.", "Diptongan en «ele», como en español."],
+   ["El «eu» es irregular y el «ele» termina en -z.", "El «eu» es regular y el «ele» termina en -e.", "Diptongan en «ele», como muchos en español."],
    "El «eu» es irregular y el «ele» termina en -z.",
    "faço / faz, digo / diz, trago / traz: eu irregular y ele sin -e final.")
 
@@ -962,7 +962,7 @@ sc(W, 0, ["Por que você está aqui?", "Porque eu moro aqui.", "Você está aqui
           "Porque ela está cansada.", "Ela não vem por quê?"],
    "¿Cuándo va «por que», «porque» y «por quê»?",
    ["«por que» para preguntar, «porque» para responder y «por quê» al final de la frase.",
-    "«porque» para preguntar, «por que» para responder y «por quê» cuando hay sorpresa.", "Son intercambiables; es solo ortografía."],
+    "«porque» para preguntar, «por que» para responder y «por quê» cuando hay sorpresa.", "Las tres significan lo mismo: se elige según si el texto es formal o de la charla."],
    "«por que» para preguntar, «porque» para responder y «por quê» al final de la frase.",
    "Igual que en español (¿por qué? / porque), pero sin tilde en la pregunta y con circunflejo al final: por quê?")
 sc(W, 1, ["Vou viajar amanhã.", "Ela vai comer na feira.", "Vamos sair hoje.", "Eles vão ver o jogo.",
@@ -1408,7 +1408,7 @@ gd(W, 0, [["escrever", "escreva"], ["correr", "corra"], ["vender", "venda"]], "d
 sc(W, 0, ["Eu falo → Fale!", "Eu como → Coma!", "Eu abro → Abra!", "Eu faço → Faça!", "Eu digo → Diga!", "Eu venho → Venha!"],
    "¿De dónde sale el imperativo de você?",
    ["Del «eu» del presente, cambiando la -o por -e (-ar) o por -a (-er, -ir).",
-    "Del infinitivo, sacando la -r.", "Del «nós» del presente, sacando -mos: fala, come, abri."],
+    "Del infinitivo, sacando la -r: falar → fala, comer → come, abrir → abri.", "Del «nós» del presente, sacando -mos: fala, come, abri."],
    "Del «eu» del presente, cambiando la -o por -e (-ar) o por -a (-er, -ir).",
    "Por eso los irregulares de eu pasan al imperativo: faço → faça, digo → diga, venho → venha.")
 sc(W, 0, ["Olha!", "Vem cá!", "Fala sério!", "Senta aí.", "Come mais!", "Faz isso pra mim?"],

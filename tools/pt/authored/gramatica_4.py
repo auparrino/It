@@ -283,7 +283,7 @@ ch(39, 1, T_RG, "O professor ajudou os alunos ___ entender o texto.", ["a", "em"
    "*ajudar alguém a fazer algo*: la *a* va delante del infinitivo. *em* y *de* son calcos de otros "
    "verbos (*pensar em*, *gostar de*).")
 ch(40, None, T_RG, "«O programa visa reduzir a evasão escolar.» «Visa» quiere decir…",
-   ["tiene como objetivo", "revisa", "anuncia"], "tiene como objetivo",
+   ["se propone", "revisa", "anuncia"], "se propone",
    "*visar (a)* + infinitivo = tener por objetivo, apuntar a; es de registro formal. *visar um "
    "documento* = visarlo, sellarlo.", prompt=SG)
 
@@ -357,8 +357,8 @@ tr(38, None, T_TRAT, "¿Vendrá Bia hoy?",
 # ===========================================================================
 ch(43, 3, T_REC, "Primera frase de una reclamação por un pedido que no llegó:",
    ["Venho registrar minha insatisfação com a entrega do pedido nº 4521.",
-    "Estou muito bravo porque vocês não entregaram nada!",
-    "Oi, tudo bem? Meu pedido não chegou."],
+    "Estou muito bravo porque vocês não entregaram o pedido nº 4521!",
+    "Oi, tudo bem? Meu pedido não chegou até agora, vocês viram isso?"],
    "Venho registrar minha insatisfação com a entrega do pedido nº 4521.",
    "La reclamação abre con el motivo en tono firme y cortés: *venho registrar minha insatisfação com…* "
    "y el número del pedido. Ni enojo ni charla.", prompt=FORM)
@@ -377,8 +377,8 @@ cl(43, 3, T_REC, "Entrei em contato com o SAC no dia 10 de maio (protocolo ___ 8
    "número.", alt=["n.º", "n°", "número"])
 ch(47, 2, T_REC, "Apertura de una carta aberta de los vecinos al intendente:",
    ["Nós, moradores do bairro de Santa Teresa, vimos a público manifestar nossa preocupação com…",
-    "Oi, prefeito, tudo bem? A gente queria falar uma coisa.",
-    "Eu venho reclamar porque estou cansado do barulho."],
+    "Oi, prefeito, tudo bem? A gente é de Santa Teresa e queria falar uma coisa com você.",
+    "Eu venho reclamar porque estou cansado do barulho do meu vizinho e quero uma solução já."],
    "Nós, moradores do bairro de Santa Teresa, vimos a público manifestar nossa preocupação com…",
    "La carta aberta habla en nombre de un grupo (*nós, moradores…*) y en público: *vimos a público "
    "manifestar*. El tono de la charla no va.", prompt=FORM)
@@ -513,7 +513,7 @@ tr(23, None, T_FIC, "Ojalá salga bien.",
    _x("Tomara que ", ["dê certo", "tudo dê certo", "dê tudo certo"]),
    "«Salir bien» = *dar certo*; con *tomara que*, subjuntivo: *dê certo*. «Salga bem» no se dice.")
 ch(24, None, T_FIC, "«A Bia ficou com o Rafa na festa.» ¿Qué pasó?",
-   ["Estuvieron juntos, sin compromiso.", "Bia se quedó esperando a Rafa.", "Bia se peleó con Rafa."],
+   ["Estuvieron juntos, sin compromiso.", "Bia se quedó esperando a Rafa.", "Bia se peleó con Rafa y se fue."],
    "Estuvieron juntos, sin compromiso.",
    "Entre jóvenes, *ficar com alguém* es besarse o estar con alguien sin ser novios. En una fiesta se entiende así; en otro contexto también puede ser «quedarse con alguien» (*fico com a minha avó*).", prompt=SG)
 cl(24, None, T_FIC, "Ele não leva nada ___ sério: vive brincando.", "a",
