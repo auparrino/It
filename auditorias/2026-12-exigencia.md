@@ -34,3 +34,31 @@ sesiones de las 52 semanas (`tools/audit/exigencia.js`).
 Las explicaciones de las lecciones, las lecturas y las historias, las fichas de
 preposiciones, «La misma frase, otro sentido», los duelos y las opciones
 escritas a mano de B1 a C1.
+
+## Segunda ronda: la 4.1 terminada, jugada de nuevo
+
+El alumno la pidió («cuando termine todo, corré otra ronda de auditoría»). Cuatro
+auditores nuevos, uno por idioma, que jugaron antes de leer la primera ronda.
+
+Lo escrito a mano salió casi sin errores: «Leer eligiendo» (unos 1.670 lugares: menos de
+diez dudas), los duelos nuevos y los 32 pares por idioma. Lo grave estaba en el código:
+
+| Qué | Cuánto | Arreglo |
+|---|---|---|
+| Dominala no se ganaba si se erraba una sola («94 %. Te faltaron 0»), y daba 0 % en una semana de cuatro atrás o más | los cuatro idiomas | la cuenta deja afuera las repetidas; en Dominala, vieja es solo la que se trae de antes |
+| La consigna decía «*hatte* o *war*» y la otra no estaba entre los botones | 46 de 72 en alemán | `Rivales.named`: las formas que la consigna enfrenta son las opciones; prueba en `test_exigencia.js` |
+| Una mala que también estaba bien: otro tiempo («Ogni sabato Marco mangia / mangiava») u otra persona («θέλει να έρθει / έρθεις») | unos 30 en italiano, 12 en griego, 10 en portugués | `rivals.versus`, `anchor` y `open`; el tiempo o la persona, en la consigna |
+| Opciones de otra clase de palabra (*sein* contra *mein*, *non* contra *nono*, *doman*) | | contrastes chicos por idioma (`rivals.pairs`), `place`, sustantivos aparte |
+| «¿Por qué?» abría una regla que no era | 37 de 90 en la semana 12 del italiano | solo si el bloque habla de lo que se pide |
+| Al armar la frase desaparecía la consigna; «3,2 %» quedaba «32%» | 48 y 2 | la consigna queda; la puntuación se saca solo de las puntas |
+| «Elegir» hacía escribir y «Escribir» daba opciones | casi todas las rondas | la escalera no actúa en la práctica de la semana |
+| Hasta cinco duelos obligatorios en una semana y ninguno en otras diecinueve | | `Duelli.deLaSemana`: uno por semana |
+| Chequeo de lección fallado: salía la regla entera | 1.300 | `Lezione.reason`: la línea que habla de esa respuesta |
+| Pregunta de lectura fallada: no decía por qué | todas | «En el texto: …» cita la oración |
+| La caza pedía hasta 51 toques, y en griego castigaba al que encontraba todo | 101 de 148 en italiano | con 6 alcanza; listas completas |
+| Palabras de una lectura que «no están en el diccionario» | la mitad en alemán | también el glosario de los libros; el sustantivo dice primero qué significa |
+| «Leer eligiendo» fuera de la lectura de la semana preguntaba solo el artículo | 57 lecturas largas | 369 lugares escritos a mano; donde no hay, no se ofrece |
+
+Quedan para otra vez: la «respuesta amable» que siempre es la más larga (portugués e
+italiano), una sección de verbos en italiano y portugués, y duelos para las últimas
+semanas del griego y del alemán.

@@ -2272,6 +2272,7 @@
       if (w.classList.contains("gl") || w.classList.contains("mcg")) return;
       w.onclick = function () {
         var word = Letture.bare(w.textContent), m = meaning(word);
+        word = w.textContent.replace(/^[^\p{L}\d]+|[^\p{L}\d']+$/gu, "") || word;      // as it is written: die Tasche
         if (w.dataset.why) { showGloss(word + " — " + (m || "") + (w.dataset.cw ? (m ? " · " : "") + w.dataset.cw : "")); glossWhy(w); }
         else showGloss(word + " — " + (m || "no la tengo en el diccionario del curso"));
       };

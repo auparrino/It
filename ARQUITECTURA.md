@@ -735,12 +735,16 @@ Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
 
 - **Las opciones** (`docs/js/rivales.js`). `Rivales.learn(course)` junta las
   palabras que el curso usa de verdad; `Rivales.of(palabra, {week, text…})`
-  devuelve las formas que compiten: del verbo, la misma persona en otro tiempo
-  ya enseñado (y la persona más parecida); del artículo, la contracción y el
+  devuelve las formas que compiten. Si la consigna enfrenta dos («*hatte* o
+  *war*»), son ésas (`Rivales.named`). Si no: el contraste chico del idioma
+  (`pairs`: als / wie); del verbo, la misma persona en el tiempo con que se
+  confunde (`swap`, si la consigna nombra el tiempo) o en el que está mal se
+  diga lo que se diga (`versus`, `anchor`, si no lo nombra), y otra persona solo
+  donde la oración dice quién es (`open`); del artículo, la contracción y el
   pronombre, los otros de su clase; del sustantivo y el adjetivo, sus otras
-  formas. Lo de cada idioma está en `LANG.rules.rivals`: terminaciones, tiempos
-  que en una oración suelta pueden estar bien los dos (`swap`), género de quien
-  habla (`gender`, `me`). Con eso arman sus opciones `Drills.recognitionOf` (la
+  formas. Nunca una palabra que aparece por primera vez en una semana posterior.
+  Lo de cada idioma está en `LANG.rules.rivals` (el encabezado de `rivales.js`
+  explica cada campo); `own` son las escritas a mano, por id. Con eso arman sus opciones `Drills.recognitionOf` (la
   primera vez de un ejercicio de escribir: se elige, o se arma con piezas que
   sobran; sin dos rivales reales, se escribe), los huecos de las lecciones
   (`Lezione` `gapQuestion`), la ficha de una palabra (`Referencia.exercises`) y
