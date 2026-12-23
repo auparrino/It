@@ -340,7 +340,7 @@ WEEK = {
            ["παραδέχτηκε", "ψιθύρισε", "ρώτησε"],
            "«Admitió» es *παραδέχτηκε*, aoristo de *παραδέχομαι*. *ψιθύρισε* es «susurró», y *ρώτησε* no va con *ότι*: pregunta con *αν*."),
         ch(1, "¿Qué agrega *δήθεν*?", "Ήταν δήθεν άρρωστος, αλλά τον είδα στην παραλία.", "que el que habla no se lo cree",
-           ["que el que habla no se lo cree", "que estaba muy enfermo", "que se curó"],
+           ["que el que habla no se lo cree", "que estaba enfermo de verdad", "que se curó muy rápido"],
            "*δήθεν* es «supuestamente», con desconfianza: lo vio en la playa. Para confirmar se dice *πράγματι*."),
         li(1, "με ρώτησε αν", ["με ρώτησε αν", "με ρώτησε πού", "μου είπε ότι"],
            "*με ρώτησε αν*: «me preguntó si». Fijate en *με*, en acusativo: con *ρωτάω* no va *μου*."),

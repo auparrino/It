@@ -285,7 +285,7 @@ WEEK = {
         ch(0, LEE, "αύριο (mañana)", "«ávrio»", ["«ávrio»", "«áurio»", "«áfrio»"], "Delante de una consonante sonora como la *ρ*, *αυ* suena «av»."),
         ch(0, "¿Cómo suena el par *ευ* en esta palabra?", "ευχαριστώ", "«ef»", ["«ef»", "«ev»", "«eu»"], "Delante de la *χ*, que es sorda, *ευ* suena «ef»: «efjaristó»."),
         ch(0, LEE, "εσείς (ustedes)", "«esís»", ["«esís»", "«eséis»", "«esés»"], "*ει* es una de las cinco maneras de escribir «i»."),
-        ch(0, "Estas dos palabras, ¿suenan igual?", "αυτή (ella) · αυτοί (ellos)", "sí: las dos suenan «aftí»", ["sí: las dos suenan «aftí»", "no: «aftí» y «aftói»", "no: «aftí» y «aftó»"], "*η* y *οι* suenan «i» las dos. Se distinguen por escrito y por el contexto."),
+        ch(0, "Estas dos palabras, ¿suenan igual?", "αυτή (ella) · αυτοί (ellos)", "sí: las dos suenan «aftí»", ["sí: las dos suenan «aftí»", "no: suenan «aftí» y «aftói»", "no: suenan «aftí» y «aftó»"], "*η* y *οι* suenan «i» las dos. Se distinguen por escrito y por el contexto."),
         li(0, "μπαμπάς", ["μπαμπάς", "μαμά", "μπίρα"], "*μπαμπάς* «babás»: papá."),
         li(0, "αυτός", ["αυτός", "αυτή", "από"], "*αυτός* «aftós»: él."),
         ty(0, COPIA, "μπαμπάς", "μπαμπάς", note="«babás»: dos veces *μπ*, acento en la última y sigma final *ς*."),
@@ -314,7 +314,7 @@ WEEK = {
         di(1, "Είμαστε εδώ.", note="*Είμαστε* empieza con *ει* y termina en *ε*; *εδώ*, con *ω*."),
         # parte 2 — presentarte (36-56)
         ch(2, "¿Qué contestás?", "Πώς σε λένε;", "Με λένε Μαρτίν.", ["Με λένε Μαρτίν.", "Είμαι καλά.", "Από την Αργεντινή."], "*Πώς σε λένε;* «pos se léne» = ¿cómo te llamás? Se contesta *Με λένε…*"),
-        ch(2, "¿Qué contestás?", "Από πού είσαι;", "Είμαι από την Ουρουγουάη.", ["Είμαι από την Ουρουγουάη.", "Με λένε Λουκία.", "Είμαι εδώ."], "*Από πού;* = ¿de dónde? Se contesta con *από* y el país con su artículo."),
+        ch(2, "¿Qué contestás?", "Από πού είσαι;", "Είμαι από την Ουρουγουάη.", ["Είμαι από την Ουρουγουάη.", "Με λένε Λουκία, χαίρω πολύ.", "Είμαι πολύ καλά, ευχαριστώ."], "*Από πού;* = ¿de dónde? Se contesta con *από* y el país con su artículo."),
         ch(2, "¿Cómo le preguntás el nombre a una señora mayor?", "(de usted)", "Πώς σας λένε;", ["Πώς σας λένε;", "Πώς σε λένε;", "Πώς με λένε;"], "De usted se usa la forma de «ustedes»: *σας*. *σε* es para tratar de vos."),
         ch(2, "Elegí.", "Είμαι από ___ Μεξικό.", "το", ["το", "την", "η"], "Cada país con su artículo: *το Μεξικό*, así que *από το Μεξικό*."),
         ch(2, "¿Qué significa?", "Χαίρω πολύ!", "¡Mucho gusto!", ["¡Mucho gusto!", "¡Muchas gracias!", "¡Muy bien!"], "*Χαίρω πολύ* «jéro polí» se dice al conocer a alguien. «Muchas gracias» es *Ευχαριστώ πολύ*."),

@@ -315,7 +315,7 @@ WEEK = {
         di(1, "Τα παιδιά μας είναι μικρά.", note="*παιδιά* se escribe con *αι* y termina en *-ιά*; *μικρά*, neutro plural."),
         # parte 2 — la familia y la edad (40-54)
         ch(2, "¿Cómo se dice?", "«mis padres» (papá y mamá)", "οι γονείς μου", ["οι γονείς μου", "οι πατέρες μου", "οι μπαμπάδες μου"], "Papá y mamá juntos son *οι γονείς*. *οι πατέρες* serían varios papás."),
-        ch(2, "¿Qué significa?", "Έχω δύο αδέλφια.", "Tengo dos hermanos (varones o mujeres).", ["Tengo dos hermanos (varones o mujeres).", "Tengo dos primos.", "Tengo dos hijos."], "*τα αδέλφια* son los hermanos y las hermanas juntos."),
+        ch(2, "¿Qué significa?", "Έχω δύο αδέλφια.", "Tengo dos hermanos (varones o mujeres).", ["Tengo dos hermanos (varones o mujeres).", "Tengo dos primos (varones o mujeres).", "Tengo dos hijos (varones o mujeres)."], "*τα αδέλφια* son los hermanos y las hermanas juntos."),
         ch(2, "¿Qué contestás?", "Πόσων χρονών είσαι;", "Είμαι τριάντα χρονών.", ["Είμαι τριάντα χρονών.", "Έχω τριάντα χρονών.", "Κάνει τριάντα ευρώ."], "La edad va con *είμαι*: «soy de treinta años»."),
         ch(2, "Elegí el número.", "Έχω ___ αδελφές. (tres)", "τρεις", ["τρεις", "τρία", "τρίες"], "Con un femenino, «tres» es *τρεις*. *τρία* es para los neutros: *τρία παιδιά*."),
         cz(2, "Completá la pregunta.", "Πόσων ___ είναι η κόρη σου;", "χρονών", note="La fórmula de la edad: *Πόσων χρονών…;*"),
