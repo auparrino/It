@@ -712,8 +712,8 @@ LESSONS = {
   "ex": [["Penso che ieri *abbia piovuto*.", "Creo que ayer llovió. (presente + antes)"],
          ["Pensavo che *piovesse*.", "Pensaba que llovía. (pasado + a la vez)"],
          ["Pensavo che *sarebbe piovuto*.", "Pensaba que iba a llover. (pasado + después)"]],
-  "tip": "Con esas dos respuestas la forma sale sola. Hacelo en voz alta al "
-         "principio: es más rápido que recordar la tabla.",
+  "tip": "Con esas dos respuestas la forma sale sola. Al principio hacete "
+         "las dos preguntas cada vez: es más rápido que recordar la tabla.",
   "more": ["Con **el mismo sujeto** no hay *che*: *di* + infinitivo, y si la "
            "acción es anterior, infinitivo compuesto: *era contento di aver "
            "cambiato la legge* (estaba contento de haber cambiado la ley), "

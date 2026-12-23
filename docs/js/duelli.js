@@ -26,6 +26,23 @@
   }
   function byId(id) { for (var i = 0; i < DUELLI.length; i++) if (DUELLI[i].id === id) return DUELLI[i]; return null; }
   function open(week) { return DUELLI.filter(function (d) { return d.week <= (week || 1); }); }
+  /* The duel each week asks for: one.  The weeks where several open share them
+     with the ones that have none (a week with four duels was a debt, and
+     nineteen weeks had nothing to choose between).
+     → { main: id | "", more: [ids that open this week too, optional] } */
+  function deLaSemana(course, week) {
+    var wait = [], out = { main: "", more: [] };
+    (course.weeks || []).some(function (w) {
+      if (w.week > week) return true;
+      var mine = DUELLI.filter(function (d) { return d.week === w.week; }).map(function (d) { return d.id; });
+      var main = w.boss ? "" : mine.length ? mine[0] : wait.shift() || "";
+      var rest = mine.filter(function (id) { return id !== main; });
+      wait = wait.concat(rest);
+      if (w.week === week) out = { main: main, more: rest };
+      return false;
+    });
+    return out;
+  }
   function filled(x) { return x.s.replace("___", x.a); }
 
   // The form to choose: the two options, the rule as the note.
@@ -86,7 +103,7 @@
     return d && d.items[+m[2]] ? item(d, +m[2]) : null;
   }
 
-  var api = { DUELLI: DUELLI, side: side, byId: byId, open: open, item: item, cueItem: cueItem, session: session, reviewItem: reviewItem, filled: filled };
+  var api = { DUELLI: DUELLI, side: side, byId: byId, deLaSemana: deLaSemana, open: open, item: item, cueItem: cueItem, session: session, reviewItem: reviewItem, filled: filled };
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.Duelli = api;
 })(typeof window !== "undefined" ? window : globalThis);

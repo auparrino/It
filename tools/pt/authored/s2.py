@@ -88,7 +88,7 @@ ITEMS += [
        "Con gostar, la persona es el sujeto: eu gosto. No hay pronombre «me» delante."),
     ch(W, 0, "Os cariocas ___ de praia no fim de semana.", ["gostam", "gosta", "gostamos"], "gostam",
        "El verbo concuerda con los que sienten el gusto (os cariocas), no con la playa."),
-    ch(W, 0, "A Sofía gosta ___ música nova do Caetano.", ["da", "de", "a"], "da",
+    ch(W, 0, "A Sofía gosta ___ música nova do Caetano. (la)", ["da", "na", "a"], "da",
        "gostar de + a música = da música: la preposición se funde con el artículo."),
     ch(W, 0, "Você gosta ___ biscoito Globo?", ["do", "de o", "o"], "do",
        "de + o = do, siempre contraído: «de o» no se escribe. Y gostar nunca va sin de."),

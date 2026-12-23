@@ -217,7 +217,7 @@ tr(12, 0, IM, "Dame un minuto.",
    "*Me dá* (habla) o *me dê* (escrito), con el pronombre adelante. «Dá-me» es de Portugal o de un "
    "texto muy formal.", prompt=TRC)
 fx(12, 0, IM, "Passa-me o sal, por favor!", "Passa-me", "Me passa", "pronome",
-   "No está mal: es la forma escrita y de Portugal. Entre amigos, en Brasil: *me passa o sal*, con el pronombre "
+   "Así se escribe, y así se dice en Portugal. Entre amigos, en Brasil: *me passa o sal*, con el pronombre "
    "adelante.", goodAlt=["Me passe"])
 
 ch(24, 2, IM, "(a un amigo) ___ devagar, que eu não entendo nada!", ["Fala", "Falá", "Falas"], "Fala",

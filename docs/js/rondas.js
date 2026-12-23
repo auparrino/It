@@ -79,7 +79,8 @@
     } else if (r.id === "escribir") {
       // what was recognised in the first round comes first, now without options
       var seen = state.recog || {}, wr = own.filter(function (it) { return WRITE[it.type]; });
-      out = take(wr.filter(function (it) { return seen[it.id]; }), r.n - 2);
+      // (three of them: the other five are new sentences of the same rules)
+      out = take(wr.filter(function (it) { return seen[it.id]; }), 3);
       out = out.concat(take(wr.filter(function (it) { return it.type === "fixerr"; }), 2));
       out = out.concat(take(wr, r.n - out.length));
     } else {

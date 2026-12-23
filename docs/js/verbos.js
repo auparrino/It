@@ -23,10 +23,21 @@
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor((rnd || Math.random)() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
     return a;
   }
+  /* The options that exist: a regular ending on an irregular verb («ξέχνησα»)
+     is thrown out by whoever has never seen it; in its place, another form of
+     the same verb that is wrong in the sentence. */
+  function reales(x, k, rnd) {
+    var q = x.q[k], Rv = root.Rivales;
+    if (!Rv || !Rv.real(String(q.a).split(" ").pop())) return q.o;
+    var ok = q.o.filter(function (o) { return o === q.a || Rv.allReal(o); });
+    if (ok.length === q.o.length) return q.o;
+    Rv.of(q.a, { week: semanaDe(x, k), sentence: q.s, text: q.s, verb: true, n: 4, rnd: rnd }).forEach(function (o) { if (ok.length < 3 && ok.indexOf(o) < 0) ok.push(o); });
+    return ok.length >= 2 ? ok : q.o;
+  }
   function item(x, k, rnd) {
     var q = x.q[k], t = tiempo(q.t);
     return { id: "verb:" + x.v + ":" + k, src: "verbos", type: "choice", topic: "verbos", prompt: "¿Qué forma va? · " + x.v + ", " + x.es, stem: q.s,
-             options: mezcla(q.o, rnd), answer: q.a, accept: [q.a], note: (t ? "**" + (D.enEspanol ? t.es.charAt(0).toUpperCase() + t.es.slice(1) : t.n) + ".** " : "") + q.why };
+             options: mezcla(reales(x, k, rnd), rnd), answer: q.a, accept: [q.a], note: (t ? "**" + (D.enEspanol ? t.es.charAt(0).toUpperCase() + t.es.slice(1) : t.n) + ".** " : "") + q.why };
   }
   // The week a verb opens a tense: the one of the tense, or its own (x.desde: σηκώθηκα is taught after έγραψα).
   function desde(x, t) { return Math.max(x.week, (x.desde || {})[t.id] || t.week); }

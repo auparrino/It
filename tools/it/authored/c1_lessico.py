@@ -79,9 +79,16 @@ def fp(w, n, stem, answer, note, alt=None):
     ITEMS.append(d)
 
 
+# El tiempo va en la consigna cuando la oración sola no lo decide («la piazza
+# cambia / cambiava volto»): si no, la otra forma también estaría bien.
+_PRES = "27-1 27-2 27-3 27-4 27-5 28-1 28-3 28-4 30-5 34-5 36-1 36-2 38-5 40-1 42-2 42-4 44-1 44-2 44-4 46-1 46-4 46-5 47-1 47-3 47-4 47-5 48-3 48-5 50-3 50-5 51-3 51-5".split()
+_TIEMPO = dict([(k, "presente") for k in _PRES] + [(k, "passato remoto") for k in ("37-1", "37-3", "37-5", "50-1")] + [(k, "imperfetto") for k in ("37-4", "48-1")])
+
+
 def cv(w, n, stem, answer, note, alt=None):
+    t = _TIEMPO.get("%d-%d" % (w, n))
     d = dict(id="c1-co-%d-%02d" % (w, n), type="cloze", topic="collocazioni", level="B2" if w < 40 else "C1", w=w,
-             prompt=P_CV, stem=stem, answer=answer, note=_note(_CO_RULE, note))
+             prompt=P_CV[:-len(", conjugado como corresponde.")] + ", en " + t + "." if t else P_CV, stem=stem, answer=answer, note=_note(_CO_RULE, note))
     if alt:
         d["alt"] = alt
     ITEMS.append(d)

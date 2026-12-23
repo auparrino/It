@@ -103,7 +103,7 @@ WEEK = {
                     ["Ο σκύλος *είναι δεμένος* στην αυλή.", "El perro está atado en el patio."],
                     ["Τώρα όλα *είναι φτιαγμένα*: το ρεύμα, η βρύση, το πλυντήριο.", "Ahora está todo arreglado: la luz, la canilla, el lavarropas."],
                 ],
-                "warn": "«La canilla está rota» no es *Η βρύση χαλάει*: eso es «se rompe» (o «se rompe seguido»). El estado es *Η βρύση είναι χαλασμένη*; lo que pasó, *Η βρύση χάλασε*. Y *χαλασμένος* sirve también para la comida: la leche *χαλασμένη* está cortada.",
+                "warn": "«La canilla está rota» no es *Η βρύση χαλάει*: eso es «se rompe» (o «se rompe seguido»). El estado es *Η βρύση είναι χαλασμένη*; lo que pasó, *Η βρύση χάλασε*. Y *χαλασμένος* sirve también para la comida: *το γάλα είναι χαλασμένο*, la leche está cortada.",
                 "tip": "«Se rompió» se dice con el aoristo activo, sin ningún «se»: *χάλασε*, *έσπασε*. El griego no necesita el pronombre.",
                 "q": [
                     q("«El lavarropas está roto»: *Το πλυντήριο…*", "είναι χαλασμένο", ["είναι χαλασμένο", "χαλάει", "χαλασμένος"]),
@@ -377,7 +377,7 @@ WEEK = {
                 ["Στη σπηλιά υπάρχουν εκατό φυλακισμένοι.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los participios en -μένος",
-                     "targets": ["δεμένοι", "δεμένα", "γυρισμένη", "αναμμένη", "λυμένος", "χαλασμένα"]},
+                     "targets": ["δεμένοι", "δεμένα", "γυρισμένη", "αναμμένη", "λυμένος", "χαλασμένα", "φυλακισμένους", "φυλακισμένοι", "φυλακισμένο"]},
         },
         {
             "emoji": "🧺",

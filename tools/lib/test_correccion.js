@@ -209,7 +209,7 @@ pack.LANGS.forEach(function (code) {
 });
 
 /* (g) The sheet of a right answer in app.js. */
-ok(/function rightParts\(it, given, q, extra, o\)/.test(app) && /rp\.top \+\s*\(extra \|\| ""\) \+\s*noteHtml \+\s*rp\.bottom/.test(app),
+ok(/function rightParts\(it, given, q, extra, o\)/.test(app) && /rp\.top \+[\s\S]{0,140}\(q < 2 && it\.note && !it\.options \? noteHtml \+ \(extra \|\| ""\) : \(extra \|\| ""\) \+ noteHtml\) \+[\s\S]{0,90}rp\.bottom/.test(app),
    "app.js: la respuesta correcta: el detalle / la trampa / las otras formas, el porqué y las otras opciones, en ese orden");
 ok(/details class="why-ok"><summary>📐 Por qué está bien/.test(app) && /var calm = q === 2 && !rp\.unsure && !rp\.trap && seenBefore/.test(app),
    "app.js: el porqué plegado solo si fue rápida, sin trampa y ya vista");

@@ -261,7 +261,7 @@ WEEK = {
         ch(2, "¿Qué expresión sirve para resumir?", "(en resumidas cuentas)", "unterm Strich", ["unterm Strich", "unter anderem", "unter Umständen"], "*unterm Strich* = en resumidas cuentas; *unter anderem* = entre otras cosas; *unter Umständen* = eventualmente."),
         cz(2, "Escribí la palabra que falta (según).", "___ der Studie schlafen Jugendliche zu wenig.", "Laut", ["Laut", "Nach"], "*laut* + Dat. = según."),
         cz(2, "Escribí el verbo de decir.", "Der Autor ___, die Regierung habe versagt.", "behauptet", ["behauptet", "meint", "schreibt", "betont", "sagt", "erklärt", "kritisiert"], "Verbo de decir + Konjunktiv I (*habe*)."),
-        cz(2, "Escribí la forma de *einräumen*.", "Sie ___ jedoch ein, dass die Datenlage dünn sei.", "räumt", note="*einräumen* es separable: *sie räumt … ein*."),
+        cz(2, "Escribí el presente de *einräumen*.", "Sie ___ jedoch ein, dass die Datenlage dünn sei.", "räumt", note="*einräumen* es separable: *sie räumt … ein*."),
         cz(2, "Escribí la palabra que falta.", "___ gesagt: Das Projekt war zu teuer.", "Kurz", note="*Kurz gesagt:* = en pocas palabras."),
         ty(2, "Escribí la fórmula: «En resumen, se puede decir que…»", "(Zusammenfassend …)", "Zusammenfassend lässt sich sagen, dass", V("Zusammenfassend lässt sich sagen, dass", "Zusammenfassend kann man sagen, dass", "Zusammenfassend lässt sich feststellen, dass"), "*Zusammenfassend lässt sich sagen, dass …*"),
         ty(2, "Pasalo a estilo indirecto con Konjunktiv I, sin *dass*.", "Der Autor schreibt: «Die Lage ist ernst.»", "Der Autor schreibt, die Lage sei ernst.", V("Der Autor schreibt, die Lage sei ernst."), "Sin *dass*: verbo segundo en Konjunktiv I (*sei*)."),

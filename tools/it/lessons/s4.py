@@ -1374,8 +1374,8 @@ LESSONS = {
                      ["participio", "concuerda con lo, la, li, le y con essere"]]}},
 
  {"h": "Las quince faltas más caras",
-  "r": "Quince errores que **suelen bajar la nota**. Leelos en voz alta "
-       "hasta que la forma correcta te salga sola.",
+  "r": "Quince errores que **suelen bajar la nota**. Volvé a esta "
+       "hoja hasta que la forma correcta te salga sola.",
   "ex": [["Credo che *sia* così.", "Creo que es así."],
          ["*Mi sono lavato* le mani.", "Me lavé las manos."],
          ["*Si vendono* libri usati.", "Se venden libros usados."],
@@ -1403,8 +1403,8 @@ LESSONS = {
   "ex": [["Se *fossi* in te, ripasserei.", "Yo que vos, repasaría."],
          ["Pensavo che *fosse* già *partito*.", "Pensaba que ya se había ido."],
          ["Se *avessi studiato*, avrei passato l'esame.", "Si hubiera estudiado, habría aprobado el examen."]],
-  "tip": "Después repasá esta hoja en voz alta: decir las trampas en voz alta "
-         "las fija mejor que releerlas en silencio."},
+  "tip": "Después tapá la columna de la izquierda y tratá de escribirlas: "
+         "sacarlas de la memoria las fija mejor que releerlas."},
 
  {"h": "Repaso: causativo y pasiva",
   "r": "Causativo: *fare* + infinitivo. Pasivas: *essere*, *venire* o *andare* + participio, o *si* + verbo.",

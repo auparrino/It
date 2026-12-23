@@ -44,13 +44,25 @@
   /* The options of an item in any order.  The course lists the right one
      first, so nothing shows them as they come; only true / false / not said
      keep theirs.  A copy: the item of the course is not touched. */
+  /* A question written with no real option but the right one («faço / fago /
+     fazo»): it is answered at a glance.  The same question, among the forms
+     that compete; if there are none, as it is (a word to spell). */
+  function realOptions(it) {
+    var Rv = root.Rivales, a = String(it.answer || "").trim();
+    if (!Rv || it.recog || !it.id || it.src === "vocab" || it.src === "duello" || it.src === "prep" || it.src === "sentido" || a.split(/\s+/).length > 2 || !/_{3,}/.test(it.stem || "") || /cómo se escribe|la palabra/i.test(it.prompt || "")) return it.options;
+    // (a word to spell, a word to choose by its meaning: not forms of the same one)
+    if (!it.options.every(function (o) { return norm(o).slice(0, 2) === norm(a).slice(0, 2); })) return it.options;
+    if (!Rv.real(a) || it.options.some(function (o) { return o !== it.answer && Rv.allReal(o); })) return it.options;
+    var c = Rv.choice({ id: it.id, type: "cloze", prompt: it.prompt, stem: it.stem, answer: a, accept: it.accept || [a] }, { week: it.week || it.wk || 52 });
+    return c && c.options.length >= 3 ? c.options : it.options;
+  }
   function mixOptions(it) {
     if (!it || !it.options || it.options.length < 2 || it.mixed) return it;
     var yes = String((root.LANG && root.LANG.exam && root.LANG.exam.yes) || "").toLowerCase();
     if (yes && it.options.some(function (o) { return String(o).toLowerCase() === yes; })) return it;
     var c = {};
     Object.keys(it).forEach(function (k) { c[k] = it[k]; });
-    c.options = shuffle(it.options); c.mixed = 1;
+    c.options = shuffle(realOptions(it)); c.mixed = 1;
     return c;
   }
   function sample(a, n) { return shuffle(a).slice(0, n); }
@@ -360,7 +372,7 @@
       // a translation is built from the sentence on the screen; anything else
       // keeps what it asks («Pasá al passato prossimo», «Te dicen: Vai a Roma?»)
       if (copy) copy.prompt = it.type === "translate" ? TX.buildQ || "Armá la frase. Sobran piezas: elegí la forma justa."
-        : String(it.prompt || "").replace(/\s+$/, "") + " " + (TX.spare || "Armala con las piezas: sobran algunas.");
+        : String(it.prompt || "").replace(/^Reescrib[íi]/, "Rearmá").replace(/\bEscrib[íi](?=[\s:,.;])/g, "Armá").replace(/\bescrib[íi](?=[\s:,.;])/g, "armá").replace(/\s+$/, "") + " " + (TX.spare || "Sobran piezas.");
       else {
         copy = Rv.choice(it, o);
         if (!copy) return null;
@@ -389,6 +401,7 @@
     var c = {};
     Object.keys(it).forEach(function (k) { c[k] = it[k]; });
     c.type = "choice"; c.orig = it.type; c.recog = true; c.otherAnswers = [];
+    if (opts.length === 2) c.duel = true;
     c.options = shuffle(opts.filter(function (x) { return norm(x) !== norm(answer); }).slice(0, 3).concat([answer]));
     if (root.Devolucion) c.prompt = root.Devolucion.choicePrompt(c.prompt);
     return c;
@@ -531,6 +544,12 @@
   }
   function esKey(es) { return String(es || "").toLowerCase().replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim(); }
 
+  // Two glosses that share a word that says something (without the notes in brackets).
+  function sameSense(a, b) {
+    var ws = function (s) { return (String(s).toLowerCase().replace(/\([^)]*\)/g, " ").match(/[a-zà-ÿ]{4,}/g) || []).filter(function (w) { return !/^(para|como|algo|alguien|sobre|hacer|estar|poner|tener|desde|hasta|entre|cada|todo|toda|otra|otro|esta|este|persona|cosa|gente|dentro|fuera)$/.test(w); }).map(function (w) { return w.slice(0, 6); }); };
+    var B = ws(b);
+    return ws(a).some(function (w) { return B.indexOf(w) >= 0; });
+  }
   function vocabItem(word, state, write) {
     var e = VOC && VOC[word];
     if (!e) return null;
@@ -542,7 +561,8 @@
       // gives itself away.
       var kind = wordKind(v[0], v[1]), topic = wordTopic(v[0]), fld = fieldOf(v[1]);
       // the whole list when the week has too few of the same kind
-      var all = Object.keys(VOC).map(function (k) { return VOC[k]; }).filter(function (x) { return x.v[0] !== v[0] && x.v[1] !== v[1]; });
+      // (nor one that says the same: «el énfasis, la insistencia» / «el énfasis; la acentuación»)
+      var all = Object.keys(VOC).map(function (k) { return VOC[k]; }).filter(function (x) { return x.v[0] !== v[0] && x.v[1] !== v[1] && !sameSense(x.v[1], v[1]); });
       var ranked = shuffle(all).map(function (x) {
         return { x: x, s: (fld && fieldOf(x.v[1]) === fld ? 8 : 0) + (topic && wordTopic(x.v[0]) === topic ? 4 : 0) +
                           (wordKind(x.v[0], x.v[1]) === kind ? 3 : 0) + (Math.abs(x.week - e.week) <= 3 ? 1 : 0) +
@@ -551,7 +571,7 @@
       var opts = [v[1]];
       var field = topic ? topicGlosses(topic, v) : [];
       ranked.filter(function (r) { return r.s >= 4; }).forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
-      shuffle(field).forEach(function (g) { if (opts.length < 4 && opts.indexOf(g) < 0) opts.push(g); });
+      shuffle(field).filter(function (g) { return !sameSense(g, v[1]); }).forEach(function (g) { if (opts.length < 4 && opts.indexOf(g) < 0) opts.push(g); });
       ranked.forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
       return { id: id, src: "vocab", type: "choice", topic: "vocabolario",
                prompt: "¿Qué significa?", stem: v[0], options: shuffle(opts), answer: v[1],
@@ -591,7 +611,7 @@
      mission («written at least once») stayed at 0 after playing it.
      With a small size (two words inside a round, shuffled) there is no
      pair: the new ones are only recognised, as before. */
-  var VOCAB_NEW = 7;
+  var VOCAB_NEW = 8;        // new words in a round, at most: 15 are 8 + 7, not 7 + 7 + 1
   /* Two new words that look alike (schenken / schmecken, madre / padre) are
      not met in the same round: they get mixed up (Nation 2014, ch. 5).  The
      second one stays new, for the next session. */
@@ -624,11 +644,15 @@
   }
   function vocabSession(course, week, state, size) {
     if (!VOC) indexVocab(course);
+    var fixed = !!size;
     size = size || 14;
     var cards = (state && state.cards) || {}, now = Date.now();
     var own = (week.vocab || []).map(function (v) { return v[0]; }).filter(function (w) { return VOC[w]; });
     var pair = size >= 6;
-    var fresh = apart(own.filter(function (w) { return !cards["v:" + w]; })).slice(0, pair ? Math.min(VOCAB_NEW, Math.floor(size / 2)) : size);
+    var left = own.filter(function (w) { return !cards["v:" + w]; });
+    var share = Math.ceil(left.length / Math.ceil(left.length / VOCAB_NEW || 1)) || 0;       // rounds of the same size
+    var fresh = apart(left).slice(0, pair ? Math.min(share, fixed ? Math.floor(size / 2) : VOCAB_NEW) : size);
+    if (!fixed) size = Math.max(size, 2 * fresh.length);
     var unwritten = shuffle(own.filter(function (w) { return cards["v:" + w] && !cards["v:" + w].prod; }));
     var written = shuffle(own.filter(function (w) { return cards["v:" + w] && cards["v:" + w].prod; }));
     var due = shuffle(Object.keys(VOC).filter(function (w) {
@@ -1132,6 +1156,7 @@
     while (right + k < n && Math.round((right + k) / n * 100) < 85) k++;
     return k;
   }
+  var CHOSEN = { choice: 1, scopri: 1, garden: 1, listen: 1, tiles: 1 };
   function buildDomina(course, week, state, opts) {
     opts = opts || {};
     var full = !opts.size || opts.size >= DOMINA_SIZE;
@@ -1148,6 +1173,15 @@
         if (!have[sameKey(it)]) { have[sameKey(it)] = 1; out.push(it); }
       });
     }
+    // Half to choose among forms that compete, half to write
+    var chosen = 0;
+    out = shuffle(out).map(function (it) {
+      if (it.options || CHOSEN[it.type]) { chosen++; return it; }
+      if (chosen * 2 >= out.length) return it;
+      var r = recognitionOf(it, pool, week.week);
+      if (r) { chosen++; delete r.recogNote; }
+      return r || it;
+    });
     out = shuffle(out);
     // A few rules of a month ago or more, written, with new sentences
     // (it.old: reported apart, they do not count for the 85 %).  Not in

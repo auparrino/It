@@ -2232,6 +2232,7 @@
   /* Reading with colors (colores.js): the marks go on the words of the text
      already drawn, and a marked word tells why it is that way. */
   function wireColores() {
+    wirePalabras();
     // only where the switch is: the books of the library have their own card for each word
     if (!Colores.hay(state) || !$(".colores")) return;
     // nothing to color in this text: no switch either
@@ -2259,19 +2260,32 @@
         $('[data-color="' + m + '"]').focus();
       };
     });
-    if (window.Biblioteca && Biblioteca.loadExtra && app().querySelector(".text:not(.hunt) .w")) Biblioteca.loadExtra();
-    app().querySelectorAll(".text:not(.hunt) .w").forEach(function (w) {
+  }
+  /* Any word of a reading answers: what the dictionary of the course knows of
+     it, or the one of the books.  A coloured noun says first what it means,
+     and then its group and its case. */
+  function wirePalabras() {
+    var ws = app().querySelectorAll(".text:not(.hunt):not(.el) .w");
+    if (!ws.length) return;
+    if (window.Biblioteca && Biblioteca.loadExtra) Biblioteca.loadExtra();
+    ws.forEach(function (w) {
       if (w.classList.contains("gl") || w.classList.contains("mcg")) return;
-      if (w.dataset.why) { w.onclick = function () { showGloss(w.dataset.cw); glossWhy(w); }; return; }
-      // any word answers: what the dictionary of the course knows of it
       w.onclick = function () {
-        var word = Letture.bare(w.textContent), x = null;
-        try { x = word && window.Referencia && Referencia.lookup ? Referencia.lookup(word, { week: state.unlocked || 1, max: 1 }) : null; } catch (e) { x = null; }
-        var ex = !(x && x.es) && word && window.Biblioteca && Biblioteca.extra ? Biblioteca.extra(word) : null;
-        if (ex) x = { es: ex[1], lemma: ex[0], term: word.toLowerCase() };
-        showGloss(word + " — " + (x && x.es ? x.es + (x.lemma && x.lemma !== x.term ? " (de " + x.lemma + ")" : "") : "no la tengo en el diccionario del curso"));
+        var word = Letture.bare(w.textContent), m = meaning(word);
+        if (w.dataset.why) { showGloss(word + " — " + (m || "") + (w.dataset.cw ? (m ? " · " : "") + w.dataset.cw : "")); glossWhy(w); }
+        else showGloss(word + " — " + (m || "no la tengo en el diccionario del curso"));
       };
     });
+  }
+  var BIB_OWN = !!((window.BIBLIO_DATA || {}).glosario);      // there the third element is the week
+  function meaning(word) {
+    var x = null;
+    try { x = word && window.Referencia && Referencia.lookup ? Referencia.lookup(word, { week: state.unlocked || 1, max: 1 }) : null; } catch (e) { x = null; }
+    // the one written by hand, before the one of the course (articles, «prima»)
+    var ex = word && window.Biblioteca && Biblioteca.extra ? Biblioteca.extra(word) : null;
+    if (ex && (!(x && x.es) || ex[2] === 1 && !BIB_OWN)) x = { es: ex[1], lemma: ex[0], term: word.toLowerCase() };
+    if (!x || !x.es) return "";
+    return x.es + (x.lemma && x.lemma.toLowerCase() !== String(x.term || word).toLowerCase() ? " (" + x.lemma + ")" : "");
   }
   function glossWhy(w) {
     var box = $("#glossbox"), p;
@@ -2513,7 +2527,7 @@
       html += '<ul class="exs">' + b.ex.map(function (pair, k) {
         sayIndex[i + "-" + k] = Lezione.strip(pair[0]);
         return '<li><span class="it">' + exHtml(pair[0]) + "</span>" +
-          '<span class="es">' + esc(pair[1]) + "</span>" +
+          '<span class="es">' + mk(pair[1]) + "</span>" +
           '<button class="say" data-say="' + i + "-" + k + '" ' +
           'aria-label="escuchar">🔊</button></li>';
       }).join("") + "</ul>";
@@ -2849,16 +2863,8 @@
   function lesRule(q) {
     var b = les.w.lesson.blocks[q.block];
     if (!b) return "";
-    // the sentence of the block that speaks of this answer (its trap, its
-    // rule), not the whole paragraph; with none, the rule
     if (q.why) return '<div class="note">' + mk(q.why) + "</div>";
-    var key = " " + Rivales.fold(String(q.answer)).replace(/[^a-z\u0370-\u03ff]+/g, " ").trim() + " ", best = null;
-    [b.warn, b.r, b.tip].concat(b.p || []).forEach(function (t) {
-      String(t || "").split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/).forEach(function (o) {
-        if (!best && key.trim().length > 1 && (o.split("*").length - 1) % 2 === 0 && (" " + Rivales.fold(o).replace(/[^a-z\u0370-\u03ff]+/g, " ") + " ").indexOf(key) >= 0) best = o;
-      });
-    });
-    var r = best || b.r || b.warn || b.tip;
+    var r = Lezione.reason(b, q);
     return r ? '<div class="note">📐 ' + mk(r) + "</div>" : "";
   }
 
@@ -3135,10 +3141,12 @@
     }
     // The duel that opens this week (both forms taught by now): choosing
     // between two forms is the core of the practice, so it is part of the week.
-    if (window.Duelli) Duelli.DUELLI.filter(function (d) { return d.week === w.week; }).forEach(function (d) {
-      var best = (state.duelli || {})[d.id];
-      m({ kind: "duello", arg: d.id, done: !!best && (best.pct >= 80 || best.n >= 2), ico: "⚔️", title: "Duelo: " + d.title,
-          sub: best ? "Tu mejor: " + best.pct + " %" + (best.pct >= 80 || best.n >= 2 ? "" : " · con 80 %, o a la segunda, queda") : d.sub });
+    var dw = window.Duelli ? Duelli.deLaSemana(course, w.week) : { main: "", more: [] };
+    [dw.main].concat(dw.more).forEach(function (id) {
+      var d = id && Duelli.byId(id), best = (state.duelli || {})[id];
+      if (!d) return;
+      m({ kind: "duello", arg: d.id, opt: id !== dw.main, done: !!best && (best.pct >= 80 || best.n >= 2), ico: "⚔️", title: "Duelo: " + d.title,
+          sub: best ? "Tu mejor: " + best.pct + " %" + (best.pct >= 80 || best.n >= 2 ? "" : " · con 80 %, o a la segunda, queda") : (id !== dw.main ? "Opcional · " : "") + d.sub });
     });
     if (window.Estacion) Estacion.missions(w, state, course).forEach(m);   // repaso de las tres semanas anteriores, opcional (estacion.js)
     if (window.Escritos) Escritos.missions(w, state).forEach(m);   // escritura guiada (escritos.js), opcionales
@@ -3470,7 +3478,7 @@
         } catch (e) { /* salta */ }
       }
       items = Drills.firstRecognize(items, state, w.week);
-    } else if (kind === "vocab") items = Drills.withWordIntros(Drills.vocabSession(course, w, state, 14), state);
+    } else if (kind === "vocab") items = Drills.withWordIntros(Drills.vocabSession(course, w, state), state);
     else if (kind === "ponte") items = Lab.ponteSession(state.cards, arg);
     else if (kind === "falsi") items = Lab.falsiSession(state.cards);
     else if (kind === "capire") items = Lab.capireSession(state.cards, arg, state.unlocked);
@@ -3583,8 +3591,12 @@
   function currentItem() { return round.items[round.i]; }
   // «4 de 12», and after the last one, «Para revisar 1 de 2».
   function countLabel() {
-    var n = round.n || round.items.length;
-    return round.i < n ? (round.i + 1) + UI.of + n : "Para revisar " + (round.i - n + 1) + UI.of + (round.items.length - n);
+    var n = round.n || round.items.length, end = n + clues(round.items.length), it = currentItem();
+    if (it && it.ins) return "La pista";         // asked after a duel missed: it is not one of the ten
+    return round.i < end ? (round.i + 1 - clues(round.i)) + UI.of + n : "Para revisar " + (round.i - end + 1) + UI.of + (round.items.length - end);
+  }
+  // The clues put in after a miss, up to a place of the round.
+  function clues(upTo) { return round.items.slice(0, upTo).filter(function (x) { return x && x.ins; }).length;
   }
 
   // What this round is: its name, and in the practice of the week which of
@@ -3975,6 +3987,12 @@
       (it.src === "frasi" && it.type === "choice");
   }
 
+  /* A question of a reading missed: the sentence of the text that answers it. */
+  function evidenceHtml(it) {
+    var ep = Letture.byId(it.ep), ev = ep && Letture.evidence ? Letture.evidence(ep, it) : "";
+    return ev ? '<div class="note">📄 En el texto: <span lang="' + esc(LG.tts || "") + '">«' + esc(ev) + "»</span></div>" : "";
+  }
+
   /* What you chose, when the options are hidden under the sheet: the
      learner sees their answer beside the right one (the comparison is the
      feedback: Shute 2008), not only the right one. */
@@ -4084,7 +4102,7 @@
     // accent) is «casi» even when the diagnosis names it: no life lost,
     // and the explanation still shows (Engine.slipOf leaves out endings
     // and what the language calls grammar).
-    if (verdict === "sbagliato" && Engine.slipOf && Engine.slipOf(given, accept) && !(it.type === "garden" && it.trap)) verdict = "quasi";
+    if (verdict === "sbagliato" && String(it.answer).trim().length > 3 && Engine.slipOf && Engine.slipOf(given, accept) && !(it.type === "garden" && it.trap)) verdict = "quasi";
     // Phrase drills stay lenient on accents only.
     if (it.frase && verdict === "sbagliato" && d.all && d.all.every(function (c) { return SLIPS[c]; })) {
       verdict = "quasi";
@@ -4831,7 +4849,7 @@
       var dk = /^duel:([^:]+):(\d+)$/.exec(it.id), nxt = round.items[round.i + 1];
       if (dk && !(nxt && nxt.id === it.id + ":cue")) {
         var cueIt = Duelli.cueItem(Duelli.byId(dk[1]), +dk[2]);
-        if (cueIt) { round.items.splice(round.i + 1, 0, cueIt); round.n++; }
+        if (cueIt) { cueIt.ins = true; round.items.splice(round.i + 1, 0, cueIt); }
       }
     }
     /* Successive relearning (Rawson & Dunlosky 2011): what you miss comes
@@ -4842,7 +4860,7 @@
       /* At the end of the round, when the rest is done, and apart from its
          count: «1 de 12» ends in 12.  Three at most: the others are already
          in the review. */
-      if (round.items.length - round.n < REPASAR) {
+      if (round.items.length - clues(round.items.length) - round.n < REPASAR) {
         round.items.push(retryVersion(it));
         relearn = '<div class="note">🔁 Al final de la ronda te la vuelvo a preguntar.</div>';
       }
@@ -4904,8 +4922,9 @@
       (it.type === "hunt" ? "" : soundHtml(sol, "div")) +
       (q < 2 ? genderNotice(claimGiven, sol) : "") +
       rp.top +
-      (extra || "") +
-      noteHtml +
+      // the reason written for this sentence, before what the general rules say of it
+      (q < 2 && it.note && !it.options ? noteHtml + (extra || "") : (extra || "") + noteHtml) +
+      (q < 2 && it.src === "lettura" ? evidenceHtml(it) : "") +
       rp.bottom +
       (q === 2 && it.recogNote ? '<div class="note">' + esc(it.recogNote) + "</div>" : "") +
       (it.hint && it.src === "dummies"
@@ -8799,9 +8818,9 @@
           else if (got && r.neutral.indexOf(k) < 0) w.classList.add("bad");
         });
         settle(r.verdict, sel.join(","),
-          '<div class="note">Encontraste ' + r.hit + " de " + r.total +
+          '<div class="note">Encontraste ' + r.hit + (r.need < r.total ? " (había " + r.total + ", pedía " + r.need + ")" : " de " + r.total) +
           (r.wrong ? " · " + r.wrong + " de más" : "") +
-          ". En verde las que marcaste bien; subrayadas en naranja, las que faltaban.</div>");
+          ". En verde las que marcaste bien; subrayadas en naranja, " + (r.need < r.total ? "las otras" : "las que faltaban") + ".</div>");
       });
     }
 

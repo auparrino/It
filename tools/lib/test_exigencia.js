@@ -85,6 +85,8 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
   course.items.forEach(function (it) {
     if (!it.options || it.options.length !== 3) return;
     var m = D.mixOptions(it);
+    // (written with no real option but the right one: they are changed for forms that exist)
+    if (!it.options.some(function (o) { return o !== it.answer && Rv.allReal(o); })) return;
     ok(m.options.slice().sort().join() === it.options.slice().sort().join(), code + " " + it.id + ": mezclar no cambia las opciones");
     place[m.options.indexOf(it.answer)]++; many++;
   });

@@ -844,7 +844,7 @@
       A("Ο διευθυντής ___ εμένα για το λάθος.", "κατηγορεί", "κατηγορείται", "εμένα", "*εμένα* es el acusado: el director acusa, activa."),
       B("Ο γείτονας ___ από την αστυνομία για το ατύχημα.", "κατηγορείται", "κατηγορεί", "από την αστυνομία", "*από την αστυνομία* dice quién acusa: el vecino «es acusado», pasiva."),
       A("Η δασκάλα ___ την ερώτηση δύο φορές.", "διαβάζει", "διαβάζεται", "την ερώτηση", "La pregunta es lo leído; la maestra lee. Activa."),
-      B("Στην Κρήτη ___ ακόμα η καλύτερη φέτα.", "φτιάχνεται", "φτιάχνει", "η καλύτερη φέτα", "«Se hace la mejor feta»: con *η*, en nominativo, el queso es el sujeto, y no hace nada. Pasiva.")
+      B("Στην Κρήτη ___ ακόμα η καλύτερη γραβιέρα.", "φτιάχνεται", "φτιάχνει", "η καλύτερη γραβιέρα", "«Se hace la mejor graviera»: con *η*, en nominativo, el queso es el sujeto, y no hace nada. Pasiva.")
     ] },
 
     // ── Semana 30: el «-ando» que no es gerundio ──────────────────────────

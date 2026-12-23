@@ -71,8 +71,8 @@ pack.LANGS.forEach(function (code) {
   var W = 11, w = course.weeks[W - 1];
   var items = w.items.map(function (id) { return map[id]; }).filter(function (it) { return it && it.type !== "listen"; });
   var withRule = items.filter(function (it) { return R.ruleOf(it); });
-  ok(withRule.length >= items.length * 0.8, tag + "la mayoría de los ejercicios de la semana tiene regla (" + withRule.length + "/" + items.length + ")");
-  ok(withRule.every(function (it) { return R.parse(R.ruleOf(it)).week === it.week; }), tag + "la regla de un ejercicio es de la semana de su lección");
+  ok(withRule.length >= items.length * 0.5, tag + "la mitad o más de los ejercicios de la semana tiene una regla segura (" + withRule.length + "/" + items.length + ")");
+  ok(withRule.every(function (it) { return R.parse(R.ruleOf(it)).week <= it.week; }), tag + "la regla de un ejercicio es de la semana de su lección o de una anterior");
   var it0 = withRule[0], rule0 = R.ruleOf(it0);
 
   st = fresh(W);

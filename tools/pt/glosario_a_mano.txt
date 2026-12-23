@@ -1,0 +1,13 @@
+# Va antes que el glosario del curso y el de los libros: palabras de función y
+# sentidos que una lista automática da mal.  forma, forma = lema: castellano
+o, os = o: el, los; («eu o vi») lo, los
+a, as = a: la, las; a; («eu a vi») la, las
+um, uma = um: un, una; uno
+uns, umas = um: unos, unas
+que = que: que; qué
+lhe, lhes = lhe: le, les
+é = ser: es
+moça, moças = moça: muchacha, chica
+moço, moços = moço: muchacho, joven; (al llamar) señor
+tom, tons = tom: tono
+mal = mal: mal; apenas («mal chegou»: apenas llegó)

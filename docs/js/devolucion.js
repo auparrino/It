@@ -177,7 +177,9 @@
     // after an elided article too (l’ennesima), when the word is not tiny
     var pre = String(w).length >= 3 ? "(^|[^\\p{L}\\p{N}])" : "(^|[^\\p{L}\\p{N}'’])";
     var re = new RegExp(pre + "(" + foldRe(w) + ")(?=$|[^\\p{L}\\p{N}])", "giu");
-    return text.replace(re, "$1___");
+    var put = function (t) { return t.replace(re, "$1___"); };
+    // the ending «en» is also a word of the Spanish around it: only in what is written in the language
+    return !/^(en|es)$/i.test(w) ? put(text) : text.replace(/\*[^*]*\*|«[^»]*»/g, put);
   }
   /* The rule of the note with the answer covered: on the second try the
      note helps to find the answer, it does not hand it over (Bjork 1994).
@@ -190,6 +192,9 @@
     (Array.isArray(answers) ? answers : [answers]).forEach(function (a) {
       String(a || "").split(/\s*\|\s*/).forEach(function (x) { x = x.trim().replace(/^[¿¡"«(]+|[.,;:!?…"»)]+$/g, ""); if (x && all.indexOf(x) < 0) all.push(x); });
     });
+    // an ending («frisch___» → en): the whole word is what the note would give away
+    var piece = /([\p{L}]+)_{3,}/u.exec(String(stem || ""));
+    if (piece) all.slice().forEach(function (a) { if (/^\p{L}+$/u.test(a)) all.push(piece[1] + a); });
     all.sort(function (a, b) { return b.length - a.length; });
     var shown = words(String(stem || "").replace(/\([^)]*\)/g, " "));
     all.forEach(function (a) {

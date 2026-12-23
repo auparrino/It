@@ -55,7 +55,7 @@
       ["*Esce* di casa alle sei", "Esci", "Sale Sara: *uscire* cambia a *esc-*, y ella es *esce*. *Esci* es de *tu*."],
       ["la mattina presto la città *è* molto bella", "sta", "Cómo es o cómo está una cosa: *essere*. *Stare* queda para la salud y para quedarse."],
       ["deve *controllare* i pazienti", "controlla", "Después de *dovere* va el infinitivo: *deve controllare*."],
-      ["A mezzogiorno *beve* un caffè", "bevi", "Toma Sara. *Bere* se conjuga sobre *bev-*: ella *beve*, tú *bevi*."],
+      ["A mezzogiorno *beve* un caffè", "bevi", "Toma Sara. *Bere* se conjuga sobre *bev-*: ella *beve*, vos *bevi*."],
       ["\"*Vuoi* venire al cinema?\"", "Vuole", "Le habla una amiga, de *tu*: *vuoi*."],
       ["\"Sì, *vengo* volentieri", "viene", "Contesta ella por sí misma: *io vengo*, con la *-g-* de los irregulares."]
     ],
@@ -140,7 +140,6 @@
     "w-16": [
       ["la sveglia e si *è* svegliato", "ha", "Los reflexivos hacen el pasado con *essere*, siempre: *si è svegliato*."],
       ["e non si *è* fatto la barba", "ha", "Aunque haya un objeto (*la barba*), con *si* va *essere*."],
-      ["Si è vestito al buio e si è *messo*", "messi", "El participio concuerda con el que se viste, Giorgio, no con las medias: *messo*."],
       ["Poi si è accorto *che* pioveva", "di che", "Con un nombre es *accorgersi di*; con una oración, *che* solo, sin «de»."],
       ["i colleghi si *sono* messi a ridere", "hanno", "Con *si*, siempre *essere*: *si sono messi*."],
       ["e anche lui si *è* divertito", "ha", "*divertirsi* es reflexivo: *si è divertito*."],
@@ -267,7 +266,7 @@
       ["\"*Avrei* potuto prendere la metro.\"", "Sarei", "Con un modal manda el infinitivo: *prendere* va con *avere*."],
       ["Mi dispiace, *sarei arrivato* alle dieci", "arriverei", "Ya no va a pasar (*adesso arriverò a mezzogiorno*): condizionale passato."],
       ["\"Non *si* preoccupi", "ti", "*preoccupi* es de usted: el pronombre es *si*."],
-      ["*ho avuto* una mattinata terribile", "avevo", "Una mañana entera, ya cerrada: passato prossimo."]
+      ["Paolo ha riso, *finalmente* tranquillo", "alla fine di", "«Por fin tranquilo»: *finalmente*. *alla fine di* pide un sustantivo."]
     ],
     "w-32": [
       ["pensavo che *non mi rispondessi* più", "non mi risponda", "*pensavo* es pasado: congiuntivo imperfetto, *rispondessi*."],
@@ -446,6 +445,290 @@
       ["Un mese dopo *arrivò* la mail", "arrivava", "*Un mese dopo* el relato avanza: passato remoto."],
       ["Martina la *lesse* tre volte", "leggeva", "Tres veces contadas, un hecho cerrado: passato remoto."],
       ["\"Ce l'ho *fatta*!\"", "fatto", "*farcela*: con *la* fija, el participio termina en *-a*."]
+    ],
+    // Lecturas largas y de cultura
+    "c-dante": [
+      ["nasce *a* Firenze nel 1265", "in", "Las ciudades van con *a*: *a Firenze*, *a Ravenna*. *In* es para países y regiones."],
+      ["non solo *dai* professori", "dagli", "*i professori*: *da* + *i* = *dai*. *Dagli* es para vocal, *z* o *s* + consonante."],
+      ["la donna che *ha* amato", "è", "*amare* lleva una persona amada, objeto directo: el pasado va con *avere*."],
+      ["lontano *dalla* sua città", "della", "«Lejos de» es *lontano da*: *da* + *la* = *dalla*."],
+      ["sanno *a* memoria", "di", "«De memoria» se dice *a memoria*: cambia la preposición."],
+      ["Non a caso *lo* chiamano", "gli", "Llaman a Dante, objeto directo: *lo*. *Gli* sería «le»."]
+    ],
+    "c-boom": [
+      ["e l'inizio *dei* Sessanta", "degli", "*Sessanta* empieza con *s* + vocal: *i Sessanta*, y *di* + *i* = *dei*."],
+      ["per andare a lavorare *a* Torino", "in", "Las ciudades van con *a*, aunque el verbo sea trabajar o vivir."],
+      ["*Nel* 1954 la Rai comincia", "In", "El año lleva artículo en italiano: *il 1954*, y *in* + *il* = *nel*."],
+      ["a scrivere *agli* adulti", "ai", "*gli adulti*, por la vocal: *a* + *gli* = *agli*."],
+      ["Ma il boom *ha* anche un lato", "tiene", "«Tener» es *avere*. *Tenere* es sostener algo o guardarlo."],
+      ["accusa *la* società dei consumi", "alla", "*accusare qualcuno*: objeto directo, sin la *a* del castellano."]
+    ],
+    "cv-27": [
+      ["ordinano *velocemente* un caffè", "veloce", "Dice cómo piden: adverbio en *-mente*. *Veloce* describe a una cosa o a una persona."],
+      ["e fanno colazione *in* piedi", "a", "«De pie» es *in piedi*. *A piedi* es «caminando»."],
+      ["di solito, *prima* paghi alla cassa", "primo", "Dice el orden de las acciones: adverbio, *prima… poi*. *Primo* acompaña a un nombre."],
+      ["poi *lo* dai al barista", "gli", "Lo que das es *lo scontrino*: directo, *lo*. A quién ya está dicho: *al barista*."],
+      ["un caffè costa *circa* un euro", "verso", "Cantidad aproximada: *circa*. *Verso* es para la hora: *verso le otto*."],
+      ["può essere *tranquillamente* il doppio", "tranquillo", "Modifica al verbo («sin problema»), no al precio: adverbio en *-mente*."],
+      ["*Dopo* pranzo gli italiani", "Dopo di", "*dopo* va directo delante de un nombre: *dopo pranzo*. *Dopo di* es para pronombres: *dopo di me*."],
+      ["Naturalmente nessuno *te lo* vieta", "ti lo", "Delante de otro pronombre, *ti* pasa a *te*: *te lo vieta*."]
+    ],
+    "cv-28": [
+      ["*Infatti* è il Comune che raccoglie", "Tuttavia", "Confirma lo anterior y da ejemplos: *infatti*. *Tuttavia* es «sin embargo»."],
+      ["hanno uno statuto speciale, *cioè* più autonomia", "però", "Explica qué quiere decir *speciale*: *cioè*, «o sea». No hay ningún contraste."],
+      ["*Per questo* un ospedale in Lombardia", "Eppure", "Cada región organiza la sanidad, y esta es la consecuencia: *per questo*. *Eppure* es «y sin embargo»."],
+      ["Esistono ancora, *però* contano", "perciò", "Siguen, pero pesan menos: contraste, *però*. *Perciò* es «por eso»."],
+      ["*Insomma*, per un documento", "Siccome", "Cierra y resume. *Siccome* abre una causa y pide otra oración después: acá no viene."],
+      ["dipende *dalla* Regione", "della", "*dipendere da*: *da* + *la* = *dalla*. El castellano dice «de»."]
+    ],
+    "c-galileo": [
+      ["fa sembrare *vicine* le cose lontane", "vicino", "Describe a *le cose*, aunque venga antes: femenino plural, como *lontane*."],
+      ["e intorno *a* Giove girano", "di", "«Alrededor de» es *intorno a*, con *a*."],
+      ["forse *aveva* ragione Copernico", "abbia", "*forse* va con indicativo. El congiuntivo lo pide *può darsi che*."],
+      ["Nel 1633 l'Inquisizione *lo* processa", "gli", "*processare qualcuno*: objeto directo, *lo*."],
+      ["non ci sono prove che *l'abbia* detto", "l'ha", "*non ci sono prove che* pone el hecho en duda, y es pasado: congiuntivo passato, *abbia detto*."],
+      ["vicino *a* Firenze", "di", "«Cerca de» es *vicino a*, con *a*."]
+    ],
+    "cv-29": [
+      ["che gli italiani *conoscono* bene", "sanno", "Conocer una cosa es *conoscere*. *Sapere* es saber un dato o saber hacer algo."],
+      ["in un voto nazionale *hanno* votato anche le donne", "sono", "*votare* va con *avere*, aunque el sujeto venga después del verbo."],
+      ["Per chiederlo *servono* cinquecentomila firme", "serve", "El sujeto son las firmas, plural y detrás del verbo: *servono*."],
+      ["vale solo se *ha* votato più della metà", "abbia", "Condición real con *se*: indicativo. El congiuntivo presente o passato nunca va ahí."],
+      ["Alcuni pensano che gli italiani *abbiano* perso", "hanno", "*pensano che* da una opinión: congiuntivo, y como es pasado, *abbiano perso*."],
+      ["altri credono che molti elettori *siano* rimasti", "abbiano", "*rimanere* va con *essere*, también en congiuntivo: *siano rimasti*."],
+      ["Probabilmente *hanno* ragione", "abbiano", "*probabilmente* es un adverbio, no abre un *che*: indicativo."]
+    ],
+    "cv-30": [
+      ["c'è *stata* solo la Rai", "stato", "Con *essere* el participio concuerda con el sujeto, aunque venga después: *la Rai*, *stata*."],
+      ["perché tutti *potessero* vedere", "possano", "Es una finalidad («para que») y el verbo principal es pasado, *andavano*: congiuntivo imperfetto."],
+      ["*Negli* anni Sessanta un maestro", "Nei", "*gli anni*, por la vocal: *in* + *gli* = *negli*."],
+      ["chi non era andato a scuola *imparasse* l'italiano", "impari", "*voleva che* pide congiuntivo, y en pasado: *imparasse*."],
+      ["hanno una *lunga* storia", "larga", "«Larga» es *lunga*. *Larga*, en italiano, es «ancha»."],
+      ["ma *per* molto tempo il più letto", "da", "Un tiempo ya cerrado (*è stato*): *per*. *Da* es para lo que todavía dura."],
+      ["i giornali online *fossero* gratis", "siano", "*vorrei che* pide congiuntivo imperfetto, aunque se hable de hoy: *fossero*."]
+    ],
+    "c-garibaldi": [
+      ["Garibaldi parte *da* Quarto", "di", "De dónde sale: *partire da*. *Di* sería de quién es o de dónde es."],
+      ["Sbarcano a Marsala, *in* Sicilia", "a", "Las regiones y las islas grandes van con *in*. La *a* es para la ciudad, *a Marsala*."],
+      ["Garibaldi incontra *il* re", "al", "*incontrare qualcuno*: objeto directo, sin la *a* del castellano."],
+      ["*diventerà* capitale solo", "diventerebbe", "Es un hecho que viene después de 1861: futuro. *Diventerebbe* pediría una condición."],
+      ["Massimo d'Azeglio *avrebbe detto*", "direbbe", "Se cuenta sin asegurarlo (*secondo la tradizione*) y es pasado: condizionale passato."],
+      ["gli altri parlavano *i loro* dialetti", "loro", "El posesivo lleva artículo, y *loro* siempre: *i loro dialetti*."]
+    ],
+    "cv-31": [
+      ["quello *a* tempo indeterminato", "per", "El castellano dice «por tiempo indeterminado»; el italiano, *a tempo indeterminato*."],
+      ["dallo stipendio lordo *spariscono* le tasse", "sparisce", "El sujeto viene después y es plural: *le tasse e i contributi*."],
+      ["quando il contratto *finisce* c'è", "finisca", "*quando* + indicativo: donde el castellano dice «cuando termine», el italiano pone *quando finisce*."],
+      ["che l'azienda ha messo *da* parte", "di", "«Ahorrar, apartar» es *mettere da parte*."],
+      ["Al primo stipendio *avrei voluto* comprare", "vorrei", "Un deseo pasado que no se cumplió: condizionale passato."],
+      ["ho capito che *avrei* dovuto leggere", "sarei", "Con *dovere* manda el verbo que sigue, y *leggere* va con *avere*: *avrei dovuto leggere*."]
+    ],
+    "cv-32": [
+      ["per lavorare *bastasse* il passaporto", "basti", "*pensava* es pasado y habla de ese momento: congiuntivo imperfetto."],
+      ["gli hanno detto che prima *doveva*", "dovesse", "*dire che* informa un hecho: indicativo. El congiuntivo es para *pensare che*."],
+      ["Gli stranieri lo chiedono *all'*Agenzia", "dall'", "*chiedere a qualcuno*, como después *al consolato*: *a* + *l'* = *all'*."],
+      ["*Qualche settimana* dopo", "Qualche settimane", "*qualche* va siempre con singular, aunque hable de varias."],
+      ["non sapeva che *servisse* anche", "serva", "*non sapeva che* está en pasado: el congiuntivo también, *servisse*."],
+      ["con la tessera *avrebbe* potuto scaricare", "avesse", "*ha spiegato che* informa: nada pide congiuntivo. Es el futuro visto desde el pasado, *avrebbe potuto*."],
+      ["le spese dei medicinali *dalle* tasse", "delle", "Descontar una cosa **de** otra es separarla: *scaricare da*, *dalle tasse*."]
+    ],
+    "cv-33": [
+      ["Medicina e Giurisprudenza, *invece*, hanno", "infatti", "Se oponen a las carreras de dos niveles: *invece*. *Infatti* confirma lo anterior."],
+      ["Una differenza che sorprende *gli* argentini", "agli", "*sorprendere qualcuno*: objeto directo, sin la *a* del castellano."],
+      ["si siede davanti *al* professore", "del", "«Delante de» es *davanti a*: *a* + *il* = *al*."],
+      ["Il voto va *da* diciotto a trenta", "di", "«De… a…» es *da… a…*: *da* marca el punto de partida."],
+      ["Se il voto non ti *piace*", "piaccia", "Condición real con *se*: indicativo. El congiuntivo presente nunca va ahí."],
+      ["Se *avessi* saputo che gli esami", "avrei", "Detrás de *se* no va el condizionale: *se avessi saputo, avrei studiato*."],
+      ["di nuovo, *sceglierei* ancora l'Italia", "scegliessi", "La condición ya está, *se dovessi*; acá va la consecuencia: condizionale."]
+    ],
+    "c-calvino": [
+      ["Marco Polo racconta le città *che* ha visitato", "cui", "Visitó las ciudades: objeto directo, *che*. *Cui* necesita una preposición delante."],
+      ["*Ogni* città ha un nome di donna", "Tutte", "El verbo está en singular, *ha*: *ogni città*. Con *tutte* sería *tutte le città hanno*."],
+      ["forse Marco Polo *descrive* sempre", "descriva", "*forse* va con indicativo; el congiuntivo lo pide *può darsi che*."],
+      ["Venezia, quella da *cui* è partito", "che", "Detrás de una preposición, *cui*: *da cui*."],
+      ["si può aprire *a* caso", "per", "*a caso* es «al azar», en cualquier página. *Per caso* es «por casualidad»."],
+      ["Calvino, nato *a* Cuba", "in", "*Cuba* va sin artículo y con *a*, como las ciudades y las islas chicas."],
+      ["pensava che la leggerezza *fosse* una virtù", "sia", "*pensava* está en pasado: congiuntivo imperfetto, *fosse*."]
+    ],
+    "cv-34": [
+      ["il cenone della vigilia, in *cui*", "che", "Detrás de una preposición no va *che*: *in cui*."],
+      ["il giorno del pranzo in famiglia, *che* può durare", "in cui", "El almuerzo es el sujeto de *può durare*: *che*, sin preposición."],
+      ["mangiano le lenticchie, *che* secondo", "di cui", "Las lentejas traen plata: son el sujeto, *che*, sin preposición."],
+      ["brindano con *lo* spumante", "il", "Delante de *s* + consonante (*sp-*) va *lo*."],
+      ["La notte *prima* passa la Befana", "scorsa", "La noche anterior al 6: *la notte prima*. *La notte scorsa* es «anoche», contando desde hoy."],
+      ["C'è un proverbio *che* tutti", "di cui", "*conoscere un proverbio*, directo: *che*. *Di cui* sería con *parlare di*."]
+    ],
+    "cv-35": [
+      ["i rifiuti *vengono* divisi in casa", "stanno", "La pasiva se hace con *essere* o *venire* más el participio. *Stare* no la forma."],
+      ["Ogni tipo di rifiuto *va* messo", "vanno", "*ogni* es singular: *va messo*, «hay que ponerlo»."],
+      ["il lunedì viene *ritirata* la carta", "ritirato", "El participio de la pasiva concuerda con lo que se retira: *la carta*."],
+      ["*Chi* sbaglia rischia una multa", "Che", "«El que», «quien», sin nadie nombrado antes: *chi*."],
+      ["un sacchetto sbagliato può *essere* lasciato", "aver", "Al bolsito lo dejan otros: pasiva, *può essere lasciato*."],
+      ["per cento dei rifiuti *viene riciclato*", "ricicla", "Los residuos no reciclan, los reciclan: pasiva, *viene riciclato*."]
+    ],
+    "c-beccaria": [
+      ["un libretto che *fa* il giro d'Europa", "dà", "«Dar la vuelta» es *fare il giro*, con *fare*."],
+      ["In un'epoca in *cui* la tortura", "che", "Detrás de una preposición, *cui*: *in cui*, «en la que»."],
+      ["pur di *smettere* di soffrire", "lasciare", "«Dejar de» hacer algo es *smettere di*. *Lasciare* es dejar una cosa o permitir."],
+      ["secondo *lui*, a scoraggiare", "egli", "Detrás de una preposición va la forma tónica: *secondo lui*. *Egli* solo puede ser sujeto."],
+      ["non è la crudeltà della pena, *ma* la sua certezza", "però", "Es el «sino» del castellano: *non… ma…*. *Però* no hace ese trabajo."],
+      ["il primo Stato moderno *ad* abolire", "in", "«El primero en» hacer algo: *il primo a*, y delante de vocal, *ad*."]
+    ],
+    "cv-36": [
+      ["Le regole *si trovano* nel regolamento", "si trova", "El verbo con *si* concuerda con la cosa: *le regole*, plural."],
+      ["chi non le rispetta se *ne* accorge", "lo", "*accorgersi di qualcosa*: el *di* + cosa se vuelve *ne*."],
+      ["Di solito non *si può* fare rumore", "si possono", "Lo que no se puede es una sola cosa, *fare rumore*: singular."],
+      ["Non *si stendono* i panni", "si stende", "El sujeto viene después, *i panni*, plural: *si stendono*."],
+      ["dove *si discute* di tutto", "si discutono", "*discutere di* no deja un sujeto: impersonal, siempre en singular."],
+      ["e si cerca *di* mettere d'accordo", "a", "«Tratar de» es *cercare di*, con *di*."]
+    ],
+    "cv-37": [
+      ["l'assistenza *dipendeva* dalle", "dipese", "Cómo eran las cosas antes de la reforma: situación de fondo, imperfetto."],
+      ["molte persone non avevano *nessuna* copertura", "qualche", "Con *non* delante, «ninguna» es *nessuna*. *Qualche* es para afirmar o preguntar."],
+      ["che si sceglie *da* un elenco", "di", "Se saca **de** una lista: punto de partida, *da un elenco*."],
+      ["*si paga* spesso una piccola quota", "si pagano", "Lo que se paga es *una piccola quota*, singular. Los exámenes van con *per*."],
+      ["La legge *fu votata* quasi", "votò", "La ley no vota, la votan los partidos: pasiva, *fu votata*."],
+      ["*era stata* due anni prima", "è stata", "Es anterior a otro hecho pasado, la firma: trapassato, *era stata*."]
+    ],
+    "c-machiavelli": [
+      ["I Medici *sono* tornati al potere", "hanno", "*tornare* es movimiento: el pasado va con *essere*."],
+      ["di aver partecipato *a* una congiura", "in", "«Participar en» es *partecipare a*."],
+      ["Si ritira *in* campagna", "alla", "«Al campo» es *in campagna*, sin artículo."],
+      ["un libro breve che *cambierà*", "cambierebbe", "El relato está en presente (*scrive*) y esto viene después: futuro. *Cambierebbe* pediría una condición."],
+      ["non descrive lo Stato ideale, *ma* la politica", "però", "«Sino» es *ma*, detrás de un *non*. *Però* no sirve para corregir."],
+      ["Spesso *gli* si attribuisce la frase", "lo", "*attribuire qualcosa a qualcuno*: la frase es lo atribuido, a él *gli*."],
+      ["Il Principe *fu pubblicato* nel 1532", "pubblicò", "El libro no publica, lo publican: pasiva, *fu pubblicato*."]
+    ],
+    "cv-38": [
+      ["hanno incrociato *le* braccia", "i", "*il braccio* es masculino, pero su plural es femenino: *le braccia*."],
+      ["hanno spiegato che *chiedevano* contratti", "chiedessero", "*spiegare che* informa: indicativo. En pasado, «pedimos» pasa a *chiedevano*."],
+      ["gli stipendi erano fermi *da* anni", "per", "Seguían congelados en ese momento: *da*, «desde hacía años»."],
+      ["il governo *avrebbe aperto* un tavolo", "aprirebbe", "Futuro visto desde el pasado (*ha risposto che*): condizionale passato."],
+      ["Chi usa i mezzi pubblici *conosce* bene", "sa", "Conocer una cosa es *conoscere*. *Sapere* es saber un dato o saber hacer algo."],
+      ["e che sperava *di tornare* prima", "tornare", "*sperare di* + infinitivo: el castellano no pone nada en el medio."]
+    ],
+    "cv-40": [
+      ["uno straniero si fa *registrare*", "registrato", "*farsi* + infinitivo: «se hace registrar»."],
+      ["che controlla che *abiti* davvero", "abita", "*controllare che* mira algo que falta comprobar: congiuntivo."],
+      ["Con la residenza puoi *farti* fare", "farsi", "El verbo es *puoi*, de *tu*: el pronombre también, *farti fare*."],
+      ["La foto, invece, *te la* fai fare", "ti la", "Delante de *la*, *ti* pasa a *te*: *te la fai fare*."],
+      ["volevo sbrigare tutto *da* sola", "per", "«Por mi cuenta», «sola» es *da sola*, con *da*."],
+      ["l'impiegata mi ha lasciato *parlare*", "parlando", "*lasciare* + infinitivo: dejar que alguien hable. El gerundio no va ahí."],
+      ["mi sono fatta aiutare *da* una vicina", "per", "Quién ayuda, detrás de *farsi* + infinitivo, va con *da*, como en la pasiva."]
+    ],
+    "cv-41": [
+      ["Prima *c'erano* numeri diversi", "c'era", "«Había» tiene plural en italiano: *c'erano numeri*."],
+      ["Cerca *di* descrivere", "a", "«Tratar de» es *cercare di*. La *a* es de *provare a*."],
+      ["se vedi *uscire* del fumo", "uscendo", "*vedere* + infinitivo: donde el castellano dice «saliendo», el italiano pone *uscire*."],
+      ["Non *riattaccare* finché", "riattacca", "La orden negativa a *tu* es *non* + infinitivo. *Riattacca* es la afirmativa."],
+      ["ha visto il palazzo di fronte *riempirsi*", "riempire", "El edificio se llena él mismo: hace falta el *-si*. *Riempire* es llenar otra cosa."],
+      ["ho sentito *arrivare* i pompieri", "arrivati", "*sentire* + infinitivo: oyó cómo llegaban."]
+    ],
+    "c-levi": [
+      ["dove *rimase* fino alla liberazione", "rimaneva", "*fino alla liberazione* cierra el tiempo: passato remoto."],
+      ["grazie *al* suo mestiere", "a", "El posesivo lleva artículo: *il suo mestiere*, y *a* + *il* = *al*."],
+      ["quasi scientifica, senza *gridare*", "gridando", "Detrás de una preposición (*senza*) va infinitivo, nunca gerundio."],
+      ["vuole che *capisca* come", "capisce", "*volere che* pide congiuntivo: *capisca*."],
+      ["riflette *sulla* «zona grigia»", "alla", "*riflettere su*: *su* + *la* = *sulla*. La *a* es de *pensare a*."],
+      ["*È* avvenuto, quindi", "Ha", "*avvenire*, «ocurrir», va con *essere*: *è avvenuto*."]
+    ],
+    "cv-42": [
+      ["*Lo* SPID è un'identità", "Il", "Las siglas también miran el sonido: *sp-* pide *lo*."],
+      ["una password permette *di accedere*", "accedere", "*permettere di* + infinitivo: el castellano no pone nada en el medio."],
+      ["serve invece *a* mandare", "di", "«Servir para» hacer algo es *servire a*."],
+      ["si rifiutano *di* accettare", "a", "«Negarse a» es *rifiutarsi di*, con *di*."],
+      ["entro trenta giorni» e *gli* ricorda", "lo", "*ricordare qualcosa a qualcuno*: al ciudadano, indirecto, *gli*."],
+      ["Molti stranieri finiscono *per* rivolgersi", "di", "«Acabar por» es *finire per*. *Finire di* es terminar lo que se está haciendo."]
+    ],
+    "cv-43": [
+      ["*Scegliere* il medico di base", "Scegliendo", "Es el sujeto de *è*: infinitivo. El gerundio nunca es sujeto."],
+      ["da fare dopo *aver preso* la residenza", "prendere", "Detrás de *dopo* va el infinitivo compuesto: *dopo aver preso*."],
+      ["della zona, e farsi *visitare*", "visitato", "*farsi* + infinitivo: hacer que otro lo revise a uno."],
+      ["uno specialista *bisogna* farsi", "c'è bisogno", "*bisogna* va directo con el infinitivo. *C'è bisogno* pide *di*."],
+      ["non capivo perché *dovessi* passare", "debba", "*non capivo* está en pasado: congiuntivo imperfetto, *dovessi*."],
+      ["sapere che qualcuno *conosce* tutta", "conosca", "*sapere che* da el hecho por seguro: indicativo."]
+    ],
+    "cv-44": [
+      ["*Arrivati* al pronto soccorso", "Arrivato", "El participio concuerda con quien llega: *i pazienti*, plural."],
+      ["Un infermiere, *parlando* con il paziente", "parlare", "Hace dos cosas a la vez, con el mismo sujeto: gerundio."],
+      ["decide subito la gravità del caso e *gli* assegna", "lo", "*assegnare qualcosa a qualcuno*: el código es lo asignado, a él *gli*."],
+      ["è in pericolo di vita, *mentre* chi arriva", "intanto", "Une dos oraciones que se oponen: *mentre*. *Intanto* es «mientras tanto» y no une."],
+      ["conviene andare *dal* medico", "al", "Ir a lo de una persona es *andare da*: *da* + *il* = *dal*."],
+      ["*Arrabbiato*, ho chiesto spiegazioni", "Arrabbiando", "Es el estado de Diego, no algo que hace: participio, «enojado»."],
+      ["vedendo *arrivare* un'ambulanza", "arrivando", "*vedere* + infinitivo, no gerundio: *vedendo arrivare*."]
+    ],
+    "c-gramsci": [
+      ["il regime fascista *lo* arrestò", "gli", "*arrestare qualcuno*: objeto directo, *lo*."],
+      ["a questo cervello *di funzionare*", "funzionare", "*impedire a qualcuno di fare*: el castellano no pone el *di*."],
+      ["*Eppure* in prigione", "Perciò", "Lo encierran para que no piense, y escribe miles de páginas: contraste, «y sin embargo»."],
+      ["Il concetto più famoso è *quello* di egemonia", "lo", "«El de», en lugar de *concetto*: *quello di*. *Lo* no puede ir solo delante de *di*."],
+      ["facendo sì che le sue idee *sembrino*", "sembrano", "*fare sì che*, «hacer que», pide congiuntivo."],
+      ["pochi giorni dopo *aver riacquistato*", "riacquistare", "Detrás de *dopo* va el infinitivo compuesto: *aver riacquistato*."]
+    ],
+    "cv-45": [
+      ["Al ristorante, in Italia, *ci vuole*", "ci mette", "Lo que hace falta: *volerci*, *ci vuole pazienza*. *Metterci* es de quien tarda."],
+      ["il cameriere non porta il conto *finché*", "fino a", "Viene un verbo conjugado, *non lo chiedi*: *finché*. *Fino a* va con un nombre."],
+      ["come dire «*andatevene*»", "andatevi", "*andarsene* lleva dos pronombres: *ve* + *ne*, *andatevene*."],
+      ["molti stranieri *se la* prendono", "ce la", "*prendersela*, «ofenderse»: ellos *se la prendono*. *Ce la* es de *farcela*."],
+      ["ma nessuno *ci* rimane male", "ne", "*rimanerci male*, «quedar dolido»: la partícula fija es *ci*."],
+      ["ma di solito se *ne* frega", "la", "*fregarsene*, «no importarle»: la partícula fija es *ne*."]
+    ],
+    "cv-46": [
+      ["in quasi ogni *paesino* italiano", "paesaggio", "*paese* + *-ino* = pueblito. *Paesaggio* no es un aumentativo: es el paisaje."],
+      ["Nella piazzetta *si montano* tavoloni", "si monta", "El sujeto viene después, *tavoloni*, plural: *si montano*."],
+      ["Si mangia *bene* e si spende poco", "buono", "Dice cómo se come: adverbio, *bene*. *Buono* acompaña a un nombre."],
+      ["un bicchiere di *vinello* della casa", "vinaccia", "*vino* + *-ello* = vinito liviano. *Vinaccia* no es un vino feo: es el orujo de la uva."],
+      ["e *qualcuno* torna a casa", "qualche", "Va solo: «alguien», *qualcuno*. *Qualche* necesita un nombre detrás."],
+      ["la macchina lontanissimo e *fare* una bella", "dare", "«Dar una caminata» es *fare una camminata*, con *fare*."]
+    ],
+    "cv-47": [
+      ["deve conoscere *qualche numero*", "qualche numeri", "*qualche* va siempre con singular, aunque hable de varios."],
+      ["e si rinnova *automaticamente*", "automatico", "Dice cómo se renueva: adverbio, *-mente*."],
+      ["due o tre mensilità, *che* restituisce", "di cui", "*restituire qualcosa*: objeto directo, *che*, sin preposición."],
+      ["A questa somma *si aggiungono*", "si aggiunge", "El sujeto viene después y es plural: *le spese condominiali*."],
+      ["circa due giovani *su* tre", "di", "«Dos de cada tres» es *due su tre*, con *su*."],
+      ["vivono ancora con i *genitori*", "padri", "«Los padres», él y ella, son *i genitori*. *Padri* son solo los varones."]
+    ],
+    "c-ginzburg": [
+      ["Con frasi come questa *comincia*", "cominciano", "El sujeto viene después: *Lessico famigliare*, un libro. *Frasi* va con *con*."],
+      ["i Levi, *dagli* anni Venti", "degli", "«Desde… hasta…» es *da… a…*: *dagli anni Venti al dopoguerra*."],
+      ["che bastano per *riconoscersi*", "riconoscere", "Se reconocen entre ellos: hace falta el *-si*. *Riconoscere* pediría a quién."],
+      ["Sullo sfondo *c'è* la storia", "ci sono", "Lo que hay es *la storia*, singular; lo de después de los dos puntos la explica."],
+      ["*Ma* il tono resta ironico", "Infatti", "Hechos terribles y tono liviano: contraste, *ma*. *Infatti* confirmaría."],
+      ["Il libro *vinse* il Premio Strega", "guadagnò", "Ganar un premio es *vincere*. *Guadagnare* es ganar plata."]
+    ],
+    "cv-48": [
+      ["Le leggi, in Italia, *le fa* il Parlamento", "fa", "El objeto va adelante y el pronombre lo retoma: *le leggi, le fa il Parlamento*."],
+      ["deve essere approvata da *tutte e due*", "entrambi", "Son *le Camere*, femenino: *tutte e due* o *entrambe*. *Entrambi* es masculino."],
+      ["per governare ha bisogno *della* fiducia", "la", "*avere bisogno di*: *di* + *la* = *della*. «Necesitar» no lleva nada, pero acá sí."],
+      ["è stata l'instabilità, più *che* le idee", "delle", "Compara dos sujetos del mismo verbo: *più che*. *Più di* es para comparar una cualidad."],
+      ["*Lo eleggono* deputati e senatori", "Lo elegge", "El sujeto viene después y es plural: *deputati e senatori*."],
+      ["tutti i manuali, è *quello* di un arbitro", "quel", "Va solo, en lugar de *ruolo*: *quello*. *Quel* necesita el nombre detrás."],
+      ["firma le leggi prima che *entrino*", "entrano", "*prima che* pide siempre congiuntivo."]
+    ],
+    "cv-49": [
+      ["i bambini *frequentano* cinque anni", "assistono", "«Asistir» a la escuela es *frequentare*. *Assistere* es presenciar o cuidar a alguien."],
+      ["Tale scelta, sebbene *avvenga*", "avviene", "*sebbene* pide siempre congiuntivo."],
+      ["*pertanto* molte famiglie", "tuttavia", "Es la consecuencia de que condicione los estudios: *pertanto*. *Tuttavia* es «sin embargo»."],
+      ["peraltro, dura *fino ai* sedici anni", "entro i", "Dice hasta cuándo dura: *fino a*. *Entro* es un plazo: «a más tardar»."],
+      ["*Va* inoltre ricordato che", "Deve", "*andare* + participio = «hay que». *Deve* pediría *essere ricordato*."],
+      ["meno di un alunno *su* dieci", "di", "«Uno de cada diez» es *uno su dieci*, con *su*."]
+    ],
+    "cv-50": [
+      ["di indovinare gli autori: *uscirà* Pascoli", "salirà", "«Saldrá» es *uscirà*. *Salire* es «subir»."],
+      ["*Infine* c'è il colloquio orale", "Infatti", "Cierra la lista: primero, al día siguiente y por último. *Infatti* confirmaría algo."],
+      ["qualcuno arriva così imbarazzato *da* non", "che", "*così… da* + infinitivo. Con *che* haría falta un verbo conjugado: *che non riesce*."],
+      ["*L'esito* si esprime in centesimi", "Il successo", "*esito* es el resultado, bueno o malo: por eso va de 60 a 100. *Successo* es el éxito."],
+      ["con la lode per i *migliori*", "meglio", "Son personas: adjetivo, *i migliori*. *Meglio* es el adverbio: *scrive meglio*."],
+      ["la traccia che *scelsero* quel giorno", "sceglievano", "*quel giorno*, una sola vez y ya lejos: passato remoto."]
+    ],
+    "cv-51": [
+      ["Il nome viene *dalle* «feriae", "delle", "De dónde viene algo: *venire da*, *da* + *le* = *dalle*."],
+      ["fece coincidere *la* festa", "alla", "*fare* + infinitivo con un solo objeto: directo, *fece coincidere la festa*."],
+      ["chi poteva partiva *per il* mare", "al", "Hacia dónde se sale: *partire per*."],
+      ["sebbene agosto *resti* il mese", "resta", "*sebbene* pide siempre congiuntivo, aunque sea un hecho."],
+      ["*Resta* intatto, invece, il rito", "Restano", "El sujeto viene después y es singular: *il rito*. La lista solo lo explica."],
+      ["i fuochi d'artificio *sulla* spiaggia", "nella", "«En la playa» es *sulla spiaggia*, con *su*."]
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

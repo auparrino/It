@@ -802,11 +802,14 @@
     return { w: w, lemma: e ? e[0] : w, es: e ? e[1] : "", level: "", zipf: 0, week: wk, taught: e && +e[2] < 99 ? +e[2] : 0,
              name: !!e && +e[2] === 0, own: true, lines: [] };
   }
-  function extra(w) { var G = DATA.extra || {}; w = String(w || "").toLowerCase(); return G[w] || G[w.replace(/'$/, "")] || null; }
-  // The glossary of the books, for the packages with a frequency list; with
-  // none (or with no network) the books open all the same.
+  function extra(w) {
+    var G = DATA.extra || (BD.glosario ? DATA.gloss : null) || {}, l = String(w || "").toLowerCase();
+    var e = G[l] || G[l.charAt(0).toUpperCase() + l.slice(1)] || G[l.replace(/'$/, "")] || null;
+    return e && e[1] ? e : null;
+  }
+  // The glossary of the books, for the readings too; with none (or with no network) the books open all the same.
   function loadExtra() {
-    if (BD.glosario || DATA.extra) return Promise.resolve(DATA.extra);
+    if (DATA.extra) return Promise.resolve(DATA.extra);
     return load("extra", base() + "biblioteca/glosario.json", function (x) { DATA.extra = x; }).catch(function () { return null; });
   }
   function lookup(raw) {
@@ -830,8 +833,8 @@
     var gl = gloss[lemma];
     var es = g ? g[1] : gl ? gl[1] : bankEs(lemma);
     // what the course does not teach and the books use (biblioteca/glosario.json)
-    var x = !es && extra(w);
-    if (x) { lemma = x[0]; es = x[1]; }
+    var x = extra(w);
+    if (x && (!es || x[2])) { lemma = x[0]; es = x[1]; }
     var info = F && F.loaded() ? (F.info(w) || F.info(lemma)) : null;
     var lines = [];
     try { if (root.Desglose) lines = root.Desglose.lines(w, { gloss: gloss }); } catch (e) { lines = []; }

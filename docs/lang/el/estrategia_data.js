@@ -15,7 +15,7 @@
 window.ESTRATEGIA_DATA = {
   GROUPS: {
     palabras: [
-      { id: "pal-voz", t: "Leé cada palabra en voz alta, letra por letra, antes de mirar cómo suena: descifrar el alfabeto es el ejercicio.", to: 6 },
+      { id: "pal-voz", t: "Leé cada palabra para adentro, letra por letra, antes de mirar cómo suena: descifrar el alfabeto es el ejercicio.", to: 6 },
       { id: "pal-articulo", t: "Aprendé el sustantivo siempre con su artículo: no *θάλασσα*, sino *η θάλασσα*. El artículo te da el género y después el caso." },
       { id: "pal-acento", t: "Al copiar una palabra, decí dónde va la fuerza y escribí el acento en el momento: *καλημέρα*. Dejarlo para el final es olvidarlo." },
       { id: "pal-familia", t: "Buscá la palabra castellana escondida: *το τηλέφωνο*, *η μουσική*, *το πρόβλημα*. Lo que ya sabés sostiene lo nuevo." },
@@ -25,7 +25,7 @@ window.ESTRATEGIA_DATA = {
       { id: "pal-verbo", t: "Con cada verbo nuevo, aprendé también su otro tema: *αγοράζω → αγοράσω*, *γράφω → γράψω*. Lo vas a necesitar con *να* y *θα*.", from: 11 }
     ],
     practica: [
-      { id: "pr-voz", t: "Antes de tocar o escribir, decí la respuesta en voz alta: recuperarla de memoria es lo que entrena." },
+      { id: "pr-voz", t: "Antes de tocar o escribir, decí la respuesta para adentro: recuperarla de memoria es lo que entrena." },
       { id: "pr-error", t: "Cuando te equivoques, leé la corrección y decí la forma buena dos veces antes de seguir." },
       { id: "pr-caso", t: "Antes de responder, preguntate quién hace y qué: el que hace va con *ο*, lo que recibe la acción con *τον*.", from: 5 },
       { id: "pr-sin-pista", t: "Probá primero sin pista: aunque falles, intentar recordar fija más que mirar la respuesta enseguida." },
@@ -40,9 +40,9 @@ window.ESTRATEGIA_DATA = {
     leccion: [
       { id: "lez-ejemplos", t: "Mirá primero los ejemplos y tratá de adivinar la regla; después leé la explicación y fijate si acertaste." },
       { id: "lez-castellano", t: "Buscá dónde se parece al castellano y dónde no: los artículos que cambian con el caso son lo que hay que vigilar." },
-      { id: "lez-propio", t: "Al terminar, inventá un ejemplo propio con la regla y decilo en voz alta." },
+      { id: "lez-propio", t: "Al terminar, inventá un ejemplo propio con la regla y decilo para adentro." },
       { id: "lez-chequeo", t: "En los chequeos, contestá antes de mirar las opciones: si la respuesta ya está en tu cabeza, la regla está aprendida." },
-      { id: "lez-tabla", t: "Leé las tablas en voz alta de arriba abajo, como una canción: *είμαι, είσαι, είναι*. El oído se queda con el paradigma antes que el ojo." }
+      { id: "lez-tabla", t: "Leé las tablas para adentro de arriba abajo, como una canción: *είμαι, είσαι, είναι*. El oído se queda con el paradigma antes que el ojo." }
     ],
     capire: [
       { id: "cap-forma", t: "Acá el significado no ayuda: mirá solo la forma (el artículo, la terminación) para decidir." },

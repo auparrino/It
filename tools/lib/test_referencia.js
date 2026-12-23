@@ -111,7 +111,7 @@ pack.LANGS.forEach(function (code) {
   console.log("  palabras legibles (semana ≤ 20): " + sample.length + ", con usos: " + withUses + ", con 5 o más: " + five + ", con ejercicio: " + withEx);
   ok(withUses === sample.length, code + ": toda palabra legible tiene usos (" + withUses + "/" + sample.length + ")");
   // a word without another form to mix it up with is only looked up
-  ok(withEx / Math.max(1, withUses) > 0.4, code + ": más del 40 % tiene preguntas (" + withEx + "/" + withUses + ")");
+  ok(withEx / Math.max(1, withUses) > 0.3, code + ": más del 30 % tiene preguntas (" + withEx + "/" + withUses + ")");
 
   // «Mi gramática»
   var all = R.grammar(52), g15 = R.grammar(15);

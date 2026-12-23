@@ -389,6 +389,7 @@
     var a = pre(label);
     return pre(cell).some(function (w) { return a.indexOf(w) >= 0; });
   }
+  function words5(s) { return (fold(s).match(/[a-zß\u0370-\u03ff]{4,}/g) || []).map(function (w) { return w.slice(0, 5); }); }
   function tableQuestion(b, rnd, avoid, week) {
     var t = b.table;
     if (!t || !t.rows || !t.rows.length) return null;
@@ -435,6 +436,9 @@
       if (!p.rev && (t.all || t.rows).filter(function (x) { return fold(strip(x[0])) === fold(rowLabel); }).length > 1) continue;
       // a cognate is read, not known («aprire un conto → abrir una cuenta»)
       if (!p.rev && SPANISH_COL.test(colLabel) && kin(rowLabel, p.cell)) continue;
+      // «la persona a cui ho scritto → a cui», «prendere l'iniziativa → tomar la iniciativa»
+      var said = words5(p.rev ? p.cell : rowLabel);
+      if (words5(p.answer).some(function (w) { return said.indexOf(w) >= 0; })) continue;
       if (p.rev && t.rows.some(function (x, i) { return i !== p.ri && fold(strip(x[p.c])) === fold(p.cell); })) continue;
       // The Spanish of a table (or its nuance) is the one of the form beside
       // it («das Unglück → la desgracia»), not always of the first column:
@@ -621,7 +625,39 @@
     return out;
   }
 
-  var api = { steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
+  /* What to say when a check is missed: the line of the block that speaks of
+     that answer (a sentence, a row of its table, an example), never the whole
+     rule.  The words of the answer weigh double; those the question asks
+     about, one.  With nothing that names it, the first sentence of the rule. */
+  function reason(b, q) {
+    var fold = function (s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ς/g, "σ"); };
+    var ws = function (s) { return fold(s).match(/[a-zß\u0370-\u03ff]+/g) || []; };
+    var STOP = { de: 1, la: 1, el: 1, los: 1, las: 1, en: 1, un: 1, una: 1, que: 1, con: 1, por: 1, para: 1, se: 1, es: 1, y: 1, o: 1, a: 1, no: 1, del: 1, al: 1, como: 1, su: 1, lo: 1 };
+    var ans = ws(q.answer).filter(function (w) { return !STOP[w]; }), ask = ws(String(q.stem || q.q || q.prompt || "")).filter(function (w) { return !STOP[w] && w.length > 1 && ans.indexOf(w) < 0; });
+    if (!ans.length) ans = ws(q.answer);
+    var all = [], add = function (t, base) { t = String(t || "").trim(); if (t && t.length <= 240 && !/:$/.test(t) && (t.split("*").length - 1) % 2 === 0) all.push({ t: t, base: base }); };
+    [b.warn, b.r, b.tip].concat(b.p || []).forEach(function (t) {
+      String(t || "").split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/).forEach(function (o) { add(o, 0.6); });
+    });
+    if (b.table) (b.table.rows || []).forEach(function (row) {
+      var cs = row.map(function (c) { return String(c || "").trim(); }).filter(function (c) { return c && c !== "—"; });
+      add(cs.map(function (c) { return /\*/.test(c) ? c : c; }).join(" · "), 0.4);
+    });
+    (b.ex || []).forEach(function (p) { add(p[0] + (p[1] ? " = " + p[1] : ""), 0.2); });
+    var best = null, bs = 0;
+    all.forEach(function (c) {
+      var has = {}; ws(c.t).forEach(function (w) { has[w] = 1; });
+      var a = ans.filter(function (w) { return has[w]; }).length / (ans.length || 1), k = ask.filter(function (w) { return has[w]; }).length;
+      if (!a) return;
+      var sc = a * 2 + Math.min(2, k) + c.base - c.t.length / 600;
+      if (sc > bs) { bs = sc; best = c.t; }
+    });
+    if (best && bs >= 1.4) return best;
+    var r = String(b.r || b.warn || b.tip || "").split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/).filter(function (o) { return !/:$/.test(o); })[0] || "";
+    return (r.split("*").length - 1) % 2 === 0 ? r : "";
+  }
+
+  var api = { reason: reason, steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Lezione = api;
 })(this);

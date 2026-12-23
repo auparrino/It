@@ -299,7 +299,7 @@ WEEK = {
         ch(2, "Elegí el verbo.", "Wenn das Wetter schön ist, ___ wir an den See.", "fahren", ["fahren", "wir fahren", "fahrt"], "El verbo de la principal, justo después de la coma."),
         cz(2, "Escribí el verbo al final.", "Wenn du Hilfe ___, ruf mich an! (brauchen)", "brauchst", note="*wenn du … brauchst*."),
         cz(2, "Escribí el verbo de la principal.", "Wenn ich Urlaub habe, ___ ich nach Spanien. (fahren)", "fahre", note="Después de la coma, el verbo: *fahre ich*."),
-        cz(2, "Escribí el conector.", "Ich trinke immer Tee, ___ ich erkältet bin.", "wenn", note="Algo que se repite («siempre que»): *wenn*."),
+        cz(2, "Escribí el conector.", "Jedes Mal, ___ ich erkältet bin, trinke ich Tee.", "wenn", note="Algo que se repite («siempre que»): *wenn*."),
         cz(2, "Escribí el verbo al final.", "Wenn es morgen ___, gehen wir nicht schwimmen. (regnen)", "regnet", note="*wenn es regnet*."),
         tr(2, "Si tenés tiempo, vení.", "Wenn du Zeit hast, komm.", ["Wenn du Zeit hast, komm.", "Wenn du Zeit hast, komm!", "Komm, wenn du Zeit hast.", "Wenn du Zeit hast, komm vorbei.", "Komm vorbei, wenn du Zeit hast."], "*wenn* + verbo al final; imperativo después."),
         tr(2, "Te llamo cuando esté en casa.", "Ich rufe dich an, wenn ich zu Hause bin.", ["Ich rufe dich an, wenn ich zu Hause bin.", "Wenn ich zu Hause bin, rufe ich dich an.", "Ich rufe dich an, wenn ich daheim bin."], "Subjuntivo castellano → presente alemán: *wenn ich … bin*."),

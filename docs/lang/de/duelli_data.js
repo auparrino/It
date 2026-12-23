@@ -78,7 +78,7 @@
       A("Ich ___ am Sonntag meine Oma in Köln besucht.", "habe", "bin", "besucht", "*besuchen* lleva objeto (*meine Oma*): *haben*, aunque hayas viajado. El viaje sería *Ich bin nach Köln gefahren*.", ["meine", "Oma"]),
       B("Ihr ___ sehr spät eingeschlafen.", "seid", "habt", "eingeschlafen", "*einschlafen* = pasar de despierto a dormido, un cambio de estado: *sein*."),
       A("Wir ___ am Samstag Fußball gespielt.", "haben", "sind", "gespielt", "*spielen* es una actividad: *haben*."),
-      B("Ich ___ zwei Stunden im Meer geschwommen.", "bin", "habe", "geschwommen", "*schwimmen* va con *sein*: el cuerpo se desplaza, aunque no vayas a ningún lado en especial."),
+      B("Ich ___ bis ans andere Ufer geschwommen.", "bin", "habe", "geschwommen", "*schwimmen* hasta un lugar es ir de un lado a otro: *sein*."),
       A("Was ___ ihr am Wochenende gemacht?", "habt", "seid", "gemacht", "*machen* (hacer) va con *haben*: no dice que te muevas ni que cambies."),
       B("Mein Sohn ___ groß geworden.", "ist", "hat", "geworden", "*werden* (ponerse, volverse) es el cambio de estado por excelencia: *sein*.", ["groß"]),
       A("Ich ___ zwei Stunden gewartet.", "habe", "bin", "gewartet", "Esperar es quedarte quieto haciendo algo: *haben*."),

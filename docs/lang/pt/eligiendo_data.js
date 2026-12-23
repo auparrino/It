@@ -124,7 +124,7 @@
       ["as crianças *faziam* barulho", "fizeram", "Pasaba cada día, como *cantavam*: imperfeito, *faziam*."],
       ["e as famílias *iam* à praia", "foram", "*Naquela época*, lo que se hacía siempre: imperfeito de *ir*, *iam*."],
       ["Um dia, o pai *chegou* em casa", "chegava", "*Um dia* abre un hecho único: perfeito, *chegou*."],
-      ["a família inteira *ouviu* os programas", "ouvia", "Fue ese día, como *foi uma festa*: un hecho, *ouviu*."]
+      ["O pai dela era músico e *tocava* violão", "tocou", "Su trabajo de entonces, no una noche sola: imperfeito, como *era*."]
     ],
     "w-16": [
       ["comprou-*a* na hora", ["lhe", "la"], "Comprar algo, *a bolsa*: directo, *a*. El *la* solo va tras *-r, -s, -z*: *comprá-la*."],
@@ -431,6 +431,207 @@
       ["criticando *os* colonos", "aos", "*Criticar alguém* va sin *a*, también con personas: *criticando os colonos*."],
       ["quando o sol se *pôs* atrás", "puser", "Ya pasó: perfeito, *se pôs*. *Puser* es para una vez futura."],
       ["aplaudiu mais alto *que* todo mundo", "quanto", "*Mais… que* (o *do que*). *Quanto* va con *tão* y *tanto*."]
+    ],
+    // Lecturas largas y de cultura
+    "c-bossa": [
+      ["*No* fim dos anos 1950", "A", "«A fines de» es *no fim de*: *em* + *o* = *no*."],
+      ["Chamaram aquilo *de* bossa nova", "como", "Ponerle un nombre a algo es *chamar de*: *chamaram aquilo de…*"],
+      ["a cantora Elizeth Cardoso *gravou*", "gravava", "*Em 1958*, un hecho cerrado: perfeito. El imperfeito pinta el fondo."],
+      ["os dois *fizeram* “Garota", "faziam", "*Em 1962*, la canción quedó hecha: perfeito, *fizeram*."],
+      ["que passava a caminho *da* praia", "à", "«Camino a la playa» es *a caminho da praia*: con *de*, no con *a*."],
+      ["que *recebeu* o Grammy", "recebia", "Una sola vez y con fecha, *em 1965*: perfeito."]
+    ],
+    "c-samba": [
+      ["vindos da Bahia se mudaram *para o* Rio", "ao", "«Mudarse a» es *mudar-se para*."],
+      ["a Tia Ciata, *havia* festas", "haviam", "«Había» no tiene plural, tampoco en portugués: *havia festas*."],
+      ["Foi nesse ambiente *que* nasceu", "onde", "Para destacar algo: *foi… que*, siempre con *que*. El castellano dice «fue ahí donde»."],
+      ["*É* considerado o primeiro samba", "Está", "«Está considerado» es *é considerado*: la pasiva va con *ser*."],
+      ["a polícia ainda *perseguia* os sambistas", "perseguiu", "*Ainda*, «todavía»: algo que seguía pasando, imperfeito."],
+      ["de professores que *ficava* ali perto", "ficou", "Dónde quedaba la escuela: descripción, imperfeito."],
+      ["Logo *surgiram* outras", "surgiu", "El sujeto viene después y es plural: *outras*."],
+      ["projetado por Oscar Niemeyer e *inaugurado*", "inaugurou", "El Sambódromo no inaugura, lo inauguran: participio, como *projetado*."]
+    ],
+    "c-carmen": [
+      ["cantava *enquanto* trabalhava", "entretanto", "«Mientras» es *enquanto*. *Entretanto* es «sin embargo»."],
+      ["a marchinha “Taí” *a* transformou", "lhe", "*Transformar alguém*: objeto directo, *a*. *Lhe* es «a ella» cuando se le da algo."],
+      ["das mulheres negras que *vendiam*", "venderam", "Era lo que hacían siempre: costumbre, imperfeito."],
+      ["diziam que ela *tinha* ficado", "tem", "Antes de volver, ya pasado: *tinha ficado*, «había quedado». *Tem ficado* es «viene quedando»."],
+      ["e *foi enterrada* no Rio", "enterrou", "A Carmen la entierran otros: pasiva, *foi enterrada*."],
+      ["a primeira artista brasileira *a* conquistar", "em", "«La primera en» hacer algo es *a primeira a*, con *a*."]
+    ],
+    "c-machado": [
+      ["e, aos poucos, *virou* jornalista", "ficou", "Pasar a ser algo, una profesión: *virar*. *Ficar* va con estados: *ficou triste*."],
+      ["Em 1881 *publicou* Memórias", "publicava", "Un hecho único y con fecha: perfeito."],
+      ["Bentinho conta como se apaixonou *por* Capitu", "de", "«Enamorarse de» es *apaixonar-se por*."],
+      ["desconfiar que ela *o* traiu", "lhe", "*Trair alguém*: objeto directo, *o*."],
+      ["*Há* mais de cem anos os brasileiros", "Desde", "«Hace más de cien años que» es *há mais de cem anos*. *Desde* pide una fecha: *desde 1899*."],
+      ["Academia Brasileira de Letras, *fundada*", "fundado", "Lo que se fundó es *a Academia*, no Machado: *fundada*."]
+    ],
+    "c-burle": [
+      ["do calçadão *são* feitas de pedra", "estão", "«Están hechas de» es *são feitas de*: el material va con *ser*."],
+      ["uma praça lisboeta *em que* a forma", "que", "La forma está **en** la plaza: hace falta la preposición, *em que*."],
+      ["As ondas já *existiam* no começo", "existiram", "Lo que ya estaba antes del cambio de 1970: fondo, imperfeito."],
+      ["mas *as* colocou paralelas", "lhes", "Colocó las olas: objeto directo, *as*."],
+      ["que parecem pinturas quando *são vistos*", "veem", "Los dibujos no ven, los ven: pasiva, *são vistos*."],
+      ["mas ficou famoso *pelos* jardins", "para os", "El motivo de la fama va con *por*: *por* + *os* = *pelos*."],
+      ["O sítio *onde* ele morava", "que", "Se vive **en** un lugar: *onde* o *em que*. *Que* solo no alcanza."]
+    ],
+    "c-niemeyer": [
+      ["mas foi JK quem *a* tirou do papel", "lhe", "Sacó del papel la idea: objeto directo, *a*."],
+      ["que já *tinha* trabalhado com JK", "tem", "Anterior a Brasília, ya pasado: *tinha trabalhado*. *Tem trabalhado* llega hasta hoy."],
+      ["o Palácio da Alvorada: *tudo* foi construído", "todo", "Va solo y junta la lista: *tudo*. *Todo* acompaña a un nombre: *todo dia*."],
+      ["que uma cidade inteira *ficasse* pronta", "fique", "*Acharam impossível que* está en pasado: subjuntivo también en pasado, *ficasse*."],
+      ["não era o ângulo reto que *o* atraía", "lhe", "*Atrair alguém*: objeto directo, *o*, donde el castellano puede decir «le»."],
+      ["Se você *estiver* no Rio, não precisa", "estivesse", "Algo que puede pasar, con *precisa* en presente: futuro do subjuntivo."],
+      ["essas curvas: *do* outro lado da baía", "ao", "«Al otro lado» es *do outro lado*, con *de*."]
+    ],
+    "c-abolicao": [
+      ["tantos africanos escravizados *quanto* o Brasil", "que", "Igualdad: *tantos… quanto*. *Que* va con *mais* y *menos*."],
+      ["na zona portuária, *desembarcaram* centenas", "desembarcou", "El sujeto viene después y es plural: *centenas de milhares*."],
+      ["a Lei do Ventre Livre declarou livres *os* filhos", "aos", "*Declarar alguém livre*: objeto directo, sin la *a* del castellano."],
+      ["Se não *tivesse* havido a pressão", "teria", "Detrás de *se* no va el condicional: *se não tivesse havido*."],
+      ["Muitos historiadores *veem* aí uma", "vêm", "*Ver*: *eles veem*. *Vêm*, con una sola *e*, es de *vir*, «vienen»."],
+      ["*Já* a ideia de que a feijoada", "Ainda", "*Já* al empezar opone un tema al anterior: «en cambio, la idea…». *Ainda* es «todavía»."],
+      ["pratos de feijão com carnes já *existiam*", "existiram", "Lo que ya había antes: fondo, imperfeito."]
+    ],
+    "c-1922": [
+      ["*Havia* poemas de Mário", "Haviam", "«Había» no tiene plural: *havia poemas*, *havia quadros*."],
+      ["A ideia era provocadora: *assim como*", "assim que", "Compara: «así como». *Assim que* es «apenas», «en cuanto»."],
+      ["a cultura europeia e *transformá-la* em algo", "transformar-lhe", "Se transforma la cultura: objeto directo, *-la* detrás de la *-r* que cae."],
+      ["segundo a tradição, *foi comido* pelos indígenas", "comeu", "Al obispo se lo comieron: pasiva, con el agente en *pelos*."],
+      ["desde 1995 *pertence* a um colecionador", "pertenceu", "*Desde 1995* y sigue hoy: presente."],
+      ["A antropofagia *voltaria* nos anos 1960", "voltará", "Futuro visto desde los años veinte, pero ya pasado para nosotros: *voltaria*."]
+    ],
+    "c-clarice": [
+      ["para o Rio, *onde* estudou Direito", "aonde", "Estudió **en** Río: *onde*. *Aonde* es para el movimiento: *aonde você vai?*"],
+      ["a crítica se espantou: *ninguém* escrevia", "nenhum", "«Nadie» es *ninguém*. *Nenhum* acompaña a un nombre: *nenhum escritor*."],
+      ["e esse encontro banal *vira* uma crise", "fica", "Una cosa se convierte en otra: *virar* + nombre. *Ficar* va con estados."],
+      ["como contar uma vida *tão* pequena", "tanto", "Delante de un adjetivo, *tão*. *Tanto* va con un nombre o un verbo."],
+      ["um dia antes de *fazer* 57 anos", "cumprir", "«Cumplir años» es *fazer anos*. *Cumprir* es para promesas y leyes."],
+      ["Se você *encontrar* uma citação", "encontrasse", "Puede pasar, y sigue una orden, *desconfie*: futuro do subjuntivo."]
+    ],
+    "c-chico": [
+      ["sem que um censor a *aprovasse*", "aprovava", "*Sem que* pide siempre subjuntivo, y acá en pasado."],
+      ["quando *perceberam* quem era", "perceberem", "Ya pasó: perfeito. *Quando perceberem* mira al futuro."],
+      ["ele pede ao Pai que *afaste* dele", "afastasse", "*Pede* está en presente: subjuntivo presente. *Afastasse* iría con *pediu*."],
+      ["vetar qualquer canção que *tivesse* o nome", "tenha", "*Passaram a vetar* es pasado: el subjuntivo también, *tivesse*."],
+      ["antes que a farsa *fosse* descoberta", "foi", "*Antes que* pide siempre subjuntivo."],
+      ["aprendeu a ler *nas* entrelinhas", "entre as", "«Leer entre líneas» es *ler nas entrelinhas*: la palabra ya trae el *entre*."]
+    ],
+    "c-freire": [
+      ["cerca de trezentos trabalhadores *aprenderam*", "têm aprendido", "*Em 1963*, un hecho cerrado: perfeito. *Têm aprendido* es «vienen aprendiendo»."],
+      ["Freire foi *preso* e partiu", "prendido", "Con *ser*, el participio corto: *foi preso*. *Prendido* va con *ter*."],
+      ["“educação bancária”, *em que* o professor", "que", "El profesor ya es el sujeto; la educación entra con *em*: *em que*."],
+      ["no aluno como se ele *fosse* um cofre", "for", "*Como se* compara con algo irreal: siempre imperfeito do subjuntivo."],
+      ["Uma frase *muito* compartilhada", "muita", "Delante de un participio o adjetivo, *muito* es «muy» y no cambia."],
+      ["de uma ideia *que* ele desenvolve", "de que", "*Desenvolver uma ideia*, directo: *que*, sin preposición."],
+      ["Educação Brasileira; *mesmo assim*, poucos", "por isso", "Homenaje oficial, y aun así peleas: contraste. *Por isso* daría una consecuencia."]
+    ],
+    "c-freyre": [
+      ["que mudou a maneira *como* o Brasil", "que", "«La manera en que» es *a maneira como* (o *em que*). *Que* solo no alcanza."],
+      ["então dominantes, segundo *as quais*", "que", "Detrás de *segundo* no va *que*: *segundo as quais*, por *as teorias*."],
+      ["a mestiçagem não era um defeito, *mas*", "porém", "Es el «sino»: *não… mas…*. *Porém* es «sin embargo» y no corrige."],
+      ["era tão nova *quanto* as ideias", "que", "Igualdad: *tão… quanto*. *Que* va con *mais* y *menos*."],
+      ["o preconceito racial no Brasil *era* real", "fosse", "*Mostrar que* da el hecho por cierto: indicativo."],
+      ["*Por que*, então, ainda se lê", "Porque", "En una pregunta va separado: *por que*. *Porque* junto es la respuesta."],
+      ["colônia e porque, *gostemos* ou não", "gostamos", "«Nos guste o no»: subjuntivo, *gostemos ou não*."],
+      ["inventou boa parte das imagens *com que*", "que", "Brasil se piensa **con** esas imágenes: la preposición va delante, *com que*."]
+    ],
+    "c-camoes": [
+      ["em 1498, Vasco da Gama *chegou* a Calecute", "chegara", "Es el paso siguiente del relato: perfeito. *Chegara* contaría algo anterior."],
+      ["um território que *viria* a se chamar", "veria", "*Vir a* + infinitivo, «llegaría a llamarse»: de *vir*, *viria*. *Veria* es de *ver*."],
+      ["menciona o naufrágio, *mas* a imagem", "portanto", "El naufragio está en el poema, pero la escena es leyenda: contraste."],
+      ["o cabo das Tormentas, ameaça *os* navegantes", "aos", "*Ameaçar alguém*: objeto directo, sin la *a* del castellano."],
+      ["Camões é para o português *o que* Cervantes", "o qual", "«Lo que» es *o que*. *O qual* retoma un nombre ya dicho."],
+      ["criado por Portugal e *pelo* Brasil", "por", "*Portugal* va sin artículo, pero *o Brasil* lo lleva: *por* + *o* = *pelo*."]
+    ],
+    "c-sergio": [
+      ["historiador paulista que *vivera* em Berlim", "viveria", "Fue en los años veinte, antes del libro de 1936: *vivera* = *tinha vivido*."],
+      ["coração: o homem cordial é *aquele* que age", "aquilo", "Es una persona: *aquele que*, «el que». *Aquilo que* es «lo que»."],
+      ["*Daí* a dificuldade de construir", "Aí", "«De ahí la dificultad»: *daí* = *de* + *aí*. Sin el *de* sería solo «ahí»."],
+      ["a vontade de chamar até *as* autoridades", "às", "*Chamar alguém*: objeto directo, sin *a* y sin crase."],
+      ["pelo primeiro nome: tudo isso *seria*", "fosse", "Lo que se le atribuye a una idea ajena: condicional. Nada pide subjuntivo."],
+      ["com o autor, que respondeu *esclarecendo*", "esclarecido", "Cómo respondió: gerundio. *Esclarecido* sería algo ya aclarado."],
+      ["o próprio autor tentou *desfazer*", "de desfazer", "*Tentar* va directo con el infinitivo. El «de» es de «tratar de»."]
+    ],
+    "c-vieira": [
+      ["chegou *à* Bahia com seis anos", "a", "*A Bahia* lleva artículo: *a* + *a* = *à*. Con un masculino sería *ao*: *chegou ao Rio*."],
+      ["os colonos não queriam *ouvi-lo*", "ouvir-lhe", "*Ouvir alguém*: objeto directo, *-lo*, y la *-r* se cae."],
+      ["A sua posição, *porém*, tem limites", "portanto", "Defendía a unos y aceptaba la esclavitud de otros: contraste, *porém*."],
+      ["aos escravizados da Bahia, *pedia-lhes*", "pedia-os", "*Pedir algo a alguém*: la paciencia es lo pedido; a ellos, *lhes*."],
+      ["a fundar, ideia ligada *às* trovas", "as", "*Ligada a* + *as trovas* = *às trovas*. Con un masculino sería *aos*."],
+      ["tantas palavras produzem *tão* pouco", "tanto", "Delante de *pouco*, *tão*: «tan poco». *Tanto* va con un nombre o un verbo."]
+    ],
+    "c-1755": [
+      ["do Tejo, fugindo dos *desabamentos*", "desabafos", "*Desabar* + *-mento*: derrumbe. *Desabafo* es un desahogo."],
+      ["do ouro do Brasil, *ficou* em ruínas", "virou", "Quedar en un estado: *ficar em*. *Virar* iría sin *em*: *virou ruína*."],
+      ["Há quem *considere* 1755", "considera", "*Há quem*, «hay quien», pide subjuntivo."],
+      ["com questionários enviados *às* paróquias", "as", "*Enviar algo a*: *a* + *as paróquias* = *às*. Con masculino sería *aos*."],
+      ["*Atribui-se* a ele a frase", "Atribuem-se", "Lo que se atribuye es *a frase*, singular."],
+      ["mas não há prova de que a *tenha* dito", "tem", "*Não há prova de que* pone el hecho en duda: subjuntivo."],
+      ["no seu governo, em 1763, *que* a capital", "quando", "Para destacar algo: *foi… que*, siempre con *que*. El castellano dice «fue… cuando»."]
+    ],
+    "c-darcy": [
+      ["fez tanta coisa *que* é difícil", "quanto", "Es una consecuencia: *tanto… que*. *Tanto… quanto* compara."],
+      ["e 1950, viveu *longos* períodos", "largos", "«Largos» es *longos*. *Largo*, en portugués, es «ancho»."],
+      ["nem como africanos: eram, *por assim dizer*", "por dizer assim", "«Por decirlo así» tiene orden fijo: *por assim dizer*."],
+      ["do autor, sempre tratou *o* povo como", "ao", "*Tratar alguém*: objeto directo, sin la *a* del castellano."],
+      ["o tom final é de esperança: o Brasil *seria*", "fosse", "Lo que plantea el autor, sin darlo por hecho: condicional. Nada pide subjuntivo."],
+      ["muitos criticam o livro *por* ser", "para", "El motivo de la crítica: *por* + infinitivo. *Para* sería la finalidad."],
+      ["em nome de povos *que* o autor", "a que", "*Observar alguém*: objeto directo, *que*, sin la *a* del castellano."]
+    ],
+    "c-pessoa": [
+      ["poetas do século XX — *ou melhor*, vários", "ou seja", "Corrige lo dicho: no uno, varios. *Ou seja* explica lo mismo con otras palabras."],
+      ["ver as coisas sem pensar *nelas*", "delas", "*Pensar em*: *em* + *elas* = *nelas*."],
+      ["escreve odes clássicas *à* maneira de", "a", "Locución con nombre femenino, *à maneira de*: lleva crase, como *à moda de*."],
+      ["um “semi-heterônimo”, *a quem* Pessoa", "que", "*Atribuir algo a alguém*: la preposición va delante, y con personas *quem*."],
+      ["os estudiosos, *examinando* os manuscritos", "examinados", "Son ellos los que examinan: gerundio. *Examinados* serían los revisados."],
+      ["não é invenção sua: Pessoa *a* apresenta", "lhe", "Presenta la frase: objeto directo, *a*."],
+      ["talvez o verdadeiro Pessoa *seja*", "é", "*Talvez* delante del verbo pide subjuntivo."]
+    ],
+    "c-cravos": [
+      ["Portugal viveu *sob* uma ditadura", "sobre", "«Bajo» es *sob*. *Sobre* es «encima de» o «acerca de»."],
+      ["e, em 1932, *tornou-se* chefe", "virou-se", "«Llegar a ser» es *tornar-se* (o *virar*, sin *se*). *Virou-se* es «se dio vuelta»."],
+      ["A guerra *durou* treze anos", "durava", "Trece años contados, de principio a fin: perfeito."],
+      ["cansados da guerra, que *puseram* fim", "puserem", "Ya pasó: perfeito, *puseram*. *Puserem* es futuro do subjuntivo."],
+      ["deu uma flor a um soldado, *que* a colocou", "quem", "Sin preposición va *que*, también con personas. El castellano acepta «quien»."],
+      ["“retornados” chegaram *a* Portugal", "ao", "*Portugal* va sin artículo: *a Portugal*. *O Brasil* sí lo lleva: *ao Brasil*."],
+      ["Chico Buarque saudou *a* revolução", "à", "*Saudar algo*: objeto directo, sin crase."]
+    ],
+    "c-damatta": [
+      ["dois intelectuais olharam *para o* Brasil", "ao", "«Mirar a» es *olhar para*."],
+      ["entre o indivíduo, sujeito *às* leis", "as", "*Sujeito a* + *as leis* = *às leis*. Con un masculino sería *aos*."],
+      ["dá-se um jeito. DaMatta não *o via*", "via-o", "*Não* atrae el pronombre adelante del verbo: *não o via*."],
+      ["o que não significa que o *considerasse*", "considerava", "*Não significa que* niega la idea: subjuntivo."],
+      ["estavam fora do lugar, mas *nem por isso*", "por isso", "Funcionaban igual, *serviam de ornamento*: «no por eso dejaban de»."],
+      ["a relação dominante não era o contrato, *e sim*", "mas também", "Es el «sino»: *não… e sim…*. *Mas também* iría detrás de *não só*."],
+      ["*Lidos* juntos, DaMatta", "Lendo", "A ellos los leen: participio. Con *lendo* serían ellos los que leen."]
+    ],
+    "c-saramago": [
+      ["nas noites quentes de verão *dormia*", "dormiu", "Las noches de verano, siempre: costumbre, imperfeito."],
+      ["Saramago não chegou *à* universidade", "a", "*Chegar a* + *a universidade* = *à*. Con un masculino sería *ao*."],
+      ["e jornalista. Só *se tornou* um", "tornou-se", "*Só* delante del verbo atrae el pronombre: *só se tornou*."],
+      ["o ritmo da fala e obriga *o* leitor", "ao", "*Obrigar alguém a fazer*: la persona va directa, sin la *a* del castellano."],
+      ["literário europeu, alegando que *ofendia*", "ofendesse", "*Alegar que* afirma algo: indicativo."],
+      ["O leitor brasileiro encontra *neles*", "deles", "Encuentra palabras **en** los libros: *em* + *eles* = *neles*."]
+    ],
+    "c-saudade": [
+      ["o que a saudade diz *de uma vez só*", "de vez", "Todo junto, «de una sola vez». *De vez* es «definitivamente»."],
+      ["os portugueses pensam a saudade *há* muito tempo", "desde", "«Desde hace mucho» es *há muito tempo*. *Desde* pide una fecha."],
+      ["o rei D. Duarte *dedicou-lhe* um capítulo", "dedicou-a", "El capítulo es lo dedicado; a la *saudade*, indirecto, *lhe*."],
+      ["escrito *logo depois* da Revolução", "logo", "«Luego de» es *logo depois de*. *Logo* solo es «enseguida» o «por lo tanto»."],
+      ["gêneros que *vieram* do Brasil", "viram", "«Vinieron» es *vieram*, de *vir*. *Viram* es «vieron», de *ver*."],
+      ["“que saudade!”, “vim *matar* a saudade”", "quitar", "Volver a ver lo que se extraña es *matar a saudade*. *Quitar* es saldar una deuda."],
+      ["e já sabe que, se um dia *voltar*", "voltasse", "Puede pasar, y sigue *vai ter*: futuro do subjuntivo."]
+    ],
+    "c-mia": [
+      ["Mas o futuro da língua talvez se *decida*", "decide", "*Talvez* delante del verbo pide subjuntivo."],
+      ["Angola e Moçambique terão, ao *longo*", "largo", "«A lo largo de» es *ao longo de*. *Largo* es «ancho»."],
+      ["língua materna de uma minoria, embora *seja*", ["é", "for"], "*Embora* pide siempre subjuntivo presente o pasado. *For* va con *se* o *quando*."],
+      ["são as palavras que ele inventa, *fundindo*", "fundidas", "Cómo las inventa él: gerundio. *Fundidas* serían ellas, ya hechas."],
+      ["mas uma língua que também *se tornou*", "tornou-se", "*Que* y *também* atraen el pronombre adelante del verbo."],
+      ["do português; desde 2019, a morna *é*", "foi", "*Desde 2019* y sigue hoy: presente."],
+      ["Mia Couto *recebeu* o Prêmio Camões", "tem recebido", "*Em 2013*, una sola vez: perfeito. *Tem recebido* sería «viene recibiendo»."]
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

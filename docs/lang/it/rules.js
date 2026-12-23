@@ -401,6 +401,8 @@
     rivals: {
       gender: [["o", "a"], ["i", "e"]], me: /(^|[^a-zà-ÿ])(sono|sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarei|sarai|saresti|saremo|saremmo|sia|fossi|fossimo|essermi|mi sento|ci sentiamo)([^a-zà-ÿ]|$)/,
       endings: ["amente", "mente", "issimo", "issima", "a", "e", "i", "o"],
+      infinitive: /(are|ere|ire|rre|arsi|ersi|irsi)$/, nounAfter: /^(un|uno|una|questo|questa|quel|quella|mio|mia|tuo|tua|suo|sua|senza|di|del|della|dello|al|alla|nel|nella|dal|dalla|col|sul|sulla|grande|grandi)$/,
+      plural: function (n) { var s = n.slice(0, -1); return [s + "i", s + "e", s + "hi", s + "he"]; },
       pairs: [["non", "no"], ["mai", "più"], ["di", "a"], ["in", "a"], ["da", "di"], ["per", "da"], ["che", "cui"], ["qualche", "alcuni"], ["ogni", "tutti"], ["molto", "molti", "molta"], ["bene", "buono"], ["meglio", "migliore"], ["ci", "ne"], ["gli", "lo", "le"],
         ["però", "perciò"], ["quando", "mentre"], ["perché", "siccome"], ["ancora", "già"],
         ["me lo", "te lo", "ce lo", "ve lo", "se lo", "glielo"], ["me la", "te la", "ce la", "ve la", "se la", "gliela"], ["me li", "te li", "ce li", "ve li", "se li", "glieli"],
@@ -412,7 +414,7 @@
         [/(^|\s)(domani|dopodomani|(anno|mese|estate|settimana) prossim[oa]|fra (un|una|due|tre|qualche) \S+)(\s|[.,;:!?]|$)/, ["imperfetto", "passatoRemoto"]],
         [/(^|\s)(adesso|in questo momento)(\s|[.,;:!?]|$)/, ["futuro", "passatoRemoto"]]],
       // «___ partire alle tre»: nada dice quién
-      open: /^[^a-zà-ÿ]*((non|ma|e|poi|oggi|domani|ieri) )?_{3,}/i,
+      open: /^[^a-zà-ÿ]*((non|ma|e|poi|oggi|domani|ieri|adesso|stasera|stamattina|sempre|spesso|(dal|nel|dopo|prima|ogni|per|da|a|in|di|con|tra|fra|alle|la)( \S+){1,3}),? )?(non )?_{3,}/i,
       own: {
         "d16-002": ["veduta", "visse", "vide"], "d17-012": ["mi sono preoccupato", "mi preoccupai"]
       },

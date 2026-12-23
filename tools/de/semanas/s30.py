@@ -199,7 +199,7 @@ WEEK = {
         # parte 0 — la forma
         ch(0, "Elegí el auxiliar.", "Ich ___ dir geholfen.", "hätte", ["hätte", "wäre", "würde"], "*helfen* hace el Perfekt con *haben* → *hätte geholfen*."),
         ch(0, "Elegí el auxiliar.", "Wir ___ gern gekommen.", "wären", ["wären", "hätten", "würden"], "*kommen* va con *sein* → *wären gekommen*."),
-        ch(0, "Elegí el auxiliar.", "Du ___ das nicht gemacht.", "hättest", ["hättest", "wärst", "hattest"], "*hättest* (habrías), no *hattest* (habías)."),
+        ch(0, "Elegí el auxiliar.", "An meiner Stelle ___ du das nicht gemacht.", "hättest", ["hättest", "wärst", "hattest"], "*hättest* (habrías), no *hattest* (habías)."),
         ch(0, "¿Qué significa?", "Ich wäre fast gefallen.", "Casi me caigo.", ["Casi me caigo.", "Me caí.", "Me voy a caer."], "*fast* + Konjunktiv II pasado: algo que casi pasa, pero no."),
         ch(0, "Elegí el auxiliar.", "Er ___ länger geblieben.", "wäre", ["wäre", "hätte", "würde"], "*bleiben* va con *sein*."),
         ch(0, "Konjunktiv II pasado de *Sie ist gegangen*:", "Sie ist gegangen.", "Sie wäre gegangen.", ["Sie wäre gegangen.", "Sie hätte gegangen.", "Sie würde gegangen."], "*ist* → *wäre*."),

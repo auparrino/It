@@ -42,8 +42,8 @@
   var MAX = 8, CERCA = 45;        // at most eight; none closer than this many letters to another
   function huecos(ep, week) {
     var own = propios(ep), out = own.slice(0, MAX);
-    // the general rule of the language (the article) fills what is left, two at most beside the own ones
-    var more = delTexto(ep, week), room = own.length ? Math.min(2, MAX - out.length) : MAX;
+    // the general rule of the language (the article) only fills a reading with few of its own
+    var more = delTexto(ep, week), room = own.length >= 5 ? 0 : own.length ? Math.min(2, MAX - out.length) : MAX;
     more.forEach(function (h) {
       if (room <= 0 || out.some(function (o) { return o.p === h.p && Math.abs(o.at - h.at) < CERCA; })) return;
       out.push(h); room--;
@@ -67,7 +67,9 @@
     });
     return out;
   }
-  function sirve(ep, week) { return huecos(ep, week).length >= MIN; }
+  // Offered only where somebody chose what to ask: the general rule alone asks
+  // the article all along, and that is answered from the Spanish.
+  function sirve(ep, week) { return propios(ep).length >= MIN && huecos(ep, week).length >= MIN; }
 
   function esc(s) { return H.esc(s); }
   function start(ep, week) {

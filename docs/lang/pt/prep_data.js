@@ -57,7 +57,7 @@
     { p: "em", week: 3, es: "en",
       idea: "Dentro de un marco: un lugar, un tiempo, un estado.",
       caso: "",
-      junta: [["o", "no"], ["a", "na"], ["os", "nos"], ["as", "nas"], ["um", "num (o em um)"], ["uma", "numa (o em uma)"], ["ele", "nele", 14], ["este", "neste", 10], ["esse", "nesse", 10], ["aquele", "naquele", 10]],
+      junta: [["o", "no"], ["a", "na"], ["os", "nos"], ["as", "nas"], ["um", "num"], ["uma", "numa"], ["ele", "nele", 14], ["este", "neste", 10], ["esse", "nesse", 10], ["aquele", "naquele", 10]],
       usos: [
         { t: "Dónde está algo o alguien", con: "*estar*, *morar*, *ficar*, *trabalhar* + un lugar", cuando: "Para el lugar donde se está. Si el lugar lleva artículo, se funde.", week: 5,
           ex: [["Moro *no* Brasil.", "Vivo en Brasil."], ["Ela trabalha *em* Copacabana.", "Trabaja en Copacabana."], ["A chave está *na* mesa.", "La llave está en la mesa."]] },

@@ -510,7 +510,7 @@
       if (/\s/.test(word)) return;
       var i = h.t.slice(0, m[0]).split(/\s+/).length - 1, g = null;
       try { g = Rv.gap(h.t, i, { week: week, rnd: rnd, n: 3 }); } catch (e) { g = null; }
-      if (!g) return;
+      if (!g || forms.indexOf(lower(g.answer)) < 0) return;       // «Sente-se»: another word than «sinto»
       add({ right: h.t, stem: g.stem, answer: g.answer, options: g.options, es: h.es || "", why: "", src: h.src });
     });
     return out;

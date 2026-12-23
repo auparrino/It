@@ -87,7 +87,7 @@
     verbs();
     Object.keys(VERB || {}).forEach(add);
     NOUNS = {};
-    Object.keys(course.genders || {}).forEach(function (n) { NOUNS[low(n)] = 1; });
+    Object.keys(course.genders || {}).forEach(function (n) { NOUNS[low(n)] = 1; if (RV.plural) RV.plural(low(n)).forEach(function (p) { if (LEX[p]) NOUNS[p] = 1; }); });
   }
   function real(w) {
     if (!LEX) return true;
@@ -219,10 +219,12 @@
     Object.keys(DR.prepArt || {}).forEach(function (p) { if (DR.prepArt[p].indexOf(l) >= 0) closed = closed.concat(DR.prepArt[p]); });
     if (closed.length < 3) (RV.classes || DR.classes || []).forEach(function (cl) { if (cl.indexOf(l) >= 0) closed = closed.concat(cl); });
     var seen = function (f) { return !o.week || !FIRST[low(f)] || FIRST[low(f)] <= o.week; };
+    // the infinitive is written beside the gap: the tenses of that verb, not «é / está»
+    if (o.verb && l.indexOf(" ") < 0 && isVerb(l)) pairs = closed = [];
     var noun = !!NOUNS[l] && !o.verb;
     var vf = pairs.length || closed.length || noun ? null : verbForms(l, o);
     shuffle(pairs, rnd).filter(seen).forEach(push);
-    if (closed.length && l.indexOf(" ") < 0) shuffle(closed.filter(seen), rnd).sort(function (a, b) { return Math.abs(a.length - l.length) - Math.abs(b.length - l.length); }).forEach(push);
+    if (closed.length && l.indexOf(" ") < 0) shuffle(closed.filter(function (f) { return f.indexOf(" ") < 0 && seen(f); }), rnd).sort(function (a, b) { return Math.abs(a.length - l.length) - Math.abs(b.length - l.length); }).forEach(push);
     if (vf) {
       /* What is in play is the tense and the mood, with the same person.
          - The exercise names the tense: against the one it is mistaken for
@@ -239,7 +241,7 @@
       if (o.source) others = others.filter(function (x) { return sw.indexOf(x.t) < 0; });   // a translation: the Spanish says the tense
       if (named || o.source) others.slice(0, 3).forEach(function (x) { if (out.length < n) push(x.f); });
       aux(vf, o).forEach(push);
-      var open = RV.open && RV.open.test(o.sentence || "") && !/\([^)]*(yo|vos|él|ella|nosotros|ustedes|ellos|ellas|usted|io|tu|lui|lei|noi|voi|loro|eu|ele|ela|nós|eles|εγώ|εσύ|αυτός|εμείς|εσείς|αυτοί)[^)]*\)/.test(o.text || "");
+      var open = RV.open && (RV.open.test(o.sentence || "") || /^να /.test(l)) && !/\([^)]*(yo|vos|él|ella|nosotros|ustedes|ellos|ellas|usted|io|tu|lui|lei|noi|voi|loro|eu|ele|ela|nós|eles|εγώ|εσύ|αυτός|εμείς|εσείς|αυτοί)[^)]*\)/.test(o.text || "");
       var room = open ? 0 : (o.week || 1) <= 12 ? n : 1;
       if (room) shuffle(vf.list.filter(function (x) { return !x.same && x.t === vf.tense; }), rnd)
         .sort(function (a, b) { return lev(fold(a.f), fold(l)) - lev(fold(b.f), fold(l)); })
@@ -266,6 +268,12 @@
         return a.slice(-x.length) === x && b.slice(-y.length) === y && a.slice(0, a.length - x.length) === b.slice(0, b.length - y.length);
       });
     });
+  }
+  // «maneira de ensinar»: against «ensina» it is thrown out at a glance
+  function infinitive(w) {
+    var D = root.Diagnosi, l = low(w);
+    if (((root.VERBOS_DATA || {}).verbos || []).some(function (x) { return x.v === l; }) && !(LG.code === "el")) return true;
+    return !!(RV.infinitive && RV.infinitive.test(l) && D && D.verbForms);
   }
   function isVerb(w) {
     var D = root.Diagnosi;
@@ -302,6 +310,7 @@
      When it names the verbs (haben o sein), the same person of each. */
   function namedIn(it) {
     var ans = String(it.answer || "").trim(), l = low(ans), out = null;
+    if (/\p{L}\/\p{L}/u.test((it.prompt || "") + ans)) return null;            // «alcuni/alcune»: two in one
     var T = "[«*“\"]*([\\p{L}'’]+(?: [\\p{L}'’]+)?)[»*”\"]*(?: \\([^)]*\\))?";
     var re = new RegExp(T + "((?:, (?:con )?" + T + ")*),? (?:o|u|ou|oppure)(?: con| de| en)? " + T, "gu"), m;
     while ((m = re.exec(String(it.prompt || "")))) {
@@ -349,7 +358,7 @@
     if (own) return asChoice(it, own.concat([ans]), o);
     if (spanish(it)) return null;                 // the rivals are of the language, not of the Spanish
     // a piece of a word (___schmerzen, spiel-er): not a form among forms
-    if (!ans || /[|]|^-|-$/.test(ans)) return null;
+    if (!ans || /[|\/]|^-|-$/.test(ans)) return null;
     var piece = /[\p{L}]_{3,}|_{3,}[\p{L}]/u.test(it.stem || "");
     var toks = ans.split(/\s+/), opts = [], acc = (it.accept || []).concat([ans]);
     var base = { week: o.week, known: o.known, rnd: o.rnd, text: text(it), not: acc, sentence: toks.length === 1 ? it.stem || "" : ans,
@@ -366,6 +375,8 @@
         return asChoice(it, shuffle(nm.filter(function (x) { return x !== ans; }), o.rnd).slice(0, 3).concat([ans]), o);
       }
     }
+    // a compound tense (tinha dito, ho mangiato): the auxiliary moves in time, it does not become another verb
+    if (toks.length === 2 && isVerb(toks[0]) && !RV.capitals) base.verb = true;
     // the whole form of a verb of two words (θα πίνω, habe gemacht)
     var whole = toks.length === 2 && VERB && VERB[low(ans)];
     if (toks.length === 2 && (RV.pairs || []).some(function (g) { return g.indexOf(low(ans)) >= 0; })) whole = 1;      // «te lo» among «me lo», «glielo»
@@ -408,8 +419,8 @@
       if (!w || !/^[^\d]+$/.test(w)) return;
       if (i > 0 && /^\p{Lu}/u.test(w) && !RV.capitals) return;              // a name
       // after an article there is a noun, not a verb («il sei», «un bacio»)
-      var before = i > 0 ? low(toks[i - 1]) : "", art = [DR.artSg, DR.artPl].some(function (a) { return a && a.indexOf(before) >= 0; });
-      var r = art && !NOUNS[low(w)] && isVerb(w) ? [] : of(w, Object.assign({}, base, { n: 3, named: false }));
+      var before = i > 0 ? low(toks[i - 1]) : "", art = RV.nounAfter && RV.nounAfter.test(before) || [DR.artSg, DR.artPl].some(function (a) { return a && a.indexOf(before) >= 0; });
+      var r = art && !NOUNS[low(w)] && isVerb(w) || infinitive(w) ? [] : of(w, Object.assign({}, base, { n: 3, named: false }));
       if (!r.length) return;
       var v = VERB && VERB[low(w)] || (root.Diagnosi && root.Diagnosi.verbForms && (root.Diagnosi.verbForms(low(w)) || []).length);
       out.push({ i: i, w: w, r: r, s: (v ? 3 : low(w).length <= 5 ? 2 : 1) + (base.rnd || Math.random)() });

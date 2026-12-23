@@ -306,7 +306,7 @@ WEEK = {
         cz(1, "Escribí la contracción.", "Wir sind ___ Bäcker. (bei + dem)", "beim", note="*bei dem* → *beim*."),
         cz(1, "Escribí el artículo.", "Nach ___ Arbeit gehe ich einkaufen. (die Arbeit)", "der", note="*nach* + dativo femenino: *der*."),
         cz(1, "Escribí el posesivo.", "Ich gehe zu ___ Schwester. (mi)", "meiner", note="*zu* + dativo femenino: *meiner*."),
-        cz(1, "Escribí la preposición.", "Der Brief ist ___ meiner Mutter.", "von", note="De parte de quién: *von*."),
+        cz(1, "Escribí la preposición.", "Der Brief ist ___ meiner Mutter. (lo escribió ella)", "von", note="De parte de quién: *von*."),
         cz(1, "Escribí la terminación del sustantivo.", "Ich spiele mit den Kind___.", "ern", ["ern"], "Dativo plural: *den Kindern*, con *-n*."),
         tr(1, "Voy al correo.", "Ich gehe zur Post.", note="*zu der Post* → *zur Post*."),
         tr(1, "Mi amiga es de Uruguay.", "Meine Freundin kommt aus Uruguay.", ["Meine Freundin kommt aus Uruguay.", "Meine Freundin ist aus Uruguay."], "Origen: *aus* + dativo."),

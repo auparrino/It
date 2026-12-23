@@ -78,17 +78,25 @@
     }
     return best;
   }
+  // The infinitive of a form of a verb, for the languages with a conjugator.
+  function lemaDe(t) {
+    var D = root.Diagnosi, w = String(t || "").trim().toLowerCase();
+    try { var v = D && D.verbForms && D.verbForms(w); return v && v.length && v[0].lemma !== w ? norma(v[0].lemma) : ""; } catch (e) { return ""; }
+  }
   function buscar(I, texto, k) {
     var ws = norma(texto).split(/\s+/).filter(Boolean);
     if (!ws.length && !k) return [];
-    var hits = [];
+    var hits = [], lema = ws.length === 1 ? lemaDe(texto) : "";
     I.forEach(function (e, i) {
       if (k && e.k !== k) return;
       var s = 0;
       for (var j = 0; j < ws.length; j++) {
         // a whole word before the beginning of one, and that before a piece («mar»: el mar, not María)
         var p = lugar(e.a, ws[j]), q2;
-        if (p === 3) s += e.a.length === ws[j].length ? 14 : e.a.indexOf(ws[j]) === 0 ? 11 : 9;
+        // «vado» → andare; «hacer» → fazer, before «parar de hacer»
+        if (lema && e.k === "palabra" && e.a === lema) s += 13;
+        else if (e.k === "palabra" && p < 3 && String(e.b).split(/\s*[\/,;(]\s*/)[0] === ws[j]) s += 12;
+        else if (p === 3) s += e.a.length === ws[j].length ? 14 : e.a.indexOf(ws[j]) === 0 ? 11 : 9;
         else if ((q2 = lugar(e.b, ws[j])) === 3) s += e.k === "palabra" ? 8 : 4;
         else if (p === 2) s += 5;
         else if (p === 1) s += ws[j].length >= 4 ? 2 : 0.4;

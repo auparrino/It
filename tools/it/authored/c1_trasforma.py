@@ -485,7 +485,7 @@ tf(48, 4, "Non capisco questo. → È questo ___ non capisco.", "che",
 tf(48, 5, "Marco ti aspetta. → C'è Marco ___ ti aspetta.", "che",
    "*C'è* + sustantivo + *che*: presenta una novedad (*c'è Marco che ti aspetta*).", prompt=_P48)
 tf(48, 6, "Sono andata a Roma molte volte. → A Roma ___ sono andata molte volte.", "ci",
-   "Lugar dislocado a la izquierda → *ci*.", prompt=_P48)
+   "Lugar dislocado a la izquierda → *ci*.", prompt=_P48, alt=["vi"])
 tf(48, 7, "Giulia ha rotto il vaso. → È stata Giulia ___ il vaso.", "a rompere",
    "Frase escindida con infinitivo: *è stata Giulia a rompere*. «Es Giulia la que…» no se calca con *la che*.",
    alt=["che ha rotto"], prompt=_P48)
