@@ -5536,7 +5536,7 @@
     var head = gap ? "<span" + lang + ">" + esc(l.stem).replace(/_{3,}/, "<b>" + esc(l.answer) + "</b>") + "</span>"
       : '<span class="muted">' + esc(l.es || l.stem || l.prompt || "") + "</span> <b" + lang + ">" + esc(l.answer) + "</b>";
     var given = String(l.given || "").trim();
-    return "<li>" + head + (given && given.length <= 90 && Engine.normalise(given) !== Engine.normalise(l.answer) ? ' <small class="puse">pusiste <s' + lang + ">" + esc(given) + "</s></small>" : "") +
+    return "<li>" + head + (given && given.length <= 90 && Engine.normalise(given) !== Engine.normalise(l.answer) ? ' <small class="puse">pusiste <span class="diff"><b class="bad"' + lang + ">" + esc(given) + "</b></span></small>" : "") +
       (why ? "<small>" + mk(why) + "</small>" : "") + "</li>";
   }
 
