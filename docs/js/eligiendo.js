@@ -98,7 +98,15 @@
   }
   function wire(screen, ep, week) {
     if (screen !== "eligiendo") return;
-    var all = function (s, f) { Array.prototype.forEach.call(document.querySelectorAll(s), f); }, again = function () { var y = root.scrollY; H.render(); root.scrollTo(0, y); };
+    var all = function (s, f) { Array.prototype.forEach.call(document.querySelectorAll(s), f); }, again = function () {
+      // the same page with one more word chosen: it does not come in again.
+      // On the blocks themselves, that the next page replaces: a class taken
+      // off later would start the entrance over.
+      var y = root.scrollY;
+      H.render();
+      all("#app > *", function (n) { n.style.animation = "none"; });
+      root.scrollTo(0, y);
+    };
     all("[data-el]", function (b) {
       b.onclick = function () {
         var a = b.getAttribute("data-el").split(":"), x = S.h[+a[0]];

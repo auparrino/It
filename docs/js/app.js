@@ -2088,8 +2088,9 @@
       (ep.flood && !enh ? '<button class="btn wide ghost" id="enh">🌊 Segunda lectura con la estructura resaltada</button>' : "") +
       (!state.reloj ? "" : '<p class="muted small speed-line">⏱️ El reloj corre desde que abriste el texto: cuando termines, tocá «Terminé». ' +
         (best ? "Tu mejor en este texto: <b>" + best + " palabras por minuto</b>." : "Cuenta si después entendiste el " + Letture.SPEED_MIN_PCT + " % o más.") + "</p>") +
-      (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide ghost" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas (' + Eligiendo.huecos(ep, state.unlocked || 1).length + ")</button>" : "") +
-      '<button class="btn wide" id="lquiz">Terminé → preguntas y caza de formas</button>';
+      (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas (' + Eligiendo.huecos(ep, state.unlocked || 1).length + ")</button>" : "") +
+      // choosing while reading is the main way on, when the reading has where; the plain one, beside it
+      '<button class="btn wide' + (Eligiendo.sirve(ep, state.unlocked || 1) ? " ghost" : "") + '" id="lquiz">Terminé → preguntas y caza de formas</button>';
   }
 
   /* Toque en la palabra: cualquier palabra de la lengua en un ejercicio muestra

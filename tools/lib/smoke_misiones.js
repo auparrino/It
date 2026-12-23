@@ -29,7 +29,7 @@ function chromiumPath() {
 // How many full plays a mission may need, by its own criterion (and why).
 const PLAYS = {
   vocab: 4,        // up to 7 new words a round: 20 words, three rounds
-  play: 3,         // 20 right answers with the week's own exercises: rounds of mostly them (3.1)
+  play: 3,         // the three rounds of the practice (rondas.js)
   lez: 1,          // a lesson read to the end
   play2: 1,        // Dominala: one session, 85 %
   scene: 1,        // 60 % of the phrases firm: back three days apart; one play only has to move it
@@ -136,10 +136,10 @@ const NEEDS_DAYS = { scene: 1 };
           screen = await page.evaluate(() => window.__test.screen());
           if (screen === "gioco" || screen === "lezione") {
             await playOut();
-            // the result says what the round moved (3.1)
+            // the result says which round is done (rondas.js), or the boss
             if (m.kind === "play" && (await page.evaluate(() => window.__test.screen())) === "risultato") {
-              const moved = await page.evaluate(() => { const n = document.querySelector(".planmoved"); return n ? n.textContent : ""; });
-              if (!/\+\d+ en esta ronda|hecha/.test(moved)) errors.push(key + ": el resultado no dice cuánto sumó la ronda («" + moved.slice(0, 80) + "»)");
+              const moved = await page.evaluate(() => { const n = document.querySelector(".rondas .es.ya"), b = document.querySelector(".planmoved"); return (n ? "ronda hecha: " + n.textContent + " " : "") + (b ? b.textContent : ""); });
+              if (!/hecha/.test(moved)) errors.push(key + ": el resultado no dice qué ronda quedó hecha («" + moved.slice(0, 80) + "»)");
             }
           }
           else if (!(await finishScreen(screen, W))) break;
