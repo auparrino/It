@@ -98,7 +98,7 @@
       ["Das gefällt *vielen* Fürsten", "viele", "*gefallen* pide dativo, y en plural es *-en*: *vielen Fürsten*."],
       ["die Ungarn helfen *ihr*, und", "sie", "*helfen* pide dativo: *sie → ihr*. En castellano «la ayudan», en alemán «le»."],
       ["Sie sucht *ihren* Töchtern", "ihre", "Les busca maridos a las hijas: el «a quién» es dativo plural, *ihren Töchtern*."],
-      ["1770 Ludwig, *den* Dauphin", "dem", "«Casarse con» es *heiraten* + acusativo, sin preposición: *den Dauphin*."],
+      ["Er hat *keinen* Sohn", "kein", "*der Sohn* es el objeto de *haben*: acusativo, *keinen*."],
       ["1774 gibt sie *dem* Land", "das", "Le da algo al país: el «a quién» va en dativo, *das Land → dem Land*."],
       ["nicht nur *den* Reichen", "die", "*gehören* pide dativo; en plural, *die → den*."]
     ],
@@ -161,7 +161,7 @@
       ["Aber für *die* Polizei", "der", "*für* pide siempre acusativo, y el femenino no cambia: *die*."],
       ["fahren mit ihm *nach* Köpenick", "zu", "A un lugar con nombre propio y sin artículo se va con *nach*."],
       ["mit *einem* falschen Namen", "einen", "*mit* pide siempre dativo: *einem falschen Namen*."],
-      ["die Richter glauben *ihm* nicht", "ihn", "*glauben* a una persona pide dativo: *ihm*. En castellano también: «no le creen»."],
+      ["Tage später findet *ihn* die", "ihm", "La policía lo encuentra: *finden* + acusativo, *ihn*. Y *die Polizei* es el sujeto, aunque vaya después."],
       ["1996 steht vor *dem* Rathaus", "das", "*stehen*: la estatua está ahí, quieta (*wo?*). Dativo."]
     ],
     "w-21": [
@@ -177,7 +177,7 @@
       ["1930 machte die Fabrik *zu*", "auf", "Después nadie tenía trabajo: la fábrica cerró, *zumachen*. *aufmachen* es abrir."],
       ["interessierten sich *für* eine", "über", "El verbo elige: *sich interessieren für* + acusativo."],
       ["Kümmern sie sich mehr *um* Politik", "für", "*sich kümmern um* = ocuparse de. La preposición es *um*, fija."],
-      ["verzichteten viele *auf* sie", "an", "«Renunciar a» es *verzichten auf*: la «a» castellana no sirve de guía."],
+      ["mit nach Hause *wie* früher", "als", "*halb so viele … wie*: con *so* va *wie*, aunque sean menos. *als* va con *-er*."],
       ["und achteten auf *die* Dorfstraße", "der", "*achten auf* pide acusativo, aunque no haya movimiento."],
       ["*Worauf* warteten sie", "Woran", "*warten auf*: para preguntar por una cosa, *wo + r + auf*. *woran* es de *denken an*."],
       ["Es erinnert uns *daran*, dass", "davon", "*erinnern an*: lo que recuerda viene con *dass*, y lo anuncia *daran*."]

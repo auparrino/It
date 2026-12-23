@@ -35,7 +35,6 @@
     ],
     "w-04b": [
       ["Τώρα μένει *στο* Μπουένος Άιρες", "στην", "Buenos Aires es neutro en griego: *στο Μπουένος Άιρες*."],
-      ["Εδώ *η* θάλασσα δεν είναι", "ο", "«El mar» es femenino en griego: *η θάλασσα*, con *-α*."],
       ["είναι ένα *μεγάλο* ποτάμι", "μεγάλος", "«Río» termina en *-ι*: es neutro, *ένα μεγάλο ποτάμι*."],
       ["Η δουλειά είναι *καλή*", "καλό", "El trabajo es femenino en griego (*η δουλειά*): *καλή*."],
       ["και τώρα *μαθαίνει* ισπανικά", "μαθαίνω", "Es la misma persona de *ξέρει*: «ella», *-ει*."],
@@ -121,7 +120,6 @@
       ["Έχετε *πράσινα* μήλα", "πράσινες", "La manzana es neutra (*το μήλο*): *πράσινα μήλα*."],
       ["Δεν μου *αρέσουν* πολύ", "αρέσει", "Lo que no le gusta son *τα πορτοκάλια*, varias: *αρέσουν*."],
       ["Μετά αγοράζει *μαύρες* ελιές", "μαύρα", "*η ελιά, οι ελιές*: femenino plural, *μαύρες*."],
-      ["*Της* αρέσει πολύ η λαϊκή", "Του", "Le gusta a Katerina, a ella: *της*."]
     ],
     // ── Semanas 10 a 14: los verbos en -μαι, να, θα, el aoristo, lo / la ──
     "w-10": [
@@ -319,7 +317,7 @@
     "w-21": [
       ["Για πολλά χρόνια *περπατούσε* κάθε μέρα", "περπάτησε", "*κάθε μέρα*: se repetía, imperfecto."],
       ["Κανένας *δεν ήξερε* την απάντηση", "ήξερε", "«Nadie sabía»: en griego *κανένας* lleva *δεν* aunque vaya primero."],
-      ["και ο Λύκων, τον *κατηγόρησαν*", "κατηγορούσαν", "*Τότε* trae un hecho: lo acusaron una vez, aoristo."],
+      ["Οι δικαστές τον *βρήκαν* ένοχο", "έβρισκαν", "Es el veredicto, una sola vez, como *ψήφισαν*: aoristo."],
       ["Μετά ο Μέλητος *ζήτησε* ποινή", "ζητούσε", "El paso siguiente del juicio, como *είπε*: aoristo."],
       ["Ο Σωκράτης *έμεινε* στη φυλακή", "έμενε", "Un mes y se terminó: un plazo cerrado va en aoristo."],
       ["ήθελε να *τον* βοηθήσει", "του", "*βοηθάω* lleva acusativo: *τον βοηθάω*."],
@@ -341,6 +339,213 @@
       ["Θα *αφήσω* την πατρίδα μεγαλύτερη", "αφήνω", "Dejarla más grande pasa una sola vez, al final: *θα αφήσω*."],
       ["Θα τιμώ τους θεούς *των* πατέρων", "τους", "Los dioses «de» mis padres: genitivo plural, *των πατέρων*."],
       ["Όταν *τελείωναν*, ζούσαν", "τελείωσαν", "Era así con todos, como *ζούσαν*: imperfecto, «cuando terminaban»."]
+    ],
+    "w-22b": [
+      ["«Από Δευτέρα θα *πηγαίνω* στο", "πάω", "*τρεις φορές την εβδομάδα*: una costumbre, *θα* + presente."],
+      ["Δεν θα *τρώω* γλυκά κάθε βράδυ", "φάω", "*κάθε βράδυ* es costumbre: *θα τρώω*. *θα φάω* es una vez."],
+      ["Και θα *κόψω* το κάπνισμα", "κόβω", "Dejar de fumar se decide una vez: *θα κόψω*."],
+      ["*Πήγες* στο γυμναστήριο δύο φορές", "Πήγαινες", "Dos veces contadas y paró: aoristo."],
+      ["«Μόλις *τελειώσουν* οι γιορτές", "τελειώνουν", "*μόλις* + algo que todavía no pasó: el tema de una vez, sin *θα*."],
+      ["Και πρέπει πρώτα να *φάμε* τη", "τρώμε", "La torta de hoy, una vez: *να φάμε*."],
+      ["Αλλά όταν *φας*, θα περπατήσουμε", "θα φας", "«Cuando comas»: detrás de *όταν* no va *θα*, como en castellano no va el futuro."]
+    ],
+    // ── Semanas 23 a 26: comparar, που / ότι / να, los verbos en -ιέμαι ──
+    "w-23": [
+      ["Αλλά η μία δεν έμοιαζε *με την* άλλη", "στην", "«Parecerse a» es *μοιάζω με* + acusativo."],
+      ["αυτός ήταν ο *πιο δίκαιος* τρόπος", "πιο δικαιότερος", "*πιο* o *-ότερος*, uno de los dos: juntos es como «más mejor»."],
+      ["Κάθε χρόνο οι πολίτες *διάλεγαν*", "διάλεξαν", "*Κάθε χρόνο*: se repetía, imperfecto."],
+      ["Αυτοί είχαν συχνά *περισσότερη* εξουσία", "πιο", "Con un sustantivo, «más» es *περισσότερος*; *πιο* va con adjetivos."],
+      ["και η Σπάρτη τον *καλύτερο* στρατό", "καλύτερος", "El ejército es lo que tenía: acusativo, *τον καλύτερο*."],
+      ["Ο Αθηναίος πολίτης ζούσε *όπως* ήθελε", "σαν", "Detrás viene un verbo: «como quería», *όπως*. *σαν* va con sustantivos."],
+      ["ήταν πολύ περισσότεροι *από* τους πολίτες", "που", "El «que» de «más que» es *από*."]
+    ],
+    "w-23b": [
+      ["Έχει *περισσότερες* δουλειές", "πιο", "«Más trabajos», con un sustantivo: *περισσότερες*. *πιο* va con adjetivos."],
+      ["το αεροδρόμιό της είναι *το μεγαλύτερο*", "μεγαλύτερο", "«El más grande del país»: el superlativo es el comparativo con artículo."],
+      ["έχει *πολλή* κίνηση", "πολύ", "«Mucho» con un sustantivo concuerda: *η κίνηση*, *πολλή κίνηση*."],
+      ["Η ζωή είναι πιο ήσυχη και *λίγο* πιο φτηνή", "λίγη", "«Un poco más barata»: delante de *πιο* es adverbio y no cambia."],
+      ["Το καλοκαίρι κάνει ζέστη, *όπως* και", "σαν", "«Igual que en Atenas»: compara dos situaciones, *όπως*. *σαν* va con un sustantivo."],
+      ["Είναι πιο μικρή και *από* τις δύο", "που", "«Más chica que las dos»: *πιο… από*."]
+    ],
+    "w-24": [
+      ["Έγραψε ένα βιβλίο *που* χάθηκε", "ότι", "Describe el libro: «que» detrás de un sustantivo es *που*."],
+      ["*Επειδή* έγραφε δύσκολα", "Γι' αυτό", "Escribir difícil es la causa: *επειδή*. *γι' αυτό* trae la consecuencia."],
+      ["Πολλοί νομίζουν *ότι* ο Ηράκλειτος", "να", "Es lo que creen: *νομίζω ότι*. *να* es para lo que se quiere."],
+      ["δεν υπάρχει σε *κανένα* κομμάτι", "κάποιο", "Con *δεν*, «ningún»: *κανένα*."],
+      ["λέει ότι σε αυτούς *που* μπαίνουν", "ότι", "«A los que entran»: describe a esas personas, *που*."],
+      ["Δεν λέει *ότι* το ποτάμι δεν", "που", "Es lo que (no) dice: detrás de *λέω*, *ότι*."],
+      ["Είναι ο τρόπος που υπάρχει *ό,τι* υπάρχει", "ότι", "«Lo que existe»: *ό,τι*, con coma. *ότι* solo presenta lo que se dice o se cree."]
+    ],
+    "w-24b": [
+      ["διάβασες την είδηση *που* έχουν", "ότι", "Describe la noticia: *που*."],
+      ["ο δήμος αποφάσισε *να* κλείσει", "ότι", "«Decidió cerrar», algo por hacer: *να* + *κλείσει*. *ότι* llevaría *θα*."],
+      ["*Όποιος* θέλει να πάει", "Ποιος", "No pregunta: «el que quiera» es *όποιος*. *Ποιος* es «¿quién?»."],
+      ["Εγώ νομίζω *ότι* είναι καλή ιδέα", "να", "Detrás de *νομίζω* viene lo que cree: *ότι*."],
+      ["Φοβάμαι *μήπως* χάσουν δουλειά", "ότι", "Miedo de que pase, sin *θα*: *μήπως χάσουν*. Con *ότι* haría falta *θα χάσουν*."],
+      ["Δεν ξέρω *αν* είναι αλήθεια", "ότι", "La duda, «no sé si»: *αν*."],
+      ["Έχεις δίκιο, *γι' αυτό* ρωτάω", "επειδή", "Preguntar es la consecuencia: *γι' αυτό*, «por eso»."]
+    ],
+    "w-25": [
+      ["μία φορά τον χρόνο, οι πολίτες *αποφάσιζαν*", "αποφάσισαν", "Una vez por año, todos los años: imperfecto."],
+      ["Κάθε πολίτης *έγραφε* πάνω", "έγραψε", "Cuenta cómo se hacía siempre: *έγραφε*, «escribía»."],
+      ["ενός ανθρώπου που *θεωρούσε* επικίνδυνο", "θεωρούνταν", "Él lo consideraba peligroso: *επικίνδυνο* es objeto. Con *θεωρούνταν* iría *επικίνδυνος*."],
+      ["τις περισσότερες ψήφους *έφευγε* από", "έφυγε", "«El que sacaba…, se iba»: la regla de cada año, imperfecto."],
+      ["που δεν ήξερε γράμματα *του* έδωσε", "τον", "«Le dio» a él: a quién va en genitivo, *του*."],
+      ["Ο Αριστείδης δεν *παραπονέθηκε*", "παραπονεθεί", "Pasado, como *έγραψε*: *παραπονέθηκε*. *παραπονεθεί* pide *θα* o *να*."],
+      ["δύο χρόνια μετά, όταν *ήρθαν* οι Πέρσες", "έρχονταν", "Llegaron una vez, y entonces lo llamaron: aoristo."]
+    ],
+    "w-25b": [
+      ["Κανείς *δεν έχει* κέφι", "έχει", "«Nadie tiene»: *κανείς* lleva *δεν* aunque vaya primero."],
+      ["επειδή δεν θα *συναντηθεί* με", "συναντήσει", "Con *με*, «encontrarse con»: *συναντιέμαι* → *θα συναντηθώ*. *συναντάω* no lleva *με*."],
+      ["Ο πατέρας παραπονιέται *για* τον καιρό", "από", "«Quejarse de» algo es *παραπονιέμαι για*."],
+      ["Το απόγευμα τηλεφωνεί *η* γιαγιά", "τη", "La abuela es la que llama: sujeto, aunque vaya detrás."],
+      ["«δεν *βαριόμασταν* ποτέ", "βαρεθήκαμε", "Cuenta cómo era de chica, como *παίζαμε*: imperfecto."],
+      ["Ο Πέτρος δεν *την* πιστεύει", "της", "«No le cree»: *πιστεύω* lleva a la persona en acusativo, *την*."],
+      ["«σήμερα δεν *βαρεθήκαμε* όλη", "βαρεθούμε", "El día ya pasó: aoristo. *βαρεθούμε* necesita *θα* o *να*."]
+    ],
+    "w-26": [
+      ["Το 490 π.Χ. ο στρατός *του* Δαρείου", "τον", "El ejército «de» Darío: genitivo, *του*."],
+      ["Οι Αθηναίοι ήταν λιγότεροι, αλλά *έτρεξαν*", "έτρεχαν", "Un hecho de la batalla, como *κέρδισαν*: aoristo."],
+      ["με έναν στρατό πολύ *μεγαλύτερο*", "μεγαλύτερος", "Describe a *έναν στρατό*, acusativo detrás de *με*."],
+      ["τον περίμενε *ο* Λεωνίδας", "τον", "Leónidas es el que esperaba: sujeto, *ο*. *τον* ya está delante del verbo."],
+      ["*Άντεξαν* δύο μέρες", "Άντεχαν", "Dos días y se terminó: plazo cerrado, aoristo."],
+      ["σχεδόν άδεια: οι Αθηναίοι *βρίσκονταν*", "βρέθηκαν", "Dónde estaban mientras tanto, como *ήταν*: el fondo, imperfecto."],
+      ["τα μεγάλα έργα *των* Ελλήνων", "τους", "Las obras «de los» griegos: genitivo plural, *των*."]
+    ],
+    "w-26b": [
+      ["Δευτέρα. *Φτάσαμε* στην Αθήνα", "Φτάσουμε", "Cuenta lo que pasó: *-αμε*. *Φτάσουμε* necesita *θα* o *να*."],
+      ["με έναν οδηγό *που* μιλούσε", "ότι", "Describe al guía: *που*."],
+      ["Ένας ναύτης βοήθησε *την* Άννα", "στην", "*βοηθάω* lleva a la persona sin *σε*: *βοήθησε την Άννα*."],
+      ["δεν ήταν ήσυχη και η Άννα *φοβήθηκε*", "φοβηθεί", "«Se asustó», ya pasó: *-θηκε*. *φοβηθεί* pide *θα* o *να*."],
+      ["Τα χωριά εκεί πάνω είναι πιο ήσυχα *από*", "που", "«Más tranquilos que»: *πιο… από*."],
+      ["και ήταν *η καλύτερη* μέρα", "καλύτερη", "«El mejor día del viaje»: el superlativo lleva artículo."],
+      ["Του χρόνου θα έρθω ξανά και θα *μείνω*", "μένω", "Un mes entero, una vez: *θα μείνω*."]
+    ],
+    // ── Semanas 27 a 33: el perfecto, la pasiva, los tres «si», lo que dijo otro ──
+    "w-27": [
+      ["στην Ακρόπολη έχει *δει* το έργο", "είδε", "Detrás de *έχει* va la forma de *θα δει*: *έχει δει*."],
+      ["οι Αθηναίοι τον *ψήφιζαν* στρατηγό", "ψήφισαν", "*κάθε χρόνο*: se repetía, imperfecto."],
+      ["Το 447 π.Χ. οι Αθηναίοι *άρχισαν*", "έχουν αρχίσει", "Con la fecha, *το 447*, va el aoristo y no el perfecto."],
+      ["οι σύμμαχοι *έδιναν* κάθε χρόνο", "έδωσαν", "Todos los años: «daban», imperfecto."],
+      ["οι Αθηναίοι δεν τον *θεωρούν* ήσυχο", "θεωρούνται", "Los atenienses opinan de él: activa, *τον θεωρούν*. La pasiva no lleva *τον*."],
+      ["Το 430 *ήρθε* στην Αθήνα", "έχει έρθει", "Hay fecha: aoristo, *ήρθε*."],
+      ["Ο Παρθενώνας *είχε τελειώσει*, αλλά", "έχει τελειώσει", "Ya estaba terminado cuando él murió: lo anterior a otro pasado va con *είχε*."]
+    ],
+    "w-27b": [
+      ["*Γεννήθηκα* στην Πάτρα το 1993", "Έχω γεννηθεί", "Con el año, *το 1993*, va el aoristo."],
+      ["Πριν τελειώσω τις σπουδές μου, *είχα κάνει*", "έχω κάνει", "Pasó antes de recibirse, que también es pasado: *είχα* + *κάνει*."],
+      ["Από το 2016 μέχρι το 2020 *δούλεψα*", "έχω δουλέψει", "Tiene principio y final con fecha: aoristo."],
+      ["στη Λισαβόνα, και από τότε *δουλεύω*", "δούλεψα", "«Desde entonces trabajo», y sigue: presente."],
+      ["και μέχρι το καλοκαίρι *θα έχω τελειώσει*", "έχω τελειώσει", "El verano no llegó: «voy a haber terminado», con *θα*."],
+      ["Πριν το *στείλει*, το διαβάζει", "στέλνει", "*πριν* pide el tema de *να*: *πριν το στείλει*."],
+      ["«Αλλά έχεις *αποτύχει* ποτέ", "απέτυχες", "Detrás de *έχεις* va la forma de *θα*: *έχεις αποτύχει*."]
+    ],
+    "w-28": [
+      ["και οι νόμοι δεν *γράφονται* από", "γράφουν", "Las leyes no escriben: las escribe otro (*από λίγους*). Pasiva, *-ονται*."],
+      ["η συνέλευση *των* πολιτών", "τους", "La asamblea «de los» ciudadanos: genitivo plural."],
+      ["Πριν *φτάσει* μια πρόταση", "φτάνει", "Después de *πριν* va el tema de *να*: *φτάσει*."],
+      ["Τα μέλη της δεν *εκλέγονται*", "εκλέγουν", "Los miembros no eligen, a ellos los sortean (*κληρώνονται*): pasiva."],
+      ["Με κλήρωση βγαίνουν και *οι* περισσότεροι", "τους", "Son los que salen sorteados: sujeto, aunque vaya detrás del verbo."],
+      ["η κλήρωση *θεωρείται* δημοκρατική", "θεωρεί", "El sorteo no opina: «es considerado», *θεωρείται*."],
+      ["οι πολίτες *πληρώνονται* για να", "πληρώνουν", "Cobran por ir, y así pueden venir los pobres: pasiva, «les pagan»."]
+    ],
+    "w-28b": [
+      ["«*Απαγορεύεται* το κάπνισμα στις", "Απαγορεύει", "«Se prohíbe»: el «se» del cartel es la pasiva, *-εται*."],
+      ["Το πάρκινγκ *χρησιμοποιείται* μόνο", "χρησιμοποιεί", "El estacionamiento lo usan otros (*από τους ενοίκους*): pasiva."],
+      ["Δεν επιτρέπεται *η* μουσική", "τη", "Lo que no se permite es el sujeto: nominativo, *η μουσική*."],
+      ["και ένας άλλος που *του* απαντάει", "τον", "«Le contesta» a él: a quién, *του*."],
+      ["«*Απαγορεύονται* τα σκυλιά»", "Απαγορεύεται", "Son varios, *τα σκυλιά*: el verbo concuerda, *-ονται*."],
+      ["Δεν *χρειάζεται* να πληρώσεις", "χρειάζεσαι", "«No hace falta que…» es impersonal: *χρειάζεται να*, aunque hable de vos."],
+      ["«δεν *απαγορευόταν* τίποτα", "απαγόρευε", "«No se prohibía nada»: pasiva. *απαγόρευε* es alguien que prohibía."]
+    ],
+    "w-29": [
+      ["Ο Παρθενώνας *χτίστηκε* πάνω", "έχτισε", "El templo no construyó nada: «fue construido», *χτίστηκε*."],
+      ["του Φειδία, *του* πιο διάσημου", "ο", "Sigue hablando de Fidias, y la aclaración copia el caso: genitivo, *του*."],
+      ["όταν η Ακρόπολη *κατακτήθηκε* από", "κατέκτησε", "*από τους Οθωμανούς* dice quién lo hizo: pasiva."],
+      ["Οι Οθωμανοί *είχαν βάλει* την", "έχουν βάλει", "La pólvora ya estaba ahí cuando cayó la bomba: *είχαν*."],
+      ["και πολλοί τοίχοι *καταστράφηκαν*", "κατέστρεψαν", "Las paredes no destruyeron: quedaron destruidas, *καταστράφηκαν*."],
+      ["και το 1816 *πουλήθηκαν* στο", "πούλησαν", "Sigue hablando de las esculturas, como *μεταφέρθηκαν*: «fueron vendidas»."],
+      ["Τα γλυπτά όμως δεν έχουν *επιστραφεί*", "επιστράφηκαν", "Detrás de *έχουν* va la forma de *θα*: *έχουν επιστραφεί*."]
+    ],
+    "w-29b": [
+      ["Ένα αρχαίο άγαλμα από μάρμαρο *ανακαλύφθηκε*", "ανακάλυψε", "La estatua no descubrió: «fue descubierta», *-φθηκε*."],
+      ["εκεί όπου θα *χτιστεί* μια", "χτίσει", "El edificio «se va a construir»: pasiva con *θα*, *χτιστεί*."],
+      ["και ειδοποιήθηκαν *οι* αρχαιολόγοι", "τους", "«Fueron avisados los arqueólogos»: en la pasiva son el sujeto, *οι*."],
+      ["Θα *μεταφερθεί* στο", "μεταφέρθηκε", "Después de *θα*: *-θηκε* pasa a *-θεί*."],
+      ["Χθες το απόγευμα *συνελήφθη* από", "συνέλαβε", "*από την αστυνομία*: a él lo detuvieron. *συνέλαβε* es «detuvo»."],
+      ["Τα αγάλματα *βρέθηκαν* στην", "βρήκαν", "Las estatuas no encontraron nada: «aparecieron», *βρέθηκαν*."],
+      ["Ευτυχώς δεν σκοτώθηκε *κανείς*", "κάποιος", "Con *δεν*, «nadie»: *κανείς*."]
+    ],
+    "w-30": [
+      ["Μέσα κάθονται άνθρωποι *δεμένοι*", "δένοντας", "Cómo están, atados: participio en *-μένοι*. *δένοντας* es «atando» algo."],
+      ["Έχουν *δεμένα* τα πόδια", "δεμένοι", "Con *έχω* el participio copia al objeto: *τα πόδια*, *δεμένα*."],
+      ["περνάνε άλλοι άνθρωποι, *κρατώντας* αγάλματα", "κρατημένοι", "Van llevando estatuas: gerundio, porque ellos hacen la acción."],
+      ["*Λυμένος* πια, πρέπει", "Λύνοντας", "Ya desatado, así quedó él: participio. *Λύνοντας* sería «desatando»."],
+      ["Στην αρχή, *κλείνοντας* τα μάτια", "κλεισμένος", "«Cerrando los ojos», lo hace él mientras tanto: gerundio."],
+      ["«Ανέβηκε και γύρισε με *χαλασμένα* μάτια»", "χαλασμένος", "Los arruinados son los ojos: neutro plural, *χαλασμένα μάτια*."],
+      ["η Αθήνα *είχε καταδικάσει* τον", "έχει καταδικάσει", "Pasó antes de que Platón escribiera: anterior a otro pasado, *είχε*."]
+    ],
+    "w-30b": [
+      ["Η πόρτα έμεινε *κλειδωμένη*", "κλειδώνοντας", "Cómo quedó la puerta: participio, *-μένη*, de acuerdo con *η πόρτα*."],
+      ["για πέντε λεπτά και, *φεύγοντας*", "φεύγει", "«Yéndose, me dijo»: dos cosas a la vez, gerundio."],
+      ["ότι αυτή η βλάβη δεν *καλύπτεται*", "καλύπτει", "La avería no cubre: «no está cubierta» (*από την εγγύηση*), pasiva."],
+      ["είναι καινούριος και *δεμένος*", "δεμένο", "Habla del caño, *ο σωλήνας*: masculino, como *καινούριος*."],
+      ["Έχω τα ρούχα μου *κλεισμένα*", "κλείσει", "«Tengo la ropa encerrada»: *έχω* + objeto + participio, que copia a *τα ρούχα*."],
+      ["πέντε μέρες τώρα και, *περιμένοντας*", "περιμένω", "«Mientras espero, lavo a mano»: gerundio entre comas."],
+      ["και να *μου* επιστρέψετε", "με", "«Devolverme» la plata: a quién va en genitivo, *μου*."]
+    ],
+    "w-31": [
+      ["Τη συζήτηση την περιγράφει *ο* ιστορικός", "τον", "La charla va primero, pero el que la cuenta es él: sujeto, *ο*."],
+      ["«Αν *παραδοθείτε*, θα ζήσετε", "θα παραδοθείτε", "Después del *αν* de condición no va *θα*: «si se rinden»."],
+      ["«Αν μας *αφήσετε* ουδέτερους", "αφήνατε", "La otra mitad es *θα είμαστε*, algo que puede pasar: *αν αφήσετε*."],
+      ["όλοι οι ουδέτεροι *θα γίνουν*", "θα γίνονταν", "Empieza con *αν μας καταστρέψετε*, posible: futuro común, *θα γίνουν*."],
+      ["«Αν σας *αφήναμε* ελεύθερους", "αφήσουμε", "La otra mitad es *θα νόμιζαν*, «creerían»: *αν* + imperfecto."],
+      ["σκότωσαν όλους τους άντρες, *πούλησαν*", "πουλήθηκαν", "Los atenienses vendieron a las mujeres: activa. *πουλήθηκαν* es «fueron vendidos»."],
+      ["Αν οι Μήλιοι *είχαν υποχωρήσει*", "υποχωρούσαν", "Ya no se puede cambiar, y sigue *θα είχαν ζήσει*: *αν* + *είχαν*."]
+    ],
+    "w-31b": [
+      ["«Αν *κέρδιζα*, θα έκλεινα", "κερδίσω", "Con *θα έκλεινα* («cerraría») va *αν* + imperfecto."],
+      ["«Θα *αγόραζα* ένα σπίτι", "αγοράσω", "Sigue imaginando, como *θα ψάρευα*: «compraría», *θα* + imperfecto."],
+      ["αν τα *ξοδεύεις* χωρίς", "ξόδευες", "Es una verdad general (*τελειώνουν*, presente): *αν* + presente."],
+      ["Αν *ήμουν* στη θέση σου", "είμαι", "No está en su lugar: *αν ήμουν*, y sigue *θα ταξίδευα*."],
+      ["«Και αν δεν *κερδίσουμε* τίποτα", "θα κερδίσουμε", "Después del *αν* de condición no va *θα*."],
+      ["«Τότε θα *πάμε* στη δουλειά", "πηγαίναμε", "Es lo que va a pasar el lunes, de verdad: futuro, *θα πάμε*."],
+      ["Αν *είχα κερδίσει* όταν", "κέρδιζα", "Habla de cuando era joven, y sigue *θα είχα πουλήσει*: *αν* + *είχα*."]
+    ],
+    "w-32": [
+      ["Ανάμεσα στα έργα του που *σώθηκαν*", "έσωσαν", "Las obras «se salvaron»: pasiva. *έσωσαν* es salvar a otro."],
+      ["Ας *σκεφτούμε*, λέει", "σκεφτήκαμε", "«Pensemos»: *ας* + la forma que va con *να*."],
+      ["μια πόλη, που έχει *ό,τι* χρειάζεται", "ότι", "«Lo que hace falta»: *ό,τι*, con coma."],
+      ["πολιτικό ζώο, πιο πολιτικό *από*", "που", "«Más político que las abejas»: *πιο… από*."],
+      ["Και αν κάποιος *ζούσε* εντελώς", "ζήσει", "Imagina algo que no es, como *χρειαζόταν* y *θα ήταν*: imperfecto."],
+      ["Τότε, γράφει, δεν *θα ήταν* άνθρωπος", "θα είναι", "«No sería»: responde a *αν ζούσε*, con *θα* + imperfecto."],
+      ["Θα ήθελε κανείς να ρωτήσει *τον* Αριστοτέλη", "στον", "*ρωτάω* lleva a la persona sin *σε*: «preguntar a» es *ρωτάω τον*."]
+    ],
+    "w-32b": [
+      ["να σας ρωτήσω: θα *μπορούσατε* να", "μπορούσες", "La trata de usted (*σας*): el verbo va en plural, *-ατε*."],
+      ["Αν δεν *υπάρχει* διαθέσιμο", "θα υπάρχει", "Después del *αν* de condición no va *θα*."],
+      ["και θα ήταν καλύτερα να *μην*", "δεν", "Después de *να*, «no» es *μην*."],
+      ["Η πρώτη νύχτα *ακυρώθηκε*", "ακύρωσε", "La noche «fue cancelada»: pasiva, *-θηκε*."],
+      ["Αν θέλετε, θα *μπορούσαμε* να", "μπορέσαμε", "«Podríamos»: *θα* + imperfecto. El aoristo no va con *θα*."],
+      ["Ας *ελπίσουμε* ότι", "ελπίσαμε", "«Esperemos»: *ας* + la forma de *να*, no el pasado."]
+    ],
+    "w-33": [
+      ["Είπε *ότι* οι κατήγοροί του", "να", "Cuenta lo que dijo, no lo que pidió: *ότι*."],
+      ["και ρώτησε *αν* υπάρχει κανείς", "ότι", "Era una pregunta de sí o no: «preguntó si», *αν*."],
+      ["δεν κατάλαβε τι ήθελε να πει *ο* θεός", "τον", "El dios es el que quería decir algo: sujeto, *ο*."],
+      ["γιατί δεν νόμιζε ότι ξέρει *όσα*", "που", "«Todo lo que no sabía»: *όσα*. *που* necesita un sustantivo delante."],
+      ["Ρώτησε *τους* Αθηναίους", "στους", "*ρωτάω* lleva a la persona en acusativo, sin *σε*."],
+      ["είπε ότι, αν *είχαν αλλάξει* μόνο", "άλλαζαν", "El juicio ya pasó, y sigue *θα είχε αθωωθεί*: *αν* + *είχαν*."],
+      ["αντί για ποινή, είπε ότι *του* αξίζει", "τον", "«Le corresponde» a él: a quién, *του*."]
+    ],
+    "w-33b": [
+      ["Ρώτησε *αν* θα πας την Κυριακή", "ότι", "Era una pregunta de sí o no: *ρώτησε αν*."],
+      ["Είπε *να* της τηλεφωνήσεις", "ότι", "Es un pedido, «que la llames»: *να*."],
+      ["Ανακοίνωσε *ότι* η συνάντηση", "να", "Es una información, y lleva *θα γίνει*: *ότι*."],
+      ["Σου ζήτησε *να μην* αργήσεις", "ότι δεν", "«Que no llegues tarde», un pedido negativo: *να μην*."],
+      ["Σου υπενθύμισε ότι *του* χρωστάς", "τον", "«Le debés» plata a él: a quién, *του*."],
+      ["*Με* ρώτησε μήπως είσαι", "Μου", "*ρωτάω* lleva a la persona en acusativo: *με ρώτησε*."],
+      ["«Αν *τηλεφωνήσει* ξανά", "θα τηλεφωνήσει", "Después del *αν* de condición no va *θα*: «si llama»."]
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

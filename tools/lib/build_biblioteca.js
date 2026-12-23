@@ -355,8 +355,8 @@ function build(code) {
     if (modern) {
       us.forEach(function (u) { modern.learn(u.t + "\n" + u.p.join("\n")); });
       us.forEach(function (u) {
-        u.t = modern.text(u.t);
-        u.p = u.p.map(function (p) { return modern.text(p); });
+        u.t = Orto.tildes(modern.text(u.t));
+        u.p = u.p.map(function (p) { return Orto.tildes(modern.text(p)); });
       });
     }
     us.forEach(function (u) { u.p = u.p.map(function (p) { return p.replace(/_/g, "").replace(/\s+/g, " ").trim(); }).filter(Boolean); });
