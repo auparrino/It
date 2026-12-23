@@ -59,6 +59,5 @@ diez dudas), los duelos nuevos y los 32 pares por idioma. Lo grave estaba en el 
 | Palabras de una lectura que «no están en el diccionario» | la mitad en alemán | también el glosario de los libros; el sustantivo dice primero qué significa |
 | «Leer eligiendo» fuera de la lectura de la semana preguntaba solo el artículo | 57 lecturas largas | 369 lugares escritos a mano; donde no hay, no se ofrece |
 
-Quedan para otra vez: la «respuesta amable» que siempre es la más larga (portugués e
-italiano), una sección de verbos en italiano y portugués, y duelos para las últimas
-semanas del griego y del alemán.
+Lo que quedaba (las respuestas que se notan por largas, las fichas de verbos en italiano y
+portugués, y duelos para todas las semanas) se hizo en la 4.2.
