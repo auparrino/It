@@ -2265,7 +2265,8 @@
      it, or the one of the books.  A coloured noun says first what it means,
      and then its group and its case. */
   function wirePalabras() {
-    var ws = app().querySelectorAll(".text:not(.hunt):not(.el) .w");
+    // (the books and the other texts with a card of their own for each word keep it)
+    var ws = Array.prototype.filter.call(app().querySelectorAll(".text:not(.hunt):not(.el) .w"), function (w) { return !w.onclick && !w.closest(".bx-page"); });
     if (!ws.length) return;
     if (window.Biblioteca && Biblioteca.loadExtra) Biblioteca.loadExtra();
     ws.forEach(function (w) {
