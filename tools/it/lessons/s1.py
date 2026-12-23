@@ -1719,6 +1719,9 @@ LESSONS = {
           "*fanno*. Y con *mi* delante: *mi fa*, no «fa mi»."},
 
  {"h": "En la farmacia: síntomas y consejos",
+  "q": [{"prompt": "A un amigo con tos: «Tomá un té caliente.»", "stem": "___ un tè caldo.", "answer": "Bevi", "options": ["Bevi", "Beva", "Beve"]},
+        {"prompt": "A un amigo afónico: «No hables demasiado.»", "stem": "Non ___ troppo.", "answer": "parlare", "options": ["parlare", "parla", "parli"]},
+        {"prompt": "«Me duele la cabeza.»", "stem": "Ho mal ___ testa.", "answer": "di", "options": ["di", "alla", "della"]}],
   "r": "Para aconsejar, imperativo de *tu*. Para el síntoma, *ho mal di* + parte del cuerpo, sin artículo.",
   "table": {"head": ["Síntoma", "Consejo"],
             "rows": [["Ho mal di testa.", "Prendi una pastiglia."],

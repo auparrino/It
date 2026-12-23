@@ -221,7 +221,8 @@
     var res = { card: false, rule: null };
     // A question of a reading missed comes back tomorrow, with its text.
     var own = String(it.id).indexOf("own:") === 0;
-    if (it.src === "lettura" && q < 2 && !it.nocard && !own && it.type === "choice" && !it.retry) fromReading(state, it, now);
+    // (a question of a reading does not come back: days later it asks what a text said, not the language)
+    if (it.src === "lettura" && READING_BACK && q < 2 && !it.nocard && !own && it.type === "choice" && !it.retry) fromReading(state, it, now);
     if (it.src !== "coniugatore" && (it.src !== "lettura" || own) && !it.nocard) {
       var had = !!state.cards[it.id], isCourse = !!(MAP && MAP[it.id]);
       // F4: in the rounds, an exercise of the course right at first makes a
@@ -405,6 +406,7 @@
       week: w.week, block: q.block, from: "Chequeo de la lección " + w.week }, { src: "lezione", week: w.week, now: now });
   }
   // A question of a reading missed: back tomorrow, with its text.
+  var READING_BACK = false;
   function fromReading(state, it, now) {
     return enqueue(state, "own:" + it.id, {
       src: "lettura", type: "choice", prompt: it.prompt, stem: it.stem, options: (it.options || []).slice(),

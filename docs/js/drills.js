@@ -415,6 +415,7 @@
     indexVocab(course);
     // the real words, and the tenses each week already knows (rivales.js)
     if (root.Rivales) root.Rivales.learn(course);
+    COURSE = course;
     // the rule cards (reglas.js) look exercises up in this same map
     if (root.Reglas && root.Reglas.use) root.Reglas.use(course, map);
     return map;
@@ -439,7 +440,7 @@
   function wordKind(it, es) {
     var D = root.Diagnosi && root.Diagnosi.DATA;
     var first = String(es || "").split(/[,;/(]/)[0].trim().toLowerCase();
-    if ((!CR.verbRe || CR.verbRe.test(it) || !D) && /^[a-záéíóúñü]+(ar|er|ir|ír)(se|lo|la|le)?$/.test(first) && !/^(mujer|ayer|lugar|hogar|mar|taller|bar|poder|deber|placer|alquiler|militar|familiar|popular|similar|particular|primer|tercer)$/.test(first)) return "v";
+    if ((!CR.verbRe || CR.verbRe.test(it) || !D) && /^[a-záéíóúñü]+(ar|er|ir|ír)(se|lo|la|le)?$/.test(first) && !/^(mujer|ayer|lugar|hogar|mar|taller|bar|poder|deber|placer|alquiler|militar|familiar|popular|similar|particular|primer|tercer)$/.test(first)) return /se$/.test(first) ? "vr" : "v";
     var art = (R.vocab || {}).article;
     if (art && art.test(it)) return "n";
     if (/^[¡¿]/.test(es || "")) return "x";
@@ -981,6 +982,20 @@
 
   /* Las frases de conversación viven fuera del curso: cada repaso vuelve a
      generar su ejercicio, así la misma frase vuelve con otra forma. */
+  /* A check of a lesson comes back asking the same rule in another way (the
+     block's other questions, another of its examples), with the card of the
+     one that was missed. */
+  var COURSE = null;
+  function freshCheck(it) {
+    if (!it || it.src !== "lezione" || !Lez || !Lez.check || !COURSE || it.block == null) return it;
+    var w = (COURSE.weeks || [])[it.week - 1], b = w && w.lesson && (w.lesson.blocks || [])[it.block];
+    var q = b && Lez.check(b, Math.random, it.week, it);
+    if (!q) return it;
+    var c = {};
+    Object.keys(it).forEach(function (k) { c[k] = it[k]; });
+    c.prompt = q.prompt; c.stem = q.stem || ""; c.options = q.options; c.answer = q.answer; c.accept = [q.answer]; c.fig = q.fig;
+    return c;
+  }
   function reviewItem(map, id, opts) {
     if (map[id]) return map[id];
     if (id.indexOf("v:") === 0) return vocabItem(id.slice(2), opts && opts.state);
@@ -995,7 +1010,7 @@
     if (root.Trampas && id.indexOf("trampa:") === 0) return root.Trampas.reviewItem(id);   // Trampas del castellano (acento, género)
     // a rule: a new sentence with it; an item another module left (Engine.enqueue)
     if (root.Reglas && id.indexOf("r:") === 0) return root.Reglas.reviewItem(id, opts && opts.state);
-    if (root.Reglas && id.indexOf("own:") === 0) return root.Reglas.ownItem(opts && opts.state, id);
+    if (root.Reglas && id.indexOf("own:") === 0) return freshCheck(root.Reglas.ownItem(opts && opts.state, id));
     return null;
   }
 
@@ -1036,8 +1051,11 @@
       due.push({ id: id, due: card.due, pri: pri, maint: isMaint });
     });
     due.sort(function (a, b) { return a.pri - b.pri || a.due - b.due; });
-    var rules = 0, mio = 0;
+    var rules = 0, mio = 0, lez = 0;
     return due.filter(function (d) {
+      if (d.id.indexOf("own:lettura:") === 0) return false;
+      // the checks of a lesson: a few a day, the rest of the review is the language in use
+      if (d.id.indexOf("own:lez:") === 0 && ++lez > LEZ_A_DAY) return false;
       // the rules (a new sentence each) are a few a day too: they wait, they never pile up
       if (d.id.indexOf("r:") === 0 && d.pri > 0 && ++rules > RULES_A_DAY) return false;
       // your own sentences to correct (errores.js, «own:mio:»): a few a day, never a debt
@@ -1046,7 +1064,7 @@
       return ++maint <= MAINT_A_DAY;
     });
   }
-  var RULES_A_DAY = 4, MIO_A_DAY = 3;
+  var RULES_A_DAY = 4, MIO_A_DAY = 3, LEZ_A_DAY = 4;
 
   function buildReview(course, state, size, opts) {
     var map = (opts && opts.map) || itemsById(course);

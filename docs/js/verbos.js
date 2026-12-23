@@ -26,7 +26,7 @@
   function item(x, k, rnd) {
     var q = x.q[k], t = tiempo(q.t);
     return { id: "verb:" + x.v + ":" + k, src: "verbos", type: "choice", topic: "verbos", prompt: "¿Qué forma va? · " + x.v + ", " + x.es, stem: q.s,
-             options: mezcla(q.o, rnd), answer: q.a, accept: [q.a], note: (t ? "**" + t.n + ".** " : "") + q.why };
+             options: mezcla(q.o, rnd), answer: q.a, accept: [q.a], note: (t ? "**" + (D.enEspanol ? t.es.charAt(0).toUpperCase() + t.es.slice(1) : t.n) + ".** " : "") + q.why };
   }
   // The week a verb opens a tense: the one of the tense, or its own (x.desde: σηκώθηκα is taught after έγραψα).
   function desde(x, t) { return Math.max(x.week, (x.desde || {})[t.id] || t.week); }

@@ -2067,6 +2067,7 @@
       "<h1>" + ep.emoji + " " + esc(ep.title) + "</h1>" +
       '<p class="lead">' + (ep.area ? esc(ep.area) + " · " : ep.series === "flood" ? UI.series.flood + " · " + esc(ep.grammar) + " · " :
         ep.series === "settimana" ? UI.series.settimana + " · " + esc(ep.grammar) + " · " :
+        ep.series !== "martin" && ep.series !== "lunga" ? esc(UI.series[ep.series] || "") + (ep.grammar ? " · " + esc(ep.grammar) : "") + " · " :
         ep.series === "lunga" ? '<span lang="' + LG.tts + '">' + esc(ep.genre) + "</span> · " + esc(ep.grammar) + " · " : UI.series.main + " · episodio " + ep.n + " · ") +
         esc(ep.level) + "</p>" +
       (enh ? '<div class="note flood">🌊 Segunda lectura: <b>' + esc(ep.flood.es) + "</b> Mirá cada forma resaltada y preguntate por qué está así. " +
@@ -2087,7 +2088,7 @@
       (ep.flood && !enh ? '<button class="btn wide ghost" id="enh">🌊 Segunda lectura con la estructura resaltada</button>' : "") +
       (!state.reloj ? "" : '<p class="muted small speed-line">⏱️ El reloj corre desde que abriste el texto: cuando termines, tocá «Terminé». ' +
         (best ? "Tu mejor en este texto: <b>" + best + " palabras por minuto</b>." : "Cuenta si después entendiste el " + Letture.SPEED_MIN_PCT + " % o más.") + "</p>") +
-      (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide ghost" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas</button>' : "") +
+      (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide ghost" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas (' + Eligiendo.huecos(ep, state.unlocked || 1).length + ")</button>" : "") +
       '<button class="btn wide" id="lquiz">Terminé → preguntas y caza de formas</button>';
   }
 
@@ -2259,8 +2260,13 @@
     });
     app().querySelectorAll(".text:not(.hunt) .w").forEach(function (w) {
       if (w.classList.contains("gl") || w.classList.contains("mcg")) return;
-      if (w.dataset.why) w.onclick = function () { showGloss(w.dataset.cw); glossWhy(w); };
-      else if (w.onclick) w.onclick = null;      // the switch was turned off
+      if (w.dataset.why) { w.onclick = function () { showGloss(w.dataset.cw); glossWhy(w); }; return; }
+      // any word answers: what the dictionary of the course knows of it
+      w.onclick = function () {
+        var word = Letture.bare(w.textContent), x = null;
+        try { x = word && window.Referencia && Referencia.lookup ? Referencia.lookup(word, { week: state.unlocked || 1, max: 1 }) : null; } catch (e) { x = null; }
+        showGloss(word + " — " + (x && x.es ? x.es + (x.lemma && x.lemma !== x.term ? " (de " + x.lemma + ")" : "") : "no la tengo en el diccionario del curso"));
+      };
     });
   }
   function glossWhy(w) {
@@ -2839,7 +2845,16 @@
   function lesRule(q) {
     var b = les.w.lesson.blocks[q.block];
     if (!b) return "";
-    var r = b.r || b.warn || b.tip;
+    // the sentence of the block that speaks of this answer (its trap, its
+    // rule), not the whole paragraph; with none, the rule
+    if (q.why) return '<div class="note">' + mk(q.why) + "</div>";
+    var key = " " + Rivales.fold(String(q.answer)).replace(/[^a-z\u0370-\u03ff]+/g, " ").trim() + " ", best = null;
+    [b.warn, b.r, b.tip].concat(b.p || []).forEach(function (t) {
+      String(t || "").split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/).forEach(function (o) {
+        if (!best && key.trim().length > 1 && (o.split("*").length - 1) % 2 === 0 && (" " + Rivales.fold(o).replace(/[^a-z\u0370-\u03ff]+/g, " ") + " ").indexOf(key) >= 0) best = o;
+      });
+    });
+    var r = best || b.r || b.warn || b.tip;
     return r ? '<div class="note">📐 ' + mk(r) + "</div>" : "";
   }
 
@@ -3925,6 +3940,9 @@
     if (useful && DV && DV.far(given, [it.answer], d)) useful = false;
     if (useful && DV) DV.tidy(d);
     if (useful) recordError(d, given, { registro: itemRegister(it) });
+    // The exercise has its own why, written for this sentence: that one, and
+    // not the general one of the diagnosis («Magari, en plural»).
+    if (useful && it.note && !/^(\s*\*[^*]+\*\s*)?$/.test(it.note)) useful = false;
     // a sentence: vos / bien with the words that change; a word: the tag and the why
     var long = String(it.answer).trim().split(/\s+/).length > 1;
     settle(verdict, given, useful ? diagHtml(d, long) : chosenHtml(it, given, verdict));
@@ -5619,7 +5637,20 @@
       if (l.sent && l.sent[0] && !seen["s:" + l.sent[0]]) { seen["s:" + l.sent[0]] = 1; out.sents.push(l.sent); }
     });
     var wk = Object.keys(byWk).sort(function (a, b) { return byWk[b] - byWk[a]; })[0], w = wk && course.weeks[wk - 1];
-    if (w && (w.keys || []).length) out.rule = { week: w.week, title: w.title, key: w.keys[0] };
+    /* The rule of the block most of its items came from; with no block to
+       name, nothing is said (it used to be the first one of the week, always). */
+    var byB = {}, sure = null;
+    if (window.Porque && Porque.blockFor && round) (round.items || []).slice(0, round.n || 99).forEach(function (it) {
+      if (!it || it.src === "vocab" || it.src === "frasi" || it.src === "lettura") return;
+      var bl = null;
+      try { bl = Porque.blockFor(it, { course: course, unlocked: state.unlocked, week: view.week }); } catch (e) { bl = null; }
+      if (bl && bl.sure !== false) byB[bl.week + ":" + bl.i] = (byB[bl.week + ":" + bl.i] || 0) + 1;
+    });
+    sure = Object.keys(byB).sort(function (a, b) { return byB[b] - byB[a]; })[0];
+    if (sure && byB[sure] >= 2) {
+      var sw = course.weeks[+sure.split(":")[0] - 1], sb = sw && sw.lesson && sw.lesson.blocks[+sure.split(":")[1]];
+      if (sb && (sb.r || sb.h)) out.rule = { week: sw.week, title: sb.h || sw.title, key: String(sb.r || "").split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*])/)[0] };
+    }
     return out;
   }
   function sobSumHtml(lines) {
@@ -9423,7 +9454,8 @@
     done: function (n, of) { var was = state.crase; state.crase = { pct: Math.max(Math.round(n / of * 100), was ? was.pct : 0), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
   Eligiendo.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
     fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
-    done: function (ep, n, of) { state.eligiendo = state.eligiendo || {}; state.eligiendo[ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
+    done: function (ep, n, of) { state.eligiendo = state.eligiendo || {}; state.eligiendo[ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); },
+    next: function (ep) { startRound("lettura", ep.id); } });         // read and chosen: on to its questions
   // the library (buscador.js): what it opens is what the week opens
   if (window.Buscador) Buscador.attach({
     state: function () { return state; }, course: function () { return course; }, ui: function () { return UI; }, tts: function () { return LG.tts; },

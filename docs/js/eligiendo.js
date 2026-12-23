@@ -114,7 +114,7 @@
     all("[data-elw]", function (b) { b.onclick = function () { S.why = +b.getAttribute("data-elw"); again(); }; });
     var out = function () { S = null; H.leave(); }, q = function (s) { return document.querySelector(s); };
     if (q("#elback")) q("#elback").onclick = out;
-    if (q("#elfin")) q("#elfin").onclick = out;
+    if (q("#elfin")) q("#elfin").onclick = function () { S = null; if (H.next) H.next(ep); else H.leave(); };
   }
 
   var api = { huecos: huecos, propios: propios, sirve: sirve, render: render, wire: wire, parrafos: parrafos, MIN: MIN, attach: function (h) { H = h; } };

@@ -247,9 +247,7 @@ pack.LANGS.forEach(function (code) {
   }
   var rq = { id: "lettura:w-03:0", src: "lettura", ep: "w-03", type: "choice", prompt: "p", stem: "s", options: ["a", "b"], answer: "a", withText: true };
   R.afterAnswer(sl, rq, 0, { kind: "lettura" });
-  ok(!!sl.own["own:lettura:w-03:0"], tag + "una pregunta de lectura fallada vuelve con su texto");
-  R.afterAnswer(sl, R.ownItem(sl, "own:lettura:w-03:0"), 0, { kind: "review" });
-  ok(!sl.own["own:own:lettura:w-03:0"] && sl.cards["own:lettura:w-03:0"].seen >= 1, tag + "y al repasarla se reprograma (sin copias)");
+  ok(!sl.own["own:lettura:w-03:0"], tag + "una pregunta de lectura fallada no vuelve: días después pide recordar un texto");
   sl.errLog = [{ cat: "x", g: "io sono andato", e: "sono andata", at: Date.now(), l: "Concordancia", x: "El participio concuerda." }];
   var cl = B.clinicaSession(sl, 12);
   ok(cl.length && cl[0].type === "card" && /errores de esta semana/.test(cl[0].prompt), tag + "la Clínica abre con tus errores de esta semana");

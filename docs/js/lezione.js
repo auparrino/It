@@ -330,7 +330,7 @@
     var rows = t.rows.map(function (r) { return r.slice(0, n / 2); })
       .concat(t.rows.map(function (r) { return r.slice(n / 2); }))
       .filter(function (r) { return r.some(function (c) { return strip(c); }); });
-    return { head: h.slice(0, n / 2), rows: rows };
+    return { head: h.slice(0, n / 2), rows: rows, all: rows };
   }
   // A table that is a list («1 um», «12 doze», «30 trinta»): every cell a
   // number and its word.  «¿Cómo se escribe 12?»
@@ -432,7 +432,9 @@
       // Another row with the same label is another right answer («neutro →
       // sujeto»: το ψωμί, το κρασί); a dash asks nothing.
       if (!/[a-zß-ÿ\u0370-\u03ff\d]/i.test(rowLabel)) continue;
-      if (!p.rev && t.rows.some(function (x, i) { return i !== p.ri && fold(strip(x[0])) === fold(rowLabel); })) continue;
+      if (!p.rev && (t.all || t.rows).filter(function (x) { return fold(strip(x[0])) === fold(rowLabel); }).length > 1) continue;
+      // a cognate is read, not known («aprire un conto → abrir una cuenta»)
+      if (!p.rev && SPANISH_COL.test(colLabel) && kin(rowLabel, p.cell)) continue;
       if (p.rev && t.rows.some(function (x, i) { return i !== p.ri && fold(strip(x[p.c])) === fold(p.cell); })) continue;
       // The Spanish of a table (or its nuance) is the one of the form beside
       // it («das Unglück → la desgracia»), not always of the first column:
@@ -515,6 +517,16 @@
     return uniq(out).sort(function (a, b2) { return b2.length - a.length; });
   }
 
+  // Another check of the same block, not the one given (the review).
+  function check(b, rnd, week, not) {
+    var av = {}, k = not && qkey(not);
+    if (k) av[k] = 1;
+    var qs = (b.q || []).concat(b.qq || []).filter(function (q) { return qkey(q) !== k; });
+    var h = qs.length ? qs[Math.floor(rnd() * qs.length)] : null;
+    if (h) return { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer, options: shuffle(h.options.slice(), rnd), fig: h.fig };
+    return gapQuestion(b, rnd, week, av);
+  }
+
   function qkey(q) { return q.prompt + "|" + (q.stem || "") + "|" + q.answer; }
 
   /* «¿Qué notás?»: before the rule, a few examples with the form marked and
@@ -566,7 +578,7 @@
           if (n > 1 && c < n - 1) {
             // one of the block's own checks, while there is another left for the end
             var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; }).length;
-            var cq = left > 1 ? handQuestion(b, rnd, asked) : tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to) } }, rnd, asked, week);
+            var cq = left > 1 ? handQuestion(b, rnd, asked) : tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
             if (cq) { cq.block = i; ask(cq); }
           }
         }
@@ -609,7 +621,7 @@
     return out;
   }
 
-  var api = { steps: steps, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
+  var api = { steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Lezione = api;
 })(this);

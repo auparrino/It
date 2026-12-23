@@ -22,6 +22,7 @@
   "use strict";
   root.VERBOS_DATA = {
     personas: ["εγώ", "εσύ", "αυτός/αυτή", "εμείς", "εσείς", "αυτοί"],
+    enEspanol: true,       // en la corrección, el tiempo con su nombre en castellano
     tiempos: [
       { id: "pres", n: "ενεστώτας", es: "presente", week: 2, para: "Lo que hacés ahora o siempre: «escribo» y también «estoy escribiendo»." },
       { id: "na1", n: "υποτακτική: να γράψω", es: "subjuntivo, una vez", week: 11, para: "Después de *θέλω, μπορώ, πρέπει…*, para algo que se hace una vez, entero: «quiero escribir»." },

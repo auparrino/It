@@ -29,6 +29,10 @@
   var Frasi = root.Frasi || (typeof require === "function" ? require("./frasi.js") : null);
   var CV = root.VociCV || req("./voci_cv_data.js");
 
+  /* The pairs that can be asked: two words written the same («botte / botte»)
+     make two equal buttons, and in much of Italy they sound the same too. */
+  var PAIRS = ((Data && Data.PAIRS) || []).filter(function (p) { return !p.written || p.written[0] !== p.written[1]; });
+
   function shuffle(a, rnd) {
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -150,7 +154,7 @@
     opts = opts || {};
     var cards = (state && state.cards) || {}, wk = week || 1, k = Math.floor(Math.random() * 9), out = [];
     if (!Data) return out;
-    var pairs = dueFirst(Data.PAIRS.filter(function (p) { return p.week <= wk; }), cards);
+    var pairs = dueFirst(PAIRS.filter(function (p) { return p.week <= wk; }), cards);
     // repartir las categorías: como mucho tres de la misma por sesión
     var byCat = {}, chosen = [];
     pairs.forEach(function (p) {
@@ -175,7 +179,7 @@
   function randomItem(state, week) {
     if (!Data) return null;
     var wk = week || 1, cards = (state && state.cards) || {};
-    var pool = Data.PAIRS.filter(function (p) { return p.week <= wk; });
+    var pool = PAIRS.filter(function (p) { return p.week <= wk; });
     if (!pool.length) return null;
     var p = dueFirst(pool, cards)[0];
     return Math.random() < 0.7 ? pairItem(p, Math.floor(Math.random() * 9))
@@ -184,7 +188,7 @@
 
   function progress(week, cards) {
     if (!Data) return { seen: 0, total: 0 };
-    var all = Data.PAIRS.filter(function (p) { return p.week <= (week || 1); });
+    var all = PAIRS.filter(function (p) { return p.week <= (week || 1); });
     return { total: all.length, seen: all.filter(function (p) { return cards["suoni:" + p.id]; }).length };
   }
 

@@ -39,7 +39,24 @@
   // The uses already explained by that week.
   function usos(d, week) { return d.usos.filter(function (u) { return (u.week || d.week) <= (week || 1); }); }
 
+  /* The round of a card: its own questions and, among them, some of its
+     rivals' (the cards whose questions offer this one, or that this one
+     offers): with only «da» to answer, the third one asks nothing. */
   function items(p, week, rnd) {
+    var d = byId(p);
+    if (!d) return [];
+    var own = propias(p, week, rnd), wk = week || 1, n = own.length > 6 ? 4 : 3;
+    var riv = mezcla([].concat.apply([], L.filter(function (o) {
+      return o !== d && o.week <= wk && (o.q.some(function (q) { return q.o.some(function (x) { return es(p, x); }); }) || own.some(function (it) { return it.options.some(function (x) { return es(o.p, x); }); }));
+    }).map(function (o) { return propias(o.p, wk, rnd).filter(function (it) { return !es(p, it.answer); }).slice(0, 2); })), rnd).slice(0, n);
+    return riv.length < 2 ? own : mezcla(own.slice(0, 7).concat(riv), rnd);
+  }
+  // Is this form the preposition of that card, alone or joined (dal → da)?
+  function es(p, form) {
+    var f = String(form).toLowerCase().split(/\s+/)[0], j = JUNTA[f];
+    return j ? j.p === p : String(p).toLowerCase().split(/[\s,\/]+/).indexOf(f) >= 0;
+  }
+  function propias(p, week, rnd) {
     var d = byId(p);
     if (!d) return [];
     return mezcla(d.q.map(function (q, k) { return { q: q, k: k }; }).filter(function (x) { var u = d.usos[x.q.u]; return !u || (u.week || d.week) <= (week || 1); }), rnd).map(function (x) {
