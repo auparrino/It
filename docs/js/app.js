@@ -3180,7 +3180,8 @@
   var DOMINA_GATE = 5;
 
   function nextMission(w) {
-    return weekPlan(w).filter(function (x) { return !x.done; })[0] || null;
+    var left = weekPlan(w).filter(function (x) { return !x.done; });
+    return left.filter(function (x) { return !x.opt; })[0] || left[0] || null;   // what the week asks, before what it offers
   }
 
   /* The next week opens when every mission of this one is done: the
@@ -4782,7 +4783,9 @@
     round.xp += gained;
     Engine.addStrand(state, strandOf(it, round.kind), gained);
     round.log.push({ id: it.id, verdict: verdict, given: given, answer: it.answer, retry: !!it.retry,
-                     novel: !!it.novel, fixed: !!opts.fixed, skill: it.skill || "", old: !!it.old || oldRule,
+                     novel: !!it.novel, fixed: !!opts.fixed, skill: it.skill || "",
+                     // (Dominala asks for the rules of an old week on purpose: there, only the ones brought from before)
+                     old: !!it.old || oldRule && round.kind !== "domina",
                      rule: it.rule || "",
                      es: it.frase ? it.frase.es : "", stem: it.stem || "", prompt: it.prompt || "",
                      // for «Hoy sumaste» (modo sobrio): where it came from, a word that was new,
@@ -4815,7 +4818,7 @@
     // The ladder inside the round: recognised right and quick → the next of
     // the same rule written; written and missed → the next with options.
     var recogFast = q === 2 && !!it.recog;   // recognised right (no clock): the next one, written
-    if (window.Reglas && round.kind !== "boss" && round.kind !== "domina" && round.kind !== "esame") Reglas.adaptNext(round, it, q, recogFast);
+    if (window.Reglas && round.kind !== "boss" && round.kind !== "domina" && round.kind !== "esame" && round.kind !== "practica") Reglas.adaptNext(round, it, q, recogFast);
     // Productive practice of the week's own rule, day by day (a rule is a
     // card of its own: three days of writing it right consolidate it).
     if (q === 2 && !it.recog && !it.options && !it.frase && it.src !== "coniugatore" && it.src !== "vocab" &&
@@ -5369,7 +5372,8 @@
       dws.domBest = Math.max(dws.domBest || 0, dp);
       pct = dp;                                  // one number on the screen: the one that decides
       // (the short attempt has fewer than 20 questions: all of them count)
-      var domN = round.items.filter(function (x) { return !x.old; }).length;
+      // nor the ones that come back at the end: `firsts` leaves them out too
+      var domN = round.items.filter(function (x) { return !x.old && !x.retry; }).length;
       if (dp >= 85 && firsts.length >= Math.min(20, domN)) {
         if (!dws.dominated) gain(60);
         dws.dominated = true; dws.domPct = Math.max(dws.domPct || 0, dp);
@@ -5679,7 +5683,7 @@
       }).join("") + (s.words.length > 5 ? '<span class="muted">y ' + (s.words.length - 5) + " más</span>" : "") + "</span>");
     if (s.rule) lines.push("<b>📐 Una regla practicada</b>" +
       '<span class="muted small">semana ' + s.rule.week + ' · <span lang="' + lang + '">' + esc(s.rule.title) + "</span></span><span>" + mk(s.rule.key) + "</span>");
-    if (s.sents.length) lines.push("<b>✍️ " + (s.sents.length === 1 ? "Una oración escrita por vos" : s.sents.length + " oraciones escritas por vos") + "</b>" +
+    if (s.sents.length) lines.push("<b>✍️ " + (s.sents.length === 1 ? "Una oración que te salió" : s.sents.length + " oraciones que te salieron") + "</b>" +
       s.sents.slice(0, 2).map(function (x) {
         return '<span class="sum-sent"><span lang="' + lang + '">' + esc(x[0]) + "</span>" + (x[1] ? '<small class="muted">' + esc(x[1]) + "</small>" : "") + "</span>";
       }).join(""));

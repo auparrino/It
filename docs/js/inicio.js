@@ -111,10 +111,10 @@
     return dots(3) + '<h1 class="onb-h">Cómo funciona</h1>' +
       '<div class="card onb"><h2>Una semana, un tema</h2>' +
       '<p class="muted">Cada semana tiene su gramática y sus palabras. El camino es siempre el mismo:</p>' +
-      '<ol class="onb-week"><li>📘 la lección, en pasos cortos</li><li>📚 las palabras</li><li>🎯 entrenar hasta 20 respuestas bien</li>' +
-      ((U.partial || {}).weekSteps || "<li>✍️ un texto tuyo</li><li>💬 frases para usar</li><li>📖 una lectura</li>") +
+      '<ol class="onb-week"><li>📘 la lección, en pasos cortos</li><li>📚 las palabras</li><li>🎯 la práctica, en tres rondas: elegir, escribir y mezclar</li>' +
+      ((U.partial || {}).weekSteps || "<li>⚔️ un duelo entre dos formas parecidas</li><li>📖 una lectura</li>") +
       "<li>🏆 «Dominala»: una sesión que muestra que la sabés</li></ol>" +
-      '<p class="muted small">Cuando terminás las misiones se abre la semana siguiente.</p></div>' +
+      '<p class="muted small">Eso es lo que pide la semana. Lo demás (escribir, frases, escuchas) está más abajo y es opcional.</p></div>' +
       '<div class="card onb"><h2>Las ' + (tabs.length === 3 ? "tres" : tabs.length) + ' pestañas</h2><ul class="onb-tabs">' +
       tabs.map(function (t) { return "<li><span>" + (root.Iconos ? root.Iconos.svg({ oggi: "camino", biblio: "biblio", io: "yo" }[t[0]], 26) : t[1]) + "</span><span><b>" + esc(t[2]) + "</b> · " + (TAB[t[0]] || "") + "</span></li>"; }).join("") + "</ul></div>" +
       '<p class="muted onb-start">' + esc(start) + "</p>" +

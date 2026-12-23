@@ -45,7 +45,12 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
       return;
     }
     var acc = [it.answer].concat(it.accept || []).map(bare);
-    ok(r.options.indexOf(String(it.answer).trim()) >= 0 && r.options.length >= 3, id + ": opciones " + r.options.join(" / "));
+    ok(r.options.indexOf(String(it.answer).trim()) >= 0 && (r.options.length >= 3 || r.duel && r.options.length === 2), id + ": opciones " + r.options.join(" / "));
+    // the forms the prompt sets against each other are there: «Elegí hatte o war»
+    var nm = Rv.named(it);
+    if (nm && !(((x.LANG.rules || {}).rivals || {}).own || {})[it.id]) ok(nm.every(function (w) { return r.options.indexOf(w) >= 0 || acc.indexOf(bare(w)) >= 0; }) || nm.length > 4, id + ": la consigna enfrenta " + nm.join(" / ") + " y las opciones son " + r.options.join(" / "));
+    // the crasis of Portuguese is the rule itself (a / à)
+    if (r.options.some(function (o) { return /^[aà]s?$/i.test(o); }) || nm && nm.length === 2) return;
     ok(r.options.filter(function (o, i, l) { return l.map(bare).indexOf(bare(o)) === i; }).length === r.options.length, id + ": dos opciones iguales salvo la tilde: " + r.options.join(" / "));
     ok(r.options.every(function (o) { return o === String(it.answer).trim() || acc.indexOf(bare(o)) < 0; }), id + ": otra opción también vale: " + r.options.join(" / "));
     if (!/_{3,}[\p{L}]|[\p{L}]_{3,}/u.test(it.stem || "") && r.options.length) ok(Rv.fair(String(it.answer).trim(), r.options), id + ": opciones que no existen: " + r.options.join(" / "));

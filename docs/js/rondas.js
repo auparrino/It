@@ -19,7 +19,7 @@
   var LISTA = [
     { id: "elegir", n: 10, name: "Elegir", para: "distinguir formas parecidas" },
     { id: "escribir", n: 8, name: "Escribir", para: "las mismas reglas, sin opciones" },
-    { id: "mezclar", n: 10, name: "Mezclar", para: "con lo de otras semanas, sin decirte qué regla toca" }
+    { id: "mezclar", n: 10, name: "Mezclar", para: "esta semana junto con las anteriores" }
   ];
   var PASA = 60;
   var WRITE = { cloze: 1, translate: 1, conjugate: 1, plural: 1, numbers: 1, qa: 1, typed: 1, fixerr: 1, combina: 1, dictation: 1 };

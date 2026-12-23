@@ -353,7 +353,14 @@
       alike: [["este", "esse"], ["esta", "essa"], ["estes", "esses"], ["estas", "essas"], ["isto", "isso"]],
       gender: [["o", "a"], ["os", "as"], ["or", "ora"], ["ores", "oras"]], me: /(^|[^a-zà-ÿ])(sou|estou|somos|estamos|era|estava|fui|fiquei|ficamos|fico|ando|você|vocês|a gente|obrigad[oa])([^a-zà-ÿ]|$)/,
       endings: ["ões", "ães", "ãos", "oes", "aes", "aos", "mente", "as", "os", "es", "ns", "is", "a", "o", "e", "s", "m", "l"],
-      // tiempos que en una oración suelta pueden estar bien los dos
+      pairs: [["por", "para"], ["em", "a"], ["mas", "mais"], ["muito", "muita", "muitos", "muitas"], ["bem", "bom"], ["mal", "mau"], ["tudo", "todo", "toda"], ["o", "lhe"], ["onde", "aonde"], ["ainda", "já"], ["nem", "não"], ["porque", "por que"], ["à", "a", "ao"], ["às", "as", "aos"]],
+      versus: { subjPresente: ["presente"], subjImperfeito: ["condicional", "presente"], subjFuturo: ["condicional"], presente: ["subjPresente", "subjImperfeito"], condicional: ["subjImperfeito"], imperfeito: ["subjImperfeito"], perfeito: ["subjImperfeito"], futuro: ["subjImperfeito"] },
+      sub: /(^|[^a-zà-ÿ])(que|se|quem|onde|qual|como|quando|enquanto|embora|caso)([^a-zà-ÿ]|$)/,
+      anchor: [[/(^|\s)(ontem|anteontem|(ano|mês|semana|verão) passad[oa]|(anos|meses|dias|semanas) atrás|quando (era|eu era) (criança|pequen[oa]))(\s|[.,;:!?]|$)/, ["presente", "futuro"]],
+        [/(^|\s)(amanhã|(ano|mês|semana|verão) que vem|próxim[oa] (ano|mês|semana))(\s|[.,;:!?]|$)/, ["perfeito", "imperfeito"]],
+        [/(^|\s)(agora|neste momento)(\s|[.,;:!?]|$)/, ["imperfeito", "condicional"]]],
+      open: /^[^a-zà-ÿ]*((não|mas|e|hoje|amanhã|ontem) )?_{3,}/i,
+      // tiempos que se toman uno por otro, y en una oración suelta pueden estar bien los dos
       swap: { presente: ["futuro"], futuro: ["presente"], imperfeito: ["perfeito", "condicional", "maisQuePerfeito"], perfeito: ["imperfeito", "maisQuePerfeito"],
               condicional: ["imperfeito", "futuro"], maisQuePerfeito: ["perfeito", "imperfeito"], infPessoal: ["subjFuturo"], subjFuturo: ["infPessoal"] },
       tenseWords: /presente|perfeito|futuro|condicional|subj|imperativ|ger[uú]ndio|partic[ií]pi|infinitiv|pretérito|imperfecto/i

@@ -357,7 +357,10 @@
     if (own) copy = own;
     else {
       if (/^(translate|qa|typed)$/.test(it.type)) copy = Rv.build(it, o);
-      if (copy) copy.prompt = TX.buildQ || "Armá la frase. Sobran piezas: elegí la forma justa.";
+      // a translation is built from the sentence on the screen; anything else
+      // keeps what it asks («Pasá al passato prossimo», «Te dicen: Vai a Roma?»)
+      if (copy) copy.prompt = it.type === "translate" ? TX.buildQ || "Armá la frase. Sobran piezas: elegí la forma justa."
+        : String(it.prompt || "").replace(/\s+$/, "") + " " + (TX.spare || "Armala con las piezas: sobran algunas.");
       else {
         copy = Rv.choice(it, o);
         if (!copy) return null;
@@ -380,7 +383,9 @@
       if (!q || /(…|\.\.\.)$/.test(q) || opts.some(function (x) { return norm(x) === norm(q); })) return;
       if (Rv.allReal(q)) opts.push(q);
     });
-    if (opts.length < 3 || !opts.some(function (x) { return norm(x) === norm(answer); })) return null;
+    // two, only when the prompt sets one against the other: «o» u «ho»
+    var duel = opts.length === 2 && /«[^»]{1,20}»[^«»]{0,25}\s(o|u|ou|oppure)\s+«[^»]{1,20}»/.test(it.prompt || "");
+    if (opts.length < 3 && !duel || !opts.some(function (x) { return norm(x) === norm(answer); })) return null;
     var c = {};
     Object.keys(it).forEach(function (k) { c[k] = it[k]; });
     c.type = "choice"; c.orig = it.type; c.recog = true; c.otherAnswers = [];

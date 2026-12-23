@@ -83,8 +83,8 @@
     var base = MAP && MAP[it.id], r = null;
     if (base || /^b:(gap|tr|err):/.test(it.id)) {
       var b = null;
-      try { b = root.Porque.blockFor(base || it, { course: COURSE, week: base ? base.week : undefined, unlocked: 52 }); } catch (e) { b = null; }
-      if (b && (base || b.sure)) r = "r:" + b.week + ":" + b.i;
+      try { b = root.Porque.blockFor(base || it, { course: COURSE, week: base ? base.week : undefined, unlocked: base ? base.week : 52 }); } catch (e) { b = null; }
+      if (b && b.sure) r = "r:" + b.week + ":" + b.i;
     }
     RULE[it.id] = r;
     return r;

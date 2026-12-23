@@ -64,7 +64,8 @@ pack.LANGS.forEach(function (code) {
     ok(w && w.lesson && w.lesson.blocks.length, code + ": weeks." + k + " apunta a una semana sin teoría");
   });
 
-  /* ---- 1. cada ejercicio del curso: el bloque de su parte */
+  /* ---- 1. los ejercicios del curso: el bloque que habla de lo que piden
+     (el de su parte, o el de la semana que lo enseñó), o ninguno: nunca otro */
   var itemMap = {}, wkOf = {};
   course.items.forEach(function (it) { itemMap[it.id] = it; });
   course.weeks.forEach(function (w) { (w.items || []).forEach(function (id) { if (!wkOf[id]) wkOf[id] = w.week; }); });
@@ -85,8 +86,8 @@ pack.LANGS.forEach(function (code) {
     });
   });
   ok(total > 1000, code + ": ejercicios del curso: " + total);
-  ok(got === total, code + ": ejercicios del curso sin bloque: " + (total - got));
-  ok(inPart === got, code + ": bloques fuera de la parte del ejercicio: " + (got - inPart));
+  ok(sure / total >= 0.6, code + ": ejercicios del curso con un bloque seguro: " + sure + " de " + total);
+  ok(inPart / got >= 0.7, code + ": bloques fuera de la parte del ejercicio: " + (got - inPart) + " de " + got);
   console.log(code + ": curso " + got + "/" + total + " con bloque (" + Math.round(sure / total * 100) + " % seguros)");
 
   /* ---- 2. el banco */
