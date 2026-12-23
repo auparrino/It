@@ -92,6 +92,15 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
   });
   ok(many < 50 || Math.max.apply(null, place) / many < 0.42, code + ": la correcta cae siempre en el mismo lugar: " + place.join(" / "));
 
+  /* 2c. The right answer does not give itself away by being the only long one. */
+  var largas = [];
+  course.items.forEach(function (it) {
+    if (!it.options || it.options.length < 3 || !/^(choice|scopri)$/.test(it.type)) return;
+    var L = it.options.map(function (o) { return o.length; }), top = Math.max.apply(null, L), rest = L.filter(function (n) { return n !== top; });
+    if (top >= 18 && it.answer.length === top && rest.length === L.length - 1 && top >= 1.25 * rest.reduce(function (p, n) { return p + n; }, 0) / rest.length) largas.push(it.id);
+  });
+  ok(largas.length <= 5, code + ": la buena se nota por larga en " + largas.length + ": " + largas.slice(0, 8).join(", "));
+
   /* 3. The lessons: the gap questions among real forms. */
   var gaps = 0;
   course.weeks.forEach(function (w) {

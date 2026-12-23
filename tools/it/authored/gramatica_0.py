@@ -354,16 +354,16 @@ tr(26, NEG, "No te preocupes por mí.",
 # ===========================================================================
 REL = "tempi del racconto"
 PQ = "¿Por qué está en ese tiempo?"
-OPT_PS = "Presente histórico: la biografía cuenta el pasado en presente."
+OPT_PS = "Presente histórico: cuenta el pasado en presente."
 
 ch(48, REL, "«Nel 1265 nasce a Firenze Dante Alighieri.» (de una biografía)",
-   [OPT_PS, "Es un error: tendría que ir en passato remoto.", "Habla de algo que pasa ahora."], OPT_PS,
+   [OPT_PS, "Es un error: tendría que ir en passato remoto.", "Presente de costumbre: algo que pasa todos los años."], OPT_PS,
    "Biografías, efemérides y manuales cuentan el pasado en presente, como el castellano "
    "(«Dante nace en 1265»). No es un error: es otro registro.", prompt=PQ)
 ch(48, REL, "«Alle 7 il treno lasciava la stazione; dieci minuti dopo si fermava in galleria.» (crónica de un diario)",
    ["Imperfetto de crónica: hechos puntuales contados como escena.",
     "Imperfetto de hábito: el tren lo hacía todos los días.",
-    "Imperfetto de cortesía."],
+    "Imperfetto de cortesía: el cronista suaviza lo que afirma."],
    "Imperfetto de crónica: hechos puntuales contados como escena.",
    "La prensa usa el *imperfetto narrativo* para hechos puntuales (*si fermava* = se detuvo). "
    "No es un hábito: lo dicen las horas exactas. Reconocelo; vos escribí *si è fermato*.", prompt=PQ)

@@ -165,27 +165,27 @@ ch(6, 2, SG, "A Ana gosta do João.", ["A Ana le gusta João.", "A João le gust
 
 # ------------------------------------------------- rechazar con atenuación
 ch(6, 2, PR, "Bia te invita a la playa y no podés. ¿Qué suena más amable en Brasil?",
-   ["Ah, que pena! Hoje não dá, mas fica pra próxima, tá?", "Não posso.", "Não quero, obrigado."],
+   ["Ah, que pena! Hoje não dá, mas fica pra próxima, tá?", "Não posso, tenho outra coisa pra fazer. Tchau.", "Não quero, obrigado. Eu não gosto muito de praia."],
    "Ah, que pena! Hoje não dá, mas fica pra próxima, tá?",
    "Un no seco suena brusco en Brasil. Lamentá (que pena), decí que no podés (hoje não dá) y dejá la puerta abierta (fica pra próxima).",
    "pragmatica")
 ch(8, 3, PR, "Te invitan a un churrasco el domingo y no podés. ¿Qué decís para no sonar brusco?",
-   ["Ah, que pena! Acho que não vai dar, mas fica pra próxima!", "Não vou.", "Não, obrigado."],
+   ["Ah, que pena! Acho que não vai dar, mas fica pra próxima!", "Não vou, não. Domingo eu quero descansar em casa.", "Não, obrigado. No domingo eu não posso. Tchau!"],
    "Ah, que pena! Acho que não vai dar, mas fica pra próxima!",
    "Acho que não vai dar suaviza el no: «me parece que no va a poder ser». Não vou suena a que no querés ir.",
    "pragmatica")
 ch(8, 3, PR, "Un compañero de trabajo: —Vamos tomar um chope depois do trabalho? Hoy no podés.",
-   ["Poxa, hoje não dá… Amanhã pode ser?", "Não posso. Tchau.", "Não gosto de chope."],
+   ["Poxa, hoje não dá… Amanhã pode ser?", "Não posso. Hoje eu tenho aula. Tchau.", "Não, obrigado. Não gosto de chope."],
    "Poxa, hoje não dá… Amanhã pode ser?",
    "Poxa marca la lástima y la contrapropuesta (amanhã pode ser?) muestra que el no es por hoy, no por él.",
    "pragmatica")
 ch(12, 3, PR, "Tu vecina te invita a un cafezinho y estás apurado.",
-   ["Ah, que pena, agora não vai dar: tô com pressa! Mas fica pra próxima, tá?", "Não, obrigado. Não tenho tempo.", "Agora não. Tchau."],
+   ["Ah, que pena, agora não vai dar: tô com pressa! Mas fica pra próxima, tá?", "Não, obrigado. Agora eu não tenho tempo, tenho muita coisa pra fazer.", "Agora não, tô com pressa. Fica pra outra pessoa. Tchau!"],
    "Ah, que pena, agora não vai dar: tô com pressa! Mas fica pra próxima, tá?",
    "El rechazo brasileño lamenta, explica y deja la puerta abierta. Las otras dos son correctas, pero suenan secas.",
    "pragmatica")
 ch(12, 3, PR, "Un amigo te invita a la playa el domingo, pero querés quedarte en casa.",
-   ["Poxa, domingo não vai dar… Mas a gente marca outro dia, tá?", "Não gosto de praia.", "Não vou, não."],
+   ["Poxa, domingo não vai dar… Mas a gente marca outro dia, tá?", "Não, obrigado. Eu não gosto de praia cheia no domingo.", "Não vou, não. Domingo eu quero é ficar em casa."],
    "Poxa, domingo não vai dar… Mas a gente marca outro dia, tá?",
    "Aunque el motivo sea que no tenés ganas, lo habitual en Brasil es decir que no va a dar y proponer otro día: a gente marca outro dia.",
    "pragmatica")

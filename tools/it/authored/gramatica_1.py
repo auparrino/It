@@ -102,8 +102,8 @@ NOT = ("En la prensa, el condizionale presenta un dato **no confirmado**: el per
 
 ch(35, T_NOT, "«Secondo l'ANSA, il sindaco si sarebbe dimesso.» ¿Qué dice el periodista?",
    ["Parece que el intendente renunció, pero no está confirmado.",
-    "El intendente renunció: es seguro.",
-    "El intendente va a renunciar."],
+    "El intendente renunció, y la agencia lo da por seguro.",
+    "El intendente va a renunciar, pero no dijo cuándo."],
    "Parece que el intendente renunció, pero no está confirmado.",
    NOT + " *Si sarebbe dimesso* es condizionale passato: un hecho pasado sin confirmar.",
    prompt="Leé el titular.")
@@ -123,10 +123,10 @@ cz(38, T_NOT, "Completá como en un diario: el dato no está confirmado.",
    NOT + " Hecho pasado sin confirmar: condizionale passato, con *essere* porque *fuggire* es de "
    "movimiento: *sarebbe fuggito*.")
 ch(47, T_NOT, "«Secondo le prime stime, il PIL crescerebbe dell'1%.» ¿Qué quiere decir?",
-   ["Según las primeras estimaciones, el PBI crecería un 1% (no es seguro).",
+   ["Según las primeras estimaciones, el PBI crecería un 1%.",
     "Según las primeras estimaciones, el PBI creció un 1%.",
     "Si el PBI creciera un 1%, sería una buena estimación."],
-   "Según las primeras estimaciones, el PBI crecería un 1% (no es seguro).",
+   "Según las primeras estimaciones, el PBI crecería un 1%.",
    NOT + " En la prensa económica es constante: *crescerebbe*, *ammonterebbe*, *sarebbe pari a*.",
    prompt="Leé la noticia.")
 tr(47, T_NOT, "Según la prensa, la empresa habría cerrado dos fábricas.",

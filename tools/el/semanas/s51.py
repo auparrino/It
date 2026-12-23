@@ -316,7 +316,7 @@ WEEK = {
         cz(0, "Completá: «La corrupción es sin duda uno de los mayores problemas».", "Η διαφθορά είναι ___ ένα από τα μεγαλύτερα προβλήματα.", "αναμφίβολα",
            note="*αναμφίβολα* es «sin duda»: *αν-* (sin; es la *α-* privativa, que delante de vocal se vuelve *αν-*) + *αμφιβολία* (la duda, semana 41). Remarca lo que decís."),
         ch(0, "¿Qué texto empieza así?", "Κύριε Διευθυντά, με αφορμή το άρθρο σας της Κυριακής, θα ήθελα να σχολιάσω το θέμα της αποχής.", "una carta al director de un diario",
-           ["una carta al director de un diario", "una reseña de un libro", "un ensayo escolar"],
+           ["una carta al director de un diario", "una reseña de un libro nuevo", "un ensayo escolar sobre la abstención"],
            "*Κύριε Διευθυντά,* es la fórmula de la *επιστολή* a un diario; la primera frase dice por qué escribís (*με αφορμή…*)."),
         ch(0, "Elegí la palabra: «Leí una reseña positiva de su nueva novela».", "Διάβασα μια θετική ___ για το καινούργιο του μυθιστόρημα.", "βιβλιοκριτική",
            ["βιβλιοκριτική", "επιστολή", "παρένθεση"],

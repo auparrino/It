@@ -121,7 +121,7 @@ cl(W, 2, "— Você fala inglês? — ___. (que no, con el verbo)", "Não falo",
    "también se oye *falo não* o *não falo não*, con el *não* al final (semana 20).",
    ["Não falo, não", "Não falo não", "Falo não", "Eu não falo"])
 ch(W, 1, "«Fala português muito bem.» Sin más contexto, ¿quién habla portugués?",
-   ["No se sabe: él, ella, vos o nosotros (a gente)", "Él", "Vos"],
+   ["No se sabe: él, ella, vos o nosotros (a gente)", "Solo él o ella: con vos sería «falas»", "Solo vos: con él o ella sería «falam»"],
    "No se sabe: él, ella, vos o nosotros (a gente)",
    "*fala* sirve para *ele, ela, você* y *a gente*: cuatro sujetos con la misma forma. Por eso "
    "en Brasil el sujeto se dice (*ela fala, você fala*) mucho más que en castellano, donde "
@@ -413,7 +413,7 @@ tr(W, 0, "¿Qué es lo que pasó? (con «é que», como en el habla)",
    "é que aconteceu?* Rápido se reduce a *que que aconteceu?* Lo que no va es «o que é o que».",
    prompt=TRC)
 ch(W, 2, "«Disse que vai.» Sin más contexto, ¿quién va?",
-   ["No se sabe: él, ella, vos o nosotros (a gente)", "Él", "Vos"],
+   ["No se sabe: él, ella, vos o nosotros (a gente)", "Solo él o ella: con vos sería «vais»", "El mismo que lo dijo: si no, sería «vão»"],
    "No se sabe: él, ella, vos o nosotros (a gente)",
    "*Vai* es la forma de *ele, ela, você* y *a gente*: sin pronombre, nadie sabe quién va. Por "
    "eso el brasileño dice *ele disse que ela vai*: el sujeto que el castellano calla, el "

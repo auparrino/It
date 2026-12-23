@@ -310,7 +310,7 @@ WEEK = {
         # parte 2 — planes de viaje (40-52) y repaso (53-56)
         ch(2, "¿Qué significa?", "Το πλοίο φεύγει στις έξι.", "El barco sale a las seis.", ["El barco sale a las seis.", "El barco llega a las seis.", "El barco vuelve a las seis."], "*φεύγω* es irse, salir. «Volver» es *γυρίζω*."),
         ch(2, "Elegí el futuro de *φεύγω*.", "Μεθαύριο εμείς ___ για την Κρήτη.", "θα φύγουμε", ["θα φύγουμε", "θα φεύξουμε", "θα φύγουν"], "*φεύγω* tiene tema irregular: *φύγω*. Nosotros: *θα φύγουμε*."),
-        ch(2, "¿Qué significa?", "Του χρόνου θα ταξιδέψουμε στην Αργεντινή.", "El año que viene vamos a viajar a la Argentina.", ["El año que viene vamos a viajar a la Argentina.", "Este año viajamos a la Argentina.", "Todos los años viajamos a la Argentina."], "*του χρόνου* es una fórmula fija: «el año que viene»."),
+        ch(2, "¿Qué significa?", "Του χρόνου θα ταξιδέψουμε στην Αργεντινή.", "El año que viene vamos a viajar a la Argentina.", ["El año que viene vamos a viajar a la Argentina.", "Este año vamos a viajar a la Argentina.", "Todos los años viajamos a la Argentina."], "*του χρόνου* es una fórmula fija: «el año que viene»."),
         ch(2, "Elegí.", "Η βαλίτσα είναι ___.", "έτοιμη", ["έτοιμη", "έτοιμος", "έτοιμο"], "*η βαλίτσα* es femenino: el adjetivo concuerda, *έτοιμη*."),
         cz(2, FUT, "Πότε ___ από τις διακοπές; (γυρίζω, εσείς)", "θα γυρίσετε", note="*γυρίζω* → *γυρίσω*, como *αγοράζω* → *αγοράσω*. Ustedes: *θα γυρίσετε*."),
         cz(2, FUT, "Αύριο το πρωί ___ στη θάλασσα. (κολυμπάω, εγώ)", "θα κολυμπήσω", note="Los verbos en -άω hacen el tema en -ήσω: *κολυμπάω* → *θα κολυμπήσω*."),

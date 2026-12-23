@@ -1322,3 +1322,12 @@ html.sobrio .confetti, html.sobrio .hoy-chest, html.sobrio .xpbar { display: non
 .sum-pct { margin: 0 0 4px; }
 .sum-next { margin: 14px 0 0; text-align: left; }
 .lesdone.sobres .sum-next, .lesdone.sobres .sum-pct { text-align: center; }
+
+/* the end of a round: one way on, and the misses to look at again */
+.sigue { margin-top: 16px; display: grid; gap: 10px; }
+.sigue .btn.wide small { display: block; font-weight: 500; opacity: .85; font-size: .78rem; }
+.fallos { list-style: none; margin: 8px 0 4px; padding: 0; }
+.fallos li { padding: 10px 0; border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent); line-height: 1.45; }
+.fallos li > small { display: block; margin-top: 3px; color: inherit; opacity: .8; }
+.fallos .puse s { font-weight: 700; text-decoration-thickness: 1px; }
+.fallos .diff { display: inline; padding: 0; margin: 0; background: none; border: 0; font: inherit; }

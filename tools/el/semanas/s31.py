@@ -314,7 +314,7 @@ WEEK = {
         ch(1, "¿Quién vendría?", "Θα έρχονταν, αν είχαν χρόνο.", "ellos", ["ellos", "yo", "él"],
            "*θα έρχονταν*: la terminación -ονταν es de «ellos». «Él» sería *θα ερχόταν* y «yo», *θα ερχόμουν*."),
         ch(1, "¿Qué significa?", "Αν το είχα μάθει, θα είχα έρθει.", "Si lo hubiera sabido, habría venido.",
-           ["Si lo hubiera sabido, habría venido.", "Si lo supiera, vendría.", "Si lo sé, vengo."],
+           ["Si lo hubiera sabido, habría venido.", "Si yo lo supiera ahora, vendría.", "Si lo averiguo, voy a venir."],
            "*είχα* + la forma en -ει en las dos mitades: irreal del pasado, lo que no pasó. «Si lo supiera, vendría» sería *αν το ήξερα, θα ερχόμουν*."),
         ch(1, "Elegí.", "Αν είχαμε φύγει νωρίς, δεν ___ το πλοίο. (χάνω)", "θα είχαμε χάσει", ["θα είχαμε χάσει", "θα χάσουμε", "είχαμε χάσει"],
            "Con *αν είχαμε φύγει*, el resultado es *θα* + pluscuamperfecto: *δεν θα είχαμε χάσει*. Sin *θα*, *είχαμε χάσει* es «habíamos perdido»."),

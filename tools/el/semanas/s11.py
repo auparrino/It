@@ -329,7 +329,7 @@ WEEK = {
         ch(2, "Elegí la forma.", "___ να πάρεις εισιτήριο.", "Πρέπει", ["Πρέπει", "Πρέπεις", "Πρέπω"], "*Πρέπει* no cambia: la persona está en *πάρεις*."),
         ch(2, "¿Qué significa?", "Δεν μπορώ να έρθω, πρέπει να δουλέψω.", "No puedo ir, tengo que trabajar.", ["No puedo ir, tengo que trabajar.", "No quiero ir, puedo trabajar.", "No puedo ir, quiero trabajar."], "*Δεν μπορώ* = no puedo; *πρέπει να δουλέψω* = tengo que trabajar."),
         ch(2, "Elegí la negación.", "Να ___ ανοίξεις την πόρτα!", "μην", ["μην", "δεν", "όχι"], "Después de *να*, «no» es *μην*."),
-        ch(2, "Te invitan y no podés. ¿Qué contestás?", "Θέλεις να δούμε μια ταινία;", "Δεν μπορώ, πρέπει να διαβάσω.", ["Δεν μπορώ, πρέπει να διαβάσω.", "Ναι, γιατί όχι;", "Ναι, θέλω να δω μια ταινία."], "*Δεν μπορώ* y el motivo con *πρέπει να*: «no puedo, tengo que estudiar»."),
+        ch(2, "Te invitan y no podés. ¿Qué contestás?", "Θέλεις να δούμε μια ταινία;", "Δεν μπορώ, πρέπει να διαβάσω.", ["Δεν μπορώ, πρέπει να διαβάσω.", "Δεν πρέπει, μπορώ να διαβάσω.", "Ναι, θέλω να δω μια ταινία."], "*Δεν μπορώ* y el motivo con *πρέπει να*: «no puedo, tengo que estudiar». Al revés, *Δεν πρέπει, μπορώ να διαβάσω*, es «no debo, puedo estudiar»."),
         ch(2, "Elegí la palabra: «No quiero comer nada.»", "Δεν θέλω να φάω ___.", "τίποτα", ["τίποτα", "κάτι", "ποτέ"], "Con *δεν*, «nada» es *τίποτα*. *Κάτι* es «algo»."),
         li(2, "μπορείς", ["μπορείς", "μπορεί", "μπορείτε"], "*μπορείς*: podés. Con *ς* al final; *μπορεί* es «puede»."),
         cz(2, "Completá con la forma de μπορώ.", "Εσύ ___ να έρθεις στις οκτώ;", "μπορείς", note="Con *εσύ*: *μπορείς*, con el acento al final."),

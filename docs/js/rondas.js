@@ -4,7 +4,8 @@
  *
  *   1. Elegir    10  distinguir formas parecidas: opciones reales, piezas que sobran
  *   2. Escribir   8  las mismas reglas, sin opciones, y encontrar el error
- *   3. Mezclar   10  lo de esta semana junto con lo de las anteriores, sin
+ *   3. Mezclar   10  lo de esta semana junto con lo de las anteriores, dos de
+ *                    «La misma frase, otro sentido» y un verbo, sin
  *                    avisar qué regla toca (interleaving: Rohrer 2012;
  *                    Pan y otros 2019, con conjugaciones del español)
  *
@@ -94,14 +95,29 @@
       var weak = before.filter(function (it) { return D.weakness(state, it.id) >= 2; });
       out = take(weak, 3);
       out = out.concat(take(before.filter(function (it) { return it.type !== "listen"; }), 5 - out.length));
-      out = out.concat(take(own, r.n - out.length));
-      out = D.firstRecognize(out, state, w.week, own);
-      return mix(out);
+      // two sentences where the form changes what is said, and one form of a verb:
+      // what the learner asked for most lived only in the library
+      var otros = de(root.Sentido, "sesion", w.week, state, 2).concat(de(root.Verbos, "semana", w.week, state, 1));
+      out = out.concat(take(own, r.n - out.length - otros.length));
+      out = mix(D.firstRecognize(out, state, w.week, own));
+      otros.forEach(function (it, k) { out.splice(Math.min(out.length, 3 + 3 * k), 0, it); });
+      return out;
     }
     if (out.length < r.n) out = out.concat(D.firstRecognize(take(own, r.n - out.length), state, w.week, own));
     // a week with few items of its own: what the last weeks left unseen
     if (out.length < r.n) out = out.concat(D.buildRound(course, w, { map: map, state: state, silent: o.silent, size: r.n, only: o.only }).filter(ok).slice(0, r.n - out.length));
     return order(out.slice(0, r.n));
+  }
+  // n questions of another module (the pairs, the verbs), no two of the same pair or verb.
+  function de(M, f, week, state, n) {
+    var seen = {}, l = [];
+    if (!M) return l;
+    M[f](week, state.cards || {}).forEach(function (it) {
+      var k = it.id.split(":").slice(0, 2).join(":");
+      if (seen[k] || l.length >= n) return;
+      seen[k] = 1; l.push(it);
+    });
+    return l;
   }
   // This week and the ones before, one and one.
   function mix(list) {

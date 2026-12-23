@@ -339,7 +339,7 @@ WEEK = {
         # parte 2 — contar lo que hiciste (35-46) y repaso de la temporada (47-56)
         ch(2, "¿Cuándo fue?", "προχθές", "anteayer", ["anteayer", "pasado mañana", "anoche"], "*προχθές* es *χθες* con *προ-* (antes): anteayer. «Pasado mañana» es *μεθαύριο*."),
         ch(2, "¿Cuál es la pareja de *του χρόνου* en el pasado?", "του χρόνου ↔ ___", "πέρσι", ["πέρσι", "χθες", "μεθαύριο"], "*του χρόνου* es «el año que viene»; *πέρσι*, «el año pasado»."),
-        ch(2, "¿Cómo se dice «hace dos días»?", "Ήρθα ___.", "πριν από δύο μέρες", ["πριν από δύο μέρες", "κάνει δύο μέρες", "σε δύο μέρες"], "«Hace» + tiempo es *πριν από*: *πριν από δύο μέρες*. *σε δύο μέρες* es «dentro de dos días»."),
+        ch(2, "¿Cómo se dice «hace dos días»?", "Ήρθα ___.", "πριν από δύο μέρες", ["πριν από δύο μέρες", "κάνει ήδη δύο μέρες", "σε δύο μέρες"], "«Hace» + tiempo es *πριν από*: *πριν από δύο μέρες*. *σε δύο μέρες* es «dentro de dos días»."),
         ch(2, "¿Todavía, ya o de repente?", "Ο Γιάννης δεν έφτασε ___: περιμένω. (todavía)", "ακόμα", ["ακόμα", "ήδη", "ξαφνικά"], "*ακόμα* es «todavía»: *δεν έφτασε ακόμα*. *ήδη* es «ya»."),
         cz(2, AOR, "Το μάθημα ___ στις εννέα και τελείωσε στις έντεκα. (αρχίζω)", "άρχισε", note="*αρχίζω* → *άρχισα*; «él, ella, eso»: *άρχισε*. Empieza con vocal: sin aumento."),
         cz(2, AOR, "Χθες ___ στο ξενοδοχείο πολύ αργά. (φτάνω, εμείς)", "φτάσαμε", note="*φτάνω* → *έφτασα*; en «nosotros» el aumento se cae: *φτάσαμε*."),

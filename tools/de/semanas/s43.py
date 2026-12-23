@@ -270,9 +270,9 @@ WEEK = {
         # parte 1 — reproches con doble infinitivo
         ch(1, "Elegí la forma correcta.", "Du hättest früher kommen ___.", "sollen", ["sollen", "gesollt", "sollst"], "Doble infinitivo: el modal queda en infinitivo."),
         ch(1, "Elegí la forma correcta.", "Schade! Wir ___ das Spiel gestern gewinnen können.", "hätten", ["hätten", "wären", "würden"], "Siempre *hätte* + doble infinitivo, también con verbos de movimiento."),
-        ch(1, "¿Qué significa?", "Ich hätte es wissen müssen.", "Lo tendría que haber sabido.", ["Lo tendría que haber sabido.", "Tuve que saberlo.", "Lo voy a tener que saber."], "*hätte … müssen* = tendría que haber…"),
+        ch(1, "¿Qué significa?", "Ich hätte es wissen müssen.", "Lo tendría que haber sabido.", ["Lo tendría que haber sabido.", "Al final tuve que saberlo.", "Lo voy a tener que saber."], "*hätte … müssen* = tendría que haber…"),
         ch(1, "Elegí la forma correcta.", "Das hätte nicht passieren ___.", "dürfen", ["dürfen", "gedurft", "darf"], "*nicht dürfen*: no tendría que haber pasado."),
-        ch(1, "¿Qué expresa?", "Du hättest mir helfen können!", "un reproche: podías ayudarme y no lo hiciste", ["un reproche: podías ayudarme y no lo hiciste", "una suposición sobre el futuro", "un pedido amable para ahora"], "*hätte … können* con signo de exclamación: posibilidad desperdiciada."),
+        ch(1, "¿Qué expresa?", "Du hättest mir helfen können!", "un reproche: podías ayudarme y no lo hiciste", ["un reproche: podías ayudarme y no lo hiciste", "una suposición: quizás me ayudes mañana", "un pedido amable: ¿me podrías ayudar?"], "*hätte … können* con signo de exclamación: posibilidad desperdiciada."),
         ch(1, "Elegí la continuación correcta.", "Ich weiß, dass ich …", "mehr hätte lernen sollen.", ["mehr hätte lernen sollen.", "mehr lernen sollen hätte.", "mehr hätte gelernt sollen."], "En subordinada, *hätte* va antes del doble infinitivo."),
         cz(1, "Escribí la forma de *haben*.", "Ihr ___ mich anrufen können!", "hättet", note="*ihr hättet* + doble infinitivo."),
         cz(1, "Escribí el modal («podrías»).", "Du hättest wenigstens Bescheid sagen ___!", "können", note="*hätte … können*: reproche."),

@@ -766,3 +766,22 @@ Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
 - **El repaso** no trae preguntas de argumento de lecturas viejas, y un chequeo
   de lección vuelve con otra pregunta de la misma regla (`Lezione.check`).
 - **Medir**: `node tools/audit/exigencia.js <código> [--ver <sesión> <semana>]`.
+
+## 4.2 · Un paso por vez (diciembre de 2026)
+
+- **El final de una ronda o de una lección** (`nextStepHtml` en `app.js`): un
+  solo botón, la primera misión obligatoria que falta (`weekPlan`), y «Listo por
+  hoy». Los errores se listan con su oración, lo que se puso y el porqué
+  (`missHtml`, con `why` en `round.log`).
+- **Fichas de verbos en los cuatro idiomas** (`docs/lang/<código>/verbos_data.js`).
+  En italiano y portugués no traen tablas: las arma `verbos.js` con el
+  conjugador (`Conj`).
+- **La ronda «Mezclar»** suma dos de «La misma frase, otro sentido» y un verbo.
+- **Un duelo para cada semana**: los propios de la semana o uno de una anterior
+  que quedó sin usar (`Duelli.deLaSemana`).
+- **Palabras**: tandas de hasta ocho; desde la semana 27, la misión pide verlas
+  todas y escribir doce.
+- Ningún ejercicio de elegir se contesta por el largo de la opción buena: se
+  emparejaron unos 190 en los cuatro idiomas. Lo mide
+  `tools/lib/test_exigencia.js`.
+

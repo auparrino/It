@@ -259,7 +259,7 @@ WEEK = {
     ],
     "items": [
         # parte 0 — los verbos en -ιέμαι, en presente (1-17)
-        ch(0, "¿Qué significa?", "Βαριέμαι να μαγειρέψω.", "No tengo ganas de cocinar.", ["No tengo ganas de cocinar.", "Tengo que cocinar.", "Me gusta cocinar."], "*βαριέμαι να* + verbo: «no tengo ganas de», «me da fiaca». El castellano lo dice con «tener»; el griego, con un solo verbo."),
+        ch(0, "¿Qué significa?", "Βαριέμαι να μαγειρέψω.", "No tengo ganas de cocinar.", ["No tengo ganas de cocinar.", "No tengo tiempo de cocinar.", "Tengo que ponerme a cocinar."], "*βαριέμαι να* + verbo: «no tengo ganas de», «me da fiaca». El castellano lo dice con «tener»; el griego, con un solo verbo."),
         ch(0, "Elegí.", "Ο Πέτρος ___ στο μάθημα. (βαριέμαι)", "βαριέται", ["βαριέται", "βαριέμαι", "βαριέσαι"], "«Él»: *-ιέται*, *βαριέται*. El «se» de «se aburre» ya está en la terminación."),
         ch(0, "Elegí.", "Εμείς δεν ___ ποτέ μαζί σου. (βαριέμαι)", "βαριόμαστε", ["βαριόμαστε", "βαριέμαστε", "βαριούνται"], "En «nosotros» la ε se cambia por ο: *βαριόμαστε*. *βαριέμαστε* es el error típico: está mal."),
         ch(0, "Elegí.", "Οι γείτονες ___ για τη μουσική. (παραπονιέμαι)", "παραπονιούνται", ["παραπονιούνται", "παραπονιένται", "παραπονιέται"], "«Ellos»: *-ιούνται*, con ου. *παραπονιέται* es «él, ella»."),
@@ -298,7 +298,7 @@ WEEK = {
         ch(2, "¿*θεωρεί* o *θεωρείται*?", "Ο Θαλής ___ ο πρώτος φιλόσοφος.", "θεωρείται", ["θεωρείται", "θεωρεί", "θεωρούνται"], "«Es considerado»: *θεωρείται*, y lo que sigue va en nominativo. *θεωρεί* sería «él considera», y falta a quién."),
         ch(2, "Elegí.", "Το διαμέρισμα ___ από τρία δωμάτια.", "αποτελείται", ["αποτελείται", "αποτελούμαι", "αποτελούνται"], "*αποτελείται από*: «está compuesto de». El sujeto es *το διαμέρισμα*, una sola cosa: tercera del singular."),
         ch(2, "¿Cómo se dice «del tiempo»?", "Θα πάμε στην παραλία; – Εξαρτάται ___.", "από τον καιρό", ["από τον καιρό", "του καιρού", "με τον καιρό"], "«Depende de» es *εξαρτάται από* + acusativo. El «de» del castellano no es acá un genitivo."),
-        ch(2, "¿Qué significa?", "Μάλλον θα βρέξει.", "Probablemente va a llover.", ["Probablemente va a llover.", "Por lo menos va a llover.", "Ya llovió."], "*μάλλον* es «probablemente». «Por lo menos» es *τουλάχιστον*."),
+        ch(2, "¿Qué significa?", "Μάλλον θα βρέξει.", "Probablemente va a llover.", ["Probablemente va a llover.", "Por lo menos va a llover.", "Probablemente ya llovió."], "*μάλλον* es «probablemente». «Por lo menos» es *τουλάχιστον*."),
         ch(2, "Elegí el artículo.", "Κάθε πολίτης έχει ___ ψήφο.", "μία", ["μία", "έναν", "ένας"], "*η ψήφος* es femenina aunque termine en -ος: *μία ψήφο*. «El voto» del castellano engaña."),
         li(2, "ασχολείται", ["ασχολείται", "ασχολείσαι", "ασχολείστε"], "*ασχολείται*: se dedica. Las tres suenan parecido; cambia la consonante: τ, σ, στ."),
         cz(2, PRES, "Η Ελένη ___ με τη μουσική. (ασχολούμαι)", "ασχολείται", note="«Ella»: *-είται*, con ει: *ασχολείται*."),

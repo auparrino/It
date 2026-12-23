@@ -240,7 +240,7 @@ ch(W, 1, T_MQ, "Qual frase apresenta uma hipótese (algo que não aconteceu)?",
    "La hipótesis va con *tivesse* (imperfeito do subjuntivo). *Tivera* = *tinha tido* (había tenido): "
    "habla de algo que sí pasó. «Se eu tivera» es el calco de «si yo tuviera».", prompt=LR)
 ch(W, 1, T_MQ, "«Quando cheguei à festa, a Bia já saíra.» Você encontrou a Bia na festa?",
-   ["Não: ela saiu antes de eu chegar.", "Sim: ela saiu depois.", "Não se sabe."],
+   ["Não: ela saiu antes de eu chegar.", "Sim: ela saiu depois que eu cheguei.", "Não se sabe: a frase não diz."],
    "Não: ela saiu antes de eu chegar.",
    "*Saíra* = *tinha saído*: su salida es anterior a mi llegada. No hay encuentro posible.", prompt=LR)
 ch(W, 1, T_MQ, "«O seu Manuel fora marinheiro na juventude.» «Fora» quer dizer…",
@@ -434,14 +434,14 @@ ch(W, 0, T_HS, "«Ele é muito polido com os clientes.»",
    "*Polido* es «cortés, educado» (también «pulido», una superficie). La persona prolija es "
    "*caprichosa*; la pulcra, *asseada*.", prompt=SIG)
 ch(W, 0, T_HS, "«Fomos a um restaurante requintado.»",
-   ["refinado, elegante", "recalentado", "lleno de gente"], "refinado, elegante",
+   ["refinado, elegante", "recalentado, de ayer", "lleno de gente"], "refinado, elegante",
    "*Requintado* es «refinado, sofisticado»: la palabra que buscás cuando querés decir «exquisito» "
    "(que en portugués es *esquisito*, raro).", prompt=SIG)
 cl(W, 0, T_HS, "O país precisa ___ (desarrollar) a indústria e a pesquisa.", "desenvolver",
    "«Desarrollar» es *desenvolver*; el desarrollo, *o desenvolvimento*. «Desenvolver» un paquete "
    "(desenvolverlo) es *desembrulhar*.")
 ch(W, 1, T_HS, "«Isso não é da minha competência.»",
-   ["No me corresponde: no es mi atribución.", "No compito en eso.", "No soy competitivo."],
+   ["No me corresponde: no es mi atribución.", "No compito en eso: no me gusta competir.", "No soy competitivo: me da igual ganar."],
    "No me corresponde: no es mi atribución.",
    "*Competência* es «atribución, jurisdicción» (*é da competência do município*) y también «capacidad». "
    "La competencia comercial es *a concorrência*; la deportiva, *a competição*.", prompt=SIG)
@@ -560,7 +560,7 @@ cl(W, 0, T_LE, "A Sofía estranhou algumas coisas no prefácio: «estou a ler» 
 W = 47
 ch(W, 0, T_PR, "Seu chefe convida você para um churrasco no sábado, mas você já tem outro compromisso. Você responde:",
    ["Poxa, que pena! Acho que não vai dar: já tenho um compromisso no sábado.",
-    "Não posso. Tenho outra coisa.",
+    "Não posso. Já tenho outra coisa nesse dia e não vou mudar.",
     "Lamento informar que me encontro impossibilitado de comparecer."],
    "Poxa, que pena! Acho que não vai dar: já tenho um compromisso no sábado.",
    "En Brasil un no se envuelve: lamento (*poxa, que pena*), suavizador (*acho que não vai dar*) y "
@@ -568,7 +568,7 @@ ch(W, 0, T_PR, "Seu chefe convida você para um churrasco no sábado, mas você 
    prompt=SIT)
 ch(W, 0, T_PR, "Numa reunião, você discorda da proposta de um colega. Você diz:",
    ["Entendo seu ponto, mas eu vejo de outro jeito. E se a gente testasse antes?",
-    "Isso não faz sentido nenhum.",
+    "Isso não faz sentido nenhum. Do meu jeito é bem melhor, e mais barato.",
     "Discordo veementemente da proposta apresentada pelo colega."],
    "Entendo seu ponto, mas eu vejo de outro jeito. E se a gente testasse antes?",
    "Para disentir sin pelear: reconocé al otro (*entendo seu ponto*), marcá que es tu visión (*eu vejo "
@@ -576,7 +576,7 @@ ch(W, 0, T_PR, "Numa reunião, você discorda da proposta de um colega. Você di
    prompt=SIT)
 ch(W, 0, T_PR, "Você precisa pedir mais prazo à coordenadora do projeto:",
    ["Será que daria para estender o prazo até sexta? Ainda estou fechando os dados.",
-    "Não vou conseguir entregar na quarta.",
+    "Não vou conseguir entregar na quarta. Vai ficar pra sexta mesmo, tá?",
     "Solicito, em caráter de urgência, a prorrogação imediata do prazo."],
    "Será que daria para estender o prazo até sexta? Ainda estou fechando os dados.",
    "*Será que daria para…?* es el pedido brasileño típico: pregunta indirecta + futuro do pretérito. "
@@ -613,8 +613,8 @@ ch(W, 0, T_PR, "Num ensaio acadêmico, para apresentar uma conclusão bem fundam
    prompt="Escolha a opção adequada ao gênero do texto.")
 ch(W, 0, T_PR, "Mensagem para a sua chefe, sugerindo uma ideia para o projeto:",
    ["Eu diria que seria interessante testar a nova versão com alguns clientes.",
-    "É imprescindível testar a nova versão com os clientes.",
-    "Testa aí com os clientes."],
+    "É imprescindível e urgente testar a nova versão com todos os clientes.",
+    "Testa aí a nova versão com uns clientes, que vai ser legal."],
    "Eu diria que seria interessante testar a nova versão com alguns clientes.",
    "Al jefe se le sugiere: *eu diria que*, *seria interessante* (futuro do pretérito de atenuación). "
    "*É imprescindível* suena a orden; *testa aí*, a charla con un amigo.",
@@ -726,22 +726,22 @@ cl(W, 1, T_LE, "Em outras palavras, era o favor, e não o ___ (el derecho), que 
 W = 49
 ch(W, 2, T_PR, "No grupo de WhatsApp do trabalho, um colega pede ajuda num sábado, e você está com a família:",
    ["Putz, hoje não consigo, tô com a família. Segunda cedo eu vejo isso com você, beleza?",
-    "Não posso, é sábado.",
-    "Informo que não me encontro disponível no presente momento."],
+    "Não posso, é sábado. Vocês deviam resolver essas coisas na sexta.",
+    "Informo que não me encontro disponível no presente momento, por motivos familiares."],
    "Putz, hoje não consigo, tô com a família. Segunda cedo eu vejo isso com você, beleza?",
    "En WhatsApp entre colegas: registro de charla, un motivo y una alternativa. El «no» solo suena "
    "seco; la fórmula de oficio, ridícula en ese canal.", prompt=SIT)
 ch(W, 2, T_PR, "E-mail a um professor: você quer questionar a nota de um trabalho.",
    ["Professor, gostaria de entender melhor os critérios da avaliação. Seria possível conversarmos?",
-    "Professor, a minha nota está errada.",
-    "Oi, prof! Cê me deu nota baixa, né?"],
+    "Professor, a minha nota está errada. Peço que o senhor corrija isso até amanhã.",
+    "Oi, prof! Cê me deu nota baixa, né? Dá pra dar uma olhada de novo no meu trabalho?"],
    "Professor, gostaria de entender melhor os critérios da avaliação. Seria possível conversarmos?",
    "Para cuestionar sin acusar: *gostaria de entender* y *seria possível…?* (futuro do pretérito). "
    "Decir que la nota está mal es acusar; *cê* y *prof* no van en un mail.", prompt=SIT)
 ch(W, 2, T_PR, "E-mail formal: você precisa recusar um convite para dar uma palestra.",
    ["Agradeço muito o convite, mas, infelizmente, não poderei participar nesta data.",
-    "Não vou poder ir, foi mal.",
-    "Não posso."],
+    "Não vou poder ir, foi mal. Nesse dia já tenho um monte de coisa pra fazer.",
+    "Não posso participar. Procurem outra pessoa para dar a palestra nessa data."],
    "Agradeço muito o convite, mas, infelizmente, não poderei participar nesta data.",
    "El rechazo formal: agradecer, *infelizmente* y el motivo acotado (*nesta data*), que deja la puerta "
    "abierta. *Foi mal* es de la charla.", prompt=SIT)

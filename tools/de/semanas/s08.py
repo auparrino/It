@@ -262,7 +262,7 @@ WEEK = {
         ty(1, "Escribí la hora en la calle, con *Viertel*.", "7:45", "Viertel vor acht", ["Viertel vor acht", "Es ist Viertel vor acht"], "Ocho menos cuarto."),
         # parte 2 — citas e invitaciones
         ch(2, "Elegí la pregunta correcta.", "(¿Tenés tiempo el jueves?)", "Hast du am Donnerstag Zeit?", ["Hast du am Donnerstag Zeit?", "Bist du am Donnerstag Zeit?", "Hast du Donnerstag die Zeit?"], "«Tener tiempo» = *Zeit haben*, sin artículo."),
-        ch(2, "Te invitan y no podés. ¿Qué decís?", "Kommst du mit ins Kino?", "Leider kann ich nicht. Ich muss arbeiten.", ["Leider kann ich nicht. Ich muss arbeiten.", "Ja, gern!", "Nein. Ich will nicht."], "*leider* + una razón: amable."),
+        ch(2, "Te invitan y no podés. ¿Qué decís?", "Kommst du mit ins Kino?", "Leider kann ich nicht. Ich muss arbeiten.", ["Leider kann ich nicht. Ich muss arbeiten.", "Ja, gern! Wann fängt der Film an?", "Nein. Ich will nicht ins Kino mitkommen."], "*leider* + una razón: amable."),
         ch(2, "¿Qué significa?", "Ich habe um zehn Uhr einen Termin.", "Tengo un turno a las diez.", ["Tengo un turno a las diez.", "Termino a las diez.", "Tengo tiempo a las diez."], "*der Termin* = turno, cita."),
         ch(2, "Elegí la pregunta.", "___ fängt der Kurs an? – Um Viertel nach sieben.", "Um wie viel Uhr", ["Um wie viel Uhr", "Wie spät", "Um wie spät"], "«¿A qué hora?» = *Um wie viel Uhr?*"),
         ch(2, "Elegí la respuesta que acepta.", "Geht es am Freitag um acht?", "Ja, das passt.", ["Ja, das passt.", "Leider nicht.", "Das ist spät."], "*Das passt* = me viene bien."),

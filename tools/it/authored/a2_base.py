@@ -34,7 +34,8 @@ ITEMS = [
     dict(id="a2-ort-06", type="choice", topic="ortografia", level="A1",
          prompt="¿Cómo suena «gli» en «figli»?",
          stem="figli", options=["[ʎ], como la «ll» tradicional (no la rioplatense)",
-                                "[gli] separado", "[x] como la j española"],
+                                "[gli], con la g y la l separadas, como en «glicerina»",
+                                "[x], como la j de «hijo» en castellano"],
          answer="[ʎ], como la «ll» tradicional (no la rioplatense)",
          note="Sonido palatal lateral. Excepciones donde sí se lee [gl]: "
               "glicerina, negligente, anglicano."),

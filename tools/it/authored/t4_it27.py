@@ -343,7 +343,7 @@ rb(30, "Il pianoforte",
 # 31: los tres usos del condizionale passato
 # ===========================================================================
 T_CP = "condizionale passato"
-USOS = ["lo que no pasó", "el futuro visto desde el pasado", "una noticia sin confirmar"]
+USOS = ["lo que habría pasado y no pasó", "el futuro visto desde el pasado", "una noticia sin confirmar"]
 U = "¿Qué uso del condizionale passato es?"
 ch(31, "u", T_CP, U, "Sarei venuto volentieri, ma ero malato.", USOS,
    "Uso 1: lo que habría pasado y no pasó. El *ma* que sigue lo deja claro.")
@@ -426,11 +426,11 @@ rb(32, "La lettera del nonno",
 # ===========================================================================
 T_PI = "periodo ipotetico"
 ch(33, "i", T_PI, "Lo vas a escribir en un mail formal. ¿Cómo queda «Se lo sapevo, non venivo»?", "___",
-   ["Se l'avessi saputo, non sarei venuto.", "Se lo saprei, non verrei.", "Se lo sapevo, non sarei venuto."],
+   ["Se l'avessi saputo, non sarei venuto.", "Se lo avrei saputo, non sarei venuto.", "Se lo sapevo, non sarei venuto."],
    "El doble imperfetto es oral. Por escrito, tipo III: *se l'avessi saputo, non sarei venuto*.")
 ch(33, "i", T_PI, "Un amigo te dice: «Se me lo dicevi, ti aiutavo.» ¿Qué quiere decir?", "___",
    ["Si me lo hubieras dicho, te habría ayudado.", "Cuando me lo decías, te ayudaba.",
-    "Si me lo decís, te ayudo."],
+    "Si me lo decís mañana, te voy a ayudar."],
    "Es el doble imperfetto coloquial: una hipótesis sobre el pasado, como el «si me lo decías, te "
    "ayudaba» del habla rioplatense.")
 cz(33, "i", T_PI, "Completá con el congiuntivo (registro formal).",

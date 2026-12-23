@@ -305,7 +305,7 @@ WEEK = {
         di(1, "Τρώμε ψωμί και τυρί.", note="*τρώμε* y *ψωμί* con omega; *τυρί* con *υ* primero y *ι* al final."),
         # parte 2 — pedir y pagar (39-56)
         ch(2, "El mozo te pregunta *Τι θέλετε;* ¿Qué contestás?", "Τι θέλετε;", "Έναν καφέ, παρακαλώ.", ["Έναν καφέ, παρακαλώ.", "Ένας καφές, παρακαλώ.", "Καλά, ευχαριστώ."], "El pedido va en acusativo aunque no digas *θέλω*: *έναν καφέ*."),
-        ch(2, "Querés pagar. ¿Qué decís?", "(La cuenta, por favor.)", "Τον λογαριασμό, παρακαλώ.", ["Τον λογαριασμό, παρακαλώ.", "Ο λογαριασμός, παρακαλώ.", "Ορίστε ο καφές."], "La cuenta se pide: acusativo, *τον λογαριασμό*."),
+        ch(2, "Querés pagar. ¿Qué decís?", "(La cuenta, por favor.)", "Τον λογαριασμό, παρακαλώ.", ["Τον λογαριασμό, παρακαλώ.", "Ο λογαριασμός, παρακαλώ.", "Ορίστε ο λογαριασμός."], "La cuenta se pide: acusativo, *τον λογαριασμό*."),
         ch(2, "El mozo te deja el café en la mesa y dice esto. ¿Qué significa?", "Ορίστε!", "¡Aquí tiene!", ["¡Aquí tiene!", "¡Espere un momento!", "¡Son dos euros!"], "*Ορίστε* es lo que dice quien te da algo."),
         ch(2, FORMA, "Πόσο κάνει ___;", "ο χυμός", ["ο χυμός", "τον χυμό", "έναν χυμό"], "El jugo es el sujeto de *κάνει* (es lo que «sale» tanto): nominativo."),
         ch(2, "¿Qué contestás?", "Πόσο κάνει η μπίρα;", "Τέσσερα ευρώ.", ["Τέσσερα ευρώ.", "Μία μπίρα.", "Ναι, ευχαριστώ."], "*Πόσο κάνει;* pregunta el precio: número + *ευρώ*."),

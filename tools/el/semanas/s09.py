@@ -289,7 +289,7 @@ WEEK = {
         ch(0, "Elegí el artículo.", "Αγοράζω ___ ντομάτες.", "τις", ["τις", "οι", "τους"], "Lo que comprás va en acusativo: femenino plural, *τις*. *οι* es el nominativo."),
         ch(0, "Elegí el artículo.", "Ξέρω ___ φίλους σου.", "τους", ["τους", "οι", "τις"], "Masculino plural en acusativo: *τους φίλους*."),
         ch(0, "Elegí la forma.", "Έχω δύο ___. (hermanos varones)", "αδελφούς", ["αδελφούς", "αδελφοί", "αδελφός"], "Después de *έχω*, acusativo: *-οι → -ους*."),
-        ch(0, "¿Qué es *τους* en esta oración?", "Αγαπάω τους γονείς μου.", "el artículo (va delante del sustantivo)", ["el artículo (va delante del sustantivo)", "el posesivo «de ellos»", "el pronombre «ellos»"], "Delante del sustantivo, *τους* es el artículo; el posesivo acá es *μου*, que va después."),
+        ch(0, "¿Qué es *τους* en esta oración?", "Αγαπάω τους γονείς μου.", "el artículo (va delante del sustantivo)", ["el artículo (va delante del sustantivo)", "el posesivo «de ellos» (dice de quién)", "el pronombre «los» (va con el verbo)"], "Delante del sustantivo, *τους* es el artículo; el posesivo acá es *μου*, que va después."),
         li(0, "τους φίλους", ["τους φίλους", "τις φίλες", "οι φίλοι"], "*τους φίλους* «tus fílus»: artículo y sustantivo terminan igual."),
         cz(0, ART, "Πληρώνω ___ καφέδες. (los)", "τους", note="*ο καφές* es masculino: en acusativo plural, *τους καφέδες*."),
         cz(0, ART, "Η μητέρα μου αγοράζει ___ πατάτες. (las)", "τις", note="*η πατάτα* es femenino: *τις πατάτες*."),
