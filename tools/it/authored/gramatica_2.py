@@ -358,8 +358,8 @@ fx(34, "ch", CI, "pronome", "Che ha finito l'esame può uscire.", "Che", "Chi",
    "Sin antecedente, «el que» es *chi*: *chi ha finito può uscire*. *Che* necesita un sustantivo "
    "delante (*lo studente che ha finito*).")
 ch(34, "ch", CI, "«Farò quanto posso per aiutarti.»",
-   ["Voy a hacer todo lo que pueda para ayudarte.", "No sé cuánto te puedo ayudar.",
-    "Voy a ayudarte un poco."],
+   ["Voy a hacer todo lo que pueda para ayudarte.", "No sé cuánto voy a poder ayudarte con esto.",
+    "Voy a ayudarte un poco, pero no mucho más."],
    "Voy a hacer todo lo que pueda para ayudarte.",
    "*quanto* relativo = todo lo que (*tutto ciò che*), más culto: *farò quanto posso*, *ti ho "
    "detto quanto so*.", prompt=QQ)

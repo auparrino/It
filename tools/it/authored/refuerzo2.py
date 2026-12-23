@@ -177,7 +177,7 @@ ITEMS = [
     dict(id="rf2-37-11", type="choice", topic="passato remoto", level="B2",
          prompt="¿Qué forma es «fecero»?",
          stem="Gli operai fecero sciopero per tre giorni.",
-         options=["passato remoto de fare", "imperfetto de fare", "futuro de fare"],
+         options=["passato remoto de fare", "congiuntivo imperfetto de fare", "futuro semplice de fare"],
          answer="passato remoto de fare",
          note="fare: feci, facesti, fece, facemmo, faceste, fecero."),
     dict(id="rf2-37-12", type="cloze", topic="passato remoto", level="B2",

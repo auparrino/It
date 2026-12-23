@@ -101,7 +101,7 @@ def di(w, text, note, alt=None):
 # ===========================================================================
 
 # --- 21: ¿qué reemplaza? (reconocimiento, solo por la forma) -----------------
-Q = ["una cantidad", "un lugar", "«de eso» (di + algo)", "«a eso» (a + algo)", "la cosa misma (objeto directo)"]
+Q = ["una cantidad de algo", "un lugar ya nombrado", "«de eso» (di + algo)", "«a eso» (a + algo)", "el objeto directo"]
 CANT, LUG, DI_, A_, OBJ = Q
 
 ch(21, T_RISP, "Quanti caffè bevi al giorno? — Ne bevo tre.", Q, CANT,

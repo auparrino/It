@@ -383,7 +383,7 @@ fx(34, T_REL, "preposizione", "Marco è stato il primo in arrivare.", "in", "ad"
    PRI, good_alt=["a"])
 ch(34, T_REL, "«I turisti, che avevano il biglietto, sono entrati.»",
    ["Todos los turistas tenían entrada y entraron.", "Entraron solo los turistas que tenían entrada.",
-    "No entró ningún turista."],
+    "No entró ningún turista, aunque tenían entrada."],
    "Todos los turistas tenían entrada y entraron.", COM, prompt=QQ)
 ch(35, T_REL, CH, ["La ragazza che parla è mia sorella.", "La ragazza la quale parla è mia sorella.",
                    "La ragazza quale parla è mia sorella."],
@@ -396,7 +396,7 @@ fx(37, T_REL, "preposizione", "Sono stata l'ultima di saperlo.", "di", "a",
    PRI + " Tampoco *di*: *l'ultima a saperlo*.")
 ch(39, T_REL, "«I turisti che avevano il biglietto sono entrati.»",
    ["Entraron solo los turistas que tenían entrada.", "Todos los turistas tenían entrada y entraron.",
-    "No entró ningún turista."],
+    "No entró ningún turista, aunque tenían entrada."],
    "Entraron solo los turistas que tenían entrada.", COM, prompt=QQ)
 tr(39, T_REL, "Mi hermana, que vive en Roma, llega mañana.",
    ["Mia sorella, che vive a Roma, arriva domani", "Mia sorella, la quale vive a Roma, arriva domani",
@@ -455,16 +455,16 @@ T_CHE = "che polivalente"
 
 ch(48, T_CHE, "«Il giorno che sei arrivato pioveva.» ¿Se puede escribir así?",
    ["Sí: el che temporal (= in cui) vale también escrito.",
-    "No: hay que escribir «il giorno cui».",
-    "Solo en dialecto."],
+    "No: por escrito es «il giorno cui sei arrivato».",
+    "Solo en dialecto o en una charla entre amigos."],
    "Sí: el che temporal (= in cui) vale también escrito.",
    "Tras *il giorno*, *l'anno*, *la volta*, *che* temporal es estándar: *il giorno che / in cui "
    "sei arrivato*. El *che* polivalente que no vale escrito es otro: «la casa che ci abito».",
    prompt="Registro")
 ch(48, T_CHE, "«Sbrigati, che è tardi!» ¿Qué hace ese che?",
    ["Explica: «apurate, que es tarde» (causal, de la charla).",
-    "Es un relativo: «la tarde que…».",
-    "Es un error: falta «il»."],
+    "Es un relativo: «apurate, la tarde que llegaste».",
+    "Es un error: tendría que decir «il che è tardi»."],
    "Explica: «apurate, que es tarde» (causal, de la charla).",
    "*che* causal = el «que» explicativo del castellano. Charlando, normal; escrito formal, "
    "*perché*.", prompt="Registro")

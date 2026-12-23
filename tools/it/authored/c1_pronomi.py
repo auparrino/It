@@ -28,7 +28,7 @@ ITEMS = [
     dict(id="c1-pron-05", type="choice", topic="pronomi combinati",
          prompt="Elegí la posición correcta con el infinitivo.",
          stem="Voglio dirtelo. / Te lo voglio dire.",
-         options=["Las dos son correctas", "Solo la primera", "Solo la segunda"],
+         options=["Las dos son correctas", "Solo «Voglio dirtelo»", "Solo «Te lo voglio dire»"],
          answer="Las dos son correctas",
          note="Con modales el pronombre puede ir enclítico al infinitivo o "
               "delante del verbo modal."),
@@ -75,7 +75,7 @@ ITEMS = [
     dict(id="c1-ci-03", type="choice", topic="ci",
          prompt="¿Qué significa «Ci vuole un'ora»?",
          stem="Ci vuole un'ora.",
-         options=["Hace falta una hora", "Quiere una hora", "Hay una hora"],
+         options=["Hace falta una hora", "Quiere una hora más", "Hay una hora libre"],
          answer="Hace falta una hora",
          note="«Volerci» = hacer falta (tiempo/cantidad). Distinto de «metterci» "
               "= tardar: «ci metto un'ora»."),
