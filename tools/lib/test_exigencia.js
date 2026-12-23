@@ -27,7 +27,8 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
   M.random = function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
   var x = pack(code, { extra: { Math: M } }), course = pack.data(code, "course.json"), D = x.Drills, Rv = x.Rivales, R = x.Rondas;
   var map = D.itemsById(course), TYPED = { cloze: 1, translate: 1, conjugate: 1, plural: 1, numbers: 1, qa: 1, typed: 1 };
-  var fold = Rv.fold, bare = function (s) { return fold(s).replace(/[^\p{L}\s']/gu, "").replace(/\s+/g, " ").trim(); };
+  // in German the umlaut is another form (hatte / hätte)
+  var fold = code === "de" ? function (s) { return String(s).toLowerCase(); } : Rv.fold, bare = function (s) { return fold(s).replace(/[^\p{L}\s']/gu, "").replace(/\s+/g, " ").trim(); };
 
   /* 1. Every written item, the first time: chosen, built or written. */
   var n = { choice: 0, tiles: 0, typed: 0 };

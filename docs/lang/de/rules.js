@@ -602,6 +602,7 @@
     /* Distractors that test the rule, not the eye (drills.js wordVariants). */
     // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
     rivals: {
+      marks: true,           // la diéresis es otra forma: hatte / hätte, wurde / würde
       endings: ["innen", "ungen", "ern", "est", "ten", "tet", "en", "er", "es", "em", "st", "te", "e", "n", "s", "t"],
       capitals: function (w) { return /^[A-ZÄÖÜ]/.test(w) && !/^(Der|Die|Das|Den|Dem|Des|Ein|Eine|Einen|Einem|Einer|Ich|Du|Er|Es|Wir|Ihr|In|Im|Am|An|Auf|Mit|Bei|Zu|Um|Wo|Was|Wer|Wie|Wann|Nicht|Kein|Keine)$/.test(w); },
       swap: { pres: ["fut", "praet"], fut: ["pres", "k2"], praet: ["perf", "pres", "k2"], perf: ["praet"], k2: ["praet"], imp: ["pres"] },

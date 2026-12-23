@@ -22,6 +22,8 @@
  * tinha prendido/foi preso, estar/ficar (T2); tivesse/teria, ia/iria,
  * vende-se/vendem-se, há/a (T3); saíra/saísse, tinha/tenho feito, o/lhe en
  * la carta formal, alegar/reconhecer, norma/habla y próclise/ênclise (T4).
+ * Los últimos cuatro van donde el castellano engaña: sair/saírem (29), o/ao
+ * con verbos (35), havia/haviam (41) y dar/fazer (50).
  */
 (function (root) {
   "use strict";
@@ -46,7 +48,7 @@
       A("O João e eu ___ irmãos e temos um gato.", "somos", "estamos", "irmãos", "Parentesco: ser."),
       A("A aula de português ___ hoje ou amanhã?", "é", "está", "aula", "Cuándo es un evento: ser."),
       A("Hoje ___ sábado, dia de feira.", "é", "está", "sábado", "Días y fechas: ser (*hoje é sábado*).", ["dia"]),
-      A("Vocês ___ de Salvador, como o João?", "são", "estão", "de Salvador", "Origen: ser de."),
+      A("Vocês ___ de Salvador, e o João?", "são", "estão", "de Salvador", "Origen: ser de."),
       A("O João ___ alto e muito simpático.", "é", "está", "simpático", "Rasgos de carácter y de aspecto: ser.", ["alto"]),
       A("A casa grande ___ de uma amiga carioca.", "é", "está", "de uma amiga", "Posesión: ser de."),
       A("A festa ___ sábado, em Botafogo.", "é", "está", "festa", "Cuándo y dónde es un evento (una fiesta, un show): ser."),
@@ -136,7 +138,7 @@
       B("Ultimamente ele ___ muito cansado, vive bocejando.", "tem estado", "esteve", "Ultimamente", "Un estado que dura hasta hoy: perfeito composto.", ["vive", "bocejando"]),
       B("Você ___ o jornal ultimamente?", "tem lido", "leu", "ultimamente", "Hábito reciente: perfeito composto."),
       B("Desde janeiro, eu ___ português com a Bia.", "tenho estudado", "estudei", "Desde janeiro", "*Desde* + algo que sigue pasando: perfeito composto."),
-      B("A inflação ___ muito, e continua subindo.", "tem subido", "tinha subido", "continua subindo", "Un proceso que sigue hasta hoy: *tem subido*, «viene subiendo»."),
+      B("Ultimamente, a inflação ___ um pouco a cada mês.", "tem subido", "subiu", "Ultimamente", "Un proceso que sigue hasta hoy: *tem subido*, «viene subiendo».", ["cada", "mês"]),
       B("O que você ___ de bom ultimamente?", "tem feito", "fez", "ultimamente", "«¿Qué andás haciendo?»: perfeito composto."),
       B("Desde que cheguei ao Rio, ___ todo fim de semana.", "tem chovido", "choveu", "Desde que cheguei", "*Desde que* + repetición hasta hoy: perfeito composto.", ["todo"]),
       B("Ultimamente a gente ___ pouco, né?", "tem se falado", "se falou", "Ultimamente", "Algo que viene pasando: perfeito composto."),
@@ -1057,7 +1059,7 @@
 
     // Semana 35: la «a» de persona del castellano no pasa; la de assistir,
     // obedecer y preferir, en la norma, sí.
-    { id: "oao", week: 35, title: "ajudar o o obedecer ao", sub: "los verbos que van directo, también con personas, y los que piden a", items: [
+    { id: "oao", week: 35, title: "o o ao", sub: "los verbos que van directo, también con personas, y los que piden a", items: [
       A("Ontem eu ajudei ___ vizinho com as malas.", "o", "ao", "ajudei", "*Ajudar alguém* va directo: sin la «a» de «ayudé al vecino»."),
       A("Amanhã vamos visitar ___ pais do João em Minas.", "os", "aos", "visitar", "*Visitar alguém* va directo: *visitar os pais*."),
       A("Esperei ___ Pedro uma hora no metrô.", "o", "ao", "Esperei", "*Esperar alguém* va directo: *esperei o Pedro*."),
@@ -1065,13 +1067,13 @@
       A("Convidei ___ vizinhos do terceiro andar.", "os", "aos", "Convidei", "*Convidar alguém* va directo: *convidei os vizinhos*."),
       A("A Ana namora ___ filho do seu Manuel.", "o", "ao", "namora", "*Namorar alguém* va directo, sin *a* ni *com*."),
       A("No centro, vi ___ prefeito numa padaria.", "o", "ao", "vi", "*Ver alguém* va directo: *vi o prefeito*."),
-      A("O enfermeiro assiste ___ doentes durante a noite.", "os", "aos", "enfermeiro", "Acá *assistir* es atender, no mirar: va directo, *assiste os doentes*."),
+      A("A professora ouviu ___ alunos com paciência.", "os", "aos", "ouviu", "*Ouvir alguém* va directo: *ouviu os alunos*."),
       A("Os alunos ajudaram ___ professor a carregar as cadeiras.", "o", "ao", "ajudaram", "*Ajudar alguém a fazer algo*: la persona va directa; la *a*, delante del verbo."),
       A("Quem vai buscar ___ meninos na escola?", "os", "aos", "buscar", "*Buscar alguém* va directo: *buscar os meninos*."),
       B("Os motoristas devem obedecer ___ sinal.", "ao", "o", "obedecer", "*Obedecer* pide *a*: *obedecer ao sinal*."),
       B("Ontem assistimos ___ jogo na casa do João.", "ao", "o", "assistimos", "*Assistir* con el sentido de ver pide *a*, en la norma: *ao jogo*."),
       B("Prefiro o cinema ___ teatro.", "ao", "o", "Prefiro", "*Preferir* una cosa *a* otra: *o cinema ao teatro*."),
-      B("Já paguei ___ garçom.", "ao", "o", "garçom", "Se paga la cuenta, y se le paga *a* la persona: *paguei ao garçom*."),
+      B("A Bia pagou a conta ___ garçom e foi embora.", "ao", "o", "pagou a conta", "Se paga la cuenta, y se le paga *a* la persona: *pagou a conta ao garçom*."),
       B("Os filhos desobedeceram ___ pais.", "aos", "os", "desobedeceram", "*Desobedecer* pide *a*, como *obedecer*: *aos pais*."),
       B("Minha avó prefere o rádio ___ celular.", "ao", "o", "prefere", "*Preferir X a Y*, sin *mais* ni *do que*: *ao celular*."),
       B("Os estudantes assistiram ___ debate até o fim.", "ao", "o", "assistiram", "Miraron el debate: *assistir a*, en la norma."),

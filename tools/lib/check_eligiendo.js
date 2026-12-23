@@ -3,7 +3,8 @@
  *   node tools/lib/check_eligiendo.js [it|pt|de|el] [--falta]
  *
  * - el trozo está en la lectura, una sola vez, con la forma entre asteriscos;
- * - la que compite es otra palabra que existe, y no la misma sin una tilde;
+ * - la que compite es otra palabra que existe, y no la misma sin una tilde
+ *   (salvo à / a en portugués, la crase, y la diéresis del alemán: hatte / hätte);
  * - hay un porqué corto; la gramática no es de una semana posterior (a ojo);
  * - de 5 a 8 por lectura, separados (45 letras o más).
  * --falta lista las lecturas de la semana que todavía no tienen. */
@@ -28,7 +29,7 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
       if (!m) return;
       var piece = m[1] + m[2] + m[3], times = ps.join("\n").split(piece).length - 1;
       ok(times === 1, name + ": «" + piece + "» está " + times + " veces en el texto");
-      ok(mal.length >= 1 && mal.length <= 2 && mal.every(function (w) { return w && w !== m[2] && x.Rivales.fold(w) !== x.Rivales.fold(m[2]); }), name + ": la que compite, igual o solo con otra tilde: " + m[2] + " / " + mal.join(" / "));
+      ok(mal.length >= 1 && mal.length <= 2 && mal.every(function (w) { return w && w !== m[2] && (x.Rivales.fold(w) !== x.Rivales.fold(m[2]) || code === "de" || /^[aà]s?$/.test(w.toLowerCase())); }), name + ": la que compite, igual o solo con otra tilde: " + m[2] + " / " + mal.join(" / "));
       ok(typeof h[2] === "string" && h[2].length >= 15 && h[2].length <= 170, name + ": porqué de 15 a 170 letras: " + h[2]);
     });
     found.sort(function (a, b) { return a.p - b.p || a.at - b.at; }).forEach(function (h, i) {

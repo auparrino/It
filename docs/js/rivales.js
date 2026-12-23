@@ -155,16 +155,18 @@
     // only tenses already taught (week.known)
     if (!o.known && o.week && KNOWN[o.week] && KNOWN[o.week].length) o.known = KNOWN[o.week];
     var n = o.n || 3, rnd = o.rnd || Math.random, l = low(word).trim(), out = [];
-    var no = {}; no[fold(l)] = 1;
-    (o.not || []).forEach(function (x) { no[fold(x)] = 1; });
+    // two forms that differ in an accent are the same option, unless in this
+    // language the mark is another form (hatte / hätte: rivals.marks)
+    var key = RV.marks ? low : fold, no = {}; no[key(l)] = 1;
+    (o.not || []).forEach(function (x) { no[key(x)] = 1; });
     var up = String(word).charAt(0) !== l.charAt(0);
     var same = (DR.same || []).concat(RV.alike || []).filter(function (g) { return g.indexOf(l) >= 0; });
     var push = function (f) {
       f = low(f).trim();
       if (/'$/.test(f) && !/'$/.test(l)) return;             // «l'» only against another elision
       if (bothGenders(l, f, o.sentence)) return;
-      if (!f || no[fold(f)] || same.some(function (g) { return g.indexOf(f) >= 0; })) return;
-      no[fold(f)] = 1;
+      if (!f || no[key(f)] || same.some(function (g) { return g.indexOf(f) >= 0; })) return;
+      no[key(f)] = 1;
       out.push(up ? f.charAt(0).toUpperCase() + f.slice(1) : f);
     };
     // a verb with a pronoun glued on (fagli, lasciala): the other pronouns
@@ -308,7 +310,7 @@
   function fair(answer, options) {
     var a = {}; (low(answer).match(W) || []).forEach(function (w) { a[w] = 1; });
     var bad = (options || []).filter(function (x) { return x !== answer; });
-    return bad.some(function (x) { return fold(x) !== fold(answer) && (low(x).match(W) || []).every(function (w) { return a[w] || real(w); }); });
+    return bad.some(function (x) { return (RV.marks ? low(x) !== low(answer) : fold(x) !== fold(answer)) && (low(x).match(W) || []).every(function (w) { return a[w] || real(w); }); });
   }
 
   var api = { learn: learn, real: real, allReal: allReal, of: of, choice: choice, build: build, gap: gap, fair: fair, fold: fold };

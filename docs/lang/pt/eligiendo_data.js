@@ -286,15 +286,15 @@
       ["age *pelo* coração", "para o", "Lo que lo mueve va con *por*: *pelo coração*, *pela regra*. *Para o* sería la meta."],
       ["prefere a intimidade *à* distância", "do que a", "*Preferir* una cosa *a* otra: *a* + *a distância* = *à*. Nunca *do que*."],
       ["o chefe que ajuda *os* amigos", "aos", "*Ajudar alguém* va sin *a*, también con personas: *ajuda os amigos*."],
-      ["a Sofía assistiu *a uma* palestra", "uma", "*Assistir* con el sentido de ver pide *a*: *assistiu a uma palestra*."],
+      ["a Sofía assistiu *a uma* palestra", "uma", "*Assistir* con el sentido de ver pide *a*, en la norma: *assistiu a uma palestra*."],
       ["namorou *a* ideia de escrever", "com a", "*Namorar* va directo, sin *com*: *namorou a ideia*."],
       ["A Bia lembrou-se *de um* detalhe", "um", "Con *se*, *lembrar* pide *de*: *lembrou-se de um detalhe*."]
     ],
     "w-36": [
       ["*Às* sextas-feiras, a Lapa se transforma", "Aos", "*Sexta-feira* es femenino: *a* + *as* = *às*. *Aos* va con *sábados* y *domingos*."],
-      ["antes de *irem* à roda de choro", "forem", "Tras *antes de*, infinitivo pessoal: *irem*. *Forem* va con *quando* o *se*."],
-      ["Graças *àquela* obra", "a aquela", "*A* + *aquela* se funden siempre, con crase: *àquela*."],
-      ["o bonde que vai *a* Santa Teresa", "para a", "*Santa Teresa* va sin artículo: queda la preposición sola, *a*, y por eso no hay crase."],
+      ["o João chegaram *à* Rua Joaquim Silva", "a", "*Chegar* pide *a* y *rua* lleva artículo: *a* + *a* = *à*."],
+      ["a água chegava *às* fontes do Centro", "as", "*Chegar* pide *a*, y *as fontes* lleva artículo: *às*."],
+      ["o bonde que vai *a* Santa Teresa", "à", "*Santa Teresa* va sin artículo: queda la preposición sola, *a*, y por eso no hay crase."],
       ["bolinhos de bacalhau *à moda* portuguesa", "na moda", "Al estilo de: *à moda*, con crase. *Na moda* es «de moda»."],
       ["agora *a* vê em toda parte", "lhe", "*Ver* va directo: *a vê* (la crase). Este *a* es pronombre, sin acento."]
     ],
@@ -385,7 +385,7 @@
     "w-47": [
       ["Poucos temas geram *tanto* debate", "tão", "Con un sustantivo, *tanto… quanto*. *Tão* va delante de un adjetivo."],
       ["*Em primeiro lugar*, convém lembrar", "Em suma", "Abre los argumentos: *em primeiro lugar*. *Em suma* los cierra."],
-      ["para muitos, o jeitinho *é* criatividade", "seja", "*Tudo indica que* suaviza, pero afirma: indicativo, *é*."],
+      ["para muitos, o jeitinho *é* criatividade", "seja", "*Tudo indica que* suaviza, pero afirma: indicativo, igual que *para outros, é*."],
       ["*Segundo* ele, o país oscila", "Seguindo", "«Según él» = *segundo ele*. *Seguindo* es «siguiendo»."],
       ["Ainda que o jeitinho *resolva*", "resolve", "*Ainda que* (aunque) pide subjuntivo: *resolva*, aunque sea un hecho."],
       ["é possível que *reforce* desigualdades", "reforça", "*É possível que* pide subjuntivo: *reforçar* da *reforce*."],

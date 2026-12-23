@@ -134,7 +134,7 @@
       ["möchten lieber in *die* zweite Klinik", "der", "Quieren ir a esa otra clínica (*wohin?*): acusativo, *in die*."],
       ["Semmelweis fragt *sich*: Was", "ihn", "Se pregunta a sí mismo: *sich*. *ihn* sería a otro."],
       ["bei einer Autopsie *einen* Arzt", "ein", "El estudiante lastima al médico: es el objeto, *einen Arzt*."],
-      ["Aber viele Kollegen ärgern *sich*. Sind", "ihnen", "*sich ärgern* = enojarse: el reflexivo de *ellos* es *sich*, en todos los casos."],
+      ["Aber viele Kollegen ärgern *sich*. Sind", "ihnen", "*sich ärgern* = enojarse: el reflexivo de *sie* (ellos) es siempre *sich*."],
       ["und wasch *dir* die Hände", "dich", "Ya hay un objeto, *die Hände*: el reflexivo pasa a dativo, *dir*."]
     ],
     "w-18": [
@@ -202,6 +202,7 @@
     "w-25": [
       ["Nietzsche in *den* Schweizer Bergen", "die", "Pasea estando ahí, en la montaña (*wo?*): dativo plural, *in den Bergen*."],
       ["Was *wäre*, wenn nachts", "würde", "«¿Qué **sería** si…?»: el condicional de *sein* es *wäre*. *würde* necesita un infinitivo."],
+      ["Er *würde* dir sagen", "wurde", "Es imaginado: *würde* + infinitivo, «diría». *wurde*, sin diéresis, es el pasado de *werden*."],
       ["und nicht nur einmal, *sondern* unendlich", "aber", "Corrige lo que se negó: no una vez, **sino** infinitas. Con *nicht* adelante, *sondern*."],
       ["jede Freude *würden* zurückkommen", "wären", "*zurückkommen* está en infinitivo: *würden* + infinitivo."],
       ["Oder könntest du *ihm* sagen", "ihn", "Decirle algo a alguien: la persona va en dativo, *ihm*."],
@@ -251,7 +252,7 @@
       ["*Wäre* Benjamin einen Tag", ["Hätte", "Wenn"], "*kommen* va con *sein*: *wäre gekommen*. Con *wenn*, el auxiliar iría al final."],
       ["Dann *hätten* die Leute", "würden", "«Habrían oído»: con participio (*gehört*) va *hätten*. *würden* pide infinitivo."],
       ["und Benjamin *wäre* gar nicht", "würde", "«No habría salido»: hay participio (*losgegangen*), entonces *wäre*, no *würde*."],
-      ["*Wäre* er in Amerika", "Hätte", "*werden* (llegar a ser) va con *sein*: *wäre geworden*."]
+      ["Welche Bücher *hätte* Benjamin", "hatte", "Nunca llegó a escribirlos: *hätte geschrieben*, «habría escrito». *hatte* cuenta algo que sí pasó."],
     ],
     "w-31": [
       ["müssen schnell gebaut *werden*, und", "worden", "Con un modal (*müssen*) la pasiva termina en infinitivo: participio + *werden*."],
