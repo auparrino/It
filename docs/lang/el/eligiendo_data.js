@@ -119,7 +119,7 @@
       ["Είναι από την Κρήτη, πολύ *καλές*", "καλοί", "Habla de *οι ντομάτες*, femenino plural: *καλές*."],
       ["Έχετε *πράσινα* μήλα", "πράσινες", "La manzana es neutra (*το μήλο*): *πράσινα μήλα*."],
       ["Δεν μου *αρέσουν* πολύ", "αρέσει", "Lo que no le gusta son *τα πορτοκάλια*, varias: *αρέσουν*."],
-      ["Μετά αγοράζει *μαύρες* ελιές", "μαύρα", "*η ελιά, οι ελιές*: femenino plural, *μαύρες*."],
+      ["Μετά αγοράζει *μαύρες* ελιές", "μαύρα", "*η ελιά, οι ελιές*: femenino plural, *μαύρες*."]
     ],
     // ── Semanas 10 a 14: los verbos en -μαι, να, θα, el aoristo, lo / la ──
     "w-10": [
@@ -450,13 +450,13 @@
       ["οι πολίτες *πληρώνονται* για να", "πληρώνουν", "Cobran por ir, y así pueden venir los pobres: pasiva, «les pagan»."]
     ],
     "w-28b": [
-      ["«*Απαγορεύεται* το κάπνισμα στις", "Απαγορεύει", "«Se prohíbe»: el «se» del cartel es la pasiva, *-εται*."],
+      ["«*Απαγορεύεται* το κάπνισμα στις", "Απαγορεύονται", "Lo prohibido es una sola cosa, *το κάπνισμα*: singular, *-εται*."],
       ["Το πάρκινγκ *χρησιμοποιείται* μόνο", "χρησιμοποιεί", "El estacionamiento lo usan otros (*από τους ενοίκους*): pasiva."],
       ["Δεν επιτρέπεται *η* μουσική", "τη", "Lo que no se permite es el sujeto: nominativo, *η μουσική*."],
       ["και ένας άλλος που *του* απαντάει", "τον", "«Le contesta» a él: a quién, *του*."],
       ["«*Απαγορεύονται* τα σκυλιά»", "Απαγορεύεται", "Son varios, *τα σκυλιά*: el verbo concuerda, *-ονται*."],
       ["Δεν *χρειάζεται* να πληρώσεις", "χρειάζεσαι", "«No hace falta que…» es impersonal: *χρειάζεται να*, aunque hable de vos."],
-      ["«δεν *απαγορευόταν* τίποτα", "απαγόρευε", "«No se prohibía nada»: pasiva. *απαγόρευε* es alguien que prohibía."]
+      ["«δεν *απαγορευόταν* τίποτα", "απαγορεύεται", "Habla de cuando era chica, como *κάπνιζαν*: «no se prohibía», imperfecto."]
     ],
     "w-29": [
       ["Ο Παρθενώνας *χτίστηκε* πάνω", "έχτισε", "El templo no construyó nada: «fue construido», *χτίστηκε*."],
@@ -469,11 +469,11 @@
     ],
     "w-29b": [
       ["Ένα αρχαίο άγαλμα από μάρμαρο *ανακαλύφθηκε*", "ανακάλυψε", "La estatua no descubrió: «fue descubierta», *-φθηκε*."],
-      ["εκεί όπου θα *χτιστεί* μια", "χτίσει", "El edificio «se va a construir»: pasiva con *θα*, *χτιστεί*."],
       ["και ειδοποιήθηκαν *οι* αρχαιολόγοι", "τους", "«Fueron avisados los arqueólogos»: en la pasiva son el sujeto, *οι*."],
-      ["Θα *μεταφερθεί* στο", "μεταφέρθηκε", "Después de *θα*: *-θηκε* pasa a *-θεί*."],
+      ["Θα *μεταφερθεί* στο", "μεταφέρει", "La estatua no lleva nada: «va a ser llevada», pasiva con *θα*."],
       ["Χθες το απόγευμα *συνελήφθη* από", "συνέλαβε", "*από την αστυνομία*: a él lo detuvieron. *συνέλαβε* es «detuvo»."],
-      ["Τα αγάλματα *βρέθηκαν* στην", "βρήκαν", "Las estatuas no encontraron nada: «aparecieron», *βρέθηκαν*."],
+      ["στην τσάντα του και θα *επιστραφούν*", "επιστράφηκαν", "Después de *θα*: *-θηκαν* pasa a *-θούν*. Todavía no pasó."],
+      ["Δύο άνθρωποι *τραυματίστηκαν* ελαφρά", "τραυμάτισαν", "Ellos no hirieron a nadie: «resultaron heridos», pasiva."],
       ["Ευτυχώς δεν σκοτώθηκε *κανείς*", "κάποιος", "Con *δεν*, «nadie»: *κανείς*."]
     ],
     "w-30": [
@@ -513,9 +513,9 @@
       ["Αν *είχα κερδίσει* όταν", "κέρδιζα", "Habla de cuando era joven, y sigue *θα είχα πουλήσει*: *αν* + *είχα*."]
     ],
     "w-32": [
-      ["Ανάμεσα στα έργα του που *σώθηκαν*", "έσωσαν", "Las obras «se salvaron»: pasiva. *έσωσαν* es salvar a otro."],
       ["Ας *σκεφτούμε*, λέει", "σκεφτήκαμε", "«Pensemos»: *ας* + la forma que va con *να*."],
       ["μια πόλη, που έχει *ό,τι* χρειάζεται", "ότι", "«Lo que hace falta»: *ό,τι*, con coma."],
+      ["Η πόλη *γεννήθηκε* από την ανάγκη", "γέννησε", "«Nació»: *γεννήθηκε*. *γέννησε* es dar a luz a otro."],
       ["πολιτικό ζώο, πιο πολιτικό *από*", "που", "«Más político que las abejas»: *πιο… από*."],
       ["Και αν κάποιος *ζούσε* εντελώς", "ζήσει", "Imagina algo que no es, como *χρειαζόταν* y *θα ήταν*: imperfecto."],
       ["Τότε, γράφει, δεν *θα ήταν* άνθρωπος", "θα είναι", "«No sería»: responde a *αν ζούσε*, con *θα* + imperfecto."],
@@ -642,7 +642,7 @@
       ["Πριν *πάρουν* τα όπλα", "πήραν", "*πριν* lleva el tema de *να* aunque hable del pasado: *πριν πάρουν*."],
       ["Δύο άνθρωποι *τις* έφεραν", "τους", "Trajeron las ideas, femenino (*οι ιδέες*): *τις*."],
       ["και έμαθε τι *είχε γίνει* στη Γαλλία", "έχει γίνει", "Pasó antes de que él se enterara: anterior a otro pasado, *είχε*."],
-      ["οι Αυστριακοί τον *συνέλαβαν* στην", "συνελήφθη", "Los austríacos lo detuvieron: activa. *συνελήφθη* es «fue detenido»."],
+      ["οι Αυστριακοί τον *συνέλαβαν* στην", "συνελήφθησαν", "Los austríacos lo detuvieron: activa. *συνελήφθησαν* es «fueron detenidos»."],
       ["Τον Ιούνιο του 1798 *θανατώθηκε*", "θανάτωσε", "Lo mataron a él: pasiva, *-θηκε*."],
       ["αλλά τον «Θούριο» τον τραγουδούσαν *οι*", "τους", "El himno va adelante; los que cantaban son el sujeto: *οι*."],
       ["Όταν άρχισε η επανάσταση, έγραψε *ότι*", "αν", "Lo afirmó, no lo preguntó: *έγραψε ότι*."]
@@ -651,7 +651,7 @@
       ["Το 1814 *ιδρύθηκε* στην Οδησσό", "ίδρυσε", "La fundaron tres comerciantes (*από τρεις…*): pasiva."],
       ["Ο σκοπός της ήταν ένας: η ελευθερία του *έθνους*", "έθνος", "La libertad «de la nación»: *το έθνος* → *του έθνους*."],
       ["και η 25η Μαρτίου *γιορτάζεται*", "γιορτάζει", "«Se festeja»: el día no festeja, pasiva."],
-      ["Τον Ιανουάριο του 1822 *ψηφίστηκε*", "ψήφισε", "La constitución «fue votada»: es el sujeto, pasiva."],
+      ["Το 1825 ήρθε από την Αίγυπτο *ο* Ιμπραήμ", "τον", "Ibrahim es el que vino: sujeto, *ο*, aunque vaya detrás del verbo."],
       ["έπεσε το Μεσολόγγι, όπου *είχε πεθάνει*", "έχει πεθάνει", "Dos años antes de esa caída: anterior a otro pasado, *είχε*."],
       ["Αν δεν *είχαν βοηθήσει* οι μεγάλες", "βοηθούσαν", "Ya no se puede cambiar, y sigue *θα είχε χαθεί*: *αν* + *είχαν*."],
       ["στο Λονδίνο, οι τρεις δυνάμεις *αναγνώρισαν*", "αναγνωρίστηκαν", "Las potencias reconocen a Grecia, que es el objeto: activa."]
@@ -705,7 +705,7 @@
       ["«Κλείνει για τα αυτοκίνητα *η* κεντρική πλατεία»", "την", "El titular pone el verbo adelante; la plaza es la que se cierra: sujeto, *η*."],
       ["«Ο δήμαρχος χαρίζει την πόλη *στους*", "τους", "Regala la ciudad «a los peatones»: a quién, *σε* + acusativo."],
       ["Ο συντάκτης δημοσιεύει και δύο δηλώσεις: *του*", "ο", "Declaraciones «del» intendente: genitivo, como *του προέδρου*."],
-      ["Γράφει ότι «*αναμένεται* χάος»", "αναμένει", "«Se espera caos»: el «se» de la prensa es la pasiva."],
+      ["Γράφει ότι «*αναμένεται* χάος»", "αναμένονται", "«Se espera caos»: el «se» de la prensa concuerda, y *χάος* es singular."],
       ["αλλά δεν λέει ποιος το *εκτιμά*", "εκτιμάται", "Pregunta quién lo estima: hay sujeto (*ποιος*) y objeto (*το*), activa."],
       ["και μια φήμη: ο δήμαρχος *φέρεται*", "φέρει", "El rumor, «al parecer querría»: *φέρεται να*. *φέρει* es «lleva»."],
       ["έβγαλε νέα ανακοίνωση και *διέψευσε*", "διαψεύστηκε", "La municipalidad desmintió el rumor, que es el objeto: activa."]
@@ -734,14 +734,14 @@
       ["Ο βασιλιάς έμενε, αλλά οι νόμοι *ψηφίζονταν*", "ψήφιζαν", "Las leyes no votan: «se votaban» (*από μια Βουλή*), pasiva."],
       ["και από μια Γερουσία που διάλεγε *ο*", "τον", "El rey elegía el Senado: sujeto, *ο*, aunque cierre la frase."],
       ["Η Γερουσία *καταργήθηκε*", "κατάργησε", "El Senado «fue suprimido»: pasiva."],
-      ["Τα δικαιώματα των πολιτών *κατοχυρώθηκαν*", "κατοχύρωσαν", "Los derechos «quedaron garantizados»: son el sujeto, pasiva."],
+      ["και οι δημόσιοι υπάλληλοι *προστατεύτηκαν*", "προστάτευσαν", "Los empleados «quedaron protegidos»: son el sujeto, pasiva."],
       ["με Πρόεδρο που *εκλέγεται* από", "εκλέγει", "Lo elige el Parlamento (*από τη Βουλή*): pasiva."]
     ],
     "w-44b": [
       ["Δεν είναι λογοτεχνία: είναι *γραμμένο*", "γραμμένη", "Lo escrito es *το Σύνταγμα*, neutro, y no *λογοτεχνία*."],
       ["«Θεμέλιο του *πολιτεύματος* είναι", "πολίτευμα", "El fundamento «del régimen»: *το πολίτευμα* → *του πολιτεύματος*."],
-      ["και ότι όλοι οι Έλληνες *δικαιούνται* δωρεάν", "οφείλουν", "El Estado la da: los griegos «tienen derecho a» ella. *οφείλουν* es «deben»."],
       ["Αν δεν *απαντήσει*, παραβιάζει", "θα απαντήσει", "Después del *αν* de condición no va *θα*."],
+      ["και ότι όλοι οι Έλληνες *δικαιούνται* δωρεάν", "οφείλουν", "El Estado la da: los griegos «tienen derecho a» ella. *οφείλουν* es «deben»."],
       ["η ανώτατη εκπαίδευση *παρέχεται*", "παρέχει", "La brindan otros (*από ιδρύματα*): la pasiva de la ley."],
       ["η ψήφος είναι υποχρεωτική, *παρόλο που*", "επειδή", "Es obligatorio y nadie paga multa: «aunque»."],
       ["η τήρηση του *Συντάγματος* επαφίεται", "Σύνταγμα", "El cumplimiento «de la Constitución»: *του Συντάγματος*."]
@@ -765,11 +765,11 @@
       ["Αυτόν τον θρύλο θυμήθηκαν *οι*", "τους", "La leyenda va adelante; los que la recordaron son el sujeto: *οι*."]
     ],
     "w-46": [
-      ["Τον Φεβρουάριο του 1945 *υπογράφτηκε*", "υπέγραψε", "El acuerdo «se firmó»: es el sujeto, pasiva."],
+      ["στη Βάρκιζα και οι αντάρτες *παρέδωσαν*", "παραδόθηκαν", "Ellos entregaron las armas, que son el objeto: activa. *παραδόθηκαν* es «se rindieron»."],
       ["χιλιάδες αριστεροί μπήκαν στη φυλακή ή *σκοτώθηκαν*", "σκότωσαν", "*από ένοπλες ομάδες* dice quién lo hizo: a ellos los mataron."],
       ["χωρίς το ΚΚΕ, που αποφάσισε *να μην*", "ότι δεν", "«Decidió no participar»: *αποφασίζω να*, y detrás de *να*, *μην*."],
-      ["Χωριά *κάηκαν*, οικογένειες", "έκαψαν", "Los pueblos no quemaron: «fueron quemados», *κάηκαν*."],
-      ["Χιλιάδες παιδιά από τα χωριά του βορρά *στάλθηκαν*", "έστειλαν", "A los chicos los mandaron: pasiva, *στάλθηκαν*."],
+      ["στον Γράμμο και στο Βίτσι, *όσοι* αντάρτες", "όσους", "«Los que quedaron, pasaron»: son el sujeto, *όσοι*."],
+      ["Άλλοι *στάλθηκαν* εξόριστοι", "έστειλαν", "*Άλλοι*, en nominativo, son los mandados al destierro: pasiva."],
       ["ο Εμφύλιος ήταν ένα θέμα *για το οποίο*", "το οποίο", "«Del que nadie hablaba»: *μιλάω για*, y la preposición va delante."],
       ["πόλεμο εναντίον *συμμοριών*", "συμμορίες", "*εναντίον* va con genitivo: *συμμοριών*."]
     ],
@@ -785,7 +785,7 @@
     "w-47": [
       ["*Οποιοδήποτε* βιβλίο, τραγούδι", "Οτιδήποτε", "«Cualquier libro», con un sustantivo: *οποιοδήποτε*. *Οτιδήποτε* va solo, «cualquier cosa»."],
       ["*Απαγορεύτηκε* ακόμα και η", "Απαγόρευσε", "La música (*η μουσική*) es el sujeto: «fue prohibida», pasiva."],
-      ["Χιλιάδες πολίτες *συνελήφθησαν*", "συνέλαβαν", "A los ciudadanos los detuvieron: pasiva."],
+      ["πολλοί *εξορίστηκαν* σε νησιά", "εξόρισαν", "*πολλοί*, en nominativo, son los desterrados: pasiva, *-στηκαν*."],
       ["εναντίον του καθεστώτος, *είτε* ήταν", "ούτε", "«Fuera comunista o demócrata»: *είτε… είτε*."],
       ["Οι φοιτητές όμως δεν *τον* πίστεψαν", "του", "«No le creyeron»: *πιστεύω* lleva a la persona en acusativo."],
       ["*Ακόμα κι αν* βρεθούν νέα", "Αν και", "Quizás aparezcan, quizás no: «aunque aparezcan». *Αν και* es para lo cierto."],
@@ -812,7 +812,6 @@
       ["Ο Νίκος Καζαντζάκης *γεννήθηκε* στο", "γέννησε", "«Nació»: *γεννήθηκε*. *γέννησε* es «dio a luz»."],
       ["Από τους δύο πήρε μια ιδέα που *δεν άφησε* ποτέ", "άφησε", "*ποτέ* como «nunca» lleva *δεν*."],
       ["Τα ταξίδια του *τα* περιέγραψε", "τους", "Repite a *τα ταξίδια*, neutro plural en griego: *τα*."],
-      ["Τα βιβλία του *μεταφράστηκαν* σε", "μετέφρασαν", "Los libros «fueron traducidos»: son el sujeto, pasiva."],
       ["και από τον «Ζορμπά» *γυρίστηκε*", "γύρισε", "La película «fue filmada»: pasiva. *γύρισε η ταινία* sería «volvió»."],
       ["Στην Ελλάδα ο συγγραφέας *κατηγορήθηκε*", "κατηγόρησε", "Lo acusaron a él (*από κληρικούς*): pasiva."],
       ["*Θάφτηκε* στο Ηράκλειο", "Έθαψε", "A él lo enterraron: *θάβω* → *θάφτηκε*. *Έθαψε* es «enterró»."]
