@@ -266,7 +266,7 @@
   function blockFor(it, ctx) {
     ctx = ctx || {};
     var course = ctx.course;
-    if (!course || !eligibleForBlock(it)) return null;
+    if (!course || !eligibleForBlock(it) || /^duel:/.test(it.id || "") || it.src === "duello") return null;
     var I = index(course);
     if (!I.N) return null;
     var P = DATA(), MIN = P.minScore || 6;
@@ -283,7 +283,15 @@
       var mine = pb ? inWeek.filter(function (x) { return pb.indexOf(x.i) >= 0; }) : inWeek;
       if (mine.length) {
         r = bestOf(mine, q, meta, I);
-        return found(r.x || mine[0], r.s, mine.length === 1 || r.s >= MIN);
+        // Only when that block does speak of what the item asks: the part
+        // where the week leaves its mixed exercises explains none of them
+        // («Ieri sono andato» opened the formal imperative).
+        if (r.x && r.s >= MIN && r.keys > 0) return found(r.x, r.s, true);
+        var own = r.x && (r.s >= MIN || r.keys > 0) ? found(r.x, r.s, false) : null;
+        // «duelo»: its two forms and its reason say it already
+        var all = bestOf(I.blocks.filter(function (x) { return x.week <= Math.max(wk, unlocked); }), q, meta, I);
+        if (all.x && all.s >= MIN * 4 && all.keys > 0 && all.hits >= 2) return found(all.x, all.s, true);
+        return own;
       }
     }
 

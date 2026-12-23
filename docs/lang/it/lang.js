@@ -83,7 +83,7 @@
     refNames: { dummies: "<b>Italian Grammar For Dummies</b>", routledge: "<b>Soluzioni</b> (Routledge)" },
 
     // Why: the learner's goal, on Hoje / Oggi.
-    why: [["viaje", "🧳 Viajar"], ["familia", "👵 Familia, nonni"], ["ciudadania", "🇮🇹 Ciudadanía"], ["trabajo", "💼 Trabajo"],
+    why: [["leer", "📚 Leer historia, política y filosofía"], ["viaje", "🧳 Viajar"], ["familia", "👵 Familia, nonni"], ["ciudadania", "🇮🇹 Ciudadanía"], ["trabajo", "💼 Trabajo"],
           ["musica", "🎶 Música, ópera, cine"], ["pareja", "❤️ Pareja, amigos"], ["estudio", "🎓 Estudiar allá"]],
 
     /* The C1 exam: the provas (their ids are the data keys of
@@ -149,6 +149,8 @@
                 colors: ["--cobalto", "--oro", "--azzurro", "--terracotta-chiara", "--verde-chiaro", "--buganvillea", "--azzurro-chiaro"], fallback: "#1d4f9c" },
 
     ui: {
+
+      searchEx: "congiuntivo, viaggiare, Gramsci…",
       langEs: "italiano",            // «en italiano», «tu italiano escrito»
       wordAdj: "italiana",           // «¿Es una palabra italiana?»
       // Three places (4.0): the path of the week, the library with everything, and the profile

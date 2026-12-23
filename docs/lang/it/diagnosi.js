@@ -956,6 +956,10 @@
       if (!itG && !head && !/[oaie]$/.test(g)) return { cat: "ortografia", slip: false,
         hint: "La palabra marcada no existe así.",
         explain: "Se escribe " + it(e) + "." };
+      // Not a noun nor an adjective (magari, aspettate, ci, molto + adjective):
+      // its last vowel says nothing of gender or number.
+      if (!head && !DATA.nouns[e] && !DATA.nounsByPlural[e] && !DATA.adj[e]) return { cat: "lessico", slip: false,
+        hint: "La palabra marcada no es esa: mirá cómo termina.", explain: "Acá va " + it(e) + "." };
       return { cat: "accordo", slip: false,
         hint: head ? "Revisá la concordancia de la palabra marcada: ¿con qué palabra concuerda?"
                    : "Revisá la terminación de la palabra marcada: la vocal final marca género y número.",

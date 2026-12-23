@@ -122,7 +122,7 @@ VOCAB = {
     ["a novela", "la telenovela", "A novela das nove parou o país.", "Falso amigo: telenovela. *A novela das nove* = la del horario central. La novela literaria es *romance*."],
     ["o conto", "el cuento", "Clarice Lispector escreveu contos inesquecíveis.", "De *contar*. *Conto de fadas* = cuento de hadas; *contista* = cuentista."],
     ["a crônica", "la crónica (texto breve del diario, género brasileño)", "Rubem Braga escrevia crônicas sobre o Rio.", "Texto breve y personal sobre lo cotidiano, típico de los diarios. Cronistas: Rubem Braga, Fernando Sabino."],
-    ["o / a personagem", "el personaje", "Capitu é a personagem mais discutida da literatura brasileira.", "Admite los dos géneros: *o personagem* o *a personagem*. Aunque termine en *-agem*, no es solo femenino."],
+    ["a personagem", "el personaje", "Capitu é a personagem mais discutida da literatura brasileira.", "Admite los dos géneros: *o personagem* o *a personagem*. Aunque termine en *-agem*, no es solo femenino."],
     ["o enredo", "la trama, el argumento", "O enredo de «Vidas Secas» se passa no sertão.", "La trama. En el carnaval, el tema del desfile de una escuela: de ahí el *samba-enredo*."],
     ["a capa", "la tapa (de un libro, una revista)", "A capa do livro é linda.", "*Capa dura* = tapa dura; *de capa* = en la tapa, en portada. También capa (prenda)."],
     ["a orelha", "la solapa; también «la oreja»", "Li a orelha e resolvi comprar o livro.", "Solapa del libro y oreja. *Estar de orelha em pé* = estar alerta, con la oreja parada."],

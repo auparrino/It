@@ -82,6 +82,10 @@ function chromiumPath() {
           }
         });
       }
+      // the three rounds of the practice and the week's duel (4.1)
+      const w13 = s.weekStats[13];
+      w13.rondas = { elegir: { pct: 100, n: 1 }, escribir: { pct: 100, n: 1 }, mezclar: { pct: 100, n: 1 } };
+      window.__test.plan(13).filter(x => x.kind === "duello").forEach(x => { s.duelli = s.duelli || {}; s.duelli[x.arg] = { pct: 100, n: 1, at: Date.now() }; });
       // the week's reading, where the course has one (Greek, German)
       window.__test.plan(13).filter(x => x.kind === "ep" && !x.done).forEach(x => {
         s.letture = s.letture || {}; s.letture[x.arg] = { pct: 100, n: 1, at: Date.now() };

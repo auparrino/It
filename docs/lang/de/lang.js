@@ -81,7 +81,7 @@
 
     refNames: {},
 
-    why: [["viaje", "🧳 Viajar"], ["vivir", "🏠 Vivir en Alemania, Austria o Suiza"], ["trabajo", "💼 Trabajo"],
+    why: [["leer", "📚 Leer historia, política y filosofía"], ["viaje", "🧳 Viajar"], ["vivir", "🏠 Vivir en Alemania, Austria o Suiza"], ["trabajo", "💼 Trabajo"],
           ["estudio", "🎓 Estudiar allá"], ["familia", "👨‍👩‍👧 Familia y raíces"], ["cultura", "🎻 Música, cine, libros"],
           ["goethe", "📜 El Goethe-Zertifikat"]],
 
@@ -143,6 +143,8 @@
                 colors: ["--mar", "--mar-claro", "--sol", "--mata", "--ceu", "--coral", "--holz"], fallback: "#1b6fb3" },
 
     ui: {
+
+      searchEx: "dativo, viajar, Kant…",
       langEs: "alemán",
       wordAdj: "alemana",
       // Three places (4.0): the path of the week, the library with everything, and the profile

@@ -310,12 +310,14 @@ course.weeks.forEach(function (w) {
     do {
       if (rounds % 3 === 0 && rounds) { newDay(); extras(); }
       rounds++;
-      var items = Drills.buildRound(course, w, { map: map, state: state });
+      // the three rounds of the practice (rondas.js); then any other round
+      var rp = ctx.Rondas.plan(state, w.week), items = rp.all ? Drills.buildRound(course, w, { map: map, state: state }) : ctx.Rondas.build(course, w, state, rp.next.id, { map: map });
       items.forEach(function (it) { if (map[it.id]) poolServed[it.id] = (poolServed[it.id] || 0) + 1; });
       var racc = play(items, "round", w.week);
+      if (!rp.all) ctx.Rondas.done(state, w.week, rp.next.id, racc.asked ? Math.round((racc.firstRight || 0) / (racc.firstAsked || 1) * 100) : 0);
       roundAsked += racc.asked; roundSec += racc.sec;
       ws = state.weekStats[w.week] || { attempts: 0, right: 0 };
-    } while (ws.right < 20 && rounds < 12);
+    } while (!ctx.Rondas.plan(state, w.week).all && rounds < 12);
     // Dominala: una sola sesión; si no llega al 85 %, otra ronda y otro
     // intento, como en la app (que no pone tope).  El jugador simulado no
     // aprende (acierta el 90 % / 80 % siempre) y queda justo en el umbral:
@@ -335,7 +337,7 @@ course.weeks.forEach(function (w) {
       if (dacc.firstAsked && dacc.firstRight / dacc.firstAsked >= 0.85) ws.dominated = true;
       else { var r2 = play(Drills.buildRound(course, w, { map: map, state: state }), "round", w.week); roundAsked += r2.asked; roundSec += r2.sec; }
     }
-    if (ws.right >= 20) state.unlocked = Math.min(52, w.week + 1);
+    if (ctx.Rondas.plan(state, w.week).all) state.unlocked = Math.min(52, w.week + 1);
     var distinct = Object.keys(poolServed).length;
     var maxRep = 0; Object.keys(poolServed).forEach(function (k) { maxRep = Math.max(maxRep, poolServed[k]); });
     missions.push({ m: "entrenamiento", rounds: rounds, asked: roundAsked, sec: roundSec, pool: pool.length,

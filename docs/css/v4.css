@@ -295,3 +295,13 @@ body.ingame .feedback #next, body.ingame .feedback #lesnext2 { background: var(-
 .cr-q.wait .cr-b, .cr-b.off { color: var(--gri); box-shadow: 0 0 0 1.5px var(--fil); }
 .cr-b.si { background: var(--bien); color: var(--hoja); box-shadow: none; } .cr-b.no { background: color-mix(in srgb, var(--mal) 14%, transparent); color: var(--mal); box-shadow: none; }
 .pz.cr-x { opacity: .4; text-decoration: line-through; }
+
+/* ------------------------------------------------- las rondas de la práctica */
+
+.round-name { margin: 8px 0 12px; width: fit-content; max-width: 100%; padding: 6px 14px; border-radius: 14px; background: color-mix(in srgb, var(--hoja) 90%, transparent); font-size: .92rem; line-height: 1.35; color: var(--tin); }
+.rondas { list-style: none; counter-reset: r; margin: 14px 0; padding: 0; }
+.rondas li { counter-increment: r; display: flex; align-items: center; gap: 12px; min-height: 48px; border-top: 1.5px solid var(--fil); }
+.rondas li::before { content: counter(r); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; box-shadow: inset 0 0 0 1.5px var(--fil); }
+.rondas li.ya::before { background: var(--bien); color: var(--hoja); box-shadow: none; }
+.rondas li.es b { text-decoration: underline; text-decoration-color: var(--ac); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.rondas li span { margin-left: auto; color: var(--gri); }

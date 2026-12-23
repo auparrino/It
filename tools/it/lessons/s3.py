@@ -712,8 +712,8 @@ LESSONS = {
   "ex": [["Penso che ieri *abbia piovuto*.", "Creo que ayer llovió. (presente + antes)"],
          ["Pensavo che *piovesse*.", "Pensaba que llovía. (pasado + a la vez)"],
          ["Pensavo che *sarebbe piovuto*.", "Pensaba que iba a llover. (pasado + después)"]],
-  "tip": "Con esas dos respuestas la forma sale sola. Hacelo en voz alta al "
-         "principio: es más rápido que recordar la tabla.",
+  "tip": "Con esas dos respuestas la forma sale sola. Al principio hacete "
+         "las dos preguntas cada vez: es más rápido que recordar la tabla.",
   "more": ["Con **el mismo sujeto** no hay *che*: *di* + infinitivo, y si la "
            "acción es anterior, infinitivo compuesto: *era contento di aver "
            "cambiato la legge* (estaba contento de haber cambiado la ley), "
@@ -1322,7 +1322,8 @@ LESSONS = {
           "parta subito*. *ammettere* (reconocer) va con indicativo: *ammette "
           "che è difficile*."},
 
- {"h": "Reconocer el gerundio en lo que leés",
+ {"q": [{"prompt": "¿Qué relación marca el gerundio? «Pur essendo stanca, è uscita.»", "answer": "a pesar de estar cansada", "options": ["a pesar de estar cansada", "por estar cansada", "cuando estaba cansada"]}, {"prompt": "«Essendo tardi, siamo andati via.» ¿Por qué se fueron?", "answer": "porque era tarde", "options": ["porque era tarde", "aunque era tarde", "hasta que fue tarde"]}, {"prompt": "«Aunque es rico, vive en una casa chica.»", "stem": "___ ricco, vive in una casa piccola.", "answer": "Pur essendo", "options": ["Pur essendo", "Essendo", "Stando"]}],
+  "h": "Reconocer el gerundio en lo que leés",
   "r": "En relatos y diarios aparece el **gerundio solo**, sin *stare*. "
        "Puede decir cuándo, por qué, a pesar de qué o cómo.",
   "ex": [["*Tornando* a casa, ho visto Marco.", "Volviendo a casa (cuando volvía), vi a Marco."],

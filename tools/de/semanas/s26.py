@@ -246,7 +246,7 @@ WEEK = {
         tr(0, "El hombre cuyo auto está roto vive al lado.", "Der Mann, dessen Auto kaputt ist, wohnt nebenan.", ["Der Mann, dessen Auto kaputt ist, wohnt nebenan.", "Der Mann, dessen Auto kaputt ist, wohnt neben uns.", "Der Mann, dessen Auto kaputt ist, wohnt nebenan bei uns."], "*der Mann* → *dessen*; la relativa va entre comas y termina con el verbo (*ist*)."),
         ty(0, "Uní con *dessen* o *deren*.", "Das ist meine Nachbarin. Ihr Hund bellt immer.", "Das ist meine Nachbarin, deren Hund immer bellt.", ["Das ist meine Nachbarin, deren Hund immer bellt.", "Das ist meine Nachbarin deren Hund immer bellt."], "*ihr Hund* (de ella) → *deren Hund*; verbo al final."),
         # parte 1 — wegen, trotz, während
-        ch(1, "Elegí la preposición.", "___ des Streiks fallen viele Züge aus.", "Wegen", ["Wegen", "Trotz", "Während"], "La huelga es la causa: *wegen*."),
+        ch(1, "Elegí la preposición.", "___ des Streiks fallen viele Züge aus.", "Wegen", ["Wegen", "Trotz", "Statt"], "La huelga es la causa: *wegen*."),
         ch(1, "Elegí la preposición.", "___ des schlechten Wetters sind wir gewandert.", "Trotz", ["Trotz", "Wegen", "Weil"], "El mal tiempo no lo impidió: *trotz*."),
         ch(1, "Elegí la preposición.", "___ der Fahrt habe ich geschlafen.", "Während", ["Während", "Wegen", "Seit"], "«Durante el viaje»: *während*."),
         ch(1, "Elegí la palabra.", "Der Zug hat Verspätung, ___ es einen Unfall gab.", "weil", ["weil", "wegen", "trotz"], "Sigue una oración con verbo al final: *weil*."),

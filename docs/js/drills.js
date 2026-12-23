@@ -41,6 +41,30 @@
     return a;
   }
 
+  /* The options of an item in any order.  The course lists the right one
+     first, so nothing shows them as they come; only true / false / not said
+     keep theirs.  A copy: the item of the course is not touched. */
+  /* A question written with no real option but the right one («faço / fago /
+     fazo»): it is answered at a glance.  The same question, among the forms
+     that compete; if there are none, as it is (a word to spell). */
+  function realOptions(it) {
+    var Rv = root.Rivales, a = String(it.answer || "").trim();
+    if (!Rv || it.recog || !it.id || it.src === "vocab" || it.src === "duello" || it.src === "prep" || it.src === "sentido" || a.split(/\s+/).length > 2 || !/_{3,}/.test(it.stem || "") || /cómo se escribe|la palabra/i.test(it.prompt || "")) return it.options;
+    // (a word to spell, a word to choose by its meaning: not forms of the same one)
+    if (!it.options.every(function (o) { return norm(o).slice(0, 2) === norm(a).slice(0, 2); })) return it.options;
+    if (!Rv.real(a) || it.options.some(function (o) { return o !== it.answer && Rv.allReal(o); })) return it.options;
+    var c = Rv.choice({ id: it.id, type: "cloze", prompt: it.prompt, stem: it.stem, answer: a, accept: it.accept || [a] }, { week: it.week || it.wk || 52 });
+    return c && c.options.length >= 3 ? c.options : it.options;
+  }
+  function mixOptions(it) {
+    if (!it || !it.options || it.options.length < 2 || it.mixed) return it;
+    var yes = String((root.LANG && root.LANG.exam && root.LANG.exam.yes) || "").toLowerCase();
+    if (yes && it.options.some(function (o) { return String(o).toLowerCase() === yes; })) return it;
+    var c = {};
+    Object.keys(it).forEach(function (k) { c[k] = it[k]; });
+    c.options = shuffle(realOptions(it)); c.mixed = 1;
+    return c;
+  }
   function sample(a, n) { return shuffle(a).slice(0, n); }
 
   /* Variety: never-seen items first, then the ones due, then those seen
@@ -251,37 +275,33 @@
     var answer = forms[p];
     var accept = acceptedFor(verb, tense, p, answer, alt);
 
-    // Distractors: the same verb in other persons, then the same person in
-    // other tenses — the mistakes a learner actually makes.  Several persons
-    // often share a form (falava/falava/falava), so the pool must be deduped
-    // or the same option shows up twice.  A skipped person (vós) is never
-    // an option, nor a right form with the other auxiliary.
-    var pool = [];
-    function add(f) {
-      if (f && f !== answer && pool.indexOf(f) < 0 && accept.indexOf(f) < 0 &&
-          !(alt && alt.indexOf(f) >= 0)) pool.push(f);
-    }
-    forms.forEach(function (f, i) { if (!skipped(i)) add(f); });
-    var tenses = known && known.length ? known : Conj.ALL_TENSES;
+    // Distractors: the forms that get mixed up with this one, all of the
+    // same verb — the same person in another tense already taught, the
+    // nearest forms of other persons.  A skipped person (vós) is never an
+    // option, nor a right form with the other auxiliary.
+    var near = function (a, b) { return Engine.editDistance(a, answer) - Engine.editDistance(b, answer); };
+    var taken = {}; taken[answer] = 1;
+    accept.concat(alt || []).forEach(function (f) { if (f) taken[f] = 1; });
+    var take = function (list, n) {
+      return list.filter(function (f) { if (!f || taken[f] || n <= 0) return false; taken[f] = 1; n--; return true; });
+    };
+    var tenses = known && known.length ? known : Conj.ALL_TENSES, others = [], rest = [];
     shuffle(tenses).forEach(function (t) {
-      if (t === tense || pool.length >= 8) return;
-      try { add(conjForms(verb, t)[p]); } catch (e) { /* no se conjuga en ese tiempo */ }
+      if (t === tense) return;
+      try { conjForms(verb, t).forEach(function (f, i) { if (f && !skipped(i)) (i === p ? others : rest).push(f); }); } catch (e) { /* no se conjuga en ese tiempo */ }
     });
-    // Last resort: other persons of other tenses, so we always reach 4 options.
-    shuffle(tenses).forEach(function (t) {
-      if (pool.length >= 3) return;
-      try {
-        conjForms(verb, t).forEach(function (f, i) { if (!skipped(i)) add(f); });
-      } catch (e) { /* no se conjuga en ese tiempo */ }
-    });
+    var pool = take(shuffle(others).sort(near), 1)
+      .concat(take(shuffle(forms.filter(function (f, i) { return f && !skipped(i); })).sort(near), 2));
+    if (pool.length < 3) pool = pool.concat(take(others, 3 - pool.length));
+    if (pool.length < 3) pool = pool.concat(take(shuffle(rest).sort(near), 3 - pool.length));
     // Still short (a verb with few distinct forms): the skipped forms after all.
-    SKIP.forEach(function (i) { if (pool.length < 3) add(forms[i]); });
+    if (pool.length < 3) pool = pool.concat(take(SKIP.map(function (i) { return forms[i]; }), 3 - pool.length));
     if (pool.length < 3) shuffle(Conj.ALL_TENSES).forEach(function (t) {
       if (pool.length >= 3) return;
-      try { conjForms(verb, t).forEach(add); } catch (e) { /* */ }
+      try { pool = pool.concat(take(conjForms(verb, t), 3 - pool.length)); } catch (e) { /* */ }
     });
 
-    var options = shuffle(sample(pool, 3).concat([answer]));
+    var options = shuffle(pool.concat([answer]));
     // «src: coniugatore» and «topic: coniugazione» are the tokens the other
     // modules and the review look for.
     return {
@@ -334,199 +354,57 @@
     return String(x).toLowerCase().replace(/[’]/g, "'").replace(/[.,!?¿¡;:«»"]/g, "").replace(/\s+/g, " ").trim();
   }
 
-  /* Distractors that test the rule, not the eye (LANG.rules.distract):
-     wrong forms of the same word, the other articles of the same number,
-     the other forms of an articulated preposition or a contraction.  A
-     word that merely looks alike («cani / temi / baci» next to «fantasmi»)
-     gives itself away by resemblance. */
-  var ART_SG = DR.artSg || [], ART_PL = DR.artPl || [];
-  var PREP_ART = DR.prepArt || {};
-  var WORD_CLASSES = DR.classes || [];
-  // The dictionary of the language's words (Diagnosi.util), or null.
-  function wordTest() { return R.isWord ? R.isWord() : null; }
-  // What the sentence says about the gap (LANG.rules.distract.variants): its
-  // own distractors, { list, traps }, or null when only the word matters.
-  function gapVariants(it) {
-    var low = String(it.answer || "").trim().replace(/’/g, "'").toLowerCase();
-    return DR.variants && low && !/\s/.test(low) ? DR.variants(it, low) : null;
-  }
-  // A word as good as the accepted one (ma / però, mas / porém) is never a distractor.
-  function sameAs(o, accepted) {
-    return (DR.same || []).some(function (g) { return g.indexOf(o) >= 0 && g.some(function (x) { return accepted[x]; }); });
-  }
-  function wordVariants(it) {
-    var ans = String(it.answer || "").trim().replace(/’/g, "'"), low = ans.toLowerCase(), out = [];
-    var gv = gapVariants(it);
-    if (!ans || /\s/.test(ans) || (!gv && ans.length < (DR.minLen || 1))) return out;
-    // Every option starts like the answer (capital or not): the capital
-    // must not give the answer away (Tisch / tische, Woher / wer).
-    var up = ans[0] !== low[0];
-    var push = function (v) {
-      if (!v) return;
-      v = up ? v.charAt(0).toUpperCase() + v.slice(1) : v.charAt(0).toLowerCase() + v.slice(1);
-      if (v.toLowerCase() !== low && out.indexOf(v) < 0) out.push(v);
-    };
-    if (gv) { shuffle(gv.list).forEach(push); return out; }
-    if (ART_SG.indexOf(low) >= 0) shuffle(ART_SG).forEach(push);
-    else if (ART_PL.indexOf(low) >= 0) shuffle(ART_PL).forEach(push);
-    Object.keys(PREP_ART).forEach(function (p) { if (PREP_ART[p].indexOf(low) >= 0) shuffle(PREP_ART[p]).forEach(push); });
-    // A word of a closed class: the other members of the class (dove →
-    // quando, come; onde → quando, como; mas → porém), never another verb.
-    WORD_CLASSES.forEach(function (cl) { if (cl.indexOf(low) >= 0) shuffle(cl).forEach(push); });
-    // A verb with a pronoun glued on (Fagli, Lasciala; chama-se, diga-me):
-    // the same verb with the other pronouns (distract.glued).
-    if (DR.glued && out.length < 3) {
-      DR.glued(low, it).forEach(function (v) {
-        push(ans[0] !== low[0] ? v.charAt(0).toUpperCase() + v.slice(1) : v);
-      });
-    }
-    if (out.length >= 3) return out;
-    // Only for nouns, adjectives and articles: a verb form with another
-    // vowel («siame» for «siamo») is not a form anybody writes, and the
-    // diagnosis would then talk about agreement.  Verb items keep the pool
-    // of other persons (step 3).
-    var nominal = it.type === "plural" || /plural|singular|concordan|adjetiv|femenin|masculin|sustantiv|artículo/i.test(it.prompt || "");
-    var BR = DR.baseRe || [/([a-zß-ÿ\u0370-\u03ff']+)\s*→/i, /\(([a-zß-ÿ\u0370-\u03ff']+)\)/i];
-    var m = BR[0].exec(it.stem || "") || BR[1].exec(it.stem || "");
-    var base = m ? m[1] : null;
-    if (it.type === "conjugate" || (!nominal && !base)) return out;
-    // The word in the stem («fantasma → ___», «(limão)»): the shapes a
-    // learner gives it (distract.shapes).  A Spanish gloss («(mamá)») is
-    // not the word to transform (distract.glossRe, and the dictionary).
-    var W = wordTest();
-    if (base && DR.glossRe && DR.glossRe.test(base)) base = null;
-    if (base && W && !W(base.toLowerCase())) base = null;
-    if (DR.shapes) DR.shapes(ans, low, base, push, shuffle);
-    return out;
-  }
-
+  /* The first sighting of a written item (rivales.js): a sentence of up to nine
+     words is built with pieces that compete («ho · ha · i · le»); a gap or a
+     longer sentence is chosen among real forms.  Without two real rivals the
+     item is written from the first time: an option that nobody would pick
+     («yo kann», «fur») asks nothing. */
   function recognitionOf(it, pool, week) {
     if (!it || !TYPED[it.type] || /\|/.test(it.answer || "") || !it.answer) return null;
-    var answer = String(it.answer);
-    if (answer.length > 90) return null;
+    var answer = String(it.answer), Rv = root.Rivales;
+    if (!Rv || answer.length > 90) return null;
     // «Copiá con el teclado: παρακαλώ»: among options it asks nothing
     if (norm(it.stem || "") === norm(answer)) return null;
-    var accepted = {};
-    (it.accept || [answer]).forEach(function (a) { accepted[norm(a)] = 1; });
-    var opts = [];
-    function add(o) {
-      if (o && !accepted[norm(o)] && !sameAs(norm(o), accepted) && opts.every(function (x) { return norm(x) !== norm(o); })) opts.push(o);
-    }
-    // 0. the alternatives the prompt itself names («o» (conjunción) o «ho»
-    //    (verbo)): that contrast is the whole point of the exercise
-    //    (only for a one- or two-word answer: a sentence is not «o» or «ho»)
-    var W0 = wordTest();
-    var inLang = W0 || function () { return true; };
-    if (answer.trim().split(/\s+/).length <= 2)
-      (String(it.prompt || "").match(/«([^»]{1,20})»/g) || []).forEach(function (q) {
-        q = q.replace(/[«»]/g, "");
-        if (/(…|\.\.\.)$/.test(q)) return;          // «Vado…»: the start of the sentence, not an option
-        // «vos», «usted»: Spanish named in the prompt is not an option
-        if (q.split(/\s+/).every(function (w) { return inLang(w.toLowerCase().replace(/’/g, "'")); })) add(q);
-      });
-    // 0b. a verb in parentheses («Tu ___ (frequentare)», «(levantar-se)»):
-    //     the other persons of that same verb in the same tense, never
-    //     another verb (conj.infRe: what an infinitive looks like).
-    var infM = CR.infRe ? CR.infRe.exec(it.stem || "") : null;
-    if (infM && Conj && opts.length < 3) {
-      var inf = infM[1].toLowerCase(), forms = null;
-      if (!Conj.VERBS[inf] && Conj.register) { try { Conj.register(inf, {}); } catch (e) { /* */ } }
-      (Conj.ALL_TENSES || Conj.SIMPLE_TENSES).forEach(function (t) {
-        if (forms) return;
-        try {
-          var f = conjForms(inf, t).map(function (x) { return x || ""; });
-          if (f.some(function (x) { return norm(x) === norm(answer) || norm(x.split(" ").slice(1).join(" ")) === norm(answer) || norm(x.split(" ").pop()) === norm(answer); }))
-            forms = f.filter(function (x, i) { return !skipped(i); });      // never a skipped person (vós)
-        } catch (e) { /* */ }
-      });
-      var multi = answer.trim().split(/\s+/).length;
-      addForms(forms, multi);
-    }
-    // 0c. a conjugated form without the infinitive in sight (___ brutto
-    //     tempo → fa; ___ muito calor → faz): the other persons of the verb
-    //     the answer belongs to.
-    if (!infM && it.type === "conjugate" && Conj && root.Diagnosi && root.Diagnosi.verbForms && opts.length < 3) {
-      var vf = root.Diagnosi.verbForms(norm(answer).split(" ").pop())[0];
-      if (vf) { try { addForms(Conj.conjugate(vf.lemma, vf.tense).filter(function (x, i) { return !skipped(i); }), answer.trim().split(/\s+/).length); } catch (e) { /* */ } }
-    }
-    function addForms(forms, multi) {
-      if (forms) shuffle(forms.filter(Boolean)).forEach(function (x) {
-        var xs = x.split(" ");
-        if (opts.length < 3) add(xs.length > multi ? xs.slice(xs.length - multi).join(" ") : x);
-      });
-    }
-    // 1. conjugation: the same verb in other persons
-    if (it.src === "coniugatore" && Conj) {
-      var m = /^conjw?:([^:]+):([^:]+):(\d)$/.exec(it.id);
-      if (m) {
-        var nfm = nonFinite(m[1], m[2]);
-        if (nfm) shuffle(nfm.wrong).forEach(add);
-        else try { shuffle(conjForms(m[1], m[2]).filter(function (x, i) { return !skipped(i) && x; })).forEach(add); } catch (e) { /* no */ }
+    var o = { week: week }, own = named(it), copy = null;
+    if (own) copy = own;
+    else {
+      if (/^(translate|qa|typed)$/.test(it.type)) copy = Rv.build(it, o);
+      // a translation is built from the sentence on the screen; anything else
+      // keeps what it asks («Pasá al passato prossimo», «Te dicen: Vai a Roma?»)
+      if (copy) copy.prompt = it.type === "translate" ? TX.buildQ || "Armá la frase. Sobran piezas: elegí la forma justa."
+        : String(it.prompt || "").replace(/^Reescrib[íi]/, "Rearmá").replace(/\bEscrib[íi](?=[\s:,.;])/g, "Armá").replace(/\bescrib[íi](?=[\s:,.;])/g, "armá").replace(/\s+$/, "") + " " + (TX.spare || "Sobran piezas.");
+      else {
+        copy = Rv.choice(it, o);
+        if (!copy) return null;
+        copy.prompt = it.type === "translate" ? (TX.translateQ || it.prompt) : it.prompt;
+        // Buttons, not a box: the prompt says choose («Escribí…» → «Elegí…»).
+        if (root.Devolucion) copy.prompt = root.Devolucion.choicePrompt(copy.prompt);
       }
     }
-    // 2. the typical errors on the answer itself
-    var gv = gapVariants(it);
-    if (opts.length < 3 && Lez && (!gv || gv.traps)) {
-      var tr = Lez.traps(answer, Math.random, week || 52, W0);
-      tr.slice(0, 3).forEach(add);
-      // Only one mistake possible: the next option carries two.
-      if (opts.length < 2 && tr.length) Lez.traps(tr[0], Math.random, week || 52, W0).slice(0, 2).forEach(add);
-    }
-    // 2b. the same word in another shape (never another word that merely
-    //     looks like a plural next to the only plural of the right word)
-    if (opts.length < 3 && it.src !== "coniugatore") {
-      wordVariants(it).forEach(function (v) { if (opts.length < 3) add(v); });
-    }
-    // 3. answers of the same kind from the same week: same shape (a letter
-    //    group against letter groups, never «ho» against «sc»), same topic
-    //    when there is one, and the sentences that share most words first
-    //    («O Rafa está com calor» against «A Bia está com sede», not «A cidade é linda»).
-    // What came before is the answer itself with a mistake (a trap, another
-    // person of the verb, another ending): the feedback can say what is
-    // wrong in it.  What comes next is another answer of the week, where
-    // there is no rule to name (app.js, answer).
-    var ownOpts = opts.length;
-    if (opts.length < 2 && pool && !gv) {
-      // a gap inside a word (___schmerzen, Kind___) asks for a piece of a word
-      var inWord = function (x) { return /[a-zß-ÿ\u0370-\u03ff]_{3,}|_{3,}[a-zß-ÿ\u0370-\u03ff]/i.test(x.stem || ""); }, piece = inWord(it);
-      var len = answer.length, short = len <= 4 && answer.indexOf(" ") < 0;
-      var words = function (x) { return norm(x).split(" "); };
-      var aw = words(answer);
-      var shared = function (x) { return words(x).filter(function (w) { return aw.indexOf(w) >= 0; }).length; };
-      var nWords = answer.trim().split(/\s+/).length;
-      var cands = pool.filter(function (x) {
-        if (!x || x.id === it.id || x.type !== it.type || !x.answer || /\|/.test(x.answer)) return false;
-        var xa = String(x.answer);
-        if (it.topic && x.topic && x.topic !== it.topic) return false;
-        if (piece !== inWord(x)) return false;
-        if (short) return xa.indexOf(" ") < 0 && Math.abs(xa.length - len) <= 2;
-        // One word in a gap tests a rule: only a near miss of the same word.
-        if (nWords === 1 && /_{3,}/.test(it.stem || "") && xa.indexOf(" ") < 0 &&
-            Engine && Engine.editDistance && Engine.editDistance(norm(xa), norm(answer)) > Math.max(2, answer.length / 2)) return false;
-        // «a gente» against «as gentes» or «a casa», never against «apenas»
-        if (nWords <= 3 && xa.trim().split(/\s+/).length !== nWords) return false;
-        // Another sentence only if it shares half the words: otherwise its
-        // meaning gives the right one away.
-        if (nWords >= 2 && shared(xa) < Math.ceil(nWords / 2)) return false;
-        return Math.abs(xa.length - len) <= Math.max(4, len / 2);
-      });
-      shuffle(cands).sort(function (a, b) { return shared(b.answer) - shared(a.answer); })
-        .slice(0, 6).forEach(function (x) { add(String(x.answer)); });
-    }
-    if (opts.length < 2) return null;
-    var copy = {};
-    Object.keys(it).forEach(function (k) { copy[k] = it[k]; });
-    copy.type = "choice";
-    copy.recog = true;
-    copy.orig = it.type;
-    copy.options = shuffle(opts.slice(0, 3).concat([answer]));
-    copy.otherAnswers = opts.slice(ownOpts, 3);
-    copy.prompt = it.type === "translate" ? (TX.translateQ || it.prompt) : it.prompt;
-    // Buttons, not a box: the prompt says choose («Escribí…» → «Elegí…»).
-    if (root.Devolucion) copy.prompt = root.Devolucion.choicePrompt(copy.prompt);
     // Said once, and only after a right answer: after a miss it reads as a threat.
     copy.recogNote = "La próxima vez esta la vas a escribir.";
     return copy;
+  }
+  // The alternatives the prompt itself names («o» (conjunción) o «ho» (verbo)),
+  // two or more: that contrast is the whole point of the exercise.
+  function named(it) {
+    var answer = String(it.answer).trim(), Rv = root.Rivales, opts = [];
+    if (answer.split(/\s+/).length > 2) return null;
+    (String(it.prompt || "").match(/«([^»]{1,20})»/g) || []).forEach(function (q) {
+      q = q.replace(/[«»]/g, "").trim();
+      if (!q || /(…|\.\.\.)$/.test(q) || opts.some(function (x) { return norm(x) === norm(q); })) return;
+      if (Rv.allReal(q)) opts.push(q);
+    });
+    // two, only when the prompt sets one against the other: «o» u «ho»
+    var duel = opts.length === 2 && /«[^»]{1,20}»[^«»]{0,25}\s(o|u|ou|oppure)\s+«[^»]{1,20}»/.test(it.prompt || "");
+    if (opts.length < 3 && !duel || !opts.some(function (x) { return norm(x) === norm(answer); })) return null;
+    var c = {};
+    Object.keys(it).forEach(function (k) { c[k] = it[k]; });
+    c.type = "choice"; c.orig = it.type; c.recog = true; c.otherAnswers = [];
+    if (opts.length === 2) c.duel = true;
+    c.options = shuffle(opts.filter(function (x) { return norm(x) !== norm(answer); }).slice(0, 3).concat([answer]));
+    if (root.Devolucion) c.prompt = root.Devolucion.choicePrompt(c.prompt);
+    return c;
   }
 
   // First sighting (no SRS card yet, not recognised before): recognition;
@@ -553,6 +431,9 @@
       (w.items || []).forEach(function (id) { var it = map[id]; if (it && it.week == null) it.week = w.week; });
     });
     indexVocab(course);
+    // the real words, and the tenses each week already knows (rivales.js)
+    if (root.Rivales) root.Rivales.learn(course);
+    COURSE = course;
     // the rule cards (reglas.js) look exercises up in this same map
     if (root.Reglas && root.Reglas.use) root.Reglas.use(course, map);
     return map;
@@ -567,7 +448,7 @@
   var VOC = null;           // word → { v, week }
 
   function indexVocab(course) {
-    VOC = {};
+    VOC = {}; SAME_ES = null;
     (course.weeks || []).forEach(function (w) {
       (w.vocab || []).forEach(function (v) { VOC[v[0]] = { v: v, week: w.week }; });
     });
@@ -577,7 +458,9 @@
   function wordKind(it, es) {
     var D = root.Diagnosi && root.Diagnosi.DATA;
     var first = String(es || "").split(/[,;/(]/)[0].trim().toLowerCase();
-    if (CR.verbRe && CR.verbRe.test(it) && /(ar|er|ir|ír)(se|lo|la|le)?$/.test(first)) return "v";
+    if ((!CR.verbRe || CR.verbRe.test(it) || !D) && /^[a-záéíóúñü]+(ar|er|ir|ír)(se|lo|la|le)?$/.test(first) && !/^(mujer|ayer|lugar|hogar|mar|taller|bar|poder|deber|placer|alquiler|militar|familiar|popular|similar|particular|primer|tercer)$/.test(first)) return /se$/.test(first) ? "vr" : "v";
+    var art = (R.vocab || {}).article;
+    if (art && art.test(it)) return "n";
     if (/^[¡¿]/.test(es || "")) return "x";
     if (/mente$/.test(it)) return "adv";
     if (D && D.nouns && (D.nouns[it] || (D.nounsByPlural && D.nounsByPlural[it]))) return "n";
@@ -593,6 +476,18 @@
     ["hora", /^(mañana|tarde|noche|mediodía|medianoche|madrugada|hoy|ayer|anteayer|pasado mañana|esta noche)\b/],
     ["dir", /^(norte|sur|este|oeste|derecha|izquierda|derecho|arriba|abajo|adelante|atrás)\b/],
     ["color", /^(rojo|azul|verde|amarillo|blanco|negro|gris|marrón|rosa|violeta|celeste|naranja)\b/],
+    ["cortesia", /^(sí|no|gracias|por favor|perdón|disculp|permiso|hola|chau|adiós|buen día|buenos días|buenas|bienvenid|de nada|salud|quizás|tal vez|claro|bueno,|ojalá)/],
+    ["enlace", /^(y|o|pero|sino|porque|aunque|sin embargo|entonces|además|también|tampoco|mientras|cuando|si|como|así que|por eso|es decir|o sea|en cambio|a pesar|ya que|apenas|hasta que|para que)\b/],
+    ["tiempo", /^(ahora|ya|todavía|después|antes|luego|pronto|siempre|nunca|a veces|a menudo|enseguida|recién|temprano|tarde|hace|desde|durante|de golpe|de repente|al final|primero|una vez|dentro de)\b/],
+    ["persona", /^(yo|vos|él|ella|nosotros|ustedes|ellos|ellas|usted|alguien|nadie|cada uno|todos|algo|nada|cualquier|ningún|algún|otro)/],
+    ["cantidad", /^(mucho|poco|un poco|bastante|demasiado|más|menos|casi|apenas|muy|tan|tanto|medio|la mitad|todo|solo)\b/],
+    ["pregunta", /^¿/],
+    ["comida", /^(el |la |los |las )?(pan|agua|café|té|vino|cerveza|leche|queso|carne|pollo|pescado|fruta|verdura|manzana|naranja|tomate|papa|arroz|huevo|sal|azúcar|aceite|manteca|sopa|ensalada|postre|torta|helado|desayuno|almuerzo|cena|plato|vaso|taza|cuchillo|tenedor|cuchara|jugo|jamón|limón|ajo|cebolla)\b/],
+    ["lugar", /^(el |la |los |las )?(casa|calle|plaza|ciudad|pueblo|barrio|escuela|oficina|hospital|farmacia|banco|correo|estación|aeropuerto|puerto|playa|mar|montaña|río|bosque|iglesia|museo|mercado|supermercado|tienda|negocio|restaurante|hotel|cocina|baño|dormitorio|habitación|jardín|puente|isla|campo|biblioteca|teatro|cine)\b/],
+    ["cuerpo", /^(el |la |los |las )?(cabeza|mano|pie|ojo|boca|nariz|oreja|brazo|pierna|espalda|panza|estómago|corazón|pelo|cara|diente|dedo|rodilla|garganta|piel|sangre)/],
+    ["ropa", /^(el |la |los |las )?(ropa|camisa|remera|pantalón|pollera|vestido|zapato|campera|abrigo|saco|sombrero|bufanda|medias|anteojos|paraguas)/],
+    ["trabajo", /^(el |la |los |las )?(médic|doctor|enfermer|abogad|maestr|profesor|ingenier|vendedor|cociner|moz|periodist|escritor|obrer|emplead|jef|director|estudiante|alumn|panader|polic|soldad|president|ministr|alcalde|rey|reina)/],
+    ["clima", /^(el |la |los |las )?(sol|lluvia|nieve|viento|nube|tormenta|calor|frío|niebla|hielo|llover|nevar)\b/],
     ["fam", /^(madre|padre|hermano|hermana|hijo|hija|tío|tía|abuel[oa]|prim[oa]|espos[oa]|marido|mujer|novi[oa]|sobrin[oa]|niet[oa]|suegr[oa]|cuñad[oa]|mamá|papá|padres|parientes)\b/]];
   function fieldOf(es) {
     var e = String(es || "").toLowerCase().trim();
@@ -623,6 +518,38 @@
     return [v[3] || "", v[2] ? "Ejemplo: *" + v[2] + "*" : ""].filter(Boolean).join(" ");
   }
 
+  /* What is right when a word is written from its Spanish: the entry whole or
+     each of its sides («obrigado / obrigada», «el (la)»), its synonyms
+     (LANG.rules.vocab.same) and any other word of the course with the very
+     same Spanish («gracias»: obrigado, valeu). */
+  var SAME_ES = null;
+  function sides(w) {
+    var out = [w].concat(String(w).indexOf(" / ") > 0 ? String(w).split(" / ") : []);
+    // «o / a personagem»: the article has two, the noun one
+    if (/^\S+ \/ \S+ \S+$/.test(w)) { var m = /^(\S+) \/ (\S+) (.+)$/.exec(w); out = [w, m[1] + " " + m[3], m[2] + " " + m[3]]; }
+    return out;
+  }
+  function wordAccept(v) {
+    if (!SAME_ES) {
+      SAME_ES = {};
+      Object.keys(VOC || {}).forEach(function (k) { var e = VOC[k].v, s = esKey(e[1]); (SAME_ES[s] = SAME_ES[s] || []).push(e[0]); });
+    }
+    var out = [], syn = ((R.vocab || {}).same || []);
+    [v[0]].concat(SAME_ES[esKey(v[1])] || []).forEach(function (w) { out = out.concat(sides(w)); });
+    syn.forEach(function (g) { if (g.some(function (x) { return out.indexOf(x) >= 0; })) out = out.concat(g); });
+    var art = (R.vocab || {}).article;
+    return out.filter(function (x, i) { return x && out.indexOf(x) === i; }).sort(function (a, b) { return (b === v[0]) - (a === v[0]); })
+      // the noun with its article is what is learnt; without it, «casi» (engine)
+      .filter(function (x) { return !art || !art.test(v[0]) || art.test(x); });
+  }
+  function esKey(es) { return String(es || "").toLowerCase().replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim(); }
+
+  // Two glosses that share a word that says something (without the notes in brackets).
+  function sameSense(a, b) {
+    var ws = function (s) { return (String(s).toLowerCase().replace(/\([^)]*\)/g, " ").match(/[a-zà-ÿ]{4,}/g) || []).filter(function (w) { return !/^(para|como|algo|alguien|sobre|hacer|estar|poner|tener|desde|hasta|entre|cada|todo|toda|otra|otro|esta|este|persona|cosa|gente|dentro|fuera)$/.test(w); }).map(function (w) { return w.slice(0, 6); }); };
+    var B = ws(b);
+    return ws(a).some(function (w) { return B.indexOf(w) >= 0; });
+  }
   function vocabItem(word, state, write) {
     var e = VOC && VOC[word];
     if (!e) return null;
@@ -634,7 +561,8 @@
       // gives itself away.
       var kind = wordKind(v[0], v[1]), topic = wordTopic(v[0]), fld = fieldOf(v[1]);
       // the whole list when the week has too few of the same kind
-      var all = Object.keys(VOC).map(function (k) { return VOC[k]; }).filter(function (x) { return x.v[0] !== v[0] && x.v[1] !== v[1]; });
+      // (nor one that says the same: «el énfasis, la insistencia» / «el énfasis; la acentuación»)
+      var all = Object.keys(VOC).map(function (k) { return VOC[k]; }).filter(function (x) { return x.v[0] !== v[0] && x.v[1] !== v[1] && !sameSense(x.v[1], v[1]); });
       var ranked = shuffle(all).map(function (x) {
         return { x: x, s: (fld && fieldOf(x.v[1]) === fld ? 8 : 0) + (topic && wordTopic(x.v[0]) === topic ? 4 : 0) +
                           (wordKind(x.v[0], x.v[1]) === kind ? 3 : 0) + (Math.abs(x.week - e.week) <= 3 ? 1 : 0) +
@@ -643,7 +571,7 @@
       var opts = [v[1]];
       var field = topic ? topicGlosses(topic, v) : [];
       ranked.filter(function (r) { return r.s >= 4; }).forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
-      shuffle(field).forEach(function (g) { if (opts.length < 4 && opts.indexOf(g) < 0) opts.push(g); });
+      shuffle(field).filter(function (g) { return !sameSense(g, v[1]); }).forEach(function (g) { if (opts.length < 4 && opts.indexOf(g) < 0) opts.push(g); });
       ranked.forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
       return { id: id, src: "vocab", type: "choice", topic: "vocabolario",
                prompt: "¿Qué significa?", stem: v[0], options: shuffle(opts), answer: v[1],
@@ -651,7 +579,7 @@
     }
     return { id: id, src: "vocab", type: "cloze", topic: "vocabolario",
              prompt: TX.howSay || "¿Cómo se dice?", stem: "«" + v[1] + "» → ___", answer: v[0],
-             accept: [v[0]], note: wordNote(v), say: v[0] };
+             accept: wordAccept(v), note: wordNote(v), say: v[0] };
   }
 
   /* A word is met before it is asked (as the phrases are): a card with the
@@ -683,7 +611,7 @@
      mission («written at least once») stayed at 0 after playing it.
      With a small size (two words inside a round, shuffled) there is no
      pair: the new ones are only recognised, as before. */
-  var VOCAB_NEW = 7;
+  var VOCAB_NEW = 8;        // new words in a round, at most: 15 are 8 + 7, not 7 + 7 + 1
   /* Two new words that look alike (schenken / schmecken, madre / padre) are
      not met in the same round: they get mixed up (Nation 2014, ch. 5).  The
      second one stays new, for the next session. */
@@ -716,11 +644,15 @@
   }
   function vocabSession(course, week, state, size) {
     if (!VOC) indexVocab(course);
+    var fixed = !!size;
     size = size || 14;
     var cards = (state && state.cards) || {}, now = Date.now();
     var own = (week.vocab || []).map(function (v) { return v[0]; }).filter(function (w) { return VOC[w]; });
     var pair = size >= 6;
-    var fresh = apart(own.filter(function (w) { return !cards["v:" + w]; })).slice(0, pair ? Math.min(VOCAB_NEW, Math.floor(size / 2)) : size);
+    var left = own.filter(function (w) { return !cards["v:" + w]; });
+    var share = Math.ceil(left.length / Math.ceil(left.length / VOCAB_NEW || 1)) || 0;       // rounds of the same size
+    var fresh = apart(left).slice(0, pair ? Math.min(share, fixed ? Math.floor(size / 2) : VOCAB_NEW) : size);
+    if (!fixed) size = Math.max(size, 2 * fresh.length);
     var unwritten = shuffle(own.filter(function (w) { return cards["v:" + w] && !cards["v:" + w].prod; }));
     var written = shuffle(own.filter(function (w) { return cards["v:" + w] && cards["v:" + w].prod; }));
     var due = shuffle(Object.keys(VOC).filter(function (w) {
@@ -731,7 +663,8 @@
     // the new words written after all the recognitions, in another order
     var writeNew = pair ? shuffle(fresh).map(function (w) { return vocabItem(w, state, true); }) : [];
     var room = Math.max(0, size - recog.length - writeNew.length);
-    var rest = unwritten.concat(written, due).slice(0, Math.max(room, fresh.length ? 0 : size))
+    // something of the week still to write: only that (one word left is a round of one, not of twelve)
+    var rest = unwritten.concat(fresh.length || unwritten.length ? [] : written, due).slice(0, Math.max(room, fresh.length ? 0 : size))
       .map(function (w) { return vocabItem(w, state); });
     return recog.concat(writeNew, rest).filter(Boolean).slice(0, size);
   }
@@ -1078,6 +1011,20 @@
 
   /* Las frases de conversación viven fuera del curso: cada repaso vuelve a
      generar su ejercicio, así la misma frase vuelve con otra forma. */
+  /* A check of a lesson comes back asking the same rule in another way (the
+     block's other questions, another of its examples), with the card of the
+     one that was missed. */
+  var COURSE = null;
+  function freshCheck(it) {
+    if (!it || it.src !== "lezione" || !Lez || !Lez.check || !COURSE || it.block == null) return it;
+    var w = (COURSE.weeks || [])[it.week - 1], b = w && w.lesson && (w.lesson.blocks || [])[it.block];
+    var q = b && Lez.check(b, Math.random, it.week, it);
+    if (!q) return it;
+    var c = {};
+    Object.keys(it).forEach(function (k) { c[k] = it[k]; });
+    c.prompt = q.prompt; c.stem = q.stem || ""; c.options = q.options; c.answer = q.answer; c.accept = [q.answer]; c.fig = q.fig;
+    return c;
+  }
   function reviewItem(map, id, opts) {
     if (map[id]) return map[id];
     if (id.indexOf("v:") === 0) return vocabItem(id.slice(2), opts && opts.state);
@@ -1092,7 +1039,7 @@
     if (root.Trampas && id.indexOf("trampa:") === 0) return root.Trampas.reviewItem(id);   // Trampas del castellano (acento, género)
     // a rule: a new sentence with it; an item another module left (Engine.enqueue)
     if (root.Reglas && id.indexOf("r:") === 0) return root.Reglas.reviewItem(id, opts && opts.state);
-    if (root.Reglas && id.indexOf("own:") === 0) return root.Reglas.ownItem(opts && opts.state, id);
+    if (root.Reglas && id.indexOf("own:") === 0) return freshCheck(root.Reglas.ownItem(opts && opts.state, id));
     return null;
   }
 
@@ -1133,8 +1080,11 @@
       due.push({ id: id, due: card.due, pri: pri, maint: isMaint });
     });
     due.sort(function (a, b) { return a.pri - b.pri || a.due - b.due; });
-    var rules = 0, mio = 0;
+    var rules = 0, mio = 0, lez = 0;
     return due.filter(function (d) {
+      if (d.id.indexOf("own:lettura:") === 0) return false;
+      // the checks of a lesson: a few a day, the rest of the review is the language in use
+      if (d.id.indexOf("own:lez:") === 0 && ++lez > LEZ_A_DAY) return false;
       // the rules (a new sentence each) are a few a day too: they wait, they never pile up
       if (d.id.indexOf("r:") === 0 && d.pri > 0 && ++rules > RULES_A_DAY) return false;
       // your own sentences to correct (errores.js, «own:mio:»): a few a day, never a debt
@@ -1143,7 +1093,7 @@
       return ++maint <= MAINT_A_DAY;
     });
   }
-  var RULES_A_DAY = 4, MIO_A_DAY = 3;
+  var RULES_A_DAY = 4, MIO_A_DAY = 3, LEZ_A_DAY = 4;
 
   function buildReview(course, state, size, opts) {
     var map = (opts && opts.map) || itemsById(course);
@@ -1189,7 +1139,8 @@
   /* Dominala: one long session over the whole week, no lives, the unseen
      exercises first (so one pass also covers the week).  Written items stay
      written: mastering is producing, not recognising. */
-  var DOMINA_SIZE = 30;
+  var DOMINA_SIZE = 20;         // the whole mission: 16 of the week and 4 of a month ago or more
+  var DOMINA_OLD = 4;
   /* An attempt that fell short leaves ws.domShort (the right answers it
      lacked); the next attempt is then a short one, three questions per
      missing answer, between 10 and the full 30, with the same 85 %. */
@@ -1205,9 +1156,12 @@
     while (right + k < n && Math.round((right + k) / n * 100) < 85) k++;
     return k;
   }
+  var CHOSEN = { choice: 1, scopri: 1, garden: 1, listen: 1, tiles: 1 };
   function buildDomina(course, week, state, opts) {
     opts = opts || {};
-    var size = opts.size || DOMINA_SIZE;
+    var full = !opts.size || opts.size >= DOMINA_SIZE;
+    var old = full && !opts.noOld && root.Reglas && root.Reglas.oldItems && state ? root.Reglas.oldItems(state, week.week, DOMINA_OLD) : [];
+    var size = (opts.size || DOMINA_SIZE) - old.length;
     var map = opts.map || itemsById(course);
     var pool = (week.items || []).map(function (id) { return map[id]; })
       .filter(function (it) { return it && !(opts.silent && it.type === "listen"); });
@@ -1219,18 +1173,22 @@
         if (!have[sameKey(it)]) { have[sameKey(it)] = 1; out.push(it); }
       });
     }
+    // Half to choose among forms that compete, half to write
+    var chosen = 0;
+    out = shuffle(out).map(function (it) {
+      if (it.options || CHOSEN[it.type]) { chosen++; return it; }
+      if (chosen * 2 >= out.length) return it;
+      var r = recognitionOf(it, pool, week.week);
+      if (r) { chosen++; delete r.recogNote; }
+      return r || it;
+    });
     out = shuffle(out);
     // A few rules of a month ago or more, written, with new sentences
     // (it.old: reported apart, they do not count for the 85 %).  Not in
     // the short attempt: that one only confirms the week.
-    if (root.Reglas && root.Reglas.oldItems && state && size >= DOMINA_SIZE) {
-      root.Reglas.oldItems(state, week.week, DOMINA_OLD).forEach(function (it, k) {
-        out.splice(Math.floor((k + 1) * out.length / (DOMINA_OLD + 1)), 0, it);
-      });
-    }
+    old.forEach(function (it, k) { out.splice(Math.floor((k + 1) * out.length / (DOMINA_OLD + 1)), 0, it); });
     return out;
   }
-  var DOMINA_OLD = 4;
   // The week is mastered by passing that session, or (saves from before it
   // existed) by 85 % over the last 30 answers with the week covered.
   function dominated(ws, week, state) {
@@ -1368,6 +1326,7 @@
 
   var api = {
     shuffle: shuffle,
+    mixOptions: mixOptions,
     sample: sample,
     itemsById: itemsById,
     conjugationDrill: conjugationDrill,
@@ -1391,6 +1350,7 @@
     dominaSize: dominaSize,
     dominaMissing: dominaMissing,
     weakItems: weakItems,
+    weakness: weakness,
     buildReview: buildReview,
     buildColdest: buildColdest,
     roundMix: roundMix,

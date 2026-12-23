@@ -136,7 +136,7 @@ pack.LANGS.concat(Object.keys(OWN)).forEach(function (code) {
   }
   ok(total >= (own ? 100000 : 250000), code + ": cientos de miles de palabras para leer (" + total + ")");
   ok(size <= 15 * 1048576, code + ": la biblioteca pesa ≤ 15 MB (" + (size / 1048576).toFixed(1) + " MB)");
-  ok(fs.readdirSync(dir).every(function (f) { return f === "index.json" || (own && f === "glosario.json") || ids[f.replace(/\.json$/, "")]; }), code + ": ningún libro fuera del índice");
+  ok(fs.readdirSync(dir).every(function (f) { return f === "index.json" || f === "glosario.json" || ids[f.replace(/\.json$/, "")]; }), code + ": ningún libro fuera del índice");
   console.log("  " + books.length + " obras, " + total + " palabras, " + (size / 1048576).toFixed(1) + " MB");
 
   /* ---------------------------------------------------------- el lector */

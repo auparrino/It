@@ -218,7 +218,7 @@ WEEK = {
         ch(0, "Elegí la partícula (algo que los dos saben).", "Du weißt ___, dass ich kein Fleisch esse.", "ja", ["ja", "wohl", "denn"], "Conocimiento compartido: *ja* (como sabés)."),
         ch(0, "¿En cuál *doch* es partícula modal?", "Elegí la oración.", "Das ist doch klar!", ["Das ist doch klar!", "Kommst du nicht? – Doch!", "Ich wollte gehen, doch es regnete."], "Sin acento y en el campo medio: partícula. Las otras son respuesta (¡sí!) y conector (pero)."),
         ch(0, "*Komm mal her!* comparado con *Komm her!* suena…", "Komm mal her!", "más amable", ["más amable", "más enojado", "más formal"], "*mal* quita peso a la orden."),
-        cz(0, "Escribí la partícula (sorpresa).", "Das ist ___ unglaublich!", "ja", note="Exclamación de sorpresa: *ja*."),
+        cz(0, "Escribí la partícula (sorpresa).", "Du bist ___ schon da! Ich dachte, du kommst erst um acht.", "ja", note="Exclamación de sorpresa ante algo que recién notás: *ja*."),
         cz(0, "Escribí una partícula (invitación).", "Setz dich ___!", "doch", ["doch", "ruhig", "doch mal"], "*Setz dich doch!* (insistencia amable) o *Setz dich ruhig!* (permiso)."),
         cz(0, "Escribí la partícula («¡mirá!»).", "Guck ___! Da ist ein Eichhörnchen.", "mal", note="*Guck mal!* = ¡mirá!"),
         cz(0, "Escribí la partícula («¡pero si no tengo tiempo!»).", "Ich habe ___ keine Zeit! Das weißt du doch.", "doch", ["doch", "ja"], "Recordar algo obvio: *doch* (o *ja*)."),

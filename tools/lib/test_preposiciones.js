@@ -28,8 +28,10 @@ pack.ALL.forEach(function (code) {
     d.q.forEach(function (q) {
       ok(q.s.split("___").length === 2 && q.o.indexOf(q.a) >= 0 && q.o.length >= 2 && q.o.filter(function (o, i) { return q.o.indexOf(o) !== i; }).length === 0 && q.why && d.usos[q.u], id + ": «" + q.s + "»");
     });
-    var early = P.items(d.p, d.week).every(function (it) { var q = d.q[+it.id.split(":").pop()]; return (d.usos[q.u].week || d.week) <= d.week; });
-    ok(early && P.items(d.p, 52).length === d.q.length, id + ": no pregunta un uso que todavía no se abrió");
+    var early = P.items(d.p, d.week).every(function (it) { var o = P.byId(it.prep), q = o.q[+it.id.split(":").pop()]; return (o.usos[q.u].week || o.week) <= d.week; });
+    var all = P.items(d.p, 52), mine = all.filter(function (it) { return it.prep === d.p; }).length;
+    ok(early && mine >= Math.min(7, d.q.length), id + ": no pregunta un uso que todavía no se abrió");
+    ok(all.length <= 11 && all.every(function (it, i) { return all.map(function (x) { return x.id; }).indexOf(it.id) === i; }), id + ": once preguntas a lo sumo, sin repetir (" + all.length + ")");
   });
   var z = DAR[code], got = P.partes(z[0], true);
   ok(got && got.p === z[1] && got.art === z[2], code + ": " + z[0] + " = " + z[1] + " + " + z[2]);

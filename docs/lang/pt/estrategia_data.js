@@ -22,11 +22,11 @@ window.ESTRATEGIA_DATA = {
       { id: "esc-numeros", t: "Antes de escuchar, repasá en voz baja los números y las horas: *dezesseis, vinte e três, às oito e meia*. Es lo que más se escapa.", to: 26 },
       { id: "esc-clave", t: "No persigas cada palabra: anotá 3 o 4 palabras clave que oigas y armá la idea con eso." },
       { id: "esc-conectores", t: "Escuchá los conectores: *mas*, *então*, *aliás*, *só que* te avisan si viene un contraste, una consecuencia o una corrección.", from: 14 },
-      { id: "esc-resumen", t: "Al terminar, decí en voz alta, en una frase en portugués, de qué se trataba. Si no te sale, volvé a escuchar el principio.", from: 20 },
+      { id: "esc-resumen", t: "Al terminar, decí para adentro, en una frase en portugués, de qué se trataba. Si no te sale, volvé a escuchar el principio.", from: 20 },
       { id: "esc-postura", t: "En una escucha larga, buscá la postura de quien habla: ¿a favor, en contra o duda? *Na minha opinião*, *acho que*, *sei lá* la dicen.", from: 27 }
     ],
     oido: [
-      { id: "oido-boca", t: "Repetí cada par en voz alta antes de elegir: lo que tu boca distingue, tu oído lo empieza a distinguir." },
+      { id: "oido-boca", t: "Repetí cada par para adentro antes de elegir: lo que tu boca distingue, tu oído lo empieza a distinguir." },
       { id: "oido-nasal", t: "Las nasales se oyen por la nariz, sin «n» al final: *pão*, *bom*, *sim*. Taparte la nariz un segundo te dice si la hiciste." },
       { id: "oido-abiertas", t: "La *ó* abierta y la *ô* cerrada cambian la palabra: *avó* (abuela) y *avô* (abuelo). Exagerá la boca abierta al repetir." },
       { id: "oido-ojos", t: "Hacé una ronda con los ojos cerrados: sin la pantalla, el oído trabaja solo." }
@@ -38,7 +38,7 @@ window.ESTRATEGIA_DATA = {
       { id: "lec-saltar", t: "Si una palabra no la sabés, seguí de largo: muchas veces la frase siguiente la explica. Tocala solo si sin ella no entendés." },
       { id: "lec-contracciones", t: "Desarmá las contracciones al leer: *no* es *em + o*, *pela* es *por + a*, *dele* es *de + ele*. Así no te confunden.", to: 26 },
       { id: "lec-subrayar", t: "Subrayá mentalmente los conectores (*porque*, *então*, *enquanto*, *embora*): son el esqueleto del texto.", from: 14 },
-      { id: "lec-volver", t: "Al terminar, elegí una frase que te guste y leela en voz alta dos veces: así se te queda la música del portugués." }
+      { id: "lec-volver", t: "Al terminar, elegí una frase que te guste y leela para adentro dos veces: así se te queda la música del portugués." }
     ],
     escritura: [
       { id: "scr-plan", t: "Plan antes de escribir: los puntos de la consigna, uno por renglón, y un conector para cada uno: *além disso*, *mas*, *então*." },
@@ -52,7 +52,7 @@ window.ESTRATEGIA_DATA = {
     palabras: [
       { id: "pal-articulo", t: "Aprendé cada sustantivo con su artículo: no *leite*, sino *o leite*. Muchos cambian de género respecto del castellano." },
       { id: "pal-frase", t: "Para cada palabra, inventá una frase corta sobre vos: *Tenho um irmão*, *Trabalho no centro*. Lo tuyo se recuerda más." },
-      { id: "pal-voz", t: "Decí cada palabra en voz alta antes de escribirla, con la nasal y el acento donde van: decirla fija la forma." },
+      { id: "pal-voz", t: "Decí cada palabra para adentro antes de escribirla, con la nasal y el acento donde van: decirla fija la forma." },
       { id: "pal-plural", t: "Fijate en el plural de las de *-ão*: *pão / pães*, *mão / mãos*, *avião / aviões*. Cada una tiene el suyo." },
       { id: "pal-verbo", t: "Con los verbos, aprendé también qué preposición piden: *gostar de*, *precisar de*, *pensar em*, *chegar a*.", from: 8 },
       { id: "pal-familia", t: "Agrupá por familia: *trabalho, trabalhar, trabalhador*. Una palabra nueva trae otras dos casi gratis.", from: 14 }
@@ -64,7 +64,7 @@ window.ESTRATEGIA_DATA = {
       { id: "fr-dias", t: "Volvé a las frases en días distintos, aunque sea dos minutos: lo que vuelve con días de por medio queda firme." }
     ],
     practica: [
-      { id: "pr-voz", t: "Antes de tocar o escribir, decí la respuesta en voz alta: recuperarla de memoria es lo que entrena." },
+      { id: "pr-voz", t: "Antes de tocar o escribir, decí la respuesta para adentro: recuperarla de memoria es lo que entrena." },
       { id: "pr-error", t: "Cuando te equivoques, leé la corrección y decí la forma buena dos veces antes de seguir." },
       { id: "pr-porque", t: "Si dudás entre dos opciones, preguntate qué regla las separa. Si no sabés, tocá «📖 ¿Por qué?» después." },
       { id: "pr-sin-pista", t: "Probá primero sin pista: aunque falles, intentar recordar fija más que mirar la respuesta enseguida." }
@@ -78,7 +78,7 @@ window.ESTRATEGIA_DATA = {
     leccion: [
       { id: "lez-ejemplos", t: "Mirá primero los ejemplos y tratá de adivinar la regla; después leé la explicación y fijate si acertaste." },
       { id: "lez-castellano", t: "Buscá dónde se parece al castellano y dónde no: lo distinto es lo que hay que vigilar." },
-      { id: "lez-propio", t: "Al terminar, inventá un ejemplo propio con la regla y decilo en voz alta." },
+      { id: "lez-propio", t: "Al terminar, inventá un ejemplo propio con la regla y decilo para adentro." },
       { id: "lez-chequeo", t: "En los chequeos, contestá antes de mirar las opciones: si la respuesta ya está en tu cabeza, la regla está aprendida." }
     ],
     capire: [

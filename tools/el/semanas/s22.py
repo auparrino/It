@@ -301,7 +301,7 @@ WEEK = {
         ch(2, "Elegí.", "Πριν ___, κλείσε τα παράθυρα. (φεύγω, εσύ)", "φύγεις", ["φύγεις", "έφυγες", "από φύγεις"], "«Antes de irte»: *πριν* + el tema de una vez con su persona, *πριν φύγεις*. *πριν από* va solo con sustantivos."),
         li(2, "όταν φτάσω", ["όταν φτάσω", "όταν φτάνω", "όταν έφτασα"], "*όταν φτάσω*: cuando llegue (esa vez que todavía no pasó). *όταν φτάνω* es «cuando llego» (siempre) y *όταν έφτασα*, «cuando llegué»."),
         cz(2, CUANDO, "Αφού ___, θα πάμε μια βόλτα. (τρώω, εμείς)", "φάμε", note="*αφού* (después de que) va como *όταν*: el tema de una vez, sin *θα* ni *να*. *τρώω* → *φάμε*."),
-        cz(2, CUANDO, "Θα μείνω εδώ μέχρι να ___ το μάθημα. (τελειώνω)", "τελειώσει", note="*μέχρι να* + el tema de una vez. El que termina es *το μάθημα*: tercera persona, *τελειώσει*."),
+        cz(2, CUANDO, "Θα μείνω εδώ μέχρι να ___ το μάθημα. (τελειώνω, το μάθημα)", "τελειώσει", note="*μέχρι να* + el tema de una vez. El que termina es *το μάθημα*: tercera persona, *τελειώσει*."),
         cz(2, CUANDO, "Μόλις ___ στο αεροδρόμιο, θα σου στείλω μήνυμα. (φτάνω, εμείς)", "φτάσουμε", note="«En cuanto lleguemos»: *μόλις φτάσουμε*, sin *θα*. El futuro va en la otra mitad: *θα σου στείλω*."),
         cz(2, SUB, "Υπόσχομαι να ___ ελληνικά κάθε μέρα. (διαβάζω, εγώ)", "διαβάζω", note="Lo que prometés es una costumbre (*κάθε μέρα*): *να διαβάζω*. Prometer una vez sería *να διαβάσω*."),
         tr(2, "Cuando llegue, te voy a llamar por teléfono. (a un amigo)", "Όταν φτάσω, θα σου τηλεφωνήσω.", ["Θα σου τηλεφωνήσω όταν φτάσω.", "Όταν φτάσω, θα σε πάρω τηλέφωνο.", "Θα σε πάρω τηλέφωνο όταν φτάσω.", "Όταν φτάσω, εγώ θα σου τηλεφωνήσω."], "«Cuando llegue»: *όταν φτάσω*, sin *θα* y sin *να*. Y una llamada: *θα τηλεφωνήσω*."),

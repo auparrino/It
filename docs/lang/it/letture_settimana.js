@@ -410,15 +410,16 @@
     { id: "w-50", week: 50, n: 19, level: "C1", emoji: "🔤", title: "Parole che ingannano",
       grammar: "lessico avanzato e falsi amici",
       text:
-        "Appena arrivata a Roma, Valeria ha detto al suo coinquilino che era \"molto imbarazzata\", " +
-        "volendo dire che si vergognava. Lui ha capito subito, ma altre parole sono state più insidiose.\n\n" +
+        "Appena arrivata a Roma, Valeria non osava dire al suo coinquilino che era \"molto imbarazzata\": " +
+        "pensava che volesse dire \"incinta\". Invece no: in italiano vuol dire soltanto che ci si vergogna. " +
+        "Altre parole, però, sono state più insidiose.\n\n" +
         "Una sera il coinquilino le ha chiesto di passargli il \"burro\" e lei, che pensava all'animale, " +
         "è rimasta a guardarlo confusa: in italiano il burro si spalma sul pane. Poi ha raccontato che il viaggio era stato \"molto largo\", " +
         "pensando alla durata, e i colleghi si sono messi a ridere.\n\n" +
         "Ormai Valeria ha imparato la lezione: prima di usare una parola che somiglia allo spagnolo, " +
         "la controlla sul dizionario. \"Le parole più pericolose\", dice, " +
         "\"sono quelle che sembrano facili\".",
-      gloss: { imbarazzata: "avergonzada, incómoda", vergognava: "le daba vergüenza", coinquilino: "compañero de departamento",
+      gloss: { imbarazzata: "avergonzada, incómoda", "vergogna": "da vergüenza (ci si vergogna: uno se avergüenza)", "osava": "se animaba a", "incinta": "embarazada", coinquilino: "compañero de departamento",
                insidiose: "traicioneras", burro: "manteca (no el animal)", spalma: "se unta", largo: "ancho",
                durata: "duración", ormai: "a esta altura", somiglia: "se parece", pericolose: "peligrosas" },
       questions: [

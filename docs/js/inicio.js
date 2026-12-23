@@ -73,7 +73,7 @@
       '<p class="muted small">Tener la meta a la vista ayuda a sostener el esfuerzo. Podés cambiarla en ' + esc(UI().me) + ".</p>" +
       '<span class="chips">' + why.map(function (w) { return chip("data-obwhy", w[0], esc(w[1]), ob.why === w[0]); }).join("") + "</span></div>" +
       '<div class="card onb"><h2>¿Cuánto tiempo por día?</h2>' +
-      '<p class="muted small">' + esc((UI().partial || {}).pace || "Con 20 minutos, 5 días por semana, el curso lleva un año. Menos también sirve: tarda más.") + "</p>" +
+      '<p class="muted small">' + esc((UI().partial || {}).pace || "Lo que importa es volver, más que el rato. Abajo ves cuándo llegás.") + "</p>" +
       '<span class="chips">' + [10, 15, 20, 30, 45].map(function (m) { return chip("data-obmin", m, m + " min", ob.min === m); }).join("") + "</span>" +
       '<p class="muted small" style="margin-top:10px">¿Cuántos días por semana?</p>' +
       '<span class="chips">' + [3, 4, 5, 6, 7].map(function (d) { return chip("data-obdays", d, d + " días", ob.days === d); }).join("") + "</span>" +
@@ -111,10 +111,10 @@
     return dots(3) + '<h1 class="onb-h">Cómo funciona</h1>' +
       '<div class="card onb"><h2>Una semana, un tema</h2>' +
       '<p class="muted">Cada semana tiene su gramática y sus palabras. El camino es siempre el mismo:</p>' +
-      '<ol class="onb-week"><li>📘 la lección, en pasos cortos</li><li>📚 las palabras</li><li>🎯 entrenar hasta 20 respuestas bien</li>' +
-      ((U.partial || {}).weekSteps || "<li>✍️ un texto tuyo</li><li>💬 frases para usar</li><li>📖 una lectura</li>") +
+      '<ol class="onb-week"><li>📘 la lección, en pasos cortos</li><li>📚 las palabras</li><li>🎯 la práctica, en tres rondas: elegir, escribir y mezclar</li>' +
+      ((U.partial || {}).weekSteps || "<li>⚔️ un duelo entre dos formas parecidas</li><li>📖 una lectura</li>") +
       "<li>🏆 «Dominala»: una sesión que muestra que la sabés</li></ol>" +
-      '<p class="muted small">Cuando terminás las misiones se abre la semana siguiente.</p></div>' +
+      '<p class="muted small">Eso es lo que pide la semana. Lo demás (escribir, frases, escuchas) está más abajo y es opcional.</p></div>' +
       '<div class="card onb"><h2>Las ' + (tabs.length === 3 ? "tres" : tabs.length) + ' pestañas</h2><ul class="onb-tabs">' +
       tabs.map(function (t) { return "<li><span>" + (root.Iconos ? root.Iconos.svg({ oggi: "camino", biblio: "biblio", io: "yo" }[t[0]], 26) : t[1]) + "</span><span><b>" + esc(t[2]) + "</b> · " + (TAB[t[0]] || "") + "</span></li>"; }).join("") + "</ul></div>" +
       '<p class="muted onb-start">' + esc(start) + "</p>" +
@@ -209,7 +209,7 @@
     var w = H.week(), Pl = root.Plan;
     var pend = rt.list.filter(function (r) { return !r.done; }).length;
     return '<div class="card leerhoy" id="leerhoy"><b>' + esc(rt.title) + "</b>" +
-      '<span class="muted small"> · ' + (pend ? (pend === 1 ? "una sin leer" : pend + " sin leer") : "las de esta semana, leídas") + "</span>" +
+      '<span class="muted small"> · ' + (pend ? "para elegir" : "las de esta semana, leídas") + "</span>" +
       '<div class="eps">' + rt.list.slice(0, LEER_MAX).map(function (r) {
         var min = Pl ? Pl.readMinutes(r.words, Pl.levelOf({ level: r.level })) : 3;
         return '<button class="ep' + (r.done ? " done" : "") + '" data-leer="' + esc(r.id) + '"><span class="e">' + r.emoji + "</span>" +

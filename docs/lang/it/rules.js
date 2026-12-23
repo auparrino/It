@@ -397,6 +397,32 @@
        other articles of the same number, the other forms of an articulated
        preposition.  «cani / temi / baci» next to «fantasmi» gives itself
        away by mere resemblance. */
+    // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
+    rivals: {
+      gender: [["o", "a"], ["i", "e"]], me: /(^|[^a-zà-ÿ])(sono|sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarei|sarai|saresti|saremo|saremmo|sia|fossi|fossimo|essermi|mi sento|ci sentiamo)([^a-zà-ÿ]|$)/,
+      endings: ["amente", "mente", "issimo", "issima", "a", "e", "i", "o"],
+      infinitive: /(are|ere|ire|rre|arsi|ersi|irsi)$/, nounAfter: /^(un|uno|una|questo|questa|quel|quella|mio|mia|tuo|tua|suo|sua|senza|di|del|della|dello|al|alla|nel|nella|dal|dalla|col|sul|sulla|grande|grandi)$/,
+      plural: function (n) { var s = n.slice(0, -1); return [s + "i", s + "e", s + "hi", s + "he"]; },
+      pairs: [["non", "no"], ["mai", "più"], ["di", "a"], ["in", "a"], ["da", "di"], ["per", "da"], ["che", "cui"], ["qualche", "alcuni"], ["ogni", "tutti"], ["molto", "molti", "molta"], ["bene", "buono"], ["meglio", "migliore"], ["ci", "ne"], ["gli", "lo", "le"],
+        ["però", "perciò"], ["quando", "mentre"], ["perché", "siccome"], ["ancora", "già"],
+        ["me lo", "te lo", "ce lo", "ve lo", "se lo", "glielo"], ["me la", "te la", "ce la", "ve la", "se la", "gliela"], ["me li", "te li", "ce li", "ve li", "se li", "glieli"],
+        ["me ne", "te ne", "ce ne", "ve ne", "se ne", "gliene"], ["me l'", "te l'", "ce l'", "ve l'", "se l'", "gliel'"]],
+      aux: [["essere", "avere"]],
+      versus: { congiuntivo: ["presente"], congImperfetto: ["presente", "condizionale"], presente: ["congiuntivo", "congImperfetto"], condizionale: ["congImperfetto"], imperfetto: ["congImperfetto"], passatoRemoto: ["congImperfetto"], futuro: ["congImperfetto"] },
+      sub: /(^|[^a-zà-ÿ])(che|se|chi|dove|quale|come|quando|cui|benché|perché|prima)([^a-zà-ÿ]|$)/,
+      anchor: [[/(^|\s)(ieri|l'altro ieri|stamattina presto|anni fa|mesi fa|settimane fa|giorni fa|(anno|mese|estate|settimana) scors[oa]|da bambin[oaie]|da piccol[oaie]|da giovan[ei])(\s|[.,;:!?]|$)/, ["presente", "futuro"]],
+        [/(^|\s)(domani|dopodomani|(anno|mese|estate|settimana) prossim[oa]|fra (un|una|due|tre|qualche) \S+)(\s|[.,;:!?]|$)/, ["imperfetto", "passatoRemoto"]],
+        [/(^|\s)(adesso|in questo momento)(\s|[.,;:!?]|$)/, ["futuro", "passatoRemoto"]]],
+      // «___ partire alle tre»: nada dice quién
+      open: /^[^a-zà-ÿ]*((non|ma|e|poi|oggi|domani|ieri|adesso|stasera|stamattina|sempre|spesso|(dal|nel|dopo|prima|ogni|per|da|a|in|di|con|tra|fra|alle|la)( \S+){1,3}),? )?(non )?_{3,}/i,
+      own: {
+        "d16-002": ["veduta", "visse", "vide"], "d17-012": ["mi sono preoccupato", "mi preoccupai"]
+      },
+      // tiempos que se toman uno por otro, y en una oración suelta pueden estar bien los dos
+      swap: { presente: ["futuro"], futuro: ["presente", "futuroAnteriore"], imperfetto: ["passatoRemoto", "condizionale"],
+              passatoRemoto: ["imperfetto"], condizionale: ["imperfetto", "futuro"], futuroAnteriore: ["futuro"], congiuntivo: ["congImperfetto"] },
+      tenseWords: /presente|imperfetto|futuro|passato|condizionale|congiuntivo|imperativ|gerundi|particip|subjuntiv|condicional/i
+    },
     distract: {
       artSg: ["il", "lo", "la", "l'", "un", "uno", "una", "un'"],
       artPl: ["i", "gli", "le"],
@@ -437,6 +463,7 @@
 
     /* The words of the week (drills.js wordKind, wordTopic). */
     vocab: {
+      same: [["ciao", "salve"], ["piacere", "molto piacere"], ["scusa", "scusi"], ["grazie", "grazie mille"]],
       adj: [/(at|ut|it)[oaie]$/, /(oso|osa|ivo|iva|ico|ica)$/],
       article: /^(il|lo|la|l'|i|gli|le)\s+/
     },

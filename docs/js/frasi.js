@@ -408,8 +408,15 @@
       seen[k] = true;
       return true;
     };
-    var others = traps(f.it, rnd, f.week).filter(fresh).slice(0, 2);
-    var why = {};
+    // the same phrase with a real form that competes (rivales.js) before the
+    // typical mistakes, and of these only the ones made of real words
+    var Rv = root.Rivales, others = [], why = {};
+    if (Rv && n0 > 2) {
+      var rc = Rv.choice({ answer: f.it, prompt: "", stem: f.es, accept: [f.it] }, { week: f.week, rnd: rnd });
+      if (rc) others = rc.options.filter(function (o) { return o !== f.it; }).filter(fresh).slice(0, 2);
+    }
+    if (others.length < 2) traps(f.it, rnd, f.week).filter(function (t) { return !Rv || Rv.fair(f.it, [t]); }).filter(fresh).slice(0, 2 - others.length).forEach(function (t) { others.push(t); });
+    if (!others.length) others = traps(f.it, rnd, f.week).filter(fresh).slice(0, 2);
     // Only one mistake possible: the second option carries two.
     if (others.length === 1) {
       var two = traps(others[0], rnd, f.week).filter(fresh)[0];

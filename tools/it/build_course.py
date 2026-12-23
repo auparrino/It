@@ -210,7 +210,7 @@ WEEKS = [
          v=["alzarsi", "lavarsi", "vestirsi", "svegliarsi", "divertirsi"],
          tenses=["presente"], t=[]),
     dict(w=13, title="BOSS — Livello A2 (prima parte)", level="A2", d=[3, 4, 5, 6, 7], r=[1, 2, 3], boss=True,
-         focus="Examen de la primera estación: todo lo anterior, mezclado y cronometrado.",
+         focus="Examen de la primera estación: todo lo anterior, mezclado.",
          keys=["Sustantivos, artículos y adjetivos concordando sin pensarlo.",
                "Presente completo, regular e irregular.",
                "Passato prossimo con el auxiliar correcto.",

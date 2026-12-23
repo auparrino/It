@@ -347,6 +347,40 @@
        articles of the same number, the other forms of a contraction (no →
        na, nos, nas).  «pães / mãos / cães» next to «limões» gives itself
        away by mere resemblance. */
+    // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
+    rivals: {
+      // en Brasil se usan uno por otro
+      alike: [["houve", "teve"], ["há", "tem"], ["havia", "tinha"], ["disso", "disto"], ["nisso", "nisto"], ["além disso", "além disto"], ["este", "esse"], ["esta", "essa"], ["estes", "esses"], ["estas", "essas"], ["isto", "isso"]],
+      gender: [["o", "a"], ["os", "as"], ["or", "ora"], ["ores", "oras"]], me: /(^|[^a-zà-ÿ])(sou|estou|somos|estamos|era|estava|fui|fiquei|ficamos|fico|ando|você|vocês|a gente|obrigad[oa])([^a-zà-ÿ]|$)/,
+      endings: ["ões", "ães", "ãos", "oes", "aes", "aos", "mente", "as", "os", "es", "ns", "is", "a", "o", "e", "s", "m", "l"],
+      infinitive: /[aeio]r(-se)?$/, nounAfter: /^(um|uma|esse|essa|este|esta|aquele|aquela|meu|minha|seu|sua|nosso|nossa|sem|de|do|da|dos|das|no|na|ao|à|pelo|pela|grande|grandes)$/,
+      plural: function (n) { return [n + "s", n + "es", n.replace(/m$/, "ns"), n.replace(/ão$/, "ões"), n.replace(/ão$/, "ães"), n.replace(/l$/, "is")]; },
+      // «Vendem-se casas»: contra vende-se y se vendem, no contra vendem-me
+      place: function (w, s) {
+        var m = /^(.+)-se$/.exec(w), C = root.Conj, D = root.Diagnosi;
+        if (m && C && D && D.verbForms) {
+          var v = (D.verbForms(m[1]) || []).filter(function (x) { return x.p === 2 || x.p === 5; })[0];
+          if (v) { var o = C.conjugate(v.lemma, v.tense)[7 - v.p]; return [o + "-se", (/^\s*_{3,}/.test(s) ? "Se " : "se ") + m[1]].filter(function (x) { return x.indexOf("undefined") < 0; }); }
+        }
+        if (w === "consigo" && /não ___ \S+[aei]r|não ___ \S+-l/i.test(s)) return ["conseguir", "conseguia", "consegue"];
+        return null;
+      },
+      own: {
+        "s2-16-09": ["lhes", "se", "os"], "s2-16-06": ["lhe", "se"], "s4-49-14": ["lhe", "se"], "s3-35-13": ["em", "de"], "s3-36-19": ["à", "às"], "s1-05-26": ["por", "que"],
+        "s3-35-14": ["o", "no"], "s3-35-16": ["do que o", "que o"], "s3-33-14": ["disse-me"], "s3-33-15": ["vi-o"], "s3-33-25": null, "s3-32-16": ["aceita"], "s2-16-39": ["mim", "me"], "s2-19-14": ["mim", "me"], "s4-49-16": null, "s3-31-14": ["for", "fosse"], "s3-31-23": ["comece", "começasse"]
+      },
+      pairs: [["eu", "mim"], ["por", "para"], ["em", "a"], ["mas", "mais"], ["muito", "muita", "muitos", "muitas"], ["bem", "bom"], ["mal", "mau"], ["tudo", "todo", "toda"], ["o", "lhe"], ["onde", "aonde"], ["ainda", "já"], ["nem", "não"], ["porque", "por que"], ["à", "a", "ao"], ["às", "as", "aos"]],
+      versus: { subjPresente: ["presente"], subjImperfeito: ["condicional", "presente"], subjFuturo: ["subjPresente", "condicional"], presente: ["subjPresente", "subjImperfeito"], condicional: ["subjImperfeito"], imperfeito: ["subjImperfeito"], perfeito: ["subjImperfeito"], futuro: ["subjImperfeito"] },
+      sub: /(^|[^a-zà-ÿ])(que|se|quem|onde|qual|como|quando|enquanto|embora|caso)([^a-zà-ÿ]|$)/,
+      anchor: [[/(^|\s)(ontem|anteontem|(ano|mês|semana|verão) passad[oa]|(anos|meses|dias|semanas) atrás|quando (era|eu era) (criança|pequen[oa]))(\s|[.,;:!?]|$)/, ["presente", "futuro"]],
+        [/(^|\s)(amanhã|(ano|mês|semana|verão) que vem|próxim[oa] (ano|mês|semana))(\s|[.,;:!?]|$)/, ["perfeito", "imperfeito"]],
+        [/(^|\s)(agora|neste momento)(\s|[.,;:!?]|$)/, ["imperfeito", "condicional"]]],
+      open: /^[^a-zà-ÿ]*((não|mas|e|hoje|amanhã|ontem|agora|sempre|(desde|em|no|na|depois|antes|cada|por|para|a|de|com|às|todo)( \S+){1,3}),? )?(não )?_{3,}/i,
+      // tiempos que se toman uno por otro, y en una oración suelta pueden estar bien los dos
+      swap: { presente: ["futuro"], futuro: ["presente"], imperfeito: ["perfeito", "condicional", "maisQuePerfeito"], perfeito: ["imperfeito", "maisQuePerfeito"],
+              condicional: ["imperfeito", "futuro"], maisQuePerfeito: ["perfeito", "imperfeito"], infPessoal: ["subjFuturo"], subjFuturo: ["infPessoal"] },
+      tenseWords: /presente|perfeito|futuro|condicional|subj|imperativ|ger[uú]ndio|partic[ií]pi|infinitiv|pretérito|imperfecto/i
+    },
     distract: {
       artSg: ["o", "a", "um", "uma"],
       artPl: ["os", "as", "uns", "umas"],
@@ -391,6 +425,7 @@
     },
 
     vocab: {
+      same: [["oi", "olá"], ["prazer", "muito prazer"], ["desculpa", "desculpe", "perdão"], ["tchau", "até logo"], ["obrigado / obrigada", "obrigado", "obrigada", "muito obrigado", "muito obrigada"]],
       adj: [/(ad|id)[oa]s?$/, /(oso|osa|ivo|iva|ico|ica|vel|nte)$/],
       article: /^(o|a|os|as)\s+/
     },

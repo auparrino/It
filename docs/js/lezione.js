@@ -38,8 +38,9 @@
   var ACCENT_BLOCK = R.accentBlock || /tilde|acento|acentu|circunflej|diacr|cedilla/i;
   // Table columns that hold a comment on the row, not the form it teaches.
   var COMMENT_COL = R.commentCols || /^(ejemplos?|notas?|ojo( con)?|qué pasa|pista del español|dónde|no es|no significa|calco a evitar|diferencia)$/i;
+  var BESIDE_COL = /^(en )?(castellano|español|significado|significa|matiz|equivale a|qué quiere decir)$/i;
   var EXAMPLE_COL = /^ejemplos?(\s.*)?$/i,   // «Ejemplo», «Ejemplo en plural»…
-      SPANISH_COL = R.spanishCols || /^(castellano|español)$/i;
+      SPANISH_COL = R.spanishCols || /^(en )?(castellano|español)$/i;
 
   function usable(s) { return s && s.length <= 60 && s.indexOf(" / ") < 0 && !/^[-—–…]*$/.test(s); }
   // An example is a real pair only if the right side translates the left one:
@@ -158,6 +159,31 @@
     return false;
   }
 
+  /* «Completá»: an example of the block with a gap where its form goes, and
+     two real forms that compete with it (rivales.js).  The Spanish of the
+     example says which one it is; nothing can be ruled out by its looks. */
+  function gapQuestion(b, rnd, week, avoid) {
+    var Rv = root.Rivales, fs = forms(b);
+    if (!Rv || ACCENT_BLOCK.test([b.h, b.r].join(" "))) return null;
+    var own = {};
+    (b.ex || []).forEach(function (p) { own[strip(p[0]).toLowerCase()] = 1; });
+    var mine = shuffle((b.ex || []).map(function (p) { return { raw: p[0], p: [strip(p[0]), strip(p[1])] }; })
+      .filter(function (e) { return translation(e.p) && e.p[0].split(/\s+/).length > 1; }), rnd);
+    for (var k = 0; k < mine.length; k++) {
+      var pick = mine[k].p, toks = pick[0].split(/\s+/), mk = marked(mine[k].raw), marks = Object.keys(mk).length > 0;
+      var at = toks.map(function (t, i) { return i; }).filter(function (i) { return marks ? mk[i] : isForm(fs, toks[i]); });
+      at = shuffle(at, rnd);
+      for (var j = 0; j < at.length; j++) {
+        var g = Rv.gap(pick[0], at[j], { week: week, rnd: rnd, text: "" });
+        if (!g) continue;
+        var clash = g.options.some(function (o) { return o !== g.answer && own[g.stem.replace("___", o).toLowerCase()]; });
+        if (clash || (avoid && avoid[qkey({ prompt: "Completá: «" + pick[1] + "»", stem: g.stem, answer: g.answer })])) continue;
+        return { kind: "gap", prompt: "Completá: «" + pick[1] + "»", stem: g.stem, answer: g.answer, options: g.options };
+      }
+    }
+    return null;
+  }
+
   // «¿Cuál está bien?»: one example of the block and two versions of it with
   // the error the block warns about.
   function trapQuestion(lesson, b, rnd, week, isWord, avoid) {
@@ -172,7 +198,7 @@
       if (avoid && avoid[prompt + "||" + pick[0]]) continue;
       var bare = function (t) { return fold(t) === fold(pick[0]); };
       var tr = traps(pick[0], rnd, week, isWord).filter(function (t) {
-        return !known[t.toLowerCase()] && onBlock(pick[0], t, fs, mk);
+        return !known[t.toLowerCase()] && onBlock(pick[0], t, fs, mk) && (accents || !root.Rivales || root.Rivales.fair(pick[0], [t]));
       });
       // Not two options that only lose or change an accent, unless the
       // block is about accents: the rule, not the eye for a tilde.
@@ -184,7 +210,7 @@
         var t2 = traps(tr[0], rnd, week, isWord).filter(function (t) {
           // two mistakes in two words is another sentence: half of it stays
           var same = t.split(" ").filter(function (w, j) { return w === toks[j]; }).length;
-          return t !== pick[0] && t.toLowerCase() !== tr[0].toLowerCase() && !known[t.toLowerCase()] &&
+          return t !== pick[0] && (accents || !root.Rivales || root.Rivales.fair(pick[0], [t])) && t.toLowerCase() !== tr[0].toLowerCase() && !known[t.toLowerCase()] &&
                  same >= Math.ceil(toks.length / 2) && (accents || !bare(t) || !bare(tr[0]));
         })[0];
         if (t2) tr.push(t2);
@@ -304,7 +330,7 @@
     var rows = t.rows.map(function (r) { return r.slice(0, n / 2); })
       .concat(t.rows.map(function (r) { return r.slice(n / 2); }))
       .filter(function (r) { return r.some(function (c) { return strip(c); }); });
-    return { head: h.slice(0, n / 2), rows: rows };
+    return { head: h.slice(0, n / 2), rows: rows, all: rows };
   }
   // A table that is a list («1 um», «12 doze», «30 trinta»): every cell a
   // number and its word.  «¿Cómo se escribe 12?»
@@ -356,7 +382,15 @@
   }
   // a inside b as whole words (not fünf in fünfzehn)
   function within(a, b) { return a.length >= 4 && a !== b && (" " + b.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ") + " ").indexOf(" " + a.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ").trim() + " ") >= 0; }
-  function tableQuestion(b, rnd, avoid) {
+  // The beginning of a word of the row label is in the cell («mangiare →
+  // mangeresti»): among cells of other verbs it is found by its looks.
+  function kin(label, cell) {
+    var pre = function (x) { return fold(strip(x)).split(/[^a-z\u0370-\u03ff]+/).filter(function (w) { return w.length >= 4; }).map(function (w) { return w.slice(0, 4); }); };
+    var a = pre(label);
+    return pre(cell).some(function (w) { return a.indexOf(w) >= 0; });
+  }
+  function words5(s) { return (fold(s).match(/[a-zß\u0370-\u03ff]{4,}/g) || []).map(function (w) { return w.slice(0, 5); }); }
+  function tableQuestion(b, rnd, avoid, week) {
     var t = b.table;
     if (!t || !t.rows || !t.rows.length) return null;
     var list = listQuestion(t, rnd, avoid);
@@ -395,7 +429,23 @@
     // options repeat them too.  The options closest in shape go first.
     tries = shuffle(tries, rnd);
     for (var k = 0; k < tries.length; k++) {
-      var p = tries[k], rowLabel = strip(t.rows[p.ri][0]), colLabel = strip(head[p.c] || ""), col;
+      var p = tries[k], rowLabel = strip(t.rows[p.ri][0]), colLabel = strip(head[p.c] || ""), col, name0 = strip(head[0]);
+      // Another row with the same label is another right answer («neutro →
+      // sujeto»: το ψωμί, το κρασί); a dash asks nothing.
+      if (!/[a-zß-ÿ\u0370-\u03ff\d]/i.test(rowLabel)) continue;
+      if (!p.rev && (t.all || t.rows).filter(function (x) { return fold(strip(x[0])) === fold(rowLabel); }).length > 1) continue;
+      // a cognate is read, not known («aprire un conto → abrir una cuenta»)
+      if (!p.rev && SPANISH_COL.test(colLabel) && kin(rowLabel, p.cell)) continue;
+      // «la persona a cui ho scritto → a cui», «prendere l'iniziativa → tomar la iniciativa»
+      var said = words5(p.rev ? p.cell : rowLabel);
+      if (words5(p.answer).some(function (w) { return said.indexOf(w) >= 0; })) continue;
+      if (p.rev && t.rows.some(function (x, i) { return i !== p.ri && fold(strip(x[p.c])) === fold(p.cell); })) continue;
+      // The Spanish of a table (or its nuance) is the one of the form beside
+      // it («das Unglück → la desgracia»), not always of the first column:
+      // asked only when they are neighbours.
+      if (!p.rev && p.c > 1 && BESIDE_COL.test(colLabel)) continue;
+      // Two lists side by side, or the pieces of a sentence: nothing to know.
+      if (/^(posici[oó]n|pos\.|orden)/i.test(name0) || /^(medio|resto|final|complementos)$/i.test(colLabel)) continue;
       if (p.rev) {
         // «Ejemplo: casa, cosa, cubo → Se escribe»: only if the example
         // does not spell its row out (ca, co, cu).
@@ -412,6 +462,13 @@
       // The example that shows the letters asked for (figlio, aglio → gli)
       // gives them away, unless every option is in it.
       if (p.rev && shows(p.answer, p.cell)) col = col.filter(function (x) { return shows(x, p.cell); });
+      // the row's own word gives the cell away: only among cells that have
+      // it too, or among other forms of the same word (rivales.js)
+      if (!p.rev && kin(rowLabel, p.cell) && col.filter(function (x) { return kin(rowLabel, x); }).length < 2) {
+        col = root.Rivales && !/\s/.test(p.cell) ? root.Rivales.of(p.cell, { week: week || 52, rnd: rnd, named: true, n: 3 }) : [];
+      }
+      // the heading is the answer («θα αγοράσω», «Nominativo singular: …»)
+      if (!p.rev && (fold(p.cell) === fold(rowLabel) || (fold(colLabel).length >= fold(p.cell).length && fold(" " + colLabel + " ").indexOf(fold(" " + p.cell + " ")) >= 0))) continue;
       if (col.length < 2) continue;
       col = shuffle(col, rnd).sort(function (a, b) {
         return Math.abs(a.length - p.answer.length) - Math.abs(b.length - p.answer.length) ||
@@ -421,7 +478,7 @@
         ? { kind: "table", prompt: "Completá la tabla", stem: colLabel + ": " + p.cell + " → " + strip(head[0]),
             answer: p.answer, options: shuffle([p.answer].concat(col.slice(0, 2)), rnd) }
         : { kind: "table", prompt: "Completá la tabla",
-            stem: (strip(head[0]) ? strip(head[0]) + ": " : "") + rowLabel + (colLabel ? " → " + colLabel : ""),
+            stem: (name0 ? name0 + ": " : "") + rowLabel + (colLabel ? " → " + colLabel : ""),
             answer: p.cell, options: shuffle([p.cell].concat(col.slice(0, 2)), rnd) };
       if (avoid && avoid[key(q)]) continue;
       return q;
@@ -462,6 +519,16 @@
     });
     if (b.table) (b.table.rows || []).forEach(function (r) { r.slice(1).forEach(function (c) { if (strip(c).length <= 30) add(c); }); });
     return uniq(out).sort(function (a, b2) { return b2.length - a.length; });
+  }
+
+  // Another check of the same block, not the one given (the review).
+  function check(b, rnd, week, not) {
+    var av = {}, k = not && qkey(not);
+    if (k) av[k] = 1;
+    var qs = (b.q || []).concat(b.qq || []).filter(function (q) { return qkey(q) !== k; });
+    var h = qs.length ? qs[Math.floor(rnd() * qs.length)] : null;
+    if (h) return { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer, options: shuffle(h.options.slice(), rnd), fig: h.fig };
+    return gapQuestion(b, rnd, week, av);
   }
 
   function qkey(q) { return q.prompt + "|" + (q.stem || "") + "|" + q.answer; }
@@ -513,19 +580,25 @@
           var from = c * size, to = Math.min(rows.length, from + size);
           out.push({ kind: "table", i: i, from: from, to: to, chunk: c, chunks: n });
           if (n > 1 && c < n - 1) {
-            var cq = tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to) } }, rnd, asked);
+            // one of the block's own checks, while there is another left for the end
+            var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; }).length;
+            var cq = left > 1 ? handQuestion(b, rnd, asked) : tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
             if (cq) { cq.block = i; ask(cq); }
           }
         }
       }
-      if (b.warn || b.tip || (b.more && b.more.length)) out.push({ kind: "trap", i: i });
+      if (b.warn || b.tip) out.push({ kind: "trap", i: i });
       // The first generator with a check not asked yet in this lesson (the
       // whole table after its parts, a «q» already seen).
+      // The form in its sentence before the table cell: every other block, so
+      // that a lesson does not ask the same way every time.
       var gens = [
-        function () { return b.table && tableQuestion(b, rnd, asked); },
         // a «q» written by hand tests the block by construction: before the
-        // automatic trap, which can only guess where the point is
+        // automatic ones, which can only guess where the point is
         function () { return handQuestion(b, rnd, asked); },
+        function () { return (i % 2 === 0 || !b.table) && gapQuestion(b, rnd, week, asked); },
+        function () { return b.table && tableQuestion(b, rnd, asked, week); },
+        function () { return gapQuestion(b, rnd, week, asked); },
         function () { return b.ex && exQuestion(lesson, b, rnd, week, isWord, asked, "trap"); },
         function () { return !b.table && ruleQuestion(lesson, b, rnd, isWord); },
         // other examples of the lesson as options: a check of meaning, the
@@ -552,7 +625,39 @@
     return out;
   }
 
-  var api = { steps: steps, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
+  /* What to say when a check is missed: the line of the block that speaks of
+     that answer (a sentence, a row of its table, an example), never the whole
+     rule.  The words of the answer weigh double; those the question asks
+     about, one.  With nothing that names it, the first sentence of the rule. */
+  function reason(b, q) {
+    var fold = function (s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ς/g, "σ"); };
+    var ws = function (s) { return fold(s).match(/[a-zß\u0370-\u03ff]+/g) || []; };
+    var STOP = { de: 1, la: 1, el: 1, los: 1, las: 1, en: 1, un: 1, una: 1, que: 1, con: 1, por: 1, para: 1, se: 1, es: 1, y: 1, o: 1, a: 1, no: 1, del: 1, al: 1, como: 1, su: 1, lo: 1 };
+    var ans = ws(q.answer).filter(function (w) { return !STOP[w]; }), ask = ws(String(q.stem || q.q || q.prompt || "")).filter(function (w) { return !STOP[w] && w.length > 1 && ans.indexOf(w) < 0; });
+    if (!ans.length) ans = ws(q.answer);
+    var all = [], add = function (t, base) { t = String(t || "").trim(); if (t && t.length <= 240 && !/:$/.test(t) && (t.split("*").length - 1) % 2 === 0) all.push({ t: t, base: base }); };
+    [b.warn, b.r, b.tip].concat(b.p || []).forEach(function (t) {
+      String(t || "").split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/).forEach(function (o) { add(o, 0.6); });
+    });
+    if (b.table) (b.table.rows || []).forEach(function (row) {
+      var cs = row.map(function (c) { return String(c || "").trim(); }).filter(function (c) { return c && c !== "—"; });
+      add(cs.map(function (c) { return /\*/.test(c) ? c : c; }).join(" · "), 0.4);
+    });
+    (b.ex || []).forEach(function (p) { add(p[0] + (p[1] ? " = " + p[1] : ""), 0.2); });
+    var best = null, bs = 0;
+    all.forEach(function (c) {
+      var has = {}; ws(c.t).forEach(function (w) { has[w] = 1; });
+      var a = ans.filter(function (w) { return has[w]; }).length / (ans.length || 1), k = ask.filter(function (w) { return has[w]; }).length;
+      if (!a) return;
+      var sc = a * 2 + Math.min(2, k) + c.base - c.t.length / 600;
+      if (sc > bs) { bs = sc; best = c.t; }
+    });
+    if (best && bs >= 1.4) return best;
+    var r = String(b.r || b.warn || b.tip || "").split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/).filter(function (o) { return !/:$/.test(o); })[0] || "";
+    return (r.split("*").length - 1) % 2 === 0 ? r : "";
+  }
+
+  var api = { reason: reason, steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Lezione = api;
 })(this);

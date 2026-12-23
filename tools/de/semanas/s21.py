@@ -295,7 +295,7 @@ WEEK = {
         ch(0, "Elegí el pasado.", "Sie (ella) ___ ihre Lehrerin sehr. (mögen)", "mochte", ["mochte", "möchte", "mögte"], "*mögen → mochte*; *möchte* es «quisiera»."),
         ch(0, "¿Cómo se dice «quería un perro»?", "…", "Ich wollte einen Hund.", ["Ich wollte einen Hund.", "Ich habe einen Hund gemocht.", "Ich mochte einen Hund haben."], "«Quería» = *wollte*; *mögen* (*mochte*, *gemocht*) es «gustar»."),
         ch(0, "Elegí el orden.", "(Ayer tuve que trabajar.)", "Gestern musste ich arbeiten.", ["Gestern musste ich arbeiten.", "Gestern ich musste arbeiten.", "Gestern musste ich gearbeitet."], "Modal en posición 2, infinitivo al final."),
-        cz(0, "Escribí el pasado de *können*.", "Mit fünf Jahren ___ sie schon schwimmen.", "konnte", note="*sie konnte*."),
+        cz(0, "Escribí el pasado de *können*.", "Mit fünf Jahren ___ Lisa schon schwimmen.", "konnte", note="*sie konnte*."),
         cz(0, "Escribí el pasado de *müssen*.", "Ihr ___ lange warten.", "musstet", note="*ihr musstet*."),
         cz(0, "Escribí el pasado de *dürfen*.", "Wir ___ abends nicht fernsehen.", "durften", note="*wir durften*."),
         cz(0, "Escribí el pasado de *sollen*.", "Ich ___ um acht zu Hause sein.", "sollte", note="*ich sollte* = tenía que (me decían que)."),

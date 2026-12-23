@@ -93,7 +93,7 @@
 
     refNames: {},
 
-    why: [["viaje", "⛵ Viajar por las islas"], ["vivir", "🏠 Vivir en Grecia o en Chipre"], ["trabajo", "💼 Trabajo"],
+    why: [["leer", "📚 Leer historia, política y filosofía"], ["viaje", "⛵ Viajar por las islas"], ["vivir", "🏠 Vivir en Grecia o en Chipre"], ["trabajo", "💼 Trabajo"],
           ["estudio", "🎓 Estudiar allá"], ["familia", "👨‍👩‍👧 Familia y raíces"], ["cultura", "🎭 Música, cine, libros, historia"],
           ["certificado", "📜 El Πιστοποιητικό Ελληνομάθειας"]],
 
@@ -159,6 +159,8 @@
                 colors: ["--mar", "--mar-claro", "--sol", "--mata", "--ceu", "--coral", "--bugan"], fallback: "#1560a8" },
 
     ui: {
+
+      searchEx: "genitivo, viajar, Σωκράτης…",
       langEs: "griego",
       wordAdj: "griega",
       // Three places (4.0): the path of the week, the library with everything, and the profile

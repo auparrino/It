@@ -71,8 +71,8 @@ pack.LANGS.forEach(function (code) {
   var W = 11, w = course.weeks[W - 1];
   var items = w.items.map(function (id) { return map[id]; }).filter(function (it) { return it && it.type !== "listen"; });
   var withRule = items.filter(function (it) { return R.ruleOf(it); });
-  ok(withRule.length >= items.length * 0.8, tag + "la mayoría de los ejercicios de la semana tiene regla (" + withRule.length + "/" + items.length + ")");
-  ok(withRule.every(function (it) { return R.parse(R.ruleOf(it)).week === it.week; }), tag + "la regla de un ejercicio es de la semana de su lección");
+  ok(withRule.length >= items.length * 0.5, tag + "la mitad o más de los ejercicios de la semana tiene una regla segura (" + withRule.length + "/" + items.length + ")");
+  ok(withRule.every(function (it) { return R.parse(R.ruleOf(it)).week <= it.week; }), tag + "la regla de un ejercicio es de la semana de su lección o de una anterior");
   var it0 = withRule[0], rule0 = R.ruleOf(it0);
 
   st = fresh(W);
@@ -247,9 +247,7 @@ pack.LANGS.forEach(function (code) {
   }
   var rq = { id: "lettura:w-03:0", src: "lettura", ep: "w-03", type: "choice", prompt: "p", stem: "s", options: ["a", "b"], answer: "a", withText: true };
   R.afterAnswer(sl, rq, 0, { kind: "lettura" });
-  ok(!!sl.own["own:lettura:w-03:0"], tag + "una pregunta de lectura fallada vuelve con su texto");
-  R.afterAnswer(sl, R.ownItem(sl, "own:lettura:w-03:0"), 0, { kind: "review" });
-  ok(!sl.own["own:own:lettura:w-03:0"] && sl.cards["own:lettura:w-03:0"].seen >= 1, tag + "y al repasarla se reprograma (sin copias)");
+  ok(!sl.own["own:lettura:w-03:0"], tag + "una pregunta de lectura fallada no vuelve: días después pide recordar un texto");
   sl.errLog = [{ cat: "x", g: "io sono andato", e: "sono andata", at: Date.now(), l: "Concordancia", x: "El participio concuerda." }];
   var cl = B.clinicaSession(sl, 12);
   ok(cl.length && cl[0].type === "card" && /errores de esta semana/.test(cl[0].prompt), tag + "la Clínica abre con tus errores de esta semana");

@@ -242,8 +242,9 @@
       if (pt && pt.some(function (p) { return GR.typoIsGrammar(p[0], p[1]); })) continue;
       return VERDICT.CLOSE;
     }
-    // a finger slip on a short word too (mattina for matina, vpcê for você)
-    if (!other && slipOf(g, expanded)) return VERDICT.CLOSE;
+    // a finger slip on a short word too (mattina for matina, vpcê for você); with
+    // three letters or fewer (pesce: «sc», «so») a letter is the whole answer
+    if (!other && !expanded.some(function (x) { return x.length <= 3; }) && slipOf(g, expanded)) return VERDICT.CLOSE;
     return VERDICT.WRONG;
   }
 

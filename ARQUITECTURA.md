@@ -728,3 +728,41 @@ duelo, Tres lenguas y Tres vueltas.
   Test: `tools/lib/test_mio.js`.
 - **Tests**: `tools/lib/test_errores.js`; en el navegador, `tools/lib/smoke_correccion.js`
   (con la IA simulada; lo corre `npm run smoke`).
+
+## 4.1 · Ejercicios que exigen, con un plan (diciembre de 2026)
+
+Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
+
+- **Las opciones** (`docs/js/rivales.js`). `Rivales.learn(course)` junta las
+  palabras que el curso usa de verdad; `Rivales.of(palabra, {week, text…})`
+  devuelve las formas que compiten. Si la consigna enfrenta dos («*hatte* o
+  *war*»), son ésas (`Rivales.named`). Si no: el contraste chico del idioma
+  (`pairs`: als / wie); del verbo, la misma persona en el tiempo con que se
+  confunde (`swap`, si la consigna nombra el tiempo) o en el que está mal se
+  diga lo que se diga (`versus`, `anchor`, si no lo nombra), y otra persona solo
+  donde la oración dice quién es (`open`); del artículo, la contracción y el
+  pronombre, los otros de su clase; del sustantivo y el adjetivo, sus otras
+  formas. Nunca una palabra que aparece por primera vez en una semana posterior.
+  Lo de cada idioma está en `LANG.rules.rivals` (el encabezado de `rivales.js`
+  explica cada campo); `own` son las escritas a mano, por id. Con eso arman sus opciones `Drills.recognitionOf` (la
+  primera vez de un ejercicio de escribir: se elige, o se arma con piezas que
+  sobran; sin dos rivales reales, se escribe), los huecos de las lecciones
+  (`Lezione` `gapQuestion`), la ficha de una palabra (`Referencia.exercises`) y
+  «Adiviná» (`Frasi.guessItem`).
+- **El orden de las opciones**: el curso pone la buena primero, así que
+  `startRound` las mezcla (`Drills.mixOptions`); verdadero / falso queda fijo.
+- **La práctica de la semana** (`docs/js/rondas.js`): tres rondas con su
+  cantidad (elegir 10, escribir 8, mezclar 10), guardadas en
+  `state.weekStats[n].rondas`. Una ronda queda con 60 % a la primera o a la
+  segunda vez. Las semanas ya superadas antes (20 respuestas bien) siguen
+  superadas.
+- **Las rondas tienen un total fijo** (`round.n`): lo fallado vuelve al final,
+  tres a lo sumo, como «Para revisar».
+- **Lo obligatorio** (`CORE` en `app.js` `weekPlan`): lecciones, palabras,
+  práctica, el duelo de la semana, su lectura y Dominala (20 preguntas).
+- **Leer eligiendo**: los lugares de cada lectura están escritos a mano en
+  `docs/lang/<código>/eligiendo_data.js` y los controla
+  `tools/lib/check_eligiendo.js`; al terminar siguen las preguntas.
+- **El repaso** no trae preguntas de argumento de lecturas viejas, y un chequeo
+  de lección vuelve con otra pregunta de la misma regla (`Lezione.check`).
+- **Medir**: `node tools/audit/exigencia.js <código> [--ver <sesión> <semana>]`.

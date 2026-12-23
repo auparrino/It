@@ -22,11 +22,11 @@ window.ESTRATEGIA_DATA = {
       { id: "esc-numeros", t: "Antes de escuchar, repasá en voz baja los números y las horas: *diciotto, ventitré, alle otto e mezza*. Es lo que más se escapa.", to: 26 },
       { id: "esc-tono", t: "Prestá atención al tono, no solo a las palabras: *Dai!*, *Magari!*, *Figurati* cambian todo según cómo se dicen." },
       { id: "esc-conectores", t: "Escuchá los conectores: *però*, *quindi*, *invece*, *comunque* te avisan si viene un contraste, una consecuencia o un cambio de tema.", from: 14 },
-      { id: "esc-resumen", t: "Al terminar, decí en voz alta, en una frase en italiano, de qué se trataba. Si no te sale, volvé a escuchar el principio.", from: 20 },
+      { id: "esc-resumen", t: "Al terminar, decí para adentro, en una frase en italiano, de qué se trataba. Si no te sale, volvé a escuchar el principio.", from: 20 },
       { id: "esc-postura", t: "En una escucha larga, buscá la postura de quien habla: ¿está a favor, en contra o duda? Las frases con *secondo me*, *credo che* la dicen.", from: 27 }
     ],
     oido: [
-      { id: "oido-boca", t: "Repetí cada par en voz alta antes de elegir: lo que tu boca distingue, tu oído lo empieza a distinguir." },
+      { id: "oido-boca", t: "Repetí cada par para adentro antes de elegir: lo que tu boca distingue, tu oído lo empieza a distinguir." },
       { id: "oido-dobles", t: "Las dobles se oyen como una pausita antes de la consonante: *nono* y *nonno*, *caro* y *carro*. Contá ese silencio." },
       { id: "oido-acento", t: "Marcá con el dedo la sílaba fuerte mientras escuchás: *PARlano*, *teLEfono*. El acento corrido cambia la palabra." },
       { id: "oido-ojos", t: "Hacé una ronda con los ojos cerrados: sin la pantalla, el oído trabaja solo." }
@@ -38,7 +38,7 @@ window.ESTRATEGIA_DATA = {
       { id: "lec-cognados", t: "Ojo con los parecidos: *burro* es manteca, *caldo* es calor, *salire* es subir. Si el sentido no cierra, sospechá del parecido." },
       { id: "lec-quien", t: "En los diálogos, seguí quién dice qué: los pronombres (*lui*, *lei*, *gli*, *le*) te dicen de quién se habla.", from: 10 },
       { id: "lec-subrayar", t: "Subrayá mentalmente los conectores (*perché*, *quindi*, *mentre*, *anche se*): son el esqueleto del texto.", from: 14 },
-      { id: "lec-volver", t: "Al terminar, elegí una frase que te guste y leela en voz alta dos veces: así se te queda la música del italiano." }
+      { id: "lec-volver", t: "Al terminar, elegí una frase que te guste y leela para adentro dos veces: así se te queda la música del italiano." }
     ],
     escritura: [
       { id: "scr-plan", t: "Plan antes de escribir: los puntos de la consigna, uno por renglón, y un conector para cada uno: *inoltre*, *però*, *quindi*." },
@@ -52,7 +52,7 @@ window.ESTRATEGIA_DATA = {
     palabras: [
       { id: "pal-articulo", t: "Aprendé cada sustantivo con su artículo: no *mano*, sino *la mano*. El artículo te dice el género gratis." },
       { id: "pal-frase", t: "Para cada palabra, inventá una frase corta sobre vos: *Ho un fratello*, *Lavoro in centro*. Lo tuyo se recuerda más." },
-      { id: "pal-voz", t: "Decí cada palabra en voz alta antes de escribirla, con el acento donde va: decirla fija la forma." },
+      { id: "pal-voz", t: "Decí cada palabra para adentro antes de escribirla, con el acento donde va: decirla fija la forma." },
       { id: "pal-plural", t: "Fijate en el plural de las raras: *l'uomo / gli uomini*, *il braccio / le braccia*, *la mano / le mani*." },
       { id: "pal-verbo", t: "Con los verbos, aprendé también qué preposición piden: *pensare a*, *parlare di*, *aver bisogno di*.", from: 8 },
       { id: "pal-familia", t: "Agrupá por familia: *lavoro, lavorare, lavoratore*. Una palabra nueva trae otras dos casi gratis.", from: 14 }
@@ -64,7 +64,7 @@ window.ESTRATEGIA_DATA = {
       { id: "fr-dias", t: "Volvé a las frases en días distintos, aunque sea dos minutos: lo que vuelve con días de por medio queda firme." }
     ],
     practica: [
-      { id: "pr-voz", t: "Antes de tocar o escribir, decí la respuesta en voz alta: recuperarla de memoria es lo que entrena." },
+      { id: "pr-voz", t: "Antes de tocar o escribir, decí la respuesta para adentro: recuperarla de memoria es lo que entrena." },
       { id: "pr-error", t: "Cuando te equivoques, leé la corrección y decí la forma buena dos veces antes de seguir." },
       { id: "pr-porque", t: "Si dudás entre dos opciones, preguntate qué regla las separa. Si no sabés, tocá «📖 ¿Por qué?» después." },
       { id: "pr-sin-pista", t: "Probá primero sin pista: aunque falles, intentar recordar fija más que mirar la respuesta enseguida." }
@@ -78,7 +78,7 @@ window.ESTRATEGIA_DATA = {
     leccion: [
       { id: "lez-ejemplos", t: "Mirá primero los ejemplos y tratá de adivinar la regla; después leé la explicación y fijate si acertaste." },
       { id: "lez-castellano", t: "Buscá dónde se parece al castellano y dónde no: lo distinto es lo que hay que vigilar." },
-      { id: "lez-propio", t: "Al terminar, inventá un ejemplo propio con la regla y decilo en voz alta." },
+      { id: "lez-propio", t: "Al terminar, inventá un ejemplo propio con la regla y decilo para adentro." },
       { id: "lez-chequeo", t: "En los chequeos, contestá antes de mirar las opciones: si la respuesta ya está en tu cabeza, la regla está aprendida." }
     ],
     capire: [

@@ -5,7 +5,7 @@ LESSONS = {
 
 1: {
 "intro": "El italiano se escribe casi como el castellano pero suena "
-         "distinto. Antes de la gramática, a leer en voz alta.",
+         "distinto. Antes de la gramática, a reconocer cómo suena lo escrito.",
 "parts": [
  {"h": "Alfabeto, c/g y dobles", "blocks": [0, 1, 2],
   "match": r"Escuchá|sonido duro|sonido suave|doble"},
@@ -91,7 +91,7 @@ LESSONS = {
          ["p*ò*rta / s*ó*le", "puerta (o abierta) / sol (o cerrada)"]],
   "warn": "Ni *b* = *v* ni «e» delante de *s* + consonante: *vino* con v de "
           "labios y dientes, *scuola* y *studente*, nunca «escuola».",
-  "tip": "Escuchá cada ejemplo con 🔊 y repetilo en voz alta: la diferencia "
+  "tip": "Escuchá cada ejemplo con 🔊 dos o tres veces: la diferencia "
          "se aprende con el oído, no con la regla.",
   "more": ["En el norte y en el sur la distribución de las vocales abiertas "
            "cambia; el modelo del curso es el italiano estándar. Lo que sí "
@@ -1719,6 +1719,9 @@ LESSONS = {
           "*fanno*. Y con *mi* delante: *mi fa*, no «fa mi»."},
 
  {"h": "En la farmacia: síntomas y consejos",
+  "q": [{"prompt": "A un amigo con tos: «Tomá un té caliente.»", "stem": "___ un tè caldo.", "answer": "Bevi", "options": ["Bevi", "Beva", "Beve"]},
+        {"prompt": "A un amigo afónico: «No hables demasiado.»", "stem": "Non ___ troppo.", "answer": "parlare", "options": ["parlare", "parla", "parli"]},
+        {"prompt": "«Me duele la cabeza.»", "stem": "Ho mal ___ testa.", "answer": "di", "options": ["di", "alla", "della"]}],
   "r": "Para aconsejar, imperativo de *tu*. Para el síntoma, *ho mal di* + parte del cuerpo, sin artículo.",
   "table": {"head": ["Síntoma", "Consejo"],
             "rows": [["Ho mal di testa.", "Prendi una pastiglia."],

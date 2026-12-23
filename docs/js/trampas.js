@@ -71,8 +71,8 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
-  function mk(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, '<i class="it">$1</i>'); }
-  function strip(s) { return String(s == null ? "" : s).replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1").trim(); }
+  function mk(s) { return esc(s).replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, '<i class="it">$1</i>'); }
+  function strip(s) { return String(s == null ? "" : s).replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1").trim(); }
   function plain(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
   function within(lvl, max) { return LEVELS.indexOf(lvl || "A1") <= LEVELS.indexOf(max); }
   function shuffle(a, rnd) {

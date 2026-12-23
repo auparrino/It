@@ -884,7 +884,7 @@ cl(0, "___ (vender) pranchas de surfe.", "Vendem-se",
    "Pranchas es plural: vendem-se.", prompt="Completá el cartel con la pasiva con se.")
 cl(0, "___ (precisar) de professores de português.", "Precisa-se",
    "Con preposición, singular: precisa-se de.", prompt="Completá el cartel con la pasiva con se.")
-cl(0, "Não se ___ (aceitar) cheques.", "aceitam",
+cl(0, "Aqui não se ___ (aceitar, presente) cheques.", "aceitam",
    "Concuerda con cheques: aceitam.")
 cl(0, "___ (consertar) celulares.", "Consertam-se",
    "Celulares es plural: consertam-se.", prompt="Completá el cartel con la pasiva con se.")
@@ -1663,7 +1663,7 @@ cl(2, "Quem ___ (mediar) o debate hoje?", "medeia",
    "mediar es de los MARIO: medeia.")
 cl(2, "Não ___ (caber) tudo na mala ontem.", "coube",
    "caber tiene perfeito irregular: coube.")
-cl(2, "Eu sempre ___ (perder) o metrô por um minuto.", "perco",
+cl(2, "Que azar! Todo dia eu ___ (perder) o metrô por um minuto.", "perco",
    "perder: eu perco (y que eu perca).")
 
 trv(0, "Ellos mantienen la casa.",

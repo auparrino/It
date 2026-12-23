@@ -345,7 +345,7 @@
       }).join("") + '<button class="btn wide" data-lbstep="3">Preguntas →</button></div>';
     } else {
       var d = pr.done[tr.id];
-      body = '<div class="card"><h2>¿Entendiste?</h2><p class="muted small">Contestá en tu cabeza (o en voz alta) y después tocá para ver la respuesta.</p>' +
+      body = '<div class="card"><h2>¿Entendiste?</h2><p class="muted small">Contestá en tu cabeza y después tocá para ver la respuesta.</p>' +
         (tr.preguntas || []).map(function (q) {
           return '<details class="lb-q"><summary>' + mk(q.q) + "</summary><p>" + mk(q.a) + "</p></details>";
         }).join("") +

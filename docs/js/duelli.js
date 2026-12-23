@@ -26,6 +26,23 @@
   }
   function byId(id) { for (var i = 0; i < DUELLI.length; i++) if (DUELLI[i].id === id) return DUELLI[i]; return null; }
   function open(week) { return DUELLI.filter(function (d) { return d.week <= (week || 1); }); }
+  /* The duel each week asks for: one.  The weeks where several open share them
+     with the ones that have none (a week with four duels was a debt, and
+     nineteen weeks had nothing to choose between).
+     → { main: id | "", more: [ids that open this week too, optional] } */
+  function deLaSemana(course, week) {
+    var wait = [], out = { main: "", more: [] };
+    (course.weeks || []).some(function (w) {
+      if (w.week > week) return true;
+      var mine = DUELLI.filter(function (d) { return d.week === w.week; }).map(function (d) { return d.id; });
+      var main = w.boss ? "" : mine.length ? mine[0] : wait.shift() || "";
+      var rest = mine.filter(function (id) { return id !== main; });
+      wait = wait.concat(rest);
+      if (w.week === week) out = { main: main, more: rest };
+      return false;
+    });
+    return out;
+  }
   function filled(x) { return x.s.replace("___", x.a); }
 
   // The form to choose: the two options, the rule as the note.
@@ -56,8 +73,9 @@
     return x && x.k ? 1 : 0;
   }
 
-  // A session: eight sentences, four of each side, each one followed by its
-  // cue; what was failed and what is due come first.
+  // A session: eight sentences, four of each side; what was failed and what
+  // is due come first.  The cue («¿Qué te lo dijo?») after the first two; after
+  // the others only when the form was missed (app.js), where it teaches.
   function session(id, cards, rnd) {
     var d = byId(id);
     if (!d) return [];
@@ -71,9 +89,9 @@
     d.items.forEach(function (x, k) { (side(d, x) === 0 ? even : odd).push(k); });
     var pick = function (l) { return l.map(function (k) { return { k: k, r: rank(k) }; }).sort(function (a, b) { return a.r - b.r; }).slice(0, 4).map(function (o) { return o.k; }); };
     var ks = shuffle(pick(even).concat(pick(odd)), rnd), out = [];
-    ks.forEach(function (k) {
+    ks.forEach(function (k, i) {
       out.push(item(d, k));
-      var c = cueItem(d, k, rnd);
+      var c = i < 2 ? cueItem(d, k, rnd) : null;
       if (c) out.push(c);
     });
     return out;
@@ -85,7 +103,7 @@
     return d && d.items[+m[2]] ? item(d, +m[2]) : null;
   }
 
-  var api = { DUELLI: DUELLI, side: side, byId: byId, open: open, item: item, cueItem: cueItem, session: session, reviewItem: reviewItem, filled: filled };
+  var api = { DUELLI: DUELLI, side: side, byId: byId, deLaSemana: deLaSemana, open: open, item: item, cueItem: cueItem, session: session, reviewItem: reviewItem, filled: filled };
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.Duelli = api;
 })(typeof window !== "undefined" ? window : globalThis);

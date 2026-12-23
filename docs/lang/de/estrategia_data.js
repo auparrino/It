@@ -18,14 +18,14 @@ window.ESTRATEGIA_DATA = {
       { id: "pal-articulo", t: "Aprendé el sustantivo siempre con artículo y plural: no *Tisch*, sino *der Tisch, die Tische*. Sin eso, la palabra está a medias." },
       { id: "pal-colores", t: "Asociá cada género a una imagen: *der* azul, *die* rojo, *das* verde. Imaginá la cosa de ese color al repetirla." },
       { id: "pal-frase", t: "Para cada palabra, inventá una frase corta sobre vos: *Ich habe einen Bruder*, *Ich arbeite im Büro*. Lo tuyo se recuerda más." },
-      { id: "pal-voz", t: "Decí cada palabra en voz alta antes de escribirla, con la mayúscula en la cabeza: en alemán todo sustantivo va con mayúscula." },
+      { id: "pal-voz", t: "Decí cada palabra para adentro antes de escribirla, con la mayúscula en la cabeza: en alemán todo sustantivo va con mayúscula." },
       { id: "pal-pistas", t: "Algunas terminaciones te regalan el género: *-ung*, *-heit*, *-keit* son *die*; *-chen* es *das*. Buscalas.", from: 6 },
       { id: "pal-verbo", t: "Con los verbos, aprendé también el caso o la preposición que piden: *helfen* + dativo, *warten auf*, *denken an*.", from: 10 },
       { id: "pal-perfekt", t: "Con cada verbo nuevo, aprendé su Perfekt entero: *gehen → ist gegangen*, *essen → hat gegessen*.", from: 14 },
       { id: "pal-compuestos", t: "Desarmá las palabras largas de atrás para adelante: *Haustür* es *Haus* + *Tür*, y el género lo da la última: *die* Haustür.", from: 8 }
     ],
     practica: [
-      { id: "pr-voz", t: "Antes de tocar o escribir, decí la respuesta en voz alta: recuperarla de memoria es lo que entrena." },
+      { id: "pr-voz", t: "Antes de tocar o escribir, decí la respuesta para adentro: recuperarla de memoria es lo que entrena." },
       { id: "pr-error", t: "Cuando te equivoques, leé la corrección y decí la forma buena dos veces antes de seguir." },
       { id: "pr-verbo-final", t: "Antes de responder, ubicá el verbo: en la principal va segundo; con *weil*, *dass* o *wenn*, al final.", from: 12 },
       { id: "pr-sin-pista", t: "Probá primero sin pista: aunque falles, intentar recordar fija más que mirar la respuesta enseguida." }
@@ -39,7 +39,7 @@ window.ESTRATEGIA_DATA = {
     leccion: [
       { id: "lez-ejemplos", t: "Mirá primero los ejemplos y tratá de adivinar la regla; después leé la explicación y fijate si acertaste." },
       { id: "lez-castellano", t: "Buscá dónde se parece al castellano y dónde no: el orden de las palabras y los casos son lo que hay que vigilar." },
-      { id: "lez-propio", t: "Al terminar, inventá un ejemplo propio con la regla y decilo en voz alta." },
+      { id: "lez-propio", t: "Al terminar, inventá un ejemplo propio con la regla y decilo para adentro." },
       { id: "lez-chequeo", t: "En los chequeos, contestá antes de mirar las opciones: si la respuesta ya está en tu cabeza, la regla está aprendida." }
     ],
     capire: [

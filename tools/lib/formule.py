@@ -153,6 +153,9 @@ def build(code):
                 continue
             if feat == "riflessivi" and not reflexive_ok(forms):
                 continue
+            # «come si dice», «si va dritto»: impersonal (36), not a reflexive (mi chiamo)
+            if code == "it" and feat == "riflessivi" and re.match(r"si (dice|scrive|va|può|fa|parla|pronuncia)$", forms.lower()):
+                wk = 36
             late[forms] = max(late.get(forms, 0), wk)
         # «chiamo» inside «mi chiamo», «sto» inside «sto imparando»: the longer one says it
         for forms in list(late):

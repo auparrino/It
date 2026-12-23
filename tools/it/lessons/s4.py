@@ -375,7 +375,8 @@ LESSONS = {
          "(después de hablarle), *grazie di averci aiutato*, *sono contento "
          "di essermi divertito*."},
 
- {"h": "El infinitivo como orden impersonal",
+ {"q": [{"prompt": "En un cartel del museo, a todos: «No tocar.»", "answer": "Non toccare", "options": ["Non toccare", "Non tocca", "Non toccate"]}, {"prompt": "En el prospecto de un remedio: «Tomar después de comer.»", "stem": "___ dopo i pasti.", "answer": "Assumere", "options": ["Assumere", "Assuma", "Assumi"]}, {"prompt": "En una puerta de vidrio dice «Tirare». ¿Qué hacés?", "answer": "tirar de la puerta hacia vos", "options": ["tirar de la puerta hacia vos", "empujar la puerta", "tirar algo a la basura"]}],
+  "h": "El infinitivo como orden impersonal",
   "r": "Instrucciones, recetas, carteles y prospectos dan la orden **en "
        "infinitivo**, a nadie en particular.",
   "ex": [["*Non fumare*.", "No fumar."],
@@ -1094,7 +1095,8 @@ LESSONS = {
           "*va detto che* o *risulta evidente* sostienen la tesis sin "
           "primera persona."},
 
- {"h": "Cohesión: no repetir",
+ {"q": [{"prompt": "«L'inquinamento cresce: ___ preoccupa gli esperti.» Retomalo con una palabra más general.", "answer": "il fenomeno", "options": ["il fenomeno", "il provvedimento", "il personaggio"]}, {"prompt": "«Il governo ha approvato la riforma; ___ entrerà in vigore a gennaio.»", "answer": "tale provvedimento", "options": ["tale provvedimento", "tale persona", "tali questioni"]}, {"prompt": "Retomá toda la idea anterior: «Ello implica un aumento de costos.»", "stem": "___ comporta un aumento dei costi.", "answer": "Ciò", "options": ["Ciò", "Ci", "Quello che"]}],
+  "h": "Cohesión: no repetir",
   "r": "No repitas el sustantivo: usá **pronombres**, sinónimos, una "
        "palabra más general (*la questione*, *il fenomeno*) o demostrativos "
        "(*ciò, tale*).",
@@ -1372,8 +1374,8 @@ LESSONS = {
                      ["participio", "concuerda con lo, la, li, le y con essere"]]}},
 
  {"h": "Las quince faltas más caras",
-  "r": "Quince errores que **suelen bajar la nota**. Leelos en voz alta "
-       "hasta que la forma correcta te salga sola.",
+  "r": "Quince errores que **suelen bajar la nota**. Volvé a esta "
+       "hoja hasta que la forma correcta te salga sola.",
   "ex": [["Credo che *sia* così.", "Creo que es así."],
          ["*Mi sono lavato* le mani.", "Me lavé las manos."],
          ["*Si vendono* libri usati.", "Se venden libros usados."],
@@ -1401,8 +1403,8 @@ LESSONS = {
   "ex": [["Se *fossi* in te, ripasserei.", "Yo que vos, repasaría."],
          ["Pensavo che *fosse* già *partito*.", "Pensaba que ya se había ido."],
          ["Se *avessi studiato*, avrei passato l'esame.", "Si hubiera estudiado, habría aprobado el examen."]],
-  "tip": "Después repasá esta hoja en voz alta: decir las trampas en voz alta "
-         "las fija mejor que releerlas en silencio."},
+  "tip": "Después tapá la columna de la izquierda y tratá de escribirlas: "
+         "sacarlas de la memoria las fija mejor que releerlas."},
 
  {"h": "Repaso: causativo y pasiva",
   "r": "Causativo: *fare* + infinitivo. Pasivas: *essere*, *venire* o *andare* + participio, o *si* + verbo.",

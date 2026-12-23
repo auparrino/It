@@ -600,6 +600,40 @@
     },
 
     /* Distractors that test the rule, not the eye (drills.js wordVariants). */
+    // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
+    rivals: {
+      pairs: [["als", "wie"], ["als", "wenn", "ob"], ["aber", "sondern"], ["weil", "denn", "deshalb"], ["wo", "wohin", "woher"], ["um", "am", "im"], ["vor", "nach", "seit"], ["von", "durch"], ["nicht", "kein"], ["dass", "das"],
+        ["viel", "viele", "sehr"], ["schon", "noch"], ["obwohl", "trotzdem", "trotz"], ["damit", "um"], ["wegen", "trotz", "während"], ["mir", "mich"], ["dir", "dich"], ["ihm", "ihn", "ihr"], ["ihnen", "sie", "ihm"], ["für", "um", "auf", "an"], ["zu", "nach", "in", "bei"], ["mit", "von", "aus"]],
+      aux: [["haben", "sein"]],
+      anchor: [[/(^|\s)(gestern|vorgestern|letzte[nsr]? (woche|jahr|monat|sommer|nacht)|damals)(\s|[.,;:!?]|$)/, ["pres", "fut"]]],
+      versus: {},
+      // el auxiliar y el modal van con lo que cierra la oración, no con el posesivo
+      place: function (w, s) {
+        if (w === "sein" && /_{3,}\s*[.,!?]?\s*$/.test(s)) return ["haben", "werden", "ist"];
+        if (/^(ein|aus|an|auf|ab|mit|vor|zu|zurück|los|hin|her|weg)$/.test(w) && /_{3,}\s*[.!?]?\s*$/.test(s)) return w === "zu" ? ["ein", "an", "auf"] : [];
+        if (w === "welche" && /_{3,}\s*[.!?]?\s*$/.test(s)) return ["keins", "eins", "ihnen"];
+        if (w === "seien") return ["sind", "wären", "seid"];
+        if (w === "sei") return ["ist", "wäre", "bist"];
+        if (/^(mal|halt|eben|falls|doch|ja|wohl|gern|neun|neue)$/.test(w)) return [];
+        return null;
+      },
+      marks: true,           // la diéresis es otra forma: hatte / hätte, wurde / würde
+      endings: ["innen", "ungen", "ern", "est", "ten", "tet", "en", "er", "es", "em", "st", "te", "e", "n", "s", "t"],
+      capitals: function (w) { return /^[A-ZÄÖÜ]/.test(w) && !/^(Der|Die|Das|Den|Dem|Des|Ein|Eine|Einen|Einem|Einer|Ich|Du|Er|Es|Wir|Ihr|In|Im|Am|An|Auf|Mit|Bei|Zu|Um|Wo|Was|Wer|Wie|Wann|Nicht|Kein|Keine)$/.test(w); },
+      swap: { pres: ["fut", "praet"], fut: ["pres", "k2"], praet: ["perf", "pres", "k2"], perf: ["praet"], k2: ["praet"], imp: ["pres"] },
+      tenseWords: /presente|pr[äa]sens|pr[äa]teritum|perfekt|partizip|participio|futur|konjunktiv|imperativ|subjuntivo|pasado/i,
+      // el determinante y el adjetivo: sus cinco terminaciones existen siempre
+      real: function (w, has) {
+        var m = /^(.{2,}?)(e|en|er|es|em)$/.exec(w);
+        return !!m && (/^(ein|kein|mein|dein|sein|ihr|unser|eur|dies|jed|jen|welch|all|solch|manch|beid)$/.test(m[1]) || /(ig|lich|isch|bar|sam|haft)$/.test(m[1]) && has(m[1]) ||
+          has(m[1]) && ["e", "en", "er", "es"].filter(function (x) { return has(m[1] + x); }).length >= 2);
+      },
+      paradigm: function (w, real) {
+        var m = /^(.{2,}?)(e|en|er|es|em)$/.exec(w), s = m && m[1];
+        if (!s || !real(s + "em") || !real(s + "es")) return [];
+        return ["en", "em", "er", "e", "es"].map(function (x) { return s + x; });
+      }
+    },
     distract: {
       artSg: ["der", "die", "das", "ein", "eine"],
       artPl: ["die", "keine"],

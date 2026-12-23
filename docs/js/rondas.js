@@ -1,0 +1,125 @@
+/*
+ * La práctica de la semana: un plan de tres rondas, cada una con su función,
+ * su cantidad y su final.
+ *
+ *   1. Elegir    10  distinguir formas parecidas: opciones reales, piezas que sobran
+ *   2. Escribir   8  las mismas reglas, sin opciones, y encontrar el error
+ *   3. Mezclar   10  lo de esta semana junto con lo de las anteriores, sin
+ *                    avisar qué regla toca (interleaving: Rohrer 2012;
+ *                    Pan y otros 2019, con conjugaciones del español)
+ *
+ * Una ronda queda hecha con 60 % a la primera; si no llega, se hace otra vez
+ * y con esa alcanza: lo que falló vuelve solo en el repaso.  Dentro de cada
+ * ronda va de lo corto a lo largo.
+ *
+ * state.weekStats[semana].rondas = { elegir: { pct, n }, escribir: …, mezclar: … }
+ */
+(function (root) {
+  "use strict";
+  var LISTA = [
+    { id: "elegir", n: 10, name: "Elegir", para: "distinguir formas parecidas" },
+    { id: "escribir", n: 8, name: "Escribir", para: "las mismas reglas, sin opciones" },
+    { id: "mezclar", n: 10, name: "Mezclar", para: "esta semana junto con las anteriores" }
+  ];
+  var PASA = 60;
+  var WRITE = { cloze: 1, translate: 1, conjugate: 1, plural: 1, numbers: 1, qa: 1, typed: 1, fixerr: 1, combina: 1, dictation: 1 };
+  var CHOOSE = { choice: 1, scopri: 1, garden: 1, listen: 1 };
+
+  function byId(id) { return LISTA.filter(function (r) { return r.id === id; })[0] || null; }
+  function box(state, week) { return ((state.weekStats || {})[week] || {}).rondas || null; }
+  function hecha(b) { return !!b && (b.pct >= PASA || b.n >= 2); }
+  // The practice of the week: { done, of, next, list: [{ id, name, para, n, pct, done }] }
+  function plan(state, week) {
+    var ws = (state.weekStats || {})[week] || {}, b = ws.rondas;
+    var list = LISTA.map(function (r) { var x = b && b[r.id]; return { id: r.id, name: r.name, para: r.para, n: r.n, pct: x ? x.pct : null, done: hecha(x) }; });
+    var left = list.filter(function (r) { return !r.done; });
+    // the weeks practised before there were rounds: twenty right answers
+    var old = !b && (ws.right || 0) >= 20;
+    var worst = list.slice().sort(function (x, y) { return (x.pct == null ? 101 : x.pct) - (y.pct == null ? 101 : y.pct); })[0];
+    return { list: list, done: old ? list.length : list.length - left.length, of: list.length, all: old || !left.length, next: old ? list[2] : left[0] || worst };
+  }
+
+  function words(it) { return String(it.answer || "").split(/\s+/).length; }
+  // From the short to the long, and never two of the same type and topic in a row.
+  function order(list) {
+    var l = list.map(function (it, i) { return { it: it, k: (it.type === "tiles" ? 3 : it.type === "translate" || it.type === "dictation" ? 4 : Math.min(3, words(it))) * 10 + i % 7 }; })
+      .sort(function (a, b) { return a.k - b.k; }).map(function (x) { return x.it; });
+    for (var i = 2; i < l.length; i++) {
+      var same = function (x) { return x.type === l[i - 1].type && x.type === l[i - 2].type && (x.topic || "") === (l[i - 1].topic || ""); };
+      if (!same(l[i])) continue;
+      for (var j = i + 1; j < l.length; j++) if (!same(l[j])) { l.splice(i, 0, l.splice(j, 1)[0]); break; }
+    }
+    return l;
+  }
+
+  /* o: { map, only (the parts of the lesson already read), silent } */
+  function build(course, w, state, id, o) {
+    o = o || {};
+    var D = root.Drills, map = o.map || D.itemsById(course), r = byId(id) || LISTA[0], have = {};
+    var ok = function (it) { return it && !have[it.id] && !(o.silent && (it.type === "listen" || it.type === "dictation")); };
+    var own = (w.items || []).filter(function (x) { return !o.only || o.only[x]; }).map(function (x) { return map[x]; }).filter(ok);
+    var take = function (list, n) {
+      var out = D.pickFresh(list.filter(ok), Math.max(0, n), state);
+      out.forEach(function (it) { have[it.id] = 1; });
+      return out;
+    };
+    var recog = function (it) { return CHOOSE[it.type] || it.options ? it : D.recognitionOf(it, own, w.week); };
+    var out = [];
+    if (r.id === "elegir") {
+      // half written by hand, half forms that compete made from the written ones
+      var hand = take(own.filter(function (it) { return CHOOSE[it.type]; }), 5);
+      var made = [];
+      D.pickFresh(own.filter(function (it) { return ok(it) && WRITE[it.type]; }), 40, state).forEach(function (it) {
+        if (made.length >= r.n - hand.length) return;
+        var c = recog(it);
+        if (c) { have[it.id] = 1; made.push(c); }
+      });
+      out = hand.concat(made);
+      if (out.length < r.n) out = out.concat(take(own.filter(function (it) { return CHOOSE[it.type]; }), r.n - out.length));
+    } else if (r.id === "escribir") {
+      // what was recognised in the first round comes first, now without options
+      var seen = state.recog || {}, wr = own.filter(function (it) { return WRITE[it.type]; });
+      // (three of them: the other five are new sentences of the same rules)
+      out = take(wr.filter(function (it) { return seen[it.id]; }), 3);
+      out = out.concat(take(wr.filter(function (it) { return it.type === "fixerr"; }), 2));
+      out = out.concat(take(wr, r.n - out.length));
+    } else {
+      var before = [];
+      (course.weeks || []).forEach(function (p) {
+        if (p.week >= w.week || p.week < w.week - 8 || p.boss) return;
+        (p.items || []).forEach(function (x) { if (map[x]) before.push(map[x]); });
+      });
+      (w.extra || []).forEach(function (x) { if (map[x]) before.push(map[x]); });
+      // the weak ones of those weeks first
+      var weak = before.filter(function (it) { return D.weakness(state, it.id) >= 2; });
+      out = take(weak, 3);
+      out = out.concat(take(before.filter(function (it) { return it.type !== "listen"; }), 5 - out.length));
+      out = out.concat(take(own, r.n - out.length));
+      out = D.firstRecognize(out, state, w.week, own);
+      return mix(out);
+    }
+    if (out.length < r.n) out = out.concat(D.firstRecognize(take(own, r.n - out.length), state, w.week, own));
+    // a week with few items of its own: what the last weeks left unseen
+    if (out.length < r.n) out = out.concat(D.buildRound(course, w, { map: map, state: state, silent: o.silent, size: r.n, only: o.only }).filter(ok).slice(0, r.n - out.length));
+    return order(out.slice(0, r.n));
+  }
+  // This week and the ones before, one and one.
+  function mix(list) {
+    var n = Math.ceil(list.length / 2), a = list.slice(0, n), b = list.slice(n), out = [];
+    while (a.length || b.length) { if (b.length) out.push(b.shift()); if (a.length) out.push(a.shift()); }
+    return out;
+  }
+
+  // The result of a round (first answers); true when it is done.
+  function done(state, week, id, pct) {
+    if (!byId(id)) return false;
+    var ws = state.weekStats[week] || (state.weekStats[week] = { attempts: 0, right: 0, bossPassed: false });
+    var b = ws.rondas || (ws.rondas = {}), x = b[id] || (b[id] = { pct: 0, n: 0 });
+    x.pct = Math.max(x.pct, pct); x.n++;
+    return hecha(x);
+  }
+
+  var api = { LISTA: LISTA, PASA: PASA, byId: byId, plan: plan, build: build, done: done };
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  root.Rondas = api;
+})(typeof window !== "undefined" ? window : globalThis);

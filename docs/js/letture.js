@@ -178,15 +178,17 @@
 
   /* Caza: selected is a list of token indices.  Every miss and every false
      hit costs; the verdict follows the net share found. */
+  var CAZA = 6;      // the forms a hunt asks for, at most: finding six shows it; tapping fifty is a chore
   function gradeHunt(ep, selected) {
     var want = huntTargets(ep), free = huntNeutral(ep);
     var hit = 0, wrong = 0;
     selected.forEach(function (i) {
       if (want.indexOf(i) >= 0) hit++; else if (free.indexOf(i) < 0) wrong++;
     });
-    var score = Math.max(0, hit - wrong) / want.length;
+    var need = Math.min(CAZA, want.length);
+    var score = Math.min(1, Math.max(0, hit - wrong) / need);
     return {
-      score: score, hit: hit, wrong: wrong, total: want.length, targets: want, neutral: free,
+      score: score, hit: hit, wrong: wrong, total: want.length, need: need, targets: want, neutral: free,
       // the verdicts are the engine's keys (Engine.grade), shared by every exercise
       verdict: score >= 0.85 ? "giusto" : score >= 0.5 ? "quasi" : "sbagliato"
     };
@@ -219,11 +221,31 @@
                  note: a === NOT_SAID ? "El texto no lo dice: no alcanza con que sea posible." : "" });
     });
     out.push({ id: "caccia:" + ep.id, src: "lettura", ep: ep.id, type: "hunt",
-               prompt: (DATA.hunt || "Caza de formas · ") + ep.grammar,
+               // (without naming the forms: ep.grammar lists some of the ones to find)
+               prompt: String(DATA.hunt || "Caza de formas").replace(/[\s·:]+$/, ""),
                // say how many: a correct form the list left out does not look like a miss
-               stem: ep.text ? ep.hunt.label + " (" + huntTargets(ep).length + ")" : ep.hunt.label,
+               stem: !ep.text ? ep.hunt.label : ep.hunt.label + (huntTargets(ep).length > CAZA ? " · con " + CAZA + " alcanza (hay " + huntTargets(ep).length + ")" : " (" + huntTargets(ep).length + ")"),
                answer: ep.hunt.targets.join(", ") });
     return out;
+  }
+
+  /* The sentence of the text that answers a question: the one that shares most
+     words with it and with its answer, or "" when none stands out. */
+  function evidence(ep, it) {
+    if (!ep.text || it.type === "hunt" || it.answer === NOT_SAID) return "";
+    var ws = function (s) { return (String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").match(/[\p{L}\d]{3,}/gu) || []).filter(function (w) { return w.length > 3 || /\d/.test(w); }).map(function (w) { return w.slice(0, 5); }); };
+    var vf = VF_OPTIONS.indexOf(it.answer) >= 0, ans = vf ? [] : ws(it.answer), stem = ws(it.stem);
+    var best = "", bs = 0, second = 0;
+    String(ep.text).split(/\n+/).forEach(function (p) {
+      (p.match(/[^.!?;·]+(?:[.!?;·]+["»”]?|$)/g) || []).forEach(function (s) {
+        var has = {}, n = 0;
+        ws(s).forEach(function (w) { has[w] = 1; });
+        ans.forEach(function (w) { if (has[w]) { n += 2; has[w] = 0; } });
+        stem.forEach(function (w) { if (has[w]) { n += 1; has[w] = 0; } });
+        if (n > bs) { second = bs; bs = n; best = s.trim(); } else if (n > second) second = n;
+      });
+    });
+    return bs >= 2 && bs > second && best.length <= 260 ? best : "";
   }
 
   function byId(id) {
@@ -379,7 +401,7 @@
     glossFor: glossFor,
     mcTargets: mcTargets,
     mcOptions: mcOptions,
-    huntTargets: huntTargets,
+    huntTargets: huntTargets, evidence: evidence,
     gradeHunt: gradeHunt,
     session: session,
     byId: byId,

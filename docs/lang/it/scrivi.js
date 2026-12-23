@@ -754,6 +754,11 @@
       if (w === "e" && (/^(lui|lei)$/.test(p) || (pi >= 0 && tk[pi].cap && !tk[pi].start && !PREPS.test((tk[wi(pi, -1)] || {}).w || ""))) && ni >= 0 && (DATA.adj[n] || isPart(n)) && !(tk[ni].cap)) {
         push(i, 1, "accento", "El verbo lleva tilde: " + it("è") + " (*e* sin tilde es «y»).");
       }
+      // 14b. «Luca, non parla troppo!»: the negative order to *tu* is the infinitive
+      if (p === "non" && pi > 1 && tk[pi - 1].p === "," && tk[pi - 2].cap && !U.isItalian(tk[pi - 2].w) && !/^(essere|avere)$/.test((V(w)[0] || {}).lemma || "") && V(w).some(function (v) { return v.tense === "presente" && v.p === 2; })) {
+        var inf14 = V(w).filter(function (v) { return v.tense === "presente" && v.p === 2; })[0].lemma;
+        push(i, 1, "modo", "Si le estás dando una orden, en negativo va *non* + infinitivo: " + it("non " + inf14) + ". (Si contás lo que hace, va sin la coma.)");
+      }
       // 15. Persona: hablás de vos y el verbo no tiene sujeto propio
       //     (Mi chiami → mi chiamo, Hanno 32 anni → ho, e siamo → sono).
       if (isIo && !proper) {
@@ -770,6 +775,9 @@
         for (var se = i + 1; se < tk.length; se++) if (tk[se].p && /[.!?]/.test(tk[se].p)) { sEnd = tk[se].p; break; }
         if (ind.length && ind.every(function (v) { return v.p === 3 || v.p === 4; }) && !nxAdj) ind = [];
         if (ind.length && ind.every(function (v) { return v.p === 1; }) && sEnd === "?") ind = [];
+        // advice to someone («Svegliati presto e metti la sveglia»): with two
+        // forms of *tu* in the text, one more is another order, not a slip
+        if (ind.length && ind.every(function (v) { return v.p === 1; }) && tk.filter(function (x) { return x.w && V(x.w).length && V(x.w).some(function (v) { return v.p === 1; }) && !isNoun(x.w) || IMPV_WORDS.test(x.w || ""); }).length >= 3) ind = [];
         var objCl = /^(mi|ti|ci|vi|gli|le|lo|la|li|ne)$/.test(p) && (AVE_PRES[w] || !REFLEXIVE_L.test(ind.length ? ind[0].lemma : "") || ind.some(function (v) { return v.p === 5; }));
         var alone = (tk[i + 1] && tk[i + 1].p && t.start) || isNoun(w) || (t.start && IMPV_WORDS.test(w)) || p === "si";
         if (t.dlg) alone = true;
