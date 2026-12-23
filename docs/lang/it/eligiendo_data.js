@@ -423,8 +423,8 @@
       ["il disagio e confidiamo *nella* consueta", "della", "*confidare in*: *in* + *la* = *nella*. Con *di* va *fidarsi*."]
     ],
     "w-50": [
-      ["Valeria ha detto *al suo* coinquilino", "a suo", "El posesivo sin artículo es solo para parientes en singular: *al suo coinquilino*."],
-      ["ma altre parole *sono* state più", "hanno", "*essere* hace el pasado con *essere*: *sono state*."],
+      ["Valeria non osava dire *al suo* coinquilino", "a suo", "El posesivo sin artículo es solo para parientes en singular: *al suo coinquilino*."],
+      ["Altre parole, però, *sono* state più", "hanno", "*essere* hace el pasado con *essere*: *sono state*."],
       ["in italiano il *burro* si spalma", "asino", "Se unta en el pan: es la manteca, *burro*. El animal es *asino*."],
       ["pensando alla *durata*", "larghezza", "Quería decir que duró mucho, *lungo*. *Largo* es «ancho»: eso es *larghezza*."],
       ["*Ormai* Valeria ha imparato la lezione", "Ancora", "«A esta altura ya»: *ormai*. *Ancora* es «todavía»."],
