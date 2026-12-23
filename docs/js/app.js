@@ -1394,7 +1394,7 @@
   // «Todo lo de esta semana»: every piece, folded by what it is.
   function todoHtml(w, o) {
     var F = window.Capas ? Capas.fold : function (k, t, m, b) { return "<h3>" + t + "</h3>" + b; };
-    var plan = weekPlan(w), nChal = (w.challenges || []).length, refs = refsOf(w);
+    var plan = weekPlan(w), req = plan.filter(function (x) { return !x.opt; }), nChal = (w.challenges || []).length, refs = refsOf(w);
     var wide = !!(window.matchMedia && matchMedia("(min-width: 1000px)").matches);
     var prod = (w.vocab || []).filter(function (v) { return (state.cards["v:" + v[0]] || {}).prod; }).length;
     var can = window.Puedo && Puedo.list(w).length ? Puedo.introHtml(w, state) :
@@ -1402,7 +1402,7 @@
     var done = window.Puedo ? Puedo.cardHtml(w, state, !pendingToAdvance(w).length) : "";   // the missions done: «¿Ya podés…?»
     var extras = weekExtrasHtml(w, o.today);
     return '<section class="todo"><h2 class="sec">Todo lo de esta semana</h2><p class="muted">' + mk(w.focus) + "</p>" + done +
-      F("wk:mis", "Las misiones", plan.filter(function (x) { return x.done; }).length + " de " + plan.length, missions(w, weekStat(w.week), nChal), wide || !o.today) +
+      F("wk:mis", "Las misiones", req.filter(function (x) { return x.done; }).length + " de " + req.length + (plan.length > req.length ? " y " + (plan.length - req.length) + " opcionales" : ""), missions(w, weekStat(w.week), nChal), wide || !o.today) +
       (w.vocab && w.vocab.length ? F("wk:voc", "Las palabras", prod + " de " + w.vocab.length, vocabCard(w), !o.today) : "") +
       F("wk:key", "Lo que se juega", "", can + '<div class="card"><ul class="keys">' + w.keys.map(function (k) { return "<li>" + mk(k) + "</li>"; }).join("") + "</ul>" +
         (window.Esencial ? Esencial.offerHtml(state, w) : "") +   // the week in ten lines (esencial.js)
@@ -2258,6 +2258,7 @@
         $('[data-color="' + m + '"]').focus();
       };
     });
+    if (window.Biblioteca && Biblioteca.loadExtra && app().querySelector(".text:not(.hunt) .w")) Biblioteca.loadExtra();
     app().querySelectorAll(".text:not(.hunt) .w").forEach(function (w) {
       if (w.classList.contains("gl") || w.classList.contains("mcg")) return;
       if (w.dataset.why) { w.onclick = function () { showGloss(w.dataset.cw); glossWhy(w); }; return; }
@@ -2265,6 +2266,8 @@
       w.onclick = function () {
         var word = Letture.bare(w.textContent), x = null;
         try { x = word && window.Referencia && Referencia.lookup ? Referencia.lookup(word, { week: state.unlocked || 1, max: 1 }) : null; } catch (e) { x = null; }
+        var ex = !(x && x.es) && word && window.Biblioteca && Biblioteca.extra ? Biblioteca.extra(word) : null;
+        if (ex) x = { es: ex[1], lemma: ex[0], term: word.toLowerCase() };
         showGloss(word + " — " + (x && x.es ? x.es + (x.lemma && x.lemma !== x.term ? " (de " + x.lemma + ")" : "") : "no la tengo en el diccionario del curso"));
       };
     });
@@ -3244,18 +3247,21 @@
   }
 
   function missions(w, st, nChal) {
-    var plan = weekPlan(w), doneN = plan.filter(function (x) { return x.done; }).length;
+    var plan = weekPlan(w), req = plan.filter(function (x) { return !x.opt; }), more = plan.filter(function (x) { return x.opt; });
+    var doneN = req.filter(function (x) { return x.done; }).length;
     var left = pendingToAdvance(w);
     var html = '<div class="card mis"><h2>Misiones ' + starsHtml(weekStars(w)) +
-      ' <small class="muted">' + doneN + " / " + plan.length + "</small></h2>" +
+      ' <small class="muted">' + doneN + " / " + req.length + "</small></h2>" +
       (w.boss ? (w.week < NW() ? '<p class="muted">⚔️ El ' + UI.boss + " abre la semana " + (w.week + 1) + ". Los repasos por tema y tus puntos débiles son opcionales: sirven para llegar preparado.</p>" : "")
         : w.week < NW() && state.unlocked <= w.week
         ? '<p class="muted">🔒 La semana ' + (w.week + 1) + " se abre al completar " + (left.length === 1 ? "esta misión" : "estas " + left.length + " misiones") +
           (w.week >= DOMINA_GATE ? " (Dominala incluida)." : " (todas menos Dominala).") + " ☆ = a medias: falta el criterio de la tarjeta.</p>"
         : '<p class="muted">🔓 Semana ' + (w.week + 1) + " abierta.</p>") +
       "<div class=\"missions\">";
-    plan.forEach(function (x, k) { html += missionHtml(x, k); });
-    html += "</div>";
+    // what the week asks, in order; then everything else it has, to choose from
+    req.forEach(function (x, k) { html += missionHtml(x, k); });
+    html += "</div>" + (more.length ? '<h3 class="mis-mas">Si querés más <small class="muted">· todo opcional</small></h3><div class="missions">' +
+      more.map(function (x) { return missionHtml(x); }).join("") + "</div>" : "");
     html += '<div class="row" style="margin-top:12px">' +
       (w.lesson ? '<button class="tab" id="teo">📄 Ver la teoría entera</button>' : "") +
       (w.boss || !window.Conj || !(w.verbs || []).length ? "" : '<button class="tab" id="gym">🏋️ Gimnasio de verbos</button>') +
@@ -5250,8 +5256,11 @@
 
   function finishRound() {
     var total = round.right + round.close + round.wrong;
-    // What you fixed yourself counts as learnt (Metcalfe 2017).
-    var pct = total ? Math.round((round.right + (round.fixed || 0)) / total * 100) : 0;
+    // The first answer to each question, out of the questions of the round
+    // (what came back at the end is to learn it, not for the score).  What
+    // you fixed yourself counts as learnt (Metcalfe 2017).
+    var first = round.log.filter(function (x) { return !x.retry; });
+    var pct = first.length ? Math.round(first.filter(function (x) { return x.verdict === Engine.VERDICT.RIGHT || x.fixed; }).length / first.length * 100) : 0;
     var w = course.weeks[view.week - 1];
 
     clearPending();
@@ -5454,7 +5463,8 @@
     var plan = weekPlan(w), now = plan.filter(function (x) { return x.done; }).length, out = [];
     if (now > (before || 0)) {
       fx.goal();
-      out.push("★ Misión completada · " + now + " / " + plan.length + " de la semana " + w.week);
+      var rq = plan.filter(function (x) { return !x.opt; });
+      out.push("★ Misión completada · " + rq.filter(function (x) { return x.done; }).length + " / " + rq.length + " de la semana " + w.week);
     }
     var before2 = state.unlocked;
     if (tryAdvance(w.week) && state.unlocked > before2) {
@@ -5657,7 +5667,7 @@
     return lines.length ? '<h3 class="sumaste-h">Hoy sumaste</h3><ul class="sumaste">' + lines.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" : "";
   }
   function sobHead(r) {
-    var total = round.right + round.close + round.wrong, s = sobSummary(), lines = [], lang = esc(LG.tts || "");
+    var total = round.log.filter(function (x) { return !x.retry; }).length, s = sobSummary(), lines = [], lang = esc(LG.tts || "");
     var name = KIND_NAME[round.kind] || "Ronda";
     var title = round.kind === "boss" ? (r.passed ? "⚔️ " + UI.Boss + " vencido" : UI.Boss + " no vencido")
       : round.kind === "practica" ? "✓ Ronda " + (Rondas.LISTA.indexOf(Rondas.byId(round.arg)) + 1) + " de " + Rondas.LISTA.length + ": " + Rondas.byId(round.arg).name.toLowerCase()

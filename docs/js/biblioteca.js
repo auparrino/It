@@ -561,7 +561,8 @@
     if (hf) DATA.freq = hf;
     return Promise.all([
       DATA.freq ? null : load("freq", base() + "data/frequenza.json", function (x) { DATA.freq = x; }),
-      DATA.gloss ? null : load("gloss", base() + "data/glossario.json", function (x) { DATA.gloss = x; })
+      DATA.gloss ? null : load("gloss", base() + "data/glossario.json", function (x) { DATA.gloss = x; }),
+      loadExtra()
     ]).then(function () {
       DATA.model = makeModel(DATA.freq, DATA.gloss);
       return DATA.model;
@@ -570,6 +571,7 @@
   // For the tests and tools: data given directly.
   function setData(d) {
     if (d.index) DATA.index = d.index;
+    if (d.extra) DATA.extra = d.extra;
     Object.keys(d.books || {}).forEach(function (k) { DATA.books[k] = d.books[k]; });
     if (d.freq || d.gloss) { DATA.freq = d.freq || DATA.freq; DATA.gloss = d.gloss || DATA.gloss; DATA.model = BD.glosario ? makeModel(null, {}) : makeModel(DATA.freq, DATA.gloss); }
   }
@@ -800,6 +802,13 @@
     return { w: w, lemma: e ? e[0] : w, es: e ? e[1] : "", level: "", zipf: 0, week: wk, taught: e && +e[2] < 99 ? +e[2] : 0,
              name: !!e && +e[2] === 0, own: true, lines: [] };
   }
+  function extra(w) { var G = DATA.extra || {}; w = String(w || "").toLowerCase(); return G[w] || G[w.replace(/'$/, "")] || null; }
+  // The glossary of the books, for the packages with a frequency list; with
+  // none (or with no network) the books open all the same.
+  function loadExtra() {
+    if (BD.glosario || DATA.extra) return Promise.resolve(DATA.extra);
+    return load("extra", base() + "biblioteca/glosario.json", function (x) { DATA.extra = x; }).catch(function () { return null; });
+  }
   function lookup(raw) {
     if (BD.glosario) return lookupOwn(raw);
     var model = DATA.model, F = root.Freq, gloss = DATA.gloss || {};
@@ -820,6 +829,9 @@
     lemma = lemma || w;
     var gl = gloss[lemma];
     var es = g ? g[1] : gl ? gl[1] : bankEs(lemma);
+    // what the course does not teach and the books use (biblioteca/glosario.json)
+    var x = !es && extra(w);
+    if (x) { lemma = x[0]; es = x[1]; }
     var info = F && F.loaded() ? (F.info(w) || F.info(lemma)) : null;
     var lines = [];
     try { if (root.Desglose) lines = root.Desglose.lines(w, { gloss: gloss }); } catch (e) { lines = []; }
@@ -978,7 +990,7 @@
     selfAssess: selfAssess, markRead: markRead, isRead: isRead, nextChapter: nextChapter, recommend: recommend,
     openWeek: openWeek, firstOpenWeek: firstOpenWeek, mission: mission, minutes: minutes, loaded: loaded, index: index,
     cardIdFor: cardIdFor, pin: pin, reviewItem: reviewItem,
-    setData: setData, loadIndex: loadIndex, loadBook: loadBook, loadModel: loadModel, lookup: lookup,
+    setData: setData, extra: extra, loadExtra: loadExtra, loadIndex: loadIndex, loadBook: loadBook, loadModel: loadModel, lookup: lookup,
     init: init, owns: owns, render: render, wire: wire, leggiCard: leggiCard, ioCard: ioCard, openChapter: openChapter
   };
   if (typeof module === "object" && module.exports) module.exports = api;
