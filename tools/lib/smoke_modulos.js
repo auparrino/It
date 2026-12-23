@@ -63,6 +63,8 @@ module.exports = async function modulos(page, ctx) {
     // the clock ran a minute (the test does not wait for it)
     const pend = await page.evaluate((id) => { const s = window.__test.state(); const p = s.lectura && s.lectura.pend[id]; if (p) p.ms = 60000; return p; }, epId);
     if (!pend || !pend.words) fail("«Terminé» no guardó el tiempo de la lectura");
+    // the clock is off until the learner turns it on
+    await page.evaluate(() => { window.__test.state().reloj = true; });
     for (let i = 0; i < 20; i++) {
       const it = await page.evaluate(() => { const x = window.__test.item(); return x && JSON.parse(JSON.stringify(x)); });
       if (!it) break;
