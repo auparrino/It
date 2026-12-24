@@ -27,7 +27,7 @@
       { id: "passatoProssimo", n: "Passato prossimo", es: "pasado de la charla", week: 11, para: "Contar lo que pasó y terminó. Con *avere* casi siempre; con *essere*, si hay movimiento o cambio de estado, y entonces el participio concuerda." },
       { id: "imperfetto", n: "Imperfetto", es: "imperfecto", week: 15, para: "El fondo y la costumbre: cómo era, qué se hacía siempre, qué estaba pasando." },
       { id: "futuro", n: "Futuro semplice", es: "futuro", week: 19, para: "Anunciar, prometer o suponer algo: *saranno le tre*." },
-      { id: "condizionale", n: "Condizionale presente", es: "condicional", week: 20, para: "Pedir con cortesía, aconsejar o decir lo que harías: *vorrei, dovresti*. Nunca después de *se*." },
+      { id: "condizionale", n: "Condizionale presente", es: "condicional", week: 20, para: "Pedir con cortesía, aconsejar o decir lo que harías: *vorrei, dovresti*. Nunca después del *se* que pone una condición." },
       { id: "congiuntivo", n: "Congiuntivo presente", es: "subjuntivo", week: 24, para: "Después de *credo che, spero che, voglio che, prima che*: la opinión, el deseo, lo que no está comprobado." },
       { id: "congImperfetto", n: "Congiuntivo imperfetto", es: "subjuntivo imperfecto", week: 30, para: "Después de *vorrei che* o de un pasado (*credevo che*), y en *se avessi*, si tuviera." },
       { id: "passatoRemoto", n: "Passato remoto", es: "pasado del relato", week: 37, para: "El pasado de los libros: cuentos, novelas, historia. Casi no se usa hablando, pero para leer hace falta." }

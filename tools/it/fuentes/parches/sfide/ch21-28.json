@@ -1497,7 +1497,9 @@
     "stem": "No me puedo casar antes de terminar los estudios.",
     "answer": "Non posso sposarmi prima di finire gli studi.",
     "alt": [
-     "Non mi posso sposare prima di finire gli studi."
+     "Non mi posso sposare prima di finire gli studi.",
+     "Non posso sposarmi prima di aver finito gli studi.",
+     "Non mi posso sposare prima di aver finito gli studi."
     ],
     "note": "Prima di + infinitivo simple."
    },
@@ -4480,6 +4482,7 @@
     "answer": "Non lo vedi che se ne va con Gina?",
     "alt": [
      "Non lo vedi che esce con Gina?",
+     "Non lo vedi che va via con Gina?",
      "Non lo vedi uscire con Gina?",
      "Non lo vedi andare via con Gina?"
     ],
@@ -4559,7 +4562,9 @@
     "stem": "Veíamos a Piero y a Gina que nos esperaban en el bar.",
     "answer": "Vedevamo Piero e Gina che ci aspettavano al bar.",
     "alt": [
-     "Vedevamo Piero e Gina che ci aspettavano nel bar."
+     "Vedevamo Piero e Gina che ci aspettavano nel bar.",
+     "Vedevamo Piero e Gina aspettarci al bar.",
+     "Vedevamo Piero e Gina aspettarci nel bar."
     ],
     "note": "Imperfetto + che + imperfetto."
    }

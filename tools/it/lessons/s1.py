@@ -706,7 +706,7 @@ LESSONS = {
   "table": {"head": ["Ante...", "Ejemplo", "¿Cambia?"],
             "rows": [["adjetivo", "Anna è molto stanca.", "no: molto"],
                      ["sustantivo", "Ho molti amici. Ho molta fame.", "sí: molto, molta, molti, molte"],
-                     ["poco, igual", "Sono poco simpatici. Ho poche amiche.", "igual que molto"]]},
+                     ["poco y troppo (demasiado), igual", "Sono poco simpatici. È troppo caldo. Ho poche amiche.", "igual que molto"]]},
   "ex": [["Le case sono *molto* grandi.", "Las casas son muy grandes."],
          ["Ho *molte* amiche a Roma.", "Tengo muchas amigas en Roma."],
          ["Ho *molta* fame e *molto* sonno.", "Tengo mucha hambre y mucho sueño."],
@@ -1287,7 +1287,9 @@ LESSONS = {
            "tomar), *compiti da fare* (tarea para hacer). También el paso: "
            "*non guardare dalla finestra* (por la ventana). Y ojo: *un "
            "bicchiere di vino* está lleno de vino; *un bicchiere da vino* es "
-           "el vaso para vino."]},
+           "el vaso para vino.",
+           "Ese *da* dice para qué sirve la cosa. Para qué hacés algo va con "
+           "*per*: *studio per lavorare a Roma*, *esco per prendere il treno*."]},
 
  {"h": "Presente + da: lo que sigue pasando",
   "q": [{"prompt": "Completá: «Estudio italiano desde hace dos años.»", "stem": "Studio italiano ___ due anni.", "answer": "da", "options": ["da", "fa", "in"], "why": "Lo que sigue va en presente con *da*. *Fa* va detrás, y es para lo que ya pasó."},
@@ -1463,6 +1465,8 @@ LESSONS = {
          ["Vedo Anna → *La* vedo.", "Veo a Ana → La veo."],
          ["Scrivo ad Anna → *Le* scrivo.", "Le escribo a Ana."],
          ["Conosco i tuoi amici → *Li* conosco.", "Conozco a tus amigos → Los conozco."]],
+  "tip": "No siempre coincide con el castellano: *ringraziare*, *aiutare* y *pagare* van directos "
+         "(*la ringrazio*); *telefonare*, *rispondere* y *voler bene* piden *a* (*telefono alla nonna*).",
   "more": ["*gli* sirve también para «a ellos / a ellas»: *devi rispondere "
            "alle ragazze → devi rispondergli*; *loro* detrás del verbo es formal. *lo* "
            "puede reemplazar una frase entera (*lo so*, lo sé) o un adjetivo "
@@ -1537,7 +1541,7 @@ LESSONS = {
                      ["permanencia", "restare, rimanere (quedarse), stare", "Sono rimasta a casa. (Me quedé en casa.)"],
                      ["cambio de estado", "nascere (nacer), morire (morir), diventare (volverse), crescere (crecer), guarire (curarse), dimagrire (adelgazar)", "È nata a Roma. (Nació en Roma.)"],
                      ["existencia", "essere, esserci (haber)", "C'è stato un problema. (Hubo un problema.)"],
-                     ["gustar y afines", "piacere, mancare (faltar), sembrare (parecer), costare, servire (servir, hacer falta), bastare (alcanzar), succedere (pasar)", "È successo ieri. (Pasó ayer.)"],
+                     ["gustar y afines", "piacere, mancare (faltar), sembrare (parecer), costare, durare, servire (servir, hacer falta), bastare (alcanzar), succedere (pasar)", "È successo ieri. (Pasó ayer.)"],
                      ["todos los reflexivos", "alzarsi (levantarse), lavarsi, divertirsi...", "mi sono alzato (me levanté): semana 16"]]},
   "ex": [["*Ho letto* il libro.", "Leí el libro."],
          ["*Sono andato* a Roma.", "Fui a Roma."],

@@ -1482,7 +1482,9 @@
     "type": "translate",
     "stem": "¿De quién es este paraguas?",
     "answer": "Di chi è questo ombrello?",
-    "alt": [],
+    "alt": [
+     "Di chi è quest'ombrello?"
+    ],
     "note": "Posesión: di chi è…?"
    },
    {

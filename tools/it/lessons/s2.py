@@ -113,7 +113,7 @@ LESSONS = {
          ["Stasera *vengo da* te.", "Esta noche voy a tu casa."],
          ["*Porto* io il dolce.", "Llevo yo el postre."],
          ["*Ti vengo a prendere* alla stazione.", "Te paso a buscar por la estación."]],
-  "warn": "«Vieni alla festa? — Sì, vado» suena a que te vas a otro lado. Respondé con el verbo de la pregunta: *Sì, vengo!*",
+  "warn": "«Vieni alla festa? — Sì, vado» suena a que te vas a otro lado: respondé *Sì, vengo!* Y «¡ya voy!», al que te llama, es *Arrivo!* o *Vengo!*",
   "tip": "*portare* no distingue llevar de traer: *portami un caffè* (traeme), *porto il vino da Anna* (llevo). Para «agarrar» o «ir a buscar», *prendere*.",
   "q": [{"prompt": "Te invitan: «Vieni alla festa?»", "stem": "Sì, ___!", "answer": "vengo", "options": ["vengo", "vado", "porto"], "why": "Al que te invita le decís *vengo*: te acercás a él. *Vado* es irse para otro lado."},
         {"prompt": "«Te paso a buscar a las ocho.»", "stem": "Ti vengo a ___ alle otto.", "answer": "prendere", "options": ["prendere", "portare", "cercare"], "why": "Pasar a buscar a alguien es *venire a prendere*. *Cercare* es buscar algo que no encontrás."}]},
@@ -376,7 +376,9 @@ LESSONS = {
          ["*La mia* mamma è simpatica.", "Mi mamá es simpática. (forma afectiva: con artículo)"],
          ["*Il loro* padre è alto.", "El padre de ellos es alto. (loro: siempre con artículo)"]],
   "warn": "«il mio padre» es error de principiante. Y con *loro* el artículo "
-          "no se cae nunca."},
+          "no se cae nunca.",
+  "tip": "El artículo también vuelve con un diminutivo: *la mia sorellina*. Con *mamma* y *papà* "
+         "valen las dos: *mia mamma*, *la mia mamma*."},
 
  {"h": "Indefinidos que hay que saber",
   "q": [{"prompt": "Completá: «Leí algunos libros.»", "stem": "Ho letto ___.", "answer": "qualche libro", "options": ["qualche libro", "qualche libri", "ogni libro"], "why": "*Qualche* va siempre con singular, aunque sean varios. *Ogni libro* es «cada libro»."},
@@ -762,7 +764,7 @@ LESSONS = {
         {"prompt": "A un señor, de usted: «Lo ayudo yo.»", "stem": "Signor Conti, ___ aiuto io.", "answer": "La", "options": ["La", "Le", "Ti"], "why": "*Aiutare* lleva objeto directo: *La*, también para un señor. *Le* es «a usted»."}]},
 
  {"h": "Cortesía, deseo y consejo",
-  "r": "Para pedir, desear o aconsejar sin imponer: *vorrei*, *potresti*, "
+  "r": "Para pedir, desear o aconsejar sin imponer, el condizionale: *vorrei*, *potresti*, "
        "*mi piacerebbe*, *dovresti*.",
   "ex": [["*Vorrei* un caffè, per favore.", "Quisiera un café, por favor."],
          ["*Potresti* aiutarmi?", "¿Podrías ayudarme?"],
@@ -786,7 +788,7 @@ LESSONS = {
          "no garantiza."},
 
  {"h": "Adelanto: nunca condizionale tras se",
-  "q": [{"prompt": "Completá: «Si tuviera tiempo, vendría.»", "stem": "Se ___ tempo, verrei.", "answer": "avessi", "options": ["avessi", "avrei", "avrò"], "why": "Detrás de *se* nunca va *-rei*. El *-rei* va del otro lado: *verrei*."},
+  "q": [{"prompt": "Completá: «Si tuviera tiempo, vendría.»", "stem": "Se ___ tempo, verrei.", "answer": "avessi", "options": ["avessi", "avrei", "avrò"], "why": "Detrás del *se* que pone una condición nunca va *-rei*: ese va del otro lado, *verrei*."},
         {"prompt": "¿Cuál está bien? «Si pudiera, te ayudaría.»", "answer": "Se potessi, ti aiuterei.", "options": ["Se potessi, ti aiuterei.", "Se potrei, ti aiuterei.", "Se potrei, ti aiutavo."], "why": "Detrás de *se* va *potessi*, y el condizionale queda para lo que harías."}],
   "r": "Detrás de *se* hipotético **nunca** va condizionale: *Se avessi "
        "tempo, verrei*, jamás «se avrei tempo».",
@@ -897,7 +899,8 @@ LESSONS = {
                      ["averne abbastanza", "estar harto (ne ho abbastanza)"],
                      ["non poterne più", "no aguantar más (non ne posso più)"],
                      ["metterci", "tardar (ci metto due ore)"],
-                     ["volerci", "hacer falta (ci vogliono due ore)"]]},
+                     ["volerci", "hacer falta (ci vogliono due ore)"],
+                     ["pensarci io, tu…", "ocuparse (ci penso io: yo me ocupo)"]]},
   "ex": [["*Ci vogliono* due ore.", "Hacen falta dos horas."],
          ["*Ci metto* dieci minuti.", "Tardo diez minutos."],
          ["Non *ne posso più*!", "¡No doy más!"],
@@ -1008,7 +1011,8 @@ LESSONS = {
   "more": ["Otros verbos con dos pronombres fijos: *prendersela* (ofenderse: "
            "*perché te la prendi?*), *sentirsela* (animarse: *te la senti di "
            "venire?*), *fregarsene* (importarle un pepino: *me ne frego*), "
-           "*farcela* (lograrlo: *ce l'abbiamo fatta*)."]},
+           "*farcela* (lograrlo: *ce l'abbiamo fatta*). Y «tener» con un "
+           "pronombre lleva *ce*: *ce l'ho* (lo tengo), *ce le ho* (las tengo)."]},
 
  {"h": "En los tiempos compuestos",
   "r": "El participio **concuerda** con el pronombre directo: *me l'ha data* "
