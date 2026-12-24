@@ -9,6 +9,7 @@ Run: python3 tools/el/build_course.py
 """
 import json
 import os
+import re
 import sys
 import unicodedata
 
@@ -109,9 +110,11 @@ def build():
             if it["answer"] not in acc:
                 acc.insert(0, it["answer"])
             # the same answer without its inner commas is right too, in every
-            # week (the correction only drops the final punctuation)
+            # week (the correction only drops the final punctuation); the comma
+            # inside *ό,τι* («lo que») is spelling, not punctuation: it stays
             if it["type"] in ("translate", "typed", "cloze", "fixerr", "dictation"):
-                acc += [a.replace(",", "") for a in acc if "," in a and a.replace(",", "") not in acc]
+                sin = [re.sub(r",(?=\s|$)", "", a) for a in acc]
+                acc += [s for k, s in enumerate(sin) if s not in acc and s not in sin[:k]]
             out["accept"] = acc
             if it["type"] == "fixerr":
                 out["good"] = it["good"]

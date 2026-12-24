@@ -227,6 +227,7 @@ WEEK = {
                     ["Είδα τη Μαρία *να περπατάει* στην πλατεία.", "Vi a María caminando por la plaza."],
                 ],
                 "warn": "«Estoy escribiendo» no es *είμαι γράφοντας*: esa construcción no existe. Es *γράφω*. El gerundio griego no se arma con *είμαι*.",
+                "more": ["Donde el castellano pone gerundio detrás de «seguir», y también detrás de «empezar a», «dejar de» y «sin», el griego pone *να*: *Συνεχίζει να βρέχει*, *Άρχισε να βρέχει*, *Έφυγε χωρίς να πάρει τα κλειδιά*."],
                 "tip": "El gerundio suena un poco a texto escrito; al hablar muchas veces se prefiere *όταν* o *ενώ*: *Όταν οδηγώ, δεν μιλάω στο κινητό.*",
                 "q": [
                     q("«Estoy cocinando» es…", "Μαγειρεύω.", ["Μαγειρεύω.", "Είμαι μαγειρεύοντας.", "Μαγειρεύοντας."],

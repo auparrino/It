@@ -90,16 +90,20 @@ def greek_problems(text):
         out.append("griego politónico")
     if "¿" not in s and re.search(r"[\u0370-\u03ff]\*?\s?\?", s):
         out.append("pregunta griega con «?» (va «;»)")
-    for wd in GWORD.findall(s.replace("*", "")):
+    limpio = s.replace("*", "")
+    for m in GWORD.finditer(limpio):
+        wd = m.group(0)
         if len(wd) == 1 or wd.isupper():
             continue
-        if re.search(r"σ$", wd) or re.search(r"ς.", wd):
+        # con apóstrofo falta una vocal: «δώσ' μου» termina en σ y «να 'ξερες» perdió su acento
+        cortada, comida = limpio[m.end():m.end() + 1] in ("'", "’"), limpio[max(0, m.start() - 1):m.start()] in ("'", "’")
+        if (re.search(r"σ$", wd) and not cortada) or re.search(r"ς.", wd):
             out.append("sigma final mal en «%s»" % wd)
         acc = sum(1 for c in unicodedata.normalize("NFD", wd) if c == "\u0301")
         if acc > 2:
             out.append("más de dos acentos en «%s»" % wd)
         low = wd.lower()
-        if acc == 0 and syllables(wd) >= 2 and low not in NO_ACCENT:
+        if acc == 0 and syllables(wd) >= 2 and low not in NO_ACCENT and not comida:
             # ι / υ / ει / οι sin acento delante de vocal: una sola sílaba (παιδιά, but «μια»)
             glide = re.sub(r"(?:ει|οι|ι|υ)(?=[αεοωου])", "", strip(low))
             if syllables(glide) >= 2:

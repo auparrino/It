@@ -47,6 +47,7 @@ WEEK = {
                 ],
                 "warn": "El género es el de la palabra **griega**, no el de la castellana. «La llave» es *το κλειδί* y «la billetera» es *το πορτοφόλι*, neutros: *το έχασα* (la perdí). Y «el bolso» es *η τσάντα*: *την έχασα*.",
                 "tip": "Estos pronombres no llevan acento y se dicen pegados al verbo, como si fueran una sola palabra con él. La pregunta de la semana: *Τον ξέρεις;* (¿lo conocés?).",
+                "more": ["*την* pierde la *ν* delante de las mismas consonantes que el artículo: *τη βλέπω*, *τη θέλω*. Si escribís *την*, también está bien. *τον* la lleva siempre."],
                 "q": [
                     q("¿Qué significa *Την ξέρω*?", "La conozco.", ["La conozco.", "Lo conozco.", "Me conoce."],
                       why="*Την* es «la» y *ξέρω* es «yo conozco»: la conozco a ella."),
@@ -108,7 +109,7 @@ WEEK = {
                 "warn": "El castellano dice «quiero verlo» o «lo quiero ver». El griego no hace ninguna de las dos cosas: no pega el pronombre detrás (*θέλω να δω το* está mal) ni lo sube al primer verbo (*το θέλω να δω* está mal). Va entre *να* y su verbo: *θέλω να το δω*.",
                 "tip": "Pensá en *να το δω* como un bloque que no se abre. Lo mismo *θα το δω* y *δεν το είδα*.",
                 "more": [
-                    "Cuando ponés el nombre adelante para resaltarlo, el pronombre lo repite, igual que en castellano: *Τον Νίκο τον ξέρω* (a Nikos lo conozco), *Τα κλειδιά τα έχω εγώ* (las llaves las tengo yo).",
+                    "Cuando ponés el nombre adelante para hablar de él, el pronombre lo repite, igual que en castellano: *Τον Νίκο τον ξέρω* (a Nikos lo conozco), *Τα κλειδιά τα έχω εγώ* (las llaves las tengo yo). Sin pronombre lo remarcás, como en la semana 5: *Τον Γιώργο ξέρει η Άννα* (a Yorgos, y no a otro).",
                     "Con las órdenes («¡tomalo!») el pronombre va detrás del verbo. Se ve en la semana 17.",
                 ],
                 "q": [

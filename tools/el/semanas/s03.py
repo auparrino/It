@@ -150,7 +150,7 @@ WEEK = {
                 "tip": "Para presentarte también podés decir *Είμαι η Λουκία* o *Είμαι ο Μαρτίν*: «soy Lucía», «soy Martín», con artículo.",
                 "more": [
                     "Los nombres siguen las mismas terminaciones que los sustantivos: los de varón terminan casi todos en *-ς* (*Νίκος, Γιώργος, Γιάννης, Κώστας*) y los de mujer en *-α* o *-η* (*Μαρία, Άννα, Ελένη*).",
-                    "Cuando llamás a un varón, el nombre casi siempre pierde la *-ς*, igual que después de *με λένε*: *Γεια σου, Νίκο!*, *Γεια σου, Γιάννη!* Unos pocos cambian además la vocal: *Αλέξανδρος* → *Αλέξανδρε!*, como *κύριος* → *Κύριε!*",
+                    "Cuando llamás a un varón, el nombre casi siempre pierde la *-ς*, igual que después de *με λένε*: *Γεια σου, Νίκο!*, *Γεια σου, Γιάννη!* Unos pocos cambian además la vocal: *Αλέξανδρος* → *Αλέξανδρε!*, como *κύριος* → *Κύριε!* y *φίλος* → *Φίλε!* («¡che, amigo!»)",
                 ],
                 "q": [
                     q("¿Cómo decís «Eleni está acá»?", "Η Ελένη είναι εδώ.", ["Η Ελένη είναι εδώ.", "Ελένη είναι εδώ.", "Το Ελένη είναι εδώ."],
@@ -334,13 +334,13 @@ WEEK = {
         cz(2, "Completá con el adjetivo en la forma que corresponde.", "Η Κρήτη είναι ένα ___ νησί. (ωραίος)", "ωραίο", note="El adjetivo va con *νησί*, que es neutra: *ένα ωραίο νησί*."),
         ty(2, "Escribí lo contrario, con *μικρός* en la forma que corresponde.", "Το σπίτι είναι μεγάλο.", "Το σπίτι είναι μικρό.", ["Το σπίτι είναι μικρό.", "Το σπίτι δεν είναι μεγάλο."], "*σπίτι* es neutra: *μικρό* «mikró»."),
         tr(2, "La calle es grande.", "Ο δρόμος είναι μεγάλος.", ["Ο δρόμος είναι μεγάλος.", "Είναι μεγάλος ο δρόμος."], "*δρόμος* es masculina en griego: *ο δρόμος*, *μεγάλος*."),
-        tr(2, "El mar es lindo.", "Η θάλασσα είναι ωραία.", ["Η θάλασσα είναι ωραία.", "Είναι ωραία η θάλασσα."], "*θάλασσα* es femenina: *η*, y el adjetivo *ωραία*."),
+        tr(2, "El mar es lindo.", "Η θάλασσα είναι ωραία.", ["Η θάλασσα είναι όμορφη.", "Είναι όμορφη η θάλασσα.", "Η θάλασσα είναι ωραία.", "Είναι ωραία η θάλασσα."], "*θάλασσα* es femenina: *η*, y el adjetivo *ωραία*."),
         tr(2, "una isla chica", "ένα μικρό νησί", note="Neutro, y el adjetivo adelante: *ένα μικρό νησί*."),
         tr(2, "¿Es un libro o un celular?", "Είναι βιβλίο ή κινητό;", ["Είναι βιβλίο ή κινητό;", "Είναι ένα βιβλίο ή ένα κινητό;", "Αυτό είναι βιβλίο ή κινητό;", "Αυτό είναι ένα βιβλίο ή ένα κινητό;", "Είναι ένα βιβλίο ή κινητό;"], "«o» es *ή*, con acento. Después de *είναι* el *ένα* es optativo."),
         fx(2, "Η θάλασσα είναι μεγάλο.", "μεγάλο", "μεγάλη", "concordancia", "*θάλασσα* es femenina: el adjetivo va en *-η*, *μεγάλη*."),
         tr(2, "¿De dónde es Eleni?", "Από πού είναι η Ελένη;", ["Από πού είναι η Ελένη;", "Η Ελένη από πού είναι;"], "Repaso de la semana 2: *από πού* y *είναι*. Y lo de esta semana: el nombre con artículo, *η Ελένη*."),
         cz(2, "Completá con *είμαι* en la persona que corresponde.", "Εμείς δεν ___ από την Ιταλία.", "είμαστε", note="Repaso de la semana 2: con *εμείς* va *είμαστε* «ímaste»."),
-        tr(2, "Me llamo Martín y soy de Argentina.", "Με λένε Μαρτίν και είμαι από την Αργεντινή.", note="Repaso de la semana 2: *Με λένε* + el nombre, y el país con su artículo, *από την Αργεντινή*."),
+        tr(2, "Me llamo Martín y soy de Argentina.", "Με λένε Μαρτίν και είμαι από την Αργεντινή.", ["Λέγομαι Μαρτίν και είμαι από την Αργεντινή."], note="Repaso de la semana 2: *Με λένε* + el nombre, y el país con su artículo, *από την Αργεντινή*."),
         di(2, "Καλησπέρα, τι κάνετε;", ["Καλησπέρα, τι κάνετε;", "Καλησπέρα! Τι κάνετε;", "Καλησπέρα. Τι κάνετε;", "Καλησπέρα τι κάνετε;"], "Repaso de la semana 1: *Καλησπέρα* con *η*, *κάνετε* (de usted) con *ε* al final, y la pregunta con *;*"),
     ],
 }

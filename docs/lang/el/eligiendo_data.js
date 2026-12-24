@@ -271,7 +271,7 @@
       ["αλλά δεν ξέρουμε *ποιος* τον έγραψε", "ποιον", "Quién lo escribió, el que hace la acción: *ποιος*."]
     ],
     "w-18b": [
-      ["Από προχθές *την* πονάει", "της", "«Le duele» va en acusativo: *την πονάει ο λαιμός*. El dolido es objeto."],
+      ["Από προχθές *την* πονάει", "τον", "«Le duele» a Katerina, a ella: *την πονάει*. *τον πονάει* sería a él."],
       ["«Σήμερα δεν μπορώ να *έρθω*»", "έρχομαι", "Hoy, una vez: *έρχομαι* → *να έρθω*."],
       ["Χθες πήρα ένα χάπι, αλλά δεν *με* βοήθησε", "μου", "*βοηθάω* lleva a quién ayuda en acusativo: *με βοήθησε*."],
       ["*Ανοίξτε* το στόμα σας", "Ανοίξετε", "Orden de usted: *-τε* pegado al tema, *ανοίξτε*. *Ανοίξετε* pide *να* o *θα*."],
@@ -347,11 +347,11 @@
       ["*Πήγες* στο γυμναστήριο δύο φορές", "Πήγαινες", "Dos veces contadas y paró: aoristo."],
       ["«Μόλις *τελειώσουν* οι γιορτές", "τελειώνουν", "*μόλις* + algo que todavía no pasó: el tema de una vez, sin *θα*."],
       ["Και πρέπει πρώτα να *φάμε* τη", "τρώμε", "La torta de hoy, una vez: *να φάμε*."],
-      ["Αλλά όταν *φας*, θα περπατήσουμε", "θα φας", "«Cuando comas»: detrás de *όταν* no va *θα*, como en castellano no va el futuro."]
+      ["Αλλά όταν *φας*, θα περπατήσουμε", "τρως", "«Cuando comas», esta vez: el tema de una vez, *φας*. *όταν τρως* es «cuando comés», siempre."]
     ],
     // ── Semanas 23 a 26: comparar, που / ότι / να, los verbos en -ιέμαι ──
     "w-23": [
-      ["Αλλά η μία δεν έμοιαζε *με την* άλλη", "στην", "«Parecerse a» es *μοιάζω με* + acusativo."],
+      ["Αλλά η μία δεν έμοιαζε *με την* άλλη", "από την", "«Parecerse a» es *μοιάζω με* + acusativo. *από* es el «que» de «más… que»."],
       ["αυτός ήταν ο *πιο δίκαιος* τρόπος", "πιο δικαιότερος", "*πιο* o *-ότερος*, uno de los dos: juntos es como «más mejor»."],
       ["Κάθε χρόνο οι πολίτες *διάλεγαν*", "διάλεξαν", "*Κάθε χρόνο*: se repetía, imperfecto."],
       ["Αυτοί είχαν συχνά *περισσότερη* εξουσία", "πιο", "Con un sustantivo, «más» es *περισσότερος*; *πιο* va con adjetivos."],
@@ -635,7 +635,7 @@
       ["Τη δική μου τη χάρισε *η* νονά μου", "τη", "La madrina es la que regala: sujeto, *η*."],
       ["Γυρίσαμε στο σπίτι με το φως *αναμμένο*", "αναμμένη", "La luz es neutra en griego (*το φως*): *αναμμένο*."],
       ["Μετά φάγαμε μαγειρίτσα, μια σούπα για *όσους*", "όσοι", "«Para los que»: detrás de *για*, acusativo, *όσους*."],
-      ["Όποιος *κρατήσει* το αυγό", "θα κρατήσει", "«El que conserve»: detrás de *όποιος* no va *θα*, aunque sea futuro."],
+      ["Όποιος *κρατήσει* το αυγό", "κράτησε", "«El que conserve», y todavía no pasó: la forma de *να*. *κράτησε* es «conservó»."],
       ["Του χρόνου *να 'ρθεις* κι εσύ", "να 'ρχεσαι", "Un viaje, el año que viene, una vez: *να έρθεις*, sin la primera vocal."]
     ],
     "w-39": [
@@ -688,7 +688,7 @@
       ["την πλειοψηφία και όχι μόνο *όσους*", "όσοι", "El gobierno «expresa a los que…»: objeto, acusativo, *όσους*."],
       ["*Συνεπώς*, τα κόμματα ακούνε", "Εντούτοις", "Votan sobre todo los mayores; que los escuchen a ellos es la consecuencia."],
       ["η συμμετοχή στις εκλογές είναι μεγάλη· *εντούτοις*", "συνεπώς", "Votan mucho y aun así no está claro que confíen: «sin embargo»."],
-      ["πολλοί αμφιβάλλουν *αν* η ψήφος", "ότι", "«Dudar que» es *αμφιβάλλω αν*."],
+      ["πολλοί αμφιβάλλουν *αν* η ψήφος", "να", "«Dudar que» es *αμφιβάλλω αν*, como una pregunta: *να* no va."],
       ["Δεν αμφιβάλλω *ότι* πολλοί", "αν", "Negado, ya no hay duda: *δεν αμφιβάλλω ότι*."]
     ],
     // ── Semanas 42 a 52: la prensa, las cifras, la ley, la historia, el ensayo ──

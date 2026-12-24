@@ -46,7 +46,7 @@ WEEK = {
                     ["*Προσπαθώ* να μάθω ελληνικά.", "Intento aprender griego."],
                     ["Τα παιδιά *τηλεφωνούν* στη γιαγιά τους κάθε Κυριακή.", "Los chicos llaman a su abuela todos los domingos."],
                 ],
-                "warn": "No los mezcles con los verbos en -άω. *μιλάω* hace *μιλάς, μιλάει, μιλάμε*; *μπορώ* hace *μπορείς, μπορεί, μπορούμε*. *μποράς* y *οδηγάμε* no existen. Cuando aprendas un verbo acentuado al final, fijate en la segunda persona: *-άς* o *-είς*.",
+                "warn": "No los mezcles con los verbos en -άω. *μιλάω* hace *μιλάς, μιλάει, μιλάμε*; *μπορώ* hace *μπορείς, μπορεί, μπορούμε*. *μποράς* no existe, y de *οδηγώ* se escribe *οδηγείς, οδηγούμε* (en la calle se oye también *οδηγάς*). Cuando aprendas un verbo acentuado al final, fijate en la segunda persona: *-άς* o *-είς*.",
                 "tip": "Ya tenías tres de esta familia sin saberlo: *μπορώ*, *ευχαριστώ* y *παρακαλώ*. Por eso «gracias» de parte de varios es *ευχαριστούμε*. Y *τηλεφωνώ* se explica solo: *τηλε-* (lejos) + *φωνή* (voz), de donde sale «teléfono».",
                 "more": [
                     "*ζω* es corto y sus formas de una sílaba no llevan acento escrito: *ζω, ζεις, ζει, ζουν*. De *ζω* salen *το ζώο* (el animal) y nuestro «zoológico».",
@@ -145,6 +145,7 @@ WEEK = {
                     ["Θα πάρετε το χάπι *τρεις φορές την ημέρα*.", "Va a tomar la pastilla tres veces por día."],
                 ],
                 "warn": "«Mejor que te quedes» no lleva ningún «que» aparte: después de *καλύτερα* va directamente *να*. Y «por día» no lleva preposición: es el acusativo solo, *την ημέρα*, como *τη Δευτέρα*. El remedio «se toma» con *παίρνω*, no con *πίνω*: *παίρνω ένα χάπι*.",
+                "more": ["*γιατρός* sirve para él y para ella: *ο γιατρός* es el médico y *η γιατρός*, la médica. Cambia solo el artículo: *Πρέπει να δεις τη γιατρό.*"],
                 "tip": "*το φάρμακο* te da «farmacia» y «fármaco»; *η ιατρική* y *ο γιατρός* están en «pediatra» y «psiquiatra»; *η υγεία* es la de «higiene». En la farmacia alcanza con *Θα ήθελα κάτι για τον λαιμό* (algo para la garganta).",
                 "q": [
                     q("«Mejor andá al médico» es…", "Καλύτερα να πας στον γιατρό.", ["Καλύτερα να πας στον γιατρό.", "Καλύτερα πας στον γιατρό.", "Καλύτερα θα πας στον γιατρό."],
@@ -338,7 +339,7 @@ WEEK = {
         cz(0, AOR, "Συγγνώμη, ___ λίγο. (αργώ, εγώ)", "άργησα", note="*αργώ* → *άργησα*: -ησ- y el acento en la antepenúltima. Es lo que decís cuando llegás tarde."),
         cz(0, AOR, "Το Σάββατο ___ τους φίλους μας στο σπίτι. (καλώ, εμείς)", "καλέσαμε", note="*καλώ* → *κάλεσα*, con -εσ-; en «nosotros» el acento queda en la antepenúltima: *καλέσαμε*."),
         tr(0, "Hoy no puedo manejar.", "Σήμερα δεν μπορώ να οδηγήσω.", ["Δεν μπορώ να οδηγήσω σήμερα.", "Δεν μπορώ σήμερα να οδηγήσω.", "Εγώ σήμερα δεν μπορώ να οδηγήσω.", "Σήμερα εγώ δεν μπορώ να οδηγήσω."], "*μπορώ να* + el tema: *οδηγώ* → *να οδηγήσω*, con -ησ-."),
-        tr(0, "Ayer llamé por teléfono a María.", "Χθες τηλεφώνησα στη Μαρία.", ["Τηλεφώνησα στη Μαρία χθες.", "Τηλεφώνησα χθες στη Μαρία.", "Χθες εγώ τηλεφώνησα στη Μαρία.", "Εγώ χθες τηλεφώνησα στη Μαρία.", "Στη Μαρία τηλεφώνησα χθες."], "*τηλεφωνώ* pide *σε*: *στη Μαρία*, no *τη Μαρία*. El aoristo: *τηλεφώνησα*."),
+        tr(0, "Ayer llamé por teléfono a María.", "Χθες τηλεφώνησα στη Μαρία.", ["Χθες πήρα τηλέφωνο τη Μαρία.", "Χθες πήρα τη Μαρία τηλέφωνο.", "Πήρα τηλέφωνο τη Μαρία χθες.", "Τηλεφώνησα στη Μαρία χθες.", "Τηλεφώνησα χθες στη Μαρία.", "Χθες εγώ τηλεφώνησα στη Μαρία.", "Εγώ χθες τηλεφώνησα στη Μαρία.", "Στη Μαρία τηλεφώνησα χθες."], "*τηλεφωνώ* pide *σε*: *στη Μαρία*, no *τη Μαρία*. El aoristo: *τηλεφώνησα*."),
         ty(0, "Pasá el verbo al aoristo.", "Ο Πέτρος προσπαθεί να μάθει ελληνικά.", "Ο Πέτρος προσπάθησε να μάθει ελληνικά.", ["Ο Πέτρος προσπάθησε να μάθει τα ελληνικά."], "*προσπαθώ* → *προσπάθησα*; «él»: *προσπάθησε*. Lo que sigue a *να* no cambia."),
         fx(0, "Η γιαγιά μου ζάει στο χωριό.", "ζάει", "ζει", "conjugacion", "*ζω* es de los en -ώ: *ζω, ζεις, ζει*. La terminación -άει es de los en -άω (*μιλάει*)."),
         di(0, "Ζούμε στην Αθήνα και οδηγούμε κάθε μέρα.", note="El «u» de «nosotros» se escribe *ου*: *ζούμε, οδηγούμε*. Y *οδηγούμε* lleva *η* en el medio."),

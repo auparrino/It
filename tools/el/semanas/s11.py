@@ -47,6 +47,7 @@ WEEK = {
                 ],
                 "warn": "El calco del castellano no funciona: *θέλω πάω* está mal, falta *να*. Y el segundo verbo no queda quieto: *θέλεις να πας*. Si decís *θέλεις να πάω*, estás diciendo «querés que yo vaya».",
                 "tip": "*Να* no lleva acento y no cambia nunca. Pensalo como el «que» de «quiero que vaya».",
+                "more": ["Con *μου αρέσει* pasa lo mismo: «me gusta leer» es *μου αρέσει να διαβάζω*, también con *να*.", "En las fichas de verbos, la forma que va con *να* se llama **subjuntivo** (*υποτακτική*). No hay que aprenderla aparte: es el mismo verbo, con las mismas terminaciones."],
                 "q": [
                     q("¿Cómo se dice «quiero ir»?", "θέλω να πάω", ["θέλω να πάω", "θέλω πάω", "θέλω να πάει"],
                       why="Quiero yo y voy yo: los dos verbos van en «yo», unidos por *να*."),
@@ -238,7 +239,7 @@ WEEK = {
                 "warn": "«Tengo que» no se conjuga: no existen *πρέπω* ni *πρέπεις*. Siempre *πρέπει*, y la persona va en el otro verbo.",
                 "tip": "Funciona como nuestro «hay que», pero diciendo quién: «hay que que-yo-pague».",
                 "q": [
-                    q("¿Cómo se dice «tenés que ir»?", "πρέπει να πας", ["πρέπει να πας", "πρέπεις να πας", "πρέπει να πάω"],
+                    q("¿Cómo se dice «tenés que ir»?", "πρέπει να πας", ["πρέπει να πας", "πρέπει πας", "πρέπει να πάω"],
                       why="*πρέπει* no cambia nunca; «vos» lo dice el segundo verbo, *πας*."),
                     q("¿Qué significa *Πρέπει να περιμένουμε*?", "Tenemos que esperar.", ["Tenemos que esperar.", "Tengo que esperar.", "Podemos esperar."],
                       why="*περιμένουμε* es «nosotros»; *πρέπει* es «hay que», y «podemos» sería *μπορούμε*."),
@@ -336,7 +337,7 @@ WEEK = {
         ty(1, TEMA_YO, "λέω → να …", "πω", ["πω", "να πω"], "De memoria: *λέω → πω*. Una sílaba, sin acento."),
         tr(1, "¿Querés leer el libro?", "Θέλεις να διαβάσεις το βιβλίο;", ["Θέλεις να διαβάσεις το βιβλίο;", "Εσύ θέλεις να διαβάσεις το βιβλίο;", "Θες να διαβάσεις το βιβλίο;"], "Los dos verbos en «vos»: *θέλεις να διαβάσεις*."),
         tr(1, "Quiero ver una película.", "Θέλω να δω μια ταινία.", ["Θέλω να δω μια ταινία.", "Θέλω να δω μία ταινία.", "Εγώ θέλω να δω μια ταινία.", "Εγώ θέλω να δω μία ταινία."], "*Βλέπω → δω*. *Η ταινία* es femenino: *μια ταινία*."),
-        tr(1, "¿Querés tomar un café?", "Θέλεις να πιεις έναν καφέ;", ["Θέλεις να πιεις έναν καφέ;", "Θέλεις να πιεις καφέ;", "Θες να πιεις έναν καφέ;", "Θες να πιεις καφέ;", "Εσύ θέλεις να πιεις έναν καφέ;"], "*Πίνω → πιω*; con «vos»: *πιεις*. El café, en acusativo: *έναν καφέ*."),
+        tr(1, "¿Querés tomar un café?", "Θέλεις να πιεις έναν καφέ;", ["Θέλεις να πιούμε έναν καφέ;", "Θέλεις να πιεις έναν καφέ;", "Θέλεις να πιεις καφέ;", "Θες να πιεις έναν καφέ;", "Θες να πιεις καφέ;", "Εσύ θέλεις να πιεις έναν καφέ;"], "*Πίνω → πιω*; con «vos»: *πιεις*. El café, en acusativo: *έναν καφέ*."),
         tr(1, "Queremos quedarnos en Creta.", "Θέλουμε να μείνουμε στην Κρήτη.", ["Θέλουμε να μείνουμε στην Κρήτη.", "Εμείς θέλουμε να μείνουμε στην Κρήτη."], "*Μένω → μείνω*, con *ει*; «nosotros»: *μείνουμε*."),
         tr(1, "Quiero tomar el colectivo.", "Θέλω να πάρω το λεωφορείο.", ["Θέλω να πάρω το λεωφορείο.", "Εγώ θέλω να πάρω το λεωφορείο."], "Un colectivo se «toma» con *παίρνω*, y su tema es *πάρω*."),
         fx(1, "Η Ελένη και εγώ θέλουμε να δω μια ταινία.", "δω", "δούμε", "concordancia", "Queremos nosotros y vemos nosotros: los dos verbos en la misma persona, *θέλουμε να δούμε*."),

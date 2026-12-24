@@ -216,6 +216,7 @@ WEEK = {
                     ["Η *έκθεση* είχε καλή *στίξη*, αλλά δύο λάθη *ορθογραφίας*.", "La redacción tenía buena puntuación, pero dos errores de ortografía."],
                 ],
                 "warn": "El error típico es mezclar: *διορθώνη* (con la η del sustantivo) o *η διόρθωσει* (con la ει del verbo). Preguntate qué palabra es: si le podés poner *αυτός* delante, es verbo y va -ει; si le ponés *η*, es sustantivo y va -η. Y *το προσχέδιο* no lleva ω: la ω final es de verbo.",
+                "more": ["Hay pares que suenan casi igual: *θα απαντήσει* (va a contestar) y *η απάντηση* (la respuesta), *να λύσει* y *η λύση*. Detrás de *θα, να, έχει, πριν, όταν* o *αν* va el verbo, *-ει*; con un artículo o un adjetivo, el sustantivo, *-η*."],
                 "tip": "*η ορθογραφία* es *ορθός* (recto, correcto) + *γράφω*: «escribir derecho», nuestra «ortografía». El mismo *ορθός* está en «ortodoxo» (la opinión recta) y en «ortopedia» (enderezar al chico, *παις*).",
                 "q": [
                     q("«Él corrige» es…", "διορθώνει", ["διορθώνει", "διορθώνη", "διορθώνι"],
@@ -339,7 +340,7 @@ WEEK = {
            ["la introducción, que escribís vos", "un texto de otro autor antes del tuyo", "la conclusión"],
            "En una έκθεση, *ο πρόλογος* es la introducción y la escribís vos. El «prólogo» castellano de otro autor confunde."),
         tr(0, "Ante todo, la democracia necesita ciudadanos que participen.", "Καταρχάς, η δημοκρατία χρειάζεται πολίτες που συμμετέχουν.",
-           ["Καταρχάς, η δημοκρατία χρειάζεται πολίτες που να συμμετέχουν.", "Καταρχάς, η δημοκρατία χρειάζεται πολίτες οι οποίοι συμμετέχουν."],
+           ["Πρώτα απ' όλα, η δημοκρατία χρειάζεται πολίτες που συμμετέχουν.", "Κατ' αρχάς, η δημοκρατία χρειάζεται πολίτες που συμμετέχουν.", "Καταρχάς, η δημοκρατία χρειάζεται πολίτες που να συμμετέχουν.", "Καταρχάς, η δημοκρατία χρειάζεται πολίτες οι οποίοι συμμετέχουν."],
            "«Ante todo» es *καταρχάς*. El subjuntivo castellano «que participen» se dice en griego con indicativo (*που συμμετέχουν*) o con *που να*."),
         tr(0, "En conclusión, la abstención no es una solución.", "Συμπερασματικά, η αποχή δεν είναι λύση.",
            ["Εν κατακλείδι, η αποχή δεν είναι λύση.", "Συμπερασματικά, η αποχή δεν είναι μια λύση.", "Εν κατακλείδι, η αποχή δεν είναι μια λύση."],

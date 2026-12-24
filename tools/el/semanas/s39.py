@@ -49,7 +49,7 @@ WEEK = {
                 "warn": "Dos trampas. Con una fecha o un «cuándo» (*πέρσι, χθες, το 2019*) el perfecto no va: *πέρσι πήγα*, nunca *πέρσι έχω πάει*. Y los irregulares toman la forma de *θα*, no la del aoristo: *έχω δει* (no *έχω είδει*), *έχω βρει* (no *έχω βρήκει*).",
                 "tip": "*το δρομολόγιο* (el itinerario) es *δρόμος* + *λόγος*: el camino puesto en palabras. *δρόμος* es el de «hipódromo» y «aeródromo»; *λόγος*, el de «lógica» y «diálogo».",
                 "q": [
-                    q("«¿Estuviste alguna vez en Milos?» es…", "Έχεις πάει ποτέ στη Μήλο;", ["Έχεις πάει ποτέ στη Μήλο;", "Έχεις πήγει ποτέ στη Μήλο;", "Είχες πας ποτέ στη Μήλο;"],
+                    q("«¿Estuviste alguna vez en Milos?» es…", "Έχεις πάει ποτέ στη Μήλο;", ["Έχεις πάει ποτέ στη Μήλο;", "Έχεις πήγες ποτέ στη Μήλο;", "Είχες πας ποτέ στη Μήλο;"],
                       why="La segunda palabra sale de *θα πάει*: *έχεις πάει*, igual para todas las personas."),
                     q("*Πέρσι ___ στη Μήλο.*", "πήγαμε", ["πήγαμε", "έχουμε πάει", "θα πάμε"],
                       why="*Πέρσι* dice cuándo: va el aoristo, *πήγαμε*."),
@@ -234,7 +234,7 @@ WEEK = {
                     ["*Εμένα* μου αρέσουν τα μικρά νησιά.", "A mí me gustan las islas chicas."],
                     ["Χρόνια πολλά, Μαρία! *Να 'σαι* καλά!", "¡Feliz cumpleaños, María! ¡Que estés bien!"],
                 ],
-                "warn": "«Aunque llueva» en castellano pide subjuntivo; *αν και* y *παρόλο που* van con el verbo normal: *παρόλο που βρέχει*. Y cuando ponés el objeto adelante, no te olvides del pronombre: *το κατάλυμα το κλείσαμε*, no *το κατάλυμα κλείσαμε*.",
+                "warn": "«Aunque llueva» en castellano pide subjuntivo; *αν και* y *παρόλο που* van con el verbo normal: *παρόλο που βρέχει*. Y cuando ponés el objeto adelante para hablar de él, repetilo con el pronombre: *το κατάλυμα το κλείσαμε*. Sin pronombre lo estás remarcando: «el alojamiento, y no otra cosa».",
                 "tip": "*το απρόοπτο* (el imprevisto) se desarma solo: *α-* (no) + *προ-* (antes) + la raíz de *όψη* (vista): «lo que no se vio venir». Es la raíz de «óptica» y «sinopsis».",
                 "q": [
                     q("*___ έβρεχε, πήγαμε για μπάνιο.*", "Παρόλο που", ["Παρόλο που", "Εκτός αν", "Για να"],
@@ -364,6 +364,7 @@ WEEK = {
 Ο Κοραής γεννήθηκε στη Σμύρνη το 1748, σπούδασε ιατρική στη Γαλλία και έζησε στο Παρίσι από το 1788 μέχρι τον θάνατό του, το 1833. Πίστευε ότι η ελευθερία χωρίς παιδεία δεν κρατάει. Γι' αυτό τύπωνε βιβλία με αρχαίους συγγραφείς για τους νέους Έλληνες. Για τη γλώσσα πρότεινε έναν μέσο δρόμο: ούτε τα αρχαία ούτε η γλώσσα του λαού όπως ήταν, αλλά η ζωντανή γλώσσα, πιο καθαρή. Όταν άρχισε η επανάσταση, έγραψε ότι είχε έρθει πολύ νωρίς. Τη βοήθησε όμως με όσα έγραφε μέχρι το τέλος της ζωής του.
 """,
             "gloss": {
+                "λαού": "del pueblo (ο λαός)",
                 "τέλη": "el final (de un siglo, de un mes)",
                 "οθωμανική": "otomana",
                 "αυτοκρατορία": "el imperio",
