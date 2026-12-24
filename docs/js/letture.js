@@ -216,10 +216,10 @@
     });
     // Comprehension in the target language (CILS, Celpe-Bras): true, false
     // or not said.  vf = [[statement, one of VF_OPTIONS (or an alias)], ...]
-    // The three come one of each and in the same order: the last one was
-    // answered without reading.  Two of them, any two.
+    // Five or more are written, and three come, any three and in any order (true,
+    // true, false…): with one of each, the last one was answered without reading.
     var vf = shuffle((ep.vf || []).map(function (x, i) { return [x, i]; }));
-    if (vf.length === 3) vf.pop();
+    if (vf.length === 3) vf.pop(); else vf = vf.slice(0, 3);
     vf.forEach(function (y) {
       var x = y[0], i = y[1];
       var a = (VF.hasOwnProperty(String(x[1]).toLowerCase()) && VF[String(x[1]).toLowerCase()]) || x[1];

@@ -12,10 +12,10 @@
         extra: { ir: { gerundio: "indo", participio: "ido" }, vir: { gerundio: "vindo", participio: "vindo" }, ver: { gerundio: "vendo", participio: "visto" } },
         por: "Son los tres verbos más cortos del idioma, y en casi todos los tiempos se diferencian en una letra. El castellano tiene el mismo trío: apoyate en él.",
         claves: [
-          [6, "Mirá cómo termina: *vai*, va; *vem*, viene; *vê*, ve. La **m** es de *vir*."],
+          [6, "Mirá cómo termina: *vai*, va; *vem*, viene; *vê*, ve. La **m** es de *vir*, y el sombrero de *vê*, la ceja de un ojo.", "ve"],
           [6, "*Vem* es uno; *vêm*, con sombrero, son varios (como *tem* y *têm*). *Veem*, con dos **e**, es «ven»."],
           [8, "*Vindo*, viniendo; *vendo*, viendo. *Indo*, yendo."],
-          [11, "*Vi* es «vi», igual que en castellano. Con la **m** de *vem* ya es «vine»: *vim*."],
+          [11, "*Vi* es «vi», igual que en castellano. Con la **m** de *vem*, que camina hacia acá, ya es «vine»: *vim*.", "vem"],
           [11, "*Viu*, vio; *veio*, vino. La que tiene **e**, como «viene», es de *vir*."],
           [11, "Lo mismo en plural: *vieram*, vinieron, y *viemos*, vinimos, tienen la **e**. Sin ella son de *ver*: *viram*, vieron; *vimos*, vimos."],
           [15, "*Ia*, iba; *vinha*, venía; *via*, veía. La que tiene **nh** es de *vir*."],

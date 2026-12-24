@@ -248,8 +248,8 @@ def check(cfg, r, rid, week, lex, errs, warns):
 
     # true / false / not said, in the language
     vf = r["vf"]
-    if not isinstance(vf, (list, tuple)) or len(vf) != 3:
-        err("vf: van 3 afirmaciones [afirmación en %s, valor]" % cfg.name)
+    if not isinstance(vf, (list, tuple)) or not 3 <= len(vf) <= 7:
+        err("vf: van cinco afirmaciones (test_preguntas.js) [afirmación en %s, valor]" % cfg.name)
         vf = []
     for i, x in enumerate(vf, 1):
         if not isinstance(x, (list, tuple)) or len(x) not in (2, 3):

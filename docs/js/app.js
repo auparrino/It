@@ -3984,7 +3984,7 @@
     }
     if (it.type === "scopri" || it.type === "guess" || (it.type === "choice" && it.options)) {
       body = '<div class="options' + (it.type === "scopri" ? " rules" : "") + '">' + it.options.map(function (o, k) {
-        return '<button class="opt" data-opt="' + k + '">' + esc(o) + "</button>";
+        return '<button class="opt" data-opt="' + k + '">' + (it.vin && window.Vinetas ? Vinetas.verbo(it.vin[o], "enop") : "") + esc(o) + "</button>";      // vin: its picture (enredos.js)
       }).join("") + "</div>";
       if (it.withText) {
         body = '<button class="tab" id="showtext">📄 ver el texto</button>' +
@@ -4259,7 +4259,7 @@
     // the verbs that get tangled say their own hint: what that form means, and what is needed (enredos.js)
     if (it.src === "enredo" && verdict !== "giusto") {
       var pe = Enredos.pista(it, given), t0 = { w: String(given).trim(), bad: true };
-      if (pe) { round.lastDiag = null; if (!round.tried && round.kind !== "boss") { round.tried = true; round.lastGiven = String(given).trim(); round.promptAt = Date.now(); round.firstCat = ""; round.firstDiag = null; showPrompt({ hint: pe, given: [t0], fixed: [{ w: it.answer, fix: true }] }, "🧶 Es otro verbo:"); } else settle(verdict, given, ""); return; }
+      if (pe) { round.lastDiag = null; var enV = it.enredo || (/^enr:([^:]+):/.exec(it.id || "") || [])[1]; if (!round.tried && round.kind !== "boss") { round.tried = true; round.lastGiven = String(given).trim(); round.promptAt = Date.now(); round.firstCat = ""; round.firstDiag = null; showPrompt({ hint: pe, enredo: enV, given: [t0], fixed: [{ w: it.answer, fix: true }] }, Enredos.rotulo(enV)); } else settle(verdict, given, ""); return; }
     }
     if (J.modo === "lejos") { settle("sbagliato", given, DV.farHtml(given, accept)); return; }
     if (verdict === "giusto") {
@@ -4562,7 +4562,7 @@
     var dif = q < 2 && it && String(given || "").trim() && !sinDiff ? Hoja.compara(given, buena || it.answer) : null;
     var mal = dif ? dif.mal : [], bien = dif ? dif.bien : q < 2 && it ? [it.answer] : [];
     var gen = q < 2 && box.querySelector(".gen-note"), nota = box.querySelector(".note:not(.gen-note):not(.slip):not(.also):not(.luego):not(.trad)"), dg = q < 2 && box.querySelector(".diag:not(.far):not(.selfrepair) p:not(.capa)");
-    var quees = q < 2 && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg ? fraseDe(dg, [], []) : null, por = [];
+    var quees = q < 2 && !(it && it.src === "enredo") && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg ? fraseDe(dg, [], []) : null, por = [];
     // (with a rule of the diagnosis, a note that names the mistake and not the answer is of something else: «*Non ho visto Lucia* también vale»)
     if (w1 && w1.nivel === 3 && (!w2 || Hoja.nombra(w1.el.textContent, bien)) || !dg && !quees) por = [w1];
     else {
@@ -4582,6 +4582,10 @@
     var mia = dif && dif.mal.length + dif.bien.length && !yaDicha ? miaHtml(it, given, dif) : "";
     if (mia) (sol || box.querySelector(":scope > .verdict")).insertAdjacentHTML("afterend", mia);
     if (dif && sol && !eleccion && !hueco && dif.b.length > 1) marcaSol(sol, dif.bien);
+    if (q < 2 && it && window.Enredos && it.dir !== "it-es") {
+      var ep = Enredos.pares(it, given);                                       // the two verbs, drawn (enredos.js)
+      if (ep) { short.insertAdjacentHTML("beforeend", ep); if (mia) { var m0 = box.querySelector(":scope > .mia"); if (m0) m0.parentNode.removeChild(m0); } }
+    }
     por.forEach(function (x) { short.appendChild(x.el); });
     var why = por[0] || null; if (why) why.cut = why.cut || por.some(function (x) { return x.cut; });
     var tabs = [].slice.call(row.children).filter(function (el) { return el.id !== "next" && el.id !== "unamas" && !(el.id === "claim" && rest.querySelector(".duda")) && !el.hidden; });
@@ -4789,9 +4793,9 @@
     var fb = $("#fb"), campo = document.querySelector(".card .typed");
     if (campo && campo.parentNode === fb.parentNode) fb.parentNode.insertBefore(fb, campo);
     fb.innerHTML = '<div class="feedback prompt">' +
-      '<div class="verdict">' + esc(verdictText || "🔎 Casi. Revisalo:") + "</div>" +
+      '<div class="verdict">' + esc(verdictText || "🔎 Casi. Revisalo:") + "</div>" + (d.enredo && malas[0] && window.Enredos ? Enredos.vineta(d.enredo, malas[0]) : "") +
       '<p class="fb-hint">' + mk(d.hint) + "</p>" +
-      (d.given && d.given.length <= 24 && malas.length ? '<p class="mia">' + tokHtml(d.given, "bad") + "</p>" : "") +
+      (d.given && d.given.length > 1 && d.given.length <= 24 && malas.length ? '<p class="mia">' + tokHtml(d.given, "bad") + "</p>" : "") +
       '<div class="row">' + (masked ? '<button class="tab" id="morehint">💡 más pista</button>' : "") +
       (aiKey() && window.Scrivi && Scrivi.hints ? '<button class="tab" id="aihint">🤖 Explicame</button>' : "") +
       (o && o.duda ? '<button class="tab" id="dejar">Dejarla así</button>' : "") +

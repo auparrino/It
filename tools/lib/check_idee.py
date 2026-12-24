@@ -215,9 +215,9 @@ def check_lang(code, verbose):
                 elif not 3 <= len(q[1]) <= 4 or len(set(q[1])) != len(q[1]) or q[2] not in q[1]:
                     probs.append("pregunta %d: 3 o 4 opciones distintas, con la respuesta entre ellas" % i)
             vf = ep["vf"]
-            if not isinstance(vf, list) or len(vf) != 3 or any(
+            if not isinstance(vf, list) or not 3 <= len(vf) <= 7 or any(
                     not isinstance(x, list) or len(x) not in (2, 3) or not str(x[0]).strip() or x[1] not in data["vf"] for x in vf):
-                probs.append("vf: tres [afirmación, valor] con %s (la falsa, con el trozo que la desmiente: test_porque_propio.js)" % " / ".join(data["vf"]))
+                probs.append("vf: cinco [afirmación, valor] con %s (la falsa, con el trozo que la desmiente: test_porque_propio.js)" % " / ".join(data["vf"]))
             hunt = ep["hunt"]
             if not isinstance(hunt, dict) or not str(hunt.get("label") or "").strip() or not hunt.get("targets"):
                 probs.append("hunt: va { label, targets: [formas] }")

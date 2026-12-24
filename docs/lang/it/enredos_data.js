@@ -15,8 +15,8 @@
           [6, "*Vai*, vas; *vieni*, venís; *vedi*, ves. *Vieni* tiene la **ie** de «viene»."],
           [6, "*Vanno*, van; *vengono*, vienen; *vedono*, ven."],
           [11, "*Sono andato*, fui; *sono venuto*, vine; *ho visto*, vi: solo ver va con *avere*."],
-          [19, "En el futuro, contá las letras: *vedrò* guarda la **d** de *vedere*; *verrò* tiene doble **r** y es de *venire*."],
-          [20, "Lo mismo en el condicional: *verrei*, vendría; *vedrei*, vería. Y *vorrei*, con **o**, es de *volere*: querría."],
+          [19, "En el futuro, contá las letras: *vedrò* guarda la **d** de *vedere*; *verrò* tiene doble **r** y es de *venire*.", "vedro"],
+          [20, "Lo mismo en el condicional: *verrei*, vendría; *vedrei*, vería. Y *vorrei*, con **o**, es de *volere*: querría.", "verro"],
           [24, "*Vada*, vaya; *venga*, venga; *veda*, vea."],
           [37, "*Venne*, vino; *vide*, vio; *andò*, fue."]
         ],

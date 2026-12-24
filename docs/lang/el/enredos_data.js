@@ -10,8 +10,9 @@
       { id: "vlepoleopinopao", week: 11, v: ["βλέπω", "λέω", "πίνω", "πάω"], es: ["ver", "decir", "beber", "ir"],
         por: "Después de *να* se achican a una sílaba: *δω*, *πω*, *πιω*, *πάω*. Y en el pasado también se parecen: *είδα*, *είπα*, *ήπια*, *πήγα*.",
         claves: [
-          [11, "*Να δω*, ver: la **δ** suena como la d de «cada», y por ahí pasa el ojo. *Να πω*, decir."],
-          [11, "*Να πιω*, tomar, conserva la **ι** de *πίνω*. *Να πω*, decir, no la tiene."],
+          [11, "*Να δω*, ver: la **δ** tiene un ojo en la panza.", "do"],
+          [11, "*Να πω*, decir: la **ω** es una boca que habla.", "po"],
+          [11, "*Να πιω*, tomar, conserva la **ι** de *πίνω*: es la pajita del vaso. *Πω*, decir, no la tiene.", "pio"],
           [11, "*Πεις* es de *λέω* (decir); *πιεις*, de *πίνω* (tomar); *πας*, de *πάω* (ir)."],
           [13, "*Είδα*, vi, con la **δ** de *δω*; *είπα*, dije, con la **π** de *πω*."],
           [13, "*Ήπια*, tomé; *πήγα*, fui. La de *ήπια* es la **π** de *πίνω*, con su **ι**."]
@@ -40,7 +41,9 @@
       { id: "bainovgainovrisko", week: 14, v: ["μπαίνω", "βγαίνω", "βρίσκω"], es: ["entrar", "salir", "encontrar"],
         por: "*Μπω*, *βγω*, *βρω*: entrar, salir y encontrar, en una sílaba y con una letra de diferencia. En el pasado, igual: *μπήκα*, *βγήκα*, *βρήκα*.",
         claves: [
-          [14, "**Μπ** suena «b» y es *μπαίνω*: entrar. **Βγ** suena «vg» y es *βγαίνω*: salir. **Βρ** suena «vr» y es *βρίσκω*: encontrar."],
+          [14, "*Μπω*, entrar (suena «bo»): la **π** es una puerta.", "bo"],
+          [14, "*Βγω*, salir (suena «vgo»): la **γ** es un camino que se va para abajo.", "vgo"],
+          [14, "*Βρω*, encontrar (suena «vro»): la **ρ** es una lupa.", "vro"],
           [14, "La letra de adentro sale del presente: **γ** de *βγαίνω*, **ρ** de *βρίσκω*."],
           [14, "*Μπήκα*, entré; *βγήκα*, salí; *βρήκα*, encontré."]
         ],

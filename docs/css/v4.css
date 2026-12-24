@@ -403,3 +403,24 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .enr-claves h2 { margin: 0 0 4px; }
 .enr-mal p { margin: 4px 0; } .enr-mal b.bad { color: var(--mal); text-decoration: line-through; }
 .enr-claves details { border-top: 1px solid var(--fil); } .enr-claves summary { cursor: pointer; padding: 10px 0; font-weight: 700; color: var(--gri); }
+
+/* Viñetas (vinetas.js): un dibujo por verbo, y la letra que decide */
+.mapa-svg.vin .otro { opacity: .55; } .mapa-svg.vin .hueco { fill: var(--mapa-bg, #fff); stroke: var(--mapa-lm, #1a6fd8); stroke-width: 2.5; }
+.mapa-svg.vin .tinta { fill: none; stroke: var(--mapa-ink, #1f2630); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.mapa-svg.vin .mv { stroke-width: 3.5; stroke-linejoin: round; } .mapa-svg.vin.letra .mv { stroke-width: 6; }
+.enr-h .vin { width: 72px; max-width: 100%; margin: 0 0 4px; }
+.opt:has(.enop) { display: flex; align-items: center; } .opt .vin.enop { flex: none; display: inline-block; width: 58px; height: auto; vertical-align: middle; margin: -8px 12px -8px 0; background: var(--mapa-bg, #fff); border-radius: 8px; }
+.enr-claves li.con { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: center; } .enr-claves li .letra { width: 96px; }
+.enr-par { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 2px 0 10px; }
+.enr-par figure { margin: 0; padding: 6px 8px 8px; border-radius: 12px; text-align: center; background: var(--mapa-bg, var(--hoja)); box-shadow: 0 0 0 1.5px var(--fil); }
+.enr-par figure.si { box-shadow: 0 0 0 2px var(--bien); } .enr-par figure.no { opacity: .78; } .enr-par figure.no b { text-decoration: line-through; color: var(--mal); }
+.enr-par .vin { width: 86px; margin: 0 auto; } .enr-par figcaption { font-size: .98rem; line-height: 1.3; }
+.feedback.prompt .vin { float: right; width: 92px; margin: 0 0 4px 10px; }
+.mapa-svg.vin .pun { fill: none; stroke: var(--mapa-tr, #e0522b); stroke-width: 2.5; stroke-dasharray: 4 4; }
+/* Contrastes (contrastes.js): los grupos con su dibujo, la tabla y las listas de verbos */
+.enr-g { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 14px; } .enr-g > div { background: var(--mapa-bg, var(--hoja)); border-radius: 12px; padding: 8px 10px 10px; box-shadow: 0 0 0 1.5px var(--fil); }
+.enr-g .vin { width: 92px; margin: 0 0 4px; } .enr-g b, .enr-g small { display: block; } .enr-g small { color: var(--gri); line-height: 1.35; }
+.enr-m table { width: 100%; } .enr-m th { padding: 4px 2px; } .enr-m th .vin { width: 48px; margin: 0; } .enr-m td { padding: 7px 4px; font-size: .95rem; } .enr-m td small { color: var(--gri); }
+.enr-d summary:has(.vin) { display: flex; align-items: center; gap: 2px; } .enr-d summary .vin { flex: none; display: inline-block; width: 52px; height: auto; vertical-align: middle; margin: -6px 10px -6px 4px; }
+.enr-r { list-style: none; margin: 0 0 10px; padding: 0; } .enr-r li { display: grid; grid-template-columns: 1fr 1.15fr; gap: 10px; padding: 8px 2px; border-top: 1px solid var(--fil); line-height: 1.35; } .enr-r li > span:first-child { color: var(--gri); }
+.enr-r b { color: var(--ac); } .enr-r li > span:first-child b { color: var(--tin); } .enr-r .nada { opacity: .7; font-weight: 600; } .enr-r i { font-style: normal; font-weight: 650; }

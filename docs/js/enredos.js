@@ -24,7 +24,10 @@
  */
 (function (root) {
   "use strict";
-  var DATA = root.ENREDOS_DATA || { tiempos: {}, lista: [] }, D = DATA.lista, H = null, CACHE = {};
+  var DATA = root.ENREDOS_DATA || { tiempos: {}, lista: [] }, X = root.Contrastes || null, H = null, CACHE = {};
+  // with the contrasts with Spanish (contrastes.js): another way of asking, the same life
+  var D = DATA.lista.concat(X ? X.DATA : []);
+  function contraste(it) { var m = /^enr:([^:]+):/.exec((it && it.id) || ""), e = m && byId(m[1]); return e && e.c ? e : null; }
   // yo, vos, él, nosotros, ustedes, ellos
   var ES = {
     ir: { pres: "voy vas va vamos van van", perf: "fui fuiste fue fuimos fueron fueron", impf: "iba ibas iba íbamos iban iban", fut: "voy a ir|vas a ir|va a ir|vamos a ir|van a ir|van a ir", cond: "iría irías iría iríamos irían irían", subj: "vaya vayas vaya vayamos vayan vayan", subi: "fuera fueras fuera fuéramos fueran fueran", ger: "yendo", part: "ido", inf: "ir" },
@@ -52,6 +55,7 @@
   /* The forms of the enredo: [{ f, v (which verb), t, p }], from the conjugator
      (it, pt) or the verb cards (de, el), and the loose ones of the data. */
   function formas(e) {
+    if (e.c) return [];
     if (CACHE[e.id]) return CACHE[e.id];
     var out = [], C = root.Conj, V = root.VERBOS_DATA;
     e.v.forEach(function (v, k) {
@@ -120,10 +124,12 @@
       prompt: "«" + x[3] + "»", stem: x[1], answer: x[2], accept: [x[2]], note: porque(e, x) };
     if (!escribe && o.length > 1) { it.options = mezcla(o.concat([x[2]])); it.recog = true; }
     else if (!escribe) it.type = "cloze";
+    if (escribe && x[2].length <= 3 && rivales(e, x, week).length > 1) it.retryAs = oracion(e, k, false, week);      // too short for a hint by its first letter
     return it;
   }
   /* The hint of a written one: what the form put says, and what is needed, in Spanish. */
   function pista(it, given) {
+    var ec = contraste(it); if (ec) return X.pista(ec, it, given);
     var m = /^enr:([^:]+):(\d+)$/.exec(it.id || ""), e = m && byId(m[1]), x = e && e.items[+m[2]], c = x && cual(e, x); if (!c) return "";
     var g = baja(given).trim(), es = castellano(e, c.v, c.t, c.p), l = formas(e).filter(function (f) { return baja(f.f) === g; }), f = l.filter(function (y) { return y.t === c.t; })[0] || l[0];
     if (!f) return "";
@@ -133,6 +139,7 @@
   /* In any exercise: a form of one of these verbs where one of another was asked.
      → { hint, exp } in the same words as the enredo, or null */
   function entre(a, b) {
+    if (!a || !b) return null;
     var N = root.Engine.normalise, x = N(a), y = N(b), best = null;
     D.forEach(function (e) {
       var F = formas(e), fa = F.filter(function (f) { return N(f.f) === x; }), fb = F.filter(function (f) { return N(f.f) === y; });
@@ -143,14 +150,21 @@
     if (!best) return null;
     var e = best.e, sa = castellano(e, best.p.v, best.p.t, best.p.p), sb = castellano(e, best.q.v, best.q.t, best.q.p), va = e.v[best.p.v], vb = e.v[best.q.v];
     if (!sa || !sb) return null;
-    return { hint: "*" + x + "* es «" + sa + "», de *" + va + "*. Necesitás " + (sa === sb ? "*" + vb + "*." : "«" + sb + "»."), exp: "*" + x + "* es «" + sa + "», de *" + va + "*; acá va *" + y + "*, «" + sb + "», de *" + vb + "*.", id: e.id };
+    return { hint: "*" + x + "* es «" + sa + "», de *" + va + "*. Necesitás " + (sa === sb ? "*" + vb + "*." : "«" + sb + "»."), exp: "*" + x + "* es «" + sa + "», de *" + va + "*; acá va *" + y + "*, «" + sb + "», de *" + vb + "*.", id: e.id, vin: e.es[best.p.v],
+             par: '<div class="enr-par">' + [[best.p, x, sa, "no"], [best.q, y, sb, "si"]].map(function (z) { return '<figure class="' + z[3] + '">' + dibujo(e, z[0].v) + "<figcaption><b>" + lang(z[1]) + "</b> " + esc(z[2]) + "</figcaption></figure>"; }).join("") + "</div>" };
+  }
+  // The picture of the verb a form belongs to: for the hint.
+  function vineta(id, forma) {
+    var e = byId(id); if (e && e.c) return X.vineta(e, forma);
+    var N = root.Engine.normalise, f = e && formas(e).filter(function (y) { return N(y.f) === N(forma || ""); })[0];
+    return f ? dibujo(e, f.v) : "";
   }
   // «¿De qué verbo es *vieram*?»  Not the ones that belong to two.
   function deQuien(e, f, week) {
-    var es = castellano(e, f.v, f.t, f.p), op = e.v.map(function (v, k) { return v + " (" + e.es[k] + ")"; });
+    var es = castellano(e, f.v, f.t, f.p), op = e.v.map(function (v, k) { return v === e.es[k] ? v : v + " (" + e.es[k] + ")"; });
     var otra = formas(e).filter(function (y) { return y.v !== f.v && semanaT(y.t) <= week && baja(y.f) !== baja(f.f); }).map(function (y) { return { y: y, d: lev(y.f, f.f) }; }).sort(function (a, b) { return a.d - b.d; })[0];
     var s2 = otra && otra.d <= 2 ? castellano(e, otra.y.v, otra.y.t, otra.y.p) : "";
-    return { id: "enr:" + e.id + ":q:" + f.f, src: "enredo", topic: "enredo", enredo: e.id, nocard: true, type: "choice", prompt: "¿De qué verbo es?", stem: f.f, answer: op[f.v], accept: [op[f.v]], options: op,
+    return { id: "enr:" + e.id + ":q:" + f.f, src: "enredo", topic: "enredo", enredo: e.id, nocard: true, type: "choice", prompt: "¿De qué verbo es?", stem: f.f, answer: op[f.v], accept: [op[f.v]], options: op, vin: op.reduce(function (m, o, k) { m[o] = e.es[k]; return m; }, {}),
       note: "*" + f.f + "*" + (es ? " es «" + es + "»" : "") + ", de *" + e.v[f.v] + "*" + (s2 ? "; la que se le parece, *" + otra.y.f + "*, es «" + s2 + "», de *" + e.v[otra.y.v] + "*" : "") + "." };
   }
 
@@ -159,6 +173,7 @@
   function sesion(id, state, rnd) {
     var e = id.indexOf("auto:") === 0 ? auto(id) : byId(id); if (!e) return [];
     rnd = rnd || Math.random;
+    if (e.c) return X.sesion(e, state, Math.max(e.week, Math.min(state.unlocked || 1, 52)), rnd);
     var week = Math.max(e.week, Math.min(state.unlocked || 1, 52)), r = (state.enredos || {})[id] || {}, mal = r.mal || {}, cards = state.cards || {};
     var peso = function (x, k) {
       var c = cards["enr:" + id + ":" + k], n = 0; Object.keys(mal).forEach(function (m) { if (m.split(">").indexOf(baja(x[2])) >= 0) n += mal[m]; });
@@ -179,6 +194,7 @@
   }
   function reviewItem(id) {
     var m = /^enr:([^:]+):(\d+)$/.exec(id || ""), e = m && byId(m[1]);
+    if (e && e.c) return X.reviewItem(e, +m[2]);
     return e && e.items[+m[2]] ? oracion(e, +m[2], true) : null;
   }
 
@@ -193,6 +209,9 @@
      look alike or belong to an enredo (comer for beber is vocabulary). */
   function nota(state, it, given, answer) {
     if (!state || !given || !answer || !root.Hoja) return "";
+    var ec = contraste(it), y = ec ? falla(ec, it, given) : X ? X.entre(given, answer, state.unlocked || 1) : null;
+    if (y) return apunta(state, y.e, y.k);
+    if (ec) return "";
     var c = root.Hoja.compara(given, answer); if (c.mal.length !== 1 || c.bien.length !== 1) return "";
     var N = root.Engine.normalise, a = N(c.mal[0]), b = N(c.bien[0]), st = state.enredos = state.enredos || {}, now = Date.now();
     var va = "", vb = "", e = it && it.enredo ? byId(it.enredo) : null;
@@ -207,6 +226,18 @@
     if (propio) { var m = st[propio.id] = st[propio.id] || { n: 0 }, k = a + ">" + b; m.mal = m.mal || {}; m.mal[k] = (m.mal[k] || 0) + 1; (m.hoy = m.hoy || {})[k] = 1; }
     return par;
   }
+  // The mistake in a contrast of its own round: the verb, or the two forms.
+  function falla(e, it, given) {
+    var x = /:q:/.test(it.id) ? null : e.items[+it.id.split(":")[2]], a = x ? X.grupo(e, given, x) : -1;
+    if (!x) { var r = e.tipo === "con" && e.verbos[+it.id.split(":")[3].slice(1)]; return r ? { e: e, k: r[0] } : null; }
+    return a >= 0 && a !== X.de(e, x) ? { e: e, k: e.tipo === "con" ? x[4] : baja(given) + ">" + baja(x[2]) } : null;
+  }
+  function apunta(state, e, k) {
+    var st = state.enredos = state.enredos || {}, p = st._ = st._ || {}, par = "c:" + e.id, r = p[par] = p[par] || { n: 0, at: 0 }, m = st[e.id] = st[e.id] || { n: 0 };
+    if (Date.now() - r.at > 30 * 86400000) r.n = 0;
+    r.n++; r.at = Date.now(); m.mal = m.mal || {}; m.mal[k] = (m.mal[k] || 0) + 1; (m.hoy = m.hoy || {})[k] = 1;
+    return par;
+  }
   // The enredo that has the two verbs.
   function de(a, b) { return D.filter(function (e) { return e.v.indexOf(a) >= 0 && e.v.indexOf(b) >= 0; })[0] || null; }
   /* What to offer: a pair mistaken twice in the last month and not practised since, or an
@@ -214,7 +245,8 @@
   function aviso(state, week) {
     var st = (state && state.enredos) || {}, now = Date.now(), p = st._ || {}, out = null;
     Object.keys(p).sort(function (x, y) { return p[y].n - p[x].n; }).some(function (k) {
-      var vs = k.split("|"), e = de(vs[0], vs[1]), id = e ? e.id : "auto:" + k, r = st[id] || {};
+      var vs = k.split("|"), e = k.indexOf("c:") === 0 ? byId(k.slice(2)) : de(vs[0], vs[1]), id = e ? e.id : "auto:" + k, r = st[id] || {};
+      if (!e && k.indexOf("c:") === 0) return false;
       if (p[k].n < (e ? 2 : 3) || (r.at || 0) >= p[k].at || now - p[k].at > 30 * 86400000 || e && e.week > week || !e && !auto(id)) return false;
       out = { id: id, v: e ? e.v : vs, por: "mal" }; return true;
     });
@@ -260,7 +292,31 @@
   function mk(s) { return H.mk(s); }
   function lang(s) { return '<span lang="' + esc(H.tts()) + '">' + mk(s) + "</span>"; }
   function semana() { return Math.min(H.state().unlocked || 1, 52); }
-  function titulo(e) { return e.v.join(" · "); }
+  function dibujo(e, k, clase) { return root.Vinetas ? root.Vinetas.verbo(e.es[k], clase) : ""; }
+  /* In the correction, the two verbs side by side: the one put and the one that goes,
+     each with its picture, its form and its Spanish. */
+  function pares(it, given) {
+    if (!root.Vinetas) return "";
+    var ec = contraste(it); if (ec) return X.pares(ec, it, given);
+    var q = /^enr:([^:]+):q:(.+)$/.exec(it.id || ""), o = q && byId(q[1]);
+    if (o) {
+      var ks = o.v.map(function (v, k) { return k; }), kg = ks.filter(function (k) { return it.options[k] !== undefined && (o.v[k] === given || String(given).indexOf(o.v[k] + " (") === 0); })[0], kb = ks.filter(function (k) { return o.v[k] === it.answer || it.answer.indexOf(o.v[k] + " (") === 0; })[0];
+      if (kg == null || kb == null || kg === kb) return "";
+      return '<div class="enr-par">' + [[kg, "no"], [kb, "si"]].map(function (y) { return '<figure class="' + y[1] + '">' + dibujo(o, y[0]) + "<figcaption><b>" + lang(o.v[y[0]]) + "</b>" + (o.v[y[0]] === o.es[y[0]] ? "" : " " + esc(o.es[y[0]])) + "</figcaption></figure>"; }).join("") + "</div>";
+    }
+    var m = /^enr:([^:]+):(\d+)$/.exec(it.id || ""), e = m && byId(m[1]), x = e && e.items[+m[2]], c = x && cual(e, x);
+    if (!c) {
+      var h = root.Hoja && given && !(it.options && it.options.length < 3) ? root.Hoja.compara(given, it.answer) : null, en = h && h.mal.length === 1 && h.bien.length === 1 ? entre(h.mal[0], h.bien[0]) : null;
+      if (!en && X && given) en = X.entre(given, it.answer, H ? semana() : 52);
+      return en ? en.par : "";
+    }
+    var g = baja(String(given || "").trim()), l = formas(e).filter(function (f) { return baja(f.f) === g && f.v !== c.v; }), f = l.filter(function (y) { return y.t === c.t; })[0] || l[0]; if (!f) return "";
+    var una = function (y, w, ok) { return '<figure class="' + (ok ? "si" : "no") + '">' + dibujo(e, y.v) + "<figcaption><b>" + lang(w) + "</b> " + esc(castellano(e, y.v, y.t, y.p) || e.es[y.v]) + "</figcaption></figure>"; };
+    return '<div class="enr-par">' + una(f, g, false) + una(c, baja(x[2]), true) + "</div>";
+  }
+  function titulo(e) { return e.t || e.v.join(" · "); }
+  // over the hint
+  function rotulo(id) { var e = byId(id); return !e || !e.c ? "🧶 Es otro verbo:" : e.tipo === "modo" ? "🧶 Es otro modo:" : "🧶 Mirá la preposición:"; }
   var PERS = [0, 2, 3, 5];
   function tabla(e, t) {
     var all = formas(e), ps = PERS, uno = all.some(function (f) { return f.t === t && f.p === -1; });
@@ -283,17 +339,18 @@
     var ts = Object.keys(DATA.tiempos).filter(function (t) { return formas(e).some(function (f) { return f.t === t; }); }), ab = ts.filter(function (t) { return semanaT(t) <= wk; }), luego = ts.filter(function (t) { return semanaT(t) > wk; });
     // the keys: first the ones of what was mistaken, then the last taught; three in sight
     var dice = function (k) { return mal.some(function (m) { return m.split(">").some(function (w) { return (" " + baja(k[1]).replace(/[*,.;:]/g, " ") + " ").indexOf(" " + w + " ") >= 0; }); }) ? 100 : 0; };
-    var cl = (e.claves || []).map(function (k, i) { return { k: k, i: i, s: dice(k) + (k[0] <= wk ? k[0] : 0) }; }).filter(function (y) { return y.k[0] <= wk; });
-    var ver = cl.slice().sort(function (a, b) { return b.s - a.s || a.i - b.i; }).slice(0, 3).map(function (y) { return y.i; }), li = function (y) { return "<li>" + mk(y.k[1]) + "</li>"; };
+    var cl = (e.claves || []).map(function (k, i) { return { k: k, i: i, s: dice(k) + (k[2] ? 60 : 0) + (k[0] <= wk ? k[0] : 0) }; }).filter(function (y) { return y.k[0] <= wk; });
+    if (e.c) cl = X.claves(e, wk).map(function (y) { y.s += dice(y.k); return y; });
+    var ver = cl.slice().sort(function (a, b) { return b.s - a.s || a.i - b.i; }).slice(0, 3).map(function (y) { return y.i; }), li = function (y) { var d = y.k[2] && root.Vinetas ? root.Vinetas.letra(y.k[2]) : ""; return "<li" + (d ? ' class="con"' : "") + ">" + d + "<span>" + mk(y.k[1]) + "</span></li>"; };
     var c1 = cl.filter(function (y) { return ver.indexOf(y.i) >= 0; }), c2 = cl.filter(function (y) { return ver.indexOf(y.i) < 0; });
-    return '<button class="btn ghost" id="enrback">← ' + esc(H.back()) + '</button><p class="muted small pu-kick">🧶 Verbos que se enredan</p><h1>' + lang(titulo(e)) + "</h1>" +
+    return '<button class="btn ghost" id="enrback">← ' + esc(H.back()) + '</button><p class="muted small pu-kick">🧶 ' + (e.c ? e.tipo === "modo" ? "Los modos" : "Con o sin preposición" : "Verbos que se enredan") + '</p><h1>' + lang(titulo(e)) + "</h1>" +
       (e.por ? '<p class="lead">' + mk(e.por) + "</p>" : "") +
-      (mal.length ? '<div class="card enr-mal"><p class="muted small">Los que confundiste</p>' + mal.map(function (m) { var p = m.split(">"); return '<p><b class="bad">' + lang(p[0]) + "</b> por <b>" + lang(p[1]) + "</b></p>"; }).join("") + "</div>" : "") +
+      (mal.length ? '<div class="card enr-mal"><p class="muted small">Los que confundiste</p>' + mal.map(function (m) { var p = m.split(">"); return p.length < 2 ? "<p>" + mk(X.regla(e, X.fila(e, m) || e.verbos[0])) + "</p>" : '<p><b class="bad">' + lang(p[0]) + "</b> por <b>" + lang(p[1]) + "</b></p>"; }).join("") + "</div>" : "") +
       (c1.length ? '<div class="card enr-claves"><h2>Las claves</h2><ul>' + c1.map(li).join("") + "</ul>" + (c2.length ? "<details><summary>Las otras " + c2.length + "</summary><ul>" + c2.map(li).join("") + "</ul></details>" : "") + "</div>" : "") +
-      '<div class="row"><button class="btn wide" id="enrgo">Practicar · ' + (e.v.length + 9) + " preguntas</button></div>" +
-      '<h2>El mapa</h2><p class="muted small">Debajo, el castellano: es el mismo juego de verbos.</p><div class="enr-h">' + e.v.map(function (v, k) { return "<div><b>" + lang(v) + "</b><small>" + esc(e.es[k]) + "</small></div>"; }).join("") + "</div>" +
+      '<div class="row"><button class="btn wide" id="enrgo">Practicar · ' + (e.c ? 12 : e.v.length + 9) + " preguntas</button></div>" +
+      (e.c ? "<h2>El mapa</h2>" + X.mapa(e, wk) : '<h2>El mapa</h2><p class="muted small">Debajo, el castellano: es el mismo juego de verbos.</p><div class="enr-h">' + e.v.map(function (v, k) { return "<div>" + dibujo(e, k) + "<b>" + lang(v) + "</b><small>" + esc(e.es[k]) + "</small></div>"; }).join("") + "</div>" +
       ab.map(function (t) { return '<details class="enr-d"' + (/^(pres|perf|inf)$/.test(DATA.tiempos[t]) || ab.length < 3 ? " open" : "") + "><summary>" + esc(nombreT(t)) + "</summary>" + tabla(e, t) + "</details>"; }).join("") +
-      (luego.length ? '<p class="muted small">Se suman más adelante: ' + luego.map(function (t) { return esc(nombreT(t)) + " (semana " + semanaT(t) + ")"; }).join(", ") + ".</p>" : "");
+      (luego.length ? '<p class="muted small">Se suman más adelante: ' + luego.map(function (t) { return esc(nombreT(t)) + " (semana " + semanaT(t) + ")"; }).join(", ") + ".</p>" : ""));
   }
   function wire(screen, id) {
     Array.prototype.forEach.call(document.querySelectorAll("[data-enr]"), function (x) { x.onclick = function () { H.open(x.getAttribute("data-enr")); }; });
@@ -304,19 +361,19 @@
   }
   function card() {
     var a = H && aviso(H.state(), semana()); if (!a) return "";
-    return '<div class="card weekcard enr-card"><span class="muted">🧶 ' + (a.por === "mal" ? "Se te enredan" : "Otra vuelta, para que quede") + "</span><b>" + lang(a.v.join(" · ")) + '</b><span class="muted">' + (a.por === "mal" ? "Las confundiste más de una vez. Cinco minutos para separarlas." : "Volver otro día es lo que las separa.") +
+    return '<div class="card weekcard enr-card"><span class="muted">🧶 ' + (a.por === "mal" ? "Se te enredan" : "Otra vuelta, para que quede") + "</span><b>" + lang(byId(a.id) ? titulo(byId(a.id)) : a.v.join(" · ")) + '</b><span class="muted">' + (a.por === "mal" ? "Las confundiste más de una vez. Cinco minutos para separarlas." : "Volver otro día es lo que las separa.") +
       '</span><span class="row" style="margin-top:10px"><button class="btn" data-enr="' + esc(a.id) + '">Desenredar</button></span></div>';
   }
   function list() {
     var st = H.state().enredos || {}, wk = semana();
     return '<p class="muted">Verbos cortos que se parecen, juntos: un mapa, dos o tres claves y una ronda. Si la app nota que confundís otros dos, te arma el suyo.</p><div class="eps">' + D.map(function (e) {
       var r = st[e.id] || {}, ok = e.week <= wk;
-      return '<button class="ep' + (r.pct >= 80 && r.n > 1 ? " done" : "") + '" data-enr="' + e.id + '"' + (ok ? "" : " disabled") + '><span class="e">' + (ok ? "🧶" : "🔒") + "</span><span><b>" + lang(titulo(e)) + '</b><span class="muted">' + esc(e.es.join(" · ")) + (r.n ? " · mejor: " + r.pct + " %" : "") + (ok ? "" : " · semana " + e.week) + "</span></span></button>";
+      return '<button class="ep' + (r.pct >= 80 && r.n > 1 ? " done" : "") + '" data-enr="' + e.id + '"' + (ok ? "" : " disabled") + '><span class="e">' + (ok ? "🧶" : "🔒") + "</span><span><b>" + lang(titulo(e)) + '</b><span class="muted">' + esc(e.sub || e.es.join(" · ")) + (r.n ? " · mejor: " + r.pct + " %" : "") + (ok ? "" : " · semana " + e.week) + "</span></span></button>";
     }).join("") + "</div>";
   }
 
-  var api = { DATA: D, byId: byId, formas: formas, cual: cual, rivales: rivales, porque: porque, pista: pista, entre: entre, castellano: castellano, semanaT: semanaT, sesion: sesion, reviewItem: reviewItem, nota: nota, aviso: aviso, auto: auto, hecha: hecha, de: de,
-    titulo: titulo, render: render, wire: wire, card: card, list: list, init: function (h) { H = h; } };
+  var api = { DATA: D, byId: byId, formas: formas, cual: cual, rivales: rivales, rotulo: rotulo, porque: porque, pista: pista, entre: entre, pares: pares, vineta: vineta, castellano: castellano, semanaT: semanaT, sesion: sesion, reviewItem: reviewItem, nota: nota, aviso: aviso, auto: auto, hecha: hecha, de: de,
+    titulo: titulo, render: render, wire: wire, card: card, list: list, init: function (h) { H = h; if (X) X.init({ esc: esc, mk: mk, lang: lang }); } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Enredos = api;
 })(typeof window !== "undefined" ? window : globalThis);

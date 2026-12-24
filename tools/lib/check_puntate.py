@@ -164,8 +164,8 @@ def form(code, story, levels, which):
         if len(qs) != 3 or any(len(q) != 3 or not 3 <= len(q[1]) <= 4 or len(set(q[1])) != len(q[1]) or q[2] not in q[1] for q in qs):
             err("questions: 3 × [pregunta, 3 o 4 opciones distintas, respuesta entre ellas]")
         vf = ep.get("vf") or []
-        if len(vf) != 3 or any(len(x) not in (2, 3) or x[1] not in VF[code] for x in vf):
-            err("vf: 3 × [afirmación, %s]" % " / ".join(VF[code]))
+        if not 3 <= len(vf) <= 7 or any(len(x) not in (2, 3) or x[1] not in VF[code] for x in vf):
+            err("vf: 5 × [afirmación, %s]" % " / ".join(VF[code]))
         if not (ep.get("hunt") or {}).get("label") or not ep["hunt"].get("targets"):
             err("hunt: {label, targets}")
         if n > 1 and not str(ep.get("prev") or "").strip():

@@ -191,7 +191,8 @@
     // *viu* where *veio* was asked: that they are two verbs is what has to be said (enredos.js)
     if (v === V.WRONG && root.Enredos && root.Enredos.entre && root.Hoja && it.src !== "enredo") {
       var c2 = root.Hoja.compara(given, tg), en = c2.mal.length === 1 && c2.bien.length === 1 ? root.Enredos.entre(c2.mal[0], c2.bien[0]) : null;
-      if (en) { var tk = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: en.hint, explain: en.exp, nuevo: true, label: "Es otro verbo", given: d.given || (tk && tk.given) || [], fixed: d.fixed || (tk && tk.fixed) || [], target: tg, all: [] }); r.enredo = en.id; }
+      if (!en && root.Contrastes) { en = root.Contrastes.entre(given, tg, o.semana || 52); if (en) en.id = en.e.id; }
+      if (en) { var tk = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: en.hint, explain: en.exp, nuevo: true, label: en.e ? (en.e.tipo === "modo" ? "Es otro modo" : "La preposición") : "Es otro verbo", enredo: en.id, given: d.given || (tk && tk.given) || [], fixed: d.fixed || (tk && tk.fixed) || [], target: tg, all: [] }); r.enredo = en.id; }
     }
     if (v === V.WRONG && d.cat !== "vuoto") {
       if (d.hint) r.pista = d;

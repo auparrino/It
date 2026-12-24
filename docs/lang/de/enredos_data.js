@@ -14,7 +14,7 @@
           [7, "*Können* y *wissen* no llevan -t en *er*: *er kann*, *er weiß*. *Er kennt* sí."],
           [7, "A una persona o un lugar se los conoce: *kennen*. Un dato se sabe: *wissen*, casi siempre con *dass*, *wo*, *wie*…"],
           [21, "*Kannte*, conocía, guarda las dos **n** y cambia a **a**; *konnte*, podía, tiene la **o** de *können*."],
-          [25, "*Konnte*, podía (pasó); *könnte*, podría (no pasó). La diéresis es la diferencia."]
+          [25, "*Konnte*, podía (pasó); *könnte*, podría (no pasó). Los dos puntos son lo que uno se imagina.", "koennte"]
         ],
         items: [
           [7, "Ich ___ deinen Bruder nicht.", "kenne", "No conozco a tu hermano."],
