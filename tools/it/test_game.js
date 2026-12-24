@@ -250,6 +250,8 @@ ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
       n++;
       // una oración para armar: sus palabras y dos o tres piezas que compiten
       if (q.type === "tiles") { if (q.spare < 2 || words(q.tiles.join(" ")).length < words(it.answer).length + 2) far++; return; }
+      // la oración con un hueco: tres formas o más, y con la buena puesta es la oración
+      if (q.frase0) { if (q.options.length < 3 || words(q.stem.replace(/_{2,}/, q.answer)).join(" ") !== words(it.answer).join(" ")) { far++; console.log("  hueco: " + q.stem + " / " + q.answer); } return; }
       q.options.forEach(function (o) { if (o !== it.answer && shared(o, it.answer) < Math.ceil(words(it.answer).length / 3)) { far++; console.log("  lejana: " + it.answer + " / " + o); } });
     });
   });

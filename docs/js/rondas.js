@@ -87,8 +87,8 @@
       var made = [];
       D.pickFresh(own.filter(function (it) { return ok(it) && WRITE[it.type]; }), 40, state).forEach(function (it) {
         if (made.length >= r.n - hand.length) return;
-        var c = recog(it);
-        if (c) { have[it.id] = 1; made.push(c); }
+        var c = recog(it), igual = function (x) { return x.stem === c.stem && x.answer === c.answer; };
+        if (c && !hand.some(igual) && !made.some(igual)) { have[it.id] = 1; made.push(c); }
       });
       out = hand.concat(made);
       if (out.length < r.n) out = out.concat(take(own.filter(function (it) { return CHOOSE[it.type]; }), r.n - out.length));

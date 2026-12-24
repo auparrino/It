@@ -1256,12 +1256,15 @@
       });
     }
     // Half to choose among forms that compete, half to write
-    var chosen = 0;
+    // (a translation with one gap can turn out to be the gap that is already there)
+    var chosen = 0, huecos = {}, clave = function (it) { return norm(it.stem || "") + "|" + norm(it.answer || ""); };
+    out.forEach(function (it) { huecos[clave(it)] = 1; });
     out = shuffle(out).map(function (it) {
       if (it.options || CHOSEN[it.type]) { chosen++; return it; }
       if (chosen * 2 >= out.length) return it;
       var r = recognitionOf(it, pool, week.week);
-      if (r) { chosen++; delete r.recogNote; }
+      if (r && clave(r) !== clave(it) && huecos[clave(r)]) r = null;
+      if (r) { chosen++; delete r.recogNote; huecos[clave(r)] = 1; }
       return r || it;
     });
     out = shuffle(out);
