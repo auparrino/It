@@ -55,7 +55,7 @@
   }
   function words(s) {
     var n = root.Engine && root.Engine.normalise ? root.Engine.normalise(s) : String(s == null ? "" : s).toLowerCase();
-    return deaccent(n).toLowerCase().replace(/[’`´]/g, "'").replace(/[^a-z\u0370-\u03ff0-9'\s-]/g, " ").replace(/ς(?=\s|$)/g, "σ")
+    return deaccent(n).toLowerCase().replace(/ß/g, "ss").replace(/[’`´]/g, "'").replace(/[^a-z\u0370-\u03ff0-9'\s-]/g, " ").replace(/ς(?=\s|$)/g, "σ")
       .split(/\s+/).filter(function (w) { return w && w !== "-" && w !== "'"; });
   }
   function lev(a, b) {
@@ -85,6 +85,9 @@
   function target(given, accept) {
     // the fewest words to put, take out or change; of two as near, the one that shares more
     var g = words(given), best = null, bestS = -1, bestD = 1e4, bolsa = g.slice().sort().join(" ");
+    // one gap, and nothing accepted is a finger away: the first one, which is the one the note explains («teria tocado»: *tocaria*, not *tocava*)
+    var l1 = list(accept);
+    if (l1.length > 1 && l1.every(function (x) { return words(x).length === 1; }) && !l1.some(function (x) { return lev(g.join(" "), words(x)[0]) <= 1; })) return l1[0];
     // the same words in another order: that one («…, dass du hast recht»: «…, dass du recht hast», not the one without *dass*)
     var iguales = list(accept).filter(function (x) { return words(x).sort().join(" ") === bolsa; });
     (iguales.length ? iguales : list(accept)).forEach(function (x) {
@@ -94,6 +97,8 @@
       var d = pasos(g, t) + (t[0] === g[0] ? 0 : 0.1);
       if (d < bestD - 0.001 || d < bestD + 0.001 && s > bestS) { bestS = s; bestD = d; best = x; }
     });
+    // the same word, written with ss: the one of the course (*größer*, not *grösser*)
+    if (l1.length && /ß/.test(l1[0]) && best && best.replace(/ß/g, "ss") === l1[0].replace(/ß/g, "ss")) return l1[0];
     return best;
   }
   // How many words to put, take out or change to go from one sentence to the other (a similar word, a third).

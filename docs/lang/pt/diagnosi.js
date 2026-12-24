@@ -482,6 +482,8 @@
   /* Falsos amigos: palabra portuguesa → [lo que significa en portugués, lo que
      quisiste decir (en portugués), nota]. */
   var FALSOS = dict({
+    partido: ["partido (político)", "jogo / partida", "El partido de fútbol es *jogo* o *partida*; *partido* es el político."],
+    boleto: ["boleta de pago", "passagem / bilhete", "El boleto para viajar es *passagem* o *bilhete*; *boleto* es la boleta que se paga."],
     esquisito: ["raro, extraño", "gostoso / delicioso", "«Exquisito» es *delicioso* o *gostoso*; *esquisito* es raro."],
     esquisita: ["rara, extraña", "gostosa / deliciosa", ""],
     polvo: ["pulpo", "pó / poeira", "El polvo es *pó* o *poeira*; *polvo* es el pulpo."],
@@ -926,11 +928,18 @@
       hint: it(g) + " suena a español. ¿Cómo se dice en portugués?",
       explain: "El «hay» existencial y el «hace» de tiempo son *há* (há muita gente, há dois anos); en el habla, *tem*." };
 
+    // 4a. «acordo-me», with a verb that takes no pronoun there
+    var enc = splitEnclitic(g);
+    if (enc && enc.v === e && /^(me|te|se|nos)$/.test(enc.c)) return { cat: "pronome", slip: false,
+      hint: "¿Ese verbo lleva pronombre en portugués?",
+      explain: "Sobra " + it(enc.c) + ": acá va " + it(e) + " solo, aunque en castellano el verbo lleve «me, te, se»." };
+
     // 4b. Una palabra del español que el diccionario conoce (mucho, tan, tengo)
     var early = muitoRule(g, e, ctx) || vosRule(g, e);
     if (early) return early;
     var sw0 = spanishWord(g);
-    if (sw0 && (sw0.split(" / ").indexOf(e) >= 0 || sw0.split(" ").indexOf(e) >= 0)) return spanishExplain(g, e, sw0, ctx);
+    var fa0 = FALSOS[g] || DATA.falsi[g];                                       // *propina* is a word there too, and another thing
+    if (sw0 && !(fa0 && fa0[0] && fa0[0].charAt(0) !== "(") && (sw0.split(" / ").indexOf(e) >= 0 || sw0.split(" ").indexOf(e) >= 0)) return spanishExplain(g, e, sw0, ctx);
 
     // 5. Grafías del español (ñ, ll, -ción, -dad, -ble, -aje, -aba…)
     var SPELL = [
@@ -1404,6 +1413,8 @@
     ["mas|mais", "*mas* = pero; *mais* = más."],
     ["mas|porém contudo entretanto todavia", "*mas* va siempre al comienzo de lo que se opone (…, mas falhou); *porém, contudo, entretanto* también pueden ir en el medio, entre comas (o plano, porém, falhou)."],
     ["almoço almoços|jantar jantares|lanche lanches", "*almoço* = almuerzo; *jantar* = cena; *lanche* = merienda o algo liviano."],
+    ["classe classes|aula aulas", "*aula* es la clase que se da o se toma (dar aula, ter aula); *classe*, el grupo, la categoría o la clase social."],
+    ["embora|mesmo", "*Mesmo que* es «incluso si»: algo que puede pasar o no (mesmo que chova). *Embora* es «aunque» de algo que ya es así (embora esteja chovendo)."],
     ["loja lojas|negócio negócios", "*loja* = tienda; *negócio* = negocio (el trato, la empresa)."],
     ["amanhã|manhã manhãs", "*amanhã* = mañana (el día siguiente); *manhã* = la mañana (parte del día: de manhã)."],
     ["ninguém|nenhum nenhuma", "*ninguém* = nadie; *nenhum / nenhuma* = ningún, ninguna."],
@@ -2126,6 +2137,9 @@
     if (/^(me|te|lhe|nos|lhes)$/.test(w) && /^gost/.test(next)) return { cat: "gostar", slip: false,
       hint: "Con *gostar* no va un pronombre delante como con «gustar».",
       explain: "*Me gosta* es un calco del español: en portugués la persona es el sujeto: *eu gosto de…*, *ela gosta de…*." };
+    if (/^(o|a|os|as)$/.test(w) && isVerbish(next) && finite(next) && !DATA.nouns[next] && !DATA.nounsByPlural[next]) return { cat: "pronome", slip: false,
+      hint: "Sobra el pronombre: lo que reemplaza ya está dicho.",
+      explain: "Sobra " + it(w) + ": lo que reemplaza ya está dicho en la oración." };
     if (/^(lo|la|los|las|le|les)$/.test(w)) return { cat: "pronome", slip: false,
       hint: it(w) + " es un pronombre del español.",
       explain: it(w) + " es español y acá sobra." };
@@ -2956,7 +2970,8 @@
       var tg = tokens(res.target || "").join(" "), ej = tokens(c.ej || "").join(" ");
       if (c.ej && tg.indexOf(ej) < 0 && ej.indexOf(tg) < 0) add.push("Por ejemplo: *" + c.ej + "*");
     }
-    if (c.es && !ES_MENTION.test(x) && add.join(" ").indexOf(c.es) < 0 && !ES_MENTION.test(add.join(" "))) add.push(c.es);
+    // (*você* conjugates as «él»: nothing to do with a verb in *eu*)
+    if (c.es && !(res.cat === "persona" && !/você|\bele\b|a gente/.test(x)) && !ES_MENTION.test(x) && add.join(" ").indexOf(c.es) < 0 && !ES_MENTION.test(add.join(" "))) add.push(c.es);
     if (add.length) res.explain = x + " " + add.map(function (a) { return /[.!?»*]$/.test(a) ? a : a + "."; }).join(" ");
     return res;
   }
@@ -3154,6 +3169,17 @@
 
     var found = [];
 
+    // «Senhora, você mora aqui?»: called *senhora*, then *a senhora* and not *você*
+    var tr = /(^|[^\p{L}])(o senhor|a senhora)(?=$|[^\p{L}])/iu.exec(target), kv = g.indexOf("você");
+    if (tr && kv >= 0 && !/(^|[^\p{L}])(o senhor|a senhora)(?=$|[^\p{L}])/iu.test(given) && e.indexOf("você") < 0) {
+      res.cat = "lexico"; res.label = LABEL.lexico; res.verdict = "sbagliato"; res.all = ["lexico"];
+      res.hint = "El trato: ¿es «vos» o es «usted»?";
+      res.explain = "*Você* es el trato de todos los días; el «usted» de respeto es " + it(tr[2].toLowerCase()) + ", con el verbo en la misma forma.";
+      res.given[kv].bad = true;
+      var kt = e.findIndex(function (w, i) { return i > 0 && /^senhora?$/.test(w) && /^(o|a)$/.test(e[i - 1]); }); if (kt > 0) res.fixed[kt - 1].fix = res.fixed[kt].fix = true;
+      return res;
+    }
+
     // Contractions first: fix them and look at what is left.
     var guard = 0, un;
     while ((un = uncontracted(g, e)) && guard++ < 4) {
@@ -3271,10 +3297,29 @@
     return false;
   }
 
+  // The categories a noun drags along, and whether a word was put for another noun of other letters.
+  var ARRASTRE = { concordancia: 1, articulo: 1, plural: 1, participio: 1, contraccion: 1 };
+  function soloTermina(a, b) { if (!a || !b) return false; a = a.w; b = b.w; return !!(ARTICLES[a] && ARTICLES[b]) || a.length > 2 && b.length > 2 && a.slice(0, 2) === b.slice(0, 2); }
+  function sustituto(w, b, det) {
+    var N = function (x) { return DATA.nouns[x] || DATA.nounsByPlural[x]; };
+    return w.length > 3 && b.length > 3 && (!!N(b) || det) && !verbForms(w).length && !ARTICLES[w] && !DATA.adj[w] && deaccent(w).slice(0, 4) !== deaccent(b).slice(0, 4) && editDistance(w, b) > 2;
+  }
+
   function finish(res, found) {
     found = found.filter(function (f) { return f && f.d; });
     if (found.some(function (f) { return !f.d.echo; })) found = found.filter(function (f) { return !f.d.echo; });
     if (!found.length) { res.verdict = "giusto"; return res; }
+    /* Another noun was put, with its own gender («molte citazioni» for «molti appuntamenti», «a cartucheira…
+       linda» for «o estojo… lindo»): what goes with it agrees, and the mistake is the noun. */
+    var otro = found.filter(function (f) {
+      if (!(f.gi >= 0 && f.ei >= 0) || !res.given[f.gi] || !res.fixed[f.ei]) return false;
+      var w = res.given[f.gi].w, b = res.fixed[f.ei].w;
+      return sustituto(w, b, f.ei > 0 && ARTICLES[res.fixed[f.ei - 1].w] && !DATA.adj[b]);
+    });
+    if (otro.length) {
+      var suelto = found.filter(function (f) { return otro.indexOf(f) >= 0 || !(ARRASTRE[f.d.cat] && f.gi >= 0 && f.ei >= 0 && f.gi !== undefined && soloTermina(res.given[f.gi], res.fixed[f.ei])); });
+      if (suelto.length) found = suelto;
+    }
     found.forEach(function (f) {
       if (f.gi >= 0 && res.given[f.gi]) res.given[f.gi].bad = true;
       if (f.ei >= 0 && res.fixed[f.ei]) res.fixed[f.ei].fix = true;
@@ -3387,7 +3432,11 @@
 
   var api = {
     // two words that get confused: not «it may be right too» (juez.js)
-    confunde: function (a, b) { return !!(lexConfusion(a, b) || (DATA.falsi || {})[a]); },
+    confunde: function (a, b) {
+      if (lexConfusion(a, b) || (DATA.falsi || {})[a] || FALSOS[a]) return true;
+      var va = verbForms(a).map(function (x) { return x.lemma; }), vb = verbForms(b).map(function (x) { return x.lemma; });
+      return VERB_CONFUSIONS.some(function (c) { return va.indexOf(c[0]) >= 0 && vb.indexOf(c[1]) >= 0; });
+    },
     PORTUNOL: PORTUNOL,
     GROUPS: GROUPS,
     tokens: tokens,

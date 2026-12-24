@@ -43,13 +43,21 @@
     return gW.length >= 2 && gW.filter(function (w) { return w.length > 1 && !suyas[w] && esW.indexOf(w) >= 0; }).length * 2 >= gW.length;
   }
 
+  /* Una palabra del castellano que en italiano o portugués se dice de otra manera (*lleva*, *pasado*, *boca*).  Está en alguna lista
+     porque aparece citada; no por eso existe.  Con `otra`, también las que existen y son otra cosa (*dia*, de *dare*). */
+  function castellana(w, otra) {
+    var D = root.Diagnosi, t = D && D.DATA && (D.DATA.esIt || D.DATA.esPt), llana = t && root.Engine.deaccent(w), x = t && w === llana && t[w];
+    if (!x || String(x[0]).toLowerCase().split(/[\s\/,]+/).indexOf(w) >= 0) return false;
+    if (otra) return true;
+    return !(D.verbForms(w).length || D.participleOf(w) || (D.DATA.lex || {})[w] || (D.DATA.nouns || {})[w] || (D.DATA.nounsByPlural || {})[w] || (D.DATA.falsi || {})[w] || (root.Juez.dic || {})[w]);
+  }
   /* ¿Existe? Una palabra que está en el curso, o que el diagnóstico o la lista de frecuencia conocen.
      Sin el curso leído, no se sabe: nada existe. */
   function existe(w) {
     var R = root.Rivales, D = root.Diagnosi;
     if (w && R && R.leido && !R.leido() && root.Juez.curso) R.learn(root.Juez.curso);
     if (!w || w.length < 2 || !R || !R.leido || !R.leido()) return false;
-    return R.real(w) || !!(D && D.knownWord && D.knownWord(w));
+    return !castellana(w) && (R.real(w) || !!(D && D.knownWord && D.knownWord(w)));
   }
   /* «Casi» es un dedo que se fue, no otra palabra.  Palabra por palabra contra la
      respuesta más parecida: null si es un descuido; si no, por qué no lo es:
@@ -62,7 +70,7 @@
     if (pega(a) === pega(b)) return null;                                     // «dell' acqua»
     if (a.length !== b.length) return a.length === b.length + 1 && a.some(function (w, i) { return i && w === a[i - 1]; }) ? null : { que: "falta" };
     for (var i = 0; i < a.length; i++) {
-      var g = a[i], w = b[i], llana = E.deaccent(g) === E.deaccent(w);
+      var g = a[i], w = b[i], ss = function (x) { return E.deaccent(x).replace(/ß/g, "ss"); }, llana = ss(g) === ss(w);
       if (g === w || llana || E.mismaGrafia(g, w)) continue;
       if (existe(g)) return { que: "otra", mal: g, bien: w };
       if (g.length === w.length && w.length > 3 && g.slice(0, -1) === w.slice(0, -1) && !E.vecinas(g.slice(-1), w.slice(-1))) return { que: "termina", mal: g, bien: w };
@@ -141,6 +149,11 @@
     var ctx = { stem: it.stem, prompt: it.prompt, nominal: it.type === "plural" || /plural/i.test(it.prompt || ""), week: o.semana, tags: it.tags }, reg = registro(it);
     if (reg) ctx.registro = reg;
     var d = r.d = D ? D.diagnose(given, accept, ctx) : { verdict: V.WRONG };
+    // the answer that is shown is the one that is explained: not «era *appuntamenti*… acá va *impegni*»
+    if (D && dv && d.verdict !== V.RIGHT && d.cat !== "vuoto" && accept.length > 1) {
+      var t0 = dv.target(given, accept);
+      if (t0 && d.target && E.normalise(t0) !== E.normalise(d.target)) { var d2 = D.diagnose(given, [t0], ctx); if (d2.verdict !== V.RIGHT && d2.cat) d = r.d = d2; }
+    }
     if (dv) dv.tidy(d);
     como(d.given, given); como(d.fixed, d.target);
     // Garden path (Tomasello & Herron 1988): led into the transfer error on purpose
@@ -276,7 +289,7 @@
     if (root.Diagnosi && root.Diagnosi.confunde && mal.some(function (w) { return bien.some(function (b) { return root.Diagnosi.confunde(w, b); }); })) return false;
     if (!mal.length || mal.length > 4 || bien.length > 4 || bien.length > mal.length + 1) return false;
     if (mal.slice().sort().join(" ") === bien.slice().sort().join(" ")) return false;         // the order
-    if (mal.concat(bien).some(cerrada)) return false;
+    if (mal.concat(bien).some(cerrada) || mal.some(function (w) { return castellana(w, true); })) return false;
     return mal.every(function (w) {
       if (!existe(w) && !/^\d+$/.test(w)) return false;
       var v = dv.verbo(w), lem = v && v.length ? v[0].v : "", part = root.Diagnosi && root.Diagnosi.participleOf ? root.Diagnosi.participleOf(w) : "";

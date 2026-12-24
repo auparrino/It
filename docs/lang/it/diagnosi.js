@@ -842,6 +842,11 @@
         explain: pluralExplain(nounP.s, e) + (nounP.note ? " " + nounP.note : "") };
     }
 
+    // 16b. dormir, comprar: the Spanish infinitive
+    if (g + "e" === e && isInfinitive(e)) return { cat: "refuso", slip: true,
+      hint: "¿Con qué letra termina el infinitivo en italiano?",
+      explain: it(g) + " es el infinitivo del castellano; en italiano termina en *-e*: " + it(e) + "." };
+
     // 17. Refuso
     var dist = editDistance(gs, es);
     var endingOnly = g.slice(0, -1) === e.slice(0, -1) && /[oaie]$/.test(g) && /[oaie]$/.test(e);
@@ -1036,6 +1041,12 @@
       explain: it(g) + " es el participio de *" + plG + "*" + (DATA.lex[plG] ? " («" + DATA.lex[plG] + "»)" : "") +
         "; acá va " + it(e) + ", de *" + plE + "*" + (DATA.lex[plE] ? " («" + DATA.lex[plE] + "»)" : "") + "." };
 
+    // 19c. occorre / occorrono, a verb the index does not have: singular or plural
+    var mSg = /^(.{3,})(a|e)$/.exec(g), mPl = /^(.{3,})(ano|ono)$/.exec(g), otraP = mSg && (e === mSg[1] + "ano" || e === mSg[1] + "ono") || mPl && (e === mPl[1] + "a" || e === mPl[1] + "e");
+    if (otraP && !DATA.nouns[e] && !DATA.nounsByPlural[e]) return { cat: "persona_verbale", slip: false,
+      hint: "Mirá qué hace falta o quién hace la acción: ¿uno o varios?",
+      explain: it(g) + (mSg ? " es singular; acá va el plural " : " es plural; acá va el singular ") + it(e) + ": el verbo concuerda con su sujeto, aunque vaya después." };
+
     // 20. Lessico: parola italiana vera ma sbagliata
     var lx = DATA.lex[g];
     var functionWord = ARTICLES[g] || prepInfo(g) || CLITICS.indexOf(g) >= 0 || SUBJECTS.indexOf(g) >= 0;
@@ -1222,6 +1233,7 @@
     ["perché|perciò", "*perché* = porque, por qué; *perciò* = por eso."],
     ["ma|però", "«Pero» se dice *ma* o *però*; para «sino» (no esto sino aquello), *ma*: non è rosso ma blu (por escrito, *bensì*)."],
     ["cosa cose|causa cause", "*cosa* = cosa, qué; *causa* = causa."],
+    ["citazione citazioni|appuntamento appuntamenti|impegno impegni", "*citazione* es una cita de un texto (o una citación judicial); encontrarse con alguien a una hora es *un appuntamento*; *un impegno*, un compromiso."],
     ["salute|saluto saluti", "*salute* = salud; *saluto* = saludo."],
   ];
   var LEX_CONF = dict();
@@ -1251,6 +1263,7 @@
     ["tenere", "avere", "«Tener» casi siempre es *avere*: ho fame, ho trent'anni, ho una macchina. *Tenere* es sostener o guardar."],
     ["prendere", "portare", "*Portare* = llevar/traer a algún lugar; *prendere* = agarrar, tomar."],
     ["portare", "prendere", "*Prendere* = tomar, agarrar (prendo il treno, prendo un caffè); *portare* = llevar."],
+    ["uscire", "partire", "Un avión, un tren o un barco *parte*: *uscire* es salir de un lugar, una persona o a pasear (esco di casa)."],
     ["salire", "uscire", "*Uscire* = salir; *salire* = subir."],
     ["uscire", "salire", "*Salire* = subir (salgo sul treno); *uscire* = salir."],
     ["fare", "rendere", "«Hacer + adjetivo» (hacer feliz) es *rendere*: mi rendi felice."],
@@ -2185,6 +2198,10 @@
     if (ARTICLES[w] && ctx.names.indexOf(next) >= 0) return { cat: "articolo", slip: false,
       hint: "Sobra el artículo: ¿es una ciudad o una persona?",
       explain: "Las ciudades y los nombres de persona van sin artículo: Roma è bella, vado a Roma, Marco è qui. Los países y las regiones sí lo llevan: l'Italia, la Sicilia." };
+    // «lo conosco Anna»: before a verb it is the pronoun, not the article
+    if (CLITICS.indexOf(w) >= 0 && ARTICLES[w] && (verbForms(next).length || AVERE.indexOf(next) >= 0) && !DATA.nouns[next] && !DATA.nounsByPlural[next]) return { cat: "pronome", slip: false,
+      hint: "Sobra el pronombre: lo que reemplaza ya está dicho.",
+      explain: "Sobra " + it(w) + (CLI_MEAN[w] ? ", " + CLI_MEAN[w] : "") + ": lo que reemplaza ya está dicho en la oración." };
     if (ARTICLES[w]) {
       var why0 = /^(casa)$/.test(next) && /^(a|in|da)$/.test(prevG)
         ? "*casa*, cuando es el hogar propio, va sin artículo: vado a casa, sono in casa, torno da casa (como «voy a casa»)."
@@ -3203,7 +3220,7 @@
   function sawHim(g, e) {
     var s = g.length < e.length ? g : e, l = g.length < e.length ? e : g;
     if (l.length !== s.length + 1) return null;
-    for (var i = 1; i < s.length; i++) {
+    for (var i = 0; i < s.length; i++) {
       if (s[i] === l[i]) continue;
       if (l[i] !== "che" || !same(s.slice(i + 1), l.slice(i + 2)) || !s.slice(0, i).some(function (w) { return /^(vedere|sentire|guardare|ascoltare)$/.test(participleOf(w) || "") || verbForms(w).some(function (x) { return /^(vedere|sentire)$/.test(x.lemma); }); })) return null;
       return verbForms(l[i + 1]).some(function (x) { return x.lemma === s[i] && /^(imperfetto|presente)$/.test(x.tense) && (x.p === 2 || x.p === 5); })
@@ -3828,7 +3845,23 @@
       e.forEach(function (w, k) { if (w !== g[k] && res.fixed[k]) res.fixed[k].fix = true; });
     } else {
       var ops = align(g, e);
+      // «più bella che la sorella» → della: one mistake, the word of the comparison
+      var cmpI = -1, cmpE = -1, piu = e.findIndex(function (w) { return /^(più|meno)$/.test(w); });
+      if (piu >= 0) e.forEach(function (w, k) { var pi = prepInfo(w), a = g.indexOf("che", g.findIndex(function (x) { return /^(più|meno)$/.test(x); }) + 1); if (cmpE < 0 && k > piu && pi && pi.base === "di" && a > 0 && g.indexOf(w) < 0 && (!pi.art || ARTICLES[g[a + 1]] || !ARTICLES[g[a + 1]] && e[k + 1] === g[a + 1])) { cmpE = k; cmpI = a; } });
+      // «far che gli altri scelgano» → far scegliere
+      var farE = e.findIndex(function (w, k) { return /^(far|fare|faccio|fai|fa|facciamo|fate|fanno|fatto|farò|farai|farà)$/.test(w) && isInfinitive(infBase(e[k + 1] || "")); });
+      var farG = g.findIndex(function (w, k) { return /^(far|fare|faccio|fai|fa|facciamo|fate|fanno|fatto|farò|farai|farà)$/.test(w) && g[k + 1] === "che"; });
+      if (farE >= 0 && farG >= 0) {
+        found.push({ d: { cat: "congiuntivo", slip: false, hint: "«Hacer que alguien haga algo» en italiano no lleva *che*: ¿qué va pegado a *fare*?",
+          explain: "«Hacer que» + verbo es *fare* + infinitivo, sin *che*: " + it(e[farE] + " " + e[farE + 1]) + ". Quien lo hace va con *a* si hay otro objeto." }, gi: farG + 1, ei: farE + 1 });
+        ops = [];
+      }
       ops.forEach(function (o) {
+        if (cmpI >= 0 && (o.gi === cmpI || o.gi === cmpI + 1 && ARTICLES[g[o.gi]] || o.ei === cmpE)) {
+          if (!found.some(function (f) { return f.cmp; })) found.push({ cmp: 1, d: { cat: "preposizione", slip: false, hint: "Se comparan dos cosas o dos personas con *" + e[piu] + "*: ¿*di* o *che*?",
+            explain: "Entre dos personas o cosas, el «que» de la comparación es *di*: acá, " + it(e[cmpE]) + ". *Che* compara dos cualidades, dos acciones o dos complementos con preposición (più bella che simpatica)." }, gi: cmpI, ei: cmpE });
+          return;
+        }
         var c = { e: e, ei: o.ei, g: g, gi: o.gi, names: nm, stem: ctx.stem, prompt: ctx.prompt, nominal: ctx.nominal, week: ctx.week, choice: ctx.choice };
         // Several gaps that could not be put back in their sentence: each
         // word stands alone, the next gap is not «the word after».
@@ -3861,6 +3894,17 @@
       return res;
     }
 
+    /* Another noun was put, with its own gender («molte citazioni» for «molti appuntamenti», «a cartucheira…
+       linda» for «o estojo… lindo»): what goes with it agrees, and the mistake is the noun. */
+    var otro = found.filter(function (f) {
+      if (!(f.gi >= 0 && f.ei >= 0) || !res.given[f.gi] || !res.fixed[f.ei]) return false;
+      var w = res.given[f.gi].w, b = res.fixed[f.ei].w;
+      return sustituto(w, b, f.ei > 0 && ARTICLES[res.fixed[f.ei - 1].w] && !DATA.adj[b]);
+    });
+    if (otro.length) {
+      var suelto = found.filter(function (f) { return otro.indexOf(f) >= 0 || !(ARRASTRE[f.d.cat] && f.gi >= 0 && f.ei >= 0 && f.gi !== undefined && soloTermina(res.given[f.gi], res.fixed[f.ei])); });
+      if (suelto.length) found = suelto;
+    }
     found.forEach(function (f) {
       if (f.gi >= 0 && res.given[f.gi]) res.given[f.gi].bad = true;
       if (f.ei >= 0 && res.fixed[f.ei]) res.fixed[f.ei].fix = true;
@@ -3877,6 +3921,14 @@
     // Slips only (accents, typos, a redundant subject): close enough.
     res.verdict = res.slip ? "quasi" : "sbagliato";
     return res;
+  }
+
+  // The categories a noun drags along, and whether a word was put for another noun of other letters.
+  var ARRASTRE = { accordo: 1, articolo: 1, plurale: 1, participio_accordo: 1 };
+  function soloTermina(a, b) { if (!a || !b) return false; a = a.w; b = b.w; return !!(ARTICLES[a] && ARTICLES[b]) || a.length > 2 && b.length > 2 && a.slice(0, 2) === b.slice(0, 2); }
+  function sustituto(w, b, det) {
+    var N = function (x) { return DATA.nouns[x] || DATA.nounsByPlural[x]; };
+    return w.length > 3 && b.length > 3 && (!!N(b) || det) && !verbForms(w).length && !ARTICLES[w] && !DATA.adj[w] && deaccent(w).slice(0, 4) !== deaccent(b).slice(0, 4) && editDistance(w, b) > 2;
   }
 
   /* A wrong option in a multiple-choice question: explain why *that* option
@@ -3963,7 +4015,11 @@
 
   var api = {
     // two words that get confused: not «it may be right too» (juez.js)
-    confunde: function (a, b) { return !!(lexConfusion(a, b) || (DATA.falsi || {})[a]); },
+    confunde: function (a, b) {
+      if (lexConfusion(a, b) || (DATA.falsi || {})[a]) return true;
+      var va = verbForms(a).map(function (x) { return x.lemma; }), vb = verbForms(b).map(function (x) { return x.lemma; });
+      return VERB_CONFUSIONS.some(function (c) { return va.indexOf(c[0]) >= 0 && vb.indexOf(c[1]) >= 0; });
+    },
     tokens: tokens,
     align: align,
     diagnose: diagnose,
