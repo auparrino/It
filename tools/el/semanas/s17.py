@@ -446,7 +446,7 @@ WEEK = {
             },
             "questions": [
                 ["¿Cómo va el queso feta en esta receta?", ["Entero, en un pedazo grande arriba de la ensalada", "Cortado en pedazos chicos", "Mezclado con el aceite"], "Entero, en un pedazo grande arriba de la ensalada"],
-                ["¿Qué dice la abuela que NO hay que poner?", ["Lechuga", "Cebolla", "Orégano"], "Lechuga"],
+                ["¿Qué dice la abuela que NO hay que hacer en la cocina?", ["Mezclar la ensalada", "Lavar las verduras", "Cortar los tomates"], "Mezclar la ensalada"],
                 ["¿Qué consejo da el abuelo para el final?", ["Mojar pan en el aceite del plato", "Agregar un poco más de sal", "Dejar la feta para el otro día"], "Mojar pan en el aceite del plato"],
             ],
             "vf": [

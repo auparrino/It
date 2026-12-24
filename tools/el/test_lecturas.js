@@ -100,7 +100,7 @@ eps.forEach(function (ep) {
     if (it.type === "choice") ok(it.options.indexOf(it.answer) >= 0, T + "la respuesta «" + it.answer + "» está entre las opciones");
   });
   s.slice(3, 5).forEach(function (it) {
-    eq(it.prompt, "Σωστό, λάθος ή δεν αναφέρεται;", T + "la consigna de σωστό / λάθος");
+    eq(it.prompt, "Σωστό, λάθος ή δεν αναφέρεται; (¿cierto, falso o no lo dice?)", T + "la consigna de σωστό / λάθος");
     eq(it.options.join("|"), "σωστό|λάθος|δεν αναφέρεται", T + "las tres opciones en griego");
   });
   eq(s[5].type, "hunt", T + "la caza al final");

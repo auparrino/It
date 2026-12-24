@@ -45,7 +45,7 @@ WEEK = {
                 ],
                 "warn": "Después de *στον* el sustantivo va en acusativo, sin la *ς*: *στον σταθμό*, no «στον σταθμός». Y nunca separado: «σε τον σταθμό» no se dice.",
                 "tip": "Ya lo usabas como fórmula desde la semana 4: *Μένω στην Αθήνα*. Ahora sabés de dónde sale: *σε + την Αθήνα*.",
-                "more": ["Delante de algunas consonantes el femenino pierde la *ν*: *στη θάλασσα*, *στη δουλειά*, *στη Θεσσαλονίκη*. Se mantiene delante de vocal y de *κ, π, τ, ξ, ψ*: *στην Αθήνα, στην πλατεία, στην τράπεζα*. Si escribís siempre *στην*, se entiende igual."],
+                "more": ["El masculino *στον* lleva siempre la *ν*. El femenino la pierde delante de algunas consonantes: *στη θάλασσα*, *στη δουλειά*, *στη Θεσσαλονίκη*. Se mantiene delante de vocal y de *κ, π, τ, ξ, ψ*: *στην Αθήνα, στην πλατεία, στην τράπεζα*. Si escribís siempre *στην*, se entiende igual."],
                 "q": [
                     q("¿Cómo se dice «en la estación»? (ο σταθμός)", "στον σταθμό", ["στον σταθμό", "στην σταθμό", "σε ο σταθμός"],
                       why="*σταθμός* es masculino: *σε + τον* es *στον*, y el nombre pierde la *-ς*."),
@@ -311,7 +311,7 @@ WEEK = {
         tr(0, "La farmacia está en la plaza.", "Το φαρμακείο είναι στην πλατεία.", ["Στην πλατεία είναι το φαρμακείο."], note="*το φαρμακείο* es neutro y *η πλατεία*, femenino: *στην πλατεία*."),
         tr(0, "Trabajo en el banco.", "Δουλεύω στην τράπεζα.", ["Δουλεύω στην τράπεζα.", "Εγώ δουλεύω στην τράπεζα."], "«El banco» es femenino en griego: *στην τράπεζα*."),
         ty(0, "Escribí en griego.", "«en el puerto» (το λιμάνι)", "στο λιμάνι", note="*σε + το = στο*: *στο λιμάνι*."),
-        fx(0, "Ο Γιώργος είναι στην σταθμό.", "στην", "στον", "genero", "*ο σταθμός* es masculino: *στον σταθμό*.", ["Ο Γιώργος είναι στο σταθμό."]),
+        fx(0, "Ο Γιώργος είναι στην σταθμό.", "στην", "στον", "genero", "*ο σταθμός* es masculino: *στον σταθμό*."),
         di(0, "Η τράπεζα είναι στην πλατεία.", note="*τράπεζα* va con *ζ* y acento en la primera; *πλατεία*, con *ει*."),
         # parte 1 — πάω, el transporte, los adverbios (18-36)
         ch(1, "Elegí la forma de πάω.", "Εσύ πού ___;", "πας", ["πας", "πάει", "πάτε"], "Con *εσύ*: *πας*, una sola sílaba y sin acento escrito."),
@@ -340,7 +340,7 @@ WEEK = {
         ch(2, "¿Qué contestás?", "Συγγνώμη, πού είναι ο σταθμός;", "Είναι εκεί, δεξιά.", ["Είναι εκεί, δεξιά.", "Πάω με το ταξί.", "Ναι, υπάρχει ένας."], "*Πού είναι…;* pregunta dónde queda: se contesta con un lugar, *εκεί, δεξιά*."),
         ch(2, "Elegí la forma correcta.", "Υπάρχει ___ σταθμός κοντά στο λιμάνι.", "ένας", ["ένας", "έναν", "μία"], "Lo que hay es el sujeto: nominativo, *ένας σταθμός*."),
         li(2, "απέναντι", ["απέναντι", "αριστερά", "αεροδρόμιο"], "*απέναντι*: enfrente. El acento, en la *έ*."),
-        cz(2, "Completá: «cerca de la estación».", "Μένω κοντά ___ σταθμό.", "στον", ["στον", "στο"], "*κοντά* va con *σε*: *κοντά στον σταθμό*."),
+        cz(2, "Completá: «cerca de la estación».", "Μένω κοντά ___ σταθμό.", "στον", ["στον"], "*κοντά* va con *σε*: *κοντά στον σταθμό*."),
         cz(2, "Completá: «lejos de la plaza».", "Το ξενοδοχείο είναι μακριά ___ την πλατεία.", "από", note="*μακριά* va con *από*: *μακριά από την πλατεία*."),
         cz(2, "Completá: «¿hay…?»", "___ ένα σούπερ μάρκετ εδώ κοντά;", "Υπάρχει", ["Υπάρχει", "υπάρχει"], "*Υπάρχει*, con *υ* al principio: «ipárji»."),
         tr(2, "Disculpe, ¿dónde queda la estación?", "Συγγνώμη, πού είναι ο σταθμός;", ["Συγγνώμη, ο σταθμός πού είναι;", "Συγγνώμη! Πού είναι ο σταθμός;", "Συγγνώμη. Πού είναι ο σταθμός;"], note="El lugar por el que preguntás es el sujeto: *ο σταθμός*, nominativo."),

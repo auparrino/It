@@ -280,8 +280,8 @@ WEEK = {
         # parte 0 — el perfecto: cómo se arma (1-15)
         ch(0, "¿Qué significa?", "Έχω διαβάσει αυτό το βιβλίο.", "Ya leí este libro.", ["Ya leí este libro.", "Voy a leer este libro.", "Estoy leyendo este libro."], "*έχω* + *διαβάσει* es el perfecto: algo que ya hiciste y que importa hoy. «Voy a leer» sería *θα διαβάσω*."),
         ch(0, "¿Cuál es el perfecto?", "γράφω (εγώ)", "έχω γράψει", ["έχω γράψει", "έχω γράψω", "έχω έγραψα"], "La segunda palabra es la de *θα* para «él»: *θα γράψει* → *έχω γράψει*. No cambia con la persona y nunca es el aoristo."),
-        ch(0, "Elegí.", "Η Μαρία έχει ___ στην Ιταλία πολλές φορές. (πάω)", "πάει", ["πάει", "πήγει", "πήγε"], "*θα πάει* → *έχει πάει*. *πήγει* no existe: mezcla el aoristo *πήγα* con la terminación."),
-        ch(0, "Elegí.", "Δεν έχω ___ αυτή την ταινία. (βλέπω)", "δει", ["δει", "είδει", "δω"], "*θα δει* → *έχω δει*. *είδει* no existe, y *δω* es la forma de «yo» después de *να* o *θα*, no la del perfecto."),
+        ch(0, "Elegí.", "Η Μαρία έχει ___ στην Ιταλία πολλές φορές. (πάω)", "πάει", ["πάει", "πάω", "πήγε"], "*θα πάει* → *έχει πάει*. *πήγει* no existe: mezcla el aoristo *πήγα* con la terminación."),
+        ch(0, "Elegí.", "Δεν έχω ___ αυτή την ταινία. (βλέπω)", "δει", ["δει", "είδα", "δω"], "*θα δει* → *έχω δει*. *είδει* no existe, y *δω* es la forma de «yo» después de *να* o *θα*, no la del perfecto."),
         ch(0, "¿Cómo se dice «ya la vi» (la película)?", "Ya la vi.", "Την έχω δει.", ["Την έχω δει.", "Έχω την δει.", "Την έχω δω."], "El pronombre va delante de *έχω*, como en castellano delante de «he»: *την έχω δει*, «la he visto»."),
         li(0, "έχω φάει", ["έχω φάει", "θα φάει", "είχα φάει"], "*έχω φάει*: comí, ya comí. *θα φάει* es «va a comer» y *είχα φάει*, «había comido»."),
         cz(0, PERF, "Έχω ___ τρεις φορές στην Κρήτη. (πάω)", "πάει", note="La forma de *θα* para «él»: *θα πάει* → *έχω πάει*. Ojo: no sale de *πήγα*."),

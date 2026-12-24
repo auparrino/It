@@ -156,7 +156,7 @@ WEEK = {
                     q("¿Cuál es el tema del aoristo de *μιλάω*?", "μιλήσω", ["μιλήσω", "μιλάω", "μιλάει"]),
                     q("¿Cuál de estos verbos NO cambia después de *να*?", "περιμένω", ["περιμένω", "μένω", "ρωτάω"]),
                     q("¿Cómo se dice «queremos quedarnos»?", "θέλουμε να μείνουμε", ["θέλουμε να μείνουμε", "θέλουμε μείνουμε", "θέλουμε να μείνω"],
-                      why="El aoristo de *μένω* es *μείνω*, y quieren y se quedan los mismos: *να μείνουμε*."),
+                      why="El tema de *μένω* después de *να* es *μείνω*, y quieren y se quedan los mismos: *μείνουμε*."),
                 ],
             },
             {
@@ -343,7 +343,7 @@ WEEK = {
         di(1, "Θέλεις να φας κάτι;", note="*Φας* es de una sílaba y va sin acento; la pregunta termina en «;»."),
         # parte 2 — poder, tener que, no, invitar (36-56)
         ch(2, "Elegí la forma.", "Εμείς δεν ___ να έρθουμε αύριο.", "μπορούμε", ["μπορούμε", "μπορούν", "μπορείτε"], "«Nosotros» de *μπορώ*: *μπορούμε*."),
-        ch(2, "Elegí la forma.", "___ να πάρεις εισιτήριο.", "Πρέπει", ["Πρέπει", "Πρέπεις", "Πρέπω"], "*Πρέπει* no cambia: la persona está en *πάρεις*."),
+        ch(2, "Elegí la forma: es una obligación.", "___ να πάρεις εισιτήριο.", "Πρέπει", ["Πρέπει", "Μπορείς", "Θέλεις"], "«Tenés que» es *Πρέπει*, que no cambia: la persona está en *πάρεις*. *Μπορείς* es «podés» y *Θέλεις*, «querés»."),
         ch(2, "¿Qué significa?", "Δεν μπορώ να έρθω, πρέπει να δουλέψω.", "No puedo ir, tengo que trabajar.", ["No puedo ir, tengo que trabajar.", "No quiero ir, puedo trabajar.", "No puedo ir, quiero trabajar."], "*Δεν μπορώ* = no puedo; *πρέπει να δουλέψω* = tengo que trabajar."),
         ch(2, "Elegí la negación.", "Να ___ ανοίξεις την πόρτα!", "μην", ["μην", "δεν", "όχι"], "Después de *να*, «no» es *μην*."),
         ch(2, "Te invitan y no podés. ¿Qué contestás?", "Θέλεις να δούμε μια ταινία;", "Δεν μπορώ, πρέπει να διαβάσω.", ["Δεν μπορώ, πρέπει να διαβάσω.", "Δεν πρέπει, μπορώ να διαβάσω.", "Ναι, θέλω να δω μια ταινία."], "*Δεν μπορώ* y el motivo con *πρέπει να*: «no puedo, tengo que estudiar». Al revés, *Δεν πρέπει, μπορώ να διαβάσω*, es «no debo, puedo estudiar»."),
@@ -352,7 +352,7 @@ WEEK = {
         cz(2, "Completá con la forma de μπορώ.", "Εσύ ___ να έρθεις στις οκτώ;", "μπορείς", note="Con *εσύ*: *μπορείς*, con el acento al final."),
         cz(2, "Completá con el tema del aoristo de ξυπνάω (yo).", "Αύριο πρέπει να ___ νωρίς.", "ξυπνήσω", note="*Ξυπνάω → ξυπνήσω*. *Πρέπει* no cambia; la persona va acá."),
         tr(2, "No puedo venir mañana.", "Δεν μπορώ να έρθω αύριο.", ["Δεν μπορώ να έρθω αύριο.", "Αύριο δεν μπορώ να έρθω.", "Εγώ δεν μπορώ να έρθω αύριο."], "*Δεν* niega el primer verbo; *έρθω* es el tema de *έρχομαι*."),
-        tr(2, "Tenemos que pagar la cuenta.", "Πρέπει να πληρώσουμε τον λογαριασμό.", ["Πρέπει να πληρώσουμε τον λογαριασμό.", "Πρέπει να πληρώσουμε το λογαριασμό.", "Εμείς πρέπει να πληρώσουμε τον λογαριασμό."], "*Πρέπει* queda igual; «nosotros» va en *πληρώσουμε*."),
+        tr(2, "Tenemos que pagar la cuenta.", "Πρέπει να πληρώσουμε τον λογαριασμό.", ["Πρέπει να πληρώσουμε τον λογαριασμό.", "Εμείς πρέπει να πληρώσουμε τον λογαριασμό."], "*Πρέπει* queda igual; «nosotros» va en *πληρώσουμε*."),
         tr(2, "¿Podés abrir la ventana?", "Μπορείς να ανοίξεις το παράθυρο;", ["Μπορείς να ανοίξεις το παράθυρο;", "Εσύ μπορείς να ανοίξεις το παράθυρο;"], "*Ανοίγω → ανοίξω*; los dos verbos en «vos»."),
         tr(2, "¿Querés que comamos juntos?", "Θέλεις να φάμε μαζί;", ["Θέλεις να φάμε μαζί;", "Θες να φάμε μαζί;", "Θέλεις να φάμε μαζί εμείς;"], "Para invitar: *θέλεις* (vos) + *να φάμε* (nosotros)."),
         ty(2, "Contestá que no podés porque tenés que trabajar.", "Θέλεις να πάμε στη θάλασσα;", "Δεν μπορώ, πρέπει να δουλέψω.", ["Δεν μπορώ, πρέπει να δουλέψω.", "Δεν μπορώ γιατί πρέπει να δουλέψω.", "Δεν μπορώ, γιατί πρέπει να δουλέψω.", "Όχι, δεν μπορώ, πρέπει να δουλέψω.", "Όχι, δεν μπορώ γιατί πρέπει να δουλέψω.", "Όχι, δεν μπορώ, γιατί πρέπει να δουλέψω.", "Δεν μπορώ. Πρέπει να δουλέψω.", "Όχι, πρέπει να δουλέψω."], "*Δεν μπορώ* + *πρέπει να δουλέψω*: *δουλεύω → δουλέψω*."),

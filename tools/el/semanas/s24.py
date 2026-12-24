@@ -390,7 +390,7 @@ WEEK = {
                 "ό,τι": "lo que, todo lo que",
             },
             "questions": [
-                ["¿Qué decidió el municipio?", ["Cerrar el centro a los autos los domingos", "Cerrar los negocios del centro los domingos", "Poner un subte nuevo hasta el centro"], "Cerrar el centro a los autos los domingos"],
+                ["¿Por qué le parece bien la idea a la otra persona?", ["Porque el centro va a ser más tranquilo y más limpio", "Porque los negocios van a vender mucho más", "Porque los vecinos del centro la pidieron"], "Porque el centro va a ser más tranquilo y más limpio"],
                 ["¿Qué leyó en internet la otra persona?", ["Que en otras ciudades los negocios trabajaron mejor", "Que los vecinos del centro están en contra", "Que el subte va a ser gratis los domingos"], "Que en otras ciudades los negocios trabajaron mejor"],
                 ["¿Qué piensa Kostas de lo que se lee en internet?", ["Que ahí cada uno escribe lo que quiere", "Que es más serio que los diarios", "Que nunca dice la verdad"], "Que ahí cada uno escribe lo que quiere"],
             ],

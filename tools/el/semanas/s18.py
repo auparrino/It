@@ -327,7 +327,7 @@ WEEK = {
     "items": [
         # parte 0 — los verbos en -ώ (1-16)
         ch(0, "¿Qué significa?", "Ο Νίκος οδηγεί πολύ γρήγορα.", "Nikos maneja muy rápido.", ["Nikos maneja muy rápido.", "Nikos manejó muy rápido.", "Nikos camina muy rápido."], "*οδηγεί* es el presente de *οδηγώ*, «él»: maneja. «Manejó» sería *οδήγησε*."),
-        ch(0, "Elegí.", "Εσύ ___ να έρθεις αύριο; (μπορώ)", "μπορείς", ["μπορείς", "μποράς", "μπορεί"], "*μπορώ* es de los en -ώ: *μπορείς*, con -είς. *μποράς* sería copiar a *μιλάς*, y no existe."),
+        ch(0, "Elegí.", "Εσύ ___ να έρθεις αύριο; (μπορώ)", "μπορείς", ["μπορείς", "μπορείτε", "μπορεί"], "*μπορώ* es de los en -ώ: *μπορείς*, con -είς. *μποράς* sería copiar a *μιλάς*, y no existe."),
         ch(0, "Elegí.", "Εμείς ___ στο Μπουένος Άιρες. (ζω)", "ζούμε", ["ζούμε", "ζουν", "ζείτε"], "En «nosotros» aparece -ού-: *ζούμε*, como *μπορούμε*. *ζείτε* es «ustedes»."),
         ch(0, "Elegí.", "Τα παιδιά ___ πάντα στο μάθημα. (αργώ)", "αργούν", ["αργούν", "αργείς", "αργεί"], "«Ellos»: *αργούν*. *αργάνε* sería la terminación de los en -άω (*μιλάνε*); *αργεί* es «él»."),
         ch(0, "Elegí el aoristo.", "Χθες ___ στη μητέρα μου. (τηλεφωνώ, εγώ)", "τηλεφώνησα", ["τηλεφώνησα", "τηλεφώνησε", "τηλεφωνήσω"], "*τηλεφωνώ* hace el aoristo con -ησ- y el acento sube a la antepenúltima: *τηλεφώνησα*."),

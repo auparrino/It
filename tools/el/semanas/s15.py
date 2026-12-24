@@ -338,7 +338,7 @@ WEEK = {
         ch(1, "¿Cuál es el plural?", "το μάθημα", "τα μαθήματα", ["τα μαθήματα", "οι μαθήματα", "τα μάθημα"], "Los neutros en *-μα* hacen *-ματα*. El acento baja: no puede quedar más atrás que la antepenúltima."),
         ch(1, "¿Cuál es el plural?", "η πόλη", "οι πόλεις", ["οι πόλεις", "της πόλης", "οι πόλη"], "*η πόλη* es de los femeninos que hacen el plural en *-εις*: *οι πόλεις*."),
         ch(1, "Elegí.", "Τα μπαλκόνια ___ είναι μικρά.", "των σπιτιών", ["των σπιτιών", "των σπίτια", "του σπιτιών"], "«De las casas»: *των* y *-ιών*, con el acento al final, como en el singular *του σπιτιού*."),
-        ch(1, "¿Con -ες o con -εις?", "η τσέπη → οι ___", "τσέπες", ["τσέπες", "τσέπεις", "τσέπη"], "*η τσέπη* va con los femeninos de siempre: *οι τσέπες*. En *-εις* van *η πόλη, η λέξη* y los en *-ση, -ξη, -ψη*."),
+        ch(1, "Elegí el plural.", "η τσέπη → οι ___", "τσέπες", ["τσέπες", "τσεπών", "τσέπη"], "*η τσέπη* va con los femeninos de siempre: *οι τσέπες*. En *-εις* van *η πόλη, η λέξη* y los en *-ση, -ξη, -ψη*."),
         li(1, "των πόλεων", ["των πόλεων", "της πόλης", "οι πόλεις"], "*των πόλεων*: «de las ciudades». El genitivo plural de *η πόλη* termina en *-εων*."),
         cz(1, "Completá con el genitivo plural (con su artículo).", "Τα σπίτια ___ είναι κοντά. (οι γείτονες)", "των γειτόνων", note="*των* + *-ων*: *οι γείτονες* → *των γειτόνων*. El acento baja a la penúltima."),
         cz(1, "Completá con el plural.", "Η Αθήνα και η Θεσσαλονίκη είναι μεγάλες ___. (η πόλη)", "πόλεις", note="*η πόλη* → *οι πόλεις*, con ει. No *πόλες*."),

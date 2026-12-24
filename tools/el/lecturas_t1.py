@@ -30,7 +30,7 @@ LECTURAS = {
                 "σοφός": "sabio", "λέει": "dice", "σοφό": "sabio (neutro)",
             },
             "questions": [
-                ["¿De dónde es Sócrates?", ["de Atenas", "de Creta", "de una isla"], "de Atenas"],
+                ["¿Qué pregunta Sócrates?", ["qué es lo bueno y qué es lo lindo", "quién es rico y quién es pobre", "dónde está la escuela"], "qué es lo bueno y qué es lo lindo"],
                 ["¿Cómo es la casa de Sócrates?", ["chica", "grande y linda", "no se dice"], "chica"],
                 ["¿Qué dice Sócrates de él mismo?", ["que no es sabio", "que es buen amigo", "que es rico"], "que no es sabio"],
             ],
@@ -94,13 +94,13 @@ LECTURAS = {
                 "φιλοσοφία": "filosofía",
             },
             "questions": [
-                ["¿Quién escribe mucho?", ["Platón", "Sócrates", "ninguno de los dos"], "Platón"],
+                ["¿Quién es el maestro de Platón?", ["Sócrates", "Aristóteles", "Alejandro"], "Sócrates"],
                 ["¿Dónde está la Academia?", ["un poco afuera de la ciudad", "en Macedonia", "en la casa de Sócrates"],
                  "un poco afuera de la ciudad"],
-                ["¿Cuánto tiempo se queda Aristóteles en la Academia?", ["20 años", "2 años", "no se dice"], "20 años"],
+                ["¿De dónde es Aristóteles?", ["de una ciudad chica de Macedonia", "de Atenas, como Platón", "de una isla"], "de una ciudad chica de Macedonia"],
             ],
             "vf": [
-                ["Ο Αριστοτέλης μαθαίνει στην Ακαδημία.", "σωστό"],
+                ["Ο Αριστοτέλης διαβάζει πολύ.", "σωστό"],
                 ["Ο Σωκράτης γράφει πολύ.", "λάθος"],
                 ["Ο Αριστοτέλης έχει ένα μεγάλο σπίτι.", "δεν αναφέρεται"],
             ],
@@ -130,8 +130,7 @@ LECTURAS = {
                 "μια": "una (como μία)", "ιδέα": "idea",
             },
             "questions": [
-                ["¿De dónde es Eleni?", ["de un pueblo de Creta", "de Atenas", "de Buenos Aires"],
-                 "de un pueblo de Creta"],
+                ["¿Qué hace poco Eleni en castellano?", ["escribir", "entender", "trabajar"], "escribir"],
                 ["¿Qué idioma está aprendiendo Eleni?", ["castellano", "inglés", "griego"], "castellano"],
                 ["¿Quién es Martín?", ["un amigo de la oficina", "el jefe de Eleni", "un amigo de Creta"],
                  "un amigo de la oficina"],
@@ -248,8 +247,8 @@ LECTURAS = {
                 ["¿Qué se vende en los negocios del ágora?", ["pan, vino y queso", "pescado y fruta", "ropa y libros"], "pan, vino y queso"],
             ],
             "vf": [
-                ["Ο Σωκράτης πάει στην αγορά κάθε μέρα.", "σωστό"],
-                ["Η αγορά είναι μακριά από την Ακρόπολη.", "λάθος"],
+                ["Ο ναός υπάρχει και τώρα.", "σωστό"],
+                ["Ο Σωκράτης έχει ένα γραφείο στο σπίτι.", "λάθος"],
                 ["Ο Σωκράτης πάει στην αγορά με έναν φίλο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras que dicen dónde",
@@ -280,7 +279,7 @@ LECTURAS = {
                 "λεπτά": "minutos", "αυτόν": "este (acusativo de αυτός)", "απέναντι": "enfrente",
             },
             "questions": [
-                ["¿Qué busca Lucía?", ["una farmacia", "un banco", "un hotel"], "una farmacia"],
+                ["¿De dónde es Lucía?", ["de la Argentina", "de España", "de Grecia"], "de la Argentina"],
                 ["¿Dónde está la farmacia?", ["al lado del supermercado", "al lado del banco", "enfrente de la estación"],
                  "al lado del supermercado"],
                 ["¿Cuánto se tarda en colectivo hasta la estación?", ["cinco minutos", "diez minutos", "una hora"],
@@ -321,8 +320,7 @@ LECTURAS = {
             },
             "questions": [
                 ["¿Dónde vive Diógenes?", ["en una tinaja", "en una casa chica", "en una isla"], "en una tinaja"],
-                ["¿A qué hora camina con la lámpara?", ["a las doce del mediodía", "a las doce de la noche", "a la mañana temprano"],
-                 "a las doce del mediodía"],
+                ["¿Qué come y qué toma?", ["un poco de pan y agua", "pescado y vino", "queso y leche"], "un poco de pan y agua"],
                 ["¿Quién escribe esta historia?", ["otro Diógenes, 500 años después", "Platón", "el mismo Diógenes"],
                  "otro Diógenes, 500 años después"],
             ],
@@ -387,7 +385,7 @@ LECTURAS = {
                 "δάσκαλος": "maestro", "μαζί": "juntos", "μαθήματα": "clases",
             },
             "questions": [
-                ["¿De dónde es la madre de Alejandro?", ["del Epiro", "de Macedonia", "de Atenas"], "del Epiro"],
+                ["¿Quién es Cleopatra en este texto?", ["la hermana de Alejandro", "la madre de Alejandro", "una reina de Egipto"], "la hermana de Alejandro"],
                 ["¿Dónde son las clases de Alejandro?", ["en un pueblo chico", "en la ciudad de su padre", "en Atenas"], "en un pueblo chico"],
                 ["¿Cuántos años tiene Alejandro cuando llega su maestro?", ["trece", "tres", "treinta"], "trece"],
             ],
@@ -493,8 +491,7 @@ LECTURAS = {
                 "όλα": "todo", "χρώμα": "color",
             },
             "questions": [
-                ["¿Cuándo va Katerina a la feria?", ["los sábados a la mañana", "los domingos", "todos los días"],
-                 "los sábados a la mañana"],
+                ["¿Qué compra al final, después de pagar?", ["aceitunas, queso y pescado", "pan, vino y huevos", "más tomates y naranjas"], "aceitunas, queso y pescado"],
                 ["¿Cuánto sale el kilo de tomates?", ["1,80 euros", "5,60 euros", "2 euros"], "1,80 euros"],
                 ["¿Qué manzanas compra?", ["rojas", "verdes", "no compra manzanas"], "rojas"],
             ],
@@ -640,8 +637,7 @@ LECTURAS = {
                 "εισιτήρια": "entradas (το εισιτήριο)", "λέμε": "decimos (τα λέμε: nos vemos)",
             },
             "questions": [
-                ["¿Por qué duda Dimitra?", ["porque tiene que estudiar", "porque no le gusta el cine", "porque no tiene plata"],
-                 "porque tiene que estudiar"],
+                ["¿Qué van a ver?", ["una película griega vieja", "una película griega nueva", "una obra de teatro"], "una película griega vieja"],
                 ["¿A qué hora empieza la película?", ["a las nueve", "a las nueve menos cuarto", "a las ocho y media"],
                  "a las nueve"],
                 ["¿Dónde se encuentran?", ["en la plaza", "en la taberna", "en la casa de Dimitra"], "en la plaza"],
@@ -715,7 +711,7 @@ LECTURAS = {
                 "ήσυχο": "tranquilo", "βουνό": "montaña", "εισιτήρια": "pasajes (το εισιτήριο)",
             },
             "questions": [
-                ["¿Cómo van a ir a Naxos?", ["en barco desde El Pireo", "en avión", "en colectivo"], "en barco desde El Pireo"],
+                ["¿Dónde van a parar?", ["en un hotel chico, cerca de la playa", "en un pueblo de la montaña", "en la casa de unos amigos"], "en un hotel chico, cerca de la playa"],
                 ["¿Cuánto tiempo se van a quedar?", ["diez días", "veinte días", "una semana"], "diez días"],
                 ["¿Qué día vuelven?", ["el veinte", "el diez", "el lunes"], "el veinte"],
             ],
@@ -755,7 +751,7 @@ LECTURAS = {
                  "en 1896, en Atenas"],
             ],
             "vf": [
-                ["Ο πρώτος μαραθώνιος έγινε στην Αθήνα.", "σωστό"],
+                ["Οι Πέρσες έφυγαν με τα πλοία τους.", "σωστό"],
                 ["Οι Πέρσες νίκησαν στον Μαραθώνα.", "λάθος"],
                 ["Ο Μιλτιάδης πέθανε στον Μαραθώνα.", "δεν αναφέρεται"],
             ],

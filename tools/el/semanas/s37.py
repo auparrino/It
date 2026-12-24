@@ -32,7 +32,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Το βιβλίο το διάβασα: el objeto adelante",
-                "r": "Mirá estas dos frases: *Διάβασα το βιβλίο* y *Το βιβλίο το διάβασα*. Dicen lo mismo, pero la segunda habla **del libro**: lo pone adelante como tema, como «El libro lo leí». Cuando un objeto **definido** (con *τον, την, το, τους, τις, τα*) va antes del verbo como tema, se repite con su **pronombre débil**, y ese pronombre no se puede omitir. El pronombre concuerda con el sustantivo griego en género y número: *την πόλη την ξέρω* (la ciudad, femenino), *το πρόβλημα το λύσαμε* (neutro, aunque «el problema» sea masculino), *τους φίλους μου τους βλέπω*.",
+                "r": "Mirá estas dos frases: *Διάβασα το βιβλίο* y *Το βιβλίο το διάβασα*. Dicen lo mismo, pero la segunda habla **del libro**: lo pone adelante como tema, como «El libro lo leí». Cuando un objeto **definido** (con *τον, την, το, τους, τις, τα*) va antes del verbo como tema, se repite con su **pronombre débil**. Si lo sacás, la frase dice otra cosa: *Τον Γιώργο ξέρει η Άννα* (semana 5) remarca, «es a Yorgos al que conoce Anna», y no a otro. El pronombre concuerda con el sustantivo griego en género y número: *την πόλη την ξέρω* (la ciudad, femenino), *το πρόβλημα το λύσαμε* (neutro, aunque «el problema» sea masculino), *τους φίλους μου τους βλέπω*.",
                 "table": {"head": ["Objeto adelante", "Pronombre", "Ejemplo"], "rows": [
                     ["τον Νίκο", "τον", "Τον Νίκο τον ξέρω από παιδί."],
                     ["τη Μαρία", "την", "Τη Μαρία την είδα χθες."],
@@ -51,7 +51,7 @@ WEEK = {
                 "warn": "Dos errores típicos. Uno: ponerle a la persona la «a» del castellano: *Στη Μαρία την ξέρω* está mal; el objeto directo no lleva preposición: *Τη Μαρία την ξέρω*. Dos: elegir el pronombre por el género castellano: «el problema lo resolvimos» es *Το πρόβλημα το λύσαμε*, con *το*, porque *πρόβλημα* es neutro.",
                 "tip": "Lo que ponés adelante es *το θέμα* de la frase, aquello de lo que hablás. *θέμα* viene de un verbo antiguo que quería decir «poner»: el tema es «lo puesto», y de la misma raíz salen «tesis» y «síntesis» (lo puesto junto).",
                 "more": [
-                    "Si el objeto va adelante para **contrastar**, con la voz fuerte, no se repite: *ΤΗ ΜΑΡΙΑ είδα, όχι την Ελένη* («A MARÍA vi, no a Eleni»). Tampoco se repite un objeto indefinido: *Ένα βιβλίο αγόρασα, όχι δύο*. Para empezar, quedate con la regla de arriba: tema adelante, pronombre al lado.",
+                    "Si el objeto va adelante para **contrastar**, con la voz fuerte, no se repite, como en la semana 5: *ΤΗ ΜΑΡΙΑ είδα, όχι την Ελένη* («A MARÍA vi, no a Eleni»). Tampoco se repite un objeto indefinido: *Ένα βιβλίο αγόρασα, όχι δύο*. Para empezar, quedate con la regla de arriba: tema adelante, pronombre al lado.",
                 ],
                 "q": [
                     q("«A Nikos lo conozco» es…", "Τον Νίκο τον ξέρω.", ["Τον Νίκο τον ξέρω.", "Στον Νίκο τον ξέρω.", "Ο Νίκος τον ξέρω."],

@@ -54,7 +54,8 @@ WEEK = {
                 "q": [
                     q("«Del Estado» es…", "του κράτους", ["του κράτους", "του κράτος", "της κράτους"],
                       why="Los neutros en *-ος* hacen el genitivo en *-ους*, y el artículo es *του*."),
-                    q("El plural de *το έθνος* es…", "τα έθνη", ["τα έθνη", "οι έθνη", "τα έθνος"]),
+                    q("El plural de *το έθνος* es…", "τα έθνη", ["τα έθνη", "οι έθνη", "τα έθνος"],
+                      why="Neutro en *-ος*: el plural lleva *τα* y termina en *-η*, *τα έθνη*."),
                     q("¿Qué género tiene *το μέγεθος* (el tamaño)?", "neutro", ["neutro", "masculino", "femenino"],
                       why="Lleva *το*: es neutro, aunque termine en *-ος* como *ο δρόμος*."),
                 ],
@@ -268,7 +269,7 @@ WEEK = {
         ch(0, "Elegí el artículo.", "___ κράτος πληρώνει τους δασκάλους.", "Το", ["Το", "Ο", "Η"], "*κράτος* es uno de los neutros en -ος: *το κράτος*. En castellano «el Estado» es masculino, y la -ος tienta a poner *ο*."),
         ch(0, "Elegí el genitivo.", "Η Βουλή είναι μέρος του ___. (το κράτος)", "κράτους", ["κράτους", "κράτη", "κράτος"], "Los neutros en -ος hacen el genitivo en -ους: *του κράτους*. *κράτου* sería el genitivo de un masculino como *δρόμος*, y *κράτος* es el nominativo."),
         ch(0, "Elegí el plural.", "Στην Ευρώπη υπάρχουν πολλά ___. (το έθνος)", "έθνη", ["έθνη", "έθνος", "εθνών"], "El plural de los neutros en -ος termina en -η: *τα έθνη*. *-οι* es de los masculinos y *-α*, de los neutros en -ο."),
-        ch(0, "Elegí la forma con el acento en su lugar.", "Η λύση του ___ δεν είναι εύκολη. (το πρόβλημα)", "προβλήματος", ["προβλήματος", "πρόβληματος", "προβλήματου"], "El genitivo de -μα suma una sílaba (-ματος) y el acento no puede quedar cuatro sílabas atrás: *προβλήματος*."),
+        ch(0, "Elegí el genitivo.", "Η λύση του ___ δεν είναι εύκολη. (το πρόβλημα)", "προβλήματος", ["προβλήματος", "προβλήματα", "προβλημάτων"], "El genitivo de -μα suma una sílaba (-ματος) y el acento no puede quedar cuatro sílabas atrás: *προβλήματος*."),
         ch(0, "Elegí el genitivo plural.", "Τα προβλήματα των μεγάλων ___ είναι ίδια παντού. (η πόλη)", "πόλεων", ["πόλεων", "πόλεις", "πόλης"], "Después de *των* va el genitivo plural: *των πόλεων*. *πόλεις* es nominativo o acusativo plural y *πόλης*, genitivo singular."),
         li(0, "του κράτους", ["του κράτους", "τα κράτη", "το κράτος"], "*του κράτους*: el genitivo, con -ους al final. *τα κράτη* es el plural y *το κράτος*, el nominativo."),
         cz(0, GEN, "Η διοίκηση του ___ είναι στην Αθήνα. (το κράτος)", "κράτους", note="Neutro en -ος: genitivo en -ους, *του κράτους*. No *του κράτου*: esa es la terminación de los masculinos."),

@@ -175,9 +175,18 @@
   ("ο η το οι τα τον την του της των τους τις ένας μία μια ένα έναν ενός μιας " +
    "εγώ εσύ αυτός αυτή αυτό εμείς εσείς αυτοί αυτές αυτά με σε μου σου μας σας " +
    "είμαι είσαι είναι είμαστε είστε έχω έχεις έχει έχουμε έχετε έχουν δεν μην να θα")
-    .split(" ").forEach(function (w) { CLOSED[w] = 1; });
-  // What is left after the common stem when the difference is an ending.
-  var ENDING = /^(|ς|ν|ω|ώ|ει|εις|α|ας|ες|ε|η|ης|ο|ος|ου|οι|ων|ους|ουμε|ετε|ουν|άω|άς|άει|άμε|άτε|άνε|αμε|ατε|αν|ι|ια)$/;
+    .split(" ").forEach(function (w) { CLOSED[sigma(w)] = 1; });
+  // What is left after the common stem when the difference is an ending:
+  // without accents and with σ for ς (grade.norm has already changed it).
+  var ENDING = /^(|σ|ν|ω|ει|εισ|α|ασ|εσ|ε|η|ησ|ο|οσ|ου|οι|ων|ουσ|ουμε|ετε|ουν|ουνε|ειτε|αω|αει|αμε|ατε|ανε|αν|ι|ια|ιου|ιων|εισα|ομαι|εσαι|εται|ομαστε|εστε|ονται|ουμαι|εισαι|ειται|ουνται)$/;
+  function sola(w) { return sigma(w).replace(/^[«»"'(]+|[«»"'(),.;:!·…]+$/g, ""); }
+  function sigma(w) { return String(w).replace(/ς/g, "σ"); }
+  // no accents, and the two spellings of a word as one (αδελφός / αδερφός,
+  // φθηνός / φτηνός, χθες / χτες, επτά / εφτά, συγγνώμη / συγνώμη)
+  function llana(w) {
+    return sigma(w).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/(.)\1/g, "$1")
+      .replace(/αδερφ/, "αδελφ").replace(/φτην/, "φθην").replace(/^χτε/, "χθε").replace(/εφτα/, "επτα").replace(/οχτ/, "οκτ").replace(/^κι$/, "και");
+  }
 
   /* ------------------------------------------------------ el color del género */
 
@@ -331,16 +340,26 @@
 
     /* Corrección (engine.js grade).  El acento cuenta (πότε ≠ ποτέ): el que
        falta es «casi»; uno en otra sílaba es otra palabra (strictMarks).
-       Las mayúsculas no cuentan.  La sigma final (ς) y la otra (σ) son la
-       misma letra, y el signo de pregunta griego (;) vale como «?». */
+       Las mayúsculas no cuentan.  Poner o sacar la -ς o la -ν del final, o
+       cambiar la terminación, es gramática (el caso), nunca un error de
+       tipeo (typoIsGrammar).  La sigma final (ς) y la otra (σ) son la misma
+       letra, y el signo de pregunta griego (;) vale como «?». */
     grade: {
       strictMarks: true, graveIsGrammar: false, hyphen: false,
       norm: function (s) { return s.replace(/ς/g, "σ").replace(/\u037e/g, ";").replace(/\?/g, ";").replace(/\u00b5/g, "μ"); },
       typoIsGrammar: function (given, want) {
+        given = sola(given); want = sola(want);
         if (CLOSED[given] || CLOSED[want]) return true;
+        given = llana(given); want = llana(want);
+        if (given === want) return false;                            // only the accent
+        // the case is the last letter: άντρας / άντρα, χυμός / χυμό, τον / το
+        if (/^[σν]$/.test(given.slice(want.length)) && given.indexOf(want) === 0) return true;
+        if (/^[σν]$/.test(want.slice(given.length)) && want.indexOf(given) === 0) return true;
         var i = 0;
         while (i < given.length && i < want.length && given[i] === want[i]) i++;
-        return i >= 3 && ENDING.test(given.slice(i)) && ENDING.test(want.slice(i));
+        // and back, for the endings that begin the same: γιατρ-ός / γιατρ-ούς
+        for (; i >= 3; i--) if (ENDING.test(given.slice(i)) && ENDING.test(want.slice(i))) return true;
+        return false;
       }
     },
 

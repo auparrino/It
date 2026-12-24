@@ -408,13 +408,13 @@ WEEK = {
                 "δωμάτιό": "habitación (το δωμάτιο; con μου suma un segundo acento)",
             },
             "questions": [
-                ["¿Dónde estaba el celular?", ["debajo de la cama", "en la taberna", "en el colectivo"], "debajo de la cama"],
+                ["¿Dónde lo buscó primero?", ["en el bolso", "en los bolsillos", "en la cocina"], "en el bolso"],
                 ["¿Cómo lo encontró?", ["la hermana lo llamó y lo oyeron sonar", "María se lo llevó a la casa", "lo vio al lado de la billetera"], "la hermana lo llamó y lo oyeron sonar"],
                 ["Además de las llaves, ¿qué tenía en los bolsillos?", ["la billetera", "los anteojos", "el boleto del colectivo"], "la billetera"],
             ],
             "vf": [
                 ["Το κινητό ήταν κάτω από το κρεβάτι.", "σωστό"],
-                ["Το κινητό ήταν στην ταβέρνα.", "λάθος"],
+                ["Τα δύο κλειδιά ήταν μέσα στην τσάντα.", "λάθος"],
                 ["Η Μαρία μένει κοντά στην πλατεία.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los aoristos de los verbos nuevos de esta semana",

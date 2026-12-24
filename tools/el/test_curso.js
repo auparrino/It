@@ -133,6 +133,29 @@ ok(Engine.grade("Γεια σου", it4) === "sbagliato", "media oración no vale
 ok(Engine.grade("ποτέ", { answer: "πότε", accept: ["πότε"] }) === "sbagliato", "πότε / ποτέ: otra palabra");
 ok(Engine.grade("kalimera", it1) === "sbagliato", "en letras latinas: mal");
 
+// The case is the last letter: with a -ς or a -ν too many or too few, or with
+// another ending, the answer is wrong, never «casi, un detalle» (rules.js,
+// typoIsGrammar).
+[["τον άντρας", "τον άντρα"], ["Ξέρω τον Κώστας", "Ξέρω τον Κώστα"], ["Ο χυμό είναι καλός", "Ο χυμός είναι καλός"], ["Ξέρω του δρόμο", "Ξέρω τον δρόμο"],
+ ["το σπίτι της Μαρία", "το σπίτι της Μαρίας"], ["Μιλάμε με τους γιατρός", "Μιλάμε με τους γιατρούς"], ["Η Μαρία σηκώνομαι νωρίς", "Η Μαρία σηκώνεται νωρίς"]]
+  .forEach(function (x) { ok(Engine.grade(x[0], { answer: x[1], accept: [x[1]] }) === "sbagliato", "«" + x[0] + "» por «" + x[1] + "»: es el caso, no un tipeo"); });
+ok(Engine.grade("Ξέρω καλά τον δρόμμο", { answer: "Ξέρω καλά τον δρόμο", accept: ["Ξέρω καλά τον δρόμο"] }) === "quasi", "una letra de más adentro sigue siendo un tipeo");
+var casi = [];
+course.items.forEach(function (it) {
+  if (["translate", "typed", "cloze", "fixerr", "dictation"].indexOf(it.type) < 0) return;
+  var ws = it.answer.split(" "), uno = { answer: it.answer, accept: [it.answer] };
+  ws.forEach(function (w, k) {
+    var m = w.match(/^([\u0370-\u03ff]+)([^\u0370-\u03ff]*)$/);
+    if (!m || /^κ[ια]ι?$/i.test(m[1])) return;
+    (/[ςν]$/.test(m[1]) ? [m[1].slice(0, -1)] : /[αεηιουωάέήίόύώ]$/.test(m[1]) ? [m[1] + "ς", m[1] + "ν"] : []).forEach(function (f) {
+      if (!f) return;
+      var g = ws.slice(); g[k] = f + m[2];
+      if (Engine.grade(g.join(" "), uno) === "quasi") casi.push(it.id + " «" + g.join(" ") + "»");
+    });
+  });
+});
+ok(!casi.length, casi.length + " respuestas con la -ς o la -ν del final mal pasan por un tipeo: " + casi.slice(0, 6).join(" · "));
+
 /* ------------------------------------------------ cómo suena */
 var snd = LANG.rules.sound.of;
 [["καλημέρα", "kaliméra"], ["ευχαριστώ", "efjaristó"], ["γεια", "ya"], ["ναι", "ne"], ["όχι", "óji"], ["αυτός", "aftós"],

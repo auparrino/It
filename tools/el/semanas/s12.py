@@ -48,7 +48,7 @@ WEEK = {
                 "tip": "Si sabés decir *θέλω να…*, ya sabés el futuro: sacá *θέλω να* y poné *θα*. *Θέλω να γράψω* → *θα γράψω*.",
                 "q": [
                     q("¿Cómo se dice «voy a comprar»?", "θα αγοράσω", ["θα αγοράσω", "πάω αγοράσω", "να αγοράσω"],
-                      why="El futuro es *θα* y el verbo en aoristo; ni *πάω* ni *να*."),
+                      why="El futuro es *θα* y el mismo tema que después de *να*; ni *πάω* ni *να*."),
                     q("En el futuro, ¿qué cambia según la persona?", "la terminación del verbo", ["la terminación del verbo", "la palabrita del futuro", "no cambia nada"],
                       why="*θα* es siempre igual; lo que dice quién es la terminación: *-ω, -εις, -ει…*"),
                     q("«Vamos a escribir» es…", "θα γράψουμε", ["θα γράψουμε", "θα γράψουν", "θα γράψω"],
@@ -328,7 +328,7 @@ WEEK = {
         di(1, "Τον Αύγουστο κάνει ζέστη.", note="*Αύγουστο* se escribe con αυ (suena «av») y *ζέστη* termina en η."),
         # parte 2 — planes de viaje (40-52) y repaso (53-56)
         ch(2, "¿Qué significa?", "Το πλοίο φεύγει στις έξι.", "El barco sale a las seis.", ["El barco sale a las seis.", "El barco llega a las seis.", "El barco vuelve a las seis."], "*φεύγω* es irse, salir. «Volver» es *γυρίζω*."),
-        ch(2, "Elegí el futuro de *φεύγω*.", "Μεθαύριο εμείς ___ για την Κρήτη.", "θα φύγουμε", ["θα φύγουμε", "θα φεύξουμε", "θα φύγουν"], "*φεύγω* tiene tema irregular: *φύγω*. Nosotros: *θα φύγουμε*."),
+        ch(2, "Elegí el futuro de *φεύγω*.", "Μεθαύριο εμείς ___ για την Κρήτη.", "θα φύγουμε", ["θα φύγουμε", "θα φύγετε", "θα φύγουν"], "*φεύγω* tiene tema irregular: *φύγω*. Nosotros: *θα φύγουμε*."),
         ch(2, "¿Qué significa?", "Του χρόνου θα ταξιδέψουμε στην Αργεντινή.", "El año que viene vamos a viajar a la Argentina.", ["El año que viene vamos a viajar a la Argentina.", "Este año vamos a viajar a la Argentina.", "Todos los años viajamos a la Argentina."], "*του χρόνου* es una fórmula fija: «el año que viene»."),
         ch(2, "Elegí.", "Η βαλίτσα είναι ___.", "έτοιμη", ["έτοιμη", "έτοιμος", "έτοιμο"], "*η βαλίτσα* es femenino: el adjetivo concuerda, *έτοιμη*."),
         cz(2, FUT, "Πότε ___ από τις διακοπές; (γυρίζω, εσείς)", "θα γυρίσετε", note="*γυρίζω* → *γυρίσω*, como *αγοράζω* → *αγοράσω*. Ustedes: *θα γυρίσετε*."),

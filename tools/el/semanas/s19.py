@@ -305,8 +305,8 @@ WEEK = {
         # parte 0 — el aoristo en -θηκα y γεννήθηκα (1-16)
         ch(0, "¿Qué significa?", "Σήμερα σηκώθηκα αργά.", "Hoy me levanté tarde.", ["Hoy me levanté tarde.", "Hoy me levanto tarde.", "Hoy me voy a levantar tarde."], "*σηκώθηκα* es el aoristo de *σηκώνομαι*: el -μαι se fue y entró -θηκα. «Me levanto» es *σηκώνομαι*."),
         ch(0, "¿Cuál es el aoristo?", "σηκώνομαι (εγώ, χθες)", "σηκώθηκα", ["σηκώθηκα", "σηκωθώ", "σηκώνεται"], "El acento va en la antepenúltima, *σηκώθηκα*, y la terminación es la -α del aoristo: en el pasado no queda nada del -μαι."),
-        ch(0, "Elegí.", "Χθες το βράδυ εμείς ___ νωρίς. (κοιμάμαι)", "κοιμηθήκαμε", ["κοιμηθήκαμε", "κοιμήθηκαμε", "κοιμήθηκαν"], "En «nosotros» hay una sílaba más y el acento se corre para quedar en la antepenúltima: *κοιμηθήκαμε*. *κοιμήθηκαν* es «ellos»."),
-        ch(0, "¿Con θ o con στ?", "χρειάζομαι → ___", "χρειάστηκα", ["χρειάστηκα", "χρειάθηκα", "χρειάζεται"], "Los verbos en *-ζομαι* hacen el aoristo con στ: *χρειάστηκα*, como *ετοιμάστηκα* y *κουράστηκα*."),
+        ch(0, "Elegí.", "Χθες το βράδυ εμείς ___ νωρίς. (κοιμάμαι)", "κοιμηθήκαμε", ["κοιμηθήκαμε", "κοιμηθήκατε", "κοιμήθηκαν"], "En «nosotros» hay una sílaba más y el acento se corre para quedar en la antepenúltima: *κοιμηθήκαμε*. *κοιμήθηκαν* es «ellos»."),
+        ch(0, "Elegí el aoristo (εγώ, χθες).", "χρειάζομαι → ___", "χρειάστηκα", ["χρειάστηκα", "χρειαστώ", "χρειάζεται"], "Los verbos en *-ζομαι* hacen el aoristo con στ: *χρειάστηκα*, como *ετοιμάστηκα* y *κουράστηκα*."),
         ch(0, "Elegí.", "Ο Νίκος και η Άννα ___ πέρσι. (παντρεύομαι)", "παντρεύτηκαν", ["παντρεύτηκαν", "παντρεύτηκε", "παντρευτήκαμε"], "Son dos, «ellos»: *παντρεύτηκαν*. En castellano «se casaron» lleva «se»; en griego el aoristo no lleva nada delante."),
         li(0, "θυμήθηκα", ["θυμήθηκα", "θυμήθηκε", "φοβήθηκα"], "*θυμήθηκα*: me acordé. La -α final es la de «yo»; *θυμήθηκε* es «él, ella»."),
         cz(0, AOR, "Το πρωί ___ γρήγορα και έφυγα. (ντύνομαι, εγώ)", "ντύθηκα", note="*ντύνομαι* → *ντύθηκα*: se va la ν del presente y entra -θηκα."),
@@ -324,7 +324,7 @@ WEEK = {
         ch(1, "¿Qué significa?", "Τι έγινε;", "¿Qué pasó?", ["¿Qué pasó?", "¿Qué hiciste?", "¿Qué es eso?"], "*έγινε* es la tercera persona de *έγινα*: «pasó», «ocurrió». «¿Qué hiciste?» es *Τι έκανες;*"),
         ch(1, "Elegí.", "Μπήκα στο λεωφορείο και ___ δίπλα στο παράθυρο. (κάθομαι)", "κάθισα", ["κάθισα", "κάθεται", "καθίσω"], "*κάθομαι* no lleva -θηκα: hace *κάθισα*, como un verbo común."),
         ch(1, "Te presentan a alguien. ¿Qué decís?", "– Από εδώ ο Κώστας. – ___!", "Χάρηκα", ["Χάρηκα", "Χάρισα", "Φάνηκα"], "*Χάρηκα!* es el aoristo de *χαίρομαι*: «me alegré», el «encantado» griego. *χάρισα* es «regalé», de *χαρίζω*."),
-        ch(1, "Elegí.", "Χθες το βράδυ εμείς ___ σε ένα πάρτι. (βρίσκομαι)", "βρεθήκαμε", ["βρεθήκαμε", "βρέθηκαμε", "βρέθηκαν"], "*βρίσκομαι* → *βρέθηκα*; en «nosotros» el acento se corre: *βρεθήκαμε*. *βρέθηκαν* es «ellos»."),
+        ch(1, "Elegí.", "Χθες το βράδυ εμείς ___ σε ένα πάρτι. (βρίσκομαι)", "βρεθήκαμε", ["βρεθήκαμε", "βρεθήκατε", "βρέθηκαν"], "*βρίσκομαι* → *βρέθηκα*; en «nosotros» el acento se corre: *βρεθήκαμε*. *βρέθηκαν* es «ellos»."),
         ch(1, "¿Qué significa?", "Η Ελένη φάνηκε κουρασμένη.", "Eleni pareció cansada.", ["Eleni pareció cansada.", "Eleni se cansó mucho.", "Eleni se alegró mucho."], "*φάνηκε* es el aoristo de *φαίνομαι* (parecer, verse). «Se cansó» sería *κουράστηκε*, y «se alegró», *χάρηκε*."),
         li(1, "χάρηκα", ["χάρηκα", "χάρισα", "φάνηκα"], "*χάρηκα* «járika»: me alegré. *χάρισα* «járisa» es «regalé»."),
         cz(1, AOR, "Ο Γιώργος ___ γιατρός το 2015. (γίνομαι)", "έγινε", note="*γίνομαι* → *έγινα*; «él»: *έγινε*. La profesión va sin artículo."),
@@ -398,7 +398,7 @@ WEEK = {
             ],
             "vf": [
                 ["Ο Σωκράτης πολέμησε ως στρατιώτης στην Ποτίδαια.", "σωστό"],
-                ["Ο Σωκράτης έγραψε τρία βιβλία.", "λάθος"],
+                ["Ο Σωκράτης πήρε χρήματα από τους νέους.", "λάθος"],
                 ["Η Ξανθίππη γεννήθηκε στην Αθήνα.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los aoristos de los verbos en -μαι (los que terminan en -ηκε, y dos formas de γίνομαι)", "targets": ["γεννήθηκε", "έγινε", "στάθηκε", "σκέφτηκε", "προσευχήθηκε", "παντρεύτηκε", "έγιναν", "δέχτηκε"]},
@@ -436,7 +436,7 @@ WEEK = {
                 ["¿De qué se olvidó a la tarde?", ["De la clase de griego.", "De la cita en el banco.", "De llamar a Anna."], "De la clase de griego."],
             ],
             "vf": [
-                ["Το πρωί η ουρά στην τράπεζα ήταν μεγάλη.", "σωστό"],
+                ["Έφτασε στην τράπεζα μετά τις εννέα.", "σωστό"],
                 ["Το πρωί ήπιε έναν καφέ στο σπίτι.", "λάθος"],
                 ["Η Άννα είναι η δασκάλα των ελληνικών.", "δεν αναφέρεται"],
             ],

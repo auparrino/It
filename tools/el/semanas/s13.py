@@ -326,7 +326,7 @@ WEEK = {
         ch(0, "¿Cuál es el aoristo?", "αγοράζω (εγώ, χθες)", "αγόρασα", ["αγόρασα", "αγοράζω", "αγοράσω"], "El acento sube a la antepenúltima: *αγόρασα*. *αγοράσω* es el tema de *να* y *θα*."),
         ch(0, "Elegí el aoristo.", "Χθες ο Νίκος ___ πολύ. (δουλεύω)", "δούλεψε", ["δούλεψε", "δούλεψα", "δουλέψει"], "*δουλεύω* → *δούλεψα*; «él» termina en -ε: *δούλεψε*. *δουλέψει* es la forma que va con *θα*."),
         ch(0, "¿Con έ- o sin έ-?", "Η Άννα ___ στη μητέρα της. (γράφω)", "έγραψε", ["έγραψε", "γράψε", "έγραψα"], "Con dos sílabas hace falta el aumento para llevar el acento: *έγραψε*. *έγραψα* es «yo»."),
-        ch(0, "¿Con έ- o sin έ-?", "Χθες εμείς ___ στην πλατεία. (παίζω)", "παίξαμε", ["παίξαμε", "έπαιξαμε", "παίξουμε"], "*παίξαμε* ya tiene tres sílabas: el aumento no hace falta y se cae. *έπαιξα*, pero *παίξαμε*."),
+        ch(0, "Elegí el aoristo.", "Χθες εμείς ___ στην πλατεία. (παίζω)", "παίξαμε", ["παίξαμε", "έπαιξαν", "παίξουμε"], "*παίξαμε* ya tiene tres sílabas: el aumento no hace falta y se cae. *έπαιξα*, pero *παίξαμε*. *έπαιξαν* es «ellos»."),
         li(0, "έγραψα", ["έγραψα", "έγραψε", "γράψαμε"], "*έγραψα*: escribí. La -α final es la de «yo»; *έγραψε* es «él, ella»."),
         cz(0, AOR, "Χθες ___ ένα βιβλίο. (διαβάζω, εγώ)", "διάβασα", note="*διαβάζω* → *θα διαβάσω* → *διάβασα*: el acento sube a la antepenúltima."),
         cz(0, AOR, "Το πρωί η Ελένη ___ το παράθυρο. (ανοίγω)", "άνοιξε", note="*ανοίγω* → *άνοιξα*, con ξ. «Ella»: *άνοιξε*. Empieza con vocal y no necesita aumento."),
@@ -341,7 +341,7 @@ WEEK = {
         # parte 1 — los irregulares, ήμουν y είχα (17-34)
         ch(1, "¿De qué verbo es?", "πήγα", "πάω (ir)", ["πάω (ir)", "παίρνω (tomar)", "παίζω (jugar)"], "*πάω* → *πήγα* (fui). El aoristo de *παίρνω* es *πήρα*, con ρ."),
         ch(1, "¿Qué significa?", "Ήπιαμε έναν καφέ.", "Tomamos un café.", ["Tomamos un café.", "Pedimos un café.", "Vamos a tomar un café."], "*ήπιαμε* es el aoristo de *πίνω*: tomamos. «Vamos a tomar» sería *θα πιούμε*."),
-        ch(1, "Elegí.", "Χθες το βράδυ εμείς ___ ψάρι. (τρώω)", "φάγαμε", ["φάγαμε", "έφαγαμε", "φάμε"], "*έφαγα*, pero en «nosotros» el aumento se cae: *φάγαμε*. *φάμε* es la forma de *θα* y *να*."),
+        ch(1, "Elegí.", "Χθες το βράδυ εμείς ___ ψάρι. (τρώω)", "φάγαμε", ["φάγαμε", "έφαγαν", "φάμε"], "*έφαγα*, pero en «nosotros» el aumento se cae: *φάγαμε*. *φάμε* es la forma de *θα* y *να*."),
         ch(1, "Elegí.", "Η Μαρία ___ χθες από τη Θεσσαλονίκη. (έρχομαι)", "ήρθε", ["ήρθε", "ήρθα", "έρθει"], "*έρχομαι* → *ήρθα*; «ella»: *ήρθε*. *έρθει* es la forma que va con *θα*."),
         ch(1, "Elegí.", "Πού ___ χθες, Νίκο; (είμαι)", "ήσουν", ["ήσουν", "ήταν", "ήμουν"], "Le hablás a Nikos, de vos: *ήσουν*. *ήμουν* es «yo» y *ήταν*, «él»."),
         ch(1, "¿Qué significa?", "Δεν είχαμε εισιτήρια.", "No teníamos pasajes.", ["No teníamos pasajes.", "No vimos los pasajes.", "No tenemos pasajes."], "*είχαμε*, con χ, es de *έχω*: teníamos. «Vimos» sería *είδαμε*, con δ."),

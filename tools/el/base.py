@@ -19,15 +19,14 @@ _PALABRAS = [("μία", "μια"), ("δύο", "δυο"), ("επτά", "εφτά"
 # … y raíces (αδελφός / αδερφός, αδέλφια / αδέρφια, φθηνός / φτηνός, en todas sus formas)
 _RAICES = [("αδελφ", "αδερφ"), ("αδέλφ", "αδέρφ"), ("φθην", "φτην"), ("φθήν", "φτήν")]
 
-# La ν final de τον, την, έναν, στον, στην, δεν, μην: se conserva delante de
-# vocal y de κ, π, τ, ξ, ψ (y μπ, ντ, γκ, τσ, τζ); delante de las demás
-# consonantes valen las dos formas.
-_CON_NU = {"τον": "το", "την": "τη", "έναν": "ένα", "στον": "στο", "στην": "στη", "δεν": "δε", "μην": "μη"}
+# La ν final de την, στην, δεν, μην: se conserva delante de vocal y de κ, π,
+# τ, ξ, ψ (y μπ, ντ, γκ, τσ, τζ); delante de las demás consonantes valen las
+# dos formas.  El masculino (τον, έναν, στον) no la pierde nunca: es lo que lo
+# separa del neutro, y es lo que enseña la lección 5; «ένα χυμό» no vale en
+# ninguna parte del curso.
+_CON_NU = {"την": "τη", "στην": "στη", "δεν": "δε", "μην": "μη"}
 _SIN_NU = {"τη": "την", "στη": "στην", "δε": "δεν", "μη": "μην"}      # το, ένα y στο también son neutros: no se tocan
 _CAE = "βδζθλρσφχ"                                                   # γ, μ, ν: según la letra que siga (γκ, μπ, ντ)
-# «τον» delante de un verbo es el pronombre («Τον λένε Νίκο», «τον ξέρω») y
-# no pierde nunca la ν
-_VERBO = re.compile(r"^(?:λένε|ξέρ|βλέπ|είδ|δ(?:ω|εις|ει|ούμε|είτε|ουν)$|ρωτ|θυμ|φοβ|θέλ|περιμέν|αγαπ|βοηθ|πήρ|βρήκ|βρίσκ|έχ|είχ|άκου|ακού)")
 
 
 def nu_cae(palabra):
@@ -51,7 +50,7 @@ def _nu(texto):
         w, sig = m.group(1), m.group(2)
         low = w.lower()
         otra = None
-        if low in _CON_NU and nu_cae(sig) and not (low == "τον" and _VERBO.match(sig.lower())):
+        if low in _CON_NU and nu_cae(sig):
             otra = _CON_NU[low]
         elif low in _SIN_NU and nu_cae(sig):
             otra = _SIN_NU[low]
@@ -133,10 +132,7 @@ def _acc_hueco(stem, answer, accept):
             for v in var(a + cola):
                 if v.endswith(cola) and v[:-len(cola)] not in acc:
                     acc.append(v[:-len(cola)])
-    # el hueco es el artículo masculino mismo: «το δρόμο», «ένα χυμό» se oyen,
-    # pero ahí se mide justo eso (y το, ένα, στο son el neutro)
-    solo = {"τον": "το", "έναν": "ένα", "στον": "στο"}.get(answer.lower())
-    return [a for a in acc if a.lower() != solo] if solo else acc
+    return acc
 
 
 def ch(part, prompt, stem, answer, options, note=""):

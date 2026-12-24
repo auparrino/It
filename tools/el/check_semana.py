@@ -10,9 +10,10 @@ Lo propio del griego:
     el segundo acento de «το όνομά μου»);
   - la sigma final es ς y la de adentro σ; la pregunta termina en «;», no «?»;
   - nada de griego politónico;
-  - la ν final (τον, την, έναν, στον, στην, δεν, μην): delante de vocal y de
-    κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ no se acepta la forma sin ν; delante de
-    las demás consonantes se aceptan las dos (base.var) y ninguna es distractor;
+  - la ν final (την, στην, δεν, μην): delante de vocal y de κ, π, τ, ξ, ψ, μπ,
+    ντ, γκ, τσ, τζ no se acepta la forma sin ν; delante de las demás
+    consonantes se aceptan las dos (base.var) y ninguna es distractor; el
+    masculino (τον, έναν, στον) la lleva siempre;
   - un distractor no puede ser una variante tolerada de su respuesta
     (αδελφός / αδερφός, μία / μια…);
   - en las semanas 1 a 4, cada «cómo suena» escrito a mano al lado de una
@@ -335,6 +336,14 @@ def check(w, errs, warns=None):
         if it["type"] == "dictation" and SPANISH.search(it["stem"]):
             bad("%s: dictado que no es en griego" % t)
         if it["type"] in ("translate", "typed", "cloze", "fixerr", "dictation"):
+            # el masculino sin ν no vale en ningún lado: si «ένα χυμό» está mal en
+            # un hueco, no puede estar bien en la traducción de al lado
+            con = set(it.get("accept", []))
+            for a in sorted(con):
+                for neutro, masc in (("το", "τον"), ("στο", "στον"), ("ένα", "έναν")):
+                    for f, g in ((neutro, masc), (neutro.capitalize(), masc.capitalize())):
+                        if re.sub(r"(?<![\u0370-\u03ff])%s(?![\u0370-\u03ff])" % f, g, a, count=1) in con - {a}:
+                            bad("%s: acepta «%s» y «%s»: el masculino lleva siempre la ν" % (t, a, g))
             for a in it.get("accept", []):
                 if SPANISH.search(a):
                     bad("%s: respuesta escrita con letras latinas %r" % (t, a))

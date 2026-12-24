@@ -266,9 +266,9 @@ WEEK = {
         # parte 0 — los verbos en -ομαι (1-18)
         ch(0, "¿Qué significa?", "σηκώνομαι", "me levanto", ["me levanto", "levanto (algo)", "se levanta"], "La terminación *-ομαι* ya dice «me»: no hay un pronombre aparte."),
         ch(0, "¿Quién lo hace?", "ντύνεσαι", "vos (εσύ)", ["vos (εσύ)", "yo (εγώ)", "él o ella (αυτός, αυτή)"], "*-εσαι* es la terminación de «vos»: *ντύνεσαι*, te vestís."),
-        ch(0, FORMA, "Εμείς ___ στις επτά.", "σηκωνόμαστε", ["σηκωνόμαστε", "σηκώνομαστε", "σηκώνονται"], "En «nosotros» el acento baja una sílaba: *σηκωνόμαστε*."),
+        ch(0, FORMA, "Εμείς ___ στις επτά.", "σηκωνόμαστε", ["σηκωνόμαστε", "σηκώνεστε", "σηκώνονται"], "En «nosotros» el acento baja una sílaba: *σηκωνόμαστε*."),
         ch(0, FORMA, "Τα παιδιά ___ στις οκτώ.", "σηκώνονται", ["σηκώνονται", "σηκώνεται", "σηκώνεστε"], "*Τα παιδιά* son «ellos»: *σηκώνονται*."),
-        ch(0, FORMA, "Η Μαρία ___ από τη δουλειά στις έξι.", "έρχεται", ["έρχεται", "έρχομαι", "έρχει"], "*Έρχομαι* no tiene forma en -ω: «ella viene» es *έρχεται*."),
+        ch(0, FORMA, "Η Μαρία ___ από τη δουλειά στις έξι.", "έρχεται", ["έρχεται", "έρχομαι", "έρχονται"], "*Έρχομαι* no tiene forma en -ω: «ella viene» es *έρχεται*."),
         ch(0, "¿Cómo se dice?", "«Necesito un café.»", "Χρειάζομαι έναν καφέ.", ["Χρειάζομαι έναν καφέ.", "Χρειάζομαι ένας καφές.", "Χρειάζεσαι έναν καφέ."], "*Χρειάζομαι* lleva la cosa en acusativo, como *θέλω*: *έναν καφέ*."),
         ch(0, "¿Qué significa?", "Πώς λέγεσαι;", "¿Cómo te llamás?", ["¿Cómo te llamás?", "¿Cómo andás?", "¿Qué decís?"], "*Λέγομαι* es «me llamo»: *Πώς λέγεσαι;* es lo mismo que *Πώς σε λένε;*"),
         li(0, "σηκώνεται", ["σηκώνεται", "σηκώνεσαι", "σηκώνονται"], "*σηκώνεται*: se levanta (él o ella)."),

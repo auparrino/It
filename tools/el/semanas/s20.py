@@ -388,7 +388,7 @@ WEEK = {
                 "κεφτέδες": "albóndigas (plural de ο κεφτές)",
             },
             "questions": [
-                ["¿Con quién pasaba los veranos?", ["Con sus abuelos", "Con sus padres", "Con sus compañeros de escuela"], "Con sus abuelos"],
+                ["¿Por qué pasaba ahí los veranos?", ["Porque sus padres trabajaban en Atenas", "Porque iba a la escuela del pueblo", "Porque su abuelo estaba enfermo"], "Porque sus padres trabajaban en Atenas"],
                 ["¿Qué hacían los chicos a la noche?", ["Escuchaban las historias del abuelo bajo un árbol", "Nadaban en el mar", "Jugaban a la pelota en el patio"], "Escuchaban las historias del abuelo bajo un árbol"],
                 ["¿Qué hacía la abuela a la mañana?", ["Iba a la verdulería y después cocinaba", "Salía en el bote con el abuelo", "Dormía hasta tarde, como el nieto"], "Iba a la verdulería y después cocinaba"],
             ],

@@ -283,7 +283,7 @@ WEEK = {
         ch(0, "Elegí el pronombre.", "Ο Νίκος; Δεν ___ μιλάω.", "του", ["του", "της", "σου"], "A él: *του μιλάω*. *της* sería a ella y *σου*, a vos."),
         ch(0, "¿Dónde va el pronombre? «No me dice nada.»", "Δεν ___ τίποτα.", "μου λέει", ["μου λέει", "λέει μου", "λέει εγώ"], "Como en castellano, el pronombre va delante del verbo y *δεν* delante de todo: *δεν μου λέει*."),
         ch(0, "Con el nombre: ¿cómo sigue?", "Έδωσα το βιβλίο ___.", "στη Μαρία", ["στη Μαρία", "η Μαρία", "με Μαρία"], "«A María» es *σε* + acusativo: *στη Μαρία*. El nominativo *η Μαρία* sería quien da, no quien recibe."),
-        ch(0, "¿Cuál es el aoristo?", "στέλνω (εγώ, χθες)", "έστειλα", ["έστειλα", "έστελσα", "στείλω"], "*στέλνω* pierde la ν y cambia la vocal: *έστειλα*, con ει. *στείλω* es el tema de *να* y *θα*."),
+        ch(0, "¿Cuál es el aoristo?", "στέλνω (εγώ, χθες)", "έστειλα", ["έστειλα", "στέλνω", "στείλω"], "*στέλνω* pierde la ν y cambia la vocal: *έστειλα*, con ει. *στείλω* es el tema de *να* y *θα*."),
         li(0, "έδωσα", ["έδωσα", "έδειξα", "έδωσε"], "*έδωσα*: di. *έδειξα* es «mostré», y *έδωσε*, con -ε, es «él, ella dio»."),
         cz(0, PRON, "Ο Γιώργος έχει γιορτή και ___ στέλνω μια κάρτα. (a él)", "του", note="«Le mando» a él: *του*. Va delante del verbo, como el «le» castellano."),
         cz(0, PRON, "Παιδιά, τι ___ είπε η μητέρα σας; (a ustedes)", "σας", note="«¿Qué les dijo?»: a ustedes, *σας*. Es la misma forma que el posesivo de *η μητέρα σας*: el lugar dice cuál es cuál."),
@@ -370,11 +370,11 @@ WEEK = {
             },
             "questions": [
                 ["Antes de Solón, ¿qué le pasaba al pobre que no devolvía la plata?", ["El rico lo hacía su esclavo", "Tenía que irse de Atenas", "La ciudad le daba tierra"], "El rico lo hacía su esclavo"],
-                ["¿Qué hizo Solón con la tierra de los ricos?", ["No se la dio a los pobres", "Se la dio a los pobres", "Se la dio a los extranjeros"], "No se la dio a los pobres"],
+                ["¿A quiénes no liberó la ley de Solón?", ["A los esclavos extranjeros", "A los atenienses pobres", "A los que debían mucha plata"], "A los esclavos extranjeros"],
                 ["Según Heródoto, ¿de qué le sirvió a Solón irse diez años?", ["Los atenienses no podían pedirle que cambiara las leyes", "Los ricos no podían cobrarle sus deudas", "Pudo escribir sus poemas tranquilo"], "Los atenienses no podían pedirle que cambiara las leyes"],
             ],
             "vf": [
-                ["Ο Σόλων έσβησε τα χρέη των φτωχών.", "σωστό"],
+                ["Ο Σόλων ήταν και ποιητής.", "σωστό"],
                 ["Ο Σόλων έδωσε τη γη των πλουσίων στους φτωχούς.", "λάθος"],
                 ["Ο Σόλων πήγε με πλοίο στην Αίγυπτο.", "δεν αναφέρεται"],
             ],
@@ -432,7 +432,7 @@ WEEK = {
             ],
             "vf": [
                 ["Η Κατερίνα έχει γιορτή τον Νοέμβριο.", "σωστό"],
-                ["Η Ελένη χρωστάει λεφτά στον Νίκο.", "λάθος"],
+                ["Η Κατερίνα έχει μόνο μία τσάντα.", "λάθος"],
                 ["Η Κατερίνα είναι τριάντα χρονών.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los pronombres débiles en genitivo, cada vez que aparecen (dicen a quién o de quién)",
