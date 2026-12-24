@@ -36,7 +36,7 @@
   }
   function calcoItem(x, rnd) {
     var si = "Se dice así", o = [si].concat(x.otras), a = x.ok ? si : x.otras[x.a];
-    return { id: "calco:" + x.id, src: "calco", type: "choice", topic: "calco", week: x.week, prompt: "«" + x.es + "»: suena bien, ¿pero se dice?", stem: x.s,
+    return { id: "calco:" + x.id, src: "calco", type: "choice", topic: "calco", week: x.week, prompt: "«" + x.es.replace(/\.$/, "") + "»: suena bien, ¿pero se dice?", stem: x.s,
              options: [si].concat(mezcla(x.otras, rnd)), mixed: 1, answer: a, accept: [a], note: x.why, say: x.ok ? x.s : a, of: o.length };
   }
   // Due first, then the week's, then what was not seen, and last what is firm.

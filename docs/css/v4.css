@@ -221,7 +221,7 @@ ul.exs.fic .es { font-size: .92rem; } ul.exs.fic .es .it { font-size: inherit; c
 .pz.ok { color: var(--prim); } .pz.un { background: var(--prim); color: var(--hoja); box-shadow: none; animation: une .34s cubic-bezier(.2, 1.5, .4, 1); }
 @keyframes une { from { transform: scale(.6); opacity: .2; } }
 .text.el p { line-height: 2.15; }
-.el-h { display: inline-flex; gap: 5px; vertical-align: middle; }
+.el-h { display: inline-flex; flex-wrap: wrap; gap: 8px; max-width: 100%; vertical-align: middle; }
 .el-h button { border: 0; border-radius: 10px; min-height: 40px; padding: 4px 13px; font: inherit; font-weight: 700; line-height: 1.2; background: color-mix(in srgb, var(--gri) 14%, transparent); color: var(--gri); }
 .el-h.now button { background: var(--hoja); color: var(--prim); box-shadow: 0 0 0 2px var(--prim), 0 3px 0 1px var(--prim); }
 .el-ok { border: 0; background: color-mix(in srgb, var(--bien) 16%, transparent); color: var(--bien); font: inherit; font-weight: 700; border-radius: 8px; padding: 1px 7px; }
