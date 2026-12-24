@@ -3,6 +3,17 @@
 Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé esto entero, después `CLAUDE.md`
 (las normas mandan) y las secciones 4.0 a 4.4 de `ARQUITECTURA.md`.
 
+## Dónde quedó (24 de diciembre de 2026)
+
+- Todo está en la rama `claude/coherencia-reglas`, versión 4.4.0. **Nada de esto está publicado**: `main` sigue en la 4.2. La rama
+  trae adentro la 4.3 (`claude/elegant-bell-pw8vnf`), así que publicar ésta publica las dos.
+- `docs/` se regeneró en un clon limpio (dos vueltas iguales), el registro está al día y las voces, grabadas.
+- **Lo primero de la próxima sesión:** preguntarle si la publica, en una frase y con lo que cambia. Antes de publicar: traer `main`, `npm test`
+  (o `node tools/lib/correr.js`, dos minutos), `sim_carriera.js` y `smoke_misiones.js` por idioma (lleva unos minutos cada uno; en esta
+  versión todavía no se corrió entero) y, con el pull request, los cuatro trabajos de GitHub en verde.
+- Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
+  escrito alcanza para seguir de a poco.
+
 ## Qué es
 
 Una app web (PWA) para que un hispanohablante aprenda italiano, portugués de Brasil, alemán y griego moderno, 52 semanas
