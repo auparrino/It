@@ -66,6 +66,16 @@ Recorrer las cinco reglas de `CLAUDE.md` contra toda la app, idioma por idioma, 
 - El debate por escrito casi no corrige.
 - Casos y episodios adentro de los hilos (`hilos_data.js`).
 
+## Detalles del núcleo sin resolver
+
+- `lezione.js`, `tableQuestion`: «scrivere → lui» no dice el tiempo cuando las opciones son del mismo verbo (italiano, semanas 24, 30 y 37).
+- `engine.js`: un caso mal puesto puede salir «casi» si otra respuesta aceptada tiene una palabra más o menos (griego, el26-015).
+- `diagnosi.js` elige la primera respuesta aceptada para comparar, y no la más parecida a lo que se escribió (italiano, d06-061).
+- `rivales.js`: en traducciones largas todavía aparece alguna opción que se descarta de vista (alemán: «Ich kann … hast»).
+- La palabra escrita sin su artículo se marca mal sin decir que era solo eso; falta el porqué de un «falso» fallado en las lecturas.
+- `tools/lib/test_opciones.js` falló una vez, mientras se editaba portugués, y nunca más en decenas de corridas: si vuelve, guardar qué ítem fue.
+- La voz sintética de los pares del oído se comprobó por sus fonemas, no escuchándola.
+
 ## Cómo se trabaja acá
 
 - Rama propia; nunca directo a `main`. **Publicar en `main` solo si él lo aprueba en ese momento**: preguntale en una frase, con lo que cambia.
