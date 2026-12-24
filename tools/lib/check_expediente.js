@@ -32,11 +32,11 @@ LISTA.forEach(function (code) {
       ok(c.id === "ex-0" + (i + 1), id + ": los ids van ex-01, ex-02…");
       ok(c.week >= 4 && c.week <= 51 && c.week > last, id + ": semana " + c.week + ", en orden"); last = c.week;
       ok(c.emoji && c.title && c.es && c.intro && c.q, id + ": emoji, title, es, intro y q");
-      ok(c.docs.length >= 5 && c.docs.length <= 7, id + ": " + c.docs.length + " papeles (van de 5 a 7)");
+      ok(c.docs.length >= (c.week < 6 ? 4 : 5) && c.docs.length <= 7, id + ": " + c.docs.length + " papeles (van de 5 a 7; 4 al principio)");
       c.docs.forEach(function (d, k) {
         var dd = id + " papel " + (k + 1), n = d.text.split(/\s+/).length;
         ok(d.tipo && d.text && d.gloss && d.q && d.why, dd + ": tipo, text, gloss, q y why");
-        ok(n >= 18 && n <= 130, dd + ": " + n + " palabras (de 18 a 130)");
+        ok(n >= (c.week < 6 ? 12 : 18) && n <= 130, dd + ": " + n + " palabras (de 18 a 130)");
         ok(d.o.length >= 2 && d.o.length <= 3 && d.a >= 0 && d.a < d.o.length, dd + ": 2 o 3 lecturas y la buena");
         ok(largo(d.o, d.a), dd + ": la buena se nota por larga");
         ok(d.text.indexOf(d.frag) >= 0, dd + ": «" + d.frag + "» no está en el papel");

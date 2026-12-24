@@ -18,6 +18,27 @@
   "use strict";
 
   root.HILOS_DATA = [
+    /* El mismo, de nuevo: van primero (hilo.js). */
+    { id: "de-gramsci", autor: 1, t: "De nuevo, Gramsci", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { it: ["i-12", "c-gramsci"] } },
+    { id: "de-dante", autor: 1, t: "De nuevo, Dante", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { it: ["i-03", "c-dante"] } },
+    { id: "de-maquiavelo", autor: 1, t: "De nuevo, Maquiavelo", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { it: ["i-04", "c-machiavelli"] } },
+    { id: "de-galileo", autor: 1, t: "De nuevo, Galileo", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { it: ["i-06", "c-galileo"] } },
+    { id: "de-garibaldi", autor: 1, t: "De nuevo, Garibaldi", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { it: ["i-09", "c-garibaldi"] } },
+    { id: "de-beccaria", autor: 1, t: "De nuevo, Beccaria", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { it: ["i-05", "c-beccaria"] } },
+    { id: "de-pessoa", autor: 1, t: "De nuevo, Pessoa", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { pt: ["i-01", "c-pessoa"] } },
+    { id: "de-clarice", autor: 1, t: "De nuevo, Clarice Lispector", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { pt: ["c-clarice", "w-41"] } },
+    { id: "de-freire", autor: 1, t: "De nuevo, Paulo Freire", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { pt: ["i-08", "w-29", "c-freire"] } },
+    { id: "de-vieira", autor: 1, t: "De nuevo, El padre Vieira", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { pt: ["i-06", "c-vieira"] } },
+    { id: "de-vargas", autor: 1, t: "De nuevo, Vargas", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { pt: ["i-11", "w-32"] } },
+    { id: "de-holanda", autor: 1, t: "De nuevo, Sérgio Buarque", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { pt: ["w-35", "c-sergio"] } },
+    { id: "de-kant", autor: 1, t: "De nuevo, Kant", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { de: ["w-06", "w-09"] } },
+    { id: "de-benjamin", autor: 1, t: "De nuevo, Walter Benjamin", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { de: ["w-30", "w-49"] } },
+    { id: "de-nietzsche", autor: 1, t: "De nuevo, Nietzsche", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { de: ["w-25", "w-43"] } },
+    { id: "de-wittgenstein", autor: 1, t: "De nuevo, Wittgenstein", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { de: ["w-23", "w-44"] } },
+    { id: "de-socrates", autor: 1, t: "De nuevo, Sócrates", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { el: ["w-03", "w-19", "w-21", "w-33"] } },
+    { id: "de-platon", autor: 1, t: "De nuevo, Platón", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { el: ["w-04", "w-17", "w-30"] } },
+    { id: "de-aristoteles", autor: 1, t: "De nuevo, Aristóteles", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { el: ["w-04", "w-32"] } },
+    { id: "de-tucidides", autor: 1, t: "De nuevo, Tucídides", p: "Lo que ya leíste te va a servir: ¿seguís pensando lo mismo?", l: { el: ["w-31", "w-51b"] } },
     { id: "dictaduras", t: "Vivir bajo una dictadura",
       p: "Cuando hablar cuesta la cárcel, ¿quién escribe igual, quién canta con doble sentido y quién se calla?",
       l: {

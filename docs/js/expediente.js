@@ -23,11 +23,11 @@
   function byId(id) { return D.filter(function (c) { return c.id === id; })[0] || null; }
   function rec(state, id) { return ((state && state.casos) || {})[id] || null; }
   function open(state, week) { return D.filter(function (c) { return c.week <= (week || 1); }); }
-  // The one half done, or the last to open and not solved.
+  // The one half done, or the last to open and not solved: the one of one's level.
   function now(state, week) {
     var l = open(state, week).filter(function (c) { return !(rec(state, c.id) || {}).at; });
     var half = l.filter(function (c) { return rec(state, c.id); })[0];
-    return half ? { c: half, st: "open" } : l.length ? { c: l[0], st: "new" } : null;
+    return half ? { c: half, st: "open" } : l.length ? { c: l[l.length - 1], st: "new" } : null;
   }
   // The notes that do not come out of the papers.
   function malas(c, r) { return c.docs.map(function (d, k) { return k; }).filter(function (k) { return r.n[k] != null && r.n[k] !== c.docs[k].a; }); }
@@ -91,7 +91,7 @@
     return head(c, "papel " + (k + 1) + " de " + c.docs.length) +
       '<div class="ex-papel"><p class="ex-tipo">' + esc(d.tipo) + "</p>" + H.renderText({ pista: 1, id: c.id + ":" + k, text: d.text, gloss: glosas(d), week: c.week, hunt: { targets: [] }, questions: [] }) +
       '<button class="say" data-say="' + esc(d.text) + '" aria-label="Escuchar el papel">🔊</button></div>' +
-      '<div class="card ex-lee"><b>' + esc(d.q) + "</b>" + (again ? '<p class="muted small">Tenías anotado: «' + esc(d.nota[r.n[k]]) + "».</p>" : "") +
+      '<div class="card ex-lee"><b>' + esc(d.q) + "</b>" + (again ? '<p class="muted small">Tenías anotado: «' + esc(d.nota[r.n[k]].replace(/\.$/, "")) + "».</p>" : "") +
       '<div class="options">' + d.o.map(function (o, i) { return '<button class="opt' + (again && r.n[k] === i ? " picked" : "") + '" data-exo="' + i + '">' + esc(o) + "</button>"; }).join("") + "</div></div>" +
       (r && r.i ? '<details class="ex-det"><summary>📓 Tu libreta (' + r.n.filter(function (x) { return x != null; }).length + ")</summary>" + libreta(c, r) + "</details>" : "");
   }
@@ -100,7 +100,7 @@
     return head(c, "tu libreta") + "<h1>" + esc(c.q) + "</h1>" +
       '<div class="card"><p class="muted small">📓 Lo que anotaste, papel por papel. Tocá una línea para releerlo.</p>' + libreta(c, r, true) + "</div>" +
       (S.no ? '<div class="note ex-no">' + S.no + "</div>" : m ? '<div class="note ex-no"><b>Algo no cierra.</b> ' + (m === 1 ? "Una de estas anotaciones no dice lo que dice el papel." : m + " de estas anotaciones no dicen lo que dicen los papeles.") + " Podés releer antes de acusar, o arriesgarte.</div>" : "") +
-      '<div class="card ex-lee"><b>¿Quién fue? ¿Qué pasó? Decidite.</b><div class="options">' + c.o.map(function (o, i) { return '<button class="opt" data-exa="' + i + '">' + esc(o) + "</button>"; }).join("") + "</div></div>";
+      '<div class="card ex-lee"><b>¿Quién fue? ¿Qué pasó? Decidite.</b><div class="options">' + orden(c).map(function (i) { return '<button class="opt" data-exa="' + i + '">' + esc(c.o[i]) + "</button>"; }).join("") + "</div></div>";
   }
   function fin(c, r) {
     var bien = c.docs.filter(function (d, k) { return (r.p || r.n)[k] === d.a; }).length;
@@ -170,7 +170,13 @@
     }
   }
 
-  var api = { DATA: D, glosas: glosas, byId: byId, now: now, rec: rec, malas: malas, card: card, list: list, render: render, wire: wire, init: function (h) { H = h; } };
+  /* The accusations in an order of their own for each case, always the same: written, the guilty one sat third or fourth. */
+  function orden(c) {
+    var z = c.title.length * 7 + c.docs[0].text.length;
+    return c.o.map(function (o, i) { return i; }).sort(function (a, b) { return ((a + 1) * z * 31) % 17 - ((b + 1) * z * 31) % 17 || a - b; });
+  }
+
+  var api = { DATA: D, orden: orden, glosas: glosas, byId: byId, now: now, rec: rec, malas: malas, card: card, list: list, render: render, wire: wire, init: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Expediente = api;
 })(typeof window !== "undefined" ? window : globalThis);

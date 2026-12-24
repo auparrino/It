@@ -362,7 +362,7 @@
   function recognitionOf(it, pool, week) {
     if (!it || !TYPED[it.type] || /\|/.test(it.answer || "") || !it.answer) return null;
     var answer = String(it.answer), Rv = root.Rivales;
-    if (!Rv || answer.length > 90) return null;
+    if (!Rv || answer.length > 90 || /[.!?]\s+[^\s\d(]/.test(answer)) return null;       // a message of two sentences is written, not picked
     // «Copiá con el teclado: παρακαλώ»: among options it asks nothing
     if (norm(it.stem || "") === norm(answer)) return null;
     var o = { week: week }, own = named(it), copy = null;
@@ -560,6 +560,12 @@
     if (at < 0 || L.test(ex.charAt(at - 1)) || L.test(ex.charAt(at + bare.length))) return null;
     return ex.substr(at, bare.length);
   }
+  var TRAMPA = null;
+  function falso(w) {
+    if (!TRAMPA) { TRAMPA = {}; ((Lab && Lab.FALSI) || []).forEach(function (f) { TRAMPA[String(f[0]).toLowerCase()] = String(f[2]).replace(/\s*\([^)]*\)/g, "").trim(); }); }
+    var art = (R.vocab || {}).article, k = String(w).toLowerCase();
+    return TRAMPA[k] || TRAMPA[art ? k.replace(art, "").trim() : k] || "";
+  }
   function vocabItem(word, state, write, ctx) {
     var e = VOC && VOC[word];
     if (!e) return null;
@@ -579,6 +585,9 @@
                           (Math.abs(x.v[1].length - v[1].length) <= 6 ? 1 : 0) };
       }).sort(function (a, b) { return b.s - a.s; });
       var opts = [v[1]];
+      // the false friend is the meaning anyone would pick: it is always there
+      var trap = falso(v[0]);
+      if (trap && !sameSense(trap, v[1])) opts.push(trap);
       var field = topic ? topicGlosses(topic, v) : [];
       ranked.filter(function (r) { return r.s >= 4; }).forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
       shuffle(field).filter(function (g) { return !sameSense(g, v[1]); }).forEach(function (g) { if (opts.length < 4 && opts.indexOf(g) < 0) opts.push(g); });
@@ -589,7 +598,7 @@
                accept: [v[1]], note: wordNote(v), say: ctx && inExample(v) ? v[2] : v[0] };
     }
     return { id: id, src: "vocab", type: "cloze", topic: "vocabolario",
-             prompt: TX.howSay || "¿Cómo se dice?", stem: "«" + v[1] + "» → ___", answer: v[0],
+             prompt: (TX.howSay || "¿Cómo se dice?") + ((R.vocab || {}).article && R.vocab.article.test(v[0]) ? " Con el artículo." : ""), stem: "«" + v[1] + "» → ___", answer: v[0],
              accept: wordAccept(v), note: wordNote(v), say: v[0] };
   }
 
@@ -622,7 +631,7 @@
      mission («written at least once») stayed at 0 after playing it.
      With a small size (two words inside a round, shuffled) there is no
      pair: the new ones are only recognised, as before. */
-  var VOCAB_NEW = 8;        // new words in a round, at most: 15 are 8 + 7, not 7 + 7 + 1
+  var VOCAB_NEW = 6;        // new words in a round, at most: 15 are 5 + 5 + 5 (with 8, a round was 24 screens)
   /* Two new words that look alike (schenken / schmecken, madre / padre) are
      not met in the same round: they get mixed up (Nation 2014, ch. 5).  The
      second one stays new, for the next session. */

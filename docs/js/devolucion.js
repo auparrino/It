@@ -241,6 +241,7 @@
       return hasWord(o.length >= 3 ? out : lang, o);
     });
     if (leak) return "";
+    if (/^[\s*]*(?:Ejemplo|Esempio|Exemplo|Beispiel)?[:\s*]*___[\s*.!?]*$/.test(out)) return "";      // the example with nothing left of it
     // nothing left but the blanks
     if (!/\p{L}{3,}/u.test(out.replace(/___/g, ""))) return "";
     return out;
@@ -400,7 +401,8 @@
     var mine = flat(main) === g ? main : acc.filter(function (a) { return flat(a) === g; })[0];
     if (!mine) return null;
     var wroteMain = flat(mine) === flat(main);
-    var squash = function (s) { return deaccent(flat(s)).replace(/[ '-]/g, ""); };
+    // «laesst» is how one types «lässt» without the key, not another way to say it
+    var squash = function (s) { return deaccent(flat(s).replace(/ß/g, "ss").replace(/([aou])e/g, "$1").replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u")).replace(/[ '-]/g, ""); };
     var mw = flat(mine).split(" ");
     var seen = {}, others = [];
     [main].concat(acc).forEach(function (a) {

@@ -311,6 +311,7 @@
   /* The forms the prompt itself sets against each other («Elegí *hatte* o
      *war*», «con με o con χωρίς», «con a, di o da»): those are the options.
      When it names the verbs (haben o sein), the same person of each. */
+  var SOLO_ES = /^(el|la|los|las|un|una|unos|unas|de|del|al|lo|que|su)$/;
   function namedIn(it) {
     var ans = String(it.answer || "").trim(), l = low(ans), out = null;
     if (/\p{L}\/\p{L}/u.test((it.prompt || "") + ans)) return null;            // «alcuni/alcune»: two in one
@@ -321,6 +322,8 @@
         return String(x).replace(/\([^)]*\)/g, "").replace(/[«»*“”"]/g, "").replace(/^con /, "").trim(); });
       // bare words: the last of the first piece, the first of the last («Completá con a o di según…»)
       var tryOn = function (list) {
+        // «*nicht* o la forma de *kein*»: that «la» is the Spanish of the prompt
+        if (RV.capitals && list.some(function (x) { return SOLO_ES.test(x) && low(x) !== l; })) return;
         if (out || list.length < 2 || !list.every(function (x) { return x && allReal(x); })) return;
         if (list.some(function (x) { return low(x) === l; })) { out = list; return; }
         // the verbs, or the same two in another person

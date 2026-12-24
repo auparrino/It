@@ -21,6 +21,7 @@
   "use strict";
   var O = root.OIDO_DATA || [], C = root.CALCOS_DATA || [], K = root.CADENA_DATA || [], LG = root.LANG || {};
 
+  var SI = "Se dice así";
   function mezcla(a, rnd) {
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor((rnd || Math.random)() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
@@ -32,11 +33,11 @@
     var dicho = s === "b" ? x.b : x.a, es = s === "b" ? x.eb : x.ea;
     return { id: "oido:" + x.id + ":" + s, src: "oido", type: "listen", topic: "oido", week: x.week, prompt: "Escuchá: ¿qué dijo?", stem: dicho,
              options: mezcla([x.ea, x.eb], rnd), answer: es, accept: [es], say: dicho,
-             nopeek: true, note: "Dijo «*" + dicho.replace(/[.!]$/, "") + "*», no «*" + (s === "b" ? x.a : x.b).replace(/[.!]$/, "") + "*» (" + x.son + "). " + x.why };
+             nopeek: true, note: x.why + " Dijo «*" + dicho.replace(/[.!]$/, "") + "*», no «*" + (s === "b" ? x.a : x.b).replace(/[.!]$/, "") + "*» (" + x.son + ")." };
   }
   function calcoItem(x, rnd) {
-    var si = "Se dice así", o = [si].concat(x.otras), a = x.ok ? si : x.otras[x.a];
-    return { id: "calco:" + x.id, src: "calco", type: "choice", topic: "calco", week: x.week, prompt: "«" + x.es.replace(/\.$/, "") + "»: suena bien, ¿pero se dice?", stem: x.s,
+    var si = SI, o = [si].concat(x.otras), a = x.ok ? si : x.otras[x.a];
+    return { id: "calco:" + x.id, src: "calco", type: "choice", topic: "calco", week: x.week, prompt: "«" + x.es.replace(/\.$/, "") + "»: para decir eso, ¿va así?", stem: x.s,
              options: [si].concat(mezcla(x.otras, rnd)), mixed: 1, answer: a, accept: [a], note: x.why, say: x.ok ? x.s : a, of: o.length };
   }
   // Due first, then the week's, then what was not seen, and last what is firm.
@@ -57,8 +58,21 @@
   function oido(week, cards, rnd, n) {
     return ronda(O, week, cards, n || 10, rnd, function (x) { return ["oido:" + x.id + ":a", "oido:" + x.id + ":b"]; }, function (x, id, r) { return oidoItem(x, id.slice(-1), r); });
   }
+  /* Half right and half wrong, four to six of each: a round of seven «Se dice
+     así» is answered without reading. */
   function calcos(week, cards, rnd, n) {
-    return ronda(C, week, cards, n || 10, rnd, function (x) { return ["calco:" + x.id]; }, function (x, id, r) { return calcoItem(x, r); });
+    n = n || 10;
+    var uno = function (si, k) { return ronda(C.filter(function (x) { return !!x.ok === si; }), week, cards, k, rnd, function (x) { return ["calco:" + x.id]; }, function (x, id, r) { return calcoItem(x, r); }); };
+    var bien = n < 4 ? Math.round((rnd || Math.random)()) : Math.floor(n * 0.4) + Math.floor((rnd || Math.random)() * 3), a = uno(true, Math.min(bien, n)), b = uno(false, n - a.length);
+    if (a.length + b.length < n) a = uno(true, n - b.length);
+    var out = [], all = mezcla(a.concat(b), rnd);
+    // never three of the same in a row
+    while (all.length) {
+      var l = out.length, t = l > 1 && (out[l - 1].answer === SI) === (out[l - 2].answer === SI) ? out[l - 1].answer === SI : null, i = 0;
+      if (t !== null) all.some(function (x, k) { if ((x.answer === SI) !== t) { i = k; return true; } return false; });
+      out.push(all.splice(i, 1)[0]);
+    }
+    return out;
   }
   function reviewItem(id) {
     var p = String(id).split(":"), x = p[0] === "oido" ? byId(O, p[1]) : p[0] === "calco" ? byId(C, p[1]) : null;

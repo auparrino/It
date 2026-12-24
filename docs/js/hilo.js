@@ -45,7 +45,7 @@
     function cerca(code, open) {
       var l = [];
       here.forEach(function (t) { ((t.l || {})[code] || []).forEach(function (x) { if (!(code === o.code && x === id) && open(x)) l.push({ code: code, id: x, hilo: t, d: Math.abs(semana(code, x) - w) }); }); });
-      return l.sort(function (a, b) { return a.d - b.d; });
+      return l.sort(function (a, b) { return (b.hilo.autor || 0) - (a.hilo.autor || 0) || a.d - b.d; });       // the same author first
     }
     var own = cerca(o.code, function (x) { return !o.done[x] && o.open(x); }), otra = [];
     (o.langs || []).forEach(function (l) { otra = otra.concat(cerca(l.code, l.open)); });
@@ -58,9 +58,9 @@
   function hilo(ep) {
     var l = ep ? sigue(ep.id, H.where()) : [];
     if (!l.length) return "";
-    return '<div class="card hi-caja"><p class="muted small">Seguir el hilo</p><b>' + esc(l[0].hilo.t) + "</b><p>" + esc(l[0].hilo.p) + '</p><div class="filas">' + l.map(function (x) {
-      var t = H.title(x.code, x.id);
-      return '<button class="fila" data-hi="' + esc(x.id) + '" data-hl="' + x.code + '"><span><b>' + esc(t.title) + "</b><small>" + esc(t.sub) + "</small></span><i>→</i></button>";
+    return '<div class="card hi-caja"><p class="muted small">Seguir el hilo</p><b>' + esc(l[0].hilo.t) + "</b>" + (l[0].code === H.where().code && A[l[0].id] ? "" : "<p>" + esc(l[0].hilo.p) + "</p>") + '<div class="filas">' + l.map(function (x, k) {
+      var t = H.title(x.code, x.id), q = x.code === H.where().code && A[x.id] ? A[x.id].q : "";     // the question of that reading, not of the whole thread
+      return '<button class="fila" data-hi="' + esc(x.id) + '" data-hl="' + x.code + '"><span><b>' + esc(t.title) + "</b>" + (q ? "<small>" + esc(q) + "</small>" : "") + "<small>" + (k && x.hilo !== l[0].hilo ? esc(x.hilo.t) + " · " : "") + esc(t.sub) + "</small></span><i>→</i></button>";
     }).join("") + "</div></div>";
   }
   function despues(ep) { return ep ? respuesta(ep) + hilo(ep) : ""; }

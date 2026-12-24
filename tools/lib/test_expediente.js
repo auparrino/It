@@ -11,7 +11,7 @@ var r = cp.spawnSync(process.execPath, [path.join(__dirname, "check_expediente.j
 ok(r.status === 0, "el contenido:\n" + r.stdout);
 
 var Camino = require("../../docs/js/camino.js");
-[["expediente", "historia"], ["oido", "escucha"], ["calcos", "practica"], ["cadena", "practica"]].forEach(function (k) {
+[["expediente", "caso"], ["oido", "escucha"], ["calcos", "practica"], ["cadena", "practica"]].forEach(function (k) {
   ok(Camino.pasos([], [{ kind: k[0], opt: true }])[0].key === k[1], k[0] + " va en el paso " + k[1]);
 });
 
@@ -28,10 +28,10 @@ pack.ALL.forEach(function (code) {
   if (E.DATA.length > 1) {
     var a = E.DATA[0], b = E.DATA[1], st = { casos: {} };
     ok(E.now(st, a.week - 1) === null, code + ": antes de su semana no hay caso");
-    ok(E.now(st, b.week).c === a, code + ": primero el que se abrió antes");
-    st.casos[b.id] = { n: [0], p: [0], i: 1, m: 0 };
-    ok(E.now(st, b.week).c === b && E.now(st, b.week).st === "open", code + ": el que quedó a medias va primero");
-    st.casos[b.id].at = 1; st.casos[a.id] = { n: [], p: [], i: 0, m: 0, at: 1 };
+    ok(E.now(st, a.week).c === a && E.now(st, b.week).c === b, code + ": el último que se abrió, que es el de su nivel");
+    st.casos[a.id] = { n: [0], p: [0], i: 1, m: 0 };
+    ok(E.now(st, b.week).c === a && E.now(st, b.week).st === "open", code + ": el que quedó a medias va primero");
+    st.casos[a.id].at = 1; st.casos[b.id] = { n: [], p: [], i: 0, m: 0, at: 1 };
     ok(E.now(st, b.week) === null, code + ": cerrados los dos, no ofrece nada");
     var malos = a.docs.map(function (d) { return (d.a + 1) % d.o.length; });
     ok(E.malas(a, { n: malos }).length === a.docs.length && !E.malas(a, { n: a.docs.map(function (d) { return d.a; }) }).length, code + ": cuenta lo mal leído");

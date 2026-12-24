@@ -59,8 +59,12 @@
     var D = root.Drills, map = o.map || D.itemsById(course), r = byId(id) || LISTA[0], have = {};
     var ok = function (it) { return it && !have[it.id] && !(o.silent && (it.type === "listen" || it.type === "dictation")); };
     var own = (w.items || []).filter(function (x) { return !o.only || o.only[x]; }).map(function (x) { return map[x]; }).filter(ok);
+    // three with the same prompt at most («Escribí el número en letras» eight times is a punishment)
+    var dichas = {}, cabe = function (it) { var k = String(it.prompt || "").slice(0, 40); return (dichas[k] = (dichas[k] || 0) + 1) <= 3; };
     var take = function (list, n) {
-      var out = D.pickFresh(list.filter(ok), Math.max(0, n), state);
+      n = Math.max(0, n);
+      var rank = D.pickFresh(list.filter(ok), Math.min(60, n * 6), state), out = rank.filter(function (it) { return !n || cabe(it); }).slice(0, n);
+      if (out.length < n) out = out.concat(rank.filter(function (it) { return out.indexOf(it) < 0; }).slice(0, n - out.length));
       out.forEach(function (it) { have[it.id] = 1; });
       return out;
     };
@@ -87,7 +91,7 @@
     } else {
       var before = [];
       (course.weeks || []).forEach(function (p) {
-        if (p.week >= w.week || p.week < w.week - 8 || p.boss) return;
+        if (p.week >= w.week || p.week < w.week - 8 || p.boss || (p.week === 1 && w.week > 4)) return;   // the alphabet and the greetings are behind
         (p.items || []).forEach(function (x) { if (map[x]) before.push(map[x]); });
       });
       (w.extra || []).forEach(function (x) { if (map[x]) before.push(map[x]); });

@@ -658,6 +658,7 @@
 
   /* Un aliento en la lengua cuando falta poco: se muestra junto al contador. */
   function dai(i, n) {
+    if (round && view.screen === "gioco" && ((round.items[round.i] || {}).retry || round.kind === "duello")) return "";   // the bar is full already: the way out stays in reach
     var ch = UI.cheer || {};
     var t = n < 3 ? "" : i === n - 1 ? ch.last : i >= Math.ceil(n * 0.75) ? ch.almost
           : n >= 6 && i === Math.floor(n / 2) ? ch.half : "";
@@ -851,15 +852,16 @@
         (l.due ? '<button class="tab" data-golang="' + l.code + '" data-rev="1">🔁 Repasar 20</button>' : '<button class="tab" data-golang="' + l.code + '">Abrir</button>') + "</div>";
     }).join("") + "</div>";
   }
-  var REV_BACKLOG = 60;
+  var REV_BACKLOG = 60, TANDA = 12;             // one sitting of review: what fits in four minutes
   function reviewFirst() {
     var due = Drills.dueCount(course, state, itemMap);
     var done = state.revDay && state.revDay.d === Engine.dayKey() ? state.revDay.n : 0;
-    var want = Math.min(due + done, due > REV_BACKLOG ? 40 : 20);
+    var want = Math.min(due + done, TANDA);
     // Reviewed inside a text today: that was the review of the day, and
     // «Listo por hoy» means it.  The cards stay one tap away, under «Más».
     var read = Object.keys(state.repLeer || {}).some(function (id) { return Engine.dayKey(new Date(state.repLeer[id])) === Engine.dayKey(); });
-    return { due: due, done: done, first: due > 0 && done < want && !read, left: Math.max(0, Math.min(due, want - done)), backlog: due > REV_BACKLOG };
+    return { due: due, done: done, first: due > 0 && done < want && !read && (done > 0 || Engine.todayXp(state) <= 0),   // at the start of the day, not after having played
+              left: Math.max(0, Math.min(due, want - done)), backlog: due > REV_BACKLOG };
   }
   /* An open reading of the current week or an earlier one, still unread
      (this week's first, then the latest): what modo sobrio offers to close
@@ -1140,25 +1142,24 @@
     // «Never two days in a row» (plan 1.3): if yesterday had nothing and today
     // has nothing yet, the top is only the 2-minute button (the return card,
     // after three days away, has its own).
-    var gentle = Engine.daysAway(state) >= 2 && Engine.daysAway(state) < 3 && state.totals.attempts > 0 && Engine.todayXp(state) <= 0;
+    var gentle = Engine.daysAway(state) >= 5 && Engine.daysAway(state) < VUELVE && state.totals.attempts > 0 && Engine.todayXp(state) <= 0;
     // On a wide screen the rest of the day is open, at the side of the path.
     var wide = !!(window.matchMedia && matchMedia("(min-width: 1000px)").matches);
     /* Back after three days or more: one way in, not five.  The return card
        goes first (with a text, when there is one to review in) and the
        two-minute button and the habit card of the day wait. */
-    var back = Engine.daysAway(state) >= 3 && state.totals.attempts > 0 && !maint;
+    var back = Engine.daysAway(state) >= VUELVE && state.totals.attempts > 0 && !maint;
     var habits = gentle ? [] : oggiHabitCards();
     var ret = back ? habits.filter(function (c) { return c.id === "ritorno"; })[0] : null;
     // Over the path: only what comes before the next step (4.0).
     var over = top.html + pendHtml + (ret ? ret.html : gentle && !pend ? dosCard(gentle) : "") +
-      (maint || gentle ? "" : fine ? courseEndHtml(w, nm, due) : avisosHtml(w, plan, nm, !!ret));
+      (maint || gentle ? "" : fine ? courseEndHtml(w, nm, due) : avisosHtml(w, plan, nm, !!ret)) + (maint || pend || ret ? "" : intriga());
     // Beside it (under it on a phone): the rest of the day.
     html += pend || gentle || ret ? "" : dosCard(gentle);
     // the serial and the real text are steps of the path; here, when they have something to say
     // (when they are open to do, the path has them: not twice)
     var onPath = maint ? {} : caminoExtra(w, true).reduce(function (o, x) { if (!x.done) o[x.kind] = 1; return o; }, {});
-    if (!maint && window.Puntate && !onPath.puntata) html += Puntate.card();
-    if (!maint && !onPath.expediente) html += Expediente.card();
+    if (!maint && window.Puntate && !onPath.puntata && intrigaDe !== "puntata") html += Puntate.card();
     if (!maint && window.Reale && !onPath.reale) html += Reale.card();
     // «Para leer hoy» (a package that asks for it: LETTURE_DATA.today)
     if (!maint && window.Inicio && Inicio.leerHoy) html += Inicio.leerHoy();
@@ -1290,7 +1291,7 @@
     Expediente.DATA.forEach(function (c) {
       var r = (state.casos || {})[c.id] || {}, nw = cur && Expediente.now(state, wk);
       if (c.week !== wk && !(nw && nw.c === c)) return;
-      out.push({ kind: "expediente", arg: c.id, done: !!r.at, opt: true, ico: c.emoji, title: esc(c.title),
+      out.push({ kind: "expediente", arg: c.id, done: !!r.at, abierto: !!r.i && !r.at, opt: true, ico: c.emoji, title: esc(c.title),
         sub: r.at ? "Caso cerrado" : r.i ? "Caso abierto · " + r.i + " de " + c.docs.length + " papeles" : "Un caso para resolver · " + esc(c.q) });
     });
     // what each language asks for on its own (finos.js)
@@ -1373,12 +1374,22 @@
   }
 
   // One line before the path: the review that is due, or the mission that suits this device.
+  /* What was left open, on top of the path: the case half read, today's episode
+     of the story already begun, or the case not opened yet.  One, never two:
+     it is why one comes back on Thursday. */
+  var intrigaDe = "";
+  function intriga() {
+    var c = Expediente.now(state, state.unlocked || 1), p = window.Puntate ? Puntate.now(state, Math.min(state.unlocked || 1, 52)) : null;
+    var sigue = p && p.ep && p.st === "open" && p.n > 0;
+    intrigaDe = c && c.st === "open" ? "expediente" : sigue ? "puntata" : c ? "expediente" : "";
+    return intrigaDe === "expediente" ? Expediente.card() : intrigaDe ? Puntate.card() : "";
+  }
   function avisosHtml(w, plan, nm, back) {
     var rv = reviewFirst(), html = "";
     if (rv.first && nm && !back) {
-      var tanda = Math.min(20, rv.left), rr = readingReview();
+      var tanda = Math.min(TANDA, rv.left), rr = readingReview();
       html += '<div class="card aviso"><b>🔁 Primero, el repaso de hoy: ' + tanda + (tanda === 1 ? " ficha" : " fichas") + "</b>" +
-        '<span class="muted">' + (rv.backlog ? "Con dos tandas por día de estudio te ponés al día en unos " + Math.ceil(rv.due / 40) + " días."
+        '<span class="muted">' + (rv.backlog ? "Con esta tanda alcanza por hoy: el resto se reparte solo."
           : rv.done ? "Ya hiciste " + rv.done + " hoy; con esta tanda queda al día." : "Unos " + Math.max(2, Math.round(tanda / 4)) + " minutos. Lo que repasás a tiempo no se olvida.") + "</span>" +
         '<span class="row">' + (rr ? readingReviewBtn(rr, "btn") : "") + '<button class="btn' + (rr ? " ghost" : "") + '" id="herorev">' + (rr ? "Con fichas" : "Repasar") + "</button></span></div>";
     }
@@ -1488,11 +1499,13 @@
      reflective close, the backup, the ideal self (Dörnyei) and the weekly
      sub-goal (Bandura & Schunk 1981).  Candidates in order of priority:
      Inicio.habit shows one a day at most, and each can be put off. */
+  // Who opens the app Monday, Wednesday and Friday has not been away.
+  var VUELVE = 7;
   function oggiHabitCards() {
     var out = [], away = Engine.daysAway(state), fresh = Engine.freshStart();
     var ideal = state.ideal && state.ideal.text ? state.ideal.text : "";
     var maint = state.phase === "mantenimiento";
-    if (away >= 3 && state.totals.attempts > 0) {
+    if (away >= VUELVE && state.totals.attempts > 0) {
       var rr0 = readingReview();
       out.push({ id: "ritorno", html: '<div class="card weekcard first ritorno"><span class="muted">👋 Volviste después de ' + away + " días</span>" +
         "<b>Lo que aprendiste no se borró: re-aprender lleva una fracción del tiempo.</b>" +
@@ -1590,7 +1603,7 @@
     var n = window.Progreso ? Progreso.daysThisWeek(state) : 0;
     var done = (state.dos || {})[Engine.dayKey()];
     return '<div class="card weekcard dos"><button class="bigbtn giorno dos" id="dos"><span class="e">⚡</span><b>2 minutos</b><small>' +
-      (done ? "✓ hoy ya cuenta · otra vez, si querés" : gentle ? "ayer no hubo, no pasa nada: hoy alcanza con esto" : "un toque, sin menús · alcanza para el día") + "</small></button>" +
+      (done ? "✓ hoy ya cuenta · otra vez, si querés" : gentle ? "hoy alcanza con esto" : "un toque, sin menús · alcanza para el día") + "</small></button>" +
       '<span class="muted small">' + (n ? "Esta semana: " + dias(n) + " con estudio." : "Hoy empieza la cuenta de la semana.") + "</span></div>";
   }
 
@@ -2107,7 +2120,7 @@
             '<button class="tab" data-karmode="audio">solo audio</button></span>' +
         "</div>" +
         '<p class="muted small">Primera pasada con el texto a 0,8×, segunda a 1× solo con las palabras clave, tercera solo audio: la escucha ' +
-        "cuenta como input y suma xp. Esta semana llevás " + listeningWeek() + " min de escucha.</p></div>" +
+        "también cuenta. Esta semana llevás " + listeningWeek() + " min de escucha.</p></div>" +
       (ep.flood && !enh ? '<button class="btn wide ghost" id="enh">🌊 Segunda lectura con la estructura resaltada</button>' : "") +
       (!state.reloj ? "" : '<p class="muted small speed-line">⏱️ El reloj corre desde que abriste el texto: cuando termines, tocá «Terminé». ' +
         (best ? "Tu mejor en este texto: <b>" + best + " palabras por minuto</b>." : "Cuenta si después entendiste el " + Letture.SPEED_MIN_PCT + " % o más.") + "</p>") +
@@ -2460,6 +2473,13 @@
     var read = partsRead(w), ids = {}, any = false;
     ps.forEach(function (p, k) { if (read[k]) { any = true; p.items.forEach(function (id) { ids[id] = 1; }); } });
     if (!any) ps[0].items.forEach(function (id) { ids[id] = 1; });
+    // a part is several lessons: what is known to be of one not read yet, waits for it
+    if (!lessonRead(w.week) && window.Reglas && Reglas.ruleOf) {
+      var ss = sessionsOf(w), falta = {}, n = 0, left = {};
+      ss.forEach(function (x, k) { if (!sessRead(w, k)) x.blocks.forEach(function (i) { falta["r:" + w.week + ":" + i] = 1; }); });
+      Object.keys(ids).forEach(function (id) { if (!falta[Reglas.ruleOf(itemMap[id]) || ""]) { left[id] = 1; n++; } });
+      if (n >= 10) return left;
+    }
     return ids;
   }
 
@@ -3246,6 +3266,9 @@
      the whole week well). */
   function pendingToAdvance(w) {
     if (w.boss) return weekStat(w.week).bossPassed ? [] : ["Vencé al " + UI.boss];
+    // «Dominala» asks the whole week: with the lessons read and 85 % there, the
+    // next one opens, and what is left (a batch of words, the duel) stays offered.
+    if (w.week >= DOMINA_GATE && weekStat(w.week).dominated && lessonRead(w.week)) return [];
     return weekPlan(w).filter(function (x) { return !x.done && (x.kind !== "play2" || w.week >= DOMINA_GATE) && !x.opt; })
       .map(function (x) { return x.title + (x.half ? " (a medias)" : ""); });
   }
@@ -3260,6 +3283,9 @@
   }
 
   function goMission(kind, arg) {
+    // the round left half done goes on where it was, also from its step
+    var pd = loadPending();
+    if (pd && pd.type === "round" && pd.week === view.week && ((kind === "play" && pd.round.kind === "practica") || (pd.round.kind === kind && String(pd.round.arg || "") === String(arg || "")))) return resumePending();
     var w = course.weeks[view.week - 1];
     if (kind === "lez") startLezione(arg != null ? +arg : undefined);
     else if (kind === "vocab") startRound("vocab");
@@ -3489,7 +3515,7 @@
       if (w.lesson && !lessonRead(w.week)) { toast("«Dominala» pregunta toda la semana: se abre cuando termines la lección.", 3500); return; }
       items = Drills.buildDomina(course, w, state, { map: itemMap, silent: state.silent, size: Drills.dominaSize(weekStat(w.week)) });
     }
-    else if (kind === "review") items = Drills.buildReview(course, state, 20, drillOpts());
+    else if (kind === "review") items = Drills.buildReview(course, state, TANDA, drillOpts());
     else if (kind === "scene") {
       if (Drills.sceneWeek(arg) > (state.unlocked || 1)) { toast("Se abre en la semana " + Drills.sceneWeek(arg) + "."); return; }
       items = Frasi.sceneSession(arg, state.cards, drillOpts());
@@ -3754,10 +3780,10 @@
     var prompt = (it.retry ? '<div class="badge-new">🔁 Para revisar</div>' : "") +
       (it.unamas && window.UnaMas ? UnaMas.badge(it) : "") +
       (it.mio && !it.retry ? '<div class="badge-new">\u270d\ufe0f Tu frase, tal cual la escribiste</div>' : "") +
-      '<div class="prompt">' + esc(DV ? DV.plain(it.prompt || "") : it.prompt || "") + "</div>" +
+      '<div class="prompt">' + mk(DV ? DV.plain(it.prompt || "") : it.prompt || "") + "</div>" +
       (it.type === "guess" ? formulaHtml(it.frase) : "") +
       // a check of the lesson missed comes back with its rule in sight
-      (it.ruleShown ? '<div class="note">📐 ' + mk(it.ruleShown) + "</div>" : "") +
+      (it.ruleShown && !it.retry && DV && DV.retryNote(Object.assign({}, it, { note: it.ruleShown })) ? '<div class="note">📐 ' + mk(DV.plain(DV.retryNote(Object.assign({}, it, { note: it.ruleShown })))) + "</div>" : "") +
       (it.ruleReview && it.novel ? '<div class="muted small">🧭 Una regla de la semana ' + (Reglas.parse(it.rule) || {}).week + ", en una oración nueva</div>" : "") +
       // the second time, the rule with the answer covered: it shows after answering
       (function () {
@@ -5269,7 +5295,7 @@
   function loadPending() {
     try {
       var p = JSON.parse(localStorage.getItem(PENDING_KEY) || "null");
-      if (!p || !p.at || Date.now() - p.at > 2 * 86400000) return null;
+      if (!p || !p.at || Date.now() - p.at > 9 * 86400000) return null;
       if (p.type === "round" && !(p.round && p.round.items && p.round.items.length)) return null;
       if (p.type === "lezione" && !(p.steps && course.weeks[p.week - 1] && course.weeks[p.week - 1].lesson)) return null;
       return p;
@@ -5468,7 +5494,8 @@
       if (!state.duelli) state.duelli = {};
       var prevD = state.duelli[round.arg];
       state.duelli[round.arg] = { pct: Math.max(dpct, prevD ? prevD.pct : 0), last: dpct, at: Date.now(), n: ((prevD && prevD.n) || (prevD ? 1 : 0)) + 1 };
-      var duelExtra = "⚔️ Forma elegida bien: " + dpct + " %" + (dC.length ? " · pista encontrada: " + Math.round(okD(dC) / dC.length * 100) + " %" : "");
+      var duelExtra = "⚔️ Forma elegida bien: " + dpct + " %" + (dC.length ? " · pista encontrada: " + Math.round(okD(dC) / dC.length * 100) + " %" : "") +
+        (dpct < 80 && state.duelli[round.arg].n < 2 && state.duelli[round.arg].pct < 80 ? ". Con 80 % queda hecho; si no, a la segunda vez que lo hagas" : "");
     }
 
     // the card of a preposition and the pairs with another meaning: the best round is kept
@@ -5784,7 +5811,7 @@
       '<span class="sum-words">' + s.words.slice(0, 5).map(function (v) {
         return '<span><b lang="' + lang + '">' + esc(v[0]) + "</b> " + esc(v[1]) + "</span>";
       }).join("") + (s.words.length > 5 ? '<span class="muted">y ' + (s.words.length - 5) + " más</span>" : "") + "</span>");
-    if (s.rule) lines.push("<b>📐 Una regla practicada</b>" +
+    if (s.rule && !(round && /^(oido|vocab)$/.test(round.kind))) lines.push("<b>📐 Una regla practicada</b>" +
       '<span class="muted small">semana ' + s.rule.week + ' · <span lang="' + lang + '">' + esc(s.rule.title) + "</span></span><span>" + mk(s.rule.key) + "</span>");
     if (s.sents.length) lines.push("<b>✍️ " + (s.sents.length === 1 ? "Una oración que te salió" : s.sents.length + " oraciones que te salieron") + "</b>" +
       s.sents.slice(0, 2).map(function (x) {

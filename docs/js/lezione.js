@@ -495,7 +495,7 @@
     if (!qs.length) return null;
     var q = qs[Math.floor(rnd() * qs.length)];
     return { kind: "hand", prompt: q.prompt, stem: q.stem || "", answer: q.answer,
-             options: shuffle(q.options.slice(), rnd), fig: q.fig };
+             options: shuffle(q.options.slice(), rnd), fig: q.fig, why: q.why };
   }
 
   // A table that fits beside the rule: at most three rows of three columns.
@@ -527,7 +527,7 @@
     if (k) av[k] = 1;
     var qs = (b.q || []).concat(b.qq || []).filter(function (q) { return qkey(q) !== k; });
     var h = qs.length ? qs[Math.floor(rnd() * qs.length)] : null;
-    if (h) return { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer, options: shuffle(h.options.slice(), rnd), fig: h.fig };
+    if (h) return { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer, options: shuffle(h.options.slice(), rnd), fig: h.fig, why: h.why };
     return gapQuestion(b, rnd, week, av);
   }
 
@@ -618,7 +618,7 @@
       // «qq»: checks written by hand, all of them asked, in order.
       (b.qq || []).forEach(function (h) {
         var hq = { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer,
-                   options: shuffle(h.options.slice(), rnd), block: i, fig: h.fig };
+                   options: shuffle(h.options.slice(), rnd), block: i, fig: h.fig, why: h.why };
         if (qkey(hq) !== last) ask(hq);
       });
     });

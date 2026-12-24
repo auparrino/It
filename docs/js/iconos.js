@@ -17,6 +17,7 @@
     palabras: '<path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v13H6.5A2.5 2.5 0 0 0 4 19.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5M8.5 13l3-6 3 6M9.5 11h4"/>',
     practica: '<path d="M4 20l1-4.5L16.5 4 20 7.5 8.5 19zM14 6.5l3.5 3.5"/>',
     duelo: '<path d="M12 4v16M8 20h8M5 7h14M5 7l-3 7a3.2 3.2 0 0 0 6 0zM19 7l-3 7a3.2 3.2 0 0 0 6 0z"/>',
+    caso: '<path d="M4 7h6l2 2h8v10H4zM9.500 14a2 2 0 1 0 4 0a2 2 0 1 0-4 0M13 15.500l2 2"/>',
     historia: '<path d="M6 4h12v16l-3-2-3 2-3-2-3 2zM9 9h6M9 13h6"/>',
     leer: '<path d="M4 5h9M4 10h6M4 15h4"/><circle cx="15" cy="14" r="4"/><path d="M18 17l3 3"/>',
     escucha: '<path d="M4 15v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z"/>',

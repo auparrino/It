@@ -18,7 +18,8 @@
   function item(x, k, rnd) {
     var q = x.q[k], ok = q[1] === "a" ? x.a : x.b, o = (rnd || Math.random)() < 0.5 ? [x.a, x.b] : [x.b, x.a];
     return { id: "sent:" + x.id + ":" + k, src: "sentido", type: "choice", topic: "sentido", prompt: "¿Cuál dirías?", stem: q[0], stemEs: true,
-             options: o, answer: ok, accept: [ok], note: "*" + sinPunto(x.a) + "*: " + sinPunto(x.ea) + ". *" + sinPunto(x.b) + "*: " + sinPunto(x.eb) + ". " + x.why, say: ok };
+             options: o, answer: ok, accept: [ok], // the one that goes here first: the short correction shows only that sentence
+             note: [["a", "ea"], ["b", "eb"]].sort(function (m, n) { return (n[0] === q[1]) - (m[0] === q[1]); }).map(function (m) { return "*" + sinPunto(x[m[0]]) + "*: " + sinPunto(x[m[1]]) + ". "; }).join("") + x.why, say: ok };
   }
   function sesion(week, cards, rnd, n) {
     var now = Date.now(), r = rnd || Math.random, l = [];
