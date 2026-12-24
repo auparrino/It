@@ -429,7 +429,7 @@
                minoranza: "minoría", dialetti: "dialectos",
                parte: "(non ne fa ancora parte) todavía no forma parte (de él)" },
       questions: [
-        ["¿Cuántos voluntarios llevaba Garibaldi?", ["unos mil", "unos cien", "diez mil", "trescientos"], "unos mil"],
+        ["¿Qué hace Garibaldi en Teano?", ["le entrega el Sur al rey", "proclama la república", "pierde contra los Borbones", "rompe con el rey"], "le entrega el Sur al rey"],
         ["¿Cuándo pasa Roma a ser capital?", ["en 1871", "en 1861", "en 1860", "en 1946"], "en 1871"],
         ["¿Qué quiere decir la frase de d'Azeglio?", ["que faltaba crear una identidad común", "que los italianos no querían la unidad", "que Italia era demasiado grande", "que había que hacer la guerra"], "que faltaba crear una identidad común"]
       ],

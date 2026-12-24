@@ -2269,7 +2269,7 @@
   ]
  },
  "r24-06b": {
-  "consigna": "Completá con el congiuntivo adecuado; en todos los casos menos uno va el congiuntivo trapassato.",
+  "consigna": "Completá con el congiuntivo adecuado: trapassato si pasó antes, imperfetto si pasa a la vez.",
   "interactive": true,
   "items": [
    {
@@ -2844,7 +2844,7 @@
   ]
  },
  "r24-05c": {
-  "consigna": "Reportá lo que dijeron estos analistas políticos, empezando con la frase dada. En c y d hay varias posibilidades.",
+  "consigna": "Reportá lo que dijeron estos analistas políticos, empezando con la frase dada.",
   "interactive": true,
   "items": [
    {
@@ -4058,7 +4058,7 @@
   ]
  },
  "r27-06b": {
-  "consigna": "Consejos de tus amigos sobre tus hijos: completá en italiano. En e y f hay varias posibilidades.",
+  "consigna": "Consejos de tus amigos sobre tus hijos: completá en italiano.",
   "interactive": true,
   "items": [
    {

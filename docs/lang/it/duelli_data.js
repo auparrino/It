@@ -597,7 +597,7 @@
       { s: "D'ora in poi cerca di ___ meno caffè!", a: "bere", b: "aver bevuto", cue: "D'ora in poi", why: "De ahora en adelante: infinitivo simple.", k: 1 }
     ] },
     { id: "gerpart", week: 44, title: "gerundio o participio absoluto", sub: "a la vez (gerundio) o una vez terminado (participio)", items: [
-      { s: "___ a casa, ho visto Luca al bar.", a: "Tornando", b: "Tornato", cue: "al bar", why: "Lo viste en el camino, mientras volvías: gerundio.", k: 0 },
+      { s: "___ a casa, ho visto Luca per strada.", a: "Tornando", b: "Tornato", cue: "per strada", why: "Lo viste en el camino, mientras volvías: gerundio.", k: 0 },
       { s: "___ per strada, ho incontrato un vecchio amico.", a: "Passeggiando", b: "Passeggiato", cue: "per strada", why: "Mientras caminabas: gerundio.", k: 0 },
       { s: "___ si impara, dice il proverbio.", a: "Sbagliando", b: "Sbagliato", cue: "si impara", why: "El modo (equivocándose): gerundio.", k: 0 },
       { s: "___ ogni giorno, migliorerai presto.", a: "Studiando", b: "Studiato", cue: "ogni giorno", why: "El medio, algo que se repite: gerundio.", k: 0 },

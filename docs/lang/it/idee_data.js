@@ -169,7 +169,7 @@
                abdicazione: "abdicación", padre: "padre", perdonano: "perdonan", milioni: "millones", settecentomila: "setecientos mil",
                voti: "votos", regno: "reino", dura: "dura", circa: "más o menos", mese: "mes", gran: "gran", parte: "parte; se va" },
       questions: [
-        ["¿Qué tienen que elegir los italianos en 1946?", ["monarquía o república", "un nuevo rey", "un papa"], "monarquía o república"],
+        ["¿Cómo vota el Sur?", ["en gran parte por la monarquía", "en gran parte por la república", "mitad y mitad"], "en gran parte por la monarquía"],
         ["¿Qué tiene de especial ese voto para las mujeres?", ["votan por primera vez en una votación nacional", "no pueden votar", "votan solo en el Sur"], "votan por primera vez en una votación nacional"],
         ["¿Por qué a Umberto II lo llaman «el rey de mayo»?", ["porque reina poco más de un mes", "porque nace en mayo", "porque vuelve en mayo"], "porque reina poco más de un mes"]
       ],

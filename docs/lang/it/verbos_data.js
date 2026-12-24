@@ -82,7 +82,7 @@
           ["Se fosse vicino, ci *andrei* a piedi.", "Si estuviera cerca, iría a pie."]],
         q: [
           { t: "presente", s: "Ragazzi, come ___ a scuola? – Andiamo in autobus.", a: "andate", o: ["va", "andate", "vanno"],
-            why: "Contestan *andiamo*: les preguntaste a ellos, *voi andate*." },
+            why: "Contestan *andiamo*: les preguntaste a varios, *voi andate*." },
           { t: "passatoProssimo", s: "Sabato scorso Elena e Rita ___ al mare.", a: "sono andate", o: ["sono andati", "è andata", "sono andate"],
             why: "Con *essere* el participio concuerda: dos mujeres, *andate*." },
           { t: "imperfetto", s: "Da piccoli ___ ogni estate dai nonni in campagna. (andare, noi)", a: "andavamo", o: ["andavamo", "andiamo", "siamo andati"],
@@ -222,7 +222,7 @@
           ["*Vorrei* un chilo di pane, per favore.", "Quisiera un kilo de pan, por favor."]],
         q: [
           { t: "presente", s: "Ragazzi, ___ qualcosa da bere? – Sì, vogliamo due caffè.", a: "volete", o: ["vuole", "volete", "vogliono"],
-            why: "Contestan *vogliamo*: les preguntaste a ellos, *voi volete*." },
+            why: "Contestan *vogliamo*: les preguntaste a varios, *voi volete*." },
           { t: "passatoProssimo", week: 19, s: "Ieri sera, alla fine, Marco ___ pagare per tutti. (volere)", a: "ha voluto", o: ["ha voluto", "vorrà", "vuole"],
             why: "*Ieri sera, alla fine*: quiso, y lo hizo. Passato prossimo." },
           { t: "imperfetto", s: "Da bambina Elena ___ sempre giocare con noi.", a: "voleva", o: ["vuole", "voleva", "ha voluto"],
@@ -562,7 +562,7 @@
           ["Il bambino si *mise* a piangere.", "El nene se puso a llorar."]],
         q: [
           { t: "presente", s: "Ragazzi, perché non ___ mai in ordine i vostri libri?", a: "mettete", o: ["mettono", "mette", "mettete"],
-            why: "*I vostri libri*: les hablás a ellos, *voi mettete*." },
+            why: "*I vostri libri*: les hablás a varios, *voi mettete*." },
           { t: "passatoProssimo", week: 15, s: "Dove ___ i miei occhiali, ieri sera? (mettere, tu)", a: "hai messo", o: ["hai messo", "metti", "mettevi"],
             why: "Una vez, ayer a la noche: passato prossimo." },
           { t: "imperfetto", s: "Quando venivamo noi, la nonna ___ sempre un fiore sul tavolo.", a: "metteva", o: ["mette", "ha messo", "metteva"],
@@ -662,7 +662,7 @@
           ["Non *riderei*, è una cosa seria.", "Yo no me reiría, es algo serio."]],
         q: [
           { t: "presente", s: "Ragazzi, perché ___? Siete a lezione!", a: "ridete", o: ["ride", "ridete", "ridono"],
-            why: "*Siete*: les hablás a ellos, *voi ridete*, sin pronombre." },
+            why: "*Siete*: les hablás a varios, *voi ridete*, sin pronombre." },
           { t: "passatoProssimo", week: 15, s: "Ieri, al cinema, ___ dall'inizio alla fine. (ridere, noi)", a: "abbiamo riso", o: ["abbiamo riso", "ridiamo", "ridevamo"],
             why: "*Dall'inizio alla fine*: entero y cerrado, passato prossimo. Y con *avere*." },
           { t: "imperfetto", week: 19, s: "Il nonno era allegro: ___ sempre delle sue battute.", a: "rideva", o: ["ride", "rideva", "riderà"],
@@ -802,7 +802,7 @@
           ["*Aprì* la lettera e sorrise.", "Abrió la carta y sonrió."]],
         q: [
           { t: "presente", s: "Ragazzi, se avete caldo, perché non ___ la finestra?", a: "aprite", o: ["aprono", "apre", "aprite"],
-            why: "*Avete*: les hablás a ellos, *voi aprite*." },
+            why: "*Avete*: les hablás a varios, *voi aprite*." },
           { t: "passatoProssimo", week: 15, s: "Stamattina ___ la finestra e ho visto la neve. (aprire, io)", a: "ho aperto", o: ["ho aperto", "apro", "aprivo"],
             why: "En serie con *ho visto*: passato prossimo." },
           { t: "imperfetto", s: "Da piccoli ___ sempre i regali la mattina di Natale. (aprire, noi)", a: "aprivamo", o: ["apriamo", "abbiamo aperto", "aprivamo"],

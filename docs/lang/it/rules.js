@@ -416,8 +416,9 @@
       // «___ partire alle tre»: nada dice quién
       open: /^[^a-zà-ÿ]*((non|ma|e|poi|oggi|domani|ieri|adesso|stasera|stamattina|sempre|spesso|(dal|nel|dopo|prima|ogni|per|da|a|in|di|con|tra|fra|alle|la)( \S+){1,3}),? )?(non )?_{3,}/i,
       own: {
-        "d16-002": ["veduta", "visse", "vide"], "d17-012": ["mi sono preoccupato", "mi preoccupai"],
+        "d16-002": ["vissuto", "vinto", "vide"], "d17-012": ["mi sono preoccupato", "mi preoccupai"],
         // delante o detrás: con opciones, el lugar ya viene resuelto
+        "s:r11-01b:b": ["Magari", "Figurati", "Boh"], "rf2-38-07": ["il giorno prima", "quel giorno", "ieri"],
         "d05-023": null, "d05-025": null, "d05-027": null, "d05-028": null
       },
       // tiempos que se toman uno por otro, y en una oración suelta pueden estar bien los dos
@@ -425,6 +426,10 @@
               passatoRemoto: ["imperfetto"], condizionale: ["imperfetto", "futuro"], futuroAnteriore: ["futuro"], congiuntivo: ["congImperfetto"] },
       tenseWords: /presente|imperfetto|futuro|passato|condizionale|congiuntivo|imperativ|gerundi|particip|subjuntiv|condicional/i
     },
+    // Columnas de las tablas de las lecciones que comentan la fila y no se
+    // preguntan (lezione.js): el porqué, el registro (que tiene matices) y la
+    // forma mala, que no se premia.
+    commentCols: /^(ejemplos?|notas?|ojo( con)?|qué pasa|pista del español|dónde|no es|no significa|calco( a evitar| \(error\))?|diferencia|por qué|registro)$/i,
     distract: {
       artSg: ["il", "lo", "la", "l'", "un", "uno", "una", "un'"],
       artPl: ["i", "gli", "le"],

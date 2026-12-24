@@ -9,6 +9,8 @@ LESSONS = {
          "tónicos y los verbos parecidos.",
 "blocks": [
  {"h": "El mecanismo",
+  "q": [{"prompt": "Completá: «A Marco le gusta la música.»", "stem": "___ piace la musica.", "answer": "A Marco", "options": ["A Marco", "Marco", "Per Marco"], "why": "El que siente el gusto lleva *a*. *Marco piace* es que Marco le gusta a la gente."},
+        {"prompt": "Completá: «Me gustan las películas italianas.»", "stem": "Mi ___ i film italiani.", "answer": "piacciono", "options": ["piacciono", "piace", "piaccio"], "why": "Lo que gusta es el sujeto: *i film* son varios. *Piaccio* es «yo gusto»."}],
   "r": "Lo que gusta es el **sujeto**; la persona va en indirecto. *piace* "
        "con singular o infinitivo, *piacciono* con plural.",
   "ex": [["Mi *piace* il caffè.", "Me gusta el café."],
@@ -28,6 +30,8 @@ LESSONS = {
            "concuerda con él. «Tu mi piace» es el error típico: *tu mi piaci*."]},
 
  {"h": "Negar y enfatizar",
+  "q": [{"prompt": "¿Cuál va por escrito? «A mí me gusta.»", "answer": "A me piace.", "options": ["A me piace.", "A me mi piace.", "Io piace."], "why": "Uno solo: *a me piace* o *mi piace*. Los dos juntos se oyen, pero escritos son error."},
+        {"prompt": "Completá: «No me gusta para nada.»", "stem": "___ per niente.", "answer": "Non mi piace", "options": ["Non mi piace", "Mi non piace", "Non piace mi"], "why": "*Non* va adelante de todo, como en castellano: *non mi piace*."}],
   "r": "*non* va antes del pronombre: *non mi piace*. Para contrastar, "
        "pronombre **tónico** con *a*: *a me*, *a lui*.",
   "ex": [["*Non mi* piace per niente.", "No me gusta para nada."],
@@ -41,6 +45,8 @@ LESSONS = {
          "*piacere*."},
 
  {"h": "En pasado va con essere",
+  "q": [{"prompt": "Habla Ana: «Me gustó la película.»", "stem": "Mi è ___ il film.", "answer": "piaciuto", "options": ["piaciuto", "piaciuta", "piaciuti"], "why": "El participio sigue a lo que gustó, *il film*, y no a Ana."},
+        {"prompt": "Completá: «Me gustaron las fotos.»", "stem": "Mi ___ piaciute le foto.", "answer": "sono", "options": ["sono", "hanno", "è"], "why": "*Piacere* va con *essere*, y *le foto* son varias."}],
   "r": "En passato prossimo, *piacere* va con **essere** y el participio "
        "concuerda con **lo que gustó**.",
   "ex": [["Mi *è piaciuto* il film.", "Me gustó la película."],
@@ -51,6 +57,8 @@ LESSONS = {
           "habla: Anna dice *mi è piaciuto il film*, no «piaciuta»."},
 
  {"h": "La familia de piacere",
+  "q": [{"prompt": "Completá: «Te extraño.»", "stem": "___.", "answer": "Mi manchi", "options": ["Mi manchi", "Ti manco", "Mi manca"], "why": "El que falta es el sujeto: vos, *manchi*. *Ti manco* es que vos me extrañás a mí."},
+        {"prompt": "Completá: «Necesito una lapicera.»", "stem": "Mi ___ una penna.", "answer": "serve", "options": ["serve", "servo", "servono"], "why": "La lapicera es el sujeto, y es una: *serve*. *Servo* sería «yo sirvo»."}],
   "r": "Estos verbos funcionan **igual que *piacere***: la cosa es el sujeto "
        "y la persona va en indirecto.",
   "table": {"head": ["Verbo", "Sentido", "Ejemplo"],
@@ -62,7 +70,7 @@ LESSONS = {
                      ["importare", "importar", "Non mi importa. (No me importa.)"],
                      ["dispiacere", "sentir (lo siento) / molestar", "Mi dispiace. (Lo siento.)"],
                      ["fare piacere", "alegrar", "Mi fa piacere vederti. (Me alegra verte.)"],
-                     ["occorrere", "ser necesario", "Ci occorre tempo. (Necesitamos tiempo.)"],
+                     ["occorrere", "hacer falta (formal)", "Ci occorre tempo. (Necesitamos tiempo.)"],
                      ["succedere", "pasar, suceder", "Che ti succede? (¿Qué te pasa?)"],
                      ["restare / rimanere", "quedar", "Mi restano due giorni. (Me quedan dos días.)"]]},
   "ex": [["Mi *manchi*.", "Te extraño."],
@@ -149,6 +157,8 @@ LESSONS = {
            "producevo* y *porre → ponevo*."]},
 
  {"h": "La pregunta correcta",
+  "q": [{"prompt": "Completá: «Viví diez años en Roma.»", "stem": "___ a Roma per dieci anni.", "answer": "Ho abitato", "options": ["Ho abitato", "Abitavo", "Abito"], "why": "Un período cerrado va en passato prossimo, aunque haya durado mucho."},
+        {"prompt": "Completá: «De chico iba al mar todos los veranos.»", "stem": "Da bambino ___ al mare ogni estate.", "answer": "andavo", "options": ["andavo", "sono andato", "vado"], "why": "Una costumbre de antes va en imperfetto. *Sono andato* contaría una vez."}],
   "r": "¿Contás **qué pasó** o describís **cómo estaban las cosas**? Hechos: "
        "passato prossimo. Fondo, costumbre, estado: imperfetto.",
   "table": {"head": ["Caso", "Imperfetto", "Passato prossimo"],
@@ -233,6 +243,8 @@ LESSONS = {
            "admite, pero es minoritaria."]},
 
  {"h": "Recíprocos y pronominales",
+  "q": [{"prompt": "Completá: «Nos conocimos en Milán.»", "stem": "___ a Milano.", "answer": "Ci siamo conosciuti", "options": ["Ci siamo conosciuti", "Ci abbiamo conosciuto", "Siamo conosciuti"], "why": "Uno al otro va con *essere* y en plural, sin perder el *ci*."},
+        {"prompt": "Completá: «Se dio cuenta del error.»", "stem": "Si ___ dell'errore.", "answer": "è accorto", "options": ["è accorto", "ha accorto", "accorge"], "why": "*Accorgersi* va con *essere*: *si è accorto*. *Si accorge* es ahora."}],
   "r": "Los recíprocos (uno al otro) y pronominales como *accorgersi* o "
        "*dimenticarsi* también van con *essere*.",
   "ex": [["*Ci siamo conosciuti* a Milano.", "Nos conocimos en Milán."],
@@ -243,6 +255,8 @@ LESSONS = {
           "*essere* y en plural, *ci siamo conosciuti*."},
 
  {"h": "Con modales, dos opciones",
+  "q": [{"prompt": "Completá: «Tuve que levantarme temprano.»", "stem": "___ presto.", "answer": "Mi sono dovuto alzare", "options": ["Mi sono dovuto alzare", "Mi ho dovuto alzare", "Sono dovuto alzarmi"], "why": "Pronombre adelante, *essere*; pegado al infinitivo, *avere*. Mezclados no van."},
+        {"prompt": "Completá: «No me pude detener.»", "stem": "Non ho potuto ___.", "answer": "fermarmi", "options": ["fermarmi", "mi fermare", "fermarsi"], "why": "Con *ho*, el pronombre va pegado al infinitivo, y es el de *io*: *fermarmi*."}],
   "r": "Pronombre delante → *essere*. Pronombre pegado al infinitivo → "
        "*avere*. Las dos son correctas y significan lo mismo.",
   "ex": [["*Mi sono dovuto* alzare presto.", "Tuve que levantarme temprano."],
@@ -307,6 +321,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Demostrativos: solo dos grados",
+  "q": [{"prompt": "Completá: «Ese chico es Marco.»", "stem": "___ ragazzo è Marco.", "answer": "Quel", "options": ["Quel", "Quello", "Quell'"], "why": "*Quello* cambia como el artículo: *il ragazzo*, *quel ragazzo*. Entero va con *lo*."},
+        {"prompt": "Completá: «¿Qué libros? Esos.»", "stem": "Quali libri? ___.", "answer": "Quelli", "options": ["Quelli", "Quei", "Quegli"], "why": "Solo, sin sustantivo, el plural es *quelli*. *Quei* y *quegli* van delante de uno."}],
   "r": "Dos grados, no tres: *questo* (cerca) y *quello* (lejos). Ante "
        "sustantivo, *quello* cambia como el artículo: *quel*, *quello*, "
        "*quell'*.",
@@ -363,6 +379,8 @@ LESSONS = {
           "no se cae nunca."},
 
  {"h": "Indefinidos que hay que saber",
+  "q": [{"prompt": "Completá: «Leí algunos libros.»", "stem": "Ho letto ___.", "answer": "qualche libro", "options": ["qualche libro", "qualche libri", "ogni libro"], "why": "*Qualche* va siempre con singular, aunque sean varios. *Ogni libro* es «cada libro»."},
+        {"prompt": "Completá: «Voy al trabajo todos los días.»", "stem": "Vado al lavoro ___.", "answer": "ogni giorno", "options": ["ogni giorno", "ogni giorni", "qualche giorno"], "why": "*Ogni* va con singular y no cambia. *Qualche giorno* es «algunos días»."}],
   "r": "Casi todos calcan el castellano. Fijá tres: *qualche* + "
        "**singular**, *ogni* invariable y *nessuno / niente* detrás del "
        "verbo con *non*.",
@@ -495,6 +513,8 @@ LESSONS = {
          "(*non ho visto nessuno*)."},
 
  {"h": "El inventario",
+  "q": [{"prompt": "¿Qué quiere decir? «Non ho che dieci euro.»", "answer": "Solo tengo diez euros.", "options": ["Solo tengo diez euros.", "No tengo ni diez euros.", "Ya no tengo diez euros."], "why": "*Non… che* no niega: es «no más que», o sea, «solo»."},
+        {"prompt": "¿Qué quiere decir? «Non devi pagare, offro io.»", "answer": "No hace falta que pagues.", "options": ["No hace falta que pagues.", "Todavía no pagaste.", "Nunca pagás."], "why": "Con *offro io* al lado, *non devi* es «no hace falta»: el que habla invita."}],
   "r": "*non* + otra palabra, casi siempre como en castellano. La excepción: "
        "*non... che* significa «solo».",
   "table": {"head": ["Forma", "Sentido", "Ejemplo"],
@@ -591,6 +611,8 @@ LESSONS = {
            "a* es moverse de lugar."]},
 
  {"h": "Raíces irregulares",
+  "q": [{"prompt": "Completá: «Mañana voy a ir al mar.»", "stem": "Domani ___ al mare.", "answer": "andrò", "options": ["andrò", "andrà", "andavo"], "why": "*Andare* pierde la vocal, *andr-*, y *-ò* es de *io*. *Andrà* es de él o ella."},
+        {"prompt": "Completá: «¿Vas a venir a la fiesta?»", "stem": "___ alla festa?", "answer": "Verrai", "options": ["Verrai", "Vorrai", "Vedrai"], "why": "*Venire* hace *verr-*. *Vorr-* es de *volere*, y *vedr-*, de *vedere*."}],
   "r": "Pocos verbos cambian la raíz; las terminaciones son las de siempre. "
        "Esa misma raíz vuelve en el condizionale.",
   "table": {"head": ["Verbo", "Raíz", "Verbo", "Raíz"],
@@ -632,6 +654,8 @@ LESSONS = {
          "mucho más: usalo sin miedo."},
 
  {"h": "Después de quando, futuro",
+  "q": [{"prompt": "Completá: «Cuando llegues, te llamo.»", "stem": "Quando ___, ti chiamerò.", "answer": "arriverai", "options": ["arriverai", "arriverò", "arrivavi"], "why": "Todavía no pasó: tras *quando* va futuro. Y el que llega sos vos, *-ai*."},
+        {"prompt": "Completá: «Apenas pueda, te llamo.»", "stem": "Appena ___, ti chiamerò.", "answer": "potrò", "options": ["potrò", "potevo", "potrà"], "why": "Tras *appena*, lo que falta que pase va en futuro, donde decimos «pueda»."}],
   "r": "Si el sentido es futuro, detrás de *quando* y *appena* va "
        "**futuro**.",
   "ex": [["Quando *arriverai*, ti darò le chiavi.", "Cuando llegues, te doy las llaves."],
@@ -650,6 +674,8 @@ LESSONS = {
          "aconsejar y dar noticias no confirmadas.",
 "blocks": [
  {"h": "Las formas",
+  "q": [{"prompt": "Completá: «Hablaríamos con Marco.»", "stem": "___ con Marco.", "answer": "Parleremmo", "options": ["Parleremmo", "Parleremo", "Parlavamo"], "why": "Con doble *m* es «hablaríamos». Con una sola, *parleremo*, «vamos a hablar»."},
+        {"prompt": "Completá: «Sería lindo.»", "stem": "___ bello.", "answer": "Sarebbe", "options": ["Sarebbe", "Sarà", "Sarei"], "why": "Él, ella o eso termina en *-ebbe*. *Sarà* es futuro: va a ser."}],
   "r": "Raíz de futuro + *-ei, -esti, -ebbe, -emmo, -este, -ebbero*: "
        "*parlerei, sarei, vorrei*.",
   "table": {"head": ["", "parlare", "essere", "avere", "volere"],
@@ -666,6 +692,8 @@ LESSONS = {
           "sola, *parleremo*, es futuro (vamos a hablar)."},
 
  {"h": "Ortografía: cher-, gher-, mangi-",
+  "q": [{"prompt": "Completá: «Yo pagaría con gusto.»", "stem": "Io ___ volentieri.", "answer": "pagherei", "options": ["pagherei", "pagherò", "pagavo"], "why": "*-rei* es «-ría» de *io*, con la *h* que guarda el sonido. *Pagherò* es «voy a pagar»."},
+        {"prompt": "Completá: «Ellos buscarían un hotel.»", "stem": "Loro ___ un albergo.", "answer": "cercherebbero", "options": ["cercherebbero", "cercheranno", "cercherebbe"], "why": "*Loro* termina en *-ebbero*. *Cercheranno* es futuro."}],
   "r": "Los verbos en *-care* y *-gare* llevan una **h**: *cercherebbe*, "
        "*pagherei*. En *-ciare* y *-giare* cae la *i*.",
   "table": {"head": ["Infinitivo", "Condizionale", "Qué pasa"],
@@ -682,6 +710,8 @@ LESSONS = {
           "sabés el otro. Escribir *pagarebbe* (sin h) es un error frecuente."},
 
  {"h": "Raíces irregulares",
+  "q": [{"prompt": "Completá: «Querría un café.»", "stem": "___ un caffè.", "answer": "Vorrei", "options": ["Vorrei", "Verrei", "Vorrò"], "why": "*Volere* hace *vorr-*. *Verrei* es de *venire*: «vendría»."},
+        {"prompt": "Completá: «Iríamos al mar.»", "stem": "___ al mare.", "answer": "Andremmo", "options": ["Andremmo", "Andremo", "Andavamo"], "why": "Con doble *m*, condizionale. *Andremo*, con una, es «vamos a ir»."}],
   "r": "Las raíces son las **mismas del futuro**, así que se aprenden una vez: "
        "*andr-*, *dovr-*, *potr-*, *sapr-*, *vedr-*, *vivr-*, *verr-*, *berr-*.",
   "table": {"head": ["Infinitivo", "Futuro (io)", "Condizionale (io)"],
@@ -700,6 +730,8 @@ LESSONS = {
           "*vorrei*, *berrei*. Y con *noi*, la *mm*: *verremmo*, *vorremmo*."},
 
  {"h": "Pedir con registro: tú, Lei, voi",
+  "q": [{"prompt": "A un señor que no conocés", "stem": "Scusi, ___ ripetere?", "answer": "potrebbe", "options": ["potrebbe", "potresti", "potreste"], "why": "Con *Lei*, tercera persona. *Potresti* es para un *tu*."},
+        {"prompt": "A dos amigos", "stem": "Ragazzi, ___ aspettare?", "answer": "potreste", "options": ["potreste", "potresti", "potrebbe"], "why": "Son varios, *voi*: *potreste*. *Potresti* es para uno solo."}],
   "r": "El condizionale cambia según a quién le hablás: *Potresti* (tú), "
        "*Potrebbe* (Lei), *Potreste* (voi).",
   "ex": [["Marco, *potresti* aiutarmi con questo?", "Marco, ¿podrías ayudarme con esto?"],
@@ -754,6 +786,8 @@ LESSONS = {
          "no garantiza."},
 
  {"h": "Adelanto: nunca condizionale tras se",
+  "q": [{"prompt": "Completá: «Si tuviera tiempo, vendría.»", "stem": "Se ___ tempo, verrei.", "answer": "avessi", "options": ["avessi", "avrei", "avrò"], "why": "Detrás de *se* nunca va *-rei*. El *-rei* va del otro lado: *verrei*."},
+        {"prompt": "¿Cuál está bien? «Si pudiera, te ayudaría.»", "answer": "Se potessi, ti aiuterei.", "options": ["Se potessi, ti aiuterei.", "Se potrei, ti aiuterei.", "Se potrei, ti aiutavo."], "why": "Detrás de *se* va *potessi*, y el condizionale queda para lo que harías."}],
   "r": "Detrás de *se* hipotético **nunca** va condizionale: *Se avessi "
        "tempo, verrei*, jamás «se avrei tempo».",
   "ex": [["Se *avessi* tempo, *verrei*.", "Si tuviera tiempo, vendría."],
@@ -765,6 +799,7 @@ LESSONS = {
          "reconocela."},
 
  {"h": "Pedir en escala: de puoi a le dispiacerebbe",
+  "q": [{"prompt": "Le pedís la sal a un amigo, en la mesa", "answer": "Mi passi il sale?", "options": ["Mi passi il sale?", "Le dispiacerebbe passarmi il sale?", "Sarebbe possibile avere il sale?"], "why": "En confianza alcanza con el presente. Tan cortés, y de *Lei*, suena a burla."}],
   "r": "Cuanto más **grande** el favor o más **lejana** la persona, más suave el "
        "pedido: *puoi* → *potresti* → *le dispiacerebbe*.",
   "table": {"head": ["Pedido", "Cuándo"],

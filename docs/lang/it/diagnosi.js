@@ -471,6 +471,57 @@
 
   // Each rule returns null or {cat, slip, hint, explain}.  Order matters:
   // grammar that a form reveals beats "that looks Spanish" or "a typo".
+  /* What the learner wrote follows Castilian instead of the rule of the week:
+     cercamo, vendemo, dormimo (noi: -iamo); amice, simpatice (the h keeps the
+     k); mangii (one i); capiso (-isc-); parleria (condizionale: -rei).  One
+     letter away from the answer, and still a rule: the typo rules (17, 21)
+     come after. */
+  var COND_ES = [[/(ria|rio)$/, /rei$/, "-rei", "io"], [/rias$/, /resti$/, "-resti", "tu"], [/ria$/, /rebbe$/, "-rebbe", "lui / lei"],
+                 [/r[ie]amos?$/, /remmo$/, "-remmo", "noi"], [/rian[o]?$/, /rebbero$/, "-rebbero", "loro"]];
+  function taughtRule(g, e, ctx) {
+    var gd = deaccent(g), ed = deaccent(e), fe = verbForms(e);
+    if (gd === ed || verbForms(g).length || DATA.lex[g] || DATA.nouns[g] || DATA.nounsByPlural[g]) return null;
+    var near = gd.slice(0, 2) === ed.slice(0, 2);
+    // noi: -iamo
+    if (near && /iamo$/.test(e) && /[aei]mo$/.test(gd) && !/iamo$/.test(gd) && fe.some(function (x) { return x.p === 3; }) &&
+        // (parlimo from parliamo typed fast is the same ending: -ire's own)
+        gd.replace(/i?[aei]mo$/, "").replace(/h$/, "") === ed.replace(/iamo$/, "").replace(/h$/, "")) {
+      var hToo = /[cg]hiamo$/.test(e) && !/[cg]hi?[aei]mo$/.test(gd);
+      return { cat: "persona_verbale", slip: false,
+        hint: "¿Cómo termina siempre el verbo con *noi*?",
+        explain: "*noi* termina siempre en *-iamo*, en las tres conjugaciones: " + it(e) + ". En castellano cambia (-amos, -emos, -imos); en italiano, no." +
+          (hToo ? " Y la *h* guarda el sonido «k» o «g» delante de la *i*." : "") };
+    }
+    // one i: mangii, studii (the verb)
+    if (g === e + "i" && /i$/.test(e) && fe.some(function (x) { return x.p === 1; })) return { cat: "ortografia", slip: false,
+      hint: "¿Cuántas *i* quedan al final?",
+      explain: "Va una sola *i*: " + it(e) + ". La de la raíz y la de *tu* se funden (mangi, studi, cominci)." };
+    // -isc-: capiso, capico
+    if (/isc/.test(e) && fe.some(function (x) { try { return Conj.info(x.lemma).isc; } catch (err) { return false; } }) &&
+        (g === e.replace("isc", "is") || g === e.replace("isc", "ic") || g === e.replace("isc", "iss") || g === e.replace("isc", "isch"))) return { cat: "irregolare", slip: false,
+      hint: "Ese verbo mete un pedacito entre la raíz y la terminación. ¿Cómo se escribe?",
+      explain: it(fe[0].lemma) + " es de los verbos en *-isc-*, con *s* y *c*: " + it(e) + " (finisco, preferisci)." };
+    // the h that keeps the k: simpatice, ance
+    if (/[cg]h[ie]/.test(e) && !DATA.nounsByPlural[e] && gd === ed.replace(/([cg])h([ie])/, "$1$2")) {
+      var cg = /ch[ie]/.test(e) ? "c" : "g";
+      return { cat: "ortografia", slip: false,
+        hint: "Mirá cómo suena la *" + cg + "* de la palabra marcada delante de *e* o *i*.",
+        explain: "Falta la *h*: " + it(e) + ". Delante de *e* o *i*, el sonido " + (cg === "c" ? "«k» se escribe *ch*; *ce, ci* suenan «che, chi»." : "de «gato» se escribe *gh*; *ge, gi* suenan como en «jeans».") };
+    }
+    // the h that is not there: amichi
+    if (/[cg]i$/.test(e) && gd === ed.replace(/([cg])i$/, "$1hi")) return { cat: "ortografia", slip: false,
+      hint: "¿Ese plural lleva *h*?",
+      explain: "Va sin *h*: " + it(e) + ". Los que llevan el acento antes de la penúltima sílaba (*medico, simpatico*) y unos pocos más (*amico, greco*) hacen *-ci* o *-gi*." };
+    // condizionale: parleria
+    if (near && fe.some(function (x) { return x.tense === "condizionale"; })) for (var k = 0; k < COND_ES.length; k++) {
+      var c = COND_ES[k];
+      if (c[0].test(gd) && c[1].test(e)) return { cat: "condizionale", slip: false,
+        hint: "Esa terminación es la del castellano. ¿Cuál es la del condizionale?",
+        explain: "*-ría* es castellano: el condizionale de *" + c[3] + "* termina en *" + c[2] + "*: " + it(e) + "." };
+    }
+    return null;
+  }
+
   function pairRules(g, e, ctx) {
     var r, gs = deaccent(g), es = deaccent(e);
 
@@ -755,6 +806,11 @@
       if (extraNote && r.explain.indexOf(extraNote) < 0) r.explain += " " + extraNote;
       return r;
     }
+
+    // 15b. The endings and spellings the course teaches as rules (-iamo, the h,
+    //      one i, -rei): never «a typo».
+    r = taughtRule(g, e, ctx);
+    if (r) return r;
 
     // 16. Plurale (parole straniere invariabili, plurali irregolari)
     if (g === e + "s" && /[^aeiouàèéìòù]$/.test(e)) return { cat: "plurale", slip: false,
@@ -2171,7 +2227,7 @@
   }
 
   // Verbs that are interchangeable in everyday Italian.
-  var SYN = [["finire", "terminare"], ["cominciare", "iniziare"], ["rimanere", "restare"],
+  var SYN = [["finire", "terminare"], ["cominciare", "iniziare"], ["rimanere", "restare"], ["abitare", "vivere"],
              ["tornare", "ritornare"], ["mandare", "inviare", "spedire"], ["continuare", "proseguire"],
              ["chiedere", "domandare"]];
   function synFamily(lemma) {
@@ -2230,6 +2286,41 @@
     return true;
   }
 
+  var MESI = /^(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)$/;
+  var ONLY_NEXT = /^(un|uno|una|un'|il|lo|la|l'|i|gli|le|due|tre|quattro|cinque|dieci|per|quando|se|a|in|di|con)$/;
+  // «solo» the adverb (è solo un bambino), not the adjective (vive da solo, sono solo).
+  function onlyAdverb(e, i) {
+    var pv = e[i - 1] || "", nx = e[i + 1] || "";
+    if (pv === "non" || ONLY_NEXT.test(nx)) return pv !== "da" || pv === "non";
+    return !!nx && !/^(da|un|uno|così|troppo|molto|sempre)$/.test(pv) && !!pv && !CLOSED_AND[nx] &&
+      !verbForms(pv).some(function (x) { return /^(essere|stare|restare|rimanere|vivere|abitare|sentirsi|lasciare)$/.test(x.lemma); });
+  }
+  var CLOSED_AND = { e: 1, ma: 1, perché: 1, che: 1 };
+  // The verbs with two participles: perduto and veduto are as good as perso and visto.
+  function doublePart(w) { return w.replace(/^perdut([oaie])$/, "pers$1").replace(/^(ri|pre|intra)?vedut([oaie])$/, "$1vist$2"); }
+  /* «Benché piova» for «Anche se piove»: right.  «Benché piove»: the
+     conjunction is fine and the mood is not (null, "ok" or the pair of forms). */
+  var METEO = { piove: "piova", nevica: "nevichi" };
+  function concessive(g, e) {
+    var i = g.findIndex ? g.findIndex(function (w) { return /^(benché|sebbene|benche)$/.test(w); }) : -1;
+    if (i < 0) return null;
+    for (var j = 0; j < e.length - 2; j++) if (e[j] === "anche" && e[j + 1] === "se") {
+      var rg = g.slice(i + 1), re = e.slice(j + 2), same = 0;
+      for (var k = 0; k < Math.min(rg.length, re.length); k++) if (rg[k] === re[k]) same++;
+      if (!rg.length || rg.length !== re.length || i !== j || g.slice(0, i).join(" ") !== e.slice(0, j).join(" ") || same < re.length - 1) return null;
+      for (var m = 0; m < re.length; m++) {
+        var fe = verbForms(re[m]).filter(function (x) { return x.tense === "presente"; })[0], cong = METEO[re[m]] || null;
+        if (!fe && !cong) continue;
+        try { if (!cong) cong = Conj.conjugate(fe.lemma, "congiuntivo")[fe.p]; } catch (err) { cong = null; }
+        if (rg[m] === cong && cong !== re[m]) return { ok: 1 };
+        if (!fe && rg[m] !== re[m]) return null;
+        if (rg[m] === re[m]) return { bad: rg[m], cong: cong, conj: g[i] };
+        if (verbForms(rg[m]).some(function (x) { return x.lemma === fe.lemma && /^congiuntivo/.test(x.tense) && x.p === fe.p; })) return { ok: 1 };
+        return null;
+      }
+    }
+    return null;
+  }
   function synonymFree(g, e) {
     if (g.length !== e.length) return false;
     var diff = 0;
@@ -2247,6 +2338,10 @@
       // ending is the speaker's gender, and genderFree decides that)
       if (MODAL_PP.indexOf(g[i]) >= 0 && MODAL_PP.indexOf(e[i]) >= 0 && g[i].slice(0, -1) === e[i].slice(0, -1) && g[i - 1] !== e[i - 1] &&
           (AVERE.indexOf(g[i - 1]) >= 0 || ESSERE.indexOf(g[i - 1]) >= 0) && modalPpOk(g[i - 1], g[i])) { diff++; continue; }
+      // in maggio = a maggio; perduto = perso; soltanto = solo (the adverb)
+      if (/^(a|ad|in)$/.test(g[i]) && /^(a|ad|in)$/.test(e[i]) && MESI.test(e[i + 1] || "") && g[i + 1] === e[i + 1]) { diff++; continue; }
+      if (doublePart(g[i]) === e[i]) { diff++; continue; }
+      if (/^(soltanto|solamente)$/.test(g[i]) && e[i] === "solo" && onlyAdverb(e, i)) { diff++; continue; }
       var fg = verbForms(g[i]), fe = verbForms(e[i]);
       var pg = participleOf(g[i]), pe = participleOf(e[i]);
       var ok = fe.some(function (a) {
@@ -3092,6 +3187,26 @@
     if (genderFree(g, e, target, ctx)) {
       res.verdict = "giusto";
       res.note = "Vale en femenino o en masculino: la terminación sigue a quien habla (sono stanco, sono stanca).";
+      return res;
+    }
+    var cs = concessive(g, e);
+    if (cs && cs.ok && /anche se/i.test(String(ctx.stem || "") + String(ctx.prompt || ""))) {
+      res.verdict = "sbagliato"; res.cat = "congiuntivo"; res.label = LABEL.congiuntivo; res.all = ["congiuntivo"];
+      res.hint = "La frase está bien, pero la consigna pide otro conector.";
+      res.explain = "Con *benché* y congiuntivo también se dice; acá se practica *anche se*, que va con indicativo: " + it(target) + ".";
+      return res;
+    }
+    if (cs && cs.ok) {
+      res.verdict = "giusto"; res.level = "aceptable"; res.natural = target;
+      res.note = "También vale: *benché* y *sebbene* piden congiuntivo, y lo pusiste. En el modelo: " + it(target) + ".";
+      return res;
+    }
+    if (cs) {
+      res.verdict = "sbagliato"; res.cat = "congiuntivo"; res.label = LABEL.congiuntivo; res.all = ["congiuntivo"];
+      res.hint = "Mirá la palabra que abre: ¿qué modo pide?";
+      res.explain = "*" + cs.conj + "* pide congiuntivo" + (cs.cong ? " (" + it(cs.conj + " " + cs.cong) + ")" : "") + ". Con " + it(cs.bad) + ", en indicativo, va *anche se*: " + it("anche se " + cs.bad) + ".";
+      res.given.forEach(function (w) { if (w.w === cs.conj || w.w === cs.bad) w.bad = true; });
+      res.fixed.forEach(function (w) { if (w.w === "anche" || w.w === "se") w.fix = true; });
       return res;
     }
     // Termino for finisco, resto for rimango: same meaning, same person and tense.
