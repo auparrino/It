@@ -27,8 +27,8 @@
              ["Woher *kommst* du?", "¿De dónde sos?"],
              ["In Köln *wohnt* Paul.", "En Colonia vive Paul."]],
         q: "¿Dónde va el verbo conjugado (wohne, kommst)?",
-        answer: "Siempre en el segundo lugar",
-        options: ["Siempre en el segundo lugar", "Siempre después del sujeto", "Al final de la oración"],
+        answer: "En el segundo lugar, abra lo que abra",
+        options: ["En el segundo lugar, abra lo que abra", "Detrás del sujeto, abra lo que abra", "Al final, abra lo que abra"],
         no: "Si el primer lugar lo ocupa otra cosa (*In Berlin*, *Woher*), el verbo igual va segundo y el sujeto pasa detrás: *In Berlin wohne ich*."
       }
     },

@@ -185,7 +185,7 @@ WEEK = {
             },
             {
                 "h": "Referir: qué hace el autor con lo que dice",
-                "r": "Para referir, elegí el verbo que muestra **qué hace** el autor: no es lo mismo *behaupten* (afirmar, a veces sin pruebas) que *einräumen* (admitir, conceder). Lo que dice va en **Konjunktiv I** (semana 35) o con *dass*. Para atribuir: *laut* + Dat., *nach Ansicht* + Gen., *der Autorin zufolge*, *wie die Autorin schreibt*.",
+                "r": "Para referir, elegí el verbo que muestra **qué hace** el autor: no es lo mismo *behaupten* (afirmar, a veces sin pruebas) que *einräumen* (admitir, conceder). Lo que dice va en **Konjunktiv I** (semana 35) o con *dass*. Para atribuir: *laut* + Dat. o Gen., *nach Ansicht* + Gen., *der Autorin zufolge*, *wie die Autorin schreibt*.",
                 "table": {"head": ["Verbo", "Qué hace el autor"], "rows": [
                     ["behaupten", "afirma (sin que esté probado)"],
                     ["betonen, hervorheben", "destaca, subraya"],
@@ -260,7 +260,7 @@ WEEK = {
         ty(1, "Reescribí empezando con *Darüber hinaus*.", "Die Methode ist außerdem billig.", "Darüber hinaus ist die Methode billig.", note="Conector en posición 1, verbo segundo, sujeto detrás."),
         ty(1, "Reescribí con *nämlich* en vez de *denn*.", "Ich bleibe zu Hause, denn ich bin krank.", "Ich bleibe zu Hause, ich bin nämlich krank.", V("Ich bleibe zu Hause, ich bin nämlich krank.", "Ich bleibe zu Hause. Ich bin nämlich krank."), "*nämlich* va dentro de la segunda oración, nunca primero."),
         tr(1, "En otras palabras: el proyecto fracasó.", "Mit anderen Worten: Das Projekt ist gescheitert.", V("Mit anderen Worten: Das Projekt ist gescheitert.", "Mit anderen Worten, das Projekt ist gescheitert.", "Mit anderen Worten ist das Projekt gescheitert.", "Mit anderen Worten: Das Projekt scheiterte.", "Mit anderen Worten: Das Projekt ist fehlgeschlagen.", "Mit anderen Worten, das Projekt ist fehlgeschlagen.", "Mit anderen Worten ist das Projekt fehlgeschlagen."), "*mit anderen Worten* con dos puntos, o en posición 1 con inversión."),
-        tr(1, "Primero se describe el problema.", "Zunächst wird das Problem beschrieben.", ["Zunächst wird das Problem beschrieben.", "Zuerst wird das Problem beschrieben.", "Zunächst wird das Problem dargestellt.", "Zuerst wird das Problem dargestellt."], "*Zunächst* en posición 1 + pasiva."),
+        tr(1, "Primero se describe el problema.", "Zunächst wird das Problem beschrieben.", ["Zunächst wird das Problem beschrieben.", "Zuerst wird das Problem beschrieben.", "Zunächst wird das Problem dargestellt.", "Zuerst wird das Problem dargestellt.", "Als Erstes wird das Problem beschrieben."], "*Zunächst* en posición 1 + pasiva."),
         li(1, "beziehungsweise", ["beziehungsweise", "bezüglich", "beispielsweise"], "*beziehungsweise* (bzw.) = o bien / respectivamente; *beispielsweise* = por ejemplo."),
         # parte 2 — resumir y referir
         ch(2, "Elegí la preposición.", "Der Artikel befasst sich ___ der Frage, ob Homeoffice produktiver ist.", "mit", ["mit", "von", "über"], "*sich befassen mit* + Dat."),
@@ -269,7 +269,7 @@ WEEK = {
         ch(2, "Elegí el verbo.", "Im ersten Abschnitt ___ der Autor auf die Ursachen ein.", "geht", ["geht", "kommt", "nimmt"], "*eingehen auf* = ocuparse de, tratar."),
         ch(2, "Elegí el orden.", "Alles in allem ___.", "war die Konferenz ein Erfolg", ["war die Konferenz ein Erfolg", "die Konferenz war ein Erfolg", "die Konferenz ein Erfolg war"], "*alles in allem* ocupa la posición 1: inversión."),
         ch(2, "¿Qué expresión sirve para resumir?", "(en resumidas cuentas)", "unterm Strich", ["unterm Strich", "unter anderem", "unter Umständen"], "*unterm Strich* = en resumidas cuentas; *unter anderem* = entre otras cosas; *unter Umständen* = eventualmente."),
-        cz(2, "Escribí la palabra que falta (según).", "___ der Studie schlafen Jugendliche zu wenig.", "Laut", ["Laut", "Nach", "Gemäß"], "*laut* + Dat. = según."),
+        cz(2, "Escribí la palabra que falta (según).", "___ der Studie schlafen Jugendliche zu wenig.", "Laut", ["Laut", "Nach", "Gemäß"], "*laut* = según: acá *der Studie* puede ser dativo o genitivo, las dos valen."),
         cz(2, "Escribí el verbo de decir.", "Der Autor ___, die Regierung habe versagt.", "behauptet", ["behauptet", "meint", "schreibt", "betont", "sagt", "erklärt", "kritisiert"], "Verbo de decir + Konjunktiv I (*habe*)."),
         cz(2, "Escribí el presente de *einräumen*.", "Sie ___ jedoch ein, dass die Datenlage dünn sei.", "räumt", note="*einräumen* es separable: *sie räumt … ein*."),
         cz(2, "Escribí la palabra que falta.", "___ gesagt: Das Projekt war zu teuer.", "Kurz", note="*Kurz gesagt:* = en pocas palabras."),

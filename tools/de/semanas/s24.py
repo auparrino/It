@@ -123,6 +123,7 @@ WEEK = {
                 ],
                 "warn": "En castellano coloquial a veces se pierde la preposición («la chica que salí con ella»); en alemán **nunca**: la preposición va siempre adelante del pronombre. *der Freund, dem ich reise mit* es imposible.",
                 "tip": "Con los verbos con preposición de la semana 22 sale solo: *warten auf* → *der Bus, auf den ich warte*; *sich freuen auf* → *die Reise, auf die ich mich freue*.",
+                "more": ["El relativo **nunca se junta** con la preposición: *das Haus, **in dem** ich wohne* (no «im ich wohne»). Tampoco se junta cuando *dem* señala («en ese, en esa»): *In **dem** Haus wohnt Anna* = en esa casa; *im Haus* = en la casa."],
                 "q": [
                     q("Completá: *Das ist der Freund, mit ___ ich in Urlaub fahre.*", "dem", ["dem", "den", "der"],
                       why="*mit* pide dativo, y *der Freund* es masculino: *mit dem*."),
@@ -219,7 +220,7 @@ WEEK = {
         cz(0, "Escribí el relativo.", "Das Kind, ___ dort spielt, ist mein Neffe.", "das", note="Neutro, sujeto: *das*."),
         cz(0, "Escribí el relativo.", "Ich suche eine Wohnung, ___ einen Balkon hat.", "die", note="*die Wohnung* es sujeto de *hat*: *die*."),
         cz(0, "Escribí el relativo.", "Kennst du den Mann, ___ wir gestern getroffen haben?", "den", note="*Wir haben den Mann getroffen*: objeto → *den*."),
-        tr(0, "Es el libro que leo.", "Das ist das Buch, das ich lese.", ["Das ist das Buch, das ich lese.", "Das ist das Buch, das ich gerade lese.", "Das ist das Buch das ich lese."], "*das Buch, das…*: relativo neutro, verbo al final."),
+        tr(0, "Es el libro que leo.", "Das ist das Buch, das ich lese.", ["Das ist das Buch, das ich lese.", "Das ist das Buch, das ich gerade lese.", "Das ist das Buch das ich lese.", "Es ist das Buch, das ich lese.", "Es ist das Buch, das ich gerade lese."], "*das Buch, das…*: relativo neutro, verbo al final."),
         tr(0, "Tengo un hermano que vive en Mendoza.", "Ich habe einen Bruder, der in Mendoza wohnt.", ["Ich habe einen Bruder, der in Mendoza wohnt.", "Ich habe einen Bruder, der in Mendoza lebt.", "Ich habe einen Bruder der in Mendoza wohnt."], "*einen Bruder* está en acusativo en la principal, pero en la relativa es sujeto: *der*."),
         tr(0, "El café que tomo es muy fuerte.", "Der Kaffee, den ich trinke, ist sehr stark.", ["Der Kaffee, den ich trinke, ist sehr stark."], "Objeto en la relativa: *den*. Después de la coma sigue la principal: *ist*."),
         # parte 1 — dativo y preposición
@@ -235,8 +236,8 @@ WEEK = {
         cz(1, "Escribí el relativo.", "Der Stuhl, auf ___ du sitzt, ist kaputt.", "dem", note="*sitzen auf* (dónde) + dativo: *dem*."),
         cz(1, "Escribí el relativo.", "Das ist die Reise, auf ___ ich mich so freue.", "die", note="*sich freuen auf* + acusativo, femenino: *die*."),
         cz(1, "Escribí el relativo.", "Der Mann, ___ ich das Paket gegeben habe, war sehr freundlich.", "dem", note="*geben*: la persona va en dativo → *dem*."),
-        tr(1, "Es el amigo con el que viajé.", "Das ist der Freund, mit dem ich gereist bin.", ["Das ist der Freund, mit dem ich gereist bin.", "Das ist der Freund, mit dem ich gefahren bin.", "Das ist der Freund mit dem ich gereist bin."], "*mit dem* al principio de la relativa; *reisen* hace el Perfekt con *sein*."),
-        tr(1, "La empresa para la que trabajo es grande.", "Die Firma, für die ich arbeite, ist groß.", ["Die Firma, für die ich arbeite, ist groß."], "*für* + acusativo: *für die*."),
+        tr(1, "Es el amigo con el que viajé.", "Das ist der Freund, mit dem ich gereist bin.", ["Das ist der Freund, mit dem ich gereist bin.", "Das ist der Freund, mit dem ich gefahren bin.", "Das ist der Freund mit dem ich gereist bin.", "Es ist der Freund, mit dem ich gereist bin.", "Das ist der Freund, mit dem ich verreist bin."], "*mit dem* al principio de la relativa; *reisen* hace el Perfekt con *sein*."),
+        tr(1, "La empresa para la que trabajo es grande.", "Die Firma, für die ich arbeite, ist groß.", ["Die Firma, für die ich arbeite, ist groß.", "Die Firma, bei der ich arbeite, ist groß.", "Die Firma, in der ich arbeite, ist groß.", "Das Unternehmen, für das ich arbeite, ist groß."], "*für* + acusativo: *für die*."),
         ty(1, "Escribí el relativo.", "dativo plural (a los que, a quienes)", "denen", note="Dativo plural: *denen*, no *den*."),
         # parte 1 — repaso: der/die/das demostrativo (semana 15) y adjetivo
         ch(1, "¿Relativo o demostrativo?", "Kennst du Tom? – Ja, den kenne ich gut.", "demostrativo: verbo segundo, «a ese»", ["demostrativo: verbo segundo, «a ese»", "relativo: verbo al final, «al que»", "artículo: acompaña a un sustantivo"], "Mismas formas que el relativo, pero acá abre una oración principal (verbo en 2.º lugar). El relativo manda el verbo al final: *Tom, den ich gut kenne*."),
@@ -257,7 +258,7 @@ WEEK = {
         cz(2, "Escribí el relativo.", "Eine Bibliothek ist ein Ort, ___ man Bücher ausleihen kann.", "wo", ["wo", "an dem"], "Lugar: *wo* (o *an dem*, por *der Ort*)."),
         cz(2, "Escribí el relativo.", "Eine Schere ist ein Gegenstand, mit ___ man Papier schneidet.", "dem", note="Concuerda con *der Gegenstand*: *mit dem*."),
         cz(2, "Escribí el relativo.", "Ein Kellner ist jemand, ___ im Restaurant arbeitet.", "der", note="*jemand, der…*"),
-        tr(2, "Es todo lo que tengo.", "Das ist alles, was ich habe.", ["Das ist alles, was ich habe.", "Das ist alles was ich habe."], "*alles, was…*"),
+        tr(2, "Es todo lo que tengo.", "Das ist alles, was ich habe.", ["Das ist alles, was ich habe.", "Das ist alles was ich habe.", "Es ist alles, was ich habe."], "*alles, was…*"),
         tr(2, "Un taxista es alguien que maneja un taxi.", "Ein Taxifahrer ist jemand, der Taxi fährt.", ["Ein Taxifahrer ist jemand, der Taxi fährt.", "Ein Taxifahrer ist jemand, der ein Taxi fährt.", "Ein Taxifahrer ist jemand der Taxi fährt.", "Ein Taxifahrer ist jemand der ein Taxi fährt."], "Definir personas: *jemand, der…*"),
         ty(2, "Escribí en alemán.", "«todo lo que sé»", "alles, was ich weiß", ["alles, was ich weiß", "alles was ich weiß"], "*alles, was…*, con el verbo al final."),
         li(2, "jemand", ["jemand", "niemand", "jemals"], "*jemand* = alguien; *niemand* = nadie."),

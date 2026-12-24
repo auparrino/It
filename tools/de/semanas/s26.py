@@ -241,7 +241,7 @@ WEEK = {
         cz(0, "Escribí el artículo definido (el, la, los) (del cliente).", "die Meinung ___ Kunden", "des", note="Masculino: *des*; y *Kunde* toma *-n*."),
         cz(0, "Escribí *Film* en genitivo.", "das Ende des ___", "Films", ["Films", "Filmes"], "Masculino: *des Films* (o *Filmes*)."),
         tr(0, "el auto de mi papá", "das Auto meines Vaters", ["das Auto meines Vaters", "das Auto von meinem Vater"], "Genitivo detrás: *meines Vaters*. En el habla, *von meinem Vater*."),
-        tr(0, "el nombre de la calle", "der Name der Straße", note="*die Straße* → genitivo *der Straße*."),
+        tr(0, "el nombre de la calle", "der Name der Straße", ["der Name der Straße", "der Straßenname"], note="*die Straße* → genitivo *der Straße*."),
         ty(0, "Escribí con genitivo.", "«la casa de mis padres»", "das Haus meiner Eltern", note="Plural: *meiner Eltern*."),
         # parte 0 — wessen, masculinos con -n y repaso del adjetivo
         cz(0, "Escribí la palabra interrogativa (¿de quién?).", "___ Koffer ist das? – Das ist Annas Koffer.", "Wessen", note="Genitivo de *wer*: *Wessen?* + sustantivo, sin artículo. En la charla: *Wem gehört der Koffer?*"),
@@ -257,7 +257,7 @@ WEEK = {
         ch(0, "Encontrá el error.", "¿Qué oración tiene un error?", "Das ist das Hotel, dessen das Restaurant so gut ist.", ["Das ist das Hotel, dessen das Restaurant so gut ist.", "Das ist das Hotel, dessen Restaurant so gut ist.", "Das ist das Hotel, dessen neues Restaurant so gut ist."], "Después de *dessen/deren* no va artículo: *dessen Restaurant*. El adjetivo lleva terminación fuerte: *dessen neues Restaurant*."),
         cz(0, "Escribí *dessen* o *deren*.", "Das Kind, ___ Eltern noch nicht da sind, wartet am Ausgang.", "dessen", note="El dueño es *das Kind* (neutro) → *dessen*, aunque *Eltern* sea plural."),
         tr(0, "la mujer cuyo hijo es médico", "die Frau, deren Sohn Arzt ist", ["die Frau, deren Sohn Arzt ist", "die Frau deren Sohn Arzt ist"], "El dueño es *die Frau* → *deren*; *Sohn* sin artículo y verbo al final."),
-        tr(0, "El hombre cuyo auto está roto vive al lado.", "Der Mann, dessen Auto kaputt ist, wohnt nebenan.", ["Der Mann, dessen Auto kaputt ist, wohnt nebenan.", "Der Mann, dessen Auto kaputt ist, wohnt neben uns.", "Der Mann, dessen Auto kaputt ist, wohnt nebenan bei uns."], "*der Mann* → *dessen*; la relativa va entre comas y termina con el verbo (*ist*)."),
+        tr(0, "El hombre cuyo auto está roto vive al lado.", "Der Mann, dessen Auto kaputt ist, wohnt nebenan.", ["Der Mann, dessen Auto kaputt ist, wohnt nebenan.", "Der Mann, dessen Auto kaputt ist, wohnt neben uns.", "Der Mann, dessen Auto kaputt ist, wohnt nebenan bei uns.", "Der Mann, dessen Auto kaputt ist, lebt nebenan."], "*der Mann* → *dessen*; la relativa va entre comas y termina con el verbo (*ist*)."),
         ty(0, "Uní con *dessen* o *deren*.", "Das ist meine Nachbarin. Ihr Hund bellt immer.", "Das ist meine Nachbarin, deren Hund immer bellt.", ["Das ist meine Nachbarin, deren Hund immer bellt.", "Das ist meine Nachbarin deren Hund immer bellt."], "*ihr Hund* (de ella) → *deren Hund*; verbo al final."),
         # parte 1 — wegen, trotz, während
         ch(1, "Elegí la preposición.", "___ des Streiks fallen viele Züge aus.", "Wegen", ["Wegen", "Trotz", "Statt"], "La huelga es la causa: *wegen*."),
@@ -272,9 +272,9 @@ WEEK = {
         cz(1, "Escribí el artículo definido (el, la, los) (der Flug).", "Während ___ Fluges habe ich einen Film gesehen.", "des", note="*während des Fluges*."),
         cz(1, "Escribí *stark* con la terminación.", "Wegen des ___ Regens fällt das Konzert aus.", "starken", note="Adjetivo en genitivo con artículo: *-en*."),
         cz(1, "Escribí la preposición.", "Wir konnten ___ des Streiks nicht fliegen. (por la huelga)", "wegen", note="Causa: *wegen des Streiks*."),
-        tr(1, "Por la huelga, el tren no viene.", "Wegen des Streiks kommt der Zug nicht.", ["Wegen des Streiks kommt der Zug nicht.", "Der Zug kommt wegen des Streiks nicht.", "Wegen des Streiks fällt der Zug aus.", "Der Zug fällt wegen des Streiks aus."], "*wegen des Streiks*, y el verbo segundo."),
+        tr(1, "Por la huelga, el tren no viene.", "Wegen des Streiks kommt der Zug nicht.", ["Wegen des Streiks kommt der Zug nicht.", "Der Zug kommt wegen des Streiks nicht.", "Wegen des Streiks fällt der Zug aus.", "Der Zug fällt wegen des Streiks aus.", "Wegen des Streiks fährt der Zug nicht.", "Der Zug fährt wegen des Streiks nicht."], "*wegen des Streiks*, y el verbo segundo."),
         tr(1, "A pesar de la lluvia, salimos a caminar.", "Trotz des Regens sind wir spazieren gegangen.", ["Trotz des Regens sind wir spazieren gegangen.", "Trotz des Regens gingen wir spazieren.", "Trotz des Regens gehen wir spazieren.", "Wir sind trotz des Regens spazieren gegangen.", "Wir gehen trotz des Regens spazieren."], "*trotz des Regens*."),
-        tr(1, "Durante el viaje leí un libro.", "Während der Reise habe ich ein Buch gelesen.", ["Während der Reise habe ich ein Buch gelesen.", "Ich habe während der Reise ein Buch gelesen.", "Während der Fahrt habe ich ein Buch gelesen.", "Ich habe während der Fahrt ein Buch gelesen.", "Während der Reise las ich ein Buch."], "*während der Reise* (femenino)."),
+        tr(1, "Durante el viaje leí un libro.", "Während der Reise habe ich ein Buch gelesen.", ["Während der Reise habe ich ein Buch gelesen.", "Ich habe während der Reise ein Buch gelesen.", "Während der Fahrt habe ich ein Buch gelesen.", "Ich habe während der Fahrt ein Buch gelesen.", "Während der Reise las ich ein Buch.", "Während der Fahrt las ich ein Buch."], "*während der Reise* (femenino)."),
         # parte 2 — preguntas indirectas y reclamos
         ch(2, "Elegí el final.", "Wissen Sie, wann ___?", "der Zug abfährt", ["der Zug abfährt", "fährt der Zug ab", "der Zug fährt ab"], "Pregunta indirecta: verbo al final, separable junto."),
         ch(2, "Elegí la conjunción.", "Ich weiß nicht, ___ der Zug pünktlich ist.", "ob", ["ob", "wenn", "als"], "Pregunta de sí o no: *ob*."),
@@ -306,7 +306,7 @@ WEEK = {
         ch(1, "Elegí.", "Ich gehe nie ohne ___ Handy aus dem Haus.", "mein", ["mein", "meinem", "meinen"], "*ohne* + acusativo; *das Handy* es neutro, y en acusativo neutro queda *mein* (sin terminación)."),
         tr(1, "A partir de la semana que viene tengo vacaciones.", "Ab nächster Woche habe ich Urlaub.", ["Ab nächster Woche habe ich Urlaub.", "Ab nächste Woche habe ich Urlaub.", "Ich habe ab nächster Woche Urlaub.", "Ich habe ab nächste Woche Urlaub.", "Ab nächster Woche habe ich Ferien.", "Ich habe ab nächster Woche Ferien."], "«A partir de» = *ab* (con dativo: *ab nächster Woche*; en el habla también *ab nächste Woche*)."),
         # parte 2 — repaso: el dativo de quien lo siente (semana 17)
-        tr(2, "Me da igual.", "Das ist mir egal.", ["Das ist mir egal.", "Es ist mir egal.", "Mir ist das egal.", "Ist mir egal.", "Mir ist es egal."], "La persona a la que le da igual va en dativo: *mir*. «Ich bin egal» significa «yo no importo»."),
+        tr(2, "Me da igual.", "Das ist mir egal.", ["Das ist mir egal.", "Es ist mir egal.", "Mir ist das egal.", "Ist mir egal.", "Mir ist es egal.", "Das ist mir gleich."], "La persona a la que le da igual va en dativo: *mir*. «Ich bin egal» significa «yo no importo»."),
         cz(2, "Escribí el posesivo.", "Sie ist ___ Mutter sehr ähnlich. (su = de ella)", "ihrer", note="*ähnlich* + dativo: *ihrer Mutter* (die Mutter). «Se parece **a**…» → dativo."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error

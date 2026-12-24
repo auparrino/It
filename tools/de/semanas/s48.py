@@ -157,6 +157,7 @@ WEEK = {
                     ["Ich *interessiere mich für* Geschichte. → Mein *Interesse an* Geschichte wächst.", "Me interesa la historia. → Mi interés por la historia crece."],
                 ],
                 "warn": "La trampa clásica es calcar el castellano: «interés **por**» no se traduce con *durch* ni con *von*. Lo normal es *Interesse **an** + Dat.*; *Interesse für* también se oye (*Interesse für etwas zeigen*), pero *an* es la opción segura en un texto formal.",
+                "tip": "Ojo con el genitivo: *die Kritik **des** Ministers* es la que hace él; *die Kritik **am** Minister*, la que le hacen a él. En castellano, «la crítica del ministro» puede ser las dos.",
                 "q": [
                     q("*kritisieren* → *die Kritik ___*", "an", ["an", "über", "gegen"]),
                     q("*lieben* → *die Liebe ___*", "zu", ["zu", "für", "an"]),
@@ -243,7 +244,7 @@ WEEK = {
         cz(0, "Escribí la preposición.", "Viele Rentner sind ___ Hilfe angewiesen.", "auf", note="*angewiesen auf* + Akk. = depender de algo para arreglárselas."),
         cz(0, "Escribí el da-compuesto.", "Ich bin ___ überzeugt, dass wir das schaffen.", "davon", note="*überzeugt von* + oración → *davon, dass …*"),
         cz(0, "Escribí el da-compuesto.", "Er ist stolz ___, dass er die Prüfung bestanden hat.", "darauf", note="*stolz auf* + oración → *darauf, dass …* (con *r* porque *auf* empieza con vocal)."),
-        tr(0, "Estoy orgulloso de mi equipo.", "Ich bin stolz auf mein Team.", ["Ich bin stolz auf mein Team.", "Ich bin stolz auf meine Mannschaft.", "Auf mein Team bin ich stolz."], "*stolz auf* + Akk."),
+        tr(0, "Estoy orgulloso de mi equipo.", "Ich bin stolz auf mein Team.", ["Ich bin stolz auf mein Team.", "Ich bin stolz auf meine Mannschaft.", "Auf mein Team bin ich stolz.", "Ich bin auf mein Team stolz."], "*stolz auf* + Akk."),
         tr(0, "Estamos de acuerdo con la propuesta.", "Wir sind mit dem Vorschlag einverstanden.", ["Wir sind mit dem Vorschlag einverstanden.", "Mit dem Vorschlag sind wir einverstanden.", "Wir sind einverstanden mit dem Vorschlag."], "*einverstanden mit* + Dat.; el adjetivo, al final."),
         tr(0, "Él está convencido de que tiene razón.", "Er ist davon überzeugt, dass er recht hat.", V("Er ist davon überzeugt, dass er recht hat.", "Er ist davon überzeugt, dass er Recht hat.", "Er ist überzeugt, dass er recht hat.", "Er ist überzeugt, dass er Recht hat."), "*davon überzeugt, dass …*; el *davon* acá es opcional."),
         # parte 1 — sustantivos con preposición

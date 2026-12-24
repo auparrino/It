@@ -42,9 +42,17 @@ def cz(part, prompt, stem, answer, accept=None, note=""):
             "answer": answer, "accept": _acc(answer, accept), "note": note}
 
 
+# dos grafías o formas de lo mismo: si una está bien, la otra también
+_GEMELAS = [("zu Hause", "zuhause"), ("hätte gern ", "hätte gerne "), ("würde gern ", "würde gerne "),
+            ("m Samstag", "m Sonnabend")]
+
+
 def tr(part, stem, answer, accept=None, note=""):
+    acc = _acc(answer, accept)
+    for una, otra in _GEMELAS:
+        acc += [a.replace(una, otra) for a in acc if una in a and a.replace(una, otra) not in acc]
     return {"type": "translate", "part": part, "prompt": "Traducí al alemán.", "stem": stem,
-            "answer": answer, "accept": _acc(answer, accept), "note": note}
+            "answer": answer, "accept": acc, "note": note}
 
 
 def ty(part, prompt, stem, answer, accept=None, note=""):

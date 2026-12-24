@@ -191,7 +191,7 @@ WEEK = {
                 "tip": "*laut* también es «fuerte» (de volumen): *Die Musik ist laut*. Delante de un sustantivo y sin verbo cerca, es «según».",
                 "q": [
                     q("Completá: *___ Bericht zufolge …*", "Dem", ["Dem", "Des", "Den"],
-                      why="*zufolge* va detrás y pide dativo: *dem Bericht zufolge*. Las otras de este grupo piden genitivo."),
+                      why="*zufolge* va detrás y pide dativo: *dem Bericht zufolge*. Casi todas las demás de esta semana piden genitivo."),
                     q("¿Dónde va *zufolge*?", "detrás del sustantivo", ["detrás del sustantivo", "delante del artículo", "al final de la oración"]),
                 ],
             },

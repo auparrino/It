@@ -235,7 +235,7 @@ WEEK = {
         cz(0, "Escribí la palabra austríaca (crema batida).", "Den Apfelstrudel gibt es mit ___.", "Schlagobers", ["Schlagobers", "Obers"], "*das Schlagobers* = *die Schlagsahne*."),
         ty(0, "Escribí el equivalente de Alemania.", "die Erdäpfel (Austria) → die …", "Kartoffeln", ["Kartoffeln", "die Kartoffeln", "Kartoffel", "die Kartoffel"], "*Erdapfel* = «manzana de la tierra», como el francés *pomme de terre*."),
         ty(0, "Escribí el equivalente de Alemania, con der, die o das.", "die Marille (Austria)", "die Aprikose", ["die Aprikose", "Aprikose"], "*die Marille* = *die Aprikose* = el damasco."),
-        tr(0, "Este año vamos a Viena. (en austríaco)", "Heuer fahren wir nach Wien.", ["Heuer fahren wir nach Wien.", "Wir fahren heuer nach Wien."], "*heuer* = este año."),
+        tr(0, "Este año vamos a Viena. (en austríaco)", "Heuer fahren wir nach Wien.", ["Heuer fahren wir nach Wien.", "Wir fahren heuer nach Wien.", "Heuer fliegen wir nach Wien.", "Wir fliegen heuer nach Wien."], "*heuer* = este año."),
         tr(0, "Quisiera dos kilos de papas. (en austríaco)", "Ich hätte gern zwei Kilo Erdäpfel.", ["Ich hätte gern zwei Kilo Erdäpfel.", "Ich hätte gerne zwei Kilo Erdäpfel.", "Ich möchte zwei Kilo Erdäpfel."], "*Erdäpfel* en Austria; *Kartoffeln* en Alemania."),
         # parte 1 — Suiza
         ch(1, "¿Cómo saludás formalmente en Zúrich?", "(¡Buen día!)", "Grüezi!", ["Grüezi!", "Moin!", "Servus!"], "*Grüezi* = saludo formal suizo."),

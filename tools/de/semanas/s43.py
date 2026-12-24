@@ -101,6 +101,7 @@ WEEK = {
                     ["müssen", "obligación clara (más fuerte)", "Ich hätte es wissen müssen."],
                     ["können", "posibilidad desperdiciada; reproche", "Du hättest mir helfen können!"],
                     ["nicht dürfen", "no estaba permitido / no tendría que", "Das hätte nicht passieren dürfen."],
+                    ["nicht müssen", "no hacía falta", "Du hättest nicht kochen müssen."],
                 ]},
                 "ex": [
                     ["Wir *hätten* das Spiel gewinnen *können*.", "Podríamos haber ganado el partido."],
@@ -310,7 +311,7 @@ WEEK = {
         cz(2, "Escribí la forma de *können*.", "Er spricht zu leise, als dass man ihn verstehen ___.", "könnte", note="Consecuencia irreal: Konjunktiv II, *könnte*."),
         cz(2, "Escribí la forma de *sein* (sin *ob*).", "Er tut, als ___ ihm alles gleichgültig.", "wäre", note="*als wäre ihm alles gleichgültig* = como si todo le diera igual."),
         tr(2, "Vamos a ir, a menos que llueva.", "Wir gehen hin, es sei denn, es regnet.",
-           V(["Wir gehen hin", "Wir gehen", "Wir werden hingehen", "Wir kommen", "Wir fahren hin"], ", es sei denn, ", ["es regnet", "dass es regnet"], "."),
+           V(["Wir gehen hin", "Wir gehen", "Wir werden hingehen", "Wir kommen", "Wir fahren hin"], ", es sei denn, ", ["es regnet", "dass es regnet"], ".") + ["Wir gehen hin, außer es regnet.", "Wir gehen hin, außer wenn es regnet.", "Wir gehen, außer es regnet.", "Wir gehen, außer wenn es regnet."],
            "*es sei denn* + indicativo: *es regnet*."),
         tr(2, "Es demasiado tarde como para que podamos cambiar algo.", "Es ist zu spät, als dass wir etwas ändern könnten.",
            V("Es ist zu spät, als dass wir ", ["", "noch "], "etwas ", ["", "daran "], "ändern könnten."),

@@ -303,7 +303,7 @@ WEEK = {
         cz(1, "Escribí la pregunta con wo-.", "___ ärgerst du dich? – Über das Wetter.", "Worüber", note="*sich ärgern über* → *Worüber?*"),
         tr(1, "¿Qué estás esperando?", "Worauf wartest du?", note="Una cosa: *wo-r-auf*."),
         tr(1, "¿Con quién hablás?", "Mit wem sprichst du?", ["Mit wem sprichst du?", "Mit wem redest du?"], "Persona + dativo: *mit wem?*"),
-        tr(1, "¿De qué se trata?", "Worum geht es?", ["Worum geht es?", "Worum geht's?"], "*es geht um* → *Worum geht es?*"),
+        tr(1, "¿De qué se trata?", "Worum geht es?", ["Worum geht es?", "Worum geht's?", "Worum handelt es sich?"], "*es geht um* → *Worum geht es?*"),
         ty(1, "Escribí la pregunta.", "«¿De qué tenés miedo?» (Angst haben vor)", "Wovor hast du Angst?", note="*vor* → *wovor*, sin *r* porque empieza con consonante."),
         li(1, "woran", ["woran", "warum", "davon"], "*woran* = wo + r + an: «¿en qué?»."),
         # parte 2 — responder y medios
@@ -319,7 +319,7 @@ WEEK = {
         cz(2, "Escribí el compuesto con da-.", "Es geht ___, dass alle pünktlich sind.", "darum", note="*es geht um* → *Es geht darum, dass…*"),
         cz(2, "Escribí el compuesto con da-.", "Träumst du von einem eigenen Haus? – Ja, ich träume ___.", "davon", note="*träumen von* + cosa → *davon*."),
         cz(2, "Escribí la preposición.", "Ich beschwere mich ___ die laute Musik.", "über", note="*sich beschweren über* + acusativo."),
-        tr(2, "Me alegra que estés acá.", "Ich freue mich, dass du hier bist.", ["Ich freue mich, dass du hier bist.", "Ich freue mich, dass du da bist.", "Ich freue mich darüber, dass du hier bist.", "Ich freue mich darüber, dass du da bist.", "Ich freue mich dass du hier bist.", "Ich freue mich dass du da bist.", "Es freut mich, dass du hier bist.", "Es freut mich, dass du da bist.", "Es freut mich dass du hier bist.", "Es freut mich dass du da bist."], "Algo que ya pasa: *sich freuen (darüber), dass…*, con el verbo al final."),
+        tr(2, "Me alegra que estés acá.", "Ich freue mich, dass du hier bist.", ["Ich freue mich, dass du hier bist.", "Ich freue mich, dass du da bist.", "Ich freue mich darüber, dass du hier bist.", "Ich freue mich darüber, dass du da bist.", "Ich freue mich dass du hier bist.", "Ich freue mich dass du da bist.", "Es freut mich, dass du hier bist.", "Es freut mich, dass du da bist.", "Es freut mich dass du hier bist.", "Es freut mich dass du da bist.", "Ich bin froh, dass du da bist.", "Ich bin froh, dass du hier bist.", "Schön, dass du da bist.", "Schön, dass du hier bist."], "Algo que ya pasa: *sich freuen (darüber), dass…*, con el verbo al final."),
         tr(2, "Sí, me acuerdo (no me lo olvido).", "Ja, ich denke daran.", accept=["Ja, ich denke daran.", "Ja, ich denke dran.", "Ja, ich vergesse es nicht.", "Ja, ich werde daran denken."], note="*Ich denke daran* = lo tengo presente, no me olvido."),
         tr(2, "Chateo con mi hermana.", "Ich chatte mit meiner Schwester.", note="*chatten mit* + dativo: *mit meiner Schwester*."),
         ty(2, "Escribí el compuesto con da- de *über*.", "da + über", "darüber", note="*über* empieza con vocal: se agrega *r*."),
