@@ -7,7 +7,8 @@ var pack = require("./pack.js"), solo = process.argv.filter(function (a) { retur
 // [respuesta buena, lo que se escribió, qué vale, en qué se nota, el castellano]
 var B = "giusto", C = "quasi", M = "sbagliato", D = "duda";
 var CASOS = {
-  it: [["Il fatto è che non ho tempo.", "Il fatto è che non sono tempo.", M, "«tener»"], ["I dati non sono ancora completi.", "I dati non ho ancora completi.", M, "«ser»"], ["Parla italiano molto bene.", "Parla italiano molti bene.", M, "no cambia"],
+  it: [["Se fossi uscito prima, non avrei perso l'aereo.", "Se avrei uscito prima, non avrei perso l'aereo.", M], ["se lo avessi saputo", "se lo avrei saputo", M, "irreal"],
+    ["Il fatto è che non ho tempo.", "Il fatto è che non sono tempo.", M, "«tener»"], ["I dati non sono ancora completi.", "I dati non ho ancora completi.", M, "«ser»"], ["Parla italiano molto bene.", "Parla italiano molti bene.", M, "no cambia"],
     ["Benché sia ricco, vive da solo.", "Benché è ricco, vive da solo.", M, "*benché*"], ["È il libro più difficile che abbia letto.", "È il libro più difficile che ha letto.", M, "el más"], ["Penso spesso a loro.", "Penso spesso a suoi.", M],
     ["Mi dispiace, ho molti appuntamenti per domani.", "Mi dispiace, ho molte citazioni per domani.", M, "cita de un texto"], ["Per l'iscrizione occorrono due foto.", "Per l'iscrizione occorre due foto.", M, "singular"],
     ["Beatrice è più bella della sorella.", "Beatrice è più bella che la sorella.", M, "¿*di* o *che*?"], ["conosco Anna", "lo conosco Anna", M, "pronombre"], ["A che ora parte l'aereo esattamente?", "A che ora esce l'aereo esattamente?", M],
@@ -17,7 +18,8 @@ var CASOS = {
     ["Questo caffè è buonissimo", "Questo caffe e buonissimo", C, "tilde"], ["Conosco Marco: lo vedo tutti i giorni", "Conosco Marco: lo vedo tutte i giorni", M], ["Come si dice questo in italiano?", "Come si dice questa in italiano?", M],
     ["Sono stanco", "Sono stanca", B], ["Sì, ci sono stato due volte", "Sì, ci sono stata due volte", B, "", "Sei mai stato a Napoli? (sì, due volte)"], ["Sono tanto nervoso quanto contento.", "Sono tanto nervosa quanto contento.", M], ["Credo che sia uscita", "Credo che sia uscito", M, "", "Creo que ella salió"],
     ["Domani vado a mangiare fuori con loro", "Domani vado mangiare fuori con loro", M], ["un bicchiere d'acqua", "un bicchiere d' acqua", B], ["Come stai?", "¿Come stai?", B], ["Credo di essere partito lunedì scorso.", "Penso di essere partito lunedì scorso.", B], ["Non è quello che voglio dire.", "Non è questo che voglio dire.", D]],
-  pt: [["Embora seja caro, o bondinho vale a pena.", "Embora é caro, o bondinho vale a pena.", M, "aunque se hable de un hecho"], ["Ontem eu trabalhei muito.", "Ontem eu trabalhei muitos.", M, "no cambia"], ["Vi ele na praia.", "Vi lhe na praia.", M, "«le»"],
+  pt: [["Vou para o escritório de metrô.", "Vou a o escritório de metrô.", M, "fund"],
+    ["Embora seja caro, o bondinho vale a pena.", "Embora é caro, o bondinho vale a pena.", M, "aunque se hable de un hecho"], ["Ontem eu trabalhei muito.", "Ontem eu trabalhei muitos.", M, "no cambia"], ["Vi ele na praia.", "Vi lhe na praia.", M, "«le»"],
     ["O chiado carioca se parece com o de Lisboa.", "O chiado carioca se parece com o Lisboa.", M],
     ["A gorjeta já vem na conta.", "A propina já vem na conta.", M, "soborno"], ["O estojo que você me deu é lindo.", "A cartucheira que você me deu é linda.", M, "estojo"], ["As aulas começam daqui a duas semanas.", "As classes começam daqui a duas semanas.", M, "dar aula"],
     ["Senhora, a senhora mora aqui?", "Senhora, você mora aqui?", M, "trato"], ["Eu acordo cedo.", "Eu acordo-me cedo.", M, "Sobra *me*"], ["Mesmo que chova, a gente vai à praia.", "Embora chova, a gente vai à praia.", M, "incluso si"], ["Ela leva o guarda-chuva.", "Ela lleva o guarda-chuva.", C, "es español"],

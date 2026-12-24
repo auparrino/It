@@ -1893,8 +1893,9 @@
     var fam = lemma && ESSERE_WHY.filter(function (x) { return x[0].test(lemma); })[0];
     var likes = fam && fam === ESSERE_WHY[3];
     // (mi è costato: the «mi» of piacere & co. is «a mí», not reflexive)
-    var refl = !likes && (/^(mi|ti|si|ci|vi|me|te|se|ce|ve)$/.test(prev) ||
-      (/^(mi|ti|si|ci|vi)$/.test(ctx.e[ctx.ei - 2] || "") && /^(ne|lo|la|li|le)$/.test(prev)));
+    // («se avessi…» is «if»: *se* is a pronoun only before lo, la, ne)
+    var refl = !likes && (/^(mi|ti|si|ci|vi)$/.test(prev) ||
+      (/^(mi|ti|si|ci|vi|me|te|se|ce|ve)$/.test(ctx.e[ctx.ei - 2] || "") && /^(ne|lo|la|li|le)$/.test(prev)));
     // «è innamorata», «sono preoccupato»: a reflexive verb's participle with
     // no pronoun is a state, like an adjective.
     var state = !refl && !likes && lemma && /rsi$/.test(lemma);

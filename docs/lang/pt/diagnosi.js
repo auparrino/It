@@ -1047,6 +1047,8 @@
         (isVerbish(next) || PLACE_NOART.test(next) || /^\d/.test(next) || (ctx.names || []).indexOf(next) >= 0 && !PLACE_ART[next]) && !prepInfo(e).art) {
       return prepRule(g, e, { base: "a", art: null }, prepInfo(e), ctx);
     }
+    if (g === "a" && /^(para|pra)$/.test(e) && /^(o|os|a|as)$/.test((ctx.g || [])[ctx.gi + 1] || "")) return { cat: "contraccion", slip: false,
+      hint: "Dos palabras marcadas se tienen que fundir en una.", explain: "*a* y el artículo se funden: *ao, aos, à, às*. También va " + it(e) + "." };
     if (g === "a" && /^(para|pra)$/.test(e)) return { cat: "preposicion", slip: false,
       hint: "¿Es «para»? ¿Cómo se dice en portugués?", explain: "«Para qué» y «para quién» es " + it(e) + ", como en castellano." };
     if (ARTICLES[g] && prepInfo(e) && !ARTICLES[e]) {
