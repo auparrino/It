@@ -24,7 +24,7 @@
   function antes(ep) {
     var q = A[ep.id], g = dicho(ep.id);
     if (!q || ((H.state().letture || {})[ep.id] && g == null)) return "";
-    if (g != null) return '<p class="note an-dicho">🤔 ' + esc(q.q) + " Dijiste: <b>" + esc(q.o[g]) + "</b> Leé y fijate.</p>";
+    if (g != null) return '<p class="note an-dicho">🤔 ' + esc(q.q) + " Dijiste: <b>" + esc(q.o[g]) + "</b>. Leé y fijate.</p>";
     return '<div class="card an-caja" id="antes"><p class="muted small">Antes de leer, adiviná</p><b>' + esc(q.q) + '</b><div class="options">' +
       q.o.map(function (x, k) { return '<button class="opt" data-an="' + k + '">' + esc(x) + "</button>"; }).join("") + "</div></div>";
   }

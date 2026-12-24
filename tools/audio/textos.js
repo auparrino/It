@@ -27,6 +27,9 @@ if (process.argv[3] === "--lecturas") {
     if (!e.text) return;
     ctx.Letture.paragraphs(e).forEach(function (p) { if (/\S/.test(p)) out.push(p); });
   });
+  // los papeles de los casos, enteros, y las dos oraciones de cada par del oído
+  ctx.Expediente.DATA.forEach(function (c) { c.docs.forEach(function (d) { out.push(d.text); }); });
+  ctx.Finos.OIDO.forEach(function (o) { out.push(o.a, o.b); });
   require("fs").writeFileSync(1, JSON.stringify(out));      // sync: exit() would cut a long output short
   process.exit(0);
 }

@@ -4048,7 +4048,7 @@
      learner sees their answer beside the right one (the comparison is the
      feedback: Shute 2008), not only the right one. */
   function chosenHtml(it, given, verdict) {
-    if (verdict === Engine.VERDICT.RIGHT || !given || !it.options) return "";
+    if (it.src === "oido" || verdict === Engine.VERDICT.RIGHT || !given || !it.options) return "";
     return '<div class="diff chosen"><span class="k">vos</span> ' + markWords(given, it.answer, "bad") + "</div>";
   }
 

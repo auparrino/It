@@ -32,7 +32,7 @@
     var dicho = s === "b" ? x.b : x.a, es = s === "b" ? x.eb : x.ea;
     return { id: "oido:" + x.id + ":" + s, src: "oido", type: "listen", topic: "oido", week: x.week, prompt: "Escuchá: ¿qué dijo?", stem: dicho,
              options: mezcla([x.ea, x.eb], rnd), answer: es, accept: [es], say: dicho,
-             note: "*" + dicho + "* La otra: *" + (s === "b" ? x.a : x.b) + "* (" + x.son + "). " + x.why, dos: [x.a, x.b] };
+             nopeek: true, note: "Dijo «*" + dicho.replace(/[.!]$/, "") + "*», no «*" + (s === "b" ? x.a : x.b).replace(/[.!]$/, "") + "*» (" + x.son + "). " + x.why };
   }
   function calcoItem(x, rnd) {
     var si = "Se dice así", o = [si].concat(x.otras), a = x.ok ? si : x.otras[x.a];

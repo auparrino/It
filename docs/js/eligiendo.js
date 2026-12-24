@@ -80,7 +80,8 @@
   // The next one to choose: what comes after it waits, to read in order.
   function toca() { for (var i = 0; i < S.h.length; i++) if (S.h[i].pick == null) return i; return -1; }
 
-  function hueco(x, i, now) {
+  function hueco(x, i, now, ciego) {
+    if (x.pick == null && ciego && i !== now) return '<span class="el-falta" aria-label="falta">…</span>';   // a chain: one place at a time
     if (x.pick == null) return '<span class="el-h' + (i === now ? " now" : "") + '">' + x.o.map(function (o, k) {
       return '<button data-el="' + i + ":" + k + '"' + (i === now ? "" : " disabled") + ' lang="' + esc(H.tts()) + '">' + esc(o) + "</button>";
     }).join("") + "</span>";
@@ -93,7 +94,7 @@
       '<p class="lead">' + (ep.cadena ? esc(ep.es) + ": la misma palabra, de caso en caso. Tocá la forma que va. " : "Leé y, donde hay dos formas, tocá la que va. ") + (S.h.length - (now < 0 ? 0 : S.h.length - now)) + " de " + S.h.length + "</p>" +
       '<div class="card"><div class="text el" lang="' + esc(H.tts()) + '">' + parrafos(ep).map(function (t, p) {
         var o = "", at = 0;
-        S.h.forEach(function (x, i) { if (x.p !== p) return; o += esc(t.slice(at, x.at)) + hueco(x, i, now); at = x.at + x.len; });
+        S.h.forEach(function (x, i) { if (x.p !== p) return; o += esc(t.slice(at, x.at)) + hueco(x, i, now, ep.cadena); at = x.at + x.len; });
         return "<p>" + o + esc(t.slice(at)) + "</p>";
       }).join("") + "</div></div>" +
       '<div class="el-why" id="elwhy" aria-live="polite">' + (now < 0 ? "<b>" + good + " de " + S.h.length + " a la primera</b>" + '<button class="btn" id="elfin">' + (ep.cadena ? "Listo" : "Seguir con las preguntas") + "</button>" : "") +

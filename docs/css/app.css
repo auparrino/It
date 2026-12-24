@@ -1351,3 +1351,4 @@ html.sobrio .confetti, html.sobrio .hoy-chest, html.sobrio .xpbar { display: non
 /* Antes de leer y el hilo (hilo.js) */
 .an-caja > b, .hi-caja > b { display: block; font-size: 1.08rem; margin: 2px 0 6px; }
 .hi-caja .fila { width: 100%; }
+.el-falta { display: inline-block; min-width: 3.2em; text-align: center; border-bottom: 2px solid currentColor; opacity: .45; }
