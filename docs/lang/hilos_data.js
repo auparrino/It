@@ -8,8 +8,8 @@
  *   id   identificador estable del hilo
  *   t    título, en castellano
  *   p    la pregunta que une esas lecturas
- *   l    por idioma, los id de las lecturas (Letture.EPISODI), por semana
- *        creciente
+ *   l    por idioma, los id de las lecturas (Letture.EPISODI) y de los casos
+ *        (ex-NN, expediente_data.js), por semana creciente
  *
  * Una lectura está en dos hilos como mucho.  Las series «martin» y «flood»
  * no entran: ya tienen su propio orden.
@@ -42,23 +42,23 @@
     { id: "dictaduras", t: "Vivir bajo una dictadura",
       p: "Cuando hablar cuesta la cárcel, ¿quién escribe igual, quién canta con doble sentido y quién se calla?",
       l: {
-        it: ["c-gramsci"],
-        pt: ["i-11", "w-32", "c-chico", "c-cravos"],
-        de: ["w-27", "w-28", "w-43"],
-        el: ["w-45", "w-47"]
+        it: ["ex-06", "c-gramsci"],
+        pt: ["i-11", "w-32", "ex-06", "c-chico", "c-cravos"],
+        de: ["w-27", "w-28", "ex-06", "w-43"],
+        el: ["ex-07", "w-45", "ex-08", "w-47"]
       } },
     { id: "caida-regimen", t: "El día que se cae un régimen",
       p: "Una canción en la radio, un papel leído a destiempo, un error de los generales: ¿por qué lo que parecía eterno se cae en una noche?",
       l: {
         it: ["i-07"],
-        pt: ["i-04", "w-39", "c-cravos", "w-49"],
+        pt: ["i-04", "ex-01", "w-39", "c-cravos", "w-49"],
         de: ["w-08", "w-41"],
         el: ["w-47b"]
       } },
     { id: "constituciones", t: "Escribir las reglas de todos",
       p: "¿Cómo se sientan a la misma mesa los que no están de acuerdo en casi nada, y qué ponen en el primer artículo?",
       l: {
-        it: ["i-13", "cv-28", "cv-48"],
+        it: ["i-13", "ex-05", "cv-28", "ex-07", "cv-48"],
         pt: ["w-40"],
         de: ["w-14", "w-40"],
         el: ["w-34b", "w-44", "w-44b"]
@@ -66,40 +66,41 @@
     { id: "quien-decide", t: "Quién decide en una democracia",
       p: "En Atenas votaban a mano alzada, y las mujeres y los esclavos miraban de afuera. ¿A quién dejamos afuera nosotros, y hasta cuándo?",
       l: {
-        it: ["i-07", "i-10", "cv-29", "l-37", "l-49"],
-        pt: ["w-39"],
+        it: ["i-07", "i-10", "ex-05", "cv-29", "l-37", "l-49"],
+        pt: ["ex-05", "w-39"],
         de: ["w-07", "w-21"],
-        el: ["w-09", "w-11", "w-15", "w-22", "w-23", "w-25", "w-27", "w-28", "w-41b", "w-50", "w-51", "w-52b"]
+        el: ["w-09", "w-11", "w-15", "w-22", "w-23", "w-25", "w-27", "w-28", "ex-06", "w-41b", "w-50", "w-51", "w-52b"]
       } },
     { id: "pasado", t: "Qué se hace con el pasado",
       p: "¿Un país entero puede pedir perdón? ¿Y qué pasa cuando prefiere cambiar de tema?",
       l: {
-        it: ["c-levi"],
+        it: ["ex-04", "c-levi"],
         pt: ["w-51"],
-        de: ["w-32", "w-35", "w-41", "w-42", "w-48"],
-        el: ["w-46", "w-49"]
+        de: ["w-32", "w-35", "w-41", "w-42", "ex-08", "w-48"],
+        el: ["ex-03", "ex-08", "w-46", "w-49"]
       } },
     { id: "guerra", t: "La guerra, contada desde abajo",
       p: "Las guerras las cuentan los generales. ¿Y si la cuenta una madre, un isleño o el que tuvo que irse?",
       l: {
-        it: ["c-levi"],
-        de: ["w-33"],
-        el: ["w-12", "w-13", "w-26", "w-31", "w-41", "w-42", "w-45", "w-46"]
+        it: ["ex-01", "c-levi"],
+        pt: ["ex-02"],
+        de: ["w-33", "ex-07"],
+        el: ["ex-01", "w-12", "w-13", "ex-03", "w-26", "w-31", "w-41", "w-42", "w-45", "w-46"]
       } },
     { id: "exilios", t: "Irse esta misma noche",
       p: "¿Qué te llevás cuando no sabés si vas a volver, y quién te abre la puerta del otro lado?",
       l: {
-        it: ["i-03"],
-        pt: ["i-13", "c-clarice", "w-41"],
+        it: ["i-03", "ex-07"],
+        pt: ["i-13", "ex-06", "c-clarice", "w-41"],
         de: ["w-02", "w-30", "w-38"],
         el: ["w-42"]
       } },
     { id: "emigrantes", t: "Los que cruzaron el mar",
       p: "Uno llega con una valija y la dirección de un primo. ¿Cuándo deja de ser «el que vino» y empieza a ser de ahí?",
       l: {
-        it: ["w-09", "l-32", "w-39"],
+        it: ["w-09", "ex-03", "l-32", "w-39"],
         pt: ["w-01", "c-carmen", "w-26"],
-        de: ["w-29", "w-34"],
+        de: ["w-29", "w-34", "ex-07"],
         el: ["w-04b", "w-50b", "w-52"]
       } },
     { id: "mujeres", t: "Mujeres que no estaban invitadas",
@@ -135,7 +136,7 @@
     { id: "poder", t: "Mandar y seguir mandando",
       p: "¿Con qué se conserva el poder: con miedo, con plata, con reformas o haciendo creer que no lo tenés?",
       l: {
-        it: ["i-02", "i-04", "i-10", "c-machiavelli"],
+        it: ["i-02", "i-04", "i-10", "c-machiavelli", "ex-08"],
         pt: ["i-10", "i-11", "w-27"],
         de: ["w-11", "w-13"],
         el: ["w-08", "w-31", "w-34"]
@@ -169,7 +170,7 @@
       l: {
         it: ["c-galileo", "l-43", "l-44"],
         pt: ["l-48"],
-        de: ["w-17", "w-19"],
+        de: ["w-17", "ex-04", "w-19"],
         el: ["w-14", "w-18", "w-30", "w-49b"]
       } },
     { id: "salud", t: "Enfermarse es asunto de todos",
@@ -178,7 +179,7 @@
         it: ["w-06", "cv-37", "cv-41", "cv-43", "cv-44"],
         pt: ["l-48"],
         de: ["w-11", "w-17"],
-        el: ["w-18", "w-18b"]
+        el: ["w-18", "w-18b", "ex-04"]
       } },
     { id: "aprender", t: "Aprender, enseñar, rendir",
       p: "Trescientos trabajadores aprendieron a leer en unas cuarenta horas. ¿Enseñar es llenar una cabeza o prenderla?",
@@ -191,9 +192,9 @@
     { id: "trabajo-derechos", t: "Lo que se ganó parando las máquinas",
       p: "El salario mínimo, las vacaciones, la semana corta: ¿los regaló alguien o hubo que pelearlos?",
       l: {
-        it: ["i-13", "c-boom", "cv-31", "cv-38", "l-51", "cv-51"],
-        pt: ["l-29", "w-32"],
-        de: ["w-22", "w-26", "w-34"],
+        it: ["ex-02", "i-13", "c-boom", "cv-31", "cv-38", "l-51", "cv-51"],
+        pt: ["ex-04", "l-29", "w-32"],
+        de: ["ex-03", "w-22", "w-26", "w-34"],
         el: ["w-43"]
       } },
     { id: "trabajo-y-plan-b", t: "El trabajo que tenés y la vida que querés",
@@ -223,8 +224,8 @@
       p: "Una capital en medio de la nada, una vereda con olas, un templo a la vista de todos: ¿se puede dibujar cómo va a vivir la gente?",
       l: {
         it: ["w-11", "c-calvino"],
-        pt: ["i-02", "w-09", "w-19", "w-22", "c-burle", "c-niemeyer", "w-37"],
-        de: ["w-31"],
+        pt: ["i-02", "w-09", "w-19", "w-22", "c-burle", "c-niemeyer", "w-37", "ex-07"],
+        de: ["ex-01", "w-31"],
         el: ["w-06", "w-29", "w-37"]
       } },
     { id: "casa-y-barrio", t: "La casa y el barrio",
@@ -268,7 +269,7 @@
         it: ["cv-32", "cv-40", "l-40", "cv-42", "l-42", "w-49"],
         pt: ["l-35", "w-43", "l-43"],
         de: ["w-20", "w-45"],
-        el: ["w-30b", "w-32b", "w-34b"]
+        el: ["ex-05", "w-30b", "w-32b", "w-34b"]
       } },
     { id: "planes-torcidos", t: "Viajes, salidas y planes torcidos",
       p: "¿Por qué el viaje que más contás es siempre el que salió mal?",
@@ -281,9 +282,9 @@
       p: "Especias, bacalao, imperios, chicos que nadan como peces: ¿qué viaja en un barco además de la carga?",
       l: {
         it: ["w-37"],
-        pt: ["w-06", "i-09", "c-camoes", "w-52"],
+        pt: ["w-06", "i-09", "ex-03", "c-camoes", "w-52"],
         de: ["w-12"],
-        el: ["w-38"]
+        el: ["ex-02", "w-38"]
       } },
     { id: "catastrofes", t: "El día después de la catástrofe",
       p: "Un volcán, un terremoto, una nube radiactiva, el agua hasta el techo: ¿quién tuvo la culpa, la naturaleza o nosotros?",
@@ -327,9 +328,9 @@
     { id: "impreso", t: "Lo que puede un papel impreso",
       p: "¿Qué cambia el día que mucha gente lee lo mismo a la misma hora?",
       l: {
-        it: ["w-05", "cv-30", "l-30", "w-34"],
-        pt: ["w-43"],
-        de: ["w-05", "w-27", "w-49"],
+        it: ["w-05", "cv-30", "l-30", "ex-06", "w-34"],
+        pt: ["w-43", "ex-08"],
+        de: ["w-05", "ex-02", "w-27", "w-49"],
         el: ["w-24b", "w-29b", "w-42b", "w-51b"]
       } },
     { id: "sin-darse-cuenta", t: "Lo que hacemos sin darnos cuenta",
@@ -343,7 +344,7 @@
       p: "Un campesino que no puede pagar, un rey que le debe a un banquero, un país con los bancos cerrados: ¿quién manda, el que debe o el que presta?",
       l: {
         it: ["i-02"],
-        de: ["w-29"],
+        de: ["ex-05", "w-29"],
         el: ["w-16", "w-43", "w-43b", "w-50b"]
       } }
   ];

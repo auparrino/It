@@ -112,7 +112,7 @@
         return "<li><b lang=\"" + esc(H.tts()) + '">' + esc(d.frag) + "</b>" + (ok ? " ✓" : '<small class="puse">anotaste <span class="diff"><b class="bad">' + esc(d.nota[p]) + "</b></span></small>") + "<small>" + mk(d.why) + "</small></li>";
       }).join("") + "</ul>" +
       '<div class="card pu-idea"><p class="muted small">Lo que hay de cierto</p><p>' + mk(c.real) + '</p><p class="muted small">' + c.src.map(function (s) { return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + "</a>"; }).join(" · ") + "</p></div>" +
-      proximo(c) + '<div class="row centerrow"><button class="btn" id="exhome">Listo</button><button class="tab" id="exagain">Leerlo de nuevo</button></div>';
+      (root.Hilo && root.Hilo.hilo ? root.Hilo.hilo({ id: c.id }) : "") + proximo(c) + '<div class="row centerrow"><button class="btn" id="exhome">Listo</button><button class="tab" id="exagain">Leerlo de nuevo</button></div>';
   }
 
   // Another one if it is open; if not, which one comes and when.

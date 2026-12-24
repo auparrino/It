@@ -80,7 +80,7 @@
     });
     all("[data-hi]", function (b) { b.onclick = function () { H.open(b.dataset.hl, b.dataset.hi); }; });
   }
-  var api = { ANTES: A, HILOS: T, antes: antes, despues: despues, sigue: sigue, wire: wire, init: function (h) { H = h; } };
+  var api = { ANTES: A, HILOS: T, antes: antes, despues: despues, hilo: hilo, sigue: sigue, wire: wire, init: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Hilo = api;
 })(typeof window !== "undefined" ? window : globalThis);

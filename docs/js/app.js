@@ -9923,25 +9923,29 @@
     quiet: function () { try { speechSynthesis.cancel(); } catch (e) { /* */ } }, tap: function () { fx.tap(); }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
   });
+  function caso(id) { return Expediente.DATA.filter(function (c) { return c.id === id; })[0] || null; }
   Hilo.init({
     state: function () { return state; }, persist: persist, esc: esc, mk: mk, tts: function () { return LG.tts; }, tap: function () { fx.tap(); },
     ep: function () { return Letture.byId(view.ep); },
     // what can be opened here and in the other languages being studied
+    // (ex-NN: a case of expediente.js, among the readings of its thread)
     where: function () {
-      return { code: LG.code, done: state.letture || {}, open: function (id) { var e = Letture.byId(id); return !!e && readingWeek(e) <= (state.unlocked || 1); },
+      var U = state.unlocked || 1, done = Object.assign({}, state.letture || {});
+      Object.keys(state.casos || {}).forEach(function (id) { if (state.casos[id].at) done[id] = 1; });
+      return { code: LG.code, done: done, open: function (id) { var c = caso(id), e = c || Letture.byId(id); return !!e && (c ? c.week : readingWeek(e)) <= U; },
         langs: otherLangs().map(function (l) {
           var s = {}; try { s = JSON.parse(localStorage.getItem(Boot.LANGS[l.code].storage + ".save.v1") || "{}"); } catch (e) { s = {}; }
           var T = (window.HILOS_TITULOS || {})[l.code] || {};
-          return { code: l.code, open: function (id) { return !!T[id] && T[id][1] <= (s.unlocked || 1) && !(s.letture || {})[id]; } };
+          return { code: l.code, open: function (id) { return !!T[id] && T[id][1] <= (s.unlocked || 1) && !(s.letture || {})[id] && !((s.casos || {})[id] || {}).at; } };
         }) };
     },
     title: function (code, id) {
-      var t = ((window.HILOS_TITULOS || {})[code] || {})[id] || [id, 0], L = Boot.LANGS[code];
-      return { title: t[0], sub: code === LG.code ? "semana " + t[1] : L.flag + " en " + L.name.toLowerCase() + " · semana " + t[1] };
+      var t = ((window.HILOS_TITULOS || {})[code] || {})[id] || [id, 0], L = Boot.LANGS[code], que = /^ex-/.test(id) ? "un caso para resolver · " : "";
+      return { title: t[0], sub: que + (code === LG.code ? "semana " + t[1] : L.flag + " en " + L.name.toLowerCase() + " · semana " + t[1]) };
     },
     open: function (code, id) {
       if (code !== LG.code) return goLang(code, false, id);
-      view.ep = id; view.epFrom = "biblio"; showScreen("lettura");
+      view.ep = id; view.epFrom = "biblio"; showScreen(caso(id) ? "expediente" : "lettura");
     }
   });
   if (window.Debate) Debate.init({
@@ -10070,6 +10074,7 @@
         try { auto = sessionStorage.getItem("c1.auto") || ""; sessionStorage.removeItem("c1.auto"); } catch (e) { /* */ }
         if (auto === "review" && Drills.dueCount(course, state, itemMap) > 0) { renderHeader(); startRound("review"); loadExtrasSoon(); return; }
         // a reading of the thread, from another language (hilo.js)
+        if (auto.indexOf("leer:") === 0 && caso(auto.slice(5))) { renderHeader(); view.ep = auto.slice(5); view.tab = "leggi"; showScreen("expediente"); loadExtrasSoon(); return; }
         if (auto.indexOf("leer:") === 0 && Letture.byId(auto.slice(5))) { renderHeader(); view.ep = auto.slice(5); view.epFrom = "biblio"; view.tab = "leggi"; showScreen("lettura"); loadExtrasSoon(); return; }
         if (location.hash === "#pausa") { renderHeader(); startRound("pausa"); loadExtrasSoon(); return; }
         if (location.hash === "#micro") { renderHeader(); startRound("micro"); loadExtrasSoon(); return; }
