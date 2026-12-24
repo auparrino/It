@@ -10,6 +10,7 @@
  * ejercicios, los duelos, las lecciones y las fichas.
  *
  * {forma: [palabra, castellano, semana]} · semana 99: el curso no la enseña.
+ * En alemán un sustantivo va con mayúscula: «suche» (buscar) no es «Suche».
  * Lo que haga falta corregir a mano, en tools/<código>/glosario_curso.txt:
  *   forma = palabra | castellano        (o «forma = -»: que no se toque) */
 "use strict";
@@ -22,13 +23,16 @@ var FIN = {
   el: { x: ["ο", "οσ", "ου", "οι", "ουσ", "ων", "ε", "α", "ασ", "εσ", "η", "ησ", "εισ", "εωσ", "εων", "ια", "ιου", "ιων", "ι", "ματα", "ματοσ", "ματων", "μα", "ω", "ει", "ουμε", "ετε", "ουν", "εισ", "αω", "ασ", "αει", "αμε", "ατε", "ανε", "ομαι", "εσαι", "εται", "ομαστε", "εστε", "ονται", "αμαι", "ασαι", "αται", "ιτικο"] }
 };
 ["de", "el"].forEach(function (code) {
+  function cap(f) { return f.charAt(0).toUpperCase() + f.slice(1); }
+  function llave(f, lema) { return f && code === "de" && /^(?:(?:der|die|das)\s+)?[A-ZÄÖÜ]/.test(lema) ? cap(f) : f; }
   var x = pack(code), course = pack.data(code, "course.json"), dic = {}, lemas = [], out = {};
-  var art = ((x.LANG.rules || {}).vocab || {}).article, put = function (f, lema, es, wk) { f = low(f); if (f && es && !dic[f]) dic[f] = [lema, String(es).replace(/\*/g, ""), wk]; };
+  var art = ((x.LANG.rules || {}).vocab || {}).article, put = function (f, lema, es, wk) { f = llave(low(f), lema); if (f && es && !dic[f]) dic[f] = [lema, String(es).replace(/\*/g, ""), wk]; };
   var mano = path.join(__dirname, "..", code, "glosario_curso.txt"), fijas = {};
   if (fs.existsSync(mano)) fs.readFileSync(mano, "utf8").split("\n").forEach(function (l) {
     var m = /^\s*([^#=]+?)\s*=\s*(.*?)\s*$/.exec(l); if (!m) return;
     var p = m[2].split("|").map(function (s) { return s.trim(); });
-    fijas[low(m[1])] = m[2] === "-" ? null : [p.length > 1 ? p[0] : m[1], p[p.length - 1], 1];
+    if (m[2] === "-") fijas[low(m[1])] = fijas[cap(low(m[1]))] = null;
+    else fijas[llave(low(m[1]), p[0])] = [p.length > 1 ? p[0] : m[1], p[p.length - 1], 1];
   });
   // the words of each week: one word, its article aside
   (course.weeks || []).forEach(function (w) { (w.vocab || []).forEach(function (v) {
@@ -44,6 +48,7 @@ var FIN = {
   function forma(f) {
     var k = fold(f), hit = {};
     lemas.forEach(function (l) {
+      if (code === "de" && !!l.n !== /^[A-ZÄÖÜ]/.test(f)) return;
       if (l.f.length < 4 || k === l.f && !(hit[l.es] = l)) return;
       var fin = code === "el" ? null : l.n ? FIN.de.n : FIN.de.a, raiz = l.f;
       if (code === "de") {
@@ -61,15 +66,21 @@ var FIN = {
   dichos(code).forEach(function (r) {
     if (r.k === "dice" || r.src === "caso" || r.src === "cadena") return;
     if (/ejercicio|chequeo/.test(r.src) && code === "el" && !/[\u0370-\u03ff]/.test(r.t)) return;
-    (r.t.match(LET) || []).forEach(function (w) { if (code === "el" && !/[\u0370-\u03ff]/.test(w)) return; veces[low(w)] = (veces[low(w)] || 0) + 1; });
+    (r.t.match(LET) || []).forEach(function (w) { if (code === "el" && !/[\u0370-\u03ff]/.test(w)) return; w = code === "de" ? w : low(w); veces[w] = (veces[w] || 0) + 1; });
   });
   Object.keys(veces).sort().forEach(function (f) {
-    var e = f in fijas ? fijas[f] : dic[f], l;
-    if (f in fijas && !e) return;
-    if (!e && f.length > 3 && (l = forma(f))) e = [l.lema, l.es, l.w];
-    total += veces[f]; if (e) { bien += veces[f]; out[f] = e; }
+    var en = 0;
+    if (f in fijas && !fijas[f]) return;
+    [f, low(f)].forEach(function (g, i) {
+      if (i && g === f) return;
+      var e = g in fijas ? fijas[g] : dic[g], l;
+      if (!e && !(i && en) && f.length > 3 && (l = forma(g))) e = [l.lema, l.es, l.w];
+      if (e) { en = 1; out[g] = e; }
+    });
+    total += veces[f]; if (en) bien += veces[f];
   });
+  if (process.argv[2] === "--ver") return console.log(JSON.stringify({ code: code, pct: Math.round(bien / total * 1000) / 10, out: out }));
   fs.writeFileSync(path.join(pack.langDir(code), "data", "toque.json"), JSON.stringify(out));
   console.log(code + ": " + Object.keys(out).length + " formas para tocar · " + Math.round(bien / total * 1000) / 10 + " % de lo que se lee en los ejercicios");
-  if (process.argv[2] === "--faltan") console.log(Object.keys(veces).filter(function (f) { return !out[f]; }).sort(function (a, b) { return veces[b] - veces[a]; }).slice(0, 200).join(" "));
+  if (process.argv[2] === "--faltan") console.log(Object.keys(veces).filter(function (f) { return !out[f] && !out[low(f)]; }).sort(function (a, b) { return veces[b] - veces[a]; }).slice(0, 200).join(" "));
 });

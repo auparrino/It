@@ -2149,11 +2149,11 @@
      qué significa (data/glossario.json, armado por build_course.py).  Las que
      todavía no viste en el curso van subrayadas.  No en los ejercicios que
      preguntan justamente el significado, ni en los enunciados en castellano. */
-  var glossario = null;
+  var glossario = null, toque = null;       // toque: German and Greek, only to tap (tools/lib/build_glosario_curso.js)
   var stemGloss = [];
 
   function glossable(it) {
-    if (!glossario || !it || it.type === "translate" || it.type === "listen" ||
+    if (!(glossario || toque) || !it || it.type === "translate" || it.type === "listen" ||
         it.type === "dictation" || it.src === "frasi") return false;
     return !/signific|traduc|qué quiere decir|qué expresa|cómo suena|se pronuncia/i.test(it.prompt || "");
   }
@@ -2163,16 +2163,30 @@
     // a paper of a case: its own glosses, and the piece that decides, marked
     if (it && it.src === "caso") return raw.split(it.frag).map(function (p) { return glossedWords(it, p); }).join("<mark>" + glossedWords(it, it.frag) + "</mark>");
     if (!glossable(it)) return esc(raw);
-    var week = Math.min(state.unlocked || 1, 52);
+    return palabrasTocables(raw, it);
+  }
+
+  /* Every word the dictionary has, tappable.  Before the answer (`it`) the note
+     says what the word means and never what is being asked: the article of a noun
+     (der Tisch) and the form the gap wants (uscire) wait for the correction. */
+  function palabrasTocables(raw, it) {
+    var D = glossario || toque, week = Math.min(state.unlocked || 1, 52);
+    var pide = it ? nucleo([].concat(it.answer || [], it.accepted || []).join(" ")) : [];
+    function nota(g) {
+      if (!it) return g[0] + " — " + g[1];
+      var lema = toque ? g[0].replace(/^(?:der|die|das|ο|η|το|οι|τα)\s+/, "") : g[0];
+      return nucleo(lema).some(function (w) { return pide.indexOf(w) >= 0; }) ? g[1] : lema + " — " + g[1];
+    }
     return raw.split(/([A-Za-zÀ-ÿ\u0370-\u03ff]+)/).map(function (t, k) {
       if (k % 2 === 0) return esc(t);
-      var g = glossario[t.toLowerCase()];
-      if (!g) return esc(t);
-      stemGloss.push(g[0] + " — " + g[1]);
-      return '<span class="w gl' + (g[2] > week ? " new" : "") + '" data-sg="' +
+      var min = t.toLowerCase(), g = D[min], N = t !== min && D[t];   // German: Suche is not suche
+      if (!g && !N) return esc(t);
+      stemGloss.push((N && g ? [g, N] : [N || g]).map(nota).join(" · "));
+      return '<span class="w gl' + (Math.min(N ? N[2] : 99, g ? g[2] : 99) > week ? " new" : "") + '" data-sg="' +
         (stemGloss.length - 1) + '">' + esc(t) + "</span>";
     }).join("");
   }
+  function nucleo(s) { return String(s).toLowerCase().match(/[a-zà-ÿ\u0370-\u03ff]+/g) || []; }
 
   function glossedWords(ep, s) {
     return String(s).split(/(\s+)/).map(function (t) {
@@ -2187,16 +2201,7 @@
   // word tappable, the ones not yet seen underlined.
   function glossifyAny(raw) {
     raw = String(raw || "");
-    if (!glossario) return esc(raw);
-    var week = Math.min(state.unlocked || 1, 52);
-    return raw.split(/([A-Za-zÀ-ÿ\u0370-\u03ff]+)/).map(function (t, k) {
-      if (k % 2 === 0) return esc(t);
-      var g = glossario[t.toLowerCase()];
-      if (!g) return esc(t);
-      stemGloss.push(g[0] + " — " + g[1]);
-      return '<span class="w gl' + (g[2] > week ? " new" : "") + '" data-sg="' +
-        (stemGloss.length - 1) + '">' + esc(t) + "</span>";
-    }).join("");
+    return glossario || toque ? palabrasTocables(raw) : esc(raw);
   }
 
   /* A multiple-choice gloss: three meanings, the one that fits the context.
@@ -10030,6 +10035,10 @@
         if (g && window.Diagnosi && typeof Diagnosi.addWords === "function") { try { Diagnosi.addWords(Object.keys(g)); } catch (e) { /* */ } }
       })
       .catch(function () { /* sin glosario */ });
+    if (hasData("toque.json")) fetch(DATA("toque.json"))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (g) { toque = g; })
+      .catch(function () { /* sin tocar */ });
     // The frequency layer: without it, no coverage meter.
     if (hasData("frequenza.json")) fetch(DATA("frequenza.json"))
       .then(function (r) { return r.ok ? r.json() : null; })

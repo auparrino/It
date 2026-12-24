@@ -41,7 +41,7 @@
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
                     "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
-          data: ["course.json"] },
+          data: ["course.json", "toque.json"] },
     // El griego moderno: las temporadas que ya están escritas (tools/el/curso.py).
     el: { name: "Ελληνικά", flag: "🇬🇷", brand: "Δρόμος C1", storage: "dromosc1",
           blurb: "Griego moderno desde el alfabeto, con el blanco de cal y el azul de las islas del Egeo.",
@@ -53,7 +53,7 @@
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
                     "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
-          data: ["course.json"] }
+          data: ["course.json", "toque.json"] }
   };
 
   // {lang: archivo} vive en docs/lang/<código>/; {core: archivo} en docs/js/;
