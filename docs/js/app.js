@@ -1304,6 +1304,13 @@
       out.push({ kind: "expediente", arg: c.id, done: !!r.at, abierto: !!r.i && !r.at, opt: true, ico: c.emoji, title: esc(c.title),
         sub: r.at ? "Caso cerrado" : r.i ? "Caso abierto · " + r.i + " de " + c.docs.length + " papeles" : "Un caso para resolver · " + esc(c.q) });
     });
+    // four other ways of finding something out by reading (enigmas.js)
+    Enigmas.DATA.forEach(function (c) {
+      var r = (state.enigmas || {})[c.id] || {}, nw = cur && Enigmas.now(state, wk);
+      if (c.week !== wk && !(nw && nw.c === c)) return;
+      out.push({ kind: "enigma", arg: c.id, done: !!r.at, abierto: !!Enigmas.rec(state, c.id) && !r.at, opt: true, ico: c.emoji, title: esc(c.title),
+        sub: r.at ? "Resuelto" : Enigmas.NOMBRE[c.tipo] + " · " + esc(c.q) });
+    });
     // what each language asks for on its own (finos.js)
     Finos.CADENAS.forEach(function (x) {
       if (x.week !== wk) return;
@@ -1951,6 +1958,8 @@
     if (window.Puntate && Puntate.eps().length) html += fold("lg:puntate", "🎬 Por entregas", Object.keys(state.puntate || {}).length + " / " + Puntate.eps().length, Puntate.list());
 
     if (Expediente.DATA.length) html += fold("lg:casos", "🗂️ El expediente: casos para resolver", Object.keys(state.casos || {}).filter(function (k) { return state.casos[k].at; }).length + " / " + Expediente.DATA.length, Expediente.list());
+
+    if (Enigmas.DATA.length) html += fold("lg:enigmas", "🧩 Enigmas: otras maneras de averiguar", Object.keys(state.enigmas || {}).filter(function (k) { return state.enigmas[k].at; }).length + " / " + Enigmas.DATA.length, Enigmas.list());
 
     if (window.Escuchar) html += fold("lg:escuchar", "🎧 Para escuchar", "lo que ya leíste, seguido", Escuchar.panel());
 
@@ -3388,7 +3397,7 @@
     else if (kind === "sentido") startRound("sentido");
     else if (kind === "verbos") startRound("verbos", arg);
     else if (kind === "oido" || kind === "calcos") startRound(kind, arg);
-    else if (kind === "expediente" || kind === "cadena") { view.ep = arg; showScreen(kind); }
+    else if (kind === "expediente" || kind === "enigma" || kind === "cadena") { view.ep = arg; showScreen(kind); }
     else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
     else if (kind === "crase") showScreen("crase");
     else if (kind === "eligiendo") { view.ep = arg; showScreen("eligiendo"); }
@@ -6909,6 +6918,7 @@
     else if (s === "repleer") html = renderRepLeer();
     else if (s === "puntata" && window.Puntate) html = Puntate.render(view.ep);
     else if (s === "expediente") html = Expediente.render(view.ep);
+    else if (s === "enigma") html = Enigmas.render(view.ep);
     else if (s === "cadena") { var cep = Finos.ep(view.ep); html = cep ? Eligiendo.render(cep, state.unlocked || 1) : ""; }
     else if (s === "debate" && window.Debate) html = Debate.render(view.ep);
     else if (s === "reale" && window.Reale) html = Reale.render(view.ep);
@@ -7223,6 +7233,7 @@
     if (window.Libro) Libro.wire(view.screen);
     if (window.Puntate) Puntate.wire(view.screen, view.ep);
     Expediente.wire(view.screen, view.ep);
+    Enigmas.wire(view.screen, view.ep);
     Hilo.wire();
     if (view.screen === "cadena") Eligiendo.wire("eligiendo", Finos.ep(view.ep), state.unlocked || 1);
     document.querySelectorAll("[data-regla]").forEach(function (b) { b.onclick = function () { var p = b.dataset.regla.split(":"); Porque.open(+p[0], +p[1]); }; });
@@ -10010,6 +10021,12 @@
     state: function () { return state; }, persist: persist, render: render, esc: esc, mk: mk, tts: function () { return LG.tts; }, back: backTo, leave: leave,
     renderText: function (ep) { return renderText(ep, "read", false); }, open: function (id) { view.ep = id; showScreen("expediente"); },
     missed: function (ids) { ids.forEach(function (id) { state.cards[id] = Engine.schedule(state.cards[id], 0, { kind: "rule", id: id, state: state }); }); persist(); },
+    quiet: function () { try { speechSynthesis.cancel(); } catch (e) { /* */ } }, tap: function () { fx.tap(); }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
+  });
+  Enigmas.init({
+    state: function () { return state; }, persist: persist, render: render, esc: esc, mk: mk, tts: function () { return LG.tts; }, back: backTo, leave: leave,
+    renderText: function (ep) { return renderText(ep, "read", false); }, open: function (id) { view.ep = id; showScreen("enigma"); },
     quiet: function () { try { speechSynthesis.cancel(); } catch (e) { /* */ } }, tap: function () { fx.tap(); }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
   });

@@ -311,3 +311,52 @@ body.ingame .feedback #next, body.ingame .feedback #lesnext2 { background: var(-
 .rondas li span { margin-left: auto; color: var(--gri); }
 /* qué era la opción tocada (Devolucion.queEs) */
 .feedback .quees, .lescard .quees { margin: 2px 0 6px; font-family: var(--sans); font-size: .95rem; line-height: 1.4; color: var(--muted); }
+
+/* Enigmas (docs/js/enigmas.js): una foto, un calendario, un intérprete, un camino */
+.en-fijo { position: sticky; top: calc(var(--hd, 60px) + 4px); z-index: 6; background: var(--areia); padding: 6px 0 8px; margin: 0 -4px; }
+.en-tab { background: var(--papel); border: 1px solid var(--cinza-claro); border-radius: 14px; padding: 8px; box-shadow: var(--sombra); }
+.en-fot { background: #2f2a24; border-color: #2f2a24; padding: 10px 8px 6px; }
+.en-fila > small { display: none; }
+.en-fila > div { display: flex; justify-content: center; gap: 6px; }
+.en-fila.f1 > div { gap: 16px; margin-top: -6px; }
+.en-lug { position: relative; flex: 0 1 84px; min-width: 0; background: none; border: 0; padding: 0; color: #cbbfa8; cursor: pointer; font: inherit; }
+.en-lug svg { display: block; width: 100%; max-height: 62px; fill: #857a66; }
+.en-lug span { display: block; margin-top: -15px; position: relative; font-size: .78rem; font-weight: 700; line-height: 1.15; padding: 3px 2px; border-radius: 5px; background: #4b4338; color: #e9dfca; overflow-wrap: anywhere; }
+.en-lug.con svg { fill: #b9ab8f; }
+.en-lug.con span { background: #f3ead6; color: #2d2820; }
+.en-lug.fijo span { background: #2d6a3a; color: #fff; }
+.en-lug:focus-visible, .en-dia:focus-visible { outline: 3px solid var(--k-acc); outline-offset: 2px; border-radius: 6px; }
+.en-pz { display: flex; gap: 6px; overflow-x: auto; padding: 8px 2px 4px; scrollbar-width: thin; }
+.en-pz .tab { flex: none; border: 1px solid var(--cinza-claro); background: var(--papel); border-radius: 10px; text-align: left; line-height: 1.2; padding: 7px 11px; }
+.en-pz .tab small { display: block; font-weight: 400; opacity: .8; }
+.en-pz .tab.on { background: var(--k-acc); border-color: var(--k-acc); color: #fff; }
+.en-pz .tab.puesta { opacity: .6; }
+.en-guia { margin: 8px 2px 2px; }
+.en-cal > p { margin: 0 0 4px; text-align: center; }
+.en-sem { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.en-sem > small { text-align: center; font-size: .74rem; color: var(--cinza); }
+.en-dia { position: relative; min-height: 40px; border: 1px solid var(--cinza-claro); border-radius: 7px; background: var(--areia); color: var(--tinta); font: inherit; padding: 2px 1px; cursor: pointer; line-height: 1.1; }
+.en-dia b { font-size: .86rem; font-weight: 600; display: block; }
+.en-dia small { display: block; font-size: .62rem; color: var(--cinza); }
+.en-dia em { display: inline-block; font-style: normal; font-weight: 800; font-size: .78rem; min-width: 18px; padding: 1px 4px; border-radius: 5px; background: var(--k-acc); color: #fff; margin: 1px; }
+.en-dia em.fijo { background: #2d6a3a; }
+.en-dia.marca { background: var(--pedra); }
+.en-cuando { margin: 10px 0 0 !important; }
+.en-dos { margin-top: 12px; gap: 10px; }
+.en-dos .btn { flex: 1; }
+.en-voz { border-left: 5px solid var(--k-acc); }
+.en-voz p:last-child { font-size: 1.1rem; margin: 4px 0 0; }
+.en-croquis { position: relative; height: 150px; border-radius: 14px; background: linear-gradient(#e9e1c9, #dfe6cd); border: 1px solid #cdbf98; margin: 6px 0 10px; overflow: hidden; }
+.en-mapa { position: absolute; inset: 0; width: 100%; height: 100%; }
+.en-mapa path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.en-mapa .todo { stroke: #a8946a; stroke-width: 3; stroke-dasharray: 2 8; }
+.en-mapa .hecho { stroke: #7a3b1d; stroke-width: 4; }
+.en-punto { position: absolute; transform: translate(-50%, -50%); width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: #f7f1df; border: 2px solid #a8946a; font-style: normal; font-size: 1rem; }
+.en-punto.ya { border-color: #7a3b1d; }
+.en-punto.aca { width: 34px; height: 34px; border: 3px solid #7a3b1d; font-size: 1.25rem; box-shadow: 0 0 0 5px rgba(122, 59, 29, .2); }
+.en-punto.aca.mal { border-color: #b3261e; box-shadow: 0 0 0 5px rgba(179, 38, 30, .25); }
+.en-punto.meta { background: #dfeaf3; border-color: #4d7898; }
+.en-escena .text p, .en-llega .text p { margin: 2px 0 0; font-size: 1.12rem; line-height: 1.6; }
+.en-foto { margin: 12px 0; }
+.en-foto img { width: 100%; border-radius: 8px; display: block; }
+@media (min-width: 700px) { .en-lug { flex-basis: 110px; } .en-croquis { height: 260px; } }

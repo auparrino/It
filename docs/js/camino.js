@@ -20,7 +20,7 @@
     ["leccion", ["lez", "prep"]],
     ["palabras", ["vocab", "scene"]],
     ["practica", ["play", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos", "calcos", "cadena"]],
-    ["caso", ["expediente"]],
+    ["caso", ["expediente", "enigma"]],
     ["duelo", ["duello", "sentido", "crase"]],
     ["historia", ["puntata"]],
     ["leer", ["ep", "eligiendo", "repleer", "lib", "reale"]],

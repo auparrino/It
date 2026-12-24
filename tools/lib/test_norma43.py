@@ -35,7 +35,7 @@ for lang in EVIDENTES:
 
 JS = """
 var pack=require(%s),out={};
-pack.ALL.forEach(function(c){var x=pack(c);out[c]={casos:x.EXPEDIENTE_DATA||[],oido:x.OIDO_DATA||[],calcos:x.CALCOS_DATA||[],cadenas:x.CADENA_DATA||[],sentido:x.SENTIDO_DATA||[]};});
+pack.ALL.forEach(function(c){var x=pack(c);out[c]={casos:x.EXPEDIENTE_DATA||[],enigmas:x.ENIGMAS_DATA||[],oido:x.OIDO_DATA||[],calcos:x.CALCOS_DATA||[],cadenas:x.CADENA_DATA||[],sentido:x.SENTIDO_DATA||[]};});
 console.log(JSON.stringify(out));""" % json.dumps(os.path.join(HERE, "pack.js"))
 DATA = json.loads(subprocess.run(["node", "-e", JS], capture_output=True, text=True, check=True).stdout)
 only = sys.argv[1] if len(sys.argv) > 1 else None
@@ -132,6 +132,18 @@ for lang in ("it", "pt", "de", "el"):
     for c in D["casos"]:
         for k, d in enumerate(c["docs"]):
             mira("caso", "%s papel %d" % (c["id"], k + 1), c["week"], d["text"], d.get("gloss") or {}, " ".join([c["intro"], d["tipo"], c["q"]] + c["o"] + d["o"]))
+    # los enigmas (enigmas.js): todos sus textos en el idioma
+    for c in D["enigmas"]:
+        cast = " ".join([c["intro"], c["q"], c.get("resumen", "")] + [p["n"] for p in c.get("piezas", [])] + [f["dice"] for f in c.get("frases", [])])
+        ts = [(d["tipo"], d) for d in c.get("docs", [])] + [("frase %d" % (k + 1), f) for k, f in enumerate(c.get("frases", []))]
+        if c.get("papel"):
+            ts.append(("el papel", c["papel"]))
+        for x in c.get("cruces", []):
+            ts.append((x["t"], x))
+            for o in x["o"]:
+                ts += [(o["t"], o)] + ([(o["t"] + " (después)", o["dos"])] if o.get("dos") else [])
+        for t, d in ts:
+            mira("enigma", "%s «%s»" % (c["id"], t), c["week"], d["text"] if d["text"] != d["text"].upper() else d["text"].lower(), dict(d.get("gloss") or {}), cast)
     for c in D["cadenas"]:
         mira("cadena", c["id"], c["week"], re.sub(r"\([^)]*\)|\*", " ", c["text"]), c.get("gloss") or {}, c["es"])
     for s in D["sentido"]:
