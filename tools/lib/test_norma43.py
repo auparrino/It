@@ -107,7 +107,7 @@ for lang in ("it", "pt", "de", "el"):
         gl = set()
         for g in gloss:
             for t in V.words(g):
-                gl |= {V.plain(t)} | ({V.stem(t, lang)} if lang != "it" else set())
+                gl |= {V.plain(t), V.plain(t).split("'")[-1] or V.plain(t)} | ({V.stem(t, lang)} if lang != "it" else set())   # «all'asciutto» glosa también «asciutto»
         nombres = {V.plain(t) for t in V.words(known) if t[0].isupper()}
         for t in palabras(text):
             checks += 1
