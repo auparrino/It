@@ -42,7 +42,7 @@
         ["¿Qué se ve hoy en Pompeya?", ["colores, inscripciones y pan en el horno", "solo ceniza", "una ciudad moderna"], "colores, inscripciones y pan en el horno"]
       ],
       vf: [
-        ["Plinio il Giovane ha diciassette anni.", "vero"],
+        ["Plinio il Vecchio è il capo della flotta.", "vero"],
         ["Plinio il Vecchio torna a casa.", "falso", "va verso il vulcano e non torna"],
         ["Plinio il Giovane ha un fratello.", "non si dice"]
       ],
@@ -197,7 +197,7 @@
       ],
       vf: [
         ["Per Bruno ogni stella è un sole.", "vero"],
-        ["Bruno cambia idea durante il processo.", "falso", "Bruno non cambia idea"],
+        ["Per Bruno ci sono abitanti solo sulla Terra.", "falso", "ci sono altri mondi, forse con altri abitanti"],
         ["A Londra Bruno abita con la regina.", "non si dice"]
       ],
       hunt: { label: "Tocá las palabras para preguntar", targets: ["quanti", "chi", "perché", "che", "cosa"] } },
@@ -284,8 +284,8 @@
         ["¿Qué piden los tres imperativos del diario?", ["estudiar, agitarse y organizarse", "trabajar, ahorrar y callar", "leer, votar y tener paciencia"], "estudiar, agitarse y organizarse"]
       ],
       vf: [
-        ["Gramsci scrive in carcere.", "vero"],
-        ["In prigione Gramsci smette di scrivere.", "falso", "non si ferma: scrive migliaia di pagine"],
+        ["Dal carcere Gramsci scrive anche ai figli.", "vero"],
+        ["Il giornale di Gramsci è per i professori.", "falso", "Il giornale si rivolge agli operai delle fabbriche"],
         ["L'Ordine Nuovo costa poco.", "non si dice"]
       ],
       hunt: { label: "Tocá los imperativos y los verbos reflexivos (con si)", targets: ["istruitevi", "agitatevi", "organizzatevi", "rivolge", "ammala", "ferma", "si"], skip: ["si tiene", "si leggono"] } },

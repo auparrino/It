@@ -242,7 +242,7 @@
                opportunità: "oportunidades", architetta: "arquitecta", qualità: "calidad", mette: "tarda (ci mette)",
                soluzione: "solución" },
       questions: [
-        ["¿Qué ciudad es más cara?", ["Milán", "Bolonia", "las dos igual", "ninguna"], "Milán"],
+        ["Para Francesca, ¿qué pesa más, el trabajo o la vida que uno lleva?", ["las dos cosas por igual", "el trabajo", "la vida que uno lleva", "ninguna de las dos"], "las dos cosas por igual"],
         ["¿Qué ofrece Milán?", ["un sueldo más alto", "mejor comida", "más tranquilidad", "casas más baratas y grandes"], "un sueldo más alto"],
         ["¿Cuánto tarda el tren entre las dos ciudades?", ["una hora", "dos horas", "media hora", "tres horas"], "una hora"]
       ],
