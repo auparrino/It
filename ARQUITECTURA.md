@@ -873,8 +873,12 @@ La lección es la regla; todo lo demás apunta a ella y no la contradice.
   `auditorias/2026-12-enredos.md`): los verbos cortos que se pisan (*ir, vir, ver*), con su mapa
   sobre el castellano, sus claves y una ronda que vuelve otro día. `Enredos.nota` anota, en
   cualquier ejercicio, cuando se puso un verbo por otro; `Enredos.aviso` lo ofrece.
+- **Claves, viñetas y contrastes** (`docs/js/claves.js`, `vinetas.js`, `vinetas_dic.js`, `contrastes.js`;
+  `auditorias/2026-12-claves.md`): la pregunta que decide, un dibujo por respuesta y con qué recordarla,
+  en la lección, el duelo y la corrección. Los contrastes son enredos (viven en `Enredos.DATA`, con su
+  ronda y su aviso) que preguntan por el modo del verbo o por la preposición.
 - Controles nuevos, todos en `npm test`: `test_corrige.js`, `test_hoja.js`,
-  `check_enigmas.js`, `check_enredos.js`, `test_coherencia.js`, `test_apoyo.js`,
+  `check_enigmas.js`, `check_enredos.js`, `check_claves.js`, `test_preguntas.js`, `test_coherencia.js`, `test_apoyo.js`,
   `test_norma43.py`, `test_tablas.js`, `test_pista.js`, `test_toque.js`,
   `test_quees.js` y `test_porque_propio.js` (cada «falso» de una lectura cita el
   texto, y cada oración de «Entender la gramática» y cada chequeo tienen su porqué). Lo revisado a mano y dado por bueno está, con su porqué, en
