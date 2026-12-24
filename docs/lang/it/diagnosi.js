@@ -2248,7 +2248,7 @@
   // Verbs that are interchangeable in everyday Italian.
   var SYN = [["finire", "terminare"], ["cominciare", "iniziare"], ["rimanere", "restare"], ["abitare", "vivere"],
              ["tornare", "ritornare"], ["mandare", "inviare", "spedire"], ["continuare", "proseguire"],
-             ["chiedere", "domandare"]];
+             ["chiedere", "domandare"], ["credere", "pensare"]];
   function synFamily(lemma) {
     for (var i = 0; i < SYN.length; i++) if (SYN[i].indexOf(lemma) >= 0) return i;
     return -1;
@@ -2367,6 +2367,7 @@
       var fg = verbForms(g[i]), fe = verbForms(e[i]);
       var pg = participleOf(g[i]), pe = participleOf(e[i]);
       var ok = fe.some(function (a) {
+        if (/^(credere|pensare)$/.test(a.lemma) && !/^(di|che)$/.test(e[i + 1] || "")) return false;       // credo che = penso che; pero no «credo a te»
         var fam = synFamily(a.lemma);
         return fam >= 0 && fg.some(function (b) {
           return b.lemma !== a.lemma && synFamily(b.lemma) === fam && b.tense === a.tense && b.p === a.p;

@@ -2970,15 +2970,20 @@
       b.disabled = true;
       if (b.textContent === q.answer) b.classList.add("right");
       else if (b === btn) b.classList.add("wrong");
+      else if (q.options.length > 2) b.classList.add("fuera");
     });
-    $("#lesfb").innerHTML = '<div class="feedback ' + (ok ? "giusto" : "sbagliato") + '">' +
+    var puso = btn.textContent, dif = ok ? null : Hoja.compara(puso, q.answer), llano = !ok && (spanishText(q.answer) || dif.mal.length > 4);
+    $("#lesfb").innerHTML = '<div class="feedback brief ' + (ok ? "giusto" : "sbagliato") + '">' +
       '<div class="verdict">' + (ok ? pick(UI.right) : UI.wasThis) + "</div>" +
       '<div class="sol">' + esc(q.answer) + "</div>" +
-      (ok ? "" : queEsHtml(btn.textContent, q.answer, q.why, les.w.week) + lesRule(q)) +
+      (ok ? "" : '<p class="mia"><span class="mia-k">Elegiste</span> ' + (llano ? esc(puso) : dif.a.map(function (t) { return t.x ? '<b class="bad">' + esc(t.w) + "</b>" : esc(t.w); }).join(" ")) + "</p>" +
+        queEsHtml(puso, q.answer, q.why, les.w.week) + lesRule(q)) +
       '<div class="row" style="margin-top:10px"><button class="btn" id="lesnext2">' + UI.next + "</button></div></div>";
     genderPaint($("#lesfb"), ".sol, .note");
     genderPaint(document, ".blk .stem");   // answered: the sentence of the check too
+    if (dif && !llano && dif.b.length > 1) marcaSol($("#lesfb .sol"), dif.bien);
     on("#lesnext2", lesNext);
+    aLaVista("#lesfb .feedback");
   }
 
   // A wrong check shows the rule it tested, not just the answer.
@@ -4473,6 +4478,17 @@
     var f = Hoja.elige(t, mal, bien, rot), p = f.a > f.de ? trozo(el, f.de, f.a) : null;
     return p && { el: p, cut: f.mas, nivel: f.nivel };
   }
+  // What was chosen and the right one, over the sheet and not under it.
+  function aLaVista(cual) {
+    var hoja = $(cual || "#fb .feedback:not(.prompt)"), l = document.querySelectorAll(".opt.right, .opt.wrong");
+    if (!hoja || !l.length || getComputedStyle(hoja).position !== "fixed") return;
+    // where it will be: it is still coming up
+    var izq = hoja.getBoundingClientRect().left, top = window.innerHeight - hoja.offsetHeight, b = 0, a = 1e4;
+    if (getComputedStyle(hoja).bottom === "auto" || parseFloat(getComputedStyle(hoja).bottom) > 60) return;       // on a wide screen it is at the side
+    [].forEach.call(l, function (o) { var r = o.getBoundingClientRect(); if (r.right > izq) { b = Math.max(b, r.bottom); a = Math.min(a, r.top); } });
+    var baja = Math.min(b - top + 14, a - 60);                                 // (never so far that they leave by the top)
+    if (baja > 0) window.scrollBy({ top: baja, behavior: "smooth" });
+  }
   function solEs(it) { return it.dir === "it-es" || spanishText(it.answer); }
   /* Tu respuesta, debajo de la buena: entera, con lo que cambia marcado.  Una
      opción en castellano no se tacha palabra por palabra: se dice cuál fue. */
@@ -4513,7 +4529,9 @@
     /* What it says: first what is wrong in the answer given.  The sentence of the note that names it;
        if there is none, what the diagnosis or the dictionary say of it, and the sentence of what was asked. */
     var it = currentItem(), sinDiff = it && (it.src === "lettura" || it.type === "hunt" || it.type === "scopri"), eleccion = it && it.options;
-    var dif = q < 2 && it && String(given || "").trim() && !sinDiff ? Hoja.compara(given, (sol && it.type !== "listen" && !solEs(it) && !eleccion ? sol.textContent : "") || it.answer) : null;
+    // (a gap: only what goes in it, not the sentence around it)
+    var hueco = sol && sol.querySelector(".sol-f b"), buena = hueco ? hueco.textContent : sol && it && it.type !== "listen" && !solEs(it) && !eleccion ? sol.textContent : "";
+    var dif = q < 2 && it && String(given || "").trim() && !sinDiff ? Hoja.compara(given, buena || it.answer) : null;
     var mal = dif ? dif.mal : [], bien = dif ? dif.bien : q < 2 && it ? [it.answer] : [];
     var gen = q < 2 && box.querySelector(".gen-note"), nota = box.querySelector(".note:not(.gen-note):not(.slip):not(.also)"), dg = q < 2 && box.querySelector(".diag:not(.far):not(.selfrepair) p:not(.capa)");
     var quees = q < 2 && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg ? fraseDe(dg, mal, bien) : null, por = [];
@@ -4532,7 +4550,7 @@
     short.className = "fb-short";
     var mia = dif && dif.mal.length + dif.bien.length ? miaHtml(it, given, dif) : "";
     if (mia) (sol || box.querySelector(":scope > .verdict")).insertAdjacentHTML("afterend", mia);
-    if (dif && sol && !eleccion && dif.b.length > 1) marcaSol(sol, dif.bien);
+    if (dif && sol && !eleccion && !hueco && dif.b.length > 1) marcaSol(sol, dif.bien);
     por.forEach(function (x) { short.appendChild(x.el); });
     var why = por[0] || null; if (why) why.cut = why.cut || por.some(function (x) { return x.cut; });
     var tabs = [].slice.call(row.children).filter(function (el) { return el.id !== "next" && el.id !== "unamas" && !(el.id === "claim" && rest.querySelector(".duda")) && !el.hidden; });
@@ -5032,7 +5050,7 @@
                      old: !!it.old || oldRule && round.kind !== "domina",
                      rule: it.rule || "",
                      es: it.frase ? it.frase.es : "", stem: it.stem || "", prompt: it.prompt || "",
-                     why: q < 2 && it.note ? it.note : "",
+                     why: q < 2 ? it.note || it.why0 || "" : "", gap: !!it.recog && it.orig === "translate",
                      // for «Hoy sumaste» (modo sobrio): where it came from, a word that was new,
                      // a sentence written right
                      src: it.src || "", wk: it.wk || 0, isNew: !seenBefore,
@@ -5239,6 +5257,7 @@
     if (!spoken && !it.audio) $("#say2").hidden = true;
     else if (q === 2 || it.frase) { if (it.audio) speakItem(it); else speak(spoken); }
     $("#fb").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    aLaVista();
     // The keyboard goes on: Enter (or the screen reader) lands on «Siguiente».
     try { $("#next").focus({ preventScroll: true }); } catch (e) { /* */ }
     // The answer is already counted (xp, card, lives): if the app closes now,
@@ -5758,8 +5777,11 @@
      put, and why, in a line. */
   function missHtml(l) {
     var gap = /_{3,}/.test(l.stem || ""), lang = ' lang="' + esc(LG.tts || "") + '"', why = "";
-    if (l.why) why = String(DV ? DV.plain(l.why) : l.why).split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/)[0];
-    if (why.length > 170 || (why.split("*").length - 1) % 2) why = "";
+    // the same sentence the correction showed: the one that speaks of the mistake (hoja.js)
+    var dif = l.given && !spanishText(l.answer) ? Hoja.compara(l.given, l.answer) : { mal: [], bien: [] }, uno = dif.mal.length === 1 && dif.bien.length === 1;
+    if (l.why) { var fr = Hoja.frase(DV ? DV.plain(l.why) : l.why, dif.mal, dif.bien); why = fr.nivel === 1 && uno && l.gap ? "" : fr.t; }
+    if (!why && uno && Juez.significa(dif.mal[0])) why = Juez.dos(dif.mal[0], dif.bien[0]).exp;
+    if (why.length > 230) why = "";
     var head = gap ? "<span" + lang + ">" + mk(String(l.stem).replace(/(_{3,}[^(]{0,12}?)\s*\([^)]*\)/, "$1")).replace(/_{3,}/, "<b>" + esc(l.answer) + "</b>") + "</span>"
       : '<span class="muted">' + mk(l.es || l.stem || l.prompt || "") + "</span> <b" + lang + ">" + esc(l.answer) + "</b>";
     var given = String(l.given || "").trim();

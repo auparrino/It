@@ -15,7 +15,7 @@
  */
 (function (root) {
   "use strict";
-  var FIN = /[.!?…]["»”)]*(?=\s+["«¿¡(“]?[A-ZÁÉÍÓÚÑÀ-ÝΑ-ΩΆ-Ώ])/g;
+  var FIN = /[.!?…]["»”)]*(?=\s+["«¿¡(“*]{0,3}[A-ZÁÉÍÓÚÑÀ-ÝΑ-ΩΆ-Ώ])/g;
   var ABREVIA = /(^|[\s(])(\d+|[A-Za-zÀ-ÿ]|bzw|usw|Nr|Dr|Sr|Sra|ej|etc|σ|π\.χ)$/;
 
   // The sentences of a note: not the dot of a date, of an abbreviation, of a parenthesis or of a quotation.
@@ -55,6 +55,13 @@
     return { de: f[0], a: f[1], nivel: max, mas: f[1] - f[0] < t.trim().length - 2 };
   }
 
+  /* Lo mismo, sobre la nota escrita con sus asteriscos: { t, nivel, mas } */
+  function frase(nota, mal, bien) {
+    var t = String(nota || "").trim(), m = /^\*\*[^*]+\*\*/.exec(t), f = elige(t, mal, bien, m ? m[0].length : 0), s = t.slice(f.de, f.a);
+    if ((s.split("*").length - 1) % 2) return { t: t, nivel: f.nivel, mas: false };          // cut in the middle of a mark: whole
+    return { t: f.de ? s.replace(/^(?:Y|Pero)\s+([«¿¡(*]*)(\p{L})/u, function (x, a, b) { return a + b.toUpperCase(); }) : s, nivel: f.nivel, mas: f.mas };
+  }
+
   /* Palabra por palabra, en orden (la subsecuencia común más larga): qué sobra en una y qué falta en la otra. */
   function compara(vos, bien) {
     var N = root.Engine.normalise, p = function (s) { return String(s || "").trim().split(/\s+/).filter(Boolean); };
@@ -68,7 +75,7 @@
     return { a: A, b: B, mal: solo(A), bien: solo(B) };
   }
 
-  var api = { frases: frases, elige: elige, compara: compara, nombra: nombra };
+  var api = { frases: frases, elige: elige, frase: frase, compara: compara, nombra: nombra };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Hoja = api;
 })(typeof window !== "undefined" ? window : globalThis);

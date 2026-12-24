@@ -176,7 +176,15 @@
     if (v === V.WRONG && d.cat !== "vuoto") {
       if (d.hint) r.pista = d;
       // a language without a diagnosis: only the hint that is sure
-      else if (!D && dv && !it.trap) r.pista = dv.pista(given, accept, articulos());
+      else if (!D && dv && !it.trap) {
+        r.pista = dv.pista(given, accept, articulos());
+        // the note speaks of what was put («no hay *από*…») and does not say the answer: that is the hint
+        var H = root.Hoja, cp = H && it.note && r.pista && /marcad|otra palabra|la forma de/.test(r.pista.hint) ? H.compara(given, r.pista.target || tg) : null;
+        if (cp && cp.mal.length) {
+          var nt = String(it.note).replace(/\*\*/g, ""), fr = H.frases(nt).map(function (f) { return nt.slice(f[0], f[1]); }).filter(function (f) { return H.nombra(f, cp.mal) && !H.nombra(f, cp.bien); })[0];
+          if (fr && fr.length < 150 && fr.split("*").length % 2) r.pista.hint = fr.replace(/^(Y|Pero)\s+([«¿¡(]*)(\p{L})/u, function (m, y, a, b) { return a + b.toUpperCase(); });
+        }
+      }
       if (!r.no || r.no.que === "otra") r.duda = puedeValer(it, given, tg, r);
     }
     return r;
@@ -201,15 +209,19 @@
   }
   /* Lo que se dice cuando no era un descuido.  Lo que ya encontró el diagnóstico
      (la persona, el tiempo) queda; «error de tipeo», no. */
+  function dos(mal, bien, semana) {
+    var que = significa(mal, semana), sig = significa(bien, semana);
+    if (que === sig) que = sig = "";                                           // the same gloss tells nothing
+    return { que: que, exp: (que ? "*" + mal + "* es " + que + "; acá" : "*" + mal + "* es otra palabra. Acá") + " va *" + bien + "*" + (sig ? ", " + sig : "") + "." };
+  }
   function explica(r, given, tg, no, o) {
     var dv = DV(), d = r.d, G = grupos(), slip = !d.cat || d.slip || (G.generic || {})[d.cat] || (G.lexical || {})[d.cat] || (G.slips || {})[d.cat];
     if (!slip || !dv) return;
-    var ps = dv.pista(given, [tg], articulos()) || { given: [], fixed: [], target: tg }, que = no.que === "otra" ? significa(no.mal, o.semana) : "", sig = no.que === "otra" ? significa(no.bien, o.semana) : "";
+    var ps = dv.pista(given, [tg], articulos()) || { given: [], fixed: [], target: tg }, par = no.que === "otra" ? dos(no.mal, no.bien, o.semana) : null, que = par && par.que;
     var hint, exp = "";
     if (no.que === "otra") {
-      if (que === sig) que = sig = "";                                       // the same gloss tells nothing
       hint = que ? "*" + no.mal + "* es " + que + ". ¿Cuál va acá?" : "*" + no.mal + "* existe, pero acá va otra.";
-      exp = (que ? "*" + no.mal + "* es " + que + "; acá" : "*" + no.mal + "* es otra palabra. Acá") + " va *" + no.bien + "*" + (sig ? ", " + sig : "") + ".";
+      exp = par.exp;
     } else if (no.que === "genero") { hint = "Mirá cómo termina *" + no.mal + "*: ¿con qué concuerda acá?"; exp = "Acá la terminación no se elige: va *" + no.bien + "*."; }
     else if (no.que === "termina") { hint = "Mirá cómo termina *" + no.mal + "*."; exp = "Termina en *-" + no.bien.slice(-1) + "*: *" + no.bien + "*."; }
     else hint = ps.hint || "Falta o sobra una palabra.";
@@ -262,7 +274,7 @@
     return out.join(" · ");
   }
 
-  var api = { dic: null, significa: significa, juzga: juzga, existe: existe, mensaje: mensaje, registro: registro, articulos: articulos, copia: copia };
+  var api = { dic: null, significa: significa, dos: dos, juzga: juzga, existe: existe, mensaje: mensaje, registro: registro, articulos: articulos, copia: copia };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Juez = api;
 })(typeof window !== "undefined" ? window : globalThis);

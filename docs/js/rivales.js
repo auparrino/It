@@ -453,12 +453,17 @@
     var plano = function (s) { return fold(s).replace(/[^\p{L}\s']/gu, "").replace(/\s+/g, " ").trim(); }, ok = {}, nota = {};
     acc.forEach(function (a) { ok[plano(a)] = 1; });
     (String(it.note || "").replace(/\*\*/g, "").match(/\*[^*]+\*/g) || []).forEach(function (m) { (low(m).match(W) || []).forEach(function (w) { nota[w] = 1; }); });
-    var l = keysOf(toks, base).sort(function (a, b) { return (nota[low(b.w)] ? 10 : 0) + b.s - (nota[low(a.w)] ? 10 : 0) - a.s; });
+    // what the note speaks of, in that form or in the one of the dictionary (*sein*: sind)
+    var DV = root.Devolucion, dice = function (w) { w = low(w); if (nota[w] || w.length > 3 && DV && DV.hasWord(it.note, w)) return true; var v = DV && DV.verbo ? DV.verbo(w) : null; return !!(v && v.some(function (x) { return nota[low(x.v)]; })); };
+    var l = keysOf(toks, base).sort(function (a, b) { return (dice(b.w) ? 10 : 0) + b.s - (dice(a.w) ? 10 : 0) - a.s; });
     for (var j = 0; j < l.length; j++) {
       var k = l[j], m = /^([«"(¿¡]*)(.*?)([.,;:!?»")…]*)$/.exec(toks[k.i]), con = function (x) { var c = toks.slice(); c[k.i] = m[1] + x + m[3]; return c.join(" "); };
       var r = k.r.filter(function (x) { var s = con(x); return !ok[plano(s)] && !/(^|\s)(\S+)\s\2(\s|$)/.test(low(s)); });
       if (r.length < 2) continue;
       var c = asChoice(it, r.slice(0, 3).concat([k.w]), o);
+      c.tema = dice(k.w);
+      // the word that can be asked is not the one of the lesson («Wir sind ___ Hause geblieben», in the week of sein): the whole sentence, with pieces
+      if (!c.tema && build(it, o)) return null;
       c.prompt = "Completá: «" + String(it.stem || "").replace(/^[¡¿]?«|»[.!?]?$/g, "") + "»"; c.stem = con("___"); c.answer = k.w; c.accept = [k.w]; c.frase0 = ans;
       return c;
     }

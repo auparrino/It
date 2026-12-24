@@ -21,7 +21,7 @@ pack.ALL.forEach(function (l) {
     casos.forEach(function (c) {
       var f = H.elige(t, c.mal, c.bien, rot), s = t.slice(f.de, f.a); vistas++;
       ok(s.trim().length > 0, it.id + ": nada");
-      ok(!rot || s.trim().length > rot + 2 || t.trim().length <= rot + 2, it.id + ": solo el rótulo «" + s + "»");
+      ok(!rot || f.de > 0 || s.trim().length > rot + 2 || t.trim().length <= rot + 2, it.id + ": solo el rótulo «" + s + "»");
       var fr = H.frases(t).map(function (p) { return t.slice(p[0], p[1]); });
       if (fr.some(function (p) { return H.nombra(p, c.mal); })) ok(H.nombra(s, c.mal), it.id + ": hay una frase que habla de «" + c.mal.join(" ") + "» y muestra «" + s + "»");
       else if (fr.some(function (p) { return H.nombra(p, c.bien); })) ok(H.nombra(s, c.bien), it.id + ": hay una frase que habla de «" + c.bien.join(" ") + "» y muestra «" + s + "»");

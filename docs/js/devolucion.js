@@ -555,7 +555,9 @@
       g = solo(gw[dif[0]]); a = solo(aw[dif[0]]);
     } else if (gw.length > 1 || aw.length > 1) return "";
     if (!g || !a || g.toLowerCase() === a.toLowerCase()) return "";
-    if (o.why && String(o.why).toLowerCase().split(/[^a-zà-öø-ÿ\u0370-\u03ff']+/).indexOf(g.toLowerCase()) >= 0) return "";
+    // the why already speaks of it (a list of forms, «ficar · fiquei · ficou», says nothing)
+    var pw = String(o.why || "").toLowerCase().split(/[^a-zà-öø-ÿ\u0370-\u03ff']+/).filter(Boolean);
+    if (pw.length > 5 && pw.indexOf(g.toLowerCase()) >= 0) return "";
     var vg = verbo(g), va = verbo(a), bare = function (l) { return String(l).toLowerCase().replace(/^\S+\s+/, ""); };
     var o2 = function (l) { return l.map(function (p) { return "*" + p + "*"; }).join(", ").replace(/, ([^,]*)$/, " o $1"); };
     if (vg && va) {
