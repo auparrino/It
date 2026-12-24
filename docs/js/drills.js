@@ -563,6 +563,22 @@
     if (at < 0 || L.test(ex.charAt(at - 1)) || L.test(ex.charAt(at + bare.length))) return null;
     return ex.substr(at, bare.length);
   }
+  // A verb is in its example conjugated («Lei *parla* italiano?»): to say what it means, that form will do.
+  function enEjemplo(v) {
+    var w = inExample(v), Rv = root.Rivales;
+    if (w || !Rv || !v[2] || /\s/.test(v[0]) || v[0].length < 4) return w;
+    return (v[2].match(/[\p{L}]+/gu) || []).filter(function (t) { return t.length > 2 && Rv.esDe(t, v[0]); })[0] || null;
+  }
+  /* Its example with the word out; with its article too, when it is the one it
+     is learnt with («___ kostet 1,20 Euro»: die Milch). */
+  function ejemploCon(v) {
+    var w = inExample(v), ex = v[2], art = (R.vocab || {}).article, m = art && art.exec(v[0]);
+    if (!w) return null;
+    var at = ex.toLowerCase().indexOf(w.toLowerCase()), a = m ? m[0].trim() : "", ini = ex.slice(0, at);
+    if (a && new RegExp("(^|\\s)" + a + "\\s$", "i").test(ini)) { at -= a.length + 1; w = ex.substr(at, a.length + 1 + w.length); }
+    var stem = ex.slice(0, at) + "___" + ex.slice(at + w.length);
+    return /\p{L}/u.test(stem) && stem.toLowerCase().indexOf(w.toLowerCase()) < 0 ? { stem: stem, answer: w } : null;
+  }
   function plano(s) { return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
   function dist(a, b) {
     var p = [], i, j, c;
@@ -603,10 +619,14 @@
       shuffle(field).filter(function (g) { return !sameSense(g, v[1]); }).forEach(function (g) { if (opts.length < 4 && opts.indexOf(g) < 0) opts.push(g); });
       ranked.forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
       return { id: id, src: "vocab", type: "choice", topic: "vocabolario",
-               prompt: ctx && inExample(v) ? "¿Qué quiere decir *" + inExample(v) + "* acá?" : "¿Qué significa?",
-               stem: ctx && inExample(v) ? v[2] : v[0], word: v[0], options: shuffle(opts), answer: v[1],
-               accept: [v[1]], note: wordNote(v), say: ctx && inExample(v) ? v[2] : v[0] };
+               prompt: ctx && enEjemplo(v) ? "¿Qué quiere decir *" + enEjemplo(v) + "* acá?" : "¿Qué significa?",
+               stem: ctx && enEjemplo(v) ? v[2] : v[0], word: v[0], options: shuffle(opts), answer: v[1],
+               accept: [v[1]], note: wordNote(v), say: ctx && enEjemplo(v) ? v[2] : v[0] };
     }
+    // every other time inside its example («Ich nehme zwei ___.»): thirteen times the same prompt is a punishment
+    var enEj = (ctx == null ? ((card && card.reps) || 0) % 2 === 1 : ctx) && ejemploCon(v);
+    if (enEj) return { id: id, src: "vocab", type: "cloze", topic: "vocabolario", prompt: "Completá el ejemplo: «" + v[1] + "».", stem: enEj.stem, answer: enEj.answer,
+             accept: [enEj.answer].concat(wordAccept(v)), note: wordNote(v), say: v[2] };
     return { id: id, src: "vocab", type: "cloze", topic: "vocabolario",
              prompt: (TX.howSay || "¿Cómo se dice?") + ((R.vocab || {}).article && R.vocab.article.test(v[0]) ? " Con el artículo." : ""), stem: "«" + v[1] + "» → ___", answer: v[0],
              accept: wordAccept(v), note: wordNote(v), say: v[0] };
@@ -698,11 +718,11 @@
     };
     var recog = fresh.filter(function (w) { return !pair || !clara(w); }).map(function (w, k) { return vocabItem(w, state, false, k % 2 === 1); });
     // each new word written later in the round, three or more after it was met
-    var writeNew = pair ? fresh.map(function (w) { return vocabItem(w, state, true); }) : [];
+    var writeNew = pair ? fresh.map(function (w, k) { return vocabItem(w, state, true, k % 2 === 0); }) : [];
     var room = Math.max(0, size - recog.length - writeNew.length);
     // something of the week still to write: only that (one word left is a round of one, not of twelve)
     var rest = unwritten.concat(fresh.length || unwritten.length ? [] : written, due).slice(0, Math.max(room, fresh.length ? 0 : size))
-      .map(function (w) { return vocabItem(w, state); });
+      .map(function (w, k) { return vocabItem(w, state, false, cards["v:" + w] ? k % 2 === 1 : undefined); });
     var both = [];
     recog.forEach(function (it, k) { both.push(it); if (k >= 3 && writeNew[k - 3]) both.push(writeNew[k - 3]); });
     return both.concat(shuffle(writeNew.slice(Math.max(0, recog.length - 3))), rest).filter(Boolean).slice(0, size);
@@ -1062,6 +1082,8 @@
     var c = {};
     Object.keys(it).forEach(function (k) { c[k] = it[k]; });
     c.prompt = q.prompt; c.stem = q.stem || ""; c.options = q.options; c.answer = q.answer; c.accept = [q.answer]; c.fig = q.fig;
+    // another question of the block: its own reason, not the one of the question that was missed
+    if (q.answer !== it.answer || q.prompt !== it.prompt) c.note = q.why ? String(q.why) : it.ruleShown || it.note;
     return c;
   }
   function reviewItem(map, id, opts) {
@@ -1153,6 +1175,9 @@
       var it = reviewItem(map, list[k].id, Object.assign({ state: state }, opts));
       // a rule brings a sentence that may be due on its own too: once
       if (!it || seen[it.id]) continue;
+      var dice = [it.prompt, it.stem, it.answer].join("|");
+      if (seen[dice]) continue;                 // two cards that ask the same thing
+      seen[dice] = 1;
       // not twelve of the same: three with one prompt, four of one theme (the words, apart)
       if (it.src !== "vocab" && (size || 20) <= 20) {
         var p = String(it.prompt || "").slice(0, 40), t = it.topic || "";
