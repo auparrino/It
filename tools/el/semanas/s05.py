@@ -207,7 +207,7 @@ WEEK = {
                     ["Δύο και τρία κάνουν *πέντε*.", "Dos y tres son cinco."],
                     ["*έξι, επτά, οκτώ, εννέα, δέκα*", "seis, siete, ocho, nueve, diez"],
                 ],
-                "warn": "*έξι* (seis) y *όχι* (no) se parecen al oído, y *επτά* se parece más a «siete» en «séptimo» que en «siete». No leas *δέκα* con d dura: es la *δ* suave de «nada».",
+                "warn": "*επτά* se parece más a «séptimo» que a «siete». No leas *δέκα* con d dura: es la *δ* suave de «nada».",
                 "tip": "*εφτά, οχτώ* y *εννιά* son las formas de todos los días; *επτά, οκτώ* y *εννέα*, las más cuidadas. Podés usar cualquiera.",
                 "more": ["Delante de una palabra masculina o femenina, el 3 y el 4 tienen otra forma (*τρεις, τέσσερις*): la vas a necesitar cuando aprendas el plural. Con *ευρώ*, que es neutro, van *τρία* y *τέσσερα*."],
                 "q": [

@@ -190,7 +190,7 @@ WEEK = {
                     ["Ο Κώστας μένει *στον* Πειραιά.", "Kostas vive en El Pireo."],
                     ["Η Σοφία δουλεύει *στην* Ελλάδα.", "Sofía trabaja en Grecia."],
                 ],
-                "warn": "Las ciudades y los países llevan artículo en griego (*η Αθήνα, η Ελλάδα*), y ese artículo queda adentro de la fórmula: «Μένω Αθήνα» o «Μένω σε Αθήνα» no se dice. Fijate también que *ο Πειραιάς* pierde la *ς*: *στον Πειραιά*.",
+                "warn": "Las ciudades y los países llevan artículo en griego (*η Αθήνα, η Ελλάδα*), y ese artículo queda adentro de la fórmula: «Μένω σε Αθήνα» no se dice. *Μένω Αθήνα*, sin nada, se oye mucho en la calle; vos escribí *στην Αθήνα*. Fijate también que *ο Πειραιάς* pierde la *ς*: *στον Πειραιά*.",
                 "tip": "Mirá el artículo del lugar y copiá su final: *η* → *στην*, *το* → *στο*, *ο* → *στον*.",
                 "more": [
                     "Con algunos femeninos vas a ver *στη* sin la *ν*: *στη Θεσσαλονίκη*, *στη Χιλή*, *στη Μαδρίτη*. La *ν* se mantiene delante de vocal y de *κ, π, τ* (*στην Αθήνα, στην Κρήτη*); la regla completa está en la semana 6.",

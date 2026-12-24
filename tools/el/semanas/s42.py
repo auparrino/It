@@ -82,7 +82,7 @@ WEEK = {
                 ],
                 "warn": "Dos trampas del castellano. El «de» no es *από*: «el aumento de los precios» es *η αύξηση των τιμών*, con genitivo, no *η αύξηση από τις τιμές*. Y el género: los sustantivos en -ση son femeninos aunque el castellano diga «el aumento», «el comunicado»: *μια μεγάλη αύξηση*, *η ανακοίνωση*.",
                 "more": ["Los aoristos de las palabras de la semana: *εγκαταλείπω → εγκατέλειψα* (con el aumento adentro), *καίω → έκαψα* (y *κάηκε*: se quemó), *εγκαθίσταμαι → εγκαταστάθηκα*, *μεταδίδω → μετέδωσα*, *δημοσιεύω → δημοσίευσα*, *σχολιάζω → σχολίασα*."],
-                "tip": "*Η καταστροφή* es nuestra «catástrofe»: *κατά* («hacia abajo») y *στροφή* («vuelta»), una vuelta que lo tira todo abajo. De *στροφή* sale también la «estrofa», el verso que da la vuelta.",
+                "tip": "*Η καταστροφή* es nuestra «catástrofe»: *κατά* («hacia abajo») y *στροφή* («vuelta»), una vuelta que lo tira todo abajo. De *στροφή* sale también la «estrofa», el giro del coro en el teatro.",
                 "q": [
                     q("«El aumento de los precios» es…", "η αύξηση των τιμών", ["η αύξηση των τιμών", "η αύξηση από τις τιμές", "ο αύξηση των τιμών"],
                       why="Lo que sube va en genitivo, *των τιμών*. Y *αύξηση* es femenina: *η*."),
