@@ -789,7 +789,7 @@ Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
 ## 4.3 · Usar el idioma para averiguar algo (diciembre de 2026)
 
 - **El expediente** (`docs/js/expediente.js`, datos en
-  `docs/lang/<código>/expediente_data.js`): cinco casos por idioma, con papeles
+  `docs/lang/<código>/expediente_data.js`): ocho casos por idioma, con papeles
   de época inventados sobre un hecho real. La pista está en la gramática: cada
   papel deja en la libreta lo que el alumno entendió, bien o mal, y recién al
   acusar la app dice si algo no cierra. Los papeles van sin colores
@@ -810,4 +810,18 @@ Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
   pantallas ofrece un caso, la historia o una lectura.
 - **Palabras**: la mitad se pregunta adentro de su ejemplo y cada una se escribe
   unos ejercicios después, no todas juntas al final.
-- Controles: `tools/lib/check_expediente.js` y `tools/lib/test_expediente.js`.
+- **La portada** abre con lo que quedó en suspenso (`intriga` en `app.js`): el caso
+  a medias, el episodio de hoy o un caso nuevo; uno solo.
+- **Avanzar**: desde la semana 5, con las lecciones leídas y Dominala aprobada se
+  abre la siguiente (`pendingToAdvance`); lo que falta queda ofrecido.
+- **Repaso**: hasta 12 fichas, al empezar el día, tres con la misma consigna y
+  cuatro del mismo tema; lo acertado la única vez que se vio no vuelve antes de
+  diez días (`COPIA` en `drills.js`). Volver a los siete días recién se nota
+  (`VUELVE`).
+- **Chequeos de lección**: `why` en la fuente (hasta 140 letras) dice por qué esa
+  respuesta; en medio de una tabla solo se pregunta lo que ya se mostró.
+- **Verdadero, falso o no se dice**: dos de los tres, en cualquier orden.
+- **Jugar como el alumno**: `tools/audit/jugar/` y los informes de las dos rondas
+  en `auditorias/2026-12-jugando/`. Lo que sigue, en `auditorias/TRASPASO.md`.
+- Controles: `tools/lib/check_expediente.js`, `tools/lib/test_expediente.js` y
+  `tools/lib/test_segunda_vez.js` (la regla tapada no muestra la respuesta).
