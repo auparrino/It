@@ -12,7 +12,7 @@ var CASOS = {
     ["Sono stanco", "Sono stanca", B], ["Sì, ci sono stato due volte", "Sì, ci sono stata due volte", B, "", "Sei mai stato a Napoli? (sì, due volte)"], ["Sono tanto nervoso quanto contento.", "Sono tanto nervosa quanto contento.", M], ["Credo che sia uscita", "Credo che sia uscito", M, "", "Creo que ella salió"],
     ["Domani vado a mangiare fuori con loro", "Domani vado mangiare fuori con loro", M], ["un bicchiere d'acqua", "un bicchiere d' acqua", B], ["Come stai?", "¿Come stai?", B], ["Credo di essere partito lunedì scorso.", "Penso di essere partito lunedì scorso.", B], ["Non è quello che voglio dire.", "Non è questo che voglio dire.", D]],
   pt: [["bonito", "bonita", M, "", "O carro é ___."], ["portuguesa", "portugueso", M, "", "português → ___"], ["É estranho eles não terem ligado", "É estranha eles não terem ligado", M], ["Embora esteja cansada, ela vai sair", "Embora esteja cansado, ela vai sair", M, "", "Aunque está cansada, va a salir."],
-    ["Estou cansado, por isso fico em casa", "Estou cansada, por isso fico em casa", B], ["Obrigado pela ajuda", "Obrigada pela ajuda", B], ["O que você está fazendo?", "O que voce esta fazendo?", C], ["Chegamos às três", "Chegamos as tres", M, "crase"], ["têm", "tem", M],
+    ["Estou cansado, por isso fico em casa", "Estou cansada, por isso fico em casa", B], ["Obrigado pela ajuda", "Obrigada pela ajuda", B], ["O que você está fazendo?", "O que voce esta fazendo?", C], ["Chegamos às três", "Chegamos as tres", M, "crase"], ["têm", "tem", M], ["Ela veio de ônibus.", "Ela viu de ônibus.", M, "Necesitás «vino»"],
     ["Finalmente conseguimos quitar a dívida.", "Finalmente conseguimos quitar a dúvida.", M, "duda"], ["Não conheço ninguém que fale russo.", "Não conheço ninguém que fale russa.", M]],
   de: [["Worum geht es?", "Warum geht es?", M, "por qué"], ["Ich kaufe es nicht.", "Ich kaufa es nicht.", M, "termina"], ["An deiner Stelle würde ich das nicht kaufen.", "An deiner Stelle werde ich das nicht kaufen.", M, "Konjunktiv"], ["Ich möchte einen Hund.", "Ich möchte ein Hund.", M],
     ["Ein Kilo Tomaten, bitte.", "Ein Kilo Tomatten, bitte.", C], ["Wie geht es Ihnen?", "¿Wie geht es Ihnen?", B], ["Ich nehme dieses Kleid.", "Dieses Kleid nehme ich.", B], ["Ich habe den Teppich ins Wohnzimmer gelegt.", "Den Teppich habe ich ins Wohnzimmer gelegt.", B],
@@ -28,7 +28,7 @@ Object.keys(CASOS).forEach(function (l) {
   if (rom) { x.Banca.load(pack.data(l, "bank.json")); x.Freq.load(pack.data(l, "frequenza.json")); }
   x.Drills.itemsById(co); x.Rivales.learn(co); x.Juez.dic = pack.data(l, rom ? "glossario.json" : "toque.json");
   CASOS[l].forEach(function (c) {
-    var it = { type: "translate", stem: c[4] || "", answer: c[0], accept: [c[0]] }, r = x.Juez.juzga(it, c[1], { semana: 40 }), v = r.duda ? D : r.verdict, m = x.Juez.mensaje(it, c[1], r) + " " + (r.d && r.d.explain || "");
+    var it = { type: "translate", stem: c[4] || "", answer: c[0], accept: [c[0]] }, r = x.Juez.juzga(it, c[1], { semana: 40 }), v = r.duda ? D : r.verdict, m = x.Juez.mensaje(it, c[1], r) + " " + (r.pista && r.pista.hint || "") + " " + (r.d && r.d.explain || "");
     n++; if (v !== c[2]) { mal++; console.log("  ✗ " + l + " «" + c[0] + "» ← «" + c[1] + "»: " + v + ", y es " + c[2] + " · " + m.slice(0, 160)); }
     if (c[3]) { n++; if (m.indexOf(c[3]) < 0) { mal++; console.log("  ✗ " + l + " «" + c[1] + "»: no dice «" + c[3] + "»: " + m.slice(0, 200)); } }
   });

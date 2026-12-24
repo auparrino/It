@@ -130,6 +130,21 @@
     var suyo = castellano(e, f.v, f.t, f.p);
     return "*" + g + "* es " + (suyo ? "«" + suyo + "», " : "") + "de *" + e.v[f.v] + "*. " + (es && es !== suyo ? "Necesitás «" + es + "»." : "Acá va otra.");
   }
+  /* In any exercise: a form of one of these verbs where one of another was asked.
+     → { hint, exp } in the same words as the enredo, or null */
+  function entre(a, b) {
+    var N = root.Engine.normalise, x = N(a), y = N(b), best = null;
+    D.forEach(function (e) {
+      var F = formas(e), fa = F.filter(function (f) { return N(f.f) === x; }), fb = F.filter(function (f) { return N(f.f) === y; });
+      if (best || !fa.length || !fb.length || fa.some(function (p) { return fb.some(function (q) { return q.v === p.v; }); })) return;
+      // of several readings, the ones in the same tense and person
+      fa.forEach(function (p) { fb.forEach(function (q) { var s = (p.t === q.t ? 2 : 0) + (p.p === q.p ? 1 : 0); if (!best || s > best.s) best = { s: s, p: p, q: q, e: e }; }); });
+    });
+    if (!best) return null;
+    var e = best.e, sa = castellano(e, best.p.v, best.p.t, best.p.p), sb = castellano(e, best.q.v, best.q.t, best.q.p), va = e.v[best.p.v], vb = e.v[best.q.v];
+    if (!sa || !sb) return null;
+    return { hint: "*" + x + "* es «" + sa + "», de *" + va + "*. Necesitás " + (sa === sb ? "*" + vb + "*." : "«" + sb + "»."), exp: "*" + x + "* es «" + sa + "», de *" + va + "*; acá va *" + y + "*, «" + sb + "», de *" + vb + "*.", id: e.id };
+  }
   // «¿De qué verbo es *vieram*?»  Not the ones that belong to two.
   function deQuien(e, f, week) {
     var es = castellano(e, f.v, f.t, f.p), op = e.v.map(function (v, k) { return v + " (" + e.es[k] + ")"; });
@@ -262,6 +277,7 @@
     return (DATA.nombres || {})[t] || (C && C.TENSE_LABELS && C.TENSE_LABELS[t]) || (T ? T.n + (T.es ? " · " + T.es : "") : t);
   }
   function render(id) {
+    if (!id) return '<button class="btn ghost" id="enrback">← ' + esc(H.back()) + "</button><h1>Verbos que se enredan</h1>" + list();
     var e = byId(id) || (String(id).indexOf("auto:") === 0 ? auto(id) : null); if (!e) return "";
     var wk = Math.max(semana(), e.week), r = (H.state().enredos || {})[id] || {}, mal = Object.keys(r.mal || {}).sort(function (a, b) { return r.mal[b] - r.mal[a]; }).slice(0, 4);
     var ts = Object.keys(DATA.tiempos).filter(function (t) { return formas(e).some(function (f) { return f.t === t; }); }), ab = ts.filter(function (t) { return semanaT(t) <= wk; }), luego = ts.filter(function (t) { return semanaT(t) > wk; });
@@ -299,7 +315,7 @@
     }).join("") + "</div>";
   }
 
-  var api = { DATA: D, byId: byId, formas: formas, cual: cual, rivales: rivales, porque: porque, pista: pista, castellano: castellano, semanaT: semanaT, sesion: sesion, reviewItem: reviewItem, nota: nota, aviso: aviso, auto: auto, hecha: hecha, de: de,
+  var api = { DATA: D, byId: byId, formas: formas, cual: cual, rivales: rivales, porque: porque, pista: pista, entre: entre, castellano: castellano, semanaT: semanaT, sesion: sesion, reviewItem: reviewItem, nota: nota, aviso: aviso, auto: auto, hecha: hecha, de: de,
     titulo: titulo, render: render, wire: wire, card: card, list: list, init: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Enredos = api;

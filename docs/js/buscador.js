@@ -150,6 +150,7 @@
       sh('data-goto="frasi"', "practica", name("frasi", ui.train), "Práctica de todas las semanas: palabras, duelos, escribir, el oído") +
       (root.Prep && root.Prep.LISTA.length ? sh('data-bsprep="1"', "piezas", "Preposiciones", "Una ficha por cada una: para qué se usa, cuándo y con qué") : "") +
       (root.Verbos && root.Verbos.DATA.verbos.length ? sh('data-bsverb="1"', "llave", "Verbos", "Una ficha por verbo: sus formas y qué tiene de particular") : "") +
+      (root.Enredos && root.Enredos.DATA.length ? sh('data-enr=""', "duelo", "Enredos", "Los que se confunden, juntos y separados: " + root.Enredos.DATA[0].v.join(", ")) : "") +
       (root.Expediente && root.Expediente.DATA.length ? sh('data-bscaso="1"', "leer", "El expediente", "Casos para resolver con papeles: la pista está en cómo está dicho") : "") +
       sh('data-goto="consultar"', "buscar", "Consultar", "El diccionario, la gramática y cómo se usa una palabra") +
       sh('data-tab="percorso"', "camino", ui.path, "El curso entero, semana por semana") + "</div>";

@@ -188,6 +188,11 @@
         if (p1.que) r.d = d = Object.assign({}, d, { cat: "", explain: p1.exp, nuevo: true, label: "", all: [] });
       }
     }
+    // *viu* where *veio* was asked: that they are two verbs is what has to be said (enredos.js)
+    if (v === V.WRONG && root.Enredos && root.Enredos.entre && root.Hoja && it.src !== "enredo") {
+      var c2 = root.Hoja.compara(given, tg), en = c2.mal.length === 1 && c2.bien.length === 1 ? root.Enredos.entre(c2.mal[0], c2.bien[0]) : null;
+      if (en) { var tk = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: en.hint, explain: en.exp, nuevo: true, label: "Es otro verbo", given: d.given || (tk && tk.given) || [], fixed: d.fixed || (tk && tk.fixed) || [], target: tg, all: [] }); r.enredo = en.id; }
+    }
     if (v === V.WRONG && d.cat !== "vuoto") {
       if (d.hint) r.pista = d;
       // a language without a diagnosis: only the hint that is sure
@@ -201,7 +206,8 @@
           if (fr && fr.length < 150 && fr.split("*").length % 2) r.pista.hint = fr.replace(/^(Y|Pero)\s+([«¿¡(]*)(\p{L})/u, function (m, y, a, b) { return a + b.toUpperCase(); });
         }
       }
-      if (!r.no || r.no.que === "otra") r.duda = puedeValer(it, given, tg, r);
+      if (r.enredo && !D) r.pista = d;
+      if ((!r.no || r.no.que === "otra") && !r.enredo) r.duda = puedeValer(it, given, tg, r);
     }
     return r;
   }
