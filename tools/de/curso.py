@@ -87,7 +87,8 @@ WEEKS.append({
                 "q": [
                     q("¿Cómo se lee *Wein* (vino)?", "«vain»", ["«vain»", "«vein»", "«uein»"],
                       why="*w* suena como v y *ei* se lee «ai»: *Wein* es «vain». «Vin» sería *Wien*, Viena."),
-                    q("¿Cómo se lee *Bier* (cerveza)?", "«bir», con i larga", ["«bir», con i larga", "«bier», como en castellano", "«bair»"]),
+                    q("¿Cómo se lee *Bier* (cerveza)?", "«bir», con i larga", ["«bir», con i larga", "«bier», como en castellano", "«bair»"],
+                      why="*ie* no son dos vocales: es una sola i, larga. «bair» sería con *ei*, que suena «ai»."),
                     q("¿En qué palabra la vocal es corta?", "Bett", ["Bett", "Beet", "Tee"],
                       why="*Bett* tiene consonante doble, y eso acorta la vocal. En *Beet* y *Tee* la doble es la vocal: larga."),
                 ],
@@ -735,7 +736,8 @@ WEEKS.append({
                 "q": [
                     q("¿Qué artículo lleva *Zeitung* (diario)?", "die", ["die", "der", "das"],
                       why="Las palabras en *-ung* son siempre femeninas: *die Zeitung*, *die Wohnung*."),
-                    q("¿Qué artículo lleva *Brötchen* (pancito)?", "das", ["das", "der", "die"]),
+                    q("¿Qué artículo lleva *Brötchen* (pancito)?", "das", ["das", "der", "die"],
+                      why="Todo diminutivo en *-chen* es neutro: *das Brötchen, das Mädchen*. Ahí no importa de qué palabra viene."),
                 ],
             },
             {
@@ -1473,7 +1475,8 @@ WEEKS.append({
                 "warn": "«Tomar» una bebida es *trinken*. *nehmen* es «tomar» en el sentido de elegir o pedirse algo: *Ich nehme einen Tee* (me pido un té).",
                 "tip": "Sin artículo, como en castellano, para hablar en general: *Ich trinke Tee* (tomo té).",
                 "q": [
-                    q("¿Qué artículo lleva *Käse*?", "der", ["der", "die", "das"]),
+                    q("¿Qué artículo lleva *Käse*?", "der", ["der", "die", "das"],
+                      why="*der Käse* es masculino, como «el queso». La *-e* final engaña: casi siempre es femenino, pero acá no."),
                     q("¿Cómo decís «Tomo agua»?", "Ich trinke Wasser.", ["Ich trinke Wasser.", "Ich trinken Wasser.", "Ich trinkst Wasser."],
                       why="Con *ich* el verbo termina en *-e*: *ich trinke*. *trinkst* es de *du*, y *trinken*, de *wir*."),
                 ],
@@ -1769,7 +1772,8 @@ WEEKS.append({
                 "q": [
                     q("Cenás a las 21 h. ¿Cuándo cenás?", "am Abend", ["am Abend", "in der Nacht", "am Nacht"],
                       why="A las 21 todavía es *Abend*: *am Abend*. *in der Nacht* es de madrugada, cuando se duerme."),
-                    q("¿Qué significa *morgen*, con minúscula?", "mañana (el día siguiente)", ["mañana (el día siguiente)", "la mañana", "ayer"]),
+                    q("¿Qué significa *morgen*, con minúscula?", "mañana (el día siguiente)", ["mañana (el día siguiente)", "la mañana", "ayer"],
+                      why="Con minúscula es el día que viene. «La mañana» es un sustantivo y va con mayúscula: *der Morgen*."),
                 ],
             },
             {

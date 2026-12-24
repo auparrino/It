@@ -2,7 +2,7 @@
 # escritas, y nombres propios de los casos (tools/lib/test_norma43.py).
 
 # personajes y lugares que la introducción del caso no nombra
-Berta Elise Roth Hahn Klara Emma Grete Else Otto Krüger Vogel Siebensterngasse
+Berta Elise Roth Hahn Klara Emma Grete Else Otto Krüger Vogel Siebensterngasse Fritz Iwanow
 
 # siglos, siglas y partes de un nombre (Wien VII, West-Berlin)
 VII West

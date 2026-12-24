@@ -68,7 +68,8 @@ WEEK = {
                 "warn": "En castellano «en cambio» va casi en cualquier lugar, entre comas. En alemán, si *hingegen* va al principio, **ocupa la posición 1**: *Hingegen warnen die Gegner*, nunca *Hingegen die Gegner warnen*.",
                 "tip": "El patrón *sujeto + hingegen + verbo* (*Ich hingegen sehe das anders*) es el más usado en textos de opinión: subraya justo lo que contrastás.",
                 "q": [
-                    q("¿Qué oración es correcta?", "Die Gegner hingegen warnen davor.", ["Die Gegner hingegen warnen davor.", "Hingegen die Gegner warnen davor.", "Die Gegner hingegen davor warnen."]),
+                    q("¿Qué oración es correcta?", "Die Gegner hingegen warnen davor.", ["Die Gegner hingegen warnen davor.", "Hingegen die Gegner warnen davor.", "Die Gegner hingegen davor warnen."],
+                      why="*hingegen* puede ir pegado al sujeto, sin contar: el verbo sigue segundo. Si abre él, viene el verbo."),
                     q("*hingegen* es…", "un adverbio: no manda el verbo al final", ["un adverbio: no manda el verbo al final", "un subordinante como *weil*", "una preposición con dativo"],
                       why="Se mete adentro de una oración común: *Die Gegner hingegen warnen*. El verbo queda segundo."),
                 ],
@@ -104,7 +105,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Das Hotel ist schön, allerdings ___ weit vom Zentrum.*", "liegt es", ["liegt es", "es liegt", "liegt"],
                       why="*allerdings* ocupa el primer lugar: sigue el verbo, *liegt*, y después *es*."),
-                    q("¿Qué conector puede ir en posición 0, como *aber*, sin cambiar el orden?", "jedoch", ["jedoch", "allerdings", "dennoch"]),
+                    q("¿Qué conector puede ir en posición 0, como *aber*, sin cambiar el orden?", "jedoch", ["jedoch", "allerdings", "dennoch"],
+                      why="*jedoch* puede abrir la oración sin contar. Si abren *allerdings* o *dennoch*, sí cuentan: enseguida va el verbo."),
                 ],
             },
             {
@@ -125,7 +127,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Es war teuer, ___ haben wir es gekauft.*", "dennoch", ["dennoch", "obwohl", "trotz"],
                       why="El verbo le sigue enseguida, *haben wir*: es un adverbio, *dennoch*. *obwohl* lo mandaría al final."),
-                    q("*nichtsdestotrotz* significa…", "no obstante, aun así", ["no obstante, aun así", "por lo tanto", "además"]),
+                    q("*nichtsdestotrotz* significa…", "no obstante, aun así", ["no obstante, aun así", "por lo tanto", "además"],
+                      why="Es un *trotzdem* solemne: algo estaba en contra y pasó igual. «Por lo tanto» es *folglich*."),
                 ],
             },
             {
@@ -166,8 +169,10 @@ WEEK = {
                 "warn": "«Pienso que es un error» no es *Ich halte, dass…*: *halten* va con *für* (*Ich halte das für einen Fehler*) o con *von* en la pregunta (*Was hältst du davon?*). Y en *Meiner Meinung nach* el *nach* va **detrás**.",
                 "tip": "*Meines Erachtens* (abreviado *m. E.*) es típico de los textos académicos y los debates formales.",
                 "q": [
-                    q("Completá: *Ich halte das ___ einen Fehler.*", "für", ["für", "von", "als"]),
-                    q("¿Qué orden es correcto?", "Meiner Meinung nach ist das falsch.", ["Meiner Meinung nach ist das falsch.", "Meiner Meinung nach das ist falsch.", "Nach meiner Meinung das ist falsch."]),
+                    q("Completá: *Ich halte das ___ einen Fehler.*", "für", ["für", "von", "als"],
+                      why="*halten* + acusativo + *für*: considerar. «Como» tienta a poner *als*, que va con otros verbos."),
+                    q("¿Qué orden es correcto?", "Meiner Meinung nach ist das falsch.", ["Meiner Meinung nach ist das falsch.", "Meiner Meinung nach das ist falsch.", "Nach meiner Meinung das ist falsch."],
+                      why="La fórmula ocupa el primer lugar entera, *nach* incluido: después va el verbo."),
                 ],
             },
             {
@@ -188,8 +193,10 @@ WEEK = {
                 "warn": "*Ich bin anderer Meinung* va **sin artículo** (es un genitivo fijo): no *Ich bin eine andere Meinung*. Y *Ich bin ganz Ihrer Meinung* = estoy totalmente de acuerdo con usted.",
                 "more": ["*recht haben* (tener razón) se escribe con minúscula o con mayúscula: *Sie haben recht* / *Sie haben Recht*. Las dos formas son correctas."],
                 "q": [
-                    q("Completá: *Da muss ich ___ widersprechen.*", "Ihnen", ["Ihnen", "Sie", "Ihrer"]),
-                    q("¿Cómo decís «Soy de otra opinión»?", "Ich bin anderer Meinung.", ["Ich bin anderer Meinung.", "Ich habe andere Meinung.", "Ich bin eine andere Meinung."]),
+                    q("Completá: *Da muss ich ___ widersprechen.*", "Ihnen", ["Ihnen", "Sie", "Ihrer"],
+                      why="*widersprechen* pide dativo: *Ihnen*. *Sie* sería acusativo, como con *kritisieren*."),
+                    q("¿Cómo decís «Soy de otra opinión»?", "Ich bin anderer Meinung.", ["Ich bin anderer Meinung.", "Ich habe andere Meinung.", "Ich bin eine andere Meinung."],
+                      why="Fórmula fija con *sein* y en genitivo, sin artículo: *anderer Meinung*. Con *haben* iría *eine andere Meinung*."),
                 ],
             },
         ],

@@ -53,7 +53,7 @@ Am Abend gehen sie ins Gasthaus oder ins Café. Die Demokraten gehen in den «De
                 ["¿Qué hace que ese parlamento se termine pronto?", ["el rey de Prusia no acepta la corona", "los demócratas se van a su casa", "los soldados entran en la iglesia"], "el rey de Prusia no acepta la corona"],
             ],
             "vf": [
-                ["Die Konservativen sitzen in der Kirche links.", "falsch"],
+                ["Die Konservativen sitzen in der Kirche links.", "falsch", "Rechts sitzen die Konservativen"],
                 ["Das Bild hängt über dem Tisch.", "richtig"],
                 ["Der Präsident kommt aus Berlin.", "steht nicht im Text"],
             ],
@@ -94,7 +94,7 @@ Welchen Pullover trägst du heute? Und wer hat diese Farbe gewählt: du oder die
             ],
             "vf": [
                 ["Simmel schreibt 1905 ein Buch über die Mode.", "richtig"],
-                ["Die Mode beginnt bei der Nachbarin.", "falsch"],
+                ["Die Mode beginnt bei der Nachbarin.", "falsch", "Die Mode beginnt oben, bei den reichen Familien"],
                 ["Simmel trägt gern den schwarzen Mantel.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los adjetivos con terminación que van después del artículo (también si falta el sustantivo)",
@@ -133,9 +133,9 @@ Die Königin heißt Katharina. Sie ist jünger als der König und kennt die mäc
                 ["¿Quién recibe un premio en la fiesta de Cannstatt?", ["los campesinos con los animales más lindos", "las familias más pobres", "los mejores estudiantes"], "los campesinos con los animales más lindos"],
             ],
             "vf": [
-                ["1817 ist das Getreide billiger als 1815.", "falsch"],
+                ["1817 ist das Getreide billiger als 1815.", "falsch", "1817 kostet das Getreide fast dreimal so viel wie 1815"],
                 ["Katharina ist jünger als der König.", "richtig"],
-                ["Heute gibt es das Fest in Cannstatt nicht mehr.", "falsch"],
+                ["Heute gibt es das Fest in Cannstatt nicht mehr.", "falsch", "Das Fest gibt es noch heute"],
             ],
             "hunt": {"label": "Tocá los comparativos y los superlativos (la palabra sola, sin am ni als)",
                      "targets": ["größte", "kälter", "nasser", "schlimmsten", "besser", "jünger", "mächtigsten", "schönsten", "kleiner"]},
@@ -168,11 +168,11 @@ Heute sagt jeder Arzt: Fühlst du dich krank? Dann ruh dich aus, und wasch dir d
             "questions": [
                 ["¿Quiénes trabajan en la clínica donde mueren menos madres?", ["las parteras", "los estudiantes", "los médicos"], "las parteras"],
                 ["¿Qué hace que Semmelweis entienda el problema?", ["un médico sale lastimado de una autopsia y muere con la misma fiebre", "una madre le escribe una carta", "lee un libro sobre el jabón"], "un médico sale lastimado de una autopsia y muere con la misma fiebre"],
-                ["¿Por qué se enojan muchos colegas?", ["no quieren oír que la culpa es de los médicos", "la cal clorada es muy cara", "quieren trabajar con las parteras"], "no quieren oír que la culpa es de los médicos"],
+                ["¿Qué cambia Semmelweis en el lavado de manos?", ["el jabón ya no alcanza: va cloruro de cal", "el agua tiene que estar hirviendo", "se lavan las madres, no los médicos"], "el jabón ya no alcanza: va cloruro de cal"],
             ],
             "vf": [
                 ["Viele Frauen möchten lieber in die zweite Klinik.", "richtig"],
-                ["1848 sterben in der ersten Klinik mehr Mütter als 1846.", "falsch"],
+                ["1848 sterben in der ersten Klinik mehr Mütter als 1846.", "falsch", "1848 stirbt in der ersten Klinik nur noch etwa eine von hundert Müttern"],
                 ["1850 geht Semmelweis aus Wien weg.", "richtig"],
             ],
             "hunt": {"label": "Tocá los pronombres reflexivos",
@@ -212,7 +212,7 @@ Und was meinst du? Hat man recht, wenn der Saal voll ist?
             ],
             "vf": [
                 ["Schopenhauer hat Geld von seinem Vater.", "richtig"],
-                ["1820 kaufen viele Studenten das Buch von Schopenhauer.", "falsch"],
+                ["1820 kaufen viele Studenten das Buch von Schopenhauer.", "falsch", "aber fast niemand kauft es"],
                 ["Hegel findet, dass Schopenhauer recht hat.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá las conjunciones que dicen «que», «si» o «cuando», y «porque»",
@@ -245,12 +245,12 @@ Das ist vielleicht keine schöne Antwort. Aber es ist eine ehrliche Antwort, und
                 "vielleicht": "quizás", "harter": "duro", "satz": "frase", "selbst": "(jeder selbst: cada uno por su cuenta)", "professor": "profesor", "ende": "final", "einfachen": "simple",
             },
             "questions": [
-                ["¿Qué esperan los estudiantes de Weber?", ["una respuesta clara para su vida", "un trabajo en Estados Unidos", "plata para estudiar"], "una respuesta clara para su vida"],
+                ["¿Cuánto cobra en América un académico joven?", ["poco, pero todos los meses", "nada en los primeros años", "más que en ningún otro oficio"], "poco, pero todos los meses"],
                 ["Según Weber, ¿por qué un buen académico quizás no consigue un puesto fijo?", ["porque el azar pesa mucho", "porque trabaja poco", "porque es muy joven"], "porque el azar pesa mucho"],
-                ["¿Qué no puede dar un profesor?", ["una fe nueva", "un pensamiento claro", "un consejo simple"], "una fe nueva"],
+                ["¿Qué hace falta para dedicarse a la ciencia, según Weber?", ["una familia con plata", "una pasión de verdad", "un buen maestro"], "una pasión de verdad"],
             ],
             "vf": [
-                ["In Deutschland bekommt ein junger Wissenschaftler zuerst ein gutes Gehalt.", "falsch"],
+                ["In Deutschland bekommt ein junger Wissenschaftler zuerst ein gutes Gehalt.", "falsch", "In Deutschland bekommt er zuerst gar kein Gehalt"],
                 ["Studenten haben Weber eingeladen.", "richtig"],
                 ["Weber trinkt am Abend mit den Studenten Bier.", "steht nicht im Text"],
             ],
@@ -290,7 +290,7 @@ Ganz Deutschland lacht. Ohne Uniform ist Voigt niemand, mit Uniform kann er alle
                 ["¿Por qué no le creen los jueces?", ["en esa municipalidad no se dan pasaportes", "él ya tenía pasaporte", "los soldados lo contaron todo"], "en esa municipalidad no se dan pasaportes"],
             ],
             "vf": [
-                ["Voigt unterschreibt mit seinem richtigen Namen.", "falsch"],
+                ["Voigt unterschreibt mit seinem richtigen Namen.", "falsch", "Er unterschreibt sogar eine Quittung, mit einem falschen Namen"],
                 ["Voigt wohnt bei seiner Schwester.", "richtig"],
                 ["Der Bürgermeister bekommt einen Brief von Voigt.", "steht nicht im Text"],
             ],
@@ -329,7 +329,7 @@ Damals saßen 37 Frauen im Parlament. Heute lacht niemand mehr, wenn eine Frau i
             ],
             "vf": [
                 ["Marie Juchacz ging mit ihren Kindern nach Berlin.", "richtig"],
-                ["Im November 1918 wählten die Frauen zum ersten Mal.", "falsch"],
+                ["Im November 1918 wählten die Frauen zum ersten Mal.", "falsch", "im Januar 1919 wählten sie zum ersten Mal"],
                 ["Marie Juchacz sprach im Parlament eine Stunde lang.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá todos los verbos en Präteritum",
@@ -366,8 +366,8 @@ Die Forscher standen auch mit einer Uhr hinter einem Fenster und achteten auf di
                 ["¿Qué muestra lo de los relojes?", ["que para muchos hombres la hora ya no importaba", "que los relojes eran caros", "que los hombres eran puntuales"], "que para muchos hombres la hora ya no importaba"],
             ],
             "vf": [
-                ["Die Männer in Marienthal gingen schneller als die Frauen.", "falsch"],
-                ["Die Leute sprachen weniger über Politik als früher.", "richtig"],
+                ["Die Männer in Marienthal gingen schneller als die Frauen.", "falsch", "Die Frauen gingen schneller als die Männer"],
+                ["Die Bibliothek kostete nichts mehr.", "richtig"],
                 ["Marie Jahoda wohnte als Kind in Marienthal.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los verbos que van con una preposición fija (el verbo, no la preposición) y los compuestos worauf y daran",
@@ -400,9 +400,9 @@ Er arbeitet als Gärtner und plant mit einem Freund ein Haus für seine Schweste
                 ["¿Por qué vuelve a la filosofía?", ["entiende que su libro no resuelve todos los problemas", "su hermana se lo pide", "necesita un sueldo"], "entiende que su libro no resuelve todos los problemas"],
             ],
             "vf": [
-                ["Wittgenstein wird Lehrer, um reich zu werden.", "falsch"],
+                ["Wittgenstein wird Lehrer, um reich zu werden.", "falsch", "sein ganzes Geld seinen Geschwistern zu geben und Lehrer zu werden"],
                 ["1929 geht Wittgenstein nach Cambridge zurück.", "richtig"],
-                ["Wittgenstein war als Lehrer sehr geduldig.", "falsch"],
+                ["Wittgenstein war als Lehrer sehr geduldig.", "falsch", "er ist ungeduldig, und manchmal schlägt er die Kinder"],
             ],
             "hunt": {"label": "Tocá las formas de werden y las palabritas que dicen «para» o van delante de un infinitivo",
                      "targets": ["wird", "werden", "um", "zu", "damit"]},
@@ -432,11 +432,11 @@ Warum änderte sich das? Elias suchte die Antwort am Hof, wo viele Menschen eng 
             },
             "questions": [
                 ["¿Qué leía Elias en Londres?", ["libros viejos de buenos modales", "novelas sobre reyes", "diarios alemanes"], "libros viejos de buenos modales"],
-                ["¿Dónde buscó Elias la causa del cambio?", ["en la corte, donde todos se observaban", "en las escuelas", "en las iglesias"], "en la corte, donde todos se observaban"],
-                ["¿Qué pasa al final con las reglas que venían de afuera?", ["cada uno las lleva en la cabeza", "nadie las respeta", "desaparecen con la guerra"], "cada uno las lleva en la cabeza"],
+                ["¿Cómo se comía a menudo en la época de Erasmo?", ["todos de una misma fuente", "cada uno con su tenedor", "de pie, en la cocina"], "todos de una misma fuente"],
+                ["¿Qué hizo famoso a Elias?", ["la primera edición, de 1939", "una edición de bolsillo, de viejo", "un premio en Inglaterra"], "una edición de bolsillo, de viejo"],
             ],
             "vf": [
-                ["Elias war 1939 schon berühmt.", "falsch"],
+                ["Elias war 1939 schon berühmt.", "falsch", "Erst das Taschenbuch, das 1976 erschien, machte ihn berühmt"],
                 ["Elias ging aus Deutschland weg, weil er Jude war.", "richtig"],
                 ["Elias aß immer mit einer Gabel aus Silber.", "steht nicht im Text"],
             ],
@@ -472,9 +472,9 @@ Die Frage ist wie eine Prüfung. Wenn alles zurückkommen würde, hätte jede kl
                 ["¿Para qué sirve la pregunta?", ["para ver cuánto pesa cada decisión", "para adivinar el futuro", "para dormir mejor"], "para ver cuánto pesa cada decisión"],
             ],
             "vf": [
-                ["In dem neuen Leben wäre alles anders.", "falsch"],
+                ["In dem neuen Leben wäre alles anders.", "falsch", "Nichts wäre neu"],
                 ["Nietzsche war oft krank.", "richtig"],
-                ["Nietzsche war nie allein.", "falsch"],
+                ["Nietzsche war nie allein.", "falsch", "Er war oft krank und oft allein"],
             ],
             "hunt": {"label": "Tocá las formas del Konjunktiv II: lo imaginado, no lo que pasó",
                      "targets": ["wäre", "würde", "würden", "würdest", "könntest", "hätte", "solltest"]},
@@ -509,7 +509,7 @@ Die Regierung kam zurück, aber eine Frage blieb offen: ob die Republik ihrer ei
                 ["¿Cómo terminó el golpe?", ["Kapp abandonó y después huyó a Suecia", "los generales arrestaron a Kapp", "Kapp ganó las elecciones"], "Kapp abandonó y después huyó a Suecia"],
             ],
             "vf": [
-                ["Während des Streiks fuhren in Berlin alle Züge.", "falsch"],
+                ["Während des Streiks fuhren in Berlin alle Züge.", "falsch", "Während des Streiks fuhren fast keine Züge"],
                 ["Die Regierung ging zuerst nach Dresden.", "richtig"],
                 ["Kapp fragte in Schweden, ob er dort Arbeit finden könnte.", "steht nicht im Text"],
             ],

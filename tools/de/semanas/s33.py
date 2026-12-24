@@ -67,7 +67,8 @@ WEEK = {
                 ],
                 "warn": "El Partizip I **no arma tiempos verbales**: «estoy leyendo» no es *ich bin lesend*, sino *ich lese* o *ich lese gerade*. Solo se usa como adjetivo o como adverbio.",
                 "q": [
-                    q("¿Cuál es el Partizip I de *singen*?", "singend", ["singend", "gesungen", "singen"]),
+                    q("¿Cuál es el Partizip I de *singen*?", "singend", ["singend", "gesungen", "singen"],
+                      why="El Partizip I es el infinitivo + *-d*: *singen → singend*. *gesungen* es el II, lo ya cantado."),
                     q("¿Cómo decís «estoy leyendo (ahora)»?", "Ich lese gerade.", ["Ich lese gerade.", "Ich bin lesend.", "Ich bin gelesen."],
                       why="«Estoy leyendo» es el presente común con *gerade*. El participio en *-d* no se conjuga con *sein*."),
                 ],
@@ -92,8 +93,10 @@ WEEK = {
                 "warn": "No te olvides la *d*: *das weinende Kind*, no *das weinene Kind*. La *d* es del participio; la terminación (*-e, -en, -es*) viene después.",
                 "tip": "Siempre lo podés desarmar en una relativa: *der lachende Mann* = *der Mann, der lacht*. Si la relativa funciona en presente activo, el Partizip I también.",
                 "q": [
-                    q("Completá: *Ein ___ Kind saß auf der Treppe.*", "weinendes", ["weinendes", "weinende", "weinenden"]),
-                    q("Completá: *Weck den ___ Hund nicht!*", "schlafenden", ["schlafenden", "schlafende", "schlafender"]),
+                    q("Completá: *Ein ___ Kind saß auf der Treppe.*", "weinendes", ["weinendes", "weinende", "weinenden"],
+                      why="Con *ein* y *das Kind*, el participio muestra el género como cualquier adjetivo: *-es*."),
+                    q("Completá: *Weck den ___ Hund nicht!*", "schlafenden", ["schlafenden", "schlafende", "schlafender"],
+                      why="Es *den Hund*, masculino y objeto: *-en*. *der schlafende Hund* sería el sujeto."),
                 ],
             },
             {
@@ -141,7 +144,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál existe?", "das eingeschlafene Baby", ["das eingeschlafene Baby", "das geschlafene Baby", "das gearbeitete Baby"],
                       why="*einschlafen* es un cambio y va con *sein*: puede ir delante del sustantivo. *schlafen* y *arbeiten*, no."),
-                    q("*die gefallenen Blätter* son las hojas…", "que ya cayeron", ["que ya cayeron", "que están cayendo", "que alguien tiró"]),
+                    q("*die gefallenen Blätter* son las hojas…", "que ya cayeron", ["que ya cayeron", "que están cayendo", "que alguien tiró"],
+                      why="*fallen* va con *sein*: el Partizip II es algo terminado, ya están en el piso. Las que están cayendo son *fallende*."),
                 ],
             },
             {
@@ -204,7 +208,8 @@ WEEK = {
                 ],
                 "warn": "*spannend* (Partizip I: la película **genera** tensión) ≠ *gespannt* (Partizip II: **yo** estoy expectante). Es la misma lógica que *interessant* / *interessiert*: *Der Film ist spannend; ich bin gespannt*.",
                 "q": [
-                    q("Completá: *Ich bin ___, wer gewinnt.*", "gespannt", ["gespannt", "spannend", "spannende"]),
+                    q("Completá: *Ich bin ___, wer gewinnt.*", "gespannt", ["gespannt", "spannend", "spannende"],
+                      why="El que siente la intriga está *gespannt*. *spannend* es lo que la causa: una película, un partido."),
                     q("*Sie kam lachend herein* significa…", "Entró riéndose.", ["Entró riéndose.", "Entró y después se rió.", "Entró a reírse."],
                       why="*lachend* dice cómo entró: riéndose, las dos cosas a la vez."),
                 ],
@@ -222,8 +227,10 @@ WEEK = {
                 "warn": "«Sentada» describe una posición actual, no algo que alguien le hizo: es *eine sitzende Frau* (Partizip I). «*eine gesessene Frau*» no existe: *sitzen* no tiene objeto ni es un cambio de estado.",
                 "more": ["En la semana 36 el participio se estira con complementos: *die im Park spielenden Kinder* (los chicos que juegan en el parque). Todo va entre el artículo y el sustantivo."],
                 "q": [
-                    q("Completá: *Im Vordergrund sieht man eine ___ Frau.*", "sitzende", ["sitzende", "gesessene", "sitzender"]),
-                    q("*im Hintergrund* es…", "al fondo", ["al fondo", "adelante", "en el medio"]),
+                    q("Completá: *Im Vordergrund sieht man eine ___ Frau.*", "sitzende", ["sitzende", "gesessene", "sitzender"],
+                      why="La mujer está sentada en ese momento: Partizip I. Y detrás de *eine*, femenino, *-e*."),
+                    q("*im Hintergrund* es…", "al fondo", ["al fondo", "adelante", "en el medio"],
+                      why="*hinter* es detrás: *der Hintergrund*, el fondo. Lo de adelante es *der Vordergrund*."),
                 ],
             },
         ],

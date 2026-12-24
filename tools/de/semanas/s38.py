@@ -122,8 +122,10 @@ WEEK = {
                 "warn": "El adjetivo se declina como siempre: *der schnelle Anstieg*, pero *ein schneller Anstieg* y *wegen des schnellen Anstiegs*. No lo dejes sin terminación como el adverbio.",
                 "more": ["Un adjetivo con *sein* también se nominaliza, con *-heit / -keit*: *Das Gerät ist sicher → die Sicherheit des Geräts*."],
                 "q": [
-                    q("*Die Kosten steigen deutlich* →", "der deutliche Anstieg der Kosten", ["der deutliche Anstieg der Kosten", "der deutlich Anstieg der Kosten", "der Anstieg deutlich der Kosten"]),
-                    q("*Sie interessiert sich für Chemie* → ihr Interesse ___ Chemie", "an", ["an", "von", "zu"]),
+                    q("*Die Kosten steigen deutlich* →", "der deutliche Anstieg der Kosten", ["der deutliche Anstieg der Kosten", "der deutlich Anstieg der Kosten", "der Anstieg deutlich der Kosten"],
+                      why="El adverbio pasa a adjetivo: va delante del sustantivo y con su terminación, *der deutliche*."),
+                    q("*Sie interessiert sich für Chemie* → ihr Interesse ___ Chemie", "an", ["an", "von", "zu"],
+                      why="El verbo pide *für*, pero el sustantivo cambia: *das Interesse an* + dativo."),
                 ],
             },
             {
@@ -146,7 +148,8 @@ WEEK = {
                 "q": [
                     q("*Nachdem die Daten ausgewertet waren* → ___ der Auswertung der Daten", "Nach", ["Nach", "Vor", "Bei"],
                       why="*Nachdem* + verbo pasa a *nach* + sustantivo. *Bei* es para lo que pasa a la vez."),
-                    q("*Wenn man das Gerät benutzt* → ___ der Benutzung des Geräts", "Bei", ["Bei", "Seit", "Nach"]),
+                    q("*Wenn man das Gerät benutzt* → ___ der Benutzung des Geräts", "Bei", ["Bei", "Seit", "Nach"],
+                      why="«Cuando se usa», al mismo tiempo: *bei* + dativo. *nach* sería después de usarlo."),
                 ],
             },
             {
@@ -168,7 +171,8 @@ WEEK = {
                 ],
                 "warn": "*zum* va con sustantivos masculinos y neutros (*zum Schutz, zum Testen*); *zur*, con femeninos (*zur Einsparung, zur Lösung*). Fijate en el género del sustantivo, no en el verbo.",
                 "q": [
-                    q("*Obwohl die Ergebnisse gut sind* → ___ der guten Ergebnisse", "Trotz", ["Trotz", "Wegen", "Während"]),
+                    q("*Obwohl die Ergebnisse gut sind* → ___ der guten Ergebnisse", "Trotz", ["Trotz", "Wegen", "Während"],
+                      why="*obwohl* + oración se vuelve *trotz* + sustantivo: a pesar de. *wegen* diría lo contrario, la causa."),
                     q("*Um das Problem zu lösen* → ___ Lösung des Problems", "Zur", ["Zur", "Zum", "Beim"],
                       why="*um … zu* pasa a *zu* + sustantivo, y *die Lösung* es femenina: *zur Lösung*."),
                 ],
@@ -184,7 +188,8 @@ WEEK = {
                 "warn": "Una cadena de genitivos (*die Ergebnisse der Untersuchung der Proben des Labors*) es correcta, pero difícil de leer. En tu propio texto, cortala con una subordinada.",
                 "tip": "Los *Nomen-Verb-Verbindungen* de la semana 32 son primos del estilo nominal: *zur Verfügung stellen* en vez de *geben*, *eine Entscheidung treffen* en vez de *entscheiden*.",
                 "q": [
-                    q("*Bei steigender Temperatur* = …", "Wenn die Temperatur steigt", ["Wenn die Temperatur steigt", "Obwohl die Temperatur steigt", "Bevor die Temperatur steigt"]),
+                    q("*Bei steigender Temperatur* = …", "Wenn die Temperatur steigt", ["Wenn die Temperatur steigt", "Obwohl die Temperatur steigt", "Bevor die Temperatur steigt"],
+                      why="*bei* + sustantivo es «cuando» o «si»: la condición. «Aunque suba» sería *trotz*."),
                     q("*Durch die Analyse der Daten* = …", "Indem man die Daten analysiert", ["Indem man die Daten analysiert", "Obwohl man die Daten analysiert", "Nachdem man die Daten analysiert"],
                       why="*durch* dice con qué medio, y con un verbo eso es *indem*. *obwohl* sería «aunque»."),
                 ],

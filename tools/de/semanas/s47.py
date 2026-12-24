@@ -57,7 +57,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál es correcta?", "Ich erkläre es dir.", ["Ich erkläre es dir.", "Ich erkläre dir es.", "Ich es dir erkläre."],
                       why="Con dos pronombres, primero la cosa: *es dir*. Con dos sustantivos es al revés."),
-                    q("Con dos sustantivos, en el orden neutro, ¿qué va primero?", "el dativo", ["el dativo", "el acusativo", "el sujeto"]),
+                    q("Con dos sustantivos, en el orden neutro, ¿qué va primero?", "el dativo", ["el dativo", "el acusativo", "el sujeto"],
+                      why="Primero la persona y después la cosa: *Ich gebe dem Mann das Buch*."),
                 ],
             },
             {
@@ -74,7 +75,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál suena más natural?", "Morgen bringt es dir der Kurier.", ["Morgen bringt es dir der Kurier.", "Morgen bringt der Kurier dir es.", "Morgen bringt dir es der Kurier."],
                       why="Los pronombres se adelantan al sujeto cuando es un sustantivo: *bringt es dir der Kurier*. Y *es* va antes que *dir*."),
-                    q("Completá: *Dann hat ___ erklärt.* (ella, lo, a él)", "sie es ihm", ["sie es ihm", "sie ihm es", "ihm es sie"]),
+                    q("Completá: *Dann hat ___ erklärt.* (ella, lo, a él)", "sie es ihm", ["sie es ihm", "sie ihm es", "ihm es sie"],
+                      why="Pronombres: sujeto, acusativo, dativo. Al revés que con los sustantivos."),
                 ],
             },
             {
@@ -96,7 +98,8 @@ WEEK = {
                 "q": [
                     q("Elegí el orden neutro.", "Ich bin gestern mit dem Rad zur Uni gefahren.", ["Ich bin gestern mit dem Rad zur Uni gefahren.", "Ich bin zur Uni mit dem Rad gestern gefahren.", "Ich bin mit dem Rad zur Uni gestern gefahren."],
                       why="Cuándo, cómo, adónde: *gestern*, *mit dem Rad*, *zur Uni*."),
-                    q("¿Qué significa *Ka* en TeKaMoLo?", "kausal: ¿por qué?", ["kausal: ¿por qué?", "konzessiv: ¿a pesar de qué?", "Kasus: ¿qué caso?"]),
+                    q("¿Qué significa *Ka* en TeKaMoLo?", "kausal: ¿por qué?", ["kausal: ¿por qué?", "konzessiv: ¿a pesar de qué?", "Kasus: ¿qué caso?"],
+                      why="*Te-Ka-Mo-Lo*: temporal, kausal, modal, lokal. La causa va segunda, después del cuándo."),
                 ],
             },
             {
@@ -134,7 +137,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Ich habe nicht dich gemeint, ___ ihn.*", "sondern", ["sondern", "aber", "sonst"],
                       why="«No a vos, sino a él»: después de una negación que se corrige, *sondern*."),
-                    q("¿Qué niega *Ich fahre nicht morgen nach Berlin*?", "solo el día", ["solo el día", "el viaje entero", "el destino"]),
+                    q("¿Qué niega *Ich fahre nicht morgen nach Berlin*?", "solo el día", ["solo el día", "el viaje entero", "el destino"],
+                      why="*nicht* está pegado a *morgen*: niega eso y nada más. Para negar el viaje iría *morgen nicht*."),
                 ],
             },
             {
@@ -151,7 +155,8 @@ WEEK = {
                 "q": [
                     q("¿Qué es lo nuevo en *Ich habe das Geld gestern meiner Schwester gegeben*?", "a quién se la di", ["a quién se la di", "qué di", "cuándo la di"],
                       why="Lo nuevo va al final: *meiner Schwester*. *das Geld* va temprano porque ya se sabía."),
-                    q("¿Dónde va el foco en el campo medio?", "al final, antes del verbo final", ["al final, antes del verbo final", "justo después del verbo conjugado", "siempre en el Vorfeld"]),
+                    q("¿Dónde va el foco en el campo medio?", "al final, antes del verbo final", ["al final, antes del verbo final", "justo después del verbo conjugado", "siempre en el Vorfeld"],
+                      why="Lo conocido va adelante y lo nuevo, al final. El Vorfeld suele llevar lo que ya se nombró."),
                 ],
             },
             {
@@ -187,7 +192,8 @@ WEEK = {
                 "warn": "Meter todo dentro del corchete verbal es correcto pero pesado: *Ich habe gestern einen Mann, der dich kennt, getroffen.* Con una relativa larga, el verbo queda lejísimos; en el Nachfeld se lee mucho mejor.",
                 "tip": "La *Ausklammerung* del último ejemplo es típica de la lengua oral y de los titulares; en un texto formal, mejor dentro: *Wir haben lange über die Zukunft des Projekts diskutiert.*",
                 "q": [
-                    q("¿Qué suena más natural?", "Ich habe ihn öfter angerufen als dich.", ["Ich habe ihn öfter angerufen als dich.", "Ich habe als dich ihn öfter angerufen.", "Ich habe ihn öfter als angerufen dich."]),
+                    q("¿Qué suena más natural?", "Ich habe ihn öfter angerufen als dich.", ["Ich habe ihn öfter angerufen als dich.", "Ich habe als dich ihn öfter angerufen.", "Ich habe ihn öfter als angerufen dich."],
+                      why="La comparación con *als* sale afuera, detrás del participio. En el medio traba la oración."),
                     q("¿Qué va normalmente en el Nachfeld?", "una relativa larga", ["una relativa larga", "un pronombre átono", "el sujeto"],
                       why="Una relativa larga pesa: se deja para después del verbo final. Un pronombre va siempre temprano."),
                 ],

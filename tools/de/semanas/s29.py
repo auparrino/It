@@ -71,7 +71,8 @@ WEEK = {
                 "more": ["Con dos oraciones enteras, *weder* y *noch* ocupan el casillero 1 y el verbo va detrás: *Weder hat er gelernt, noch hat er geschlafen.*"],
                 "tip": "Es el opuesto de *sowohl … als auch*: *sowohl A als auch B* = A y B; *weder A noch B* = ni A ni B.",
                 "q": [
-                    q("Completá: *Er hat weder ein Auto ___ ein Fahrrad.*", "noch", ["noch", "oder", "nicht"]),
+                    q("Completá: *Er hat weder ein Auto ___ ein Fahrrad.*", "noch", ["noch", "oder", "nicht"],
+                      why="*weder* pide siempre *noch*: ni … ni. *oder* va con *entweder*."),
                     q("«No tengo ni hambre ni sed.»", "Ich habe weder Hunger noch Durst.", ["Ich habe weder Hunger noch Durst.", "Ich habe nicht weder Hunger noch Durst.", "Ich habe weder keinen Hunger noch Durst."],
                       why="*weder* ya niega las dos cosas: no se le suma ni *nicht* ni *kein*."),
                 ],
@@ -103,7 +104,8 @@ WEEK = {
                 "tip": "Con dos oraciones completas, *sondern* va en el casillero 0 y *auch* se mete adentro: *…, sondern er arbeitet auch*.",
                 "more": ["El lugar de *nicht* cambia todo: *Er arbeitet **nicht nur** montags* = no solo los lunes, también otros días; *Er arbeitet **nur** montags **nicht*** = trabaja todos los días menos el lunes."],
                 "q": [
-                    q("Completá: *Er studiert nicht Medizin, ___ Jura.*", "sondern", ["sondern", "aber", "oder"]),
+                    q("Completá: *Er studiert nicht Medizin, ___ Jura.*", "sondern", ["sondern", "aber", "oder"],
+                      why="Niega una carrera y pone la otra en su lugar: *nicht … sondern*. *aber* no reemplaza."),
                     q("Completá: *Die Uni ist nicht nur gut, sondern ___ günstig.*", "auch", ["auch", "noch", "als"],
                       why="*nicht nur* se completa con *sondern auch*: «sino también»."),
                 ],
@@ -119,7 +121,8 @@ WEEK = {
                 "warn": "Si *zwar* abre la oración, el verbo va justo después: *Zwar **ist** die Uni teuer, aber…*, no *Zwar die Uni ist teuer*.",
                 "tip": "Es una forma elegante de discutir: primero le das un poco de razón al otro y después vas con tu argumento.",
                 "q": [
-                    q("¿Qué oración es correcta?", "Zwar ist die Uni teuer, aber sie ist gut.", ["Zwar ist die Uni teuer, aber sie ist gut.", "Zwar die Uni ist teuer, aber sie ist gut.", "Zwar ist die Uni teuer, aber ist sie gut."]),
+                    q("¿Qué oración es correcta?", "Zwar ist die Uni teuer, aber sie ist gut.", ["Zwar ist die Uni teuer, aber sie ist gut.", "Zwar die Uni ist teuer, aber sie ist gut.", "Zwar ist die Uni teuer, aber ist sie gut."],
+                      why="*zwar* ocupa el primer lugar y trae el verbo detrás; *aber* no cuenta, y sigue el orden normal, *sie ist*."),
                 ],
             },
             {
@@ -136,8 +139,10 @@ WEEK = {
                 ],
                 "warn": "Cada parte lleva su comparativo, igual que en castellano, pero ojo con el orden de la segunda: *desto mehr **weiß ich***, no *desto mehr ich weiß*.",
                 "q": [
-                    q("Completá: *Je mehr ich lese, desto ___.*", "mehr weiß ich", ["mehr weiß ich", "mehr ich weiß", "weiß ich mehr"]),
-                    q("¿Qué orden es correcto?", "Je älter man wird, desto weniger schläft man.", ["Je älter man wird, desto weniger schläft man.", "Je älter man wird, desto weniger man schläft.", "Je älter wird man, desto weniger schläft man."]),
+                    q("Completá: *Je mehr ich lese, desto ___.*", "mehr weiß ich", ["mehr weiß ich", "mehr ich weiß", "weiß ich mehr"],
+                      why="Después de *desto* + comparativo va enseguida el verbo, y recién ahí el sujeto: *desto mehr weiß ich*."),
+                    q("¿Qué orden es correcto?", "Je älter man wird, desto weniger schläft man.", ["Je älter man wird, desto weniger schläft man.", "Je älter man wird, desto weniger man schläft.", "Je älter wird man, desto weniger schläft man."],
+                      why="Con *je*, el verbo va al final (*wird*); con *desto* + comparativo, enseguida (*schläft*)."),
                 ],
             },
             {
@@ -158,7 +163,8 @@ WEEK = {
                 "warn": "*teuer* pierde una *e*: *teurer*, no *teuerer*. Y los irregulares de siempre: *gut → besser*, *viel → mehr*, *gern → lieber*.",
                 "tip": "*Je eher, desto besser* es una frase hecha que te va a servir en todos lados, sin verbo ni nada.",
                 "q": [
-                    q("Completá: *Je ___ das Wetter ist, desto lieber gehe ich raus.* (gut)", "besser", ["besser", "guter", "am besten"]),
+                    q("Completá: *Je ___ das Wetter ist, desto lieber gehe ich raus.* (gut)", "besser", ["besser", "guter", "am besten"],
+                      why="*je* y *desto* piden comparativo, y el de *gut* es irregular: *besser*. *guter* es «bueno» con terminación."),
                     q("¿Qué podés usar en lugar de *desto*?", "umso", ["umso", "als", "dann"],
                       why="*umso* hace lo mismo que *desto*: *je mehr, umso besser*. *als* va detrás de un comparativo, no delante."),
                 ],
@@ -180,8 +186,10 @@ WEEK = {
                 "warn": "*das Gymnasium* es una escuela, **no** un gimnasio: el gimnasio es *das Fitnessstudio*, y el de la escuela, *die Turnhalle*.",
                 "tip": "Las universidades públicas alemanas casi nunca cobran *Studiengebühren*, pero sí una contribución por semestre (*der Semesterbeitrag*).",
                 "q": [
-                    q("¿Qué es *das Gymnasium*?", "una escuela secundaria", ["una escuela secundaria", "un gimnasio", "una universidad"]),
-                    q("Completá: *Nach dem Abitur kann man entweder studieren ___ eine Ausbildung machen.*", "oder", ["oder", "noch", "aber"]),
+                    q("¿Qué es *das Gymnasium*?", "una escuela secundaria", ["una escuela secundaria", "un gimnasio", "una universidad"],
+                      why="Falso amigo: es el secundario que prepara para la universidad. El gimnasio con pesas es *das Fitnessstudio*."),
+                    q("Completá: *Nach dem Abitur kann man entweder studieren ___ eine Ausbildung machen.*", "oder", ["oder", "noch", "aber"],
+                      why="*entweder* anuncia dos opciones, y la segunda viene con *oder*. *noch* es la pareja de *weder*."),
                 ],
             },
         ],

@@ -198,7 +198,8 @@ WEEK = {
                 "warn": "*umziehen* va con *sein* (te movés de casa): *Wir sind umgezogen*. En presente se separa: *Wir ziehen am Samstag um*.",
                 "more": ["En el sur de Alemania, en Austria y en Suiza: *ist gestanden, ist gelegen, ist gesessen*."],
                 "q": [
-                    q("Completá: *Wir ___ nach Hamburg umgezogen.*", "sind", ["sind", "haben", "hat"]),
+                    q("Completá: *Wir ___ nach Hamburg umgezogen.*", "sind", ["sind", "haben", "hat"],
+                      why="Mudarse es pasar de un lugar a otro: Perfekt con *sein*. Con *wir*, *sind umgezogen*."),
                     q("Participio de *legen*:", "gelegt", ["gelegt", "gelegen", "gelogen"],
                       why="*legen* es regular: *gelegt*. *gelegen* es de *liegen*, y *gelogen*, de *lügen*, mentir."),
                 ],

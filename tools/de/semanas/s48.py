@@ -57,7 +57,8 @@ WEEK = {
                 "warn": "En castellano casi todo es «de»: orgulloso **de**, celoso **de**, envidioso **de**. En alemán no hay ni un *von* en esta tabla: *stolz **auf***, *eifersüchtig **auf***, *neidisch **auf***.",
                 "tip": "*sich interessieren für* (verbo) pero *interessiert an* (adjetivo) e *Interesse an* (sustantivo). Aprendelos de a tres.",
                 "q": [
-                    q("Completá: *Sie ist stolz ___ ihren Sohn.*", "auf", ["auf", "von", "über"]),
+                    q("Completá: *Sie ist stolz ___ ihren Sohn.*", "auf", ["auf", "von", "über"],
+                      why="«Orgulloso **de**», pero *stolz **auf*** + acusativo. *von* es la que tienta."),
                     q("Completá: *Ich bin an ___ gewöhnt.*", "die Kälte", ["die Kälte", "der Kälte", "von der Kälte"],
                       why="*gewöhnt an* pide acusativo: *an die Kälte*. No hay movimiento, pero el caso es fijo."),
                 ],
@@ -87,8 +88,10 @@ WEEK = {
                 "q": [
                     q("Completá: *Ich bin ___ dem Ergebnis zufrieden.*", "mit", ["mit", "von", "über"],
                       why="*zufrieden* va con *mit* y dativo. *von* sería el calco de otra preposición."),
-                    q("Completá: *Er ist ___ seinen Eltern abhängig.*", "von", ["von", "an", "auf"]),
-                    q("Completá: *Die Eltern sind besorgt ___ ihre Tochter.*", "um", ["um", "für", "über"]),
+                    q("Completá: *Er ist ___ seinen Eltern abhängig.*", "von", ["von", "an", "auf"],
+                      why="*abhängig von* + dativo: *von seinen Eltern*. Acá «de» sí es *von*."),
+                    q("Completá: *Die Eltern sind besorgt ___ ihre Tochter.*", "um", ["um", "für", "über"],
+                      why="*besorgt um* + acusativo: preocupado por alguien. Tienta *für*, por nuestro «por»."),
                 ],
             },
             {
@@ -134,7 +137,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Hast du Lust ___ einen Kaffee?*", "auf", ["auf", "nach", "für"],
                       why="«Ganas de» es *Lust auf*, con acusativo."),
-                    q("Completá: *Er hat Angst ___ Hunden.*", "vor", ["vor", "von", "an"]),
+                    q("Completá: *Er hat Angst ___ Hunden.*", "vor", ["vor", "von", "an"],
+                      why="El miedo va con *vor* + dativo: *Angst vor Hunden*. Ni «de» ni «a» sirven de guía."),
                 ],
             },
             {
@@ -159,8 +163,10 @@ WEEK = {
                 "warn": "La trampa clásica es calcar el castellano: «interés **por**» no se traduce con *durch* ni con *von*. Lo normal es *Interesse **an** + Dat.*; *Interesse für* también se oye (*Interesse für etwas zeigen*), pero *an* es la opción segura en un texto formal.",
                 "tip": "Ojo con el genitivo: *die Kritik **des** Ministers* es la que hace él; *die Kritik **am** Minister*, la que le hacen a él. En castellano, «la crítica del ministro» puede ser las dos.",
                 "q": [
-                    q("*kritisieren* → *die Kritik ___*", "an", ["an", "über", "gegen"]),
-                    q("*lieben* → *die Liebe ___*", "zu", ["zu", "für", "an"]),
+                    q("*kritisieren* → *die Kritik ___*", "an", ["an", "über", "gegen"],
+                      why="El verbo lleva acusativo directo, pero el sustantivo pide *an* + dativo: *Kritik an der Regierung*."),
+                    q("*lieben* → *die Liebe ___*", "zu", ["zu", "für", "an"],
+                      why="*die Liebe zu* + dativo: *zur Musik*. *für* es nuestro «por»."),
                 ],
             },
             {
@@ -183,8 +189,10 @@ WEEK = {
                 "warn": "«Acusar **de**» no es *von*: *jemanden **des** Mordes anklagen*, con genitivo. Y *bedürfen* es irregular: *es bedarf, es bedurfte, es hat bedurft*.",
                 "tip": "*sich erinnern* también admite genitivo en lengua literaria: *Ich erinnere mich jenes Tages* = *Ich erinnere mich an jenen Tag*. Reconocelo; usalo solo si querés sonar solemne.",
                 "q": [
-                    q("Completá: *Wir gedenken ___.*", "der Toten", ["der Toten", "den Toten", "an die Toten"]),
-                    q("Completá: *Das bedarf ___ Klärung.*", "einer", ["einer", "eine", "zu einer"]),
+                    q("Completá: *Wir gedenken ___.*", "der Toten", ["der Toten", "den Toten", "an die Toten"],
+                      why="*gedenken* pide genitivo, sin preposición: *der Toten*. *an die Toten* va con *denken*."),
+                    q("Completá: *Das bedarf ___ Klärung.*", "einer", ["einer", "eine", "zu einer"],
+                      why="*bedürfen* pide genitivo: *eine Klärung → einer Klärung*. «Necesita de» tienta a poner una preposición."),
                 ],
             },
             {
@@ -205,8 +213,10 @@ WEEK = {
                 "warn": "*sich bewusst sein* lleva **dos** cosas: el reflexivo en dativo (*mir, dir, sich*) y la cosa en genitivo: *Ich bin **mir des** Problems bewusst.* Nada de *von* ni *über*.",
                 "more": ["Lo normal con *wert*, también por escrito, es el acusativo: *Das ist einen Versuch wert* (vale la pena intentarlo), *Es ist die Mühe wert*. En expresiones fijas como *nicht der Rede wert*, genitivo."],
                 "q": [
-                    q("Completá: *Ich bin mir ___ bewusst.*", "der Gefahr", ["der Gefahr", "die Gefahr", "von der Gefahr"]),
-                    q("¿Qué significa *Das ist nicht der Rede wert*?", "No hay de qué; no vale la pena mencionarlo.", ["No hay de qué; no vale la pena mencionarlo.", "No vale la pena discutir.", "El discurso no sirvió."]),
+                    q("Completá: *Ich bin mir ___ bewusst.*", "der Gefahr", ["der Gefahr", "die Gefahr", "von der Gefahr"],
+                      why="*sich bewusst sein* pide genitivo: *der Gefahr*. El «de» castellano no se traduce."),
+                    q("¿Qué significa *Das ist nicht der Rede wert*?", "No hay de qué; no vale la pena mencionarlo.", ["No hay de qué; no vale la pena mencionarlo.", "No vale la pena discutir.", "El discurso no sirvió."],
+                      why="*die Rede* acá es hablar del tema: ni para nombrarlo. Se contesta a un gracias."),
                 ],
             },
         ],

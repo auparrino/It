@@ -67,7 +67,8 @@ WEEK = {
                 "warn": "En la subordinada el modal se va al final como siempre: *…, weil ich lernen **musste***. Y *sollte* puede ser pasado («tenía que») o consejo («debería»); el contexto lo aclara.",
                 "tip": "*mochte* casi siempre va con sustantivo, no con infinitivo: *Ich mochte die Schule* (me gustaba la escuela).",
                 "q": [
-                    q("¿Cuál es la más natural hablando?", "Ich musste gestern arbeiten.", ["Ich musste gestern arbeiten.", "Ich habe gestern arbeiten gemusst.", "Ich musste gestern gearbeitet."]),
+                    q("¿Cuál es la más natural hablando?", "Ich musste gestern arbeiten.", ["Ich musste gestern arbeiten.", "Ich habe gestern arbeiten gemusst.", "Ich musste gestern gearbeitet."],
+                      why="Los modales cuentan el pasado con *musste, konnte*, y el otro verbo sigue en infinitivo, *arbeiten*."),
                     q("Completá: *…, weil ich nicht schlafen ___.*", "konnte", ["konnte", "gekonnt", "habe gekonnt"],
                       why="*konnte* es el verbo conjugado, y con *weil* cierra la oración: *nicht schlafen konnte*."),
                 ],

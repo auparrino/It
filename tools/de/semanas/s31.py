@@ -56,7 +56,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Die Heizung muss repariert ___.*", "werden", ["werden", "wird", "worden"],
                       why="Con un modal, el que cierra queda en infinitivo: *repariert werden*, ser reparada."),
-                    q("Completá: *Die Fenster ___ geputzt werden.*", "müssen", ["müssen", "muss", "musst"]),
+                    q("Completá: *Die Fenster ___ geputzt werden.*", "müssen", ["müssen", "muss", "musst"],
+                      why="El modal concuerda con *die Fenster*, que son varias: *müssen*. *geputzt werden* no cambia."),
                 ],
             },
             {
@@ -117,7 +118,8 @@ WEEK = {
                 "warn": "El auxiliar es siempre ***sein***, nunca *haben*: *Die Tür **ist** repariert worden*, no *hat repariert worden*. Es porque *werden* hace su Perfekt con *sein*.",
                 "tip": "Hablando se usa más el Perfekt (*ist … worden*); por escrito, el Präteritum (*wurde*). Dicen lo mismo.",
                 "q": [
-                    q("Completá: *Die Fenster ___ geputzt worden.*", "sind", ["sind", "haben", "werden"]),
+                    q("Completá: *Die Fenster ___ geputzt worden.*", "sind", ["sind", "haben", "werden"],
+                      why="La pasiva en Perfekt va siempre con *sein*, y *die Fenster* es plural: *sind geputzt worden*."),
                     q("Completá: *Der Brief ist schon geschickt ___.*", "worden", ["worden", "geworden", "werden"],
                       why="Alguien la mandó: es pasiva, y su participio va sin *ge-*, *worden*. *geworden* es «se puso»."),
                 ],
@@ -174,7 +176,8 @@ WEEK = {
                 "q": [
                     q("¿Proceso o estado? *Die Wohnung ist renoviert.*", "estado", ["estado", "proceso", "pasado"],
                       why="*ist* + participio es cómo está: ya renovado. El proceso sería *wird renoviert*."),
-                    q("Completá: *Das Auto ___ gerade repariert.* (lo están arreglando)", "wird", ["wird", "ist", "hat"]),
+                    q("Completá: *Das Auto ___ gerade repariert.* (lo están arreglando)", "wird", ["wird", "ist", "hat"],
+                      why="*gerade*, «justo ahora», muestra la acción en marcha: *wird repariert*. *ist repariert* es que ya está."),
                 ],
             },
             {
@@ -194,8 +197,10 @@ WEEK = {
                 "warn": "En castellano el pedido va con «se» o con «ustedes» («¿lo pueden arreglar?»); en alemán, la pasiva con *kann* es igual de cortés y no nombra a nadie: *Kann das heute noch repariert werden?*",
                 "tip": "Con Konjunktiv II es todavía más amable: *Könnte das bis Freitag erledigt werden?*",
                 "q": [
-                    q("«¿Se puede terminar para el viernes?»", "Kann das bis Freitag erledigt werden?", ["Kann das bis Freitag erledigt werden?", "Kann das bis Freitag erledigt worden?", "Wird das bis Freitag erledigt können?"]),
-                    q("«La canilla pierde: hay que cambiarla.»", "Der Wasserhahn ist undicht, er muss ausgetauscht werden.", ["Der Wasserhahn ist undicht, er muss ausgetauscht werden.", "Der Wasserhahn wird undicht, er muss ausgetauscht worden.", "Der Wasserhahn ist undicht, er muss austauschen werden."]),
+                    q("«¿Se puede terminar para el viernes?»", "Kann das bis Freitag erledigt werden?", ["Kann das bis Freitag erledigt werden?", "Kann das bis Freitag erledigt worden?", "Wird das bis Freitag erledigt können?"],
+                      why="El modal manda y la pasiva cierra en infinitivo: participio + *werden*. *worden* va solo con *ist* o *sind*."),
+                    q("«La canilla pierde: hay que cambiarla.»", "Der Wasserhahn ist undicht, er muss ausgetauscht werden.", ["Der Wasserhahn ist undicht, er muss ausgetauscht werden.", "Der Wasserhahn wird undicht, er muss ausgetauscht worden.", "Der Wasserhahn ist undicht, er muss austauschen werden."],
+                      why="«Hay que cambiarla» es modal + participio + *werden*: *ausgetauscht werden*. Con *austauschen* no hay pasiva."),
                 ],
             },
         ],

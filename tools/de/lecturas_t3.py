@@ -51,11 +51,11 @@ War alles umsonst? Nein. Ein Flugblatt wurde aus Deutschland geschmuggelt und ka
             "questions": [
                 ["¿Cómo se repartían los volantes en 1942?", ["por correo, en sobres", "desde un avión", "en los tranvías"], "por correo, en sobres"],
                 ["¿Quién retiene a los hermanos en la universidad?", ["el portero", "un profesor", "un estudiante"], "el portero"],
-                ["¿Cómo llegó a Inglaterra uno de los volantes?", ["de contrabando, por Escandinavia", "en un avión alemán", "en una carta de Sophie"], "de contrabando, por Escandinavia"],
+                ["¿Con qué llaman la atención en la universidad?", ["con un discurso en el patio", "con un cartel en la entrada", "con un fajo de papeles tirado al hall"], "con un fajo de papeles tirado al hall"],
             ],
             "vf": [
-                ["Der Text wurde in England noch einmal gedruckt.", "richtig"],
-                ["Der Prozess dauerte viele Tage.", "falsch"],
+                ["Christoph Probst wird zusammen mit den Geschwistern verurteilt.", "richtig"],
+                ["Der Prozess dauerte viele Tage.", "falsch", "Der Prozess dauert nur wenige Stunden"],
                 ["Der Hausmeister bekam Geld für seine Hilfe.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los participios de la pasiva (lo que se hace, con werden o wurde)",
@@ -95,7 +95,7 @@ Heute erinnert eine Tafel in der Schönholzer Straße an den «Tunnel 29». Und 
                 ["¿De dónde sale el nombre «Tunnel 29»?", ["del número de personas que escaparon", "del número de la casa", "de los metros de largo"], "del número de personas que escaparon"],
             ],
             "vf": [
-                ["Anita war 1961 mit ihrem Bruder geflohen.", "falsch"],
+                ["Anita war 1961 mit ihrem Bruder geflohen.", "falsch", "seine Schwester Anita war mit ihrem Mann im Osten geblieben"],
                 ["Der Tunnel begann in einem Keller in der Bernauer Straße.", "richtig"],
                 ["Hasso und Anita haben noch einen Bruder.", "steht nicht im Text"],
             ],
@@ -136,9 +136,9 @@ Im Exil schrieb Horkheimer mit Theodor W. Adorno ein dunkles Buch: «Dialektik d
                 ["¿Por qué el trabajo pudo seguir en Nueva York?", ["la plata ya estaba en el extranjero", "los nazis lo permitieron", "Weil vendió su casa"], "la plata ya estaba en el extranjero"],
             ],
             "vf": [
-                ["Im Institut arbeiteten nur Philosophen.", "falsch"],
+                ["Im Institut arbeiteten nur Philosophen.", "falsch", "Er wollte nicht nur Philosophen, sondern auch Ökonomen und Psychologen an einen Tisch bringen"],
                 ["Horkheimer und Adorno schrieben ein Buch zusammen.", "richtig"],
-                ["1951 war das Institut noch in New York.", "falsch"],
+                ["1951 war das Institut noch in New York.", "falsch", "1951 war das Institut wieder in Frankfurt"],
             ],
             "hunt": {"label": "Tocá la primera palabra de cada conector doble (sowohl … als auch → sowohl)",
                      "targets": ["sowohl", "zwar", "nicht", "weder", "entweder", "je"]},
@@ -169,12 +169,12 @@ Einen seiner letzten Texte, «Über den Begriff der Geschichte», hatte Benjamin
                 "wahrscheinlich": "probablemente", "losgegangen": "salido, puesto en marcha", "katastrophe": "catástrofe", "geschichte": "historia",
             },
             "questions": [
-                ["¿Qué pasa en Portbou?", ["desde ese día la policía no deja entrar refugiados", "Benjamin pierde la visa", "la guía los abandona"], "desde ese día la policía no deja entrar refugiados"],
+                ["¿Cómo hizo Benjamin el cruce?", ["parando cada diez minutos", "de un tirón y de noche", "en el carro de un campesino"], "parando cada diez minutos"],
                 ["¿Qué hicieron los otros del grupo después de esa noche?", ["pudieron seguir viaje", "volvieron a París", "se quedaron en el pueblo"], "pudieron seguir viaje"],
                 ["¿Qué idea de Arendt cuenta el texto?", ["un día antes o un día después se habría salvado", "Benjamin no quería irse de Francia", "la culpa fue de la guía"], "un día antes o un día después se habría salvado"],
             ],
             "vf": [
-                ["Man hat das Manuskript aus der Tasche später gefunden.", "falsch"],
+                ["Benjamin kam allein in Portbou an.", "falsch", "erreichte er mit einer kleinen Gruppe das spanische Dorf Portbou"],
                 ["Benjamin hatte ein Visum für die USA.", "richtig"],
                 ["Lisa Fittko hat Benjamin vorher in Berlin kennengelernt.", "steht nicht im Text"],
             ],
@@ -249,7 +249,7 @@ In Deutschland stellten viele Menschen die Frage: Durfte ein Kanzler das tun? In
                 ["¿Cómo mostraron el gesto algunos diarios polacos?", ["con una foto chica donde casi no se lo ve", "con una foto enorme en la tapa", "con un dibujo en contra del tratado"], "con una foto chica donde casi no se lo ve"],
             ],
             "vf": [
-                ["Der Vertrag trat noch 1970 in Kraft.", "falsch"],
+                ["Der Vertrag trat noch 1970 in Kraft.", "falsch", "1972 trat der Vertrag in Kraft"],
                 ["Brandt bekam den Friedensnobelpreis ein Jahr nach dem Kniefall.", "richtig"],
                 ["Brandt hat am Abend mit seiner Frau telefoniert.", "steht nicht im Text"],
             ],
@@ -285,11 +285,11 @@ Hier gibt es keine kämpfenden Helden und keine triumphierenden Generäle. Einer
             "questions": [
                 ["¿Qué papel tuvo la madre en 1914?", ["ayudó al hijo a conseguir el sí del padre", "le prohibió ir a la guerra", "no se enteró de nada"], "ayudó al hijo a conseguir el sí del padre"],
                 ["¿Qué dijo de la obra un diario nazi?", ["que una madre alemana no es así", "que faltaba la figura del hijo", "que había costado demasiado"], "que una madre alemana no es así"],
-                ["¿De quién son las caras de las figuras?", ["de la artista y su marido", "de dos vecinos belgas", "de los padres de otro soldado"], "de la artista y su marido"],
+                ["¿Qué había planeado Kollwitz al principio?", ["una madre sola, sin el padre", "tres figuras, con el hijo acostado", "un soldado de pie, con su arma"], "tres figuras, con el hijo acostado"],
             ],
             "vf": [
                 ["Kollwitz hat achtzehn Jahre für das Denkmal gebraucht.", "richtig"],
-                ["Der Zeitung der Nazis gefiel das Werk sehr.", "falsch"],
+                ["Der Zeitung der Nazis gefiel das Werk sehr.", "falsch", "Einer Zeitung der Nazis gefiel das nicht"],
                 ["Auch der Enkel von Käthe Kollwitz starb als Soldat.", "richtig"],
             ],
             "hunt": {"label": "Tocá los participios que van delante de un sustantivo, como adjetivos",
@@ -321,10 +321,10 @@ Das Foto von 1964 ist trotzdem berühmt geblieben, und das Moped steht heute im 
             "questions": [
                 ["¿Qué tenía de raro ese regalo para él?", ["no tenía registro para manejarlo", "ya tenía otro igual en Portugal", "lo tuvo que devolver al otro día"], "no tenía registro para manejarlo"],
                 ["¿Qué consecuencia tuvo pensar en «invitados»?", ["casi no se previeron cursos, escuelas ni viviendas", "todos recibieron la ciudadanía", "nadie quiso ir a Alemania"], "casi no se previeron cursos, escuelas ni viviendas"],
-                ["¿En qué se fue la plata de la familia Rodrigues?", ["en el tratamiento de la enfermedad", "en un viaje a Colonia", "en comprar el ciclomotor"], "en el tratamiento de la enfermedad"],
+                ["¿Dónde está hoy el ciclomotor?", ["en el pueblo de Rodrigues", "nadie lo sabe", "en un museo"], "en un museo"],
             ],
             "vf": [
-                ["Alle Gastarbeiter gingen zurück in ihre Länder.", "falsch"],
+                ["Alle Gastarbeiter gingen zurück in ihre Länder.", "falsch", "Die meisten gingen zurück, trotzdem blieben rund drei Millionen"],
                 ["Rodrigues schickte viel Geld nach Portugal.", "richtig"],
                 ["Rodrigues hat in Deutschland einen Deutschkurs besucht.", "steht nicht im Text"],
             ],
@@ -359,12 +359,12 @@ Ein Volk als Ganzes, sagt Jaspers, könne man nicht moralisch verurteilen; das g
             },
             "questions": [
                 ["¿Por qué Jaspers había perdido su puesto en 1937?", ["porque su mujer era judía", "porque criticó a sus alumnos", "porque se fue a Suiza"], "porque su mujer era judía"],
-                ["¿Quiénes responden por la culpa política?", ["todos los ciudadanos", "solo los jueces", "solo los que rompieron una ley"], "todos los ciudadanos"],
+                ["¿Quién tiene culpa criminal, según Jaspers?", ["solo el que violó una ley", "todos los que callaron", "los que votaron a Hitler"], "solo el que violó una ley"],
                 ["¿Qué leyeron algunos con gusto en el libro?", ["que no hay culpa colectiva", "que todo el pueblo es criminal", "que hay que examinar la propia conciencia"], "que no hay culpa colectiva"],
             ],
             "vf": [
                 ["Über die kriminelle Schuld entscheidet ein Gericht.", "richtig"],
-                ["Jaspers sagt, dass er selbst keine Schuld habe.", "falsch"],
+                ["Jaspers sagt, dass er selbst keine Schuld habe.", "falsch", "Auch sich selbst meint er damit"],
                 ["Einige Studenten haben den Hörsaal verlassen.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los verbos del discurso indirecto (Konjunktiv I, y Konjunktiv II cuando lo reemplaza)",
@@ -399,11 +399,11 @@ Stimmt das immer? Die direkt an der Autobahn wohnende Familie atmet schlechtere 
             "questions": [
                 ["¿Qué pasó justo después de que Beck terminara el libro?", ["explotó el reactor de Chernóbil", "perdió su puesto en Bamberg", "se mudó al extranjero"], "explotó el reactor de Chernóbil"],
                 ["¿Qué tienen de nuevo estos riesgos, según Beck?", ["no se ven ni se huelen: dependemos de expertos", "solo afectan a los pobres", "vienen siempre de otros países"], "no se ven ni se huelen: dependemos de expertos"],
-                ["¿Qué duda plantea el final sobre la frase del smog?", ["no todos respiran el mismo aire", "los ricos respiran peor aire", "los autos ya no ensucian el aire"], "no todos respiran el mismo aire"],
+                ["Según Beck, ¿por qué se peleaba antes la gente?", ["por los peligros de la industria", "por el reparto de la plata", "por la opinión de los expertos"], "por el reparto de la plata"],
             ],
             "vf": [
                 ["Beck schrieb nach Tschernobyl ein neues Vorwort.", "richtig"],
-                ["Beck meint, dass man die neuen Gefahren leicht sehen kann.", "falsch"],
+                ["Beck meint, dass man die neuen Gefahren leicht sehen kann.", "falsch", "Viele von der Industrie produzierte Gefahren kann man weder sehen noch riechen"],
                 ["Beck hat selbst in der Nähe einer Autobahn gewohnt.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los participios que van justo delante de su sustantivo (die … wohnende Familie)",
@@ -438,10 +438,10 @@ War es Mord? Es könnte ein politisches Verbrechen gewesen sein, meinten seine F
             "questions": [
                 ["¿Qué contaba Kaspar de su vida?", ["que la había pasado encerrado en un cuarto oscuro", "que era hijo de un rey", "que venía de Innsbruck"], "que la había pasado encerrado en un cuarto oscuro"],
                 ["¿Qué tenía Kaspar cuando apareció en Núremberg?", ["una carta en la mano", "una herida en la cabeza", "la ropa de un príncipe"], "una carta en la mano"],
-                ["¿Qué mostró el análisis de 2024?", ["que no era el príncipe de Baden", "quién fue el asesino", "en qué pueblo nació"], "que no era el príncipe de Baden"],
+                ["¿Qué se contó de la herida de 1833?", ["que fue un hombre con máscara", "que se cayó en la calle", "que fue un desconocido de barba"], "que fue un desconocido de barba"],
             ],
             "vf": [
-                ["Man hat den Täter von 1833 gefunden.", "falsch"],
+                ["Man hat den Täter von 1833 gefunden.", "falsch", "Der König bietet viel Geld für den Täter, aber niemand wird gefunden"],
                 ["Kaspar starb drei Tage nach der Stichwunde.", "richtig"],
                 ["1833 bot der König Geld für den Täter.", "richtig"],
             ],
@@ -474,12 +474,12 @@ Und dann? Den Chemie-Nobelpreis für das Jahr 1944 bekam Otto Hahn allein. Trotz
                 "journalisten": "periodistas", "vorschlug": "propuso", "geforscht": "investigado", "erklärung": "explicación",
             },
             "questions": [
-                ["¿Por qué Meitner tuvo que irse de Berlín?", ["venía de una familia judía", "la llamaron de Hiroshima", "se peleó con Hahn"], "venía de una familia judía"],
+                ["¿Cómo siguió trabajando con Hahn?", ["por carta", "por teléfono", "con viajes en secreto"], "por carta"],
                 ["¿Con qué comparan el núcleo de uranio?", ["con una gota de agua", "con una bola de nieve", "con un trozo de papel"], "con una gota de agua"],
                 ["¿Qué hizo Meitner en 1943?", ["rechazó trabajar en la bomba atómica", "recibió el Nobel de Química", "volvió a Berlín"], "rechazó trabajar en la bomba atómica"],
             ],
             "vf": [
-                ["Meitner und Hahn bekamen den Nobelpreis zusammen.", "falsch"],
+                ["In Stockholm hatte Meitner Geld und ein gutes Labor.", "falsch", "fast ohne Geld und ohne ein gutes Labor"],
                 ["Der Name «fission» kommt von Otto Frisch.", "richtig"],
                 ["Hahn hat Meitner nach dem Krieg in Stockholm besucht.", "steht nicht im Text"],
             ],
@@ -514,12 +514,12 @@ Und heute? Die Hörsäle sind voll, und jedes Semester bringt neue Prüfungen. K
             "questions": [
                 ["¿En qué situación funda Prusia la nueva universidad?", ["después de perder una guerra", "después de una gran victoria", "cuando el país era muy rico"], "después de perder una guerra"],
                 ["¿Qué tiene de curioso Humboldt para ese cargo?", ["no había terminado sus estudios", "no sabía idiomas", "había sido profesor en Halle"], "no había terminado sus estudios"],
-                ["¿Qué es la ciencia para Humboldt?", ["un problema que nunca se resuelve del todo", "un paquete de conocimientos listos", "un servicio al Estado"], "un problema que nunca se resuelve del todo"],
+                ["¿Por qué hace falta la soledad, según Humboldt?", ["porque la ciudad distrae", "porque nadie piensa por otro", "porque hay pocos profesores"], "porque nadie piensa por otro"],
             ],
             "vf": [
-                ["Humboldt hatte das Amt viele Jahre lang.", "falsch"],
+                ["Humboldt hatte das Amt viele Jahre lang.", "falsch", "Nach nur sechzehn Monaten gibt er das Amt wieder ab"],
                 ["Am Anfang gab es in Berlin nur 256 Studenten.", "richtig"],
-                ["Humboldt war Professor in Halle.", "falsch"],
+                ["Humboldt war Professor in Halle.", "falsch", "Er ist kein Professor"],
             ],
             "hunt": {"label": "Tocá las palabras formadas con -heit, -keit, -schaft, -bar y -los",
                      "targets": ["hoffnungslos", "machbar", "einsamkeit", "freiheit", "wissenschaft", "lösbar", "erreichbar"]},

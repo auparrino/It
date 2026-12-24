@@ -44,7 +44,8 @@ WEEK = {
                 "q": [
                     q("*Das Gerät ist reparierbar* =", "Das Gerät kann repariert werden.", ["Das Gerät kann repariert werden.", "Das Gerät muss repariert werden.", "Das Gerät wurde repariert."],
                       why="*-bar* es «se puede»: *kann repariert werden*. *muss* diría que hay que arreglarlo."),
-                    q("«Se puede reparar» no es…", "Es kann sich reparieren.", ["Es kann sich reparieren.", "Es lässt sich reparieren.", "Man kann es reparieren."]),
+                    q("«Se puede reparar» no es…", "Es kann sich reparieren.", ["Es kann sich reparieren.", "Es lässt sich reparieren.", "Man kann es reparieren."],
+                      why="*sich lassen*, *man kann* y *-bar* dicen «se puede». *kann sich reparieren* sería que se arregla solo."),
                 ],
             },
             {
@@ -65,8 +66,10 @@ WEEK = {
                 "warn": "Sin *sich*, *lassen* es «hacer que otro haga»: *Ich lasse das Handy reparieren* = mando a arreglar el celular. Con *sich* y una cosa como sujeto, es posibilidad: *Das Handy lässt sich reparieren* = el celular se puede arreglar.",
                 "more": ["En el Perfekt, *lassen* va en infinitivo, como los modales: *hat sich nicht öffnen lassen* (nunca «gelassen» con otro verbo)."],
                 "q": [
-                    q("Completá: *Der Fehler ___ sich leicht beheben.*", "lässt", ["lässt", "lassen", "ist"]),
-                    q("*Ich lasse das Auto reparieren* significa…", "mando a arreglar el auto", ["mando a arreglar el auto", "el auto se puede arreglar", "dejo de arreglar el auto"]),
+                    q("Completá: *Der Fehler ___ sich leicht beheben.*", "lässt", ["lässt", "lassen", "ist"],
+                      why="El sujeto es *der Fehler*, uno: *lässt sich beheben*. *ist* pediría *zu*: *ist zu beheben*."),
+                    q("*Ich lasse das Auto reparieren* significa…", "mando a arreglar el auto", ["mando a arreglar el auto", "el auto se puede arreglar", "dejo de arreglar el auto"],
+                      why="Sin *sich*, con una persona de sujeto, es encargarlo. «Se puede arreglar» es *Das Auto lässt sich reparieren*."),
                 ],
             },
             {
@@ -128,7 +131,8 @@ WEEK = {
                 "warn": "*haben + zu* suena autoritario: *Sie haben pünktlich zu sein!* es una orden seca. En un mail amable, usá *müssen* o *bitte*.",
                 "more": ["*sein + zu* y *haben + zu* vuelven en la semana 49, en la lengua académica: *Es ist davon auszugehen, dass …*"],
                 "q": [
-                    q("*Sie haben die Gebühr bis Montag zu zahlen* =", "Sie müssen die Gebühr bis Montag zahlen.", ["Sie müssen die Gebühr bis Montag zahlen.", "Sie haben die Gebühr bis Montag gezahlt.", "Sie können die Gebühr bis Montag zahlen."]),
+                    q("*Sie haben die Gebühr bis Montag zu zahlen* =", "Sie müssen die Gebühr bis Montag zahlen.", ["Sie müssen die Gebühr bis Montag zahlen.", "Sie haben die Gebühr bis Montag gezahlt.", "Sie können die Gebühr bis Montag zahlen."],
+                      why="*haben + zu* es obligación, como «tener que». Ya pagado sería *haben … gezahlt*, sin *zu*."),
                     q("«Queda por ver»:", "Es bleibt abzuwarten.", ["Es bleibt abzuwarten.", "Es bleibt abwarten.", "Es bleibt zu abwarten."],
                       why="*abwarten* se separa: *abzuwarten*. *Es bleibt* + *zu* es «queda por»."),
                 ],
@@ -148,8 +152,10 @@ WEEK = {
                 ],
                 "warn": "*Wenn man einen Mangel findet, sollte er …* está mal: después de *man*, otra vez *man*. Y nuestro «uno» o el «vos» genérico («si comprás online, tenés derecho…») también se traducen con *man*.",
                 "q": [
-                    q("Completá: *Das Geschäft muss ___ das Geld erstatten.*", "einem", ["einem", "man", "einen"]),
-                    q("Completá: *Wenn man einen Mangel findet, sollte ___ ihn melden.*", "man", ["man", "er", "es"]),
+                    q("Completá: *Das Geschäft muss ___ das Geld erstatten.*", "einem", ["einem", "man", "einen"],
+                      why="Al que le devuelven va en dativo, y *man* no tiene: se usa *einem*. *einen* es el acusativo."),
+                    q("Completá: *Wenn man einen Mangel findet, sollte ___ ihn melden.*", "man", ["man", "er", "es"],
+                      why="*man* se retoma con *man*. Con *er* parecería que habla de otra persona."),
                 ],
             },
             {
@@ -170,7 +176,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál **no** equivale a *Das Gerät kann repariert werden*?", "Das Gerät muss repariert werden.", ["Das Gerät muss repariert werden.", "Das Gerät lässt sich reparieren.", "Das Gerät ist reparierbar."],
                       why="*muss* es que hay que arreglarlo. *lässt sich* y *-bar* dicen, como *kann*, que se puede."),
-                    q("*Das Buch verkauft sich gut* =", "El libro se vende bien.", ["El libro se vende bien.", "El libro tiene que venderse.", "El libro fue vendido."]),
+                    q("*Das Buch verkauft sich gut* =", "El libro se vende bien.", ["El libro se vende bien.", "El libro tiene que venderse.", "El libro fue vendido."],
+                      why="El sujeto es el libro y hay *sich*: es nuestro «se vende». No dice que haya que venderlo."),
                 ],
             },
         ],

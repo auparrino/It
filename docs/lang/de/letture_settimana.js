@@ -51,36 +51,38 @@
           "en Königsberg"
         ],
         [
-          "¿Por qué Alemania es peligrosa para ella en 1933?",
+          "¿Dónde vive cuando Hitler ya es canciller?",
           [
-            "porque es judía y Hitler es canciller",
-            "porque es profesora",
-            "porque no habla alemán"
+            "en Hannover",
+            "en París",
+            "en Nueva York"
           ],
-          "porque es judía y Hitler es canciller"
+          "en París"
         ],
         [
-          "¿Para qué está en Jerusalén en 1961?",
+          "¿Qué hace en Nueva York?",
           [
-            "para seguir el juicio a Eichmann",
-            "para dar clases de filosofía",
-            "para escapar de Hitler"
+            "trabaja en un diario",
+            "estudia derecho",
+            "enseña en la universidad"
           ],
-          "para seguir el juicio a Eichmann"
+          "enseña en la universidad"
         ]
       ],
       "vf": [
         [
           "Hannah Arendt kommt aus Berlin.",
-          "falsch"
+          "falsch",
+          "Sie kommt aus Hannover"
         ],
         [
           "1941 wohnt Hannah Arendt in New York.",
           "richtig"
         ],
         [
-          "Hannah Arendt ist in New York Professorin.",
-          "richtig"
+          "Eichmann ist ein Monster.",
+          "falsch",
+          "Nein: er ist normal, ein Bürokrat"
         ]
       ],
       "hunt": {
@@ -132,28 +134,29 @@
           "en Wittenberg"
         ],
         [
-          "Según Lutero, ¿para quién es la Biblia?",
+          "¿Qué muebles hay en el cuarto de Lutero?",
           [
-            "para todos",
-            "para los monjes",
-            "para los que saben latín"
+            "una mesa y una silla",
+            "una cama y una mesa",
+            "dos sillas y una cama"
           ],
-          "para todos"
+          "una mesa y una silla"
         ],
         [
-          "¿Qué hace Lutero?",
+          "¿Cómo es el alemán de su Biblia?",
           [
-            "traduce la Biblia al alemán",
-            "escribe un libro en latín",
-            "compra una casa nueva"
+            "difícil, como el latín",
+            "fácil de leer",
+            "muy antiguo"
           ],
-          "traduce la Biblia al alemán"
+          "fácil de leer"
         ]
       ],
       "vf": [
         [
           "Wittenberg ist eine große Stadt.",
-          "falsch"
+          "falsch",
+          "Wittenberg ist keine große Stadt"
         ],
         [
           "Luther ist Lehrer.",
@@ -161,7 +164,8 @@
         ],
         [
           "Das Zimmer ist groß.",
-          "falsch"
+          "falsch",
+          "das Zimmer ist klein"
         ]
       ],
       "hunt": {
@@ -224,19 +228,20 @@
           "escuchan a amigos y los anotan"
         ],
         [
-          "¿En qué palabra trabaja Jacob cuando muere?",
+          "¿Quién les cuenta muchos cuentos?",
           [
-            "«Frucht»",
-            "«Wort»",
-            "«Märchen»"
+            "la madre de los dos",
+            "un librero de Hanau",
+            "la futura mujer de Wilhelm"
           ],
-          "«Frucht»"
+          "la futura mujer de Wilhelm"
         ]
       ],
       "vf": [
         [
           "Die Familie Grimm hat viel Geld.",
-          "falsch"
+          "falsch",
+          "die Familie hat wenig Geld"
         ],
         [
           "Wilhelm heiratet Dortchen Wild.",
@@ -244,7 +249,8 @@
         ],
         [
           "Wilhelm macht den Buchstaben A.",
-          "falsch"
+          "falsch",
+          "Wilhelm macht den Buchstaben D"
         ]
       ],
       "hunt": {
@@ -305,19 +311,20 @@
           "42"
         ],
         [
-          "¿Quién le presta plata a Gutenberg?",
+          "¿Cuántas de esas Biblias quedan hoy?",
           [
-            "Johann Fust",
-            "la Universidad de Texas",
-            "Martín Lutero"
+            "49",
+            "180",
+            "1282"
           ],
-          "Johann Fust"
+          "49"
         ]
       ],
       "vf": [
         [
           "Pergament ist billig.",
-          "falsch"
+          "falsch",
+          "Pergament ist teuer"
         ],
         [
           "Die Bibel hat 1282 Seiten.",
@@ -414,7 +421,8 @@
       "vf": [
         [
           "Kant isst am Morgen Brot und Käse.",
-          "falsch"
+          "falsch",
+          "er isst kein Frühstück"
         ],
         [
           "Kant geht um halb vier spazieren.",
@@ -422,7 +430,8 @@
         ],
         [
           "Kant fährt gern in andere Städte.",
-          "falsch"
+          "falsch",
+          "er bleibt immer in Königsberg"
         ]
       ],
       "hunt": {
@@ -483,13 +492,13 @@
           "es el documento del hombre que vota"
         ],
         [
-          "¿Quién decide al final que las mujeres pueden votar ahí?",
+          "¿Cuándo se juntan en la plaza?",
           [
-            "el Tribunal Federal",
-            "los hombres de la plaza",
-            "el parlamento suizo"
+            "un domingo de noviembre",
+            "un domingo de abril",
+            "el primer día del año"
           ],
-          "el Tribunal Federal"
+          "un domingo de abril"
         ]
       ],
       "vf": [
@@ -499,7 +508,8 @@
         ],
         [
           "1990 sagen die Männer Ja.",
-          "falsch"
+          "falsch",
+          "Auch 1990 sagen sie Nein"
         ],
         [
           "Die Landsgemeinde dauert vier Stunden.",
@@ -556,13 +566,13 @@
           "un papelito: la gente de la RDA puede viajar al Oeste"
         ],
         [
-          "¿Qué responde a la pregunta «¿desde cuándo?»?",
+          "¿Qué orden tienen los soldados de la frontera?",
           [
-            "«ya, inmediatamente»",
-            "«mañana»",
-            "«el año que viene»"
+            "ninguna",
+            "abrir el portón",
+            "cerrar la calle"
           ],
-          "«ya, inmediatamente»"
+          "ninguna"
         ],
         [
           "¿Quién abre el portón en la Bornholmer Straße?",
@@ -577,7 +587,8 @@
       "vf": [
         [
           "Die Pressekonferenz fängt um neun Uhr an.",
-          "falsch"
+          "falsch",
+          "Um sechs Uhr fängt eine Pressekonferenz an"
         ],
         [
           "Um halb zwölf ist das Tor offen.",
@@ -646,13 +657,13 @@
           "¿Qué es la Ilustración?"
         ],
         [
-          "¿Qué es la «Unmündigkeit» para Kant?",
+          "¿Cuánto tarda en llegar la respuesta de Kant?",
           [
-            "dejar que otro piense por uno",
-            "no tener plata",
-            "no saber latín"
+            "una semana",
+            "más o menos un año",
+            "más de diez años"
           ],
-          "dejar que otro piense por uno"
+          "más o menos un año"
         ],
         [
           "¿Qué dice el rey en la cita?",
@@ -671,7 +682,8 @@
         ],
         [
           "«Sapere aude!» ist Deutsch.",
-          "falsch"
+          "falsch",
+          "Die Antwort ist auf Latein: «Sapere aude!»"
         ],
         [
           "Der Pfarrer wohnt in Königsberg.",
@@ -722,13 +734,13 @@
       },
       "questions": [
         [
-          "¿Cómo es la casa de Goethe?",
+          "¿De quién recibió Goethe su casa?",
           [
-            "grande y luminosa",
-            "chica y oscura",
-            "vieja y fea"
+            "de su amigo Schiller",
+            "de su mujer, Charlotte",
+            "del duque Carl August"
           ],
-          "grande y luminosa"
+          "del duque Carl August"
         ],
         [
           "¿Cuándo escribe Schiller a menudo?",
@@ -752,7 +764,8 @@
       "vf": [
         [
           "Schillers Wohnung ist sehr groß.",
-          "falsch"
+          "falsch",
+          "Seine Wohnung ist nicht groß"
         ],
         [
           "Goethes Haus ist ein Geschenk.",
@@ -760,7 +773,8 @@
         ],
         [
           "Die zwei Häuser sind sehr weit.",
-          "falsch"
+          "falsch",
+          "Die zwei Häuser sind nicht weit"
         ]
       ],
       "hunt": {
@@ -838,7 +852,8 @@
         ],
         [
           "Bismarck hat die Sozialdemokraten gemocht.",
-          "falsch"
+          "falsch",
+          "Otto von Bismarck hat die Sozialdemokraten nicht gemocht"
         ],
         [
           "Bismarck hat Fabriken gekauft.",
@@ -986,13 +1001,13 @@
           "los húngaros"
         ],
         [
-          "¿Con quién se casa Marie Antoinette?",
+          "¿Con qué tierras se queda María Teresa?",
           [
-            "con el heredero de Francia",
-            "con Federico II de Prusia",
-            "con el rey de Hungría"
+            "con Austria, Silesia y Prusia",
+            "con Austria, Hungría y Bohemia",
+            "con Hungría, Silesia y Francia"
           ],
-          "con el heredero de Francia"
+          "con Austria, Hungría y Bohemia"
         ]
       ],
       "vf": [
@@ -1002,7 +1017,8 @@
         ],
         [
           "Friedrich II. hilft Maria Theresia.",
-          "falsch"
+          "falsch",
+          "Friedrich II. von Preußen nimmt ihr Schlesien weg"
         ],
         [
           "Maria Theresia spricht gut Französisch.",
@@ -1096,7 +1112,8 @@
       "vf": [
         [
           "Die Konservativen sitzen in der Kirche links.",
-          "falsch"
+          "falsch",
+          "Rechts sitzen die Konservativen"
         ],
         [
           "Das Bild hängt über dem Tisch.",
@@ -1203,7 +1220,8 @@
         ],
         [
           "Die Mode beginnt bei der Nachbarin.",
-          "falsch"
+          "falsch",
+          "Die Mode beginnt oben, bei den reichen Familien"
         ],
         [
           "Simmel trägt gern den schwarzen Mantel.",
@@ -1307,7 +1325,8 @@
       "vf": [
         [
           "1817 ist das Getreide billiger als 1815.",
-          "falsch"
+          "falsch",
+          "1817 kostet das Getreide fast dreimal so viel wie 1815"
         ],
         [
           "Katharina ist jünger als der König.",
@@ -1315,7 +1334,8 @@
         ],
         [
           "Heute gibt es das Fest in Cannstatt nicht mehr.",
-          "falsch"
+          "falsch",
+          "Das Fest gibt es noch heute"
         ]
       ],
       "hunt": {
@@ -1390,13 +1410,13 @@
           "un médico sale lastimado de una autopsia y muere con la misma fiebre"
         ],
         [
-          "¿Por qué se enojan muchos colegas?",
+          "¿Qué cambia Semmelweis en el lavado de manos?",
           [
-            "no quieren oír que la culpa es de los médicos",
-            "la cal clorada es muy cara",
-            "quieren trabajar con las parteras"
+            "el jabón ya no alcanza: va cloruro de cal",
+            "el agua tiene que estar hirviendo",
+            "se lavan las madres, no los médicos"
           ],
-          "no quieren oír que la culpa es de los médicos"
+          "el jabón ya no alcanza: va cloruro de cal"
         ]
       ],
       "vf": [
@@ -1406,7 +1426,8 @@
         ],
         [
           "1848 sterben in der ersten Klinik mehr Mütter als 1846.",
-          "falsch"
+          "falsch",
+          "1848 stirbt in der ersten Klinik nur noch etwa eine von hundert Müttern"
         ],
         [
           "1850 geht Semmelweis aus Wien weg.",
@@ -1495,7 +1516,8 @@
         ],
         [
           "1820 kaufen viele Studenten das Buch von Schopenhauer.",
-          "falsch"
+          "falsch",
+          "aber fast niemand kauft es"
         ],
         [
           "Hegel findet, dass Schopenhauer recht hat.",
@@ -1563,13 +1585,13 @@
       },
       "questions": [
         [
-          "¿Qué esperan los estudiantes de Weber?",
+          "¿Cuánto cobra en América un académico joven?",
           [
-            "una respuesta clara para su vida",
-            "un trabajo en Estados Unidos",
-            "plata para estudiar"
+            "poco, pero todos los meses",
+            "nada en los primeros años",
+            "más que en ningún otro oficio"
           ],
-          "una respuesta clara para su vida"
+          "poco, pero todos los meses"
         ],
         [
           "Según Weber, ¿por qué un buen académico quizás no consigue un puesto fijo?",
@@ -1581,19 +1603,20 @@
           "porque el azar pesa mucho"
         ],
         [
-          "¿Qué no puede dar un profesor?",
+          "¿Qué hace falta para dedicarse a la ciencia, según Weber?",
           [
-            "una fe nueva",
-            "un pensamiento claro",
-            "un consejo simple"
+            "una familia con plata",
+            "una pasión de verdad",
+            "un buen maestro"
           ],
-          "una fe nueva"
+          "una pasión de verdad"
         ]
       ],
       "vf": [
         [
           "In Deutschland bekommt ein junger Wissenschaftler zuerst ein gutes Gehalt.",
-          "falsch"
+          "falsch",
+          "In Deutschland bekommt er zuerst gar kein Gehalt"
         ],
         [
           "Studenten haben Weber eingeladen.",
@@ -1704,7 +1727,8 @@
       "vf": [
         [
           "Voigt unterschreibt mit seinem richtigen Namen.",
-          "falsch"
+          "falsch",
+          "Er unterschreibt sogar eine Quittung, mit einem falschen Namen"
         ],
         [
           "Voigt wohnt bei seiner Schwester.",
@@ -1807,7 +1831,8 @@
         ],
         [
           "Im November 1918 wählten die Frauen zum ersten Mal.",
-          "falsch"
+          "falsch",
+          "im Januar 1919 wählten sie zum ersten Mal"
         ],
         [
           "Marie Juchacz sprach im Parlament eine Stunde lang.",
@@ -1902,10 +1927,11 @@
       "vf": [
         [
           "Die Männer in Marienthal gingen schneller als die Frauen.",
-          "falsch"
+          "falsch",
+          "Die Frauen gingen schneller als die Männer"
         ],
         [
-          "Die Leute sprachen weniger über Politik als früher.",
+          "Die Bibliothek kostete nichts mehr.",
           "richtig"
         ],
         [
@@ -1993,7 +2019,8 @@
       "vf": [
         [
           "Wittgenstein wird Lehrer, um reich zu werden.",
-          "falsch"
+          "falsch",
+          "sein ganzes Geld seinen Geschwistern zu geben und Lehrer zu werden"
         ],
         [
           "1929 geht Wittgenstein nach Cambridge zurück.",
@@ -2001,7 +2028,8 @@
         ],
         [
           "Wittgenstein war als Lehrer sehr geduldig.",
-          "falsch"
+          "falsch",
+          "er ist ungeduldig, und manchmal schlägt er die Kinder"
         ]
       ],
       "hunt": {
@@ -2073,28 +2101,29 @@
           "libros viejos de buenos modales"
         ],
         [
-          "¿Dónde buscó Elias la causa del cambio?",
+          "¿Cómo se comía a menudo en la época de Erasmo?",
           [
-            "en la corte, donde todos se observaban",
-            "en las escuelas",
-            "en las iglesias"
+            "todos de una misma fuente",
+            "cada uno con su tenedor",
+            "de pie, en la cocina"
           ],
-          "en la corte, donde todos se observaban"
+          "todos de una misma fuente"
         ],
         [
-          "¿Qué pasa al final con las reglas que venían de afuera?",
+          "¿Qué hizo famoso a Elias?",
           [
-            "cada uno las lleva en la cabeza",
-            "nadie las respeta",
-            "desaparecen con la guerra"
+            "la primera edición, de 1939",
+            "una edición de bolsillo, de viejo",
+            "un premio en Inglaterra"
           ],
-          "cada uno las lleva en la cabeza"
+          "una edición de bolsillo, de viejo"
         ]
       ],
       "vf": [
         [
           "Elias war 1939 schon berühmt.",
-          "falsch"
+          "falsch",
+          "Erst das Taschenbuch, das 1976 erschien, machte ihn berühmt"
         ],
         [
           "Elias ging aus Deutschland weg, weil er Jude war.",
@@ -2186,7 +2215,8 @@
       "vf": [
         [
           "In dem neuen Leben wäre alles anders.",
-          "falsch"
+          "falsch",
+          "Nichts wäre neu"
         ],
         [
           "Nietzsche war oft krank.",
@@ -2194,7 +2224,8 @@
         ],
         [
           "Nietzsche war nie allein.",
-          "falsch"
+          "falsch",
+          "Er war oft krank und oft allein"
         ]
       ],
       "hunt": {
@@ -2284,7 +2315,8 @@
       "vf": [
         [
           "Während des Streiks fuhren in Berlin alle Züge.",
-          "falsch"
+          "falsch",
+          "Während des Streiks fuhren fast keine Züge"
         ],
         [
           "Die Regierung ging zuerst nach Dresden.",
@@ -2374,23 +2406,24 @@
           "el portero"
         ],
         [
-          "¿Cómo llegó a Inglaterra uno de los volantes?",
+          "¿Con qué llaman la atención en la universidad?",
           [
-            "de contrabando, por Escandinavia",
-            "en un avión alemán",
-            "en una carta de Sophie"
+            "con un discurso en el patio",
+            "con un cartel en la entrada",
+            "con un fajo de papeles tirado al hall"
           ],
-          "de contrabando, por Escandinavia"
+          "con un fajo de papeles tirado al hall"
         ]
       ],
       "vf": [
         [
-          "Der Text wurde in England noch einmal gedruckt.",
+          "Christoph Probst wird zusammen mit den Geschwistern verurteilt.",
           "richtig"
         ],
         [
           "Der Prozess dauerte viele Tage.",
-          "falsch"
+          "falsch",
+          "Der Prozess dauert nur wenige Stunden"
         ],
         [
           "Der Hausmeister bekam Geld für seine Hilfe.",
@@ -2494,7 +2527,8 @@
       "vf": [
         [
           "Anita war 1961 mit ihrem Bruder geflohen.",
-          "falsch"
+          "falsch",
+          "seine Schwester Anita war mit ihrem Mann im Osten geblieben"
         ],
         [
           "Der Tunnel begann in einem Keller in der Bernauer Straße.",
@@ -2595,7 +2629,8 @@
       "vf": [
         [
           "Im Institut arbeiteten nur Philosophen.",
-          "falsch"
+          "falsch",
+          "Er wollte nicht nur Philosophen, sondern auch Ökonomen und Psychologen an einen Tisch bringen"
         ],
         [
           "Horkheimer und Adorno schrieben ein Buch zusammen.",
@@ -2603,7 +2638,8 @@
         ],
         [
           "1951 war das Institut noch in New York.",
-          "falsch"
+          "falsch",
+          "1951 war das Institut wieder in Frankfurt"
         ]
       ],
       "hunt": {
@@ -2655,13 +2691,13 @@
       },
       "questions": [
         [
-          "¿Qué pasa en Portbou?",
+          "¿Cómo hizo Benjamin el cruce?",
           [
-            "desde ese día la policía no deja entrar refugiados",
-            "Benjamin pierde la visa",
-            "la guía los abandona"
+            "parando cada diez minutos",
+            "de un tirón y de noche",
+            "en el carro de un campesino"
           ],
-          "desde ese día la policía no deja entrar refugiados"
+          "parando cada diez minutos"
         ],
         [
           "¿Qué hicieron los otros del grupo después de esa noche?",
@@ -2684,8 +2720,9 @@
       ],
       "vf": [
         [
-          "Man hat das Manuskript aus der Tasche später gefunden.",
-          "falsch"
+          "Benjamin kam allein in Portbou an.",
+          "falsch",
+          "erreichte er mit einer kleinen Gruppe das spanische Dorf Portbou"
         ],
         [
           "Benjamin hatte ein Visum für die USA.",
@@ -2874,7 +2911,8 @@
       "vf": [
         [
           "Der Vertrag trat noch 1970 in Kraft.",
-          "falsch"
+          "falsch",
+          "1972 trat der Vertrag in Kraft"
         ],
         [
           "Brandt bekam den Friedensnobelpreis ein Jahr nach dem Kniefall.",
@@ -2967,13 +3005,13 @@
           "que una madre alemana no es así"
         ],
         [
-          "¿De quién son las caras de las figuras?",
+          "¿Qué había planeado Kollwitz al principio?",
           [
-            "de la artista y su marido",
-            "de dos vecinos belgas",
-            "de los padres de otro soldado"
+            "una madre sola, sin el padre",
+            "tres figuras, con el hijo acostado",
+            "un soldado de pie, con su arma"
           ],
-          "de la artista y su marido"
+          "tres figuras, con el hijo acostado"
         ]
       ],
       "vf": [
@@ -2983,7 +3021,8 @@
         ],
         [
           "Der Zeitung der Nazis gefiel das Werk sehr.",
-          "falsch"
+          "falsch",
+          "Einer Zeitung der Nazis gefiel das nicht"
         ],
         [
           "Auch der Enkel von Käthe Kollwitz starb als Soldat.",
@@ -3061,19 +3100,20 @@
           "casi no se previeron cursos, escuelas ni viviendas"
         ],
         [
-          "¿En qué se fue la plata de la familia Rodrigues?",
+          "¿Dónde está hoy el ciclomotor?",
           [
-            "en el tratamiento de la enfermedad",
-            "en un viaje a Colonia",
-            "en comprar el ciclomotor"
+            "en el pueblo de Rodrigues",
+            "nadie lo sabe",
+            "en un museo"
           ],
-          "en el tratamiento de la enfermedad"
+          "en un museo"
         ]
       ],
       "vf": [
         [
           "Alle Gastarbeiter gingen zurück in ihre Länder.",
-          "falsch"
+          "falsch",
+          "Die meisten gingen zurück, trotzdem blieben rund drei Millionen"
         ],
         [
           "Rodrigues schickte viel Geld nach Portugal.",
@@ -3156,13 +3196,13 @@
           "porque su mujer era judía"
         ],
         [
-          "¿Quiénes responden por la culpa política?",
+          "¿Quién tiene culpa criminal, según Jaspers?",
           [
-            "todos los ciudadanos",
-            "solo los jueces",
-            "solo los que rompieron una ley"
+            "solo el que violó una ley",
+            "todos los que callaron",
+            "los que votaron a Hitler"
           ],
-          "todos los ciudadanos"
+          "solo el que violó una ley"
         ],
         [
           "¿Qué leyeron algunos con gusto en el libro?",
@@ -3181,7 +3221,8 @@
         ],
         [
           "Jaspers sagt, dass er selbst keine Schuld habe.",
-          "falsch"
+          "falsch",
+          "Auch sich selbst meint er damit"
         ],
         [
           "Einige Studenten haben den Hörsaal verlassen.",
@@ -3269,13 +3310,13 @@
           "no se ven ni se huelen: dependemos de expertos"
         ],
         [
-          "¿Qué duda plantea el final sobre la frase del smog?",
+          "Según Beck, ¿por qué se peleaba antes la gente?",
           [
-            "no todos respiran el mismo aire",
-            "los ricos respiran peor aire",
-            "los autos ya no ensucian el aire"
+            "por los peligros de la industria",
+            "por el reparto de la plata",
+            "por la opinión de los expertos"
           ],
-          "no todos respiran el mismo aire"
+          "por el reparto de la plata"
         ]
       ],
       "vf": [
@@ -3285,7 +3326,8 @@
         ],
         [
           "Beck meint, dass man die neuen Gefahren leicht sehen kann.",
-          "falsch"
+          "falsch",
+          "Viele von der Industrie produzierte Gefahren kann man weder sehen noch riechen"
         ],
         [
           "Beck hat selbst in der Nähe einer Autobahn gewohnt.",
@@ -3367,19 +3409,20 @@
           "una carta en la mano"
         ],
         [
-          "¿Qué mostró el análisis de 2024?",
+          "¿Qué se contó de la herida de 1833?",
           [
-            "que no era el príncipe de Baden",
-            "quién fue el asesino",
-            "en qué pueblo nació"
+            "que fue un hombre con máscara",
+            "que se cayó en la calle",
+            "que fue un desconocido de barba"
           ],
-          "que no era el príncipe de Baden"
+          "que fue un desconocido de barba"
         ]
       ],
       "vf": [
         [
           "Man hat den Täter von 1833 gefunden.",
-          "falsch"
+          "falsch",
+          "Der König bietet viel Geld für den Täter, aber niemand wird gefunden"
         ],
         [
           "Kaspar starb drei Tage nach der Stichwunde.",
@@ -3455,13 +3498,13 @@
       },
       "questions": [
         [
-          "¿Por qué Meitner tuvo que irse de Berlín?",
+          "¿Cómo siguió trabajando con Hahn?",
           [
-            "venía de una familia judía",
-            "la llamaron de Hiroshima",
-            "se peleó con Hahn"
+            "por carta",
+            "por teléfono",
+            "con viajes en secreto"
           ],
-          "venía de una familia judía"
+          "por carta"
         ],
         [
           "¿Con qué comparan el núcleo de uranio?",
@@ -3484,8 +3527,9 @@
       ],
       "vf": [
         [
-          "Meitner und Hahn bekamen den Nobelpreis zusammen.",
-          "falsch"
+          "In Stockholm hatte Meitner Geld und ein gutes Labor.",
+          "falsch",
+          "fast ohne Geld und ohne ein gutes Labor"
         ],
         [
           "Der Name «fission» kommt von Otto Frisch.",
@@ -3571,19 +3615,20 @@
           "no había terminado sus estudios"
         ],
         [
-          "¿Qué es la ciencia para Humboldt?",
+          "¿Por qué hace falta la soledad, según Humboldt?",
           [
-            "un problema que nunca se resuelve del todo",
-            "un paquete de conocimientos listos",
-            "un servicio al Estado"
+            "porque la ciudad distrae",
+            "porque nadie piensa por otro",
+            "porque hay pocos profesores"
           ],
-          "un problema que nunca se resuelve del todo"
+          "porque nadie piensa por otro"
         ]
       ],
       "vf": [
         [
           "Humboldt hatte das Amt viele Jahre lang.",
-          "falsch"
+          "falsch",
+          "Nach nur sechzehn Monaten gibt er das Amt wieder ab"
         ],
         [
           "Am Anfang gab es in Berlin nur 256 Studenten.",
@@ -3591,7 +3636,8 @@
         ],
         [
           "Humboldt war Professor in Halle.",
-          "falsch"
+          "falsch",
+          "Er ist kein Professor"
         ]
       ],
       "hunt": {
@@ -3696,7 +3742,8 @@
         ],
         [
           "Mit zwei Dritteln der Stimmen lassen sich auch die Grundsätze des ersten Artikels abschaffen.",
-          "falsch"
+          "falsch",
+          "Sie lassen sich auch mit hundert Prozent der Stimmen nicht abschaffen"
         ],
         [
           "Ferdinand von Schirach war früher selbst Pilot.",
@@ -3808,7 +3855,8 @@
         ],
         [
           "Für Mau ist allein die Treuhand an den Frakturen schuld.",
-          "falsch"
+          "falsch",
+          "Seiner Analyse zufolge haben die Frakturen zwei Ursachen"
         ],
         [
           "Maus Eltern verloren nach 1990 ihre Arbeit.",
@@ -3917,7 +3965,8 @@
         ],
         [
           "Die Anwohner durften über den neuen Namen abstimmen.",
-          "falsch"
+          "falsch",
+          "Man hatte sie informiert, aber nicht gefragt"
         ],
         [
           "Götz Aly wohnt noch heute in dieser Straße.",
@@ -3999,13 +4048,13 @@
       },
       "questions": [
         [
-          "¿Qué es «Der Wille zur Macht»?",
+          "¿Qué había fundado la hermana con su marido?",
           [
-            "un libro que la hermana mandó armar con notas de él",
-            "la última obra que Nietzsche llegó a terminar",
-            "una biografía de Nietzsche que escribió la hermana"
+            "un diario de Weimar",
+            "el archivo de Nietzsche",
+            "una colonia en Paraguay"
           ],
-          "un libro que la hermana mandó armar con notas de él"
+          "una colonia en Paraguay"
         ],
         [
           "¿Qué quería lograr la hermana al falsificar cartas?",
@@ -4033,7 +4082,8 @@
         ],
         [
           "Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.",
-          "falsch"
+          "falsch",
+          "Das alles steht in Büchern, die er selbst veröffentlicht hat"
         ],
         [
           "Hitler hat in Weimar Nietzsches Notizen gelesen.",
@@ -4128,11 +4178,13 @@
         ],
         [
           "Der ältere Wittgenstein glaubte noch immer, dass jeder Satz ein Bild der Wirklichkeit ist.",
-          "falsch"
+          "falsch",
+          "Später merkte er, dass er Tomaten auf den Augen gehabt hatte"
         ],
         [
-          "Wittgenstein vergleicht eine Sprache mit einem Spiel.",
-          "richtig"
+          "Wer «Käfer» sagt, hat in die Schachteln der anderen geschaut.",
+          "falsch",
+          "jeder hätte eine Schachtel, in die kein anderer schauen kann"
         ]
       ],
       "hunt": {
@@ -4236,7 +4288,8 @@
         ],
         [
           "Die Polizei beobachtete alle politischen Gruppen gleich stark.",
-          "falsch"
+          "falsch",
+          "Die Polizei aber hatte vor allem Linke beobachtet"
         ],
         [
           "Max Frisch nahm im März 1990 an der Demonstration in Bern teil.",
@@ -4339,7 +4392,8 @@
         ],
         [
           "In den Londoner Kaffeehäusern saßen genauso viele Frauen wie Männer.",
-          "falsch"
+          "falsch",
+          "Frauen saßen dort kaum"
         ],
         [
           "Habermas hatte selbst kein Konto bei den großen Plattformen.",
@@ -4428,13 +4482,13 @@
           "en el margen, sin aclarar adónde va"
         ],
         [
-          "¿Qué les reprocha Luxemburg a Lenin y Trotsky?",
+          "¿Por qué defiende la libertad, según el texto?",
           [
-            "haber disuelto el parlamento y reprimido la prensa",
-            "haber hecho la revolución demasiado temprano",
-            "haber copiado la democracia burguesa"
+            "por lo que produce: enseña y corrige",
+            "porque es lo más justo para todos",
+            "porque Lenin la había prometido"
           ],
-          "haber disuelto el parlamento y reprimido la prensa"
+          "por lo que produce: enseña y corrige"
         ],
         [
           "¿Por qué lo de 1988 «demuestra» la frase?",
@@ -4564,7 +4618,8 @@
         ],
         [
           "Vor 1985 sahen alle Konservativen im 8. Mai einen Tag der Befreiung.",
-          "falsch"
+          "falsch",
+          "Für viele Konservative war er bis dahin ein Tag der Niederlage gewesen"
         ],
         [
           "Margarete Mitscherlich saß 1985 bei der Rede im Bundestag.",
@@ -4673,11 +4728,13 @@
         ],
         [
           "Adorno hielt das Lachen des Publikums im Kino für revolutionär.",
-          "falsch"
+          "falsch",
+          "Das Lachen des Publikums im Kino sei keineswegs revolutionär"
         ],
         [
           "Benjamin schrieb den Aufsatz in New York.",
-          "falsch"
+          "falsch",
+          "der Autor lebte als Flüchtling in Paris"
         ]
       ],
       "hunt": {
@@ -4773,7 +4830,8 @@
         ],
         [
           "Für Tönnies gibt es in der Wirklichkeit nur reine Gemeinschaften.",
-          "falsch"
+          "falsch",
+          "dass beide Formen in der Wirklichkeit immer gemischt vorkommen"
         ],
         [
           "Tönnies und Plessner haben sich an der Universität kennengelernt.",
@@ -4850,13 +4908,13 @@
           "que Austria seguiría siendo Austria dentro de Europa"
         ],
         [
-          "¿Qué les critican a las 23 palabras del protocolo?",
+          "¿Para qué le sirvieron a Austria sus palabras después de 1945?",
           [
-            "que todas son de comida",
-            "que son palabras suizas",
-            "que nadie las usa en Austria"
+            "para despegarse de los alemanes",
+            "para vender más en el extranjero",
+            "para entrar antes en Europa"
           ],
-          "que todas son de comida"
+          "para despegarse de los alemanes"
         ],
         [
           "¿Qué compara el texto con el «vos» de Buenos Aires?",
@@ -4874,8 +4932,9 @@
           "richtig"
         ],
         [
-          "Auf der Liste stehen vor allem Wörter aus Recht und Verwaltung.",
-          "falsch"
+          "In der Schweiz spricht man in der Bank Hochdeutsch.",
+          "falsch",
+          "im Alltag aber spricht man Mundart, im Spital genauso wie in der Bank"
         ],
         [
           "Helmut Zilk aß selbst am liebsten Erdäpfelsalat.",
@@ -4981,8 +5040,9 @@
           "richtig"
         ],
         [
-          "Bachmann sagt, die Wahrheit mache den Menschen glücklich.",
-          "falsch"
+          "Das Wort «zumutbar» kommt aus der Kirche.",
+          "falsch",
+          "Es kommt aus der Sprache der Ämter"
         ],
         [
           "Bachmann war noch ein Kind, als Hitlers Soldaten kamen.",

@@ -128,7 +128,8 @@ WEEK = {
                 ],
                 "warn": "«Tan … que» es *so … dass*, no «*zu … dass*» ni «*sehr … dass*». *zu* significa «demasiado» y va con *um … zu*: *Er ist zu müde, um zu arbeiten.*",
                 "q": [
-                    q("Completá: *Der Kurs war ___ voll, dass viele warten mussten.*", "so", ["so", "zu", "sehr"]),
+                    q("Completá: *Der Kurs war ___ voll, dass viele warten mussten.*", "so", ["so", "zu", "sehr"],
+                      why="*so* + adjetivo + *dass*: tan lleno que. *zu voll* pediría *um … zu* o *als dass*."),
                     q("Completá: *Es regnete, sodass das Fest ___.*", "ausfiel", ["ausfiel", "fiel aus", "ausfallen"],
                       why="*sodass* manda el verbo al final y el separable se junta: *ausfiel*."),
                 ],
@@ -145,8 +146,10 @@ WEEK = {
                 ]},
                 "warn": "*also* es un falso amigo del inglés: en alemán **no** significa «también» (eso es *auch*), sino «entonces, así que, o sea».",
                 "q": [
-                    q("*Es ist spät, also gehen wir* significa…", "Es tarde, así que nos vamos.", ["Es tarde, así que nos vamos.", "Es tarde y también nos vamos.", "Aunque es tarde, nos vamos."]),
-                    q("¿Cuál es el más formal?", "folglich", ["folglich", "also", "darum"]),
+                    q("*Es ist spät, also gehen wir* significa…", "Es tarde, así que nos vamos.", ["Es tarde, así que nos vamos.", "Es tarde y también nos vamos.", "Aunque es tarde, nos vamos."],
+                      why="*also* se parece a «also» del inglés, pero saca una consecuencia: así que. «También» es *auch*."),
+                    q("¿Cuál es el más formal?", "folglich", ["folglich", "also", "darum"],
+                      why="*folglich* es de informe, «por consiguiente». *also* y *darum* son de todos los días."),
                 ],
             },
             {
@@ -184,7 +187,8 @@ WEEK = {
                 ],
                 "warn": "En un texto argumentativo no repitas *aber* y *weil* en cada frase: alternalos con *trotzdem, obwohl, deshalb, folglich*. Pero ojo con el verbo cada vez que cambiás de tipo de conector.",
                 "q": [
-                    q("Completá: *Viele sprechen gut Deutsch. ___ finden sie keine Arbeit.*", "Trotzdem", ["Trotzdem", "Deshalb", "Obwohl"]),
+                    q("Completá: *Viele sprechen gut Deutsch. ___ finden sie keine Arbeit.*", "Trotzdem", ["Trotzdem", "Deshalb", "Obwohl"],
+                      why="Hablar bien y no encontrar trabajo se contradicen: *trotzdem*. *obwohl* mandaría el verbo al final."),
                     q("Completá: *Das Viertel ist vielfältig, deshalb ___ es viele Feste.*", "gibt", ["gibt", "es gibt", "geben"],
                       why="*deshalb* ocupa el primer lugar: sigue el verbo, y el *es* ya está escrito detrás."),
                 ],

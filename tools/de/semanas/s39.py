@@ -126,7 +126,8 @@ WEEK = {
                 "q": [
                     q("Plural de *die Prüfung*:", "die Prüfungen", ["die Prüfungen", "die Prüfung", "die Prüfer"],
                       why="Las palabras en *-ung* son femeninas y hacen el plural en *-en*: *die Prüfungen*."),
-                    q("El sustantivo de *sich anmelden*:", "die Anmeldung", ["die Anmeldung", "die Anmelde", "die Abmeldung"]),
+                    q("El sustantivo de *sich anmelden*:", "die Anmeldung", ["die Anmeldung", "die Anmelde", "die Abmeldung"],
+                      why="El verbo pierde la *-en* y suma *-ung*, y el prefijo queda: *Anmeldung*. *Abmeldung* es darse de baja."),
                 ],
             },
             {
@@ -169,7 +170,8 @@ WEEK = {
                 "warn": "*-los* va pegado al sustantivo, a veces con una *-s-* o una *-n-* de unión: *arbeitslos, hoffnungslos, namenlos* (*Name* + *n*). No lo confundas con *los* (suelto) de *Was ist los?*",
                 "more": ["La semana que viene vas a usar *-bar* como alternativa a la pasiva: *Das Gerät ist reparierbar* = se puede reparar."],
                 "q": [
-                    q("«Se puede hacer» →", "machbar", ["machbar", "mächtig", "gemacht"]),
+                    q("«Se puede hacer» →", "machbar", ["machbar", "mächtig", "gemacht"],
+                      why="*-bar* es «que se puede»: *machen → machbar*. *mächtig* viene de *die Macht*, el poder."),
                     q("«Sin trabajo» →", "arbeitslos", ["arbeitslos", "arbeitsam", "arbeitsfähig"],
                       why="*-los* es «sin»: *arbeitslos*. *arbeitsam* es «trabajador», y *arbeitsfähig*, «en condiciones de trabajar»."),
                 ],
@@ -191,7 +193,8 @@ WEEK = {
                 "warn": "Los adjetivos se escriben con minúscula aunque vengan de un sustantivo o de un país: *argentinisch, deutsch, wissenschaftlich*.",
                 "more": ["Las piezas se combinan: *un-ver-gess-lich* (inolvidable), *Un-abhängig-keit* (independencia), *Un-vergleich-bar-keit*."],
                 "q": [
-                    q("«Se comporta de forma inmadura»: *Er ist sehr ___.*", "kindisch", ["kindisch", "kindlich", "kinderlos"]),
+                    q("«Se comporta de forma inmadura»: *Er ist sehr ___.*", "kindisch", ["kindisch", "kindlich", "kinderlos"],
+                      why="*-isch* critica: infantil, inmaduro. *kindlich* es propio de un chico, sin reproche."),
                     q("«Todos los días» →", "täglich", ["täglich", "tagsüber", "tagelang"],
                       why="*Tag* + *-lich*, con diéresis: *täglich*, cada día. *tagsüber* es «de día», y *tagelang*, «días y días»."),
                 ],
@@ -216,7 +219,8 @@ WEEK = {
                 "warn": "Los dos son **inseparables** y sin *ge-*: *erreicht, entdeckt, entwickelt*. Y *erreichen* lleva acusativo directo, sin preposición: «llegar **al** tren / **a** la meta» = *den Zug / das Ziel erreichen* (nada de «an den Zug»).",
                 "tip": "Si ves *ent-*, probá traducir con «des-»: *entdecken, entwickeln, enttäuschen* (des-ilusionar, decepcionar), *entladen* (descargar).",
                 "q": [
-                    q("«Descubrir» →", "entdecken", ["entdecken", "erdecken", "verdecken"]),
+                    q("«Descubrir» →", "entdecken", ["entdecken", "erdecken", "verdecken"],
+                      why="*ent-* saca: quitar lo que tapaba, *entdecken*. *verdecken* hace lo contrario, tapar."),
                     q("Completá: *Wir haben das Ziel ___.* (logramos)", "erreicht", ["erreicht", "überreicht", "gereicht"],
                       why="*erreichen* es llegar a algo, lograrlo. *überreicht* es «entregado», y *gereicht*, «alcanzado con la mano»."),
                 ],
@@ -238,7 +242,8 @@ WEEK = {
                 "warn": "El error típico es «Ich habe den Text übergesetzt» o «Ich setze den Text über»: «traducir» es inseparable: *Ich übersetze, ich habe übersetzt*. Lo mismo «repetir»: *Ich wiederhole, ich habe wiederholt*.",
                 "tip": "El significado más usado en el día a día suele ser el **inseparable**: *übersetzen* (traducir), *wiederholen* (repetir), *sich unterhalten* (charlar).",
                 "q": [
-                    q("Perfekt de «traducir»: *Ich habe den Brief ___.*", "übersetzt", ["übersetzt", "übergesetzt", "ersetzt"]),
+                    q("Perfekt de «traducir»: *Ich habe den Brief ___.*", "übersetzt", ["übersetzt", "übergesetzt", "ersetzt"],
+                      why="Traducir no se separa y no lleva *ge-*: *übersetzt*. *übergesetzt* es cruzar a la otra orilla."),
                     q("*Wir haben den Stau umfahren* significa…", "Esquivamos el embotellamiento.", ["Esquivamos el embotellamiento.", "Chocamos el embotellamiento.", "Volvimos al embotellamiento."],
                       why="Con *um-* inseparable, *umfahren* es rodear. El que se lleva algo por delante es *umgefahren*."),
                 ],
@@ -265,7 +270,8 @@ WEEK = {
                 "q": [
                     q("*die Wohnung* + *die Suche* = *die Wohnung___suche*: ¿qué va en el medio?", "una -s-", ["una -s-", "una -en-", "nada"],
                       why="Después de *-ung* siempre va una *-s-* de unión: *Wohnungssuche*."),
-                    q("¿Qué género tiene *Arbeitsplatz*?", "der", ["der", "die", "das"]),
+                    q("¿Qué género tiene *Arbeitsplatz*?", "der", ["der", "die", "das"],
+                      why="Manda la última parte: *der Platz → der Arbeitsplatz*. *die Arbeit* no decide nada."),
                 ],
             },
         ],

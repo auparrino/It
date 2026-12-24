@@ -47,7 +47,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Er tut so, als ob er krank ___.*", "wäre", ["wäre", "ist", "war"],
                       why="No está enfermo, lo hace creer: *wäre*. *ist* lo daría por cierto."),
-                    q("*als wenn* es…", "lo mismo que *als ob*", ["lo mismo que *als ob*", "«cuando»", "«aunque»"]),
+                    q("*als wenn* es…", "lo mismo que *als ob*", ["lo mismo que *als ob*", "«cuando»", "«aunque»"],
+                      why="*als wenn* también es «como si», menos usado. No tiene nada que ver con el *wenn* de «cuando»."),
                 ],
             },
             {
@@ -67,7 +68,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Er tut so, als ob er den Brief nie ___ hätte.*", "bekommen", ["bekommen", "bekommt", "bekäme"],
                       why="*hätte* al final pide un participio: *bekommen hätte*, «hubiera recibido»."),
-                    q("Completá: *Sie redet, als ob nichts geschehen ___.*", "wäre", ["wäre", "hätte", "ist"]),
+                    q("Completá: *Sie redet, als ob nichts geschehen ___.*", "wäre", ["wäre", "hätte", "ist"],
+                      why="*geschehen* va con *sein*: *geschehen wäre*. *ist* lo contaría como un hecho."),
                 ],
             },
             {
@@ -90,7 +92,8 @@ WEEK = {
                 "q": [
                     q("Completá sin *ob*: *Er tut, als ___ er nichts gesehen.*", "hätte", ["hätte", "hatte", "hat"],
                       why="Sin *ob*, el verbo va enseguida y sigue imaginado: *als hätte er*. *hatte* sería un hecho."),
-                    q("¿Qué oración es correcta?", "Sie lacht, als wäre nichts passiert.", ["Sie lacht, als wäre nichts passiert.", "Sie lacht, als nichts passiert wäre.", "Sie lacht, als ob wäre nichts passiert."]),
+                    q("¿Qué oración es correcta?", "Sie lacht, als wäre nichts passiert.", ["Sie lacht, als wäre nichts passiert.", "Sie lacht, als nichts passiert wäre.", "Sie lacht, als ob wäre nichts passiert."],
+                      why="Con *als* solo, el verbo va pegado. Al final va únicamente con *als ob*."),
                 ],
             },
             {
@@ -111,7 +114,8 @@ WEEK = {
                 "warn": "No digas *Du hättest anrufen gesollt*: con otro verbo al lado, el modal queda en infinitivo (*sollen*). Y siempre es *hätte*, aunque el verbo principal sea de movimiento: *Du hättest kommen sollen*, nunca *wärst kommen sollen*.",
                 "tip": "«¡Me podrías haber avisado!» con tono de queja = *Du hättest mir Bescheid sagen können!*: acá *können* es reproche, no una posibilidad neutra.",
                 "q": [
-                    q("Completá: *Du hättest früher kommen ___.*", "sollen", ["sollen", "gesollt", "sollst"]),
+                    q("Completá: *Du hättest früher kommen ___.*", "sollen", ["sollen", "gesollt", "sollst"],
+                      why="*hätte* + dos infinitivos: *kommen sollen*. *gesollt* no aparece cuando hay otro verbo."),
                     q("Completá: *Wir ___ den früheren Zug nehmen sollen.*", "hätten", ["hätten", "wären", "würden"],
                       why="*hätte* + dos infinitivos: *nehmen sollen*. Con un modal es siempre *haben*, nunca *wäre*."),
                 ],
@@ -131,7 +135,8 @@ WEEK = {
                 "q": [
                     q("¿Cómo decís «¡Por lo menos podrías haber llamado!»?", "Du hättest wenigstens anrufen können!", ["Du hättest wenigstens anrufen können!", "Du hättest wenigstens angerufen können!", "Du hättest wenigstens anrufen gekonnt!"],
                       why="Con el modal al final van dos infinitivos: *anrufen können*, no *angerufen* ni *gekonnt*."),
-                    q("Completá: *Sie wirft ___ Unpünktlichkeit vor.* (a él)", "ihm", ["ihm", "ihn", "er"]),
+                    q("Completá: *Sie wirft ___ Unpünktlichkeit vor.* (a él)", "ihm", ["ihm", "ihn", "er"],
+                      why="*jemandem etwas vorwerfen*: la persona, en dativo, *ihm*; el reproche, en acusativo."),
                 ],
             },
             {
@@ -172,8 +177,10 @@ WEEK = {
                 "warn": "En castellano «a menos que» pide subjuntivo (*a menos que llueva*). En alemán, después de *es sei denn* va **indicativo**: *es sei denn, es regnet*, no *es regne* ni *es würde regnen*.",
                 "tip": "*es sei denn* no abre la oración: primero el plan, después la excepción.",
                 "q": [
-                    q("Completá: *Ich gehe joggen, es sei denn, es ___.*", "regnet", ["regnet", "regne", "würde regnen"]),
-                    q("*es sei denn* significa…", "a menos que", ["a menos que", "es decir", "por lo tanto"]),
+                    q("Completá: *Ich gehe joggen, es sei denn, es ___.*", "regnet", ["regnet", "regne", "würde regnen"],
+                      why="Después de *es sei denn* sigue una oración común, en indicativo. El Konjunktiv ya está en *sei*."),
+                    q("*es sei denn* significa…", "a menos que", ["a menos que", "es decir", "por lo tanto"],
+                      why="Es la excepción: voy, a menos que. «Es decir» es *das heißt*."),
                 ],
             },
             {
@@ -188,7 +195,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Der Text ist zu lang, als dass ich ihn heute lesen ___.*", "könnte", ["könnte", "kann", "konnte"],
                       why="Es algo que no va a pasar: después de *als dass* va *könnte*. *kann* lo daría por posible."),
-                    q("¿Qué significa *zu müde, als dass er arbeiten könnte*?", "demasiado cansado como para poder trabajar", ["demasiado cansado como para poder trabajar", "tan cansado que trabaja igual", "cansado porque trabajó"]),
+                    q("¿Qué significa *zu müde, als dass er arbeiten könnte*?", "demasiado cansado como para poder trabajar", ["demasiado cansado como para poder trabajar", "tan cansado que trabaja igual", "cansado porque trabajó"],
+                      why="*zu …, als dass* cierra la puerta: no puede trabajar. «Tan cansado que» sería *so müde, dass*."),
                 ],
             },
             {

@@ -114,7 +114,8 @@ WEEK = {
                 "warn": "Después de la subordinada, la principal arranca con el verbo: *Wenn ich Zeit hätte, **würde** ich…*; nunca *…, ich würde…*. Y no metas *würde* con *sein* o *haben*: *Wenn ich reich wäre*, no *Wenn ich reich sein würde*.",
                 "tip": "Compará: *Wenn ich Zeit **habe**, komme ich* (real: si tengo tiempo, voy) con *Wenn ich Zeit **hätte**, würde ich kommen* (irreal: si tuviera, iría).",
                 "q": [
-                    q("¿Qué orden es correcto?", "Wenn ich Geld hätte, würde ich ein Auto kaufen.", ["Wenn ich Geld hätte, würde ich ein Auto kaufen.", "Wenn ich Geld hätte, ich würde ein Auto kaufen.", "Wenn ich hätte Geld, würde ich ein Auto kaufen."]),
+                    q("¿Qué orden es correcto?", "Wenn ich Geld hätte, würde ich ein Auto kaufen.", ["Wenn ich Geld hätte, würde ich ein Auto kaufen.", "Wenn ich Geld hätte, ich würde ein Auto kaufen.", "Wenn ich hätte Geld, würde ich ein Auto kaufen."],
+                      why="Dos cosas: *hätte* cierra la parte con *wenn*, y después de la coma viene el verbo, *würde*, no el sujeto."),
                     q("Completá: *Wenn ich du ___, würde ich das nicht machen.*", "wäre", ["wäre", "würde", "war"],
                       why="«Yo que vos» es «si yo fuera vos»: *wäre*. *war* es «era», de verdad."),
                 ],

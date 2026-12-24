@@ -52,7 +52,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál es el plural de *der Fuß*?", "die Füße", ["die Füße", "die Fuße", "die Füßen"],
                       why="*Fuß* lleva diéresis y *-e*: *die Füße*. *Füßen* existe, pero en dativo: *mit den Füßen*."),
-                    q("*der Hals* es…", "el cuello o la garganta", ["el cuello o la garganta", "la panza", "la espalda"]),
+                    q("*der Hals* es…", "el cuello o la garganta", ["el cuello o la garganta", "la panza", "la espalda"],
+                      why="*Hals* es las dos cosas, por fuera y por dentro: *Halsschmerzen* es dolor de garganta. La panza es *der Bauch*."),
                 ],
             },
             {
@@ -136,7 +137,8 @@ WEEK = {
                 "q": [
                     q("«Me quedo en la cama.»", "Ich bleibe im Bett.", ["Ich bleibe im Bett.", "Ich bleibe mich im Bett.", "Ich bleibe mir im Bett."],
                       why="*bleiben* no lleva reflexivo, aunque digamos «me quedo»: *Ich bleibe im Bett*."),
-                    q("«Descansá.»", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"]),
+                    q("«Descansá.»", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"],
+                      why="*sich ausruhen* va con el pronombre en acusativo, *dich*. Sin él queda trunco, y *dir* pediría otro objeto."),
                 ],
             },
             {
@@ -211,7 +213,8 @@ WEEK = {
                       why="La orden con *du* pierde la *-st*: *Hab!* *Hast* es una pregunta o una afirmación, y *Habt* es para varios."),
                     q("«¿Querés que te traiga agua?»", "Soll ich dir Wasser bringen?", ["Soll ich dir Wasser bringen?", "Muss ich dir Wasser bringen?", "Soll ich dich Wasser bringen?"],
                       why="El que ofrece pregunta *Soll ich…?* Y el agua es para vos: dativo, *dir*."),
-                    q("«¡Sentate!» (a un amigo)", "Setz dich!", ["Setz dich!", "Setz dir!", "Setz!"]),
+                    q("«¡Sentate!» (a un amigo)", "Setz dich!", ["Setz dich!", "Setz dir!", "Setz!"],
+                      why="*sich setzen* lleva acusativo: *dich*. *Setz!* solo pregunta «¿a quién?»: es sentar a alguien."),
                 ],
             },
             {
