@@ -52,8 +52,10 @@ WEEK = {
                 "q": [
                     q("«El libro que leo» es *το βιβλίο … διαβάζω*.", "που", ["που", "ότι", "να"],
                       why="Describe al libro: *που*; *ότι* va después de decir, saber o creer."),
-                    q("¿Cuál pregunta «¿dónde?»?", "πού, con acento", ["πού, con acento", "που, sin acento", "las dos"]),
-                    q("«Las amigas que viven acá»: ¿cómo cambia *που* en plural?", "no cambia", ["no cambia", "pasa a *πού*, con acento", "pasa a *ποιες*"]),
+                    q("¿Cuál pregunta «¿dónde?»?", "πού, con acento", ["πού, con acento", "που, sin acento", "las dos"],
+                      why="El acento es lo que pregunta: *Πού μένεις;* Sin acento, *που* es «que»."),
+                    q("«Las amigas que viven acá»: ¿cómo cambia *που* en plural?", "no cambia", ["no cambia", "pasa a *πού*, con acento", "pasa a *ποιες*"],
+                      why="*Που* es fijo: ni género ni número. *Ποιες* pregunta «¿cuáles?»."),
                 ],
             },
             {
@@ -109,7 +111,8 @@ WEEK = {
                 "q": [
                     q("«Creo que tenés razón» es *Νομίζω … έχεις δίκιο*.", "ότι", ["ότι", "που", "να"],
                       why="Después de creer va *ότι*; *που* describe una cosa y *να* es para querer."),
-                    q("¿Qué otra palabra puede ir en lugar de *ότι*?", "πως, sin acento", ["πως, sin acento", "πώς, con acento", "που"]),
+                    q("¿Qué otra palabra puede ir en lugar de *ότι*?", "πως, sin acento", ["πως, sin acento", "πώς, con acento", "που"],
+                      why="*Πως*, sin acento, es *ότι*. Con acento, *πώς*, es «¿cómo?»."),
                     q("«No creo que venga» es…", "Δεν νομίζω ότι θα έρθει.", ["Δεν νομίζω ότι θα έρθει.", "Δεν νομίζω που έρθει.", "Δεν νομίζω ότι να έρθει."],
                       why="El griego no cambia de modo: *ότι* y el futuro, *θα έρθει*."),
                 ],
@@ -191,7 +194,8 @@ WEEK = {
                       why="La causa va adelante, «como, porque»: *Επειδή*; *γι' αυτό* es «por eso»."),
                     q("*Ήμουν άρρωστος, … δεν ήρθα.*", "γι' αυτό", ["γι' αυτό", "επειδή", "γιατί"],
                       why="Lo que sigue es la consecuencia, «por eso»; *επειδή* y *γιατί* traen la causa."),
-                    q("¿Qué presenta *γι' αυτό*?", "la consecuencia", ["la consecuencia", "la causa", "una duda"]),
+                    q("¿Qué presenta *γι' αυτό*?", "la consecuencia", ["la consecuencia", "la causa", "una duda"],
+                      why="*Γι' αυτό* es «por eso»: lo que viene es el resultado. La causa va con *επειδή* o *γιατί*."),
                 ],
             },
             {
@@ -354,7 +358,7 @@ WEEK = {
             ],
             "vf": [
                 ["Οι αρχαίοι έλεγαν τον Ηράκλειτο «Σκοτεινό» επειδή έγραφε δύσκολα.", "σωστό"],
-                ["Ο Ηράκλειτος έλεγε ότι ο κόσμος είναι νερό.", "λάθος"],
+                ["Ο Ηράκλειτος έλεγε ότι ο κόσμος είναι νερό.", "λάθος", "ο κόσμος είναι μια φωτιά που ζει πάντα"],
                 ["Ο Ηράκλειτος ταξίδεψε στην Αθήνα.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los «que» y sus parientes (που, ότι, ό,τι, επειδή) y los verbos de decir y creer que llevan ότι detrás", "targets": ["που", "ότι", "ό,τι", "επειδή", "νομίζουν", "γράφει", "λέει", "πίστευε"]},
@@ -396,7 +400,7 @@ WEEK = {
             ],
             "vf": [
                 ["Οι κάτοικοι του κέντρου θα μπορούν να μπαίνουν με το αυτοκίνητό τους.", "σωστό"],
-                ["Ο θείος του Κώστα έχει ένα φαρμακείο στο κέντρο.", "λάθος"],
+                ["Ο θείος του Κώστα έχει ένα φαρμακείο στο κέντρο.", "λάθος", "Ο θείος μου, που έχει ένα εστιατόριο εκεί"],
                 ["Το μετρό θα είναι φτηνότερο την Κυριακή.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras que unen oraciones: los tres «que», el «si», la causa y los relativos abiertos", "targets": ["που", "ότι", "αν", "μήπως", "επειδή", "όποιος", "ό,τι"]},

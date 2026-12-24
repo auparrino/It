@@ -48,6 +48,7 @@ WEEK = {
                 ],
                 "warn": "«¿Cómo se dice?» no es *Πώς λέει;*: eso es «¿cómo dice (él)?». Va *Πώς λέγεται;*, o con el «ellos» de la gente: *Πώς το λένε;*. Y el «se» no se traduce con ningún pronombre: ya está en la terminación *-εται*.",
                 "tip": "*εκλέγω* tiene adentro *λέγω*, «elegir, juntar», la raíz de «léxico» y de «ecléctico», el que elige de acá y de allá.",
+                "more": ["Con una persona de sujeto, dos verbos de plata cambian de lado: *πληρώνω* es pagar y *πληρώνομαι*, que me paguen, cobrar; *δανείζω* es prestar y *δανείζομαι*, que me presten, pedir prestado: *Δανείζομαι λεφτά από έναν φίλο*."],
                 "q": [
                     q("«Se escribe» es…", "γράφεται", ["γράφεται", "γράφει", "γράφετε"],
                       why="«Se escribe» es *-εται*; *γράφετε*, con *ε*, es «ustedes escriben»."),
@@ -108,7 +109,8 @@ WEEK = {
                 "q": [
                     q("«Por el parlamento» (el que hace la acción) es…", "από τη Βουλή", ["από τη Βουλή", "για τη Βουλή", "με τη Βουλή"],
                       why="El que hace la acción va con *από*; *για* es «para» o «sobre»."),
-                    q("«El negocio abre a las nueve» es *Το κατάστημα…*", "ανοίγει", ["ανοίγει", "ανοίγεται", "ανοίγονται"]),
+                    q("«El negocio abre a las nueve» es *Το κατάστημα…*", "ανοίγει", ["ανοίγει", "ανοίγεται", "ανοίγονται"],
+                      why="Los negocios abren «solos»: activo, *ανοίγει*. El «se» no siempre es pasiva."),
                 ],
             },
             {
@@ -384,7 +386,7 @@ WEEK = {
             ],
             "vf": [
                 ["Οι πολίτες ψηφίζουν με τα χέρια.", "σωστό"],
-                ["Οι γυναίκες ψηφίζουν στην Εκκλησία.", "λάθος"],
+                ["Οι γυναίκες ψηφίζουν στην Εκκλησία.", "λάθος", "Οι γυναίκες, οι δούλοι και οι μέτοικοι, οι ξένοι που ζουν στην πόλη, δεν ψηφίζουν."],
                 ["Η Εκκλησία γίνεται πάντα το πρωί.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en pasiva en plural (-ονται, -ούνται)",
@@ -433,7 +435,7 @@ WEEK = {
             ],
             "vf": [
                 ["Τα σκουπίδια βγαίνουν το βράδυ.", "σωστό"],
-                ["Στην παραλία επιτρέπονται τα σκυλιά.", "λάθος"],
+                ["Στην παραλία επιτρέπονται τα σκυλιά.", "λάθος", "«Απαγορεύονται τα σκυλιά»"],
                 ["Η Κατερίνα έχει σκύλο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en pasiva (lo que se prohíbe, se permite, se alquila o se usa)",

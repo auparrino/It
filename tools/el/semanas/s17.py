@@ -55,7 +55,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál es el imperativo de *διαβάζω* (vos, una vez)?", "διάβασε", ["διάβασε", "διάβασα", "διαβάσεις"],
                       why="Es el tema de *θα*, *διαβάσ-*, con *-ε* y el acento bien atrás: *διάβασε*."),
-                    q("*Γράψε!* quiere decir…", "¡escribí!", ["¡escribí!", "escribió", "voy a escribir"]),
+                    q("*Γράψε!* quiere decir…", "¡escribí!", ["¡escribí!", "escribió", "voy a escribir"],
+                      why="*Γράψε*, sin *έ-*, es la orden. «Escribió» es *έγραψε*."),
                     q("«¡Cerrá!» es…", "κλείσε", ["κλείσε", "έκλεισε", "κλείσω"],
                       why="*κλείσε* es la orden; *έκλεισε*, con *έ-*, es «cerró»."),
                 ],
@@ -86,7 +87,8 @@ WEEK = {
                       why="«Ustedes» es *-τε*: *ανοίξτε*; *άνοιξε* es para uno solo, de vos."),
                     q("A un señor que no conocés le decís «espere» con…", "περιμένετε", ["περιμένετε", "περίμενε", "περιμένει"],
                       why="A un desconocido se lo trata de usted, con *-τε*: *περιμένετε*."),
-                    q("¿Dónde va el acento en *διαβάστε*?", "en la sílaba de antes de -τε", ["en la sílaba de antes de -τε", "en la primera sílaba", "en la última sílaba"]),
+                    q("¿Dónde va el acento en *διαβάστε*?", "en la sílaba de antes de -τε", ["en la sílaba de antes de -τε", "en la primera sílaba", "en la última sílaba"],
+                      why="En estos imperativos el acento queda cerca del final: *δια-βά-στε*, pegado al *-τε*."),
                 ],
             },
             {
@@ -189,10 +191,12 @@ WEEK = {
                     "Con el presente, *μην* dice «dejá de…» o «no … nunca»: *Μη μιλάς!* (¡no hables!), *Μη φοβάσαι* (no tengas miedo). Se trabaja más adelante.",
                 ],
                 "q": [
-                    q("¿Cómo se dice «no vayas»?", "μην πας", ["μην πας", "μην πήγαινε", "δεν πήγαινε"]),
+                    q("¿Cómo se dice «no vayas»?", "μην πας", ["μην πας", "μην πήγαινε", "δεν πήγαινε"],
+                      why="Prohibir es *μην* + la forma de *να*: *να πας, μην πας*. *Δεν* no da órdenes."),
                     q("«No lo digas» es…", "μην το πεις", ["μην το πεις", "μην πες το", "μην πεις το"],
                       why="Al prohibir, el pronombre vuelve adelante y el verbo es el de *να*: *μην το πεις*."),
-                    q("¿Qué forma del verbo va después de *μην*?", "la que va con *να*", ["la que va con *να*", "el imperativo", "el pasado (*έφυγες*)"]),
+                    q("¿Qué forma del verbo va después de *μην*?", "la que va con *να*", ["la que va con *να*", "el imperativo", "el pasado (*έφυγες*)"],
+                      why="*Να φύγεις, μην φύγεις*: es la misma forma. El imperativo nunca se niega."),
                 ],
             },
             {
@@ -221,10 +225,12 @@ WEEK = {
                     "Con algunos verbos el de presente se usa también para un pedido de ahora: *πήγαινε* (andá), *μίλα* (hablá), *κοίτα* (mirá), *περίμενε* (esperá).",
                 ],
                 "q": [
-                    q("«Leé todos los días» es *___ κάθε μέρα*.", "διάβαζε", ["διάβαζε", "διάβασε", "διαβάζεις"]),
+                    q("«Leé todos los días» es *___ κάθε μέρα*.", "διάβαζε", ["διάβαζε", "διάβασε", "διαβάζεις"],
+                      why="Todos los días pide el tema del presente, con ζ: *διάβαζε*. *Διάβασε* es una sola vez."),
                     q("¿Cuál es el imperativo de presente de *μιλάω* (vos)?", "μίλα", ["μίλα", "μίλησε", "μιλάς"],
                       why="*μίλα* es hablar siempre o seguir hablando; *μίλησε* es una sola vez."),
-                    q("Para pedir algo una sola vez, ahora, va…", "γράψε", ["γράψε", "γράφε", "γράφεις"]),
+                    q("Para pedir algo una sola vez, ahora, va…", "γράψε", ["γράψε", "γράφε", "γράφεις"],
+                      why="*Γράψε*, con ψ, es una vez. *Γράφε* es «escribí seguido» o «seguí escribiendo»."),
                 ],
             },
             {
@@ -254,10 +260,12 @@ WEEK = {
                     "*το φαγητό* es «la comida»; *καλή όρεξη!* es «¡buen provecho!».",
                 ],
                 "q": [
-                    q("¿Qué significa *πρώτα*?", "primero", ["primero", "después", "al final"]),
+                    q("¿Qué significa *πρώτα*?", "primero", ["primero", "después", "al final"],
+                      why="*Πρώτα* es primero; después es *μετά*, y al final, *στο τέλος*."),
                     q("«Agreguen sal» (ustedes) es…", "προσθέστε αλάτι", ["προσθέστε αλάτι", "πρόσθεσε αλάτι", "προσθέτουν αλάτι"],
                       why="«Ustedes» es *-τε*: *προσθέστε*; *πρόσθεσε* es para uno solo."),
-                    q("*Πάω στον φούρνο* puede querer decir…", "voy a la panadería", ["voy a la panadería", "voy a la heladera", "voy al mercado"]),
+                    q("*Πάω στον φούρνο* puede querer decir…", "voy a la panadería", ["voy a la panadería", "voy a la heladera", "voy al mercado"],
+                      why="*Ο φούρνος* es el horno y también la panadería, donde está el horno. La heladera es *το ψυγείο*."),
                 ],
             },
         ],
@@ -405,7 +413,7 @@ WEEK = {
             ],
             "vf": [
                 ["Οι δύο φράσεις ήταν στον ναό του Απόλλωνα.", "σωστό"],
-                ["Το «Μηδέν άγαν» λέει: φάε και πιες πολύ.", "λάθος"],
+                ["Το «Μηδέν άγαν» λέει: φάε και πιες πολύ.", "λάθος", "μην φας πολύ, μην πιεις πολύ"],
                 ["Ο Σωκράτης πήγε στους Δελφούς.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los imperativos y los verbos que van con μην", "targets": ["γνώρισε", "φας", "πιεις", "μιλήσεις", "μάθε", "δοκίμασε"]},
@@ -452,7 +460,7 @@ WEEK = {
             "vf": [
                 ["Η γιαγιά λέει: κόψε τα λαχανικά σε μεγάλα κομμάτια.", "σωστό"],
                 ["Ο παππούς δεν τρώει ποτέ κρεμμύδι.", "δεν αναφέρεται"],
-                ["Η σαλάτα της γιαγιάς έχει μαρούλι.", "λάθος"],
+                ["Η σαλάτα της γιαγιάς έχει μαρούλι.", "λάθος", "Μην βάλεις μαρούλι"],
             ],
             "hunt": {"label": "Tocá los imperativos de la receta", "targets": ["πάρε", "πλύνε", "πρόσθεσε", "βάλε", "ρίξε", "πρόσεξε", "φέρε", "φάε"]},
         },

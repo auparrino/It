@@ -51,7 +51,8 @@ WEEK = {
                       why="*θα* con imperfecto es «quisiera»; *θα θέλω* es «voy a querer»."),
                     q("«Querríamos» es…", "θα θέλαμε", ["θα θέλαμε", "θα ήθελαν", "θα θέλουμε"],
                       why="«Nosotros» es *-αμε*, y con tres sílabas no lleva *ή-*: *θα θέλαμε*."),
-                    q("*θα θέλω* quiere decir…", "voy a querer", ["voy a querer", "quisiera", "quería"]),
+                    q("*θα θέλω* quiere decir…", "voy a querer", ["voy a querer", "quisiera", "quería"],
+                      why="*Θέλω* es presente: con *θα*, futuro. «Quisiera» lleva el imperfecto: *θα ήθελα*."),
                 ],
             },
             {
@@ -73,10 +74,12 @@ WEEK = {
                 "warn": "Después de *να* va el subjuntivo de siempre, no otro imperfecto: *θα μπορούσατε να κλείσετε*, no *να κλείνατε*. El castellano pone el condicional solo en el primer verbo («¿podría cerrar?»), y el griego también: lo único que cambia es *μπορείτε* → *θα μπορούσατε*.",
                 "tip": "*ενοχλώ* (molestar) viene de *όχλος*, «la multitud», de donde sale «oclocracia»: el gobierno de la muchedumbre. Lo que molesta es lo que te «amontona».",
                 "q": [
-                    q("¿Cómo se dice «¿podría…?»?", "Θα μπορούσατε να…;", ["Θα μπορούσατε να…;", "Θα μπορέσετε να…;", "Μπορούσατε να…;"]),
+                    q("¿Cómo se dice «¿podría…?»?", "Θα μπορούσατε να…;", ["Θα μπορούσατε να…;", "Θα μπορέσετε να…;", "Μπορούσατε να…;"],
+                      why="Lo que hace amable el pedido es *θα* + imperfecto. *Θα μπορέσετε* es «¿va a poder?»."),
                     q("«¿Le molestaría si…?» es…", "Θα σας ενοχλούσε αν…;", ["Θα σας ενοχλούσε αν…;", "Θα σας ενοχλήσει αν…;", "Σας ενόχλησε αν…;"],
                       why="«Molestaría» es *θα* con imperfecto: *ενοχλούσε*; *θα σας ενοχλήσει* es «le va a molestar»."),
-                    q("¿Qué va después de *θα μπορούσατε να*?", "el subjuntivo de siempre", ["el subjuntivo de siempre", "otro imperfecto", "el infinitivo"]),
+                    q("¿Qué va después de *θα μπορούσατε να*?", "el subjuntivo de siempre", ["el subjuntivo de siempre", "otro imperfecto", "el infinitivo"],
+                      why="*Να* sigue pidiendo su forma de siempre: *να μου πείτε*. Lo cortés ya está en *θα μπορούσατε*."),
                 ],
             },
             {
@@ -100,9 +103,12 @@ WEEK = {
                 "tip": "*κύριος* hace *κύριε* cuando llamás a alguien, y los apellidos en -ος también: *κύριε Παπαδόπουλε*. Los femeninos no cambian: *κυρία Παπαδοπούλου*.",
                 "more": ["*συγχωρώ* es «perdonar»: *με συγχωρείτε* (disculpe) es la fórmula de usted; a un amigo, *συγγνώμη* o *με συγχωρείς*."],
                 "q": [
-                    q("¿Cómo le preguntás a un señor «¿quiere un café?»?", "Θέλετε έναν καφέ;", ["Θέλετε έναν καφέ;", "Θέλει έναν καφέ;", "Θέλεις έναν καφέ;"]),
-                    q("A una señora: «¿está cansada?»", "Είστε κουρασμένη;", ["Είστε κουρασμένη;", "Είστε κουρασμένες;", "Είναι κουρασμένη;"]),
-                    q("«Disculpe» es…", "Με συγχωρείτε", ["Με συγχωρείτε", "Με συγχωρεί", "Συγχωρώ"]),
+                    q("¿Cómo le preguntás a un señor «¿quiere un café?»?", "Θέλετε έναν καφέ;", ["Θέλετε έναν καφέ;", "Θέλει έναν καφέ;", "Θέλεις έναν καφέ;"],
+                      why="Un señor es *εσείς*: *θέλετε*. *Θέλει* preguntaría por otro, y *θέλεις* es de vos."),
+                    q("A una señora: «¿está cansada?»", "Είστε κουρασμένη;", ["Είστε κουρασμένη;", "Είστε κουρασμένες;", "Είναι κουρασμένη;"],
+                      why="El verbo va en plural, *είστε*, pero ella es una: *κουρασμένη*, en singular."),
+                    q("«Disculpe» es…", "Με συγχωρείτε", ["Με συγχωρείτε", "Με συγχωρεί", "Συγχωρώ"],
+                      why="*Με* y el verbo en «usted»: *συγχωρείτε*. *Συγχωρεί* sería «él me perdona»."),
                 ],
             },
             {
@@ -178,9 +184,12 @@ WEEK = {
                 "warn": "*ας* no es «ojalá»: *ας έρθει* es «que venga» (por mí, está bien); «ojalá venga» es *μακάρι να έρθει*. Y con *ας* no va *να*: *ας πάμε*, no *ας να πάμε*.",
                 "tip": "*Ας ελπίσουμε* (esperemos) cierra muy bien un mail: es cortés y no promete nada.",
                 "q": [
-                    q("«Vayamos» es…", "ας πάμε", ["ας πάμε", "μακάρι να πάμε", "πήγαμε"]),
-                    q("«Que espere» es…", "ας περιμένει", ["ας περιμένει", "θα περίμενε", "περίμενε"]),
-                    q("«No lo digamos» es…", "ας μην το πούμε", ["ας μην το πούμε", "ας δεν το πούμε", "μην ας το πούμε"]),
+                    q("«Vayamos» es…", "ας πάμε", ["ας πάμε", "μακάρι να πάμε", "πήγαμε"],
+                      why="*Ας* + la forma de *να*: *ας πάμε*. *Μακάρι* es «ojalá», y *πήγαμε*, «fuimos»."),
+                    q("«Que espere» es…", "ας περιμένει", ["ας περιμένει", "θα περίμενε", "περίμενε"],
+                      why="*Ας* sirve también para otro: *ας περιμένει*. *Θα περίμενε* es «esperaría»."),
+                    q("«No lo digamos» es…", "ας μην το πούμε", ["ας μην το πούμε", "ας δεν το πούμε", "μην ας το πούμε"],
+                      why="*Ας* se niega con *μην*, detrás: *ας μην*. *Δεν* no va con deseos ni órdenes."),
                 ],
             },
             {
@@ -203,7 +212,8 @@ WEEK = {
                 "warn": "«Pedir» es *ζητάω*: sirve para pedir algo (*ζήτησα τον λογαριασμό*) y para pedir disculpas (*ζητώ συγγνώμη*). «Preguntar» es otro verbo, *ρωτάω*: no los mezcles. Y *παρακαλώ* es rogar, más formal.",
                 "tip": "*ευγενικός* (amable) viene de *ευ* (bien) + *γένος* (linaje): el «bien nacido», como el nombre Eugenio.",
                 "q": [
-                    q("¿Cómo te quejás sin pelear?", "Θα ήθελα να σας ενημερώσω ότι…", ["Θα ήθελα να σας ενημερώσω ότι…", "Ντροπή σας!", "Δεν μου αρέσει τίποτα."]),
+                    q("¿Cómo te quejás sin pelear?", "Θα ήθελα να σας ενημερώσω ότι…", ["Θα ήθελα να σας ενημερώσω ότι…", "Ντροπή σας!", "Δεν μου αρέσει τίποτα."],
+                      why="*Θα ήθελα να σας ενημερώσω* dice lo mismo sin atacar. *Ντροπή σας* es «¡qué vergüenza!»."),
                     q("«Le agradezco la atención» es…", "Σας ευχαριστώ για την εξυπηρέτηση.", ["Σας ευχαριστώ για την εξυπηρέτηση.", "Σας ευχαριστώ για την κράτηση.", "Σας ευχαριστώ για την ακύρωση."],
                       why="*εξυπηρέτηση* es la atención; *κράτηση* es la reserva y *ακύρωση*, la cancelación."),
                 ],
@@ -234,8 +244,10 @@ WEEK = {
                     "*η διεύθυνση* es la dirección de una casa y también la de un mail: *η ηλεκτρονική διεύθυνση*. Y es además «la dirección» de una empresa.",
                 ],
                 "q": [
-                    q("¿Cómo saludás a una señora en un mail formal?", "Αγαπητή κυρία…", ["Αγαπητή κυρία…", "Αγαπητέ κυρία…", "Γεια σου, κυρία…"]),
-                    q("«Atentamente» es…", "Με εκτίμηση", ["Με εκτίμηση", "Τα λέμε", "Καλή όρεξη"]),
+                    q("¿Cómo saludás a una señora en un mail formal?", "Αγαπητή κυρία…", ["Αγαπητή κυρία…", "Αγαπητέ κυρία…", "Γεια σου, κυρία…"],
+                      why="*Κυρία* es femenino: *αγαπητή*. *Αγαπητέ* es para un hombre, y *γεια σου*, para un amigo."),
+                    q("«Atentamente» es…", "Με εκτίμηση", ["Με εκτίμηση", "Τα λέμε", "Καλή όρεξη"],
+                      why="*Με εκτίμηση*, «con estima», cierra lo formal. *Τα λέμε* es «nos vemos»."),
                     q("¿Qué es *το συνημμένο*?", "el adjunto", ["el adjunto", "el asunto", "el destinatario"],
                       why="*συνημμένο* es «lo adjuntado»; el asunto es *το θέμα*."),
                 ],
@@ -386,7 +398,7 @@ WEEK = {
             ],
             "vf": [
                 ["Ο Αριστοτέλης έμεινε είκοσι χρόνια στην Ακαδημία του Πλάτωνα.", "σωστό"],
-                ["Για τον Αριστοτέλη η ευτυχία είναι ο πλούτος.", "λάθος"],
+                ["Για τον Αριστοτέλη η ευτυχία είναι ο πλούτος.", "λάθος", "η ευτυχία δεν είναι ο πλούτος"],
                 ["Ο Αριστοτέλης είχε πολλά παιδιά.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras de la familia de πόλη (πόλη, πολίτης, πολιτικός)",
@@ -444,7 +456,7 @@ WEEK = {
             ],
             "vf": [
                 ["Το ξενοδοχείο έχει και εστιατόριο.", "σωστό"],
-                ["Το βράδυ υπάρχει λεωφορείο από το λιμάνι.", "λάθος"],
+                ["Το βράδυ υπάρχει λεωφορείο από το λιμάνι.", "λάθος", "Για το λεωφορείο: δυστυχώς τέτοια ώρα δεν υπάρχει."],
                 ["Ο κύριος Γκαρσία έχει πάει άλλη φορά στη Νάξο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en imperfecto que van después de θα (la cortesía)",

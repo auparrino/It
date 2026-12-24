@@ -53,7 +53,8 @@ WEEK = {
                       why="*Την* es «la» y *ξέρω* es «yo conozco»: la conozco a ella."),
                     q("Perdiste la billetera (*το πορτοφόλι*). «La perdí» es…", "Το έχασα.", ["Το έχασα.", "Την έχασα.", "Έχασα το."],
                       why="*το πορτοφόλι* es neutro: *το*, y va delante del verbo."),
-                    q("¿A qué se parecen *τον, την, το*?", "al artículo en acusativo", ["al artículo en acusativo", "a los posesivos", "al verbo *είμαι*"]),
+                    q("¿A qué se parecen *τον, την, το*?", "al artículo en acusativo", ["al artículo en acusativo", "a los posesivos", "al verbo *είμαι*"],
+                      why="*Τον Νίκο* y *τον ξέρω*: es la misma palabra, sin el sustantivo."),
                 ],
             },
             {
@@ -85,7 +86,8 @@ WEEK = {
                       why="*Μας* es «nos» y *-ουν*, «ellos»: ellos nos esperan."),
                     q("*Τα κλειδιά;* «Los tengo» es…", "Τα έχω.", ["Τα έχω.", "Τους έχω.", "Τις έχω."],
                       why="*τα κλειδιά* es neutro plural: el pronombre es *τα*."),
-                    q("En *ο φίλος μας*, ¿qué es *μας*?", "un posesivo: «nuestro»", ["un posesivo: «nuestro»", "un pronombre: «nos»", "un artículo"]),
+                    q("En *ο φίλος μας*, ¿qué es *μας*?", "un posesivo: «nuestro»", ["un posesivo: «nuestro»", "un pronombre: «nos»", "un artículo"],
+                      why="Va detrás de un sustantivo: es «nuestro». El «nos» va delante del verbo: *μας ξέρει*."),
                 ],
             },
             {
@@ -372,7 +374,7 @@ WEEK = {
             ],
             "vf": [
                 ["Ο Θαλής είπε ότι η αρχή είναι το νερό.", "σωστό"],
-                ["Η Μίλητος είναι σήμερα στην Ελλάδα.", "λάθος"],
+                ["Η Μίλητος είναι σήμερα στην Ελλάδα.", "λάθος", "Η Μίλητος είναι σήμερα στην Τουρκία."],
                 ["Ο Θαλής είχε τρία παιδιά.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en aoristo, lo que pasó y terminó (ήταν, είχαν y έγινε no cuentan)",
@@ -415,7 +417,7 @@ WEEK = {
             ],
             "vf": [
                 ["Το κινητό ήταν κάτω από το κρεβάτι.", "σωστό"],
-                ["Τα δύο κλειδιά ήταν μέσα στην τσάντα.", "λάθος"],
+                ["Τα δύο κλειδιά ήταν μέσα στην τσάντα.", "λάθος", "Κοίταξα στις τσέπες μου: βρήκα το πορτοφόλι και δύο κλειδιά"],
                 ["Η Μαρία μένει κοντά στην πλατεία.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los aoristos de los verbos nuevos de esta semana",

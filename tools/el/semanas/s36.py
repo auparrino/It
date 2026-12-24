@@ -50,7 +50,8 @@ WEEK = {
                 "q": [
                     q("«Volver a leer» es…", "ξαναδιαβάζω", ["ξαναδιαβάζω", "διαβάζω", "συνεχίζω να διαβάζω"],
                       why="*ξανα-* es «otra vez», pegado al verbo; *συνεχίζω να διαβάζω* es seguir leyendo."),
-                    q("*ξεκλειδώνω* quiere decir…", "abrir con llave", ["abrir con llave", "volver a cerrar con llave", "perder la llave"]),
+                    q("*ξεκλειδώνω* quiere decir…", "abrir con llave", ["abrir con llave", "volver a cerrar con llave", "perder la llave"],
+                      why="*Ξε-* deshace: *κλειδώνω* es cerrar con llave, *ξεκλειδώνω*, abrir. *Ξανα-* es «otra vez»."),
                     q("«No los puedo distinguir» es *Δεν μπορώ να τους…*", "ξεχωρίσω", ["ξεχωρίσω", "κλειδώσω", "ξαναγράψω"],
                       why="*χωρίζω* es separar, y *ξεχωρίζω*, separar una cosa de otra con la vista."),
                 ],
@@ -76,7 +77,8 @@ WEEK = {
                 "q": [
                     q("«Previó» es…", "προέβλεψε", ["προέβλεψε", "προβλέπει", "προβλέψει"],
                       why="El aumento va adentro, después de *προ-*: *προ-έ-βλεψε*."),
-                    q("*συν-* delante de φ se escribe…", "συμ-", ["συμ-", "συγ-", "συλ-"]),
+                    q("*συν-* delante de φ se escribe…", "συμ-", ["συμ-", "συγ-", "συλ-"],
+                      why="La ν se acomoda a la que sigue: con φ, μ (*συμφωνώ*); con κ, γ; con λ, λ."),
                     q("«¡No exageres!» es…", "Μην υπερβάλλεις!", ["Μην υπερβάλλεις!", "Μην προβλέπεις!", "Μην συνεργάζεσαι!"],
                       why="*υπερ-* es «de más»: *υπερβάλλω*, exagerar; *προβλέπω* es prever."),
                 ],
@@ -102,7 +104,8 @@ WEEK = {
                 "tip": "*ο εργάτης, η εργασία, συνεργάζομαι*: todo sale de *το έργο* (la obra), que está en «energía» (la fuerza que trabaja adentro), «ergonomía» y «alergia» (*άλλο* + *έργο*: una reacción distinta de la normal).",
                 "more": ["*ο μηχανικός* es el ingeniero y también el mecánico: lo distingue la frase (*μηχανικός αυτοκινήτων*, mecánico de autos). Las profesiones van sin artículo después de *είμαι*, como en castellano: *είναι δικηγόρος*."],
                 "q": [
-                    q("«La vendedora» es…", "η πωλήτρια", ["η πωλήτρια", "η πώληση", "η πωλητής"]),
+                    q("«La vendedora» es…", "η πωλήτρια", ["η πωλήτρια", "η πώληση", "η πωλητής"],
+                      why="La que vende es *η πωλήτρια*. *Η πώληση* es la venta, y *πωλητής*, el varón."),
                     q("«Los obreros» es…", "οι εργάτες", ["οι εργάτες", "τους εργάτες", "οι εργάτης"],
                       why="*εργάτης* hace el plural en *-ες*: *οι εργάτες*."),
                     q("«Mi hermana es abogada» es *Η αδελφή μου είναι…*", "δικηγόρος", ["δικηγόρος", "δικηγόροι", "δικηγόρου"],
@@ -215,8 +218,10 @@ WEEK = {
                 "warn": "*ο σκυλάκι* es el error de llevarse el género de «el perrito»: con -άκι todo es neutro, *το σκυλάκι*, y el adjetivo también: *ένα μικρό σκυλάκι*. El acento de -άκι va en la α: *σπιτάκι*, no *σπίτακι*.",
                 "tip": "Muchos apellidos griegos son diminutivos: los cretenses en *-άκης* (*Καζαντζάκης*) y los que terminan en *-πουλος*, «el hijo de»: *Παπαδόπουλος* es el hijo del cura (*ο παπάς*).",
                 "q": [
-                    q("«El perrito» es…", "το σκυλάκι", ["το σκυλάκι", "ο σκυλάκι", "ο σκύλος"]),
-                    q("El diminutivo de *η μπλούζα* es…", "η μπλουζίτσα", ["η μπλουζίτσα", "το μπλουζίτσα", "ο μπλουζίτσα"]),
+                    q("«El perrito» es…", "το σκυλάκι", ["το σκυλάκι", "ο σκυλάκι", "ο σκύλος"],
+                      why="*-άκι* vuelve neutra la palabra: *το σκυλάκι*, aunque venga de *ο σκύλος*."),
+                    q("El diminutivo de *η μπλούζα* es…", "η μπλουζίτσα", ["η μπλουζίτσα", "το μπλουζίτσα", "ο μπλουζίτσα"],
+                      why="*-ίτσα* no cambia el género: sigue femenina. El que lo vuelve neutro es *-άκι*."),
                 ],
             },
             {
@@ -395,7 +400,7 @@ WEEK = {
             ],
             "vf": [
                 ["Για τους γιατρούς της εποχής του Ιπποκράτη, κρίση ήταν η στιγμή που μια αρρώστια αλλάζει δρόμο.", "σωστό"],
-                ["Ο Τόμας Μορ έγραψε την «Ουτοπία» στα ελληνικά.", "λάθος"],
+                ["Ο Τόμας Μορ έγραψε την «Ουτοπία» στα ελληνικά.", "λάθος", "έγραψε στα λατινικά ένα βιβλίο"],
                 ["Ο Τόμας Μορ έγραψε και άλλα βιβλία.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los sustantivos hechos con sufijo (-ση, -ία, -ψη)",
@@ -441,7 +446,7 @@ WEEK = {
             ],
             "vf": [
                 ["Η εταιρεία της Ελένης είναι στη Θεσσαλονίκη.", "σωστό"],
-                ["Η Ελένη δουλεύει μέχρι αργά τη νύχτα.", "λάθος"],
+                ["Η Ελένη δουλεύει μέχρι αργά τη νύχτα.", "λάθος", "Στις έξι κλείνει τον υπολογιστή: η δουλειά τελείωσε."],
                 ["Ο Νίκος έχει κι αυτός γάτα.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los diminutivos (-άκι, -ούλα, -ίτσα)",

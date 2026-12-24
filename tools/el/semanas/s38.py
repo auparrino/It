@@ -61,7 +61,8 @@ WEEK = {
                     q("A alguien con gripe le decís *Να γίνεις καλά* con el tema del aoristo porque…", "es un cambio que pasa una vez",
                       ["es un cambio que pasa una vez", "es algo que se repite todos los días", "es una orden"],
                       why="Curarse pasa una vez: tema del aoristo; *να είσαι καλά* dura, y va en presente."),
-                    q("«¡No nos perdamos!» es…", "Να μη χαθούμε!", ["Να μη χαθούμε!", "Να δεν χαθούμε!", "Μη θα χαθούμε!"]),
+                    q("«¡No nos perdamos!» es…", "Να μη χαθούμε!", ["Να μη χαθούμε!", "Να δεν χαθούμε!", "Μη θα χαθούμε!"],
+                      why="Con *να*, la negación es *μη(ν)*. *Δεν* va con lo que se afirma, no con lo que se desea."),
                 ],
             },
             {
@@ -87,7 +88,8 @@ WEEK = {
                       why="El que vive es el hijo, *ζήσει*, y los padres son *σας*: «que les viva»."),
                     q("A los novios:", "Να ζήσετε!", ["Να ζήσετε!", "Να σας ζήσει!", "Να τα εκατοστήσεις!"],
                       why="Los que viven son ellos dos, «ustedes»: *ζήσετε*."),
-                    q("*Να τα εκατοστήσεις!* se dice…", "en un cumpleaños o un santo", ["en un cumpleaños o un santo", "en un entierro", "a alguien enfermo"]),
+                    q("*Να τα εκατοστήσεις!* se dice…", "en un cumpleaños o un santo", ["en un cumpleaños o un santo", "en un entierro", "a alguien enfermo"],
+                      why="*Εκατοστήσεις* tiene *εκατό*, cien: que llegues a los cien. A un enfermo, *περαστικά*."),
                 ],
             },
             {
@@ -113,7 +115,8 @@ WEEK = {
                     q("«¡Si supieras cuánto me cansé!» es…", "Να ήξερες πόσο κουράστηκα!",
                       ["Να ήξερες πόσο κουράστηκα!", "Να ξέρεις πόσο κουράστηκα!", "Αν ξέρεις πόσο κουράστηκα!"],
                       why="No lo sabés: *Να* con imperfecto, *ήξερες*; *Να ξέρεις* es «sabé que»."),
-                    q("«¿Qué sé yo?» es…", "Πού να ξέρω;", ["Πού να ξέρω;", "Να ξέρεις!", "Πού θα ξέρω;"]),
+                    q("«¿Qué sé yo?» es…", "Πού να ξέρω;", ["Πού να ξέρω;", "Να ξέρεις!", "Πού θα ξέρω;"],
+                      why="*Πού να* + verbo es «¿y cómo voy a…?». *Να ξέρεις* es «para que sepas»."),
                 ],
             },
             {
@@ -169,9 +172,11 @@ WEEK = {
                 "q": [
                     q("*μου 'πε* es…", "μου είπε", ["μου είπε", "μου έπεσε", "μου λέει"],
                       why="Falta la *εί-* de *είπε*, «dijo»; *λέει* es «dice»."),
-                    q("*Σ' αγαπώ* es…", "Σε αγαπώ.", ["Σε αγαπώ.", "Σου αγαπώ.", "Σας αγαπώ."]),
+                    q("*Σ' αγαπώ* es…", "Σε αγαπώ.", ["Σε αγαπώ.", "Σου αγαπώ.", "Σας αγαπώ."],
+                      why="El apóstrofo tapa una ε: *σε*. *Σου* no va con *αγαπώ*, y *σας* no se corta."),
                     q("*μου 'πε* suena…", "«múpe»: el acento pasa a μου",
-                      ["«múpe»: el acento pasa a μου", "«mupé»: el acento queda en el verbo", "«mu ípe»: se dicen las dos vocales"]),
+                      ["«múpe»: el acento pasa a μου", "«mupé»: el acento queda en el verbo", "«mu ípe»: se dicen las dos vocales"],
+                      why="*Είπε* pierde la primera vocal, y el acento, que no puede perderse, salta a *μου*."),
                 ],
             },
             {
@@ -195,7 +200,8 @@ WEEK = {
                 "warn": "*Καλός μήνας!* suena raro: el deseo va en acusativo, *Καλό μήνα!*. Es el mismo acusativo de *Θέλω έναν καφέ* (semana 5): lo que se desea es el objeto de un «te deseo» que no se dice.",
                 "tip": "*όρεξη* es «apetito, ganas», y viene de *ορέγομαι*, «estirarse hacia algo»: la misma raíz que la *anorexia* del castellano, «sin apetito». Y al que estornuda se le dice *Γείτσες!*, de *υγεία*: «¡salud!», igual que nosotros.",
                 "q": [
-                    q("El primero de mes:", "Καλό μήνα!", ["Καλό μήνα!", "Καλός μήνας!", "Καλή μήνα!"]),
+                    q("El primero de mes:", "Καλό μήνα!", ["Καλό μήνα!", "Καλός μήνας!", "Καλή μήνα!"],
+                      why="Es lo que deseás: acusativo, *καλό μήνα*. *Μήνας* es masculino, no *καλή*."),
                     q("Al que empieza a comer:", "Καλή όρεξη!", ["Καλή όρεξη!", "Καλή αρχή!", "Περαστικά!"],
                       why="*όρεξη* es el apetito; *Περαστικά* es para un enfermo."),
                 ],
@@ -221,7 +227,8 @@ WEEK = {
                 "q": [
                     q("— Χριστός ανέστη! — …", "Αληθώς ανέστη!", ["Αληθώς ανέστη!", "Χρόνια πολλά!", "Καλή όρεξη!"],
                       why="Es un saludo de Pascua con respuesta fija: «en verdad resucitó»."),
-                    q("«¡Feliz Navidad!» es…", "Καλά Χριστούγεννα!", ["Καλά Χριστούγεννα!", "Καλή Χριστούγεννα!", "Καλός Χριστούγεννα!"]),
+                    q("«¡Feliz Navidad!» es…", "Καλά Χριστούγεννα!", ["Καλά Χριστούγεννα!", "Καλή Χριστούγεννα!", "Καλός Χριστούγεννα!"],
+                      why="*Χριστούγεννα* es neutro plural: *καλά*. En castellano la Navidad es una sola."),
                 ],
             },
             {
@@ -244,7 +251,8 @@ WEEK = {
                 "q": [
                     q("En un entierro:", "Συλλυπητήρια.", ["Συλλυπητήρια.", "Συγχαρητήρια!", "Περαστικά!"],
                       why="*Συλλυπητήρια* son las condolencias; *Συγχαρητήρια* son las felicitaciones."),
-                    q("A alguien con fiebre:", "Περαστικά!", ["Περαστικά!", "Συλλυπητήρια.", "Καλή αρχή!"]),
+                    q("A alguien con fiebre:", "Περαστικά!", ["Περαστικά!", "Συλλυπητήρια.", "Καλή αρχή!"],
+                      why="*Περαστικά*, «que se te pase». *Συλλυπητήρια* es el pésame: no lo confundas."),
                 ],
             },
         ],
@@ -509,7 +517,7 @@ WEEK = {
             ],
             "vf": [
                 ["Ο σουλτάνος ήταν μόλις είκοσι ενός χρονών.", "σωστό"],
-                ["Το σώμα του αυτοκράτορα βρέθηκε την ίδια μέρα.", "λάθος"],
+                ["Το σώμα του αυτοκράτορα βρέθηκε την ίδια μέρα.", "λάθος", "το σώμα του δεν βρέθηκε ποτέ με σιγουριά"],
                 ["Οι πολιορκημένοι είχαν κι αυτοί μικρά κανόνια.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en aoristo pasivo (-θηκ-, -στηκ-) y el tema pasivo con να (-θεί)",
@@ -577,7 +585,7 @@ WEEK = {
             ],
             "vf": [
                 ["Η γιαγιά δεν έτρωγε κρέας τη Σαρακοστή.", "σωστό"],
-                ["Η Ελένη αγόρασε μόνη της τη λαμπάδα της.", "λάθος"],
+                ["Η Ελένη αγόρασε μόνη της τη λαμπάδα της.", "λάθος", "Τη δική μου τη χάρισε η νονά μου"],
                 ["Η μαγειρίτσα είναι το αγαπημένο φαγητό της Ελένης.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras de la Pascua y de la fiesta que aprendiste esta semana",

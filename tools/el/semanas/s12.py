@@ -107,7 +107,8 @@ WEEK = {
                 "tip": "La frase para quedar con alguien: *Θα είμαι εκεί στις οκτώ* (voy a estar ahí a las ocho).",
                 "more": ["Acá *ο χρόνος* es el tiempo del reloj (*δεν έχω χρόνο*, no tengo tiempo); en la semana 8 lo viste como «año». Es la misma palabra."],
                 "q": [
-                    q("¿Cómo se dice «no voy a venir»?", "δεν θα έρθω", ["δεν θα έρθω", "θα δεν έρθω", "μην θα έρθω"]),
+                    q("¿Cómo se dice «no voy a venir»?", "δεν θα έρθω", ["δεν θα έρθω", "θα δεν έρθω", "μην θα έρθω"],
+                      why="Con *θα* se niega con *δεν*, y va delante de *θα*: *δεν θα έρθω*. *Μην* es de *να*."),
                     q("«Vas a estar» es…", "θα είσαι", ["θα είσαι", "θα έχεις", "θα είναι"],
                       why="*θα είσαι* es «vas a estar»; *θα έχεις*, «vas a tener»."),
                     q("¿Cuál de estos verbos NO cambia de tema en el futuro?", "έχω", ["έχω", "τρώω", "βλέπω"],
@@ -141,10 +142,12 @@ WEEK = {
                 "tip": "Casi todos son los nuestros terminados en *-ιος*: marzo → *Μάρτιος*, abril → *Απρίλιος*. Fijate en la β donde nosotros ponemos b: *Σεπτέμβριος* suena «septémvrios».",
                 "more": ["En la calle vas a oír también formas cortas: *Γενάρης, Φλεβάρης, Μάρτης*… Con las de la tabla te entienden siempre."],
                 "q": [
-                    q("¿Cuál es julio?", "Ιούλιος", ["Ιούλιος", "Ιούνιος", "Ιανουάριος"]),
+                    q("¿Cuál es julio?", "Ιούλιος", ["Ιούλιος", "Ιούνιος", "Ιανουάριος"],
+                      why="*Ιούλιος*, con λ, es julio; *Ιούνιος*, con ν, es junio. Como en castellano."),
                     q("¿Cómo se dice «en mayo»?", "τον Μάιο", ["τον Μάιο", "στον Μάιο", "ο Μάιος"],
                       why="El cuándo va en acusativo y sin *σε*: *τον Μάιο*."),
-                    q("¿De qué género son los meses?", "masculinos", ["masculinos", "neutros", "femeninos"]),
+                    q("¿De qué género son los meses?", "masculinos", ["masculinos", "neutros", "femeninos"],
+                      why="Todos terminan en *-ος*: *ο Ιανουάριος, ο Μάιος*. Por eso «en mayo» es *τον Μάιο*."),
                 ],
             },
             {
@@ -195,7 +198,8 @@ WEEK = {
                       why="*κρύο* es frío y *ζέστη*, calor; los dos van con *κάνει*."),
                     q("«Mañana va a llover» es *Αύριο…*", "θα βρέξει", ["θα βρέξει", "δεν βρέχει", "θα έχει ήλιο"],
                       why="*θα* más el verbo de llover: *θα βρέξει*; *βρέχει* es «llueve»."),
-                    q("¿Qué es *ο καιρός*?", "el tiempo que hace (el clima)", ["el tiempo que hace (el clima)", "la hora", "el calor"]),
+                    q("¿Qué es *ο καιρός*?", "el tiempo que hace (el clima)", ["el tiempo que hace (el clima)", "la hora", "el calor"],
+                      why="*Ο καιρός* es el clima. La hora es *η ώρα*, y el calor, *η ζέστη*."),
                 ],
             },
             {

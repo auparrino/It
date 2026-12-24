@@ -72,8 +72,10 @@ WEEK = {
                 "warn": "Dos personas juntas piden plural, como en castellano: *Ο Νίκος και η Ελένη μένουν*, no «μένει». Y *εσείς* sirve para «ustedes» y también para tratar de usted a una sola persona: el verbo va igual, en *-ετε*.",
                 "tip": "En *-ουμε* y *-ουν* está el par *ου*, que suena «u»: *μένουμε* «ménume», *μένουν* «ménun». Muchas veces vas a oír *μένουνε*, con una *-ε* de más al final: es lo mismo, más coloquial.",
                 "q": [
-                    q("Completá: *Εμείς ___ ελληνικά.*", "μαθαίνουμε", ["μαθαίνουμε", "μαθαίνουν", "μαθαίνετε"]),
-                    q("Completá: *Ο Νίκος και η Ελένη ___ εδώ.*", "μένουν", ["μένουν", "μένει", "μένουμε"]),
+                    q("Completá: *Εμείς ___ ελληνικά.*", "μαθαίνουμε", ["μαθαίνουμε", "μαθαίνουν", "μαθαίνετε"],
+                      why="*Εμείς* pide *-ουμε*: *μαθαίνουμε*. *Μαθαίνουν* es «ellos», y *μαθαίνετε*, «ustedes»."),
+                    q("Completá: *Ο Νίκος και η Ελένη ___ εδώ.*", "μένουν", ["μένουν", "μένει", "μένουμε"],
+                      why="Nikos y Eleni son dos: *-ουν*, *μένουν*. *Μένει* sería uno solo."),
                     q("Tratás de usted a un señor. ¿Qué forma usás?", "δουλεύετε", ["δουλεύετε", "δουλεύεις", "δουλεύει"],
                       why="«Usted» se dice con la forma de «ustedes», *-ετε*: *δουλεύετε*."),
                 ],
@@ -92,7 +94,8 @@ WEEK = {
                 "tip": "*μαθαίνω* y *καταλαβαίνω* terminan igual, en *-αίνω* («-éno»): si sabés conjugar uno, sabés el otro. Y *γράφω* es la raíz de «grafía», «autógrafo», «bolígrafo».",
                 "more": ["*Τι κάνεις;* ya lo conocías como «¿cómo andás?». Palabra por palabra es «¿qué hacés?», y también se usa así: *Τι κάνεις τώρα;* – *Διαβάζω.*"],
                 "q": [
-                    q("¿Cómo decís «estoy leyendo»?", "Διαβάζω.", ["Διαβάζω.", "Είμαι διαβάζω.", "Διαβάζει."]),
+                    q("¿Cómo decís «estoy leyendo»?", "Διαβάζω.", ["Διαβάζω.", "Είμαι διαβάζω.", "Διαβάζει."],
+                      why="*Διαβάζω* ya es «leo» y «estoy leyendo». El griego no arma el «estoy -ndo» con *είμαι*."),
                     q("¿Qué significa *Καταλαβαίνουμε*?", "Entendemos.", ["Entendemos.", "Entienden.", "Entendés."],
                       why="*-ουμε* es «nosotros»: entendemos; «entienden» termina en *-ουν*."),
                 ],
@@ -136,7 +139,8 @@ WEEK = {
                 "tip": "Las dos frases que más vas a usar al principio: *Δεν καταλαβαίνω* y *Συγγνώμη, δεν ξέρω*.",
                 "more": ["En muchos textos vas a ver *δε* sin la *ν* delante de algunas consonantes (*δε θέλω*). Si escribís siempre *δεν*, está bien."],
                 "q": [
-                    q("¿Cómo decís «no entiendo»?", "Δεν καταλαβαίνω.", ["Δεν καταλαβαίνω.", "Όχι καταλαβαίνω.", "Καταλαβαίνω δεν."]),
+                    q("¿Cómo decís «no entiendo»?", "Δεν καταλαβαίνω.", ["Δεν καταλαβαίνω.", "Όχι καταλαβαίνω.", "Καταλαβαίνω δεν."],
+                      why="*Δεν* va siempre delante del verbo. *Όχι* es el «no» de contestar, no el de negar un verbo."),
                     q("– Έχεις κινητό; – ___, δεν έχω.", "Όχι", ["Όχι", "Δεν", "Ναι"],
                       why="Para contestar «no», solo, va *όχι*; *δεν* va pegado a un verbo."),
                 ],
@@ -235,7 +239,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Ξέρω ισπανικά, ___ δεν ξέρω αγγλικά.*", "αλλά", ["αλλά", "και", "ή"],
                       why="Las dos mitades se oponen, sí castellano y no inglés: *αλλά*, «pero»."),
-                    q("¿Qué significa *τώρα*?", "ahora", ["ahora", "acá", "pero"]),
+                    q("¿Qué significa *τώρα*?", "ahora", ["ahora", "acá", "pero"],
+                      why="*Τώρα* es ahora. «Acá» es *εδώ*, y «pero», *αλλά*."),
                 ],
             },
         ],

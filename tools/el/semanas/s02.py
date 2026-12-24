@@ -47,7 +47,8 @@ WEEK = {
                 "tip": "Por eso las palabras que vienen de afuera con b, d, g se escriben así: *μπίρα* «bíra» (cerveza), *ντους* «dus» (ducha), *γκολ* «gol».",
                 "more": ["El par *γγ* suena igual que *γκ* adentro de palabra, «ng»: *Αγγλία* «anglía» (Inglaterra). En *συγγνώμη* se simplifica: «signómi»."],
                 "q": [
-                    q("¿Cómo se lee *μπίρα* (cerveza)?", "«bíra»", ["«bíra»", "«mpíra»", "«víra»"]),
+                    q("¿Cómo se lee *μπίρα* (cerveza)?", "«bíra»", ["«bíra»", "«mpíra»", "«víra»"],
+                      why="Al principio, *μπ* es nuestra «b»: «bíra». Las dos letras no se dicen por separado."),
                     q("¿Con qué letras se escribe la d dura de «dame»?", "ντ", ["ντ", "δ", "τ"],
                       why="La *δ* sola es la d suave de «nada»; la d dura se escribe con dos letras, *ντ*."),
                     q("¿Cómo se lee *πέντε* (cinco)?", "«pénde»", ["«pénde»", "«pénte»", "«pénze»"],
@@ -69,7 +70,8 @@ WEEK = {
                 "q": [
                     q("¿Cómo se lee *τσάι* (té)?", "«tsái»", ["«tsái»", "«tái»", "«sái»"],
                       why="*τσ* son los dos sonidos juntos, t y s: «tsái»."),
-                    q("¿Qué par suena con zumbido, «dz»?", "τζ", ["τζ", "τσ", "ντ"]),
+                    q("¿Qué par suena con zumbido, «dz»?", "τζ", ["τζ", "τσ", "ντ"],
+                      why="*τζ* zumba, como en *τζατζίκι*; *τσ* es la misma sin zumbido, «ts». *ντ* es la «d»."),
                 ],
             },
             {
@@ -149,9 +151,12 @@ WEEK = {
                 "tip": "*αυτός* y *αυτή* cambian como «él / ella»: *-ος* para él, *-η* para ella. Esa pareja de terminaciones vuelve la semana que viene, con los géneros.",
                 "more": ["*αυτοί* sirve para un grupo de varones o mixto. Para un grupo solo de mujeres es *αυτές* «aftés», y hay un tercer género, el neutro (*αυτό*), que llega en la semana 3."],
                 "q": [
-                    q("¿Qué significa *εμείς*?", "nosotros", ["nosotros", "ustedes", "ellos"]),
-                    q("¿Cómo se dice «ella»?", "αυτή", ["αυτή", "αυτός", "εσύ"]),
-                    q("¿Hace falta decir siempre el pronombre?", "no: el verbo ya dice quién es", ["no: el verbo ya dice quién es", "sí, siempre", "solo en las preguntas"]),
+                    q("¿Qué significa *εμείς*?", "nosotros", ["nosotros", "ustedes", "ellos"],
+                      why="*Εμείς* tiene la μ de *μου*: nosotros. «Ustedes» es *εσείς*, con la σ de *σου*."),
+                    q("¿Cómo se dice «ella»?", "αυτή", ["αυτή", "αυτός", "εσύ"],
+                      why="*Αυτή*, con *-ή*, es ella. *Αυτός*, con *-ός*, es él."),
+                    q("¿Hace falta decir siempre el pronombre?", "no: el verbo ya dice quién es", ["no: el verbo ya dice quién es", "sí, siempre", "solo en las preguntas"],
+                      why="La terminación ya dice quién: *είμαι* es «yo soy». El pronombre se pone para remarcar."),
                 ],
             },
             {
@@ -180,7 +185,8 @@ WEEK = {
                       why="*είμαστε* es «somos»; *είστε*, más corta, es «son ustedes» o «es usted»."),
                     q("¿Qué quiere decir *Είμαι εδώ.*", "Estoy acá.", ["Estoy acá.", "Soy de acá.", "Está acá."],
                       why="*είμαι* también es «estoy», y *εδώ* es «acá»; «de acá» llevaría *από*."),
-                    q("¿Qué forma sirve para «ella es» y para «ellos son»?", "είναι", ["είναι", "είσαι", "είστε"]),
+                    q("¿Qué forma sirve para «ella es» y para «ellos son»?", "είναι", ["είναι", "είσαι", "είστε"],
+                      why="*Είναι* sirve para él, ella y ellos. *Είσαι* es «vos sos» y *είστε*, «ustedes son»."),
                 ],
             },
             {
@@ -200,7 +206,8 @@ WEEK = {
                       why="Para negar el verbo va *δεν* justo adelante; *όχι* es el «no» que se contesta solo."),
                     q("¿Qué significa *Πού είναι;*", "¿Dónde está?", ["¿Dónde está?", "¿Cómo está?", "¿Quién es?"],
                       why="*πού* es «dónde»; «cómo» es *πώς*."),
-                    q("¿Cómo se convierte *Είσαι εδώ.* en una pregunta?", "se cambia el punto por *;* y sube la voz", ["se cambia el punto por *;* y sube la voz", "se pone el verbo al final", "se agrega *δεν*"]),
+                    q("¿Cómo se convierte *Είσαι εδώ.* en una pregunta?", "se cambia el punto por *;* y sube la voz", ["se cambia el punto por *;* y sube la voz", "se pone el verbo al final", "se agrega *δεν*"],
+                      why="Las palabras quedan igual: cambian el signo y la voz. *Δεν* no pregunta, niega."),
                 ],
             },
             {
@@ -261,7 +268,8 @@ WEEK = {
                       why="México es neutro en griego y lleva su artículo: *από το Μεξικό*."),
                     q("Le preguntás de dónde es a la señora del hotel. ¿Qué decís?", "Από πού είστε;", ["Από πού είστε;", "Από πού είσαι;", "Από πού είμαι;"],
                       why="A la señora la tratás de usted: *είστε*; *είσαι* es para «vos»."),
-                    q("¿Qué significa *από*?", "de (origen)", ["de (origen)", "en", "con"]),
+                    q("¿Qué significa *από*?", "de (origen)", ["de (origen)", "en", "con"],
+                      why="*Από* dice de dónde venís. «En» es *σε*, y «con», *με*."),
                 ],
             },
         ],

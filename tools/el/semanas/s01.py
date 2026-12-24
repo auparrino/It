@@ -108,7 +108,8 @@ WEEK = {
                 "tip": "Castellano y griego comparten cientos de palabras: *πρόβλημα, θέατρο, μουσική, τηλέφωνο, ιδέα, φωτογραφία*. Si lográs leerlas, ya sabés qué significan.",
                 "more": ["Delante de los sonidos e, i, la *γ* suena como una «y»: *γεια* es «ya» (el *ει* se lee «i»; lo ves en esta misma lección)."],
                 "q": [
-                    q("¿Qué sonido del castellano es la *δ*?", "la d suave de «nada»", ["la d suave de «nada»", "la d dura de «dame»", "la t de «tapa»"]),
+                    q("¿Qué sonido del castellano es la *δ*?", "la d suave de «nada»", ["la d suave de «nada»", "la d dura de «dame»", "la t de «tapa»"],
+                      why="La *δ* griega siempre es la suave, con la lengua entre los dientes. La dura de «dame» se escribe *ντ*."),
                     q("¿Cómo se lee *ψάρι* (pescado)?", "«psári»", ["«psári»", "«uári»", "«fári»"],
                       why="La *ψ* es una sola letra para dos sonidos juntos, ps: *ψάρι*, «psári»."),
                     q("¿Qué palabra es *θέατρο*?", "teatro", ["teatro", "tesoro", "tetera"],
@@ -152,7 +153,8 @@ WEEK = {
                 "tip": "Con esto hay **cinco** maneras de escribir el sonido «i» (*η, ι, υ, ει, οι*) y dos de escribir «e» (*ε, αι*). Por eso el griego es fácil de leer y más trabajoso de escribir.",
                 "more": ["Si el acento está sobre la primera letra, o la segunda lleva dos puntitos, se leen separadas: *τσάι* «tsái» (té), *Μάιος* «máios» (mayo), *μαϊμού* «maimú» (mono)."],
                 "q": [
-                    q("¿Cómo se lee *και* (y)?", "«ke»", ["«ke»", "«kai»", "«ki»"]),
+                    q("¿Cómo se lee *και* (y)?", "«ke»", ["«ke»", "«kai»", "«ki»"],
+                      why="*αι* es un solo sonido, «e»: por eso *και* es «ke», y no «kai» como está escrito."),
                     q("¿Cómo se lee *μουσική* (música)?", "«musikí»", ["«musikí»", "«mousikí»", "«misikí»"],
                       why="*ου* es un solo sonido, u, y la *η* del final suena i: «musikí»."),
                     q("¿Cuál de estas NO suena «i»?", "αι", ["αι", "ει", "οι"],
@@ -172,8 +174,10 @@ WEEK = {
                 "tip": "En la computadora podés escribir con tu teclado de siempre: cada tecla pone la letra griega de ese lugar (a → α, s → σ, d → δ, w → ς) y, para el acento, tocás *;* o la tecla de la tilde y después la vocal. El teclado en pantalla te muestra dónde está cada letra.",
                 "more": ["Las mayúsculas van como en castellano: al empezar la oración y en los nombres propios (*Ελλάδα, Μαρία*). Una palabra escrita toda en mayúsculas no lleva acento: *ΕΛΛΑΔΑ*."],
                 "q": [
-                    q("¿Cuál está bien escrita?", "φίλος", ["φίλος", "φίλοσ", "ςίλοσ"]),
-                    q("¿Qué sigma va en el hueco de *___αλάτα* (ensalada)?", "σ", ["σ", "ς", "cualquiera de las dos"]),
+                    q("¿Cuál está bien escrita?", "φίλος", ["φίλος", "φίλοσ", "ςίλοσ"],
+                      why="La *ς* va solo al final de la palabra; adentro y al principio, *σ*: *φίλος*."),
+                    q("¿Qué sigma va en el hueco de *___αλάτα* (ensalada)?", "σ", ["σ", "ς", "cualquiera de las dos"],
+                      why="Al principio va *σ*: *σαλάτα*. La *ς* se guarda para el final."),
                 ],
             },
             {
@@ -199,7 +203,8 @@ WEEK = {
                 "q": [
                     q("Entrás a una taberna a las 21 h. ¿Qué decís?", "Καλησπέρα!", ["Καλησπέρα!", "Καληνύχτα!", "Καλημέρα!"],
                       why="A la noche, al llegar, se saluda con *Καλησπέρα*; *Καληνύχτα* es para despedirse."),
-                    q("Saludás a una señora que no conocés. ¿Qué decís?", "Γεια σας!", ["Γεια σας!", "Γεια σου!", "Καληνύχτα!"]),
+                    q("Saludás a una señora que no conocés. ¿Qué decís?", "Γεια σας!", ["Γεια σας!", "Γεια σου!", "Καληνύχτα!"],
+                      why="A quien no conocés se lo trata de *σας*. *Γεια σου* es para un amigo, y *καληνύχτα*, para irse a dormir."),
                 ],
             },
             {
@@ -218,7 +223,8 @@ WEEK = {
                 "q": [
                     q("Te ofrecen más café y querés. ¿Qué decís?", "Ναι, ευχαριστώ.", ["Ναι, ευχαριστώ.", "Όχι, ευχαριστώ.", "Συγγνώμη."],
                       why="*Ναι* es «sí», aunque suene a «no»; *όχι* es «no»."),
-                    q("Te dicen *Ευχαριστώ!* ¿Qué contestás?", "Παρακαλώ!", ["Παρακαλώ!", "Ναι!", "Καληνύχτα!"]),
+                    q("Te dicen *Ευχαριστώ!* ¿Qué contestás?", "Παρακαλώ!", ["Παρακαλώ!", "Ναι!", "Καληνύχτα!"],
+                      why="*Παρακαλώ* es «por favor» y también «de nada». *Ναι* solo dice «sí»."),
                 ],
             },
             {

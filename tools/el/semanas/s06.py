@@ -135,7 +135,8 @@ WEEK = {
                       why="*εμείς* pide la forma con *-με*: *πάμε*, vamos."),
                     q("¿Cómo se dice «¿adónde vas?»?", "Πού πας;", ["Πού πας;", "Πού πάει;", "Πού είσαι;"],
                       why="«Vas» es *πας*, con *-ς*; *πάει* es «va»."),
-                    q("¿Cuál va sin acento escrito?", "πας", ["πας", "πάει", "πάμε"]),
+                    q("¿Cuál va sin acento escrito?", "πας", ["πας", "πάει", "πάμε"],
+                      why="Tiene una sola sílaba, y ésas van sin acento. *Πάει* y *πάμε* tienen dos."),
                 ],
             },
             {
@@ -160,7 +161,8 @@ WEEK = {
                 "q": [
                     q("¿Cómo se dice «en barco»?", "με το πλοίο", ["με το πλοίο", "στο πλοίο", "από το πλοίο"],
                       why="El transporte va con *με*, «con el barco»; *στο πλοίο* es estar adentro del barco."),
-                    q("*με τα πόδια* significa…", "a pie", ["a pie", "en auto", "con apuro"]),
+                    q("*με τα πόδια* significa…", "a pie", ["a pie", "en auto", "con apuro"],
+                      why="Palabra por palabra es «con los pies»: *τα πόδια*. En auto es *με το αυτοκίνητο*."),
                 ],
             },
             {

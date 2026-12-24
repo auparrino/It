@@ -57,7 +57,8 @@ WEEK = {
                       why="Le hablás a él: vocativo, *-ε* en las dos palabras."),
                     q("¿Con qué cerrás un mail formal?", "Με εκτίμηση,", ["Με εκτίμηση,", "Φιλιά,", "Τα λέμε,"],
                       why="*Φιλιά* es «besos» y *Τα λέμε*, «nos vemos»: van entre amigos."),
-                    q("En un mail, *Θέμα:* es…", "el asunto", ["el asunto", "el destinatario", "la firma"]),
+                    q("En un mail, *Θέμα:* es…", "el asunto", ["el asunto", "el destinatario", "la firma"],
+                      why="*Θέμα* es el tema: de qué se trata el mail. El que lo recibe es *ο παραλήπτης*."),
                 ],
             },
             {
@@ -138,7 +139,8 @@ WEEK = {
                 "q": [
                     q("«El certificado fue expedido ayer»: *Το πιστοποιητικό ___ χθες.*", "εκδόθηκε", ["εκδόθηκε", "εξέδωσε", "εκδίδεται"],
                       why="El certificado no expide, lo expiden: *εκδόθηκε*, y ayer ya pasó."),
-                    q("«Se brinda ayuda»:", "Παρέχεται βοήθεια.", ["Παρέχεται βοήθεια.", "Παρέχετε βοήθεια.", "Παρέχονται βοήθεια."]),
+                    q("«Se brinda ayuda»:", "Παρέχεται βοήθεια.", ["Παρέχεται βοήθεια.", "Παρέχετε βοήθεια.", "Παρέχονται βοήθεια."],
+                      why="*Παρέχεται*, con *αι*, es «se brinda». *Παρέχετε* suena igual y es «ustedes brindan»."),
                 ],
             },
             {
@@ -210,7 +212,8 @@ WEEK = {
                 "warn": "*άκυρος* no es «ilegal»: un contrato sin firma es *άκυρος* (no vale), no *παράνομος* (no está prohibido firmar mal). Y estos adjetivos concuerdan como cualquier otro: *η σύμβαση είναι άκυρη*, *το διαβατήριο είναι έγκυρο*. Con «es ilegal + verbo», neutro: *είναι παράνομο να…*.",
                 "tip": "*ά-κυρος* es «sin *κύρος*» (sin autoridad), con la *α-* que niega en «ateo», «anarquía» y «amorfo». *παρά-νομος* es lo que está «al costado de la ley», como «paranormal» está al costado de lo normal. Y *κοινοβούλιο* es *κοινός* (común) + *βουλή* (consejo): pariente de «cenobio», el convento donde se vive en común (*κοινός βίος*).",
                 "q": [
-                    q("«Nulo, que no vale» (un voto, un contrato) es…", "άκυρος", ["άκυρος", "παράνομος", "εκτελεστικός"]),
+                    q("«Nulo, que no vale» (un voto, un contrato) es…", "άκυρος", ["άκυρος", "παράνομος", "εκτελεστικός"],
+                      why="*Ά-κυρος*: sin validez. *Παράνομος* es contra la ley, y no es lo mismo."),
                     q("El poder que hace las leyes es…", "η νομοθετική εξουσία", ["η νομοθετική εξουσία", "η εκτελεστική εξουσία", "η δικαστική εξουσία"],
                       why="*νομοθετική* tiene adentro *νόμος*, la ley: la que las hace."),
                 ],
@@ -375,7 +378,7 @@ WEEK = {
             ],
             "vf": [
                 ["Το παλάτι του Όθωνα είναι σήμερα η Βουλή των Ελλήνων.", "σωστό"],
-                ["Στο δημοψήφισμα του 1974 οι περισσότεροι ψήφισαν υπέρ της βασιλείας.", "λάθος"],
+                ["Στο δημοψήφισμα του 1974 οι περισσότεροι ψήφισαν υπέρ της βασιλείας.", "λάθος", "σχεδόν το 70% των ψηφοφόρων ψήφισε κατά της βασιλείας"],
                 ["Ο Γεώργιος ο Α΄ μιλούσε καλά ελληνικά όταν έφτασε στη χώρα.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los 5 verbos en aoristo pasivo (-θηκε, -θηκαν, -τηκαν)",
@@ -436,7 +439,7 @@ WEEK = {
             ],
             "vf": [
                 ["Σύμφωνα με το άρθρο 4, οι άντρες και οι γυναίκες έχουν ίσα δικαιώματα.", "σωστό"],
-                ["Η αστυνομία μπορεί να μπει σε ένα σπίτι όποτε θέλει.", "λάθος"],
+                ["Η αστυνομία μπορεί να μπει σε ένα σπίτι όποτε θέλει.", "λάθος", "Η αστυνομία δεν μπαίνει σε ένα σπίτι όποτε θέλει, αλλά μόνο όπως ορίζει ο νόμος"],
                 ["Ο συγγραφέας του κειμένου είναι δικηγόρος.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá todas las formas de los verbos οφείλω, δικαιούμαι y υποχρεούμαι",

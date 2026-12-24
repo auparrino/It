@@ -101,8 +101,10 @@ WEEK = {
                 "warn": "El error típico es cruzar «aunque» y «aun así»: *Παρ' όλα αυτά βρέχει, θα βγω* está mal; es *Παρόλο που βρέχει, θα βγω* o *Βρέχει. Παρ' όλα αυτά, θα βγω*. Y *αντίθετα* no es «sin embargo»: no sirve para «estaba cansado; sin embargo, fue», porque ahí no hay dos cosas opuestas sino una que pasa pese a la otra: va *ωστόσο*.",
                 "tip": "*παρ' όλα αυτά* es *παρά* + *όλα αυτά*, «contra todo eso». Es el mismo *παρά* de «paradoja»: lo que va contra la opinión (*δόξα*) de todos. Se escribe también *παρόλα αυτά*, todo junto.",
                 "q": [
-                    q("«Estaba cansada. Aun así, salió.» *Ήταν κουρασμένη. ___, βγήκε.*", "Παρ' όλα αυτά", ["Παρ' όλα αυτά", "Παρόλο που", "Επιπλέον"]),
-                    q("«Aunque llovía, salimos»:", "Παρόλο που έβρεχε, βγήκαμε.", ["Παρόλο που έβρεχε, βγήκαμε.", "Παρ' όλα αυτά έβρεχε, βγήκαμε.", "Αντίθετα έβρεχε, βγήκαμε."]),
+                    q("«Estaba cansada. Aun así, salió.» *Ήταν κουρασμένη. ___, βγήκε.*", "Παρ' όλα αυτά", ["Παρ' όλα αυτά", "Παρόλο που", "Επιπλέον"],
+                      why="*Παρ' όλα αυτά* va solo, después del punto. *Παρόλο που* necesita su verbo: «aunque»."),
+                    q("«Aunque llovía, salimos»:", "Παρόλο που έβρεχε, βγήκαμε.", ["Παρόλο που έβρεχε, βγήκαμε.", "Παρ' όλα αυτά έβρεχε, βγήκαμε.", "Αντίθετα έβρεχε, βγήκαμε."],
+                      why="*Παρόλο που* trae un verbo: aunque llovía. *Παρ' όλα αυτά* va solo, entre comas."),
                     q("¿Cuál es la más formal?", "εντούτοις", ["εντούτοις", "αλλά", "όμως"],
                       why="*εντούτοις* es de lo escrito, «no obstante»; *αλλά* y *όμως* se dicen todo el día."),
                 ],
@@ -126,7 +128,8 @@ WEEK = {
                 "q": [
                     q("*Αφενός είναι φτηνό, ___ είναι κοντά.*", "αφετέρου", ["αφετέρου", "επιπλέον", "επομένως"],
                       why="*Αφενός* anuncia dos mitades, y la segunda se abre siempre con *αφετέρου*."),
-                    q("En la charla, «por un lado… por el otro» se dice más…", "από τη μία… από την άλλη", ["από τη μία… από την άλλη", "όχι μόνο… αλλά και", "ωστόσο… εντούτοις"]),
+                    q("En la charla, «por un lado… por el otro» se dice más…", "από τη μία… από την άλλη", ["από τη μία… από την άλλη", "όχι μόνο… αλλά και", "ωστόσο… εντούτοις"],
+                      why="*Από τη μία… από την άλλη* es lo mismo que *αφενός… αφετέρου*, sin la corbata."),
                 ],
             },
             {
@@ -176,7 +179,8 @@ WEEK = {
                 "warn": "Cuidado con un falso par: *το επιχείρημα* es «el argumento», pero *η επιχείρηση* es «la empresa». Y *η άποψη* no es *η όψη* (el aspecto, la cara). Los neutros en -μα hacen el plural como *το μάθημα*: *τα επιχειρήματα, τα πλεονεκτήματα, των μειονεκτημάτων*.",
                 "tip": "*τονίζω* sale de *ο τόνος*, el acento que escribís en cada palabra: recalcar es «ponerle el acento» a una idea. Y *μειονέκτημα* tiene adentro *μείον*, «menos», el signo de la resta en griego: *πέντε μείον δύο*.",
                 "q": [
-                    q("«el argumento» es…", "το επιχείρημα", ["το επιχείρημα", "η επιχείρηση", "η αντίρρηση"]),
+                    q("«el argumento» es…", "το επιχείρημα", ["το επιχείρημα", "η επιχείρηση", "η αντίρρηση"],
+                      why="*Το επιχείρημα* es la razón que das. *Η επιχείρηση* es la empresa, y *η αντίρρηση*, la objeción."),
                     q("«Rechazó la propuesta»:", "Απέρριψε την πρόταση.", ["Απέρριψε την πρόταση.", "Απορρίπτει την πρόταση.", "Απέρριψε στην πρόταση."],
                       why="El aumento va adentro, *απ-έ-ρριψε*, y lo rechazado va en acusativo, sin *σε*."),
                 ],
@@ -227,7 +231,8 @@ WEEK = {
                 "warn": "«Dudo que venga» no es *Αμφιβάλλω να έρθει*: el castellano pone subjuntivo, el griego pone *αν*: *Αμφιβάλλω αν θα έρθει*. Y fijate en el aoristo, con el aumento adentro: *αμφέβαλα*, no *αμφίβαλα*.",
                 "tip": "*αμφιβάλλω* es *αμφί* («a los dos lados», el de «anfiteatro» y «anfibio», que vive en el agua y en la tierra) + *βάλλω* («tirar»): dudar es que la cabeza tire para los dos lados. Y *προφανώς* es de la familia de *φαίνομαι* («aparecer»), como «fenómeno», lo que se muestra: lo evidente es lo que está a la vista.",
                 "q": [
-                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω να έρθει.", "Αμφιβάλλω γιατί θα έρθει."]),
+                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω να έρθει.", "Αμφιβάλλω γιατί θα έρθει."],
+                      why="*Αμφιβάλλω αν* + *θα*: la duda es una pregunta de sí o no. En castellano va un subjuntivo."),
                     q("«No dudo que tiene razón»:", "Δεν αμφιβάλλω ότι έχει δίκιο.", ["Δεν αμφιβάλλω ότι έχει δίκιο.", "Δεν αμφιβάλλω να έχει δίκιο.", "Δεν αμφιβάλλω γιατί έχει δίκιο."],
                       why="Si no dudás, lo das por cierto: *ότι*."),
                 ],
@@ -396,7 +401,7 @@ WEEK = {
             ],
             "vf": [
                 ["Στις εκλογές του 1920 ο Βενιζέλος έχασε.", "σωστό"],
-                ["Το 1917 οι Βρετανοί ανάγκασαν τον Βενιζέλο να φύγει.", "λάθος"],
+                ["Το 1917 οι Βρετανοί ανάγκασαν τον Βενιζέλο να φύγει.", "λάθος", "ανάγκασαν τον Κωνσταντίνο να φύγει από τη χώρα"],
                 ["Ο Βενιζέλος μιλούσε πολύ καλά γαλλικά.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras de la política de esta semana",
@@ -448,7 +453,7 @@ WEEK = {
             ],
             "vf": [
                 ["Στην Αυστραλία ψηφίζουν πολύ περισσότεροι πολίτες απ' ό,τι στην Ελλάδα.", "σωστό"],
-                ["Ο συγγραφέας πιστεύει ότι το πρόστιμο είναι η λύση.", "λάθος"],
+                ["Ο συγγραφέας πιστεύει ότι το πρόστιμο είναι η λύση.", "λάθος", "Κατά την άποψή μου, το πρόστιμο δεν είναι η λύση."],
                 ["Στην Αυστραλία το πρόστιμο είναι πολύ μεγάλο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los conectores de una palabra que aprendiste esta semana (como ωστόσο o επομένως)",

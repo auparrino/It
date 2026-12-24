@@ -74,10 +74,12 @@ WEEK = {
                 "warn": "La pasiva de la prensa concuerda como cualquier verbo: *αναμένονται βροχές*, no *αναμένεται βροχές*. Y el «habría renunciado» del castellano tienta con *θα*: el griego del diario dice *φέρεται να παραιτήθηκε*. Ojo también con *δισεκατομμύριο*: son mil millones, no un billón.",
                 "tip": "*η δημοσκόπηση* (la encuesta) es *δήμος* (el pueblo) + *σκοπώ* (mirar): «mirar al pueblo». *σκοπώ* está en «telescopio» y «microscopio»; *δήμος*, en «democracia» y «demografía».",
                 "q": [
-                    q("*___ βροχές στην Κρήτη.*", "Αναμένονται", ["Αναμένονται", "Αναμένεται", "Θα αναμένεται"]),
+                    q("*___ βροχές στην Κρήτη.*", "Αναμένονται", ["Αναμένονται", "Αναμένεται", "Θα αναμένεται"],
+                      why="*Βροχές* es plural: *αναμένονται*. *Αναμένεται* pediría una sola."),
                     q("«Mil empresas» es…", "χίλιες επιχειρήσεις", ["χίλιες επιχειρήσεις", "χίλιοι επιχειρήσεις", "χίλια επιχειρήσεις"],
                       why="*επιχειρήσεις* es femenino plural: *χίλιες*."),
-                    q("*Οι τιμές αυξήθηκαν* → en un titular…", "Αύξηση των τιμών", ["Αύξηση των τιμών", "Αύξηση από τις τιμές", "Αυξημένη τις τιμές"]),
+                    q("*Οι τιμές αυξήθηκαν* → en un titular…", "Αύξηση των τιμών", ["Αύξηση των τιμών", "Αύξηση από τις τιμές", "Αυξημένη τις τιμές"],
+                      why="El titular pasa el verbo a sustantivo, *αύξηση*, y lo que sube, a genitivo: *των τιμών*."),
                 ],
             },
             {
@@ -103,7 +105,8 @@ WEEK = {
                 "q": [
                     q("Para cerrar un ensayo:", "Εν κατακλείδι", ["Εν κατακλείδι", "Καταρχάς", "Αφενός"],
                       why="*Εν κατακλείδι* cierra; *Καταρχάς* abre y *Αφενός* anuncia dos mitades."),
-                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω ότι έρθει.", "Αμφιβάλλω να έρθει."]),
+                    q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω ότι έρθει.", "Αμφιβάλλω να έρθει."],
+                      why="La duda pregunta sí o no: *αν* + *θα*. *Ότι* es para lo que creés seguro."),
                     q("¿Cuál está bien escrita?", "η αλληλεγγύη", ["η αλληλεγγύη", "η αληλεγύη", "η αλληλεγύη"],
                       why="La primera *λ* es doble, como en *άλλος*, y el *-γγ-* viene de *εγγύη*, «garantía»."),
                 ],
@@ -131,7 +134,8 @@ WEEK = {
                 "q": [
                     q("«Aunque llueva mañana, salimos» es…", "Ακόμα κι αν βρέξει αύριο, θα βγούμε.", ["Ακόμα κι αν βρέξει αύριο, θα βγούμε.", "Αν και βρέχει αύριο, θα βγούμε.", "Ακόμα κι αν θα βρέξει αύριο, θα βγούμε."],
                       why="Puede pasar o no: *Ακόμα κι αν* y el tema de *θα*, sin el *θα*."),
-                    q("«Debe de haberse ido» es…", "θα πρέπει να έφυγε", ["θα πρέπει να έφυγε", "θα πρέπει να φύγει", "θα έπρεπε να φύγει"]),
+                    q("«Debe de haberse ido» es…", "θα πρέπει να έφυγε", ["θα πρέπει να έφυγε", "θα πρέπει να φύγει", "θα έπρεπε να φύγει"],
+                      why="*Έφυγε* ya pasó: «debe de haberse ido». *Να φύγει* es «va a tener que irse»."),
                 ],
             },
             {
@@ -183,8 +187,10 @@ WEEK = {
                 "warn": "*σαν* delante de un sustantivo sigue siendo «como» (*σαν παιδί*); delante de un verbo, en la lengua literaria, suele ser «cuando». Y no le preguntes a una persona *τι σημαίνετε*: a ella, *τι εννοείτε*; a la palabra, *τι σημαίνει*.",
                 "tip": "*η νοσταλγία* es griega aunque la inventó un estudiante de medicina suizo, Johannes Hofer, en 1688: *νόστος* (el regreso a casa, el de Ulises) + *άλγος* (dolor), el de «analgésico». El dolor de no poder volver.",
                 "q": [
-                    q("En un poema, *Σα βγεις…* quiere decir…", "Όταν βγεις…", ["Όταν βγεις…", "Όπως βγεις…", "Επειδή βγαίνεις…"]),
-                    q("*Τι ___ αυτή η λέξη;*", "σημαίνει", ["σημαίνει", "εννοεί", "εννοείτε"]),
+                    q("En un poema, *Σα βγεις…* quiere decir…", "Όταν βγεις…", ["Όταν βγεις…", "Όπως βγεις…", "Επειδή βγαίνεις…"],
+                      why="El *σαν* de los poemas, delante de un verbo, es «cuando»: *όταν*."),
+                    q("*Τι ___ αυτή η λέξη;*", "σημαίνει", ["σημαίνει", "εννοεί", "εννοείτε"],
+                      why="Las palabras *σημαίνουν*. *Εννοεί* es lo que quiere decir una persona."),
                 ],
             },
             {
@@ -208,7 +214,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál va en una περίληψη?", "Ο συγγραφέας τονίζει ότι η γήρανση είναι πρόκληση.", ["Ο συγγραφέας τονίζει ότι η γήρανση είναι πρόκληση.", "«Η γήρανση είναι πρόκληση», μου είπε.", "Εγώ πιστεύω ότι η γήρανση είναι πρόκληση."],
                       why="El resumen cuenta lo que dice el autor, en tercera persona y sin citas."),
-                    q("*Οι τιμές αυξήθηκαν* en estilo nominal:", "η αύξηση των τιμών", ["η αύξηση των τιμών", "η αυξημένη τιμή", "οι τιμές αύξηση"]),
+                    q("*Οι τιμές αυξήθηκαν* en estilo nominal:", "η αύξηση των τιμών", ["η αύξηση των τιμών", "η αυξημένη τιμή", "οι τιμές αύξηση"],
+                      why="El verbo pasa a sustantivo, *αύξηση*, y *οι τιμές*, a genitivo. *Αυξημένη τιμή* es un precio alto."),
                 ],
             },
             {
@@ -229,7 +236,8 @@ WEEK = {
                 "warn": "*η ακρίβεια* tiene dos sentidos: «precisión» (*μιλάει με ακρίβεια*) y «carestía» (*η ακρίβεια στα σούπερ μάρκετ*); el contexto decide. Y *ο βαθμός* es la nota de una prueba; *η βαθμολογία*, la calificación entera o el puntaje.",
                 "tip": "*το διαγώνισμα* viene de *ο αγώνας*, la competencia: de ahí «agonía» (la última lucha), «antagonista» y «protagonista», *πρώτος* + *αγωνιστής*, el que lucha primero. Esta semana, el protagonista sos vos.",
                 "q": [
-                    q("*Κατανόηση προφορικού λόγου* es…", "la comprensión oral", ["la comprensión oral", "la expresión oral", "la comprensión escrita"]),
+                    q("*Κατανόηση προφορικού λόγου* es…", "la comprensión oral", ["la comprensión oral", "la expresión oral", "la comprensión escrita"],
+                      why="*Προφορικός λόγος* es lo hablado, y *κατανόηση*, entenderlo. Lo escrito es *γραπτός*."),
                     q("La consigna del examen es…", "η εκφώνηση", ["η εκφώνηση", "η επίδοση", "η ευχέρεια"],
                       why="*εκφώνηση* es la consigna; *επίδοση* es el rendimiento y *ευχέρεια*, la fluidez."),
                 ],
@@ -391,7 +399,7 @@ WEEK = {
             ],
             "vf": [
                 ["Το 2021 οι κάτοικοι της Ελλάδας ήταν λιγότεροι από ό,τι το 2011.", "σωστό"],
-                ["Οι περισσότεροι πρόσφυγες του 2015 έμειναν στην Ελλάδα.", "λάθος"],
+                ["Οι περισσότεροι πρόσφυγες του 2015 έμειναν στην Ελλάδα.", "λάθος", "Οι περισσότεροι συνέχισαν τον δρόμο τους προς τη βόρεια Ευρώπη."],
                 ["Οι νέοι που έφυγαν στην κρίση βρήκαν αμέσως δουλειά.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los 7 sustantivos femeninos en -ση o -σεις (como η κρίση, οι κρίσεις)", "targets": ["πτώση", "γήρανση", "γεννήσεις", "εκτιμήσεις", "κρίση", "προκλήσεις", "απάντηση"]},
@@ -439,7 +447,7 @@ WEEK = {
             ],
             "vf": [
                 ["Η ευρωπαϊκή ιθαγένεια δεν αντικαθιστά την εθνική.", "σωστό"],
-                ["Οι μέτοικοι ήταν πολίτες της Αθήνας.", "λάθος"],
+                ["Οι μέτοικοι ήταν πολίτες της Αθήνας.", "λάθος", "οι μέτοικοι, δηλαδή οι ξένοι που ζούσαν και δούλευαν στην πόλη, έμεναν έξω"],
                 ["Ο Καστοριάδης έζησε πολλά χρόνια στο Παρίσι.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las 7 palabras de la familia de πόλη (πόλη, πολίτης, πολιτικός…; πολύ no es de la familia)", "targets": ["πόλη", "πολίτης", "πολίτη", "πολίτες", "πολιτικών", "πολιτικά", "μεταπολίτευση"]},
