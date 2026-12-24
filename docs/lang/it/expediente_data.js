@@ -444,7 +444,7 @@
           frag: "Benché la firma sia sua",
           why: "*Benché* lleva congiuntivo aunque el hecho sea seguro: «aunque la firma **es** suya». En castellano, «aunque sea suya» dejaría la duda." },
         { tipo: "Declaración de Ines, la secretaria",
-          text: "Le lettere erano trentacinque: ho battuto a macchina le date e le ho contate due volte. Quella di Casali non c'era più. L'avevamo restituita alla vedova in primavera, insieme agli occhiali e alla pipa. Alle dieci di sera, quando Elio è venuto a prendere la busta, l'avevo appena chiusa. Gliel'ho data, gli ho prestato l'ombrello e sono andata a dormire. Non ne vado fiera, ma dormo benissimo.",
+          text: "Le lettere erano trentacinque: ho battuto a macchina le date e ho contato i fogli due volte. Quella di Casali non c'era più. L'avevamo restituita alla vedova in primavera, insieme agli occhiali e alla pipa. Alle dieci di sera, quando Elio è venuto a prendere la busta, l'avevo appena chiusa. Gliel'ho data, gli ho prestato l'ombrello e sono andata a dormire. Non ne vado fiera, ma dormo benissimo.",
           gloss: { vedova: "viuda", "ho battuto a macchina": "escribí a máquina", restituita: "devuelto", busta: "sobre", pipa: "pipa", ombrello: "paraguas", "non ne vado fiera": "no estoy orgullosa", prestato: "prestado" },
           q: "¿Cómo estaba el sobre cuando llegó Elio?",
           o: ["Recién cerrado", "Mal cerrado"], a: 0,
