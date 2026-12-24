@@ -235,23 +235,12 @@
     return out;
   }
 
-  /* The sentence of the text that answers a question: the one that shares most
-     words with it and with its answer, or "" when none stands out. */
+  /* The piece of the text that answers a question, chosen by hand
+     (citas_data.js: { id of the text: [one per question] }).  It used to be
+     guessed by the words in common, and one in four proved nothing. */
   function evidence(ep, it) {
-    if (!ep.text || it.type === "hunt" || it.answer === NOT_SAID || it.answer === VF_OPTIONS[1]) return "";       // what is false is not written anywhere: the nearest sentence proves nothing
-    var ws = function (s) { return (String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").match(/[\p{L}\d]{3,}/gu) || []).filter(function (w) { return w.length > 3 || /\d/.test(w); }).map(function (w) { return w.slice(0, 5); }); };
-    var vf = VF_OPTIONS.indexOf(it.answer) >= 0, ans = vf ? [] : ws(it.answer), stem = ws(it.stem);
-    var best = "", bs = 0, second = 0;
-    String(ep.text).split(/\n+/).forEach(function (p) {
-      (p.match(/[^.!?;·]+(?:[.!?;·]+["»”]?|$)/g) || []).forEach(function (s) {
-        var has = {}, n = 0;
-        ws(s).forEach(function (w) { has[w] = 1; });
-        ans.forEach(function (w) { if (has[w]) { n += 2; has[w] = 0; } });
-        stem.forEach(function (w) { if (has[w]) { n += 1; has[w] = 0; } });
-        if (n > bs) { second = bs; bs = n; best = s.trim(); } else if (n > second) second = n;
-      });
-    });
-    return bs >= 2 && bs > second && best.length <= 260 ? best : "";
+    var m = /:(\d+)$/.exec(it.id || ""), c = (root.CITAS_DATA || {})[ep.id];
+    return m && c ? c[+m[1]] || "" : "";
   }
 
   function byId(id) {

@@ -1,5 +1,6 @@
 /* Fallar enseña si se dice por qué, en esa oración y no en general:
  *   - cada afirmación falsa de una lectura cita el trozo del texto que la desmiente;
+ *   - cada pregunta de comprensión, el que la contesta (citas_data.js);
  *   - cada oración de «Entender la gramática» tiene su porqué;
  *   - cada chequeo de lección, el suyo.
  *   node tools/lib/test_porque_propio.js [it|pt|de|el] */
@@ -17,6 +18,14 @@ function plano(s) { return String(s || "").replace(/\s+/g, " ").replace(/[’']/
       if (a[2]) ok(a[2].split(/\s*…\s*/).every(function (p) { return t.indexOf(plano(p)) >= 0; }), l + " " + e.id + ": «" + a[2] + "» no está así en el texto");
     });
   });
+  // the questions of comprehension: the piece of the text that answers each (citas_data.js)
+  var citas = x.CITAS_DATA || {}, vacias = 0, preg = 0;
+  x.Letture.EPISODI.concat((x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
+    var q = e.questions || [], c = citas[e.id], t = plano(e.text); if (!q.length) return;
+    ok(c && c.length === q.length, l + " " + e.id + ": " + q.length + " preguntas y " + (c || []).length + " citas (docs/lang/" + l + "/citas_data.js)");
+    (c || []).forEach(function (f, i) { preg++; if (!f) vacias++; else ok(t.indexOf(plano(f)) >= 0, l + " " + e.id + ", pregunta " + i + ": «" + f + "» no está así en el texto"); });
+  });
+  ok(vacias <= preg / 15, l + ": " + vacias + " preguntas de " + preg + " sin cita");
   ((x.LAB_DATA || {}).CAPIRE || []).forEach(function (c) { (c.items || []).forEach(function (i) {
     ok(i[3] && i[3].length <= 170, l + " «Entender» " + c.id + ": «" + i[0] + "» " + (i[3] ? "tiene un porqué de " + i[3].length + " letras" : "no tiene su porqué"));
   }); });

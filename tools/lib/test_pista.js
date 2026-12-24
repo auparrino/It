@@ -30,5 +30,19 @@ var d = pack("de"), A = ["der", "die", "das", "den", "dem"];
   ["Man darf hier nicht parkt.", ["Hier darf man nicht parken.", "Man darf hier nicht parken."], /\*parkt\*/], ["Ich weiß es nicht.", ["Hier darf man nicht parken."], null]].forEach(function (c) {
   var p = d.Devolucion.pista(c[0], c[1], A); ok(c[2] ? p && c[2].test(p.hint) : !p, c[0] + " → " + (p && p.hint));
 });
+// las mismas palabras en otro orden: esa respuesta, y no otra a la que le falta una
+ok(d.Devolucion.target("Ich glaube, dass du hast recht.", ["Ich glaube, du hast recht.", "Ich glaube, dass du recht hast."]) === "Ich glaube, dass du recht hast.", "target: las mismas palabras");
+ok(d.Devolucion.target("Gestern ich bin zum Arzt gegangen.", ["Ich bin gestern zum Arzt gegangen.", "Gestern bin ich zum Arzt gegangen."]) === "Gestern bin ich zum Arzt gegangen.", "target: la que empieza igual");
+ok(/werden/.test((d.Devolucion.pista("wurden", ["waren"], A) || {}).hint || ""), "wurden por waren: es otro verbo, no otra forma");
+ok(d.Devolucion.glosa("el (masculino); [13] la (femenino, en dativo); [24] que", 5) === "el (masculino)" && /la \(femenino/.test(d.Devolucion.glosa("el (masculino); [13] la (femenino, en dativo); [24] que", 14)), "glosa: cada cosa a su semana");
+// «Completá el ejemplo»: lo que se acepta, puesto en el hueco, da la oración («Ich trinke ___»: Tee, nunca «der Tee»)
+["de", "el"].forEach(function (code) {
+  var x = pack(code), co = pack.data(code, "course.json"); x.Drills.itemsById(co); x.Rivales.learn(co); x.Drills.vocabSession(co, co.weeks[4], x.Engine.blankSave());
+  co.weeks.forEach(function (w) { (w.vocab || []).forEach(function (v) {
+    var it = x.Drills.vocabItem(v[0], {}, true, true), art = x.LANG.rules.vocab.article;
+    if (!it || !/_{3}/.test(it.stem) || /^«/.test(it.stem) || !art.test(v[0])) return;
+    it.accept.forEach(function (a) { ok(it.stem.replace("___", a) === v[2], code + " «" + v[0] + "»: acepta «" + it.stem.replace("___", a) + "»"); });
+  }); });
+});
 console.log("la pista antes de la respuesta   controles: " + n + "   errores: " + fails);
 process.exit(fails ? 1 : 0);
