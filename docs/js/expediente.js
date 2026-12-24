@@ -59,6 +59,20 @@
     var l = c.docs.map(function (d, k) { return r.n[k] == null ? "" : '<li><button class="ex-nota" data-exd="' + k + '"' + (tap ? "" : " disabled") + "><small>" + esc(d.tipo) + "</small>" + esc(d.nota[r.n[k]]) + "</button></li>"; }).join("");
     return l ? '<ol class="ex-libreta">' + l + "</ol>" : "";
   }
+  /* The glosses as a reading wants them: by word and in small letters.  One of
+     several words («noch einmal») goes on the words of it that are nowhere
+     else in the paper, with the whole expression said. */
+  function glosas(d) {
+    var L = root.Letture, out = {}, n = {}, G = d.gloss || {}, b = function (x) { return L.bare(x); };
+    d.text.split(/\s+/).forEach(function (t) { var k = b(t); n[k] = (n[k] || 0) + 1; });
+    Object.keys(G).forEach(function (k) {
+      var ws = k.split(/\s+/).map(b).filter(Boolean);
+      if (ws.length === 1) { out[ws[0]] = G[k]; return; }
+      var solo = ws.filter(function (w) { return n[w] === 1; });
+      (solo.length ? solo : [ws.slice().sort(function (x, y) { return y.length - x.length; })[0]]).forEach(function (w) { if (!out[w]) out[w] = k + " = " + G[k]; });
+    });
+    return out;
+  }
   function head(c, sub) {
     return '<button class="btn ghost" id="exback">← ' + esc(H.back()) + "</button>" +
       '<p class="muted small pu-kick">' + esc(c.emoji) + " " + lang(c.title) + (sub ? " · " + sub : "") + "</p>";
@@ -75,7 +89,7 @@
     if (S.at === "fin") return fin(c, r);
     var k = S.at, d = c.docs[k], again = r && r.n[k] != null;
     return head(c, "papel " + (k + 1) + " de " + c.docs.length) +
-      '<div class="ex-papel"><p class="ex-tipo">' + esc(d.tipo) + "</p>" + H.renderText({ pista: 1, id: c.id + ":" + k, text: d.text, gloss: d.gloss || {}, week: c.week, hunt: { targets: [] }, questions: [] }) +
+      '<div class="ex-papel"><p class="ex-tipo">' + esc(d.tipo) + "</p>" + H.renderText({ pista: 1, id: c.id + ":" + k, text: d.text, gloss: glosas(d), week: c.week, hunt: { targets: [] }, questions: [] }) +
       '<button class="say" data-say="' + esc(d.text) + '" aria-label="Escuchar el papel">🔊</button></div>' +
       '<div class="card ex-lee"><b>' + esc(d.q) + "</b>" + (again ? '<p class="muted small">Tenías anotado: «' + esc(d.nota[r.n[k]]) + "».</p>" : "") +
       '<div class="options">' + d.o.map(function (o, i) { return '<button class="opt' + (again && r.n[k] === i ? " picked" : "") + '" data-exo="' + i + '">' + esc(o) + "</button>"; }).join("") + "</div></div>" +
@@ -156,7 +170,7 @@
     }
   }
 
-  var api = { DATA: D, byId: byId, now: now, rec: rec, malas: malas, card: card, list: list, render: render, wire: wire, init: function (h) { H = h; } };
+  var api = { DATA: D, glosas: glosas, byId: byId, now: now, rec: rec, malas: malas, card: card, list: list, render: render, wire: wire, init: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Expediente = api;
 })(typeof window !== "undefined" ? window : globalThis);

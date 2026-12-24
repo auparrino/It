@@ -28,6 +28,12 @@
   var W = ["pasiva: algo se hace", "se vuelve, llega a ser", "futuro: va a pasar"];
   var S = ["de él", "de ella", "de ellos", "de usted"];
   var D = ["el diario lo afirma", "el diario cuenta lo que dice otro"];
+  // Con personas distintas en cada oración, se contesta por el lugar.
+  var O = ["el que se nombra primero", "el que se nombra segundo"];
+  var V = ["una sola vez", "cada vez que se daba"];
+  var L = ["sí, llamó", "no llamó"];
+  var E = ["lo están haciendo", "ya está hecho", "falta hacerlo"];
+  var Q = ["lo dicen otros", "lo dice él mismo", "lo supone el que habla"];
 
   var CAPIRE = [
     { id: "objeto", week: 4, h: "¿Quién hace qué?",
@@ -137,7 +143,95 @@
               ["Das Museum wird im Mai öffnen.", D[0]], ["Das Museum werde im Mai öffnen.", D[1]],
               ["Die Stadt kann das nicht bezahlen.", D[0]], ["Die Stadt könne das nicht bezahlen.", D[1]],
               ["Der Minister soll krank sein.", D[1], 37], ["Der Sänger soll viel Geld verloren haben.", D[1], 37],
-              ["Der Sänger hat viel Geld verloren.", D[0], 37]] }
+              ["Der Sänger hat viel Geld verloren.", D[0], 37]] },
+
+    // ¿Quién a quién?, dos sets: tres de cada cuatro oraciones llevan el
+    // objeto adelante, y el sentido no ayuda (cualquiera pudo hacerlo).
+    { id: "quien-acusativo", week: 14, h: "¿Quién a quién? El que va adelante",
+      body: "En castellano, el que va adelante casi siempre es el que hace algo. En alemán no: adelante puede ir cualquiera. Mirá el masculino: ***der, ein, mein, er*** hace la acción; ***den, einen, meinen, ihn*** la recibe. Si uno de los dos es femenino o neutro, te lo dice el otro: *Den Mann hat das Kind gesucht* = el chico buscó al hombre.",
+      q: "¿Quién hace la acción?",
+      opts: O,
+      items: [["Den Lehrer fragt der Vater.", O[1]], ["Den Bruder ruft der Freund an.", O[1]],
+              ["Der Vater fragt den Lehrer.", O[0]], ["Den Vater holt der Sohn ab.", O[1]],
+              ["Meinen Vater kennt der Vermieter gut.", O[1]], ["Ihn hat der Nachbar gesehen.", O[1]],
+              ["Den Gast hat der Vermieter eingeladen.", O[1]], ["Der Nachbar hat ihn gesehen.", O[0]],
+              ["Deinen Bruder hat mein Freund besucht.", O[1]], ["Einen Lehrer hat der Mann angerufen.", O[1]],
+              ["Den Mann hat das Kind gesucht.", O[1]], ["Mein Bruder hat deinen Freund besucht.", O[0]],
+              ["Den Freund liebt die Lehrerin.", O[1]], ["Den Gast versteht der Kollege nicht.", O[1]],
+              ["Den Kollegen hat der Gast nicht verstanden.", O[1]], ["Der Vermieter hat den Gast eingeladen.", O[0]],
+              ["Unseren Lehrer kennt der Vermieter nicht.", O[1]], ["Dich hat der Nachbar gesehen.", O[1]],
+              ["Mich versteht der Vermieter nicht.", O[1]], ["Das Kind hat den Mann gesucht.", O[0]],
+              ["Den Nachbarn hört der Mann nicht.", O[1]], ["Einen Freund braucht der Lehrer jetzt.", O[1]],
+              ["Meinen Sohn hat die Lehrerin getroffen.", O[1]], ["Der Vermieter kennt meinen Vater gut.", O[0]]] },
+
+    { id: "quien-dativo", week: 18, h: "¿Quién a quién? Con dativo",
+      body: "El dativo adelante engaña más todavía: ***der*** puede ser el que hace (*der Koch*) o la que recibe (*der Köchin*). Mirá los dos: *Der Kollegin hat der Chef gratuliert* = el jefe la felicitó a ella. Recibe el que va en dativo (***dem, der*** + femenino, ***den … -n, ihm, ihr, mir, uns***); hace la acción el otro.",
+      q: "¿Quién hace la acción?",
+      opts: O,
+      items: [["Dem Nachbarn hilft der Lehrer.", O[1]], ["Der Lehrerin antwortet der Junge nicht.", O[1]],
+              ["Der Kollegin hat der Chef gratuliert.", O[1]], ["Der Lehrer hilft dem Nachbarn.", O[0]],
+              ["Dem Arzt dankt der Koch.", O[1]], ["Den Eltern hat das Kind geschrieben.", O[1]],
+              ["Ihr hat der Nachbar geholfen.", O[1]], ["Die Kollegin hat der Chefin gratuliert.", O[0]],
+              ["Ihm hat die Nachbarin ein Buch geschenkt.", O[1]], ["Meiner Schwester zeigt der Vermieter die Wohnung.", O[1]],
+              ["Dem Kind glaubt die Lehrerin nicht.", O[1]], ["Der Koch dankt den Gästen.", O[0]],
+              ["Der Ärztin hat die Frau nicht geantwortet.", O[1]], ["Uns haben die Nachbarn eine Torte gebracht.", O[1]],
+              ["Den Gästen dankt der Koch.", O[1]], ["Die Frau hat der Ärztin nicht geantwortet.", O[0]],
+              ["Deinem Bruder hat der Arzt nichts gesagt.", O[1]], ["Der Chefin bringt die Kollegin einen Kaffee.", O[1]],
+              ["Dem Vater erklärt der Sohn das Handy.", O[1]], ["Der Sohn erklärt dem Vater das Handy.", O[0]],
+              ["Einer Freundin hat die Lehrerin das Rezept gegeben.", O[1]], ["Den Freunden hat mein Bruder alles erzählt.", O[1]],
+              ["Mir widerspricht der Chef immer.", O[1]], ["Die Nachbarin hat ihm ein Buch geschenkt.", O[0]]] },
+
+    { id: "als-wenn", week: 21, h: "¿Una vez o cada vez?",
+      body: "Para el pasado hay dos «cuando»: ***als*** = pasó una sola vez (o fue una sola época); ***wenn*** = cada vez que se daba. *Als Paul anrief, war ich im Bad*: aquella vez. *Wenn Paul anrief, war ich im Bad*: siempre me agarraba ahí.",
+      q: "Lo que cuenta, ¿pasó una sola vez o se repetía?",
+      opts: V,
+      items: [["Als Paul anrief, war ich im Bad.", V[0]], ["Wenn Paul anrief, war ich im Bad.", V[1]],
+              ["Wenn ich Oma besuchte, gab es Kuchen.", V[1]], ["Als ich Oma besuchte, gab es Kuchen.", V[0]],
+              ["Als es regnete, blieben wir zu Hause.", V[0]], ["Wenn es regnete, blieben wir zu Hause.", V[1]],
+              ["Ich war nervös, wenn ich mit dem Chef sprechen musste.", V[1]], ["Ich war nervös, als ich mit dem Chef sprechen musste.", V[0]],
+              ["Wenn wir ans Meer fuhren, war ich glücklich.", V[1]], ["Als wir ans Meer fuhren, war ich glücklich.", V[0]],
+              ["Mein Vater sang, als er kochte.", V[0]], ["Mein Vater sang, wenn er kochte.", V[1]],
+              ["Als der Lehrer kam, lachten wir nicht mehr.", V[0]], ["Wenn der Lehrer kam, lachten wir nicht mehr.", V[1]],
+              ["Sie war traurig, wenn ihr Bruder nicht da war.", V[1]], ["Sie war traurig, als ihr Bruder nicht da war.", V[0]]] },
+
+    { id: "irreal-pasado", week: 30, h: "¿Anna llamó o no?",
+      body: "***hätte / wäre*** **+ participio** cuenta lo contrario de lo que pasó. Sin *nicht*, no pasó: *Wenn Anna angerufen hätte…* = no llamó. Con *nicht*, sí pasó: *Wenn Anna nicht angerufen hätte…* = llamó. Con *hatte*, *hat* o *rief*, en cambio, pasó de verdad.",
+      q: "¿Anna llamó?",
+      opts: L,
+      items: [["Wenn Anna angerufen hätte, wären wir gekommen.", L[1]], ["Wenn Anna nicht angerufen hätte, wären wir nicht gekommen.", L[0]],
+              ["Hätte Anna nicht angerufen, hätten wir den Zug verpasst.", L[0]], ["Hätte Anna angerufen, hätte ich nicht gewartet.", L[1]],
+              ["Wir gingen erst, nachdem Anna angerufen hatte.", L[0]], ["Hätte Anna doch angerufen!", L[1]],
+              ["Hätte Anna doch nicht angerufen!", L[0]], ["Ich wäre zu Hause geblieben, wenn Anna mich angerufen hätte.", L[1]],
+              ["Ich wäre zu Hause geblieben, wenn Anna mich nicht angerufen hätte.", L[0]], ["Anna hätte fast angerufen.", L[1]],
+              ["Als Anna anrief, war ich nicht da.", L[0]], ["Anna tut so, als hätte sie angerufen.", L[1]],
+              ["Ohne Annas Anruf wären wir zu spät gekommen.", L[0]], ["Ich hätte mich gefreut, wenn Anna angerufen hätte.", L[1]],
+              ["Anna hätte mich anrufen sollen.", L[1], 43], ["Anna hätte mich nicht anrufen sollen.", L[0], 43]] },
+
+    { id: "estado", week: 31, h: "¿Se hace, está hecho o falta?",
+      body: "***wird*** **+ participio** = lo están haciendo. ***ist*** **+ participio** (*ist repariert*, o *ist repariert worden*) = ya está. ***muss / soll*** **+ participio +** ***werden*** = falta hacerlo. Y ***ist … zu*** **+ infinitivo** también: *ist zu bezahlen* = hay que pagarla.",
+      q: "¿En qué anda la cosa?",
+      opts: E,
+      items: [["Das Auto wird repariert.", E[0]], ["Das Auto ist repariert.", E[1]],
+              ["Das Auto muss repariert werden.", E[2]], ["Das Auto ist repariert worden.", E[1]],
+              ["Die Rechnung ist bezahlt.", E[1]], ["Die Rechnung muss bezahlt werden.", E[2]],
+              ["Die Fenster werden geputzt.", E[0]], ["Die Fenster sind geputzt.", E[1]],
+              ["Die Fenster müssen geputzt werden.", E[2]], ["Das Zimmer wird aufgeräumt.", E[0]],
+              ["Das Zimmer ist aufgeräumt worden.", E[1]], ["Der Brief wird geschrieben.", E[0]],
+              ["Der Drucker soll ausgetauscht werden.", E[2]], ["Der Drucker wird ausgetauscht.", E[0]],
+              ["Die Rechnung ist sofort zu bezahlen.", E[2], 40], ["Der Brief ist bis Freitag zu schreiben.", E[2], 40]] },
+
+    { id: "soll-will", week: 37, h: "¿Quién lo dice?",
+      body: "Hablando de lo que es o de lo que ya pasó, el modal dice de dónde sale el dato: ***soll*** = lo dicen otros; ***will*** = lo dice él de sí mismo, y uno duda; ***muss, dürfte, könnte, kann nicht*** = lo deduce el que habla. *Er will in Paris studiert haben* = según él, estudió en París.",
+      q: "¿De dónde sale el dato?",
+      opts: Q,
+      items: [["Er soll sehr reich sein.", Q[0]], ["Er muss sehr reich sein.", Q[2]],
+              ["Er will in Paris studiert haben.", Q[1]], ["Er soll in Paris studiert haben.", Q[0]],
+              ["Er dürfte in Paris studiert haben.", Q[2]], ["Er soll den Täter gesehen haben.", Q[0]],
+              ["Er will den Täter gesehen haben.", Q[1]], ["Er muss den Täter gesehen haben.", Q[2]],
+              ["Er will von nichts gewusst haben.", Q[1]], ["Er soll von allem gewusst haben.", Q[0]],
+              ["Er kann das nicht gewesen sein.", Q[2]], ["Er will den ganzen Abend zu Hause gewesen sein.", Q[1]],
+              ["Er soll den ganzen Abend zu Hause gewesen sein.", Q[0]], ["Er könnte den Zug verpasst haben.", Q[2]],
+              ["Er will früher ein berühmter Sänger gewesen sein.", Q[1]], ["Er soll früher ein berühmter Sänger gewesen sein.", Q[0]]] }
   ];
 
   root.LAB_DATA = {

@@ -18,6 +18,12 @@ var Camino = require("../../docs/js/camino.js");
 pack.ALL.forEach(function (code) {
   var x = pack(code), E = x.Expediente, F = x.Finos, H = x.Hilo;
   ok(E && F && H, code + ": los tres módulos cargan"); if (!E || !F || !H) return;
+  // every gloss of a paper reaches a word of it
+  E.DATA.forEach(function (c) { c.docs.forEach(function (d, k) {
+    var g = E.glosas(d), ep = { id: "x", text: d.text, gloss: g }, got = {};
+    x.Letture.allTokens(ep).forEach(function (t) { var v = x.Letture.glossFor(ep, t); if (v) got[v] = 1; });
+    Object.keys(d.gloss).forEach(function (w) { ok(got[d.gloss[w]] || got[w + " = " + d.gloss[w]], code + " " + c.id + " papel " + (k + 1) + ": la glosa «" + w + "» no llega a ninguna palabra"); });
+  }); });
   // the case of the moment: the one half done goes first, the closed one never comes back by itself
   if (E.DATA.length > 1) {
     var a = E.DATA[0], b = E.DATA[1], st = { casos: {} };
