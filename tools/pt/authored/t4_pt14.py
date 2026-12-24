@@ -531,11 +531,10 @@ vo(W, None, "Tomara que o Flamengo jogue bem.", "jogue", AB,
    "*Jogue* (subjuntivo de *jogar*) tiene ó abierta; *o jogo* (el partido), ô cerrada.")
 di(W, 1, "Tomara que não chova no domingo.",
    "*Tomara que* + subjuntivo: *chova* (de *chover*).")
-tr(W, None, T_FA, "Me mareé en el barco.",
+tr(W, None, T_FA, "Me mareé en el ascensor.",
    _x(["Fiquei com tontura", "Senti tontura", "Tive tontura", "Eu fiquei com tontura", "Eu senti tontura",
-       "Eu tive tontura", "Fiquei enjoado", "Fiquei enjoada", "Eu fiquei enjoado", "Eu fiquei enjoada",
-       "Senti enjoo", "Eu senti enjoo", "Tive enjoo", "Eu tive enjoo"], [" no barco"]),
-   "El mareo es *tontura* (o *enjoo*, si es de estómago, como en un barco). «Tontería» se dice *bobagem*.")
+       "Eu tive tontura", "Fiquei tonto", "Fiquei tonta", "Eu fiquei tonto", "Eu fiquei tonta"], [" no elevador"]),
+   "El mareo es *tontura* (el de estómago, en un barco, es *enjoo*). «Tontería» se dice *bobagem*.")
 tr(W, 1, T_FA, "Espero que la comida esté exquisita.",
    _x(["Espero que a comida", "Eu espero que a comida"], [" esteja"], [" deliciosa", " gostosa", " uma delícia"]),
    "Exquisito es *delicioso* o *gostoso*; *esquisito* es raro. Y *espero que* pide subjuntivo: *esteja*.")

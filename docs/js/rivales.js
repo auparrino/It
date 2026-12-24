@@ -32,7 +32,7 @@
 (function (root) {
   "use strict";
   var LG = root.LANG || {}, RV = (LG.rules || {}).rivals || {}, DR = (LG.rules || {}).distract || {}, CR = (LG.rules || {}).conj || {};
-  var LEX = null, VERB = null, STEMS = null, SEEN = null, NOUNS = {}, KNOWN = {}, FIRST = {};
+  var MIN = {}, LEX = null, VERB = null, STEMS = null, SEEN = null, NOUNS = {}, KNOWN = {}, FIRST = {};
   var W = /[a-zà-öø-ÿ\u0370-\u03ff\u1f00-\u1fff]+'?/gi;
 
   function low(s) { return String(s == null ? "" : s).replace(/’/g, "'").toLowerCase(); }
@@ -60,7 +60,11 @@
     SEEN = course; LEX = {}; KNOWN = {};
     (course.weeks || []).forEach(function (w) { KNOWN[w.week] = w.known; });
     STEMS = null; VERB = null;
-    var add = function (s) { (low(s).match(W) || []).forEach(function (w) { LEX[w] = (LEX[w] || 0) + 1; }); };   // («vent'» is not the word «vent»)
+    MIN = {};
+    var add = function (s) {
+      (low(s).match(W) || []).forEach(function (w) { LEX[w] = (LEX[w] || 0) + 1; });
+      (String(s == null ? "" : s).match(W) || []).forEach(function (w) { if (w.charAt(0) === w.charAt(0).toLowerCase()) MIN[low(w)] = 1; });
+    };   // («vent'» is not the word «vent»)
     var bare = function (s) { return String(s || "").replace(/\*\*[^*]+\*\*/g, " ").replace(/\*/g, ""); };
     (course.items || []).forEach(function (it) { add(it.answer); (it.accept || []).forEach(add); });
     (course.weeks || []).forEach(function (w) {
@@ -202,6 +206,9 @@
     var push = function (f) {
       f = low(f).trim();
       if (/'$/.test(f) && !/'$/.test(l)) return;             // «l'» only against another elision
+      if (!RV.capitals && LEX && LEX[f] && !MIN[f] && !(VERB && VERB[f]) && !up) return;      // the Persians against «last year» (πέρσι / Πέρσες)
+      // «δωμάτιό» is only written before μου, σου…
+      if ((f.normalize("NFD").match(/\u0301/g) || []).length > 1 && (l.normalize("NFD").match(/\u0301/g) || []).length < 2) return;
       if (bothGenders(l, f, o.sentence)) return;
       if (!f || no[key(f)] || same.some(function (g) { return g.indexOf(f) >= 0; })) return;
       no[key(f)] = 1;

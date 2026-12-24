@@ -171,6 +171,8 @@
   function indefArt(word, g, plural) { return plural ? "" : g === "m" ? "ένας" : g === "f" ? "μία" : "ένα"; }
 
   // The closed words: articles, pronouns, είμαι and έχω.  A slip on them is grammar.
+  // Una palabra, dos escrituras (sin tildes y con σ por ς: orden.js)
+  var DOBLES = [["χθεσ", "χτεσ", "εχθεσ", "εχτεσ"], ["αν", "εαν"], ["επτα", "εφτα"], ["οκτω", "οχτω"], ["ντοματα", "τοματα"], ["ντοματεσ", "τοματεσ"], ["εννια", "εννεα"], ["συγγνωμη", "συγνωμη"], ["καμια", "καμμια"], ["αυγο", "αβγο"], ["αυγα", "αβγα"], ["πηγαινω", "παω"], ["πηγαινεισ", "πασ"], ["πηγαινει", "παει"], ["πηγαινουμε", "παμε"], ["πηγαινετε", "πατε"], ["πηγαινουν", "πανε", "παν"]];
   var CLOSED = {};
   ("ο η το οι τα τον την του της των τους τις ένας μία μια ένα έναν ενός μιας " +
    "εγώ εσύ αυτός αυτή αυτό εμείς εσείς αυτοί αυτές αυτά με σε μου σου μας σας " +
@@ -266,7 +268,7 @@
     if (n === 2 && g.m && ok === "mf" && /οι$/.test(eSin(noun))) return "m";
     return n === 1 ? Object.keys(g)[0] : null;
   }
-  var E_PREP = { "από": 1, "για": 1, "με": 1, "χωρίς": 1, "μέχρι": 1, "ως": 1, "προς": 1, "κατά": 1, "μετά": 1, "σαν": 1 };
+  var E_PREP = { "από": 1, "για": 1, "με": 1, "χωρίς": 1, "μέχρι": 1, "ως": 1, "προς": 1, "κατά": 1, "μετά": 1, "σαν": 1, "σε": 1 };
   // «τον Αύγουστο», «την Κυριακή»: the accusative of time, with no preposition
   var E_TIEMPO = /^(ιανουαρι|φεβρουαρι|μαρτι|απριλι|μαι|ιουνι|ιουλι|αυγουστ|σεπτεμβρι|οκτωβρι|νοεμβρι|δεκεμβρι|δευτερ|τριτη|τεταρτη|πεμπτη|παρασκευ|σαββατ|κυριακ|χειμων|καλοκαιρ|ανοιξ|φθινοπωρ|χρον|μηνα|βδομαδ|εβδομαδ|νυχτ|μερα|ημερα|ωρα|φορα|αιωνα|εποχη|βραδυ|πρωι|απογευμα|μεσημερ)/;
   function ePorque(art, g, prev, noun) {
@@ -274,16 +276,17 @@
     if (noun && /^(τον|την|τη|το|τους|τις|τα)$/.test(a) && !E_PREP[prev] && E_TIEMPO.test(eSin(noun))) return h + (/^(τον|την|τη|τους|τις)$/.test(a) ? "acusativo de tiempo: cuándo, si no es lo que recibe la acción" : "igual en nominativo y en acusativo");
     if (/^στ/.test(a)) return h + "acusativo, porque va con «σε» (" + art + " = σε + " + art.slice(1) + ")";
     if (/^(του|της|των|ενος|μιας)$/.test(a)) return h + "genitivo: de quién";
-    if (E_PREP[prev]) return h + "acusativo, porque va después de «" + prev + "»";
+    if (E_PREP[prev] && !/^(ο|η|οι|ενας)$/.test(a)) return h + "acusativo, porque va después de «" + prev + "»";   // («μετά ο Σόλων…»: ahí μετά es «después», y no manda)
     if (/^(ο|η|οι|ενας)$/.test(a)) return h + "nominativo: quién lo hace o qué es";
     if (/^(τον|την|τη|τους|τις|εναν)$/.test(a)) return h + "acusativo: lo que recibe la acción";
     return h + "igual en nominativo y en acusativo";
   }
   function eCaso(art, prev) {
     var a = eSin(art);
+    if (/^(ο|η|οι|ενας)$/.test(a)) return "nom";
     if (/^στ/.test(a) || E_PREP[prev] || /^(τον|την|τη|τους|τις|εναν)$/.test(a)) return "ak";
     if (/^(του|της|των|ενος|μιας)$/.test(a)) return "gen";
-    return /^(ο|η|οι|ενας)$/.test(a) ? "nom" : "";
+    return "";
   }
   /* Leer eligiendo (eligiendo.js): ο o τον, η o την (quién hace, quién recibe)
      y στον o στην (el género de lo que sigue). */
@@ -381,6 +384,29 @@
       }
     },
 
+    /* Lo mismo en otro orden o escrito de otra manera (orden.js).  En griego lo que se
+       sabe quién lo hace por el artículo se puede cambiar de lugar; y hay palabras con dos
+       escrituras: εφτά y επτά, χτες y χθες, la -ν que se escribe o no. */
+    orden: {
+      art: "ο η το οι τα τον την τη του της των τους τις ένας μία μια ένα έναν ενός μιας κάθε",
+      prep: "σε με από για προς χωρίς μέχρι στο στον στη στην στους στις στα του της κατά",
+      adv: "χθες χτες σήμερα αύριο τώρα πάντα συχνά εδώ εκεί ποτέ συνήθως μετά νωρίς αργά απόψε μεθαύριο μερικές ύστερα",
+      tiempo: "κάθε όλη όλο χθες αύριο σήμερα",
+      une: "δεν δε μην μη θα να ας πολύ πιο πρέπει σαν",
+      nexo: "και κι αλλά όμως ότι πως που αν όταν γιατί επειδή ή ούτε είτε να αφού ώστε μόλις όπου όπως όσο",
+      clit: "μου σου του της μας σας τους",
+      verbos: "είμαι είσαι είναι είμαστε είστε ήμουν ήσουν ήταν ήμασταν ήσασταν",
+      par: function (a, b, sig) {
+        for (var i = 0; i < DOBLES.length; i++) if (DOBLES[i].indexOf(a) >= 0 && DOBLES[i].indexOf(b) >= 0) return { nota: "" };
+        var x = a.replace(/ν$/, ""), y = b.replace(/ν$/, ""), fuerte = /^([αεηιουωκπτξψ]|γκ|μπ|ντ|τσ|τζ)/.test(sig);
+        if (x !== y || a === b || !sig) return null;
+        if (/^(τη|στη|δε|μη|αυτη)$/.test(x)) return fuerte && !/ν$/.test(a) ? { casi: true, nota: "Delante de vocal o de κ, π, τ, ξ, ψ se escribe con *-ν*." } : { nota: "La *-ν* del final se escribe delante de vocal o de κ, π, τ, ξ, ψ; delante de las demás se puede dejar." };
+        // το σταθμό: many write it; the -ν is what tells it from the neuter
+        if (/^(το|στο|ενα|αυτο)$/.test(x) && /ν$/.test(b) && !fuerte) return { casi: true, nota: "Con un masculino va con *-ν*: así no se confunde con el neutro." };
+        return null;
+      }
+    },
+
     /* La ayuda de lectura (app.js): debajo de una palabra griega, cómo
        suena, hasta la semana «until» (después el alumno ya lee solo; se
        apaga antes desde el perfil). */
@@ -465,6 +491,11 @@
     /* Distractors that test the rule, not the eye (drills.js wordVariants). */
     // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
     rivals: {
+      own: {
+        // the genitive is what is asked: not the article of the first word
+        "el15-014": ["το νοίκι το διαμέρισμα", "το νοίκι του διαμέρισμα", "του νοικιού το διαμέρισμα"],
+        "el03-014": ["η", "το"]
+      },
       gender: [["οσ", "η"], ["οσ", "α"], ["οι", "εσ"]], me: /(^|[^\u0370-\u03ff])(είμαι|είσαι|είμαστε|είστε|ήμουν|ήσουν|ήμασταν|ήσασταν|νιώθω|έγινα)([^\u0370-\u03ff]|$)/,
       endings: ["ματων", "ματοσ", "ματα", "ουμε", "ετε", "ουν", "ουσ", "ων", "οσ", "ου", "οι", "ησ", "εσ", "ασ", "αν", "εισ", "ει", "αμε", "ατε", "η", "α", "ο", "ε", "ω", "ι"],
       pairs: [["με", "χωρίς"], ["σε", "από"], ["για", "από"], ["όταν", "αν"], ["αλλά", "και"], ["που", "ότι", "πως"], ["επειδή", "παρόλο που"], ["δεν", "μην"], ["πολύ", "πολλά", "πολλοί", "πολλές"], ["πολύς", "πολλή", "πολύ"], ["ακόμα", "ήδη"], ["κάποιος", "κανένας"], ["πού", "πώς", "πότε"]],

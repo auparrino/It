@@ -1,0 +1,975 @@
+{
+"sumar": {
+"de02-016": [
+"Wir sind befreundet."
+],
+"de02-037": [
+"Wie ist dein Name?"
+],
+"de02-038": [
+"Wo kommen Sie her?",
+"Aus welchem Land kommen Sie?"
+],
+"de02-059": [
+"Wo kommt ihr her?",
+"Wo kommen Sie her?",
+"Aus welchem Land kommt ihr?"
+],
+"de03-019": [
+"Wo liegt der Schlüssel?",
+"Wo finde ich den Schlüssel?"
+],
+"de03-057": [
+"Hier liegen die Schlüssel.",
+"Die Schlüssel liegen hier."
+],
+"de03-059": [
+"Wo stehen die Stühle?"
+],
+"de04-018": [
+"Was tust du gerade?",
+"Was machst du da?"
+],
+"de04-049": [
+"Ich habe dich gern.",
+"Ich hab dich gern."
+],
+"de04-066": [
+"Ich möchte gern einen Hund.",
+"Ich möchte einen Hund haben.",
+"Ich würde gern einen Hund haben."
+],
+"de04-067": [
+"Ich besitze kein Auto."
+],
+"de04-069": [
+"Möchtest du ein Rad?",
+"Willst du ein Rad?",
+"Möchtest du ein Fahrrad haben?",
+"Hättest du gern ein Fahrrad?"
+],
+"de04-077": [
+"Den Schlüssel brauche ich nicht."
+],
+"de04-078": [
+"Das kaufe ich nicht.",
+"Ich kaufe das nicht."
+],
+"de04-092": [
+"Es ist kein Tisch, sondern ein Stuhl."
+],
+"de05-024": [
+"Das Haus wurde 1985 gebaut.",
+"Das Haus stammt aus dem Jahr 1985.",
+"Das Haus ist aus dem Jahre 1985."
+],
+"de05-038": [
+"Wie teuer ist der Kaffee?"
+],
+"de05-042": [
+"Äpfel sind billig.",
+"Äpfel sind günstig.",
+"Die Äpfel sind preiswert."
+],
+"de05-058": [
+"Ich hätte bitte gern einen Tee.",
+"Könnte ich bitte einen Tee haben?"
+],
+"de05-060": [
+"Ich nehme ein Kilo Tomaten, bitte."
+],
+"de05-062": [
+"Darf es sonst noch etwas sein?",
+"Darf es noch etwas sein?",
+"Möchten Sie noch etwas?"
+],
+"de06-018": [
+"Kannst du Deutsch sprechen?"
+],
+"de06-019": [
+"Sie liest gerade ein Buch."
+],
+"de06-038": [
+"Es ist 9:30 Uhr.",
+"Es ist halb 10."
+],
+"de06-039": [
+"Heute haben wir Freitag.",
+"Wir haben heute Freitag."
+],
+"de06-049": [
+"Heute haben wir den ersten Januar.",
+"Wir haben heute den ersten Januar.",
+"Heute haben wir den 1. Januar."
+],
+"de06-067": [
+"Heute nimmt er das Fahrrad.",
+"Er nimmt heute das Fahrrad."
+],
+"de06-080": [
+"Ich möchte gern einen Tee und ein Brötchen.",
+"Ich möchte gerne einen Tee und ein Brötchen."
+],
+"de06-082": [
+"Wo kommt Herr Müller her?",
+"Aus welchem Land kommt Herr Müller?"
+],
+"de07-023": [
+"Anna kenne ich."
+],
+"de07-039": [
+"Ich möchte gern Deutsch lernen.",
+"Ich möchte gerne Deutsch lernen."
+],
+"de07-040": [
+"Hier ist Parkverbot."
+],
+"de07-041": [
+"Es wird hier Deutsch gesprochen."
+],
+"de07-049": [
+"Den Kuchen? Den möchte ich nicht, danke.",
+"Den Kuchen? Den will ich nicht, danke.",
+"Den Kuchen? Nein danke, den möchte ich nicht."
+],
+"de07-061": [
+"Am Samstag will ich tanzen gehen.",
+"Am Samstag möchte ich tanzen gehen.",
+"Ich will am Samstag tanzen gehen.",
+"Ich möchte am Samstag tanzen gehen."
+],
+"de07-062": [
+"Kannst du heute vorbeikommen?"
+],
+"de07-063": [
+"Singen kann ich nicht."
+],
+"de07-064": [
+"Ich muss heim.",
+"Ich muss nach Hause fahren."
+],
+"de07-071": [
+"Ich komme aus Chile, aber lebe in Berlin."
+],
+"de07-072": [
+"Nimmst du Kaffee oder möchtest du einen Tee?",
+"Trinkst du Kaffee oder hättest du gern einen Tee?"
+],
+"de08-041": [
+"Es ist zehn Minuten vor neun."
+],
+"de09-014": [
+"Ruf mich doch an!",
+"Ruf mich mal an!"
+],
+"de09-035": [
+"Lass uns mit der U-Bahn fahren."
+],
+"de09-050": [
+"Entschuldigung, wo finde ich den Bahnhof?",
+"Entschuldigen Sie, wo finde ich den Bahnhof?",
+"Verzeihung, wo ist der Bahnhof?",
+"Entschuldigen Sie bitte, wo finde ich den Bahnhof?"
+],
+"de09-051": [
+"Fahren Sie an der Ampel links.",
+"Fahren Sie an der Ampel nach links.",
+"An der Ampel biegen Sie nach links ab."
+],
+"de09-052": [
+"Nehmen Sie die erste Straße auf der rechten Seite."
+],
+"de09-061": [
+"Willst du mit uns mitkommen?",
+"Möchtest du mit uns mitkommen?"
+],
+"de10-015": [
+"Wo liegt deine Tasche?"
+],
+"de10-028": [
+"Da gibt es einen Balkon."
+],
+"de10-030": [
+"Gibt es hier irgendwo einen Supermarkt?",
+"Gibt es hier in der Gegend einen Supermarkt?",
+"Gibt es einen Supermarkt in der Nähe?",
+"Gibt es hier einen Supermarkt in der Nähe?"
+],
+"de10-040": [
+"Hier ist keiner."
+],
+"de10-054": [
+"Mein Schlafzimmer ist zwar klein, aber gemütlich."
+],
+"de10-061": [
+"Den Schrank brauche ich nicht.",
+"Ich brauche den Kleiderschrank nicht.",
+"Den Kleiderschrank brauche ich nicht."
+],
+"de11-014": [
+"Was hast du am Wochenende getan?",
+"Was hast du am Wochenende so gemacht?"
+],
+"de11-030": [
+"Ich wusste es nicht.",
+"Ich habe es nicht gewusst.",
+"Das wusste er nicht.",
+"Das wusste sie nicht."
+],
+"de11-043": [
+"Am Samstag habe ich die Einkäufe gemacht.",
+"Ich habe am Samstag die Einkäufe gemacht."
+],
+"de11-044": [
+"Hast du bei Paul angerufen?"
+],
+"de11-045": [
+"Wir haben uns sehr gut amüsiert.",
+"Wir hatten eine tolle Zeit."
+],
+"de11-051": [
+"Erst habe ich viel geschlafen, dann habe ich Lisa angerufen.",
+"Zuerst habe ich lange geschlafen, dann Lisa angerufen.",
+"Zuerst habe ich viel geschlafen, dann Lisa angerufen."
+],
+"de11-060": [
+"In der Küche steht ein Tisch.",
+"In der Küche ist ein Tisch.",
+"Es steht ein Tisch in der Küche."
+],
+"de12-014": [
+"Ich bin mit der Bahn nach Berlin gefahren."
+],
+"de12-015": [
+"Was ist geschehen?",
+"Was ist denn passiert?"
+],
+"de12-031": [
+"Wo warst du denn?"
+],
+"de12-045": [
+"Voriges Jahr bin ich nach Mexiko gereist.",
+"Im letzten Jahr bin ich nach Mexiko gereist.",
+"Letztes Jahr habe ich eine Reise nach Mexiko gemacht.",
+"Letztes Jahr reiste ich nach Mexiko."
+],
+"de12-046": [
+"Gestern habe ich mich verspätet.",
+"Ich habe mich gestern verspätet."
+],
+"de12-047": [
+"Wir haben zwei Wochen am Strand verbracht.",
+"Wir haben zwei Wochen am Meer verbracht."
+],
+"de12-059": [
+"Wir kamen am zweiten August zurück.",
+"Am zweiten August kamen wir zurück.",
+"Wir sind am zweiten August zurückgekehrt."
+],
+"de12-064": [
+"Montags habe ich frei.",
+"Ich habe montags frei."
+],
+"de13-013": [
+"Meiner Mama schenke ich ein Buch."
+],
+"de13-014": [
+"Wir helfen den Jungen."
+],
+"de13-044": [
+"Zuerst helfe ich ihm, dann rufe ich ihn an."
+],
+"de13-052": [
+"Mir gehört der Koffer."
+],
+"de13-065": [
+"Dem Gast zeige ich die Stadt.",
+"Ich zeige dem Besucher die Stadt."
+],
+"de13-069": [
+"Kannst du mir deine Nummer geben?",
+"Kannst du mir deine Telefonnummer geben?"
+],
+"de13-073": [
+"Ich schenke meinem Bruder gar nichts."
+],
+"de13-083": [
+"Was ist dir denn passiert?",
+"Was ist denn mit dir passiert?",
+"Was ist mit dir geschehen?",
+"Was ist dir geschehen?"
+],
+"de14-014": [
+"Die Katze sitzt in der Küche.",
+"Die Katze befindet sich in der Küche."
+],
+"de14-016": [
+"Der Hund sitzt unter dem Tisch.",
+"Der Hund befindet sich unter dem Tisch."
+],
+"de14-030": [
+"Die Flasche stelle ich in den Kühlschrank.",
+"Ich tue die Flasche in den Kühlschrank."
+],
+"de14-031": [
+"Das Smartphone liegt auf dem Tisch."
+],
+"de14-032": [
+"Das Bild hängen wir an die Wand."
+],
+"de14-033": [
+"Tu die Flasche in den Kühlschrank!"
+],
+"de14-047": [
+"Wir sind nach Berlin gezogen.",
+"Wir ziehen nach Berlin."
+],
+"de14-048": [
+"Wohin soll ich die Kartons stellen?",
+"Wo soll ich die Kartons hinstellen?",
+"Wohin kommen die Kartons?",
+"Wohin stelle ich die Kisten?"
+],
+"de14-049": [
+"Ich legte den Teppich ins Wohnzimmer."
+],
+"de14-053": [
+"Ich finde gar nichts."
+],
+"de14-056": [
+"Den Tisch stelle ich morgen in die Küche."
+],
+"de14-064": [
+"Komm runter, ich warte hier unten auf dich.",
+"Komm runter, ich warte hier unten."
+],
+"de14-072": [
+"Gestern sind wir in den Park gegangen und haben dort Fußball gespielt.",
+"Gestern sind wir in den Park gegangen und wir haben Fußball gespielt."
+],
+"de15-015": [
+"Den grauen Pullover kaufe ich.",
+"Ich kaufe den grauen Pulli."
+],
+"de15-030": [
+"Welche Jacke magst du?"
+],
+"de15-031": [
+"Dieses Kleid kaufe ich."
+],
+"de15-035": [
+"Was suchst du für eine Jacke?",
+"Nach was für einer Jacke suchst du?"
+],
+"de15-041": [
+"Die Jacke? Die nehme ich mit."
+],
+"de15-054": [
+"Kann ich das Kleid mal anprobieren?"
+],
+"de15-056": [
+"Das weiße Hemd kaufe ich."
+],
+"de16-016": [
+"Ich bin ebenso groß wie du."
+],
+"de16-030": [
+"Ich fahre lieber mit der Bahn.",
+"Ich möchte lieber mit dem Zug fahren."
+],
+"de16-037": [
+"Ich nehme den günstigeren Pullover.",
+"Ich nehme den billigeren Pulli."
+],
+"de16-051": [
+"Im Sommer ist es wärmer als im Frühjahr."
+],
+"de16-052": [
+"Welche Jahreszeit ist deine Lieblingsjahreszeit?"
+],
+"de17-015": [
+"Tut dein Rücken weh?",
+"Hast du Schmerzen im Rücken?"
+],
+"de17-034": [
+"Ich fühle mich wohl."
+],
+"de17-035": [
+"Ich habe mir eine Erkältung geholt."
+],
+"de17-036": [
+"Ich wasche mir gerade die Hände."
+],
+"de17-039": [
+"Wir kennen uns schon seit 2010.",
+"Wir kennen uns seit dem Jahr 2010."
+],
+"de17-059": [
+"Willst du, dass ich dir einen Tee koche?",
+"Möchtest du, dass ich dir einen Tee koche?"
+],
+"de17-065": [
+"Ana sucht nach ihrem Schlüssel.",
+"Anna sucht nach ihrem Schlüssel."
+],
+"de17-069": [
+"Frierst du?"
+],
+"de17-073": [
+"Ich habe die Medizin in die Schublade gelegt."
+],
+"de17-081": [
+"Die Pillen sind in der Schublade.",
+"Die Pillen liegen in der Schublade."
+],
+"de18-013": [
+"Da ich krank bin, bleibe ich zu Hause."
+],
+"de18-014": [
+"Weil ich in Berlin wohnen will, lerne ich Deutsch.",
+"Weil ich in Berlin leben möchte, lerne ich Deutsch.",
+"Weil ich in Berlin leben will, lerne ich Deutsch.",
+"Weil ich in Berlin wohnen möchte, lerne ich Deutsch."
+],
+"de18-015": [
+"Weil der Zug Verspätung hat, komme ich zu spät.",
+"Ich komme zu spät, da der Zug Verspätung hat.",
+"Ich komme später, weil der Zug Verspätung hat.",
+"Ich verspäte mich, weil der Zug Verspätung hat."
+],
+"de18-020": [
+"Ich bin krank, daher bleibe ich zu Hause.",
+"Ich bin krank, also bleibe ich zu Hause."
+],
+"de18-040": [
+"Ich finde, dass du recht hast.",
+"Ich finde, du hast recht."
+],
+"de18-041": [
+"Meiner Meinung nach ist der Film langweilig.",
+"Ich denke, dass der Film langweilig ist.",
+"Ich denke, der Film ist langweilig.",
+"Ich halte den Film für langweilig."
+],
+"de18-057": [
+"Wenn du Zeit hast, dann komm!",
+"Falls du Zeit hast, komm vorbei!",
+"Wenn du Zeit hast, dann komm vorbei!",
+"Falls du Zeit hast, komm!"
+],
+"de18-058": [
+"Wenn ich daheim bin, rufe ich dich an."
+],
+"de18-059": [
+"Wenn schönes Wetter ist, gehen wir in den Park.",
+"Wir gehen in den Park, wenn schönes Wetter ist.",
+"Bei gutem Wetter gehen wir in den Park.",
+"Falls das Wetter schön ist, gehen wir in den Park."
+],
+"de18-066": [
+"Und du, was machst du hier?",
+"Was machst denn du hier?",
+"Was tust du hier?"
+],
+"de18-067": [
+"Kannst du mir mal eben helfen?",
+"Hilfst du mir mal kurz?"
+],
+"de19-012": [
+"Ich arbeite als Krankenschwester.",
+"Ich arbeite als Krankenpflegerin."
+],
+"de19-013": [
+"Was für einen Beruf haben Sie?"
+],
+"de19-014": [
+"Ich arbeite für eine kleine Firma.",
+"Ich arbeite in einem kleinen Unternehmen.",
+"Ich arbeite in einem kleinen Betrieb.",
+"Ich arbeite bei einem kleinen Unternehmen."
+],
+"de19-030": [
+"Das ist ein spannender Beruf.",
+"Es ist ein spannender Beruf."
+],
+"de19-033": [
+"Meine neuen Kollegen sind freundlich.",
+"Meine neuen Arbeitskollegen sind nett."
+],
+"de19-046": [
+"Wir bieten einen guten Lohn und flexible Arbeitszeiten.",
+"Wir bieten eine gute Bezahlung und flexible Arbeitszeiten.",
+"Wir bieten Ihnen ein gutes Gehalt und flexible Arbeitszeiten."
+],
+"de19-047": [
+"Morgen habe ich ein Bewerbungsgespräch.",
+"Ich habe morgen ein Bewerbungsgespräch."
+],
+"de19-069": [
+"Jeden Freitag arbeite ich von zu Hause.",
+"Jeden Freitag arbeite ich von zu Hause aus.",
+"Freitags arbeite ich zu Hause."
+],
+"de19-077": [
+"Ich verdiene weniger Geld als meine Schwester."
+],
+"de19-078": [
+"Ich muss morgen in der Firma anrufen.",
+"Morgen muss ich in der Firma anrufen."
+],
+"de20-015": [
+"Lass uns durch den Park gehen.",
+"Wir laufen durch den Park."
+],
+"de20-030": [
+"Ich gehe zum Postamt.",
+"Ich fahre zur Post."
+],
+"de20-032": [
+"Ich gehe jetzt nach Hause."
+],
+"de20-033": [
+"Nach der Arbeit fahre ich zur Bank.",
+"Ich fahre nach der Arbeit zur Bank."
+],
+"de20-045": [
+"Ich möchte dieses Paket nach Deutschland verschicken."
+],
+"de20-046": [
+"Seit wann wartest du schon?"
+],
+"de20-062": [
+"Dieses Geschenk ist von meiner Oma und ist für dich.",
+"Dieses Geschenk kommt von meiner Oma und ist für dich."
+],
+"de20-070": [
+"Ich komme vom Arzt und gehe jetzt zu meiner Oma."
+],
+"de20-072": [
+"Ich gehe für zwei Wochen nach Chile.",
+"Ich gehe zwei Wochen nach Chile."
+],
+"de20-073": [
+"Ich bin in drei Tagen wieder da.",
+"In drei Tagen bin ich wieder da.",
+"Ich kehre in drei Tagen zurück."
+],
+"de20-074": [
+"Von Montag an arbeite ich hier."
+],
+"de20-087": [
+"Weil ich keine Zeit habe, kann ich nicht zur Bank gehen.",
+"Ich kann nicht zur Bank gehen, da ich keine Zeit habe."
+],
+"de21-013": [
+"Ich habe nicht schlafen können."
+],
+"de21-014": [
+"Als ich klein war, wollte ich Pilot werden.",
+"Als ich ein Kind war, wollte ich Pilot werden.",
+"Als Kind wollte er Pilot werden."
+],
+"de21-030": [
+"Es gab nur ein Kino in unserem Dorf.",
+"In unserem Ort gab es nur ein Kino.",
+"In unserem Dorf hat es nur ein Kino gegeben."
+],
+"de21-057": [
+"Als ich ein Kind war, habe ich in Mendoza gewohnt.",
+"Als er klein war, wohnte er in Mendoza.",
+"Als er klein war, lebte er in Mendoza."
+],
+"de21-058": [
+"Jedes Mal, wenn es regnete, haben wir drinnen gespielt.",
+"Immer wenn es regnete, spielten wir im Haus."
+],
+"de21-059": [
+"Früher gab es noch keine Handys.",
+"Es gab früher noch keine Handys.",
+"Früher hat es keine Handys gegeben."
+],
+"de21-073": [
+"Es war kalt, doch wir spielten trotzdem draußen."
+],
+"de21-077": [
+"Hier wohne ich nicht mehr.",
+"Hier lebe ich nicht mehr."
+],
+"de21-092": [
+"Ich wohne schon seit 2020 in Deutschland.",
+"Ich lebe schon seit 2020 in Deutschland."
+],
+"de21-095": [
+"Früher war der Ort ruhiger als heute.",
+"Früher war es im Dorf ruhiger als heute."
+],
+"de22-018": [
+"Mich interessiert die Politik.",
+"Die Politik interessiert mich.",
+"Ich bin an Politik interessiert."
+],
+"de22-021": [
+"Kennengelernt haben wir uns 2015."
+],
+"de22-034": [
+"Worauf wartest du denn?"
+],
+"de22-035": [
+"Mit wem sprichst du gerade?",
+"Mit wem redest du gerade?",
+"Mit wem unterhältst du dich?"
+],
+"de22-036": [
+"Worum geht es denn?"
+],
+"de22-053": [
+"Ich chatte gerade mit meiner Schwester."
+],
+"de22-058": [
+"Ich halte es für wichtig, dass alle mitmachen.",
+"Ich finde es wichtig, dass jeder mitmacht.",
+"Ich finde, es ist wichtig, dass alle mitmachen."
+],
+"de22-064": [
+"Ich habe die Arbeit noch nicht abgeschlossen."
+],
+"de22-074": [
+"Ich warte schon seit einer Woche auf deine Antwort.",
+"Schon seit einer Woche warte ich auf deine Antwort.",
+"Ich warte seit einer Woche auf eine Antwort von dir."
+],
+"de23-013": [
+"Es wird Regen geben."
+],
+"de23-046": [
+"Ich schreibe mir das auf, um es nicht zu vergessen.",
+"Ich notiere es mir, um es nicht zu vergessen.",
+"Ich notiere es, damit ich es nicht vergesse."
+],
+"de23-047": [
+"Ich habe mir vorgenommen, jeden Tag etwas zu lesen."
+],
+"de23-055": [
+"Ich kann mir seine Telefonnummer nicht merken.",
+"An seine Nummer kann ich mich nicht erinnern.",
+"Ich kann mich an seine Nummer nicht erinnern."
+],
+"de23-056": [
+"Stell dir vor, ich ziehe nach Berlin um!",
+"Stell dir mal vor, ich ziehe nach Berlin!"
+],
+"de23-063": [
+"Ich hoffe, dass mich meine Schwester besuchen kommt.",
+"Ich hoffe, dass meine Schwester mich besuchen wird.",
+"Ich hoffe, dass meine Schwester zu Besuch kommt."
+],
+"de23-073": [
+"Ich besuche den Kurs ohne meinen Freund."
+],
+"de24-013": [
+"Dies ist das Buch, das ich lese."
+],
+"de24-015": [
+"Der Kaffee, den ich gerade trinke, ist sehr stark."
+],
+"de24-028": [
+"Dies ist der Freund, mit dem ich gereist bin.",
+"Das ist der Freund, mit dem ich die Reise gemacht habe."
+],
+"de24-029": [
+"Das Unternehmen, in dem ich arbeite, ist groß.",
+"Das Unternehmen, bei dem ich arbeite, ist groß."
+],
+"de24-048": [
+"Das ist alles, was ich besitze."
+],
+"de24-056": [
+"Ich reise für drei Wochen nach Italien.",
+"Ich gehe für drei Wochen nach Italien."
+],
+"de25-013": [
+"Ich würde gern eine Reise machen.",
+"Ich würde gerne eine Reise machen."
+],
+"de25-014": [
+"Das wäre fantastisch.",
+"Das wäre prima.",
+"Das wäre wunderbar."
+],
+"de25-027": [
+"Wenn ich reich wäre, dann würde ich reisen.",
+"Wenn ich reich wäre, würde ich verreisen.",
+"Wenn er reich wäre, würde er reisen."
+],
+"de25-028": [
+"Wenn ich Zeit hätte, dann würde ich dich besuchen.",
+"Wenn ich Zeit hätte, würde ich dich besuchen kommen.",
+"Wenn er Zeit hätte, würde er dich besuchen.",
+"Wenn sie Zeit hätte, würde sie dich besuchen."
+],
+"de25-029": [
+"Wäre es doch nicht so kalt!",
+"Wäre es nur nicht so kalt!",
+"Wenn es bloß nicht so kalt wäre!"
+],
+"de25-035": [
+"Ruf mich an, wenn du das Haus nicht finden kannst.",
+"Wenn du das Haus nicht finden kannst, ruf mich an."
+],
+"de25-037": [
+"Falls es regnen sollte, nimm einen Schirm mit.",
+"Nimm einen Schirm mit, falls es regnen sollte.",
+"Nimm einen Schirm mit, für den Fall, dass es regnet.",
+"Nimm einen Regenschirm mit, falls es regnen sollte."
+],
+"de25-051": [
+"Könnten Sie das bitte noch einmal wiederholen?",
+"Könnten Sie das wiederholen, bitte?",
+"Könnten Sie es bitte noch einmal sagen?"
+],
+"de25-052": [
+"Wenn ich an deiner Stelle wäre, würde ich das nicht kaufen.",
+"An deiner Stelle würde ich ihn nicht kaufen.",
+"Ich an deiner Stelle würde es nicht kaufen."
+],
+"de25-058": [
+"Könntest du es mir per E-Mail senden?",
+"Könntest du es mir per Mail senden?",
+"Kannst du es mir per E-Mail schicken?",
+"Kannst du mir das per Mail schicken?"
+],
+"de25-061": [
+"Hätte ich Geld, würde ich mir ein anderes Auto kaufen. Aber ich habe kein Geld mehr.",
+"Hätte ich Geld, würde ich mir noch ein Auto kaufen. Aber ich habe kein Geld mehr."
+],
+"de25-068": [
+"Ich arbeite jeden Samstag, um reisen zu können.",
+"Um reisen zu können, arbeite ich samstags."
+],
+"de26-013": [
+"das Auto von meinem Papa",
+"das Auto meines Papas",
+"der Wagen meines Vaters"
+],
+"de26-017": [
+"Wessen Handy ist das hier?"
+],
+"de26-028": [
+"Der Mann, dessen Auto kaputt ist, wohnt gleich nebenan.",
+"Der Mann, dessen Wagen kaputt ist, wohnt nebenan."
+],
+"de26-042": [
+"Aufgrund des Streiks kommt der Zug nicht.",
+"Aufgrund des Streiks fährt der Zug nicht."
+],
+"de26-043": [
+"Trotz des Regens haben wir einen Spaziergang gemacht.",
+"Wir haben trotz des Regens einen Spaziergang gemacht.",
+"Trotz des Regens machten wir einen Spaziergang."
+],
+"de26-044": [
+"Ich las während der Reise ein Buch."
+],
+"de26-056": [
+"Wissen Sie, wann der Zug losfährt?",
+"Wissen Sie, um welche Uhrzeit der Zug abfährt?",
+"Wissen Sie, um wie viel Uhr der Zug losfährt?"
+],
+"de26-057": [
+"Ich weiß nicht, ob er kommen wird.",
+"Ich weiß nicht, ob sie kommen wird."
+],
+"de26-058": [
+"Könnten Sie mir sagen, wo sich Gleis 3 befindet?",
+"Könnten Sie mir sagen, wo ich Gleis 3 finde?",
+"Könnten Sie mir bitte sagen, wo ich Gleis 3 finde?",
+"Könnten Sie mir sagen, wo Bahnsteig 3 ist?"
+],
+"de26-061": [
+"Wissen Sie, um welche Uhrzeit die Bank öffnet?"
+],
+"de26-065": [
+"Ich wüsste gern, ob das Hotel WLAN hat.",
+"Ich wüsste gerne, ob das Hotel WLAN hat.",
+"Ich wüsste gern, ob es im Hotel WLAN gibt."
+],
+"de26-067": [
+"Das Hotel, in dem wir übernachteten, war sehr teuer."
+],
+"de26-070": [
+"Ab der nächsten Woche habe ich Urlaub.",
+"Ab kommender Woche habe ich Urlaub.",
+"Ab der kommenden Woche habe ich Urlaub."
+],
+"de26-081": [
+"Ich gehe zum Schalter, um Informationen zu bekommen.",
+"Ich gehe zum Schalter, um nach Informationen zu fragen.",
+"Ich gehe zum Schalter, um um Informationen zu bitten."
+],
+"de27-013": [
+"Man recycelt hier Glas.",
+"Es wird hier Glas recycelt."
+],
+"de27-031": [
+"Die Fabrik wurde 1990 errichtet.",
+"Die Fabrik wurde 1990 erbaut."
+],
+"de27-032": [
+"Der Park wurde von den Nachbarn gesäubert.",
+"Der Park wurde von den Anwohnern gereinigt."
+],
+"de27-045": [
+"Man raucht hier nicht.",
+"Hier ist das Rauchen verboten."
+],
+"de27-046": [
+"Als Erstes werden die Flaschen gewaschen.",
+"Erst werden die Flaschen gewaschen.",
+"Zuerst werden die Flaschen gespült.",
+"Zunächst werden die Flaschen gewaschen."
+],
+"de27-047": [
+"Auf der Feier wird getanzt.",
+"Man tanzt auf der Party."
+],
+"de27-053": [
+"Ich habe mir das Haar schneiden lassen."
+],
+"de27-054": [
+"Das Auto haben wir reparieren lassen.",
+"Wir haben den Wagen reparieren lassen."
+],
+"de27-055": [
+"Lass mich doch in Ruhe!"
+],
+"de28-012": [
+"Er hatte schon gegessen.",
+"Sie hatte schon gegessen."
+],
+"de28-013": [
+"Als wir kamen, war der Zug schon abgefahren.",
+"Als wir ankamen, war der Zug schon losgefahren.",
+"Als wir ankamen, war der Zug schon weggefahren."
+],
+"de28-027": [
+"Wir sind in den Park gegangen, nachdem wir gegessen hatten.",
+"Wir sind nach dem Essen in den Park gegangen.",
+"Wir gingen nach dem Essen in den Park."
+],
+"de28-028": [
+"Bevor ich losgehe, rufe ich dich an.",
+"Bevor ich weggehe, rufe ich dich an.",
+"Ich rufe dich an, bevor ich losgehe.",
+"Bevor ich fahre, rufe ich dich an."
+],
+"de28-043": [
+"Warte, bis ich zurückkehre."
+],
+"de28-070": [
+"Die Freunde, mit denen er verreist ist, kamen aus Chile."
+],
+"de28-080": [
+"Das Buch wurde im Jahre 1950 geschrieben.",
+"Das Buch wurde 1950 verfasst."
+],
+"de29-012": [
+"Entweder studiere ich Medizin oder ich mache eine Berufsausbildung."
+],
+"de29-013": [
+"Ich habe weder Geld noch Zeit."
+],
+"de29-027": [
+"Er kann sowohl Englisch als auch Französisch."
+],
+"de29-046": [
+"Sie hat nicht nur bestanden, sondern auch eine gute Note erhalten."
+],
+"de29-060": [
+"Aufgrund des Regens konnte er nicht kommen."
+],
+"de30-027": [
+"Wenn er das gewusst hätte, wäre er gekommen.",
+"Wenn sie das gewusst hätte, wäre sie gekommen."
+],
+"de30-028": [
+"Hätte ich doch nur mehr gelernt!",
+"Hätte ich doch bloß mehr gelernt!",
+"Wenn ich doch nur mehr gelernt hätte!",
+"Wenn ich doch bloß mehr gelernt hätte!"
+],
+"de30-035": [
+"Wenn ich Zeit gehabt hätte, dann hätte ich dich angerufen.",
+"Hätte er Zeit gehabt, hätte er dich angerufen."
+],
+"de30-064": [
+"Ich spare, um verreisen zu können.",
+"Ich spare, um eine Reise machen zu können."
+],
+"de31-013": [
+"Hier ist Parkverbot."
+],
+"de31-028": [
+"Wurde die Rechnung schon beglichen?",
+"Ist die Rechnung schon beglichen worden?"
+],
+"de31-041": [
+"Das Büro hat zu."
+],
+"de31-042": [
+"Kann das bis Freitag gemacht werden?",
+"Kann das bis Freitag abgeschlossen werden?"
+],
+"de31-043": [
+"Der Wasserhahn ist nicht dicht."
+],
+"de31-049": [
+"Auf mich brauchst du nicht zu warten.",
+"Auf mich musst du nicht warten."
+],
+"de32-014": [
+"Wir müssen eine Entscheidung fällen."
+],
+"de32-015": [
+"Darf ich Ihnen eine Frage stellen?",
+"Darf ich dir eine Frage stellen?",
+"Kann ich Ihnen eine Frage stellen?",
+"Kann ich dir eine Frage stellen?"
+],
+"de32-030": [
+"Sag mir Bescheid, bitte.",
+"Gib mir Bescheid, bitte.",
+"Sag bitte Bescheid."
+],
+"de32-031": [
+"Der Besprechungsraum steht Ihnen zur Verfügung."
+],
+"de32-046": [
+"Das Direktorium hat einen Beschluss gefasst."
+],
+"de32-047": [
+"Wir sind uns einig geworden.",
+"Wir kamen zu einer Einigung."
+],
+"de32-048": [
+"Die Firma stellt uns ein Notebook zur Verfügung."
+],
+"de32-059": [
+"Ich schickte das Protokoll dem Chef, nachdem ich es geschrieben hatte.",
+"Ich habe das Protokoll dem Chef geschickt, nachdem ich es geschrieben hatte."
+]
+},
+"quitar": {
+"de28-063": [
+"Als sie "
+],
+"de26-028": [
+"nebenan bei uns"
+],
+"de14-064": [
+"auf dich unten"
+],
+"de22-063": [
+"hat sich in Ana"
+]
+}
+}

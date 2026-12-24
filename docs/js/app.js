@@ -925,7 +925,7 @@
         if (j != null && repLeer.done[j] == null)
           return '<span class="w ' + (repLeer.targets[j].gram ? "rlg" : "mcg") + '" data-rl="' + j + '" role="button" tabindex="0">' + esc(t) + "</span>";
         if (j != null) glossIndex[i] = repLeer.targets[j].gram ? Letture.bare(t) + " — " + plain(repLeer.targets[j].gram.x) : repLeer.targets[j].w + " — " + repLeer.targets[j].es;
-        else if (g) glossIndex[i] = Letture.bare(t) + " — " + g;
+        else if (g) glossIndex[i] = Letture.visto(t) + " — " + g;
         else return '<span class="w">' + esc(t) + "</span>";
         return '<span class="w gl' + (j != null ? repLeer.done[j] ? " rlok" : " rlno" : "") + '" data-gl="' + i + '" role="button" tabindex="0">' + esc(t) + "</span>";
       }).join(" ") + "</p>";
@@ -2074,11 +2074,11 @@
           }
           var g = Letture.glossFor(ep, t);
           if (g && mc[i]) {
-            glossIndex[i] = Letture.bare(t) + " — " + g;
+            glossIndex[i] = Letture.visto(t) + " — " + g;
             return '<span class="w mcg' + (isForm(t) ? " form" : "") + '" data-k="' + i + '" data-mc="' + i + '" role="button" tabindex="0">' + esc(t) + "</span>";
           }
           if (g) {
-            glossIndex[i] = Letture.bare(t) + " — " + g;
+            glossIndex[i] = Letture.visto(t) + " — " + g;
             return '<span class="w gl' + (isForm(t) ? " form" : "") + '" data-k="' + i + '" data-gl="' + i + '" role="button" tabindex="0">' + esc(t) + "</span>";
           }
           return '<span class="w' + (isForm(t) ? " form" : "") + '" data-k="' + i + '">' + esc(t) + "</span>";
@@ -2228,7 +2228,7 @@
     return String(s).split(/(\s+)/).map(function (t) {
       var g = /\S/.test(t) && Letture.glossFor(ep, t);
       if (!g) return esc(t);
-      stemGloss.push(Letture.bare(t) + " — " + g);
+      stemGloss.push(Letture.visto(t) + " — " + g);
       return '<span class="w gl new" data-sg="' + (stemGloss.length - 1) + '">' + esc(t) + "</span>";
     }).join("");
   }
@@ -4287,6 +4287,13 @@
         settle("sbagliato", given, mioSheet(it, given));
         return;
       }
+      // not foreseen, and nothing of the grammar to say against it: the app does not know, and says so
+      if (J.duda && round.kind !== "boss" && round.kind !== "esame" && !it.trap) {
+        if (round.tried && String(given).trim() === round.lastGiven) { settle("quasi", given, dudaHtml(), { label: "🤔 Distinta de la mía", duda: true }); return; }
+        round.tried = true; round.lastGiven = String(given).trim(); round.promptAt = Date.now(); round.firstCat = ""; round.firstDiag = null;
+        showPrompt({ hint: "Puede que valga igual: lo distinto está marcado.", given: (J.pista || d).given || [], fixed: [] }, "🤔 No la tengo anotada", { duda: function () { settle("quasi", given, dudaHtml(), { label: "🤔 Distinta de la mía", duda: true }); } });
+        return;
+      }
       if (verdict === "sbagliato" && !round.tried && round.kind !== "boss" && round.kind !== "esame" && d.hint && d.cat !== "vuoto") {
         round.tried = true;
         round.lastGiven = String(given).trim();
@@ -4308,7 +4315,7 @@
       }
       if (!round.tried && d.cat && !it.mio) recordError(d, given, { registro: reg });
       // right but for a slip: what differed, without the list of the other categories
-      settle(verdict, given, d.cat ? diagHtml(d, true, verdict !== "sbagliato") : "");
+      settle(verdict, given, d.cat || d.nuevo && d.explain ? diagHtml(d, true, verdict !== "sbagliato") : "");
     }
   }
 
@@ -4442,31 +4449,52 @@
      state.fbFull: always the long one, chosen here or in the profile. */
   // word: what was chosen; the sentence that speaks of it goes too («Los euros van
   // primero… *Euro* no lleva -s»: the second one is the one that explains it).
-  function firstSentence(el, word) {
-    if (!el || !document.createTreeWalker) return null;
-    var full = el.textContent, re = /[.!?…]["»”)]*(?=\s+["«¿¡(“]?[A-ZÁÉÍÓÚÑÀ-ÝΑ-ΩΆ-Ώ])/g, m, cuts = [];
-    // not the dot of a date or of an abbreviation (am 15. Juli, m. E.), nor inside a parenthesis or a quotation
-    while ((m = re.exec(full))) {
-      var head = full.slice(0, m.index), con = head + m[0];
-      if (m.index < 18 && !cuts.length || /(^|[\s(])(\d+|[A-Za-zÀ-ÿ]|bzw|usw|Nr|Dr|Sr|Sra|ej|etc)$/.test(head) || head.split("(").length > con.split(")").length || head.split("«").length > con.split("»").length) continue;
-      cuts.push(m.index + m[0].length);
-    }
-    cuts.push(full.length);
-    var end = cuts[0], solo = word && String(word).trim();
-    if (solo && cuts.length > 1 && !DV.hasWord(full.slice(0, end), solo)) {
-      for (var c = 1; c < cuts.length; c++) if (DV.hasWord(full.slice(cuts[c - 1], cuts[c]), solo)) { end = c === 1 || cuts[c] <= 200 ? cuts[c] : end; break; }
-    }
-    var w = document.createTreeWalker(el, 4), node, seen = 0, r = document.createRange();
+  // The part of an element between two letters of its text, with its bold and its colors.
+  function trozo(el, de, a) {
+    var w = document.createTreeWalker(el, 4), node, seen = 0, r = document.createRange(), ini = false;
     r.setStart(el, 0); r.setEnd(el, el.childNodes.length);
     while ((node = w.nextNode())) {
-      if (seen + node.length >= end) { r.setEnd(node, end - seen); break; }
+      if (!ini && seen + node.length > de) { r.setStart(node, de - seen); ini = true; }
+      if (seen + node.length >= a) { r.setEnd(node, a - seen); break; }
       seen += node.length;
     }
     var p = document.createElement("p");
     p.className = "fb-why";
     p.appendChild(r.cloneContents());
     p.querySelectorAll("[id]").forEach(function (x) { x.removeAttribute("id"); });
-    return p.textContent.trim() ? { el: p, cut: end < full.trim().length } : null;
+    // on its own, «Y no hay *από*» begins without the «Y»
+    var f0 = de && p.firstChild; if (f0 && f0.nodeType === 3) f0.textContent = f0.textContent.replace(/^\s*(?:Y|Pero|Además,)\s+([«¿¡(]*)(\p{L})/u, function (m, a, b) { return a + b.toUpperCase(); });
+    return p.textContent.trim() ? p : null;
+  }
+  // The sentence of a note that answers what was done (hoja.js): { el, cut, nivel } or null
+  function fraseDe(el, mal, bien) {
+    if (!el || !document.createTreeWalker) return null;
+    var t = el.textContent, ini = el.firstChild, rot = ini && ini.nodeType === 1 && /^(B|STRONG)$/.test(ini.nodeName) ? ini.textContent.length : 0;
+    var f = Hoja.elige(t, mal, bien, rot), p = f.a > f.de ? trozo(el, f.de, f.a) : null;
+    return p && { el: p, cut: f.mas, nivel: f.nivel };
+  }
+  function solEs(it) { return it.dir === "it-es" || spanishText(it.answer); }
+  /* Tu respuesta, debajo de la buena: entera, con lo que cambia marcado.  Una
+     opción en castellano no se tacha palabra por palabra: se dice cuál fue. */
+  function miaHtml(it, given, dif) {
+    var frase = dif.a.length > 1, llana = frase && (solEs(it) || asksMeaning(it) || dif.mal.length > 4);
+    return '<p class="mia"><span class="mia-k">' + (it.options ? "Elegiste" : "Pusiste") + "</span> " + (llana ? esc(given) : dif.a.map(function (t) { return t.x ? '<b class="bad">' + esc(t.w) + "</b>" : esc(t.w); }).join(" ")) + "</p>";
+  }
+  // The words that change, marked in the right answer too (it keeps its words to tap and its colors).
+  function marcaSol(sol, bien) {
+    if (!bien.length || bien.length > 4) return;
+    var faltan = bien.map(function (w) { return Engine.normalise(w); }), w = document.createTreeWalker(sol, 4), nodos = [], n;
+    while ((n = w.nextNode())) nodos.push(n);
+    nodos.forEach(function (n) {
+      var out = document.createDocumentFragment(), algo = false;
+      n.textContent.split(/(\s+)/).forEach(function (t) {
+        var k = t.trim() ? faltan.indexOf(Engine.normalise(t)) : -1;
+        if (k < 0) return void out.appendChild(document.createTextNode(t));
+        faltan.splice(k, 1); algo = true;
+        var m = document.createElement("mark"); m.className = "fix"; m.textContent = t; out.appendChild(m);
+      });
+      if (algo) n.parentNode.replaceChild(out, n);
+    });
   }
   function condense(q, given) {
     var box = $("#fb .feedback"), row = box && box.querySelector(":scope > .row");
@@ -4482,29 +4510,32 @@
     if (state.fbFull) { row.parentNode.insertBefore(link, row.nextSibling); return; }
     var rest = document.createElement("div"), sol = box.querySelector(":scope > .sol");
     rest.className = "fb-rest"; rest.id = "fbrest"; rest.hidden = true;
-    // the why: of the mistake when there is one, else of the exercise
-    var src = (q < 2 && box.querySelector(".diag:not(.far) p")) || box.querySelector(".note:not(.gen-note)") || box.querySelector(".diag p");
-    // the gender was the mistake: that, and not the rule of the exercise
-    var gen = q < 2 && box.querySelector(".gen-note"), it = currentItem(), what = q < 2 && it && (it.options || it.type === "tiles") ? DV.distinto(given, it.answer) : "";
-    var why = firstSentence(gen || src, what), diff = q < 2 ? box.querySelector(".diff") : null;
-    // a translation turned into one gap keeps the note of the whole sentence: if it speaks of
-    // something else, what the option was (.quees) says more
-    if (why && !gen && it && it.recog && it.orig === "translate" && diff && diff.querySelector(".quees") && !DV.hasWord(it.note, what) && !DV.hasWord(it.note, it.answer)) why = null;
+    /* What it says: first what is wrong in the answer given.  The sentence of the note that names it;
+       if there is none, what the diagnosis or the dictionary say of it, and the sentence of what was asked. */
+    var it = currentItem(), sinDiff = it && (it.src === "lettura" || it.type === "hunt" || it.type === "scopri"), eleccion = it && it.options;
+    var dif = q < 2 && it && String(given || "").trim() && !sinDiff ? Hoja.compara(given, (sol && it.type !== "listen" && !solEs(it) && !eleccion ? sol.textContent : "") || it.answer) : null;
+    var mal = dif ? dif.mal : [], bien = dif ? dif.bien : q < 2 && it ? [it.answer] : [];
+    var gen = q < 2 && box.querySelector(".gen-note"), nota = box.querySelector(".note:not(.gen-note):not(.slip):not(.also)"), dg = q < 2 && box.querySelector(".diag:not(.far):not(.selfrepair) p:not(.capa)");
+    var quees = q < 2 && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg ? fraseDe(dg, mal, bien) : null, por = [];
+    if (w1 && w1.nivel === 3 || !dg && !quees) por = [w1];
+    else {
+      if (w2) por.push(w2); else if (quees) por.push({ el: trozo(quees, 0, quees.textContent.length) });
+      // a translation turned into one gap keeps the note of the whole sentence: if it speaks of something else, not here
+      if (w1 && (w1.nivel === 2 || !(it && it.recog && it.orig === "translate")) && !(w2 && w2.el.textContent.length > 120)) por.push(w1);
+    }
+    por = por.filter(function (x) { return x && x.el; });
     [].slice.call(box.children).forEach(function (el) {
-      if (el === row || el === sol || el.classList.contains("verdict") || /^(aiexpout|claimout)$/.test(el.id)) return;
+      if (el === row || el === sol || el.classList.contains("verdict") || el.classList.contains("mia") || /^(aiexpout|claimout)$/.test(el.id)) return;
       rest.appendChild(el);
     });
     var short = document.createElement("div");
     short.className = "fb-short";
-    if (diff) {
-      // only what you wrote: the right form is already above
-      var mine = diff.cloneNode(true), br = mine.querySelector("br");
-      while (br && br.nextSibling) mine.removeChild(br.nextSibling);
-      if (br) mine.removeChild(br);
-      short.appendChild(mine);
-    }
-    if (why) short.appendChild(why.el);
-    var tabs = [].slice.call(row.children).filter(function (el) { return el.id !== "next" && el.id !== "unamas" && !el.hidden; });
+    var mia = dif && dif.mal.length + dif.bien.length ? miaHtml(it, given, dif) : "";
+    if (mia) (sol || box.querySelector(":scope > .verdict")).insertAdjacentHTML("afterend", mia);
+    if (dif && sol && !eleccion && dif.b.length > 1) marcaSol(sol, dif.bien);
+    por.forEach(function (x) { short.appendChild(x.el); });
+    var why = por[0] || null; if (why) why.cut = why.cut || por.some(function (x) { return x.cut; });
+    var tabs = [].slice.call(row.children).filter(function (el) { return el.id !== "next" && el.id !== "unamas" && !(el.id === "claim" && rest.querySelector(".duda")) && !el.hidden; });
     // nothing to unfold: one short note and no tools
     if (!tabs.length && rest.children.length < 2 && !(why && why.cut)) return void row.parentNode.insertBefore(rest, row), rest.hidden = false;
     rest.appendChild(link);
@@ -4688,7 +4719,10 @@
     }
     return "";
   }
-  function showPrompt(d, verdictText) {
+  function dudaHtml() {
+    return '<div class="diag duda"><p>No la tenía anotada, así que no sé si vale. Compará las dos: si la tuya dice lo mismo, dala por buena.</p></div>';
+  }
+  function showPrompt(d, verdictText, o) {
     fx.close();
     /* The word(s) to fix, with the letters up to where it went wrong: «eingeladet»
        → «eingelade_» (the first letter alone, already written, says nothing).
@@ -4702,14 +4736,19 @@
       n = Math.max(1, Math.min(n + 1, w.length - 1));
       return w.slice(0, n) + w.slice(n).replace(/[^' ]/g, "_");
     }).filter(Boolean).join(" ");
-    $("#fb").innerHTML = '<div class="feedback prompt">' +
+    // over the field, not under it: there the keyboard covered it
+    var fb = $("#fb"), campo = document.querySelector(".card .typed");
+    if (campo && campo.parentNode === fb.parentNode) fb.parentNode.insertBefore(fb, campo);
+    fb.innerHTML = '<div class="feedback prompt">' +
       '<div class="verdict">' + esc(verdictText || "🔎 Casi. Revisalo:") + "</div>" +
-      (d.given && d.given.length <= 24 ? '<div class="diff">' + tokHtml(d.given, "bad") + "</div>" : "") +
-      "<p>" + mk(d.hint) + "</p>" +
+      '<p class="fb-hint">' + mk(d.hint) + "</p>" +
+      (d.given && d.given.length <= 24 && malas.length ? '<p class="mia">' + tokHtml(d.given, "bad") + "</p>" : "") +
       '<div class="row">' + (masked ? '<button class="tab" id="morehint">💡 más pista</button>' : "") +
       (aiKey() && window.Scrivi && Scrivi.hints ? '<button class="tab" id="aihint">🤖 Explicame</button>' : "") +
+      (o && o.duda ? '<button class="tab" id="dejar">Dejarla así</button>' : "") +
       '<button class="tab" id="giveup">Ver la respuesta</button></div><div id="aihintout"></div></div>';
-    on("#giveup", function () { settle("sbagliato", "", d.cat ? diagHtml(d, true) : ""); });
+    if (o && o.duda) on("#dejar", o.duda);
+    on("#giveup", function () { settle("sbagliato", "", d.cat || d.nuevo && d.explain ? diagHtml(d, true) : ""); });
     on("#aihint", function () { aiGradedHints(d); });
     on("#morehint", function () {
       var b = $("#morehint");
@@ -4717,8 +4756,15 @@
       var inp = $("#ans") || $("#wans");
       if (inp) inp.focus();
     });
+    /* The first word to fix, selected: writing changes that one and not the whole sentence. */
     var input = $("#ans") || $("#wans");
-    if (input) { input.focus(); input.select && input.select(); }
+    if (input) {
+      input.focus();
+      var v = input.value, at = -1, m = malas[0] ? String(malas[0]).replace(/[.,;:!?…]+$/, "") : "";
+      if (m) { var hit = new RegExp("(^|[^\\p{L}])(" + m.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?=$|[^\\p{L}])", "iu").exec(v); if (hit) at = hit.index + hit[1].length; }
+      try { if (at >= 0) input.setSelectionRange(at, at + m.length); else input.setSelectionRange(v.length, v.length); } catch (e) { /* */ }
+    }
+    if (window.Teclado && Teclado.isOpen && Teclado.isOpen()) Teclado.keep(); else fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 
   /* «🤖 Explicame» before the solution (dynamic assessment: Aljaafreh &
@@ -5124,7 +5170,7 @@
         (oneMore ? UnaMas.button() : "") +
         '<button class="tab" id="say2">🔊 escuchar</button>' +
         (it.type !== "hunt" && !SAY_TYPES[it.type] ? '<button class="tab" id="aiexp">🤔 No lo entiendo</button>' : "") +
-        (q < 2 && canClaim(it, claimGiven, extra) ? '<button class="tab" id="claim">🙋 Mi respuesta es válida</button>' : "") +
+        (q < 2 && canClaim(it, claimGiven, extra) ? '<button class="tab" id="claim">🙋 ' + (opts.duda ? "La mía también vale" : "Mi respuesta es válida") + "</button>" : "") +
       '</div><div id="aiexpout"></div><div id="claimout"></div></div>';
 
     $("#fb").innerHTML = fb;
@@ -5160,7 +5206,7 @@
         optEls[i].classList.add("right");
       } else if (Engine.normalise(optEls[i].textContent) === Engine.normalise(given)) {
         optEls[i].classList.add("wrong");
-      }
+      } else if (optEls.length > 2) optEls[i].classList.add("fuera");     // the sheet needs the room: yours and the right one stay in sight
     }
     var input = $("#ans");
     if (input) input.disabled = true;
@@ -5189,7 +5235,7 @@
     on("#aiexp", function () { aiExplainMore(it, claimGiven || given, sol, dg || round.firstDiag, fbTextOf(), q); });
     on("#claim", function () { claimValid(it, claimGiven, sol, fbTextOf(), dg || round.firstDiag); });
     $("#say2").onclick = function () { if (it.audio) speakItem(it, true); else speak(spoken, true); };
-    condense(q, given);
+    condense(q, q < 2 ? claimGiven : given);
     if (!spoken && !it.audio) $("#say2").hidden = true;
     else if (q === 2 || it.frase) { if (it.audio) speakItem(it); else speak(spoken); }
     $("#fb").scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -9747,7 +9793,7 @@
       return String(s).split(/(\s+)/).map(function (t) {
         var g = /\S/.test(t) && Letture.glossFor(ep, t);
         if (!g) return esc(t);
-        glossIndex.push(Letture.bare(t) + " — " + g);
+        glossIndex.push(Letture.visto(t) + " — " + g);
         return '<span class="w gl" data-gl="' + (glossIndex.length - 1) + '" role="button" tabindex="0">' + esc(t) + "</span>";
       }).join("");
     },

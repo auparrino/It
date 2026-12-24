@@ -511,8 +511,8 @@ tr(W, 1, "Ella es argentina y él es brasileño.", "Ela é argentina e ele é br
    "La conjunción es e (nunca «y»); brasileño = brasileiro.")
 tr(W, 1, "Somos uruguayas.", "Somos uruguaias.", ["Nós somos uruguaias.", "A gente é uruguaia."],
    "Uruguaio → uruguaia: la y del español pasa a i.")
-tr(W, 1, "La camiseta es roja.", "A camisa é vermelha.", ["A camiseta é vermelha."],
-   "«Rojo» se dice *vermelho*, y concuerda: *a camisa é vermelha*. *Roxo* sería violeta, un falso amigo clásico para el hispanohablante.")
+tr(W, 1, "La camiseta es roja.", "A camiseta é vermelha.", [],
+   "«Rojo» se dice *vermelho*, y concuerda: *a camiseta é vermelha*. *Roxo* sería violeta, un falso amigo clásico para el hispanohablante.")
 tr(W, 2, "Es muy linda.", "É muito linda.", ["Ela é muito linda.", "É muito bonita.", "Ela é muito bonita."],
    "«Muy» se dice *muito* y ante adjetivo es invariable: *muito linda*, *muito lindos*. El portugués no tiene una forma aparte para «muy».")
 tr(W, 2, "Tengo muchos amigos.", "Tenho muitos amigos.", ["Eu tenho muitos amigos."],

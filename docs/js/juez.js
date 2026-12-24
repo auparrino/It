@@ -151,6 +151,12 @@
     // A rule error always wins over typo tolerance: a letter can be grammar (a il / al, em o / no).
     var v1 = it.frase && (it.type === "write" || it.type === "dictation") ? root.Frasi.gradeWritten(given, it.answer).verdict : E.grade(given, it);
     var v = v1 === V.RIGHT || d.verdict === V.RIGHT ? V.RIGHT : d.verdict === V.WRONG && d.cat ? V.WRONG : v1 === V.CLOSE || d.verdict === V.CLOSE ? V.CLOSE : V.WRONG;
+    // The same in another order, or the other spelling of a word (orden.js)
+    var pide = /empez|empiez|comenz|orden|adelant|primero|dictad/i.test([it.prompt, it.prompt_es, it.stem].join(" ")) || it.type === "dictation";   // there the order is what is asked
+    if (!D && v !== V.RIGHT && !pide && root.Orden) for (var q = 0; q < accept.length && v !== V.RIGHT; q++) {
+      var ig = root.Orden.igual(given, accept[q]);
+      if (ig) { v = ig.casi ? V.CLOSE : V.RIGHT; r.d = d = { verdict: v, note: ig.nota, explain: ig.casi ? ig.nota : "", nuevo: ig.casi, cat: "", target: accept[q], level: ig.casi ? "desliz" : "aceptable" }; r.igual = true; }
+    }
     // A finger slip is «casi» even when the diagnosis names it (Engine.slipOf leaves out what is grammar)
     if (v === V.WRONG && String(it.answer).trim().length > 3 && E.slipOf && E.slipOf(given, accept) && !(it.type === "garden" && it.trap)) v = V.CLOSE;
     // the drills of phrases, lenient on accents only
@@ -159,7 +165,7 @@
     // …y a sentence with every accent missing is the same kind of slip as with one (never the crase, never tem / têm)
     var tg = dv ? dv.target(given, accept) : accept[0];
     if (v === V.WRONG && /\s/.test(String(tg)) && d.all && d.all.length && d.all.every(function (c) { return (grupos().tildes || {})[c]; }) && soloTildes(given, tg)) v = V.CLOSE;
-    var no = v === V.CLOSE ? noEsDescuido(given, tg) : null;
+    var no = v === V.CLOSE && !r.igual ? noEsDescuido(given, tg) : null;
     if (no) { v = V.WRONG; r.no = no; explica(r, given, tg, no, o); }
     if (!no && v === V.RIGHT && v1 !== V.RIGHT && !generoLibre(it, given, tg)) {
       var pa = piezas(given), pb = piezas(tg), z = pb.findIndex(function (w, i) { return w !== pa[i]; });
@@ -171,6 +177,7 @@
       if (d.hint) r.pista = d;
       // a language without a diagnosis: only the hint that is sure
       else if (!D && dv && !it.trap) r.pista = dv.pista(given, accept, articulos());
+      if (!r.no || r.no.que === "otra") r.duda = puedeValer(it, given, tg, r);
     }
     return r;
   }
@@ -210,8 +217,37 @@
     r.d.label = no.que === "otra" ? "Es otra palabra" : no.que === "termina" || no.que === "genero" ? "La terminación" : "";
   }
 
+  /* ¿Puede estar bien y que nadie la haya previsto?  Una traducción libre, con palabras que
+     existen, que no se diferencia en nada de la gramática (artículos, preposiciones, auxiliares,
+     otra forma del mismo verbo, algo que falta).  No es un «mal»: la app no sabe, y lo dice. */
+  function cerrada(w) {
+    var D = root.Diagnosi, U = D && D.util, G = (LG.rules || {}).grade || {};
+    if (U) return !!(U.ARTICLES[w] || U.prepInfo && U.prepInfo(w) || U.CLITICS.indexOf(w) >= 0 || (U.AVERE || U.TER || []).indexOf(w) >= 0 || (U.ESSERE || []).indexOf(w) >= 0 || (U.PREP_BASE || {})[w] || (U.CONTR || {})[w] || (U.SER || []).indexOf && (U.SER || []).indexOf(w) >= 0);
+    return !!(G.typoIsGrammar && G.typoIsGrammar(w, "-"));
+  }
+  function puedeValer(it, given, tg, r) {
+    var libre = it.type === "translate" || it.frase && it.type === "write", H = root.Hoja, dv = DV(), Nz = root.Engine.normalise;
+    if (!libre || !H || !dv || r.verdict !== "sbagliato" || r.modo || it.dir === "it-es" || piezas(tg).length < 4) return false;
+    if (r.d && r.d.cat && !r.d.nuevo && !/[Aa]cá va|significa/.test(String(r.d.explain || ""))) return false;       // jogar / brincar: the diagnosis knows this pair
+    if (it.note && H.nombra(it.note, H.compara(given, tg).mal)) return false;                                      // the note speaks of it
+    var c = H.compara(given, tg), mal = c.mal.map(Nz).filter(Boolean), bien = c.bien.map(Nz).filter(Boolean);
+    if (!mal.length || mal.length > 4 || bien.length > 4 || bien.length > mal.length + 1) return false;
+    if (mal.slice().sort().join(" ") === bien.slice().sort().join(" ")) return false;         // the order
+    if (mal.concat(bien).some(cerrada)) return false;
+    return mal.every(function (w) {
+      if (!existe(w) && !/^\d+$/.test(w)) return false;
+      var v = dv.verbo(w), lem = v && v.length ? v[0].v : "", part = root.Diagnosi && root.Diagnosi.participleOf ? root.Diagnosi.participleOf(w) : "";
+      return !bien.some(function (b) {
+        var vb = dv.verbo(b), p = root.Diagnosi && root.Diagnosi.participleOf ? root.Diagnosi.participleOf(b) : "";
+        if (lev(w, b) <= (b.length > 6 ? 2 : 1)) return true;                  // one word taken for another: dúvida / dívida
+        return lem && vb && vb.length && vb[0].v === lem || part && part === p || w.length > 3 && b.length > 3 && w.slice(0, Math.max(3, Math.min(w.length, b.length) - 2)) === b.slice(0, Math.max(3, Math.min(w.length, b.length) - 2));
+      });
+    });
+  }
+
   // What the learner reads, as text (tools/audit/corrige.js): the hint, and the correction.
   function mensaje(it, given, r) {
+    if (r.duda) return "No la tengo anotada: puede que valga. Yo tenía: " + (DV() ? DV().target(given, r.accept) : it.answer);
     var out = [], dv = DV(), limpio = function (s) { return String(s || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(); };
     if (r.modo === "lejos") out.push("No se parece a la respuesta.");
     if (r.modo === "copia") out.push("Está en castellano.");

@@ -514,6 +514,18 @@
       }
     },
 
+    /* Lo mismo en otro orden (orden.js): cualquier parte puede ir adelante si el verbo queda segundo. */
+    orden: {
+      v2: true,
+      art: "der die das den dem des ein eine einen einem einer eines kein keine keinen keinem keiner mein meine meinen meinem meiner dein deine deinen deinem deiner sein seine seinen seinem seiner ihr ihre ihren ihrem ihrer unser unsere unseren unserem unserer dieser diese dieses diesen diesem jeder jede jedes jeden jedem",
+      prep: "in im ins an am ans auf bei beim mit nach von vom zu zum zur aus für ohne um durch gegen seit vor hinter neben über unter zwischen während wegen trotz",
+      adv: "heute gestern morgen jetzt dann danach später früher oft immer manchmal hier dort da bald abends morgens nachmittags montags dienstags mittwochs donnerstags freitags samstags sonntags leider abend früh nacht",
+      tiempo: "heute gestern morgen jeden jede nächste nächsten letzte letzten nächstes letztes",
+      une: "sehr so zu ganz nicht", nexo: "und oder aber denn sondern dass weil wenn als ob obwohl damit während bevor nachdem der, die, das,",
+      clit: "mich dich sich uns euch mir dir ihm ihn ihnen es",
+      verbos: "bin bist ist sind seid war warst waren wart habe hast hat haben habt hatte hattest hatten kann kannst können könnt muss musst müssen will willst wollen soll sollst sollen darf darfst dürfen möchte möchtest möchten werde wirst wird werden würde würden wurde wurden"
+    },
+
     // The color of the gender (Signalgrammatik): app.js genderPaint.
     gender: GENDER,
 

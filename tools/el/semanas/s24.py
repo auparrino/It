@@ -340,7 +340,7 @@ WEEK = {
                 "χάθηκε": "se perdió",
                 "σκοτεινό": "oscuro",
                 "πολλοί": "muchos",
-                "πάντα": "acá: todas las cosas (τα πάντα); también «siempre»",
+                "πάντα": "siempre; *τα πάντα*: todas las cosas",
                 "ρει": "fluye (griego antiguo)",
                 "κομμάτι": "pedazo, fragmento",
                 "αιώνες": "siglos",

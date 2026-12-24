@@ -1681,6 +1681,9 @@ def main() -> None:
     for line in reglas_absolutas.report(course):
         print(line)
 
+    import alternativas
+    alternativas.sumar(course, "it")
+
     out = os.path.join(DATA, "course.json")
     with open(out, "w", encoding="utf-8") as fh:
         json.dump(course, fh, ensure_ascii=False, separators=(",", ":"))

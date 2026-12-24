@@ -118,7 +118,7 @@
   // Another one if it is open; if not, which one comes and when.
   function proximo(c) {
     var n = now(H.state(), week()), nx = D.filter(function (x) { return x.week > week(); })[0];
-    if (n && n.c !== c) return '<div class="card ex-card"><span class="muted">' + esc(n.c.emoji) + " Otro caso</span><b>" + lang(n.c.title) + '</b><span class="muted">' + esc(n.c.q) + '</span><span class="row" style="margin-top:10px"><button class="btn ghost" data-ex="' + n.c.id + '">Abrirlo</button></span></div>';
+    if (n && n.c !== c) return '<div class="card weekcard ex-card"><span class="muted">' + esc(n.c.emoji) + " Otro caso</span><b>" + lang(n.c.title) + '</b><span class="muted">' + esc(n.c.q) + '</span><span class="row" style="margin-top:10px"><button class="btn ghost" data-ex="' + n.c.id + '">Abrirlo</button></span></div>';
     return nx ? '<p class="muted small">El próximo caso, en la semana ' + nx.week + ": " + lang(nx.title) + ". " + esc(nx.q) + "</p>" : "";
   }
 

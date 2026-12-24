@@ -447,6 +447,9 @@ def main():
     except (OSError, subprocess.CalledProcessError) as e:
         print("aviso: sin variantes (%s)" % e)
 
+    import alternativas
+    alternativas.sumar(course, "pt")
+
     out = os.path.join(DATA, "course.json")
     with open(out, "w", encoding="utf-8") as fh:
         json.dump(course, fh, ensure_ascii=False, separators=(",", ":"))

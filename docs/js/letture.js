@@ -73,6 +73,9 @@
       .replace(/'$/, "");
   }
 
+  // The word as it is written in the text («π.Χ.», «Kleid»), without its punctuation.
+  function visto(tok) { var b = bare(tok), i = String(tok).toLowerCase().indexOf(b); return i >= 0 ? String(tok).slice(i, i + b.length) : b; }
+
   function paragraphs(ep) { return ep.text.split(/\n+/); }
 
   function allTokens(ep) {
@@ -389,7 +392,7 @@
     SERIES: SERIES,
     ofSeries: ofSeries,
     tokens: tokens,
-    bare: bare,
+    bare: bare, visto: visto,
     core: core,
     paragraphs: paragraphs,
     allTokens: allTokens,

@@ -360,3 +360,31 @@ body.ingame .feedback #next, body.ingame .feedback #lesnext2 { background: var(-
 .en-foto { margin: 12px 0; }
 .en-foto img { width: 100%; border-radius: 8px; display: block; }
 @media (min-width: 700px) { .en-lug { flex-basis: 110px; } .en-croquis { height: 260px; } }
+
+/* La hoja de corrección (hoja.js): la respuesta buena con lo que cambia resaltado, la
+   tuya debajo en la misma letra, y el porqué de tu error.  El botón de seguir es
+   siempre el mismo: el color dice el resultado arriba, no reta abajo. */
+.mia { margin: 2px 0 8px; font-size: 1.02rem; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+.mia-k { margin-right: 4px; font-size: .92rem; }
+.mia b.bad, .diff b.bad { font-weight: 700; color: var(--mal); text-decoration: line-through; text-decoration-thickness: 1.5px; background: color-mix(in srgb, var(--mal) 10%, transparent); border-radius: 5px; padding: 0 3px; }
+.sol mark.fix, .diff b.fix { font-weight: 800; color: var(--bien); background: color-mix(in srgb, var(--bien) 14%, transparent); text-decoration: none; border-radius: 5px; padding: 0 4px; }
+.feedback .sol-f b { color: var(--bien); background: color-mix(in srgb, var(--bien) 14%, transparent); border-radius: 5px; padding: 0 4px; }
+.diff { font-family: var(--sans); font-size: 1rem; line-height: 1.55; }
+.diff .k { font-family: var(--sans); text-transform: none; letter-spacing: 0; font-size: .92rem; }
+.fb-short .fb-why { display: block; -webkit-line-clamp: none; overflow: visible; margin: 0 0 8px; font-size: 1.02rem; line-height: 1.45; }
+.fb-short .fb-why + .fb-why { color: var(--muted); }
+body.ingame .feedback.giusto #next, body.ingame .feedback.quasi #next, body.ingame .feedback.sbagliato #next, body.ingame .feedback.sbagliato #lesnext2, body.ingame .feedback.giusto #lesnext2 { background: var(--ac); color: var(--act); }
+.opt.fuera { display: none; }
+.feedback.prompt { margin: 0 0 14px; padding: 14px 16px 10px; }
+.feedback.prompt .verdict { margin-bottom: 4px; }
+.feedback.prompt .fb-hint { margin: 0 0 6px; font-size: 1.05rem; line-height: 1.45; }
+.feedback.prompt .row { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; gap: 4px 14px; margin-top: 2px; }
+body.ingame .feedback.prompt .row { flex-direction: row; }
+.feedback.prompt .row .tab { padding-left: 0; }
+.feedback.prompt .mia b.bad { text-decoration: underline wavy; text-decoration-thickness: 1.5px; text-underline-offset: 3px; background: none; padding: 0; }
+/* «Ver más»: lo tuyo ya está arriba, y las herramientas van de a dos */
+.mia ~ .fb-rest .diff.chosen > :not(.quees), .mia ~ .fb-rest .diag .diff { display: none; }
+.mia ~ .fb-rest .diff.chosen { font-size: 0; margin: 0; } .mia ~ .fb-rest .diff.chosen .quees { font-size: 1rem; }
+body.ingame .feedback:not(.prompt):not(.brief) .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; align-items: center; }
+body.ingame .feedback:not(.prompt):not(.brief) .row #next { grid-column: 1 / -1; }
+body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:not(.prompt):not(.brief) .row .btn:not(#next) { width: 100%; margin: 0; }

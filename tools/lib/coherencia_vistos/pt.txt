@@ -45,3 +45,5 @@ cx-c-20-01 | Sei lá. | la consigna pide el «não» al final; *sei lá* es «qu
 cx-c-8-02 | O que tu vai fazer no sábado? | la consigna pide «é que»
 cx-c-8-02 | Que tu vai fazer no sábado? | la consigna pide «é que»
 cx-c-8-02 | Tu vai fazer o quê no sábado? | la consigna pide «é que»
+cx-c-8-02 | O que você vai fazer neste sábado? | la consigna pide «é que»
+cx-c-8-02 | O que você vai fazer este sábado? | la consigna pide «é que»

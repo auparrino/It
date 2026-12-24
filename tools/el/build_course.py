@@ -21,6 +21,7 @@ import can  # noqa: E402
 import sillabo  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, "tools", "lib"))
 import puedo  # noqa: E402
+import alternativas  # noqa: E402
 import vocab_norma  # noqa: E402
 
 OUT = os.path.join(ROOT, "docs", "lang", "el", "data", "course.json")
@@ -149,6 +150,7 @@ def build():
 
 def main():
     course = build()
+    alternativas.sumar(course, "el")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(course, f, ensure_ascii=False, separators=(",", ":"))

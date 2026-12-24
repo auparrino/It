@@ -106,7 +106,7 @@
       src: [["Antikythera wreck (Wikipedia)", "https://en.wikipedia.org/wiki/Antikythera_wreck"]] },
 
     { id: "ex-09", week: 10, emoji: "🥔", title: "Πατάτες; Ποτέ!", es: "¿Papas? ¡Nunca!",
-      intro: "Nauplia, 1829. El gobernador Kapodistrias trajo un cargamento de papas y nadie las quiere: dicen que son comida de chanchos. Entonces las puso en el puerto con un soldado al lado y una orden secreta: si viene un ladrón, hacerse el dormido. Lo que se cuida tanto, piensa, alguien lo va a querer. Y funciona: cada mañana faltan bolsas. Pero en toda Nauplia nadie vio jamás una papa en un plato. Podrían ser Zoí, que cría chanchos y tiene uno pintado en el carro; Stathis, el soldado; el señor Green, un agrónomo irlandés, o Thomás, el panadero.",
+      intro: "Nauplia, 1829. El gobernador Kapodistrias trajo un cargamento de papas y nadie las quiere: dicen que son comida de chanchos. Entonces las puso en el puerto con un soldado al lado y una orden secreta: si viene un ladrón, hacerse el dormido. Lo que se cuida tanto, piensa, alguien lo va a querer. Y funciona: cada mañana faltan bolsas. Podrían ser Zoí, que cría chanchos y tiene uno pintado en el carro; Stathis, el soldado; el señor Green, un agrónomo irlandés, o Thomás, el panadero.",
       q: "¿Quién se lleva las papas?",
       docs: [
         { tipo: "Libreta de Stathis, el soldado de guardia",
@@ -126,7 +126,7 @@
           frag: "Το κάρο μου είναι κάθε βράδυ στο σπίτι σου",
           why: "*Σου* suena a «su», pero es «tu»: le escribe a Thomás, y el carro está en la casa de él. La casa de Stathis sería *το σπίτι του*." },
         { tipo: "Cuaderno de Lenió, la hija de Thomás",
-          text: "Είμαι εννέα χρονών και ξέρω τους αριθμούς μέχρι το εκατό. Το βράδυ πάω νωρίς στο κρεβάτι, αλλά δεν κοιμάμαι πολύ. Στις τρεις ο μπαμπάς σηκώνει και εγώ μετράω: ένα, δύο, τρία. Μετά πλένομαι και τρώω ζεστό ψωμί. Στο σχολείο είμαι πάντα κουρασμένη. «Λενιώ, κοιμάσαι;» ρωτάει η δασκάλα. «Όχι, κυρία. Μετράω».",
+          text: "Είμαι εννέα χρονών και ξέρω τους αριθμούς μέχρι το εκατό. Το βράδυ πάω νωρίς στο κρεβάτι, αλλά δεν κοιμάμαι πολύ. Στις τρεις ο μπαμπάς σηκώνει, σηκώνει, και εγώ μετράω: ένα, δύο, τρία. Μετά πλένομαι και τρώω ζεστό ψωμί. Στο σχολείο είμαι πάντα κουρασμένη. «Λενιώ, κοιμάσαι;» ρωτάει η δασκάλα. «Όχι, κυρία. Μετράω».",
           gloss: { "αριθμούς": "números", "μέχρι": "hasta", "μετράω": "cuento, estoy contando", "ζεστό": "caliente", "σχολείο": "escuela", "δασκάλα": "maestra" },
           q: "¿Qué hace el papá de Lenió a las tres?",
           o: ["Se levanta", "Levanta algo"], a: 1,

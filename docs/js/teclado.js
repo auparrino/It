@@ -346,7 +346,7 @@
   }
 
   // api.qualify(el): app.js says which boxes are answers in the language of the course
-  var api = { qualify: null, mark: mark, active: active, wanted: wanted, mode: mode, setMode: function (m) { setMode(m); remark(); if (!active()) hide(); },
+  var api = { qualify: null, keep: keepVisible, mark: mark, active: active, wanted: wanted, mode: mode, setMode: function (m) { setMode(m); remark(); if (!active()) hide(); },
               touch: touch, layout: layout, useApp: useApp, usePhone: usePhone, press: press, show: show, hide: hide,
               isOpen: function () { return !!(panel && !panel.hidden); } };
   if (typeof module === "object" && module.exports) module.exports = api;
