@@ -143,8 +143,8 @@ LESSONS = {
          {"prompt": "Elegí el marcador (en todo caso).", "stem": "Non sono io che devo scusarmi: ___ sei tu.", "answer": "semmai", "options": ["semmai", "insomma", "dunque"], "why": "*Semmai* da vuelta la cosa: «en todo caso, vos». *Insomma* resume y *dunque* concluye."}]},
 
  {"h": "forse o può darsi che",
-  "q": [{"prompt": "Elegí la que va.", "stem": "Forse Anna ___ a casa.", "answer": "è", "options": ["è", "sia", "stia"]},
-        {"prompt": "Elegí la que va.", "stem": "Può darsi che Anna ___ a casa.", "answer": "sia", "options": ["sia", "è", "sarà"]}],
+  "q": [{"prompt": "Elegí la que va.", "stem": "Forse Anna ___ a casa.", "answer": "è", "options": ["è", "sia", "stia"], "why": "*Forse* va con indicativo: *forse è*. El castellano «quizás esté» tienta a poner *sia*, que pide un *che*."},
+        {"prompt": "Elegí la que va.", "stem": "Può darsi che Anna ___ a casa.", "answer": "sia", "options": ["sia", "è", "sarà"], "why": "*Può darsi che* pide congiuntivo, por el *che*: *sia*. Con *forse* sería *è*."}],
   "r": "*forse* va con **indicativo** (*forse è a casa*); *può darsi che* y "
        "*è probabile che*, con **congiuntivo** (*può darsi che sia*).",
   "ex": [["*Forse* Marco *è* già a casa.", "Quizás Marco ya esté en casa."],
@@ -927,7 +927,7 @@ LESSONS = {
 
  {"h": "Relativas con congiuntivo y con da + infinitivo",
   "q": [{"prompt": "Elegí la que va por escrito (todavía la buscás).", "stem": "Cerco una casa che ___ un giardino.", "answer": "abbia", "options": ["abbia", "ha", "avrebbe"], "why": "Todavía no la encontraste, no sabés si existe: congiuntivo, *abbia*."},
-        {"prompt": "Completá: «No tengo nada que hacer.»", "stem": "Non ho niente ___ fare.", "answer": "da", "options": ["da", "che", "di"]}],
+        {"prompt": "Completá: «No tengo nada que hacer.»", "stem": "Non ho niente ___ fare.", "answer": "da", "options": ["da", "che", "di"], "why": "«Nada **que** hacer» es *niente da fare*: *da* + infinitivo es lo que hay que hacer. *Che* no va con infinitivo."}],
   "r": "Lo que **se busca** y lo que sigue a un superlativo van en "
        "**congiuntivo**. «Para» + infinitivo: *da* (*una casa da affittare*).",
   "ex": [["Cerco un appartamento che *abbia* un balcone.", "Busco un departamento que tenga balcón."],

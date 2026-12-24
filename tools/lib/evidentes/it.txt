@@ -3,6 +3,6 @@
 # Los tratos y los cargos
 ingegner professor cavalier don capitano eccellenza eminenza contessa
 # El resto
-onore sala attenti monarchica accuso grandissimo comando
+papa onore sala attenti monarchica accuso grandissimo comando
 # Los nombres propios
 Elvira

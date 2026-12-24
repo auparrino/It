@@ -40,10 +40,10 @@
     ],
     "vf": [
       ["Giorgia ha un contratto a tempo indeterminato.", "vero"],
-      ["L'offerta di Milano è a tempo indeterminato.", "falso"],
+      ["L'offerta di Milano è a tempo indeterminato.", "falso", "Il problema è che il contratto è di due anni"],
       ["Il fidanzato di Giorgia ha ricevuto un'offerta a Milano.", "non si dice"],
       ["Anna ha cambiato lavoro più volte nella sua vita.", "non si dice"],
-      ["Secondo Anna, i genitori di Giorgia hanno già bisogno di assistenza quotidiana.", "falso"]
+      ["Secondo Anna, i genitori di Giorgia hanno già bisogno di assistenza quotidiana.", "falso", "se avessero davvero bisogno di assistenza quotidiana, la situazione sarebbe diversa"]
     ],
     "hunt": {
       "label": "Tocá los verbos de los periodi ipotetici (en la condición y en la consecuencia)",

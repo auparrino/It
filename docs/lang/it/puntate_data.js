@@ -40,7 +40,7 @@
         ],
         vf: [
           ["Le cose di Bruno sono già in viaggio.", "vero"],
-          ["Nella camera ci sono solo Bruno e Mocenigo.", "falso"],
+          ["Nella camera ci sono solo Bruno e Mocenigo.", "falso", "nella camera ci sono Mocenigo, il servo Bortolo e cinque o sei gondolieri"],
           ["Il servo Bortolo ha tre figli.", "non si dice"]
         ],
         hunt: { label: "Tocá las preposiciones articuladas (del, nella, al…)", targets: ["del", "nella", "della", "al"], neutral: ["all'improvviso"] },
@@ -65,7 +65,7 @@
         ],
         vf: [
           ["Il libro di Bruno è in latino.", "vero"],
-          ["Le due lettere arrivano a Napoli.", "falso"],
+          ["Le due lettere arrivano a Napoli.", "falso", "Bruno è in Germania, a Francoforte. Lì arrivano le due lettere"],
           ["Mocenigo ha una casa anche a Roma.", "non si dice"]
         ],
         hunt: { label: "Tocá los artículos un y una, y las palabras con el artículo l'", targets: ["un", "una", "l'inquisitore", "l'autore", "l'italia", "l'invito"], neutral: ["all'inizio", "dell'inquisizione"] },
@@ -90,7 +90,7 @@
         ],
         vf: [
           ["Il re è contento di Bruno.", "vero"],
-          ["Per Bruno l'arte della memoria è una magia nuova.", "falso"],
+          ["Per Bruno l'arte della memoria è una magia nuova.", "falso", "È un'arte antica"],
           ["Il re Enrico ha un fratello a Venezia.", "non si dice"]
         ],
         hunt: { label: "Tocá los adjetivos en femenino singular que terminan en -a", targets: ["pericolosa", "vera", "straordinaria", "magica", "antica", "bella", "strana"], neutral: ["quella", "un'altra"] },
@@ -116,7 +116,7 @@
         ],
         vf: [
           ["Per Bruno le stelle sono soli lontani.", "vero"],
-          ["La serata è bella e tranquilla.", "falso"],
+          ["La serata è bella e tranquilla.", "falso", "La serata è un disastro"],
           ["Il medico è un vecchio amico di Copernico.", "non si dice"]
         ],
         hunt: { label: "Tocá las formas de questo y quello", targets: ["quell'universo", "quei", "questa", "quella", "questi"] },
@@ -142,7 +142,7 @@
         ],
         vf: [
           ["I librai non confermano le accuse di Mocenigo.", "vero"],
-          ["Bruno nasconde ai giudici l'idea dei mondi infiniti.", "falso"],
+          ["Bruno nasconde ai giudici l'idea dei mondi infiniti.", "falso", "Bruno non nasconde la sua idea"],
           ["Il notaio legge i libri di Bruno a casa.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos regulares en presente (-are, -ere, -ire)", targets: ["domandano", "risponde", "scrive", "ripete", "parla", "usa", "nasconde", "spiega", "crea", "ammette", "parlano", "confermano", "passano", "chiamano", "insistono", "aspettano", "prende"] },
@@ -167,7 +167,7 @@
         ],
         vf: [
           ["Francesco è un falegname di Napoli.", "vero"],
-          ["Dopo il perdono Bruno torna in Germania.", "falso"],
+          ["Dopo il perdono Bruno torna in Germania.", "falso", "Invece passano i mesi, e Bruno resta in carcere"],
           ["Celestino conosce il cardinale Santori.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos regulares en presente (-are, -ere, -ire)", targets: ["cade", "chiede", "ripetono", "resta", "promette", "sembra", "passano", "divide", "parla", "chiama", "mostra", "spiega", "ascoltano", "arriva", "legge", "scrive", "discute", "aspetta"] },
@@ -192,7 +192,7 @@
         ],
         vf: [
           ["Bruno va ad Ancona con una nave.", "vero"],
-          ["La nuova denuncia viene da Mocenigo.", "falso"],
+          ["La nuova denuncia viene da Mocenigo.", "falso", "Non viene da Mocenigo"],
           ["Sulla nave Bruno sta male.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos irregulares y los modales conjugados en presente (è, va, vuole…)", targets: ["dice", "vuole", "è", "viene", "sale", "va", "hanno", "sanno", "può", "ha", "sa", "sono"] },
@@ -217,7 +217,7 @@
         ],
         vf: [
           ["Adesso ci sono due accusatori.", "vero"],
-          ["Nella lista di Bellarmino ci sono dodici frasi.", "falso"],
+          ["Nella lista di Bellarmino ci sono dodici frasi.", "falso", "otto frasi di Bruno, otto eresie"],
           ["Il papa risponde a Bruno con una lettera.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos irregulares y los modales conjugados en presente (è, va, vuole…)", targets: ["è", "fa", "danno", "sono", "dicono", "deve", "vuole", "può", "rimane", "dice", "fanno", "ha"], neutral: ["muore", "dire"] },
@@ -243,7 +243,7 @@
         ],
         vf: [
           ["Kaspar Schoppe è un giovane tedesco.", "vero"],
-          ["Bruno ascolta la sentenza il 17 febbraio.", "falso"],
+          ["Bruno ascolta la sentenza il 17 febbraio.", "falso", "L'8 febbraio 1600, in un palazzo di piazza Navona, Bruno ascolta la sentenza"],
           ["Mocenigo è in Campo de' Fiori.", "non si dice"]
         ],
         hunt: { label: "Tocá los números en palabras", targets: ["sette", "cinquantadue", "otto", "due"], neutral: ["un", "una"] },
@@ -268,7 +268,7 @@
         ],
         vf: [
           ["La statua ha l'abito da frate.", "vero"],
-          ["Per il papa la statua è un regalo.", "falso"],
+          ["Per il papa la statua è un regalo.", "falso", "Per il papa è un insulto"],
           ["Mercati va spesso in Campo de' Fiori.", "non si dice"]
         ],
         hunt: { label: "Tocá el día de la semana, los meses y la hora", targets: ["domenica", "giugno", "undici", "novembre"] },

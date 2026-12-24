@@ -43,10 +43,10 @@
     ],
     "vf": [
       ["Alcuni acquirenti hanno rinunciato dopo aver visto le case.", "vero"],
-      ["Secondo l'autore, l'iniziativa è stata un fallimento completo.", "falso"],
+      ["Secondo l'autore, l'iniziativa è stata un fallimento completo.", "falso", "sarebbe ingiusto parlare di un fallimento"],
       ["L'autore ha visitato di persona alcuni borghi.", "non si dice"],
       ["Molti sindaci ritengono i servizi più importanti delle case in vendita.", "vero"],
-      ["Chi compra una casa a un euro non ha alcun obbligo.", "falso"]
+      ["Chi compra una casa a un euro non ha alcun obbligo.", "falso", "chi la compra si impegna di solito a ristrutturarla entro pochi anni"]
     ],
     "hunt": {
       "label": "Tocá los conectores de una sola palabra",

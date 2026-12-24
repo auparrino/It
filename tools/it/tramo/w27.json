@@ -45,9 +45,9 @@
     ],
     "vf": [
       ["Lo struscio si svolge sempre sullo stesso tratto di strada.", "vero"],
-      ["Rosaria ha cominciato a fare lo struscio da adulta.", "falso"],
+      ["Rosaria ha cominciato a fare lo struscio da adulta.", "falso", "lo fa regolarmente da quando era ragazzina"],
       ["Luca pensa di tornare a vivere a Casalbianco.", "non si dice"],
-      ["Don Franco approva il modo in cui si passeggia oggi.", "falso"],
+      ["Don Franco approva il modo in cui si passeggia oggi.", "falso", "osserva con una certa amarezza che lo struscio è diventato anche una vetrina"],
       ["Il bar principale della piazza resta aperto fino a mezzanotte.", "non si dice"]
     ],
     "hunt": {

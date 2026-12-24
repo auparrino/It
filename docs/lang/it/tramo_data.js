@@ -220,7 +220,8 @@
      ],
      [
       "Rosaria ha cominciato a fare lo struscio da adulta.",
-      "falso"
+      "falso",
+      "lo fa regolarmente da quando era ragazzina"
      ],
      [
       "Luca pensa di tornare a vivere a Casalbianco.",
@@ -228,7 +229,8 @@
      ],
      [
       "Don Franco approva il modo in cui si passeggia oggi.",
-      "falso"
+      "falso",
+      "osserva con una certa amarezza che lo struscio è diventato anche una vetrina"
      ],
      [
       "Il bar principale della piazza resta aperto fino a mezzanotte.",
@@ -646,7 +648,8 @@
      ],
      [
       "Secondo l'autore, l'iniziativa è stata un fallimento completo.",
-      "falso"
+      "falso",
+      "sarebbe ingiusto parlare di un fallimento"
      ],
      [
       "L'autore ha visitato di persona alcuni borghi.",
@@ -658,7 +661,8 @@
      ],
      [
       "Chi compra una casa a un euro non ha alcun obbligo.",
-      "falso"
+      "falso",
+      "chi la compra si impegna di solito a ristrutturarla entro pochi anni"
      ]
     ],
     "hunt": {
@@ -1055,7 +1059,8 @@
      ],
      [
       "Il servizio di navette è partito insieme alla chiusura del centro.",
-      "falso"
+      "falso",
+      "è arrivato solo a marzo, dopo mesi di proteste"
      ],
      [
       "L'assessore ha dato le dimissioni.",
@@ -1067,7 +1072,8 @@
      ],
      [
       "L'autore è contrario alla pedonalizzazione.",
-      "falso"
+      "falso",
+      "penso … che la decisione sia stata giusta"
      ]
     ],
     "hunt": {
@@ -1448,7 +1454,8 @@
      ],
      [
       "Secondo la regista, la bugia ha un solo colpevole.",
-      "falso"
+      "falso",
+      "Ventura non cerca un colpevole unico"
      ],
      [
       "Il ragazzo di Caserta è stato denunciato.",
@@ -1460,7 +1467,8 @@
      ],
      [
       "Per l'autrice la quarta puntata è la meno riuscita.",
-      "falso"
+      "falso",
+      "Nella quarta puntata, la più riuscita"
      ]
     ],
     "hunt": {
@@ -1865,7 +1873,8 @@
      ],
      [
       "Il capo di Laura approvava la sua scelta.",
-      "falso"
+      "falso",
+      "Il mio capo mi ha detto che avrei rovinato una carriera brillante"
      ],
      [
       "Oggi il caseificio ha alcuni dipendenti.",
@@ -1873,7 +1882,8 @@
      ],
      [
       "Laura ha aperto il caseificio insieme a dei soci.",
-      "falso"
+      "falso",
+      "Cominciare da sola è stato un errore"
      ],
      [
       "A Laura manca lo stipendio di una volta.",
@@ -2301,7 +2311,8 @@
      ],
      [
       "La casa dei Mancuso esiste ancora.",
-      "falso"
+      "falso",
+      "la casa dei Mancuso era crollata dopo un terremoto"
      ],
      [
       "Il narratore è tornato a Pietrafonda l'estate successiva.",
@@ -2313,7 +2324,8 @@
      ],
      [
       "Il narratore arriva in paese in primavera.",
-      "falso"
+      "falso",
+      "Arrivai a Pietrafonda un pomeriggio di ottobre"
      ]
     ],
     "hunt": {
@@ -2696,7 +2708,8 @@
      ],
      [
       "L'offerta di Milano è a tempo indeterminato.",
-      "falso"
+      "falso",
+      "Il problema è che il contratto è di due anni"
      ],
      [
       "Il fidanzato di Giorgia ha ricevuto un'offerta a Milano.",
@@ -2708,7 +2721,8 @@
      ],
      [
       "Secondo Anna, i genitori di Giorgia hanno già bisogno di assistenza quotidiana.",
-      "falso"
+      "falso",
+      "se avessero davvero bisogno di assistenza quotidiana, la situazione sarebbe diversa"
      ]
     ],
     "hunt": {
@@ -3145,7 +3159,8 @@
      ],
      [
       "Secondo il testo, le amicizie adulte sono sempre più superficiali.",
-      "falso"
+      "falso",
+      "Le amicizie adulte, quando sopravvivono, sono spesso più profonde"
      ],
      [
       "Verdi ha perso molti amici dopo essersi sposato.",
@@ -3157,7 +3172,8 @@
      ],
      [
       "Il testo sostiene che i messaggi vocali distruggono l'amicizia.",
-      "falso"
+      "falso",
+      "accettare che un'amicizia possa vivere anche di messaggi vocali"
      ]
     ],
     "hunt": {
@@ -3640,7 +3656,8 @@
      ],
      [
       "I dati del monitoraggio vengono pubblicati una volta all'anno.",
-      "falso"
+      "falso",
+      "i dati vengono pubblicati ogni tre mesi"
      ],
      [
       "Il progetto è stato finanziato in gran parte dall'Unione europea.",
@@ -3648,7 +3665,8 @@
      ],
      [
       "Secondo gli esperti, il modello di Vallombra va applicato così com'è a qualsiasi lago.",
-      "falso"
+      "falso",
+      "Un lago piccolo … non va confuso con un grande bacino"
      ],
      [
       "Oggi è di nuovo permesso fare il bagno nel lago.",
@@ -4072,7 +4090,8 @@
     "vf": [
      [
       "L'autore rimpiange i centri storici degli anni Settanta.",
-      "falso"
+      "falso",
+      "sarebbe ipocrita rimpiangere i centri storici degli anni Settanta"
      ],
      [
       "In alcune scuole del centro si parla già di accorpamenti.",
@@ -4088,7 +4107,8 @@
      ],
      [
       "Per l'autore il turismo non porta alcun beneficio economico.",
-      "falso"
+      "falso",
+      "Si dice spesso che il turismo porta ricchezza, ed è vero"
      ]
     ],
     "hunt": {
@@ -4590,7 +4610,8 @@
      ],
      [
       "Il marito di Teresa sapeva per chi aveva votato la moglie.",
-      "falso"
+      "falso",
+      "lei rispose che era una cosa sua"
      ],
      [
       "Rosa votò per la monarchia.",
@@ -4598,7 +4619,8 @@
      ],
      [
       "Il seggio si trovava nella chiesa del paese.",
-      "falso"
+      "falso",
+      "Il seggio era stato allestito nella scuola elementare"
      ],
      [
       "Il narratore conserva ancora il certificato elettorale della nonna.",
@@ -5045,7 +5067,8 @@
      ],
      [
       "Il Comune ha regalato le case ai nuovi residenti.",
-      "falso"
+      "falso",
+      "il Comune non aveva regalato niente"
      ],
      [
       "La traduttrice è arrivata a Roccavecchia da Milano.",
@@ -5057,7 +5080,8 @@
      ],
      [
       "L'illustratrice sostiene che vivere a Roccavecchia sia facile.",
-      "falso"
+      "falso",
+      "ci ha pregato di non scrivere che è tutto facile"
      ]
     ],
     "hunt": {
@@ -5498,7 +5522,8 @@
      ],
      [
       "Il vigile aveva avvisato l'autore del giorno del controllo.",
-      "falso"
+      "falso",
+      "Nessuno mi aveva detto quando sarebbe venuto"
      ],
      [
       "L'autore lavora già in uno studio di architettura torinese.",
@@ -5506,7 +5531,8 @@
      ],
      [
       "Secondo l'autore, la prima risposta negativa è quasi sempre definitiva.",
-      "falso"
+      "falso",
+      "spesso è la risposta di quel giorno, non quella definitiva"
      ],
      [
       "Alla fine la laurea dell'autore è stata riconosciuta.",
@@ -5950,7 +5976,8 @@
      ],
      [
       "I due soccorritori hanno trovato l'anziano svenuto in camera da letto.",
-      "falso"
+      "falso",
+      "I due hanno trovato l'anziano seduto per terra nel corridoio"
      ],
      [
       "Samuele conosceva già l'anziano prima dell'incendio.",
@@ -5958,7 +5985,8 @@
      ],
      [
       "L'anziano è ancora ricoverato in ospedale.",
-      "falso"
+      "falso",
+      "è stato dimesso ieri pomeriggio"
      ],
      [
       "Il sindaco incontrerà Samuele la settimana prossima.",
@@ -6466,11 +6494,13 @@
      ],
      [
       "Secondo l'autore, il burocratese è un fenomeno nato negli ultimi anni.",
-      "falso"
+      "falso",
+      "Il fenomeno non è nuovo"
      ],
      [
       "Tutte le amministrazioni italiane ormai si attengono alle guide alla scrittura chiara.",
-      "falso"
+      "falso",
+      "Molti uffici si sono attenuti alle nuove indicazioni per qualche mese, per poi tornare alle vecchie abitudini"
      ],
      [
       "L'autore lavora come consulente linguistico per un Comune.",
@@ -6916,7 +6946,8 @@
     "vf": [
      [
       "Secondo l'autore, uno studio finanziato da un'azienda è sempre falso.",
-      "falso"
+      "falso",
+      "Essere finanziati da un'azienda non rende automaticamente falsa una ricerca"
      ],
      [
       "Per l'autore, un singolo studio è un indizio e non una prova.",
@@ -6928,7 +6959,8 @@
      ],
      [
       "Secondo l'articolo, per giudicare uno studio bisogna essere esperti di statistica.",
-      "falso"
+      "falso",
+      "Non occorre saper calcolare le statistiche"
      ],
      [
       "L'autore attribuisce una parte di responsabilità anche ai giornalisti e alle università.",
@@ -7371,7 +7403,8 @@
      ],
      [
       "Chiara lavora alla ricerca della materia oscura.",
-      "falso"
+      "falso",
+      "Altri gruppi, lavorando nelle sale accanto, danno la caccia alla materia oscura"
      ],
      [
       "Davide vorrebbe lasciare il laboratorio dopo il dottorato.",
@@ -7830,7 +7863,8 @@
      ],
      [
       "Beppe consiglia di usare «fregarsene» con il capo per sembrare sinceri.",
-      "falso"
+      "falso",
+      "Fregarsene, per esempio, è molto espressivo ma poco diplomatico"
      ],
      [
       "La vicina di Beppe ha appena perso il lavoro.",
@@ -7838,7 +7872,8 @@
      ],
      [
       "Secondo Beppe, a Julián servirà di più il passato remoto di questi verbi.",
-      "falso"
+      "falso",
+      "ti servono più del passato remoto"
      ],
      [
       "Julián ha già usato «me la cavo» con i suoi colleghi.",
@@ -8265,7 +8300,8 @@
      ],
      [
       "Secondo la professoressa, «attimino» è accettato anche dai puristi.",
-      "falso"
+      "falso",
+      "fa inorridire i puristi"
      ],
      [
       "Il suffisso -one può rendere maschile un nome femminile.",
@@ -8277,7 +8313,8 @@
      ],
      [
       "Il fumetto si chiama così perché è un libro di piccole dimensioni.",
-      "falso"
+      "falso",
+      "il nome viene dalle nuvolette che contengono le battute dei personaggi"
      ]
     ],
     "hunt": {
@@ -8732,7 +8769,8 @@
     "vf": [
      [
       "Federica vive attualmente da sola in un monolocale.",
-      "falso"
+      "falso",
+      "oggi divide con altre due ragazze un trilocale in periferia"
      ],
      [
       "Il numero di alloggi turistici è più che triplicato in cinque anni.",
@@ -8748,7 +8786,8 @@
      ],
      [
       "Per sfrattare un inquilino moroso servono in media dodici mesi.",
-      "falso"
+      "falso",
+      "per sfrattarlo servono in media diciotto mesi"
      ]
     ],
     "hunt": {
@@ -9208,11 +9247,13 @@
     "vf": [
      [
       "Teresa a scuola poteva parlare liberamente in dialetto.",
-      "falso"
+      "falso",
+      "A Teresa, il dialetto, a scuola glielo avevano proibito"
      ],
      [
       "Giorgia parla il dialetto in modo fluente.",
-      "falso"
+      "falso",
+      "Non lo parlo bene"
      ],
      [
       "Marta Colonna insegna in un'università del Nord.",
@@ -9748,7 +9789,8 @@
     "vf": [
      [
       "Secondo l'autore, la proposta è del tutto nuova nel dibattito italiano.",
-      "falso"
+      "falso",
+      "una proposta che, periodicamente, riaffiora"
      ],
      [
       "L'autore suggerisce di cominciare dalle elezioni amministrative.",
@@ -10199,7 +10241,8 @@
      ],
      [
       "Nel Sistema periodico ogni capitolo porta il nome di una città.",
-      "falso"
+      "falso",
+      "ogni capitolo porta il nome di un elemento chimico"
      ],
      [
       "L'autrice ha tradotto in spagnolo tutti e quattro gli autori citati.",
@@ -10207,7 +10250,8 @@
      ],
      [
       "Secondo l'autrice, in spagnolo «éxito» può indicare anche un risultato negativo.",
-      "falso"
+      "falso",
+      "in spagnolo éxito indica soltanto un risultato positivo"
      ],
      [
       "Anche il professore di Buenos Aires era un traduttore.",
@@ -10641,7 +10685,8 @@
      ],
      [
       "Durante la sperimentazione la produzione è leggermente diminuita.",
-      "falso"
+      "falso",
+      "La produzione non solo non è diminuita, ma è cresciuta"
      ],
      [
       "Luca usa il venerdì libero anche per seguire un corso serale.",
@@ -10649,7 +10694,8 @@
      ],
      [
       "Tutti i reparti hanno applicato la settimana corta senza difficoltà.",
-      "falso"
+      "falso",
+      "in un reparto, quello della manutenzione, la gestione delle urgenze si è rivelata più complicata del previsto"
      ],
      [
       "Sara ha chiesto di tornare all'orario di cinque giorni.",

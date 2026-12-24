@@ -41,10 +41,10 @@
     ],
     "vf": [
       ["Oggi l'aria del centro è più pulita di un anno fa.", "vero"],
-      ["Il servizio di navette è partito insieme alla chiusura del centro.", "falso"],
+      ["Il servizio di navette è partito insieme alla chiusura del centro.", "falso", "è arrivato solo a marzo, dopo mesi di proteste"],
       ["L'assessore ha dato le dimissioni.", "non si dice"],
       ["Delle tre aree di sosta promesse ne è stata aperta una.", "vero"],
-      ["L'autore è contrario alla pedonalizzazione.", "falso"]
+      ["L'autore è contrario alla pedonalizzazione.", "falso", "penso … che la decisione sia stata giusta"]
     ],
     "hunt": {
       "label": "Tocá los auxiliares del congiuntivo passato",

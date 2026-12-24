@@ -86,7 +86,8 @@
       ],
       [
         "Il Comune ha regalato le case ai nuovi residenti.",
-        "falso"
+        "falso",
+        "il Comune non aveva regalato niente"
       ],
       [
         "La traduttrice è arrivata a Roccavecchia da Milano.",
@@ -98,7 +99,8 @@
       ],
       [
         "L'illustratrice sostiene che vivere a Roccavecchia sia facile.",
-        "falso"
+        "falso",
+        "ci ha pregato di non scrivere che è tutto facile"
       ]
     ],
     "hunt": {

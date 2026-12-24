@@ -92,7 +92,8 @@
       ],
       [
         "I due soccorritori hanno trovato l'anziano svenuto in camera da letto.",
-        "falso"
+        "falso",
+        "I due hanno trovato l'anziano seduto per terra nel corridoio"
       ],
       [
         "Samuele conosceva già l'anziano prima dell'incendio.",
@@ -100,7 +101,8 @@
       ],
       [
         "L'anziano è ancora ricoverato in ospedale.",
-        "falso"
+        "falso",
+        "è stato dimesso ieri pomeriggio"
       ],
       [
         "Il sindaco incontrerà Samuele la settimana prossima.",
