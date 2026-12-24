@@ -2113,10 +2113,10 @@
           "¿Qué hizo famoso a Elias?",
           [
             "la primera edición, de 1939",
-            "una edición de bolsillo, de viejo",
+            "una edición de bolsillo, cuando ya era viejo",
             "un premio en Inglaterra"
           ],
-          "una edición de bolsillo, de viejo"
+          "una edición de bolsillo, cuando ya era viejo"
         ]
       ],
       "vf": [

@@ -719,7 +719,9 @@
       var v = VOC[w].v, art = (R.vocab || {}).article, a = plano(art ? v[0].replace(art, "") : v[0]), b = plano(String(v[1]).split(/[;,(]/)[0].replace(/^(el|la|los|las|un|una)\s+/, ""));
       return !falso(w) && a.length > 2 && b.length > 2 && dist(a, b) <= Math.max(a.length, b.length) * 0.3;
     };
-    var recog = fresh.filter(function (w) { return !pair || !clara(w); }).map(function (w, k) { return vocabItem(w, state, false, k % 2 === 1); });
+    // (its card, its meaning, writing it: three screens for each word were eighteen for six.
+    //  One of every two goes from the card straight to writing it, which is what fixes it)
+    var recog = fresh.filter(function (w, k) { return !pair || !clara(w) && k % 2 === 0; }).map(function (w, k) { return vocabItem(w, state, false, k % 2 === 1); });
     // each new word written later in the round, three or more after it was met
     var writeNew = pair ? fresh.map(function (w, k) { return vocabItem(w, state, true, k % 2 === 0); }) : [];
     var room = Math.max(0, size - recog.length - writeNew.length);

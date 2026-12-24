@@ -10,7 +10,7 @@
  *                    Pan y otros 2019, con conjugaciones del español)
  *
  * Una ronda queda hecha con 60 % a la primera; si no llega, se hace otra vez
- * y con esa alcanza: lo que falló vuelve solo en el repaso.  Dentro de cada
+ * (más corta, de seis) y con esa alcanza: lo que falló vuelve solo en el repaso.  Dentro de cada
  * ronda va de lo corto a lo largo.
  *
  * state.weekStats[semana].rondas = { elegir: { pct, n }, escribir: …, mezclar: … }
@@ -28,11 +28,14 @@
 
   function byId(id) { return LISTA.filter(function (r) { return r.id === id; })[0] || null; }
   function box(state, week) { return ((state.weekStats || {})[week] || {}).rondas || null; }
+  // The second time, short: what failed comes first (26 questions with the same title sent anyone home).
+  var OTRA = 6;
+  function cuantas(r, b) { return b && b.n && !hecha(b) ? Math.min(OTRA, r.n) : r.n; }
   function hecha(b) { return !!b && (b.pct >= PASA || b.n >= 2); }
   // The practice of the week: { done, of, next, list: [{ id, name, para, n, pct, done }] }
   function plan(state, week) {
     var ws = (state.weekStats || {})[week] || {}, b = ws.rondas;
-    var list = LISTA.map(function (r) { var x = b && b[r.id]; return { id: r.id, name: r.name, para: r.para, n: r.n, pct: x ? x.pct : null, done: hecha(x) }; });
+    var list = LISTA.map(function (r) { var x = b && b[r.id]; return { id: r.id, name: r.name, para: r.para, n: cuantas(r, x), pct: x ? x.pct : null, done: hecha(x) }; });
     var left = list.filter(function (r) { return !r.done; });
     // the weeks practised before there were rounds: twenty right answers
     var old = !b && (ws.right || 0) >= 20;
@@ -56,7 +59,7 @@
   /* o: { map, only (the parts of the lesson already read), silent } */
   function build(course, w, state, id, o) {
     o = o || {};
-    var D = root.Drills, map = o.map || D.itemsById(course), r = byId(id) || LISTA[0], have = {};
+    var D = root.Drills, map = o.map || D.itemsById(course), r0 = byId(id) || LISTA[0], r = Object.assign({}, r0, { n: cuantas(r0, (box(state, w.week) || {})[r0.id]) }), have = {};
     var ok = function (it) { return it && !have[it.id] && !(o.silent && (it.type === "listen" || it.type === "dictation")); };
     var own = (w.items || []).filter(function (x) { return !o.only || o.only[x]; }).map(function (x) { return map[x]; }).filter(ok);
     var viejas = null, antes = function () {

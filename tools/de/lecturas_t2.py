@@ -433,7 +433,7 @@ Warum änderte sich das? Elias suchte die Antwort am Hof, wo viele Menschen eng 
             "questions": [
                 ["¿Qué leía Elias en Londres?", ["libros viejos de buenos modales", "novelas sobre reyes", "diarios alemanes"], "libros viejos de buenos modales"],
                 ["¿Cómo se comía a menudo en la época de Erasmo?", ["todos de una misma fuente", "cada uno con su tenedor", "de pie, en la cocina"], "todos de una misma fuente"],
-                ["¿Qué hizo famoso a Elias?", ["la primera edición, de 1939", "una edición de bolsillo, de viejo", "un premio en Inglaterra"], "una edición de bolsillo, de viejo"],
+                ["¿Qué hizo famoso a Elias?", ["la primera edición, de 1939", "una edición de bolsillo, cuando ya era viejo", "un premio en Inglaterra"], "una edición de bolsillo, cuando ya era viejo"],
             ],
             "vf": [
                 ["Elias war 1939 schon berühmt.", "falsch", "Erst das Taschenbuch, das 1976 erschien, machte ihn berühmt"],

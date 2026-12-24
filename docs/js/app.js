@@ -3641,6 +3641,8 @@
     else if (kind === "lettura") {
       var epL = Letture.byId(arg);
       items = Letture.session(epL);
+      // read choosing the forms: looking for them once more is done with the eyes
+      if ((state.eligiendo || {})[arg]) items = items.filter(function (x) { return x.type !== "hunt"; });
       // the serial asks its three questions at the end of the episode: here, the rest
       var hechas = epL && (state.puntate || {})[epL.id];
       if (hechas && Date.now() - (hechas.at || 0) < 12 * 3600000) items = items.filter(function (x) { return !/:\d+$/.test(x.id); });
