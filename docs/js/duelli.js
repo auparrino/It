@@ -91,8 +91,9 @@
     var pick = function (l) { return l.map(function (k) { return { k: k, r: rank(k) }; }).sort(function (a, b) { return a.r - b.r; }).slice(0, 4).map(function (o) { return o.k; }); };
     var ks = shuffle(pick(even).concat(pick(odd)), rnd), out = [];
     ks.forEach(function (k, i) {
-      out.push(item(d, k));
       var c = i < 2 ? cueItem(d, k, rnd) : null;
+      // the clue is asked right after: the correction does not say it before
+      out.push(c ? Object.assign(item(d, k), { note: "" }) : item(d, k));
       if (c) out.push(c);
     });
     return out;

@@ -180,7 +180,7 @@ WEEK = {
             },
             {
                 "h": "Fuentes: zufolge, laut",
-                "r": "**zufolge** = «según» y es especial: va **detrás** del sustantivo y pide **dativo**: *dem Bericht zufolge*. **laut** (según) va delante, con dativo o genitivo, y muchas veces sin artículo: *laut Statistik, laut Angaben der Firma*. Las dos citan una fuente: el que habla no se hace responsable, como con *soll*.",
+                "r": "**zufolge** = «según» y es especial: va **detrás** del sustantivo y pide **dativo**: *dem Bericht zufolge*. **laut** (según) va delante, con dativo o genitivo, y muchas veces sin artículo: *laut Statistik, laut Angaben der Firma*. Las dos citan una fuente: el que habla no se hace responsable, como con *soll*. Por eso alcanza con el indicativo (*Laut Polizei ist niemand verletzt*); en la prensa vas a ver también el Konjunktiv I (*Laut Polizei sei niemand verletzt*), que lo marca dos veces.",
                 "ex": [
                     ["*Dem Bericht zufolge* ist der Gewinn um 5 % gestiegen.", "Según el informe, la ganancia subió un 5 %."],
                     ["*Experten zufolge* droht eine Rezession.", "Según los expertos, amenaza una recesión."],

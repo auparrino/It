@@ -110,7 +110,7 @@
     "w-50": { q: "En 1924 un filósofo defiende la cortesía y hasta las máscaras. ¿Contra qué idea?", o: ["La de que la ciudad enferma", "La de vivir todos en comunidad", "La de que la plata arruina todo"], a: 1,
       frag: "In der totalen Gemeinschaft muss jeder sein Inneres zeigen, wodurch er schutzlos wird", r: "Contra la comunidad total, donde hay que mostrarlo todo y uno queda sin defensa." },
     "w-51": { q: "Austria entra en Europa y exige proteger por escrito 23… ¿qué?", o: ["Recetas", "Montañas y lagos", "Palabras"], a: 2,
-      frag: "ein eigenes Protokoll mit 23 österreichischen Wörtern", r: "Palabras, casi todas de comida: decir «Erdäpfel» y no «Kartoffeln» era no ser alemán." },
+      frag: "ein eigenes Protokoll mit 23 österreichischen Wörtern", r: "Palabras, todas de comida: decir «Erdäpfel» y no «Kartoffeln» era no ser alemán." },
     "w-52": { q: "Los ciegos de guerra premian a una poeta, y ella les da un discurso. ¿De qué les habla?", o: ["De abrir los ojos", "De olvidar la guerra", "De perdonar a los jefes"], a: 0,
       frag: "dass ihm die Augen aufgehen", r: "De abrir los ojos a la verdad: no dice que haga feliz, dice que se puede soportar." }
   };

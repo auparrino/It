@@ -122,6 +122,12 @@
     return nx ? '<p class="muted small">El próximo caso, en la semana ' + nx.week + ": " + lang(nx.title) + ". " + esc(nx.q) + "</p>" : "";
   }
 
+  // The misread paper that speaks of the one accused (its note names them); if none does, the first.
+  function pista(c, m, v) {
+    var r = rec(H.state(), c.id), ws = (String(c.o[v]).match(/\p{Lu}[\p{L}]{2,}/gu) || []);
+    return m.filter(function (k) { return ws.some(function (w) { return String(c.docs[k].nota[r.n[k]]).indexOf(w) >= 0; }); })[0] || m[0];
+  }
+
   function save(id) {
     var st = H.state();
     if (!st.casos || typeof st.casos !== "object" || Array.isArray(st.casos)) st.casos = {};
@@ -162,7 +168,7 @@
         if (v === c.a) return cerrar(c, r, !r.m);
         r.m++; H.fx(false); H.persist();
         if (r.m >= 3) return cerrar(c, r, false);
-        S.no = "<b>No cierra: " + esc(c.o[v]) + ".</b> " + (m.length ? "Hay algo mal leído en este papel: <b>" + esc(c.docs[m[0]].tipo) + "</b>. Tocalo en la libreta y volvé a leerlo despacio."
+        S.no = "<b>No cierra: " + esc(c.o[v]) + ".</b> " + (m.length ? "Hay algo mal leído en este papel: <b>" + esc(c.docs[pista(c, m, v)].tipo) + "</b>. Tocalo en la libreta y volvé a leerlo despacio."
           : "Los papeles los leíste bien: volvé a mirar cómo encajan entre sí.");
         H.render();
         try { $(".ex-no").scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) { /* */ }

@@ -121,8 +121,10 @@ WEEK = {
                 ],
                 "warn": "El sustantivo **recibe** la acción: la mail no escribe, *es escrita*. Por eso «*die Mail, die von ihm geschrieben hat*» está mal: hace falta *wurde* (o *worden ist*).",
                 "q": [
-                    q("*das 2010 gebaute Stadion* =", "das Stadion, das 2010 gebaut wurde", ["das Stadion, das 2010 gebaut wurde", "das Stadion, das 2010 gebaut hat", "das Stadion, das 2010 baut"]),
-                    q("*die seit Monaten gesperrte Straße* =", "die Straße, die seit Monaten gesperrt ist", ["die Straße, die seit Monaten gesperrt ist", "die Straße, die seit Monaten sperrt", "die Straße, die seit Monaten gesperrt hat"]),
+                    q("*das 2010 gebaute Stadion* =", "das Stadion, das 2010 gebaut wurde", ["das Stadion, das 2010 gebaut wurde", "das Stadion, das 2010 gebaut hat", "das Stadion, das 2010 baut"],
+                      why="El estadio no construyó nada, lo construyeron: la relativa va en pasiva, *gebaut wurde*."),
+                    q("*die seit Monaten gesperrte Straße* =", "die Straße, die seit Monaten gesperrt ist", ["die Straße, die seit Monaten gesperrt ist", "die Straße, die seit Monaten sperrt", "die Straße, die seit Monaten gesperrt hat"],
+                      why="La calle está cortada desde hace meses: es un estado, *ist* + participio. Ella no corta nada, así que *hat* no va."),
                 ],
             },
             {

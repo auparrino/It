@@ -149,7 +149,8 @@ WEEK = {
                 ],
                 "warn": "*herumreden* es separable: *Er redet um den heißen Brei herum*. Y *ins Fettnäpfchen treten* hace el Perfekt con *sein*, porque hay movimiento: *Ich bin ins Fettnäpfchen getreten*.",
                 "q": [
-                    q("Le preguntaste a una mujer para cuándo espera el bebé, y no está embarazada. ¿Qué hiciste?", "ins Fettnäpfchen getreten", ["ins Fettnäpfchen getreten", "auf dem Schlauch gestanden", "die Kirche im Dorf gelassen"]),
+                    q("Le preguntaste a una mujer para cuándo espera el bebé, y no está embarazada. ¿Qué hiciste?", "ins Fettnäpfchen getreten", ["ins Fettnäpfchen getreten", "auf dem Schlauch gestanden", "die Kirche im Dorf gelassen"],
+                      why="Metiste la pata: *ins Fettnäpfchen treten*. *auf dem Schlauch stehen* es no caer, y *die Kirche im Dorf lassen*, no exagerar."),
                     q("*um den heißen Brei herumreden* significa…", "andar con vueltas", ["andar con vueltas", "meter la pata", "hablar demasiado rápido"]),
                 ],
             },

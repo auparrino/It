@@ -170,7 +170,8 @@ WEEK = {
                 "more": ["La semana que viene vas a usar *-bar* como alternativa a la pasiva: *Das Gerät ist reparierbar* = se puede reparar."],
                 "q": [
                     q("«Se puede hacer» →", "machbar", ["machbar", "mächtig", "gemacht"]),
-                    q("«Sin trabajo» →", "arbeitslos", ["arbeitslos", "arbeitsam", "arbeitsfähig"]),
+                    q("«Sin trabajo» →", "arbeitslos", ["arbeitslos", "arbeitsam", "arbeitsfähig"],
+                      why="*-los* es «sin»: *arbeitslos*. *arbeitsam* es «trabajador», y *arbeitsfähig*, «en condiciones de trabajar»."),
                 ],
             },
             {

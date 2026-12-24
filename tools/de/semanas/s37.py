@@ -200,7 +200,8 @@ WEEK = {
                 "tip": "La estructura es la misma del Perfekt, pero con *werden* conjugado adelante y *haben/sein* en infinitivo al final: *er hat geschlafen* → *er wird geschlafen haben*.",
                 "q": [
                     q("*Sie wird den Zug verpasst haben* significa…", "Habrá perdido el tren.", ["Habrá perdido el tren.", "Va a perder el tren.", "Tuvo que perder el tren."]),
-                    q("Completá: *Er wird schon nach Hause gegangen ___.*", "sein", ["sein", "haben", "werden"]),
+                    q("Completá: *Er wird schon nach Hause gegangen ___.*", "sein", ["sein", "haben", "werden"],
+                      why="*gehen* va con *sein*, y al final queda en infinitivo: *gegangen sein*. *haben* es para verbos como *vergessen*."),
                     q("«Para junio habré terminado la carrera» (formal):", "Bis Juni werde ich das Studium abgeschlossen haben.", ["Bis Juni werde ich das Studium abgeschlossen haben.", "Bis Juni werde ich das Studium abschließen haben.", "Bis Juni habe ich das Studium abschließen werden."]),
                 ],
             },

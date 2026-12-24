@@ -116,7 +116,8 @@ WEEK = {
                 "warn": "«Antes de + infinitivo» no se arma con *zu*: *Bevor ich esse…*, no *Bevor zu essen*. Con un sustantivo va la preposición *vor*: *vor dem Essen*.",
                 "more": ["*bevor* (conjunción) no es *vorher* (adverbio, «antes»): *Ich esse. Vorher wasche ich mir die Hände.*"],
                 "q": [
-                    q("«Antes de irse, cerró la ventana.»", "Bevor er ging, schloss er das Fenster.", ["Bevor er ging, schloss er das Fenster.", "Bevor zu gehen, schloss er das Fenster.", "Bevor er ging, er schloss das Fenster."]),
+                    q("«Antes de irse, cerró la ventana.»", "Bevor er ging, schloss er das Fenster.", ["Bevor er ging, schloss er das Fenster.", "Bevor zu gehen, schloss er das Fenster.", "Bevor er ging, er schloss das Fenster."],
+                      why="*bevor* no lleva infinitivo: va con sujeto y verbo al final, *bevor er ging*. Y después de la coma sigue el otro verbo."),
                     q("Completá: *___ dem Frühstück lese ich die Zeitung.*", "Vor", ["Vor", "Bevor", "Vorher"],
                       why="*dem Frühstück* es un sustantivo: *vor*. *bevor* necesita un verbo: *bevor ich frühstücke*."),
                 ],

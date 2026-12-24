@@ -480,6 +480,9 @@
         : { kind: "table", prompt: "Completá la tabla",
             stem: (name0 ? name0 + ": " : "") + rowLabel + (colLabel ? " → " + colLabel : ""),
             answer: p.cell, options: shuffle([p.cell].concat(col.slice(0, 2)), rnd) };
+      // its own row is what answers it
+      var fila = t.rows[p.ri].map(function (x) { return String(x || "").trim(); }).filter(function (x) { return x && x !== "—"; }).join(" · ");
+      if (fila.length <= 160) q.why = fila;
       if (avoid && avoid[key(q)]) continue;
       return q;
     }
@@ -528,6 +531,8 @@
     if (k) av[k] = 1;
     var qs = (b.q || []).concat(b.qq || []).filter(function (q) { return qkey(q) !== k; });
     var h = qs.length ? qs[Math.floor(rnd() * qs.length)] : null;
+    // no other written by hand: the same one again, before one that asks something else
+    if (!h && not && not.options && not.options.length > 1 && !(b.table && b.table.rows)) h = not;
     if (h) return { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer, options: shuffle(h.options.slice(), rnd), fig: h.fig, why: h.why };
     return gapQuestion(b, rnd, week, av);
   }
@@ -647,7 +652,9 @@
       var cs = row.map(function (c) { return String(c || "").trim(); }).filter(function (c) { return c && c !== "—"; });
       add(cs.map(function (c) { return /\*/.test(c) ? c : c; }).join(" · "), 0.4);
     });
-    (b.ex || []).forEach(function (p) { add(p[0] + (p[1] ? " = " + p[1] : ""), 0.2); });
+    // (not the example the question was made of: it says again what is on the screen)
+    var salio = ws(String(q.stem || "").replace(/_{3,}/, q.answer)).join(" ");
+    (b.ex || []).filter(function (p) { return !salio || ws(p[0]).join(" ").indexOf(salio) < 0; }).forEach(function (p) { add(p[0] + (p[1] ? " = " + p[1] : ""), 0.2); });
     var best = null, bs = 0;
     all.forEach(function (c) {
       var has = {}; ws(c.t).forEach(function (w) { has[w] = 1; });

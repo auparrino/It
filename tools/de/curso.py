@@ -1584,7 +1584,7 @@ WEEKS.append({
         # parte 0 — cientos, miles y años
         ch(0, "¿Cómo se dice el año?", "1998", "neunzehnhundertachtundneunzig", ["neunzehnhundertachtundneunzig", "tausendneunhundertachtundneunzig", "neunzehnhundertneunundachtzig"], "De 1100 a 1999, el año va en centenas: *neunzehnhundert* + *achtundneunzig*. «Mil novecientos» es el calco del castellano."),
         ch(0, "Elegí la forma correcta.", "(Nací en 1990.)", "Ich bin 1990 geboren.", ["Ich bin 1990 geboren.", "Ich bin in 1990 geboren.", "Ich bin am 1990 geboren."], "El año va solo o con *im Jahr*: nunca «in 1990»."),
-        ch(0, "¿Qué número es?", "dreihundertzwölf", "312", ["312", "320", "3012"], "*dreihundert* (300) + *zwölf* (12)."),
+        ch(0, "¿Qué número es?", "dreihundertzwölf", "312", ["312", "320", "3012"], "Los cientos van primero, *dreihundert* (*drei* + *hundert*, 300), y después *zwölf* (12). Mil es *tausend*."),
         cz(0, "Escribí el número en letras.", "250 = ___", "zweihundertfünfzig", note="Cientos + el resto, todo junto: *zweihundert* + *fünfzig*."),
         cz(0, "Escribí el año en letras.", "2024 = ___", "zweitausendvierundzwanzig", note="Desde el 2000, con *tausend*: *zweitausend* + *vierundzwanzig* (unidad primero)."),
         cz(0, "Escribí el año en letras.", "1985 = ___", "neunzehnhundertfünfundachtzig", note="*neunzehnhundert* (diecinueve cientos) + *fünfundachtzig*: nada de *tausend*."),

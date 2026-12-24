@@ -17,8 +17,8 @@
       q: "¿Quién se llevó la lámpara?",
       docs: [
         { tipo: "Nota de Herr Berg al profesor, a la mañana",
-          text: "Die Tür ist nicht kaputt. Wer hat einen Schlüssel? Ich habe einen, und Frau Klein hat auch einen. – Paul, hast du keinen Schlüssel? – Doch. – Anna, hast du keinen Schlüssel? – Nein. Herr Berg",
-          gloss: { "kaputt": "rota" },
+          text: "Die Tür ist nicht kaputt. Wer hat einen Schlüssel? Ich habe einen. Frau Klein hat auch einen, aber er ist kaputt. – Paul, hast du keinen Schlüssel? – Doch. – Anna, hast du keinen Schlüssel? – Nein. Herr Berg",
+          gloss: { "aber": "pero", "kaputt": "rota, roto" },
           q: "¿Quién no tiene llave?",
           o: ["Paul", "Anna", "Ninguno de los dos"], a: 1,
           nota: ["Paul no tiene llave; Anna sí", "Anna no tiene llave; Paul sí", "Ni Paul ni Anna tienen llave"],
@@ -50,7 +50,7 @@
           why: "*Er* es *der Tisch* y *sie* es *die Lampe*. En castellano las dos son «ella»; en alemán, el género dice de cuál habla." }
       ],
       o: ["Paul, el estudiante", "Frau Klein, la vecina", "Herr Berg, el portero", "Anna, la estudiante"], a: 2,
-      porque: "Anna no tenía llave (*Nein*). Paul sí, pero se pasó la fiesta buscando al portero (*Den Hausmeister sucht Paul*). Frau Klein no quería una lámpara, quería una mesa (*Lampentisch*). Queda Herr Berg. La lámpara (*sie*) pasó la noche en el cuarto de su hija, que por una vez estudió sin vela; a la hora del tren estaba otra vez en el taller.",
+      porque: "Anna no tenía llave (*Nein*). Paul sí, pero se pasó la fiesta buscando al portero (*Den Hausmeister sucht Paul*). Frau Klein quería una mesa y no una lámpara (*Lampentisch*), y además su llave estaba rota (*er*, el *Schlüssel*). Queda Herr Berg. La lámpara (*sie*) pasó la noche en el cuarto de su hija, que por una vez estudió sin vela; a la hora del tren estaba otra vez en el taller.",
       real: "Es cierto que Wilhelm Wagenfeld y Carl Jakob Jucker, alumnos del taller de metal del Bauhaus de Weimar, hicieron por esos años la que hoy se conoce como «lámpara Bauhaus», y que para la feria de otoño de Leipzig de 1924 se armó una serie chica, a mano. Venderla en serie fue un fracaso; hoy se sigue fabricando. La fiesta, la gente de la casa y los papeles son inventados.",
       src: [["Bauhaus-Leuchte (Wikipedia)", "https://de.wikipedia.org/wiki/Bauhaus-Leuchte"],
             ["Tecnolumen Magazin 1, del fabricante actual (PDF)", "https://fr.smow.ch/pdf/technolumen-magazin-01.pdf"]] },

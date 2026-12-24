@@ -65,7 +65,7 @@ WEEK = {
             },
             {
                 "h": "Dativo y plural: siempre -en",
-                "r": "En **dativo** y en todo el **plural**, la terminación es siempre **-en**. Las *-e* son solo cinco casilleros: los tres del nominativo singular y el acusativo femenino y neutro.",
+                "r": "Detrás de *der, die, das* o de *dieser*, en **dativo** y en todo el **plural** la terminación es siempre **-en**. Las *-e* son solo cinco casilleros: los tres del nominativo singular y el acusativo femenino y neutro.",
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativ", "der neue Rock", "die neue Bluse", "das neue Kleid", "die neuen Schuhe"],
                     ["Akkusativ", "den neuen Rock", "die neue Bluse", "das neue Kleid", "die neuen Schuhe"],
@@ -77,7 +77,7 @@ WEEK = {
                     ["Er hilft *der alten* Frau.", "Ayuda a la señora mayor."],
                     ["Das Kleid gehört *dem kleinen* Mädchen.", "El vestido es de la nena."],
                 ],
-                "warn": "En plural, aunque sea nominativo: *die neuen Schuhe*, no «die neue Schuhe».",
+                "warn": "En plural, aunque sea nominativo: *die neuen Schuhe*, no «die neue Schuhe». Sin artículo es otra cosa (*neue Schuhe*): lo ves en la semana 19.",
                 "tip": "Ante la duda, *-en* es la apuesta más segura: sale en once de los dieciséis casilleros.",
                 "more": ["*teuer* y *dunkel* pierden la *e* al declinarse: *die teuren Schuhe, der dunkle Mantel*."],
                 "q": [

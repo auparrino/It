@@ -55,7 +55,7 @@
   }
   function words(s) {
     var n = root.Engine && root.Engine.normalise ? root.Engine.normalise(s) : String(s == null ? "" : s).toLowerCase();
-    return deaccent(n).toLowerCase().replace(/[’`´]/g, "'").replace(/[^a-z0-9'\s-]/g, " ")
+    return deaccent(n).toLowerCase().replace(/[’`´]/g, "'").replace(/[^a-z\u0370-\u03ff0-9'\s-]/g, " ").replace(/ς(?=\s|$)/g, "σ")
       .split(/\s+/).filter(function (w) { return w && w !== "-" && w !== "'"; });
   }
   function lev(a, b) {
@@ -166,7 +166,8 @@
 
   function escRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
   // The letters of the answer, accent or not (è/e, á/a): what a note spells.
-  var FOLD = { a: "aàáâãä", e: "eèéêë", i: "iìíîï", o: "oòóôõö", u: "uùúûü", c: "cç", n: "nñ" };
+  var FOLD = { a: "aàáâãä", e: "eèéêë", i: "iìíîï", o: "oòóôõö", u: "uùúûü", c: "cç", n: "nñ",
+               α: "αά", ε: "εέ", η: "ηή", ι: "ιίϊΐ", ο: "οό", υ: "υύϋΰ", ω: "ωώ", σ: "σς", ς: "σς" };
   function foldRe(s) {
     return deaccent(s).split("").map(function (ch) {
       var l = ch.toLowerCase();

@@ -76,7 +76,7 @@
     if (n.st !== "open") return '<div class="card weekcard pu-card done" id="puntata"><span class="muted">' + esc(D.emoji) + " " + lang(D.title) + "</span>" +
       '<span class="small">✓ Episodio ' + n.n + " leído. " + (n.st === "week" ? "El próximo se abre en la semana " + e.week + "." : "Mañana sigue: <b>" + lang(e.title) + "</b>.") + "</span></div>";
     return '<div class="card weekcard pu-card" id="puntata">' + head + "<b>" + lang(first ? D.title : e.title) + "</b>" +
-      '<span class="muted">' + (first ? esc(D.blurb) : prev && prev.guess && g && g.g != null ? "Ayer dijiste: «" + esc(prev.guess.options[g.g]) + "». Hoy lo sabés." : esc(e.prev || "")) + "</span>" +
+      '<span class="muted">' + (first ? esc(D.blurb) : prev && prev.guess && g && g.g != null ? "La última vez dijiste: «" + esc(prev.guess.options[g.g]) + "». Hoy lo sabés." : esc(e.prev || "")) + "</span>" +
       '<span class="row" style="margin-top:10px"><button class="btn" data-pu="' + e.id + '">' + (first ? "Empezar · 3 minutos" : "Leer el episodio " + e.n + " · 3 minutos") + "</button></span></div>";
   }
 

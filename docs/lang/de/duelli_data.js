@@ -644,7 +644,7 @@
       A("Der ___ Pullover gefällt mir nicht.", "blaue", "blauen", "Der", "*Der Pullover* es el sujeto, nominativo singular → *-e*: *der blaue Pullover*.", ["Pullover", "gefällt"]),
       B("Ich nehme bitte den ___ Pullover.", "blauen", "blaue", "den", "*den* es acusativo masculino: dos marcas, *den … -en* → *den blauen Pullover*.", ["Pullover", "nehme"]),
       A("Das ___ Hemd ist zu eng.", "weiße", "weißen", "Das", "*Das Hemd*, neutro, sujeto en singular → *-e*: *das weiße Hemd*.", ["Hemd"]),
-      B("Die ___ Schuhe sind sehr bequem.", "neuen", "neue", "Schuhe", "*Schuhe* es plural, y en plural siempre va *-en*: *die neuen Schuhe*.", ["Die", "sind"]),
+      B("Die ___ Schuhe sind sehr bequem.", "neuen", "neue", "Schuhe", "*Schuhe* es plural, y detrás de *die* plural siempre va *-en*: *die neuen Schuhe*.", ["Die", "sind"]),
       A("Möchtest du die ___ Jacke anprobieren?", "grüne", "grünen", "Jacke", "*Jacke* es femenino singular: en acusativo no cambia nada → *-e*, *die grüne Jacke*.", ["die"]),
       B("Sie kommt mit der ___ Jacke ins Restaurant.", "roten", "rote", "mit der", "*mit der* es dativo, y en dativo siempre va *-en*: *mit der roten Jacke*.", ["Jacke"]),
       A("Wie viel kostet das ___ Kleid?", "rote", "roten", "das", "*das Kleid*, neutro singular y sujeto de *kostet* → *-e*: *das rote Kleid*.", ["Kleid"]),

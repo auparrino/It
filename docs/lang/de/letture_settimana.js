@@ -79,8 +79,8 @@
           "richtig"
         ],
         [
-          "Hannah Arendt hat zwei Kinder.",
-          "steht nicht im Text"
+          "Hannah Arendt ist in New York Professorin.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -160,8 +160,8 @@
           "richtig"
         ],
         [
-          "Luther hat sechs Kinder.",
-          "steht nicht im Text"
+          "Das Zimmer ist groß.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -243,8 +243,8 @@
           "richtig"
         ],
         [
-          "Jacob hat drei Kinder.",
-          "steht nicht im Text"
+          "Wilhelm macht den Buchstaben A.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -324,8 +324,8 @@
           "richtig"
         ],
         [
-          "Gutenberg hat drei Kinder.",
-          "steht nicht im Text"
+          "Eine Seite hat zwei Spalten.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -402,13 +402,13 @@
           "de política, países y ciudades"
         ],
         [
-          "¿Por qué Kant es «el reloj de Königsberg»?",
+          "¿Cómo va Kant a la universidad?",
           [
-            "porque sale a pasear siempre a la misma hora",
-            "porque arregla relojes",
-            "porque se levanta muy temprano"
+            "a pie",
+            "a caballo",
+            "en coche"
           ],
-          "porque sale a pasear siempre a la misma hora"
+          "a pie"
         ]
       ],
       "vf": [
@@ -421,8 +421,8 @@
           "richtig"
         ],
         [
-          "Kant hat einen Hund.",
-          "steht nicht im Text"
+          "Kant fährt gern in andere Städte.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -584,8 +584,8 @@
           "richtig"
         ],
         [
-          "Schabowski hat zwei Kinder.",
-          "steht nicht im Text"
+          "Viele Berliner gehen zur Grenze.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -759,8 +759,8 @@
           "richtig"
         ],
         [
-          "Goethe hat einen Hund.",
-          "steht nicht im Text"
+          "Die zwei Häuser sind sehr weit.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -918,8 +918,8 @@
       ],
       "vf": [
         [
-          "Die Hanse hatte einen König.",
-          "falsch"
+          "Die Hanse hatte mehr als tausend Schiffe.",
+          "steht nicht im Text"
         ],
         [
           "Die Kaufleute sind nach London gefahren.",
@@ -1314,8 +1314,8 @@
           "richtig"
         ],
         [
-          "Katharina hat drei Kinder.",
-          "steht nicht im Text"
+          "Heute gibt es das Fest in Cannstatt nicht mehr.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -1409,8 +1409,8 @@
           "falsch"
         ],
         [
-          "Semmelweis hat drei Kinder.",
-          "steht nicht im Text"
+          "1850 geht Semmelweis aus Wien weg.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -1461,16 +1461,16 @@
       },
       "questions": [
         [
-          "¿Qué horario elige Schopenhauer para sus clases?",
+          "¿Qué piensa Schopenhauer de Hegel?",
           [
-            "el mismo que Hegel",
-            "uno bien temprano",
-            "uno en que Hegel no está"
+            "que es un charlatán",
+            "que es el mejor de Alemania",
+            "que escribe demasiado poco"
           ],
-          "el mismo que Hegel"
+          "que es un charlatán"
         ],
         [
-          "¿Qué espera Schopenhauer al elegir ese horario?",
+          "¿Qué espera Schopenhauer cuando elige la hora de Hegel?",
           [
             "que los comparen y lo elijan a él",
             "que Hegel se vaya de Berlín",
@@ -2000,8 +2000,8 @@
           "richtig"
         ],
         [
-          "Die Kinder in Trattenbach lernen mit Wittgenstein Englisch.",
-          "steht nicht im Text"
+          "Wittgenstein war als Lehrer sehr geduldig.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -2193,8 +2193,8 @@
           "richtig"
         ],
         [
-          "Nietzsche hätte gern ein Haus am See.",
-          "steht nicht im Text"
+          "Nietzsche war nie allein.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -2602,8 +2602,8 @@
           "richtig"
         ],
         [
-          "Felix Weil hatte viele Geschwister.",
-          "steht nicht im Text"
+          "1951 war das Institut noch in New York.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -2778,8 +2778,8 @@
       ],
       "vf": [
         [
-          "In der Küche hatten zwei Personen viel Platz.",
-          "falsch"
+          "Die Küche war auch in Wien sehr beliebt.",
+          "steht nicht im Text"
         ],
         [
           "In Frankfurt sind rund zehntausend solche Küchen gebaut worden.",
@@ -2986,8 +2986,8 @@
           "falsch"
         ],
         [
-          "Peter wollte vor dem Krieg Maler werden.",
-          "steht nicht im Text"
+          "Auch der Enkel von Käthe Kollwitz starb als Soldat.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -3043,13 +3043,13 @@
       },
       "questions": [
         [
-          "¿Por qué recibe un ciclomotor?",
+          "¿Qué tenía de raro ese regalo para él?",
           [
-            "porque es el trabajador invitado número un millón",
-            "porque ganó un concurso de trabajo",
-            "porque se lo regala su familia"
+            "no tenía registro para manejarlo",
+            "ya tenía otro igual en Portugal",
+            "lo tuvo que devolver al otro día"
           ],
-          "porque es el trabajador invitado número un millón"
+          "no tenía registro para manejarlo"
         ],
         [
           "¿Qué consecuencia tuvo pensar en «invitados»?",
@@ -3386,8 +3386,8 @@
           "richtig"
         ],
         [
-          "Kaspar konnte gut zeichnen.",
-          "steht nicht im Text"
+          "1833 bot der König Geld für den Täter.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -3590,8 +3590,8 @@
           "richtig"
         ],
         [
-          "Humboldts Bruder hat in Berlin Vorlesungen gehalten.",
-          "steht nicht im Text"
+          "Humboldt war Professor in Halle.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -4131,8 +4131,8 @@
           "falsch"
         ],
         [
-          "Wittgenstein spielte in Wien gern Fußball.",
-          "steht nicht im Text"
+          "Wittgenstein vergleicht eine Sprache mit einem Spiel.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -4452,8 +4452,8 @@
           "richtig"
         ],
         [
-          "Luxemburg lehnte die russische Revolution ganz und gar ab.",
-          "falsch"
+          "Paul Levi bekam für das Manuskript viel Geld.",
+          "steht nicht im Text"
         ],
         [
           "Lenin las das Manuskript und schrieb eine wütende Antwort.",
@@ -4676,8 +4676,8 @@
           "falsch"
         ],
         [
-          "Benjamin besuchte in Paris jede Woche das Kino.",
-          "steht nicht im Text"
+          "Benjamin schrieb den Aufsatz in New York.",
+          "falsch"
         ]
       ],
       "hunt": {
@@ -4948,13 +4948,13 @@
       },
       "questions": [
         [
-          "¿Quiénes formaban el público de Bachmann en Bonn?",
+          "¿Por qué obra le dieron el premio a Bachmann?",
           [
-            "hombres que habían quedado ciegos en la guerra",
-            "estudiantes de literatura de la universidad",
-            "funcionarios austríacos de visita en Bonn"
+            "por una obra para la radio",
+            "por un libro de poemas sobre la guerra",
+            "por un cuento sobre los nazis de Viena"
           ],
-          "hombres que habían quedado ciegos en la guerra"
+          "por una obra para la radio"
         ],
         [
           "¿Qué muestra la escena de «Unter Mördern und Irren»?",
@@ -4985,8 +4985,8 @@
           "falsch"
         ],
         [
-          "Bachmann hat mit dem Geld aus dem Preis eine Wohnung in Rom gekauft.",
-          "steht nicht im Text"
+          "Bachmann war noch ein Kind, als Hitlers Soldaten kamen.",
+          "richtig"
         ]
       ],
       "hunt": {

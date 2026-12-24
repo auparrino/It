@@ -93,7 +93,8 @@ WEEK = {
                 "warn": "El orden es participio + *werden*, nunca al revés: *…, dass der Müll getrennt wird*, no *…, dass der Müll wird getrennt*.",
                 "tip": "Es la regla de la semana 18: en la subordinada, el verbo conjugado cierra la oración. La pasiva no cambia nada.",
                 "q": [
-                    q("Completá: *Ich glaube, dass das Papier ___.*", "recycelt wird", ["recycelt wird", "wird recycelt", "recycelt werden"]),
+                    q("Completá: *Ich glaube, dass das Papier ___.*", "recycelt wird", ["recycelt wird", "wird recycelt", "recycelt werden"],
+                      why="Con *dass* el conjugado, *wird*, cierra la oración; el participio va justo antes. *Papier* es uno solo: *wird*."),
                     q("Completá: *Er ärgert sich, weil die Tonnen nicht ___.*", "geleert werden", ["geleert werden", "werden geleert", "geleert wird"],
                       why="*die Tonnen* es plural: *werden*. Y con *weil* el conjugado cierra la oración, después del participio."),
                 ],

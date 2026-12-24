@@ -115,7 +115,8 @@ WEEK = {
                 "tip": "Receta: probá el Konjunktiv I; si suena igual al indicativo, pasá al II; si el II suena igual al Präteritum, *würde* + infinitivo.",
                 "more": ["*kämen* sale del Präteritum *kamen* + diéresis. Así se forma el Konjunktiv II de todos los verbos irregulares (*ging → ginge*, *blieb → bliebe*): lo ves en el bloque «Leer el Konjunktiv II de los irregulares», al final de esta parte."],
                 "q": [
-                    q("Completá como en un diario (con el reemplazo): *Die Nachbarn sagen, sie ___ nichts gehört.*", "hätten", ["hätten", "haben", "habe"]),
+                    q("Completá como en un diario (con el reemplazo): *Die Nachbarn sagen, sie ___ nichts gehört.*", "hätten", ["hätten", "haben", "habe"],
+                      why="*sie haben* es igual en los dos modos: no se nota la cita, y se pasa al II, *hätten*. *habe* es de *er*."),
                     q("Completá como en un diario (con el reemplazo): *Die Firmen sagen, sie ___ keine Fachkräfte finden.* (können)", "könnten", ["könnten", "können", "könne"],
                       why="*sie können* sería igual al indicativo: por eso se pasa al II, *könnten*. *könne* es de *er*."),
                 ],

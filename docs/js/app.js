@@ -926,7 +926,7 @@
     var missed = repLeer.targets.filter(function (t, j) { return repLeer.done[j] === false && !t.gram; }), missG = repLeer.targets.filter(function (t, j) { return repLeer.done[j] === false && t.gram; });
     return '<button class="btn ghost" id="rlback">← a ' + UI.today + "</button>" +
       "<h1>" + ep.emoji + " " + esc(ep.title) + "</h1>" +
-      '<p class="lead">Repaso leyendo · ' + (tot - nG) + " palabras tuyas que se estaban enfriando" + (nG ? " y " + nG + (nG === 1 ? " por qué" : " porqués") : "") + "</p>" +
+      '<p class="lead">Repaso leyendo · ' + (tot - nG) + (tot - nG === 1 ? " palabra tuya que se estaba enfriando" : " palabras tuyas que se estaban enfriando") + (nG ? " y " + nG + (nG === 1 ? " por qué" : " porqués") : "") + "</p>" +
       '<div class="card"><p class="muted small">Leé de corrido. Cuando llegues a una palabra <span class="w mcg">así</span>, tratá de acordarte antes de tocarla.' + (nG ? ' En las <span class="w rlg">así</span> te pregunto por qué van de esa forma.' : "") + ' Las <span class="w gl">subrayadas</span> te las digo.</p>' +
         '<div class="text" lang="' + LG.tts + '">' + body + "</div>" +
         '<p class="muted small" id="rlcount" aria-live="polite">' + (left ? repLeer.n + " de " + tot + " repasadas" : "✓ Las " + tot + ", repasadas") + "</p></div>" +
@@ -1155,7 +1155,7 @@
     var ret = back ? habits.filter(function (c) { return c.id === "ritorno"; })[0] : null;
     // Over the path: only what comes before the next step (4.0).
     var over = top.html + pendHtml + (ret ? ret.html : gentle && !pend ? dosCard(gentle) : "") +
-      (maint || gentle ? "" : fine ? courseEndHtml(w, nm, due) : avisosHtml(w, plan, nm, !!ret)) + (maint || pend || ret ? "" : intriga());
+      (maint || gentle ? "" : fine ? courseEndHtml(w, nm, due) : avisosHtml(w, plan, nm, !!ret)) + (maint || pend ? "" : intriga());
     // Beside it (under it on a phone): the rest of the day.
     html += pend || gentle || ret ? "" : dosCard(gentle);
     // the serial and the real text are steps of the path; here, when they have something to say
@@ -1304,7 +1304,7 @@
     });
     [["oido", Finos.OIDO, "👂", "El oído: ¿qué dijo?", "un sonido cambia lo que se dijo"], ["calcos", Finos.CALCOS, "🪞", "Suena bien, ¿pero se dice?", "casi la mitad está bien: no alcanza con desconfiar"]].forEach(function (x) {
       var b = (state[x[0]] || {})["s" + wk];
-      if (state.silent && x[0] === "oido" || !x[1].some(function (y) { return y.week === wk; })) return;
+      if (state.silent && x[0] === "oido" || !x[1].some(function (y) { return y.week === wk; }) || x[1].filter(function (y) { return y.week <= wk; }).length < 6) return;
       out.push({ kind: x[0], arg: "", done: !!b && b.pct >= 80, opt: true, ico: x[2], title: x[3], sub: b ? "Tu mejor: " + b.pct + " %" : "Opcional · " + x[4] });
     });
     if (window.Debate) Object.keys(Debate.DATA).forEach(function (id) {
@@ -1395,6 +1395,8 @@
           : rv.done ? "Ya hiciste " + rv.done + " hoy; con esta tanda queda al día." : "Unos " + Math.max(2, Math.round(tanda / 4)) + " minutos. Lo que repasás a tiempo no se olvida.") + "</span>" +
         '<span class="row">' + (rr ? readingReviewBtn(rr, "btn") : "") + '<button class="btn' + (rr ? " ghost" : "") + '" id="herorev">' + (rr ? "Con fichas" : "Repasar") + "</button></span></div>";
     }
+    // the story read first does not take the review away: it stays, in a line
+    if (!rv.first && rv.due && !rv.done && !back) html += '<p class="devalt">🔁 Te espera un repaso corto <button class="tab" id="herorev">' + Math.min(TANDA, rv.due) + (rv.due === 1 ? " ficha" : " fichas") + "</button></p>";
     var pc = onPc(), alt = deviceMission(plan, nm, pc);
     if (alt) html += '<p class="devalt">' + (pc ? "💻 Ya que estás en la compu, con teclado rinde más: " : "📱 Lo que sigue es para escribir largo; en el celu queda más cómodo: ") +
       "<b>" + alt.title + '</b> <button class="tab" id="heroalt">Hacer esta</button></p>';
@@ -5610,7 +5612,7 @@
     var gap = /_{3,}/.test(l.stem || ""), lang = ' lang="' + esc(LG.tts || "") + '"', why = "";
     if (l.why) why = String(DV ? DV.plain(l.why) : l.why).split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/)[0];
     if (why.length > 170 || (why.split("*").length - 1) % 2) why = "";
-    var head = gap ? "<span" + lang + ">" + mk(l.stem).replace(/_{3,}/, "<b>" + esc(l.answer) + "</b>") + "</span>"
+    var head = gap ? "<span" + lang + ">" + mk(String(l.stem).replace(/(_{3,}[^(]{0,12}?)\s*\([^)]*\)/, "$1")).replace(/_{3,}/, "<b>" + esc(l.answer) + "</b>") + "</span>"
       : '<span class="muted">' + mk(l.es || l.stem || l.prompt || "") + "</span> <b" + lang + ">" + esc(l.answer) + "</b>";
     var given = String(l.given || "").trim();
     return "<li>" + head + (given && given.length <= 90 && Engine.normalise(given) !== Engine.normalise(l.answer) ? ' <small class="puse">pusiste <span class="diff"><b class="bad"' + lang + ">" + esc(given) + "</b></span></small>" : "") +
@@ -5631,6 +5633,9 @@
       : '<p class="note">✓ La semana ' + w.week + ' está completa.</p><button class="btn wide" id="backweek">Ver el camino →</button>') +
       (largo() ? '<p class="muted small">☕ Llevás ' + runScreens + " pantallas: buen punto para cortar" + (air ? " o para cambiar de aire" : "") + ". Queda todo guardado.</p>" : "") +
       (air ? '<button class="btn ghost wide" id="aire" data-ak="' + air.kind + '" data-ai="' + esc(air.id) + '"><small>Cambiar de aire</small> <span lang="' + LG.tts + '">' + esc(air.t) + "</span></button>" : "") +
+      // who already knows it does not have to go through everything
+      (nm && nm.kind !== "play2" && w.week >= DOMINA_GATE && lessonRead(w.week) && !weekStat(w.week).dominated && runKinds.length
+        ? '<p class="muted small">¿Ya lo sabés? <button class="linkish" id="saltar" data-mw="' + w.week + '">Dominala: 20 preguntas y se abre la semana ' + Math.min(NW(), w.week + 1) + "</button></p>" : "") +
       '<div class="row centerrow"><button class="btn ghost" id="cutstop">Listo por hoy</button>' + (extra || "") + "</div></div>";
   }
 
@@ -5749,6 +5754,11 @@
       "</div></div>";
     // the plan goes on: its next round is the button, not the reading
     if (round.kind === "practica" && !largo() && !Rondas.plan(state, round.week).all) return html + rowH;
+    // the review is how a sitting starts, not how it ends: on to the step that follows
+    if (/^(review|dos|micro|ritorno)$/.test(round.kind) && state.phase !== "mantenimiento") {
+      var sig = nextStepHtml(Math.min(state.unlocked || 1, NW()));
+      if (sig) return html + sig;
+    }
     return html + (so ? sobNextLine() + sobButtons(rowH, '<div class="row" style="margin-top:16px">') : rowH);
   }
 
@@ -5796,7 +5806,8 @@
       if (bl && bl.sure !== false) byB[bl.week + ":" + bl.i] = (byB[bl.week + ":" + bl.i] || 0) + 1;
     });
     sure = Object.keys(byB).sort(function (a, b) { return byB[b] - byB[a]; })[0];
-    if (sure && byB[sure] >= 2) {
+    // half of the round at least: with two items out of ten it named a rule nobody had practised
+    if (sure && byB[sure] >= Math.max(3, Math.ceil((round.n || (round.items || []).length) / 2))) {
       var sw = course.weeks[+sure.split(":")[0] - 1], sb = sw && sw.lesson && sw.lesson.blocks[+sure.split(":")[1]];
       if (sb && (sb.r || sb.h)) out.rule = { week: sw.week, title: sb.h || sw.title, key: String(sb.r || "").split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*])/)[0] };
     }
@@ -6988,6 +6999,7 @@
     on("#gym", function () { startRound("gym"); });
     on("#vocab", function () { startRound("vocab"); });
     on("#lez", function () { startLezione(); });
+    on("#saltar", function () { view.week = +$("#saltar").dataset.mw; view.tab = "percorso"; goMission("play2"); });
     on("#aire", function () {
       var b = $("#aire"), k = b.dataset.ak;
       runScreens = 0; runKinds = []; runT0 = Date.now();

@@ -135,7 +135,7 @@ Die Königin heißt Katharina. Sie ist jünger als der König und kennt die mäc
             "vf": [
                 ["1817 ist das Getreide billiger als 1815.", "falsch"],
                 ["Katharina ist jünger als der König.", "richtig"],
-                ["Katharina hat drei Kinder.", "steht nicht im Text"],
+                ["Heute gibt es das Fest in Cannstatt nicht mehr.", "falsch"],
             ],
             "hunt": {"label": "Tocá los comparativos y los superlativos (la palabra sola, sin am ni als)",
                      "targets": ["größte", "kälter", "nasser", "schlimmsten", "besser", "jünger", "mächtigsten", "schönsten", "kleiner"]},
@@ -173,7 +173,7 @@ Heute sagt jeder Arzt: Fühlst du dich krank? Dann ruh dich aus, und wasch dir d
             "vf": [
                 ["Viele Frauen möchten lieber in die zweite Klinik.", "richtig"],
                 ["1848 sterben in der ersten Klinik mehr Mütter als 1846.", "falsch"],
-                ["Semmelweis hat drei Kinder.", "steht nicht im Text"],
+                ["1850 geht Semmelweis aus Wien weg.", "richtig"],
             ],
             "hunt": {"label": "Tocá los pronombres reflexivos",
                      "targets": ["sich", "dich", "dir"]},
@@ -206,8 +206,8 @@ Und was meinst du? Hat man recht, wenn der Saal voll ist?
                 "professoren": "profesores", "philosophie": "filosofía", "erst": "recién", "erfolg": "éxito", "tot": "muerto",
             },
             "questions": [
-                ["¿Qué horario elige Schopenhauer para sus clases?", ["el mismo que Hegel", "uno bien temprano", "uno en que Hegel no está"], "el mismo que Hegel"],
-                ["¿Qué espera Schopenhauer al elegir ese horario?", ["que los comparen y lo elijan a él", "que Hegel se vaya de Berlín", "que la universidad le pague más"], "que los comparen y lo elijan a él"],
+                ["¿Qué piensa Schopenhauer de Hegel?", ["que es un charlatán", "que es el mejor de Alemania", "que escribe demasiado poco"], "que es un charlatán"],
+                ["¿Qué espera Schopenhauer cuando elige la hora de Hegel?", ["que los comparen y lo elijan a él", "que Hegel se vaya de Berlín", "que la universidad le pague más"], "que los comparen y lo elijan a él"],
                 ["¿Qué critica Schopenhauer de muchos profesores?", ["que viven de la filosofía y no para la filosofía", "que escriben libros gordos", "que son demasiado viejos"], "que viven de la filosofía y no para la filosofía"],
             ],
             "vf": [
@@ -402,7 +402,7 @@ Er arbeitet als Gärtner und plant mit einem Freund ein Haus für seine Schweste
             "vf": [
                 ["Wittgenstein wird Lehrer, um reich zu werden.", "falsch"],
                 ["1929 geht Wittgenstein nach Cambridge zurück.", "richtig"],
-                ["Die Kinder in Trattenbach lernen mit Wittgenstein Englisch.", "steht nicht im Text"],
+                ["Wittgenstein war als Lehrer sehr geduldig.", "falsch"],
             ],
             "hunt": {"label": "Tocá las formas de werden y las palabritas que dicen «para» o van delante de un infinitivo",
                      "targets": ["wird", "werden", "um", "zu", "damit"]},
@@ -474,7 +474,7 @@ Die Frage ist wie eine Prüfung. Wenn alles zurückkommen würde, hätte jede kl
             "vf": [
                 ["In dem neuen Leben wäre alles anders.", "falsch"],
                 ["Nietzsche war oft krank.", "richtig"],
-                ["Nietzsche hätte gern ein Haus am See.", "steht nicht im Text"],
+                ["Nietzsche war nie allein.", "falsch"],
             ],
             "hunt": {"label": "Tocá las formas del Konjunktiv II: lo imaginado, no lo que pasó",
                      "targets": ["wäre", "würde", "würden", "würdest", "könntest", "hätte", "solltest"]},

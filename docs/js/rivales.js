@@ -316,7 +316,9 @@
     var ans = String(it.answer || "").trim(), l = low(ans), out = null;
     if (/\p{L}\/\p{L}/u.test((it.prompt || "") + ans)) return null;            // «alcuni/alcune»: two in one
     var T = "[«*“\"]*([\\p{L}'’]+(?: [\\p{L}'’]+)?)[»*”\"]*(?: \\([^)]*\\))?";
-    var re = new RegExp(T + "((?:, (?:con )?" + T + ")*),? (?:o|u|ou|oppure)(?: con| de| en)? " + T, "gu"), m;
+    // a prompt in Portuguese: there «o» is the article («com o artigo»)
+    var OR = /(^|\s)(com|você|não|uma|do|da|frase com)\s/i.test(it.prompt || "") ? "(?:ou)" : "(?:o|u|ou|oppure)";
+    var re = new RegExp(T + "((?:, (?:con )?" + T + ")*),? " + OR + "(?: con| de| en)? " + T, "gu"), m;
     while ((m = re.exec(String(it.prompt || "")))) {
       var ws = [m[1]].concat(m[2] ? m[2].split(/, /).slice(1) : [], m[4]).map(function (x) {
         return String(x).replace(/\([^)]*\)/g, "").replace(/[«»*“”"]/g, "").replace(/^con /, "").trim(); });
@@ -358,6 +360,7 @@
 
   // A written item, to choose: its answer among real forms, or null.
   function choice(it, o) {
+    if (it.type === "dictation") return null;                 // a dictation among options is not listened to
     o = o || {};
     var ans = String(it.answer || "").trim(), own = (RV.own || {})[it.id];
     if (own === null) return null;                // better written than chosen
@@ -427,6 +430,13 @@
       // after an article there is a noun, not a verb («il sei», «un bacio»)
       var before = i > 0 ? low(toks[i - 1]) : "", art = RV.nounAfter && RV.nounAfter.test(before) || [DR.artSg, DR.artPl].some(function (a) { return a && a.indexOf(before) >= 0; });
       var r = art && !NOUNS[low(w)] && isVerb(w) || infinitive(w) ? [] : of(w, Object.assign({}, base, { n: 3, named: false }));
+      // a pronoun without a verb beside it is no rival («Lhe advogado contestou»), nor «mim / ti» without its preposition
+      var next = low(String(toks[i + 1] || "").replace(/[.,;:!?…»]+$/, "")), conVerbo = isVerb(next) || infinitive(next);
+      if (!RV.capitals) r = r.filter(function (x) {
+        x = low(x);
+        return !(/^(lhe|lhes|me|te|se|nos|mi|ti|ci|vi|ne|gli|li)$/.test(x) && !conVerbo) && !(/^(mim|ti|si)$/.test(x) && !/^(a|para|de|por|com|em|sem|di|da|per|con|su|tra|fra)$/.test(before)) &&
+          !(/^(três|dois|tre|due)$/.test(x) && low(w).length > 3);
+      });
       if (!r.length) return;
       var v = VERB && VERB[low(w)] || (root.Diagnosi && root.Diagnosi.verbForms && (root.Diagnosi.verbForms(low(w)) || []).length);
       out.push({ i: i, w: w, r: r, s: (v ? 3 : low(w).length <= 5 ? 2 : 1) + (base.rnd || Math.random)() });

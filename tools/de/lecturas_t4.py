@@ -250,7 +250,7 @@ Wer Deutsch lernt, darf sich über diese Philosophie freuen. Eine Redewendung le
             "vf": [
                 ["Die «Philosophischen Untersuchungen» erschienen erst nach Wittgensteins Tod.", "richtig"],
                 ["Der ältere Wittgenstein glaubte noch immer, dass jeder Satz ein Bild der Wirklichkeit ist.", "falsch"],
-                ["Wittgenstein spielte in Wien gern Fußball.", "steht nicht im Text"],
+                ["Wittgenstein vergleicht eine Sprache mit einem Spiel.", "richtig"],
             ],
             "hunt": {"label": "Tocá los sustantivos que forman parte de un modismo (como Bahnhof en «Ich verstehe nur Bahnhof»)",
                      "targets": ["bahnhof", "tomaten", "augen", "brei", "nagel", "kopf", "schwein", "groschen"]},
@@ -391,7 +391,7 @@ Die DDR ehrte sie jedes Jahr im Januar mit einer großen Demonstration. 1988 wol
             ],
             "vf": [
                 ["Das Manuskript wurde erst nach Luxemburgs Tod veröffentlicht.", "richtig"],
-                ["Luxemburg lehnte die russische Revolution ganz und gar ab.", "falsch"],
+                ["Paul Levi bekam für das Manuskript viel Geld.", "steht nicht im Text"],
                 ["Lenin las das Manuskript und schrieb eine wütende Antwort.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá las palabras que niegan (kein y kaum no cuentan) y la que corrige lo negado, y fijate qué niega cada una: toda la oración o una sola parte",
@@ -485,7 +485,7 @@ Abschließend sei auf die heute zu lösende Aufgabe hingewiesen. Eine Maschine, 
             "vf": [
                 ["Benjamins Aufsatz erschien zuerst auf Französisch.", "richtig"],
                 ["Adorno hielt das Lachen des Publikums im Kino für revolutionär.", "falsch"],
-                ["Benjamin besuchte in Paris jede Woche das Kino.", "steht nicht im Text"],
+                ["Benjamin schrieb den Aufsatz in New York.", "falsch"],
             ],
             "hunt": {"label": "Tocá el sustantivo de cada construcción fija con verbo: zur … stellen, … ziehen (2), zum … kommen, … nehmen, … finden",
                      "targets": ["diskussion", "schlüsse", "ausdruck", "stellung", "betracht", "anwendung"]},
@@ -609,14 +609,14 @@ Dennoch ist dem Satz etwas entgegenzuhalten. Ist jede Wahrheit zu jeder Zeit zum
                 "ermutigt": "alentado", "nazis": "nazis",
             },
             "questions": [
-                ["¿Quiénes formaban el público de Bachmann en Bonn?", ["hombres que habían quedado ciegos en la guerra", "estudiantes de literatura de la universidad", "funcionarios austríacos de visita en Bonn"], "hombres que habían quedado ciegos en la guerra"],
+                ["¿Por qué obra le dieron el premio a Bachmann?", ["por una obra para la radio", "por un libro de poemas sobre la guerra", "por un cuento sobre los nazis de Viena"], "por una obra para la radio"],
                 ["¿Qué muestra la escena de «Unter Mördern und Irren»?", ["que la cortesía tapa lo que algunos piensan de la guerra", "que en Viena ya nadie se acuerda de la guerra", "que los judíos de la mesa no quieren volver más"], "que la cortesía tapa lo que algunos piensan de la guerra"],
                 ["¿Qué condición pone el texto para la frase de Bachmann?", ["exigirse la verdad primero a uno mismo", "decirla siempre sin cuidado", "guardarla para los médicos"], "exigirse la verdad primero a uno mismo"],
             ],
             "vf": [
                 ["Bachmanns Vater war schon in der NSDAP, bevor Hitlers Soldaten einmarschierten.", "richtig"],
                 ["Bachmann sagt, die Wahrheit mache den Menschen glücklich.", "falsch"],
-                ["Bachmann hat mit dem Geld aus dem Preis eine Wohnung in Rom gekauft.", "steht nicht im Text"],
+                ["Bachmann war noch ein Kind, als Hitlers Soldaten kamen.", "richtig"],
             ],
             "hunt": {"label": "Tocá los verbos en Konjunktiv I (lo que dice otro: sei, habe, könne…)",
                      "targets": ["ermutige", "werde", "fordere", "wolle", "sei", "mache", "könne", "komme", "sage", "habe"]},

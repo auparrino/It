@@ -138,7 +138,7 @@ Im Exil schrieb Horkheimer mit Theodor W. Adorno ein dunkles Buch: «Dialektik d
             "vf": [
                 ["Im Institut arbeiteten nur Philosophen.", "falsch"],
                 ["Horkheimer und Adorno schrieben ein Buch zusammen.", "richtig"],
-                ["Felix Weil hatte viele Geschwister.", "steht nicht im Text"],
+                ["1951 war das Institut noch in New York.", "falsch"],
             ],
             "hunt": {"label": "Tocá la primera palabra de cada conector doble (sowohl … als auch → sowohl)",
                      "targets": ["sowohl", "zwar", "nicht", "weder", "entweder", "je"]},
@@ -212,7 +212,7 @@ Und Lihotzky? 1941 ist sie als Kommunistin von der Gestapo verhaftet worden, und
                 ["¿Qué le pasó a Lihotzky en 1941?", ["la detuvo la Gestapo", "volvió a Viena a cocinar", "diseñó otra cocina"], "la detuvo la Gestapo"],
             ],
             "vf": [
-                ["In der Küche hatten zwei Personen viel Platz.", "falsch"],
+                ["Die Küche war auch in Wien sehr beliebt.", "steht nicht im Text"],
                 ["In Frankfurt sind rund zehntausend solche Küchen gebaut worden.", "richtig"],
                 ["Lihotzky hatte in ihrer eigenen Wohnung auch so eine Küche.", "steht nicht im Text"],
             ],
@@ -290,7 +290,7 @@ Hier gibt es keine kämpfenden Helden und keine triumphierenden Generäle. Einer
             "vf": [
                 ["Kollwitz hat achtzehn Jahre für das Denkmal gebraucht.", "richtig"],
                 ["Der Zeitung der Nazis gefiel das Werk sehr.", "falsch"],
-                ["Peter wollte vor dem Krieg Maler werden.", "steht nicht im Text"],
+                ["Auch der Enkel von Käthe Kollwitz starb als Soldat.", "richtig"],
             ],
             "hunt": {"label": "Tocá los participios que van delante de un sustantivo, como adjetivos",
                      "targets": ["gefallenen", "liegenden", "knienden", "kniende", "geschlossenen", "schweigenden", "kämpfenden",
@@ -319,7 +319,7 @@ Das Foto von 1964 ist trotzdem berühmt geblieben, und das Moped steht heute im 
                 "geschichte": "historia", "rund": "unos, alrededor de", "millionste": "número un millón", "moped": "ciclomotor", "museum": "museo", "ausgeben": "gastar",
             },
             "questions": [
-                ["¿Por qué recibe un ciclomotor?", ["porque es el trabajador invitado número un millón", "porque ganó un concurso de trabajo", "porque se lo regala su familia"], "porque es el trabajador invitado número un millón"],
+                ["¿Qué tenía de raro ese regalo para él?", ["no tenía registro para manejarlo", "ya tenía otro igual en Portugal", "lo tuvo que devolver al otro día"], "no tenía registro para manejarlo"],
                 ["¿Qué consecuencia tuvo pensar en «invitados»?", ["casi no se previeron cursos, escuelas ni viviendas", "todos recibieron la ciudadanía", "nadie quiso ir a Alemania"], "casi no se previeron cursos, escuelas ni viviendas"],
                 ["¿En qué se fue la plata de la familia Rodrigues?", ["en el tratamiento de la enfermedad", "en un viaje a Colonia", "en comprar el ciclomotor"], "en el tratamiento de la enfermedad"],
             ],
@@ -443,7 +443,7 @@ War es Mord? Es könnte ein politisches Verbrechen gewesen sein, meinten seine F
             "vf": [
                 ["Man hat den Täter von 1833 gefunden.", "falsch"],
                 ["Kaspar starb drei Tage nach der Stichwunde.", "richtig"],
-                ["Kaspar konnte gut zeichnen.", "steht nicht im Text"],
+                ["1833 bot der König Geld für den Täter.", "richtig"],
             ],
             "hunt": {"label": "Tocá los modales de rumor o suposición (no wollte / wollten: esos quieren algo de verdad)",
                      "targets": ["will", "soll", "könnte", "dürfte", "kann", "müssen"]},
@@ -519,7 +519,7 @@ Und heute? Die Hörsäle sind voll, und jedes Semester bringt neue Prüfungen. K
             "vf": [
                 ["Humboldt hatte das Amt viele Jahre lang.", "falsch"],
                 ["Am Anfang gab es in Berlin nur 256 Studenten.", "richtig"],
-                ["Humboldts Bruder hat in Berlin Vorlesungen gehalten.", "steht nicht im Text"],
+                ["Humboldt war Professor in Halle.", "falsch"],
             ],
             "hunt": {"label": "Tocá las palabras formadas con -heit, -keit, -schaft, -bar y -los",
                      "targets": ["hoffnungslos", "machbar", "einsamkeit", "freiheit", "wissenschaft", "lösbar", "erreichbar"]},

@@ -154,7 +154,8 @@ WEEK = {
                 "q": [
                     q("«La tienda está cerrada.»", "Das Geschäft ist geschlossen.", ["Das Geschäft ist geschlossen.", "Das Geschäft wird geschlossen.", "Das Geschäft hat geschlossen worden."],
                       why="Está así: *ist* + participio. *wird geschlossen* es que la están cerrando."),
-                    q("Completá: *Der Tisch ___ schon gedeckt.* (ya está puesta)", "ist", ["ist", "wird", "hat"]),
+                    q("Completá: *Der Tisch ___ schon gedeckt.* (ya está puesta)", "ist", ["ist", "wird", "hat"],
+                      why="*schon* y «ya está» piden el resultado: *ist gedeckt*. *wird gedeckt* es que la están poniendo ahora."),
                 ],
             },
             {

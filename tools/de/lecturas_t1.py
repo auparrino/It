@@ -47,7 +47,7 @@ Wer ist das? Das ist Hannah Arendt. Sie ist Philosophin. Woher kommt sie? Sie ko
             "vf": [
                 ["Hannah Arendt kommt aus Berlin.", "falsch"],
                 ["1941 wohnt Hannah Arendt in New York.", "richtig"],
-                ["Hannah Arendt hat zwei Kinder.", "steht nicht im Text"],
+                ["Hannah Arendt ist in New York Professorin.", "richtig"],
             ],
             "hunt": {"label": "Tocá las palabras que preguntan y las formas de sein",
                      "targets": ["wer", "woher", "wo", "ist"]},
@@ -80,7 +80,7 @@ Luther übersetzt die Bibel. Jetzt ist sie auf Deutsch, und das Deutsch ist nich
             "vf": [
                 ["Wittenberg ist eine große Stadt.", "falsch"],
                 ["Luther ist Lehrer.", "richtig"],
-                ["Luther hat sechs Kinder.", "steht nicht im Text"],
+                ["Das Zimmer ist groß.", "falsch"],
             ],
             "hunt": {"label": "Tocá los «un, una» y sus negaciones, los «ningún, ninguna»",
                      "targets": ["ein", "eine", "kein", "keine"]},
@@ -113,7 +113,7 @@ Sie haben einen Plan: sie sammeln Märchen. Freunde erzählen, und die Brüder n
             "vf": [
                 ["Die Familie Grimm hat viel Geld.", "falsch"],
                 ["Wilhelm heiratet Dortchen Wild.", "richtig"],
-                ["Jacob hat drei Kinder.", "steht nicht im Text"],
+                ["Wilhelm macht den Buchstaben A.", "falsch"],
             ],
             "hunt": {"label": "Tocá las formas de haben y los artículos masculinos en acusativo",
                      "targets": ["haben", "hat", "einen", "den"]},
@@ -148,7 +148,7 @@ Heute existieren noch neunundvierzig Bibeln. Was kostet eine Bibel heute? 1978 k
             "vf": [
                 ["Pergament ist billig.", "falsch"],
                 ["Die Bibel hat 1282 Seiten.", "richtig"],
-                ["Gutenberg hat drei Kinder.", "steht nicht im Text"],
+                ["Eine Seite hat zwei Spalten.", "richtig"],
             ],
             "hunt": {"label": "Tocá los números escritos con letras",
                      "targets": ["tausend", "zwei", "zweiundvierzig", "hundertachtzig", "neunundvierzig"]},
@@ -181,12 +181,12 @@ Am Nachmittag, um halb vier, nimmt er den Hut und geht spazieren. Die Nachbarn s
             "questions": [
                 ["¿Qué hace Kant a la mañana?", ["lee y escribe", "duerme hasta tarde", "pasea con amigos"], "lee y escribe"],
                 ["¿De qué habla Kant en el almuerzo?", ["de política, países y ciudades", "solo de filosofía", "de su familia"], "de política, países y ciudades"],
-                ["¿Por qué Kant es «el reloj de Königsberg»?", ["porque sale a pasear siempre a la misma hora", "porque arregla relojes", "porque se levanta muy temprano"], "porque sale a pasear siempre a la misma hora"],
+                ["¿Cómo va Kant a la universidad?", ["a pie", "a caballo", "en coche"], "a pie"],
             ],
             "vf": [
                 ["Kant isst am Morgen Brot und Käse.", "falsch"],
                 ["Kant geht um halb vier spazieren.", "richtig"],
-                ["Kant hat einen Hund.", "steht nicht im Text"],
+                ["Kant fährt gern in andere Städte.", "falsch"],
             ],
             "hunt": {"label": "Tocá los verbos que cambian la vocal con er",
                      "targets": ["schläft", "isst", "liest", "fährt", "spricht", "nimmt", "sieht"]},
@@ -256,7 +256,7 @@ Um halb zwölf macht der Offizier Harald Jäger das Tor auf. Die Menschen gehen 
             "vf": [
                 ["Die Pressekonferenz fängt um neun Uhr an.", "falsch"],
                 ["Um halb zwölf ist das Tor offen.", "richtig"],
-                ["Schabowski hat zwei Kinder.", "steht nicht im Text"],
+                ["Viele Berliner gehen zur Grenze.", "richtig"],
             ],
             "hunt": {"label": "Tocá las dos partes de cada verbo separable",
                      "targets": ["fängt", "an", "sehen", "fern", "liest", "vor", "macht", "auf"],
@@ -328,7 +328,7 @@ Die zwei Häuser sind nicht weit. Heute sind ihre Häuser Museen.
             "vf": [
                 ["Schillers Wohnung ist sehr groß.", "falsch"],
                 ["Goethes Haus ist ein Geschenk.", "richtig"],
-                ["Goethe hat einen Hund.", "steht nicht im Text"],
+                ["Die zwei Häuser sind sehr weit.", "falsch"],
             ],
             "hunt": {"label": "Tocá los posesivos",
                      "targets": ["sein", "seine", "ihre"]},
@@ -395,7 +395,7 @@ Die Kaufleute sind weit gereist. Sie sind nach London, Brügge, Bergen und Nowgo
                 ["¿Qué quiere decir HH en los autos de Hamburgo?", ["Hansestadt Hamburg", "Haus Hamburg", "Hafen Hamburg"], "Hansestadt Hamburg"],
             ],
             "vf": [
-                ["Die Hanse hatte einen König.", "falsch"],
+                ["Die Hanse hatte mehr als tausend Schiffe.", "steht nicht im Text"],
                 ["Die Kaufleute sind nach London gefahren.", "richtig"],
                 ["Eine Kogge war sehr teuer.", "steht nicht im Text"],
             ],
