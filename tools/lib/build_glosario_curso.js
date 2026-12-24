@@ -1,0 +1,75 @@
+/* Tocar una palabra de un ejercicio y ver qué significa, en alemán y en griego.
+ *
+ *   node tools/lib/build_glosario_curso.js      → docs/lang/{de,el}/data/toque.json
+ *
+ * El italiano y el portugués lo hacen con su banco (data/glossario.json).  Acá
+ * se junta lo que el curso ya dice de cada palabra: las palabras de la semana,
+ * las fichas de verbos, el glosario de la Biblioteca y las glosas de las
+ * lecturas; y las formas regulares de una palabra del curso (Kinder, neuen,
+ * wohnte), si son de una sola.  Solo entran las formas que aparecen en los
+ * ejercicios, los duelos, las lecciones y las fichas.
+ *
+ * {forma: [palabra, castellano, semana]} · semana 99: el curso no la enseña.
+ * Lo que haga falta corregir a mano, en tools/<código>/glosario_curso.txt:
+ *   forma = palabra | castellano        (o «forma = -»: que no se toque) */
+"use strict";
+var fs = require("fs"), path = require("path"), pack = require("./pack.js"), dichos = require("./dichos.js");
+var LET = /[\p{L}]+/gu;
+function low(s) { return String(s || "").toLowerCase(); }
+function fold(s) { return low(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/ς/g, "σ"); }
+var FIN = {
+  de: { n: ["e", "en", "er", "n", "s", "es", "ern", "nen", "ens"], v: ["e", "st", "t", "en", "et", "est", "te", "test", "ten", "tet", "ete", "eten", "end"], a: ["e", "en", "er", "es", "em", "ere", "eren", "erer", "eres", "erem", "sten", "ste", "ster", "stes"] },
+  el: { x: ["ο", "οσ", "ου", "οι", "ουσ", "ων", "ε", "α", "ασ", "εσ", "η", "ησ", "εισ", "εωσ", "εων", "ια", "ιου", "ιων", "ι", "ματα", "ματοσ", "ματων", "μα", "ω", "ει", "ουμε", "ετε", "ουν", "εισ", "αω", "ασ", "αει", "αμε", "ατε", "ανε", "ομαι", "εσαι", "εται", "ομαστε", "εστε", "ονται", "αμαι", "ασαι", "αται", "ιτικο"] }
+};
+["de", "el"].forEach(function (code) {
+  var x = pack(code), course = pack.data(code, "course.json"), dic = {}, lemas = [], out = {};
+  var art = ((x.LANG.rules || {}).vocab || {}).article, put = function (f, lema, es, wk) { f = low(f); if (f && es && !dic[f]) dic[f] = [lema, String(es).replace(/\*/g, ""), wk]; };
+  var mano = path.join(__dirname, "..", code, "glosario_curso.txt"), fijas = {};
+  if (fs.existsSync(mano)) fs.readFileSync(mano, "utf8").split("\n").forEach(function (l) {
+    var m = /^\s*([^#=]+?)\s*=\s*(.*?)\s*$/.exec(l); if (!m) return;
+    var p = m[2].split("|").map(function (s) { return s.trim(); });
+    fijas[low(m[1])] = m[2] === "-" ? null : [p.length > 1 ? p[0] : m[1], p[p.length - 1], 1];
+  });
+  // the words of each week: one word, its article aside
+  (course.weeks || []).forEach(function (w) { (w.vocab || []).forEach(function (v) {
+    var b = art ? v[0].replace(art, "").trim() : v[0]; if (/\s|[\/(]/.test(b)) return;
+    put(b, v[0], v[1], w.week); lemas.push({ f: fold(b), lema: v[0], es: v[1], w: w.week, n: b !== v[0] });
+  }); });
+  ((x.VERBOS_DATA || {}).verbos || []).forEach(function (v) { put(v.v, v.v, v.es, v.week); Object.keys(v.f || {}).forEach(function (t) { v.f[t].forEach(function (f) { if (f && !/\s/.test(f)) put(f, v.v, v.es, v.week); }); }); });
+  var B = path.join(pack.langDir(code), "biblioteca", "glosario.json"), bib = fs.existsSync(B) ? JSON.parse(fs.readFileSync(B, "utf8")) : {};
+  Object.keys(bib).forEach(function (f) { if (/^[\p{L}]+$/u.test(f)) put(f, bib[f][0], bib[f][1], bib[f][2] || 99); });
+  x.Letture.EPISODI.concat((x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
+    Object.keys(e.gloss || {}).forEach(function (f) { if (/^[\p{L}]+$/u.test(f)) put(f, f, e.gloss[f], 99); });
+  });
+  function forma(f) {
+    var k = fold(f), hit = {};
+    lemas.forEach(function (l) {
+      if (l.f.length < 4 || k === l.f && !(hit[l.es] = l)) return;
+      var fin = code === "el" ? null : l.n ? FIN.de.n : FIN.de.a, raiz = l.f;
+      if (code === "de") {
+        if (!l.n && /(en|ern|eln)$/.test(l.f)) { var st = l.f.replace(/e?n$/, ""), q = k.replace(/^ge/, ""); if ((k.indexOf(st) === 0 && FIN.de.v.indexOf(k.slice(st.length)) >= 0) || (/^ge/.test(k) && q.indexOf(st) === 0 && ["t", "et", "en"].indexOf(q.slice(st.length)) >= 0)) hit[l.es] = l; return; }
+        if (k.indexOf(raiz) === 0 && fin.indexOf(k.slice(raiz.length)) >= 0) hit[l.es] = l;
+        else if (!l.n && /e$/.test(raiz) && k.indexOf(raiz) === 0) hit[l.es] = l;
+        return;
+      }
+      FIN.el.x.some(function (e) { var r = l.f.slice(-e.length) === e ? l.f.slice(0, -e.length) : ""; if (r.length < 4) return false; if (k.indexOf(r) === 0 && FIN.el.x.indexOf(k.slice(r.length)) >= 0) { hit[l.es] = l; return true; } return false; });
+    });
+    var h = Object.keys(hit); return h.length === 1 ? hit[h[0]] : null;
+  }
+  // every form of the language the exercises show
+  var veces = {}, total = 0, bien = 0;
+  dichos(code).forEach(function (r) {
+    if (r.k === "dice" || r.src === "caso" || r.src === "cadena") return;
+    if (/ejercicio|chequeo/.test(r.src) && code === "el" && !/[\u0370-\u03ff]/.test(r.t)) return;
+    (r.t.match(LET) || []).forEach(function (w) { if (code === "el" && !/[\u0370-\u03ff]/.test(w)) return; veces[low(w)] = (veces[low(w)] || 0) + 1; });
+  });
+  Object.keys(veces).sort().forEach(function (f) {
+    var e = f in fijas ? fijas[f] : dic[f], l;
+    if (f in fijas && !e) return;
+    if (!e && f.length > 3 && (l = forma(f))) e = [l.lema, l.es, l.w];
+    total += veces[f]; if (e) { bien += veces[f]; out[f] = e; }
+  });
+  fs.writeFileSync(path.join(pack.langDir(code), "data", "toque.json"), JSON.stringify(out));
+  console.log(code + ": " + Object.keys(out).length + " formas para tocar · " + Math.round(bien / total * 1000) / 10 + " % de lo que se lee en los ejercicios");
+  if (process.argv[2] === "--faltan") console.log(Object.keys(veces).filter(function (f) { return !out[f]; }).sort(function (a, b) { return veces[b] - veces[a]; }).slice(0, 200).join(" "));
+});
