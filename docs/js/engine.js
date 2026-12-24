@@ -28,6 +28,7 @@
       .toLowerCase()
       .replace(/[’‘`´]/g, "'")
       .replace(/[“”«»]/g, '"')
+      .replace(/[¿¡]/g, "")
       .replace(/([a-zà-ÿ])\s*[-‐‑]\s*([a-zà-ÿ])/g, "$1-$2")
       .replace(/\s+/g, " ")
       .replace(/^[\s.,;:!?]+|[\s.,;:!?]+$/g, "")
@@ -1189,6 +1190,8 @@
     BADGES: BADGES,
     normalise: normalise,
     deaccent: deaccent,
+    vecinas: near,
+    mismaGrafia: function (a, b) { return !!GR.fold && GR.fold(a) === GR.fold(b); },
     editDistance: editDistance,
     grade: grade,
     slipOf: slipOf,

@@ -43,6 +43,91 @@
     return gW.length >= 2 && gW.filter(function (w) { return w.length > 1 && !suyas[w] && esW.indexOf(w) >= 0; }).length * 2 >= gW.length;
   }
 
+  /* ¿Existe? Una palabra que está en el curso, o que el diagnóstico o la lista de frecuencia conocen.
+     Sin el curso leído, no se sabe: nada existe. */
+  function existe(w) {
+    var R = root.Rivales, D = root.Diagnosi;
+    if (!w || w.length < 2 || !R || !R.leido || !R.leido()) return false;
+    return R.real(w) || !!(D && D.knownWord && D.knownWord(w));
+  }
+  /* «Casi» es un dedo que se fue, no otra palabra.  Palabra por palabra contra la
+     respuesta más parecida: null si es un descuido; si no, por qué no lo es:
+       { que: "falta" }                     falta o sobra una palabra
+       { que: "otra", mal, bien }           escribió otra que existe: *quanto* por *quando*
+       { que: "termina", mal, bien }        cambió la terminación: *hätta* por *hätte* */
+  function noEsDescuido(given, tg) {
+    var E = root.Engine, corta = function (s) { return E.normalise(s).replace(/[.,;:!?…«»"()]+/g, " ").trim().split(/\s+/); };
+    var a = corta(given), b = corta(tg), pega = function (l) { return l.join("").replace(/['’\-]/g, ""); };
+    if (pega(a) === pega(b)) return null;                                     // «dell' acqua»
+    if (a.length !== b.length) return a.length === b.length + 1 && a.some(function (w, i) { return i && w === a[i - 1]; }) ? null : { que: "falta" };
+    for (var i = 0; i < a.length; i++) {
+      var g = a[i], w = b[i], llana = E.deaccent(g) === E.deaccent(w);
+      if (g === w || llana || E.mismaGrafia(g, w)) continue;
+      if (existe(g)) return { que: "otra", mal: g, bien: w };
+      if (g.length === w.length && w.length > 3 && g.slice(0, -1) === w.slice(0, -1) && !E.vecinas(g.slice(-1), w.slice(-1))) return { que: "termina", mal: g, bien: w };
+    }
+    return null;
+  }
+  /* El género que se deja elegir es el de quien habla o escucha («sono stanca / stanco»,
+     «obrigada / obrigado»), y nada más: no «tutte i giorni», ni «ela… cansado», ni «non è giusta
+     che».  Mira la respuesta contra la aceptada más parecida, si lo único que
+     cambia es la última vocal: false = no se puede cambiar. */
+  var COPULA = /^(essere|stare|restare|rimanere|diventare|sembrare|sentire|ser|estar|ficar|andar|continuar|parecer|sentir|virar)$/;
+  var ENTRE = /^(molto|così|tanto|troppo|più|meno|già|proprio|davvero|mai|ancora|anche|non|un|po|abbastanza|piuttosto|appena|stat[oaie]|dovut[oaie]|potut[oaie]|volut[oaie]|muito|tão|mais|menos|já|bem|ainda|sempre|também|meio|bastante|um|pouco|me|te|se|mi|ti|si|ci|vi)$|mente$/;
+  var NUNCA = /^(quest|quell|tutt|mesm|propri|molt|tant|tropp|poc|muit|tod)[oaie]s?$/;
+  function piezas(x) { return (String(x).toLowerCase().replace(/[’`]/g, "'").match(/[\p{L}]+(?:-[\p{L}]+)*'?/gu) || []); }
+  function generoLibre(it, given, tg) {
+    var D = root.Diagnosi, a = piezas(given), b = piezas(tg), dif = [], i, j;
+    if (!D || !D.verbForms || a.length !== b.length) return true;
+    for (i = 0; i < b.length; i++) if (a[i] !== b[i]) {
+      var ra = a[i].replace(/s$/, ""), rb = b[i].replace(/s$/, "");
+      if (ra.length < 3 || ra.length !== rb.length || ra.slice(0, -1) !== rb.slice(0, -1) || !/^(oa|ao|ie|ei)$/.test(ra.slice(-1) + rb.slice(-1))) return true;   // something else: not for this rule
+      dif.push(i);
+    }
+    if (!dif.length) return true;
+    var stem = String(it.stem || ""), todo = stem + " " + tg, hueco = /_{3,}/.test(stem), masc = /[oi]s?$/.test(a[dif[0]]);
+    if (/\b(mujer|ella|ellas|señora)\b/i.test(stem) && masc || /(^|[^\p{L}])(él|ellos|varón|señor)(?=$|[^\p{L}])/iu.test(stem) && !masc) return false;
+    var esP = function (w) { return !!((D.DATA.adj || {})[w] || D.participleOf(w)); }, esN = function (w) { return !!((D.DATA.nouns || {})[w] || (D.DATA.nounsByPlural || {})[w]); };
+    for (var n = 0; n < dif.length; n++) {
+      i = dif[n];
+      if (/^obrigad/.test(b[i])) continue;
+      if (NUNCA.test(b[i]) || !existe(a[i]) && !esP(a[i])) return false;
+      // the feminine is written in the Spanish: «Somos uruguayas», «(yo) cansada»
+      if (masc && piezas(stem).some(function (w) { return /as?$/.test(w) && w.length > 4 && (lev(E().deaccent(w), E().deaccent(b[i])) <= 1 || /(ad|id)as?$/.test(w)); }) && !/\?/.test(stem)) return false;
+      for (j = i - 1; j >= 0 && j >= i - 5; j--) if (D.verbForms(b[j]).some(function (x) { return COPULA.test(x.lemma); })) break; else if (!ENTRE.test(b[j])) { j = -1; break; }
+      if (j < 0 && hueco && i === 0) {                                          // the copula is in the sentence of the gap: «Sono ___»
+        var ant = piezas(stem.split(/_{3,}/)[0]).slice(-3).filter(function (w) { return D.verbForms(w).some(function (x) { return COPULA.test(x.lemma); }); });
+        if (!ant.length) return false;
+        if (!persona(D, ant[ant.length - 1], b[i], todo)) return false;
+        continue;
+      }
+      if (j < 0 || j < i - 5) return false;
+      if (!persona(D, b[j], b[i], todo)) return false;
+    }
+    // what goes with it changes too: not «nervosa quanto contento»
+    for (j = 0; j < b.length; j++) if (dif.indexOf(j) < 0 && b[j].slice(-1) === b[dif[0]].slice(-1) && b[j].length > 3 && esP(b[j]) && !NUNCA.test(b[j]) && !esN(b[j]) && !esN(b[j + 1]) && !esN(b[j - 1]) &&
+      (j === 0 || /^(appena|quanto|come|e|ma|mas|quando|una|uma)$/.test(b[j - 1]) || D.verbForms(b[j - 1]).some(function (x) { return COPULA.test(x.lemma) && x.p !== 2 && x.p !== 5; }))) return false;
+    return true;
+  }
+  function E() { return root.Engine; }
+  function lev(x, y) { return E().editDistance(x, y); }
+  // Is that verb about who speaks or who listens?  «sono» is io or loro; «era», eu or ele.
+  function persona(D, v, adj, todo) {
+    var ps = D.verbForms(v).filter(function (x) { return COPULA.test(x.lemma); }).map(function (x) { return x.p; });
+    var yo = ps.some(function (p) { return p !== 2 && p !== 5; }), otro = ps.some(function (p) { return p === 2 || p === 5; });
+    var tercera = /(^|[^\p{L}])(ele|ela|eles|elas|lui|lei|loro|él|ella|ellos|ellas|che lei)(?=$|[^\p{L}])/u.test(todo) || /(^|[^\p{L}])(o|a|os|as|il|lo|la|i|gli|le|el|los|las)\s+\p{Ll}{3,}/u.test(todo.split(new RegExp("(^|[^\\p{L}])" + v + "(?=$|[^\\p{L}])", "u"))[0]) || /[^.!?:«]\s+\p{Lu}\p{Ll}+/u.test(" " + todo.split("___")[0].replace(/^\s*\S+/, "")) && otro;
+    if (!otro) return true;
+    if (v === "sono") return /[oa]$/.test(adj);
+    if (yo) return !tercera;
+    return /(^|[^\p{L}])([Vv]oc[eê]s?|[Aa] gente|Lei|[Uu]sted|[Uu]stedes|o senhor|a senhora)(?=$|[^\p{L}])/u.test(todo);
+  }
+
+  // Todo lo que difiere es un acento, y nada más.
+  function soloTildes(given, tg) {
+    var E = root.Engine, a = E.normalise(given), b = E.normalise(tg);
+    return a !== b && E.deaccent(a) === E.deaccent(b);
+  }
+
   function juzga(it, given, o) {
     o = o || {};
     var E = root.Engine, V = E.VERDICT, dv = DV(), D = root.Diagnosi;
@@ -71,13 +156,58 @@
     // the drills of phrases, lenient on accents only
     var slips = grupos().slips || {};
     if (it.frase && v === V.WRONG && d.all && d.all.every(function (c) { return slips[c]; })) v = V.CLOSE;
+    // …y a sentence with every accent missing is the same kind of slip as with one (never the crase, never tem / têm)
+    var tg = dv ? dv.target(given, accept) : accept[0];
+    if (v === V.WRONG && /\s/.test(String(tg)) && d.all && d.all.length && d.all.every(function (c) { return (grupos().tildes || {})[c]; }) && soloTildes(given, tg)) v = V.CLOSE;
+    var no = v === V.CLOSE ? noEsDescuido(given, tg) : null;
+    if (no) { v = V.WRONG; r.no = no; explica(r, given, tg, no, o); }
+    if (!no && v === V.RIGHT && v1 !== V.RIGHT && !generoLibre(it, given, tg)) {
+      var pa = piezas(given), pb = piezas(tg), z = pb.findIndex(function (w, i) { return w !== pa[i]; });
+      v = V.WRONG; r.no = { que: "genero", mal: pa[z], bien: pb[z] }; r.d = d = { verdict: V.WRONG, cat: "" }; explica(r, given, tg, r.no, o);
+    }
     r.verdict = v;
+    d = r.d;
     if (v === V.WRONG && d.cat !== "vuoto") {
       if (d.hint) r.pista = d;
       // a language without a diagnosis: only the hint that is sure
       else if (!D && dv && !it.trap) r.pista = dv.pista(given, accept, articulos());
     }
     return r;
+  }
+
+  /* Qué es una palabra, en pocas: de qué verbo y qué forma, o qué quiere decir.
+     "" si no se sabe. */
+  function significa(w, semana) {
+    var dv = DV(), D = root.Diagnosi, l = String(w).toLowerCase(), v = dv.verbo(l), dic = root.Juez.dic || {}, g = dic[w] || dic[l];
+    var corta = function (s) { return dv.glosa(String(s), semana).replace(/\.$/, "").split(/;\s*/)[0]; };
+    var es = g ? corta(g[1]) : D && D.DATA && D.DATA.lex && D.DATA.lex[l] ? corta(D.DATA.lex[l]) : "";
+    if (v && v.length) {
+      var t = v.filter(function (x) { return x.id !== "maisQuePerfeito"; })[0] || v[0], p = t.p.filter(function (x, i, a) { return x && a.indexOf(x) === i; });
+      if (t.v === l) return es ? "«" + es + "»" : "";
+      return "de *" + t.v + "*, " + dv.plain(t.t, semana) + (p.length && p.length < 4 ? ", con " + p.map(function (x) { return "*" + x + "*"; }).join(", ").replace(/, ([^,]*)$/, " o $1") : "");
+    }
+    var part = D && D.participleOf && D.participleOf(l);
+    if (part) return "el participio de *" + part + "*";
+    if (!es || !g) return es ? "«" + es + "»" : "";
+    // «έβρεχε: mojar» would say that it is an infinitive
+    return g[0].toLowerCase() !== l && /^[a-záéíóúñü]+([aeií]r)(se)?\b/.test(es) ? "de *" + g[0] + "*, «" + es + "»" : "«" + es + "»";
+  }
+  /* Lo que se dice cuando no era un descuido.  Lo que ya encontró el diagnóstico
+     (la persona, el tiempo) queda; «error de tipeo», no. */
+  function explica(r, given, tg, no, o) {
+    var dv = DV(), d = r.d, G = grupos(), slip = !d.cat || d.slip || (G.generic || {})[d.cat] || (G.lexical || {})[d.cat] || (G.slips || {})[d.cat];
+    if (!slip || !dv) return;
+    var ps = dv.pista(given, [tg], articulos()) || { given: [], fixed: [], target: tg }, que = no.que === "otra" ? significa(no.mal, o.semana) : "", sig = no.que === "otra" ? significa(no.bien, o.semana) : "";
+    var hint, exp = "";
+    if (no.que === "otra") {
+      if (que === sig) que = sig = "";                                       // the same gloss tells nothing
+      hint = que ? "*" + no.mal + "* es " + que + ". ¿Cuál va acá?" : "*" + no.mal + "* existe, pero acá va otra.";
+      exp = (que ? "*" + no.mal + "* es " + que + "; acá" : "*" + no.mal + "* es otra palabra. Acá") + " va *" + no.bien + "*" + (sig ? ", " + sig : "") + ".";
+    } else if (no.que === "genero") { hint = "Mirá cómo termina *" + no.mal + "*: ¿con qué concuerda acá?"; exp = "Acá la terminación no se elige: va *" + no.bien + "*."; }
+    else if (no.que === "termina") { hint = "Mirá cómo termina *" + no.mal + "*."; exp = "Termina en *-" + no.bien.slice(-1) + "*: *" + no.bien + "*."; }
+    else hint = ps.hint || "Falta o sobra una palabra.";
+    r.d = { verdict: "sbagliato", cat: no.que !== "otra" ? "" : (G.lexical || {}).lexico ? "lexico" : (G.lexical || {}).lessico ? "lessico" : "", hint: hint, explain: exp, given: ps.given, fixed: ps.fixed, target: tg, all: [], nuevo: true };
+    r.d.label = no.que === "otra" ? "Es otra palabra" : no.que === "termina" || no.que === "genero" ? "La terminación" : "";
   }
 
   // What the learner reads, as text (tools/audit/corrige.js): the hint, and the correction.
@@ -96,7 +226,7 @@
     return out.join(" · ");
   }
 
-  var api = { juzga: juzga, mensaje: mensaje, registro: registro, articulos: articulos, copia: copia };
+  var api = { dic: null, significa: significa, juzga: juzga, existe: existe, mensaje: mensaje, registro: registro, articulos: articulos, copia: copia };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Juez = api;
 })(typeof window !== "undefined" ? window : globalThis);

@@ -363,7 +363,7 @@
        letra, y el signo de pregunta griego (;) vale como «?». */
     grade: {
       strictMarks: true, graveIsGrammar: false, hyphen: false,
-      norm: function (s) { return s.replace(/ς/g, "σ").replace(/\u037e/g, ";").replace(/\?/g, ";").replace(/\u00b5/g, "μ"); },
+      norm: function (s) { return s.replace(/(^|\s)'\s+(?=\S)/g, "$1'").replace(/ς/g, "σ").replace(/\u037e/g, ";").replace(/\?/g, ";").replace(/\u00b5/g, "μ"); },
       typoIsGrammar: function (given, want) {
         given = sola(given); want = sola(want);
         if (CLOSED[given] || CLOSED[want]) return true;

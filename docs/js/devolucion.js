@@ -135,6 +135,10 @@
     }
     else if (!d.sobra.length && d.falta.length < 3) h = d.falta.length === 1 ? "Falta una palabra." : "Faltan dos palabras.";
     else if (!d.falta.length && d.sobra.length === 1) h = "Sobra una palabra.";
+    // «Ich möchte ein Hund»: the article is there, in another form
+    else if (d.sobra.length === 1 && d.falta.length === 1) h = (root.Juez && (root.LANG.rules.isWord ? isWord(d.sobra[0]) : root.Juez.existe(d.sobra[0].toLowerCase())) && root.Juez.significa(d.sobra[0]) ? "*" + d.sobra[0] + "* es " + root.Juez.significa(d.sobra[0]) + ". " : "") + "Acá va otra palabra.";
+    else if (d.sobra.length) h = (d.sobra.length > 1 ? "Mirá las palabras marcadas." : "Mirá la palabra marcada.") + (d.falta.length > d.sobra.length ? " Y falta " + (d.falta.length - d.sobra.length > 1 ? "más de una." : "una.") : "");
+    else if (d.falta.length) h = "Faltan " + (d.falta.length > 3 ? "varias" : "tres") + " palabras.";
     if (!h) return null;
     var toks = function (s, malas, k) { malas = malas.slice(); return String(s).trim().replace(/[.!?;]+$/, "").split(/\s+/).map(function (w) { var j = malas.indexOf(w.replace(/[.,;:!?…»)"]+$/, "")), t = { w: w }; if (j >= 0) { malas.splice(j, 1); t[k] = true; } return t; }); };
     var sobra = d.art ? (d.art.mal ? [d.art.mal] : []) : d.sobra || [], falta = d.art ? [d.art.bien] : d.falta || [];

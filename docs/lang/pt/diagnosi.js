@@ -3370,6 +3370,7 @@
   var GROUPS = {
     lexical: dict({ lexico: 1, espanol: 1, falso_amigo: 1, vuoto: 1 }),
     slips: dict({ tilde: 1, tipeo: 1 }),
+    tildes: dict({ tilde: 1, nasal: 1 }),
     generic: dict({ lexico: 1, faltante: 1, sobrante: 1, tipeo: 1, vuoto: 1 }),
     unrecorded: dict({ tipeo: 1, vuoto: 1 })
   };

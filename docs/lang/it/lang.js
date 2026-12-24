@@ -62,6 +62,7 @@
       generic: { lessico: 1, parola_mancante: 1, parola_in_piu: 1, refuso: 1, vuoto: 1 },
       lexical: { lessico: 1, parola_spagnola: 1, falso_amico: 1, vuoto: 1 },
       slips: { accento: 1, refuso: 1 },
+      tildes: { accento: 1 },
       unrecorded: { refuso: 1, soggetto: 1, vuoto: 1 },
       tileSkip: { falso_amico: 1, parola_spagnola: 1, lessico: 1 }
     },

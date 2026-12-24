@@ -10070,14 +10070,14 @@
     if (hasData("glossario.json")) fetch(DATA("glossario.json"))
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (g) {
-        glossario = g;
+        glossario = Juez.dic = g;
         // every word of the glossary exists for the diagnosis (not «no es una palabra»)
         if (g && window.Diagnosi && typeof Diagnosi.addWords === "function") { try { Diagnosi.addWords(Object.keys(g)); } catch (e) { /* */ } }
       })
       .catch(function () { /* sin glosario */ });
     if (!hasData("glossario.json") && hasData("toque.json")) fetch(DATA("toque.json"))
       .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (g) { toque = g; })
+      .then(function (g) { toque = Juez.dic = g; })
       .catch(function () { /* sin tocar */ });
     // The frequency layer: without it, no coverage meter.
     if (hasData("frequenza.json")) fetch(DATA("frequenza.json"))
@@ -10110,6 +10110,7 @@
         if (genderRules()) genderRules().learn(course);
         if (window.Mapas) Mapas.install(course);
         itemMap = Drills.itemsById(course);
+        if (window.Rivales) Rivales.learn(course);   // the words that exist: what is a slip and what is another word (juez.js)
         registerStories();
         // A course shorter than 52 weeks (German, under construction): never
         // open a week it does not have (an old placement test could).

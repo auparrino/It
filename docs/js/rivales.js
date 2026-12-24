@@ -538,7 +538,7 @@
     return bad.some(function (x) { return (RV.marks ? low(x) !== low(answer) : fold(x) !== fold(answer)) && (low(x).match(W) || []).every(function (w) { return a[w] || real(w); }); });
   }
 
-  var api = { learn: learn, real: real, allReal: allReal, of: of, named: namedIn, choice: choice, hueco: hueco, build: build, gap: gap, fair: fair, fold: fold, tenseOf: tenseOf, cruza: cruza, esDe: esDe };
+  var api = { learn: learn, leido: function () { return !!LEX; }, real: real, allReal: allReal, of: of, named: namedIn, choice: choice, hueco: hueco, build: build, gap: gap, fair: fair, fold: fold, tenseOf: tenseOf, cruza: cruza, esDe: esDe };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Rivales = api;
 })(typeof window !== "undefined" ? window : globalThis);
