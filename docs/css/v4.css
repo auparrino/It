@@ -438,3 +438,5 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .enr-m table { table-layout: auto; } .enr-m td, .enr-m th { width: auto; } .enr-m td b { font-size: .92rem; letter-spacing: -.01em; } .enr-m th .vin { width: 44px; }
 .enr-m thead { display: block; } .enr-m tr { padding: 7px 8px; }
 .cl-t.sola { margin-top: 0; padding-top: 0; border-top: 0; }
+.prs .prp .prv { display: block; width: 58px; margin: 2px 0 0; } .prh .prv { width: 110px; margin: 0 0 6px; }
+.prs .prp.larga { font-size: 1.12rem; }

@@ -22,7 +22,7 @@
   root.PREP_DATA = { preps: [
 
     /* ------------------------------------------------- las de dos casos */
-    { p: "in", week: 2, es: "en, adentro de, a",
+    { p: "in", vin: "p-en", week: 2, es: "en, adentro de, a",
       idea: "Adentro: de un lugar, de un período o de un plazo.",
       caso: "Dos casos: dativo si estás adentro (wo?: *im Park*), acusativo si vas hacia adentro (wohin?: *in den Park*). Con tiempo, siempre dativo.",
       junta: [["dem", "im", 14], ["das", "ins", 14]],
@@ -54,7 +54,7 @@
         { s: "Es ist 8:55 Uhr. Der Kurs fängt ___ fünf Minuten an.", a: "in", o: ["in", "vor", "seit"], u: 4, why: "Todavía falta: dentro de cinco minutos → *in*." }
       ] },
 
-    { p: "an", week: 6, es: "en, junto a, a",
+    { p: "an", vin: "p-frente", week: 6, es: "en, junto a, a",
       idea: "Pegado a algo: a un borde, a una pared, a un día.",
       caso: "Dos casos: dativo si estás ahí (wo?: *am Fenster*), acusativo si vas hasta ahí (wohin?: *ans Fenster*). Con tiempo, dativo; con un verbo, el caso se aprende con el verbo.",
       junta: [["dem", "am", 14], ["das", "ans", 14]],
@@ -90,7 +90,7 @@
         { s: "Erinnerst du dich noch ___ deine erste Lehrerin?", a: "an", o: ["an", "von", "auf"], u: 4, why: "*sich erinnern an*: el «de» de «acordarse de» no es *von*." }
       ] },
 
-    { p: "auf", week: 14, es: "sobre, arriba de, en, a",
+    { p: "auf", vin: "p-sobre", week: 14, es: "sobre, arriba de, en, a",
       idea: "Arriba de una superficie, o de cara a algo que esperás.",
       caso: "Dos casos: dativo si está encima (wo?: *auf dem Tisch*), acusativo si va a parar encima (wohin?: *auf den Tisch*). Con *warten*, *sich freuen*, *stolz* y casi todos los verbos, acusativo.",
       junta: [["das", "aufs"]],
@@ -128,7 +128,7 @@
       ] },
 
     /* ------------------------------------------ siempre con dativo */
-    { p: "zu", week: 9, es: "a, a lo de, para",
+    { p: "zu", vin: "p-a", week: 9, es: "a, a lo de, para",
       idea: "Hacia una persona, un lugar o una ocasión: la meta, no el adentro.",
       caso: "Siempre dativo, haya movimiento o no.",
       junta: [["dem", "zum", 20], ["der", "zur", 20]],
@@ -164,7 +164,7 @@
         { s: "Lukas hat uns alle ___ Hochzeit eingeladen.", a: "zur", o: ["zur", "an die", "in die"], u: 4, why: "*einladen zu*: invitar a; *die Hochzeit* → *zur*." }
       ] },
 
-    { p: "nach", week: 8, es: "a, hacia; después de; según",
+    { p: "nach", vin: "p-para", week: 8, es: "a, hacia; después de; según",
       idea: "Hacia adelante: rumbo a una ciudad, o después en el tiempo.",
       caso: "Siempre dativo; con ciudades, países y *Hause* va sin artículo.",
       junta: [],
@@ -198,7 +198,7 @@
         { s: "Ein Mann hat mich ___ dem Weg gefragt.", a: "nach", o: ["nach", "für", "um"], u: 4, why: "*fragen nach* + dativo: preguntar **por**." }
       ] },
 
-    { p: "aus", week: 2, es: "de, desde adentro de",
+    { p: "aus", vin: "p-de-adentro", week: 2, es: "de, desde adentro de",
       idea: "De adentro hacia afuera: tu origen, un lugar cerrado, un material, un motivo.",
       caso: "Siempre dativo, aunque haya movimiento.",
       junta: [],
@@ -228,7 +228,7 @@
         { s: "Sie hat ___ Liebe zu ihm Deutsch gelernt.", a: "aus", o: ["aus", "von", "seit"], u: 3, why: "El sentimiento que la llevó a hacerlo: *aus Liebe*." }
       ] },
 
-    { p: "von", week: 8, es: "de, desde; por (pasiva)",
+    { p: "von", vin: "p-desde", week: 8, es: "de, desde; por (pasiva)",
       idea: "El punto de partida: de quién viene algo, o desde dónde y desde cuándo.",
       caso: "Siempre dativo.",
       junta: [["dem", "vom", 20]],
@@ -266,7 +266,7 @@
         { s: "Mein Bruder träumt ___ einem Auto.", a: "von", o: ["von", "mit", "an"], u: 4, why: "*träumen von*: nuestro «soñar **con**» no es *mit*." }
       ] },
 
-    { p: "mit", week: 5, es: "con; en (transporte)",
+    { p: "mit", vin: "p-con", week: 5, es: "con; en (transporte)",
       idea: "Junto con: una persona, un ingrediente, una herramienta, un transporte.",
       caso: "Siempre dativo.",
       junta: [],
@@ -305,7 +305,7 @@
         { s: "Meine Eltern sind ___ der Wohnung sehr zufrieden.", a: "mit", o: ["mit", "auf", "für"], u: 4, why: "*zufrieden mit*: conforme con." }
       ] },
 
-    { p: "bei", week: 19, es: "en lo de, en, cerca de, durante",
+    { p: "bei", vin: "p-cerca", week: 19, es: "en lo de, en, cerca de, durante",
       idea: "Al lado de alguien o de algo, sin moverse hacia ahí: estás ahí o pasa en ese momento.",
       caso: "Siempre dativo. Nunca responde a «adónde»: para eso está *zu*.",
       junta: [["dem", "beim", 20]],
@@ -339,7 +339,7 @@
         { s: "___ Regen spielen die Kinder im Wohnzimmer.", a: "Bei", o: ["Bei", "Zu", "Für"], u: 4, why: "En ese caso, cuando llueve: *bei Regen*, sin artículo." }
       ] },
 
-    { p: "seit", week: 20, es: "desde, desde hace, hace… que",
+    { p: "seit", vin: "hasta-hoy", week: 20, es: "desde, desde hace, hace… que",
       idea: "Empezó antes y todavía sigue.",
       caso: "Siempre dativo: *seit einem Jahr, seit drei Monaten* (con *-n* en el plural).",
       junta: [],
@@ -364,7 +364,7 @@
       ] },
 
     /* ------------------------------------------ siempre con acusativo */
-    { p: "für", week: 8, es: "para, por",
+    { p: "für", vin: "dar", week: 8, es: "para, por",
       idea: "A favor de alguien o a cambio de algo.",
       caso: "Siempre acusativo: *für meinen Bruder, für mich*.",
       junta: [],
@@ -401,7 +401,7 @@
         { s: "Meine Tochter interessiert sich ___ Musik.", a: "für", o: ["für", "an", "in"], u: 5, why: "El verbo *sich interessieren* pide *für*; *an* va con el adjetivo *interessiert*." }
       ] },
 
-    { p: "vor", week: 8, es: "delante de; antes de; hace",
+    { p: "vor", vin: "p-delante", week: 8, es: "delante de; antes de; hace",
       idea: "Lo que está adelante: en el espacio, delante; en el tiempo, antes.",
       caso: "Dos casos en el espacio: dativo si está delante (wo?), acusativo si va adelante (wohin?). Con tiempo y con el miedo, siempre dativo.",
       junta: [],
@@ -435,7 +435,7 @@
         { s: "Meine Schwester hat Angst ___ Hunden.", a: "vor", o: ["vor", "von", "an"], u: 4, why: "*Angst haben vor*: el «miedo **a**» o «**de**» es *vor*." }
       ] },
 
-    { p: "über", week: 9, es: "por encima de, sobre, acerca de; más de",
+    { p: "über", vin: "p-por-encima", week: 9, es: "por encima de, sobre, acerca de; más de",
       idea: "Por encima: de una cosa, de una calle, de un número, de un tema.",
       caso: "Dos casos en el espacio: dativo si está encima (wo?), acusativo si va encima o cruza (wohin?). Con temas, sentimientos y edades, acusativo.",
       junta: [],
@@ -471,7 +471,7 @@
         { s: "Oma hat sich sehr ___ die Blumen gefreut, die ich ihr gestern gebracht habe.", a: "über", o: ["über", "auf", "an"], u: 0, why: "Las flores ya las tiene: *sich freuen über*. *auf* es para lo que viene." }
       ] },
 
-    { p: "um", week: 6, es: "a las (hora), alrededor de",
+    { p: "um", vin: "p-alrededor", week: 6, es: "a las (hora), alrededor de",
       idea: "Alrededor de un punto: una hora exacta, una mesa, un tema.",
       caso: "Siempre acusativo.",
       junta: [],
@@ -504,7 +504,7 @@
         { s: "Die Preise sind in einem Jahr ___ drei Prozent gestiegen.", a: "um", o: ["um", "für", "an"], u: 3, why: "La diferencia, cuánto subieron: *um drei Prozent*." }
       ] },
 
-    { p: "durch", week: 20, es: "por, a través de; mediante",
+    { p: "durch", vin: "p-por", week: 20, es: "por, a través de; mediante",
       idea: "Entrar por un lado y salir por el otro; o el medio por el que pasa algo.",
       caso: "Siempre acusativo.",
       junta: [],
@@ -528,7 +528,7 @@
         { s: "Lukas hat ___ einen Freund von der Stelle gehört.", a: "durch", o: ["durch", "mit", "aus"], u: 2, why: "Se enteró por medio de alguien: *durch* + acusativo." }
       ] },
 
-    { p: "unter", week: 14, es: "debajo de, entre, menos de",
+    { p: "unter", vin: "p-debajo", week: 14, es: "debajo de, entre, menos de",
       idea: "Por debajo: de una cosa o de un número; y también en medio de un grupo.",
       caso: "Dos casos en el espacio: dativo si está debajo (wo?), acusativo si va debajo (wohin?). «Entre» personas y con edades, dativo.",
       junta: [],
@@ -558,7 +558,7 @@
       ] },
 
     /* ------------------------------------------- más de dos casos */
-    { p: "zwischen", week: 14, es: "entre (dos)",
+    { p: "zwischen", vin: "p-entre", week: 14, es: "entre (dos)",
       idea: "En el medio de dos: dos cosas, dos horas, dos personas.",
       caso: "Dos casos en el espacio: dativo si está en el medio (wo?), acusativo si va a parar ahí (wohin?). Con tiempo, y cuando algo es entre dos personas o dos ideas, dativo. Vale para las dos cosas que une *und*.",
       junta: [],
@@ -587,7 +587,7 @@
         { s: "Sag es niemandem, das bleibt ___ dir und mir!", a: "zwischen", o: ["zwischen", "unter", "für"], u: 3, why: "Son dos personas, no un grupo: *zwischen*." }
       ] },
 
-    { p: "neben", week: 14, es: "al lado de; además de",
+    { p: "neben", vin: "p-al-lado", week: 14, es: "al lado de; además de",
       idea: "Uno al lado del otro, en el espacio o sumado.",
       caso: "Dos casos en el espacio: dativo si está al lado (wo?), acusativo si va a parar al lado (wohin?). «Además de», siempre dativo.",
       junta: [],
@@ -611,7 +611,7 @@
         { s: "___ Deutsch spricht Paul auch Spanisch und Italienisch.", a: "Neben", o: ["Neben", "Zwischen", "Ohne"], u: 2, why: "*auch* suma: además de alemán → *neben*." }
       ] },
 
-    { p: "hinter", week: 14, es: "detrás de, atrás de",
+    { p: "hinter", vin: "p-detras", week: 14, es: "detrás de, atrás de",
       idea: "Del lado de atrás: de una cosa, de una persona, o algo que ya dejaste atrás.",
       caso: "Dos casos en el espacio: dativo si está atrás (wo?), acusativo si va a parar atrás (wohin?). En sentido figurado, casi siempre dativo.",
       junta: [],
@@ -639,7 +639,7 @@
       ] },
 
     /* -------------------------------------- más con acusativo */
-    { p: "gegen", week: 20, es: "contra, en contra de; a eso de (hora)",
+    { p: "gegen", vin: "pero", week: 20, es: "contra, en contra de; a eso de (hora)",
       idea: "De frente contra algo: una pared, un plan, un dolor… o una hora a la que te vas acercando.",
       caso: "Siempre acusativo.",
       junta: [],
@@ -671,7 +671,7 @@
         { s: "Viele Leute protestieren ___ die hohen Mieten.", a: "gegen", o: ["gegen", "ohne", "an"], u: 0, why: "*protestieren gegen* + acusativo: están en contra." }
       ] },
 
-    { p: "ohne", week: 20, es: "sin",
+    { p: "ohne", vin: "rg-sin", week: 20, es: "sin",
       idea: "Lo que falta: una cosa, una persona o una acción.",
       caso: "Siempre acusativo: *ohne meinen Bruder, ohne dich*.",
       junta: [],
@@ -695,7 +695,7 @@
         { s: "Man kann hier gut essen, ___ viel Geld zu bezahlen.", a: "ohne", o: ["ohne", "für", "mit"], u: 2, why: "Con *zu bezahlen* al final, «sin pagar»: *ohne … zu*." }
       ] },
 
-    { p: "bis", week: 1, es: "hasta",
+    { p: "bis", vin: "p-hasta", week: 1, es: "hasta",
       idea: "El límite: hasta ahí llega algo, en el tiempo o en el camino.",
       caso: "Acusativo, pero casi siempre va sin artículo y no se nota. Si hace falta el artículo, se suma *zu* y manda el dativo: *bis zum, bis zur*.",
       junta: [],
@@ -724,7 +724,7 @@
       ] },
 
     /* ------------------------------------------ más con dativo */
-    { p: "ab", week: 20, es: "a partir de, desde",
+    { p: "ab", vin: "p-desde-ahora", week: 20, es: "a partir de, desde",
       idea: "Un punto de arranque: de ahí en adelante.",
       caso: "Dativo: *ab dem 1. Mai*. Casi siempre va sin artículo, y entonces el caso no se ve. Con tiempo también se usa el acusativo: *ab nächste Woche*.",
       junta: [],
@@ -748,7 +748,7 @@
         { s: "Unser Zug fährt um acht ___ Berlin, wir steigen also dort ein.", a: "ab", o: ["ab", "seit", "unter"], u: 2, why: "Berlín es el punto de salida: *ab Berlin*." }
       ] },
 
-    { p: "gegenüber", week: 20, es: "enfrente de; hacia, con (el trato); en comparación con",
+    { p: "gegenüber", vin: "p-frente", week: 20, es: "enfrente de; hacia, con (el trato); en comparación con",
       idea: "Cara a cara: dos lugares, dos personas o dos cosas que comparás.",
       caso: "Siempre dativo. Con un sustantivo va adelante o atrás; con un pronombre, siempre atrás: *mir gegenüber*.",
       junta: [],
@@ -775,7 +775,7 @@
       ] },
 
     /* ------------------------------------------------ con genitivo */
-    { p: "wegen", week: 26, es: "por, a causa de, por lo de",
+    { p: "wegen", vin: "porque", week: 26, es: "por, a causa de, por lo de",
       idea: "La causa: algo pasó, y por eso pasa otra cosa.",
       caso: "Genitivo, sobre todo por escrito: *wegen des Regens*. Hablando también se oye el dativo: *wegen dem Regen*.",
       junta: [],
@@ -802,7 +802,7 @@
         { s: "Entschuldigt bitte! Ich habe zu lange geschlafen. ___ sind wir jetzt zu spät.", a: "Meinetwegen", o: ["Meinetwegen", "Deinetwegen", "Seinetwegen"], u: 2, why: "La culpa es de quien habla (*ich*): *meinetwegen*." }
       ] },
 
-    { p: "trotz", week: 26, es: "a pesar de",
+    { p: "trotz", vin: "aunque", week: 26, es: "a pesar de",
       idea: "Había un obstáculo y no alcanzó: pasó igual.",
       caso: "Genitivo, sobre todo por escrito: *trotz des Regens*. Hablando también se oye el dativo: *trotz dem Regen*.",
       junta: [],
@@ -826,7 +826,7 @@
         { s: "Das Kind hat ___ Verbot Fußball in der Wohnung gespielt.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 2, why: "Estaba prohibido y lo hizo igual: *trotz Verbot*." }
       ] },
 
-    { p: "während", week: 26, es: "durante; mientras",
+    { p: "während", vin: "a-la-vez", week: 26, es: "durante; mientras",
       idea: "Al mismo tiempo: una cosa pasa adentro del tiempo de otra.",
       caso: "Genitivo, sobre todo por escrito: *während des Fluges*. Hablando también se oye el dativo: *während dem Flug*. Con una oración no hay caso: el verbo va al final.",
       junta: [],
@@ -852,7 +852,7 @@
         { s: "Eva verdient sehr gut, ___ ihr Bruder kaum Geld hat.", a: "während", o: ["während", "trotz", "wegen"], u: 3, why: "Contrasta a los dos hermanos, con el verbo al final: *während*, mientras que." }
       ] },
 
-    { p: "statt", week: 34, es: "en lugar de, en vez de",
+    { p: "statt", vin: "p-en-vez", week: 34, es: "en lugar de, en vez de",
       idea: "Una cosa ocupa el lugar de otra. *anstatt* es lo mismo, un poco más formal.",
       caso: "Genitivo, sobre todo por escrito: *statt des Autos*. Hablando también se oye el dativo: *statt dem Auto*. Sin artículo no se nota.",
       junta: [],
@@ -878,7 +878,7 @@
         { s: "___ dass mein Bruder kocht, muss ich jeden Tag kochen.", a: "Statt", o: ["Statt", "Wegen", "Trotz"], u: 3, why: "Cambia el sujeto (él, yo) y hay una oración: *statt dass*." }
       ] },
 
-    { p: "innerhalb", week: 41, es: "dentro de, en el plazo de",
+    { p: "innerhalb", vin: "p-en", week: 41, es: "dentro de, en el plazo de",
       idea: "Sin pasar el límite: de un plazo, de una zona, de un grupo.",
       caso: "Genitivo: *innerhalb eines Jahres*. Con números y nombres sin artículo, *von* + dativo: *innerhalb von drei Tagen*. Hablando también se oye el dativo, casi siempre con *von*.",
       junta: [],
@@ -902,7 +902,7 @@
         { s: "Dieses Ticket gilt nur ___ der Stadt, nicht auf dem Land.", a: "innerhalb", o: ["innerhalb", "außerhalb", "während"], u: 2, why: "Vale sin salir de la ciudad: *innerhalb der Stadt*." }
       ] },
 
-    { p: "außerhalb", week: 41, es: "fuera de",
+    { p: "außerhalb", vin: "p-afuera", week: 41, es: "fuera de",
       idea: "Del otro lado del límite: de una zona, de un horario, de un grupo.",
       caso: "Genitivo: *außerhalb der Stadt*. Con nombres sin artículo, *von* + dativo: *außerhalb von Berlin*. Hablando también se oye el dativo, casi siempre con *von*.",
       junta: [],
