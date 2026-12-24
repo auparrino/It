@@ -85,7 +85,10 @@ const NEEDS_DAYS = { scene: 1 };
        would: the reading and its questions, the dictogloss, the long and
        short listening, the three rounds, a chapter of the Library. */
     async function finishScreen(screen, W) {
-      if (screen === "lettura") { if (await click("#lquiz")) { await page.waitForTimeout(60); await playOut(); return true; } return false; }
+      if (screen === "lettura") {
+        // the first time it is read choosing: every place, and on to the questions; or whole
+        for (let k = 0; k < 12 && (await page.$(".el-h.now button")); k++) { await click(".el-h.now button"); await page.waitForTimeout(30); }
+        if (await click("#elfin") || await click("#lquiz")) { await page.waitForTimeout(60); await playOut(); return true; } return false; }
       if (screen === "dictogloss") {
         await click("#dgwrite"); await page.waitForTimeout(60);
         const t = await page.evaluate((w) => (window.Suoni && Suoni.dgFor(w) || {}).text || "", W);

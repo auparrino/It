@@ -56,7 +56,8 @@ module.exports = async function modulos(page, ctx) {
   if (!epId) fail("Leggi: no hay lectura de esta semana");
   else {
     await page.click(".capa-week [data-ep='" + epId + "']");
-    await page.waitForSelector("#lquiz");
+    await page.waitForSelector("#lquiz, #elplain");
+    if (await page.$("#elplain")) { await page.click("#elplain"); await page.waitForSelector("#lquiz"); }      // whole, without choosing
     if (!/Terminé/.test(await page.textContent("#lquiz"))) fail("la lectura no dice «Terminé»");
     await page.click("#lquiz");
     await page.waitForTimeout(300);

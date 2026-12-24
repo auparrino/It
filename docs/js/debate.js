@@ -72,6 +72,14 @@
       (r.version ? '<details class="tarea-gl"><summary>Lo tuyo, corregido</summary><p lang="' + esc(H.tts()) + '">' + esc(r.version) + "</p></details>" : "") +
       '<p class="muted small">Respuesta y corrección de la IA: pueden equivocarse.</p>';
   }
+  // What the app's own checker marks, without the AI: only what it is sure of.
+  function propias(text) {
+    if (!H.check) return "";
+    var l = H.check(text).filter(function (c) { return c.porque; }).slice(0, 4);
+    return "<h3>" + (l.length ? "Para corregir en lo tuyo" : "Lo tuyo") + "</h3>" + (l.length ? '<ul class="tarea-fix">' + l.map(function (c) {
+      return "<li>" + (c.mal ? "<s>" + esc(c.mal) + "</s>" + (c.bien ? " → <b>" + esc(c.bien) + "</b>" : "") + " " : "") + '<span class="muted small">' + (H.mk ? H.mk(c.porque) : esc(c.porque)) + "</span></li>";
+    }).join("") + "</ul>" : '<p class="muted small">El corrector no encontró errores seguros. Compará lo tuyo con la respuesta modelo.</p>');
+  }
   function gloss(d, side) {
     var g = d.sides[side].gloss || {}, k = Object.keys(g);
     return k.length ? '<details class="tarea-gl"><summary>Palabras que te pueden faltar</summary><ul>' + k.map(function (w) { return "<li><b>" + lang(w) + "</b> — " + esc(g[w]) + "</li>"; }).join("") + "</ul></details>" : "";
@@ -105,7 +113,7 @@
     if (!S.first) return html + '<div class="card"><h3 style="margin-top:0">Defendela en tres o cuatro oraciones</h3>' + useful(d) + writer(d, "text") + "</div>";
     html += '<div class="card"><p class="muted small">Escribiste</p>' + mine(S.text) + "</div>";
     html += '<div class="card tarea-res"><p class="muted small">El argumento contrario</p><p class="tarea-texto">' + lang(S.first.respuesta || d.sides[S.side].against) + "</p>" +
-      (S.first.respuesta ? fixes(S.first) : gloss(d, S.side) +
+      (S.first.respuesta ? fixes(S.first) : propias(S.text) + gloss(d, S.side) +
         (S.fail ? '<p class="muted small">La IA no contestó (' + esc(S.fail) + "): este argumento ya estaba escrito y lo tuyo no se corrigió.</p>" : "") +
         '<details class="tarea-gl"><summary>Una respuesta modelo con tu postura</summary><p lang="' + esc(H.tts()) + '">' + esc(d.model[S.side]) + "</p></details>") + "</div>";
     if (S.first.respuesta && !S.second) return html + '<div class="card"><h3 style="margin-top:0">¿Qué le contestás? <span class="muted small">(si querés)</span></h3>' + writer(d, "back") +

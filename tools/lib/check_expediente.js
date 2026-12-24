@@ -29,7 +29,7 @@ LISTA.forEach(function (code) {
     cuenta.push(E.length + " expedientes");
     E.forEach(function (c, i) {
       var id = code + " " + c.id;
-      ok(c.id === "ex-0" + (i + 1), id + ": los ids van ex-01, ex-02…");
+      ok(/^ex-\d\d$/.test(c.id) && E.filter(function (z) { return z.id === c.id; }).length === 1, id + ": un id propio, que no cambia nunca (lo guarda el progreso)");
       ok(c.week >= 4 && c.week <= 51 && c.week > last, id + ": semana " + c.week + ", en orden"); last = c.week;
       ok(c.emoji && c.title && c.es && c.intro && c.q, id + ": emoji, title, es, intro y q");
       ok(c.docs.length >= (c.week < 6 ? 4 : 5) && c.docs.length <= 7, id + ": " + c.docs.length + " papeles (van de 5 a 7; 4 al principio)");

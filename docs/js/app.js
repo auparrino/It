@@ -2105,6 +2105,11 @@
     if (msg && host) { var pEl = document.createElement("p"); pEl.className = "note speed-note"; pEl.innerHTML = msg; host.appendChild(pEl); }
   }
 
+  /* The first time, choosing while it is read: with the whole text seen before,
+     the forms were already there, and in colour.  Whole, afterwards or by asking. */
+  function leeEligiendo(ep) {
+    return !!ep && (Eligiendo.activa(ep.id) || Eligiendo.sirve(ep, state.unlocked || 1) && !(state.letture || {})[ep.id] && !(state.eligiendo || {})[ep.id] && view.entera !== ep.id);
+  }
   function renderLettura(ep) {
     stopKaraoke();
     var rate = view.karRate || 1, enh = !!view.enh && !!ep.flood;
@@ -2136,9 +2141,8 @@
       (ep.flood && !enh ? '<button class="btn wide ghost" id="enh">🌊 Segunda lectura con la estructura resaltada</button>' : "") +
       (!state.reloj ? "" : '<p class="muted small speed-line">⏱️ El reloj corre desde que abriste el texto: cuando termines, tocá «Terminé». ' +
         (best ? "Tu mejor en este texto: <b>" + best + " palabras por minuto</b>." : "Cuenta si después entendiste el " + Letture.SPEED_MIN_PCT + " % o más.") + "</p>") +
-      (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas (' + Eligiendo.huecos(ep, state.unlocked || 1).length + ")</button>" : "") +
-      // choosing while reading is the main way on, when the reading has where; the plain one, beside it
-      '<button class="btn wide' + (Eligiendo.sirve(ep, state.unlocked || 1) ? " ghost" : "") + '" id="lquiz">Terminé → preguntas y caza de formas</button>';
+      '<button class="btn wide" id="lquiz">Terminé → preguntas y caza de formas</button>' +
+      (Eligiendo.sirve(ep, state.unlocked || 1) ? '<button class="btn wide ghost" data-eligiendo="' + esc(ep.id) + '">Leerla eligiendo las formas (' + Eligiendo.huecos(ep, state.unlocked || 1).length + ")</button>" : "");
   }
 
   /* Toque en la palabra: cualquier palabra de la lengua en un ejercicio muestra
@@ -2156,6 +2160,8 @@
 
   function glossify(it, raw) {
     raw = String(raw || "");
+    // a paper of a case: its own glosses, and the piece that decides, marked
+    if (it && it.src === "caso") return raw.split(it.frag).map(function (p) { return glossedWords(it, p); }).join("<mark>" + glossedWords(it, it.frag) + "</mark>");
     if (!glossable(it)) return esc(raw);
     var week = Math.min(state.unlocked || 1, 52);
     return raw.split(/([A-Za-zÀ-ÿ\u0370-\u03ff]+)/).map(function (t, k) {
@@ -2165,6 +2171,15 @@
       stemGloss.push(g[0] + " — " + g[1]);
       return '<span class="w gl' + (g[2] > week ? " new" : "") + '" data-sg="' +
         (stemGloss.length - 1) + '">' + esc(t) + "</span>";
+    }).join("");
+  }
+
+  function glossedWords(ep, s) {
+    return String(s).split(/(\s+)/).map(function (t) {
+      var g = /\S/.test(t) && Letture.glossFor(ep, t);
+      if (!g) return esc(t);
+      stemGloss.push(Letture.bare(t) + " — " + g);
+      return '<span class="w gl new" data-sg="' + (stemGloss.length - 1) + '">' + esc(t) + "</span>";
     }).join("");
   }
 
@@ -3043,6 +3058,17 @@
     return wk;
   }
 
+  /* The reading the week asks for: one.  The one of history or ideas when
+     there is one, and the one already read if there is: what was done counts. */
+  var IDEAS = /^(historia|filosof|pol[ií]tica|sociolog|ideas|sociedad)/i;
+  function lecturaDe(week) {
+    if (!window.Letture) return "";
+    var l = Letture.EPISODI.filter(function (e) { return (e.series === "idee" || e.series === "cultura" || e.series === "settimana") && readingWeek(e) === week; });
+    var hecha = l.filter(function (e) { var d = (state.letture || {})[e.id]; return d && Engine.passed(d, 70, d.n || 1); })[0];
+    var peso = function (e) { return e.series === "idee" ? 4 : e.series === "cultura" ? 3 : IDEAS.test(e.tema || "") ? 2 : 1; };
+    var e = hecha || l.slice().sort(function (a, b) { return peso(b) - peso(a) || l.indexOf(a) - l.indexOf(b); })[0];
+    return e ? e.id : "";
+  }
   var FALSI_GOAL = 20;   // the false friends of the mission (two rounds of ten)
   function weekPlan(w) {
     var st = weekStat(w.week), out = [];
@@ -3114,7 +3140,7 @@
       // these structures too (Tramo.evaluate, «struct»); the short text stays,
       // optional (audit F §2.2).
       var inTramo = !!(window.Tramo && Tramo.week && Tramo.week(w.week) && !w.boss);
-      m({ kind: "scrivi", done: !!sd, ico: "✍️", opt: inTramo || undefined, title: UI.scrivi + (inTramo ? ": texto corto (opcional)" : ": tu texto de la semana"),
+      m({ kind: "scrivi", done: !!sd, ico: "✍️", opt: inTramo || undefined, title: UI.scrivi + (inTramo ? ": texto corto" : ": tu texto de la semana"),
           sub: sd ? "Entregado · " + sd.n + " palabras" + (sd.errs ? " · " + sd.errs + " cosas para revisar" : " · sin errores marcados")
                   : task.min + " palabras o más · " + task.use.map(function (u) { return u[2]; }).join(" · ") });
     }
@@ -3125,6 +3151,7 @@
           sub: p.seen + " / " + p.total + " frases · " + (p.seen >= p.total && !firm ? "Te falta: " + (Math.ceil(p.total * 0.6) - p.strong) +
             " frases firmes (vuelven con días de por medio: repasalas en días distintos) · " : p.seen >= p.total ? p.strong + " firmes · " : "") + sc.blurb });
     });
+    var lectura = lecturaDe(w.week);
     if (window.Letture) Letture.SERIES.forEach(function (sr) {
       Letture.ofSeries(sr.id).forEach(function (ep) {
         if (readingWeek(ep) !== w.week) return;
@@ -3132,12 +3159,12 @@
         // Martín, «La settimana» and the long reading are part of the week;
         // culture and the input floods are optional for real (they said so
         // and still held the next week closed)
-        var optional = ep.series !== "martin" && ep.series !== "settimana" && ep.series !== "lunga";
+        var suya = ep.id === lectura, optional = !suya && ep.series !== "martin" && ep.series !== "lunga";
         // read with 70 % of comprehension, or read again
         // read with 70 %, or again with 40 %, or a third time (Engine.passed, 3.1)
         var readOk = !!d && Engine.passed(d, 70, d.n || 1);
         m({ kind: "ep", arg: ep.id, done: readOk, half: !!d && !readOk, ico: ep.emoji, opt: optional,
-            title: (ep.series === "settimana" ? "Lectura y comprensión: " : ep.series === "lunga" ? "Lectura larga: " : ep.series === "martin" ? "Lectura: " : ep.series === "idee" ? esc(sr.name) + ": " : "Cultura: ") + ep.title,
+            title: (suya ? "Lectura: " : ep.series === "settimana" ? "Otra lectura: " : ep.series === "lunga" ? "Lectura larga: " : ep.series === "martin" ? "Lectura: " : ep.series === "idee" ? esc(sr.name) + ": " : "Cultura: ") + ep.title,
             sub: d ? "Leída · " + d.pct + "%" + (readOk ? "" : " · " + Engine.passMissing(d, 70, d.n || 1)) : esc(ep.level) + " · " + (ep.series === "lunga" ? esc(ep.genre) + " · " + Letture.allTokens(ep).length + " palabras, preguntas en " + UI.langEs
                    : (ep.tema ? esc(readTema(ep)) + " · " : "") + esc(ep.area || ep.grammar || "")) +
                  (optional ? " · opcional" : "") });
@@ -3247,7 +3274,7 @@
        is all there, optional: a week of twenty compulsory missions was a debt
        from its first day (audit, December 2026). */
     out.forEach(function (x) {
-      if (CORE[x.kind] || (x.kind === "ep" && (Letture.byId(x.arg) || {}).series === "settimana")) return;
+      if (CORE[x.kind] || (x.kind === "ep" && x.arg === lectura)) return;
       if (!x.opt) { x.opt = true; if (!x.done && !/^Opcional/.test(x.sub || "")) x.sub = "Opcional · " + x.sub; }
     });
     // A lesson with less than 70 % in its checks: its training comes right
@@ -3965,7 +3992,7 @@
       '<div class="card">' +
         prompt.replace("</div>", sayBtn + "</div>") +
         lead +
-        (stem ? '<div class="stem"' + (it.type === "translate" || (it.src === "vocab" && it.type !== "choice") || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
+        (stem ? '<div class="stem' + (it.src === "caso" ? " papel" : "") + '"' + (it.type === "translate" || (it.src === "vocab" && it.type !== "choice") || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
         body +
         // read aloud when it changes: the verdict and the correction
         '<div id="fb" aria-live="polite"></div>' +
@@ -4068,7 +4095,7 @@
      trap in it (drills.recognitionOf keeps apart the other answers). */
   function choiceInLanguage(it, given) {
     if (it.choiceDiag || it.src === "coniugatore") return true;
-    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello" || it.src === "calco" || it.src === "oido") return false;   // the note says which use or which meaning it was
+    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello" || it.src === "calco" || it.src === "oido" || it.src === "caso") return false;   // the note says which use or which meaning it was
     if (it.recog) {
       if (it.dir === "it-es") return false;
       var other = (it.otherAnswers || []).map(Engine.normalise);
@@ -6793,7 +6820,7 @@
     else if (s === "lampo") html = renderLampo();
     else if (s === "lampofine") html = renderLampoFine();
     else if (s === "leggi") html = renderLeggi();
-    else if (s === "lettura") html = renderLettura(Letture.byId(view.ep));
+    else if (s === "lettura") html = leeEligiendo(Letture.byId(view.ep)) ? Eligiendo.render(Letture.byId(view.ep), state.unlocked || 1) : renderLettura(Letture.byId(view.ep));
     else if (s === "repleer") html = renderRepLeer();
     else if (s === "puntata" && window.Puntate) html = Puntate.render(view.ep);
     else if (s === "expediente") html = Expediente.render(view.ep);
@@ -7125,7 +7152,7 @@
     Prep.wire(view.screen, view.ep);
     Verbos.wire(view.screen, view.ep);
     Crase.wire(view.screen);
-    if (view.screen === "eligiendo") Eligiendo.wire(view.screen, Letture.byId(view.ep), state.unlocked || 1);
+    if (view.screen === "eligiendo" || view.screen === "lettura" && leeEligiendo(Letture.byId(view.ep))) Eligiendo.wire("eligiendo", Letture.byId(view.ep), state.unlocked || 1);
     document.querySelectorAll("[data-eligiendo]").forEach(function (b) { b.onclick = function () { view.ep = b.dataset.eligiendo; showScreen("eligiendo"); }; });
     if (window.Fuera) Fuera.wire(view.screen);
     if (window.Trabajo) Trabajo.wire(view.screen);
@@ -9691,6 +9718,8 @@
       return b ? '<button class="tab" data-regla="' + b.week + ":" + b.i + '">📖 La regla</button>' : "";
     },
     fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    before: function (ep) { return ep.cadena ? "" : Hilo.antes(ep); },
+    plain: function (ep) { view.entera = ep.id; view.screen = "lettura"; render(); window.scrollTo(0, 0); },
     done: function (ep, n, of) { var kb = ep.cadena ? "cadenas" : "eligiendo"; state[kb] = state[kb] || {}; state[kb][ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); },
     next: function (ep) { if (ep.cadena) leave(); else startRound("lettura", ep.id); } });         // read and chosen: on to its questions
   // the library (buscador.js): what it opens is what the week opens
@@ -9890,6 +9919,7 @@
   Expediente.init({
     state: function () { return state; }, persist: persist, render: render, esc: esc, mk: mk, tts: function () { return LG.tts; }, back: backTo, leave: leave,
     renderText: function (ep) { return renderText(ep, "read", false); }, open: function (id) { view.ep = id; showScreen("expediente"); },
+    missed: function (ids) { ids.forEach(function (id) { state.cards[id] = Engine.schedule(state.cards[id], 0, { kind: "rule", id: id, state: state }); }); persist(); },
     quiet: function () { try { speechSynthesis.cancel(); } catch (e) { /* */ } }, tap: function () { fx.tap(); }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
   });
@@ -9915,9 +9945,11 @@
     }
   });
   if (window.Debate) Debate.init({
-    state: function () { return state; }, persist: persist, render: render, esc: esc, ui: function () { return UI; }, tts: function () { return LG.tts; },
+    state: function () { return state; }, persist: persist, render: render, esc: esc, mk: mk, ui: function () { return UI; }, tts: function () { return LG.tts; },
     open: function (id) { view.ep = id; showScreen("debate"); }, back: function (id) { view.ep = id; showScreen("puntata"); },
     keys: function () { return window.IA && aiKey() ? aiKeys() : null; }, ctx: tareaCtx,
+    // without a key, what the checker of the app is sure of (Italian and Portuguese)
+    check: window.Scrivi && Scrivi.check ? function (t) { return langErrors(t, state.unlocked || 1).map(function (f) { return { mal: f.bad || "", bien: f.good || "", porque: f.msg || f.why || "" }; }); } : null,
     llm: function (p, k, f) { IA.llm(p, k, f); },
     gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "output", n); renderHeader(); }
   });

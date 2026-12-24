@@ -83,7 +83,8 @@
         id: "capire:" + s.id + ":" + i, src: "lab", lab: "capire", group: s.id, week: x[2] || s.week,
         type: "choice", prompt: s.q, stem: x[0],
         options: s.opts.slice(), answer: x[1], accept: [x[1]],
-        note: s.h + " — " + s.body.replace(/\*\*/g, "")
+        // x[3]: the reason of this one; without it, the rule of the set
+        note: x[3] || s.h + " — " + s.body.replace(/\*\*/g, "")
       };
       BY_ID[it.id] = it;
     });

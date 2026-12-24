@@ -89,16 +89,18 @@
     }).join("") + "</span>";
     return '<button class="el-ok' + (x.pick === x.bien ? "" : " mal") + '" data-elw="' + i + '">' + (x.pick === x.bien ? "" : "<s>" + esc(x.pick) + "</s> ") + esc(x.bien) + "</button>";
   }
+  function activa(id) { return !!S && S.id === id && S.h.some(function (x) { return x.pick != null; }); }      // begun and not left
   function render(ep, week) {
     if (!S || S.id !== ep.id) start(ep, week);
     var now = toca(), good = S.h.filter(function (x) { return x.pick === x.bien; }).length, lastDone = now < 0 ? S.h.length - 1 : now - 1, w = S.why != null ? S.h[S.why] : lastDone >= 0 ? S.h[lastDone] : null;
     return '<button class="btn ghost" id="elback">← ' + esc(H.back()) + "</button><h1><span lang=\"" + esc(H.tts()) + '">' + esc(ep.title) + "</span></h1>" +
-      '<p class="lead">' + (ep.cadena ? esc(ep.es) + ": la misma palabra, de caso en caso. Tocá la forma que va. " : "Leé y, donde hay dos formas, tocá la que va. ") + (H.words && Object.keys(ep.gloss || {}).length ? "Las " + '<span class="w gl">subrayadas</span>' + " se tocan y dicen qué significan. " : "") + (S.h.length - (now < 0 ? 0 : S.h.length - now)) + "&nbsp;de&nbsp;" + S.h.length + "</p>" +
+      '<p class="lead">' + (ep.cadena ? esc(ep.es) + ": la misma palabra, de caso en caso. Tocá la forma que va. " : "Leé y, donde hay dos formas, tocá la que va. ") + (H.words && Object.keys(ep.gloss || {}).length ? "Las " + '<span class="w gl">subrayadas</span>' + " se tocan y dicen qué significan. " : "") + (S.h.length - (now < 0 ? 0 : S.h.length - now)) + "&nbsp;de&nbsp;" + S.h.length + "</p>" + (H.before ? H.before(ep) : "") +
       '<div class="card"><div class="text el" lang="' + esc(H.tts()) + '">' + parrafos(ep).map(function (t, p) {
         var o = "", at = 0;
         S.h.forEach(function (x, i) { if (x.p !== p) return; o += palabras(ep, t.slice(at, x.at)) + hueco(x, i, now, ep.cadena); at = x.at + x.len; });
         return "<p>" + o + palabras(ep, t.slice(at)) + "</p>";
       }).join("") + "</div></div>" +
+      (H.plain && !ep.cadena ? '<p class="center"><button class="tab" id="elplain">' + (now < 0 ? "🎧 Leerlo y escucharlo entero" : "Leerlo entero, sin elegir") + "</button></p>" : "") +
       '<div class="el-why" id="elwhy" aria-live="polite">' + (now < 0 ? "<b>" + good + " de " + S.h.length + " a la primera</b>" + (good < S.h.length && H.rule ? H.rule(ep) : "") + '<button class="btn" id="elfin">' + (ep.cadena ? "Listo" : "Seguir con las preguntas") + "</button>" : "") +
         (w ? '<p class="' + (w.pick === w.bien ? "si" : "no") + '"><b lang="' + esc(H.tts()) + '">' + esc(w.bien) + "</b> " + H.mk(w.why) + "</p>" : now === 0 ? "<p>Tocá la forma que va en el primer lugar.</p>" : "") + "</div>";
   }
@@ -128,10 +130,11 @@
     all("[data-elw]", function (b) { b.onclick = function () { S.why = +b.getAttribute("data-elw"); again(); }; });
     var out = function () { S = null; H.leave(); }, q = function (s) { return document.querySelector(s); };
     if (q("#elback")) q("#elback").onclick = out;
+    if (q("#elplain")) q("#elplain").onclick = function () { S = null; H.plain(ep); };
     if (q("#elfin")) q("#elfin").onclick = function () { S = null; if (H.next) H.next(ep); else H.leave(); };
   }
 
-  var api = { huecos: huecos, propios: propios, sirve: sirve, render: render, wire: wire, parrafos: parrafos, MIN: MIN, attach: function (h) { H = h; } };
+  var api = { activa: activa, huecos: huecos, propios: propios, sirve: sirve, render: render, wire: wire, parrafos: parrafos, MIN: MIN, attach: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Eligiendo = api;
 })(typeof window !== "undefined" ? window : globalThis);

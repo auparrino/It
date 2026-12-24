@@ -128,6 +128,14 @@
     return m.filter(function (k) { return ws.some(function (w) { return String(c.docs[k].nota[r.n[k]]).indexOf(w) >= 0; }); })[0] || m[0];
   }
 
+  /* A paper misread the first time comes back in the review (H.missed): the
+     same paper, the same question, and nothing else of the case. */
+  function reviewItem(id) {
+    var p = String(id).split(":"), c = byId(p[1]), d = c && c.docs[+p[2]];
+    if (!d) return null;
+    return { id: id, src: "caso", type: "choice", topic: "caso", week: c.week, prompt: c.emoji + " Del caso «" + c.title + "»: " + d.q, stem: d.text, frag: d.frag, gloss: glosas(d),
+      options: d.o.slice(), answer: d.o[d.a], accept: [d.o[d.a]], note: d.why, say: d.text };
+  }
   function save(id) {
     var st = H.state();
     if (!st.casos || typeof st.casos !== "object" || Array.isArray(st.casos)) st.casos = {};
@@ -178,7 +186,7 @@
       var first = !r.at;
       r.ok = r.at ? r.ok : ok; r.at = r.at || Date.now(); r.i = c.docs.length;
       H.fx(true);
-      if (first) H.gain(30);
+      if (first) { H.gain(30); if (H.missed) H.missed(c.docs.map(function (d, k) { return (r.p || r.n)[k] !== d.a ? "caso:" + c.id + ":" + k : ""; }).filter(Boolean)); }
       H.persist(); go("fin");
     }
   }
@@ -189,7 +197,7 @@
     return c.o.map(function (o, i) { return i; }).sort(function (a, b) { return ((a + 1) * z * 31) % 17 - ((b + 1) * z * 31) % 17 || a - b; });
   }
 
-  var api = { DATA: D, orden: orden, glosas: glosas, byId: byId, now: now, rec: rec, malas: malas, card: card, list: list, render: render, wire: wire, init: function (h) { H = h; } };
+  var api = { DATA: D, reviewItem: reviewItem, orden: orden, glosas: glosas, byId: byId, now: now, rec: rec, malas: malas, card: card, list: list, render: render, wire: wire, init: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Expediente = api;
 })(typeof window !== "undefined" ? window : globalThis);

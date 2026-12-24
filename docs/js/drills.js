@@ -1073,6 +1073,7 @@
     if (Duelli && id.indexOf("duel:") === 0) return Duelli.reviewItem(id);
     if (root.Finos && /^(oido|calco):/.test(id)) return root.Finos.reviewItem(id);
     if (root.Sentido && id.indexOf("sent:") === 0) return root.Sentido.reviewItem(id);
+    if (root.Expediente && id.indexOf("caso:") === 0) return root.Expediente.reviewItem(id);   // a paper of a case misread
     if (root.Verbos && id.indexOf("verb:") === 0) return root.Verbos.reviewItem(id);
     if (root.EscrituraPlus && id.indexOf("ep:") === 0) return root.EscrituraPlus.reviewItem(id, opts && opts.state);   // reformulación
     if (root.Biblioteca && id.indexOf("lib:") === 0) return root.Biblioteca.reviewItem(id, opts && opts.state);   // 📌 de la Biblioteca
@@ -1095,6 +1096,7 @@
               (Banca && Banca.loaded() && id.indexOf("b:") === 0 && Banca.item(id)) ||
               (root.Finos && /^(oido|calco):/.test(id) && !!root.Finos.reviewItem(id)) ||
               (root.Sentido && id.indexOf("sent:") === 0 && !!root.Sentido.reviewItem(id)) ||
+              (root.Expediente && id.indexOf("caso:") === 0 && !!root.Expediente.reviewItem(id)) ||
               (root.Verbos && id.indexOf("verb:") === 0 && !!root.Verbos.reviewItem(id)) ||
               (root.EscrituraPlus && id.indexOf("ep:") === 0) ||
               (root.Biblioteca && id.indexOf("lib:") === 0) ||
