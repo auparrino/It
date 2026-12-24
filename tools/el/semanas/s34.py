@@ -81,7 +81,8 @@ WEEK = {
                 "q": [
                     q("«Del problema» es…", "του προβλήματος", ["του προβλήματος", "του πρόβλημα", "των προβλημάτων"],
                       why="Suma *-τος* y el acento baja una sílaba: *προβλήματος*."),
-                    q("«De los temas» es…", "των θεμάτων", ["των θεμάτων", "των θέματα", "του θέματος"]),
+                    q("«De los temas» es…", "των θεμάτων", ["των θεμάτων", "των θέματα", "του θέματος"],
+                      why="Genitivo plural: *των* y *-άτων*. *Του θέματος* es de uno solo."),
                 ],
             },
             {
@@ -104,7 +105,8 @@ WEEK = {
                 "tip": "*η λύση* viene de *λύνω* (desatar, resolver), como «análisis»: desatar en partes. *η κυβέρνηση* viene de *κυβερνάω*, que era llevar el timón de un barco: de ahí el latín *gubernare*, «gobierno» y «cibernética».",
                 "more": ["En textos formales vas a leer también *της λύσεως*, *της καταστάσεως*: es el genitivo culto, que se ve en la semana 40. Por ahora alcanza con reconocerlo."],
                 "q": [
-                    q("«De las soluciones» es…", "των λύσεων", ["των λύσεων", "των λύσεις", "της λύσης"]),
+                    q("«De las soluciones» es…", "των λύσεων", ["των λύσεων", "των λύσεις", "της λύσης"],
+                      why="*Λύση* hace *των λύσεων*, con el acento corrido. *Της λύσης* es de una sola."),
                     q("El plural de *η σχέση* es…", "οι σχέσεις", ["οι σχέσεις", "οι σχέση", "τις σχέσεις"],
                       why="Como *η πόλη*, hace el plural en *-εις*: *οι σχέσεις*."),
                 ],
@@ -154,7 +156,8 @@ WEEK = {
                 "warn": "Con *η είσοδος* el castellano ayuda («la entrada»), pero la -ος tienta a poner masculino: *τον είσοδο*. El artículo es femenino y las terminaciones son las de *ο δρόμος*: *την είσοδο, τις εισόδους*. Ojo con *η μέθοδος*: en castellano «el método» es masculino; en griego, femenino: *αυτή η μέθοδος*.",
                 "tip": "*είσοδος, έξοδος, μέθοδος* y *περίοδος* son hijos de *η οδός* (el camino, la calle, en las direcciones: *οδός Ερμού*). *έξοδος* es «el camino hacia afuera», de ahí «éxodo»; *μέθοδος* es «el camino que se sigue», «método»; *περίοδος* es «el camino alrededor», «período».",
                 "q": [
-                    q("«La salida» es…", "η έξοδος", ["η έξοδος", "ο έξοδος", "το έξοδο"]),
+                    q("«La salida» es…", "η έξοδος", ["η έξοδος", "ο έξοδος", "το έξοδο"],
+                      why="*Έξοδος*, como *οδός*, es femenina aunque acabe en *-ος*. Se ve en el artículo."),
                     q("«Los parientes» es…", "οι συγγενείς", ["οι συγγενείς", "οι συγγενής", "τον συγγενή"],
                       why="*συγγενής* hace el plural en *-είς*: *οι συγγενείς*."),
                     q("«No encuentro la entrada» es *Δεν βρίσκω…*", "την είσοδο", ["την είσοδο", "τον είσοδο", "την είσοδος"],

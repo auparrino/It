@@ -53,7 +53,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál es el perfecto de *γράφω* (yo)?", "έχω γράψει", ["έχω γράψει", "έχω γράψω", "έχω έγραψα"],
                       why="Va *έχω* y la forma de «él» en futuro, *(θα) γράψει*; ni *γράψω* ni *έγραψα*."),
-                    q("En el perfecto, ¿qué palabra cambia con la persona?", "έχω", ["έχω", "la segunda (γράψει)", "las dos"]),
+                    q("En el perfecto, ¿qué palabra cambia con la persona?", "έχω", ["έχω", "la segunda (γράψει)", "las dos"],
+                      why="*Έχω, έχεις, έχει*: cambia solo la primera. *Γράψει* queda fija para todos."),
                     q("«Hablamos muchas veces» (con el perfecto) es…", "Έχουμε μιλήσει πολλές φορές.", ["Έχουμε μιλήσει πολλές φορές.", "Έχουμε μιλήσουμε πολλές φορές.", "Έχουμε μίλησε πολλές φορές."],
                       why="La segunda palabra no cambia: *μιλήσει*, sea quien sea; «nosotros» lo dice *έχουμε*."),
                 ],
@@ -140,7 +141,8 @@ WEEK = {
                 "q": [
                     q("«El año pasado fui a Creta» es…", "Πέρσι πήγα στην Κρήτη.", ["Πέρσι πήγα στην Κρήτη.", "Πέρσι έχω πάει στην Κρήτη.", "Πέρσι πάω στην Κρήτη."],
                       why="*Πέρσι* dice cuándo: va el aoristo, *πήγα*."),
-                    q("¿Por qué *σήμερα έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta *ποτέ*", "porque *φάει* va con *θα* solamente"]),
+                    q("¿Por qué *σήμερα έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta *ποτέ*", "porque *φάει* va con *θα* solamente"],
+                      why="*Σήμερα* dice cuándo: *σήμερα έφαγα ψάρι*. El perfecto no lleva fecha."),
                     q("«Aprobé los exámenes» es…", "Πέρασα τις εξετάσεις.", ["Πέρασα τις εξετάσεις.", "Έχασα τις εξετάσεις.", "Πέρασα από τις εξετάσεις."],
                       why="*περνάω* va directo, sin *από*; *έχασα* es «perdí»."),
                 ],

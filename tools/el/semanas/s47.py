@@ -88,8 +88,10 @@ WEEK = {
                 "warn": "*έστω* no es «esto» (*αυτό*): es «sea». Y el «aunque sea» de una cantidad no lleva *αν*: *έστω και λίγο*, no *έστω κι αν λίγο*. *έστω κι αν* necesita un verbo detrás: *έστω κι αν είναι λίγο*.",
                 "tip": "*έστω* es el «sea» con que empiezan las demostraciones de Euclides: *Έστω τρίγωνο ΑΒΓ*, «sea un triángulo ABC». El «sea x un número…» de tus clases de matemática es una traducción de esto.",
                 "q": [
-                    q("«Comé algo, aunque sea un poco» es…", "Φάε κάτι, έστω και λίγο.", ["Φάε κάτι, έστω και λίγο.", "Φάε κάτι, έστω κι αν λίγο.", "Φάε κάτι, αν και λίγο."]),
-                    q("*— Πάμε με το λεωφορείο; — Έστω.* La respuesta quiere decir…", "bueno, está bien (sin muchas ganas)", ["bueno, está bien (sin muchas ganas)", "ni loco", "esto es el colectivo"]),
+                    q("«Comé algo, aunque sea un poco» es…", "Φάε κάτι, έστω και λίγο.", ["Φάε κάτι, έστω και λίγο.", "Φάε κάτι, έστω κι αν λίγο.", "Φάε κάτι, αν και λίγο."],
+                      why="*Έστω και* achica: «aunque sea». *Έστω κι αν* pide un verbo, y *αν και* es otro «aunque»."),
+                    q("*— Πάμε με το λεωφορείο; — Έστω.* La respuesta quiere decir…", "bueno, está bien (sin muchas ganas)", ["bueno, está bien (sin muchas ganas)", "ni loco", "esto es el colectivo"],
+                      why="*Έστω*, solo, es ceder: «bueno, dale». Entusiasmo no tiene."),
                 ],
             },
             {
@@ -226,8 +228,10 @@ WEEK = {
                 "warn": "*μπορεί να το ξεχάσει* es «puede que se olvide» (más adelante), no «puede que se haya olvidado»: para el pasado, *ξέχασε*. Y después de *να* la negación es *μην* también con el pasado: *μπορεί να μην το ήξερε*, nunca *μπορεί να δεν το ήξερε*.",
                 "tip": "*μπορεί* sin persona, «puede», es un impersonal como el «puede que» castellano: no cambia aunque hables de vos o de ellos. *Μπορεί να είχαν δίκιο* = puede que tuvieran razón.",
                 "q": [
-                    q("«Puede que se haya olvidado» es…", "Μπορεί να το ξέχασε.", ["Μπορεί να το ξέχασε.", "Μπορεί να το ξεχάσει.", "Μπορεί το ξεχάσει."]),
-                    q("«Puede que no lo supiera» es…", "Μπορεί να μην το ήξερε.", ["Μπορεί να μην το ήξερε.", "Μπορεί να δεν το ήξερε.", "Δεν μπορεί να το ήξερε."]),
+                    q("«Puede que se haya olvidado» es…", "Μπορεί να το ξέχασε.", ["Μπορεί να το ξέχασε.", "Μπορεί να το ξεχάσει.", "Μπορεί το ξεχάσει."],
+                      why="Ya pasó: *να* + aoristo, *ξέχασε*. *Να ξεχάσει* mira para adelante: «puede que se olvide»."),
+                    q("«Puede que no lo supiera» es…", "Μπορεί να μην το ήξερε.", ["Μπορεί να μην το ήξερε.", "Μπορεί να δεν το ήξερε.", "Δεν μπορεί να το ήξερε."],
+                      why="Después de *να* va *μην*. *Δεν μπορεί να το ήξερε* es otra cosa: «no puede ser que lo supiera»."),
                 ],
             },
             {

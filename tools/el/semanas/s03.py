@@ -45,9 +45,12 @@ WEEK = {
                 "warn": "*το παιδί* es neutro aunque hable de una persona, y *το σπίτι* es neutro aunque «casa» sea femenino. El género es de la **palabra**, no de la cosa.",
                 "tip": "El artículo *η* suena «i»: al oído, *η πόρτα* es «i pórta». No lo tomes por nuestra «y».",
                 "q": [
-                    q("¿Cuántos géneros tiene el griego?", "tres", ["tres", "dos", "cuatro"]),
-                    q("¿Cuál es el artículo del neutro?", "το", ["το", "ο", "η"]),
-                    q("¿De qué género es *το παιδί* (el nene)?", "neutro", ["neutro", "masculino", "femenino"]),
+                    q("¿Cuántos géneros tiene el griego?", "tres", ["tres", "dos", "cuatro"],
+                      why="Masculino, femenino y neutro: *ο, η, το*. El tercero es el que el castellano no tiene."),
+                    q("¿Cuál es el artículo del neutro?", "το", ["το", "ο", "η"],
+                      why="*Το* es el neutro; *ο* es el masculino y *η*, el femenino."),
+                    q("¿De qué género es *το παιδί* (el nene)?", "neutro", ["neutro", "masculino", "femenino"],
+                      why="Lo dice *το*. Un nene es neutro en griego: manda la palabra, no la persona."),
                 ],
             },
             {
@@ -72,8 +75,10 @@ WEEK = {
                     "Unas pocas femeninas terminan en *-ος*, sobre todo islas: *η Νάξος, η Πάρος, η Μύκονος, η Ρόδος*.",
                 ],
                 "q": [
-                    q("¿Qué artículo lleva *χάρτης* (mapa)?", "ο", ["ο", "η", "το"]),
-                    q("¿Qué artículo lleva *πρόβλημα* (problema)?", "το", ["το", "ο", "η"]),
+                    q("¿Qué artículo lleva *χάρτης* (mapa)?", "ο", ["ο", "η", "το"],
+                      why="Termina en *-ης*: masculino. «Mapa» también es masculino, aunque acabe en -a."),
+                    q("¿Qué artículo lleva *πρόβλημα* (problema)?", "το", ["το", "ο", "η"],
+                      why="Termina en *-μα*: neutro, *το*. No es *η*, aunque acabe en *-α*."),
                     q("¿Cuál de estas es femenina?", "καρέκλα", ["καρέκλα", "κλειδί", "δρόμος"],
                       why="Termina en *-α*, como casi todas las femeninas; *-ι* es de los neutros y *-ος*, de los masculinos."),
                 ],
@@ -106,7 +111,8 @@ WEEK = {
                       why="*νησί* termina en *-ι*: es neutra, aunque digamos «la isla»."),
                     q("¿Cómo se dice «el mar»?", "η θάλασσα", ["η θάλασσα", "ο θάλασσα", "το θάλασσα"],
                       why="*θάλασσα* termina en *-α*: es femenina, aunque digamos «el mar»."),
-                    q("¿Por qué *τραπέζι* (mesa) lleva *το*?", "porque termina en *-ι*: es neutra", ["porque termina en *-ι*: es neutra", "porque en castellano es femenina", "porque es una cosa"]),
+                    q("¿Por qué *τραπέζι* (mesa) lleva *το*?", "porque termina en *-ι*: es neutra", ["porque termina en *-ι*: es neutra", "porque en castellano es femenina", "porque es una cosa"],
+                      why="Decide la terminación, *-ι*, no lo que la cosa es en castellano. Y hay cosas masculinas: *ο δρόμος*."),
                 ],
             },
             {
@@ -128,7 +134,8 @@ WEEK = {
                 "tip": "*ένας* termina en *-ς*, como las palabras masculinas: *ένας δρόμος, ένας χάρτης, ένας φίλος*.",
                 "more": ["Después de *είναι*, cuando decís qué es algo, el griego muchas veces se saltea el indefinido: *Είναι βιβλίο* o *Είναι ένα βιβλίο*. Valen las dos."],
                 "q": [
-                    q("¿Cómo se dice «una casa»?", "ένα σπίτι", ["ένα σπίτι", "μία σπίτι", "ένας σπίτι"]),
+                    q("¿Cómo se dice «una casa»?", "ένα σπίτι", ["ένα σπίτι", "μία σπίτι", "ένας σπίτι"],
+                      why="*Σπίτι* es neutro: *ένα*. «Una» en castellano no la vuelve femenina."),
                     q("¿Cómo se dice «un sol»?", "ένας ήλιος", ["ένας ήλιος", "ένα ήλιος", "μία ήλιος"],
                       why="*ήλιος* termina en *-ος*: es masculino y lleva *ένας*."),
                     q("¿Qué diferencia hay entre *μία* y *μια*?", "ninguna: es la misma palabra, dicha más despacio o más rápido", ["ninguna: es la misma palabra, dicha más despacio o más rápido", "*μία* es femenino y *μια* es neutro", "*μια* es el plural"],
@@ -214,7 +221,8 @@ WEEK = {
                       why="*καρέκλα* es femenina: el adjetivo termina en *-η*, *μικρή*."),
                     q("¿Cuál va?", "ωραίο", ["ωραίο", "ωραία", "ωραίος"], stem="Το νησί είναι ___.",
                       why="*νησί* es neutro: el adjetivo termina en *-ο*, *ωραίο*."),
-                    q("¿Cuál es el femenino de *ωραίος*?", "ωραία", ["ωραία", "ωραίος", "ωραίο"]),
+                    q("¿Cuál es el femenino de *ωραίος*?", "ωραία", ["ωραία", "ωραίος", "ωραίο"],
+                      why="Después de vocal, el femenino es *-α*: *ωραία*. *Ωραίο* es el neutro."),
                 ],
             },
             {
@@ -249,7 +257,8 @@ WEEK = {
                 "warn": "*η πόρτα* (la puerta) y *ή πόρτα* (o puerta) suenan igual, «i»: al escribir, el acento de *ή* no es un detalle.",
                 "tip": "Ya conocías *τι* de *Τι κάνεις;*: palabra por palabra, «¿qué hacés?».",
                 "q": [
-                    q("¿Qué significa *ή*, con acento?", "o", ["o", "la", "y"]),
+                    q("¿Qué significa *ή*, con acento?", "o", ["o", "la", "y"],
+                      why="*Ή*, con acento, es «o». Sin acento, *η* es el artículo «la»."),
                     q("Mirás un libro. ¿Cómo preguntás «¿Es grande o chico?»?", "Είναι μεγάλο ή μικρό;", ["Είναι μεγάλο ή μικρό;", "Είναι μεγάλο και μικρό;", "Είναι μεγάλος ή μικρός;"],
                       why="El libro es neutro, *μεγάλο* y *μικρό*, y «o» es *ή*, con acento."),
                 ],

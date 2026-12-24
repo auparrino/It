@@ -71,7 +71,8 @@ WEEK = {
                 "warn": "El verbo lo cambiás solo, como en castellano; donde se tropieza es en los pronombres chicos. *«Θα σου τηλεφωνήσω»*, contado por vos, es *μου είπε ότι θα **μου** τηλεφωνήσει*, no *θα σου*. Y el posesivo de ella es *της*: *η μητέρα της*, aunque ella haya dicho *η μητέρα μου*.",
                 "tip": "*λέω* no dejó hijos en castellano, pero su primo *λόγος* (la palabra, el discurso) sí: está en *diálogo*, *monólogo* y en todas las *-logías*.",
                 "q": [
-                    q("Eleni te dijo a vos: «Σε περιμένω». → *Η Ελένη είπε ότι…*", "με περιμένει", ["με περιμένει", "σε περιμένω", "με περιμένω"]),
+                    q("Eleni te dijo a vos: «Σε περιμένω». → *Η Ελένη είπε ότι…*", "με περιμένει", ["με περιμένει", "σε περιμένω", "με περιμένω"],
+                      why="El «te» era para vos: cuando lo contás, es «me», y Eleni pasa a él o ella: *με περιμένει*."),
                     q("Άννα: «Η μητέρα μου είναι άρρωστη». → *Η Άννα είπε ότι η μητέρα ___ είναι άρρωστη.*", "της", ["της", "μου", "του"],
                       why="La madre es de Anna: ella dijo *μου* y vos decís *της*."),
                 ],
@@ -146,7 +147,8 @@ WEEK = {
                 "q": [
                     q("«¿Dónde vivís?», te preguntó. → *Με ρώτησε…*", "πού μένω", ["πού μένω", "ότι πού μένω", "αν πού μένω"],
                       why="La palabra que pregunta, *πού*, alcanza sola: ni *ότι* ni *αν* adelante."),
-                    q("«Me preguntó qué quería» es *Με ρώτησε…*", "τι θέλω", ["τι θέλω", "ό,τι θέλω", "ότι θέλω"]),
+                    q("«Me preguntó qué quería» es *Με ρώτησε…*", "τι θέλω", ["τι θέλω", "ό,τι θέλω", "ότι θέλω"],
+                      why="*Τι* pregunta y se queda igual. *Ό,τι* es «lo que», y *ότι*, el «que» de contar."),
                 ],
             },
             {

@@ -79,7 +79,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Θέλω ___ μπίρα.*", "την", ["την", "η", "τον"],
                       why="*μπίρα* es femenina y es lo que querés: *η* pasa a *την*."),
-                    q("¿Qué cambia en el neutro al pasar a acusativo?", "nada", ["nada", "el artículo", "la terminación"]),
+                    q("¿Qué cambia en el neutro al pasar a acusativo?", "nada", ["nada", "el artículo", "la terminación"],
+                      why="*Το* y la terminación quedan igual: *το νερό*. El que cambia es el masculino."),
                 ],
             },
             {
@@ -214,7 +215,8 @@ WEEK = {
                       why="*επτά* es 7, como en «heptágono»; 6 es *έξι* y 8, *οκτώ*."),
                     q("¿Cómo sigue? *ένα, δύο, τρία, …*", "τέσσερα", ["τέσσερα", "πέντε", "έξι"],
                       why="Después de *τρία*, 3, viene *τέσσερα*, 4; *πέντε* es 5."),
-                    q("¿Qué otra forma tiene *οκτώ*?", "οχτώ", ["οχτώ", "εφτά", "εννιά"]),
+                    q("¿Qué otra forma tiene *οκτώ*?", "οχτώ", ["οχτώ", "εφτά", "εννιά"],
+                      why="*Οχτώ*, con χ, es la de todos los días. *Εφτά* es la otra forma de *επτά*, el siete."),
                 ],
             },
             {
@@ -251,8 +253,10 @@ WEEK = {
                 "warn": "En *Πόσο κάνει ο χυμός;* el jugo es el **sujeto** (es el que «sale» tanto): va en nominativo, *ο χυμός*. En cambio la cuenta la **pedís**: *τον λογαριασμό*, en acusativo.",
                 "tip": "*ευρώ* se dice «evró», con el acento al final: el par *ευ* suena «ev», como viste en la semana 2.",
                 "q": [
-                    q("Completá: *Πόσο κάνει ___;*", "ο καφές", ["ο καφές", "τον καφέ", "έναν καφέ"]),
-                    q("¿Cómo pedís la cuenta?", "Τον λογαριασμό, παρακαλώ.", ["Τον λογαριασμό, παρακαλώ.", "Ο λογαριασμός, παρακαλώ.", "Ορίστε, παρακαλώ."]),
+                    q("Completá: *Πόσο κάνει ___;*", "ο καφές", ["ο καφές", "τον καφέ", "έναν καφέ"],
+                      why="El café es el que «hace» tanto: es el sujeto, *ο καφές*. *Τον καφέ* sería lo que pedís."),
+                    q("¿Cómo pedís la cuenta?", "Τον λογαριασμό, παρακαλώ.", ["Τον λογαριασμό, παρακαλώ.", "Ο λογαριασμός, παρακαλώ.", "Ορίστε, παρακαλώ."],
+                      why="Lo que pedís va en acusativo: *τον λογαριασμό*. *Ορίστε* lo dice el que te la trae."),
                     q("¿Cómo se dice «diez euros»?", "δέκα ευρώ", ["δέκα ευρώ", "εννέα ευρώ", "δύο ευρώ"],
                       why="*δέκα* es 10; 9 es *εννέα* y 2, *δύο*, y *ευρώ* no cambia nunca."),
                 ],

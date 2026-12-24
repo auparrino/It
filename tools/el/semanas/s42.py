@@ -52,7 +52,8 @@ WEEK = {
                 "q": [
                     q("«Renunció el ministro» como titular es…", "Παραιτήθηκε ο υπουργός", ["Παραιτήθηκε ο υπουργός", "Θα παραιτηθεί ο υπουργός", "Ο υπουργός παραιτείται αύριο"],
                       why="El titular pone el verbo adelante y en pasado; con *θα* todavía no renunció."),
-                    q("«Cerradas las escuelas» es…", "Κλειστά τα σχολεία", ["Κλειστά τα σχολεία", "Κλειστές τα σχολεία", "Κλειστοί τα σχολεία"]),
+                    q("«Cerradas las escuelas» es…", "Κλειστά τα σχολεία", ["Κλειστά τα σχολεία", "Κλειστές τα σχολεία", "Κλειστοί τα σχολεία"],
+                      why="*Τα σχολεία* es neutro plural: *κλειστά*. El verbo «están» se cae en el titular."),
                     q("En *Υπουργός: «Δεν θα παραιτηθώ»*, ¿quién dice que no va a renunciar?", "el ministro", ["el ministro", "el diario", "el lector"],
                       why="Los dos puntos dicen quién habla: el que está antes, *Υπουργός*."),
                 ],
@@ -83,7 +84,8 @@ WEEK = {
                 "more": ["Los aoristos de las palabras de la semana: *εγκαταλείπω → εγκατέλειψα* (con el aumento adentro), *καίω → έκαψα* (y *κάηκε*: se quemó), *εγκαθίσταμαι → εγκαταστάθηκα*, *μεταδίδω → μετέδωσα*, *δημοσιεύω → δημοσίευσα*, *σχολιάζω → σχολίασα*."],
                 "tip": "*Η καταστροφή* es nuestra «catástrofe»: *κατά* («hacia abajo») y *στροφή* («vuelta»), una vuelta que lo tira todo abajo. De *στροφή* sale también la «estrofa», el verso que da la vuelta.",
                 "q": [
-                    q("«El aumento de los precios» es…", "η αύξηση των τιμών", ["η αύξηση των τιμών", "η αύξηση από τις τιμές", "ο αύξηση των τιμών"]),
+                    q("«El aumento de los precios» es…", "η αύξηση των τιμών", ["η αύξηση των τιμών", "η αύξηση από τις τιμές", "ο αύξηση των τιμών"],
+                      why="Lo que sube va en genitivo, *των τιμών*. Y *αύξηση* es femenina: *η*."),
                     q("El sustantivo de *δηλώνω* es…", "η δήλωση", ["η δήλωση", "η ανακοίνωση", "η διάψευση"],
                       why="De *-ώνω* sale *-ωση*: *δήλωση*; *ανακοίνωση* es de *ανακοινώνω*."),
                     q("*Η μείωση των φόρων* quiere decir que los impuestos…", "bajaron", ["bajaron", "subieron", "no cambiaron"],
@@ -112,7 +114,8 @@ WEEK = {
                 "warn": "«Se esperan lluvias» va en plural en castellano y en griego también: *Αναμένονται βροχές*, no *Αναμένεται βροχές*. Pero con *ότι* o con *να* el verbo queda en singular: *Αναμένεται να βρέξει*, *Λέγεται ότι…*. Y el «se» no se traduce con ninguna palabra: la pasiva ya es el «se».",
                 "tip": "*αναμένω* tiene adentro a *μένω*, «quedarse»: esperar es quedarse hasta que algo llegue, como en *περιμένω*. Y *εκτιμάω* es de la familia de *η τιμή* (el precio, el honor): estimar es ponerle precio a algo.",
                 "q": [
-                    q("«Se esperan lluvias» es…", "Αναμένονται βροχές.", ["Αναμένονται βροχές.", "Αναμένεται βροχές.", "Αναμένει βροχές."]),
+                    q("«Se esperan lluvias» es…", "Αναμένονται βροχές.", ["Αναμένονται βροχές.", "Αναμένεται βροχές.", "Αναμένει βροχές."],
+                      why="*Βροχές* es plural y es el sujeto: *αναμένονται*. En castellano también: «se esperan»."),
                     q("«Se estima que…» es…", "Εκτιμάται ότι…", ["Εκτιμάται ότι…", "Εκτιμάται να…", "Σε εκτιμάει ότι…"],
                       why="*Εκτιμάται* va con *ότι*, porque lo afirma; *να* va con *αναμένεται*."),
                     q("*Αναμένεται να μιλήσει ο υπουργός* quiere decir…", "Se espera que hable el ministro.", ["Se espera que hable el ministro.", "El ministro espera hablar.", "El ministro habló, como se esperaba."],
@@ -138,8 +141,10 @@ WEEK = {
                 "warn": "No traduzcas el «habría» del rumor con *θα*: *Ο υπουργός θα είχε παραιτηθεί* es «el ministro habría renunciado (si…)», una condición (semana 31), no un rumor. Y *φέρεται* concuerda con el sujeto: *Οι δύο άντρες φέρονται να…*, no *φέρεται*.",
                 "tip": "*φέρομαι* es la pasiva de *φέρω*, «llevar»: el rumor «lleva» a alguien hacia lo que se dice de él. De *φέρω* sale el «semáforo» (el que lleva una señal, *σήμα*), la «metáfora» (llevar una palabra a otro lugar) y el «ánfora» (la que se lleva de los dos lados).",
                 "q": [
-                    q("«El ministro habría renunciado» (un rumor) es…", "Ο υπουργός φέρεται να παραιτήθηκε.", ["Ο υπουργός φέρεται να παραιτήθηκε.", "Ο υπουργός θα είχε παραιτηθεί.", "Ο υπουργός παραιτήθηκε."]),
-                    q("«Los acusados estarían en Creta»: *Οι κατηγορούμενοι ___ να βρίσκονται στην Κρήτη.*", "φέρονται", ["φέρονται", "φέρεται", "φέρνουν"]),
+                    q("«El ministro habría renunciado» (un rumor) es…", "Ο υπουργός φέρεται να παραιτήθηκε.", ["Ο υπουργός φέρεται να παραιτήθηκε.", "Ο υπουργός θα είχε παραιτηθεί.", "Ο υπουργός παραιτήθηκε."],
+                      why="*Φέρεται να* es el rumor de los diarios. *Θα είχε παραιτηθεί* es «si…, habría renunciado»."),
+                    q("«Los acusados estarían en Creta»: *Οι κατηγορούμενοι ___ να βρίσκονται στην Κρήτη.*", "φέρονται", ["φέρονται", "φέρεται", "φέρνουν"],
+                      why="*Οι κατηγορούμενοι* es plural: *φέρονται*. *Φέρνουν* es «traen»."),
                 ],
             },
             {
@@ -162,7 +167,8 @@ WEEK = {
                 "warn": "A «según» no le saques el *με*: es *σύμφωνα με την ανακοίνωση*, no *σύμφωνα την ανακοίνωση*. Y después va acusativo: *σύμφωνα με τον υπουργό*, no *σύμφωνα με του υπουργού*. Con *κατά* pasa lo mismo: «según» es *κατά* + acusativo (*κατά τον υπουργό*); con genitivo, *κατά* es «contra» (semana 40).",
                 "tip": "*σύμφωνα* es de la familia de *η συμφωνία* (el acuerdo) y de la «sinfonía»: *συν* («con») y *φωνή* («voz»), voces que suenan juntas. Decir *σύμφωνα με την πηγή* es sonar de acuerdo con la fuente.",
                 "q": [
-                    q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα την αστυνομία", "σύμφωνα με της αστυνομίας"]),
+                    q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα την αστυνομία", "σύμφωνα με της αστυνομίας"],
+                      why="*Σύμφωνα* lleva *με* + acusativo: *με την αστυνομία*, no el genitivo."),
                     q("*Σύμφωνα με πληροφορίες* quiere decir que…", "la fuente no se nombra", ["la fuente no se nombra", "lo dice el gobierno", "es un comunicado oficial"],
                       why="«Informaciones» sin dueño: el diario sabe quién se lo dijo y no lo cuenta."),
                     q("*«Δεν θα παραιτηθώ», ___ ο υπουργός.*", "δήλωσε", ["δήλωσε", "δήλωση", "δηλώθηκε"],
@@ -188,7 +194,8 @@ WEEK = {
                 "warn": "*διαψεύδω* no es «mentir»: es «desmentir», decir que algo **no** es cierto. «Mentir» es *λέω ψέματα*. Y fijate en el aoristo: *διέψευσα, διέψευσε*, con el aumento adentro (*δια-* → *διέ-*), como *επέτρεψε* (semana 28) y *απέρριψε* (semana 41); *επιβεβαίωσα* no lleva aumento adentro.",
                 "tip": "*Η φήμη* y la «fama» del latín son primas: las dos vienen de una raíz que quería decir «hablar», la misma de «afasia» (no poder hablar) y «profeta» (el que habla antes). Por eso *φήμη* es el rumor y también la fama: lo que dice la gente.",
                 "q": [
-                    q("*Το υπουργείο διέψευσε τη φήμη* quiere decir que el ministerio…", "dijo que el rumor no es cierto", ["dijo que el rumor no es cierto", "confirmó el rumor", "inventó el rumor"]),
+                    q("*Το υπουργείο διέψευσε τη φήμη* quiere decir que el ministerio…", "dijo que el rumor no es cierto", ["dijo que el rumor no es cierto", "confirmó el rumor", "inventó el rumor"],
+                      why="*Διαψεύδω* tiene adentro *ψεύδος*, mentira: decir que es falso. Confirmar es *επιβεβαιώνω*."),
                     q("¿Cuál de estas frases es un rumor?", "Ο προπονητής φέρεται να έφυγε.", ["Ο προπονητής φέρεται να έφυγε.", "Ο προπονητής δήλωσε ότι έφυγε.", "Η ομάδα ανακοίνωσε ότι έφυγε ο προπονητής."],
                       why="*φέρεται να* es «habría»; *δήλωσε* y *ανακοίνωσε* tienen quien responda."),
                 ],

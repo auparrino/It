@@ -54,8 +54,10 @@ WEEK = {
                     "Vas a oír también *γράφανε, παίζανε* por *έγραφαν, έπαιζαν*: es lo mismo, más coloquial.",
                 ],
                 "q": [
-                    q("¿Qué significa *έγραφα*?", "escribía", ["escribía", "escribí", "voy a escribir"]),
-                    q("¿De qué tema sale el imperfecto?", "del tema del presente", ["del tema del presente", "del tema de *θα*", "de un tema nuevo"]),
+                    q("¿Qué significa *έγραφα*?", "escribía", ["escribía", "escribí", "voy a escribir"],
+                      why="La φ del presente más *-α*: escribía. «Escribí» es *έγραψα*, con ψ."),
+                    q("¿De qué tema sale el imperfecto?", "del tema del presente", ["del tema del presente", "del tema de *θα*", "de un tema nuevo"],
+                      why="*Γράφω* da *έγραφα*: el mismo tema, otro final. El de *θα* da el aoristo, *έγραψα*."),
                     q("«Jugábamos» es…", "παίζαμε", ["παίζαμε", "έπαιζαν", "παίξαμε"],
                       why="*παίζαμε* sale del presente, *παίζ-*; *παίξαμε* es «jugamos», una vez."),
                 ],
@@ -86,7 +88,8 @@ WEEK = {
                 "warn": "*πήγα* es «fui» y *πήγαινα* es «iba»: no los mezcles. Y *ήθελα, ήξερα, είχα, ήμουν* casi no usan otro pasado: sirven también para «quería» y «quise», «sabía» y «supe», «tenía» y «tuve».",
                 "tip": "*θα ήθελα* (quisiera), que usás desde la semana 9 para pedir, es este mismo *ήθελα* con *θα* delante. Ya lo tenías en la boca.",
                 "q": [
-                    q("¿Cómo se dice «iba»?", "πήγαινα", ["πήγαινα", "πήγα", "πάω"]),
+                    q("¿Cómo se dice «iba»?", "πήγαινα", ["πήγαινα", "πήγα", "πάω"],
+                      why="*Πήγαινα* es iba; *πήγα*, fui. *Πάω* es voy."),
                     q("«Comíamos» es…", "τρώγαμε", ["τρώγαμε", "φάγαμε", "τρώμε"],
                       why="*τρώγαμε* sale del presente; *φάγαμε* es «comimos», una vez."),
                     q("¿Cuál es el imperfecto de *ξέρω* (yo)?", "ήξερα", ["ήξερα", "ήξερε", "ξέρει"],
@@ -145,7 +148,8 @@ WEEK = {
                 "tip": "Si dudás, pensá en *ήμουν*: *ήμουν* → *ερχόμουν*, *ήσουν* → *ερχόσουν*, *ήταν* → *ερχόταν*, *ήμασταν* → *ερχόμασταν*. Es la misma música.",
                 "more": ["Coloquialmente se oyen formas más largas: *ερχόμουνα, ερχόσουνα, ερχότανε*, y en «ellos», *ερχόντουσαν*. Son las mismas."],
                 "q": [
-                    q("«Me levantaba» es…", "σηκωνόμουν", ["σηκωνόμουν", "σηκώθηκα", "σηκώνομαι"]),
+                    q("«Me levantaba» es…", "σηκωνόμουν", ["σηκωνόμουν", "σηκώθηκα", "σηκώνομαι"],
+                      why="*-όμουν* es el imperfecto de los en *-μαι*. *Σηκώθηκα* es «me levanté», una vez."),
                     q("¿Quién *καθόταν*?", "él o ella", ["él o ella", "yo", "ellos"],
                       why="*-όταν* es «él o ella»; «yo» es *καθόμουν* y «ellos», *κάθονταν*."),
                     q("«Dormíamos» es…", "κοιμόμασταν", ["κοιμόμασταν", "κοιμηθήκαμε", "κοιμόσασταν"],
@@ -165,9 +169,12 @@ WEEK = {
                 "tip": "*παλιός* (viejo, de antes) es el «paleo-» de «paleolítico»; *αρχαίος* (antiguo, de la Antigüedad) es el de «arqueología». Una casa es *παλιό σπίτι*; el Partenón es *αρχαίος ναός*. Y *το ζώο* (animal) está en «zoológico».",
                 "more": ["La semana que viene se ven los dos pasados juntos en la misma oración («leía cuando sonó el teléfono»). Por ahora: lo de siempre, imperfecto; lo de una vez, aoristo."],
                 "q": [
-                    q("«Todos los domingos comíamos en lo de mi abuela»: ¿qué pasado va?", "imperfecto: *τρώγαμε*", ["imperfecto: *τρώγαμε*", "aoristo: *φάγαμε*", "cualquiera de los dos"]),
-                    q("«Ayer fui al museo» es…", "Χθες πήγα στο μουσείο.", ["Χθες πήγα στο μουσείο.", "Χθες πήγαινα στο μουσείο.", "Χθες πάω στο μουσείο."]),
-                    q("¿Qué significa *παλιά* en «Παλιά δεν είχαμε κινητά»?", "antes, en otra época", ["antes, en otra época", "nunca", "todavía"]),
+                    q("«Todos los domingos comíamos en lo de mi abuela»: ¿qué pasado va?", "imperfecto: *τρώγαμε*", ["imperfecto: *τρώγαμε*", "aoristo: *φάγαμε*", "cualquiera de los dos"],
+                      why="Se repetía: imperfecto. *Φάγαμε* sería un domingo solo. El castellano hace lo mismo: comíamos."),
+                    q("«Ayer fui al museo» es…", "Χθες πήγα στο μουσείο.", ["Χθες πήγα στο μουσείο.", "Χθες πήγαινα στο μουσείο.", "Χθες πάω στο μουσείο."],
+                      why="Ayer, una vez, y se terminó: aoristo, *πήγα*. *Πήγαινα* sería «iba»."),
+                    q("¿Qué significa *παλιά* en «Παλιά δεν είχαμε κινητά»?", "antes, en otra época", ["antes, en otra época", "nunca", "todavía"],
+                      why="*Παλιά* es en otra época. «Nunca» es *ποτέ*, y «todavía», *ακόμα*."),
                 ],
             },
             {

@@ -54,7 +54,8 @@ WEEK = {
                 "tip": "Pensalo con el pasado de la semana 21: *έγραφα* y *θα γράφω* salen del mismo tema (lo que dura o se repite); *έγραψα* y *θα γράψω*, del otro (lo que se hace y se termina). Si en el pasado dirías «escribía», en el futuro va *θα γράφω*.",
                 "more": ["*πάω* tiene una forma larga para lo que se repite: *πηγαίνω*. Por eso «voy a ir al gimnasio tres veces por semana» es *θα πηγαίνω στο γυμναστήριο τρεις φορές την εβδομάδα*, y «mañana voy a ir» es *αύριο θα πάω*. Ya la viste en el imperfecto: *πήγαινα*."],
                 "q": [
-                    q("¿Cuál dice una costumbre?", "θα γράφω", ["θα γράφω", "θα γράψω", "έγραψα"]),
+                    q("¿Cuál dice una costumbre?", "θα γράφω", ["θα γράφω", "θα γράψω", "έγραψα"],
+                      why="*Θα γράφω*, con φ, es seguido. *Θα γράψω* es una vez, y *έγραψα* ya pasó."),
                     q("«Mañana me voy a levantar a las seis» es *Αύριο…*", "θα σηκωθώ στις έξι", ["θα σηκωθώ στις έξι", "θα σηκώνομαι στις έξι", "σηκώθηκα στις έξι"],
                       why="Mañana es una sola vez: tema del aoristo, *σηκωθώ*."),
                     q("Para «voy a ir todos los días», ¿qué forma de *πάω* va?", "θα πηγαίνω", ["θα πηγαίνω", "θα πάω", "πήγα"],
@@ -86,7 +87,8 @@ WEEK = {
                       why="«Todos los días» es costumbre, y la costumbre lleva el tema del presente."),
                     q("«Te llamo pronto» es *Θα σου … σύντομα*.", "τηλεφωνήσω", ["τηλεφωνήσω", "τηλεφωνώ", "τηλεφώνησα"],
                       why="Una llamada sola: *τηλεφωνήσω*; *θα σου τηλεφωνώ* serían muchas."),
-                    q("¿Qué significa *στο εξής*?", "de ahora en más", ["de ahora en más", "hasta ahora", "dentro de un rato"]),
+                    q("¿Qué significa *στο εξής*?", "de ahora en más", ["de ahora en más", "hasta ahora", "dentro de un rato"],
+                      why="*Στο εξής* mira para adelante: de acá en más. «Hasta ahora» es *μέχρι τώρα*."),
                 ],
             },
             {
@@ -197,7 +199,8 @@ WEEK = {
                 "more": ["«Sin» + verbo también lleva *να*: *Έφυγε χωρίς να πει τίποτα* (se fue sin decir nada)."],
                 "tip": "*μέχρι* sirve para el lugar, la hora y el día: *μέχρι το σπίτι*, *μέχρι τις πέντε*, *μέχρι την Παρασκευή*. Para avisar que llegás justo: *Περίμενέ με, έρχομαι σε πέντε λεπτά!* (esperame, llego en cinco minutos).",
                 "q": [
-                    q("«Antes de irte» es…", "πριν φύγεις", ["πριν φύγεις", "πριν από φύγεις", "πριν έφυγες"]),
+                    q("«Antes de irte» es…", "πριν φύγεις", ["πριν φύγεις", "πριν από φύγεις", "πριν έφυγες"],
+                      why="Delante de un verbo, *πριν* va solo y con el tema de *να*: *φύγεις*. *Από* es para sustantivos."),
                     q("«Hasta que vuelvas» es…", "μέχρι να γυρίσεις", ["μέχρι να γυρίσεις", "μέχρι γύρισες", "πριν γυρίσεις"],
                       why="*μέχρι να* es «hasta que»; *πριν γυρίσεις* es «antes de que vuelvas»."),
                     q("«Hasta las ocho» es…", "μέχρι τις οκτώ", ["μέχρι τις οκτώ", "μέχρι να τις οκτώ", "πριν τις οκτώ"],

@@ -61,7 +61,8 @@ WEEK = {
                 "q": [
                     q("«El artículo trata de la crisis» es…", "Το άρθρο αναφέρεται στην κρίση.", ["Το άρθρο αναφέρεται στην κρίση.", "Το άρθρο προσπαθεί την κρίση.", "Το άρθρο αναφέρεται για την κρίση."],
                       why="*αναφέρεται* va con *σε*: *στην κρίση*."),
-                    q("¿Qué no va en una περίληψη?", "tu opinión", ["tu opinión", "la idea principal", "la conclusión del autor"]),
+                    q("¿Qué no va en una περίληψη?", "tu opinión", ["tu opinión", "la idea principal", "la conclusión del autor"],
+                      why="La *περίληψη* dice lo que dice el autor. Lo que pensás vos va en otro lado."),
                     q("*Καταλήγει ότι…* es…", "Concluye que…", ["Concluye que…", "Empieza diciendo que…", "Duda de que…"],
                       why="*καταλήγω* es llegar al final: «concluye»."),
                 ],
@@ -90,7 +91,8 @@ WEEK = {
                 "q": [
                     q("«Omití los ejemplos» es…", "Παρέλειψα τα παραδείγματα.", ["Παρέλειψα τα παραδείγματα.", "Παραλείπω τα παραδείγματα.", "Παραλείφθηκαν τα παραδείγματα."],
                       why="El aumento va adentro, *παρ-έ-λειψα*: *παραλείπω* es *παρά* más *λείπω*."),
-                    q("«Explicámelo en detalle» es…", "Εξήγησέ μου το αναλυτικά.", ["Εξήγησέ μου το αναλυτικά.", "Εξήγησέ μου το συνοπτικά.", "Εξήγησέ μου το εν συντομία."]),
+                    q("«Explicámelo en detalle» es…", "Εξήγησέ μου το αναλυτικά.", ["Εξήγησέ μου το αναλυτικά.", "Εξήγησέ μου το συνοπτικά.", "Εξήγησέ μου το εν συντομία."],
+                      why="*Αναλυτικά* es en detalle. *Συνοπτικά* y *εν συντομία* son lo contrario: en breve."),
                 ],
             },
             {

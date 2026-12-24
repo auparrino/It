@@ -136,7 +136,8 @@ WEEK = {
                 "warn": "El castellano dice «un tercio de» sin artículo y con «de»; el griego lo dice con artículo y genitivo: *το ένα τρίτο των εργαζομένων*. Y el ordinal va en **neutro**, aunque lo dividido sea masculino o femenino: *τα δύο τρίτα της παραγωγής*, no *οι δύο τρίτες*.",
                 "tip": "*τέταρτο* ya lo conocías de la hora: *και τέταρτο* es «y cuarto», un cuarto de hora. Y *τέταρτος* es pariente del «tetra-» de «tetraedro» y «tetralogía».",
                 "q": [
-                    q("«Un tercio de los trabajadores» es…", "το ένα τρίτο των εργαζομένων", ["το ένα τρίτο των εργαζομένων", "ο ένας τρίτος των εργαζομένων", "το ένα τρίτο στους εργαζόμενους"]),
+                    q("«Un tercio de los trabajadores» es…", "το ένα τρίτο των εργαζομένων", ["το ένα τρίτο των εργαζομένων", "ο ένας τρίτος των εργαζομένων", "το ένα τρίτο στους εργαζόμενους"],
+                      why="La fracción es neutra, *το τρίτο*, y el todo va en genitivo: *των εργαζομένων*."),
                     q("«Dos tercios» es…", "τα δύο τρίτα", ["τα δύο τρίτα", "οι δύο τρίτοι", "τα δύο τρίτο"],
                       why="Dos es plural, y todo va en neutro: *τα δύο τρίτα*."),
                 ],
@@ -163,7 +164,8 @@ WEEK = {
                 "q": [
                     q("«El costo es el doble» es *Το κόστος είναι ___*.", "διπλάσιο", ["διπλάσιο", "διπλάσιος", "διπλάσια"],
                       why="*κόστος* es neutro aunque termine en *-ος*: *διπλάσιο*."),
-                    q("«Pagamos el triple» es…", "Πληρώνουμε το τριπλάσιο.", ["Πληρώνουμε το τριπλάσιο.", "Πληρώνουμε τον τριπλάσιο.", "Πληρώνουμε τρίτο."]),
+                    q("«Pagamos el triple» es…", "Πληρώνουμε το τριπλάσιο.", ["Πληρώνουμε το τριπλάσιο.", "Πληρώνουμε τον τριπλάσιο.", "Πληρώνουμε τρίτο."],
+                      why="*Το τριπλάσιο*, neutro, es «el triple». *Τρίτο* es «tercero»."),
                 ],
             },
             {
@@ -191,7 +193,8 @@ WEEK = {
                 "q": [
                     q("«Subió un 3 %» es…", "αυξήθηκε κατά 3%", ["αυξήθηκε κατά 3%", "αυξήθηκε στο 3%", "αυξήθηκε από 3%"],
                       why="*κατά* dice cuánto cambió; *στο 3%* sería «hasta el 3 %»."),
-                    q("*μειώθηκε από 27% σε 18%* quiere decir…", "bajó del 27 % al 18 %", ["bajó del 27 % al 18 %", "bajó un 27 %", "bajó un 18 %"]),
+                    q("*μειώθηκε από 27% σε 18%* quiere decir…", "bajó del 27 % al 18 %", ["bajó del 27 % al 18 %", "bajó un 27 %", "bajó un 18 %"],
+                      why="*Από… σε* da el punto de partida y el de llegada. Cuánto cambió se dice con *κατά*."),
                 ],
             },
         ],

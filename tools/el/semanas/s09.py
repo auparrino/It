@@ -47,7 +47,8 @@ WEEK = {
                 "tip": "El neutro no cambia nunca entre nominativo y acusativo, ni en singular ni en plural: *το μήλο, τα μήλα*, siempre igual.",
                 "more": ["Con *σε* también se pegan: *στους, στις, στα*. *Πάω στα νησιά* (voy a las islas), *Μιλάω στους φίλους μου* (les hablo a mis amigos)."],
                 "q": [
-                    q("¿Cuál es el artículo del acusativo plural femenino?", "τις", ["τις", "τους", "οι"]),
+                    q("¿Cuál es el artículo del acusativo plural femenino?", "τις", ["τις", "τους", "οι"],
+                      why="*Τις* es de los femeninos: *τις ντομάτες*. *Τους* es de los masculinos, y *οι*, del sujeto."),
                     q("Completá: *Αγοράζω ___ πατάτες.*", "τις", ["τις", "οι", "τους"],
                       why="Las papas son lo que comprás, y en griego son femeninas, *η πατάτα*: *τις*."),
                     q("En *οι φίλοι τους*, ¿qué es *τους*?", "el posesivo: «de ellos»", ["el posesivo: «de ellos»", "el artículo: «a los»", "un verbo"],
@@ -77,7 +78,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Έχω τρεις ___.* (αδελφός)", "αδελφούς", ["αδελφούς", "αδελφοί", "αδελφές"],
                       why="Los hermanos son lo que tenés: acusativo plural, *-οι* pasa a *-ους*."),
-                    q("¿Cuál es el acusativo plural de *ο άντρας*?", "τους άντρες", ["τους άντρες", "τους άντρα", "τις άντρες"]),
+                    q("¿Cuál es el acusativo plural de *ο άντρας*?", "τους άντρες", ["τους άντρες", "τους άντρα", "τις άντρες"],
+                      why="Los en *-ας* hacen *-ες* también en acusativo: solo cambia el artículo, *τους άντρες*."),
                     q("Completá: *Ξέρω τους ___ σου.* (φίλος)", "φίλους", ["φίλους", "φίλοι", "φίλος"],
                       why="*τους* ya es acusativo: el nombre lo acompaña, *-οι* pasa a *-ους*."),
                 ],
@@ -131,7 +133,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Μου ___ οι ελιές.*", "αρέσουν", ["αρέσουν", "αρέσει", "αρέσω"],
                       why="Las que gustan son varias, y son el sujeto: el verbo va en plural, *αρέσουν*."),
-                    q("¿Cuál está bien?", "Μου αρέσει ο καφές.", ["Μου αρέσει ο καφές.", "Μου αρέσει τον καφέ.", "Μου αρέσει καφές."]),
+                    q("¿Cuál está bien?", "Μου αρέσει ο καφές.", ["Μου αρέσει ο καφές.", "Μου αρέσει τον καφέ.", "Μου αρέσει καφές."],
+                      why="El café es el que gusta: sujeto, *ο καφές*. Y con artículo, como en castellano."),
                     q("¿Cómo decís «no me gusta el pescado»?", "Δεν μου αρέσει το ψάρι.", ["Δεν μου αρέσει το ψάρι.", "Μου δεν αρέσει το ψάρι.", "Δεν μου αρέσουν το ψάρι."],
                       why="*δεν* va adelante de todo, y el pescado es uno: *Δεν μου αρέσει*."),
                 ],
@@ -191,7 +194,8 @@ WEEK = {
                       why="*ντομάτα* es femenina: *κόκκινη*, aunque digamos «el tomate rojo»."),
                     q("Completá: *τα ___ μήλα*", "πράσινα", ["πράσινα", "πράσινες", "πράσινο"],
                       why="*μήλα* es neutro plural: *πράσινα*; *πράσινες* sería para un femenino."),
-                    q("¿Cuál es el femenino de *μπλε*?", "μπλε", ["μπλε", "cambia: termina en -η", "no tiene femenino"]),
+                    q("¿Cuál es el femenino de *μπλε*?", "μπλε", ["μπλε", "cambia: termina en -η", "no tiene femenino"],
+                      why="*Μπλε* es de los colores que no cambian nunca: *η μπλε τσάντα, το μπλε σπίτι*."),
                 ],
             },
             {
@@ -218,7 +222,8 @@ WEEK = {
                       why="*ντομάτες* es femenino plural: *κόκκινες*, y el color va antes."),
                     q("Completá: *Θέλω δύο ___ χυμούς.*", "φρέσκους", ["φρέσκους", "φρέσκοι", "φρέσκες"],
                       why="*χυμούς* es masculino, plural y acusativo; el adjetivo copia las tres cosas: *φρέσκους*."),
-                    q("¿Cuál es el femenino singular más usado de *φρέσκος*?", "φρέσκια", ["φρέσκια", "φρέσκο", "φρέσκα"]),
+                    q("¿Cuál es el femenino singular más usado de *φρέσκος*?", "φρέσκια", ["φρέσκια", "φρέσκο", "φρέσκα"],
+                      why="*Φρέσκια*, con ι, es la más usada. *Φρέσκο* es el neutro, y *φρέσκα*, el neutro plural."),
                 ],
             },
             {
@@ -269,7 +274,8 @@ WEEK = {
                 "q": [
                     q("¿Cómo preguntás el precio de las manzanas?", "Πόσο κάνουν τα μήλα;", ["Πόσο κάνουν τα μήλα;", "Πόσο κάνει τα μήλα;", "Πόσα κάνω τα μήλα;"],
                       why="Las manzanas son varias: *κάνουν*, y con «cuánto» el que pregunta dice *πόσο*."),
-                    q("¿Qué significa *Θα ήθελα*?", "querría", ["querría", "quise", "tengo"]),
+                    q("¿Qué significa *Θα ήθελα*?", "querría", ["querría", "quise", "tengo"],
+                      why="*Θα ήθελα* es el «querría» de pedir bien. Por ahora se aprende entero, como fórmula."),
                     q("¿Qué significa *Τρία ευρώ το κιλό*?", "tres euros el kilo", ["tres euros el kilo", "tres kilos por un euro", "un kilo y tres euros"],
                       why="El precio va primero y «el kilo» después, sin «por»: *το κιλό*."),
                 ],

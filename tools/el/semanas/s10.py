@@ -51,7 +51,8 @@ WEEK = {
                       why="«Te» está en la terminación *-εσαι*; *σηκώνεται* es «se levanta»."),
                     q("¿Qué significa *σηκώνονται*?", "se levantan", ["se levantan", "nos levantamos", "se levanta"],
                       why="*-ονται* es «ellos»: se levantan; «nos levantamos» es *σηκωνόμαστε*."),
-                    q("¿Dónde está el «me» de *σηκώνομαι*?", "en la terminación", ["en la terminación", "en una palabra aparte, delante", "no está: hay que agregar με"]),
+                    q("¿Dónde está el «me» de *σηκώνομαι*?", "en la terminación", ["en la terminación", "en una palabra aparte, delante", "no está: hay que agregar με"],
+                      why="Lo dice la terminación *-ομαι*. Agregar *με* sería decir «me» dos veces."),
                 ],
             },
             {
@@ -67,7 +68,8 @@ WEEK = {
                 "tip": "«Nosotros» siempre suena igual al final: *-όμαστε*. Sirve para todos los verbos de esta semana.",
                 "more": ["Para «ustedes» vas a oír también una forma más larga, *σηκωνόσαστε*. Con *σηκώνεστε* te alcanza."],
                 "q": [
-                    q("¿Cuál está bien acentuada?", "πλενόμαστε", ["πλενόμαστε", "πλένομαστε", "πλενομάστε"]),
+                    q("¿Cuál está bien acentuada?", "πλενόμαστε", ["πλενόμαστε", "πλένομαστε", "πλενομάστε"],
+                      why="El acento no pasa de la tercera sílaba desde el final: por eso baja a *-ό-*."),
                     q("¿Cómo se dice «no me levanto temprano»?", "Δεν σηκώνομαι νωρίς.", ["Δεν σηκώνομαι νωρίς.", "Σηκώνομαι δεν νωρίς.", "Όχι σηκώνομαι νωρίς."],
                       why="*δεν* va justo delante del verbo, y el «me» ya está en la terminación."),
                 ],
@@ -148,7 +150,8 @@ WEEK = {
                 "warn": "*Συχνά* y *σπάνια* empiezan parecido y son contrarios: *συχνά* es «seguido» y *σπάνια* es «casi nunca».",
                 "tip": "*Μερικές φορές* es, palabra por palabra, «algunas veces»: *η φορά* es «la vez».",
                 "q": [
-                    q("¿Cuál indica MENOS frecuencia?", "σπάνια", ["σπάνια", "συχνά", "συνήθως"]),
+                    q("¿Cuál indica MENOS frecuencia?", "σπάνια", ["σπάνια", "συχνά", "συνήθως"],
+                      why="*Σπάνια* es rara vez. *Συχνά*, que empieza parecido, es lo contrario: seguido."),
                     q("¿Qué significa *Συνήθως τρώω στο σπίτι*?", "Normalmente como en casa.", ["Normalmente como en casa.", "Nunca como en casa.", "A veces como en casa."],
                       why="*συνήθως* es «normalmente»; «a veces» es *μερικές φορές* y «nunca», *ποτέ*."),
                 ],
@@ -167,7 +170,8 @@ WEEK = {
                 "q": [
                     q("¿Cómo se dice «todas las mañanas»?", "κάθε πρωί", ["κάθε πρωί", "κάθε τα πρωινά", "κάθε το πρωί"],
                       why="Después de *κάθε* va el singular y sin artículo: *κάθε πρωί*."),
-                    q("¿Qué significa *κάθε Σάββατο*?", "todos los sábados", ["todos los sábados", "este sábado", "el sábado a la mañana"]),
+                    q("¿Qué significa *κάθε Σάββατο*?", "todos los sábados", ["todos los sábados", "este sábado", "el sábado a la mañana"],
+                      why="*Κάθε* + singular es «todos los…». «Este sábado» es *αυτό το Σάββατο*."),
                 ],
             },
             {
@@ -184,7 +188,8 @@ WEEK = {
                 "q": [
                     q("¿Cuál está bien?", "Ποτέ δεν πίνω γάλα.", ["Ποτέ δεν πίνω γάλα.", "Ποτέ πίνω γάλα.", "Πότε δεν πίνω γάλα."],
                       why="«Nunca» necesita también el *δεν*, y con la fuerza al final: *ποτέ*; *πότε* es «cuándo»."),
-                    q("¿Qué significa *πότε*, con el acento en la primera?", "cuándo", ["cuándo", "nunca", "siempre"]),
+                    q("¿Qué significa *πότε*, con el acento en la primera?", "cuándo", ["cuándo", "nunca", "siempre"],
+                      why="Con el acento adelante pregunta: *πότε;*, ¿cuándo? «Nunca» es *ποτέ*."),
                 ],
             },
             {
@@ -202,7 +207,8 @@ WEEK = {
                 "q": [
                     q("¿Cómo se dice «después del trabajo»?", "μετά τη δουλειά", ["μετά τη δουλειά", "μετά η δουλειά", "μετά στη δουλειά"],
                       why="*μετά* va con acusativo y sin *σε*: *μετά τη δουλειά*."),
-                    q("¿Qué palabra falta en *πριν … το πρωινό*?", "από", ["από", "σε", "με"]),
+                    q("¿Qué palabra falta en *πριν … το πρωινό*?", "από", ["από", "σε", "με"],
+                      why="Delante de un sustantivo, *πριν* pide *από*: *πριν από το πρωινό*. *Μετά* puede ir sin nada: *μετά τη δουλειά*."),
                 ],
             },
             {
@@ -226,7 +232,8 @@ WEEK = {
                 "tip": "*Κουρασμένος* concuerda como *μεγάλος*: *κουρασμένος, κουρασμένη, κουρασμένο*; en plural, *κουρασμένοι, κουρασμένες, κουρασμένα*.",
                 "more": ["*Το μπάνιο* es el cuarto de baño y también el baño que te das. En la playa, *κάνω μπάνιο* es «me meto al mar»."],
                 "q": [
-                    q("¿Qué significa *το πρωινό*?", "el desayuno", ["el desayuno", "la mañana", "temprano"]),
+                    q("¿Qué significa *το πρωινό*?", "el desayuno", ["el desayuno", "la mañana", "temprano"],
+                      why="*Το πρωινό* es lo que se come a la mañana; la mañana es *το πρωί*."),
                     q("María dice que está cansada. ¿Cómo lo dice?", "Είμαι κουρασμένη.", ["Είμαι κουρασμένη.", "Είμαι κουρασμένος.", "Έχω κουρασμένη."],
                       why="María es mujer: *κουρασμένη*; y cansado se «está», con *είμαι*."),
                     q("¿Cómo se dice «me baño»?", "κάνω μπάνιο", ["κάνω μπάνιο", "κάνω το μπάνιο μου με", "είμαι μπάνιο"],

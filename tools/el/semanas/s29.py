@@ -82,7 +82,8 @@ WEEK = {
                 "q": [
                     q("La pasiva de *έχτισα* es…", "χτίστηκα", ["χτίστηκα", "χτίσω", "χτίζομαι"],
                       why="El *-σ-* pasa a *-στ-*, y con tantas sílabas la *έ-* se cae: *χτίστηκα*."),
-                    q("¿Qué da *-ησα* en la pasiva?", "-ήθηκα", ["-ήθηκα", "-ίστηκα", "-φτηκα"]),
+                    q("¿Qué da *-ησα* en la pasiva?", "-ήθηκα", ["-ήθηκα", "-ίστηκα", "-φτηκα"],
+                      why="*Αγάπησα* da *αγαπήθηκα*: la σ se va y entra *-θηκα*. *-ίστηκα* sale de *-ισα*."),
                     q("«Se escribió» es…", "γράφτηκε", ["γράφτηκε", "γράφεται", "έγραψε"],
                       why="La *ψ* pasa a *φτ*: *έγραψε*, *γράφτηκε*."),
                 ],
@@ -147,7 +148,8 @@ WEEK = {
                 "q": [
                     q("«Se mandó» es…", "στάλθηκε", ["στάλθηκε", "στέλνεται", "έστειλε"],
                       why="*στέλνω* cambia la vocal en la pasiva: *στάλθηκε*; *έστειλε* es «mandó»."),
-                    q("«Se convirtió en museo» es *Μετατράπηκε…*", "σε μουσείο", ["σε μουσείο", "από μουσείο", "για μουσείο"]),
+                    q("«Se convirtió en museo» es *Μετατράπηκε…*", "σε μουσείο", ["σε μουσείο", "από μουσείο", "για μουσείο"],
+                      why="Convertirse **en** algo es *σε*. *Από* diría en qué era antes."),
                     q("¿De qué verbo es *δόθηκε*?", "δίνω (dar)", ["δίνω (dar)", "δείχνω (mostrar)", "δένω (atar)"],
                       why="*δόθηκε* es irregular y sale de *δίνω*; de *δείχνω* es *δείχτηκε*."),
                 ],
@@ -202,7 +204,8 @@ WEEK = {
                 "q": [
                     q("«Todavía no se mandó» es *Δεν…*", "έχει σταλεί ακόμα", ["έχει σταλεί ακόμα", "έχει στάλθηκε ακόμα", "έχει στείλει ακόμα"],
                       why="Después de *έχει* va la forma de *να*, en pasiva: *σταλεί*; *στείλει* es activa."),
-                    q("«Se construyó en 1834» es…", "Χτίστηκε το 1834.", ["Χτίστηκε το 1834.", "Έχει χτιστεί το 1834.", "Θα χτιστεί το 1834."]),
+                    q("«Se construyó en 1834» es…", "Χτίστηκε το 1834.", ["Χτίστηκε το 1834.", "Έχει χτιστεί το 1834.", "Θα χτιστεί το 1834."],
+                      why="Dice la fecha: aoristo, *χτίστηκε*. *Έχει χτιστεί* no lleva cuándo."),
                 ],
             },
             {
@@ -226,7 +229,8 @@ WEEK = {
                 "warn": "Los años van con *το* y sin preposición: *το 1834*, no *στο 1834* (el castellano dice «en 1834»). Y *ο αιώνας* es masculino aunque «centuria» no lo sea: *τον πέμπτο αιώνα*, *του πέμπτου αιώνα*.",
                 "tip": "Muchas palabras de la semana viven en castellano: *ο αρχαιολόγος* (*αρχαίος* + *λόγος*); *ο αρχιτέκτονας* (*αρχι-*, «jefe», + *τέκτων*, «constructor»); *ο γλύπτης*, el escultor, está en «gliptoteca», el museo de esculturas; *το μνημείο* en «mnemotecnia» y «amnesia»; *η πολιορκία* en «poliorcética», el arte de sitiar ciudades; *το μάρμαρο* es el «mármol». Y *ο Παρθενώνας* es el templo de la *Παρθένος*, la virgen Atenea: la misma raíz de «partenogénesis».",
                 "q": [
-                    q("«En 1834» es…", "το 1834", ["το 1834", "στο 1834", "σε 1834"]),
+                    q("«En 1834» es…", "το 1834", ["το 1834", "στο 1834", "σε 1834"],
+                      why="El año va con *το*, sin *σε*: *το 1834*. «En» no se traduce."),
                     q("*Σήμερα σώζονται μόνο ερείπια* quiere decir…", "hoy quedan solo ruinas", ["hoy quedan solo ruinas", "hoy salvaron las ruinas", "hoy se construyen ruinas"],
                       why="*σώζονται* es «se conservan», presente y pasiva; *έσωσαν* es «salvaron»."),
                     q("¿De qué palabras sale *αρχαιολόγος*?", "αρχαίος + λόγος", ["αρχαίος + λόγος", "αρχή + λόφος", "άρχοντας + λόγος"],
@@ -252,10 +256,12 @@ WEEK = {
                 "warn": "«Murió en el accidente» se dice casi siempre *σκοτώθηκε*, no *πέθανε*: *πεθαίνω* es morir de viejo o de una enfermedad; en un accidente, un terremoto o una guerra, «lo mataron» las cosas. Y *το θύμα* es neutro aunque sea un hombre o una mujer: *το θύμα ήταν ένας άντρας*.",
                 "tip": "*η πυρκαγιά* y *η πυρίτιδα* (la pólvora) llevan adentro *πυρ*, el fuego del griego antiguo: el de «pirómano», «pirotecnia» y «pira». En la conversación el fuego es *η φωτιά*; *πυρκαγιά* es la palabra de las noticias. Y *ο δημοσιογράφος* es el que escribe (*γράφω*) para el público (*δημόσιος*).",
                 "q": [
-                    q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα από την αστυνομία", "σύμφωνα της αστυνομίας"]),
+                    q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα από την αστυνομία", "σύμφωνα της αστυνομίας"],
+                      why="*Σύμφωνα* pide *με* y acusativo: «de acuerdo con». No es *από*."),
                     q("«En el terremoto murieron dos personas» es *Στον σεισμό…*", "σκοτώθηκαν δύο άνθρωποι", ["σκοτώθηκαν δύο άνθρωποι", "σκότωσαν δύο άνθρωποι", "σκοτώθηκε δύο άνθρωποι"],
                       why="Las personas son el sujeto, y son dos: *σκοτώθηκαν*; *σκότωσαν* es «mataron»."),
-                    q("¿Qué género tiene *θύμα*?", "neutro: το θύμα", ["neutro: το θύμα", "masculino: ο θύμα", "femenino: η θύμα"]),
+                    q("¿Qué género tiene *θύμα*?", "neutro: το θύμα", ["neutro: το θύμα", "masculino: ο θύμα", "femenino: η θύμα"],
+                      why="Termina en *-μα*: neutro, *το θύμα*, aunque la víctima sea un hombre o una mujer."),
                 ],
             },
         ],

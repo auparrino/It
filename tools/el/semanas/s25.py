@@ -81,7 +81,8 @@ WEEK = {
                 "warn": "«Quejarse **de**» no es *από*: es *παραπονιέμαι για*. Y no confundas *συναντάω* con *συναντιέμαι*: *συναντάω τον Νίκο* lleva el acusativo directo (me lo cruzo); *συναντιέμαι με τον Νίκο* es que quedamos en vernos. «Preguntarse» tampoco es *ρωτάω* con un pronombre: es *αναρωτιέμαι*.",
                 "tip": "*στενοχωριέμαι* está hecho de *στενός* (angosto) y *χώρος* (espacio): quedarse sin lugar. En castellano pasa lo mismo: «angustia» viene de «angosto». Y adentro de *παραπονιέμαι* está *ο πόνος*, el dolor.",
                 "q": [
-                    q("*Βαριέμαι να διαβάσω* quiere decir…", "no tengo ganas de leer", ["no tengo ganas de leer", "me aburro cuando leo", "tengo que leer"]),
+                    q("*Βαριέμαι να διαβάσω* quiere decir…", "no tengo ganas de leer", ["no tengo ganas de leer", "me aburro cuando leo", "tengo que leer"],
+                      why="*Βαριέμαι να* es que te da fiaca. Aburrirse es *βαριέμαι*, solo."),
                     q("«Se queja del precio» es *Παραπονιέται ___ την τιμή.*", "για", ["για", "από", "σε"],
                       why="En griego uno se queja «por» algo: *παραπονιέμαι για*."),
                     q("«Me encuentro con María» es…", "Συναντιέμαι με τη Μαρία.", ["Συναντιέμαι με τη Μαρία.", "Συναντιέμαι τη Μαρία.", "Συναντάω με τη Μαρία."],
@@ -201,7 +202,8 @@ WEEK = {
                       why="*εξαρτάται* va con *από* más acusativo: *από τον καιρό*."),
                     q("*Θεωρείται σοφός* quiere decir…", "es considerado sabio", ["es considerado sabio", "considera al sabio", "quiere ser sabio"],
                       why="*-είται* es pasiva: lo consideran a él; «considera» es *θεωρεί*."),
-                    q("¿Qué género tiene *ψήφος*?", "femenino: η ψήφος", ["femenino: η ψήφος", "masculino: ο ψήφος", "neutro: το ψήφος"]),
+                    q("¿Qué género tiene *ψήφος*?", "femenino: η ψήφος", ["femenino: η ψήφος", "masculino: ο ψήφος", "neutro: το ψήφος"],
+                      why="Termina en *-ος* pero es femenina, como *η έξοδος*. Por eso es *την ψήφο*."),
                 ],
             },
             {

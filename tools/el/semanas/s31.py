@@ -97,7 +97,8 @@ WEEK = {
                 "warn": "*αλλιώς* no es «pero» (*αλλά*) ni «otro» (*άλλος*), aunque se parecen: es «de otro modo», «si no». Sola, también quiere decir «de otra manera»: *το έκανα αλλιώς* (lo hice de otra manera).",
                 "tip": "*αλλιώς* sale de *άλλος* (otro). Es pariente de las palabras castellanas con *alo-* y *ale-*: *alopatía* (otro mal), *alegoría* (decir otra cosa).",
                 "q": [
-                    q("«Si no» (= de otro modo) es…", "αλλιώς", ["αλλιώς", "αλλά", "άλλος"]),
+                    q("«Si no» (= de otro modo) es…", "αλλιώς", ["αλλιώς", "αλλά", "άλλος"],
+                      why="*Αλλιώς* es «de otro modo». *Αλλά* es «pero», y *άλλος*, «otro»."),
                     q("«Voy a ir sí o sí» es *Θα έρθω…*", "οπωσδήποτε", ["οπωσδήποτε", "πιθανός", "αλλιώς"],
                       why="*οπωσδήποτε* es «sin falta»; *πιθανός* es «probable»."),
                 ],
@@ -150,7 +151,8 @@ WEEK = {
                 "q": [
                     q("«Ellos vendrían» es…", "θα έρχονταν", ["θα έρχονταν", "θα έρθουν", "θα ερχόταν"],
                       why="*-ονταν* es «ellos»; *θα ερχόταν* es «él vendría»."),
-                    q("*θα έκανα* quiere decir…", "haría", ["haría", "voy a hacer", "hice"]),
+                    q("*θα έκανα* quiere decir…", "haría", ["haría", "voy a hacer", "hice"],
+                      why="*Θα* + imperfecto es el «-ría»: haría. «Voy a hacer» es *θα κάνω*, e «hice», *έκανα*."),
                 ],
             },
             {

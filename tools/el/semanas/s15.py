@@ -83,10 +83,12 @@ WEEK = {
                     "En los nombres de persona y en muchas palabras de todos los días el acento suele quedarse donde estaba: *του Αλέξανδρου*, *του Θόδωρου*.",
                 ],
                 "q": [
-                    q("¿Cuál es el genitivo de *ο φίλος*?", "του φίλου", ["του φίλου", "του φίλος", "του φίλο"]),
+                    q("¿Cuál es el genitivo de *ο φίλος*?", "του φίλου", ["του φίλου", "του φίλος", "του φίλο"],
+                      why="La *-ος* pasa a *-ου*, y el artículo, a *του*. *Φίλο* es el acusativo."),
                     q("¿Y el de *ο πατέρας*?", "του πατέρα", ["του πατέρα", "τον πατέρα", "του πατέρας"],
                       why="Los masculinos en *-ας* solo pierden la *-ς*: *του πατέρα*."),
-                    q("En la lengua cuidada, ¿dónde va el acento en el genitivo de *ο άνθρωπος*?", "του ανθρώπου", ["του ανθρώπου", "του άνθρωπου", "του ανθρωπού"]),
+                    q("En la lengua cuidada, ¿dónde va el acento en el genitivo de *ο άνθρωπος*?", "του ανθρώπου", ["του ανθρώπου", "του άνθρωπου", "του ανθρωπού"],
+                      why="Con *-ου* el acento baja una sílaba: *ανθρώπου*. *Του άνθρωπου* se oye, pero no en la lengua cuidada."),
                 ],
             },
             {
@@ -153,7 +155,8 @@ WEEK = {
                 "warn": "*των* sirve para «de los» y «de las»: no busques una forma femenina. Y no todos los femeninos llevan el acento al final: *των μητέρων*, *των εβδομάδων*. Cuando dudes, fijate en la tabla.",
                 "tip": "Ya tenías un genitivo plural aprendido de memoria: *Πόσων χρονών είσαι;* es, palabra por palabra, «¿de cuántos años sos?». Y *του χρόνου* (el año que viene) es el genitivo singular de *ο χρόνος*, el de «cronómetro».",
                 "q": [
-                    q("¿Cuál es el artículo del genitivo plural femenino?", "των", ["των", "τις", "της"]),
+                    q("¿Cuál es el artículo del genitivo plural femenino?", "των", ["των", "τις", "της"],
+                      why="*Των* es uno solo para los tres géneros. *Της* es el femenino singular, y *τις*, «las» de objeto."),
                     q("«De los chicos» es…", "των παιδιών", ["των παιδιών", "των παιδιά", "του παιδιών"],
                       why="En plural los tres géneros llevan *των* y *-ων*: *των παιδιών*; *του* es para uno solo."),
                     q("¿Cuál es el genitivo plural de *ο άνθρωπος*?", "των ανθρώπων", ["των ανθρώπων", "των ανθρώπους", "των άνθρωποι"],
@@ -181,8 +184,10 @@ WEEK = {
                 "tip": "*πόλη* está en «metrópolis», «acrópolis» y «política»: de *πόλη* sale *ο πολίτης*, el de la ciudad, el ciudadano. Y *λέξη* está en «léxico» y «dislexia».",
                 "more": ["Como *το μάθημα* van *το όνομα* (*τα ονόματα*), *το διαμέρισμα* (*τα διαμερίσματα*), *το μήνυμα* (*τα μηνύματα*), *το πράγμα* (*τα πράγματα*) y *το πρόβλημα* (*τα προβλήματα*). Como *η πόλη* va *η άνοιξη*."],
                 "q": [
-                    q("¿Cuál es el plural de *το μήνυμα*?", "τα μηνύματα", ["τα μηνύματα", "τα μήνυμα", "του μηνύματος"]),
-                    q("¿Y el de *η πόλη*?", "οι πόλεις", ["οι πόλεις", "της πόλης", "οι πόλη"]),
+                    q("¿Cuál es el plural de *το μήνυμα*?", "τα μηνύματα", ["τα μηνύματα", "τα μήνυμα", "του μηνύματος"],
+                      why="Los en *-μα* suman una sílaba: *-ματα*, y el acento se corre. *Μηνύματος* es «del mensaje»."),
+                    q("¿Y el de *η πόλη*?", "οι πόλεις", ["οι πόλεις", "της πόλης", "οι πόλη"],
+                      why="Los femeninos en *-η* como éste hacen *-εις*: *πόλεις*. *Της πόλης* es «de la ciudad»."),
                     q("¿Cuál hace el plural en *-ες* y no en *-εις*?", "η αδελφή", ["η αδελφή", "η λέξη", "η πόλη"],
                       why="*αδελφή* es de las comunes, *οι αδελφές*; *πόλη* y *λέξη* van con *-εις*."),
                 ],
@@ -209,7 +214,8 @@ WEEK = {
                       why="*Τίνος* es «de quién»; *Ποιος* es «quién» y *Τι*, «qué»."),
                     q("*Τίνος είναι το βιβλίο;* – Es de Kostas:", "Του Κώστα.", ["Του Κώστα.", "Ο Κώστας.", "Τον Κώστα."],
                       why="La respuesta también va en genitivo, «de Kostas»: *Του Κώστα*, sin la *-ς*."),
-                    q("«Una botella de agua» es…", "ένα μπουκάλι νερό", ["ένα μπουκάλι νερό", "ένα μπουκάλι του νερού", "ένα μπουκάλι από νερό"]),
+                    q("«Una botella de agua» es…", "ένα μπουκάλι νερό", ["ένα μπουκάλι νερό", "ένα μπουκάλι του νερού", "ένα μπουκάλι από νερό"],
+                      why="Lo que hay adentro va al lado, sin «de»: *ένα ποτήρι κρασί, ένα κιλό μήλα*."),
                 ],
             },
             {
@@ -235,7 +241,8 @@ WEEK = {
                 "q": [
                     q("¿Cómo se dice «el 10 de agosto»?", "στις 10 Αυγούστου", ["στις 10 Αυγούστου", "στις 10 Αύγουστος", "το 10 από Αύγουστο"],
                       why="El día va con *στις* y el mes, en genitivo: *Αυγούστου*."),
-                    q("¿Cuál es el genitivo de *ο Μάρτιος*?", "Μαρτίου", ["Μαρτίου", "Μάρτιο", "Μάρτιος"]),
+                    q("¿Cuál es el genitivo de *ο Μάρτιος*?", "Μαρτίου", ["Μαρτίου", "Μάρτιο", "Μάρτιος"],
+                      why="El mes va en genitivo, *-ου*, y el acento baja: *Μαρτίου*. *Μάρτιο* es acusativo."),
                     q("«El primero de mayo» es…", "την πρώτη Μαΐου", ["την πρώτη Μαΐου", "στις ένα Μάιος", "το πρώτο Μάιο"],
                       why="El día 1 es «la primera», *την πρώτη*, y el mes va en genitivo."),
                 ],

@@ -76,7 +76,8 @@ WEEK = {
                       why="El hermano es de Eleni, una mujer: *της*, «de ella»."),
                     q("Completá: *Ο Γιώργος και η γάτα ___.* (su gata)", "του", ["του", "της", "σου"],
                       why="La gata es de Yorgos, un varón: *του*, «de él»."),
-                    q("¿De quién es *το σπίτι τους*?", "de ellos o de ellas", ["de ellos o de ellas", "de él", "de ustedes"]),
+                    q("¿De quién es *το σπίτι τους*?", "de ellos o de ellas", ["de ellos o de ellas", "de él", "de ustedes"],
+                      why="*Τους* es «de ellos» o «de ellas». «De él» es *του*, sin ς, y «de ustedes», *σας*."),
                 ],
             },
             {
@@ -124,7 +125,8 @@ WEEK = {
                 "warn": "El castellano tiene «los» y «las». El griego no los separa: *οι φίλοι* y *οι φίλες* llevan el mismo artículo. No busques un artículo aparte para el femenino plural.",
                 "tip": "*η* y *οι* suenan igual. Al oído, *η φίλη* (la amiga) y *οι φίλοι* (los amigos) son idénticos: los distinguís por el verbo o por el contexto, y al escribir, por las letras.",
                 "q": [
-                    q("¿Qué artículo plural va con un sustantivo femenino?", "οι", ["οι", "τα", "η"]),
+                    q("¿Qué artículo plural va con un sustantivo femenino?", "οι", ["οι", "τα", "η"],
+                      why="*Οι* sirve para masculinos y femeninos: *οι φίλοι, οι φίλες*. *Τα* es de los neutros."),
                     q("Completá: *___ παιδιά είναι στο σπίτι.*", "Τα", ["Τα", "Οι", "Το"],
                       why="*παιδιά* es neutro plural: *τα*; *το* es para uno solo."),
                     q("¿Qué significa *αυτές*?", "ellas, estas", ["ellas, estas", "ellos, estos", "ella, esta"],
@@ -190,7 +192,8 @@ WEEK = {
                       why="Es femenina, en *-η*: el plural es *-ές*; *οι αδελφοί* son los hermanos."),
                     q("¿Cuál es el plural de *το νησί*?", "τα νησιά", ["τα νησιά", "το νησιά", "τα νησί"],
                       why="Cambian las dos cosas: *το* pasa a *τα*, y la *-ά* final se lleva el acento, *νησιά*."),
-                    q("¿Qué significa *τα βιβλία*?", "los libros", ["los libros", "la librería", "el libro"]),
+                    q("¿Qué significa *τα βιβλία*?", "los libros", ["los libros", "la librería", "el libro"],
+                      why="*Τα* es plural neutro: *το βιβλίο, τα βιβλία*. La librería es *το βιβλιοπωλείο*."),
                 ],
             },
             {
@@ -241,8 +244,10 @@ WEEK = {
                     "*Πόσα* (cuántos) es neutro plural: *Πόσα παιδιά έχετε;*, *Πόσα αδέλφια έχεις;*",
                 ],
                 "q": [
-                    q("¿Cómo decís «mis padres» (tu papá y tu mamá)?", "οι γονείς μου", ["οι γονείς μου", "οι πατέρες μου", "τα πατέρα μου"]),
-                    q("¿Qué significa *τα αδέλφια μου*?", "mis hermanos y hermanas", ["mis hermanos y hermanas", "mis primos", "mi hermano"]),
+                    q("¿Cómo decís «mis padres» (tu papá y tu mamá)?", "οι γονείς μου", ["οι γονείς μου", "οι πατέρες μου", "τα πατέρα μου"],
+                      why="*Οι γονείς* son papá y mamá juntos. *Οι πατέρες* serían varios papás."),
+                    q("¿Qué significa *τα αδέλφια μου*?", "mis hermanos y hermanas", ["mis hermanos y hermanas", "mis primos", "mi hermano"],
+                      why="*Τα αδέλφια*, neutro plural, junta hermanos y hermanas. «Mi hermano» es *ο αδελφός μου*."),
                     q("Completá: *Έχω ___ αδελφές.* (tres)", "τρεις", ["τρεις", "τρία", "τριάντα"],
                       why="*αδελφές* es femenino: *τρεις*; *τρία* es solo para los neutros."),
                 ],

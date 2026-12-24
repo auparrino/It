@@ -48,7 +48,8 @@ WEEK = {
                 "warn": "*Σαν έρθει* no es «como venga» ni «como si viniera»: es «cuando venga». Y el *σαν* de «cuando» no lleva *να*: *σαν να έρθει* sería «como si viniera». En lo que escribís vos, usá *όταν*: *σαν* temporal en un mail suena a poema.",
                 "tip": "*ο πηγαιμός* es «la ida», de *πηγαίνω*; su contrario es *ο γυρισμός*, el regreso, de *γυρίζω*. Y la Ítaca del poema es la de Ulises, *ο Οδυσσέας*: de su viaje, la *Οδύσσεια*, sale la «odisea» del castellano.",
                 "q": [
-                    q("*Σαν έρθει ο Νίκος, θα φάμε* quiere decir…", "Cuando venga Nikos, vamos a comer.", ["Cuando venga Nikos, vamos a comer.", "Como si viniera Nikos, vamos a comer.", "Como Nikos, vamos a comer."]),
+                    q("*Σαν έρθει ο Νίκος, θα φάμε* quiere decir…", "Cuando venga Nikos, vamos a comer.", ["Cuando venga Nikos, vamos a comer.", "Como si viniera Nikos, vamos a comer.", "Como Nikos, vamos a comer."],
+                      why="En la lengua literaria, *σαν* + verbo es «cuando». Con un sustantivo es «como»."),
                     q("Hoy, en una charla, *Σα βγεις* se dice…", "Όταν βγεις", ["Όταν βγεις", "Σαν να βγεις", "Πριν βγεις"],
                       why="Delante de un verbo, ese *σα* es «cuando», no «como»."),
                 ],
@@ -103,7 +104,8 @@ WEEK = {
                 "warn": "Ojo con *γράψανε* (escribieron) y *γράψαμε* (escribimos): cambia una sola letra, ν o μ. La -ε del final no cambia la persona. Y en un texto formal (una solicitud, una carta) va la forma corta: *έγραψαν*, *ήταν*.",
                 "tip": "Los romances viejos del castellano hacían lo mismo: a veces le agregaban una -e al final del verso para que sonara (*mar* → *mare*, *verdad* → *verdade*). Es la «e paragógica»: un adorno de la voz, no de la gramática.",
                 "q": [
-                    q("*γράψανε* es…", "escribieron", ["escribieron", "escribimos", "escriban"]),
+                    q("*γράψανε* es…", "escribieron", ["escribieron", "escribimos", "escriban"],
+                      why="*-ανε* es el «ellos» largo de *έγραψαν*. «Escribimos» es *γράψαμε*, con μ."),
                     q("*λέγανε* es lo mismo que…", "έλεγαν", ["έλεγαν", "λέγαμε", "λένε"],
                       why="*-ανε* es la forma larga de *-αν*, «ellos»; *λέγαμε* es «decíamos»."),
                 ],
@@ -132,8 +134,10 @@ WEEK = {
                 "q": [
                     q("*η λύσις* hoy es…", "η λύση", ["η λύση", "οι λύσεις", "η λύσεις"],
                       why="El *-ις* culto hoy es *-η*, y con *η* adelante es una sola: *η λύση*."),
-                    q("En *η Ιθάκες*, *η* es…", "el artículo plural (hoy *οι*)", ["el artículo plural (hoy *οι*)", "el artículo singular", "la conjunción «o»"]),
-                    q("*του ποιητού* hoy es…", "του ποιητή", ["του ποιητή", "οι ποιητές", "τον ποιητή"]),
+                    q("En *η Ιθάκες*, *η* es…", "el artículo plural (hoy *οι*)", ["el artículo plural (hoy *οι*)", "el artículo singular", "la conjunción «o»"],
+                      why="Kavafis escribe «las Ítacas»: *Ιθάκες* es plural, así que *η* es el *οι* de hoy."),
+                    q("*του ποιητού* hoy es…", "του ποιητή", ["του ποιητή", "οι ποιητές", "τον ποιητή"],
+                      why="Los en *-ής* hacían *-ού*, *του ποιητού*. Hoy, *του ποιητή*, igual que el acusativo."),
                 ],
             },
             {
@@ -183,8 +187,10 @@ WEEK = {
                 "warn": "*τα νιάτα* y *τα γηρατειά* son plurales neutros, aunque en castellano «la juventud» y «la vejez» sean singulares: el verbo va en plural, *τα νιάτα περνούν*, no *περνάει*. Y *η ξενιτιά* no es «el extranjero» como lugar del mapa: es estar lejos de casa, con todo lo que duele.",
                 "tip": "*η νοσταλγία* parece griega antigua, pero la inventó en 1688 un médico suizo, Johannes Hofer, con dos palabras de Homero: *ο νόστος* (el regreso a casa) y *το άλγος* (el dolor), el de «analgésico» y «neuralgia». Es, literalmente, el dolor de Ulises por volver a Ítaca.",
                 "q": [
-                    q("Τα νιάτα ___ γρήγορα.", "περνούν", ["περνούν", "περνάει", "περνάω"]),
-                    q("*νοσταλγία* es, palabra por palabra…", "el dolor del regreso", ["el dolor del regreso", "el miedo al viaje", "el amor a la isla"]),
+                    q("Τα νιάτα ___ γρήγορα.", "περνούν", ["περνούν", "περνάει", "περνάω"],
+                      why="*Τα νιάτα* es plural, aunque «la juventud» sea una: *περνούν*."),
+                    q("*νοσταλγία* es, palabra por palabra…", "el dolor del regreso", ["el dolor del regreso", "el miedo al viaje", "el amor a la isla"],
+                      why="*Νόστος* es el regreso y *άλγος*, el dolor, el de «neuralgia». La armó un médico en 1688."),
                 ],
             },
             {
@@ -206,7 +212,8 @@ WEEK = {
                 "warn": "Los signos del politónico no cambian cómo se pronuncia hoy: una palabra con *περισπωμένη* o con *δασεία* suena igual que en monotónico. No los escribas en la app: el acento es uno solo.",
                 "tip": "La *δασεία* dejó su huella en el castellano: es la h de las palabras griegas que empiezan con vocal aspirada. *ιππόδρομος* → «hipódromo», *ήρωας* → «héroe», *ιστορία* → «historia», *ήλιος* → «helio», *ώρα* → «hora». Cada vez que escribís una h en una palabra griega del castellano, estás escribiendo una δασεία.",
                 "q": [
-                    q("¿Qué huella dejó la *δασεία* en el castellano?", "la h de «hipódromo» o «héroe»", ["la h de «hipódromo» o «héroe»", "la tilde de «héroe»", "la doble r de «arrimar»"]),
+                    q("¿Qué huella dejó la *δασεία* en el castellano?", "la h de «hipódromo» o «héroe»", ["la h de «hipódromo» o «héroe»", "la tilde de «héroe»", "la doble r de «arrimar»"],
+                      why="La *δασεία* era una aspiración, y el latín la escribió con h: *ήρωας*, «héroe»."),
                     q("¿Desde qué año el griego se escribe oficialmente en monotónico?", "1982", ["1982", "1976", "1923"],
                       why="El cambio llegó con la dictadura ya caída, seis años después de adoptar la *δημοτική*."),
                 ],

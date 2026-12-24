@@ -84,7 +84,8 @@ WEEK = {
                 "warn": "En castellano «la llamé» lleva objeto directo. En griego *τηλεφωνώ* pide *σε*: *τηλεφώνησα στη Μαρία*, y con pronombre va el de la semana 16: *της τηλεφώνησα* (no *την τηλεφώνησα*). En cambio *καλώ* sí lleva acusativo: *την κάλεσα στο πάρτι*.",
                 "tip": "*ζω* es corto y necesita el aumento, como *γράφω → έγραψα*: *έζησα, έζησες, έζησε*, pero *ζήσαμε*. Y *πονάω*, aunque es de los en -άω, hace *πόνεσα*: es de los pocos con -εσ-.",
                 "q": [
-                    q("¿Cuál es el aoristo de *τηλεφωνώ* (yo)?", "τηλεφώνησα", ["τηλεφώνησα", "τηλεφώνησε", "τηλεφωνήσω"]),
+                    q("¿Cuál es el aoristo de *τηλεφωνώ* (yo)?", "τηλεφώνησα", ["τηλεφώνησα", "τηλεφώνησε", "τηλεφωνήσω"],
+                      why="Los en *-ώ* hacen *-ησα*, con el acento atrás: *τηλεφώνησα*. En *-ε*, llamó él."),
                     q("«No pude» es…", "δεν μπόρεσα", ["δεν μπόρεσα", "δεν μπόρεσε", "δεν μπορώ"],
                       why="Es de los pocos con *-εσ-*: *μπόρεσα*; *δεν μπορώ* es «no puedo»."),
                     q("«La llamé por teléfono» es…", "της τηλεφώνησα", ["της τηλεφώνησα", "την τηλεφώνησα", "η τηλεφώνησα"],
@@ -152,7 +153,8 @@ WEEK = {
                       why="*Καλύτερα* va con *να*: *καλύτερα να πας*, «mejor que vayas»."),
                     q("«Dos veces por día» es…", "δύο φορές την ημέρα", ["δύο φορές την ημέρα", "δύο φορά την ημέρα", "δύο φορές για ημέρα"],
                       why="Dos es plural, *φορές*, y «por día» se dice con *την ημέρα*, sin preposición."),
-                    q("¿Con qué verbo «se toma» una pastilla?", "παίρνω", ["παίρνω", "πίνω", "τρώω"]),
+                    q("¿Con qué verbo «se toma» una pastilla?", "παίρνω", ["παίρνω", "πίνω", "τρώω"],
+                      why="Los remedios se «toman» con *παίρνω*, como un colectivo. *Πίνω* es para lo líquido."),
                 ],
             },
             {
@@ -218,7 +220,8 @@ WEEK = {
                       why="*-κόσια* son los cientos: *πεντακόσια*, 500; *πενήντα* es 50 y *πέντε χιλιάδες*, 5000."),
                     q("«Doscientas veces» es…", "διακόσιες φορές", ["διακόσιες φορές", "διακόσια φορές", "διακόσιοι φορές"],
                       why="*φορές* es femenino plural, y los cientos concuerdan: *διακόσιες*."),
-                    q("«En 2004» es…", "το 2004", ["το 2004", "σε 2004", "με το 2004"]),
+                    q("«En 2004» es…", "το 2004", ["το 2004", "σε 2004", "με το 2004"],
+                      why="El año lleva *το* y nada más. *Σε 2004* es calco del castellano."),
                 ],
             },
             {
@@ -247,7 +250,8 @@ WEEK = {
                 "q": [
                     q("«La tercera vez» es…", "η τρίτη φορά", ["η τρίτη φορά", "η τρία φορά", "η τρεις φορά"],
                       why="«Tercera» es *τρίτη*; *τρεις* y *τρία* son «tres»."),
-                    q("¿Qué ordinal se esconde en *Πέμπτη* (jueves)?", "quinto", ["quinto", "cuarto", "primero"]),
+                    q("¿Qué ordinal se esconde en *Πέμπτη* (jueves)?", "quinto", ["quinto", "cuarto", "primero"],
+                      why="*Πέμπτη* es «la quinta»: los griegos cuentan desde el domingo. La cuarta, *Τετάρτη*, es el miércoles."),
                     q("«El segundo piso» es…", "ο δεύτερος όροφος", ["ο δεύτερος όροφος", "ο δύο όροφος", "η Δευτέρα όροφος"],
                       why="*όροφος* es masculino: *δεύτερος*; *Δευτέρα* es el lunes."),
                 ],

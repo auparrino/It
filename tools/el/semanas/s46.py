@@ -55,7 +55,8 @@ WEEK = {
                       why="*Μα* es el «pero» que protesta; *μάλιστα* es «encima» y *καν*, «ni siquiera»."),
                     q("«Llegó, y encima temprano» es…", "Ήρθε, και μάλιστα νωρίς.", ["Ήρθε, και μάλιστα νωρίς.", "Ήρθε, και μα νωρίς.", "Ήρθε, και καν νωρίς."],
                       why="*και μάλιστα* agrega algo que sorprende más: «y encima»."),
-                    q("Como respuesta sola, *Μάλιστα* es…", "un «sí» respetuoso", ["un «sí» respetuoso", "un «no» cortés", "«más»"]),
+                    q("Como respuesta sola, *Μάλιστα* es…", "un «sí» respetuoso", ["un «sí» respetuoso", "un «no» cortés", "«más»"],
+                      why="*Μάλιστα*, solo, es «sí, señor». «No» es *όχι*, y «más», *πιο*."),
                 ],
             },
             {
@@ -80,7 +81,8 @@ WEEK = {
                 "q": [
                     q("«Ni siquiera me saludó» es…", "Δεν με χαιρέτησε καν.", ["Δεν με χαιρέτησε καν.", "Με χαιρέτησε καν.", "Δεν με χαιρέτησε τάχα."],
                       why="«Ni siquiera» necesita las dos: *δεν* y *καν*, al final."),
-                    q("*Είναι τάχα άρρωστος* quiere decir…", "dice que está enfermo, pero no le creo", ["dice que está enfermo, pero no le creo", "está muy enfermo", "se enfermó de golpe"]),
+                    q("*Είναι τάχα άρρωστος* quiere decir…", "dice que está enfermo, pero no le creo", ["dice que está enfermo, pero no le creo", "está muy enfermo", "se enfermó de golpe"],
+                      why="*Τάχα* es «dice que», «como que»: el que habla no se lo cree."),
                 ],
             },
             {
@@ -131,7 +133,8 @@ WEEK = {
                 "warn": "El «che» lo usás con cualquiera; *ρε* no. A la señora del quiosco, al empleado de la oficina o a tu jefe no se les dice *ρε*: con desconocidos va *κύριε / κυρία*, o nada. *ρε* no es una mala palabra, pero dicha a quien no corresponde suena a falta de respeto.",
                 "tip": "Las tres son la misma palabra: *μωρέ* viene del griego antiguo *μωρός*, «tonto», y se fue gastando en *βρε* y *ρε*. De *μωρός* sale el título del *Elogio de la locura* de Erasmo, *Μωρίας Εγκώμιον*. Llamar a un amigo «tonto» con cariño: lo mismo que hace el castellano con «boludo».",
                 "q": [
-                    q("¿A quién le podés decir *ρε* sin problema?", "a un amigo de tu edad", ["a un amigo de tu edad", "a una señora que no conocés", "a tu jefe en una reunión"]),
+                    q("¿A quién le podés decir *ρε* sin problema?", "a un amigo de tu edad", ["a un amigo de tu edad", "a una señora que no conocés", "a tu jefe en una reunión"],
+                      why="*Ρε* es confianza: entre iguales es «che»; a un jefe o a una señora, una falta de respeto."),
                     q("«Dejá, che, no importa» es…", "Άσε, μωρέ, δεν πειράζει.", ["Άσε, μωρέ, δεν πειράζει.", "Άσε, μάλιστα, δεν πειράζει.", "Άσε, καν, δεν πειράζει."],
                       why="*μωρέ* es el «che» de confianza; *μάλιστα* es «encima» y *καν*, «ni siquiera»."),
                 ],
@@ -186,7 +189,8 @@ WEEK = {
                 "q": [
                     q("«En fin, cambiemos de tema» es…", "Τέλος πάντων, ας αλλάξουμε θέμα.", ["Τέλος πάντων, ας αλλάξουμε θέμα.", "Στο τέλος, ας αλλάξουμε θέμα.", "Που λες, ας αλλάξουμε θέμα."],
                       why="*Τέλος πάντων* cierra un tema; *Στο τέλος* es «al final» de algo."),
-                    q("*Δε μου λες, πού μένεις;* quiere decir…", "Decime una cosa, ¿dónde vivís?", ["Decime una cosa, ¿dónde vivís?", "No me decís dónde vivís.", "Resulta que vivís acá."]),
+                    q("*Δε μου λες, πού μένεις;* quiere decir…", "Decime una cosa, ¿dónde vivís?", ["Decime una cosa, ¿dónde vivís?", "No me decís dónde vivís.", "Resulta que vivís acá."],
+                      why="*Δε μου λες* no es un reproche: es «decime una cosa», para arrancar una pregunta."),
                 ],
             },
             {

@@ -94,9 +94,11 @@ WEEK = {
                 "warn": "Solo *όμως* se mueve: *Ο καιρός αλλά ήταν καλός* está mal, porque *αλλά* va adelante. Y no los juntes: *αλλά όμως* dice dos veces lo mismo.",
                 "tip": "En lo escrito, el *όμως* del medio va muchas veces entre comas, como «sin embargo». En la semana 41 llegan sus primos cultos, *ωστόσο* y *εντούτοις*.",
                 "q": [
-                    q("¿Cuál está bien?", "Εγώ όμως δεν συμφωνώ.", ["Εγώ όμως δεν συμφωνώ.", "Εγώ αλλά δεν συμφωνώ.", "Εγώ δεν όμως συμφωνώ."]),
+                    q("¿Cuál está bien?", "Εγώ όμως δεν συμφωνώ.", ["Εγώ όμως δεν συμφωνώ.", "Εγώ αλλά δεν συμφωνώ.", "Εγώ δεν όμως συμφωνώ."],
+                      why="*Όμως* puede ir adentro, después de la primera palabra. *Αλλά* solo va al principio."),
                     q("*Ο καιρός όμως ήταν καλός* quiere decir…", "El tiempo, sin embargo, era bueno.",
-                      ["El tiempo, sin embargo, era bueno.", "Como el tiempo era bueno…", "Si el tiempo era bueno…"]),
+                      ["El tiempo, sin embargo, era bueno.", "Como el tiempo era bueno…", "Si el tiempo era bueno…"],
+                      why="*Όμως* en el medio sigue siendo «sin embargo». No es «como»: eso es *όπως* o *αφού*."),
                 ],
             },
             {

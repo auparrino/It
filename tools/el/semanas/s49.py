@@ -56,9 +56,12 @@ WEEK = {
                 "warn": "«Finalmente» tiene tres caras en griego. Para el último punto de una lista va **τέλος**: *Τέλος, το άγχος.* **τελικά** es «al final, resultó que»: *Τελικά δεν ήρθε* (al final no vino), no numera nada. Y *τέλος πάντων* (semana 46) es «en fin», para cortar un tema. Si en una lista oís *τελικά*, no es el último punto: es una conclusión.",
                 "tip": "*συνοψίζω* viene de *η σύνοψη*, la «sinopsis» del castellano: *συν* (junto) + *όψη* (vista), «ver todo junto». Es la misma *όψη* de «óptica» y «miopía».",
                 "q": [
-                    q("En una lista, «por último, el estrés» es…", "Τέλος, το άγχος.", ["Τέλος, το άγχος.", "Τελικά, το άγχος.", "Τέλος πάντων, το άγχος."]),
-                    q("*Πάμε τώρα στο δεύτερο θέμα* quiere decir que el que habla…", "cambia de tema", ["cambia de tema", "resume lo que dijo", "pide que le repitan"]),
-                    q("*Συνοψίζοντας* es…", "resumiendo", ["resumiendo", "repitiendo", "interrumpiendo"]),
+                    q("En una lista, «por último, el estrés» es…", "Τέλος, το άγχος.", ["Τέλος, το άγχος.", "Τελικά, το άγχος.", "Τέλος πάντων, το άγχος."],
+                      why="*Τέλος*, al principio, cierra una lista. *Τελικά* es «al final resultó que»."),
+                    q("*Πάμε τώρα στο δεύτερο θέμα* quiere decir que el que habla…", "cambia de tema", ["cambia de tema", "resume lo que dijo", "pide que le repitan"],
+                      why="*Πάμε στο* es «pasemos a»: abre otro punto. Resumir es *συνοψίζοντας*."),
+                    q("*Συνοψίζοντας* es…", "resumiendo", ["resumiendo", "repitiendo", "interrumpiendo"],
+                      why="De *σύνοψη*, sinopsis: ver todo junto. Repetir es *επαναλαμβάνω*."),
                 ],
             },
             {
@@ -82,8 +85,10 @@ WEEK = {
                 "warn": "*εννοώ* no es «entender» (eso es *καταλαβαίνω*): es «querer decir». Y lo dice **una persona**: *Τι εννοείτε;* Cuando preguntás por **una palabra**, el verbo es *σημαίνει*: *Τι σημαίνει «διάγνωση»;*, no *Τι εννοεί «διάγνωση»;*. El castellano usa «querer decir» para las dos cosas («¿qué quiere decir esta palabra?»); el griego no.",
                 "tip": "*εννοώ* y *η έννοια* (el concepto) vienen de *ο νους*, la mente: la misma raíz de *το νόημα* (el sentido, semana 48) y de la «paranoia» del castellano (*παρά* + *νους*: la mente que se va de costado).",
                 "q": [
-                    q("«¿Qué significa la palabra *σύμπτωμα*?» es…", "Τι σημαίνει η λέξη «σύμπτωμα»;", ["Τι σημαίνει η λέξη «σύμπτωμα»;", "Τι εννοεί η λέξη «σύμπτωμα»;", "Τι καταλαβαίνει η λέξη «σύμπτωμα»;"]),
-                    q("Lo que viene después de *δηλαδή* suele ser…", "la misma idea, más simple", ["la misma idea, más simple", "un tema nuevo", "una pregunta al público"]),
+                    q("«¿Qué significa la palabra *σύμπτωμα*?» es…", "Τι σημαίνει η λέξη «σύμπτωμα»;", ["Τι σημαίνει η λέξη «σύμπτωμα»;", "Τι εννοεί η λέξη «σύμπτωμα»;", "Τι καταλαβαίνει η λέξη «σύμπτωμα»;"],
+                      why="Las palabras *σημαίνουν*; las personas *εννοούν*, quieren decir."),
+                    q("Lo que viene después de *δηλαδή* suele ser…", "la misma idea, más simple", ["la misma idea, más simple", "un tema nuevo", "una pregunta al público"],
+                      why="*Δηλαδή* es «es decir»: si te perdiste la primera, ahí viene de nuevo, más fácil."),
                     q("*Εννοώ ότι…* es…", "Quiero decir que…", ["Quiero decir que…", "Entiendo que…", "Pienso que…"],
                       why="*εννοώ* es «quiero decir»; *καταλαβαίνω* es entender y *νομίζω*, pensar."),
                 ],
@@ -111,7 +116,8 @@ WEEK = {
                 "q": [
                     q("«¿Se me escucha?» es…", "Ακούγομαι;", ["Ακούγομαι;", "Με ακούγεται;", "Ακούτε;"],
                       why="*-ομαι* es «se me»: *ακούγομαι*, me oyen; *Ακούτε;* es «¿oyen?»."),
-                    q("Para comprobar lo que entendiste decís…", "Αν κατάλαβα καλά, …", ["Αν κατάλαβα καλά, …", "Τελικά, …", "Τέλος, …"]),
+                    q("Para comprobar lo que entendiste decís…", "Αν κατάλαβα καλά, …", ["Αν κατάλαβα καλά, …", "Τελικά, …", "Τέλος, …"],
+                      why="«Si entendí bien…» y repetís lo que creés. *Τέλος* y *τελικά* ordenan, no preguntan."),
                 ],
             },
             {
@@ -139,7 +145,8 @@ WEEK = {
                       why="*βασικά* es una muletilla, «básicamente»; las otras dos son datos."),
                     q("*Θα 'ρθει* es…", "θα έρθει", ["θα έρθει", "θα είναι", "θα έρχεται"],
                       why="Se comió la *έ-* de *έρθει*, «va a venir»."),
-                    q("En un texto formal, «por lo tanto» es mejor…", "επομένως", ["επομένως", "λοιπόν", "κοιτάξτε"]),
+                    q("En un texto formal, «por lo tanto» es mejor…", "επομένως", ["επομένως", "λοιπόν", "κοιτάξτε"],
+                      why="*Επομένως* es de lengua cuidada. *Λοιπόν* sirve, pero en la charla suena a «bueno…»."),
                 ],
             },
             {
@@ -191,8 +198,10 @@ WEEK = {
                 "warn": "Estas formas no son errores: son otra variedad del griego, con siglos de historia. Pero son **para reconocer**: en un examen o en un mail escribís *τι, είναι, και, δεν*. Y no confundas el *έν* chipriota (es) con el *εν* culto de la semana 40 (*εν τω μεταξύ*), que es «en».",
                 "tip": "El chipriota conserva cosas que el griego de Atenas perdió: las consonantes dobles pronunciadas, como en el griego antiguo, y muchas ν finales (*να φάμεν*). Por eso a un ateniense le suena antiguo y rural a la vez. *το ιδίωμα* viene de *ίδιος*, «propio»: el habla propia de un lugar, como el «idioma» y el «idiotismo» del castellano.",
                 "q": [
-                    q("*Ίντα κάμνεις;* es, en griego de Atenas…", "Τι κάνεις;", ["Τι κάνεις;", "Πού είσαι;", "Πότε έρχεσαι;"]),
-                    q("*τζαι* es…", "και", ["και", "τι", "δεν"]),
+                    q("*Ίντα κάμνεις;* es, en griego de Atenas…", "Τι κάνεις;", ["Τι κάνεις;", "Πού είσαι;", "Πότε έρχεσαι;"],
+                      why="*Ίντα* es *τι* y *κάμνεις*, *κάνεις*: ¿cómo andás?"),
+                    q("*τζαι* es…", "και", ["και", "τι", "δεν"],
+                      why="En Chipre, la κ delante de «e» se ablanda: *και* se vuelve *τζαι*."),
                 ],
             },
             {
@@ -217,7 +226,8 @@ WEEK = {
                 "q": [
                     q("En Greeklish, *8a* es…", "θα", ["θα", "βα", "να"],
                       why="El 8 se parece a la *θ*: *8a* es *θα*."),
-                    q("*κουζουλός* es…", "loco", ["loco", "triste", "rico"]),
+                    q("*κουζουλός* es…", "loco", ["loco", "triste", "rico"],
+                      why="*Κουζουλός* es loco, en Creta. Se oye, no hace falta decirlo."),
                 ],
             },
         ],

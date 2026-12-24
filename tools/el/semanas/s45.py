@@ -49,7 +49,8 @@ WEEK = {
                 "warn": "El error típico es traducir la expresión castellana palabra por palabra: «llueve a cántaros» no es *βρέχει κανάτες*, y «me caí de espaldas» dicho así no lo entiende nadie como sorpresa. Y al revés: si un griego te dice *έφαγα πόρτα*, no comió nada. Ante una frase que no tiene sentido literal, sospechá una expresión.",
                 "tip": "*η μεταφορά* es la «metáfora» del castellano: *μετά* (más allá) + *φέρω* (llevar), «llevar el sentido a otro lado». En griego es también el transporte: en Atenas vas a ver camiones que dicen *ΜΕΤΑΦΟΡΕΣ*, y son de mudanzas, no de metáforas. *κυριολεκτικά* es «con la palabra propia»: *κύριος* + *η λέξη*, la de «léxico».",
                 "q": [
-                    q("*Βρέχει καρεκλοπόδαρα* quiere decir…", "llueve a cántaros", ["llueve a cántaros", "llueve un poco", "se rompieron las sillas"]),
+                    q("*Βρέχει καρεκλοπόδαρα* quiere decir…", "llueve a cántaros", ["llueve a cántaros", "llueve un poco", "se rompieron las sillas"],
+                      why="Palabra por palabra, «llueven patas de silla»: llueve a cántaros."),
                     q("*Έφαγα πόρτα* quiere decir…", "no me dejaron entrar", ["no me dejaron entrar", "comí en la puerta", "cerré la puerta"],
                       why="«Comer puerta» es que te la cierren en la cara."),
                 ],
@@ -75,7 +76,8 @@ WEEK = {
                 "tip": "*δυνατός* (fuerte; posible) es pariente de «dinámico» y «dinamita», de *η δύναμη*, la fuerza. *τα δυνατά μου* son, literalmente, «mis posibles»: todo lo que puedo.",
                 "more": ["*κόβω κίνηση* viene de *κόβω* (cortar) y *η κίνηση* (el movimiento, también el tránsito): mirar qué se mueve antes de actuar. Es de la charla: no lo uses en un informe."],
                 "q": [
-                    q("«Ella dio lo mejor de sí» es…", "Έβαλε τα δυνατά της.", ["Έβαλε τα δυνατά της.", "Έβαλε τα δυνατά μου.", "Έβαλε το δυνατό της."]),
+                    q("«Ella dio lo mejor de sí» es…", "Έβαλε τα δυνατά της.", ["Έβαλε τα δυνατά της.", "Έβαλε τα δυνατά μου.", "Έβαλε το δυνατό της."],
+                      why="*Έβαλε* es de ella, y el posesivo la sigue: *της*. Lo que no cambia es el plural *τα δυνατά*."),
                     q("El aoristo de *τρώω πόρτα* es…", "έφαγα πόρτα", ["έφαγα πόρτα", "θα φάω πόρτα", "έτρωγα πόρτα"],
                       why="El aoristo de *τρώω* es *έφαγα*; *έτρωγα* es «comía»."),
                 ],
@@ -152,7 +154,8 @@ WEEK = {
                 "warn": "*δεν βαριέσαι* no es «no te aburras» ni una pregunta: es una fórmula para sacarle peso a algo. Y no confundas *άνω κάτω* (patas para arriba) con *πάνω κάτω*, que es «más o menos»: *πάνω κάτω δέκα ευρώ* son unos diez euros.",
                 "tip": "*άνω* es el «arriba» del griego antiguo (hoy *πάνω*), pariente de *ανά* («hacia arriba»), la de «ánodo». Y *κάτω* es pariente de *κατά* («hacia abajo»), la de «cátodo» y «catástrofe», una vuelta (*στροφή*) hacia abajo.",
                 "q": [
-                    q("«Patas para arriba» es…", "άνω κάτω", ["άνω κάτω", "πάνω κάτω", "του κουτιού"]),
+                    q("«Patas para arriba» es…", "άνω κάτω", ["άνω κάτω", "πάνω κάτω", "του κουτιού"],
+                      why="*Άνω κάτω* es todo dado vuelta. *Πάνω κάτω* es «más o menos»."),
                     q("*Το έφτιαξε στο πι και φι* quiere decir…", "lo arregló en un santiamén", ["lo arregló en un santiamén", "lo arregló con dos letras", "lo arregló mal"],
                       why="En lo que se tarda en decir *πι* y *φι*: enseguida."),
                 ],
@@ -179,7 +182,8 @@ WEEK = {
                 "q": [
                     q("En una queja escrita al municipio, ¿cuál va?", "Μας ενοχλεί ο θόρυβος.", ["Μας ενοχλεί ο θόρυβος.", "Μας τη δίνει ο θόρυβος.", "Ο θόρυβος είναι του κουτιού."],
                       why="A una oficina se le escribe en neutro: *ενοχλεί*; *μου τη δίνει* es de amigos."),
-                    q("¿Cuál es coloquial?", "την πάτησα", ["την πάτησα", "απέτυχα", "με ενοχλεί"]),
+                    q("¿Cuál es coloquial?", "την πάτησα", ["την πάτησα", "απέτυχα", "με ενοχλεί"],
+                      why="*Την πάτησα* es «caí, me embromé», entre amigos. *Απέτυχα* es la palabra seria."),
                 ],
             },
             {

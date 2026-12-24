@@ -109,7 +109,8 @@ WEEK = {
                 "q": [
                     q("«Por el parlamento» (el que hace la acción) es…", "από τη Βουλή", ["από τη Βουλή", "για τη Βουλή", "με τη Βουλή"],
                       why="El que hace la acción va con *από*; *για* es «para» o «sobre»."),
-                    q("«El negocio abre a las nueve» es *Το κατάστημα…*", "ανοίγει", ["ανοίγει", "ανοίγεται", "ανοίγονται"]),
+                    q("«El negocio abre a las nueve» es *Το κατάστημα…*", "ανοίγει", ["ανοίγει", "ανοίγεται", "ανοίγονται"],
+                      why="Los negocios abren «solos»: activo, *ανοίγει*. El «se» no siempre es pasiva."),
                 ],
             },
             {

@@ -53,7 +53,8 @@ WEEK = {
                       why="El «me» ya está adentro de *-θηκα*: no se agrega nada."),
                     q("«Nos levantamos» (ayer) es…", "σηκωθήκαμε", ["σηκωθήκαμε", "σηκώθηκα", "σηκώθηκαν"],
                       why="«Nosotros» es *-θήκαμε*, con el acento en la antepenúltima; *-θηκαν* es «ellos»."),
-                    q("¿Qué terminaciones lleva el aoristo de los verbos en -μαι?", "las del aoristo de siempre: -α, -ες, -ε", ["las del aoristo de siempre: -α, -ες, -ε", "las del presente: -μαι, -σαι, -ται", "no cambia según la persona"]),
+                    q("¿Qué terminaciones lleva el aoristo de los verbos en -μαι?", "las del aoristo de siempre: -α, -ες, -ε", ["las del aoristo de siempre: -α, -ες, -ε", "las del presente: -μαι, -σαι, -ται", "no cambia según la persona"],
+                      why="*-θηκα, -θηκες, -θηκε*: son las de *έγραψα*. El *-μαι* desaparece en el pasado."),
                 ],
             },
             {
@@ -88,10 +89,12 @@ WEEK = {
                 "tip": "Varios de estos verbos ya los tenés en castellano: *αισθάνομαι* es de la familia de «anestesia» (sin sentir) y «estética»; *εργάζομαι*, de «energía» y «ergonomía» (*το έργο*, la obra); *ονειρεύομαι*, de «onírico» (*το όνειρο*, el sueño).",
                 "more": ["En textos más cuidados vas a ver *δέχθηκα* y *σκέφθηκα*, con θ: son las mismas formas."],
                 "q": [
-                    q("¿Cuál es el aoristo de *πλένομαι*?", "πλύθηκα", ["πλύθηκα", "πλένεται", "πλενόμαστε"]),
+                    q("¿Cuál es el aoristo de *πλένομαι*?", "πλύθηκα", ["πλύθηκα", "πλένεται", "πλενόμαστε"],
+                      why="*Πλένομαι* pierde la ν y pasa a *πλύθηκα*. Las otras dos son presente."),
                     q("«Se casaron» es…", "παντρεύτηκαν", ["παντρεύτηκαν", "παντρεύτηκε", "παντρεύονται"],
                       why="Se casaron ellos: *-τηκαν*; *-τηκε* es «se casó»."),
-                    q("«Me acordé de la pregunta» es…", "Θυμήθηκα την ερώτηση.", ["Θυμήθηκα την ερώτηση.", "Θυμήθηκα από την ερώτηση.", "Με θυμήθηκα την ερώτηση."]),
+                    q("«Me acordé de la pregunta» es…", "Θυμήθηκα την ερώτηση.", ["Θυμήθηκα την ερώτηση.", "Θυμήθηκα από την ερώτηση.", "Με θυμήθηκα την ερώτηση."],
+                      why="*Θυμάμαι* lleva la cosa en acusativo, sin «de»: *την ερώτηση*. Y el «me» ya está adentro."),
                 ],
             },
             {
@@ -145,7 +148,8 @@ WEEK = {
                       why="*έγινε* es «pasó»; *έκανε* es «hizo»."),
                     q("«Nos hicimos amigos» es…", "Γίναμε φίλοι.", ["Γίναμε φίλοι.", "Έγιναν φίλοι.", "Γίνομαι φίλοι."],
                       why="Con tres sílabas ya no hace falta la *έ-*: *γίναμε*."),
-                    q("El aoristo de *κάθομαι* es…", "κάθισα", ["κάθισα", "κάθεται", "καθόμαστε"]),
+                    q("El aoristo de *κάθομαι* es…", "κάθισα", ["κάθισα", "κάθεται", "καθόμαστε"],
+                      why="*Κάθομαι* no hace *-θηκα*: *κάθισα*. Las otras dos son presente."),
                 ],
             },
             {
@@ -169,7 +173,8 @@ WEEK = {
                 "q": [
                     q("Te presentan a alguien. ¿Qué decís?", "Χάρηκα!", ["Χάρηκα!", "Χάρισα!", "Φάνηκα!"],
                       why="*Χάρηκα* es de *χαίρομαι*, alegrarse; *χάρισα* es «regalé»."),
-                    q("«Estuve en Atenas» es…", "Βρέθηκα στην Αθήνα.", ["Βρέθηκα στην Αθήνα.", "Βρήκα στην Αθήνα.", "Βρίσκομαι στην Αθήνα."]),
+                    q("«Estuve en Atenas» es…", "Βρέθηκα στην Αθήνα.", ["Βρέθηκα στην Αθήνα.", "Βρήκα στην Αθήνα.", "Βρίσκομαι στην Αθήνα."],
+                      why="*Βρέθηκα* es «me encontré, estuve». *Βρήκα* es encontré algo, y *βρίσκομαι*, estoy ahora."),
                     q("¿De qué verbo es *στάθηκα*?", "στέκομαι (estar de pie)", ["στέκομαι (estar de pie)", "στέλνω (mandar)", "σηκώνομαι (levantarse)"],
                       why="*στάθηκα* es «me paré, me quedé de pie», de *στέκομαι*; *σηκώθηκα* es «me levanté»."),
                 ],
@@ -199,7 +204,8 @@ WEEK = {
                       why="Se saca *-ηκα* y se pone *-ώ*, con la fuerza al final: *κοιμηθώ*."),
                     q("«Te vas a acordar» es…", "θα θυμηθείς", ["θα θυμηθείς", "θα θυμηθεί", "θα θυμήθηκες"],
                       why="«Vos» es *-είς*: *θα θυμηθείς*; *θα θυμηθεί* es «él se va a acordar»."),
-                    q("¿Dónde va el acento en estas formas?", "en la terminación: σηκωθώ", ["en la terminación: σηκωθώ", "en la antepenúltima, como en el aoristo", "no llevan acento"]),
+                    q("¿Dónde va el acento en estas formas?", "en la terminación: σηκωθώ", ["en la terminación: σηκωθώ", "en la antepenúltima, como en el aoristo", "no llevan acento"],
+                      why="*Σηκώθηκα* lo lleva atrás, pero con *να* y *θα* pasa a la última: *να σηκωθώ*."),
                 ],
             },
             {

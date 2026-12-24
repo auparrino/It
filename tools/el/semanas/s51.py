@@ -56,10 +56,12 @@ WEEK = {
                 "warn": "*ο πρόλογος* y *ο επίλογος* son falsos amigos a medias. En castellano el «prólogo» lo escribe muchas veces otro y el «epílogo» viene después del final de una novela; en una *έκθεση* son, simplemente, **la introducción y la conclusión**, y los escribís vos. Y *η έκθεση* es femenina («la» redacción) y tiene otros sentidos: *μια έκθεση ζωγραφικής* es una exposición de pintura.",
                 "tip": "*η έκθεση* viene de *εκ* + *θέτω* (poner): «poner afuera», exponer. Es el mismo *θέτω* de «tesis», «síntesis» y «paréntesis». Y *το δοκίμιο* viene de *δοκιμάζω* (probar): igual que el francés *essai* y nuestro «ensayo», un ensayo es un intento.",
                 "q": [
-                    q("Un argumento nuevo, ¿va en el *επίλογος*?", "No: el επίλογος resume y concluye, sin nada nuevo.", ["No: el επίλογος resume y concluye, sin nada nuevo.", "Sí: el επίλογος es para los argumentos más fuertes.", "Sí, pero entre paréntesis."]),
+                    q("Un argumento nuevo, ¿va en el *επίλογος*?", "No: el επίλογος resume y concluye, sin nada nuevo.", ["No: el επίλογος resume y concluye, sin nada nuevo.", "Sí: el επίλογος es para los argumentos más fuertes.", "Sí, pero entre paréntesis."],
+                      why="El *επίλογος* cierra. Si aparece algo nuevo, ya no hay lugar para defenderlo."),
                     q("*Η θεματική περίοδος* es…", "la oración que da la idea del párrafo", ["la oración que da la idea del párrafo", "el tema de todo el ensayo", "el último párrafo"],
                       why="Es la primera oración del párrafo: dice de qué va a hablar."),
-                    q("*Το δοκίμιο* es…", "el ensayo literario, más libre", ["el ensayo literario, más libre", "el borrador", "la carta formal"]),
+                    q("*Το δοκίμιο* es…", "el ensayo literario, más libre", ["el ensayo literario, más libre", "el borrador", "la carta formal"],
+                      why="*Δοκίμιο* viene de *δοκιμάζω*, probar, como «ensayo». El borrador es *το προσχέδιο*."),
                 ],
             },
             {
@@ -88,7 +90,8 @@ WEEK = {
                       why="*Καταρχάς* lleva adentro *αρχή*, comienzo; las otras dos cierran."),
                     q("*Ενδεικτικά* es…", "a modo de ejemplo", ["a modo de ejemplo", "sin duda", "en conclusión"],
                       why="*δείχνω* es mostrar: *ενδεικτικά* da una muestra, unos ejemplos."),
-                    q("*Η συνοχή* de un texto es…", "que las frases están bien enlazadas", ["que las frases están bien enlazadas", "que no tiene errores de ortografía", "que es corto"]),
+                    q("*Η συνοχή* de un texto es…", "que las frases están bien enlazadas", ["que las frases están bien enlazadas", "que no tiene errores de ortografía", "que es corto"],
+                      why="*Συν-έχω* es «tener junto»: *συνοχή*, que una frase lleve a la otra."),
                 ],
             },
             {
@@ -109,7 +112,8 @@ WEEK = {
                 "warn": "A un diario no se le escribe *Αγαπητέ Διευθυντά* («Querido director»): *αγαπητέ* es para alguien que conocés. La fórmula es *Κύριε Διευθυντά,* con coma. Y *επιστολή* no es una carta cualquiera: a tu abuela le mandás *ένα γράμμα*.",
                 "tip": "*η επιστολή* viene de *επιστέλλω*, «enviar»: es nuestra «epístola». Y el mismo *στέλνω* está en *ο απόστολος*, el «apóstol»: el enviado.",
                 "q": [
-                    q("Una carta a un diario empieza…", "Κύριε Διευθυντά,", ["Κύριε Διευθυντά,", "Αγαπητέ μου φίλε,", "Εν κατακλείδι,"]),
+                    q("Una carta a un diario empieza…", "Κύριε Διευθυντά,", ["Κύριε Διευθυντά,", "Αγαπητέ μου φίλε,", "Εν κατακλείδι,"],
+                      why="*Κύριε Διευθυντά* es la fórmula, con el vocativo antiguo en *-ά*. *Εν κατακλείδι* es para el final."),
                     q("En una reseña, el final de la novela…", "no se cuenta", ["no se cuenta", "va en el prólogo", "va entre comillas"],
                       why="La reseña cuenta de qué va y qué vale; el final lo descubre el lector."),
                 ],
@@ -138,7 +142,8 @@ WEEK = {
                       why="El aumento va adentro, *αν-έ-πτυξα*, y *-σσω* da *-ξα*."),
                     q("«Participé en un congreso» es…", "Συμμετείχα σε ένα συνέδριο.", ["Συμμετείχα σε ένα συνέδριο.", "Συμμετέχω σε ένα συνέδριο.", "Συμμετείχε σε ένα συνέδριο."],
                       why="*συμμετέχω* es *συν* más *έχω*, y su pasado es *είχα*: *συμμετείχα*."),
-                    q("*Αιτιολογώ* es…", "justificar, dar el porqué", ["justificar, dar el porqué", "citar", "corregir"]),
+                    q("*Αιτιολογώ* es…", "justificar, dar el porqué", ["justificar, dar el porqué", "citar", "corregir"],
+                      why="*Αιτία* es la causa: *αιτιολογώ*, dar las razones. Citar es *παραθέτω*."),
                 ],
             },
             {
@@ -166,7 +171,8 @@ WEEK = {
                       why="El adjetivo va adelante, y *άμεση* es «directa»; *έμμεση*, «indirecta»."),
                     q("*Η λογοδοσία* es…", "la rendición de cuentas", ["la rendición de cuentas", "la abstención", "la corrupción"],
                       why="*λόγος* es «cuenta» y *δίνω*, dar: dar cuentas."),
-                    q("*Η ισηγορία* es…", "el derecho igual de todos a hablar en la asamblea", ["el derecho igual de todos a hablar en la asamblea", "la igualdad ante los impuestos", "el voto secreto"]),
+                    q("*Η ισηγορία* es…", "el derecho igual de todos a hablar en la asamblea", ["el derecho igual de todos a hablar en la asamblea", "la igualdad ante los impuestos", "el voto secreto"],
+                      why="*Ίσος* + *αγορεύω*, hablar en público: la misma palabra para todos. La igualdad ante la ley es *ισονομία*."),
                 ],
             },
             {
@@ -191,8 +197,10 @@ WEEK = {
                 "warn": "Si escribís el punto y coma castellano en un texto griego (*Η ψήφος είναι δικαίωμα; είναι…*), el lector ve **una pregunta**. Para separar dos frases unidas, usá la *άνω τελεία* (·) o, más simple, un punto. Y no abras con «¿»: en griego la pregunta solo lleva el *;* final.",
                 "tip": "*το ερωτηματικό* viene de *η ερώτηση* (la pregunta), y *η παρένθεση* es *παρά* + *εν* + *θέση*: «lo puesto adentro, al costado», exactamente nuestro «paréntesis». *η στίξη* viene de *στίζω*, «pinchar, marcar con puntos»: la del «estigma».",
                 "q": [
-                    q("En griego, «;» es…", "el signo de pregunta", ["el signo de pregunta", "el punto y coma", "los dos puntos"]),
-                    q("Nuestro punto y coma, en griego, es…", "la άνω τελεία (·)", ["la άνω τελεία (·)", "el ερωτηματικό (;)", "la παρένθεση"]),
+                    q("En griego, «;» es…", "el signo de pregunta", ["el signo de pregunta", "el punto y coma", "los dos puntos"],
+                      why="El «;» griego pregunta. Nuestro punto y coma es un punto alto: *·*."),
+                    q("Nuestro punto y coma, en griego, es…", "la άνω τελεία (·)", ["la άνω τελεία (·)", "el ερωτηματικό (;)", "la παρένθεση"],
+                      why="El *ερωτηματικό* se escribe «;» pero pregunta. La pausa la marca el punto alto."),
                     q("¿Cómo se escribe la pregunta?", "Ποιος ψήφισε;", ["Ποιος ψήφισε;", "¿Ποιος ψήφισε;", "Ποιος ψήφισε?"],
                       why="Un solo signo, al final, y es el *;*."),
                 ],
@@ -250,7 +258,8 @@ WEEK = {
                 "q": [
                     q("«La participación» es…", "η συμμετοχή", ["η συμμετοχή", "η συμετοχή", "η σημμετοχή"],
                       why="Una *μ* es del *συμ-* y la otra, de *μετοχή*: van las dos."),
-                    q("«El programa» es…", "το πρόγραμμα", ["το πρόγραμμα", "το πρόγραμα", "το πρόγραμμο"]),
+                    q("«El programa» es…", "το πρόγραμμα", ["το πρόγραμμα", "το πρόγραμα", "το πρόγραμμο"],
+                      why="*Πρόγραμμα*, con dos μ, como *γράμμα*, y neutro en *-μα*."),
                     q("«La escuela» es…", "το σχολείο", ["το σχολείο", "το σχολίο", "το σχόλειο"],
                       why="El lugar donde se hace algo termina en *-είο*, con *ει* y acento."),
                 ],

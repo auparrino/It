@@ -59,7 +59,8 @@ WEEK = {
                       why="*περίπτωση* es «caso»; *εν τω μεταξύ* es «mientras tanto» y *εκ των υστέρων*, «después»."),
                     q("«El documento en cuestión» es…", "το εν λόγω έγγραφο", ["το εν λόγω έγγραφο", "το λόγω έγγραφο", "το έγγραφο εν μέρει"],
                       why="*εν λόγω* no se separa y va adelante, como un adjetivo."),
-                    q("*εντάξει* viene de…", "εν τάξει, «en orden»", ["εν τάξει, «en orden»", "εν τω μεταξύ, «mientras tanto»", "εκ των υστέρων, «después»"]),
+                    q("*εντάξει* viene de…", "εν τάξει, «en orden»", ["εν τάξει, «en orden»", "εν τω μεταξύ, «mientras tanto»", "εκ των υστέρων, «después»"],
+                      why="*Εν τάξει* era «en orden», y de tanto decirlo se pegó en una palabra: está bien."),
                 ],
             },
             {
@@ -111,7 +112,8 @@ WEEK = {
                 "q": [
                     q("«Contra la ley» es…", "κατά του νόμου", ["κατά του νόμου", "κατά τον νόμο", "υπέρ του νόμου"],
                       why="Con genitivo, *κατά* es «contra»; con acusativo, *κατά τον νόμο*, es «según»."),
-                    q("«A favor de la propuesta» es…", "υπέρ της πρότασης", ["υπέρ της πρότασης", "υπέρ την πρόταση", "υπέρ για την πρόταση"]),
+                    q("«A favor de la propuesta» es…", "υπέρ της πρότασης", ["υπέρ της πρότασης", "υπέρ την πρόταση", "υπέρ για την πρόταση"],
+                      why="*Υπέρ* lleva genitivo, como nuestro «a favor de»: *της πρότασης*, y nada en el medio."),
                 ],
             },
             {
@@ -135,7 +137,8 @@ WEEK = {
                 "q": [
                     q("«Vía Atenas» es…", "μέσω Αθήνας", ["μέσω Αθήνας", "λόγω Αθήνας", "προς Αθήνας"],
                       why="*μέσω* es «a través de», y pide genitivo: *Αθήνας*."),
-                    q("«Debido a la huelga» es…", "λόγω της απεργίας", ["λόγω της απεργίας", "λόγω την απεργία", "λόγω στην απεργία"]),
+                    q("«Debido a la huelga» es…", "λόγω της απεργίας", ["λόγω της απεργίας", "λόγω την απεργία", "λόγω στην απεργία"],
+                      why="*Λόγω* lleva genitivo y nada en el medio: *της απεργίας*."),
                     q("¿Qué preposición va con acusativo?", "προς", ["προς", "μέσω", "βάσει"],
                       why="*μέσω* y *βάσει* piden genitivo: *μέσω Αθήνας*, *βάσει του νόμου*."),
                 ],
@@ -185,8 +188,10 @@ WEEK = {
                 "warn": "Concordá como con cualquier adjetivo: «una idea interesante» es *μια ενδιαφέρουσα ιδέα*, no *μια ενδιαφέρον ιδέα*. Y el genitivo lleva la sílaba de más: *του υπάρχοντος, του παρελθόντος*, no *του υπάρχων* ni *του παρελθόν*. No los inventes con cualquier verbo: en la charla se dice *ο νόμος που ισχύει*.",
                 "tip": "«Presente» es en latín un participio, «el que está delante», igual que *το παρόν* en griego. Y *τα υπάρχοντα* (lo existente) es también «las pertenencias», todo lo que uno tiene.",
                 "q": [
-                    q("«Una idea interesante» es…", "μια ενδιαφέρουσα ιδέα", ["μια ενδιαφέρουσα ιδέα", "μια ενδιαφέρον ιδέα", "μια ενδιαφέρων ιδέα"]),
-                    q("El genitivo de *το παρελθόν* es…", "του παρελθόντος", ["του παρελθόντος", "του παρελθόν", "του παρόντος"]),
+                    q("«Una idea interesante» es…", "μια ενδιαφέρουσα ιδέα", ["μια ενδιαφέρουσα ιδέα", "μια ενδιαφέρον ιδέα", "μια ενδιαφέρων ιδέα"],
+                      why="*Ιδέα* es femenina: *ενδιαφέρουσα*. *Ενδιαφέρων* es de un hombre, y *ενδιαφέρον*, neutro."),
+                    q("El genitivo de *το παρελθόν* es…", "του παρελθόντος", ["του παρελθόντος", "του παρελθόν", "του παρόντος"],
+                      why="*-όν* hace *-όντος*: *παρελθόντος*. *Του παρόντος* es del presente."),
                 ],
             },
             {

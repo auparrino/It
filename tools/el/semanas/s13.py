@@ -79,7 +79,8 @@ WEEK = {
                 "warn": "El error típico es dejar el acento donde estaba en el tema: *αγοράσα* no existe. Contá tres sílabas desde el final: *α-γό-ρα-σα*.",
                 "tip": "Una palabra griega nunca lleva el acento más atrás que la antepenúltima: por eso *αγόρασα*, pero *αγοράσαμε*.",
                 "q": [
-                    q("¿Cuál es el aoristo de *μιλάω* (yo)?", "μίλησα", ["μίλησα", "μιλήσω", "μίλησε"]),
+                    q("¿Cuál es el aoristo de *μιλάω* (yo)?", "μίλησα", ["μίλησα", "μιλήσω", "μίλησε"],
+                      why="*Μίλησα*, con el acento atrás y *-α*: yo. *Μίλησε* es él, y *μιλήσω* va con *να* o *θα*."),
                     q("«Leímos» es…", "διαβάσαμε", ["διαβάσαμε", "διάβασαν", "διαβάσουμε"],
                       why="El acento va en la antepenúltima: *δια-βά-σα-με*."),
                 ],
@@ -113,7 +114,8 @@ WEEK = {
                       why="*παίξ-* más *-α* da dos sílabas: falta una para el acento y se agrega *έ-*."),
                     q("«Nos quedamos» (ayer) es…", "μείναμε", ["μείναμε", "έμειναν", "μένουμε"],
                       why="*-αμε* es «nosotros», y con tres sílabas no hace falta la *έ-*; *έμειναν* es «se quedaron»."),
-                    q("¿Por qué *αγόρασα* no lleva έ-?", "porque ya tiene sílabas de sobra para el acento", ["porque ya tiene sílabas de sobra para el acento", "porque termina en *-α*", "porque es irregular"]),
+                    q("¿Por qué *αγόρασα* no lleva έ-?", "porque ya tiene sílabas de sobra para el acento", ["porque ya tiene sílabas de sobra para el acento", "porque termina en *-α*", "porque es irregular"],
+                      why="*Αγόρασα* ya tiene dónde llevar el acento: la tercera desde el final. El *έ-* se agrega solo si falta esa sílaba."),
                 ],
             },
             {
@@ -140,7 +142,8 @@ WEEK = {
                 "warn": "*ήπια* y *είπα* se confunden al oído: *ήπια* «ípia» es «tomé» y *είπα* «ípa» es «dije». Y *πήγα* (fui) no es *πήρα* (tomé, agarré): una letra de diferencia.",
                 "tip": "Varios se parecen al tema de *θα*: *θα φάω* → *έφαγα*, *θα δω* → *είδα*, *θα πω* → *είπα*, *θα έρθω* → *ήρθα*, *θα πάρω* → *πήρα*.",
                 "q": [
-                    q("¿Cómo se dice «fui»?", "πήγα", ["πήγα", "πήρα", "ήρθα"]),
+                    q("¿Cómo se dice «fui»?", "πήγα", ["πήγα", "πήρα", "ήρθα"],
+                      why="*Πήγα* es fui. *Πήρα*, con ρ, es tomé, y *ήρθα*, vine."),
                     q("«Vimos» es…", "είδαμε", ["είδαμε", "είπαμε", "ήπιαμε"],
                       why="*είδαμε* es de ver; *είπαμε* es «dijimos» y *ήπιαμε*, «tomamos»."),
                     q("¿De qué verbo es *ήρθα*?", "έρχομαι (venir)", ["έρχομαι (venir)", "παίρνω (tomar)", "είμαι (ser, estar)"],
@@ -197,7 +200,8 @@ WEEK = {
                 "q": [
                     q("«Teníamos» es…", "είχαμε", ["είχαμε", "είδαμε", "είπαμε"],
                       why="*είχαμε* es de tener; *είδαμε* es «vimos» y *είπαμε*, «dijimos»."),
-                    q("¿Cómo se dice «no fui»?", "δεν πήγα", ["δεν πήγα", "πήγα δεν", "μην πήγα"]),
+                    q("¿Cómo se dice «no fui»?", "δεν πήγα", ["δεν πήγα", "πήγα δεν", "μην πήγα"],
+                      why="El pasado se niega con *δεν*, y va delante del verbo. *Μην* es para pedir que no."),
                     q("¿Cómo preguntás «¿Qué hiciste ayer?»?", "Τι έκανες χθες;", ["Τι έκανες χθες;", "Τι κάνεις χθες;", "Τι θα κάνεις χθες;"],
                       why="«Ayer» pide pasado: *έκανες*; *κάνεις* es «hacés»."),
                 ],
