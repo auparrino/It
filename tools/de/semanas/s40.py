@@ -39,7 +39,7 @@ WEEK = {
                     ["Der Akku *lässt sich* leicht *wechseln*.", "La batería se cambia fácilmente."],
                     ["Der Akku ist *austauschbar*.", "La batería es reemplazable."],
                 ],
-                "warn": "En castellano todo esto se resuelve con «se»: «se puede reparar», «se repara». El alemán no tiene un «se» impersonal: elegí una de estas formas, pero nunca traduzcas «se puede» como «sich kann».",
+                "warn": "En castellano todo esto se resuelve con «se»: «se puede reparar», «se repara». El alemán no tiene **una** palabra que haga todo lo del «se»: según el caso va *man*, la pasiva o una de estas formas. Nunca traduzcas «se puede» como «sich kann».",
                 "tip": "Si una oración tuya tiene *kann … werden*, probá reemplazarla por *lässt sich*: suele sonar más natural.",
                 "q": [
                     q("*Das Gerät ist reparierbar* =", "Das Gerät kann repariert werden.", ["Das Gerät kann repariert werden.", "Das Gerät muss repariert werden.", "Das Gerät wurde repariert."],

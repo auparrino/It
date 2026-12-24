@@ -51,6 +51,16 @@
     "en-pedazos": function () { return '<path class="tr" d="M20 14h24l-6 14 8 8-8 18H20zM52 14h24v40H54l8-16-10-9z"/><path class="leg" d="M14 64h68"/>'; },
     "no-anda": function () { return '<rect class="lm" x="22" y="8" width="38" height="56" rx="6"/><circle class="leg" cx="41" cy="36" r="10" fill="none"/>' + cruz(76, 20, 8); },
     "se-las-toma": function () { return suelo(66) + '<path class="lm" d="M8 66V20h24v46"/>' + g(62, 65) + '<path class="mv pun" d="M34 58h16"/>' + fl(72, 40, 92, 40); },
+    /* ----------------------- dónde va el verbo: el naranja, entre los demás */
+    "verbo-donde-siempre": function () { return caja(8, 26, "lm", 18) + caja(30, 26, "tr", 18) + caja(52, 26, "lm", 18) + caja(74, 26, "lm", 18); },
+    "verbo-al-fondo": function () { return caja(4, 32, "lm", 18) + '<rect class="mv pun" x="26" y="32" width="18" height="18" rx="4"/>' + caja(48, 32, "lm", 18) + caja(74, 32, "tr", 18) + '<path class="mv" d="M35 26Q56 2 78 20"/><path class="head" d="M84 28l-12-4 8-8z"/>'; },
+    "verbo-y-despues-la-persona": function () { return caja(6, 34, "lm", 20) + caja(34, 34, "tr", 20) + g(76, 56) + '<path class="mv pun" d="M16 28Q46 0 74 28"/>'; },
+    "verbo-adelante": function () { return caja(6, 32, "tr", 18) + caja(32, 32, "lm", 18) + caja(54, 32, "lm", 18) + caja(76, 32, "lm", 18) + fl(15, 6, 15, 28); },
+    /* ------------------------------------------------ no, y hacia dónde */
+    "no-a-la-accion": function () { return g(14, 58, "otro") + fl(28, 44, 84, 44) + cruz(54, 44, 13); },
+    "hacia-mi": function () { return g(76, 60) + '<circle class="lm" cx="14" cy="42" r="8"/>' + fl(26, 42, 60, 42); },
+    "lejos-de-mi": function () { return g(20, 60) + fl(34, 42, 68, 42) + '<circle class="lm" cx="82" cy="42" r="8"/>'; },
+    "recien": function () { return linea(70) + pto(56) + '<path class="mv pun" d="M10 46h34"/><path class="mv" d="M56 14v18M50 26l6 8 6-8"/>'; },
     /* ----------------------------------- quién hace, quién recibe */
     "el-que-hace": function () { return g(20, 58) + fl(36, 44, 60, 44) + caja(66, 34); },
     "lo-que-recibe": function () { return g(20, 58, "otro") + fl(36, 44, 60, 44) + caja(64, 33, "tr"); },

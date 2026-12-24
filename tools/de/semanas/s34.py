@@ -167,7 +167,7 @@ WEEK = {
                     ["Sie will in Wien studieren, sie lernt *deshalb* Deutsch.", "Quiere estudiar en Viena, así que estudia alemán."],
                 ],
                 "warn": "*denn* y *weil* significan casi lo mismo, pero el orden no: *denn er ist krank* / *weil er krank ist*. Y *aber* no cuenta, *trotzdem* sí: *…, aber er kommt trotzdem* / *…, trotzdem kommt er*.",
-                "tip": "Prueba rápida: ¿podés mover la palabra al medio de la oración (*Er bleibt deshalb zu Hause*)? Entonces es un adverbio y el verbo va detrás de ella cuando la ponés primero.",
+                "tip": "Prueba rápida: ¿podés mover la palabra al medio de la oración (*Er bleibt deshalb zu Hause*)? Entonces es un adverbio y el verbo va detrás de ella cuando la ponés primero. La única que se escapa es *aber*: también va al medio (*Er kommt aber nicht*), y adelante no mueve nada (*aber er kommt nicht*).",
                 "q": [
                     q("¿Cuál es correcta?", "…, denn er ist krank.", ["…, denn er ist krank.", "…, denn ist er krank.", "…, denn er krank ist."],
                       why="*denn* no ocupa lugar: sigue una oración común, *er ist krank*. Con *weil*, sí, *ist* al final."),

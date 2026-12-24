@@ -52,7 +52,7 @@ WEEK = {
                     ["Häufig *wird behauptet*, dass Zweisprachigkeit Kinder überfordert.", "A menudo se afirma que el bilingüismo sobreexige a los chicos."],
                     ["Im Folgenden *werden* die wichtigsten Ergebnisse *dargestellt*.", "A continuación se presentan los resultados más importantes."],
                 ],
-                "warn": "En castellano, el «se» impersonal no concuerda siempre con nada. En alemán, si hay un sujeto en plural, el verbo va en plural: *Im Folgenden **werden** die Ergebnisse dargestellt* (no *wird*).",
+                "warn": "Concuerda igual que «se presenta**n** los resultados»: si el sujeto está en plural, el verbo va en plural: *Im Folgenden **werden** die Ergebnisse dargestellt* (no *wird*).",
                 "tip": "*man* no está prohibido (*Man kann feststellen, dass …*), pero un texto lleno de *man* suena a redacción escolar. Alterná con la pasiva y con *sich lassen*.",
                 "q": [
                     q("Completá: *___ wird angenommen, dass die Zahl steigt.*", "Es", ["Es", "Man", "Das"],
