@@ -10,7 +10,7 @@ TIPS = {
     "fare": "Irregular: *faccio, fai, fa, facciamo, fate, fanno*; participio *fatto*. Sirve para mil cosas: *fare colazione* (desayunar), *fare la spesa*, *fa freddo*.",
     "andare": "Irregular: *vado, vai, va, andiamo, andate, vanno*. Pide *a* con ciudades y verbos (*vado a Roma*, *vado a mangiare*) e *in* con países y lugares (*in Italia*, *in banca*).",
     "volere": "Irregular: *voglio, vuoi, vuole, vogliamo, volete, vogliono*. Va directo con infinitivo, sin preposición: *voglio mangiare*. Para pedir con cortesía: *vorrei un caffè*.",
-    "mangiare": "La *i* solo marca el sonido «ch»: en *tu mangi* y *noi mangiamo* no se duplica. Pasado (semana 11): *ho mangiato*, con *avere*.",
+    "mangiare": "La *i* solo ablanda la *g*, como en «jeans»: en *tu mangi* y *noi mangiamo* no se duplica. Pasado (semana 11): *ho mangiato*, con *avere*.",
     "prendere": "Es el verbo de pedir en el bar o tomar transporte: *prendo un caffè*, *prendo il treno*. Participio irregular: *preso* (*ho preso*, pasado de la semana 11).",
     "macchina": "Es la palabra común para «auto»; *auto* existe pero suena más formal. Femenina: *la macchina*, plural *le macchine* (la *h* mantiene el sonido «k»).",
     "bello": "Antes de un sustantivo cambia como el artículo: *bel ragazzo*, *bello zaino*, *bell'uomo*, *bei libri*, *begli occhi*. Después del verbo, normal: *è bello*.",

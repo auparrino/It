@@ -50,16 +50,7 @@
         ],
         "Insegnare a valutare le notizie scientifiche"
       ],
-      [
-        "Secondo l'autore, come nasce spesso una notizia scientifica esagerata?",
-        [
-          "Da ricercatori che inventano i dati",
-          "Da siti che copiano notizie straniere",
-          "Da una serie di semplificazioni di uno studio vero",
-          "Da lettori che non leggono gli articoli"
-        ],
-        "Da una serie di semplificazioni di uno studio vero"
-      ],
+      ["Perché conviene aspettare prima di credere a uno studio?", ["Perché le riviste serie pubblicano sempre tardi", "Perché i giornalisti prima correggono gli errori", "Perché servono altri studi che lo confermino", "Perché l'azienda che paga deve approvarlo"], "Perché servono altri studi che lo confermino"],
       [
         "Perché uno studio sui topi non basta, secondo il testo?",
         [

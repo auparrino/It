@@ -46,7 +46,7 @@
         ["Plinio il Vecchio torna a casa.", "falso"],
         ["Plinio il Giovane ha un fratello.", "non si dice"]
       ],
-      hunt: { label: "Tocá las formas de essere y avere (è, ha, hanno, abbiamo)", targets: ["è", "ha", "hanno", "abbiamo"] } },
+      hunt: { label: "Tocá las formas de essere y avere", targets: ["è", "ha", "hanno", "abbiamo"] } },
 
     { id: "i-02", series: "idee", week: 2, level: "A1", emoji: "💰", title: "I banchieri di Firenze",
       tema: "historia", grammar: "sustantivos: género y plural",
@@ -83,7 +83,7 @@
       questions: [
         ["¿Por qué Dante no vuelve a Florencia?", ["porque ganan sus enemigos y lo condenan", "porque prefiere Roma", "porque el papa lo nombra obispo"], "porque ganan sus enemigos y lo condenan"],
         ["¿Qué escribe Dante en el exilio?", ["la Comedia", "una historia de Roma", "las leyes de Verona"], "la Comedia"],
-        ["¿Dónde están hoy los huesos de Dante?", ["en Ravena", "en Florencia", "en Roma"], "en Ravena"]
+        ["¿Dónde está Dante cuando ganan sus enemigos?", ["en Roma, con el papa", "en Florencia, en su casa", "en Ravena, con un amigo"], "en Roma, con el papa"]
       ],
       vf: [
         ["Dante è con i Neri.", "falso"],
@@ -126,7 +126,7 @@
                premia: "premia", punisce: "castiga", morte: "muerte", certa: "segura", conta: "cuenta, importa", crudele: "cruel", tortura: "tortura", "verità": "verdad", giusta: "justa", innocente: "inocente",
                viaggia: "viaja", commento: "comentario", granducato: "gran ducado", abolisce: "suprime", capitale: "capital", ventisei: "veintiséis" },
       questions: [
-        ["Según Beccaria, ¿por qué la tortura no sirve?", ["porque el fuerte calla y el débil confiesa aunque sea inocente", "porque es cara", "porque la prohíbe el papa"], "porque el fuerte calla y el débil confiesa aunque sea inocente"],
+        ["¿Quién comenta el libro de Beccaria en Francia?", ["Voltaire", "Rousseau", "Montesquieu"], "Voltaire"],
         ["¿Qué importa más para Beccaria?", ["que la pena sea segura", "que la pena sea cruel", "que la pena sea pública"], "que la pena sea segura"],
         ["¿Qué hace Toscana en 1786?", ["suprime la pena de muerte", "prohíbe el libro", "encarcela a Beccaria"], "suprime la pena de muerte"]
       ],
@@ -150,7 +150,7 @@
       questions: [
         ["¿Qué ve Galileo con el telescopio?", ["montañas en la Luna y cuatro lunas de Júpiter", "un planeta nuevo", "la Tierra inmóvil"], "montañas en la Luna y cuatro lunas de Júpiter"],
         ["¿Qué dice Galileo ante el tribunal?", ["que Copérnico se equivoca", "que la Iglesia se equivoca", "nada"], "que Copérnico se equivoca"],
-        ["¿Qué pasa con la frase «Eppur si muove»?", ["no está en los documentos del proceso", "la grita ante los jueces", "está en su último libro"], "no está en los documentos del proceso"]
+        ["¿Cuándo reconoce la Iglesia sus errores con Galileo?", ["en 1992", "en 1642", "en 1633"], "en 1992"]
       ],
       vf: [
         ["Dopo il processo Galileo vive ad Arcetri.", "vero"],
@@ -234,7 +234,7 @@
                cittadini: "ciudadanos", ricche: "ricas", latino: "latín", senato: "senado", veto: "veto (en latín: «prohíbo»)" },
       questions: [
         ["¿Qué hacen los romanos con el rey?", ["lo echan", "lo eligen cónsul", "lo mandan al senado"], "lo echan"],
-        ["¿Por qué hay dos cónsules?", ["para que nadie tenga todo el poder", "porque Roma tiene dos ríos", "porque uno es rico y el otro pobre"], "para que nadie tenga todo el poder"],
+        ["¿De dónde viene la palabra «república»?", ["del latín: la cosa de todos", "del griego: la ciudad libre", "del nombre del primer rey"], "del latín: la cosa de todos"],
         ["¿Qué pueden hacer los tribunos?", ["prohibir una decisión", "elegir al rey", "escribir todas las leyes"], "prohibir una decisión"]
       ],
       vf: [
@@ -242,7 +242,7 @@
         ["Il senato è fatto di uomini poveri.", "falso"],
         ["I tribuni sono dieci.", "non si dice"]
       ],
-      hunt: { label: "Tocá los pronombres de objeto directo (lo, li)", targets: ["lo", "li"] } },
+      hunt: { label: "Tocá los pronombres de objeto directo", targets: ["lo", "li"] } },
 
     { id: "i-11", series: "idee", week: 11, level: "A2", emoji: "🧸", title: "La casa dei bambini",
       tema: "historia", grammar: "passato prossimo con avere y essere",
@@ -258,7 +258,7 @@
       questions: [
         ["¿Qué estudia primero Maria Montessori?", ["medicina", "derecho", "música"], "medicina"],
         ["¿Qué descubre con los chicos?", ["que aprenden con las manos", "que aprenden solo escuchando", "que no quieren aprender"], "que aprenden con las manos"],
-        ["¿Qué hacen las maestras de la Casa dei Bambini?", ["observan", "dan órdenes", "castigan"], "observan"]
+        ["¿Cuándo abre la primera Casa dei Bambini?", ["en 1907", "en 1896", "en 1952"], "en 1907"]
       ],
       vf: [
         ["La prima Casa dei Bambini è a Roma.", "vero"],
@@ -281,7 +281,7 @@
       questions: [
         ["¿A quién le habla el diario de Gramsci?", ["a los obreros de las fábricas", "a los soldados", "a los estudiantes de Roma"], "a los obreros de las fábricas"],
         ["Para Gramsci, ¿con qué se mantiene el poder?", ["con la fuerza y también con las ideas", "solo con la fuerza", "solo con el dinero"], "con la fuerza y también con las ideas"],
-        ["¿Qué escribe Gramsci en la cárcel?", ["miles de páginas y muchas cartas", "nada", "una novela"], "miles de páginas y muchas cartas"]
+        ["¿Qué piden los tres imperativos del diario?", ["estudiar, agitarse y organizarse", "trabajar, ahorrar y callar", "leer, votar y tener paciencia"], "estudiar, agitarse y organizarse"]
       ],
       vf: [
         ["Gramsci scrive in carcere.", "vero"],

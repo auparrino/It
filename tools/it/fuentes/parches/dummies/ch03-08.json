@@ -1375,7 +1375,7 @@
   "d06-005": {
    "consigna": "Conjugá el verbo entre paréntesis en presente.",
    "type": "conjugate",
-   "stem": "Lei ___ (aspettare) un tassì.",
+   "stem": "Lei ___ (aspettare) un taxi.",
    "answer": "aspetta",
    "alt": [],
    "drop": false,

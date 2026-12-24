@@ -183,14 +183,14 @@
       "La voglia di sapere cosa succede agli altri"
      ],
      [
-      "Che cosa trova paradossale l'autore riguardo ai giovani partiti?",
+      "Che cosa rimprovera don Franco allo struscio di oggi?",
       [
-       "Non partecipano più allo struscio d'estate",
-       "Vorrebbero portare lo struscio in città",
-       "Difendono un rito che prima trovavano noioso",
-       "Preferiscono il lungomare alla piazza"
+       "Che comincia troppo tardi, dopo la messa",
+       "Che i giovani non salutano più nessuno",
+       "Che molti ci vanno soprattutto per fotografarsi",
+       "Che i bar tengono la musica troppo alta"
       ],
-      "Difendono un rito che prima trovavano noioso"
+      "Che molti ci vanno soprattutto per fotografarsi"
      ],
      [
       "Che cosa intende l'autore con «una storia su Instagram non sostituisce l'incontro, ma lo prolunga»?",
@@ -1018,14 +1018,14 @@
       "non dipende solo dalla pedonalizzazione"
      ],
      [
-      "Qual è stato, per l'autore, l'errore principale del Comune?",
+      "Com'è andata a bar, gelaterie e librerie?",
       [
-       "Non aver ascoltato le associazioni dei commercianti",
-       "Aver chiuso il centro durante l'inverno",
-       "Non aver pensato ai residenti che non guidano",
-       "Aver speso troppo denaro per le navette"
+       "Hanno chiuso quasi tutti in pochi mesi",
+       "Hanno guadagnato meno dei negozi storici",
+       "Sembra che ne abbiano approfittato",
+       "Hanno chiesto di riaprire le strade alle auto"
       ],
-      "Non aver pensato ai residenti che non guidano"
+      "Sembra che ne abbiano approfittato"
      ],
      [
       "Nel testo, «a denti stretti» significa…",
@@ -1401,14 +1401,14 @@
       "Un documentario moralista che la colpevolizzasse"
      ],
      [
-      "Perché, secondo la serie, la notizia falsa si è diffusa così in fretta?",
+      "Che cosa ammette oggi la giornalista che rilanciò la notizia?",
       [
-       "Perché l'aveva diffusa un politico molto noto",
-       "Perché i telegiornali nazionali l'avevano confermata",
-       "Perché sembrava banale e nessuno la controllava",
-       "Perché il sindaco non l'aveva mai smentita"
+       "Che il post l'aveva scritto proprio lei, per scherzo",
+       "Che il sindaco le aveva mentito",
+       "Che avrebbe voluto essere fermata da qualcuno",
+       "Che rifarebbe tutto allo stesso modo"
       ],
-      "Perché sembrava banale e nessuno la controllava"
+      "Che avrebbe voluto essere fermata da qualcuno"
      ],
      [
       "Quale personaggio sembra commuovere di più l'autrice?",
@@ -1818,14 +1818,14 @@
       "Come una carriera lineare fino a diventare socia"
      ],
      [
-      "Che cosa ha fatto scattare la decisione di Laura?",
+      "Come passa oggi i pomeriggi Laura?",
       [
-       "Un litigio violento con il suo capo",
-       "Aver perso un momento importante in famiglia",
-       "Un esaurimento dovuto allo stress",
-       "La proposta di un'amica di aprire un'azienda agricola"
+       "Munge le capre insieme ai suoi soci",
+       "Fa le consegne ai ristoranti della zona",
+       "Prepara i formaggi in laboratorio",
+       "Segue ancora le cause dei vecchi clienti"
       ],
-      "Aver perso un momento importante in famiglia"
+      "Fa le consegne ai ristoranti della zona"
      ],
      [
       "Come hanno reagito all'inizio i genitori di Laura?",
@@ -2264,14 +2264,14 @@
       "Sembra intuire subito il motivo della visita"
      ],
      [
-      "Che cosa scopre il narratore sul «mare» del nonno?",
+      "Che fine ha fatto la casa dei Mancuso?",
       [
-       "Era un lago vicino al paese",
-       "Era un'invenzione della madre",
-       "Erano luci lontane nella pianura",
-       "Si vedeva davvero dalla cucina"
+       "È stata venduta a Nunziata",
+       "È diventata il bar del paese",
+       "È crollata dopo un terremoto",
+       "È rimasta chiusa, con la porta verde"
       ],
-      "Erano luci lontane nella pianura"
+      "È crollata dopo un terremoto"
      ],
      [
       "Quale ipotesi fa il narratore sul mancato ritorno del nonno?",
@@ -2649,14 +2649,14 @@
       "Scegliere tra sicurezza a casa e carriera altrove"
      ],
      [
-      "Come è cambiato nel tempo il punto di vista di Anna?",
+      "Come vedeva Anna la carriera, vent'anni fa?",
       [
-       "Oggi è più favorevole alla carriera",
-       "Oggi è più prudente di un tempo",
-       "Non ha mai cambiato idea sul tema",
-       "Oggi pensa che partire sia sempre un errore"
+       "Come un rischio da evitare",
+       "Come una scala da salire in fretta",
+       "Come un dovere verso i genitori",
+       "Come una cosa meno importante dell'amore"
       ],
-      "Oggi è più prudente di un tempo"
+      "Come una scala da salire in fretta"
      ],
      [
       "Perché Anna consiglia di fare domande all'azienda?",
@@ -2679,14 +2679,14 @@
       "Esprime un rimpianto suo, non un criterio"
      ],
      [
-      "Qual è il messaggio finale della rubrica?",
+      "Che cosa pensa Anna del contratto di due anni?",
       [
-       "Conta decidere con consapevolezza, non per paura",
-       "È sempre meglio partire da giovani",
-       "È sempre meglio restare vicino alla propria famiglia",
-       "Bisogna seguire il parere dei genitori"
+       "Che non è né una condanna né una garanzia",
+       "Che vale più di un posto fisso a Bari",
+       "Che Giorgia dovrebbe rifiutarlo subito",
+       "Che nasconde quasi certamente una truffa"
       ],
-      "Conta decidere con consapevolezza, non per paura"
+      "Che non è né una condanna né una garanzia"
      ]
     ],
     "vf": [
@@ -3161,7 +3161,7 @@
      ]
     ],
     "hunt": {
-     "label": "Tocá los pronombres relativos cui, il quale / la quale y chi",
+     "label": "Tocá los pronombres relativos, menos che",
      "targets": [
       "cui",
       "quale",
@@ -4998,14 +4998,14 @@
       "Il paese si svuotava e rischiava di perdere i servizi"
      ],
      [
-      "Da quale osservazione è nata l'idea della sindaca?",
+      "Come sono state date le case ai nuovi abitanti?",
       [
-       "I proprietari all'estero volevano vendere subito",
-       "Gli anziani del paese chiedevano più compagnia",
-       "Molte case erano vuote mentre i giovani cercavano casa",
-       "La Regione offriva fondi per ristrutturare"
+       "Vendute a un euro, senza nessuna condizione",
+       "Regalate alle famiglie con figli piccoli",
+       "In affitto a poco, con l'impegno di ristrutturarle",
+       "Prestate soltanto per i mesi invernali"
       ],
-      "Molte case erano vuote mentre i giovani cercavano casa"
+      "In affitto a poco, con l'impegno di ristrutturarle"
      ],
      [
       "Che cosa pensa la sindaca degli anziani che si opponevano?",
@@ -5933,14 +5933,14 @@
       "Una stufetta elettrica lasciata accesa"
      ],
      [
-      "Che cosa vuole sottolineare Loredana?",
+      "Che cosa ricorda soprattutto l'infermiere?",
       [
-       "Che i soccorsi sono arrivati troppo tardi",
-       "Che l'emergenza ha fatto nascere una solidarietà insolita",
-       "Che l'anziano non dovrebbe vivere da solo",
-       "Che nel palazzo tutti si conoscono bene da anni"
+       "Le urla della gente in strada",
+       "Il buio che c'era nel corridoio",
+       "Il freddo di quella notte",
+       "Il rumore dei vetri rotti"
       ],
-      "Che l'emergenza ha fatto nascere una solidarietà insolita"
+      "Il buio che c'era nel corridoio"
      ]
     ],
     "vf": [
@@ -6419,14 +6419,14 @@
       "Analizzare il burocratese: cause, costi, rimedi"
      ],
      [
-      "Perché, secondo Calvino, si usa l'antilingua?",
+      "Che cosa mostra l'avviso appeso nell'atrio?",
       [
-       "Perché la legge obbliga a usare certe formule",
-       "Per farsi capire meglio dai cittadini stranieri",
-       "Perché i brigadieri non conoscono l'italiano",
-       "Per paura delle parole concrete, che sembrano meno serie"
+       "Che gli uffici pubblici chiudono sempre il pomeriggio",
+       "Che i cittadini non leggono mai gli avvisi",
+       "Che una frase breve perde sempre informazioni",
+       "Che si può dire la stessa cosa con molte meno parole"
       ],
-      "Per paura delle parole concrete, che sembrano meno serie"
+      "Che si può dire la stessa cosa con molte meno parole"
      ],
      [
       "Che cosa intende l'autore quando dice che con il soggetto sparisce «la responsabilità»?",
@@ -6873,14 +6873,14 @@
       "Insegnare a valutare le notizie scientifiche"
      ],
      [
-      "Secondo l'autore, come nasce spesso una notizia scientifica esagerata?",
+      "Perché conviene aspettare prima di credere a uno studio?",
       [
-       "Da ricercatori che inventano i dati",
-       "Da siti che copiano notizie straniere",
-       "Da una serie di semplificazioni di uno studio vero",
-       "Da lettori che non leggono gli articoli"
+       "Perché le riviste serie pubblicano sempre tardi",
+       "Perché i giornalisti prima correggono gli errori",
+       "Perché servono altri studi che lo confermino",
+       "Perché l'azienda che paga deve approvarlo"
       ],
-      "Da una serie di semplificazioni di uno studio vero"
+      "Perché servono altri studi che lo confermino"
      ],
      [
       "Perché uno studio sui topi non basta, secondo il testo?",
@@ -7324,14 +7324,14 @@
       "Raccontare dall'interno il lavoro e il senso del laboratorio"
      ],
      [
-      "Perché i laboratori si trovano sotto la montagna?",
+      "Perché tante università lavorano insieme nei laboratori?",
       [
-       "Per proteggere gli strumenti dai terremoti",
-       "Perché lo spazio in superficie era troppo costoso",
-       "Perché la roccia ferma quasi tutti i raggi cosmici",
-       "Per non disturbare il traffico dell'autostrada"
+       "Perché lo impone una legge dell'Unione europea",
+       "Perché in Italia non ci sono abbastanza fisici",
+       "Perché gli esperimenti costano troppo per un solo paese",
+       "Perché ogni gruppo vuole controllare gli altri"
       ],
-      "Perché la roccia ferma quasi tutti i raggi cosmici"
+      "Perché gli esperimenti costano troppo per un solo paese"
      ],
      [
       "L'episodio del rame scartato serve a mostrare…",
@@ -8218,14 +8218,14 @@
       "Perché si usano tanti diminutivi e come scegliere il suffisso"
      ],
      [
-      "Secondo la professoressa, chi al bar chiede «un caffettino»…",
+      "Secondo la professoressa, come si sceglie tra «gattino» e «gattetto»?",
       [
-       "vuole una tazza più piccola del solito",
-       "sta chiedendo con cortesia",
-       "preferisce un caffè più leggero",
-       "sta scherzando con il barista"
+       "Dipende da quanto è grande l'animale",
+       "Non c'è una regola: conta soprattutto l'uso",
+       "Con i nomi maschili va sempre -ino",
+       "Vanno bene tutti e due, a piacere"
       ],
-      "sta chiedendo con cortesia"
+      "Non c'è una regola: conta soprattutto l'uso"
      ],
      [
       "In quale caso il diminutivo può risultare offensivo?",
@@ -9228,7 +9228,7 @@
      ]
     ],
     "hunt": {
-     "label": "Tocá los pronombres combinados o apostrofados que retoman un elemento dislocado (A Teresa, il dialetto, glielo…; il dialetto l'hanno…)",
+     "label": "Tocá los pronombres combinados o con apóstrofo que retoman lo que se dijo adelante",
      "targets": [
       "glielo",
       "l'ho",
@@ -10172,14 +10172,14 @@
       "Scegliere tra fedeltà alla lettera e fedeltà all'effetto"
      ],
      [
-      "Perché tradurre «esito» con «éxito» sarebbe grave nel caso di Levi?",
+      "Perché tradurre Calvino è «come camminare su un filo»?",
       [
-       "Perché Levi odiava le parole di origine spagnola",
-       "Perché l'editore italiano non accetterebbe mai quella scelta",
-       "Perché attribuirebbe al testo un ottimismo che non ha",
-       "Perché «éxito» in spagnolo è una parola rara"
+       "Perché le sue frasi sono lunghissime e difficili",
+       "Perché i suoi libri non hanno una vera trama",
+       "Perché una parola troppo pesante rompe l'incanto",
+       "Perché usa molte parole del dialetto ligure"
       ],
-      "Perché attribuirebbe al testo un ottimismo che non ha"
+      "Perché una parola troppo pesante rompe l'incanto"
      ],
      [
       "Nell'ultimo paragrafo, qual è l'atteggiamento dell'autrice verso i falsi amici?",

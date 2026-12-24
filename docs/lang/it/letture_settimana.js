@@ -70,7 +70,7 @@
       questions: [
         ["¿Cómo es Marta?", ["alta, flaca y seria", "baja y alegre", "rubia y de pelo corto", "desordenada"], "alta, flaca y seria"],
         ["¿Qué tiene Elisa?", ["una bici roja", "un auto nuevo", "zapatos negros", "vestidos elegantes"], "una bici roja"],
-        ["¿Qué tienen en común?", ["son buenas amigas y aman la pizza", "el mismo pelo largo y los ojos verdes", "la misma ropa", "nada"], "son buenas amigas y aman la pizza"]
+        ["¿Quién tiene un auto nuevo?", ["Marta", "Elisa", "las dos", "ninguna de las dos"], "Marta"]
       ],
       vf: [["Marta ha i capelli biondi.", "falso"], ["Elisa ha una bici rossa.", "vero"], ["Marta ed Elisa abitano insieme.", "non si dice"]],
       hunt: { label: "Tocá los adjetivos de color", targets: ["neri", "verdi", "biondi", "nere", "colorate", "rossa"] } },
@@ -134,7 +134,7 @@
                porto: "puerto", solito: "habitual (di solito = por lo general)", soprattutto: "sobre todo", sarde: "sardinas",
                circa: "más o menos", felice: "feliz" },
       questions: [
-        ["¿Quién es la persona especial en su cocina?", ["su abuela", "su madre", "un cliente", "su jefe"], "su abuela"],
+        ["¿A qué hora llega Luca al restaurante?", ["a las ocho", "a las once", "a las cinco", "a las diez"], "a las ocho"],
         ["¿Dónde trabaja?", ["en un restaurante cerca del puerto", "en un hotel de lujo, frente a la playa", "en la radio", "en Milán"], "en un restaurante cerca del puerto"],
         ["¿Por qué hace este trabajo?", ["ama el mar y a la gente", "gana mucho", "no tiene otra opción de trabajo", "por su padre"], "ama el mar y a la gente"]
       ],
@@ -156,12 +156,12 @@
                fioraio: "florista", orchidea: "orquídea", pacco: "paquete", sorride: "sonríe",
                bene: "bien (vi voglio bene = los quiero)", abbracciano: "abrazan", forte: "fuerte" },
       questions: [
-        ["¿Por qué no le regalan un libro?", ["ya tiene muchos y no los lee", "no le gusta leer novelas largas", "son caros", "no hay librería"], "ya tiene muchos y no los lee"],
+        ["¿Dónde quieren poner la planta?", ["en el balcón", "en la cocina", "en el jardín", "en la entrada"], "en el balcón"],
         ["¿Qué le regalan al final?", ["una orquídea blanca", "un libro", "una torta de chocolate", "un viaje"], "una orquídea blanca"],
-        ["¿Qué hace la abuela?", ["sonríe y les dice que los quiere", "llora", "se enoja", "no abre el paquete hasta la noche"], "sonríe y les dice que los quiere"]
+        ["¿Qué hace la abuela?", ["sonríe y les cuenta cuánto los quiere", "llora", "se enoja", "no abre el paquete hasta la noche"], "sonríe y les cuenta cuánto los quiere"]
       ],
       vf: [["La nonna ha già molti libri.", "vero"], ["I nipoti regalano un libro alla nonna.", "falso"], ["L'orchidea costa molto.", "non si dice"]],
-      hunt: { label: "Tocá los pronombres de objeto (le, la, li, gli, mi, vi)", targets: ["le", "la", "li", "gli", "mi", "vi"], skip: ["la festa", "la nonna"] } },
+      hunt: { label: "Tocá los pronombres de objeto", targets: ["le", "la", "li", "gli", "mi", "vi"], skip: ["la festa", "la nonna"] } },
 
     { id: "w-14", week: 14, n: 8, level: "A2", emoji: "🍕", title: "Gusti di famiglia",
       grammar: "piacere e verbi simili",
@@ -179,7 +179,7 @@
       questions: [
         ["¿Qué no le gusta al papá?", ["las películas románticas", "el fútbol", "la montaña", "la música"], "las películas románticas"],
         ["¿Qué le gusta a Tommaso?", ["los videojuegos", "bailar", "los libros de aventuras", "la montaña"], "los videojuegos"],
-        ["¿Qué extraña Tommaso en la playa?", ["su computadora", "a su mamá", "la pizza", "la montaña"], "su computadora"]
+        ["¿Qué hizo Tommaso en el mar?", ["jugó con el teléfono", "nadó todo el día", "leyó un libro policial", "bailó con la hermana"], "jugó con el teléfono"]
       ],
       vf: [["Al papà piace il calcio.", "vero"], ["A Tommaso piace andare al mare.", "falso"], ["La mamma va in montagna ogni settimana.", "non si dice"]],
       hunt: { label: "Tocá las formas de piacere y mancare", targets: ["piace", "piacciono", "piaciuta", "manca"] } },
@@ -200,11 +200,11 @@
                divano: "sillón", raccontati: "contado (se contaron)", accorto: "dado cuenta" },
       questions: [
         ["¿Por qué se despertó tarde?", ["no oyó el despertador", "estaba enfermo", "era domingo", "se quedó sin luz toda la noche"], "no oyó el despertador"],
-        ["¿Qué tenía de raro?", ["dos medias distintas", "dos zapatos distintos", "la camisa al revés", "no tenía zapatos"], "dos medias distintas"],
+        ["¿Qué buscaba Giorgio y no encontraba?", ["el paraguas", "las llaves", "los zapatos", "la corbata"], "el paraguas"],
         ["¿Cómo terminó el día?", ["contándose el día con su mujer", "enojado", "en la oficina, trabajando hasta tarde", "sin cenar"], "contándose el día con su mujer"]
       ],
       vf: [["Giorgio si è svegliato tardi.", "vero"], ["Giorgio aveva due calzini uguali.", "falso"], ["Giorgio è arrivato in ufficio in ritardo.", "non si dice"]],
-      hunt: { label: "Tocá los auxiliares de los reflexivos (è, sono)", targets: ["è", "sono"] } },
+      hunt: { label: "Tocá los auxiliares de los reflexivos", targets: ["è", "sono"] } },
 
     { id: "w-17", week: 17, n: 10, level: "A2", emoji: "📦", title: "Il trasloco",
       grammar: "dimostrativi, possessivi, indefiniti",
@@ -222,10 +222,10 @@
       questions: [
         ["¿Qué hay en la caja de Elena?", ["sus libros", "zapatos", "platos", "ropa"], "sus libros"],
         ["¿Qué lleva Anna?", ["el espejo viejo de la abuela", "las sillas", "una caja de libros y los platos", "nada"], "el espejo viejo de la abuela"],
-        ["¿De qué se queja Marco al final?", ["de las escaleras", "del departamento", "de los amigos", "del precio"], "de las escaleras"]
+        ["¿Qué lleva Luca?", ["las sillas", "el espejo", "los libros", "los zapatos"], "las sillas"]
       ],
       vf: [["Nella scatola di Elena ci sono i libri.", "vero"], ["Luca porta lo specchio della nonna.", "falso"], ["Il nuovo appartamento è al quinto piano.", "non si dice"]],
-      hunt: { label: "Tocá los demostrativos (questa, quella, quel…)", targets: ["questa", "quella", "quel", "questo", "quelle"] } },
+      hunt: { label: "Tocá los demostrativos", targets: ["questa", "quella", "quel", "questo", "quelle"] } },
 
     { id: "w-23", week: 23, n: 11, level: "B1", emoji: "⚖️", title: "Bologna o Milano?",
       grammar: "comparativi e superlativi",
@@ -244,10 +244,10 @@
       questions: [
         ["¿Qué ciudad es más cara?", ["Milán", "Bolonia", "las dos igual", "ninguna"], "Milán"],
         ["¿Qué ofrece Milán?", ["un sueldo más alto", "mejor comida", "más tranquilidad", "casas más baratas y grandes"], "un sueldo más alto"],
-        ["¿Qué decide Francesca?", ["vivir en Bolonia y trabajar dos días en Milán", "vivir en Milán", "quedarse en Bolonia y dejar el trabajo de Milán", "irse al exterior"], "vivir en Bolonia y trabajar dos días en Milán"]
+        ["¿Cuánto tarda el tren entre las dos ciudades?", ["una hora", "dos horas", "media hora", "tres horas"], "una hora"]
       ],
       vf: [["Milano è più cara di Bologna.", "vero"], ["Francesca sceglie di vivere a Milano.", "falso"], ["Francesca ha un fidanzato a Bologna.", "non si dice"]],
-      hunt: { label: "Tocá las formas de comparación (più, meno, migliore…)", targets: ["più", "meno", "migliore", "buonissimi", "quanto"] } },
+      hunt: { label: "Tocá las formas de comparación", targets: ["più", "meno", "migliore", "buonissimi", "quanto"] } },
 
     { id: "w-27", week: 27, n: 12, level: "B1", emoji: "💼", title: "Il primo mese di Chiara",
       grammar: "avverbi",
@@ -266,7 +266,7 @@
                sognava: "soñaba", imparo: "aprendo" },
       questions: [
         ["Da quanto tempo Chiara lavora nella casa editrice?", ["da appena un mese", "da un anno", "da una settimana", "da tre mesi"], "da appena un mese"],
-        ["Che cosa faceva Chiara all'inizio?", ["ascoltava e prendeva appunti", "parlava molto con tutti i colleghi", "arrivava tardi quasi ogni mattina", "discuteva di ogni cosa con il capo"], "ascoltava e prendeva appunti"],
+        ["Che cosa ha fatto Chiara ieri?", ["ha letto tre manoscritti", "ha discusso con il capo", "ha scritto un libro", "è arrivata in ritardo"], "ha letto tre manoscritti"],
         ["Che cosa si capisce dell'atteggiamento di Chiara verso il lavoro?", ["è stanca, ma motivata e contenta", "vuole cambiare lavoro al più presto", "non le interessa imparare cose nuove", "pensa che il lavoro sia troppo facile"], "è stanca, ma motivata e contenta"]
       ],
       vf: [["Chiara lavora in una casa editrice.", "vero"], ["All'inizio Chiara parlava molto.", "falso"], ["Chiara guadagna bene.", "non si dice"]],
@@ -308,11 +308,11 @@
                immaginava: "imaginaba" },
       questions: [
         ["Dove ha trovato la lettera Laura?", ["in soffitta", "in un libro", "nella posta", "in cucina"], "in soffitta"],
-        ["Che cosa temeva il nonno?", ["che il padre di lei lo proibisse", "di non trovare un lavoro", "che la lettera andasse persa", "che Maria avesse un altro uomo"], "che il padre di lei lo proibisse"],
+        ["Che cosa promette il nonno nella lettera?", ["di sposarla entro un anno", "di tornare ogni estate", "di parlare con suo padre", "di scriverle tutti i giorni"], "di sposarla entro un anno"],
         ["Perché Laura piange leggendo la lettera?", ["capisce quanto hanno lottato i nonni", "la lettera racconta una separazione", "la nonna non ha mai risposto al nonno", "il nonno non ha mantenuto la promessa"], "capisce quanto hanno lottato i nonni"]
       ],
       vf: [["Il nonno ha scritto la lettera nel 1962.", "vero"], ["I nonni si sono sposati nel 1962.", "falso"], ["La nonna ha risposto subito alla lettera.", "non si dice"]],
-      hunt: { label: "Tocá los congiuntivi (rispondessi, avesse, abbia, aspetti, fosse)", targets: ["rispondessi", "avesse", "abbia", "aspetti", "fosse"] } },
+      hunt: { label: "Tocá los congiuntivi", targets: ["rispondessi", "avesse", "abbia", "aspetti", "fosse"] } },
 
     { id: "w-35", week: 35, n: 15, level: "B2", emoji: "🧀", title: "Com'è fatto il parmigiano",
       grammar: "la voce passiva",
@@ -354,7 +354,7 @@
                sbagliare: "equivocarse", correggersi: "corregirse", fissarsi: "ponerse", obiettivi: "objetivos",
                festeggiare: "festejar", motivazione: "motivación" },
       questions: [
-        ["Che cosa è più utile, secondo il testo?", ["studiare venti minuti al giorno", "studiare tre ore ogni domenica", "non studiare affatto", "leggere molto senza capire tutto"], "studiare venti minuti al giorno"],
+        ["Che cosa conviene fare dopo aver letto un testo?", ["riassumerlo con parole proprie", "copiarlo due volte a mano", "impararlo a memoria", "tradurlo parola per parola"], "riassumerlo con parole proprie"],
         ["Perché conviene ripassare prima di dormire?", ["il sonno aiuta a ricordare", "la sera si ha più tempo libero", "di sera si è più svegli", "è più divertente"], "il sonno aiuta a ricordare"],
         ["Che cosa pensa l'autore degli errori?", ["fanno parte dell'apprendimento", "bisogna evitarli a ogni costo", "sono sempre colpa dell'insegnante", "non hanno nessuna importanza"], "fanno parte dell'apprendimento"]
       ],
@@ -378,7 +378,7 @@
                addormentato: "dormido", furbacchione: "pícaro, vivo", caffettino: "cafecito" },
       questions: [
         ["Quali animali ha il signor Bruno?", ["un gattino e un cagnolino", "due cagnolini bianchi e neri", "un uccellino e un pesce rosso", "un gatto bianco molto grasso"], "un gattino e un cagnolino"],
-        ["Dove hanno trovato il gattino?", ["in uno scatolone", "al bar", "in giardino", "in strada"], "in uno scatolone"],
+        ["Come hanno festeggiato, alla fine?", ["con un caffè al bar", "con una passeggiata", "con un dolce in casa", "con un brindisi in cortile"], "con un caffè al bar"],
         ["Perché il signor Bruno chiama il gatto «furbacchione»?", ["si era trovato un posto comodo", "aveva mangiato il cibo del cane", "era scappato dalla finestra", "aveva spaventato tutti i passerotti"], "si era trovato un posto comodo"]
       ],
       vf: [["Il signor Bruno ha un gattino e un cagnolino.", "vero"], ["Il gattino si era perso in strada.", "falso"], ["Il signor Bruno vive al primo piano.", "non si dice"]],
@@ -423,7 +423,7 @@
                insidiose: "traicioneras", burro: "manteca (no el animal)", spalma: "se unta", largo: "ancho",
                durata: "duración", ormai: "a esta altura", somiglia: "se parece", pericolose: "peligrosas" },
       questions: [
-        ["Che cosa le ha chiesto il coinquilino?", ["di passargli il burro", "di passargli il pane", "di passargli il formaggio", "di passargli il sale"], "di passargli il burro"],
+        ["Che cosa pensava Valeria che volesse dire «imbarazzata»?", ["incinta", "arrabbiata", "stanca", "malata"], "incinta"],
         ["Perché i colleghi hanno riso?", ["ha usato «largo» per «lungo»", "è arrivata tardi alla riunione", "ha parlato spagnolo con il capo", "ha sbagliato il nome del capo"], "ha usato «largo» per «lungo»"],
         ["Che cosa vuol dire Valeria con l'ultima frase?", ["che le somiglianze possono ingannare", "che l'italiano è una lingua facile", "che il dizionario non serve a niente", "che è meglio parlare poco e ascoltare"], "che le somiglianze possono ingannare"]
       ],
@@ -466,7 +466,7 @@
       questions: [
         ["¿Dónde trabaja Carla?", ["en una librería del centro", "en un diario", "en una escuela del barrio, como maestra", "en un bar"], "en una librería del centro"],
         ["¿A qué hora termina de trabajar?", ["a las siete", "a las nueve", "al mediodía", "a las ocho"], "a las siete"],
-        ["¿Por qué duerme poco?", ["lee hasta tarde", "trabaja de noche", "mira películas", "habla con la madre"], "lee hasta tarde"]
+        ["¿Qué hace Carla al mediodía?", ["come un sándwich con Marta", "vuelve a su casa a comer", "lee el diario en un bar", "llama por teléfono a la madre"], "come un sándwich con Marta"]
       ],
       vf: [["Carla lavora in una libreria.", "vero"], ["Carla va al lavoro in bicicletta.", "falso"], ["Marta è la sorella di Carla.", "non si dice"]],
       hunt: { label: "Tocá los verbos en presente de la tercera persona (abita, lavora…)", targets: ["abita", "lavora", "prende", "legge", "apre", "parla", "mangia", "ordina", "risponde", "finisce", "cucina", "guarda", "telefona", "dorme", "dice", "sono"] } },
@@ -490,7 +490,7 @@
         ["¿Qué hace el domingo?", ["almuerza con sus padres", "trabaja", "va al mercado con su hermana", "viaja a Suiza"], "almuerza con sus padres"]
       ],
       vf: [["Tommaso lavora in Svizzera.", "vero"], ["A Lugano Tommaso vive da solo.", "falso"], ["Marco lavora in banca con Tommaso.", "non si dice"]],
-      hunt: { label: "Tocá las preposiciones simples (a, in, da, con, per, tra)", targets: ["a", "in", "da", "con", "per", "tra"] } },
+      hunt: { label: "Tocá las preposiciones simples", targets: ["a", "in", "da", "con", "per", "tra"] } },
 
     { id: "w-11", week: 11, level: "A2", emoji: "🚤", title: "Un sabato a Venezia",
       grammar: "passato prossimo",
@@ -508,7 +508,7 @@
       questions: [
         ["¿De dónde salieron?", ["de Padua", "de Roma", "de Murano", "de Milán"], "de Padua"],
         ["¿Qué compró Anna?", ["una máscara para su hermana", "un vaso de vidrio de Murano", "sardinas", "un libro"], "una máscara para su hermana"],
-        ["¿Qué dice Luca al final?", ["gastaron mucho, pero fue un día perfecto", "fue un día aburrido", "quiere volver mañana a ver más museos y canales", "Venecia es fea"], "gastaron mucho, pero fue un día perfecto"]
+        ["¿Cómo fueron hasta Murano?", ["en vaporetto", "en góndola", "a pie", "en tren"], "en vaporetto"]
       ],
       vf: [["Anna e Luca sono partiti da Padova.", "vero"], ["Luca ha comprato una maschera.", "falso"], ["A Murano hanno comprato un vaso.", "non si dice"]],
       hunt: { label: "Tocá los participios con essere (andati, partiti…)", targets: ["andati", "partiti", "arrivati", "tornati", "stata"] } },
@@ -528,8 +528,8 @@
                divano: "sillón", occhiali: "anteojos", naso: "nariz", ridono: "se ríen", coperta: "manta" },
       questions: [
         ["¿Qué deben hacer antes de comer?", ["lavarse las manos", "vestirse", "ir al jardín", "mirar la tele"], "lavarse las manos"],
-        ["¿Qué hace Giacomo cuando la abuela lo llama?", ["se queja, pero se levanta", "sigue durmiendo", "se enoja y se va a su cuarto", "llora"], "se queja, pero se levanta"],
-        ["¿Quién se duerme primero?", ["la abuela", "Giacomo", "los nietos", "nadie"], "la abuela"]
+        ["¿Qué hace Giacomo cuando la abuela lo llama?", ["se queja y se levanta", "sigue durmiendo", "se enoja y se va a su cuarto", "llora"], "se queja y se levanta"],
+        ["¿Qué hacen los nietos cuando la abuela se duerme?", ["se ríen y la tapan", "la despiertan para cenar", "apagan la televisión", "se van al jardín"], "se ríen y la tapan"]
       ],
       vf: [["Per la nonna, i nipoti devono lavarsi le mani prima di mangiare.", "vero"], ["Giacomo si sveglia presto.", "falso"], ["La nonna guarda un film alla televisione.", "non si dice"]],
       hunt: { label: "Tocá los imperativos (lavatevi, sedetevi, alzati…)", targets: ["lavatevi", "sedetevi", "alzatevi", "alzati", "vestiti", "fai", "addormentate"] } },
@@ -553,7 +553,7 @@
         ["¿Qué lleva el narrador a la cena?", ["una botella de vino", "flores", "una torta", "nada"], "una botella de vino"]
       ],
       vf: [["Sara è di Bari.", "vero"], ["Il narratore ha incontrato Sara al bar.", "falso"], ["Sara ha cucinato il pesce.", "non si dice"]],
-      hunt: { label: "Tocá los pronombres de objeto (l', le, mi)", targets: ["l'ho", "le", "mi"] } },
+      hunt: { label: "Tocá los pronombres de objeto", targets: ["l'ho", "le", "mi"], neutral: ["me"] } },
 
     { id: "w-15", week: 15, level: "A2", emoji: "🌳", title: "L'estate dal nonno",
       grammar: "imperfetto e passato prossimo",
@@ -592,7 +592,7 @@
       questions: [
         ["¿Qué pasó en la parada?", ["perdió el colectivo", "era domingo", "llovía", "había paro"], "perdió el colectivo"],
         ["¿Qué no funcionaba en la oficina?", ["ni la computadora ni la impresora", "el ascensor ni el aire acondicionado", "la luz", "el teléfono"], "ni la computadora ni la impresora"],
-        ["¿Qué le faltaba a la noche?", ["las llaves", "la billetera", "el celular", "el colectivo"], "las llaves"]
+        ["¿Por qué no comió al mediodía?", ["no tenía plata", "no tenía tiempo", "no tenía hambre", "el bar estaba cerrado"], "no tenía plata"]
       ],
       vf: [["Stamattina il narratore non ha fatto colazione.", "vero"], ["A pranzo ha mangiato un panino.", "falso"], ["Il narratore ha chiamato un fabbro.", "non si dice"]],
       hunt: { label: "Tocá las palabras negativas (non, nessuno, niente, né…)", targets: ["non", "nessuno", "niente", "né", "neanche", "più", "mai"] } },
@@ -612,7 +612,7 @@
                soldi: "plata", sorride: "sonríe", esperienza: "experiencia", trovarti: "visitarte" },
       questions: [
         ["¿Adónde se va Giulia?", ["a Valencia, en España", "a Madrid", "a Roma", "a Londres"], "a Valencia, en España"],
-        ["¿Dónde trabajará al principio?", ["en un bar o en un hotel", "en una escuela", "en una oficina", "en la universidad, como profesora"], "en un bar o en un hotel"],
+        ["¿Con quién va a vivir Giulia?", ["con dos amigas", "con los padres", "con el novio", "sola"], "con dos amigas"],
         ["¿Qué harán los padres en Navidad?", ["la visitarán", "se quedarán en casa", "irán a la playa", "le mandarán plata"], "la visitarán"]
       ],
       vf: [["Giulia vivrà a Valencia.", "vero"], ["La madre chiede dove abiterà Giulia.", "vero"], ["Giulia ha già un lavoro in Spagna.", "falso"]],
@@ -632,7 +632,7 @@
                imparare: "aprender", guadagnare: "ganar (plata)", almeno: "al menos", libero: "libre", forse: "quizás" },
       questions: [
         ["¿Qué quiere hacer Marco?", ["abrir un restaurante frente al mar", "cambiar de banco", "irse a vivir con Paolo a Cerdeña", "aprender a nadar"], "abrir un restaurante frente al mar"],
-        ["¿Qué problema ve Paolo?", ["Marco no sabe cocinar", "Cerdeña es cara", "no hay pescado", "Marco es muy joven para eso"], "Marco no sabe cocinar"],
+        ["¿Qué haría Marco a la noche en su restaurante?", ["mirar el atardecer", "tocar la guitarra", "contar la plata", "lavar los platos"], "mirar el atardecer"],
         ["¿Cómo iría Paolo al restaurante?", ["solo como cliente", "como cocinero", "como socio", "no iría"], "solo como cliente"]
       ],
       vf: [["Marco lavora in banca.", "vero"], ["Marco vorrebbe un ristorante in montagna.", "falso"], ["Paolo sa cucinare molto bene.", "non si dice"]],
@@ -653,10 +653,10 @@
       questions: [
         ["¿Hace cuánto va a ese mercado?", ["diez años", "un año", "dos meses", "toda la vida"], "diez años"],
         ["¿Cuánto parmesano pide?", ["doscientos gramos", "un kilo", "cien gramos", "medio kilo"], "doscientos gramos"],
-        ["¿Por qué no le molesta la fila del pescado?", ["la gente charla", "es corta", "no compra pescado", "va con Lucia"], "la gente charla"]
+        ["¿De qué habla con Lucia?", ["del trabajo y de los hijos", "del precio del pescado", "de una receta nueva", "de un viaje a la playa"], "del trabajo y de los hijos"]
       ],
       vf: [["Il narratore va al mercato da dieci anni.", "vero"], ["Compra un chilo di parmigiano.", "falso"], ["Lucia vende il pesce al mercato.", "non si dice"]],
-      hunt: { label: "Tocá ci y ne", targets: ["ci", "ne", "c'è"] } },
+      hunt: { label: "Tocá las palabritas que reemplazan un lugar, una cantidad o «de eso»", targets: ["ci", "ne", "c'è"] } },
 
     { id: "w-22", week: 22, level: "B1", emoji: "📕", title: "Il libro prestato",
       grammar: "pronomi combinati",
@@ -672,12 +672,12 @@
                arrabbiato: "enojado", regalato: "regalado", scusato: "disculpado", riporto: "devuelvo",
                prometto: "prometo", biglietto: "notita", presti: "prestás" },
       questions: [
-        ["¿A quién le dio Giorgio el libro?", ["a su hermana", "a su madre", "a un amigo", "a la biblioteca"], "a su hermana"],
+        ["¿Cuándo vuelve el libro a su dueño?", ["el sábado", "al día siguiente", "a los dos meses", "nunca"], "el sábado"],
         ["¿Quién le regaló el libro al narrador?", ["su madre", "Giorgio", "su hermana", "un autor"], "su madre"],
         ["¿Qué pide la hermana al final?", ["que se lo preste otra vez", "otro libro de la misma autora", "perdón", "nada"], "que se lo preste otra vez"]
       ],
       vf: [["Giorgio ha dato il libro a sua sorella.", "vero"], ["Il libro è di Giorgio.", "falso"], ["La sorella di Giorgio fa la scrittrice.", "non si dice"]],
-      hunt: { label: "Tocá los pronombres combinados (me lo, te lo, glielo…)", targets: ["gliel'ho", "me", "te", "glielo", "lo", "l'ha"] } },
+      hunt: { label: "Tocá los pronombres combinados", targets: ["gliel'ho", "me", "te", "glielo", "lo", "l'ha"] } },
 
     { id: "w-24", week: 24, level: "B1", emoji: "🎂", title: "Il nuovo collega",
       grammar: "congiuntivo presente",
@@ -713,7 +713,7 @@
                basta: "alcanza con", sorrida: "sonrías", calma: "calma" },
       questions: [
         ["¿Cuándo tiene que llegar Elena?", ["diez minutos antes", "a la hora justa", "una hora antes", "tarde"], "diez minutos antes"],
-        ["¿Qué hacer si no sabe algo?", ["decir la verdad", "inventar", "cambiar de tema", "irse"], "decir la verdad"],
+        ["¿Cómo conviene que se vista Elena?", ["sencilla y elegante", "con ropa deportiva", "como el director", "con lo más caro"], "sencilla y elegante"],
         ["¿De qué tiene miedo Elena?", ["de que el director sea antipático", "de llegar tarde el primer día de trabajo", "de la ropa", "de su hermana"], "de que el director sea antipático"]
       ],
       vf: [["Elena ha un colloquio domani.", "vero"], ["La sorella le consiglia di arrivare in ritardo.", "falso"], ["Il colloquio è in una banca.", "non si dice"]],
@@ -733,7 +733,7 @@
                sognavo: "soñaba", quasi: "casi", sorriso: "sonrisa", chissà: "quién sabe" },
       questions: [
         ["¿Dónde empieza a trabajar?", ["en Turín", "en Roma", "en Milán", "en casa"], "en Turín"],
-        ["¿Quién revisó los papeles?", ["su madre", "el jefe", "un colega", "nadie"], "su madre"],
+        ["¿Qué cree que le va a pasar al principio?", ["va a cometer algún error", "va a llegar tarde", "va a querer renunciar", "va a extrañar a la madre"], "va a cometer algún error"],
         ["¿Qué espera de los colegas?", ["que sean amables", "que lo ayuden con plata", "que no estén", "que hablen inglés"], "que sean amables"]
       ],
       vf: [["Il nuovo lavoro è a Torino.", "vero"], ["La madre ha controllato i documenti una volta sola.", "falso"], ["Il capo è una donna.", "non si dice"]],
@@ -754,11 +754,11 @@
                febbre: "fiebre", guarito: "curado", almeno: "al menos" },
       questions: [
         ["Che cosa pensa Sara?", ["che Luca abbia perso il treno", "che Luca se ne sia dimenticato", "che Luca sia arrabbiato", "che Luca si sia addormentato"], "che Luca abbia perso il treno"],
-        ["Perché Luca non è andato al concerto?", ["perché aveva la febbre", "perché ha perso il treno", "perché se n'era dimenticato", "perché doveva lavorare"], "perché aveva la febbre"],
+        ["Che cosa dispiace a Luca, alla fine?", ["che il concerto sia finito senza di lui", "che gli amici siano andati via presto", "che il biglietto sia costato troppo", "che Sara non gli abbia risposto"], "che il concerto sia finito senza di lui"],
         ["Che cosa si capisce dalla frase di Paolo «È strano che non ci abbia scritto niente»?", ["che di solito Luca avvisa se non viene", "che Luca arriva sempre tardi ai concerti", "che il concerto era stato annullato ieri", "che Luca non ama Vasco Rossi"], "che di solito Luca avvisa se non viene"]
       ],
       vf: [["Luca non è andato al concerto.", "vero"], ["Luca ha perso il treno.", "falso"], ["Il concerto è finito a mezzanotte.", "non si dice"]],
-      hunt: { label: "Tocá los auxiliares del congiuntivo passato (abbia, sia, siate)", targets: ["abbia", "sia", "siate"] } },
+      hunt: { label: "Tocá los auxiliares del congiuntivo passato", targets: ["abbia", "sia", "siate"] } },
 
     { id: "w-30", week: 30, level: "B2", emoji: "🎹", title: "Il pianoforte",
       grammar: "congiuntivo imperfetto e trapassato",
@@ -774,7 +774,7 @@
                suonato: "tocado", orchestra: "orquesta", sogno: "sueño", rinunciato: "renunciado", riaperto: "vuelto a abrir" },
       questions: [
         ["Che cosa voleva Marta da piccola?", ["andare al mare la domenica", "studiare il pianoforte", "suonare in un'orchestra", "restare a casa con la madre"], "andare al mare la domenica"],
-        ["Che cosa ha scoperto Marta anni dopo?", ["che la madre aveva suonato da giovane", "che il padre era stato un musicista", "che la madre odiava il pianoforte", "che l'orchestra cercava una pianista"], "che la madre aveva suonato da giovane"],
+        ["Che cosa faceva Marta quando studiava il pianoforte?", ["fingeva che le piacesse", "litigava con la madre", "scriveva canzoni sul mare", "saltava le lezioni"], "fingeva che le piacesse"],
         ["Perché, secondo te, quella sera Marta riapre il pianoforte?", ["perché ha capito il sogno della madre", "perché aveva un concerto il giorno dopo", "perché voleva tornare al mare", "perché la madre gliel'aveva ordinato"], "perché ha capito il sogno della madre"]
       ],
       vf: [["Da piccola Marta amava il mare.", "vero"], ["Da piccola Marta amava suonare il pianoforte.", "falso"], ["La madre suonava il violino.", "non si dice"]],
@@ -795,10 +795,10 @@
       questions: [
         ["Perché Paolo ha perso il treno?", ["il taxi è arrivato tardi", "si è svegliato tardi", "c'era uno sciopero", "ha sbagliato stazione"], "il taxi è arrivato tardi"],
         ["Che cosa avrebbe potuto fare Paolo?", ["prendere la metro", "andare in macchina", "partire il giorno dopo", "telefonare prima"], "prendere la metro"],
-        ["Perché alla fine Paolo è tranquillo?", ["il cliente non è arrabbiato", "ha preso il treno successivo", "il cliente ha annullato tutto", "è arrivato in orario"], "il cliente non è arrabbiato"]
+        ["A che ora arriverà Paolo dal cliente?", ["a mezzogiorno", "alle dieci", "alle sette", "nel pomeriggio"], "a mezzogiorno"]
       ],
       vf: [["Paolo ha perso il treno delle sette.", "vero"], ["Il cliente si è arrabbiato.", "falso"], ["Paolo lavora a Roma.", "non si dice"]],
-      hunt: { label: "Tocá los auxiliares del condizionale passato (avrebbe, sarei…)", targets: ["avrebbe", "sarei", "avrei"] } },
+      hunt: { label: "Tocá los auxiliares del condizionale passato", targets: ["avrebbe", "sarei", "avrei"] } },
 
     { id: "w-33", week: 33, level: "B2", emoji: "🏛️", title: "Se fossi sindaco",
       grammar: "periodo ipotetico",
@@ -814,7 +814,7 @@
                chiuso: "cerrado", strade: "calles", fuori: "afuera" },
       questions: [
         ["Che cosa costruirebbe Luca?", ["un parco giochi in ogni quartiere", "una scuola nuova in ogni quartiere", "uno stadio vicino alla scuola", "una casa per ogni famiglia"], "un parco giochi in ogni quartiere"],
-        ["Che cosa cambierebbe Marco?", ["l'orario della scuola", "il traffico della città", "il numero delle case", "i giochi del parco"], "l'orario della scuola"],
+        ["A chi darebbe una casa Giulia?", ["a chi non ce l'ha", "ai suoi compagni", "alla maestra", "ai bambini del quartiere"], "a chi non ce l'ha"],
         ["Perché, secondo Giulia, chiudere le strade sarebbe stato utile?", ["oggi i bambini potrebbero giocare fuori", "le macchine andrebbero più piano in centro", "la scuola comincerebbe più tardi la mattina", "il sindaco sarebbe più contento"], "oggi i bambini potrebbero giocare fuori"]
       ],
       vf: [["Luca costruirebbe un parco giochi.", "vero"], ["Marco vorrebbe cominciare la scuola alle otto.", "falso"], ["La maestra è stata sindaca.", "non si dice"]],
@@ -839,7 +839,7 @@
         ["Perché il narratore dice che lì si sente a casa?", ["è un posto familiare e tranquillo", "ci lavora da molti anni ormai", "abita proprio sopra la libreria", "ci trova sempre libri molto economici"], "è un posto familiare e tranquillo"]
       ],
       vf: [["Il proprietario si chiama Ettore.", "vero"], ["La libreria vende solo libri nuovi.", "falso"], ["Ettore ha scritto un romanzo.", "non si dice"]],
-      hunt: { label: "Tocá los relativos (che, cui, quali)", targets: ["che", "cui", "quali"] } },
+      hunt: { label: "Tocá los relativos", targets: ["che", "cui", "quali"] } },
 
     { id: "w-36", week: 36, level: "B2", emoji: "🍝", title: "In Italia si fa così",
       grammar: "si passivante e si impersonale",
@@ -859,7 +859,7 @@
         ["Che cosa si capisce del pranzo della domenica?", ["è un momento lungo e importante", "è un pasto veloce e leggero", "si mangia sempre al ristorante", "si fa solo per le feste"], "è un momento lungo e importante"]
       ],
       vf: [["In Italia il cappuccino si beve la mattina.", "vero"], ["Al bar si ordina prima di pagare.", "falso"], ["In Italia si cena alle nove.", "non si dice"]],
-      hunt: { label: "Tocá el «si»", targets: ["si"] } },
+      hunt: { label: "Tocá la palabrita que deja la acción sin nombrar quién la hace", targets: ["si"] } },
 
     { id: "w-37", week: 37, level: "B2", emoji: "🌊", title: "La leggenda di Colapesce",
       grammar: "passato remoto",
@@ -877,7 +877,7 @@
       questions: [
         ["Perché chiamarono il ragazzo Colapesce?", ["nuotava come un pesce", "vendeva pesce al mercato", "era figlio di un pescatore", "aveva paura del mare"], "nuotava come un pesce"],
         ["Che cosa scoprì Cola in fondo al mare?", ["che una delle colonne era rotta", "un tesoro pieno di monete d'oro", "una città sommersa e deserta", "l'anello e la corona del re"], "che una delle colonne era rotta"],
-        ["Che cosa vuole spiegare la leggenda?", ["perché la Sicilia non affonda", "perché il re era crudele", "perché a Messina si pesca molto", "come è nato il mare"], "perché la Sicilia non affonda"]
+        ["Che cosa gettò il re per secondo?", ["una corona", "una coppa d'oro", "un anello", "una spada"], "una corona"]
       ],
       vf: [["Cola nuotava come un pesce.", "vero"], ["Cola non riuscì a riportare la coppa.", "falso"], ["Il re aveva tre figlie.", "non si dice"]],
       hunt: { label: "Tocá los verbos en passato remoto", targets: ["visse", "chiamarono", "volle", "gettò", "riportò", "ritrovò", "lanciò", "tuffò", "scoprì", "decise", "vide"] } },
@@ -900,7 +900,7 @@
         ["Perché Anna chiede di non dire niente dello stipendio?", ["non è ancora sicura di averlo", "vuole farne una sorpresa al marito", "il capo le ha chiesto il segreto", "teme l'invidia dei vecchi colleghi"], "non è ancora sicura di averlo"]
       ],
       vf: [["Anna ha trovato un lavoro a Milano.", "vero"], ["Il narratore è libero il sabato.", "falso"], ["Anna si trasferisce con il fidanzato.", "non si dice"]],
-      hunt: { label: "Tocá los auxiliares del condizionale passato en el discurso indirecto (sarebbe, avrebbe…)", targets: ["sarebbe", "avrebbe", "avrei"] } },
+      hunt: { label: "Tocá los auxiliares del condizionale passato en el discurso indirecto", targets: ["sarebbe", "avrebbe", "avrei"] } },
 
     { id: "w-39", week: 39, level: "B2", emoji: "🚢", title: "Il nonno emigrante",
       grammar: "ripasso: passato remoto, periodo ipotetico, congiuntivo",
@@ -958,11 +958,11 @@
                scappato: "escapado", vento: "viento", foglie: "hojas" },
       questions: [
         ["Che cosa sentiva la narratrice all'inizio?", ["le cicale e i cani lontano", "la musica di una festa", "il mare e le campane", "le macchine sulla strada vicina"], "le cicale e i cani lontano"],
-        ["Chi c'era in giardino?", ["un gatto nero", "un ladro", "il cane", "il vicino"], "un gatto nero"],
+        ["Che cosa mangiava il gatto?", ["il cibo del cane", "un topo", "gli avanzi della cena", "una cicala"], "il cibo del cane"],
         ["Perché la narratrice ride da sola?", ["si era spaventata per niente", "il gatto era buffo", "si ricordava una barzelletta", "il cane dormiva"], "si era spaventata per niente"]
       ],
       vf: [["La prima notte la narratrice non riusciva a dormire.", "vero"], ["In giardino c'era un ladro.", "falso"], ["Il cane dormiva in casa.", "non si dice"]],
-      hunt: { label: "Tocá los verbos de percepción (sentivo, vedevo, ho visto…)", targets: ["sentivo", "vedevo", "sentito", "visto", "guardato"] } },
+      hunt: { label: "Tocá los verbos de percepción", targets: ["sentivo", "vedevo", "sentito", "visto", "guardato"] } },
 
     { id: "w-42", week: 42, level: "C1", emoji: "🏃", title: "Buoni propositi",
       grammar: "verbi e preposizioni",
@@ -977,12 +977,12 @@
                iscriversi: "anotarse", chitarra: "guitarra", riuscito: "logrado", abituato: "acostumbrado",
                stancato: "cansado", insalata: "ensalada", finto: "fingido", orgoglioso: "orgulloso" },
       questions: [
-        ["Che cosa ha smesso di fare Luca a gennaio?", ["di fumare", "di correre", "di lavorare", "di cucinare"], "di fumare"],
+        ["Di che cosa si è stancato Luca?", ["di mangiare insalata", "di alzarsi presto", "di correre da solo", "di suonare la chitarra"], "di mangiare insalata"],
         ["Perché non ha fatto il corso di chitarra?", ["non ha trovato il tempo", "il corso costava troppo", "la chitarra non gli piaceva", "si è fatto male a una mano"], "non ha trovato il tempo"],
         ["Perché Luca finge di non sentire la domanda della moglie?", ["ha smesso di correre", "non ha capito la domanda", "è diventato sordo", "sta ascoltando la musica"], "ha smesso di correre"]
       ],
       vf: [["Luca ha smesso di fumare.", "vero"], ["Luca si è iscritto a un corso di chitarra.", "falso"], ["Luca ha perso cinque chili.", "non si dice"]],
-      hunt: { label: "Tocá las preposiciones que siguen al verbo (di, a)", targets: ["di", "a"], skip: ["a gennaio", "a marzo", "di chitarra", "di sera", "a casa"] } },
+      hunt: { label: "Tocá las preposiciones que el verbo pide delante del infinitivo", targets: ["di", "a"], skip: ["a gennaio", "a marzo", "di chitarra", "di sera", "a casa"] } },
 
     { id: "w-44", week: 44, level: "C1", emoji: "🌉", title: "Tornando a casa",
       grammar: "gerundio e participio",
@@ -998,7 +998,7 @@
                fermate: "detenido", nostalgia: "nostalgia", sorridendo: "sonriendo", braccio: "brazo",
                salutarsi: "despedirse", promesse: "prometido", davvero: "de verdad" },
       questions: [
-        ["Da quanto tempo le due amiche non si vedevano?", ["da dieci anni", "da un anno", "da vent'anni", "da un mese"], "da dieci anni"],
+        ["Dove si sono salutate le due amiche?", ["davanti alla stazione", "sul ponte", "davanti al ristorante", "sotto casa di Silvia"], "davanti alla stazione"],
         ["Dove si sono fermate a guardare le luci?", ["sul ponte", "alla stazione", "al bar", "a casa"], "sul ponte"],
         ["Che cosa vuol dire l'ultima frase del testo?", ["che il narratore ci crede davvero", "che probabilmente non si rivedranno più", "che si sono già riviste il giorno dopo", "che faranno un viaggio insieme"], "che il narratore ci crede davvero"]
       ],
@@ -1019,11 +1019,11 @@
                arrivo: "llegada", cavata: "arreglado (cavarsela = arreglárselas)", morto: "muerto" },
       questions: [
         ["Quanto ci ha messo Paolo?", ["quattro ore e mezza", "tre ore e un quarto", "cinque ore e mezza", "due ore e mezza"], "quattro ore e mezza"],
-        ["Perché Paolo se l'è presa?", ["un signore anziano l'ha superato", "ha cominciato a piovere forte", "faceva troppo caldo per correre", "la figlia è arrivata prima di lui"], "un signore anziano l'ha superato"],
+        ["Che cosa promette Paolo per l'anno prossimo?", ["di metterci meno", "di correre con la figlia", "di allenarsi di più", "di non correre più"], "di metterci meno"],
         ["Che cosa pensa la moglie della promessa di Paolo?", ["è un po' scettica", "è entusiasta", "è arrabbiata", "non l'ha sentita"], "è un po' scettica"]
       ],
       vf: [["Paolo ci ha messo quattro ore e mezza.", "vero"], ["Paolo si è ritirato al trentesimo chilometro.", "falso"], ["La figlia di Paolo ha corso con lui.", "non si dice"]],
-      hunt: { label: "Tocá las partículas de los verbos pronominales (ce, ci, se, te)", targets: ["ce", "ci", "se", "te"], skip: ["se ce"] } },
+      hunt: { label: "Tocá las partículas de los verbos pronominales", targets: ["ce", "ci", "se", "te"], neutral: ["la", "l'ha", "l'è", "andarsene"], skip: ["se ce"] } },
 
     { id: "w-48", week: 48, level: "C1", emoji: "☕", title: "Il barista Gino",
       grammar: "ordine delle parole e dislocazioni",
@@ -1042,7 +1042,7 @@
         ["Perché il narratore non ha mai detto a Gino la verità sui cornetti?", ["per non offenderlo", "perché Gino è di un'altra squadra", "perché non lo sa", "perché non è vero"], "per non offenderlo"]
       ],
       vf: [["Il narratore conosce Gino da vent'anni.", "vero"], ["Il narratore compra i cornetti da Gino.", "falso"], ["Gino tifa per la Juventus.", "vero"]],
-      hunt: { label: "Tocá los pronombres que retoman lo dislocado (lo, la, ne, l')", targets: ["lo", "la", "ne", "l'ho", "gliel'ho"], skip: ["la juve", "lo scudetto"] } },
+      hunt: { label: "Tocá los pronombres que retoman lo que se dijo adelante", targets: ["lo", "la", "ne", "l'ho", "gliel'ho"], skip: ["la juve", "lo scudetto"] } },
 
     { id: "w-49", week: 49, level: "C1", emoji: "📢", title: "Avviso ai condomini",
       grammar: "registro alto e coesione",
@@ -1060,11 +1060,11 @@
                prega: "ruega", disagio: "molestia", consueta: "habitual" },
       questions: [
         ["Quanto dureranno i lavori?", ["due settimane", "un mese", "tre giorni", "non si sa"], "due settimane"],
-        ["Che cosa devono usare i condomini durante i lavori?", ["le scale", "l'ascensore di servizio", "la porta sul retro", "il montacarichi"], "le scale"],
+        ["Chi deve contattare l'amministrazione?", ["chi ha esigenze particolari", "tutti i residenti", "chi abita all'ultimo piano", "chi non usa l'ascensore"], "chi ha esigenze particolari"],
         ["Qual è lo scopo principale dell'avviso?", ["avvisare dei lavori e chiedere pazienza", "raccogliere soldi per l'ascensore nuovo", "lamentarsi del disordine nell'atrio", "convocare un'assemblea dei condomini"], "avvisare dei lavori e chiedere pazienza"]
       ],
       vf: [["I lavori riguardano l'ascensore.", "vero"], ["I lavori durano un mese.", "falso"], ["I lavori costano mille euro.", "non si dice"]],
-      hunt: { label: "Tocá los conectores formales (pertanto, qualora, durante…)", targets: ["pertanto", "qualora", "durante"], neutral: ["tale"] } },
+      hunt: { label: "Tocá los conectores formales", targets: ["pertanto", "qualora", "durante"], neutral: ["tale"] } },
 
     { id: "w-51", week: 51, level: "C1", emoji: "✉️", title: "Lettera a me stesso",
       grammar: "ripasso generale C1",
@@ -1080,11 +1080,11 @@
                quasi: "casi", chiaro: "claro", scherzo: "broma, jugada", volte: "veces", arreso: "rendido", possibilmente: "si es posible" },
       questions: [
         ["Quanto tempo è passato dall'inizio dello studio?", ["un anno", "un mese", "dieci anni", "una settimana"], "un anno"],
-        ["Che cosa gli crea ancora problemi?", ["il congiuntivo", "leggere il giornale", "capire la radio", "il passato prossimo"], "il congiuntivo"],
+        ["Che cosa faceva fatica a distinguere all'inizio?", ["due tempi del passato", "il tu e il Lei", "le consonanti doppie", "gli articoli"], "due tempi del passato"],
         ["Qual è il tono della lettera?", ["incoraggiante e un po' ironico", "triste e pieno di rimpianti amari", "severo e molto critico con se stesso", "freddo, formale e distaccato"], "incoraggiante e un po' ironico"]
       ],
       vf: [["È passato un anno da quando ha cominciato a studiare.", "vero"], ["Il congiuntivo non è più un problema.", "falso"], ["Ha studiato in Italia.", "non si dice"]],
-      hunt: { label: "Tocá los congiuntivi y el condizionale (sia, fossi, saresti)", targets: ["sia", "fossi", "saresti"] } },
+      hunt: { label: "Tocá los congiuntivi y el condizionale", targets: ["sia", "fossi", "saresti"] } },
 
     { id: "w-52", week: 52, level: "C1", emoji: "🎓", title: "Il giorno dell'esame",
       grammar: "tutto l'anno",
@@ -1101,7 +1101,7 @@
                agio: "comodidad (a suo agio = cómoda)", produzione: "producción", volte: "veces", argomentare: "argumentar", superato: "aprobado",
                insegnante: "profesora" },
       questions: [
-        ["Quale prova è stata la più difficile per Martina?", ["l'ascolto", "lo scritto", "l'orale", "la lettura"], "l'ascolto"],
+        ["Di che cosa parlavano i giornalisti nell'ascolto?", ["di economia", "di politica", "di lavoro da casa", "di sport"], "di economia"],
         ["Su che cosa ha dovuto argomentare?", ["sul lavoro da casa", "sull'economia", "sull'università", "sullo sport"], "sul lavoro da casa"],
         ["Perché Martina legge la mail tre volte?", ["quasi non ci crede", "la mail è scritta male", "non capisce bene l'italiano", "vuole ricordarla a memoria"], "quasi non ci crede"]
       ],

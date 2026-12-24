@@ -137,7 +137,7 @@
   // Processing Instruction) e item che si risolvono solo leggendo la forma.
   var CAPIRE = [
     { id: "persona", week: 5, h: "¿Quién lo hace?",
-      body: "En italiano el sujeto casi nunca se dice: **la terminación del verbo** te dice quién. Leé solo el final: *-iamo* = nosotros, *-ate/-ete/-ite* = ustedes, *-ano/-ono* = ellos.",
+      body: "Leé el final del verbo: *-o* = yo, *-i* = vos, *-a/-e* = él o ella, *-iamo* = nosotros, *-ate/-ete/-ite* = ustedes, *-ano/-ono* = ellos. En italiano el sujeto casi nunca se dice: **la terminación** ya lo dice.",
       q: "¿Quién hace la acción?",
       opts: ["yo", "vos", "él / ella", "nosotros", "ustedes", "ellos"],
       items: [["Parliamo sempre di calcio.", "nosotros"], ["Parlano sempre di calcio.", "ellos"],
@@ -150,7 +150,7 @@
               ["Abbiamo fame.", "nosotros"]] },
 
     { id: "tempo", week: 19, h: "¿Cuándo pasa?",
-      body: "Las pistas de tiempo (*ieri, domani*) no siempre están: aprendé a leer **el tiempo en el verbo**. *Ha mangiato* = ya pasó; *mangiava* = pasaba habitualmente; *mangerà* = va a pasar; *mangia* = pasa ahora o siempre.",
+      body: "*Ha mangiato* = ya pasó; *mangiava* = pasaba habitualmente; *mangerà* = va a pasar; *mangia* = pasa ahora o siempre. Las pistas de tiempo (*ieri, domani*) no siempre están: leé **el tiempo en el verbo**.",
       q: "¿Cuándo pasa?",
       opts: ["ya pasó (una vez)", "pasaba siempre (antes)", "pasa ahora / siempre", "va a pasar"],
       items: [["Martín ha mangiato la pizza.", "ya pasó (una vez)"],
@@ -191,7 +191,7 @@
               ["Immagino che siano stanchi.", "como opinión / deseo"], ["È chiaro che sono stanchi.", "como un hecho"]] },
 
     { id: "cortesia", week: 20, h: "¿Pedido cortés o directo?",
-      body: "El **condizionale** (*vorrei, potrebbe, sarebbe*) suaviza: es la forma educada de pedir en un bar, una oficina o un mail. El presente (*voglio, può*) es más directo; *voglio* puede sonar brusco con desconocidos.",
+      body: "El **condizionale** (*vorrei, potrebbe, sarebbe*) suaviza, y el presente (*voglio, può*) es directo. El primero es la forma educada de pedir en un bar, una oficina o un mail; *voglio* puede sonar brusco con desconocidos.",
       q: "¿Cómo suena?",
       opts: ["cortés / suave", "directo"],
       items: [["Vorrei un caffè.", "cortés / suave"], ["Voglio un caffè.", "directo"],
@@ -202,7 +202,7 @@
               ["Dovresti riposare.", "cortés / suave"], ["Devi riposare.", "directo"]] },
 
     { id: "pronomi", week: 10, h: "¿A quién se refiere?",
-      body: "Los pronombres van **antes** del verbo conjugado y marcan género y número: *lo* (a él / eso), *la* (a ella), *li* (a ellos), *le* (a ellas); y en el indirecto, *gli* = **a él** y *le* = a ella. Mirá solo el pronombre.",
+      body: "*lo* = el libro, uno y masculino; *la* = la carta, una; *li* = varios masculinos; *le* = varias. Los pronombres van **antes** del verbo conjugado y marcan género y número: mirá solo el pronombre.",
       q: "¿A qué se refiere el pronombre?",
       opts: ["al libro", "a la carta", "a los libros", "a las cartas"],
       items: [["Lo leggo stasera.", "al libro"], ["La leggo stasera.", "a la carta"],
@@ -215,7 +215,7 @@
     // ---- Tanda 4: un set por cada tema nuevo de la temporada 1 (Capire →
     // garden → producción) y cinco para las estructuras del C1.
     { id: "numero", week: 3, h: "¿Uno o varios?",
-      body: "Muchas palabras **no cambian** en plural: las que llevan acento al final (*la città / le città*, *il caffè / i caffè*), las cortas y las extranjeras (*il re, il film, lo sport*). Ahí **el artículo** te dice si es uno o varios. Y *c'è* es para uno, *ci sono* para varios.",
+      body: "Mirá **el artículo**: *il, lo, la, l'* son uno; *i, gli, le* son varios; y *c'è* es para uno, *ci sono* para varios. El sustantivo muchas veces **no cambia**: con acento al final (*la città / le città*, *il caffè / i caffè*), corto o extranjero (*il re, il film, lo sport*).",
       q: "¿Uno o varios?",
       opts: ["uno / una", "varios / varias"],
       items: [["la città", "uno / una"], ["le città", "varios / varias"],
@@ -238,7 +238,7 @@
               ["Gli chiedo un favore.", "a él"], ["Le chiedo un favore.", "a ella"]] },
 
     { id: "durata", week: 11, h: "¿Sigue pasando o ya terminó?",
-      body: "*Presente + da* = empezó y **sigue** (*abito qui da due anni*: hace dos años que vivo acá). *Passato prossimo + per* = **duró y terminó** (*ho abitato qui per due anni*). *Passato prossimo + fa* = **cuándo** pasó (*sono arrivato due anni fa*). Mirá el tiempo del verbo y la palabrita.",
+      body: "*Presente + da* = empezó y **sigue**; *passato prossimo + per* = **duró y terminó**; *passato prossimo + fa* = **cuándo** pasó. *Abito qui da due anni* (hace dos años que vivo acá), *ho abitato qui per due anni*, *sono arrivato due anni fa*.",
       q: "¿Qué te dice la frase?",
       opts: ["sigue pasando", "duró y ya terminó", "dice cuándo pasó"],
       items: [["Abito qui da due anni.", "sigue pasando"], ["Ho abitato qui per due anni.", "duró y ya terminó"],
@@ -251,7 +251,7 @@
               ["Conosco Anna da molto tempo.", "sigue pasando"], ["Ho conosciuto Anna tanto tempo fa.", "dice cuándo pasó"]] },
 
     { id: "ordine", week: 12, h: "¿Orden o descripción?",
-      body: "Con *tu*, el imperativo de *-are* termina en **-a** (*Parla!*), igual que el presente de él/ella (*Marco parla*): decide si le hablás a alguien (coma, nombre adelante, signo de exclamación). En negativo es más claro: la orden a *tu* es **non + infinitivo** (*Non parlare!*); *non parla* describe lo que hace otro.",
+      body: "Es una orden si **le hablás a alguien** (*Marco, parla!*, *Prendi l'autobus!*) o si es **non + infinitivo** (*Non bere!*); *Marco parla*, *prende* y *non beve* cuentan lo que hace otro. En los verbos en *-are* las dos formas son iguales, y deciden la coma, el nombre adelante o el signo de exclamación.",
       q: "¿Es una orden o describe lo que alguien hace?",
       opts: ["una orden", "describe"],
       items: [["Luca, non parlare così forte.", "una orden"], ["Luca non parla così forte.", "describe"],
@@ -273,7 +273,7 @@
               ["Farò dipingere la casa.", "otra persona"], ["Dipingerò la casa.", "el sujeto"]] },
 
     { id: "percezione", week: 41, h: "¿Lo viste pasar o te diste cuenta?",
-      body: "Después de *vedere* y *sentire*, el infinitivo (*ho visto Maria uscire*) o la relativa (*ho visto Maria che usciva*) cuentan lo que **percibiste en el momento**. Con *che* + verbo, sin el nombre adelante (*ho visto che Maria usciva*, *ho sentito che…*), contás algo que **constataste** o de lo que te enteraste.",
+      body: "Con infinitivo (*ho visto Maria uscire*) o con el nombre y *che* (*ho visto Maria che usciva*) lo **percibiste en el momento**; con *che* pegado al verbo (*ho visto che Maria usciva*, *ho sentito che…*), **te diste cuenta** o te enteraste.",
       q: "¿Qué dice la frase?",
       opts: ["lo percibió en el momento", "se dio cuenta / se enteró"],
       items: [["Ho visto Maria uscire.", "lo percibió en el momento"], ["Ho visto che Maria usciva.", "se dio cuenta / se enteró"],
@@ -284,7 +284,7 @@
               ["Ho sentito Luca cantare.", "lo percibió en el momento"], ["Ho sentito che Luca canta in un coro.", "se dio cuenta / se enteró"]] },
 
     { id: "partabs", week: 44, h: "¿Qué pasó primero?",
-      body: "Un participio solo al comienzo (*letta la lettera*, *finito il lavoro*) cuenta algo que **pasó antes** que lo de la principal. El gerundio (*leggendo*, *tornando*) cuenta algo que pasa **al mismo tiempo**. La forma te lo dice, sin *dopo* ni *mentre*.",
+      body: "El participio solo al comienzo (*letta la lettera*, *finito il lavoro*) **pasó antes**; el gerundio (*leggendo*, *tornando*) pasa **al mismo tiempo**. La forma te lo dice, sin *dopo* ni *mentre*.",
       q: "¿Cómo se ordenan los dos hechos?",
       opts: ["primero eso, después lo otro", "las dos cosas a la vez"],
       items: [["Letta la lettera, è uscita.", "primero eso, después lo otro"], ["Leggendo la lettera, sorrideva.", "las dos cosas a la vez"],
@@ -295,7 +295,7 @@
               ["Partiti gli ospiti, abbiamo pulito tutto.", "primero eso, después lo otro"], ["Uscendo, ho salutato il portiere.", "las dos cosas a la vez"]] },
 
     { id: "ovs", week: 48, h: "¿Quién hizo qué?",
-      body: "En la dislocación el objeto va **adelante** y un pronombre lo retoma: *il vino l'ha portato Luca* = Luca trajo el vino. El que hace la acción queda **después del verbo**. No te guíes por el orden: mirá el pronombre (*l', la, li*) y con quién concuerda el verbo.",
+      body: "Si un pronombre (*l', la, li*) retoma lo que está adelante, eso es **el objeto**, y el que hace la acción está **después del verbo**: *il vino l'ha portato Luca* = Luca trajo el vino. No te guíes por el orden: mirá el pronombre y con quién concuerda el verbo.",
       q: "¿Quién hace la acción?",
       opts: ["el primero que se nombra", "el segundo que se nombra"],
       items: [["Il vino l'ha portato Luca.", "el segundo que se nombra"], ["Luca ha portato il vino.", "el primero que se nombra"],
@@ -306,7 +306,7 @@
               ["Il professore lo stimano tutti.", "el segundo que se nombra"], ["Il professore stima tutti.", "el primero que se nombra"]] },
 
     { id: "scissa", week: 49, h: "¿Marco lo hizo o lo recibió?",
-      body: "La frase escindida pone algo **en foco**: *è stato Marco a chiamare* = fue Marco el que llamó (*a* + infinitivo: Marco hace). *È Marco che ho chiamato* = es a Marco a quien llamé (el verbo tiene otro sujeto: Marco recibe). Mirá si después de *che* el verbo tiene sujeto propio.",
+      body: "*È stato Marco a chiamare*, con **a** + infinitivo: Marco **hizo** la acción; *è Marco che ho chiamato*, con otro sujeto en el verbo (*ho*, yo): Marco **la recibió**. Las dos ponen a Marco en foco: mirá si después de *che* el verbo tiene sujeto propio.",
       q: "¿Marco hizo la acción o la recibió?",
       opts: ["la hizo", "la recibió"],
       items: [["È stato Marco a chiamare.", "la hizo"], ["È Marco che ho chiamato.", "la recibió"],

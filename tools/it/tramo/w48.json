@@ -110,7 +110,7 @@
       ]
     ],
     "hunt": {
-      "label": "Tocá los pronombres combinados o apostrofados que retoman un elemento dislocado (A Teresa, il dialetto, glielo…; il dialetto l'hanno…)",
+      "label": "Tocá los pronombres combinados o con apóstrofo que retoman lo que se dijo adelante",
       "targets": ["glielo", "l'ho", "l'hanno", "l'abbiamo", "l'ha"],
       "neutral": ["ce", "ne"]
     }

@@ -1446,6 +1446,18 @@
               " (finisco, capisci, preferiscono; pero finiamo, finite)." };
         }
       }
+      // …and the other way round: dormisce, partisco.  And the diphthong of
+      // the Spanish verb: duerme, siente.
+      for (var qi = 0; qi < fe.length; qi++) {
+        var lemI = fe[qi].lemma, stI = lemI.replace(/ire$/, "");
+        if (stI === lemI || Conj.info(lemI).isc || fe[qi].tense !== "presente") continue;
+        if (g.indexOf(stI + "isc") === 0 && /^(o|i|e|ono)$/.test(g.slice(stI.length + 3))) return { cat: "irregolare", slip: false,
+          hint: "¿Ese verbo es de los que llevan *-isc-*?",
+          explain: it(lemI) + " no lleva *-isc-*: " + it(e) + ". Lo llevan verbos como *finire* y *capire*." };
+        if (g !== e && (g.replace("ue", "o") === e || g.replace("ie", "e") === e)) return { cat: "irregolare", slip: false,
+          hint: "La vocal de la raíz no cambia en italiano.",
+          explain: "En italiano la vocal de " + it(lemI) + " no se abre como en castellano: " + it(e) + "." };
+      }
     }
     // Different verbs: the classic Spanish-speaker confusions
     if (lemG && lemE && lemG !== lemE) {

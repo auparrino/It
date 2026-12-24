@@ -405,7 +405,7 @@
       plural: function (n) { var s = n.slice(0, -1); return [s + "i", s + "e", s + "hi", s + "he"]; },
       pairs: [["non", "no"], ["mai", "più"], ["di", "a"], ["in", "a"], ["da", "di"], ["per", "da"], ["che", "cui"], ["qualche", "alcuni"], ["ogni", "tutti"], ["molto", "molti", "molta"], ["bene", "buono"], ["meglio", "migliore"], ["ci", "ne"], ["gli", "lo", "le"],
         ["però", "perciò"], ["quando", "mentre"], ["perché", "siccome"], ["ancora", "già"],
-        ["me lo", "te lo", "ce lo", "ve lo", "se lo", "glielo"], ["me la", "te la", "ce la", "ve la", "se la", "gliela"], ["me li", "te li", "ce li", "ve li", "se li", "glieli"],
+        ["me lo", "te lo", "ce lo", "ve lo", "se lo", "glielo"], ["me la", "te la", "ce la", "ve la", "se la", "gliela"], ["me li", "te li", "ce li", "ve li", "se li", "glieli"], ["me le", "te le", "ce le", "ve le", "se le", "gliele"],
         ["me ne", "te ne", "ce ne", "ve ne", "se ne", "gliene"], ["me l'", "te l'", "ce l'", "ve l'", "se l'", "gliel'"]],
       aux: [["essere", "avere"]],
       versus: { congiuntivo: ["presente"], congImperfetto: ["presente", "condizionale"], presente: ["congiuntivo", "congImperfetto"], condizionale: ["congImperfetto"], imperfetto: ["congImperfetto"], passatoRemoto: ["congImperfetto"], futuro: ["congImperfetto"] },
@@ -416,7 +416,9 @@
       // «___ partire alle tre»: nada dice quién
       open: /^[^a-zà-ÿ]*((non|ma|e|poi|oggi|domani|ieri|adesso|stasera|stamattina|sempre|spesso|(dal|nel|dopo|prima|ogni|per|da|a|in|di|con|tra|fra|alle|la)( \S+){1,3}),? )?(non )?_{3,}/i,
       own: {
-        "d16-002": ["veduta", "visse", "vide"], "d17-012": ["mi sono preoccupato", "mi preoccupai"]
+        "d16-002": ["veduta", "visse", "vide"], "d17-012": ["mi sono preoccupato", "mi preoccupai"],
+        // delante o detrás: con opciones, el lugar ya viene resuelto
+        "d05-023": null, "d05-025": null, "d05-027": null, "d05-028": null
       },
       // tiempos que se toman uno por otro, y en una oración suelta pueden estar bien los dos
       swap: { presente: ["futuro"], futuro: ["presente", "futuroAnteriore"], imperfetto: ["passatoRemoto", "condizionale"],

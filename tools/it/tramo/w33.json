@@ -33,10 +33,10 @@
     },
     "questions": [
       ["Qual è il dilemma di Giorgia?", ["Scegliere tra due aziende di logistica della sua città", "Scegliere tra sicurezza a casa e carriera altrove", "Decidere se sposarsi o riprendere gli studi", "Convincere il fidanzato a trasferirsi a Milano"], "Scegliere tra sicurezza a casa e carriera altrove"],
-      ["Come è cambiato nel tempo il punto di vista di Anna?", ["Oggi è più favorevole alla carriera", "Oggi è più prudente di un tempo", "Non ha mai cambiato idea sul tema", "Oggi pensa che partire sia sempre un errore"], "Oggi è più prudente di un tempo"],
+      ["Come vedeva Anna la carriera, vent'anni fa?", ["Come un rischio da evitare", "Come una scala da salire in fretta", "Come un dovere verso i genitori", "Come una cosa meno importante dell'amore"], "Come una scala da salire in fretta"],
       ["Perché Anna consiglia di fare domande all'azienda?", ["Perché così si può ottenere uno stipendio molto più alto", "Perché le risposte mostrano se l'offerta è seria", "Perché l'azienda si aspetta una trattativa", "Perché il contratto potrebbe essere irregolare"], "Perché le risposte mostrano se l'offerta è seria"],
       ["Che cosa pensa Anna della frase della madre di Giorgia?", ["È l'argomento più importante da considerare", "Dimostra che la madre è egoista", "Esprime un rimpianto suo, non un criterio", "È falsa, perché la madre non ebbe mai offerte"], "Esprime un rimpianto suo, non un criterio"],
-      ["Qual è il messaggio finale della rubrica?", ["Conta decidere con consapevolezza, non per paura", "È sempre meglio partire da giovani", "È sempre meglio restare vicino alla propria famiglia", "Bisogna seguire il parere dei genitori"], "Conta decidere con consapevolezza, non per paura"]
+      ["Che cosa pensa Anna del contratto di due anni?", ["Che non è né una condanna né una garanzia", "Che vale più di un posto fisso a Bari", "Che Giorgia dovrebbe rifiutarlo subito", "Che nasconde quasi certamente una truffa"], "Che non è né una condanna né una garanzia"]
     ],
     "vf": [
       ["Giorgia ha un contratto a tempo indeterminato.", "vero"],
