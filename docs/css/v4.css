@@ -440,3 +440,6 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .cl-t.sola { margin-top: 0; padding-top: 0; border-top: 0; }
 .prs .prp .prv { display: block; width: 58px; margin: 2px 0 0; } .prh .prv { width: 110px; margin: 0 0 6px; }
 .prs .prp.larga { font-size: 1.12rem; }
+
+/* una terminación (-am, -st) no se corta después del guion */
+.nw { white-space: nowrap; }

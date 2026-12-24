@@ -32,7 +32,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Una vez o seguido",
-                "r": "Mirá estas dos frases: *Αύριο θα σου γράψω* (mañana te escribo: una vez) y *Θα σου γράφω κάθε εβδομάδα* (te voy a escribir todas las semanas: muchas veces). Casi todos los verbos griegos tienen **dos temas**, y *θα* va con los dos. Con el tema que aprendiste con *να* (*γράψω*) decís una acción entera, de una vez. Con el tema del presente (*γράφω*) decís una costumbre o algo que dura. En castellano las dos son «voy a escribir»: la diferencia la ponés con «todos los días» o «mañana». En griego, además, cambia el verbo.",
+                "r": "Casi todos los verbos griegos tienen **dos temas**, y *θα* va con los dos. Lo que se hace **una vez**, con el que aprendiste con *να*: *Αύριο θα σου γράψω*. Lo que **se repite o dura**, con el del presente: *Θα σου γράφω κάθε εβδομάδα*. En castellano las dos son «voy a escribir»; en griego cambia el verbo.",
                 "table": {"head": ["Verbo", "Seguido: θα + presente", "Una vez: θα + el tema de να"], "rows": [
                     ["γράφω", "θα γράφω", "θα γράψω"],
                     ["διαβάζω", "θα διαβάζω", "θα διαβάσω"],

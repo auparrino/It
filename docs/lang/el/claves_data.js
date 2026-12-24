@@ -232,7 +232,7 @@
     { id: "ka", week: 21, b: { "21.5": "Κάποιος y κανένας" },
       clave: "Pegale *κά-* a la pregunta y tenés el «algún»: *ποιος, **κά**ποιος*, alguien; *πού, **κά**που*, en algún lado; *πότε, **κά**ποτε*, alguna vez; *τι, **κά**τι*, algo." },
 
-    { id: "pasalo-al-pasado", week: 22, b: { "22.1": "Las palabras que te avisan", "26.5": "Θα γράφω ή θα γράψω" }, d: ["thagrafo"], pide: "¿Seguido o un rato largo, o una vez y listo?",
+    { id: "pasalo-al-pasado", week: 22, b: { "22.0": "Una vez o seguido", "26.5": "Θα γράφω ή θα γράψω" }, d: ["thagrafo"], pide: "¿Seguido o un rato largo, o una vez y listo?",
       g: [["θα γράφω", "seguido", "cada-vez"], ["θα γράψω", "una vez, entero", "un-hecho"]],
       clave: "Pasalo al pasado y escuchá qué te sale. «Te **escribía** todas las semanas»: *θα σου γρά**φ**ω*. «Te **escribí** ayer»: *θα σου γρά**ψ**ω*." },
     { id: "empezar-seguir-dejar", week: 22, b: { "22.2": "Να γράφω" }, d: ["nagrafo"], pide: "¿Sigue o se repite, o es una sola vez?",

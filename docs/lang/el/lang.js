@@ -178,7 +178,7 @@
       logo: "Δρόμος C1", level: "Nivel",
       week: "Semana", weekLow: "semana", romanWeeks: false,
       of: " de ",
-      cheer: { last: "¡La última! Η τελευταία!", almost: "¡Casi! Σχεδόν!", half: "¡Mitad de camino!" },
+      cheer: { last: "Η τελευταία!", almost: "Σχεδόν!", half: "Στα μισά!" },
       hello: function (h) { return h < 12 ? "Καλημέρα! ☀️" : h < 20 ? "Καλησπέρα! ⛵" : "Καλησπέρα! 🌙"; },
       pausaUna: "un διάλειμμα",
       pausaBtn: "<b>Διάλειμμα</b><small>el recreo: 3 minutos con lo de tu semana</small>",

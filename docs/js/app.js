@@ -2557,7 +2557,8 @@
       else if (m === 3) { if (dos) { saca("b"); saca("i"); } else if (!ab.length) { pon("i"); pon("b"); } else { var k = ab[0]; saca(k); pon(k === "i" ? "b" : "i"); } }
       else if (m === 4 && dos) { saca("b"); saca("i"); pon("i"); } else out += x;
     });
-    if (!ab.length) return out;
+    // an ending is one piece: «-am» never broken after its hyphen
+    if (!ab.length) return out.replace(/(^|[\s>(«,\/])(-\p{L}{1,6})(?![\p{L}\-])/gu, '$1<span class="nw">$2</span>');
     // one left alone («5 * 3»): as before
     return t
       .replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "<b>$1</b>")       // an italic may sit inside
@@ -2953,6 +2954,8 @@
     }
     var partLabel = les.sess != null && sessionsOf(w).length > 1 ? " · lección " + (les.sess + 1) + " de " + sessionsOf(w).length
                   : les.part != null ? " · parte " + (les.part + 1) + " de " + partsOf(w).length : "";
+    // where we are, on the first screen: inside the card (over the landscape it could not be read)
+    var donde = (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "");
     if (st.kind === "intro") {
       return hudH + '<div class="card lescard"><div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" +
         "<h1>" + esc(w.title) + "</h1><p class=\"intro\">" + mk(w.lesson.intro) + "</p>" +
@@ -2963,26 +2966,26 @@
         '<button class="btn wide" id="lesnext">Seguir →</button></div>';
     }
     if (st.kind === "notice") {
-      return hudH + (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "") +
-        '<div class="card lescard lesson step-notice">' + renderNotice(w.lesson.blocks[st.i], st.i, st) +
+      return hudH +
+        '<div class="card lescard lesson step-notice">' + donde + renderNotice(w.lesson.blocks[st.i], st.i, st) +
         (st.pick != null ? '<button class="btn wide" id="lesnext">Ver la regla →</button>' : "") + "</div>";
     }
     if (st.kind === "look" || st.kind === "rule" || st.kind === "table" || st.kind === "trap") {
       var bk = w.lesson.blocks[st.i];
       var body = st.kind === "look" ? renderLook(bk, st.i) : st.kind === "rule" ? renderRule(bk, st.i)
                : st.kind === "table" ? renderTableCards(bk, st.i, st) : renderTrap(bk, st.i);
-      return hudH + (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "") +
-        '<div class="card lescard lesson step-' + st.kind + '">' + body +
+      return hudH +
+        '<div class="card lescard lesson step-' + st.kind + '">' + donde + body +
         '<button class="btn wide" id="lesnext">Seguir →</button></div>';
     }
     if (st.kind === "block") {
-      return hudH + (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "") +
-        '<div class="card lescard lesson">' + renderBlock(w.lesson.blocks[st.i], st.i, st.part) +
+      return hudH +
+        '<div class="card lescard lesson">' + donde + renderBlock(w.lesson.blocks[st.i], st.i, st.part) +
         '<button class="btn wide" id="lesnext">Seguir →</button></div>';
     }
     var q = st.q;
     return hudH + '<div class="card lescard quiz"><div class="badge-new">⚡ Chequeo rápido</div>' +
-      '<div class="prompt">' + mk(q.prompt) + "</div>" +
+      '<div class="prompt"><span>' + mk(q.prompt) + "</span></div>" +
       (q.fig && window.Mapas ? Mapas.figure(q.fig, { bare: true }) : "") +
       (q.stem ? '<div class="stem">' + mk(q.stem) + "</div>" : "") +
       '<div class="options">' + q.options.map(function (o, k) {
