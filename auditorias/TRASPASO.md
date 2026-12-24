@@ -13,6 +13,13 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
   escrito alcanza para seguir de a poco.
 
+## La 4.5, en la rama `claude/coherencia-reglas`, sin publicar
+
+- **La corrección, probada con errores típicos** (`2026-12-tropiezos.md`): en alemán y griego ahora dice la regla
+  (caso, orden del verbo, terminación, parejas); en italiano y portugués se sacaron explicaciones falsas.
+- De las partidas de la ronda 3 se verificó cada error contra el código: lo que quedaba vivo está arreglado.
+- Falta: que él la apruebe. Y sigue la prioridad 2 (cómo se ven y explican las lecciones).
+
 ## Qué es
 
 Una app web (PWA) para que un hispanohablante aprenda italiano, portugués de Brasil, alemán y griego moderno, 52 semanas
@@ -75,7 +82,7 @@ Jugada dos veces por agentes que hacían de él, un informe por idioma y por ron
 ## Lo que sigue
 
 - **Ver cómo le van las claves**: si alguna no le sirve, cambiarla. Los cuatro idiomas se jugaron antes de que existieran (`2026-12-jugando/`): falta una partida con ellas puestas.
-- Lo que las partidas de italiano y portugués dejaron sin hacer: al final de `it-ronda3.md` y `pt-ronda3.md` está todo; faltan las pistas de *citazioni* y *gli conosco* (it), *a senhora* y *me acordo* (pt).
+- Lo que las partidas de italiano y portugués dejaron sin hacer: al final de `it-ronda3.md` y `pt-ronda3.md` está todo; lo que faltaba se hizo en la 4.5.
 - Enigmas para las semanas 5 a 9 en alemán y griego (los primeros están en la 14 y la 12).
 - Las respuestas que él marque con «La mía también vale» quedan en su perfil: cuando las mande, sumarlas a `tools/lib/alternativas/`.
 - Elegir: quedan 49 traducciones en italiano y 26 en alemán donde el hueco no cae en la palabra de la que habla la nota.
@@ -83,7 +90,6 @@ Jugada dos veces por agentes que hacían de él, un informe por idioma y por ron
 
 ## Detalles del núcleo sin resolver
 
-- `lezione.js`, `tableQuestion`: «scrivere → lui» no dice el tiempo cuando las opciones son del mismo verbo (italiano, semanas 24, 30 y 37).
 - `rivales.js`: en traducciones largas todavía aparece alguna opción que se descarta de vista.
 - `tools/lib/test_opciones.js` falló una vez, mientras se editaba portugués, y nunca más en decenas de corridas: si vuelve, guardar qué ítem fue.
 - La voz sintética de los pares del oído se comprobó por sus fonemas, no escuchándola.

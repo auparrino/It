@@ -3,7 +3,7 @@
 Las partidas anteriores miraban los ejercicios. Esta vez se miró la respuesta: se tomaron las
 traducciones del curso, se les metió a propósito un error de los que comete quien habla castellano
 (*mit den Bus*, *als* por *wenn*, *lleva* por *leva*, *molti bene*) y se leyó lo que decía la app.
-Unas cuarenta clases de error por idioma. Los ejercicios y los chequeos de las lecciones están sanos (se
+Entre treinta y cuarenta clases de error por idioma. Los ejercicios y los chequeos de las lecciones están sanos (se
 leyeron los de alemán, semanas 1 a 37); lo que fallaba era la corrección.
 
 ## Lo que se encontró
