@@ -138,6 +138,12 @@ function add(t) {
   x.ej.forEach(function (e) { add(strip(e[0])); });
   ctx.Verbos.items(x.v, 52).forEach(function (it) { add(spoken(it)); });
 });
+// los enredos y los contrastes: la oración con su respuesta, la que se lee y la forma suelta
+((ctx.Enredos || {}).DATA || []).forEach(function (e) {
+  e.items.forEach(function (x, k) { add(spoken(ctx.Enredos.reviewItem("enr:" + e.id + ":" + k))); });
+  (e.leer || []).forEach(function (x) { add(x[1]); });
+  if (!e.c) ctx.Enredos.formas(e).forEach(function (f) { add(f.f); });
+});
 ((ctx.Sentido || {}).DATA || []).forEach(function (x) { add(strip(x.a)); add(strip(x.b)); });
 if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) add(dgt.text); }
 process.stdout.write(JSON.stringify(out));
