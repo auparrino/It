@@ -4218,81 +4218,25 @@
     // Several blanks typed as «a / b» (or a | b): same as a b.
     if (/\|/.test(it.answer || "")) given = String(given).replace(/\s*[\/|]\s*/g, " ");
     if (!String(given || "").trim()) return;
-    var accept = (it.accept && it.accept.length ? it.accept : [it.answer]).map(function (x) {
-      return String(x).replace(/\s*\|\s*/g, " ");   // two blanks: typed one after the other
-    });
-    if (it.dir === "it-es") {
-      // the learner writes Spanish: no diagnosis of the language, just the match
-      var ves = Engine.grade(given, it);
-      settle(ves, given, ves === "giusto" ? "" : '<div class="note">Otras formas de decirlo: ' + esc((it.accept || [it.answer]).join(" · ")) + "</div>");
-      return;
-    }
     // An answer the AI already judged valid for this item (a local variant, P4.1)
-    var vv = variantOf(it, given);
+    var vv = it.dir !== "it-es" && variantOf(it, given);
     if (vv) {
       settle("giusto", given, okNoteHtml({ note: "Esta forma no estaba prevista; la IA la revisó y vale" + (vv.x ? ": " + vv.x : ".") }), { label: "✓ Vale" });
       return;
     }
-    // The register the item asks for («Trova l'errore», a formal item): the
-    // diagnosis accepts the forms of speech with a note, or not.
-    var reg = itemRegister(it);
-    var diagCtx = { stem: it.stem, prompt: it.prompt, nominal: it.type === "plural" || /plural/i.test(it.prompt || ""),
-                    week: DV ? DV.weekNow() : undefined, tags: it.tags };
-    if (reg) diagCtx.registro = reg;
-    var d = window.Diagnosi ? Diagnosi.diagnose(given, accept, diagCtx) : { verdict: "sbagliato" };
-    if (DV) DV.tidy(d);
-    // the diagnosis works in small letters: back as it was written («Paolo», not «paolo»)
-    var como = function (toks, src) {
-      var m = {}; String(src || "").split(/[\s.,;:!?…«»"()]+/).forEach(function (w) { if (w && !m[w.toLowerCase()]) m[w.toLowerCase()] = w; });
-      (toks || []).forEach(function (t) { if (t && m[t.w]) t.w = m[t.w]; });
-    };
-    como(d.given, given); como(d.fixed, d.target);
-    // Garden path (Tomasello & Herron 1988): the learner was led into the
-    // transfer error on purpose; the correction is the lesson.
-    if (it.type === "garden" && it.trap && Engine.normalise(given) === Engine.normalise(it.trap)) {
-      round.lastDiag = d;
+    // What it is worth, and why: juez.js, the same one the tests use.
+    var J = Juez.juzga(it, given, { semana: DV ? DV.weekNow() : undefined }), d = J.d, accept = J.accept, verdict = J.verdict, reg = Juez.registro(it);
+    if (J.modo === "castellano") {
+      settle(verdict, given, verdict === "giusto" ? "" : '<div class="note">Otras formas de decirlo: ' + esc((it.accept || [it.answer]).join(" · ")) + "</div>");
+      return;
+    }
+    round.lastDiag = J.modo === "lejos" ? null : d;
+    if (J.modo === "trampa") {
       settle("sbagliato", given, '<div class="diag"><span class="tag">🪤 La trampa</span><p>' + mk(it.note || "") + "</p></div>", { label: "Caíste, y eso era la idea. Era así:" });
       return;
     }
-    round.lastDiag = d;
-    // The whole answer in Spanish: a hint about one word is useless.
-    var esText = it.frase ? it.frase.es : it.type === "translate" ? it.stem : "";
-    if (d.hint && esText) {
-      var esW = Engine.normalise(esText).split(/\s+/), gW = Engine.normalise(given).split(/\s+/);
-      // (a name, or a word that is the same in both, is not Spanish: «Paolo chiama Marisa»)
-      var suyas = {}; accept.forEach(function (a) { Engine.normalise(a).split(/\s+/).forEach(function (w) { suyas[w] = 1; }); });
-      var inEs = gW.filter(function (w) { return w.length > 1 && !suyas[w] && esW.indexOf(w) >= 0; }).length;
-      if (gW.length >= 2 && inEs * 2 >= gW.length) {
-        d.hint = "Eso está en español. Escribila en " + UI.langEs + "; si todavía no la sabés, pedí las fichas 🧩.";
-        d.inSpanish = true;
-      }
-    }
-    // Nothing like the answer («boh», «xx», another sentence): no rule to
-    // invent and nothing for the Clínica; the answer, its note and how it
-    // is built (Aljaafreh & Lantolf 1994).
-    if (DV && d.verdict !== "giusto" && d.cat !== "vuoto" && !d.inSpanish && DV.far(given, accept, d) &&
-        !(it.type === "garden" && it.trap)) {
-      round.lastDiag = null;
-      settle("sbagliato", given, DV.farHtml(given, accept));
-      return;
-    }
-    // The old graders forgive a letter or two; the diagnosis knows whether
-    // those letters were a typo or grammar (a il / al, em o / no).
-    // A rule error always wins over typo tolerance.
-    var v1 = it.frase && (it.type === "write" || it.type === "dictation")
-      ? Frasi.gradeWritten(given, it.answer).verdict : Engine.grade(given, it);
-    var verdict = v1 === "giusto" || d.verdict === "giusto" ? "giusto"
-                : d.verdict === "sbagliato" && d.cat ? "sbagliato"
-                : v1 === "quasi" || d.verdict === "quasi" ? "quasi" : "sbagliato";
-    // A finger slip (a key next to the right one, a doubled letter, an
-    // accent) is «casi» even when the diagnosis names it: no life lost,
-    // and the explanation still shows (Engine.slipOf leaves out endings
-    // and what the language calls grammar).
-    if (verdict === "sbagliato" && String(it.answer).trim().length > 3 && Engine.slipOf && Engine.slipOf(given, accept) && !(it.type === "garden" && it.trap)) verdict = "quasi";
-    // Phrase drills stay lenient on accents only.
-    if (it.frase && verdict === "sbagliato" && d.all && d.all.every(function (c) { return SLIPS[c]; })) {
-      verdict = "quasi";
-    }
+    if (J.modo === "copia") d.hint = "Eso está en español. Escribila en " + UI.langEs + "; si todavía no la sabés, pedí las fichas 🧩.";
+    if (J.modo === "lejos") { settle("sbagliato", given, DV.farHtml(given, accept)); return; }
     if (verdict === "giusto") {
       // Right, with a note: another valid form, the register of speech, correct
       // but not what a native would say.  «✓ Vale»: full xp, not a slip.
@@ -4354,8 +4298,8 @@
         return;
       }
       // a language without a diagnosis: the hint that is sure, and a second try
-      if (verdict === "sbagliato" && !window.Diagnosi && !round.tried && round.kind !== "boss" && round.kind !== "esame" && DV && !it.trap) {
-        var ps = DV.pista(given, accept, articulos());
+      if (verdict === "sbagliato" && !window.Diagnosi && !round.tried && round.kind !== "boss" && round.kind !== "esame") {
+        var ps = J.pista;
         if (ps) {
           round.tried = true; round.lastGiven = String(given).trim(); round.promptAt = Date.now(); round.firstCat = ""; round.firstDiag = null;
           showPrompt(ps, ps.hint.indexOf("La palabra") === 0 || ps.hint.indexOf("Es esa") === 0 ? "🔎 Casi:" : null);
@@ -4725,7 +4669,7 @@
     return p;
   }
 
-  function articulos() { var D = (LG.rules || {}).distract || {}; return (D.artSg || []).concat(D.artPl || []); }
+  function articulos() { return Juez.articulos(); }
   /* What you wrote, with what is not in the right answer marked, and what can
      be said of it for sure: a word missing, one too many, the order, the article. */
   function missedHtml(given, sol) {
@@ -4989,13 +4933,7 @@
   // The register the item asks for (the Portuguese «pra» is fine in
   // speech, not in a formal text): the item's field, its tags, «Trova
   // l'errore» (the written norm); nothing otherwise.
-  function itemRegister(it) {
-    if (!it) return null;
-    if (it.registro) return /^(formal|culto)$/i.test(it.registro) ? "formal" : String(it.registro);
-    if ((it.tags || []).indexOf("formal") >= 0) return "formal";
-    if (it.type === "fixerr" || it.bank === "err") return "formal";
-    return null;
-  }
+  function itemRegister(it) { return Juez.registro(it); }
 
   function markFixed(cat) {
     if (!cat || !state.errs || !state.errs[cat]) return;
