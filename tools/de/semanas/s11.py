@@ -303,7 +303,7 @@ WEEK = {
         # repaso de las semanas 7 a 10
         cz(2, "Escribí el posesivo (de ella).", "Lisa sucht ___ Hund.", "ihren", note="Repaso de la semana 10: «su» de ella → *ihr*; *der Hund* es objeto (acusativo masculino) → *ihren*."),
         tr(2, "En la cocina hay una mesa.", "In der Küche gibt es einen Tisch.", ["In der Küche gibt es einen Tisch.", "Es gibt einen Tisch in der Küche."], "Repaso de la semana 10: *es gibt* + acusativo → *einen Tisch*. Si arrancás con el lugar, *gibt es*."),
-        cz(2, "Escribí el artículo.", "Fahrt ihr mit ___ Straßenbahn?", "der", note="Repaso de la semana 9: *mit* + dativo; *die Straßenbahn* → *mit der*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Fahrt ihr mit ___ Straßenbahn?", "der", note="Repaso de la semana 9: *mit* + dativo; *die Straßenbahn* → *mit der*."),
         cz(2, "Escribí el imperativo de *mitkommen* (a tus amigos).", "___ doch morgen mit!", "Kommt", note="Repaso de las semanas 8 y 9: con *ihr*, la forma de *ihr* sin pronombre: *Kommt mit!*, con el prefijo al final."),
     ],
 }

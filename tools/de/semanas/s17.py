@@ -363,8 +363,8 @@ WEEK = {
         tr(0, "¿Tenés frío?", "Ist dir kalt?", ["Ist dir kalt?", "Ist dir auch kalt?"], "*dir* (dativo) + *ist kalt*. «Bist du kalt?» pregunta si sos frío de carácter."),
         ch(0, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich bin schlecht, ich gehe nach Hause.", ["Ich bin schlecht, ich gehe nach Hause.", "Mir ist schlecht, ich gehe nach Hause.", "Das ist mir egal."], "«Estoy descompuesto» = *Mir ist schlecht*. *Ich bin schlecht* es «soy malo»."),
         # parte 2 — repaso: wo o wohin (semana 14)
-        cz(2, "Escribí el artículo.", "Leg das Rezept bitte auf ___ Tisch. (der Tisch)", "den", note="*legen* = poner: hay destino (*Wohin?*), acusativo: *auf den Tisch*."),
-        cz(2, "Escribí el artículo.", "Das Rezept liegt auf ___ Tisch. (der Tisch)", "dem", note="*liegen* = estar: sin destino (*Wo?*), dativo: *auf dem Tisch*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Leg das Rezept bitte auf ___ Tisch. (der Tisch)", "den", note="*legen* = poner: hay destino (*Wohin?*), acusativo: *auf den Tisch*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Das Rezept liegt auf ___ Tisch. (der Tisch)", "dem", note="*liegen* = estar: sin destino (*Wo?*), dativo: *auf dem Tisch*."),
         tr(2, "Puse los remedios en el cajón.", "Ich habe die Medikamente in die Schublade gelegt.", ["Ich habe die Medikamente in die Schublade gelegt.", "Ich habe die Medikamente in die Schublade getan.", "Ich habe die Tabletten in die Schublade gelegt.", "Ich habe die Tabletten in die Schublade getan."], "«Puse… en» tiene destino: *in die Schublade* (acusativo), con *legen → gelegt*."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error

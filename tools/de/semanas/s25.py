@@ -261,7 +261,7 @@ WEEK = {
         ch(1, "Elegí la forma correcta.", "Ich wünschte, ich ___ mehr Geld.", "hätte", ["hätte", "habe", "hatte"], "*Ich wünschte* + Konjunktiv II."),
         ch(1, "Elegí la forma correcta.", "Wenn es nicht so weit ___, würden wir dich öfter besuchen.", "wäre", ["wäre", "ist", "würde"], "*wenn* irreal + *wäre*."),
         cz(1, "Escribí el Konjunktiv II de *sein*.", "Wenn ich du ___, würde ich das Angebot annehmen.", "wäre", note="*Wenn ich du wäre* = yo que vos."),
-        cz(1, "Escribí la forma que falta.", "Wenn er mehr Zeit hätte, ___ er mehr Sport machen.", "würde", note="Principal: *würde* + infinitivo al final."),
+        cz(1, "Escribí la forma de werden que falta.", "Wenn er mehr Zeit hätte, ___ er mehr Sport machen.", "würde", note="Principal: *würde* + infinitivo al final."),
         cz(1, "Escribí el Konjunktiv II de *haben*.", "Wenn wir ein Auto ___, könnten wir ans Meer fahren.", "hätten", note="*wir hätten*."),
         cz(1, "Escribí el Konjunktiv II de *können*.", "Wenn ich doch nur fliegen ___!", "könnte", note="Deseo irreal: *könnte*."),
         tr(1, "Si fuera rico, viajaría.", "Wenn ich reich wäre, würde ich reisen.", ["Wenn ich reich wäre, würde ich reisen.", "Ich würde reisen, wenn ich reich wäre.", "Wenn ich reich wäre würde ich reisen.", "Ich würde reisen wenn ich reich wäre."], "*wäre* en el *wenn*, *würde* + infinitivo en la principal."),

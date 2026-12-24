@@ -234,7 +234,7 @@ WEEK = {
         cz(0, "Escribí la palabra de Austria y Baviera (pancito).", "Zum Frühstück esse ich eine ___ mit Butter.", "Semmel", note="*die Semmel* = *das Brötchen*."),
         cz(0, "Escribí la palabra austríaca (crema batida).", "Den Apfelstrudel gibt es mit ___.", "Schlagobers", ["Schlagobers", "Obers"], "*das Schlagobers* = *die Schlagsahne*."),
         ty(0, "Escribí el equivalente de Alemania.", "die Erdäpfel (Austria) → die …", "Kartoffeln", ["Kartoffeln", "die Kartoffeln", "Kartoffel", "die Kartoffel"], "*Erdapfel* = «manzana de la tierra», como el francés *pomme de terre*."),
-        ty(0, "Escribí el equivalente de Alemania, con artículo.", "die Marille (Austria)", "die Aprikose", ["die Aprikose", "Aprikose"], "*die Marille* = *die Aprikose* = el damasco."),
+        ty(0, "Escribí el equivalente de Alemania, con der, die o das.", "die Marille (Austria)", "die Aprikose", ["die Aprikose", "Aprikose"], "*die Marille* = *die Aprikose* = el damasco."),
         tr(0, "Este año vamos a Viena. (en austríaco)", "Heuer fahren wir nach Wien.", ["Heuer fahren wir nach Wien.", "Wir fahren heuer nach Wien."], "*heuer* = este año."),
         tr(0, "Quisiera dos kilos de papas. (en austríaco)", "Ich hätte gern zwei Kilo Erdäpfel.", ["Ich hätte gern zwei Kilo Erdäpfel.", "Ich hätte gerne zwei Kilo Erdäpfel.", "Ich möchte zwei Kilo Erdäpfel."], "*Erdäpfel* en Austria; *Kartoffeln* en Alemania."),
         # parte 1 — Suiza
@@ -250,7 +250,7 @@ WEEK = {
         cz(1, "Escribí la palabra suiza (colación de media mañana).", "Um zehn Uhr gibt es den ___.", "Znüni", note="*der Znüni*: «lo de las nueve»."),
         cz(1, "Escribí la palabra suiza (pasaje).", "Ein ___ nach Bern, bitte.", "Billett", note="*das Billett* = *die Fahrkarte*."),
         ty(1, "Escribí el verbo de Alemania.", "grillieren (Schweiz) → …", "grillen", note="Suiza: *grillieren, parkieren*; Alemania: *grillen, parken*."),
-        ty(1, "Escribí en estándar, con artículo.", "Chuchichäschtli → …", "das Küchenkästchen", ["das Küchenkästchen", "Küchenkästchen"], "*ch* suizo = *k* estándar; *-li* = diminutivo (*-chen*)."),
+        ty(1, "Escribí en estándar, con der, die o das.", "Chuchichäschtli → …", "das Küchenkästchen", ["das Küchenkästchen", "Küchenkästchen"], "*ch* suizo = *k* estándar; *-li* = diminutivo (*-chen*)."),
         tr(1, "Mañana estaciono acá. (en suizo)", "Morgen parkiere ich hier.", ["Morgen parkiere ich hier.", "Ich parkiere morgen hier."], "*parkieren* en Suiza."),
         li(1, "Grüezi", ["Grüezi", "Grüß di", "Grüß Sie"], "*Grüezi*: el saludo formal de la Suiza alemana; *Grüß di* y *Grüß Sie* son de Baviera y Austria."),
         # parte 2 — norte, sur, coloquial y falsos amigos

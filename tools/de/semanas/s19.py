@@ -252,7 +252,7 @@ WEEK = {
         ch(0, "¿Qué significa?", "Was machst du beruflich?", "¿De qué trabajás?", ["¿De qué trabajás?", "¿Qué estás haciendo ahora?", "¿Dónde trabajás?"], "*beruflich* = en lo laboral."),
         ch(0, "Elegí la forma correcta.", "«Es un buen cocinero.»", "Er ist ein guter Koch.", ["Er ist ein guter Koch.", "Er ist guter Koch.", "Er ist ein gute Koch."], "Con adjetivo vuelve el artículo, y *ein* + *-er*."),
         cz(0, "Escribí la preposición.", "Ich arbeite ___ Verkäuferin in einem Supermarkt.", "als", note="*als* + profesión, sin artículo."),
-        cz(0, "Escribí la preposición.", "Mein Vater arbeitet ___ der Post.", "bei", note="*bei der Post*: la empresa, con *bei*."),
+        cz(0, "Escribí la preposición.", "Mein Vater arbeitet ___ der Post. (es la empresa)", "bei", note="*bei der Post*: la empresa, con *bei*."),
         cz(0, "Escribí el femenino.", "Sie ist ___ von Beruf. (cocinera)", "Köchin", note="*der Koch → die Köchin*. " + MAY),
         tr(0, "Soy enfermera.", "Ich bin Krankenpflegerin.", ["Ich bin Krankenpflegerin.", "Ich bin Krankenschwester."], "Sin artículo. (*Krankenschwester* es la palabra tradicional.)"),
         tr(0, "¿De qué trabaja usted?", "Was sind Sie von Beruf?", ["Was sind Sie von Beruf?", "Was machen Sie beruflich?", "Was ist Ihr Beruf?", "Was arbeiten Sie?", "Als was arbeiten Sie?"], "La pregunta fija: *von Beruf*."),
@@ -313,7 +313,7 @@ WEEK = {
         tr(2, "Ayer no trabajé en la oficina.", "Gestern habe ich nicht im Büro gearbeitet.", ["Gestern habe ich nicht im Büro gearbeitet.", "Ich habe gestern nicht im Büro gearbeitet."], "*nicht* después del tiempo (*gestern*) y antes del lugar (*im Büro*); el participio cierra."),
         ty(2, "Negá la oración con *nicht*.", "Ich habe den Lebenslauf geschickt.", "Ich habe den Lebenslauf nicht geschickt.", note="Después del objeto (*den Lebenslauf*) y antes del participio."),
         # parte 2 — repaso: wo o wohin, hin/her, tiempo sin preposición (semanas 12 y 14)
-        cz(2, "Escribí el artículo.", "Ich stelle den Laptop auf ___ Schreibtisch. (der Schreibtisch)", "den", note="*stellen* = poner: destino (*Wohin?*), acusativo: *auf den Schreibtisch*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Ich stelle den Laptop auf ___ Schreibtisch. (der Schreibtisch)", "den", note="*stellen* = poner: destino (*Wohin?*), acusativo: *auf den Schreibtisch*."),
         ch(2, "Elegí.", "Mein Büro ist ___ dritten Stock.", "im", ["im", "ins", "in den"], "Dónde, sin movimiento: *in* + dativo → *im dritten Stock*."),
         tr(2, "Puse la llave en el cajón.", "Ich habe den Schlüssel in die Schublade gelegt.", ["Ich habe den Schlüssel in die Schublade gelegt.", "Ich habe den Schlüssel in die Schublade getan.", "Ich legte den Schlüssel in die Schublade."], "«Puse en» = destino: *in die Schublade* (acusativo). Después queda: *Der Schlüssel liegt in der Schublade*."),
         ch(2, "Elegí.", "Die Chefin ist in ihrem Büro und ruft: «Kommen Sie bitte ___!»", "rein", ["rein", "raus", "drinnen"], "Ella está adentro y el otro viene hacia ella: *rein* (*herein*). *drinnen* es dónde, no adónde."),

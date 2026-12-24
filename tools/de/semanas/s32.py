@@ -240,7 +240,7 @@ WEEK = {
         cz(0, "Escribí el verbo que falta.", "Ich möchte eine Frage ___.", "stellen", note="*eine Frage stellen*: con el modal, el verbo va al final en infinitivo."),
         cz(0, "Escribí el participio de *treffen*.", "Wir haben gestern eine Entscheidung ___.", "getroffen", note="*treffen – traf – getroffen*."),
         cz(0, "Escribí la forma de *machen*.", "Mein Kollege ___ immer gute Vorschläge.", "macht", note="*einen Vorschlag machen*; acá en plural: *Vorschläge machen*."),
-        cz(0, "Escribí la negación.", "Das kommt ___ in Frage!", "nicht", note="Frase fija con preposición → *nicht*."),
+        cz(0, "Escribí la negación (no).", "Das kommt ___ in Frage!", "nicht", note="Frase fija con preposición → *nicht*."),
         cz(0, "Escribí la negación.", "Er hat mir ___ Antwort gegeben.", "keine", note="*eine Antwort* → *keine Antwort*."),
         tr(0, "Tenemos que tomar una decisión.", "Wir müssen eine Entscheidung treffen.", note="*treffen* va al final, en infinitivo, por el modal."),
         tr(0, "¿Puedo hacer una pregunta?", "Darf ich eine Frage stellen?", ["Darf ich eine Frage stellen?", "Kann ich eine Frage stellen?"], "*eine Frage stellen*, nunca *machen*."),

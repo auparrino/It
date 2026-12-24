@@ -275,9 +275,9 @@ WEEK = {
         ch(0, "Es viernes a la mañana. Elegí la preposición.", "Ich freue mich ___ das Wochenende.", "auf", ["auf", "über", "an"], "El fin de semana todavía no llegó: *sich freuen auf*."),
         ch(0, "Te acaban de dar una buena noticia. Elegí la preposición.", "Er freut sich ___ die gute Nachricht.", "über", ["über", "auf", "für"], "La noticia ya llegó: *sich freuen über*."),
         cz(0, "Escribí la preposición.", "Erinnerst du dich ___ den Urlaub in Spanien?", "an", note="«Acordarse de» = *sich erinnern an* + acusativo."),
-        cz(0, "Escribí el artículo (die Antwort).", "Wir warten auf ___ Antwort.", "die", note="*auf* + acusativo; el femenino no cambia: *die*."),
-        cz(0, "Escribí el artículo (der Lärm).", "Er ärgert sich über ___ Lärm.", "den", note="*sich ärgern über* + acusativo: *der* → *den*."),
-        cz(0, "Escribí el artículo (der Kurs).", "Sie nimmt an ___ Kurs teil.", "dem", note="*teilnehmen an* + dativo: *an dem Kurs* (o *am Kurs*)."),
+        cz(0, "Escribí el artículo definido (el, la, los) (die Antwort).", "Wir warten auf ___ Antwort.", "die", note="*auf* + acusativo; el femenino no cambia: *die*."),
+        cz(0, "Escribí el artículo definido (el, la, los) (der Lärm).", "Er ärgert sich über ___ Lärm.", "den", note="*sich ärgern über* + acusativo: *der* → *den*."),
+        cz(0, "Escribí el artículo definido (el, la, los) (der Kurs).", "Sie nimmt an ___ Kurs teil.", "dem", note="*teilnehmen an* + dativo: *an dem Kurs* (o *am Kurs*)."),
         cz(0, "Escribí la preposición.", "Meine Eltern machen sich Sorgen ___ mich.", "um", note="*sich Sorgen machen um* + acusativo."),
         tr(0, "Te espero.", "Ich warte auf dich.", note="*warten auf* + acusativo: *auf dich*."),
         tr(0, "¡Esperame! (a un amigo)", "Warte auf mich!", ["Warte auf mich!", "Wart auf mich!", "Warte bitte auf mich!", "Bitte warte auf mich!"], "Imperativo con *du*: *Warte!* (la raíz en *-t* conserva la *-e*). Y «esperar a alguien» lleva *auf*: «Warte mich» es el calco del castellano."),
@@ -336,8 +336,8 @@ WEEK = {
         tr(0, "Él está enamorado de Ana.", "Er ist in Ana verliebt.", ["Er ist in Ana verliebt.", "Er ist in Anna verliebt.", "Er hat sich in Ana verliebt.", "Er hat sich in Anna verliebt."], "«enamorado de» = *verliebt in* + acusativo. Nada de «von»."),
         tr(0, "Todavía no terminé el trabajo.", "Ich bin mit der Arbeit noch nicht fertig.", ["Ich bin mit der Arbeit noch nicht fertig.", "Ich bin noch nicht mit der Arbeit fertig.", "Ich bin noch nicht fertig mit der Arbeit.","Ich habe die Arbeit noch nicht fertig.", "Ich habe die Arbeit noch nicht beendet.", "Ich habe die Arbeit noch nicht fertig gemacht.", "Ich habe die Arbeit noch nicht fertiggemacht."], "«terminar algo» se dice muchas veces *mit etwas fertig sein* (+ dativo)."),
         # parte 2 — repaso: preposiciones de dos casos y Woher/Wo/Wohin (semanas 14 y 20)
-        cz(2, "Escribí el artículo.", "Ich hänge die Jacke an ___ Haken. (der Haken)", "den", note="*hängen* con objeto (colgar algo): destino, acusativo: *an den Haken*."),
-        cz(2, "Escribí el artículo.", "Die Jacke hängt an ___ Haken. (der Haken)", "dem", note="*hängen* sin objeto (estar colgado): dónde, dativo: *an dem Haken* (*am Haken*)."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Ich hänge die Jacke an ___ Haken. (der Haken)", "den", note="*hängen* con objeto (colgar algo): destino, acusativo: *an den Haken*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Die Jacke hängt an ___ Haken. (der Haken)", "dem", note="*hängen* sin objeto (estar colgado): dónde, dativo: *an dem Haken* (*am Haken*)."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error
         fx(0, "Ich warte für den Bus.", "für", "auf", "calco", "*warten* va con *auf* + acusativo: *auf den Bus*. Es el calco de «esperar por»: la preposición alemana no sale del castellano, se aprende con el verbo."),

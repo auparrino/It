@@ -193,6 +193,7 @@ ok(Array.isArray(review), "la coda di ripasso è una lista");
 // (cards already learnt are retired and never come back: only the others)
 Object.keys(state.cards).filter(function (id) { return !Engine.retired(state.cards[id]); }).slice(0, 30).forEach(function (id) {
   state.cards[id].due = Date.now() - 1000;
+  state.cards[id].last = Date.now() - 11 * 86400000;
 });
 ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
 

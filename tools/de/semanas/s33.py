@@ -306,7 +306,7 @@ WEEK = {
         cz(2, "Escribí *frisch* con su terminación.", "Auf dem Bild sieht man einen Tisch mit ___ Obst.", "frischem", note="Sin artículo, dativo neutro (*mit dem*): *-em*, el artículo «escondido» en el adjetivo."),
         # parte 2 — repaso: wo o wohin (semana 14)
         ch(2, "Elegí.", "Häng das nasse Handtuch bitte ___ Balkon!", "auf den", ["auf den", "auf dem", "am"], "*hängen* con objeto = colgar algo: destino, acusativo: *auf den Balkon*."),
-        cz(2, "Escribí el artículo.", "Das frisch gewaschene Handtuch hängt auf ___ Balkon. (der Balkon)", "dem", note="*hängen* sin objeto = estar colgado: dónde, dativo: *auf dem Balkon*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Das frisch gewaschene Handtuch hängt auf ___ Balkon. (der Balkon)", "dem", note="*hängen* sin objeto = estar colgado: dónde, dativo: *auf dem Balkon*."),
         tr(2, "Las llaves están en el cajón.", "Die Schlüssel liegen in der Schublade.", ["Die Schlüssel liegen in der Schublade.", "Die Schlüssel sind in der Schublade."], "Sin movimiento: *in der Schublade* (dativo), con *liegen*."),
         # encontrá el error, dictado y repaso (semanas 12 a 30)
         fx(0, "Wir hörten die lachend Kinder im Garten.", "lachend Kinder", "lachenden Kinder", "adjetivo", "Delante del sustantivo, el participio se declina como cualquier adjetivo: *die lachenden Kinder*. Sin terminación solo va cuando dice «cómo»: *Sie kamen lachend herein*."),

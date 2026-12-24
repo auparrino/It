@@ -258,7 +258,7 @@ WEEK = {
         ch(1, "¿Qué significa?", "Die Wohnung ist zu teuer.", "El departamento es demasiado caro.", ["El departamento es demasiado caro.", "El departamento es muy caro.", "El departamento también es caro."], "*zu* + adjetivo = demasiado."),
         ch(1, "Elegí la forma correcta.", "Die Wohnung hat ___ Balkon.", "einen", ["einen", "ein", "einem"], "*haben* también lleva acusativo."),
         cz(1, "Escribí la forma de *geben*.", "Im Bad ___ es eine Dusche.", "gibt", note="*Im Bad* primero → *gibt es*."),
-        cz(1, "Escribí el artículo (acusativo).", "Es gibt ___ Kühlschrank.", "einen", note="*der Kühlschrank* → *einen*."),
+        cz(1, "Escribí el artículo (acusativo).", "Es gibt ___ Kühlschrank. (una)", "einen", note="*der Kühlschrank* → *einen*."),
         cz(1, "Escribí la negación.", "Es gibt ___ Aufzug. (der Aufzug)", "keinen", note="*kein* + *-en* en acusativo masculino."),
         cz(1, "Escribí el adjetivo (tranquilo).", "Die Straße ist sehr ___.", "ruhig", note="*ruhig* ↔ *laut*. Sin terminación."),
         cz(1, "Escribí el adjetivo (acogedor).", "Unser Wohnzimmer ist ___.", "gemütlich", note="*gemütlich*: típico para casas y bares."),
@@ -272,7 +272,7 @@ WEEK = {
         cz(1, "Escribí el plural. (das Zimmer, –)", "Die Wohnung hat drei ___.", "Zimmer", note="*das Zimmer, –*: sin cambio, solo cambia el artículo (*die Zimmer*). " + MAY),
         # parte 1 — jemand, nichts, einen, welche
         cz(1, "Escribí el pronombre (uno).", "Hast du einen Kuli? – Ja, ich habe ___.", "einen", note="*der Kuli* → *einen* solo, sin sustantivo: no alcanza con «Ja, ich habe»."),
-        cz(1, "Escribí el pronombre.", "Gibt es noch Brötchen? – Ja, es gibt noch ___.", "welche", note="Para un plural (o algo que no se cuenta), *welche*: «unos», «algo»."),
+        cz(1, "Escribí el pronombre.", "Gibt es noch Brötchen? – Ja, es gibt noch ___. (algunos)", "welche", note="Para un plural (o algo que no se cuenta), *welche*: «unos», «algo»."),
         cz(1, "Escribí el pronombre (ninguno).", "Hast du ein Fahrrad? – Nein, ich habe ___.", "keins", ["keins", "keines"], "*das Fahrrad* → *keins* (o *keines*), con la *-s* del neutro."),
         ch(1, "Elegí la palabra.", "Ist ___ zu Hause? – Nein, niemand.", "jemand", ["jemand", "etwas", "nichts"], "Personas: *jemand* (alguien) / *niemand* (nadie). *etwas/nichts* son para cosas."),
         ch(1, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich höre nicht nichts.", ["Ich höre nicht nichts.", "Ich höre heute nichts.", "Niemand ist zu Hause."], "Una sola negación: *Ich höre nichts* (no oigo nada). La doble negación es del castellano."),
@@ -309,7 +309,7 @@ WEEK = {
         di(1, "Es gibt keinen Schrank im Schlafzimmer.", note="*es gibt* + acusativo: *keinen Schrank*, con -en. *im* = *in dem*."),
         # repaso de las semanas 6 a 9
         cz(2, "Escribí el imperativo de *nehmen* (a un amigo).", "___ die U-Bahn!", "Nimm", note="Repaso de la semana 9: de *du nimmst* sacás *du* y *-st* → *Nimm!*. El cambio e → i se queda."),
-        cz(2, "Escribí el artículo.", "Ich fahre mit ___ Fahrrad zur Arbeit.", "dem", note="Repaso de la semana 9: *mit* + dativo; *das Fahrrad* → *mit dem Fahrrad*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Ich fahre mit ___ Fahrrad zur Arbeit.", "dem", note="Repaso de la semana 9: *mit* + dativo; *das Fahrrad* → *mit dem Fahrrad*."),
         tr(2, "Tengo que levantarme temprano.", "Ich muss früh aufstehen.", note="Repaso de las semanas 7 y 8: con modal, el separable va entero al final: *aufstehen*. El «me» no se traduce."),
         cz(2, "Escribí la forma de *fernsehen*.", "Am Abend ___ er fern.", "sieht", note="Repaso de las semanas 6 y 8: *sehen* → *er sieht*, y *fernsehen* hace lo mismo: *er sieht … fern*."),
     ],

@@ -1271,7 +1271,7 @@ WEEKS.append({
         cz(1, "Escribí el artículo en acusativo.", "Ich habe ___ Hund. (un)", "einen", note="Masculino objeto: *einen*."),
         cz(1, "Escribí el artículo en acusativo.", "Wir haben ___ Katze. (una)", "eine", note="Femenino: no cambia."),
         cz(1, "Escribí el artículo en acusativo.", "Er hat ___ Fahrrad. (una bici: das Fahrrad)", "ein", note="Neutro: no cambia."),
-        cz(1, "Escribí el artículo en acusativo.", "Ich brauche ___ Tisch. (la mesa)", "den", note="*der Tisch* → *den Tisch*."),
+        cz(1, "Escribí el artículo definido (el, la, los) en acusativo.", "Ich brauche ___ Tisch. (la mesa)", "den", note="*der Tisch* → *den Tisch*."),
         cz(1, "Escribí el artículo en acusativo.", "Sie hat ___ Bruder. (ningún)", "keinen", note="*kein* también cambia: *keinen*."),
         cz(1, "Escribí la palabra.", "Hast du ___? (hermanos, en general)", "Geschwister", note="*die Geschwister* = hermanos y hermanas. " + MAY),
         cz(1, "Escribí *mein* o *meine*.", "___ Schwester heißt Ana.", "Meine", note="*die Schwester* → *meine*, como *eine*."),
@@ -1337,7 +1337,7 @@ WEEKS.append({
         cz(2, "Escribí el pronombre (er, sie o es).", "Wo ist die Tasche? – ___ ist hier.", "Sie", note="Repaso de la semana 3: *die Tasche* → *sie*, aunque sea una cosa. El pronombre copia el artículo alemán."),
         tr(2, "¿Dónde vive usted, señora Weber?", "Wo wohnen Sie, Frau Weber?", ["Wo wohnen Sie, Frau Weber?", "Frau Weber, wo wohnen Sie?"], "Repaso: W-Frage con el verbo segundo y, con *Sie*, la forma de *wir*: *wohnen*."),
         tr(2, "No es una mesa, es una silla.", "Das ist kein Tisch, das ist ein Stuhl.", ["Das ist kein Tisch, das ist ein Stuhl.", "Das ist kein Tisch. Das ist ein Stuhl.", "Das ist kein Tisch, sondern ein Stuhl."], "Repaso de la semana 3: «no es un» = *kein*, no *nicht ein*. *Tisch* y *Stuhl* son masculinos."),
-        cz(2, "Escribí el artículo.", "___ Mädchen da heißt Lea. (la chica de allá)", "Das", note="Repaso de la semana 3: todo lo que termina en *-chen* es neutro, aunque sea una chica."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "___ Mädchen da heißt Lea. (la chica de allá)", "Das", note="Repaso de la semana 3: todo lo que termina en *-chen* es neutro, aunque sea una chica."),
     ],
 })
 
@@ -1618,7 +1618,7 @@ WEEKS.append({
         ch(2, "¿Qué decís?", "Ya no querés nada más.", "Nein, danke. Das ist alles.", ["Nein, danke. Das ist alles.", "Ja, bitte. Das ist alles.", "Nein, bitte. Das ist alles."], "*Nein, danke. Das ist alles.*"),
         ch(2, "¿Cuál es la frase hecha?", "Comprás tomates en la feria:", "auf dem Markt", ["auf dem Markt", "auf das Markt", "auf die Markt"], "Frase hecha: *auf dem Markt* (en el mercado)."),
         ch(2, "Elegí la forma correcta.", "«Quisiera un kilo de tomates.»", "Ich hätte gern ein Kilo Tomaten.", ["Ich hätte gern ein Kilo Tomaten.", "Ich hätte gern ein Kilo von Tomaten.", "Ich hätte gern einen Kilo Tomaten."], "Sin «de», y *das Kilo* → *ein Kilo*."),
-        cz(2, "Escribí el artículo en acusativo.", "Ich hätte gern ___ Kaffee.", "einen", note="*der Kaffee* → *einen Kaffee*."),
+        cz(2, "Escribí el artículo en acusativo.", "Ich hätte gern ___ Kaffee. (un)", "einen", note="*der Kaffee* → *einen Kaffee*."),
         cz(2, "Escribí la forma de *nehmen* (me pido).", "Ich ___ ein Wasser.", "nehme", note="*ich nehme*: con *ich*, *nehmen* es regular."),
         cz(2, "Escribí la palabra que falta.", "Ich hätte ___ ein Brötchen.", "gern", ["gern", "gerne"], "*Ich hätte gern* (o *gerne*)."),
         cz(2, "Escribí la palabra que falta.", "Ein Kilo Äpfel, ___. (por favor)", "bitte", note="*bitte* = por favor."),

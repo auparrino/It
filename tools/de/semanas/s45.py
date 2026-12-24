@@ -315,7 +315,7 @@ WEEK = {
         cz(2, "Escribí la palabra («número de expediente»).", "Bitte geben Sie stets das ___ an.", "Aktenzeichen", note="*das Aktenzeichen* (Az.). " + MAY),
         cz(2, "Escribí la palabra.", "Wir setzen Sie hiermit in ___, dass Ihr Antrag bewilligt wurde.", "Kenntnis", note="*jemanden in Kenntnis setzen* = informar. " + MAY),
         cz(2, "Escribí *beifügen* en la construcción *sein + zu*.", "Die Unterlagen sind dem Antrag ___.", "beizufügen", note="Separable: el *zu* va en el medio, *bei·zu·fügen*."),
-        cz(2, "Escribí el artículo en genitivo.", "Der Widerspruch ist innerhalb ___ Monats einzulegen.", "eines", note="*innerhalb* + genitivo: *eines Monats*."),
+        cz(2, "Escribí el artículo en genitivo.", "Der Widerspruch ist innerhalb ___ Monats einzulegen. (un mes)", "eines", note="*innerhalb* + genitivo: *eines Monats*."),
         tr(2, "Su solicitud fue rechazada.", "Ihr Antrag wurde abgelehnt.", ["Ihr Antrag wurde abgelehnt.", "Ihr Antrag ist abgelehnt worden."], "Pasiva: *wurde abgelehnt*. *Ihr* (usted) con mayúscula."),
         ty(2, "Pasá a alemán llano, con *müssen* y *Sie*.", "Der Antrag ist bis Freitag einzureichen.", "Sie müssen den Antrag bis Freitag einreichen.",
            V("Sie müssen den Antrag bis Freitag ", ["einreichen", "abgeben"], ".")
@@ -342,7 +342,7 @@ WEEK = {
         di(1, "Hiermit beantrage ich einen neuen Termin bei Ihrem Sachbearbeiter.", note="*einen neuen Termin*: acusativo masculino, *-en* en las dos palabras. *bei Ihrem Sachbearbeiter*: *bei* pide dativo, con *-em*."),
         di(2, "Bitte fügen Sie dem Antrag eine Kopie Ihres Ausweises bei.", note="*beifügen* + dativo: *dem Antrag* (*-m*). *Ihres Ausweises*: genitivo masculino, *-es* en el posesivo y en el sustantivo. *bei* va al final: es separable."),
         # repaso intercalado
-        cz(2, "Escribí el artículo.", "Das Formular liegt schon auf ___ Schreibtisch des Sachbearbeiters.", "dem", note="Repaso (semana 14): *liegen* es un estado (¿dónde?): dativo, *auf dem Schreibtisch*. Con *legen* (lo ponés ahí) sería *auf den Schreibtisch*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Das Formular liegt schon auf ___ Schreibtisch des Sachbearbeiters.", "dem", note="Repaso (semana 14): *liegen* es un estado (¿dónde?): dativo, *auf dem Schreibtisch*. Con *legen* (lo ponés ahí) sería *auf den Schreibtisch*."),
         cz(1, "Escribí *wurde* o *würde*.", "Ich ___ mich freuen, wenn Sie mir bald antworten könnten.", "würde", note="Repaso (semana 25): cortesía = Konjunktiv II, *würde* + infinitivo (con *ü*). *wurde* es pasado: «me alegré». En una carta formal, esa diéresis es la diferencia entre pedir y contar."),
         cz(1, "Escribí la palabra (da- + preposición).", "Ich möchte Sie ___ hinweisen, dass die Frist morgen endet.", "darauf", note="Repaso (semana 22): *hinweisen auf* + una oración con *dass* → *darauf hinweisen, dass …*. El *da(r)-* anuncia la oración que viene."),
         tr(2, "Cuando llegó la carta, el plazo ya había vencido. (vencer un plazo: ablaufen)", "Als der Brief ankam, war die Frist schon abgelaufen.", [a + b for a in ("Als der Brief ankam, ", "Als der Brief kam, ", "Als das Schreiben ankam, ") for b in ("war die Frist schon abgelaufen.", "war die Frist bereits abgelaufen.")], "Repaso (semanas 21 y 28): una vez en el pasado → *als*. Lo anterior va en Plusquamperfekt con *sein* (*war … abgelaufen*), porque *ablaufen* no tiene objeto."),

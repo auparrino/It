@@ -268,7 +268,7 @@ WEEK = {
         tr(2, "Mañana voy a lo de mis viejos.", "Morgen fahre ich zu meinen Eltern.", ["Morgen fahre ich zu meinen Eltern.", "Ich fahre morgen zu meinen Eltern.", "Morgen gehe ich zu meinen Eltern.", "Ich gehe morgen zu meinen Eltern."], "«a lo de» (persona) = *zu* + dativo plural: *zu meinen Eltern*. Estando allá: *bei meinen Eltern*."),
         tr(2, "Me voy tres semanas a Italia.", "Ich fahre für drei Wochen nach Italien.", ["Ich fahre für drei Wochen nach Italien.", "Ich fliege für drei Wochen nach Italien.", "Ich fahre drei Wochen nach Italien.", "Ich fliege drei Wochen nach Italien.", "Für drei Wochen fahre ich nach Italien.", "Für drei Wochen fliege ich nach Italien."], "Duración prevista: *für drei Wochen*. *seit* sería algo que ya empezó."),
         ch(2, "Elegí la preposición.", "Der neue Kurs beginnt ___ zwei Wochen. (dentro de dos semanas)", "in", ["in", "nach", "vor"], "Plazo hacia el futuro: *in zwei Wochen*. *vor* = hace; *nach* = después de algo."),
-        cz(2, "Escribí el artículo.", "Er hängt das Bild an ___ Wand. (die Wand)", "die", note="*hängen* con objeto: destino, acusativo: *an die Wand*. Después: *Das Bild hängt an der Wand*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Er hängt das Bild an ___ Wand. (die Wand)", "die", note="*hängen* con objeto: destino, acusativo: *an die Wand*. Después: *Das Bild hängt an der Wand*."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error
         fx(0, "Das ist der Mann, den mir geholfen hat.", "den", "der", "caso", "El caso del relativo lo decide la relativa: ahí el hombre es quien ayuda, el sujeto → *der*. Que la principal diga *der Mann* no alcanza para saberlo."),

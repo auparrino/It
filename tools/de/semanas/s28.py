@@ -246,7 +246,7 @@ WEEK = {
         ch(1, "¿Preposición o conjunción?", "___ dem Essen trinken wir einen Kaffee.", "Nach", ["Nach", "Nachdem", "Danach"], "Con un sustantivo va la preposición *nach* + dativo."),
         cz(1, "Escribí el conector (después de que).", "___ wir das Haus gekauft hatten, hatten wir kein Geld mehr.", "Nachdem", note="Plusquamperfekt en la subordinada: *nachdem*."),
         cz(1, "Escribí *hatte* o *war*.", "Nachdem sie zurückgekehrt ___, suchte sie eine Wohnung.", "war", note="*zurückkehren* es movimiento: *war zurückgekehrt*."),
-        cz(1, "Escribí el conector (antes de que).", "Er las alles noch einmal, ___ er den Brief abschickte.", "bevor", note="«Antes de mandarla»: *bevor* + oración."),
+        cz(1, "Escribí el conector (antes de que).", "Er las alles noch einmal, ___ er den Brief abschickte.", "bevor", note="«Antes de mandarla»: *bevor* + oración.", accept=["bevor", "ehe"]),
         cz(1, "Escribí el conector (en cuanto).", "Ich komme, ___ ich fertig bin.", "sobald", note="*sobald* + presente, aunque hable del futuro."),
         cz(1, "Escribí *gründen* en Präteritum.", "Nachdem er sein Studium abgebrochen hatte, ___ er eine Firma.", "gründete", note="Principal en Präteritum, con el verbo primero: *gründete er*."),
         tr(1, "Después de comer, fuimos al parque.", "Nachdem wir gegessen hatten, gingen wir in den Park.", ["Nachdem wir gegessen hatten, gingen wir in den Park.", "Nachdem wir gegessen hatten, sind wir in den Park gegangen.", "Wir gingen in den Park, nachdem wir gegessen hatten.", "Nach dem Essen gingen wir in den Park.", "Nach dem Essen sind wir in den Park gegangen."], "«Después de + infinitivo» = *nachdem* + oración completa (o *nach dem Essen*)."),

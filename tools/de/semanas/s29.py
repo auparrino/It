@@ -237,7 +237,7 @@ WEEK = {
         li(1, "Zeugnis", ["Zeugnis", "Zeichnung", "Zeugen"], "*das Zeugnis* = el boletín, el certificado."),
         # parte 1 — repaso: aber o sondern
         ch(1, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich will nicht Medizin studieren, aber Jura.", ["Ich will nicht Medizin studieren, aber Jura.", "Ich will nicht Medizin studieren, sondern Jura.", "Ich will Medizin studieren, aber es ist sehr schwer."], "«no Medicina, sino Derecho»: corregís lo negado → *sondern*. *aber* es «pero» (agrega un contraste)."),
-        cz(1, "Escribí *aber* o *sondern*.", "Das Studium ist nicht kostenlos, ___ es ist günstig.", "aber", note="No reemplaza lo negado («no es gratis, pero es barato»): *aber*. Con «sino» sería *sondern* sin repetir el verbo: *nicht kostenlos, sondern günstig*."),
+        cz(1, "Escribí *aber* o *sondern*.", "Das Studium ist nicht kostenlos, ___ die Qualität ist sehr gut.", "aber", note="No corrige lo negado, agrega otra cosa: «no es gratis, pero la calidad es muy buena» → *aber*. *sondern* reemplaza: *nicht kostenlos, sondern günstig*."),
         tr(1, "No estudio en Berlín, sino en Leipzig.", "Ich studiere nicht in Berlin, sondern in Leipzig.", note="«sino» después de *nicht* = *sondern*."),
         # parte 2 — je … desto y el sistema educativo
         ch(2, "Elegí la palabra.", "Je mehr du lernst, ___ besser wird deine Note.", "desto", ["desto", "als", "dann"], "*je … desto*."),

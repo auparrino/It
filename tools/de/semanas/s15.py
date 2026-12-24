@@ -296,8 +296,8 @@ WEEK = {
         di(0, "Ich probiere den grünen Rock an.", note="*den grünen*: acusativo masculino, las dos palabras terminan en *-n*. Si te sonó «de grüne», escuchalo más lento."),
         di(2, "Das weiße Hemd gefällt mir nicht.", ["Das weisse Hemd gefällt mir nicht."], "*das weiße Hemd* es el sujeto (nominativo neutro): adjetivo en *-e*. Ojo: *das Hemd* es neutro aunque «la camisa» sea femenino."),
         # repaso intercalado
-        cz(2, "Escribí el artículo.", "Die Jacke hängt schon in ___ Schrank.", "dem", note="Repaso (semana 14): *hängen* acá es un estado: ¿dónde? → dativo masculino, *in dem Schrank* (*im Schrank*)."),
-        cz(2, "Escribí el artículo.", "Leg den Pullover bitte auf ___ Bett!", "das", note="Repaso (semana 14): *legen* es una acción: ¿adónde? → acusativo neutro, *auf das Bett* (o *aufs Bett*)."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Die Jacke hängt schon in ___ Schrank.", "dem", note="Repaso (semana 14): *hängen* acá es un estado: ¿dónde? → dativo masculino, *in dem Schrank* (*im Schrank*)."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Leg den Pullover bitte auf ___ Bett!", "das", note="Repaso (semana 14): *legen* es una acción: ¿adónde? → acusativo neutro, *auf das Bett* (o *aufs Bett*)."),
         tr(2, "Le regalo una blusa a mi hermana.", "Ich schenke meiner Schwester eine Bluse.", ["Meiner Schwester schenke ich eine Bluse."], "Repaso (semana 13): quien recibe va en dativo (*meiner Schwester*) y lo que se regala en acusativo (*eine Bluse*). Sin «le» ni «a»: el caso ya lo dice."),
         tr(2, "Ayer me probé una campera.", "Ich habe gestern eine Jacke anprobiert.", ["Gestern habe ich eine Jacke anprobiert."], "Repaso (semana 11): *anprobieren* termina en *-ieren*, así que el participio va sin *ge-*: *anprobiert* (no «angeprobiert»). Va con *haben*, y el «me» no se traduce."),
         # producción
