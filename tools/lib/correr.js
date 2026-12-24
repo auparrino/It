@@ -1,14 +1,21 @@
 /* Las mismas pruebas de «npm test», varias a la vez (npm run test:rapido).
  *
  *   node tools/lib/correr.js [filtro]      solo las que tengan ese texto
+ *   node tools/lib/correr.js de            las del alemán, y las comunes que se pueden correr para un idioma
  *
  * Lee los comandos de package.json (test:it, test:pt…): no hay otra lista. */
 "use strict";
 var cp = require("child_process"), path = require("path"), os = require("os");
 var ROOT = path.join(__dirname, "..", ".."), S = require(path.join(ROOT, "package.json")).scripts, F = process.argv[2] || "";
+var LANG = /^(it|pt|de|el)$/.test(F) ? F : "", UNO = /(test_apoyo|test_coherencia|test_exigencia|test_gramlet|check_eligiendo|check_expediente)\.js$|test_norma43\.py$/;
 var cmds = [];
 Object.keys(S).filter(function (k) { return /^test:(it|pt|de|el|lib|content)$/.test(k); }).forEach(function (k) {
-  S[k].split("&&").map(function (c) { return c.trim(); }).forEach(function (c) { if (c && c.indexOf(F) >= 0) cmds.push(c); });
+  S[k].split("&&").map(function (c) { return c.trim(); }).forEach(function (c) { 
+    if (!c) return;
+    if (!LANG) { if (c.indexOf(F) >= 0) cmds.push(c); }
+    else if (c.indexOf("tools/" + LANG + "/") >= 0) cmds.push(c);
+    else if (UNO.test(c)) cmds.push(c + " " + LANG);
+  });
 });
 var i = 0, vivos = 0, mal = [], t0 = Date.now(), N = Math.max(2, Math.min(8, os.cpus().length));
 function uno() {
