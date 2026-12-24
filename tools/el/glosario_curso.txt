@@ -171,3 +171,17 @@
 στους = σε + τους | a los, en los (masculino)
 στις = σε + τις | a las, en las (femenino)
 στα = σε + τα | a los, en los (neutro)
+# el artículo: el caso, que es lo que distingue cada forma
+ο = ο | el (masculino, nominativo)
+η = η | la (femenino, nominativo)
+οι = οι | los, las (masculino o femenino, nominativo)
+τον = τον | el, al (masculino, acusativo); lo
+την = την | la, a la (femenino, acusativo); la
+τη = τη | la, a la (femenino, acusativo); la
+του = του | del (masculino o neutro, genitivo); su (de él); le
+της = της | de la (femenino, genitivo); su (de ella); le
+των = των | de los, de las (genitivo)
+τους = τους | los, a los (masculino, acusativo); su (de ellos); les
+τις = τις | las, a las (femenino, acusativo)
+το = το | el, la (neutro); lo
+τα = τα | los, las (neutro)

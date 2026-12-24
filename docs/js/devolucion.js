@@ -530,7 +530,7 @@
     } else if (gw.length > 1 || aw.length > 1) return "";
     if (!g || !a || g.toLowerCase() === a.toLowerCase()) return "";
     if (o.why && String(o.why).toLowerCase().split(/[^a-zà-öø-ÿ\u0370-\u03ff']+/).indexOf(g.toLowerCase()) >= 0) return "";
-    var vg = verbo(g), va = verbo(a), bare = function (l) { return String(l).toLowerCase().replace(/^\S+\s/, ""); };
+    var vg = verbo(g), va = verbo(a), bare = function (l) { return String(l).toLowerCase().replace(/^\S+\s+/, ""); };
     var o2 = function (l) { return l.map(function (p) { return "*" + p + "*"; }).join(", ").replace(/, ([^,]*)$/, " o $1"); };
     if (vg && va) {
       var suya = D[g.toLowerCase()];
@@ -551,7 +551,7 @@
     // a verb against something that is not one («meinen» of *mein*): the dictionary has the other word
     if (vg || va) return "";
     var dg = D[g] || D[g.toLowerCase()], da = D[a] || D[a.toLowerCase()];
-    if (!dg || !da || dg[1] === da[1] || (bare(dg[0]) === bare(da[0]) && /^\S+\s/.test(dg[0])) || dg[2] > weekNow(o.week)) return "";
+    if (!dg || !da || dg[1] === da[1] || (bare(dg[0]) === bare(da[0]) && /\s/.test(dg[0] + da[0])) || dg[2] > weekNow(o.week)) return "";
     if (dg[0].toLowerCase() !== g.toLowerCase() && /^[a-záéíóúñü]+([aeií]r)(se)?\b/.test(dg[1])) return "";   // «έκλεισα: cerrar» does not say which form it is
     return "*" + g + "*: " + plain(dg[1], o.week).replace(/\.$/, "") + ".";
   }
