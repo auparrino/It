@@ -403,7 +403,10 @@
     var hasExample = head.some(function (h) { return EXAMPLE_COL.test(strip(h)); });
     var key = function (q) { return q.prompt + "|" + q.stem + "|" + q.answer; };
     var tries = [];
+    // a person the course hardly uses (*tu* in Brazil) is shown, not asked
+    var rara = (((root.LANG || {}).rules || {}).persons || {}).rara;
     t.rows.forEach(function (r, ri) {
+      if (rara && strip(r[0]).toLowerCase() === rara) return;
       for (var c = 1; c < r.length; c++) {
         var cell = strip(r[c]), hc = strip(head[c] || "");
         // A column without a name in a table that names them (the second

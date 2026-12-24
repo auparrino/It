@@ -401,6 +401,8 @@
        away by mere resemblance. */
     // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
     rivals: {
+      // «i bambini → loro», pronoun of the subject: among the others of the subject
+      own: { "d08-001": ["noi", "voi", "lui"] },
       gender: [["o", "a"], ["i", "e"]], me: /(^|[^a-zà-ÿ])(sono|sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarei|sarai|saresti|saremo|saremmo|sia|fossi|fossimo|essermi|mi sento|ci sentiamo)([^a-zà-ÿ]|$)/,
       endings: ["amente", "mente", "issimo", "issima", "a", "e", "i", "o"],
       infinitive: /(are|ere|ire|rre|arsi|ersi|irsi)$/, nounAfter: /^(un|uno|una|questo|questa|quel|quella|mio|mia|tuo|tua|suo|sua|senza|di|del|della|dello|al|alla|nel|nella|dal|dalla|col|sul|sulla|grande|grandi)$/,

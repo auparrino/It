@@ -71,7 +71,7 @@
     quien: "Tocá un nombre y después su lugar. Nadie te dice cuál está mal: lo bien puesto se confirma de a tres.",
     fechas: "Cada papel va en el día en que se escribió. Nadie te dice cuál está mal: lo bien puesto se confirma de a tres.",
     interprete: "Tenés el papel delante. Dejá pasar lo que está bien traducido y frená lo que no. Al final se ve si tenías razón.",
-    camino: "El papel con las indicaciones queda a la vista. Si algo de lo que ves no coincide con él, volvé al cruce."
+    camino: "El papel con las indicaciones queda siempre abajo. Si algo de lo que ves no coincide con él, volvé al cruce."
   };
   function fin(c, r) {
     return head(c, "resuelto") + "<h1>" + esc(c.fin.t) + '</h1><div class="card ex-sol"><p>' + mk(c.fin.p) + "</p></div>" +
