@@ -184,7 +184,7 @@ function aiAnswer(body) {
   await page.evaluate(() => { const s = window.__test.state(); s.unlocked = 30; });
   await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]"); await page.waitForTimeout(300);
   await page.click("[data-week='30']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; })); await page.waitForSelector(".missions");
-  const msc = await page.$$eval("[data-m='scrivi']", els => els.map(e => e.textContent));
+  const msc = await page.$$eval("[data-m='scrivi']", els => els.map(e => { const h = (e.closest(".missions") || e).previousElementSibling; return e.textContent + " " + (h ? h.textContent : ""); }));   // («Si querés más · todo opcional»)
   if (!msc.length || !/opcional/.test(msc[0])) fail("semana 30: el Scrivi corto no dice «opcional»: " + msc.join("|"));
   await page.$eval("[data-m='tr-scr']", b => b.click());
   if (await page.waitForSelector("#stratgo", { timeout: 1500 }).catch(() => null)) await page.click("#stratgo");

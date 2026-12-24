@@ -10120,7 +10120,7 @@
         if (g && window.Diagnosi && typeof Diagnosi.addWords === "function") { try { Diagnosi.addWords(Object.keys(g)); } catch (e) { /* */ } }
       })
       .catch(function () { /* sin glosario */ });
-    if (hasData("toque.json")) fetch(DATA("toque.json"))
+    if (!hasData("glossario.json") && hasData("toque.json")) fetch(DATA("toque.json"))
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (g) { toque = g; })
       .catch(function () { /* sin tocar */ });

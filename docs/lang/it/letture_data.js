@@ -675,7 +675,7 @@
       questions: [
         ["¿Cuántos tortellini compra al final?", ["medio kilo", "un kilo", "dos kilos", "ninguno"], "medio kilo"],
         ["¿Qué se olvidó de comprar?", ["las servilletas", "el vino", "el pan", "el queso"], "las servilletas"],
-        ["¿Con qué termina la cena?", ["sin un tortellino, y con dos postres", "con medio kilo de tortellini de más y un poco de vino", "todo el vino", "el pan"], "sin un tortellino, y con dos postres"]
+        ["¿Con qué termina la cena?", ["sin un tortellino, y con dos postres", "con medio kilo de tortellini de más y un poco de vino", "con una pelea por el pan", "sin postre, porque no alcanzó"], "sin un tortellino, y con dos postres"]
       ],
       hunt: { label: "Tocá la palabrita que reemplaza una cantidad o «de eso»", targets: ["ne"] } },
 
