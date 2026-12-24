@@ -276,7 +276,10 @@
   function infinitive(w) {
     var D = root.Diagnosi, l = low(w);
     if (((root.VERBOS_DATA || {}).verbos || []).some(function (x) { return x.v === l; }) && !(LG.code === "el")) return true;
-    return !!(RV.infinitive && RV.infinitive.test(l) && D && D.verbForms);
+    if (!(RV.infinitive && RV.infinitive.test(l) && D && D.verbForms)) return false;
+    // «for», «puder», «vier» end like one, and are forms of ir, poder, vir
+    var vf = []; try { vf = D.verbForms(l) || []; } catch (e) { vf = []; }
+    return !vf.length || vf.some(function (x) { return low(x.lemma) === l; });
   }
   function isVerb(w) {
     var D = root.Diagnosi;
@@ -431,6 +434,29 @@
     if (opts.length < 2) return null;
     return asChoice(it, opts.slice(0, 3).concat([ans]), o);
   }
+  /* A translation, to choose: the sentence with one gap, where its rule is
+     (the word the note marks; if it marks none, the verb or a short word), and
+     the forms that compete there.  Four whole sentences that differ in a word
+     are read four times, and the odd one is thrown out at a glance. */
+  function hueco(it, o) {
+    o = o || {};
+    var ans = String(it.answer || "").trim(), toks = ans.split(/\s+/), acc = (it.accept || []).concat([ans]);
+    if (toks.length < 3 || /[|\/]/.test(ans) || spanish(it) || (RV.own || {})[it.id] === null) return null;
+    var base = { week: o.week, known: o.known, rnd: o.rnd, text: text(it), not: [], sentence: ans, source: fromSpanish(it) };
+    var plano = function (s) { return fold(s).replace(/[^\p{L}\s']/gu, "").replace(/\s+/g, " ").trim(); }, ok = {}, nota = {};
+    acc.forEach(function (a) { ok[plano(a)] = 1; });
+    (String(it.note || "").replace(/\*\*/g, "").match(/\*[^*]+\*/g) || []).forEach(function (m) { (low(m).match(W) || []).forEach(function (w) { nota[w] = 1; }); });
+    var l = keysOf(toks, base).sort(function (a, b) { return (nota[low(b.w)] ? 10 : 0) + b.s - (nota[low(a.w)] ? 10 : 0) - a.s; });
+    for (var j = 0; j < l.length; j++) {
+      var k = l[j], m = /^([«"(¿¡]*)(.*?)([.,;:!?»")…]*)$/.exec(toks[k.i]), con = function (x) { var c = toks.slice(); c[k.i] = m[1] + x + m[3]; return c.join(" "); };
+      var r = k.r.filter(function (x) { var s = con(x); return !ok[plano(s)] && !/(^|\s)(\S+)\s\2(\s|$)/.test(low(s)); });
+      if (r.length < 2) continue;
+      var c = asChoice(it, r.slice(0, 3).concat([k.w]), o);
+      c.prompt = "Completá: «" + String(it.stem || "").replace(/^[¡¿]?«|»[.!?]?$/g, "") + "»"; c.stem = con("___"); c.answer = k.w; c.accept = [k.w]; c.frase0 = ans;
+      return c;
+    }
+    return null;
+  }
   function asChoice(it, options, o) {
     var c = copyOf(it);
     c.type = "choice"; c.orig = it.type; c.recog = true;
@@ -512,7 +538,7 @@
     return bad.some(function (x) { return (RV.marks ? low(x) !== low(answer) : fold(x) !== fold(answer)) && (low(x).match(W) || []).every(function (w) { return a[w] || real(w); }); });
   }
 
-  var api = { learn: learn, real: real, allReal: allReal, of: of, named: namedIn, choice: choice, build: build, gap: gap, fair: fair, fold: fold, tenseOf: tenseOf, cruza: cruza, esDe: esDe };
+  var api = { learn: learn, real: real, allReal: allReal, of: of, named: namedIn, choice: choice, hueco: hueco, build: build, gap: gap, fair: fair, fold: fold, tenseOf: tenseOf, cruza: cruza, esDe: esDe };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Rivales = api;
 })(typeof window !== "undefined" ? window : globalThis);

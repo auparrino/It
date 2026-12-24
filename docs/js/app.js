@@ -560,7 +560,7 @@
     return f || String(it.answer || "").split(/\s*\|\s*/)[0];
   }
 
-  function filledStem(it) {
+  function filledStem(it, mark) {
     var stem = String(it.stem || "");
     if (!/_{3,}/.test(stem)) return null;
     if (stem.indexOf("→") >= 0) stem = stem.slice(stem.lastIndexOf("→") + 1);
@@ -573,9 +573,17 @@
     var out = stem.replace(/\([^)]*\)/g, " ").replace(/_{3,}/g, function () {
       var a = answers[k++] || "";
       var gl = LG.glue ? LG.glue(a) : null;
+      if (mark && a) a = "\u0002" + a + "\u0003";
       return gl === "next" ? a + "\u0000" : gl === "prev" ? "\u0001" + a : a;
     });
     return out.replace(/\u0000\s*/g, "").replace(/\s*\u0001/g, "").replace(/\s+([,.;:!?])/g, "$1").replace(/\s+/g, " ").trim();
+  }
+  // The right answer in its sentence, marked («Ich brauche *den* Schlüssel»): a form alone is not remembered.
+  function solHtml(it, sol) {
+    var one = !it.frase && it.src !== "lettura" && it.dir !== "it-es" && (String(it.stem || "").match(/_{3,}/g) || []).length === 1 && !/\|/.test(sol) && it.type !== "garden" && it.type !== "scopri";
+    var f = one ? filledStem({ stem: it.stem, answer: sol }, true) : null, p = f && /^([^]*?)\u0002([^]*?)\u0003([^]*)$/.exec(f);
+    if (!p || f.length > 130 || !/[\p{L}]/u.test(p[1] + p[3])) return null;
+    return '<span class="sol-f">' + glossifyAny(p[1]) + "<b>" + glossifyAny(p[2]) + "</b>" + glossifyAny(p[3]) + "</span>";
   }
   /* The voices of the language (LANG.voiceRe); with a preferred variant
      (LANG.voicePrefer: one variant before the others) those first, and the local ones
@@ -5037,7 +5045,7 @@
     var fb = '<div class="feedback ' + verdict + '">' +
       '<div class="verdict">' + label +
         (gained ? ' <span class="xpgain">+' + gained + " xp</span>" : "") + "</div>" +
-      (it.type === "hunt" ? "" : '<div class="sol">' + (it.frase || it.src === "lettura" || it.dir === "it-es" || it.type === "scopri" ? esc(sol) : glossifyAny(sol)) + "</div>") +
+      (it.type === "hunt" ? "" : '<div class="sol">' + (it.frase || it.src === "lettura" || it.dir === "it-es" || it.type === "scopri" ? esc(sol) : solHtml(it, sol) || glossifyAny(sol)) + "</div>") +
       (it.frase && it.type !== "listen" ? '<div class="note">' + esc(it.frase.es) + "</div>" : "") +
       (it.type === "hunt" ? "" : soundHtml(sol, "div")) +
       (q < 2 ? genderNotice(claimGiven, sol) : "") +

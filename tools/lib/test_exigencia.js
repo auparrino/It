@@ -34,7 +34,7 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
   var n = { choice: 0, tiles: 0, typed: 0 };
   course.items.forEach(function (it) {
     if (!TYPED[it.type]) return;
-    var r = D.recognitionOf(it, [], it.week || it.wk || 1);
+    var r = D.recognitionOf(it, [], it.week || it.wk || 1, it.type === "translate" && it.id.length % 2);
     if (!r) { n.typed++; return; }
     n[r.type]++;
     var id = code + " " + it.id;
@@ -45,7 +45,9 @@ pack.ALL.filter(function (c) { return !only || c === only; }).forEach(function (
       return;
     }
     var acc = [it.answer].concat(it.accept || []).map(bare);
-    ok(r.options.indexOf(String(it.answer).trim()) >= 0 && (r.options.length >= 3 || r.duel && r.options.length === 2), id + ": opciones " + r.options.join(" / "));
+    // a translation to choose is its sentence with one gap: filled, it is the answer, and with no other option an accepted one
+    if (r.frase0) r.options.forEach(function (o) { var f = bare(r.stem.replace("___", o)); ok(o === r.answer ? f === bare(it.answer) : acc.indexOf(f) < 0, id + ": «" + r.stem + "» con «" + o + "»"); });
+    ok(r.options.indexOf(String(r.answer).trim()) >= 0 && (r.options.length >= 3 || r.duel && r.options.length === 2), id + ": opciones " + r.options.join(" / "));
     // the forms the prompt sets against each other are there: «Elegí hatte o war»
     var nm = Rv.named(it);
     if (nm && !(((x.LANG.rules || {}).rivals || {}).own || {})[it.id]) ok(nm.every(function (w) { return r.options.indexOf(w) >= 0 || acc.indexOf(bare(w)) >= 0; }) || nm.length > 4, id + ": la consigna enfrenta " + nm.join(" / ") + " y las opciones son " + r.options.join(" / "));

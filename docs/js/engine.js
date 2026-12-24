@@ -180,6 +180,8 @@
       }
     });
 
+    // one letter is the whole answer («σ o ς»): there the spelling that norm levels is what is asked
+    if (GR.norm && raw.every(function (a) { return normaliseCore(a).length === 1; }) && !raw.some(function (a) { return normaliseCore(a) === normaliseCore(given); })) return VERDICT.WRONG;
     if (expanded.indexOf(g) >= 0) return VERDICT.RIGHT;
 
     // Multi-gap items: the gaps may come separated by commas, | or spaces

@@ -78,7 +78,8 @@
       out.forEach(function (it) { have[it.id] = 1; });
       return out;
     };
-    var recog = function (it) { return CHOOSE[it.type] || it.options ? it : D.recognitionOf(it, own, w.week); };
+    // two of every three translations with one gap, the third to put together
+    var trad = 0, recog = function (it) { return CHOOSE[it.type] || it.options ? it : D.recognitionOf(it, own, w.week, it.type !== "translate" || ++trad % 3); };
     var out = [];
     if (r.id === "elegir") {
       // half written by hand, half forms that compete made from the written ones

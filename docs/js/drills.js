@@ -359,7 +359,7 @@
      longer sentence is chosen among real forms.  Without two real rivals the
      item is written from the first time: an option that nobody would pick
      («yo kann», «fur») asks nothing. */
-  function recognitionOf(it, pool, week) {
+  function recognitionOf(it, pool, week, elegir) {
     if (!it || !TYPED[it.type] || /\|/.test(it.answer || "") || !it.answer) return null;
     var answer = String(it.answer), Rv = root.Rivales;
     if (!Rv || answer.length > 90 || /[.!?]\s+[^\s\d(]/.test(answer)) return null;       // a message of two sentences is written, not picked
@@ -368,15 +368,18 @@
     var o = { week: week }, own = named(it), copy = null;
     if (own) copy = own;
     else {
-      if (/^(translate|qa|typed)$/.test(it.type)) copy = Rv.build(it, o);
+      // elegir: the round of telling forms apart asks for the form, not for the whole sentence
+      if (/^(translate|qa|typed)$/.test(it.type) && !(elegir && it.type === "translate" && Rv.hueco(it, o))) copy = Rv.build(it, o);
       // a translation is built from the sentence on the screen; anything else
       // keeps what it asks («Pasá al passato prossimo», «Te dicen: Vai a Roma?»)
       if (copy) copy.prompt = it.type === "translate" ? TX.buildQ || "Armá la frase. Sobran piezas: elegí la forma justa."
         : String(it.prompt || "").replace(/^Reescrib[íi]/, "Rearmá").replace(/\bEscrib[íi](?=[\s:,.;])/g, "Armá").replace(/\bescrib[íi](?=[\s:,.;])/g, "armá").replace(/\s+$/, "") + " " + (TX.spare || "Sobran piezas.");
       else {
-        copy = Rv.choice(it, o);
+        // (a short one, whole: «la gente», «Llueve»; a sentence, with one gap)
+        var frase = it.type === "translate" && answer.trim().split(/\s+/).length > 2;
+        copy = frase ? Rv.hueco(it, o) : Rv.choice(it, o);
         if (!copy) return null;
-        copy.prompt = it.type === "translate" ? (TX.translateQ || it.prompt) : it.prompt;
+        if (!frase) copy.prompt = it.type === "translate" ? (TX.translateQ || it.prompt) : it.prompt;
         // Buttons, not a box: the prompt says choose («Escribí…» → «Elegí…»).
         if (root.Devolucion) copy.prompt = root.Devolucion.choicePrompt(copy.prompt);
       }

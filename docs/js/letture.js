@@ -223,7 +223,8 @@
       out.push({ id: "lettura:" + ep.id + ":vf" + i, src: "lettura", ep: ep.id, type: "choice",
                  prompt: VF_CFG.prompt || "¿Verdadero, falso o no se dice?", stem: x[0], options: VF_OPTIONS.slice(),
                  answer: a, accept: [a], withText: true,
-                 note: a === NOT_SAID ? "El texto no lo dice: no alcanza con que sea posible." : "" });
+                 // x[2], in a false one: the piece of the text that says otherwise
+                 note: a === NOT_SAID ? "El texto no lo dice: no alcanza con que sea posible." : x[2] ? "El texto dice: «" + x[2] + "»." : "" });
     });
     out.push({ id: "caccia:" + ep.id, src: "lettura", ep: ep.id, type: "hunt",
                // (without naming the forms: ep.grammar lists some of the ones to find)
