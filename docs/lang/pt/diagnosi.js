@@ -1047,6 +1047,8 @@
         (isVerbish(next) || PLACE_NOART.test(next) || /^\d/.test(next) || (ctx.names || []).indexOf(next) >= 0 && !PLACE_ART[next]) && !prepInfo(e).art) {
       return prepRule(g, e, { base: "a", art: null }, prepInfo(e), ctx);
     }
+    if (g === "a" && /^(para|pra)$/.test(e)) return { cat: "preposicion", slip: false,
+      hint: "¿Es «para»? ¿Cómo se dice en portugués?", explain: "«Para qué» y «para quién» es " + it(e) + ", como en castellano." };
     if (ARTICLES[g] && prepInfo(e) && !ARTICLES[e]) {
       var pe0 = prepInfo(e);
       var lpv = verbLemmasBefore(ctx);
@@ -1151,7 +1153,7 @@
       var nn = next, gnn = nounGender(nn), pln = DATA.nounsByPlural[nn] && DATA.nounsByPlural[nn].s !== nn;
       return { cat: gnn && ((/^(esta|estas|essa|essas|aquela|aquelas|minha|minhas|tua|tuas|sua|suas|nossa|nossas)$/.test(g)) !== (gnn === "f")) ? "genero" : "concordancia", slip: false,
         hint: "Revisá el género y el número de la palabra marcada: ¿con qué concuerda?",
-        explain: "Los demostrativos y los posesivos concuerdan con el sustantivo, como en español: " + it(e + " " + nn) +
+        explain: "Los demostrativos y los posesivos concuerdan con el sustantivo, como en español: " + it(gnn ? e + " " + nn : e) +
           (gnn ? " (*" + nn + "* es " + (gnn === "m" ? "masculino" : "femenino") + (pln ? " plural" : "") + " en portugués" + (HETERO_ES[nn] ? "; en español es " + HETERO_ES[nn] : "") + ")" : "") + "." };
     }
 
@@ -1163,6 +1165,9 @@
         hint: "El número concuerda en género con lo que cuenta. ¿De qué género es la palabra que sigue?",
         explain: "*Um / uma* y *dois / duas* concuerdan con el sustantivo: " + it(e + " " + next) + (gnN ? " (" + next + " es " + (gnN === "m" ? "masculino" : "femenino") + ")" : "") + ". Lo mismo con las centenas: duzentas pessoas." };
     }
+
+    if (/^lhes?$/.test(g) && /^(ele|ela|eles|elas)$/.test(e)) return { cat: "pronome", slip: false,
+      hint: it(g) + " es «le»: a quien se le da o se le dice algo. ¿Y acá?", explain: it(g) + " es «le» (dei-lhe o livro); acá va " + it(e) + ", quien hace la acción o, en el habla, a quien se ve o se llama (vi ele)." };
 
     // 15. Dos palabras portuguesas que se confunden (vez / tempo, mas / mais)
     var lc = lexConfusion(g, e);
@@ -1314,6 +1319,9 @@
       explain: "En portugués una sola palabra hace de «muy» y de «mucho»: *muito*. " +
         (e === "muito" ? "Delante de un adjetivo o un adverbio no cambia: " + it("muito " + next) + "." : "Delante de un sustantivo concuerda: " + it(e + " " + next) + ".") };
     if (/^(muito|muita|muitos|muitas)$/.test(g) && /^(muito|muita|muitos|muitas)$/.test(e) && g !== e) {
+      if (e === "muito" && !next || e === "muito" && !DATA.nouns[next] && !DATA.nounsByPlural[next] && !HETERO[next] && isVerbish(ctx.e[ctx.ei - 1] || "") && !DATA.adj[next] && !/^(bem|mal|cedo|tarde|longe|perto)$/.test(next)) return { cat: "muito", slip: false,
+        hint: "¿Acompaña a un sustantivo, o al verbo?",
+        explain: "Con un verbo *muito* no cambia (trabalhei muito). Concuerda solo con un sustantivo: muitos amigos, muita gente." };
       var nounNext = !!(DATA.nouns[next] || DATA.nounsByPlural[next] || HETERO[next]) || !(DATA.adj[next] || /mente$/.test(next) || /^(bem|mal|pouco|mais|menos|cedo|tarde|longe|perto)$/.test(next));
       return { cat: "muito", slip: false,
         hint: nounNext ? "Mirá la palabra que sigue: ¿de qué género y número es?" : "Delante de un adjetivo o un adverbio, ¿esa palabra cambia?",

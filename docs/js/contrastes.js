@@ -166,6 +166,9 @@
         if (l.lastIndexOf(baja(m)) !== x || l.lastIndexOf(baja(b)) !== y || x < 2 && y < 2 && e.g[x].tiempo !== e.g[y].tiempo || (e.g[y].week || 1) > (week || 52)) return;
         out = { e: e, k: baja(m) + ">" + baja(b), a: x, b: y, hint: "*" + baja(m) + "* es " + e.g[x].n + ": " + e.g[x].es + ". Acá " + e.g[y].aca + ".",
           exp: "*" + baja(m) + "* es " + e.g[x].n + ", " + e.g[x].es + "; *" + baja(b) + "*, " + e.g[y].n + ": " + e.g[y].es + ".", par: '<div class="enr-par">' + figura(e, x, baja(m), "no") + figura(e, y, baja(b), "si") + "</div>" };
+        // *benché*, *embora*: the word asks for it, whatever is thought; and «the most… that»
+        var dp = y >= 1 && e.g[y].disp ? e.disp.filter(function (z) { return z[0].test(String(answer)); })[0] : null, pa = dp && (dp[0].exec(String(answer))[1] || "").toLowerCase();
+        if (dp) { out.hint = "*" + baja(m) + "* es " + e.g[x].n + ". " + dp[1].replace("{p}", pa); out.exp = dp[2].replace("{p}", pa) + ": *" + baja(b) + "*, no *" + baja(m) + "*."; }
         return;
       }
       var pm = prep(e, m), pb = prep(e, b); if (pm === pb || !pm && m && !art(m) || !pb && b && !art(b)) return;
@@ -208,6 +211,7 @@
   function esDe(w, v) {
     var l = root.Devolucion && root.Devolucion.verbo ? root.Devolucion.verbo(w) || [] : [];
     if (l.some(function (y) { return y.v === v || y.v + "si" === v; })) return true;
+    if (l.length) return false;                                          // *parece* is of *parecer*, not of *parar*
     var s = baja(v).split(" ")[0].replace(/(ar|er|ir|r)si$/, "$1e").replace(/(are|ere|ire|ar|er|ir|en|ομαι|άμαι|ούμαι|ώ|ω|άω)$/, ""); return s.length > 2 && baja(w).indexOf(s) === 0;
   }
 

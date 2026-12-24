@@ -8,8 +8,47 @@
     "στον": "m.σε", "στην": "f.σε", "στη": "f.σε", "στο": "n.σε", "στους": "pm.σε", "στις": "pf.σε", "στα": "pn.σε",
     "ένας": "m.nom", "έναν": "m.ak", "ένα": "n.nom n.ak", "μία": "f.nom f.ak", "μια": "f.nom f.ak", "ενός": "m.gen n.gen", "μιας": "f.gen", "μίας": "f.gen" };
   var VERBO = "(?:θέλ|ήθελ|θελήσ|μπορ|πρέπει|έπρεπε|αρχί|άρχι|σταμάτ|συνεχί|προσπαθ|ελπίζ|προτιμ|αφήν|άφησ|χρειάζ|ας|πριν|χωρίς|για|αντί|σαν|απαγορεύεται|επιτρέπεται|είναι)";
+  var FINV = "(ω|ώ|εις|είς|ει|εί|ουμε|ούμε|ετε|είτε|ουν|ούν|ομαι|εσαι|εται|όμαστε|εστε|ονται)";
+  function forma(m, b, t, at, week, U) {
+    var a = m.toLowerCase(), z = b.toLowerCase(), ant = (t[at - 1] || "").toLowerCase(), va = U.verbo(m), vb = U.verbo(b);
+    if (/^(του|της|τους|μου|σου|μας|σας|με|σε|τον|την|το|τα|τις)$/.test(ant)) ant = (t[at - 2] || "").toLowerCase();
+    // θα γυρίζω / θα γυρίσω: all the time, or once
+    var A = new RegExp("^(.+?)([ζνγβφκχπτλμαεύ]*)" + FINV + "$").exec(a), Z = new RegExp("^(.+?)(σ|ξ|ψ)" + FINV + "$").exec(z), A2 = new RegExp("^(.+?)(σ|ξ|ψ)" + FINV + "$").exec(a), Z2 = new RegExp("^(.+?)([ζνγβφκχπτλμαεύ]*)" + FINV + "$").exec(z);
+    if (week >= 22 && /^(να|θα)$/.test(ant)) {
+      if (A && Z && !A2 && A[3] === Z[3] && a.slice(0, 3) === z.slice(0, 3) && Math.abs(a.length - z.length) < 4) return { l: "Una vez, o seguido", d: ant === "θα" ? "thagrafo" : "nagrafo", p: "¿Es una sola vez, o seguido?", e: "Una vez, y se termina: *" + b + "*. *" + m + "* sería seguido o cada vez." };
+      if (A2 && Z2 && !Z && A2[3] === Z2[3] && a.slice(0, 3) === z.slice(0, 3) && Math.abs(a.length - z.length) < 4) return { l: "Una vez, o seguido", d: ant === "θα" ? "thagrafo" : "nagrafo", p: "¿Es una sola vez, o seguido?", e: "Seguido, o cada vez: *" + b + "*. *" + m + "* sería una sola vez." };
+    }
+    // κήπος / κήπο: who does it keeps its -ς
+    if (z === a + "ς" && /[οόηήαά]$/.test(a) && !va.length && (/^(ο|ένας|αυτός|εκείνος|κάποιος|είμαι|είσαι|είναι|ήμουν|ήταν|πολύ|πιο|πάντα)$/.test((t[at - 1] || "").toLowerCase()) || /^(αυτ|εκείν)/.test(z))) return { l: "El caso", d: "filos", p: "¿Hace la acción, o la recibe?", e: "El que hace la acción, o de quien se dice cómo es, conserva la *-ς*: *" + b + "*." };
+    if (a === z + "ς" && /[οό]$/.test(z) && /^(το|στο|ένα|αυτό)$/.test((t[at - 1] || "").toLowerCase())) return { l: "El género", p: "Mirá el artículo: ¿es *ο* o es *το*?", e: "*" + b + "* es neutro, *το*: termina en *-ο*, sin *-ς*." };
+    if (a === z + "ς" && /[οόηήαά]$/.test(z) && /^(τον|στον|έναν|από|για|με|χωρίς)$/.test((t[at - 1] || "").toLowerCase())) return { l: "El caso", d: "filos", p: "¿Hace la acción, o la recibe?", e: "El que recibe la acción, y el que va detrás de una preposición, pierde la *-ς*: *" + b + "*." };
+    // the same verb and tense, another person
+    var x = va.filter(function (p) { return vb.some(function (q) { return q.v === p.v && q.t === p.t && q.p.length && p.p.length && q.p.join() !== p.p.join(); }); })[0], y = x && vb.filter(function (q) { return q.v === x.v && q.t === x.t; })[0];
+    var uno = function (l) { return l.filter(function (p, i) { return p && l.indexOf(p) === i; }); };
+    if (x) { x = { p: uno(x.p) }; y = { p: uno(y.p) }; }
+    if (x && x.p.length && y.p.length && x.p.length < 3 && y.p.length < 3) return { l: "La persona", p: "¿Quién lo hace? *" + m + "* es con *" + x.p.join("* o *") + "*.", e: "*" + m + "* es con *" + x.p.join("* o *") + "*; acá va *" + b + "*, con *" + y.p.join("* o *") + "*." };
+    return null;
+  }
+  function falta(b, t, at) {
+    var s = t[at + 1] || "";
+    if (/^(ο|η|τον|την|τη|το|του|της|οι|τα)$/i.test(b) && /^[Α-ΩΆ-Ώ]/.test(s)) return { l: "Falta el artículo", p: "En castellano va solo. ¿Y en griego?", e: "Los nombres de personas, de lugares y de los días llevan artículo: *" + b.toLowerCase() + " " + s + "*." };
+    if (/^(ο|η|τον|την|τη|το|του|της|οι|τα|τις|τους)$/i.test(b) && /^[α-ωά-ώ]/.test(s)) return { l: "Falta el artículo", p: "Falta una palabra chica, delante de *" + s + "*.", e: "Acá *" + s + "* lleva su artículo: *" + b.toLowerCase() + " " + s + "*." };
+    return null;
+  }
+
+  // «θα δω σε»: the little pronouns, before the verb
+  function orden(g, t) {
+    for (var i = 0; i < t.length - 1; i++) if (t[i].toLowerCase() !== g[i].toLowerCase()) break;
+    var p = t[i].toLowerCase(), v = t[i + 1] || "", k = g.findIndex(function (w, j) { return j > i && w.toLowerCase() === p; });
+    if (k !== i + 1 || g[i] !== v || !/^(με|σε|μου|σου|του|μας|σας|τους|τον|την|τη|το|τα|τις)$/.test(p) || !/(ω|ώ|ει|εί|εις|είς|άς|ουμε|ούμε|ετε|είτε|ουν|ούν|α|ε|αν|ες|άει)$/.test(v.toLowerCase())) return null;
+    if (/^(τον|την|τη|το|τα|τις|τους|του|μου|σου|μας|σας)$/.test(p) && !/^(να|θα|δεν|δε|μην|μη|που|ότι)$/.test((t[i - 1] || "").toLowerCase())) return null;
+    return { l: "El lugar del pronombre", p: "Mirá dónde va *" + t[i] + "*: ¿antes o después del verbo?", e: "Los pronombres chicos (*με, σου, τον…*) van delante del verbo: *" + t[i] + " " + v + "*. Van detrás solo en las órdenes: *πες μου*." };
+  }
+
   root.TROPIEZOS_DATA = {
+    orden: orden, forma: forma, falta: falta,
     formas: F,
+    desde: { nom: 5, ak: 5, gen: 15 },          // la semana en que se explica cada caso
     dic: { m: "ο", f: "η", n: "το" }, pregunta: "*ο*, *η* o *το*",
     marcas: function (t, at, w) {
       var k = root.LANG.rules.color.marcas(t).filter(function (x) { return x.at === at && x.noun; })[0]; if (!k || !F[w]) return null;

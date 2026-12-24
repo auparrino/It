@@ -13,11 +13,61 @@
 
   var PARTE = /(?:^|\s)(?:\p{Ll}*ge\p{Ll}{2,}(?:t|en)|\p{Ll}{2,}iert|(?:be|ver|er|ent|zer|miss)\p{Ll}{2,}(?:t|en))(?=[\s.,;!?]|$)/u;
 
+  var SUB = /^(dass|weil|wenn|ob|obwohl|damit|nachdem|bevor|während|falls|sobald|seitdem|sodass|bis|als)$/, SUJ = { ich: "e", du: "st", er: "t", sie: "t", es: "t", wir: "en", ihr: "t" };
+  var DEF = /^(?:der|die|das|den|dem|des|(?:dies|jed|welch|jen)(?:e|er|es|en|em))$/, MIX = /^(?:k|m|d|s)?ein$|^(?:ihr|unser|euer)$/, MIXE = /^(?:(?:k|m|d|s)?ein|ihr|unser|eur)(?:e|en|em|er|es)$/;
+  function minus(w) { return /^[a-zäöüß]/.test(w); }
+
+  /* «…, weil ich will wohnen», «Am Samstag wir kaufen»: where the verb goes. */
+  function orden(g, t, answer, week) {
+    var i = 0, V = root.Devolucion.verbo, verbo = function (w) { return minus(w) && (V(w) || []).some(function (x) { return x.p.length; }); };
+    while (i < t.length && t[i].toLowerCase() === g[i].toLowerCase()) i++;
+    // the clause the first difference is in, and the word that opens it
+    var con = "", desde = 0, partes = answer.split(/[,;:.!?]\s*/), n = 0;
+    partes.some(function (p) { var l = p.split(/\s+/).filter(Boolean).length; if (i < n + l) { desde = n; return true; } n += l; return false; });
+    con = t[desde] ? t[desde].toLowerCase() : "";
+    var fin = desde + String(partes.filter(function (p, k) { var a = 0; for (var q = 0; q < k; q++) a += partes[q].split(/\s+/).filter(Boolean).length; return a === desde; })[0] || "").split(/\s+/).filter(Boolean).length - 1;
+    if (week >= 18 && SUB.test(con) && desde < i && t[fin] && g[fin] && t[fin].toLowerCase() !== g[fin].toLowerCase()) return { l: "El lugar del verbo", d: con === "weil" ? "weildenn" : "", p: "La parte que empieza con *" + con + "* tiene su orden: ¿adónde va el verbo conjugado?", e: "Con *" + con + "*, el verbo conjugado va al final de su parte: *" + t.slice(desde, fin + 1).join(" ") + "*." };
+    if (!SUB.test(con) && i > desde && (verbo(t[i]) || minus(t[i]) && t[i + 1] && t[i + 1].toLowerCase() === g[i].toLowerCase()) && g[i] && /^(ich|du|er|sie|es|wir|ihr|man|der|die|das|mein|meine)$/i.test(g[i]) && i - desde <= 4) return { l: "El lugar del verbo", d: "", p: "Empezaste por *" + t.slice(desde, i).join(" ") + "*. ¿Qué viene enseguida?", e: "El verbo va segundo: después de *" + t.slice(desde, i).join(" ") + "* viene *" + t[i] + "*, y recién después quién lo hace." };
+    return null;
+  }
+
+  /* The ending: of the adjective, of the verb, and the *ge-* of the participle. */
+  function forma(m, b, t, at, week, U) {
+    var a = m.toLowerCase(), z = b.toLowerCase(), ant = (t[at - 1] || "").toLowerCase(), sig = t[at + 1] || "", i = 0;
+    if (!minus(b)) return null;
+    if (/^ge|ge/.test(z) && z.replace("ge", "") === a) return { l: "El participio", p: "Es un pasado con *haben* o *sein*: ¿qué le falta adelante al verbo?", e: "El participio de casi todos los verbos empieza con *ge-*: *" + b + "*." };
+    while (i < a.length && a[i] === z[i]) i++;
+    var ra = a.slice(i), rz = z.slice(i);
+    // du kannst, ich spare: the pronoun is beside it
+    var su = [ant, sig.toLowerCase()].filter(function (w) { return SUJ[w]; })[0];
+    if (su && i >= 2 && /^(?:e|st|t|est|et|en|n|)$/.test(ra) && z.slice(-SUJ[su].length) === SUJ[su] && !(su === "sie" && /en$/.test(z)) && (su === ant || U.verbo(b).length || !/^[A-ZÄÖÜ]/.test(sig))) return { l: "La persona", p: "¿Quién lo hace? Mirá cómo termina el verbo con *" + su + "*.", e: "Con *" + su + "*, el verbo termina en *-" + SUJ[su] + "*: *" + b + "*." };
+    if (!su && ra === "e" && rz === "t" && i >= 3 && /^[A-ZÄÖÜ]/.test(t[at - 1] || "") && !/^[A-ZÄÖÜ]/.test(sig)) return { l: "La persona", p: "¿Quién lo hace: yo, u otra persona?", e: "Con *er, sie, es* o un nombre, el verbo termina en *-t*: *" + b + "*. La *-e* es de *ich*." };
+    // die grüne Jacke
+    if (!/^(?:e|en|er|es|em|r|s|n|m|)$/.test(ra) || !/^(?:e|en|er|es|em|r|s|n|m|)$/.test(rz) && !/^(?:e|en|er|es|em)$/.test(z.slice(-2).replace(/^[^e]/, "")) || !/^[A-ZÄÖÜ]/.test(sig) || week < 15 || U.verbo(b).some(function (x) { return x.p.length; })) return null;
+    var dm = /^(dies|jed|welch|jen)(e|er|es|en|em)$/.exec(z);
+    if (dm && DEF.test(a)) return { l: "La terminación", p: "¿Qué artículo iría delante de *" + sig + "*? *" + dm[1] + "-* termina igual.", e: "*" + dm[1] + "-* termina como el artículo: *" + { e: "die", er: "der", es: "das", en: "den", em: "dem" }[dm[2]] + "*, *" + z + "*." };
+    if (DEF.test(z) || MIXE.test(z)) return null;
+    var h = { l: "La terminación", p: "Mirá qué hay adelante de *" + m + "*: ¿ya dice el género, o lo tiene que decir el adjetivo?", d: "" };
+    if (DEF.test(ant)) h.e = "Después de *der, die, das* va *-e* con una sola cosa; pero *-en* en todo el plural, detrás de *den, dem, des* y en el dativo: acá, *" + b + "*.";
+    else if (MIX.test(ant)) h.e = "*" + ant + "* no muestra el género, así que lo muestra el adjetivo, como *der* o *das*: *" + b + "*.", h.d = "";
+    else if (MIXE.test(ant)) h.e = "Después de *eine*, *-e*; después de *einen, einem, einer, eines* y de *meine* en plural, *-en*: acá, *" + b + "*.";
+    else if (!/^[a-zäöü]+e[nrsm]?$/.test(ant) || /^(?:dessen|deren|für|ohne|über|unter|gegen|aber|oder|wir|der|haben|habe|trinke|esse|mögen)$/.test(ant) || U.verbo(ant).length) h.e = "Sin artículo adelante, el adjetivo toma la terminación que tendría el artículo: *" + b + "*.";
+    else return null;
+    return h;
+  }
+  function falta(b, t, at, week, U) {
+    var s = t[at + 1] || "";
+    if (b.toLowerCase() === "zu" && /^[a-zäöüß]+(?:en|ern|eln|tun|sein)$/.test(s) && !/^(?:den|einen)$/.test(s)) return { l: "Falta *zu*", p: "Mirá el infinitivo del final: ¿qué le falta adelante?", e: "Acá el infinitivo lleva *zu* adelante: *zu " + s + "*. Sin *zu* va solo detrás de los modales (*will, kann, muss…*) y de *werden*." };
+    return null;
+  }
+
   root.TROPIEZOS_DATA = {
+    orden: orden, forma: forma, falta: falta,
     formas: { "der": "m.nom f.dat f.gen pl.gen", "die": "f.nom f.ak pl.nom pl.ak", "das": "n.nom n.ak", "den": "m.ak pl.dat", "dem": "m.dat n.dat", "des": "m.gen n.gen",
       "ein": "m.nom n.nom n.ak", "eine": "f.nom f.ak pl.nom pl.ak", "einen": "m.ak pl.dat", "einem": "m.dat n.dat", "einer": "f.dat f.gen pl.gen", "eines": "m.gen n.gen" },
     // meinem, keinem, unserem: como einem
     raiz: function (w) { var m = /^(?:k|m|d|s)(ein(?:e|en|em|er|es)?)$/.exec(w) || /^(?:ihr|unser|eur|euer)(e|en|em|er|es)?$/.exec(w); return !m ? w : /^ein/.test(m[1] || "") ? m[1] : "ein" + (m[1] || ""); },
+    desde: { nom: 4, ak: 4, dat: 13, gen: 26 },          // la semana en que se explica cada caso
     dic: { m: "der", f: "die", n: "das" }, pregunta: "*der*, *die* o *das*",
     marcas: function (t, at, w) {
       var raw = t.slice(at, at + w.length), r = root.TROPIEZOS_DATA.raiz(w), d = r !== w;
@@ -43,7 +93,7 @@
       { m: "wie|wenn", b: "als", si: /\bals dass\b/, p: "«Demasiado… como para que»: ¿qué va delante de *dass*?", e: "«Demasiado… como para que» es *zu …, als dass*.", w: 30 },
       { m: "wie", b: "als", si: /\b(?:arbeite\w*|gearbeitet)\b.*\bals\b|\bals\b.*\b(?:arbeite\w*|gearbeitet)\b/, no: /\bals ob\b/, p: "¿Es su trabajo, o trabaja «parecido a»?", e: "El oficio va con *als* (*Ich arbeite als Lehrer*). *wie* sería «igual que un…».", w: 19 },
       { m: "als", b: "wie", si: /\b(?:so|genauso|ebenso)\s+\S+\s+wie\b/, p: "¿Son iguales, o uno le gana al otro?", e: "Con *so … wie* son iguales. *als* va cuando uno gana: *größer als*.", d: "alswie", w: 16 },
-      { m: "als", b: "wenn", si: /\bwenn\b/i, no: /\bals wenn\b/, p: "¿Pasó una sola vez, o es algo que se repite, que todavía no pasó o una condición?", e: "«Cuando» es *als* solo para lo que pasó una vez, en el pasado. Lo que se repite, lo que todavía no pasó y el «si» van con *wenn*.", d: "alswenn", w: 16 },
+      { m: "als", b: "wenn", si: /\bwenn\b/i, no: /\bals wenn\b/, p: "¿Es algo que pasó una sola vez, en el pasado?", e: "«Cuando» es *als* solo para lo que pasó una vez, en el pasado. Lo que se repite, lo que todavía no pasó y el «si» van con *wenn*.", d: "alswenn", w: 16 },
       { m: "wenn", b: "als", si: /(?:^|,\s)als (?:ich|du|er|sie|es|wir|ihr|der|die|das|mein\w*|ein\w*|[A-ZÄÖÜ]\w+)\b/i, no: /(?:[a-zäöüß]er|mehr|weniger|lieber|besser),?\s+als\b|\bals (?:ob|wenn)\b/, p: "¿Pasó una sola vez, o cada vez?", e: "Pasó una sola vez, en el pasado: *als*. *wenn* es para lo que se repite, y para «si».", d: "alswenn", w: 21 },
       { m: "wann", b: "wenn", p: "¿Preguntás la hora o el día, o decís «cuando»?", e: "*wann* pregunta el momento, también dentro de otra oración. «Cuando» y «si» son *wenn*.", w: 18 },
       { m: "wenn|als", b: "wann", p: "¿Es una pregunta por el momento?", e: "Para preguntar «cuándo», *wann*. *wenn* es «cuando» o «si», y *als*, «cuando» de algo que pasó una vez.", w: 18 },

@@ -4592,7 +4592,7 @@
     else {
       if (w2) por.push(w2); else if (quees) por.push({ el: trozo(quees, 0, quees.textContent.length) });
       // a translation turned into one gap keeps the note of the whole sentence: if it speaks of something else, not here
-      if (w1 && (w1.nivel === 2 || w1.nivel === 3 && !w2 || w1.nivel === 1 && !(it && it.recog && it.orig === "translate")) && !(w2 && w2.el.textContent.length > 120)) por.push(w1);
+      if (w1 && (w1.nivel === 2 || w1.nivel === 3 && !w2 || w1.nivel === 1 && !w2 && !(it && it.recog && it.orig === "translate")) && !(w2 && w2.el.textContent.length > 120)) por.push(w1);
     }
     por = por.filter(function (x) { return x && x.el; });
     [].slice.call(box.children).forEach(function (el) {

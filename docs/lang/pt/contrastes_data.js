@@ -97,9 +97,13 @@
       pide: "¿Qué hace el que habla?",
       g: [
         { n: "indicativo", op: "Dice que es así", es: "es así, o es siempre así", corto: "es así", aca: "se dice que es así", vin: "hecho", week: 5 },
-        { n: "presente do subjuntivo", op: "Lo quiere o lo duda", es: "lo quiero, lo dudo o lo niego", corto: "lo quiero o lo dudo", aca: "se quiere algo, o se duda", vin: "duda", week: 23 },
+        { n: "presente do subjuntivo", op: "Lo quiere o lo duda", es: "lo quiero, lo dudo o lo niego", corto: "lo quiero o lo dudo", aca: "se quiere algo, o se duda", vin: "duda", week: 23, disp: true },
         { n: "futuro do subjuntivo", op: "Todavía no pasó, y puede pasar", es: "todavía no pasó, y puede pasar", corto: "puede pasar", aca: "se habla de algo que puede pasar", vin: "espera", week: 27 },
         { n: "imperfeito do subjuntivo", op: "Se lo imagina", es: "no es así: me lo imagino", corto: "lo imagino", aca: "es algo imaginado", vin: "sueno", week: 28 }
+      ],
+      // lo pide la palabra, aunque se hable de un hecho
+      disp: [
+        [/(?:^|\s)(embora|mesmo que|ainda que|antes que|antes de que|a menos que|a não ser que|sem que|para que|pra que|a fim de que|caso|contanto que|por mais que|nem que)(?=\s)/i, "Mirá: hay una palabra que pide el otro modo, *{p}*.", "Con *{p}* va siempre subjuntivo, aunque se hable de un hecho"]
       ],
       tabla: [
         ["ser", "é", "seja", "for", "fosse"], ["ter", "tem", "tenha", "tiver", "tivesse"], ["vir", "vem", "venha", "vier", "viesse"], ["ver", "vê", "veja", "vir", "visse"],

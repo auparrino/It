@@ -5,6 +5,7 @@
  * palabra con palabra y decían qué era cada una («*dem* es «el, al»…»), que no
  * explica nada, o «puede que valga».  Acá, cuando lo que cambia es una palabra
  * chica, se dice la regla:
+ *   0. el orden, la terminación y lo que falta (las reglas de cada idioma, en sus datos: orden, forma, falta);
  *   1. el artículo: si se erró el género o el caso, y por qué va ese caso (lo
  *      mismo que dicen las lecturas en color, LANG.rules.color.marcas);
  *   2. las parejas que se confunden (*wenn / als*, *θα / να*): la pregunta que
@@ -36,7 +37,7 @@
   function lee(w) { var f = D.formas[raiz(low(w))]; return f ? f.split(" ").map(function (x) { return x.split("."); }) : null; }
 
   /* The article: the same case in another gender, or another case of the same gender. */
-  function articulo(mal, bien, answer, at) {
+  function articulo(mal, bien, answer, at, week) {
     var a = lee(mal), b = lee(bien); if (!a || !b || !D.marcas) return null;
     var s = D.marcas(answer, at, low(bien)); if (!s || !s.c || !s.k) return null;
     var mismo = b.some(function (x) { return x[0] === s.c && x[1] === s.k; }); if (!mismo) return null;
@@ -48,6 +49,8 @@
     // *die* is the same doing it and receiving it: with *der* in its place, what is wrong is the gender
     if (/^igual/.test(s.why)) otroCaso = null, otroGen = otroGen || a[0];
     if (!otroCaso && !otroGen && s.prep) otroCaso = a[0];
+    // the name of a case, never before its week: «mit dem Bus» is met long before the dative
+    if (otroCaso && week < ((D.desde || {})[s.k] || 1)) return s.prep ? { label: "El artículo", d: "", hint: "Mirá la palabra de adelante: después de *" + s.prep + "*, el artículo cambia.", exp: "Después de *" + s.prep + "* el artículo de " + (N || "esa palabra") + " cambia: acá, " + W + "." } : null;
     if (otroCaso) {
       return { label: "El caso", d: "", hint: s.prep ? "Mirá la palabra de adelante: ¿qué pide *" + s.prep + "*?" : s.k === "nom" ? "¿" + (N || "Esa palabra") + " hace la acción, o la recibe?" : s.k === "gen" ? "¿Es de quién es la cosa, o a quién le pasa algo?" : s.k === "dat" ? "¿Recibe la acción, o es a quién le llega?" : "¿" + (N || "Esa palabra") + " hace la acción, o la recibe?",
         exp: "Va " + W + ", " + s.why + "." };
@@ -62,7 +65,12 @@
   function entre(given, answer, week) {
     if (!D || !root.Hoja) return null;
     var GR = ((root.LANG || {}).rules || {}).gender; if (GR && GR.size && !GR.size() && root.Juez && root.Juez.curso) GR.learn(root.Juez.curso);
-    var c = root.Hoja.compara(given, answer); if (c.mal.length !== 1 || c.bien.length > 1) return null;
+    var c = root.Hoja.compara(given, answer), W = function (s) { return String(s).trim().split(/\s+/).map(pela).filter(Boolean); }, U = { low: low, norm: norm, verbo: function (w) { return (root.Devolucion && root.Devolucion.verbo ? root.Devolucion.verbo(w) : null) || []; } };
+    var ga = W(given), ta = W(answer), junta = function (l) { return l.map(norm).sort().join(" "); }, sal = function (o) { return o ? { label: o.l, hint: o.p, exp: o.e, d: o.d || "" } : null; };
+    // the same words: only the order changes
+    if (ga.length === ta.length && junta(ga) === junta(ta)) return D.orden ? sal(D.orden(ga, ta, String(answer), week || 52, U)) : null;
+    if (!c.mal.length && c.bien.length === 1 && D.falta) return sal(D.falta(pela(c.bien[0]), ta, c.b.findIndex(function (x) { return x.x; }), week || 52, U));
+    if (c.mal.length !== 1 || c.bien.length > 1) return null;
     var m = low(c.mal[0]), b = low(c.bien[0]), at = -1, pos = 0, re = null;
     c.b.forEach(function (x) { if (x.x && at < 0) at = pos; pos += x.w.length + 1; });
     var t = String(answer).trim().replace(/\s+/g, " "), r = null, wk = week || 52;
@@ -80,7 +88,8 @@
     }; };
     // the pairs with «fin» (a pronoun that looks like an article), only when it was not an article
     (D.pares || []).some(usa(false));
-    if (!r && c.bien.length) r = articulo(c.mal[0], c.bien[0], t, at);
+    if (!r && c.bien.length) r = articulo(c.mal[0], c.bien[0], t, at, wk);
+    if (!r && c.bien.length && D.forma) r = sal(D.forma(pela(c.mal[0]), pela(c.bien[0]), ta, j, wk, U));
     if (!r) (D.pares || []).some(usa(true));
     return r;
   }

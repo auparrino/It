@@ -753,7 +753,7 @@
     // word one letter away (prima / primo, pasto / pasta, parare / parlare)
     // is only a false friend when the expected word is what the Spanish means.
     var faHit = fa && String(fa[1] || "").split(/\s*[\/,]\s*/).some(function (w) { return w === e || w.split(" ").indexOf(e) >= 0; });
-    if (fa && (sameV || (!faHit && editDistance(gs, es) <= 1))) { extraNote = fa[2] || ""; fa = null; }
+    if (fa && (sameV || (!faHit && (editDistance(gs, es) <= 1 || g === "come")))) { extraNote = fa[2] || ""; fa = null; }
     if (fa && g !== e) return { cat: "falso_amico", slip: false,
       hint: it(g) + " existe en italiano, pero no significa lo que creés.",
       explain: it(g) + " en italiano significa «" + fa[0] + "». Acá va " + it(e) + "." +
@@ -1014,6 +1014,11 @@
           /[ae]$/.test(g) && !ARTICLES[prev1] && !DATA.nouns[prev1] && !DATA.nounsByPlural[prev1]) return { cat: "accordo", slip: false,
         hint: "¿La palabra marcada es un idioma o describe a alguien?",
         explain: "Los idiomas son masculinos: " + it(e) + " (parlo italiano, studio lo spagnolo), como en español «el español»." };
+      // *molto* with a verb, an adjective or an adverb is one form: it agrees with nothing
+      var siMol = /^(molto|poco|troppo|tanto)$/.exec(e), nxM = ctx.e[ctx.ei + 1] || "";
+      if (siMol && !DATA.nouns[nxM] && !DATA.nounsByPlural[nxM]) return { cat: "accordo", slip: false,
+        hint: "¿Acompaña a un sustantivo, o es «muy» o «mucho» a secas?",
+        explain: "Con un verbo, un adjetivo o un adverbio no cambia: " + it(e) + ". Concuerda solo con un sustantivo (molti libri, molta gente)." };
       var ag = agreeHead(ctx);
       var head = ag ? ag.head : null, desc = ag ? ag.desc : "";
       var gn = head && (DATA.nouns[head] || DATA.nounsByPlural[head]);
@@ -1871,11 +1876,17 @@
     [/^(nascere|morire|diventare|crescere|guarire|dimagrire|ingrassare|invecchiare|cambiare|succedere|accadere|capitare)$/, "dice un cambio de estado (nascere, morire, diventare)"],
     [/^(piacere|mancare|sembrare|parere|costare|servire|bastare|dispiacere|interessare)$/, "funciona como *piacere*: lo que gusta, falta o cuesta es el sujeto"]
   ];
+  var ADV_AUX = /^(già|mai|sempre|ancora|appena|anche|proprio|molto|poco|più|solo|davvero|quasi|tutto|tutti|tutte|subito|finalmente|bene|male|troppo|io|tu|lui|lei|noi|voi|loro|\p{L}+mente)$/u;
   function auxRule(g, e, lemma, ctx) {
     ctx = ctx || { e: [], ei: 0 };
     var needsEssere = ESSERE.indexOf(e) >= 0;
     var prev = ctx.e[ctx.ei - 1] || "", next = ctx.e[ctx.ei + 1] || "", next2 = ctx.e[ctx.ei + 2] || "";
     var early = ctx.week != null && ctx.week < 11;
+    // «il fatto è che non ho tempo», «i dati non sono completi»: no past here, just tener and ser
+    var trasE = ctx.e.slice(ctx.ei + 1, ctx.ei + 5), partE = trasE.findIndex(function (w) { return !!participleOf(w) && !/^(ancora|già)$/.test(w); });
+    if (lemma && !(partE >= 0 && trasE.slice(0, partE).every(function (w) { return ADV_AUX.test(w); }))) return { cat: "lessico", slip: false,
+      hint: "¿Es «tener», o es «ser» o «estar»?",
+      explain: needsEssere ? "*avere* es «tener»; «ser» y «estar» son *essere*: acá va " + it(e) + "." : "*essere* es «ser» y «estar»; «tener» es *avere*: acá va " + it(e) + "." };
     var info = null;
     try { info = lemma && Conj ? Conj.info(lemma) : null; } catch (err) { info = null; }
     // mi sono alzato, si è rotto: the pronoun makes it reflexive.

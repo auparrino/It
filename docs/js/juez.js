@@ -55,6 +55,7 @@
      Sin el curso leído, no se sabe: nada existe. */
   function existe(w) {
     var R = root.Rivales, D = root.Diagnosi;
+    w = w && String(w).replace(/σ$/, "ς");                              // (normalised, the final sigma is lost)
     if (w && R && R.leido && !R.leido() && root.Juez.curso) R.learn(root.Juez.curso);
     if (!w || w.length < 2 || !R || !R.leido || !R.leido()) return false;
     return !castellana(w) && (R.real(w) || !!(D && D.knownWord && D.knownWord(w)));
@@ -281,7 +282,7 @@
   function cerrada(w) {
     var D = root.Diagnosi, U = D && D.util, G = (LG.rules || {}).grade || {};
     if (root.Tropiezos && root.Tropiezos.chica(w)) return true;
-    if (U) return !!(U.ARTICLES[w] || U.prepInfo && U.prepInfo(w) || U.CLITICS.indexOf(w) >= 0 || (U.AVERE || U.TER || []).indexOf(w) >= 0 || (U.ESSERE || []).indexOf(w) >= 0 || (U.PREP_BASE || {})[w] || (U.CONTR || {})[w] || (U.SER || []).indexOf && (U.SER || []).indexOf(w) >= 0);
+    if (U) return !!(U.ARTICLES[w] || U.prepInfo && U.prepInfo(w) || U.CLITICS.indexOf(w) >= 0 || (U.POSSESSIVE || []).indexOf(w) >= 0 || (U.SUBJECTS || []).indexOf(w) >= 0 || (U.AVERE || U.TER || []).indexOf(w) >= 0 || (U.ESSERE || []).indexOf(w) >= 0 || (U.PREP_BASE || {})[w] || (U.CONTR || {})[w] || (U.SER || []).indexOf && (U.SER || []).indexOf(w) >= 0);
     return !!(G.typoIsGrammar && G.typoIsGrammar(w, "-"));
   }
   function puedeValer(it, given, tg, r) {
