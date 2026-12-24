@@ -857,7 +857,20 @@ La lección es la regla; todo lo demás apunta a ella y no la contradice.
 - **Los casos** siguen: lo leído mal vuelve en el repaso con su papel, y están en los
   hilos con las lecturas.
 - **El debate por escrito** corrige sin clave de IA en italiano y portugués.
-- Controles nuevos, todos en `npm test`: `test_coherencia.js`, `test_apoyo.js`,
+- **La corrección, por dentro** (`auditorias/2026-12-correccion.md`): `docs/js/juez.js` es el
+  único que decide qué vale una respuesta escrita (la app, las pruebas y
+  `tools/audit/corrige.js` lo usan); `docs/js/orden.js`, lo que en alemán y griego vale siempre
+  (otro orden, dos escrituras; las listas de cada idioma, en `LANG.rules.orden`);
+  `docs/js/hoja.js`, qué frase de la nota se muestra y qué palabras se marcan. Las respuestas
+  buenas que faltaban están en `tools/lib/alternativas/<código>.json` y las suma el build.
+  «Casi» es un dedo que se fue; otra palabra que existe está mal, y se dice cuál es. Si no hay
+  una regla que la contradiga, la app dice «No la tengo anotada» y la deja dar por buena.
+- **Enigmas** (`docs/js/enigmas.js`, `docs/lang/<código>/enigmas_data.js`,
+  `auditorias/2026-12-enigmas.md`): cuatro formatos en los que se averigua algo leyendo y nadie
+  pregunta «¿qué dice acá?». Los controla `tools/lib/check_enigmas.js`; sus textos entran en
+  `test_norma43.py`.
+- Controles nuevos, todos en `npm test`: `test_corrige.js`, `test_hoja.js`,
+  `check_enigmas.js`, `test_coherencia.js`, `test_apoyo.js`,
   `test_norma43.py`, `test_tablas.js`, `test_pista.js`, `test_toque.js`,
   `test_quees.js` y `test_porque_propio.js` (cada «falso» de una lectura cita el
   texto, y cada oración de «Entender la gramática» y cada chequeo tienen su porqué). Lo revisado a mano y dado por bueno está, con su porqué, en

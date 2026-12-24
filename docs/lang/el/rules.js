@@ -171,6 +171,8 @@
   function indefArt(word, g, plural) { return plural ? "" : g === "m" ? "ένας" : g === "f" ? "μία" : "ένα"; }
 
   // The closed words: articles, pronouns, είμαι and έχω.  A slip on them is grammar.
+  // Los verbos en -άω que también van en -ώ (la raíz, sin tildes: orden.js)
+  var B1V = {}; "ξυπν μιλ αγαπ ρωτ απαντ συναντ περπατ κρατ ξεκιν σταματ τηλεφων πειν διψ βοηθ χτυπ πετ πουλ κολυμπ τραγουδ γελ ξεχν περν κοιτ ακουμπ γυρν σπουδ".split(" ").forEach(function (w) { B1V[w] = 1; });
   // Una palabra, dos escrituras (sin tildes y con σ por ς: orden.js)
   var DOBLES = [["χθεσ", "χτεσ", "εχθεσ", "εχτεσ"], ["αν", "εαν"], ["επτα", "εφτα"], ["οκτω", "οχτω"], ["ντοματα", "τοματα"], ["ντοματεσ", "τοματεσ"], ["εννια", "εννεα"], ["συγγνωμη", "συγνωμη"], ["καμια", "καμμια"], ["αυγο", "αβγο"], ["αυγα", "αβγα"], ["πηγαινω", "παω"], ["πηγαινεισ", "πασ"], ["πηγαινει", "παει"], ["πηγαινουμε", "παμε"], ["πηγαινετε", "πατε"], ["πηγαινουν", "πανε", "παν"]];
   var CLOSED = {};
@@ -398,6 +400,12 @@
       verbos: "είμαι είσαι είναι είμαστε είστε ήμουν ήσουν ήταν ήμασταν ήσασταν",
       par: function (a, b, sig) {
         for (var i = 0; i < DOBLES.length; i++) if (DOBLES[i].indexOf(a) >= 0 && DOBLES[i].indexOf(b) >= 0) return { nota: "" };
+        // ξυπνάω / ξυπνώ, μιλάει / μιλά, μιλάμε / μιλούμε: el mismo verbo, las dos formas
+        var B1 = [["αω", "ω"], ["αει", "α"], ["αμε", "ουμε"], ["ανε", "ουν"], ["ανε", "αν"], ["αν", "ουν"]];
+        for (i = 0; i < B1.length; i++) for (var z = 0; z < 2; z++) {
+          var f = B1[i][z], g = B1[i][1 - z];
+          if (a.slice(-f.length) === f && b.slice(-g.length) === g && a.length - f.length > 1 && a.slice(0, -f.length) === b.slice(0, -g.length) && B1V[a.slice(0, -f.length)]) return { nota: "" };
+        }
         var x = a.replace(/ν$/, ""), y = b.replace(/ν$/, ""), fuerte = /^([αεηιουωκπτξψ]|γκ|μπ|ντ|τσ|τζ)/.test(sig);
         if (x !== y || a === b || !sig) return null;
         if (/^(τη|στη|δε|μη|αυτη)$/.test(x)) return fuerte && !/ν$/.test(a) ? { casi: true, nota: "Delante de vocal o de κ, π, τ, ξ, ψ se escribe con *-ν*." } : { nota: "La *-ν* del final se escribe delante de vocal o de κ, π, τ, ξ, ψ; delante de las demás se puede dejar." };

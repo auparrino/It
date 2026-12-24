@@ -4478,6 +4478,13 @@
     var f = Hoja.elige(t, mal, bien, rot), p = f.a > f.de ? trozo(el, f.de, f.a) : null;
     return p && { el: p, cut: f.mas, nivel: f.nivel };
   }
+  /* Answered: the sentence of the question is read whole, with what went in the
+     gap in its place (one for each gap: «sia | andato»). */
+  function llenaHueco(it, sol, q) {
+    var l = document.querySelectorAll("#app .card .stem .gap"), p = String(l.length > 1 ? it.answer : sol || it.answer).split(/\s*\|\s*/);
+    if (!l.length || p.length !== l.length || it.dir === "it-es" || p.some(function (x) { return !x || x.length > 40; })) return;
+    [].forEach.call(l, function (g, i) { g.className = "gap lleno" + (q === 2 ? " ok" : ""); g.textContent = p[i].replace(/[.!?]+$/, ""); });
+  }
   // What was chosen and the right one, over the sheet and not under it.
   function aLaVista(cual) {
     var hoja = $(cual || "#fb .feedback:not(.prompt)"), l = document.querySelectorAll(".opt.right, .opt.wrong");
@@ -4548,7 +4555,9 @@
     });
     var short = document.createElement("div");
     short.className = "fb-short";
-    var mia = dif && dif.mal.length + dif.bien.length ? miaHtml(it, given, dif) : "";
+    // (the option is in sight over the sheet: if what follows begins by it, once is enough)
+    var yaDicha = eleccion && por[0] && por[0].el && dif && dif.a.length === 1 && Engine.normalise(por[0].el.textContent).indexOf(Engine.normalise(given)) === 0;
+    var mia = dif && dif.mal.length + dif.bien.length && !yaDicha ? miaHtml(it, given, dif) : "";
     if (mia) (sol || box.querySelector(":scope > .verdict")).insertAdjacentHTML("afterend", mia);
     if (dif && sol && !eleccion && !hueco && dif.b.length > 1) marcaSol(sol, dif.bien);
     por.forEach(function (x) { short.appendChild(x.el); });
@@ -5216,6 +5225,7 @@
     var qt = $("#qtext");
     if (qt && q < 2) qt.hidden = false;
 
+    llenaHueco(it, sol, q);
     // Mark the chosen option so the learner sees what they picked.
     var optEls = document.querySelectorAll(".opt");
     for (var i = 0; i < optEls.length; i++) {

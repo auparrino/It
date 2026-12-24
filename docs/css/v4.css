@@ -388,3 +388,5 @@ body.ingame .feedback.prompt .row { flex-direction: row; }
 body.ingame .feedback:not(.prompt):not(.brief) .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; align-items: center; }
 body.ingame .feedback:not(.prompt):not(.brief) .row #next { grid-column: 1 / -1; }
 body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:not(.prompt):not(.brief) .row .btn:not(#next) { width: 100%; margin: 0; }
+/* El hueco, contestado: la palabra buena en su lugar */
+.stem .gap.lleno { display: inline; padding: 0 5px; margin: 0; min-width: 0; height: auto; border: 0; border-bottom: 3px solid var(--bien); border-radius: 5px 5px 0 0; background: color-mix(in srgb, var(--bien) 12%, transparent); color: var(--bien); font: inherit; }

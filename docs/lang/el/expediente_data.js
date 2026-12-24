@@ -131,7 +131,7 @@
           q: "¿Qué hace el papá de Lenió a las tres?",
           o: ["Se levanta", "Levanta algo"], a: 1,
           nota: ["A las tres de la mañana, el papá de Lenió se levanta.", "A las tres de la mañana, el papá de Lenió levanta algo, tres veces."],
-          frag: "ο μπαμπάς σηκώνει και εγώ μετράω",
+          frag: "ο μπαμπάς σηκώνει, σηκώνει, και εγώ μετράω",
           why: "*Σηκώνω*, solo, es levantar una cosa. «Se levanta» lleva el «se» adentro: *σηκώνεται*. Ella no cuenta los minutos: cuenta lo que él levanta." },
         { tipo: "Carta de Asimina, la posadera de Argos, al gobernador",
           text: "Κύριε Κυβερνήτη, ο κύριος Γκριν μένει στο πανδοχείο μου, στο Άργος, τρεις ώρες με τα πόδια από το Ναύπλιο. Πότε κοιμάται; Στις εννέα. Πότε σηκώνεται; Στις επτά. Πότε πληρώνει; Ποτέ! «Αύριο, κυρία», λέει. Κάθε μέρα μιλάει για τις πατάτες του και κάθε μέρα τρώει το κρέας μου. Χρειάζομαι τα λεφτά. Εσείς είστε η Ελλάδα: ποιος πληρώνει; Ασημίνα",

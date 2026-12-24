@@ -151,6 +151,11 @@
     // A rule error always wins over typo tolerance: a letter can be grammar (a il / al, em o / no).
     var v1 = it.frase && (it.type === "write" || it.type === "dictation") ? root.Frasi.gradeWritten(given, it.answer).verdict : E.grade(given, it);
     var v = v1 === V.RIGHT || d.verdict === V.RIGHT ? V.RIGHT : d.verdict === V.WRONG && d.cat ? V.WRONG : v1 === V.CLOSE || d.verdict === V.CLOSE ? V.CLOSE : V.WRONG;
+    // the package's own ways of saying it in another order (LANG.rules.varia)
+    if (v !== V.RIGHT && !(it.type === "dictation")) ((LG.rules || {}).varia || []).forEach(function (x) {
+      var g2 = E.normalise(given).replace(x[0], x[1]);
+      if (v !== V.RIGHT && g2 !== E.normalise(given) && E.grade(g2, it) === V.RIGHT) { v = V.RIGHT; r.d = d = { verdict: v, note: "", level: "aceptable", cat: "", all: [] }; r.igual = true; }
+    });
     // The same in another order, or the other spelling of a word (orden.js)
     var pide = /empez|empiez|comenz|orden|adelant|primero|dictad/i.test([it.prompt, it.prompt_es, it.stem].join(" ")) || it.type === "dictation";   // there the order is what is asked
     if (!D && v !== V.RIGHT && !pide && root.Orden) for (var q = 0; q < accept.length && v !== V.RIGHT; q++) {

@@ -281,6 +281,8 @@
        (parlerò ≠ parlero): a missing or different accent is «quasi», never
        a silent pass (no strictMarks). */
     grade: {},
+    /* Lo mismo dicho en otro orden (juez.js): «Ancora non ho trovato» = «Non ho ancora trovato». */
+    varia: [[/^ancora non (\S+)/i, "non $1 ancora"], [/^non ancora (\S+)/i, "non $1 ancora"]],
 
     /* Leer eligiendo (eligiendo.js): la preposición con su artículo, y essere
        con los verbos que no admiten otra cosa. */
