@@ -390,3 +390,16 @@ body.ingame .feedback:not(.prompt):not(.brief) .row #next { grid-column: 1 / -1;
 body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:not(.prompt):not(.brief) .row .btn:not(#next) { width: 100%; margin: 0; }
 /* El hueco, contestado: la palabra buena en su lugar */
 .stem .gap.lleno { display: inline; padding: 0 5px; margin: 0; min-width: 0; height: auto; border: 0; border-bottom: 3px solid var(--bien); border-radius: 5px 5px 0 0; background: color-mix(in srgb, var(--bien) 12%, transparent); color: var(--bien); font: inherit; }
+
+/* Enredos (enredos.js): los verbos que se pisan, en columnas */
+.enr-h, .enr-t tr { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; }
+.enr-h { position: sticky; top: calc(var(--hd, 60px)); z-index: 3; background: var(--fondo, var(--areia, var(--carta, #fff))); padding: 8px 14px; border-bottom: 1.5px solid var(--fil); }
+.enr-h b { display: block; font-size: 1.12rem; } .enr-h small, .enr-t small { display: block; color: var(--muted); font-size: .92rem; font-weight: 400; }
+.enr-d { margin: 0; border-bottom: 1px solid var(--fil); } .enr-d summary { cursor: pointer; padding: 13px 2px; font-weight: 700; }
+.enr-t table, .enr-t tbody { display: block; width: 100%; } .enr-t tr { padding: 7px 14px; border-radius: 10px; } .enr-t tr:nth-child(odd) { background: color-mix(in srgb, var(--ac) 7%, transparent); }
+.enr-t td { display: block; padding: 0; } .enr-t td b { font-size: 1.14rem; }
+.enr-d .enr-t { padding-bottom: 12px; }
+.enr-claves ul { margin: 0; padding: 0; list-style: none; } .enr-claves li { padding: 9px 0; line-height: 1.45; border-top: 1px solid var(--fil); } .enr-claves li:first-child { border-top: 0; }
+.enr-claves h2 { margin: 0 0 4px; }
+.enr-mal p { margin: 4px 0; } .enr-mal b.bad { color: var(--mal); text-decoration: line-through; }
+.enr-claves details { border-top: 1px solid var(--fil); } .enr-claves summary { cursor: pointer; padding: 10px 0; font-weight: 700; color: var(--muted); }

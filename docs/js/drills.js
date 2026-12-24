@@ -1102,6 +1102,7 @@
     if (root.Sentido && id.indexOf("sent:") === 0) return root.Sentido.reviewItem(id);
     if (root.Expediente && id.indexOf("caso:") === 0) return root.Expediente.reviewItem(id);   // a paper of a case misread
     if (root.Verbos && id.indexOf("verb:") === 0) return root.Verbos.reviewItem(id);
+    if (root.Enredos && id.indexOf("enr:") === 0) return root.Enredos.reviewItem(id);
     if (root.EscrituraPlus && id.indexOf("ep:") === 0) return root.EscrituraPlus.reviewItem(id, opts && opts.state);   // reformulación
     if (root.Biblioteca && id.indexOf("lib:") === 0) return root.Biblioteca.reviewItem(id, opts && opts.state);   // 📌 de la Biblioteca
     if (root.TresLenguas && id.indexOf("tres:") === 0) return root.TresLenguas.reviewItem(id);   // lo fallado en Tres lenguas
@@ -1125,6 +1126,7 @@
               (root.Sentido && id.indexOf("sent:") === 0 && !!root.Sentido.reviewItem(id)) ||
               (root.Expediente && id.indexOf("caso:") === 0 && !!root.Expediente.reviewItem(id)) ||
               (root.Verbos && id.indexOf("verb:") === 0 && !!root.Verbos.reviewItem(id)) ||
+              (root.Enredos && id.indexOf("enr:") === 0 && !!root.Enredos.reviewItem(id)) ||
               (root.EscrituraPlus && id.indexOf("ep:") === 0) ||
               (root.Biblioteca && id.indexOf("lib:") === 0) ||
               (root.TresLenguas && id.indexOf("tres:") === 0 && !!root.TresLenguas.reviewItem(id)) ||

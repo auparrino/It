@@ -1311,6 +1311,16 @@
       out.push({ kind: "enigma", arg: c.id, done: !!r.at, abierto: !!Enigmas.rec(state, c.id) && !r.at, opt: true, ico: c.emoji, title: esc(c.title),
         sub: r.at ? "Resuelto" : Enigmas.NOMBRE[c.tipo] + " · " + esc(c.q) });
     });
+    // the verbs that get tangled: the week they open, and the one still to do (enredos.js)
+    if (window.Enredos) {
+      var enAv = cur ? Enredos.aviso(state, wk) : null, enP = cur ? Enredos.DATA.filter(function (e) { return e.week < wk && !((state.enredos || {})[e.id] || {}).n; }).pop() : null;
+      Enredos.DATA.forEach(function (e) {
+        var r = (state.enredos || {})[e.id] || {};
+        if (e.week !== wk && e !== enP && !(enAv && enAv.id === e.id)) return;
+        out.push({ kind: "enredo", arg: e.id, done: r.pct >= 80 && r.n > 1, half: !!r.n && !(r.pct >= 80 && r.n > 1), opt: true, ico: "🧶", title: "Enredo: " + esc(Enredos.titulo(e)),
+          sub: r.n ? "Tu mejor: " + r.pct + " % · vuelve otro día, que es cuando queda" : "Opcional · " + esc(e.es.join(", ")) + ": los que se parecen, separados" });
+      });
+    }
     // what each language asks for on its own (finos.js)
     Finos.CADENAS.forEach(function (x) {
       if (x.week !== wk) return;
@@ -1399,6 +1409,9 @@
     var c = Expediente.now(state, state.unlocked || 1), p = window.Puntate ? Puntate.now(state, Math.min(state.unlocked || 1, 52)) : null;
     var sigue = p && p.ep && p.st === "open" && p.n > 0;
     intrigaDe = c && c.st === "open" ? "expediente" : sigue ? "puntata" : c ? "expediente" : "";
+    // two verbs mistaken one for the other more than once: before opening a new case
+    var enr = window.Enredos && !(c && c.st === "open") && !sigue ? Enredos.card() : "";
+    if (enr) { intrigaDe = "enredo"; return enr; }
     return intrigaDe === "expediente" ? Expediente.card() : intrigaDe ? Puntate.card() : "";
   }
   function avisosHtml(w, plan, nm, back) {
@@ -1816,6 +1829,7 @@
       UI.capire + " es input estructurado: primero interpretar la forma, después producirla (VanPatten).</p>");
     if (window.Escritos && window.ESCRITOS_DATA) html += fold("al:esc", "✍️ Escritura guiada", "variaciones · C-test · ordená", noH2(Escritos.treinoHtml(state)));
 
+    if (window.Enredos && Enredos.DATA.length) html += fold("al:enredos", "🧶 Verbos que se enredan", Enredos.DATA.filter(function (e) { return e.week <= week; }).length + " / " + Enredos.DATA.length + " abiertos", Enredos.list());
     if (window.Duelli && Duelli.DUELLI.length) {
       var list = Duelli.DUELLI.slice().sort(function (a, b) { return a.week - b.week; });
       var openD = list.filter(function (d) { return d.week <= week; }).length;
@@ -3402,7 +3416,7 @@
     else if (kind === "sentido") startRound("sentido");
     else if (kind === "verbos") startRound("verbos", arg);
     else if (kind === "oido" || kind === "calcos") startRound(kind, arg);
-    else if (kind === "expediente" || kind === "enigma" || kind === "cadena") { view.ep = arg; showScreen(kind); }
+    else if (kind === "expediente" || kind === "enigma" || kind === "enredo" || kind === "cadena") { view.ep = arg; showScreen(kind); }
     else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
     else if (kind === "crase") showScreen("crase");
     else if (kind === "eligiendo") { view.ep = arg; showScreen("eligiendo"); }
@@ -3672,6 +3686,7 @@
     }
     else if (kind === "micro") items = Drills.buildReview(course, state, 5, drillOpts());
     else if (kind === "duello") items = window.Duelli ? Duelli.session(arg, state.cards) : [];
+    else if (kind === "enredo") items = Enredos.sesion(arg, state);
     else if (kind === "sentido") items = Sentido.sesion(state.unlocked || 1, state.cards);
     else if (kind === "prep") items = Prep.items(arg, state.unlocked || 1);
     else if (kind === "verbos") items = arg ? Verbos.items(arg, state.unlocked || 1) : Verbos.semana(state.unlocked || 1, state.cards);
@@ -4154,7 +4169,7 @@
      trap in it (drills.recognitionOf keeps apart the other answers). */
   function choiceInLanguage(it, given) {
     if (it.choiceDiag || it.src === "coniugatore") return true;
-    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello" || it.src === "calco" || it.src === "oido" || it.src === "caso") return false;   // the note says which use or which meaning it was
+    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello" || it.src === "calco" || it.src === "oido" || it.src === "caso" || it.src === "enredo") return false;   // the note says which use or which meaning it was
     if (it.recog) {
       if (it.dir === "it-es") return false;
       var other = (it.otherAnswers || []).map(Engine.normalise);
@@ -4241,6 +4256,11 @@
       return;
     }
     if (J.modo === "copia") d.hint = "Eso está en español. Escribila en " + UI.langEs + "; si todavía no la sabés, pedí las fichas 🧩.";
+    // the verbs that get tangled say their own hint: what that form means, and what is needed (enredos.js)
+    if (it.src === "enredo" && verdict !== "giusto") {
+      var pe = Enredos.pista(it, given), t0 = { w: String(given).trim(), bad: true };
+      if (pe) { round.lastDiag = null; if (!round.tried && round.kind !== "boss") { round.tried = true; round.lastGiven = String(given).trim(); round.promptAt = Date.now(); round.firstCat = ""; round.firstDiag = null; showPrompt({ hint: pe, given: [t0], fixed: [{ w: it.answer, fix: true }] }, "🧶 Es otro verbo:"); } else settle(verdict, given, ""); return; }
+    }
     if (J.modo === "lejos") { settle("sbagliato", given, DV.farHtml(given, accept)); return; }
     if (verdict === "giusto") {
       // Right, with a note: another valid form, the register of speech, correct
@@ -4496,6 +4516,7 @@
     var baja = Math.min(b - top + 14, a - 60);                                 // (never so far that they leave by the top)
     if (baja > 0) window.scrollBy({ top: baja, behavior: "smooth" });
   }
+  function rightNear(it, given) { return DV ? DV.target(String(given || "").trim() || round.lastGiven || "", it.accept && it.accept.length ? it.accept : [it.answer]) || it.answer : it.answer; }
   function solEs(it) { return it.dir === "it-es" || spanishText(it.answer); }
   /* Tu respuesta, debajo de la buena: entera, con lo que cambia marcado.  Una
      opción en castellano no se tacha palabra por palabra: se dice cuál fue. */
@@ -5126,6 +5147,8 @@
     var oneMore = window.UnaMas && q < 2 ? UnaMas.offer(it, { q: q, ekind: ekind, dg: dg || round.firstDiag, kind: round.kind,
       state: state, round: round, map: itemMap, course: course }) : null;
 
+    // one verb for another that looks like it (viu / veio): noted, and offered apart
+    if (q < 2 && window.Enredos && !it.retry && it.dir !== "it-es") { try { Enredos.nota(state, it, String(given || "").trim() || round.lastGiven, it.recog || it.options ? it.answer : rightNear(it, given)); } catch (e) { /* */ } }
     state.totals.attempts++;
     if (q === 2) state.totals.right++;
     else if (q === 1) state.totals.close++;
@@ -5489,7 +5512,7 @@
                     scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
-                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", oido: "El oído: ¿qué dijo?", calcos: "Suena bien, ¿pero se dice?", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
+                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", enredo: "Enredo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", oido: "El oído: ¿qué dijo?", calcos: "Suena bien, ¿pero se dice?", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
                     diag: "Mini diagnóstico" };
   function pendingTitle(p) {
     if (p.type === "lezione") return "Lección · semana " + p.week + " · " + (p.i + 1) + "/" + p.steps.length;
@@ -5682,6 +5705,10 @@
         (dpct < 80 && state.duelli[round.arg].n < 2 && state.duelli[round.arg].pct < 80 ? ". Con 80 % queda hecho; si no, a la segunda vez que lo hagas" : "");
     }
 
+    if (round.kind === "enredo") {
+      Enredos.hecha(state, round.arg, pct);
+      duelExtra = pct >= 80 ? "🧶 Desenredados. Volvé en unos días: repartido es como queda." : "🧶 Vuelve en unos días, empezando por los que confundiste.";
+    }
     // the card of a preposition and the pairs with another meaning: the best round is kept
     if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos" || round.kind === "oido" || round.kind === "calcos") {
       var box = state[round.kind] = state[round.kind] || {}, bk = round.arg || "s" + view.week, was = box[bk];
@@ -6936,6 +6963,7 @@
     else if (s === "puntata" && window.Puntate) html = Puntate.render(view.ep);
     else if (s === "expediente") html = Expediente.render(view.ep);
     else if (s === "enigma") html = Enigmas.render(view.ep);
+    else if (s === "enredo") html = Enredos.render(view.ep);
     else if (s === "cadena") { var cep = Finos.ep(view.ep); html = cep ? Eligiendo.render(cep, state.unlocked || 1) : ""; }
     else if (s === "debate" && window.Debate) html = Debate.render(view.ep);
     else if (s === "reale" && window.Reale) html = Reale.render(view.ep);
@@ -7264,6 +7292,7 @@
     if (window.Buscador) Buscador.wire(view.screen);
     Prep.wire(view.screen, view.ep);
     Verbos.wire(view.screen, view.ep);
+    if (window.Enredos) Enredos.wire(view.screen, view.ep);
     Crase.wire(view.screen);
     if (view.screen === "eligiendo" || view.screen === "lettura" && leeEligiendo(Letture.byId(view.ep))) Eligiendo.wire("eligiendo", Letture.byId(view.ep), state.unlocked || 1);
     document.querySelectorAll("[data-eligiendo]").forEach(function (b) { b.onclick = function () { view.ep = b.dataset.eligiendo; showScreen("eligiendo"); }; });
@@ -7301,7 +7330,7 @@
       if (round.from === "briefing") { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
       else if (round.from === "hoy") go("oggi");
       else if (round.kind === "lettura") go("leggi");
-      else if (["ponte", "falsi", "capire", "scene", "b-voc", "b-forme", "b-tr", "b-gap", "b-err", "b-ident", "b-freq", "clinica", "suoni", "duello", "sentido", "prep", "fusion", "verbos", "variaciones"].indexOf(round.kind) >= 0) go("frasi");
+      else if (["ponte", "falsi", "capire", "scene", "b-voc", "b-forme", "b-tr", "b-gap", "b-err", "b-ident", "b-freq", "clinica", "suoni", "duello", "enredo", "sentido", "prep", "fusion", "verbos", "variaciones"].indexOf(round.kind) >= 0) go("frasi");
       else if (round.kind === "pausa" || round.kind === "review" || round.kind === "giorno" || round.kind === "ritorno" || round.kind === "micro" || round.kind === "dos") go("oggi");
       else if (round.kind === "sfida") { view.screen = "sfide"; render(); }
       else if (round.kind === "esame") { view.screen = "esame"; render(); }
@@ -10046,6 +10075,10 @@
     renderText: function (ep) { return renderText(ep, "read", false); }, open: function (id) { view.ep = id; showScreen("enigma"); },
     quiet: function () { try { speechSynthesis.cancel(); } catch (e) { /* */ } }, tap: function () { fx.tap(); }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
+  });
+  if (window.Enredos) Enredos.init({
+    state: function () { return state; }, esc: esc, mk: mk, tts: function () { return LG.tts; }, back: backTo, leave: leave,
+    open: function (id) { view.ep = id; showScreen("enredo"); }, round: function (id) { startRound("enredo", id); }
   });
   function caso(id) { return Expediente.DATA.filter(function (c) { return c.id === id; })[0] || null; }
   Hilo.init({
