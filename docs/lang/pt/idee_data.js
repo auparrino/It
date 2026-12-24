@@ -177,7 +177,7 @@
                massa: "masa (em massa: en masa)", assina: "firma", escravidão: "esclavitud", anula: "anula",
                último: "último", abolir: "abolir", terra: "tierra", falta: "falta" },
       questions: [
-        ["¿Cuántos artículos tiene la Lei Áurea?", ["dos", "tres", "trece"], "dos"],
+        ["¿Qué prohíbe la ley de 1850?", ["el tráfico de esclavos", "la venta de tierras", "las fugas en masa"], "el tráfico de esclavos"],
         ["¿Qué hace la ley de 1871?", ["declara libres a los hijos de las mujeres esclavizadas", "prohíbe el tráfico de esclavos", "termina con la esclavitud"], "declara libres a los hijos de las mujeres esclavizadas"],
         ["¿Cuánta gente gana la libertad en 1888?", ["unas setecientas mil personas", "casi cinco millones de personas", "trescientas personas"], "unas setecientas mil personas"]
       ],
@@ -297,7 +297,7 @@
       ],
       vf: [
         ["As conferências foram no Casino Lisbonense.", "verdadeiro"],
-        ["O governo organizou as conferências.", "falso", "o governo se assustou e proibiu as outras"],
+        ["O governo proibiu as cinco primeiras conferências.", "falso", "Depois de cinco conferências, o governo se assustou e proibiu as outras"],
         ["Eça e Antero foram amigos a vida toda.", "não se diz"]
       ],
       hunt: { label: "Tocá los imperativos", targets: ["imagine", "preocupe", "esqueça", "leia"] } },
@@ -322,7 +322,7 @@
       ],
       vf: [
         ["Israel reconheceu Aristides em 1966.", "verdadeiro"],
-        ["Salazar perdoou Aristides.", "falso", "Salazar não perdoou"],
+        ["Aristides assinou todos os vistos sozinho.", "falso", "com a ajuda da família e de amigos"],
         ["Aristides fala cinco línguas.", "não se diz"]
       ],
       hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["passou", "tomou", "assinou", "escaparam", "perdoou", "perdeu", "morreu", "reconheceu", "precisou", "entrou"] } }
