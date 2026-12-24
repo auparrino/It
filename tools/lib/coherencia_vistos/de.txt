@@ -41,16 +41,3 @@ de43-048 | Er hätte kommen müssen. | dice que no vino, y la consigna aclara qu
 s45 b1 «Saludo y despedida» | Mit freundlichen Grüßen, | la mala lleva coma al final; las otras van sin coma
 de07-040 | Hier darf man nicht parkieren. | parkieren es la palabra de Suiza (semana 51); en Alemania se dice parken
 de31-013 | Hier darf man nicht parkieren. | parkieren es la palabra de Suiza (semana 51); en Alemania se dice parken
-
-# «Encontrá el error»: ahí la respuesta es la oración que está mal, y las
-# otras dos están bien.  El control las lee al revés; no hay contradicción.
-s4 b7 «mich, dich, ihn: los pronombres como objeto» | Ich liebe du. | de04-044 la da como la oración con error, igual que la lección
-de04-044 | Ich liebe dich. | es una de las correctas; la del error es «Ich liebe du»
-de13-050 | Hilf mir, bitte! | es una de las correctas; la del error es «Hilf mich»
-de17-070 | Das ist mir egal. | es una de las correctas; la del error es «Ich bin schlecht»
-de21-071 | Das Wasser war kalt, trotzdem sind wir geschwommen. | es una de las correctas; la del error es «trotzdem wir sind»
-de28-068 | Vor dem Essen wasche ich mir die Hände. | es una de las correctas; la del error es «Bevor zu essen»
-de34-032 | Er war so müde, dass er sofort einschlief. | es una de las correctas; la del error es «zu müde, dass»
-de39-056 | Ein Lkw hat das Schild umgefahren. | es una de las correctas; la del error es «übergesetzt»
-de44-047 | Wer Fragen hat, kann mich anrufen. | es una de las correctas; la del error es «er kann mich»
-de44-047 | Wer Fragen hat, der kann mich anrufen. | es una de las correctas; la del error es «er kann mich»
