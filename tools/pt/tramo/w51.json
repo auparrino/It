@@ -97,7 +97,8 @@
       ],
       [
         "Segundo o texto, qualquer prédio do centro pode ser reformado sem restrições.",
-        "falso"
+        "falso",
+        "Alguns são tombados pelo patrimônio histórico, o que exige cuidados adicionais"
       ],
       [
         "Dona Cida defende que parte dos apartamentos reformados seja destinada à habitação social.",
@@ -109,7 +110,8 @@
       ],
       [
         "Os especialistas afirmam que o retrofit, sozinho, resolve o problema do centro.",
-        "falso"
+        "falso",
+        "não existe solução única"
       ]
     ],
     "hunt": {

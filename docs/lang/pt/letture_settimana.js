@@ -51,7 +51,7 @@
         ["¿Quién es Tom?", ["el gato de Bia", "el hermano de Bia", "un vecino", "el perro de Sofía"], "el gato de Bia"],
         ["¿Dónde están Sofía y Bia el sábado?", ["en la playa de Copacabana", "en casa", "en la casa de Bia, en Botafogo", "en Buenos Aires"], "en la playa de Copacabana"]
       ],
-      vf: [["A Sofía é brasileira.", "falso"], ["O Tom é um gato preto.", "verdadeiro"], ["A Sofía tem um irmão no Rio.", "não se diz"]],
+      vf: [["A Sofía é brasileira.", "falso", "Sou argentina, de Buenos Aires"], ["O Tom é um gato preto.", "verdadeiro"], ["A Sofía tem um irmão no Rio.", "não se diz"]],
       hunt: { label: "Tocá las formas de ser, estar y ter", targets: ["sou", "tenho", "estou", "é", "tem", "está", "estamos"] } },
 
     { id: "w-02", week: 2, n: 2, level: "A1", emoji: "🏠", title: "O apartamento de Botafogo",
@@ -76,7 +76,7 @@
         ["¿Para qué es la leche?", ["para el café", "para el gato", "para una torta", "para Bia"], "para el café"],
         ["¿Qué se ve por la ventana?", ["un árbol y el Pan de Azúcar", "el mar y los barcos de la bahía", "la playa", "una plaza"], "un árbol y el Pan de Azúcar"]
       ],
-      vf: [["A cozinha é grande.", "falso"], ["O apartamento tem um gato.", "verdadeiro"], ["Os violões são novos.", "não se diz"]],
+      vf: [["A cozinha é grande.", "falso", "A cozinha é pequena"], ["Tem muitas plantas no apartamento.", "verdadeiro"], ["Os violões são novos.", "não se diz"]],
       hunt: { label: "Tocá los sustantivos en plural", targets: ["quartos", "cadeiras", "janelas", "violões", "livros", "plantas", "pães", "limões", "luzes", "animais"] } },
 
     { id: "w-03", week: 3, n: 3, level: "A1", emoji: "🥐", title: "A minha rua",
@@ -100,7 +100,7 @@
         ["¿Qué ve el narrador desde la ventana de su cuarto?", ["el Cristo Redentor", "el mar", "la playa", "el subte"], "el Cristo Redentor"],
         ["¿Quiénes están siempre en el boteco?", ["los vecinos", "los turistas", "los chicos del barrio", "los músicos y los dueños de los perros"], "los vecinos"]
       ],
-      vf: [["O seu Manuel é do Porto.", "verdadeiro"], ["O pão de queijo da padaria é ruim.", "falso"], ["O seu Manuel tem dois filhos.", "não se diz"]],
+      vf: [["A farmácia fica ao lado da padaria.", "verdadeiro"], ["O pão de queijo da padaria é ruim.", "falso", "O pão de queijo da padaria é ótimo"], ["O seu Manuel tem dois filhos.", "não se diz"]],
       hunt: { label: "Tocá las contracciones", targets: ["numa", "do", "na", "da", "ao", "no", "pela", "aos", "das", "dos", "nos"] } },
 
     { id: "w-04", week: 4, n: 4, level: "A1", emoji: "🏖️", title: "Gente de Copacabana",
@@ -121,7 +121,7 @@
         ["¿Quiénes están al lado?", ["una familia portuguesa", "unos turistas franceses", "unos argentinos", "los vecinos"], "una familia portuguesa"],
         ["¿Cómo está la arena?", ["blanca y caliente", "mojada y fría", "sucia", "negra"], "blanca y caliente"]
       ],
-      vf: [["O João tem os olhos verdes.", "verdadeiro"], ["A Bia é alta.", "falso"], ["A família portuguesa é de Lisboa.", "não se diz"]],
+      vf: [["O João tem os olhos verdes.", "verdadeiro"], ["A Bia é alta.", "falso", "A Bia é baixa"], ["A família portuguesa é de Lisboa.", "não se diz"]],
       hunt: { label: "Tocá las nacionalidades y gentilicios", targets: ["franceses", "ingleses", "alemães", "argentinos", "argentina", "carioca", "portuguesa"] } },
 
     { id: "w-05", week: 5, n: 5, level: "A1", emoji: "💻", title: "Um dia de trabalho",
@@ -141,7 +141,7 @@
         ["¿Dónde enseña Bia?", ["en una escuela pública de Catete", "en su casa", "en una universidad privada de Botafogo", "en Buenos Aires"], "en una escuela pública de Catete"],
         ["¿Qué hace Sofía antes de empezar a trabajar?", ["mira el morro y toma un café", "cocina para Bia", "estudia portugués en la cama", "va a la escuela"], "mira el morro y toma un café"]
       ],
-      vf: [["A Bia trabalha em casa.", "falso"], ["A Sofía estuda português.", "verdadeiro"], ["A escola da Bia é grande.", "não se diz"]],
+      vf: [["A Bia trabalha em casa.", "falso", "A Bia não trabalha em casa"], ["A Sofía fala muito rápido.", "verdadeiro"], ["A escola da Bia é grande.", "não se diz"]],
       hunt: { label: "Tocá los verbos regulares en presente", targets: ["trabalha", "desenha", "acorda", "abre", "olha", "bebe", "começa", "ensina", "almoça", "volta", "estuda", "fala", "escreve", "cozinham", "comem", "conversam", "moram", "estudam"] } },
 
     { id: "w-06", week: 6, n: 6, level: "A1", emoji: "🏄", title: "Sábado no Arpoador",
@@ -162,7 +162,7 @@
         ["¿Qué le pide Sofía a João?", ["una clase de surf", "un sándwich", "una tabla", "plata"], "una clase de surf"],
         ["¿Dónde hacen el picnic?", ["en las piedras", "en la arena, al lado de la tabla", "en la casa de João", "en el morro Dois Irmãos"], "en las piedras"]
       ],
-      vf: [["A Sofía sabe surfar.", "falso"], ["O João vai ao Arpoador de bicicleta.", "verdadeiro"], ["A Bia surfa também.", "não se diz"]],
+      vf: [["A Sofía sabe surfar.", "falso", "A Sofía não sabe surfar, mas quer aprender"], ["O João vai ao Arpoador de bicicleta.", "verdadeiro"], ["A Bia surfa também.", "não se diz"]],
       hunt: { label: "Tocá los verbos irregulares (sai, vai, põe, diz…)", targets: ["sai", "vai", "põe", "diz", "sabe", "quer", "vem", "traz", "fazem", "veem", "pede", "pode", "posso", "é"] } },
 
     { id: "w-07", week: 7, n: 7, level: "A1", emoji: "📅", title: "A agenda de janeiro",
@@ -185,7 +185,7 @@
         ["¿Cuántos años cumple Bia?", ["treinta y uno", "veintinueve", "treinta", "cuarenta y uno"], "treinta y uno"],
         ["¿Por qué el 20 de enero es feriado en Río?", ["es el día del santo patrono", "es el cumpleaños de la ciudad", "es carnaval", "es fin de año"], "es el día del santo patrono"]
       ],
-      vf: [["A reunião é às nove e meia.", "verdadeiro"], ["O aniversário da Bia é na sexta-feira.", "falso"], ["O show na Lapa é de samba.", "não se diz"]],
+      vf: [["A reunião é às nove e meia.", "verdadeiro"], ["O aniversário da Bia é na sexta-feira.", "falso", "Na quarta, a Bia faz trinta e um anos"], ["O show na Lapa é de samba.", "não se diz"]],
       hunt: { label: "Tocá los números escritos en letras", targets: ["quinze", "nove", "duas", "oitenta", "trinta", "um", "dois", "meia", "quatro", "sete", "vinte", "cento", "dez"], skip: ["um bolo", "um show"] } },
 
     { id: "w-08", week: 8, n: 8, level: "A1", emoji: "💬", title: "Mensagens de sexta-feira",
@@ -212,7 +212,7 @@
         ["¿Dónde se encuentran?", ["en la salida del subte", "abajo de los Arcos", "en la casa de Sofía", "en la puerta de la escuela de Bia"], "en la salida del subte"],
         ["¿Cómo van a ir?", ["en subte y después a pie", "en taxi", "en colectivo y después en taxi", "en bicicleta"], "en subte y después a pie"]
       ],
-      vf: [["A roda de samba é de graça.", "verdadeiro"], ["Eles vão de táxi.", "falso"], ["A roda de samba termina às duas.", "não se diz"]],
+      vf: [["O João também vai à Lapa.", "verdadeiro"], ["Eles vão de táxi.", "falso", "De metrô até a Cinelândia e depois a pé"], ["A roda de samba termina às duas.", "não se diz"]],
       hunt: { label: "Tocá los gerundios (estar + gerúndio)", targets: ["fazendo", "trabalhando", "saindo", "esperando"] } },
 
     { id: "w-09", week: 9, n: 9, level: "A2", emoji: "⛴️", title: "De barca para Niterói",
@@ -234,7 +234,7 @@
         ["¿Qué se ve desde el museo?", ["el Pan de Azúcar, el Cristo y el puente", "solo el mar abierto", "la estación Carioca y la Praça XV", "la playa de Copacabana"], "el Pan de Azúcar, el Cristo y el puente"],
         ["¿Cómo vuelven?", ["en colectivo por el puente", "en barca, cruzando la bahía", "en taxi", "a pie"], "en colectivo por el puente"]
       ],
-      vf: [["A viagem de barca dura uns vinte minutos.", "verdadeiro"], ["As duas voltam de barca.", "falso"], ["O museu é muito caro.", "não se diz"]],
+      vf: [["A viagem de barca dura uns vinte minutos.", "verdadeiro"], ["As duas voltam de barca.", "falso", "Voltam de ônibus pela ponte"], ["O museu é muito caro.", "não se diz"]],
       hunt: { label: "Tocá los medios de transporte", targets: ["metrô", "pé", "barca", "ônibus"] } },
 
     { id: "w-10", week: 10, n: 10, level: "A2", emoji: "📷", title: "O álbum da Dona Lúcia",
@@ -254,11 +254,11 @@
       gloss: { vizinha: "vecina", andar: "piso", rapaz: "muchacho", marido: "marido", armário: "ropero",
                namorada: "novia", celular: "celular", senhor: "señor", senhora: "señora", pais: "padres" },
       questions: [
-        ["¿Quién es Carlos?", ["el marido de doña Lúcia", "su padre", "su hermano", "un vecino"], "el marido de doña Lúcia"],
+        ["¿Quién es la señora de sombrero?", ["la abuela de doña Lúcia", "la madre de doña Lúcia", "la madre de Carlos", "una vecina de Santa Teresa"], "la abuela de doña Lúcia"],
         ["¿Qué se ve en la foto que doña Lúcia no reconoce?", ["el Obelisco", "el Cristo Redentor", "un tranvía de Santa Teresa", "la casa del hermano de Sofía"], "el Obelisco"],
         ["¿Qué muestra Sofía?", ["fotos de su familia en el celular", "un álbum viejo con fotos de Buenos Aires", "una guitarra", "un mapa"], "fotos de su familia en el celular"]
       ],
-      vf: [["A Dona Lúcia mora no terceiro andar.", "verdadeiro"], ["O Bolinha é um gato.", "falso"], ["O irmão da Sofía mora no Rio.", "não se diz"]],
+      vf: [["A Dona Lúcia mora no terceiro andar.", "verdadeiro"], ["O Bolinha é um gato.", "falso", "Esse cachorro é o Bolinha"], ["O irmão da Sofía mora no Rio.", "não se diz"]],
       hunt: { label: "Tocá los posesivos y los demostrativos", targets: ["esta", "este", "aquela", "dele", "esse", "nosso", "meu", "naquele", "suas", "minhas", "nesta", "meus", "aquilo"] } },
 
     { id: "w-11", week: 11, n: 11, level: "A2", emoji: "⛵", title: "Um fim de semana em Paraty",
@@ -279,7 +279,7 @@
         ["¿Qué comieron?", ["pescado con banana", "feijoada", "pizza", "pan de queso"], "pescado con banana"],
         ["¿Qué compraron para seu Manuel?", ["dos botellas de cachaça", "fotos", "un barco", "dos botellas de jugo de cajú"], "dos botellas de cachaça"]
       ],
-      vf: [["Choveu no domingo.", "verdadeiro"], ["Elas chegaram a Paraty de manhã.", "falso"], ["O seu Manuel gosta de cachaça.", "não se diz"]],
+      vf: [["Choveu no domingo.", "verdadeiro"], ["Elas chegaram a Paraty de manhã.", "falso", "chegaram de ônibus quase à meia-noite"], ["O seu Manuel gosta de cachaça.", "não se diz"]],
       hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["foram", "saíram", "chegaram", "andaram", "comeram", "beberam", "fizeram", "tirou", "choveu", "ficaram", "visitaram", "compraram"] } },
 
     { id: "w-12", week: 12, n: 12, level: "A2", emoji: "🍫", title: "Brigadeiro para a festa",
@@ -297,11 +297,11 @@
                desgruda: "se despega", fundo: "fondo", pronta: "lista", esfriar: "enfriarse",
                bolinhas: "bolitas", granulado: "granas", suja: "ensucia", lata: "lata" },
       questions: [
-        ["¿Qué es el brigadeiro?", ["un dulce de los cumpleaños", "una bebida", "una comida salada de las fiestas", "un pan"], "un dulce de los cumpleaños"],
+        ["¿Qué hace Sofía antes de cocinar?", ["va al mercado", "come chocolate", "invita a los vecinos", "escribe la receta"], "va al mercado"],
         ["¿Cuánto tiempo se cocina la mezcla?", ["unos diez minutos", "una hora", "dos minutos", "toda la noche"], "unos diez minutos"],
         ["¿En qué se pasan las bolitas al final?", ["en chocolate granulado", "en azúcar", "en coco rallado y manteca", "en leche condensada"], "en chocolate granulado"]
       ],
-      vf: [["O brigadeiro leva leite condensado.", "verdadeiro"], ["A Sofía cozinha o brigadeiro em fogo alto.", "falso"], ["A festa é para o João.", "não se diz"]],
+      vf: [["O brigadeiro leva leite condensado.", "verdadeiro"], ["A Sofía cozinha o brigadeiro em fogo alto.", "falso", "Cozinhe em fogo baixo"], ["A festa é para o João.", "não se diz"]],
       hunt: { label: "Tocá los imperativos (anote, ponha, cozinhe…)", targets: ["anote", "ponha", "cozinhe", "mexa", "espere", "passe", "faça", "coma"] } },
 
     { id: "w-13", week: 13, n: 13, level: "A2", emoji: "🎭", title: "O primeiro Carnaval",
@@ -322,7 +322,7 @@
         ["¿De qué se disfrazó Sofía?", ["de ananá", "de sirena", "de sol", "de marinero"], "de ananá"],
         ["¿Qué hizo el Miércoles de Ceniza?", ["durmió todo el día", "fue a otro bloco", "trabajó", "fue a la playa"], "durmió todo el día"]
       ],
-      vf: [["A Sofía foi ao Sambódromo.", "falso"], ["O Cordão da Bola Preta é de 1918.", "verdadeiro"], ["O João dançou com a Bia.", "não se diz"]],
+      vf: [["A Sofía foi ao Sambódromo.", "falso", "Ela não foi ao Sambódromo: preferiu os blocos de rua"], ["O Cordão da Bola Preta é de 1918.", "verdadeiro"], ["O João dançou com a Bia.", "não se diz"]],
       hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["viveu", "foi", "preferiu", "acordou", "cantaram", "dançaram", "usou", "acordaram", "fez", "dormiu"] } },
 
     // ------------------------------------------------ Estação 2 (A2 → B1)
@@ -344,7 +344,7 @@
         ["¿Qué plato portugués lleva también carne de cerdo?", ["el cocido", "el bacalao", "la farofa", "el pan de queso"], "el cocido"],
         ["¿Qué pide siempre Bia?", ["una caipirinha", "una cerveza", "un café", "un jugo"], "una caipirinha"]
       ],
-      vf: [["A Bia gosta de tudo na feijoada.", "verdadeiro"], ["O seu Manuel faz feijoada toda sexta-feira.", "falso"], ["O seu Manuel tem um restaurante em Portugal.", "não se diz"]],
+      vf: [["A Bia gosta de tudo na feijoada.", "verdadeiro"], ["O seu Manuel faz feijoada toda sexta-feira.", "falso", "O seu Manuel faz uma no boteco todo sábado"], ["O seu Manuel tem um restaurante em Portugal.", "não se diz"]],
       hunt: { label: "Tocá los verbos que piden preposición (gostar de, lembrar de…)", targets: ["gosta", "lembra", "pensa", "sonho", "acredito", "precisa"] } },
 
     { id: "w-15", week: 15, n: 15, level: "A2", emoji: "🚋", title: "Quando a Dona Lúcia era menina",
@@ -365,7 +365,7 @@
         ["¿Qué hacía el padre?", ["era músico y tocaba la guitarra", "era profesor de historia en una escuela", "era costurero", "trabajaba en la radio"], "era músico y tocaba la guitarra"],
         ["¿De qué trabajaba la madre?", ["de costurera", "de cantante en la radio", "de maestra en el Centro", "de vendedora en la playa"], "de costurera"]
       ],
-      vf: [["A casa da Dona Lúcia era amarela.", "verdadeiro"], ["O pai dela era professor.", "falso"], ["A Dona Lúcia tinha cinco irmãos.", "não se diz"]],
+      vf: [["A casa da Dona Lúcia era amarela.", "verdadeiro"], ["O pai dela era professor.", "falso", "O pai dela era músico"], ["A Dona Lúcia tinha cinco irmãos.", "não se diz"]],
       hunt: { label: "Tocá los verbos en imperfeito", targets: ["era", "morava", "pegava", "passava", "faziam", "cantavam", "tinha", "iam", "tocava", "costurava"] } },
 
     { id: "w-16", week: 16, n: 16, level: "A2", emoji: "🎁", title: "O presente da Bia",
@@ -387,7 +387,7 @@
         ["¿Qué quiere hacer João?", ["escribir en la tarjeta", "comprar otra cartera más cara", "hacer la torta", "ir a la feria"], "escribir en la tarjeta"],
         ["¿Dónde está la torta?", ["en la heladera", "en la feria", "en la casa de João", "no hay torta"], "en la heladera"]
       ],
-      vf: [["A Sofía comprou uma bolsa de couro.", "verdadeiro"], ["A Sofía esqueceu o bolo na feira.", "falso"], ["A bolsa custou cem reais.", "não se diz"]],
+      vf: [["A Sofía comprou uma bolsa de couro.", "verdadeiro"], ["A Sofía esqueceu o bolo na feira.", "falso", "Não esqueci, não. Está na geladeira"], ["A bolsa custou cem reais.", "não se diz"]],
       hunt: { label: "Tocá los pronombres objeto (y el verbo al que van pegados)", targets: ["comprou-a", "mostrou-lhe", "me", "buscá-lo", "o"], skip: ["o joão", "o cartão", "o pacote", "o bolo"], neutral: ["ele"] } },
 
     { id: "w-17", week: 17, n: 17, level: "B1", emoji: "🎆", title: "Réveillon em Copacabana",
@@ -408,7 +408,7 @@
         ["¿Qué promete aprender Sofía en el año nuevo?", ["a surfear", "a cocinar", "a bailar samba", "a tocar la guitarra en la playa"], "a surfear"],
         ["¿Qué llevará Bia?", ["flores blancas para Iemanjá", "fuegos artificiales para la playa", "un papel", "una tabla"], "flores blancas para Iemanjá"]
       ],
-      vf: [["A Sofía vestirá branco.", "verdadeiro"], ["A Bia levará flores vermelhas.", "falso"], ["O João passará o Réveillon em Niterói.", "não se diz"]],
+      vf: [["Os fogos durarão mais de dez minutos.", "verdadeiro"], ["A Bia levará flores vermelhas.", "falso", "A Bia levará flores brancas para Iemanjá"], ["O João passará o Réveillon em Niterói.", "não se diz"]],
       hunt: { label: "Tocá los verbos en futuro", targets: ["estarão", "vestirá", "pulará", "fará", "levará", "jogará", "durarão", "iluminarão", "falarei", "farei", "aprenderei", "veremos"] } },
 
     { id: "w-18", week: 18, n: 18, level: "B1", emoji: "🛎️", title: "Um quarto com vista para o mar",
@@ -432,7 +432,7 @@
         ["¿Cuánto cuesta al final por noche?", ["quinientos reales, con desayuno", "seiscientos reales, sin desayuno", "trescientos reales", "es gratis"], "quinientos reales, con desayuno"],
         ["¿Qué restaurante recomienda el recepcionista?", ["el bar de la esquina", "el restaurante del hotel", "uno en Copacabana", "ninguno"], "el bar de la esquina"]
       ],
-      vf: [["O Lucas ficaria duas noites.", "verdadeiro"], ["No final, o quarto custa seiscentos reais.", "falso"], ["O Lucas já conhece o Rio.", "não se diz"]],
+      vf: [["O Lucas ficaria duas noites.", "verdadeiro"], ["No final, o quarto custa seiscentos reais.", "falso", "Eu poderia fazer quinhentos, com o café da manhã"], ["O Lucas já conhece o Rio.", "não se diz"]],
       hunt: { label: "Tocá los verbos en futuro do pretérito (condicional)", targets: ["gostaria", "seria", "teriam", "teríamos", "custaria", "ficaria", "poderia", "iria"], neutral: ["queria"] } },
 
     { id: "w-19", week: 19, n: 19, level: "B1", emoji: "🏙️", title: "Rio ou São Paulo?",
@@ -449,11 +449,11 @@
       gloss: { floresta: "selva", calçadão: "rambla", acha: "cree", meio: "medio (no meio = en el medio)",
                paulistanos: "los de la ciudad de São Paulo", lindíssimo: "lindísimo", milhões: "millones" },
       questions: [
-        ["¿Cuál es la ciudad más grande de Brasil?", ["São Paulo", "Río de Janeiro", "Brasilia", "Salvador"], "São Paulo"],
+        ["Según Bia, ¿quién trabaja más?", ["los dos, igual", "los de São Paulo", "los de Río", "los que viven lejos"], "los dos, igual"],
         ["¿Qué tiene Río en medio de la ciudad?", ["un bosque, la Floresta da Tijuca", "un lago", "un desierto", "un río enorme que cruza el centro"], "un bosque, la Floresta da Tijuca"],
         ["¿Qué dice Lucas de la pizza?", ["que en São Paulo es mejor", "que en Río es mejor", "que son iguales", "que no le gusta"], "que en São Paulo es mejor"]
       ],
-      vf: [["São Paulo é maior do que o Rio.", "verdadeiro"], ["O Lucas acha a pizza do Rio melhor.", "falso"], ["O Lucas vai morar em São Paulo.", "não se diz"]],
+      vf: [["O Lucas ficou três dias em São Paulo.", "verdadeiro"], ["O Lucas acha a pizza do Rio melhor.", "falso", "O Lucas acha que em São Paulo a pizza é melhor"], ["O Lucas vai morar em São Paulo.", "não se diz"]],
       hunt: { label: "Tocá los comparativos y superlativos", targets: ["maior", "pior", "menos", "menor", "lindíssimo", "maiores", "tanto", "melhor", "mais"], neutral: ["quanto", "que", "do"] } },
 
     { id: "w-20", week: 20, n: 20, level: "B1", emoji: "☔", title: "Uma segunda-feira sem sorte",
@@ -475,7 +475,7 @@
         ["¿Qué pasó en el banco?", ["se cayó el sistema", "estaba cerrado por feriado", "le robaron", "atendieron rápido"], "se cayó el sistema"],
         ["¿Cómo volvió Sofía a casa?", ["a pie, bajo la lluvia", "en subte", "en colectivo, con un paraguas prestado", "en taxi"], "a pie, bajo la lluvia"]
       ],
-      vf: [["Havia uma mesa livre no café.", "falso"], ["A Bia levou uma pizza.", "verdadeiro"], ["O João estava no trabalho.", "não se diz"]],
+      vf: [["Havia uma mesa livre no café.", "falso", "nenhuma mesa estava livre"], ["A Bia levou uma pizza.", "verdadeiro"], ["O João estava no trabalho.", "não se diz"]],
       hunt: { label: "Tocá los indefinidos y las palabras negativas", targets: ["nada", "nem", "ninguém", "nenhuma", "nenhum", "alguém", "tudo", "todo", "não"], neutral: ["sem"] } },
 
     { id: "w-21", week: 21, n: 21, level: "B1", emoji: "✉️", title: "Carta para a mãe",
@@ -498,7 +498,7 @@
         ["¿Qué había hecho Bia cuando Sofía volvió?", ["la cena", "una torta", "las compras", "la limpieza"], "la cena"],
         ["¿Cómo viene el tiempo?", ["llueve mucho y hace calor", "hace frío", "no llueve nunca y hace fresco", "nieva"], "llueve mucho y hace calor"]
       ],
-      vf: [["A Sofía tem clientes brasileiros.", "verdadeiro"], ["A dona da pousada preparou um bolo de chocolate.", "falso"], ["O pai da Sofía está doente.", "não se diz"]],
+      vf: [["A Sofía tem clientes brasileiros.", "verdadeiro"], ["A dona da pousada preparou um bolo de chocolate.", "falso", "a dona já tinha preparado um bolo de banana"], ["O pai da Sofía está doente.", "não se diz"]],
       hunt: { label: "Tocá los participios de los tiempos compuestos", targets: ["trabalhado", "recebido", "estudado", "sonhado", "preparado", "feito", "estado", "chovido", "visto"] } },
 
     { id: "w-22", week: 22, n: 22, level: "B1", emoji: "⛰️", title: "O Cristo Redentor",
@@ -521,7 +521,7 @@
         ["¿Con qué está cubierta la estatua?", ["con triángulos de piedra jabón", "con mármol de Italia", "con planchas de bronce", "con azulejos traídos de Portugal"], "con triángulos de piedra jabón"],
         ["¿Por qué Sofía quiere volver?", ["el Cristo estaba cubierto de nubes", "el tren no funcionaba", "estaba cerrado", "no le gustó"], "el Cristo estaba cubierto de nubes"]
       ],
-      vf: [["O Cristo foi inaugurado em 1931.", "verdadeiro"], ["A Sofía subiu a pé pela floresta.", "falso"], ["A Sofía subiu com a Bia.", "não se diz"]],
+      vf: [["O Cristo tem 30 metros, sem contar o pedestal.", "verdadeiro"], ["A Sofía subiu a pé pela floresta.", "falso", "A Sofía subiu de trem pela floresta"], ["A Sofía subiu com a Bia.", "não se diz"]],
       hunt: { label: "Tocá los participios de la voz pasiva", targets: ["inaugurado", "desenvolvido", "esculpido", "construída", "coberta", "eleita"], neutral: ["coberto", "armado"] } },
 
     { id: "w-23", week: 23, n: 23, level: "B1", emoji: "🥁", title: "Conselhos para a Pedra do Sal",
@@ -543,7 +543,7 @@
         ["¿Por qué tiene que llegar temprano?", ["porque la ronda se llena rápido", "porque la ronda termina a las nueve", "porque llueve", "porque es gratis"], "porque la ronda se llena rápido"],
         ["¿Qué duda João?", ["que el samba termine antes de las dos", "que llueva", "que Sofía vaya", "que haya cerveza"], "que el samba termine antes de las dos"]
       ],
-      vf: [["A Pedra do Sal fica no bairro da Saúde.", "verdadeiro"], ["A Dona Lúcia quer que a Sofía leve muito dinheiro.", "falso"], ["A Sofía vai com o seu Manuel.", "não se diz"]],
+      vf: [["A Pedra do Sal fica no bairro da Saúde.", "verdadeiro"], ["A Dona Lúcia quer que a Sofía leve muito dinheiro.", "falso", "Não quero que leve muito dinheiro"], ["A Sofía vai com o seu Manuel.", "não se diz"]],
       hunt: { label: "Tocá los verbos en presente do subjuntivo", targets: ["vá", "volte", "chegue", "leve", "peça", "chova", "termine"] } },
 
     { id: "w-24", week: 24, n: 24, level: "B1", emoji: "🥾", title: "A trilha dos Dois Irmãos",
@@ -565,7 +565,7 @@
         ["¿Qué pasa si llueve?", ["lo dejan para otro día", "van igual", "van en auto", "llaman a un guía"], "lo dejan para otro día"],
         ["¿Adónde va el dinero del guía?", ["queda en la comunidad", "a la ciudad", "a João", "a una empresa de turismo"], "queda en la comunidad"]
       ],
-      vf: [["A trilha começa no Vidigal.", "verdadeiro"], ["A subida é fácil e plana.", "falso"], ["O guia se chama Marcos.", "não se diz"]],
+      vf: [["A trilha começa no Vidigal.", "verdadeiro"], ["A subida é fácil e plana.", "falso", "a subida é íngreme"], ["O guia se chama Marcos.", "não se diz"]],
       hunt: { label: "Tocá las conjunciones que piden subjuntivo (desde que, antes que, caso…)", targets: ["desde", "antes", "caso", "embora", "sem", "para"], skip: ["para outro"], neutral: ["que"] } },
 
     { id: "w-25", week: 25, n: 25, level: "B1", emoji: "🎶", title: "A garota de Ipanema",
@@ -586,7 +586,7 @@
         ["¿De qué año es la canción?", ["de 1962", "de 1931", "de 1918", "de 1988"], "de 1962"],
         ["¿Qué pidió Sofía en el bar?", ["un chopp", "una caipirinha", "un café", "agua de coco"], "un chopp"]
       ],
-      vf: [["A melodia é de Tom Jobim.", "verdadeiro"], ["A canção é de 1972.", "falso"], ["A Sofía foi ao bar com o João.", "não se diz"]],
+      vf: [["A melodia é de Tom Jobim.", "verdadeiro"], ["A canção é de 1972.", "falso", "é de 1962"], ["A Sofía foi ao bar com o João.", "não se diz"]],
       hunt: { label: "Tocá los pronombres relativos", targets: ["onde", "cuja", "quem", "qual", "que"], skip: ["que coisa"] } },
 
     { id: "w-26", week: 26, n: 26, level: "B1", emoji: "🌅", title: "Seis meses de Rio",
@@ -608,7 +608,7 @@
         ["¿Qué viene haciendo antes del trabajo?", ["ir a la playa", "hablar de fútbol", "llamar a la familia", "estudiar portugués en un café del Centro"], "ir a la playa"],
         ["¿Qué quiere la empresa?", ["que vuelva en diciembre", "que se quede en Río", "que trabaje más", "que viaje a São Paulo"], "que vuelva en diciembre"]
       ],
-      vf: [["A Sofía já decidiu voltar.", "falso"], ["A Bia quer que a Sofía fique.", "verdadeiro"], ["A Sofía tem uma entrevista de emprego amanhã.", "não se diz"]],
+      vf: [["A Sofía já decidiu voltar.", "falso", "A Sofía ainda não decidiu"], ["A Bia quer que a Sofía fique.", "verdadeiro"], ["A Sofía tem uma entrevista de emprego amanhã.", "não se diz"]],
       hunt: { label: "Tocá los verbos en subjuntivo", targets: ["volte", "consiga", "fique", "ajude"] } },
 
     // ------------------------------------------------ Estação 3 (B1 → B2)
@@ -633,7 +633,7 @@
         ["O que aconteceu em 1815?", ["o Brasil passou a ser Reino Unido com Portugal", "o Brasil ficou independente", "o Rio foi fundado", "a escravidão foi abolida no Brasil e em Portugal"], "o Brasil passou a ser Reino Unido com Portugal"],
         ["O que dom João criou em 1808?", ["o Jardim Botânico", "a Quinta da Boa Vista", "o Paço Imperial", "o Cristo Redentor"], "o Jardim Botânico"]
       ],
-      vf: [["A família real chegou ao Rio em 1808.", "verdadeiro"], ["O Jardim Botânico foi criado por Napoleão.", "falso"], ["A Bia já levou outros amigos à Praça XV.", "não se diz"]],
+      vf: [["O Paço Imperial fica na Praça XV.", "verdadeiro"], ["A família real morava no Paço Imperial.", "falso", "na Quinta da Boa Vista, onde a família real viveu"], ["A Bia já levou outros amigos à Praça XV.", "não se diz"]],
       hunt: { label: "Toque nos verbos no futuro do subjuntivo", targets: ["chegar", "quiser", "sobrar", "estiver", "puder"] } },
 
     { id: "w-28", week: 28, n: 28, level: "B2", emoji: "⛓️", title: "Se vocês pudessem voltar a 1888",
@@ -656,7 +656,7 @@
         ["O que um aluno faria se viajasse no tempo?", ["iria à Rua do Ouvidor ver a festa", "entrevistaria a princesa Isabel no palácio", "ficaria em casa", "viajaria para a África"], "iria à Rua do Ouvidor ver a festa"],
         ["Segundo a Bia, o que a lei não deu aos libertos?", ["terra, escola nem trabalho", "a liberdade", "um nome", "a cidadania portuguesa"], "terra, escola nem trabalho"]
       ],
-      vf: [["A Lei Áurea é de 1888.", "verdadeiro"], ["O Brasil foi o primeiro país das Américas a abolir a escravidão.", "falso"], ["A turma da Bia tem trinta alunos.", "não se diz"]],
+      vf: [["A Lei Áurea é de 1888.", "verdadeiro"], ["Uma aluna entrevistaria a Princesa Isabel.", "falso", "entrevistaria André Rebouças ou José do Patrocínio"], ["A turma da Bia tem trinta alunos.", "não se diz"]],
       hunt: { label: "Toque nos verbos das hipóteses (imperfeito do subjuntivo e futuro do pretérito)", targets: ["pudessem", "fariam", "iria", "fosse", "entrevistaria", "quisesse", "começaria"] } },
 
     { id: "w-29", week: 29, n: 29, level: "B2", emoji: "📚", title: "Paulo Freire e a leitura do mundo",
@@ -680,7 +680,7 @@
         ["De onde partia o método?", ["de palavras da vida dos alunos", "das sílabas", "de livros europeus traduzidos para o português", "de canções"], "de palavras da vida dos alunos"],
         ["Onde ele escreveu Pedagogia do Oprimido?", ["no Chile", "em Angicos", "no Rio", "em Portugal"], "no Chile"]
       ],
-      vf: [["Paulo Freire foi preso depois do golpe de 1964.", "verdadeiro"], ["O método começava pelas sílabas.", "falso"], ["A Bia conheceu Paulo Freire.", "não se diz"]],
+      vf: [["Paulo Freire foi preso depois do golpe de 1964.", "verdadeiro"], ["O método começava pelas sílabas.", "falso", "O método partia de palavras da vida dos alunos"], ["A Bia conheceu Paulo Freire.", "não se diz"]],
       hunt: { label: "Toque nos infinitivos pessoais (com -em, -mos…)", targets: ["discutirem", "decorarem", "saberem", "lerem", "trazerem", "começarem", "conversarem"] } },
 
     { id: "w-30", week: 30, n: 30, level: "B2", emoji: "🗡️", title: "Independência ou morte?",
@@ -704,7 +704,7 @@
         ["Segundo alguns historiadores, o que teria acontecido sem a corte no Rio?", ["o Brasil talvez tivesse se dividido em vários países", "o Brasil seria maior", "não haveria carnaval", "o Rio ainda seria hoje a capital de todo o Portugal"], "o Brasil talvez tivesse se dividido em vários países"],
         ["O que teria acontecido se a Sofía não tivesse aceitado o trabalho remoto?", ["nunca teria vindo para o Rio", "moraria em São Paulo", "teria estudado história", "nada"], "nunca teria vindo para o Rio"]
       ],
-      vf: [["O quadro de Pedro Américo foi pintado em 1888.", "verdadeiro"], ["Dom João VI ficou no Brasil até morrer.", "falso"], ["A Sofía se arrependeu de ter vindo ao Rio.", "não se diz"]],
+      vf: [["O quadro de Pedro Américo foi pintado em 1888.", "verdadeiro"], ["Dom João VI ficou no Brasil até morrer.", "falso", "se Dom João VI não tivesse voltado a Portugal em 1821"], ["A Sofía se arrependeu de ter vindo ao Rio.", "não se diz"]],
       hunt: { label: "Toque nos auxiliares dos tempos compostos", targets: ["teria", "tivesse", "tenha", "tiver"], neutral: ["ter", "deve"] } },
 
     { id: "w-31", week: 31, n: 31, level: "B2", emoji: "📓", title: "Quarto de despejo",
@@ -729,7 +729,7 @@
         ["Segundo o Rafael, como Carolina chamava a favela?", ["o quarto de despejo da cidade", "a casa dela", "o coração mais alegre da cidade de São Paulo", "um jardim"], "o quarto de despejo da cidade"],
         ["O que a Júlia notou no diário?", ["que a fome aparece em quase todas as páginas", "que Carolina nunca fala de dinheiro", "que o livro foi escrito por duas pessoas", "que a favela era um lugar tranquilo"], "que a fome aparece em quase todas as páginas"]
       ],
-      vf: [["O livro foi traduzido para mais de dez línguas.", "verdadeiro"], ["A favela do Canindé ficava no Rio de Janeiro.", "falso"], ["A Júlia quer ser escritora.", "não se diz"]],
+      vf: [["O livro foi traduzido para mais de dez línguas.", "verdadeiro"], ["A favela do Canindé ficava no Rio de Janeiro.", "falso", "na favela do Canindé, em São Paulo"], ["A Júlia quer ser escritora.", "não se diz"]],
       hunt: { label: "Toque nos verbos que introduzem o que outra pessoa disse", targets: ["pediu", "disse", "comentou", "perguntou", "respondeu", "contou"] } },
 
     { id: "w-32", week: 32, n: 32, level: "B2", emoji: "🏛️", title: "A Era Vargas",
@@ -753,7 +753,7 @@
         ["Qual era o lema da campanha pela Petrobras?", ["«O petróleo é nosso»", "«Saio da vida para entrar na História»", "«Independência ou morte»", "«Trabalho, terra e petróleo para todos»"], "«O petróleo é nosso»"],
         ["O que é hoje o Palácio do Catete?", ["o Museu da República", "uma escola", "a casa da Sofía", "um ministério"], "o Museu da República"]
       ],
-      vf: [["A CLT reuniu as leis trabalhistas em 1943.", "verdadeiro"], ["Vargas morreu no exílio.", "falso"], ["A Sofía já visitou o Museu da República.", "não se diz"]],
+      vf: [["A CLT reuniu as leis trabalhistas em 1943.", "verdadeiro"], ["Vargas morreu no exílio.", "falso", "ele se matou no Palácio do Catete"], ["A Sofía já visitou o Museu da República.", "não se diz"]],
       hunt: { label: "Toque nos verbos da passiva com se (criou-se, fechou-se…)", targets: ["criou-se", "instituiu-se", "reuniram-se", "discute", "criaram-se", "fechou-se", "censurava-se", "prendiam-se"], neutral: ["se", "pode", "esquecer", "matou"] } },
 
     { id: "w-33", week: 33, n: 33, level: "B2", emoji: "🪶", title: "O bruxo do Cosme Velho",
@@ -778,7 +778,7 @@
         ["Por que chamam Machado de Bruxo do Cosme Velho?", ["por um poema de Drummond e pelo bairro onde morou", "porque escrevia contos de bruxaria", "porque o pai fazia remédios com ervas", "por causa de um personagem de Dom Casmurro"], "por um poema de Drummond e pelo bairro onde morou"],
         ["O que Bentinho deixa sem resposta?", ["se Capitu o traiu", "onde nasceu", "quem escreveu o livro", "quando morreu"], "se Capitu o traiu"]
       ],
-      vf: [["Machado de Assis nasceu no Rio de Janeiro.", "verdadeiro"], ["Machado estudou numa universidade europeia.", "falso"], ["A Sofía pagou pouco pelos livros.", "não se diz"]],
+      vf: [["Machado de Assis nasceu no Rio de Janeiro.", "verdadeiro"], ["Machado estudou numa universidade europeia.", "falso", "Sem ter feito universidade"], ["A Sofía pagou pouco pelos livros.", "não se diz"]],
       hunt: { label: "Toque nos pronomes presos ao verbo (ênclise e mesóclise)", targets: ["tornou-se", "chamam-no", "dedicou-a", "deixa-nos", "lê-los-ei"] } },
 
     { id: "w-34", week: 34, n: 34, level: "B2", emoji: "🏚️", title: "Casa-grande e senzala",
@@ -804,7 +804,7 @@
         ["Por que o livro foi recebido como uma revolução?", ["porque valorizava a contribuição africana e indígena", "porque pedia o fim da monarquia", "porque foi escrito por um escravizado", "porque mostrava que a abolição tinha trazido igualdade"], "porque valorizava a contribuição africana e indígena"],
         ["O que Florestan Fernandes mostrou?", ["que o racismo continuava organizando a sociedade", "que a abolição trouxe igualdade entre negros e brancos", "que Freyre tinha razão em tudo", "que não houve escravidão"], "que o racismo continuava organizando a sociedade"]
       ],
-      vf: [["Casa-Grande & Senzala foi publicado em 1933.", "verdadeiro"], ["Florestan Fernandes defendeu a ideia de democracia racial.", "falso"], ["Freyre e Florestan eram amigos.", "não se diz"]],
+      vf: [["Casa-Grande & Senzala foi publicado em 1933.", "verdadeiro"], ["Florestan Fernandes defendeu a ideia de democracia racial.", "falso", "mostrou que o racismo continuava a organizar a sociedade"], ["Freyre e Florestan eram amigos.", "não se diz"]],
       hunt: { label: "Toque nos conectores", targets: ["aliás", "isso", "entanto", "então", "seja", "contudo", "portanto"], neutral: ["por", "ou", "no", "desde", "que", "também"] } },
 
     { id: "w-35", week: 35, n: 35, level: "B2", emoji: "❤️", title: "O homem cordial",
@@ -830,7 +830,7 @@
         ["O que o homem cordial faz na política?", ["confunde o público com o privado", "obedece às normas", "respeita a distância entre o público e o privado", "não ajuda ninguém"], "confunde o público com o privado"],
         ["O que a Sofía fez na semana passada?", ["assistiu a uma palestra sobre o livro", "leu o livro inteiro numa tradução para o espanhol", "conheceu Chico Buarque", "escreveu sobre a Argentina"], "assistiu a uma palestra sobre o livro"]
       ],
-      vf: [["Sérgio Buarque é o pai de Chico Buarque.", "verdadeiro"], ["O homem cordial gosta de obedecer a normas impessoais.", "falso"], ["A palestra foi muito longa.", "não se diz"]],
+      vf: [["Sérgio Buarque é o pai de Chico Buarque.", "verdadeiro"], ["O homem cordial gosta de obedecer a normas impessoais.", "falso", "resiste a obedecer a normas impessoais"], ["A palestra foi muito longa.", "não se diz"]],
       hunt: { label: "Toque nos verbos cuja regência estudamos nesta semana (assistir a, obedecer a, namorar…)", targets: ["referiu-se", "aludia", "prefere", "obedecer", "assistiu", "namorou", "lembrou-se", "resiste"], neutral: ["esquece", "confunde", "confundir", "ajuda", "tomou"] } },
 
     { id: "w-36", week: 36, n: 36, level: "B2", emoji: "🎨", title: "Uma noite na Lapa",
@@ -854,7 +854,7 @@
         ["O que eram os Arcos da Lapa?", ["um antigo aqueduto", "uma ponte para carros", "uma igreja", "um teatro"], "um antigo aqueduto"],
         ["O que eles comeram no bar?", ["bolinhos de bacalhau", "feijoada", "pizza", "pastel de carne e de queijo"], "bolinhos de bacalhau"]
       ],
-      vf: [["Visitantes de muitos países enviaram azulejos a Selarón.", "verdadeiro"], ["Os Arcos da Lapa são do século XX.", "falso"], ["O João toca na roda de choro.", "não se diz"]],
+      vf: [["Visitantes de muitos países enviaram azulejos a Selarón.", "verdadeiro"], ["Os Arcos da Lapa são do século XX.", "falso", "concluído no século XVIII"], ["O João toca na roda de choro.", "não se diz"]],
       hunt: { label: "Toque nas crases", targets: ["às", "à", "àquela"] } },
 
     { id: "w-37", week: 37, n: 37, level: "B2", emoji: "✈️", title: "Brasília, a capital inventada",
@@ -879,7 +879,7 @@
         ["Que forma tem o Plano Piloto?", ["de cruz ou de avião", "de círculo", "de estrela de cinco pontas", "de quadrado"], "de cruz ou de avião"],
         ["O que os cariocas dizem, de brincadeira?", ["que o Rio continua sendo a capital cultural", "que Brasília é mais bonita", "que o Rio nunca foi de verdade a capital do Brasil", "que querem se mudar"], "que o Rio continua sendo a capital cultural"]
       ],
-      vf: [["Brasília foi inaugurada em 1960.", "verdadeiro"], ["O Plano Piloto foi escolhido sem concurso.", "falso"], ["A Sofía já visitou Brasília.", "não se diz"]],
+      vf: [["Brasília foi inaugurada em 1960.", "verdadeiro"], ["O Plano Piloto foi escolhido sem concurso.", "falso", "venceu o concurso com o Plano Piloto"], ["A Sofía já visitou Brasília.", "não se diz"]],
       hunt: { label: "Toque nos derivados de pôr, ver e ter", targets: ["propôs", "previa", "manteve"] } },
 
     { id: "w-38", week: 38, n: 38, level: "B2", emoji: "🍺", title: "Papo de boteco",
@@ -907,7 +907,7 @@
         ["O que o Aleijadinho esculpiu em Congonhas?", ["doze profetas em pedra-sabão", "uma igreja de ouro", "uma grande estátua de Tiradentes", "um Cristo"], "doze profetas em pedra-sabão"],
         ["Contra o que lutava a Inconfidência Mineira?", ["contra os impostos de Portugal", "contra a construção de Brasília", "contra os jesuítas", "contra a venda de ouro às igrejas"], "contra os impostos de Portugal"]
       ],
-      vf: [["Ouro Preto era uma das cidades mais ricas da colônia.", "verdadeiro"], ["O feriado de Tiradentes é em novembro.", "falso"], ["A Bia vai junto para Ouro Preto.", "não se diz"]],
+      vf: [["Ouro Preto era uma das cidades mais ricas da colônia.", "verdadeiro"], ["Tiradentes foi enforcado em Ouro Preto.", "falso", "foi enforcado aqui no Rio, em 1792"], ["A Bia vai junto para Ouro Preto.", "não se diz"]],
       hunt: { label: "Toque nas formas do português falado", targets: ["cê", "pra", "né", "tô", "tipo", "pro", "tá", "pô", "cadê"], neutral: ["aí", "nossa", "relaxa", "cara", "gente", "num"] } },
 
     { id: "w-39", week: 39, n: 39, level: "B2", emoji: "🗳️", title: "Diretas Já",
@@ -928,11 +928,11 @@
                povo: "pueblo", adoeceu: "se enfermó", véspera: "víspera", posse: "asunción (del cargo)",
                arriscou: "arriesgó", "lembrem-se": "acuérdense" },
       questions: [
-        ["O que se pedia na Candelária?", ["eleições diretas para presidente", "o fim do carnaval", "a volta do rei", "um estádio novo"], "eleições diretas para presidente"],
+        ["Quanto tempo fazia que os brasileiros não votavam para presidente?", ["vinte anos", "dez anos", "dois anos", "cinquenta anos"], "vinte anos"],
         ["Quem foi eleito de forma indireta?", ["Tancredo Neves", "Dante de Oliveira", "Leonel Brizola", "Ulysses Guimarães"], "Tancredo Neves"],
         ["Quem acabou governando?", ["José Sarney", "Tancredo Neves", "Leonel Brizola", "Ulysses Guimarães"], "José Sarney"]
       ],
-      vf: [["Tancredo Neves morreu antes de assumir.", "verdadeiro"], ["Em 1984, Leonel Brizola governava São Paulo.", "falso"], ["A Dona Lúcia foi à Candelária com o marido.", "não se diz"]],
+      vf: [["Tancredo Neves morreu antes de assumir.", "verdadeiro"], ["Em 1984, Leonel Brizola governava São Paulo.", "falso", "Leonel Brizola, então governador do Rio"], ["A Dona Lúcia foi à Candelária com o marido.", "não se diz"]],
       hunt: { label: "Toque nas formas do B2: futuro do subjuntivo, infinitivo pessoal e tempos compostos", targets: ["tivesse", "teria", "forem", "votarem"], neutral: ["sido", "aprovada", "votado"] } },
 
     // ------------------------------------------------ Estação 4 (B2 → C1)
@@ -956,11 +956,11 @@
                imprescritível: "imprescriptible", reconhecimento: "reconocimiento", povos: "pueblos",
                aponte: "señale", fonte: "fuente", afixou: "colgó, fijó", perante: "ante", qualquer: "cualquier" },
       questions: [
-        ["Como Ulysses Guimarães chamou a Constituição?", ["«Constituição Cidadã»", "«Constituição do Povo»", "«Lei Áurea»", "«Carta Magna Indígena»"], "«Constituição Cidadã»"],
+        ["O que a Constituição faz pelos povos indígenas?", ["reconhece as terras que eles ocupam", "dá a eles o voto aos 16 anos", "cria um ministério para eles", "não fala deles"], "reconhece as terras que eles ocupam"],
         ["Que sistema a Constituição criou?", ["o Sistema Único de Saúde", "o salário mínimo", "a CLT", "a Petrobras"], "o Sistema Único de Saúde"],
         ["O que se critica no texto?", ["a extensão", "que é muito curto", "que não tem direitos sociais", "que é de 1964"], "a extensão"]
       ],
-      vf: [["O voto é facultativo aos 16 e 17 anos.", "verdadeiro"], ["A Constituição tem menos de cem artigos.", "falso"], ["Os alunos da Bia leram a Constituição inteira.", "não se diz"]],
+      vf: [["O voto é facultativo aos 16 e 17 anos.", "verdadeiro"], ["A Constituição tem menos de cem artigos.", "falso", "com mais de duzentos artigos"], ["Os alunos da Bia leram a Constituição inteira.", "não se diz"]],
       hunt: { label: "Toque nas nominalizações (substantivos em -ção, -mento, -são…)", targets: ["encerramento", "inovações", "ampliação", "criação", "definição", "reconhecimento", "extensão", "aplicação", "aprovação", "distinção", "constituição"], neutral: ["ocasião"] } },
 
     { id: "w-41", week: 41, n: 41, level: "C1", emoji: "⭐", title: "Clarice no Leme",
@@ -986,7 +986,7 @@
         ["Quem é Macabéa?", ["uma moça de Alagoas que veio para o Rio", "a mãe de Clarice", "uma jornalista", "a narradora do livro, uma jornalista"], "uma moça de Alagoas que veio para o Rio"],
         ["O que há hoje no calçadão do Leme?", ["uma estátua de Clarice com o cachorro dela", "uma biblioteca com os livros de Clarice", "um museu", "uma rádio"], "uma estátua de Clarice com o cachorro dela"]
       ],
-      vf: [["Clarice morreu no mesmo ano em que publicou A Hora da Estrela.", "verdadeiro"], ["Macabéa era uma moça rica de Ipanema.", "falso"], ["A Sofía chorou ao ler o livro.", "não se diz"]],
+      vf: [["Clarice morreu no mesmo ano em que publicou A Hora da Estrela.", "verdadeiro"], ["Macabéa trabalhava na Rádio Relógio.", "falso", "Datilógrafa, Macabéa comia cachorro-quente, ouvia a Rádio Relógio"], ["A Sofía chorou ao ler o livro.", "não se diz"]],
       hunt: { label: "Toque nos verbos no pretérito mais-que-perfeito simples", targets: ["tornara", "nascera", "fugira", "chegara", "crescera", "viera", "lera"] } },
 
     { id: "w-42", week: 42, n: 42, level: "C1", emoji: "🎸", title: "Chega de Saudade",
@@ -1010,7 +1010,7 @@
         ["O que muitos jovens decidiram ao ouvir a batida nova?", ["aprender a tocar", "mudar-se para os Estados Unidos", "voltar ao samba antigo", "protestar contra a rádio que a tocava"], "aprender a tocar"],
         ["O que a Sofía fez ao chegar em casa?", ["pôs o disco e fechou os olhos", "ligou para a dona Lúcia", "foi ao Beco das Garrafas ouvir música", "tocou violão"], "pôs o disco e fechou os olhos"]
       ],
-      vf: [["Elizeth Cardoso gravou a canção com João Gilberto ao violão.", "verdadeiro"], ["O disco Getz/Gilberto foi gravado no Rio.", "falso"], ["A Dona Lúcia conheceu João Gilberto.", "não se diz"]],
+      vf: [["Elizeth Cardoso gravou a canção com João Gilberto ao violão.", "verdadeiro"], ["O disco Getz/Gilberto foi gravado no Rio.", "falso", "gravado nos Estados Unidos"], ["A Dona Lúcia conheceu João Gilberto.", "não se diz"]],
       hunt: { label: "Toque nas formas das orações reduzidas (gerúndio, particípio, ao + infinitivo)", targets: ["lançada", "composta", "ouvindo", "cantando", "falando", "passados", "passar", "chegando", "fechados", "gravado"] } },
 
     { id: "w-43", week: 43, n: 43, level: "C1", emoji: "🏛️", title: "Carta à Biblioteca Nacional",
@@ -1039,7 +1039,7 @@
         ["O que narra o livro de Euclides da Cunha?", ["a destruição do arraial de Canudos", "a fundação da Biblioteca Nacional", "a vida de um designer gráfico", "uma viagem de barco pela Amazônia"], "a destruição do arraial de Canudos"],
         ["O que ela anexa?", ["uma carta de apresentação do curso", "o passaporte", "um livro", "nada"], "uma carta de apresentação do curso"]
       ],
-      vf: [["Os Sertões foi publicado em 1902.", "verdadeiro"], ["Canudos fica no litoral do Rio.", "falso"], ["A biblioteca respondeu no dia seguinte.", "não se diz"]],
+      vf: [["Os Sertões foi publicado em 1902.", "verdadeiro"], ["Canudos fica no litoral do Rio.", "falso", "no sertão da Bahia"], ["A biblioteca respondeu no dia seguinte.", "não se diz"]],
       hunt: { label: "Toque nas fórmulas da carta formal", targets: ["prezados", "venho", "solicitar", "informo", "segue", "agradeceria", "agradeço", "aguardo", "atenciosamente"] } },
 
     { id: "w-44", week: 44, n: 44, level: "C1", emoji: "🧬", title: "Darcy Ribeiro e o povo novo",
@@ -1065,7 +1065,7 @@
         ["O que são os «Brizolões»?", ["escolas de horário integral", "blocos de carnaval", "palavras inventadas por Darcy", "os eleitores do governador Leonel Brizola"], "escolas de horário integral"],
         ["O que ele idealizou com Niemeyer?", ["o Sambódromo e os CIEPs", "Brasília", "a Universidade de São Paulo", "o Cristo"], "o Sambódromo e os CIEPs"]
       ],
-      vf: [["Darcy Ribeiro ajudou a fundar a Universidade de Brasília.", "verdadeiro"], ["O Sambódromo foi inaugurado em 1995.", "falso"], ["A Bia estudou num CIEP.", "não se diz"]],
+      vf: [["Darcy Ribeiro ajudou a fundar a Universidade de Brasília.", "verdadeiro"], ["O Sambódromo foi inaugurado em 1995.", "falso", "o Sambódromo, inaugurado em 1984"], ["A Bia estudou num CIEP.", "não se diz"]],
       hunt: { label: "Toque nas palavras derivadas (prefixos, sufixos, aumentativos, superlativos)", targets: ["desencontro", "mestiçagem", "desigualdade", "desenraizamento", "inventivo", "sambódromo", "brizolões", "brasilidade", "ninguendade", "chiquérrimo"] } },
 
     { id: "w-45", week: 45, n: 45, level: "C1", emoji: "🌵", title: "Tupi or not tupi",
@@ -1091,7 +1091,7 @@
         ["O que significa Abaporu?", ["homem que come gente", "sol do sertão", "mulher de Oswald", "cacto gigante"], "homem que come gente"],
         ["O que a Sofía colou na parede do escritório?", ["uma frase de Oswald e uma lista de palavras", "um retrato de Tarsila", "um mapa dos povos tupis do litoral", "um convite para uma festa"], "uma frase de Oswald e uma lista de palavras"]
       ],
-      vf: [["O Abaporu foi um presente de aniversário.", "verdadeiro"], ["Em português, apelido quer dizer sobrenome.", "falso"], ["Oswald e Tarsila se conheceram em Paris.", "não se diz"]],
+      vf: [["O Abaporu foi um presente de aniversário.", "verdadeiro"], ["Em português, apelido quer dizer sobrenome.", "falso", "apelido não é apellido"], ["Oswald e Tarsila se conheceram em Paris.", "não se diz"]],
       hunt: { label: "Toque nos falsos amigos (palavras que em espanhol significam outra coisa)", targets: ["esquisito", "esquisita", "escritório", "apelido", "polvo"], neutral: ["brincadeira"] } },
 
     { id: "w-46", week: 46, n: 46, level: "C1", emoji: "🎩", title: "O poeta é um fingidor",
@@ -1117,7 +1117,7 @@
         ["O que chamou a atenção da Sofía no prefácio?", ["formas do português de Portugal", "erros de impressão", "palavras em espanhol", "que não tinha pronomes"], "formas do português de Portugal"],
         ["Por que Mia Couto é famoso?", ["por inventar palavras novas", "por ser português", "por traduzir Pessoa para o inglês", "por morar no Rio"], "por inventar palavras novas"]
       ],
-      vf: [["Em Portugal se diz \"autocarro\" para ônibus.", "verdadeiro"], ["Álvaro de Campos é o poeta clássico.", "falso"], ["O seu Manuel conheceu Mia Couto.", "não se diz"]],
+      vf: [["Em Portugal se diz \"autocarro\" para ônibus.", "verdadeiro"], ["Álvaro de Campos é o poeta clássico.", "falso", "Álvaro de Campos, o engenheiro moderno e angustiado"], ["O seu Manuel conheceu Mia Couto.", "não se diz"]],
       hunt: { label: "Toque nas formas típicas de Portugal", targets: ["heterónimos", "autocarro", "disse-lhe", "conheci-o", "ler"], neutral: ["estou", "a", "fala-se"] } },
 
     { id: "w-47", week: 47, n: 47, level: "C1", emoji: "⚖️", title: "O jeitinho: virtude ou vício?",
@@ -1144,7 +1144,7 @@
         ["O que DaMatta analisou?", ["o ritual do «Você sabe com quem está falando?»", "o carnaval de Salvador", "a Constituição de 1988 e os direitos que ela garante", "o futebol"], "o ritual do «Você sabe com quem está falando?»"],
         ["Que pergunta o final propõe?", ["para quem o jeitinho funciona", "se o jeitinho existe também fora do Brasil", "quando ele nasceu", "quem o inventou"], "para quem o jeitinho funciona"]
       ],
-      vf: [["Segundo DaMatta, o país oscila entre a lei e as relações pessoais.", "verdadeiro"], ["O texto afirma que o jeitinho é sempre corrupção.", "falso"], ["DaMatta é carioca.", "não se diz"]],
+      vf: [["Segundo DaMatta, o país oscila entre a lei e as relações pessoais.", "verdadeiro"], ["O texto afirma que o jeitinho é sempre corrupção.", "falso", "para muitos, o jeitinho é criatividade"], ["DaMatta é carioca.", "não se diz"]],
       hunt: { label: "Toque nas palavras que atenuam o que se afirma", targets: ["convém", "indica", "ainda", "possível", "talvez"], neutral: ["tudo", "que", "é", "seria"] } },
 
     { id: "w-48", week: 48, n: 48, level: "C1", emoji: "🧐", title: "As ideias fora do lugar",
@@ -1170,7 +1170,7 @@
         ["De que dependiam os homens livres e pobres?", ["do favor dos poderosos", "do salário", "da lei", "do Estado"], "do favor dos poderosos"],
         ["Como deve ser o resumo que a Bia pede?", ["de cinco linhas, sem opinião", "longo, de uma página, com opinião", "em espanhol", "sobre Machado"], "de cinco linhas, sem opinião"]
       ],
-      vf: [["Schwarz vê essa tensão nos romances de Machado de Assis.", "verdadeiro"], ["O ensaio foi publicado em 1990.", "falso"], ["A Sofía tirou nota dez no resumo.", "não se diz"]],
+      vf: [["Schwarz vê essa tensão nos romances de Machado de Assis.", "verdadeiro"], ["O ensaio foi publicado em 1990.", "falso", "publicado em 1973"], ["A Sofía tirou nota dez no resumo.", "não se diz"]],
       hunt: { label: "Toque nas palavras que atribuem uma ideia a alguém ou a reformulam", targets: ["segundo", "outras", "sustenta", "ressalta", "acordo"], neutral: ["em", "palavras", "de", "com"] } },
 
     { id: "w-49", week: 49, n: 49, level: "C1", emoji: "🌹", title: "Grândola, Vila Morena",
@@ -1196,7 +1196,7 @@
         ["Por que se chama Revolução dos Cravos?", ["os soldados puseram cravos nos fuzis", "era primavera", "Salazar adorava cravos", "a rádio deu flores a quem saiu à rua"], "os soldados puseram cravos nos fuzis"],
         ["Como a Sofía responde ao áudio do João?", ["em registro formal", "com um áudio", "em espanhol", "não responde"], "em registro formal"]
       ],
-      vf: [["O seu Manuel estava em Lisboa em 1974.", "verdadeiro"], ["Salazar ainda governava em 1974.", "falso"], ["O seu Manuel era soldado.", "não se diz"]],
+      vf: [["O seu Manuel estava em Lisboa em 1974.", "verdadeiro"], ["Salazar ainda governava em 1974.", "falso", "mantido desde 1968 por Marcelo Caetano"], ["O seu Manuel era soldado.", "não se diz"]],
       hunt: { label: "Toque nas marcas do registro coloquial no áudio do João", targets: ["cara", "cê", "mano", "tava"] } },
 
     // Semana 50: tema de la prensa brasileña actual (la tragedia de Lisboa
@@ -1227,7 +1227,7 @@
         ["O que a amiga gaúcha acha que vai acontecer?", ["que vão dar a volta por cima", "que ninguém vai voltar para casa", "que a próxima cheia vai ser pior", "que o aeroporto nunca mais vai abrir"], "que vão dar a volta por cima"],
         ["O que quer dizer \"arregaçaram as mangas\" no texto?", ["começaram a trabalhar com vontade", "foram embora da cidade", "sentiram frio", "desistiram de ajudar"], "começaram a trabalhar com vontade"]
       ],
-      vf: [["O aeroporto de Porto Alegre ficou fechado por meses.", "verdadeiro"], ["A enchente de 2024 foi menor que a de 1941.", "falso"], ["A amiga da Sofía perdeu a casa.", "não se diz"]],
+      vf: [["O aeroporto de Porto Alegre ficou fechado por meses.", "verdadeiro"], ["A enchente de 2024 foi menor que a de 1941.", "falso", "superou a marca da grande cheia de 1941"], ["A amiga da Sofía perdeu a casa.", "não se diz"]],
       hunt: { label: "Toque nas palavras das colocações e expressões (dar o que falar, tomar providências…)", targets: ["falar", "sério", "providências", "mangas", "volta", "bonança"], neutral: ["deu", "levar", "tomava", "arregaçaram", "dar", "cima", "tempestade", "vem"] } },
 
     { id: "w-51", week: 51, n: 51, level: "C1", emoji: "✊🏿", title: "Palmares e a Consciência Negra",
@@ -1249,11 +1249,11 @@
                amefricanidade: "amefricanidad (concepto de Lélia Gonzalez)", lançou: "lanzó", tragam: "traigan",
                montar: "armar", verba: "fondos", lamentou: "lamentó", chegou: "llegó" },
       questions: [
-        ["O que era Palmares?", ["a maior comunidade de fugidos da escravidão", "um engenho de açúcar", "uma cidade portuguesa", "um porto"], "a maior comunidade de fugidos da escravidão"],
+        ["Que conceito Lélia Gonzalez propôs?", ["amefricanidade", "democracia racial", "antropofagia", "homem cordial"], "amefricanidade"],
         ["Por que o 20 de novembro é feriado?", ["é o dia de Zumbi e da Consciência Negra", "é o dia da Abolição, a Lei Áurea de 1888", "é o dia de Tiradentes", "é a Independência"], "é o dia de Zumbi e da Consciência Negra"],
         ["Do que a Bia se arrepende?", ["de não ter começado antes a buscar recursos", "de não ir à viagem", "de os alunos não quererem ir à viagem a Alagoas", "de chover em novembro"], "de não ter começado antes a buscar recursos"]
       ],
-      vf: [["Zumbi foi morto em 1695.", "verdadeiro"], ["Palmares ficava em Minas Gerais.", "falso"], ["Lélia Gonzalez nasceu em Minas Gerais.", "não se diz"]],
+      vf: [["Zumbi foi morto em 1695.", "verdadeiro"], ["Palmares ficava em Minas Gerais.", "falso", "Na Serra da Barriga, em Alagoas"], ["Lélia Gonzalez nasceu em Minas Gerais.", "não se diz"]],
       hunt: { label: "Toque nas formas que mais custam: futuro do subjuntivo, infinitivo pessoal, tempos compostos…", targets: ["forem", "tragam", "pudesse", "iria", "estarem", "tivéssemos", "teríamos", "sido", "tem", "começado", "conseguido"] } },
 
     { id: "w-52", week: 52, n: 52, level: "C1", emoji: "🎓", title: "O mar da nossa língua",
@@ -1279,7 +1279,7 @@
         ["Quem Vieira critica por meio dos peixes?", ["os colonos", "os portugueses de Lisboa", "os pescadores", "os poetas"], "os colonos"],
         ["O que a Sofía fez ao saber o resultado?", ["foi ao Arpoador e aplaudiu o pôr do sol", "voltou para Buenos Aires", "deu uma festa na Lapa com os amigos", "ligou para a mãe"], "foi ao Arpoador e aplaudiu o pôr do sol"]
       ],
-      vf: [["Os Lusíadas foram publicados em 1572.", "verdadeiro"], ["Vieira pregou o sermão em Lisboa.", "falso"], ["A Bia foi ao Arpoador com a Sofía.", "não se diz"]],
+      vf: [["Os Lusíadas foram publicados em 1572.", "verdadeiro"], ["Vieira pregou o sermão em Lisboa.", "falso", "em São Luís do Maranhão, o Padre Antônio Vieira pregou"], ["A Bia foi ao Arpoador com a Sofía.", "não se diz"]],
       hunt: { label: "Toque nos verbos no pretérito perfeito", targets: ["chegou", "pediram-lhe", "respirou", "escreveu", "publicou", "pregou", "foi", "pôs", "aplaudiu"] } }
   ];
 

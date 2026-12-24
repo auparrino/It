@@ -46,8 +46,8 @@
     ],
     "vf": [
       ["Joaquim Pereira trabalhou como relojoeiro durante quatro décadas.", "verdadeiro"],
-      ["A menina montou o relógio ali mesmo, no cartório.", "falso"],
-      ["O tabelião se recusou a entregar a caixa à menina.", "falso"],
+      ["A menina montou o relógio ali mesmo, no cartório.", "falso", "A menina levou-a para casa"],
+      ["O tabelião se recusou a entregar a caixa à menina.", "falso", "entregou-lhe a caixa"],
       ["A menina tornou-se relojoeira quando adulta.", "não se diz"],
       ["A menina aprendeu com Joaquim observando o trabalho dele na oficina.", "verdadeiro"]
     ],

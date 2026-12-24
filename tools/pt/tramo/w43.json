@@ -41,10 +41,10 @@
     ],
     "vf": [
       ["“Respeitosamente” é recomendado para autoridades de hierarquia superior.", "verdadeiro"],
-      ["O texto proíbe o uso da expressão “venho por meio desta”.", "falso"],
+      ["O texto proíbe o uso da expressão “venho por meio desta”.", "falso", "podem ser substituídas por formulações mais diretas"],
       ["O autor do guia trabalha numa coordenação universitária.", "não se diz"],
       ["Fora do serviço público, “Atenciosamente” virou o fecho mais comum.", "verdadeiro"],
-      ["Segundo o texto, “Cordialmente” é o fecho mais adequado para escrever a um ministro.", "falso"]
+      ["Segundo o texto, “Cordialmente” é o fecho mais adequado para escrever a um ministro.", "falso", "recomendam “Respeitosamente” para autoridades de hierarquia superior"]
     ],
     "hunt": {
       "label": "Toque nas fórmulas de saudação, tratamento e despedida da correspondência formal",

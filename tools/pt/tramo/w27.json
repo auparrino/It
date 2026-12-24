@@ -39,8 +39,8 @@
     ],
     "vf": [
       ["A viagem de mudança de Renata durou menos de um dia.", "verdadeiro"],
-      ["Renata afirma que a vida no interior foi exatamente como ela imaginava.", "falso"],
-      ["Tenório sugere vender a casa na capital antes de fazer o período de teste.", "falso"],
+      ["Renata afirma que a vida no interior foi exatamente como ela imaginava.", "falso", "não foi o paraíso que eu tinha imaginado"],
+      ["Tenório sugere vender a casa na capital antes de fazer o período de teste.", "falso", "Alugue uma casa por alguns meses antes de vender tudo"],
       ["O marido de Renata também trabalha de forma remota.", "não se diz"],
       ["Renata admite que a família pode repensar a decisão no futuro.", "verdadeiro"]
     ],

@@ -39,7 +39,7 @@
     ],
     "vf": [
       ["Os sensores enviam dados à central a cada cinco minutos.", "verdadeiro"],
-      ["O sistema previu os deslizamentos com vários dias de antecedência.", "falso"],
+      ["O sistema previu os deslizamentos com vários dias de antecedência.", "falso", "com cerca de quarenta minutos de antecedência"],
       ["A assistente social mora num dos morros monitorados.", "não se diz"],
       ["A verba da pesquisa termina no ano que vem.", "verdadeiro"],
       ["Tânia Bezerra trabalhou antes num serviço de meteorologia.", "não se diz"]

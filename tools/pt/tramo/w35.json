@@ -41,10 +41,10 @@
     ],
     "vf": [
       ["Neide trabalha como despachante há cerca de três décadas.", "verdadeiro"],
-      ["Rodrigo conseguiu registrar o terreno sozinho depois de três manhãs na fila.", "falso"],
+      ["Rodrigo conseguiu registrar o terreno sozinho depois de três manhãs na fila.", "falso", "recorreu a um despachante depois de perder três manhãs"],
       ["A associação presidida por Carlos Menezes tem sede em São Paulo.", "não se diz"],
       ["Juliana cobra menos que os despachantes tradicionais.", "não se diz"],
-      ["Neide pretende se aposentar nos próximos meses.", "falso"]
+      ["Neide pretende se aposentar nos próximos meses.", "falso", "Neide não pensa em se aposentar tão cedo"]
     ],
     "hunt": {
       "label": "Toque nos verbos cuja regência exige atenção (assistir a, obedecer a, visar a, namorar alguém, confiar em…)",

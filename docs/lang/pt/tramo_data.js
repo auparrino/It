@@ -2000,11 +2000,13 @@
      ],
      [
       "Renata afirma que a vida no interior foi exatamente como ela imaginava.",
-      "falso"
+      "falso",
+      "não foi o paraíso que eu tinha imaginado"
      ],
      [
       "Tenório sugere vender a casa na capital antes de fazer o período de teste.",
-      "falso"
+      "falso",
+      "Alugue uma casa por alguns meses antes de vender tudo"
      ],
      [
       "O marido de Renata também trabalha de forma remota.",
@@ -2407,7 +2409,8 @@
      ],
      [
       "O autor propõe que os vestibulandos sorteiem o curso.",
-      "falso"
+      "falso",
+      "nem que os vestibulandos sorteiem o curso"
      ],
      [
       "O autor dá aulas em um cursinho.",
@@ -2419,7 +2422,8 @@
      ],
      [
       "A senhora do supermercado ficou insatisfeita com a escolha.",
-      "falso"
+      "falso",
+      "e pareceu aliviada"
      ]
     ],
     "hunt": {
@@ -2829,11 +2833,13 @@
      ],
      [
       "O guia afirma que horas extras são permitidas se forem bem pagas.",
-      "falso"
+      "falso",
+      "Hora extra não faz parte do estágio"
      ],
      [
       "O recesso de trinta dias vale para qualquer estagiário desde o primeiro mês.",
-      "falso"
+      "falso",
+      "depois de um ano no mesmo lugar"
      ],
      [
       "O Coletivo Estágio Justo oferece assessoria jurídica gratuita.",
@@ -3263,7 +3269,8 @@
      ],
      [
       "A avó voltou à Paraíba logo depois de se casar.",
-      "falso"
+      "falso",
+      "só pisou de novo na Paraíba quarenta anos depois"
      ],
      [
       "O avô da narradora sabia da existência das cartas.",
@@ -3271,7 +3278,8 @@
      ],
      [
       "Severino ainda está vivo e mora no sertão.",
-      "falso"
+      "falso",
+      "ele tinha morrido nos anos noventa"
      ],
      [
       "A avó criou cinco filhos em São Paulo.",
@@ -3670,7 +3678,8 @@
      ],
      [
       "A tiragem do jornal hoje é maior do que nos anos de maior sucesso.",
-      "falso"
+      "falso",
+      "caíra para pouco mais de mil"
      ],
      [
       "Tiago já trabalhou em um jornal digital de Salvador.",
@@ -3678,7 +3687,8 @@
      ],
      [
       "Marlene disse que nunca pensou em fechar o jornal.",
-      "falso"
+      "falso",
+      "Ela respondeu que pensava nisso todos os dias"
      ],
      [
       "Segundo Tiago, quinhentos assinantes bastariam para sustentar o site.",
@@ -4095,7 +4105,8 @@
      ],
      [
       "A placa da padaria da Boa Vista foi colocada na semana passada.",
-      "falso"
+      "falso",
+      "está pendurada há meses"
      ],
      [
       "Seu Everaldo acha que a piada do fiado funciona melhor que um aviso sério.",
@@ -4103,7 +4114,8 @@
      ],
      [
       "O projeto de lei já foi aprovado pela Câmara Municipal.",
-      "falso"
+      "falso",
+      "Discute-se agora, na Câmara Municipal, um projeto"
      ],
      [
       "O autor mora no bairro da Boa Vista.",
@@ -4537,11 +4549,13 @@
      ],
      [
       "A menina montou o relógio ali mesmo, no cartório.",
-      "falso"
+      "falso",
+      "A menina levou-a para casa"
      ],
      [
       "O tabelião se recusou a entregar a caixa à menina.",
-      "falso"
+      "falso",
+      "entregou-lhe a caixa"
      ],
      [
       "A menina tornou-se relojoeira quando adulta.",
@@ -4944,11 +4958,13 @@
      ],
      [
       "Segundo o texto, a ideia de cidade-esponja surgiu no Brasil.",
-      "falso"
+      "falso",
+      "desenvolvida por urbanistas na China"
      ],
      [
       "A autora defende o abandono total das obras de engenharia tradicionais.",
-      "falso"
+      "falso",
+      "Ninguém sério propõe abandonar as obras de engenharia"
      ],
      [
       "A autora participou da elaboração do plano diretor de sua cidade.",
@@ -5367,7 +5383,8 @@
      ],
      [
       "Rodrigo conseguiu registrar o terreno sozinho depois de três manhãs na fila.",
-      "falso"
+      "falso",
+      "recorreu a um despachante depois de perder três manhãs"
      ],
      [
       "A associação presidida por Carlos Menezes tem sede em São Paulo.",
@@ -5379,7 +5396,8 @@
      ],
      [
       "Neide pretende se aposentar nos próximos meses.",
-      "falso"
+      "falso",
+      "Neide não pensa em se aposentar tão cedo"
      ]
     ],
     "hunt": {
@@ -5796,7 +5814,8 @@
     "vf": [
      [
       "Na fala, a crase costuma ser pronunciada como uma vogal longa.",
-      "falso"
+      "falso",
+      "na fala, a crase é quase sempre imperceptível"
      ],
      [
       "Trocar a palavra feminina por uma masculina ajuda a decidir a maioria dos casos.",
@@ -6234,7 +6253,8 @@
      ],
      [
       "O sistema previu os deslizamentos com vários dias de antecedência.",
-      "falso"
+      "falso",
+      "com cerca de quarenta minutos de antecedência"
      ],
      [
       "A assistente social mora num dos morros monitorados.",
@@ -6679,7 +6699,8 @@
     "vf": [
      [
       "“A gente” é usado sobretudo por pessoas com pouca escolaridade.",
-      "falso"
+      "falso",
+      "inclusive entre pessoas com alta escolaridade"
      ],
      [
       "As formas orais podem ajudar a respeitar o limite de caracteres.",
@@ -7141,7 +7162,8 @@
     "vf": [
      [
       "O estudo analisou dados de várias universidades federais.",
-      "falso"
+      "falso",
+      "em uma universidade federal da região Centro-Oeste"
      ],
      [
       "Os abandonos concentraram-se no segundo semestre.",
@@ -7149,7 +7171,8 @@
      ],
      [
       "O relatório considera os auxílios financeiros irrelevantes para a permanência.",
-      "falso"
+      "falso",
+      "cuja importância, contudo, não se questiona"
      ],
      [
       "Poucos entrevistados recorreram à monitoria.",
@@ -7630,7 +7653,8 @@
     "vf": [
      [
       "Helena reconheceu a voz da vizinha ao telefone.",
-      "falso"
+      "falso",
+      "numa voz de mulher que ela não reconhecera"
      ],
      [
       "O namorado de Helena não ficou com ela por muito tempo.",
@@ -7642,7 +7666,8 @@
      ],
      [
       "Helena conseguiu consertar o relógio da praça.",
-      "falso"
+      "falso",
+      "o relógio continuava marcando três e dez"
      ],
      [
       "A estação ao lado da oficina já não recebia trens.",
@@ -8080,7 +8105,8 @@
     "vf": [
      [
       "O cronista sempre gostou do barulho da feira.",
-      "falso"
+      "falso",
+      "Acordando com aquele barulho, eu reclamava nos primeiros meses"
      ],
      [
       "A mudança foi adiada, mas não cancelada.",
@@ -8556,7 +8582,8 @@
      ],
      [
       "O texto proíbe o uso da expressão “venho por meio desta”.",
-      "falso"
+      "falso",
+      "podem ser substituídas por formulações mais diretas"
      ],
      [
       "O autor do guia trabalha numa coordenação universitária.",
@@ -8568,7 +8595,8 @@
      ],
      [
       "Segundo o texto, “Cordialmente” é o fecho mais adequado para escrever a um ministro.",
-      "falso"
+      "falso",
+      "recomendam “Respeitosamente” para autoridades de hierarquia superior"
      ]
     ],
     "hunt": {
@@ -9019,7 +9047,8 @@
     "vf": [
      [
       "“Refri” e “niver” são palavras formadas por composição.",
-      "falso"
+      "falso",
+      "O encurtamento, muito comum entre os jovens, corta a palavra pela metade"
      ],
      [
       "Palavras como “portão” e “salão” já não transmitem a ideia de tamanho grande.",
@@ -9031,7 +9060,8 @@
      ],
      [
       "Segundo o texto, o sufixo -eiro deixou de formar palavras novas.",
-      "falso"
+      "falso",
+      "hoje produz concurseiro"
      ],
      [
       "Para a pesquisadora, o diminutivo permite pedir e reclamar sem confronto.",
@@ -9508,7 +9538,8 @@
      ],
      [
       "Segundo a narradora, no Brasil, “propina” é o dinheiro deixado para o garçom.",
-      "falso"
+      "falso",
+      "aqui significa suborno"
      ],
      [
       "A narradora pretende voltar a morar na Argentina.",
@@ -9520,7 +9551,8 @@
      ],
      [
       "Em português, “escritório” designa o móvel onde se escreve.",
-      "falso"
+      "falso",
+      "não é o móvel onde escrevo estas linhas"
      ]
     ],
     "hunt": {
@@ -9953,7 +9985,8 @@
      ],
      [
       "Em Cabo Verde, a maior parte da população usa o português no dia a dia.",
-      "falso"
+      "falso",
+      "o português fica reservado à escola, à administração e à imprensa"
      ],
      [
       "Palavras como “cafuné” e “caçula” vêm de línguas do grupo banto.",
@@ -9961,7 +9994,8 @@
      ],
      [
       "O Acordo Ortográfico de 1990 pretendia unificar também a pronúncia.",
-      "falso"
+      "falso",
+      "nem era essa a intenção"
      ],
      [
       "Nas escolas portuguesas, os alunos estudam o português do Brasil.",
@@ -10429,7 +10463,8 @@
      ],
      [
       "Para o autor, a tarifa zero deveria começar imediatamente em todas as linhas.",
-      "falso"
+      "falso",
+      "a implantação da gratuidade por etapas"
      ],
      [
       "O autor já foi vereador da cidade.",
@@ -10441,7 +10476,8 @@
      ],
      [
       "O texto afirma que hoje as empresas não arcam com nenhum custo do transporte dos funcionários.",
-      "falso"
+      "falso",
+      "que hoje já custeiam boa parte do vale-transporte"
      ]
     ],
     "hunt": {
@@ -10872,11 +10908,13 @@
      ],
      [
       "O estudo comprovou que o horário, sozinho, explica as diferenças de notas.",
-      "falso"
+      "falso",
+      "os dados não permitem afirmar que o horário, sozinho, explique"
      ],
      [
       "O pediatra ouvido pela reportagem participou da pesquisa.",
-      "falso"
+      "falso",
+      "que não participou da pesquisa"
      ],
      [
       "O estudo foi financiado pelo governo do estado de Minas Gerais.",
@@ -11337,7 +11375,8 @@
      ],
      [
       "O autor considera que o estagiário do exemplo cometeu um erro gramatical.",
-      "falso"
+      "falso",
+      "não comete propriamente um erro gramatical"
      ],
      [
       "O autor trabalha como professor de português para estrangeiros.",
@@ -11345,7 +11384,8 @@
      ],
      [
       "Para o autor, o WhatsApp continua sendo usado apenas em conversas pessoais.",
-      "falso"
+      "falso",
+      "virou ferramenta de trabalho em muitas empresas"
      ],
      [
       "O texto afirma que muitos gestores consideram “blz” desrespeitoso.",
@@ -11801,7 +11841,8 @@
      ],
      [
       "Segundo Marta, “chutar o balde” significa morrer.",
-      "falso"
+      "falso",
+      "é desistir de tudo, perder a paciência de vez"
      ],
      [
       "A expressão “cair a ficha” vem da época dos telefones públicos.",
@@ -11809,7 +11850,8 @@
      ],
      [
       "Marta recomenda que os alunos decorem o dicionário dela.",
-      "falso"
+      "falso",
+      "foi feito para consultar, não para decorar"
      ],
      [
       "O dicionário de Marta também será lançado na Argentina.",
@@ -12333,7 +12375,8 @@
      ],
      [
       "Segundo o texto, qualquer prédio do centro pode ser reformado sem restrições.",
-      "falso"
+      "falso",
+      "Alguns são tombados pelo patrimônio histórico, o que exige cuidados adicionais"
      ],
      [
       "Dona Cida defende que parte dos apartamentos reformados seja destinada à habitação social.",
@@ -12345,7 +12388,8 @@
      ],
      [
       "Os especialistas afirmam que o retrofit, sozinho, resolve o problema do centro.",
-      "falso"
+      "falso",
+      "não existe solução única"
      ]
     ],
     "hunt": {
