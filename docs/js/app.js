@@ -3498,7 +3498,7 @@
       if (x.kind === "play") {
         if (round.kind === "practica") return;          // its own lines say it (practicaHtml)
       }
-      if (x.sub !== b.sub) lines.push(x.ico + " <b>" + x.title + "</b>: " + x.sub.split(" · ")[0]);
+      if (x.sub !== b.sub && !(x.opt && /^Opcional/.test(x.sub))) lines.push(x.ico + " <b>" + x.title + "</b>: " + x.sub.split(" · ")[0]);
     });
     return lines.length ? '<div class="note planmoved"><b>En la semana ' + w.week + "</b><br>" + lines.join("<br>") + "</div>" : "";
   }
