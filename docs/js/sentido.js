@@ -38,7 +38,12 @@
     return out.map(function (e) { return item(e.x, e.k, rnd); });
   }
 
-  var api = { DATA: D, abiertos: abiertos, deLaSemana: deLaSemana, item: item, sesion: sesion };
+  function reviewItem(id) {
+    var p = String(id).split(":"), x = D.filter(function (y) { return y.id === p[1]; })[0];
+    return x && x.q[+p[2]] ? item(x, +p[2]) : null;
+  }
+
+  var api = { reviewItem: reviewItem, DATA: D, abiertos: abiertos, deLaSemana: deLaSemana, item: item, sesion: sesion };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Sentido = api;
 })(typeof window !== "undefined" ? window : globalThis);

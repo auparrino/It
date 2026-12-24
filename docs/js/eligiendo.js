@@ -41,6 +41,7 @@
 
   var MAX = 8, CERCA = 45;        // at most eight; none closer than this many letters to another
   function huecos(ep, week) {
+    if (ep.huecos) return ep.huecos;            // a chain of cases (finos.js) brings its places
     var own = propios(ep), out = own.slice(0, MAX);
     // the general rule of the language (the article) only fills a reading with few of its own
     var more = delTexto(ep, week), room = own.length >= 5 ? 0 : own.length ? Math.min(2, MAX - out.length) : MAX;
@@ -69,7 +70,7 @@
   }
   // Offered only where somebody chose what to ask: the general rule alone asks
   // the article all along, and that is answered from the Spanish.
-  function sirve(ep, week) { return propios(ep).length >= MIN && huecos(ep, week).length >= MIN; }
+  function sirve(ep, week) { return (ep.huecos || propios(ep)).length >= MIN && huecos(ep, week).length >= MIN; }
 
   function esc(s) { return H.esc(s); }
   function start(ep, week) {
@@ -89,13 +90,13 @@
     if (!S || S.id !== ep.id) start(ep, week);
     var now = toca(), good = S.h.filter(function (x) { return x.pick === x.bien; }).length, lastDone = now < 0 ? S.h.length - 1 : now - 1, w = S.why != null ? S.h[S.why] : lastDone >= 0 ? S.h[lastDone] : null;
     return '<button class="btn ghost" id="elback">← ' + esc(H.back()) + "</button><h1><span lang=\"" + esc(H.tts()) + '">' + esc(ep.title) + "</span></h1>" +
-      '<p class="lead">Leé y, donde hay dos formas, tocá la que va. ' + (S.h.length - (now < 0 ? 0 : S.h.length - now)) + " de " + S.h.length + "</p>" +
+      '<p class="lead">' + (ep.cadena ? esc(ep.es) + ": la misma palabra, de caso en caso. Tocá la forma que va. " : "Leé y, donde hay dos formas, tocá la que va. ") + (S.h.length - (now < 0 ? 0 : S.h.length - now)) + " de " + S.h.length + "</p>" +
       '<div class="card"><div class="text el" lang="' + esc(H.tts()) + '">' + parrafos(ep).map(function (t, p) {
         var o = "", at = 0;
         S.h.forEach(function (x, i) { if (x.p !== p) return; o += esc(t.slice(at, x.at)) + hueco(x, i, now); at = x.at + x.len; });
         return "<p>" + o + esc(t.slice(at)) + "</p>";
       }).join("") + "</div></div>" +
-      '<div class="el-why" id="elwhy" aria-live="polite">' + (now < 0 ? "<b>" + good + " de " + S.h.length + " a la primera</b>" + '<button class="btn" id="elfin">Seguir con las preguntas</button>' : "") +
+      '<div class="el-why" id="elwhy" aria-live="polite">' + (now < 0 ? "<b>" + good + " de " + S.h.length + " a la primera</b>" + '<button class="btn" id="elfin">' + (ep.cadena ? "Listo" : "Seguir con las preguntas") + "</button>" : "") +
         (w ? '<p class="' + (w.pick === w.bien ? "si" : "no") + '"><b lang="' + esc(H.tts()) + '">' + esc(w.bien) + "</b> " + H.mk(w.why) + "</p>" : now === 0 ? "<p>Tocá la forma que va en el primer lugar.</p>" : "") + "</div>";
   }
   function wire(screen, ep, week) {

@@ -550,7 +550,17 @@
     var B = ws(b);
     return ws(a).some(function (w) { return B.indexOf(w) >= 0; });
   }
-  function vocabItem(word, state, write) {
+  /* The word inside its example, when it is there as it is learnt: «¿Qué quiere
+     decir *Konto* acá?».  Every other new word is asked so: nine times «¿Qué
+     significa?» in a row put anyone to sleep. */
+  function inExample(v) {
+    var ex = v[2], art = (R.vocab || {}).article, bare = art ? v[0].replace(art, "").trim() : v[0];
+    if (!ex || bare.length < 3 || /[(/,…]/.test(bare)) return null;
+    var at = ex.toLowerCase().indexOf(bare.toLowerCase()), L = /[A-Za-zÀ-ÿ\u0370-\u03ff]/;
+    if (at < 0 || L.test(ex.charAt(at - 1)) || L.test(ex.charAt(at + bare.length))) return null;
+    return ex.substr(at, bare.length);
+  }
+  function vocabItem(word, state, write, ctx) {
     var e = VOC && VOC[word];
     if (!e) return null;
     var v = e.v, id = "v:" + v[0], card = state && state.cards && state.cards[id];
@@ -574,8 +584,9 @@
       shuffle(field).filter(function (g) { return !sameSense(g, v[1]); }).forEach(function (g) { if (opts.length < 4 && opts.indexOf(g) < 0) opts.push(g); });
       ranked.forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
       return { id: id, src: "vocab", type: "choice", topic: "vocabolario",
-               prompt: "¿Qué significa?", stem: v[0], options: shuffle(opts), answer: v[1],
-               accept: [v[1]], note: wordNote(v), say: v[0] };
+               prompt: ctx && inExample(v) ? "¿Qué quiere decir *" + inExample(v) + "* acá?" : "¿Qué significa?",
+               stem: ctx && inExample(v) ? v[2] : v[0], word: v[0], options: shuffle(opts), answer: v[1],
+               accept: [v[1]], note: wordNote(v), say: ctx && inExample(v) ? v[2] : v[0] };
     }
     return { id: id, src: "vocab", type: "cloze", topic: "vocabolario",
              prompt: TX.howSay || "¿Cómo se dice?", stem: "«" + v[1] + "» → ___", answer: v[0],
@@ -594,7 +605,7 @@
     for (var i = 0; i < out.length; i++) {
       var it = out[i];
       if (!it || it.src !== "vocab" || it.type !== "choice" || cards[it.id] || done[it.id]) continue;
-      var v = VOC && VOC[it.stem];
+      var v = VOC && VOC[it.word || it.stem];
       if (!v) continue;
       done[it.id] = 1;
       var at = Math.max(0, i - 2);
@@ -659,14 +670,16 @@
       var c = cards["v:" + w];
       return VOC[w].week < week.week && c && c.due <= now;
     })).slice(0, 4);
-    var recog = fresh.map(function (w) { return vocabItem(w, state); });
-    // the new words written after all the recognitions, in another order
-    var writeNew = pair ? shuffle(fresh).map(function (w) { return vocabItem(w, state, true); }) : [];
+    var recog = fresh.map(function (w, k) { return vocabItem(w, state, false, k % 2 === 1); });
+    // each new word written later in the round, three or more after it was met
+    var writeNew = pair ? fresh.map(function (w) { return vocabItem(w, state, true); }) : [];
     var room = Math.max(0, size - recog.length - writeNew.length);
     // something of the week still to write: only that (one word left is a round of one, not of twelve)
     var rest = unwritten.concat(fresh.length || unwritten.length ? [] : written, due).slice(0, Math.max(room, fresh.length ? 0 : size))
       .map(function (w) { return vocabItem(w, state); });
-    return recog.concat(writeNew, rest).filter(Boolean).slice(0, size);
+    var both = [];
+    recog.forEach(function (it, k) { both.push(it); if (k >= 3 && writeNew[k - 3]) both.push(writeNew[k - 3]); });
+    return both.concat(shuffle(writeNew.slice(Math.max(0, recog.length - 3))), rest).filter(Boolean).slice(0, size);
   }
 
   /* Una ronda mezcla tres fuentes para que ninguna sesión sea igual: los
@@ -1032,6 +1045,9 @@
     if (Lab && Lab.BY_ID[id]) return Lab.item(id);
     if (Banca && id.indexOf("b:") === 0) return Banca.item(id);
     if (Duelli && id.indexOf("duel:") === 0) return Duelli.reviewItem(id);
+    if (root.Finos && /^(oido|calco):/.test(id)) return root.Finos.reviewItem(id);
+    if (root.Sentido && id.indexOf("sent:") === 0) return root.Sentido.reviewItem(id);
+    if (root.Verbos && id.indexOf("verb:") === 0) return root.Verbos.reviewItem(id);
     if (root.EscrituraPlus && id.indexOf("ep:") === 0) return root.EscrituraPlus.reviewItem(id, opts && opts.state);   // reformulación
     if (root.Biblioteca && id.indexOf("lib:") === 0) return root.Biblioteca.reviewItem(id, opts && opts.state);   // 📌 de la Biblioteca
     if (root.TresLenguas && id.indexOf("tres:") === 0) return root.TresLenguas.reviewItem(id);   // lo fallado en Tres lenguas
@@ -1051,6 +1067,9 @@
               (id.indexOf("own:") === 0 && id.indexOf("own:dg:") !== 0 && state && state.own && state.own[id] &&
                !(id.indexOf("own:ct:") === 0 && (state.own[id].it || {}).prompt !== "Completá la palabra")) ||
               (Banca && Banca.loaded() && id.indexOf("b:") === 0 && Banca.item(id)) ||
+              (root.Finos && /^(oido|calco):/.test(id) && !!root.Finos.reviewItem(id)) ||
+              (root.Sentido && id.indexOf("sent:") === 0 && !!root.Sentido.reviewItem(id)) ||
+              (root.Verbos && id.indexOf("verb:") === 0 && !!root.Verbos.reviewItem(id)) ||
               (root.EscrituraPlus && id.indexOf("ep:") === 0) ||
               (root.Biblioteca && id.indexOf("lib:") === 0) ||
               (root.TresLenguas && id.indexOf("tres:") === 0 && !!root.TresLenguas.reviewItem(id)) ||
@@ -1351,7 +1370,7 @@
     dominaMissing: dominaMissing,
     weakItems: weakItems,
     weakness: weakness,
-    buildReview: buildReview,
+    buildReview: buildReview, reviewItem: reviewItem,
     buildColdest: buildColdest,
     roundMix: roundMix,
     knownId: knownId,

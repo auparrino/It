@@ -123,7 +123,13 @@
     if ($("#vgo")) $("#vgo").onclick = function () { H.round("verbos", v); };
   }
 
-  var api = { DATA: D, byId: byId, tiempo: tiempo, abiertos: abiertos, tiempos: tiempos, items: items, semana: semana, semanaDe: semanaDe, render: render, wire: wire, attach: function (h) { H = h; } };
+  // «verb:andare:3»: one question, for the review
+  function reviewItem(id) {
+    var m = /^verb:(.+):(\d+)$/.exec(String(id)), x = m && byId(m[1]);
+    return x && x.q[+m[2]] ? item(x, +m[2]) : null;
+  }
+
+  var api = { reviewItem: reviewItem, DATA: D, byId: byId, tiempo: tiempo, abiertos: abiertos, tiempos: tiempos, items: items, semana: semana, semanaDe: semanaDe, render: render, wire: wire, attach: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Verbos = api;
 })(typeof window !== "undefined" ? window : globalThis);

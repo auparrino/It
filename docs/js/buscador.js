@@ -59,6 +59,12 @@
     if (P.Prep) P.Prep.LISTA.forEach(function (d) { add("leccion", d.p + " · " + d.es, "Preposición", d.week, ["prep", d.p], "preposicion contraccion " + d.idea + " " + (d.junta || []).map(function (j) { return j[1]; }).join(" ")); });
     if (P.Crase && P.Crase.DATA.q.length) add("leccion", "La crase en dos toques", "à o a", P.Crase.DATA.week, ["crase", ""], "crase a + a acento grave ás as");
     if (P.Verbos) P.Verbos.DATA.verbos.forEach(function (x) { add("leccion", x.v + " · " + x.es, "Verbo", x.week, ["verbo", x.v], "verbo conjugacion " + x.clave + " " + Object.keys(x.f).map(function (t) { return x.f[t].join(" "); }).join(" ")); });
+    if (P.Expediente) P.Expediente.DATA.forEach(function (c) { add("leer", c.title + " · " + c.es, "Un caso para resolver", c.week, ["expediente", c.id], c.intro + " " + c.q); });
+    if (P.Finos) {
+      P.Finos.CADENAS.forEach(function (x) { add("practica", "De caso en caso: " + x.t, "La misma palabra en todas sus formas", x.week, ["cadena", x.id], x.es + " " + x.f.join(" ")); });
+      if (P.Finos.OIDO.length) add("practica", "El oído: ¿qué dijo?", "Un sonido cambia el sentido", P.Finos.OIDO[0].week, ["oido", ""], "oido escuchar sonido acento");
+      if (P.Finos.CALCOS.length) add("practica", "Suena bien, ¿pero se dice?", "Lo que el castellano hace decir", P.Finos.CALCOS[0].week, ["calcos", ""], "calco error castellano traduccion literal");
+    }
     if (P.Sentido) P.Sentido.DATA.forEach(function (x) { add("duelo", x.a + " / " + x.b, "La misma frase, otro sentido", x.week, ["sentido", ""], x.tema + " " + x.why); });
     if (P.Lab) {
       (P.Lab.RULES || []).forEach(function (r, i) { add("practica", r.h, "Del español", +r.week || Math.min(10, 2 + i), ["ponte", r.id], r.body); });
@@ -142,6 +148,7 @@
       sh('data-goto="frasi"', "practica", name("frasi", ui.train), "Práctica de todas las semanas: palabras, duelos, escribir, el oído") +
       (root.Prep && root.Prep.LISTA.length ? sh('data-bsprep="1"', "piezas", "Preposiciones", "Una ficha por cada una: para qué se usa, cuándo y con qué") : "") +
       (root.Verbos && root.Verbos.DATA.verbos.length ? sh('data-bsverb="1"', "llave", "Verbos", "Una ficha por verbo: sus formas y qué tiene de particular") : "") +
+      (root.Expediente && root.Expediente.DATA.length ? sh('data-bscaso="1"', "leer", "El expediente", "Casos para resolver con papeles: la pista está en cómo está dicho") : "") +
       sh('data-goto="consultar"', "buscar", "Consultar", "El diccionario, la gramática y cómo se usa una palabra") +
       sh('data-tab="percorso"', "camino", ui.path, "El curso entero, semana por semana") + "</div>";
   }
@@ -188,6 +195,7 @@
     });
     Array.prototype.forEach.call(document.querySelectorAll("[data-bsprep]"), function (b) { b.onclick = function () { H.go("prep", null, H.state().unlocked || 1); }; });
     Array.prototype.forEach.call(document.querySelectorAll("[data-bsverb]"), function (b) { b.onclick = function () { H.verbo(null); }; });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-bscaso]"), function (b) { b.onclick = function () { H.casos(); }; });
     wireRows();
   }
 

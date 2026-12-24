@@ -97,7 +97,7 @@
       out = out.concat(take(before.filter(function (it) { return it.type !== "listen"; }), 5 - out.length));
       // two sentences where the form changes what is said, and one form of a verb:
       // what the learner asked for most lived only in the library
-      var otros = de(root.Sentido, "sesion", w.week, state, 2).concat(de(root.Verbos, "semana", w.week, state, 1));
+      var otros = de(root.Sentido, "sesion", w.week, state, 2).concat(de(root.Verbos, "semana", w.week, state, 1)).concat(de(root.Finos, "calcos", w.week, state, 1));
       out = out.concat(take(own, r.n - out.length - otros.length));
       out = mix(D.firstRecognize(out, state, w.week, own));
       otros.forEach(function (it, k) { out.splice(Math.min(out.length, 3 + 3 * k), 0, it); });

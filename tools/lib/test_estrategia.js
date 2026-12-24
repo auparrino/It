@@ -94,16 +94,16 @@ pack.ALL.forEach(function (code) {
   var dia = function (n) { return Date.now() + n * 864e5; };
   E.seen(st, 10, "vocab", dia(-2));
   E.seen(st, 11, "play2", dia(-3)); E.seen(st, 11, "play2", dia(-3));
-  ok(!E.shouldShow(st, 10, "lez", false, dia(-3)), L + "una por día como mucho: la del paso siguiente espera");
-  ok(E.shouldShow(st, 10, "vocab", false), L + "vista una vez sin 👍/👎: vuelve una vez más («¿Te sirvió?»)");
+  ok(!E.shouldShow(st, 10, "lez", false, dia(-1)), L + "una por semana como mucho: la del paso siguiente espera");
+  ok(E.shouldShow(st, 10, "vocab", false, dia(7)), L + "vista una vez sin 👍/👎: vuelve una vez más («¿Te sirvió?»)");
   E.seen(st, 10, "vocab", dia(-1));
-  ok(!E.shouldShow(st, 10, "vocab", false), L + "vista dos veces esa semana: no vuelve");
-  ok(E.shouldShow(st, 11, "vocab", false), L + "la semana siguiente, sí");
-  ok(E.shouldShow(st, 10, "play2", false), L + "otro grupo la misma semana, sí");
+  ok(!E.shouldShow(st, 10, "vocab", false, dia(7)), L + "vista dos veces esa semana: no vuelve");
+  ok(E.shouldShow(st, 11, "vocab", false, dia(7)), L + "la semana siguiente, sí");
+  ok(E.shouldShow(st, 10, "play2", false, dia(7)), L + "otro grupo la misma semana, sí");
   var p10 = E.pick(10, "play2");
   var v = E.vote(st, 10, "play2", 1);
   ok(v && v.v === 1 && v.w === 10 && st.strat.votes[p10.id] === v, L + "👍 guardado por estrategia");
-  ok(!E.shouldShow(st, 10, "play2", false), L + "votar cuenta como vista, y con voto no vuelve");
+  ok(!E.shouldShow(st, 10, "play2", false, dia(7)), L + "votar cuenta como vista, y con voto no vuelve");
   E.vote(st, 10, "play2", -1);
   ok(st.strat.votes[p10.id].v === -1, L + "el último voto cuenta");
   E.vote(st, 10, "lez", 1);
@@ -121,7 +121,7 @@ pack.ALL.forEach(function (code) {
   E.setOff(st, true);
   ok(!E.shouldShow(st, 12, "vocab", false), L + "apagadas: no aparecen");
   E.setOff(st, false);
-  ok(E.shouldShow(st, 12, "vocab", false), L + "prendidas de nuevo: aparecen");
+  ok(E.shouldShow(st, 12, "vocab", false, dia(7)), L + "prendidas de nuevo: aparecen");
   // the save drops a broken field
   var bad = ctx.Engine.sanitize ? ctx.Engine.sanitize({ strat: "roto" }) : null;
   if (bad) ok(!("strat" in bad) || bad.strat == null, L + "el guardado descarta un state.strat roto");

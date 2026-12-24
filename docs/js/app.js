@@ -674,7 +674,7 @@
     if (tab === "percorso") trailW = 0;
     if (karaoke) { stopKaraoke(); document.body.classList.remove("kar-partial", "kar-audio"); }
     view.tab = view.screen = tab;
-    if (tab === "oggi") runScreens = 0;
+    if (tab === "oggi") { runScreens = 0; runKinds = []; }
     render();
     window.scrollTo(0, 0);
     // The path opens at the week you are in, not at week 1 (52 nodes).
@@ -836,9 +836,9 @@
     });
     return out;
   }
-  function goLang(code, review) {
+  function goLang(code, review, reading) {
     flushPersist();
-    try { if (review) sessionStorage.setItem("c1.auto", "review"); } catch (e) { /* */ }
+    try { if (review || reading) sessionStorage.setItem("c1.auto", reading ? "leer:" + reading : "review"); } catch (e) { /* */ }
     Boot.switchTo(code);
   }
   function otherLangsHtml() {
@@ -1158,6 +1158,7 @@
     // (when they are open to do, the path has them: not twice)
     var onPath = maint ? {} : caminoExtra(w, true).reduce(function (o, x) { if (!x.done) o[x.kind] = 1; return o; }, {});
     if (!maint && window.Puntate && !onPath.puntata) html += Puntate.card();
+    if (!maint && !onPath.expediente) html += Expediente.card();
     if (!maint && window.Reale && !onPath.reale) html += Reale.card();
     // «Para leer hoy» (a package that asks for it: LETTURE_DATA.today)
     if (!maint && window.Inicio && Inicio.leerHoy) html += Inicio.leerHoy();
@@ -1285,6 +1286,24 @@
           sub: (d ? "Leído · " : "") + esc(e.story.title) + " · episodio " + e.n + " de " + e.of });
       });
     }
+    // a case to solve: from its week on, until it is closed (expediente.js)
+    Expediente.DATA.forEach(function (c) {
+      var r = (state.casos || {})[c.id] || {}, nw = cur && Expediente.now(state, wk);
+      if (c.week !== wk && !(nw && nw.c === c)) return;
+      out.push({ kind: "expediente", arg: c.id, done: !!r.at, opt: true, ico: c.emoji, title: esc(c.title),
+        sub: r.at ? "Caso cerrado" : r.i ? "Caso abierto · " + r.i + " de " + c.docs.length + " papeles" : "Un caso para resolver · " + esc(c.q) });
+    });
+    // what each language asks for on its own (finos.js)
+    Finos.CADENAS.forEach(function (x) {
+      if (x.week !== wk) return;
+      var k = (state.cadenas || {})[x.id];
+      out.push({ kind: "cadena", arg: x.id, done: !!k, opt: true, ico: "🔗", title: "De caso en caso: " + esc(x.t), sub: k ? "Hecha · " + k.pct + " % a la primera" : "Opcional · la misma palabra, en todas sus formas, adentro de una historia mínima" });
+    });
+    [["oido", Finos.OIDO, "👂", "El oído: ¿qué dijo?", "un sonido cambia lo que se dijo"], ["calcos", Finos.CALCOS, "🪞", "Suena bien, ¿pero se dice?", "casi la mitad está bien: no alcanza con desconfiar"]].forEach(function (x) {
+      var b = (state[x[0]] || {})["s" + wk];
+      if (state.silent && x[0] === "oido" || !x[1].some(function (y) { return y.week === wk; })) return;
+      out.push({ kind: x[0], arg: "", done: !!b && b.pct >= 80, opt: true, ico: x[2], title: x[3], sub: b ? "Tu mejor: " + b.pct + " %" : "Opcional · " + x[4] });
+    });
     if (window.Debate) Object.keys(Debate.DATA).forEach(function (id) {
       var d = !!(state.debate || {})[id], ep = window.Puntate ? Puntate.byId(id) : null;
       if (!ep || !(state.puntate || {})[id] || !(seen[id] || (cur && !d))) return;
@@ -1661,7 +1680,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v4.2";
+  var APP_VERSION = "v4.3";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -1906,6 +1925,8 @@
 
     if (window.Puntate && Puntate.eps().length) html += fold("lg:puntate", "🎬 Por entregas", Object.keys(state.puntate || {}).length + " / " + Puntate.eps().length, Puntate.list());
 
+    if (Expediente.DATA.length) html += fold("lg:casos", "🗂️ El expediente: casos para resolver", Object.keys(state.casos || {}).filter(function (k) { return state.casos[k].at; }).length + " / " + Expediente.DATA.length, Expediente.list());
+
     if (window.Escuchar) html += fold("lg:escuchar", "🎧 Para escuchar", "lo que ya leíste, seguido", Escuchar.panel());
 
     if (window.Reale && Reale.DATA.length) html += fold("lg:reale", "📰 Un texto de verdad por mes", Object.keys(state.reale || {}).length + " / " + Reale.DATA.length, Reale.list());
@@ -2006,10 +2027,11 @@
     var isForm = function (t) { return forms && (forms.indexOf(Letture.bare(t)) >= 0 || forms.indexOf(Letture.core(t)) >= 0); };
     // Multiple-choice glosses: these words are asked, not told, until answered.
     var mcDone = (state.mcGloss || {})[ep.id] || {}, mc = {};
-    if (mode !== "hunt" && Letture.mcTargets) Letture.mcTargets(ep).forEach(function (i) { mc[i] = 1; });
+    if (mode !== "hunt" && !ep.pista && Letture.mcTargets) Letture.mcTargets(ep).forEach(function (i) { mc[i] = 1; });
     var toks0 = Letture.allTokens(ep);
     Object.keys(mc).forEach(function (i) { if (mcDone[Letture.core(toks0[i])]) delete mc[i]; });
-    return (mode === "hunt" ? "" : Colores.barra(state)) + '<div class="text' + (mode === "hunt" ? " hunt" : "") + (enh ? " enh" : "") + '" lang="' + LG.tts + '">' +
+    // a paper of a case (expediente.js) goes without colours: they would tell the clue
+    return (mode === "hunt" || ep.pista ? "" : Colores.barra(state)) + '<div class="text' + (mode === "hunt" ? " hunt" : "") + (enh ? " enh" : "") + '" lang="' + LG.tts + '">' +
       Letture.paragraphs(ep).map(function (par) {
         return "<p>" + Letture.tokens(par).map(function (t) {
           var i = k++;
@@ -2072,6 +2094,7 @@
         esc(ep.level) + "</p>" +
       (enh ? '<div class="note flood">🌊 Segunda lectura: <b>' + esc(ep.flood.es) + "</b> Mirá cada forma resaltada y preguntate por qué está así. " +
         '<button class="tab" id="enhoff">sin marcas</button></div>' : "") +
+      Hilo.antes(ep) +
       '<div class="card">' + renderText(ep, "read", enh) +
         '<p class="muted small">Las palabras <span class="w mcg">así</span> te las pregunto: tocalas y elegí qué significan por el contexto. Las <span class="w gl">subrayadas</span> te las digo.</p>' +
         '<div class="karbar">' +
@@ -2883,6 +2906,23 @@
      al terminar una lección o una ronda con trece o más, lo principal pasa
      a ser cortar, y lo que sigue queda como segunda opción. */
   var runScreens = 0;
+  /* What was done in this sitting, in order («lez», «play»…).  Two of the same
+     in a row and the next step is something else, if the week has it: the
+     words do not wait for the lessons.  And after a long sitting, a change of
+     air: a case, the story or a reading, never one more exercise. */
+  var runKinds = [];
+  function alterna(left) {
+    var a = runKinds.slice(-2), k = a[0];
+    if (a.length < 2 || a[1] !== k || !left[0] || left[0].kind !== k) return left[0];
+    return left.filter(function (x) { return x.kind === "vocab" && k !== "vocab"; })[0] || left[0];
+  }
+  function aire() {
+    var x = Expediente.now(state, state.unlocked || 1), p = window.Puntate ? Puntate.now(state, Math.min(state.unlocked || 1, 52)) : null, e;
+    if (x) return { kind: "expediente", id: x.c.id, t: x.c.emoji + " " + x.c.title };
+    if (p && p.ep && p.st === "open") return { kind: "puntata", id: p.ep.id, t: p.ep.emoji + " " + p.ep.title };
+    e = unreadReading();
+    return e ? { kind: "ep", id: e.id, t: (e.emoji || "📖") + " " + e.title } : null;
+  }
   function cutNote() {
     return runScreens >= LES_CUT ? '<p class="note cutnote">☕ Llevás ' + runScreens + " pantallas seguidas: buen punto para cortar. Lo que sigue te espera en la pantalla de inicio.</p>" : "";
   }
@@ -2912,6 +2952,7 @@
     savePending();
     if (les.i >= les.steps.length) {
       clearPending();
+      runKinds.push("lez");
       var w = les.w;
       var first = !lessonRead(w.week);
       if (!state.read) state.read = {};
@@ -3239,6 +3280,8 @@
     else if (kind === "repleer") startRepLeer(arg);
     else if (kind === "sentido") startRound("sentido");
     else if (kind === "verbos") startRound("verbos", arg);
+    else if (kind === "oido" || kind === "calcos") startRound(kind, arg);
+    else if (kind === "expediente" || kind === "cadena") { view.ep = arg; showScreen(kind); }
     else if (kind === "prep") { view.ep = arg; showScreen("prep"); }
     else if (kind === "crase") showScreen("crase");
     else if (kind === "eligiendo") { view.ep = arg; showScreen("eligiendo"); }
@@ -3506,6 +3549,8 @@
     else if (kind === "sentido") items = Sentido.sesion(state.unlocked || 1, state.cards);
     else if (kind === "prep") items = Prep.items(arg, state.unlocked || 1);
     else if (kind === "verbos") items = arg ? Verbos.items(arg, state.unlocked || 1) : Verbos.semana(state.unlocked || 1, state.cards);
+    else if (kind === "oido") items = Finos.oido(state.unlocked || 1, state.cards);
+    else if (kind === "calcos") items = Finos.calcos(state.unlocked || 1, state.cards);
     else if (kind === "fusion") items = Prep.fusion(state.unlocked || 1);
     // every three weeks: those three weeks interleaved, writing first (estacion.js)
     else if (kind === "estacion") items = window.Estacion ? Estacion.build(course, arg, state, { map: itemMap }) : [];
@@ -3880,7 +3925,7 @@
       '<div class="card">' +
         prompt.replace("</div>", sayBtn + "</div>") +
         lead +
-        (stem ? '<div class="stem"' + (it.type === "translate" || it.src === "vocab" || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
+        (stem ? '<div class="stem"' + (it.type === "translate" || (it.src === "vocab" && it.type !== "choice") || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
         body +
         // read aloud when it changes: the verdict and the correction
         '<div id="fb" aria-live="polite"></div>' +
@@ -3983,7 +4028,7 @@
      trap in it (drills.recognitionOf keeps apart the other answers). */
   function choiceInLanguage(it, given) {
     if (it.choiceDiag || it.src === "coniugatore") return true;
-    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello") return false;   // the note says which use or which meaning it was
+    if (it.src === "sentido" || it.src === "prep" || it.src === "verbos" || it.src === "duello" || it.src === "calco" || it.src === "oido") return false;   // the note says which use or which meaning it was
     if (it.recog) {
       if (it.dir === "it-es") return false;
       var other = (it.otherAnswers || []).map(Engine.normalise);
@@ -5234,7 +5279,7 @@
                     scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
-                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
+                    ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", oido: "El oído: ¿qué dijo?", calcos: "Suena bien, ¿pero se dice?", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
                     diag: "Mini diagnóstico" };
   function pendingTitle(p) {
     if (p.type === "lezione") return "Lección · semana " + p.week + " · " + (p.i + 1) + "/" + p.steps.length;
@@ -5296,6 +5341,7 @@
 
     clearPending();
     runScreens += total;
+    runKinds.push(round.kind === "practica" ? "play" : round.kind);
     Engine.touchStreak(state);
     Engine.noteSession(state);
     if (round.kind === "dos" && total >= 1) { if (!state.dos) state.dos = {}; state.dos[Engine.dayKey()] = true; }
@@ -5426,7 +5472,7 @@
     }
 
     // the card of a preposition and the pairs with another meaning: the best round is kept
-    if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos") {
+    if (round.kind === "prep" || round.kind === "sentido" || round.kind === "verbos" || round.kind === "oido" || round.kind === "calcos") {
       var box = state[round.kind] = state[round.kind] || {}, bk = round.arg || "s" + view.week, was = box[bk];
       box[bk] = { pct: Math.max(pct, was ? was.pct : 0), last: pct, at: Date.now() };
     }
@@ -5546,13 +5592,14 @@
   function nextStepHtml(week, extra) {
     var w = course.weeks[week - 1], left = w && !w.boss ? weekPlan(w).filter(function (x) { return !x.done && !x.opt; }) : [];
     if (!w || w.boss) return "";
-    var nm = left[0], P = nm && nm.kind === "play" && window.Rondas ? Rondas.plan(state, w.week) : null;
+    var nm = alterna(left), air = runScreens >= LES_CUT && (round || {}).kind !== "lettura" ? aire() : null, P = nm && nm.kind === "play" && window.Rondas ? Rondas.plan(state, w.week) : null;
     var name = !nm ? "" : P && P.next ? "Ronda " + (P.list.indexOf(P.next) + 1) + ": " + P.next.name.toLowerCase() + ", " + P.next.n + " ejercicios" : String(nm.title).replace(/<[^>]+>/g, "");
     if (P && P.next && round && round.kind === "practica" && P.next.id === round.arg && view.screen === "risultato") name = "Repetir la ronda, con otros ejercicios";
     return '<div class="sigue">' + (nm
       ? '<button class="btn wide" id="siguepaso" data-mk="' + esc(nm.kind) + '" data-ma="' + esc(nm.arg == null ? "" : nm.arg) + '" data-mw="' + w.week + '"><small>Sigue</small> ' + esc(name) + " →</button>"
       : '<p class="note">✓ La semana ' + w.week + ' está completa.</p><button class="btn wide" id="backweek">Ver el camino →</button>') +
-      (runScreens >= LES_CUT ? '<p class="muted small">☕ Llevás ' + runScreens + " pantallas: buen punto para cortar. Queda todo guardado.</p>" : "") +
+      (runScreens >= LES_CUT ? '<p class="muted small">☕ Llevás ' + runScreens + " pantallas: buen punto para cortar" + (air ? " o para cambiar de aire" : "") + ". Queda todo guardado.</p>" : "") +
+      (air ? '<button class="btn ghost wide" id="aire" data-ak="' + air.kind + '" data-ai="' + esc(air.id) + '"><small>Cambiar de aire</small> <span lang="' + LG.tts + '">' + esc(air.t) + "</span></button>" : "") +
       '<div class="row centerrow"><button class="btn ghost" id="cutstop">Listo por hoy</button>' + (extra || "") + "</div></div>";
   }
 
@@ -5622,6 +5669,7 @@
     // the summaries of those three weeks, to go back to (esencial.js)
     if (round.kind === "estacion" && window.Esencial) html += Esencial.stationHtml(state, course, round.arg);
     // «Tu amiga no entendió»: contar la lectura en castellano (mediacion.js, opcional)
+    if (round.kind === "lettura") html += Hilo.despues(Letture.byId(round.arg));
     if (round.kind === "lettura" && window.Mediacion) html += Mediacion.html(state, "lettura:" + round.arg);
     if (r.oldRules) {
       html += '<p class="note">🗓️ Reglas de hace un mes o más: ' + r.oldRules.pct + " % en " + r.oldRules.n +
@@ -6662,6 +6710,8 @@
     else if (s === "lettura") html = renderLettura(Letture.byId(view.ep));
     else if (s === "repleer") html = renderRepLeer();
     else if (s === "puntata" && window.Puntate) html = Puntate.render(view.ep);
+    else if (s === "expediente") html = Expediente.render(view.ep);
+    else if (s === "cadena") { var cep = Finos.ep(view.ep); html = cep ? Eligiendo.render(cep, state.unlocked || 1) : ""; }
     else if (s === "debate" && window.Debate) html = Debate.render(view.ep);
     else if (s === "reale" && window.Reale) html = Reale.render(view.ep);
     else if (s === "lezione") html = renderLezione();
@@ -6907,6 +6957,12 @@
     on("#gym", function () { startRound("gym"); });
     on("#vocab", function () { startRound("vocab"); });
     on("#lez", function () { startLezione(); });
+    on("#aire", function () {
+      var b = $("#aire"), k = b.dataset.ak;
+      runScreens = 0; runKinds = [];
+      view.ep = b.dataset.ai; view.epFrom = "hoy";
+      showScreen(k === "ep" ? "lettura" : k);
+    });
     on("#lesnextpart", function () { var b = $("#lesnextpart"); startLezione(+b.dataset.part); });
     on("#play2", function () { goMission("play"); });
     document.querySelectorAll("[data-m]").forEach(function (b) {
@@ -6967,6 +7023,9 @@
     if (window.Biblioteca) Biblioteca.wire(view.screen, view);
     if (window.Libro) Libro.wire(view.screen);
     if (window.Puntate) Puntate.wire(view.screen, view.ep);
+    Expediente.wire(view.screen, view.ep);
+    Hilo.wire();
+    if (view.screen === "cadena") Eligiendo.wire("eligiendo", Finos.ep(view.ep), state.unlocked || 1);
     if (window.Debate) Debate.wire(view.screen, view.ep);
     if (window.Reale) Reale.wire(view.screen, view.ep);
     if (window.Escuchar) Escuchar.wire();
@@ -9530,12 +9589,12 @@
     done: function (n, of) { var was = state.crase; state.crase = { pct: Math.max(Math.round(n / of * 100), was ? was.pct : 0), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
   Eligiendo.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
     fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
-    done: function (ep, n, of) { state.eligiendo = state.eligiendo || {}; state.eligiendo[ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); },
-    next: function (ep) { startRound("lettura", ep.id); } });         // read and chosen: on to its questions
+    done: function (ep, n, of) { var kb = ep.cadena ? "cadenas" : "eligiendo"; state[kb] = state[kb] || {}; state[kb][ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); },
+    next: function (ep) { if (ep.cadena) leave(); else startRound("lettura", ep.id); } });         // read and chosen: on to its questions
   // the library (buscador.js): what it opens is what the week opens
   if (window.Buscador) Buscador.attach({
     state: function () { return state; }, course: function () { return course; }, ui: function () { return UI; }, tts: function () { return LG.tts; },
-    render: render, word: function (w) { Capas.open(w); }, verbo: function (v) { view.ep = v; showScreen("verbos"); },
+    render: render, word: function (w) { Capas.open(w); }, verbo: function (v) { view.ep = v; showScreen("verbos"); }, casos: function () { view.capa = view.capa || {}; go("leggi"); var d = document.querySelector("details[data-capa='lg:casos']"); if (d) { d.open = true; d.scrollIntoView({ block: "start" }); } },
     go: function (kind, arg, week) {
       var w = course.weeks[week - 1];
       view.week = week;
@@ -9726,6 +9785,33 @@
     gain: function (n) { gain(n); Engine.addStrand(state, "input", n); renderHeader(); },
     quiz: function (id) { startRound("lettura", id); }
   });
+  Expediente.init({
+    state: function () { return state; }, persist: persist, render: render, esc: esc, mk: mk, tts: function () { return LG.tts; }, back: backTo, leave: leave,
+    renderText: function (ep) { return renderText(ep, "read", false); }, open: function (id) { view.ep = id; showScreen("expediente"); },
+    quiet: function () { try { speechSynthesis.cancel(); } catch (e) { /* */ } }, tap: function () { fx.tap(); }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
+    gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
+  });
+  Hilo.init({
+    state: function () { return state; }, persist: persist, esc: esc, tts: function () { return LG.tts; }, tap: function () { fx.tap(); },
+    ep: function () { return Letture.byId(view.ep); },
+    // what can be opened here and in the other languages being studied
+    where: function () {
+      return { code: LG.code, done: state.letture || {}, open: function (id) { var e = Letture.byId(id); return !!e && readingWeek(e) <= (state.unlocked || 1); },
+        langs: otherLangs().map(function (l) {
+          var s = {}; try { s = JSON.parse(localStorage.getItem(Boot.LANGS[l.code].storage + ".save.v1") || "{}"); } catch (e) { s = {}; }
+          var T = (window.HILOS_TITULOS || {})[l.code] || {};
+          return { code: l.code, open: function (id) { return !!T[id] && T[id][1] <= (s.unlocked || 1) && !(s.letture || {})[id]; } };
+        }) };
+    },
+    title: function (code, id) {
+      var t = ((window.HILOS_TITULOS || {})[code] || {})[id] || [id, 0], L = Boot.LANGS[code];
+      return { title: t[0], sub: code === LG.code ? "semana " + t[1] : L.flag + " en " + L.name.toLowerCase() + " · semana " + t[1] };
+    },
+    open: function (code, id) {
+      if (code !== LG.code) return goLang(code, false, id);
+      view.ep = id; view.epFrom = "biblio"; showScreen("lettura");
+    }
+  });
   if (window.Debate) Debate.init({
     state: function () { return state; }, persist: persist, render: render, esc: esc, ui: function () { return UI; }, tts: function () { return LG.tts; },
     open: function (id) { view.ep = id; showScreen("debate"); }, back: function (id) { view.ep = id; showScreen("puntata"); },
@@ -9849,6 +9935,8 @@
         var auto = "";
         try { auto = sessionStorage.getItem("c1.auto") || ""; sessionStorage.removeItem("c1.auto"); } catch (e) { /* */ }
         if (auto === "review" && Drills.dueCount(course, state, itemMap) > 0) { renderHeader(); startRound("review"); loadExtrasSoon(); return; }
+        // a reading of the thread, from another language (hilo.js)
+        if (auto.indexOf("leer:") === 0 && Letture.byId(auto.slice(5))) { renderHeader(); view.ep = auto.slice(5); view.epFrom = "biblio"; view.tab = "leggi"; showScreen("lettura"); loadExtrasSoon(); return; }
         if (location.hash === "#pausa") { renderHeader(); startRound("pausa"); loadExtrasSoon(); return; }
         if (location.hash === "#micro") { renderHeader(); startRound("micro"); loadExtrasSoon(); return; }
         updateBadge();

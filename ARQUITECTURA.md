@@ -785,3 +785,29 @@ Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
   emparejaron unos 190 en los cuatro idiomas. Lo mide
   `tools/lib/test_exigencia.js`.
 
+
+## 4.3 · Usar el idioma para averiguar algo (diciembre de 2026)
+
+- **El expediente** (`docs/js/expediente.js`, datos en
+  `docs/lang/<código>/expediente_data.js`): cinco casos por idioma, con papeles
+  de época inventados sobre un hecho real. La pista está en la gramática: cada
+  papel deja en la libreta lo que el alumno entendió, bien o mal, y recién al
+  acusar la app dice si algo no cierra. Los papeles van sin colores
+  (`renderText` con `pista`): dirían el caso y el género. `state.casos`.
+- **Antes y después de leer** (`docs/js/hilo.js`): una pregunta para adivinar
+  (`antes_data.js`), que apunta a lo central del texto porque adivinar solo
+  ayuda a retener eso mismo; y al terminar, dos lecturas del mismo hilo, una
+  de otro idioma si se estudia (`docs/lang/hilos_data.js`; los títulos los saca
+  `node tools/lib/build_hilos.js`). `state.antes`.
+- **Lo propio de cada idioma** (`docs/js/finos.js`): el oído en la oración
+  (`oido_data.js`), «Suena bien, ¿pero se dice?» (`calcos_data.js`, italiano y
+  portugués) y las cadenas de casos (`cadena_data.js`, alemán y griego; las
+  dibuja `eligiendo.js`). Lo fallado vuelve en el repaso, y también lo de «La
+  misma frase» y los verbos, que antes no volvía.
+- **«Entender la gramática» en griego** (`docs/lang/el/lab_data.js`).
+- **La sesión alterna** (`alterna` y `aire` en `app.js`): después de dos cosas
+  iguales sigue otra (las palabras no esperan a las lecciones), y tras trece
+  pantallas ofrece un caso, la historia o una lectura.
+- **Palabras**: la mitad se pregunta adentro de su ejemplo y cada una se escribe
+  unos ejercicios después, no todas juntas al final.
+- Controles: `tools/lib/check_expediente.js` y `tools/lib/test_expediente.js`.
