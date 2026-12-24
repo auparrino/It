@@ -944,7 +944,7 @@
         return { cat: "articolo", slip: false,
           hint: same ? "Revisá el artículo antes de " + it(an) + "." : "Revisá el artículo.",
           explain: (itG ? it(g) + " es otra palabra" + (DATA.lex[g] ? " («" + DATA.lex[g] + "»)" : "") + ". "
-                        : realWord(g) ? it(g) + " es otra palabra. " : it(g) + " no es una palabra italiana. ") +
+                        : realWord(g) ? it(g) + " es otra palabra. " : seguroQueNo(g) ? it(g) + " no es una palabra italiana. " : "") +
             (anOk ? "El artículo de " + it(an) + " es " + it(e) + ": " + it(e + (e.slice(-1) === "'" ? "" : " ") + an) + "."
                   : "Acá va " + it(e) + ".") };
       }
@@ -1052,7 +1052,7 @@
       hint: "La palabra marcada no es la que va.",
       explain: "Acá va " + it(e) + (DATA.lex[e] ? " («" + DATA.lex[e] + "»)" : "") + ", no " + it(g) + (DATA.lex[g] ? " («" + DATA.lex[g] + "»)" : "") + "." };
     if (!isItalian(g)) return { cat: "lessico", slip: false,
-      hint: realWord(g) ? "La palabra marcada existe, pero no es la que va acá." : "La palabra marcada no existe en italiano. ¿Cómo se dice?",
+      hint: realWord(g) ? "La palabra marcada existe, pero no es la que va acá." : seguroQueNo(g) ? "La palabra marcada no existe en italiano. ¿Cómo se dice?" : "No conozco la palabra marcada. ¿Está bien escrita?",
       explain: notAWord(g, e) };
     return { cat: "lessico", slip: false,
       hint: "La palabra marcada no es la que va.",
@@ -1200,7 +1200,7 @@
     ["ogni|tutti tutte tutto tutta", "*ogni* = cada, va con singular (ogni giorno); *tutti* va con plural y artículo (tutti i giorni)."],
     ["vecchio vecchia vecchi vecchie|anziano anziana anziani anziane", "*anziano* = mayor, para personas y con respeto; *vecchio* = viejo."],
     ["fino|fine", "*fino a* = hasta; *la fine* = el final."],
-    ["tra fra|entro", "*tra* (o *fra*) = dentro de, en el futuro (tra due giorni); *entro* = antes de un plazo (entro venerdì)."],
+    ["tra fra|entro", "*tra* (o *fra*) = dentro de, en el futuro (tra due giorni); *entro* = a más tardar (entro venerdì: el viernes como máximo)."],
     ["esperienza esperienze|esperimento esperimenti", "*esperienza* = experiencia; *esperimento* = experimento."],
     ["gente|persone persona", "*la gente* es singular (la gente è gentile); *le persone* es plural."],
     ["bambino bambina bambini bambine|ragazzo ragazza ragazzi ragazze|figlio figlia figli figlie", "*bambino* = niño; *ragazzo* = chico, joven (y novio); *figlio* = hijo."],
@@ -1216,7 +1216,7 @@
     ["compleanno compleanni|anniversario anniversari", "*compleanno* = cumpleaños; *anniversario* = aniversario (de un casamiento, de un hecho)."],
     ["piano piani|pavimento pavimenti", "*piano* = piso de un edificio (y despacio); el piso que se pisa es *pavimento*."],
     ["perché|perciò", "*perché* = porque, por qué; *perciò* = por eso."],
-    ["ma|però", "«Pero» se dice *ma* o *però*; para «sino» (no esto sino aquello), solo *ma*: non è rosso ma blu."],
+    ["ma|però", "«Pero» se dice *ma* o *però*; para «sino» (no esto sino aquello), *ma*: non è rosso ma blu (por escrito, *bensì*)."],
     ["cosa cose|causa cause", "*cosa* = cosa, qué; *causa* = causa."],
     ["salute|saluto saluti", "*salute* = salud; *saluto* = saludo."],
   ];
@@ -1552,16 +1552,35 @@
   /* A word of the language even if the course does not teach it: the
      frequency lexicon (data/frequenza.json, loaded by the app as Freq)
      knows 17.000 lemmas.  Before saying «X is no Italian word», ask it. */
+  // What the lessons teach and no word list has: the forms of questo, mio,
+  // tutto, quanto…, the numbers, a verb with its pronouns (dammelo,
+  // chiamarti, svegliatevi), the gerund and -issimo.
+  var CERRADAS = /^((quest|quell|mi|tu|su|nostr|vostr|tutt|poc|molt|tant|tropp|quant|altr|stess|alcun|ciascun|nessun|cert|parecchi|divers|propri)([oaie]|he|hi)?|miei|tuoi|suoi|quei|quegli|quel|quali|quale|pochi|poche|parecchi|novant|ottant|settant|sessant|cinquant|quarant|trent|vent|sant|quell|quest|piova|piovano|piovesse|pioverà|pioverebbe|nevichi|nevicasse|nevicherà)$/;
+  var UNIDADES = /^(cento|duecento|trecento|quattrocento|cinquecento|seicento|settecento|ottocento|novecento)?(vent|trent|quarant|cinquant|sessant|settant|ottant|novant)[iao]?(uno|due|tré|tre|quattro|cinque|sei|sette|otto|nove)?$/;
+  function conPronombre(w) {
+    var m = /^(.{2,}?)(gliel[oaie]|gliene|[mtcvs]e(?:l[oaie]|ne)|mi|ti|si|ci|vi|lo|la|li|le|ne|gli)$/.exec(w);
+    if (!m) return false;
+    var b = m[1], d = b + (/[aei]r$/.test(b) ? "e" : "");
+    return isInfinitive(d) || /^.{2,}(ando|endo)$/.test(b) || /^(da|di|fa|va|sta)$/.test(b.replace(/[mtlnc]$/, "")) ||
+      verbForms(b).some(function (x) { return x.tense === "presente" || x.tense === "congiuntivo"; });
+  }
   function realWord(w) {
-    if (isItalian(w)) return true;
+    if (isItalian(w) || CERRADAS.test(w) || UNIDADES.test(w) || conPronombre(w)) return true;
+    var sup = /^(.{3,}?)h?issim[oaie]$/.exec(w);
+    if (sup && ["o", "e", "a"].some(function (x) { return DATA.adj[sup[1] + x] || DATA.lex[sup[1] + x]; })) return true;
+    var ger = /^(.{2,})(ando|endo)$/.exec(w);
+    if (ger && ["are", "ere", "ire"].some(function (x) { return isInfinitive(ger[1] + x); })) return true;
     var F = root.Freq;
     try { return !!(F && F.loaded && F.loaded() && F.info(w) && !ES_FUNC[deaccent(w)]); } catch (e) { return false; }
   }
+  // Sure that it is no Italian word: it is Spanish, or it cannot be one
+  // (ñ, j, k, a final consonant).  Any other unknown word may be a rare one.
+  function seguroQueNo(w) { return spanishish(w) || /[ñjkwxy]|[^aeiouàèéìòù'nlr]$/.test(w); }
   // «X no es una palabra italiana», or what to say when it is one.
   function notAWord(g, e) {
     return realWord(g)
       ? it(g) + " existe en italiano, pero acá no es la palabra que va. Acá va " + it(e) + (DATA.lex[e] ? " («" + DATA.lex[e] + "»)" : "") + "."
-      : it(g) + " no es una palabra italiana. Acá va " + it(e) + (DATA.lex[e] ? " («" + DATA.lex[e] + "»)" : "") + ".";
+      : (seguroQueNo(g) ? it(g) + " no es una palabra italiana. Acá va " : "No encuentro " + it(g) + " entre las palabras italianas que conozco: mirá cómo está escrita. Acá va ") + it(e) + (DATA.lex[e] ? " («" + DATA.lex[e] + "»)" : "") + ".";
   }
 
   function isItalian(w) {
@@ -2153,7 +2172,7 @@
         hint: "Sobra una palabra que en español sí se pone.",
         explain: "En italiano el objeto directo de persona no lleva «a»: conosco Giulia, ho visto mia madre, aspetto Marco." };
     }
-    if (ARTICLES[w] && POSSESSIVE.indexOf(next) >= 0 && FAMILY.indexOf(next2) >= 0) return { cat: "articolo_possessivo", slip: false,
+    if (ARTICLES[w] && POSSESSIVE.indexOf(next) >= 0 && next !== "loro" && FAMILY.indexOf(next2) >= 0 && !/^(mamma|papà)$/.test(next2)) return { cat: "articolo_possessivo", slip: false,
       hint: "Con este posesivo sobra algo.",
       explain: "Con familiares en singular el posesivo va sin artículo: *" + next + " " + next2 + "*. Pero sí va en plural o con diminutivo: *i miei genitori, la mia sorellina*." };
     if (SUBJECTS.indexOf(w) >= 0) return { cat: "soggetto", slip: true,
@@ -2168,7 +2187,7 @@
         : prevG === "in" && next
         ? "Con *in* muchos lugares y medios de transporte van sin artículo: in ufficio, in banca, in centro, in macchina, in treno (en español, «en la oficina», «en el auto»)."
         : /^(italiano|spagnolo|inglese|francese|tedesco|portoghese)$/.test(next) && verbForms(prevG).some(function (x) { return x.lemma === "parlare"; })
-        ? "Después de *parlare* el idioma va sin artículo: parlo italiano (hablo italiano)."
+        ? "Después de *parlare* y *studiare* el idioma puede ir sin artículo: parlo italiano (hablo italiano)."
         : prevG === "di" && /^(sera|mattina|notte|giorno|pomeriggio|domenica|lunedì|sabato)$/.test(next)
         ? "*di* + momento del día va sin artículo: di sera, di mattina, di notte (a la noche, a la mañana)."
         : /^(mio|mia|tuo|tua|suo|sua|nostro|nostra|vostro|vostra)$/.test(next) && FAMILY.indexOf(next2) >= 0
@@ -2281,6 +2300,9 @@
     if (ag.lemma === "avere" && reflBefore) return false;
     if (ag.lemma === "essere") {
       if (/r(mi|ti|si|ci|vi)$/.test(e[i + 2] || "") || /r(mi|ti|si|ci|vi)$/.test(g[i + 2] || "")) return false;
+      // ha voluto essere pagato; avrei voluto finire il lavoro (with its object)
+      if (inf === "essere") return false;
+      if (info && info.aux === "both" && !reflBefore && (ARTICLES[e[i + 3]] || DETERMINERS.test(e[i + 3] || "") || DATA.nouns[e[i + 3]] || /r(lo|la|li|le|ne)$/.test(e[i + 2] || ""))) return false;
       if (!(reflBefore || (info && (info.aux === "essere" || info.aux === "both" || info.refl)))) return false;
     }
     return true;
@@ -2418,6 +2440,12 @@
     if (/^\s*[A-ZÀ-Ý]/.test(String(target)) && !DATA.lex[first] && !verbForms(first).length &&
         CLOSED.indexOf(first) < 0) named.push(first);
     var isNoun = function (w) { return !!(w && (DATA.nouns[w] || DATA.nounsByPlural[w] || named.indexOf(w) >= 0)); };
+    // «Maria → è ___», «Dove ___ a finire le mie chiavi?»: the subject is in sight
+    if (around.length) {
+      var raw0 = stem.replace(/\([^)]*\)/g, " ").trim(), w0 = around[0];
+      if (/^[A-ZÀ-Ý][a-zà-ÿ]+/.test(raw0) && !DATA.lex[w0] && !verbForms(w0).length && CLOSED.indexOf(w0) < 0) return false;
+      if (around.some(function (w, i) { return i > 0 && (DATA.nouns[w] || DATA.nounsByPlural[w]) && (ARTICLES[around[i - 1]] || (POSSESSIVE.indexOf(around[i - 1]) >= 0 && ARTICLES[around[i - 2]])); }) && /^(sono|erano|è|era) /.test(e.join(" ")) && /[ei]$/.test(e[e.length - 1])) return false;
+    }
     var diff = 0;
     for (var i = 0; i < e.length; i++) {
       if (g[i] === e[i]) continue;
@@ -2503,7 +2531,9 @@
                  ["mandare", "inviare", "*inviare* y *mandare* son lo mismo («mandar»).", "enviar, mandar"],
                  ["mandare", "spedire", "*spedire* y *mandare* valen los dos («mandar», por correo)."],
                  ["continuare", "proseguire", "*proseguire* y *continuare* son lo mismo («seguir»)."],
-                 ["chiedere", "domandare", "*domandare* y *chiedere* son lo mismo («preguntar, pedir»)."]];
+                 ["chiedere", "domandare", "*domandare* y *chiedere* son lo mismo («preguntar, pedir»)."],
+                 ["sembrare", "parere", "*parere* y *sembrare* son lo mismo («parecer»): *mi pare*, *mi sembra*."],
+                 ["dimenticare", "scordare", "*scordare* y *dimenticare* son lo mismo («olvidar»); *scordare* es más de la charla."]];
   if (Conj) VERB_EQ.forEach(function (x) { try { Conj.register(x[1], { aux: "avere", es: x[3] || "" }); } catch (e) { /* */ } });
   function verbEq(lemma) {
     for (var i = 0; i < VERB_EQ.length; i++) if (VERB_EQ[i][1] === lemma) return VERB_EQ[i];
@@ -2528,7 +2558,10 @@
     if (!w) return null;
     if (AVERE.indexOf(w) >= 0 || ESSERE.indexOf(w) >= 0) return verbForms(w).filter(function (x) { return x.lemma === "avere" || x.lemma === "essere"; });
     // after a pronoun «dai», «la» are verbs or pronouns, not a preposition or an article
-    var afterClitic = i > 0 && (CLITICS.indexOf(t[i - 1]) >= 0 || COMBINED.indexOf(t[i - 1]) >= 0);
+    // (and so is what follows a subject: io abito, tu lavori, noi non andiamo)
+    var prevS = t[i - 1] === "non" ? t[i - 2] : t[i - 1];
+    var afterClitic = i > 0 && (t[i - 1] === "non" || CLITICS.indexOf(t[i - 1]) >= 0 || COMBINED.indexOf(t[i - 1]) >= 0 ||
+      (SUBJ_P[prevS] && !prepInfo(t[i - (t[i - 1] === "non" ? 3 : 2)] || "") && verbForms(w).some(function (x) { return SUBJ_P[prevS].indexOf(x.p) >= 0; })));
     if (!afterClitic && (DATA.nouns[w] || DATA.nounsByPlural[w] || ARTICLES[w] || prepInfo(w))) return null;
     // after an article or a preposition it is a noun (alle sei, il lavoro)
     if (!afterClitic && i > 0 && (ARTICLES[t[i - 1]] || prepInfo(t[i - 1]) || (POSSESSIVE.indexOf(t[i - 1]) >= 0 && t[i - 1] !== "loro") || DETERMINERS.test(t[i - 1]))) return null;
@@ -2563,6 +2596,50 @@
       if (w === "com'" || w === "dov'") { out.push(w === "com'" ? "come" : "dove"); marks.push({ k: "elision", from: w + next, to: (w === "com'" ? "come " : "dove ") + next }); continue; }
       if ((w === "questo" || w === "questa") && /^[aeiouàèéìòù]/.test(next)) { out.push("quest'"); marks.push({ k: "elision", from: w + " " + next, to: "quest'" + next }); continue; }
       if ((w === "quello" || w === "quella") && /^[aeiouàèéìòù]/.test(next)) { out.push("quell'"); marks.push({ k: "elision", from: w + " " + next, to: "quell'" + next }); continue; }
+      // qualche cosa = qualcosa; per piacere, per cortesia = per favore
+      if (w === "qualche" && next === "cosa" && !(ctx && ctx.gap)) {
+        out.push("qualcosa"); marks.push({ k: "syn", from: "qualche cosa", to: "qualcosa", note: "*qualche cosa* y *qualcosa* son lo mismo («algo»); *qualcosa* es lo más común." }); i++; continue;
+      }
+      if (/^(piacere|cortesia)$/.test(w) && prev === "per" && !(ctx && ctx.gap)) {
+        out.push("favore"); marks.push({ k: "syn", from: "per " + w, to: "per favore", note: it("per " + w) + " también vale («por favor»)." }); continue;
+      }
+      if (w === "denaro" && !(ctx && ctx.gap) && !ARTICLES[prev] && !(prepInfo(prev) || {}).art && !DETERMINERS.test(prev) && POSSESSIVE.indexOf(prev) < 0) {
+        out.push("soldi"); marks.push({ k: "syn", from: "denaro", to: "soldi", note: "*denaro* también vale («dinero»); en la charla, *soldi*." }); continue;
+      }
+      if (!(ctx && ctx.gap)) {
+        // ed ho = e ho, ad Anna = a Anna (before a vowel both are right)
+        if ((w === "ed" || w === "ad") && /^[aeiouàèéìòùh]/.test(next)) { out.push(w.charAt(0)); marks.push({ k: "elision", from: w + " " + next, to: w.charAt(0) + " " + next }); continue; }
+        // questa sera = stasera, questa mattina = stamattina
+        if (w === "questa" && /^(sera|mattina|notte)$/.test(next)) {
+          var sta = { sera: "stasera", mattina: "stamattina", notte: "stanotte" }[next];
+          out.push(sta); marks.push({ k: "syn", from: "questa " + next, to: sta, note: it("questa " + next) + " y " + it(sta) + " son lo mismo." }); i++; continue;
+        }
+        // dal momento che, visto che = dato che
+        if (w === "dal" && next === "momento" && t[i + 2] === "che") { out.push("dato"); marks.push({ k: "syn", from: "dal momento che", to: "dato che", note: "*dal momento che* también vale («ya que, dado que»)." }); i++; continue; }
+        // quel che, ciò che = quello che
+        if ((w === "quel" || w === "ciò") && next === "che") { out.push("quello"); marks.push({ k: "syn", from: w + " che", to: "quello che", note: it(w + " che") + " y *quello che* son lo mismo («lo que»)." }); continue; }
+        // non appena = appena
+        if (w === "non" && next === "appena") { marks.push({ k: "syn", from: "non appena", to: "appena", note: "*non appena* y *appena* son lo mismo («apenas»): ese *non* no niega nada." }); continue; }
+        // se fossi te = se fossi in te
+        if (/^(te|lei|lui|voi|loro)$/.test(w) && prev === "fossi" && out.indexOf("se") >= 0) { out.push("in", w); marks.push({ k: "syn", from: "fossi " + w, to: "fossi in " + w, note: it("se fossi " + w) + " también vale; lo más común es " + it("se fossi in " + w) + "." }); continue; }
+        // più o meno venti = circa venti
+        if (w === "più" && next === "o" && t[i + 2] === "meno" && t[i + 3]) { out.push("circa"); marks.push({ k: "syn", from: "più o meno", to: "circa", note: "*più o meno* y *circa* son lo mismo («más o menos»)." }); i += 2; continue; }
+        // in stazione = alla stazione
+        if (w === "in" && next === "stazione") { out.push("alla"); marks.push({ k: "syn", from: "in stazione", to: "alla stazione", note: "*in stazione* y *alla stazione* valen las dos." }); continue; }
+        // lo scorso anno = l'anno scorso, la prossima settimana = la settimana prossima
+        if (/^(scors|prossim)[oa]$/.test(w) && /^(anno|mese|settimana|estate|inverno|weekend|lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)$/.test(next) && /^(lo|la|il)$/.test(prev)) {
+          out.pop(); out.push(/^[aeiou]/.test(next) ? "l'" : w.slice(-1) === "a" ? "la" : "il", next, w);
+          marks.push({ k: "syn", from: prev + " " + w + " " + next, to: out.slice(-3).join(" ").replace(/' /g, "'"), note: it(prev + " " + w + " " + next) + " también vale: *scorso* y *prossimo* van delante o detrás." }); i++; continue;
+        }
+        if (w === "oppure") { out.push("o"); marks.push({ k: "syn", from: w, to: "o", note: "*oppure* y *o* son lo mismo («o»)." }); continue; }
+        if (/^ammalat[oaie]$/.test(w) && !out.slice(-3).some(function (x) { return /^(mi|ti|si|ci|vi)$/.test(x); })) { out.push(w.slice(2)); marks.push({ k: "syn", from: w, to: w.slice(2), note: it(w) + " y " + it(w.slice(2)) + " son lo mismo («enfermo»)." }); continue; }
+        // una volta finita la riunione = finita la riunione
+        if (w === "una" && next === "volta" && participleOf(t[i + 2] || "")) { marks.push({ k: "syn", from: "una volta " + t[i + 2], to: t[i + 2], note: it("una volta " + t[i + 2]) + " también vale («una vez…»)." }); i++; continue; }
+        // uscire da casa = uscire di casa
+        if (w === "da" && next === "casa" && /^(usc|esc)/.test(prev)) { out.push("di"); marks.push({ k: "syn", from: "da casa", to: "di casa", note: "*uscire di casa* y *uscire da casa* valen las dos." }); continue; }
+        // fare vedere = far vedere, avere finito = aver finito
+        if (/^(fare|avere|essere)$/.test(w) && next && (w === "fare" ? isInfinitive(next) : !!participleOf(next)) && w !== "essere") { out.push(w.slice(0, -1)); marks.push({ k: "syn", from: w + " " + next, to: w.slice(0, -1) + " " + next, note: null }); continue; }
+      }
       // in questo momento = adesso
       if (w === "in" && next === "questo" && t[i + 2] === "momento" && !(ctx && ctx.gap)) {
         out.push("adesso"); marks.push({ k: "syn", from: "in questo momento", to: "adesso",
@@ -2690,13 +2767,36 @@
     }
     return null;
   }
+  // The present or the future of a verb in its place: not «alle sei», «due
+  // anni fa», «entro», «libero», nor the auxiliary of a past (ha detto).
+  function tenseSpot(e, i) {
+    var w = e[i], p = e[i - 1] || "", f = finiteAt(e, i);
+    // «domani parto»: a noun too (il parto), but with no article it is the verb
+    if (!f && !prepInfo(w) && !ARTICLES[w] && (i === 0 || TIME_ANCHOR.test(p) || /^(ma|e|poi|allora|se|quando)$/.test(p))) f = verbForms(w).length ? verbForms(w) : null;
+    if (!f || /^(il|i|un|uno|una|un')$/.test(p) || prepInfo(p) || TIMEN.test(p) || /^(presto|entro|sopra|sotto|verso|fuori|poco|molto)$/.test(w)) return null;
+    if (DATA.adj[w] && !(p === "non" || CLITICS.indexOf(p) >= 0 || SUBJ_P[p])) return null;
+    return f;
+  }
+  // ha detto, sono già arrivato: a past, that quando / appena / finché turn
+  // into avrò detto and nothing else does
+  function pastAux(e, i) {
+    if (AVERE.indexOf(e[i]) < 0 && ESSERE.indexOf(e[i]) < 0) return false;
+    var k = i + 1;
+    while (/^(già|appena|mai|ancora|sempre|proprio)$/.test(e[k] || "")) k++;
+    return !!participleOf(e[k] || "") && !DATA.adj[e[k]];
+  }
   function futPres(g, e, ctx) {
     if (g.length !== e.length) return null;
     var diff = -1;
     for (var i = 0; i < g.length; i++) if (g[i] !== e[i]) { if (diff >= 0) return null; diff = i; }
     if (diff < 0 || !FUT_MARK.test(e.join(" "))) return null;
     if (/^(quando|appena|finché|se|che)$/.test(e[diff - 1] || "") || /(^| )(quando|appena|se)( |$)/.test(e.join(" "))) return null;
-    var fg = verbForms(g[diff]), fe = verbForms(e[diff]);
+    var fg = verbForms(g[diff]), fe = tenseSpot(e, diff) || [];
+    if (pastAux(e, diff)) return null;
+    // «Dice che Mario arriva domani»: domani is not of dice
+    var mk = e.findIndex(function (w, k) { return k !== diff && FUT_MARK.test(" " + e.slice(k, k + 2).join(" ") + " "); });
+    if (mk > diff && e.slice(diff + 1, mk).indexOf("che") >= 0) return null;
+    if (mk > 0 && /^(di|del|della)$/.test(e[mk - 1]) && mk > diff) return null;
     var pair = null;
     fg.forEach(function (a) { fe.forEach(function (b) {
       if (!pair && a.lemma === b.lemma && a.p === b.p && ((a.tense === "futuro" && b.tense === "presente") || (a.tense === "presente" && b.tense === "futuro"))) pair = [a, b];
@@ -2705,6 +2805,108 @@
     return pair[0].tense === "futuro"
       ? "El futuro (" + it(g[diff]) + ") también vale. Para un plan con fecha (domani, stasera) el italiano usa mucho el presente, como el español «mañana voy»: " + it(e[diff]) + "."
       : "El presente (" + it(g[diff]) + ") también vale para un plan con fecha, como el español «mañana voy». En el modelo, el futuro: " + it(e[diff]) + ".";
+  }
+  // «Quando arriverai, ti chiamerò» = «Quando arrivi, ti chiamo»: after
+  // quando, appena and se the lessons teach the future as the careful form
+  // and the present as the one of speech; after se both, always.
+  var ES_SUBJ = /\b(cuando|apenas|en cuanto|ni bien|hasta que)\b[^,.;]*\b(llegue|venga|pueda|termine|sepa|reciba|vuelva|este|sea|tenga|vaya|salga|diga|haga|quiera|vea|decida|lea|escriba|encuentre|cambie|compre|hable|acabe|llame|empiece|aprenda|conozca|necesite|despierte|cierre|abra|pase|haya)[ns]?\b/;
+  function futCuando(g, e, ctx) {
+    var s = " " + e.join(" ") + " ";
+    if (g.length !== e.length || !/ (quando|appena|se|finché) /.test(s) || / se ne /.test(s) || / come se | non se /.test(s) || / (so|sai|sa|sapere|chiedo|chiede|chiesto|chiese|domandato|chissà|dirmi|dimmi) se /.test(s)) return null;
+    var stem = ctx && ctx.stem ? ctx.stem : "";
+    if (g.join(" ") === tokens(stem).join(" ")) return null;   // «Trova l'errore»: the sentence as it was
+    // «se lo merita», «se la sono cavata»: that se is the pronoun
+    if (/ se (l'|lo|la|li|le) /.test(s) && e[0] !== "se" && e.filter(function (w, i) { return !!tenseSpot(e, i); }).length < 2) return null;
+    var toFut = null, toPres = null, n = 0, hasFut = false, si = / (si|ci si) /.test(s);
+    for (var i = 0; i < e.length; i++) {
+      var fe = tenseSpot(e, i) || [];
+      if (g[i] !== e[i] && pastAux(e, i) && (!/ (quando|appena|finché|dopo che) /.test(" " + e.slice(Math.max(0, i - 4), i).join(" ") + " ") ||
+          e.some(function (w) { return verbForms(w).some(function (x) { return x.tense === "imperfetto" && (AVERE.indexOf(w) >= 0 || ESSERE.indexOf(w) >= 0); }); }))) return null;
+      if (fe.length && fe.every(function (x) { return x.tense === "futuro"; })) hasFut = true;
+      if (g[i] === e[i]) continue;
+      var fg = verbForms(g[i]), pair = null;
+      fg.forEach(function (a) { fe.forEach(function (b) {
+        if (!pair && a.lemma === b.lemma && a.p === b.p && ((a.tense === "futuro" && b.tense === "presente") || (a.tense === "presente" && b.tense === "futuro"))) pair = [a, b];
+      }); });
+      if (!pair) return null;
+      n++;
+      if (pair[0].tense === "futuro") {
+        // «Se vuoi, dormi qui»: there the second verb is an order
+        if ((pair[0].p === 1 || pair[0].p === 4) && !/^(quando|appena|se|finché|non|mi|ti|ci|vi|lo|la|li|le|gli|ne)$/.test(e[i - 1] || "")) return null;
+        toFut = [g[i], e[i]];
+      } else toPres = [g[i], e[i]];
+    }
+    if (!n || n > 2 || si) return null;
+    if (!hasFut && !/ se /.test(s) && !ES_SUBJ.test(deaccent(stem.toLowerCase()))) return null;   // a habit (quando torno a casa, mangio)
+    return toPres ? "Al hablar también vale el presente (" + it(toPres[0]) + "); lo cuidado, y lo que pide un examen, es el futuro: " + it(toPres[1]) + "."
+      : "El futuro (" + it(toFut[0]) + ") también vale: se habla de algo que va a pasar. En el modelo, el presente, más de la charla: " + it(toFut[1]) + ".";
+  }
+  // «la mia mamma» = «mia mamma»: with mamma, papà and babbo the article is
+  // optional (week 17); with madre and padre it never goes.
+  function mammaArt(g, e) {
+    var norm = function (t) {
+      var out = [], hay = false;
+      for (var i = 0; i < t.length; i++) {
+        var pi = prepInfo(t[i]), posM = POSSESSIVE.indexOf(t[i + 1] || "") >= 0 && t[i + 1] !== "loro" && /^(mamma|papà|babbo)$/.test(t[i + 2] || "");
+        if (posM && ARTICLES[t[i]]) { hay = true; continue; }
+        if (posM && pi && pi.art) { hay = true; out.push(pi.base); continue; }
+        out.push(/^(mamma|madre)$/.test(t[i]) ? "mamma" : /^(papà|babbo|padre)$/.test(t[i]) ? "papà" : t[i]);
+      }
+      return { t: out, hay: hay };
+    };
+    var a = norm(g), b = norm(e);
+    if (a.hay === b.hay || !same(a.t, b.t)) return null;
+    return "Con *mamma* y *papà* valen las dos: *mia mamma* y *la mia mamma*. Con *madre* y *padre*, siempre sin artículo.";
+  }
+  // parlo italiano = parlo l'italiano, studio (lo) spagnolo (week 3: both are right)
+  function lingua(g, e) {
+    var LING = /^(italiano|spagnolo|inglese|francese|tedesco|portoghese|greco|latino|russo|cinese|arabo|giapponese)$/, hay = "";
+    var norm = function (t) {
+      return t.filter(function (w, i) {
+        var sin = ARTICLES[w] && LING.test(t[i + 1] || "") && t.slice(Math.max(0, i - 2), i).some(function (v) {
+          return verbForms(v).some(function (x) { return /^(parlare|studiare|imparare|sapere|capire)$/.test(x.lemma); }) || /^(parlare|studiare|imparare|sapere|capire|parlato|studiato|imparato|studiando|imparando)$/.test(v); });
+        if (sin) hay = w + (w.slice(-1) === "'" ? "" : " ") + t[i + 1];
+        return !sin;
+      });
+    };
+    var a = norm(g), b = norm(e);
+    return hay && same(a, b) ? "Con *parlare* y *studiare* el artículo del idioma puede ir o faltar: " + it(hay) + " o " + it(hay.replace(/^(l'|il |lo )/, "")) + "." : null;
+  }
+  // «te llamo»: ti chiamo (direct) = ti telefono (with a); lo chiamo = gli telefono
+  function telefona(g, e, ctx) {
+    if (g.length !== e.length || !/llam/i.test((ctx || {}).stem || "")) return null;
+    var CL = { lo: "gli", la: "le", li: "gli" }, PER = { mi: 0, ti: 1, ci: 3, vi: 4 }, hay = null;
+    var lem = function (w) {
+      var p = /^(chiamar|telefonar)(mi|ti|ci|vi)$/.exec(w);
+      if (p) return { l: p[1] + "e", f: "inf" + p[2] };
+      var v = verbForms(w).filter(function (x) { return /^(chiamare|telefonare)$/.test(x.lemma); })[0];
+      if (v) return { l: v.lemma, f: v.tense + v.p, p: v.p };
+      return /^(chiamat|telefonat)[oaie]$/.test(w) ? { l: /^c/.test(w) ? "chiamare" : "telefonare", f: "pp" } : null;
+    };
+    for (var i = 0; i < g.length; i++) {
+      if (g[i] === e[i]) continue;
+      if (CL[g[i]] === e[i] || CL[e[i]] === g[i]) continue;
+      var a = lem(g[i]), b = lem(e[i]);
+      if (!a || !b || a.l === b.l || a.f !== b.f) return null;
+      var cl = [g[i - 1], g[i - 2]].filter(function (x) { return PER[x] != null || /^(lo|la|li|gli|le|l')$/.test(x || ""); })[0];
+      if (!/^inf/.test(a.f) && (!cl || PER[cl] === a.p)) return null;
+      if (/^(lo|la|li|l')$/.test(cl || "") && a.l === "telefonare") return null;
+      if (/^(gli|le)$/.test(cl || "") && a.l === "chiamare") return null;
+      hay = 1;
+    }
+    return hay ? "*chiamare* y *telefonare* valen las dos para el teléfono: *chiamare* va directo (*lo chiamo*); *telefonare*, con *a* (*gli telefono*)." : null;
+  }
+  // t'ho visto, m'ha detto, d'aiuto: elisions of speech and of books
+  function elided(g, e) {
+    var ch = null;
+    if (g.length !== e.length) return null;
+    var FULL = { "t'": "ti", "m'": "mi", "v'": "vi", "d'": "di" };
+    for (var i = 0; i < g.length; i++) {
+      if (g[i] === e[i]) continue;
+      if (FULL[g[i]] !== e[i] || !/^[aeiouàèéìòùh]/.test(e[i + 1] || "")) return null;
+      ch = [g[i] + g[i + 1], e[i] + " " + e[i + 1]];
+    }
+    return ch ? it(ch[0]) + " también existe, sobre todo en la charla y en los libros; lo más común es " + it(ch[1]) + "." : null;
   }
   function imperfFutPast(g, e) {
     if (g.length !== e.length - 1) return null;
@@ -2760,8 +2962,269 @@
     var i0 = diffs[0];
     return it(g[i0]) + " también vale («" + String(DATA.lex[g[i0]]).split(/[\/,;]/)[0].trim() + "»); en el modelo: " + it(e[i0]) + ".";
   }
-  var STRUCT = [["orden", "aceptable", timeMoved], ["posesivo", "aceptable", possAfter], ["a_me", "aceptable", aTonic],
-                ["di_inf", "aceptable", diInf], ["futuro", "aceptable", futPres], ["condizionale", "poco_natural", imperfFutPast],
+  /* Más maneras buenas de decir lo mismo, que las lecciones enseñan o que un
+     italiano dice todos los días. */
+  var NUMW = /^(un|un'|una|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|tredici|quattordici|quindici|sedici|diciassette|diciotto|diciannove|(vent|trent|quarant|cinquant|sessant|settant|ottant|novant)[a-zé]+|cento[a-z]*|mille[a-zé]*|poco|poche|pochi|qualche|alcuni|alcune|molti|molte|tanti|tante)$/;
+  var TIMEN = /^(anno|anni|mese|mesi|settimana|settimane|giorno|giorni|ora|ore|minuto|minuti)$/;
+  // A piece of the sentence that can move: when (alle otto, da tre anni, tre
+  // anni fa, tutto il pomeriggio, nel 1807), and only that.
+  function movable(t) {
+    if (timeBlock(t)) return true;
+    var s = t.join(" "), n = t.length;
+    if (n > 5) return false;
+    if (/^(alle|dalle|verso le|dopo le|all'|a) /.test(s) && (NUMW.test(t[1]) || NUMW.test(t[2] || "") || /^(mezzogiorno|mezzanotte)$/.test(t[1])) &&
+        t.slice(1).every(function (w) { return NUMW.test(w) || /^(le|e|un|quarto|mezza|mezzo|meno|di|del|della|sera|mattina|mattino|pomeriggio|notte|mezzogiorno|mezzanotte)$/.test(w); }) && !/^(e|di|del|della|un|le|meno)$/.test(t[n - 1])) return true;
+    if (n === 3 && /^(da|per|tra|fra|dopo|in)$/.test(t[0]) && NUMW.test(t[1]) && TIMEN.test(t[2])) return true;
+    if (n === 3 && t[2] === "fa" && NUMW.test(t[0]) && TIMEN.test(t[1])) return true;
+    if (n === 2 && t[0] === "nel" && /^mille/.test(t[1])) return true;
+    if (/^(per )?tutt[oa] (il|la) (giorno|pomeriggio|mattino|weekend|settimana|mattina|sera|notte|estate)$/.test(s)) return true;
+    return /^(di solito|di nuovo|anche io|una volta|da bambino|da piccolo|da dicembre)$/.test(s);
+  }
+  // Between these two words nothing can go in.
+  function pegado(a, b) {
+    if (!a || !b) return false;
+    if (ARTICLES[a] || prepInfo(a) || CLITICS.indexOf(a) >= 0 || COMBINED.indexOf(a) >= 0 || POSSESSIVE.indexOf(a) >= 0 || DETERMINERS.test(a) ||
+        /^(non|molto|più|meno|che|e|o|né|quando|se|di|cui|anche|così|tanto|troppo|ogni|entro|verso|dopo|durante|fino|tra|fra|per|senza|circa|niente|nessun|nessuna)$/.test(a)) return true;
+    if ((AVERE.indexOf(a) >= 0 || ESSERE.indexOf(a) >= 0 || /^(sto|stai|sta|stiamo|state|stanno|stavo|stavi|stava)$/.test(a)) && (participleOf(b) || /(ando|endo)$/.test(b) || b === "stato" || b === "stata" || b === "stati" || b === "state")) return true;
+    if (/^(aver|avere|esser|essere)(lo|la|li|le|ne|mi|ti|ci|vi|si|gli)?$/.test(a) && participleOf(b)) return true;
+    if (NUMW.test(a) && (DATA.nouns[b] || DATA.nounsByPlural[b] || TIMEN.test(b) || /^volt[ae]$/.test(b))) return true;
+    return (DATA.nouns[a] || DATA.nounsByPlural[a]) && DATA.adj[b] ? true : false;
+  }
+  function moved(g, e, ctx) {
+    if (g.length !== e.length || g.slice().sort().join(" ") !== e.slice().sort().join(" ")) return null;
+    for (var i = 0; i < e.length; i++) for (var n = 1; n <= 5 && i + n <= e.length && n < e.length; n++) {
+      var b = e.slice(i, i + n);
+      if (!movable(b)) continue;
+      if (b.length === 1 && /^(tanto|spesso|adesso|mattina)$/.test(b[0])) continue;
+      // the whole expression or nothing: «ieri sera», «l'anno scorso», «alle otto di sera»
+      if ((e[i - 1] && movable([e[i - 1]].concat(b))) || (e[i + n] && movable(b.concat(e[i + n]))) || (i > 1 && movable(e.slice(i - 2, i + n))) || (e[i + n + 1] && movable(e.slice(i, i + n + 2)))) continue;
+      // («lunedì prossimo»: the whole piece moves, not half of it)
+      if (pegado(e[i - 1], b[0]) && !/^(e|non|che|quando|se)$/.test(e[i - 1]) ) continue;
+      var rest = e.slice(0, i).concat(e.slice(i + n));
+      for (var p = 0; p <= rest.length; p++) {
+        if (p === i || !same(g, rest.slice(0, p).concat(b, rest.slice(p)))) continue;
+        // «li vedo domani e gli racconto»: domani does not cross to the other clause
+        if (rest.slice(Math.min(i, p), Math.max(i, p)).some(function (w) { return /^(e|ma|o|che|quando|perché|mentre|se)$/.test(w); })) return null;
+        if (!/^(e|ma|o|che|quando|perché|mentre|se)$/.test(rest[p - 1] || "") && (pegado(rest[p - 1], rest[p]) || pegado(rest[p - 1], b[0]))) return null;
+        if (b.join(" ") === "anche io") return "*Anch'io* va adelante o después del verbo (*voglio venire anch'io*). En el modelo: " + it(String((ctx || {}).target || e.join(" ")).replace(/[.!]$/, "")) + ".";
+        return it(b.join(" ").replace(/' /g, "'")) + " también puede ir ahí: el italiano mueve bastante las expresiones de tiempo. En el modelo: " + it(String((ctx || {}).target || e.join(" ")).replace(/[.!]$/, "")) + ".";
+      }
+    }
+    return null;
+  }
+  // «Quando arrivo, ti chiamo» = «Ti chiamo quando arrivo»
+  var CONJ_INI = /^(quando|mentre|se|appena|benché|sebbene|nonostante|poiché|finché|visto|dato|prima|dopo|anche|siccome|perché)$/;
+  function clauseMoved(g, e) {
+    if (g.length !== e.length || e.length < 4 || g.slice().sort().join(" ") !== e.slice().sort().join(" ")) return null;
+    var starts = function (t, k) {
+      var w = t[k];
+      if (!CONJ_INI.test(w)) return false;
+      if (w === "visto" || w === "dato") return t[k + 1] === "che";
+      if (w === "prima") return t[k + 1] === "di" || t[k + 1] === "che";
+      if (w === "dopo") return t[k + 1] === "che" || /^(avere|aver|essere|esser)$/.test(t[k + 1] || "");
+      if (w === "anche") return t[k + 1] === "se";
+      return true;
+    };
+    // «Martedì, mentre…»: the day stays in front
+    if (g[0] === e[0] && timeBlock([e[0]])) return clauseMoved(g.slice(1), e.slice(1));
+    for (var k = 2; k < e.length - 1; k++) {
+      if (!same(g, e.slice(k).concat(e.slice(0, k)))) continue;
+      var conj = starts(e, 0) ? e[0] : starts(e, k) ? e[k] : null;
+      if (!conj) return null;
+      var toFront = !starts(e, 0), main = toFront ? e.slice(0, k) : e.slice(k), sub = toFront ? e.slice(k) : e.slice(0, k);
+      if ((conj === "perché" && toFront) || (conj === "siccome" && !toFront)) return null;
+      if (/^(so|sai|sa|sappiamo|dimmi|chiedo|chiede|chiedermi|chissà|ricordo|chiesto|domandato|capisco|vediamo)$/.test(main[main.length - 1])) return null;
+      var hasV = function (t) { return t.some(function (w, i) { return !!finiteAt(t, i) || /[aei]r(mi|ti|si|ci|vi|lo|la|li|le|ne|e)?$/.test(w); }); };
+      if (!hasV(main) || sub.length < 2 || pegado(main[main.length - 1], sub[0]) || CONJ_INI.test(main[0])) return null;
+      return "Las dos partes se pueden dar vuelta: la de " + it(conj === "anche" ? "anche se" : /^(visto|dato)$/.test(conj) ? conj + " che" : conj) + " va adelante o atrás.";
+    }
+    return null;
+  }
+  // «I tuoi amici sono arrivati» = «Sono arrivati i tuoi amici»; «I ragazzi dove vanno?» = «Dove vanno i ragazzi?»
+  function subjectMoved(g, e, ctx) {
+    if (g.length !== e.length || g.slice().sort().join(" ") !== e.slice().sort().join(" ") || /verbo delante|en foco|orden/i.test((ctx || {}).prompt || "")) return null;
+    var np = function (t) {
+      var last = t[t.length - 1];
+      if (t.length === 1) return (ctx.names || []).indexOf(last) >= 0;
+      return t.length <= 4 && !!ARTICLES[t[0]] && !!(DATA.nouns[last] || DATA.nounsByPlural[last] || /^(treno|gatto)$/.test(last)) &&
+        t.slice(1, -1).every(function (w) { return POSSESSIVE.indexOf(w) >= 0 || DATA.adj[w] || NUMW.test(w); });
+    };
+    var unacc = function (t) {
+      var v = verbFrom(t, 0);
+      if (!v) return false;
+      var pp = participleOf(t[v.i + 1] || ""), lem = v.f.map(function (x) { return x.lemma; });
+      return !!pp && ESSERE.indexOf(t[v.i]) >= 0 ? /^(arrivare|partire|venire|tornare|nascere|morire|uscire|entrare|finire|cominciare|succedere|cadere|restare|rimanere|piacere)$/.test(pp)
+        : lem.some(function (l) { return /^(arrivare|partire|venire|tornare|piacere|mancare|succedere|cominciare|finire|bastare|servire|dispiacere|interessare)$/.test(l); });
+    };
+    // «A Marco non piace il mare» = «Il mare non piace a Marco» (all the ways round)
+    var aX = function (t) {
+      for (var i = 0; i < t.length - 1; i++) {
+        var pi = prepInfo(t[i]);
+        if (!pi || pi.base !== "a") continue;
+        var n = (ctx.names || []).indexOf(t[i + 1]) >= 0 ? 2 : pi.art && DATA.nouns[t[i + 1]] ? 2 : POSSESSIVE.indexOf(t[i + 1]) >= 0 && DATA.nouns[t[i + 2]] ? 3 : 0;
+        if (!n) continue;
+        var rest = t.slice(0, i).concat(t.slice(i + n)), v = -1;
+        rest.forEach(function (w, k) { if (v < 0 && verbForms(w).some(function (x) { return /^(piacere|mancare|interessare|servire|bastare)$/.test(x.lemma); })) v = k; });
+        if (v < 0) return null;
+        var no = rest[v - 1] === "non", s1 = rest.slice(0, no ? v - 1 : v), s2 = rest.slice(v + 1);
+        return s1.length && s2.length ? null : [t.slice(i, i + n).join(" "), (no ? "non " : "") + rest[v], s1.concat(s2).join(" ")].join("|");
+      }
+      return null;
+    };
+    var ag = aX(g);
+    if (ag && ag === aX(e)) return "Con *piacere* el orden es libre: *a Marco il mare non piace*, *il mare non piace a Marco*.";
+    for (var k = 1; k <= 4 && k < e.length; k++) {
+      var a = null, r = null;
+      if (np(e.slice(0, k)) && same(g, e.slice(k).concat(e.slice(0, k)))) { a = e.slice(0, k); r = e.slice(k); }
+      else if (same(g, e.slice(-k).concat(e.slice(0, -k)))) { a = e.slice(-k); r = e.slice(0, -k); }
+      if (!a || !np(a)) continue;
+      var piacA = r.slice(0);
+      if (piacA[0] === "a" && piacA.length > 2) piacA = piacA.slice(ARTICLES[piacA[1]] ? 3 : 2);
+      if (/^(dove|quando|come|che|perché|quanto)$/.test(r[0]) || unacc(piacA) || unacc(r)) return "El sujeto puede ir adelante o atrás: atrás, cuando es la noticia. En el modelo: " + it(String(ctx.target || e.join(" ")).replace(/[.!]$/, "")) + ".";
+    }
+    return null;
+  }
+  // «ogni sabato» = «tutti i sabati»
+  function everyDay(g, e) {
+    var norm = function (t) {
+      var out = [], hay = null;
+      for (var i = 0; i < t.length; i++) {
+        var art = t[i + 1], n = t[i + 2];
+        if (/^tutt[ie]$/.test(t[i]) && /^(i|gli|le)$/.test(art || "") && n && (DATA.nounsByPlural[n] || /^(lunedì|martedì|mercoledì|giovedì|venerdì)$/.test(n)) && (TIME_ANCHOR.test(n) || /^(sabati|domeniche|sere|mattine|notti|mesi|settimane|estati|pomeriggi)$/.test(n))) {
+          out.push("ogni", (DATA.nounsByPlural[n] || { s: n }).s); hay = "tutti"; i += 2; continue;
+        }
+        if (t[i] === "ogni") hay = "ogni";
+        out.push(t[i]);
+      }
+      return { t: out, hay: hay };
+    };
+    var a = norm(g), b = norm(e);
+    return a.hay && b.hay && a.hay !== b.hay && same(a.t, b.t) ? "*Ogni* + singular y *tutti i / tutte le* + plural son lo mismo: *ogni giorno*, *tutti i giorni*." : null;
+  }
+  // «Sono tre anni che studio» = «Studio da tre anni»
+  function yearsThat(g, e) {
+    var norm = function (t) {
+      if (/^(sono|è)$/.test(t[0]) && NUMW.test(t[1] || "") && TIMEN.test(t[2] || "") && t[3] === "che") return t.slice(4).concat(["da", t[1], t[2]]);
+      for (var i = 0; i < t.length - 2; i++) if (t[i] === "da" && NUMW.test(t[i + 1]) && TIMEN.test(t[i + 2])) return t.slice(0, i).concat(t.slice(i + 3), t.slice(i, i + 3));
+      return null;
+    };
+    var a = norm(g), b = norm(e);
+    return a && b && same(a, b) && (g[3] === "che") !== (e[3] === "che") ? "También vale *sono tre anni che studio*: es lo mismo que *studio da tre anni*." : null;
+  }
+  // «a casa di Giulia» = «da Giulia»; «a casa mia» = «da me»
+  function atHome(g, e, ctx) {
+    var ME = { mia: "me", tua: "te", sua: "lui", nostra: "noi", vostra: "voi" };
+    var norm = function (t) {
+      var out = [], hay = false;
+      for (var i = 0; i < t.length; i++) {
+        if (t[i] === "a" && t[i + 1] === "casa") {
+          var pi = prepInfo(t[i + 2] || "");
+          if (pi && pi.base === "di" && t[i + 3]) { out.push(pi.art ? contract("da", pi.art) : "da"); hay = true; i += 2; continue; }
+          if (ME[t[i + 2]]) { out.push("da", ME[t[i + 2]]); hay = true; i += 2; continue; }
+        }
+        out.push(t[i]);
+      }
+      return { t: out, hay: hay };
+    };
+    var a = norm(g), b = norm(e);
+    return a.hay !== b.hay && same(a.t, b.t) ? "Las dos valen: *da* + persona (*da Giulia*, *da me*) y *a casa di…* (*a casa di Giulia*, *a casa mia*). *Da* es lo más corto y lo más común." : null;
+  }
+  // «Vado da Giulia per studiare» = «… a studiare»
+  function goFor(g, e) {
+    if (g.length !== e.length) return null;
+    var at = -1;
+    for (var i = 0; i < g.length; i++) if (g[i] !== e[i]) { if (at >= 0) return null; at = i; }
+    if (at < 2 || !((g[at] === "per" && e[at] === "a") || (g[at] === "a" && e[at] === "per")) || !isInfinitive(/r$/.test(e[at + 1] || "") ? e[at + 1] + "e" : String(e[at + 1] || "").replace(/(r)(lo|la|li|le|mi|ti|ci|vi|ne|gli)$/, "re"))) return null;
+    if (!e.slice(0, at).some(function (w) { return /^(andare|venire|tornare|passare)$/.test(participleOf(w) || "") || verbForms(w).some(function (x) { return /^(andare|venire|tornare|passare)$/.test(x.lemma); }); })) return null;
+    if (/^(vado|vai|va|andiamo|andate|vanno|vengo|vieni|viene|venite|vengono|andato|andata|andati|andate|venuto|venuta)$/.test(e[at - 1])) return null;
+    return "Con un verbo de movimiento valen las dos: *a* + infinitivo es lo más común; *per* + infinitivo subraya el para qué.";
+  }
+  // «Credo sia malato» = «Credo che sia malato» (careful Italian drops che before a congiuntivo)
+  function noChe(g, e) {
+    var s = g.length < e.length ? g : e, l = g.length < e.length ? e : g;
+    if (l.length !== s.length + 1) return null;
+    for (var i = 1; i < l.length; i++) {
+      if (s[i] === l[i]) continue;
+      if (l[i] !== "che" || !same(s.slice(i), l.slice(i + 1))) return null;
+      var pr = s[i - 1], isV = verbForms(pr).some(function (x) { return /^(credere|pensare|sperare|sembrare|parere|immaginare|temere)$/.test(x.lemma); });
+      var v = verbFrom(s, i) || verbFrom(s, i + 1);
+      if (!isV || !v || !v.f.some(function (x) { return /cong/i.test(x.tense); }) ) return null;
+      return "Después de *credere, pensare, sperare*, si sigue un congiuntivo, el *che* se puede callar (*credo sia malato*): suena cuidado. Lo más común es decirlo, y con indicativo no se calla nunca.";
+    }
+    return null;
+  }
+  // «come fosse» = «come se fosse»
+  function asIf(g, e) {
+    var norm = function (t) { return t.filter(function (w, i) { return !(w === "se" && t[i - 1] === "come"); }); };
+    if (g.length === e.length || !same(norm(g), norm(e))) return null;
+    var i = norm(e).indexOf("come"), v = verbFrom(norm(e), i + 1);
+    return v && v.f.some(function (x) { return x.tense === "congImperfetto"; }) ? "*Come se fosse* es lo de todos los días; *come fosse*, sin *se*, también vale y suena más escrito." : null;
+  }
+  // «Lo sapevo che…» = «Sapevo che…»
+  function knewIt(g, e) {
+    var a = g[0] === "lo" ? g.slice(1) : g, b = e[0] === "lo" ? e.slice(1) : e;
+    if (g.length === e.length || !same(a, b) || a[1] !== "che" || !verbForms(a[0]).some(function (x) { return x.lemma === "sapere"; })) return null;
+    return "*Lo sapevo che…* también se dice, sobre todo en la charla: el *lo* adelanta lo que viene.";
+  }
+  // «Nessuno dormì» = «Non dormì nessuno»
+  function nobody(g, e) {
+    var norm = function (t) {
+      for (var i = 0; i < t.length; i++) {
+        if (!/^(nessuno|niente|nulla)$/.test(t[i])) continue;
+        var pre = t.slice(0, i), k = pre.lastIndexOf("non");
+        if (k < 0) { var v = verbFrom(t, i + 1); return v && !/^(altro|di)$/.test(t[i + 1]) ? { t: t.slice(0, i).concat("non", t.slice(i + 1)), w: t[i], pre: true } : null; }
+        var f = verbFrom(t, k + 1), end = f ? (participleOf(t[f.i + 1] || "") ? f.i + 2 : f.i + 1) : -1;
+        return end === i ? { t: t.slice(0, i).concat(t.slice(i + 1)), w: t[i], pre: false } : null;
+      }
+      return null;
+    };
+    var a = norm(g), b = norm(e);
+    return a && b && a.pre !== b.pre && a.w === b.w && same(a.t, b.t) ? "*Nessuno* y *niente* van delante del verbo sin *non* (*nessuno dormì*) o detrás, con *non* (*non dormì nessuno*)." : null;
+  }
+  // «Dijo que…»: ha detto che = disse che
+  function disse(g, e) {
+    var PR = { disse: "ha detto", dissero: "hanno detto" }, hay = null;
+    var norm = function (t) {
+      var out = [];
+      for (var i = 0; i < t.length; i++) {
+        if (PR[t[i]] && /^(che|di)$/.test(t[i + 1] || "")) { out = out.concat(PR[t[i]].split(" ")); hay = [t[i], PR[t[i]]]; } else out.push(t[i]);
+      }
+      return out;
+    };
+    if (g.length === e.length) return null;
+    return same(norm(g), norm(e)) && hay ? it(hay[0]) + " y " + it(hay[1]) + " valen las dos: " + it(hay[0]) + " es de los relatos; " + it(hay[1]) + ", de la charla." : null;
+  }
+  // «L'ho visto uscire» = «L'ho visto che usciva»
+  function sawHim(g, e) {
+    var s = g.length < e.length ? g : e, l = g.length < e.length ? e : g;
+    if (l.length !== s.length + 1) return null;
+    for (var i = 1; i < s.length; i++) {
+      if (s[i] === l[i]) continue;
+      if (l[i] !== "che" || !same(s.slice(i + 1), l.slice(i + 2)) || !s.slice(0, i).some(function (w) { return /^(vedere|sentire|guardare|ascoltare)$/.test(participleOf(w) || "") || verbForms(w).some(function (x) { return /^(vedere|sentire)$/.test(x.lemma); }); })) return null;
+      return verbForms(l[i + 1]).some(function (x) { return x.lemma === s[i] && /^(imperfetto|presente)$/.test(x.tense) && (x.p === 2 || x.p === 5); })
+        ? "Después de *vedere* y *sentire* valen las dos: el infinitivo (*l'ho visto uscire*) y *che* + verbo (*l'ho visto che usciva*)." : null;
+    }
+    return null;
+  }
+  // «viene mangiato» = «è mangiato»: the passive of the simple tenses
+  function passive(g, e, ctx) {
+    if (g.length !== e.length || /essere|venire|andare|proceso|estado|resultado/i.test((ctx || {}).prompt || "")) return null;
+    var hay = null;
+    for (var i = 0; i < g.length; i++) {
+      if (g[i] === e[i]) continue;
+      var a = verbForms(g[i]), b = verbForms(e[i]), pp = participleOf(e[i + 1] || "");
+      if (hay || !pp || !a.some(function (x) { return b.some(function (y) {
+        return x.p === y.p && x.tense === y.tense && ((x.lemma === "essere" && y.lemma === "venire") || (x.lemma === "venire" && y.lemma === "essere")); }); })) return null;
+      if (!DATA.lex[pp] || /^(andare|venire|partire|arrivare|tornare|uscire|nascere|morire|restare|rimanere|chiudere|aprire)$/.test(pp)) return null;
+      hay = [g[i] + " " + g[i + 1], e[i] + " " + e[i + 1]];
+    }
+    return hay ? "La pasiva se arma con *essere* o, en los tiempos simples, con *venire* (*la città viene inquinata*). En el modelo: " + it(hay[1]) + "." : null;
+  }
+  var STRUCT = [["orden", "aceptable", timeMoved], ["orden", "aceptable", moved], ["orden", "aceptable", clauseMoved], ["orden", "aceptable", subjectMoved],
+                ["glosa", "aceptable", everyDay], ["glosa", "aceptable", yearsThat], ["glosa", "aceptable", atHome], ["glosa", "aceptable", goFor], ["glosa", "aceptable", noChe],
+                ["glosa", "aceptable", asIf], ["glosa", "aceptable", knewIt], ["orden", "aceptable", nobody], ["glosa", "aceptable", sawHim], ["futuro", "aceptable", disse], ["glosa", "aceptable", passive], ["posesivo", "aceptable", possAfter], ["a_me", "aceptable", aTonic],
+                ["di_inf", "aceptable", diInf], ["futuro", "aceptable", futPres], ["futuro", "aceptable", futCuando], ["mamma", "aceptable", mammaArt], ["glosa", "aceptable", telefona], ["lingua", "aceptable", lingua],
+                ["elision", "aceptable", elided], ["condizionale", "poco_natural", imperfFutPast],
                 ["glosa", "aceptable", glossed]];
 
   // The note for what was normalised on one side and not on the other.
@@ -2796,6 +3259,8 @@
     var lessS = de.gone.filter(function (w) { return dg.gone.indexOf(w) < 0 && G.t.indexOf(w) < 0; });
     // one pronoun for another (lei / lui) is not «the verb already says it»
     if (extraS.length && lessS.length) return null;
+    // «Trova l'errore»: the sentence as it was is never right
+    if (ctx && ctx.stem && g.join(" ") === tokens(ctx.stem).join(" ")) return null;
     var gt = dg.t, et = de.t;
     var notes = markNotes(G, E);
     var subjNote = extraS.length ? "No hace falta " + it(extraS[0]) + ": el verbo ya dice quién. Se pone para contrastar o destacar a la persona (" +
@@ -2888,6 +3353,9 @@
       if (ARTICLES[a] && POSSESSIVE.indexOf(b) >= 0) return {
         hint: "Mirá dónde va el artículo con el posesivo.",
         explain: "El artículo va antes del posesivo: " + it(e.slice(k, k + 3).join(" ")) + ", aunque en español el posesivo vaya sin artículo («mi casa» = la mia casa)." };
+      if ((AVERE.indexOf(a) >= 0 || ESSERE.indexOf(a) >= 0) && participleOf(b) && g.join(" ").indexOf(a + " " + b) >= 0) { if (k > 0 || g.slice(-2).join(" ") !== a + " " + b) continue; return {
+        hint: "¿Dónde va el sujeto?",
+        explain: "Las palabras están bien; el orden que se pide es " + it(e.join(" ").replace(/' /g, "'")) + ": el sujeto que es la noticia va detrás del verbo." }; }
       if ((AVERE.indexOf(a) >= 0 || ESSERE.indexOf(a) >= 0) && participleOf(b)) return {
         hint: "Mirá el orden del auxiliar y el participio.",
         explain: "El auxiliar va antes del participio, como en español: " + it(a + " " + b) + "." };
@@ -3120,9 +3588,14 @@
     // right, with a note and the model's version.  Not when the exercise
     // asks for the number in letters.
     var eqCtx = { numbersDrill: /letras?\b/i.test(String(ctx.prompt || "")) || /\d\s*→/.test(String(ctx.stem || "")),
+                  stem: String(ctx.stem || ""), prompt: String(ctx.prompt || ""), names: list.reduce(function (a, x) {
+                    var first = tokens(x)[0], cap = /^\s*[A-ZÀ-Ý]/.test(String(x)) && first && !DATA.lex[first] && !verbForms(first).length && CLOSED.indexOf(first) < 0;
+                    return a.concat(names(x), cap ? [first] : []); }, []),
                   gap: /_{3,}/.test(String(ctx.stem || "")) || /\([a-zà-ù]+(are|ere|ire|rre|rsi)\)/.test(String(ctx.stem || "")),
-                  tenseAsked: /futur|presente|pasado|condicional|condizional|subjuntivo|congiuntiv|imperfett|passato|tiempo/i.test(String(ctx.prompt || "") + " " + String(ctx.stem || "")) };
+                  // (in the sentence, only the hint in parentheses: «Si tengo tiempo…» asks for no tense)
+                  tenseAsked: /futur|presente|pasado|condicional|condizional|subjuntivo|congiuntiv|imperfett|passato|tiempo/i.test(String(ctx.prompt || "") + " " + (String(ctx.stem || "").match(/\([^)]*\)/g) || []).join(" ")) };
     for (var qi = 0; qi < list.length; qi++) {
+      eqCtx.target = list[qi];
       var q = ctx.choice ? null : equivalent(g, list[qi], eqCtx);
       if (q) {
         res.verdict = "giusto"; res.level = q.level; res.target = list[qi];
@@ -3479,6 +3952,7 @@
     });
     // the everyday synonyms the course does not teach (acquistare, inviare)
     VERB_EQ.forEach(function (x) { if (x[3] && !DATA.lex[x[1]]) DATA.lex[x[1]] = x[3]; });
+    if (DATA.lex.soldi) DATA.lex.soldi = "plata, dinero";   // (il soldo is the coin)
     VIDX = null;   // rebuild with the new verbs on first use
   }
 

@@ -122,7 +122,7 @@ fx(17, T_DA, "preposizione", "Sabato sera andiamo a Marco per vedere la partita.
 
 # --- 20 ---------------------------------------------------------------------
 tr(20, T_DA, "Me gustaría algo para leer en el viaje.",
-   _combo("Vorrei qualcosa da leggere ", ["in viaggio", "durante il viaggio", "per il viaggio"], "."),
+   _combo(["Vorrei", "Mi piacerebbe", "Mi piacerebbe avere"], " qualcosa da leggere ", ["in viaggio", "durante il viaggio", "per il viaggio"], "."),
    "Con el condicional la regla es la misma: algo que sirve para leer es *qualcosa da leggere*. "
    "El *per* queda para el destino de la cosa: *per il viaggio*.")
 tr(20, T_DA, "¿Podrías pasar por lo de la abuela?",

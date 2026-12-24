@@ -312,7 +312,7 @@ fx(28, CI, "ci_ne", "Voglio smettere di fumare, ma non lo riesco.", "lo", "ci",
    "*Riuscire a fare qualcosa* → *ci riesco*. «No lo logro» empuja al *lo*, pero el verbo lleva *a*. " + CIA)
 
 tr(42, CI, "Sí, lo pensé mucho.",
-   ["Sì, ci ho pensato molto", "Sì, ci ho pensato tanto", "Sì, ci ho pensato a lungo"],
+   ["Sì, ci ho pensato molto", "Sì, ci ho pensato tanto", "Sì, ci ho pensato parecchio", "Sì, ci ho pensato a lungo"],
    CIA + " En pasado no cambia nada: *ci ho pensato*.",
    prompt=ctx("Hai pensato a quello che ti ho detto?"))
 tr(42, CI, "No sé si voy a poder.",
@@ -327,7 +327,7 @@ tr(42, CI, "Fue difícil, pero lo logré.",
    _combo(["È stato difficile", "È stata dura"], ", ma ", ["ci sono riuscito", "ci sono riuscita", "ce l'ho fatta"]),
    "«Lo logré» = *ci sono riuscito/a*: *riuscire a* pide *ci* y el auxiliar *essere*. También *ce l'ho fatta*.")
 tr(42, CI, "Cuento con vos.",
-   ["Conto su di te", "Conto su di te!"],
+   ["Conto su di te", "Io conto su di te", "Conto su di te!"],
    "*Contare su*: con una cosa, *ci conto*; con una persona, *su di* + pronombre tónico: *conto su di te*.")
 fx(42, CI, "ci_ne", "Ti sposi a giugno? Non lo posso credere!", "lo", "ci",
    "*Credere a qualcosa* → *ci credo*: *non ci posso credere*. " + CIA)

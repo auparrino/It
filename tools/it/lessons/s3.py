@@ -573,6 +573,8 @@ LESSONS = {
   "tip": "*Avresti* o *avrebbe dovuto* + infinitivo es el reproche a otro; "
          "*avrei dovuto / potuto / voluto* + infinitivo, el arrepentimiento "
          "propio. Muy útiles y muy frecuentes.",
+  "warn": "Si todavía puede pasar, el presente: *domani verrei volentieri, a che ora?* "
+          "*Domani sarei venuto volentieri* dice que ya no vas.",
   "more": ["Si el infinitivo es de los que van con *essere* (*restare, "
            "partire, venire*), el modal puede tomar *essere*: *sarebbe "
            "dovuto restare* (se tendría que haber quedado), *sarebbe potuta "
@@ -1029,7 +1031,7 @@ LESSONS = {
  {"h": "Ecología e instituciones",
   "r": "En noticias y normas, *venire* cuenta lo que se hace; *andare*, lo que hay que hacer; *essere stato*, lo ya decidido.",
   "ex": [["I rifiuti *vengono raccolti* ogni martedì.", "Los residuos se recogen todos los martes."],
-         ["Le emissioni *vanno ridotte* entro il 2030.", "Hay que reducir las emisiones antes de 2030."],
+         ["Le emissioni *vanno ridotte* entro il 2030.", "Hay que reducir las emisiones para 2030, a más tardar."],
          ["La legge *è stata approvata* dal Parlamento.", "La ley fue aprobada por el Parlamento."],
          ["I fiumi *vanno protetti*.", "Los ríos deben ser protegidos."]],
   "table": {"head": ["Activa", "Pasiva", "Matiz"],

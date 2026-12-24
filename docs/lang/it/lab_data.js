@@ -191,7 +191,7 @@
               ["Immagino che siano stanchi.", "como opinión / deseo"], ["È chiaro che sono stanchi.", "como un hecho"]] },
 
     { id: "cortesia", week: 20, h: "¿Pedido cortés o directo?",
-      body: "El **condizionale** (*vorrei, potrebbe, sarebbe*) suaviza, y el presente (*voglio, può*) es directo. El primero es la forma educada de pedir en un bar, una oficina o un mail; *voglio* puede sonar brusco con desconocidos.",
+      body: "El **condizionale** (*vorrei, potrebbe, sarebbe*) suaviza: es la forma educada de pedir en un bar, una oficina o un mail. El presente (*voglio, può*) es más directo: *Può ripetere, per favore?* está bien, pero *voglio* suena brusco con desconocidos.",
       q: "¿Cómo suena?",
       opts: ["cortés / suave", "directo"],
       items: [["Vorrei un caffè.", "cortés / suave"], ["Voglio un caffè.", "directo"],
@@ -262,7 +262,7 @@
               ["Prendi l'autobus alle otto.", "una orden"], ["Prende l'autobus alle otto.", "describe"]] },
 
     { id: "chifa", week: 40, h: "¿Quién lo hace?",
-      body: "Con *fare* + infinitivo, el sujeto de *fare* **no hace** la acción: la encarga o la provoca. Quien la ejecuta va después, con *a* o con *da* (*faccio lavare la macchina a Marco*: lava Marco). Con *farsi*, el sujeto es el que la recibe: *mi faccio tagliare i capelli da Dina* (corta Dina).",
+      body: "Con *fare* + infinitivo, el sujeto de *fare* **no hace** la acción: la encarga o la provoca. Quien la ejecuta va después: solo (*faccio cucinare mio marito*) o, si ya hay otro objeto, con *a* o con *da* (*faccio lavare la macchina a Marco*: lava Marco). Con *farsi*, el sujeto es el que la recibe: *mi faccio tagliare i capelli da Dina* (corta Dina).",
       q: "¿Quién hace la acción del infinitivo?",
       opts: ["el sujeto", "otra persona"],
       items: [["Faccio lavare la macchina a Marco.", "otra persona"], ["Lavo la macchina con Marco.", "el sujeto"],

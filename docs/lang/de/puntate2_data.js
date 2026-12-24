@@ -81,7 +81,7 @@
         ],
         "vf": [
           ["Das Buch ist kurz.", "richtig"],
-          ["Schlick und Carnap kommen am Montag.", "falsch"],
+          ["Schlick und Carnap kommen am Montag.", "falsch", "Es ist Donnerstag, kurz vor acht"],
           ["Carnap wohnt in der Boltzmanngasse.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -150,7 +150,7 @@
           ]
         ],
         "vf": [
-          ["Wittgenstein kommt jeden Donnerstag.", "falsch"],
+          ["Wittgenstein kommt jeden Donnerstag.", "falsch", "am Donnerstag kommt er nie"],
           ["Das Buch ist von Ludwig Wittgenstein.", "richtig"],
           ["Das Buch ist teuer.", "steht nicht im Text"]
         ],
@@ -223,7 +223,7 @@
         ],
         "vf": [
           ["Schlick wohnt in der Prinz-Eugen-Straße.", "richtig"],
-          ["Carnap findet Wittgenstein nicht interessant.", "falsch"],
+          ["Carnap findet Wittgenstein nicht interessant.", "falsch", "Sehr interessanter, origineller, sympathischer Mensch"],
           ["Wittgenstein kommt mit der Straßenbahn.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -293,7 +293,7 @@
         ],
         "vf": [
           ["Die Verse von Busch sind lustig.", "richtig"],
-          ["1929 trifft Wittgenstein nur noch Carnap.", "falsch"],
+          ["1929 trifft Wittgenstein nur noch Carnap.", "falsch", "will Wittgenstein nur noch Schlick und Waismann sehen"],
           ["Schlick wohnt gern in Bonn.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -360,7 +360,7 @@
           ]
         ],
         "vf": [
-          ["Schlick geht nach Bonn.", "falsch"],
+          ["Schlick geht nach Bonn.", "falsch", "Schlick bleibt!"],
           ["Der Karl-Marx-Hof hat 1382 Wohnungen.", "richtig"],
           ["Carnap wohnt im Karl-Marx-Hof.", "steht nicht im Text"]
         ],
@@ -435,7 +435,7 @@
           ]
         ],
         "vf": [
-          ["Kurt Gödel spricht sehr viel.", "falsch"],
+          ["Kurt Gödel spricht sehr viel.", "falsch", "Kurt Gödel sagt fast nichts"],
           ["Schlick ist Nelböcks Professor.", "richtig"],
           ["Rose Rand hat eine Schwester.", "steht nicht im Text"]
         ],
@@ -512,7 +512,7 @@
         ],
         "vf": [
           ["Nelböck hat in Wien studiert.", "richtig"],
-          ["Sylvia hat Nelböck geliebt.", "falsch"],
+          ["Sylvia hat Nelböck geliebt.", "falsch", "Sie hat ihn nicht geliebt"],
           ["Nelböck hat viele Geschwister.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -590,7 +590,7 @@
         ],
         "vf": [
           ["Schlick hat noch einmal die Polizei gerufen.", "richtig"],
-          ["Schlick hat dann nicht mehr unterrichtet.", "falsch"],
+          ["Schlick hat dann nicht mehr unterrichtet.", "falsch", "Aber er hat weiter unterrichtet"],
           ["Der Student hat auch Gitarre gespielt.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -661,7 +661,7 @@
         ],
         "vf": [
           ["Neurath war in Moskau.", "richtig"],
-          ["Schlick ist nach Holland gefahren.", "falsch"],
+          ["Schlick ist nach Holland gefahren.", "falsch", "Schlick ist geblieben"],
           ["Neurath hat das Telegramm zu Hause vergessen.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -733,7 +733,7 @@
         ],
         "vf": [
           ["Nelböck hat viermal geschossen.", "richtig"],
-          ["Die Polizei hat Nelböck nicht gefunden.", "falsch"],
+          ["Die Polizei hat Nelböck nicht gefunden.", "falsch", "Die Polizei hat ihn mitgenommen"],
           ["Die Studentin hat laut gesprochen.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -804,7 +804,7 @@
         ],
         "vf": [
           ["Der Brief war von Matejka.", "richtig"],
-          ["Schlick hat Nelböck den Brief geschickt.", "falsch"],
+          ["Schlick hat Nelböck den Brief geschickt.", "falsch", "Schlick hat diesen Brief nicht geschrieben"],
           ["Carnap hat der Frau von Schlick geschrieben.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -886,7 +886,7 @@
         ],
         "vf": [
           ["Schlick war Protestant.", "richtig"],
-          ["Hilde Spiel hat Schlick nicht gekannt.", "falsch"],
+          ["Hilde Spiel hat Schlick nicht gekannt.", "falsch", "hat früher in Schlicks Hörsaal gesessen"],
           ["Hilde Spiel kennt Sauter gut.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -969,7 +969,7 @@
         ],
         "vf": [
           ["Nelböck ist nicht verrückt, sagt das Gericht.", "richtig"],
-          ["Die Strafe ist zwanzig Jahre Gefängnis.", "falsch"],
+          ["Die Strafe ist zwanzig Jahre Gefängnis.", "falsch", "Die Strafe: zehn Jahre Gefängnis"],
           ["Sylvia Borowicka steht am ersten Tag vor den Richtern.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -1044,7 +1044,7 @@
         ],
         "vf": [
           ["Am 11. Oktober 1938 war Nelböck frei.", "richtig"],
-          ["Karl Menger ist nach Wien zurückgekommen.", "falsch"],
+          ["Karl Menger ist nach Wien zurückgekommen.", "falsch", "Karl Menger ist in Amerika geblieben"],
           ["Rose Rand hat in Wien ein Restaurant aufgemacht.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -1119,7 +1119,7 @@
         ],
         "vf": [
           ["Adele probiert das Essen zuerst.", "richtig"],
-          ["Gödel fühlt sich nach Schlicks Tod sehr gut.", "falsch"],
+          ["Gödel fühlt sich nach Schlicks Tod sehr gut.", "falsch", "Nach Schlicks Tod hatte er einen Zusammenbruch"],
           ["Adele hat sich den Arm gebrochen.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -1191,7 +1191,7 @@
         ],
         "vf": [
           ["Olga ist 1937 gestorben.", "richtig"],
-          ["Gödel ist später wieder nach Wien gezogen.", "falsch"],
+          ["Gödel ist später wieder nach Wien gezogen.", "falsch", "Nach Wien kommt Gödel nie mehr zurück"],
           ["Einstein hat Neurath in Holland besucht.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -1275,7 +1275,7 @@
         ],
         "vf": [
           ["Das Boot ist für die vielen Menschen zu klein.", "richtig"],
-          ["Die Studenten haben das Boot gekauft.", "falsch"],
+          ["Die Studenten haben das Boot gekauft.", "falsch", "Vier Studenten haben es einfach genommen, ohne Erlaubnis"],
           ["Neurath verliert im Boot seine Brille.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -1348,7 +1348,7 @@
         ],
         "vf": [
           ["Neurath heiratete Marie.", "richtig"],
-          ["Rose Rand kam mit viel Geld nach London.", "falsch"],
+          ["Rose Rand kam mit viel Geld nach London.", "falsch", "ohne Pass und fast ohne Geld"],
           ["Wittgenstein antwortete Rose Rand sofort.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -1422,7 +1422,7 @@
         ],
         "vf": [
           ["Ingeborg Bachmann studierte bei Kraft.", "richtig"],
-          ["Kraft lebte nach 1945 in Amerika.", "falsch"],
+          ["Kraft lebte nach 1945 in Amerika.", "falsch", "Viktor Kraft war der Mann, der in Wien blieb"],
           ["Nelböck schrieb selbst ein Buch über Schlick.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -1507,7 +1507,7 @@
         ],
         "vf": [
           ["Die Inschrift ist im Boden der Treppe.", "richtig"],
-          ["Man weiß genau, was im Kopf des Mörders war.", "falsch"],
+          ["Man weiß genau, was im Kopf des Mörders war.", "falsch", "wissen wir bis heute nicht, was im Kopf des Mörders war"],
           ["Die Inschrift war sehr teuer.", "steht nicht im Text"]
         ],
         "hunt": {
