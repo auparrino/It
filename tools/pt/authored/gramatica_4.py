@@ -146,7 +146,7 @@ cl(7, 1, T_TIEMPO, "___ verão, o Rio está cheio de turistas.", "no",
    "Las estaciones llevan *em* + artículo: *no verão*, *no inverno*. Distinto de los meses: *em "
    "janeiro*, sin artículo.")
 ch(7, 1, T_TIEMPO, "A feira de São Cristóvão é ___ sábados (todos os sábados).",
-   ["aos", "a los", "em os"], "aos",
+   ["aos", "os", "dos"], "aos",
    "Lo que pasa cada semana: *aos sábados* (a + os), también *nos sábados*. «A los» es español y «em "
    "os» siempre se contrae.")
 ch(7, 1, T_TIEMPO, "O ônibus sai ___ dez minutos (= dentro de diez minutos).",
@@ -168,7 +168,7 @@ tr(7, 1, T_TIEMPO, "En marzo estoy en Río.",
    "El mes va con *em* a secas: *em março*. El *Rio* lleva artículo: *no Rio*.")
 
 ch(9, 0, T_TIEMPO, "Vou para Salvador ___ janeiro e volto ___ dia 2 de fevereiro.",
-   ["em | no", "no | no", "em | em o"], "em | no",
+   ["em | no", "no | no", "em | em"], "em | no",
    "Mes: *em janeiro* (sin artículo). Día: *no dia 2* (em + o), donde el español dice «el 2», sin "
    "preposición.")
 tr(9, 0, T_TIEMPO, "Dentro de una hora llego a la playa.",
@@ -248,7 +248,7 @@ tr(9, 2, T_PP, "Gracias por la ayuda.",
    "*por* + *a ajuda* = *pela ajuda*. Y *obrigado* concuerda con quien habla: *obrigada* si sos mujer.")
 fx(9, 2, T_PP, "Custa por lo menos cinquenta reais.", "por lo menos", "pelo menos", "espanol",
    "«Por lo menos» = *pelo menos*: *lo* no existe en portugués y *por* se contrae.")
-ch(9, 2, T_PP, "Falo com o João ___ telefone todo dia.", ["pelo", "por o", "para o"], "pelo",
+ch(9, 2, T_PP, "Falo com o João ___ telefone todo dia.", ["pelo", "pela", "para o"], "pelo",
    "El medio: *pelo telefone* (también *por telefone*, sin artículo). «Por o» nunca: se contrae.")
 
 tr(11, 1, T_PP, "Gracias por el regalo, ¡me encantó!",
@@ -471,7 +471,7 @@ fx(2, None, T_HET, "O Lucas está alí, perto da porta.", "alí", "ali", "ortogr
    "*ali*, sin tilde, como *aqui*: en portugués la *-i* final ya es tónica.")
 fx(2, None, T_HET, "A Ana é do Perú.", "Perú", "Peru", "ortografia",
    "*Peru*, sin tilde: las agudas en *-u* no la llevan (*caju*, *Itu*). «Perú» es la grafía española.")
-ch(2, None, T_HET, "A ___ está na rua.", ["polícia", "policía", "polícía"], "polícia",
+ch(2, None, T_HET, "A ___ está na rua.", ["polícia", "policía", "polícias"], "polícia",
    "*polícia* carga en la *í* (po-LÍ-cia), no en la *a* como en español. Una sola tilde.")
 li(13, 0, "alergia", ["a-ler-GI-a", "a-LER-gia"], "a-ler-GI-a",
    "*alergia*: a-ler-GI-a, la *i* fuerte y en hiato, como *academia*. En español, a-LER-gia.")

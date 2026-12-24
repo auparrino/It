@@ -43,7 +43,7 @@
         ],
         vf: [
           ["A praça está cheia porque é dia de feira.", "verdadeiro"],
-          ["No grupo do Conselheiro há 30 pessoas.", "falso"],
+          ["No grupo do Conselheiro há 30 pessoas.", "falso", "São umas 200 pessoas"],
           ["O Conselheiro tem dois filhos.", "não se diz"]
         ],
         hunt: { label: "Tocá las contracciones con artículo (da, no, ao, nas, do, na)", targets: ["da", "no", "ao", "nas", "do", "na"] },
@@ -69,7 +69,7 @@
         ],
         vf: [
           ["As casas de Canudos são de barro.", "verdadeiro"],
-          ["Em Canudos há um delegado.", "falso"],
+          ["Em Canudos há um delegado.", "falso", "não há delegado, não há dono"],
           ["O sino da igreja é muito grande.", "não se diz"]
         ],
         hunt: { label: "Tocá las contracciones con em (num, numa, no, na, nas)", targets: ["num", "numa", "no", "na", "nas"] },
@@ -94,7 +94,7 @@
         ],
         vf: [
           ["A madeira já está paga.", "verdadeiro"],
-          ["As árvores perto de Canudos são altas.", "falso"],
+          ["As árvores perto de Canudos são altas.", "falso", "As árvores ali são baixas e finas"],
           ["O tenente é um homem muito jovem.", "não se diz"]
         ],
         hunt: { label: "Tocá los adjetivos en plural", targets: ["altas", "grossas", "baixas", "finas", "furiosos", "prontos"], neutral: ["dois", "uns"] },
@@ -120,7 +120,7 @@
         ],
         vf: [
           ["Uauá tem duas ruas e uma praça.", "verdadeiro"],
-          ["A música é rápida e alegre.", "falso"],
+          ["A música é rápida e alegre.", "falso", "É lenta e triste, como uma música de igreja"],
           ["A cruz é da igreja velha de Canudos.", "não se diz"]
         ],
         hunt: { label: "Tocá los adjetivos femeninos en -a, -as", targets: ["seca", "pequena", "estranha", "escuras", "vazias", "lenta", "vermelha", "velhas"], neutral: ["uma", "duas"] },
@@ -146,7 +146,7 @@
         ],
         vf: [
           ["O coronel chega com quatro canhões.", "verdadeiro"],
-          ["Os soldados descansam um dia no caminho.", "falso"],
+          ["Os soldados descansam um dia no caminho.", "falso", "o coronel reúne os oficiais e muda o plano: hoje eles almoçam em Canudos"],
           ["O coronel fala com o Conselheiro por carta.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos regulares en presente (tercera persona)", targets: ["dura", "ficam", "volta", "marcham", "voltam", "chama", "chega", "reúne", "muda", "almoçam", "gritam", "jogam", "brinca", "param", "aparece", "atacam", "esconde", "responde", "toca"] },
@@ -173,7 +173,7 @@
         ],
         vf: [
           ["O coronel morre de madrugada.", "verdadeiro"],
-          ["Euclides da Cunha conhece bem Canudos.", "falso"],
+          ["Euclides da Cunha conhece bem Canudos.", "falso", "Só há um problema: ele não conhece Canudos"],
           ["O artigo de Euclides vende muitos jornais.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos regulares en plural (terminan en -am, -em)", targets: ["entram", "ajudam", "correm", "abandonam", "acusam"] },
@@ -201,7 +201,7 @@
         ],
         vf: [
           ["Agostinho não conhece milagres do Conselheiro.", "verdadeiro"],
-          ["O menino não quer responder.", "falso"],
+          ["O menino não quer responder.", "falso", "O menino responde a tudo, na frente de muita gente"],
           ["Agostinho sabe ler e escrever.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos irregulares en presente (de trazer, querer, fazer, vir, dizer, ler)", targets: ["traz", "quer", "faz", "vêm", "diz", "lê"] },
@@ -227,7 +227,7 @@
         ],
         vf: [
           ["Euclides consegue ver casas do arraial.", "verdadeiro"],
-          ["No fim de setembro, as pessoas saem do arraial sem problema.", "falso"],
+          ["No fim de setembro, as pessoas saem do arraial sem problema.", "falso", "os soldados fecham o último caminho. Ninguém mais sai"],
           ["Beatinho é um velho amigo do general.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos irregulares en presente (de cair, ouvir, dizer, sair, conseguir, ver, vir)", targets: ["cai", "ouve", "caem", "diz", "sai", "consegue", "vê", "vem"] },
@@ -253,7 +253,7 @@
         ],
         vf: [
           ["Euclides vai embora no dia três de outubro.", "verdadeiro"],
-          ["Canudos se rende no dia cinco de outubro.", "falso"],
+          ["Canudos se rende no dia cinco de outubro.", "falso", "Canudos não se rende: acaba"],
           ["O menino de sete anos é filho de Beatinho.", "não se diz"]
         ],
         hunt: { label: "Tocá los números escritos con letras (sin contar um, uma)", targets: ["trezentas", "seis", "três", "cinco", "quatro", "dois", "mil", "duzentas", "sete"], neutral: ["uma", "umas", "uns", "um", "milhares", "terça-feira"] },
@@ -280,7 +280,7 @@
         ],
         vf: [
           ["Euclides escreve o livro ao lado de um rio.", "verdadeiro"],
-          ["O livro sai em 1898.", "falso"],
+          ["O livro sai em 1898.", "falso", "Em dezembro de 1902 sai «Os Sertões»"],
           ["Ludgero volta a Canudos em 1908.", "não se diz"]
         ],
         hunt: { label: "Tocá los números escritos con letras (sin contar um, uma)", targets: ["seiscentas", "mil", "duzentos", "dois"], neutral: ["um", "uma"] },

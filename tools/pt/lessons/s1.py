@@ -217,8 +217,8 @@ LESSONS = {
            "*quatro livros*. Los números completos llegan en la semana 7."]},
 
  {"h": "Los plurales de -ão",
-  "q": [{"prompt": "Plural de «o limão»:", "answer": "os limões", "options": ["os limões", "os limãos", "os limones"], "why": "Pista: «limones» termina en *-ones*, y entonces va *-ões*: *limões*."},
-        {"prompt": "Plural de «o pão»:", "answer": "os pães", "options": ["os pães", "os pões", "os panes"], "why": "Pista: «panes» termina en *-anes*, y entonces va *-ães*: *pães*."}],
+  "q": [{"prompt": "¿Cuál hace el plural en -ões?", "answer": "a estação", "options": ["a estação", "o pão", "o irmão"], "why": "Pista: «estaciones» termina en *-ones*, y entonces va *-ões*. *Pão* hace *pães* y *irmão*, *irmãos*."},
+        {"prompt": "Plural de «o pão»:", "answer": "os pães", "options": ["os pães", "os pões", "os pais"], "why": "Pista: «panes» termina en *-anes*, y entonces va *-ães*: *pães*."}],
   "r": "Casi siempre *-ão → -ões*. Algunas hacen *-ães* o *-ãos*: "
        "**mirá el español**: pan → *pães*, mano → *mãos*.",
   "table": {"head": ["Plural", "Ejemplos", "Pista del español"],
@@ -597,7 +597,7 @@ LESSONS = {
          "(*famosos, famosa*). *Bolo* y *gosto* quedan cerradas: se aprenden de a una."},
 
  {"h": "Comparar: mais... do que, maior, melhor",
-  "q": [{"prompt": "«Río es más grande que Niterói.»", "answer": "O Rio é maior do que Niterói.", "options": ["O Rio é maior do que Niterói.", "O Rio é mais grande do que Niterói.", "O Rio é maior de Niterói."], "why": "«Más grande» es una sola palabra, *maior*, y la comparación sigue con *do que*."}],
+  "q": [{"prompt": "«Río es más grande que Niterói.»", "answer": "O Rio é maior do que Niterói.", "options": ["O Rio é maior do que Niterói.", "O Rio é grande do que Niterói.", "O Rio é maior de Niterói."], "why": "«Más grande» es una sola palabra, *maior*, y la comparación sigue con *do que*."}],
   "r": "*mais* + adjetivo + *do que* (o *que*): *a Bia é mais alta do que "
        "eu*. Cuatro no llevan *mais*: *maior, menor, melhor, pior*.",
   "ex": [["O Lucas é *mais alto do que* o Rafa.", "Lucas es más alto que Rafa."],
@@ -1163,13 +1163,13 @@ LESSONS = {
   "tip": "Son de las palabras más frecuentes del portugués hablado: prestales atención en las escuchas. La síntesis, en la semana 38."},
 
  {"h": "Sotaque da semana: São Paulo",
-  "q": [{"prompt": "En São Paulo, ¿qué es o farol?", "answer": "el semáforo", "options": ["el semáforo", "el faro", "la farola"]}],
+  "q": [{"prompt": "En São Paulo, ¿qué es o farol?", "answer": "el semáforo", "options": ["el semáforo", "el faro", "la farola"], "why": "En San Pablo, *o farol* es el semáforo; en Río se dice *o sinal*. El de la costa también se llama *farol*."}],
   "r": "El paulistano no chia: la *s* final es *s*, como la tuya. En el interior, la *r* «caipira» se enrosca hacia atrás, como la r inglesa: *porta*.",
   "ex": [["*Meu*, que trânsito!", "¡Che, qué tránsito! (meu = che, en São Paulo)"], ["Vamos tomar um *café* na padaria?", "¿Vamos a tomar un café a la panadería?"], ["*No farol*, vira à direita.", "En el semáforo, doblá a la derecha (farol = semáforo, en SP)"]],
   "tip": "En Río el semáforo es *sinal*; en São Paulo, *farol*. La voz de la app es la estándar: el acento no se oye, las palabras sí."},
 
  {"h": "Preguntar como en Brasil",
-  "q": [{"prompt": "«¿Venís mañana?»", "answer": "Você vem amanhã?", "options": ["Você vem amanhã?", "Vem você amanhã?", "É que você vem amanhã?"]},
+  "q": [{"prompt": "«¿Venís mañana?»", "answer": "Você vem amanhã?", "options": ["Você vem amanhã?", "Vem você amanhã?", "É que você vem amanhã?"], "why": "El orden no cambia: sujeto, verbo y la voz que sube. «Vem você» es el orden del castellano, no de la pregunta en Brasil."},
         {"prompt": "Te dicen «Vou vender o carro». Sorprendido, preguntás…", "answer": "Você vai vender o quê?", "options": ["Você vai vender o quê?", "Você vai vender o que?", "O quê você vai vender?"], "why": "Al final de la frase *o quê* lleva circunflejo, porque ahí carga la voz."}],
   "r": "La pregunta de sí o no es la frase de siempre con tono de "
        "pregunta: *você vem amanhã?* Sin dar vuelta sujeto y verbo.",
@@ -1251,7 +1251,7 @@ LESSONS = {
          "*o ônibus, os ônibus*."},
 
  {"h": "por: pelo, pela",
-  "q": [{"prompt": "«Paso por la plaza.»", "answer": "Passo pela praça.", "options": ["Passo pela praça.", "Passo por a praça.", "Passo pelo praça."], "why": "*Por + a* se funde siempre: *pela praça*; *pelo* es para los masculinos."}],
+  "q": [{"prompt": "«Paso por la plaza.»", "answer": "Passo pela praça.", "options": ["Passo pela praça.", "Passo à praça.", "Passo pelo praça."], "why": "*Por + a* se funde siempre: *pela praça*; *pelo* es para los masculinos."}],
   "r": "*por* marca el recorrido: *passar pela praça*. Con artículo "
        "siempre se contrae: *pelo, pela, pelos, pelas*.",
   "more": ["Se funden solo *em, de, a* y *por*. *Com, para, sem, sobre, contra* y *entre* van siempre aparte: *com a família*, *sem a chave*, *para o Centro*. *Pra* y *pro* se dicen, pero en un texto no se escriben."],
@@ -1296,7 +1296,7 @@ LESSONS = {
          "o *desculpe*."},
 
  {"h": "Por y para: lo que cambia",
-  "q": [{"prompt": "«¡Gracias por la invitación!»", "answer": "Obrigado pelo convite!", "options": ["Obrigado pelo convite!", "Obrigado por o convite!", "Obrigado para o convite!"], "why": "Se agradece *por* algo, y *por + o* se funde: *pelo convite*."},
+  "q": [{"prompt": "«¡Gracias por la invitación!»", "answer": "Obrigado pelo convite!", "options": ["Obrigado pelo convite!", "Obrigado pela convite!", "Obrigado para o convite!"], "why": "Se agradece *por* algo, y *por + o* se funde: *pelo convite*."},
         {"prompt": "«Llego a eso de las ocho.»", "answer": "Chego por volta das oito.", "options": ["Chego por volta das oito.", "Chego a isso das oito.", "Chego para as oito."], "why": "«A eso de» es *por volta de*, y con la hora se funde: *por volta das oito*."}],
   "r": "Casi como en español, pero *por* + artículo se contrae siempre "
        "(*obrigado pela ajuda*) y hay fórmulas fijas que no se traducen "
@@ -1361,7 +1361,7 @@ LESSONS = {
           "«Em a minha casa» no existe."},
 
  {"h": "seu, dele, dela",
-  "q": [{"prompt": "«El auto de él es negro.» (sin ambigüedad)", "answer": "O carro dele é preto.", "options": ["O carro dele é preto.", "O seu carro é preto.", "O carro de ele é preto."], "why": "*Seu* se entiende como «tuyo»; «de él» es *dele*, junto y detrás de la cosa."}],
+  "q": [{"prompt": "«El auto de él es negro.» (sin ambigüedad)", "answer": "O carro dele é preto.", "options": ["O carro dele é preto.", "O seu carro é preto.", "O carro dela é preto."], "why": "*Seu* se entiende como «tuyo»; «de él» es *dele*, junto y detrás de la cosa."}],
   "r": "En Brasil *seu* se entiende como «de *você*». Para «de él / de "
        "ella / de ellos», **detrás** del sustantivo: *dele, dela, deles, "
        "delas*.",
@@ -1751,7 +1751,7 @@ LESSONS = {
   "tip": "Al portero mayor, al señor del quiosco o a una señora en la calle: *o senhor / a senhora*, con verbo en 3.ª: *o senhor sabe onde fica o metrô?*"},
 
  {"h": "Sotaque da semana: Minas Gerais",
-  "q": [{"prompt": "En Minas, «Me passa esse trem» quiere decir…", "answer": "Pasame esa cosa.", "options": ["Pasame esa cosa.", "Pasame ese tren.", "Pasame ese trago."]}],
+  "q": [{"prompt": "En Minas, «Me passa esse trem» quiere decir…", "answer": "Pasame esa cosa.", "options": ["Pasame esa cosa.", "Pasame ese tren.", "Pasame ese trago."], "why": "En Minas, *trem* es cualquier cosa: «pasame eso». El tren también es *trem*, pero nadie lo pasa por la mesa."}],
   "r": "El mineiro «se come» sílabas (*pó pô* = *pode pôr*) y tiene su muletilla: *uai*, sorpresa o evidencia. *Trem* es «cosa», cualquier cosa.",
   "ex": [["*Uai*, cê não vem?", "¿Eh? ¿No venís? (uai: sorpresa)"], ["Me passa esse *trem* aí.", "Pasame esa cosa (trem = cosa, en Minas)"], ["Ô, *sô*, vem cá!", "¡Eh, señor, vení! (sô = senhor)"]],
   "tip": "La voz de la app es la estándar: el acento no se oye, las palabras sí."},
@@ -1773,7 +1773,7 @@ LESSONS = {
          "la semana 44."},
 
  {"h": "me, te: también «a mí», «a vos»",
-  "q": [{"prompt": "«Eu te ligo amanhã.» ¿Quién llama a quién?", "answer": "Yo te llamo a vos.", "options": ["Yo te llamo a vos.", "Vos me llamás a mí.", "Yo me llamo así."]}],
+  "q": [{"prompt": "«Eu te ligo amanhã.» ¿Quién llama a quién?", "answer": "Yo te llamo a vos.", "options": ["Yo te llamo a vos.", "Vos me llamás a mí.", "Yo me llamo así."], "why": "*Eu* es el que llama y *te*, el llamado. Al revés sería *você me liga*. Y llamarse es *eu me chamo*."}],
   "r": "*me* y *te* no son solo reflexivos: también son «me» y «te» de "
        "objeto. En el habla van **delante** del verbo: *me liga*, *te vejo*.",
   "ex": [["*Me liga* amanhã.", "Llamame mañana."],
@@ -1797,7 +1797,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Plurales y géneros",
-  "q": [{"prompt": "Plural de «a estação»:", "answer": "as estações", "options": ["as estações", "as estaçãos", "os estações"], "why": "Pista: «estaciones» termina en *-ones*, y entonces va *-ões*: *estações*."}],
+  "q": [{"prompt": "Plural de «a estação»:", "answer": "as estações", "options": ["as estações", "os estações", "as estação"], "why": "Pista: «estaciones» termina en *-ones*, y entonces va *-ões*: *estações*. Y sigue siendo femenina: *as*."}],
   "r": "*-ão → -ões* (casi siempre), *-l → -is*, *-m → -ns*. Géneros al "
        "revés: *o leite, a árvore*, y casi todo *-agem* femenino (excepciones: *o personagem, o pajem*).",
   "ex": [["limão → *limões*, pão → *pães*, mão → *mãos*", "los tres plurales de -ão"],
@@ -1865,7 +1865,7 @@ LESSONS = {
          ["*Vire* à direita. / *Vira* à direita!", "Doble a la derecha (escrito / habla)."]]},
 
  {"h": "Las seis trampas del hispanohablante",
-  "q": [{"prompt": "¿Cuál está bien?", "answer": "Conheci o Pedro na praia.", "options": ["Conheci o Pedro na praia.", "Conheci ao Pedro na praia.", "Conheci a Pedro em a praia."], "why": "El portugués no pone «a» delante de personas: *conheci o Pedro*, y esa *o* es el artículo."}],
+  "q": [{"prompt": "¿Cuál está bien?", "answer": "Conheci o Pedro na praia.", "options": ["Conheci o Pedro na praia.", "Conheci ao Pedro na praia.", "Conheci a Pedro na praia."], "why": "El portugués no pone «a» delante de personas: *conheci o Pedro*, y esa *o* es el artículo."}],
   "r": "Repasalas antes del examen: son las que más puntos cuestan.",
   "ex": [["*Estou na* praia.", "1. Contracción obligatoria."],
          ["*muito* bonita", "2. Nunca «muy»."],

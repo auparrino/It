@@ -163,7 +163,7 @@ li(11, 1, T_GO, "Vi ele ontem na praia.",
    "Lo vi ayer en la playa.",
    "Al hablar, *vi ele* = lo vi (por escrito, *eu o vi*). *Vi* es «yo vi»; «él me vio» sería *ele me viu*. "
    "Se practica en la semana 16.")
-ch(11, 0, T_GO, "— Você comprou o pão? — ___", ["Comprei.", "Sim, lo comprei.", "Comprou."], "Comprei.",
+ch(11, 0, T_GO, "— Você comprou o pão? — ___", ["Comprei.", "Compro.", "Comprou."], "Comprei.",
    "En Brasil se contesta con el verbo solo, sin pronombre: *Comprei.* (como *Gosto!*). "
    "«Lo» suelto delante del verbo no existe en portugués, y *comprou* es «compró» (él, vos).")
 

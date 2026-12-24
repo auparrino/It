@@ -184,7 +184,7 @@ ch(W, 0, "Querés que te confirmen algo: «Sos argentino, ¿no?»",
    "Brasil *viu?* remata un aviso o un pedido (*se cuida, viu?*). Y «no» es castellano.",
    T_PREG)
 ch(W, 0, "— Vou vender o carro. Te sorprende: ¿qué preguntás?",
-   ["Você vai vender o quê?", "Você vai vender o que?", "Você vai vender qué?"],
+   ["Você vai vender o quê?", "Você vai vender quem?", "Você vai vender a quê?"],
    "Você vai vender o quê?",
    "Para la sorpresa (o para que te repitan), la palabra de pregunta va al final: *você vai "
    "vender o quê?* Al final de la frase, *quê* lleva circunflejo.", T_PREG)
@@ -344,7 +344,7 @@ W = 38
 TEMA = ("Al hablar, el brasileño pone el tema adelante y lo comenta después; lo escrito vuelve "
         "al orden de siempre, sujeto + verbo + complemento. ")
 ch(W, 3, "«Ese libro ya lo leí.»", ["Esse livro, eu já li.", "Esse livro, já li-o.",
-                                   "Esse livro, eu já lo li."], "Esse livro, eu já li.",
+                                   "Esse livro, eu já li ela."], "Esse livro, eu já li.",
    TEMA + "El castellano repite el pronombre («**lo** leí»); en Brasil el hueco queda vacío: "
    "*esse livro, eu já li*. Con *já* delante, nunca *li-o*.", T_TEMA, prompt=HB)
 ch(W, 3, "«Já li esse livro» y «Esse livro, eu já li»: ¿cuál va en un informe?",

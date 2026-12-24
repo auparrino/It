@@ -1332,7 +1332,7 @@ ch(1, "Ajudei ___ vizinho com a mudança.", ["o", "ao", "para o"], "o",
    "ajudar lleva objeto directo: ajudei o vizinho. No hay «a» personal.")
 ch(1, "Vou visitar ___ avós em Recife.", ["os meus", "aos meus", "para os meus"], "os meus",
    "visitar alguém, sin preposición. «Aos meus» es la «a» personal del español.")
-ch(1, "Chegamos ___ Rio de madrugada.", ["ao", "no", "em o"], "ao",
+ch(1, "Chegamos ___ Rio de madrugada.", ["ao", "no", "para o"], "ao",
    "Norma culta: chegar a (ao Rio). En el habla, chegar no Rio. «Em o» siempre se contrae.",
    prompt="Elegí la forma de la norma culta.")
 ch(1, "Moro ___ Botafogo, perto do metrô.", ["em", "a", "no"], "em",
@@ -1757,7 +1757,7 @@ cb(2, "A mala é pequena. Não cabe tudo. (por isso)", "A mala é pequena, por i
 wk(38, "B2", "português falado")
 
 _HB = "Elegí cómo se dice en el habla de Brasil."
-ch(0, "«Vou para o Arpoador», dicho rápido:", ["Vou pro Arpoador.", "Vou pra o Arpoador.", "Vou po Arpoador."], "Vou pro Arpoador.",
+ch(0, "«Vou para o Arpoador», dicho rápido:", ["Vou pro Arpoador.", "Vou pra Arpoador.", "Vou pelo Arpoador."], "Vou pro Arpoador.",
    "para o → pro; para a → pra. «Pra o» no se dice.", prompt=_HB)
 ch(0, "«Estoy llegando» en un chat:", ["Tô chegando.", "Tá chegando.", "Tão chegando."], "Tô chegando.",
    "estou → tô; está → tá. «Tá chegando» = está llegando (él, ella, vos).", prompt=_HB)
@@ -1777,7 +1777,7 @@ ch(1, "«Había mucha gente en el bloco.»", ["Tinha muita gente no bloco.", "Ti
 ch(1, "«Hay muchas personas acá.»", ["Tem muitas pessoas aqui.", "Têm muitas pessoas aqui.", "Estão muitas pessoas aqui."],
    "Tem muitas pessoas aqui.",
    "«tem» existencial no concuerda: tem muitas pessoas (como «hay»).", prompt=_HB)
-ch(2, "Você sabe que eu ___ amo.", ["te", "le", "ti"], "te",
+ch(2, "Você sabe que eu ___ amo.", ["te", "se", "ti"], "te",
    "En el habla de Brasil se mezcla você con te: eu te amo. En la norma, você → o / a.", prompt=_HB)
 ch(2, "¿Cuál va en un mail formal?", ["Estou a caminho.", "Tô chegando, pera aí.", "Tô indo, beleza?"], "Estou a caminho.",
    "Las reducciones (tô, pera aí) y los marcadores (beleza) son del habla y los chats; en un mail formal, forma plena.",

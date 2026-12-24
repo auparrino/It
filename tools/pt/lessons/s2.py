@@ -415,7 +415,7 @@ LESSONS = {
          "answer": "mim", "options": ["mim", "me", "eu"], "why": "Detrás de una preposición va *mim*: *para mim*; *eu* es solo para el que hace la acción."}]},
 
  {"h": "Palavras que não estão no dicionário (3): aí, tipo, sabe?, entendeu?",
-  "q": [{"prompt": "En «Cheguei na festa e aí vi o João», ¿qué es aí?", "answer": "y entonces", "options": ["y entonces", "allá", "ahí mismo, en ese lugar"]}],
+  "q": [{"prompt": "En «Cheguei na festa e aí vi o João», ¿qué es aí?", "answer": "y entonces", "options": ["y entonces", "allá", "ahí mismo, en ese lugar"], "why": "Acá *aí* encadena el relato: «y entonces». El lugar ya está dicho, *na festa*. Como lugar iría con *estar*: *ele está aí*."}],
   "r": "Para contar: *aí* encadena (= y entonces), *tipo* aproxima o ejemplifica, *sabe?* y *entendeu?* chequean que el otro te sigue.",
   "ex": [["Cheguei na festa e *aí* vi o João.", "Llegué a la fiesta y entonces lo vi a João."], ["Eram *tipo* umas dez pessoas.", "Eran como unas diez personas."], ["Ela é muito tímida, *sabe*?", "Ella es muy tímida, ¿sabés?"], ["Tem que virar à direita, *entendeu*?", "Tenés que doblar a la derecha, ¿entendiste?"]],
   "warn": "*aí* en un relato no es un lugar: es «y entonces». En un texto escrito, cambialo por *então* o *depois*.",
@@ -427,7 +427,7 @@ LESSONS = {
            "podemos ir a la playa."]},
 
  {"h": "Elogiar e responder a um elogio",
-  "q": [{"prompt": "—Que blusa linda! Elegí la respuesta más natural.", "answer": "Ah, obrigada! Comprei na feira.", "options": ["Ah, obrigada! Comprei na feira.", "Sim, eu sei.", "De nada."]}],
+  "q": [{"prompt": "—Que blusa linda! Elegí la respuesta más natural.", "answer": "Ah, obrigada! Comprei na feira.", "options": ["Ah, obrigada! Comprei na feira.", "Sim, eu sei.", "De nada."], "why": "Se agradece y se le baja el precio: *comprei na feira*. *De nada* contesta un «gracias», no un elogio."}],
   "r": "El elogio se recibe agradeciendo y quitándole peso: *ah, obrigada!*, *que bom que você gostou!*, *imagina!*. Aceptarlo sin más suena seco.",
   "ex": [["Que casa *linda*!", "¡Qué linda casa!"], ["*Ficou ótimo!*", "¡Quedó genial!"], ["Você cozinha *muito bem*!", "¡Cocinás muy bien!"], ["— Adorei o bolo! — *Que bom que você gostou!*", "—¡Me encantó la torta! —¡Qué bueno que te gustó!"], ["— Que lindo! — *Imagina*, é simples.", "—¡Qué lindo! —No es nada, es simple."]],
   "warn": "*De nada* responde a un «gracias», no a un elogio: a *Que blusa linda!* se contesta *obrigada!*."},
@@ -630,7 +630,7 @@ LESSONS = {
          "answer": "viria", "options": ["viria", "virá", "veio"], "why": "Lo que alguien anunció en el pasado va con *-ia*, *viria*; *virá* lo mira desde hoy."}]},
 
  {"h": "Recusar um convite sem ofender",
-  "q": [{"prompt": "Te invitan a un asado el sábado y no podés. Elegí lo más natural.", "answer": "Poxa, adoraria, mas vou viajar. Fica pra próxima!", "options": ["Poxa, adoraria, mas vou viajar. Fica pra próxima!", "Não, obrigado.", "Não posso. Tchau."]}],
+  "q": [{"prompt": "Te invitan a un asado el sábado y no podés. Elegí lo más natural.", "answer": "Poxa, adoraria, mas vou viajar. Fica pra próxima!", "options": ["Poxa, adoraria, mas vou viajar. Fica pra próxima!", "Não, obrigado.", "Não posso. Tchau."], "why": "Lástima, motivo y otra vez será: *Poxa… mas… fica pra próxima*. El *não* pelado suena a portazo."}],
   "r": "Un «no» brasileño casi nunca es seco: agradecé, lamentá y dá una razón o una alternativa: *poxa, adoraria, mas…*, *fica pra próxima*.",
   "ex": [["*Adoraria*, mas já tenho compromisso.", "Me encantaría, pero ya tengo un compromiso."], ["*Que pena*, nesse dia não *vai dar*.", "Qué lástima, ese día no voy a poder."], ["*Fica pra próxima!*", "¡Queda para la próxima!"], ["*Obrigado pelo convite*, de verdade.", "Gracias por la invitación, de verdad."], ["*Vou ver* e te falo.", "Voy a ver y te aviso."]],
   "warn": "*Vou ver e te falo* muchas veces es un «no» educado. Y *não vai dar* es «no voy a poder»."},
@@ -659,7 +659,7 @@ LESSONS = {
          "«más grande» es *maior*, nunca «mais grande»; los otros "
          "comparativos propios vienen más abajo.",
   "q": [{"prompt": "«Río es más grande que Niterói.» (¡ojo!)", "stem": "O Rio é ___ Niterói.",
-         "answer": "maior do que", "options": ["maior do que", "mais grande do que", "mais maior que"], "why": "*Grande* compara con una sola palabra, *maior*: ni *mais grande* ni *mais maior*."}]},
+         "answer": "maior do que", "options": ["maior do que", "o maior do que", "maior de"], "why": "*Grande* compara con una sola palabra, *maior*, y sigue con *do que*. *O maior* es «el más grande», y ése pide *de*."}]},
 
  {"h": "tão ... quanto: la igualdad",
   "r": "*tão* + adjetivo + *quanto* (o *como*); con sustantivo, *tanto / "
@@ -863,7 +863,7 @@ LESSONS = {
   "tip": "*Eita* nació en el Nordeste y hoy se oye en todo Brasil."},
 
  {"h": "Discordar sem brigar",
-  "q": [{"prompt": "Un colega dice que Río es la ciudad más cara de Brasil. No estás de acuerdo. Elegí lo más adecuado.", "answer": "Acho que não é bem assim: São Paulo é mais cara.", "options": ["Acho que não é bem assim: São Paulo é mais cara.", "Não. Você está errado.", "Nem pensar, você não sabe nada."]}],
+  "q": [{"prompt": "Un colega dice que Río es la ciudad más cara de Brasil. No estás de acuerdo. Elegí lo más adecuado.", "answer": "Acho que não é bem assim: São Paulo é mais cara.", "options": ["Acho que não é bem assim: São Paulo é mais cara.", "Não. Você está errado.", "Nem pensar, você não sabe nada."], "why": "*Acho que não é bem assim* discute la idea, no a la persona, y después trae un dato. Las otras atacan al colega."}],
   "r": "Para no coincidir sin ofender: *acho que não é bem assim*, *entendo, mas…*, *em parte, você tem razão*. El *não* seco suena brusco.",
   "ex": [["*Acho que não é bem assim.*", "Me parece que no es tan así."], ["*Entendo, mas* eu vejo de outro jeito.", "Te entiendo, pero yo lo veo de otra manera."], ["*Em parte*, você tem razão.", "En parte, tenés razón."], ["*Não sei, não…*", "Mmm, no sé…"]],
   "warn": "«Estás equivocado» → *você está enganado* suena fuerte. Mejor *acho que não é bem assim*."},
@@ -897,7 +897,7 @@ LESSONS = {
          "pero es enfático). *Ambos* lleva artículo: *ambos os lados*."},
 
  {"h": "meio, bastante: ¿cambian o no?",
-  "q": [{"prompt": "«Ella está medio cansada.»", "answer": "Ela está meio cansada.", "options": ["Ela está meio cansada.", "Ela está meia cansada.", "Ela está média cansada."]},
+  "q": [{"prompt": "«Ella está medio cansada.»", "answer": "Ela está meio cansada.", "options": ["Ela está meio cansada.", "Ela está meia cansada.", "Ela está média cansada."], "why": "*Meio*, «un poco», no cambia delante de un adjetivo. *Meia* es «mitad»: *meia hora*."},
         {"prompt": "«Esperé media hora.»", "stem": "Esperei ___ hora.", "answer": "meia", "options": ["meia", "meio", "média"], "why": "Delante de un sustantivo concuerda, *meia hora*; delante de un adjetivo no, *meio cansada*."}],
   "r": "Delante de adjetivo, *meio* (= un poco) no cambia: *ela está meio "
        "cansada*. Delante de sustantivo, concuerda: *meia hora*.",
@@ -1369,7 +1369,7 @@ LESSONS = {
   "warn": "*vai que* va en el habla con presente de indicativo (*vai que chove*); *tomara que*, siempre con subjuntivo (*tomara que chova*)."},
 
  {"h": "Interromper e pedir um favor grande",
-  "q": [{"prompt": "Necesitás que una vecina te cuide el gato un mes. Elegí el pedido más adecuado.", "answer": "Será que você poderia cuidar do meu gato em julho?", "options": ["Será que você poderia cuidar do meu gato em julho?", "Cuida do meu gato em julho.", "Você cuida do gato, né?"]}],
+  "q": [{"prompt": "Necesitás que una vecina te cuide el gato un mes. Elegí el pedido más adecuado.", "answer": "Será que você poderia cuidar do meu gato em julho?", "options": ["Será que você poderia cuidar do meu gato em julho?", "Cuida do meu gato em julho.", "Você cuida do gato, né?"], "why": "Favor grande, pedido con vueltas: *será que* + *poderia*. *Cuida* solo es una orden, y el *né?* la da por hecha."}],
   "r": "Para interrumpir: *desculpa interromper*, *só um minutinho*. Un favor grande se prepara: *queria te pedir uma coisa*, *será que você poderia…?*.",
   "ex": [["*Desculpa interromper*, mas o táxi chegou.", "Perdón que interrumpa, pero llegó el taxi."], ["*Só um minutinho*: deixa eu terminar.", "Un minutito: dejame terminar."], ["*Queria te pedir uma coisa.*", "Te quería pedir algo."], ["*Será que você poderia* me emprestar o carro?", "¿Me podrías prestar el auto?"], ["*Você se importaria de* regar as plantas?", "¿Te molestaría regar las plantas?"]],
   "warn": "El imperativo solo (*Cuida do meu gato*) es para lo chico. Para lo grande, pregunta y condicional."},

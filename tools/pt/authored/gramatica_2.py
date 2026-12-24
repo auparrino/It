@@ -173,7 +173,7 @@ cl(13, 0, CP, "Comprei dois ___ (guarda-chuva) na feira.", "guarda-chuvas",
 # ===========================================================================
 # Comparar desde A1 y repaso tras la semana 19
 # ===========================================================================
-ch(4, 2, CM, "O Rio é ___ Niterói.", ["maior do que", "mais grande do que", "más grande que"],
+ch(4, 2, CM, "O Rio é ___ Niterói.", ["maior do que", "o maior do que", "maior de"],
    "maior do que",
    "«Más grande» es *maior*: «mais grande» no se usa así. *maior, menor, melhor, pior* ya son "
    "comparativos y no llevan *mais*.")
@@ -186,7 +186,7 @@ tr(4, 2, CM, "Lucas es mayor que yo.",
    "tamaño. Detrás de *que*, *eu*.")
 fx(4, 2, CM, "O açaí daqui é mais bom do que o de lá.", "mais bom", "melhor", "concordancia",
    "«Más bueno» no: *melhor*. Como *maior* y *pior*, ya es comparativo y no lleva *mais*.")
-ch(4, 2, CM, "Esse hotel é ___ do que o outro.", ["pior", "mais ruim", "mais mal"], "pior",
+ch(4, 2, CM, "Esse hotel é ___ do que o outro.", ["pior", "mau", "o pior"], "pior",
    "*ruim* → *pior* (peor). «Mais ruim» se oye, pero es error; «peor» es español.")
 cl(6, None, CM, "Minha irmã é ___ do que eu: ela tem vinte anos e eu, vinte e cinco.", "mais nova",
    "Para la edad: *mais novo / mais nova* (menor) y *mais velho / mais velha* (mayor). *menor do que "
@@ -206,7 +206,7 @@ fx(39, None, CM, "Ela fala português muito melhor do que mim.", "mim", "eu", "p
 cl(39, None, CM, "Não tenho ___ paciência quanto você.", "tanta",
    "Con sustantivo, *tanto* concuerda: *tanta paciência*, *tantos amigos*. Con adjetivo, *tão* "
    "invariable: *tão paciente quanto você*.")
-ch(51, None, CM, "O problema é ___ do que parecia.", ["maior", "mais grande", "mais maior"], "maior",
+ch(51, None, CM, "O problema é ___ do que parecia.", ["maior", "grande", "o maior"], "maior",
    "*grande* → *maior*. «Mais grande» es calco del español y «mais maior», doble comparativo.")
 tr(51, None, CM, "Es tan caro como en San Pablo.",
    _x(["É", "Está"], " tão caro ", ["quanto", "como"], " em São Paulo"),
@@ -284,7 +284,7 @@ tr(20, 0, IN, "Quiero otra cerveza.",
    "mucho *mais uma*.")
 fx(20, 0, IN, "Já fui a Salvador vários vezes.", "vários", "várias", "concordancia",
    "*vários / várias* concuerda con el sustantivo: *vez* es femenino, *várias vezes*.")
-ch(20, 0, IN, "Estamos à disposição para ___ dúvidas.", ["quaisquer", "qualquers", "qualquer"], "quaisquer",
+ch(20, 0, IN, "Estamos à disposição para ___ dúvidas.", ["quaisquer", "qualquer", "cada"], "quaisquer",
    "El plural de *qualquer* es *quaisquer*: cambia en el medio (*qual → quais*). «Qualquers» no "
    "existe y «qualquer dúvidas» es error de concordancia.")
 cl(20, 0, TT, "___ bem? — ___ ótimo!", "Tudo | Tudo",
@@ -409,7 +409,7 @@ tr(49, None, CL, "La directora me comunicó el resultado ayer.",
 # ===========================================================================
 fx(8, 0, IQ, "Qué linda essa praia!", "Qué", "Que", "ortografia",
    "Para exclamar, *que* sin tilde: *Que linda!*, *Que calor!* La tilde de «¡Qué…!» es del español.")
-ch(8, 0, IQ, "___ horas são?", ["Que", "Qué", "Quais"], "Que",
+ch(8, 0, IQ, "___ horas são?", ["Que", "O que", "Quais"], "Que",
    "*que* + sustantivo = «qué»: *Que horas são?* Sin tilde. *Quais horas* no se dice.")
 tr(8, 0, IQ, "¡Qué calor!",
    ["Que calor", "Nossa, que calor", "Que calor que está", "Está muito calor", "Está muito quente",

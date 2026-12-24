@@ -71,10 +71,10 @@ def sc(w, p, data, stem, options, answer, note):
 # partes: 0 saludos, tu/você, alfabeto · 1 sonidos · 2 ser, estar, ter
 # ============================================================================
 W = 1
-ch(W, 0, "___ prazer!", ["Muito", "Muy", "Muita"], "Muito",
+ch(W, 0, "___ prazer!", ["Muito", "Muita", "Bem"], "Muito",
    "«Muy» no existe en portugués: muito sirve para «muy» y para «mucho». Muito prazer = mucho gusto.",
    prompt="Te presentan a alguien. Elegí la forma correcta.")
-ch(W, 0, "Oi, tudo bem? — ___", ["Tudo bem, e você?", "Todo bem, e você?", "Muy bem, e você?"], "Tudo bem, e você?",
+ch(W, 0, "Oi, tudo bem? — ___", ["Tudo bem, e você?", "Todo bem, e você?", "Bom dia, e você?"], "Tudo bem, e você?",
    "A tudo bem? se responde con tudo bem (o tudo ótimo). «Todo» es otra palabra: tudo = todo, pronombre.",
    prompt="Elegí la respuesta natural.")
 ch(W, 0, "Você ___ argentino?", ["é", "és", "está"], "é",
@@ -208,25 +208,28 @@ ty(W, 0, "Escribí cómo se llama la letra H.", "H → ___", "agá",
 # partes: 0 plural · 1 género · 2 tem / há
 # ============================================================================
 W = 2
-ch(W, 0, "o limão → os ___", ["limões", "limãos", "limães"], "limões",
-   "La mayoría de las palabras en -ão hacen -ões. Pista: en español es -ones (limones).")
-ch(W, 0, "o pão → os ___", ["pães", "pões", "pãos"], "pães",
+ch(W, 0, "___ → -ões", ["o limão", "o pão", "a mão"], "o limão",
+   "La mayoría de las palabras en -ão hacen -ões. Pista: en español es -ones (limones). *Pão* hace *pães* y *mão*, *mãos*.",
+   prompt="¿Cuál hace el plural en -ões?")
+ch(W, 0, "o pão → os ___", ["pães", "pões", "pais"], "pães",
    "Pão → pães, como pan → panes. Muchas veces, cuando el español dice -anes, el portugués dice -ães (ojo: vulcão → vulcões).")
 ch(W, 0, "a mão → as ___", ["mãos", "mães", "mão"], "mãos",
    "Mão → mãos, como mano → manos. Mães es otra palabra: las madres.")
-ch(W, 0, "o homem → os ___", ["homens", "homems", "homes"], "homens",
-   "-m → -ns en el plural: homem → homens, viagem → viagens.")
-ch(W, 0, "o papel → os ___", ["papéis", "papeis", "papels"], "papéis",
-   "-el → -éis, con tilde: papel → papéis, hotel → hotéis.")
-ch(W, 0, "o ônibus → os ___", ["ônibus", "ônibuses", "ônibis"], "ônibus",
-   "Las palabras terminadas en -s átona no cambian: o ônibus, os ônibus; o lápis, os lápis.")
+ch(W, 0, "o homem → os ___", ["homens", "homem", "ombros"], "homens",
+   "-m → -ns en el plural: homem → homens, viagem → viagens. *Ombros* son los hombros.")
+ch(W, 0, "___ → -éis", ["o hotel", "o bar", "o mês"], "o hotel",
+   "-el → -éis, con tilde: papel → papéis, hotel → hotéis. *Bar* hace *bares* y *mês*, *meses*.",
+   prompt="«Papel» hace «papéis». ¿Cuál hace lo mismo?")
+ch(W, 0, "___ → igual no plural", ["o ônibus", "o mês", "o país"], "o ônibus",
+   "Las palabras terminadas en -s átona no cambian: o ônibus, os ônibus; o lápis, os lápis. *Mês* y *país* cargan la voz al final y sí cambian: *meses*, *países*.",
+   prompt="¿Cuál queda igual en plural?")
 ch(W, 0, "o mês → os ___", ["meses", "mês", "messes"], "meses",
    "-s tónica → -es: mês → meses, país → países. El circunflejo se pierde en meses.")
 ch(W, 1, "___ leite está frio.", ["O", "A", "Os"], "O",
    "Leite es masculino en portugués: o leite. El español «la leche» engaña.")
 ch(W, 1, "___ árvore é alta.", ["A", "O", "Um"], "A",
    "Árvore es femenino: a árvore (el árbol). Por eso: alta.")
-ch(W, 1, "Tenho ___ mensagem.", ["uma", "um", "una"], "uma",
+ch(W, 1, "Tenho ___ mensagem.", ["uma", "um", "umas"], "uma",
    "Casi todas las palabras en -agem son femeninas: uma mensagem, a viagem (ojo: o personagem).")
 ch(W, 1, "___ dor é forte.", ["A", "O", "Um"], "A",
    "Dor es femenino en portugués: a dor (el dolor), uma dor forte.")
@@ -331,26 +334,26 @@ ch(W, 0, "___ praias do Rio são lindas.", ["As", "A", "Os"], "As",
    "Artículo femenino plural: as, que concuerda con praias.")
 ch(W, 0, "Tenho ___ amigos em Niterói.", ["uns", "um", "umas"], "uns",
    "Indefinido masculino plural: uns (unos). Femenino: umas.")
-ch(W, 0, "___ água de coco, por favor!", ["Uma", "Um", "Una"], "Uma",
+ch(W, 0, "___ água de coco, por favor!", ["Uma", "Um", "Umas"], "Uma",
    "Água es femenino: uma água. «Una» es español.")
 ch(W, 0, "___ Cristo Redentor é lindo.", ["O", "Os", "A"], "O",
    "Masculino singular: o Cristo.")
-ch(W, 1, "Estou ___ praia.", ["na", "em a", "no"], "na",
+ch(W, 1, "Estou ___ praia.", ["na", "à", "no"], "na",
    "em + a = na, siempre contraído. Praia es femenino: na praia.")
-ch(W, 1, "O hotel é perto ___ metrô.", ["do", "de o", "da"], "do",
+ch(W, 1, "O hotel é perto ___ metrô.", ["do", "ao", "da"], "do",
    "de + o = do. Metrô es masculino: perto do metrô.")
-ch(W, 1, "Vou ___ Maracanã.", ["ao", "a o", "à"], "ao",
+ch(W, 1, "Vou ___ Maracanã.", ["ao", "à", "em"], "ao",
    "a + o = ao. El Maracanã es masculino (o estádio): ao Maracanã.")
 ch(W, 1, "Vou ___ praia.", ["à", "a", "á"], "à",
    "La preposición *a* + el artículo *a* se funden en *à*, con acento grave (la *crase*): *vou à praia*. Con acento agudo (*á*) no marca esta fusión: la crase siempre es grave (*à*).")
-ch(W, 1, "Um passeio ___ calçadão.", ["pelo", "por o", "polo"], "pelo",
+ch(W, 1, "Um passeio ___ calçadão.", ["pelo", "pela", "por"], "pelo",
    "*Por* + artículo se contrae siempre: *pelo, pela, pelos, pelas*. ✗*por o* no existe, a diferencia del español «por el».")
-ch(W, 1, "A casa ___ Bia é em Santa Teresa.", ["da", "de a", "do"], "da",
+ch(W, 1, "A casa ___ Bia é em Santa Teresa.", ["da", "do", "na"], "da",
    "de + a = da: a casa da Bia. Bia lleva artículo femenino.")
-ch(W, 1, "Estou ___ bar da Lapa.", ["num", "em o", "numa"], "num",
-   "em + um = num (también em um). Bar es masculino: num bar.",
+ch(W, 1, "Estou ___ bar da Lapa.", ["num", "no", "numa"], "num",
+   "em + um = num (también em um). Bar es masculino: num bar. *No bar* es «en el bar».",
    prompt="«Estoy en un bar de Lapa.» Elegí la forma correcta.")
-ch(W, 2, "A chave está em cima ___ mesa.", ["da", "de a", "do"], "da",
+ch(W, 2, "A chave está em cima ___ mesa.", ["da", "do", "na"], "da",
    "Las locuciones con *de* contraen con el artículo: *em cima de* + *a mesa* da *em cima da mesa*. Es obligatorio, no como «de la» en español.")
 ch(W, 2, "O gato está embaixo ___ cadeira.", ["da", "de", "na"], "da",
    "*Embaixo de* («debajo de») contrae su *de* con el artículo: *embaixo da cadeira*, *embaixo do sofá*. En portugués *de + a* nunca queda separado.")
@@ -464,7 +467,7 @@ ch(W, 1, "O açaí é ___.", ["roxo", "vermelho", "roxa"], "roxo",
 ch(W, 1, "O céu está ___.", ["cinza", "cinzas", "cinzenta"], "cinza",
    "Gris = cinza (de «ceniza»); como color suele quedar invariable: o céu está cinza, camisas cinza.",
    prompt="«El cielo está gris.»")
-ch(W, 2, "A praia é ___ bonita.", ["muito", "muy", "muita"], "muito",
+ch(W, 2, "A praia é ___ bonita.", ["muito", "muita", "muitas"], "muito",
    "Ante adjetivo, muito es invariable y significa «muy». «Muy» no existe.")
 ch(W, 2, "Tenho ___ amigas no Rio.", ["muitas", "muito", "muita"], "muitas",
    "Ante sustantivo, muito concuerda: muitas amigas.")
@@ -674,7 +677,7 @@ ty(W, 1, "Escribí la forma de «conhecer» para «eu».", "eu ___", "conheço",
 # partes: 0 ir, vir, fazer, dizer, trazer · 1 poder … pedir · 2 sin diptongos e invitaciones
 # ============================================================================
 W = 6
-ch(W, 0, "Eles ___ à praia.", ["vão", "van", "vai"], "vão",
+ch(W, 0, "Eles ___ à praia.", ["vão", "vai", "vamos"], "vão",
    "ir: eu vou, ele vai, nós vamos, eles vão.")
 ch(W, 0, "Você ___ à festa?", ["vem", "vêm", "vens"], "vem",
    "vir: você vem (tercera del singular). Vêm, con circunflejo, es el plural (eles vêm); vens es la forma de tu.")
@@ -695,7 +698,7 @@ ch(W, 1, "Eu ___ o Cristo da janela.", ["vejo", "vê", "veio"], "vejo",
    "ver → eu vejo.", prompt="«Veo el Cristo desde la ventana.»")
 ch(W, 1, "Eles ___ o jornal.", ["leem", "lê", "lemos"], "leem",
    "ler → eles leem. Desde el Acuerdo de 1990, leem y veem van sin circunflejo.")
-ch(W, 1, "Eu ___ de casa às oito.", ["saio", "sai", "sao"], "saio",
+ch(W, 1, "Eu ___ de casa às oito.", ["saio", "sai", "saem"], "saio",
    "sair → eu saio (salgo).")
 ch(W, 1, "Eu ___ um chope.", ["peço", "pede", "peça"], "peço",
    "pedir → eu peço (pido).")
@@ -794,7 +797,7 @@ ch(W, 0, "___ reais", ["cem", "cento", "cento e"], "cem",
    "100 justo = cem; cento solo va seguido de algo: cento e dez.", prompt="«100 reales»")
 ch(W, 1, "___ segunda eu trabalho.", ["Na", "No", "Em"], "Na",
    "Segunda(-feira) es femenino: na segunda.", prompt="«El lunes trabajo.»")
-ch(W, 1, "___ sábado tem feira.", ["No", "Na", "Em o"], "No",
+ch(W, 1, "___ sábado tem feira.", ["No", "Na", "Num"], "No",
    "Sábado es masculino: no sábado.", prompt="«El sábado hay feria.»")
 ch(W, 1, "«jueves» → ___", ["quinta-feira", "quarta-feira", "terça-feira"], "quinta-feira",
    "Se cuenta desde el domingo: segunda (lunes), terça, quarta, quinta (jueves), sexta.",
@@ -1004,7 +1007,7 @@ ch(W, 1, "Vou ___ ônibus.", ["de", "em", "a"], "de",
    "Medio de transporte: de + medio sin artículo: de ônibus.")
 ch(W, 1, "A gente vai ___ pé. (caminando)", ["a", "de", "em"], "a",
    "«A pie» es *a pé*, con la misma preposición que en español y tilde en *pé*. Ojo: *de pé* significa «parado, de pie», no el medio de transporte.")
-ch(W, 1, "O ônibus passa ___ praia.", ["pela", "por a", "pelo"], "pela",
+ch(W, 1, "O ônibus passa ___ praia.", ["pela", "pelo", "à"], "pela",
    "*Por* + *a* se contrae siempre en *pela*: *o ônibus passa pela praia*. ✗*por a* no existe, aunque en español digamos «por la».")
 ch(W, 1, "Eu ___ o metrô em Botafogo.", ["pego", "pega", "pegamos"], "pego",
    "Tomar un transporte = pegar: eu pego o metrô.")
@@ -1096,12 +1099,12 @@ ch(W, 0, "___ pais moram em Rosario.", ["Meus", "Meu", "Minhas"], "Meus",
    "Pais es masculino plural: meus pais.", prompt="«Mis padres viven en Rosario.»")
 ch(W, 0, "Essa mala é ___.", ["minha", "mia", "meu"], "minha",
    "El posesivo concuerda con lo poseído (a mala): minha.", prompt="«Esa valija es mía.»")
-ch(W, 0, "Estou ___ casa da minha avó.", ["na", "em a", "no"], "na",
+ch(W, 0, "Estou ___ casa da minha avó.", ["na", "à", "no"], "na",
    "*Em* + *a casa* se contrae: *na casa da minha avó*. ✗*em a* no existe.")
-ch(W, 0, "o carro ___", ["dele", "de ele", "seu"], "dele",
+ch(W, 0, "o carro ___", ["dele", "dela", "seu"], "dele",
    "«De él» sin ambigüedad: dele, siempre contraído y después del sustantivo. Seu se entiende «de você».",
    prompt="«el auto de él»")
-ch(W, 0, "a mãe ___", ["dela", "de ela", "sua"], "dela",
+ch(W, 0, "a mãe ___", ["dela", "dele", "sua"], "dela",
    "«De ella» se contrae en *dela* y va detrás del sustantivo: *a mãe dela*. Se prefiere a *sua*, que con *você* se entiende «tuya».", prompt="«la madre de ella»")
 ch(W, 0, "a ___ casa", ["nossa", "nosso", "nossas"], "nossa",
    "Casa es femenino: a nossa casa.", prompt="«nuestra casa»")
@@ -1317,7 +1320,7 @@ ch(W, 0, "___ o favor de esperar.", ["Faça", "Faço", "Fazes"], "Faça",
    "Del eu del presente: faço → faça.", prompt="Elegí el imperativo formal de «fazer».")
 ch(W, 0, "___ paciente!", ["Seja", "É", "Sejam"], "Seja",
    "ser → seja, irregular. *Seje* se oye mucho, pero es un error.", prompt="«¡Sea paciente!»")
-ch(W, 0, "___ embora!", ["Vá", "Va", "Vás"], "Vá",
+ch(W, 0, "___ embora!", ["Vá", "Vai", "Vou"], "Vá",
    "ir → vá (formal, con tilde). En el habla: vai!", prompt="Elegí el imperativo formal de «ir».")
 ch(W, 0, "___ cá!", ["Vem", "Venha", "Vens"], "Vem",
    "Entre amigos se usa la forma de tu, igual a la tercera del presente: vem cá! Venha es la formal.",
@@ -1429,11 +1432,12 @@ ty(W, 0, "Escribí el imperativo formal de «dar».", "dar → ___", "dê", "dar
 # partes: 0 palabras, artículos, contracciones · 1 presente y perfeito · 2 posesivos, lugares, trampas
 # ============================================================================
 W = 13
-ch(W, 0, "a estação → as ___", ["estações", "estaçãos", "estaçães"], "estações",
-   "-ão → -ões (como -ones en español).")
+ch(W, 0, "___ → -ões", ["a estação", "o alemão", "o irmão"], "a estação",
+   "-ão → -ões (como -ones en español): *estações*. *Alemão* hace *alemães* y *irmão*, *irmãos*.",
+   prompt="¿Cuál hace el plural en -ões?")
 ch(W, 0, "___ viagem foi ótima.", ["A", "O", "Um"], "A",
    "Casi todas las palabras en -agem son femeninas: a viagem (ojo: o personagem).")
-ch(W, 0, "Estou ___ praia do Leblon.", ["na", "em a", "no"], "na",
+ch(W, 0, "Estou ___ praia do Leblon.", ["na", "à", "no"], "na",
    "*Em* + *a* se contrae en *na*: *estou na praia*. El artículo de *praia* es femenino, así que no puede ser *no*.")
 ch(W, 1, "A gente ___ no Rio.", ["mora", "moramos", "moram"], "mora",
    "a gente + tercera del singular.")
@@ -1441,9 +1445,9 @@ ch(W, 1, "Ontem eles ___ aqui em casa.", ["vieram", "viram", "vierem"], "vieram"
    "vir → vieram (vinieron); viram es de ver.", prompt="«Ayer vinieron a casa.»")
 ch(W, 1, "Na sexta nós ___ jantar fora.", ["vamos", "vamos a", "vai"], "vamos",
    "ir + infinitivo sin «a»: vamos jantar.")
-ch(W, 2, "A casa ___ é linda.", ["dela", "de ela", "sua"], "dela",
+ch(W, 2, "A casa ___ é linda.", ["dela", "dele", "sua"], "dela",
    "«De ella» es *dela*, detrás del sustantivo: *a casa dela*. *Sua* se entendería «tu» (de *você*).", prompt="«La casa de ella es linda.»")
-ch(W, 2, "___ lindas", ["muito", "muitas", "muy"], "muito",
+ch(W, 2, "___ lindas", ["muito", "muitas", "muita"], "muito",
    "Ante adjetivo, muito es invariable: muito lindas.", prompt="«muy lindas»")
 
 cz(W, 0, "Passo ___ calçadão. (por + o)", "pelo", "*Por* + *o* da *pelo*: *passo pelo calçadão*. La contracción con *por* es obligatoria.")
