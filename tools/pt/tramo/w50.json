@@ -46,9 +46,9 @@
     ],
     "vf": [
       ["O dicionário de Marta foi pensado para falantes de espanhol.", "verdadeiro"],
-      ["Segundo Marta, “chutar o balde” significa morrer.", "falso"],
+      ["Segundo Marta, “chutar o balde” significa morrer.", "falso", "é desistir de tudo, perder a paciência de vez"],
       ["A expressão “cair a ficha” vem da época dos telefones públicos.", "verdadeiro"],
-      ["Marta recomenda que os alunos decorem o dicionário dela.", "falso"],
+      ["Marta recomenda que os alunos decorem o dicionário dela.", "falso", "foi feito para consultar, não para decorar"],
       ["O dicionário de Marta também será lançado na Argentina.", "não se diz"]
     ],
     "hunt": {

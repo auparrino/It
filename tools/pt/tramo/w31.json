@@ -40,9 +40,9 @@
     ],
     "vf": [
       ["O Correio do Vale é publicado uma vez por semana.", "verdadeiro"],
-      ["A tiragem do jornal hoje é maior do que nos anos de maior sucesso.", "falso"],
+      ["A tiragem do jornal hoje é maior do que nos anos de maior sucesso.", "falso", "caíra para pouco mais de mil"],
       ["Tiago já trabalhou em um jornal digital de Salvador.", "não se diz"],
-      ["Marlene disse que nunca pensou em fechar o jornal.", "falso"],
+      ["Marlene disse que nunca pensou em fechar o jornal.", "falso", "Ela respondeu que pensava nisso todos os dias"],
       ["Segundo Tiago, quinhentos assinantes bastariam para sustentar o site.", "verdadeiro"]
     ],
     "hunt": {

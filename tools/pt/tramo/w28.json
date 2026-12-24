@@ -87,7 +87,8 @@
       ],
       [
         "O autor propõe que os vestibulandos sorteiem o curso.",
-        "falso"
+        "falso",
+        "nem que os vestibulandos sorteiem o curso"
       ],
       [
         "O autor dá aulas em um cursinho.",
@@ -99,7 +100,8 @@
       ],
       [
         "A senhora do supermercado ficou insatisfeita com a escolha.",
-        "falso"
+        "falso",
+        "e pareceu aliviada"
       ]
     ],
     "hunt": {

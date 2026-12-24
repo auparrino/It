@@ -39,9 +39,9 @@
       ["Qual recomendação responde mais diretamente ao isolamento dos calouros?", ["A ampliação dos auxílios estudantis.", "A reformulação das disciplinas de cálculo.", "O acolhimento com veteranos como mentores.", "O acompanhamento da frequência às aulas e do desempenho nas primeiras provas."], "O acolhimento com veteranos como mentores."]
     ],
     "vf": [
-      ["O estudo analisou dados de várias universidades federais.", "falso"],
+      ["O estudo analisou dados de várias universidades federais.", "falso", "em uma universidade federal da região Centro-Oeste"],
       ["Os abandonos concentraram-se no segundo semestre.", "verdadeiro"],
-      ["O relatório considera os auxílios financeiros irrelevantes para a permanência.", "falso"],
+      ["O relatório considera os auxílios financeiros irrelevantes para a permanência.", "falso", "cuja importância, contudo, não se questiona"],
       ["Poucos entrevistados recorreram à monitoria.", "verdadeiro"],
       ["A pesquisa foi financiada pelo governo estadual.", "não se diz"]
     ],

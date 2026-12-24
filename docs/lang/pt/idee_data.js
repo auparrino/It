@@ -45,7 +45,7 @@
       ],
       vf: [
         ["Ricardo Reis é médico.", "verdadeiro"],
-        ["Alberto Caeiro é engenheiro.", "falso"],
+        ["Alberto Caeiro é engenheiro.", "falso", "Alberto Caeiro é um poeta do campo"],
         ["Pessoa é professor em Lisboa.", "não se diz"]
       ],
       hunt: { label: "Tocá las formas de ser y estar", targets: ["é", "são", "somos", "está"] } },
@@ -68,7 +68,7 @@
       ],
       vf: [
         ["O Rio de Janeiro é a capital de 1763 a 1960.", "verdadeiro"],
-        ["Brasília está perto do mar.", "falso"],
+        ["Brasília está perto do mar.", "falso", "no centro do país, longe do mar"],
         ["Salvador é a cidade mais bonita do Brasil.", "não se diz"]
       ],
       hunt: { label: "Tocá los sustantivos en plural", targets: ["capitais", "portos", "igrejas", "portas", "africanos", "reis", "imperadores", "presidentes", "avenidas", "palácios", "ideias"], neutral: ["escravizados"] } },
@@ -91,7 +91,7 @@
       ],
       vf: [
         ["As igrejas estão cheias de manhã.", "verdadeiro"],
-        ["A Baixa nova tem ruas estreitas e irregulares.", "falso"],
+        ["A Baixa nova tem ruas estreitas e irregulares.", "falso", "A Baixa nova é racional: ruas retas"],
         ["O rei de Portugal está em Lisboa nesse dia.", "não se diz"]
       ],
       hunt: { label: "Tocá las contracciones", targets: ["da", "nas", "no", "do", "na", "das", "dos"] } },
@@ -114,7 +114,7 @@
       ],
       vf: [
         ["A canção do sinal é de Zeca Afonso.", "verdadeiro"],
-        ["A ditadura é nova em 1974.", "falso"],
+        ["A ditadura é nova em 1974.", "falso", "tem quase cinquenta anos"],
         ["Celeste Caeiro é de Lisboa.", "não se diz"]
       ],
       hunt: { label: "Tocá las palabras de nacionalidad y de color", targets: ["portugueses", "angolanos", "moçambicanos", "guineenses", "vermelhos"] } },
@@ -137,7 +137,7 @@
       ],
       vf: [
         ["O grupo sonha com uma universidade.", "verdadeiro"],
-        ["Tiradentes morre em Minas Gerais.", "falso"],
+        ["Tiradentes morre em Minas Gerais.", "falso", "morre na forca, no Rio de Janeiro"],
         ["Tiradentes tem filhos.", "não se diz"]
       ],
       hunt: { label: "Tocá los verbos regulares en presente", targets: ["fica", "cobra", "prepara", "decide", "sonham", "trabalha", "denuncia", "recebe", "recebem", "assume", "morre", "nasce", "transforma"] } },
@@ -160,7 +160,7 @@
       ],
       vf: [
         ["Vieira fala aos peixes no dia de Santo Antônio.", "verdadeiro"],
-        ["Vieira tem medo dos colonos.", "falso"],
+        ["Vieira tem medo dos colonos.", "falso", "mas não tem medo"],
         ["Vieira escreve mais de duzentos sermões.", "não se diz"]
       ],
       hunt: { label: "Tocá los verbos irregulares", targets: ["diz", "é", "quer", "querem", "faz", "são", "veem", "sabe", "tem", "dá"], neutral: ["sobe", "ouvir", "ouvem"] } },
@@ -183,7 +183,7 @@
       ],
       vf: [
         ["A princesa Isabel assina a lei num domingo.", "verdadeiro"],
-        ["O Brasil é o primeiro país das Américas a abolir a escravidão.", "falso"],
+        ["O segundo artigo da lei dá terra aos antigos escravizados.", "falso", "o segundo anula as leis contrárias"],
         ["A princesa Isabel é abolicionista desde jovem.", "não se diz"]
       ],
       hunt: { label: "Tocá los números escritos con letras", targets: ["trezentos", "cinco", "milhões", "dois", "setecentas", "mil", "primeiro", "segundo", "terceiro"], neutral: ["um", "uma", "centenas", "milhares"] } },
@@ -206,7 +206,7 @@
       ],
       vf: [
         ["Muitos alunos de Angicos têm mais de quarenta anos.", "verdadeiro"],
-        ["Freire escreve a «Pedagogia do Oprimido» em Pernambuco.", "falso"],
+        ["Freire escreve a «Pedagogia do Oprimido» em Pernambuco.", "falso", "No Chile, ele escreve a «Pedagogia do Oprimido»"],
         ["Os alunos de Angicos pagam pelas aulas.", "não se diz"]
       ],
       hunt: { label: "Tocá los gerundios", targets: ["aprendendo", "lendo", "escrevendo"] } },
@@ -228,7 +228,7 @@
       ],
       vf: [
         ["Os navios chegam a Calicute em maio de 1498.", "verdadeiro"],
-        ["Vasco da Gama sai de Lisboa com dez navios.", "falso"],
+        ["Vasco da Gama sai de Lisboa com dez navios.", "falso", "quatro navios saem de Lisboa"],
         ["Vasco da Gama fala árabe.", "não se diz"]
       ],
       hunt: { label: "Tocá las preposiciones unidas a un artículo", targets: ["pela", "pelas", "pelo", "no", "da", "do", "à", "num"] } },
@@ -248,7 +248,7 @@
       ],
       vf: [
         ["O rei volta para Portugal em 1821.", "verdadeiro"],
-        ["Antes de 1808 o Brasil tem muitas universidades.", "falso"],
+        ["Antes de 1808 o Brasil tem muitas universidades.", "falso", "não pode ter fábricas, jornais nem universidades"],
         ["A viagem de Lisboa ao Rio dura três meses.", "não se diz"]
       ],
       hunt: { label: "Tocá los posesivos y los demostrativos", targets: ["sua", "seu", "nossa", "este", "esta", "aquele", "naquele"] } },
@@ -272,7 +272,7 @@
       ],
       vf: [
         ["Vargas criou a Petrobras em 1953.", "verdadeiro"],
-        ["Vargas chegou ao poder pela primeira vez com uma eleição.", "falso"],
+        ["Vargas chegou ao poder pela primeira vez com uma eleição.", "falso", "Chegou ao poder em 1930, com uma revolução"],
         ["Vargas escreveu a carta na noite de 23 de agosto.", "não se diz"]
       ],
       hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["governou", "chegou", "fechou", "criou", "virou", "foi", "tiraram", "voltou", "cresceu", "exigiram", "deu", "deixou", "ficou", "saiu", "chorou", "atacou"] } },
@@ -297,7 +297,7 @@
       ],
       vf: [
         ["As conferências foram no Casino Lisbonense.", "verdadeiro"],
-        ["O governo organizou as conferências.", "falso"],
+        ["O governo organizou as conferências.", "falso", "o governo se assustou e proibiu as outras"],
         ["Eça e Antero foram amigos a vida toda.", "não se diz"]
       ],
       hunt: { label: "Tocá los imperativos", targets: ["imagine", "preocupe", "esqueça", "leia"] } },
@@ -322,7 +322,7 @@
       ],
       vf: [
         ["Israel reconheceu Aristides em 1966.", "verdadeiro"],
-        ["Salazar perdoou Aristides.", "falso"],
+        ["Salazar perdoou Aristides.", "falso", "Salazar não perdoou"],
         ["Aristides fala cinco línguas.", "não se diz"]
       ],
       hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["passou", "tomou", "assinou", "escaparam", "perdoou", "perdeu", "morreu", "reconheceu", "precisou", "entrou"] } }

@@ -38,10 +38,10 @@
       ["O que sugere a última frase do conto, “não teve pressa”?", ["Que Helena perdeu o ônibus de volta.", "Uma reconciliação com o passado e com o tempo do pai.", "Que Helena decidiu morar na cidade para sempre.", "O cansaço depois de uma noite sem dormir."], "Uma reconciliação com o passado e com o tempo do pai."]
     ],
     "vf": [
-      ["Helena reconheceu a voz da vizinha ao telefone.", "falso"],
+      ["Helena reconheceu a voz da vizinha ao telefone.", "falso", "numa voz de mulher que ela não reconhecera"],
       ["O namorado de Helena não ficou com ela por muito tempo.", "verdadeiro"],
       ["Helena se casou em São Paulo.", "não se diz"],
-      ["Helena conseguiu consertar o relógio da praça.", "falso"],
+      ["Helena conseguiu consertar o relógio da praça.", "falso", "o relógio continuava marcando três e dez"],
       ["A estação ao lado da oficina já não recebia trens.", "verdadeiro"]
     ],
     "hunt": {
