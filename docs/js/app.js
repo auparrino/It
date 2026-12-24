@@ -3914,7 +3914,7 @@
         (it.nopeek ? "</div>" : '<button class="tab" id="peek">👀 ver texto</button></div>' +
         '<div class="peek" id="peektxt" hidden>' + esc(it.stem) + "</div>") + "</div>" +
         '<div class="options">' + it.options.map(function (o, k) {
-          return '<button class="opt" data-opt="' + k + '">' + esc(o) + "</button>";
+          return '<button class="opt" data-opt="' + k + '"' + (it.con && it.con[o] ? ' data-con="' + esc(it.con[o]) + '"' : "") + ">" + esc(o) + "</button>";      // con: the word of the language that says it (oído)
         }).join("") + "</div>";
       stem = "";
     } else if (it.type === "write") {
@@ -7069,6 +7069,7 @@
     Expediente.wire(view.screen, view.ep);
     Hilo.wire();
     if (view.screen === "cadena") Eligiendo.wire("eligiendo", Finos.ep(view.ep), state.unlocked || 1);
+    document.querySelectorAll("[data-regla]").forEach(function (b) { b.onclick = function () { var p = b.dataset.regla.split(":"); Porque.open(+p[0], +p[1]); }; });
     if (window.Debate) Debate.wire(view.screen, view.ep);
     if (window.Reale) Reale.wire(view.screen, view.ep);
     if (window.Escuchar) Escuchar.wire();
@@ -9631,6 +9632,20 @@
     first: function () { return !state.crase; }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     done: function (n, of) { var was = state.crase; state.crase = { pct: Math.max(Math.round(n / of * 100), was ? was.pct : 0), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
   Eligiendo.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
+    // a piece of the text with its glossed words to tap, like the reading itself
+    words: function (ep, s) {
+      return String(s).split(/(\s+)/).map(function (t) {
+        var g = /\S/.test(t) && Letture.glossFor(ep, t);
+        if (!g) return esc(t);
+        glossIndex.push(Letture.bare(t) + " — " + g);
+        return '<span class="w gl" data-gl="' + (glossIndex.length - 1) + '" role="button" tabindex="0">' + esc(t) + "</span>";
+      }).join("");
+    },
+    // the lesson of a chain, when something was missed (apoyo.js)
+    rule: function (ep) {
+      var b = ep.cadena && window.Apoyo ? Apoyo.de("cadena:" + ep.id, course)[0] : null;
+      return b ? '<button class="tab" data-regla="' + b.week + ":" + b.i + '">📖 La regla</button>' : "";
+    },
     fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     done: function (ep, n, of) { var kb = ep.cadena ? "cadenas" : "eligiendo"; state[kb] = state[kb] || {}; state[kb][ep.id] = { pct: Math.round(n / of * 100), at: Date.now() }; gain(10 + n); persist(); renderHeader(); },
     next: function (ep) { if (ep.cadena) leave(); else startRound("lettura", ep.id); } });         // read and chosen: on to its questions

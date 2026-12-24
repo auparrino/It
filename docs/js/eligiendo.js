@@ -73,6 +73,8 @@
   function sirve(ep, week) { return (ep.huecos || propios(ep)).length >= MIN && huecos(ep, week).length >= MIN; }
 
   function esc(s) { return H.esc(s); }
+  // The words with a gloss can be tapped here too: nobody chooses a form in a sentence that is not understood.
+  function palabras(ep, s) { return H.words && ep.gloss ? H.words(ep, s) : esc(s); }
   function start(ep, week) {
     var h = huecos(ep, week);
     S = { id: ep.id, h: h.map(function (x) { return Object.assign({ o: [x.bien].concat(x.mal).map(function (o) { return [Math.random(), o]; }).sort(function (a, b) { return a[0] - b[0]; }).map(function (o) { return o[1]; }), pick: null }, x); }) };
@@ -91,13 +93,13 @@
     if (!S || S.id !== ep.id) start(ep, week);
     var now = toca(), good = S.h.filter(function (x) { return x.pick === x.bien; }).length, lastDone = now < 0 ? S.h.length - 1 : now - 1, w = S.why != null ? S.h[S.why] : lastDone >= 0 ? S.h[lastDone] : null;
     return '<button class="btn ghost" id="elback">← ' + esc(H.back()) + "</button><h1><span lang=\"" + esc(H.tts()) + '">' + esc(ep.title) + "</span></h1>" +
-      '<p class="lead">' + (ep.cadena ? esc(ep.es) + ": la misma palabra, de caso en caso. Tocá la forma que va. " : "Leé y, donde hay dos formas, tocá la que va. ") + (S.h.length - (now < 0 ? 0 : S.h.length - now)) + " de " + S.h.length + "</p>" +
+      '<p class="lead">' + (ep.cadena ? esc(ep.es) + ": la misma palabra, de caso en caso. Tocá la forma que va. " : "Leé y, donde hay dos formas, tocá la que va. ") + (H.words && Object.keys(ep.gloss || {}).length ? "Las " + '<span class="w gl">subrayadas</span>' + " se tocan y dicen qué significan. " : "") + (S.h.length - (now < 0 ? 0 : S.h.length - now)) + "&nbsp;de&nbsp;" + S.h.length + "</p>" +
       '<div class="card"><div class="text el" lang="' + esc(H.tts()) + '">' + parrafos(ep).map(function (t, p) {
         var o = "", at = 0;
-        S.h.forEach(function (x, i) { if (x.p !== p) return; o += esc(t.slice(at, x.at)) + hueco(x, i, now, ep.cadena); at = x.at + x.len; });
-        return "<p>" + o + esc(t.slice(at)) + "</p>";
+        S.h.forEach(function (x, i) { if (x.p !== p) return; o += palabras(ep, t.slice(at, x.at)) + hueco(x, i, now, ep.cadena); at = x.at + x.len; });
+        return "<p>" + o + palabras(ep, t.slice(at)) + "</p>";
       }).join("") + "</div></div>" +
-      '<div class="el-why" id="elwhy" aria-live="polite">' + (now < 0 ? "<b>" + good + " de " + S.h.length + " a la primera</b>" + '<button class="btn" id="elfin">' + (ep.cadena ? "Listo" : "Seguir con las preguntas") + "</button>" : "") +
+      '<div class="el-why" id="elwhy" aria-live="polite">' + (now < 0 ? "<b>" + good + " de " + S.h.length + " a la primera</b>" + (good < S.h.length && H.rule ? H.rule(ep) : "") + '<button class="btn" id="elfin">' + (ep.cadena ? "Listo" : "Seguir con las preguntas") + "</button>" : "") +
         (w ? '<p class="' + (w.pick === w.bien ? "si" : "no") + '"><b lang="' + esc(H.tts()) + '">' + esc(w.bien) + "</b> " + H.mk(w.why) + "</p>" : now === 0 ? "<p>Tocá la forma que va en el primer lugar.</p>" : "") + "</div>";
   }
   function wire(screen, ep, week) {

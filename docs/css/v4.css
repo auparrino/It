@@ -258,6 +258,7 @@ body.ingame #app > .card::before { content: none; }
 .prompt { color: var(--prim); }
 .opt { border: 0; border-radius: 16px; background: var(--hoja); color: var(--tin); min-height: 58px; font-size: 1.14rem;
   box-shadow: 0 0 0 1.5px var(--fil), 0 3px 0 1px var(--fil); }
+.opt[data-con]::after { content: attr(data-con); display: block; margin-top: 3px; font-size: 1rem; font-style: italic; font-weight: 400; opacity: .78; }
 .opt:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 0 0 1.5px var(--fil), 0 1px 0 1px var(--fil); }
 body.ingame .opt.right, .opt.right, html[data-theme] .opt.right { background: var(--bien); color: var(--hoja); box-shadow: none; opacity: 1; }
 .opt.right::before { background: color-mix(in srgb, var(--hoja) 25%, transparent); border-color: transparent; color: inherit; }

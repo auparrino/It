@@ -76,6 +76,7 @@
     { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { lang: "eligiendo_data.js" }, { core: "eligiendo.js" }, { lang: "crase_data.js", solo: ["pt"] }, { core: "crase.js" }, { lang: "verbos_data.js" }, { core: "verbos.js" },
     { lang: "oido_data.js" }, { lang: "calcos_data.js", solo: ["it", "pt"] }, { lang: "cadena_data.js", solo: ["de", "el"] }, { core: "finos.js" },
     { lang: "devolucion_data.js" }, { core: "devolucion.js" },
+    { lang: "apoyo_data.js" }, { core: "apoyo.js" },
     { lang: "porque_data.js" }, { core: "porque.js" },
     { lang: "escritura_plus_data.js" }, { core: "escritura_plus.js" },
     { lang: "grilla_data.js" }, { core: "grilla.js" },

@@ -266,6 +266,9 @@
   function blockFor(it, ctx) {
     ctx = ctx || {};
     var course = ctx.course;
+    // a duel, a calque, a chain…: the block it points to (apoyo.js)
+    var ap = root.Apoyo && it && course ? root.Apoyo.de(it.id, course)[0] : null;
+    if (ap) return found(ap, 0, true);
     if (!course || !eligibleForBlock(it) || /^duel:/.test(it.id || "") || it.src === "duello") return null;
     var I = index(course);
     if (!I.N) return null;

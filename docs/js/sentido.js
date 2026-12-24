@@ -15,9 +15,11 @@
   function abiertos(week) { return D.filter(function (x) { return x.week <= (week || 1); }); }
   function deLaSemana(week) { return D.filter(function (x) { return x.week === week; }); }
   function sinPunto(s) { return String(s).replace(/[.\s]+$/, ""); }
+  // a word of the pair the course has not taught yet, in sight: {word: Spanish}
+  function glosa(g) { var k = Object.keys(g || {}); return k.length ? " (" + k.map(function (w) { return w + ": " + g[w]; }).join(" · ") + ")" : ""; }
   function item(x, k, rnd) {
     var q = x.q[k], ok = q[1] === "a" ? x.a : x.b, o = (rnd || Math.random)() < 0.5 ? [x.a, x.b] : [x.b, x.a];
-    return { id: "sent:" + x.id + ":" + k, src: "sentido", type: "choice", topic: "sentido", prompt: "¿Cuál dirías?", stem: q[0], stemEs: true,
+    return { id: "sent:" + x.id + ":" + k, src: "sentido", type: "choice", topic: "sentido", prompt: "¿Cuál dirías?" + glosa(x.gloss), stem: q[0], stemEs: true,
              options: o, answer: ok, accept: [ok], // the one that goes here first: the short correction shows only that sentence
              note: [["a", "ea"], ["b", "eb"]].sort(function (m, n) { return (n[0] === q[1]) - (m[0] === q[1]); }).map(function (m) { return "*" + sinPunto(x[m[0]]) + "*: " + sinPunto(x[m[1]]) + ". "; }).join("") + x.why, say: ok };
   }

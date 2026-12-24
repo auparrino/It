@@ -30,9 +30,11 @@
   function byId(L, id) { return L.filter(function (x) { return x.id === id; })[0] || null; }
 
   function oidoItem(x, s, rnd) {
-    var dicho = s === "b" ? x.b : x.a, es = s === "b" ? x.eb : x.ea;
+    var dicho = s === "b" ? x.b : x.a, es = s === "b" ? x.eb : x.ea, par = x.son.split(" / "), con = {};
+    // the word of each option in sight: it is the ear that is asked, not whether the word is known
+    con[x.ea] = par[0]; con[x.eb] = par[1];
     return { id: "oido:" + x.id + ":" + s, src: "oido", type: "listen", topic: "oido", week: x.week, prompt: "Escuchá: ¿qué dijo?", stem: dicho,
-             options: mezcla([x.ea, x.eb], rnd), answer: es, accept: [es], say: dicho,
+             options: mezcla([x.ea, x.eb], rnd), con: con, answer: es, accept: [es], say: dicho,
              nopeek: true, note: x.why + " Dijo «*" + dicho.replace(/[.!]$/, "") + "*», no «*" + (s === "b" ? x.a : x.b).replace(/[.!]$/, "") + "*» (" + x.son + ")." };
   }
   function calcoItem(x, rnd) {
@@ -95,7 +97,8 @@
       });
       text += (p ? "\n\n" : "") + out;
     });
-    return { id: x.id, title: x.t, es: x.es, week: x.week, text: text, huecos: hs, questions: [], cadena: 1 };
+    var g = x.gloss || {};
+    return { id: x.id, title: x.t, es: x.es, week: x.week, text: text, gloss: root.Expediente && root.Letture ? root.Expediente.glosas({ text: text, gloss: g }) : g, huecos: hs, questions: [], cadena: 1 };
   }
 
   var api = { OIDO: O, CALCOS: C, CADENAS: K, oido: oido, calcos: calcos, cadenas: cadenas, ep: ep, reviewItem: reviewItem, name: LG.name || "" };
