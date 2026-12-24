@@ -3914,7 +3914,7 @@
     var prompt = (it.retry ? '<div class="badge-new">🔁 Para revisar</div>' : "") +
       (it.unamas && window.UnaMas ? UnaMas.badge(it) : "") +
       (it.mio && !it.retry ? '<div class="badge-new">\u270d\ufe0f Tu frase, tal cual la escribiste</div>' : "") +
-      '<div class="prompt">' + mk(DV ? DV.plain(it.prompt || "") : it.prompt || "") + "</div>" +
+      '<div class="prompt"><span>' + mk(DV ? DV.plain(it.prompt || "") : it.prompt || "") + "</span></div>" +
       (it.type === "guess" ? formulaHtml(it.frase) : "") +
       // a check of the lesson missed comes back with its rule in sight
       (it.ruleShown && !it.retry && DV && DV.retryNote(Object.assign({}, it, { note: it.ruleShown })) ? '<div class="note">📐 ' + mk(DV.plain(DV.retryNote(Object.assign({}, it, { note: it.ruleShown })))) + "</div>" : "") +

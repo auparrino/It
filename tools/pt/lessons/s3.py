@@ -41,7 +41,7 @@ LESSONS = {
          "a necesitar."},
 
  {"h": "Irregulares: la 3.ª plural del perfeito",
-  "r": "Tomá *eles* del perfeito y sacá *-ram*: *fizeram → fizer*, "
+  "r": "Tomá *eles* del perfeito y sacá *-am*: *fizeram → fizer*, "
        "*tiveram → tiver*, *puderam → puder*. Después, las mismas "
        "terminaciones: *fizermos, fizerem*.",
   "table": {"head": ["Infinitivo", "Perfeito (eles)", "Futuro do subj.", "Ejemplo"],

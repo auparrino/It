@@ -39,6 +39,14 @@
     "tarda": function () { return g(22, 62) + '<circle class="lm" cx="62" cy="36" r="24"/><path class="tr" d="M62 36V12a24 24 0 0 1 22 34z"/><path class="mv" d="M62 36V18M62 36l16 8"/>'; },
     "falta": function () { return g(20, 60, "otro") + '<path class="mv pun" d="M62 60v-3a9 9 0 0 1 18 0v3zM71 26a7 7 0 1 0 .1 0"/>' + '<path class="tie" d="M34 44H54"/>'; },
     "feo": function () { return '<circle class="lm" cx="48" cy="36" r="26"/><path class="mv" d="M36 26l6 4M60 26l-6 4M38 50q10-9 20 0"/>'; },
+    "no-me-sale": function () { return g(16, 62) + '<rect class="lm" x="70" y="8" width="13" height="56" rx="3"/><path class="mv" d="M28 40H62Q64 22 46 20"/><path class="head" d="M36 20l12-6v12z"/>'; },
+    "perdon": function () { return g(16, 66) + globo('<path class="tr" d="M59 40c-10-7-12-10-12-14 0-6 8-8 12-2 4-6 12-4 12 2 0 4-2 7-12 14z"/>'); },
+    /* ------------------------------------------- yo, vos, él, nosotros */
+    "yo": function () { return g(48, 62) + '<path class="mv" d="M80 20Q78 42 66 46"/><path class="head" d="M57 49l11-9 2 11z"/>'; },
+    "vos-tu": function () { return g(18, 62, "otro") + g(76, 62) + fl(32, 44, 60, 44); },
+    "el-o-ella": function () { return g(14, 64, "otro") + g(36, 64, "otro") + g(80, 58) + '<path class="mv pun" d="M46 44L68 40"/>'; },
+    "nosotros": function () { return '<ellipse class="lm" cx="48" cy="40" rx="40" ry="28"/>' + g(36, 56) + g(60, 56); },
+    "lo-atrae": function () { return '<path class="mv" d="M24 14H14a22 22 0 0 0 0 44h10M24 14v10H15M24 58V48H15"/>' + '<path class="tie" d="M30 28h14M30 44h14"/>' + caja(52, 24, "tr", 24) + fl(94, 36, 80, 36); },
     /* ----------------------------------- quién hace, quién recibe */
     "el-que-hace": function () { return g(20, 58) + fl(36, 44, 60, 44) + caja(66, 34); },
     "lo-que-recibe": function () { return g(20, 58, "otro") + fl(36, 44, 60, 44) + caja(64, 33, "tr"); },

@@ -26,7 +26,7 @@
         [14, "La «a» de persona no existe en portugués: *vejo o Pedro, espero o Pedro, ajudo o Pedro*. Ojo con *espero a Bia*: esa *a* es el artículo, «la Bia».", 0, 1],
         [14, "*Gostar* y *precisar* piden *de*, que el castellano no pone: *gosto **de** samba*, me gusta el samba; *preciso **de** ajuda*, necesito ayuda.", 0, 1],
         [14, "«Voy **a** salir», «vamos **a** comer»: en portugués el verbo va pegado. *Vou sair, vamos comer*.", 0, 1],
-        [14, "Hambre, sueño y frío no se tienen: se está **con** ellos. *Estou **com** fome*."],
+        [14, "Hambre, sueño y frío: en Brasil casi siempre se está **con** ellos. *Estou **com** fome*. *Tenho fome* se entiende y está bien, pero se oye menos."],
         [14, "Para llamar por teléfono, la llamada va hacia alguien: *ligo **para** o Pedro*."],
         [14, "*Apaixonado **por***, enamorado de; *preocupado **com***, preocupado por. Los dos cambian."]
       ],

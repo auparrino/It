@@ -281,14 +281,14 @@ LESSONS = {
 
  {"h": "-agem: casi siempre femenino",
   "r": "Las palabras en *-agem* (español *-aje*) son casi siempre **femeninas**: *a "
-       "viagem, a mensagem, a garagem, a paisagem* (excepciones: *o personagem, o pajem*).",
+       "viagem, a mensagem, a garagem, a paisagem* (excepción: *o pajem*; *personagem* va con los dos, *o* y *a*).",
   "ex": [["*a* viag*em*", "el viaje"],
          ["*a* mensag*em*", "el mensaje"],
          ["*uma* paisag*em* linda", "un paisaje lindo"],
          ["*as* viag*ens*", "los viajes: plural en -ns"]],
   "warn": "«O viagem» es el error más oído de los argentinos en Brasil. "
           "Pensá al revés del español: *-aje* es masculino, *-agem* es "
-          "femenino (salvo excepciones como *o personagem*)."},
+          "femenino (*personagem* va con *o* y con *a*)."},
 
  {"h": "Decir qué hay: tem y há",
   "q": [{"prompt": "«Hay un boteco ahí» (como se dice en Brasil):", "answer": "Tem um boteco ali.", "options": ["Tem um boteco ali.", "Têm um boteco ali.", "Está um boteco ali."], "why": "«Hay», en Brasil, es *tem*, siempre en singular; *têm* es «ellos tienen»."}],
@@ -1799,7 +1799,7 @@ LESSONS = {
  {"h": "Plurales y géneros",
   "q": [{"prompt": "Plural de «a estação»:", "answer": "as estações", "options": ["as estações", "os estações", "as estação"], "why": "Pista: «estaciones» termina en *-ones*, y entonces va *-ões*: *estações*. Y sigue siendo femenina: *as*."}],
   "r": "*-ão → -ões* (casi siempre), *-l → -is*, *-m → -ns*. Géneros al "
-       "revés: *o leite, a árvore*, y casi todo *-agem* femenino (excepciones: *o personagem, o pajem*).",
+       "revés: *o leite, a árvore*, y casi todo *-agem* femenino (excepción: *o pajem*; *personagem* va con los dos, *o* y *a*).",
   "ex": [["limão → *limões*, pão → *pães*, mão → *mãos*", "los tres plurales de -ão"],
          ["animal → *animais*, papel → *papéis*", "-l → -is"],
          ["homem → *homens*", "-m → -ns"],
