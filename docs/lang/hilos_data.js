@@ -52,7 +52,7 @@
       l: {
         it: ["i-07"],
         pt: ["i-04", "ex-01", "w-39", "c-cravos", "w-49"],
-        de: ["w-08", "w-41"],
+        de: ["w-08", "ex-11", "w-41"],
         el: ["w-47b"]
       } },
     { id: "constituciones", t: "Escribir las reglas de todos",
@@ -76,7 +76,7 @@
       l: {
         it: ["ex-04", "c-levi"],
         pt: ["w-51"],
-        de: ["w-32", "w-35", "w-41", "w-42", "ex-08", "w-48"],
+        de: ["ex-11", "w-32", "w-35", "w-41", "w-42", "ex-08", "w-48"],
         el: ["ex-03", "ex-08", "w-46", "w-49"]
       } },
     { id: "guerra", t: "La guerra, contada desde abajo",
@@ -84,7 +84,7 @@
       l: {
         it: ["ex-01", "c-levi"],
         pt: ["ex-02"],
-        de: ["w-33", "ex-07"],
+        de: ["ex-10", "w-33", "ex-07"],
         el: ["ex-01", "w-12", "w-13", "ex-03", "w-26", "w-31", "w-41", "w-42", "w-45", "w-46"]
       } },
     { id: "exilios", t: "Irse esta misma noche",
@@ -138,7 +138,7 @@
       l: {
         it: ["i-02", "i-04", "i-10", "c-machiavelli", "ex-08"],
         pt: ["i-10", "i-11", "w-27"],
-        de: ["w-11", "w-13"],
+        de: ["ex-09", "w-11", "w-13"],
         el: ["w-08", "w-31", "w-34"]
       } },
     { id: "juicios", t: "Condenados",
@@ -170,7 +170,7 @@
       l: {
         it: ["c-galileo", "l-43", "l-44"],
         pt: ["l-48"],
-        de: ["w-17", "ex-04", "w-19"],
+        de: ["ex-10", "w-17", "ex-04", "w-19"],
         el: ["w-14", "w-18", "w-30", "w-49b"]
       } },
     { id: "salud", t: "Enfermarse es asunto de todos",
@@ -240,7 +240,7 @@
       l: {
         it: ["w-21", "cv-27", "w-48"],
         pt: ["w-14", "w-38", "l-42"],
-        de: ["w-46"],
+        de: ["ex-09", "w-46"],
         el: ["w-05b", "w-06", "w-09", "w-09b", "w-46b"]
       } },
     { id: "mesa-y-fiesta", t: "La mesa y la fiesta",
