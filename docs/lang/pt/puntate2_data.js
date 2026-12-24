@@ -56,7 +56,7 @@
         ],
         vf: [
           ["Nise fica tonta com sangue.", "verdadeiro"],
-          ["Há outras mulheres na turma de Nise.", "falso"],
+          ["Há outras mulheres na turma de Nise.", "falso", "Na sala há mais de 150 homens e uma mulher"],
           ["Pirajá da Silva tem filhas.", "não se diz"]
         ],
         hunt: { label: "Tocá los gerundios (lo que está pasando)", targets: ["dando", "trazendo", "olhando", "esperando"] },
@@ -81,7 +81,7 @@
         ],
         vf: [
           ["Nise viaja para o Rio com Mário.", "verdadeiro"],
-          ["A família vai morar em Paris.", "falso"],
+          ["A família vai morar em Paris.", "falso", "Ninguém viaja para Paris"],
           ["Manuel Bandeira escreve um poema para Nise.", "não se diz"]
         ],
         hunt: { label: "Tocá el futuro del habla: vai y el infinitivo que lo sigue", targets: ["vai", "morar", "pagar", "mudar"], neutral: ["comprar"] },
@@ -106,7 +106,7 @@
         ],
         vf: [
           ["Nise vai a pé até o prédio da neurologia.", "verdadeiro"],
-          ["A moça do corredor responde a Nise.", "falso"],
+          ["A moça do corredor responde a Nise.", "falso", "A moça não responde. Passa pela médica e continua"],
           ["Luiza vem de uma família rica.", "não se diz"]
         ],
         hunt: { label: "Tocá las contracciones de por + artículo", targets: ["pelo", "pela"] },
@@ -132,7 +132,7 @@
         ],
         vf: [
           ["A moça sabe francês.", "verdadeiro"],
-          ["Em 1933, Nise perde o concurso.", "falso"],
+          ["Em 1933, Nise perde o concurso.", "falso", "ela faz um concurso difícil e ganha o lugar"],
           ["A enfermeira também lê livros de Marx.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos de movimiento", targets: ["volta", "vai", "entra", "sai", "chega"] },
@@ -159,7 +159,7 @@
         ],
         vf: [
           ["Olga está grávida.", "verdadeiro"],
-          ["Há um juiz e um processo contra Nise.", "falso"],
+          ["Há um juiz e um processo contra Nise.", "falso", "Não há juiz nem processo, só uma frase"],
           ["Graciliano escreve cartas para Olga.", "não se diz"]
         ],
         hunt: { label: "Tocá los posesivos (sua, seu…, dela)", targets: ["sua", "seu", "suas", "dela"] },
@@ -183,7 +183,7 @@
         ],
         vf: [
           ["Nise sai da prisão em junho de 1937.", "verdadeiro"],
-          ["Para Nise, o bairro Alegria é muito bonito.", "falso"],
+          ["Para Nise, o bairro Alegria é muito bonito.", "falso", "O bairro é horrível, conta ela, mas isso não importa"],
           ["Mário espera Nise na porta da prisão.", "não se diz"]
         ],
         hunt: { label: "Tocá los demostrativos (solos o contraídos)", targets: ["aquele", "este", "nesse", "isso", "essa"] },
@@ -208,7 +208,7 @@
         ],
         vf: [
           ["Nise voltou ao serviço público em 1944.", "verdadeiro"],
-          ["Nesses anos, Nise trabalhou num hospital público do Norte.", "falso"],
+          ["Nesses anos, Nise trabalhou num hospital público do Norte.", "falso", "não trabalhou em nenhum hospital público"],
           ["Luiza saiu do hospício em 1937.", "não se diz"]
         ],
         hunt: { label: "Tocá los perfeitos irregulares (de ir, fazer, ter, saber, querer, trazer)", targets: ["foi", "fez", "teve", "soube", "quis", "trouxeram"] },
@@ -234,7 +234,7 @@
         ],
         vf: [
           ["Nise aceitou o trabalho na terapia ocupacional.", "verdadeiro"],
-          ["Nise apertou o botão uma vez.", "falso"],
+          ["Nise apertou o botão uma vez.", "falso", "— Não aperto!"],
           ["O funcionário comprou um bordado.", "não se diz"]
         ],
         hunt: { label: "Tocá los perfeitos regulares de una sola persona (-ou, -eu, -iu)", targets: ["contou", "começou", "aplicou", "acordou", "mandou", "trabalhou", "aceitou", "abriu", "entrou", "olhou", "mudou"], neutral: ["disse", "deu", "quis", "foi", "fizeram", "fez", "trabalharam", "houve"] },
@@ -260,7 +260,7 @@
         ],
         vf: [
           ["Almir estuda pintura de noite.", "verdadeiro"],
-          ["No ateliê, os pacientes copiam revistas de arte.", "falso"],
+          ["No ateliê, os pacientes copiam revistas de arte.", "falso", "Não dê modelos. Não mostre revistas de arte"],
           ["Almir vende os quadros dele no hospital.", "não se diz"]
         ],
         hunt: { label: "Tocá los imperativos (las reglas del taller)", targets: ["ensine", "corrija", "dê", "mostre", "espere"] },
@@ -287,7 +287,7 @@
         ],
         vf: [
           ["Lúcio é um dos nove artistas.", "verdadeiro"],
-          ["Todos os críticos gostaram dos quadros em 1947.", "falso"],
+          ["Todos os críticos gostaram dos quadros em 1947.", "falso", "Outro crítico escreveu que, sem razão, não há arte"],
           ["Lúcio quis a operação.", "não se diz"]
         ],
         hunt: { label: "Tocá los perfeitos irregulares (de fazer, ver, querer)", targets: ["fizeram", "viu", "quis"] },
@@ -311,7 +311,7 @@
         ],
         vf: [
           ["O museu abriu dentro do hospital.", "verdadeiro"],
-          ["O museu vende os quadros dos pacientes.", "falso"],
+          ["O museu vende os quadros dos pacientes.", "falso", "Nada se vende, nada se joga fora"],
           ["Egas Moniz visitou o museu.", "não se diz"]
         ],
         hunt: { label: "Tocá los perfeitos en -ou", targets: ["ganhou", "voltou", "pegou", "guardou", "publicou", "colocou", "ensinou"], neutral: ["ouviu", "voltaram", "abriu", "viu", "pintaram", "fizeram"] },
@@ -338,7 +338,7 @@
         ],
         vf: [
           ["A mãe de Fernando foi costureira.", "verdadeiro"],
-          ["Fernando fala muito bem dos próprios quadros.", "falso"],
+          ["Fernando fala muito bem dos próprios quadros.", "falso", "Responde: «Não sou eu, são as tintas»"],
           ["Nise falou da carta com Fernando.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos que piden preposición (gostar de, sonhar com, acreditar em, pensar em, precisar de)", targets: ["gosta", "sonhou", "acredita", "gostou", "precisou", "pensar"] },
@@ -364,7 +364,7 @@
         ],
         vf: [
           ["Abelardo fez uma casa para a cachorra.", "verdadeiro"],
-          ["Adelina sempre respondia ao bom dia de Nise.", "falso"],
+          ["Adelina sempre respondia ao bom dia de Nise.", "falso", "Ela nunca respondia"],
           ["O diretor gostava de gatos.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos en imperfeito", targets: ["dizia", "eram", "explicava", "sabia", "era", "estava", "falava", "passava", "respondia", "ia", "queria", "melhorava", "dava", "tinha", "chamava", "havia", "reclamavam", "expulsavam"] },
@@ -391,7 +391,7 @@
         ],
         vf: [
           ["Carlos trabalhava numa fábrica de sapatos.", "verdadeiro"],
-          ["Carlos não devolveu o troco a Nise.", "falso"],
+          ["Carlos não devolveu o troco a Nise.", "falso", "lhe devolveu o troco certo"],
           ["A família visitava Carlos aos domingos.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos que llevan el pronombre pegado con guion", targets: ["vê-lo", "traduzi-la", "recebê-la", "respondê-la"] },
@@ -418,7 +418,7 @@
         ],
         vf: [
           ["Jung abrirá a exposição de Zurique.", "verdadeiro"],
-          ["Nise já estudava mitologia na faculdade.", "falso"],
+          ["Nise já estudava mitologia na faculdade.", "falso", "Na faculdade, ninguém falava disso"],
           ["Mário viajou com Nise para a Suíça.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos en futuro simple", targets: ["entenderá", "lerá", "olhará", "procurará", "virá", "chegarão", "ocuparão", "montará", "abrirá", "será", "olharão", "verão", "farão", "dirá"] },
@@ -443,7 +443,7 @@
         ],
         vf: [
           ["Sete de cada dez pacientes voltavam ao hospital.", "verdadeiro"],
-          ["A mãe de Adelina gostou do homem que ela amava.", "falso"],
+          ["A mãe de Adelina gostou do homem que ela amava.", "falso", "A mãe não o aceitou, e ela obedeceu"],
           ["Jung comprou um quadro de Adelina.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos en condicional", targets: ["diria", "pintaria", "escreveria", "fecharia", "seria", "teria", "viriam", "dormiriam", "daria"], neutral: ["queria", "havia", "conhecia", "dizia", "fugia"] },
@@ -469,7 +469,7 @@
         ],
         vf: [
           ["Luís Carlos fez um gato de veludo.", "verdadeiro"],
-          ["Na Casa das Palmeiras havia guardas.", "falso"],
+          ["Na Casa das Palmeiras havia guardas.", "falso", "nenhum guarda, nenhuma grade, nenhuma obrigação"],
           ["Emygdio conhecia Luís Carlos.", "não se diz"]
         ],
         hunt: { label: "Tocá los indefinidos negativos", targets: ["ninguém", "nada", "nenhum", "nenhuma"] },
@@ -494,7 +494,7 @@
         ],
         vf: [
           ["Carlos deixou mais de vinte mil obras.", "verdadeiro"],
-          ["Emygdio nunca mais pintou depois de 1965.", "falso"],
+          ["Emygdio nunca mais pintou depois de 1965.", "falso", "O ateliê continuava aberto, e ele voltou a pintar"],
           ["Mário Pedrosa visitou a Bienal de 1981 com Nise.", "não se diz"]
         ],
         hunt: { label: "Tocá los participios de la voz pasiva (foi / foram / eram + participio)", targets: ["internado", "esquecido", "guardadas", "aposentada", "datado", "chamada", "expostas", "lançado", "elogiados"], neutral: ["aberto", "dito", "feitas", "escrito", "sido", "passado"] },
@@ -521,7 +521,7 @@
         ],
         vf: [
           ["Nise desconfia da ideia de fechar o hospital.", "verdadeiro"],
-          ["Amarante desiste depois da primeira conversa.", "falso"],
+          ["Amarante desiste depois da primeira conversa.", "falso", "Amarante não desiste. Volta à casa dela"],
           ["Nise e Basaglia eram amigos.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos en subjuntivo", targets: ["estejam", "convide", "sejam", "acabem", "comece", "dê", "abram", "haja", "seja"] },
@@ -547,7 +547,7 @@
         ],
         vf: [
           ["O hospital tem hoje o nome de Nise.", "verdadeiro"],
-          ["Nise viu a saída do último paciente.", "falso"],
+          ["Nise viu a saída do último paciente.", "falso", "Ela não viu o final. Morreu em 30 de outubro de 1999 … Em 26 de outubro de 2021 saiu o último paciente internado"],
           ["O último paciente pintava no ateliê.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos en imperfeito", targets: ["era", "admirava", "conhecia", "dizia", "acabava", "podia", "queria"] },

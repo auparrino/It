@@ -7,6 +7,7 @@ gr2-4-05 | bolo → bolos | acá se pregunta cuál abre la o; en el chequeo de l
 gr2-4-06 | cerrada [ô], la de avô | es la o de «nova», que es abierta; la cerrada es la de «novo»
 gr2-14-02 | casa → casarão | pide la casa chica; *casarão* es la grande
 s15 b2 «Para qué sirve el imperfeito» | Faz muito calor. | se pide el pasado («hacía»); con *faz* es hoy
+s2-26-02 | O carro dela é azul. | la consigna dice «de él»; *dela* es de ella
 t4pt1-12-05 | Te llamo mañana. | traduce «Me liga amanhã», que es al revés: llamame vos
 
 # --- pide la norma o lo formal, y la consigna lo dice

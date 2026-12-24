@@ -249,7 +249,7 @@ LESSONS = {
   "tip": "En un texto de opinión no repitas *eu acho*: alterná *a meu ver*, *acredito que*, *defendo que*. Profundización en la semana 47."},
 
  {"h": "Sotaque da semana: Pará",
-  "q": [{"prompt": "En Belém, ¿con qué se toma el açaí?", "answer": "con pescado frito o farinha", "options": ["con pescado frito o farinha", "con granola y banana", "con leche condensada"]}],
+  "q": [{"prompt": "En Belém, ¿con qué se toma el açaí?", "answer": "con pescado frito o farinha", "options": ["con pescado frito o farinha", "con granola y banana", "con leche condensada"], "why": "En Pará acompaña la comida, salado, con harina o pescado. Lo de la granola y la banana es de Río y San Pablo."}],
   "r": "En Belém se usa *tu* con su verbo (*tu vais*, *tu queres*), la *s* final chia como en Río y la exclamación es *égua!*.",
   "ex": [["*Égua*, que calor!", "¡Uh, qué calor!"], ["*Tu vais* ao Círio?", "¿Vas al Círio? (la procesión de octubre en Belém)"], ["Me vê um *açaí* com peixe frito.", "Dame un açaí con pescado frito."]],
   "tip": "En Belém el açaí se toma salado, con pescado o farinha, no como postre. La voz de la app es la estándar: el acento no se oye, las palabras sí."},
@@ -359,7 +359,7 @@ LESSONS = {
            "flexioná si eso aclara quién hace la acción."]},
 
  {"h": "En el habla: para a gente ir",
-  "q": [{"prompt": "«Para que vayamos…» (habla) → Pra a gente ___…", "answer": "ir", "options": ["ir", "irmos", "vamos"]}],
+  "q": [{"prompt": "«Para que vayamos…» (habla) → Pra a gente ___…", "answer": "ir", "options": ["ir", "irmos", "vamos"], "why": "*A gente* lleva el infinitivo como el singular, sin nada: *pra a gente ir*. *Irmos* va con *nós*: *para irmos*."}],
   "r": "El infinitivo pessoal reemplaza a *para que* + subjuntivo: *para "
        "vocês entenderem* = *para que vocês entendam*. Con *a gente*, "
        "verbo sin *-mos*: *pra a gente ir*.",
@@ -370,7 +370,7 @@ LESSONS = {
          "(en el habla, *pra gente ir*). «Pra a gente irmos» es error."},
 
  {"h": "Abrir y cerrar una carta formal",
-  "q": [{"prompt": "¿Cómo se cierra una carta a la gerente de Recursos Humanos?", "answer": "Atenciosamente,", "options": ["Atenciosamente,", "Beijos,", "Um abraço,"]}],
+  "q": [{"prompt": "¿Cómo se cierra una carta a la gerente de Recursos Humanos?", "answer": "Atenciosamente,", "options": ["Atenciosamente,", "Beijos,", "Um abraço,"], "why": "*Atenciosamente* es el cierre formal de siempre. *Um abraço* es para gente con confianza, y *beijos*, para amigos."}],
   "r": "La carta formal abre con *Prezado(a)* + cargo o nombre y coma, dice enseguida para qué escribís y cierra con *Atenciosamente* + nombre completo.",
   "ex": [["*Prezada Sra. Beatriz Andrade*,", "Estimada Sra. Beatriz Andrade:"], ["*Escrevo para* solicitar uma cópia do termo de compromisso.", "Le escribo para solicitar una copia del convenio."], ["*Gostaria de* sugerir uma reunião.", "Quisiera sugerir una reunión."], ["*Desde já, agradeço* a atenção.", "Desde ya, le agradezco la atención."], ["*Atenciosamente*, Lucas Ferreira", "Atentamente, Lucas Ferreira"]],
   "warn": "En una carta formal, nada de *você*: *o senhor*, *a senhora*, con el verbo en 3.ª persona. Mezclar los dos es el error más común.",
@@ -521,7 +521,7 @@ LESSONS = {
            "imperfeito y el futuro do pretérito ya no cambian."]},
 
  {"h": "Pedidos y órdenes",
-  "q": [{"prompt": "«¡Andá!» → Ela pediu que eu ___.", "answer": "fosse", "options": ["fosse", "vá", "for"]}],
+  "q": [{"prompt": "«¡Andá!» → Ela pediu que eu ___.", "answer": "fosse", "options": ["fosse", "vá", "for"], "why": "*Pediu*, en pasado, pide imperfeito do subjuntivo: *que eu fosse*. *Vá* iría con *pede*; *for*, con *quando* o *se*."}],
   "r": "El imperativo pasa a subjuntivo: con verbo en pasado, imperfeito "
        "do subjuntivo: *«Vá!» → pediu que eu fosse*. O *pediu para eu ir*.",
   "more": ["*Pediu para sair*, sin sujeto: sale el mismo que pide (pidió permiso para salir). *Pediu para eu sair*: el que sale soy yo."],
@@ -550,7 +550,7 @@ LESSONS = {
          ["«*Este* é o *meu* bairro.» → Disse que *aquele* era o bairro *dele*.", "Dijo que aquel era su barrio."]]},
 
  {"h": "Preguntas: perguntou se",
-  "q": [{"prompt": "«¿Venís al bloco?» → Ela me perguntou ___ eu ia ao bloco.", "answer": "se", "options": ["se", "que se", "que"]}],
+  "q": [{"prompt": "«¿Venís al bloco?» → Ela me perguntou ___ eu ia ao bloco.", "answer": "se", "options": ["se", "que se", "que"], "why": "Una pregunta de sí o no se cuenta con *se*. Con *que* se cuenta una afirmación: *disse que ia*."}],
   "r": "Preguntas de sí o no: *perguntou se*. Con interrogativo, se "
        "conserva: *perguntou onde*, *quando*, *quanto*. Nunca «perguntou "
        "que se».",
@@ -832,7 +832,7 @@ LESSONS = {
           "*ficamos de* + infinitivo, o *combinamos de*."},
 
  {"h": "Reseñar: presentar, evaluar, recomendar",
-  "q": [{"prompt": "¿Cuál es la fórmula correcta para recomendar?", "answer": "Vale a pena ler.", "options": ["Vale a pena ler.", "Vale o pena ler.", "Vale la pena ler."]}],
+  "q": [{"prompt": "¿Cuál es la fórmula correcta para recomendar?", "answer": "Vale a pena ler.", "options": ["Vale a pena ler.", "Vale o pena ler.", "Vale la pena ler."], "why": "Es *a pena*, femenino y con artículo portugués: *vale a pena*. *La* no es artículo en portugués."}],
   "r": "La *resenha* presenta la obra (quién, cuándo, de qué trata), la evalúa con ejemplos y recomienda, sin contar el final.",
   "ex": [["*Publicado em* 2024, o conto *narra* a volta de uma filha à casa do pai.", "Publicado en 2024, el cuento narra la vuelta de una hija a la casa del padre."], ["*O ponto alto é* a linguagem.", "Lo mejor es el lenguaje."], ["*Por outro lado*, o final *peca por* explicar demais.", "Por otro lado, el final peca de explicar demasiado."], ["O livro *deixa a desejar* no ritmo.", "El libro deja que desear en el ritmo."], ["*Recomendo para quem* gosta de histórias de família.", "Lo recomiendo a quien le gusten las historias de familia."]],
   "warn": "«Peca de» → *peca por*. «Vale la pena» → *vale a pena*, con el artículo portugués.",
@@ -1104,7 +1104,7 @@ LESSONS = {
           "pronunciación: es una *a* sola."},
 
  {"h": "El truco del masculino",
-  "q": [{"prompt": "(Pensá: vou ao mercado) Vou ___ feira.", "answer": "à", "options": ["à", "a", "na"]},
+  "q": [{"prompt": "(Pensá: vou ao mercado) Vou ___ feira.", "answer": "à", "options": ["à", "a", "na"], "why": "Si con masculino es *ao*, con femenino es *à*: *a* + *a feira*. Sin acento falta el artículo."},
         {"prompt": "(Pensá: fui a pé) Fui ___ cavalo.", "answer": "a", "options": ["a", "à", "ao"], "why": "*Cavalo* es masculino y va sin artículo: *a cavalo*, como *a pé*, sin crase."}],
   "r": "Cambiá la palabra femenina por una masculina. Si aparece *ao*, va "
        "crase: *vou ao mercado → vou à feira*. Si queda *a*, no.",
@@ -1215,7 +1215,7 @@ LESSONS = {
   "tip": "La grafía y la gramática siguen la norma europea (*estar à espera*, *desta*). La voz de la app es la estándar: el acento no se oye, las palabras sí."},
 
  {"h": "a, há o à; devido à, graças à",
-  "q": [{"prompt": "Moro no Rio ___ dois anos.", "answer": "há", "options": ["há", "a", "à"]},
+  "q": [{"prompt": "Moro no Rio ___ dois anos.", "answer": "há", "options": ["há", "a", "à"], "why": "Tiempo que ya pasó: *há*, de *haver*, «hace». Con *a* mira adelante: *daqui a dois anos*."},
         {"prompt": "A praia fica ___ dois quarteirões.", "answer": "a", "options": ["a", "há", "à"], "why": "Es una distancia, no un tiempo que pasó: *a dois quarteirões*; *há* no entra."}],
   "r": "*Há* (de *haver*) mira atrás: *há dois anos* = hace dos años. *A* mira adelante o mide "
        "distancia: *daqui a dois anos*, *a dois quarteirões*.",
@@ -1288,7 +1288,7 @@ LESSONS = {
   "tip": "Mismo grupo: *compor, dispor, expor, impor, repor, depor*."},
 
  {"h": "prever, rever: como ver",
-  "q": [{"prompt": "«Nadie previó la tormenta.»", "stem": "Ninguém ___ a tempestade.", "answer": "previu", "options": ["previu", "preveio", "previa"], "why": "*Prever* va como *ver*: *ele viu*, *ele previu*; *preveio* no sale de *ver* sino de *vir*."}],
+  "q": [{"prompt": "«Nadie previó la tormenta.»", "stem": "Ninguém ___ a tempestade.", "answer": "previu", "options": ["previu", "preveniu", "previa"], "why": "*Prever* va como *ver*: *ele viu*, *ele previu*. *Preveniu* es de *prevenir*, avisar o evitar."}],
   "r": "*prevejo, prevê, preveem; previ, previu; preveja; previr*. Ojo: "
        "*preveem* sin circunflejo (Acuerdo de 1990).",
   "ex": [["Os cientistas *preveem* mais calor.", "Los científicos prevén más calor."],
@@ -1351,7 +1351,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "tá, tô, pra, pro, cê",
-  "q": [{"prompt": "«Vou para o Arpoador» dicho rápido →", "answer": "Vou pro Arpoador.", "options": ["Vou pro Arpoador.", "Vou pra o Arpoador.", "Vou pra Arpoador."], "why": "*Para o* se reduce a *pro*; *pra* vale por *para* y por *para a*."}],
+  "q": [{"prompt": "«Vou para o Arpoador» dicho rápido →", "answer": "Vou pro Arpoador.", "options": ["Vou pro Arpoador.", "Vou pelo Arpoador.", "Vou pra Arpoador."], "why": "*Para o* se reduce a *pro*; *pra* vale por *para* y por *para a*. *Pelo* es «por el»."}],
   "r": "El habla reduce: *estou → tô*, *está → tá*, *para → pra*, *para "
        "o → pro*, *você → cê*. Se escriben así en chats.",
   "table": {"head": ["Forma plena", "Habla", "Ejemplo"],
@@ -1390,7 +1390,7 @@ LESSONS = {
            "cariocas; usalos con amigos, nunca en una entrevista."]},
 
  {"h": "cadê?",
-  "q": [{"prompt": "«¿Dónde están las llaves?» (habla) →", "answer": "Cadê as chaves?", "options": ["Cadê as chaves?", "Cadê estão as chaves?", "Onde cadê as chaves?"]}],
+  "q": [{"prompt": "«¿Dónde están las llaves?» (habla) →", "answer": "Cadê as chaves?", "options": ["Cadê as chaves?", "Cadê estão as chaves?", "Onde cadê as chaves?"], "why": "*Cadê* ya trae el «dónde está»: no lleva verbo ni *onde*. Y sirve igual para el plural."}],
   "r": "*cadê* = ¿dónde está? / ¿dónde están?, sin verbo: *cadê o "
        "Rafa?*, *cadê as chaves?* Solo en el habla y en chats.",
   "ex": [["*Cadê* meu celular?", "¿Dónde está mi celular?"],
@@ -1434,7 +1434,7 @@ LESSONS = {
          "*três* ≈ «treish». No se escribe; solo se oye."},
 
  {"h": "Primero el tema, después la frase",
-  "q": [{"prompt": "«Ese libro ya lo leí.» (habla de Brasil)", "answer": "Esse livro, eu já li.", "options": ["Esse livro, eu já li.", "Esse livro, já li-o.", "Esse livro, eu já lo li."]}],
+  "q": [{"prompt": "«Ese libro ya lo leí.» (habla de Brasil)", "answer": "Esse livro, eu já li.", "options": ["Esse livro, eu já li.", "Esse livro, já li-o.", "Esse livro, eu já li ela."], "why": "Primero el tema, después la frase, y el libro no se repite. El hueco que en castellano llena «lo» queda vacío."}],
   "r": "Al hablar, el brasileño pone el tema adelante y después lo "
        "comenta: *esse filme, eu já vi*. Lo escrito vuelve al orden de "
        "siempre: *já vi esse filme*.",

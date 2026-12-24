@@ -1689,7 +1689,7 @@ ch(W, 1, "Vou te dizer a verdade. → (muy formal) ___ a verdade.",
    ["Dir-te-ei", "Direi-te", "Te direi"], "Dir-te-ei",
    "Futuro + pronombre al inicio = mesóclise: dir-te-ei. «Direi-te» es error.", prompt=FM)
 ch(W, 2, "Não temos grana para a obra. → Não temos ___ para a obra.",
-   ["recursos", "granas", "guita"], "recursos",
+   ["recursos", "trocados", "guita"], "recursos",
    "grana es coloquial; en lo formal, dinheiro o recursos.", prompt=FM)
 ch(W, 2, "Rolou um problema na reunião. → ___ um problema na reunião.",
    ["Ocorreu", "Teve", "Ocorreram"], "Ocorreu",

@@ -88,7 +88,7 @@ LESSONS = {
           "singular: *pode haver*, *deve haver*."},
 
  {"h": "Verbos del informe: realizar, efetuar, proceder a, constatar",
-  "q": [{"prompt": "Completá.", "stem": "A equipe procedeu ___ vistoria do prédio.", "answer": "à", "options": ["à", "a", "na"]}],
+  "q": [{"prompt": "Completá.", "stem": "A equipe procedeu ___ vistoria do prédio.", "answer": "à", "options": ["à", "a", "na"], "why": "*Proceder*, por «llevar a cabo», pide *a*: *a* + *a vistoria* = *à*. En masculino se ve: *procedeu ao exame*."}],
   "r": "El informe cambia *fazer* por verbos precisos: *realizar* un "
        "evento, *efetuar* un pago, *proceder a* un trámite, *constatar* un "
        "hecho.",
@@ -148,7 +148,7 @@ LESSONS = {
            "fez nada*."]},
 
  {"h": "Sotaque da semana: Maputo",
-  "q": [{"prompt": "En Maputo, ¿qué es o machimbombo?", "answer": "el colectivo", "options": ["el colectivo", "el mercado", "el tambor"]}],
+  "q": [{"prompt": "En Maputo, ¿qué es o machimbombo?", "answer": "el colectivo", "options": ["el colectivo", "el mercado", "el tambor"], "why": "En Mozambique y Angola, *machimbombo* es el colectivo: *ônibus* en Brasil, *autocarro* en Portugal."}],
   "r": "En Mozambique el portugués convive con el changana y otras lenguas bantúes; la gramática sigue la norma europea: *estou a trabalhar*.",
   "ex": [["Apanhei o *machimbombo* às sete.", "Tomé el colectivo a las siete. (Brasil: ônibus)"], ["*Estou a trabalhar* na baixa.", "Estoy trabajando en el centro."], ["Vamos comer *matapa*?", "¿Comemos matapa? (hojas de mandioca con maní)"]],
   "tip": "Mia Couto, el escritor mozambiqueño que vas a leer en la 51, juega con este portugués."},
@@ -362,7 +362,7 @@ LESSONS = {
           "«aceitado»)."},
 
  {"h": "tendo + participio: lo que pasó antes",
-  "q": [{"prompt": "«Después de haber leído el informe, la jueza decidió.»", "stem": "___ o relatório, a juíza decidiu.", "answer": "Tendo lido", "options": ["Tendo lido", "Tendo lendo", "Tenho lido"]}],
+  "q": [{"prompt": "«Después de haber leído el informe, la jueza decidió.»", "stem": "___ o relatório, a juíza decidiu.", "answer": "Tendo lido", "options": ["Tendo lido", "Tendo lendo", "Tenho lido"], "why": "Primero leyó, después decidió: *tendo* + participio, «habiendo leído». *Tenho lido* es «vengo leyendo»."}],
   "r": "*tendo* + participio cuenta algo cumplido antes de la acción "
        "principal: *tendo lido o relatório, decidiu* = después de haber "
        "leído el informe, decidió.",
@@ -435,7 +435,7 @@ LESSONS = {
           "*Prezada Senhora,*."},
 
  {"h": "Cerrar: Atenciosamente, Cordialmente",
-  "q": [{"prompt": "Cierre para un mail a la secretaría de la UFRJ.", "answer": "Atenciosamente,", "options": ["Atenciosamente,", "Saudos cordiais,", "Atentamente,"], "why": "El cierre formal de Brasil es *Atenciosamente*; *atentamente* es «con atención»."}],
+  "q": [{"prompt": "Cierre para un mail a la secretaría de la UFRJ.", "answer": "Atenciosamente,", "options": ["Atenciosamente,", "Abraços,", "Atentamente,"], "why": "El cierre formal de Brasil es *Atenciosamente*; *atentamente* es «con atención», y *abraços*, para conocidos."}],
   "r": "El cierre estándar es *Atenciosamente,* y el nombre. *Cordialmente* "
        "es algo más cálido; *Respeitosamente*, para autoridades.",
   "table": {"head": ["Español", "Portugués"],
@@ -483,7 +483,7 @@ LESSONS = {
          "charla, *tirar uma dúvida*) y *prorrogar o prazo* (extender el plazo)."},
 
  {"h": "Pedir con cortesía",
-  "q": [{"prompt": "Completá.", "stem": "Agradeceria se a senhora me ___ o boleto.", "answer": "enviasse", "options": ["enviasse", "envie", "enviar"]}],
+  "q": [{"prompt": "Completá.", "stem": "Agradeceria se a senhora me ___ o boleto.", "answer": "enviasse", "options": ["enviasse", "envie", "enviar"], "why": "*Agradeceria se* pide imperfeito do subjuntivo: *se me enviasse*. *Envie* va sin *se*: *por favor, envie*."}],
   "r": "Para pedir: *solicito*, *gostaria de solicitar*, *poderia...?* o "
        "*agradeceria se* + imperfeito do subjuntivo.",
   "ex": [["*Gostaria de solicitar* uma declaração de matrícula.", "Quisiera solicitar un certificado de alumno regular."],
@@ -634,7 +634,7 @@ LESSONS = {
           "arma verbos con *dar uma* + *-ada* todo el tiempo."},
 
  {"h": "Prefijos: des-, re-, pré-, pós-, ex-, super-",
-  "q": [{"prompt": "Elegí la grafía correcta.", "answer": "pós-graduação", "options": ["pós-graduação", "posgraduação", "pos-graduação"]}],
+  "q": [{"prompt": "Elegí la grafía correcta.", "answer": "pós-graduação", "options": ["pós-graduação", "posgraduação", "pos-graduação"], "why": "*Pós-*, con acento, va siempre con guion: *pós-graduação*, *pós-guerra*."}],
   "r": "Los prefijos funcionan como en español. Ojo con la grafía: *pré-*, "
        "*pós-*, *pró-* y *ex-* van con guion.",
   "table": {"head": ["Prefijo", "Ejemplos", "Sentido"],
@@ -695,7 +695,7 @@ LESSONS = {
           "«carta grande»."},
 
  {"h": "Sotaque da semana: Curitiba",
-  "q": [{"prompt": "En Curitiba, ¿qué es um piá?", "answer": "un chico", "options": ["un chico", "un pie", "un pájaro"]}],
+  "q": [{"prompt": "En Curitiba, ¿qué es um piá?", "answer": "un chico", "options": ["un chico", "un pie", "un pájaro"], "why": "*Piá* es un chico, un pibe, en Paraná. «Pie» es *pé*, y «pájaro», *pássaro*."}],
   "r": "En Curitiba la *e* final se pronuncia *e* (*leite quente*, no «leiti quenti») y hay palabras propias: *piá* (chico), *vina* (salchicha).",
   "ex": [["O *piá* foi pra escola.", "El chico fue a la escuela."], ["Um cachorro-quente com duas *vinas*, por favor.", "Un pancho con dos salchichas, por favor."], ["*Leite quente* dá dor de dente.", "La leche caliente da dolor de muelas (el dicho con que se burlan del acento)."]],
   "tip": "Con el diminutivo y los sufijos de esta semana: *piazinho*, *vininha*. La voz de la app es la estándar: el acento no se oye, las palabras sí."},
@@ -726,7 +726,7 @@ LESSONS = {
 
  {"h": "El guion después del Acuerdo: micro-ondas, antissocial",
   "q": [{"prompt": "Elegí la grafía correcta.", "answer": "antissocial", "options": ["antissocial", "antisocial", "anti-social"], "why": "El prefijo termina en vocal y sigue una *s*: la *s* se dobla, *antissocial*."},
-        {"prompt": "Elegí la grafía correcta.", "answer": "micro-ondas", "options": ["micro-ondas", "microondas", "micro-hondas"], "why": "*Micro* termina en *o* y *ondas* empieza con *o*: la misma vocal pide guion."},
+        {"prompt": "Elegí la grafía correcta.", "answer": "micro-ondas", "options": ["micro-ondas", "microondas", "micro ondas"], "why": "*Micro* termina en *o* y *ondas* empieza con *o*: la misma vocal pide guion."},
         {"prompt": "Elegí la grafía correcta.", "answer": "autoescola", "options": ["autoescola", "auto-escola", "auto escola"], "why": "*Auto* termina en *o* y *escola* empieza con *e*: vocales distintas, todo junto."}],
   "r": "Con prefijos terminados en vocal (*anti-, auto-, micro-, contra-, "
        "ultra-, semi-*), decide la primera letra de la palabra que sigue.",
@@ -983,7 +983,7 @@ LESSONS = {
            "*giro* (PT) = *bonito* (BR)."]},
 
  {"h": "Sonidos: Portugal se come las vocales",
-  "q": [{"prompt": "Un portugués dice algo como «tlfón». ¿Qué palabra es?", "answer": "telefone", "options": ["telefone", "talvez", "tufão"]}, {"prompt": "¿Dónde se pronuncian todas las vocales átonas?", "answer": "en Brasil", "options": ["en Brasil", "en Portugal", "en los dos"]}],
+  "q": [{"prompt": "Un portugués dice algo como «tlfón». ¿Qué palabra es?", "answer": "telefone", "options": ["telefone", "talvez", "tufão"], "why": "Portugal se come las vocales sin acento: de *telefone* quedan la *t*, la *l* y la *f*, y la *o* fuerte."}, {"prompt": "¿Dónde se pronuncian todas las vocales átonas?", "answer": "en Brasil", "options": ["en Brasil", "en Portugal", "en los dos"], "why": "Brasil las dice todas, y por eso se le entiende antes. Portugal se las come."}],
   "r": "En Portugal las vocales átonas casi desaparecen (*telefone* ≈ "
        "«tlfón»). En Brasil se pronuncian todas, y *ti / di* suenan «chi / "
        "yi».",
@@ -1014,7 +1014,7 @@ LESSONS = {
          "portuguesa de 1808."},
 
  {"h": "África y Asia: el portugués de allá",
-  "q": [{"prompt": "En Luanda: «Gosto bué desta música.» ¿Qué quiere decir?", "answer": "Me gusta mucho esta música.", "options": ["Me gusta mucho esta música.", "Me gusta un poco esta música.", "No me gusta esta música."], "why": "*Bué* es «mucho» en el habla de Angola."}, {"prompt": "En Angola y Moçambique, la norma escrita sigue a…", "answer": "Portugal", "options": ["Portugal", "Brasil", "Cabo Verde"]}],
+  "q": [{"prompt": "En Luanda: «Gosto bué desta música.» ¿Qué quiere decir?", "answer": "Me gusta mucho esta música.", "options": ["Me gusta mucho esta música.", "Me gusta un poco esta música.", "No me gusta esta música."], "why": "*Bué* es «mucho» en el habla de Angola."}, {"prompt": "En Angola y Moçambique, la norma escrita sigue a…", "answer": "Portugal", "options": ["Portugal", "Brasil", "Cabo Verde"], "why": "Fueron colonias hasta 1975 y la escuela siguió la norma europea: *autocarro*, *facto*, *estou a ler*."}],
   "r": "Es oficial en Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé "
        "e Príncipe y Timor-Leste. Allá la norma escrita sigue a Portugal.",
   "ex": [["Em Luanda: Gosto *bué* desta música.", "En Luanda: me gusta mucho esta música."],
@@ -1173,7 +1173,7 @@ LESSONS = {
   "q": [{"prompt": "Tu jefa te invita a un asado el sábado y no podés ir. ¿Qué le decís?",
          "answer": "Poxa, que pena! Acho que não vai dar…",
          "options": ["Poxa, que pena! Acho que não vai dar…", "Não posso, não.",
-                     "Lamento informar que não poderei comparecer."]}],
+                     "Lamento informar que não poderei comparecer."], "why": "Lamentar y dejarlo flotando, *acho que não vai dar*: es un «no» amable. *Lamento informar* es de carta, no de charla."}],
   "r": "En Brasil un no seco suena brusco. Se lamenta (*poxa, que pena*), se "
        "suaviza (*acho que não vai dar*), se da el motivo y se ofrece algo.",
   "ex": [["Não posso. → *Poxa, que pena! Acho que não vai dar…*", "No puedo."],
@@ -1272,7 +1272,7 @@ LESSONS = {
           "la *resenha* (reseña crítica)."},
 
  {"h": "El condicional del rumor",
-  "q": [{"prompt": "¿Qué indica «o cantor teria cancelado o show»?", "answer": "Que la noticia no está confirmada.", "options": ["Que la noticia no está confirmada.", "Que el cantor cancelaría en el futuro.", "Que el cantor canceló seguro."]}],
+  "q": [{"prompt": "¿Qué indica «o cantor teria cancelado o show»?", "answer": "Que la noticia no está confirmada.", "options": ["Que la noticia no está confirmada.", "Que el cantor cancelaría en el futuro.", "Que el cantor canceló seguro."], "why": "*Teria* + participio es el condicional del rumor: «habría cancelado». El diario lo cuenta, pero no lo asegura."}],
   "r": "La prensa usa el futuro do pretérito para lo que **no confirma**: "
        "*o suspeito teria fugido* = habría huido (según dicen).",
   "ex": [["O jogador *teria pedido* aumento.", "El jugador habría pedido un aumento."],
@@ -1362,7 +1362,7 @@ LESSONS = {
          "fazer isso* o *fiz isso* suenan mucho más naturales."},
 
  {"h": "tem → há",
-  "q": [{"prompt": "En lo escrito: «Teve show no Circo Voador.»", "answer": "Houve show no Circo Voador.", "options": ["Houve show no Circo Voador.", "Há show no Circo Voador.", "Haverá show no Circo Voador."], "why": "«Hubo» en lo escrito es *houve*; *há* es «hay», y *haverá*, «habrá»."}, {"prompt": "Completá (escrito)", "stem": "___ protestos no centro ontem.", "answer": "Houve", "options": ["Houve", "Houveram", "Tiveram"]}],
+  "q": [{"prompt": "En lo escrito: «Teve show no Circo Voador.»", "answer": "Houve show no Circo Voador.", "options": ["Houve show no Circo Voador.", "Há show no Circo Voador.", "Haverá show no Circo Voador."], "why": "«Hubo» en lo escrito es *houve*; *há* es «hay», y *haverá*, «habrá»."}, {"prompt": "Completá (escrito)", "stem": "___ protestos no centro ontem.", "answer": "Houve", "options": ["Houve", "Houveram", "Tiveram"], "why": "*Haver*, por «hay», no tiene plural: *houve protestos*. *Tiveram* pide un sujeto: *eles tiveram*."}],
   "r": "El *tem* del habla pasa a *há* en lo escrito: *tinha → havia*, "
        "*teve → houve*, *vai ter → haverá*.",
   "ex": [["*Tem* muita gente na praia. → *Há* muitas pessoas na praia.", "Hay mucha gente en la playa."],
@@ -1548,7 +1548,7 @@ LESSONS = {
          "*quem não tem cão...*: el resto se sobreentiende."},
 
  {"h": "Colocaciones formales",
-  "q": [{"prompt": "«Hay que tener en cuenta el clima.»", "stem": "É preciso ___ em conta o clima.", "answer": "levar", "options": ["levar", "fazer", "pôr"]}],
+  "q": [{"prompt": "«Hay que tener en cuenta el clima.»", "stem": "É preciso ___ em conta o clima.", "answer": "levar", "options": ["levar", "fazer", "pôr"], "why": "La expresión es *levar em conta*, «tener en cuenta». Con *ter* también existe; con *fazer* o *pôr*, no."}],
   "r": "En el informe y el mail: *tomar providências*, *levar em conta*, "
        "*dar início a*, *pôr em prática*, *chegar a um acordo*.",
   "table": {"head": ["Portugués", "Español"],
