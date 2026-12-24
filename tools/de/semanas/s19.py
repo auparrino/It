@@ -255,7 +255,7 @@ WEEK = {
         cz(0, "Escribí la preposición.", "Mein Vater arbeitet ___ der Post. (es la empresa)", "bei", note="*bei der Post*: la empresa, con *bei*."),
         cz(0, "Escribí el femenino.", "Sie ist ___ von Beruf. (cocinera)", "Köchin", note="*der Koch → die Köchin*. " + MAY),
         tr(0, "Soy enfermera.", "Ich bin Krankenpflegerin.", ["Ich bin Krankenpflegerin.", "Ich bin Krankenschwester."], "Sin artículo. (*Krankenschwester* es la palabra tradicional.)"),
-        tr(0, "¿De qué trabaja usted?", "Was sind Sie von Beruf?", ["Was sind Sie von Beruf?", "Was machen Sie beruflich?", "Was ist Ihr Beruf?", "Was arbeiten Sie?", "Als was arbeiten Sie?"], "La pregunta fija: *von Beruf*."),
+        tr(0, "¿De qué trabaja usted?", "Was sind Sie von Beruf?", ["Was sind Sie von Beruf?", "Was machen Sie beruflich?", "Was ist Ihr Beruf?", "Was arbeiten Sie?", "Als was arbeiten Sie?", "Welchen Beruf haben Sie?"], "La pregunta fija: *von Beruf*."),
         tr(0, "Trabajo en una empresa chica.", "Ich arbeite bei einer kleinen Firma.", ["Ich arbeite bei einer kleinen Firma.", "Ich arbeite in einer kleinen Firma."], "*bei* + dativo: *einer kleinen*."),
         ty(0, "Escribí en alemán, con artículo.", "«la profesión»", "der Beruf", note="*Was sind Sie von Beruf?* " + MAY),
         # parte 1 — adjetivo tras ein/kein/mein
@@ -310,7 +310,7 @@ WEEK = {
         # parte 2 — repaso: nicht o kein, y dónde va nicht
         ch(2, "Elegí la negación.", "Ich habe ___ Erfahrung als Koch.", "keine", ["keine", "nicht", "keinen"], "*Erfahrung* sin artículo → *keine Erfahrung*."),
         ch(2, "Elegí la negación normal.", "(No conozco a la jefa.)", "Ich kenne die Chefin nicht.", ["Ich kenne die Chefin nicht.", "Ich kenne keine Chefin.", "Ich nicht kenne die Chefin."], "Objeto con *die* → *nicht* al final. *keine Chefin* = «ninguna jefa»."),
-        tr(2, "Ayer no trabajé en la oficina.", "Gestern habe ich nicht im Büro gearbeitet.", ["Gestern habe ich nicht im Büro gearbeitet.", "Ich habe gestern nicht im Büro gearbeitet."], "*nicht* después del tiempo (*gestern*) y antes del lugar (*im Büro*); el participio cierra."),
+        tr(2, "Ayer no trabajé en la oficina.", "Gestern habe ich nicht im Büro gearbeitet.", ["Gestern habe ich nicht im Büro gearbeitet.", "Ich habe gestern nicht im Büro gearbeitet.", "Gestern arbeitete ich nicht im Büro.", "Ich arbeitete gestern nicht im Büro."], "*nicht* después del tiempo (*gestern*) y antes del lugar (*im Büro*); el participio cierra."),
         ty(2, "Negá la oración con *nicht*.", "Ich habe den Lebenslauf geschickt.", "Ich habe den Lebenslauf nicht geschickt.", note="Después del objeto (*den Lebenslauf*) y antes del participio."),
         # parte 2 — repaso: wo o wohin, hin/her, tiempo sin preposición (semanas 12 y 14)
         cz(2, "Escribí el artículo definido (el, la, los).", "Ich stelle den Laptop auf ___ Schreibtisch. (der Schreibtisch)", "den", note="*stellen* = poner: destino (*Wohin?*), acusativo: *auf den Schreibtisch*."),

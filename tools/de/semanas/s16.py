@@ -259,8 +259,8 @@ WEEK = {
         cz(1, "Escribí el superlativo con *am*. (gut)", "Mir gefällt der Herbst ___.", "am besten", note="*gut → am besten*."),
         cz(1, "Escribí el comparativo de *hoch*.", "Der Berg ist ___ als der Turm.", "höher", ["höher", "hoeher"], "*hoch → höher*, sin *c*."),
         cz(1, "Escribí el superlativo de *billig* con su terminación.", "Wir nehmen das ___ Zimmer.", "billigste", note="Acusativo neutro tras *das*: *das billigste*."),
-        tr(1, "Prefiero ir en tren.", "Ich fahre lieber mit dem Zug.", ["Ich fahre lieber mit dem Zug.", "Ich fahre lieber Zug."], "Preferir: verbo + *lieber*."),
-        tr(1, "Esta es la mejor pizza.", "Das ist die beste Pizza.", ["Das ist die beste Pizza.", "Dies ist die beste Pizza."], "Delante del sustantivo: *die beste*."),
+        tr(1, "Prefiero ir en tren.", "Ich fahre lieber mit dem Zug.", ["Ich fahre lieber mit dem Zug.", "Ich fahre lieber Zug.", "Ich nehme lieber den Zug."], "Preferir: verbo + *lieber*."),
+        tr(1, "Esta es la mejor pizza.", "Das ist die beste Pizza.", ["Das ist die beste Pizza.", "Dies ist die beste Pizza.", "Das hier ist die beste Pizza."], "Delante del sustantivo: *die beste*."),
         ty(1, "Completá la serie de *viel*.", "viel – ___ – am meisten", "mehr", note="*viel – mehr – am meisten*."),
         # parte 1 — comparativo y superlativo delante del sustantivo
         cz(1, "Escribí el comparativo de *groß* con su terminación.", "Wir suchen eine ___ Wohnung.", "größere", ["größere", "groessere"], "Dos colas: comparativo *größer-* + femenino acusativo *-e*: *eine größere*. «eine mehr große» es el calco de «más grande»."),
@@ -283,7 +283,7 @@ WEEK = {
         cz(2, "Escribí el participio de *regnen*.", "Gestern hat es den ganzen Tag ___.", "geregnet", note="*regnen* es regular: *hat geregnet*."),
         tr(2, "Hace frío.", "Es ist kalt.", note="«Hace» frío: *Es ist kalt*, sin *machen*."),
         tr(2, "En verano hace más calor que en primavera.", "Im Sommer ist es wärmer als im Frühling.", ["Im Sommer ist es wärmer als im Frühling.", "Es ist im Sommer wärmer als im Frühling.", "Im Sommer ist es heißer als im Frühling."], "*im Sommer*, *wärmer als*."),
-        tr(2, "¿Cuál es tu estación favorita?", "Welche Jahreszeit magst du am liebsten?", ["Welche Jahreszeit magst du am liebsten?", "Was ist deine Lieblingsjahreszeit?", "Welche Jahreszeit gefällt dir am besten?", "Welche ist deine Lieblingsjahreszeit?", "Was ist deine liebste Jahreszeit?"], "*am liebsten* o *am besten* para lo favorito. *magst* = te gusta (de *mögen*); también vale *Welche Jahreszeit gefällt dir am besten?*"),
+        tr(2, "¿Cuál es tu estación favorita?", "Welche Jahreszeit magst du am liebsten?", ["Welche Jahreszeit magst du am liebsten?", "Was ist deine Lieblingsjahreszeit?", "Welche Jahreszeit gefällt dir am besten?", "Welche ist deine Lieblingsjahreszeit?", "Was ist deine liebste Jahreszeit?", "Welche Jahreszeit hast du am liebsten?"], "*am liebsten* o *am besten* para lo favorito. *magst* = te gusta (de *mögen*); también vale *Welche Jahreszeit gefällt dir am besten?*"),
         ty(2, "Escribí en alemán, con artículo.", "«el invierno»", "der Winter", note=MAY),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error

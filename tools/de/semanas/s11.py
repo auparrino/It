@@ -66,6 +66,7 @@ WEEK = {
                     ["*Habt* ihr die Küche *geputzt*?", "¿Limpiaron la cocina?"],
                 ],
                 "warn": "«gemachen» o «gespielen» no existen: los regulares terminan siempre en *-t*. Y *haben* también tiene participio regular: *Ich habe keine Zeit gehabt*.",
+                "tip": "Con este molde salen solos los de todos los días: *sagen → gesagt*, *fragen → gefragt*, *tanzen → getanzt*.",
                 "q": [
                     q("Participio de *kaufen*:", "gekauft", ["gekauft", "verkauft", "kaufte"],
                       why="*kaufen* es regular: *ge-* + *kauf* + *-t*. *verkauft* es de *verkaufen*, vender."),
@@ -251,7 +252,7 @@ WEEK = {
         cz(0, "Escribí la forma de *haben*.", "___ ihr schon gefrühstückt?", "Habt", note="Pregunta de sí o no: *haben* primero; *ihr habt*."),
         tr(0, "Ayer cociné.", "Gestern habe ich gekocht.", ["Gestern habe ich gekocht.", "Ich habe gestern gekocht."], "*haben* segundo, *gekocht* al final."),
         tr(0, "¿Qué hiciste el fin de semana?", "Was hast du am Wochenende gemacht?", note="W-Frage: *Was* + *hast* + *du* … *gemacht*."),
-        tr(0, "Ayer esperamos una hora.", "Gestern haben wir eine Stunde gewartet.", ["Gestern haben wir eine Stunde gewartet.", "Wir haben gestern eine Stunde gewartet."], "*warten* → *gewartet*."),
+        tr(0, "Ayer esperamos una hora.", "Gestern haben wir eine Stunde gewartet.", ["Gestern haben wir eine Stunde gewartet.", "Wir haben gestern eine Stunde gewartet.", "Gestern haben wir eine Stunde lang gewartet.", "Wir haben gestern eine Stunde lang gewartet."], "*warten* → *gewartet*."),
         # parte 1 — irregulares y mixtos
         ch(1, "Elegí el participio.", "Ich habe ein Buch ___. (lesen)", "gelesen", ["gelesen", "gelassen", "lesen"], "Irregular, misma vocal: *gelesen*."),
         ch(1, "Elegí el participio.", "Hast du Wasser ___? (trinken)", "getrunken", ["getrunken", "betrunken", "trinken"], "Familia *i → u*: *getrunken*."),
@@ -266,7 +267,7 @@ WEEK = {
         cz(1, "Escribí el participio de *treffen*.", "Wir haben Paul in der Stadt ___.", "getroffen", note="*e → o*: *getroffen*."),
         cz(1, "Escribí el participio de *sprechen*.", "Habt ihr Deutsch ___?", "gesprochen", note="*e → o*: *gesprochen*."),
         cz(1, "Escribí el participio de *denken*.", "Ich habe an dich ___.", "gedacht", note="Mixto: *gedacht*."),
-        tr(1, "Ya vi la película.", "Ich habe den Film schon gesehen.", ["Ich habe den Film schon gesehen.", "Den Film habe ich schon gesehen.", "Ich habe schon den Film gesehen."], "*sehen* → *gesehen*, al final."),
+        tr(1, "Ya vi la película.", "Ich habe den Film schon gesehen.", ["Ich habe den Film schon gesehen.", "Den Film habe ich schon gesehen.", "Ich habe schon den Film gesehen.", "Ich habe den Film bereits gesehen.", "Den Film habe ich bereits gesehen."], "*sehen* → *gesehen*, al final."),
         tr(1, "No lo sabía.", "Das habe ich nicht gewusst.", ["Das habe ich nicht gewusst.", "Ich habe das nicht gewusst.", "Das wusste ich nicht.", "Ich wusste das nicht."], "El Perfekt cubre también nuestro imperfecto."),
         li(1, "getrunken", ["getrunken", "getroffen", "gefunden"], "*trinken → getrunken*; *treffen → getroffen*; *finden → gefunden*."),
         # parte 2 — separables, sin ge-, contar
@@ -281,16 +282,16 @@ WEEK = {
         cz(2, "Escribí el participio de *einladen*.", "Sie hat uns zum Essen ___.", "eingeladen", note="*laden* es irregular: *eingeladen*."),
         cz(2, "Escribí el participio de *grillen*.", "Am Samstag haben wir mit Freunden ___.", "gegrillt", note="Regular: *gegrillt*."),
         cz(2, "Escribí la palabra que falta (ayer).", "___ habe ich lange geschlafen.", "Gestern", note="*gestern* en la posición 1 → *habe ich*."),
-        tr(2, "El sábado hice las compras.", "Am Samstag habe ich eingekauft.", ["Am Samstag habe ich eingekauft.", "Ich habe am Samstag eingekauft."], "*einkaufen* → *eingekauft*."),
+        tr(2, "El sábado hice las compras.", "Am Samstag habe ich eingekauft.", ["Am Samstag habe ich eingekauft.", "Ich habe am Samstag eingekauft.", "Am Samstag bin ich einkaufen gegangen.", "Ich bin am Samstag einkaufen gegangen.", "Am Samstag war ich einkaufen.", "Ich war am Samstag einkaufen."], "*einkaufen* → *eingekauft*."),
         tr(2, "¿Llamaste a Paul?", "Hast du Paul angerufen?", note="*anrufen* → *angerufen*."),
-        tr(2, "La pasamos muy bien.", "Wir haben viel Spaß gehabt.", ["Wir haben viel Spaß gehabt.", "Wir haben viel Spass gehabt.", "Wir hatten viel Spaß.", "Wir hatten viel Spass."], "*Spaß haben* = pasarla bien → *Spaß gehabt*."),
+        tr(2, "La pasamos muy bien.", "Wir haben viel Spaß gehabt.", ["Wir haben viel Spaß gehabt.", "Wir haben viel Spass gehabt.", "Wir hatten viel Spaß.", "Wir hatten viel Spass.", "Wir haben uns gut amüsiert.", "Es hat uns viel Spaß gemacht.", "Es hat viel Spaß gemacht."], "*Spaß haben* = pasarla bien → *Spaß gehabt*."),
         ty(2, "Escribí el participio.", "fotografieren →", "fotografiert", note="Los verbos en *-ieren* no llevan *ge-*."),
         # parte 2 — zuerst, dann, danach
         ch(2, "Elegí el orden correcto.", "(Después cociné.)", "Dann habe ich gekocht.", ["Dann habe ich gekocht.", "Dann ich habe gekocht.", "Dann ich gekocht habe."], "*dann* ocupa la posición 1: el verbo va enseguida y el sujeto detrás."),
         ch(2, "Elegí el orden correcto.", "(Primero desayunamos.)", "Zuerst haben wir gefrühstückt.", ["Zuerst haben wir gefrühstückt.", "Zuerst wir haben gefrühstückt.", "Wir zuerst haben gefrühstückt."], "*zuerst* adelante → *haben wir*."),
         ch(2, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich habe eingekauft und dann ich habe gekocht.", ["Ich habe eingekauft und dann ich habe gekocht.", "Ich habe eingekauft und dann habe ich gekocht.", "Ich habe eingekauft und dann gekocht."], "*und* no cuenta, pero *dann* sí: *und dann habe ich gekocht*."),
         cz(2, "Escribí el auxiliar.", "Danach ___ wir ins Kino gegangen.", "sind", note="*gehen* va con *sein*; *danach* en la posición 1 → *sind wir*."),
-        tr(2, "Primero dormí mucho, después llamé a Lisa.", "Zuerst habe ich lange geschlafen, dann habe ich Lisa angerufen.", ["Zuerst habe ich lange geschlafen, dann habe ich Lisa angerufen.", "Zuerst habe ich viel geschlafen, dann habe ich Lisa angerufen.", "Zuerst habe ich lange geschlafen, danach habe ich Lisa angerufen.", "Zuerst habe ich viel geschlafen, danach habe ich Lisa angerufen.", "Zuerst habe ich lange geschlafen und dann habe ich Lisa angerufen.", "Zuerst habe ich lange geschlafen und dann Lisa angerufen."], "*zuerst* y *dann* ocupan la posición 1: el verbo va enseguida, no «dann ich habe»."),
+        tr(2, "Primero dormí mucho, después llamé a Lisa.", "Zuerst habe ich lange geschlafen, dann habe ich Lisa angerufen.", ["Zuerst habe ich lange geschlafen, dann habe ich Lisa angerufen.", "Zuerst habe ich viel geschlafen, dann habe ich Lisa angerufen.", "Zuerst habe ich lange geschlafen, danach habe ich Lisa angerufen.", "Zuerst habe ich viel geschlafen, danach habe ich Lisa angerufen.", "Zuerst habe ich lange geschlafen und dann habe ich Lisa angerufen.", "Zuerst habe ich lange geschlafen und dann Lisa angerufen.", "Zuerst habe ich viel geschlafen und dann Lisa angerufen.", "Zuerst habe ich viel geschlafen und dann habe ich Lisa angerufen.", "Ich habe zuerst lange geschlafen, dann habe ich Lisa angerufen.", "Ich habe zuerst lange geschlafen und dann Lisa angerufen.", "Zuerst habe ich lange geschlafen, später habe ich Lisa angerufen.", "Erst habe ich lange geschlafen, dann habe ich Lisa angerufen.", "Zuerst habe ich lange geschlafen, und dann habe ich Lisa angerufen.", "Zuerst habe ich viel geschlafen, und dann habe ich Lisa angerufen."], "*zuerst* y *dann* ocupan la posición 1: el verbo va enseguida, no «dann ich habe»."),
         # parte 2 — repaso: plural
         cz(2, "Escribí el plural. (der Ausflug, ¨-e)", "Im Sommer haben wir zwei ___ gemacht.", "Ausflüge", ["Ausflüge", "Ausfluege"], "*der Ausflug, ¨-e* → *die Ausflüge*, como *der Zug → die Züge*. " + MAY),
         cz(2, "Escribí el plural. (das Konzert, -e)", "Am Wochenende hat es drei ___ gegeben.", "Konzerte", note="*das Konzert, -e* → *die Konzerte*. La *-s* («Konzerts») es del castellano. " + MAY),

@@ -240,7 +240,7 @@ WEEK = {
         cz(0, "Escribí *schwarz* con su terminación.", "Sie kommt mit dem ___ Rock.", "schwarzen", note="Dativo: *-en*."),
         cz(0, "Escribí *teuer* con su terminación.", "Die ___ Schuhe gefallen mir.", "teuren", note="Plural: *-en*; y *teuer* pierde la *e*: *teuren*."),
         tr(0, "La campera verde es linda.", "Die grüne Jacke ist schön.", ["Die grüne Jacke ist schön.", "Die grüne Jacke ist hübsch."], "Nominativo femenino: *die grüne*."),
-        tr(0, "Compro el pulóver gris.", "Ich kaufe den grauen Pullover.", ["Ich kaufe den grauen Pullover.", "Ich nehme den grauen Pullover."], "Acusativo masculino: *den grauen*."),
+        tr(0, "Compro el pulóver gris.", "Ich kaufe den grauen Pullover.", ["Ich kaufe den grauen Pullover.", "Ich nehme den grauen Pullover.", "Ich kaufe mir den grauen Pullover."], "Acusativo masculino: *den grauen*."),
         tr(0, "Los zapatos negros son caros.", "Die schwarzen Schuhe sind teuer.", note="Plural: *die schwarzen*; *teuer* después del verbo no cambia."),
         # parte 1 — dieser y welcher
         ch(1, "Elegí la forma.", "___ Pullover gefällt dir?", "Welcher", ["Welcher", "Welche", "Welches"], "*der Pullover*, sujeto: *welcher*."),
@@ -285,7 +285,7 @@ WEEK = {
         cz(2, "Escribí *eng* con su terminación.", "Die ___ Hose passt mir nicht.", "enge", note="Nominativo femenino tras *die*: *-e*."),
         tr(2, "¿Me puedo probar el vestido?", "Kann ich das Kleid anprobieren?", ["Kann ich das Kleid anprobieren?", "Darf ich das Kleid anprobieren?"], "*anprobieren* entero al final, tras el modal."),
         tr(2, "El pantalón es demasiado caro.", "Die Hose ist zu teuer.", note="*zu* = demasiado; *die Hose* es singular."),
-        tr(2, "Me llevo la camisa blanca.", "Ich nehme das weiße Hemd.", ["Ich nehme das weiße Hemd.", "Ich kaufe das weiße Hemd.", "Ich nehme das weisse Hemd.", "Ich kaufe das weisse Hemd."], "*das Hemd* es neutro: *das weiße*."),
+        tr(2, "Me llevo la camisa blanca.", "Ich nehme das weiße Hemd.", ["Ich nehme das weiße Hemd.", "Ich kaufe das weiße Hemd.", "Ich nehme das weisse Hemd.", "Ich kaufe das weisse Hemd.", "Das weiße Hemd nehme ich."], "*das Hemd* es neutro: *das weiße*."),
         ty(2, "Escribí en alemán, con artículo.", "«el probador»", "die Umkleidekabine", ["die Umkleidekabine", "die Kabine"], MAY),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error
@@ -299,7 +299,7 @@ WEEK = {
         cz(2, "Escribí el artículo definido (el, la, los).", "Die Jacke hängt schon in ___ Schrank.", "dem", note="Repaso (semana 14): *hängen* acá es un estado: ¿dónde? → dativo masculino, *in dem Schrank* (*im Schrank*)."),
         cz(2, "Escribí el artículo definido (el, la, los).", "Leg den Pullover bitte auf ___ Bett!", "das", note="Repaso (semana 14): *legen* es una acción: ¿adónde? → acusativo neutro, *auf das Bett* (o *aufs Bett*)."),
         tr(2, "Le regalo una blusa a mi hermana.", "Ich schenke meiner Schwester eine Bluse.", ["Meiner Schwester schenke ich eine Bluse."], "Repaso (semana 13): quien recibe va en dativo (*meiner Schwester*) y lo que se regala en acusativo (*eine Bluse*). Sin «le» ni «a»: el caso ya lo dice."),
-        tr(2, "Ayer me probé una campera.", "Ich habe gestern eine Jacke anprobiert.", ["Gestern habe ich eine Jacke anprobiert."], "Repaso (semana 11): *anprobieren* termina en *-ieren*, así que el participio va sin *ge-*: *anprobiert* (no «angeprobiert»). Va con *haben*, y el «me» no se traduce."),
+        tr(2, "Ayer me probé una campera.", "Ich habe gestern eine Jacke anprobiert.", ["Gestern habe ich eine Jacke anprobiert.", "Gestern probierte ich eine Jacke an.", "Ich probierte gestern eine Jacke an."], "Repaso (semana 11): *anprobieren* termina en *-ieren*, así que el participio va sin *ge-*: *anprobiert* (no «angeprobiert»). Va con *haben*, y el «me» no se traduce."),
         # producción
         ty(2, "Escribí dos oraciones en el negocio: preguntá si te podés probar el pantalón negro y decí que la campera azul es demasiado chica.", "(En el negocio de ropa)", "Kann ich die schwarze Hose anprobieren? Die blaue Jacke ist zu klein.",
            [a + " " + b for a in ("Kann ich die schwarze Hose anprobieren?", "Darf ich die schwarze Hose anprobieren?", "Kann ich die schwarze Hose mal anprobieren?", "Darf ich die schwarze Hose mal anprobieren?", "Kann ich bitte die schwarze Hose anprobieren?", "Darf ich bitte die schwarze Hose anprobieren?")

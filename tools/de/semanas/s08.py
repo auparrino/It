@@ -243,9 +243,9 @@ WEEK = {
         cz(0, "Escribí la forma de *aufstehen* (la parte que se conjuga).", "Wann ___ du auf?", "stehst", note="*du stehst … auf*."),
         cz(0, "Escribí el verbo entero en infinitivo.", "Kannst du heute ___? (hacer las compras)", "einkaufen", note="Con modal: infinitivo entero al final."),
         cz(0, "Escribí la forma de *abholen* (la parte que se conjuga).", "Ich ___ dich um acht Uhr ab.", "hole", note="*abholen* → *ich hole … ab*."),
-        tr(0, "Me levanto a las siete.", "Ich stehe um sieben Uhr auf.", ["Ich stehe um sieben Uhr auf.", "Um sieben Uhr stehe ich auf.", "Ich stehe um sieben auf.", "Um sieben stehe ich auf."], "*aufstehen*: *auf* al final."),
+        tr(0, "Me levanto a las siete.", "Ich stehe um sieben Uhr auf.", ["Ich stehe um sieben Uhr auf.", "Um sieben Uhr stehe ich auf.", "Ich stehe um sieben auf.", "Um sieben stehe ich auf.", "Ich stehe um 7 Uhr auf.", "Um 7 Uhr stehe ich auf.", "Ich stehe um 7 auf.", "Um 7 stehe ich auf."], "*aufstehen*: *auf* al final."),
         tr(0, "Él mira tele a la noche.", "Er sieht am Abend fern.", ["Er sieht am Abend fern.", "Am Abend sieht er fern.", "Er sieht abends fern.", "Abends sieht er fern."], "*fernsehen* → *er sieht … fern*."),
-        tr(0, "El sábado hacemos las compras.", "Am Samstag kaufen wir ein.", ["Am Samstag kaufen wir ein.", "Wir kaufen am Samstag ein."], "Tiempo, verbo, sujeto… prefijo al final."),
+        tr(0, "El sábado hacemos las compras.", "Am Samstag kaufen wir ein.", ["Am Samstag kaufen wir ein.", "Wir kaufen am Samstag ein.", "Am Samstag gehen wir einkaufen.", "Wir gehen am Samstag einkaufen."], "Tiempo, verbo, sujeto… prefijo al final."),
         li(0, "einkaufen", ["einkaufen", "verkaufen", "abkaufen"], "*einkaufen* = hacer las compras; *verkaufen* = vender."),
         # parte 0 — más verbos que cambian la vocal
         cz(0, "Escribí la forma de *geben*.", "Er ___ das Buch zurück.", "gibt", note="*geben* → *er gibt* (e → i). *zurückgeben* es separable: *zurück* al final."),
@@ -286,9 +286,9 @@ WEEK = {
         cz(2, "Escribí la palabra que falta (lamentablemente).", "___ kann ich nicht kommen.", "Leider", note="*leider* en la posición 1: el verbo sigue segundo."),
         cz(2, "Escribí el verbo entero en infinitivo.", "Ich kann dich um acht Uhr ___. (pasar a buscar)", "abholen", note="Con modal: *abholen* entero al final."),
         cz(2, "Escribí la forma de *anfangen* (la parte que se conjuga).", "Wann ___ der Film an?", "fängt", note="*der Film* = *er* → *fängt … an*."),
-        tr(2, "¿Venís con nosotros?", "Kommst du mit?", note="*mitkommen*: *mit* al final."),
+        tr(2, "¿Venís con nosotros?", "Kommst du mit?", ["Kommst du mit?", "Kommst du mit uns?", "Kommst du mit uns mit?"], note="*mitkommen*: *mit* al final."),
         tr(2, "Lamentablemente no puedo.", "Leider kann ich nicht.", ["Leider kann ich nicht.", "Ich kann leider nicht.", "Leider kann ich nicht kommen.", "Ich kann leider nicht kommen."], "*leider* puede ir primero (y el verbo va segundo) o después del verbo."),
-        tr(2, "Te paso a buscar a las siete y media.", "Ich hole dich um halb acht ab.", ["Ich hole dich um halb acht ab.", "Um halb acht hole ich dich ab.", "Ich hole dich um sieben Uhr dreißig ab."], "7:30 = *halb acht*; *abholen* con *ab* al final. *dich* = te (*du* como objeto, semana 4); va después del verbo, no antes como «te»."),
+        tr(2, "Te paso a buscar a las siete y media.", "Ich hole dich um halb acht ab.", ["Ich hole dich um halb acht ab.", "Um halb acht hole ich dich ab.", "Ich hole dich um sieben Uhr dreißig ab.", "Ich hole dich um halb 8 ab.", "Ich hole dich um 7:30 Uhr ab.", "Ich hole dich um 7:30 ab."], "7:30 = *halb acht*; *abholen* con *ab* al final. *dich* = te (*du* como objeto, semana 4); va después del verbo, no antes como «te»."),
         tr(2, "¿Tenés tiempo el sábado?", "Hast du am Samstag Zeit?", ["Hast du am Samstag Zeit?", "Hast du Samstag Zeit?"], "*Zeit haben*, sin artículo."),
         ty(2, "Escribí en alemán, con artículo.", "«la invitación»", "die Einladung", note="Los sustantivos en *-ung* son todos femeninos. " + MAY),
         # parte 2 — repaso: plural y pronombres objeto

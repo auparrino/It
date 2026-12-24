@@ -242,8 +242,8 @@ WEEK = {
         cz(0, "Escribí la forma de *machen*.", "Mein Kollege ___ immer gute Vorschläge.", "macht", note="*einen Vorschlag machen*; acá en plural: *Vorschläge machen*."),
         cz(0, "Escribí la negación (no).", "Das kommt ___ in Frage!", "nicht", note="Frase fija con preposición → *nicht*."),
         cz(0, "Escribí la negación.", "Er hat mir ___ Antwort gegeben.", "keine", note="*eine Antwort* → *keine Antwort*."),
-        tr(0, "Tenemos que tomar una decisión.", "Wir müssen eine Entscheidung treffen.", note="*treffen* va al final, en infinitivo, por el modal."),
-        tr(0, "¿Puedo hacer una pregunta?", "Darf ich eine Frage stellen?", ["Darf ich eine Frage stellen?", "Kann ich eine Frage stellen?"], "*eine Frage stellen*, nunca *machen*."),
+        tr(0, "Tenemos que tomar una decisión.", "Wir müssen eine Entscheidung treffen.", ["Wir müssen eine Entscheidung treffen.", "Wir müssen uns entscheiden."], note="*treffen* va al final, en infinitivo, por el modal."),
+        tr(0, "¿Puedo hacer una pregunta?", "Darf ich eine Frage stellen?", ["Darf ich eine Frage stellen?", "Kann ich eine Frage stellen?", "Darf ich etwas fragen?", "Darf ich Sie etwas fragen?", "Darf ich dich etwas fragen?", "Dürfte ich eine Frage stellen?"], "*eine Frage stellen*, nunca *machen*."),
         ty(0, "Escribí la Nomen-Verb-Verbindung, en infinitivo.", "«dar una respuesta»", "eine Antwort geben", ["eine Antwort geben", "Antwort geben"], "*eine Antwort geben* = *antworten*."),
         # parte 1 — las más usadas
         ch(1, "Elegí el verbo.", "Bitte ___ Sie Rücksicht auf die Kollegen.", "nehmen", ["nehmen", "geben", "machen"], "*Rücksicht nehmen auf* + acusativo."),
@@ -261,7 +261,7 @@ WEEK = {
         cz(1, "Escribí el verbo en presente (el proyecto arranca).", "Endlich ___ das Projekt in Gang.", "kommt", note="Arranca solo, sin agente: *in Gang kommen*."),
         tr(1, "Avisame, por favor.", "Sag mir bitte Bescheid.", ["Sag mir bitte Bescheid.", "Bitte sag mir Bescheid.", "Sag mir Bescheid.", "Gib mir bitte Bescheid.", "Bitte gib mir Bescheid.", "Gib mir Bescheid."], "*Bescheid sagen/geben* + dativo, sin artículo."),
         tr(1, "La sala está a su disposición.", "Der Raum steht Ihnen zur Verfügung.", ["Der Raum steht Ihnen zur Verfügung.", "Der Saal steht Ihnen zur Verfügung.", "Der Raum steht zu Ihrer Verfügung.", "Der Saal steht zu Ihrer Verfügung.", "Der Sitzungsraum steht Ihnen zur Verfügung."], "La sala «está»: *zur Verfügung stehen* + dativo."),
-        tr(1, "Eso no es una opción.", "Das kommt nicht in Frage.", ["Das kommt nicht in Frage.", "Das kommt nicht infrage."], "*in Frage* o *infrage*: las dos grafías valen."),
+        tr(1, "Eso no es una opción.", "Das kommt nicht in Frage.", ["Das kommt nicht in Frage.", "Das kommt nicht infrage.", "Das ist keine Option."], "*in Frage* o *infrage*: las dos grafías valen."),
         ty(1, "Escribí el sustantivo, con artículo.", "«la consideración» (*___ nehmen auf*)", "die Rücksicht", note="*Rücksicht nehmen auf* + acusativo. " + MAY),
         # parte 2 — en la reunión
         ch(2, "Elegí el participio.", "Am Ende hat der Vorstand einen Beschluss ___.", "gefasst", ["gefasst", "gemacht", "genommen"], "*einen Beschluss fassen* = tomar una resolución."),

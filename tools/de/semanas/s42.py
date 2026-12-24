@@ -258,7 +258,7 @@ WEEK = {
         tr(1, "Era caro; aun así lo compramos.", "Es war teuer, dennoch haben wir es gekauft.",
            V("Es war teuer, ", ["dennoch", "trotzdem"], " haben wir es gekauft.")
            + V("Es war teuer, ", ["dennoch", "trotzdem"], " kauften wir es.")
-           + V("Es war teuer, wir haben es ", ["dennoch", "trotzdem"], " gekauft."),
+           + V("Es war teuer, wir haben es ", ["dennoch", "trotzdem"], " gekauft.") + ["Es war teuer, aber wir haben es trotzdem gekauft.", "Es war teuer, aber wir kauften es trotzdem."],
            "*dennoch* (= *trotzdem*): verbo en 2.º lugar."),
         tr(1, "Además, es demasiado tarde.", "Außerdem ist es zu spät.",
            V(["Außerdem", "Zudem", "Darüber hinaus", "Überdies"], " ist es ", ["", "schon "], "zu spät.")
@@ -284,7 +284,7 @@ WEEK = {
            + V("Ich bin der ", ["Meinung", "Ansicht"], ", dass das Projekt zu teuer ist.")
            + ["Ich finde, das Projekt ist zu teuer.", "Ich finde, dass das Projekt zu teuer ist."],
            "*Meiner Meinung nach* + verbo: *ist das Projekt…*"),
-        tr(2, "Lo veo distinto.", "Das sehe ich anders.", ["Das sehe ich anders.", "Ich sehe das anders."], "*Das sehe ich anders*: la forma más común de discrepar con cortesía."),
+        tr(2, "Lo veo distinto.", "Das sehe ich anders.", ["Das sehe ich anders.", "Ich sehe das anders.", "Das sehe ich nicht so.", "Ich sehe es anders."], "*Das sehe ich anders*: la forma más común de discrepar con cortesía."),
         ty(2, "Escribí en alemán (usted).", "«¿Qué opina usted de eso?»", "Was halten Sie davon?", ["Was halten Sie davon?", "Was meinen Sie dazu?", "Wie sehen Sie das?", "Was denken Sie darüber?"], "*halten von* → *davon*: ¿qué opina de eso?"),
         # parte 2 — repaso: conectores dobles, je … desto y damit (semanas 23 y 29)
         tr(2, "Habla tanto inglés como francés.", "Er spricht sowohl Englisch als auch Französisch.", ["Er spricht sowohl Englisch als auch Französisch.", "Sie spricht sowohl Englisch als auch Französisch.", "Er spricht Englisch und auch Französisch.", "Sie spricht Englisch und auch Französisch.", "Er spricht sowohl Englisch wie auch Französisch.", "Sie spricht sowohl Englisch wie auch Französisch."], "«tanto … como» = *sowohl … als auch* (también *sowohl … wie auch*)."),

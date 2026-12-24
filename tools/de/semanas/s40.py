@@ -211,7 +211,7 @@ WEEK = {
         cz(0, "Escribí el sufijo (se puede rescindir).", "Der Vertrag ist jederzeit künd___.", "bar", note="*kündbar* = rescindible."),
         ty(0, "Reescribí con *sich lassen*.", "Der Preis kann nicht geändert werden.", "Der Preis lässt sich nicht ändern.", note="*kann nicht … werden* → *lässt sich nicht* + infinitivo."),
         ty(0, "Reescribí con un adjetivo en *-bar*.", "Man kann den Kundenservice telefonisch erreichen.", "Der Kundenservice ist telefonisch erreichbar.", note="*erreichen → erreichbar*."),
-        tr(0, "Eso se puede hacer.", "Das lässt sich machen.", ["Das lässt sich machen.", "Das ist machbar.", "Das kann man machen.", "Das kann gemacht werden."], "*Das lässt sich machen*: la frase de la semana."),
+        tr(0, "Eso se puede hacer.", "Das lässt sich machen.", ["Das lässt sich machen.", "Das ist machbar.", "Das kann man machen.", "Das kann gemacht werden.", "Das ist zu machen."], "*Das lässt sich machen*: la frase de la semana."),
         tr(0, "La batería no se puede cambiar.", "Der Akku lässt sich nicht wechseln.", ["Der Akku lässt sich nicht wechseln.", "Die Batterie lässt sich nicht wechseln.", "Der Akku lässt sich nicht austauschen.", "Die Batterie lässt sich nicht austauschen.", "Der Akku ist nicht austauschbar.", "Die Batterie ist nicht austauschbar.", "Man kann den Akku nicht wechseln.", "Man kann die Batterie nicht wechseln.", "Der Akku kann nicht gewechselt werden.", "Die Batterie kann nicht gewechselt werden."], "«No se puede» = *lässt sich nicht*, *ist nicht …bar* o *man kann nicht*."),
         # parte 1 — sein + zu, es gilt zu, haben + zu
         ch(1, "¿Qué significa?", "Die Rechnung ist bis Freitag zu bezahlen.", "La factura debe pagarse hasta el viernes.", ["La factura debe pagarse hasta el viernes.", "La factura se puede pagar el viernes.", "La factura fue pagada el viernes."], "En normas y facturas, *sein + zu* = obligación."),
@@ -227,7 +227,7 @@ WEEK = {
         ty(1, "Reescribí con *sein + zu*.", "Der Antrag muss bis Ende Mai eingereicht werden.", "Der Antrag ist bis Ende Mai einzureichen.", note="*einreichen → einzureichen*; *muss … werden* → *ist … zu*."),
         ty(1, "Reescribí con *sein + zu*.", "Das Problem kann leicht gelöst werden.", "Das Problem ist leicht zu lösen.", note="Posibilidad con *leicht*: *ist leicht zu lösen*."),
         ty(1, "Reescribí con *sein + zu*.", "Man muss den Kassenbon aufbewahren.", "Der Kassenbon ist aufzubewahren.", note="El objeto pasa a sujeto; *aufbewahren → aufzubewahren*."),
-        tr(1, "Eso no se puede creer.", "Das ist nicht zu glauben.", ["Das ist nicht zu glauben.", "Das kann man nicht glauben.", "Das ist kaum zu glauben."], "*nicht zu* + infinitivo = no se puede."),
+        tr(1, "Eso no se puede creer.", "Das ist nicht zu glauben.", ["Das ist nicht zu glauben.", "Das kann man nicht glauben.", "Das ist kaum zu glauben.", "Das kann man kaum glauben."], "*nicht zu* + infinitivo = no se puede."),
         tr(1, "El formulario debe firmarse.", "Das Formular ist zu unterschreiben.", ["Das Formular ist zu unterschreiben.", "Das Formular muss unterschrieben werden.", "Man muss das Formular unterschreiben.", "Das Formular ist zu unterzeichnen.", "Das Formular muss unterzeichnet werden."], "*unterschreiben* es inseparable: *zu unterschreiben*, separado."),
         li(1, "die Gewährleistung", ["die Gewährleistung", "die Gewährung", "die Gewöhnung"], "*die Gewährleistung* = la garantía legal que da la ley."),
         # parte 2 — man, reflexivo pasivo, elegir

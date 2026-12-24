@@ -171,7 +171,7 @@ WEEK = {
                     ["Mehr als die Hälfte der *Befragten* ist mit der *vor zwei Jahren eingeführten* Reform unzufrieden.", "Más de la mitad de los encuestados está disconforme con la reforma introducida hace dos años."],
                     ["Die *im letzten Jahr erhobenen* Daten zeigen einen Rückgang der Arbeitslosigkeit.", "Los datos relevados el año pasado muestran una baja del desempleo."],
                 ],
-                "warn": "*laut* (según) no tiene nada que ver con *laut* (fuerte, ruidoso): *laut Angaben* = según datos. Va con genitivo o dativo: *laut des Berichts* / *laut dem Bericht*.",
+                "warn": "*laut* (según) no tiene nada que ver con *laut* (fuerte, ruidoso): *laut Angaben* = según datos. Va con dativo o genitivo (*laut dem Bericht* / *laut des Berichts*), y muchas veces sin artículo: *laut Bericht*.",
                 "more": ["En textos formales vas a ver también *zu* + Partizip I: *das zu lösende Problem* = el problema que hay que resolver (*das Problem, das gelöst werden muss*). Lo retomás en la semana 40."],
                 "q": [
                     q("*die Befragten* son…", "los encuestados", ["los encuestados", "las preguntas", "los que preguntan"],
@@ -236,7 +236,7 @@ WEEK = {
         ch(2, "Elegí el atributo.", "die Frau, die am Fenster sitzt", "die am Fenster sitzende Frau", ["die am Fenster sitzende Frau", "die am Fenster gesessene Frau", "die sitzende am Fenster Frau"], "Relativa activa en presente → Partizip I."),
         ch(2, "Elegí el atributo.", "das Auto, das letzte Woche repariert wurde", "das letzte Woche reparierte Auto", ["das letzte Woche reparierte Auto", "das letzte Woche reparierende Auto", "das reparierte letzte Woche Auto"], "Pasiva → Partizip II."),
         ch(2, "¿Se puede convertir en atributo?", "der Mann, dem ich geholfen habe", "No: el relativo no es sujeto.", ["No: el relativo no es sujeto.", "Sí: der mir geholfene Mann", "Sí: der von mir geholfene Mann"], "Solo con relativo en nominativo (sujeto)."),
-        ch(2, "¿Qué significa?", "laut Angaben der Polizei", "según datos de la policía", ["según datos de la policía", "a pesar de la policía", "en voz alta, dijo la policía"], "*laut* = según. Va con genitivo o dativo: *laut des Berichts* / *laut dem Bericht*."),
+        ch(2, "¿Qué significa?", "laut Angaben der Polizei", "según datos de la policía", ["según datos de la policía", "a pesar de la policía", "en voz alta, dijo la policía"], "*laut* = según. Va con dativo o genitivo: *laut dem Bericht* / *laut des Berichts*."),
         ch(2, "Elegí el sustantivo.", "Die Umfrage zeigt einen deutlichen ___ der Mieten. (aumento)", "Anstieg", ["Anstieg", "Rückgang", "Ausstieg"], "*der Anstieg* = el aumento; *der Rückgang* = la baja."),
         ch(2, "Elegí la forma correcta.", "Mehr als die Hälfte der ___ ist zufrieden. (los encuestados)", "Befragten", ["Befragten", "Befragte", "Befragter"], "Participio sustantivado, genitivo plural con *der*: *-en*."),
         cz(2, "Completá con el participio de *wohnen*.", "Die Zahl der in Berlin ___ Studierenden ist gestiegen.", "wohnenden", note="Partizip I; genitivo plural con *der*: *-en*."),

@@ -179,7 +179,7 @@
               ["Deinem Bruder hat der Arzt nichts gesagt.", O[1]], ["Der Chefin bringt die Kollegin einen Kaffee.", O[1]],
               ["Dem Vater erklärt der Sohn das Handy.", O[1]], ["Der Sohn erklärt dem Vater das Handy.", O[0]],
               ["Einer Freundin hat die Lehrerin das Rezept gegeben.", O[1]], ["Den Freunden hat mein Bruder alles erzählt.", O[1]],
-              ["Mir widerspricht der Chef immer.", O[1]], ["Die Nachbarin hat ihm ein Buch geschenkt.", O[0]]] },
+              ["Mir antwortet der Chef nie.", O[1]], ["Die Nachbarin hat ihm ein Buch geschenkt.", O[0]]] },
 
     { id: "als-wenn", week: 21, h: "¿Una vez o cada vez?",
       body: "***als*** = pasó una sola vez (o fue una sola época); ***wenn*** = cada vez que se daba. Son los dos «cuando» del pasado. *Als Lisa kam, schlief ich*: aquella vez. *Wenn Lisa kam, schlief ich*: siempre me agarraba durmiendo.",

@@ -1,0 +1,13 @@
+# Alemán: palabras que se entienden desde el castellano, tal como están
+# escritas, y nombres propios de los casos (tools/lib/test_norma43.py).
+
+# personajes y lugares que la introducción del caso no nombra
+Berta Elise Roth Hahn Klara Emma Grete Else Otto Krüger Vogel Siebensterngasse
+
+# siglos, siglas y partes de un nombre (Wien VII, West-Berlin)
+VII West
+
+# iguales o casi iguales al castellano
+Person Familie Minuten Papier Polizei Menüs Gruppen Liste Doktor Direktor
+Spanisch Spanischen
+cucharada   # está en castellano en la receta

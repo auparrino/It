@@ -146,7 +146,7 @@ WEEK = {
                     ["Ich trinke immer Tee, *wenn* ich krank *bin*.", "Siempre tomo té cuando estoy enfermo."],
                 ],
                 "warn": "Donde en castellano usás subjuntivo («cuando **llegue**»), en alemán va el presente común: *wenn ich ankomme*. Y para contar **una sola vez en el pasado** («cuando era chico») no va *wenn*: eso lo ves en la semana 21.",
-                "tip": "*wenn* casi nunca es «si» en una pregunta indirecta («no sé si viene»): eso es otra palabra, que vas a ver más adelante.",
+                "tip": "*wenn* no sirve para el «si» de una pregunta indirecta («no sé si viene»): ese es *ob*, y lo ves en la semana 26.",
                 "q": [
                     q("«Si llueve, me quedo en casa.» ¿Qué conector?", "wenn", ["wenn", "weil", "ob"],
                       why="«Si» de condición es *wenn*. *ob* es el «si» de «no sé si…», y *weil*, «porque»."),
@@ -272,8 +272,8 @@ WEEK = {
         cz(0, "Escribí el verbo al final.", "Ich bin müde, weil ich schlecht geschlafen ___.", "habe", note="Perfekt: *geschlafen habe*."),
         cz(0, "Escribí el verbo separable al final.", "Er ist nervös, weil der Kurs morgen ___. (anfangen)", "anfängt", note="Separable junto: *anfängt*, con *ä*."),
         cz(0, "Escribí el conector.", "Wir essen zu Hause, ___ das Restaurant ist zu teuer. (porque)", "denn", note="Verbo segundo (*ist*) después del sujeto: *denn*."),
-        tr(0, "Me quedo en casa porque estoy enfermo.", "Ich bleibe zu Hause, weil ich krank bin.", ["Ich bleibe zu Hause, weil ich krank bin.", "Ich bleibe zu Hause, denn ich bin krank.", "Weil ich krank bin, bleibe ich zu Hause.", "Ich bleibe daheim, weil ich krank bin."], "*weil* + verbo al final (o *denn* + orden normal)."),
-        tr(0, "Estudio alemán porque quiero vivir en Berlín.", "Ich lerne Deutsch, weil ich in Berlin wohnen will.", ["Ich lerne Deutsch, weil ich in Berlin wohnen will.", "Ich lerne Deutsch, weil ich in Berlin leben will.", "Ich lerne Deutsch, weil ich in Berlin wohnen möchte.", "Ich lerne Deutsch, weil ich in Berlin leben möchte.", "Ich lerne Deutsch, denn ich will in Berlin wohnen.", "Ich lerne Deutsch, denn ich will in Berlin leben."], "Modal conjugado al final: *wohnen will*."),
+        tr(0, "Me quedo en casa porque estoy enfermo.", "Ich bleibe zu Hause, weil ich krank bin.", ["Ich bleibe zu Hause, weil ich krank bin.", "Ich bleibe zu Hause, denn ich bin krank.", "Weil ich krank bin, bleibe ich zu Hause.", "Ich bleibe daheim, weil ich krank bin.", "Ich bleibe zu Hause, da ich krank bin."], "*weil* + verbo al final (o *denn* + orden normal)."),
+        tr(0, "Estudio alemán porque quiero vivir en Berlín.", "Ich lerne Deutsch, weil ich in Berlin wohnen will.", ["Ich lerne Deutsch, weil ich in Berlin wohnen will.", "Ich lerne Deutsch, weil ich in Berlin leben will.", "Ich lerne Deutsch, weil ich in Berlin wohnen möchte.", "Ich lerne Deutsch, weil ich in Berlin leben möchte.", "Ich lerne Deutsch, denn ich will in Berlin wohnen.", "Ich lerne Deutsch, denn ich will in Berlin leben.", "Ich lerne Deutsch, denn ich möchte in Berlin wohnen.", "Ich lerne Deutsch, denn ich möchte in Berlin leben."], "Modal conjugado al final: *wohnen will*."),
         tr(0, "Llego tarde porque el tren está atrasado.", "Ich komme zu spät, weil der Zug Verspätung hat.", ["Ich komme zu spät, weil der Zug Verspätung hat.", "Ich komme spät, weil der Zug Verspätung hat.", "Ich komme zu spät, denn der Zug hat Verspätung."], "*Verspätung haben* = estar atrasado."),
         # parte 0 — deshalb
         ch(0, "Elegí el orden correcto.", "Es regnet, deshalb ___", "nehmen wir den Bus.", ["nehmen wir den Bus.", "wir nehmen den Bus.", "wir den Bus nehmen."], "*deshalb* es adverbio y ocupa la posición 1: el verbo va enseguida."),
@@ -284,7 +284,7 @@ WEEK = {
         ty(0, "Uní con *deshalb*.", "Ich habe Hunger. Ich koche. (deshalb)", "Ich habe Hunger, deshalb koche ich.", ["Ich habe Hunger, deshalb koche ich.", "Ich habe Hunger. Deshalb koche ich.", "Ich habe Hunger und koche deshalb.", "Ich habe Hunger, ich koche deshalb."], "*deshalb* en la posición 1 → *koche ich*."),
         # parte 0 — aber o sondern
         ch(0, "Elegí el conector.", "Das ist nicht mein Handy, ___ Pauls Handy.", "sondern", ["sondern", "aber", "denn"], "Después de una negación, para poner lo correcto en lugar de lo negado («sino»): *sondern*."),
-        ch(0, "Elegí el conector.", "Ich habe kein Auto, ___ ich habe ein Fahrrad.", "aber", ["aber", "sondern", "deshalb"], "No reemplaza lo negado, agrega un contraste («pero tengo bici»): *aber*."),
+        ch(0, "Elegí el conector.", "Ich habe kein Auto, ___ das ist kein Problem.", "aber", ["aber", "sondern", "deshalb"], "No reemplaza lo negado, agrega un contraste («pero no es un problema»): *aber*."),
         ch(0, "Encontrá el error.", "¿Qué oración tiene un error?", "Das ist nicht mein Hund, aber Pauls Hund.", ["Das ist nicht mein Hund, aber Pauls Hund.", "Ich trinke keinen Kaffee, sondern Tee.", "Ich trinke keinen Kaffee, aber ich trinke gern Tee."], "«No es mi perro, sino el de Paul»: corregís lo negado → *sondern*. *aber* no reemplaza, agrega algo: *…, aber ich trinke gern Tee*."),
         cz(0, "Escribí *aber* o *sondern*.", "Wir fahren nicht nach Berlin, ___ nach Hamburg.", "sondern", note="«No a Berlín, sino a Hamburgo» → *sondern*."),
         cz(0, "Escribí *aber* o *sondern*.", "Die Wohnung ist klein, ___ sehr gemütlich.", "aber", note="No hay negación que corregir: «chica, pero acogedora» → *aber*."),
@@ -303,7 +303,7 @@ WEEK = {
         cz(1, "Escribí el verbo al final.", "Ich hoffe, dass es dir bald besser ___. (gehen)", "geht", note="*es geht dir besser*; en la subordinada, *geht* al final."),
         cz(1, "Escribí la palabra.", "Da stimme ich dir ___.", "zu", note="*zustimmen* es separable: *Ich stimme dir zu*."),
         tr(1, "Creo que tenés razón.", "Ich glaube, dass du recht hast.", ["Ich glaube, dass du recht hast.", "Ich glaube, du hast recht.", "Ich denke, dass du recht hast.", "Ich denke, du hast recht."], "*recht haben*; con *dass*, *hast* al final."),
-        tr(1, "Me parece que la película es aburrida.", "Ich finde, dass der Film langweilig ist.", ["Ich finde, dass der Film langweilig ist.", "Ich finde, der Film ist langweilig.", "Ich finde den Film langweilig."], "Con *dass* verbo al final; también *Ich finde den Film langweilig*."),
+        tr(1, "Me parece que la película es aburrida.", "Ich finde, dass der Film langweilig ist.", ["Ich finde, dass der Film langweilig ist.", "Ich finde, der Film ist langweilig.", "Ich finde den Film langweilig.", "Ich glaube, dass der Film langweilig ist.", "Ich glaube, der Film ist langweilig."], "Con *dass* verbo al final; también *Ich finde den Film langweilig*."),
         tr(1, "Sé que eso es cierto.", "Ich weiß, dass das stimmt.", ["Ich weiß, dass das stimmt.", "Ich weiß, dass das richtig ist.", "Ich weiß, dass das wahr ist."], "*dass* (que) + *das* (eso)."),
         ch(1, "Elegí el verbo.", "Ich ___, dass sie in Hamburg wohnt, aber ich ___ sie nicht gut.", "weiß … kenne", ["weiß … kenne", "kenne … weiß", "weiß … weiß"], "Un dato (dónde vive) es *wissen*; a una persona la conocés con *kennen*. El castellano dice «sé» y «conozco», el alemán también los separa."),
         cz(1, "Escribí la forma de *wissen*.", "Mein Bruder ___, dass ich morgen komme.", "weiß", note="*er weiß*, sin -t. Después de *wissen* va muy seguido *dass* con el verbo al final."),
@@ -322,7 +322,7 @@ WEEK = {
         cz(2, "Escribí el verbo al final.", "Wenn es morgen ___, gehen wir nicht schwimmen. (regnen)", "regnet", note="*wenn es regnet*."),
         tr(2, "Si tenés tiempo, vení.", "Wenn du Zeit hast, komm.", ["Wenn du Zeit hast, komm.", "Wenn du Zeit hast, komm!", "Komm, wenn du Zeit hast.", "Wenn du Zeit hast, komm vorbei.", "Komm vorbei, wenn du Zeit hast."], "*wenn* + verbo al final; imperativo después."),
         tr(2, "Te llamo cuando esté en casa.", "Ich rufe dich an, wenn ich zu Hause bin.", ["Ich rufe dich an, wenn ich zu Hause bin.", "Wenn ich zu Hause bin, rufe ich dich an.", "Ich rufe dich an, wenn ich daheim bin."], "Subjuntivo castellano → presente alemán: *wenn ich … bin*."),
-        tr(2, "Si hace lindo, vamos al parque.", "Wenn das Wetter schön ist, gehen wir in den Park.", ["Wenn das Wetter schön ist, gehen wir in den Park.", "Wenn das Wetter gut ist, gehen wir in den Park.", "Wir gehen in den Park, wenn das Wetter schön ist.", "Wir gehen in den Park, wenn das Wetter gut ist.", "Wenn es schön ist, gehen wir in den Park."], "Subordinada primero → *…ist, gehen wir…*."),
+        tr(2, "Si hace lindo, vamos al parque.", "Wenn das Wetter schön ist, gehen wir in den Park.", ["Wenn das Wetter schön ist, gehen wir in den Park.", "Wenn das Wetter gut ist, gehen wir in den Park.", "Wir gehen in den Park, wenn das Wetter schön ist.", "Wir gehen in den Park, wenn das Wetter gut ist.", "Wenn es schön ist, gehen wir in den Park.", "Bei schönem Wetter gehen wir in den Park."], "Subordinada primero → *…ist, gehen wir…*."),
         ty(2, "Escribí la conjunción alemana.", "«si» (condición: si llueve…)", "wenn", note="*Wenn es regnet…*"),
         li(2, "weil", ["weil", "wenn", "will"], "*weil* = porque; *will* es de *wollen*."),
         # parte 0 — denn, mal, doch como partículas
