@@ -5,11 +5,11 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 
 ## Dónde quedó (24 de diciembre de 2026)
 
-- Todo está en la rama `claude/coherencia-reglas`, versión 4.4.0. **Nada de esto está publicado**: `main` sigue en la 4.2. La rama
-  trae adentro la 4.3 (`claude/elegant-bell-pw8vnf`), así que publicar ésta publica las dos.
-- `docs/` se regeneró en un clon limpio (dos vueltas iguales), el registro está al día y las voces, grabadas.
-- **Lo primero de la próxima sesión:** preguntarle si la publica, en una frase y con lo que cambia. Antes de publicar: traer `main`, `npm test`
-  (o `node tools/lib/correr.js`, dos minutos), `sim_carriera.js` y `smoke_misiones.js` por idioma (el 24 pasó todo) y, con el pull request, los cuatro trabajos de GitHub en verde.
+- **La 4.4 está publicada** (PR 108), con la 4.3 adentro: el dueño la aprobó el 24. Se abrió la app publicada en los cuatro idiomas y un
+  perfil de la 4.2 pasa entero a la 4.4.
+- Para la próxima publicación: preguntarle, traer `main`, `node tools/lib/correr.js` (dos minutos), `sim_carriera.js`, **todas** las
+  `smoke_*.js` que corre `.github/workflows/test.yml` (`smoke_browser.js` acá solo puede fallar por Wikimedia: lo demás que marque es
+  cierto) y los cuatro trabajos de GitHub en verde.
 - Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
   escrito alcanza para seguir de a poco.
 
