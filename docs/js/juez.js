@@ -178,11 +178,21 @@
     }
     r.verdict = v;
     d = r.d;
+    // one word for another, in a language without a diagnosis: what each one is
+    var c1 = null, p1 = null;
+    if (v === V.WRONG && !D && !no && dv && root.Hoja) {
+      c1 = root.Hoja.compara(given, tg); var m1 = c1.mal.map(E.normalise), b1 = c1.bien.map(E.normalise);
+      if (m1.length === 1 && b1.length === 1 && m1[0] && b1[0] && existe(m1[0]) && significa(m1[0], o.semana)) {
+        p1 = dos(c1.mal[0], c1.bien[0], o.semana);
+        if (p1.que) r.d = d = Object.assign({}, d, { cat: "", explain: p1.exp, nuevo: true, label: "", all: [] });
+      }
+    }
     if (v === V.WRONG && d.cat !== "vuoto") {
       if (d.hint) r.pista = d;
       // a language without a diagnosis: only the hint that is sure
       else if (!D && dv && !it.trap) {
         r.pista = dv.pista(given, accept, articulos());
+        if (r.pista && p1 && p1.que && /otra (palabra|forma)|la forma de/.test(r.pista.hint)) r.pista.hint = "*" + escrita(c1.mal[0]) + "* es " + p1.que + ". ¿Cuál va acá?";
         // the note speaks of what was put («no hay *από*…») and does not say the answer: that is the hint
         var H = root.Hoja, cp = H && it.note && r.pista && /marcad|otra palabra|la forma de/.test(r.pista.hint) ? H.compara(given, r.pista.target || tg) : null;
         if (cp && cp.mal.length) {
@@ -197,7 +207,9 @@
 
   /* Qué es una palabra, en pocas: de qué verbo y qué forma, o qué quiere decir.
      "" si no se sabe. */
+  function escrita(w) { return String(w).replace(/^[«"“(¿¡]+|[»"”).,;:!?…]+$/g, "").replace(/σ$/, "ς"); }        // (normalised, the final sigma is lost)
   function significa(w, semana) {
+    w = escrita(w);
     var dv = DV(), D = root.Diagnosi, l = String(w).toLowerCase(), v = dv.verbo(l), dic = root.Juez.dic || {}, g = dic[w] || dic[l];
     var corta = function (s) { return dv.glosa(String(s), semana).replace(/\.$/, "").split(/;\s*/)[0]; };
     var es = g ? corta(g[1]) : D && D.DATA && D.DATA.lex && D.DATA.lex[l] ? corta(D.DATA.lex[l]) : "";
@@ -215,7 +227,10 @@
   /* Lo que se dice cuando no era un descuido.  Lo que ya encontró el diagnóstico
      (la persona, el tiempo) queda; «error de tipeo», no. */
   function dos(mal, bien, semana) {
-    var que = significa(mal, semana), sig = significa(bien, semana);
+    mal = escrita(mal); bien = escrita(bien);
+    var que = significa(mal, semana), sig = significa(bien, semana), verbo = /^de \*([^*]+)\*, /.exec(que), v2 = /^de \*([^*]+)\*, /.exec(sig);
+    // the same verb: its name is not the news, the form is
+    if (verbo && v2 && verbo[1] === v2[1]) { que = que.slice(verbo[0].length); sig = sig.slice(v2[0].length); }
     if (que === sig) que = sig = "";                                           // the same gloss tells nothing
     return { que: que, exp: (que ? "*" + mal + "* es " + que + "; acá" : "*" + mal + "* es otra palabra. Acá") + " va *" + bien + "*" + (sig ? ", " + sig : "") + "." };
   }
@@ -225,10 +240,10 @@
     var ps = dv.pista(given, [tg], articulos()) || { given: [], fixed: [], target: tg }, par = no.que === "otra" ? dos(no.mal, no.bien, o.semana) : null, que = par && par.que;
     var hint, exp = "";
     if (no.que === "otra") {
-      hint = que ? "*" + no.mal + "* es " + que + ". ¿Cuál va acá?" : "*" + no.mal + "* existe, pero acá va otra.";
+      hint = que ? "*" + escrita(no.mal) + "* es " + que + ". ¿Cuál va acá?" : "*" + escrita(no.mal) + "* existe, pero acá va otra.";
       exp = par.exp;
-    } else if (no.que === "genero") { hint = "Mirá cómo termina *" + no.mal + "*: ¿con qué concuerda acá?"; exp = "Acá la terminación no se elige: va *" + no.bien + "*."; }
-    else if (no.que === "termina") { hint = "Mirá cómo termina *" + no.mal + "*."; exp = "Termina en *-" + no.bien.slice(-1) + "*: *" + no.bien + "*."; }
+    } else if (no.que === "genero") { hint = "Mirá cómo termina *" + escrita(no.mal) + "*: ¿con qué concuerda acá?"; exp = "Acá la terminación no se elige: va *" + no.bien + "*."; }
+    else if (no.que === "termina") { hint = "Mirá cómo termina *" + escrita(no.mal) + "*."; exp = "Termina en *-" + escrita(no.bien).slice(-1) + "*: *" + escrita(no.bien) + "*."; }
     else hint = ps.hint || "Falta o sobra una palabra.";
     r.d = { verdict: "sbagliato", cat: no.que !== "otra" ? "" : (G.lexical || {}).lexico ? "lexico" : (G.lexical || {}).lessico ? "lessico" : "", hint: hint, explain: exp, given: ps.given, fixed: ps.fixed, target: tg, all: [], nuevo: true };
     r.d.label = no.que === "otra" ? "Es otra palabra" : no.que === "termina" || no.que === "genero" ? "La terminación" : "";

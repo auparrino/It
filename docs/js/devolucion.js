@@ -83,15 +83,16 @@
   }
   // The accepted answer nearest to what was written.
   function target(given, accept) {
-    var g = words(given), best = null, bestS = -1, bestD = 99, bolsa = g.slice().sort().join(" ");
+    // the fewest words to put, take out or change; of two as near, the one that shares more
+    var g = words(given), best = null, bestS = -1, bestD = 1e4, bolsa = g.slice().sort().join(" ");
     // the same words in another order: that one («…, dass du hast recht»: «…, dass du recht hast», not the one without *dass*)
     var iguales = list(accept).filter(function (x) { return words(x).sort().join(" ") === bolsa; });
     (iguales.length ? iguales : list(accept)).forEach(function (x) {
       var t = words(x);
       var s = t.filter(function (tw) { return g.some(function (gw) { return similar(gw, tw); }); }).length / (t.length || 1);
       // with the same words, the one in the same order («Man darf hier nicht parkt» → «Man darf hier nicht parken», not «Hier darf man…»)
-      var d = s >= bestS ? pasos(g, t) + (t[0] === g[0] ? 0 : 0.1) : 99;
-      if (s > bestS || s === bestS && d < bestD) { bestS = s; bestD = d; best = x; }
+      var d = pasos(g, t) + (t[0] === g[0] ? 0 : 0.1);
+      if (d < bestD - 0.001 || d < bestD + 0.001 && s > bestS) { bestS = s; bestD = d; best = x; }
     });
     return best;
   }
@@ -136,7 +137,7 @@
     else if (!d.sobra.length && d.falta.length < 3) h = d.falta.length === 1 ? "Falta una palabra." : "Faltan dos palabras.";
     else if (!d.falta.length && d.sobra.length === 1) h = "Sobra una palabra.";
     // «Ich möchte ein Hund»: the article is there, in another form
-    else if (d.sobra.length === 1 && d.falta.length === 1) h = (root.Juez && (root.LANG.rules.isWord ? isWord(d.sobra[0]) : root.Juez.existe(d.sobra[0].toLowerCase())) && root.Juez.significa(d.sobra[0]) ? "*" + d.sobra[0] + "* es " + root.Juez.significa(d.sobra[0]) + ". " : "") + "Acá va otra palabra.";
+    else if (d.sobra.length === 1 && d.falta.length === 1) h = (root.Juez && root.Juez.existe(d.sobra[0].toLowerCase()) && root.Juez.significa(d.sobra[0]) ? "*" + d.sobra[0] + "* es " + root.Juez.significa(d.sobra[0]) + ". " : "") + "Acá va otra palabra.";
     else if (d.sobra.length) h = (d.sobra.length > 1 ? "Mirá las palabras marcadas." : "Mirá la palabra marcada.") + (d.falta.length > d.sobra.length ? " Y falta " + (d.falta.length - d.sobra.length > 1 ? "más de una." : "una.") : "");
     else if (d.falta.length) h = "Faltan " + (d.falta.length > 3 ? "varias" : "tres") + " palabras.";
     if (!h) return null;
@@ -522,6 +523,16 @@
           var T = V.tiempos.filter(function (x) { return x.id === t; })[0];
           if (!T) return;
           k = v.v + "|" + t; (by[k] = by[k] || { v: v.v, es: v.es, t: /^[\u0370-\u03ff]/.test(T.n) ? T.es : T.n, id: t, wk: T.week, p: [] }).p.push(v.f[t].length > 1 ? V.personas[p] : "");
+        });
+      });
+    });
+    // «έρθει», «rufe» alone: the form that goes with a particle, or without its prefix
+    if (!Object.keys(by).length && V && V.verbos && !(D && D.verbForms)) V.verbos.forEach(function (v) {
+      Object.keys(v.f || {}).forEach(function (t) {
+        v.f[t].forEach(function (f, p) {
+          var q = String(f || "").toLowerCase().split(/\s+/), T = V.tiempos.filter(function (x) { return x.id === t; })[0];
+          if (q.length !== 2 || !T || q[/^(να|θα|ας)$/.test(q[0]) ? 1 : 0] !== l) return;
+          k = v.v + "|" + (/^(να|θα|ας)$/.test(q[0]) ? "p" : t); (by[k] = by[k] || { v: v.v, es: v.es, t: /^(να|θα|ας)$/.test(q[0]) ? "la forma que va con *να* o *θα*" : /^[\u0370-\u03ff]/.test(T.n) ? T.es : T.n, id: t, wk: T.week, p: [] }).p.push(V.personas[p]);
         });
       });
     });

@@ -1182,6 +1182,16 @@
       explain: it(g) + " viene del español; en portugués va " + it(e) + "." + (tr[1] ? " " + tr[1] : "") };
     if (direct) return spanishExplain(g, e, direct, ctx);
 
+    // 17b. Un posesivo por otro: de quién es, o con qué concuerda (nunca «el plural de meu»)
+    if (POSSESSIVE.indexOf(g) >= 0 && POSSESSIVE.indexOf(e) >= 0) {
+      var due = function (w) { return /^m/.test(w) ? 0 : /^t/.test(w) ? 1 : /^s/.test(w) ? 2 : /^n/.test(w) ? 3 : 4; }, POS_ES = ["mío", "tuyo", "suyo", "nuestro", "de ustedes"];
+      var fg = /a/.test(g.replace(/^(m|t|s|n|v)/, "").slice(-2)) || /nha/.test(g), fe = /a/.test(e.replace(/^(m|t|s|n|v)/, "").slice(-2)) || /nha/.test(e);
+      if (due(g) !== due(e)) return { cat: "lexico", slip: false, hint: it(g) + " es de otra persona («" + POS_ES[due(g)] + "»). ¿De quién es acá?",
+        explain: it(g) + " es «" + POS_ES[due(g)] + "»; acá va " + it(e) + ", «" + POS_ES[due(e)] + "»." };
+      return { cat: "concordancia", slip: false, hint: "El posesivo concuerda con lo que se tiene, no con el dueño. Mirá la palabra que sigue.",
+        explain: "El posesivo concuerda con lo que se tiene: " + it(e) + " va con un " + (fe ? "femenino" : "masculino") + (/s$/.test(e) ? " plural" : " singular") + "." };
+    }
+
     // 18. Plural en un ejercicio de plurales
     if (ctx.nominal) {
       var sg = singularFromStem(ctx.stem) || (DATA.nounsByPlural[e] || {}).s;

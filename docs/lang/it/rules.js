@@ -418,7 +418,7 @@
       // «___ partire alle tre»: nada dice quién
       open: /^[^a-zà-ÿ]*((non|ma|e|poi|oggi|domani|ieri|adesso|stasera|stamattina|sempre|spesso|(dal|nel|dopo|prima|ogni|per|da|a|in|di|con|tra|fra|alle|la)( \S+){1,3}),? )?(non )?_{3,}/i,
       own: {
-        "d16-002": ["vissuto", "vinto", "vide"], "d17-012": ["mi sono preoccupato", "mi preoccupai"],
+        "d16-002": ["vissuto", "vinto", "vide"], "d04-025": ["il ventesimo", "la venti", "nel venti"], "d17-012": ["mi sono preoccupato", "mi preoccupai"],
         // delante o detrás: con opciones, el lugar ya viene resuelto
         "s:r11-01b:b": ["Magari", "Figurati", "Boh"], "rf2-38-07": ["il giorno prima", "quel giorno", "ieri"],
         "d05-023": null, "d05-025": null, "d05-027": null, "d05-028": null

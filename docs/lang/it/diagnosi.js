@@ -831,6 +831,8 @@
     // is not "the plural of vento".
     var looksPlural = nounP && (g === nounP.s || g === regularPlural(nounP.s, nounP.g) ||
       g === nounP.s.replace(/[oae]$/, "i") || g === nounP.s.replace(/[oae]$/, "e"));
+    // «il venti»: the number, not the winds
+    if (e === "venti" && !/vient/i.test(String(ctx.stem || ""))) looksPlural = false;
     if (nounP && looksPlural && nounP.pl === e && nounP.s !== e && g !== e &&
         !(participleOf(e) && auxBefore)) {
       return { cat: "plurale", slip: false,
@@ -1971,7 +1973,7 @@
     var other = null;
     if (!clue) {
       for (var j = 0; j < toks.length; j++) {
-        if (j === here || j === here + 1 || j === here - 1 || toks[j] === toks[here] || eForm.split(" ").indexOf(toks[j]) >= 0) continue;
+        if (j === here || j === here + 1 || j === here - 1 || toks[j] === toks[here] || DATA.adj[toks[j]] || /^(presto|tardi|solo|sola|forte|piano|basta|spesso|poco|tanto|troppo|meno|parte|porta|conto|sotto|sopra|ancora|verso|salvo|ora|lungo|entro|stasera|prima|dopo)$/.test(toks[j]) || eForm.split(" ").indexOf(toks[j]) >= 0) continue;
         var fj = verbForms(toks[j]).filter(function (x) { return x.lemma !== "essere" && x.lemma !== "avere" || !participleOf(toks[j + 1] || ""); });
         if (fj.length && !DATA.nouns[toks[j]] && !DATA.nounsByPlural[toks[j]] && !ARTICLES[toks[j - 1]] && !prepInfo(toks[j - 1])) {
           other = { w: toks[j], t: TENSE_ES[fj[0].tense] || fj[0].tense }; break;

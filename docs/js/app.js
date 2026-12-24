@@ -4541,12 +4541,13 @@
     var dif = q < 2 && it && String(given || "").trim() && !sinDiff ? Hoja.compara(given, buena || it.answer) : null;
     var mal = dif ? dif.mal : [], bien = dif ? dif.bien : q < 2 && it ? [it.answer] : [];
     var gen = q < 2 && box.querySelector(".gen-note"), nota = box.querySelector(".note:not(.gen-note):not(.slip):not(.also)"), dg = q < 2 && box.querySelector(".diag:not(.far):not(.selfrepair) p:not(.capa)");
-    var quees = q < 2 && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg ? fraseDe(dg, mal, bien) : null, por = [];
-    if (w1 && w1.nivel === 3 || !dg && !quees) por = [w1];
+    var quees = q < 2 && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg ? fraseDe(dg, [], []) : null, por = [];
+    // (with a rule of the diagnosis, a note that names the mistake and not the answer is of something else: «*Non ho visto Lucia* también vale»)
+    if (w1 && w1.nivel === 3 && (!w2 || Hoja.nombra(w1.el.textContent, bien)) || !dg && !quees) por = [w1];
     else {
       if (w2) por.push(w2); else if (quees) por.push({ el: trozo(quees, 0, quees.textContent.length) });
       // a translation turned into one gap keeps the note of the whole sentence: if it speaks of something else, not here
-      if (w1 && (w1.nivel === 2 || !(it && it.recog && it.orig === "translate")) && !(w2 && w2.el.textContent.length > 120)) por.push(w1);
+      if (w1 && (w1.nivel === 2 || w1.nivel === 3 && !w2 || w1.nivel === 1 && !(it && it.recog && it.orig === "translate")) && !(w2 && w2.el.textContent.length > 120)) por.push(w1);
     }
     por = por.filter(function (x) { return x && x.el; });
     [].slice.call(box.children).forEach(function (el) {
