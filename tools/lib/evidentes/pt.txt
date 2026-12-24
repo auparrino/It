@@ -1,0 +1,14 @@
+# Portugués: palabras que se entienden desde el castellano, tal como están
+# escritas, y nombres propios de los casos (tools/lib/test_norma43.py).
+
+# personajes que la introducción del caso no nombra
+Zefa Eugénia
+
+# iguales o casi iguales al castellano
+pausa jardim código rádio secreta silêncio proibido engenharia sopa última
+paciência piano tio inteira sobreviventes naufrágio cigarro monumento
+enfermeira hospital gerente braço votos telégrafo cofre serviço compadre
+inspetor diretora ordem severo medicina atlas penitência manuscrito
+guerra inevitável
+# verbos: cambia solo la terminación
+perdi entrei perdia andava mostraram grita

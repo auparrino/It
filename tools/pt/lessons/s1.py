@@ -168,8 +168,8 @@ LESSONS = {
            "Y la negación es *não*, antes del verbo: *não sou*, *não estou*."]},
 
  {"h": "Mismas letras, otro acento",
-  "q": [{"prompt": "«Estoy aquí.»", "answer": "Estou aqui.", "options": ["Estou aqui.", "Estou aquí.", "Estou akí."], "why": "*Aqui* va sin tilde: las palabras terminadas en *i* ya cargan la voz al final."},
-        {"prompt": "«La policía» en portugués:", "answer": "a polícia", "options": ["a polícia", "a policía", "a polícía"], "why": "La voz carga en la *í*, po-LÍ-cia, y la tilde va ahí; el castellano dice po-li-CÍ-a."},
+  "q": [{"prompt": "«Estoy aquí.»", "answer": "Estou aqui.", "options": ["Estou aqui.", "Estou aquí.", "Estou ali."], "why": "*Aqui* va sin tilde: las palabras terminadas en *i* ya cargan la voz al final."},
+        {"prompt": "«La policía» en portugués:", "answer": "a polícia", "options": ["a polícia", "a policía", "a policia"], "why": "La voz carga en la *í*, po-LÍ-cia, y la tilde va ahí; el castellano dice po-li-CÍ-a."},
         {"prompt": "¿Dónde cae el acento en «academia»?", "answer": "a-ca-de-MI-a", "options": ["a-ca-de-MI-a", "a-ca-DE-mia", "A-ca-de-mia"], "why": "Termina en *-ia* sin tilde, y entonces la voz carga en la *i*: a-ca-de-MI-a."}],
   "r": "Algunas palabras se escriben casi igual que en español, pero el "
        "acento cae en **otra sílaba**. Si las decís como en castellano, "
@@ -185,9 +185,7 @@ LESSONS = {
          ["Tenho *alergia* a camarão.", "a-ler-GI-a"],
          ["A *polícia* está aqui.", "po-LÍ-cia: la tilde marca dónde cae"],
          ["O *nível* é alto.", "NÍ-vel, no «ni-VEL»"]],
-  "warn": "Y al revés: *aqui, ali, Peru, caju* van **sin tilde**: las "
-          "agudas en *-i* y *-u* ya cargan el acento al final. «Aquí» y "
-          "«Perú» son español.",
+  "warn": "Al revés, *aqui, ali, Peru, caju* van **sin tilde**: las agudas en *-i* y *-u* no la llevan, salvo tras otra vocal (*açaí*). «Aquí» y «Perú» son español.",
   "tip": "La tilde portuguesa marca la sílaba fuerte igual que la "
          "española: si *polícia* la lleva en la *í*, ahí va el golpe de voz."},
 ]},
@@ -350,6 +348,7 @@ LESSONS = {
   "q": [{"prompt": "«Estoy en la playa.»", "answer": "Estou na praia.", "options": ["Estou na praia.", "Estou no praia.", "Estou da praia."], "why": "*Em + a* se funde siempre: *na praia*; *no* es para los masculinos."}],
   "r": "*em* (en) se funde con el artículo: *em + o = no*, *em + a = na*. "
        "Con *um, uma*: *num, numa*, sobre todo al hablar.",
+  "more": ["*No* o *num*: *no hotel* es uno que ya se sabe cuál es, o el único (*no centro*); *num hotel* es uno cualquiera, o uno que se nombra por primera vez. Lo mismo que «en el» y «en un»."],
   "table": {"head": ["", "Forma", "Significa", "Ejemplo"],
             "rows": [["em + o", "no", "en el", "Estou *no* hotel."],
                      ["em + a", "na", "en la", "Ela está *na* praia."],
@@ -369,8 +368,7 @@ LESSONS = {
 
  {"h": "de + artículo: do, da, dos, das",
   "q": [{"prompt": "Elegí la que va", "stem": "a praia ___ Leblon", "answer": "do", "options": ["do", "da", "dos"], "why": "*Leblon* lleva artículo masculino, y *de + o* se funde: *do Leblon*."}, {"prompt": "Elegí la que va", "stem": "a casa ___ Bia", "answer": "da", "options": ["da", "do", "das"], "why": "*Bia* es mujer y lleva artículo: *de + a = da*."}, {"prompt": "Elegí la que va", "stem": "Sou ___ Salvador.", "answer": "de", "options": ["de", "do", "da"], "why": "*Salvador*, como casi todas las ciudades, va sin artículo: *sou de Salvador*."}],
-  "r": "*de + o = do*, *de + a = da*: *a praia do Leblon*, *a casa da "
-       "Bia*. Sin artículo, *de* queda solo: *de Buenos Aires*.",
+  "r": "*de + o = do*, *de + a = da*: *a praia do Leblon*, *a casa da Bia*. Sin artículo, *de* queda solo: *de Buenos Aires*, *suco de limão*.",
   "table": {"head": ["", "Forma", "Significa", "Ejemplo"],
             "rows": [["de + o", "do", "del", "o Cristo *do* Corcovado"],
                      ["de + a", "da", "de la", "a casa *da* Bia"],
@@ -661,10 +659,7 @@ LESSONS = {
   "q": [{"prompt": "«Nosotros comemos en el boteco.» (habla)", "answer": "A gente come no boteco.", "options": ["A gente come no boteco.", "A gente comemos no boteco.", "A gente comem no boteco."], "why": "*A gente* quiere decir «nosotros», pero lleva el verbo de *ele*: *a gente come*."}],
   "r": "En el habla, *a gente* reemplaza a *nós* y lleva el verbo **en "
        "tercera del singular**: *a gente fala*, *a gente mora*.",
-  "ex": [["*A gente mora* perto da praia.", "Vivimos cerca de la playa."],
-         ["*A gente come* muito açaí.", "Comemos mucho asaí."],
-         ["*Nós moramos* em Niterói. (más formal)", "Vivimos en Niterói."],
-         ["*A gente trabalha* no Centro.", "Trabajamos en el Centro."]],
+  "ex": [["*A gente mora* perto da praia.", "Vivimos cerca de la playa."], ["*A gente come* muito açaí.", "Comemos mucho asaí."], ["*Nós moramos* em Niterói. (más formal)", "Vivimos en Niterói."], ["*A gente trabalha* no Centro.", "Trabajamos en el Centro."], ["*Eu e a Bia moramos* no Centro.", "Bia y yo vivimos en el Centro."]],
   "warn": "«A gente vamos» o «a gente falamos» es un error estigmatizado: "
           "*a gente vai*, *a gente fala*.",
   "tip": "*a gente* no es «la gente» (eso es *as pessoas*). *Tem muita "
@@ -1138,12 +1133,7 @@ LESSONS = {
   "r": "Cambiá *-ar, -er, -ir* por *-ando, -endo, -indo*. Solo *pôr → "
        "pondo* se aparta: *ir → indo* y *ler → lendo* son regulares; el "
        "español cambia (yendo).",
-  "table": {"head": ["Infinitivo", "Gerúndio", "Español"],
-            "rows": [["falar", "falando", "hablando"],
-                     ["comer", "comendo", "comiendo"],
-                     ["abrir", "abrindo", "abriendo"],
-                     ["ir", "indo", "yendo"],
-                     ["pôr, ler, dizer", "pondo, lendo, dizendo", "poniendo, leyendo, diciendo"]]},
+  "table": {"head": ["Infinitivo", "Gerúndio", "Español"], "rows": [["falar", "falando", "hablando"], ["comer", "comendo", "comiendo"], ["abrir", "abrindo", "abriendo"], ["ir", "indo", "yendo"], ["pôr, ler, dizer", "pondo, lendo, dizendo", "poniendo, leyendo, diciendo"], ["ver, vir", "vendo, vindo", "viendo, viniendo"]]},
   "ex": [["*comendo*", "comiendo: -endo, sin «i»"],
          ["*dizendo*, *fazendo*", "diciendo, haciendo: raíz del infinitivo"],
          ["*dormindo*, *pedindo*", "durmiendo, pidiendo: sin cambio de vocal"]],
@@ -1192,8 +1182,7 @@ LESSONS = {
          ["*Onde é que* fica o metrô?", "¿Dónde queda el subte?"],
          ["Você vai vender *o quê*?!", "¿¡Vas a vender qué!?"],
          ["Você é de Rosário, *né*?", "Sos de Rosario, ¿no?"]],
-  "warn": "Después de *é que*, el pronombre va antes del verbo: *onde é que você mora?* "
-          "Un sustantivo puede ir detrás: *onde é que fica o metrô?* Al final, *quê* lleva circunflejo: *o quê?*",
+  "warn": "Después de *é que*, el pronombre va antes del verbo: *onde é que você mora?* Un sustantivo, también detrás: *onde é que fica o metrô?* Al final, *quê* con circunflejo.",
   "tip": "*né?* = ¿no?, ¿cierto? Ojo: el «¿viste?» porteño no es *viu?*, "
          "que en Brasil remata un aviso: *se cuida, viu?*"},
 
@@ -1213,10 +1202,7 @@ LESSONS = {
   "q": [{"prompt": "«Vivo en Río.»", "answer": "Moro no Rio.", "options": ["Moro no Rio.", "Moro em Rio.", "Moro a Rio."], "why": "*Rio* lleva artículo, *o Rio*, y *em + o* se funde: *moro no Rio*; *a* es para ir hacia ahí."}],
   "r": "*estar, morar, ficar, trabalhar* + *em*, contraído con el "
        "artículo del lugar: *no Rio*, *na Bahia*, *no Brasil*.",
-  "table": {"head": ["Con artículo", "Sin artículo"],
-            "rows": [["no Brasil, na Argentina", "em Portugal, em Cuba"],
-                     ["no Rio, na Bahia", "em São Paulo, em Salvador"],
-                     ["no Leblon, na Lapa, na Tijuca", "em Copacabana, em Ipanema, em Botafogo"]]},
+  "table": {"head": ["Con artículo", "Sin artículo"], "rows": [["no Brasil, na Argentina", "em Portugal, em Cuba"], ["no Rio, na Bahia", "em São Paulo, em Salvador"], ["no Leblon, na Lapa, na Tijuca", "em Copacabana, em Ipanema, em Botafogo"], ["no Flamengo, no Centro, na Urca", "em Santa Teresa, em Laranjeiras"]]},
   "ex": [["Moro *no* Rio, *em* Botafogo.", "Vivo en Río, en Botafogo."],
          ["Ela trabalha *na* Tijuca.", "Trabaja en Tijuca."],
          ["Estou *em* Buenos Aires.", "Estoy en Buenos Aires."],
@@ -1268,6 +1254,7 @@ LESSONS = {
   "q": [{"prompt": "«Paso por la plaza.»", "answer": "Passo pela praça.", "options": ["Passo pela praça.", "Passo por a praça.", "Passo pelo praça."], "why": "*Por + a* se funde siempre: *pela praça*; *pelo* es para los masculinos."}],
   "r": "*por* marca el recorrido: *passar pela praça*. Con artículo "
        "siempre se contrae: *pelo, pela, pelos, pelas*.",
+  "more": ["Se funden solo *em, de, a* y *por*. *Com, para, sem, sobre, contra* y *entre* van siempre aparte: *com a família*, *sem a chave*, *para o Centro*. *Pra* y *pro* se dicen, pero en un texto no se escriben."],
   "ex": [["O ônibus passa *pela* praia.", "El colectivo pasa por la playa."],
          ["Um passeio *pelo* centro histórico.", "Un paseo por el centro histórico."],
          ["Você mora *por aqui*?", "¿Vivís por acá?"],
@@ -1314,6 +1301,7 @@ LESSONS = {
   "r": "Casi como en español, pero *por* + artículo se contrae siempre "
        "(*obrigado pela ajuda*) y hay fórmulas fijas que no se traducen "
        "palabra por palabra.",
+  "more": ["Además del destino, el plazo y para quién es algo, *para* va en *olhar para* alguien (mirar), *ligar para* alguien (llamar por teléfono), *dar para* (dar a: *a janela dá para a praça*) y *falta uma hora para*. *Por*, en *apaixonado por* (enamorado de), *por enquanto* (por ahora) y *por acaso* (por casualidad).", "Con personas: *trabalho por ela* = en su lugar, la reemplazo; *trabalho para ela* = es quien me da el trabajo."],
   "table": {"head": ["Español", "Portugués"],
             "rows": [["gracias por la ayuda / por el regalo", "obrigado pela ajuda / pelo presente"],
                      ["a eso de las ocho", "por volta das oito"],
@@ -1420,9 +1408,7 @@ LESSONS = {
          "sustantivo, el neutro: *quero isso*, nunca «isso livro»."},
 
  {"h": "Contracciones: neste, desse, naquele",
-  "q": [{"prompt": "«Vivo en este edificio.»", "stem": "Moro ___ prédio.", "answer": "neste", "options": ["neste", "nesse", "deste"], "why": "*Em + este* se funde en *neste*; *nesse* es «en ese», y *deste*, «de este»."},
-        {"prompt": "«Bia está en esa playa.»", "stem": "A Bia está ___ praia.", "answer": "nessa", "options": ["nessa", "nesta", "dessa"], "why": "*Em + essa* se funde en *nessa*; *nesta* es «en esta», y *dessa*, «de esa»."},
-        {"prompt": "«la casa de aquella señora»", "stem": "a casa ___ senhora", "answer": "daquela", "options": ["daquela", "naquela", "dessa"], "why": "*De + aquela* se funde en *daquela*; *naquela* sería «en aquella»."}],
+  "q": [{"prompt": "«Vivo en este edificio.» (norma)", "stem": "Moro ___ prédio.", "answer": "neste", "options": ["neste", "nesse", "deste"], "why": "*Em + este* se funde en *neste*; *nesse* es «en ese» (al hablar vale también por «en este»), y *deste*, «de este»."}, {"prompt": "«Bia está en esa playa.»", "stem": "A Bia está ___ praia.", "answer": "nessa", "options": ["nessa", "nesta", "dessa"], "why": "*Em + essa* se funde en *nessa*; *nesta* es «en esta», y *dessa*, «de esa»."}, {"prompt": "«la casa de aquella señora»", "stem": "a casa ___ senhora", "answer": "daquela", "options": ["daquela", "naquela", "dessa"], "why": "*De + aquela* se funde en *daquela*; *naquela* sería «en aquella»."}],
   "r": "*em* y *de* se funden con los demostrativos: *neste, nesse, "
        "naquele*; *deste, desse, daquele*; *nisso, disso*. *a* solo con "
        "*aquele*: *àquele*.",
@@ -1720,6 +1706,7 @@ LESSONS = {
   "r": "La rutina en Brasil: *acordar, tomar banho* (ducharse), "
        "*escovar os dentes*, *se vestir*, *tomar café*, *sair*, *voltar*, "
        "*deitar*.",
+  "more": ["Con las partes del cuerpo no va *me*: *lavo as mãos* (me lavo las manos), *escovo os dentes* (me cepillo los dientes)."],
   "ex": [["*Tomo banho* de manhã.", "Me ducho a la mañana."],
          ["Ela *escova os dentes*.", "Se cepilla los dientes."],
          ["A gente *toma café* às oito.", "Desayunamos a las ocho."],

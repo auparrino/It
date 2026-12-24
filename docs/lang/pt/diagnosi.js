@@ -1047,7 +1047,7 @@
       if (pe0.art === g) {
         var lp0 = verbLemmas(prev);
         if (lp0.indexOf("gostar") >= 0) return { cat: "gostar", slip: false,
-          hint: "*gostar* nunca va solo: ¿qué le falta?",
+          hint: "Lo que gusta no va pegado a *gostar*: ¿qué falta en el medio?",
           explain: "*Gostar* lleva siempre *de*, que se funde con el artículo: " + it(prev + " " + e + " " + next) + " (gosto do Rio, gosto da praia, gosto dos livros)." };
         for (var r0 = 0; r0 < lp0.length; r0++) if (REGENCIA[lp0[r0]] && REGENCIA[lp0[r0]][0] === pe0.base) return { cat: "regencia", slip: false,
           hint: "Ese verbo pide una preposición que en español no va.",
@@ -2034,7 +2034,7 @@
       (!/^(a|as)$/.test(w) || nounGender(next) === "f" || PLACE_ART[next] === "f");
     if ((PREP_BASE[w] || CONTR[w]) && !artFirst) {
       if (lemPrev.indexOf("gostar") >= 0 || (ctx.g && /^(gosto|gosta|gostam|gostamos|gostei|gostou|gostava)$/.test(prev))) return { cat: "gostar", slip: false,
-        hint: "*gostar* nunca va solo: ¿qué le falta?",
+        hint: "Lo que gusta no va pegado a *gostar*: ¿qué falta en el medio?",
         explain: "*Gostar* lleva siempre *de* (con artículo, *do, da, dos, das*): eu gosto " + it(w + " " + next) + ", ela gosta de dançar." };
       if (/^(que|quem|qual|quais|onde)$/.test(next)) {
         var after = ctx.e.slice(ctx.ei + 2, ctx.ei + 6), baseR = prepInfo(w).base;
@@ -2082,7 +2082,7 @@
     if (w === "não") return { cat: "faltante", slip: false, hint: "Falta la negación.",
       explain: "Falta *não* delante del verbo." };
     if (w === "de" && /^(gosto|gosta|gostam|gostamos|gostei|gostou)$/.test(prev)) return { cat: "gostar", slip: false,
-      hint: "*gostar* nunca va solo.", explain: "*Gostar de*: eu gosto de " + next + "." };
+      hint: "Lo que gusta no va pegado a *gostar*.", explain: "*Gostar de*: eu gosto de " + next + "." };
     return { cat: "faltante", slip: false,
       hint: "Te falta una palabra" + (prev ? " después de " + it(prev) : "") + ".",
       explain: "Falta " + it(w) + (prev ? " después de " + it(prev) : "") + "." };

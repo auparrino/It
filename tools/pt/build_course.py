@@ -416,6 +416,37 @@ def main():
         for p in problems:
             print("  -", p)
 
+    # Las otras maneras de decir lo mismo («O que é que…», el adverbio
+    # adelante, el sujeto dicho o callado): por clase, no ítem por ítem
+    # (tools/pt/variantes.js).  Al final, con todo lo demás ya decidido.
+    try:
+        import subprocess
+        import equivalencias
+        trad = [it for it in authored if it.get("type") == "translate"]
+        usadas = set()
+        for it in trad:
+            k = re.sub(r"\s*\([^)]*\)\s*", " ", it["stem"]).strip()
+            # lo coloquial no entra donde se pide lo formal
+            if it["stem"] in equivalencias.EQUIV:
+                k = it["stem"]
+                usadas.add(k)
+                it["accept"] += [a for a in equivalencias.EQUIV[k] if a not in it["accept"]]
+            elif k in equivalencias.EQUIV and "é que" not in it["stem"] and not re.search(r"formal|escrit", it["stem"] + (it.get("prompt_es") or it["prompt"]), re.I):
+                usadas.add(k)
+                it["accept"] += [a for a in equivalencias.EQUIV[k] if a not in it["accept"]]
+        for k in equivalencias.EQUIV:
+            if k not in usadas:
+                print("aviso: equivalencias.py: ningún ejercicio pide «%s»" % k)
+        res = subprocess.run(["node", os.path.join(ROOT, "tools", "pt", "variantes.js")], text=True, check=True, capture_output=True,
+                             input=json.dumps([{"id": it["id"], "accept": it["accept"], "stem": it["stem"],
+                                                "prompt": it.get("prompt_es") or it["prompt"]} for it in trad], ensure_ascii=False)).stdout
+        extra = json.loads(res)
+        for it in trad:
+            it["accept"] += extra.get(it["id"], [])
+        print("variantes: %d traducciones aceptan %d maneras más" % (len(extra), sum(len(v) for v in extra.values())))
+    except (OSError, subprocess.CalledProcessError) as e:
+        print("aviso: sin variantes (%s)" % e)
+
     out = os.path.join(DATA, "course.json")
     with open(out, "w", encoding="utf-8") as fh:
         json.dump(course, fh, ensure_ascii=False, separators=(",", ":"))

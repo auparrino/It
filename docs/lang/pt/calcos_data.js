@@ -21,8 +21,8 @@
   }
 
   root.CALCOS_DATA = [
-    BIEN("ca-01", 3, "Moro no Brasil.", "Vivo en Brasil.",
-      ["Moro em Brasil.", "Moro em o Brasil."],
+    BIEN("ca-01", 3, "Estou no Brasil.", "Estoy en Brasil.",
+      ["Estou em Brasil.", "Estou em o Brasil."],
       "*Brasil* lleva artículo, y *em + o* se funde: *no*. *Portugal* no lo lleva: *em Portugal*."),
     BIEN("ca-02", 5, "A gente mora aqui.", "Nosotros vivimos acá.",
       ["A gente moramos aqui.", "A gente moram aqui."],
@@ -118,7 +118,7 @@
       ["Se eu tivesse tempo, viajaria mais.", "Se eu tinha tempo, viajaria mais."], 0,
       "Después del *se* de condición, nunca *-ria*: *tivesse*."),
     BIEN("ca-33", 29, "É melhor irmos embora.", "Es mejor que nos vayamos.",
-      ["É melhor vamos embora.", "É melhor que vamos embora."],
+      ["É melhor vamos embora.", "É melhor que irmos embora."],
       "El infinitivo con persona: *irmos* somos nosotros, sin *que* ni subjuntivo."),
     MAL("ca-34", 30, "Se tivesse chovido, tivesse ficado em casa.", "Si hubiera llovido, me hubiera quedado en casa.",
       ["Se teria chovido, teria ficado em casa.", "Se tivesse chovido, teria ficado em casa."], 1,

@@ -107,9 +107,9 @@ ch(1, 2, UB, "Onde ___ o hotel?", ["fica", "queda", "tem"], "fica",
 ch(1, 2, UB, "O show ___ amanhã, em Ipanema.", ["é", "está", "fica"], "é",
    "Un evento (un show, una fiesta, una clase) se ubica con *ser*: *o show é amanhã*. *Está* es para "
    "personas y cosas que se mueven; *fica*, para lugares fijos.")
-ch(1, 2, UB, "A Bia ___ em Ipanema agora, com o João.", ["está", "é", "fica"], "está",
-   "Una persona se mueve: dónde está ahora va con *estar*. *A Bia fica em Ipanema* sería «se queda "
-   "en Ipanema», y *é em Ipanema* no se dice de una persona.")
+ch(1, 2, UB, "A Bia ___ em Ipanema agora, com o João.", ["está", "é", "tem"], "está",
+   "Una persona se mueve: dónde está ahora va con *estar*. *Fica* es para lo que no se mueve "
+   "(*o hotel fica em Ipanema*), y *é em Ipanema* no se dice de una persona.")
 cl(1, 2, UB, "Eu ___ em Copacabana, mas o apartamento ___ em Botafogo.", "estou | fica",
    "Vos te movés: *estou em Copacabana*. El departamento no se mueve: *fica em Botafogo* (lo más "
    "seguro; *é* o *está* también se oyen). Es la regla: persona, *estar*; lugar fijo, *ficar*.",

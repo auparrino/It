@@ -14,7 +14,7 @@
   "use strict";
 
   root.SENTIDO_DATA = [
-    { id: "se-01", week: 4, tema: "ser o estar",
+    { id: "se-01", week: 4, tema: "ser o estar", gloss: { "quieto": "callado" },
       a: "O Lucas é muito quieto.", b: "O Lucas está muito quieto.",
       ea: "Lucas es callado: es su manera de ser.", eb: "Lucas está callado ahora, y no siempre es así.",
       q: [["Le contás a una amiga cómo es Lucas desde chico: habla poco, con todo el mundo.", "a"],
@@ -248,7 +248,7 @@
           ["Cientos de lectores mandaron cartas indignadas por una nota mal hecha.", "b"]],
       why: "Al hacerlo sustantivo, *de* dice quién critica; *a*, quién recibe la crítica." },
 
-    { id: "se-27", week: 40, tema: "este o aquele, para retomar",
+    { id: "se-27", week: 40, tema: "este o aquele, para retomar", gloss: { "chorou": "lloró" },
       a: "O rei recebeu o general, e este chorou.", b: "O rei recebeu o general, e aquele chorou.",
       ea: "Lloró el general, el último nombrado.", eb: "Lloró el rey, el primero nombrado.",
       q: [["El militar volvía derrotado y no pudo contenerse delante del trono.", "a"],
@@ -257,7 +257,7 @@
           ["El soberano se enteró de que tenía que dejar el país, y no lo pudo disimular.", "b"]],
       why: "En lo escrito, *este* retoma al último nombrado, y *aquele*, al primero." },
 
-    { id: "se-28", week: 41, tema: "fugiu o fugira",
+    { id: "se-28", week: 41, tema: "fugiu o fugira", gloss: { "fugiu, fugira": "de fugir, escaparse" },
       a: "Quando a polícia chegou, o ladrão fugiu.", b: "Quando a polícia chegou, o ladrão fugira.",
       ea: "Se escapó al ver llegar a la policía.", eb: "Ya se había escapado antes de que llegara.",
       q: [["El hombre vio el patrullero, saltó por la ventana y corrió por los techos.", "a"],

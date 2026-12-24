@@ -404,7 +404,7 @@
     if (/o$/.test(w)) return { g: "m", n: "s" };
     return nounGN(w);
   }
-  var COMMON_G = /^([a-zà-ú]+istas?|caixa|caixas|rádio|rádios|grama|capital|personagem|personagens|lente|cura|moral|artista|artistas|colega|colegas|turista|turistas|jornalista|jornalistas|estudante|estudantes|cliente|clientes|gerente|gerentes|presidente|presidentes|atendente|atendentes|dentista|dentistas|motorista|motoristas|pianista|paciente|pacientes|agente|agentes|intérprete|intérpretes|jovem|jovens|chefe|chefes|cantor|artista|atleta|atletas|policial|policiais|representante|representantes|adolescente|adolescentes|parente|parentes|imigrante|imigrantes|habitante|habitantes|docente|docentes|militante|militantes|especialista|especialistas|guia|guias|modelo|modelos|criança|crianças|pessoa|pessoas|vítima|vítimas|cônjuge|cônjuges|fã|fãs|carioca|cariocas|paulista|paulistas|capixaba|indígena|indígenas|estrangeiro)$/;
+  var COMMON_G = /^([a-zà-ú]+istas?|repórter|repórteres|final|finais|camisa|avós|caixa|caixas|rádio|rádios|grama|capital|personagem|personagens|lente|cura|moral|artista|artistas|colega|colegas|turista|turistas|jornalista|jornalistas|estudante|estudantes|cliente|clientes|gerente|gerentes|presidente|presidentes|atendente|atendentes|dentista|dentistas|motorista|motoristas|pianista|paciente|pacientes|agente|agentes|intérprete|intérpretes|jovem|jovens|chefe|chefes|cantor|artista|atleta|atletas|policial|policiais|representante|representantes|adolescente|adolescentes|parente|parentes|imigrante|imigrantes|habitante|habitantes|docente|docentes|militante|militantes|especialista|especialistas|guia|guias|modelo|modelos|criança|crianças|pessoa|pessoas|vítima|vítimas|cônjuge|cônjuges|fã|fãs|carioca|cariocas|paulista|paulistas|capixaba|indígena|indígenas|estrangeiro)$/;
   function isNoun(w) { return !!(w && (DATA.nouns[w] || DATA.nounsByPlural[w] || (U.HETERO && U.HETERO[w]))); }
 
   var NUMS = /^(um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|treze|catorze|quatorze|quinze|dezesseis|dezessete|dezoito|dezenove|vinte|trinta|quarenta|cinquenta|sessenta|setenta|oitenta|noventa|cem|cento|duzentos|duzentas|trezentos|trezentas|quatrocentos|quinhentos|seiscentos|setecentos|oitocentos|novecentos|mil|milhão|milhões|meia|meio-dia|meia-noite)$/;
@@ -737,6 +737,7 @@
 
   var MOTION = /^(ir|chegar|voltar|levar|vir|dirigir|subir|descer|regressar)$/;
   var PLACES_F = /^(praia|feira|festa|escola|faculdade|universidade|igreja|padaria|farmácia|academia|lagoa|lapa|urca|tijuca|glória|biblioteca|livraria|loja|rua|estação|cidade|zona|serra|ilha|barra|rodoviária|pousada|cachoeira|missa|aula|reunião|piscina|quadra|favela|floresta|montanha|baía|europa|argentina|bahia|itália|frança|espanha|alemanha|inglaterra|amazônia|áfrica|ásia|américa|colômbia|venezuela|bolívia|china|índia)$/;
+  var PLACES_M = /^(maracanã|cristo|corcovado|pão|leblon|arpoador|flamengo|catete|centro|porto|parque|museu|teatro|theatro|aeroporto|jardim|palácio|largo|morro|sambódromo|aterro)$/;
   var DO_VERB = /^(ver|conhecer|amar|ajudar|convidar|visitar|esperar|chamar|encontrar|abraçar|beijar|cumprimentar|buscar|procurar|escutar|ouvir|olhar|entender|acompanhar|admirar|respeitar|odiar|adorar|receber|levar)$/;
   var PERSON_N = /^(pai|mãe|pais|irmão|irmã|irmãos|irmãs|filho|filha|filhos|filhas|avô|avó|avós|tio|tia|tios|primo|prima|primos|amigo|amiga|amigos|amigas|namorado|namorada|marido|esposa|mulher|homem|menino|menina|meninos|crianças|professor|professora|professores|chefe|colega|colegas|vizinho|vizinha|vizinhos|médico|médica|senhor|senhora)$/;
   var TIME_DONE = /^(ontem|anteontem|passado|passada|atrás)$/;
@@ -837,7 +838,7 @@
       /* 1. Español metido */
       // words that are Portuguese too, in their Portuguese use: uma van, firmar parcerias, ó (the interjection)
       var ptToo = (/^(van|vans)$/.test(w) && /^(um|uma|a|as|de|da|na|e|ou|numa|das|duas)$/.test(p)) ||
-        (/^firm(ar|ou|aram|a|am|e|ou)$/.test(w) && /^(parceria|parcerias|acordo|acordos|compromisso|compromissos|posição|pé|um|uma|o|a)$/.test(n)) || w === "ó" ||
+        (/^firm(ar|ou|aram|a|am|e|ou)$/.test(w) && /^(parceria|parcerias|acordo|acordos|compromisso|compromissos|posição|pé|um|uma|o|a)$/.test(n)) || /^(ó|ô|sô|piá|bué|podcasts|maca|macas|barraco|barracos|camelo|camelos|forro|forros)$/.test(w) || (/^pec(a|am|ou|ar)$/.test(w) && n === "por") || /^extraí(a|am|as|amos)$/.test(w) ||
         (/^(solo|solos)$/.test(w) && /^(o|os|do|dos|no|nos|ao|aos|um|pelo|de|em|este|esse|bom|fértil)$/.test(p));   // o solo: la tierra
       var esW = !proper && !LOAN[w] && !LEXI[w] && !ptToo && (ES_EXTRA[w] || (U.spanishWord && U.spanishWord(w)));
       if (esW && !(w === "como" || w === "a" || w === "o") && !(t.cap && t.start && /^(la|el)$/.test(w) && nxt && nxt.cap)) {
@@ -930,9 +931,6 @@
         return push(i, 1, "espanol", it(t.o) + " es el artículo del español: " + it({ una: "uma", un: "um", unos: "uns", unas: "umas" }[w]) + ".");
       if (hasLem(w, /^meter$/) && n === "a" && n2 === "pata") return push(i, 3, "espanol", "«Meter la pata» es " + it("pisar na bola") + " o " + it("dar um fora") + ".");
       if (/^(cujo|cuja|cujos|cujas)$/.test(w) && ART.test(n) && ni === i + 1) push(ni, 1, "articulo", "Después de " + it(w) + " no va artículo: " + it(w + " " + n2) + ".");
-      if (w === "que" && t.start && tk[ni] && SUBJ_PRON[n] != null) {
-        for (var q8 = i + 1; q8 < tk.length; q8++) if (tk[q8].p && /[.!?]/.test(tk[q8].p)) { if (tk[q8].p === "?") push(i, 1, "faltante", "Para preguntar «¿qué…?» va " + it("O que") + " (o que você está fazendo?)."); break; }
-      }
       if (/^(me|te|se|nos)$/.test(w) && hasLem(n, /^acordar$/) && /^(cedo|tarde|às|todo|todos|de|com)$/.test(n2)) push(i, 1, "pronome", "*Acordar* (despertarse) va sin pronombre: " + it(n + " " + n2) + " (*me acordo de* sería «me acuerdo de»).");
       if (w === "no" && ni === i + 1 && (CLIT.test(n) || (finite(n) && !isNoun(n) && !AMBIG.test(n) && !LEXI[n] && !DATA.lex[n] && !guessGN(n)) || /^(sé|sei|es|é|tengo|tenho|tem|quiero|quero|puedo|posso|hay|há|está|estoy|estou|vou|gosto|entendo|falo|preciso|sabe|conheço|quer|pode)$/.test(n)))
         return push(i, 1, "espanol", "La negación es " + it("não") + " (*no* es *em + o*: no Rio).");
@@ -986,8 +984,8 @@
       /* 5. muito */
       if (/^(muito|muita|muitos|muitas|pouco|pouca|poucos|poucas)$/.test(w) && ni === i + 1) {
         var base = w.replace(/(o|a|os|as)$/, "");
-        var gnM = /^(todos|todas|tudo|os|as|o|a|mais|menos|bem|mal|pouco|tempo|das|dos|da|do|de|nas|nos|na|no|pelas|pelos|pela|pelo|às|aos|à|ao|com|em|para)$/.test(n) || PP(n) || /(ad|id)[oa]s?$/.test(n) ? null : nounGN(n) || (!isAdj(n) && !V(n).length ? guessGN(n) : null);
-        if (isAdj(n) && !isNoun(n) && w !== base + "o" && !nounGN(n) && !(/^(muitos|muitas|poucos|poucas)$/.test(w) && (/s$/.test(n))) ) push(i, 1, "muito", "Delante de un adjetivo es invariable: " + it(base + "o " + n) + ".");
+        var gnM = /^(todos|todas|tudo|os|as|o|a|mais|menos|bem|mal|pouco|tempo|das|dos|da|do|de|nas|nos|na|no|pelas|pelos|pela|pelo|às|aos|à|ao|com|em|para|não|já|ainda|nunca|sempre|só|se|me|te|lhe|nos|que|e|ou|por|sem|sobre|entre|até)$/.test(n) || (w === "muito" && /s$/.test(p) && /s$/.test(n) && isNoun(p)) || PP(n) || /(ad|id)[oa]s?$/.test(n) ? null : nounGN(n) || (!isAdj(n) && !V(n).length ? guessGN(n) : null);
+        if (isAdj(n) && !isNoun(n) && !/^(prática|crítica|técnica|música|física|política|matemática)$/.test(n) && w !== base + "o" && !nounGN(n) && !(/^(muitos|muitas|poucos|poucas)$/.test(w) && (/s$/.test(n))) ) push(i, 1, "muito", "Delante de un adjetivo es invariable: " + it(base + "o " + n) + ".");
         else if (gnM && gnM.n && base + { ms: "o", fs: "a", mp: "os", fp: "as" }[gnM.g + gnM.n] !== w && !isAdj(n) && !COMMON_G.test(n) &&
                  !(w === "muito" && (/^(continua|continuam|fica|ficam|está|estão|é|são|parece|parecem|estava|estavam|era|eram|ser|estar|ficar)$/.test(p))))
           push(i, 1, "muito", "Delante de un sustantivo concuerda: " + it(base + { ms: "o", fs: "a", mp: "os", fp: "as" }[gnM.g + gnM.n] + " " + n) + ".");
@@ -1001,10 +999,10 @@
       var relBefore = [wi(i, -1), wi(wi(i, -1), -1), wi(wi(wi(i, -1), -1), -1)].some(function (k) { return k >= 0 && /^(que|quem|qual)$/.test(W(k)); });
       if ((hasLem(w, /^gostar$/) || /^(gostaria|gostaríamos|gostariam)$/.test(w)) && !relBefore) {
         var gk = ni;
-        while (gk >= 0 && /^(muito|mais|bastante|tanto|também|demais|pouco|sempre|nada|menos|muy|mucho|tanto|bem)$/.test(W(gk))) gk = wi(gk, 1);
+        while (gk >= 0 && /^(muito|mais|bastante|tanto|também|demais|pouco|sempre|nada|menos|muy|mucho|tanto|bem|bué)$/.test(W(gk))) gk = wi(gk, 1);
         var gw = W(gk);
         var objLike = gw && (ART.test(gw) || POSS.test(gw) || DEM.test(gw) || isInf(gw) || isNoun(gw) || (tk[gk] && tk[gk].cap && !tk[gk].start) || /^(ele|ela|eles|elas|você|vocês|isso|isto|tudo|nada|mim|ti)$/.test(gw) || (!V(gw).length && !PREPS.test(gw) && !isAdj(gw) && !/^(desde|quando|porque|muito|demais|bastante|nada|também|não|já|ainda|agora|hoje|ontem|sempre|nunca|mais|menos|bem|mal|então|assim|aqui|lá|daqui|dali|tanto|pouco)$/.test(gw) && known(gw)));
-        if (gk >= 0 && objLike && !/^(de|do|da|dos|das|disso|disto|daquilo|deste|desta|desse|dessa|daquele|daquela|dele|dela|deles|delas|dum|duma|que|quando|se|e|mas|porque|ou)$/.test(gw) && !(tk[gk - 1] && tk[gk - 1].p && gk - 1 > i) && !/^(me|te|se|nos|lhe)$/.test(gw))
+        if (gk >= 0 && objLike && !/^(de|do|da|dos|das|disso|disto|daquilo|deste|desta|desse|dessa|daquele|daquela|dele|dela|deles|delas|dum|duma|que|quando|se|e|mas|porque|ou|sim)$/.test(gw) && !(tk[gk - 1] && tk[gk - 1].p && gk - 1 > i) && !/^(me|te|se|nos|lhe)$/.test(gw))
           push(i, 1, "gostar", it("Gostar") + " lleva siempre " + it("de") + ": " + it(w + " " + (ART.test(gw) && /^(o|a|os|as)$/.test(gw) ? { o: "do", a: "da", os: "dos", as: "das" }[gw] : "de " + gw)) + ".");
         if (/^(me|te|lhe|nos)$/.test(p) && /^(gosta|gostam)$/.test(w)) push(pi, 2, "gostar", it(p + " " + w) + " es un calco de «me gusta»: " + it("eu gosto de…") + " (la persona es el sujeto).");
       }
@@ -1012,6 +1010,9 @@
       /* 7. «a» personal */
       if (/^(a|ao|aos)$/.test(w) && pi >= 0 && (lemmas(p).some(function (l) { return DO_VERB.test(l); }) || DO_VERB.test(PP(p) || "")) && ni >= 0) {
         var isP = (w !== "a" && (tk[ni].cap || PERSON_N.test(n) || POSS.test(n))) || (w === "a" && /^(um|uma)$/.test(n) && !lemmas(p).some(function (l) { return /^(ajudar|levar)$/.test(l); })) || (w === "a" && (/^(meu|meus|teu|seu|seus|nosso|nossos|minhas|suas|nossas|ele|eles|ela|elas|você|vocês|todos|ninguém|alguém|o|os)$/.test(n)));
+        // «uma visita ao Cristo» is the noun, «levar ao Pão de Açúcar» a destination
+        if (isP && p === "visita" && (pi === 0 || ART.test(p2) || POSS.test(p2) || PREPS.test(p2) || /^(um|uma|na|da|à|cada|primeira|última)$/.test(p2))) isP = false;
+        if (isP && lemmas(p).indexOf("levar") >= 0 && tk[ni].cap && !PERSON_N.test(n) && (/^(de|do|da|dos|das)$/.test(n2) || U.PLACE_ART && U.PLACE_ART[n] || PLACES_M.test(n))) isP = false;
         if (isP && !/^(casa|pé)$/.test(n) && !isInf(n)) push(i, 1, "a_personal", "Sin «a»: la persona que recibe la acción (el objeto directo) va sin preposición (" + it(p + (w === "ao" ? " o" : w === "aos" ? " os" : "") + " " + tk[ni].o + (POSS.test(n) && W(wi(ni, 1)) ? " " + W(wi(ni, 1)) : "")) + ").");
       }
 
@@ -1048,7 +1049,7 @@
             var pers = subjP != null ? subjP : 2;
             var fs = conjForm(firstLemma(vw), "subjFuturo", pers);
             if (isInf(vw) && fs && fs !== vw && !rd.some(function (v) { return v.tense === "subjFuturo"; }) && week >= 27) push(vk, 1, "futuro_subj", "Con *" + (w === "se" ? "se" : w) + "* y el futuro va el futuro do subjuntivo: " + it(fs) + " (no el infinitivo).");
-            else if (rd.length && rd.every(function (v) { return v.tense === "subjPresente"; }) && w !== "caso" && w !== "se" && fs && week >= 27) push(vk, 1, "futuro_subj", "Para el futuro, el portugués usa el futuro do subjuntivo: " + it(fs) + " (el «cuando llegue» del español).");
+            else if (rd.length && rd.every(function (v) { return v.tense === "subjPresente"; }) && w !== "caso" && w !== "se" && fs && week >= 27 && !tk.slice(i, vk).some(function (x) { return x.p === ","; })) push(vk, 1, "futuro_subj", "Para el futuro, el portugués usa el futuro do subjuntivo: " + it(fs) + " (el «cuando llegue» del español).");
             else if (w !== "caso" && futureMain && rd.some(function (v) { return v.tense === "presente" && v.p === pers; }) && !rd.some(function (v) { return v.tense === "subjFuturo"; }) && fs && fs !== vw && week >= 27)
               push(vk, 1, "futuro_subj", "Hablando del futuro, después de " + it(w === "assim" || w === "logo" ? w + " que" : w) + " va el futuro do subjuntivo: " + it(fs) + ".",
                 w === "se" && !/^(eu|você|vocês|nós|a gente|tu)$/.test(W(vk - 1)));   // «se o ator fala…» can state a fact: a hint; «se eu consigo…» is a plan
@@ -1061,7 +1062,9 @@
       }
 
       /* 10. subjuntivo después de espero que, é importante que, embora… */
-      var trig10 = w === "que" && tk[i - 1] && tk[i - 1].w && (SUBJ_TRIG.test(p) || (/^(para|antes|sem|até|mesmo|ainda|desde|contanto|fim)$/.test(p) && !(p === "ainda" && pi >= 1 && (finite(p2) || isVerb(p2)))) || (p === "mais" && p2 === "por")) && n !== "ponto";
+      var trig10 = w === "que" && tk[i - 1] && tk[i - 1].w && (SUBJ_TRIG.test(p) || (/^(para|antes|sem|até|mesmo|ainda|desde|contanto|fim)$/.test(p) && !(p === "ainda" && pi >= 1 && (finite(p2) || isVerb(p2)))) || (p === "mais" && p2 === "por")) && n !== "ponto" && !(p === "até" && n === "enfim") && !(p === "para" && /^(serve|servem|servia|serviam)$/.test(n)) &&
+        // «desde que cheguei»: time, with the indicative; after a comma it is a condition («pode ir, desde que volte»)
+        !(p === "desde" && !(tk[pi - 1] && tk[pi - 1].p === ","));
       if (w === "que" && p === "e" && !trig10) {
         // «É importante que você descanse e que beba…»: the same trigger
         for (var q10 = i - 2; q10 >= 0 && !(tk[q10].p && /[.!?]/.test(tk[q10].p)); q10--) if (tk[q10].w === "que" && SUBJ_TRIG.test(W(wi(q10, -1)))) { trig10 = true; break; }
@@ -1108,7 +1111,7 @@
 
       /* 12. pronombres */
       if (/^(para|pra|por|sem|de|a|contra|entre)$/.test(w) && /^(mí|mi)$/.test(n)) push(ni, 1, "pronome", "Después de preposición: " + it(w + " mim") + ".");
-      if (/^(para|pra)$/.test(w) && n === "eu" && !isInf(n2) && !finite(n2) && tk[ni + 1] && (tk[ni + 1].p || !isVerb(n2))) push(ni, 1, "pronome", "Sin verbo detrás va " + it("para mim") + " (para eu solo delante de un infinitivo: para eu fazer).");
+      if (/^(para|pra)$/.test(w) && n === "eu" && !isInf(n2) && !(/^(não|nunca|também|só|sempre|já|me|te|se|lhe|nos)$/.test(n2) && isInf(W(wi(wi(ni, 1), 1)))) && !finite(n2) && tk[ni + 1] && (tk[ni + 1].p || !isVerb(n2))) push(ni, 1, "pronome", "Sin verbo detrás va " + it("para mim") + " (para eu solo delante de un infinitivo: para eu fazer).");
       if (w === "com" && /^(eu|mim|mí)$/.test(n)) push(i, 2, "pronome", "Con *com* se funde: " + it("comigo") + ".");
       if (w === "com" && n === "nós" && !/^(todos|dois|três|mesmos|próprios)$/.test(n2)) push(i, 2, "pronome", "Con *com*: " + it("conosco") + ".", true);
       if (w === "conmigo") push(i, 1, "pronome", it("conmigo") + " es español: " + it("comigo") + ".");
@@ -1118,11 +1121,11 @@
         push(pi, 2, "colocacao", it(p) + " atrae el pronombre delante del verbo: " + it(p + " " + sp.c + " " + sp.v) + ".");
 
       /* 14. crase */
-      if (w === "a" && pi >= 0 && ni === i + 1 && PLACES_F.test(n) && (lemmas(p).some(function (l) { return MOTION.test(l); }) || isInf(p) && MOTION.test(p)) && !tk[ni].cap) push(i, 1, "crase", "Ir *a* + *a* praia = " + it("à " + n) + " (con crase; con masculino sería *ao*).");
+      if (w === "a" && pi === i - 1 && ni === i + 1 && PLACES_F.test(n) && !(/^(foi|foram|fora|fosse)$/.test(p) && (pi === 0 || tk[pi].start || /^(como|onde|quando|qual|quem|que|assim)$/.test(p2))) && (lemmas(p).some(function (l) { return MOTION.test(l); }) || isInf(p) && MOTION.test(p)) && !tk[ni].cap) push(i, 1, "crase", "Ir *a* + *a* praia = " + it("à " + n) + " (con crase; con masculino sería *ao*).");
       if (w === "a" && pi >= 0 && tk[ni] && tk[ni].cap && /^(lapa|urca|tijuca|glória|bahia|argentina|europa|itália|frança|espanha|alemanha|inglaterra|amazônia|áfrica|ásia)$/.test(n) && lemmas(p).some(function (l) { return MOTION.test(l); })) push(i, 1, "crase", "Con lugar femenino con artículo: " + it("à " + tk[ni].o) + ".");
       if (w === "as" && HOURW.test(n) && ni === i + 1 && !/^(são|todas|eram|entre|das|desde|até|após|para|pelas|antes|depois|a|e)$/.test(p) && !(pi >= 0 && /^(de|das)$/.test(W(wi(i, -2)) )) && !ART.test(p) && (/^(horas|e|da|de|em)$/.test(n2) || tk[wi(ni, 1) - 1] && tk[wi(ni, 1) - 1].p || !n2) &&
-          !(n2 === "horas" && /^(diárias|semanais|mensais|seguidas|por|extras|de|a)$/.test(W(wi(wi(ni, 1), 1))))) push(i, 1, "crase", "Con la hora va crase: " + it("às " + n) + ".");
-      if (/^(à|às)$/.test(w) && ni === i + 1 && (nounGN(n) && nounGN(n).g === "m" && !/^(moda|maneira)$/.test(n) || isInf(n) || /^(pé|cavalo|vista|prazo)$/.test(n)) && !/^(à-toa)$/.test(n))
+          !(n2 === "horas" && (/^(diárias|semanais|mensais|seguidas|por|extras|de|a)$/.test(W(wi(wi(ni, 1), 1))) || lemmas(p).indexOf("passar") >= 0))) push(i, 1, "crase", "Con la hora va crase: " + it("às " + n) + ".");
+      if (/^(à|às)$/.test(w) && ni === i + 1 && (nounGN(n) && nounGN(n).g === "m" && !/^(moda|maneira|final)$/.test(n) || isInf(n) || /^(pé|cavalo|prazo)$/.test(n)) && !/^(à-toa)$/.test(n))
         push(i, 1, "crase", "Delante de " + (isInf(n) ? "un verbo" : "un masculino") + " no hay crase: " + it(w.replace("à", "a") + " " + n) + ".");
       if (w === "à" && /^(uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez)$/.test(n) && /^(anos|meses|dias|semanas|horas|minutos|séculos)$/.test(n2)) push(i, 1, "ortografia", "Tiempo pasado: " + it("há " + n + " " + n2) + " (hace).");
       if (w === "a" && /^(uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|muito|pouco|alguns|algumas|\d+)$/.test(n) && /^(anos|meses|dias|semanas|séculos|tempo)$/.test(n2 === "muito" ? "tempo" : n2) && !/^(daqui|de|até)$/.test(p) && !/^(daqui)$/.test(p2))
@@ -1231,7 +1234,7 @@
         while (rq >= 0 && (SUBJ_PRON[W(rq)] != null || /^(mais|muito|sempre|não|também|te|me|lhe|a|gente)$/.test(W(rq)))) rq = wi(rq, 1);
         var rl = lemmas(W(rq));
         var rp = rl.map(function (l) { return { gostar: "de", precisar: "de", lembrar: "de", depender: "de", falar: "de", pensar: "em", acreditar: "em", confiar: "em", sonhar: "com", casar: "com" }[l]; }).filter(Boolean)[0];
-        if (rq >= 0 && rp && !(rl[0] === "falar" && W(wi(rq, 1)) === "com") && !/^(que|se)$/.test(W(wi(rq, 1)))) push(i, 1, "regencia", "El verbo del relativo pide su preposición delante: " + it((rp === "de" ? "de" : rp === "em" ? "em" : "com") + " que") + " (o bairro de que gosto, a pessoa em quem penso).", true);
+        if (rq >= 0 && rp && !(rl[0] === "falar" && (rq === wi(i, 1) || W(wi(rq, 1)) === "com")) && !/^(que|se)$/.test(W(wi(rq, 1)))) push(i, 1, "regencia", "El verbo del relativo pide su preposición delante: " + it((rp === "de" ? "de" : rp === "em" ? "em" : "com") + " que") + " (o bairro de que gosto, a pessoa em quem penso).", true);
       }
       if (w === "de" && n === "que" && lemmas(p).some(function (l) { return /^(achar|pensar|acreditar|dizer|defender|afirmar|sustentar|crer|considerar|ressaltar|garantir|explicar)$/.test(l); }) && !ART.test(W(wi(pi, -1))) && !(isNoun(n2) || (guessGN(n2) && !V(n2).length))) push(i, 1, "regencia", "Sin *de*: " + it(p + " que") + ".");
 
@@ -1244,12 +1247,12 @@
       if (/^(em|en)$/.test(w) && /^(metrô|ônibus|bicicleta|bike|barca|barco|táxi|carro|avião|trem|moto|uber|bondinho|bonde)$/.test(n) && ni === i + 1 && motionNear)
         push(i, 1, "preposicion", "Los medios de transporte van con *de*: " + it("de " + n) + " (de metrô, de ônibus).");
       if (/^(de|em)$/.test(w) && n === "pé" && ni === i + 1 && !/^(de|em)$/.test(n2) && (lemmas(p).some(function (l) { return /^(ir|vir|voltar|chegar|andar)$/.test(l); }) || /^(vou|vai|vamos|volto|venho)$/.test(p2))) push(i, 1, "preposicion", "Caminando es " + it("a pé") + ".");
-      if (w === "a" && nxt && nxt.cap && ni === i + 1 && lemmas(p).some(function (l) { return /^(morar|viver|trabalhar)$/.test(l); }) && !finite(n2) && !isNoun(p) && !(pi >= 1 && (ART.test(p2) || (U.prepInfo && U.prepInfo(p2)))) && !/^(onde|que|quem|como)$/.test(p2)) push(i, 1, "preposicion", "Para dónde vivís o estás: " + it("em " + nxt.o) + " (moro em Botafogo).");
+      if (w === "a" && nxt && nxt.cap && ni === i + 1 && lemmas(p).some(function (l) { return /^(morar|viver|trabalhar)$/.test(l); }) && !finite(n2) && !isNoun(p) && !(pi >= 1 && (ART.test(p2) || (U.prepInfo && U.prepInfo(p2)))) && !/^(onde|que|quem|como)$/.test(p2) && !(p === "viva" && tk[pi].start)) push(i, 1, "preposicion", "Para dónde vivís o estás: " + it("em " + nxt.o) + " (moro em Botafogo).");
       if (w === "a" && n === "casa" && ni === i + 1 && lemmas(p).some(function (l) { return /^(voltar|ir)$/.test(l); }) && !isInf(p) && (!tk[ni + 1] || tk[ni + 1].p || /^(de|cedo|tarde|agora)$/.test(n2))) push(i, 1, "preposicion", "En Brasil se dice " + it("para casa") + " (volto para casa).");
 
       /* 24. más crase */
       if (w === "a" && (t.clause || /^(e|de)$/.test(p) || (tk[i - 1] && tk[i - 1].p)) && /^(tarde|noite)$/.test(n) && ni === i + 1 && !/^(está|estava|foi|é|era|passou|caiu|chegou|ficou|inteira|toda)$/.test(n2)) push(i, 1, "crase", "Parte del día: " + it("à " + n) + ".");
-      if (w === "a" && /^(tarde|noite)$/.test(n) && ni === i + 1 && (!tk[ni + 1] || tk[ni + 1].p) && pi >= 0 && !finite(p) && !isInf(p) && !PP(p) && !/^(toda|a|essa|esta|uma|boa|de)$/.test(p)) push(i, 1, "crase", "Parte del día: " + it("à " + n) + ".");
+      if (w === "a" && /^(tarde|noite)$/.test(n) && ni === i + 1 && (!tk[ni + 1] || tk[ni + 1].p) && pi >= 0 && !finite(p) && !isInf(p) && !PP(p) && !/^(toda|a|essa|esta|uma|boa|de|até|para|durante|pela)$/.test(p)) push(i, 1, "crase", "Parte del día: " + it("à " + n) + ".");
       if (w === "as" && n === "vezes" && !/^(todas|das|nas|pelas|muitas|poucas|várias|algumas|duas|três|quatro|cinco)$/.test(p)) push(i, 1, "crase", "«A veces» es " + it("às vezes") + ".");
       if (w === "a" && ni === i + 1 && !tk[ni].cap && !(pi >= 0 && (PREPS.test(p) || U.prepInfo && U.prepInfo(p))) && /^(diretora|professora|chefe|mãe|avó|tia|secretária|empresa|escola|universidade|prefeitura|polícia|vizinha|amiga|irmã|filha|namorada|coordenadora|gerente|atendente)$/.test(n)) {
         var dat = false;
@@ -1280,10 +1283,10 @@
       /* 27. participios */
       if ((t.start || t.clause) && PP(w) && ni === i + 1 && /^(o|a|os|as)$/.test(n) && /(o|a|os|as)$/.test(w)) {
         var endP = /os$/.test(w) ? "os" : /as$/.test(w) ? "as" : /o$/.test(w) ? "o" : "a";
-        if (endP !== n) push(i, 1, "participio", "El participio concuerda con lo que sigue: " + it(w.replace(/(os|as|o|a)$/, n) + " " + n + " " + n2) + ".");
+        if (endP !== n && !/^(pega|pego|vista|visto|entregue|aceita|aceito|limpa|limpo|junta|junto|solta|solto|gasta|gasto|paga|pago)$/.test(w)) push(i, 1, "participio", "El participio concuerda con lo que sigue: " + it(w.replace(/(os|as|o|a)$/, n) + " " + n + " " + n2) + ".");
       }
       if (/^(chego|pego)$/.test(w) && /^(teria|tinha|tenho|tem|terá|tiver|tivesse|havia|ter)$/.test(p) && w === "chego") push(i, 1, "participio", "El participio de *chegar* es " + it("chegado") + ".");
-      if (/^(é|são|foi|foram|era|eram|será|serão|está|estão|estava|estavam)$/.test(w) && PP(n) && ni === i + 1 && pi === i - 1 && pi >= 1 && wi(pi, -1) === pi - 1 && /^(o|a|os|as)$/.test(W(wi(pi, -1))) && !V(p).length) {
+      if (/^(é|são|foi|foram|era|eram|será|serão|está|estão|estava|estavam)$/.test(w) && PP(n) && !(n === "vindo" && /^est/.test(w)) && ni === i + 1 && pi === i - 1 && pi >= 1 && wi(pi, -1) === pi - 1 && /^(o|a|os|as)$/.test(W(wi(pi, -1))) && !V(p).length) {
         var gs6 = nounGN(p) || guessGN(p), art6 = W(wi(pi, -1));
         var want6 = gs6 && gs6.n ? { ms: "o", fs: "a", mp: "os", fp: "as" }[gs6.g + gs6.n] : { o: "o", a: "a", os: "os", as: "as" }[art6];
         var end6 = /os$/.test(n) ? "os" : /as$/.test(n) ? "as" : /o$/.test(n) ? "o" : /a$/.test(n) ? "a" : null;
@@ -1291,9 +1294,14 @@
       }
 
       /* 28. colocação en la escritura formal */
+      // futuro y condicional: el pronombre va en el medio (far-se-ia)
+      var atras28 = function (v, c) {
+        var m = V(v).some(function (x) { return x.tense === "futuro" || x.tense === "condicional"; }) && /^(.+r)(ei|ás|á|emos|ão|ia|ias|íamos|iam)$/.exec(v), s = m ? m[1] + "-" + c + "-" + m[2] : v + "-" + c;
+        return s.charAt(0).toUpperCase() + s.slice(1);
+      };
       if (formal && t.start && CLIT.test(w) && ni === i + 1 && (finite(n) || /(ou|ei|aram|eram|iram|ava|avam|ia|iam|am|em)$/.test(n)))
-        push(i, 2, "colocacao", "En la escritura formal no se empieza con un pronombre átono (me, te, se, lhe): " + it(tk[ni].o.charAt(0).toUpperCase() + n.slice(1) + "-" + w) + ". En el habla de Brasil, " + it(w + " " + n) + " es lo normal.",
-          false, { level: "close", good: tk[ni].o.charAt(0).toUpperCase() + n.slice(1) + "-" + w });
+        push(i, 2, "colocacao", "En la escritura formal no se empieza con un pronombre átono (me, te, se, lhe): " + it(atras28(n, w)) + ". En el habla de Brasil, " + it(w + " " + n) + " es lo normal.",
+          false, { level: "close", good: atras28(n, w) });
       if (week >= 32 && t.start && w === "se" && ni === i + 1 && V(n).some(function (v) { return v.tense === "presente" && (v.p === 2 || v.p === 5); })) {
         var sent7 = [];
         for (var q7 = i; q7 < tk.length && !(tk[q7].p && /[.!?]/.test(tk[q7].p)); q7++) sent7.push(tk[q7]);

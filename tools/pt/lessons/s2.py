@@ -100,16 +100,8 @@ LESSONS = {
  {"h": "Cada verbo con su preposición",
   "r": "Muchos verbos piden su preposición, que a veces no coincide con el "
        "español. Se aprenden juntos, y la preposición se contrae.",
-  "table": {"head": ["Verbo", "Español", "Ejemplo"],
-            "rows": [["pensar em", "pensar en", "Penso no verão."],
-                     ["acreditar em", "creer en", "Acredito em você."],
-                     ["confiar em", "confiar en", "Confio nela."],
-                     ["sonhar com", "soñar con", "Sonhei com o Rio."],
-                     ["casar com", "casarse con", "Ele casou com a Bia."],
-                     ["depender de", "depender de", "Depende do tempo."],
-                     ["namorar (sin prep.)", "ser novio de", "Ela namora o Rafa."],
-                     ["interessar-se por", "interesarse por", "Me interesso por música."],
-                     ["apaixonar-se por", "enamorarse de", "Ela se apaixonou por ele."]]},
+  "more": ["En el deporte se gana *de* alguien y se pierde *para* alguien: *meu time ganhou do Flamengo*, *perdeu para o Vasco*."],
+  "table": {"head": ["Verbo", "Español", "Ejemplo"], "rows": [["pensar em", "pensar en", "Penso no verão."], ["acreditar em", "creer en", "Acredito em você."], ["confiar em", "confiar en", "Confio nela."], ["votar em", "votar a", "Votei nela."], ["sonhar com", "soñar con", "Sonhei com o Rio."], ["casar com", "casarse con", "Ele casou com a Bia."], ["depender de", "depender de", "Depende do tempo."], ["namorar (sin prep.)", "ser novio de", "Ela namora o Rafa."], ["interessar-se por", "interesarse por", "Me interesso por música."], ["apaixonar-se por", "enamorarse de", "Ela se apaixonou por ele."], ["sentir falta de", "extrañar", "Sinto falta da praia."]]},
   "ex": [["*Penso muito na* minha família.", "Pienso mucho en mi familia."],
          ["Tudo *depende do* tempo.", "Todo depende del clima."],
          ["*Sonhei com* você.", "Soñé con vos."],
@@ -248,6 +240,7 @@ LESSONS = {
  {"h": "Verbos que cambian de sentido",
   "r": "Con *saber*, *conhecer*, *querer* y *poder*, el imperfeito describe "
        "un estado; el perfeito cuenta lo que pasó, como en español.",
+  "more": ["Con un horario, *era* es el previsto (*o almoço era às duas*, así estaba arreglado) y *foi*, lo que pasó de verdad (*o almoço foi às duas*)."],
   "ex": [["Eu *sabia*. / Eu *soube* ontem.", "Yo lo sabía. / Me enteré ayer."],
          ["Eu *conhecia* o Rafa. / *Conheci* o Rafa na Lapa.", "Conocía a Rafa. / Conocí a Rafa en Lapa."],
          ["Eu *queria* ir. / Eu *quis* ir.", "Quería ir. / Quise ir (y fui, o lo intenté)."],
@@ -280,6 +273,7 @@ LESSONS = {
   "r": "Como en castellano: verbo + preposición + infinitivo (*começar a*, "
        "*parar de*, *voltar a*). La trampa: «seguir + gerundio» se dice "
        "*continuar* + gerúndio.",
+  "more": ["Con *a* van también *aprender a*, *ensinar a* y la distancia: *fica a três horas do Rio*. Y ojo: *parou de fumar* es que dejó el cigarrillo; *parou para fumar*, que frenó y se puso a fumar."],
   "table": {"head": ["Castellano", "Portugués", "Ejemplo"],
             "rows": [["empezar a", "começar a", "Começou a chover."],
                      ["dejar de", "parar de / deixar de", "Parei de fumar."],
@@ -518,7 +512,7 @@ LESSONS = {
          ["*Será* que ela esqueceu?", "¿Se habrá olvidado?"]],
   "warn": "Para la conjetura en presente o pasado el español usa futuro "
           "(«¿dónde estará?»); en Brasil se dice *Onde será que ele está?*",
-  "more": ["*Será que...?* es una de las marcas más brasileñas: introduce "
+  "more": ["*Será que...?* se oye todo el tiempo: introduce "
            "una pregunta dudosa o una sospecha, con el verbo siguiente en "
            "cualquier tiempo: *Será que ele vem?*, *Será que ela gostou?* "
            "Suaviza la pregunta directa."],
@@ -614,7 +608,7 @@ LESSONS = {
          ["Eu *ia* adorar!", "¡Me encantaría!"],
          ["No seu lugar, eu *ficava* em casa.", "En tu lugar, me quedaba en casa. (habla)"]],
   "tip": "*ia* + infinitivo = condicional hablado: *eu ia gostar* = me "
-         "gustaría. Muy carioca."},
+         "gustaría. Se oye en todo Brasil."},
 
  {"h": "Sugerir e imaginar",
   "r": "*Você deveria...* (deberías), *Seria bom...*, *Eu, no seu "
@@ -1069,17 +1063,7 @@ LESSONS = {
  {"h": "Participios dobles",
   "r": "Algunos verbos tienen dos: uno regular (*-ado, -ido*) y otro corto: "
        "*pagado / pago*, *aceitado / aceito*, *entregado / entregue*.",
-  "table": {"head": ["Verbo", "Regular", "Corto"],
-            "rows": [["pagar", "pagado", "pago"],
-                     ["aceitar", "aceitado", "aceito"],
-                     ["ganhar", "ganhado", "ganho"],
-                     ["gastar", "gastado", "gasto"],
-                     ["entregar", "entregado", "entregue"],
-                     ["eleger", "elegido", "eleito"],
-                     ["imprimir", "imprimido", "impresso"],
-                     ["prender", "prendido", "preso"],
-                     ["morrer / matar", "morrido / matado", "morto"],
-                     ["acender", "acendido", "aceso"]]},
+  "table": {"head": ["Verbo", "Regular", "Corto"], "rows": [["pagar", "pagado", "pago"], ["aceitar", "aceitado", "aceito"], ["ganhar", "ganhado", "ganho"], ["gastar", "gastado", "gasto"], ["entregar", "entregado", "entregue"], ["limpar", "limpado", "limpo"], ["eleger", "elegido", "eleito"], ["imprimir", "imprimido", "impresso"], ["prender", "prendido", "preso"], ["morrer / matar", "morrido / matado", "morto"], ["acender", "acendido", "aceso"]]},
   "ex": [["O boleto está *pago*.", "La factura está paga."],
          ["A encomenda foi *entregue*.", "El paquete fue entregado."],
          ["O ladrão foi *preso*.", "El ladrón fue detenido."]],
@@ -1236,9 +1220,7 @@ LESSONS = {
   "warn": "«Ojalá» es *tomara que* (o *oxalá*, más literario), siempre con "
           "subjuntivo. Con *espero que*, ojo a *goste*: el que gusta sigue "
           "siendo el sujeto.",
-  "tip": "Igual con pedidos y sentimientos, como en español: *peço que "
-         "você feche a porta*, *sinto muito que você esteja doente*, *fico "
-         "feliz que você venha*.",
+  "tip": "Igual con pedidos y sentimientos, como en español: *peço que você chegue cedo*, *sinto muito que você esteja doente*, *fico feliz que você venha*.",
   "q": [{"prompt": "«Ojalá que no llueva.»", "stem": "Tomara que não ___.",
          "answer": "chova", "options": ["chova", "chove", "choverá"], "why": "*Tomara que* pide subjuntivo, y los en *-er* cambian a *-a*: *chova*."}]},
 
@@ -1273,6 +1255,7 @@ LESSONS = {
  {"h": "achar que: indicativo",
   "r": "Opinar afirmando va con **indicativo**: *acho que ele vem*. Negado, "
        "suele pasar al subjuntivo: *não acho que ele venha*.",
+  "tip": "Lo que se sabe o se da por cierto, igual: *sei que ele vem*, *tenho certeza de que vem*, *parece que vem*. Y *será que ele vem?*",
   "ex": [["*Acho que* ela *está* em casa.", "Creo que está en casa."],
          ["*Acredito que* vocês *vão* gostar.", "Creo que les va a gustar."],
          ["*Não acho que* seja uma boa ideia.", "No creo que sea una buena idea."]],
@@ -1330,10 +1313,7 @@ LESSONS = {
   "warn": "«Aunque está cansado» lleva indicativo en español; en portugués, "
           "con *embora*, no: *embora esteja*. ¿Querés indicativo? *mas* "
           "(*está cansado, mas vai*) o, en la charla, *apesar de que*.",
-  "more": ["*ir embora* es otra cosa: «irse». *Vou embora* = me voy. El "
-           "*embora* de concesión es formal y escrito; al hablar se "
-           "da vuelta la frase con *mas*: *tá chovendo, "
-           "mas a gente vai*."],
+  "more": ["*ir embora* es otra cosa: «irse». *Vou embora* = me voy. El *embora* de concesión es formal y escrito; al hablar se da vuelta la frase con *mas*: *tá chovendo, mas a gente vai*.", "*Ainda que* (aunque) y *por mais que* (por más que) también van siempre con subjuntivo: *ainda que esteja cansada*, *por mais que eu tente*."],
   "q": [{"prompt": "«Aunque es caro, lo compro.»", "stem": "Embora ___ caro, eu compro.",
          "answer": "seja", "options": ["seja", "é", "era"], "why": "*Embora* pide siempre subjuntivo, aunque el hecho sea cierto: *embora seja caro*."}]},
 
@@ -1357,8 +1337,7 @@ LESSONS = {
          "answer": "chova", "options": ["chova", "chove", "choverá"], "why": "*Caso* es «en caso de que» y pide subjuntivo presente: *caso chova*."}]},
 
  {"h": "Imperativo formal y negativo",
-  "r": "El imperativo de *você* escrito y **todos** los negativos toman "
-       "el subjuntivo: *fale*, *não fale*, *seja bem-vindo*.",
+  "r": "En la norma, el imperativo de *você* y **todos** los negativos toman el subjuntivo: *fale*, *não fale*, *seja bem-vindo*.",
   "table": {"head": ["Verbo", "você", "você (no)", "vocês"],
             "rows": [["falar", "fale", "não fale", "falem"],
                      ["fazer", "faça", "não faça", "façam"],
@@ -1375,8 +1354,8 @@ LESSONS = {
          "answer": "esqueça", "options": ["esqueça", "esquece", "esqueço"], "why": "La orden formal con *não* va en subjuntivo, *não esqueça*; *esquece* es la del habla."}]},
 
  {"h": "Los que no piden subjuntivo",
-  "r": "*porque*, *já que*, *como* (causal) y *depois que* con pasado van "
-       "con **indicativo**: *já que você está aqui, fica pro jantar*.",
+  "r": "*porque*, *já que*, *como* (causal) y *depois que* (sin «de») con pasado van con **indicativo**: *já que você está aqui, fica pro jantar*.",
+  "more": ["También *visto que* (dado que), y *enquanto* y *assim que* cuando cuentan algo que está pasando o ya pasó: *enquanto você lava, eu seco*; *assim que ele chegou, começamos*."],
   "ex": [["Fui embora *porque* *estava* cansado.", "Me fui porque estaba cansado."],
          ["*Já que* você *vai* ao mercado, compra pão?", "Ya que vas al súper, ¿comprás pan?"],
          ["*Como* *chovia*, ficamos em casa.", "Como llovía, nos quedamos en casa."]],

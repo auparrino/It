@@ -95,9 +95,7 @@ LESSONS = {
 
  {"h": "Condiciones abiertas: se, como, onde, quem",
   "q": [{"prompt": "«Vení como quieras.» → Vem como você ___.", "answer": "quiser", "options": ["quiser", "queira", "quer"], "why": "«Como quieras» mira adelante y va en futuro do subjuntivo: *querer → quiser*."}],
-  "r": "*se* + futuro do subjuntivo para condiciones futuras. Y lo "
-       "indefinido: *como você quiser*, *onde você estiver*, *quem "
-       "chegar primeiro*, *o que você decidir*.",
+  "r": "*se* + futuro do subjuntivo para condiciones futuras (*se eu tiver tempo, vou*). Y lo indefinido: *como você quiser*, *onde você estiver*, *quem chegar primeiro*, *o que você decidir*.",
   "ex": [["*Se* *chover*, a gente fica em casa.", "Si llueve, nos quedamos en casa."],
          ["Faz *como* você *achar* melhor.", "Hacé como te parezca mejor."],
          ["*Quem* *chegar* primeiro pega a mesa do boteco.", "El que llegue primero agarra la mesa del bar."],
@@ -191,9 +189,9 @@ LESSONS = {
   "ex": [["Se *tivéssemos* grana, íamos para Noronha.", "Si tuviéramos plata, íbamos a Noronha."],
          ["Ela queria que *fôssemos* juntos.", "Ella quería que fuéramos juntos."],
          ["Se *pudéssemos*, ficaríamos mais.", "Si pudiéramos, nos quedaríamos más."]],
-  "warn": "*-a-* lleva tilde aguda (*falássemos*), *-e-* circunflejo "
-          "(*comêssemos*), *-i-* aguda (*partíssemos*). Y *fôssemos*, con "
-          "circunflejo."},
+  "warn": "*-a-* e *-i-* llevan agudo: *falássemos*, *partíssemos*. *-e-* lleva "
+          "circunflejo en los regulares (*comêssemos*) y agudo en los irregulares: "
+          "*tivéssemos*, *pudéssemos*. Y *fôssemos*."},
 
  {"h": "Se eu pudesse, viajaria",
   "q": [{"prompt": "«Si pudiera, iría.» → Se eu ___, iria.", "answer": "pudesse", "options": ["pudesse", "poderia", "puder"], "why": "Tras *se*, lo imaginado va con *-sse*, nunca con *-ria*: *se eu pudesse*."},
@@ -213,6 +211,7 @@ LESSONS = {
   "q": [{"prompt": "«Si se pudiera, iba hoy.» (charla)", "stem": "Se ___, eu ia hoje.", "answer": "desse", "options": ["desse", "dava", "dá"], "why": "Hablando cambia la otra mitad, *eu ia*; detrás de *se* sigue el subjuntivo, *desse*."}],
   "r": "Hablando, el imperfeito reemplaza al futuro do pretérito: *se eu "
        "pudesse, viajava*. Escribiendo, mejor *viajaria*.",
+  "warn": "En un texto formal, siempre la forma en *-ria*: *se fosse possível, eu iria*. *Eu ia* es de la charla.",
   "ex": [["Se eu tivesse grana, *comprava* um apê em Botafogo.", "Si tuviera plata, me compraba un depto en Botafogo."],
          ["Se desse, eu *ia* hoje.", "Si se pudiera, iba hoy."],
          ["Se ela me ligasse, eu *atendia*.", "Si me llamara, atendía."]],
@@ -414,6 +413,7 @@ LESSONS = {
   "r": "Hipótesis en el pasado: *se* + *tivesse* + participio, y en la "
        "otra mitad *teria* + participio: *se tivesse chovido, teríamos "
        "ficado em casa*.",
+  "more": ["Con *poder*: *ele podia ter ligado* (podría haber llamado, y no llamó: un reproche) y *ele pode ter ligado* (puede que haya llamado: no se sabe)."],
   "table": {"head": ["Tipo", "Si…", "entonces…", "Español"],
             "rows": [["real (futuro, semana 27)", "Se eu tiver tempo,", "vou / irei.", "Si tengo tiempo, voy."],
                      ["posible (presente, semana 28)", "Se eu tivesse tempo,", "iria (habla: ia).", "Si tuviera tiempo, iría."],
@@ -524,12 +524,13 @@ LESSONS = {
   "q": [{"prompt": "«¡Andá!» → Ela pediu que eu ___.", "answer": "fosse", "options": ["fosse", "vá", "for"]}],
   "r": "El imperativo pasa a subjuntivo: con verbo en pasado, imperfeito "
        "do subjuntivo: *«Vá!» → pediu que eu fosse*. O *pediu para eu ir*.",
+  "more": ["*Pediu para sair*, sin sujeto: sale el mismo que pide (pidió permiso para salir). *Pediu para eu sair*: el que sale soy yo."],
   "ex": [["«*Fecha* a porta!» → Mandou que eu *fechasse* a porta.", "Me mandó cerrar la puerta."],
          ["«*Tragam* bebida!» → Pediu que *trouxéssemos* bebida.", "Pidió que lleváramos bebida."],
          ["«*Não saia*!» → Pediu *para eu não sair*.", "Me pidió que no saliera."]],
   "warn": "En Buenos Aires se dice «me pidió que vaya». En portugués, con "
-          "*pediu* va imperfeito del subjuntivo: *pediu que eu fosse*, "
-          "nunca «que eu vá»."},
+          "*pediu* va imperfeito do subjuntivo: *pediu que eu fosse*, "
+          "no «que eu vá»."},
 
  {"h": "Pronombres, lugar y tiempo",
   "r": "Cambian las personas (*eu → ele*, *meu → dele*) y las "
@@ -606,6 +607,7 @@ LESSONS = {
         {"prompt": "Cartel: ___ bicicleta usada.", "answer": "Vende-se", "options": ["Vende-se", "Vendem-se", "Se vendem"], "why": "Hay una sola bicicleta, y el verbo va en singular: *vende-se*."}],
   "r": "*se* + verbo transitivo = pasiva: la cosa es el sujeto y el verbo "
        "**concuerda** con ella: *vende-se casa*, *vendem-se casas*.",
+  "warn": "Con *de* no hay plural: *precisa-se de garçons*, aunque sean varios. Lo ves en el bloque que sigue.",
   "ex": [["*Aluga-se* quarto em Santa Teresa.", "Se alquila cuarto en Santa Teresa."],
          ["*Vendem-se* pranchas de surfe.", "Se venden tablas de surf."],
          ["*Consertam-se* bicicletas.", "Se arreglan bicicletas."],
@@ -1116,6 +1118,7 @@ LESSONS = {
   "r": "Ante una hora determinada, siempre crase: *às três*, *à uma*, "
        "*das oito às dez*. Pero *desde as três* y *para as três* no: ahí "
        "la preposición es otra.",
+  "warn": "Si no dice a qué hora sino cuánto dura, sin crase: *passei as oito horas da viagem lendo*, *esperei as duas horas*.",
   "ex": [["O show começa *às* nove.", "El show empieza a las nueve."],
          ["Abre *das* oito *às* seis.", "Abre de ocho a seis."],
          ["Chegou *à* uma da manhã.", "Llegó a la una de la mañana."],
@@ -1185,10 +1188,7 @@ LESSONS = {
          ["*Às vezes* a gente janta *à beira-mar*.", "A veces cenamos frente al mar."],
          ["Um filé *à* parmegiana, por favor.", "Una milanesa a la parmesana, por favor."],
          ["Paguei *à vista* e saí *às pressas*.", "Pagué al contado y salí a las apuradas."]],
-  "more": ["Ante posesivo femenino, la crase es optativa porque el artículo "
-           "también lo es: *vou à minha casa* o *vou a minha casa*. Y "
-           "*casa* sin determinar (la propia) no lleva: *voltei a casa*; "
-           "pero *voltei à casa da Ana*."]},
+  "more": ["Ante posesivo femenino, la crase es optativa porque el artículo también lo es: *vou à minha casa* o *vou a minha casa*. Y *casa* sin determinar (la propia) no lleva: *voltei a casa*; pero *voltei à casa da Ana*.", "*Bater à porta* es llamar para que abran (en la charla, *bater na porta*); *bater a porta*, sin crase, es cerrarla de un golpe."]},
 
  {"h": "à medida que, à procura de: locuciones que unen",
   "q": [{"prompt": "«A medida que pasaban los años, el barrio cambiaba.»", "stem": "___ os anos passavam, o bairro mudava.", "answer": "À medida que", "options": ["À medida que", "A medida que", "Ao medida que"], "why": "*À medida que* lleva crase, porque *medida* es femenina, y va sin *em*."}],
@@ -1543,7 +1543,7 @@ LESSONS = {
                      ["precisam-se de garçons", "precisa-se de garçons"],
                      ["prefiro mais X do que Y", "prefiro X a Y"],
                      ["vou à Copacabana", "vou a Copacabana"],
-                     ["todavia não chegou", "ainda não chegou"]]}},
+                     ["todavia não chegou (por «todavía»)", "ainda não chegou"]]}},
 
  {"h": "La correlación de tiempos",
   "r": "La principal manda. Presente o futuro → presente do subjuntivo; "

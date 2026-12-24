@@ -385,7 +385,7 @@ ch(W, 3, "«Você é que sabe.»", ["Vos sabrás (decidí vos).", "Vos sos el qu
    "destaca a *você*.", T_DEST, prompt=SG)
 fx(W, 3, "Foi eles que quebraram o vidro.", "Foi", "Foram", "concordancia",
    "En la hendida, *ser* concuerda con lo destacado: *foram eles que…*, *fui eu que…*, como "
-   "«fueron ellos los que». «Foi eles» se oye, pero es error.", T_DEST)
+   "«fueron ellos los que». «Foi eles que» se oye mucho al hablar.", T_DEST, prompt=FXF)
 cl(W, 0, "Cê tá ___? Tô te esperando faz meia hora! (¿dónde estás?)", "onde",
    "En la charla y en el chat la palabra de pregunta va al final: *cê tá onde?* (= *onde você "
    "está?*). Con *estar*, *onde*; *aonde* es para ir.", T_PREG)
