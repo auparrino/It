@@ -359,9 +359,7 @@ WEEK = {
                 "πλειοψηφία": "mayoría", "λάθος": "error (κάνω λάθος: equivocarse)",
             },
             "questions": [
-                ["¿De qué acusaron a Sócrates?",
-                 ["de no creer en los dioses de la ciudad y de corromper a los jóvenes", "de no pelear en la guerra", "de deberle plata a la ciudad"],
-                 "de no creer en los dioses de la ciudad y de corromper a los jóvenes"],
+                ["¿Cómo se defendió Sócrates delante de los jueces?", ["habló él mismo, sin pedir perdón", "habló un amigo en su lugar", "no dijo una palabra"], "habló él mismo, sin pedir perdón"],
                 ["¿Quiénes eran los jueces?",
                  ["quinientos ciudadanos comunes", "tres filósofos", "los amigos de Meleto"],
                  "quinientos ciudadanos comunes"],
@@ -369,7 +367,7 @@ WEEK = {
             ],
             "vf": [
                 ["Ο Σωκράτης έμεινε στη φυλακή περίπου έναν μήνα.", "σωστό"],
-                ["Όλοι οι δικαστές βρήκαν τον Σωκράτη ένοχο.", "λάθος"],
+                ["Όλοι οι δικαστές βρήκαν τον Σωκράτη ένοχο.", "λάθος", "όχι όλοι: πολλοί ψήφισαν «αθώος»"],
                 ["Η γυναίκα του Σωκράτη ήταν στο δικαστήριο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los indefinidos: nadie, el mismo, algunos, otros, todos, toda",
@@ -409,7 +407,7 @@ WEEK = {
             ],
             "vf": [
                 ["Ο σερβιτόρος έφερε ένα γλυκό.", "σωστό"],
-                ["Ο υπάλληλος ήξερε πού ήταν η βαλίτσα.", "λάθος"],
+                ["Ο υπάλληλος ήξερε πού ήταν η βαλίτσα.", "λάθος", "«Ίσως είναι ακόμα στη Ρώμη», μου είπε."],
                 ["Το εισιτήριο για την Ελλάδα ήταν πολύ ακριβό.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los imperfectos (no cuentan ήταν, είχε ni περίμενα, que no tienen otra forma)",

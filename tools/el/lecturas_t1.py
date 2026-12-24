@@ -36,7 +36,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Η Αθήνα είναι μια μεγάλη πόλη.", "σωστό"],
-                ["Ο Σωκράτης είναι πλούσιος.", "λάθος"],
+                ["Ο Σωκράτης είναι πλούσιος.", "λάθος", "Ο Σωκράτης δεν είναι πλούσιος."],
                 ["Το σπίτι είναι ωραίο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los adjetivos en masculino (terminan en -ος)",
@@ -68,7 +68,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Η πόρτα είναι μικρή.", "σωστό"],
-                ["Η θάλασσα είναι κοντά.", "λάθος"],
+                ["Η θάλασσα είναι κοντά.", "λάθος", "Η θάλασσα δεν είναι κοντά."],
                 ["Το τραπέζι είναι παλιό.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras neutras (las que llevan το)",
@@ -94,14 +94,14 @@ LECTURAS = {
                 "φιλοσοφία": "filosofía",
             },
             "questions": [
-                ["¿Quién es el maestro de Platón?", ["Sócrates", "Aristóteles", "Alejandro"], "Sócrates"],
+                ["¿De quién no dice el texto de qué ciudad es?", ["de Sócrates", "de Platón", "de Aristóteles"], "de Sócrates"],
                 ["¿Dónde está la Academia?", ["un poco afuera de la ciudad", "en Macedonia", "en la casa de Sócrates"],
                  "un poco afuera de la ciudad"],
                 ["¿De dónde es Aristóteles?", ["de una ciudad chica de Macedonia", "de Atenas, como Platón", "de una isla"], "de una ciudad chica de Macedonia"],
             ],
             "vf": [
                 ["Ο Αριστοτέλης διαβάζει πολύ.", "σωστό"],
-                ["Ο Σωκράτης γράφει πολύ.", "λάθος"],
+                ["Ο Σωκράτης γράφει πολύ.", "λάθος", "ο Σωκράτης δεν γράφει"],
                 ["Ο Αριστοτέλης έχει ένα μεγάλο σπίτι.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en la persona de «él» (terminan en -ει)",
@@ -137,7 +137,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Η Ελένη ξέρει αγγλικά.", "σωστό"],
-                ["Ο Μαρτίν μαθαίνει αγγλικά.", "λάθος"],
+                ["Ο Μαρτίν μαθαίνει αγγλικά.", "λάθος", "τώρα μαθαίνει ισπανικά"],
                 ["Η Ελένη έχει ένα μεγάλο σπίτι.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en la persona de «yo» (terminan en -ω)",
@@ -166,13 +166,13 @@ LECTURAS = {
             },
             "questions": [
                 ["¿Qué quiere decir «simposio»?", ["tomar juntos", "comer mucho", "leer un libro"], "tomar juntos"],
-                ["¿Quién escribe un libro sobre esa noche?", ["Platón", "Sócrates", "Agatón"], "Platón"],
+                ["¿Qué se come esa noche?", ["pan, queso y un postre", "pescado y aceitunas", "nada: solo se toma"], "pan, queso y un postre"],
                 ["¿Cuál es la pregunta de la noche?", ["qué es el amor", "qué es el vino", "quién es Platón"],
                  "qué es el amor"],
             ],
             "vf": [
                 ["Ο Σωκράτης είναι στο συμπόσιο.", "σωστό"],
-                ["Ο Σωκράτης έχει ένα συμπόσιο στο σπίτι.", "λάθος"],
+                ["Ο Σωκράτης έχει ένα συμπόσιο στο σπίτι.", "λάθος", "Ο Αγάθων έχει ένα συμπόσιο στο σπίτι."],
                 ["Ο Πλάτων τρώει ψωμί με τυρί.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá lo que se come y se toma",
@@ -215,7 +215,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Η Άννα τρώει ένα γλυκό.", "σωστό"],
-                ["Ο Νίκος πίνει ένα τσάι.", "λάθος"],
+                ["Ο Νίκος πίνει ένα τσάι.", "λάθος", "Ο Νίκος πίνει τον καφέ"],
                 ["Το καφενείο έχει και μπίρα.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las formas en acusativo masculino",
@@ -248,7 +248,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Ο ναός υπάρχει και τώρα.", "σωστό"],
-                ["Ο Σωκράτης έχει ένα γραφείο στο σπίτι.", "λάθος"],
+                ["Ο Σωκράτης έχει ένα γραφείο στο σπίτι.", "λάθος", "Ο Σωκράτης δεν έχει γραφείο: το γραφείο είναι η αγορά."],
                 ["Ο Σωκράτης πάει στην αγορά με έναν φίλο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras que dicen dónde",
@@ -287,7 +287,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Το φαρμακείο είναι απέναντι από το ξενοδοχείο.", "σωστό"],
-                ["Ο σταθμός είναι πολύ κοντά.", "λάθος"],
+                ["Ο σταθμός είναι πολύ κοντά.", "λάθος", "Ο σταθμός είναι λίγο μακριά."],
                 ["Η Λουκία μένει σε ένα ξενοδοχείο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los lugares de la ciudad",
@@ -319,14 +319,14 @@ LECTURAS = {
                 "μόνο": "solo, solamente", "ιστορία": "historia, cuento", "χρόνια": "años", "μετά": "después",
             },
             "questions": [
-                ["¿Dónde vive Diógenes?", ["en una tinaja", "en una casa chica", "en una isla"], "en una tinaja"],
+                ["¿Qué hace Diógenes a la mañana?", ["habla con la gente en el ágora", "duerme hasta el mediodía", "lee en su tinaja"], "habla con la gente en el ágora"],
                 ["¿Qué come y qué toma?", ["un poco de pan y agua", "pescado y vino", "queso y leche"], "un poco de pan y agua"],
                 ["¿Quién escribe esta historia?", ["otro Diógenes, 500 años después", "Platón", "el mismo Diógenes"],
                  "otro Diógenes, 500 años después"],
             ],
             "vf": [
                 ["Ο Διογένης ξυπνάει νωρίς.", "σωστό"],
-                ["Ο Διογένης έχει ένα μεγάλο σπίτι.", "λάθος"],
+                ["Ο Διογένης έχει ένα μεγάλο σπίτι.", "λάθος", "Δεν έχει σπίτι"],
                 ["Ο Διογένης αγαπάει το κρασί.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en -άω (en la persona de «él»: -άει)",
@@ -359,7 +359,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Το Σάββατο η Μαρία περπατάει στην παραλία.", "σωστό"],
-                ["Την Κυριακή η Μαρία δουλεύει στην τράπεζα.", "λάθος"],
+                ["Την Κυριακή η Μαρία δουλεύει στην τράπεζα.", "λάθος", "Την Κυριακή δεν κάνει σχεδόν τίποτα."],
                 ["Η μαμά μένει στην Αθήνα.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los días de la semana",
@@ -391,7 +391,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Ο Αριστοτέλης είναι δάσκαλος.", "σωστό"],
-                ["Η Ολυμπιάδα είναι από τη Μακεδονία.", "λάθος"],
+                ["Η Ολυμπιάδα είναι από τη Μακεδονία.", "λάθος", "Αυτή δεν είναι από τη Μακεδονία: είναι από την Ήπειρο."],
                 ["Η Κλεοπάτρα είναι παντρεμένη.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras de la familia",
@@ -424,7 +424,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Ο πατέρας είναι ψηλός.", "σωστό"],
-                ["Ο σκύλος είναι κάτω από την καρέκλα.", "λάθος"],
+                ["Ο σκύλος είναι κάτω από την καρέκλα.", "λάθος", "Ο σκύλος μας είναι κάτω από το τραπέζι."],
                 ["Η Κατερίνα είναι παντρεμένη.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los posesivos (mi, nuestro, su)",
@@ -457,7 +457,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Οι ελιές είναι φτηνές.", "σωστό"],
-                ["Στην αγορά οι Αθηναίοι δεν μιλάνε.", "λάθος"],
+                ["Στην αγορά οι Αθηναίοι δεν μιλάνε.", "λάθος", "Εκεί μιλάνε για την πόλη"],
                 ["Οι Αθηναίοι αγοράζουν πορτοκάλια.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los sustantivos en plural",
@@ -497,7 +497,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Οι ντομάτες είναι από την Κρήτη.", "σωστό"],
-                ["Η Κατερίνα αγοράζει πορτοκάλια.", "λάθος"],
+                ["Η Κατερίνα αγοράζει πορτοκάλια.", "λάθος", "Δεν μου αρέσουν πολύ τα πορτοκάλια."],
                 ["Η Κατερίνα πάει στη λαϊκή με το λεωφορείο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los adjetivos (colores y cómo está la mercadería)",
@@ -534,7 +534,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Οι φίλοι πίνουν σπάνια κρασί.", "σωστό"],
-                ["Ο Επίκουρος πάει συχνά στην αγορά για πολιτική.", "λάθος"],
+                ["Ο Επίκουρος πάει συχνά στην αγορά για πολιτική.", "λάθος", "Ποτέ δεν πάνε στην αγορά για πολιτική."],
                 ["Ο Επίκουρος κοιμάται στον κήπο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en -μαι (terminan en -ται o -νται)",
@@ -565,7 +565,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Ο Αλέξης πίνει πάντα έναν καφέ το πρωί.", "σωστό"],
-                ["Ο Αλέξης κοιμάται πριν από τις δώδεκα.", "λάθος"],
+                ["Ο Αλέξης κοιμάται πριν από τις δώδεκα.", "λάθος", "Ποτέ δεν κοιμάται πριν από τις δώδεκα."],
                 ["Ο Αλέξης μένει με την οικογένειά του.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras que dicen cada cuánto o cuándo",
@@ -601,7 +601,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Ο πολίτης πρέπει να πάει στον πόλεμο.", "σωστό"],
-                ["Μια γυναίκα μπορεί να μιλήσει στην Εκκλησία.", "λάθος"],
+                ["Μια γυναίκα μπορεί να μιλήσει στην Εκκλησία.", "λάθος", "Μια γυναίκα δεν μπορεί να είναι πολίτης."],
                 ["Ο πολίτης πρέπει να έχει σπίτι στην πόλη.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos que van después de να",
@@ -644,7 +644,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Ο Κώστας έχει αυτοκίνητο.", "σωστό"],
-                ["Πρέπει να πάρουν εισιτήρια τώρα.", "λάθος"],
+                ["Πρέπει να πάρουν εισιτήρια τώρα.", "λάθος", "Όχι, μπορούμε να πάρουμε εκεί."],
                 ["Η ταινία είναι πολύ καλή.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos que van después de να",
@@ -673,14 +673,14 @@ LECTURAS = {
                 "χάσουν": "perder (θα χάσουν: van a perder)",
             },
             "questions": [
-                ["¿Cómo termina la historia, en septiembre?", ["los persas pierden en el mar", "los persas no llegan a la ciudad", "los atenienses piden perdón"], "los persas pierden en el mar"],
+                ["¿De quién es la idea de que el muro son los barcos?", ["de Temístocles", "del oráculo", "de Jerjes"], "de Temístocles"],
                 ["¿Qué van a hacer los hombres de Atenas?", ["ir en barco a Salamina", "quedarse en la ciudad", "ir a Delfos"], "ir en barco a Salamina"],
                 ["¿Por qué conviene pelear en Salamina?", ["porque el mar es angosto y los muchos barcos de Jerjes no tienen lugar", "porque está lejos de Atenas", "porque ahí llueve mucho"],
                  "porque el mar es angosto y los muchos barcos de Jerjes no tienen lugar"],
             ],
             "vf": [
                 ["Οι Αθηναίοι θα φύγουν από την πόλη.", "σωστό"],
-                ["Οι Πέρσες δεν θα πάρουν την Αθήνα.", "λάθος"],
+                ["Οι Πέρσες δεν θα πάρουν την Αθήνα.", "λάθος", "Οι Πέρσες θα πάρουν την Αθήνα."],
                 ["Ο Θεμιστοκλής θα πάει στους Δελφούς.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en futuro (los que van después de θα)",
@@ -717,7 +717,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Η Άννα έχει τα εισιτήρια.", "σωστό"],
-                ["Τον Αύγουστο στη Νάξο βρέχει πολύ.", "λάθος"],
+                ["Τον Αύγουστο στη Νάξο βρέχει πολύ.", "λάθος", "κάνει ζέστη και δεν βρέχει ποτέ"],
                 ["Το ξενοδοχείο είναι ακριβό.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en futuro (los que van después de θα)",
@@ -747,12 +747,11 @@ LECTURAS = {
                 ["¿Qué hicieron los atenienses cuando llegaron los persas?", ["fueron a Maratón con Milcíades", "se quedaron en la ciudad", "se fueron en barco"],
                  "fueron a Maratón con Milcíades"],
                 ["¿Quién es Spiros Luis?", ["el que ganó la primera maratón", "un soldado de Milcíades", "un historiador antiguo"], "el que ganó la primera maratón"],
-                ["¿Cuándo se corrió la primera maratón?", ["en 1896, en Atenas", "en el 490 a. C.", "600 años después de la batalla"],
-                 "en 1896, en Atenas"],
+                ["¿Cuándo escribieron otros la historia del que corrió hasta Atenas?", ["600 años después", "ese mismo año", "en 1896"], "600 años después"],
             ],
             "vf": [
                 ["Οι Πέρσες έφυγαν με τα πλοία τους.", "σωστό"],
-                ["Οι Πέρσες νίκησαν στον Μαραθώνα.", "λάθος"],
+                ["Οι Πέρσες νίκησαν στον Μαραθώνα.", "λάθος", "Ήταν λίγοι, αλλά νίκησαν."],
                 ["Ο Μιλτιάδης πέθανε στον Μαραθώνα.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en aoristo (pasado)",
@@ -785,7 +784,7 @@ LECTURAS = {
             ],
             "vf": [
                 ["Την Κυριακή άρχισε να βρέχει.", "σωστό"],
-                ["Το Σάββατο ξύπνησε νωρίς.", "λάθος"],
+                ["Το Σάββατο ξύπνησε νωρίς.", "λάθος", "Το Σάββατο ξύπνησα αργά."],
                 ["Στο εστιατόριο έφαγαν ψάρι.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en aoristo en la persona de «yo» (terminan en -α)",
