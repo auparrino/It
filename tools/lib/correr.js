@@ -7,7 +7,7 @@
 "use strict";
 var cp = require("child_process"), path = require("path"), os = require("os");
 var ROOT = path.join(__dirname, "..", ".."), S = require(path.join(ROOT, "package.json")).scripts, F = process.argv[2] || "";
-var LANG = /^(it|pt|de|el)$/.test(F) ? F : "", UNO = /(test_apoyo|test_coherencia|test_exigencia|test_gramlet|check_eligiendo|check_expediente)\.js$|test_norma43\.py$/;
+var LANG = /^(it|pt|de|el)$/.test(F) ? F : "", UNO = /(test_apoyo|test_coherencia|test_exigencia|test_gramlet|check_eligiendo|check_expediente|test_porque_propio)\.js$|test_norma43\.py$/;
 var cmds = [];
 Object.keys(S).filter(function (k) { return /^test:(it|pt|de|el|lib|content)$/.test(k); }).forEach(function (k) {
   S[k].split("&&").map(function (c) { return c.trim(); }).forEach(function (c) { 

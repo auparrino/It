@@ -74,7 +74,7 @@
           ]
         ],
         "vf": [
-          ["Georg ist Kellner.", "falsch"],
+          ["Georg ist Kellner.", "falsch", "Ist er Kellner? Nein."],
           ["Der Saal ist groß.", "richtig"],
           ["Georg kommt aus München.", "steht nicht im Text"]
         ],
@@ -143,7 +143,7 @@
           ]
         ],
         "vf": [
-          ["Königsbronn ist eine Stadt.", "falsch"],
+          ["Königsbronn ist eine Stadt.", "falsch", "Das ist keine Stadt, das ist ein Dorf"],
           ["Georg ist Schreiner und Musiker.", "richtig"],
           ["Die Säule ist schön.", "steht nicht im Text"]
         ],
@@ -214,7 +214,7 @@
           ]
         ],
         "vf": [
-          ["Georg macht den Hitlergruß.", "falsch"],
+          ["Georg macht den Hitlergruß.", "falsch", "Georg macht ihn nicht"],
           ["Georg hat einen Plan und keinen Chef.", "richtig"],
           ["Die Fabrik ist in München.", "steht nicht im Text"]
         ],
@@ -288,7 +288,7 @@
         ],
         "vf": [
           ["Georg trinkt im Garten einen Kaffee.", "richtig"],
-          ["Im Herbst ist im Versteck eine Schachtel.", "falsch"],
+          ["Im Herbst ist im Versteck eine Schachtel.", "falsch", "Im Versteck ist keine Schachtel!"],
           ["Der Direktor wohnt in München.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -360,7 +360,7 @@
           ]
         ],
         "vf": [
-          ["Das Zimmer kostet sechzig Mark.", "falsch"],
+          ["Das Zimmer kostet sechzig Mark.", "falsch", "kostet siebzehn Mark fünfzig"],
           ["Georg braucht einen Arzt.", "richtig"],
           ["Maria hat zwei Kinder.", "steht nicht im Text"]
         ],
@@ -432,7 +432,7 @@
         ],
         "vf": [
           ["Die Fahrkarte kostet elf Mark.", "richtig"],
-          ["Georg kennt Konstanz nicht.", "falsch"],
+          ["Georg kennt Konstanz nicht.", "falsch", "Er kennt die Stadt gut"],
           ["Das Schiff ist teuer.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -503,7 +503,7 @@
         ],
         "vf": [
           ["Hitler fährt mit dem Zug nach Berlin.", "richtig"],
-          ["Um zwanzig nach neun ist der Saal leer.", "falsch"],
+          ["Um zwanzig nach neun ist der Saal leer.", "falsch", "Über hundert Menschen sind noch da"],
           ["Maria Henle kommt aus München.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -573,7 +573,7 @@
           ]
         ],
         "vf": [
-          ["Maria Henle lebt.", "falsch"],
+          ["Maria Henle lebt.", "falsch", "Auch Maria Henle ist tot"],
           ["In Berlin fragen drei Kommissare.", "richtig"],
           ["Die Postkarte ist neu.", "steht nicht im Text"]
         ],
@@ -647,7 +647,7 @@
         ],
         "vf": [
           ["Georg darf in der Zelle Zither spielen.", "richtig"],
-          ["Georg kann die Bombe nicht noch einmal bauen.", "falsch"],
+          ["Georg kann die Bombe nicht noch einmal bauen.", "falsch", "Georg muss die Bombe noch einmal bauen, und er kann es"],
           ["Georg will in der Zelle ein Buch lesen.", "steht nicht im Text"]
         ],
         "hunt": {
@@ -719,7 +719,7 @@
         ],
         "vf": [
           ["1979 bekommt Zipperer einen Orden für seine Firma.", "richtig"],
-          ["Man kann das Licht an der Türkenstraße am Morgen sehen.", "falsch"],
+          ["Man kann das Licht an der Türkenstraße am Morgen sehen.", "falsch", "jeden Abend um 21.20 Uhr"],
           ["Georgs Mutter will nach München fahren.", "steht nicht im Text"]
         ],
         "hunt": {

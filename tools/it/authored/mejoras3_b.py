@@ -169,7 +169,7 @@ ITEMS = [
         "en castellano. El diminutivo cambia el sentido, no la medida."),
     _tr("m3-46-05", 46, S46,
         "Mi abuelo vive en un pueblito de montaña, lejos de todo.",
-        ["Mio nonno {vive|abita} in un paesino {di|in} montagna, lontano da tutto."],
+        ["Mio nonno {vive|abita} in un {paesino|paesetto|piccolo paese} {di|in} montagna, lontano da tutto."],
         "*Paesino*: *-ino* achica y da cariño. «Lejos de» se dice *lontano da*: *lontano da tutto*."),
     _ty("m3-46-06", 46, S46, P46,
         "Mi presti la macchina per un breve giro? → Mi presti la macchina per un ___?",

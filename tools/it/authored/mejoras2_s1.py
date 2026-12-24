@@ -91,7 +91,7 @@ ITEMS = [
     dict(id="mj-12-06", type="choice", topic="imperativo negativo", level="A2", w=12, prompt=CE,
          stem="Luca, ___ troppo caffè!", options=["non bere", "non bevi", "non beve"],
          answer="non bere",
-         note="El negativo de tu es non + infinitivo. «Non bevi» afirma que no bebe."),
+         note="El negativo de tu es non + infinitivo. «Non bevi» es «no tomás»."),
     dict(id="mj-12-07", type="fixerr", topic="imperativo con pronombre", level="A2", w=12, prompt=FX,
          cat="imperativo_pronome", stem="Sono le otto: alza ti subito!", bad="alza ti",
          good="alzati", answer="Sono le otto: alzati subito!",

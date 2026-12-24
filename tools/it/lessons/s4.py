@@ -224,7 +224,8 @@ LESSONS = {
                      ["ir o venir para", "andare a, venire a, restare a (quedarse a)", "Vengo a trovarti."],
                      ["hacer mejor", "fare meglio a (mejor + verbo)", "Faresti meglio a partire."]]},
   "warn": "«Me convenció **de**» y «me obligó **a**»: en italiano los dos "
-          "con *a*: *mi ha convinto a restare*."},
+          "con *a*: *mi ha convinto a restare*.",
+  "tip": "*riuscire* va con *essere*, como *uscire*: *sono riuscito a finire*, logré terminar."},
 
  {"h": "Verbos con di + infinitivo",
   "r": "Terminar, dejar, tratar, decidir, pensar, recordar, prometer y "
@@ -368,7 +369,7 @@ LESSONS = {
          ["Credo di *aver capito*.", "Creo haber entendido."],
          ["Mi dispiace di *essere arrivato* tardi.", "Lamento haber llegado tarde."]],
   "warn": "*Dopo* + infinitivo pide el compuesto: *dopo aver...*, *dopo "
-          "essere...*. *Prima di* va con el simple (*prima di uscire*), salvo "
+          "essere...*. *Prima di* va con el simple (*prima di fare colazione*), salvo "
           "para subrayar lo terminado: *prima di aver finito*.",
   "tip": "Los pronombres se pegan al auxiliar: *dopo avergli parlato* "
          "(después de hablarle), *grazie di averci aiutato*, *sono contento "
