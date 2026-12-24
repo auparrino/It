@@ -1,0 +1,20 @@
+# Choques que no son contradicciones: las dos cosas son ciertas (tools/lib/test_coherencia.js)
+# id que la da por mala o que la rechaza | la oración | por qué no se contradicen
+s2 b7 «Με λένε… — decir tu nombre» | Πώς σας λένε; | está bien dicha, pero es de usted o a varios: ahí se pregunta de vos, «¿cómo te llamás?»
+s2 b8 «Από πού είσαι; — de dónde sos, y el usted» | Από πού είσαι; | está bien dicha, pero es de vos: ahí se le habla de usted a un señor
+s12 b7 «Cuándo y por cuánto tiempo» | la semana que viene | es «την άλλη εβδομάδα»; ahí se pregunta qué quiere decir μεθαύριο, «pasado mañana»
+s16 b6 «Regalos, fiestas y deudas» | Σου χρωστάω δέκα ευρώ. | es «te debo»; ahí se pide «me debés», que cambia quién debe y a quién
+s26 b5 «Θα γράφω ή θα γράψω;: una vez o seguido» | θα σου γράψω | vale para una vez; ahí la consigna dice «todos los días»
+s38 b1 «Να ζήσεις, να σας ζήσει: las bendiciones de la vida» | Να τα εκατοστήσεις! | es un deseo de cumpleaños; ahí se les desea algo a los novios
+s40 b0 «Εν τω μεταξύ, εν πάση περιπτώσει: las expresiones fijas» | εκ των υστέρων | existe y es «a posteriori»; ahí se pide «en todo caso»
+s42 b3 «Φέρεται να: el «habría renunciado» del rumor» | Ο υπουργός παραιτήθηκε. | lo da como un hecho; ahí se pide el rumor, «habría renunciado»
+el01-045 | Καληνύχτα! Τα λέμε! | es una despedida; ahí hay que contestar «¿cómo andás?»
+el02-038 | Πώς σε λένε; | es de vos; ahí la consigna pide preguntarlo de usted
+el04-024 | Πώς σε λένε; | pregunta el nombre; ahí la respuesta que se ve es un lugar
+el09-023 | Ναι, μου αρέσουν πολύ. | es para varias cosas; ahí preguntan por το κρασί, que es una sola
+el10-002 | él o ella | es la persona de -εται; ahí la forma termina en -εσαι, «vos»
+el24-017 | María me dice que vaya. | es λέει να πάω; ahí la oración lleva ότι, que cuenta un dato y no pide nada
+el40-017 | Ψήφισα κατά της πρότασης. | es votar en contra; ahí se pide «a favor»
+el40-017 | Ψήφισα εναντίον της πρότασης. | es votar en contra; ahí se pide «a favor»
+el41-038 | Αμφιβάλλω αν θα έρθει. | está bien dicha, pero es una duda; ahí se pide la que muestra más seguridad
+el48-038 | η μητέρα μου | es el nominativo; ahí se pide la forma de hoy de un genitivo antiguo, «de mi madre»

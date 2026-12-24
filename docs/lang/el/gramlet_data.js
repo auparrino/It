@@ -181,7 +181,7 @@
   "w-14": [
     { t: "την", n: 2, w: 14, q: "¿Por qué dice *την έψαξε*, si ya había dicho *Την απάντηση*?",
       o: ["porque la respuesta es el sujeto", "porque son dos respuestas", "porque el objeto va adelante"], a: 2,
-      x: "Si el objeto va adelante para resaltarlo, el pronombre lo repite: «la respuesta no la buscó»." },
+      x: "Si el objeto va adelante para hablar de él, el pronombre lo repite: «la respuesta no la buscó»." },
     { t: "τα", n: 2, w: 14, q: "¿Por qué dice *τα βρήκαμε* y no «τους βρήκαμε», si son «los libros»?",
       o: ["porque βιβλία es neutro", "porque βιβλία es femenino", "porque son varios los que buscan"], a: 0,
       x: "El pronombre copia el género griego: *τα βιβλία* es neutro, entonces *τα*, no *τους*." }

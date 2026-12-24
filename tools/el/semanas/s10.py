@@ -90,6 +90,7 @@ WEEK = {
                     ["Πώς *λέγεσαι*; – *Λέγομαι* Νίκος.", "¿Cómo te llamás? – Me llamo Nikos."],
                 ],
                 "warn": "*Χρειάζομαι* funciona como *θέλω*: lo que necesitás va en acusativo. Es *Χρειάζομαι έναν καφέ*, no *ένας καφές*.",
+                "more": ["«Vengo **de**» es *έρχομαι από*, y «vengo **a**», *έρχομαι σε*: *Έρχομαι από το σπίτι*, *Έρχομαι στο σπίτι*."],
                 "tip": "*Έρχομαι, κάθομαι* y *χρειάζομαι* no tienen una forma en *-ω*: se aprenden así, con *-μαι*, que es como vienen en el diccionario. Los otros sí la tienen, y es «hacérselo a otro»: *πλένω* (lavo algo), *ντύνω* (visto a alguien). *Λέγομαι Άννα* y *Με λένε Άννα* dicen lo mismo.",
                 "q": [
                     q("¿Qué significa *Έρχονται αύριο*?", "Vienen mañana.", ["Vienen mañana.", "Se van mañana.", "Venimos mañana."],
@@ -120,7 +121,7 @@ WEEK = {
                 "warn": "En castellano decimos «me acuerdo **de** María» y «le tengo miedo **al** perro». En griego no hay preposición: *θυμάμαι* y *φοβάμαι* llevan directamente el acusativo: *θυμάμαι τη Μαρία*, *φοβάμαι τον σκύλο*.",
                 "tip": "«Nosotros» es igual en los dos grupos: *-όμαστε*. Lo que cambia es «ellos»: *σηκώνονται*, pero *κοιμούνται*.",
                 "q": [
-                    q("¿Cómo se dice «duermen»?", "κοιμούνται", ["κοιμούνται", "κοιμόνται", "κοιμάται"],
+                    q("¿Cómo se dice «duermen»?", "κοιμούνται", ["κοιμούνται", "κοιμόμαστε", "κοιμάται"],
                       why="En este grupo «ellos» es *-ούνται*: *κοιμούνται*; *κοιμάται* es «duerme»."),
                     q("¿Cómo se dice «¿te acordás de Eleni?»", "Θυμάσαι την Ελένη;", ["Θυμάσαι την Ελένη;", "Θυμάσαι από την Ελένη;", "Θυμάσαι η Ελένη;"],
                       why="El griego se acuerda sin «de»: *θυμάμαι* con acusativo, *την Ελένη*."),
@@ -279,7 +280,7 @@ WEEK = {
         tr(0, "Me levanto a las siete.", "Σηκώνομαι στις επτά.", ["Σηκώνομαι στις επτά.", "Σηκώνομαι στις εφτά.", "Εγώ σηκώνομαι στις επτά.", "Εγώ σηκώνομαι στις εφτά.", "Στις επτά σηκώνομαι.", "Στις εφτά σηκώνομαι."], "«Me levanto» es una sola palabra: *σηκώνομαι*. La hora, con *στις*."),
         tr(0, "¿A qué hora te levantás?", "Τι ώρα σηκώνεσαι;", ["Τι ώρα σηκώνεσαι;", "Τι ώρα σηκώνεσαι εσύ;", "Εσύ τι ώρα σηκώνεσαι;"], "*Τι ώρα* + el verbo con *-εσαι*; la pregunta termina en «;»."),
         tr(0, "Necesito una llave.", "Χρειάζομαι ένα κλειδί.", ["Χρειάζομαι ένα κλειδί.", "Εγώ χρειάζομαι ένα κλειδί."], "*Το κλειδί* es neutro: el acusativo es igual al nominativo, *ένα κλειδί*."),
-        tr(0, "Los chicos vienen mañana.", "Τα παιδιά έρχονται αύριο.", ["Τα παιδιά έρχονται αύριο.", "Αύριο έρχονται τα παιδιά.", "Τα παιδιά αύριο έρχονται.", "Αύριο τα παιδιά έρχονται."], "«Ellos» de *έρχομαι*: *έρχονται*."),
+        tr(0, "Los chicos vienen mañana.", "Τα παιδιά έρχονται αύριο.", ["Τα παιδιά θα έρθουν αύριο.", "Αύριο θα έρθουν τα παιδιά.", "Τα παιδιά έρχονται αύριο.", "Αύριο έρχονται τα παιδιά.", "Τα παιδιά αύριο έρχονται.", "Αύριο τα παιδιά έρχονται."], "«Ellos» de *έρχομαι*: *έρχονται*."),
         fx(0, "Εγώ σηκώνω στις επτά και πάω στη δουλειά.", "σηκώνω", "σηκώνομαι", "conjugacion", "*Σηκώνω* es «levanto (algo)». «Me levanto» es *σηκώνομαι*, con *-μαι*."),
         di(0, "Σηκωνόμαστε νωρίς.", note="*Σηκωνόμαστε*: con *ω* en el medio y el acento sobre la *ό* de *-όμαστε*."),
         # parte 1 — los verbos en -άμαι y la frecuencia (19-38)
@@ -315,7 +316,7 @@ WEEK = {
         tr(2, "Me lavo y después me visto.", "Πλένομαι και μετά ντύνομαι.", ["Πλένομαι και μετά ντύνομαι.", "Πλένομαι και ντύνομαι μετά."], "Dos verbos en *-ομαι*, y *μετά* solo, sin nada detrás."),
         tr(2, "Hoy estoy muy cansada. (habla una mujer)", "Σήμερα είμαι πολύ κουρασμένη.", ["Σήμερα είμαι πολύ κουρασμένη.", "Είμαι πολύ κουρασμένη σήμερα.", "Εγώ σήμερα είμαι πολύ κουρασμένη."], "Habla una mujer: *κουρασμένη*. *Πολύ* va delante del adjetivo."),
         ty(2, "Contestá con una oración y la hora indicada.", "Τι ώρα κοιμάσαι; (a las doce)", "Κοιμάμαι στις δώδεκα.", ["Κοιμάμαι στις δώδεκα.", "Στις δώδεκα κοιμάμαι.", "Στις δώδεκα.", "Εγώ κοιμάμαι στις δώδεκα."], "Te preguntan con *κοιμάσαι* y contestás con *κοιμάμαι*. La hora, con *στις*."),
-        ty(2, "Escribí en griego.", "«todas las noches»", "κάθε βράδυ", ["κάθε βράδυ"], "*Κάθε* + singular, sin artículo: *κάθε βράδυ*."),
+        ty(2, "Escribí en griego.", "«todas las noches»", "κάθε βράδυ", ["κάθε νύχτα", "όλα τα βράδια", "όλες τις νύχτες", "κάθε βράδυ"], "*Κάθε* + singular, sin artículo: *κάθε βράδυ*."),
         di(2, "Κάθε πρωί κάνω μπάνιο.", note="*Πρωί* lleva el acento en la *ί*; *μπάνιο* empieza con *μπ*, que suena «b»."),
         cz(2, "Completá con αρέσει o αρέσουν.", "Μου ___ τα πορτοκάλια.", "αρέσουν", note="Repaso de la semana 9: lo que gusta está en plural (*τα πορτοκάλια*), así que *αρέσουν*."),
         tr(2, "Mi hermano tiene treinta años.", "Ο αδελφός μου είναι τριάντα χρονών.", ["Ο αδελφός μου είναι τριάντα χρονών.", "Ο αδερφός μου είναι τριάντα χρονών.", "Ο αδελφός μου είναι τριάντα χρόνων.", "Ο αδερφός μου είναι τριάντα χρόνων."], "Repaso de la semana 8: la edad va con *είμαι … χρονών*, no con *έχω*; el posesivo, detrás."),

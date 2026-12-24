@@ -15,7 +15,7 @@ WEEK = {
     "fare": "Hablar de lo que sentís (el enojo, los celos, la vergüenza, la soledad), pelearte y amigarte, decir que extrañás a alguien, resaltar de quién hablás, y leer la historia de Bizancio: Constantinopla, Justiniano y Santa Sofía.",
     "tema": "El orden marcado: el objeto adelante con su pronombre (το βιβλίο το διάβασα, τη Μαρία την ξέρω), el objeto repetido atrás (τον είδα τον Πέτρο), los pronombres fuertes (εμένα, εσένα, αυτόν, για μένα, εμένα μου αρέσει), μου λείπεις, los verbos de las emociones (θυμώνω με, ερωτεύομαι, εμπιστεύομαι), ο εαυτός μου, ο ένας τον άλλο; Bizancio, una pelea y una disculpa",
     "keys": [
-        "Si el objeto definido va adelante, se repite con el pronombre débil, como en castellano: *Τη Μαρία την ξέρω. Το βιβλίο το διάβασα.*",
+        "Si el objeto definido va adelante como tema, se repite con el pronombre débil, como en castellano: *Τη Μαρία την ξέρω. Το βιβλίο το διάβασα.*",
         "El objeto directo va sin preposición (*Τη Μαρία την ξέρω*); el indirecto lleva *σε* y se repite con el genitivo: *Στη Μαρία της είπα την αλήθεια.*",
         "Los pronombres fuertes son *εμένα, εσένα, αυτόν, αυτήν, αυτό, εμάς, εσάς, αυτούς*: se dicen solos, resaltan y van después de preposición (*για μένα, με σένα*).",
         "«A mí me gusta» es *Εμένα μου αρέσει*. «Te extraño» es *Μου λείπεις*: el que falta es el sujeto.",
@@ -303,7 +303,7 @@ WEEK = {
         cz(1, "Completá con el aoristo de λείπω.", "Μας ___ πολύ όταν ήσουν στην Κρήτη.", "έλειψες", note="«Te extrañamos» = «nos faltaste»: el sujeto es vos, *έλειψες*. El aoristo de *λείπω* es *έλειψα*."),
         cz(1, "Completá con el aoristo.", "Χθες ___ με τον αδερφό μου για τα λεφτά.", "τσακώθηκα", note="Aoristo de un verbo en -μαι: *τσακώνομαι → τσακώθηκα*. Y *με* como en castellano: «pelearse con»."),
         cz(1, "Completá con el aoristo.", "Ο Πέτρος ___ τη γυναίκα του από την πρώτη μέρα.", "ερωτεύτηκε", note="*ερωτεύομαι → ερωτεύτηκα, ερωτεύτηκε*. Y fijate: *τη γυναίκα του* va en acusativo, sin preposición, aunque el castellano diga «se enamoró de»."),
-        tr(1, "Confío en vos.", "Σε εμπιστεύομαι.", ["Εσένα σε εμπιστεύομαι.", "Εμπιστεύομαι εσένα.", "Εμπιστεύομαι σε σένα.", "Εμπιστεύομαι σε εσένα."], "*εμπιστεύομαι* va con acusativo: «confío en vos» es *σε εμπιστεύομαι*, sin preposición."),
+        tr(1, "Confío en vos.", "Σε εμπιστεύομαι.", ["Έχω εμπιστοσύνη σε σένα.", "Σου έχω εμπιστοσύνη.", "Εσένα σε εμπιστεύομαι.", "Εμπιστεύομαι εσένα.", "Εμπιστεύομαι σε σένα.", "Εμπιστεύομαι σε εσένα."], "*εμπιστεύομαι* va con acusativo: «confío en vos» es *σε εμπιστεύομαι*, sin preposición."),
         tr(1, "Extraño a mi mamá.", "Μου λείπει η μητέρα μου.", ["Μου λείπει η μαμά μου.", "Η μητέρα μου μου λείπει.", "Η μαμά μου μου λείπει."], "En griego la mamá es la que falta: sujeto en nominativo, *η μητέρα μου*, y a vos te falta: *μου λείπει*."),
         tr(1, "A mí no me gusta pelear.", "Εμένα δεν μου αρέσει να τσακώνομαι.", ["Εμένα δεν μου αρέσει να μαλώνω.", "Δεν μου αρέσει να τσακώνομαι.", "Δεν μου αρέσει να μαλώνω."], "«A mí me gusta» = *εμένα μου αρέσει*; con *δεν* en el medio: *Εμένα δεν μου αρέσει*. «Pelear» después de *αρέσει* va con *να*: *να τσακώνομαι* (en general, presente)."),
         ty(1, "Resaltá «a mí» con la forma fuerte adelante.", "Μου αρέσει η μουσική.", "Εμένα μου αρέσει η μουσική.", ["Εμένα μου αρέσει η μουσική"], note="La forma fuerte va adelante y el débil se queda: *Εμένα μου αρέσει*, como «A mí me gusta»."),
@@ -321,7 +321,7 @@ WEEK = {
         cz(2, REC, "Μετά τον καβγά δεν μιλούσαν ο ένας ___ άλλο.", "στον", ["με τον"], note="*μιλάω σε κάποιον* (o *με κάποιον*): *ο ένας στον άλλο*. El primero queda en nominativo."),
         cz(2, REC, "Οι δύο αδερφές βοηθάνε η μία ___ άλλη.", "την", note="*βοηθάω* va con acusativo y son dos mujeres: *η μία την άλλη*."),
         cz(2, REC, "Ο Γιώργος και ο Κώστας ζηλεύουν ___ τον άλλο.", "ο ένας", note="El primero va en nominativo: *ο ένας*. No *τον ένα*: es parte del sujeto, como «uno» en «uno envidia al otro»."),
-        tr(2, "¡Cuidate!", "Πρόσεχε τον εαυτό σου!", ["Να προσέχεις τον εαυτό σου!", "Πρόσεχε τον εαυτό σου.", "Να προσέχεις τον εαυτό σου.", "Πρόσεξε τον εαυτό σου!", "Πρόσεξε τον εαυτό σου."], "«Cuidarse» es *προσέχω τον εαυτό μου*: con *ο εαυτός* y el posesivo de la persona, *σου*. Como es un consejo para siempre, lo más común es el imperativo presente, *πρόσεχε*, o *να προσέχεις*."),
+        tr(2, "¡Cuidate! (con εαυτός)", "Πρόσεχε τον εαυτό σου!", ["Να προσέχεις τον εαυτό σου!", "Πρόσεχε τον εαυτό σου.", "Να προσέχεις τον εαυτό σου.", "Πρόσεξε τον εαυτό σου!", "Πρόσεξε τον εαυτό σου."], "«Cuidarse» es *προσέχω τον εαυτό μου*: con *ο εαυτός* y el posesivo de la persona, *σου*. Como es un consejo para siempre, lo más común es el imperativo presente, *πρόσεχε*, o *να προσέχεις*."),
         tr(2, "Nos ayudamos uno al otro.", "Βοηθάμε ο ένας τον άλλο.", ["Βοηθάμε ο ένας τον άλλον.", "Βοηθούμε ο ένας τον άλλο.", "Βοηθούμε ο ένας τον άλλον.", "Βοηθάμε η μία την άλλη.", "Βοηθούμε η μία την άλλη."], "«Nos ayudamos» no lleva *μας*: el verbo va en plural (*βοηθάμε*) y después *ο ένας τον άλλο*."),
         ty(2, "Decilo con «uno al otro».", "Ο Νίκος αγαπάει τη Μαρία και η Μαρία αγαπάει τον Νίκο.", "Ο Νίκος και η Μαρία αγαπάνε ο ένας τον άλλο.", ["Ο Νίκος και η Μαρία αγαπούν ο ένας τον άλλο.", "Ο Νίκος και η Μαρία αγαπάνε ο ένας τον άλλον.", "Ο Νίκος και η Μαρία αγαπούν ο ένας τον άλλον.", "Ο Νίκος και η Μαρία αγαπιούνται."], "Los dos juntos son el sujeto, el verbo va en plural y después *ο ένας τον άλλο*: masculino, porque hay un hombre y una mujer."),
         fx(2, "Η Μαρία αγαπάει την εαυτή της.", "την εαυτή", "τον εαυτό", "genero", "*ο εαυτός* es masculino siempre, también para una mujer: *τον εαυτό της*. El femenino lo da el posesivo *της*."),
@@ -347,6 +347,8 @@ WEEK = {
 Η αυτοκρατορία κράτησε πάνω από χίλια χρόνια, μέχρι το 1453. Ήταν ορθόδοξη, μιλούσε ελληνικά και λεγόταν ρωμαϊκή. Γι' αυτό οι Έλληνες ονόμαζαν για αιώνες τον εαυτό τους «Ρωμιούς».
 """,
             "gloss": {
+                "ομάδων": "de los equipos",
+                "μελετούν": "estudian",
                 "ονόμασαν": "llamaron, pusieron de nombre (de ονομάζω)",
                 "ονόμαζαν": "llamaban (de ονομάζω)",
                 "απλώς": "simplemente",

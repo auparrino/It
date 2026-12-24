@@ -57,7 +57,7 @@ WEEK = {
                 "tip": "La prueba es traducir: ¿«leía» o «leí»? El imperfecto sale del presente (*διαβάζ-ω* → *διάβαζ-α*); el aoristo, del tema de *θα* (*θα διαβάσ-ω* → *διάβασ-α*). A veces la diferencia es una sola letra: ζ o σ, φ o ψ.",
                 "more": [
                     "«Estaba leyendo» también es el imperfecto: *διάβαζα*. El griego no arma el pasado con «estar» + gerundio.",
-                    "Unos pocos verbos tienen una sola forma para los dos pasados: *περίμενα* (esperaba y esperé), *έκανα* (hacía e hice). Y otros tienen un solo pasado: *ήμουν* (era, estaba, fui), *είχα* (tenía, tuve), *ήξερα* (sabía, supe), *ήθελα* (quería, quise).",
+                    "Unos pocos verbos tienen una sola forma para los dos pasados: *περίμενα* (esperaba y esperé), *έκανα* (hacía e hice). Y otros tienen un solo pasado: *ήμουν* (era, estaba, fui), *είχα* (tenía, tuve), *ήξερα* (sabía, supe), *ήθελα* (quería, quise). Si «supe» es «me enteré», va *έμαθα*: *Το έμαθα χθες*.",
                 ],
                 "q": [
                     q("¿Cuál es «leí» (una vez, y terminé)?", "διάβασα", ["διάβασα", "διάβαζα", "διαβάζω"],
@@ -310,7 +310,7 @@ WEEK = {
         cz(1, FONDO, "Κοιμόμουν όταν ___ το ξυπνητήρι. (χτυπάω)", "χτύπησε", note="El despertador corta el sueño: aoristo, *χτύπησε* («sonó»)."),
         cz(1, FONDO, "Όταν έφτασα στο σπίτι, η Άννα ___ ήδη. (κοιμάμαι)", "κοιμόταν", ["κοιμότανε"], "Cuando llegué, ella ya estaba durmiendo: es el fondo, *κοιμόταν* («dormía»)."),
         tr(1, "Leía cuando sonó el teléfono.", "Διάβαζα όταν χτύπησε το τηλέφωνο.", ["Όταν χτύπησε το τηλέφωνο, διάβαζα.", "Εγώ διάβαζα όταν χτύπησε το τηλέφωνο.", "Διάβαζα όταν το τηλέφωνο χτύπησε.", "Διάβαζα, όταν χτύπησε το τηλέφωνο."], "El fondo en imperfecto (*διάβαζα*) y el hecho en aoristo (*χτύπησε*): como «leía» y «sonó»."),
-        tr(1, "Mientras comíamos, vino Eleni.", "Ενώ τρώγαμε, ήρθε η Ελένη.", ["Καθώς τρώγαμε, ήρθε η Ελένη.", "Ενώ τρώγαμε, η Ελένη ήρθε.", "Καθώς τρώγαμε, η Ελένη ήρθε.", "Ενώ εμείς τρώγαμε, ήρθε η Ελένη.", "Η Ελένη ήρθε ενώ τρώγαμε.", "Η Ελένη ήρθε καθώς τρώγαμε.", "Ήρθε η Ελένη ενώ τρώγαμε."], "*ενώ* (o *καθώς*) + imperfecto, *τρώγαμε*; lo que pasó, en aoristo, *ήρθε*. Y el nombre con su artículo: *η Ελένη*."),
+        tr(1, "Mientras comíamos, vino Eleni.", "Ενώ τρώγαμε, ήρθε η Ελένη.", ["Την ώρα που τρώγαμε, ήρθε η Ελένη.", "Καθώς τρώγαμε, ήρθε η Ελένη.", "Ενώ τρώγαμε, η Ελένη ήρθε.", "Καθώς τρώγαμε, η Ελένη ήρθε.", "Ενώ εμείς τρώγαμε, ήρθε η Ελένη.", "Η Ελένη ήρθε ενώ τρώγαμε.", "Η Ελένη ήρθε καθώς τρώγαμε.", "Ήρθε η Ελένη ενώ τρώγαμε."], "*ενώ* (o *καθώς*) + imperfecto, *τρώγαμε*; lo que pasó, en aoristo, *ήρθε*. Y el nombre con su artículo: *η Ελένη*."),
         tr(1, "Me caí en la calle y rompí mis anteojos.", "Έπεσα στον δρόμο και έσπασα τα γυαλιά μου.", ["Έπεσα στον δρόμο κι έσπασα τα γυαλιά μου.", "Εγώ έπεσα στον δρόμο και έσπασα τα γυαλιά μου."], "Dos hechos seguidos, dos aoristos: *έπεσα* y *έσπασα*. «Caerse» no lleva «se» en griego."),
         ty(1, "Uní las dos oraciones con *όταν*: la primera es el fondo.", "Έβλεπα μια ταινία. Ήρθε ο Νίκος.", "Έβλεπα μια ταινία όταν ήρθε ο Νίκος.", ["Έβλεπα μια ταινία, όταν ήρθε ο Νίκος.", "Όταν ήρθε ο Νίκος, έβλεπα μια ταινία.", "Έβλεπα μια ταινία όταν ο Νίκος ήρθε.", "Όταν ήρθε ο Νίκος έβλεπα μια ταινία."], "*όταν* + aoristo trae el hecho que corta: «estaba viendo una película cuando vino Nikos»."),
         fx(1, "Ενώ περπάτησα στην παραλία, βρήκα ένα πορτοφόλι.", "περπάτησα", "περπατούσα", "aspecto", "Después de *ενώ* («mientras») va el imperfecto: *περπατούσα*. El hallazgo sí es aoristo: *βρήκα*."),
@@ -351,6 +351,7 @@ WEEK = {
                 "Ένα βράδυ ήπιε το κώνειο και πέθανε ανάμεσα στους φίλους του. Από τότε οι φιλόσοφοι ρωτούν: μπορεί η πλειοψηφία να κάνει λάθος;"
             ),
             "gloss": {
+                "νέους": "jóvenes",
                 "εβδομήντα": "setenta", "πολλά": "muchos", "θύμωναν": "se enojaban",
                 "πίστευε": "creía", "χαλούσε": "echaba a perder, corrompía", "πεντακόσιοι": "quinientos",
                 "απλοί": "simples, comunes", "ζήτησε": "pidió", "πολλοί": "muchos", "ψήφισαν": "votaron",

@@ -218,7 +218,7 @@
         ["Venías de pagar la luz en el banco y lo encontraste sentado en la plaza, leyendo.", "a"],
         ["La policía quiere saber si estuvo adentro del banco. Vos pasabas en colectivo y sos testigo de que sí.", "b"]
       ],
-      why: "El gerundio (*βγαίνοντας*) es siempre del que habla en el verbo: yo lo vi, yo salía. Si salía el otro, *να βγαίνει*." },
+      why: "El gerundio (*βγαίνοντας*) es siempre del mismo que hace el otro verbo: yo lo vi, yo salía. Si salía el otro, *να βγαίνει*." },
 
     { id: "se-20", week: 33, tema: "me dijo lo que ve o lo que tengo que hacer",
       a: "Μου είπε ότι τρώω λίγο.", b: "Μου είπε να τρώω λίγο.",

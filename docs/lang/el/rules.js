@@ -179,6 +179,23 @@
   // What is left after the common stem when the difference is an ending:
   // without accents and with σ for ς (grade.norm has already changed it).
   var ENDING = /^(|σ|ν|ω|ει|εισ|α|ασ|εσ|ε|η|ησ|ο|οσ|ου|οι|ων|ουσ|ουμε|ετε|ουν|ουνε|ειτε|αω|αει|αμε|ατε|ανε|αν|ι|ια|ιου|ιων|εισα|ομαι|εσαι|εται|ομαστε|εστε|ονται|ουμαι|εισαι|ειται|ουνται)$/;
+  /* Una vez o seguido (semanas 11, 21 y 22): γράφω / γράψω, έμενα / έμεινα,
+     μιλούσα / μίλησα.  Cambiar un tema por el otro dice otra cosa: es
+     gramática y no un dedo que se fue, aunque sea una sola letra.  Llegan sin
+     acentos y con σ por ς. */
+  var FIN = "(ω|εισ|ει|ουμε|ετε|τε|ουνε?|α|εσ|ε|αμε|ατε|ανε?)";
+  var TEMAS = { "ζ σ": 1, "ζ ξ": 1, "φ ψ": 1, "β ψ": 1, "π ψ": 1, "πτ ψ": 1, "υ ψ": 1, "χ ξ": 1, "γ ξ": 1, "κ ξ": 1, "χν ξ": 1, "ν σ": 1 };
+  var RAROS = [["μεν", "μειν"], ["φευγ", "φυγ"], ["παιρν", "παρ"], ["στελν", "στειλ"], ["φερν", "φερ"], ["μαθαιν", "μαθ"], ["πεθαιν", "πεθαν"]];
+  var A_UNO = new RegExp("^(.{2,})[ηαε]σ" + FIN + "$"), A_SEG = /^(.{2,}?)(αω|ασ|αει|α|αμε|ατε|ανε?|ουνε?|ω|ουσα|ουσεσ|ουσε|ουσαμε|ουσατε|ουσανε?)$/;
+  function otroTema(a, b) {
+    var i = 0, j = 0, m, n;
+    while (i < a.length && i < b.length && a[i] === b[i]) i++;
+    while (j < a.length - i && j < b.length - i && a[a.length - 1 - j] === b[b.length - 1 - j]) j++;
+    var x = a.slice(i, a.length - j), y = b.slice(i, b.length - j);
+    if (i >= 2 && (TEMAS[x + " " + y] || TEMAS[y + " " + x]) && new RegExp("^" + FIN + "$").test(a.slice(a.length - j))) return true;
+    if (RAROS.some(function (r) { return a.replace(r[0], r[1]) === b && a !== b || b.replace(r[0], r[1]) === a && a !== b; })) return true;
+    return [[a, b], [b, a]].some(function (p) { m = A_UNO.exec(p[0]); n = A_SEG.exec(p[1]); return !!m && !!n && m[1] === n[1]; });
+  }
   function sola(w) { return sigma(w).replace(/^[«»"'(]+|[«»"'(),.;:!·…]+$/g, ""); }
   function sigma(w) { return String(w).replace(/ς/g, "σ"); }
   // no accents, and the two spellings of a word as one (αδελφός / αδερφός,
@@ -342,7 +359,7 @@
        falta es «casi»; uno en otra sílaba es otra palabra (strictMarks).
        Las mayúsculas no cuentan.  Poner o sacar la -ς o la -ν del final, o
        cambiar la terminación, es gramática (el caso), nunca un error de
-       tipeo (typoIsGrammar).  La sigma final (ς) y la otra (σ) son la misma
+       tipeo; tampoco pasar de un tema al otro (typoIsGrammar).  La sigma final (ς) y la otra (σ) son la misma
        letra, y el signo de pregunta griego (;) vale como «?». */
     grade: {
       strictMarks: true, graveIsGrammar: false, hyphen: false,
@@ -352,6 +369,7 @@
         if (CLOSED[given] || CLOSED[want]) return true;
         given = llana(given); want = llana(want);
         if (given === want) return false;                            // only the accent
+        if (otroTema(given, want)) return true;                      // θα γράφω / θα γράψω
         // the case is the last letter: άντρας / άντρα, χυμός / χυμό, τον / το
         if (/^[σν]$/.test(given.slice(want.length)) && given.indexOf(want) === 0) return true;
         if (/^[σν]$/.test(want.slice(given.length)) && want.indexOf(given) === 0) return true;

@@ -194,6 +194,7 @@ WEEK = {
                     ["Θα περπατήσουμε *μέχρι* την πλατεία.", "Vamos a caminar hasta la plaza."],
                 ],
                 "warn": "«Antes de comer» no se puede armar con un infinitivo, porque no hay: hay que decir quién. *Πριν φάω* (antes de comer yo), *πριν φάμε* (antes de comer nosotros). Y no mezcles: *πριν από* va con sustantivo (*πριν από το μάθημα*); con verbo, *πριν* solo o *πριν να*.",
+                "more": ["«Sin» + verbo también lleva *να*: *Έφυγε χωρίς να πει τίποτα* (se fue sin decir nada)."],
                 "tip": "*μέχρι* sirve para el lugar, la hora y el día: *μέχρι το σπίτι*, *μέχρι τις πέντε*, *μέχρι την Παρασκευή*. Para avisar que llegás justo: *Περίμενέ με, έρχομαι σε πέντε λεπτά!* (esperame, llego en cinco minutos).",
                 "q": [
                     q("«Antes de irte» es…", "πριν φύγεις", ["πριν φύγεις", "πριν από φύγεις", "πριν έφυγες"]),
@@ -288,7 +289,7 @@ WEEK = {
         cz(0, FUT, "Τον Ιανουάριο ___ στο γυμναστήριο τρεις φορές την εβδομάδα. (πάω, εμείς)", "θα πηγαίνουμε", note="Tres veces por semana, todo el mes: se repite. *πάω* usa su forma larga, *θα πηγαίνουμε*."),
         cz(0, FUT, "Αύριο το πρωί ___ στις έξι: έχω πτήση. (σηκώνομαι, εγώ)", "θα σηκωθώ", note="Una mañana, por un vuelo: *θα σηκωθώ*, con el tema que viste en la semana 19 (*σηκώθηκα* → *να σηκωθώ*)."),
         cz(0, FUT, "Κάθε Κυριακή ___ στη μητέρα μου. (τηλεφωνώ, εγώ)", "θα τηλεφωνώ", note="*κάθε Κυριακή*: todos los domingos. *θα* + el presente, *θα τηλεφωνώ*."),
-        tr(0, "De ahora en más voy a caminar todos los días.", "Στο εξής θα περπατάω κάθε μέρα.", ["Στο εξής θα περπατώ κάθε μέρα.", "Στο εξής κάθε μέρα θα περπατάω.", "Θα περπατάω κάθε μέρα στο εξής.", "Στο εξής εγώ θα περπατάω κάθε μέρα.", "Στο εξής κάθε μέρα θα περπατώ.", "Θα περπατώ κάθε μέρα στο εξής."], "«Todos los días» pide el presente detrás de *θα*: *θα περπατάω*. Con *θα περπατήσω* dirías una sola caminata."),
+        tr(0, "De ahora en más voy a caminar todos los días.", "Στο εξής θα περπατάω κάθε μέρα.", ["Από εδώ και πέρα θα περπατάω κάθε μέρα.", "Από δω και πέρα θα περπατάω κάθε μέρα.", "Από τώρα και στο εξής θα περπατάω κάθε μέρα.", "Στο εξής θα περπατώ κάθε μέρα.", "Στο εξής κάθε μέρα θα περπατάω.", "Θα περπατάω κάθε μέρα στο εξής.", "Στο εξής εγώ θα περπατάω κάθε μέρα.", "Στο εξής κάθε μέρα θα περπατώ.", "Θα περπατώ κάθε μέρα στο εξής."], "«Todos los días» pide el presente detrás de *θα*: *θα περπατάω*. Con *θα περπατήσω* dirías una sola caminata."),
         tr(0, "Mañana voy a caminar hasta el puerto.", "Αύριο θα περπατήσω μέχρι το λιμάνι.", ["Θα περπατήσω μέχρι το λιμάνι αύριο.", "Αύριο εγώ θα περπατήσω μέχρι το λιμάνι.", "Αύριο θα περπατήσω ως το λιμάνι.", "Θα περπατήσω αύριο μέχρι το λιμάνι."], "Una caminata, mañana, con principio y fin: *θα περπατήσω*. Y *μέχρι* va directo con el lugar: *μέχρι το λιμάνι*, sin *σε*."),
         tr(0, "Te voy a escribir todas las semanas. (a un amigo)", "Θα σου γράφω κάθε εβδομάδα.", ["Κάθε εβδομάδα θα σου γράφω.", "Εγώ θα σου γράφω κάθε εβδομάδα."], "«Todas las semanas»: *θα γράφω*, con φ. Y *σου* delante del verbo, como en la semana 16."),
         ty(0, "Cambiá «αύριο» por «κάθε μέρα» y acomodá el verbo.", "Αύριο θα διαβάσω ελληνικά.", "Κάθε μέρα θα διαβάζω ελληνικά.", ["Θα διαβάζω ελληνικά κάθε μέρα.", "Κάθε μέρα θα διαβάζω τα ελληνικά.", "Κάθε μέρα εγώ θα διαβάζω ελληνικά."], "Con *κάθε μέρα* el verbo vuelve al tema del presente: *θα διαβάσω* → *θα διαβάζω*. La ζ es la del presente; la σ, la de una vez."),
@@ -350,6 +351,7 @@ WEEK = {
                 "Μετά τον όρκο οι νέοι ήταν στρατιώτες για δύο χρόνια. Όταν τελείωναν, ζούσαν πια με τους άλλους πολίτες."
             ),
             "gloss": {
+                "γινόταν": "se hacía, llegaba a ser",
                 "αιώνα": "siglo",
                 "ιερό": "santuario",
                 "γραμμένος": "escrito",

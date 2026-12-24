@@ -351,7 +351,7 @@ WEEK = {
         cz(1, "Completá: «a la noche».", "Το ___ διαβάζω ένα βιβλίο.", "βράδυ", note="*το βράδυ*, sin preposición: «a la noche». Termina en *υ*."),
         tr(1, "Hoy es lunes.", "Σήμερα είναι Δευτέρα.", ["Είναι Δευτέρα σήμερα.", "Σήμερα έχουμε Δευτέρα."], note="Para decir qué día es, sin artículo y con mayúscula: *Δευτέρα*."),
         tr(1, "La clase es a las seis y media.", "Το μάθημα είναι στις έξι και μισή.", ["Στις έξι και μισή είναι το μάθημα.", "Το μάθημα είναι στις εξίμισι."], note="*στις* + la hora, y después los minutos: *στις έξι και μισή*."),
-        tr(1, "El sábado vamos a la playa.", "Το Σάββατο πάμε στην παραλία.", ["Το Σάββατο πάμε στην παραλία.", "Πάμε στην παραλία το Σάββατο.", "Το Σάββατο εμείς πάμε στην παραλία."], "El día, sin preposición: *το Σάββατο*."),
+        tr(1, "El sábado vamos a la playa.", "Το Σάββατο πάμε στην παραλία.", ["Το Σάββατο θα πάμε στην παραλία.", "Θα πάμε στην παραλία το Σάββατο.", "Το Σάββατο πάμε στην παραλία.", "Πάμε στην παραλία το Σάββατο.", "Το Σάββατο εμείς πάμε στην παραλία."], "El día, sin preposición: *το Σάββατο*."),
         tr(1, "¿Cuándo tenés clase?", "Πότε έχεις μάθημα;", ["Πότε έχεις μάθημα;", "Πότε έχεις μάθημα εσύ;", "Εσύ πότε έχεις μάθημα;"], "*Πότε* (¿cuándo?), con el acento en la primera."),
         ty(1, "Contestá en griego: el martes a las cuatro.", "Πότε έχεις ραντεβού; (el martes a las cuatro)", "Την Τρίτη στις τέσσερις.", ["Την Τρίτη στις τέσσερις.", "Έχω ραντεβού την Τρίτη στις τέσσερις.", "Την Τρίτη, στις τέσσερις."], "El día en acusativo (*την Τρίτη*) y la hora en femenino (*στις τέσσερις*)."),
         fx(1, "Έχω μάθημα στις μία.", "στις", "στη", "articulo", "La una es singular: *στη μία*.", ["Έχω μάθημα στην μία.", "Έχω μάθημα στη μια."]),
@@ -376,6 +376,6 @@ WEEK = {
         cz(2, "Completá con στον, στην o στο.", "Το φαρμακείο είναι δίπλα ___ τράπεζα.", "στην", note="Repaso de la semana 6: *δίπλα* va con *σε*, y *η τράπεζα* es femenino: *στην τράπεζα*."),
         ch(2, "Elegí la forma de πάω.", "Η Άννα και ο Πέτρος ___ στο αεροδρόμιο με το ταξί.", "πάνε", ["πάνε", "πάει", "πάμε"], "Repaso de la semana 6: son dos, «ellos»: *πάνε*."),
         tr(2, "Quiero un jugo, por favor.", "Θέλω έναν χυμό, παρακαλώ.", var("Θέλω έναν χυμό, παρακαλώ.", "Εγώ θέλω έναν χυμό, παρακαλώ."), "Repaso de la semana 5: lo que querés va en acusativo: *έναν χυμό*."),
-        fx(2, "Πίνω ένας καφές το πρωί.", "ένας καφές", "έναν καφέ", "caso", "Repaso de la semana 5: lo que tomás va en acusativo: *έναν καφέ*, con la *ν* porque sigue una *κ*."),
+        fx(2, "Πίνω ένας καφές το πρωί.", "ένας καφές", "έναν καφέ", "caso", "Repaso de la semana 5: lo que tomás va en acusativo: *έναν καφέ*, y el masculino lleva siempre su *ν*."),
     ],
 }

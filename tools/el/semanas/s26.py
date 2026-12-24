@@ -198,7 +198,7 @@ WEEK = {
             },
             {
                 "h": "Θα γράφω ή θα γράψω;: una vez o seguido",
-                "r": "Después de *θα* y de *να* el griego te hace elegir algo que el castellano no marca. Con el **tema del aoristo**, lo que se hace una vez: *αύριο θα σου γράψω*. Con el **tema del presente**, lo que se repite o dura: *θα σου γράφω κάθε μέρα*. Y cuando el futuro está en una subordinada de tiempo (*όταν, μόλις, αφού, πριν, μέχρι να*), el verbo va en subjuntivo y sin *θα*: *όταν φτάσω, θα σου τηλεφωνήσω*.",
+                "r": "Después de *θα* y de *να* el griego te hace elegir algo que el castellano no marca. Con el **tema del aoristo**, lo que se hace una vez: *αύριο θα σου γράψω*. Con el **tema del presente**, lo que se repite o dura: *θα σου γράφω κάθε μέρα*. Y cuando el futuro está en una subordinada de tiempo (*όταν, μόλις, αφού, πριν, μέχρι να*), el verbo va en subjuntivo (la forma de *να*, pero sin *να*) y sin *θα*: *όταν φτάσω, θα σου τηλεφωνήσω*.",
                 "table": {"head": ["", "Una vez", "Seguido, todos los días"], "rows": [
                     ["γράφω", "θα γράψω", "θα γράφω"],
                     ["τρώω", "θα φάω", "θα τρώω"],
@@ -213,11 +213,11 @@ WEEK = {
                     ["*Μόλις δεις* τη θέα, θα καταλάβεις.", "Apenas veas la vista, vas a entender."],
                     ["Πρέπει *να γυμνάζομαι* τακτικά.", "Tengo que hacer ejercicio regularmente."],
                 ],
-                "warn": "En la subordinada, el castellano dice «cuando llegue» y no «cuando llegaré»: el griego hace lo mismo, *όταν φτάσω*. Poner *θα* después de *όταν* es el error típico del que piensa en el futuro de la principal.",
+                "warn": "En la subordinada, el castellano dice «cuando llegue» y no «cuando llegaré»: el griego hace lo mismo, *όταν φτάσω*. *Όταν θα φτάσω* se oye, pero lo común, y lo que usás acá, es sin *θα*. Lo que no va nunca es *όταν να φτάσω*.",
                 "tip": "Si en la oración podés agregar «todos los días» o «siempre» sin que suene raro, va el tema del presente. Si podés agregar «mañana a las ocho», va el del aoristo.",
                 "q": [
                     q("«Te voy a escribir todos los días» es *κάθε μέρα…*", "θα σου γράφω", ["θα σου γράφω", "θα σου γράψω", "σου έγραψα"]),
-                    q("*Όταν ___, θα σου τηλεφωνήσω.* (llegar, yo)", "φτάσω", ["φτάσω", "θα φτάσω", "έφτασα"]),
+                    q("*Όταν ___, θα σου τηλεφωνήσω.* (llegar, yo)", "φτάσω", ["φτάσω", "να φτάσω", "έφτασα"]),
                     q("*Αύριο θα σηκωθώ νωρίς* habla de…", "una sola vez", ["una sola vez", "una costumbre", "algo que ya pasó"]),
                 ],
             },
@@ -330,8 +330,8 @@ WEEK = {
         cz(0, "Completá con el genitivo plural, con su artículo.", "Τα ονόματα ___ είναι δύσκολα. (τα νησιά)", "των νησιών", note="Repaso de la semana 15: *το νησί* → *των νησιών*; en plural, *των* y *-ων* en los tres géneros; acá, con el acento al final: *-ών*."),
         cz(0, "Completá con los dos pronombres: «me lo».", "Το βιβλίο; ___ έδωσε ο Κώστας.", "Μου το", ["μου το"], "Repaso de la semana 16: primero el indirecto y después el directo, como en castellano: *μου το έδωσε*, «me lo dio»."),
         tr(0, "Le mandé un mensaje a Katerina.", "Έστειλα ένα μήνυμα στην Κατερίνα.", ["Έστειλα στην Κατερίνα ένα μήνυμα.", "Εγώ έστειλα ένα μήνυμα στην Κατερίνα.", "Έστειλα μήνυμα στην Κατερίνα.", "Στην Κατερίνα έστειλα ένα μήνυμα."], "Repaso de la semana 16: *στέλνω* → *έστειλα*, y «a Katerina» es *σε* + acusativo, *στην Κατερίνα*. El «le» del castellano no hace falta."),
-        tr(0, "Ya no lo tengo. (el mapa, *ο χάρτης*)", "Δεν τον έχω πια.", ["Πια δεν τον έχω.", "Εγώ δεν τον έχω πια."], "Repaso de la semana 14: *ο χάρτης* → *τον*, y el pronombre queda entre *δεν* y el verbo: *δεν τον έχω*. «Ya no» es *δεν… πια*, de la semana 20."),
-        tr(0, "Dame el mapa, por favor. (a un amigo)", "Δώσε μου τον χάρτη, παρακαλώ.", ["Δώσε μου τον χάρτη, σε παρακαλώ.", "Παρακαλώ, δώσε μου τον χάρτη.", "Σε παρακαλώ, δώσε μου τον χάρτη."], "Repaso de la semana 17: *δίνω* → *δώσε*, con el pronombre detrás: *δώσε μου*. Y *τον χάρτη*, en acusativo."),
+        tr(0, "Ya no lo tengo. (el mapa, *ο χάρτης*)", "Δεν τον έχω πια.", ["Δεν τον έχω πλέον.", "Πια δεν τον έχω.", "Εγώ δεν τον έχω πια."], "Repaso de la semana 14: *ο χάρτης* → *τον*, y el pronombre queda entre *δεν* y el verbo: *δεν τον έχω*. «Ya no» es *δεν… πια*, de la semana 20."),
+        tr(0, "Dame el mapa, por favor. (a un amigo)", "Δώσε μου τον χάρτη, παρακαλώ.", ["Δώσ' μου τον χάρτη, παρακαλώ.", "Δώσ' μου τον χάρτη, σε παρακαλώ.", "Δώσε μου τον χάρτη, σε παρακαλώ.", "Παρακαλώ, δώσε μου τον χάρτη.", "Σε παρακαλώ, δώσε μου τον χάρτη."], "Repaso de la semana 17: *δίνω* → *δώσε*, con el pronombre detrás: *δώσε μου*. Y *τον χάρτη*, en acusativo."),
         fx(0, "Αυτό είναι το σπίτι από τη Μαρία.", "από τη Μαρία", "της Μαρίας", "caso", "Repaso de la semana 15: el «de» de la posesión no es *από*: es el genitivo, *της Μαρίας*."),
         di(0, "Πάρε το ημερολόγιο και έλα μαζί μου.", note="Repaso de la semana 17: dos imperativos irregulares, *πάρε* y *έλα*. *ημερολόγιο* lleva η al principio y el acento en -λό-."),
         # parte 1 — los pasados: aoristos nuevos, imperfecto, imperfecto contra aoristo (18-35)
@@ -365,7 +365,7 @@ WEEK = {
         cz(2, "Completá con *που*, *ότι* o *να*.", "Θέλω ___ δω το ηλιοβασίλεμα από την ακτή.", "να", note="Repaso de la semana 24: lo que se quiere va con *να*: *θέλω να δω*. Como «quiero ver», pero el griego no tiene infinitivo."),
         tr(2, "Paros es más chica que Naxos.", "Η Πάρος είναι πιο μικρή από τη Νάξο.", ["Η Πάρος είναι μικρότερη από τη Νάξο."], "Repaso de la semana 23: *πιο μικρή* o *μικρότερη*, y el «que» es *από* + acusativo: *από τη Νάξο*. Las islas en -ος son femeninas."),
         tr(2, "Cuando termine, te voy a llamar por teléfono.", "Όταν τελειώσω, θα σου τηλεφωνήσω.", ["Θα σου τηλεφωνήσω όταν τελειώσω.", "Μόλις τελειώσω, θα σου τηλεφωνήσω.", "Όταν τελειώσω, θα σε πάρω τηλέφωνο.", "Όταν τελειώσω, εγώ θα σου τηλεφωνήσω."], "Repaso de la semana 22: *όταν τελειώσω*, sin *θα*; el *θα* va en la principal: *θα σου τηλεφωνήσω*."),
-        tr(2, "Sé que el barco sale a las ocho.", "Ξέρω ότι το πλοίο φεύγει στις οκτώ.", ["Ξέρω πως το πλοίο φεύγει στις οκτώ.", "Ξέρω ότι το πλοίο φεύγει στις οκτώ η ώρα.", "Εγώ ξέρω ότι το πλοίο φεύγει στις οκτώ."], "Repaso de la semana 24: lo que se sabe va con *ότι* (o *πως*): *ξέρω ότι…*"),
+        tr(2, "Sé que el barco sale a las ocho.", "Ξέρω ότι το πλοίο φεύγει στις οκτώ.", ["Ξέρω ότι το καράβι φεύγει στις οκτώ.", "Ξέρω πως το πλοίο φεύγει στις οκτώ.", "Ξέρω ότι το πλοίο φεύγει στις οκτώ η ώρα.", "Εγώ ξέρω ότι το πλοίο φεύγει στις οκτώ."], "Repaso de la semana 24: lo que se sabe va con *ότι* (o *πως*): *ξέρω ότι…*"),
         ty(2, "Pasá a una costumbre: cambiá *αύριο* por *κάθε μέρα* y el verbo al tema del presente.", "Αύριο θα γράψω στη Μαρία.", "Κάθε μέρα θα γράφω στη Μαρία.", ["Θα γράφω στη Μαρία κάθε μέρα.", "Θα γράφω κάθε μέρα στη Μαρία."], "Repaso de la semana 22: una vez, *θα γράψω*; todos los días, *θα γράφω*. El castellano dice «voy a escribir» en los dos casos."),
         fx(2, "Ο Νίκος είναι πιο ψηλός από ο Πέτρος.", "ο Πέτρος", "τον Πέτρο", "caso", "Repaso de la semana 23: después de *από* va el acusativo: *από τον Πέτρο*."),
         di(2, "Νομίζω ότι η θέα από το βουνό είναι καλύτερη.", note="Repaso de las semanas 23 y 24: *νομίζω ότι* y el comparativo *καλύτερη*, con υ en la segunda sílaba y η al final."),

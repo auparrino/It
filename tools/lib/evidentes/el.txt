@@ -1,0 +1,3 @@
+# Palabras que un rioplatense lee sin ayuda en los casos y las cadenas (tools/lib/test_norma43.py)
+# nombres de personajes y lugares de los casos que la introducción no nombra
+Πέτρος Βέμπερ Θωμάς Ερμής Ερμούπολη
