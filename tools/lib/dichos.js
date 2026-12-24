@@ -61,7 +61,11 @@ function dichos(code) {
     var w = sem[it.id] || it.wk, es = it.type === "translate" && it.dir !== "it-es" ? it.stem : "";
     var acc = [it.answer].concat(it.accept || []).filter(function (a, i, l) { return a && l.indexOf(a) === i; });
     if (it.type === "scopri" || it.dir === "it-es") { if (it.note) dice("ejercicio", it.id, w, it.note); return; }
-    if (it.type === "fixerr") {
+    // «¿Qué oración tiene un error?»: la respuesta es la mala, y las otras están bien
+    if (it.type === "choice" && /tiene un error|tiene el error|está mal|encontrá el error/i.test([it.prompt, it.stem].join(" "))) {
+      mal("ejercicio", it.id, w, it.answer, "(la que tiene el error)", it.note, "encontrá el error");
+      (it.options || []).forEach(function (o) { if (acc.indexOf(o) < 0) bien("ejercicio", it.id, w, o); });
+    } else if (it.type === "fixerr") {
       mal("ejercicio", it.id, w, it.stem, it.answer, it.note);
       acc.forEach(function (a) { if (/\s/.test(a)) bien("ejercicio", it.id, w, a); });
     } else if (/_{2,}/.test(it.stem || "")) {
