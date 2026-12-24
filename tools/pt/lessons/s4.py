@@ -56,6 +56,7 @@ LESSONS = {
   "q": [{"prompt": "En estilo de informe: «Os preços aumentaram.»", "answer": "O aumento dos preços", "options": ["O aumento dos preços", "O aumentar dos preços", "O aumento aos preços"], "why": "El verbo pasa a sustantivo, y lo que aumentó va con *de*: *o aumento dos preços*."}, {"prompt": "En estilo de informe: «O museu fechou.»", "answer": "O fechamento do museu", "options": ["O fechamento do museu", "O fechar do museu", "O fechamento ao museu"], "why": "De *fechar* sale *fechamento*, y lo que cerró va con *de*: *do museu*."}],
   "r": "El informe convierte la oración en un sustantivo con *de*: *os "
        "preços aumentaram → o aumento dos preços*.",
+  "more": ["Con *de* va el que lo hace; el que lo recibe, con *a*: *a crítica do jornal* (el diario critica a alguien), *a crítica ao jornal* (alguien critica al diario)."],
   "ex": [["Os preços aumentaram. → *O aumento dos preços*.", "Los precios subieron. → El aumento de los precios."],
          ["A orla foi reformada. → *A reforma da orla*.", "La costanera fue reformada. → La reforma de la costanera."],
          ["O museu fechou. → *O fechamento do museu*.", "El museo cerró. → El cierre del museo."],
@@ -211,6 +212,7 @@ LESSONS = {
         {"prompt": "«Si pudiera, viajaría.»", "stem": "Se eu ___, viajaria.", "answer": "pudesse", "options": ["pudesse", "pudera", "puder"], "why": "Tras *se* va *-sse*, *pudesse*; *pudera* es «había podido»."}],
   "r": "En español *hablara* es subjuntivo; en portugués *falara* es "
        "**indicativo** y vale «había hablado». El subjuntivo es *falasse*.",
+  "tip": "«Había salido» es *saíra*; «saliera», *saísse*. La *-ss-* es la que marca el subjuntivo.",
   "ex": [["Ele *dissera* a verdade.", "Él había dicho la verdad (no «dijera»)."],
          ["Se eu *tivesse* tempo...", "Si tuviera tiempo... (nunca «se eu tivera»)."],
          ["Ela *chegara* tarde.", "Ella había llegado tarde."],
@@ -222,6 +224,7 @@ LESSONS = {
  {"h": "tinha feito, havia feito, fizera",
   "r": "*tinha feito* (habla), *havia feito* (escritura cuidada) y *fizera* "
        "(literatura) dicen lo mismo: algo anterior a otro pasado.",
+  "warn": "Con participio, *haver* concuerda: *os alunos haviam saído*. Sin participio es «hay» y va en singular: *havia muitos alunos*.",
   "table": {"head": ["Registro", "Forma", "Ejemplo"],
             "rows": [["habla", "tinha + participio", "Eu tinha saído."],
                      ["escrito cuidado", "havia + participio", "Eu havia saído."],
@@ -278,8 +281,8 @@ LESSONS = {
          ["Ninguém *dormira* naquela casa havia anos.", "Nadie había dormido en esa casa desde hacía años (antes)."],
          ["Pombal reconstruiu a Baixa que o terremoto de 1755 *destruíra*.", "Pombal reconstruyó la Baixa que el terremoto de 1755 había destruido."],
          ["Então ela lembrou que *deixara* a porta aberta.", "Entonces recordó que había dejado la puerta abierta."]],
-  "warn": "El rioplatense usa poco el pluscuamperfecto («ya se fue» por «ya "
-          "se había ido»). En el relato escrito en portugués, marcá la "
+  "warn": "Contando algo, a veces decimos «ya se fue» por «ya "
+          "se había ido». En el relato escrito en portugués, marcá la "
           "anterioridad.",
   "tip": "*havia anos* = hacía años: en un relato en pasado, *havia*, no "
          "*há*."},
@@ -313,6 +316,7 @@ LESSONS = {
   "q": [{"prompt": "«Al salir del Maracanã, llovía.»", "stem": "___ do Maracanã, chovia.", "answer": "Ao sair", "options": ["Ao sair", "Em sair", "No sair"], "why": "«Al» + infinitivo es *ao*: *ao sair*."}],
   "r": "*ao* + infinitivo marca el momento, como «al llegar». También "
        "*antes de*, *depois de* y *após* (tras, después de) + infinitivo.",
+  "more": ["Con *ao*, el sujeto es el de la principal: *vi a Bia ao sair do banco*, salía yo. El gerundio se pega a lo que tiene al lado: *vi a Bia saindo do banco*, salía ella."],
   "ex": [["*Ao chegar* ao Galeão, troque dinheiro.", "Al llegar al Galeão, cambiá plata."],
          ["*Ao ver* o Cristo, ficou emocionado.", "Al ver el Cristo, se emocionó."],
          ["*Depois de almoçar*, fomos ao Pão de Açúcar.", "Después de almorzar, fuimos al Pan de Azúcar."],
@@ -449,6 +453,7 @@ LESSONS = {
  {"h": "o senhor, a senhora, Vossa Senhoria",
   "r": "«Usted» es *o senhor / a senhora*, con verbo en 3.ª persona. En "
        "cartas oficiales: *Vossa Senhoria* (V. Sa.), también en 3.ª.",
+  "more": ["El pronombre de *o senhor* es *o* si el verbo va directo (*eu o convido*, *cumprimento-o*) y *lhe* si es «a usted» (*agradeço-lhe a atenção*, *envio-lhe o relatório*). Para *a senhora*: *a* y *lhe*."],
   "ex": [["*O senhor* poderia confirmar o horário?", "¿Usted podría confirmar el horario?"],
          ["Agradeço a *Vossa Senhoria* a atenção.", "Le agradezco a Usted su atención."],
          ["*V. Sa.* receberá *sua* resposta em breve.", "Usted recibirá su respuesta en breve."],
@@ -795,6 +800,7 @@ LESSONS = {
   "q": [{"prompt": "¿Qué hacés si la puerta dice «PUXE»?", "answer": "Tirar hacia mí", "options": ["Tirar hacia mí", "Empujar", "Tocar el timbre"], "why": "*Puxe* es «tire»; la que se empuja dice *empurre*."}],
   "r": "*contestar* es cuestionar, *reparar em* es notar, *latir* es "
        "ladrar, *puxar* es tirar hacia vos y *tirar* es sacar.",
+  "tip": "Se parecen y no son lo mismo: *brincar* es jugar o bromear; *brigar*, pelearse.",
   "table": {"head": ["Portugués", "Significa", "Para lo español, decí"],
             "rows": [["contestar", "cuestionar, impugnar", "responder (contestar)"],
                      ["reparar (em)", "notar, fijarse", "consertar (reparar)"],
@@ -994,15 +1000,15 @@ LESSONS = {
        "Norte, y palabras regionales: *aipim*, *macaxeira*, *mandioca*.",
   "table": {"head": ["Región", "Rasgo", "Ejemplo"],
             "rows": [["Rio de Janeiro", "s final = «sh»; tu con verbo de você", "«feshta»; tu vai?"],
-                     ["Sul (Porto Alegre)", "tu; bah, tchê, guri", "Bah, tchê, tu viste?"],
+                     ["Sul (Porto Alegre)", "tu; bah, tchê, guri", "Bah, tchê, tu viu?"],
                      ["Nordeste", "oxente, arretado, macaxeira", "Oxente, que calor!"],
                      ["Minas Gerais", "uai; trem (= cosa)", "Uai, que trem é esse?"],
                      ["São Paulo", "meu, mano; r «caipira» en el interior", "Meu, que trânsito!"]]},
   "ex": [["No Rio: *Tu vai* pra praia hoje?", "En Río: ¿Vas a la playa hoy?"],
          ["No Rio é *aipim*; no Nordeste, *macaxeira*.", "Mandioca: aipim en Río, macaxeira en el Nordeste."],
          ["Em Minas: *Uai*, cadê o *trem*?", "¿Y? ¿Dónde está la cosa?"]],
-  "warn": "*tu vai* (tu con verbo de *você*) es muy común en el habla del "
-          "Rio, pero la escritura cuidada pide *tu vais* o *você vai*.",
+  "warn": "*tu vai* (tu con verbo de *você*) es muy común en el habla de "
+          "Río, pero la escritura cuidada pide *tu vais* o *você vai*.",
   "tip": "El *chiado* carioca («feshta», «maish») se parece al de Lisboa; "
          "una hipótesis muy difundida, y discutida, lo atribuye a la corte "
          "portuguesa de 1808."},
@@ -1079,7 +1085,7 @@ LESSONS = {
          ["*Não acho que* a solução *seja* simples.", "No creo que la solución sea simple."],
          ["*A meu ver*, o problema é o esgoto.", "A mi ver, el problema son las cloacas."],
          ["*Do meu ponto de vista*, falta fiscalização.", "Desde mi punto de vista, falta control."]],
-  "warn": "«En mi opinión» → *na minha opinião*, con contracción. «Desde mi "
+  "warn": "«En mi opinión» → *na minha opinião* (o *em minha opinião*). «Desde mi "
           "punto de vista» → *do meu ponto de vista*.",
   "tip": "En la redação formal, evitá *eu acho*: usá *acredita-se que*, *é "
          "inegável que*, *nota-se que*."},
@@ -1226,6 +1232,7 @@ LESSONS = {
  {"h": "Atribuir la fuente",
   "r": "*segundo*, *de acordo com*, *conforme* y *para* + fuente: *segundo "
        "o IBGE*, *de acordo com a pesquisa*, *para a autora*.",
+  "more": ["*Segundo o autor* solo dice de quién es la idea. *Como mostra o autor* además la da por cierta: usalo si estás de acuerdo."],
   "ex": [["*Segundo* o IBGE, o Rio tem mais de seis milhões de habitantes.", "Según el IBGE, Río tiene más de seis millones de habitantes."],
          ["*De acordo com* a matéria, o metrô vai ampliar o horário.", "De acuerdo con la nota, el metro va a extender el horario."],
          ["*Conforme* o relatório, a água está própria para banho.", "Según el informe, el agua está apta para bañarse."],
@@ -1441,6 +1448,7 @@ LESSONS = {
   "q": [{"prompt": "«¡Ojalá salga bien!»", "stem": "Tomara que ___!", "answer": "dê certo", "options": ["dê certo", "faça certo", "saia certo"], "why": "«Salir bien» es una frase hecha, *dar certo*, y *tomara que* pide subjuntivo: *dê*."}],
   "r": "Muchas ideas se dicen con verbo + sustantivo fijo: *tomar banho*, "
        "*fazer questão*, *dar certo*, *levar a sério*.",
+  "tip": "*Dar certo* es salir bien, al final (*o plano deu certo*); *estar certo*, ser correcto (*o plano está certo*, y todavía no se hizo).",
   "table": {"head": ["Portugués", "Español"],
             "rows": [["tomar banho", "bañarse, ducharse"],
                      ["tomar café (da manhã)", "desayunar"],
@@ -1462,6 +1470,7 @@ LESSONS = {
   "r": "Ojo con los calcos: *fazer anos* (cumplir años), *tirar foto* "
        "(sacar foto), *fazer falta* (echar de menos) y *é preciso* (hace "
        "falta).",
+  "more": ["Con *dar*: *dar carona* (llevar en auto), *dar um susto*, *dar uma volta*, *dar o que falar*. Con *fazer*: *fazer as malas*, *fazer compras*, *fazer fila*, y *tanto faz* (da lo mismo)."],
   "table": {"head": ["Español", "Portugués", "Calco a evitar"],
             "rows": [["cumplir 30 años", "fazer 30 anos", "cumprir 30 anos"],
                      ["sacar una foto", "tirar uma foto", "sacar uma foto"],

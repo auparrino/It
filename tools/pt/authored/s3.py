@@ -179,8 +179,7 @@ tr(2, "Si querés, vamos a la playa.", "Se você quiser, a gente vai à praia",
         "Se você quiser, nós vamos à praia"])
 tr(2, "Hacé como te parezca mejor.", "Faça como você achar melhor",
    "«Como te parezca» = como você achar: futuro do subjuntivo tras «como» indefinido.",
-   alt=["Faz como você achar melhor", "Faça como achar melhor", "Faz como achar melhor",
-        "Faça como você acha melhor"])
+   alt=["Faz como você achar melhor", "Faça como achar melhor", "Faz como achar melhor"])
 tr(2, "Si llueve mañana, nos quedamos en casa.", "Se chover amanhã, a gente fica em casa",
    "Condición futura: se chover. «Nos quedamos» = a gente fica / ficamos.",
    alt=["Se chover amanhã, ficamos em casa", "Se amanhã chover, a gente fica em casa",
@@ -616,7 +615,7 @@ trv(0, "Si hubiera sabido, habría ido.",
 trv(0, "Si hubieran llegado temprano, habrían visto el Cristo.",
     "Condición: tivessem chegado; consecuencia: teriam visto.",
     ["Se vocês tivessem chegado", "Se tivessem chegado", "Se eles tivessem chegado"], " cedo, ",
-    ["teriam visto", "tinham visto", "vocês teriam visto"], " o Cristo")
+    ["teriam visto", "tinham visto"], " o Cristo")
 trv(0, "Si hubiera aceptado ese trabajo, hoy viviría en Recife.",
     "Hipótesis mixta: tivesse aceitado (pasado) + moraria (presente).",
     ["Se eu tivesse aceitado", "Se tivesse aceitado"], " ", ["esse", "aquele"], " ", ["emprego", "trabalho"],
@@ -628,7 +627,7 @@ trv(1, "Quizás ya haya salido.",
     "talvez + tenha + participio.",
     "Talvez ", ["ela ", "ele ", ""], "já tenha saído")
 trv(1, "Cuando haya terminado, aviso.",
-    "quando + tiver + participio: acción futura ya terminada.",
+    "quando + tiver + participio: acción futura ya terminada. El simple (*quando eu terminar*) también vale.",
     "Quando ", ["eu tiver", "tiver"], " terminado, ", ["aviso", "eu aviso", "te aviso", "eu te aviso", "vou avisar"])
 trv(1, "Para diciembre habré terminado el curso.",
     "Futuro composto: terei terminado (en el habla, vou ter terminado).",
@@ -1063,7 +1062,7 @@ ch(1, "«Far-se-ia a obra em 2030.»",
    prompt="Elegí la equivalencia.")
 cl(2, "Eu ___ (estou + te) esperando no calçadão.", "estou te",
    "En Brasil, en las perífrasis el pronombre va delante del verbo principal, sin guion: estou te esperando.",
-   alt=["tô te", "te estou"], prompt="Completá como en el habla de Brasil.")
+   alt=["tô te"], prompt="Completá como en el habla de Brasil.")
 cl(2, "Não ___ (tinha + lhe) dito nada.", "lhe tinha",
    "Con atractor (não), el pronombre va antes del auxiliar: não lhe tinha dito. En Brasil también não tinha lhe dito.",
    alt=["tinha lhe"], prompt=_CF)
@@ -1089,10 +1088,10 @@ trv(2, "(Habla) Te voy a llamar mañana.",
     ["Vou te ligar", "Eu vou te ligar", "Vou ligar pra você", "Vou ligar para você", "Eu vou ligar pra você"], " amanhã")
 trv(2, "(Habla) Lo vi en la playa.",
     "En el habla: vi ele; en la escritura: vi-o.",
-    ["Vi ele", "Eu vi ele", "Eu o vi", "Vi-o"], " na praia")
+    ["Vi ele", "Eu vi ele", "Eu o vi"], " na praia")
 trv(2, "(Habla) Dame un minuto.",
     "En el habla de Brasil: me dá. Escrito: dê-me.",
-    ["Me dá", "Me dê", "Dá-me", "Dê-me"], " um minuto")
+    ["Me dá", "Me dê"], " um minuto")
 
 fx(0, "Me disseram que o museu fecha às cinco.", "Me disseram", "Disseram-me",
    "Disseram-me que o museu fecha às cinco.", "colocacao",
@@ -1246,8 +1245,8 @@ trv(2, "Es carioca, o sea, ama la playa.",
     ["Ela é carioca", "Ele é carioca", "É carioca"], ", ", ["ou seja", "isto é", "quer dizer"], ", ",
     ["ama", "adora"], " ", ["praia", "a praia"])
 trv(2, "Aunque llueve mucho, falta agua.",
-    "embora / mesmo que / ainda que + subjuntivo; apesar de + infinitivo.",
-    ["Embora chova", "Mesmo que chova", "Ainda que chova", "Apesar de chover"], " muito, falta água")
+    "Es un hecho: *embora* (o *ainda que*) + subjuntivo, o *apesar de* + infinitivo. *Mesmo que* es para lo que puede pasar o no.",
+    ["Embora chova", "Ainda que chova", "Apesar de chover"], " muito, falta água")
 
 fx(0, "O filme era longo, mais valeu a pena.", "mais", "mas",
    "O filme era longo, mas valeu a pena.", "ortografia",
@@ -1319,9 +1318,9 @@ ch(0, "Assistimos ___ jogo no Maracanã.", ["ao", "o", "no"], "ao",
    "En la norma culta, assistir (ver) pide «a»: assistir ao jogo. En el habla se oye assistir o jogo.",
    prompt="Elegí la forma de la norma culta.")
 ch(0, "Os motoristas devem obedecer ___ sinais de trânsito.", ["aos", "os", "nos"], "aos",
-   "obedecer a: obedecer aos sinais.")
+   "obedecer a: obedecer aos sinais. Al hablar se oye sin la «a».", prompt="Elegí la forma de la norma culta.")
 ch(0, "Prefiro samba ___ funk.", ["a", "do que", "que"], "a",
-   "preferir X a Y: prefiro samba a funk. «Do que» es del habla; la norma pide *a*.")
+   "preferir X a Y: prefiro samba a funk. «Do que» es del habla; la norma pide *a*.", prompt="Elegí la forma de la norma culta.")
 ch(0, "A Bia namora ___ Rafa há dois anos.", ["o", "com o", "ao"], "o",
    "namorar alguém, sin preposición en la norma: namora o Rafa (o = artículo). Al hablar, «namorar com» es muy común.",
    prompt="Elegí la forma de la norma culta.")
@@ -1339,13 +1338,13 @@ ch(1, "Chegamos ___ Rio de madrugada.", ["ao", "no", "em o"], "ao",
 ch(1, "Moro ___ Botafogo, perto do metrô.", ["em", "a", "no"], "em",
    "morar em. Botafogo, Copacabana e Ipanema van sin artículo: em Botafogo.")
 ch(2, "«Ainda Estou Aqui», o filme ___ assisti ontem, ganhou o Oscar.", ["a que", "que", "ao que"], "a que",
-   "La preposición del verbo (assistir a) va delante del relativo: o filme a que assisti. La película de Walter Salles, sobre la dictadura, ganó el Oscar a mejor película internacional en 2025.")
+   "La preposición del verbo (assistir a) va delante del relativo: o filme a que assisti. La película de Walter Salles, sobre la dictadura, ganó el Oscar a mejor película internacional en 2025.", prompt="Elegí la forma de la norma culta.")
 ch(2, "Eu ___ o novo síndico.", ["simpatizei com", "me simpatizei com", "simpatizei a"], "simpatizei com",
    "simpatizar com, sin pronombre reflexivo: simpatizei com ele.")
 
 _CP = "Completá con la preposición (contraída con el artículo si hace falta)."
 cl(0, "Assisti ___ uma palestra sobre Paulo Freire.", "a",
-   "assistir a (presenciar). Ante «uma» no hay contracción obligatoria.", prompt=_CP)
+   "assistir a (presenciar). Ante «uma» no hay contracción: *a uma palestra*.", prompt=_CP)
 cl(0, "Assistimos ___ desfile das escolas de samba na Sapucaí.", "ao",
    "*Assistir* con el sentido de «ver un espectáculo» pide *a*: *assistir ao desfile*. Sin preposición (*assistir o paciente*) es «asistir, atender».", prompt=_CP)
 cl(0, "Os filhos devem obedecer ___ pais?", "aos",
@@ -1374,7 +1373,7 @@ cl(2, "A cidade ___ que moro é pequena.", "em",
 
 trv(0, "Prefiero la playa a la montaña.",
     "preferir X a Y, sin «más» ni «que».",
-    "Prefiro ", ["praia a montanha", "a praia à montanha", "a praia a montanha"])
+    "Prefiro ", ["praia a montanha", "a praia à montanha"])
 trv(0, "Bia está de novia con Rafa.",
     "namorar alguém: sin «com».",
     ["A Bia ", "Bia "], ["namora ", "está namorando "], ["o Rafa", "Rafa"])
@@ -1829,7 +1828,7 @@ trv(1, "(Habla) No hay problema.",
 trv(2, "(Habla) Lo vi en la playa ayer.",
     "En el habla: vi ele. En la escritura: vi-o.",
     ["Vi ele na praia ontem", "Eu vi ele na praia ontem", "Vi ele ontem na praia", "Eu vi ele ontem na praia",
-     "Eu o vi na praia ontem", "Vi-o na praia ontem"])
+     "Eu o vi na praia ontem"])
 trv(2, "(Formal) Estoy en camino.",
     "Registro formal: forma plena.",
     ["Estou a caminho", "Já estou a caminho", "Estou chegando"])

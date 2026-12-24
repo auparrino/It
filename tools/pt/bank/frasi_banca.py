@@ -150,7 +150,7 @@ _ROWS = [
      "Limão → limões. Heladera = geladeira."),
     (3, "El mensaje es de Bia.", "A mensagem é da Bia.",
      "genero contracciones", ("é", "ser"),
-     "Las palabras en -agem son femeninas: a mensagem, a viagem."),
+     "Casi todas las palabras en -agem son femeninas: a mensagem, a viagem."),
     (3, "La sal está en la mesa.", "O sal está na mesa.",
      "genero contracciones", ("está", "estar"),
      "Sal es masculino en portugués: o sal."),

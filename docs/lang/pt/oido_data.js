@@ -30,7 +30,7 @@
       "*Caro*, con un golpecito de lengua; *carro*, con la rr brasileña, casi una j suave."),
     P("oi-08", 4, "São os pais da Bia.", "São os pães da Bia.", "Son los padres de Bia.", "Son los panes de Bia.", "pais / pães",
       "*Pães* sale por la nariz de punta a punta; *pais*, solo por la boca, como «país» en una sílaba."),
-    P("oi-09", 4, "Olha esse queijo!", "Olha esse queixo!", "¡Mirá ese queso!", "¡Mirá ese mentón!", "queijo / queixo",
+    P("oi-09", 8, "Olha esse queijo!", "Olha esse queixo!", "¡Mirá ese queso!", "¡Mirá ese mentón!", "queijo / queixo",
       "*Queijo* zumba en el medio; *queixo* es sorda, «sh»."),
     P("oi-10", 5, "Vovó mora aqui.", "Vovô mora aqui.", "La abuela vive acá.", "El abuelo vive acá.", "vovó / vovô",
       "La última o: abierta para la abuela (*vovó*), cerrada para el abuelo (*vovô*)."),

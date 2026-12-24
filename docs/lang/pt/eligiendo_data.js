@@ -284,7 +284,7 @@
     "w-35": [
       ["referiu-se *ao* brasileiro", "o", "*Referir-se* pide *a*: *a* + *o brasileiro* = *ao*."],
       ["age *pelo* coração", "para o", "Lo que lo mueve va con *por*: *pelo coração*, *pela regra*. *Para o* sería la meta."],
-      ["prefere a intimidade *à* distância", "do que a", "*Preferir* una cosa *a* otra: *a* + *a distância* = *à*. Nunca *do que*."],
+      ["prefere a intimidade *à* distância", "do que a", "*Preferir* una cosa *a* otra: *a* + *a distância* = *à*. *Do que* es del habla."],
       ["o chefe que ajuda *os* amigos", "aos", "*Ajudar alguém* va sin *a*, también con personas: *ajuda os amigos*."],
       ["a Sofía assistiu *a uma* palestra", "uma", "*Assistir* con el sentido de ver pide *a*, en la norma: *assistiu a uma palestra*."],
       ["namorou *a* ideia de escrever", "com a", "*Namorar* va directo, sin *com*: *namorou a ideia*."],
