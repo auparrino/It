@@ -932,8 +932,8 @@ LESSONS = {
  {"h": "¿NE o CI? La preposición decide",
   "q": [{"prompt": "Elegí la que va", "stem": "Parli del viaggio? — Sì, ___ parlo volentieri.", "answer": "ne", "options": ["ne", "ci", "si"], "why": "Se habla *di* algo: *ne*. Con *a*, *in*, *su* o *con* iría *ci*."},
         {"prompt": "¿Cuál está bien? «Voy ahí mañana.»", "answer": "Ci vado domani.", "options": ["Ci vado domani.", "Ne vado domani.", "Lo vado domani."], "why": "«Ahí» es un lugar: *ci*. *Andare* no lleva objeto, así que *lo* no va."}],
-  "r": "Mirá la preposición que pide el verbo: **di** o **da** llevan *ne*; "
-       "**a**, **in**, **su** o **con** llevan *ci*.",
+  "r": "Mirá la preposición que pide el verbo: **di** lleva *ne*, y **da** también cuando es «de ahí» (*uscirne*); "
+       "**a**, **in**, **su** o **con** llevan *ci*. *Passare da* (pasar por, o por lo de alguien) lleva *ci*: *ci passo*.",
   "table": {"head": ["Preposición", "Clítico", "Ejemplo"],
             "rows": [["di + cosa / cantidad", "ne", "ne parlo, ne ho due"],
                      ["da + lugar (más acotado)", "ne", "uscirne, andarsene"],
@@ -1105,7 +1105,7 @@ LESSONS = {
          ["Sono *stanca di* aspettare.", "Estoy cansada de esperar."],
          ["Siamo *pronti a* partire.", "Estamos listos para salir."],
          ["Sono *interessato a* questo corso.", "Me interesa este curso."]],
-  "warn": "Tres calcos: «contento con» → *contento di* (*del risultato*); «interesado en» → *interessato a*; «cansado de esperar» → *stanco di aspettare*, nunca «da».",
+  "warn": "Tres calcos: «contento con» → *contento di* (*del risultato*); «interesado en» → *interessato a*; «listo para salir» → *pronto a uscire*. En cambio «cansado de esperar» va igual: *stanco di aspettare*.",
   "q": [{"prompt": "«Estoy contento con el resultado.»", "stem": "Sono contento ___ risultato.", "answer": "del", "options": ["del", "con il", "al"], "why": "*Contento* pide *di*, no «con»: *di* + *il* = *del*."},
         {"prompt": "«¿Estás listo para salir?»", "stem": "Sei pronto ___ partire?", "answer": "a", "options": ["a", "di", "da"], "why": "*Pronto* pide *a*: *pronto a partire*. «Para» es calco."}]},
 ]},

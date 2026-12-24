@@ -34,6 +34,11 @@
     "a-la-vez": function () { return '<rect class="tr" x="14" y="18" width="62" height="13" rx="6"/><rect class="lm" x="14" y="42" width="62" height="13" rx="6"/><path class="leg" d="M14 10v52M76 10v52"/>'; },
     "ya-termino": function () { return linea() + '<rect class="tr" x="12" y="40" width="34" height="12" rx="6"/><path class="mv" d="M50 32v28"/>' + tilde(54, 22); },
     "todavia": function () { return linea(48) + '<rect class="tr" x="12" y="40" width="36" height="12" rx="6"/><path class="mv pun" d="M52 46H84"/>' + fl(74, 46, 90, 46); },
+    "subir": function () { return '<path class="lm" d="M8 66V54h18V42h18V30h18V18h26v48z"/>' + g(66, 17).replace('class="tr"', 'class="tr"') + '<path class="mv" d="M10 40L38 14"/><path class="head" d="M46 7l-3 13-9-9z"/>'; },
+    "bajar": function () { return '<path class="lm" d="M8 66V54h18V42h18V30h18V18h26v48z"/>' + '<path class="mv" d="M48 10L20 36"/><path class="head" d="M12 44l3-13 9 9z"/>'; },
+    "tarda": function () { return g(22, 62) + '<circle class="lm" cx="62" cy="36" r="24"/><path class="tr" d="M62 36V12a24 24 0 0 1 22 34z"/><path class="mv" d="M62 36V18M62 36l16 8"/>'; },
+    "falta": function () { return g(20, 60, "otro") + '<path class="mv pun" d="M62 60v-3a9 9 0 0 1 18 0v3zM71 26a7 7 0 1 0 .1 0"/>' + '<path class="tie" d="M34 44H54"/>'; },
+    "feo": function () { return '<circle class="lm" cx="48" cy="36" r="26"/><path class="mv" d="M36 26l6 4M60 26l-6 4M38 50q10-9 20 0"/>'; },
     /* ----------------------------------- quién hace, quién recibe */
     "el-que-hace": function () { return g(20, 58) + fl(36, 44, 60, 44) + caja(66, 34); },
     "lo-que-recibe": function () { return g(20, 58, "otro") + fl(36, 44, 60, 44) + caja(64, 33, "tr"); },

@@ -42,7 +42,7 @@
     if (!c) return "";
     var l = c.letra && root.Vinetas ? root.Vinetas.letra(c.letra) : "";
     var dentro = (c.g ? grupos(c) : "") + (c.clave ? '<div class="cl-t' + (l ? " con" : "") + '">' + l + "<p>🔑 " + mk(c.clave) + "</p></div>" : "");
-    return plegada ? '<details class="cl plegada"><summary>🔑 La clave</summary>' + dentro + "</details>" : '<div class="cl">' + (c.pide ? '<p class="cl-q">' + mk(c.pide) + "</p>" : "") + dentro + "</div>";
+    return plegada ? '<details class="cl plegada"><summary>🔑 La clave</summary>' + dentro + "</details>" : '<div class="cl">' + (c.pide ? '<p class="cl-q">' + mk(c.pide) + "</p>" : "") + (c.pide || c.g ? dentro : dentro.replace('class="cl-t', 'class="cl-t sola')) + "</div>";
   }
 
   /* In the correction: what was put and what goes, each with its picture.  In a duel, by its
@@ -55,7 +55,10 @@
     var m = /^duel:([^:]+):(\d+)$/.exec((it && it.id) || ""), c = m && DUELO[m[1]], d = m && root.Duelli ? root.Duelli.byId(m[1]) : null, x = d && d.items[+m[2]];
     if (!m) { var e = entre(it, given); return e ? e.par : ""; }
     if (!c || !x || !c.g || c.g.length !== 2 || it.cue) return "";
-    var k = x.k ? 1 : 0; return par(c, 1 - k, k, String(given || x.b), x.a);
+    var k = x.k ? 1 : 0;
+    // both options of the same side (*ci vuole* / *ci vogliono*): it is not this question what was missed
+    if (formas(c.g[k]).indexOf(String(given || x.b).toLowerCase().trim()) >= 0) return "";
+    return par(c, 1 - k, k, String(given || x.b), x.a);
   }
   function formas(x) { return String(x[0]).toLowerCase().split(/\s*[,/]\s*/); }
   function entre(it, given) {

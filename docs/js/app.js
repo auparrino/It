@@ -2542,7 +2542,24 @@
 
   /* *palabra* marca una forma de la lengua, **texto** una regla clave. */
   function mk(text) {
-    return esc(text)
+    var t = esc(text), out = "", ab = [], TAG = { i: ['<i class="it">', "</i>"], b: ["<b>", "</b>"] };
+    if (t.indexOf("*") < 0) return t;
+    // a letter in bold inside a word in italics, at any place: «***g**eht*», «*ami**ch**e*»
+    var pon = function (k) { ab.push(k); out += TAG[k][0]; }, saca = function (k) {
+      for (var q = ab.length - 1, re = []; ab[q] !== k; q--) re.push(ab[q]);
+      re.concat(k).forEach(function (y) { out += TAG[y][1]; ab.pop(); });
+      re.reverse().forEach(pon);
+    }, da = function (k) { if (ab.indexOf(k) >= 0) saca(k); else pon(k); };
+    t.split(/(\*+)/).forEach(function (x, n) {
+      if (!(n % 2)) { out += x; return; }
+      var m = x.length, dos = ab.length === 2;
+      if (m === 1) da("i"); else if (m === 2) da("b");
+      else if (m === 3) { if (dos) { saca("b"); saca("i"); } else if (!ab.length) { pon("i"); pon("b"); } else { var k = ab[0]; saca(k); pon(k === "i" ? "b" : "i"); } }
+      else if (m === 4 && dos) { saca("b"); saca("i"); pon("i"); } else out += x;
+    });
+    if (!ab.length) return out;
+    // one left alone («5 * 3»): as before
+    return t
       .replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "<b>$1</b>")       // an italic may sit inside
       .replace(/\*([^*]+)\*/g, '<i class="it">$1</i>');
   }

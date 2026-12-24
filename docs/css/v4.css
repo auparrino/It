@@ -437,3 +437,4 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .cl.plegada { padding: 0 14px; } .cl.plegada summary { cursor: pointer; padding: 11px 0; font-weight: 700; } .cl.plegada[open] { padding-bottom: 12px; }
 .enr-m table { table-layout: auto; } .enr-m td, .enr-m th { width: auto; } .enr-m td b { font-size: .92rem; letter-spacing: -.01em; } .enr-m th .vin { width: 44px; }
 .enr-m thead { display: block; } .enr-m tr { padding: 7px 8px; }
+.cl-t.sola { margin-top: 0; padding-top: 0; border-top: 0; }

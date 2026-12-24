@@ -445,7 +445,7 @@
       { s: "Penso che tu ___ ragione.", a: "abbia", b: "avessi", cue: "Penso", why: "Principal en presente: congiuntivo presente.", k: 0 },
       { s: "Spero che ___ anche tu alla festa.", a: "venga", b: "venissi", cue: "Spero", why: "Principal en presente: venga.", k: 0 },
       { s: "Voglio che i bambini ___ presto.", a: "dormano", b: "dormissero", cue: "Voglio", why: "Principal en presente: dormano.", k: 0 },
-      { s: "Credo che ieri Luca ___ troppo.", a: "abbia lavorato", b: "lavori", cue: "ieri", no: ["Credo"], why: "Principal en presente y un hecho de ayer: congiuntivo passato.", k: 0 },
+      { s: "Credo che ieri Luca ___ troppo.", a: "abbia lavorato", b: "avesse lavorato", cue: "ieri", no: ["Credo"], why: "Principal en presente y un hecho de ayer: congiuntivo passato.", k: 0 },
       { s: "È strano che nessuno ___ niente.", a: "dica", b: "dicesse", cue: "È strano", why: "Principal en presente: dica.", k: 0 },
       { s: "Ho paura che il treno ___ in ritardo.", a: "sia", b: "fosse", cue: "Ho paura", why: "Principal en presente: sia.", k: 0 },
       { s: "Mi sembra che Anna ___ stanca.", a: "sia", b: "fosse", cue: "Mi sembra", why: "Principal en presente: sia.", k: 0 },

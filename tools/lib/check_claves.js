@@ -38,7 +38,8 @@ pack.ALL.forEach(function (l) {
     // each side in its order: the form of the side is one of the forms named
     var k0 = d.items.filter(function (i) { return !i.k; })[0], k1 = d.items.filter(function (i) { return i.k; })[0];
     ok(k0 && k1, l + ": el duelo " + d.id + " tiene un lado solo");
-    var it = x.Duelli.item ? x.Duelli.item(d, d.items.indexOf(k0)) : null; if (it) ok(/class="no"/.test(C.pares(it, k0.b)) && /class="si"/.test(C.pares(it, k0.b)), l + ": el duelo " + d.id + " no arma su par");
+    var arma = d.items.filter(function (i) { var h = C.pares(x.Duelli.item(d, d.items.indexOf(i)), i.b); return /class="no"/.test(h) && /class="si"/.test(h); }).length;
+    ok(arma >= d.items.length / 2, l + ": el duelo " + d.id + " arma su par en " + arma + " de " + d.items.length);
   });
   var faltan = co.weeks.filter(function (w) { return !w.boss && w.lesson && w.lesson.blocks.length && !sem[w.week]; }).map(function (w) { return w.week; });
   ok(!faltan.length, l + ": semanas sin ninguna clave: " + faltan.join(", "));
