@@ -302,7 +302,7 @@ WEEK = {
         cz(0, "Completá con el resultado: θα + tema.", "Αν δεν έρθεις, η Μαρία ___ πολύ. (στενοχωριέμαι)", "θα στενοχωρηθεί", ["θα στεναχωρηθεί"],
            note="El resultado de algo que puede pasar va con *θα* + tema. *στενοχωριέμαι* → *στενοχωρήθηκα* → *θα στενοχωρηθεί*."),
         cz(0, "Completá con la palabra que dice «si no».", "Πρέπει να πληρώσεις το δάνειο, ___ θα έχεις πρόβλημα με την τράπεζα.", "αλλιώς",
-           note="*αλλιώς*: «si no», «de otro modo». Reemplaza a *αν δεν το πληρώσεις*."),
+           ["διαφορετικά", "ειδάλλως"], note="*αλλιώς*: «si no», «de otro modo». Reemplaza a *αν δεν το πληρώσεις*."),
         tr(0, "Si querés, vení con nosotros.", "Αν θέλεις, έλα μαζί μας.",
            ["Αν θέλεις, έλα με εμάς.", "Έλα με εμάς, αν θέλεις.", "Έλα μαζί μας, αν θέλεις.", "Αν θες, έλα μαζί μας.", "Έλα μαζί μας, αν θες.", "Αν θέλεις, έλα μαζί μας!"],
            "Condición real en presente, como en castellano: *αν θέλεις*. Y *έλα*, el imperativo irregular de *έρχομαι*."),

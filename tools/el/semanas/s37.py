@@ -15,7 +15,7 @@ WEEK = {
     "fare": "Hablar de lo que sentís (el enojo, los celos, la vergüenza, la soledad), pelearte y amigarte, decir que extrañás a alguien, resaltar de quién hablás, y leer la historia de Bizancio: Constantinopla, Justiniano y Santa Sofía.",
     "tema": "El orden marcado: el objeto adelante con su pronombre (το βιβλίο το διάβασα, τη Μαρία την ξέρω), el objeto repetido atrás (τον είδα τον Πέτρο), los pronombres fuertes (εμένα, εσένα, αυτόν, για μένα, εμένα μου αρέσει), μου λείπεις, los verbos de las emociones (θυμώνω με, ερωτεύομαι, εμπιστεύομαι), ο εαυτός μου, ο ένας τον άλλο; Bizancio, una pelea y una disculpa",
     "keys": [
-        "Si el objeto definido va adelante, se repite con el pronombre débil, como en castellano: *Τη Μαρία την ξέρω. Το βιβλίο το διάβασα.*",
+        "Si el objeto definido va adelante como tema, se repite con el pronombre débil, como en castellano: *Τη Μαρία την ξέρω. Το βιβλίο το διάβασα.*",
         "El objeto directo va sin preposición (*Τη Μαρία την ξέρω*); el indirecto lleva *σε* y se repite con el genitivo: *Στη Μαρία της είπα την αλήθεια.*",
         "Los pronombres fuertes son *εμένα, εσένα, αυτόν, αυτήν, αυτό, εμάς, εσάς, αυτούς*: se dicen solos, resaltan y van después de preposición (*για μένα, με σένα*).",
         "«A mí me gusta» es *Εμένα μου αρέσει*. «Te extraño» es *Μου λείπεις*: el que falta es el sujeto.",
@@ -347,6 +347,8 @@ WEEK = {
 Η αυτοκρατορία κράτησε πάνω από χίλια χρόνια, μέχρι το 1453. Ήταν ορθόδοξη, μιλούσε ελληνικά και λεγόταν ρωμαϊκή. Γι' αυτό οι Έλληνες ονόμαζαν για αιώνες τον εαυτό τους «Ρωμιούς».
 """,
             "gloss": {
+                "ομάδων": "de los equipos",
+                "μελετούν": "estudian",
                 "ονόμασαν": "llamaron, pusieron de nombre (de ονομάζω)",
                 "ονόμαζαν": "llamaban (de ονομάζω)",
                 "απλώς": "simplemente",

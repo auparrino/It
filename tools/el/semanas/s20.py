@@ -306,7 +306,7 @@ WEEK = {
         ch(2, "Elegí.", "Στο λιμάνι δούλευαν δέκα ___. (ο ψαράς)", "ψαράδες", ["ψαράδες", "ψαράς", "ψαρά"], "Los oficios en *-άς* hacen el plural en *-άδες*: *οι ψαράδες*."),
         ch(2, "Fue una sola vez: ¿qué pasado va?", "Πέρσι ___ μία φορά στην Κρήτη. (πάω, εγώ)", "πήγα", ["πήγα", "πήγαινα", "πάω"], "Una vez y terminó: aoristo, *πήγα*, «fui». *πήγαινα* («iba») es para lo que se repetía."),
         cz(2, "Completá con «cuando».", "___ ήμουν παιδί, είχα έναν σκύλο.", "Όταν", note="«Cuando» sin pregunta es *όταν*. *πότε;* es para preguntar."),
-        cz(2, "Completá: «ya no».", "Δεν μένω ___ στην Αθήνα.", "πια", note="*δεν … πια*: ya no. *πια* va después del verbo."),
+        cz(2, "Completá: «ya no».", "Δεν μένω ___ στην Αθήνα.", "πια", ["πλέον"], note="*δεν … πια*: ya no. *πια* va después del verbo."),
         cz(2, "Completá con el plural.", "Θέλουμε δύο ___, παρακαλώ. (ο καφές)", "καφέδες", note="*ο καφές* → *οι καφέδες*; el acusativo plural es igual: *δύο καφέδες*."),
         cz(2, "Completá con el plural.", "Οι ___ της γειτονιάς είχαν φρέσκα φρούτα. (ο μανάβης)", "μανάβηδες", note="*ο μανάβης* → *οι μανάβηδες*: la η se queda y se suma *-δες*."),
         cz(2, "Completá con el plural.", "Η γιαγιά έκανε ωραίους ___. (ο κεφτές)", "κεφτέδες", note="*ο κεφτές* → *οι κεφτέδες*; en acusativo, *ωραίους κεφτέδες*: el adjetivo cambia, el sustantivo no."),

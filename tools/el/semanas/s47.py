@@ -378,7 +378,7 @@ WEEK = {
         cz(1, "Completá: «Llamame en cualquier momento».", "Πάρε με τηλέφωνο ___.", "οποτεδήποτε",
            note="«En cualquier momento» es *οποτεδήποτε* (de *όποτε*): un solo acento, en -δή-."),
         cz(1, "Completá: «Sea quien sea, no abras la puerta».", "___ κι αν είναι, μην ανοίξεις την πόρτα.", "Όποιος",
-           note="«Sea quien sea» es *όποιος κι αν είναι*: el griego no repite el verbo."),
+           ["Όποια"], note="«Sea quien sea» es *όποιος κι αν είναι*: el griego no repite el verbo."),
         cz(1, "Completá: «Por más que lo intento, no lo entiendo».", "___ κι αν προσπαθώ, δεν τον καταλαβαίνω.", "Όσο",
            note="«Por más que» es *όσο κι αν*. El presente (*προσπαθώ*) porque pasa siempre, como en castellano."),
         cz(1, "Completá: «Vengas o no, nos vamos a las ocho».", "Είτε έρθεις ___ όχι, θα φύγουμε στις οκτώ.", "είτε",

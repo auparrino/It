@@ -376,6 +376,7 @@ WEEK = {
                 "Η ερώτηση δεν έχει ακόμα απάντηση."
             ),
             "gloss": {
+                "νέους": "jóvenes",
                 "π.χ": "a. C. (προ Χριστού: antes de Cristo)",
                 "λιθοξόος": "picapedrero, cantero",
                 "μαία": "partera",

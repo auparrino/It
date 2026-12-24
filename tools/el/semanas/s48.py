@@ -329,7 +329,7 @@ WEEK = {
         cz(1, "Completá con el aoristo de περιγράφω: «Papadiamantis describió su isla».", "Ο Παπαδιαμάντης ___ το νησί του.", "περιέγραψε",
            note="El aumento va después del prefijo: *περι-έ-γραψε*. *περίγραψε* es el imperativo («describí»)."),
         cz(1, "Completá con el aoristo de απαγγέλλω: «Ayer recité un poema».", "Χθες ___ ένα ποίημα.", "απήγγειλα",
-           note="*απαγγέλλω* → *απήγγειλα*: η después del prefijo *απ-*, y una sola λ en el aoristo."),
+           ["απάγγειλα"], note="*απαγγέλλω* → *απήγγειλα*: η después del prefijo *απ-*, y una sola λ en el aoristo."),
         cz(1, "Completá con αφηγούμαι en aoristo: «Nos contó su vida».", "Μας ___ τη ζωή του.", "αφηγήθηκε",
            note="El aoristo de *αφηγούμαι* es *αφηγήθηκα, αφηγήθηκες, αφηγήθηκε*: como el de los verbos en *-μαι* (semana 19)."),
         tr(1, "Los dos poetas escribieron sobre el mar.", "Οι δύο ποιητές έγραψαν για τη θάλασσα.",

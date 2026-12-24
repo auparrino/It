@@ -352,7 +352,7 @@ WEEK = {
         ch(2, "¿Qué significa?", "Θα ήθελα μισό κιλό τυρί.", "Querría medio kilo de queso.", ["Querría medio kilo de queso.", "Compré medio kilo de queso.", "Tengo medio kilo de queso."], "*Θα ήθελα* es la fórmula amable para pedir: «querría»."),
         cz(2, ADJ, "Θέλω ένα ___ μήλο. (πράσινος)", "πράσινο", note="*το μήλο* es neutro: *πράσινο*."),
         cz(2, ADJ, "Αγοράζω τις ___ ελιές. (μαύρος)", "μαύρες", note="Femenino plural en acusativo: *τις μαύρες ελιές*."),
-        cz(2, "Completá la pregunta.", "Πόσο ___ οι πατάτες; – Ένα ευρώ το κιλό.", "κάνουν", ["κάνουνε"], "*οι πατάτες* es plural: *Πόσο κάνουν;*"),
+        cz(2, "Completá la pregunta.", "Πόσο ___ οι πατάτες; – Ένα ευρώ το κιλό.", "κάνουν", ["κοστίζουν", "έχουν", "κάνουνε"], "*οι πατάτες* es plural: *Πόσο κάνουν;*"),
         tr(2, "Quiero un kilo de tomates.", "Θέλω ένα κιλό ντομάτες.", ["Εγώ θέλω ένα κιλό ντομάτες."], "Nada de *από*: *ένα κιλό ντομάτες*."),
         tr(2, "¿Cuánto salen las manzanas?", "Πόσο κάνουν τα μήλα;", ["Πόσο κοστίζουν τα μήλα;", "Πόσο έχουν τα μήλα;", "Τα μήλα πόσο κάνουν;"], "Plural: *κάνουν*. *τα μήλα* es neutro."),
         tr(2, "Las aceitunas negras están baratas.", "Οι μαύρες ελιές είναι φτηνές.", ["Οι μαύρες ελιές είναι φθηνές."], "Los dos adjetivos en femenino plural: *μαύρες*, *φτηνές*."),
