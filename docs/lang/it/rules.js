@@ -401,8 +401,6 @@
        away by mere resemblance. */
     // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
     rivals: {
-      // «i bambini → loro», pronoun of the subject: among the others of the subject
-      own: { "d08-001": ["noi", "voi", "lui"] },
       gender: [["o", "a"], ["i", "e"]], me: /(^|[^a-zà-ÿ])(sono|sei|siamo|siete|ero|eri|eravamo|eravate|sarò|sarei|sarai|saresti|saremo|saremmo|sia|fossi|fossimo|essermi|mi sento|ci sentiamo)([^a-zà-ÿ]|$)/,
       endings: ["amente", "mente", "issimo", "issima", "a", "e", "i", "o"],
       infinitive: /(are|ere|ire|rre|arsi|ersi|irsi)$/, nounAfter: /^(un|uno|una|questo|questa|quel|quella|mio|mia|tuo|tua|suo|sua|senza|di|del|della|dello|al|alla|nel|nella|dal|dalla|col|sul|sulla|grande|grandi)$/,
@@ -420,6 +418,8 @@
       // «___ partire alle tre»: nada dice quién
       open: /^[^a-zà-ÿ]*((non|ma|e|poi|oggi|domani|ieri|adesso|stasera|stamattina|sempre|spesso|(dal|nel|dopo|prima|ogni|per|da|a|in|di|con|tra|fra|alle|la)( \S+){1,3}),? )?(non )?_{3,}/i,
       own: {
+        // «i bambini → loro», pronoun of the subject: among the others of the subject
+        "d08-001": ["noi", "voi", "lui"],
         "d16-002": ["vissuto", "vinto", "vide"], "d04-025": ["il ventesimo", "la venti", "nel venti"], "d17-012": ["mi sono preoccupato", "mi preoccupai"],
         // delante o detrás: con opciones, el lugar ya viene resuelto
         "s:r11-01b:b": ["Magari", "Figurati", "Boh"], "rf2-38-07": ["il giorno prima", "quel giorno", "ieri"],
