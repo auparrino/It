@@ -48,6 +48,7 @@ WEEK = {
                 ],
                 "warn": "«¿Cómo se dice?» no es *Πώς λέει;*: eso es «¿cómo dice (él)?». Va *Πώς λέγεται;*, o con el «ellos» de la gente: *Πώς το λένε;*. Y el «se» no se traduce con ningún pronombre: ya está en la terminación *-εται*.",
                 "tip": "*εκλέγω* tiene adentro *λέγω*, «elegir, juntar», la raíz de «léxico» y de «ecléctico», el que elige de acá y de allá.",
+                "more": ["Con una persona de sujeto, dos verbos de plata cambian de lado: *πληρώνω* es pagar y *πληρώνομαι*, que me paguen, cobrar; *δανείζω* es prestar y *δανείζομαι*, que me presten, pedir prestado: *Δανείζομαι λεφτά από έναν φίλο*."],
                 "q": [
                     q("«Se escribe» es…", "γράφεται", ["γράφεται", "γράφει", "γράφετε"],
                       why="«Se escribe» es *-εται*; *γράφετε*, con *ε*, es «ustedes escriben»."),

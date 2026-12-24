@@ -47,6 +47,7 @@ WEEK = {
                 "more": [
                     "Después de *από* los pronombres van en su forma fuerte: *από μένα, από σένα, από αυτόν, από αυτήν, από μας, από σας, από αυτούς*.",
                     "Para decir cuánto más, la cantidad va adelante: *πολύ πιο μεγάλος* (mucho más grande), *λίγο πιο ακριβό* (un poco más caro), *δύο χρόνια πιο νέος* (dos años más joven).",
+                    "Después de *καλύτερα*, el «antes que» es *παρά*, y no cambia nada de lo que sigue: *Καλύτερα αργά παρά ποτέ*, más vale tarde que nunca. No es nuestro «para», que es *για*.",
                 ],
                 "q": [
                     q("¿Cómo se dice el «que» de «más alto que Nikos»?", "από", ["από", "τι", "και"],
