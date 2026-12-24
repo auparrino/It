@@ -608,7 +608,7 @@ cz(W, 2, "Eu ___ às sete todo dia. (acordar)", "acordo", "acordar = despertarse
    prompt="Completá con el presente.")
 cz(W, 2, "A gente ___ às nove da noite. (jantar)", "janta", "«Cenar» es *jantar* (y «almorzar», *almoçar*); son verbos regulares en -ar. Con *a gente* el verbo va en 3.ª persona singular: *a gente janta*.",
    prompt="Completá con el presente.")
-cz(W, 2, "Ela trabalha ___ garçonete. (de / como)", "como", "Trabajar «de» algo: trabalhar como (o de) garçonete.",
+cz(W, 2, "Ela trabalha ___ garçonete.", "como", "Trabajar «de» algo: trabalhar como (o de) garçonete.",
    alt=["de"])
 cz(W, 2, "Ela ___ num banco. (trabalhar)", "trabalha", "trabalhar: ela trabalha.",
    prompt="Completá con el presente.")

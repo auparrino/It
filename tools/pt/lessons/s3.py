@@ -185,6 +185,7 @@ LESSONS = {
          "vagas*."},
 
  {"h": "Nós lleva tilde",
+  "q": [{"prompt": "«Si pudiéramos, nos quedaríamos más.»", "stem": "Se nós ___, ficaríamos mais.", "answer": "pudéssemos", "options": ["pudéssemos", "pudermos", "podíamos"], "why": "Lo imaginado con *nós* lleva *-ssemos* y tilde: *pudéssemos*; *pudermos* diría que es posible."}],
   "r": "La 1.ª plural es esdrújula y lleva tilde en la vocal del tronco: "
        "*falássemos, comêssemos, partíssemos, fôssemos, tivéssemos*.",
   "ex": [["Se *tivéssemos* grana, íamos para Noronha.", "Si tuviéramos plata, íbamos a Noronha."],
@@ -209,6 +210,7 @@ LESSONS = {
           "poderia ir*."},
 
  {"h": "En el habla: imperfeito en la principal",
+  "q": [{"prompt": "«Si se pudiera, iba hoy.» (charla)", "stem": "Se ___, eu ia hoje.", "answer": "desse", "options": ["desse", "dava", "dá"], "why": "Hablando cambia la otra mitad, *eu ia*; detrás de *se* sigue el subjuntivo, *desse*."}],
   "r": "Hablando, el imperfeito reemplaza al futuro do pretérito: *se eu "
        "pudesse, viajava*. Escribiendo, mejor *viajaria*.",
   "ex": [["Se eu tivesse grana, *comprava* um apê em Botafogo.", "Si tuviera plata, me compraba un depto en Botafogo."],
@@ -388,6 +390,9 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Un auxiliar para todo: ter",
+  "q": [{"prompt": "«Si lo hubiera visto, habría avisado.»", "stem": "Se eu ___ visto, teria avisado.", "answer": "tivesse", "options": ["tivesse", "teria", "tiver"], "why": "Tras *se*, lo que no pasó va con *tivesse*; *teria* es la otra mitad, lo que habría pasado."},
+        {"prompt": "«Cuando haya terminado, te llamo.»", "stem": "Quando eu ___ terminado, te ligo.", "answer": "tiver", "options": ["tiver", "tenha", "tivesse"], "why": "*Quando* hacia adelante pide futuro do subjuntivo: *tiver*; *tenha* iría con *espero que*."},
+        {"prompt": "«Para diciembre habré terminado.»", "stem": "Até dezembro eu ___ terminado.", "answer": "terei", "options": ["terei", "teria", "tenho"], "why": "«Habré» es el futuro de *ter*, *terei*; *teria* es «habría», y *tenho terminado*, «vengo terminando»."}],
   "r": "Cada tiempo simple de *ter* + participio da un compuesto. El "
        "participio no cambia: *tenha feito, tivesse feito, tiver feito*.",
   "table": {"head": ["Compuesto", "Ejemplo", "Español", "Se usa para"],
@@ -486,8 +491,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Ele disse que ia",
-  "q": [{"prompt": "«Vou à praia.» → Ele disse que ___ à praia.", "answer": "ia", "options": ["ia", "vai", "foi"]},
-        {"prompt": "«Estou cansada.» → Ela disse que ___ cansada.", "answer": "estava", "options": ["estava", "está", "esteve"]}],
+  "q": [{"prompt": "«Vou à praia.» → Ele disse que naquele dia ___ à praia.", "answer": "ia", "options": ["ia", "vai", "foi"], "why": "Contado después, *vou* retrocede a *ia*; *vai* solo queda si lo dicho todavía vale hoy."},
+        {"prompt": "«Estou cansada.» → Ela disse que naquele dia ___ cansada.", "answer": "estava", "options": ["estava", "está", "esteve"], "why": "Contado después, *estou* retrocede a *estava*; *está* diría que sigue cansada hoy."}],
   "r": "Con el verbo de decir en pasado, lo dicho retrocede un paso: "
        "*«vou» → disse que ia*; *«estou» → disse que estava*.",
   "ex": [["«*Moro* em Niterói.» → Disse que *morava* em Niterói.", "Dijo que vivía en Niterói."],
@@ -714,7 +719,7 @@ LESSONS = {
   "ex": [["*Entregou-lhe* o prêmio.", "Le entregó el premio."],
          ["*Chamo-me* Martín.", "Me llamo Martín (formal)."],
          ["Os leitores *enviaram-nos* cartas.", "Los lectores nos enviaron cartas."],
-         ["Fique quieto e *escute-me*.", "Quedate quieto y escuchame (formal: con *você*, el imperativo toma el subjuntivo)."]],
+         ["Fique quieto e *escute-me*.", "Quedate quieto y escuchame (formal: con «você», el imperativo toma el subjuntivo)."]],
   "warn": "En el habla de Brasil, *me chama*, *me dá* abren la oración "
           "sin problema. En un texto formal, no: *Chame-me*, *Dê-me*, "
           "*Chamo-me*.",
@@ -932,8 +937,8 @@ LESSONS = {
            "entrevistas*."]},
 
  {"h": "Concesión: embora, mesmo que, apesar de",
-  "r": "*embora* y *mesmo que* + subjuntivo; *apesar de* + sustantivo o "
-       "infinitivo. Los tres = «aunque, a pesar de».",
+  "r": "*embora* (un hecho) y *mesmo que* (algo que puede ser o no) + "
+       "subjuntivo; *apesar de* + sustantivo o infinitivo.",
   "ex": [["*Embora* chova muito, falta água.", "Aunque llueve mucho, falta agua."],
          ["*Mesmo que* seja caro, vale a pena.", "Aunque sea caro, vale la pena."],
          ["*Apesar da* crise, o bairro cresceu.", "A pesar de la crisis, el barrio creció."],
@@ -1103,7 +1108,7 @@ LESSONS = {
        "crase: *vou ao mercado → vou à feira*. Si queda *a*, no.",
   "ex": [["Fui *ao* cinema → Fui *à* praia.", "ao con masc. → à con fem."],
          ["Refiro-me *ao* aluno → Refiro-me *à* aluna.", "Me refiero al alumno / a la alumna."],
-         ["Conheço *o* Rafa → Conheço *a* Bia.", "Sin crase: *conhecer* no lleva preposición."]],
+         ["Conheço *o* Rafa → Conheço *a* Bia.", "Sin crase: «conhecer» no lleva preposición."]],
   "tip": "La crase aparece con verbos que piden *a*: *ir, chegar, "
          "voltar, referir-se, obedecer, entregar algo a alguém*."},
 
@@ -1283,6 +1288,7 @@ LESSONS = {
   "tip": "Mismo grupo: *compor, dispor, expor, impor, repor, depor*."},
 
  {"h": "prever, rever: como ver",
+  "q": [{"prompt": "«Nadie previó la tormenta.»", "stem": "Ninguém ___ a tempestade.", "answer": "previu", "options": ["previu", "preveio", "previa"], "why": "*Prever* va como *ver*: *ele viu*, *ele previu*; *preveio* no sale de *ver* sino de *vir*."}],
   "r": "*prevejo, prevê, preveem; previ, previu; preveja; previr*. Ojo: "
        "*preveem* sin circunflejo (Acuerdo de 1990).",
   "ex": [["Os cientistas *preveem* mais calor.", "Los científicos prevén más calor."],

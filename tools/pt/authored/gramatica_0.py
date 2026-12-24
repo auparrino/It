@@ -89,12 +89,12 @@ def ch(w, p, topic, stem, options, answer, note, prompt=CE):
     return _add(w, p, "choice", prompt, stem, answer, note, topic=topic, options=list(options))
 
 
-def fx(w, p, topic, stem, bad, good, cat, note, goodAlt=None):
+def fx(w, p, topic, stem, bad, good, cat, note, goodAlt=None, prompt=None):
     assert stem.count(bad) == 1, (stem, bad)
     extra = dict(bad=bad, good=good, cat=cat)
     if goodAlt:
         extra["goodAlt"] = list(goodAlt)
-    return _add(w, p, "fixerr", FX, stem, stem.replace(bad, good, 1), note,
+    return _add(w, p, "fixerr", prompt or FX, stem, stem.replace(bad, good, 1), note,
                 [stem.replace(bad, g, 1) for g in goodAlt or []], topic=topic, **extra)
 
 
@@ -218,7 +218,7 @@ tr(12, 0, IM, "Dame un minuto.",
    "texto muy formal.", prompt=TRC)
 fx(12, 0, IM, "Passa-me o sal, por favor!", "Passa-me", "Me passa", "pronome",
    "Así se escribe, y así se dice en Portugal. Entre amigos, en Brasil: *me passa o sal*, con el pronombre "
-   "adelante.", goodAlt=["Me passe"])
+   "adelante.", goodAlt=["Me passe"], prompt="En la mesa, entre amigos de Río. " + FX)
 
 ch(24, 2, IM, "(a un amigo) ___ devagar, que eu não entendo nada!", ["Fala", "Falas", "Falar"], "Fala",
    "Con un amigo, el imperativo del habla: *fala devagar!* «Falá» es el voseo porteño, que no existe "

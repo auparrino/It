@@ -395,7 +395,7 @@ fx(W, 0, "Onde é que está você? Tô na porta.", "está você", "você está",
 cl(W, 0, "Cê não veio ___? A festa foi ótima! (¿por qué?, al final)", "por quê",
    "Al final de la pregunta, *por quê*: separado y con circunflejo. Al principio, *por que* "
    "(*por que você não veio?*); en la respuesta, *porque*.", T_CONE)
-cl(W, 0, "Fiquei em casa ___ tava chovendo. (porque)", "porque",
+cl(W, 0, "Fiquei em casa ___ tava chovendo. (la causa, en una palabra)", "porque",
    "La respuesta, la causa, va junta y sin tilde: *porque*. Separado (*por que*) es la "
    "pregunta.", T_CONE)
 

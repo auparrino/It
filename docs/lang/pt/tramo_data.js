@@ -7217,7 +7217,14 @@
       "acolhimento",
       "nivelamento",
       "trancamento",
-      "consentimento"
+      "consentimento",
+      "abordagem",
+      "insuficiência",
+      "ausência",
+      "inexistência",
+      "graduação",
+      "frequência",
+      "residência"
      ]
     }
    },

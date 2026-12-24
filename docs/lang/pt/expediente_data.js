@@ -111,7 +111,7 @@
           frag: "sobem as duas para o sótão",
           why: "*As duas*, sin acento, son ellas dos: dos mujeres. La hora lleva acento grave: *às duas*." }
       ],
-      o: ["Doña Alzira, la dueña", "Otto, el fotógrafo alemán", "Doña Nair y su sobrina Clarice", "Los hermanos Prado, con su radio vieja"], a: 2,
+      o: ["Doña Alzira, con Clarice", "Otto, el fotógrafo alemán", "Doña Nair y su sobrina Clarice", "Los hermanos Prado, con su radio vieja"], a: 2,
       porque: "La radio habla los lunes y los viernes (*segunda*, *sexta*): esas noches Otto está en el casino, y los lunes los Prado todavía cruzan la bahía (*vêm*). Los viernes suben dos mujeres (*as duas*), y en el altillo quedó una valija violeta (*roxa*): Clarice cuenta que así es la de su tía. Y lo demás lo escribió ella sola en la postal: *a gente*, las que cuentan los barcos, son ellas dos.",
       real: "En 1942 había en Río una red de espías alemanes que informaba por radio el movimiento de los barcos; a su jefe, Albrecht Engels, lo detuvieron el 18 de marzo. Ese año los submarinos alemanes hundieron barcos brasileños, y Brasil entró en la guerra en agosto. El Estado Novo ya había prohibido hablar lenguas extranjeras en público. La pensión, sus huéspedes y los papeles son inventados.",
       src: [["Telegrama de la embajada de Estados Unidos en Río, 19 de marzo de 1942 (FRUS)", "https://history.state.gov/historicaldocuments/frus1942v05/d167"],
@@ -185,7 +185,7 @@
       q: "¿Dónde está el reloj?",
       docs: [
         { tipo: "Circular de la administración, lunes 22, seis de la mañana",
-          text: "Aviso aos trabalhadores. O relógio de ponto do portão desapareceu esta noite. No sábado, no refeitório, o operário Raimundo disse na frente de todos que o jogaria no rio. Quem sabe alguma coisa deve falar hoje. Sem relógio, ninguém vai receber as horas.",
+          text: "Aviso aos trabalhadores. O relógio de ponto do portão desapareceu esta noite. No sábado, no refeitório, o operário Raimundo disse na frente de todos que o jogaria no rio. Quem sabe de alguma coisa deve falar hoje. Sem relógio, ninguém vai receber as horas.",
           gloss: { "relógio de ponto": "reloj de fichar", "portão": "portón", "refeitório": "comedor", "operário": "obrero", "alguma": "alguna", "ninguém": "nadie", "receber": "cobrar" },
           q: "¿Qué dijo Raimundo en el comedor?",
           o: ["Que iba a tirar el reloj al río", "Que ya había tirado el reloj al río"], a: 0,
@@ -449,8 +449,8 @@
           frag: "Apelido: Sardinha",
           why: "El papel es de Portugal, y allá *apelido* es el apellido. En Brasil sería el apodo, y el apellido, *sobrenome*." },
         { tipo: "Libro de donaciones de la Real Biblioteca, Río, 1814",
-          text: "Recebeu-se da senhora E. Sardinha, cozinheira, moradora na Rua Direita, um livro de cozinha manuscrito, de formato muito grande. É um livro esquisito: as receitas ocupam oito folhas e as outras estão coladas. Foi posto na última estante, com os que ninguém pede.",
-          gloss: { "moradora": "que vive", "coladas": "pegadas entre sí" },
+          text: "Recebeu-se da senhora E. Sardinha, cozinheira, moradora na Rua Direita, um livro de cozinha manuscrito, com capa de couro. É um livro esquisito: as receitas ocupam oito folhas e as outras estão coladas. Foi posto na última estante, com os que ninguém pede.",
+          gloss: { "moradora": "que vive", "couro": "cuero", "coladas": "pegadas entre sí" },
           q: "¿Qué le pareció el libro al que lo recibió?",
           o: ["Riquísimo, por las recetas", "Raro, por cómo estaba hecho"], a: 1,
           nota: ["El libro de cocina donado es riquísimo", "El libro de cocina donado es raro"],

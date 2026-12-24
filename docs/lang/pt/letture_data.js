@@ -467,7 +467,7 @@
       questions: [
         ["¿Cómo aprendió Machado?", ["solo, casi sin ir a la escuela", "en la universidad", "en Portugal", "con un profesor privado en casa"], "solo, casi sin ir a la escuela"],
         ["¿Quién narra Memórias Póstumas de Brás Cubas?", ["un muerto", "un gusano", "Capitu", "el propio Machado"], "un muerto"],
-        ["¿Qué no sabe nunca el lector de Dom Casmurro?", ["si Capitu lo traicionó de verdad", "quién es Bentinho", "dónde pasa la historia", "cómo termina el matrimonio"], "si Capitu lo traicionó de verdad"]
+        ["¿De qué trabajó antes de ser un escritor conocido?", ["de tipógrafo y corrector", "de maestro en una escuela", "de pintor de paredes, con el padre", "de abogado"], "de tipógrafo y corrector"]
       ],
       hunt: { label: "Tocá las palabras del mundo del libro (romance, leitor, capítulos…)", targets:
         ["romance", "narrado", "dedicatória", "leitor", "capítulos", "cronista", "revisor"] } },
@@ -638,8 +638,7 @@
         ["O que acontece em A Paixão segundo G.H.?", ["uma mulher vê uma barata e entra numa crise sobre o que é existir", "uma empregada vai embora da casa", "uma família foge da guerra", "um escritor conta a vida de Macabéa, uma moça nordestina que vive no Rio"], "uma mulher vê uma barata e entra numa crise sobre o que é existir"],
         ["O que o texto recomenda sobre as citações de Clarice na internet?", ["desconfiar: muitas são falsas", "compartilhá-las", "compartilhá-las: quase todas são dela", "traduzi-las"], "desconfiar: muitas são falsas"]
       ],
-      hunt: { label: "Toque nos verbos no pretérito perfeito da vida de Clarice", targets:
-        ["nasceu", "chegou", "cresceu", "mudou-se", "estudou", "trabalhou", "publicou", "espantou", "morreu", "escreveu"] } },
+      hunt: { label: "Toque nos verbos no pretérito perfeito da vida de Clarice", targets: ["nasceu", "chegou", "cresceu", "mudou-se", "estudou", "trabalhou", "publicou", "espantou", "morreu", "escreveu"], neutral: ["começou"] } },
 
     { id: "c-chico", week: 35, series: "cultura", area: "Política", n: 10, level: "B2", emoji: "🍷",
       title: "Chico Buarque e a censura", grammar: "imperfeito do subjuntivo",
@@ -672,7 +671,7 @@
         ["Que jogo de palavras há em «Cálice»?", ["soa igual a «cale-se»", "é o nome de uma mulher", "significa «vinho» em latim", "é uma palavra inventada"], "soa igual a «cale-se»"],
         ["Quantas músicas ele gravou com o nome inventado?", ["três, até a farsa ser descoberta", "nenhuma: os censores perceberam logo", "só uma, «Cálice»", "um disco inteiro, gravado na Itália"], "três, até a farsa ser descoberta"]
       ],
-      hunt: { label: "Toque nas palavras da censura (censura, censores, proibida, vetar…)", targets: ["censura", "censores", "proibida", "vetar", "recolhido", "silêncio", "censor"] } },
+      hunt: { label: "Toque nas palavras da censura", targets: ["censura", "censores", "proibida", "vetar", "recolhido", "silêncio", "censor"] } },
 
     { id: "c-freire", week: 38, series: "cultura", area: "Educação", n: 11, level: "B2", emoji: "📖",
       title: "Paulo Freire", grammar: "passiva, subjuntivo e citações",
@@ -1459,8 +1458,7 @@
         ["¿Qué viene vendiendo seu Almir?", ["más caldo verde que chopp", "más chopp que caldo verde", "paraguas", "nada"], "más caldo verde que chopp"],
         ["¿Cómo se traduce casi siempre «he estudiado»?", ["estudei", "tenho estudado", "estudava", "tinha estudado"], "estudei"]
       ],
-      hunt: { label: "Tocá los auxiliares (tenho, tem, têm) y sus participios", targets:
-        ["tem", "têm", "tenho", "sido", "chegado", "passado", "trabalhado", "dormido", "reclamado", "colocado", "vendido", "feito", "visto", "cozinhado", "estudado", "falado", "sonhado", "chovido"] } },
+      hunt: { label: "Tocá los auxiliares (tenho, tem, têm) y sus participios", targets: ["tem", "têm", "tenho", "sido", "chegado", "passado", "trabalhado", "dormido", "reclamado", "colocado", "vendido", "feito", "visto", "cozinhado", "estudado", "falado", "sonhado", "chovido"], neutral: ["atrasado"] } },
 
     { id: "fl-futsubj", week: 27, series: "flood", n: 8, level: "B1", emoji: "🎆",
       title: "Réveillon em Copacabana", grammar: "futuro do subjuntivo",
@@ -1633,8 +1631,7 @@
         ["O que os franceses fundaram em 1555?", ["a França Antártica, numa ilha da baía", "a cidade do Rio", "um forte no Pão de Açúcar", "uma aldeia tupinambá"], "a França Antártica, numa ilha da baía"],
         ["Como Estácio de Sá morreu?", ["de uma flechada no rosto, na batalha de 1567", "de velhice, em Lisboa", "num naufrágio", "no ataque ao forte francês da ilha, em 1560"], "de uma flechada no rosto, na batalha de 1567"]
       ],
-      hunt: { label: "Toque em todos os verbos no mais-que-perfeito simples (entrara, fizera…)", targets:
-        ["entrara", "achara", "dera", "fizera", "demorara", "esquecera", "destruíra", "fora", "mandara", "lutara", "chegara", "dissera"] } }
+      hunt: { label: "Toque em todos os verbos no mais-que-perfeito simples (entrara, fizera…)", targets: ["entrara", "achara", "dera", "fizera", "demorara", "esquecera", "destruíra", "fora", "mandara", "lutara", "chegara", "dissera"], neutral: ["ocuparam", "fundaram"] } }
   ];
 
   var SERIES = [

@@ -163,7 +163,7 @@
         ["Vieira tem medo dos colonos.", "falso"],
         ["Vieira escreve mais de duzentos sermões.", "não se diz"]
       ],
-      hunt: { label: "Tocá los verbos irregulares", targets: ["diz", "é", "quer", "faz", "são", "veem", "sabe", "tem", "dá"], neutral: ["sobe", "ouvir", "ouvem"] } },
+      hunt: { label: "Tocá los verbos irregulares", targets: ["diz", "é", "quer", "querem", "faz", "são", "veem", "sabe", "tem", "dá"], neutral: ["sobe", "ouvir", "ouvem"] } },
 
     { id: "i-07", series: "idee", week: 7, level: "A1", emoji: "⛓️", title: "Dois artigos, trezentos anos",
       tema: "historia", grammar: "números y fechas, en presente",
@@ -293,7 +293,7 @@
       questions: [
         ["¿Qué pregunta se hace el grupo de jóvenes escritores?", ["por qué Portugal está tan atrasado en Europa", "quién va a ser el próximo rey", "dónde publicar sus novelas"], "por qué Portugal está tan atrasado en Europa"],
         ["¿Qué defendió Eça en su conferencia?", ["el realismo", "la monarquía", "la religión"], "el realismo"],
-        ["¿Qué hizo el gobierno después de cinco conferencias?", ["prohibió las demás", "organizó otras", "invitó a Eça al gobierno"], "prohibió las demás"]
+        ["¿De qué habló Antero de Quental?", ["de por qué decayeron los pueblos de la península", "del realismo en las novelas", "de la vida privada del rey"], "de por qué decayeron los pueblos de la península"]
       ],
       vf: [
         ["As conferências foram no Casino Lisbonense.", "verdadeiro"],

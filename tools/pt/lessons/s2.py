@@ -213,13 +213,15 @@ LESSONS = {
          "answer": "Fazia", "options": ["Fazia", "Fez", "Faz"], "why": "El clima de fondo va en imperfeito, *fazia calor*; *fez* lo da por terminado."}]},
 
  {"h": "El perfeito hace avanzar el relato",
+  "q": [{"prompt": "«Llovía mucho, pero fuimos a la playa.»", "stem": "Chovia muito, mas nós ___ à praia.", "answer": "fomos", "options": ["fomos", "íamos", "vamos"], "why": "Ir a la playa es lo que pasó: *fomos*, en perfeito; la lluvia es el decorado."},
+        {"prompt": "«Vivía en Niterói cuando conocí a Bia.»", "stem": "Eu ___ em Niterói quando conheci a Bia.", "answer": "morava", "options": ["morava", "morei", "moro"], "why": "Vivir en Niterói es el decorado, *morava*; conocer a Bia es el hecho."}],
   "r": "Los **hechos** que empujan la historia van en perfeito; el decorado, "
        "en imperfeito. Igual que «vivía» y «un día nos mudamos».",
   "table": {"head": ["Imperfeito", "Perfeito"],
             "rows": [["costumbre", "hecho único"],
                      ["descripción, estado", "cambio de estado"],
                      ["escena de fondo", "lo que pasó en la escena"],
-                     ["edad, hora", "acontecimiento fechado"]]},
+                     ["edad, hora", "hecho terminado"]]},
   "ex": [["Quando eu *era* criança, *morava* no interior; um dia, *mudamos*.",
           "Cuando era chico vivía en el interior; un día nos mudamos."],
          ["*Chovia* muito, mas nós *fomos* à praia.", "Llovía mucho, pero fuimos a la playa."],
@@ -833,6 +835,7 @@ LESSONS = {
          "answer": "também não", "options": ["também não", "também", "também sim"], "why": "«Yo tampoco» son dos palabras, en ese orden: *eu também não*; *eu também* es «yo también»."}]},
 
  {"h": "«Não sei não»: negar al final",
+  "q": [{"prompt": "— Você vai? (contestás que sí, bien brasileño)", "answer": "— Vou.", "options": ["— Vou.", "— Sim.", "— Vai."], "why": "Se contesta con el verbo en tu persona, *vou*; *sim* solo suena seco, y *vai* es de *ele*."}],
   "r": "En el habla brasileña la negación se repite al final (*não sei "
        "não*) o va solo al final (*sei não*). Se responde con el verbo.",
   "ex": [["*Não* gosto *não*.", "No, no me gusta. (habla)"],
@@ -893,7 +896,7 @@ LESSONS = {
          ["*Cada* um paga o seu.", "Cada uno paga lo suyo."],
          ["Me dá *outra* cerveja?", "¿Me das otra cerveza?"],
          ["Já fui *várias* vezes ao Nordeste.", "Ya fui varias veces al Nordeste."],
-         ["Não está *em lugar nenhum*.", "No está en ningún lado (*nenhum* detrás refuerza)."]],
+         ["Não está *em lugar nenhum*.", "No está en ningún lado («nenhum» detrás refuerza)."]],
   "warn": "*qualquer* lleva *qu*: nunca «cualquer» ni «qualquier». Y el "
           "plural es *quaisquer* (cambia en el medio), no «qualquers».",
   "tip": "*outro* va solo, como en español: *outro dia* («um outro» existe, "
@@ -1323,12 +1326,13 @@ LESSONS = {
          ["*Embora* ele *seja* paulista, torce pelo Flamengo.", "Aunque es paulista, es hincha de Flamengo."],
          ["*Mesmo que* *custe* caro, vale a pena.", "Aunque cueste caro, vale la pena."],
          ["*Apesar do* calor, foi ótimo.", "A pesar del calor, estuvo genial."]],
+  "tip": "*Embora seja caro*: es caro, lo sé. *Mesmo que seja caro*: no sé si lo es; si lo es, me da igual. Las dos, con subjuntivo.",
   "warn": "«Aunque está cansado» lleva indicativo en español; en portugués, "
           "con *embora*, no: *embora esteja*. ¿Querés indicativo? *mas* "
           "(*está cansado, mas vai*) o, en la charla, *apesar de que*.",
   "more": ["*ir embora* es otra cosa: «irse». *Vou embora* = me voy. El "
-           "*embora* de concesión es formal y escrito; al hablar se dice "
-           "*mesmo que* o se da vuelta la frase con *mas*: *tá chovendo, "
+           "*embora* de concesión es formal y escrito; al hablar se "
+           "da vuelta la frase con *mas*: *tá chovendo, "
            "mas a gente vai*."],
   "q": [{"prompt": "«Aunque es caro, lo compro.»", "stem": "Embora ___ caro, eu compro.",
          "answer": "seja", "options": ["seja", "é", "era"], "why": "*Embora* pide siempre subjuntivo, aunque el hecho sea cierto: *embora seja caro*."}]},

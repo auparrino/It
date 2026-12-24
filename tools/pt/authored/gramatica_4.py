@@ -234,7 +234,7 @@ ch(39, 1, T_IR, "A Carla vai ___ Lisboa fazer o doutorado: vai ficar quatro anos
 fx(41, None, T_IR, "Ao chegarmos no hotel, fomos recebidos pelo gerente.", "no hotel", "ao hotel",
    "regencia",
    "Texto formal: *chegar a*, *ao hotel*. *chegar no hotel* es lo normal al hablar, pero en un "
-   "informe se corrige.", prompt=FXL)
+   "informe se corrige.", prompt=FXF)
 
 # ===========================================================================
 # 3. Por / para (lección 9, bloque «Por y para: lo que cambia»)

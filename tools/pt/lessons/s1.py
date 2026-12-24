@@ -66,7 +66,7 @@ LESSONS = {
                      ["M", "eme", "Z", "zê"]]},
   "ex": [["Como se escreve? — *Erre, a, efe, a*.", "¿Cómo se escribe? — R, A, F, A."],
          ["*Sofía*: i com *acento agudo*", "Sofía: i con tilde (acento agudo)"],
-         ["*Ç*: cê-cedilha", "la c con cedilla (*cabeça*)"]],
+         ["*Ç*: cê-cedilha", "la c con cedilla (cabeça)"]],
   "tip": "Para deletrear en el teléfono: *é* de «escola», *gê* de "
          "«gente», *jota* de «João». Pedí *Pode soletrar?* (¿Me lo deletreás?)."},
 
@@ -386,6 +386,9 @@ LESSONS = {
          "uma amiga*. *dum, duma* se oyen, pero son más de Portugal."},
 
  {"h": "a + artículo y por + artículo",
+  "q": [{"prompt": "Elegí la que va", "stem": "um passeio ___ praia", "answer": "à", "options": ["à", "ao", "às"], "why": "*A* + *a praia*: las dos *a* se juntan en *à*, con acento grave; *ao* es para los masculinos."},
+        {"prompt": "Elegí la que va", "stem": "uma visita ___ Cristo", "answer": "ao", "options": ["ao", "à", "aos"], "why": "*Cristo* es masculino: *a + o* se funde en *ao*."},
+        {"prompt": "«un paseo por las calles de Lapa»", "stem": "um passeio ___ ruas da Lapa", "answer": "pelas", "options": ["pelas", "pela", "pelos"], "why": "*Ruas* es femenino plural: *por + as* se funde en *pelas*."}],
   "r": "*a + o = ao*, *a + a = à* (con acento grave: la crase). *por + o = "
        "pelo*, *por + a = pela*.",
   "table": {"head": ["", "Forma", "Significa", "Ejemplo"],
@@ -544,7 +547,7 @@ LESSONS = {
   "r": "*muito* sirve para «muy» y para «mucho». Ante adjetivo **no "
        "cambia**; ante sustantivo **concuerda**: *muitos amigos*.",
   "ex": [["Ela é *muito* simpática.", "Ella es muy simpática."],
-         ["Faz *muito* calor.", "Hace mucho calor (en el habla, *tá muito calor*)."],
+         ["Faz *muito* calor.", "Hace mucho calor (en el habla, «tá muito calor»)."],
          ["Tenho *muitas* amigas.", "Tengo muchas amigas."],
          ["Tem *muita* gente na praia.", "Hay mucha gente en la playa."],
          ["Obrigado! — *Muito* obrigado!", "¡Gracias! — ¡Muchas gracias!"]],
@@ -621,7 +624,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "-ar, -er, -ir en presente",
-  "q": [{"prompt": "«Nosotros vivimos en Botafogo.»", "answer": "Nós moramos em Botafogo.", "options": ["Nós moramos em Botafogo.", "Nós moremos em Botafogo.", "Nós moramos no Botafogo."], "why": "*Botafogo*, como casi todos los barrios, va sin artículo, y *nós* en *-ar* termina en *-amos*."}],
+  "q": [{"prompt": "«Nosotros vivimos en Botafogo.»", "answer": "Nós moramos em Botafogo.", "options": ["Nós moramos em Botafogo.", "Nós moremos em Botafogo.", "Nós moram em Botafogo."], "why": "*Nós*, en los verbos en *-ar*, termina en *-amos*: *moramos*; *moram* es de *eles*, y *moremos*, «vivamos»."}],
   "r": "Sacá *-ar, -er, -ir* y agregá las terminaciones. Las del plural son "
        "casi las del español: *-amos, -emos, -imos*; *-am, -em*.",
   "table": {"head": ["", "falar", "comer", "abrir"],
@@ -648,7 +651,7 @@ LESSONS = {
   "ex": [["*Você fala* português?", "¿Hablás portugués?"],
          ["*Vocês moram* no Rio?", "¿Ustedes viven en Río?"],
          ["*Você trabalha* aqui?", "¿Trabajás acá?"],
-         ["*Tu falas* espanhol? (Sur)", "¿Hablás español?"]],
+         ["*Tu falas* espanhol? (norma)", "¿Hablás español?"]],
   "warn": "«Você falas» es el calco de «vos hablás». Con *você*, siempre "
           "tercera: *você fala*, *você come*, *você abre*.",
   "tip": "Para contestar, repetí el verbo en tu persona: *—Você mora aqui? "
@@ -673,7 +676,7 @@ LESSONS = {
   "ex": [["*Eu* trabalho e *eu* estudo.", "Trabajo y estudio."],
          ["*Você* mora aqui?", "¿Vivís acá?"],
          ["*Ele* chega tarde.", "Llega tarde (él)."],
-         ["Trabalho de manhã.", "También es correcto sin *eu*."]],
+         ["Trabalho de manhã.", "También es correcto sin «eu»."]],
   "tip": "*fala* puede ser *ele, ela, você* o *a gente*: por eso el "
          "brasileño pone el pronombre. Imitalo y vas a sonar natural."},
 
@@ -725,7 +728,7 @@ LESSONS = {
            "*desde 2020*."]},
 
  {"h": "Tu con su verbo: tu falas, tu és",
-  "q": [{"prompt": "En Porto Alegre o en Belém, ¿cómo se dice «¿vos hablás portugués?» con tu y su verbo?", "answer": "Tu falas português?", "options": ["Tu falas português?", "Tu fala português?", "Tu falam português?"], "why": "Con *tu* y su propio verbo, la forma termina en *-s*: *tu falas*; *tu fala* es lo coloquial de Río."}],
+  "q": [{"prompt": "En Belém, con «tu» y su propio verbo, como pide la norma: «¿vos hablás portugués?»", "answer": "Tu falas português?", "options": ["Tu falas português?", "Tu fala português?", "Tu falam português?"], "why": "Con *tu* y su propio verbo, la forma termina en *-s*: *tu falas*; *tu fala* se oye en Río y en el Sur, pero no es la norma."}],
   "r": "En el Sur, el Norte y parte del Nordeste se usa *tu*: con su verbo en la norma (*tu falas*); en el habla, con el de *você* (*tu fala*).",
   "table": {"head": ["você", "tu (norma)", "tu (habla)"], "rows": [["você fala", "tu falas", "tu fala"], ["você come", "tu comes", "tu come"], ["você é", "tu és", "tu é"], ["você tem", "tu tens", "tu tem"]]},
   "ex": [["*Tu és* de Belém?", "¿Sos de Belém? (Pará: tu con su verbo)"], ["*Tu falas* muito bem!", "¡Hablás muy bien!"], ["*Tu vai* hoje? — Vou.", "¿Vas hoy? —Voy. (Sur, habla: tu + verbo de você)"]],
@@ -1014,7 +1017,7 @@ LESSONS = {
          ["É a *primeira* vez que estou no Rio.", "Es la primera vez que estoy en Río."],
          ["*A metade* do bolo é sua.", "La mitad de la torta es tuya."],
          ["*meio* quilo de queijo", "medio kilo de queso"],
-         ["*um milhão de* pessoas", "un millón de personas: con *de*, como en español"]],
+         ["*um milhão de* pessoas", "un millón de personas: con «de», como en español"]],
   "warn": "«Primer» y «tercer» no existen: *o primeiro dia*, *o terceiro "
           "andar*. «La mitad» es *a metade* (no «mitade»); *o meio* es el "
           "medio, el centro.",
@@ -1290,6 +1293,7 @@ LESSONS = {
          "praia* es la grafía habitual de Portugal."},
 
  {"h": "Cómo llegar",
+  "q": [{"prompt": "«Seguís derecho y doblás a la izquierda.»", "answer": "Você segue em frente e vira à esquerda.", "options": ["Você segue em frente e vira à esquerda.", "Você segue direito e vira à esquerda.", "Você segue à direita e vira à esquerda."], "why": "«Derecho», para adelante, es *em frente* o *reto*; *à direita* es a la derecha."}],
   "r": "Para pedir y dar direcciones: *Como eu chego a…?*, *vira à "
        "direita*, *segue em frente*. *à direita / à esquerda* con acento "
        "grave.",
@@ -1416,6 +1420,9 @@ LESSONS = {
          "sustantivo, el neutro: *quero isso*, nunca «isso livro»."},
 
  {"h": "Contracciones: neste, desse, naquele",
+  "q": [{"prompt": "«Vivo en este edificio.»", "stem": "Moro ___ prédio.", "answer": "neste", "options": ["neste", "nesse", "deste"], "why": "*Em + este* se funde en *neste*; *nesse* es «en ese», y *deste*, «de este»."},
+        {"prompt": "«Bia está en esa playa.»", "stem": "A Bia está ___ praia.", "answer": "nessa", "options": ["nessa", "nesta", "dessa"], "why": "*Em + essa* se funde en *nessa*; *nesta* es «en esta», y *dessa*, «de esa»."},
+        {"prompt": "«la casa de aquella señora»", "stem": "a casa ___ senhora", "answer": "daquela", "options": ["daquela", "naquela", "dessa"], "why": "*De + aquela* se funde en *daquela*; *naquela* sería «en aquella»."}],
   "r": "*em* y *de* se funden con los demostrativos: *neste, nesse, "
        "naquele*; *deste, desse, daquele*; *nisso, disso*. *a* solo con "
        "*aquele*: *àquele*.",

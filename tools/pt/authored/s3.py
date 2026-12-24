@@ -945,7 +945,7 @@ fx(1, "Eles roubaram minha carteira no metrô, mas não vi quem foi.", "Eles rou
    "Si no sabés quién fue, sujeto indeterminado sin pronombre: roubaram. «Eles» señala a alguien concreto.")
 fx(0, "Se aluga quarto para estudantes.", "Se aluga", "Aluga-se",
    "Aluga-se quarto para estudantes.", "colocacao",
-   "En la norma escrita, la oración no empieza con pronombre átono: aluga-se.")
+   "En la norma escrita, la oración no empieza con pronombre átono: aluga-se.")["prompt"] = "Texto formal. " + FX
 
 _L32 = [["aluga-se casa", "alugam-se casas"], ["vende-se carro", "vendem-se carros"],
         ["conserta-se relógio", "consertam-se relógios"]]
@@ -1401,7 +1401,7 @@ trv(2, "La persona de la que te hablé es carioca.",
 
 fx(0, "A Bia namora com o Rafa desde o carnaval.", "namora com", "namora",
    "A Bia namora o Rafa desde o carnaval.", "regencia",
-   "En la norma escrita, namorar alguém (transitivo directo); al hablar, «namorar com» es muy común.")
+   "En la norma escrita, namorar alguém (transitivo directo); al hablar, «namorar com» es muy común.")["prompt"] = "Texto formal. " + FX
 fx(0, "Prefiro mais praia do que montanha.", "mais praia do que", "praia a",
    "Prefiro praia a montanha.", "regencia",
    "preferir ya compara: preferir X a Y, sin «mais» ni «do que».")
@@ -1942,7 +1942,7 @@ trv(1, "Todavía no leí Os Lusíadas.",
     ["Ainda não li", "Eu ainda não li"], " Os Lusíadas")
 fx(1, "A Bia namora com um português de Coimbra.", "namora com", "namora",
    "A Bia namora um português de Coimbra.", "regencia",
-   "En la norma escrita, namorar alguém, sin «com» (al hablar, «namorar com» es muy común).")
+   "En la norma escrita, namorar alguém, sin «com» (al hablar, «namorar com» es muy común).")["prompt"] = "Texto formal. " + FX
 fx(1, "Vou à Ipanema depois do trabalho.", "à Ipanema", "a Ipanema",
    "Vou a Ipanema depois do trabalho.", "crase",
    "Volto de Ipanema (sin artículo) → vou a Ipanema, sin crase.")

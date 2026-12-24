@@ -14,6 +14,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "-ção y -mento: el verbo hecho sustantivo",
+  "q": [{"prompt": "De «decidir» sale el sustantivo…", "stem": "A ___ saiu ontem.", "answer": "decisão", "options": ["decisão", "decidida", "decisiva"], "why": "*Decidir* hace *a decisão*, femenino, como «la decisión»; las otras dos son adjetivos."}],
   "r": "Muchos verbos dan un sustantivo en *-ção* o *-são* (femeninos) o en *-mento* "
        "(masculino): *informar → a informação*, *decidir → a decisão*, *aumentar → o aumento*.",
   "table": {"head": ["Verbo", "Sustantivo", "Español"],
@@ -295,6 +296,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Reducida de gerundio",
+  "q": [{"prompt": "«Cuando llegué a casa, llamé.»", "stem": "___ em casa, liguei.", "answer": "Chegando", "options": ["Chegando", "Chegado", "Chega"], "why": "El gerundio reemplaza a «cuando llegué»: *chegando*; el participio, *chegado*, acá no va solo."}],
   "r": "El gerundio reemplaza a *quando*, *como* (causa) o *se*: "
        "*chegando em casa, liguei* = cuando llegué a casa, llamé.",
   "ex": [["*Chegando* ao Leblon, pegue a primeira à direita.", "Al llegar a Leblon, tomá la primera a la derecha."],
@@ -847,7 +849,9 @@ LESSONS = {
           "al taller mecánico."},
 
  {"h": "Heterogenéricos: otro género",
-  "q": [{"prompt": "Completá.", "stem": "___ ponte estava ___.", "answer": "A / fechada", "options": ["A / fechada", "O / fechado", "A / fechado"], "why": "*Ponte* es femenina en portugués: *a ponte fechada*, al revés que «el puente»."}],
+  "q": [{"prompt": "Completá.", "stem": "___ ponte estava ___.", "answer": "A / fechada", "options": ["A / fechada", "O / fechado", "A / fechado"], "why": "*Ponte* es femenina en portugués: *a ponte fechada*, al revés que «el puente»."},
+        {"prompt": "Elegí la que va", "stem": "___ é pública.", "answer": "A ponte", "options": ["A ponte", "O ponte", "As ponte"], "why": "*Ponte* es femenina en portugués, al revés que «el puente»."},
+        {"prompt": "Elegí la que va", "stem": "___ está frio.", "answer": "O leite", "options": ["O leite", "A leite", "Os leite"], "why": "*Leite* es masculino en portugués, al revés que «la leche»."}],
   "r": "Estos sustantivos cambian de género respecto del español: con ellos "
        "cambian el artículo, el adjetivo y el pronombre.",
   "table": {"head": ["Masculinos en portugués", "Femeninos en portugués"],
@@ -1008,7 +1012,7 @@ LESSONS = {
   "r": "Es oficial en Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé "
        "e Príncipe y Timor-Leste. Allá la norma escrita sigue a Portugal.",
   "ex": [["Em Luanda: Gosto *bué* desta música.", "En Luanda: me gusta mucho esta música."],
-         ["Em Luanda: o *kota* veio de *candongueiro*.", "En Luanda: el señor mayor vino en combi (*kota*: persona mayor; *candongueiro*: la combi que hace de colectivo)."],
+         ["Em Luanda: o *kota* veio de *candongueiro*.", "En Luanda: el señor mayor vino en combi («kota»: persona mayor; «candongueiro»: la combi que hace de colectivo)."],
          ["Brasil: *cafuné*, *caçula*, *moleque*", "de origen bantú: caricia en el pelo, hijo menor, pibe"],
          ["Brasil: *quitanda*, *fubá*, *samba*", "también de lenguas africanas"],
          ["Mia Couto *escreve* em Maputo, em português de Moçambique.", "Mia Couto escribe en Maputo, en portugués de Mozambique."]],
@@ -1082,8 +1086,8 @@ LESSONS = {
 
  {"h": "Conceder: ainda que, mesmo que, por mais que",
   "q": [{"prompt": "«Aunque el tránsito está horrible, voy en auto.»", "stem": "Embora o trânsito ___ horrível, vou de carro.", "answer": "esteja", "options": ["esteja", "está", "estava"], "why": "*Embora* pide subjuntivo aunque el hecho sea cierto: *esteja*."}],
-  "r": "*embora*, *ainda que*, *mesmo que* (aunque) y *por mais que* (por "
-       "más que) van **siempre con subjuntivo**, aunque el hecho sea real.",
+  "r": "*embora*, *ainda que* (aunque) y *por mais que* (por más que) van "
+       "**siempre con subjuntivo**, aunque el hecho sea real. *mesmo que*, igual, para lo que puede pasar.",
   "ex": [["*Embora* a praia *esteja* suja, está cheia.", "Aunque la playa está sucia, está llena."],
          ["*Mesmo que chova*, o bloco sai.", "Aunque llueva, la comparsa sale."],
          ["*Por mais que* eu *estude*, sempre erro a crase.", "Por más que estudie, siempre le erro a la crase."],
@@ -1434,6 +1438,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Verbos soporte: dar certo, fazer questão, tomar banho",
+  "q": [{"prompt": "«¡Ojalá salga bien!»", "stem": "Tomara que ___!", "answer": "dê certo", "options": ["dê certo", "faça certo", "saia certo"], "why": "«Salir bien» es una frase hecha, *dar certo*, y *tomara que* pide subjuntivo: *dê*."}],
   "r": "Muchas ideas se dicen con verbo + sustantivo fijo: *tomar banho*, "
        "*fazer questão*, *dar certo*, *levar a sério*.",
   "table": {"head": ["Portugués", "Español"],
@@ -1692,6 +1697,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Cómo es el examen",
+  "q": [{"prompt": "La prueba en la que escribís una carta se llama…", "answer": "produção escrita", "options": ["produção escrita", "compreensão escrita", "redação oral"], "why": "En la *produção* escribís vos; en la *compreensão*, leés o escuchás."}],
   "r": "Cinco pruebas: comprensión oral, comprensión escrita, estructuras, "
        "léxico y producción escrita (texto argumentativo y carta formal).",
   "ex": [["*Compreensão oral*: rádio, podcasts, entrevistas.", "Comprensión auditiva."],

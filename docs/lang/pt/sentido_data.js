@@ -156,7 +156,7 @@
           ["Todavía no averiguaste cuánto cuesta, pero la decisión está tomada.", "b"],
           ["Vas camino a la caja con el libro en la mano, y la etiqueta dice 300 reales.", "a"],
           ["Te avisan que quizás sea una edición de lujo. No tenés idea, y no te importa.", "b"]],
-      why: "Las dos piden subjuntivo, pero *embora* habla de un hecho y *mesmo que*, de algo que puede ser o no." },
+      why: "*Embora* habla de un hecho: es caro, lo sé. *Mesmo que*, de algo que puede ser o no: aunque lo sea, me da igual. Las dos piden subjuntivo." },
 
     { id: "se-17", week: 27, tema: "vir (de ver) o vier (de vir)",
       a: "Se vir a Bia, me avisa.", b: "Se vier a Bia, me avisa.",

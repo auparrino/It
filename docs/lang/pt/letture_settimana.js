@@ -101,7 +101,7 @@
         ["¿Quiénes están siempre en el boteco?", ["los vecinos", "los turistas", "los chicos del barrio", "los músicos y los dueños de los perros"], "los vecinos"]
       ],
       vf: [["O seu Manuel é do Porto.", "verdadeiro"], ["O pão de queijo da padaria é ruim.", "falso"], ["O seu Manuel tem dois filhos.", "não se diz"]],
-      hunt: { label: "Tocá las contracciones (numa, do, na, da, ao, pela…)", targets: ["numa", "do", "na", "da", "ao", "no", "pela", "aos", "das", "dos", "nos"] } },
+      hunt: { label: "Tocá las contracciones", targets: ["numa", "do", "na", "da", "ao", "no", "pela", "aos", "das", "dos", "nos"] } },
 
     { id: "w-04", week: 4, n: 4, level: "A1", emoji: "🏖️", title: "Gente de Copacabana",
       grammar: "adjetivos, cores e nacionalidades",
@@ -255,7 +255,7 @@
                namorada: "novia", celular: "celular", senhor: "señor", senhora: "señora", pais: "padres" },
       questions: [
         ["¿Quién es Carlos?", ["el marido de doña Lúcia", "su padre", "su hermano", "un vecino"], "el marido de doña Lúcia"],
-        ["¿Dónde está la guitarra de Carlos?", ["en aquel ropero", "en Santa Teresa", "en el celular", "en la casa de Sofía"], "en aquel ropero"],
+        ["¿Qué se ve en la foto que doña Lúcia no reconoce?", ["el Obelisco", "el Cristo Redentor", "un tranvía de Santa Teresa", "la casa del hermano de Sofía"], "el Obelisco"],
         ["¿Qué muestra Sofía?", ["fotos de su familia en el celular", "un álbum viejo con fotos de Buenos Aires", "una guitarra", "un mapa"], "fotos de su familia en el celular"]
       ],
       vf: [["A Dona Lúcia mora no terceiro andar.", "verdadeiro"], ["O Bolinha é um gato.", "falso"], ["O irmão da Sofía mora no Rio.", "não se diz"]],
@@ -433,7 +433,7 @@
         ["¿Qué restaurante recomienda el recepcionista?", ["el bar de la esquina", "el restaurante del hotel", "uno en Copacabana", "ninguno"], "el bar de la esquina"]
       ],
       vf: [["O Lucas ficaria duas noites.", "verdadeiro"], ["No final, o quarto custa seiscentos reais.", "falso"], ["O Lucas já conhece o Rio.", "não se diz"]],
-      hunt: { label: "Tocá los verbos en futuro do pretérito (condicional)", targets: ["gostaria", "seria", "teriam", "teríamos", "custaria", "ficaria", "poderia", "iria"] } },
+      hunt: { label: "Tocá los verbos en futuro do pretérito (condicional)", targets: ["gostaria", "seria", "teriam", "teríamos", "custaria", "ficaria", "poderia", "iria"], neutral: ["queria"] } },
 
     { id: "w-19", week: 19, n: 19, level: "B1", emoji: "🏙️", title: "Rio ou São Paulo?",
       grammar: "comparativos e superlativos",
@@ -454,7 +454,7 @@
         ["¿Qué dice Lucas de la pizza?", ["que en São Paulo es mejor", "que en Río es mejor", "que son iguales", "que no le gusta"], "que en São Paulo es mejor"]
       ],
       vf: [["São Paulo é maior do que o Rio.", "verdadeiro"], ["O Lucas acha a pizza do Rio melhor.", "falso"], ["O Lucas vai morar em São Paulo.", "não se diz"]],
-      hunt: { label: "Tocá los comparativos y superlativos", targets: ["maior", "pior", "menos", "menor", "lindíssimo", "maiores", "tanto", "melhor", "mais"] } },
+      hunt: { label: "Tocá los comparativos y superlativos", targets: ["maior", "pior", "menos", "menor", "lindíssimo", "maiores", "tanto", "melhor", "mais"], neutral: ["quanto", "que", "do"] } },
 
     { id: "w-20", week: 20, n: 20, level: "B1", emoji: "☔", title: "Uma segunda-feira sem sorte",
       grammar: "indefinidos, negação e quantidade",
@@ -522,7 +522,7 @@
         ["¿Por qué Sofía quiere volver?", ["el Cristo estaba cubierto de nubes", "el tren no funcionaba", "estaba cerrado", "no le gustó"], "el Cristo estaba cubierto de nubes"]
       ],
       vf: [["O Cristo foi inaugurado em 1931.", "verdadeiro"], ["A Sofía subiu a pé pela floresta.", "falso"], ["A Sofía subiu com a Bia.", "não se diz"]],
-      hunt: { label: "Tocá los participios de la voz pasiva", targets: ["inaugurado", "desenvolvido", "esculpido", "construída", "coberta", "eleita"] } },
+      hunt: { label: "Tocá los participios de la voz pasiva", targets: ["inaugurado", "desenvolvido", "esculpido", "construída", "coberta", "eleita"], neutral: ["coberto", "armado"] } },
 
     { id: "w-23", week: 23, n: 23, level: "B1", emoji: "🥁", title: "Conselhos para a Pedra do Sal",
       grammar: "presente do subjuntivo",
@@ -754,7 +754,7 @@
         ["O que é hoje o Palácio do Catete?", ["o Museu da República", "uma escola", "a casa da Sofía", "um ministério"], "o Museu da República"]
       ],
       vf: [["A CLT reuniu as leis trabalhistas em 1943.", "verdadeiro"], ["Vargas morreu no exílio.", "falso"], ["A Sofía já visitou o Museu da República.", "não se diz"]],
-      hunt: { label: "Toque nos verbos da passiva com se (criou-se, fechou-se…)", targets: ["criou-se", "instituiu-se", "reuniram-se", "criaram-se", "fechou-se", "censurava-se", "prendiam-se"] } },
+      hunt: { label: "Toque nos verbos da passiva com se (criou-se, fechou-se…)", targets: ["criou-se", "instituiu-se", "reuniram-se", "discute", "criaram-se", "fechou-se", "censurava-se", "prendiam-se"], neutral: ["se", "pode", "esquecer", "matou"] } },
 
     { id: "w-33", week: 33, n: 33, level: "B2", emoji: "🪶", title: "O bruxo do Cosme Velho",
       grammar: "colocação pronominal na escrita",
@@ -805,7 +805,7 @@
         ["O que Florestan Fernandes mostrou?", ["que o racismo continuava organizando a sociedade", "que a abolição trouxe igualdade entre negros e brancos", "que Freyre tinha razão em tudo", "que não houve escravidão"], "que o racismo continuava organizando a sociedade"]
       ],
       vf: [["Casa-Grande & Senzala foi publicado em 1933.", "verdadeiro"], ["Florestan Fernandes defendeu a ideia de democracia racial.", "falso"], ["Freyre e Florestan eram amigos.", "não se diz"]],
-      hunt: { label: "Toque nos conectores (aliás, no entanto, contudo, portanto…)", targets: ["aliás", "isso", "entanto", "então", "seja", "contudo", "portanto"] } },
+      hunt: { label: "Toque nos conectores", targets: ["aliás", "isso", "entanto", "então", "seja", "contudo", "portanto"], neutral: ["por", "ou", "no", "desde", "que", "também"] } },
 
     { id: "w-35", week: 35, n: 35, level: "B2", emoji: "❤️", title: "O homem cordial",
       grammar: "regência verbal",
@@ -831,7 +831,7 @@
         ["O que a Sofía fez na semana passada?", ["assistiu a uma palestra sobre o livro", "leu o livro inteiro numa tradução para o espanhol", "conheceu Chico Buarque", "escreveu sobre a Argentina"], "assistiu a uma palestra sobre o livro"]
       ],
       vf: [["Sérgio Buarque é o pai de Chico Buarque.", "verdadeiro"], ["O homem cordial gosta de obedecer a normas impessoais.", "falso"], ["A palestra foi muito longa.", "não se diz"]],
-      hunt: { label: "Toque nos verbos cuja regência estudamos nesta semana (assistir a, obedecer a, namorar…)", targets: ["referiu-se", "aludia", "prefere", "obedecer", "assistiu", "namorou", "lembrou-se", "resiste"] } },
+      hunt: { label: "Toque nos verbos cuja regência estudamos nesta semana (assistir a, obedecer a, namorar…)", targets: ["referiu-se", "aludia", "prefere", "obedecer", "assistiu", "namorou", "lembrou-se", "resiste"], neutral: ["esquece", "confunde", "confundir", "ajuda", "tomou"] } },
 
     { id: "w-36", week: 36, n: 36, level: "B2", emoji: "🎨", title: "Uma noite na Lapa",
       grammar: "crase",
@@ -905,10 +905,10 @@
       questions: [
         ["Como Ouro Preto se chamava antes?", ["Vila Rica", "Congonhas", "Tiradentes", "Minas Gerais"], "Vila Rica"],
         ["O que o Aleijadinho esculpiu em Congonhas?", ["doze profetas em pedra-sabão", "uma igreja de ouro", "uma grande estátua de Tiradentes", "um Cristo"], "doze profetas em pedra-sabão"],
-        ["O que aconteceu com Tiradentes?", ["foi enforcado no Rio em 1792", "foi presidente", "foi degredado para Angola em 1792", "fundou Brasília"], "foi enforcado no Rio em 1792"]
+        ["Contra o que lutava a Inconfidência Mineira?", ["contra os impostos de Portugal", "contra a construção de Brasília", "contra os jesuítas", "contra a venda de ouro às igrejas"], "contra os impostos de Portugal"]
       ],
       vf: [["Ouro Preto era uma das cidades mais ricas da colônia.", "verdadeiro"], ["O feriado de Tiradentes é em novembro.", "falso"], ["A Bia vai junto para Ouro Preto.", "não se diz"]],
-      hunt: { label: "Toque nas formas do português falado (cê, pra, né, tô, tá…)", targets: ["cê", "pra", "né", "tô", "tipo", "pro", "tá", "pô", "cadê"] } },
+      hunt: { label: "Toque nas formas do português falado", targets: ["cê", "pra", "né", "tô", "tipo", "pro", "tá", "pô", "cadê"], neutral: ["aí", "nossa", "relaxa", "cara", "gente", "num"] } },
 
     { id: "w-39", week: 39, n: 39, level: "B2", emoji: "🗳️", title: "Diretas Já",
       grammar: "revisão B2",
@@ -1089,10 +1089,10 @@
       questions: [
         ["O que o Manifesto Antropófago propunha?", ["devorar a cultura estrangeira e transformá-la", "rejeitar tudo o que é estrangeiro e voltar ao indígena", "voltar para Portugal", "falar só tupi"], "devorar a cultura estrangeira e transformá-la"],
         ["O que significa Abaporu?", ["homem que come gente", "sol do sertão", "mulher de Oswald", "cacto gigante"], "homem que come gente"],
-        ["Onde está hoje o quadro?", ["no MALBA, em Buenos Aires", "no MASP, na cidade de São Paulo", "no Rio", "em Paris"], "no MALBA, em Buenos Aires"]
+        ["O que a Sofía colou na parede do escritório?", ["uma frase de Oswald e uma lista de palavras", "um retrato de Tarsila", "um mapa dos povos tupis do litoral", "um convite para uma festa"], "uma frase de Oswald e uma lista de palavras"]
       ],
       vf: [["O Abaporu foi um presente de aniversário.", "verdadeiro"], ["Em português, apelido quer dizer sobrenome.", "falso"], ["Oswald e Tarsila se conheceram em Paris.", "não se diz"]],
-      hunt: { label: "Toque nos falsos amigos (palavras que em espanhol significam outra coisa)", targets: ["esquisito", "escritório", "apelido", "polvo"] } },
+      hunt: { label: "Toque nos falsos amigos (palavras que em espanhol significam outra coisa)", targets: ["esquisito", "esquisita", "escritório", "apelido", "polvo"], neutral: ["brincadeira"] } },
 
     { id: "w-46", week: 46, n: 46, level: "C1", emoji: "🎩", title: "O poeta é um fingidor",
       grammar: "variação: Brasil, Portugal e África",
@@ -1228,7 +1228,7 @@
         ["O que quer dizer \"arregaçaram as mangas\" no texto?", ["começaram a trabalhar com vontade", "foram embora da cidade", "sentiram frio", "desistiram de ajudar"], "começaram a trabalhar com vontade"]
       ],
       vf: [["O aeroporto de Porto Alegre ficou fechado por meses.", "verdadeiro"], ["A enchente de 2024 foi menor que a de 1941.", "falso"], ["A amiga da Sofía perdeu a casa.", "não se diz"]],
-      hunt: { label: "Toque nas palavras das colocações e expressões (dar o que falar, tomar providências…)", targets: ["falar", "sério", "providências", "mangas", "volta", "bonança"] } },
+      hunt: { label: "Toque nas palavras das colocações e expressões (dar o que falar, tomar providências…)", targets: ["falar", "sério", "providências", "mangas", "volta", "bonança"], neutral: ["deu", "levar", "tomava", "arregaçaram", "dar", "cima", "tempestade", "vem"] } },
 
     { id: "w-51", week: 51, n: 51, level: "C1", emoji: "✊🏿", title: "Palmares e a Consciência Negra",
       grammar: "revisão B2-C1",
