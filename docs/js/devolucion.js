@@ -90,16 +90,24 @@
     if (l1.length > 1 && l1.every(function (x) { return words(x).length === 1; }) && !l1.some(function (x) { return lev(g.join(" "), words(x)[0]) <= 1; })) return l1[0];
     // the same words in another order: that one («…, dass du hast recht»: «…, dass du recht hast», not the one without *dass*)
     var iguales = list(accept).filter(function (x) { return words(x).sort().join(" ") === bolsa; });
+    // («Einen Stuhl? Ich habe ein»: one word in another form, not «Ein Stuhl? Ich habe einen»)
+    if (iguales.length && list(accept).some(function (x) { var t = words(x), n = 0; return t.length === g.length && t.every(function (w, i) { return w === g[i] || ++n < 2 && w.slice(0, 3) === g[i].slice(0, 3); }) && n === 1; })) iguales = [];
     (iguales.length ? iguales : list(accept)).forEach(function (x) {
       var t = words(x);
       var s = t.filter(function (tw) { return g.some(function (gw) { return similar(gw, tw); }); }).length / (t.length || 1);
       // with the same words, the one in the same order («Man darf hier nicht parkt» → «Man darf hier nicht parken», not «Hier darf man…»)
-      var d = pasos(g, t) + (t[0] === g[0] ? 0 : 0.1);
+      var d = pasos(g, t) + (t[0] === g[0] ? 0 : 0.1) - (hermana(g, t) ? 0.05 : 0);
       if (d < bestD - 0.001 || d < bestD + 0.001 && s > bestS) { bestS = s; bestD = d; best = x; }
     });
     // the same word, written with ss: the one of the course (*größer*, not *grösser*)
     if (l1.length && /ß/.test(l1[0]) && best && best.replace(/ß/g, "ss") === l1[0].replace(/ß/g, "ss")) return l1[0];
     return best;
+  }
+  // One little word for its sister, in the same place (*mich* / *mir*): that answer, not the one without it.
+  function hermana(g, t) {
+    if (!root.Tropiezos || !root.Tropiezos.DATA || g.length !== t.length) return false;
+    var k = -1, n = 0; t.forEach(function (w, i) { if (w !== g[i]) { n++; k = i; } });
+    return n === 1 && g[k].charAt(0) === t[k].charAt(0) && root.Tropiezos.chica(g[k]) && root.Tropiezos.chica(t[k]);
   }
   // How many words to put, take out or change to go from one sentence to the other (a similar word, a third).
   function pasos(a, b) {

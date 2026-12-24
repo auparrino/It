@@ -207,6 +207,11 @@
       if (!en && root.Contrastes) { en = root.Contrastes.entre(given, tg, o.semana || 52); if (en) en.id = en.e.id; }
       if (en) { var tk = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: en.hint, explain: en.exp, nuevo: true, label: en.e ? (en.e.tipo === "modo" ? "Es otro modo" : "La preposición") : "Es otro verbo", enredo: en.id, given: d.given || (tk && tk.given) || [], fixed: d.fixed || (tk && tk.fixed) || [], target: tg, all: [] }); r.enredo = en.id; }
     }
+    // German and Greek: a little word for another, or the wrong article: the rule, not only what each one is (tropiezos.js)
+    if (v === V.WRONG && !D && !r.enredo && !r.modo && root.Tropiezos && it.src !== "enredo") {
+      var tz = root.Tropiezos.entre(given, tg, o.semana);
+      if (tz) { var tp = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: tz.hint, explain: tz.exp, nuevo: true, label: tz.label, given: (tp && tp.given) || d.given || [], fixed: (tp && tp.fixed) || d.fixed || [], target: tg, all: [] }); r.tropiezo = tz; r.no = null; }
+    }
     if (v === V.WRONG && d.cat !== "vuoto") {
       if (d.hint) r.pista = d;
       // a language without a diagnosis: only the hint that is sure
@@ -220,8 +225,8 @@
           if (fr && fr.length < 150 && fr.split("*").length % 2) r.pista.hint = fr.replace(/^(Y|Pero)\s+([«¿¡(]*)(\p{L})/u, function (m, y, a, b) { return a + b.toUpperCase(); });
         }
       }
-      if (r.enredo && !D) r.pista = d;
-      if ((!r.no || r.no.que === "otra") && !r.enredo) r.duda = puedeValer(it, given, tg, r);
+      if ((r.enredo || r.tropiezo) && !D) r.pista = d;
+      if ((!r.no || r.no.que === "otra") && !r.enredo && !r.tropiezo) r.duda = puedeValer(it, given, tg, r);
     }
     return r;
   }
@@ -275,6 +280,7 @@
      otra forma del mismo verbo, algo que falta).  No es un «mal»: la app no sabe, y lo dice. */
   function cerrada(w) {
     var D = root.Diagnosi, U = D && D.util, G = (LG.rules || {}).grade || {};
+    if (root.Tropiezos && root.Tropiezos.chica(w)) return true;
     if (U) return !!(U.ARTICLES[w] || U.prepInfo && U.prepInfo(w) || U.CLITICS.indexOf(w) >= 0 || (U.AVERE || U.TER || []).indexOf(w) >= 0 || (U.ESSERE || []).indexOf(w) >= 0 || (U.PREP_BASE || {})[w] || (U.CONTR || {})[w] || (U.SER || []).indexOf && (U.SER || []).indexOf(w) >= 0);
     return !!(G.typoIsGrammar && G.typoIsGrammar(w, "-"));
   }

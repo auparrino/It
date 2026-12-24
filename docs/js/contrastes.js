@@ -184,10 +184,17 @@
   /* German: the preposition and the case of what follows (den Arzt / dem Arzt, mit meiner Freundin
      / meine Freundin), with the verb anywhere in the sentence. */
   var DET = /^(d(er|ie|as|en|em|es)|(k|m|d|s)?ein(e|en|em|er|es)?|(ihr|unser|eur|euer|dies|jed)(e|en|em|er|es)?|mich|mir|dich|dir|ihn|ihm|sie|ihnen|uns|euch|vom|zum|zur|im|am|ins|ans|beim)$/;
+  var DATIVO = /^(dem|(k|m|d|s)?einem|(ihr|unser|eur|dies|jed)em|mir|dir|ihm|ihr|ihnen|den|der|(k|m|d|s)?einer|(ihr|unser|eur|dies|jed)er)$/;
   function conCaso(e, mal, bien, answer, week) {
     var P = function (l) { return l.map(function (w) { return prep(e, w); }).filter(Boolean)[0] || ""; }, pm = P(mal), pb = P(bien);
     if (!mal.concat(bien).every(function (w) { return prep(e, w) || DET.test(baja(w)); })) return null;
     var ws = String(answer).split(/\s+/).map(function (w) { return w.replace(/^[«"(¿¡]+|[.,;:!?»")…]+$/g, ""); });
+    // only the clause of the change, and never a noun (*die Frage* is not *fragen*)
+    var N = root.Engine.normalise, at = ws.findIndex(function (w) { return bien.some(function (b) { return N(b) === N(w); }); }), raw = String(answer).split(/\s+/), de = 0, a = ws.length;
+    if (at >= 0) { for (var q = at - 1; q >= 0; q--) if (/[,;:.!?]$/.test(raw[q])) { de = q + 1; break; } for (q = at; q < raw.length; q++) if (/[,;:.!?]$/.test(raw[q])) { a = q + 1; break; } }
+    ws = ws.slice(de, a).filter(function (w, i) { return !/^[A-ZÄÖÜ]/.test(w) || de + i === 0; });
+    // with no preposition in either, «a alguien» is a dative for an accusative (or the other way), not a nominative
+    if (!pm && !pb && !(DATIVO.test(baja(mal[0] || "")) || DATIVO.test(baja(bien[0] || "")))) return null;
     var r = e.verbos.filter(function (z) { var g = e.g[z[2]]; return z[4] <= (week || 52) && baja(g.p || "") === pb && ws.some(function (w) { return z[6] ? new RegExp("^(" + z[6] + ")$", "i").test(w) : esDe(w, z[0]); }); })[0];
     if (!r || pm === pb && (pb || r[2] > 1)) return null;
     var g = -1; if (pm) e.g.forEach(function (y, k) { if (g < 0 && baja(y.p || "") === pm) g = k; }); else g = pb ? -1 : 1 - r[2];
