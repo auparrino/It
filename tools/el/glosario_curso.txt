@@ -164,3 +164,10 @@
 λεξικό = το λεξικό | el diccionario
 κουράστηκα = κουράζομαι | cansarse
 κουρασμένη = κουρασμένος | cansado
+στον = σε + τον | al, en el (masculino)
+στην = σε + την | a la, en la (femenino)
+στη = σε + τη | a la, en la (femenino)
+στο = σε + το | al, en el (neutro)
+στους = σε + τους | a los, en los (masculino)
+στις = σε + τις | a las, en las (femenino)
+στα = σε + τα | a los, en los (neutro)

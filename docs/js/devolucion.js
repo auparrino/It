@@ -489,6 +489,73 @@
     if (o.hinted || o.retry || o.close || o.fixed) return true;
     return o.ms != null && o.ms > (o.slow != null ? o.slow : slowAfter(o.item));
   }
+  /* What the button tapped is, said without judging it: the verb, its tense and
+     its persons («*hätte*: Konjunktiv II, con *ich* o *er/sie/es*»), or what
+     the word means («*seit*: desde, desde hace»).  D: the dictionary of the
+     language ({form: [word, Spanish, week]}).  "" when it says nothing that tells
+     it from the right answer, or when the why already speaks of it. */
+  function verbo(w) {
+    var l = String(w || "").trim().toLowerCase(), D = root.Diagnosi, C = root.Conj, V = root.VERBOS_DATA, by = {}, k;
+    if (D && D.verbForms && C && C.TENSE_LABELS) {
+      if (/\s/.test(l)) return null;
+      var per = C.PERSONS || ["eu", "tu", "ele/ela", "nós", "vós", "eles/elas"], skip = ((((root.LANG || {}).rules || {}).persons) || {}).skip || [], fs;
+      try { fs = D.verbForms(l) || []; } catch (e) { fs = []; }
+      fs.forEach(function (x) {
+        if (!C.TENSE_LABELS[x.tense] || skip.indexOf(x.p) >= 0) return;
+        k = x.lemma + "|" + x.tense; (by[k] = by[k] || { v: x.lemma, t: C.TENSE_LABELS[x.tense], id: x.tense, p: [] }).p.push(per[x.p]);
+      });
+    } else if (V && V.verbos) V.verbos.forEach(function (v) {
+      Object.keys(v.f || {}).forEach(function (t) {
+        v.f[t].forEach(function (f, p) {
+          if (!f || f.toLowerCase() !== l) return;
+          var T = V.tiempos.filter(function (x) { return x.id === t; })[0];
+          if (!T) return;
+          k = v.v + "|" + t; (by[k] = by[k] || { v: v.v, es: v.es, t: /^[\u0370-\u03ff]/.test(T.n) ? T.es : T.n, id: t, wk: T.week, p: [] }).p.push(v.f[t].length > 1 ? V.personas[p] : "");
+        });
+      });
+    });
+    var r = Object.keys(by).map(function (x) { return by[x]; });
+    if (r.length > 1 && r.some(function (x) { return x.v !== r[0].v; })) return [];   // of two verbs (fui: ser, ir)
+    return r.length ? r : null;
+  }
+  function queEs(given, answer, o) {
+    o = o || {};
+    var g = String(given || "").trim(), a = String(answer || "").trim(), gw = g.split(/\s+/), aw = a.split(/\s+/), D = o.dic || {};
+    // two sentences that differ in one word: that word
+    if (gw.length > 1 && gw.length === aw.length) {
+      var dif = gw.map(function (w, i) { return i; }).filter(function (i) { return gw[i].toLowerCase() !== aw[i].toLowerCase(); });
+      if (dif.length !== 1) return "";
+      var solo = function (w) { return w.replace(/^[«"“(¿¡]+|[»"”).,;:!?…]+$/g, ""); };
+      g = solo(gw[dif[0]]); a = solo(aw[dif[0]]);
+    } else if (gw.length > 1 || aw.length > 1) return "";
+    if (!g || !a || g.toLowerCase() === a.toLowerCase()) return "";
+    if (o.why && String(o.why).toLowerCase().split(/[^a-zà-öø-ÿ\u0370-\u03ff']+/).indexOf(g.toLowerCase()) >= 0) return "";
+    var vg = verbo(g), va = verbo(a), bare = function (l) { return String(l).toLowerCase().replace(/^\S+\s/, ""); };
+    var o2 = function (l) { return l.map(function (p) { return "*" + p + "*"; }).join(", ").replace(/, ([^,]*)$/, " o $1"); };
+    if (vg && va) {
+      var suya = D[g.toLowerCase()];
+      if (!vg.length || !va.length || (suya && suya[0].toLowerCase() === g.toLowerCase() && vg[0].v !== g.toLowerCase())) return "";   // «tomara que»: a word of its own
+      var wk = weekNow(o.week);
+      if (vg.some(function (x) { return x.wk > wk; })) vg = vg.filter(function (x) { return x.wk <= wk; });
+      // «chegaram»: the reading already taught, not the one of three months from now
+      var vistos = vg.filter(function (x) { return plain(x.t, o.week) === x.t; });
+      vg = (vistos.length ? vistos : vg).filter(function (x) { return x.id !== "maisQuePerfeito"; });   // (in pt nobody taps it for what it is: «tomara que»)
+      if (!vg.length || vg.length > 2) return "";
+      var dice = vg.map(function (x) { var p = x.p.filter(function (y, i, l) { return y && l.indexOf(y) === i; }); var inf = /[a-zà-ÿ]$/.test(x.v) && x.v === g.toLowerCase(); if (inf && root.Conj) return "infinitivo"; return (inf ? "infinitivo, o " : "") + plain(x.t, o.week) + (p.length && p.length < 4 ? ", con " + o2(p) : ""); }).filter(function (y, i, l) { return l.indexOf(y) === i; }).join("; o ");
+      if (vg[0].v === va[0].v) return "*" + g + "*: " + dice + ".";
+      // another verb: what it means; its tense only if that too is different
+      if (!vg[0].es && !(D[vg[0].v] || [])[1]) return vg[0].v === g.toLowerCase() ? "" : "*" + g + "*: de *" + vg[0].v + "*, " + dice + ".";
+      var es = vg[0].es || (D[vg[0].v] || [])[1], igual = vg.some(function (x) { return va.some(function (y) { return x.id === y.id && x.p.some(function (q) { return y.p.indexOf(q) >= 0; }); }); });
+      return "*" + g + "*: " + (vg[0].v === g.toLowerCase() ? "" : "de *" + vg[0].v + "*") + (vg[0].v === g.toLowerCase() ? "" : ", ") + "«" + es + "»" + (igual ? "" : "; " + dice) + ".";
+    }
+    // a verb against something that is not one («meinen» of *mein*): the dictionary has the other word
+    if (vg || va) return "";
+    var dg = D[g] || D[g.toLowerCase()], da = D[a] || D[a.toLowerCase()];
+    if (!dg || !da || dg[1] === da[1] || (bare(dg[0]) === bare(da[0]) && /^\S+\s/.test(dg[0])) || dg[2] > weekNow(o.week)) return "";
+    if (dg[0].toLowerCase() !== g.toLowerCase() && /^[a-záéíóúñü]+([aeií]r)(se)?\b/.test(dg[1])) return "";   // «έκλεισα: cerrar» does not say which form it is
+    return "*" + g + "*: " + plain(dg[1], o.week).replace(/\.$/, "") + ".";
+  }
+
   // A category of the diagnosis that is a transfer from Spanish (the
   // package's list): after choosing right, «Esquivaste la trampa».
   function transfer(cat) { return !!cat && (data().transfer || []).indexOf(cat) >= 0; }
@@ -497,7 +564,7 @@
     far: far, near: near, target: target, difiere: difiere, pista: pista, promptVerdict: promptVerdict, farHtml: farHtml,
     maskNote: maskNote, retryNote: retryNote, choicePrompt: choicePrompt,
     plain: plain, tense: tense, tidy: tidy, weekFrom: weekFrom, weekNow: weekNow,
-    slips: slips, slipText: slipText, variant: variant, unsure: unsure, slowAfter: slowAfter, transfer: transfer,
+    slips: slips, slipText: slipText, variant: variant, unsure: unsure, queEs: queEs, slowAfter: slowAfter, transfer: transfer,
     _words: words, _lev: lev,
     _reset: function () { COMPILED = null; }
   };

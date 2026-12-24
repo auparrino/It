@@ -199,6 +199,7 @@ SENSI = {
                 ("portare", "llevar, traer (llevada)", "A1", True)],
     "caldo": [("caldo", "caliente; calor", "A1", False)],
     "certo": [("certo", "¡claro!; cierto, seguro", "A1", False)],
+    "appunto": [("appunto", "justamente, exacto; apunte", "B1", False)],
     "forza": [("forza", "fuerza; ¡vamos!, ¡dale!", "A2", False)],
     "capo": [("capo", "jefe; cabeza", "A2", False)],
     "letto": [("letto", "cama", "A1", False),

@@ -2172,10 +2172,11 @@
   function palabrasTocables(raw, it) {
     var D = glossario || toque, week = Math.min(state.unlocked || 1, 52);
     var pide = it ? nucleo([].concat(it.answer || [], it.accepted || []).join(" ")) : [];
+    var dice = function (s) { return DV ? DV.plain(s) : s; };
     function nota(g) {
-      if (!it) return g[0] + " — " + g[1];
+      if (!it) return g[0] + " — " + dice(g[1]);
       var lema = toque ? g[0].replace(/^(?:der|die|das|ο|η|το|οι|τα)\s+/, "") : g[0];
-      return nucleo(lema).some(function (w) { return pide.indexOf(w) >= 0; }) ? g[1] : lema + " — " + g[1];
+      return nucleo(lema).some(function (w) { return pide.indexOf(w) >= 0; }) ? dice(g[1]) : lema + " — " + dice(g[1]);
     }
     return raw.split(/([A-Za-zÀ-ÿ\u0370-\u03ff]+)/).map(function (t, k) {
       if (k % 2 === 0) return esc(t);
@@ -2930,7 +2931,7 @@
     $("#lesfb").innerHTML = '<div class="feedback ' + (ok ? "giusto" : "sbagliato") + '">' +
       '<div class="verdict">' + (ok ? pick(UI.right) : UI.wasThis) + "</div>" +
       '<div class="sol">' + esc(q.answer) + "</div>" +
-      (ok ? "" : lesRule(q)) +
+      (ok ? "" : queEsHtml(btn.textContent, q.answer, q.why, les.w.week) + lesRule(q)) +
       '<div class="row" style="margin-top:10px"><button class="btn" id="lesnext2">' + UI.next + "</button></div></div>";
     genderPaint($("#lesfb"), ".sol, .note");
     genderPaint(document, ".blk .stem");   // answered: the sentence of the check too
@@ -4121,7 +4122,13 @@
      feedback: Shute 2008), not only the right one. */
   function chosenHtml(it, given, verdict) {
     if (it.src === "oido" || verdict === Engine.VERDICT.RIGHT || !given || !it.options) return "";
-    return '<div class="diff chosen"><span class="k">vos</span> ' + markWords(given, it.answer, "bad") + "</div>";
+    return '<div class="diff chosen"><span class="k">vos</span> ' + markWords(given, it.answer, "bad") + (asksMeaning(it) ? "" : queEsHtml(given, it.answer, it.note, it.week)) + "</div>";
+  }
+  // What the option tapped is («*hätte*: Konjunktiv II, con *ich*»): the rule says
+  // why the good one is good; this, what the other one would have said.
+  function queEsHtml(given, answer, why, week) {
+    var t = DV && DV.queEs ? DV.queEs(given, answer, { dic: glossario || toque, why: why, week: week }) : "";
+    return t ? '<p class="quees">' + mk(t) + "</p>" : "";
   }
 
   /* One line of a vos / bien pair with the words that are not in the other
