@@ -58,7 +58,8 @@ WEEK = {
                 "warn": "El masculino en acusativo lleva **dos** marcas: *den … -en*. *Ich kaufe den blaue Pullover* está mal.",
                 "tip": "Si el artículo cambió respecto del nominativo (*der → den*), el adjetivo también: *-en*.",
                 "q": [
-                    q("Completá: *Ich kaufe den schwarz___ Mantel.*", "-en", ["-en", "-e", "-er"]),
+                    q("Completá: *Ich kaufe den schwarz___ Mantel.*", "-en", ["-en", "-e", "-er"],
+                      why="Masculino y objeto: *den … -en*, dos marcas. Con *-e* sería el sujeto, *der schwarze Mantel*."),
                     q("Completá: *Das neu___ Kleid ist schön.*", "-e", ["-e", "-en", "-es"],
                       why="*das Kleid* es el sujeto y el artículo ya muestra el género: alcanza con *-e*, *das neue Kleid*."),
                 ],

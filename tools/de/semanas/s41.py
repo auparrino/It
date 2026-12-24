@@ -94,7 +94,8 @@ WEEK = {
                 "q": [
                     q("Completá: *aufgrund ___ Krise*", "der", ["der", "die", "den"],
                       why="*aufgrund* pide genitivo, y *die Krise* es femenina: *der Krise*."),
-                    q("Completá: *infolge des ___* (der Streik)", "Streiks", ["Streiks", "Streik", "Streiken"]),
+                    q("Completá: *infolge des ___* (der Streik)", "Streiks", ["Streiks", "Streik", "Streiken"],
+                      why="Genitivo masculino: *des* y además *-s* en el sustantivo, *des Streiks*."),
                 ],
             },
             {
@@ -116,7 +117,8 @@ WEEK = {
                     "El adverbio *infolgedessen* = «como consecuencia (de eso)», al principio de la oración: *Infolgedessen sank der Gewinn.*",
                 ],
                 "q": [
-                    q("«Ante la crisis, la empresa decidió ahorrar»: *___ der Krise beschloss die Firma zu sparen.*", "Angesichts", ["Angesichts", "Anstatt", "Hinsichtlich"]),
+                    q("«Ante la crisis, la empresa decidió ahorrar»: *___ der Krise beschloss die Firma zu sparen.*", "Angesichts", ["Angesichts", "Anstatt", "Hinsichtlich"],
+                      why="*angesichts* es «ante», con el problema a la vista. *hinsichtlich* es «en cuanto a»."),
                     q("«A raíz del incendio, la fábrica cerró»: *___ des Brandes wurde die Fabrik geschlossen.*", "Infolge", ["Infolge", "Mittels", "Bezüglich"],
                       why="El incendio es el hecho del que salió todo: *infolge*. *mittels* es el medio, y *bezüglich*, el tema."),
                 ],
@@ -152,7 +154,8 @@ WEEK = {
                 "warn": "Con *anstatt … zu*, el infinitivo con *zu* va al final, como con *um … zu*: *Anstatt das Problem zu lösen, …* Y con separables, *zu* en el medio: *anstatt anzurufen*.",
                 "more": ["*stattdessen* (adverbio) = «en cambio», «en su lugar»: *Die Firma hat nicht investiert. Stattdessen hat sie Schulden abbezahlt.*"],
                 "q": [
-                    q("«Mediante una aplicación»: ___ einer App", "mittels", ["mittels", "infolge", "hinsichtlich"]),
+                    q("«Mediante una aplicación»: ___ einer App", "mittels", ["mittels", "infolge", "hinsichtlich"],
+                      why="*mittels* + genitivo nombra el medio, «mediante». *infolge* nombra una causa."),
                     q("Completá: *Anstatt die Preise ___ senken, erhöht die Firma sie.*", "zu", ["zu", "um", "dass"],
                       why="*anstatt* + verbo va con *zu*: *anstatt … zu senken*. *um … zu* sería «para»."),
                 ],
@@ -175,7 +178,8 @@ WEEK = {
                 "q": [
                     q("Completá: *innerhalb ___ drei Monaten*", "von", ["von", "der", "des"],
                       why="Sin artículo no se ve el genitivo: entonces *innerhalb von*, con dativo."),
-                    q("«Fuera de la UE»:", "außerhalb der EU", ["außerhalb der EU", "außerhalb die EU", "außer der EU"]),
+                    q("«Fuera de la UE»:", "außerhalb der EU", ["außerhalb der EU", "außerhalb die EU", "außer der EU"],
+                      why="*außerhalb* pide genitivo: *die EU → der EU*. *außer* solo, «salvo», es otra cosa."),
                 ],
             },
             {
@@ -192,7 +196,8 @@ WEEK = {
                 "q": [
                     q("Completá: *___ Bericht zufolge …*", "Dem", ["Dem", "Des", "Den"],
                       why="*zufolge* va detrás y pide dativo: *dem Bericht zufolge*. Casi todas las demás de esta semana piden genitivo."),
-                    q("¿Dónde va *zufolge*?", "detrás del sustantivo", ["detrás del sustantivo", "delante del artículo", "al final de la oración"]),
+                    q("¿Dónde va *zufolge*?", "detrás del sustantivo", ["detrás del sustantivo", "delante del artículo", "al final de la oración"],
+                      why="*dem Bericht zufolge*: primero el sustantivo, en dativo. La que va adelante es *laut*."),
                 ],
             },
             {
@@ -211,7 +216,8 @@ WEEK = {
                 ],
                 "warn": "*wegen dem* en un examen escrito o un mail formal es un error de registro. Y no exageres en la charla: decir *angesichts* en un asado suena a noticiero.",
                 "q": [
-                    q("¿Cuál es la forma del registro escrito?", "wegen des Streiks", ["wegen des Streiks", "wegen dem Streik", "wegen der Streik"]),
+                    q("¿Cuál es la forma del registro escrito?", "wegen des Streiks", ["wegen des Streiks", "wegen dem Streik", "wegen der Streik"],
+                      why="Por escrito, genitivo. *wegen dem Streik* se oye hablando; *wegen der Streik* no existe."),
                     q("*Weil die Nachfrage sinkt* → ___ der sinkenden Nachfrage", "Aufgrund", ["Aufgrund", "Anstatt", "Trotz"],
                       why="Un sustantivo con genitivo, y es la causa: *aufgrund*. *trotz* diría lo contrario."),
                 ],
@@ -233,7 +239,8 @@ WEEK = {
                 "warn": "«Sin decir» no es «ohne sagen»: falta el *zu*, *ohne etwas zu sagen*. Y «sin que nadie lo **notara**» va en **indicativo**: *ohne dass es jemand merkte*, nada de subjuntivo. Con separables, *zu* en el medio: *ohne anzurufen*.",
                 "tip": "*ohne dass* ya es negativo: no agregues *nicht*. *ohne dass er es merkte* = sin que lo notara.",
                 "q": [
-                    q("«Se fue sin saludar»:", "Er ging, ohne zu grüßen.", ["Er ging, ohne zu grüßen.", "Er ging, ohne grüßen.", "Er ging, ohne dass grüßen."]),
+                    q("«Se fue sin saludar»:", "Er ging, ohne zu grüßen.", ["Er ging, ohne zu grüßen.", "Er ging, ohne grüßen.", "Er ging, ohne dass grüßen."],
+                      why="*ohne* + *zu* + infinitivo, con el mismo sujeto. *ohne dass* pide un sujeto y un verbo conjugado."),
                     q("«Entró sin que lo viéramos»:", "Er kam herein, ohne dass wir ihn sahen.", ["Er kam herein, ohne dass wir ihn sahen.", "Er kam herein, ohne uns ihn zu sehen.", "Er kam herein, ohne dass wir ihn nicht sahen."],
                       why="Entró él, no lo vimos nosotros: *ohne dass*. Y ya niega solo: no se le suma *nicht*."),
                     q("«Para que» (otro sujeto) es…", "damit", ["damit", "um … zu", "ohne dass"],

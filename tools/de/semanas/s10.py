@@ -179,7 +179,8 @@ WEEK = {
                 "warn": "*Wie viel kostet die Miete?* se entiende, pero lo habitual es *Wie hoch ist die Miete?* (literalmente, «qué tan alto es el alquiler»).",
                 "more": ["*die WG* (*Wohngemeinschaft*) es un departamento compartido: muy común entre estudiantes. *Zimmer in WG frei* = se alquila pieza en departamento compartido.", "*der Vermieter / die Vermieterin* es quien te alquila; vos sos *der Mieter / die Mieterin*."],
                 "q": [
-                    q("*eine Zweizimmerwohnung* es…", "un dos ambientes", ["un dos ambientes", "un monoambiente", "una casa de dos pisos"]),
+                    q("*eine Zweizimmerwohnung* es…", "un dos ambientes", ["un dos ambientes", "un monoambiente", "una casa de dos pisos"],
+                      why="*Zweizimmer-* cuenta las habitaciones, *zwei Zimmer*, no los pisos. El monoambiente es *Einzimmerwohnung*."),
                     q("«¿Cuánto es el alquiler?» (lo más habitual)", "Wie hoch ist die Miete?", ["Wie hoch ist die Miete?", "Wie groß ist die Miete?", "Wie hoch kostet die Miete?"],
                       why="El alquiler, en alemán, es «alto»: *Wie hoch ist die Miete?* *Wie groß* pregunta por el tamaño."),
                 ],

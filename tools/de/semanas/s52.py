@@ -54,7 +54,8 @@ WEEK = {
                 "warn": "La n-Deklination no lleva *-s* en el genitivo: *des Kollegen*, no *des Kollegens*. Excepción conocida: *der Name → des Namens* (también *der Gedanke, der Glaube*).",
                 "tip": "En el examen, guardá los últimos cinco minutos de *Schreiben* para una sola pasada: buscá cada preposición y cada adjetivo y preguntate qué caso es.",
                 "q": [
-                    q("Completá: *Wegen ___ Streiks fielen alle Züge aus.*", "des", ["des", "dem", "den"]),
+                    q("Completá: *Wegen ___ Streiks fielen alle Züge aus.*", "des", ["des", "dem", "den"],
+                      why="*wegen* + genitivo, y la *-s* de *Streiks* lo confirma: *des Streiks*."),
                     q("Completá: *Ich habe gestern mit ___ Nachbarn gesprochen.* (der Nachbar, uno solo)", "dem", ["dem", "den", "der"],
                       why="*mit* pide dativo y el vecino es uno solo: *dem Nachbarn*, con *-n*. *den Nachbarn* serían varios."),
                 ],
@@ -78,7 +79,8 @@ WEEK = {
                 ],
                 "warn": "*hätte … sollen*: con dos infinitivos, el auxiliar va **antes** en la subordinada: *…, dass du mich **hättest** anrufen sollen*. Y no mezcles los dos irreales: *Wenn ich Zeit gehabt hätte* (pasado) no es *Wenn ich Zeit hätte* (presente).",
                 "q": [
-                    q("Completá como en un diario (Konjunktiv de reemplazo): *Die Politiker sagten, sie ___ keine Lösung gefunden.*", "hätten", ["hätten", "haben", "habe"]),
+                    q("Completá como en un diario (Konjunktiv de reemplazo): *Die Politiker sagten, sie ___ keine Lösung gefunden.*", "hätten", ["hätten", "haben", "habe"],
+                      why="*sie haben* no se distingue del indicativo, y por eso se usa el Konjunktiv II: *hätten*. *habe* es de uno solo."),
                     q("Completá: *Du ___ mich anrufen sollen!*", "hättest", ["hättest", "würdest", "wärst"],
                       why="«Me tendrías que haber llamado»: con dos infinitivos, *anrufen sollen*, va *hättest*."),
                 ],
@@ -102,7 +104,8 @@ WEEK = {
                 ],
                 "warn": "En el Perfekt de la pasiva el participio de *werden* es *worden*, sin *ge-*: *ist gebaut **worden***. *ist gebaut geworden* es un error clásico.",
                 "q": [
-                    q("Completá: *Das Rathaus ist 1890 gebaut ___.*", "worden", ["worden", "geworden", "gewesen"]),
+                    q("Completá: *Das Rathaus ist 1890 gebaut ___.*", "worden", ["worden", "geworden", "gewesen"],
+                      why="Ya hay un participio, *gebaut*: en la pasiva va *worden*, sin *ge-*. *geworden* es volverse algo."),
                     q("*Das kann man nicht reparieren* =", "Das ist nicht zu reparieren.", ["Das ist nicht zu reparieren.", "Das hat nicht zu reparieren.", "Das wird nicht reparieren."],
                       why="*ist nicht zu* + infinitivo es «no se puede»: lo mismo que *kann man nicht*."),
                 ],
@@ -168,8 +171,10 @@ WEEK = {
                 ],
                 "tip": "En *Schreiben*, la consigna suele traer varios puntos que tenés que tratar todos. Tachá cada punto cuando lo hayas desarrollado: un punto olvidado resta más que un error de caso.",
                 "q": [
-                    q("¿Cuántos módulos tiene un examen C1 como el Goethe?", "cuatro", ["cuatro", "dos", "seis"]),
-                    q("¿Qué suele pedir *Schreiben*?", "un texto argumentativo y un texto formal", ["un texto argumentativo y un texto formal", "un mail informal a un amigo", "una descripción de fotos"]),
+                    q("¿Cuántos módulos tiene un examen C1 como el Goethe?", "cuatro", ["cuatro", "dos", "seis"],
+                      why="Leer, escuchar, escribir y hablar: *Lesen, Hören, Schreiben, Sprechen*."),
+                    q("¿Qué suele pedir *Schreiben*?", "un texto argumentativo y un texto formal", ["un texto argumentativo y un texto formal", "un mail informal a un amigo", "una descripción de fotos"],
+                      why="Un aporte a un foro, con tu postura, y un mensaje formal. El mail a un amigo es de niveles más bajos."),
                 ],
             },
             {
@@ -190,8 +195,10 @@ WEEK = {
                 ],
                 "warn": "*Meines Erachtens* ya significa «en mi opinión»: no le sumes *nach* (*meines Erachtens nach* es un error frecuente). Lo que va con *nach* es *meiner Meinung nach*.",
                 "q": [
-                    q("Completá: *Meines ___ ist das keine gute Lösung.*", "Erachtens", ["Erachtens", "Erachtens nach", "Meinung"]),
-                    q("¿Cómo cerrás un mail formal?", "Mit freundlichen Grüßen", ["Mit freundlichen Grüßen", "Liebe Grüße", "Bis bald"]),
+                    q("Completá: *Meines ___ ist das keine gute Lösung.*", "Erachtens", ["Erachtens", "Erachtens nach", "Meinung"],
+                      why="*Meines Erachtens*, en genitivo y sin *nach*. *Meinung* es femenino: *Meiner Meinung nach*."),
+                    q("¿Cómo cerrás un mail formal?", "Mit freundlichen Grüßen", ["Mit freundlichen Grüßen", "Liebe Grüße", "Bis bald"],
+                      why="Es la despedida neutra y formal. *Liebe Grüße* es para gente cercana."),
                 ],
             },
             {
@@ -213,7 +220,8 @@ WEEK = {
                 "warn": "*Das ist falsch* o *Sie haben keine Ahnung* suenan agresivos en una discusión de examen. Suavizá con *etwas, eigentlich, doch* (semana 46): *Das sehe ich eigentlich etwas anders.*",
                 "tip": "*Ich drücke dir die Daumen!* (semana 44): eso te decimos nosotros. *Viel Erfolg bei der Prüfung!*",
                 "q": [
-                    q("¿Cómo discrepás con cortesía?", "Das sehe ich etwas anders.", ["Das sehe ich etwas anders.", "Das ist Quatsch.", "Sie haben keine Ahnung."]),
+                    q("¿Cómo discrepás con cortesía?", "Das sehe ich etwas anders.", ["Das sehe ich etwas anders.", "Das ist Quatsch.", "Sie haben keine Ahnung."],
+                      why="Muestra el desacuerdo sin atacar: «lo veo algo distinto». Las otras discuten a la persona, no la idea."),
                     q("Necesitás unos segundos para pensar:", "Lassen Sie mich kurz überlegen.", ["Lassen Sie mich kurz überlegen.", "Lassen Sie mir kurz überlegen.", "Lassen Sie mich kurz zu überlegen."],
                       why="*lassen* lleva la persona en acusativo, *mich*, y el otro verbo sin *zu*."),
                 ],

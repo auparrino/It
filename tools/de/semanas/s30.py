@@ -96,7 +96,8 @@ WEEK = {
                 "warn": "En la subordinada, el auxiliar va al **final**, después del participio: *wenn ich das gewusst **hätte***, no *wenn ich hätte das gewusst*.",
                 "tip": "Compará con la semana 25: *Wenn ich Zeit hätte, würde ich kommen* (hoy, todavía posible) ↔ *Wenn ich Zeit gehabt hätte, wäre ich gekommen* (ayer, ya no).",
                 "q": [
-                    q("Completá: *Wenn ich das gewusst ___, wäre ich gekommen.*", "hätte", ["hätte", "wäre", "würde"]),
+                    q("Completá: *Wenn ich das gewusst ___, wäre ich gekommen.*", "hätte", ["hätte", "wäre", "würde"],
+                      why="*wissen* va con *haben*: *gewusst hätte*. *wäre* aparece en la otra mitad, porque *kommen* va con *sein*."),
                     q("«Si hubieras venido, te habrías divertido.»", "Wenn du gekommen wärst, hättest du dich amüsiert.", ["Wenn du gekommen wärst, hättest du dich amüsiert.", "Wenn du gekommen hättest, wärst du dich amüsiert.", "Wenn du wärst gekommen, hättest du dich amüsiert."],
                       why="*kommen* va con *sein*: *gekommen wärst*. *sich amüsieren* va con *haben*: *hättest dich amüsiert*."),
                 ],
@@ -164,7 +165,8 @@ WEEK = {
                 "warn": "El castellano usa un subjuntivo de pasado («como si **supiera**») aunque hable de ahora; el alemán, el Konjunktiv II **presente**: *als ob er alles wüsste*. No hace falta ningún pasado.",
                 "more": ["*als ob* con Konjunktiv II pasado (*als ob nichts gewesen wäre*) lo ves en la semana 43."],
                 "q": [
-                    q("Completá: *Er tut so, als ob er krank ___.*", "wäre", ["wäre", "hätte", "würde"]),
+                    q("Completá: *Er tut so, als ob er krank ___.*", "wäre", ["wäre", "hätte", "würde"],
+                      why="*krank* va con *sein*, y en Konjunktiv II es *wäre*. *würde* necesitaría un infinitivo atrás."),
                     q("«Hace como si no me viera.»", "Er tut so, als ob er mich nicht sehen würde.", ["Er tut so, als ob er mich nicht sehen würde.", "Er tut so, als ob er würde mich nicht sehen.", "Er tut so, als ob er sieht mich nicht."],
                       why="Con *als ob* el verbo conjugado cierra la oración: *sehen würde*."),
                 ],
@@ -184,7 +186,8 @@ WEEK = {
                 "warn": "Con *als* solo, el verbo va **inmediatamente después**: *als wäre er müde*. *als er müde wäre* está mal, y *als er müde war* es otra cosa: «cuando estaba cansado».",
                 "tip": "Es el mismo *als* de los recuerdos (*als ich klein war*), pero el orden y el Konjunktiv le cambian el sentido.",
                 "q": [
-                    q("Transformá: *…, als ob er reich wäre.*", "…, als wäre er reich.", ["…, als wäre er reich.", "…, als er reich wäre.", "…, als er wäre reich."]),
+                    q("Transformá: *…, als ob er reich wäre.*", "…, als wäre er reich.", ["…, als wäre er reich.", "…, als er reich wäre.", "…, als er wäre reich."],
+                      why="Sin el *ob*, el verbo se corre al lado de *als*: *als wäre er*. Si queda al final, hace falta *als ob*."),
                 ],
             },
         ],

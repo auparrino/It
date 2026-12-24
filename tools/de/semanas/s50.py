@@ -49,7 +49,8 @@ WEEK = {
                 "warn": "«Esto» referido a una idea entera es *dies* o *das*, no *dieser* ni *dieses* con sustantivo implícito: *Dies zeigt, dass …*",
                 "tip": "*Dies* es la palabra de remisión más típica de los textos académicos; en el habla, *das*.",
                 "q": [
-                    q("Completá: *Die Preise sind gestiegen. ___ zeigt, dass die Nachfrage groß ist.*", "Dies", ["Dies", "Dieser", "Welches"]),
+                    q("Completá: *Die Preise sind gestiegen. ___ zeigt, dass die Nachfrage groß ist.*", "Dies", ["Dies", "Dieser", "Welches"],
+                      why="Retoma toda la oración anterior, no un sustantivo: neutro, *dies*. *dieser* buscaría un masculino."),
                     q("Completá: *___ ist klar: Wir brauchen mehr Zeit.*", "Eines", ["Eines", "Einer", "Ein"],
                       why="*Eines* anuncia una sola cosa y es neutro, como *das*: «una cosa está clara»."),
                 ],
@@ -71,7 +72,8 @@ WEEK = {
                 "warn": "*Letzterer* retoma lo **último mencionado**, no «el último de una serie» en el tiempo. Y concuerda en género con aquello a lo que remite: *die Assistentin* → *Letztere*.",
                 "more": ["*derselbe* se escribe junto y declina las dos partes: *demselben, derselben, denselben*. En registro neutro, *der gleiche* se usa a menudo igual (*das gleiche Auto*), aunque en sentido estricto *derselbe* es «el mismo ejemplar»."],
                 "q": [
-                    q("*Paris und Rom sind schön; ___ ist aber teurer.* (Rom; los nombres de ciudad son neutros)", "Letzteres", ["Letzteres", "Letzterer", "Letztere"]),
+                    q("*Paris und Rom sind schön; ___ ist aber teurer.* (Rom; los nombres de ciudad son neutros)", "Letzteres", ["Letzteres", "Letzterer", "Letztere"],
+                      why="Roma se nombró última, y las ciudades son neutras: *Letzteres*. *Letzterer* sería masculino."),
                     q("*Kaffee oder Tee? ___ macht mich nervös.* (el café)", "Ersterer", ["Ersterer", "Erstere", "Letzterer"],
                       why="El café va primero en la lista y es masculino: *Ersterer*. *Letzterer* sería el té."),
                 ],
@@ -96,7 +98,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Sie hat die Prüfung bestanden, ___ niemand gerechnet hatte.*", "womit", ["womit", "was", "wodurch"],
                       why="El verbo es *rechnen mit*: con lo cual nadie contaba, *womit*."),
-                    q("Completá: *Er hat sich entschuldigt, ___ mich überrascht hat.*", "was", ["was", "das", "der"]),
+                    q("Completá: *Er hat sich entschuldigt, ___ mich überrascht hat.*", "was", ["was", "das", "der"],
+                      why="Se refiere a toda la acción, «lo cual»: *was*. *das* necesitaría un sustantivo neutro antes."),
                 ],
             },
             {
@@ -159,7 +162,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Alles in allem ___.*", "war es ein gutes Jahr", ["war es ein gutes Jahr", "es war ein gutes Jahr", "es ein gutes Jahr war"],
                       why="*Alles in allem* ocupa el primer lugar: sigue *war*, y después *es*."),
-                    q("¿Qué significa *unterm Strich*?", "en resumidas cuentas", ["en resumidas cuentas", "entre líneas", "por debajo de lo esperado"]),
+                    q("¿Qué significa *unterm Strich*?", "en resumidas cuentas", ["en resumidas cuentas", "entre líneas", "por debajo de lo esperado"],
+                      why="Es el resultado debajo de la raya de la suma. «Entre líneas» es *zwischen den Zeilen*."),
                 ],
             },
             {
@@ -179,8 +183,10 @@ WEEK = {
                 ],
                 "warn": "«Llegar a la conclusión» es *zu **dem** Schluss kommen* (o *zum Schluss kommen, dass*), no *zur Konklusion*. Y *der Schluss* acá es «la conclusión», no «el final».",
                 "q": [
-                    q("Completá: *Der Text befasst sich ___ der Frage, ob …*", "mit", ["mit", "von", "über"]),
-                    q("Completá: *Abschließend kommt der Autor zu dem ___, dass …*", "Schluss", ["Schluss", "Ende", "Abschluss"]),
+                    q("Completá: *Der Text befasst sich ___ der Frage, ob …*", "mit", ["mit", "von", "über"],
+                      why="*sich befassen mit* + dativo: ocuparse de. El «de» tienta a poner *von*."),
+                    q("Completá: *Abschließend kommt der Autor zu dem ___, dass …*", "Schluss", ["Schluss", "Ende", "Abschluss"],
+                      why="*zu dem Schluss kommen*, llegar a la conclusión. *Ende* es el final de algo, no lo que se deduce."),
                 ],
             },
             {

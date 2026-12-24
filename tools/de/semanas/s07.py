@@ -44,7 +44,8 @@ WEEK = {
                 "q": [
                     q("¿Qué oración es correcta?", "Ich kann gut kochen.", ["Ich kann gut kochen.", "Ich kann kochen gut.", "Ich kann gut kocht."],
                       why="El verbo modal va segundo y el otro cierra la oración, en infinitivo: *Ich kann gut kochen*."),
-                    q("¿Dónde va el infinitivo?", "al final", ["al final", "en la posición 2", "al principio"]),
+                    q("¿Dónde va el infinitivo?", "al final", ["al final", "en la posición 2", "al principio"],
+                      why="El modal va segundo y el infinitivo cierra: *Ich kann heute nicht kommen*. En castellano van juntos, y de ahí sale el error."),
                 ],
             },
             {
@@ -68,7 +69,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Sie (ella) ___ gut singen.*", "kann", ["kann", "kannst", "können"],
                       why="En los modales, *ich* y *er/sie* son iguales y no llevan *-t*: *sie kann*. *kannst* es de *du*."),
-                    q("*Ich kann schwimmen* significa…", "Sé nadar.", ["Sé nadar.", "Quiero nadar.", "Tengo que nadar."]),
+                    q("*Ich kann schwimmen* significa…", "Sé nadar.", ["Sé nadar.", "Quiero nadar.", "Tengo que nadar."],
+                      why="*können* también es «saber hacer». «Quiero nadar» sería *ich will*, y «tengo que», *ich muss*."),
                 ],
             },
             {

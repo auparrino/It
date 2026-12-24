@@ -83,7 +83,8 @@ WEEK = {
                 "warn": "*der Mann, der wohnt nebenan* está mal: en la relativa el verbo no va segundo, va al final: *der Mann, der nebenan wohnt*.",
                 "tip": "Fijate que en castellano el subjuntivo marca lo que buscás y no conocés («un departamento que **cueste** poco»); en alemán, indicativo normal: *eine Wohnung, die wenig **kostet***.",
                 "q": [
-                    q("¿Qué orden es correcto?", "Das ist die Frau, die gestern angerufen hat.", ["Das ist die Frau, die gestern angerufen hat.", "Das ist die Frau, die hat gestern angerufen.", "Das ist die Frau, die gestern hat angerufen."]),
+                    q("¿Qué orden es correcto?", "Das ist die Frau, die gestern angerufen hat.", ["Das ist die Frau, die gestern angerufen hat.", "Das ist die Frau, die hat gestern angerufen.", "Das ist die Frau, die gestern hat angerufen."],
+                      why="En la relativa el verbo conjugado cierra: primero el participio y último *hat*."),
                     q("Completá: *Ich kaufe das Handy, ___.*", "das mir gefällt", ["das mir gefällt", "das gefällt mir", "der mir gefällt"],
                       why="*das Handy* da *das*, y en la relativa el verbo va al final: *das mir gefällt*."),
                 ],

@@ -86,7 +86,8 @@ WEEK = {
                 "warn": "«Ich muss früh auf stehen» o «Ich muss früh stehe auf» están mal: con modal, el infinitivo va entero y en una palabra: *aufstehen*.",
                 "tip": "Pista: si el prefijo también existe como palabra suelta (*auf, an, mit, ab, ein* ~ *in*), casi siempre se separa. *be-* y *ver-* no son palabras solas: no se separan.",
                 "q": [
-                    q("¿Qué oración es correcta?", "Ich will heute einkaufen.", ["Ich will heute einkaufen.", "Ich will heute kaufen ein.", "Ich will einkaufen heute."]),
+                    q("¿Qué oración es correcta?", "Ich will heute einkaufen.", ["Ich will heute einkaufen.", "Ich will heute kaufen ein.", "Ich will einkaufen heute."],
+                      why="Con un modal, el separable no se separa: va entero y al final de todo. *kaufen ein* nunca aparece así."),
                     q("¿Cuál **no** es separable?", "besuchen", ["besuchen", "anrufen", "mitkommen"],
                       why="*be-* nunca se separa: *ich besuche dich*. *an-* y *mit-* sí: *ich rufe an*, *ich komme mit*."),
                 ],
@@ -155,7 +156,8 @@ WEEK = {
                 "q": [
                     q("«¿Tenés tiempo el viernes?»", "Hast du am Freitag Zeit?", ["Hast du am Freitag Zeit?", "Bist du am Freitag Zeit?", "Hast du im Freitag Zeit?"],
                       why="«Tener tiempo» es con *haben*, y los días van con *am*: *Hast du am Freitag Zeit?*"),
-                    q("*der Termin* es…", "el turno, la cita", ["el turno, la cita", "el final", "el término"]),
+                    q("*der Termin* es…", "el turno, la cita", ["el turno, la cita", "el final", "el término"],
+                      why="*Termin* se parece a «término», pero es la hora acordada, con el médico o con quien sea. El final es *das Ende*."),
                 ],
             },
             {

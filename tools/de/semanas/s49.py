@@ -55,8 +55,10 @@ WEEK = {
                 "warn": "En castellano, el «se» impersonal no concuerda siempre con nada. En alemán, si hay un sujeto en plural, el verbo va en plural: *Im Folgenden **werden** die Ergebnisse dargestellt* (no *wird*).",
                 "tip": "*man* no está prohibido (*Man kann feststellen, dass …*), pero un texto lleno de *man* suena a redacción escolar. Alterná con la pasiva y con *sich lassen*.",
                 "q": [
-                    q("Completá: *___ wird angenommen, dass die Zahl steigt.*", "Es", ["Es", "Man", "Das"]),
-                    q("Completá: *Im Folgenden ___ zwei Modelle verglichen.*", "werden", ["werden", "wird", "ist"]),
+                    q("Completá: *___ wird angenommen, dass die Zahl steigt.*", "Es", ["Es", "Man", "Das"],
+                      why="Con pasiva y sin sujeto, el primer lugar lo llena *es*. *man* pediría el verbo activo: *Man nimmt an*."),
+                    q("Completá: *Im Folgenden ___ zwei Modelle verglichen.*", "werden", ["werden", "wird", "ist"],
+                      why="El sujeto es *zwei Modelle*, plural: *werden verglichen*. *Im Folgenden* solo ocupa el lugar."),
                 ],
             },
             {
@@ -71,8 +73,10 @@ WEEK = {
                 "warn": "*Der Text handelt sich um …* está mal. O *Der Text **handelt von** …* (trata de, cuenta), o *Bei dem Text **handelt es sich um** einen Essay* (el texto es un ensayo). En *sich handeln um*, el sujeto es siempre *es*.",
                 "tip": "No las confundas: *In dem Text geht es um …* dice el **tema** (el texto trata de…); *Bei dem Text handelt es sich um …* dice **qué es** (el texto es un ensayo, una carta…). Las dos sirven en un trabajo escrito.",
                 "q": [
-                    q("Completá: *Bei dem Artikel handelt ___ sich um eine Glosse.*", "es", ["es", "er", "man"]),
-                    q("¿Cuál es correcta?", "Der Roman handelt von einer Familie in Wien.", ["Der Roman handelt von einer Familie in Wien.", "Der Roman handelt sich um eine Familie in Wien.", "Der Roman handelt es um eine Familie in Wien."]),
+                    q("Completá: *Bei dem Artikel handelt ___ sich um eine Glosse.*", "es", ["es", "er", "man"],
+                      why="*sich handeln um* tiene siempre el mismo sujeto, *es*. Con *er* o *man* no existe."),
+                    q("¿Cuál es correcta?", "Der Roman handelt von einer Familie in Wien.", ["Der Roman handelt von einer Familie in Wien.", "Der Roman handelt sich um eine Familie in Wien.", "Der Roman handelt es um eine Familie in Wien."],
+                      why="Un libro *handelt von*. *sich handeln um* no admite otro sujeto que *es*."),
                 ],
             },
             {
@@ -112,7 +116,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Es ist davon ___, dass …*", "auszugehen", ["auszugehen", "zu ausgehen", "ausgegangen"],
                       why="*ausgehen* se separa: el *zu* va en el medio, *aus-zu-gehen*."),
-                    q("¿Qué significa *Das Risiko ist nicht zu unterschätzen*?", "No hay que subestimar el riesgo.", ["No hay que subestimar el riesgo.", "El riesgo no es subestimado.", "El riesgo no fue subestimado."]),
+                    q("¿Qué significa *Das Risiko ist nicht zu unterschätzen*?", "No hay que subestimar el riesgo.", ["No hay que subestimar el riesgo.", "El riesgo no es subestimado.", "El riesgo no fue subestimado."],
+                      why="*ist nicht zu* + infinitivo es «no se debe» o «no se puede». Un hecho sería *wurde … unterschätzt*."),
                 ],
             },
             {
@@ -130,7 +135,8 @@ WEEK = {
                 "q": [
                     q("*die Aufgabe, die gelöst werden muss* =", "die zu lösende Aufgabe", ["die zu lösende Aufgabe", "die lösende Aufgabe", "die zu gelöste Aufgabe"],
                       why="*zu* + participio en *-d* es «que hay que…»: *die zu lösende Aufgabe*. Sin *zu*, resolvería ella."),
-                    q("*Sie haben das Formular auszufüllen* significa…", "Tienen que completar el formulario.", ["Tienen que completar el formulario.", "Completaron el formulario.", "Pueden completar el formulario si quieren."]),
+                    q("*Sie haben das Formular auszufüllen* significa…", "Tienen que completar el formulario.", ["Tienen que completar el formulario.", "Completaron el formulario.", "Pueden completar el formulario si quieren."],
+                      why="*haben + zu* obliga. Ya hecho sería *haben … ausgefüllt*, con participio."),
                 ],
             },
             {
@@ -154,7 +160,8 @@ WEEK = {
                 ],
                 "warn": "El sustantivo del FVG no lleva el artículo que vos quieras: es fijo. *in Betracht ziehen* (sin artículo), *zur Sprache bringen* (con *zur*), *unter Beweis stellen*. Aprendelos como bloque.",
                 "q": [
-                    q("Completá: *Wir sollten diese Möglichkeit in Betracht ___.*", "ziehen", ["ziehen", "stellen", "nehmen"]),
+                    q("Completá: *Wir sollten diese Möglichkeit in Betracht ___.*", "ziehen", ["ziehen", "stellen", "nehmen"],
+                      why="*in Betracht ziehen*, tomar en cuenta. *nehmen* tienta por nuestro «tomar»."),
                     q("Completá: *Sie hat ihre Meinung klar zum Ausdruck ___.*", "gebracht", ["gebracht", "gestellt", "gezogen"],
                       why="La expresión es *zum Ausdruck bringen*: con *zum* va *bringen*, y su participio es *gebracht*."),
                 ],
@@ -170,7 +177,8 @@ WEEK = {
                 ],
                 "warn": "«Tomar posición» no es *Position nehmen*: es *Stellung nehmen **zu*** + Dat. Y «hacer una crítica» en registro formal es *Kritik **üben** an*, no *Kritik machen*.",
                 "q": [
-                    q("Completá: *Die neue Regel tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Wirkung"]),
+                    q("Completá: *Die neue Regel tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Wirkung"],
+                      why="*in Kraft treten*, entrar en vigor. *in Gang* se *kommt*."),
                     q("Completá: *Er hat zu dem Thema Stellung ___.*", "genommen", ["genommen", "gegeben", "gemacht"],
                       why="*Stellung nehmen* es pronunciarse sobre algo: *genommen*."),
                 ],
@@ -192,8 +200,10 @@ WEEK = {
                 ],
                 "tip": "Con estos pares podés variar sin repetir *werden*: *Das Thema wurde angesprochen* → *Das Thema kam zur Sprache*.",
                 "q": [
-                    q("*Das Verfahren wird oft angewendet* =", "Das Verfahren findet oft Anwendung.", ["Das Verfahren findet oft Anwendung.", "Das Verfahren bringt oft Anwendung.", "Das Verfahren stellt oft Anwendung."]),
-                    q("Pasivo de *etwas zur Diskussion stellen*:", "zur Diskussion stehen", ["zur Diskussion stehen", "zur Diskussion kommen lassen", "zur Diskussion ziehen"]),
+                    q("*Das Verfahren wird oft angewendet* =", "Das Verfahren findet oft Anwendung.", ["Das Verfahren findet oft Anwendung.", "Das Verfahren bringt oft Anwendung.", "Das Verfahren stellt oft Anwendung."],
+                      why="*Anwendung finden* equivale a la pasiva: es aplicado. Los otros verbos no van con *Anwendung*."),
+                    q("Pasivo de *etwas zur Diskussion stellen*:", "zur Diskussion stehen", ["zur Diskussion stehen", "zur Diskussion kommen lassen", "zur Diskussion ziehen"],
+                      why="El par es *stellen* (alguien lo plantea) y *stehen* (ya está planteado). *kommen lassen* sería dejar que llegue."),
                 ],
             },
         ],

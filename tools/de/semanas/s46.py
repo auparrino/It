@@ -50,7 +50,8 @@ WEEK = {
                 "warn": "Muchas de estas palabras tienen **otro** significado con acento o en otra posición: *ja* (sí), *doch* (sí, ante una pregunta negativa), *eben* (plano; recién), *schon* (ya), *denn* (porque). Como partículas, no se traducen así.",
                 "tip": "Escuchá una serie o un podcast en alemán prestando atención solo a estas palabritas: aparecen en casi cada oración.",
                 "q": [
-                    q("¿Dónde va una partícula modal?", "en el campo medio, después del verbo conjugado", ["en el campo medio, después del verbo conjugado", "siempre en la posición 1", "al final, después de todo"]),
+                    q("¿Dónde va una partícula modal?", "en el campo medio, después del verbo conjugado", ["en el campo medio, después del verbo conjugado", "siempre en la posición 1", "al final, después de todo"],
+                      why="Nunca abre ni cierra la oración: vive en el medio, casi siempre después de los pronombres."),
                     q("*Was ist denn los?* suena…", "interesado o preocupado", ["interesado o preocupado", "más formal", "más distante y frío"],
                       why="*denn* en una pregunta muestra interés: «¿qué pasa?». No la hace ni formal ni fría."),
                 ],
@@ -74,7 +75,8 @@ WEEK = {
                 "warn": "El *doch* partícula no es el de las respuestas: *Kommst du nicht? – Doch!* (¡sí!) lleva acento y va solo. En *Ich habe doch keine Zeit*, *doch* no lleva acento.",
                 "tip": "Nuestro «¡pero si…!» de queja (*¡Pero si te lo dije!*) es casi siempre *doch*: *Ich habe es dir doch gesagt!*",
                 "q": [
-                    q("«¡Pero si te lo dije ayer!»", "Ich habe es dir doch gestern gesagt!", ["Ich habe es dir doch gestern gesagt!", "Ich habe es dir ja gestern nicht gesagt!", "Ich habe doch es dir gestern gesagt!"]),
+                    q("«¡Pero si te lo dije ayer!»", "Ich habe es dir doch gestern gesagt!", ["Ich habe es dir doch gestern gesagt!", "Ich habe es dir ja gestern nicht gesagt!", "Ich habe doch es dir gestern gesagt!"],
+                      why="*doch* recuerda algo que el otro niega u olvidó, y va después de los pronombres *es dir*."),
                     q("*Du bist ja ganz blass!* expresa…", "sorpresa", ["sorpresa", "un reproche", "una suposición"],
                       why="*ja* en una exclamación es «¡pero mirá!»: recién lo notaste. No reprocha nada."),
                 ],
@@ -92,8 +94,10 @@ WEEK = {
                 "warn": "El orden es fijo: ***doch mal***, nunca *mal doch*. Y *mal* no es nuestro «mal» (eso es *schlecht*): es lo que queda de *einmal*.",
                 "tip": "Un imperativo seco (*Komm her!*) puede sonar a orden militar. *Komm mal her!* es lo que dice cualquiera.",
                 "q": [
-                    q("¿Qué orden es correcto?", "Ruf doch mal an!", ["Ruf doch mal an!", "Ruf mal doch an!", "Ruf an doch mal!"]),
-                    q("*Kannst du mal das Fenster aufmachen?* suena…", "como un pedido amable y casual", ["como un pedido amable y casual", "como una orden seca", "como una pregunta sobre si sos capaz de abrirla"]),
+                    q("¿Qué orden es correcto?", "Ruf doch mal an!", ["Ruf doch mal an!", "Ruf mal doch an!", "Ruf an doch mal!"],
+                      why="El orden es fijo: *doch* antes que *mal*, y *an* cierra la oración."),
+                    q("*Kannst du mal das Fenster aufmachen?* suena…", "como un pedido amable y casual", ["como un pedido amable y casual", "como una orden seca", "como una pregunta sobre si sos capaz de abrirla"],
+                      why="*mal* le saca peso al pedido, «un toque». Nadie duda de que puedas abrirla."),
                 ],
             },
             {
@@ -108,8 +112,10 @@ WEEK = {
                 "warn": "*eben* también es adjetivo (plano: *eine ebene Fläche*) y adverbio de tiempo (*Er ist eben gegangen* = se acaba de ir). El contexto decide.",
                 "tip": "*Pech gehabt, das ist eben so.* Esa resignación tan alemana es tu *eben* / *halt*.",
                 "q": [
-                    q("«Y bueno, es así.»", "Das ist halt so.", ["Das ist halt so.", "Das ist mal so.", "Das ist denn so."]),
-                    q("*halt* suena sobre todo…", "coloquial y del sur", ["coloquial y del sur", "formal y escrito", "antiguo"]),
+                    q("«Y bueno, es así.»", "Das ist halt so.", ["Das ist halt so.", "Das ist mal so.", "Das ist denn so."],
+                      why="*halt* es resignación: es lo que hay. *mal* y *denn* van en pedidos y en preguntas."),
+                    q("*halt* suena sobre todo…", "coloquial y del sur", ["coloquial y del sur", "formal y escrito", "antiguo"],
+                      why="En el sur se oye *halt*; en el norte, más *eben*. En un informe no va ninguna."),
                 ],
             },
             {
@@ -144,8 +150,10 @@ WEEK = {
                 "warn": "*denn* como partícula va **solo en preguntas**. En una afirmación, *denn* es el conector «porque» (semana 18) y va en posición 0: *Ich bleibe zu Hause, denn ich bin krank*.",
                 "tip": "Combinados: *Wie heißt du denn eigentlich?*: primero *denn*, después *eigentlich*.",
                 "q": [
-                    q("¿En qué tipo de oración *denn* es partícula modal?", "en preguntas", ["en preguntas", "en órdenes", "en afirmaciones"]),
-                    q("«Che, ¿y vos dónde vivís?» (cambio de tema)", "Wo wohnst du eigentlich?", ["Wo wohnst du eigentlich?", "Wo wohnst du halt?", "Wo wohnst du eben?"]),
+                    q("¿En qué tipo de oración *denn* es partícula modal?", "en preguntas", ["en preguntas", "en órdenes", "en afirmaciones"],
+                      why="Ahí muestra interés: *Was ist denn los?* En una afirmación, *denn* es «porque»."),
+                    q("«Che, ¿y vos dónde vivís?» (cambio de tema)", "Wo wohnst du eigentlich?", ["Wo wohnst du eigentlich?", "Wo wohnst du halt?", "Wo wohnst du eben?"],
+                      why="*eigentlich* cambia de tema como quien no quiere la cosa. *halt* y *eben* no van en preguntas."),
                 ],
             },
             {
@@ -167,8 +175,10 @@ WEEK = {
                 "warn": "*ruhig* como adjetivo es «tranquilo, silencioso» (*ein ruhiges Zimmer*). Como partícula da permiso: *Iss ruhig!* = comé nomás, no hay problema.",
                 "tip": "*etwa* fuera de las preguntas es «aproximadamente» (*etwa zehn Leute*). En *Bist du etwa krank?* es partícula: «¿no me digas que…?».",
                 "q": [
-                    q("«¡Ni se te ocurra llegar tarde!»", "Komm bloß nicht zu spät!", ["Komm bloß nicht zu spät!", "Komm ruhig zu spät!", "Komm etwa zu spät!"]),
-                    q("*Du kannst ruhig das Fenster aufmachen.* significa…", "Abrí la ventana nomás, no hay problema.", ["Abrí la ventana nomás, no hay problema.", "Abrí la ventana sin hacer ruido.", "Tenés que abrir la ventana."]),
+                    q("«¡Ni se te ocurra llegar tarde!»", "Komm bloß nicht zu spät!", ["Komm bloß nicht zu spät!", "Komm ruhig zu spät!", "Komm etwa zu spät!"],
+                      why="*bloß* + imperativo negado es una advertencia. *ruhig* hace lo contrario: da permiso."),
+                    q("*Du kannst ruhig das Fenster aufmachen.* significa…", "Abrí la ventana nomás, no hay problema.", ["Abrí la ventana nomás, no hay problema.", "Abrí la ventana sin hacer ruido.", "Tenés que abrir la ventana."],
+                      why="Como partícula, *ruhig* da permiso. «Sin ruido» sería *leise*."),
                 ],
             },
             {
@@ -189,7 +199,8 @@ WEEK = {
                 "warn": "No llenes de partículas un texto formal: en una carta (semana 45) o en un informe sobran. Son de la **lengua hablada** y de los mensajes entre conocidos.",
                 "tip": "Si dudás, empezá por tres combinaciones seguras: *doch mal* (invitar), *ja wohl* (indignarte) y *denn eigentlich* (preguntar).",
                 "q": [
-                    q("¿Qué orden es correcto?", "Komm doch mal vorbei!", ["Komm doch mal vorbei!", "Komm mal doch vorbei!", "Komm vorbei doch mal!"]),
+                    q("¿Qué orden es correcto?", "Komm doch mal vorbei!", ["Komm doch mal vorbei!", "Komm mal doch vorbei!", "Komm vorbei doch mal!"],
+                      why="*doch* antes que *mal*, y el prefijo *vorbei* al final de todo."),
                     q("*Das ist ja wohl nicht dein Ernst!* expresa…", "indignación", ["indignación", "sorpresa agradable", "una suposición neutra"],
                       why="*ja wohl* + *nicht dein Ernst*: «no me vas a decir que va en serio». Es enojo."),
                 ],

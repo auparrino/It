@@ -141,7 +141,8 @@ WEEK = {
                 "q": [
                     q("¿Qué orden es correcto?", "Wissen Sie, wo der Bahnhof ist?", ["Wissen Sie, wo der Bahnhof ist?", "Wissen Sie, wo ist der Bahnhof?", "Wissen Sie, wo der Bahnhof?"],
                       why="Adentro de otra pregunta el verbo va al final: *wo der Bahnhof **ist***."),
-                    q("Completá: *Können Sie mir sagen, wann der Bus ___?* (abfahren)", "abfährt", ["abfährt", "fährt ab", "abfahren"]),
+                    q("Completá: *Können Sie mir sagen, wann der Bus ___?* (abfahren)", "abfährt", ["abfährt", "fährt ab", "abfahren"],
+                      why="La pregunta de adentro es una subordinada: el verbo va al final y el separable se vuelve a juntar."),
                 ],
             },
             {
@@ -156,8 +157,10 @@ WEEK = {
                 "warn": "El «si» castellano tiene dos traducciones: *wenn* (condición: *si llueve, me quedo* = *Wenn es regnet…*) y *ob* (pregunta: *no sé si llueve* = *Ich weiß nicht, ob es regnet*). Si podés agregar «o no», es *ob*.",
                 "tip": "*ob* es la versión indirecta de una pregunta que empieza con el verbo: *Kommt er?* → *…, ob er kommt.*",
                 "q": [
-                    q("Completá: *Ich weiß nicht, ___ er heute kommt.*", "ob", ["ob", "wenn", "als"]),
-                    q("Completá: *___ es regnet, bleibe ich zu Hause.*", "Wenn", ["Wenn", "Ob", "Dass"]),
+                    q("Completá: *Ich weiß nicht, ___ er heute kommt.*", "ob", ["ob", "wenn", "als"],
+                      why="Es una pregunta de sí o no, «si viene o no»: *ob*. *wenn* sería una condición, «si llegara a venir»."),
+                    q("Completá: *___ es regnet, bleibe ich zu Hause.*", "Wenn", ["Wenn", "Ob", "Dass"],
+                      why="Es una condición, «si llueve»: *wenn*. *ob* solo sirve si se puede agregar «o no»."),
                 ],
             },
             {
@@ -203,7 +206,8 @@ WEEK = {
                 "q": [
                     q("«el hombre cuya hija vive en Viena»", "der Mann, dessen Tochter in Wien wohnt", ["der Mann, dessen Tochter in Wien wohnt", "der Mann, deren Tochter in Wien wohnt", "der Mann, dessen die Tochter in Wien wohnt"],
                       why="El dueño es *der Mann*: *dessen*. El género de la hija no cuenta, y después no va artículo."),
-                    q("Completá: *die Frau, ___ Sohn Arzt ist*", "deren", ["deren", "dessen", "der"]),
+                    q("Completá: *die Frau, ___ Sohn Arzt ist*", "deren", ["deren", "dessen", "der"],
+                      why="«Cuyo» copia al dueño, y la dueña es *die Frau*: *deren*. *dessen* es para *der* y *das*, aunque *Sohn* sea masculino."),
                 ],
             },
         ],

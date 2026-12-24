@@ -70,7 +70,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Ich arbeite ___ Lehrer.*", "als", ["als", "wie", "bei"],
                       why="«Trabajo de» o «como» es *als*: *als Lehrer*. *wie* compara: trabajo como si fuera uno."),
-                    q("Completá: *Sie arbeitet ___ Siemens.*", "bei", ["bei", "in", "als"]),
+                    q("Completá: *Sie arbeitet ___ Siemens.*", "bei", ["bei", "in", "als"],
+                      why="La empresa donde trabajás va con *bei*. *als* es para el oficio (*als Köchin*), e *in*, para el lugar (*in einem Büro*)."),
                 ],
             },
             {

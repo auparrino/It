@@ -64,7 +64,7 @@ Ist das Gericht also weltfremd? Man kann es auch anders sehen. Ein Grundrecht br
             ],
             "vf": [
                 ["2006 erklärte das Verfassungsgericht das Gesetz von 2005 für ungültig.", "richtig"],
-                ["Mit zwei Dritteln der Stimmen lassen sich auch die Grundsätze des ersten Artikels abschaffen.", "falsch"],
+                ["Mit zwei Dritteln der Stimmen lassen sich auch die Grundsätze des ersten Artikels abschaffen.", "falsch", "Sie lassen sich auch mit hundert Prozent der Stimmen nicht abschaffen"],
                 ["Ferdinand von Schirach war früher selbst Pilot.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los adjetivos en -bar y las formas de lassen (se puede / no se puede)",
@@ -111,7 +111,7 @@ Und wie sehen es die Leute selbst? In einer Umfrage, die Mau zitiert, sieht sich
             ],
             "vf": [
                 ["Steffen Mau ist in Lütten Klein aufgewachsen.", "richtig"],
-                ["Für Mau ist allein die Treuhand an den Frakturen schuld.", "falsch"],
+                ["Für Mau ist allein die Treuhand an den Frakturen schuld.", "falsch", "Seiner Analyse zufolge haben die Frakturen zwei Ursachen"],
                 ["Maus Eltern verloren nach 1990 ihre Arbeit.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá las preposiciones del registro escrito (las de genitivo, como aufgrund, y zufolge, que va detrás y con dativo)",
@@ -157,7 +157,7 @@ Zudem gibt es ein Detail, das beiden Seiten gefallen dürfte. Das alte Schild bl
             ],
             "vf": [
                 ["Der Text, den Amo 1729 schrieb, ist verloren.", "richtig"],
-                ["Die Anwohner durften über den neuen Namen abstimmen.", "falsch"],
+                ["Die Anwohner durften über den neuen Namen abstimmen.", "falsch", "Man hatte sie informiert, aber nicht gefragt"],
                 ["Götz Aly wohnt noch heute in dieser Straße.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los conectores que contraponen, matizan o suman: hay nueve distintos (aber y und no cuentan)",
@@ -199,13 +199,13 @@ Heute gibt es die Ausgabe der Italiener Colli und Montinari. Sie druckt die Noti
                 "philosophen": "filósofo", "archiv": "archivo", "nazis": "nazis", "nationalismus": "nacionalismo", "spottete": "se burlaba",
             },
             "questions": [
-                ["¿Qué es «Der Wille zur Macht»?", ["un libro que la hermana mandó armar con notas de él", "la última obra que Nietzsche llegó a terminar", "una biografía de Nietzsche que escribió la hermana"], "un libro que la hermana mandó armar con notas de él"],
+                ["¿Qué había fundado la hermana con su marido?", ["un diario de Weimar", "el archivo de Nietzsche", "una colonia en Paraguay"], "una colonia en Paraguay"],
                 ["¿Qué quería lograr la hermana al falsificar cartas?", ["que se viera cuánto la admiraba él", "que nadie supiera que él estaba enfermo", "que el archivo valiera más plata"], "que se viera cuánto la admiraba él"],
                 ["¿Qué hace distinta a la edición de Colli y Montinari?", ["imprime las notas como están, sin inventar un libro", "saca las partes oscuras para defender a Nietzsche", "ordena las notas para formar un libro nuevo"], "imprime las notas como están, sin inventar un libro"],
             ],
             "vf": [
                 ["Nietzsche fehlte 1885 bei der Hochzeit seiner Schwester.", "richtig"],
-                ["Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.", "falsch"],
+                ["Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.", "falsch", "Das alles steht in Büchern, die er selbst veröffentlicht hat"],
                 ["Hitler hat in Weimar Nietzsches Notizen gelesen.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá todos los verbos en Konjunktiv II de haben, sein y können (el «como si» y los reproches)",
@@ -249,8 +249,8 @@ Wer Deutsch lernt, darf sich über diese Philosophie freuen. Eine Redewendung le
             ],
             "vf": [
                 ["Die «Philosophischen Untersuchungen» erschienen erst nach Wittgensteins Tod.", "richtig"],
-                ["Der ältere Wittgenstein glaubte noch immer, dass jeder Satz ein Bild der Wirklichkeit ist.", "falsch"],
-                ["Wittgenstein vergleicht eine Sprache mit einem Spiel.", "richtig"],
+                ["Der ältere Wittgenstein glaubte noch immer, dass jeder Satz ein Bild der Wirklichkeit ist.", "falsch", "Später merkte er, dass er Tomaten auf den Augen gehabt hatte"],
+                ["Wer «Käfer» sagt, hat in die Schachteln der anderen geschaut.", "falsch", "jeder hätte eine Schachtel, in die kein anderer schauen kann"],
             ],
             "hunt": {"label": "Tocá los sustantivos que forman parte de un modismo (como Bahnhof en «Ich verstehe nur Bahnhof»)",
                      "targets": ["bahnhof", "tomaten", "augen", "brei", "nagel", "kopf", "schwein", "groschen"]},
@@ -297,7 +297,7 @@ Vielleicht liegt hier der Unterschied. Eine Demokratie erkennt man nicht daran, 
             ],
             "vf": [
                 ["Frischs Text über seine Fiche erschien erst nach seinem Tod als Buch.", "richtig"],
-                ["Die Polizei beobachtete alle politischen Gruppen gleich stark.", "falsch"],
+                ["Die Polizei beobachtete alle politischen Gruppen gleich stark.", "falsch", "Die Polizei aber hatte vor allem Linke beobachtet"],
                 ["Max Frisch nahm im März 1990 an der Demonstration in Bern teil.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los verbos formales de cartas y oficinas (pedir, recibir, comunicar, presentar, enviar), en la forma en que aparecen",
@@ -342,7 +342,7 @@ Seine Frage bleibt trotzdem die richtige. Alle können reden, aber eine Demokrat
             ],
             "vf": [
                 ["Habermas hat später Schwächen seines Modells zugegeben.", "richtig"],
-                ["In den Londoner Kaffeehäusern saßen genauso viele Frauen wie Männer.", "falsch"],
+                ["In den Londoner Kaffeehäusern saßen genauso viele Frauen wie Männer.", "falsch", "Frauen saßen dort kaum"],
                 ["Habermas hatte selbst kein Konto bei den großen Plattformen.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá las partículas modales, las palabritas que dan el tono: hay nueve distintas (überhaupt no cuenta)",
@@ -386,7 +386,7 @@ Die DDR ehrte sie jedes Jahr im Januar mit einer großen Demonstration. 1988 wol
             },
             "questions": [
                 ["¿Dónde está la frase en el manuscrito?", ["en el margen, sin aclarar adónde va", "en el título", "en la última línea del texto principal"], "en el margen, sin aclarar adónde va"],
-                ["¿Qué les reprocha Luxemburg a Lenin y Trotsky?", ["haber disuelto el parlamento y reprimido la prensa", "haber hecho la revolución demasiado temprano", "haber copiado la democracia burguesa"], "haber disuelto el parlamento y reprimido la prensa"],
+                ["¿Por qué defiende la libertad, según el texto?", ["por lo que produce: enseña y corrige", "porque es lo más justo para todos", "porque Lenin la había prometido"], "por lo que produce: enseña y corrige"],
                 ["¿Por qué lo de 1988 «demuestra» la frase?", ["porque detuvieron a gente que la llevaba en un cartel", "porque la RDA puso la frase en sus propios carteles", "porque ese año nadie quiso ir a la manifestación"], "porque detuvieron a gente que la llevaba en un cartel"],
             ],
             "vf": [
@@ -439,7 +439,7 @@ Ist eine solche Rede schon Trauer? Der Historiker Norbert Frei ist davon nicht �
             ],
             "vf": [
                 ["Weizsäcker nannte den 8. Mai einen Tag der Befreiung.", "richtig"],
-                ["Vor 1985 sahen alle Konservativen im 8. Mai einen Tag der Befreiung.", "falsch"],
+                ["Vor 1985 sahen alle Konservativen im 8. Mai einen Tag der Befreiung.", "falsch", "Für viele Konservative war er bis dahin ein Tag der Niederlage gewesen"],
                 ["Margarete Mitscherlich saß 1985 bei der Rede im Bundestag.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá los adjetivos que piden una preposición fija o el genitivo (como stolz auf)",
@@ -484,8 +484,8 @@ Abschließend sei auf die heute zu lösende Aufgabe hingewiesen. Eine Maschine, 
             ],
             "vf": [
                 ["Benjamins Aufsatz erschien zuerst auf Französisch.", "richtig"],
-                ["Adorno hielt das Lachen des Publikums im Kino für revolutionär.", "falsch"],
-                ["Benjamin schrieb den Aufsatz in New York.", "falsch"],
+                ["Adorno hielt das Lachen des Publikums im Kino für revolutionär.", "falsch", "Das Lachen des Publikums im Kino sei keineswegs revolutionär"],
+                ["Benjamin schrieb den Aufsatz in New York.", "falsch", "der Autor lebte als Flüchtling in Paris"],
             ],
             "hunt": {"label": "Tocá el sustantivo de cada construcción fija con verbo: zur … stellen, … ziehen (2), zum … kommen, … nehmen, … finden",
                      "targets": ["diskussion", "schlüsse", "ausdruck", "stellung", "betracht", "anwendung"]},
@@ -528,7 +528,7 @@ Dies ist vielleicht kein Widerspruch, sondern eine Kunst: Nähe, in der man noch
             ],
             "vf": [
                 ["Plessner verlor 1933 seine Stelle an der Universität.", "richtig"],
-                ["Für Tönnies gibt es in der Wirklichkeit nur reine Gemeinschaften.", "falsch"],
+                ["Für Tönnies gibt es in der Wirklichkeit nur reine Gemeinschaften.", "falsch", "dass beide Formen in der Wirklichkeit immer gemischt vorkommen"],
                 ["Tönnies und Plessner haben sich an der Universität kennengelernt.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá las palabras que remiten a lo ya dicho: las que dicen «esto», «el primero», «el último» o «con lo cual, por lo cual»",
@@ -564,12 +564,12 @@ Wem gehört also die deutsche Sprache? Sie hat mehrere Zentren, sagt die Linguis
             },
             "questions": [
                 ["¿Qué quería decir el cartel del intendente?", ["que Austria seguiría siendo Austria dentro de Europa", "que la ensalada de papas iba a estar más barata", "que había que votar en contra de la Unión Europea"], "que Austria seguiría siendo Austria dentro de Europa"],
-                ["¿Qué les critican a las 23 palabras del protocolo?", ["que todas son de comida", "que son palabras suizas", "que nadie las usa en Austria"], "que todas son de comida"],
+                ["¿Para qué le sirvieron a Austria sus palabras después de 1945?", ["para despegarse de los alemanes", "para vender más en el extranjero", "para entrar antes en Europa"], "para despegarse de los alemanes"],
                 ["¿Qué compara el texto con el «vos» de Buenos Aires?", ["el alemán de Viena, que tampoco es un error", "el alemán de Berlín, que es el único correcto", "el alemán de los contratos de la Unión Europea"], "el alemán de Viena, que tampoco es un error"],
             ],
             "vf": [
                 ["Im Kanton Zürich war 2011 eine Mehrheit für die Mundart im Kindergarten.", "richtig"],
-                ["Auf der Liste stehen vor allem Wörter aus Recht und Verwaltung.", "falsch"],
+                ["In der Schweiz spricht man in der Bank Hochdeutsch.", "falsch", "im Alltag aber spricht man Mundart, im Spital genauso wie in der Bank"],
                 ["Helmut Zilk aß selbst am liebsten Erdäpfelsalat.", "steht nicht im Text"],
             ],
             "hunt": {"label": "Tocá las palabras propias de Austria y de Suiza (las que en Alemania se dicen de otra manera)",
@@ -615,7 +615,7 @@ Dennoch ist dem Satz etwas entgegenzuhalten. Ist jede Wahrheit zu jeder Zeit zum
             ],
             "vf": [
                 ["Bachmanns Vater war schon in der NSDAP, bevor Hitlers Soldaten einmarschierten.", "richtig"],
-                ["Bachmann sagt, die Wahrheit mache den Menschen glücklich.", "falsch"],
+                ["Das Wort «zumutbar» kommt aus der Kirche.", "falsch", "Es kommt aus der Sprache der Ämter"],
                 ["Bachmann war noch ein Kind, als Hitlers Soldaten kamen.", "richtig"],
             ],
             "hunt": {"label": "Tocá los verbos en Konjunktiv I (lo que dice otro: sei, habe, könne…)",

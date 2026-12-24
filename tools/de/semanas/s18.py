@@ -209,7 +209,8 @@ WEEK = {
                 "warn": "El error es usar *aber* para «sino»: «Das ist nicht mein Hund, aber Pauls Hund» está mal. Si corregís lo negado (no esto → esto otro), es *sondern*: *Ich trinke keinen Kaffee, sondern Tee*.",
                 "tip": "Prueba: si en castellano entra «sino», es *sondern*; si entra «pero», es *aber*.",
                 "q": [
-                    q("Completá: *Er kommt nicht heute, ___ morgen.*", "sondern", ["sondern", "aber", "denn"]),
+                    q("Completá: *Er kommt nicht heute, ___ morgen.*", "sondern", ["sondern", "aber", "denn"],
+                      why="Se corrige lo negado: no hoy, sino mañana. *aber* agregaría otra cosa, sin reemplazar nada."),
                     q("Completá: *Ich bin müde, ___ ich komme mit.*", "aber", ["aber", "sondern", "deshalb"],
                       why="No hay ninguna negación que corregir: «pero» es *aber*. *sondern* necesita un *nicht* o un *kein* antes."),
                 ],

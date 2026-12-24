@@ -65,7 +65,8 @@ WEEK = {
                 ],
                 "warn": "La terminación de adjetivo va **en el participio**, no en los complementos: *die im Park spielend**en** Kinder*. Y el participio va siempre **pegado al sustantivo**: «*die spielenden im Park Kinder*» está mal.",
                 "q": [
-                    q("¿Cuál es correcta?", "die im Park spielenden Kinder", ["die im Park spielenden Kinder", "die spielenden im Park Kinder", "die im Park spielend Kinder"]),
+                    q("¿Cuál es correcta?", "die im Park spielenden Kinder", ["die im Park spielenden Kinder", "die spielenden im Park Kinder", "die im Park spielend Kinder"],
+                      why="Lo que acompaña al participio va antes que él, entre el artículo y *-enden*. Y el participio lleva su terminación."),
                     q("¿Cuál es el sustantivo en *der um acht Uhr angekommene Zug*?", "Zug", ["Zug", "Uhr", "acht"],
                       why="El artículo, *der*, abre, y su sustantivo está al final del corchete: *Zug*. En el medio va cuándo."),
                 ],
@@ -158,8 +159,10 @@ WEEK = {
                 "warn": "Solo se puede si el pronombre relativo es el **sujeto** (nominativo) de la relativa. *der Mann, **dem** ich geholfen habe* o *das Buch, **das ich** lese* (relativo en acusativo con sujeto *ich*) **no** se convierten: «*der mir geholfene Mann*» no existe. Para *das Buch, das ich lese*, la versión pasiva sí sirve: *das von mir gelesene Buch*.",
                 "tip": "No exageres: más de cuatro o cinco palabras dentro del corchete se vuelve difícil de leer hasta para un alemán. En un mail, la relativa suele ser más clara.",
                 "q": [
-                    q("*die Frau, die am Fenster sitzt* →", "die am Fenster sitzende Frau", ["die am Fenster sitzende Frau", "die am Fenster gesessene Frau", "die sitzende am Fenster Frau"]),
-                    q("¿Se puede convertir *der Mann, dem ich geholfen habe*?", "No, el relativo no es sujeto.", ["No, el relativo no es sujeto.", "Sí: der mir geholfene Mann", "Sí: der von mir geholfene Mann"]),
+                    q("*die Frau, die am Fenster sitzt* →", "die am Fenster sitzende Frau", ["die am Fenster sitzende Frau", "die am Fenster gesessene Frau", "die sitzende am Fenster Frau"],
+                      why="Ella está sentada ahora: Partizip I. Y *am Fenster* se mete antes del participio, no detrás."),
+                    q("¿Se puede convertir *der Mann, dem ich geholfen habe*?", "No, el relativo no es sujeto.", ["No, el relativo no es sujeto.", "Sí: der mir geholfene Mann", "Sí: der von mir geholfene Mann"],
+                      why="*helfen* pide dativo, y *dem* no es sujeto ni acusativo: no hay participio que lo diga. Queda la relativa."),
                 ],
             },
             {

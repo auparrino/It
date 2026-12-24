@@ -57,7 +57,8 @@ WEEK = {
                 "tip": "El participio va al final, como en el Perfekt: es el mismo corchete verbal de siempre.",
                 "more": ["También lo ves en el sujeto: *Wir werden die Fenster putzen* (limpiamos nosotros: futuro); *Die Fenster werden geputzt* (las ventanas no limpian nada, se limpian: pasiva)."],
                 "q": [
-                    q("Completá: *Die Flaschen ___ gesammelt.*", "werden", ["werden", "wird", "wirst"]),
+                    q("Completá: *Die Flaschen ___ gesammelt.*", "werden", ["werden", "wird", "wirst"],
+                      why="*die Flaschen* son varias: *werden gesammelt*. *wird* es para una sola cosa."),
                     q("¿Qué significa *Ich werde gefragt*?", "Me preguntan.", ["Me preguntan.", "Voy a preguntar.", "Pregunté."],
                       why="*werde* + participio es pasiva: lo recibo yo, «me preguntan». «Voy a preguntar» sería *Ich werde fragen*."),
                 ],
@@ -121,7 +122,8 @@ WEEK = {
                 "q": [
                     q("Completá: *Die Flaschen ___ gestern abgeholt.*", "wurden", ["wurden", "wurde", "würden"],
                       why="*Flaschen* es plural y fue ayer: *wurden*. *würden*, con diéresis, es imaginado."),
-                    q("*Das Haus wurde verkauft* significa…", "La casa se vendió.", ["La casa se vendió.", "La casa se vendería.", "La casa se va a vender."]),
+                    q("*Das Haus wurde verkauft* significa…", "La casa se vendió.", ["La casa se vendió.", "La casa se vendería.", "La casa se va a vender."],
+                      why="*wurde*, sin diéresis, con participio es pasiva en pasado. «Se vendería» es *würde verkauft*."),
                 ],
             },
             {
@@ -176,7 +178,8 @@ WEEK = {
                 "more": ["Si hay un sujeto de verdad, el verbo concuerda con él aunque adelante esté el *es*: *Es **werden** zu viele Flaschen weggeworfen* (se tiran demasiadas botellas)."],
                 "tip": "Es nuestro «se» impersonal: se fuma, se trabaja, se baila. También podés decirlo con *man*: *Hier raucht man nicht*.",
                 "q": [
-                    q("Completá: *Am Wochenende ___ nicht gearbeitet.*", "wird", ["wird", "werden", "wirst"]),
+                    q("Completá: *Am Wochenende ___ nicht gearbeitet.*", "wird", ["wird", "werden", "wirst"],
+                      why="Nadie es el sujeto: el verbo queda en singular, *wird*. El plural engañaría: *am Wochenende* solo dice cuándo."),
                     q("¿Qué oración es correcta?", "Hier wird viel gelacht.", ["Hier wird viel gelacht.", "Hier es wird viel gelacht.", "Hier wird es viel gelacht."],
                       why="En una pasiva sin sujeto, *es* solo sirve para llenar el primer lugar. Si ahí está *Hier*, desaparece."),
                 ],
@@ -223,7 +226,8 @@ WEEK = {
                 "warn": "«Me corté el pelo» en castellano no dice si fuiste a la peluquería. En alemán sí: *Ich habe mir die Haare geschnitten* = me lo corté yo mismo (con tijera, en casa). Si te lo cortó otro: *Ich habe mir die Haare schneiden lassen*. Lo mismo con «me arreglé el auto», «me hice un tatuaje», etc.",
                 "tip": "Pensá en la pasiva: *Das Auto wird repariert* (alguien lo arregla). Con *lassen* decís, además, que **vos** lo encargaste: *Ich lasse das Auto reparieren*.",
                 "q": [
-                    q("*Ich lasse meinen Computer reparieren* significa…", "Llevo la computadora a arreglar.", ["Llevo la computadora a arreglar.", "Arreglo mi computadora yo mismo.", "Dejo de arreglar la computadora."]),
+                    q("*Ich lasse meinen Computer reparieren* significa…", "Llevo la computadora a arreglar.", ["Llevo la computadora a arreglar.", "Arreglo mi computadora yo mismo.", "Dejo de arreglar la computadora."],
+                      why="*lassen* + infinitivo es que lo haga otro. Si lo arreglás vos, *Ich repariere meinen Computer*."),
                     q("Completá: *Ich habe meine Brille zu Hause ___.*", "gelassen", ["gelassen", "lassen", "lässt"],
                       why="*lassen* solo, «dejar algo», hace el participio común: *gelassen*."),
                     q("Completá: *Wir haben das Dach reparieren ___.*", "lassen", ["lassen", "gelassen", "lässt"],
