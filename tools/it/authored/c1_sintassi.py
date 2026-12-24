@@ -111,7 +111,7 @@ ITEMS = [
          prompt="Traducí al italiano.",
          stem="Sigo estudiando italiano.",
          answer="Continuo a studiare l'italiano",
-         alt=["Continuo a studiare italiano", "Sto continuando a studiare l'italiano"],
+         alt=["Continuo a studiare italiano", "Sto continuando a studiare l'italiano", "Sto continuando a studiare italiano"],
          note="«Seguir + gerundio» NO se calca: italiano usa «continuare A + "
               "infinito». «Sto studiando» es solo acción en curso ahora."),
     dict(id="c1-nonfin-06", type="choice", topic="gerundio",

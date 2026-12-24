@@ -54,7 +54,7 @@ ITEMS = [
          note="Stare a + persona = corresponder, tocarle a alguien: sta a te."),
     dict(id="mj-45-10", type="choice", topic="costruzioni", level="C1", w=45, prompt=CE,
          stem="Dopo mesi di dubbi, alla fine ha finito ___.",
-         options=["con l'accettare l'offerta", "con accettare l'offerta", "a accettare l'offerta"],
+         options=["con l'accettare l'offerta", "di accettare l'offerta", "da accettare l'offerta"],
          answer="con l'accettare l'offerta",
          note="Finire con l' + infinitivo = terminar haciendo algo. Equivalencia: finire per accettare."),
     dict(id="mj-45-11", type="choice", topic="costruzioni", level="C1", w=45, prompt=CE,

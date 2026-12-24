@@ -87,6 +87,8 @@ ITEMS = [
          stem="Apenas llegue, te llamo.",
          answer="Appena arrivo, ti chiamo",
          alt=["Appena arrivo ti chiamo", "Appena arrivo, ti telefono", "Appena arrivo ti telefono",
+              "Appena arriverò, ti chiamerò", "Appena arriverò ti chiamerò", "Appena arriverò, ti telefonerò",
+              "Appena sarò arrivato, ti chiamerò", "Appena sarò arrivata, ti chiamerò",
               "Appena arriverò, ti chiamo", "Appena arriverò ti chiamo",
               "Appena sarò arrivato, ti chiamo", "Appena sarò arrivata, ti chiamo",
               "Non appena arrivo, ti chiamo", "Appena arrivato, ti chiamo", "Appena arrivata, ti chiamo"],

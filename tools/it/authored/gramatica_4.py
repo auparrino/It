@@ -120,7 +120,7 @@ cz(9, "ti", TI, es("Me quedo en Roma una semana, después vuelvo."), "Resto a Ro
    "per", "Una duración que termina: *per*. *Da una settimana* querría decir que ya estás "
    "hace una semana y seguís.")
 tr(9, "ti", TI, "Vivo en Roma desde hace tres años.",
-   _combo(["Abito", "Vivo"], " a Roma da tre anni"),
+   _combo(["Abito", "Vivo", "Io abito", "Io vivo"], " a Roma da tre anni"),
    "Algo que empezó y **sigue**: presente + *da*. Nada de *fa* ni de pasado: " + DAFA)
 fx(9, "ti", TI, "preposizione", "Studio italiano fa due anni e mi piace molto.", "fa", "da",
    "Seguís estudiando: presente + *da* (*studio italiano da due anni*). *Fa* es para lo que "
@@ -390,7 +390,7 @@ ch(42, "rg", RG, "Mail a la doctora Bianchi, a la que no conocés:",
    "Gentile Dottoressa Bianchi,", "A una persona: *Gentile*. *Cara* es de confianza; *Spettabile*, "
    "para empresas. " + APE, prompt="Elegí la apertura.")
 tr(42, "rg", RG, "Estimada señora Ferri: le escribo para pedirle una información.",
-   _combo("Gentile ", ["Signora", "Sig.ra"], " Ferri, Le scrivo per ", ["chiederLe", "chiederle"], [" un'informazione", " un'informazione.", " una informazione"]),
+   _combo("Gentile ", ["Signora", "Sig.ra"], " Ferri, Le scrivo per ", ["chiederLe", "chiederle"], [" un'informazione", " un'informazione."]),
    "Apertura con *Gentile*, coma (no dos puntos) y el pronombre de cortesía *Le*, con mayúscula en "
    "el mail formal. " + APE)
 ch(44, "rg", RG, "Carta a un abogado, muy formal:",

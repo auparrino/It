@@ -585,7 +585,7 @@
       { s: "Dopo ___ dal medico, si è sentita meglio.", a: "essere andata", b: "andare", cue: "Dopo", why: "Dopo + infinitivo compuesto, y concuerda (andata).", k: 0 },
       { s: "Il ladro nega di ___ i soldi la notte di Natale.", a: "aver rubato", b: "rubare", cue: "la notte di Natale", why: "Niega ahora algo de aquella noche: infinitivo compuesto.", k: 0 },
       { s: "Anna è stata multata per ___ con il rosso ieri sera.", a: "essere passata", b: "passare", cue: "ieri sera", no: ["stata"], why: "La multa vino después: lo anterior va en infinitivo compuesto.", k: 0 },
-      { s: "Prima di ___, lavati le mani.", a: "mangiare", b: "aver mangiato", cue: "Prima di", why: "«Prima di» va con el infinitivo simple.", k: 1 },
+      { s: "Prima di ___, lavati le mani.", a: "mangiare", b: "aver mangiato", cue: "Prima di", why: "«Prima di» va casi siempre con el infinitivo simple: mangiare.", k: 1 },
       { s: "Prima di ___ di casa, chiudi il gas.", a: "uscire", b: "essere uscito", cue: "Prima di", why: "Prima di + infinitivo simple.", k: 1 },
       { s: "Spero di ___ presto una tua lettera.", a: "ricevere", b: "aver ricevuto", cue: "presto", why: "Lo que esperás todavía no pasó: infinitivo simple.", k: 1 },
       { s: "Prima di ___ in Italia, studia un po' di italiano.", a: "andare", b: "essere andato", cue: "Prima di", why: "Prima di + infinitivo simple.", k: 1 },
