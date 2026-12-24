@@ -215,8 +215,8 @@ Letture.EPISODI.forEach(function (ep) {
   (ep.vf || []).forEach(function (x) {
     ok(["vero", "falso", "non si dice"].indexOf(x[1]) >= 0 && x[0].length > 8, "vero/falso malformato: " + ep.id + " " + x[0]);
   });
-  if (ep.series === "settimana") ok((ep.vf || []).length === 3, "la settimana: tres afirmaciones vero/falso: " + ep.id);
-  ok(sess.length === ep.questions.length + ((ep.vf || []).length === 3 ? 2 : (ep.vf || []).length) + 1 && sess[sess.length - 1].type === "hunt",
+  if (ep.series === "settimana") ok((ep.vf || []).length >= 5, "la settimana: cinco afirmaciones vero/falso: " + ep.id);
+  ok(sess.length === ep.questions.length + ((ep.vf || []).length === 3 ? 2 : ep.series === "lunga" ? (ep.vf || []).length : Math.min(3, (ep.vf || []).length)) + 1 && sess[sess.length - 1].type === "hunt",
      "sessione di lettura: domande e poi caccia: " + ep.id);
 });
 ok(Letture.isOpen(Letture.byId("ep1"), {}) && !Letture.isOpen(Letture.byId("ep2"), {}),

@@ -42,7 +42,7 @@
  },
  "questions": [
   ["Perché Dario manda un pacco a Gennaro?", ["Per il suo compleanno", "Perché si è laureato", "Perché è a Londra", "Perché gliel'ha chiesto la madre"], "Perché si è laureato"],
-  ["Perché la bottiglia di vino non va nel pacco?", ["Perché Dario la beve prima", "Perché la posta non la spedisce se non è protetta", "Perché Gennaro non beve vino", "Perché costa troppo spedirla"], "Perché la posta non la spedisce se non è protetta"],
+  ["Perché la bottiglia di vino non va nel pacco?", ["Perché Dario la beve prima di Pasqua", "Perché così la posta non la spedisce", "Perché Gennaro non beve vino", "Perché la spedizione costa troppo"], "Perché così la posta non la spedisce"],
   ["Che cosa farà Dario per Sara in cambio?", ["Le preparerà la cena", "Le stirerà la camicia", "Le porterà un pacco a Londra", "Le spedirà il prosciutto"], "Le stirerà la camicia"]
  ],
  "info": [

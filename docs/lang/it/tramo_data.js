@@ -5498,11 +5498,11 @@
       "Qual è stato il problema delle traduzioni fatte a Buenos Aires?",
       [
        "Erano piene di errori di ortografia",
-       "Da sole non bastavano, serviva un passaggio in Italia",
+       "Mancava un passaggio in Italia",
        "Erano costate più di quelle italiane",
        "La commissione le aveva smarrite"
       ],
-      "Da sole non bastavano, serviva un passaggio in Italia"
+      "Mancava un passaggio in Italia"
      ],
      [
       "Qual è il tono generale dell'articolo?",

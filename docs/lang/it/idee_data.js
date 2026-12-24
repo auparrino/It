@@ -38,14 +38,16 @@
                zio: "tío", capo: "jefe", flotta: "flota", verso: "hacia", torna: "vuelve", muri: "paredes", scritta: "inscripción", qualche: "alguna",
                forno: "horno", pane: "pan", aperta: "abierta", giovane: "joven", vecchio: "viejo" },
       questions: [
-        ["¿Qué es el Vesuvio para la gente de Pompeya?", ["una montaña verde", "un volcán peligroso", "un templo romano"], "una montaña verde"],
-        ["¿Quién cuenta la erupción?", ["Plinio el Joven", "Tácito", "un soldado de la flota"], "Plinio el Joven"],
-        ["¿Qué se ve hoy en Pompeya?", ["colores, inscripciones y pan en el horno", "solo ceniza", "una ciudad moderna"], "colores, inscripciones y pan en el horno"]
+        ["¿Qué es el Vesuvio para la gente de Pompeya?", ["una montaña verde", "un volcán dormido", "un secreto antiguo"], "una montaña verde"],
+        ["¿Quién cuenta la erupción?", ["Plinio el Joven", "Plinio el Viejo", "el historiador Tácito"], "Plinio el Joven"],
+        ["¿Qué se ve hoy en Pompeya?", ["los colores de las casas", "los barcos de la flota", "dos cartas en las paredes"], "los colores de las casas"]
       ],
       vf: [
         ["Plinio il Vecchio è il capo della flotta.", "vero"],
         ["Plinio il Vecchio torna a casa.", "falso", "va verso il vulcano e non torna"],
-        ["Plinio il Giovane ha un fratello.", "non si dice"]
+        ["Tacito è un amico di Plinio il Giovane.", "non si dice"],
+        ["Plinio il Giovane non è a Pompei.", "vero"],
+        ["Oggi le case di Pompei non hanno colori.", "falso", "Le case hanno ancora i colori"]
       ],
       hunt: { label: "Tocá las formas de essere y avere", targets: ["è", "ha", "hanno", "abbiamo"] } },
 
@@ -60,14 +62,16 @@
                decidono: "deciden", arrivano: "llegan", scultori: "escultores", chiese: "iglesias",
                palazzi: "palacios", diventano: "se vuelven", opere: "obras", sanno: "saben", comanda: "manda", ricca: "rica", uomini: "hombres", banche: "bancos" },
       questions: [
-        ["¿De qué viven los Médici?", ["de la banca", "de la guerra", "de la Iglesia"], "de la banca"],
-        ["¿Cosimo es rey de Florencia?", ["no, Florencia es una república", "sí, desde 1400", "no, es papa"], "no, Florencia es una república"],
-        ["¿Qué pasa con el dinero de los Médici?", ["llegan artistas y la ciudad se llena de arte", "se pierde en Londres", "lo reparten entre los pobres"], "llegan artistas y la ciudad se llena de arte"]
+        ["¿De qué viven los Médici?", ["de la banca", "de la seda", "de la pintura"], "de la banca"],
+        ["¿Qué son los Médici en Florencia?", ["banqueros sin título", "príncipes sin corona", "reyes sin palacio"], "banqueros sin título"],
+        ["¿Qué pasa con el dinero de los Médici?", ["llena la ciudad de arte", "llena de seda los palacios", "compra la corona de Cosimo"], "llena la ciudad de arte"]
       ],
       vf: [
         ["I Medici hanno una banca a Londra.", "vero"],
         ["Cosimo de' Medici ha una corona.", "falso", "Non ha una corona, ma ha amici in tutti i consigli della città"],
-        ["Cosimo ha cinque figli.", "non si dice"]
+        ["Cosimo ha una casa a Venezia.", "non si dice"],
+        ["Cosimo ha amici importanti, ma non è un re.", "vero"],
+        ["I Medici hanno banche in molte città.", "vero"]
       ],
       hunt: { label: "Tocá los sustantivos en plural en -i y en -e", targets: ["mercanti", "pittori", "banchieri", "banche", "papi", "uomini", "chiese", "palazzi"], neutral: ["medici", "tutti", "molte", "strade", "artigiani", "soldi", "principi", "amici", "consigli", "cose", "artisti", "architetti", "scultori", "opere", "milioni", "turisti"] } },
 
@@ -82,14 +86,16 @@
                viaggio: "viaje", nemici: "enemigos", muore: "muere", ossa: "huesos", secoli: "siglos", chiede: "pide", scrive: "escribe",
                va: "va", dice: "dice" },
       questions: [
-        ["¿Por qué Dante no vuelve a Florencia?", ["porque ganan sus enemigos y lo condenan", "porque prefiere Roma", "porque el papa lo nombra obispo"], "porque ganan sus enemigos y lo condenan"],
-        ["¿Qué escribe Dante en el exilio?", ["la Comedia", "una historia de Roma", "las leyes de Verona"], "la Comedia"],
-        ["¿Dónde está Dante cuando ganan sus enemigos?", ["en Roma, con el papa", "en Florencia, en su casa", "en Ravena, con un amigo"], "en Roma, con el papa"]
+        ["¿Por qué Dante no vuelve a Florencia?", ["porque ganan los Negros y lo condenan", "porque el papa lo tiene preso en Roma", "porque los Blancos lo echan del partido"], "porque ganan los Negros y lo condenan"],
+        ["¿Cuándo escribe Dante la Comedia?", ["en los años del exilio", "cuando es prior de Florencia", "en Roma, antes de la condena"], "en los años del exilio"],
+        ["¿Dónde está Dante cuando ganan sus enemigos?", ["en Roma, con el papa", "en Florencia, en su casa", "en Verona, como huésped"], "en Roma, con el papa"]
       ],
       vf: [
         ["Dante è con i Neri.", "falso", "Dante è con i Bianchi"],
         ["Nell'Inferno di Dante ci sono persone di Firenze.", "vero"],
-        ["Dante ha tre figli.", "non si dice"]
+        ["A Roma Dante è con un amico.", "non si dice"],
+        ["Oggi le ossa di Dante sono a Firenze.", "falso", "Da secoli Firenze chiede le ossa del suo poeta, ma Ravenna dice di no"],
+        ["A Verona Dante ha molti amici.", "non si dice"]
       ],
       hunt: { label: "Tocá los artículos lo, l' y gli, y las preposiciones articuladas", targets: ["lo", "l'esilio", "gli", "nell'inferno", "nel", "della", "dal", "del", "l'ospite", "l'uomo", "nell'esilio", "dei", "alla", "all'altra"] } },
 
@@ -105,14 +111,16 @@
                mette: "se pone", vestiti: "ropa", legge: "lee", antichi: "antiguos", nasce: "nace", breve: "breve", leone: "león",
                furbo: "astuto", volpe: "zorro", morte: "muerte", va: "va", pubblicato: "publicado" },
       questions: [
-        ["¿Por qué Maquiavelo se va al campo?", ["porque vuelven los Médici y pierde el trabajo", "porque está enfermo", "porque escribe mejor en el bosque"], "porque vuelven los Médici y pierde el trabajo"],
-        ["¿Qué hace Maquiavelo de noche?", ["se pone ropa elegante y lee a los antiguos", "juega a las cartas", "va a Florencia"], "se pone ropa elegante y lee a los antiguos"],
-        ["Según El Príncipe, ¿cómo es un buen príncipe?", ["fuerte como el león y astuto como el zorro", "siempre bueno", "pobre y honesto"], "fuerte como el león y astuto como el zorro"]
+        ["¿Por qué Maquiavelo se va al campo?", ["porque se queda sin trabajo", "porque quiere escribir un libro", "porque en la ciudad se aburre"], "porque se queda sin trabajo"],
+        ["¿Qué hace Maquiavelo de noche?", ["se viste de gala para leer", "juega a las cartas con un amigo", "escribe cartas en la taberna"], "se viste de gala para leer"],
+        ["Según El Príncipe, ¿cómo es un buen príncipe?", ["fuerte y astuto", "siempre bueno", "curioso e irónico"], "fuerte y astuto"]
       ],
       vf: [
         ["Machiavelli gioca a carte all'osteria.", "vero"],
         ["Machiavelli è vivo quando il libro è pubblicato.", "falso", "Il libro è pubblicato nel 1532, dopo la morte dell'autore"],
-        ["Machiavelli ha molti figli.", "non si dice"]
+        ["L'amico di Machiavelli è a Roma.", "non si dice"],
+        ["La casa di campagna è molto grande.", "falso", "Va in una piccola casa di campagna"],
+        ["Il Principe è un libro lungo.", "falso", "un libro breve e scandaloso"]
       ],
       hunt: { label: "Tocá los adjetivos que concuerdan con su sustantivo", targets: ["intelligente", "piccola", "noioso", "belli", "eleganti", "grandi", "antichi", "breve", "scandaloso", "buon", "furbo", "vera", "ideale", "curioso", "ironico", "lungo", "famosa", "piccolo", "buono", "forte"] } },
 
@@ -127,14 +135,16 @@
                premia: "premia", punisce: "castiga", morte: "muerte", certa: "segura", conta: "cuenta, importa", crudele: "cruel", tortura: "tortura", "verità": "verdad", giusta: "justa", innocente: "inocente",
                viaggia: "viaja", commento: "comentario", granducato: "gran ducado", abolisce: "suprime", capitale: "capital", ventisei: "veintiséis" },
       questions: [
-        ["¿Quién comenta el libro de Beccaria en Francia?", ["Voltaire", "Rousseau", "Montesquieu"], "Voltaire"],
+        ["¿Qué hace Voltaire con el libro de Beccaria?", ["escribe un comentario", "lo traduce al francés", "lo lleva a la Toscana"], "escribe un comentario"],
         ["¿Qué importa más para Beccaria?", ["que la pena sea segura", "que la pena sea cruel", "que la pena sea pública"], "que la pena sea segura"],
-        ["¿Qué hace Toscana en 1786?", ["suprime la pena de muerte", "prohíbe el libro", "encarcela a Beccaria"], "suprime la pena de muerte"]
+        ["¿Qué hace Toscana en 1786?", ["suprime la pena de muerte", "suprime todas las penas", "prohíbe el libro de Beccaria"], "suprime la pena de muerte"]
       ],
       vf: [
         ["Beccaria scrive il libro a Milano.", "vero"],
         ["Per Beccaria la tortura trova la verità.", "falso", "la tortura non trova la verità: premia i forti e punisce i deboli"],
-        ["Beccaria parla con Voltaire a Parigi.", "non si dice"]
+        ["Beccaria parla con Voltaire a Parigi.", "non si dice"],
+        ["I fratelli Verri abitano con Beccaria.", "non si dice"],
+        ["Il libro di Beccaria costa poco.", "non si dice"]
       ],
       hunt: { label: "Tocá los verbos regulares en presente (-are, -ere, -ire)", targets: ["discute", "scrive", "domanda", "usiamo", "resiste", "parla", "trova", "premia", "punisce", "conta", "viaggia", "abolisce"] } },
 
@@ -149,14 +159,16 @@
                torto: "no tiene razón (avere torto)", rimane: "se queda", fino: "hasta", morte: "muerte", uscire: "salir",
                eppur: "y sin embargo", muove: "mueve", processo: "proceso, juicio", riconosce: "reconoce", "settant'anni": "setenta años" },
       questions: [
-        ["¿Qué ve Galileo con el telescopio?", ["montañas en la Luna y cuatro lunas de Júpiter", "un planeta nuevo", "la Tierra inmóvil"], "montañas en la Luna y cuatro lunas de Júpiter"],
-        ["¿Qué dice Galileo ante el tribunal?", ["que Copérnico se equivoca", "que la Iglesia se equivoca", "nada"], "que Copérnico se equivoca"],
+        ["¿Qué ve Galileo con el telescopio?", ["montañas en la Luna", "montañas en Júpiter", "cuatro lunas en Marte"], "montañas en la Luna"],
+        ["¿Qué dice Galileo ante el tribunal?", ["que Copérnico se equivoca", "que la Iglesia se equivoca", "que la Tierra se mueve"], "que Copérnico se equivoca"],
         ["¿Cuándo reconoce la Iglesia sus errores con Galileo?", ["en 1992", "en 1642", "en 1633"], "en 1992"]
       ],
       vf: [
         ["Dopo il processo Galileo vive ad Arcetri.", "vero"],
         ["Ad Arcetri Galileo non fa più niente.", "falso", "fa esperimenti e scrive un altro libro"],
-        ["Galileo ha molti amici a Roma.", "non si dice"]
+        ["Galileo ha molti amici a Roma.", "non si dice"],
+        ["Quando muore, Galileo è ancora ad Arcetri.", "vero"],
+        ["Il papa legge i libri di Galileo.", "non si dice"]
       ],
       hunt: { label: "Tocá los verbos irregulares y los modales", targets: ["sta", "dice", "vuole", "ha", "deve", "andare", "sa", "può", "va", "rimane", "fa", "è", "uscire"] } },
 
@@ -170,14 +182,16 @@
                abdicazione: "abdicación", padre: "padre", perdonano: "perdonan", milioni: "millones", settecentomila: "setecientos mil",
                voti: "votos", regno: "reino", dura: "dura", circa: "más o menos", mese: "mes", gran: "gran", parte: "parte; se va" },
       questions: [
-        ["¿Cómo vota el Sur?", ["en gran parte por la monarquía", "en gran parte por la república", "mitad y mitad"], "en gran parte por la monarquía"],
-        ["¿Qué tiene de especial ese voto para las mujeres?", ["votan por primera vez en una votación nacional", "no pueden votar", "votan solo en el Sur"], "votan por primera vez en una votación nacional"],
-        ["¿Por qué a Umberto II lo llaman «el rey de mayo»?", ["porque reina poco más de un mes", "porque nace en mayo", "porque vuelve en mayo"], "porque reina poco más de un mes"]
+        ["¿Cómo vota el Sur?", ["en gran parte por la monarquía", "en gran parte por la república", "mitad por una y mitad por otra"], "en gran parte por la monarquía"],
+        ["¿Qué tiene de especial ese voto para las mujeres?", ["es su primer voto nacional", "votan un día más tarde", "votan solo las del Norte"], "es su primer voto nacional"],
+        ["¿Por qué a Umberto II lo llaman «el rey de mayo»?", ["porque reina alrededor de un mes", "porque pierde el trono en mayo", "porque en mayo se va a Portugal"], "porque reina alrededor de un mes"]
       ],
       vf: [
-        ["La repubblica vince con due milioni di voti in più.", "vero"],
+        ["La repubblica ha due milioni di voti in più.", "vero"],
         ["Il Sud vota in gran parte repubblica.", "falso", "il Sud in gran parte monarchia"],
-        ["Umberto II ha due figli.", "non si dice"]
+        ["Umberto II ha una casa grande in Portogallo.", "non si dice"],
+        ["Vittorio Emanuele III è il padre di Umberto II.", "vero"],
+        ["Umberto II è re per un anno.", "falso", "Il suo regno dura circa un mese"]
       ],
       hunt: { label: "Tocá las palabras de los números", targets: ["dodici", "milioni", "settecentomila", "dieci", "due", "vent'anni"] } },
 
@@ -192,14 +206,16 @@
                insegna: "enseña", mai: "nunca", nessuno: "nadie", torna: "vuelve", arriva: "llega", processo: "proceso, juicio",
                dura: "dura", quasi: "casi", muore: "muere", rogo: "hoguera", fuoco: "fuego", cinquecento: "siglo XVI", forse: "quizás" },
       questions: [
-        ["Según Bruno, ¿cuántos mundos hay?", ["infinitos", "uno solo", "siete"], "infinitos"],
-        ["¿Qué pasa cuando Bruno vuelve a Italia?", ["lo arresta la Inquisición", "lo nombran obispo", "abre una escuela en Venecia"], "lo arresta la Inquisición"],
-        ["¿Qué hay hoy en Campo de' Fiori?", ["una estatua de Bruno", "un convento", "una iglesia"], "una estatua de Bruno"]
+        ["Según Bruno, ¿cuántos mundos hay?", ["infinitos", "uno solo", "dos: Tierra y cielo"], "infinitos"],
+        ["¿Qué pasa cuando Bruno vuelve a Italia?", ["cae en manos de la Inquisición", "vuelve a su convento de Nola", "cambia de idea en el proceso"], "cae en manos de la Inquisición"],
+        ["¿Qué hay hoy en Campo de' Fiori?", ["una estatua de Bruno", "la casa natal de Bruno", "el convento de Bruno"], "una estatua de Bruno"]
       ],
       vf: [
         ["Per Bruno ogni stella è un sole.", "vero"],
         ["Per Bruno ci sono abitanti solo sulla Terra.", "falso", "ci sono altri mondi, forse con altri abitanti"],
-        ["A Londra Bruno abita con la regina.", "non si dice"]
+        ["A Londra Bruno abita con la regina.", "non si dice"],
+        ["Il processo a Bruno è molto lungo.", "vero"],
+        ["Bruno e la Chiesa non sono d'accordo.", "vero"]
       ],
       hunt: { label: "Tocá las palabras para preguntar", targets: ["quanti", "chi", "perché", "che", "cosa"] } },
 
@@ -213,14 +229,16 @@
                camicia: "camisa", rossa: "roja", sbarcano: "desembarcan", isola: "isla", regno: "reino", esercito: "ejército",
                stretto: "estrecho", treno: "tren", incontra: "se encuentra con", sud: "sur", mesi: "meses", nasce: "nace", notte: "noche", circa: "unos, cerca de" },
       questions: [
-        ["¿De dónde salen los Mil?", ["de Quarto, cerca de Génova", "de Nápoles", "de Marsala"], "de Quarto, cerca de Génova"],
-        ["¿Cómo entra Garibaldi en Nápoles?", ["en tren", "a caballo", "en barco"], "en tren"],
-        ["¿Qué hace Garibaldi en Teano?", ["le entrega el Sur al rey del Piamonte", "se proclama rey", "vuelve a Nizza"], "le entrega el Sur al rey del Piamonte"]
+        ["¿De dónde salen los Mil?", ["de Quarto", "de Marsala", "de Nizza"], "de Quarto"],
+        ["¿Cómo entra Garibaldi en Nápoles?", ["en tren, desde Salerno", "en barco, desde Calabria", "a pie, desde Palermo"], "en tren, desde Salerno"],
+        ["¿Qué hace Garibaldi en Teano?", ["le entrega el Sur a un rey", "vence al rey Francesco II", "se proclama rey del Sur"], "le entrega el Sur a un rey"]
       ],
       vf: [
         ["Garibaldi è di Nizza.", "vero"],
         ["Il re Francesco II aspetta Garibaldi a Napoli.", "falso", "il re Francesco II è già a Gaeta"],
-        ["Molti volontari sono studenti.", "non si dice"]
+        ["Molti volontari sono studenti.", "non si dice"],
+        ["L'esercito delle Due Sicilie è piccolo.", "falso", "che ha un esercito molto più grande"],
+        ["Il re del Piemonte arriva a Teano in treno.", "non si dice"]
       ],
       hunt: { label: "Tocá las preposiciones a, in, da y las articuladas", targets: ["da", "a", "in", "ad", "del", "delle", "al", "nel"] } },
 
@@ -234,14 +252,16 @@
                diritti: "derechos", ottengono: "consiguen", tribuni: "tribunos", difendono: "defienden", vieto: "prohíbo",
                cittadini: "ciudadanos", ricche: "ricas", latino: "latín", senato: "senado", veto: "veto (en latín: «prohíbo»)" },
       questions: [
-        ["¿Qué hacen los romanos con el rey?", ["lo echan", "lo eligen cónsul", "lo mandan al senado"], "lo echan"],
-        ["¿De dónde viene la palabra «república»?", ["del latín: la cosa de todos", "del griego: la ciudad libre", "del nombre del primer rey"], "del latín: la cosa de todos"],
-        ["¿Qué pueden hacer los tribunos?", ["prohibir una decisión", "elegir al rey", "escribir todas las leyes"], "prohibir una decisión"]
+        ["¿Qué hacen los romanos con el rey?", ["lo echan de la ciudad", "lo eligen como cónsul", "lo mandan al senado"], "lo echan de la ciudad"],
+        ["¿Qué quiere decir «república» en latín?", ["la cosa de todos", "la casa del pueblo", "la ciudad sin rey"], "la cosa de todos"],
+        ["¿Qué pueden hacer los tribunos?", ["prohibir una decisión", "elegir a los cónsules", "dar consejos al senado"], "prohibir una decisión"]
       ],
       vf: [
         ["I consoli restano al potere per un anno.", "vero"],
         ["Il senato è fatto di uomini poveri.", "falso", "trecento uomini di famiglie ricche"],
-        ["I tribuni sono dieci.", "non si dice"]
+        ["I tribuni sono dieci.", "non si dice"],
+        ["Nella Roma della repubblica decide un solo uomo.", "falso", "Ogni anno i cittadini scelgono due consoli"],
+        ["Il popolo è sempre d'accordo con il senato.", "falso", "Il popolo li ascolta, ma non sempre è d'accordo"]
       ],
       hunt: { label: "Tocá los pronombres de objeto directo", targets: ["lo", "li"] } },
 
@@ -257,14 +277,16 @@
                dato: "dado", ordini: "órdenes", chiuso: "cerrado", partita: "ido (è partita: se fue)", morta: "muerta (è morta: murió)",
                olanda: "Holanda", disabili: "con discapacidad", tavoli: "mesas" },
       questions: [
-        ["¿Qué estudia primero Maria Montessori?", ["medicina", "derecho", "música"], "medicina"],
-        ["¿Qué descubre con los chicos?", ["que aprenden con las manos", "que aprenden solo escuchando", "que no quieren aprender"], "que aprenden con las manos"],
+        ["¿Qué estudia primero Maria Montessori?", ["medicina", "pedagogía", "las dos juntas"], "medicina"],
+        ["¿Qué descubre con los chicos?", ["que aprenden con las manos", "que aprenden solo de oído", "que aprenden con órdenes"], "que aprenden con las manos"],
         ["¿Cuándo abre la primera Casa dei Bambini?", ["en 1907", "en 1896", "en 1952"], "en 1907"]
       ],
       vf: [
         ["La prima Casa dei Bambini è a Roma.", "vero"],
         ["Il fascismo ha aperto molte scuole Montessori.", "falso", "il fascismo ha chiuso le scuole Montessori"],
-        ["A San Lorenzo ci sono cinquanta bambini.", "non si dice"]
+        ["A San Lorenzo ci sono cinquanta bambini.", "non si dice"],
+        ["Montessori ha scritto molti libri.", "non si dice"],
+        ["In Olanda Montessori ha aperto una scuola.", "non si dice"]
       ],
       hunt: { label: "Tocá los participios del passato prossimo", targets: ["nata", "finito", "stata", "lavorato", "capito", "studiato", "cercato", "aperto", "trovato", "dato", "osservato", "andato", "chiuso", "partita", "morta"] } },
 
@@ -280,14 +302,16 @@
                carcere: "cárcel", ammala: "se enferma (si ammala)", ferma: "se detiene (si ferma)", migliaia: "miles",
                quaderni: "cuadernos", figli: "hijos", sardo: "sardo, de Cerdeña", muore: "muere", lettere: "cartas" },
       questions: [
-        ["¿A quién le habla el diario de Gramsci?", ["a los obreros de las fábricas", "a los soldados", "a los estudiantes de Roma"], "a los obreros de las fábricas"],
-        ["Para Gramsci, ¿con qué se mantiene el poder?", ["con la fuerza y también con las ideas", "solo con la fuerza", "solo con el dinero"], "con la fuerza y también con las ideas"],
-        ["¿Qué piden los tres imperativos del diario?", ["estudiar, agitarse y organizarse", "trabajar, ahorrar y callar", "leer, votar y tener paciencia"], "estudiar, agitarse y organizarse"]
+        ["¿A quién le habla el diario de Gramsci?", ["a los obreros de las fábricas", "a los maestros de las escuelas", "a los dueños de las fábricas"], "a los obreros de las fábricas"],
+        ["Para Gramsci, ¿con qué se mantiene el poder?", ["con la fuerza y con las ideas", "con la fuerza, sin las ideas", "con las ideas, sin la fuerza"], "con la fuerza y con las ideas"],
+        ["¿Qué piden los tres imperativos del diario?", ["estudiar, agitarse y organizarse", "leer, trabajar y organizarse", "estudiar, votar y organizarse"], "estudiar, agitarse y organizarse"]
       ],
       vf: [
         ["Dal carcere Gramsci scrive anche ai figli.", "vero"],
         ["Il giornale di Gramsci è per i professori.", "falso", "Il giornale si rivolge agli operai delle fabbriche"],
-        ["L'Ordine Nuovo costa poco.", "non si dice"]
+        ["L'Ordine Nuovo costa poco.", "non si dice"],
+        ["Quando è in prigione, Gramsci sta male.", "vero"],
+        ["Il tribunale condanna anche gli amici di Gramsci.", "non si dice"]
       ],
       hunt: { label: "Tocá los imperativos y los verbos reflexivos (con si)", targets: ["istruitevi", "agitatevi", "organizzatevi", "rivolge", "ammala", "ferma", "si"], skip: ["si tiene", "si leggono"] } },
 
@@ -302,14 +326,16 @@
                lavoro: "trabajo", uguali: "iguales", davanti: "delante de", legge: "ley", ripudia: "repudia, rechaza", guerra: "guerra",
                dittatura: "dictadura", cattolici: "católicos", cittadini: "ciudadanos", comunisti: "comunistas", socialisti: "socialistas", distinzione: "distinción", razza: "raza", sesso: "sexo", promessa: "promesa", ricordarle: "recordarlas", chiediti: "preguntate", leggi: "leé" },
       questions: [
-        ["¿Cuántas mujeres hay en la Asamblea Constituyente?", ["veintiuna", "556", "ninguna"], "veintiuna"],
-        ["¿Cuándo entra en vigencia la Constitución?", ["el 1 de enero de 1948", "el 2 de junio de 1946", "el 22 de diciembre de 1946"], "el 1 de enero de 1948"],
-        ["¿Qué dice el artículo 11?", ["que Italia repudia la guerra", "que Italia es una monarquía", "que todos deben trabajar"], "que Italia repudia la guerra"]
+        ["¿Cuántas mujeres hay en la Asamblea Constituyente?", ["21", "22", "556"], "21"],
+        ["¿Cuándo entra en vigencia la Constitución?", ["el 1 de enero de 1948", "el 2 de junio de 1946", "el 22 de diciembre de 1947"], "el 1 de enero de 1948"],
+        ["¿Qué dice el artículo 11?", ["que Italia rechaza la guerra", "que Italia se funda en el trabajo", "que todos son iguales ante la ley"], "que Italia rechaza la guerra"]
       ],
       vf: [
         ["Nell'assemblea ci sono partiti diversi.", "vero"],
         ["La Costituzione è entrata in vigore nel 1946.", "falso", "il primo gennaio 1948 è entrata in vigore"],
-        ["L'assemblea si riunisce a Milano.", "non si dice"]
+        ["L'assemblea lavora anche di notte.", "non si dice"],
+        ["Nell'assemblea le donne sono poche.", "vero"],
+        ["Comunisti e cattolici non hanno lavorato insieme.", "falso", "In politica sono avversari, ma hanno lavorato insieme"]
       ],
       hunt: { label: "Tocá los participios del passato prossimo y los imperativos", targets: ["votato", "lavorato", "approvato", "entrata", "leggi", "ricordarle", "chiediti"] } },
 
@@ -324,14 +350,16 @@
                lenti: "lentos", pacifici: "pacíficos", corpi: "cuerpos", leggeri: "livianos", grano: "trigo", estero: "extranjero", discorsi: "discursos",
                protestato: "protestado", piena: "llena", occupata: "ocupada", alto: "arriba (dall'alto: desde arriba)" },
       questions: [
-        ["¿Por qué le conviene al gobierno la idea de Marinetti?", ["porque el trigo se compra afuera y es caro", "porque la pasta sale cara en los restaurantes", "porque en Nápoles nadie come arroz"], "porque el trigo se compra afuera y es caro"],
-        ["Además de la pasta, ¿qué quiere sacar de la mesa el manifiesto?", ["los cubiertos y la política", "el vino y el pan", "los diarios y la radio"], "los cubiertos y la política"],
-        ["¿Qué muestra la foto?", ["a Marinetti comiendo lo que quería prohibir", "a Marinetti en la cocina, con un plato de arroz", "una protesta delante del restaurante"], "a Marinetti comiendo lo que quería prohibir"]
+        ["¿Por qué le conviene al gobierno la idea de Marinetti?", ["porque el trigo se compra afuera y es caro", "porque la pasta sale cara en los restaurantes", "porque el arroz viene de afuera y es barato"], "porque el trigo se compra afuera y es caro"],
+        ["Además de la pasta, ¿qué quiere sacar de la mesa el manifiesto?", ["los cubiertos y la política", "los diarios y la política", "los cubiertos y el arroz"], "los cubiertos y la política"],
+        ["¿Qué muestra la foto?", ["a Marinetti comiendo pasta", "a Marinetti comiendo arroz", "a Marinetti sin cubiertos"], "a Marinetti comiendo pasta"]
       ],
       vf: [
         ["Per Marinetti la pasta rende gli uomini pacifici.", "vero"],
         ["A Napoli il programma è piaciuto a tutti.", "falso", "A Napoli il programma non è piaciuto per niente"],
-        ["Marinetti ha abolito la pasta a casa sua.", "non si dice"]
+        ["A casa sua Marinetti mangia solo riso.", "non si dice"],
+        ["Al governo fascista l'idea di Marinetti va bene.", "vero"],
+        ["Anche Marinetti ha mangiato gli spaghetti.", "vero"]
       ],
       hunt: { label: "Tocá los verbos que funcionan como piacere", targets: ["piacciono", "servono", "dispiace", "piaciuto", "sembrano", "piacere", "interessa"] } },
 
@@ -346,14 +374,16 @@
                discussione: "discusión", stelle: "estrellas", ordine: "orden", governare: "gobernar", segreto: "secreto", ricco: "rico",
                riuniti: "reunidos", fuoco: "fuego", antichi: "antiguos", comandare: "mandar" },
       questions: [
-        ["¿Qué hacían los nuevos durante cinco años?", ["callar y escuchar", "estudiar solos en su casa", "servir la mesa del maestro"], "callar y escuchar"],
-        ["¿Por qué creían que podían gobernar la ciudad?", ["porque entendían el orden del mundo", "porque eran los más ricos", "porque el pueblo los había votado"], "porque entendían el orden del mundo"],
-        ["¿Qué pasó después de que rechazaron a Cilone?", ["alguien incendió la casa donde se reunían", "Cilone abrió otra escuela", "Pitágoras lo invitó a comer habas"], "alguien incendió la casa donde se reunían"]
+        ["¿Qué hacían los nuevos durante cinco años?", ["callar y escuchar", "preguntar y discutir", "cocinar y servir"], "callar y escuchar"],
+        ["¿Por qué creían que podían gobernar la ciudad?", ["porque entendían el orden del mundo", "porque ponían todo el dinero en común", "porque el pueblo los había elegido"], "porque entendían el orden del mundo"],
+        ["¿Qué pasó después de que rechazaron a Cilone?", ["alguien les incendió la casa", "Cilone abrió otra escuela", "Cilone entró en secreto"], "alguien les incendió la casa"]
       ],
       vf: [
         ["I pitagorici avevano i soldi in comune.", "vero"],
-        ["Il popolo di Crotone sapeva come decidevano i pitagorici.", "falso", "in segreto, dietro una porta chiusa"],
-        ["Cilone conosceva bene la matematica.", "non si dice"]
+        ["La gente di Crotone sapeva come decidevano i pitagorici.", "falso", "in segreto, dietro una porta chiusa"],
+        ["Cilone conosceva bene la matematica.", "non si dice"],
+        ["I nuovi parlavano molto con il maestro.", "falso", "I nuovi dovevano tacere per cinque anni"],
+        ["Quel giorno anche Pitagora era nella casa.", "non si dice"]
       ],
       hunt: { label: "Tocá los verbos en imperfetto", targets: ["era", "mettevano", "chiedevano", "dovevano", "ascoltavano", "facevano", "mangiava", "spiegavano", "rispondevano", "finiva", "studiavano", "aveva", "capiva", "sapeva", "erano"] } },
 
@@ -368,14 +398,16 @@
                costituzione: "Constitución", dovere: "deber", carcere: "cárcel", processo: "juicio", braccia: "brazos", padrone: "patrón", reato: "delito", diritto: "derecho", centinaia: "cientos", rotta: "rota", difesi: "defendido",
                spiaggia: "playa", riuniti: "reunido", ferma: "para (fermare)", coltello: "cuchillo", comune: "la municipalidad", mostrato: "mostrado" },
       questions: [
-        ["¿Qué les dice la policía el 30 de enero?", ["que ayunen en su casa, no en público", "que vuelvan a trabajar", "que coman algo antes de irse"], "que ayunen en su casa, no en público"],
-        ["¿Con qué se defienden cuando la policía vuelve?", ["con un artículo de la Constitución", "con las palas y los cuchillos", "con una carta del intendente"], "con un artículo de la Constitución"],
-        ["¿Quién cuidaba esa calle antes de la huelga?", ["nadie: la municipalidad la tenía olvidada", "los desocupados, todos los inviernos", "la policía, por orden del intendente"], "nadie: la municipalidad la tenía olvidada"]
+        ["¿Qué les dice la policía el 30 de enero?", ["que ayunar en público está prohibido", "que hacer huelga está prohibido", "que reparar la calle está prohibido"], "que ayunar en público está prohibido"],
+        ["¿Con qué se defienden cuando la policía vuelve?", ["con la Constitución", "con palas y cuchillos", "con la ley de huelga"], "con la Constitución"],
+        ["¿Quién cuidaba esa calle antes de la huelga?", ["nadie, desde hacía años", "los desocupados, gratis", "la municipalidad, a veces"], "nadie, desde hacía años"]
       ],
       vf: [
         ["Nessuno aveva un coltello con sé.", "vero"],
         ["Dolci è tornato a casa la sera del 2 febbraio.", "falso", "Dolci è rimasto in carcere fino al processo, a marzo"],
-        ["Il Comune ha pagato gli uomini a febbraio.", "non si dice"]
+        ["Il Comune ha pagato gli uomini a febbraio.", "non si dice"],
+        ["Danilo Dolci è nato in Sicilia.", "falso", "si è trasferito in Sicilia dal Nord"],
+        ["Gli uomini hanno riparato la strada per soldi.", "falso", "lavora gratis"]
       ],
       hunt: { label: "Tocá los participios de los pasados con si y de los que cuentan algo anterior", targets: ["trasferito", "riuniti", "fatti", "trovato", "alzate", "messe", "dimenticata", "portato", "difesi"], neutral: ["arrivata", "tornata", "bastato", "rimasto", "mostrato"] } },
 
@@ -389,14 +421,16 @@
                leggi: "leyes", matrimoni: "casamientos", funerali: "funerales", opera: "obra", antichi: "antiguos", logica: "lógica", immagini: "imágenes", tuono: "trueno",
                favola: "fábula, mito", nasconde: "esconde", pazienza: "paciencia", scoperto: "descubierto", disastri: "desastres", colpa: "culpa", popoli: "pueblos", lettori: "lectores", secolo: "siglo", vende: "vende" },
       questions: [
-        ["¿Cómo paga Vico la impresión de su libro?", ["vendiendo un anillo", "con el sueldo de un año", "con la ayuda de un cardenal"], "vendiendo un anillo"],
-        ["¿Qué piensa Descartes de la historia, según el texto?", ["que es un relato, no una ciencia", "que es la primera de las ciencias", "que solo sirve si tiene números"], "que es un relato, no una ciencia"],
-        ["¿Qué hay adentro de un mito antiguo, según Vico?", ["alguna verdad, para el que tiene paciencia", "un error de gente ignorante", "una broma para los chicos"], "alguna verdad, para el que tiene paciencia"]
+        ["¿Cómo paga Vico la impresión de su libro?", ["vendiendo un anillo", "vendiendo otros libros", "con el sueldo de profesor"], "vendiendo un anillo"],
+        ["¿Qué piensa Descartes de la historia, según el texto?", ["que es un relato, no una ciencia", "que es la primera de las ciencias", "que es una obra de los hombres"], "que es un relato, no una ciencia"],
+        ["¿Qué hay adentro de un mito antiguo, según Vico?", ["alguna verdad escondida", "un error de los pueblos", "la voz verdadera de un dios"], "alguna verdad escondida"]
       ],
       vf: [
         ["Per Vico gli antichi parlavano per immagini.", "vero"],
         ["Quando Vico era vivo, il suo libro ha avuto molti lettori.", "falso", "Ai suoi tempi pochi l'hanno letto"],
-        ["Vico ha incontrato Cartesio a Napoli.", "non si dice"]
+        ["Vico ha incontrato Cartesio a Napoli.", "non si dice"],
+        ["Quell'anello era di sua moglie.", "non si dice"],
+        ["Vico aveva letto tutti i libri di Cartesio.", "non si dice"]
       ],
       hunt: { label: "Tocá los posesivos, y los relativos che y cui", targets: ["sua", "cui", "che", "nostra", "loro", "suoi", "nostri"] } },
 
@@ -411,14 +445,16 @@
                specchio: "espejo", propri: "propios", curava: "curaba", costruito: "construido", costruire: "construir", cavallo: "caballo", azzurro: "celeste", cancello: "portón", rotto: "roto",
                risolto: "resuelto", muri: "paredes, muros", metri: "metros", artisti: "artistas", dialetto: "dialecto", centinaia: "centenares" },
       questions: [
-        ["¿Qué tenía que firmar el director cada mañana?", ["la lista de los enfermos atados", "la lista de los enfermos curados", "el menú de la cena"], "la lista de los enfermos atados"],
-        ["¿Qué pensaba Basaglia de la vida en el manicomio?", ["que enfermaba por segunda vez", "que era dura, pero curaba", "que solo le faltaban médicos"], "que enfermaba por segunda vez"],
-        ["¿Qué quedó sin resolver con la ley que cerró los manicomios?", ["muchas familias se quedaron solas", "los enfermos no quisieron salir", "los médicos siguieron atando gente"], "muchas familias se quedaron solas"]
+        ["¿Qué tenía que firmar el director cada mañana?", ["la lista de los enfermos atados", "la lista de los enfermos curados", "la lista de los enfermos nuevos"], "la lista de los enfermos atados"],
+        ["¿Qué pensaba Basaglia de la vida en el manicomio?", ["que enfermaba por segunda vez", "que era dura, pero curaba", "que la enfermedad no existía"], "que enfermaba por segunda vez"],
+        ["¿Qué quedó sin resolver con la ley que cerró los manicomios?", ["muchas familias se quedaron solas", "muchos enfermos seguían atados", "muchos manicomios seguían abiertos"], "muchas familias se quedaron solas"]
       ],
       vf: [
         ["I malati non potevano decidere a che ora mangiare.", "vero"],
         ["Per Basaglia la malattia non esiste.", "falso", "Non diceva mica che la prima non esiste"],
-        ["L'infermiere si è arrabbiato con il direttore.", "non si dice"]
+        ["L'infermiere si è arrabbiato con il direttore.", "non si dice"],
+        ["Il cavallo era troppo grande per il cancello.", "vero"],
+        ["La legge è piaciuta a tutti i medici.", "non si dice"]
       ],
       hunt: { label: "Tocá las palabras que acompañan a non, y nessuno", targets: ["niente", "nessuno", "mai", "né", "più", "neanche", "affatto", "mica"] } },
 
@@ -433,14 +469,16 @@
                nazismo: "nazismo", bandiera: "bandera", esercito: "ejército", combatteranno: "van a pelear", guerra: "guerra", destra: "derecha", sinistra: "izquierda", nascosto: "escondidas (di nascosto: a escondidas)",
                sognato: "soñado", parlamento: "Parlamento", regime: "régimen", errore: "error", moneta: "moneda", progetti: "proyectos", nazionale: "nacional", nazioni: "naciones", conta: "cuenta, importa", linea: "línea" },
       questions: [
-        ["¿Quiénes están en la isla de Ventotene?", ["los enemigos del régimen, encerrados", "los soldados que van a Moscú", "los escritores que apoyan al gobierno"], "los enemigos del régimen, encerrados"],
-        ["¿Qué error va a cometer cada pueblo después de la guerra, según ellos?", ["querer volver a la vida de antes", "olvidarse de los muertos", "unirse demasiado rápido"], "querer volver a la vida de antes"],
-        ["¿Cómo sale el texto de la isla?", ["lo sacan a escondidas unas mujeres", "lo lee un soldado por la radio", "lo manda Rossi por correo"], "lo sacan a escondidas unas mujeres"]
+        ["¿Quiénes están en la isla de Ventotene?", ["los enemigos del régimen", "los soldados de Hitler", "los amigos del gobierno"], "los enemigos del régimen"],
+        ["¿Qué error va a cometer cada pueblo después de la guerra, según ellos?", ["querer volver a la vida de antes", "unirse con los pueblos vecinos", "querer una Europa sin ejército"], "querer volver a la vida de antes"],
+        ["¿Cómo sale el texto de la isla?", ["lo sacan a escondidas unas mujeres", "lo mandan por correo unas mujeres", "lo saca Rossi entre sus cigarrillos"], "lo sacan a escondidas unas mujeres"]
       ],
       vf: [
         ["I tre scrivono mentre Hitler avanza verso Mosca.", "vero"],
         ["Oggi l'Europa ha un esercito unico.", "falso", "l'Europa ha una moneta ma non un esercito"],
-        ["Spinelli torna a Ventotene da vecchio.", "non si dice"]
+        ["Spinelli torna a Ventotene da vecchio.", "non si dice"],
+        ["All'inizio quasi nessuno ha letto il testo.", "vero"],
+        ["Per loro la linea tra destra e sinistra resterà importante.", "falso", "La linea che conta non sarà quella tra destra e sinistra"]
       ],
       hunt: { label: "Tocá los verbos en futuro", targets: ["avrà", "vorrà", "sarà", "combatteranno", "bisognerà", "cambierà", "lavorerà", "leggerà", "avranno"] } },
 
@@ -455,14 +493,16 @@
                ottocento: "siglo XIX", teoria: "teoría", misure: "medidas", tabelle: "tablas", provano: "prueban", coerente: "coherente", scheletro: "esqueleto", misurargli: "medirle",
                aeroporto: "aeropuerto", fidarci: "confiar", calabrese: "calabrés", carcere: "cárcel", comoda: "cómoda", criminale: "criminal", criminali: "criminales", scienza: "ciencia", intanto: "mientras tanto", corpo: "cuerpo", riconoscere: "reconocer" },
       questions: [
-        ["¿Qué es un criminal, según Lombroso?", ["un hombre antiguo nacido en la época equivocada", "un hombre pobre que tiene hambre", "un hombre inteligente y sin moral"], "un hombre antiguo nacido en la época equivocada"],
-        ["¿Por qué dice el texto que la teoría era cómoda?", ["porque evitaba hablar del hambre y de la escuela", "porque se podía usar sin estudiar medicina", "porque los criminales confesaban enseguida"], "porque evitaba hablar del hambre y de la escuela"],
+        ["¿Qué es un criminal, según Lombroso?", ["un hombre antiguo, nacido por error", "un hombre pobre, que tiene hambre", "un hombre enfermo, que se puede curar"], "un hombre antiguo, nacido por error"],
+        ["¿Por qué dice el texto que la teoría era cómoda?", ["porque evitaba hablar del hambre", "porque no hacía falta medir nada", "porque servía también para los monos"], "porque evitaba hablar del hambre"],
         ["¿Qué hizo Lombroso con su propio cuerpo?", ["lo dejó para la ciencia", "lo hizo enterrar en Calabria", "prohibió que lo midieran"], "lo dejó para la ciencia"]
       ],
       vf: [
         ["Villella è morto in carcere.", "vero"],
         ["Oggi la scienza usa ancora le misure di Lombroso.", "falso", "quelle misure non provano niente"],
-        ["Lombroso aveva la faccia di un assassino.", "non si dice"]
+        ["Lombroso aveva la faccia di un assassino.", "non si dice"],
+        ["La teoria di Lombroso ha avuto molto successo.", "vero"],
+        ["Qualcuno vorrebbe trovare i colpevoli con il computer.", "vero"]
       ],
       hunt: { label: "Tocá los verbos en condizionale", targets: ["avrebbe", "sarebbe", "dovrebbe", "vorrebbero", "potremmo"] } },
 
@@ -476,14 +516,16 @@
       gloss: { pittore: "pintor", permesso: "permiso", cristiani: "cristianos", cristiano: "cristiano", contadini: "campesinos", speranza: "esperanza", tasse: "impuestos", guerre: "guerras",
                malaria: "malaria", autorità: "autoridades", vietano: "prohíben", rivolta: "revuelta", sepolto: "enterrado", cimitero: "cementerio", titolo: "título", colpa: "culpa", promesso: "prometido", regime: "régimen", malati: "enfermos", scopre: "descubre", arresta: "arresta" },
       questions: [
-        ["¿Qué quiere decir «cristiano» para los campesinos?", ["persona", "hombre de iglesia", "hombre del norte"], "persona"],
-        ["¿Qué quieren decir con que Cristo se detuvo en Eboli?", ["que hasta su pueblo no llegó nadie, ni la historia", "que en Eboli hay una iglesia muy antigua", "que ellos no creen en Dios"], "que hasta su pueblo no llegó nadie, ni la historia"],
-        ["¿Qué pasa cuando le prohíben curar a los enfermos?", ["el pueblo casi se levanta", "Levi se escapa de noche", "llega un médico de Turín"], "el pueblo casi se levanta"]
+        ["¿Qué quiere decir «cristiano» para los campesinos?", ["persona", "creyente", "forastero"], "persona"],
+        ["¿Qué quieren decir con que Cristo se detuvo en Eboli?", ["que a su pueblo no llegó nadie", "que en su pueblo no creen en Dios", "que Eboli es un pueblo más cristiano"], "que a su pueblo no llegó nadie"],
+        ["¿Qué pasa cuando le prohíben curar a los enfermos?", ["el pueblo casi se rebela", "Levi se va del pueblo", "el pueblo deja de llamarlo"], "el pueblo casi se rebela"]
       ],
       vf: [
         ["Levi va dai malati quando lo chiamano.", "vero"],
         ["Da Roma arrivano medici e medicine.", "falso", "ne arrivano solo tasse e guerre"],
-        ["Levi ha dipinto il ritratto del sindaco di Aliano.", "non si dice"]
+        ["Ad Aliano Levi ha dipinto i contadini.", "non si dice"],
+        ["Levi non è più tornato ad Aliano.", "falso", "È sepolto nel cimitero di Aliano"],
+        ["Levi ha curato anche il sindaco di Aliano.", "non si dice"]
       ],
       hunt: { label: "Tocá las partículas ne y ci", targets: ["ne", "ci"] } }
   ];

@@ -38,14 +38,16 @@
         gloss: { portiera: "portera, encargada de un edificio", buia: "oscura", nota: "nota, se da cuenta de", fari: "faros, luces del auto", spenti: "apagados", ferma: "quieta, parada", fiume: "río",
                  furti: "robos", ladri: "ladrones", portieri: "porteros", muro: "pared", targa: "patente (del auto)", gesto: "gesto", giù: "abajo (su e giù: de una punta a la otra)", fino: "hasta", quartiere: "barrio", osteria: "taberna" },
         questions: [
-          ["¿Qué le llama la atención a Ester?", ["un auto que va despacio y sin luces", "un auto que choca contra un portón", "un auto que toca bocina toda la noche"], "un auto que va despacio y sin luces"],
-          ["¿Qué piensan los porteros que son esos hombres?", ["ladrones de casas", "policías de civil", "invitados a una fiesta"], "ladrones de casas"],
-          ["¿Qué hacen Ester y Domenico?", ["anotan la patente en el calendario", "salen a hablar con los hombres", "despiertan a los vecinos"], "anotan la patente en el calendario"]
+          ["¿Qué le llama la atención a Ester?", ["un auto lento y sin luces", "un auto rápido y sin patente", "un auto con la puerta abierta"], "un auto lento y sin luces"],
+          ["¿Qué piensan los porteros que son esos hombres?", ["ladrones de casas", "policías de civil", "clientes de la taberna"], "ladrones de casas"],
+          ["¿Qué hacen Ester y Domenico?", ["anotan la patente", "llaman a la policía", "hablan con los hombres"], "anotan la patente"]
         ],
         vf: [
           ["L'auto è nera ed elegante.", "vero"],
           ["I tre uomini restano sempre dentro l'auto.", "falso", "Ci sono anche tre uomini a piedi: vanno su e giù per la strada"],
-          ["Ester e Domenico hanno due figli.", "non si dice"]
+          ["Domenico conosce uno dei tre uomini.", "non si dice"],
+          ["Domenico è a casa tutta la sera.", "falso", "Domenico, il marito, torna dall'osteria"],
+          ["Di sera in via Mancini c'è molta gente.", "falso", "A quest'ora la strada è buia e non c'è nessuno"]
         ],
         hunt: { label: "Tocá las palabras que abren las preguntas (chi, perché, dove…)", targets: ["perché", "chi", "che", "cosa", "dove", "quale"] },
         guess: { q: "¿Quién vive en la casa que miran esos hombres?", options: ["un banquero que guarda oro en su casa", "un testigo escondido de un gran robo", "un diputado que desafió al gobierno"], right: 2 },
@@ -62,14 +64,16 @@
         gloss: { capo: "jefe", gridano: "gritan", né: "ni", chiede: "pide", chiedo: "pido", maggioranza: "mayoría",
                  sorride: "sonríe", scherzo: "broma", fari: "faros, luces", spenti: "apagados", intorno: "alrededor", volte: "veces", fatti: "hechos", deputato: "diputado", deputati: "diputados", oltre: "más de", prudentemente: "con prudencia", parlamentarmente: "como se habla en un parlamento", funerale: "funeral", paesi: "pueblos" },
         questions: [
-          ["¿Qué denuncia Matteotti sobre las elecciones?", ["que los fascistas controlaron los votos", "que el gobierno las suspendió", "que votó muy poca gente"], "que los fascistas controlaron los votos"],
-          ["¿Qué pide al final de su discurso?", ["anular la elección de la mayoría", "la renuncia del rey", "más tiempo para seguir hablando"], "anular la elección de la mayoría"],
-          ["¿Qué les dice después a sus compañeros?", ["que preparen el discurso para su funeral", "que se vayan juntos del país", "que esperen el voto de los fascistas"], "que preparen el discurso para su funeral"]
+          ["¿Qué denuncia Matteotti sobre las elecciones?", ["que los fascistas controlaron los votos", "que los fascistas perdieron en los pueblos", "que el presidente contó mal los votos"], "que los fascistas controlaron los votos"],
+          ["¿Qué pide al final de su discurso?", ["anular la elección de la mayoría", "anular la elección del presidente", "controlar otra vez los votos"], "anular la elección de la mayoría"],
+          ["¿Qué les dice después a sus compañeros?", ["que preparen el discurso para su funeral", "que preparen la respuesta al presidente", "que preparen el discurso para la Cámara"], "que preparen el discurso para su funeral"]
         ],
         vf: [
           ["Matteotti parla per oltre un'ora.", "vero"],
           ["Per il presidente, Matteotti deve gridare.", "falso", "Può continuare, dice il presidente, «ma prudentemente»"],
-          ["Velia ascolta il discorso alla Camera.", "non si dice"]
+          ["La moglie ascolta il discorso alla Camera.", "non si dice"],
+          ["Matteotti ha tre bambini.", "vero"],
+          ["Mussolini risponde al discorso di Matteotti.", "non si dice"]
         ],
         hunt: { label: "Tocá las palabras que abren las preguntas (chi, che, come…)", targets: ["chi", "come", "che", "cosa"], skip: ["che vota", "cosa enorme"] },
         prev: "De noche, dos porteros ven un auto negro que vigila una calle de Roma y anotan la patente en el calendario de la cocina.",
@@ -86,14 +90,16 @@
         gloss: { tasca: "bolsillo", busta: "sobre", sotto: "debajo de", braccio: "brazo", carte: "papeles", conti: "cuentas", finché: "mientras, hasta donde", portone: "puerta de calle",
                  fiume: "río", quasi: "casi", ragazzini: "chicos", tendine: "cortinitas", chiuse: "cerradas", dietro: "detrás de", persiane: "persianas", scendono: "bajan", corrono: "corren" },
         questions: [
-          ["¿Qué prepara Matteotti desde hace días?", ["un discurso sobre las cuentas del Estado", "un viaje al exterior con Velia", "un artículo sobre los ladrones del barrio"], "un discurso sobre las cuentas del Estado"],
-          ["¿Qué le promete a Velia?", ["que vuelve para cenar", "que la llama desde la Cámara", "que no va a salir a la noche"], "que vuelve para cenar"],
-          ["¿Por qué el auto les resulta conocido a los porteros?", ["es el que anotaron en el calendario", "es de un vecino del edificio", "es el auto del carabinero"], "es el que anotaron en el calendario"]
+          ["¿Qué prepara Matteotti desde hace días?", ["un discurso sobre las cuentas del Estado", "un discurso sobre las elecciones de abril", "un artículo sobre los robos del barrio"], "un discurso sobre las cuentas del Estado"],
+          ["¿Qué le promete a Velia?", ["que vuelve para cenar", "que vuelve en dos horas", "que la espera en la Cámara"], "que vuelve para cenar"],
+          ["¿Por qué el auto les resulta conocido a los porteros?", ["es el que anotaron", "es el de un vecino", "es el de un carabinero"], "es el que anotaron"]
         ],
         vf: [
           ["Giacomo ha una busta bianca.", "vero"],
           ["Il carabiniere va con Giacomo fino al fiume.", "falso", "va verso il fiume, a piedi, da solo"],
-          ["Il cappello di Giacomo è nuovo.", "non si dice"]
+          ["Il cappello di Giacomo è nuovo.", "non si dice"],
+          ["Giacomo vuole tornare prima delle otto.", "vero"],
+          ["Nell'auto nera ci sono tre uomini.", "falso", "In quell'auto, con questo caldo, ci sono cinque uomini"]
         ],
         hunt: { label: "Tocá las preposiciones a, da, in (solas, sin artículo pegado)", targets: ["a", "da", "in"], neutral: ["dalla", "alla", "all'angolo", "dall'auto"] },
         prev: "En la Cámara, el diputado Matteotti denuncia el fraude y pide anular la elección de los fascistas; diez días después, un auto ronda su casa.",
@@ -111,14 +117,16 @@
         gloss: { volte: "veces (a volte: a veces)", petali: "pétalos", rosa: "rosa", secchi: "secos", vento: "viento", segno: "señal", nemici: "enemigos", passo: "paso", sbagliato: "equivocado",
                  pericolo: "peligro", partito: "partido", tutte: "todas (tutte e due: las dos)", finalmente: "por fin", balcone: "balcón", niente: "nada" },
         questions: [
-          ["¿Qué espera Velia esa noche?", ["un mensaje de Giacomo", "la visita de su hermana", "una llamada de la policía"], "un mensaje de Giacomo"],
-          ["¿Por qué no avisa enseguida a la policía?", ["teme que un paso en falso sea peligroso para él", "cree que Giacomo viajó sin avisarle", "la policía no trabaja de noche"], "teme que un paso en falso sea peligroso para él"],
-          ["¿Qué hace Modigliani?", ["denuncia la desaparición", "le lleva las cartas a Giacomo", "se queda con los chicos"], "denuncia la desaparición"]
+          ["¿Qué espera Velia esa noche?", ["un mensaje de Giacomo", "una carta del partido", "la visita de un amigo"], "un mensaje de Giacomo"],
+          ["¿Por qué no avisa enseguida a la policía?", ["teme ponerlo en peligro", "espera una respuesta de la Cámara", "cree que está en lo de un amigo"], "teme ponerlo en peligro"],
+          ["¿Qué hace Modigliani?", ["avisa a la policía", "escribe a la Cámara", "se queda con Velia"], "avisa a la policía"]
         ],
         vf: [
           ["Velia aspetta sul balcone fino alla mattina.", "vero"],
           ["Le due lettere di Velia sono per la polizia.", "falso", "Tutte e due sono per Giacomo"],
-          ["Il giardino del piano di sopra è di un medico.", "non si dice"]
+          ["Il giardino del piano di sopra è di un medico.", "non si dice"],
+          ["Modigliani abita vicino a Velia.", "non si dice"],
+          ["I bambini dormono nella camera della madre.", "non si dice"]
         ],
         hunt: { label: "Tocá las preposiciones con artículo pegado (alla, dal, sul…)", targets: ["sul", "alle", "dal", "del", "alla", "al", "nel"], neutral: ["dei"] },
         prev: "Matteotti sale a pie, sin sombrero y con un sobre bajo el brazo; en el Lungotevere, tres hombres bajan de un auto y corren hacia él.",
@@ -136,14 +144,16 @@
         gloss: { testimoni: "testigos", aggrediscono: "agreden", lotta: "pelea, lucha", butta: "tira", pugno: "trompada", schiaffo: "cachetada", grida: "gritos", clacson: "bocina", copre: "tapa",
                  ragazzini: "chicos", vetri: "vidrios", rotti: "rotos", sangue: "sangre", affitta: "alquila", uguale: "igual", studio: "estudio, oficina" },
         questions: [
-          ["¿Qué le pasa a Renato cuando se acerca?", ["un hombre le da una cachetada", "Giacomo le da el sobre blanco", "lo suben también al auto"], "un hombre le da una cachetada"],
+          ["¿Qué le pasa a Renato cuando se acerca?", ["un hombre le pega", "un hombre lo sube al auto", "un hombre le da un sobre"], "un hombre le pega"],
           ["¿Qué tienen en común el abogado y los porteros?", ["anotaron el mismo número", "conocen a los cinco hombres", "trabajan en el mismo garage"], "anotaron el mismo número"],
-          ["¿Quién es el cliente que alquiló el auto?", ["el director de un diario", "un ladrón del barrio", "un diputado socialista"], "el director de un diario"]
+          ["¿Quién es el cliente que alquiló el auto?", ["el director de un diario", "el dueño de un garage", "el jefe de la policía"], "el director de un diario"]
         ],
         vf: [
           ["Giacomo lotta contro gli uomini.", "vero"],
           ["Il numero dei portieri è diverso dal numero dell'avvocato.", "falso", "Lo leggono sul calendario: è uguale"],
-          ["Amilcare va a scuola in via Pisanelli.", "non si dice"]
+          ["Amilcare va a scuola in via Pisanelli.", "non si dice"],
+          ["Renato ricorda la faccia di un uomo.", "vero"],
+          ["I due ragazzini hanno la stessa età.", "vero"]
         ],
         hunt: { label: "Tocá los pronombres lo, li, gli, la (los que reemplazan a alguien o algo)", targets: ["li", "lo", "gli", "la"], skip: ["la polizia", "la sua", "la sera"] },
         prev: "Velia espera toda la noche en el balcón; al día siguiente, un amigo diputado denuncia que Giacomo Matteotti desapareció.",
@@ -161,14 +171,16 @@
         gloss: { metà: "mediados (a metà)", filo: "hilo", speranza: "esperanza", colloquio: "conversación, entrevista", piedi: "de pie (in piedi)", prega: "ruega, suplica", stanza: "habitación", delitto: "crimen",
                  orrore: "horror", nemico: "enemigo", diabolica: "diabólica", busta: "sobre", capo: "jefe", macchina: "auto", passaporto: "pasaporte", fredde: "frías" },
         questions: [
-          ["¿Cómo se comporta Velia delante de Mussolini?", ["pregunta con frialdad y no suplica", "llora y le pide de rodillas", "grita y lo acusa delante de todos"], "pregunta con frialdad y no suplica"],
-          ["¿Por qué toma un taxi?", ["no quiere el auto del gobierno", "no hay ningún auto en la puerta", "tiene que ir a la estación"], "no quiere el auto del gobierno"],
-          ["Según el secretario, ¿qué había en el sobre?", ["el pasaporte de Giacomo", "una carta de Velia", "el dinero para los cinco hombres"], "el pasaporte de Giacomo"]
+          ["¿Cómo se comporta Velia delante de Mussolini?", ["pregunta con frialdad", "suplica en voz baja", "acusa en voz alta"], "pregunta con frialdad"],
+          ["¿Por qué toma un taxi?", ["no quiere el auto del gobierno", "no encuentra el auto del gobierno", "no quiere volver a su casa"], "no quiere el auto del gobierno"],
+          ["Según el secretario, ¿qué había en el sobre?", ["el pasaporte de Giacomo", "el discurso de Giacomo", "una carta de Velia"], "el pasaporte de Giacomo"]
         ],
         vf: [
           ["Il colloquio di Velia con Mussolini è breve.", "vero"],
           ["Velia torna a casa con la macchina del governo.", "falso", "Velia non la vuole e prende un taxi"],
-          ["Mussolini scrive una lettera ai figli di Velia.", "non si dice"]
+          ["Mussolini scrive una lettera ai figli di Velia.", "non si dice"],
+          ["Il segretario apre la busta.", "falso", "Il segretario la porta al capo, e lui la apre"],
+          ["Velia porta i figli a Palazzo Chigi.", "non si dice"]
         ],
         hunt: { label: "Tocá los pronombres de objeto (la, lo, gli, le y los pegados al infinitivo)", targets: ["la", "lo", "gli", "le", "portarla"], skip: ["la mattina"], neutral: ["lei", "lui"] },
         prev: "Dos chicos cuentan el secuestro, y la patente del calendario lleva al director de un diario amigo de Mussolini.",
@@ -185,14 +197,16 @@
         gloss: { torniamo: "volvamos", sporchi: "sucios", sangue: "sangre", ladro: "ladrón", capo: "jefe", stampa: "prensa", banda: "banda", giudice: "juez", carcere: "cárcel", squadra: "grupo, brigada",
                  picchiare: "golpear", nemici: "enemigos", colpevole: "culpable", pantaloni: "pantalones", poliziotti: "policías", preso: "agarrado (ha preso: agarró)", nata: "nacida, creada" },
         questions: [
-          ["¿Qué encuentran en la valija de Dumini?", ["ropa de Giacomo con sangre", "el sobre blanco con los papeles", "la patente del auto negro"], "ropa de Giacomo con sangre"],
-          ["¿Qué es la Ceka?", ["un grupo secreto que golpea a opositores", "un partido nuevo de la oposición", "un diario amigo del gobierno"], "un grupo secreto que golpea a opositores"],
-          ["¿Qué entiende Rossi cuando Mussolini lo echa?", ["que le van a cargar la culpa a él", "que lo van a mandar al exterior", "que va a ser el nuevo jefe"], "que le van a cargar la culpa a él"]
+          ["¿Qué encuentran en la valija de Dumini?", ["ropa de Giacomo con sangre", "papeles de Giacomo con sangre", "un pasaporte con otro nombre"], "ropa de Giacomo con sangre"],
+          ["¿Qué es la Ceka?", ["un grupo que golpea a opositores", "un grupo que vigila a los jueces", "una oficina de prensa fascista"], "un grupo que golpea a opositores"],
+          ["¿Qué entiende Rossi cuando Mussolini lo echa?", ["que le van a echar la culpa", "que lo van a nombrar jefe", "que le van a robar las páginas"], "que le van a echar la culpa"]
         ],
         vf: [
           ["Dumini è salito sul treno, ma non è partito per Milano.", "vero"],
           ["La polizia ha portato Rossi in carcere con la forza.", "falso", "Il 22 giugno è andato da solo al carcere"],
-          ["La madre di Dumini è andata alla stazione.", "non si dice"]
+          ["La madre di Dumini è andata alla stazione.", "non si dice"],
+          ["La Ceka è un giornale del governo.", "falso", "È una squadra segreta"],
+          ["Cesare Rossi è un poliziotto.", "falso", "Cesare Rossi, il capo dell'ufficio stampa di Mussolini"]
         ],
         hunt: { label: "Tocá los participios del passato prossimo", targets: ["salito", "visto", "sceso", "fermato", "trovato", "preso", "andato", "fatto", "venuta", "mandato", "capito", "scritto"], neutral: ["nata"] },
         prev: "Mussolini le dice a Velia que hay «un hilo de esperanza»; según su secretario, ya había recibido el pasaporte de Giacomo.",
@@ -209,14 +223,16 @@
         gloss: { disegnato: "dibujado", croce: "cruz", garofani: "claveles", promesso: "prometido", vendetta: "venganza", alzato: "levantado", braccia: "brazos", pregato: "rezado", ginocchio: "de rodillas (in ginocchio)",
                  aula: "sala de sesiones", colle: "colina", potenti: "poderosos", governano: "gobiernan", vuoti: "vacíos", secoli: "siglos", deputati: "diputados", opposizione: "oposición", intorno: "alrededor", messa: "misa", settimane: "semanas" },
         questions: [
-          ["¿Qué hace la gente en el lugar del secuestro?", ["lleva claveles rojos", "quema diarios fascistas", "espera al rey"], "lleva claveles rojos"],
-          ["¿Qué contesta Velia cuando piden venganza?", ["que no, y se pone a rezar", "que sí, pero más adelante", "nada: se va corriendo"], "que no, y se pone a rezar"],
-          ["¿Qué condición ponen los diputados para volver?", ["que el gobierno diga la verdad", "que les suban el sueldo", "que Velia entre a la Cámara"], "que el gobierno diga la verdad"]
+          ["¿Qué hace la gente en el lugar del secuestro?", ["lleva claveles rojos", "dibuja claveles rojos", "borra una cruz negra"], "lleva claveles rojos"],
+          ["¿Qué contesta Velia cuando piden venganza?", ["que no, y se pone a rezar", "que no, y se va de la plaza", "que sí, pero más adelante"], "que no, y se pone a rezar"],
+          ["¿Qué condición ponen los diputados para volver?", ["que el gobierno diga la verdad", "que el rey firme una ley nueva", "que Velia pueda entrar al aula"], "que el gobierno diga la verdad"]
         ],
         vf: [
           ["I fiori sono tornati ogni giorno.", "vero"],
           ["Il 27 giugno i deputati dell'opposizione sono tornati in aula.", "falso", "Non entrano più in aula"],
-          ["Ester ha portato un garofano sul Lungotevere.", "non si dice"]
+          ["Ester ha portato un garofano sul Lungotevere.", "non si dice"],
+          ["Velia non vuole vendetta.", "vero"],
+          ["Il re ha ricevuto i deputati dell'opposizione.", "non si dice"]
         ],
         hunt: { label: "Tocá los participios que van con essere (arrivati, tornati…)", targets: ["arrivati", "tornati", "rimaste", "uscito", "andato"] },
         prev: "En la valija de Dumini aparece ropa con sangre; el jefe de prensa de Mussolini se entrega, pero antes deja escritas unas páginas.",
@@ -233,14 +249,16 @@
         gloss: { muove: "se mueve (si muove)", tace: "se calla", museruola: "bozal", voci: "rumores", pista: "pista", seppellire: "enterrar", ginocchio: "de rodillas (in ginocchio)", prega: "reza",
                  operaio: "obrero", canale: "canal", giacca: "saco, chaqueta", sporca: "sucia", sangue: "sangre", manica: "manga", lago: "lago", neanche: "ni siquiera", metà: "mediados (a metà)", moltiplicano: "se multiplican (si moltiplicano)" },
         questions: [
-          ["¿Qué hace el rey?", ["recibe a Mussolini y no dice nada", "firma la renuncia de Mussolini", "va a la casa de Velia"], "recibe a Mussolini y no dice nada"],
-          ["¿Qué encuentran en el lago?", ["nada: era una pista falsa", "el sobre blanco de Giacomo", "el auto negro"], "nada: era una pista falsa"],
-          ["¿Qué hace Velia a medianoche?", ["va a rezar al lugar del secuestro", "recorre las comisarías", "escribe cartas a los diarios"], "va a rezar al lugar del secuestro"]
+          ["¿Qué hace el rey con Mussolini?", ["lo recibe y se calla", "lo recibe y lo reprende", "lo saluda y le da su voto"], "lo recibe y se calla"],
+          ["¿Qué encuentran en el lago?", ["nada, la pista es falsa", "una chaqueta con sangre", "la manga de una chaqueta"], "nada, la pista es falsa"],
+          ["¿Qué hace Velia a medianoche?", ["reza donde lo secuestraron", "busca a orillas del lago", "se reúne con los amigos"], "reza donde lo secuestraron"]
         ],
         vf: [
           ["Gli amici di Velia si fermano lontano da lei.", "vero"],
           ["Benedetto Croce vota contro il governo.", "falso", "c'è anche il sì del filosofo Benedetto Croce"],
-          ["L'operaio si mette la giacca.", "non si dice"]
+          ["L'operaio si mette la giacca.", "non si dice"],
+          ["Velia ha chiesto aiuto al re.", "non si dice"],
+          ["L'operaio abita vicino alla via Flaminia.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos reflexivos (el verbo, sin el si) y el imperativo", targets: ["muove", "moltiplicano", "cercate", "mettono", "mette", "fermano", "ferma"], skip: ["mette la"] },
         prev: "La oposición deja la Cámara y espera que el rey eche a Mussolini; en el Lungotevere, la gente llena de claveles el lugar del secuestro.",
@@ -258,14 +276,16 @@
         gloss: { paese: "pueblo", infila: "clava, mete", bosco: "bosque", bastone: "palo, bastón", agita: "se pone inquieto (si agita)", eppure: "y sin embargo", torna: "cierra, cuadra (non torna)", ottimo: "muy buen", corpo: "cuerpo", sospettano: "sospechan",
                  fretta: "apuro", teme: "teme", scontri: "choques, enfrentamientos", vedove: "viudas", cane: "perro", riconosce: "reconoce", riescono: "logran", provarlo: "probarlo", giacca: "saco, chaqueta", sotto: "abajo" },
         questions: [
-          ["¿Por qué los jueces desconfían del hallazgo?", ["la chaqueta está demasiado bien conservada", "el perro es de la policía", "el cuerpo es de otra persona"], "la chaqueta está demasiado bien conservada"],
-          ["¿Qué le pide Turati a Velia?", ["que Roma pueda despedir a Giacomo", "que hable otra vez con Mussolini", "que se vaya con los chicos a Francia"], "que Roma pueda despedir a Giacomo"],
-          ["¿Por qué Velia no quiere un funeral en Roma?", ["tiene miedo de que muera más gente", "el gobierno se lo prohíbe por carta", "los hermanos de Giacomo viven lejos"], "tiene miedo de que muera más gente"]
+          ["¿Por qué los jueces desconfían del hallazgo?", ["la chaqueta está en buen estado", "la chaqueta no es la de Giacomo", "el perro va directo hasta el lugar"], "la chaqueta está en buen estado"],
+          ["¿Qué le pide Turati a Velia?", ["que Roma pueda despedir a Giacomo", "que Roma no se entere de la fecha", "que el funeral se haga en Fratta"], "que Roma pueda despedir a Giacomo"],
+          ["¿Por qué Velia no quiere un funeral en Roma?", ["teme que haya más muertos", "teme que no vaya nadie", "tiene apuro por volver"], "teme que haya más muertos"]
         ],
         vf: [
           ["Il cane Trapani si agita nel bosco.", "vero"],
           ["I giudici riescono a provare i loro sospetti.", "falso", "non riescono a provarlo"],
-          ["Caratelli conosce Giacomo da molti anni.", "non si dice"]
+          ["Caratelli conosce Giacomo da molti anni.", "non si dice"],
+          ["Per i giudici, forse qualcuno conosce già quel posto.", "vero"],
+          ["Caratelli è nel bosco per lavoro.", "falso", "un carabiniere in vacanza"]
         ],
         hunt: { label: "Tocá los verbos reflexivos (sin el si) y los imperativos", targets: ["agita", "ferma", "aspetta", "partire", "decide"] },
         prev: "Después de un verano de pistas falsas, un obrero encuentra en un canal una chaqueta con sangre y sin una manga.",
@@ -282,14 +302,16 @@
         gloss: { divisa: "uniforme", cittadina: "ciudadana", carrozze: "vagones", nascosto: "a escondidas (di nascosto)", circondato: "rodeado", insulti: "insultos", minacce: "amenazas", bara: "ataúd", braccia: "brazos (a braccia: a pulso)", operai: "obreros",
                  contadini: "campesinos", saltato: "saltado", muro: "muro", vendetta: "venganza", gridato: "gritado", crescere: "crecer", giudice: "juez", cimitero: "cementerio", carte: "papeles", camicie: "camisas" },
         questions: [
-          ["¿Cómo quiere viajar Velia?", ["como una ciudadana cualquiera", "en un vagón especial del gobierno", "en auto, con la policía"], "como una ciudadana cualquiera"],
-          ["¿Qué pasa en la estación de Bolonia?", ["los fascistas rodean el tren e insultan", "los obreros paran el tren con flores", "el ministro sube a saludar a Velia"], "los fascistas rodean el tren e insultan"],
-          ["¿Qué hacen los campesinos en el cementerio?", ["saltan el muro para poder entrar", "se van cuando ven a los carabineros", "cierran la puerta a los obreros"], "saltan el muro para poder entrar"]
+          ["¿Cómo quiere viajar Velia?", ["como una ciudadana cualquiera", "como la viuda de un ministro", "como invitada del gobierno"], "como una ciudadana cualquiera"],
+          ["¿Qué pasa en la estación de Bolonia?", ["los fascistas rodean el tren", "los obreros rodean el tren", "los amigos bajan el ataúd"], "los fascistas rodean el tren"],
+          ["¿Qué hacen los campesinos en el cementerio?", ["saltan el muro para entrar", "piden permiso para entrar", "se quedan del otro lado"], "saltan el muro para entrar"]
         ],
         vf: [
           ["Mille operai sono arrivati in bicicletta.", "vero"],
           ["Velia ha chiesto una carrozza speciale.", "falso", "Niente carrozze speciali, niente favori"],
-          ["Turati ha parlato al cimitero di Fratta.", "non si dice"]
+          ["Turati ha parlato al cimitero di Fratta.", "non si dice"],
+          ["Velia non è partita con il treno di Giacomo.", "vero"],
+          ["Anche al cimitero Velia ha detto di no alla vendetta.", "vero"]
         ],
         hunt: { label: "Tocá los participios del passato prossimo", targets: ["scritto", "partito", "salita", "arrivata", "circondato", "preso", "portata", "venute", "arrivati", "chiuso", "saltato", "gridato", "risposto"], neutral: ["nascosto"] },
         prev: "Un carabinero y su perro encuentran el cuerpo en un bosque; Velia acepta llevarlo a su pueblo, pero le pone una condición al ministro.",
@@ -308,14 +330,16 @@
         gloss: { colpevoli: "culpables", carcere: "cárcel", serve: "hace falta (gli serve)", manca: "falta", malore: "descompostura", improvviso: "repentino", colpo: "golpe, puñalada (colpo di coltello)", coltello: "cuchillo",
                  inchiesta: "investigación", fascicoli: "expedientes, carpetas", fiducia: "confianza", arrestare: "detener", capo: "jefe", spedisce: "manda", bloccato: "congelado, bloqueado", giudice: "juez", magistrato: "magistrado, funcionario judicial", magistrati: "magistrados", resto: "por otra parte (del resto)", giacca: "saco, chaqueta" },
         questions: [
-          ["¿Qué quiere saber el juez, además de quién mató a Giacomo?", ["quién dio la orden", "quién vendió el auto", "quién avisó a Velia"], "quién dio la orden"],
-          ["¿Por qué bloquea la plata del partido fascista?", ["pagaba los gastos de los acusados", "venía de un robo a un banco", "era de la familia Matteotti"], "pagaba los gastos de los acusados"],
-          ["¿Por qué no le creen a Dumini?", ["la chaqueta muestra una puñalada", "se contradice con lo que dice Velia", "estaba en Milán ese día"], "la chaqueta muestra una puñalada"]
+          ["¿Qué quiere saber el juez, además de quién mató a Giacomo?", ["quién dio la orden", "quién vendió el auto", "quién vendió el cuchillo"], "quién dio la orden"],
+          ["¿Por qué bloquea la plata del partido fascista?", ["pagaba los gastos de los presos", "pagaba los gastos de los jueces", "pagaba la campaña de los diarios"], "pagaba los gastos de los presos"],
+          ["¿Por qué no le creen a Dumini?", ["la chaqueta muestra una puñalada", "la chaqueta no tiene ninguna marca", "el médico habla de un infarto"], "la chaqueta muestra una puñalada"]
         ],
         vf: [
           ["In carcere a Dumini non manca niente.", "vero"],
           ["Il giudice crede alla storia di Dumini.", "falso", "Ai due magistrati non è sembrata vera"],
-          ["A Tancredi piace molto il mare.", "non si dice"]
+          ["A Tancredi piace molto il mare.", "non si dice"],
+          ["Il partito ha pagato solo l'albergo.", "falso", "il partito gli paga il ristorante, i vestiti e le sigarette"],
+          ["Marinelli ha parlato con il giudice.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos que funcionan como piacere (bastano, serve, manca…)", targets: ["bastano", "serve", "manca", "piaciuto", "sembrata", "restano"] },
         prev: "Diez mil personas despiden a Giacomo en su pueblo, sin una sola camisa negra; en Roma, un viejo juez sigue leyendo.",
@@ -333,14 +357,16 @@
         gloss: { capo: "jefe", squadra: "brigada, banda", nascondeva: "escondía", prove: "pruebas", giudicare: "juzgar", accusato: "acusado", senatore: "senador", senatori: "senadores", opposizione: "oposición", colpo: "golpe (colpo di scena: giro inesperado)", capodanno: "Año Nuevo", consegnare: "entregar", dovevano: "debían", inchiesta: "investigación",
                  accanto: "al lado de", carcere: "cárcel", coraggioso: "valiente", alto: "alto (in alto: arriba)", giudici: "jueces", carte: "papeles" },
         questions: [
-          ["¿Por qué Donati actúa por su cuenta?", ["no confía en que los jueces lleguen arriba", "quiere vender más diarios que Il Mondo", "se lo pide el juez Del Giudice"], "no confía en que los jueces lleguen arriba"],
-          ["¿Por qué el juez tiene que entregar sus papeles?", ["a un senador solo lo juzga el Senado", "Donati se los pide para publicarlos", "se jubila antes de Navidad"], "a un senador solo lo juzga el Senado"],
-          ["¿Qué aparece en el diario el 27 de diciembre?", ["lo que Rossi había escrito en junio", "la confesión de De Bono", "una carta de Velia al rey"], "lo que Rossi había escrito en junio"]
+          ["¿Por qué Donati actúa por su cuenta?", ["desconfía de los jueces", "desconfía de los senadores", "se lo pide Del Giudice"], "desconfía de los jueces"],
+          ["¿Por qué el juez tiene que entregar sus papeles?", ["a un senador lo juzga el Senado", "a un policía lo juzga el Senado", "a un senador lo juzga el gobierno"], "a un senador lo juzga el Senado"],
+          ["¿Qué aparece en el diario el 27 de diciembre?", ["lo que Rossi escribió en junio", "lo que Rossi escribió en la cárcel", "lo que De Bono dijo al Senado"], "lo que Rossi escribió en junio"]
         ],
         vf: [
           ["Donati dirigeva un giornale cattolico.", "vero"],
           ["I senatori hanno restituito le carte in pochi giorni.", "falso", "Passavano i mesi, e i segreti dell'inchiesta non erano più segreti"],
-          ["Donati conosceva Velia da bambino.", "non si dice"]
+          ["Donati conosceva Velia da bambino.", "non si dice"],
+          ["Donati e Del Giudice si conoscevano bene.", "non si dice"],
+          ["Anche De Bono ha letto le pagine di Rossi.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos en imperfetto", targets: ["dirigeva", "era", "aveva", "volevano", "aiutava", "diceva", "nascondeva", "voleva", "poteva", "aspettava", "leggevano", "dovevano", "passavano", "erano", "veniva", "c'erano", "lavorava", "parlava"] },
         prev: "El juez Del Giudice descubre que el partido fascista les pagaba los gastos a los acusados y está por terminar; un periodista escribe al Senado.",
@@ -359,14 +385,16 @@
                  storici: "historiadores", restituito: "devuelto", tessera: "carnet", allontanati: "alejado (si erano allontanati)", milizia: "milicia fascista", mezze: "medias (mezze misure: medias tintas)", misure: "medidas",
                  seduti: "sentado (si erano seduti)", riempita: "llenado (si è riempita)", accusato: "acusado", accusare: "acusar", opposizione: "oposición", segreta: "secreta", fatto: "hecho (non si è fatto sentire: no dio señales)", diritto: "derecho", dietro: "detrás de" },
         questions: [
-          ["¿Por qué los historiadores leen con cuidado a Rossi?", ["estaba acusado y se defendía", "escribió muchos años después", "no conocía a Mussolini"], "estaba acusado y se defendía"],
-          ["¿Qué le piden a Mussolini los jefes de la milicia?", ["que deje de dudar y sea duro", "que renuncie y se vaya", "que pida perdón a Velia"], "que deje de dudar y sea duro"],
-          ["¿Qué lee Mussolini en la Cámara?", ["el artículo que permite acusar a un ministro", "las páginas de Cesare Rossi", "la carta del rey"], "el artículo que permite acusar a un ministro"]
+          ["¿Por qué los historiadores leen con cuidado a Rossi?", ["estaba acusado y se defendía", "estaba enojado y exageraba", "estaba preso y no recordaba"], "estaba acusado y se defendía"],
+          ["¿Qué le piden a Mussolini los jefes de la milicia?", ["que actúe con dureza", "que renuncie al cargo", "que espere al rey"], "que actúe con dureza"],
+          ["¿Qué lee Mussolini en la Cámara?", ["un artículo de la ley", "las páginas de Rossi", "una carta de la milicia"], "un artículo de la ley"]
         ],
         vf: [
           ["Alcuni fascisti avevano restituito la tessera.", "vero"],
           ["Il 3 gennaio tutti i deputati dell'opposizione si sono seduti in aula.", "falso", "Molti posti erano vuoti"],
-          ["Rossi ha passato il Natale con Dumini.", "non si dice"]
+          ["Rossi ha passato il Natale con Dumini.", "non si dice"],
+          ["L'opposizione sperava nel re.", "vero"],
+          ["Rossi non sapeva niente della squadra segreta.", "falso", "Rossi conosceva bene la macchina, perché ci aveva lavorato dentro"]
         ],
         hunt: { label: "Tocá los participios de los verbos con si (si è alzato, si erano seduti…)", targets: ["mossa", "chiesti", "allontanati", "riempita", "fatto", "presentati", "seduti", "alzato", "fermato"], skip: ["fatto una"] },
         prev: "La denuncia de un hombre honesto le saca el caso al juez; pero a fin de año un diario publica lo que Rossi había escrito contra Mussolini.",
@@ -384,14 +412,16 @@
         gloss: { soprattutto: "sobre todo", avvenuto: "ocurrido", aggiunto: "agregado", applaudito: "aplaudido", rileggiamo: "releamos", penale: "penal",
                  anzi: "es más, al contrario", toglieva: "sacaba", sfida: "desafío", benissimo: "muy bien", accusarlo: "acusarlo", accusato: "acusado", responsabilità: "responsabilidad", confessione: "confesión", criminali: "criminales", telegrammi: "telegramas", nemico: "enemigo", giudice: "juez", vuoti: "vacíos" },
         questions: [
-          ["¿Por qué nadie acusa a Mussolini?", ["casi todos los opositores estaban afuera", "el presidente de la Cámara lo prohíbe", "Rossi se había arrepentido"], "casi todos los opositores estaban afuera"],
+          ["¿Por qué nadie acusa a Mussolini?", ["casi todos los opositores faltaban", "casi todos los opositores callaban", "casi todos los opositores dudaban"], "casi todos los opositores faltaban"],
           ["¿Qué clase de responsabilidad NO asume?", ["la penal", "la moral", "la política"], "la penal"],
-          ["¿Qué pasa esa misma noche?", ["salen órdenes secretas contra los opositores", "el rey le pide la renuncia", "la oposición vuelve a la Cámara"], "salen órdenes secretas contra los opositores"]
+          ["¿Qué pasa esa misma noche?", ["salen órdenes contra los opositores", "vuelven a la Cámara los opositores", "sale la orden de cerrar la Ceka"], "salen órdenes contra los opositores"]
         ],
         vf: [
           ["Secondo Mussolini, la Ceka non esisteva.", "vero"],
           ["Mussolini ha detto: «Ho dato io l'ordine».", "falso", "Mussolini non ha detto «ho dato io l'ordine»"],
-          ["Velia ha ascoltato il discorso alla radio.", "non si dice"]
+          ["Velia ha ascoltato il discorso alla radio.", "non si dice"],
+          ["In aula c'erano soprattutto i nemici di Mussolini.", "falso", "In aula c'erano soprattutto i suoi"],
+          ["I suoi deputati hanno ascoltato in silenzio.", "falso", "I suoi deputati hanno applaudito a lungo"]
         ],
         hunt: { label: "Tocá los indefinidos (nessuno, tutti, qualche, ognuno…)", targets: ["nessuno", "tutti", "tutto", "ognuno", "tutte", "qualsiasi", "molti", "troppi", "qualche", "qualcuno"], neutral: ["altra", "l'altra", "quanto"] },
         prev: "Las páginas de Rossi dejan a Mussolini al borde de la caída; el 3 de enero pregunta en la Cámara quién se anima a acusarlo.",
@@ -409,14 +439,16 @@
         gloss: { accanto: "al lado de", cognato: "cuñado", omicidio: "homicidio", imbarazzata: "incómodo, avergonzado (con un'aria imbarazzata)", ucciderlo: "matarlo", ridere: "reír", polli: "pollos (far ridere i polli: ser ridículo)", superiore: "superior, jefe",
                  leggera: "leve, liviana", svolgersi: "desarrollarse", persecuzione: "persecución", premiato: "premiado", procuratore: "fiscal", cartelle: "carpetas", castigo: "castigo", penna: "lapicera", capo: "jefe", miseria: "miseria", regime: "régimen", sentenza: "sentencia" },
         questions: [
-          ["¿Qué cambia Del Vasto a los quince días?", ["ahora dice que no querían matar a Giacomo", "ahora acusa al mismo Mussolini", "ahora quiere irse de Roma"], "ahora dice que no querían matar a Giacomo"],
-          ["¿Qué contesta Del Giudice a su superior?", ["que no va a hacer lo que le piden", "que necesita un poco más de tiempo", "que firma si le aumentan el sueldo"], "que no va a hacer lo que le piden"],
-          ["¿Para qué sirve su ascenso?", ["para sacarlo del caso", "para agradecerle el trabajo", "para llevar el proceso a Sicilia"], "para sacarlo del caso"]
+          ["¿Qué cambia Del Vasto a los quince días?", ["ahora dice que no querían matarlo", "ahora dice que lo planearon todo", "ahora dice que no hubo secuestro"], "ahora dice que no querían matarlo"],
+          ["¿Qué contesta Del Giudice a su superior?", ["que no va a cambiar de idea", "que no va a ir a Catania", "que necesita más tiempo"], "que no va a cambiar de idea"],
+          ["¿Para qué sirve su ascenso?", ["para sacarlo del caso", "para premiarlo de verdad", "para mudar el proceso"], "para sacarlo del caso"]
         ],
         vf: [
           ["Tancredi non lavorava più con Del Giudice.", "vero"],
           ["Del Giudice ha firmato la sentenza che voleva il regime.", "falso", "Mai, ha risposto Del Giudice"],
-          ["A Catania Del Giudice non conosceva nessuno.", "non si dice"]
+          ["A Catania Del Giudice non conosceva nessuno.", "non si dice"],
+          ["Il nuovo lavoro di Del Giudice era lontano da Roma.", "vero"],
+          ["Anche Tancredi è andato in Sicilia.", "non si dice"]
         ],
         hunt: { label: "Tocá las palabras negativas que acompañan a non, y mica (niente, più, né…)", targets: ["niente", "più", "mai", "né", "neanche", "nessuno", "mica", "nessun"], neutral: ["non"] },
         prev: "Mussolini asume la responsabilidad «política, moral, histórica», nadie lo acusa, y esa noche empieza la dictadura.",
@@ -435,14 +467,16 @@
         gloss: { svanito: "desvanecido, esfumado", ombra: "sombra", camomilla: "manzanilla", addormentata: "dormida", spettacolo: "espectáculo", cucito: "cosido", toga: "toga de abogado", ragazzino: "chico",
                  schiaffo: "cachetada", giurati: "jurados", vendetta: "venganza", chiave: "clave", sospetti: "sospechas", prove: "pruebas", busta: "sobre", fidarsi: "confiar", collaboratore: "colaborador", pericoloso: "peligroso", storici: "historiadores", petrolio: "petróleo" },
         questions: [
-          ["¿Qué diferencia hay entre Mussolini y Farinacci?", ["uno quiere silencio y el otro, espectáculo", "uno quiere condenar a Dumini y el otro no", "uno quiere el juicio en Roma y el otro, en Milán"], "uno quiere silencio y el otro, espectáculo"],
-          ["¿Por qué se menciona el petróleo?", ["es una de las hipótesis sobre el motivo", "es la prueba principal del juicio", "es el negocio de la familia de Velia"], "es una de las hipótesis sobre el motivo"],
-          ["¿Cuánto tiempo más pasa preso Dumini?", ["unos dos meses", "casi seis años", "toda la vida"], "unos dos meses"]
+          ["¿Qué diferencia hay entre Mussolini y Farinacci?", ["uno quiere silencio y el otro, ruido", "uno quiere cárcel y el otro, perdón", "uno quiere Chieti y el otro, Roma"], "uno quiere silencio y el otro, ruido"],
+          ["¿Por qué se menciona el petróleo?", ["es una posible causa del crimen", "es una prueba segura del crimen", "es el tema del discurso de mayo"], "es una posible causa del crimen"],
+          ["¿Cuánto tiempo más pasa preso Dumini?", ["unos dos meses", "casi seis años", "unos ocho días"], "unos dos meses"]
         ],
         vf: [
           ["Renato ha riconosciuto Dumini.", "vero"],
           ["Gli storici hanno trovato la busta bianca di Giacomo.", "falso", "Della sua busta bianca non sappiamo più niente"],
-          ["Farinacci ha pagato la toga con i suoi soldi.", "non si dice"]
+          ["Farinacci ha pagato la toga con i suoi soldi.", "non si dice"],
+          ["Velia è andata al processo di Chieti.", "falso", "A Chieti, quindi, lei non va"],
+          ["Il giornalista ha parlato con Dumini.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos en condizionale", targets: ["sarebbe", "vorrebbe", "preferirebbe", "riconoscerebbe", "servirebbe", "potrebbe", "avrebbe"] },
         prev: "El viejo juez se niega a escribir la sentencia que le piden, y lo «premian» con un cargo lejos de Roma.",
@@ -460,14 +494,16 @@
         gloss: { esuli: "exiliados", perdonato: "perdonado", stilografica: "lapicera fuente", dappertutto: "por todas partes", capotavola: "cabecera de la mesa", mazzo: "ramo", garofani: "claveles", scappare: "escapar", estero: "exterior",
                  incerta: "indecisa", rapporti: "informes", codice: "código", accorta: "dado cuenta (non se n'è mai accorta)", ritratto: "retrato", impiegato: "empleado", vuoto: "vacío", minore: "menor" },
         questions: [
-          ["¿Qué le regala Velia al abogado?", ["la lapicera fuente de Giacomo", "el saco de Giacomo", "un ramo de claveles rojos"], "la lapicera fuente de Giacomo"],
-          ["¿Para qué estaban los claveles en la mesa?", ["marcaban el lugar de Giacomo", "esperaban a los amigos de París", "eran un regalo de De Ritis"], "marcaban el lugar de Giacomo"],
-          ["¿Qué hace De Ritis con lo que oye?", ["lo escribe para la policía", "lo cuenta en los diarios de París", "lo guarda para defender a Velia"], "lo escribe para la policía"]
+          ["¿Qué le regala Velia al abogado?", ["la lapicera de Giacomo", "el retrato de Giacomo", "unos claveles rojos"], "la lapicera de Giacomo"],
+          ["¿Para qué estaban los claveles en la mesa?", ["marcaban el lugar de Giacomo", "recibían a los amigos de París", "eran un regalo de De Ritis"], "marcaban el lugar de Giacomo"],
+          ["¿Qué hace De Ritis con lo que oye?", ["lo escribe para la policía", "lo escribe para los de París", "lo guarda para protegerla"], "lo escribe para la policía"]
         ],
         vf: [
           ["De Ritis portava i ragazzi allo stadio.", "vero"],
           ["Velia ha scoperto subito il segreto di De Ritis.", "falso", "Velia, a quanto sappiamo, non se n'è mai accorta"],
-          ["De Ritis aveva una moglie francese.", "non si dice"]
+          ["De Ritis aveva una moglie francese.", "non si dice"],
+          ["La polizia controllava chi andava a casa di Velia.", "vero"],
+          ["Velia raccontava a De Ritis anche i suoi dubbi.", "vero"]
         ],
         hunt: { label: "Tocá los pronombres combinados (glielo, gliene, se lo…)", targets: ["gliel'avevano", "gliel'ha", "gliene", "gliele", "glieli", "glielo", "se"], neutral: ["ne", "lo", "n'è"] },
         prev: "En Chieti, un juicio que esquiva la pregunta principal deja libre a Dumini en dos meses; a la casa de Velia llega un viejo colaborador de Giacomo.",
@@ -486,14 +522,16 @@
         gloss: { nemico: "enemigo", rischiava: "corría el riesgo", rendevano: "rendían", debiti: "deudas", amministratore: "administrador", bussato: "golpeado, llamado a la puerta", prestito: "préstamo", spegnere: "apagar",
                  giudicare: "juzgar", piegata: "doblegado (non si è piegata)", rapporto: "informe", conservato: "conservado", giacché: "ya que", ucciso: "matado", funzionario: "funcionario", togliere: "sacar", vuote: "vacías", regime: "régimen", ministero: "ministerio", campi: "campos" },
         questions: [
-          ["¿Cómo termina el viaje de De Ritis a París?", ["vuelve sin plata para Velia", "consigue un préstamo chico", "se queda a vivir allá"], "vuelve sin plata para Velia"],
-          ["Según el texto, ¿qué parece buscar el régimen con el dinero?", ["que Velia se quede callada en Italia", "que Velia se vaya del país", "que Velia escriba a favor de Mussolini"], "que Velia se quede callada en Italia"],
-          ["¿Qué hace Velia cuando llaman a su hijo a las reuniones fascistas?", ["va en persona a decir que no", "le pide a De Ritis que lo lleve", "lo manda a estudiar a Francia"], "va en persona a decir que no"]
+          ["¿Cómo termina el viaje de De Ritis a París?", ["vuelve con las manos vacías", "vuelve con un préstamo", "vuelve con la ayuda de amigos"], "vuelve con las manos vacías"],
+          ["Según el texto, ¿qué parece buscar el régimen con el dinero?", ["que Velia se quede callada", "que Velia se vaya del país", "que Velia escriba a su favor"], "que Velia se quede callada"],
+          ["¿Qué hace Velia cuando llaman a su hijo a las reuniones fascistas?", ["va en persona a decir que no", "lo deja ir, pero con miedo", "escribe una carta al ministerio"], "va en persona a decir que no"]
         ],
         vf: [
           ["Un funzionario ha fatto togliere i fiori rossi.", "vero"],
           ["Gli amici di Parigi hanno pagato i debiti di Velia.", "falso", "loro avevano pochi soldi, e lui lavorava per la polizia: è tornato a mani vuote"],
-          ["Gian Carlo ha scritto una lettera a Mussolini.", "non si dice"]
+          ["Gian Carlo ha scritto una lettera a Mussolini.", "non si dice"],
+          ["Velia ha scritto a Mussolini per i soldi.", "non si dice"],
+          ["Anche Matteo è andato alle riunioni degli studenti.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos en congiuntivo presente", targets: ["faccia", "voglia", "speri", "accetti", "abbia", "possa", "finisca", "venga"] },
         prev: "Un amigo de la casa le cuenta a la policía todo lo que dice Velia, y ella no lo sabe; la plata empieza a faltar.",
@@ -511,14 +549,16 @@
         gloss: { vendetta: "venganza", cancellano: "anulan", sentenza: "sentencia", responsabilità: "responsabilidad", assemblea: "asamblea", ergastolo: "cadena perpetua", tribunale: "tribunal", giudicarlo: "juzgarlo", storici: "historiadores", prova: "prueba", dittatura: "dictadura",
                  eppure: "y sin embargo", gesti: "gestos", fari: "faros, luces", spenti: "apagados", vuoto: "vacío", portieri: "porteros", ragazzino: "chico", pressioni: "presiones" },
         questions: [
-          ["¿Para qué habla Del Giudice en 1944?", ["para contar las presiones que sufrió", "para recuperar su cargo en Roma", "para defender la sentencia de Chieti"], "para contar las presiones que sufrió"],
-          ["¿Qué discuten todavía los historiadores?", ["si se puede probar que Mussolini dio la orden", "si Mussolini tuvo responsabilidad política", "si Dumini participó del secuestro"], "si se puede probar que Mussolini dio la orden"],
-          ["¿Qué pasa con el lugar de Giacomo en la Cámara?", ["ningún diputado lo va a ocupar", "lo ocupa siempre un Matteotti", "lo llevaron a un museo de Fratta"], "ningún diputado lo va a ocupar"]
+          ["¿Para qué habla Del Giudice en 1944?", ["para contar las presiones", "para vengarse del régimen", "para volver a su cargo"], "para contar las presiones"],
+          ["¿Qué discuten todavía los historiadores?", ["si Mussolini dio la orden", "si Mussolini fue responsable", "si Dumini estaba en el auto"], "si Mussolini dio la orden"],
+          ["¿Qué pasa con el lugar de Giacomo en la Cámara?", ["queda vacío para siempre", "lo ocupa uno de sus hijos", "quedó vacío hasta 2024"], "queda vacío para siempre"]
         ],
         vf: [
           ["Due figli di Giacomo sono entrati nell'assemblea.", "vero"],
           ["Dumini è rimasto in carcere fino alla morte.", "falso", "nel 1956 è libero"],
-          ["Del Giudice ha votato per la repubblica.", "non si dice"]
+          ["Del Giudice ha votato per la repubblica.", "non si dice"],
+          ["Per molti storici l'ordine è venuto da Mussolini.", "vero"],
+          ["Del Giudice parla perché vuole vendetta.", "falso", "Non lo fa per vendetta, spiega"]
         ],
         hunt: { label: "Tocá los verbos en congiuntivo, futuro y condizionale", targets: ["credano", "scriverà", "sia", "manchi", "resterà", "sapremmo", "dipenda"] },
         prev: "Velia acepta el préstamo del régimen, pero no le entrega a sus hijos, y muere en 1938; en un pueblo del Gargano, el viejo juez Del Giudice todavía se acuerda de todo.",
