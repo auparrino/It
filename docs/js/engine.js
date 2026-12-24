@@ -232,6 +232,7 @@
     // Typo tolerance scales with length.  On a single word a one-letter
     // difference is usually the grammatical ending the drill is testing
     // (parla vs parli, fala vs falo), so short answers must match exactly.
+    var lejos = false, regla = false;
     for (var i = 0; i < expanded.length; i++) {
       var want = expanded[i];
       var budget = want.length > 20 ? 2 : want.length > 8 ? 1 : 0;
@@ -239,9 +240,13 @@
       // With grade.typoIsGrammar, a slip that is grammar (an article, an
       // ending: ein for einen, wohnst for wohnt) is not a typo.
       var pt = GR.typoIsGrammar && pairs(g, want);
-      if (pt && pt.some(function (p) { return GR.typoIsGrammar(p[0], p[1]); })) continue;
+      if (pt && pt.some(function (p) { return GR.typoIsGrammar(p[0], p[1]); })) { regla = true; continue; }
+      if (GR.typoIsGrammar && !pt) { lejos = true; continue; }
       return VERDICT.CLOSE;
     }
+    // close to an answer of one word more or fewer: a slip, unless beside the
+    // one of as many words it is a mistake («τον χάρτης, παρακαλώ» is near «τον χάρτη, σε παρακαλώ»)
+    if (lejos && !regla) return VERDICT.CLOSE;
     // a finger slip on a short word too (mattina for matina, vpcê for você); with
     // three letters or fewer (pesce: «sc», «so») a letter is the whole answer
     if (!other && !expanded.some(function (x) { return x.length <= 3; }) && slipOf(g, expanded)) return VERDICT.CLOSE;

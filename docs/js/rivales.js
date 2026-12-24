@@ -351,6 +351,28 @@
     if (((root.VERBOS_DATA || {}).verbos || []).some(function (x) { return x.v === w; })) return true;
     try { return !!(C && C.conjugate && C.conjugate(w, "presente")[0]); } catch (e) { return false; }
   }
+  // Do these forms belong to several tenses (scrisse / scrive)?
+  function cruza(forms) {
+    var D = root.Diagnosi, all = null;
+    if (!(D && D.verbForms)) return false;
+    return forms.every(function (f) { var t = []; try { t = (D.verbForms(low(f)) || []).map(function (x) { return x.tense; }); } catch (e) { t = []; } all = all ? all.filter(function (x) { return t.indexOf(x) >= 0; }) : t; return t.length; }) && !all.length;
+  }
+  // Is this a form of the verb the label names («pagare (pagar)» → paghino)?
+  function esDe(form, label) {
+    var D = root.Diagnosi, l = low(form), ws = low(label).match(W) || [];
+    if (VERB && VERB[l] && VERB[l].some(function (x) { return ws.indexOf(low(x.v.v)) >= 0; })) return true;
+    try { return !!(D && D.verbForms) && (D.verbForms(l) || []).some(function (x) { return ws.indexOf(low(x.lemma)) >= 0; }); } catch (e) { return false; }
+  }
+  /* The tense all these forms share (a table of one tense), with its name and
+     whether a form is of it: { label, has(form) }, or null if they are of
+     several or are not verbs. */
+  function tenseOf(forms) {
+    var D = root.Diagnosi, C = root.Conjugator || root.Conj, all = null;
+    if (!(D && D.verbForms && C && C.TENSE_LABELS)) return null;
+    var of1 = function (f) { try { return (D.verbForms(low(f)) || []).map(function (x) { return x.tense; }); } catch (e) { return []; } };
+    var ok = forms.length > 1 && forms.every(function (f) { var t = of1(f); all = all ? all.filter(function (x) { return t.indexOf(x) >= 0; }) : t.filter(function (x, i) { return t.indexOf(x) === i; }); return all.length; });
+    return ok && all.length === 1 ? { label: C.TENSE_LABELS[all[0]] || all[0], has: function (f) { return of1(f).indexOf(all[0]) >= 0; } } : null;
+  }
   function namesTense(t) { return !!(t && RV.tenseWords && RV.tenseWords.test(t)); }
 
   /* ------------------------------------------------------- los ejercicios */
@@ -490,7 +512,7 @@
     return bad.some(function (x) { return (RV.marks ? low(x) !== low(answer) : fold(x) !== fold(answer)) && (low(x).match(W) || []).every(function (w) { return a[w] || real(w); }); });
   }
 
-  var api = { learn: learn, real: real, allReal: allReal, of: of, named: namedIn, choice: choice, build: build, gap: gap, fair: fair, fold: fold };
+  var api = { learn: learn, real: real, allReal: allReal, of: of, named: namedIn, choice: choice, build: build, gap: gap, fair: fair, fold: fold, tenseOf: tenseOf, cruza: cruza, esDe: esDe };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Rivales = api;
 })(typeof window !== "undefined" ? window : globalThis);

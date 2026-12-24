@@ -83,13 +83,57 @@
   }
   // The accepted answer nearest to what was written.
   function target(given, accept) {
-    var g = words(given), best = null, bestS = -1;
+    var g = words(given), best = null, bestS = -1, bestD = 99;
     list(accept).forEach(function (x) {
       var t = words(x);
       var s = t.filter(function (tw) { return g.some(function (gw) { return similar(gw, tw); }); }).length / (t.length || 1);
-      if (s > bestS) { bestS = s; best = x; }
+      // with the same words, the one in the same order («Man darf hier nicht parkt» → «Man darf hier nicht parken», not «Hier darf man…»)
+      var d = s >= bestS ? pasos(g, t) : 99;
+      if (s > bestS || s === bestS && d < bestD) { bestS = s; bestD = d; best = x; }
     });
     return best;
+  }
+  // How many words to put, take out or change to go from one sentence to the other (a similar word, a third).
+  function pasos(a, b) {
+    var p = b.map(function (x, j) { return j + 1; }), i, j; p.unshift(0);
+    for (i = 1; i <= a.length; i++) {
+      var c = [i];
+      for (j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : similar(a[i - 1], b[j - 1]) ? 0.34 : 1));
+      p = c;
+    }
+    return p[b.length];
+  }
+  /* What is wrong in it, for a language without a diagnosis: only what can be
+     said for sure, comparing it with the nearest answer.
+     → { falta: [words], sobra: [words], orden: true, art: { bien, mal } } or null */
+  function difiere(given, tg, articles) {
+    var raw = function (s) { return String(s || "").trim().replace(/[.,;:!?…»)"]+(?=\s|$)/g, "").split(/\s+/).filter(Boolean); };
+    var a = raw(given), b = raw(tg), k = function (w) { return words(w).join("") || w; }, ka = a.map(k), kb = b.map(k);
+    if (!a.length || !b.length || ka.join(" ") === kb.join(" ")) return null;
+    var es = function (w) { return (articles || []).indexOf(String(w).toLowerCase()) >= 0; };
+    if (b.length === 2 && es(b[0]) && ka[ka.length - 1] === kb[1] && (a.length === 1 || a.length === 2 && es(a[0]))) return { art: { bien: b[0], mal: a.length === 2 ? a[0] : "" } };
+    if (ka.slice().sort().join(" ") === kb.slice().sort().join(" ")) return { orden: true };
+    var resto = kb.slice(), sobra = a.filter(function (w, i) { var j = resto.indexOf(ka[i]); if (j < 0) return true; resto.splice(j, 1); return false; });
+    resto = ka.slice(); var falta = b.filter(function (w, i) { var j = resto.indexOf(kb[i]); if (j < 0) return true; resto.splice(j, 1); return false; });
+    return { falta: falta, sobra: sobra, forma: sobra.length === 1 && falta.length === 1 && similar(k(sobra[0]), k(falta[0])) };
+  }
+
+  /* The hint before the answer, for a language without a diagnosis: only when
+     it is sure.  → { hint, given, fixed } as the diagnosis gives them, or null */
+  function pista(given, accept, articles) {
+    var tg = target(given, accept);
+    if (!tg || far(given, accept, null)) return null;
+    var d = difiere(given, tg, articles), h = "";
+    if (!d) return null;
+    if (d.art) h = "La palabra está bien. " + (d.art.mal ? "Revisá el artículo." : "Falta el artículo.");
+    else if (d.orden) h = "Están todas las palabras. Mirá el orden.";
+    else if (d.forma) h = words(tg).length > 1 ? "Mirá la forma de *" + d.sobra[0] + "*." : "Es esa palabra, en otra forma.";
+    else if (!d.sobra.length && d.falta.length < 3) h = d.falta.length === 1 ? "Falta una palabra." : "Faltan dos palabras.";
+    else if (!d.falta.length && d.sobra.length === 1) h = "Sobra una palabra.";
+    if (!h) return null;
+    var toks = function (s, malas, k) { malas = malas.slice(); return String(s).trim().replace(/[.!?;]+$/, "").split(/\s+/).map(function (w) { var j = malas.indexOf(w.replace(/[.,;:!?…»)"]+$/, "")), t = { w: w }; if (j >= 0) { malas.splice(j, 1); t[k] = true; } return t; }); };
+    var sobra = d.art ? (d.art.mal ? [d.art.mal] : []) : d.sobra || [], falta = d.art ? [d.art.bien] : d.falta || [];
+    return { hint: h, cat: "", given: toks(given, sobra, "bad"), fixed: toks(tg, falta, "fix"), target: tg };
   }
 
   // A known word of the language (the package's dictionary), when there is one.
@@ -450,7 +494,7 @@
   function transfer(cat) { return !!cat && (data().transfer || []).indexOf(cat) >= 0; }
 
   var api = {
-    far: far, near: near, target: target, promptVerdict: promptVerdict, farHtml: farHtml,
+    far: far, near: near, target: target, difiere: difiere, pista: pista, promptVerdict: promptVerdict, farHtml: farHtml,
     maskNote: maskNote, retryNote: retryNote, choicePrompt: choicePrompt,
     plain: plain, tense: tense, tidy: tidy, weekFrom: weekFrom, weekNow: weekNow,
     slips: slips, slipText: slipText, variant: variant, unsure: unsure, slowAfter: slowAfter, transfer: transfer,

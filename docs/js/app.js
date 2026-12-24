@@ -4146,6 +4146,12 @@
     if (reg) diagCtx.registro = reg;
     var d = window.Diagnosi ? Diagnosi.diagnose(given, accept, diagCtx) : { verdict: "sbagliato" };
     if (DV) DV.tidy(d);
+    // the diagnosis works in small letters: back as it was written («Paolo», not «paolo»)
+    var como = function (toks, src) {
+      var m = {}; String(src || "").split(/[\s.,;:!?…«»"()]+/).forEach(function (w) { if (w && !m[w.toLowerCase()]) m[w.toLowerCase()] = w; });
+      (toks || []).forEach(function (t) { if (t && m[t.w]) t.w = m[t.w]; });
+    };
+    como(d.given, given); como(d.fixed, d.target);
     // Garden path (Tomasello & Herron 1988): the learner was led into the
     // transfer error on purpose; the correction is the lesson.
     if (it.type === "garden" && it.trap && Engine.normalise(given) === Engine.normalise(it.trap)) {
@@ -4158,7 +4164,9 @@
     var esText = it.frase ? it.frase.es : it.type === "translate" ? it.stem : "";
     if (d.hint && esText) {
       var esW = Engine.normalise(esText).split(/\s+/), gW = Engine.normalise(given).split(/\s+/);
-      var inEs = gW.filter(function (w) { return w.length > 1 && esW.indexOf(w) >= 0; }).length;
+      // (a name, or a word that is the same in both, is not Spanish: «Paolo chiama Marisa»)
+      var suyas = {}; accept.forEach(function (a) { Engine.normalise(a).split(/\s+/).forEach(function (w) { suyas[w] = 1; }); });
+      var inEs = gW.filter(function (w) { return w.length > 1 && !suyas[w] && esW.indexOf(w) >= 0; }).length;
       if (gW.length >= 2 && inEs * 2 >= gW.length) {
         d.hint = "Eso está en español. Escribila en " + UI.langEs + "; si todavía no la sabés, pedí las fichas 🧩.";
         d.inSpanish = true;
@@ -4249,6 +4257,15 @@
         recordError(d, given, { registro: reg });
         showPrompt(d, DV ? DV.promptVerdict(given, accept, d) : null);
         return;
+      }
+      // a language without a diagnosis: the hint that is sure, and a second try
+      if (verdict === "sbagliato" && !window.Diagnosi && !round.tried && round.kind !== "boss" && round.kind !== "esame" && DV && !it.trap) {
+        var ps = DV.pista(given, accept, articulos());
+        if (ps) {
+          round.tried = true; round.lastGiven = String(given).trim(); round.promptAt = Date.now(); round.firstCat = ""; round.firstDiag = null;
+          showPrompt(ps, ps.hint.indexOf("La palabra") === 0 || ps.hint.indexOf("Es esa") === 0 ? "🔎 Casi:" : null);
+          return;
+        }
       }
       if (!round.tried && d.cat && !it.mio) recordError(d, given, { registro: reg });
       // right but for a slip: what differed, without the list of the other categories
@@ -4541,6 +4558,13 @@
   // o: { ms, seen, fixed }; extra: what the caller already put in the sheet
   function rightParts(it, given, q, extra, o) {
     var p = { unsure: true, top: "", bottom: "", sol: null, trap: false };
+    if (DV && q === 0 && !it.options && it.dir !== "it-es" && !it.mio && !SAY_TYPES[it.type] && ["tiles", "flash", "fixerr", "hunt", "listen", "coppia", "dictation"].indexOf(it.type) < 0) {
+      // missed: against the answer nearest to what was written, not the first of the list
+      var mio = String(given || "").trim() || round.lastGiven || "", ac = it.accept && it.accept.length ? it.accept : [it.answer];
+      var cerca = mio && (o.target && ac.filter(function (a) { return Engine.normalise(a) === Engine.normalise(o.target); })[0] || DV.target(mio, ac));
+      if (cerca && !it.frase) p.sol = cerca;
+      if (cerca && !window.Diagnosi && !DV.far(mio, ac)) p.top += missedHtml(mio, cerca);
+    }
     if (!DV || q < 1 || it.type === "hunt") return p;
     p.unsure = DV.unsure({ ms: o.ms, item: it, hinted: !!(round.hinted || round.tried), retry: !!it.retry, close: q === 1, fixed: !!o.fixed });
     var typed = !it.options && it.dir !== "it-es" && !SAY_TYPES[it.type] &&
@@ -4593,6 +4617,17 @@
     return p;
   }
 
+  function articulos() { var D = (LG.rules || {}).distract || {}; return (D.artSg || []).concat(D.artPl || []); }
+  /* What you wrote, with what is not in the right answer marked, and what can
+     be said of it for sure: a word missing, one too many, the order, the article. */
+  function missedHtml(given, sol) {
+    var d = DV.difiere(given, sol, articulos()), b = function (l) { return "<b>" + l.map(esc).join(" ") + "</b>"; };
+    if (!d) return "";
+    if (d.art) return '<div class="diff chosen"><span class="k">vos</span> ' + esc(given) + "<span class=\"dq\">La palabra está bien; " + (d.art.mal ? "el artículo es " : "falta el artículo, ") + b([d.art.bien]) + ".</span></div>";
+    var solo = d.orden ? "Están todas las palabras: cambia el orden." : d.falta.length && d.sobra.length ? "" : d.falta.length && d.falta.length < 4 ? "Falta " + b(d.falta) + "." : d.sobra && d.sobra.length ? "Sobra " + b(d.sobra) + "." : "";
+    return '<div class="diff chosen"><span class="k">vos</span> ' + (d.orden || !d.sobra.length ? esc(given) : markWords(given, sol, "bad")) + (solo ? '<span class="dq">' + solo + "</span>" : "") + "</div>";
+  }
+
   function showPrompt(d, verdictText) {
     fx.close();
     // The word(s) to fix, with the first letter showing: c_mo.
@@ -4606,7 +4641,7 @@
       '<div class="row">' + (masked ? '<button class="tab" id="morehint">💡 más pista</button>' : "") +
       (aiKey() && window.Scrivi && Scrivi.hints ? '<button class="tab" id="aihint">🤖 Explicame</button>' : "") +
       '<button class="tab" id="giveup">Ver la respuesta</button></div><div id="aihintout"></div></div>';
-    on("#giveup", function () { settle("sbagliato", "", diagHtml(d, true)); });
+    on("#giveup", function () { settle("sbagliato", "", d.cat ? diagHtml(d, true) : ""); });
     on("#aihint", function () { aiGradedHints(d); });
     on("#morehint", function () {
       var b = $("#morehint");
@@ -4980,7 +5015,8 @@
     var label = opts.label || { giusto: pick(UI.giusto), quasi: UI.quasi, sbagliato: pick(UI.sbagliato) }[verdict];
     // what the learner can claim as valid: this answer, or the one before «Ver la respuesta»
     var claimGiven = String(given || "").trim() ? given : round.tried ? round.lastGiven || "" : "";
-    var rp = rightParts(it, given, q, extra, { ms: took, seen: seenBefore, fixed: !!opts.fixed });
+    var rp = rightParts(it, given, q, extra, { ms: took, seen: seenBefore, fixed: !!opts.fixed, target: dg && dg.target });
+    if (rp.sol && q < 2 && round.log.length) round.log[round.log.length - 1].answer = rp.sol;      // the end of the round shows the same one
     var sol = it.type === "listen" && it.frase ? it.frase.it + " — " + it.answer
             : it.frase ? it.frase.it : rp.sol || it.answer;
     // A quick right answer on a known item: the rule folded in one line.

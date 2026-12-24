@@ -384,8 +384,9 @@
   function within(a, b) { return a.length >= 4 && a !== b && (" " + b.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ") + " ").indexOf(" " + a.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ").trim() + " ") >= 0; }
   // The beginning of a word of the row label is in the cell («mangiare →
   // mangeresti»): among cells of other verbs it is found by its looks.
-  function kin(label, cell) {
-    var pre = function (x) { return fold(strip(x)).split(/[^a-z\u0370-\u03ff]+/).filter(function (w) { return w.length >= 4; }).map(function (w) { return w.slice(0, 4); }); };
+  function kin(label, cell, k) {
+    k = k || 4;
+    var pre = function (x) { return fold(strip(x)).split(/[^a-z\u0370-\u03ff]+/).filter(function (w) { return w.length >= k; }).map(function (w) { return w.slice(0, k); }); };
     var a = pre(label);
     return pre(cell).some(function (w) { return a.indexOf(w) >= 0; });
   }
@@ -464,7 +465,9 @@
       if (p.rev && shows(p.answer, p.cell)) col = col.filter(function (x) { return shows(x, p.cell); });
       // the row's own word gives the cell away: only among cells that have
       // it too, or among other forms of the same word (rivales.js)
-      if (!p.rev && kin(rowLabel, p.cell) && col.filter(function (x) { return kin(rowLabel, x); }).length < 2) {
+      // (and the form of a verb, among forms of that verb: «pagare → paghino», not «studino»)
+      var suyo = !p.rev && root.Rivales && !/\s/.test(p.cell) && root.Rivales.esDe(p.cell, rowLabel) && col.filter(function (x) { return root.Rivales.esDe(x, rowLabel); }).length < 2;
+      if (!p.rev && (suyo || kin(rowLabel, p.cell, 3)) && col.filter(function (x) { return kin(rowLabel, x, 3); }).length < 2) {
         col = root.Rivales && !/\s/.test(p.cell) ? root.Rivales.of(p.cell, { week: week || 52, rnd: rnd, named: true, n: 3 }) : [];
       }
       // the heading is the answer («θα αγοράσω», «Nominativo singular: …»)
@@ -480,7 +483,15 @@
         : { kind: "table", prompt: "Completá la tabla",
             stem: (name0 ? name0 + ": " : "") + rowLabel + (colLabel ? " → " + colLabel : ""),
             answer: p.cell, options: shuffle([p.cell].concat(col.slice(0, 2)), rnd) };
-      // its own row is what answers it
+      // «scrivere → lui»: scrisse, scrive, scriveva are all right; the table is of one tense, so say which
+      if (!p.rev && root.Rivales && !/\s/.test(p.cell)) {
+        var tt = root.Rivales.tenseOf([].concat.apply([], (t.all || t.rows).map(function (x) { return x.slice(1); })).map(strip).filter(function (x) { return /^[a-zß-ÿ']{3,}$/i.test(x); }));
+        if (tt && q.options.some(function (o) { return !tt.has(o); })) q.prompt += " (" + tt.label.toLowerCase() + ")";
+        else if (!tt && b.h && root.Rivales.cruza(q.options)) q.prompt += ": " + strip(b.h);
+      }
+      // the only option that begins like what is asked is found by its looks («il dito → le dita»)
+      var pide = p.rev ? p.cell : rowLabel;
+      if (kin(pide, q.answer, 3) && !q.options.some(function (o) { return o !== q.answer && kin(pide, o, 3); })) continue;
       var fila = t.rows[p.ri].map(function (x) { return String(x || "").trim(); }).filter(function (x) { return x && x !== "—"; }).join(" · ");
       if (fila.length <= 160) q.why = fila;
       if (avoid && avoid[key(q)]) continue;
@@ -591,7 +602,7 @@
             var vistas = " " + llano(JSON.stringify([lesson.intro, lesson.blocks.slice(0, i), b.ex, b.r, b.h, b.table.head, rows.slice(0, to)])) + " ";
             var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; });
             var ya = left.filter(function (x) { return llano(x.answer).trim().split(" ").every(function (w) { return vistas.indexOf(" " + w + " ") >= 0; }); });
-            var cq = left.length > 1 && ya.length ? handQuestion({ q: ya }, rnd, asked) : tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
+            var cq = left.length > 1 && ya.length ? handQuestion({ q: ya }, rnd, asked) : tableQuestion({ h: b.h, table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
             if (cq) { cq.block = i; ask(cq); }
           }
         }
