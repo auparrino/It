@@ -46,8 +46,10 @@ WEEK = {
                 "warn": "Después de *αν* se niega con *δεν*, como el verbo suelto: *αν δεν θέλεις*. No *αν μην*: *μην* es para *να* y para el imperativo.",
                 "tip": "*αν* tiene una forma más formal, *εάν*, que vas a ver en carteles y documentos. Es la misma palabra.",
                 "q": [
-                    q("«Si no entendés» es…", "αν δεν καταλαβαίνεις", ["αν δεν καταλαβαίνεις", "αν μην καταλαβαίνεις", "αν να μην καταλαβαίνεις"]),
-                    q("*Αν βρέχει, παίρνω ταξί* quiere decir…", "Si llueve, tomo un taxi.", ["Si llueve, tomo un taxi.", "Si lloviera, tomaría un taxi.", "Si hubiera llovido, habría tomado un taxi."]),
+                    q("«Si no entendés» es…", "αν δεν καταλαβαίνεις", ["αν δεν καταλαβαίνεις", "αν μην καταλαβαίνεις", "αν να μην καταλαβαίνεις"],
+                      why="Después de *αν* se niega con *δεν*; *μην* va con *να*."),
+                    q("*Αν βρέχει, παίρνω ταξί* quiere decir…", "Si llueve, tomo un taxi.", ["Si llueve, tomo un taxi.", "Si lloviera, tomaría un taxi.", "Si hubiera llovido, habría tomado un taxi."],
+                      why="Los dos verbos en presente: pasa cada vez; «si lloviera» es *αν έβρεχε*."),
                 ],
             },
             {
@@ -70,9 +72,12 @@ WEEK = {
                 "warn": "En la condición no va *θα*: *αν έρθεις*, no *αν θα έρθεις* (tampoco decimos «si vendrás»). Ojo: *δεν ξέρω αν θα έρθει* sí está bien, porque ahí *αν* es el «si» de pregunta de la semana 24 («no sé si va a venir»), no el de condición.",
                 "tip": "Si ya sabés *θέλω να έρθεις*, ya sabés *αν έρθεις*: es la misma forma; cambia la palabrita de adelante.",
                 "q": [
-                    q("«Si venís mañana…» es…", "Αν έρθεις αύριο…", ["Αν έρθεις αύριο…", "Αν θα έρθεις αύριο…", "Αν να έρθεις αύριο…"]),
-                    q("En *Αν βρέξει, θα μείνουμε στο σπίτι*, ¿qué forma va después de *αν*?", "el tema del aoristo, como con να y θα", ["el tema del aoristo, como con να y θα", "el aoristo con aumento, como *έβρεξε*", "el futuro con θα"]),
-                    q("¿Cuál está bien?", "Δεν ξέρω αν θα έρθει.", ["Δεν ξέρω αν θα έρθει.", "Αν θα έρθει, θα του το πω.", "Αν να έρθει, θα του το πω."]),
+                    q("«Si venís mañana…» es…", "Αν έρθεις αύριο…", ["Αν έρθεις αύριο…", "Αν θα έρθεις αύριο…", "Αν να έρθεις αύριο…"],
+                      why="Después del *αν* de condición no va *θα* ni *να*: el verbo solo."),
+                    q("En *Αν βρέξει, θα μείνουμε στο σπίτι*, ¿qué forma va después de *αν*?", "el tema del aoristo, como con να y θα", ["el tema del aoristo, como con να y θα", "el aoristo con aumento, como *έβρεξε*", "el futuro con θα"],
+                      why="Es la forma de *θα βρέξει* sin el *θα*; *έβρεξε* ya pasó."),
+                    q("¿Cuál está bien?", "Δεν ξέρω αν θα έρθει.", ["Δεν ξέρω αν θα έρθει.", "Αν θα έρθει, θα του το πω.", "Αν να έρθει, θα του το πω."],
+                      why="Ese *αν* es una duda, «no sé si», y ahí sí puede ir *θα*."),
                 ],
             },
             {
@@ -93,7 +98,8 @@ WEEK = {
                 "tip": "*αλλιώς* sale de *άλλος* (otro). Es pariente de las palabras castellanas con *alo-* y *ale-*: *alopatía* (otro mal), *alegoría* (decir otra cosa).",
                 "q": [
                     q("«Si no» (= de otro modo) es…", "αλλιώς", ["αλλιώς", "αλλά", "άλλος"]),
-                    q("«Voy a ir sí o sí» es *Θα έρθω…*", "οπωσδήποτε", ["οπωσδήποτε", "πιθανός", "αλλιώς"]),
+                    q("«Voy a ir sí o sí» es *Θα έρθω…*", "οπωσδήποτε", ["οπωσδήποτε", "πιθανός", "αλλιώς"],
+                      why="*οπωσδήποτε* es «sin falta»; *πιθανός* es «probable»."),
                 ],
             },
             {
@@ -114,9 +120,12 @@ WEEK = {
                 "warn": "El error del hispanohablante es buscar un subjuntivo para «tuviera»: no hay. Va el imperfecto común, *αν είχα*. Y en la otra mitad, *θα* + imperfecto (*θα ερχόμουν*), no *θα* + tema: *θα έρθω* es «voy a venir».",
                 "tip": "*θα ήθελα* (semana 9) era esto mismo: *θα* + el imperfecto de *θέλω*, «querría».",
                 "q": [
-                    q("«Si tuviera tiempo» es…", "αν είχα χρόνο", ["αν είχα χρόνο", "αν έχω χρόνο", "αν θα είχα χρόνο"]),
-                    q("«Viajaría» es…", "θα ταξίδευα", ["θα ταξίδευα", "θα ταξιδέψω", "ταξίδευα"]),
-                    q("¿Qué dice *Αν ήμουν πλούσιος, θα ταξίδευα*?", "Si fuera rico, viajaría.", ["Si fuera rico, viajaría.", "Si soy rico, voy a viajar.", "Cuando era rico, viajaba."]),
+                    q("«Si tuviera tiempo» es…", "αν είχα χρόνο", ["αν είχα χρόνο", "αν έχω χρόνο", "αν θα είχα χρόνο"],
+                      why="Hoy no lo tenés: *αν* con imperfecto, *είχα*, y sin *θα*."),
+                    q("«Viajaría» es…", "θα ταξίδευα", ["θα ταξίδευα", "θα ταξιδέψω", "ταξίδευα"],
+                      why="«-ría» es *θα* con imperfecto: *θα ταξίδευα*; *ταξίδευα* solo es «viajaba»."),
+                    q("¿Qué dice *Αν ήμουν πλούσιος, θα ταξίδευα*?", "Si fuera rico, viajaría.", ["Si fuera rico, viajaría.", "Si soy rico, voy a viajar.", "Cuando era rico, viajaba."],
+                      why="*ήμουν* y *θα ταξίδευα* son la pareja de lo imaginado; hoy no es rico."),
                 ],
             },
             {
@@ -139,7 +148,8 @@ WEEK = {
                 "warn": "En dos verbos muy usados el imperfecto y el aoristo se escriben igual: *έκανα* y *είχα*. Por eso *θα έκανα* es «haría», no «voy a hacer» (*θα κάνω*). Y la negación va adelante de todo: *δεν θα ερχόμουν*.",
                 "tip": "Para pedir algo con cortesía vas a oír mucho *θα μπορούσες…;* (¿podrías…?). Se ve la semana que viene, pero ya la entendés.",
                 "q": [
-                    q("«Ellos vendrían» es…", "θα έρχονταν", ["θα έρχονταν", "θα έρθουν", "θα ερχόταν"]),
+                    q("«Ellos vendrían» es…", "θα έρχονταν", ["θα έρχονταν", "θα έρθουν", "θα ερχόταν"],
+                      why="*-ονταν* es «ellos»; *θα ερχόταν* es «él vendría»."),
                     q("*θα έκανα* quiere decir…", "haría", ["haría", "voy a hacer", "hice"]),
                 ],
             },
@@ -160,8 +170,10 @@ WEEK = {
                 "warn": "Las dos mitades llevan *είχα*: la condición sin *θα* (*αν το είχα μάθει*) y el resultado con *θα* (*θα είχα έρθει*). Y la forma que va después de *είχα* no cambia con la persona: *είχα έρθει, είχαμε έρθει*.",
                 "tip": "En el Río de la Plata decimos a veces «si sabía, venía»; el griego hablado también acorta y usa el imperfecto: *αν το ήξερα, θα ερχόμουν* puede querer decir «si lo hubiera sabido, habría venido». Las dos maneras valen.",
                 "q": [
-                    q("«Si lo hubiera sabido» es…", "αν το είχα μάθει", ["αν το είχα μάθει", "αν θα το είχα μάθει", "αν το ξέρω"]),
-                    q("«Habríamos llegado» es…", "θα είχαμε φτάσει", ["θα είχαμε φτάσει", "θα φτάσουμε", "είχαμε φτάσει"]),
+                    q("«Si lo hubiera sabido» es…", "αν το είχα μάθει", ["αν το είχα μάθει", "αν θα το είχα μάθει", "αν το ξέρω"],
+                      why="*είχα* con *μάθει* es «hubiera sabido», y después de *αν* no va *θα*."),
+                    q("«Habríamos llegado» es…", "θα είχαμε φτάσει", ["θα είχαμε φτάσει", "θα φτάσουμε", "είχαμε φτάσει"],
+                      why="*θα* más *είχαμε φτάσει* es «habríamos»; sin *θα* es «habíamos llegado»."),
                 ],
             },
             {
@@ -180,8 +192,10 @@ WEEK = {
                 "warn": "Lo que no se mezcla son las mitades: *αν κέρδιζα, θα αγοράσω* está mal. Si la condición va en imperfecto, el resultado también: *θα αγόραζα*.",
                 "tip": "*αν δεν* y *αλλιώς* sirven en los tres: *αν δεν είχε βρέξει, θα είχαμε πάει στη θάλασσα*.",
                 "q": [
-                    q("«Si ganara, compraría» es…", "αν κέρδιζα, θα αγόραζα", ["αν κέρδιζα, θα αγόραζα", "αν κερδίσω, θα αγοράσω", "αν κέρδιζα, θα αγοράσω"]),
-                    q("¿Cuál habla de algo que ya no puede pasar?", "Αν είχα κερδίσει, θα είχα αγοράσει σπίτι.", ["Αν είχα κερδίσει, θα είχα αγοράσει σπίτι.", "Αν κερδίσω, θα αγοράσω σπίτι.", "Αν κέρδιζα, θα αγόραζα σπίτι."]),
+                    q("«Si ganara, compraría» es…", "αν κέρδιζα, θα αγόραζα", ["αν κέρδιζα, θα αγόραζα", "αν κερδίσω, θα αγοράσω", "αν κέρδιζα, θα αγοράσω"],
+                      why="Lo imaginado va con dos imperfectos, y *θα* solo en la segunda mitad."),
+                    q("¿Cuál habla de algo que ya no puede pasar?", "Αν είχα κερδίσει, θα είχα αγοράσει σπίτι.", ["Αν είχα κερδίσει, θα είχα αγοράσει σπίτι.", "Αν κερδίσω, θα αγοράσω σπίτι.", "Αν κέρδιζα, θα αγόραζα σπίτι."],
+                      why="*είχα κερδίσει* es «hubiera ganado»: ya no pasó; las otras todavía pueden."),
                 ],
             },
             {
@@ -207,8 +221,10 @@ WEEK = {
                 "tip": "*αδύναμος* es «sin *δύναμη*», y de *δύναμη* vienen *dinamita* y *dinámico*. *ο διάλογος* es nuestro «diálogo», palabra por palabra.",
                 "more": ["*ο φόβος* está escondido en todas las «fobias»: *claustrofobia* es el miedo al lugar cerrado. Y *ο ιστορικός* es el que escribe *ιστορία*: el historiador."],
                 "q": [
-                    q("«Tenés razón» es…", "έχεις δίκιο", ["έχεις δίκιο", "έχεις δικαιοσύνη", "είσαι δίκιο"]),
-                    q("¿Cuál es el aoristo de *αρνούμαι*?", "αρνήθηκα", ["αρνήθηκα", "άρνησα", "αρνούσα"]),
+                    q("«Tenés razón» es…", "έχεις δίκιο", ["έχεις δίκιο", "έχεις δικαιοσύνη", "είσαι δίκιο"],
+                      why="La razón se «tiene»: *έχεις δίκιο*; *δικαιοσύνη* es «justicia»."),
+                    q("¿Cuál es el aoristo de *αρνούμαι*?", "αρνήθηκα", ["αρνήθηκα", "άρνηση", "αρνείται"],
+                      why="Es de los de *-μαι*: el aoristo es *-ήθηκα*, *αρνήθηκα*."),
                 ],
             },
         ],
@@ -423,7 +439,7 @@ WEEK = {
             },
             "questions": [
                 ["Τι ήθελε η Μήλος;", ["Να μείνει ουδέτερη", "Να πάει με την Αθήνα", "Να πολεμήσει μαζί με τη Σπάρτη"], "Να μείνει ουδέτερη"],
-                ["Τι λένε οι Αθηναίοι για το δίκιο;", ["Ότι υπάρχει μόνο ανάμεσα σε ίσους", "Ότι είναι πιο σημαντικό από τη δύναμη", "Ότι το έχουν οι Μήλιοι"], "Ότι υπάρχει μόνο ανάμεσα σε ίσους"],
+                ["Τι απαντούν οι Αθηναίοι όταν οι Μήλιοι μιλούν για την ελπίδα;", ["Ότι κοστίζει ακριβά", "Ότι τη δίνουν οι θεοί", "Ότι σώζει τους αδύναμους"], "Ότι κοστίζει ακριβά"],
                 ["Τι έγινε μετά την πολιορκία;", ["Η Μήλος παραδόθηκε και οι Αθηναίοι σκότωσαν τους άντρες", "Ήρθαν οι Σπαρτιάτες και έσωσαν τη Μήλο", "Οι Αθηναίοι άφησαν τη Μήλο ελεύθερη"], "Η Μήλος παραδόθηκε και οι Αθηναίοι σκότωσαν τους άντρες"],
             ],
             "vf": [
@@ -472,7 +488,7 @@ WEEK = {
             "questions": [
                 ["Τι θα έκανε ο Δημήτρης, αν κέρδιζε;", ["Θα σταματούσε τη δουλειά και θα ζούσε σε ένα νησί", "Θα πλήρωνε το δάνειο", "Θα ταξίδευε έναν χρόνο"], "Θα σταματούσε τη δουλειά και θα ζούσε σε ένα νησί"],
                 ["Γιατί η Κατερίνα δεν θα σταματούσε να δουλεύει;", ["Γιατί τα λεφτά τελειώνουν γρήγορα χωρίς σχέδιο", "Γιατί δεν της αρέσουν τα ταξίδια", "Γιατί το ποσό είναι μικρό"], "Γιατί τα λεφτά τελειώνουν γρήγορα χωρίς σχέδιο"],
-                ["Τι λέει ο κύριος Πέτρος για το λαχείο;", ["Ότι είναι για να ονειρεύεσαι", "Ότι κέρδισε πολλές φορές", "Ότι δεν αγοράζει ποτέ λαχείο"], "Ότι είναι για να ονειρεύεσαι"],
+                ["Τι δεν θα είχε γίνει, αν ο κύριος Πέτρος είχε κερδίσει νέος;", ["Δεν θα τους είχε γνωρίσει", "Δεν θα είχε πουλήσει το καφενείο", "Δεν θα είχε ταξιδέψει ποτέ"], "Δεν θα τους είχε γνωρίσει"],
             ],
             "vf": [
                 ["Η κλήρωση είναι αύριο.", "σωστό"],

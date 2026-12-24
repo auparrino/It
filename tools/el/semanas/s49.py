@@ -84,7 +84,8 @@ WEEK = {
                 "q": [
                     q("«¿Qué significa la palabra *σύμπτωμα*?» es…", "Τι σημαίνει η λέξη «σύμπτωμα»;", ["Τι σημαίνει η λέξη «σύμπτωμα»;", "Τι εννοεί η λέξη «σύμπτωμα»;", "Τι καταλαβαίνει η λέξη «σύμπτωμα»;"]),
                     q("Lo que viene después de *δηλαδή* suele ser…", "la misma idea, más simple", ["la misma idea, más simple", "un tema nuevo", "una pregunta al público"]),
-                    q("*Εννοώ ότι…* es…", "Quiero decir que…", ["Quiero decir que…", "Entiendo que…", "Pienso que…"]),
+                    q("*Εννοώ ότι…* es…", "Quiero decir que…", ["Quiero decir que…", "Entiendo que…", "Pienso que…"],
+                      why="*εννοώ* es «quiero decir»; *καταλαβαίνω* es entender y *νομίζω*, pensar."),
                 ],
             },
             {
@@ -108,7 +109,8 @@ WEEK = {
                 "warn": "«¿Se me escucha?» no es *Με ακούγεται;*: el griego dice *Ακούγομαι;* (en pasiva: «¿soy oído?») o *Με ακούτε;* El «se» castellano no se traduce. Y un *Επαναλάβετε!* seco suena a orden de profesor: pedilo con *Μπορείτε να…* o *Θα μπορούσατε να…*.",
                 "tip": "*επαναλαμβάνω* está hecho de *επί* + *ανά* + *λαμβάνω* (tomar): «volver a tomar». La retórica llama «epanalepsis» a repetir una palabra al principio y al final de una frase: el mismo verbo.",
                 "q": [
-                    q("«¿Se me escucha?» es…", "Ακούγομαι;", ["Ακούγομαι;", "Με ακούγεται;", "Ακούτε;"]),
+                    q("«¿Se me escucha?» es…", "Ακούγομαι;", ["Ακούγομαι;", "Με ακούγεται;", "Ακούτε;"],
+                      why="*-ομαι* es «se me»: *ακούγομαι*, me oyen; *Ακούτε;* es «¿oyen?»."),
                     q("Para comprobar lo que entendiste decís…", "Αν κατάλαβα καλά, …", ["Αν κατάλαβα καλά, …", "Τελικά, …", "Τέλος, …"]),
                 ],
             },
@@ -133,8 +135,10 @@ WEEK = {
                 "warn": "*λοιπόν* no es el «luego» de un razonamiento escrito: en la charla es «bueno, entonces». Para una conclusión en un texto serio van *επομένως* o *συνεπώς* (semana 41). Y no copies las muletillas cuando escribís: en un mail formal, *βασικά* y *κοιτάξτε* sobran.",
                 "tip": "*λοιπόν* era en griego antiguo *το λοιπόν*, «lo que queda, lo restante»: «en lo que queda…», «entonces». Lo seguís viendo en *κ.λπ.*, *και λοιπά*, «y lo demás»: el «etcétera» griego.",
                 "q": [
-                    q("¿Cuál de estas palabras no trae información y podés dejar fuera de tus notas?", "βασικά", ["βασικά", "εμβόλιο", "δύο χρόνια"]),
-                    q("*Θα 'ρθει* es…", "θα έρθει", ["θα έρθει", "θα είναι", "θα έρχεται"]),
+                    q("¿Cuál de estas palabras no trae información y podés dejar fuera de tus notas?", "βασικά", ["βασικά", "εμβόλιο", "δύο χρόνια"],
+                      why="*βασικά* es una muletilla, «básicamente»; las otras dos son datos."),
+                    q("*Θα 'ρθει* es…", "θα έρθει", ["θα έρθει", "θα είναι", "θα έρχεται"],
+                      why="Se comió la *έ-* de *έρθει*, «va a venir»."),
                     q("En un texto formal, «por lo tanto» es mejor…", "επομένως", ["επομένως", "λοιπόν", "κοιτάξτε"]),
                 ],
             },
@@ -160,9 +164,12 @@ WEEK = {
                 "warn": "*η μέθοδος* lleva artículo y adjetivo femeninos: *μια καινούργια μέθοδος*, no *ένας καινούργιος μέθοδος*. Y *ο ασθενής* no hace *οι ασθενής* en plural: el plural es *οι ασθενείς*, con -είς, como *οι συγγενείς*.",
                 "tip": "*η εγχείρηση* tiene adentro *η χείρ*, la mano: operar es «poner las manos». Es la misma mano de la «cirugía» (*χειρουργία*, trabajo con la mano) y del «quiropráctico». Y *ο πνεύμονας* viene de *πνέω*, soplar: el de «neumonía» y «neumático».",
                 "q": [
-                    q("«Un método nuevo» es…", "μια καινούργια μέθοδος", ["μια καινούργια μέθοδος", "ένας καινούργιος μέθοδος", "ένα καινούργιο μέθοδο"]),
-                    q("«Los pacientes» es…", "οι ασθενείς", ["οι ασθενείς", "οι ασθενής", "οι ασθενοί"]),
-                    q("*δέκα ευρώ το άτομο* es…", "diez euros por persona", ["diez euros por persona", "diez euros el átomo", "diez euros cada uno de los objetos"]),
+                    q("«Un método nuevo» es…", "μια καινούργια μέθοδος", ["μια καινούργια μέθοδος", "ένας καινούργιος μέθοδος", "ένα καινούργιο μέθοδο"],
+                      why="*μέθοδος* es femenina aunque termine en *-ος*: *μια καινούργια*."),
+                    q("«Los pacientes» es…", "οι ασθενείς", ["οι ασθενείς", "οι ασθενής", "οι ασθενών"],
+                      why="*ασθενής* hace el plural en *-είς*: *ασθενείς*."),
+                    q("*δέκα ευρώ το άτομο* es…", "diez euros por persona", ["diez euros por persona", "diez euros el átomo", "diez euros cada uno de los objetos"],
+                      why="*άτομο* es «lo que no se divide»: el átomo y también una persona."),
                 ],
             },
             {
@@ -208,7 +215,8 @@ WEEK = {
                 "warn": "Pasar Greeklish a griego es justo lo difícil para un hispanohablante: *kaneis* puede ser *κάνεις* (hacés) o *κανείς* (nadie), según dónde va el acento, y la *i* puede ser cinco letras distintas. No adivines: pensá qué palabra es y cómo se escribe. Y una pregunta en griego termina en «;», aunque el Greeklish ponga «?».",
                 "tip": "El griego en letras latinas es más viejo que internet: en las islas del Egeo, los griegos católicos de Quíos, Siros o Naxos escribieron durante siglos su griego con el alfabeto latino. A esa escritura se la llamó *φραγκοχιώτικα*, «el griego de los francos de Quíos».",
                 "q": [
-                    q("En Greeklish, *8a* es…", "θα", ["θα", "βα", "να"]),
+                    q("En Greeklish, *8a* es…", "θα", ["θα", "βα", "να"],
+                      why="El 8 se parece a la *θ*: *8a* es *θα*."),
                     q("*κουζουλός* es…", "loco", ["loco", "triste", "rico"]),
                 ],
             },
@@ -427,7 +435,7 @@ WEEK = {
             ],
             "vf": [
                 ["Ο Μακάριος ήταν ο πρώτος πρόεδρος της Κύπρου.", "σωστό"],
-                ["Στο δημοψήφισμα του 2004 οι Ελληνοκύπριοι ψήφισαν «ναι».", "λάθος"],
+                ["Ο Μακάριος σκοτώθηκε στο πραξικόπημα του 1974.", "λάθος"],
                 ["Ο Γεώργιος Γρίβας γεννήθηκε στην Κύπρο.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los verbos en aoristo pasivo terminados en -θηκε, -θηκαν o -στηκε (σώθηκε…)",
@@ -498,14 +506,14 @@ WEEK = {
             "questions": [
                 ["Πόσων χρονών ήταν το αγόρι στο πείραμα του Τζένερ;", ["Οκτώ", "Δεκαοκτώ", "Πενήντα"], "Οκτώ"],
                 ["Τι παίρνει η δεύτερη ομάδα των εθελοντών;", ["Ένα εικονικό φάρμακο", "Ένα πιο δυνατό εμβόλιο", "Την ευλογιά"], "Ένα εικονικό φάρμακο"],
-                ["Γιατί, κατά την κυρία Μάρκου, δεν πρέπει να ξέρει ο γιατρός ποιος πήρε το εμβόλιο;", ["Γιατί βλέπει αυτό που θέλει να δει", "Γιατί δεν έχει χρόνο", "Γιατί το απαγορεύει ο νόμος"], "Γιατί βλέπει αυτό που θέλει να δει"],
+                ["Τι είναι, κατά την κυρία Μάρκου, η εμπειρία ενός μόνο ανθρώπου;", ["Αληθινή, αλλά όχι απόδειξη", "Η πιο σίγουρη απόδειξη", "Ένα ψέμα που λέει ο ίδιος"], "Αληθινή, αλλά όχι απόδειξη"],
             ],
             "vf": [
                 ["Στην τρίτη φάση οι εθελοντές είναι δεκάδες χιλιάδες.", "σωστό"],
                 ["Στη μελέτη του 2020 αρρώστησαν περισσότεροι στην ομάδα με το εμβόλιο.", "λάθος"],
                 ["Η κυρία Μάρκου έχει δύο παιδιά.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá cada λοιπόν, κοιτάξτε, δηλαδή, ακριβώς y βεβαίως de la entrevista",
+            "hunt": {"label": "Tocá las muletillas de la entrevista: «bueno», «mire», «o sea», «exacto» y «por supuesto»",
                      "targets": ["λοιπόν", "κοιτάξτε", "δηλαδή", "ακριβώς", "βεβαίως"]},
         },
     ],

@@ -59,9 +59,11 @@ WEEK = {
                 "warn": "«Trata de» no es *προσπαθεί* (eso es «intenta»): un texto *αναφέρεται σε* algo. Y la preposición es *σε*, no *για*: *Το άρθρο αναφέρεται **στην** κρίση*, no *αναφέρεται για την κρίση* (con *μιλάει* sí va *για*: *μιλάει για την κρίση*). Tampoco metas tu opinión: *κατά τη γνώμη μου* o *πιστεύω ότι* no van en una περίληψη.",
                 "tip": "*η περίληψη* viene de *περι-λαμβάνω*, «tomar alrededor, abarcar»: resumir es abarcar todo el texto de una vez. Es la misma raíz de la «epilepsia» del castellano (*επι-λαμβάνω*, «agarrar de golpe»): la enfermedad que te agarra.",
                 "q": [
-                    q("«El artículo trata de la crisis» es…", "Το άρθρο αναφέρεται στην κρίση.", ["Το άρθρο αναφέρεται στην κρίση.", "Το άρθρο προσπαθεί την κρίση.", "Το άρθρο αναφέρεται για την κρίση."]),
+                    q("«El artículo trata de la crisis» es…", "Το άρθρο αναφέρεται στην κρίση.", ["Το άρθρο αναφέρεται στην κρίση.", "Το άρθρο προσπαθεί την κρίση.", "Το άρθρο αναφέρεται για την κρίση."],
+                      why="*αναφέρεται* va con *σε*: *στην κρίση*."),
                     q("¿Qué no va en una περίληψη?", "tu opinión", ["tu opinión", "la idea principal", "la conclusión del autor"]),
-                    q("*Καταλήγει ότι…* es…", "Concluye que…", ["Concluye que…", "Empieza diciendo que…", "Duda de que…"]),
+                    q("*Καταλήγει ότι…* es…", "Concluye que…", ["Concluye que…", "Empieza diciendo que…", "Duda de que…"],
+                      why="*καταλήγω* es llegar al final: «concluye»."),
                 ],
             },
             {
@@ -86,7 +88,8 @@ WEEK = {
                 "warn": "El castellano no tiene aumento, y el error típico es ponerlo adelante o no ponerlo: *επαράλειψα* o *παράλειψα*. Es **παρέλειψα**: prefijo + ε + verbo. Lo mismo *ανέλυσα* (no *ανάλυσα*) y *απέδωσα*. Y *αναλυτικά* no es «analíticamente» en general: es «en detalle», lo contrario de *συνοπτικά*.",
                 "tip": "*παραλείπω* tiene adentro *λείπω* (faltar): «dejar que falte». La «elipsis» del castellano es *η έλλειψη*, de la misma raíz: la palabra que falta en la frase. Y *παραφράζω* es, sin vueltas, «parafrasear»: *παρά* (al lado) + *φράση* (la frase).",
                 "q": [
-                    q("«Omití los ejemplos» es…", "Παρέλειψα τα παραδείγματα.", ["Παρέλειψα τα παραδείγματα.", "Παράλειψα τα παραδείγματα.", "Επαράλειψα τα παραδείγματα."]),
+                    q("«Omití los ejemplos» es…", "Παρέλειψα τα παραδείγματα.", ["Παρέλειψα τα παραδείγματα.", "Παραλείπω τα παραδείγματα.", "Παραλείφθηκαν τα παραδείγματα."],
+                      why="El aumento va adentro, *παρ-έ-λειψα*: *παραλείπω* es *παρά* más *λείπω*."),
                     q("«Explicámelo en detalle» es…", "Εξήγησέ μου το αναλυτικά.", ["Εξήγησέ μου το αναλυτικά.", "Εξήγησέ μου το συνοπτικά.", "Εξήγησέ μου το εν συντομία."]),
                 ],
             },
@@ -112,8 +115,10 @@ WEEK = {
                 "warn": "Cuando el verbo se vuelve sustantivo, su objeto ya no puede quedar en acusativo: *η αύξηση **των φόρων***, no *η αύξηση τους φόρους*. Es el «de» del castellano («la suba **de** los impuestos»), que en griego es genitivo. Y no abuses del nominal cuando hablás: tres genitivos seguidos (*η ανάλυση των αιτιών της μείωσης των μισθών*) se leen, pero no se entienden de oído.",
                 "tip": "*η ανάλυση* es *ανά* + *λύω* (desatar): analizar es desatar algo en sus partes. El mismo *λύω* está en la «parálisis» (*παράλυση*, «desatado de costado») y en la «electrólisis». Y *η λύση*, la solución, es lo que desata un problema.",
                 "q": [
-                    q("*Η κυβέρνηση μείωσε τους μισθούς*, en estilo nominal, es…", "η μείωση των μισθών", ["η μείωση των μισθών", "η μείωση τους μισθούς", "η μείωση οι μισθοί"]),
-                    q("¿Dónde queda mejor el estilo nominal?", "en el título de una diapositiva", ["en el título de una diapositiva", "en una charla con un amigo", "en un mensaje a tu familia"]),
+                    q("*Η κυβέρνηση μείωσε τους μισθούς*, en estilo nominal, es…", "η μείωση των μισθών", ["η μείωση των μισθών", "η μείωση τους μισθούς", "η μείωση οι μισθοί"],
+                      why="El «de» del estilo nominal es genitivo: *των μισθών*."),
+                    q("¿Dónde queda mejor el estilo nominal?", "en el título de una diapositiva", ["en el título de una diapositiva", "en una charla con un amigo", "en un mensaje a tu familia"],
+                      why="El sustantivo ahorra lugar: sirve para títulos, no para charlar."),
                 ],
             },
             {
@@ -137,9 +142,12 @@ WEEK = {
                 "warn": "Lo que más delata al hispanohablante al mediar son dos artículos. Un año va con *το*: «en 2001» es **το 2001**, no *σε 2001* ni *στο 2001*. Y un país va con artículo: «en Argentina» es **στην Αργεντινή**, no *σε Αργεντινή*. Además, *σύμφωνα* va con *με*: *σύμφωνα με το άρθρο*, no *σύμφωνα στο άρθρο*.",
                 "tip": "*η διαμεσολάβηση* es *διά* + *μέσος* (el del medio) + *λαμβάνω*: «tomar desde el medio». El mismo *μέσος* está en la «Mesopotamia» (la tierra en medio de los ríos) y en el «mesozoico». El que media se pone en el medio, entre dos lenguas.",
                 "q": [
-                    q("«Según el artículo» es…", "Σύμφωνα με το άρθρο", ["Σύμφωνα με το άρθρο", "Σύμφωνα στο άρθρο", "Σύμφωνο με το άρθρο"]),
-                    q("«En 2001, en la Argentina» es…", "Το 2001, στην Αργεντινή", ["Το 2001, στην Αργεντινή", "Σε 2001, σε Αργεντινή", "Στο 2001, στην Αργεντινή"]),
-                    q("«…, lo cual asustó a la gente» es…", "…, κάτι που φόβισε τον κόσμο.", ["…, κάτι που φόβισε τον κόσμο.", "…, η οποία φόβισε τον κόσμο.", "…, ποιο φόβισε τον κόσμο."]),
+                    q("«Según el artículo» es…", "Σύμφωνα με το άρθρο", ["Σύμφωνα με το άρθρο", "Σύμφωνα στο άρθρο", "Σύμφωνο με το άρθρο"],
+                      why="*Σύμφωνα* va siempre con *με* más acusativo."),
+                    q("«En 2001, en la Argentina» es…", "Το 2001, στην Αργεντινή", ["Το 2001, στην Αργεντινή", "Σε 2001, σε Αργεντινή", "Στο 2001, στην Αργεντινή"],
+                      why="El año va con *το*, sin *σε*, y el país con su artículo."),
+                    q("«…, lo cual asustó a la gente» es…", "…, κάτι που φόβισε τον κόσμο.", ["…, κάτι που φόβισε τον κόσμο.", "…, η οποία φόβισε τον κόσμο.", "…, ποιο φόβισε τον κόσμο."],
+                      why="«Lo cual» se refiere a todo lo dicho, no a una palabra: *κάτι που*."),
                 ],
             },
             {
@@ -162,8 +170,10 @@ WEEK = {
                 "warn": "«El término» es *ο όρος*; «la definición», *ο ορισμός*: *με τον όρο «αυτονομία»*, no *με τον ορισμό «αυτονομία»*. Y *ο όρος* es masculino: *με **τον** όρο*, no *με το όρο*. Ojo también con el acento del aoristo de *ορίζω*: *όρισα, όρισε*, en la primera sílaba. (En plural, *οι όροι* son también «las condiciones»: *οι όροι της συμφωνίας*.)",
                 "tip": "*αυτονομία* es *αυτός* (uno mismo) + *νόμος* (ley): «darse la ley a uno mismo». *ετερονομία* lleva *έτερος* (otro), el de «heterogéneo». Y *ορίζω* viene de *όρος*, que primero fue «el mojón, el límite»: *ο ορίζοντας*, el «horizonte», es la línea que limita lo que ves; definir es ponerle límites a una palabra.",
                 "q": [
-                    q("«Con el término ‹autonomía› entendemos…» es…", "Με τον όρο «αυτονομία» εννοούμε…", ["Με τον όρο «αυτονομία» εννοούμε…", "Με τον ορισμό «αυτονομία» εννοούμε…", "Με το όρο «αυτονομία» εννοούμε…"]),
-                    q("En la ετερονομία, las leyes vienen…", "de afuera: de Dios, de los antepasados", ["de afuera: de Dios, de los antepasados", "de la sociedad misma, que lo sabe", "de una asamblea que las puede cambiar"]),
+                    q("«Con el término ‹autonomía› entendemos…» es…", "Με τον όρο «αυτονομία» εννοούμε…", ["Με τον όρο «αυτονομία» εννοούμε…", "Με τον ορισμό «αυτονομία» εννοούμε…", "Με το όρο «αυτονομία» εννοούμε…"],
+                      why="*όρος* es «término» y es masculino, *τον όρο*; *ορισμός* es la definición."),
+                    q("En la ετερονομία, las leyes vienen…", "de afuera: de Dios, de los antepasados", ["de afuera: de Dios, de los antepasados", "de la sociedad misma, que lo sabe", "de una asamblea que las puede cambiar"],
+                      why="*έτερος* es «otro»: la ley viene de otro, y no de la sociedad."),
                 ],
             },
             {
@@ -187,9 +197,12 @@ WEEK = {
                 "warn": "«Se divide» es *χωρίζεται*, en pasiva: *Η ομιλία μου χωρίζεται σε τρεις ενότητες*, no *χωρίζει* (eso es «divide» algo). El «se» castellano no se traduce: se vuelve la terminación -εται (semana 28). Y al público, *σας*: *Σας ευχαριστώ για την προσοχή **σας***; *σου* es para una sola persona de confianza.",
                 "tip": "*η διαφάνεια* es *διά* (a través) + *φαίνομαι* (verse): lo que deja ver a través. Es lo «diáfano» del castellano, y por eso la misma palabra es la transparencia de un gobierno y la diapositiva, que antes era una transparencia de verdad, sobre un proyector. *φαίνομαι* es también el del «fenómeno»: lo que se ve.",
                 "q": [
-                    q("«Mi charla se divide en tres secciones» es…", "Η ομιλία μου χωρίζεται σε τρεις ενότητες.", ["Η ομιλία μου χωρίζεται σε τρεις ενότητες.", "Η ομιλία μου χωρίζει σε τρεις ενότητες.", "Η ομιλία μου χωρίζεται από τρεις ενότητες."]),
-                    q("Para presentar a una colega en una reunión decís…", "Σας συστήνω την Ελένη.", ["Σας συστήνω την Ελένη.", "Σας συστήνω η Ελένη.", "Σας συστήνομαι την Ελένη."]),
-                    q("*το ακροατήριο* es…", "el público que escucha", ["el público que escucha", "el que da la charla", "la sala de conciertos"]),
+                    q("«Mi charla se divide en tres secciones» es…", "Η ομιλία μου χωρίζεται σε τρεις ενότητες.", ["Η ομιλία μου χωρίζεται σε τρεις ενότητες.", "Η ομιλία μου χωρίζει σε τρεις ενότητες.", "Η ομιλία μου χωρίζεται από τρεις ενότητες."],
+                      why="«Se divide» es *-εται*, *χωρίζεται*, y va con *σε*."),
+                    q("Para presentar a una colega en una reunión decís…", "Σας συστήνω την Ελένη.", ["Σας συστήνω την Ελένη.", "Σας συστήνω η Ελένη.", "Σας συστήνομαι την Ελένη."],
+                      why="Ella es la presentada: acusativo, *την Ελένη*."),
+                    q("*το ακροατήριο* es…", "el público que escucha", ["el público que escucha", "el que da la charla", "la sala de conciertos"],
+                      why="Es de *ακούω*, oír, como «auditorio»: los que escuchan."),
                 ],
             },
             {
@@ -211,8 +224,10 @@ WEEK = {
                 "warn": "«Tomar actas» no es *παίρνω πρακτικά*: es **κρατάω πρακτικά** (como «llevar» las actas). El «tomar» del castellano se traduce según la frase: *παίρνω απόφαση* (tomar una decisión), pero *κρατάω σημειώσεις / πρακτικά*. Y en las actas no mezcles: si empezaste con *Συζητήθηκε…*, no sigas con *και εμείς αποφασίσαμε*.",
                 "tip": "*τα πρακτικά* vienen de *πράττω* (hacer): «lo hecho, lo actuado», como las «actas» castellanas, que vienen del latín *acta*, «las cosas hechas». Es la misma raíz de *η πράξη*, la «praxis» y la «práctica». Y *η σύσκεψη* es *συν* + *σκέψη* (el pensamiento): «pensar juntos», con la misma raíz del «escéptico», el que examina antes de creer.",
                 "q": [
-                    q("«¿Quién toma las actas?» es…", "Ποιος κρατάει τα πρακτικά;", ["Ποιος κρατάει τα πρακτικά;", "Ποιος παίρνει τα πρακτικά;", "Ποιος κρατάει το πρακτικά;"]),
-                    q("*Συζητήθηκε ο προϋπολογισμός* es…", "Se discutió el presupuesto.", ["Se discutió el presupuesto.", "Discutimos por el presupuesto.", "Se va a discutir el presupuesto."]),
+                    q("«¿Quién toma las actas?» es…", "Ποιος κρατάει τα πρακτικά;", ["Ποιος κρατάει τα πρακτικά;", "Ποιος παίρνει τα πρακτικά;", "Ποιος κρατάει το πρακτικά;"],
+                      why="Las actas son neutro plural, *τα πρακτικά*, y se «llevan», *κρατάω*."),
+                    q("*Συζητήθηκε ο προϋπολογισμός* es…", "Se discutió el presupuesto.", ["Se discutió el presupuesto.", "Discutimos por el presupuesto.", "Se va a discutir el presupuesto."],
+                      why="*-ήθηκε* es pasiva y pasado: «se discutió»; el futuro sería *θα συζητηθεί*."),
                 ],
             },
         ],
@@ -464,7 +479,7 @@ WEEK = {
             "questions": [
                 ["Πού γεννήθηκε ο Καστοριάδης;", ["Στην Κωνσταντινούπολη", "Στην Αθήνα", "Στο Παρίσι"], "Στην Κωνσταντινούπολη"],
                 ["Γιατί υπέγραφε με ψευδώνυμα;", ["Γιατί ως ξένος κινδύνευε να τον διώξουν από τη Γαλλία", "Γιατί δεν του άρεσε το όνομά του", "Γιατί το περιοδικό ήταν της κυβέρνησης"], "Γιατί ως ξένος κινδύνευε να τον διώξουν από τη Γαλλία"],
-                ["Σύμφωνα με το κείμενο, πότε είναι αυτόνομη μια κοινωνία;", ["Όταν ξέρει ότι τους νόμους της τους έφτιαξε η ίδια", "Όταν οι νόμοι της έρχονται από τον Θεό", "Όταν δεν έχει καθόλου νόμους"], "Όταν ξέρει ότι τους νόμους της τους έφτιαξε η ίδια"],
+                ["Τι γεννήθηκε μαζί με τη δημοκρατία στην αρχαία Αθήνα, κατά τον Καστοριάδη;", ["Η φιλοσοφία", "Η γραφειοκρατία", "Η ετερονομία"], "Η φιλοσοφία"],
             ],
             "vf": [
                 ["Ο Καστοριάδης έφυγε για τη Γαλλία το 1945.", "σωστό"],

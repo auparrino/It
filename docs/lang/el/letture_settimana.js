@@ -54,13 +54,13 @@
           "chica"
         ],
         [
-          "¿Qué es la calle para Sócrates?",
+          "¿Qué dice Sócrates de él mismo?",
           [
-            "la escuela",
-            "un libro",
-            "una ciudad grande"
+            "que no es sabio",
+            "que es buen amigo",
+            "que es rico"
           ],
-          "la escuela"
+          "que no es sabio"
         ]
       ],
       "vf": [
@@ -340,13 +340,13 @@
           "tomar juntos"
         ],
         [
-          "¿Cómo toma el vino un griego?",
+          "¿Quién escribe un libro sobre esa noche?",
           [
-            "con agua",
-            "sin agua",
-            "con azúcar"
+            "Platón",
+            "Sócrates",
+            "Agatón"
           ],
-          "con agua"
+          "Platón"
         ],
         [
           "¿Cuál es la pregunta de la noche?",
@@ -364,7 +364,7 @@
           "σωστό"
         ],
         [
-          "Ο Έλληνας πίνει το κρασί χωρίς νερό.",
+          "Ο Σωκράτης έχει ένα συμπόσιο στο σπίτι.",
           "λάθος"
         ],
         [
@@ -493,13 +493,13 @@
           "un templo"
         ],
         [
-          "¿Para qué va Sócrates al ágora?",
+          "¿Qué se vende en los negocios del ágora?",
           [
-            "para preguntar",
-            "para comprar pan",
-            "para tomar vino"
+            "pan, vino y queso",
+            "pescado y fruta",
+            "ropa y libros"
           ],
-          "para preguntar"
+          "pan, vino y queso"
         ]
       ],
       "vf": [
@@ -783,13 +783,13 @@
           "del Epiro"
         ],
         [
-          "¿Quién es Tesalónica?",
+          "¿Dónde son las clases de Alejandro?",
           [
-            "una hermana de Alejandro, de otra madre",
-            "la madre de Alejandro",
-            "la esposa de Aristóteles"
+            "en un pueblo chico",
+            "en la ciudad de su padre",
+            "en Atenas"
           ],
-          "una hermana de Alejandro, de otra madre"
+          "en un pueblo chico"
         ],
         [
           "¿Cuántos años tiene Alejandro cuando llega su maestro?",
@@ -865,13 +865,13 @@
           "griego y castellano"
         ],
         [
-          "¿Por qué la persona que cuenta no está en la foto?",
+          "¿Qué trabajo tiene el padre?",
           [
-            "porque saca la foto con el celular",
-            "porque está en España",
-            "porque está debajo de la mesa"
+            "es médico",
+            "es maestro",
+            "es pescador"
           ],
-          "porque saca la foto con el celular"
+          "es médico"
         ]
       ],
       "vf": [
@@ -940,13 +940,13 @@
           "de las leyes, la guerra y la plata"
         ],
         [
-          "¿Qué palabra existe primero?",
+          "¿Qué otra cosa compran los atenienses, además de pescado y pan?",
           [
-            "αγορά (el lugar donde se habla)",
-            "αγοράζω (comprar)",
-            "πληρώνω (pagar)"
+            "aceitunas, aceite y verduras",
+            "huevos, leche y carne",
+            "ropa, zapatos y libros"
           ],
-          "αγορά (el lugar donde se habla)"
+          "aceitunas, aceite y verduras"
         ]
       ],
       "vf": [
@@ -1160,13 +1160,13 @@
           "a las siete y media"
         ],
         [
-          "¿Por qué trabaja a la tarde?",
+          "¿Qué hace en el colectivo?",
           [
-            "porque necesita plata",
-            "porque le gusta el café",
-            "porque no tiene clase"
+            "lee",
+            "duerme",
+            "habla con los amigos"
           ],
-          "porque necesita plata"
+          "lee"
         ],
         [
           "¿Qué hace los sábados?",
@@ -1247,13 +1247,13 @@
           "hablar"
         ],
         [
-          "Para Pericles, ¿qué es el ciudadano que se queda siempre en su casa?",
+          "Después de hablar, ¿qué hace la Asamblea?",
           [
-            "un inútil",
-            "un hombre tranquilo",
-            "un buen padre"
+            "vota",
+            "le pregunta a Pericles",
+            "va a la guerra"
           ],
-          "un inútil"
+          "vota"
         ]
       ],
       "vf": [
@@ -1384,22 +1384,22 @@
       },
       "questions": [
         [
-          "¿Qué dice el oráculo de Delfos?",
+          "¿Cómo termina la historia, en septiembre?",
           [
-            "que una muralla de madera va a salvar la ciudad",
-            "que los persas se van a ir",
-            "que hay que quedarse en Atenas"
+            "los persas pierden en el mar",
+            "los persas no llegan a la ciudad",
+            "los atenienses piden perdón"
           ],
-          "que una muralla de madera va a salvar la ciudad"
+          "los persas pierden en el mar"
         ],
         [
-          "Para Temístocles, ¿qué es la muralla de madera?",
+          "¿Qué van a hacer los hombres de Atenas?",
           [
-            "los barcos",
-            "la Acrópolis",
-            "la isla de Salamina"
+            "ir en barco a Salamina",
+            "quedarse en la ciudad",
+            "ir a Delfos"
           ],
-          "los barcos"
+          "ir en barco a Salamina"
         ],
         [
           "¿Por qué conviene pelear en Salamina?",
@@ -1476,13 +1476,13 @@
           "diez días"
         ],
         [
-          "¿Por qué Yanis no necesita pasaporte?",
+          "¿Qué día vuelven?",
           [
-            "porque Naxos está en Grecia",
-            "porque lo tiene Anna",
-            "porque viajan en barco"
+            "el veinte",
+            "el diez",
+            "el lunes"
           ],
-          "porque Naxos está en Grecia"
+          "el veinte"
         ]
       ],
       "vf": [
@@ -1546,13 +1546,13 @@
           "fueron a Maratón con Milcíades"
         ],
         [
-          "¿Qué escribió Heródoto sobre el corredor?",
+          "¿Quién es Spiros Luis?",
           [
-            "nada",
-            "que dijo «¡Ganamos!»",
-            "que se llamaba Spiros"
+            "el que ganó la primera maratón",
+            "un soldado de Milcíades",
+            "un historiador antiguo"
           ],
-          "nada"
+          "el que ganó la primera maratón"
         ],
         [
           "¿Cuándo se corrió la primera maratón?",
@@ -1717,13 +1717,13 @@
       },
       "questions": [
         [
-          "¿Dónde buscó Tales la respuesta a su pregunta?",
+          "¿Por qué dejaron de pelear los dos ejércitos?",
           [
-            "dentro del mundo",
-            "en los dioses",
-            "en los libros de Aristóteles"
+            "porque el día se hizo noche",
+            "porque Tales habló con ellos",
+            "porque se quedaron sin agua"
           ],
-          "dentro del mundo"
+          "porque el día se hizo noche"
         ],
         [
           "¿Por qué conocemos hoy la idea de Tales?",
@@ -1750,7 +1750,7 @@
           "σωστό"
         ],
         [
-          "Ο Θαλής έψαξε την απάντηση στους θεούς.",
+          "Η Μίλητος είναι σήμερα στην Ελλάδα.",
           "λάθος"
         ],
         [
@@ -1814,13 +1814,13 @@
           "la hermana lo llamó y lo oyeron sonar"
         ],
         [
-          "¿De quién eran las dos llaves del bolsillo?",
+          "Además de las llaves, ¿qué tenía en los bolsillos?",
           [
-            "de María",
-            "de la hermana",
-            "del narrador"
+            "la billetera",
+            "los anteojos",
+            "el boleto del colectivo"
           ],
-          "de María"
+          "la billetera"
         ]
       ],
       "vf": [
@@ -1898,13 +1898,13 @@
           "el pueblo de una ciudad"
         ],
         [
-          "Con Clístenes, ¿qué nombre tomó cada ciudadano?",
+          "¿Qué tiene hoy cada ciudad griega que viene de aquella época?",
           [
-            "el de su demo",
-            "el de su madre",
-            "el de su trabajo"
+            "su «demo», con un intendente",
+            "su asamblea en la plaza",
+            "su propio ejército"
           ],
-          "el de su demo"
+          "su «demo», con un intendente"
         ],
         [
           "Según el texto, ¿dónde encontramos la palabra «δημοκρατία»?",
@@ -2160,13 +2160,13 @@
           "Nikos a Eleni"
         ],
         [
-          "¿Qué pasó con la billetera que Katerina había perdido?",
+          "¿Qué le llevaron, además de la billetera?",
           [
-            "La encontró esa mañana adentro de una cartera",
-            "Se la devolvió Nikos",
-            "No la encontró nunca"
+            "Una tarjeta y una torta",
+            "Flores y un libro",
+            "Una cartera y veinte euros"
           ],
-          "La encontró esa mañana adentro de una cartera"
+          "Una tarjeta y una torta"
         ]
       ],
       "vf": [
@@ -2184,7 +2184,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los pronombres débiles en genitivo, cada vez que aparecen: σου, της, μου, σας, τους (dicen a quién o de quién)",
+        "label": "Tocá los pronombres débiles en genitivo, cada vez que aparecen (dicen a quién o de quién)",
         "targets": [
           "σου",
           "της",
@@ -2240,13 +2240,13 @@
           "Porque las citan Platón y Pausanias"
         ],
         [
-          "Según Critias, en el diálogo de Platón, «Conocete a vos mismo» es…",
+          "Según los antiguos, ¿quién escribió las dos frases?",
           [
-            "el saludo del dios al que entra",
-            "un consejo de los siete sabios",
-            "una ley de Solón"
+            "los siete sabios",
+            "los sacerdotes del templo",
+            "Platón y Pausanias"
           ],
-          "el saludo del dios al que entra"
+          "los siete sabios"
         ],
         [
           "¿Qué dice Sócrates en el «Fedro», en pocas palabras?",
@@ -2332,13 +2332,13 @@
           "Lechuga"
         ],
         [
-          "¿Por qué Sócrates y Platón nunca comieron esta ensalada?",
+          "¿Qué consejo da el abuelo para el final?",
           [
-            "Porque el tomate llegó a Grecia recién en el siglo XIX",
-            "Porque no les gustaba el queso",
-            "Porque en Atenas no había aceite"
+            "Mojar pan en el aceite del plato",
+            "Agregar un poco más de sal",
+            "Dejar la feta para el otro día"
           ],
-          "Porque el tomate llegó a Grecia recién en el siglo XIX"
+          "Mojar pan en el aceite del plato"
         ]
       ],
       "vf": [
@@ -2411,13 +2411,13 @@
           "Mira al enfermo y anota lo que ve"
         ],
         [
-          "Según el libro, ¿dónde está la causa de la epilepsia?",
+          "Según otro libro, ¿qué tiene que hacer el médico, por lo menos?",
           [
-            "En el cerebro",
-            "En los dioses",
-            "En el corazón"
+            "No hacerle daño al enfermo",
+            "Pedirles un sueño a los dioses",
+            "Atender sin cobrar"
           ],
-          "En el cerebro"
+          "No hacerle daño al enfermo"
         ],
         [
           "¿Qué dice el texto sobre el juramento?",
@@ -2497,13 +2497,13 @@
           "Tres"
         ],
         [
-          "¿Por qué no tiene que manejar?",
+          "¿Qué hizo Katerina antes de ir al médico?",
           [
-            "Porque el remedio da sueño",
-            "Porque le duele la mano",
-            "Porque no tiene auto"
+            "Llamó al trabajo",
+            "Fue a la farmacia",
+            "Llamó a su madre"
           ],
-          "Porque el remedio da sueño"
+          "Llamó al trabajo"
         ]
       ],
       "vf": [
@@ -2559,13 +2559,13 @@
       },
       "questions": [
         [
-          "¿Qué trabajo tenía la madre de Sócrates?",
+          "¿Qué trabajo tenía el padre de Sócrates?",
           [
-            "Era partera.",
-            "Era maestra.",
-            "Trabajaba la piedra."
+            "Trabajaba la piedra.",
+            "Era soldado.",
+            "Era maestro."
           ],
-          "Era partera."
+          "Trabajaba la piedra."
         ],
         [
           "Según Platón, ¿qué hizo Sócrates una mañana en Potidea?",
@@ -2646,13 +2646,13 @@
           "Porque el despertador no sonó."
         ],
         [
-          "¿Qué le faltaba la primera vez en el banco?",
+          "¿Cuánto durmió a la tarde en el sillón?",
           [
-            "El pasaporte.",
-            "La firma del empleado.",
-            "La plata."
+            "Dos horas.",
+            "Cinco minutos.",
+            "Hasta el otro día."
           ],
-          "El pasaporte."
+          "Dos horas."
         ],
         [
           "¿De qué se olvidó a la tarde?",
@@ -2741,13 +2741,13 @@
           "Llevaba y traía al chico de la escuela"
         ],
         [
-          "¿En qué estaba de acuerdo Aristóteles con Esparta?",
+          "¿Qué les parecía raro de Esparta a los atenienses?",
           [
-            "En que la ciudad tiene que educar a los chicos",
-            "En que los chicos caminen descalzos",
-            "En que las nenas se queden en casa"
+            "Que las chicas hicieran gimnasia",
+            "Que los chicos supieran leer",
+            "Que los padres pagaran la escuela"
           ],
-          "En que la ciudad tiene que educar a los chicos"
+          "Que las chicas hicieran gimnasia"
         ]
       ],
       "vf": [
@@ -2838,13 +2838,13 @@
           "Escuchaban las historias del abuelo bajo un árbol"
         ],
         [
-          "¿Por qué está vacío el patio de la escuela?",
+          "¿Qué hacía la abuela a la mañana?",
           [
-            "Porque en el pueblo ya no viven chicos",
-            "Porque es verano",
-            "Porque los chicos ahora juegan en la calle"
+            "Iba a la verdulería y después cocinaba",
+            "Salía en el bote con el abuelo",
+            "Dormía hasta tarde, como el nieto"
           ],
-          "Porque en el pueblo ya no viven chicos"
+          "Iba a la verdulería y después cocinaba"
         ]
       ],
       "vf": [
@@ -2934,13 +2934,13 @@
           "quinientos ciudadanos comunes"
         ],
         [
-          "¿Por qué no se fue de la cárcel, según el libro de Platón?",
+          "¿De qué hablaba con sus amigos en la cárcel?",
           [
-            "porque había vivido toda su vida con las leyes de la ciudad",
-            "porque nadie quiso ayudarlo",
-            "porque estaba enfermo"
+            "del alma",
+            "del juicio",
+            "de su familia"
           ],
-          "porque había vivido toda su vida con las leyes de la ciudad"
+          "del alma"
         ]
       ],
       "vf": [
@@ -3096,13 +3096,13 @@
           "Dejarla más grande y mejor"
         ],
         [
-          "Además de los dioses, ¿quiénes son testigos del juramento?",
+          "¿Qué promete sobre el soldado que tiene al lado?",
           [
-            "El trigo, las viñas, los olivos y las higueras",
-            "Los padres y los maestros",
-            "Los jueces de la ciudad"
+            "No dejarlo solo",
+            "Darle sus armas",
+            "Enseñarle las leyes"
           ],
-          "El trigo, las viñas, los olivos y las higueras"
+          "No dejarlo solo"
         ]
       ],
       "vf": [
@@ -3251,13 +3251,13 @@
           "Los cinco éforos"
         ],
         [
-          "¿En qué eran más libres las mujeres de Esparta?",
+          "¿Qué dice el texto sobre los ilotas de Esparta?",
           [
-            "Hacían ejercicio como los varones y tenían tierra propia",
-            "Podían hablar y votar en la asamblea",
-            "Podían ser reinas"
+            "Que eran muchos más que los ciudadanos",
+            "Que podían votar una vez por año",
+            "Que tenían tierra propia"
           ],
-          "Hacían ejercicio como los varones y tenían tierra propia"
+          "Que eran muchos más que los ciudadanos"
         ]
       ],
       "vf": [
@@ -3326,13 +3326,13 @@
           "Los alquileres y el tránsito"
         ],
         [
-          "¿Cuál es la ciudad más linda para Dimitris?",
+          "¿Qué dice Dimitris del invierno en Salónica?",
           [
-            "Patras, donde vive",
-            "Atenas",
-            "Salónica"
+            "Que es más duro que en Atenas",
+            "Que casi no hace frío",
+            "Que es la mejor época para ir"
           ],
-          "Patras, donde vive"
+          "Que es más duro que en Atenas"
         ]
       ],
       "vf": [
@@ -3402,13 +3402,13 @@
           "De frases sueltas citadas en libros de otros"
         ],
         [
-          "¿Qué dice el texto sobre «τα πάντα ρει»?",
+          "Según el texto, ¿qué es el agua que no corre?",
           [
-            "Que no está en lo que queda de su libro: aparece siglos después",
-            "Que es la primera frase de su libro",
-            "Que la inventó Platón"
+            "Un lago, y no un río",
+            "Un río que se apagó",
+            "Un fuego que vive siempre"
           ],
-          "Que no está en lo que queda de su libro: aparece siglos después"
+          "Un lago, y no un río"
         ],
         [
           "Según el texto, ¿por qué el río sigue siendo el mismo?",
@@ -3482,13 +3482,13 @@
           "Cerrar el centro a los autos los domingos"
         ],
         [
-          "¿Por qué Kostas no está de acuerdo?",
+          "¿Qué leyó en internet la otra persona?",
           [
-            "Teme que los negocios pierdan trabajo",
-            "No tiene bicicleta",
-            "Vive en el centro y no va a poder entrar"
+            "Que en otras ciudades los negocios trabajaron mejor",
+            "Que los vecinos del centro están en contra",
+            "Que el subte va a ser gratis los domingos"
           ],
-          "Teme que los negocios pierdan trabajo"
+          "Que en otras ciudades los negocios trabajaron mejor"
         ],
         [
           "¿Qué piensa Kostas de lo que se lee en internet?",
@@ -3574,13 +3574,13 @@
           "se iba de la ciudad diez años, sin perder sus bienes"
         ],
         [
-          "Según cuenta Plutarco, ¿por qué el campesino quería votar contra Arístides?",
+          "¿Qué pasó con Arístides dos años después, cuando vinieron los persas?",
           [
-            "porque estaba harto de oír que era justo",
-            "porque Arístides le debía dinero",
-            "porque Arístides era muy rico"
+            "los atenienses lo llamaron de vuelta",
+            "peleó del lado de los persas",
+            "perdió su casa y su plata"
           ],
-          "porque estaba harto de oír que era justo"
+          "los atenienses lo llamaron de vuelta"
         ]
       ],
       "vf": [
@@ -3731,13 +3731,13 @@
           "Porque alguien de la zona les mostró un camino por la montaña"
         ],
         [
-          "¿Qué encontraron los persas cuando entraron en Atenas?",
+          "¿Para qué escribió Heródoto, según él mismo?",
           [
-            "Una ciudad casi vacía",
-            "Un ejército más grande que el de ellos",
-            "La flota griega en el puerto"
+            "Para que no se olvidaran las grandes obras",
+            "Para que los griegos volvieran a la guerra",
+            "Para mostrar que los persas eran bárbaros"
           ],
-          "Una ciudad casi vacía"
+          "Para que no se olvidaran las grandes obras"
         ],
         [
           "Según el texto, ¿para qué servía pelear en el estrecho de Salamina?",
@@ -3910,13 +3910,13 @@
           "Δεκαπέντε"
         ],
         [
-          "Από πού ήταν τα λεφτά για τα μνημεία;",
+          "Πού μίλησε ο Περικλής τον πρώτο χειμώνα του πολέμου;",
           [
-            "Και από τους συμμάχους",
-            "Μόνο από τη Σπάρτη",
-            "Από τους Πέρσες"
+            "Στην κηδεία των πρώτων νεκρών",
+            "Στη γιορτή του Παρθενώνα",
+            "Στη Σπάρτη, μπροστά στους εχθρούς"
           ],
-          "Και από τους συμμάχους"
+          "Στην κηδεία των πρώτων νεκρών"
         ],
         [
           "Πώς λέει ο Περικλής την Αθήνα στον λόγο του;",
@@ -4077,13 +4077,13 @@
           "στην Πνύκα"
         ],
         [
-          "Πώς βγαίνουν τα μέλη της Βουλής;",
+          "Ποιοι βγαίνουν με εκλογές;",
           [
-            "με κλήρωση",
-            "με εκλογές",
-            "από τους στρατηγούς"
+            "οι δέκα στρατηγοί",
+            "οι δικαστές",
+            "τα μέλη της Βουλής"
           ],
-          "με κλήρωση"
+          "οι δέκα στρατηγοί"
         ],
         [
           "Γιατί πληρώνονται οι πολίτες για την Εκκλησία;",
@@ -4165,13 +4165,13 @@
           "μόνο οι ένοικοι"
         ],
         [
-          "Τι αρκεί για να καθίσεις στην παραλία;",
+          "Τι έγραψε κάποιος κάτω από τους κανόνες της πολυκατοικίας;",
           [
-            "η δική σου πετσέτα",
-            "μια ξαπλώστρα από το μπαρ",
-            "ένα εισιτήριο"
+            "ότι το ασανσέρ δεν λειτουργεί από τον Μάρτιο",
+            "ότι θέλει μουσική και μετά τις έντεκα",
+            "ότι οι κανόνες δεν αρέσουν σε κανέναν"
           ],
-          "η δική σου πετσέτα"
+          "ότι το ασανσέρ δεν λειτουργεί από τον Μάρτιο"
         ],
         [
           "Τι λέει η γιαγιά για τους κανόνες;",
@@ -4613,13 +4613,13 @@
           "Να μείνει ουδέτερη"
         ],
         [
-          "Τι λένε οι Αθηναίοι για το δίκιο;",
+          "Τι απαντούν οι Αθηναίοι όταν οι Μήλιοι μιλούν για την ελπίδα;",
           [
-            "Ότι υπάρχει μόνο ανάμεσα σε ίσους",
-            "Ότι είναι πιο σημαντικό από τη δύναμη",
-            "Ότι το έχουν οι Μήλιοι"
+            "Ότι κοστίζει ακριβά",
+            "Ότι τη δίνουν οι θεοί",
+            "Ότι σώζει τους αδύναμους"
           ],
-          "Ότι υπάρχει μόνο ανάμεσα σε ίσους"
+          "Ότι κοστίζει ακριβά"
         ],
         [
           "Τι έγινε μετά την πολιορκία;",
@@ -4702,13 +4702,13 @@
           "Γιατί τα λεφτά τελειώνουν γρήγορα χωρίς σχέδιο"
         ],
         [
-          "Τι λέει ο κύριος Πέτρος για το λαχείο;",
+          "Τι δεν θα είχε γίνει, αν ο κύριος Πέτρος είχε κερδίσει νέος;",
           [
-            "Ότι είναι για να ονειρεύεσαι",
-            "Ότι κέρδισε πολλές φορές",
-            "Ότι δεν αγοράζει ποτέ λαχείο"
+            "Δεν θα τους είχε γνωρίσει",
+            "Δεν θα είχε πουλήσει το καφενείο",
+            "Δεν θα είχε ταξιδέψει ποτέ"
           ],
-          "Ότι είναι για να ονειρεύεσαι"
+          "Δεν θα τους είχε γνωρίσει"
         ]
       ],
       "vf": [
@@ -4783,13 +4783,13 @@
           "από πολλά χωριά μαζί"
         ],
         [
-          "Τι έχει ο άνθρωπος και δεν το έχουν τα άλλα ζώα;",
+          "Ποιος είναι ο σκοπός της πόλης, σύμφωνα με τον Αριστοτέλη;",
           [
-            "τον λόγο",
-            "τη φωνή",
-            "την οικογένεια"
+            "να ζούμε καλά",
+            "να γίνουμε πλούσιοι",
+            "να κερδίζουμε τους πολέμους"
           ],
-          "τον λόγο"
+          "να ζούμε καλά"
         ],
         [
           "Τι θα ήταν ένας άνθρωπος που ζει εντελώς μόνος;",
@@ -4884,7 +4884,7 @@
       ],
       "vf": [
         [
-          "Η πρώτη νύχτα ακυρώθηκε χωρίς χρέωση.",
+          "Το ξενοδοχείο έχει και εστιατόριο.",
           "σωστό"
         ],
         [
@@ -5122,13 +5122,13 @@
           "είκοσι"
         ],
         [
-          "Γιατί γύρισε πίσω ο Αλέξανδρος από την Ινδία;",
+          "Ποιοι κράτησαν την Αίγυπτο μετά τον Αλέξανδρο;",
           [
-            "γιατί οι στρατιώτες του δεν ήθελαν να προχωρήσουν",
-            "γιατί τον νίκησαν οι Πέρσες",
-            "γιατί πέθανε ο πατέρας του"
+            "οι Πτολεμαίοι",
+            "οι Σελευκίδες",
+            "οι Αντιγονίδες"
           ],
-          "γιατί οι στρατιώτες του δεν ήθελαν να προχωρήσουν"
+          "οι Πτολεμαίοι"
         ],
         [
           "Τι μέτρησε ο Ερατοσθένης;",
@@ -5306,13 +5306,13 @@
           "Σε μια στοά στην αγορά"
         ],
         [
-          "Τι είναι η ηδονή για τον Επίκουρο;",
+          "Τι πρέπει να κάνουμε με τη μοίρα μας, σύμφωνα με τους στωικούς;",
           [
-            "Να μην πονάει το σώμα και να μην ταράζεται η ψυχή",
-            "Τα μεγάλα τραπέζια με φίλους",
-            "Η δόξα και τα χρήματα"
+            "Να την αποδεχτούμε",
+            "Να την αλλάξουμε",
+            "Να μην τη σκεφτόμαστε"
           ],
-          "Να μην πονάει το σώμα και να μην ταράζεται η ψυχή"
+          "Να την αποδεχτούμε"
         ],
         [
           "Τι εξαρτάται από εμάς, σύμφωνα με τον Επίκτητο;",
@@ -5400,13 +5400,13 @@
           "Από τη θάλασσα"
         ],
         [
-          "Γιατί οι ντόπιοι δεν βρίσκουν σπίτι να νοικιάσουν;",
+          "Τι πληρώνουν από το 2025 όσοι φτάνουν το καλοκαίρι με κρουαζιερόπλοιο;",
           [
-            "Γιατί πολλοί ιδιοκτήτες τα δίνουν στους τουρίστες",
-            "Γιατί δεν έχουν δουλειά",
-            "Γιατί το κράτος τα έκλεισε"
+            "Είκοσι ευρώ",
+            "Τίποτα",
+            "Είκοσι ευρώ για κάθε νύχτα"
           ],
-          "Γιατί πολλοί ιδιοκτήτες τα δίνουν στους τουρίστες"
+          "Είκοσι ευρώ"
         ]
       ],
       "vf": [
@@ -5471,13 +5471,13 @@
       },
       "questions": [
         [
-          "Τι σήμαινε στην αρχή η αρχαία λέξη «σχολή»;",
+          "Ποιος έγραψε τον «Οικονομικό»;",
           [
-            "ελεύθερος χρόνος",
-            "σχολείο",
-            "δουλειά"
+            "ο Ξενοφών",
+            "ο Πλάτων",
+            "ο Αριστοτέλης"
           ],
-          "ελεύθερος χρόνος"
+          "ο Ξενοφών"
         ],
         [
           "Από ποιες λέξεις είναι η «οικονομία»;",
@@ -5648,13 +5648,13 @@
           "Το 330"
         ],
         [
-          "Πώς ονόμαζαν τον εαυτό τους οι κάτοικοι της αυτοκρατορίας;",
+          "Ποιος είπε, στη στάση του 532, ότι δεν θα έφευγε;",
           [
-            "Ρωμαίους",
-            "Βυζαντινούς",
-            "Δυτικούς"
+            "Η Θεοδώρα",
+            "Ο Βελισάριος",
+            "Ο Προκόπιος"
           ],
-          "Ρωμαίους"
+          "Η Θεοδώρα"
         ],
         [
           "Τι έκανε ο Ιουστινιανός μετά τη στάση;",
@@ -5821,13 +5821,13 @@
       },
       "questions": [
         [
-          "Ποιος έφτιαξε το μεγαλύτερο κανόνι του σουλτάνου;",
+          "Τι έκλεινε το λιμάνι της Πόλης;",
           [
-            "Ένας Ούγγρος τεχνίτης",
-            "Ο αυτοκράτορας",
-            "Ένας Γενουάτης"
+            "Μια μεγάλη αλυσίδα",
+            "Ένα τείχος από ξύλο",
+            "Εβδομήντα πλοία"
           ],
-          "Ένας Ούγγρος τεχνίτης"
+          "Μια μεγάλη αλυσίδα"
         ],
         [
           "Πώς μπήκαν τα πλοία του Μωάμεθ στο λιμάνι;",
@@ -5850,7 +5850,7 @@
       ],
       "vf": [
         [
-          "Ο Ουρβανός πρώτα πρότεινε τη δουλειά του στον αυτοκράτορα.",
+          "Ο σουλτάνος ήταν μόλις είκοσι ενός χρονών.",
           "σωστό"
         ],
         [
@@ -6228,7 +6228,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las formas de ο οποίος y las preposiciones λόγω y εναντίον",
+        "label": "Tocá las formas de «el cual» y las dos preposiciones cultas, «a causa de» y «en contra de»",
         "targets": [
           "οποία",
           "οποίοι",
@@ -6292,13 +6292,13 @@
           "Ο Κοραής"
         ],
         [
-          "Τι έγινε στην Αθήνα το 1901;",
+          "Τι άλλαξε το 1982;",
           [
-            "Ταραχές για μια μετάφραση των Ευαγγελίων",
-            "Το πρώτο βιβλίο στη δημοτική",
-            "Η κατάργηση των τόνων"
+            "Έμεινε ένας μόνο τόνος",
+            "Η καθαρεύουσα έγινε υποχρεωτική",
+            "Άλλαξαν τα γράμματα του αλφαβήτου"
           ],
-          "Ταραχές για μια μετάφραση των Ευαγγελίων"
+          "Έμεινε ένας μόνο τόνος"
         ],
         [
           "Πότε έγινε η δημοτική γλώσσα της εκπαίδευσης και του κράτους;",
@@ -6395,13 +6395,13 @@
           "Ο στρατός ήταν κουρασμένος από δύο πολέμους"
         ],
         [
-          "Τι έκανε ο Βενιζέλος στη Θεσσαλονίκη το 1916;",
+          "Ποιοι κάλεσαν τον Βενιζέλο στην Αθήνα το 1909;",
           [
-            "Έφτιαξε δική του κυβέρνηση",
-            "Ίδρυσε το Κόμμα των Φιλελευθέρων",
-            "Έγινε βασιλιάς"
+            "Οι αξιωματικοί του κινήματος στο Γουδί",
+            "Οι σύμβουλοι του βασιλιά Κωνσταντίνου",
+            "Οι Βρετανοί, για να μπει στον πόλεμο"
           ],
-          "Έφτιαξε δική του κυβέρνηση"
+          "Οι αξιωματικοί του κινήματος στο Γουδί"
         ]
       ],
       "vf": [
@@ -6480,13 +6480,13 @@
           "Ότι είναι υποχρεωτική"
         ],
         [
-          "Ποια είναι, κατά τον συγγραφέα, η αιτία της αποχής;",
+          "Τι δείχνει το παράδειγμα της Αργεντινής;",
           [
-            "Η αμφιβολία",
-            "Η τεμπελιά",
-            "Το πρόστιμο"
+            "Ότι άλλο είναι να ψηφίζεις και άλλο να εμπιστεύεσαι τους πολιτικούς",
+            "Ότι το πρόστιμο κάνει τους πολίτες να εμπιστεύονται τους πολιτικούς",
+            "Ότι η υποχρεωτική ψήφος δεν φέρνει περισσότερους στην κάλπη"
           ],
-          "Η αμφιβολία"
+          "Ότι άλλο είναι να ψηφίζεις και άλλο να εμπιστεύεσαι τους πολιτικούς"
         ],
         [
           "Ποιο είναι ένα επιχείρημα κατά της υποχρεωτικής ψήφου;",
@@ -6570,13 +6570,13 @@
           "Στο τέλος του Αυγούστου του 1922"
         ],
         [
-          "Ποιο ήταν το κριτήριο της ανταλλαγής;",
+          "Ποιοι εξαιρέθηκαν από την ανταλλαγή;",
           [
-            "η θρησκεία",
-            "η γλώσσα",
-            "ο τόπος όπου γεννήθηκε κανείς"
+            "Οι Έλληνες της Κωνσταντινούπολης και οι μουσουλμάνοι της Δυτικής Θράκης",
+            "Οι χριστιανοί της Καππαδοκίας και οι μουσουλμάνοι της Κρήτης",
+            "Οι Έλληνες της Σμύρνης και οι μουσουλμάνοι της Μακεδονίας"
           ],
-          "η θρησκεία"
+          "Οι Έλληνες της Κωνσταντινούπολης και οι μουσουλμάνοι της Δυτικής Θράκης"
         ],
         [
           "Τι λέει η απογραφή του 1928;",
@@ -6752,13 +6752,13 @@
           "Πάνω από 12% του ΑΕΠ"
         ],
         [
-          "Τι ποσοστό ψήφισε «Όχι» στο δημοψήφισμα του 2015;",
+          "Πόσα λεφτά μπορούσε να βγάζει ο καθένας από την τράπεζα τις μέρες του δημοψηφίσματος;",
           [
-            "Το 61,3%",
-            "Το 27,5%",
-            "Το 50%"
+            "Εξήντα ευρώ την ημέρα",
+            "Εξήντα ευρώ την εβδομάδα",
+            "Εκατόν δέκα ευρώ την ημέρα"
           ],
-          "Το 61,3%"
+          "Εξήντα ευρώ την ημέρα"
         ],
         [
           "Πόσα δισεκατομμύρια ευρώ ήταν τα δάνεια του πρώτου μνημονίου;",
@@ -6776,7 +6776,7 @@
           "σωστό"
         ],
         [
-          "Μετά το δημοψήφισμα η κυβέρνηση δεν συμφώνησε σε νέο πρόγραμμα.",
+          "Το 2018 το χρέος ήταν μικρότερο από ό,τι το 2009.",
           "λάθος"
         ],
         [
@@ -6933,13 +6933,13 @@
       },
       "questions": [
         [
-          "Τι ζητούσαν ο στρατός και ο κόσμος στις 3 Σεπτεμβρίου 1843;",
+          "Πώς κυβερνούσε ο Όθωνας πριν από το 1843;",
           [
-            "Σύνταγμα",
-            "Νέο βασιλιά",
-            "Δημοψήφισμα"
+            "Χωρίς Βουλή, με συμβούλους από τη Βαυαρία",
+            "Με μια Γερουσία που διάλεγε ο λαός",
+            "Μαζί με τους αρχηγούς της Επανάστασης"
           ],
-          "Σύνταγμα"
+          "Χωρίς Βουλή, με συμβούλους από τη Βαυαρία"
         ],
         [
           "Τι άλλαξε στη Βουλή με το Σύνταγμα του 1864;",
@@ -7238,7 +7238,7 @@
       ],
       "vf": [
         [
-          "Οι Σπαρτιάτες απάντησαν στον Φίλιππο με μία μόνο λέξη.",
+          "Ο Πύρρος νίκησε δύο φορές τους Ρωμαίους.",
           "σωστό"
         ],
         [
@@ -7425,7 +7425,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá cada ρε, βρε, μωρέ, άντε, αμάν y μπα del texto",
+        "label": "Tocá las palabritas de confianza: las que dicen «che», «dale», «uf» y «qué va»",
         "targets": [
           "ρε",
           "βρε",
@@ -7478,13 +7478,13 @@
       },
       "questions": [
         [
-          "Τι χρησιμοποίησαν οι πραξικοπηματίες το 1967;",
+          "Ποιο ήταν το σύνθημα των φοιτητών στο Πολυτεχνείο;",
           [
-            "Ένα σχέδιο του ΝΑΤΟ για την περίπτωση πολέμου",
-            "Ένα δημοψήφισμα",
-            "Τον ραδιοφωνικό σταθμό του Πολυτεχνείου"
+            "«Ψωμί, Παιδεία, Ελευθερία»",
+            "«Ελευθερία ή θάνατος»",
+            "«Εκλογές τον Μάιο»"
           ],
-          "Ένα σχέδιο του ΝΑΤΟ για την περίπτωση πολέμου"
+          "«Ψωμί, Παιδεία, Ελευθερία»"
         ],
         [
           "Τι έγινε με τον Μίκη Θεοδωράκη;",
@@ -7809,7 +7809,7 @@
       ],
       "vf": [
         [
-          "Η Εκκλησία της Ελλάδος αφόρισε επίσημα τον Καζαντζάκη.",
+          "Ο Καζαντζάκης πήρε το Νόμπελ λίγο πριν πεθάνει.",
           "λάθος"
         ],
         [
@@ -7904,7 +7904,7 @@
           "σωστό"
         ],
         [
-          "Στο δημοψήφισμα του 2004 οι Ελληνοκύπριοι ψήφισαν «ναι».",
+          "Ο Μακάριος σκοτώθηκε στο πραξικόπημα του 1974.",
           "λάθος"
         ],
         [
@@ -7976,13 +7976,13 @@
           "Ένα εικονικό φάρμακο"
         ],
         [
-          "Γιατί, κατά την κυρία Μάρκου, δεν πρέπει να ξέρει ο γιατρός ποιος πήρε το εμβόλιο;",
+          "Τι είναι, κατά την κυρία Μάρκου, η εμπειρία ενός μόνο ανθρώπου;",
           [
-            "Γιατί βλέπει αυτό που θέλει να δει",
-            "Γιατί δεν έχει χρόνο",
-            "Γιατί το απαγορεύει ο νόμος"
+            "Αληθινή, αλλά όχι απόδειξη",
+            "Η πιο σίγουρη απόδειξη",
+            "Ένα ψέμα που λέει ο ίδιος"
           ],
-          "Γιατί βλέπει αυτό που θέλει να δει"
+          "Αληθινή, αλλά όχι απόδειξη"
         ]
       ],
       "vf": [
@@ -8000,7 +8000,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá cada λοιπόν, κοιτάξτε, δηλαδή, ακριβώς y βεβαίως de la entrevista",
+        "label": "Tocá las muletillas de la entrevista: «bueno», «mire», «o sea», «exacto» y «por supuesto»",
         "targets": [
           "λοιπόν",
           "κοιτάξτε",
@@ -8068,13 +8068,13 @@
           "Γιατί ως ξένος κινδύνευε να τον διώξουν από τη Γαλλία"
         ],
         [
-          "Σύμφωνα με το κείμενο, πότε είναι αυτόνομη μια κοινωνία;",
+          "Τι γεννήθηκε μαζί με τη δημοκρατία στην αρχαία Αθήνα, κατά τον Καστοριάδη;",
           [
-            "Όταν ξέρει ότι τους νόμους της τους έφτιαξε η ίδια",
-            "Όταν οι νόμοι της έρχονται από τον Θεό",
-            "Όταν δεν έχει καθόλου νόμους"
+            "Η φιλοσοφία",
+            "Η γραφειοκρατία",
+            "Η ετερονομία"
           ],
-          "Όταν ξέρει ότι τους νόμους της τους έφτιαξε η ίδια"
+          "Η φιλοσοφία"
         ]
       ],
       "vf": [
@@ -8435,13 +8435,13 @@
           "από την Τουρκία"
         ],
         [
-          "Ποια πρόκληση συνδέεται με τους θανάτους και τις γεννήσεις;",
+          "Τι έδωσε ο νόμος του 2010 στα παιδιά των μεταναστών;",
           [
-            "η γήρανση",
-            "η φυγή των νέων",
-            "η ιθαγένεια"
+            "Δικαίωμα στην ελληνική ιθαγένεια",
+            "Θέση στα ελληνικά σχολεία",
+            "Δουλειά στα χωράφια"
           ],
-          "η γήρανση"
+          "Δικαίωμα στην ελληνική ιθαγένεια"
         ]
       ],
       "vf": [
@@ -8503,13 +8503,13 @@
       },
       "questions": [
         [
-          "Σύμφωνα με τον Αριστοτέλη, ποιος είναι πολίτης;",
+          "Τι όριζε ο νόμος του Περικλή το 451 π.Χ.;",
           [
-            "όποιος συμμετέχει στη δικαιοσύνη και στην εξουσία",
-            "όποιος απλώς μένει σε μια πόλη",
-            "όποιος έχει πολλά χρήματα"
+            "πολίτης είναι μόνο όποιος έχει πατέρα και μητέρα Αθηναίους",
+            "πολίτης γίνεται και ο ξένος που δουλεύει στην πόλη",
+            "πολίτης είναι όποιος πολέμησε για την Αθήνα"
           ],
-          "όποιος συμμετέχει στη δικαιοσύνη και στην εξουσία"
+          "πολίτης είναι μόνο όποιος έχει πατέρα και μητέρα Αθηναίους"
         ],
         [
           "Τι έκανε ο Καρακάλλας το 212 μ.Χ.;",

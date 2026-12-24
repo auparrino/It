@@ -32,7 +32,7 @@ LECTURAS = {
             "questions": [
                 ["¿De dónde es Sócrates?", ["de Atenas", "de Creta", "de una isla"], "de Atenas"],
                 ["¿Cómo es la casa de Sócrates?", ["chica", "grande y linda", "no se dice"], "chica"],
-                ["¿Qué es la calle para Sócrates?", ["la escuela", "un libro", "una ciudad grande"], "la escuela"],
+                ["¿Qué dice Sócrates de él mismo?", ["que no es sabio", "que es buen amigo", "que es rico"], "que no es sabio"],
             ],
             "vf": [
                 ["Η Αθήνα είναι μια μεγάλη πόλη.", "σωστό"],
@@ -167,13 +167,13 @@ LECTURAS = {
             },
             "questions": [
                 ["¿Qué quiere decir «simposio»?", ["tomar juntos", "comer mucho", "leer un libro"], "tomar juntos"],
-                ["¿Cómo toma el vino un griego?", ["con agua", "sin agua", "con azúcar"], "con agua"],
+                ["¿Quién escribe un libro sobre esa noche?", ["Platón", "Sócrates", "Agatón"], "Platón"],
                 ["¿Cuál es la pregunta de la noche?", ["qué es el amor", "qué es el vino", "quién es Platón"],
                  "qué es el amor"],
             ],
             "vf": [
                 ["Ο Σωκράτης είναι στο συμπόσιο.", "σωστό"],
-                ["Ο Έλληνας πίνει το κρασί χωρίς νερό.", "λάθος"],
+                ["Ο Σωκράτης έχει ένα συμπόσιο στο σπίτι.", "λάθος"],
                 ["Ο Πλάτων τρώει ψωμί με τυρί.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá lo que se come y se toma",
@@ -245,8 +245,7 @@ LECTURAS = {
                 ["¿Dónde está el ágora antigua?", ["cerca de la Acrópolis", "cerca del puerto", "lejos de Atenas"],
                  "cerca de la Acrópolis"],
                 ["¿Qué hay al lado del ágora?", ["un templo", "una farmacia", "una estación"], "un templo"],
-                ["¿Para qué va Sócrates al ágora?", ["para preguntar", "para comprar pan", "para tomar vino"],
-                 "para preguntar"],
+                ["¿Qué se vende en los negocios del ágora?", ["pan, vino y queso", "pescado y fruta", "ropa y libros"], "pan, vino y queso"],
             ],
             "vf": [
                 ["Ο Σωκράτης πάει στην αγορά κάθε μέρα.", "σωστό"],
@@ -389,8 +388,7 @@ LECTURAS = {
             },
             "questions": [
                 ["¿De dónde es la madre de Alejandro?", ["del Epiro", "de Macedonia", "de Atenas"], "del Epiro"],
-                ["¿Quién es Tesalónica?", ["una hermana de Alejandro, de otra madre", "la madre de Alejandro", "la esposa de Aristóteles"],
-                 "una hermana de Alejandro, de otra madre"],
+                ["¿Dónde son las clases de Alejandro?", ["en un pueblo chico", "en la ciudad de su padre", "en Atenas"], "en un pueblo chico"],
                 ["¿Cuántos años tiene Alejandro cuando llega su maestro?", ["trece", "tres", "treinta"], "trece"],
             ],
             "vf": [
@@ -424,8 +422,7 @@ LECTURAS = {
                 ["¿Dónde está la casa de la familia?", ["en Naxos", "en España", "en Atenas"], "en Naxos"],
                 ["¿Qué idiomas hablan los hijos de Petros?", ["griego y castellano", "griego e inglés", "solo castellano"],
                  "griego y castellano"],
-                ["¿Por qué la persona que cuenta no está en la foto?", ["porque saca la foto con el celular", "porque está en España", "porque está debajo de la mesa"],
-                 "porque saca la foto con el celular"],
+                ["¿Qué trabajo tiene el padre?", ["es médico", "es maestro", "es pescador"], "es médico"],
             ],
             "vf": [
                 ["Ο πατέρας είναι ψηλός.", "σωστό"],
@@ -458,8 +455,7 @@ LECTURAS = {
                 ["¿Qué es caro en el ágora?", ["el pescado fresco", "las aceitunas", "el pan"], "el pescado fresco"],
                 ["¿De qué hablan los atenienses en el ágora?", ["de las leyes, la guerra y la plata", "de la familia", "del clima"],
                  "de las leyes, la guerra y la plata"],
-                ["¿Qué palabra existe primero?", ["αγορά (el lugar donde se habla)", "αγοράζω (comprar)", "πληρώνω (pagar)"],
-                 "αγορά (el lugar donde se habla)"],
+                ["¿Qué otra cosa compran los atenienses, además de pescado y pan?", ["aceitunas, aceite y verduras", "huevos, leche y carne", "ropa, zapatos y libros"], "aceitunas, aceite y verduras"],
             ],
             "vf": [
                 ["Οι ελιές είναι φτηνές.", "σωστό"],
@@ -566,8 +562,7 @@ LECTURAS = {
             },
             "questions": [
                 ["¿A qué hora se levanta Alexis?", ["a las siete y media", "a las nueve", "a las once"], "a las siete y media"],
-                ["¿Por qué trabaja a la tarde?", ["porque necesita plata", "porque le gusta el café", "porque no tiene clase"],
-                 "porque necesita plata"],
+                ["¿Qué hace en el colectivo?", ["lee", "duerme", "habla con los amigos"], "lee"],
                 ["¿Qué hace los sábados?", ["no se levanta antes de las once", "trabaja en el café", "va a la universidad"],
                  "no se levanta antes de las once"],
             ],
@@ -605,8 +600,7 @@ LECTURAS = {
                 ["¿Quién puede ser ciudadano?", ["un hombre de padre y madre atenienses", "cualquier persona que viva en Atenas", "solo un hombre rico"],
                  "un hombre de padre y madre atenienses"],
                 ["¿Qué puede hacer cualquier ciudadano en la Asamblea?", ["hablar", "pagar", "escribir la ley"], "hablar"],
-                ["Para Pericles, ¿qué es el ciudadano que se queda siempre en su casa?", ["un inútil", "un hombre tranquilo", "un buen padre"],
-                 "un inútil"],
+                ["Después de hablar, ¿qué hace la Asamblea?", ["vota", "le pregunta a Pericles", "va a la guerra"], "vota"],
             ],
             "vf": [
                 ["Ο πολίτης πρέπει να πάει στον πόλεμο.", "σωστό"],
@@ -683,10 +677,8 @@ LECTURAS = {
                 "χάσουν": "perder (θα χάσουν: van a perder)",
             },
             "questions": [
-                ["¿Qué dice el oráculo de Delfos?", ["que una muralla de madera va a salvar la ciudad", "que los persas se van a ir", "que hay que quedarse en Atenas"],
-                 "que una muralla de madera va a salvar la ciudad"],
-                ["Para Temístocles, ¿qué es la muralla de madera?", ["los barcos", "la Acrópolis", "la isla de Salamina"],
-                 "los barcos"],
+                ["¿Cómo termina la historia, en septiembre?", ["los persas pierden en el mar", "los persas no llegan a la ciudad", "los atenienses piden perdón"], "los persas pierden en el mar"],
+                ["¿Qué van a hacer los hombres de Atenas?", ["ir en barco a Salamina", "quedarse en la ciudad", "ir a Delfos"], "ir en barco a Salamina"],
                 ["¿Por qué conviene pelear en Salamina?", ["porque el mar es angosto y los muchos barcos de Jerjes no tienen lugar", "porque está lejos de Atenas", "porque ahí llueve mucho"],
                  "porque el mar es angosto y los muchos barcos de Jerjes no tienen lugar"],
             ],
@@ -725,8 +717,7 @@ LECTURAS = {
             "questions": [
                 ["¿Cómo van a ir a Naxos?", ["en barco desde El Pireo", "en avión", "en colectivo"], "en barco desde El Pireo"],
                 ["¿Cuánto tiempo se van a quedar?", ["diez días", "veinte días", "una semana"], "diez días"],
-                ["¿Por qué Yanis no necesita pasaporte?", ["porque Naxos está en Grecia", "porque lo tiene Anna", "porque viajan en barco"],
-                 "porque Naxos está en Grecia"],
+                ["¿Qué día vuelven?", ["el veinte", "el diez", "el lunes"], "el veinte"],
             ],
             "vf": [
                 ["Η Άννα έχει τα εισιτήρια.", "σωστό"],
@@ -759,7 +750,7 @@ LECTURAS = {
             "questions": [
                 ["¿Qué hicieron los atenienses cuando llegaron los persas?", ["fueron a Maratón con Milcíades", "se quedaron en la ciudad", "se fueron en barco"],
                  "fueron a Maratón con Milcíades"],
-                ["¿Qué escribió Heródoto sobre el corredor?", ["nada", "que dijo «¡Ganamos!»", "que se llamaba Spiros"], "nada"],
+                ["¿Quién es Spiros Luis?", ["el que ganó la primera maratón", "un soldado de Milcíades", "un historiador antiguo"], "el que ganó la primera maratón"],
                 ["¿Cuándo se corrió la primera maratón?", ["en 1896, en Atenas", "en el 490 a. C.", "600 años después de la batalla"],
                  "en 1896, en Atenas"],
             ],

@@ -56,9 +56,11 @@ WEEK = {
                 "tip": "*Να είσαι καλά!* sirve también para agradecer, como un «¡gracias, sos un sol!»: te ayudan, decís *Να 'σαι καλά!* (en la parte 2 vas a ver por qué se acorta).",
                 "q": [
                     q("«¡Que la pases bien!» es…", "Να περάσεις καλά!",
-                      ["Να περάσεις καλά!", "Ότι περάσεις καλά!", "Να θα περάσεις καλά!"]),
+                      ["Να περάσεις καλά!", "Ότι περάσεις καλά!", "Να θα περάσεις καλά!"],
+                      why="El deseo se dice con *Να* y el verbo, sin *ότι* ni *θα*."),
                     q("A alguien con gripe le decís *Να γίνεις καλά* con el tema del aoristo porque…", "es un cambio que pasa una vez",
-                      ["es un cambio que pasa una vez", "es algo que se repite todos los días", "es una orden"]),
+                      ["es un cambio que pasa una vez", "es algo que se repite todos los días", "es una orden"],
+                      why="Curarse pasa una vez: tema del aoristo; *να είσαι καλά* dura, y va en presente."),
                     q("«¡No nos perdamos!» es…", "Να μη χαθούμε!", ["Να μη χαθούμε!", "Να δεν χαθούμε!", "Μη θα χαθούμε!"]),
                 ],
             },
@@ -81,8 +83,10 @@ WEEK = {
                 "warn": "*Να ζήσεις* va a una persona; a los novios, *Να ζήσετε*. Y a los padres no les digas *Να ζήσετε*: la vida que se les desea es la del hijo, *Να σας ζήσει*. El castellano no tiene nada así y es fácil mezclarlos.",
                 "tip": "*εκατό* está en *hectárea* y en *hectolitro*: cien áreas, cien litros. *Να τα εκατοστήσεις* es, letra por letra, «que los hagas cien».",
                 "q": [
-                    q("En el bautismo, a los padres:", "Να σας ζήσει!", ["Να σας ζήσει!", "Να ζήσετε!", "Να ζήσεις!"]),
-                    q("A los novios:", "Να ζήσετε!", ["Να ζήσετε!", "Να σας ζήσει!", "Να τα εκατοστήσεις!"]),
+                    q("En el bautismo, a los padres:", "Να σας ζήσει!", ["Να σας ζήσει!", "Να ζήσετε!", "Να ζήσεις!"],
+                      why="El que vive es el hijo, *ζήσει*, y los padres son *σας*: «que les viva»."),
+                    q("A los novios:", "Να ζήσετε!", ["Να ζήσετε!", "Να σας ζήσει!", "Να τα εκατοστήσεις!"],
+                      why="Los que viven son ellos dos, «ustedes»: *ζήσετε*."),
                     q("*Να τα εκατοστήσεις!* se dice…", "en un cumpleaños o un santo", ["en un cumpleaños o un santo", "en un entierro", "a alguien enfermo"]),
                 ],
             },
@@ -107,7 +111,8 @@ WEEK = {
                 "tip": "Es el mismo juego del castellano: «¡si supieras!» usa el imperfecto de subjuntivo para lo que no es real; el griego usa su imperfecto, igual que en el condicional de la semana 31.",
                 "q": [
                     q("«¡Si supieras cuánto me cansé!» es…", "Να ήξερες πόσο κουράστηκα!",
-                      ["Να ήξερες πόσο κουράστηκα!", "Να ξέρεις πόσο κουράστηκα!", "Αν ξέρεις πόσο κουράστηκα!"]),
+                      ["Να ήξερες πόσο κουράστηκα!", "Να ξέρεις πόσο κουράστηκα!", "Αν ξέρεις πόσο κουράστηκα!"],
+                      why="No lo sabés: *Να* con imperfecto, *ήξερες*; *Να ξέρεις* es «sabé que»."),
                     q("«¿Qué sé yo?» es…", "Πού να ξέρω;", ["Πού να ξέρω;", "Να ξέρεις!", "Πού θα ξέρω;"]),
                 ],
             },
@@ -132,10 +137,13 @@ WEEK = {
                 "warn": "El apóstrofo va pegado al verbo, donde estaba la vocal: *να 'ρθεις*, no *να' ρθεις* ni *ναρθεις*. Y la forma corta es de la lengua hablada: en un mail formal (semana 32) escribí *να έρθετε*, entero.",
                 "tip": "El castellano rioplatense hace lo mismo y nadie lo escribe: «¿pa' qué?», «m'hijo», «'tá bien». La diferencia es que el griego sí lo escribe, con su apóstrofo, cada vez que copia cómo se habla.",
                 "q": [
-                    q("*να 'ρθεις* es…", "να έρθεις", ["να έρθεις", "να έρθει", "να ήρθες"]),
-                    q("¿Cuál está bien escrita?", "Θέλω να 'ρθεις.", ["Θέλω να 'ρθεις.", "Θέλω να' ρθεις.", "Θέλω ναρθεις."]),
+                    q("*να 'ρθεις* es…", "να έρθεις", ["να έρθεις", "να έρθει", "να ήρθες"],
+                      why="Cae la *έ-* y la persona queda: *-εις* es «vos»; *έρθει* es «él»."),
+                    q("¿Cuál está bien escrita?", "Θέλω να 'ρθεις.", ["Θέλω να 'ρθεις.", "Θέλω να' ρθεις.", "Θέλω ναρθεις."],
+                      why="El apóstrofo va donde falta la vocal, pegado al verbo: *'ρθεις*."),
                     q("¿Dónde queda bien la forma corta *να 'ρθεις*?", "en un mensaje a un amigo",
-                      ["en un mensaje a un amigo", "en un mail formal a un hotel", "en una solicitud a la universidad"]),
+                      ["en un mensaje a un amigo", "en un mail formal a un hotel", "en una solicitud a la universidad"],
+                      why="Es la lengua hablada escrita: va con amigos, no en una carta formal."),
                 ],
             },
             {
@@ -159,7 +167,8 @@ WEEK = {
                 "warn": "*σ'* es *σε* (a vos, objeto directo): *σ' αγαπώ* = *σε αγαπώ*. No es *σου*: *σου αγαπώ* está mal como «te amo» en cualquier forma. Y *σας* no se acorta: termina en consonante.",
                 "tip": "Las canciones griegas están llenas de apóstrofos: *σ' αγαπώ*, *να 'ρθεις*, *θα 'ρθω*. Si buscás la letra de una canción, ahora la vas a poder leer; nuestro tango hace lo mismo con «pa'l» y «'ta».",
                 "q": [
-                    q("*μου 'πε* es…", "μου είπε", ["μου είπε", "μου έπεσε", "μου λέει"]),
+                    q("*μου 'πε* es…", "μου είπε", ["μου είπε", "μου έπεσε", "μου λέει"],
+                      why="Falta la *εί-* de *είπε*, «dijo»; *λέει* es «dice»."),
                     q("*Σ' αγαπώ* es…", "Σε αγαπώ.", ["Σε αγαπώ.", "Σου αγαπώ.", "Σας αγαπώ."]),
                     q("*μου 'πε* suena…", "«múpe»: el acento pasa a μου",
                       ["«múpe»: el acento pasa a μου", "«mupé»: el acento queda en el verbo", "«mu ípe»: se dicen las dos vocales"]),
@@ -187,7 +196,8 @@ WEEK = {
                 "tip": "*όρεξη* es «apetito, ganas», y viene de *ορέγομαι*, «estirarse hacia algo»: la misma raíz que la *anorexia* del castellano, «sin apetito». Y al que estornuda se le dice *Γείτσες!*, de *υγεία*: «¡salud!», igual que nosotros.",
                 "q": [
                     q("El primero de mes:", "Καλό μήνα!", ["Καλό μήνα!", "Καλός μήνας!", "Καλή μήνα!"]),
-                    q("Al que empieza a comer:", "Καλή όρεξη!", ["Καλή όρεξη!", "Καλή αρχή!", "Περαστικά!"]),
+                    q("Al que empieza a comer:", "Καλή όρεξη!", ["Καλή όρεξη!", "Καλή αρχή!", "Περαστικά!"],
+                      why="*όρεξη* es el apetito; *Περαστικά* es para un enfermo."),
                 ],
             },
             {
@@ -209,7 +219,8 @@ WEEK = {
                 "warn": "*Τα Χριστούγεννα* es plural neutro, aunque el castellano diga «la Navidad»: *Καλά Χριστούγεννα!*, no *καλή Χριστούγεννα*. Y *το Πάσχα* es neutro: *Καλό Πάσχα!*",
                 "tip": "Casi todos los nombres te los da el castellano: *Πάσχα* es «Pascua»; *Ανάσταση* («resurrección») es lo que dice el nombre «Anastasia»; *Σαρακοστή* es «cuarenta» (*σαράντα*), igual que «cuaresma»; *Χριστούγεννα* es Cristo + *γέννα*, «nacimiento», como *génesis*; y *Αποκριά* es *από* + *κρέας*, «dejar la carne», lo mismo que «carnaval».",
                 "q": [
-                    q("— Χριστός ανέστη! — …", "Αληθώς ανέστη!", ["Αληθώς ανέστη!", "Χρόνια πολλά!", "Καλή όρεξη!"]),
+                    q("— Χριστός ανέστη! — …", "Αληθώς ανέστη!", ["Αληθώς ανέστη!", "Χρόνια πολλά!", "Καλή όρεξη!"],
+                      why="Es un saludo de Pascua con respuesta fija: «en verdad resucitó»."),
                     q("«¡Feliz Navidad!» es…", "Καλά Χριστούγεννα!", ["Καλά Χριστούγεννα!", "Καλή Χριστούγεννα!", "Καλός Χριστούγεννα!"]),
                 ],
             },
@@ -231,7 +242,8 @@ WEEK = {
                 "warn": "*Συγχαρητήρια* y *συλλυπητήρια* se parecen mucho: una es alegría (*χαρά*) y la otra pena (*λύπη*). Mirá la mitad de la palabra antes de decirla. Y *περαστικά* no es para un entierro: es para alguien que se va a curar.",
                 "tip": "Las dos se arman como en castellano: *συγ-χαρ-ητήρια* es «con-alegría», como «con-gratulaciones», y *συλ-λυπ-ητήρια* es «con-pena», como «con-dolencias». *περαστικά* viene de *περνάω*: «que pase».",
                 "q": [
-                    q("En un entierro:", "Συλλυπητήρια.", ["Συλλυπητήρια.", "Συγχαρητήρια!", "Περαστικά!"]),
+                    q("En un entierro:", "Συλλυπητήρια.", ["Συλλυπητήρια.", "Συγχαρητήρια!", "Περαστικά!"],
+                      why="*Συλλυπητήρια* son las condolencias; *Συγχαρητήρια* son las felicitaciones."),
                     q("A alguien con fiebre:", "Περαστικά!", ["Περαστικά!", "Συλλυπητήρια.", "Καλή αρχή!"]),
                 ],
             },
@@ -487,9 +499,7 @@ WEEK = {
                 "δεκατρία": "trece",
             },
             "questions": [
-                ["Ποιος έφτιαξε το μεγαλύτερο κανόνι του σουλτάνου;",
-                 ["Ένας Ούγγρος τεχνίτης", "Ο αυτοκράτορας", "Ένας Γενουάτης"],
-                 "Ένας Ούγγρος τεχνίτης"],
+                ["Τι έκλεινε το λιμάνι της Πόλης;", ["Μια μεγάλη αλυσίδα", "Ένα τείχος από ξύλο", "Εβδομήντα πλοία"], "Μια μεγάλη αλυσίδα"],
                 ["Πώς μπήκαν τα πλοία του Μωάμεθ στο λιμάνι;",
                  ["Πέρασαν από τη στεριά, πάνω σε ξύλα", "Έσπασαν την αλυσίδα", "Μπήκαν τη νύχτα από τη θάλασσα"],
                  "Πέρασαν από τη στεριά, πάνω σε ξύλα"],
@@ -498,7 +508,7 @@ WEEK = {
                  "Γιατί Τρίτη έπεσε η Πόλη"],
             ],
             "vf": [
-                ["Ο Ουρβανός πρώτα πρότεινε τη δουλειά του στον αυτοκράτορα.", "σωστό"],
+                ["Ο σουλτάνος ήταν μόλις είκοσι ενός χρονών.", "σωστό"],
                 ["Το σώμα του αυτοκράτορα βρέθηκε την ίδια μέρα.", "λάθος"],
                 ["Οι πολιορκημένοι είχαν κι αυτοί μικρά κανόνια.", "δεν αναφέρεται"],
             ],

@@ -49,9 +49,11 @@ WEEK = {
                     "Para decir cuánto más, la cantidad va adelante: *πολύ πιο μεγάλος* (mucho más grande), *λίγο πιο ακριβό* (un poco más caro), *δύο χρόνια πιο νέος* (dos años más joven).",
                 ],
                 "q": [
-                    q("¿Cómo se dice el «que» de «más alto que Nikos»?", "από", ["από", "τι", "και"]),
+                    q("¿Cómo se dice el «que» de «más alto que Nikos»?", "από", ["από", "τι", "και"],
+                      why="En la comparación el «que» es *από*, el mismo «de» de «más de diez»."),
                     q("Elegí.", "τον Νίκο", ["τον Νίκο", "ο Νίκος", "του Νίκου"], stem="Η Μαρία είναι πιο ψηλή από ___."),
-                    q("«Más chica» (una cocina, *η κουζίνα*) es…", "πιο μικρή", ["πιο μικρή", "πιο μικρός", "πια μικρή"]),
+                    q("«Más chica» (una cocina, *η κουζίνα*) es…", "πιο μικρή", ["πιο μικρή", "πιο μικρός", "πια μικρή"],
+                      why="*κουζίνα* es femenina: *μικρή*; y *πιο* es «más», *πια* es «ya»."),
                 ],
             },
             {
@@ -82,9 +84,12 @@ WEEK = {
                     "Fijate en la letra: es *-ότερος*, con ο. Las formas con υ (*καλύτερος, μεγαλύτερος*) son irregulares y vienen ahora.",
                 ],
                 "q": [
-                    q("¿Cuál es el comparativo en una palabra de *ακριβός*?", "ακριβότερος", ["ακριβότερος", "ακριβοτέρος", "ακρίβοτερος"]),
-                    q("*φτηνότερος* quiere decir lo mismo que…", "πιο φτηνός", ["πιο φτηνός", "ο πιο φτηνός", "πολύ φτηνός"]),
-                    q("¿Cuál está mal?", "πιο μικρότερο", ["πιο μικρότερο", "πιο μικρό", "μικρότερο"]),
+                    q("¿Cuál es el comparativo en una palabra de *ακριβός*?", "ακριβότερος", ["ακριβότερος", "πιο ακριβός", "ακριβά"],
+                      why="*-ότερος* ya dice «más»; *πιο ακριβός* son dos palabras y *ακριβά* es un adverbio."),
+                    q("*φτηνότερος* quiere decir lo mismo que…", "πιο φτηνός", ["πιο φτηνός", "ο πιο φτηνός", "πολύ φτηνός"],
+                      why="*-τερος* es *πιο* en una palabra; con *ο* adelante sería «el más barato»."),
+                    q("¿Cuál está mal?", "πιο μικρότερο", ["πιο μικρότερο", "πιο μικρό", "μικρότερο"],
+                      why="*-τερο* ya dice «más»: con *πιο* lo dirías dos veces."),
                 ],
             },
             {
@@ -111,9 +116,12 @@ WEEK = {
                     "*ο κάτοικος* corre el acento en el acusativo plural, como *ο άνθρωπος*: *τους κατοίκους, τους ανθρώπους*.",
                 ],
                 "q": [
-                    q("¿Cómo se dice «peor»?", "χειρότερος", ["χειρότερος", "κακότερος", "λιγότερος"]),
-                    q("Elegí.", "περισσότερη", ["περισσότερη", "περισσότερο", "περισσότερος"], stem="Σήμερα έχω ___ δουλειά από χθες."),
-                    q("*Είναι μεγαλύτερος από μένα* puede querer decir…", "Es mayor que yo.", ["Es mayor que yo.", "Es el más grande.", "Es tan grande como yo."]),
+                    q("¿Cómo se dice «peor»?", "χειρότερος", ["χειρότερος", "κακός", "λιγότερος"],
+                      why="*κακός* cambia entero: *χειρότερος*; *λιγότερος* es «menos»."),
+                    q("Elegí.", "περισσότερη", ["περισσότερη", "περισσότερο", "περισσότερος"], stem="Σήμερα έχω ___ δουλειά από χθες.",
+                      why="*δουλειά* es femenina, así que «más» concuerda: *περισσότερη*."),
+                    q("*Είναι μεγαλύτερος από μένα* puede querer decir…", "Es mayor que yo.", ["Es mayor que yo.", "Es el más grande.", "Es tan grande como yo."],
+                      why="*-τερος* con *από* compara a dos; «el más grande» llevaría *ο*."),
                 ],
             },
             {
@@ -141,8 +149,10 @@ WEEK = {
                 ],
                 "q": [
                     q("«El mejor» es…", "ο καλύτερος", ["ο καλύτερος", "καλύτερος", "ο πιο καλύτερος"]),
-                    q("¿Cómo se dice «la ciudad más grande»?", "η πιο μεγάλη πόλη", ["η πιο μεγάλη πόλη", "η πόλη πιο μεγάλη", "πιο η μεγάλη πόλη"]),
-                    q("Elegí.", "της Ελλάδας", ["της Ελλάδας", "η Ελλάδα", "την Ελλάδα"], stem="Η Κρήτη είναι το μεγαλύτερο νησί ___."),
+                    q("¿Cómo se dice «la ciudad más grande»?", "η πιο μεγάλη πόλη", ["η πιο μεγάλη πόλη", "η πόλη πιο μεγάλη", "πιο η μεγάλη πόλη"],
+                      why="El artículo va primero, y *πιο μεγάλη* queda entre él y *πόλη*."),
+                    q("Elegí.", "της Ελλάδας", ["της Ελλάδας", "η Ελλάδα", "την Ελλάδα"], stem="Η Κρήτη είναι το μεγαλύτερο νησί ___.",
+                      why="«De Grecia» es genitivo: *της Ελλάδας*."),
                 ],
             },
             {
@@ -171,9 +181,11 @@ WEEK = {
                     "También vas a oír *πιο πολύ* y *πιο λίγο*, que valen lo mismo que *περισσότερο* y *λιγότερο*.",
                 ],
                 "q": [
-                    q("¿Cuál es el adverbio de *ήσυχος*?", "ήσυχα", ["ήσυχα", "ήσυχο", "ησυχά"]),
-                    q("Elegí.", "καλύτερα", ["καλύτερα", "καλύτερη", "καλύτερος"], stem="Η Ελένη μιλάει ελληνικά ___ από μένα."),
-                    q("«Maneja rápido» (ella) es…", "Οδηγεί γρήγορα.", ["Οδηγεί γρήγορα.", "Οδηγεί γρήγορη.", "Οδηγεί γρήγορος."]),
+                    q("¿Cuál es el adverbio de *ήσυχος*?", "ήσυχα", ["ήσυχα", "ήσυχο", "ήσυχη"]),
+                    q("Elegí.", "καλύτερα", ["καλύτερα", "καλύτερη", "καλύτερος"], stem="Η Ελένη μιλάει ελληνικά ___ από μένα.",
+                      why="Dice cómo habla, no cómo es ella: adverbio, *καλύτερα*, que no cambia."),
+                    q("«Maneja rápido» (ella) es…", "Οδηγεί γρήγορα.", ["Οδηγεί γρήγορα.", "Οδηγεί γρήγορη.", "Οδηγεί γρήγορος."],
+                      why="Dice cómo maneja: adverbio en *-α*, *γρήγορα*, sea varón o mujer."),
                 ],
             },
             {
@@ -198,8 +210,10 @@ WEEK = {
                     "*λίγος* (poco) es regular, como *καλός*: *λίγος, λίγη, λίγο*; *λίγοι, λίγες, λίγα*. *Έχω λίγο χρόνο και λίγα λεφτά.*",
                 ],
                 "q": [
-                    q("Elegí.", "πολλή", ["πολλή", "πολύ", "πολλά"], stem="Έχω ___ δουλειά."),
-                    q("Elegí.", "πολλούς", ["πολλούς", "πολλοί", "πολύς"], stem="Η Άννα έχει ___ φίλους."),
+                    q("Elegí.", "πολλή", ["πολλή", "πολύ", "πολλά"], stem="Έχω ___ δουλειά.",
+                      why="*δουλειά* es femenina: *πολλή*; *πολύ* es del neutro o es «muy»."),
+                    q("Elegí.", "πολλούς", ["πολλούς", "πολλοί", "πολύς"], stem="Η Άννα έχει ___ φίλους.",
+                      why="Los amigos son lo que tiene: acusativo plural, *πολλούς*."),
                     q("En *Είναι πολύ ακριβό*, la palabra *πολύ* es…", "un adverbio («muy»): no cambia", ["un adverbio («muy»): no cambia", "un adjetivo femenino", "un plural"]),
                 ],
             },
@@ -224,9 +238,12 @@ WEEK = {
                     "Con *μοιάζω* vas a oír también *σε*: *μοιάζει στον πατέρα του*. Y «se parecen» es *μοιάζουν*: *Τα δύο αδέλφια μοιάζουν πολύ.*",
                 ],
                 "q": [
-                    q("Elegí.", "σαν", ["σαν", "όπως", "πώς"], stem="Τρέχει ___ άλογο."),
-                    q("Elegí.", "Όπως", ["Όπως", "Σαν", "Πώς"], stem="___ είπες, το εστιατόριο ήταν ακριβό."),
-                    q("«Se parece a su madre» es…", "Μοιάζει με τη μητέρα του.", ["Μοιάζει με τη μητέρα του.", "Μοιάζει από τη μητέρα του.", "Μοιάζει η μητέρα του."]),
+                    q("Elegí.", "σαν", ["σαν", "όπως", "πώς"], stem="Τρέχει ___ άλογο.",
+                      why="Con un sustantivo solo, «como un caballo», va *σαν*."),
+                    q("Elegí.", "Όπως", ["Όπως", "Σαν", "Πώς"], stem="___ είπες, το εστιατόριο ήταν ακριβό.",
+                      why="Con un verbo atrás, «como dijiste», va *όπως*; *σαν* va con sustantivos."),
+                    q("«Se parece a su madre» es…", "Μοιάζει με τη μητέρα του.", ["Μοιάζει με τη μητέρα του.", "Μοιάζει από τη μητέρα του.", "Μοιάζει η μητέρα του."],
+                      why="*μοιάζω* se construye con *με*: *με τη μητέρα του*."),
                 ],
             },
             {
@@ -253,8 +270,10 @@ WEEK = {
                     "*τόσο… όσο* se usa sobre todo con *δεν*: *δεν είναι τόσο δύσκολο όσο φαίνεται*, «no es tan difícil como parece».",
                 ],
                 "q": [
-                    q("Elegí.", "ο Πέτρος", ["ο Πέτρος", "τον Πέτρο", "του Πέτρου"], stem="Ο Κώστας δεν είναι τόσο ψηλός όσο ___."),
-                    q("«Tantos libros» es…", "τόσα βιβλία", ["τόσα βιβλία", "τόσο βιβλία", "τέτοια βιβλία"]),
+                    q("Elegí.", "ο Πέτρος", ["ο Πέτρος", "τον Πέτρο", "του Πέτρου"], stem="Ο Κώστας δεν είναι τόσο ψηλός όσο ___.",
+                      why="Después de *όσο* va nominativo, el que también es alto; el acusativo va con *από*."),
+                    q("«Tantos libros» es…", "τόσα βιβλία", ["τόσα βιβλία", "τόσο βιβλία", "τέτοια βιβλία"],
+                      why="*βιβλία* es neutro plural: *τόσα*; *τέτοια* es «así, de esa clase»."),
                     q("¿Cómo se dice «una casa así»?", "ένα τέτοιο σπίτι", ["ένα τέτοιο σπίτι", "ένα σπίτι τέτοιο", "ένα τόσο σπίτι"]),
                 ],
             },
@@ -304,7 +323,7 @@ WEEK = {
         ch(0, "Elegí el «que» de la comparación.", "Ο Νίκος είναι πιο ψηλός ___ τον Κώστα.", "από", ["από", "τι", "και"], "En castellano decimos «más alto que»; en griego el «que» de la comparación es *από*: «más alto a partir de Kostas»."),
         ch(0, "Elegí.", "Η Μαρία είναι πιο νέα από ___.", "τον Πέτρο", ["τον Πέτρο", "ο Πέτρος", "του Πέτρου"], "Después de *από* va el acusativo: *τον Πέτρο*, sin ς. En castellano «que Petros» no cambia, y por eso se escapa el nominativo."),
         ch(0, "Elegí la forma que concuerda.", "Αυτή η τσάντα είναι ___ από εκείνη.", "ακριβότερη", ["ακριβότερη", "ακριβότερος", "ακριβότερο"], "La forma en *-τερος* se declina como cualquier adjetivo: *η τσάντα* es femenino, *ακριβότερη*."),
-        ch(0, "¿Cuál es el comparativo de *καλός* en una palabra?", "καλός", "καλύτερος", ["καλύτερος", "καλότερος", "πιο καλύτερος"], "Es irregular, como nuestro «mejor»: *καλύτερος*, con υ. *καλότερος* no existe, y *πιο καλύτερος* es «más mejor»."),
+        ch(0, "¿Cuál es el comparativo de *καλός* en una palabra?", "καλός", "καλύτερος", ["καλύτερος", "πιο καλός", "πιο καλύτερος"], "Es irregular, como nuestro «mejor»: *καλύτερος*, con υ. *καλότερος* no existe, y *πιο καλύτερος* es «más mejor»."),
         ch(0, "Elegí.", "Σήμερα ο καιρός είναι ___ από χθες: βρέχει και κάνει κρύο.", "χειρότερος", ["χειρότερος", "καλύτερος", "λιγότερος"], "Llueve y hace frío: el tiempo está «peor», *χειρότερος*. *λιγότερος* es «menos» de cantidad."),
         ch(0, "¿Dónde va el acento? Elegí el comparativo de *φτηνός*.", "φτηνός", "φτηνότερος", ["φτηνότερος", "φτηνοτέρος", "φτήνοτερος"], "El acento va en la *ό* de *-ότερος*: *φτηνότερος*. Es la antepenúltima sílaba, lo más atrás que puede ir."),
         li(0, "χειρότερος", ["χειρότερος", "καλύτερος", "περισσότερος"], "*χειρότερος*, «peor». Empieza con χ, el sonido de nuestra j, y la ει suena «i»."),
@@ -390,7 +409,7 @@ WEEK = {
             "questions": [
                 ["¿Cómo se nombraba a la mayoría de los magistrados en Atenas?", ["Por sorteo", "Los elegían los reyes", "Los nombraba el consejo de ancianos"], "Por sorteo"],
                 ["Según el texto, ¿quiénes tenían muchas veces más poder que los reyes de Esparta?", ["Los cinco éforos", "Los ilotas", "Los soldados"], "Los cinco éforos"],
-                ["¿En qué eran más libres las mujeres de Esparta?", ["Hacían ejercicio como los varones y tenían tierra propia", "Podían hablar y votar en la asamblea", "Podían ser reinas"], "Hacían ejercicio como los varones y tenían tierra propia"],
+                ["¿Qué dice el texto sobre los ilotas de Esparta?", ["Que eran muchos más que los ciudadanos", "Que podían votar una vez por año", "Que tenían tierra propia"], "Que eran muchos más que los ciudadanos"],
             ],
             "vf": [
                 ["Η Σπάρτη είχε δύο βασιλιάδες.", "σωστό"],
@@ -432,7 +451,7 @@ WEEK = {
             "questions": [
                 ["¿Qué tiene que decidir Katerina?", ["En cuál de dos ciudades va a trabajar", "Dónde pasar las vacaciones", "Qué carrera estudiar"], "En cuál de dos ciudades va a trabajar"],
                 ["Según Dimitris, ¿qué es peor en Atenas?", ["Los alquileres y el tránsito", "La comida", "El frío del invierno"], "Los alquileres y el tránsito"],
-                ["¿Cuál es la ciudad más linda para Dimitris?", ["Patras, donde vive", "Atenas", "Salónica"], "Patras, donde vive"],
+                ["¿Qué dice Dimitris del invierno en Salónica?", ["Que es más duro que en Atenas", "Que casi no hace frío", "Que es la mejor época para ir"], "Que es más duro que en Atenas"],
             ],
             "vf": [
                 ["Η Αθήνα είναι πιο μεγάλη από τη Θεσσαλονίκη.", "σωστό"],

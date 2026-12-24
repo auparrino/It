@@ -60,9 +60,12 @@ WEEK = {
                     "Unos pocos verbos tienen una sola forma para los dos pasados: *περίμενα* (esperaba y esperé), *έκανα* (hacía e hice). Y otros tienen un solo pasado: *ήμουν* (era, estaba, fui), *είχα* (tenía, tuve), *ήξερα* (sabía, supe), *ήθελα* (quería, quise).",
                 ],
                 "q": [
-                    q("¿Cuál es «leí» (una vez, y terminé)?", "διάβασα", ["διάβασα", "διάβαζα", "διαβάζω"]),
-                    q("*Τότε πηγαίναμε στη θάλασσα κάθε μέρα* quiere decir…", "en esa época íbamos al mar todos los días", ["en esa época íbamos al mar todos los días", "ese día fuimos al mar", "vamos a ir al mar todos los días"]),
-                    q("«Estaba comiendo» es…", "έτρωγα", ["έτρωγα", "έφαγα", "ήμουν τρώω"]),
+                    q("¿Cuál es «leí» (una vez, y terminé)?", "διάβασα", ["διάβασα", "διάβαζα", "διαβάζω"],
+                      why="Una vez, y con fin: *διάβασα*, con *σ*; *διάβαζα*, con *ζ*, es «leía»."),
+                    q("*Τότε πηγαίναμε στη θάλασσα κάθε μέρα* quiere decir…", "en esa época íbamos al mar todos los días", ["en esa época íbamos al mar todos los días", "ese día fuimos al mar", "vamos a ir al mar todos los días"],
+                      why="*πηγαίναμε* sale del presente: es costumbre, «íbamos»; «fuimos» es *πήγαμε*."),
+                    q("«Estaba comiendo» es…", "έτρωγα", ["έτρωγα", "έφαγα", "ήμουν τρώω"],
+                      why="«Estaba comiendo» es una sola palabra, el imperfecto: *έτρωγα*."),
                 ],
             },
             {
@@ -87,8 +90,10 @@ WEEK = {
                 "tip": "*για δύο ώρες* y *δύο ώρες* dicen lo mismo: el *για* se puede sacar. Y «todo el día» es *όλη μέρα* u *όλη τη μέρα*.",
                 "q": [
                     q("¿Qué pasado va con *κάθε Κυριακή* (en esa época)?", "el imperfecto", ["el imperfecto", "el aoristo", "ninguno: va el presente"]),
-                    q("«Ayer dormí diez horas» es *Χθες … δέκα ώρες*.", "κοιμήθηκα", ["κοιμήθηκα", "κοιμόμουν", "κοιμάμαι"]),
-                    q("*Έβρεχε* quiere decir…", "llovía", ["llovía", "llovió", "va a llover"]),
+                    q("«Ayer dormí diez horas» es *Χθες … δέκα ώρες*.", "κοιμήθηκα", ["κοιμήθηκα", "κοιμόμουν", "κοιμάμαι"],
+                      why="Diez horas y se terminó: es un hecho entero, aoristo, aunque haya durado."),
+                    q("*Έβρεχε* quiere decir…", "llovía", ["llovía", "llovió", "va a llover"],
+                      why="*έβρεχε* sale de *βρέχω*, seguido: «llovía»; «llovió» es *έβρεξε*."),
                 ],
             },
             {
@@ -110,9 +115,12 @@ WEEK = {
                 "warn": "Cuidado con cambiar el plano sin querer: *Έβλεπα μια ταινία όταν ήρθε ο Νίκος* (la película ya estaba empezada) no es *Είδα μια ταινία όταν ήρθε ο Νίκος* (la vi después de que llegó). Es la misma diferencia que entre «veía» y «vi».",
                 "tip": "*χτυπάω* es golpear, y también lo que hacen el teléfono, el timbre y el despertador: *χτύπησε το τηλέφωνο*, sonó el teléfono. Y se golpea la puerta: *χτυπάω την πόρτα*.",
                 "q": [
-                    q("En *Κοιμόμουν όταν χτύπησε το τηλέφωνο*, ¿cuál es el fondo?", "κοιμόμουν", ["κοιμόμουν", "χτύπησε", "όταν"]),
-                    q("«Estábamos comiendo cuando llegó» es…", "Τρώγαμε όταν έφτασε.", ["Τρώγαμε όταν έφτασε.", "Φάγαμε όταν έφτανε.", "Τρώμε όταν έφτασε."]),
-                    q("*Όταν ήρθε η Άννα, φάγαμε* quiere decir…", "cuando vino Anna, comimos (después)", ["cuando vino Anna, comimos (después)", "cuando vino Anna, estábamos comiendo", "cuando venía Anna, comíamos"]),
+                    q("En *Κοιμόμουν όταν χτύπησε το τηλέφωνο*, ¿cuál es el fondo?", "κοιμόμουν", ["κοιμόμουν", "χτύπησε", "όταν"],
+                      why="El fondo es lo que venía pasando, *κοιμόμουν*; lo que corta es *χτύπησε*."),
+                    q("«Estábamos comiendo cuando llegó» es…", "Τρώγαμε όταν έφτασε.", ["Τρώγαμε όταν έφτασε.", "Φάγαμε όταν έφτανε.", "Τρώμε όταν έφτασε."],
+                      why="El fondo va en imperfecto, *τρώγαμε*, y lo que corta en aoristo, *έφτασε*."),
+                    q("*Όταν ήρθε η Άννα, φάγαμε* quiere decir…", "cuando vino Anna, comimos (después)", ["cuando vino Anna, comimos (después)", "cuando vino Anna, estábamos comiendo", "cuando venía Anna, comíamos"],
+                      why="Dos aoristos son dos hechos en fila; «estábamos comiendo» sería *τρώγαμε*."),
                 ],
             },
             {
@@ -137,7 +145,8 @@ WEEK = {
                 "q": [
                     q("¿Qué pasado va después de *ενώ* («mientras»)?", "el imperfecto", ["el imperfecto", "el aoristo", "el futuro"]),
                     q("«De repente» es…", "ξαφνικά", ["ξαφνικά", "καθώς", "λοιπόν"]),
-                    q("*Ενώ εγώ μαγείρευα, ο Νίκος διάβαζε* cuenta…", "dos cosas que pasaban a la vez", ["dos cosas que pasaban a la vez", "dos hechos, uno después del otro", "un hecho que corta a otro"]),
+                    q("*Ενώ εγώ μαγείρευα, ο Νίκος διάβαζε* cuenta…", "dos cosas que pasaban a la vez", ["dos cosas que pasaban a la vez", "dos hechos, uno después del otro", "un hecho que corta a otro"],
+                      why="Dos imperfectos con *ενώ* son dos cosas a la vez, y ninguna corta a la otra."),
                 ],
             },
             {
@@ -162,9 +171,11 @@ WEEK = {
                 "tip": "Palabras que ya tenés en castellano: *κατηγορία* es «categoría» (para Aristóteles, lo que se «afirma» de algo; antes era la acusación); *ποινή* dio «pena»; de *δίκη* (juicio) sale «sindicato»; y de la familia de *πέφτω* viene «síntoma», lo que «cae junto» con la enfermedad.",
                 "more": ["*Τι έγινε;* (de *γίνομαι*) es la forma de todos los días para «¿qué pasó?»; *Τι συνέβη;* es un poco más cuidada. Las dos valen."],
                 "q": [
-                    q("¿Cuál es el aoristo de *πέφτω* (yo)?", "έπεσα", ["έπεσα", "έπεφτα", "έπεψα"]),
-                    q("*Το πιάτο έσπασε* quiere decir…", "el plato se rompió", ["el plato se rompió", "el plato se cayó", "el plato se rompía"]),
-                    q("¿Cómo preguntás «¿qué pasó?»?", "Τι συνέβη;", ["Τι συνέβη;", "Τι συμβαίνει;", "Τι θα συμβεί;"]),
+                    q("¿Cuál es el aoristo de *πέφτω* (yo)?", "έπεσα", ["έπεσα", "έπεφτα", "πέσω"]),
+                    q("*Το πιάτο έσπασε* quiere decir…", "el plato se rompió", ["el plato se rompió", "el plato se cayó", "el plato se rompía"],
+                      why="*έσπασε* es aoristo: «se rompió», una vez; «se cayó» es *έπεσε*."),
+                    q("¿Cómo preguntás «¿qué pasó?»?", "Τι συνέβη;", ["Τι συνέβη;", "Τι συμβαίνει;", "Τι θα συμβεί;"],
+                      why="*συνέβη* es «pasó»; *συμβαίνει* es «pasa» y *θα συμβεί*, «va a pasar»."),
                 ],
             },
             {
@@ -223,7 +234,8 @@ WEEK = {
                 "q": [
                     q("«Yo tampoco» es…", "Ούτε εγώ.", ["Ούτε εγώ.", "Και εγώ.", "Όχι εγώ."]),
                     q("«Todo el mundo» es…", "όλος ο κόσμος", ["όλος ο κόσμος", "όλος κόσμος", "ο όλος κόσμος"]),
-                    q("*την ίδια μέρα* quiere decir…", "el mismo día", ["el mismo día", "otro día", "todo el día"]),
+                    q("*την ίδια μέρα* quiere decir…", "el mismo día", ["el mismo día", "otro día", "todo el día"],
+                      why="*ίδια* es «misma»: el mismo día; «otro día» es *άλλη μέρα*."),
                 ],
             },
         ],
@@ -352,9 +364,7 @@ WEEK = {
                 ["¿Quiénes eran los jueces?",
                  ["quinientos ciudadanos comunes", "tres filósofos", "los amigos de Meleto"],
                  "quinientos ciudadanos comunes"],
-                ["¿Por qué no se fue de la cárcel, según el libro de Platón?",
-                 ["porque había vivido toda su vida con las leyes de la ciudad", "porque nadie quiso ayudarlo", "porque estaba enfermo"],
-                 "porque había vivido toda su vida con las leyes de la ciudad"],
+                ["¿De qué hablaba con sus amigos en la cárcel?", ["del alma", "del juicio", "de su familia"], "del alma"],
             ],
             "vf": [
                 ["Ο Σωκράτης έμεινε στη φυλακή περίπου έναν μήνα.", "σωστό"],

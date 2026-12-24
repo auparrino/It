@@ -48,8 +48,10 @@ WEEK = {
                 "warn": "La *κ* es siempre k: no existe la c ni la q. Y la *τ* minúscula no lleva el palito hacia arriba de nuestra t.",
                 "tip": "Fijate en la rayita sobre la vocal (*ά, έ, ί, ό*): es el acento, y te dice dónde va la fuerza. Lo vemos enseguida.",
                 "q": [
-                    q("¿Cómo se lee *μετά* (después)?", "«metá»", ["«metá»", "«méta»", "«uetá»"]),
-                    q("¿Qué letra griega es nuestra k?", "κ", ["κ", "χ", "ξ"]),
+                    q("¿Cómo se lee *μετά* (después)?", "«metá»", ["«metá»", "«méta»", "«uetá»"],
+                      why="*μ* es m, aunque parezca una u, y el acento escrito marca la fuerza al final: «metá»."),
+                    q("¿Qué letra griega es nuestra k?", "κ", ["κ", "χ", "ξ"],
+                      why="La *κ* es la k; la *χ* suena j y la *ξ* suena ks."),
                 ],
             },
             {
@@ -73,9 +75,12 @@ WEEK = {
                 "warn": "El error número uno: leer *ρ* como p y *ν* como v. *νερό* es «neró». La p griega es *π*, la que conocés de matemática.",
                 "tip": "Hay tres letras que suenan «i» (*η, ι, υ*) y dos que suenan «o» (*ο, ω*). Para leer no importa cuál es; para escribir, cada palabra se aprende con la suya.",
                 "q": [
-                    q("¿Cómo se lee *νερό* (agua)?", "«neró»", ["«neró»", "«vepó»", "«nepó»"]),
-                    q("¿Cómo suena la letra *η*?", "i", ["i", "n", "h aspirada"]),
-                    q("¿Cómo suena la letra *χ*?", "j, como en «jamón»", ["j, como en «jamón»", "ks, como en «taxi»", "ch, como en «chico»"]),
+                    q("¿Cómo se lee *νερό* (agua)?", "«neró»", ["«neró»", "«vepó»", "«nepó»"],
+                      why="*ν* es n y *ρ* es r: ninguna de las dos es la letra que parece."),
+                    q("¿Cómo suena la letra *η*?", "i", ["i", "n", "h aspirada"],
+                      why="La *η* parece una n, pero es una vocal: suena «i»."),
+                    q("¿Cómo suena la letra *χ*?", "j, como en «jamón»", ["j, como en «jamón»", "ks, como en «taxi»", "ch, como en «chico»"],
+                      why="La *χ* parece una x, pero suena j; el sonido ks es el de la *ξ*."),
                 ],
             },
             {
@@ -104,8 +109,10 @@ WEEK = {
                 "more": ["Delante de los sonidos e, i, la *γ* suena como una «y»: *γεια* es «ya» (el *ει* se lee «i»; lo ves en esta misma lección)."],
                 "q": [
                     q("¿Qué sonido del castellano es la *δ*?", "la d suave de «nada»", ["la d suave de «nada»", "la d dura de «dame»", "la t de «tapa»"]),
-                    q("¿Cómo se lee *ψάρι* (pescado)?", "«psári»", ["«psári»", "«uári»", "«fári»"]),
-                    q("¿Qué palabra es *θέατρο*?", "teatro", ["teatro", "tesoro", "tetera"]),
+                    q("¿Cómo se lee *ψάρι* (pescado)?", "«psári»", ["«psári»", "«uári»", "«fári»"],
+                      why="La *ψ* es una sola letra para dos sonidos juntos, ps: *ψάρι*, «psári»."),
+                    q("¿Qué palabra es *θέατρο*?", "teatro", ["teatro", "tesoro", "tetera"],
+                      why="La *θ* es la «th» de muchas palabras que en castellano perdieron la h: *θέατρο*, teatro."),
                 ],
             },
             {
@@ -120,8 +127,10 @@ WEEK = {
                 "warn": "El acento cambia la palabra: *πότε* es «cuándo» y *ποτέ* es «nunca». Si lo olvidás al escribir, la app te lo marca como «casi».",
                 "tip": "Para leer, es un regalo: nunca vas a dudar de dónde va la fuerza de una palabra, como pasa en inglés o en italiano.",
                 "q": [
-                    q("¿Dónde va la fuerza en *παρακαλώ* (por favor)?", "en la última sílaba: «parakaló»", ["en la última sílaba: «parakaló»", "en la primera: «párakalo»", "en la anteúltima: «parakálo»"]),
-                    q("¿Cuál de estas palabras va sin acento escrito?", "και", ["και", "νερό", "ώρα"]),
+                    q("¿Dónde va la fuerza en *παρακαλώ* (por favor)?", "en la última sílaba: «parakaló»", ["en la última sílaba: «parakaló»", "en la primera: «párakalo»", "en la anteúltima: «parakálo»"],
+                      why="El acento está escrito sobre la *ώ*, la última vocal: «parakaló»."),
+                    q("¿Cuál de estas palabras va sin acento escrito?", "και", ["και", "νερό", "ώρα"],
+                      why="*και* suena «ke», una sola sílaba, y las de una sílaba no llevan acento escrito."),
                 ],
             },
             {
@@ -144,8 +153,10 @@ WEEK = {
                 "more": ["Si el acento está sobre la primera letra, o la segunda lleva dos puntitos, se leen separadas: *τσάι* «tsái» (té), *Μάιος* «máios» (mayo), *μαϊμού* «maimú» (mono)."],
                 "q": [
                     q("¿Cómo se lee *και* (y)?", "«ke»", ["«ke»", "«kai»", "«ki»"]),
-                    q("¿Cómo se lee *μουσική* (música)?", "«musikí»", ["«musikí»", "«mousikí»", "«misikí»"]),
-                    q("¿Cuál de estas NO suena «i»?", "αι", ["αι", "ει", "οι"]),
+                    q("¿Cómo se lee *μουσική* (música)?", "«musikí»", ["«musikí»", "«mousikí»", "«misikí»"],
+                      why="*ου* es un solo sonido, u, y la *η* del final suena i: «musikí»."),
+                    q("¿Cuál de estas NO suena «i»?", "αι", ["αι", "ει", "οι"],
+                      why="*αι* suena «e»; *ει* y *οι* suenan «i»."),
                 ],
             },
             {
@@ -186,7 +197,8 @@ WEEK = {
                 "tip": "*Καλημέρα* es *καλή* (buena) + *μέρα* (día), todo junto. Igual *καλησπέρα* y *καληνύχτα*: por eso empiezan los tres con *καλη-*.",
                 "more": ["En *Αντίο* aparece *ντ*: al principio de palabra suena «d», y adentro «nd» (mucha gente dice directamente «d»). Los pares de consonantes como este se ven en la semana 2."],
                 "q": [
-                    q("Entrás a una taberna a las 21 h. ¿Qué decís?", "Καλησπέρα!", ["Καλησπέρα!", "Καληνύχτα!", "Καλημέρα!"]),
+                    q("Entrás a una taberna a las 21 h. ¿Qué decís?", "Καλησπέρα!", ["Καλησπέρα!", "Καληνύχτα!", "Καλημέρα!"],
+                      why="A la noche, al llegar, se saluda con *Καλησπέρα*; *Καληνύχτα* es para despedirse."),
                     q("Saludás a una señora que no conocés. ¿Qué decís?", "Γεια σας!", ["Γεια σας!", "Γεια σου!", "Καληνύχτα!"]),
                 ],
             },
@@ -204,7 +216,8 @@ WEEK = {
                 "tip": "En *ευχαριστώ*, el par *ευ* suena «ef». Por ahora aprendé la palabra entera, «efjaristó»; la regla de *ευ* y *αυ* llega la semana que viene.",
                 "more": ["Muchos griegos dicen que no sin hablar: levantan un poco la cabeza y las cejas, a veces con un chasquido. No es que sí: es *όχι*."],
                 "q": [
-                    q("Te ofrecen más café y querés. ¿Qué decís?", "Ναι, ευχαριστώ.", ["Ναι, ευχαριστώ.", "Όχι, ευχαριστώ.", "Συγγνώμη."]),
+                    q("Te ofrecen más café y querés. ¿Qué decís?", "Ναι, ευχαριστώ.", ["Ναι, ευχαριστώ.", "Όχι, ευχαριστώ.", "Συγγνώμη."],
+                      why="*Ναι* es «sí», aunque suene a «no»; *όχι* es «no»."),
                     q("Te dicen *Ευχαριστώ!* ¿Qué contestás?", "Παρακαλώ!", ["Παρακαλώ!", "Ναι!", "Καληνύχτα!"]),
                 ],
             },
@@ -219,9 +232,12 @@ WEEK = {
                 "warn": "El *;* griego no es una pausa: es el signo de pregunta, y va solo al final (no hay «¿»). *Τι κάνεις;* ya es una pregunta completa.",
                 "tip": "La respuesta para salir del paso: *Καλά, ευχαριστώ. Εσύ;*",
                 "q": [
-                    q("¿Qué signo cierra una pregunta en griego?", ";", [";", "?", "¿"]),
-                    q("¿Qué significa *Πολύ καλά*?", "muy bien", ["muy bien", "más o menos", "buen día"]),
-                    q("Le preguntás cómo está a un señor mayor. ¿Qué decís?", "Τι κάνετε;", ["Τι κάνετε;", "Τι κάνεις;", "Γεια σου;"]),
+                    q("¿Qué signo cierra una pregunta en griego?", ";", [";", "?", "¿"],
+                      why="El punto y coma es el signo de pregunta griego, y va solo al final: ninguno abre."),
+                    q("¿Qué significa *Πολύ καλά*?", "muy bien", ["muy bien", "más o menos", "buen día"],
+                      why="*πολύ* es «muy» y *καλά*, «bien»."),
+                    q("Le preguntás cómo está a un señor mayor. ¿Qué decís?", "Τι κάνετε;", ["Τι κάνετε;", "Τι κάνεις;", "Γεια σου;"],
+                      why="A un señor mayor se lo trata de usted: *κάνετε*; *κάνεις* es para «vos»."),
                 ],
             },
         ],

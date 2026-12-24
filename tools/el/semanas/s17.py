@@ -53,9 +53,11 @@ WEEK = {
                 "warn": "*γράψε* no lleva la έ- del pasado: *έγραψε* es «escribió» y *γράψε* es «¡escribí!». En muchos verbos largos las dos formas se escriben igual: *αγόρασε* es «compró» y también «¡comprá!». Lo aclara la situación: si te están hablando a vos, es una orden.",
                 "tip": "El castellano rioplatense te ayuda: «escribí», «cortá», «probá» son una sola palabra corta, igual que *γράψε, κόψε, δοκίμασε*. Y *κόβω* viene del antiguo *κόπτω*: de ahí «síncopa» y «apócope», palabras «cortadas».",
                 "q": [
-                    q("¿Cuál es el imperativo de *διαβάζω* (vos, una vez)?", "διάβασε", ["διάβασε", "διαβάσε", "διαβάσεις"]),
+                    q("¿Cuál es el imperativo de *διαβάζω* (vos, una vez)?", "διάβασε", ["διάβασε", "διάβασα", "διαβάσεις"],
+                      why="Es el tema de *θα*, *διαβάσ-*, con *-ε* y el acento bien atrás: *διάβασε*."),
                     q("*Γράψε!* quiere decir…", "¡escribí!", ["¡escribí!", "escribió", "voy a escribir"]),
-                    q("«¡Cerrá!» es…", "κλείσε", ["κλείσε", "έκλεισε", "κλείσω"]),
+                    q("«¡Cerrá!» es…", "κλείσε", ["κλείσε", "έκλεισε", "κλείσω"],
+                      why="*κλείσε* es la orden; *έκλεισε*, con *έ-*, es «cerró»."),
                 ],
             },
             {
@@ -80,8 +82,10 @@ WEEK = {
                 "warn": "El acento cambia de lugar entre las dos formas: *διάβασε*, pero *διαβάστε*; *άνοιξε*, pero *ανοίξτε*. Y ojo con *περιμένετε*: es igual al presente («ustedes esperan»). Otra vez, lo aclara la situación.",
                 "tip": "En griego una orden a secas no suena mal educada, pero con *παρακαλώ* queda mejor: *Περιμένετε, παρακαλώ*. Muchas recetas escritas y muchos carteles usan esta forma, la de *εσείς*.",
                 "q": [
-                    q("«Abran» es…", "ανοίξτε", ["ανοίξτε", "άνοιξε", "ανοίξουν"]),
-                    q("A un señor que no conocés le decís «espere» con…", "περιμένετε", ["περιμένετε", "περίμενε", "περιμένει"]),
+                    q("«Abran» es…", "ανοίξτε", ["ανοίξτε", "άνοιξε", "ανοίξουν"],
+                      why="«Ustedes» es *-τε*: *ανοίξτε*; *άνοιξε* es para uno solo, de vos."),
+                    q("A un señor que no conocés le decís «espere» con…", "περιμένετε", ["περιμένετε", "περίμενε", "περιμένει"],
+                      why="A un desconocido se lo trata de usted, con *-τε*: *περιμένετε*."),
                     q("¿Dónde va el acento en *διαβάστε*?", "en la sílaba de antes de -τε", ["en la sílaba de antes de -τε", "en la primera sílaba", "en la última sílaba"]),
                 ],
             },
@@ -117,9 +121,12 @@ WEEK = {
                     "Otros que conviene reconocer: *ανέβα* (subí), *κατέβα* (bajá), *βρες* (encontrá), *μάθε* (aprendé), *κάνε* (hacé) y *άσε* (dejá), el corto de *άφησε*.",
                 ],
                 "q": [
-                    q("¿Cómo se dice «vení»?", "έλα", ["έλα", "πήγαινε", "πάρε"]),
-                    q("¿De qué verbo es *πες*?", "λέω (decir)", ["λέω (decir)", "πίνω (tomar)", "πάω (ir)"]),
-                    q("«Coman» (ustedes) es…", "φάτε", ["φάτε", "φάε", "φάγατε"]),
+                    q("¿Cómo se dice «vení»?", "έλα", ["έλα", "πήγαινε", "πάρε"],
+                      why="«Vení» es *έλα*; *πήγαινε* es «andá» y *πάρε*, «tomá»."),
+                    q("¿De qué verbo es *πες*?", "λέω (decir)", ["λέω (decir)", "πίνω (tomar)", "πάω (ir)"],
+                      why="*πες* es «decí», de *λέω*; de *πίνω* es *πιες* y de *πάω*, *πήγαινε*."),
+                    q("«Coman» (ustedes) es…", "φάτε", ["φάτε", "φάε", "φάγατε"],
+                      why="*φάτε* es para varios; *φάε* es para uno y *φάγατε* es «comieron»."),
                 ],
             },
             {
@@ -148,9 +155,12 @@ WEEK = {
                     "Sin apóstrofo también se entiende: *πάρε το, φέρε το*. Si escribís entero *φέρε μου το*, la norma pide un acento en *μου*: *φέρε μού το*.",
                 ],
                 "q": [
-                    q("«Decime» es…", "πες μου", ["πες μου", "μου πες", "πες εγώ"]),
-                    q("¿Cómo se escribe «leelo»?", "διάβασέ το", ["διάβασέ το", "το διάβασε", "διαβάσε το"]),
-                    q("En *φέρ' μου το*, ¿qué es *μου*?", "a quién se lo traen: «me»", ["a quién se lo traen: «me»", "la cosa que traen", "un posesivo: «mi»"]),
+                    q("«Decime» es…", "πες μου", ["πες μου", "μου πες", "πες εγώ"],
+                      why="Con la orden el pronombre va atrás, como en «decime»: *πες μου*."),
+                    q("¿Cómo se escribe «leelo»?", "διάβασέ το", ["διάβασέ το", "το διάβασε", "διαβάσε το"],
+                      why="El pronombre va atrás, y como el acento está tan lejos aparece otro: *διάβασέ το*."),
+                    q("En *φέρ' μου το*, ¿qué es *μου*?", "a quién se lo traen: «me»", ["a quién se lo traen: «me»", "la cosa que traen", "un posesivo: «mi»"],
+                      why="Hay dos pronombres: *το* es la cosa y *μου*, a quién se la traen."),
                 ],
             },
             {
@@ -180,7 +190,8 @@ WEEK = {
                 ],
                 "q": [
                     q("¿Cómo se dice «no vayas»?", "μην πας", ["μην πας", "μην πήγαινε", "δεν πήγαινε"]),
-                    q("«No lo digas» es…", "μην το πεις", ["μην το πεις", "μην πες το", "μην πεις το"]),
+                    q("«No lo digas» es…", "μην το πεις", ["μην το πεις", "μην πες το", "μην πεις το"],
+                      why="Al prohibir, el pronombre vuelve adelante y el verbo es el de *να*: *μην το πεις*."),
                     q("¿Qué forma del verbo va después de *μην*?", "la que va con *να*", ["la que va con *να*", "el imperativo", "el pasado (*έφυγες*)"]),
                 ],
             },
@@ -211,7 +222,8 @@ WEEK = {
                 ],
                 "q": [
                     q("«Leé todos los días» es *___ κάθε μέρα*.", "διάβαζε", ["διάβαζε", "διάβασε", "διαβάζεις"]),
-                    q("¿Cuál es el imperativo de presente de *μιλάω* (vos)?", "μίλα", ["μίλα", "μίλησε", "μιλάς"]),
+                    q("¿Cuál es el imperativo de presente de *μιλάω* (vos)?", "μίλα", ["μίλα", "μίλησε", "μιλάς"],
+                      why="*μίλα* es hablar siempre o seguir hablando; *μίλησε* es una sola vez."),
                     q("Para pedir algo una sola vez, ahora, va…", "γράψε", ["γράψε", "γράφε", "γράφεις"]),
                 ],
             },
@@ -243,7 +255,8 @@ WEEK = {
                 ],
                 "q": [
                     q("¿Qué significa *πρώτα*?", "primero", ["primero", "después", "al final"]),
-                    q("«Agreguen sal» (ustedes) es…", "προσθέστε αλάτι", ["προσθέστε αλάτι", "πρόσθεσε αλάτι", "προσθέτουν αλάτι"]),
+                    q("«Agreguen sal» (ustedes) es…", "προσθέστε αλάτι", ["προσθέστε αλάτι", "πρόσθεσε αλάτι", "προσθέτουν αλάτι"],
+                      why="«Ustedes» es *-τε*: *προσθέστε*; *πρόσθεσε* es para uno solo."),
                     q("*Πάω στον φούρνο* puede querer decir…", "voy a la panadería", ["voy a la panadería", "voy a la heladera", "voy al mercado"]),
                 ],
             },
@@ -387,7 +400,7 @@ WEEK = {
             },
             "questions": [
                 ["¿Cómo conocemos hoy las dos frases?", ["Porque las citan Platón y Pausanias", "Porque las piedras están en un museo", "Por una carta de Sócrates"], "Porque las citan Platón y Pausanias"],
-                ["Según Critias, en el diálogo de Platón, «Conocete a vos mismo» es…", ["el saludo del dios al que entra", "un consejo de los siete sabios", "una ley de Solón"], "el saludo del dios al que entra"],
+                ["Según los antiguos, ¿quién escribió las dos frases?", ["los siete sabios", "los sacerdotes del templo", "Platón y Pausanias"], "los siete sabios"],
                 ["¿Qué dice Sócrates en el «Fedro», en pocas palabras?", ["Que todavía no se conoce y no tiene tiempo para otras cosas", "Que ya se conoce muy bien", "Que él escribió la frase en Delfos"], "Que todavía no se conoce y no tiene tiempo para otras cosas"],
             ],
             "vf": [
@@ -434,7 +447,7 @@ WEEK = {
             "questions": [
                 ["¿Cómo va el queso feta en esta receta?", ["Entero, en un pedazo grande arriba de la ensalada", "Cortado en pedazos chicos", "Mezclado con el aceite"], "Entero, en un pedazo grande arriba de la ensalada"],
                 ["¿Qué dice la abuela que NO hay que poner?", ["Lechuga", "Cebolla", "Orégano"], "Lechuga"],
-                ["¿Por qué Sócrates y Platón nunca comieron esta ensalada?", ["Porque el tomate llegó a Grecia recién en el siglo XIX", "Porque no les gustaba el queso", "Porque en Atenas no había aceite"], "Porque el tomate llegó a Grecia recién en el siglo XIX"],
+                ["¿Qué consejo da el abuelo para el final?", ["Mojar pan en el aceite del plato", "Agregar un poco más de sal", "Dejar la feta para el otro día"], "Mojar pan en el aceite del plato"],
             ],
             "vf": [
                 ["Η γιαγιά λέει: κόψε τα λαχανικά σε μεγάλα κομμάτια.", "σωστό"],

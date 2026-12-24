@@ -103,10 +103,15 @@ def var(*answers):
     return out
 
 
-def q(prompt, answer, options, stem=None):
+def q(prompt, answer, options, stem=None, why=None):
+    """Un chequeo de la lección.  why: el porqué de ESA respuesta, en una
+    oración corta (hasta 140 letras); la app lo muestra al fallar y, sin él,
+    busca la regla o el ejemplo del bloque que más se le parece."""
     d = {"prompt": prompt, "answer": answer, "options": list(options)}
     if stem:
         d["stem"] = stem
+    if why:
+        d["why"] = why
     return d
 
 
@@ -128,7 +133,10 @@ def _acc_hueco(stem, answer, accept):
             for v in var(a + cola):
                 if v.endswith(cola) and v[:-len(cola)] not in acc:
                     acc.append(v[:-len(cola)])
-    return acc
+    # el hueco es el artículo masculino mismo: «το δρόμο», «ένα χυμό» se oyen,
+    # pero ahí se mide justo eso (y το, ένα, στο son el neutro)
+    solo = {"τον": "το", "έναν": "ένα", "στον": "στο"}.get(answer.lower())
+    return [a for a in acc if a.lower() != solo] if solo else acc
 
 
 def ch(part, prompt, stem, answer, options, note=""):

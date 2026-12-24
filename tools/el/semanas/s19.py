@@ -49,8 +49,10 @@ WEEK = {
                 "tip": "Si sabés conjugar *αγόρασα, αγόρασες, αγόρασε, αγοράσαμε*, ya sabés conjugar *σηκώθηκα, σηκώθηκες, σηκώθηκε, σηκωθήκαμε*. Lo único nuevo es el pedacito *-θηκ-*.",
                 "more": ["Vas a oír también *σηκωθήκανε*, *κοιμηθήκανε*: es la misma forma de «ellos», más coloquial."],
                 "q": [
-                    q("¿Cómo se dice «me levanté»?", "σηκώθηκα", ["σηκώθηκα", "με σηκώθηκα", "σηκώθηκαμαι"]),
-                    q("«Nos levantamos» (ayer) es…", "σηκωθήκαμε", ["σηκωθήκαμε", "σηκώθηκαμε", "σηκώθηκαν"]),
+                    q("¿Cómo se dice «me levanté»?", "σηκώθηκα", ["σηκώθηκα", "με σηκώθηκα", "σηκώθηκε"],
+                      why="El «me» ya está adentro de *-θηκα*: no se agrega nada."),
+                    q("«Nos levantamos» (ayer) es…", "σηκωθήκαμε", ["σηκωθήκαμε", "σηκώθηκα", "σηκώθηκαν"],
+                      why="«Nosotros» es *-θήκαμε*, con el acento en la antepenúltima; *-θηκαν* es «ellos»."),
                     q("¿Qué terminaciones lleva el aoristo de los verbos en -μαι?", "las del aoristo de siempre: -α, -ες, -ε", ["las del aoristo de siempre: -α, -ες, -ε", "las del presente: -μαι, -σαι, -ται", "no cambia según la persona"]),
                 ],
             },
@@ -86,8 +88,9 @@ WEEK = {
                 "tip": "Varios de estos verbos ya los tenés en castellano: *αισθάνομαι* es de la familia de «anestesia» (sin sentir) y «estética»; *εργάζομαι*, de «energía» y «ergonomía» (*το έργο*, la obra); *ονειρεύομαι*, de «onírico» (*το όνειρο*, el sueño).",
                 "more": ["En textos más cuidados vas a ver *δέχθηκα* y *σκέφθηκα*, con θ: son las mismas formas."],
                 "q": [
-                    q("¿Cuál es el aoristo de *πλένομαι*?", "πλύθηκα", ["πλύθηκα", "πλένθηκα", "πλένηκα"]),
-                    q("«Se casaron» es…", "παντρεύτηκαν", ["παντρεύτηκαν", "παντρεύτηκε", "παντρεύονται"]),
+                    q("¿Cuál es el aoristo de *πλένομαι*?", "πλύθηκα", ["πλύθηκα", "πλένεται", "πλενόμαστε"]),
+                    q("«Se casaron» es…", "παντρεύτηκαν", ["παντρεύτηκαν", "παντρεύτηκε", "παντρεύονται"],
+                      why="Se casaron ellos: *-τηκαν*; *-τηκε* es «se casó»."),
                     q("«Me acordé de la pregunta» es…", "Θυμήθηκα την ερώτηση.", ["Θυμήθηκα την ερώτηση.", "Θυμήθηκα από την ερώτηση.", "Με θυμήθηκα την ερώτηση."]),
                 ],
             },
@@ -110,8 +113,10 @@ WEEK = {
                 "warn": "En castellano «nací» es un verbo común y corriente; en griego es de los de *-θηκα*. Y el año no lleva preposición: *το 1990*, no *στο 1990*; es el mismo acusativo de *τον Ιούλιο* y *το καλοκαίρι*.",
                 "tip": "*γεννήθηκα* es de la misma raíz que «génesis», «genética» y «generación»: todo lo que tiene que ver con nacer y dar origen.",
                 "q": [
-                    q("¿Cómo preguntás «¿cuándo naciste?»?", "Πότε γεννήθηκες;", ["Πότε γεννήθηκες;", "Πότε γεννήθηκα;", "Πού γεννήθηκες;"]),
-                    q("«Nací en 1995» es…", "Γεννήθηκα το 1995.", ["Γεννήθηκα το 1995.", "Γεννήθηκα στο 1995.", "Γεννήθηκα στις 1995."]),
+                    q("¿Cómo preguntás «¿cuándo naciste?»?", "Πότε γεννήθηκες;", ["Πότε γεννήθηκες;", "Πότε γεννήθηκα;", "Πού γεννήθηκες;"],
+                      why="*-θηκες* es «vos» y *πότε*, «cuándo»; *πού* es «dónde»."),
+                    q("«Nací en 1995» es…", "Γεννήθηκα το 1995.", ["Γεννήθηκα το 1995.", "Γεννήθηκα στο 1995.", "Γεννήθηκα στις 1995."],
+                      why="El año va con *το* solo, sin *σε*: *το 1995*."),
                 ],
             },
             {
@@ -136,9 +141,11 @@ WEEK = {
                 "tip": "*γίνομαι* es el verbo de «volverse algo» y de «pasar». Para ubicarlo: es pariente lejano de «génesis», lo que llega a ser.",
                 "more": ["Vas a oír muchísimo *έκατσα* (*κάτσαμε*): es lo mismo que *κάθισα*, más coloquial. Ya conocés su imperativo: *κάτσε*."],
                 "q": [
-                    q("¿Cómo se dice «¿qué pasó?»?", "Τι έγινε;", ["Τι έγινε;", "Τι έκανε;", "Τι είναι;"]),
-                    q("«Nos hicimos amigos» es…", "Γίναμε φίλοι.", ["Γίναμε φίλοι.", "Έγιναμε φίλοι.", "Γίνομαι φίλοι."]),
-                    q("El aoristo de *κάθομαι* es…", "κάθισα", ["κάθισα", "καθήθηκα", "κάθηκα"]),
+                    q("¿Cómo se dice «¿qué pasó?»?", "Τι έγινε;", ["Τι έγινε;", "Τι έκανε;", "Τι είναι;"],
+                      why="*έγινε* es «pasó»; *έκανε* es «hizo»."),
+                    q("«Nos hicimos amigos» es…", "Γίναμε φίλοι.", ["Γίναμε φίλοι.", "Έγιναν φίλοι.", "Γίνομαι φίλοι."],
+                      why="Con tres sílabas ya no hace falta la *έ-*: *γίναμε*."),
+                    q("El aoristo de *κάθομαι* es…", "κάθισα", ["κάθισα", "κάθεται", "καθόμαστε"]),
                 ],
             },
             {
@@ -160,9 +167,11 @@ WEEK = {
                 "warn": "No confundas *βρέθηκα* con *βρήκα*. *βρήκα* es de *βρίσκω*: encontré **algo** (*βρήκα τα κλειδιά*). *βρέθηκα* es de *βρίσκομαι*: me encontré, estuve **en un lugar** (*βρέθηκα στην Αθήνα*). Lo mismo con *χάρηκα* (me alegré) y *χάρισα* (regalé, de *χαρίζω*).",
                 "tip": "Cuando te presentan a alguien, en griego se dice *Χάρηκα!* o *Χάρηκα πολύ!*: en pasado, «me alegré». Es el «encantado» de todos los días.",
                 "q": [
-                    q("Te presentan a alguien. ¿Qué decís?", "Χάρηκα!", ["Χάρηκα!", "Χάρισα!", "Φάνηκα!"]),
+                    q("Te presentan a alguien. ¿Qué decís?", "Χάρηκα!", ["Χάρηκα!", "Χάρισα!", "Φάνηκα!"],
+                      why="*Χάρηκα* es de *χαίρομαι*, alegrarse; *χάρισα* es «regalé»."),
                     q("«Estuve en Atenas» es…", "Βρέθηκα στην Αθήνα.", ["Βρέθηκα στην Αθήνα.", "Βρήκα στην Αθήνα.", "Βρίσκομαι στην Αθήνα."]),
-                    q("¿De qué verbo es *στάθηκα*?", "στέκομαι (estar de pie)", ["στέκομαι (estar de pie)", "στέλνω (mandar)", "σηκώνομαι (levantarse)"]),
+                    q("¿De qué verbo es *στάθηκα*?", "στέκομαι (estar de pie)", ["στέκομαι (estar de pie)", "στέλνω (mandar)", "σηκώνομαι (levantarse)"],
+                      why="*στάθηκα* es «me paré, me quedé de pie», de *στέκομαι*; *σηκώθηκα* es «me levanté»."),
                 ],
             },
             {
@@ -186,8 +195,10 @@ WEEK = {
                 "warn": "El acento va **en la terminación**: *να σηκωθώ*, no *να σηκώθω*. Y aunque sale del aoristo, no es pasado: con *θα* es futuro, con *να* es lo que querés, podés o tenés que hacer. Para el futuro con *θα* y después de *να* no sirve *σηκώθηκα*.",
                 "tip": "La cuenta es siempre la misma: *κοιμήθηκα* → *κοιμηθώ*, *θυμήθηκα* → *θυμηθώ*, *χρειάστηκα* → *χρειαστώ*, *ετοιμάστηκα* → *ετοιμαστώ*, *παντρεύτηκα* → *παντρευτώ*, *σκέφτηκα* → *σκεφτώ*.",
                 "q": [
-                    q("De *κοιμήθηκα* sale…", "να κοιμηθώ", ["να κοιμηθώ", "να κοιμήθω", "να κοιμήθηκα"]),
-                    q("«Te vas a acordar» es…", "θα θυμηθείς", ["θα θυμηθείς", "θα θυμηθεί", "θα θυμήθηκες"]),
+                    q("De *κοιμήθηκα* sale…", "να κοιμηθώ", ["να κοιμηθώ", "να κοιμάμαι", "να κοιμήθηκα"],
+                      why="Se saca *-ηκα* y se pone *-ώ*, con la fuerza al final: *κοιμηθώ*."),
+                    q("«Te vas a acordar» es…", "θα θυμηθείς", ["θα θυμηθείς", "θα θυμηθεί", "θα θυμήθηκες"],
+                      why="«Vos» es *-είς*: *θα θυμηθείς*; *θα θυμηθεί* es «él se va a acordar»."),
                     q("¿Dónde va el acento en estas formas?", "en la terminación: σηκωθώ", ["en la terminación: σηκωθώ", "en la antepenúltima, como en el aoristo", "no llevan acento"]),
                 ],
             },
@@ -213,9 +224,12 @@ WEEK = {
                 "tip": "Para quedar con alguien se usa *βρίσκομαι* en plural: *Πού θα βρεθούμε;* (¿dónde nos encontramos?), *Θα βρεθούμε στην πλατεία στις οκτώ.*",
                 "more": ["De *έκατσα* sale *να κάτσω*: *Θέλεις να κάτσεις;* es lo mismo que *Θέλεις να καθίσεις;*, más coloquial."],
                 "q": [
-                    q("«Quiero ser maestro» es…", "Θέλω να γίνω δάσκαλος.", ["Θέλω να γίνω δάσκαλος.", "Θέλω να έγινα δάσκαλος.", "Θέλω να γινώ δάσκαλος."]),
-                    q("De *βρέθηκα* sale…", "να βρεθώ", ["να βρεθώ", "να βρέθω", "να βρήκω"]),
-                    q("«¿Qué va a pasar?» es…", "Τι θα γίνει;", ["Τι θα γίνει;", "Τι θα έγινε;", "Τι θα κάνει;"]),
+                    q("«Quiero ser maestro» es…", "Θέλω να γίνω δάσκαλος.", ["Θέλω να γίνω δάσκαλος.", "Θέλω να έγινα δάσκαλος.", "Θέλω γίνω δάσκαλος."],
+                      why="«Quiero ser» se dice «quiero llegar a ser»: *να γίνω*; *έγινα* es «me hice»."),
+                    q("De *βρέθηκα* sale…", "να βρεθώ", ["να βρεθώ", "να βρίσκομαι", "να βρω"],
+                      why="*βρεθώ* sale de *βρέθηκα*, «encontrarme»; *βρω* es de *βρίσκω*, encontrar algo."),
+                    q("«¿Qué va a pasar?» es…", "Τι θα γίνει;", ["Τι θα γίνει;", "Τι θα έγινε;", "Τι θα κάνει;"],
+                      why="*θα* va con *γίνει*; *έγινε* es «pasó» y *θα κάνει*, «va a hacer»."),
                 ],
             },
             {
@@ -239,9 +253,12 @@ WEEK = {
                 "tip": "*ευτυχώς* y *δυστυχώς* son *ευ-* (bien) y *δυσ-* (mal) más *τύχη* (suerte): los mismos *eu-* y *dis-* de «euforia» y «disfunción». Con *ευ-* y *ο θάνατος* (la muerte, la de «tanatorio») se armó «eutanasia». Y *υπογραφή* es *υπό* (debajo: «hipo-») + *γραφή* (escritura: «grafía»): lo que se escribe abajo, la firma.",
                 "more": ["*το λεπτό* es «el minuto»: *σε δέκα λεπτά*, en diez minutos."],
                 "q": [
-                    q("¿Cómo se dice «por suerte»?", "ευτυχώς", ["ευτυχώς", "δυστυχώς", "επιτέλους"]),
-                    q("«Me encontré con María» es…", "Συνάντησα τη Μαρία.", ["Συνάντησα τη Μαρία.", "Συναντήθηκα τη Μαρία.", "Συνάντησα με η Μαρία."]),
-                    q("«El despertador no sonó» es…", "Το ξυπνητήρι δεν χτύπησε.", ["Το ξυπνητήρι δεν χτύπησε.", "Το ξυπνητήρι δεν χτυπήθηκα.", "Ο ξυπνητήρι δεν χτύπησε."]),
+                    q("¿Cómo se dice «por suerte»?", "ευτυχώς", ["ευτυχώς", "δυστυχώς", "επιτέλους"],
+                      why="*ευ-* es «bien»: *ευτυχώς*; *δυστυχώς* es «por desgracia»."),
+                    q("«Me encontré con María» es…", "Συνάντησα τη Μαρία.", ["Συνάντησα τη Μαρία.", "Συναντήθηκα τη Μαρία.", "Συνάντησα με η Μαρία."],
+                      why="*συναντάω* va directo con acusativo: *τη Μαρία*, sin *με*."),
+                    q("«El despertador no sonó» es…", "Το ξυπνητήρι δεν χτύπησε.", ["Το ξυπνητήρι δεν χτύπησε.", "Το ξυπνητήρι δεν χτυπήθηκα.", "Ο ξυπνητήρι δεν χτύπησε."],
+                      why="*χτύπησε* es «sonó», y *ξυπνητήρι* es neutro: *το*."),
                 ],
             },
         ],
@@ -287,9 +304,9 @@ WEEK = {
     "items": [
         # parte 0 — el aoristo en -θηκα y γεννήθηκα (1-16)
         ch(0, "¿Qué significa?", "Σήμερα σηκώθηκα αργά.", "Hoy me levanté tarde.", ["Hoy me levanté tarde.", "Hoy me levanto tarde.", "Hoy me voy a levantar tarde."], "*σηκώθηκα* es el aoristo de *σηκώνομαι*: el -μαι se fue y entró -θηκα. «Me levanto» es *σηκώνομαι*."),
-        ch(0, "¿Cuál es el aoristo?", "σηκώνομαι (εγώ, χθες)", "σηκώθηκα", ["σηκώθηκα", "σηκωθήκα", "σηκώθηκαμαι"], "El acento va en la antepenúltima, *σηκώθηκα*, y la terminación es la -α del aoristo: en el pasado no queda nada del -μαι."),
+        ch(0, "¿Cuál es el aoristo?", "σηκώνομαι (εγώ, χθες)", "σηκώθηκα", ["σηκώθηκα", "σηκωθώ", "σηκώνεται"], "El acento va en la antepenúltima, *σηκώθηκα*, y la terminación es la -α del aoristo: en el pasado no queda nada del -μαι."),
         ch(0, "Elegí.", "Χθες το βράδυ εμείς ___ νωρίς. (κοιμάμαι)", "κοιμηθήκαμε", ["κοιμηθήκαμε", "κοιμήθηκαμε", "κοιμήθηκαν"], "En «nosotros» hay una sílaba más y el acento se corre para quedar en la antepenúltima: *κοιμηθήκαμε*. *κοιμήθηκαν* es «ellos»."),
-        ch(0, "¿Con θ o con στ?", "χρειάζομαι → ___", "χρειάστηκα", ["χρειάστηκα", "χρειάθηκα", "χρειάζηκα"], "Los verbos en *-ζομαι* hacen el aoristo con στ: *χρειάστηκα*, como *ετοιμάστηκα* y *κουράστηκα*."),
+        ch(0, "¿Con θ o con στ?", "χρειάζομαι → ___", "χρειάστηκα", ["χρειάστηκα", "χρειάθηκα", "χρειάζεται"], "Los verbos en *-ζομαι* hacen el aoristo con στ: *χρειάστηκα*, como *ετοιμάστηκα* y *κουράστηκα*."),
         ch(0, "Elegí.", "Ο Νίκος και η Άννα ___ πέρσι. (παντρεύομαι)", "παντρεύτηκαν", ["παντρεύτηκαν", "παντρεύτηκε", "παντρευτήκαμε"], "Son dos, «ellos»: *παντρεύτηκαν*. En castellano «se casaron» lleva «se»; en griego el aoristo no lleva nada delante."),
         li(0, "θυμήθηκα", ["θυμήθηκα", "θυμήθηκε", "φοβήθηκα"], "*θυμήθηκα*: me acordé. La -α final es la de «yo»; *θυμήθηκε* es «él, ella»."),
         cz(0, AOR, "Το πρωί ___ γρήγορα και έφυγα. (ντύνομαι, εγώ)", "ντύθηκα", note="*ντύνομαι* → *ντύθηκα*: se va la ν del presente y entra -θηκα."),
@@ -305,7 +322,7 @@ WEEK = {
         # parte 1 — los irregulares (17-32)
         ch(1, "¿De qué verbo es?", "έγινα", "γίνομαι (hacerse)", ["γίνομαι (hacerse)", "γυρίζω (volver)", "γνωρίζω (conocer)"], "*γίνομαι* (hacerse; pasar) → *έγινα*: sin -θηκα, con el aumento έ- como un verbo común. *γυρίζω* hace *γύρισα* y *γνωρίζω*, *γνώρισα*."),
         ch(1, "¿Qué significa?", "Τι έγινε;", "¿Qué pasó?", ["¿Qué pasó?", "¿Qué hiciste?", "¿Qué es eso?"], "*έγινε* es la tercera persona de *έγινα*: «pasó», «ocurrió». «¿Qué hiciste?» es *Τι έκανες;*"),
-        ch(1, "Elegí.", "Μπήκα στο λεωφορείο και ___ δίπλα στο παράθυρο. (κάθομαι)", "κάθισα", ["κάθισα", "καθήθηκα", "κάθηκα"], "*κάθομαι* no lleva -θηκα: hace *κάθισα*, como un verbo común."),
+        ch(1, "Elegí.", "Μπήκα στο λεωφορείο και ___ δίπλα στο παράθυρο. (κάθομαι)", "κάθισα", ["κάθισα", "κάθεται", "καθίσω"], "*κάθομαι* no lleva -θηκα: hace *κάθισα*, como un verbo común."),
         ch(1, "Te presentan a alguien. ¿Qué decís?", "– Από εδώ ο Κώστας. – ___!", "Χάρηκα", ["Χάρηκα", "Χάρισα", "Φάνηκα"], "*Χάρηκα!* es el aoristo de *χαίρομαι*: «me alegré», el «encantado» griego. *χάρισα* es «regalé», de *χαρίζω*."),
         ch(1, "Elegí.", "Χθες το βράδυ εμείς ___ σε ένα πάρτι. (βρίσκομαι)", "βρεθήκαμε", ["βρεθήκαμε", "βρέθηκαμε", "βρέθηκαν"], "*βρίσκομαι* → *βρέθηκα*; en «nosotros» el acento se corre: *βρεθήκαμε*. *βρέθηκαν* es «ellos»."),
         ch(1, "¿Qué significa?", "Η Ελένη φάνηκε κουρασμένη.", "Eleni pareció cansada.", ["Eleni pareció cansada.", "Eleni se cansó mucho.", "Eleni se alegró mucho."], "*φάνηκε* es el aoristo de *φαίνομαι* (parecer, verse). «Se cansó» sería *κουράστηκε*, y «se alegró», *χάρηκε*."),
@@ -320,7 +337,7 @@ WEEK = {
         fx(1, "Χθες εμείς έγιναμε φίλοι.", "έγιναμε", "γίναμε", "conjugacion", "El aumento έ- solo está cuando hace falta para llevar el acento: *έγινα*, pero *γίναμε*."),
         di(1, "Τι έγινε; Γιατί δεν ήρθες;", note="*έγινε* con ι, *ήρθες* con η; y las dos preguntas terminan con «;»."),
         # parte 2 — el tema con να y θα; un día difícil (33-50)
-        ch(2, "¿Cuál es la forma para να y θα?", "σηκώθηκα → να ___", "σηκωθώ", ["σηκωθώ", "σηκώθω", "σηκωθήκω"], "Sacás *-ηκα* y ponés *-ώ*, con el acento al final: *να σηκωθώ*."),
+        ch(2, "¿Cuál es la forma para να y θα?", "σηκώθηκα → να ___", "σηκωθώ", ["σηκωθώ", "σηκώνω", "σηκώθηκε"], "Sacás *-ηκα* y ponés *-ώ*, con el acento al final: *να σηκωθώ*."),
         ch(2, "Elegí.", "Αύριο πρέπει να ___ στις έξι. (σηκώνομαι, εγώ)", "σηκωθώ", ["σηκωθώ", "σηκώθηκα", "σηκωθεί"], "Después de *να* no va el aoristo: va el tema, *σηκωθώ*. *σηκωθεί* es «él, ella»."),
         ch(2, "Elegí.", "Ο Νίκος και η Μαρία θα ___ τον Ιούνιο. (παντρεύομαι)", "παντρευτούν", ["παντρευτούν", "παντρευτεί", "παντρεύτηκαν"], "*παντρεύτηκα* → *παντρευτώ*; son dos, «ellos»: *θα παντρευτούν*. *παντρεύτηκαν* es pasado: para el futuro no sirve."),
         ch(2, "Elegí.", "Θέλεις να ___ εδώ; (κάθομαι, εσύ)", "καθίσεις", ["καθίσεις", "καθιστείς", "κάθισες"], "*κάθισα* → *να καθίσω*, como un verbo común; «vos»: *να καθίσεις*. *κάθισες* es el pasado."),
@@ -375,7 +392,7 @@ WEEK = {
                 "ίδιος": "mismo",
             },
             "questions": [
-                ["¿Qué trabajo tenía la madre de Sócrates?", ["Era partera.", "Era maestra.", "Trabajaba la piedra."], "Era partera."],
+                ["¿Qué trabajo tenía el padre de Sócrates?", ["Trabajaba la piedra.", "Era soldado.", "Era maestro."], "Trabajaba la piedra."],
                 ["Según Platón, ¿qué hizo Sócrates una mañana en Potidea?", ["Se quedó de pie un día y una noche pensando un problema.", "Escribió su primer libro.", "Se fue de la guerra y volvió a Atenas."], "Se quedó de pie un día y una noche pensando un problema."],
                 ["¿Por qué la pregunta «¿quién fue Sócrates?» sigue abierta?", ["Porque no escribió nada y sus discípulos lo muestran distinto.", "Porque sus libros se perdieron.", "Porque nadie escribió sobre él."], "Porque no escribió nada y sus discípulos lo muestran distinto."],
             ],
@@ -415,7 +432,7 @@ WEEK = {
             },
             "questions": [
                 ["¿Por qué se despertó tarde?", ["Porque el despertador no sonó.", "Porque se durmió muy tarde.", "Porque era domingo."], "Porque el despertador no sonó."],
-                ["¿Qué le faltaba la primera vez en el banco?", ["El pasaporte.", "La firma del empleado.", "La plata."], "El pasaporte."],
+                ["¿Cuánto durmió a la tarde en el sillón?", ["Dos horas.", "Cinco minutos.", "Hasta el otro día."], "Dos horas."],
                 ["¿De qué se olvidó a la tarde?", ["De la clase de griego.", "De la cita en el banco.", "De llamar a Anna."], "De la clase de griego."],
             ],
             "vf": [

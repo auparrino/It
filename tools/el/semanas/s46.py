@@ -51,8 +51,10 @@ WEEK = {
                 "warn": "*μάλιστα* no es «más»: «quiero más» es *θέλω κι άλλο* o *περισσότερο*, nunca *θέλω μάλιστα*. Y como «sí», *μάλιστα* es formal: con un amigo decís *ναι*; con la señora del banco, *μάλιστα*. Al revés, en un texto escrito y serio el «pero» de oposición es *αλλά* (o *ωστόσο*, semana 41): *μα* suena a charla.",
                 "tip": "*μάλιστα* es un superlativo del griego antiguo: *μάλα* era «mucho», *μάλλον* «más» (de ahí el *μάλλον* de hoy, «más bien, probablemente») y *μάλιστα* «muchísimo, del todo». Un «sí del todo» terminó siendo un «sí, señor».",
                 "q": [
-                    q("«¡Pero qué decís!» es…", "Μα τι λες;", ["Μα τι λες;", "Μάλιστα τι λες;", "Καν τι λες;"]),
-                    q("«Llegó, y encima temprano» es…", "Ήρθε, και μάλιστα νωρίς.", ["Ήρθε, και μάλιστα νωρίς.", "Ήρθε, και μα νωρίς.", "Ήρθε, και καν νωρίς."]),
+                    q("«¡Pero qué decís!» es…", "Μα τι λες;", ["Μα τι λες;", "Μάλιστα τι λες;", "Καν τι λες;"],
+                      why="*Μα* es el «pero» que protesta; *μάλιστα* es «encima» y *καν*, «ni siquiera»."),
+                    q("«Llegó, y encima temprano» es…", "Ήρθε, και μάλιστα νωρίς.", ["Ήρθε, και μάλιστα νωρίς.", "Ήρθε, και μα νωρίς.", "Ήρθε, και καν νωρίς."],
+                      why="*και μάλιστα* agrega algo que sorprende más: «y encima»."),
                     q("Como respuesta sola, *Μάλιστα* es…", "un «sí» respetuoso", ["un «sí» respetuoso", "un «no» cortés", "«más»"]),
                 ],
             },
@@ -76,7 +78,8 @@ WEEK = {
                 "warn": "*καν* solo no niega: «ni siquiera» se arma con *δεν … καν* o con *ούτε καν*. *Με κοίταξε καν* no dice nada. Y no confundas *τάχα* con «rápido»: hoy *τάχα* no tiene nada de velocidad, es pura desconfianza.",
                 "tip": "*τάχα* viene del griego antiguo *ταχύς*, «rápido» (el de «taquicardia» y «taquímetro»): ya en griego antiguo «rápido» había pasado a «tal vez», y de ahí, con los siglos, a «supuestamente».",
                 "q": [
-                    q("«Ni siquiera me saludó» es…", "Δεν με χαιρέτησε καν.", ["Δεν με χαιρέτησε καν.", "Με χαιρέτησε καν.", "Δεν με χαιρέτησε τάχα."]),
+                    q("«Ni siquiera me saludó» es…", "Δεν με χαιρέτησε καν.", ["Δεν με χαιρέτησε καν.", "Με χαιρέτησε καν.", "Δεν με χαιρέτησε τάχα."],
+                      why="«Ni siquiera» necesita las dos: *δεν* y *καν*, al final."),
                     q("*Είναι τάχα άρρωστος* quiere decir…", "dice que está enfermo, pero no le creo", ["dice que está enfermo, pero no le creo", "está muy enfermo", "se enfermó de golpe"]),
                 ],
             },
@@ -102,9 +105,12 @@ WEEK = {
                 "warn": "*άραγε* es para preguntarte a vos: no sirve para pedirle algo a otro con cortesía. «¿Tiene hora, por casualidad?» es *Μήπως έχετε ώρα;*, no *Άραγε έχετε ώρα;*. Y *μήπως* suele abrir la pregunta (*Μήπως ξέρετε…;*), aunque también va después del verbo: *Ξέρετε μήπως…;*",
                 "tip": "*μήπως* es *μη* + *πως*, «no sea que de algún modo»: por eso sirve para sospechar (*μήπως είναι άρρωστος;*) y para pedir sin imponer. Es el mismo *μη* de *μην το κάνεις*.",
                 "q": [
-                    q("«¿No tendrá cambio, por casualidad?» es…", "Μήπως έχετε ψιλά;", ["Μήπως έχετε ψιλά;", "Άραγε έχετε ψιλά;", "Τάχα έχετε ψιλά;"]),
-                    q("«¿Vendrá Eleni? (me pregunto)» es…", "Θα έρθει άραγε η Ελένη;", ["Θα έρθει άραγε η Ελένη;", "Θα έρθει καν η Ελένη;", "Θα έρθει μάλιστα η Ελένη;"]),
-                    q("*Όχι δα!* es…", "¡no me digas!", ["¡no me digas!", "no, todavía no", "no, gracias"]),
+                    q("«¿No tendrá cambio, por casualidad?» es…", "Μήπως έχετε ψιλά;", ["Μήπως έχετε ψιλά;", "Άραγε έχετε ψιλά;", "Τάχα έχετε ψιλά;"],
+                      why="*Μήπως* pregunta con cuidado; *Άραγε* es preguntarse a uno mismo."),
+                    q("«¿Vendrá Eleni? (me pregunto)» es…", "Θα έρθει άραγε η Ελένη;", ["Θα έρθει άραγε η Ελένη;", "Θα έρθει καν η Ελένη;", "Θα έρθει μάλιστα η Ελένη;"],
+                      why="*άραγε* es «me pregunto»; *καν* va con negación."),
+                    q("*Όχι δα!* es…", "¡no me digas!", ["¡no me digas!", "no, todavía no", "no, gracias"],
+                      why="*δα* le da fuerza al «no»: es «¡eso sí que no!», «¡no me digas!»."),
                 ],
             },
             {
@@ -126,7 +132,8 @@ WEEK = {
                 "tip": "Las tres son la misma palabra: *μωρέ* viene del griego antiguo *μωρός*, «tonto», y se fue gastando en *βρε* y *ρε*. De *μωρός* sale el título del *Elogio de la locura* de Erasmo, *Μωρίας Εγκώμιον*. Llamar a un amigo «tonto» con cariño: lo mismo que hace el castellano con «boludo».",
                 "q": [
                     q("¿A quién le podés decir *ρε* sin problema?", "a un amigo de tu edad", ["a un amigo de tu edad", "a una señora que no conocés", "a tu jefe en una reunión"]),
-                    q("«Dejá, che, no importa» es…", "Άσε, μωρέ, δεν πειράζει.", ["Άσε, μωρέ, δεν πειράζει.", "Άσε, μάλιστα, δεν πειράζει.", "Άσε, καν, δεν πειράζει."]),
+                    q("«Dejá, che, no importa» es…", "Άσε, μωρέ, δεν πειράζει.", ["Άσε, μωρέ, δεν πειράζει.", "Άσε, μάλιστα, δεν πειράζει.", "Άσε, καν, δεν πειράζει."],
+                      why="*μωρέ* es el «che» de confianza; *μάλιστα* es «encima» y *καν*, «ni siquiera»."),
                 ],
             },
             {
@@ -149,8 +156,10 @@ WEEK = {
                 "warn": "*σιγά μην* no tiene nada de «despacio»: es un no irónico y fuerte. Y no lleva *να*: *Σιγά μην έρθει*, no *Σιγά μην να έρθει*. Tampoco confundas *μπα* con el «bah» castellano, que desprecia: *μπα* es simplemente «no creo».",
                 "tip": "*άντε* y *αμάν* vienen del turco (*haydi*, *aman*), como muchas palabras de la charla griega: cuatro siglos de convivencia. *αμάν* lo vas a oír también en las canciones: el *αμανές* es un canto lento de lamento, que repite «αμάν, αμάν».",
                 "q": [
-                    q("«¡Ni ahí que viene!» es…", "Σιγά μην έρθει!", ["Σιγά μην έρθει!", "Σιγά μην να έρθει!", "Άντε μην έρθει!"]),
-                    q("— Θα βρέξει; — ___, δεν νομίζω.", "Μπα", ["Μπα", "Άντε", "Αμάν"]),
+                    q("«¡Ni ahí que viene!» es…", "Σιγά μην έρθει!", ["Σιγά μην έρθει!", "Σιγά μην να έρθει!", "Άντε μην έρθει!"],
+                      why="*Σιγά μην* va directo con el verbo, sin *να*: *έρθει*."),
+                    q("— Θα βρέξει; — ___, δεν νομίζω.", "Μπα", ["Μπα", "Άντε", "Αμάν"],
+                      why="*Μπα* es «qué va»; *Άντε* apura y *Αμάν* se queja."),
                 ],
             },
             {
@@ -175,7 +184,8 @@ WEEK = {
                 "warn": "*δε μου λες* no es «no me decís»: es una pregunta que abre otra, «decime una cosa». Y *τέλος πάντων* no es «al final de todo» (eso es *στο τέλος*): es «en fin», para cortar. Ojo también con *που λες* y *πού*: el *που* de *που λες* va sin acento, el *πού* que pregunta «dónde» lo lleva.",
                 "tip": "*πάντων* es un genitivo antiguo de *πας*, «todo»: *τέλος πάντων* es «el fin de todas las cosas». Es el mismo «pan-» de «panorama» y «pandemia» (todo el pueblo), y el *τέλος* de «teleología».",
                 "q": [
-                    q("«En fin, cambiemos de tema» es…", "Τέλος πάντων, ας αλλάξουμε θέμα.", ["Τέλος πάντων, ας αλλάξουμε θέμα.", "Στο τέλος, ας αλλάξουμε θέμα.", "Που λες, ας αλλάξουμε θέμα."]),
+                    q("«En fin, cambiemos de tema» es…", "Τέλος πάντων, ας αλλάξουμε θέμα.", ["Τέλος πάντων, ας αλλάξουμε θέμα.", "Στο τέλος, ας αλλάξουμε θέμα.", "Που λες, ας αλλάξουμε θέμα."],
+                      why="*Τέλος πάντων* cierra un tema; *Στο τέλος* es «al final» de algo."),
                     q("*Δε μου λες, πού μένεις;* quiere decir…", "Decime una cosa, ¿dónde vivís?", ["Decime una cosa, ¿dónde vivís?", "No me decís dónde vivís.", "Resulta que vivís acá."]),
                 ],
             },
@@ -199,8 +209,10 @@ WEEK = {
                 "warn": "En la ironía griega no hay palabra que te avise: el tono hace todo, y *Ναι, καλά* casi nunca es «sí, bien». Y *πειράζω* es «molestar» o «cargar» a alguien; *με πειράζει* es «me molesta» y *δεν πειράζει*, que ya conocés, «no importa».",
                 "tip": "*η ειρωνεία* es la «ironía» del castellano: en griego antiguo era el «hacerse el que no sabe» de Sócrates, que preguntaba como un ignorante para dejar en evidencia al que creía saber. Y *ο τόνος* es el «tono» de la voz y también el acento escrito: el mismo de «tónico» y «barítono».",
                 "q": [
-                    q("*Ναι, καλά!* casi siempre quiere decir…", "sí, claro… no te creo", ["sí, claro… no te creo", "sí, está muy bien", "sí, despacio"]),
-                    q("«¡Te estoy cargando!» es…", "Σε πειράζω!", ["Σε πειράζω!", "Με πειράζει!", "Δεν πειράζει!"]),
+                    q("*Ναι, καλά!* casi siempre quiere decir…", "sí, claro… no te creo", ["sí, claro… no te creo", "sí, está muy bien", "sí, despacio"],
+                      why="*καλά* dicho así es irónico: «sí, claro», y no te cree."),
+                    q("«¡Te estoy cargando!» es…", "Σε πειράζω!", ["Σε πειράζω!", "Με πειράζει!", "Δεν πειράζει!"],
+                      why="*Σε πειράζω* es «te cargo»; *δεν πειράζει* es «no importa»."),
                 ],
             },
         ],
@@ -488,7 +500,7 @@ WEEK = {
                 ["Οι δύο φίλοι σκέφτονται να επισκεφτούν τον Μανώλη το απόγευμα.", "σωστό"],
                 ["Ο Μανώλης έχει τρία παιδιά.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá cada ρε, βρε, μωρέ, άντε, αμάν y μπα del texto",
+            "hunt": {"label": "Tocá las palabritas de confianza: las que dicen «che», «dale», «uf» y «qué va»",
                      "targets": ["ρε", "βρε", "μωρέ", "άντε", "αμάν", "μπα"]},
         },
     ],

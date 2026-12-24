@@ -57,7 +57,8 @@ WEEK = {
                 "tip": "*η έκθεση* viene de *εκ* + *θέτω* (poner): «poner afuera», exponer. Es el mismo *θέτω* de «tesis», «síntesis» y «paréntesis». Y *το δοκίμιο* viene de *δοκιμάζω* (probar): igual que el francés *essai* y nuestro «ensayo», un ensayo es un intento.",
                 "q": [
                     q("Un argumento nuevo, ¿va en el *επίλογος*?", "No: el επίλογος resume y concluye, sin nada nuevo.", ["No: el επίλογος resume y concluye, sin nada nuevo.", "Sí: el επίλογος es para los argumentos más fuertes.", "Sí, pero entre paréntesis."]),
-                    q("*Η θεματική περίοδος* es…", "la oración que da la idea del párrafo", ["la oración que da la idea del párrafo", "el tema de todo el ensayo", "el último párrafo"]),
+                    q("*Η θεματική περίοδος* es…", "la oración que da la idea del párrafo", ["la oración que da la idea del párrafo", "el tema de todo el ensayo", "el último párrafo"],
+                      why="Es la primera oración del párrafo: dice de qué va a hablar."),
                     q("*Το δοκίμιο* es…", "el ensayo literario, más libre", ["el ensayo literario, más libre", "el borrador", "la carta formal"]),
                 ],
             },
@@ -83,8 +84,10 @@ WEEK = {
                 "warn": "*εν κατακλείδι* y *συμπερασματικά* van **al final**, nunca para abrir un texto: el que empieza con ellos dice que ya terminó. Y el «finalmente» castellano no es *τελικά* (al final, resultó que), sino *τέλος* en una lista o *εν κατακλείδι* para cerrar. *εν ολίγοις* es una fórmula culta fija, como *εν τω μεταξύ* (semana 40): no la cambies a *σε λίγους*.",
                 "tip": "*κατακλείδι* tiene adentro *το κλειδί*, la llave: *εν κατακλείδι* es «cerrando con llave». Y *ολίγοι* es «pocos»: la misma raíz de *η ολιγαρχία* (el gobierno de pocos) y del «oligopolio».",
                 "q": [
-                    q("¿Cuál abre el primer argumento?", "Καταρχάς", ["Καταρχάς", "Εν κατακλείδι", "Συμπερασματικά"]),
-                    q("*Ενδεικτικά* es…", "a modo de ejemplo", ["a modo de ejemplo", "sin duda", "en conclusión"]),
+                    q("¿Cuál abre el primer argumento?", "Καταρχάς", ["Καταρχάς", "Εν κατακλείδι", "Συμπερασματικά"],
+                      why="*Καταρχάς* lleva adentro *αρχή*, comienzo; las otras dos cierran."),
+                    q("*Ενδεικτικά* es…", "a modo de ejemplo", ["a modo de ejemplo", "sin duda", "en conclusión"],
+                      why="*δείχνω* es mostrar: *ενδεικτικά* da una muestra, unos ejemplos."),
                     q("*Η συνοχή* de un texto es…", "que las frases están bien enlazadas", ["que las frases están bien enlazadas", "que no tiene errores de ortografía", "que es corto"]),
                 ],
             },
@@ -107,7 +110,8 @@ WEEK = {
                 "tip": "*η επιστολή* viene de *επιστέλλω*, «enviar»: es nuestra «epístola». Y el mismo *στέλνω* está en *ο απόστολος*, el «apóstol»: el enviado.",
                 "q": [
                     q("Una carta a un diario empieza…", "Κύριε Διευθυντά,", ["Κύριε Διευθυντά,", "Αγαπητέ μου φίλε,", "Εν κατακλείδι,"]),
-                    q("En una reseña, el final de la novela…", "no se cuenta", ["no se cuenta", "va en el prólogo", "va entre comillas"]),
+                    q("En una reseña, el final de la novela…", "no se cuenta", ["no se cuenta", "va en el prólogo", "va entre comillas"],
+                      why="La reseña cuenta de qué va y qué vale; el final lo descubre el lector."),
                 ],
             },
             {
@@ -130,8 +134,10 @@ WEEK = {
                 "warn": "El hispanohablante pone el aumento adelante, como en *έγραψα*: *έπαραθεσα*, *έαναπτυξα*. No: en los compuestos va adentro, **pegado al verbo**: *παρέθεσα, ανέπτυξα*. Y *συμμετέχω* no hace *συμμέτεχα*: el pasado es *συμμετείχα*, como *είχα*.",
                 "tip": "*το τεκμήριο* (la prueba) viene de la retórica: para Aristóteles, el *τεκμήριον* es la señal que prueba sin dejar dudas, más fuerte que un simple indicio. Y *παραθέτω* es «poner al lado» (*παρά* + *θέτω*): una cita es la palabra de otro puesta al lado de la tuya.",
                 "q": [
-                    q("El aoristo de *αναπτύσσω* es…", "ανέπτυξα", ["ανέπτυξα", "έαναπτυξα", "αναπτύχα"]),
-                    q("«Participé en un congreso» es…", "Συμμετείχα σε ένα συνέδριο.", ["Συμμετείχα σε ένα συνέδριο.", "Συμμέτεχα σε ένα συνέδριο.", "Έσυμμετεχα σε ένα συνέδριο."]),
+                    q("El aoristo de *αναπτύσσω* es…", "ανέπτυξα", ["ανέπτυξα", "αναπτύξω", "ανάπτυξη"],
+                      why="El aumento va adentro, *αν-έ-πτυξα*, y *-σσω* da *-ξα*."),
+                    q("«Participé en un congreso» es…", "Συμμετείχα σε ένα συνέδριο.", ["Συμμετείχα σε ένα συνέδριο.", "Συμμετέχω σε ένα συνέδριο.", "Συμμετείχε σε ένα συνέδριο."],
+                      why="*συμμετέχω* es *συν* más *έχω*, y su pasado es *είχα*: *συμμετείχα*."),
                     q("*Αιτιολογώ* es…", "justificar, dar el porqué", ["justificar, dar el porqué", "citar", "corregir"]),
                 ],
             },
@@ -156,8 +162,10 @@ WEEK = {
                 "warn": "En castellano el adjetivo va después: «la democracia directa». En griego va **antes**, entre el artículo y el sustantivo: *η άμεση δημοκρατία*, no *η δημοκρατία άμεση*. Y *άμεσα*, el adverbio, muchas veces es «enseguida»: *Απαντήστε άμεσα* (contesten enseguida).",
                 "tip": "*ο δημαγωγός* (δήμος + άγω, conducir) al principio no era un insulto: era el que guiaba al pueblo, como Pericles. Se volvió insulto con los que vinieron después. Y la *ψήφος* era una piedrita: los atenienses votaban con piedras, y de ahí también *ψηφίζω*.",
                 "q": [
-                    q("«La democracia directa» es…", "η άμεση δημοκρατία", ["η άμεση δημοκρατία", "η δημοκρατία άμεση", "η έμμεση δημοκρατία"]),
-                    q("*Η λογοδοσία* es…", "la rendición de cuentas", ["la rendición de cuentas", "la abstención", "la corrupción"]),
+                    q("«La democracia directa» es…", "η άμεση δημοκρατία", ["η άμεση δημοκρατία", "η δημοκρατία άμεση", "η έμμεση δημοκρατία"],
+                      why="El adjetivo va adelante, y *άμεση* es «directa»; *έμμεση*, «indirecta»."),
+                    q("*Η λογοδοσία* es…", "la rendición de cuentas", ["la rendición de cuentas", "la abstención", "la corrupción"],
+                      why="*λόγος* es «cuenta» y *δίνω*, dar: dar cuentas."),
                     q("*Η ισηγορία* es…", "el derecho igual de todos a hablar en la asamblea", ["el derecho igual de todos a hablar en la asamblea", "la igualdad ante los impuestos", "el voto secreto"]),
                 ],
             },
@@ -185,7 +193,8 @@ WEEK = {
                 "q": [
                     q("En griego, «;» es…", "el signo de pregunta", ["el signo de pregunta", "el punto y coma", "los dos puntos"]),
                     q("Nuestro punto y coma, en griego, es…", "la άνω τελεία (·)", ["la άνω τελεία (·)", "el ερωτηματικό (;)", "la παρένθεση"]),
-                    q("¿Cómo se escribe la pregunta?", "Ποιος ψήφισε;", ["Ποιος ψήφισε;", "¿Ποιος ψήφισε;", "Ποιος ψήφισε?"]),
+                    q("¿Cómo se escribe la pregunta?", "Ποιος ψήφισε;", ["Ποιος ψήφισε;", "¿Ποιος ψήφισε;", "Ποιος ψήφισε?"],
+                      why="Un solo signo, al final, y es el *;*."),
                 ],
             },
             {
@@ -209,9 +218,12 @@ WEEK = {
                 "warn": "El error típico es mezclar: *διορθώνη* (con la η del sustantivo) o *η διόρθωσει* (con la ει del verbo). Preguntate qué palabra es: si le podés poner *αυτός* delante, es verbo y va -ει; si le ponés *η*, es sustantivo y va -η. Y *το προσχέδιο* no lleva ω: la ω final es de verbo.",
                 "tip": "*η ορθογραφία* es *ορθός* (recto, correcto) + *γράφω*: «escribir derecho», nuestra «ortografía». El mismo *ορθός* está en «ortodoxo» (la opinión recta) y en «ortopedia» (enderezar al chico, *παις*).",
                 "q": [
-                    q("«Él corrige» es…", "διορθώνει", ["διορθώνει", "διορθώνη", "διορθώνι"]),
-                    q("«La corrección» es…", "η διόρθωση", ["η διόρθωση", "η διόρθωσει", "η διόρθωσι"]),
-                    q("«El borrador» es…", "το προσχέδιο", ["το προσχέδιο", "το προσχέδιω", "το προσχέδειο"]),
+                    q("«Él corrige» es…", "διορθώνει", ["διορθώνει", "διορθώνη", "διορθώνι"],
+                      why="La terminación de «él» es siempre *-ει*."),
+                    q("«La corrección» es…", "η διόρθωση", ["η διόρθωση", "η διόρθωσει", "η διόρθωσι"],
+                      why="Los sustantivos femeninos en *-ση* se escriben con *η*."),
+                    q("«El borrador» es…", "το προσχέδιο", ["το προσχέδιο", "το προσχέδιω", "το προσχέδειο"],
+                      why="Es neutro en *-ιο*, con *ο* final y con *έ*, como *σχέδιο*."),
                 ],
             },
             {
@@ -235,9 +247,11 @@ WEEK = {
                 "warn": "El castellano te tira para la simple: *συμετοχή*, *πρόγραμα*, *κόμα*. En griego son **συμμετοχή, πρόγραμμα, κόμμα**. Y no generalices la doble: *το θέμα, το σύστημα, το πρόβλημα* tienen una sola μ. Con -είο / -ιο, mirá el acento: *σχολείο* (acento en la «i») con ει; *προσχέδιο* (acento antes) con ι.",
                 "tip": "*η συλλαβή* (συν + λαμβάνω, «tomar juntas» las letras) es nuestra «sílaba»: el latín la tomó con dos l y el castellano se quedó con una. Lo mismo *το πρόγραμμα* (lo escrito antes, *προ* + *γράφω*): el castellano simplificó, el griego no.",
                 "q": [
-                    q("«La participación» es…", "η συμμετοχή", ["η συμμετοχή", "η συμετοχή", "η σημμετοχή"]),
+                    q("«La participación» es…", "η συμμετοχή", ["η συμμετοχή", "η συμετοχή", "η σημμετοχή"],
+                      why="Una *μ* es del *συμ-* y la otra, de *μετοχή*: van las dos."),
                     q("«El programa» es…", "το πρόγραμμα", ["το πρόγραμμα", "το πρόγραμα", "το πρόγραμμο"]),
-                    q("«La escuela» es…", "το σχολείο", ["το σχολείο", "το σχολίο", "το σχόλειο"]),
+                    q("«La escuela» es…", "το σχολείο", ["το σχολείο", "το σχολίο", "το σχόλειο"],
+                      why="El lugar donde se hace algo termina en *-είο*, con *ει* y acento."),
                 ],
             },
         ],

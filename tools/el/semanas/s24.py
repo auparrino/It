@@ -50,9 +50,10 @@ WEEK = {
                     "En los diarios y en los textos formales vas a leer *ο οποίος, η οποία, το οποίο* («el cual, la cual, lo cual»), que se declina como un adjetivo: *ο άνθρωπος ο οποίος μένει εδώ*. Por ahora alcanza con reconocerlo: al hablar, *που*.",
                 ],
                 "q": [
-                    q("«El libro que leo» es *το βιβλίο … διαβάζω*.", "που", ["που", "ότι", "να"]),
+                    q("«El libro que leo» es *το βιβλίο … διαβάζω*.", "που", ["που", "ότι", "να"],
+                      why="Describe al libro: *που*; *ότι* va después de decir, saber o creer."),
                     q("¿Cuál pregunta «¿dónde?»?", "πού, con acento", ["πού, con acento", "που, sin acento", "las dos"]),
-                    q("«Las amigas que viven acá»: ¿cómo cambia *που* en plural?", "no cambia", ["no cambia", "pasa a *πους*", "pasa a *ποιες*"]),
+                    q("«Las amigas que viven acá»: ¿cómo cambia *που* en plural?", "no cambia", ["no cambia", "pasa a *πού*, con acento", "pasa a *ποιες*"]),
                 ],
             },
             {
@@ -74,9 +75,12 @@ WEEK = {
                 "warn": "No traduzcas «con la que» palabra por palabra: *η φίλη με που μένω* no existe. La preposición no puede ir delante de *που*: va al final, con su pronombre (*μαζί της*). Y el pronombre copia al sustantivo: *ο φίλος… του*, *η φίλη… της*, *οι φίλοι… τους*.",
                 "tip": "Es lo que hacemos al hablar rápido en el Río de la Plata: «el pibe que le presté la bici», «la chica que salgo con ella». En castellano está mal visto; en griego es la manera normal de decirlo.",
                 "q": [
-                    q("«La amiga con la que vivo» es *η φίλη που μένω…*", "μαζί της", ["μαζί της", "μαζί του", "με που"]),
-                    q("*Ο φίλος που … έγραψα* («el amigo al que le escribí»): ¿qué falta?", "του", ["του", "τον", "της"]),
-                    q("*Το χωριό που γεννήθηκα* quiere decir…", "el pueblo donde nací", ["el pueblo donde nací", "el pueblo que conocí", "¿en qué pueblo nací?"]),
+                    q("«La amiga con la que vivo» es *η φίλη που μένω…*", "μαζί της", ["μαζί της", "μαζί του", "με που"],
+                      why="El *που* no lleva preposición: la repetís atrás, *μαζί της*, «con ella»."),
+                    q("*Ο φίλος που … έγραψα* («el amigo al que le escribí»): ¿qué falta?", "του", ["του", "τον", "της"],
+                      why="Se le escribe «a él»: *του*; *τον* sería «lo»."),
+                    q("*Το χωριό που γεννήθηκα* quiere decir…", "el pueblo donde nací", ["el pueblo donde nací", "el pueblo que conocí", "¿en qué pueblo nací?"],
+                      why="*που* sin acento describe, y ahí vale por «donde»; preguntar sería con *πού*."),
                 ],
             },
             {
@@ -103,9 +107,11 @@ WEEK = {
                     "Vas a oír también *δεν νομίζω να έρθει*: con la negación, *νομίζω* acepta *να*. Para escribir, quedate con *ότι*.",
                 ],
                 "q": [
-                    q("«Creo que tenés razón» es *Νομίζω … έχεις δίκιο*.", "ότι", ["ότι", "που", "να"]),
+                    q("«Creo que tenés razón» es *Νομίζω … έχεις δίκιο*.", "ότι", ["ότι", "που", "να"],
+                      why="Después de creer va *ότι*; *που* describe una cosa y *να* es para querer."),
                     q("¿Qué otra palabra puede ir en lugar de *ότι*?", "πως, sin acento", ["πως, sin acento", "πώς, con acento", "που"]),
-                    q("«No creo que venga» es…", "Δεν νομίζω ότι θα έρθει.", ["Δεν νομίζω ότι θα έρθει.", "Δεν νομίζω που έρθει.", "Δεν νομίζω ότι να έρθει."]),
+                    q("«No creo que venga» es…", "Δεν νομίζω ότι θα έρθει.", ["Δεν νομίζω ότι θα έρθει.", "Δεν νομίζω που έρθει.", "Δεν νομίζω ότι να έρθει."],
+                      why="El griego no cambia de modo: *ότι* y el futuro, *θα έρθει*."),
                 ],
             },
             {
@@ -126,9 +132,12 @@ WEEK = {
                 "warn": "El error del hispanohablante es traducir «que» por *ότι* en todos lados: *θέλω ότι έρθεις* no existe. Con *θέλω* va *να*. Y *λέω* cambia de sentido según lo que siga: con *ότι* cuenta, con *να* manda.",
                 "tip": "*ελπίζω* acepta los dos: *ελπίζω να έρθεις* y *ελπίζω ότι θα έρθεις* dicen casi lo mismo. Para despedirte en un mensaje: *Ελπίζω να είσαι καλά.* La Esperanza que quedó en la caja de Pandora se llamaba *Ελπίς*: es la misma palabra.",
                 "q": [
-                    q("«Quiero que vengas» es…", "Θέλω να έρθεις.", ["Θέλω να έρθεις.", "Θέλω ότι έρθεις.", "Θέλω που έρθεις."]),
-                    q("*Μου είπε να περιμένω* quiere decir…", "Me dijo que esperara.", ["Me dijo que esperara.", "Me dijo que está esperando.", "Le dije que esperara."]),
-                    q("«Espero que estés bien» es *Ελπίζω … είσαι καλά*.", "να", ["να", "που", "αν"]),
+                    q("«Quiero que vengas» es…", "Θέλω να έρθεις.", ["Θέλω να έρθεις.", "Θέλω ότι έρθεις.", "Θέλω που έρθεις."],
+                      why="Lo que se quiere va con *να*, y el verbo lleva la persona: *έρθεις*, vos."),
+                    q("*Μου είπε να περιμένω* quiere decir…", "Me dijo que esperara.", ["Me dijo que esperara.", "Me dijo que está esperando.", "Le dije que esperara."],
+                      why="*να* después de *είπε* es un pedido; «está esperando» sería con *ότι*."),
+                    q("«Espero que estés bien» es *Ελπίζω … είσαι καλά*.", "να", ["να", "που", "αν"],
+                      why="*Ελπίζω* va con *να*, como todo lo que se desea."),
                 ],
             },
             {
@@ -153,9 +162,12 @@ WEEK = {
                 "warn": "Para la duda («no sé si…», «pregunta si…»), después de *δεν ξέρω* y de *ρωτάω* va *αν*, no *ότι* (con *ότι*, *δεν ξέρω* es «no sé que…», otra cosa). Y en la pregunta de adentro no se cambia el orden ni el tiempo: *Πού είναι;* → *Δεν ξέρω πού είναι.* Con *φοβάμαι* hay tres caminos: *ότι* + futuro (lo doy por seguro), *μήπως* + el tema de *να* (puede pasar) y *να* (me da miedo hacerlo).",
                 "tip": "*Μήπως…;* al principio vuelve amable cualquier pregunta: *Μήπως έχετε ώρα;* (¿no tendrá hora?), *Μήπως μπορείς να με βοηθήσεις;* Usalo con desconocidos.",
                 "q": [
-                    q("«No sé si va a venir» es *Δεν ξέρω … θα έρθει*.", "αν", ["αν", "ότι να", "που"]),
-                    q("¿Para qué sirve *Μήπως…;* al principio de una pregunta?", "para preguntar con amabilidad", ["para preguntar con amabilidad", "para negar", "para dar una orden"]),
-                    q("«No sé dónde está» es…", "Δεν ξέρω πού είναι.", ["Δεν ξέρω πού είναι.", "Δεν ξέρω που είναι.", "Δεν ξέρω αν πού είναι."]),
+                    q("«No sé si va a venir» es *Δεν ξέρω … θα έρθει*.", "αν", ["αν", "ότι να", "που"],
+                      why="Es una duda, «si»: *αν*; con *ότι* lo darías por cierto."),
+                    q("¿Para qué sirve *Μήπως…;* al principio de una pregunta?", "para preguntar con amabilidad", ["para preguntar con amabilidad", "para negar", "para dar una orden"],
+                      why="*Μήπως* es «¿no será que…?»: suaviza la pregunta, no la niega."),
+                    q("«No sé dónde está» es…", "Δεν ξέρω πού είναι.", ["Δεν ξέρω πού είναι.", "Δεν ξέρω που είναι.", "Δεν ξέρω αν πού είναι."],
+                      why="Sigue siendo una pregunta, «dónde»: *πού*, con acento."),
                 ],
             },
             {
@@ -175,8 +187,10 @@ WEEK = {
                 "warn": "El «como» de causa del castellano («como llovía, nos quedamos») no es *όπως* ni *σαν*, que comparan: es *επειδή*. Y cuando la causa va primero en una oración de dos partes, no la abras con *γιατί*: *Επειδή έβρεχε, μείναμε*. *γιατί* abre la oración cuando contestás una pregunta.",
                 "tip": "*γι' αυτό* es *για αυτό*, «para eso, por eso»: la α se cae y queda el apóstrofo. Se escribe en dos palabras.",
                 "q": [
-                    q("«Como era tarde, tomamos un taxi» empieza con…", "Επειδή", ["Επειδή", "Όπως", "Γι' αυτό"]),
-                    q("*Ήμουν άρρωστος, … δεν ήρθα.*", "γι' αυτό", ["γι' αυτό", "επειδή", "γιατί"]),
+                    q("«Como era tarde, tomamos un taxi» empieza con…", "Επειδή", ["Επειδή", "Όπως", "Γι' αυτό"],
+                      why="La causa va adelante, «como, porque»: *Επειδή*; *γι' αυτό* es «por eso»."),
+                    q("*Ήμουν άρρωστος, … δεν ήρθα.*", "γι' αυτό", ["γι' αυτό", "επειδή", "γιατί"],
+                      why="Lo que sigue es la consecuencia, «por eso»; *επειδή* y *γιατί* traen la causa."),
                     q("¿Qué presenta *γι' αυτό*?", "la consecuencia", ["la consecuencia", "la causa", "una duda"]),
                 ],
             },
@@ -199,9 +213,12 @@ WEEK = {
                 "warn": "*ότι* y *ό,τι* suenan igual y solo los separa una coma: *Ξέρω ότι θέλεις* (sé que querés) y *Ξέρω ό,τι θέλεις* (sé todo lo que querés). Y fijate en los acentos: *πού* pregunta, *που* describe, *όπου* deja elegir.",
                 "tip": "Varias palabras de la semana están escondidas en el castellano: *η εφημερίδα* es «la de un día», como «efímero»; *το ποτάμι* está en «hipopótamo» (caballo de río) y en «Mesopotamia» (entre ríos); *το ψέμα* en «seudónimo» (nombre falso); *σημαίνει* en «semáforo» y «semántica»; *εξηγώ* en «exégesis»; *η γνώμη* en «diagnóstico».",
                 "q": [
-                    q("«Hacé lo que quieras» es *Κάνε … θέλεις*.", "ό,τι", ["ό,τι", "ότι", "που"]),
-                    q("«El que quiera puede venir» empieza con…", "Όποιος", ["Όποιος", "Ποιος", "Που"]),
-                    q("*Κάθισε όπου θέλεις* quiere decir…", "Sentate donde quieras.", ["Sentate donde quieras.", "¿Dónde querés sentarte?", "Sentate cuando quieras."]),
+                    q("«Hacé lo que quieras» es *Κάνε … θέλεις*.", "ό,τι", ["ό,τι", "ότι", "που"],
+                      why="«Lo que» es *ό,τι*, con coma; *ότι* es el «que» de «dijo que»."),
+                    q("«El que quiera puede venir» empieza con…", "Όποιος", ["Όποιος", "Ποιος", "Που"],
+                      why="«El que, cualquiera que» es *όποιος*; *ποιος* pregunta «quién»."),
+                    q("*Κάθισε όπου θέλεις* quiere decir…", "Sentate donde quieras.", ["Sentate donde quieras.", "¿Dónde querés sentarte?", "Sentate cuando quieras."],
+                      why="*όπου* es «donde sea»; preguntar es *πού* y «cuando» es *όταν*."),
                 ],
             },
         ],
@@ -332,7 +349,7 @@ WEEK = {
             },
             "questions": [
                 ["¿De dónde conocemos hoy lo que escribió Heráclito?", ["De frases sueltas citadas en libros de otros", "De su libro, que se conserva entero", "De las cartas que le mandó a Platón"], "De frases sueltas citadas en libros de otros"],
-                ["¿Qué dice el texto sobre «τα πάντα ρει»?", ["Que no está en lo que queda de su libro: aparece siglos después", "Que es la primera frase de su libro", "Que la inventó Platón"], "Que no está en lo que queda de su libro: aparece siglos después"],
+                ["Según el texto, ¿qué es el agua que no corre?", ["Un lago, y no un río", "Un río que se apagó", "Un fuego que vive siempre"], "Un lago, y no un río"],
                 ["Según el texto, ¿por qué el río sigue siendo el mismo?", ["Porque su agua cambia", "Porque su agua no se mueve", "Porque nadie entra dos veces"], "Porque su agua cambia"],
             ],
             "vf": [
@@ -374,7 +391,7 @@ WEEK = {
             },
             "questions": [
                 ["¿Qué decidió el municipio?", ["Cerrar el centro a los autos los domingos", "Cerrar los negocios del centro los domingos", "Poner un subte nuevo hasta el centro"], "Cerrar el centro a los autos los domingos"],
-                ["¿Por qué Kostas no está de acuerdo?", ["Teme que los negocios pierdan trabajo", "No tiene bicicleta", "Vive en el centro y no va a poder entrar"], "Teme que los negocios pierdan trabajo"],
+                ["¿Qué leyó en internet la otra persona?", ["Que en otras ciudades los negocios trabajaron mejor", "Que los vecinos del centro están en contra", "Que el subte va a ser gratis los domingos"], "Que en otras ciudades los negocios trabajaron mejor"],
                 ["¿Qué piensa Kostas de lo que se lee en internet?", ["Que ahí cada uno escribe lo que quiere", "Que es más serio que los diarios", "Que nunca dice la verdad"], "Que ahí cada uno escribe lo que quiere"],
             ],
             "vf": [

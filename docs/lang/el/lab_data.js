@@ -36,7 +36,7 @@
 
   var CAPIRE = [
     { id: "persona", week: 4, h: "¿De quién se habla?",
-      body: "El griego casi nunca dice «yo» ni «ellos»: lo dice la **última parte del verbo**. ***-ω*** = yo, ***-εις*** = vos, ***-ει*** = él o ella, ***-ουμε*** = nosotros, ***-ετε*** = ustedes, ***-ουν*** = ellos. *Μένω* y *μένει* se parecen mucho: escuchá el final.",
+      body: "***-ω*** = yo, ***-εις*** = vos, ***-ει*** = él o ella, ***-ουμε*** = nosotros, ***-ετε*** = ustedes, ***-ουν*** = ellos: lo dice la **última parte del verbo**. El griego casi nunca dice «yo» ni «ellos». *Μένω* y *μένει* se parecen mucho: escuchá el final.",
       q: "¿Quién hace la acción?",
       opts: P,
       items: [["Μένω στην Αθήνα.", P[0]], ["Μένει στην Αθήνα.", P[2]],
@@ -49,7 +49,7 @@
               ["Γράφω λίγο.", P[0]], ["Δεν έχουμε σπίτι εδώ.", P[3]]] },
 
     { id: "objeto", week: 5, h: "¿Quién a quién?",
-      body: "En griego el orden no dice quién hace la acción: lo dice el **artículo**. ***ο*** es el que hace; ***τον*** es el que recibe, vaya donde vaya, y su nombre pierde la *-ς*. *Τον Νίκο ξέρει ο Γιώργος*: el que conoce es Yorgos, aunque Nikos esté adelante.",
+      body: "***ο*** hace la acción; ***τον*** la recibe, vaya donde vaya, y su nombre pierde la *-ς*. El orden no decide nada: en *Τον Κώστα ξέρει ο Πέτρος* el que conoce es Petros, aunque Kostas esté adelante.",
       q: "¿Quién hace la acción?",
       opts: NG,
       items: [["Τον Νίκο ξέρει ο Γιώργος.", NG[1]], ["Ο Νίκος ξέρει τον Γιώργο.", NG[0]],
@@ -62,7 +62,7 @@
               ["Τον Νίκο βλέπει ο Γιώργος.", NG[1], 11], ["Βλέπει ο Νίκος τον Γιώργο.", NG[0], 11]] },
 
     { id: "su", week: 8, h: "Su, su y su",
-      body: "Nuestro «su» son tres palabras, y miran al **dueño**, no a la cosa: ***του*** = de él, ***της*** = de ella, ***τους*** = de ellos o de ellas. *Ο Νίκος έχει το κλειδί της*: Nikos tiene la llave, pero la llave es de ella.",
+      body: "***του*** = de él, ***της*** = de ella, ***τους*** = de ellos o de ellas: miran al **dueño**, no a la cosa. Nuestro «su» son tres palabras. *Ο Πέτρος έχει το βιβλίο της*: Petros tiene el libro, pero el libro es de ella.",
       q: "¿De quién es?",
       opts: S,
       items: [["Ο Νίκος έχει το κλειδί της.", S[1]], ["Ο Νίκος έχει το κλειδί του.", S[0]],
@@ -75,7 +75,7 @@
               ["Οι φίλοι της μένουν στην Αθήνα.", S[1]]] },
 
     { id: "tiempo", week: 13, h: "¿Cuándo pasa?",
-      body: "Tres señales: ***θα*** adelante = va a pasar; las terminaciones ***-α, -ες, -ε, -αμε, -ατε, -αν***, con el acento corrido hacia atrás, = ya pasó; el verbo tal cual, en presente, = ahora o siempre. *αγοράζει* compra, *αγόρασε* compró, *θα αγοράσει* va a comprar.",
+      body: "***θα*** adelante = va a pasar; ***-α, -ες, -ε, -αμε, -ατε, -αν***, con el acento corrido hacia atrás, = ya pasó; el verbo tal cual, en presente, = ahora o siempre. *κλείνει* cierra, *έκλεισε* cerró, *θα κλείσει* va a cerrar.",
       q: "¿Cuándo pasa?",
       opts: T,
       items: [["Αγόρασε μια βαλίτσα.", T[0]], ["Αγοράζει μια βαλίτσα.", T[1]],
@@ -88,7 +88,7 @@
               ["Δεν ήπιε κρασί.", T[0]], ["Δεν πίνει κρασί.", T[1]]] },
 
     { id: "pronombre", week: 14, h: "¿Lo vio o lo vieron?",
-      body: "El pronombre chico (***τον, την, το, τους…***) es siempre el que **recibe**, y el nombre con ***ο*** o ***η***, el que **hace**, aunque vaya al final: *Τον βρήκε ο Νίκος* es «Nikos lo encontró», no «encontró a Nikos». Eso sería *βρήκε τον Νίκο*.",
+      body: "El nombre con ***ο*** o ***η*** es el que **hace**, aunque vaya al final; el pronombre chico (***τον, την, το, τους…***) es siempre el que **recibe**. *Τον ρώτησε η Άννα* es «Ana le preguntó a él»; *ρώτησε την Άννα*, «le preguntó a Ana».",
       q: "¿Qué hace Nikos?",
       opts: N,
       items: [["Τον βρήκε ο Νίκος.", N[0]], ["Βρήκε τον Νίκο.", N[1]],
@@ -101,7 +101,7 @@
               ["Θα βοηθήσει τον Νίκο.", N[1]]] },
 
     { id: "mou", week: 16, h: "¿Mío o a mí?",
-      body: "***μου, σου, του, της, μας, σας, τους*** hacen dos trabajos, y lo dice el lugar. **Después de una cosa**, de quién es: *έστειλε το γράμμα μου* = mandó mi carta. **Antes del verbo**, a quién: *μου έστειλε το γράμμα* = me mandó la carta.",
+      body: "**Antes del verbo** (*μου έφερε το βιβλίο*, me trajo el libro) dice a quién le toca; **después de una cosa** (*έφερε το βιβλίο μου*, trajo mi libro), de quién es. ***μου, σου, του, της, μας, σας, τους*** hacen los dos trabajos: lo dice el lugar.",
       q: "¿Qué dice la palabrita (*μου, του, της…*)?",
       opts: M,
       items: [["Μου έστειλε το γράμμα.", M[1]], ["Έστειλε το γράμμα μου.", M[0]],
@@ -114,7 +114,7 @@
               ["Σας χάρισε το βιβλίο;", M[1]], ["Χάρισε το βιβλίο σας;", M[0]]] },
 
     { id: "veces", week: 21, h: "¿Una vez, o seguido?",
-      body: "Mirá el medio del verbo. El tema del **presente** (*γράφ-*, *μιλούσ-*) con terminación de pasado = escribía, hablaba: seguido, o en eso estaba. El tema de **θα** (*γράψ-*, *μίλησ-*) = escribió, habló: una vez, y terminó. *έγραφε / έγραψε*: una letra.",
+      body: "El tema del **presente** (*έπαιζε*, jugaba) es seguido, o en eso estaba; el tema de **θα** (*έπαιξε*, jugó) es una vez, y terminó. Mirá el medio del verbo: muchas veces cambia una sola letra.",
       q: "¿Cómo pasó?",
       opts: V,
       items: [["Ο παππούς έγραφε ένα βιβλίο.", V[1]], ["Ο παππούς έγραψε ένα βιβλίο.", V[0]],
@@ -127,7 +127,7 @@
               ["Τηλεφώνησα στη μητέρα μου.", V[0]], ["Τηλεφωνούσα στη μητέρα μου.", V[1]]] },
 
     { id: "aspecto", week: 22, h: "Voy a escribir: ¿una vez o siempre?",
-      body: "Después de ***θα*** y ***να*** elegís vos. El tema del **aoristo** (*γράψω, πάρω, έρθω*) = una vez, entero. El tema del **presente** (*γράφω, παίρνω, έρχομαι*) = seguido, como costumbre. *Θέλω να σου γράψω* es un mensaje; *θέλω να σου γράφω*, muchos.",
+      body: "El tema del **presente** (*γράφω, παίρνω, έρχομαι*) = seguido, como costumbre; el del **aoristo** (*γράψω, πάρω, έρθω*) = una vez, entero. Después de ***θα*** y ***να*** elegís vos: *Θέλω να σου τηλεφωνήσω* es una llamada; *θέλω να σου τηλεφωνώ*, muchas.",
       q: "¿Una vez o seguido?",
       opts: A,
       items: [["Θα σου γράφω.", A[1]], ["Θα σου γράψω.", A[0]],
@@ -136,11 +136,11 @@
               ["Πρέπει να του μιλάς.", A[1]], ["Πρέπει να του μιλήσεις.", A[0]],
               ["Θα πληρώσουμε εμείς.", A[0]], ["Θα πληρώνουμε εμείς.", A[1]],
               ["Μπορείς να τρως εδώ.", A[1]], ["Μπορείς να φας εδώ.", A[0]],
-              ["Μην ανοίξεις το παράθυρο.", A[0]], ["Μην ανοίγεις το παράθυρο.", A[1]],
+              ["Πρέπει να ανοίξεις το παράθυρο.", A[0]], ["Πρέπει να ανοίγεις το παράθυρο.", A[1]],
               ["Διάβασέ μου ένα παραμύθι.", A[0]], ["Θα μαγειρέψει ο Νίκος.", A[0]]] },
 
     { id: "pasiva", week: 29, h: "¿Quién lo hizo?",
-      body: "Con ***-θηκε, -στηκε, -χτηκε, -φτηκε*** el del nominativo no hace nada: se lo hacen. El que actúa viene con ***από***. *Ο γιατρός σώθηκε από τον διευθυντή* = al médico lo salvó el director. En activa, al revés: *ο γιατρός έσωσε τον διευθυντή*.",
+      body: "Con ***-θηκε, -στηκε, -χτηκε, -φτηκε*** el del nominativo no hace la acción: la hace el que viene con ***από***. *Ο γιατρός πληρώθηκε από τον διευθυντή* = al médico le pagó el director. En activa, al revés: *ο γιατρός πλήρωσε τον διευθυντή*. Ojo con los verbos que solo existen así (*κοιμήθηκε*, durmió; *παραιτήθηκε*, renunció): ahí el del nominativo sí hace la acción.",
       q: "¿Quién hizo la acción?",
       opts: D,
       items: [["Ο γιατρός εξετάστηκε από τον διευθυντή.", D[0]], ["Ο γιατρός εξέτασε τον διευθυντή.", D[1]],
@@ -153,7 +153,7 @@
               ["Ο γιατρός προτάθηκε από τον διευθυντή.", D[0]]] },
 
     { id: "si", week: 31, h: "¿Puede pasar, se imagina o ya fue?",
-      body: "Los tres «si» se distinguen por el verbo que sigue a ***αν***. Tema de θα (*αν βρέξει*) = puede pasar. **Imperfecto** (*αν έβρεχε*) = me lo imagino: hoy no es así. ***είχα*** + *-ει* (*αν είχε βρέξει*) = ya no pasó.",
+      body: "Mirá el verbo que sigue a ***αν***: el tema de θα (*αν βρέξει*) = puede pasar; el **imperfecto** (*αν έβρεχε*) = me lo imagino, hoy no es así; ***είχα*** + *-ει* (*αν είχε βρέξει*) = ya no pasó.",
       q: "¿De qué habla?",
       opts: C,
       items: [["Αν βρω δουλειά, θα μείνω εδώ.", C[0]], ["Αν έβρισκα δουλειά, θα έμενα εδώ.", C[1]],
@@ -166,7 +166,7 @@
               ["Αν ήμουν πλούσιος, θα το αγόραζα.", C[1]]] },
 
     { id: "pidio", week: 33, h: "¿Lo contó o lo pidió?",
-      body: "«Me dijo que venía» y «me dijo que viniera» se distinguen en griego por la palabrita. ***ότι*** (o ***πως***) = cuenta algo: *μου είπε ότι έρχεται*. ***να*** = pide algo: *μου είπε να έρθω*. El «que» del castellano no avisa; el griego, sí.",
+      body: "***ότι*** (o ***πως***) cuenta algo (*μου είπε ότι έρχεται*, que venía); ***να*** pide algo (*μου είπε να έρθω*, que viniera). El «que» del castellano no avisa; el griego, sí.",
       q: "¿Cuenta algo o pide algo?",
       opts: O,
       items: [["Μου είπε ότι φεύγει.", O[0]], ["Μου είπε να φύγω.", O[1]],
@@ -179,7 +179,7 @@
               ["Τους έγραψε πως έστειλαν λάθος χαρτιά.", O[0]]] },
 
     { id: "rumor", week: 42, h: "¿Lo afirma o lo repite?",
-      body: "La prensa griega avisa cuando no se hace cargo: ***φέρεται να***, ***λέγεται ότι***, ***εκτιμάται ότι*** = «habría», «se dice», «se estima». Sin esas palabras, el diario lo da por hecho. *Παραιτήθηκε*: renunció. *Φέρεται να παραιτήθηκε*: habría renunciado.",
+      body: "***Φέρεται να***, ***λέγεται ότι***, ***εκτιμάται ότι*** («habría», «se dice», «se estima»): el diario repite y no se hace cargo; sin esas palabras, lo da por hecho. *Έφυγε από τη χώρα*: se fue del país. *Φέρεται να έφυγε από τη χώρα*: se habría ido.",
       q: "Lo leés en el diario. ¿Quién lo dice?",
       opts: R,
       items: [["Ο υπουργός παραιτήθηκε το πρωί.", R[0]], ["Ο υπουργός φέρεται να παραιτήθηκε το πρωί.", R[1]],

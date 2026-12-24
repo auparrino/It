@@ -262,6 +262,9 @@ def check(w, errs, warns=None):
             o = qq["options"]
             if qq["answer"] not in o or len(set(o)) != len(o):
                 bad("bloque %d: chequeo %r" % (i, qq["prompt"]))
+            why = qq.get("why") or ""
+            if len(why) > 140 or why.count("*") % 2 or not nfc(why) or MIXED.search(why.replace("*", "")):
+                bad("bloque %d: chequeo %r: el porqué, en una oración de 140 letras y con sus *marcas* cerradas (%d)" % (i, qq["prompt"], len(why)))
             igual = variantes_de(qq) & set(o)
             if igual:
                 bad("bloque %d: chequeo %r: el distractor %r también es correcto (es una variante de la respuesta)" % (i, qq["prompt"], sorted(igual)))

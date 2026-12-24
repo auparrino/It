@@ -55,8 +55,10 @@ WEEK = {
                 "warn": "No las «arregles» con la gramática de hoy: es *εν τω μεταξύ*, con *τω* (un dativo antiguo que ya no existe), no *εν το μεταξύ*. Si querés la forma de hoy, decí *στο μεταξύ*, pero no mezcles las dos. Y no confundas *εν λόγω* («en cuestión») con *λόγω* sin *εν* («debido a»), que es otra cosa y vas a ver en la parte 2.",
                 "tip": "Ya conocías una de estas sin saberlo: *εντάξει* («está bien», semana 14) es *εν τάξει*, «en orden». Y *εξαρχής* es *εξ* + *αρχής*, el genitivo de *αρχή* (principio; poder), la de «arqueología» (el estudio de los comienzos) y «monarquía» (el poder de uno solo).",
                 "q": [
-                    q("«En todo caso» es…", "εν πάση περιπτώσει", ["εν πάση περιπτώσει", "εν τω μεταξύ", "εκ των υστέρων"]),
-                    q("«El documento en cuestión» es…", "το εν λόγω έγγραφο", ["το εν λόγω έγγραφο", "το λόγω έγγραφο", "το έγγραφο εν μέρει"]),
+                    q("«En todo caso» es…", "εν πάση περιπτώσει", ["εν πάση περιπτώσει", "εν τω μεταξύ", "εκ των υστέρων"],
+                      why="*περίπτωση* es «caso»; *εν τω μεταξύ* es «mientras tanto» y *εκ των υστέρων*, «después»."),
+                    q("«El documento en cuestión» es…", "το εν λόγω έγγραφο", ["το εν λόγω έγγραφο", "το λόγω έγγραφο", "το έγγραφο εν μέρει"],
+                      why="*εν λόγω* no se separa y va adelante, como un adjetivo."),
                     q("*εντάξει* viene de…", "εν τάξει, «en orden»", ["εν τάξει, «en orden»", "εν τω μεταξύ, «mientras tanto»", "εκ των υστέρων, «después»"]),
                 ],
             },
@@ -81,8 +83,10 @@ WEEK = {
                 "warn": "El error de ortografía típico es escribirlo con ο: *πόλεος*. Es **-εως**, con ω. Y no lo uses en una charla: *Πάμε στο κέντρο της πόλεως* suena a discurso de intendente; con amigos, *της πόλης*.",
                 "tip": "*πόλη* está en «política» (los asuntos de la ciudad), «metrópoli» (la ciudad madre) y «Constantinopla». *φύση* está en «física», el estudio de la naturaleza.",
                 "q": [
-                    q("El genitivo culto de *η πόλη* es…", "της πόλεως", ["της πόλεως", "της πόλεος", "της πόλις"]),
-                    q("*εκ φύσεως* quiere decir…", "por naturaleza", ["por naturaleza", "fuera de la ciudad", "desde el principio"]),
+                    q("El genitivo culto de *η πόλη* es…", "της πόλεως", ["της πόλεως", "της πόλεις", "της πόλις"],
+                      why="El culto es *-εως*, con *ω* y la fuerza en la antepenúltima: *πόλεως*."),
+                    q("*εκ φύσεως* quiere decir…", "por naturaleza", ["por naturaleza", "fuera de la ciudad", "desde el principio"],
+                      why="*φύσις* es la naturaleza, la de «física», y *εκ*, «de, por»."),
                 ],
             },
             {
@@ -105,7 +109,8 @@ WEEK = {
                 "warn": "El castellano te empuja a poner preposición o acusativo: «a favor de la propuesta» no es *υπέρ για την πρόταση* ni *υπέρ την πρόταση*, es *υπέρ της πρότασης*. Y ojo con *κατά*: *κατά του νόμου* (contra la ley) y *κατά τον νόμο* (según la ley) dicen lo contrario. Mirá el artículo: *του* es contra, *τον* es según.",
                 "tip": "*υπέρ* es el «hiper-» del castellano: «hipermercado», «hipertensión» (tensión de más). *κατά* es el «cata-» de «catástrofe» (la vuelta hacia abajo) y «catálogo».",
                 "q": [
-                    q("«Contra la ley» es…", "κατά του νόμου", ["κατά του νόμου", "κατά τον νόμο", "υπέρ του νόμου"]),
+                    q("«Contra la ley» es…", "κατά του νόμου", ["κατά του νόμου", "κατά τον νόμο", "υπέρ του νόμου"],
+                      why="Con genitivo, *κατά* es «contra»; con acusativo, *κατά τον νόμο*, es «según»."),
                     q("«A favor de la propuesta» es…", "υπέρ της πρότασης", ["υπέρ της πρότασης", "υπέρ την πρόταση", "υπέρ για την πρόταση"]),
                 ],
             },
@@ -128,9 +133,11 @@ WEEK = {
                 "warn": "«Debido a la huelga» no es *λόγω στην απεργία* ni *λόγω την απεργία*: *λόγω της απεργίας*, con genitivo y sin preposición. Y no confundas *λόγω* (debido a) con *ο λόγος* (el discurso, la razón, semana 27): *λόγω* es la forma vieja de «por razón», congelada.",
                 "tip": "*μέσω* sale de *μέσος* (del medio): «Mesopotamia» es la tierra en el medio de los ríos. *βάσει* sale de *βάση*, la «base» del castellano.",
                 "q": [
-                    q("«Vía Atenas» es…", "μέσω Αθήνας", ["μέσω Αθήνας", "λόγω Αθήνας", "προς Αθήνας"]),
+                    q("«Vía Atenas» es…", "μέσω Αθήνας", ["μέσω Αθήνας", "λόγω Αθήνας", "προς Αθήνας"],
+                      why="*μέσω* es «a través de», y pide genitivo: *Αθήνας*."),
                     q("«Debido a la huelga» es…", "λόγω της απεργίας", ["λόγω της απεργίας", "λόγω την απεργία", "λόγω στην απεργία"]),
-                    q("¿Qué preposición va con acusativo?", "προς", ["προς", "μέσω", "βάσει"]),
+                    q("¿Qué preposición va con acusativo?", "προς", ["προς", "μέσω", "βάσει"],
+                      why="*μέσω* y *βάσει* piden genitivo: *μέσω Αθήνας*, *βάσει του νόμου*."),
                 ],
             },
             {
@@ -152,8 +159,10 @@ WEEK = {
                 "tip": "Adentro de *οποίος* está *ποιος* (semana 18), igual que adentro de «el cual» está «cuál». Una frase con *ο οποίος* suena a texto escrito; para la charla, *που*.",
                 "more": ["El orden *του οποίου το βιβλίο* (con el «cuyo» antes de lo poseído) también existe: *ο συγγραφέας, του οποίου το βιβλίο διάβασα…*. Los dos órdenes son correctos; el de la tabla es el más común al escribir."],
                 "q": [
-                    q("«La ciudad en la cual nací» es *η πόλη στην ___ γεννήθηκα*.", "οποία", ["οποία", "οποίο", "οποίας"]),
-                    q("«La mujer, cuyo hijo es médico» es *η γυναίκα, ο γιος ___ είναι γιατρός*.", "της οποίας", ["της οποίας", "του οποίου", "ο οποίος"]),
+                    q("«La ciudad en la cual nací» es *η πόλη στην ___ γεννήθηκα*.", "οποία", ["οποία", "οποίο", "οποίας"],
+                      why="*πόλη* es femenina: *στην οποία*, los dos en acusativo."),
+                    q("«La mujer, cuyo hijo es médico» es *η γυναίκα, ο γιος ___ είναι γιατρός*.", "της οποίας", ["της οποίας", "του οποίου", "ο οποίος"],
+                      why="La dueña es la mujer: *της οποίας*; *του οποίου* sería de un varón."),
                 ],
             },
             {
@@ -177,7 +186,7 @@ WEEK = {
                 "tip": "«Presente» es en latín un participio, «el que está delante», igual que *το παρόν* en griego. Y *τα υπάρχοντα* (lo existente) es también «las pertenencias», todo lo que uno tiene.",
                 "q": [
                     q("«Una idea interesante» es…", "μια ενδιαφέρουσα ιδέα", ["μια ενδιαφέρουσα ιδέα", "μια ενδιαφέρον ιδέα", "μια ενδιαφέρων ιδέα"]),
-                    q("El genitivo de *το παρελθόν* es…", "του παρελθόντος", ["του παρελθόντος", "του παρελθόν", "του παρελθού"]),
+                    q("El genitivo de *το παρελθόν* es…", "του παρελθόντος", ["του παρελθόντος", "του παρελθόν", "του παρόντος"]),
                 ],
             },
             {
@@ -200,8 +209,10 @@ WEEK = {
                 "warn": "No lo confundas con el de la semana 30: es *ενδιαφερόμενος*, con -όμενος, no *ενδιαφερμένος*. Y el acento va fijo en la ό: *εργαζόμενος, εργαζόμενοι*, no *εργαζομένος*. Concordá con el género: *η εργαζόμενη μητέρα*.",
                 "tip": "*το φαινόμενο* (lo que aparece, de *φαίνομαι*, semana 19) es el «fenómeno» del castellano: el mismo participio en -όμενος, que el castellano tomó entero.",
                 "q": [
-                    q("«Los trabajadores» es…", "οι εργαζόμενοι", ["οι εργαζόμενοι", "οι εργαζομένοι", "οι εργασμένοι"]),
-                    q("*την ερχόμενη εβδομάδα* quiere decir…", "la semana que viene", ["la semana que viene", "la semana pasada", "toda la semana"]),
+                    q("«Los trabajadores» es…", "οι εργαζόμενοι", ["οι εργαζόμενοι", "οι εργαζομένων", "οι εργασίες"],
+                      why="El acento no se mueve en *οι εργαζόμενοι*; baja recién en el genitivo, *των εργαζομένων*."),
+                    q("*την ερχόμενη εβδομάδα* quiere decir…", "la semana que viene", ["la semana que viene", "la semana pasada", "toda la semana"],
+                      why="*ερχόμενος* es «que viene», de *έρχομαι*; la pasada es *την περασμένη*."),
                 ],
             },
         ],
@@ -266,7 +277,7 @@ WEEK = {
         ch(0, "Elegí: «El empleado en cuestión ya no trabaja acá».", "Ο ___ υπάλληλος δεν εργάζεται πια εδώ.", "εν λόγω", ["εν λόγω", "λόγω", "εν μέρει"], "«En cuestión» es *εν λόγω*, entre el artículo y el sustantivo. *λόγω* sin *εν* es «debido a»: otra palabra."),
         ch(0, "Elegí: «Dado que el local está cerrado…».", "___ το κατάστημα είναι κλειστό, θα έρθουμε αύριο.", "Δεδομένου ότι", ["Δεδομένου ότι", "Εν τω μεταξύ", "Εξαρχής"], "*δεδομένου ότι* es «dado que»: da la razón, como *αφού* o *επειδή*. Las otras dos no explican por qué."),
         li(0, "εν πάση περιπτώσει", ["εν πάση περιπτώσει", "εν τω μεταξύ", "εκ των υστέρων"], "*εν πάση περιπτώσει*: «en todo caso». Fijate en *πάση*, con una sola σ, y en *περιπτώσει*, con ει al final."),
-        ch(0, "Elegí el genitivo culto de η πόλη.", "Οι κάτοικοι της ___ ψήφισαν υπέρ της πρότασης.", "πόλεως", ["πόλεως", "πόλεος", "πόλεις"], "El genitivo culto de los femeninos en -η es -εως, con ω: *της πόλεως*. *πόλεις* es el plural (οι πόλεις) y no va después de *της*."),
+        ch(0, "Elegí el genitivo culto de η πόλη.", "Οι κάτοικοι της ___ ψήφισαν υπέρ της πρότασης.", "πόλεως", ["πόλεως", "πόλης", "πόλεις"], "El genitivo culto de los femeninos en -η es -εως, con ω: *της πόλεως*. *πόλεις* es el plural (οι πόλεις) y no va después de *της*."),
         ch(0, "¿Qué significa?", "Μείναμε σε ένα ξενοδοχείο πρώτης τάξεως.", "Paramos en un hotel de primera categoría.", ["Paramos en un hotel de primera categoría.", "Paramos en un hotel en el primer piso.", "Paramos en el primer hotel de la ciudad."], "*πρώτης τάξεως* es una frase fija con el genitivo culto de *η τάξη* (el orden, el grado): «de primera categoría». El piso sería *ο όροφος*."),
         cz(0, "Completá: «En todo caso, les avisamos mañana».", "___, θα σας ενημερώσουμε αύριο.", "Εν πάση περιπτώσει", ["εν πάση περιπτώσει", "Σε κάθε περίπτωση", "σε κάθε περίπτωση"], note="*εν πάση περιπτώσει* va entera y no cambia: es griego antiguo congelado, como «a posteriori» en castellano."),
         cz(0, EXP, "Η Μαρία μαγείρευε. Εν τω ___, ο Νίκος διάβαζε εφημερίδα.", "μεταξύ", note="*εν τω μεταξύ*, «mientras tanto»: dos cosas que pasaban a la vez, por eso los dos imperfectos."),
@@ -302,7 +313,7 @@ WEEK = {
         # parte 2 — los participios cultos (39-50)
         ch(2, "Elegí: «La ley vigente no lo permite».", "Ο ___ νόμος δεν το επιτρέπει.", "ισχύων", ["ισχύων", "ισχύουσα", "ισχύον"], "*ο νόμος* es masculino: *ο ισχύων*. *ισχύουσα* es el femenino e *ισχύον*, el neutro."),
         ch(2, "Elegí: «Es una idea muy interesante».", "Είναι μια πολύ ___ ιδέα.", "ενδιαφέρουσα", ["ενδιαφέρουσα", "ενδιαφέρων", "ενδιαφέρον"], "*η ιδέα* es femenina: *ενδιαφέρουσα*. Como en castellano «interesante» es un participio, pero en griego cambia con el género."),
-        ch(2, "Elegí: «Los interesados pueden llamar al ministerio».", "Οι ___ μπορούν να τηλεφωνήσουν στο υπουργείο.", "ενδιαφερόμενοι", ["ενδιαφερόμενοι", "ενδιαφερμένοι", "ενδιαφέροντες"], "«Los interesados», los que se interesan: *οι ενδιαφερόμενοι*, con -όμενοι. *ενδιαφερμένοι* no existe y *ενδιαφέροντες* es «interesantes»."),
+        ch(2, "Elegí: «Los interesados pueden llamar al ministerio».", "Οι ___ μπορούν να τηλεφωνήσουν στο υπουργείο.", "ενδιαφερόμενοι", ["ενδιαφερόμενοι", "ενδιαφερόμενο", "ενδιαφέροντες"], "«Los interesados», los que se interesan: *οι ενδιαφερόμενοι*, con -όμενοι. *ενδιαφερμένοι* no existe y *ενδιαφέροντες* es «interesantes»."),
         li(2, "οι εργαζόμενοι", ["οι εργαζόμενοι", "οι ενδιαφερόμενοι", "οι κατηγορούμενοι"], "*οι εργαζόμενοι*: «los trabajadores», los que trabajan (de *εργάζομαι*)."),
         cz(2, "Completá con el participio de υπάρχω.", "Η ___ κατάσταση δεν αλλάζει εύκολα.", "υπάρχουσα", note="*η κατάσταση* es femenina: *η υπάρχουσα*, con -ουσα. Como «la situación existente»."),
         cz(2, "Completá con el genitivo de «το παρελθόν».", "Οι ιστορικοί γράφουν για τα λάθη του ___.", "παρελθόντος", note="Estos neutros toman una sílaba de más en el genitivo: *το παρελθόν → του παρελθόντος*, como *το παρόν → του παρόντος*."),
@@ -379,7 +390,7 @@ WEEK = {
                 ["Η ιστορία με τις πατάτες είναι μάλλον θρύλος.", "σωστό"],
                 ["Ο Καποδίστριας μιλούσε πολλές ξένες γλώσσες.", "δεν αναφέρεται"],
             ],
-            "hunt": {"label": "Tocá las formas de ο οποίος y las preposiciones λόγω y εναντίον",
+            "hunt": {"label": "Tocá las formas de «el cual» y las dos preposiciones cultas, «a causa de» y «en contra de»",
                      "targets": ["οποία", "οποίοι", "οποίος", "εναντίον", "λόγω"]},
         },
         {
@@ -437,7 +448,7 @@ WEEK = {
             },
             "questions": [
                 ["Ποιος πρότεινε μια «μέση οδό» για τη γλώσσα;", ["Ο Κοραής", "Ο Ψυχάρης", "Ο Ράλλης"], "Ο Κοραής"],
-                ["Τι έγινε στην Αθήνα το 1901;", ["Ταραχές για μια μετάφραση των Ευαγγελίων", "Το πρώτο βιβλίο στη δημοτική", "Η κατάργηση των τόνων"], "Ταραχές για μια μετάφραση των Ευαγγελίων"],
+                ["Τι άλλαξε το 1982;", ["Έμεινε ένας μόνο τόνος", "Η καθαρεύουσα έγινε υποχρεωτική", "Άλλαξαν τα γράμματα του αλφαβήτου"], "Έμεινε ένας μόνο τόνος"],
                 ["Πότε έγινε η δημοτική γλώσσα της εκπαίδευσης και του κράτους;", ["Το 1976", "Το 1917", "Το 1982"], "Το 1976"],
             ],
             "vf": [

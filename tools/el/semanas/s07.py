@@ -53,9 +53,12 @@ WEEK = {
                 "warn": "En *έντεκα* y *δώδεκα* el diez va **al final**; desde el 13 va **adelante**. Y la palabra lleva un solo acento, el de la unidad: *δεκαπέντε*, no «δέκα πέντε».",
                 "tip": "*επτά, οκτώ, εννέα* tienen una forma más de calle: *εφτά, οχτώ, εννιά*. Acá también: *δεκαεφτά, δεκαοχτώ, δεκαεννιά*. Valen las dos.",
                 "q": [
-                    q("¿Cómo se dice 15?", "δεκαπέντε", ["δεκαπέντε", "πεντεδέκα", "πενήντα"]),
-                    q("¿Qué número es *δώδεκα*?", "12", ["12", "20", "2"]),
-                    q("¿Qué número es *δεκαεννέα*?", "19", ["19", "90", "9"]),
+                    q("¿Cómo se dice 15?", "δεκαπέντε", ["δεκαπέντε", "πέντε", "πενήντα"],
+                      why="Primero el diez y después la unidad, todo junto: *δεκαπέντε*; *πενήντα* es 50."),
+                    q("¿Qué número es *δώδεκα*?", "12", ["12", "20", "2"],
+                      why="*δώδεκα* es dos más diez, 12; 20 es *είκοσι*."),
+                    q("¿Qué número es *δεκαεννέα*?", "19", ["19", "90", "9"],
+                      why="Es *δέκα* más *εννέα*, 19; 90 es *ενενήντα*."),
                 ],
             },
             {
@@ -83,8 +86,10 @@ WEEK = {
                 "more": ["Delante de un sustantivo masculino o femenino, el 1, el 3 y el 4 cambian también adentro de un número: *είκοσι μία*, *είκοσι τρεις*. Con *ευρώ*, que es neutro, quedan como los aprendiste: *είκοσι ένα ευρώ*."],
                 "q": [
                     q("¿Cómo se dice 21?", "είκοσι ένα", ["είκοσι ένα", "είκοσι και ένα", "ένα είκοσι"]),
-                    q("¿Qué número es *πενήντα*?", "50", ["50", "5", "15"]),
-                    q("¿Cómo se dice 100?", "εκατό", ["εκατό", "δέκα δέκα", "ενενήντα"]),
+                    q("¿Qué número es *πενήντα*?", "50", ["50", "5", "15"],
+                      why="*-ντα* es el final de las decenas: *πενήντα*, 50; 15 es *δεκαπέντε*."),
+                    q("¿Cómo se dice 100?", "εκατό", ["εκατό", "δέκα δέκα", "ενενήντα"],
+                      why="Cien es *εκατό*; *ενενήντα* es 90."),
                 ],
             },
             {
@@ -109,9 +114,11 @@ WEEK = {
                 "tip": "Si querés, agregás *η ώρα* atrás: *Είναι πέντε η ώρα*. Sirve para que quede claro que hablás de la hora.",
                 "more": ["En la calle se cuenta de 1 a 12 y se aclara con la parte del día: *οκτώ το πρωί*, *οκτώ το βράδυ*. En los horarios escritos (barcos, colectivos) van las 24 horas."],
                 "q": [
-                    q("¿Cómo se dice «son las tres»?", "Είναι τρεις.", ["Είναι τρεις.", "Είναι τρία.", "Είναι οι τρεις."]),
+                    q("¿Cómo se dice «son las tres»?", "Είναι τρεις.", ["Είναι τρεις.", "Είναι τρία.", "Είναι οι τρεις."],
+                      why="*η ώρα* es femenina: las tres son *τρεις*, no *τρία*, y van sin artículo."),
                     q("¿Qué significa *ακριβώς*?", "en punto", ["en punto", "y media", "más o menos"]),
-                    q("¿Cómo se dice «es la una»?", "Είναι μία.", ["Είναι μία.", "Είναι ένα.", "Είναι ένας."]),
+                    q("¿Cómo se dice «es la una»?", "Είναι μία.", ["Είναι μία.", "Είναι ένα.", "Είναι ένας."],
+                      why="*η ώρα* es femenina: la una es *μία*, no *ένα*."),
                 ],
             },
             {
@@ -135,9 +142,12 @@ WEEK = {
                 "tip": "Hasta la media se suma con *και*; pasada la media, se resta de la hora que viene con *παρά*: 7:40 es *οκτώ παρά είκοσι*.",
                 "more": ["Vas a oír también la media pegada a la hora: *δυόμισι* (2:30), *τρεισήμισι* (3:30). Con *δύο και μισή* te entienden siempre."],
                 "q": [
-                    q("¿Qué hora es *τρεις και μισή*?", "3:30", ["3:30", "2:30", "3:15"]),
-                    q("¿Qué hora es *οκτώ παρά τέταρτο*?", "7:45", ["7:45", "8:15", "8:45"]),
-                    q("¿Cómo se dice «y cuarto»?", "και τέταρτο", ["και τέταρτο", "και μισή", "παρά τέταρτο"]),
+                    q("¿Qué hora es *τρεις και μισή*?", "3:30", ["3:30", "2:30", "3:15"],
+                      why="*μισή* es «media»: las tres y media; las 2:30 son *δύο και μισή*."),
+                    q("¿Qué hora es *οκτώ παρά τέταρτο*?", "7:45", ["7:45", "8:15", "8:45"],
+                      why="*παρά* resta: ocho menos cuarto, 7:45; las 8:15 son *οκτώ και τέταρτο*."),
+                    q("¿Cómo se dice «y cuarto»?", "και τέταρτο", ["και τέταρτο", "και μισή", "παρά τέταρτο"],
+                      why="*και* suma, «y cuarto»; *παρά τέταρτο* es «menos cuarto»."),
                 ],
             },
             {
@@ -157,8 +167,10 @@ WEEK = {
                     "Para reconocer: «como a las cinco» es *κατά τις πέντε* y «hasta las cinco», *μέχρι τις πέντε*.",
                 ],
                 "q": [
-                    q("¿Cómo se dice «a las cuatro»?", "στις τέσσερις", ["στις τέσσερις", "στις τέσσερα", "είναι τέσσερις"]),
-                    q("¿Cómo se dice «a la una»?", "στη μία", ["στη μία", "στις μία", "στο ένα"]),
+                    q("¿Cómo se dice «a las cuatro»?", "στις τέσσερις", ["στις τέσσερις", "στις τέσσερα", "είναι τέσσερις"],
+                      why="*στις* es «a las», y las horas son femeninas: *τέσσερις*, no *τέσσερα*."),
+                    q("¿Cómo se dice «a la una»?", "στη μία", ["στη μία", "στις μία", "στο ένα"],
+                      why="La una es una sola: *στη*, en singular; *στις* es para todas las demás."),
                 ],
             },
             {
@@ -182,9 +194,11 @@ WEEK = {
                 "tip": "*νωρίς* es «temprano» y *αργά*, «tarde»: *Είναι νωρίς*, *Είναι πολύ αργά*. No confundas *αργά* (tarde, lo contrario de temprano) con *το απόγευμα* (la tarde, la parte del día).",
                 "more": ["*το μεσημέρι* en Grecia es largo: va más o menos de las 12 a las 4, y a esa hora se almuerza. Al despedirte podés desear *Καλό απόγευμα!* o *Καλό βράδυ!*"],
                 "q": [
-                    q("¿Cómo se dice «mañana a la mañana»?", "αύριο το πρωί", ["αύριο το πρωί", "πρωί το αύριο", "αύριο στο πρωί"]),
+                    q("¿Cómo se dice «mañana a la mañana»?", "αύριο το πρωί", ["αύριο το πρωί", "πρωί το αύριο", "αύριο στο πρωί"],
+                      why="El cuándo va sin preposición: *αύριο* y después *το πρωί*."),
                     q("¿Qué significa *αργά*?", "tarde (no temprano)", ["tarde (no temprano)", "la tarde", "mañana"]),
-                    q("Completá: *στις εννέα ___* (a las nueve de la noche)", "το βράδυ", ["το βράδυ", "στο βράδυ", "η βράδυ"]),
+                    q("Completá: *στις εννέα ___* (a las nueve de la noche)", "το βράδυ", ["το βράδυ", "στο βράδυ", "η βράδυ"],
+                      why="*βράδυ* es neutro, y el cuándo va sin *σε*: *το βράδυ*."),
                 ],
             },
             {
@@ -210,9 +224,12 @@ WEEK = {
                 "tip": "Cuatro días son números: *Δευτέρα* (segunda), *Τρίτη* (tercera), *Τετάρτη* (cuarta), *Πέμπτη* (quinta). *Παρασκευή* es «preparación» (del sábado) y *Κυριακή*, «el día del Señor».",
                 "more": ["*η εβδομάδα* (la semana) tiene adentro el siete, igual que *εβδομήντα* (70). «Esta semana» se dice *αυτή την εβδομάδα*, también en acusativo y sin preposición."],
                 "q": [
-                    q("¿Cómo se dice «el sábado» (cuándo)?", "το Σάββατο", ["το Σάββατο", "στο Σάββατο", "την Σάββατο"]),
-                    q("¿Qué día es *Τρίτη*?", "martes", ["martes", "miércoles", "jueves"]),
-                    q("Completá: *Σήμερα είναι ___.*", "Κυριακή", ["Κυριακή", "την Κυριακή", "στην Κυριακή"]),
+                    q("¿Cómo se dice «el sábado» (cuándo)?", "το Σάββατο", ["το Σάββατο", "στο Σάββατο", "την Σάββατο"],
+                      why="El cuándo va en acusativo y sin *σε*, y *Σάββατο* es neutro: *το Σάββατο*."),
+                    q("¿Qué día es *Τρίτη*?", "martes", ["martes", "miércoles", "jueves"],
+                      why="*Τρίτη* es «tercera»: el tercer día, contando desde el domingo, es el martes."),
+                    q("Completá: *Σήμερα είναι ___.*", "Κυριακή", ["Κυριακή", "την Κυριακή", "στην Κυριακή"],
+                      why="Acá decís qué día es, sin artículo; *την Κυριακή* es cuándo: «el domingo voy…»."),
                 ],
             },
             {
@@ -236,8 +253,10 @@ WEEK = {
                 "tip": "Se parece al castellano: «hablás, hablamos» → *μιλάς, μιλάμε*. Y es el mismo molde de *πάω, πας, πάει, πάμε, πάτε, πάνε*, que ya sabés.",
                 "more": ["Hay formas más cortas que vas a leer seguido: *μιλώ* (igual a *μιλάω*), *μιλά* (igual a *μιλάει*), *μιλούν* (igual a *μιλάνε*). Son las mismas personas; vos usá las de la tabla."],
                 "q": [
-                    q("Completá: *Εσύ ___ ελληνικά;*", "μιλάς", ["μιλάς", "μιλάεις", "μιλάει"]),
-                    q("Completá: *Εμείς ___ ισπανικά.*", "μιλάμε", ["μιλάμε", "μιλάουμε", "μιλάνε"]),
+                    q("Completá: *Εσύ ___ ελληνικά;*", "μιλάς", ["μιλάς", "μιλάω", "μιλάει"],
+                      why="En estos verbos *εσύ* es *-άς*: *μιλάς*; *μιλάει* es «él habla»."),
+                    q("Completá: *Εμείς ___ ισπανικά.*", "μιλάμε", ["μιλάμε", "μιλάτε", "μιλάνε"],
+                      why="*εμείς* es *-άμε*: *μιλάμε*; *μιλάνε* es «hablan»."),
                     q("¿Dónde va el acento en estos verbos?", "siempre en la *ά* de la terminación", ["siempre en la *ά* de la terminación", "en la primera sílaba", "cambia según la persona"]),
                 ],
             },
@@ -263,8 +282,10 @@ WEEK = {
                 "tip": "La persona a la que le preguntás va en acusativo, directa: *Ρωτάω τον Νίκο*, «le pregunto a Nikos». Lo mismo con *αγαπάω*: *Αγαπάω την Ελλάδα*.",
                 "q": [
                     q("¿Cómo se dice «tengo hambre»?", "Πεινάω.", ["Πεινάω.", "Έχω πεινάω.", "Διψάω."]),
-                    q("Completá: *Το πρωί η Άννα ___ στις έξι.*", "ξυπνάει", ["ξυπνάει", "ξυπνάς", "ξυπνάω"]),
-                    q("*Διψάμε* significa…", "Tenemos sed.", ["Tenemos sed.", "Tenemos hambre.", "Tienen sed."]),
+                    q("Completá: *Το πρωί η Άννα ___ στις έξι.*", "ξυπνάει", ["ξυπνάει", "ξυπνάς", "ξυπνάω"],
+                      why="Anna es «ella»: el verbo termina en *-άει*, *ξυπνάει*."),
+                    q("*Διψάμε* significa…", "Tenemos sed.", ["Tenemos sed.", "Tenemos hambre.", "Tienen sed."],
+                      why="*διψάω* es tener sed y *-άμε* es «nosotros»; «tenemos hambre» es *πεινάμε*."),
                 ],
             },
         ],
@@ -336,7 +357,7 @@ WEEK = {
         fx(1, "Έχω μάθημα στις μία.", "στις", "στη", "articulo", "La una es singular: *στη μία*.", ["Έχω μάθημα στην μία.", "Έχω μάθημα στη μια."]),
         di(1, "Αύριο είναι Κυριακή.", note="*Αύριο* empieza con *αυ*, que acá suena «av»; *Κυριακή*, con *υ* y con mayúscula."),
         # parte 2 — los verbos en -άω
-        ch(2, "Elegí la forma de μιλάω.", "Εσύ ___ αγγλικά;", "μιλάς", ["μιλάς", "μιλάει", "μιλάεις"], "Con *εσύ*: *μιλάς*. «μιλάεις» mezcla las terminaciones de *μένω*."),
+        ch(2, "Elegí la forma de μιλάω.", "Εσύ ___ αγγλικά;", "μιλάς", ["μιλάς", "μιλάει", "μιλάω"], "Con *εσύ*: *μιλάς*. «μιλάεις» mezcla las terminaciones de *μένω*."),
         ch(2, "Elegí la forma de ξυπνάω.", "Η Σοφία ___ νωρίς το πρωί.", "ξυπνάει", ["ξυπνάει", "ξυπνάω", "ξυπνάνε"], "Ella: *ξυπνάει*."),
         ch(2, "Elegí la forma de περπατάω.", "Εμείς ___ στην παραλία.", "περπατάμε", ["περπατάμε", "περπατάτε", "περπατάνε"], "Con *εμείς*: *περπατάμε*, como «caminamos»."),
         ch(2, "¿Cómo se dice?", "«Tengo sed.»", "Διψάω.", ["Διψάω.", "Έχω διψάω.", "Πεινάω."], "«Tener sed» es un verbo: *διψάω*. *πεινάω* es «tener hambre»."),

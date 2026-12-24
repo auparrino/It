@@ -51,8 +51,10 @@ WEEK = {
                 "warn": "El castellano te hace decir «tres mil» sin pensar en el género. En griego *η χιλιάδα* es femenino, así que es *τρεις χιλιάδες*, no *τρία χιλιάδες*, aunque hables de euros, que son neutros. Y mil solo es *χίλια* (o *χίλιοι, χίλιες*), sin «uno» delante: *ένα χιλιάδα* no existe.",
                 "tip": "*χίλια* está en «kilo» y «kilómetro» (semana 18). Y *η χιλιάδα* es el «millar» del castellano: un sustantivo para contar de a mil. Por eso *χιλιάδες άνθρωποι* son «miles de personas», igual que en castellano.",
                 "q": [
-                    q("«Mil mujeres» es…", "χίλιες γυναίκες", ["χίλιες γυναίκες", "χίλια γυναίκες", "χίλιοι γυναίκες"]),
-                    q("«Tres mil euros» es…", "τρεις χιλιάδες ευρώ", ["τρεις χιλιάδες ευρώ", "τρία χιλιάδες ευρώ", "τρεις χίλια ευρώ"]),
+                    q("«Mil mujeres» es…", "χίλιες γυναίκες", ["χίλιες γυναίκες", "χίλια γυναίκες", "χίλιοι γυναίκες"],
+                      why="*χίλιοι* concuerda, y *γυναίκες* es femenino: *χίλιες*."),
+                    q("«Tres mil euros» es…", "τρεις χιλιάδες ευρώ", ["τρεις χιλιάδες ευρώ", "τρία χιλιάδες ευρώ", "τρεις χίλια ευρώ"],
+                      why="*χιλιάδα* es femenina: *τρεις*, no *τρία*; y de dos mil en adelante va *χιλιάδες*."),
                 ],
             },
             {
@@ -77,9 +79,12 @@ WEEK = {
                 "tip": "En griego antiguo *μύριοι* era «diez mil» (de ahí la «miríada» del castellano): cien veces diez mil, *εκατό* × *μύριοι*, es un millón, *εκατομμύριο*. Y *δισ-* es «dos veces», el mismo «di-» de «dilema» (dos premisas) y «díptico» (dos tablas).",
                 "more": ["Sin número delante, «millones de personas» va con genitivo: *εκατομμύρια ανθρώπων*, como *χιλιάδες ανθρώπων* (también se oye *χιλιάδες άνθρωποι*)."],
                 "q": [
-                    q("«Tres millones» es…", "τρία εκατομμύρια", ["τρία εκατομμύρια", "τρεις εκατομμύρια", "τρία εκατομμύριο"]),
-                    q("*ένα δισεκατομμύριο* es…", "mil millones", ["mil millones", "un billón", "dos millones"]),
-                    q("1.300.000 es…", "ένα εκατομμύριο τριακόσιες χιλιάδες", ["ένα εκατομμύριο τριακόσιες χιλιάδες", "ένα εκατομμύριο τριακόσια χιλιάδες", "ένα εκατομμύριο τριακόσιοι χιλιάδες"]),
+                    q("«Tres millones» es…", "τρία εκατομμύρια", ["τρία εκατομμύρια", "τρεις εκατομμύρια", "τρία εκατομμύριο"],
+                      why="*εκατομμύριο* es neutro: *τρία*, y en plural, *-ια*."),
+                    q("*ένα δισεκατομμύριο* es…", "mil millones", ["mil millones", "un billón", "dos millones"],
+                      why="El *δισεκατομμύριο* griego son nueve ceros; nuestro billón tiene doce."),
+                    q("1.300.000 es…", "ένα εκατομμύριο τριακόσιες χιλιάδες", ["ένα εκατομμύριο τριακόσιες χιλιάδες", "ένα εκατομμύριο τριακόσια χιλιάδες", "ένα εκατομμύριο τριακόσιοι χιλιάδες"],
+                      why="*χιλιάδες* es femenino, y los cientos concuerdan: *τριακόσιες*."),
                 ],
             },
             {
@@ -104,8 +109,10 @@ WEEK = {
                 "warn": "No traduzcas «por ciento» palabra por palabra: no es *για εκατό* ni *σε εκατό*, es *τοις εκατό*, fijo. Y el número va en neutro: *τρία τοις εκατό, τέσσερα τοις εκατό*, no *τρεις* ni *τέσσερις*. Al escribir, la coma decimal es una coma, como en la Argentina: 2,5, no 2.5.",
                 "tip": "*κόμμα* es la «coma» del castellano: las dos vienen de la misma palabra griega, «pedazo cortado». En griego es además el partido político (semana 41): *το κόμμα* y *τα κόμματα*. Y *τοις εκατό* lo tiene el castellano escondido en «por ciento»: «sobre cada cien».",
                 "q": [
-                    q("«3 %» se lee…", "τρία τοις εκατό", ["τρία τοις εκατό", "τρεις τοις εκατό", "τρία για εκατό"]),
-                    q("«2,5» se lee…", "δύο κόμμα πέντε", ["δύο κόμμα πέντε", "δύο τελεία πέντε", "δύο και πέντε"]),
+                    q("«3 %» se lee…", "τρία τοις εκατό", ["τρία τοις εκατό", "τρεις τοις εκατό", "τρία για εκατό"],
+                      why="Los porcentajes van en neutro: *τρία*; y «por ciento» es fijo, *τοις εκατό*."),
+                    q("«2,5» se lee…", "δύο κόμμα πέντε", ["δύο κόμμα πέντε", "δύο τελεία πέντε", "δύο και πέντε"],
+                      why="El signo se lee con su nombre, *κόμμα*; *τελεία* es el punto."),
                 ],
             },
             {
@@ -130,7 +137,8 @@ WEEK = {
                 "tip": "*τέταρτο* ya lo conocías de la hora: *και τέταρτο* es «y cuarto», un cuarto de hora. Y *τέταρτος* es pariente del «tetra-» de «tetraedro» y «tetralogía».",
                 "q": [
                     q("«Un tercio de los trabajadores» es…", "το ένα τρίτο των εργαζομένων", ["το ένα τρίτο των εργαζομένων", "ο ένας τρίτος των εργαζομένων", "το ένα τρίτο στους εργαζόμενους"]),
-                    q("«Dos tercios» es…", "τα δύο τρίτα", ["τα δύο τρίτα", "οι δύο τρίτοι", "τα δύο τρίτο"]),
+                    q("«Dos tercios» es…", "τα δύο τρίτα", ["τα δύο τρίτα", "οι δύο τρίτοι", "τα δύο τρίτο"],
+                      why="Dos es plural, y todo va en neutro: *τα δύο τρίτα*."),
                 ],
             },
             {
@@ -153,7 +161,8 @@ WEEK = {
                 "warn": "En castellano «el doble» no cambia; en griego *διπλάσιος* concuerda como cualquier adjetivo: *ο μισθός είναι διπλάσιος, η τιμή είναι διπλάσια, το κόστος είναι διπλάσιο*. Mirá el sustantivo, no la frase castellana.",
                 "tip": "*-πλάσιος* se parece al «-plo» de «duplo, triple, múltiplo»: la misma idea de «tantas veces». Y *διπλός* (doble, de dos capas) está en «diploma», un papel doblado en dos, y en *ο διπλωμάτης* (semana 40), el que llevaba esos papeles.",
                 "q": [
-                    q("«El costo es el doble» es *Το κόστος είναι ___*.", "διπλάσιο", ["διπλάσιο", "διπλάσιος", "διπλάσια"]),
+                    q("«El costo es el doble» es *Το κόστος είναι ___*.", "διπλάσιο", ["διπλάσιο", "διπλάσιος", "διπλάσια"],
+                      why="*κόστος* es neutro aunque termine en *-ος*: *διπλάσιο*."),
                     q("«Pagamos el triple» es…", "Πληρώνουμε το τριπλάσιο.", ["Πληρώνουμε το τριπλάσιο.", "Πληρώνουμε τον τριπλάσιο.", "Πληρώνουμε τρίτο."]),
                 ],
             },
@@ -180,7 +189,8 @@ WEEK = {
                     "Los puntos de un porcentaje son *μονάδες* (de *η μονάδα*, la unidad): *η ανεργία μειώθηκε κατά δύο μονάδες* es que bajó, por ejemplo, del 12 % al 10 %.",
                 ],
                 "q": [
-                    q("«Subió un 3 %» es…", "αυξήθηκε κατά 3%", ["αυξήθηκε κατά 3%", "αυξήθηκε στο 3%", "αυξήθηκε από 3%"]),
+                    q("«Subió un 3 %» es…", "αυξήθηκε κατά 3%", ["αυξήθηκε κατά 3%", "αυξήθηκε στο 3%", "αυξήθηκε από 3%"],
+                      why="*κατά* dice cuánto cambió; *στο 3%* sería «hasta el 3 %»."),
                     q("*μειώθηκε από 27% σε 18%* quiere decir…", "bajó del 27 % al 18 %", ["bajó del 27 % al 18 %", "bajó un 27 %", "bajó un 18 %"]),
                 ],
             },
@@ -338,12 +348,12 @@ WEEK = {
             },
             "questions": [
                 ["Πόσο ήταν το έλλειμμα του 2009, σύμφωνα με τη νέα κυβέρνηση τον Οκτώβριο του 2009;", ["Πάνω από 12% του ΑΕΠ", "Περίπου 6% του ΑΕΠ", "Περίπου 127% του ΑΕΠ"], "Πάνω από 12% του ΑΕΠ"],
-                ["Τι ποσοστό ψήφισε «Όχι» στο δημοψήφισμα του 2015;", ["Το 61,3%", "Το 27,5%", "Το 50%"], "Το 61,3%"],
+                ["Πόσα λεφτά μπορούσε να βγάζει ο καθένας από την τράπεζα τις μέρες του δημοψηφίσματος;", ["Εξήντα ευρώ την ημέρα", "Εξήντα ευρώ την εβδομάδα", "Εκατόν δέκα ευρώ την ημέρα"], "Εξήντα ευρώ την ημέρα"],
                 ["Πόσα δισεκατομμύρια ευρώ ήταν τα δάνεια του πρώτου μνημονίου;", ["Εκατόν δέκα", "Ογδόντα έξι", "Διακόσια πενήντα"], "Εκατόν δέκα"],
             ],
             "vf": [
                 ["Η ανεργία των νέων ξεπέρασε το 50%.", "σωστό"],
-                ["Μετά το δημοψήφισμα η κυβέρνηση δεν συμφώνησε σε νέο πρόγραμμα.", "λάθος"],
+                ["Το 2018 το χρέος ήταν μικρότερο από ό,τι το 2009.", "λάθος"],
                 ["Πολλές μικρές επιχειρήσεις έκλεισαν στα χρόνια της κρίσης.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los sustantivos de cantidad (mil millones, miles, cientos) y las fracciones (un cuarto, la mitad); no los números sueltos",

@@ -46,9 +46,12 @@ WEEK = {
                 "warn": "Como en castellano «debido a la crisis» no cambia nada, el reflejo es poner acusativo, como con *σε* o *με*: *λόγω την κρίση*: va genitivo, *λόγω της κρίσης*. Y «cuyo» concuerda con lo poseído en castellano («cuyas tierras»), pero *του οποίου* concuerda con el dueño: *ο αγρότης, του οποίου τα χωράφια…*.",
                 "tip": "*η ελληνομάθεια* es *Έλληνας* + *μαθαίνω*: «saber griego». La misma raíz de *μάθημα* dio «matemática», que al principio era simplemente «lo que se aprende», y «polimatía», saber de muchas cosas.",
                 "q": [
-                    q("«Debido a la huelga» es…", "λόγω της απεργίας", ["λόγω της απεργίας", "λόγω την απεργία", "λόγω η απεργία"]),
-                    q("*Η χώρα ___ ζω είναι η Ελλάδα.*", "στην οποία", ["στην οποία", "στον οποίο", "που στην"]),
-                    q("«Contra la ley» es…", "κατά του νόμου", ["κατά του νόμου", "κατά τον νόμο", "προς τον νόμο"]),
+                    q("«Debido a la huelga» es…", "λόγω της απεργίας", ["λόγω της απεργίας", "λόγω την απεργία", "λόγω η απεργία"],
+                      why="*λόγω* pide genitivo: *της απεργίας*."),
+                    q("*Η χώρα ___ ζω είναι η Ελλάδα.*", "στην οποία", ["στην οποία", "στον οποίο", "που στην"],
+                      why="*χώρα* es femenina y se vive «en»: *στην οποία*."),
+                    q("«Contra la ley» es…", "κατά του νόμου", ["κατά του νόμου", "κατά τον νόμο", "προς τον νόμο"],
+                      why="*κατά* con genitivo es «contra»; con acusativo, «según»."),
                 ],
             },
             {
@@ -72,7 +75,8 @@ WEEK = {
                 "tip": "*η δημοσκόπηση* (la encuesta) es *δήμος* (el pueblo) + *σκοπώ* (mirar): «mirar al pueblo». *σκοπώ* está en «telescopio» y «microscopio»; *δήμος*, en «democracia» y «demografía».",
                 "q": [
                     q("*___ βροχές στην Κρήτη.*", "Αναμένονται", ["Αναμένονται", "Αναμένεται", "Θα αναμένεται"]),
-                    q("«Mil empresas» es…", "χίλιες επιχειρήσεις", ["χίλιες επιχειρήσεις", "χίλιοι επιχειρήσεις", "χίλια επιχειρήσεις"]),
+                    q("«Mil empresas» es…", "χίλιες επιχειρήσεις", ["χίλιες επιχειρήσεις", "χίλιοι επιχειρήσεις", "χίλια επιχειρήσεις"],
+                      why="*επιχειρήσεις* es femenino plural: *χίλιες*."),
                     q("*Οι τιμές αυξήθηκαν* → en un titular…", "Αύξηση των τιμών", ["Αύξηση των τιμών", "Αύξηση από τις τιμές", "Αυξημένη τις τιμές"]),
                 ],
             },
@@ -97,9 +101,11 @@ WEEK = {
                 "warn": "*παρ' όλα αυτά* va solo, entre dos oraciones; *παρόλο που* abre una oración y lleva verbo: *Παρόλο που βρέχει, θα βγω*. Y «dudo que venga» se dice, sobre todo, *αμφιβάλλω αν θα έρθει* (*αμφιβάλλω ότι* también se oye, pero suena flojo). En la ortografía, no escribas *γράψο*: la primera persona de *να γράψω* termina en *-ω*, como la de *γράφω*.",
                 "tip": "*ο πρόλογος* y *ο επίλογος* los tenés en castellano: «prólogo» y «epílogo», lo que se dice antes (*προ-*) y lo que se dice encima, al final (*επι-*). *η επιστολή* es la «epístola»: *επι-* + *στέλνω*, lo que se manda.",
                 "q": [
-                    q("Para cerrar un ensayo:", "Εν κατακλείδι", ["Εν κατακλείδι", "Καταρχάς", "Αφενός"]),
+                    q("Para cerrar un ensayo:", "Εν κατακλείδι", ["Εν κατακλείδι", "Καταρχάς", "Αφενός"],
+                      why="*Εν κατακλείδι* cierra; *Καταρχάς* abre y *Αφενός* anuncia dos mitades."),
                     q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω ότι έρθει.", "Αμφιβάλλω να έρθει."]),
-                    q("¿Cuál está bien escrita?", "η αλληλεγγύη", ["η αλληλεγγύη", "η αληλεγύη", "η αλληλεγύη"]),
+                    q("¿Cuál está bien escrita?", "η αλληλεγγύη", ["η αλληλεγγύη", "η αληλεγύη", "η αλληλεγύη"],
+                      why="La primera *λ* es doble, como en *άλλος*, y el *-γγ-* viene de *εγγύη*, «garantía»."),
                 ],
             },
             {
@@ -123,7 +129,8 @@ WEEK = {
                 "warn": "No pongas *θα* después de *ακόμα κι αν*: *ακόμα κι αν βρέξει*, no *ακόμα κι αν θα βρέξει*. Y *ξέρω* no tiene perfecto ni pluscuamperfecto: «si lo hubiera sabido» es *αν το ήξερα* o *αν το είχα μάθει*.",
                 "tip": "*η υπόθεση* es la «hipótesis» del castellano, letra por letra: *υπό* (debajo) + *θέση* (lo puesto): lo que se pone debajo, para sostener lo demás. La misma *θέση* está en «tesis», «síntesis» y «prótesis».",
                 "q": [
-                    q("«Aunque llueva mañana, salimos» es…", "Ακόμα κι αν βρέξει αύριο, θα βγούμε.", ["Ακόμα κι αν βρέξει αύριο, θα βγούμε.", "Αν και βρέχει αύριο, θα βγούμε.", "Ακόμα κι αν θα βρέξει αύριο, θα βγούμε."]),
+                    q("«Aunque llueva mañana, salimos» es…", "Ακόμα κι αν βρέξει αύριο, θα βγούμε.", ["Ακόμα κι αν βρέξει αύριο, θα βγούμε.", "Αν και βρέχει αύριο, θα βγούμε.", "Ακόμα κι αν θα βρέξει αύριο, θα βγούμε."],
+                      why="Puede pasar o no: *Ακόμα κι αν* y el tema de *θα*, sin el *θα*."),
                     q("«Debe de haberse ido» es…", "θα πρέπει να έφυγε", ["θα πρέπει να έφυγε", "θα πρέπει να φύγει", "θα έπρεπε να φύγει"]),
                 ],
             },
@@ -149,8 +156,10 @@ WEEK = {
                 "warn": "No traduzcas la expresión palabra por palabra: *βρέχει καρεκλοπόδαρα* es «llueve a cántaros», y *τα κάνω θάλασσα* no tiene nada que ver con el mar. Y *ρε* a un desconocido o a un examinador suena grosero: con él, *κύριε* y *εσείς*.",
                 "tip": "*η ειρωνεία* es la «ironía», y viene de Sócrates: *είρων* era el que se hacía el que no sabía, como él en los diálogos de Platón. Su «ironía socrática» es preguntar como un ignorante para que el otro descubra que no sabe.",
                 "q": [
-                    q("«Ni siquiera me llamó» es…", "Δεν μου τηλεφώνησε καν.", ["Δεν μου τηλεφώνησε καν.", "Δεν μου τηλεφώνησε μάλιστα.", "Δεν μου τηλεφώνησε άραγε."]),
-                    q("En una carta formal, en vez de *μου τη δίνει*, escribís…", "με ενοχλεί", ["με ενοχλεί", "μου τη δίνει πολύ", "τα κάνω θάλασσα"]),
+                    q("«Ni siquiera me llamó» es…", "Δεν μου τηλεφώνησε καν.", ["Δεν μου τηλεφώνησε καν.", "Δεν μου τηλεφώνησε μάλιστα.", "Δεν μου τηλεφώνησε άραγε."],
+                      why="«Ni siquiera» es *δεν … καν*; *μάλιστα* es «encima» y *άραγε*, «me pregunto»."),
+                    q("En una carta formal, en vez de *μου τη δίνει*, escribís…", "με ενοχλεί", ["με ενοχλεί", "μου τη δίνει πολύ", "τα κάνω θάλασσα"],
+                      why="*μου τη δίνει* es de confianza; lo neutro es *με ενοχλεί*, «me molesta»."),
                 ],
             },
             {
@@ -197,7 +206,8 @@ WEEK = {
                 "warn": "En la mediación, el castellano empuja al calco. «Tener lugar» no es *έχω τόπο*: es *γίνεται*. «Tener en cuenta» no es *έχω σε λογαριασμό*: es *λαμβάνω υπόψη*. Y en la *περίληψη* no metas tu opinión ni *εγώ*: es lo que dice el otro.",
                 "tip": "*η περίληψη* es *περί* (alrededor) + *λαμβάνω* (tomar): abarcar el texto entero con una mano. De *λαμβάνω* vienen la «sílaba» (*συλλαβή*, letras tomadas juntas) y la «epilepsia» (*επιληψία*, «ser agarrado»).",
                 "q": [
-                    q("¿Cuál va en una περίληψη?", "Ο συγγραφέας τονίζει ότι η γήρανση είναι πρόκληση.", ["Ο συγγραφέας τονίζει ότι η γήρανση είναι πρόκληση.", "«Η γήρανση είναι πρόκληση», μου είπε.", "Εγώ πιστεύω ότι η γήρανση είναι πρόκληση."]),
+                    q("¿Cuál va en una περίληψη?", "Ο συγγραφέας τονίζει ότι η γήρανση είναι πρόκληση.", ["Ο συγγραφέας τονίζει ότι η γήρανση είναι πρόκληση.", "«Η γήρανση είναι πρόκληση», μου είπε.", "Εγώ πιστεύω ότι η γήρανση είναι πρόκληση."],
+                      why="El resumen cuenta lo que dice el autor, en tercera persona y sin citas."),
                     q("*Οι τιμές αυξήθηκαν* en estilo nominal:", "η αύξηση των τιμών", ["η αύξηση των τιμών", "η αυξημένη τιμή", "οι τιμές αύξηση"]),
                 ],
             },
@@ -220,7 +230,8 @@ WEEK = {
                 "tip": "*το διαγώνισμα* viene de *ο αγώνας*, la competencia: de ahí «agonía» (la última lucha), «antagonista» y «protagonista», *πρώτος* + *αγωνιστής*, el que lucha primero. Esta semana, el protagonista sos vos.",
                 "q": [
                     q("*Κατανόηση προφορικού λόγου* es…", "la comprensión oral", ["la comprensión oral", "la expresión oral", "la comprensión escrita"]),
-                    q("La consigna del examen es…", "η εκφώνηση", ["η εκφώνηση", "η επίδοση", "η ευχέρεια"]),
+                    q("La consigna del examen es…", "η εκφώνηση", ["η εκφώνηση", "η επίδοση", "η ευχέρεια"],
+                      why="*εκφώνηση* es la consigna; *επίδοση* es el rendimiento y *ευχέρεια*, la fluidez."),
                 ],
             },
         ],
@@ -376,7 +387,7 @@ WEEK = {
             "questions": [
                 ["Με ποια χώρα υπέγραψε η Ελλάδα συμφωνία για εργάτες το 1960;", ["με τη Γερμανία", "με την Αυστραλία", "με την Αλβανία"], "με τη Γερμανία"],
                 ["Από ποια χώρα πέρασαν με βάρκες οι πρόσφυγες το 2015;", ["από την Τουρκία", "από την Αλβανία", "από τη Γερμανία"], "από την Τουρκία"],
-                ["Ποια πρόκληση συνδέεται με τους θανάτους και τις γεννήσεις;", ["η γήρανση", "η φυγή των νέων", "η ιθαγένεια"], "η γήρανση"],
+                ["Τι έδωσε ο νόμος του 2010 στα παιδιά των μεταναστών;", ["Δικαίωμα στην ελληνική ιθαγένεια", "Θέση στα ελληνικά σχολεία", "Δουλειά στα χωράφια"], "Δικαίωμα στην ελληνική ιθαγένεια"],
             ],
             "vf": [
                 ["Το 2021 οι κάτοικοι της Ελλάδας ήταν λιγότεροι από ό,τι το 2011.", "σωστό"],
@@ -422,7 +433,7 @@ WEEK = {
                 "αντικαθιστά": "reemplaza",
             },
             "questions": [
-                ["Σύμφωνα με τον Αριστοτέλη, ποιος είναι πολίτης;", ["όποιος συμμετέχει στη δικαιοσύνη και στην εξουσία", "όποιος απλώς μένει σε μια πόλη", "όποιος έχει πολλά χρήματα"], "όποιος συμμετέχει στη δικαιοσύνη και στην εξουσία"],
+                ["Τι όριζε ο νόμος του Περικλή το 451 π.Χ.;", ["πολίτης είναι μόνο όποιος έχει πατέρα και μητέρα Αθηναίους", "πολίτης γίνεται και ο ξένος που δουλεύει στην πόλη", "πολίτης είναι όποιος πολέμησε για την Αθήνα"], "πολίτης είναι μόνο όποιος έχει πατέρα και μητέρα Αθηναίους"],
                 ["Τι έκανε ο Καρακάλλας το 212 μ.Χ.;", ["έδωσε τη ρωμαϊκή ιθαγένεια σχεδόν σε όλους τους ελεύθερους κατοίκους", "έγραψε το τρίτο βιβλίο των «Πολιτικών»", "έκλεισε την αγορά της Αθήνας"], "έδωσε τη ρωμαϊκή ιθαγένεια σχεδόν σε όλους τους ελεύθερους κατοίκους"],
                 ["Σε ποιες εκλογές δεν ψηφίζει ένας Έλληνας που ζει στη Γαλλία;", ["στις εθνικές εκλογές της Γαλλίας", "στις δημοτικές εκλογές", "στις ευρωπαϊκές εκλογές"], "στις εθνικές εκλογές της Γαλλίας"],
             ],

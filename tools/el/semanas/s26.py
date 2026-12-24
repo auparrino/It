@@ -52,8 +52,10 @@ WEEK = {
                 "warn": "En castellano «lo vi» y «le di» ya separan los dos pronombres; en griego la diferencia es una letra: *τον είδα* (lo vi), *του έδωσα* (le di). Y ojo con el «le» que duplicamos en el Río de la Plata («le di el pasaje a Nikos»): en griego alcanza con *έδωσα το εισιτήριο στον Νίκο*.",
                 "tip": "*μας* y *σας* sirven para las dos series, y *του / της / τους* son los mismos posesivos de la semana 8: *το σπίτι του* (su casa), *του έδωσα* (le di). La forma no cambia; cambia el lugar: después del sustantivo o delante del verbo.",
                 "q": [
-                    q("«No lo encontré» (el pasaje, *το εισιτήριο*) es…", "δεν το βρήκα", ["δεν το βρήκα", "δεν βρήκα το", "δεν του βρήκα"]),
-                    q("¿Qué significa *της έγραψα*?", "le escribí (a ella)", ["le escribí (a ella)", "la escribí", "me escribió"]),
+                    q("«No lo encontré» (el pasaje, *το εισιτήριο*) es…", "δεν το βρήκα", ["δεν το βρήκα", "δεν βρήκα το", "δεν του βρήκα"],
+                      why="El pasaje es neutro, *το*, y va entre *δεν* y el verbo."),
+                    q("¿Qué significa *της έγραψα*?", "le escribí (a ella)", ["le escribí (a ella)", "la escribí", "me escribió"],
+                      why="*της* es «a ella» y *-α*, «yo»: le escribí."),
                     q("«Me lo dio» es…", "μου το έδωσε", ["μου το έδωσε", "το μου έδωσε", "με το έδωσε"]),
                 ],
             },
@@ -83,9 +85,12 @@ WEEK = {
                 "warn": "El error del hispanohablante es traducir el «de» con *από*: «la casa de María» no es *το σπίτι από τη Μαρία*, es *το σπίτι της Μαρίας*. *από* queda para el origen: *είμαι από την Αργεντινή*. Y el nombre propio no pierde su artículo: *της Μαρίας*, *του Νίκου*.",
                 "tip": "*ο ναύτης* es el de «náutico» y el de «astronauta», que es un marinero de las estrellas. Y *η ναυμαχία* es *ναυ-* (nave) + *μάχη* (batalla): la misma *-maquia* de «tauromaquia».",
                 "q": [
-                    q("«La vista de la montaña» es *η θέα…*", "του βουνού", ["του βουνού", "το βουνό", "από βουνό"]),
-                    q("¿Cuál es el genitivo plural de *ο ναύτης*?", "των ναυτών", ["των ναυτών", "τους ναύτες", "του ναύτη"]),
-                    q("«El plan de Eleni» es…", "το σχέδιο της Ελένης", ["το σχέδιο της Ελένης", "το σχέδιο η Ελένη", "της Ελένης σχέδιο το"]),
+                    q("«La vista de la montaña» es *η θέα…*", "του βουνού", ["του βουνού", "το βουνό", "από βουνό"],
+                      why="«De la montaña» es genitivo, y *βουνό* es neutro: *του βουνού*."),
+                    q("¿Cuál es el genitivo plural de *ο ναύτης*?", "των ναυτών", ["των ναυτών", "τους ναύτες", "του ναύτη"],
+                      why="En plural todos llevan *των* y *-ών*: *των ναυτών*."),
+                    q("«El plan de Eleni» es…", "το σχέδιο της Ελένης", ["το σχέδιο της Ελένης", "το σχέδιο η Ελένη", "της Ελένης σχέδιο το"],
+                      why="El dueño va atrás y en genitivo: *της Ελένης*, con su *-ς*."),
                 ],
             },
             {
@@ -111,8 +116,10 @@ WEEK = {
                 "warn": "Con *μην* no va el imperativo: *μην έλα* no existe, es *μην έρθεις*. Y la negación de una orden es *μην*, no *δεν*: *δεν* niega lo que pasa (*δεν έρχεται*, «no viene»); *μην*, lo que no querés que pase.",
                 "tip": "En la calle vas a oír el imperativo corto delante del pronombre: *δώσ' μου* por *δώσε μου*, *φέρ' το* por *φέρε το*. Es lo mismo, dicho rápido.",
                 "q": [
-                    q("A un amigo: «¡Vení!»", "Έλα!", ["Έλα!", "Ελάτε!", "Έρθεις!"]),
-                    q("«No digas nada» es…", "Μην πεις τίποτα.", ["Μην πεις τίποτα.", "Δεν πες τίποτα.", "Μην πες τίποτα."]),
+                    q("A un amigo: «¡Vení!»", "Έλα!", ["Έλα!", "Ελάτε!", "Έρθεις!"],
+                      why="A uno solo, de vos: *Έλα*; *Ελάτε* es para varios o para usted."),
+                    q("«No digas nada» es…", "Μην πεις τίποτα.", ["Μην πεις τίποτα.", "Δεν πες τίποτα.", "Μην πες τίποτα."],
+                      why="Para prohibir va *μην* y la forma de *να*, *πεις*; *πες* es la orden."),
                     q("¿Dónde va el pronombre en «decime»?", "detrás: *πες μου*", ["detrás: *πες μου*", "delante: *μου πες*", "no lleva pronombre"]),
                 ],
             },
@@ -149,8 +156,10 @@ WEEK = {
                     "Los verbos en -ιέμαι de la semana 25, en presente: *βαριέμαι, βαριέσαι, βαριέται, βαριόμαστε, βαριέστε, βαριούνται*.",
                 ],
                 "q": [
-                    q("¿Cuál es el aoristo de *σηκώνομαι* (yo)?", "σηκώθηκα", ["σηκώθηκα", "σηκωθώ", "σηκωνόμουν"]),
-                    q("«Visitamos» (ayer) es…", "επισκεφτήκαμε", ["επισκεφτήκαμε", "επισκεπτόμαστε", "επισκεφτούμε"]),
+                    q("¿Cuál es el aoristo de *σηκώνομαι* (yo)?", "σηκώθηκα", ["σηκώθηκα", "σηκωθώ", "σηκωνόμουν"],
+                      why="*σηκώθηκα* es «me levanté»; *σηκωνόμουν* es «me levantaba»."),
+                    q("«Visitamos» (ayer) es…", "επισκεφτήκαμε", ["επισκεφτήκαμε", "επισκεπτόμαστε", "επισκεφτούμε"],
+                      why="*-ήκαμε* es «nosotros», ayer; *επισκεπτόμαστε* es presente."),
                     q("«Vencieron al enemigo» es…", "νίκησαν τον εχθρό", ["νίκησαν τον εχθρό", "κέρδισαν ο εχθρός", "νίκησαν του εχθρού"]),
                 ],
             },
@@ -179,9 +188,12 @@ WEEK = {
                 "warn": "«Estaba leyendo» no se arma con dos verbos: es el imperfecto solo, *διάβαζα*. Y cuando el tiempo está cerrado (*δέκα ώρες*, *όλη μέρα*, *για δύο ώρες*) va el aoristo, igual que en castellano: «dormí diez horas», *κοιμήθηκα δέκα ώρες*.",
                 "tip": "Las palabras que avisan: *κάθε μέρα, πάντα, συχνά, ενώ, όταν ήμουν παιδί* llaman al imperfecto; *ξαφνικά, μια φορά, χθες στις οκτώ, τελικά* llaman al aoristo.",
                 "q": [
-                    q("*Διάβαζα όταν ξαφνικά ___ το τηλέφωνο.*", "χτύπησε", ["χτύπησε", "χτυπούσε", "χτυπάει"]),
-                    q("«Íbamos todos los veranos» es *κάθε καλοκαίρι…*", "πηγαίναμε", ["πηγαίναμε", "πήγαμε", "θα πάμε"]),
-                    q("«No vino nadie» es…", "δεν ήρθε κανείς", ["δεν ήρθε κανείς", "ήρθε κανείς", "δεν ήρθε κάποιος"]),
+                    q("*Διάβαζα όταν ξαφνικά ___ το τηλέφωνο.*", "χτύπησε", ["χτύπησε", "χτυπούσε", "χτυπάει"],
+                      why="*ξαφνικά* trae lo que corta: aoristo, *χτύπησε*."),
+                    q("«Íbamos todos los veranos» es *κάθε καλοκαίρι…*", "πηγαίναμε", ["πηγαίναμε", "πήγαμε", "θα πάμε"],
+                      why="«Todos los veranos» es costumbre: *πηγαίναμε*; *πήγαμε* es una vez."),
+                    q("«No vino nadie» es…", "δεν ήρθε κανείς", ["δεν ήρθε κανείς", "ήρθε κανείς", "δεν ήρθε κάποιος"],
+                      why="*κανείς* necesita el *δεν*; *κάποιος* es «alguien»."),
                 ],
             },
             {
@@ -232,8 +244,10 @@ WEEK = {
                 "tip": "*μεγάλος* es el *mega-* de «megáfono» y «megalómano». Y fijate que en el superlativo «de Grecia» va en genitivo, sin preposición: *το ψηλότερο βουνό της Ελλάδας*.",
                 "q": [
                     q("«Más grande que la casa» es *πιο μεγάλο…*", "από το σπίτι", ["από το σπίτι", "που το σπίτι", "ότι το σπίτι"]),
-                    q("¿Cuál es el comparativo de *καλός*?", "καλύτερος", ["καλύτερος", "χειρότερος", "περισσότερος"]),
-                    q("«La mejor vista» es…", "η καλύτερη θέα", ["η καλύτερη θέα", "πιο καλύτερη θέα", "η θέα από καλή"]),
+                    q("¿Cuál es el comparativo de *καλός*?", "καλύτερος", ["καλύτερος", "χειρότερος", "περισσότερος"],
+                      why="*καλός* cambia entero: *καλύτερος*; *χειρότερος* es «peor»."),
+                    q("«La mejor vista» es…", "η καλύτερη θέα", ["η καλύτερη θέα", "πιο καλύτερη θέα", "η θέα από καλή"],
+                      why="El artículo más *καλύτερη* es «la mejor»; *-τερη* ya dice «más», sin *πιο*."),
                 ],
             },
             {
@@ -390,7 +404,7 @@ WEEK = {
             },
             "questions": [
                 ["¿Por qué pudieron los persas pasar las Termópilas?", ["Porque alguien de la zona les mostró un camino por la montaña", "Porque los espartanos se fueron a Atenas", "Porque llegaron con barcos por el mar"], "Porque alguien de la zona les mostró un camino por la montaña"],
-                ["¿Qué encontraron los persas cuando entraron en Atenas?", ["Una ciudad casi vacía", "Un ejército más grande que el de ellos", "La flota griega en el puerto"], "Una ciudad casi vacía"],
+                ["¿Para qué escribió Heródoto, según él mismo?", ["Para que no se olvidaran las grandes obras", "Para que los griegos volvieran a la guerra", "Para mostrar que los persas eran bárbaros"], "Para que no se olvidaran las grandes obras"],
                 ["Según el texto, ¿para qué servía pelear en el estrecho de Salamina?", ["Ahí la flota grande del enemigo no tenía lugar", "Ahí el mar era más tranquilo", "Desde ahí se veía mejor al enemigo"], "Ahí la flota grande del enemigo no tenía lugar"],
             ],
             "vf": [

@@ -48,9 +48,12 @@ WEEK = {
                 "warn": "El calco del castellano no funciona: *θέλω πάω* está mal, falta *να*. Y el segundo verbo no queda quieto: *θέλεις να πας*. Si decís *θέλεις να πάω*, estás diciendo «querés que yo vaya».",
                 "tip": "*Να* no lleva acento y no cambia nunca. Pensalo como el «que» de «quiero que vaya».",
                 "q": [
-                    q("¿Cómo se dice «quiero ir»?", "θέλω να πάω", ["θέλω να πάω", "θέλω πάω", "θέλω να πάει"]),
-                    q("¿Qué significa *Θέλουν να πάνε*?", "Quieren ir.", ["Quieren ir.", "Queremos ir.", "Quiere ir."]),
-                    q("¿Qué significa *Θέλεις να πάω*?", "Querés que yo vaya.", ["Querés que yo vaya.", "Querés ir.", "Quiero que vayas."]),
+                    q("¿Cómo se dice «quiero ir»?", "θέλω να πάω", ["θέλω να πάω", "θέλω πάω", "θέλω να πάει"],
+                      why="Quiero yo y voy yo: los dos verbos van en «yo», unidos por *να*."),
+                    q("¿Qué significa *Θέλουν να πάνε*?", "Quieren ir.", ["Quieren ir.", "Queremos ir.", "Quiere ir."],
+                      why="Los dos verbos terminan en «ellos»: quieren ellos y van ellos."),
+                    q("¿Qué significa *Θέλεις να πάω*?", "Querés que yo vaya.", ["Querés que yo vaya.", "Querés ir.", "Quiero que vayas."],
+                      why="*θέλεις* es «vos querés» y *πάω* es «yo voy»: son dos personas distintas."),
                 ],
             },
             {
@@ -74,8 +77,10 @@ WEEK = {
                 "more": ["Pensá en «compraba» y «compré»: el mismo verbo, visto por dentro o visto entero. *Αγοράζω* y *αγοράσω* son eso mismo, pero sin que importe el tiempo."],
                 "q": [
                     q("¿Cómo muestra la acción el tema del aoristo?", "entera, una vez", ["entera, una vez", "como algo que se repite", "siempre en el pasado"]),
-                    q("«Quiero leer todas las noches»: ¿qué tema va?", "el del presente: να διαβάζω", ["el del presente: να διαβάζω", "el del aoristo: να διαβάσω", "da lo mismo"]),
-                    q("¿Cuál es el tema del aoristo de *αγοράζω*?", "αγοράσω", ["αγοράσω", "αγοράζω", "αγοράω"]),
+                    q("«Quiero leer todas las noches»: ¿qué tema va?", "el del presente: να διαβάζω", ["el del presente: να διαβάζω", "el del aoristo: να διαβάσω", "da lo mismo"],
+                      why="«Todas las noches» es costumbre: tema del presente, *να διαβάζω*."),
+                    q("¿Cuál es el tema del aoristo de *αγοράζω*?", "αγοράσω", ["αγοράσω", "αγοράζω", "αγοράζει"],
+                      why="El *-ζω* se cambia por *-σω*: *αγοράζω*, *αγοράσω*."),
                 ],
             },
             {
@@ -98,8 +103,10 @@ WEEK = {
                 "warn": "El acento no se mueve: *αγοράσω, αγοράσεις, αγοράσουμε*. Y como en el presente, «vos» y «él» solo se distinguen por la *ς* final: *αγοράσεις* / *αγοράσει*.",
                 "tip": "Tres para arrancar: *αγοράζω → αγοράσω*, *πληρώνω → πληρώσω*, *κλείνω → κλείσω*.",
                 "q": [
-                    q("¿Cuál es el tema del aoristo de *πληρώνω*?", "πληρώσω", ["πληρώσω", "πληρώνσω", "πληρώξω"]),
-                    q("¿Cómo se dice «queremos comprar»?", "θέλουμε να αγοράσουμε", ["θέλουμε να αγοράσουμε", "θέλουμε να αγοράσω", "θέλουμε αγοράσουμε"]),
+                    q("¿Cuál es el tema del aoristo de *πληρώνω*?", "πληρώσω", ["πληρώσω", "πληρώνω", "πληρώνει"],
+                      why="La *ν* cae delante de la *σ*: *πληρώνω*, *πληρώσω*."),
+                    q("¿Cómo se dice «queremos comprar»?", "θέλουμε να αγοράσουμε", ["θέλουμε να αγοράσουμε", "θέλουμε να αγοράσω", "θέλουμε αγοράσουμε"],
+                      why="Los dos verbos van en «nosotros», unidos por *να*: *να αγοράσουμε*."),
                 ],
             },
             {
@@ -120,9 +127,10 @@ WEEK = {
                 "warn": "*Παίζω* y *διαβάζω* terminan igual y no hacen lo mismo: *παίξω*, pero *διαβάσω*. No hay regla: los verbos en *-ζω* se aprenden con su tema.",
                 "tip": "Acordate de las letras dobles: *ψ* suena «ps» y *ξ* suena «ks». Por eso *γράψω* y *ανοίξω* también llevan su *σ*, escondida adentro.",
                 "q": [
-                    q("¿Cuál es el tema del aoristo de *γράφω*?", "γράψω", ["γράψω", "γράφσω", "γράξω"]),
-                    q("¿Cuál es el tema del aoristo de *παίζω*?", "παίξω", ["παίξω", "παίσω", "παίψω"]),
-                    q("¿Cómo se dice «quiere trabajar»?", "θέλει να δουλέψει", ["θέλει να δουλέψει", "θέλει να δουλέψω", "θέλει δουλεύει"]),
+                    q("¿Cuál es el tema del aoristo de *γράφω*?", "γράψω", ["γράψω", "γράφω", "γράφει"]),
+                    q("¿Cuál es el tema del aoristo de *παίζω*?", "παίξω", ["παίξω", "παίζω", "παίζει"]),
+                    q("¿Cómo se dice «quiere trabajar»?", "θέλει να δουλέψει", ["θέλει να δουλέψει", "θέλει να δουλέψω", "θέλει δουλεύει"],
+                      why="Quiere él y trabaja él: *να* y la forma de «él», *δουλέψει*."),
                 ],
             },
             {
@@ -145,9 +153,10 @@ WEEK = {
                 "warn": "Dos verbos en *-άω* se escapan de la regla: *πεινάω* y *διψάω* hacen *-άσω*. Y los verbos en *-μαι* de la semana pasada arman este tema de otra manera, que se ve más adelante: por ahora, de ellos, solo *έρχομαι*.",
                 "tip": "*Μένω* y *μείνω* suenan casi igual; la diferencia se ve al escribir: *ε* contra *ει*. *Μένω* es «vivo» y también «me quedo».",
                 "q": [
-                    q("¿Cuál es el tema del aoristo de *μιλάω*?", "μιλήσω", ["μιλήσω", "μιλάσω", "μιλέψω"]),
+                    q("¿Cuál es el tema del aoristo de *μιλάω*?", "μιλήσω", ["μιλήσω", "μιλάω", "μιλάει"]),
                     q("¿Cuál de estos verbos NO cambia después de *να*?", "περιμένω", ["περιμένω", "μένω", "ρωτάω"]),
-                    q("¿Cómo se dice «queremos quedarnos»?", "θέλουμε να μείνουμε", ["θέλουμε να μείνουμε", "θέλουμε να μένσουμε", "θέλουμε να μείνω"]),
+                    q("¿Cómo se dice «queremos quedarnos»?", "θέλουμε να μείνουμε", ["θέλουμε να μείνουμε", "θέλουμε μείνουμε", "θέλουμε να μείνω"],
+                      why="El aoristo de *μένω* es *μείνω*, y quieren y se quedan los mismos: *να μείνουμε*."),
                 ],
             },
             {
@@ -176,8 +185,10 @@ WEEK = {
                     "*Παίρνω* es «tomar» un colectivo, un taxi o una cosa, y también «comprar, llevarse»: *παίρνω ένα εισιτήριο*. Con una bebida, *παίρνω* es pedirla o llevársela (*παίρνω έναν καφέ*); tomársela es *πίνω*.",
                 ],
                 "q": [
-                    q("¿De qué verbo es *δω*?", "βλέπω (ver)", ["βλέπω (ver)", "λέω (decir)", "πίνω (tomar)"]),
-                    q("¿Cómo se dice «queremos comer»?", "θέλουμε να φάμε", ["θέλουμε να φάμε", "θέλουμε να τρώσουμε", "θέλουμε να φάω"]),
+                    q("¿De qué verbo es *δω*?", "βλέπω (ver)", ["βλέπω (ver)", "λέω (decir)", "πίνω (tomar)"],
+                      why="*δω* sale de *βλέπω*; *πω* es de *λέω* y *πιω*, de *πίνω*."),
+                    q("¿Cómo se dice «queremos comer»?", "θέλουμε να φάμε", ["θέλουμε να φάμε", "θέλουμε φάμε", "θέλουμε να φάω"],
+                      why="*τρώω* cambia entero, *φάω*, y «nosotros» es *φάμε*."),
                     q("¿Qué significa *Θέλω να πω κάτι*?", "Quiero decir algo.", ["Quiero decir algo.", "Quiero tomar algo.", "Quiero ver algo."]),
                 ],
             },
@@ -201,8 +212,10 @@ WEEK = {
                 "warn": "No lo conjugues como *θέλω*: el acento va siempre al final (*μπορώ, μπορείς, μπορεί*), y «nosotros» y «ellos» llevan *ου*: *μπορούμε, μπορούν*.",
                 "tip": "*Δεν μπορώ* solo ya es una respuesta completa: «no puedo».",
                 "q": [
-                    q("¿Cómo se dice «podemos»?", "μπορούμε", ["μπορούμε", "μπορώμε", "μπόρουμε"]),
-                    q("Querés pedirle un favor a un amigo. ¿Cómo empezás?", "Μπορείς να…;", ["Μπορείς να…;", "Μπορώ να…;", "Μπορεί να…;"]),
+                    q("¿Cómo se dice «podemos»?", "μπορούμε", ["μπορούμε", "μπορείτε", "μπορούν"],
+                      why="«Nosotros» es *-ούμε*, con la fuerza en la *ού*: *μπορούμε*."),
+                    q("Querés pedirle un favor a un amigo. ¿Cómo empezás?", "Μπορείς να…;", ["Μπορείς να…;", "Μπορώ να…;", "Μπορεί να…;"],
+                      why="El que puede es él, y lo tratás de vos: *Μπορείς να…;*"),
                 ],
             },
             {
@@ -225,8 +238,10 @@ WEEK = {
                 "warn": "«Tengo que» no se conjuga: no existen *πρέπω* ni *πρέπεις*. Siempre *πρέπει*, y la persona va en el otro verbo.",
                 "tip": "Funciona como nuestro «hay que», pero diciendo quién: «hay que que-yo-pague».",
                 "q": [
-                    q("¿Cómo se dice «tenés que ir»?", "πρέπει να πας", ["πρέπει να πας", "πρέπεις να πας", "πρέπει να πάω"]),
-                    q("¿Qué significa *Πρέπει να περιμένουμε*?", "Tenemos que esperar.", ["Tenemos que esperar.", "Tengo que esperar.", "Podemos esperar."]),
+                    q("¿Cómo se dice «tenés que ir»?", "πρέπει να πας", ["πρέπει να πας", "πρέπεις να πας", "πρέπει να πάω"],
+                      why="*πρέπει* no cambia nunca; «vos» lo dice el segundo verbo, *πας*."),
+                    q("¿Qué significa *Πρέπει να περιμένουμε*?", "Tenemos que esperar.", ["Tenemos que esperar.", "Tengo que esperar.", "Podemos esperar."],
+                      why="*περιμένουμε* es «nosotros»; *πρέπει* es «hay que», y «podemos» sería *μπορούμε*."),
                 ],
             },
             {
@@ -255,8 +270,10 @@ WEEK = {
                 ],
                 "q": [
                     q("¿Cuál está bien?", "Να μην πας!", ["Να μην πας!", "Να δεν πας!", "Μην να πας!"]),
-                    q("¿Cómo se dice «no quiero ir»?", "Δεν θέλω να πάω.", ["Δεν θέλω να πάω.", "Μην θέλω να πάω.", "Θέλω να δεν πάω."]),
-                    q("Te invitan y aceptás. ¿Qué decís?", "Ναι, γιατί όχι;", ["Ναι, γιατί όχι;", "Δεν μπορώ.", "Τίποτα."]),
+                    q("¿Cómo se dice «no quiero ir»?", "Δεν θέλω να πάω.", ["Δεν θέλω να πάω.", "Μην θέλω να πάω.", "Θέλω να δεν πάω."],
+                      why="Lo que negás es «quiero», así que va *δεν*, adelante de *θέλω*."),
+                    q("Te invitan y aceptás. ¿Qué decís?", "Ναι, γιατί όχι;", ["Ναι, γιατί όχι;", "Δεν μπορώ.", "Τίποτα."],
+                      why="*γιατί όχι;* es «¿por qué no?», la manera de aceptar; *Δεν μπορώ* es «no puedo»."),
                 ],
             },
         ],
@@ -290,9 +307,9 @@ WEEK = {
         # parte 0 — να y los dos temas (1-15)
         ch(0, "¿Cómo se dice?", "«Quiero ir.»", "Θέλω να πάω.", ["Θέλω να πάω.", "Θέλω πάω.", "Θέλω να πάει."], "No hay infinitivo: *να* + el verbo conjugado, en la misma persona que *θέλω*."),
         ch(0, "Elegí la forma: «¿Querés ir a casa?»", "Θέλεις να ___ στο σπίτι;", "πας", ["πας", "πάω", "πάει"], "El que quiere y el que va es «vos»: *θέλεις να πας*."),
-        ch(0, TEMA, "αγοράζω", "αγοράσω", ["αγοράσω", "αγοράψω", "αγοράξω"], "*-ζω → -σω*: *αγοράζω → αγοράσω*."),
+        ch(0, TEMA, "αγοράζω", "αγοράσω", ["αγοράσω", "αγοράζω", "αγοράζει"], "*-ζω → -σω*: *αγοράζω → αγοράσω*."),
         ch(0, "¿Qué forma va? Es una acción entera, de una sola vez.", "Σήμερα θέλω να ___ αυτό το βιβλίο.", "διαβάσω", ["διαβάσω", "διαβάζω", "διαβάσει"], "Una vez, entera: tema del aoristo, *διαβάσω*. *Διαβάσει* sería «él»."),
-        ch(0, "¿Qué forma va? Es una costumbre, algo que se repite.", "Θέλω να ___ ελληνικά κάθε μέρα.", "διαβάζω", ["διαβάζω", "διαβάσω", "διαβάξω"], "Con *κάθε μέρα* la acción se repite: tema del presente, *διαβάζω*."),
+        ch(0, "¿Qué forma va? Es una costumbre, algo que se repite.", "Θέλω να ___ ελληνικά κάθε μέρα.", "διαβάζω", ["διαβάζω", "διαβάσω", "διάβασα"], "Con *κάθε μέρα* la acción se repite: tema del presente, *διαβάζω*."),
         ch(0, "Elegí la forma.", "Σήμερα η Άννα θέλει να ___ ψωμί.", "αγοράσει", ["αγοράσει", "αγοράσεις", "αγοράσουν"], "Anna es «ella»: *αγοράσει*, sin *ς* final."),
         li(0, "αγοράσω", ["αγοράσω", "αγοράζω", "αγοράσει"], "*αγοράσω*, con *σ*: el tema del aoristo de *αγοράζω*."),
         cz(0, "Completá con el tema del aoristo de πληρώνω.", "Θέλω να ___ τον λογαριασμό. (εγώ)", "πληρώσω", note="*-ώνω → -ώσω*: *πληρώνω → πληρώσω*."),
@@ -304,9 +321,9 @@ WEEK = {
         fx(0, "Θέλουμε να αγοράζουμε ένα εισιτήριο τώρα.", "αγοράζουμε", "αγοράσουμε", "aspecto", "Es una compra, ahora y una sola vez: va el tema del aoristo, *αγοράσουμε*."),
         di(0, "Θέλω να αγοράσω ψωμί.", note="*Αγοράσω* con *σ* (no *ζ*): es el tema del aoristo."),
         # parte 1 — cómo se forma el tema (16-35)
-        ch(1, TEMA, "γράφω", "γράψω", ["γράψω", "γράφσω", "γράξω"], "*φ* + *σ* se escribe *ψ*: *γράψω*."),
-        ch(1, TEMA, "μιλάω", "μιλήσω", ["μιλήσω", "μιλάσω", "μιλέψω"], "Los verbos en *-άω* hacen *-ήσω*: *μιλήσω*."),
-        ch(1, TEMA, "βλέπω", "δω", ["δω", "βλέψω", "πω"], "Irregular: *βλέπω → δω*. *Πω* es de *λέω*."),
+        ch(1, TEMA, "γράφω", "γράψω", ["γράψω", "γράφω", "γράφει"], "*φ* + *σ* se escribe *ψ*: *γράψω*."),
+        ch(1, TEMA, "μιλάω", "μιλήσω", ["μιλήσω", "μιλάω", "μιλάει"], "Los verbos en *-άω* hacen *-ήσω*: *μιλήσω*."),
+        ch(1, TEMA, "βλέπω", "δω", ["δω", "βλέπω", "πω"], "Irregular: *βλέπω → δω*. *Πω* es de *λέω*."),
         ch(1, "¿De qué verbo es este tema?", "πω", "λέω (decir)", ["λέω (decir)", "πίνω (tomar)", "πάω (ir)"], "*Πω* es de *λέω*. El de *πίνω* es *πιω*, con una *ι* más."),
         ch(1, "Elegí la forma.", "Θέλετε να ___ έναν καφέ;", "πιείτε", ["πιείτε", "πείτε", "πίνετε"], "Un café, una vez: *πιείτε*, de *πίνω*. *Πείτε* es «digan»."),
         li(1, "έρθω", ["έρθω", "έρθει", "έρχομαι"], "*έρθω*: el tema del aoristo de *έρχομαι*."),

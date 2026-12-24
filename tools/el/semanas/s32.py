@@ -47,8 +47,10 @@ WEEK = {
                 "warn": "No lo cambies por *θα θέλω*: eso es futuro, «voy a querer». Y *ήθελα* solo, sin *θα*, es «quería»: en la calle también se oye para pedir (*ήθελα να σας ρωτήσω…*), pero lo más cortés y lo más seguro es *θα ήθελα*.",
                 "tip": "Ya lo decías desde la semana 9 como fórmula. Ahora sabés de dónde sale: *θα* + *ήθελα*, el imperfecto de *θέλω*.",
                 "q": [
-                    q("¿Cómo se dice «quisiera»?", "θα ήθελα", ["θα ήθελα", "θα θέλω", "ήθελα"]),
-                    q("«Querríamos» es…", "θα θέλαμε", ["θα θέλαμε", "θα ήθελαμε", "θα θέλουμε"]),
+                    q("¿Cómo se dice «quisiera»?", "θα ήθελα", ["θα ήθελα", "θα θέλω", "ήθελα"],
+                      why="*θα* con imperfecto es «quisiera»; *θα θέλω* es «voy a querer»."),
+                    q("«Querríamos» es…", "θα θέλαμε", ["θα θέλαμε", "θα ήθελαν", "θα θέλουμε"],
+                      why="«Nosotros» es *-αμε*, y con tres sílabas no lleva *ή-*: *θα θέλαμε*."),
                     q("*θα θέλω* quiere decir…", "voy a querer", ["voy a querer", "quisiera", "quería"]),
                 ],
             },
@@ -72,7 +74,8 @@ WEEK = {
                 "tip": "*ενοχλώ* (molestar) viene de *όχλος*, «la multitud», de donde sale «oclocracia»: el gobierno de la muchedumbre. Lo que molesta es lo que te «amontona».",
                 "q": [
                     q("¿Cómo se dice «¿podría…?»?", "Θα μπορούσατε να…;", ["Θα μπορούσατε να…;", "Θα μπορέσετε να…;", "Μπορούσατε να…;"]),
-                    q("«¿Le molestaría si…?» es…", "Θα σας ενοχλούσε αν…;", ["Θα σας ενοχλούσε αν…;", "Θα σας ενοχλήσει αν…;", "Σας ενόχλησε αν…;"]),
+                    q("«¿Le molestaría si…?» es…", "Θα σας ενοχλούσε αν…;", ["Θα σας ενοχλούσε αν…;", "Θα σας ενοχλήσει αν…;", "Σας ενόχλησε αν…;"],
+                      why="«Molestaría» es *θα* con imperfecto: *ενοχλούσε*; *θα σας ενοχλήσει* es «le va a molestar»."),
                     q("¿Qué va después de *θα μπορούσατε να*?", "el subjuntivo de siempre", ["el subjuntivo de siempre", "otro imperfecto", "el infinitivo"]),
                 ],
             },
@@ -121,8 +124,10 @@ WEEK = {
                 "tip": "Si en castellano podés decir «estará» o «serían» pensando «supongo», en griego va *θα*: el mismo molde en las dos lenguas.",
                 "more": ["Para algo ya hecho también vas a oír *θα έχει φύγει* (ya se habrá ido), con el futuro perfecto de la semana 27."],
                 "q": [
-                    q("«Estará en casa» (supongo) es…", "θα είναι στο σπίτι", ["θα είναι στο σπίτι", "ήταν στο σπίτι", "είναι στο σπίτι"]),
-                    q("«Serían las diez» es…", "θα ήταν δέκα η ώρα", ["θα ήταν δέκα η ώρα", "θα είναι δέκα η ώρα", "ήταν δέκα η ώρα"]),
+                    q("«Estará en casa» (supongo) es…", "θα είναι στο σπίτι", ["θα είναι στο σπίτι", "ήταν στο σπίτι", "είναι στο σπίτι"],
+                      why="*θα είναι* también es suponer, como «estará»; *είναι* solo es darlo por cierto."),
+                    q("«Serían las diez» es…", "θα ήταν δέκα η ώρα", ["θα ήταν δέκα η ώρα", "θα είναι δέκα η ώρα", "ήταν δέκα η ώρα"],
+                      why="La suposición sobre el pasado es *θα ήταν*; *θα είναι* es sobre ahora."),
                 ],
             },
             {
@@ -144,9 +149,12 @@ WEEK = {
                 "warn": "Después de *μακάρι* no va *θα*: *μακάρι να έρθει*, no *μακάρι θα έρθει*. Y para el pasado vas a oír también el imperfecto solo (*μακάρι να το ήξερα*): en la calle se usa para los dos, pero el pluscuamperfecto es el que no deja dudas.",
                 "tip": "*μακάρι* viene de *μακάριος*, «feliz, bienaventurado»: de ahí el nombre Macario. Y «ojalá» viene del árabe «si Dios quiere»: las dos lenguas desean mirando al cielo.",
                 "q": [
-                    q("«Ojalá venga» es…", "μακάρι να έρθει", ["μακάρι να έρθει", "μακάρι θα έρθει", "ας έρθει"]),
-                    q("«Ojalá estuviera en Creta» es *Μακάρι να…*", "ήμουν στην Κρήτη", ["ήμουν στην Κρήτη", "είμαι στην Κρήτη", "θα ήμουν στην Κρήτη"]),
-                    q("¿Qué tiempo va en «ojalá lo hubiera sabido»?", "el pluscuamperfecto: να το είχα μάθει", ["el pluscuamperfecto: να το είχα μάθει", "el presente: να το ξέρω", "el futuro: θα το ξέρω"]),
+                    q("«Ojalá venga» es…", "μακάρι να έρθει", ["μακάρι να έρθει", "μακάρι θα έρθει", "ας έρθει"],
+                      why="*μακάρι* va siempre con *να*; *ας έρθει* es «que venga»."),
+                    q("«Ojalá estuviera en Creta» es *Μακάρι να…*", "ήμουν στην Κρήτη", ["ήμουν στην Κρήτη", "είμαι στην Κρήτη", "θα ήμουν στην Κρήτη"],
+                      why="Hoy no estás ahí: *να* con imperfecto, *ήμουν*."),
+                    q("¿Qué tiempo va en «ojalá lo hubiera sabido»?", "el pluscuamperfecto: να το είχα μάθει", ["el pluscuamperfecto: να το είχα μάθει", "el presente: να το ξέρω", "el futuro: θα το ξέρω"],
+                      why="Ya no se puede cambiar: *να* con *είχα*, *να το είχα μάθει*."),
                 ],
             },
             {
@@ -196,7 +204,8 @@ WEEK = {
                 "tip": "*ευγενικός* (amable) viene de *ευ* (bien) + *γένος* (linaje): el «bien nacido», como el nombre Eugenio.",
                 "q": [
                     q("¿Cómo te quejás sin pelear?", "Θα ήθελα να σας ενημερώσω ότι…", ["Θα ήθελα να σας ενημερώσω ότι…", "Ντροπή σας!", "Δεν μου αρέσει τίποτα."]),
-                    q("«Le agradezco la atención» es…", "Σας ευχαριστώ για την εξυπηρέτηση.", ["Σας ευχαριστώ για την εξυπηρέτηση.", "Σας ευχαριστώ για την κράτηση.", "Σας ευχαριστώ για την ακύρωση."]),
+                    q("«Le agradezco la atención» es…", "Σας ευχαριστώ για την εξυπηρέτηση.", ["Σας ευχαριστώ για την εξυπηρέτηση.", "Σας ευχαριστώ για την κράτηση.", "Σας ευχαριστώ για την ακύρωση."],
+                      why="*εξυπηρέτηση* es la atención; *κράτηση* es la reserva y *ακύρωση*, la cancelación."),
                 ],
             },
             {
@@ -227,7 +236,8 @@ WEEK = {
                 "q": [
                     q("¿Cómo saludás a una señora en un mail formal?", "Αγαπητή κυρία…", ["Αγαπητή κυρία…", "Αγαπητέ κυρία…", "Γεια σου, κυρία…"]),
                     q("«Atentamente» es…", "Με εκτίμηση", ["Με εκτίμηση", "Τα λέμε", "Καλή όρεξη"]),
-                    q("¿Qué es *το συνημμένο*?", "el adjunto", ["el adjunto", "el asunto", "el destinatario"]),
+                    q("¿Qué es *το συνημμένο*?", "el adjunto", ["el adjunto", "el asunto", "el destinatario"],
+                      why="*συνημμένο* es «lo adjuntado»; el asunto es *το θέμα*."),
                 ],
             },
         ],
@@ -371,7 +381,7 @@ WEEK = {
             },
             "questions": [
                 ["Πώς γεννιέται μια πόλη, σύμφωνα με τον Αριστοτέλη;", ["από πολλά χωριά μαζί", "από έναν βασιλιά", "από μια μάχη"], "από πολλά χωριά μαζί"],
-                ["Τι έχει ο άνθρωπος και δεν το έχουν τα άλλα ζώα;", ["τον λόγο", "τη φωνή", "την οικογένεια"], "τον λόγο"],
+                ["Ποιος είναι ο σκοπός της πόλης, σύμφωνα με τον Αριστοτέλη;", ["να ζούμε καλά", "να γίνουμε πλούσιοι", "να κερδίζουμε τους πολέμους"], "να ζούμε καλά"],
                 ["Τι θα ήταν ένας άνθρωπος που ζει εντελώς μόνος;", ["ή θηρίο ή θεός", "ένας σοφός φιλόσοφος", "ένας κακός πολίτης"], "ή θηρίο ή θεός"],
             ],
             "vf": [
@@ -433,7 +443,7 @@ WEEK = {
                 ["Τι προτείνει το ξενοδοχείο για το λιμάνι;", ["να τους περιμένει με το αυτοκίνητο του ξενοδοχείου", "να πάρουν το λεωφορείο", "να πάρουν ταξί"], "να τους περιμένει με το αυτοκίνητο του ξενοδοχείου"],
             ],
             "vf": [
-                ["Η πρώτη νύχτα ακυρώθηκε χωρίς χρέωση.", "σωστό"],
+                ["Το ξενοδοχείο έχει και εστιατόριο.", "σωστό"],
                 ["Το βράδυ υπάρχει λεωφορείο από το λιμάνι.", "λάθος"],
                 ["Ο κύριος Γκαρσία έχει πάει άλλη φορά στη Νάξο.", "δεν αναφέρεται"],
             ],

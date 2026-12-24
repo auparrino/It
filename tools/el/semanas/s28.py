@@ -49,9 +49,12 @@ WEEK = {
                 "warn": "«¿Cómo se dice?» no es *Πώς λέει;*: eso es «¿cómo dice (él)?». Va *Πώς λέγεται;*, o con el «ellos» de la gente: *Πώς το λένε;*. Y el «se» no se traduce con ningún pronombre: ya está en la terminación *-εται*.",
                 "tip": "*εκλέγω* tiene adentro *λέγω*, «elegir, juntar», la raíz de «léxico» y de «ecléctico», el que elige de acá y de allá.",
                 "q": [
-                    q("«Se escribe» es…", "γράφεται", ["γράφεται", "γράφει", "γράφετε"]),
-                    q("«Los diputados son elegidos» es *Οι βουλευτές…*", "εκλέγονται", ["εκλέγονται", "εκλέγουν", "εκλέγεται"]),
-                    q("¿Qué significa *Πώς λέγεται αυτό;*?", "¿Cómo se dice esto?", ["¿Cómo se dice esto?", "¿Qué dice él?", "¿Quién dijo esto?"]),
+                    q("«Se escribe» es…", "γράφεται", ["γράφεται", "γράφει", "γράφετε"],
+                      why="«Se escribe» es *-εται*; *γράφετε*, con *ε*, es «ustedes escriben»."),
+                    q("«Los diputados son elegidos» es *Οι βουλευτές…*", "εκλέγονται", ["εκλέγονται", "εκλέγουν", "εκλέγεται"],
+                      why="Los diputados son varios y no eligen: *-ονται*, *εκλέγονται*."),
+                    q("¿Qué significa *Πώς λέγεται αυτό;*?", "¿Cómo se dice esto?", ["¿Cómo se dice esto?", "¿Qué dice él?", "¿Quién dijo esto?"],
+                      why="*-εται* es «se»: *λέγεται*, «se dice»; «él dice» es *λέει*."),
                 ],
             },
             {
@@ -76,9 +79,12 @@ WEEK = {
                 "warn": "En la calle se oye «se vende departamentos», con el verbo en singular. En griego no: lo vendido es el sujeto y el verbo concuerda, *πουλιούνται εισιτήρια*. Y el sujeto va en nominativo: *πουλιούνται οι εφημερίδες*, no *τις εφημερίδες*.",
                 "tip": "*πωλώ* sobrevive en «monopolio» (*μονοπώλιο*: vender uno solo). Y *χρησιμοποιώ* está hecho de *χρήσιμος* (útil) y *ποιώ* (hacer), el de «poesía»: «hacer útil».",
                 "q": [
-                    q("«Se venden diarios» es…", "πουλιούνται εφημερίδες", ["πουλιούνται εφημερίδες", "πουλιέται εφημερίδες", "πουλάει εφημερίδες"]),
-                    q("«Se usa» es…", "χρησιμοποιείται", ["χρησιμοποιείται", "χρησιμοποιεί", "χρησιμοποιούνται"]),
-                    q("¿Qué significa el cartel *Πωλείται*?", "Se vende", ["Se vende", "Se alquila", "Cerrado"]),
+                    q("«Se venden diarios» es…", "πουλιούνται εφημερίδες", ["πουλιούνται εφημερίδες", "πουλιέται εφημερίδες", "πουλάει εφημερίδες"],
+                      why="Los diarios son el sujeto y son varios: *πουλιούνται*."),
+                    q("«Se usa» es…", "χρησιμοποιείται", ["χρησιμοποιείται", "χρησιμοποιεί", "χρησιμοποιούνται"],
+                      why="*-είται* es «se usa», uno solo; *-ούνται*, «se usan»."),
+                    q("¿Qué significa el cartel *Πωλείται*?", "Se vende", ["Se vende", "Se alquila", "Cerrado"],
+                      why="*Πωλείται* es «se vende», en culto; «se alquila» es *Ενοικιάζεται*."),
                 ],
             },
             {
@@ -100,7 +106,8 @@ WEEK = {
                 "warn": "El «por» del que hace la acción no es *για*: *από τον Νίκο*, *από τη Βουλή*. *για* es «para» o el «por» de un motivo. Y no digas *ανοίγεται* de un negocio: los negocios *ανοίγουν* y *κλείνουν*.",
                 "tip": "*λειτουργώ* viene de *λειτουργία*, de donde sale «liturgia»: en Atenas era un servicio público que pagaban los ricos, como armar un barco de guerra o un coro de teatro.",
                 "q": [
-                    q("«Por el parlamento» (el que hace la acción) es…", "από τη Βουλή", ["από τη Βουλή", "για τη Βουλή", "με τη Βουλή"]),
+                    q("«Por el parlamento» (el que hace la acción) es…", "από τη Βουλή", ["από τη Βουλή", "για τη Βουλή", "με τη Βουλή"],
+                      why="El que hace la acción va con *από*; *για* es «para» o «sobre»."),
                     q("«El negocio abre a las nueve» es *Το κατάστημα…*", "ανοίγει", ["ανοίγει", "ανοίγεται", "ανοίγονται"]),
                 ],
             },
@@ -126,9 +133,12 @@ WEEK = {
                 "tip": "Como en la semana 20, en los verbos como *γράφω* el acento de «ellos» va atrás: *έρχονταν, γράφονταν, εκλέγονταν*. En las demás personas cae en la ό: *γραφόταν, εκλεγόταν*. En los -ιέμαι y -ούμαι no se corre: *πουλιόνταν, θεωρούνταν*.",
                 "more": ["En la charla vas a oír también *γραφότανε* y, para «ellos», *γραφόντουσαν* o *πουλιούνταν*: son las mismas formas, más coloquiales. Y en los -ούμαι, a veces *θεωρείτο*, más formal."],
                 "q": [
-                    q("«Se escribían» es…", "γράφονταν", ["γράφονταν", "γράφονται", "γραφόταν"]),
-                    q("«Se vendía» es…", "πουλιόταν", ["πουλιόταν", "πουλιέται", "πουλούσε"]),
-                    q("«Era considerado» es…", "θεωρούνταν", ["θεωρούνταν", "θεωρείται", "θεωρούσε"]),
+                    q("«Se escribían» es…", "γράφονταν", ["γράφονταν", "γράφονται", "γραφόταν"],
+                      why="*-ονταν* es «ellos» en pasado; *-ονται*, presente; *-όταν*, uno solo."),
+                    q("«Se vendía» es…", "πουλιόταν", ["πουλιόταν", "πουλιέται", "πουλούσε"],
+                      why="*-ιόταν* es «se vendía»; *πουλούσε* es «vendía», él."),
+                    q("«Era considerado» es…", "θεωρούνταν", ["θεωρούνταν", "θεωρείται", "θεωρούσε"],
+                      why="*-ούνταν* es el pasado de *θεωρείται*; *θεωρούσε* es «consideraba»."),
                 ],
             },
             {
@@ -154,8 +164,10 @@ WEEK = {
                 "warn": "No uses *κάνεται*: no se dice. «Se hace» es *γίνεται*. Y si en castellano decís «fue elegido» de una sola vez, todavía no tenés la forma: esperá a la semana 29.",
                 "tip": "*κληρώνω* sale de *κλήρος*, «la suerte, la parte que te toca»: de ahí «clero», el que es «la parte de Dios». Y *η Βουλή* es la misma palabra para el consejo de los quinientos de Atenas y para el parlamento griego de hoy.",
                 "q": [
-                    q("«Los magistrados se sorteaban» es *Οι άρχοντες…*", "κληρώνονταν", ["κληρώνονταν", "κληρώνονται", "κλήρωναν"]),
-                    q("«¿Cómo se hacía?» es…", "Πώς γινόταν;", ["Πώς γινόταν;", "Πώς κανόταν;", "Πώς έκανε;"]),
+                    q("«Los magistrados se sorteaban» es *Οι άρχοντες…*", "κληρώνονταν", ["κληρώνονταν", "κληρώνονται", "κλήρωναν"],
+                      why="A ellos los sorteaban, y era costumbre: *-ονταν*."),
+                    q("«¿Cómo se hacía?» es…", "Πώς γινόταν;", ["Πώς γινόταν;", "Πώς γίνεται;", "Πώς έκανε;"],
+                      why="*γινόταν* es «se hacía»; *γίνεται* es «se hace» y *έκανε*, «hizo», él."),
                 ],
             },
             {
@@ -181,9 +193,12 @@ WEEK = {
                 "warn": "El error típico es poner lo prohibido en acusativo, como un objeto: *απαγορεύεται την είσοδο*. Es el sujeto: *απαγορεύεται η είσοδος*. Y *η είσοδος*, *η έξοδος* son femeninos aunque terminen en -ος: el castellano ayuda, «la entrada», «la salida».",
                 "tip": "*έξοδος* es literalmente «el Éxodo», la salida. Las dos están hechas de *οδός* (camino), como «método» (*μέθοδος*) y «período» (*περίοδος*), que también son femeninos en griego.",
                 "q": [
-                    q("«Prohibida la entrada» es…", "Απαγορεύεται η είσοδος", ["Απαγορεύεται η είσοδος", "Απαγορεύεται την είσοδο", "Απαγορεύει η είσοδος"]),
-                    q("«Se alquilan habitaciones» es…", "Ενοικιάζονται δωμάτια", ["Ενοικιάζονται δωμάτια", "Ενοικιάζεται δωμάτια", "Ενοικιάζουν δωμάτια"]),
-                    q("¿De qué género es *η έξοδος*?", "femenino", ["femenino", "masculino", "neutro"]),
+                    q("«Prohibida la entrada» es…", "Απαγορεύεται η είσοδος", ["Απαγορεύεται η είσοδος", "Απαγορεύεται την είσοδο", "Απαγορεύει η είσοδος"],
+                      why="Lo prohibido es el sujeto: nominativo, *η είσοδος*."),
+                    q("«Se alquilan habitaciones» es…", "Ενοικιάζονται δωμάτια", ["Ενοικιάζονται δωμάτια", "Ενοικιάζεται δωμάτια", "Ενοικιάζουν δωμάτια"],
+                      why="Las habitaciones son varias y son el sujeto: *-ονται*."),
+                    q("¿De qué género es *η έξοδος*?", "femenino", ["femenino", "masculino", "neutro"],
+                      why="Lleva *η*: es de las femeninas en *-ος*, como *η είσοδος*."),
                 ],
             },
             {
@@ -210,9 +225,12 @@ WEEK = {
                 "tip": "*αξίζει* es de la familia de *αξίωμα* (el cargo, lo que tiene valor), de «axioma» y de «axiología». Lo que *αξίζει* es lo que «tiene peso».",
                 "more": ["En pasado: *φαινόταν, χρειαζόταν, απαγορευόταν, επιτρεπόταν, άξιζε, αρκούσε* y, con aumento adelante, *επρόκειτο*."],
                 "q": [
-                    q("«Puede que llegue tarde» es…", "Μπορεί να αργήσω.", ["Μπορεί να αργήσω.", "Μπορώ να αργήσω.", "Πρέπει να αργήσω."]),
-                    q("«Se trata de un error» es…", "Πρόκειται για λάθος.", ["Πρόκειται για λάθος.", "Πρόκειται να λάθος.", "Αξίζει για λάθος."]),
-                    q("«Vale la pena verlo» es…", "Αξίζει να το δεις.", ["Αξίζει να το δεις.", "Αρκεί να το δεις.", "Συμβαίνει να το δεις."]),
+                    q("«Puede que llegue tarde» es…", "Μπορεί να αργήσω.", ["Μπορεί να αργήσω.", "Μπορώ να αργήσω.", "Πρέπει να αργήσω."],
+                      why="*μπορεί να* no cambia: «puede que»; *μπορώ να* es «soy capaz de»."),
+                    q("«Se trata de un error» es…", "Πρόκειται για λάθος.", ["Πρόκειται για λάθος.", "Πρόκειται να λάθος.", "Αξίζει για λάθος."],
+                      why="*πρόκειται* va con *για*: «se trata de»."),
+                    q("«Vale la pena verlo» es…", "Αξίζει να το δεις.", ["Αξίζει να το δεις.", "Αρκεί να το δεις.", "Συμβαίνει να το δεις."],
+                      why="*αξίζει* es «vale la pena»; *αρκεί* es «alcanza con»."),
                 ],
             },
         ],
@@ -361,7 +379,7 @@ WEEK = {
             },
             "questions": [
                 ["Πού γίνεται η Εκκλησία του Δήμου;", ["στην Πνύκα", "στην Ακρόπολη", "στη Βουλή"], "στην Πνύκα"],
-                ["Πώς βγαίνουν τα μέλη της Βουλής;", ["με κλήρωση", "με εκλογές", "από τους στρατηγούς"], "με κλήρωση"],
+                ["Ποιοι βγαίνουν με εκλογές;", ["οι δέκα στρατηγοί", "οι δικαστές", "τα μέλη της Βουλής"], "οι δέκα στρατηγοί"],
                 ["Γιατί πληρώνονται οι πολίτες για την Εκκλησία;", ["για να μπορούν να έρθουν και οι φτωχοί", "γιατί η πόλη είναι πλούσια", "γιατί η Εκκλησία γίνεται κάθε μέρα"], "για να μπορούν να έρθουν και οι φτωχοί"],
             ],
             "vf": [
@@ -410,7 +428,7 @@ WEEK = {
             },
             "questions": [
                 ["Ποιος μπορεί να χρησιμοποιεί το πάρκινγκ;", ["μόνο οι ένοικοι", "όλοι", "κανείς"], "μόνο οι ένοικοι"],
-                ["Τι αρκεί για να καθίσεις στην παραλία;", ["η δική σου πετσέτα", "μια ξαπλώστρα από το μπαρ", "ένα εισιτήριο"], "η δική σου πετσέτα"],
+                ["Τι έγραψε κάποιος κάτω από τους κανόνες της πολυκατοικίας;", ["ότι το ασανσέρ δεν λειτουργεί από τον Μάρτιο", "ότι θέλει μουσική και μετά τις έντεκα", "ότι οι κανόνες δεν αρέσουν σε κανέναν"], "ότι το ασανσέρ δεν λειτουργεί από τον Μάρτιο"],
                 ["Τι λέει η γιαγιά για τους κανόνες;", ["ότι μερικοί αξίζει να υπάρχουν", "ότι δεν χρειάζονται", "ότι παλιά ήταν περισσότεροι"], "ότι μερικοί αξίζει να υπάρχουν"],
             ],
             "vf": [

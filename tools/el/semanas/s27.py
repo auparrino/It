@@ -51,9 +51,11 @@ WEEK = {
                 "warn": "La segunda palabra termina en **-ει** para todas las personas: *έχω γράψει*, no *έχω γράψω*, y nunca el aoristo (*έχω έγραψα* no existe). Si dudás, decí la frase con *θα* y «él»: *θα γράψει* → *έχω γράψει*.",
                 "tip": "Las palabras de la semana tienen parientes en castellano: *η εμπειρία* está en «empírico» y «empirismo»; *το βιογραφικό*, en «biografía» (*βίος*, vida, y *γράφω*); *το πανεπιστήμιο*, «la ciencia de todo», en «epistemología».",
                 "q": [
-                    q("¿Cuál es el perfecto de *γράφω* (yo)?", "έχω γράψει", ["έχω γράψει", "έχω γράψω", "έχω έγραψα"]),
+                    q("¿Cuál es el perfecto de *γράφω* (yo)?", "έχω γράψει", ["έχω γράψει", "έχω γράψω", "έχω έγραψα"],
+                      why="Va *έχω* y la forma de «él» en futuro, *(θα) γράψει*; ni *γράψω* ni *έγραψα*."),
                     q("En el perfecto, ¿qué palabra cambia con la persona?", "έχω", ["έχω", "la segunda (γράψει)", "las dos"]),
-                    q("«Hablamos muchas veces» (con el perfecto) es…", "Έχουμε μιλήσει πολλές φορές.", ["Έχουμε μιλήσει πολλές φορές.", "Έχουμε μιλήσουμε πολλές φορές.", "Έχουμε μίλησε πολλές φορές."]),
+                    q("«Hablamos muchas veces» (con el perfecto) es…", "Έχουμε μιλήσει πολλές φορές.", ["Έχουμε μιλήσει πολλές φορές.", "Έχουμε μιλήσουμε πολλές φορές.", "Έχουμε μίλησε πολλές φορές."],
+                      why="La segunda palabra no cambia: *μιλήσει*, sea quien sea; «nosotros» lo dice *έχουμε*."),
                 ],
             },
             {
@@ -81,9 +83,12 @@ WEEK = {
                 "warn": "*έχω πήγει* y *έχω είδει* no existen: salen de mezclar el aoristo (*πήγα, είδα*) con la terminación. Lo correcto es *έχω πάει* y *έχω δει*. Y el pronombre no va en el medio: *την έχω δει*, no *έχω την δει*.",
                 "tip": "*είμαι* no tiene perfecto de uso diario. «¿Estuviste alguna vez en Creta?» se dice con *πάω*: *Έχεις πάει ποτέ στην Κρήτη;*, «¿fuiste alguna vez?», como en el Río de la Plata.",
                 "q": [
-                    q("¿Cuál es el perfecto de *πάω* (yo)?", "έχω πάει", ["έχω πάει", "έχω πήγει", "έχω πήγα"]),
-                    q("«Ya la vi» es…", "Την έχω δει.", ["Την έχω δει.", "Έχω την δει.", "Την έχω είδει."]),
-                    q("¿De dónde sale *έχω φάει*?", "de *θα φάει*", ["de *θα φάει*", "de *έφαγα*", "de *τρώει*"]),
+                    q("¿Cuál es el perfecto de *πάω* (yo)?", "έχω πάει", ["έχω πάει", "έχω πήγει", "έχω πήγα"],
+                      why="La segunda palabra sale de *θα πάει*, no de *πήγα*: *έχω πάει*."),
+                    q("«Ya la vi» es…", "Την έχω δει.", ["Την έχω δει.", "Έχω την δει.", "Την έχω είδει."],
+                      why="El pronombre va delante de *έχω*, y la segunda palabra sale de *θα δει*."),
+                    q("¿De dónde sale *έχω φάει*?", "de *θα φάει*", ["de *θα φάει*", "de *έφαγα*", "de *τρώει*"],
+                      why="Se saca el *θα* y queda la segunda palabra: *θα φάει*, *έχω φάει*."),
                 ],
             },
             {
@@ -107,9 +112,12 @@ WEEK = {
                 "warn": "Lo que no cambia: con *ποτέ* la negación se queda, *δεν έχω πάει ποτέ*, «nunca fui». Y *κιόλας* va detrás del verbo, como un comentario: *ήρθες κιόλας;*. Con el aoristo también se dicen muchas de estas frases (*πήγες ποτέ;*); el perfecto es lo más cuidado.",
                 "tip": "*η εποχή* es «época»; *ο αιώνας*, el «eón»; *η τέχνη*, «técnica»; *το έργο* está en «energía» y «ergonomía»; *η γνώση*, en «diagnóstico» y «agnóstico»; *η γλώσσα*, en «glosario» y «políglota».",
                 "q": [
-                    q("¿Qué significa *Δεν έχω τελειώσει ακόμα*?", "Todavía no terminé.", ["Todavía no terminé.", "Ya terminé.", "Nunca termino."]),
-                    q("¿Cuál de estas palabras pide el perfecto?", "μέχρι τώρα", ["μέχρι τώρα", "πέρσι", "χθες"]),
-                    q("«¿Ya llegaste? (¡qué rápido!)» es…", "Ήρθες κιόλας;", ["Ήρθες κιόλας;", "Ήρθες ποτέ;", "Δεν ήρθες ακόμα;"]),
+                    q("¿Qué significa *Δεν έχω τελειώσει ακόμα*?", "Todavía no terminé.", ["Todavía no terminé.", "Ya terminé.", "Nunca termino."],
+                      why="*δεν … ακόμα* es «todavía no»; «ya terminé» es *έχω τελειώσει ήδη*."),
+                    q("¿Cuál de estas palabras pide el perfecto?", "μέχρι τώρα", ["μέχρι τώρα", "πέρσι", "χθες"],
+                      why="*μέχρι τώρα* no dice cuándo; *πέρσι* y *χθες* sí, y piden el aoristo."),
+                    q("«¿Ya llegaste? (¡qué rápido!)» es…", "Ήρθες κιόλας;", ["Ήρθες κιόλας;", "Ήρθες ποτέ;", "Δεν ήρθες ακόμα;"],
+                      why="*κιόλας* es el «ya» de la sorpresa; *ποτέ* es «alguna vez»."),
                 ],
             },
             {
@@ -130,9 +138,11 @@ WEEK = {
                 "warn": "El error del que aprendió castellano de España: *σήμερα έχω φάει ψάρι* o *πέρσι έχω πάει*. Con fecha, aoristo: *σήμερα έφαγα*, *πέρσι πήγα*. El rioplatense tiene acá ventaja: «hoy comí», «el año pasado fui».",
                 "tip": "*περνάω* es «pasar» y también «aprobar»: *πέρασα τις εξετάσεις*, «pasé (aprobé) los exámenes». Lo contrario es *αποτυγχάνω* (fracasar; *απέτυχα*) o, en la charla, *κόπηκα* («me bocharon»).",
                 "q": [
-                    q("«El año pasado fui a Creta» es…", "Πέρσι πήγα στην Κρήτη.", ["Πέρσι πήγα στην Κρήτη.", "Πέρσι έχω πάει στην Κρήτη.", "Πέρσι πάω στην Κρήτη."]),
+                    q("«El año pasado fui a Creta» es…", "Πέρσι πήγα στην Κρήτη.", ["Πέρσι πήγα στην Κρήτη.", "Πέρσι έχω πάει στην Κρήτη.", "Πέρσι πάω στην Κρήτη."],
+                      why="*Πέρσι* dice cuándo: va el aoristo, *πήγα*."),
                     q("¿Por qué *σήμερα έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta *ποτέ*", "porque *φάει* va con *θα* solamente"]),
-                    q("«Aprobé los exámenes» es…", "Πέρασα τις εξετάσεις.", ["Πέρασα τις εξετάσεις.", "Έχασα τις εξετάσεις.", "Πέρασα από τις εξετάσεις."]),
+                    q("«Aprobé los exámenes» es…", "Πέρασα τις εξετάσεις.", ["Πέρασα τις εξετάσεις.", "Έχασα τις εξετάσεις.", "Πέρασα από τις εξετάσεις."],
+                      why="*περνάω* va directo, sin *από*; *έχασα* es «perdí»."),
                 ],
             },
             {
@@ -155,8 +165,10 @@ WEEK = {
                 "warn": "No uses el perfecto adentro de un relato en pasado: *όταν φτάσαμε, η ταινία έχει αρχίσει* mezcla los tiempos. Si el otro hecho ya es pasado (*φτάσαμε*), va *είχε*. Y *είχα* solo, sin segunda palabra, sigue siendo «tenía»: *είχα δουλειά*.",
                 "tip": "Lo mismo que en castellano: «había» + participio. Si en castellano decís «había hecho», en griego casi siempre va *είχα κάνει*.",
                 "q": [
-                    q("«Cuando llegué, se había ido» es *Όταν έφτασα, …*", "είχε φύγει", ["είχε φύγει", "έχει φύγει", "θα φύγει"]),
-                    q("¿Cómo se arma el pluscuamperfecto?", "είχα + la forma de θα para «él»", ["είχα + la forma de θα para «él»", "είχα + el aoristo", "έχω + el aoristo"]),
+                    q("«Cuando llegué, se había ido» es *Όταν έφτασα, …*", "είχε φύγει", ["είχε φύγει", "έχει φύγει", "θα φύγει"],
+                      why="Cuando llegaste ya había pasado: *είχε φύγει*; *έχει φύγει* es «se fue», visto desde hoy."),
+                    q("¿Cómo se arma el pluscuamperfecto?", "είχα + la forma de θα para «él»", ["είχα + la forma de θα para «él»", "είχα + el aoristo", "έχω + el aoristo"],
+                      why="Es el perfecto con *έχω* en pasado; la segunda palabra no cambia."),
                 ],
             },
             {
@@ -178,9 +190,12 @@ WEEK = {
                 "warn": "El castellano dice «hasta que **vino**», en pasado, y tienta *μέχρι να ήρθε*. No va: *μέχρι να έρθει*. Lo mismo con *πριν*: *πριν φύγω*, no *πριν έφυγα*. El tiempo lo marca el otro verbo de la frase (*περίμενα, έκλεισα*).",
                 "tip": "*αφού* tiene otro sentido que ya viste: «ya que». *Αφού δεν ήρθες, πήγα μόνος μου* (como no viniste, fui solo). El contexto los separa.",
                 "q": [
-                    q("«Antes de irme, cerré la puerta» empieza con…", "Πριν φύγω", ["Πριν φύγω", "Πριν έφυγα", "Πριν είχα φύγει"]),
-                    q("«Esperé hasta que vino» es *Περίμενα…*", "μέχρι να έρθει", ["μέχρι να έρθει", "μέχρι να ήρθε", "μέχρι έρθει"]),
-                    q("«Apenas llegué, te escribí» es…", "Μόλις έφτασα, σου έγραψα.", ["Μόλις έφτασα, σου έγραψα.", "Μόλις φτάσω, σου έγραψα.", "Μόλις να φτάσω, σου έγραψα."]),
+                    q("«Antes de irme, cerré la puerta» empieza con…", "Πριν φύγω", ["Πριν φύγω", "Πριν έφυγα", "Πριν είχα φύγει"],
+                      why="Después de *πριν* va siempre el tema de *θα*, aunque hables del pasado: *φύγω*."),
+                    q("«Esperé hasta que vino» es *Περίμενα…*", "μέχρι να έρθει", ["μέχρι να έρθει", "μέχρι να ήρθε", "μέχρι έρθει"],
+                      why="*μέχρι να* va siempre con el tema de *θα*, aunque hables del pasado: *έρθει*."),
+                    q("«Apenas llegué, te escribí» es…", "Μόλις έφτασα, σου έγραψα.", ["Μόλις έφτασα, σου έγραψα.", "Μόλις φτάσω, σου έγραψα.", "Μόλις να φτάσω, σου έγραψα."],
+                      why="Ya pasó: después de *μόλις* va el aoristo, *έφτασα*; *φτάσω* sería «apenas llegue»."),
                 ],
             },
             {
@@ -204,9 +219,12 @@ WEEK = {
                 "tip": "*κυβερνάω* (gobernar) es la palabra que el latín tomó como *gubernare*: de ahí «gobernar», y también «cibernética». *ο ρήτορας* da «retórica»; *ο λόγος*, «lógica» y «diálogo»; *η δόξα*, «ortodoxo» y «paradoja»; *σημαντικός*, «semántica»; y *ο ηγέτης* es pariente de «hegemonía».",
                 "more": ["*θα έχει* + la segunda palabra sirve también para suponer: *Θα έχει φύγει* es «ya se habrá ido»."],
                 "q": [
-                    q("¿Qué significa *Μέχρι την Παρασκευή θα έχω τελειώσει*?", "Para el viernes voy a haber terminado.", ["Para el viernes voy a haber terminado.", "El viernes había terminado.", "Hasta el viernes termino todos los días."]),
-                    q("En el currículum, «En 2015 me recibí» va con…", "el aoristo: Το 2015 πήρα το πτυχίο μου.", ["el aoristo: Το 2015 πήρα το πτυχίο μου.", "el perfecto: Το 2015 έχω πάρει το πτυχίο μου.", "el futuro: Το 2015 θα πάρω το πτυχίο μου."]),
-                    q("¿Qué significa *έμπειρος*?", "con experiencia", ["con experiencia", "capaz", "responsable"]),
+                    q("¿Qué significa *Μέχρι την Παρασκευή θα έχω τελειώσει*?", "Para el viernes voy a haber terminado.", ["Para el viernes voy a haber terminado.", "El viernes había terminado.", "Hasta el viernes termino todos los días."],
+                      why="*θα έχω τελειώσει* es «voy a haber terminado», y *μέχρι* pone el límite, el viernes."),
+                    q("En el currículum, «En 2015 me recibí» va con…", "el aoristo: Το 2015 πήρα το πτυχίο μου.", ["el aoristo: Το 2015 πήρα το πτυχίο μου.", "el perfecto: Το 2015 έχω πάρει το πτυχίο μου.", "el futuro: Το 2015 θα πάρω το πτυχίο μου."],
+                      why="«En 2015» dice cuándo: aoristo, *πήρα*."),
+                    q("¿Qué significa *έμπειρος*?", "con experiencia", ["con experiencia", "capaz", "responsable"],
+                      why="*εμπειρία* es experiencia; capaz es *ικανός* y responsable, *υπεύθυνος*."),
                 ],
             },
         ],
@@ -363,7 +381,7 @@ WEEK = {
             },
             "questions": [
                 ["Πόσα χρόνια στη σειρά ψήφιζαν οι Αθηναίοι τον Περικλή στρατηγό;", ["Δεκαπέντε", "Πέντε", "Είκοσι επτά"], "Δεκαπέντε"],
-                ["Από πού ήταν τα λεφτά για τα μνημεία;", ["Και από τους συμμάχους", "Μόνο από τη Σπάρτη", "Από τους Πέρσες"], "Και από τους συμμάχους"],
+                ["Πού μίλησε ο Περικλής τον πρώτο χειμώνα του πολέμου;", ["Στην κηδεία των πρώτων νεκρών", "Στη γιορτή του Παρθενώνα", "Στη Σπάρτη, μπροστά στους εχθρούς"], "Στην κηδεία των πρώτων νεκρών"],
                 ["Πώς λέει ο Περικλής την Αθήνα στον λόγο του;", ["Το σχολείο της Ελλάδας", "Η πιο πλούσια πόλη του κόσμου", "Η πόλη των θεών"], "Το σχολείο της Ελλάδας"],
             ],
             "vf": [

@@ -52,9 +52,11 @@ WEEK = {
                     "*το λάθος* y *το χρέος* van igual: *του λάθους, τα λάθη; του χρέους, τα χρέη*.",
                 ],
                 "q": [
-                    q("«Del Estado» es…", "του κράτους", ["του κράτους", "του κράτου", "της κράτους"]),
-                    q("El plural de *το έθνος* es…", "τα έθνη", ["τα έθνη", "οι έθνοι", "τα έθνα"]),
-                    q("¿Qué género tiene *το μέγεθος* (el tamaño)?", "neutro", ["neutro", "masculino", "femenino"]),
+                    q("«Del Estado» es…", "του κράτους", ["του κράτους", "του κράτος", "της κράτους"],
+                      why="Los neutros en *-ος* hacen el genitivo en *-ους*, y el artículo es *του*."),
+                    q("El plural de *το έθνος* es…", "τα έθνη", ["τα έθνη", "οι έθνη", "τα έθνος"]),
+                    q("¿Qué género tiene *το μέγεθος* (el tamaño)?", "neutro", ["neutro", "masculino", "femenino"],
+                      why="Lleva *το*: es neutro, aunque termine en *-ος* como *ο δρόμος*."),
                 ],
             },
             {
@@ -76,8 +78,9 @@ WEEK = {
                 "warn": "*του πρόβληματος* deja el acento cuatro sílabas atrás: en griego eso no existe. Contá desde el final: *προ-βλή-μα-τος*. Lo mismo con *το όνομα → του ονόματος*, *το δικαίωμα → του δικαιώματος*.",
                 "tip": "«El problema», «el tema», «el drama», «el sistema»: el castellano tomó estas palabras del griego y por eso son masculinos raros que terminan en -a. En griego son todos neutros: *το πρόβλημα, το θέμα, το δράμα*.",
                 "q": [
-                    q("«Del problema» es…", "του προβλήματος", ["του προβλήματος", "του πρόβληματος", "του προβλήμα"]),
-                    q("«De los temas» es…", "των θεμάτων", ["των θεμάτων", "των θέματων", "των θεμών"]),
+                    q("«Del problema» es…", "του προβλήματος", ["του προβλήματος", "του πρόβλημα", "των προβλημάτων"],
+                      why="Suma *-τος* y el acento baja una sílaba: *προβλήματος*."),
+                    q("«De los temas» es…", "των θεμάτων", ["των θεμάτων", "των θέματα", "του θέματος"]),
                 ],
             },
             {
@@ -100,8 +103,9 @@ WEEK = {
                 "tip": "*η λύση* viene de *λύνω* (desatar, resolver), como «análisis»: desatar en partes. *η κυβέρνηση* viene de *κυβερνάω*, que era llevar el timón de un barco: de ahí el latín *gubernare*, «gobierno» y «cibernética».",
                 "more": ["En textos formales vas a leer también *της λύσεως*, *της καταστάσεως*: es el genitivo culto, que se ve en la semana 40. Por ahora alcanza con reconocerlo."],
                 "q": [
-                    q("«De las soluciones» es…", "των λύσεων", ["των λύσεων", "των λύσων", "των λυσεών"]),
-                    q("El plural de *η σχέση* es…", "οι σχέσεις", ["οι σχέσεις", "οι σχέσες", "οι σχέσοι"]),
+                    q("«De las soluciones» es…", "των λύσεων", ["των λύσεων", "των λύσεις", "της λύσης"]),
+                    q("El plural de *η σχέση* es…", "οι σχέσεις", ["οι σχέσεις", "οι σχέση", "τις σχέσεις"],
+                      why="Como *η πόλη*, hace el plural en *-εις*: *οι σχέσεις*."),
                 ],
             },
             {
@@ -122,8 +126,10 @@ WEEK = {
                 "warn": "El plural no se arma sumando -ες: *οι συγγραφέες* no existe. Es *οι συγγραφείς*, con ει acentuada, igual en nominativo y en acusativo: *είδα τους συγγραφείς*.",
                 "tip": "*γραμματέας* sale de *γράμμα* (la letra): el que escribe las cartas, como «gramática». *ιερέας* está en «jerarquía» (el gobierno de los sacerdotes) y en «jeroglífico» (la letra sagrada).",
                 "q": [
-                    q("«Los escritores» es…", "οι συγγραφείς", ["οι συγγραφείς", "οι συγγραφέες", "οι συγγραφέοι"]),
-                    q("«Vi al fiscal» es *Είδα…*", "τον εισαγγελέα", ["τον εισαγγελέα", "τον εισαγγελέας", "τους εισαγγελέα"]),
+                    q("«Los escritores» es…", "οι συγγραφείς", ["οι συγγραφείς", "οι συγγραφέας", "των συγγραφέων"],
+                      why="Los masculinos en *-έας* hacen el plural en *-είς*: *οι συγγραφείς*."),
+                    q("«Vi al fiscal» es *Είδα…*", "τον εισαγγελέα", ["τον εισαγγελέα", "τον εισαγγελέας", "τους εισαγγελέα"],
+                      why="Es uno solo y es al que viste: *τον*, y el nombre pierde la *-ς*."),
                 ],
             },
             {
@@ -148,8 +154,10 @@ WEEK = {
                 "tip": "*είσοδος, έξοδος, μέθοδος* y *περίοδος* son hijos de *η οδός* (el camino, la calle, en las direcciones: *οδός Ερμού*). *έξοδος* es «el camino hacia afuera», de ahí «éxodo»; *μέθοδος* es «el camino que se sigue», «método»; *περίοδος* es «el camino alrededor», «período».",
                 "q": [
                     q("«La salida» es…", "η έξοδος", ["η έξοδος", "ο έξοδος", "το έξοδο"]),
-                    q("«Los parientes» es…", "οι συγγενείς", ["οι συγγενείς", "οι συγγενές", "οι συγγενοί"]),
-                    q("«No encuentro la entrada» es *Δεν βρίσκω…*", "την είσοδο", ["την είσοδο", "τον είσοδο", "την είσοδος"]),
+                    q("«Los parientes» es…", "οι συγγενείς", ["οι συγγενείς", "οι συγγενής", "τον συγγενή"],
+                      why="*συγγενής* hace el plural en *-είς*: *οι συγγενείς*."),
+                    q("«No encuentro la entrada» es *Δεν βρίσκω…*", "την είσοδο", ["την είσοδο", "τον είσοδο", "την είσοδος"],
+                      why="Es femenina, *την*, y como toda palabra en *-ος* pierde la *-ς* en acusativo."),
                 ],
             },
             {
@@ -172,9 +180,12 @@ WEEK = {
                 "warn": "*ακριβής* no es *ακριβός*: «exacto» contra «caro» (semana 9). La -ής con acento te avisa. Y no le hagas un femenino en -η: es *η ακριβής ώρα*, no *η ακριβή ώρα* (*ακριβή* es el acusativo: *θέλω την ακριβή ώρα*).",
                 "tip": "*ακριβής* está en «acribia», el cuidado exacto. *υγιής* está en «higiene» (lo que te mantiene sano). Y *διεθνής* es *δια* + *έθνος*: lo que pasa «entre naciones».",
                 "q": [
-                    q("«Exacto» (el adjetivo: «la hora exacta») es…", "ακριβής", ["ακριβής", "ακριβός", "ακριβώς"]),
-                    q("«Un aeropuerto internacional» es…", "ένα διεθνές αεροδρόμιο", ["ένα διεθνές αεροδρόμιο", "ένα διεθνής αεροδρόμιο", "ένα διεθνό αεροδρόμιο"]),
-                    q("«Quiero una respuesta clara» es *Θέλω μια…*", "σαφή απάντηση", ["σαφή απάντηση", "σαφές απάντηση", "σαφείς απάντηση"]),
+                    q("«Exacto» (el adjetivo: «la hora exacta») es…", "ακριβής", ["ακριβής", "ακριβός", "ακριβώς"],
+                      why="El adjetivo es *ακριβής*; *ακριβός* es «caro» y *ακριβώς*, «exactamente»."),
+                    q("«Un aeropuerto internacional» es…", "ένα διεθνές αεροδρόμιο", ["ένα διεθνές αεροδρόμιο", "ένα διεθνής αεροδρόμιο", "ένα διεθνή αεροδρόμιο"],
+                      why="*αεροδρόμιο* es neutro, y el neutro de *-ής* es *-ές*: *διεθνές*."),
+                    q("«Quiero una respuesta clara» es *Θέλω μια…*", "σαφή απάντηση", ["σαφή απάντηση", "σαφές απάντηση", "σαφείς απάντηση"],
+                      why="*απάντηση* es femenina y es lo que querés: acusativo, *σαφή*."),
                 ],
             },
             {
@@ -199,9 +210,12 @@ WEEK = {
                 "tip": "*βαθύς* está en «batiscafo»; *βαρύς*, en «barítono» (la voz pesada) y «barómetro»; *μακρύς*, en todo lo «macro»; *ταχύς* (veloz), en «taquicardia».",
                 "more": ["*ταχύς* (veloz) es culto y tiene otro femenino: *ο ταχύς, η ταχεία, το ταχύ*. Está adentro de *το ταχυδρομείο* (el correo): *ταχύ* + *δρόμος*, el camino rápido."],
                 "q": [
-                    q("«El mar profundo» es…", "η βαθιά θάλασσα", ["η βαθιά θάλασσα", "η βαθύ θάλασσα", "η βαθύς θάλασσα"]),
-                    q("«Valijas pesadas» es…", "βαριές βαλίτσες", ["βαριές βαλίτσες", "βαρύς βαλίτσες", "βαρύ βαλίτσες"]),
-                    q("*μακριά* puede ser…", "«larga» o «lejos»", ["«larga» o «lejos»", "solo «lejos»", "solo «largo», masculino"]),
+                    q("«El mar profundo» es…", "η βαθιά θάλασσα", ["η βαθιά θάλασσα", "η βαθύ θάλασσα", "η βαθύς θάλασσα"],
+                      why="*θάλασσα* es femenina, y el femenino de *-ύς* es *-ιά*: *βαθιά*."),
+                    q("«Valijas pesadas» es…", "βαριές βαλίτσες", ["βαριές βαλίτσες", "βαρύς βαλίτσες", "βαρύ βαλίτσες"],
+                      why="*βαλίτσες* es femenino plural: *βαριές*."),
+                    q("*μακριά* puede ser…", "«larga» o «lejos»", ["«larga» o «lejos»", "solo «lejos»", "solo «largo», masculino"],
+                      why="Son dos palabras que se escriben igual: el femenino de *μακρύς* y el adverbio."),
                 ],
             },
         ],
@@ -252,8 +266,8 @@ WEEK = {
     "items": [
         # parte 0 — neutros en -ος y en -μα, femeninos en -η (1-17)
         ch(0, "Elegí el artículo.", "___ κράτος πληρώνει τους δασκάλους.", "Το", ["Το", "Ο", "Η"], "*κράτος* es uno de los neutros en -ος: *το κράτος*. En castellano «el Estado» es masculino, y la -ος tienta a poner *ο*."),
-        ch(0, "Elegí el genitivo.", "Η Βουλή είναι μέρος του ___. (το κράτος)", "κράτους", ["κράτους", "κράτου", "κράτος"], "Los neutros en -ος hacen el genitivo en -ους: *του κράτους*. *κράτου* sería el genitivo de un masculino como *δρόμος*, y *κράτος* es el nominativo."),
-        ch(0, "Elegí el plural.", "Στην Ευρώπη υπάρχουν πολλά ___. (το έθνος)", "έθνη", ["έθνη", "έθνοι", "έθνα"], "El plural de los neutros en -ος termina en -η: *τα έθνη*. *-οι* es de los masculinos y *-α*, de los neutros en -ο."),
+        ch(0, "Elegí el genitivo.", "Η Βουλή είναι μέρος του ___. (το κράτος)", "κράτους", ["κράτους", "κράτη", "κράτος"], "Los neutros en -ος hacen el genitivo en -ους: *του κράτους*. *κράτου* sería el genitivo de un masculino como *δρόμος*, y *κράτος* es el nominativo."),
+        ch(0, "Elegí el plural.", "Στην Ευρώπη υπάρχουν πολλά ___. (το έθνος)", "έθνη", ["έθνη", "έθνος", "εθνών"], "El plural de los neutros en -ος termina en -η: *τα έθνη*. *-οι* es de los masculinos y *-α*, de los neutros en -ο."),
         ch(0, "Elegí la forma con el acento en su lugar.", "Η λύση του ___ δεν είναι εύκολη. (το πρόβλημα)", "προβλήματος", ["προβλήματος", "πρόβληματος", "προβλήματου"], "El genitivo de -μα suma una sílaba (-ματος) y el acento no puede quedar cuatro sílabas atrás: *προβλήματος*."),
         ch(0, "Elegí el genitivo plural.", "Τα προβλήματα των μεγάλων ___ είναι ίδια παντού. (η πόλη)", "πόλεων", ["πόλεων", "πόλεις", "πόλης"], "Después de *των* va el genitivo plural: *των πόλεων*. *πόλεις* es nominativo o acusativo plural y *πόλης*, genitivo singular."),
         li(0, "του κράτους", ["του κράτους", "τα κράτη", "το κράτος"], "*του κράτους*: el genitivo, con -ους al final. *τα κράτη* es el plural y *το κράτος*, el nominativo."),
@@ -269,10 +283,10 @@ WEEK = {
         fx(0, "Ο κράτος πληρώνει τους δασκάλους.", "Ο", "Το", "genero", "*κράτος* es neutro aunque termine en -ος: *το κράτος*. No te guíes por «el Estado»."),
         di(0, "Οι σχέσεις των δύο κρατών είναι καλές.", note="*σχέσεις* con ει al final; *κρατών* con el acento en la última, como todo genitivo plural de los neutros en -ος."),
         # parte 1 — masculinos en -έας y -ής, femeninos en -ος (18-34)
-        ch(1, "Elegí el plural.", "Οι ___ της εποχής έγραφαν στα ελληνικά. (ο συγγραφέας)", "συγγραφείς", ["συγγραφείς", "συγγραφέες", "συγγραφέας"], "El plural de los -έας es culto: *οι συγγραφείς*, con ει. *συγγραφέες* no existe y *συγγραφέας* es el singular."),
+        ch(1, "Elegí el plural.", "Οι ___ της εποχής έγραφαν στα ελληνικά. (ο συγγραφέας)", "συγγραφείς", ["συγγραφείς", "συγγραφέα", "συγγραφέας"], "El plural de los -έας es culto: *οι συγγραφείς*, con ει. *συγγραφέες* no existe y *συγγραφέας* es el singular."),
         ch(1, "Elegí el acusativo.", "Ο δικαστής κάλεσε τον ___. (ο εισαγγελέας)", "εισαγγελέα", ["εισαγγελέα", "εισαγγελέας", "εισαγγελείς"], "En singular, los -έας van como *ο ταμίας*: acusativo sin -ς, *τον εισαγγελέα*. *εισαγγελείς* es plural."),
         ch(1, "Elegí el artículo.", "___ είσοδος του μουσείου είναι από την πλατεία.", "Η", ["Η", "Ο", "Το"], "*η είσοδος* es femenina aunque termine en -ος, como «la entrada» en castellano."),
-        ch(1, "Elegí la forma.", "Δεν έχω ___ στην Ελλάδα. (ο συγγενής, en plural)", "συγγενείς", ["συγγενείς", "συγγενές", "συγγενοί"], "*ο συγγενής → οι συγγενείς, τους συγγενείς*: el acusativo plural es igual al nominativo, con ει."),
+        ch(1, "Elegí la forma.", "Δεν έχω ___ στην Ελλάδα. (ο συγγενής, en plural)", "συγγενείς", ["συγγενείς", "συγγενής", "συγγενών"], "*ο συγγενής → οι συγγενείς, τους συγγενείς*: el acusativo plural es igual al nominativo, con ει."),
         ch(1, "¿Qué significa?", "Στο δικαστήριο υπήρχε ένας διερμηνέας.", "En el tribunal había un intérprete.", ["En el tribunal había un intérprete.", "En el tribunal había un fiscal.", "En el tribunal había un secretario."], "*ο διερμηνέας* es el intérprete. El fiscal es *ο εισαγγελέας* y el secretario, *ο γραμματέας*."),
         li(1, "οι συγγραφείς", ["οι συγγραφείς", "ο συγγραφέας", "των συγγραφέων"], "*οι συγγραφείς*: el plural, con el acento en ει. *ο συγγραφέας* es el singular y *των συγγραφέων*, el genitivo plural."),
         cz(1, GEN, "Το βιβλίο του ___ είναι πολύ καλό. (ο συγγραφέας)", "συγγραφέα", note="Genitivo singular de -έας: se cae la -ς, *του συγγραφέα*, como *του ταμία*."),
@@ -346,7 +360,7 @@ WEEK = {
             },
             "questions": [
                 ["Πόσο χρονών ήταν ο Αλέξανδρος όταν έγινε βασιλιάς;", ["είκοσι", "τριάντα δύο", "έντεκα"], "είκοσι"],
-                ["Γιατί γύρισε πίσω ο Αλέξανδρος από την Ινδία;", ["γιατί οι στρατιώτες του δεν ήθελαν να προχωρήσουν", "γιατί τον νίκησαν οι Πέρσες", "γιατί πέθανε ο πατέρας του"], "γιατί οι στρατιώτες του δεν ήθελαν να προχωρήσουν"],
+                ["Ποιοι κράτησαν την Αίγυπτο μετά τον Αλέξανδρο;", ["οι Πτολεμαίοι", "οι Σελευκίδες", "οι Αντιγονίδες"], "οι Πτολεμαίοι"],
                 ["Τι μέτρησε ο Ερατοσθένης;", ["το μέγεθος της Γης", "το ύψος της βιβλιοθήκης", "το βάθος της θάλασσας"], "το μέγεθος της Γης"],
             ],
             "vf": [

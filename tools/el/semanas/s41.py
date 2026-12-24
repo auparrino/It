@@ -52,8 +52,10 @@ WEEK = {
                 "tip": "*επιπλέον* tiene adentro *πλέον*, «más», el mismo de *πλεονέκτημα* (ventaja: «tener más») y de «pleonasmo», decir de más («subir para arriba»).",
                 "more": ["*επιπλέον* también funciona como adjetivo que no cambia, «extra, adicional»: *επιπλέον χρήματα, μια επιπλέον μέρα*."],
                 "q": [
-                    q("«Además, es barato» (otro argumento):", "Επιπλέον, είναι φτηνό.", ["Επιπλέον, είναι φτηνό.", "Ωστόσο, είναι φτηνό.", "Επομένως, είναι φτηνό."]),
-                    q("«Total, no fue culpa tuya» es…", "Άλλωστε, δεν ήταν δικό σου λάθος.", ["Άλλωστε, δεν ήταν δικό σου λάθος.", "Αντίθετα, δεν ήταν δικό σου λάθος.", "Συνεπώς, δεν ήταν δικό σου λάθος."]),
+                    q("«Además, es barato» (otro argumento):", "Επιπλέον, είναι φτηνό.", ["Επιπλέον, είναι φτηνό.", "Ωστόσο, είναι φτηνό.", "Επομένως, είναι φτηνό."],
+                      why="Suma otro argumento: *Επιπλέον*; *Ωστόσο* opone y *Επομένως* concluye."),
+                    q("«Total, no fue culpa tuya» es…", "Άλλωστε, δεν ήταν δικό σου λάθος.", ["Άλλωστε, δεν ήταν δικό σου λάθος.", "Αντίθετα, δεν ήταν δικό σου λάθος.", "Συνεπώς, δεν ήταν δικό σου λάθος."],
+                      why="*Άλλωστε* agrega una razón que ya se sabe, nuestro «total»."),
                 ],
             },
             {
@@ -74,8 +76,10 @@ WEEK = {
                 "warn": "Dos tropiezos. Uno: olvidarte el *και*: *όχι μόνο οι νέοι αλλά οι μεγάλοι* quiere decir otra cosa («no solo los jóvenes: los grandes»). Dos: traducir «sino también» palabra por palabra con *επίσης*; lo natural es *αλλά και*.",
                 "tip": "*μόνο* es «solo»: de la misma familia salen «monólogo» (habla uno solo), «monopolio» (vende uno solo) y «monarquía», *η μοναρχία*, el poder (*αρχή*) de uno solo.",
                 "q": [
-                    q("«No solo él sino también ella» es…", "Όχι μόνο αυτός αλλά και αυτή.", ["Όχι μόνο αυτός αλλά και αυτή.", "Όχι μόνο αυτός αλλά αυτή.", "Όχι μόνο αυτός και αυτή."]),
-                    q("«No es tonto sino vago»: *Δεν είναι χαζός ___ τεμπέλης.*", "αλλά", ["αλλά", "ωστόσο", "επομένως"]),
+                    q("«No solo él sino también ella» es…", "Όχι μόνο αυτός αλλά και αυτή.", ["Όχι μόνο αυτός αλλά και αυτή.", "Όχι μόνο αυτός αλλά αυτή.", "Όχι μόνο αυτός και αυτή."],
+                      why="La segunda mitad lleva las dos palabras, *αλλά και*: «sino también»."),
+                    q("«No es tonto sino vago»: *Δεν είναι χαζός ___ τεμπέλης.*", "αλλά", ["αλλά", "ωστόσο", "επομένως"],
+                      why="«Pero» y «sino» son la misma palabra en griego: *αλλά*."),
                 ],
             },
             {
@@ -99,7 +103,8 @@ WEEK = {
                 "q": [
                     q("«Estaba cansada. Aun así, salió.» *Ήταν κουρασμένη. ___, βγήκε.*", "Παρ' όλα αυτά", ["Παρ' όλα αυτά", "Παρόλο που", "Επιπλέον"]),
                     q("«Aunque llovía, salimos»:", "Παρόλο που έβρεχε, βγήκαμε.", ["Παρόλο που έβρεχε, βγήκαμε.", "Παρ' όλα αυτά έβρεχε, βγήκαμε.", "Αντίθετα έβρεχε, βγήκαμε."]),
-                    q("¿Cuál es la más formal?", "εντούτοις", ["εντούτοις", "αλλά", "όμως"]),
+                    q("¿Cuál es la más formal?", "εντούτοις", ["εντούτοις", "αλλά", "όμως"],
+                      why="*εντούτοις* es de lo escrito, «no obstante»; *αλλά* y *όμως* se dicen todo el día."),
                 ],
             },
             {
@@ -119,7 +124,8 @@ WEEK = {
                 "warn": "No dejes *αφενός* solo, ni lo cierres con otro conector: *Αφενός είναι όμορφη, επιπλέον είναι ακριβή* está mal; la segunda mitad es *αφετέρου*. Y no lo armes palabra por palabra desde el castellano («por un lado» no es *από μια πλευρά*): en lo escrito, *αφενός*; en la charla, *από τη μία*.",
                 "tip": "*αφετέρου* viene de un griego antiguo que quería decir «desde el otro»: *έτερος* es «el otro», el de «heterogéneo» (de otro género), «heterodoxo» (de otra opinión) y «heterosexual».",
                 "q": [
-                    q("*Αφενός είναι φτηνό, ___ είναι κοντά.*", "αφετέρου", ["αφετέρου", "επιπλέον", "επομένως"]),
+                    q("*Αφενός είναι φτηνό, ___ είναι κοντά.*", "αφετέρου", ["αφετέρου", "επιπλέον", "επομένως"],
+                      why="*Αφενός* anuncia dos mitades, y la segunda se abre siempre con *αφετέρου*."),
                     q("En la charla, «por un lado… por el otro» se dice más…", "από τη μία… από την άλλη", ["από τη μία… από την άλλη", "όχι μόνο… αλλά και", "ωστόσο… εντούτοις"]),
                 ],
             },
@@ -143,8 +149,10 @@ WEEK = {
                 "warn": "«Por lo tanto» no se traduce palabra por palabra: va *επομένως* o *συνεπώς*. Y no pongas *γιατί* donde va la consecuencia: *Βρέχει, γιατί θα μείνουμε σπίτι* dice que llueve *porque* nos quedamos en casa; lo que querés es *Βρέχει, επομένως θα μείνουμε σπίτι*. En el aoristo de *καταλήγω* el aumento va adentro: *κατέληξα*, como *ανέβαλα* y *μετέφρασα* (semana 39).",
                 "tip": "*επομένως* sale de un verbo antiguo, *έπομαι*, «seguir»: es «lo que sigue». Y *συνεπώς* es de la misma familia (*η συνέπεια*, la consecuencia). La raíz griega de *έπομαι* y la latina de *sequor* («seguir», «consecuencia», «secuela») son primas: vienen de la misma palabra indoeuropea.",
                 "q": [
-                    q("La causa va con…", "γιατί", ["γιατί", "επομένως", "συνεπώς"]),
-                    q("«Llegamos a un acuerdo» es…", "Καταλήξαμε σε μια συμφωνία.", ["Καταλήξαμε σε μια συμφωνία.", "Κατέληξαμε σε μια συμφωνία.", "Καταλήγαμε μια συμφωνία."]),
+                    q("La causa va con…", "γιατί", ["γιατί", "επομένως", "συνεπώς"],
+                      why="*γιατί* trae la causa; *επομένως* y *συνεπώς* traen la consecuencia."),
+                    q("«Llegamos a un acuerdo» es…", "Καταλήξαμε σε μια συμφωνία.", ["Καταλήξαμε σε μια συμφωνία.", "Καταλήξαμε μια συμφωνία.", "Καταλήγαμε μια συμφωνία."],
+                      why="*καταλήγω* va con *σε*, y el acento cae en la antepenúltima: *κατα-λή-ξα-με*."),
                 ],
             },
             {
@@ -169,7 +177,8 @@ WEEK = {
                 "tip": "*τονίζω* sale de *ο τόνος*, el acento que escribís en cada palabra: recalcar es «ponerle el acento» a una idea. Y *μειονέκτημα* tiene adentro *μείον*, «menos», el signo de la resta en griego: *πέντε μείον δύο*.",
                 "q": [
                     q("«el argumento» es…", "το επιχείρημα", ["το επιχείρημα", "η επιχείρηση", "η αντίρρηση"]),
-                    q("«Rechazó la propuesta»:", "Απέρριψε την πρόταση.", ["Απέρριψε την πρόταση.", "Απόρριψε την πρόταση.", "Απέρριψε στην πρόταση."]),
+                    q("«Rechazó la propuesta»:", "Απέρριψε την πρόταση.", ["Απέρριψε την πρόταση.", "Απορρίπτει την πρόταση.", "Απέρριψε στην πρόταση."],
+                      why="El aumento va adentro, *απ-έ-ρριψε*, y lo rechazado va en acusativo, sin *σε*."),
                 ],
             },
             {
@@ -193,8 +202,10 @@ WEEK = {
                 "warn": "El «que» del castellano empuja a *ότι*: *ενδέχεται ότι* está mal, y *είναι πιθανό ότι θα βρέξει*, aunque se oye, es mucho menos común; lo natural es *να*: *ενδέχεται να βρέξει, είναι πιθανό να βρέξει*. Y *ενδέχεται* no se conjuga: «puede que yo venga» es *ενδέχεται να έρθω*, no *ενδέχομαι*.",
                 "tip": "*πιθανός* viene de *πείθω*, «convencer»: lo probable es lo que convence. Del mismo verbo sale *η πίστη*, la fe.",
                 "q": [
-                    q("«Es probable que llueva» es…", "Είναι πιθανό να βρέξει.", ["Είναι πιθανό να βρέξει.", "Είναι πιθανό ότι βρέξει.", "Είναι πιθανό αν βρέξει."]),
-                    q("«Puede que lleguemos tarde» (formal):", "Ενδέχεται να αργήσουμε.", ["Ενδέχεται να αργήσουμε.", "Ενδεχόμαστε να αργήσουμε.", "Ενδέχεται ότι αργήσουμε."]),
+                    q("«Es probable que llueva» es…", "Είναι πιθανό να βρέξει.", ["Είναι πιθανό να βρέξει.", "Είναι πιθανό ότι βρέξει.", "Είναι πιθανό αν βρέξει."],
+                      why="Lo posible va con *να*; *ότι* es para lo que se afirma."),
+                    q("«Puede que lleguemos tarde» (formal):", "Ενδέχεται να αργήσουμε.", ["Ενδέχεται να αργήσουμε.", "Ενδεχόμαστε να αργήσουμε.", "Ενδέχεται ότι αργήσουμε."],
+                      why="*ενδέχεται* no cambia con la persona y va con *να*; «nosotros» lo dice *αργήσουμε*."),
                 ],
             },
             {
@@ -217,7 +228,8 @@ WEEK = {
                 "tip": "*αμφιβάλλω* es *αμφί* («a los dos lados», el de «anfiteatro» y «anfibio», que vive en el agua y en la tierra) + *βάλλω* («tirar»): dudar es que la cabeza tire para los dos lados. Y *προφανώς* es de la familia de *φαίνομαι* («aparecer»), como «fenómeno», lo que se muestra: lo evidente es lo que está a la vista.",
                 "q": [
                     q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω να έρθει.", "Αμφιβάλλω γιατί θα έρθει."]),
-                    q("«No dudo que tiene razón»:", "Δεν αμφιβάλλω ότι έχει δίκιο.", ["Δεν αμφιβάλλω ότι έχει δίκιο.", "Δεν αμφιβάλλω να έχει δίκιο.", "Δεν αμφιβάλλω γιατί έχει δίκιο."]),
+                    q("«No dudo que tiene razón»:", "Δεν αμφιβάλλω ότι έχει δίκιο.", ["Δεν αμφιβάλλω ότι έχει δίκιο.", "Δεν αμφιβάλλω να έχει δίκιο.", "Δεν αμφιβάλλω γιατί έχει δίκιο."],
+                      why="Si no dudás, lo das por cierto: *ότι*."),
                 ],
             },
         ],
@@ -380,7 +392,7 @@ WEEK = {
             "questions": [
                 ["Πότε έγινε ο Βενιζέλος πρωθυπουργός για πρώτη φορά;", ["Το 1910", "Το 1909", "Το 1917"], "Το 1910"],
                 ["Ποιο ήταν ένα επιχείρημα του βασιλιά για να μείνει η Ελλάδα ουδέτερη;", ["Ο στρατός ήταν κουρασμένος από δύο πολέμους", "Η Βρετανία είχε τον πιο δυνατό στόλο", "Οι Βρετανοί υπόσχονταν εδάφη στη Μικρά Ασία"], "Ο στρατός ήταν κουρασμένος από δύο πολέμους"],
-                ["Τι έκανε ο Βενιζέλος στη Θεσσαλονίκη το 1916;", ["Έφτιαξε δική του κυβέρνηση", "Ίδρυσε το Κόμμα των Φιλελευθέρων", "Έγινε βασιλιάς"], "Έφτιαξε δική του κυβέρνηση"],
+                ["Ποιοι κάλεσαν τον Βενιζέλο στην Αθήνα το 1909;", ["Οι αξιωματικοί του κινήματος στο Γουδί", "Οι σύμβουλοι του βασιλιά Κωνσταντίνου", "Οι Βρετανοί, για να μπει στον πόλεμο"], "Οι αξιωματικοί του κινήματος στο Γουδί"],
             ],
             "vf": [
                 ["Στις εκλογές του 1920 ο Βενιζέλος έχασε.", "σωστό"],
@@ -431,7 +443,7 @@ WEEK = {
             },
             "questions": [
                 ["Τι λέει το ελληνικό Σύνταγμα για την ψήφο;", ["Ότι είναι υποχρεωτική", "Ότι δεν είναι υποχρεωτική", "Ότι όποιος δεν ψηφίζει πληρώνει πρόστιμο"], "Ότι είναι υποχρεωτική"],
-                ["Ποια είναι, κατά τον συγγραφέα, η αιτία της αποχής;", ["Η αμφιβολία", "Η τεμπελιά", "Το πρόστιμο"], "Η αμφιβολία"],
+                ["Τι δείχνει το παράδειγμα της Αργεντινής;", ["Ότι άλλο είναι να ψηφίζεις και άλλο να εμπιστεύεσαι τους πολιτικούς", "Ότι το πρόστιμο κάνει τους πολίτες να εμπιστεύονται τους πολιτικούς", "Ότι η υποχρεωτική ψήφος δεν φέρνει περισσότερους στην κάλπη"], "Ότι άλλο είναι να ψηφίζεις και άλλο να εμπιστεύεσαι τους πολιτικούς"],
                 ["Ποιο είναι ένα επιχείρημα κατά της υποχρεωτικής ψήφου;", ["Όποιος ψηφίζει μόνο από φόβο ενδέχεται να ψηφίσει στην τύχη", "Χωρίς υποχρέωση ψηφίζουν κυρίως οι μεγαλύτεροι", "Η ψήφος είναι υποχρέωση, όπως ο φόρος"], "Όποιος ψηφίζει μόνο από φόβο ενδέχεται να ψηφίσει στην τύχη"],
             ],
             "vf": [

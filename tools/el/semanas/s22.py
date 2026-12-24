@@ -55,8 +55,10 @@ WEEK = {
                 "more": ["*πάω* tiene una forma larga para lo que se repite: *πηγαίνω*. Por eso «voy a ir al gimnasio tres veces por semana» es *θα πηγαίνω στο γυμναστήριο τρεις φορές την εβδομάδα*, y «mañana voy a ir» es *αύριο θα πάω*. Ya la viste en el imperfecto: *πήγαινα*."],
                 "q": [
                     q("¿Cuál dice una costumbre?", "θα γράφω", ["θα γράφω", "θα γράψω", "έγραψα"]),
-                    q("«Mañana me voy a levantar a las seis» es *Αύριο…*", "θα σηκωθώ στις έξι", ["θα σηκωθώ στις έξι", "θα σηκώνομαι στις έξι", "σηκώθηκα στις έξι"]),
-                    q("Para «voy a ir todos los días», ¿qué forma de *πάω* va?", "θα πηγαίνω", ["θα πηγαίνω", "θα πάω", "πήγα"]),
+                    q("«Mañana me voy a levantar a las seis» es *Αύριο…*", "θα σηκωθώ στις έξι", ["θα σηκωθώ στις έξι", "θα σηκώνομαι στις έξι", "σηκώθηκα στις έξι"],
+                      why="Mañana es una sola vez: tema del aoristo, *σηκωθώ*."),
+                    q("Para «voy a ir todos los días», ¿qué forma de *πάω* va?", "θα πηγαίνω", ["θα πηγαίνω", "θα πάω", "πήγα"],
+                      why="Todos los días es costumbre: el presente de ir es *πηγαίνω*; *θα πάω* es una vez."),
                 ],
             },
             {
@@ -80,8 +82,10 @@ WEEK = {
                 "warn": "Ojo con el último ejemplo: *αύριο* no obliga al tema de una vez. Si lo que querés decir es que algo va a durar (*όλη μέρα*, todo el día), va el presente: *αύριο θα διαβάζω όλη μέρα*. Lo que manda es cómo ves la acción, no la fecha.",
                 "tip": "*τακτικά* viene de *η τάξη* (el orden), la misma raíz de «táctica» y «sintaxis»: lo que se hace con orden, regularmente. Y *το λεπτό*, el minuto, es la palabra *λεπτός* («fino»): el minuto es la parte «fina» de la hora.",
                 "q": [
-                    q("¿Qué pide *κάθε μέρα*?", "θα + el presente", ["θα + el presente", "θα + el tema de una vez", "el aoristo"]),
-                    q("«Te llamo pronto» es *Θα σου … σύντομα*.", "τηλεφωνήσω", ["τηλεφωνήσω", "τηλεφωνώ", "τηλεφώνησα"]),
+                    q("¿Qué pide *κάθε μέρα*?", "θα + el presente", ["θα + el presente", "θα + el tema de una vez", "el aoristo"],
+                      why="«Todos los días» es costumbre, y la costumbre lleva el tema del presente."),
+                    q("«Te llamo pronto» es *Θα σου … σύντομα*.", "τηλεφωνήσω", ["τηλεφωνήσω", "τηλεφωνώ", "τηλεφώνησα"],
+                      why="Una llamada sola: *τηλεφωνήσω*; *θα σου τηλεφωνώ* serían muchas."),
                     q("¿Qué significa *στο εξής*?", "de ahora en más", ["de ahora en más", "hasta ahora", "dentro de un rato"]),
                 ],
             },
@@ -107,9 +111,12 @@ WEEK = {
                 "tip": "*η άσκηση* (el ejercicio) es la palabra de «asceta» y «ascesis»: el asceta era el que se ejercitaba. Y *το γυμναστήριο* y *γυμνάζομαι* salen de *γυμνός*, «desnudo»: en la Grecia antigua se entrenaba sin ropa. De ahí «gimnasio» y «gimnasia».",
                 "more": ["*υπόσχομαι να* (prometer) y *αποφασίζω να* (decidir) van con cualquiera de los dos, según lo que prometas o decidas: *υπόσχομαι να σου γράψω αύριο* (una vez), *υπόσχομαι να σου γράφω συχνά* (seguido)."],
                 "q": [
-                    q("«Quiero comer sano» (como costumbre) es *Θέλω να … υγιεινά*.", "τρώω", ["τρώω", "φάω", "έφαγα"]),
-                    q("Después de *σταματάω να* va…", "el presente", ["el presente", "el tema de una vez", "el aoristo"]),
-                    q("«Empecé a entender» es *Άρχισα να…*", "καταλαβαίνω", ["καταλαβαίνω", "καταλάβω", "κατάλαβα"]),
+                    q("«Quiero comer sano» (como costumbre) es *Θέλω να … υγιεινά*.", "τρώω", ["τρώω", "φάω", "έφαγα"],
+                      why="Como costumbre, el tema del presente: *τρώω*; *να φάω* es una comida."),
+                    q("Después de *σταματάω να* va…", "el presente", ["el presente", "el tema de una vez", "el aoristo"],
+                      why="Se deja algo que se venía haciendo: la acción dura, y va el presente."),
+                    q("«Empecé a entender» es *Άρχισα να…*", "καταλαβαίνω", ["καταλαβαίνω", "καταλάβω", "κατάλαβα"],
+                      why="Lo que empieza dura: después de *αρχίζω να* va siempre el presente."),
                 ],
             },
             {
@@ -135,9 +142,12 @@ WEEK = {
                 "tip": "Los médicos, las recetas y las madres hablan con la forma de la costumbre: *τρώγε αργά* (comé despacio), *περπάτα κάθε μέρα* (caminá todos los días), *πρόσεχε!* (¡tené cuidado!).",
                 "more": ["Los verbos en -μαι casi no usan un imperativo de costumbre: se dice con *να* y el presente. *Να γυμνάζεσαι τακτικά* (hacé ejercicio regularmente), *να σηκώνεσαι νωρίς* (levantate temprano, como costumbre)."],
                 "q": [
-                    q("A un amigo que se muda lejos: «¡Escribime seguido!»", "Γράφε μου συχνά!", ["Γράφε μου συχνά!", "Γράψε μου συχνά!", "Γράφω μου συχνά!"]),
-                    q("«Tomate un vaso de agua» (ahora) es…", "Πιες ένα ποτήρι νερό.", ["Πιες ένα ποτήρι νερό.", "Πίνε ένα ποτήρι νερό.", "Πιω ένα ποτήρι νερό."]),
-                    q("¿Cuál prohíbe una costumbre?", "Μην τρως γλυκά.", ["Μην τρως γλυκά.", "Μην φας το γλυκό.", "Δεν έφαγες το γλυκό."]),
+                    q("A un amigo que se muda lejos: «¡Escribime seguido!»", "Γράφε μου συχνά!", ["Γράφε μου συχνά!", "Γράψε μου συχνά!", "Γράφω μου συχνά!"],
+                      why="«Seguido» es *συχνά*: orden de presente, *Γράφε*; *Γράψε* es una vez."),
+                    q("«Tomate un vaso de agua» (ahora) es…", "Πιες ένα ποτήρι νερό.", ["Πιες ένα ποτήρι νερό.", "Πίνε ένα ποτήρι νερό.", "Πιω ένα ποτήρι νερό."],
+                      why="Un vaso, ahora: *Πιες*; *Πίνε* sería «tomá siempre»."),
+                    q("¿Cuál prohíbe una costumbre?", "Μην τρως γλυκά.", ["Μην τρως γλυκά.", "Μην φας το γλυκό.", "Δεν έφαγες το γλυκό."],
+                      why="*τρως* es el tema del presente: costumbre; *φας* es este postre, ahora."),
                 ],
             },
             {
@@ -160,9 +170,12 @@ WEEK = {
                 "tip": "*όταν* ya lo usaste con el pasado (*όταν ήμουν παιδί*). Con el presente habla de una costumbre: *Όταν τελειώνω τη δουλειά, πηγαίνω στο γυμναστήριο* (cuando termino de trabajar, voy al gimnasio). Otra vez la misma elección: *τελειώνω* para lo de siempre, *τελειώσω* para esa vez que todavía no llegó.",
                 "more": ["*μόλις* con el aoristo es «recién»: *μόλις έφτασα* (recién llego, acabo de llegar). Y *αφού* también puede ser «ya que»: *αφού δεν θέλεις, δεν θα πάμε* (ya que no querés, no vamos)."],
                 "q": [
-                    q("«Cuando llegue, te llamo» empieza con…", "Όταν φτάσω", ["Όταν φτάσω", "Όταν να φτάσω", "Όταν έφτασα"]),
-                    q("¿Qué significa *μόλις τελειώσεις*?", "apenas termines", ["apenas termines", "antes de que termines", "hasta que termines"]),
-                    q("«Después de comer, vamos» es *… φάμε, θα πάμε*.", "Αφού", ["Αφού", "Πριν", "Μέχρι"]),
+                    q("«Cuando llegue, te llamo» empieza con…", "Όταν φτάσω", ["Όταν φτάσω", "Όταν να φτάσω", "Όταν έφτασα"],
+                      why="Después de *όταν* el verbo va solo, sin *να*; *έφτασα* ya pasó."),
+                    q("¿Qué significa *μόλις τελειώσεις*?", "apenas termines", ["apenas termines", "antes de que termines", "hasta que termines"],
+                      why="*μόλις* es «apenas»; «antes de que» es *πριν* y «hasta que», *μέχρι να*."),
+                    q("«Después de comer, vamos» es *… φάμε, θα πάμε*.", "Αφού", ["Αφού", "Πριν", "Μέχρι"],
+                      why="Primero comen y después van: *Αφού*, «después de que»; *Πριν* es al revés."),
                 ],
             },
             {
@@ -184,8 +197,10 @@ WEEK = {
                 "tip": "*μέχρι* sirve para el lugar, la hora y el día: *μέχρι το σπίτι*, *μέχρι τις πέντε*, *μέχρι την Παρασκευή*. Para avisar que llegás justo: *Περίμενέ με, έρχομαι σε πέντε λεπτά!* (esperame, llego en cinco minutos).",
                 "q": [
                     q("«Antes de irte» es…", "πριν φύγεις", ["πριν φύγεις", "πριν από φύγεις", "πριν έφυγες"]),
-                    q("«Hasta que vuelvas» es…", "μέχρι να γυρίσεις", ["μέχρι να γυρίσεις", "μέχρι γύρισες", "πριν γυρίσεις"]),
-                    q("«Hasta las ocho» es…", "μέχρι τις οκτώ", ["μέχρι τις οκτώ", "μέχρι να τις οκτώ", "πριν τις οκτώ"]),
+                    q("«Hasta que vuelvas» es…", "μέχρι να γυρίσεις", ["μέχρι να γυρίσεις", "μέχρι γύρισες", "πριν γυρίσεις"],
+                      why="*μέχρι να* es «hasta que»; *πριν γυρίσεις* es «antes de que vuelvas»."),
+                    q("«Hasta las ocho» es…", "μέχρι τις οκτώ", ["μέχρι τις οκτώ", "μέχρι να τις οκτώ", "πριν τις οκτώ"],
+                      why="Delante de una hora no va *να*: *μέχρι τις οκτώ*."),
                 ],
             },
             {
@@ -212,9 +227,12 @@ WEEK = {
                 "warn": "*μόνος* es un adjetivo y concuerda: *γυμνάζομαι μόνος μου* dice un hombre, *μόνη μου* una mujer (solo, sola; por mi cuenta). No lo confundas con *μόνο*, que no cambia y es «solamente»: *μόνο δύο φορές*.",
                 "tip": "Casi todas tienen un pariente en castellano. *ο όρκος* (el juramento) está en «exorcismo»; *το όπλο* (el arma), en «hoplita» y «panoplia»; *η πατρίδα* viene de *πατέρας*, como «patria» de «padre»; *ο έφηβος* es «efebo»; *το πρόγραμμα*, «programa»; *υγιεινός*, «higiene»; *δυνατός*, «dinámico» y «dinamita»; *μόνος*, «monólogo»; y *ο στόχος* (el blanco al que se apunta) dio «estocástico».",
                 "q": [
-                    q("¿Qué significa *δεν πρόλαβα το λεωφορείο*?", "no llegué a tomar el colectivo", ["no llegué a tomar el colectivo", "no esperé el colectivo", "no me gustó el colectivo"]),
-                    q("Una mujer dice «hago ejercicio sola»: *Γυμνάζομαι…*", "μόνη μου", ["μόνη μου", "μόνος μου", "μόνο μου"]),
-                    q("¿Cuál es el aoristo de *υπόσχομαι*?", "υποσχέθηκα", ["υποσχέθηκα", "υπόσχεσα", "υποσχόμουν"]),
+                    q("¿Qué significa *δεν πρόλαβα το λεωφορείο*?", "no llegué a tomar el colectivo", ["no llegué a tomar el colectivo", "no esperé el colectivo", "no me gustó el colectivo"],
+                      why="*προλαβαίνω* es llegar a tiempo: el colectivo ya se había ido."),
+                    q("Una mujer dice «hago ejercicio sola»: *Γυμνάζομαι…*", "μόνη μου", ["μόνη μου", "μόνος μου", "μόνο μου"],
+                      why="Habla una mujer: *μόνη*; *μόνος μου* lo dice un varón."),
+                    q("¿Cuál es el aoristo de *υπόσχομαι*?", "υποσχέθηκα", ["υποσχέθηκα", "υποσχεθώ", "υποσχόμουν"],
+                      why="*υποσχέθηκα* es «prometí»; *υποσχόμουν* es «prometía»."),
                 ],
             },
         ],
@@ -350,7 +368,7 @@ WEEK = {
             "questions": [
                 ["¿Dónde se conserva el texto del juramento?", ["En una piedra hallada en Acarnas, cerca de Atenas", "En un libro que escribió un efebo", "En una pared de la Acrópolis"], "En una piedra hallada en Acarnas, cerca de Atenas"],
                 ["¿Qué promete el efebo sobre la patria?", ["Dejarla más grande y mejor", "No salir de ella", "Darle dos hijos soldados"], "Dejarla más grande y mejor"],
-                ["Además de los dioses, ¿quiénes son testigos del juramento?", ["El trigo, las viñas, los olivos y las higueras", "Los padres y los maestros", "Los jueces de la ciudad"], "El trigo, las viñas, los olivos y las higueras"],
+                ["¿Qué promete sobre el soldado que tiene al lado?", ["No dejarlo solo", "Darle sus armas", "Enseñarle las leyes"], "No dejarlo solo"],
             ],
             "vf": [
                 ["Οι έφηβοι έδιναν τον όρκο μπροστά στους θεούς.", "σωστό"],

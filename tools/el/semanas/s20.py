@@ -56,7 +56,8 @@ WEEK = {
                 "q": [
                     q("¿Qué significa *έγραφα*?", "escribía", ["escribía", "escribí", "voy a escribir"]),
                     q("¿De qué tema sale el imperfecto?", "del tema del presente", ["del tema del presente", "del tema de *θα*", "de un tema nuevo"]),
-                    q("«Jugábamos» es…", "παίζαμε", ["παίζαμε", "έπαιζαμε", "παίξαμε"]),
+                    q("«Jugábamos» es…", "παίζαμε", ["παίζαμε", "έπαιζαν", "παίξαμε"],
+                      why="*παίζαμε* sale del presente, *παίζ-*; *παίξαμε* es «jugamos», una vez."),
                 ],
             },
             {
@@ -86,8 +87,10 @@ WEEK = {
                 "tip": "*θα ήθελα* (quisiera), que usás desde la semana 9 para pedir, es este mismo *ήθελα* con *θα* delante. Ya lo tenías en la boca.",
                 "q": [
                     q("¿Cómo se dice «iba»?", "πήγαινα", ["πήγαινα", "πήγα", "πάω"]),
-                    q("«Comíamos» es…", "τρώγαμε", ["τρώγαμε", "φάγαμε", "τρώμε"]),
-                    q("¿Cuál es el imperfecto de *ξέρω* (yo)?", "ήξερα", ["ήξερα", "έξερα", "ξέρα"]),
+                    q("«Comíamos» es…", "τρώγαμε", ["τρώγαμε", "φάγαμε", "τρώμε"],
+                      why="*τρώγαμε* sale del presente; *φάγαμε* es «comimos», una vez."),
+                    q("¿Cuál es el imperfecto de *ξέρω* (yo)?", "ήξερα", ["ήξερα", "ήξερε", "ξέρει"],
+                      why="*ξέρω* lleva el aumento con *ή-*: *ήξερα*, como *ήθελα*."),
                 ],
             },
             {
@@ -112,9 +115,12 @@ WEEK = {
                 "tip": "*πολεμάω* → *πολεμούσα*: de *πόλεμος*, guerra, sale «polémica». Y *χορεύω* (bailar; *χόρευα*) viene de *χορός*: de ahí «coro» y «coreografía».",
                 "more": ["Con los verbos en -άω vas a oír otra forma, sobre todo en el sur de Grecia: *μίλαγα, μίλαγες, μίλαγε, μιλάγαμε…* Vale lo mismo que *μιλούσα*. Reconocela; para escribir, quedate con *-ούσα*."],
                 "q": [
-                    q("¿Cuál es el imperfecto de *αγαπάω* (yo)?", "αγαπούσα", ["αγαπούσα", "αγάπησα", "έαγαπα"]),
-                    q("«Vivían» (ellos, en ese entonces) es…", "ζούσαν", ["ζούσαν", "ζουν", "έζησαν"]),
-                    q("¿Qué significa *τραγουδούσε*?", "cantaba", ["cantaba", "cantó", "cantaban"]),
+                    q("¿Cuál es el imperfecto de *αγαπάω* (yo)?", "αγαπούσα", ["αγαπούσα", "αγάπησα", "αγαπάω"],
+                      why="*-ούσα* es «amaba»; *αγάπησα* es «amé», una vez."),
+                    q("«Vivían» (ellos, en ese entonces) es…", "ζούσαν", ["ζούσαν", "ζουν", "έζησαν"],
+                      why="*-ούσαν* es «ellos», seguido; *έζησαν* es «vivieron» y *ζουν*, «viven»."),
+                    q("¿Qué significa *τραγουδούσε*?", "cantaba", ["cantaba", "cantó", "cantaban"],
+                      why="*-ούσε* es «él o ella», seguido; «cantó» es *τραγούδησε*."),
                 ],
             },
             {
@@ -140,8 +146,10 @@ WEEK = {
                 "more": ["Coloquialmente se oyen formas más largas: *ερχόμουνα, ερχόσουνα, ερχότανε*, y en «ellos», *ερχόντουσαν*. Son las mismas."],
                 "q": [
                     q("«Me levantaba» es…", "σηκωνόμουν", ["σηκωνόμουν", "σηκώθηκα", "σηκώνομαι"]),
-                    q("¿Quién *καθόταν*?", "él o ella", ["él o ella", "yo", "ellos"]),
-                    q("«Dormíamos» es…", "κοιμόμασταν", ["κοιμόμασταν", "κοιμηθήκαμε", "κοιμόσασταν"]),
+                    q("¿Quién *καθόταν*?", "él o ella", ["él o ella", "yo", "ellos"],
+                      why="*-όταν* es «él o ella»; «yo» es *καθόμουν* y «ellos», *κάθονταν*."),
+                    q("«Dormíamos» es…", "κοιμόμασταν", ["κοιμόμασταν", "κοιμηθήκαμε", "κοιμόσασταν"],
+                      why="*-όμασταν* es «nosotros», seguido; *κοιμηθήκαμε* es «dormimos», una vez."),
                 ],
             },
             {
@@ -175,9 +183,12 @@ WEEK = {
                 "warn": "Dos trampas. «Cuando» sin pregunta no es *πότε*: es *όταν*. Y «ya no» no se arma con *ήδη* (ese es el «ya» de «ya llegué»): es *δεν … πια*. Sin *δεν*, la frase queda coja.",
                 "tip": "*το παιδί* viene del griego antiguo *παις, παιδός*: de ahí «pediatra» y «pedagogo». Y *το παιχνίδι* (juego, juguete) y *παίζω* son de la misma familia: jugar es cosa de chicos.",
                 "q": [
-                    q("«Cuando era chica» es…", "Όταν ήμουν παιδί", ["Όταν ήμουν παιδί", "Πότε ήμουν παιδί", "Τότε ήμουν παιδί"]),
-                    q("¿Cómo decís «ya no corro»?", "Δεν τρέχω πια.", ["Δεν τρέχω πια.", "Δεν τρέχω ήδη.", "Τρέχω πια."]),
-                    q("¿Qué significa *Δεν μένει πια εδώ*?", "Ya no vive acá.", ["Ya no vive acá.", "Todavía no vive acá.", "Nunca vivió acá."]),
+                    q("«Cuando era chica» es…", "Όταν ήμουν παιδί", ["Όταν ήμουν παιδί", "Πότε ήμουν παιδί", "Τότε ήμουν παιδί"],
+                      why="*Όταν* cuenta y *Πότε* pregunta; *Τότε* es «entonces»."),
+                    q("¿Cómo decís «ya no corro»?", "Δεν τρέχω πια.", ["Δεν τρέχω πια.", "Δεν τρέχω ήδη.", "Τρέχω πια."],
+                      why="«Ya no» es *δεν … πια*, con las dos palabras; *ήδη* es «ya»."),
+                    q("¿Qué significa *Δεν μένει πια εδώ*?", "Ya no vive acá.", ["Ya no vive acá.", "Todavía no vive acá.", "Nunca vivió acá."],
+                      why="*δεν … πια* es «ya no»: antes sí vivía acá."),
                 ],
             },
             {
@@ -203,9 +214,12 @@ WEEK = {
                 "warn": "No armes estos plurales como los de *ο φίλος → οι φίλοι*: *οι παπποί* y *οι καφοί* no existen. Y *οι παππούδες* son «los abuelos» en general, el abuelo y la abuela juntos, como en castellano.",
                 "tip": "El genitivo plural es fácil: *των παππούδων, των γιαγιάδων, των ψαράδων*. Y fijate cuántos oficios terminan en *-άς*: *ο ψαράς* (de *ψάρι*) es el que pesca.",
                 "q": [
-                    q("¿Cuál es el plural de *ο καφές*?", "οι καφέδες", ["οι καφέδες", "οι καφές", "οι καφοί"]),
-                    q("«Veo a mis abuelas» es…", "Βλέπω τις γιαγιάδες μου.", ["Βλέπω τις γιαγιάδες μου.", "Βλέπω τις γιαγιές μου.", "Βλέπω οι γιαγιάδες μου."]),
-                    q("¿Cuál es el plural de *ο μανάβης*?", "οι μανάβηδες", ["οι μανάβηδες", "οι μανάβες", "οι μανάβοι"]),
+                    q("¿Cuál es el plural de *ο καφές*?", "οι καφέδες", ["οι καφέδες", "οι καφές", "τον καφέ"],
+                      why="*καφές* agrega una sílaba, *-δες*: *οι καφέδες*."),
+                    q("«Veo a mis abuelas» es…", "Βλέπω τις γιαγιάδες μου.", ["Βλέπω τις γιαγιάδες μου.", "Βλέπω τις γιαγιά μου.", "Βλέπω οι γιαγιάδες μου."],
+                      why="*γιαγιά* agrega *-δες*, y las ves a ellas: acusativo, *τις*."),
+                    q("¿Cuál es el plural de *ο μανάβης*?", "οι μανάβηδες", ["οι μανάβηδες", "οι μανάβης", "τον μανάβη"],
+                      why="*μανάβης* agrega *-δες* y la fuerza no se mueve: *οι μανάβηδες*."),
                 ],
             },
         ],
@@ -251,8 +265,8 @@ WEEK = {
     "items": [
         # parte 0 — el imperfecto de los verbos en -ω (1-17)
         ch(0, "¿Qué significa?", "Κάθε μέρα έγραφα ένα γράμμα.", "Todos los días escribía una carta.", ["Todos los días escribía una carta.", "Ayer escribí una carta.", "Todos los días voy a escribir una carta."], "*έγραφα* sale del presente (*γράφ-*): es «escribía». «Escribí» sería *έγραψα*, con ψ."),
-        ch(0, "Elegí el imperfecto: lo que hacías todas las noches.", "Κάθε βράδυ ___ ένα παραμύθι. (διαβάζω, εγώ)", "διάβαζα", ["διάβαζα", "διάβασα", "διαβάζα"], "Tema del presente, *διαβάζ-*, y el acento en la antepenúltima: *διάβαζα*. *διάβασα* es el aoristo, «leí»."),
-        ch(0, "¿Cuál es el imperfecto de *δουλεύω* (yo)?", "δουλεύω → ___", "δούλευα", ["δούλευα", "δούλεψα", "δουλεύα"], "*δουλεύ-* + *-α*, y el acento sube: *δούλευα*, trabajaba. *δούλεψα* es «trabajé»."),
+        ch(0, "Elegí el imperfecto: lo que hacías todas las noches.", "Κάθε βράδυ ___ ένα παραμύθι. (διαβάζω, εγώ)", "διάβαζα", ["διάβαζα", "διάβασα", "διαβάζω"], "Tema del presente, *διαβάζ-*, y el acento en la antepenúltima: *διάβαζα*. *διάβασα* es el aoristo, «leí»."),
+        ch(0, "¿Cuál es el imperfecto de *δουλεύω* (yo)?", "δουλεύω → ___", "δούλευα", ["δούλευα", "δούλεψα", "δουλεύω"], "*δουλεύ-* + *-α*, y el acento sube: *δούλευα*, trabajaba. *δούλεψα* es «trabajé»."),
         li(0, "έγραφα", ["έγραφα", "έγραψα", "έγραφαν"], "*έγραφα*, con φ: escribía. Con ψ, *έγραψα*, es «escribí»."),
         ch(0, "Elegí el imperfecto: lo que hacían todos los domingos.", "Κάθε Κυριακή ___ στη γιαγιά. (πάω, εμείς)", "πηγαίναμε", ["πηγαίναμε", "πήγαμε", "πάμε"], "«Íbamos»: *πάω* usa su forma larga, *πηγαίνω* → *πήγαινα, πηγαίναμε*. *πήγαμε* es «fuimos»."),
         cz(0, IMP, "Τότε ο πατέρας μου ___ σε μια τράπεζα. (δουλεύω)", "δούλευε", note="«Él»: *δούλευε*. Como en castellano, lo que duraba va en imperfecto: «trabajaba»."),
@@ -269,7 +283,7 @@ WEEK = {
         di(0, "Το αγόρι έτρεχε στην αυλή του σχολείου.", note="*έτρεχε* con χ; *αυλή* suena «avlí»; *σχολείου* con ει y el acento corrido del genitivo."),
         # parte 1 — los verbos en -άω, en -ώ y en -μαι (18-34)
         ch(1, "¿Qué significa?", "Η μητέρα μου τραγουδούσε στην κουζίνα.", "Mi mamá cantaba en la cocina.", ["Mi mamá cantaba en la cocina.", "Mi mamá cantó en la cocina.", "Mi mamá canta en la cocina."], "*-ούσε* es el imperfecto de los verbos en -άω: *τραγουδούσε*, cantaba. «Cantó» sería *τραγούδησε*."),
-        ch(1, "¿Cuál es el imperfecto de *μιλάω* (yo)?", "μιλάω → ___", "μιλούσα", ["μιλούσα", "μίλησα", "έμιλα"], "Los verbos en -άω hacen *-ούσα*, sin aumento: *μιλούσα*. *μίλησα* es el aoristo, «hablé»."),
+        ch(1, "¿Cuál es el imperfecto de *μιλάω* (yo)?", "μιλάω → ___", "μιλούσα", ["μιλούσα", "μίλησα", "μιλάω"], "Los verbos en -άω hacen *-ούσα*, sin aumento: *μιλούσα*. *μίλησα* es el aoristo, «hablé»."),
         li(1, "κοιμόμουν", ["κοιμόμουν", "κοιμόταν", "κοιμάμαι"], "*κοιμόμουν*: dormía (yo). Rima con *ήμουν*. *κοιμόταν* es «él, ella»."),
         ch(1, "Elegí.", "Κάθε βράδυ ο παππούς ___ στην αυλή. (κάθομαι)", "καθόταν", ["καθόταν", "καθόμουν", "κάθισε"], "«Él»: *-όταν*, como *ήταν*. *καθόμουν* es «yo», y *κάθισε* es el aoristo, «se sentó» una vez; acá es todas las noches."),
         cz(1, IMP, "Τα παιδιά ___ πολύ με τον παππού. (γελάω)", "γελούσαν", ["γελούσανε", "γέλαγαν", "γελάγανε"], "*γελάω* → *γελούσα*; «ellos»: *γελούσαν*."),
@@ -287,9 +301,9 @@ WEEK = {
         di(1, "Καθόμασταν κάτω από ένα μεγάλο δέντρο.", note="*καθόμασταν*: nos sentábamos, con θ y el acento en la ό. *δέντρο* se escribe con ντ."),
         # parte 2 — contar cómo era antes (35-50)
         ch(2, "¿Cómo se dice «Ya no juego a la pelota»?", "Ya no juego a la pelota.", "Δεν παίζω πια μπάλα.", ["Δεν παίζω πια μπάλα.", "Δεν παίζω ακόμα μπάλα.", "Παίζω ήδη μπάλα."], "«Ya no» es *δεν … πια*. *δεν … ακόμα* es «todavía no», y *ήδη* es el «ya» de «ya llegué»."),
-        ch(2, "¿Cuál es el plural?", "ο παππούς → οι ___", "παππούδες", ["παππούδες", "παππούς", "παπποί"], "*ο παππούς* suma una sílaba: *οι παππούδες*. No va como *ο φίλος → οι φίλοι*."),
+        ch(2, "¿Cuál es el plural?", "ο παππούς → οι ___", "παππούδες", ["παππούδες", "παππούς", "παππού"], "*ο παππούς* suma una sílaba: *οι παππούδες*. No va como *ο φίλος → οι φίλοι*."),
         li(2, "γιαγιάδες", ["γιαγιάδες", "γιαγιά", "γιαγιάς"], "*γιαγιάδες*: abuelas, con la sílaba de más, *-δες*. *της γιαγιάς* es el genitivo singular."),
-        ch(2, "Elegí.", "Στο λιμάνι δούλευαν δέκα ___. (ο ψαράς)", "ψαράδες", ["ψαράδες", "ψαράς", "ψαροί"], "Los oficios en *-άς* hacen el plural en *-άδες*: *οι ψαράδες*."),
+        ch(2, "Elegí.", "Στο λιμάνι δούλευαν δέκα ___. (ο ψαράς)", "ψαράδες", ["ψαράδες", "ψαράς", "ψαρά"], "Los oficios en *-άς* hacen el plural en *-άδες*: *οι ψαράδες*."),
         ch(2, "Fue una sola vez: ¿qué pasado va?", "Πέρσι ___ μία φορά στην Κρήτη. (πάω, εγώ)", "πήγα", ["πήγα", "πήγαινα", "πάω"], "Una vez y terminó: aoristo, *πήγα*, «fui». *πήγαινα* («iba») es para lo que se repetía."),
         cz(2, "Completá con «cuando».", "___ ήμουν παιδί, είχα έναν σκύλο.", "Όταν", note="«Cuando» sin pregunta es *όταν*. *πότε;* es para preguntar."),
         cz(2, "Completá: «ya no».", "Δεν μένω ___ στην Αθήνα.", "πια", note="*δεν … πια*: ya no. *πια* va después del verbo."),
@@ -336,7 +350,7 @@ WEEK = {
             "questions": [
                 ["¿Quién pagaba la escuela en Atenas?", ["El padre", "La ciudad", "El pedagogo"], "El padre"],
                 ["¿Qué hacía el «παιδαγωγός»?", ["Llevaba y traía al chico de la escuela", "Le enseñaba música", "Lo preparaba para la guerra"], "Llevaba y traía al chico de la escuela"],
-                ["¿En qué estaba de acuerdo Aristóteles con Esparta?", ["En que la ciudad tiene que educar a los chicos", "En que los chicos caminen descalzos", "En que las nenas se queden en casa"], "En que la ciudad tiene que educar a los chicos"],
+                ["¿Qué les parecía raro de Esparta a los atenienses?", ["Que las chicas hicieran gimnasia", "Que los chicos supieran leer", "Que los padres pagaran la escuela"], "Que las chicas hicieran gimnasia"],
             ],
             "vf": [
                 ["Στη Σπάρτη τα αγόρια έφευγαν από το σπίτι στα επτά τους χρόνια.", "σωστό"],
@@ -376,7 +390,7 @@ WEEK = {
             "questions": [
                 ["¿Con quién pasaba los veranos?", ["Con sus abuelos", "Con sus padres", "Con sus compañeros de escuela"], "Con sus abuelos"],
                 ["¿Qué hacían los chicos a la noche?", ["Escuchaban las historias del abuelo bajo un árbol", "Nadaban en el mar", "Jugaban a la pelota en el patio"], "Escuchaban las historias del abuelo bajo un árbol"],
-                ["¿Por qué está vacío el patio de la escuela?", ["Porque en el pueblo ya no viven chicos", "Porque es verano", "Porque los chicos ahora juegan en la calle"], "Porque en el pueblo ya no viven chicos"],
+                ["¿Qué hacía la abuela a la mañana?", ["Iba a la verdulería y después cocinaba", "Salía en el bote con el abuelo", "Dormía hasta tarde, como el nieto"], "Iba a la verdulería y después cocinaba"],
             ],
             "vf": [
                 ["Ο παππούς έφευγε για τη θάλασσα πολύ νωρίς το πρωί.", "σωστό"],

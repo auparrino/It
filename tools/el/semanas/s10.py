@@ -47,8 +47,10 @@ WEEK = {
                 "warn": "No traduzcas el «me» por separado. *Σηκώνω* solo es «levanto (algo)»; «me levanto» es una sola palabra: *σηκώνομαι*.",
                 "tip": "Acordate de que *αι* suena «e»: las tres del singular terminan en «-ome, -ese, -ete». Y la de «él» (*σηκώνεται*) suena igual que el *-ετε* de «ustedes» de los verbos en -ω, pero se escribe con *αι*.",
                 "q": [
-                    q("¿Cómo se dice «te levantás»?", "σηκώνεσαι", ["σηκώνεσαι", "σηκώνεται", "σηκώνεις"]),
-                    q("¿Qué significa *σηκώνονται*?", "se levantan", ["se levantan", "nos levantamos", "se levanta"]),
+                    q("¿Cómo se dice «te levantás»?", "σηκώνεσαι", ["σηκώνεσαι", "σηκώνεται", "σηκώνεις"],
+                      why="«Te» está en la terminación *-εσαι*; *σηκώνεται* es «se levanta»."),
+                    q("¿Qué significa *σηκώνονται*?", "se levantan", ["se levantan", "nos levantamos", "se levanta"],
+                      why="*-ονται* es «ellos»: se levantan; «nos levantamos» es *σηκωνόμαστε*."),
                     q("¿Dónde está el «me» de *σηκώνομαι*?", "en la terminación", ["en la terminación", "en una palabra aparte, delante", "no está: hay que agregar με"]),
                 ],
             },
@@ -66,7 +68,8 @@ WEEK = {
                 "more": ["Para «ustedes» vas a oír también una forma más larga, *σηκωνόσαστε*. Con *σηκώνεστε* te alcanza."],
                 "q": [
                     q("¿Cuál está bien acentuada?", "πλενόμαστε", ["πλενόμαστε", "πλένομαστε", "πλενομάστε"]),
-                    q("¿Cómo se dice «no me levanto temprano»?", "Δεν σηκώνομαι νωρίς.", ["Δεν σηκώνομαι νωρίς.", "Σηκώνομαι δεν νωρίς.", "Όχι σηκώνομαι νωρίς."]),
+                    q("¿Cómo se dice «no me levanto temprano»?", "Δεν σηκώνομαι νωρίς.", ["Δεν σηκώνομαι νωρίς.", "Σηκώνομαι δεν νωρίς.", "Όχι σηκώνομαι νωρίς."],
+                      why="*δεν* va justo delante del verbo, y el «me» ya está en la terminación."),
                 ],
             },
             {
@@ -89,9 +92,12 @@ WEEK = {
                 "warn": "*Χρειάζομαι* funciona como *θέλω*: lo que necesitás va en acusativo. Es *Χρειάζομαι έναν καφέ*, no *ένας καφές*.",
                 "tip": "*Έρχομαι, κάθομαι* y *χρειάζομαι* no tienen una forma en *-ω*: se aprenden así, con *-μαι*, que es como vienen en el diccionario. Los otros sí la tienen, y es «hacérselo a otro»: *πλένω* (lavo algo), *ντύνω* (visto a alguien). *Λέγομαι Άννα* y *Με λένε Άννα* dicen lo mismo.",
                 "q": [
-                    q("¿Qué significa *Έρχονται αύριο*?", "Vienen mañana.", ["Vienen mañana.", "Se van mañana.", "Venimos mañana."]),
-                    q("¿Cuál está bien?", "Χρειάζομαι τον χάρτη.", ["Χρειάζομαι τον χάρτη.", "Χρειάζομαι ο χάρτης.", "Χρειάζω τον χάρτη."]),
-                    q("¿Qué significa *Κάθεται*?", "Se sienta, está sentado.", ["Se sienta, está sentado.", "Me siento.", "Se levanta."]),
+                    q("¿Qué significa *Έρχονται αύριο*?", "Vienen mañana.", ["Vienen mañana.", "Se van mañana.", "Venimos mañana."],
+                      why="*-ονται* es «ellos», y *έρχομαι* es venir; irse es *φεύγω*."),
+                    q("¿Cuál está bien?", "Χρειάζομαι τον χάρτη.", ["Χρειάζομαι τον χάρτη.", "Χρειάζομαι ο χάρτης.", "Χρειάζομαι στον χάρτη."],
+                      why="El mapa es lo que necesitás: acusativo, *τον χάρτη*, y sin *σε*."),
+                    q("¿Qué significa *Κάθεται*?", "Se sienta, está sentado.", ["Se sienta, está sentado.", "Me siento.", "Se levanta."],
+                      why="*-εται* es «él o ella»; «me siento» es *κάθομαι*."),
                 ],
             },
             {
@@ -114,9 +120,12 @@ WEEK = {
                 "warn": "En castellano decimos «me acuerdo **de** María» y «le tengo miedo **al** perro». En griego no hay preposición: *θυμάμαι* y *φοβάμαι* llevan directamente el acusativo: *θυμάμαι τη Μαρία*, *φοβάμαι τον σκύλο*.",
                 "tip": "«Nosotros» es igual en los dos grupos: *-όμαστε*. Lo que cambia es «ellos»: *σηκώνονται*, pero *κοιμούνται*.",
                 "q": [
-                    q("¿Cómo se dice «duermen»?", "κοιμούνται", ["κοιμούνται", "κοιμόνται", "κοιμάται"]),
-                    q("¿Cómo se dice «¿te acordás de Eleni?»", "Θυμάσαι την Ελένη;", ["Θυμάσαι την Ελένη;", "Θυμάσαι από την Ελένη;", "Θυμάσαι η Ελένη;"]),
-                    q("¿Qué significa *Φοβόμαστε*?", "Tenemos miedo.", ["Tenemos miedo.", "Tienen miedo.", "Tengo miedo."]),
+                    q("¿Cómo se dice «duermen»?", "κοιμούνται", ["κοιμούνται", "κοιμόνται", "κοιμάται"],
+                      why="En este grupo «ellos» es *-ούνται*: *κοιμούνται*; *κοιμάται* es «duerme»."),
+                    q("¿Cómo se dice «¿te acordás de Eleni?»", "Θυμάσαι την Ελένη;", ["Θυμάσαι την Ελένη;", "Θυμάσαι από την Ελένη;", "Θυμάσαι η Ελένη;"],
+                      why="El griego se acuerda sin «de»: *θυμάμαι* con acusativo, *την Ελένη*."),
+                    q("¿Qué significa *Φοβόμαστε*?", "Tenemos miedo.", ["Tenemos miedo.", "Tienen miedo.", "Tengo miedo."],
+                      why="*-όμαστε* es «nosotros»; «tengo miedo» es *φοβάμαι* y «tienen», *φοβούνται*."),
                 ],
             },
             {
@@ -139,7 +148,8 @@ WEEK = {
                 "tip": "*Μερικές φορές* es, palabra por palabra, «algunas veces»: *η φορά* es «la vez».",
                 "q": [
                     q("¿Cuál indica MENOS frecuencia?", "σπάνια", ["σπάνια", "συχνά", "συνήθως"]),
-                    q("¿Qué significa *Συνήθως τρώω στο σπίτι*?", "Normalmente como en casa.", ["Normalmente como en casa.", "Nunca como en casa.", "A veces como en casa."]),
+                    q("¿Qué significa *Συνήθως τρώω στο σπίτι*?", "Normalmente como en casa.", ["Normalmente como en casa.", "Nunca como en casa.", "A veces como en casa."],
+                      why="*συνήθως* es «normalmente»; «a veces» es *μερικές φορές* y «nunca», *ποτέ*."),
                 ],
             },
             {
@@ -154,7 +164,8 @@ WEEK = {
                 "warn": "El castellano dice «todos **los** día**s**», con artículo y en plural. En griego, ni una cosa ni la otra: *κάθε μέρα*.",
                 "tip": "Con los días de la semana: *τη Δευτέρα* es «el lunes» y *κάθε Δευτέρα* es «todos los lunes».",
                 "q": [
-                    q("¿Cómo se dice «todas las mañanas»?", "κάθε πρωί", ["κάθε πρωί", "κάθε τα πρωινά", "κάθε το πρωί"]),
+                    q("¿Cómo se dice «todas las mañanas»?", "κάθε πρωί", ["κάθε πρωί", "κάθε τα πρωινά", "κάθε το πρωί"],
+                      why="Después de *κάθε* va el singular y sin artículo: *κάθε πρωί*."),
                     q("¿Qué significa *κάθε Σάββατο*?", "todos los sábados", ["todos los sábados", "este sábado", "el sábado a la mañana"]),
                 ],
             },
@@ -170,7 +181,8 @@ WEEK = {
                 "warn": "«Nunca tomo café» va sin «no» en castellano. En griego no se puede: el *δεν* no se va, *Ποτέ δεν πίνω καφέ*. Y ojo con el acento: *ποτέ* es «nunca», *πότε* es «cuándo».",
                 "tip": "Solo, como respuesta corta, sí va sin *δεν*: *Ποτέ!*",
                 "q": [
-                    q("¿Cuál está bien?", "Ποτέ δεν πίνω γάλα.", ["Ποτέ δεν πίνω γάλα.", "Ποτέ πίνω γάλα.", "Πότε δεν πίνω γάλα."]),
+                    q("¿Cuál está bien?", "Ποτέ δεν πίνω γάλα.", ["Ποτέ δεν πίνω γάλα.", "Ποτέ πίνω γάλα.", "Πότε δεν πίνω γάλα."],
+                      why="«Nunca» necesita también el *δεν*, y con la fuerza al final: *ποτέ*; *πότε* es «cuándo»."),
                     q("¿Qué significa *πότε*, con el acento en la primera?", "cuándo", ["cuándo", "nunca", "siempre"]),
                 ],
             },
@@ -187,7 +199,8 @@ WEEK = {
                 "tip": "También vas a oír *μετά από τη δουλειά*, con *από*: las dos formas valen.",
                 "more": ["Para «antes de comer» o «después de comer», con un verbo, hace falta algo que todavía no viste. Por ahora usá sustantivos: *πριν από το πρωινό*, *μετά το μάθημα*."],
                 "q": [
-                    q("¿Cómo se dice «después del trabajo»?", "μετά τη δουλειά", ["μετά τη δουλειά", "μετά η δουλειά", "μετά στη δουλειά"]),
+                    q("¿Cómo se dice «después del trabajo»?", "μετά τη δουλειά", ["μετά τη δουλειά", "μετά η δουλειά", "μετά στη δουλειά"],
+                      why="*μετά* va con acusativo y sin *σε*: *μετά τη δουλειά*."),
                     q("¿Qué palabra falta en *πριν … το πρωινό*?", "από", ["από", "σε", "με"]),
                 ],
             },
@@ -213,8 +226,10 @@ WEEK = {
                 "more": ["*Το μπάνιο* es el cuarto de baño y también el baño que te das. En la playa, *κάνω μπάνιο* es «me meto al mar»."],
                 "q": [
                     q("¿Qué significa *το πρωινό*?", "el desayuno", ["el desayuno", "la mañana", "temprano"]),
-                    q("María dice que está cansada. ¿Cómo lo dice?", "Είμαι κουρασμένη.", ["Είμαι κουρασμένη.", "Είμαι κουρασμένος.", "Έχω κουρασμένη."]),
-                    q("¿Cómo se dice «me baño»?", "κάνω μπάνιο", ["κάνω μπάνιο", "κάνω το μπάνιο μου με", "είμαι μπάνιο"]),
+                    q("María dice que está cansada. ¿Cómo lo dice?", "Είμαι κουρασμένη.", ["Είμαι κουρασμένη.", "Είμαι κουρασμένος.", "Έχω κουρασμένη."],
+                      why="María es mujer: *κουρασμένη*; y cansado se «está», con *είμαι*."),
+                    q("¿Cómo se dice «me baño»?", "κάνω μπάνιο", ["κάνω μπάνιο", "κάνω το μπάνιο μου με", "είμαι μπάνιο"],
+                      why="Bañarse se dice «hago baño», con *κάνω* y sin artículo."),
                 ],
             },
         ],
@@ -254,7 +269,7 @@ WEEK = {
         ch(0, FORMA, "Εμείς ___ στις επτά.", "σηκωνόμαστε", ["σηκωνόμαστε", "σηκώνομαστε", "σηκώνονται"], "En «nosotros» el acento baja una sílaba: *σηκωνόμαστε*."),
         ch(0, FORMA, "Τα παιδιά ___ στις οκτώ.", "σηκώνονται", ["σηκώνονται", "σηκώνεται", "σηκώνεστε"], "*Τα παιδιά* son «ellos»: *σηκώνονται*."),
         ch(0, FORMA, "Η Μαρία ___ από τη δουλειά στις έξι.", "έρχεται", ["έρχεται", "έρχομαι", "έρχει"], "*Έρχομαι* no tiene forma en -ω: «ella viene» es *έρχεται*."),
-        ch(0, "¿Cómo se dice?", "«Necesito un café.»", "Χρειάζομαι έναν καφέ.", ["Χρειάζομαι έναν καφέ.", "Χρειάζομαι ένας καφές.", "Χρειάζω έναν καφέ."], "*Χρειάζομαι* lleva la cosa en acusativo, como *θέλω*: *έναν καφέ*."),
+        ch(0, "¿Cómo se dice?", "«Necesito un café.»", "Χρειάζομαι έναν καφέ.", ["Χρειάζομαι έναν καφέ.", "Χρειάζομαι ένας καφές.", "Χρειάζεσαι έναν καφέ."], "*Χρειάζομαι* lleva la cosa en acusativo, como *θέλω*: *έναν καφέ*."),
         ch(0, "¿Qué significa?", "Πώς λέγεσαι;", "¿Cómo te llamás?", ["¿Cómo te llamás?", "¿Cómo andás?", "¿Qué decís?"], "*Λέγομαι* es «me llamo»: *Πώς λέγεσαι;* es lo mismo que *Πώς σε λένε;*"),
         li(0, "σηκώνεται", ["σηκώνεται", "σηκώνεσαι", "σηκώνονται"], "*σηκώνεται*: se levanta (él o ella)."),
         cz(0, "Completá con la forma de σηκώνομαι.", "Εσύ τι ώρα ___;", "σηκώνεσαι", note="Con *εσύ*: *-εσαι*, *σηκώνεσαι*."),
@@ -270,7 +285,7 @@ WEEK = {
         # parte 1 — los verbos en -άμαι y la frecuencia (19-38)
         ch(1, "¿Qué significa?", "Κοιμάται.", "Duerme.", ["Duerme.", "Duermo.", "Dormís."], "*-άται* es «él, ella»: *κοιμάται*. «Duermo» es *κοιμάμαι*."),
         ch(1, FORMA, "Εσύ ___ πολύ το Σάββατο;", "κοιμάσαι", ["κοιμάσαι", "κοιμάται", "κοιμάμαι"], "Con *εσύ*: *κοιμάσαι*."),
-        ch(1, FORMA, "Τα παιδιά ___ τους σκύλους.", "φοβούνται", ["φοβούνται", "φοβάται", "φοβόνται"], "«Ellos» en este grupo lleva *ου*: *φοβούνται*. Y sin preposición: *τους σκύλους*, en acusativo."),
+        ch(1, FORMA, "Τα παιδιά ___ τους σκύλους.", "φοβούνται", ["φοβούνται", "φοβάται", "φοβόμαστε"], "«Ellos» en este grupo lleva *ου*: *φοβούνται*. Y sin preposición: *τους σκύλους*, en acusativo."),
         ch(1, FORMA, "Εμείς δεν ___ το όνομά του.", "θυμόμαστε", ["θυμόμαστε", "θυμάται", "θυμούνται"], "«Nosotros» es siempre *-όμαστε*: *θυμόμαστε*."),
         ch(1, "¿Cuál quiere decir esto?", "«rara vez, casi nunca»", "σπάνια", ["σπάνια", "συχνά", "συνήθως"], "*Σπάνια* es «rara vez»; *συχνά* es lo contrario, «seguido»."),
         ch(1, "¿Cómo se dice?", "«todos los días»", "κάθε μέρα", ["κάθε μέρα", "κάθε μέρες", "κάθε τη μέρα"], "Después de *κάθε*: singular y sin artículo."),

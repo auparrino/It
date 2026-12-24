@@ -50,9 +50,11 @@ WEEK = {
                 "warn": "Dos errores típicos. Uno: el adjetivo sin verbo concuerda con el sustantivo griego, no con el castellano: «Cerradas las escuelas» es *Κλειστά τα σχολεία*, neutro plural, porque *σχολείο* es neutro; no *Κλειστές*. Dos: leer el presente del titular como algo que ya pasa: *Κλείνει το λιμάνι* puede ser «el puerto va a cerrar»; lo que ya pasó, el diario lo pone en aoristo: *Έκλεισε το λιμάνι*.",
                 "tip": "*Το άρθρο* es el artículo del diario y también el de la gramática (*ο, η, το*). Quería decir «articulación», como la de los huesos: de ahí la «artritis» y la «artrosis». Y *το πρωτοσέλιδο* es la tapa: la *πρώτη σελίδα*.",
                 "q": [
-                    q("«Renunció el ministro» como titular es…", "Παραιτήθηκε ο υπουργός", ["Παραιτήθηκε ο υπουργός", "Θα παραιτηθεί ο υπουργός", "Ο υπουργός παραιτείται αύριο"]),
+                    q("«Renunció el ministro» como titular es…", "Παραιτήθηκε ο υπουργός", ["Παραιτήθηκε ο υπουργός", "Θα παραιτηθεί ο υπουργός", "Ο υπουργός παραιτείται αύριο"],
+                      why="El titular pone el verbo adelante y en pasado; con *θα* todavía no renunció."),
                     q("«Cerradas las escuelas» es…", "Κλειστά τα σχολεία", ["Κλειστά τα σχολεία", "Κλειστές τα σχολεία", "Κλειστοί τα σχολεία"]),
-                    q("En *Υπουργός: «Δεν θα παραιτηθώ»*, ¿quién dice que no va a renunciar?", "el ministro", ["el ministro", "el diario", "el lector"]),
+                    q("En *Υπουργός: «Δεν θα παραιτηθώ»*, ¿quién dice que no va a renunciar?", "el ministro", ["el ministro", "el diario", "el lector"],
+                      why="Los dos puntos dicen quién habla: el que está antes, *Υπουργός*."),
                 ],
             },
             {
@@ -82,8 +84,10 @@ WEEK = {
                 "tip": "*Η καταστροφή* es nuestra «catástrofe»: *κατά* («hacia abajo») y *στροφή* («vuelta»), una vuelta que lo tira todo abajo. De *στροφή* sale también la «estrofa», el verso que da la vuelta.",
                 "q": [
                     q("«El aumento de los precios» es…", "η αύξηση των τιμών", ["η αύξηση των τιμών", "η αύξηση από τις τιμές", "ο αύξηση των τιμών"]),
-                    q("El sustantivo de *δηλώνω* es…", "η δήλωση", ["η δήλωση", "ο δηλωμός", "η δηλωσιά"]),
-                    q("*Η μείωση των φόρων* quiere decir que los impuestos…", "bajaron", ["bajaron", "subieron", "no cambiaron"]),
+                    q("El sustantivo de *δηλώνω* es…", "η δήλωση", ["η δήλωση", "η ανακοίνωση", "η διάψευση"],
+                      why="De *-ώνω* sale *-ωση*: *δήλωση*; *ανακοίνωση* es de *ανακοινώνω*."),
+                    q("*Η μείωση των φόρων* quiere decir que los impuestos…", "bajaron", ["bajaron", "subieron", "no cambiaron"],
+                      why="*μείωση* es de *μειώνω*, bajar; subir es *αύξηση*."),
                 ],
             },
             {
@@ -109,8 +113,10 @@ WEEK = {
                 "tip": "*αναμένω* tiene adentro a *μένω*, «quedarse»: esperar es quedarse hasta que algo llegue, como en *περιμένω*. Y *εκτιμάω* es de la familia de *η τιμή* (el precio, el honor): estimar es ponerle precio a algo.",
                 "q": [
                     q("«Se esperan lluvias» es…", "Αναμένονται βροχές.", ["Αναμένονται βροχές.", "Αναμένεται βροχές.", "Αναμένει βροχές."]),
-                    q("«Se estima que…» es…", "Εκτιμάται ότι…", ["Εκτιμάται ότι…", "Εκτιμάται να…", "Σε εκτιμάει ότι…"]),
-                    q("*Αναμένεται να μιλήσει ο υπουργός* quiere decir…", "Se espera que hable el ministro.", ["Se espera que hable el ministro.", "El ministro espera hablar.", "El ministro habló, como se esperaba."]),
+                    q("«Se estima que…» es…", "Εκτιμάται ότι…", ["Εκτιμάται ότι…", "Εκτιμάται να…", "Σε εκτιμάει ότι…"],
+                      why="*Εκτιμάται* va con *ότι*, porque lo afirma; *να* va con *αναμένεται*."),
+                    q("*Αναμένεται να μιλήσει ο υπουργός* quiere decir…", "Se espera que hable el ministro.", ["Se espera que hable el ministro.", "El ministro espera hablar.", "El ministro habló, como se esperaba."],
+                      why="*Αναμένεται* es «se espera», sin decir quién; y con *να* todavía no pasó."),
                 ],
             },
             {
@@ -157,8 +163,10 @@ WEEK = {
                 "tip": "*σύμφωνα* es de la familia de *η συμφωνία* (el acuerdo) y de la «sinfonía»: *συν* («con») y *φωνή* («voz»), voces que suenan juntas. Decir *σύμφωνα με την πηγή* es sonar de acuerdo con la fuente.",
                 "q": [
                     q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα την αστυνομία", "σύμφωνα με της αστυνομίας"]),
-                    q("*Σύμφωνα με πληροφορίες* quiere decir que…", "la fuente no se nombra", ["la fuente no se nombra", "lo dice el gobierno", "es un comunicado oficial"]),
-                    q("*«Δεν θα παραιτηθώ», ___ ο υπουργός.*", "δήλωσε", ["δήλωσε", "δήλωση", "δηλώθηκε"]),
+                    q("*Σύμφωνα με πληροφορίες* quiere decir que…", "la fuente no se nombra", ["la fuente no se nombra", "lo dice el gobierno", "es un comunicado oficial"],
+                      why="«Informaciones» sin dueño: el diario sabe quién se lo dijo y no lo cuenta."),
+                    q("*«Δεν θα παραιτηθώ», ___ ο υπουργός.*", "δήλωσε", ["δήλωσε", "δήλωση", "δηλώθηκε"],
+                      why="Después de la cita va el verbo, *δήλωσε*, «declaró»; *δήλωση* es el sustantivo."),
                 ],
             },
             {
@@ -181,7 +189,8 @@ WEEK = {
                 "tip": "*Η φήμη* y la «fama» del latín son primas: las dos vienen de una raíz que quería decir «hablar», la misma de «afasia» (no poder hablar) y «profeta» (el que habla antes). Por eso *φήμη* es el rumor y también la fama: lo que dice la gente.",
                 "q": [
                     q("*Το υπουργείο διέψευσε τη φήμη* quiere decir que el ministerio…", "dijo que el rumor no es cierto", ["dijo que el rumor no es cierto", "confirmó el rumor", "inventó el rumor"]),
-                    q("¿Cuál de estas frases es un rumor?", "Ο προπονητής φέρεται να έφυγε.", ["Ο προπονητής φέρεται να έφυγε.", "Ο προπονητής δήλωσε ότι έφυγε.", "Η ομάδα ανακοίνωσε ότι έφυγε ο προπονητής."]),
+                    q("¿Cuál de estas frases es un rumor?", "Ο προπονητής φέρεται να έφυγε.", ["Ο προπονητής φέρεται να έφυγε.", "Ο προπονητής δήλωσε ότι έφυγε.", "Η ομάδα ανακοίνωσε ότι έφυγε ο προπονητής."],
+                      why="*φέρεται να* es «habría»; *δήλωσε* y *ανακοίνωσε* tienen quien responda."),
                 ],
             },
         ],
@@ -243,7 +252,7 @@ WEEK = {
         ch(0, "Elegí el titular.", "Renunció el ministro de Salud.", "Παραιτήθηκε ο υπουργός Υγείας", ["Παραιτήθηκε ο υπουργός Υγείας", "Θα παραιτηθεί ο υπουργός Υγείας", "Παραιτείται αύριο ο υπουργός Υγείας"], "Lo que ya pasó, el titular lo pone en aoristo y con el verbo adelante, como «Renunció el ministro». *Θα παραιτηθεί* y *Παραιτείται αύριο* anuncian algo que todavía no pasó."),
         ch(0, "Elegí la forma que concuerda.", "___ τα σχολεία λόγω χιονιού", "Κλειστά", ["Κλειστά", "Κλειστές", "Κλειστοί"], "Sin *είναι*, el adjetivo igual concuerda con el sustantivo: *τα σχολεία* es neutro plural, así que *κλειστά*. «Cerradas» empuja al femenino, pero manda el género griego."),
         ch(0, "¿Qué significa el titular?", "Κλείνει τη Δευτέρα το λιμάνι", "El lunes cierra el puerto.", ["El lunes cierra el puerto.", "El lunes cerró el puerto.", "El puerto cierra todos los lunes."], "Presente de titular para lo que viene, como en castellano. «Cerró» sería aoristo (*Έκλεισε*), y «todos los lunes» sería *κάθε Δευτέρα*."),
-        ch(0, "Elegí el sustantivo.", "Οι τιμές αυξήθηκαν. → Η ___ των τιμών", "αύξηση", ["αύξηση", "αυξημός", "αύξημα"], "De *αυξάνω* sale *η αύξηση*, con -ση, el sufijo de la acción. Por eso es femenino: *η αύξηση*, aunque «el aumento» sea masculino."),
+        ch(0, "Elegí el sustantivo.", "Οι τιμές αυξήθηκαν. → Η ___ των τιμών", "αύξηση", ["αύξηση", "αυξημένη", "μείωση"], "De *αυξάνω* sale *η αύξηση*, con -ση, el sufijo de la acción. Por eso es femenino: *η αύξηση*, aunque «el aumento» sea masculino."),
         ch(0, "Elegí la traducción.", "la baja de los impuestos", "η μείωση των φόρων", ["η μείωση των φόρων", "η μείωση από τους φόρους", "ο μείωση των φόρων"], "El «de» castellano es el genitivo: *των φόρων*. *από* no sirve acá. Y *μείωση*, en -ση, es femenino: *η*."),
         ch(0, "¿Qué significa?", "ο ξεριζωμός των προσφύγων", "el desarraigo de los refugiados", ["el desarraigo de los refugiados", "los refugiados arrancaron sus raíces", "el regreso de los refugiados"], "*ξεριζωμός* sale de *ξεριζώνω* (arrancar de raíz) con -μός. El genitivo *των προσφύγων* es «de los refugiados»: los que sufren el desarraigo."),
         li(0, "η ανακοίνωση", ["η ανακοίνωση", "η ανταλλαγή", "η ενημέρωση"], "*η ανακοίνωση*, «el comunicado»: de *ανακοινώνω*. *η ανταλλαγή* es el intercambio y *η ενημέρωση*, la información."),
@@ -336,7 +345,7 @@ WEEK = {
             },
             "questions": [
                 ["Πότε έσπασε το ελληνικό μέτωπο;", ["Στο τέλος του Αυγούστου του 1922", "Τον Μάιο του 1919", "Τον Ιανουάριο του 1923"], "Στο τέλος του Αυγούστου του 1922"],
-                ["Ποιο ήταν το κριτήριο της ανταλλαγής;", ["η θρησκεία", "η γλώσσα", "ο τόπος όπου γεννήθηκε κανείς"], "η θρησκεία"],
+                ["Ποιοι εξαιρέθηκαν από την ανταλλαγή;", ["Οι Έλληνες της Κωνσταντινούπολης και οι μουσουλμάνοι της Δυτικής Θράκης", "Οι χριστιανοί της Καππαδοκίας και οι μουσουλμάνοι της Κρήτης", "Οι Έλληνες της Σμύρνης και οι μουσουλμάνοι της Μακεδονίας"], "Οι Έλληνες της Κωνσταντινούπολης και οι μουσουλμάνοι της Δυτικής Θράκης"],
                 ["Τι λέει η απογραφή του 1928;", ["Σχεδόν ένας στους πέντε κατοίκους της Ελλάδας ήταν πρόσφυγας.", "Οι πρόσφυγες ήταν οι μισοί κάτοικοι της Ελλάδας.", "Οι πρόσφυγες έμειναν όλοι στην Αθήνα."], "Σχεδόν ένας στους πέντε κατοίκους της Ελλάδας ήταν πρόσφυγας."],
             ],
             "vf": [

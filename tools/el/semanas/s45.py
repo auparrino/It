@@ -50,7 +50,8 @@ WEEK = {
                 "tip": "*η μεταφορά* es la «metáfora» del castellano: *μετά* (más allá) + *φέρω* (llevar), «llevar el sentido a otro lado». En griego es también el transporte: en Atenas vas a ver camiones que dicen *ΜΕΤΑΦΟΡΕΣ*, y son de mudanzas, no de metáforas. *κυριολεκτικά* es «con la palabra propia»: *κύριος* + *η λέξη*, la de «léxico».",
                 "q": [
                     q("*Βρέχει καρεκλοπόδαρα* quiere decir…", "llueve a cántaros", ["llueve a cántaros", "llueve un poco", "se rompieron las sillas"]),
-                    q("*Έφαγα πόρτα* quiere decir…", "no me dejaron entrar", ["no me dejaron entrar", "comí en la puerta", "cerré la puerta"]),
+                    q("*Έφαγα πόρτα* quiere decir…", "no me dejaron entrar", ["no me dejaron entrar", "comí en la puerta", "cerré la puerta"],
+                      why="«Comer puerta» es que te la cierren en la cara."),
                 ],
             },
             {
@@ -75,7 +76,8 @@ WEEK = {
                 "more": ["*κόβω κίνηση* viene de *κόβω* (cortar) y *η κίνηση* (el movimiento, también el tránsito): mirar qué se mueve antes de actuar. Es de la charla: no lo uses en un informe."],
                 "q": [
                     q("«Ella dio lo mejor de sí» es…", "Έβαλε τα δυνατά της.", ["Έβαλε τα δυνατά της.", "Έβαλε τα δυνατά μου.", "Έβαλε το δυνατό της."]),
-                    q("El aoristo de *τρώω πόρτα* es…", "έφαγα πόρτα", ["έφαγα πόρτα", "έτρωσα πόρτα", "έτρωγα πόρτα"]),
+                    q("El aoristo de *τρώω πόρτα* es…", "έφαγα πόρτα", ["έφαγα πόρτα", "θα φάω πόρτα", "έτρωγα πόρτα"],
+                      why="El aoristo de *τρώω* es *έφαγα*; *έτρωγα* es «comía»."),
                 ],
             },
             {
@@ -98,8 +100,10 @@ WEEK = {
                 "warn": "El castellano no siempre pone pronombre donde lo pone el griego: «lo logro» es *τα καταφέρνω*, «me va bien» es *τα πάω καλά*. Si lo sacás (*βγάζω πέρα*, *κάνω θάλασσα*), la expresión se rompe. Y el pronombre no va después del verbo conjugado: *δεν τα βγάζω*, no *δεν βγάζω τα*; *θα τα καταφέρω*, no *θα καταφέρω τα*.",
                 "tip": "Es el mismo truco que el «me las arreglo» o el «la pasé bárbaro» del castellano: un pronombre que no apunta a nada y que está ahí porque la expresión es así. Si te sale natural «la pasamos bárbaro», te va a salir natural *τα πήγαμε μια χαρά*.",
                 "q": [
-                    q("«No me las arreglo» es…", "Δεν τα βγάζω πέρα.", ["Δεν τα βγάζω πέρα.", "Δεν βγάζω πέρα.", "Δεν βγάζω τα πέρα."]),
-                    q("*Τα φόρτωσε στον κόκορα* quiere decir…", "se desentendió de todo", ["se desentendió de todo", "se fue a vivir al campo", "compró un gallo"]),
+                    q("«No me las arreglo» es…", "Δεν τα βγάζω πέρα.", ["Δεν τα βγάζω πέρα.", "Δεν βγάζω πέρα.", "Δεν βγάζω τα πέρα."],
+                      why="El *τα* no se refiere a nada, pero no se puede sacar, y va delante del verbo."),
+                    q("*Τα φόρτωσε στον κόκορα* quiere decir…", "se desentendió de todo", ["se desentendió de todo", "se fue a vivir al campo", "compró un gallo"],
+                      why="«Se lo cargó al gallo»: dejó el trabajo en manos de nadie."),
                 ],
             },
             {
@@ -122,8 +126,10 @@ WEEK = {
                 "warn": "No pongas *το*: «me saca» no tiene pronombre en castellano y uno tiende a improvisar *μου το δίνει*, que es «me lo da». Y *μου τη δίνει* no es «me la da»: no hay ninguna «ella»; es una expresión.",
                 "tip": "El «la» del castellano hace lo mismo: «me la agarré con él», «la embarré», «se la pegó». Pensá en *τη* como ese «la» sin dueño.",
                 "q": [
-                    q("«Me saca» es…", "μου τη δίνει", ["μου τη δίνει", "μου το δίνει", "μου δίνει"]),
-                    q("*Την έκανα νωρίς* quiere decir…", "me fui temprano sin que se notara", ["me fui temprano sin que se notara", "la hice temprano", "llegué temprano"]),
+                    q("«Me saca» es…", "μου τη δίνει", ["μου τη δίνει", "μου το δίνει", "μου δίνει"],
+                      why="La expresión lleva siempre *τη*, aunque no se refiera a nada femenino."),
+                    q("*Την έκανα νωρίς* quiere decir…", "me fui temprano sin que se notara", ["me fui temprano sin que se notara", "la hice temprano", "llegué temprano"],
+                      why="*την κάνω* es irse sin avisar, nuestro «me las tomé»."),
                 ],
             },
             {
@@ -147,7 +153,8 @@ WEEK = {
                 "tip": "*άνω* es el «arriba» del griego antiguo (hoy *πάνω*), pariente de *ανά* («hacia arriba»), la de «ánodo». Y *κάτω* es pariente de *κατά* («hacia abajo»), la de «cátodo» y «catástrofe», una vuelta (*στροφή*) hacia abajo.",
                 "q": [
                     q("«Patas para arriba» es…", "άνω κάτω", ["άνω κάτω", "πάνω κάτω", "του κουτιού"]),
-                    q("*Το έφτιαξε στο πι και φι* quiere decir…", "lo arregló en un santiamén", ["lo arregló en un santiamén", "lo arregló con dos letras", "lo arregló mal"]),
+                    q("*Το έφτιαξε στο πι και φι* quiere decir…", "lo arregló en un santiamén", ["lo arregló en un santiamén", "lo arregló con dos letras", "lo arregló mal"],
+                      why="En lo que se tarda en decir *πι* y *φι*: enseguida."),
                 ],
             },
             {
@@ -170,7 +177,8 @@ WEEK = {
                 "warn": "El que aprende una expresión la quiere usar en todos lados. En la semana 44 viste las cartas formales: ahí *μου τη δίνει* o *τα έκανα θάλασσα* suenan tan fuera de lugar como «me re saca» en una nota al consorcio. Escribí *με ενοχλεί, απέτυχα, έκανα πολλά λάθη*.",
                 "tip": "*εκνευρίζω* es «ponerle los nervios de punta» a alguien: adentro está *το νεύρο*, el nervio, el mismo de «neurona» y «neurólogo».",
                 "q": [
-                    q("En una queja escrita al municipio, ¿cuál va?", "Μας ενοχλεί ο θόρυβος.", ["Μας ενοχλεί ο θόρυβος.", "Μας τη δίνει ο θόρυβος.", "Ο θόρυβος είναι του κουτιού."]),
+                    q("En una queja escrita al municipio, ¿cuál va?", "Μας ενοχλεί ο θόρυβος.", ["Μας ενοχλεί ο θόρυβος.", "Μας τη δίνει ο θόρυβος.", "Ο θόρυβος είναι του κουτιού."],
+                      why="A una oficina se le escribe en neutro: *ενοχλεί*; *μου τη δίνει* es de amigos."),
                     q("¿Cuál es coloquial?", "την πάτησα", ["την πάτησα", "απέτυχα", "με ενοχλεί"]),
                 ],
             },
@@ -193,8 +201,10 @@ WEEK = {
                 "warn": "No traduzcas el refrán castellano: *ένα χελιδόνι δεν κάνει καλοκαίρι* es un calco; el refrán griego dice *φέρνει την άνοιξη*. Y no lo conjugues ni le cambies palabras: el refrán se cita igual, lo diga quien lo diga.",
                 "tip": "*η παροιμία* es la «paremia» del castellano culto (la paremiología estudia los refranes). Y el de la golondrina ya lo cita Aristóteles como refrán.",
                 "q": [
-                    q("«Más vale tarde que nunca» es…", "Κάλλιο αργά παρά ποτέ.", ["Κάλλιο αργά παρά ποτέ.", "Καλύτερα ποτέ παρά αργά.", "Αργά ή γρήγορα."]),
-                    q("*Η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει* quiere decir…", "las palabras pueden lastimar mucho", ["las palabras pueden lastimar mucho", "hay que comer despacio", "el que habla mucho no sabe nada"]),
+                    q("«Más vale tarde que nunca» es…", "Κάλλιο αργά παρά ποτέ.", ["Κάλλιο αργά παρά ποτέ.", "Καλύτερα ποτέ παρά αργά.", "Αργά ή γρήγορα."],
+                      why="*Κάλλιο* es «mejor», *αργά*, «tarde» y *παρά ποτέ*, «que nunca»."),
+                    q("*Η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει* quiere decir…", "las palabras pueden lastimar mucho", ["las palabras pueden lastimar mucho", "hay que comer despacio", "el que habla mucho no sabe nada"],
+                      why="«La lengua no tiene huesos y rompe huesos»: habla del daño que hacen las palabras."),
                 ],
             },
         ],
@@ -417,7 +427,7 @@ WEEK = {
                 ["Τι γράφει ο Ηρόδοτος για τον Φειδιππίδη;", ["Ότι έτρεξε από την Αθήνα στη Σπάρτη για να ζητήσει βοήθεια", "Ότι έτρεξε από τον Μαραθώνα στην Αθήνα και πέθανε", "Ότι κέρδισε τον πρώτο μαραθώνιο"], "Ότι έτρεξε από την Αθήνα στη Σπάρτη για να ζητήσει βοήθεια"],
             ],
             "vf": [
-                ["Οι Σπαρτιάτες απάντησαν στον Φίλιππο με μία μόνο λέξη.", "σωστό"],
+                ["Ο Πύρρος νίκησε δύο φορές τους Ρωμαίους.", "σωστό"],
                 ["Στα ισπανικά η φράση του Αριστοτέλη μιλάει για την άνοιξη.", "λάθος"],
                 ["Οι Ρωμαίοι είχαν περισσότερους στρατιώτες από τον Πύρρο.", "δεν αναφέρεται"],
             ],

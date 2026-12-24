@@ -48,9 +48,11 @@ WEEK = {
                 "warn": "No todo «re-» es *ξανα-*: «recordar» es *θυμάμαι*, «resolver» es *λύνω*, «reaccionar» es *αντιδράω*. *ξανα-* es solo «otra vez». Y en el aoristo no le dejes el aumento adentro: es *ξανάγραψα*, con el acento en la α de ξανα-. Si dudás, tenés la salida fácil: el adverbio *ξανά* después del verbo (*έγραψα ξανά*) dice lo mismo.",
                 "tip": "*ξανα-* es el mismo *ξανά* (otra vez) que ya conocés, pegado al verbo. Y *κλειδώνω* sale de *το κλειδί*: el verbo que «pone la llave»; con *ξε-* se la sacás.",
                 "q": [
-                    q("«Volver a leer» es…", "ξαναδιαβάζω", ["ξαναδιαβάζω", "ξεδιαβάζω", "αντιδιαβάζω"]),
+                    q("«Volver a leer» es…", "ξαναδιαβάζω", ["ξαναδιαβάζω", "διαβάζω", "συνεχίζω να διαβάζω"],
+                      why="*ξανα-* es «otra vez», pegado al verbo; *συνεχίζω να διαβάζω* es seguir leyendo."),
                     q("*ξεκλειδώνω* quiere decir…", "abrir con llave", ["abrir con llave", "volver a cerrar con llave", "perder la llave"]),
-                    q("«No los puedo distinguir» es *Δεν μπορώ να τους…*", "ξεχωρίσω", ["ξεχωρίσω", "κλειδώσω", "ξαναγράψω"]),
+                    q("«No los puedo distinguir» es *Δεν μπορώ να τους…*", "ξεχωρίσω", ["ξεχωρίσω", "κλειδώσω", "ξαναγράψω"],
+                      why="*χωρίζω* es separar, y *ξεχωρίζω*, separar una cosa de otra con la vista."),
                 ],
             },
             {
@@ -72,9 +74,11 @@ WEEK = {
                 "warn": "El aumento no va adelante de todo: *προέβλεψα*, no *έπροβλεψα*. Y *υπερβάλλω* lleva λλ en el presente, pero una sola λ en el aoristo y en el subjuntivo: *υπερέβαλα, να υπερβάλω*. Con *μην* valen las dos: *μην υπερβάλλεις* (no te pases de exagerado, en general) y *μην υπερβάλεις* (esta vez).",
                 "tip": "*η υπερβολή* es la «hipérbole» de las clases de lengua: decir más de lo que es. *βάλλω* es «tirar»: está en «balística» y en *το πρόβλημα*, lo que te tiran adelante. Y en *η αντίδραση* está *η δράση* (la acción), la misma raíz de «drama»: la acción en el teatro.",
                 "q": [
-                    q("«Previó» es…", "προέβλεψε", ["προέβλεψε", "έπροβλεψε", "προβλέψει"]),
+                    q("«Previó» es…", "προέβλεψε", ["προέβλεψε", "προβλέπει", "προβλέψει"],
+                      why="El aumento va adentro, después de *προ-*: *προ-έ-βλεψε*."),
                     q("*συν-* delante de φ se escribe…", "συμ-", ["συμ-", "συγ-", "συλ-"]),
-                    q("«¡No exageres!» es…", "Μην υπερβάλλεις!", ["Μην υπερβάλλεις!", "Μην προβλέπεις!", "Μην συνεργάζεσαι!"]),
+                    q("«¡No exageres!» es…", "Μην υπερβάλλεις!", ["Μην υπερβάλλεις!", "Μην προβλέπεις!", "Μην συνεργάζεσαι!"],
+                      why="*υπερ-* es «de más»: *υπερβάλλω*, exagerar; *προβλέπω* es prever."),
                 ],
             },
             {
@@ -98,9 +102,11 @@ WEEK = {
                 "tip": "*ο εργάτης, η εργασία, συνεργάζομαι*: todo sale de *το έργο* (la obra), que está en «energía» (la fuerza que trabaja adentro), «ergonomía» y «alergia» (*άλλο* + *έργο*: una reacción distinta de la normal).",
                 "more": ["*ο μηχανικός* es el ingeniero y también el mecánico: lo distingue la frase (*μηχανικός αυτοκινήτων*, mecánico de autos). Las profesiones van sin artículo después de *είμαι*, como en castellano: *είναι δικηγόρος*."],
                 "q": [
-                    q("«La vendedora» es…", "η πωλήτρια", ["η πωλήτρια", "η πωλητή", "η πωλητής"]),
-                    q("«Los obreros» es…", "οι εργάτες", ["οι εργάτες", "οι εργάτοι", "οι εργάτης"]),
-                    q("«Mi hermana es abogada» es *Η αδελφή μου είναι…*", "δικηγόρος", ["δικηγόρος", "δικηγόρα", "δικηγόρτρια"]),
+                    q("«La vendedora» es…", "η πωλήτρια", ["η πωλήτρια", "η πώληση", "η πωλητής"]),
+                    q("«Los obreros» es…", "οι εργάτες", ["οι εργάτες", "τους εργάτες", "οι εργάτης"],
+                      why="*εργάτης* hace el plural en *-ες*: *οι εργάτες*."),
+                    q("«Mi hermana es abogada» es *Η αδελφή μου είναι…*", "δικηγόρος", ["δικηγόρος", "δικηγόροι", "δικηγόρου"],
+                      why="*δικηγόρος* es igual para los dos: cambia solo el artículo, *η δικηγόρος*."),
                 ],
             },
             {
@@ -124,9 +130,12 @@ WEEK = {
                 "warn": "Ojo con el género, que el castellano no ayuda: «el análisis», «el énfasis» son masculinos, pero en griego todos los -ση son femeninos: *η ανάλυση, η κρίση*. Al revés, «la cuenta», «la definición» son femeninos, y *ο λογαριασμός, ο ορισμός* son masculinos. Y el acento: *η πώληση* (πώ-), no *πωλήση*.",
                 "tip": "*η κρίση* viene de *κρίνω*, «juzgar, separar»: la misma raíz de «criterio» y «crítica». Por eso *κρίση* es también «el juicio, el criterio»: *έχει καλή κρίση*, tiene buen criterio.",
                 "q": [
-                    q("«La venta» es…", "η πώληση", ["η πώληση", "ο πωλησμός", "το πώλημα"]),
-                    q("«La reacción» es…", "η αντίδραση", ["η αντίδραση", "ο αντιδρασμός", "η αντιδράση"]),
-                    q("¿Qué género tiene *ορισμός* (la definición)?", "masculino", ["masculino", "femenino", "neutro"]),
+                    q("«La venta» es…", "η πώληση", ["η πώληση", "ο πωλητής", "η πωλήτρια"],
+                      why="De *πωλώ* sale *πώληση*, con *-ση*, y es femenina."),
+                    q("«La reacción» es…", "η αντίδραση", ["η αντίδραση", "η αντίσταση", "η δράση"],
+                      why="Es *αντι-*, «contra», más *δράση*, «acción»; *αντίσταση* es la resistencia."),
+                    q("¿Qué género tiene *ορισμός* (la definición)?", "masculino", ["masculino", "femenino", "neutro"],
+                      why="Termina en *-μός*, y todos los de *-μός* son masculinos."),
                 ],
             },
             {
@@ -150,8 +159,10 @@ WEEK = {
                 "warn": "*ποιότητα* y *ποσότητα* se diferencian en una letra: *ποι-* viene de «cuál» (calidad) y *ποσ-* de «cuánto» (cantidad). Y la terminación se escribe con η: *-τητα*, no *-τιτα*.",
                 "tip": "No es casualidad: en un diálogo de Cicerón, la palabra latina *qualitas* (de *qualis*, «cuál») aparece como invento nuevo para traducir el *ποιότης* de los filósofos griegos. De ahí sale «calidad», que es, pieza por pieza, *ποιότητα*.",
                 "q": [
-                    q("«La cantidad» es…", "η ποσότητα", ["η ποσότητα", "η ποιότητα", "η πόσητα"]),
-                    q("«De buena calidad» es…", "καλής ποιότητας", ["καλής ποιότητας", "καλή ποιότητας", "καλής ποιότητα"]),
+                    q("«La cantidad» es…", "η ποσότητα", ["η ποσότητα", "η ποιότητα", "η ισότητα"],
+                      why="*ποσότητα* sale de *πόσο*, «cuánto»; *ποιότητα*, de *ποιος*, es la calidad."),
+                    q("«De buena calidad» es…", "καλής ποιότητας", ["καλής ποιότητας", "καλή ποιότητας", "καλής ποιότητα"],
+                      why="«De calidad» es genitivo, y el adjetivo también: *καλής ποιότητας*."),
                 ],
             },
             {
@@ -176,9 +187,12 @@ WEEK = {
                 "warn": "«Inútil» no es *αχρήσιμος*: la α- se pega a otra forma, *άχρηστος*. Aprendelo como palabra entera. Y *οικονομικός* es «económico» en los dos sentidos: de la economía y barato (*ένα οικονομικό ξενοδοχείο*).",
                 "tip": "La α- negativa es la de «ateo» (*άθεος*, sin dios), «anarquía» (*η αναρχία*, sin jefe) y «anónimo» (*ανώνυμος*, sin nombre). Y hay otra negación antigua, *ου*, que vive en *η ουτοπία*: *ου* (no) + *ο τόπος* (el lugar), «el lugar que no existe».",
                 "q": [
-                    q("«Útil» es…", "χρήσιμος", ["χρήσιμος", "άχρηστος", "χρησικός"]),
-                    q("«Agua potable» es…", "πόσιμο νερό", ["πόσιμο νερό", "πόσιμος νερό", "πόσιμη νερό"]),
-                    q("«Desconocido» es…", "άγνωστος", ["άγνωστος", "αγνωστός", "γνωστός"]),
+                    q("«Útil» es…", "χρήσιμος", ["χρήσιμος", "άχρηστος", "χρήστης"],
+                      why="*-σιμος* es «que sirve para»: *χρήσιμος*; *άχρηστος*, con *α-*, es «inútil»."),
+                    q("«Agua potable» es…", "πόσιμο νερό", ["πόσιμο νερό", "πόσιμος νερό", "πόσιμη νερό"],
+                      why="*νερό* es neutro: *πόσιμο*."),
+                    q("«Desconocido» es…", "άγνωστος", ["άγνωστος", "διάσημος", "γνωστός"],
+                      why="La *ά-* niega y se lleva el acento: *γνωστός*, *άγνωστος*."),
                 ],
             },
             {
@@ -201,8 +215,8 @@ WEEK = {
                 "warn": "*ο σκυλάκι* es el error de llevarse el género de «el perrito»: con -άκι todo es neutro, *το σκυλάκι*, y el adjetivo también: *ένα μικρό σκυλάκι*. El acento de -άκι va en la α: *σπιτάκι*, no *σπίτακι*.",
                 "tip": "Muchos apellidos griegos son diminutivos: los cretenses en *-άκης* (*Καζαντζάκης*) y los que terminan en *-πουλος*, «el hijo de»: *Παπαδόπουλος* es el hijo del cura (*ο παπάς*).",
                 "q": [
-                    q("«El perrito» es…", "το σκυλάκι", ["το σκυλάκι", "ο σκυλάκι", "ο σκυλάκος"]),
-                    q("El diminutivo de *η μπλούζα* es…", "η μπλουζίτσα", ["η μπλουζίτσα", "η μπλούζακι", "ο μπλουζίτσος"]),
+                    q("«El perrito» es…", "το σκυλάκι", ["το σκυλάκι", "ο σκυλάκι", "ο σκύλος"]),
+                    q("El diminutivo de *η μπλούζα* es…", "η μπλουζίτσα", ["η μπλουζίτσα", "το μπλουζίτσα", "ο μπλουζίτσα"]),
                 ],
             },
             {
@@ -226,8 +240,10 @@ WEEK = {
                 "warn": "No copies los acentos de las piezas: *άσπρος* y *μαύρος* tienen cada uno el suyo, pero el compuesto tiene uno solo, *ασπρόμαυρος*. Y se escribe todo junto.",
                 "tip": "*τηλε-* es «lejos»: el de «teléfono» (la voz de lejos), «televisión» y «telescopio». *ο ιστός* está en «histología», el estudio de los tejidos. Y *το αεροδρόμιο* es, letra por letra, «aeródromo»: el camino del aire.",
                 "q": [
-                    q("«Blanco y negro» es…", "ασπρόμαυρος", ["ασπρόμαυρος", "άσπρομαυρος", "ασπρομαύρος"]),
-                    q("«La página web» es…", "η ιστοσελίδα", ["η ιστοσελίδα", "η τηλεσελίδα", "η σελιδοϊστός"]),
+                    q("«Blanco y negro» es…", "ασπρόμαυρος", ["ασπρόμαυρος", "άσπρος ή μαύρος", "ούτε άσπρος ούτε μαύρος"],
+                      why="Los dos colores a la vez van en una sola palabra, unidos por una *ό*; *ή* es «o»."),
+                    q("«La página web» es…", "η ιστοσελίδα", ["η ιστοσελίδα", "ο ιστός", "η σελίδα"],
+                      why="*ιστός* es la red y *σελίδα*, la página: la red va adelante."),
                 ],
             },
         ],
@@ -277,11 +293,11 @@ WEEK = {
     "can": [],
     "items": [
         # parte 0 — prefijos (1-17)
-        ch(0, "Elegí el verbo.", "Μου άρεσε πολύ η ταινία: θέλω να την ___.", "ξαναδώ", ["ξαναδώ", "ξεδώ", "ξαναείδα"], "«Volver a ver» es *ξαναβλέπω*, y después de *να* va el tema del aoristo: *να ξαναδώ*. *ξε-* deshace, no repite, y *ξαναείδα* es el aoristo, que no va después de *να*."),
+        ch(0, "Elegí el verbo.", "Μου άρεσε πολύ η ταινία: θέλω να την ___.", "ξαναδώ", ["ξαναδώ", "ξεχάσω", "ξαναείδα"], "«Volver a ver» es *ξαναβλέπω*, y después de *να* va el tema del aoristo: *να ξαναδώ*. *ξε-* deshace, no repite, y *ξαναείδα* es el aoristo, que no va después de *να*."),
         ch(0, "¿Qué significa?", "Ξεκλείδωσα την πόρτα.", "Abrí la puerta con llave.", ["Abrí la puerta con llave.", "Volví a cerrar la puerta con llave.", "Perdí la llave de la puerta."], "*ξε-* hace lo contrario del verbo: *κλειδώνω* es cerrar con llave, *ξεκλειδώνω* es abrirla. «Volver a» sería *ξανα-*."),
         ch(0, "Elegí el verbo que va.", "Τα δύο κρασιά μοιάζουν πολύ: δεν μπορώ να τα ___.", "ξεχωρίσω", ["ξεχωρίσω", "κλειδώσω", "υπερβάλω"], "Si se parecen, lo difícil es distinguirlos: *ξεχωρίζω*, de *χωρίζω* (separar) con *ξε-*."),
-        ch(0, "Elegí el aoristo.", "Κανείς δεν ___ την κρίση του 2008. (προβλέπω)", "προέβλεψε", ["προέβλεψε", "έπροβλεψε", "προβλέψει"], "Con prefijo, el aumento va en el medio: *προ-έ-βλεψε*. *έπροβλεψε* lo pone adelante de todo, y eso está mal. *προβλέψει* no va sin *να* o *θα*."),
-        ch(0, "Elegí el aoristo.", "Πώς ___ ο διευθυντής όταν του το είπες; (αντιδράω)", "αντέδρασε", ["αντέδρασε", "αντιέδρασε", "αντιδράσει"], "El aumento va entre el prefijo y el verbo, y la ι de *αντι-* se cae delante de la ε: *αντέδρασε*. *αντιδράσει* no va sin *να* o *θα*."),
+        ch(0, "Elegí el aoristo.", "Κανείς δεν ___ την κρίση του 2008. (προβλέπω)", "προέβλεψε", ["προέβλεψε", "προβλέπει", "προβλέψει"], "Con prefijo, el aumento va en el medio: *προ-έ-βλεψε*. *έπροβλεψε* lo pone adelante de todo, y eso está mal. *προβλέψει* no va sin *να* o *θα*."),
+        ch(0, "Elegí el aoristo.", "Πώς ___ ο διευθυντής όταν του το είπες; (αντιδράω)", "αντέδρασε", ["αντέδρασε", "αντιδράει", "αντιδράσει"], "El aumento va entre el prefijo y el verbo, y la ι de *αντι-* se cae delante de la ε: *αντέδρασε*. *αντιδράσει* no va sin *να* o *θα*."),
         li(0, "ξεκλειδώνω", ["ξεκλειδώνω", "κλειδώνω", "ξανακλειδώνω"], "*ξεκλειδώνω*, con *ξε-*: abrir con llave. *κλειδώνω* es cerrar y *ξανακλειδώνω*, volver a cerrar."),
         cz(0, "Completá con ξανα- + el verbo en la forma que va.", "Δεν κατάλαβα το κείμενο, γι' αυτό θα το ___ αύριο. (διαβάζω, otra vez, una sola vez)", "ξαναδιαβάσω", ["διαβάσω ξανά"], "«Otra vez» es *ξανα-* pegado al verbo, y una sola vez mañana pide el futuro con el tema del aoristo: *θα το ξαναδιαβάσω*. También vale *θα το διαβάσω ξανά*."),
         cz(0, "Completá con el aoristo.", "Το μήνυμα είχε πολλά λάθη και το ___ από την αρχή. (ξαναγράφω, yo)", "ξανάγραψα", ["έγραψα ξανά"], "Aoristo de *ξαναγράφω*: el aumento desaparece y el acento sube a la α de ξανα-: *ξανάγραψα*. También vale *το έγραψα ξανά*."),
@@ -296,7 +312,7 @@ WEEK = {
         di(0, "Δεν προέβλεψε κανείς την αντίδρασή του.", note="*προέβλεψε* con el aumento en el medio; *αντίδρασή του* con dos acentos, porque *του* se apoya en una palabra con el acento en la antepenúltima."),
         # parte 1 — -τής / -τρια, -ση, -μός, -τητα (18-34)
         ch(1, "Elegí el femenino.", "Η Μαρία είναι ___ σε ένα μαγαζί με κινητά. (ο πωλητής)", "πωλήτρια", ["πωλήτρια", "πωλητή", "πωλητής"], "Para una mujer, *-τής* pasa a *-τρια*: *η πωλήτρια*, como «actor → actriz». *πωλητή* es el acusativo masculino."),
-        ch(1, "Elegí el plural.", "Οι ___ του νοσοκομείου δουλεύουν και τη νύχτα. (ο νοσηλευτής)", "νοσηλευτές", ["νοσηλευτές", "νοσηλευτοί", "νοσηλευτής"], "Los -τής hacen el plural en -τές, como *οι μαθητές*: *οι νοσηλευτές*. *-οί* es de los -ός."),
+        ch(1, "Elegí el plural.", "Οι ___ του νοσοκομείου δουλεύουν και τη νύχτα. (ο νοσηλευτής)", "νοσηλευτές", ["νοσηλευτές", "νοσηλευτών", "νοσηλευτής"], "Los -τής hacen el plural en -τές, como *οι μαθητές*: *οι νοσηλευτές*. *-οί* es de los -ός."),
         ch(1, "¿Qué significa?", "Η αδελφή μου είναι μηχανικός.", "Mi hermana es ingeniera.", ["Mi hermana es ingeniera.", "Mi hermana es abogada.", "Mi hermana es enfermera."], "*ο / η μηχανικός*: las profesiones en -ος no cambian para una mujer. Abogada es *δικηγόρος* y enfermera, *νοσηλεύτρια*."),
         ch(1, "Elegí el sustantivo.", "Η ___ του σπιτιού έγινε τον Μάιο. (la venta)", "πώληση", ["πώληση", "πωλητής", "πωλήτρια"], "La acción de vender es *η πώληση* (de *να πωλήσω*). *πωλητής* y *πωλήτρια* son las personas que venden."),
         ch(1, "Elegí: ¿calidad o cantidad?", "Το ψωμί είναι ακριβό, αλλά η ___ του είναι πολύ καλή: το φτιάχνουν με τα χέρια.", "ποιότητα", ["ποιότητα", "ποσότητα", "ταχύτητα"], "Hecho a mano y caro habla de lo bueno que es: *η ποιότητα* (de *ποιος*). *ποσότητα* (de *πόσος*) es cuánto hay."),
@@ -314,10 +330,10 @@ WEEK = {
         fx(1, "Η πωλητή μάς έδειξε τρία κινητά.", "πωλητή", "πωλήτρια", "genero", "El femenino de *ο πωλητής* es *η πωλήτρια*, con -τρια. *πωλητή* es el acusativo del masculino."),
         # parte 2 — adjetivos, diminutivos, compuestos (35-50)
         ch(2, "Elegí el adjetivo.", "Αυτό το λεξικό είναι πολύ ___: το ανοίγω κάθε μέρα.", "χρήσιμο", ["χρήσιμο", "άχρηστο", "χρήσιμος"], "Si lo abrís todos los días, es útil: *χρήσιμο*, en neutro porque *το λεξικό* es neutro. *άχρηστο* es lo contrario."),
-        ch(2, "Elegí el diminutivo.", "Θα πιούμε ένα ___;", "καφεδάκι", ["καφεδάκι", "καφεδούλα", "καφεδίτσα"], "*ο καφές* es masculino: su diminutivo es con -άκι, que lo vuelve neutro: *ένα καφεδάκι*. -ούλα e -ίτσα son para los femeninos."),
+        ch(2, "Elegí el diminutivo.", "Θα πιούμε ένα ___;", "καφεδάκι", ["καφεδάκι", "καφετέρια", "καφές"], "*ο καφές* es masculino: su diminutivo es con -άκι, que lo vuelve neutro: *ένα καφεδάκι*. -ούλα e -ίτσα son para los femeninos."),
         di(2, "Ο αδελφός μου είναι άνεργος, αλλά ψάχνει δουλειά.", note="*άνεργος*: *αν-* + *έργο*, con el acento en la antepenúltima. *δουλειά* con ει."),
         ch(2, "¿Qué significa?", "Είναι άνεργος εδώ και έναν χρόνο.", "Está desocupado desde hace un año.", ["Está desocupado desde hace un año.", "Trabaja mucho desde hace un año.", "Es obrero desde hace un año."], "*άνεργος*: la α- (αν-) niega *το έργο*, el trabajo. Obrero es *εργάτης*."),
-        ch(2, "Elegí la palabra.", "Μου αρέσουν οι παλιές ___ ταινίες.", "ασπρόμαυρες", ["ασπρόμαυρες", "άσπρομαυρες", "ασπρομαύρες"], "El compuesto lleva un solo acento, en la antepenúltima: *ασπρόμαυρες*. No se copia el acento de *άσπρος* ni el de *μαύρος*."),
+        ch(2, "Elegí la palabra.", "Μου αρέσουν οι παλιές ___ ταινίες.", "ασπρόμαυρες", ["ασπρόμαυρες", "ασπρόμαυρα", "ασπρόμαυροι"], "El compuesto lleva un solo acento, en la antepenúltima: *ασπρόμαυρες*. No se copia el acento de *άσπρος* ni el de *μαύρος*."),
         ch(2, "¿Qué quiere decir *ουτοπία*, pieza por pieza?", "η ουτοπία = ου + ο τόπος", "el lugar que no existe", ["el lugar que no existe", "el lugar donde todo va bien", "el lugar que está lejos"], "*ου* es una negación antigua y *ο τόπος* es el lugar: «el no-lugar», el lugar que no existe."),
         li(2, "το σπιτάκι", ["το σπιτάκι", "το σπίτι", "τα σπιτάκια"], "*το σπιτάκι*: el diminutivo en -άκι, con el acento en la α. *τα σπιτάκια* es el plural."),
         cz(2, "Completá con el diminutivo.", "Έχουμε ένα ___ στη Νάξο, κοντά στη θάλασσα. (το σπίτι)", "σπιτάκι", note="*το σπίτι → το σπιτάκι*: -άκι, con el acento en la α."),
@@ -372,7 +388,7 @@ WEEK = {
                 "τελευταία": "última",
             },
             "questions": [
-                ["Τι σήμαινε στην αρχή η αρχαία λέξη «σχολή»;", ["ελεύθερος χρόνος", "σχολείο", "δουλειά"], "ελεύθερος χρόνος"],
+                ["Ποιος έγραψε τον «Οικονομικό»;", ["ο Ξενοφών", "ο Πλάτων", "ο Αριστοτέλης"], "ο Ξενοφών"],
                 ["Από ποιες λέξεις είναι η «οικονομία»;", ["οίκος και νόμος", "ου και τόπος", "α και σχολή"], "οίκος και νόμος"],
                 ["Ποιος έφτιαξε τη λέξη «ουτοπία»;", ["ένας Άγγλος", "ο Πλάτων", "ο Αριστοτέλης"], "ένας Άγγλος"],
             ],

@@ -49,7 +49,8 @@ WEEK = {
                 "tip": "*ο πηγαιμός* es «la ida», de *πηγαίνω*; su contrario es *ο γυρισμός*, el regreso, de *γυρίζω*. Y la Ítaca del poema es la de Ulises, *ο Οδυσσέας*: de su viaje, la *Οδύσσεια*, sale la «odisea» del castellano.",
                 "q": [
                     q("*Σαν έρθει ο Νίκος, θα φάμε* quiere decir…", "Cuando venga Nikos, vamos a comer.", ["Cuando venga Nikos, vamos a comer.", "Como si viniera Nikos, vamos a comer.", "Como Nikos, vamos a comer."]),
-                    q("Hoy, en una charla, *Σα βγεις* se dice…", "Όταν βγεις", ["Όταν βγεις", "Σαν να βγεις", "Πριν βγεις"]),
+                    q("Hoy, en una charla, *Σα βγεις* se dice…", "Όταν βγεις", ["Όταν βγεις", "Σαν να βγεις", "Πριν βγεις"],
+                      why="Delante de un verbo, ese *σα* es «cuando», no «como»."),
                 ],
             },
             {
@@ -73,9 +74,12 @@ WEEK = {
                 "warn": "No busques *νάναι* o *θάβγαινες* en el diccionario: no son palabras nuevas, son dos pegadas. Y no las copies en lo que escribís: en un texto común va *να είναι*, *θα έβγαινες*. Fijate también en la ortografía vieja de Kavafis: *ταξείδι* es nuestro *ταξίδι*.",
                 "tip": "El castellano hace lo mismo sin apóstrofo: «del» es «de + el» y «al» es «a + el»; y la poesía vieja escribía «d'aquel», «qu'el». En griego, *σ' αγαπώ* de las canciones es el mismo fenómeno.",
                 "q": [
-                    q("*νάχεις* es…", "να έχεις", ["να έχεις", "να άχεις", "ναι, έχεις"]),
-                    q("*θάβγαινες* es…", "θα έβγαινες", ["θα έβγαινες", "θα βγαίνεις", "θα βγεις"]),
-                    q("En *απ' τους σπουδασμένους*, *απ'* es…", "από", ["από", "αυτούς", "αλλά"]),
+                    q("*νάχεις* es…", "να έχεις", ["να έχεις", "να έχει", "ναι, έχεις"],
+                      why="Son *να* y *έχεις* pegadas: se comió la *έ* y el acento pasó a la *ά*."),
+                    q("*θάβγαινες* es…", "θα έβγαινες", ["θα έβγαινες", "θα βγαίνεις", "θα βγεις"],
+                      why="Quedó la *β-* de *έβγαινες*: es imperfecto con *θα*, «saldrías»."),
+                    q("En *απ' τους σπουδασμένους*, *απ'* es…", "από", ["από", "αυτούς", "αλλά"],
+                      why="Es *από* con la vocal comida delante de la *τ* que sigue."),
                 ],
             },
             {
@@ -100,7 +104,8 @@ WEEK = {
                 "tip": "Los romances viejos del castellano hacían lo mismo: a veces le agregaban una -e al final del verso para que sonara (*mar* → *mare*, *verdad* → *verdade*). Es la «e paragógica»: un adorno de la voz, no de la gramática.",
                 "q": [
                     q("*γράψανε* es…", "escribieron", ["escribieron", "escribimos", "escriban"]),
-                    q("*λέγανε* es lo mismo que…", "έλεγαν", ["έλεγαν", "λέγαμε", "λένε"]),
+                    q("*λέγανε* es lo mismo que…", "έλεγαν", ["έλεγαν", "λέγαμε", "λένε"],
+                      why="*-ανε* es la forma larga de *-αν*, «ellos»; *λέγαμε* es «decíamos»."),
                 ],
             },
             {
@@ -125,7 +130,8 @@ WEEK = {
                 "warn": "En *η Ιθάκες* el *η* no es singular: es el viejo plural, nuestro *οι*; el verbo va en plural (*τι σημαίνουν*). Y la *-ις* de *σκέψις* no es la *-εις* del verbo (*θέλεις*) ni la del plural (*οι σκέψεις*): es un singular. En lo que escribís, la forma de hoy: *η σκέψη*.",
                 "tip": "El castellano se quedó con la forma vieja: «crisis» (*κρίσις*), «tesis» (*θέσις*), «análisis», «síntesis», «énfasis», «metamorfosis». El griego de hoy dice *η κρίση, η θέση, η ανάλυση, η σύνθεση*: vos ya hablás «griego culto» sin saberlo.",
                 "q": [
-                    q("*η λύσις* hoy es…", "η λύση", ["η λύση", "οι λύσεις", "η λύσεις"]),
+                    q("*η λύσις* hoy es…", "η λύση", ["η λύση", "οι λύσεις", "η λύσεις"],
+                      why="El *-ις* culto hoy es *-η*, y con *η* adelante es una sola: *η λύση*."),
                     q("En *η Ιθάκες*, *η* es…", "el artículo plural (hoy *οι*)", ["el artículo plural (hoy *οι*)", "el artículo singular", "la conjunción «o»"]),
                     q("*του ποιητού* hoy es…", "του ποιητή", ["του ποιητή", "οι ποιητές", "τον ποιητή"]),
                 ],
@@ -150,9 +156,12 @@ WEEK = {
                 "warn": "No existe *αφηγώ*: «narro» es *αφηγούμαι*, «narra» *αφηγείται*. El aoristo de *περιγράφω* es *περιέγραψα*, con el aumento adentro; sin él, *περίγραψε* es el imperativo («describí»). Y *απήγγειλα* lleva η después del prefijo, no *απάγγειλα*.",
                 "tip": "Casi todo este vocabulario pasó al castellano: *η ποίηση* viene de *ποιώ*, «hacer» (el poeta es «el que hace»); *η στροφή* era el «giro» del coro en el teatro (estrofa); *περιγράφω* tiene el *γράφω* de «grafía»; *το σύμβολο* era una tablita partida en dos que se juntaba (*συμ-βάλλω*) para reconocerse; *το μυθιστόρημα* junta *μύθος* e *ιστορία*.",
                 "q": [
-                    q("«Describió» es…", "περιέγραψε", ["περιέγραψε", "περίγραψε", "επεριγράφει"]),
-                    q("Ο αφηγητής ___ την ιστορία.", "αφηγείται", ["αφηγείται", "αφηγεί", "αφηγάται"]),
-                    q("«Recité» es…", "απήγγειλα", ["απήγγειλα", "απάγγειλα", "απαγγέλλω"]),
+                    q("«Describió» es…", "περιέγραψε", ["περιέγραψε", "περιγράψει", "περιγράφει"],
+                      why="El aumento va adentro, *περι-έ-γραψε*, y el *περι-* no cambia."),
+                    q("Ο αφηγητής ___ την ιστορία.", "αφηγείται", ["αφηγείται", "αφηγούνται", "αφηγούμαι"],
+                      why="Es de los verbos en *-ούμαι*: «él» es *-είται*."),
+                    q("«Recité» es…", "απήγγειλα", ["απήγγειλα", "απαγγείλω", "απαγγέλλω"],
+                      why="El aumento convierte la *α* en *η*: *απ-ή-γγειλα*; *απαγγέλλω* es presente."),
                 ],
             },
             {
@@ -198,7 +207,8 @@ WEEK = {
                 "tip": "La *δασεία* dejó su huella en el castellano: es la h de las palabras griegas que empiezan con vocal aspirada. *ιππόδρομος* → «hipódromo», *ήρωας* → «héroe», *ιστορία* → «historia», *ήλιος* → «helio», *ώρα* → «hora». Cada vez que escribís una h en una palabra griega del castellano, estás escribiendo una δασεία.",
                 "q": [
                     q("¿Qué huella dejó la *δασεία* en el castellano?", "la h de «hipódromo» o «héroe»", ["la h de «hipódromo» o «héroe»", "la tilde de «héroe»", "la doble r de «arrimar»"]),
-                    q("¿Desde qué año el griego se escribe oficialmente en monotónico?", "1982", ["1982", "1976", "1923"]),
+                    q("¿Desde qué año el griego se escribe oficialmente en monotónico?", "1982", ["1982", "1976", "1923"],
+                      why="El cambio llegó con la dictadura ya caída, seis años después de adoptar la *δημοτική*."),
                 ],
             },
         ],
@@ -268,7 +278,7 @@ WEEK = {
            "*σαν* + verbo conjugado arma una oración de tiempo: «cuando terminó la guerra». Delante de un sustantivo (*σαν δάσκαλος*) o de *να* (*σαν να*), es «como»."),
         li(0, "νάναι", ["νάναι", "νάνι", "ναι"],
            "*νάναι* es *να είναι*, «que sea», pegado como lo escribe Kavafis. *το νάνι* es el sueño de los chicos (hacer νάνι) y *ναι*, «sí»."),
-        ch(0, "¿Qué palabra está escondida en νάχεις?", "νάχεις = να ___", "έχεις", ["έχεις", "άχεις", "χεις"],
+        ch(0, "¿Qué palabra está escondida en νάχεις?", "νάχεις = να ___", "έχεις", ["έχεις", "έχει", "χεις"],
            "Se cayó la ε de *έχεις*: *να έχεις* → *νάχεις* (hoy, *να 'χεις*). Para leer, devolvé la vocal que falta."),
         ch(0, "¿Qué quiere decir?", "Χωρίς αυτήν δεν θάβγαινες στον δρόμο.", "Sin ella no habrías salido al camino.",
            ["Sin ella no habrías salido al camino.", "Sin ella no vas a salir al camino.", "Sin ella no salgas al camino."],
@@ -310,7 +320,7 @@ WEEK = {
         ch(1, "En esta frase de Kavafis, ¿qué es «η»?", "Ήδη θα το κατάλαβες η Ιθάκες τι σημαίνουν.", "el artículo plural, hoy «οι»",
            ["el artículo plural, hoy «οι»", "el artículo femenino singular", "la conjunción «o» (ή)"],
            "*η Ιθάκες* es el viejo plural femenino: hoy *οι Ιθάκες*. Por eso el verbo va en plural, *σημαίνουν*. La conjunción «o» lleva acento: *ή*."),
-        ch(1, "Elegí: «El narrador cuenta la historia».", "Ο αφηγητής ___ την ιστορία.", "αφηγείται", ["αφηγείται", "αφηγεί", "αφηγάται"],
+        ch(1, "Elegí: «El narrador cuenta la historia».", "Ο αφηγητής ___ την ιστορία.", "αφηγείται", ["αφηγείται", "αφηγούνται", "αφηγούμαι"],
            "*αφηγούμαι* tiene forma de *-μαι* y va como *ασχολούμαι*: *αφηγείται*. No existe *αφηγώ*, y *-άται* es de otro grupo (*κοιμάται*)."),
         cz(1, "Completá con la forma corriente del verbo largo: λέγανε → …", "Οι γονείς μου ___ ωραίες ιστορίες.", "έλεγαν",
            note="*λέγανε* = *έλεγαν*: en la forma corta vuelve el aumento *ε-*, porque el acento tiene que caer en la antepenúltima."),
@@ -519,7 +529,7 @@ WEEK = {
                 ["Πού είναι ο τάφος του;", ["Στα ενετικά τείχη του Ηρακλείου", "Σε ένα νεκροταφείο της Αθήνας", "Στο Φράιμπουργκ"], "Στα ενετικά τείχη του Ηρακλείου"],
             ],
             "vf": [
-                ["Η Εκκλησία της Ελλάδος αφόρισε επίσημα τον Καζαντζάκη.", "λάθος"],
+                ["Ο Καζαντζάκης πήρε το Νόμπελ λίγο πριν πεθάνει.", "λάθος"],
                 ["Ο Καζαντζάκης πέθανε στη Γερμανία.", "σωστό"],
                 ["Ο Καζαντζάκης έμαθε να μιλάει ιαπωνικά.", "δεν αναφέρεται"],
             ],
