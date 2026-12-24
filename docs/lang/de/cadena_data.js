@@ -31,8 +31,8 @@
       why: ["el que está sentado: sujeto", "a quién conocen: acusativo", "*mit* pide dativo", "dónde se sentó, al lado: dativo", "el que agarra el sombrero: sujeto", "a quién buscan: acusativo"] },
 
     { id: "cd-05", week: 17, t: "er", es: "él", f: ["er", "ihn", "ihm"],
-      text: "Mein Großvater ist neunzig. Heute geht es *ihm* nicht gut, aber zum Arzt will *er* nicht. Der Kopf tut *ihm* weh, und wir haben *ihn* ins Bett gebracht. Am Nachmittag hat *ihn* die Ärztin besucht. «Was hat *er* gestern gemacht?», hat sie gefragt. Bis drei Uhr getanzt. Das Fest hat *ihm* sehr gut gefallen.",
-      why: ["*es geht* + dativo", "el que no quiere: sujeto", "a quién le duele: dativo", "a quién llevamos: acusativo", "a quién visitó: acusativo; *die Ärztin* es el sujeto", "el que hizo algo: sujeto", "*gefallen* pide dativo"] },
+      text: "Mein Großvater ist neunzig. Heute geht es *ihm* nicht gut, aber zum Arzt will *er* nicht. Der Kopf tut *ihm* weh, und wir haben *ihn* ins Bett gebracht. Am Nachmittag hat *ihn* der Arzt besucht. «Was hat *er* gestern gemacht?», hat der Arzt gefragt. Bis drei Uhr getanzt. Das Fest hat *ihm* sehr gut gefallen.",
+      why: ["*es geht* + dativo", "el que no quiere: sujeto", "a quién le duele: dativo", "a quién llevamos: acusativo", "a quién visitó: acusativo; *der Arzt* es el sujeto", "el que hizo algo: sujeto", "*gefallen* pide dativo"] },
 
     { id: "cd-06", week: 19, t: "ein guter Freund", es: "un buen amigo", f: ["ein guter Freund", "einen guten Freund", "einem guten Freund"],
       text: "Ich habe viele Kollegen, aber nur *einen guten Freund*. Wenn du *einen guten Freund* hast, brauchst du keinen Arzt. Natürlich sagt dir *ein guter Freund* auch, dass du nicht recht hast. Und mit *einem guten Freund* musst du nicht immer sprechen: Ihr könnt auch ruhig sein. Das habe ich gestern *einem guten Freund* erklärt, zwei Stunden lang. Er hat gesagt: «Jetzt möchte *ein guter Freund* bitte ruhig sein.»",

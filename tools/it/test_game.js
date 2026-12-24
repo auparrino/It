@@ -280,8 +280,8 @@ ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
 (function () {
   ok(Drills.dominaMissing(25, 30) === 1 && Drills.dominaMissing(26, 30) === 0, "Dominala: 25 de 30 → falta 1");
   ok(Drills.dominaMissing(7, 10) === 2 && Drills.dominaMissing(15, 30) === 11, "Dominala: 7 de 10 → faltan 2; 15 de 30 → 11");
-  ok(Drills.dominaSize({}) === 20 && Drills.dominaSize({ domShort: 1 }) === 10 && Drills.dominaSize({ domShort: 5 }) === 15 &&
-     Drills.dominaSize({ domShort: 11 }) === 20, "Dominala: tamaño 20 / 10 / 15 / 20");
+  ok(Drills.dominaSize({}) === 20 && Drills.dominaSize({ domShort: 1 }) === 10 && Drills.dominaSize({ domShort: 6 }) === 12 &&
+     Drills.dominaSize({ domShort: 11 }) === 20, "Dominala: tamaño 20 / 10 / 12 / 20");
   var w = course.weeks[9];
   var short = Drills.buildDomina(course, w, { cards: {}, unlocked: w.week }, { size: 10 });
   ok(short.length === 10 && short.every(function (it) { return !it.old; }), "Dominala corta: 10 preguntas, sin reglas viejas (" + short.length + ")");

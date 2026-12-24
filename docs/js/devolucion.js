@@ -83,12 +83,14 @@
   }
   // The accepted answer nearest to what was written.
   function target(given, accept) {
-    var g = words(given), best = null, bestS = -1, bestD = 99;
-    list(accept).forEach(function (x) {
+    var g = words(given), best = null, bestS = -1, bestD = 99, bolsa = g.slice().sort().join(" ");
+    // the same words in another order: that one («…, dass du hast recht»: «…, dass du recht hast», not the one without *dass*)
+    var iguales = list(accept).filter(function (x) { return words(x).sort().join(" ") === bolsa; });
+    (iguales.length ? iguales : list(accept)).forEach(function (x) {
       var t = words(x);
       var s = t.filter(function (tw) { return g.some(function (gw) { return similar(gw, tw); }); }).length / (t.length || 1);
       // with the same words, the one in the same order («Man darf hier nicht parkt» → «Man darf hier nicht parken», not «Hier darf man…»)
-      var d = s >= bestS ? pasos(g, t) : 99;
+      var d = s >= bestS ? pasos(g, t) + (t[0] === g[0] ? 0 : 0.1) : 99;
       if (s > bestS || s === bestS && d < bestD) { bestS = s; bestD = d; best = x; }
     });
     return best;
@@ -127,7 +129,10 @@
     if (!d) return null;
     if (d.art) h = "La palabra está bien. " + (d.art.mal ? "Revisá el artículo." : "Falta el artículo.");
     else if (d.orden) h = "Están todas las palabras. Mirá el orden.";
-    else if (d.forma) h = words(tg).length > 1 ? "Mirá la forma de *" + d.sobra[0] + "*." : "Es esa palabra, en otra forma.";
+    else if (d.forma) {
+      var v1 = verbo(d.sobra[0]), v2 = verbo(d.falta[0]), otro = v1 && v2 && v1.length && v2.length && v1[0].v !== v2[0].v;   // wurden / waren
+      h = otro ? "*" + d.sobra[0] + "* es de *" + v1[0].v + "*: acá va otro verbo." : words(tg).length > 1 ? "Mirá la forma de *" + d.sobra[0] + "*." : "Es esa palabra, en otra forma.";
+    }
     else if (!d.sobra.length && d.falta.length < 3) h = d.falta.length === 1 ? "Falta una palabra." : "Faltan dos palabras.";
     else if (!d.falta.length && d.sobra.length === 1) h = "Sobra una palabra.";
     if (!h) return null;
@@ -286,6 +291,8 @@
       return hasWord(o.length >= 3 ? out : lang, o);
     });
     if (leak) return "";
+    // «Del 1 al ___ cada número tiene su palabra; elf (11) y zwölf (___)…»: with two holes it is a riddle, not a rule
+    if ((out.match(/___/g) || []).length > 1 && (String(it.note).match(/___/g) || []).length < 2) return "";
     if (/^[\s*]*(?:Ejemplo|Esempio|Exemplo|Beispiel)?[:\s*]*___[\s*.!?]*$/.test(out)) return "";      // the example with nothing left of it
     // nothing left but the blanks
     if (!/\p{L}{3,}/u.test(out.replace(/___/g, ""))) return "";
@@ -518,6 +525,21 @@
     if (r.length > 1 && r.some(function (x) { return x.v !== r[0].v; })) return [];   // of two verbs (fui: ser, ir)
     return r.length ? r : null;
   }
+  // What of the option chosen is not in the right one: the word, or the words in a row.
+  function distinto(given, answer) {
+    var g = String(given || "").trim().split(/\s+/), a = String(answer || "").trim().split(/\s+/), i = 0, j = 0;
+    if (g.length === 1) return g[0].replace(/[.,;:!?…]+$/, "");
+    while (i < g.length && i < a.length && g[i].toLowerCase() === a[i].toLowerCase()) i++;
+    while (j < g.length - i && j < a.length - i && g[g.length - 1 - j].toLowerCase() === a[a.length - 1 - j].toLowerCase()) j++;
+    var w = g.slice(i, g.length - j);
+    return w.length && w.length < 4 ? w.join(" ").replace(/^[«"(¿¡]+|[.,;:!?…»")]+$/g, "") : "";
+  }
+  /* A meaning of the dictionary, with what is already taught: «[13] la
+     (femenino, en dativo)» waits for its week. */
+  function glosa(s, week) {
+    var wk = weekNow(week), l = String(s || "").split(/;\s*/), si = l.filter(function (p) { var m = /^\[(\d+)\]/.exec(p); return !m || wk >= +m[1]; });
+    return plain((si.length ? si : l).map(function (p) { return p.replace(/^\[\d+\]\s*/, ""); }).join("; "), week);
+  }
   function queEs(given, answer, o) {
     o = o || {};
     var g = String(given || "").trim(), a = String(answer || "").trim(), gw = g.split(/\s+/), aw = a.split(/\s+/), D = o.dic || {};
@@ -545,15 +567,15 @@
       if (vg[0].v === va[0].v) return "*" + g + "*: " + dice + ".";
       // another verb: what it means; its tense only if that too is different
       if (!vg[0].es && !(D[vg[0].v] || [])[1]) return vg[0].v === g.toLowerCase() ? "" : "*" + g + "*: de *" + vg[0].v + "*, " + dice + ".";
-      var es = vg[0].es || (D[vg[0].v] || [])[1], igual = vg.some(function (x) { return va.some(function (y) { return x.id === y.id && x.p.some(function (q) { return y.p.indexOf(q) >= 0; }); }); });
+      var es = glosa(vg[0].es || (D[vg[0].v] || [])[1], o.week), igual = vg.some(function (x) { return va.some(function (y) { return x.id === y.id && x.p.some(function (q) { return y.p.indexOf(q) >= 0; }); }); });
       return "*" + g + "*: " + (vg[0].v === g.toLowerCase() ? "" : "de *" + vg[0].v + "*") + (vg[0].v === g.toLowerCase() ? "" : ", ") + "«" + es + "»" + (igual ? "" : "; " + dice) + ".";
     }
     // a verb against something that is not one («meinen» of *mein*): the dictionary has the other word
     if (vg || va) return "";
     var dg = D[g] || D[g.toLowerCase()], da = D[a] || D[a.toLowerCase()];
-    if (!dg || !da || dg[1] === da[1] || (bare(dg[0]) === bare(da[0]) && /\s/.test(dg[0] + da[0])) || dg[2] > weekNow(o.week)) return "";
+    if (!dg || !da || glosa(dg[1], o.week) === glosa(da[1], o.week) || (bare(dg[0]) === bare(da[0]) && /\s/.test(dg[0] + da[0])) || dg[2] > weekNow(o.week)) return "";
     if (dg[0].toLowerCase() !== g.toLowerCase() && /^[a-záéíóúñü]+([aeií]r)(se)?\b/.test(dg[1])) return "";   // «έκλεισα: cerrar» does not say which form it is
-    return "*" + g + "*: " + plain(dg[1], o.week).replace(/\.$/, "") + ".";
+    return "*" + g + "*: " + glosa(dg[1], o.week).replace(/\.$/, "") + ".";
   }
 
   // A category of the diagnosis that is a transfer from Spanish (the
@@ -564,7 +586,7 @@
     far: far, near: near, target: target, difiere: difiere, pista: pista, promptVerdict: promptVerdict, farHtml: farHtml,
     maskNote: maskNote, retryNote: retryNote, choicePrompt: choicePrompt,
     plain: plain, tense: tense, tidy: tidy, weekFrom: weekFrom, weekNow: weekNow,
-    slips: slips, slipText: slipText, variant: variant, unsure: unsure, queEs: queEs, slowAfter: slowAfter, transfer: transfer,
+    slips: slips, slipText: slipText, variant: variant, unsure: unsure, queEs: queEs, distinto: distinto, glosa: glosa, hasWord: hasWord, verbo: verbo, slowAfter: slowAfter, transfer: transfer,
     _words: words, _lev: lev,
     _reset: function () { COMPILED = null; }
   };

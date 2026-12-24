@@ -76,4 +76,4 @@ def di(part, sentence, accept=None, note=""):
             "stem": sentence, "answer": sentence, "accept": _acc(sentence, accept), "note": note}
 
 
-MAY = "La app no corrige mayúsculas, pero en alemán los sustantivos van siempre con mayúscula."
+MAY = "No te cuenta como error, pero en alemán los sustantivos van siempre con mayúscula."

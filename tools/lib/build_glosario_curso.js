@@ -79,6 +79,15 @@ var FIN = {
     });
     total += veces[f]; if (en) bien += veces[f];
   });
+  /* The separable verbs, for the tap of the app («Sie lädt uns ein»): the infinitive,
+     and the form with its prefix. */
+  if (code === "de") {
+    var PRE = /^(ab|an|auf|aus|bei|ein|fern|fest|heim|her|hin|kennen|los|mit|nach|nieder|statt|teil|um|vor|vorbei|weg|weiter|wieder|zu|zurück|zusammen)(?=\p{Ll}{3,})/u, sepa = {};
+    ((x.VERBOS_DATA || {}).verbos || []).forEach(function (v) { var m = PRE.exec(v.v); if (!m) return; sepa[v.v] = [v.v, v.es, v.week]; Object.keys(v.f || {}).forEach(function (t) { v.f[t].forEach(function (f) { var q = /^(\S+) (\S+)$/.exec(f || ""); if (q && v.v.indexOf(q[2]) === 0) sepa[low(f)] = [v.v, v.es, v.week]; }); }); });
+    lemas.forEach(function (l) { if (l.n || !PRE.test(l.lema) || !/(en|ern|eln)$/.test(l.lema) || /\s/.test(l.lema)) return; if (!sepa[l.lema]) sepa[l.lema] = [l.lema, l.es, l.w]; });
+    Object.keys(fijas).forEach(function (f) { if (fijas[f] && PRE.test(f) && /(en|ern|eln)$/.test(f) && f === low(f)) sepa[f] = fijas[f]; });
+    Object.keys(sepa).forEach(function (f) { if (!out[f]) out[f] = [sepa[f][0], String(sepa[f][1]).replace(/\*/g, ""), sepa[f][2] || 1]; });
+  }
   if (process.argv[2] === "--ver") return console.log(JSON.stringify({ code: code, pct: Math.round(bien / total * 1000) / 10, out: out }));
   fs.writeFileSync(path.join(pack.langDir(code), "data", "toque.json"), JSON.stringify(out));
   console.log(code + ": " + Object.keys(out).length + " formas para tocar · " + Math.round(bien / total * 1000) / 10 + " % de lo que se lee en los ejercicios");

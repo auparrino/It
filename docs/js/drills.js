@@ -485,13 +485,15 @@
     ["persona", /^(yo|vos|él|ella|nosotros|ustedes|ellos|ellas|usted|alguien|nadie|cada uno|todos|algo|nada|cualquier|ningún|algún|otro)/],
     ["cantidad", /^(mucho|poco|un poco|bastante|demasiado|más|menos|casi|apenas|muy|tan|tanto|medio|la mitad|todo|solo)\b/],
     ["pregunta", /^¿/],
-    ["comida", /^(el |la |los |las )?(pan|agua|café|té|vino|cerveza|leche|queso|carne|pollo|pescado|fruta|verdura|manzana|naranja|tomate|papa|arroz|huevo|sal|azúcar|aceite|manteca|sopa|ensalada|postre|torta|helado|desayuno|almuerzo|cena|plato|vaso|taza|cuchillo|tenedor|cuchara|jugo|jamón|limón|ajo|cebolla)\b/],
+    ["comida", /^(el |la |los |las )?(pan|pancito|agua|café|té|vino|cerveza|leche|queso|carne|pollo|pescado|fruta|verdura|manzana|naranja|tomate|papa|arroz|huevo|sal|azúcar|aceite|manteca|sopa|ensalada|postre|torta|helado|desayuno|almuerzo|cena|plato|vaso|taza|cuchillo|tenedor|cuchara|jugo|jamón|limón|ajo|cebolla)\b/],
     ["lugar", /^(el |la |los |las )?(casa|calle|plaza|ciudad|pueblo|barrio|escuela|oficina|hospital|farmacia|banco|correo|estación|aeropuerto|puerto|playa|mar|montaña|río|bosque|iglesia|museo|mercado|supermercado|tienda|negocio|restaurante|hotel|cocina|baño|dormitorio|habitación|jardín|puente|isla|campo|biblioteca|teatro|cine)\b/],
     ["cuerpo", /^(el |la |los |las )?(cabeza|mano|pie|ojo|boca|nariz|oreja|brazo|pierna|espalda|panza|estómago|corazón|pelo|cara|diente|dedo|rodilla|garganta|piel|sangre)/],
     ["ropa", /^(el |la |los |las )?(ropa|camisa|remera|pantalón|pollera|vestido|zapato|campera|abrigo|saco|sombrero|bufanda|medias|anteojos|paraguas)/],
     ["trabajo", /^(el |la |los |las )?(médic|doctor|enfermer|abogad|maestr|profesor|ingenier|vendedor|cociner|moz|periodist|escritor|obrer|emplead|jef|director|estudiante|alumn|panader|polic|soldad|president|ministr|alcalde|rey|reina)/],
     ["clima", /^(el |la |los |las )?(sol|lluvia|nieve|viento|nube|tormenta|calor|frío|niebla|hielo|llover|nevar)\b/],
-    ["fam", /^(madre|padre|hermano|hermana|hijo|hija|tío|tía|abuel[oa]|prim[oa]|espos[oa]|marido|mujer|novi[oa]|sobrin[oa]|niet[oa]|suegr[oa]|cuñad[oa]|mamá|papá|padres|parientes)\b/]];
+    ["fam", /^(el |la |los |las )?(madre|padre|hermano|hermana|hijo|hija|tío|tía|abuel[oa]|prim[oa]|espos[oa]|marido|mujer|novi[oa]|sobrin[oa]|niet[oa]|suegr[oa]|cuñad[oa]|mamá|papá|padres|parientes)\b/]];
+  // (\b does not see an accent: «el té» was not food)
+  FIELDS.forEach(function (f) { f[1] = new RegExp(f[1].source.replace(/\\b$/, "(?![a-záéíóúñü])")); });
   function fieldOf(es) {
     var e = String(es || "").toLowerCase().trim();
     for (var i = 0; i < FIELDS.length; i++) if (FIELDS[i][1].test(e)) return FIELDS[i][0];
@@ -626,7 +628,8 @@
     // every other time inside its example («Ich nehme zwei ___.»): thirteen times the same prompt is a punishment
     var enEj = (ctx == null ? ((card && card.reps) || 0) % 2 === 1 : ctx) && ejemploCon(v);
     if (enEj) return { id: id, src: "vocab", type: "cloze", topic: "vocabolario", prompt: "Completá el ejemplo: «" + v[1] + "».", stem: enEj.stem, answer: enEj.answer,
-             accept: [enEj.answer].concat(wordAccept(v)), note: wordNote(v), say: v[2] };
+             // the sentence is written: only what goes in it («Ich trinke ___»: Tee, never «der Tee» nor another word that means the same)
+             accept: (R.vocab || {}).article && R.vocab.article.test(v[0]) ? [enEj.answer] : [enEj.answer].concat(wordAccept(v)), note: wordNote(v), say: v[2] };
     return { id: id, src: "vocab", type: "cloze", topic: "vocabolario",
              prompt: (TX.howSay || "¿Cómo se dice?") + ((R.vocab || {}).article && R.vocab.article.test(v[0]) ? " Con el artículo." : ""), stem: "«" + v[1] + "» → ___", answer: v[0],
              accept: wordAccept(v), note: wordNote(v), say: v[0] };
@@ -1224,12 +1227,12 @@
   var DOMINA_SIZE = 20;         // the whole mission: 16 of the week and 4 of a month ago or more
   var DOMINA_OLD = 4;
   /* An attempt that fell short leaves ws.domShort (the right answers it
-     lacked); the next attempt is then a short one, three questions per
-     missing answer, between 10 and the full 30, with the same 85 %. */
+     lacked); the next attempt is then a short one, two questions per
+     missing answer, between 10 and the full 20, with the same 85 %. */
   var DOMINA_MIN = 10;
   function dominaSize(ws) {
     var s = ws && ws.domShort;
-    return s > 0 ? Math.max(DOMINA_MIN, Math.min(DOMINA_SIZE, 3 * s)) : DOMINA_SIZE;
+    return s > 0 ? Math.max(DOMINA_MIN, Math.min(DOMINA_SIZE, 2 * s)) : DOMINA_SIZE;
   }
   // How many more right answers out of n would have reached the 85 %
   // (rounded as the score is shown).

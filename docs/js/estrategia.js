@@ -147,7 +147,7 @@
     if ((week || 1) <= 1 && !((state.totals || {}).attempts >= 30)) return false;
     if (state.strat && (state.strat.off || (state.strat.day && hace(state.strat.day, now) < CADA))) return false;
     var n = times(state, week, kind);
-    return n === 0 || (n === 1 && !voted(state, week, kind));
+    return n === 0;      // once: the second time, with the same text, was in the way
   }
   function seen(state, week, kind, now) {
     var s = ensure(state), k = key(week, kind);

@@ -5,8 +5,8 @@
  * - cada grupo de misión que el idioma muestra tiene estrategia todas las
  *   semanas en que puede aparecer, y dos semanas seguidas no repiten la
  *   misma cuando hay dos o más;
- * - aparece una vez por semana y grupo (y otra con «¿Te sirvió?» si no
- *   tuvo voto), no si la misión está hecha ni si el alumno las apagó; el 👍/👎 se guarda y llega al cierre semanal;
+ * - aparece una vez por semana y grupo, no si la misión está hecha ni si el
+ *   alumno las apagó; el 👍/👎 se guarda y llega al cierre semanal;
  * - el guardado descarta un state.strat roto; el núcleo no nombra idiomas;
  * - app.js la muestra antes de la misión tocada, en Ajustes y en el cierre.
  *   Run: node tools/lib/test_estrategia.js */
@@ -95,7 +95,7 @@ pack.ALL.forEach(function (code) {
   E.seen(st, 10, "vocab", dia(-2));
   E.seen(st, 11, "play2", dia(-3)); E.seen(st, 11, "play2", dia(-3));
   ok(!E.shouldShow(st, 10, "lez", false, dia(-1)), L + "una por semana como mucho: la del paso siguiente espera");
-  ok(E.shouldShow(st, 10, "vocab", false, dia(7)), L + "vista una vez sin 👍/👎: vuelve una vez más («¿Te sirvió?»)");
+  ok(!E.shouldShow(st, 10, "vocab", false, dia(7)), L + "vista una vez, no vuelve esa semana");
   E.seen(st, 10, "vocab", dia(-1));
   ok(!E.shouldShow(st, 10, "vocab", false, dia(7)), L + "vista dos veces esa semana: no vuelve");
   ok(E.shouldShow(st, 11, "vocab", false, dia(7)), L + "la semana siguiente, sí");
