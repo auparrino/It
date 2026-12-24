@@ -599,6 +599,10 @@
           "vor",
           "macht",
           "auf"
+        ],
+        "skip": [
+          "an der",
+          "vor sieben"
         ]
       }
     },
@@ -1015,6 +1019,9 @@
           "dem",
           "den",
           "allen"
+        ],
+        "skip": [
+          "den dauphin"
         ]
       }
     },

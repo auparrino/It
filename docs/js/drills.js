@@ -1115,6 +1115,9 @@
     Object.keys(state.cards).forEach(function (id) {
       var card = state.cards[id];
       if (!card || !card.due || card.due > now || !knownId(map, id, state)) return;
+      // an exercise answered right the only time it was seen: the same one three
+      // days later is a copy, not a review (the words are another matter)
+      if (map[id] && card.reps === 1 && !card.lapses && card.last && now - card.last < COPIA) return;
       var isMaint = card.state === "maint" || (card.s == null && Engine && Engine.retired && Engine.retired(card));
       var rw = id.indexOf("r:") === 0 ? +id.split(":")[1] : map[id] ? (map[id].week || map[id].wk) : 0;
       var pri = card.night && card.night === today ? -1
@@ -1135,15 +1138,22 @@
       return ++maint <= MAINT_A_DAY;
     });
   }
+  var COPIA = 10 * 86400000;
   var RULES_A_DAY = 4, MIO_A_DAY = 3, LEZ_A_DAY = 4;
 
   function buildReview(course, state, size, opts) {
     var map = (opts && opts.map) || itemsById(course);
-    var seen = {}, out = [], list = dueList(map, state);
+    var seen = {}, out = [], list = dueList(map, state), dichas = {}, temas = {};
     for (var k = 0; k < list.length && out.length < (size || 20); k++) {
       var it = reviewItem(map, list[k].id, Object.assign({ state: state }, opts));
       // a rule brings a sentence that may be due on its own too: once
       if (!it || seen[it.id]) continue;
+      // not twelve of the same: three with one prompt, four of one theme (the words, apart)
+      if (it.src !== "vocab" && (size || 20) <= 20) {
+        var p = String(it.prompt || "").slice(0, 40), t = it.topic || "";
+        if ((dichas[p] || 0) >= 3 || (t && (temas[t] || 0) >= 4)) continue;
+        dichas[p] = (dichas[p] || 0) + 1; temas[t] = (temas[t] || 0) + 1;
+      }
       seen[it.id] = 1;
       out.push(it);
     }

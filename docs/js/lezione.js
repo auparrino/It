@@ -489,6 +489,7 @@
   // A check written by hand in tools/lessons («q»), for the blocks whose
   // text gives the generators nothing to work with (advice, a rule without
   // forms of the language, a table of labels).
+  function llano(s) { return String(s || "").toLowerCase().replace(/[^\p{L}\d]+/gu, " "); }
   function handQuestion(b, rnd, avoid) {
     var qs = (b.q || []).filter(function (q) { return !avoid || !avoid[q.prompt + "|" + (q.stem || "") + "|" + q.answer]; });
     if (!qs.length) qs = b.q || [];
@@ -581,8 +582,11 @@
           out.push({ kind: "table", i: i, from: from, to: to, chunk: c, chunks: n });
           if (n > 1 && c < n - 1) {
             // one of the block's own checks, while there is another left for the end
-            var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; }).length;
-            var cq = left > 1 ? handQuestion(b, rnd, asked) : tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
+            // whose answer has been on the screen: the rest of the table comes later
+            var vistas = " " + llano(JSON.stringify([lesson.intro, lesson.blocks.slice(0, i), b.ex, b.r, b.h, b.table.head, rows.slice(0, to)])) + " ";
+            var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; });
+            var ya = left.filter(function (x) { return llano(x.answer).trim().split(" ").every(function (w) { return vistas.indexOf(" " + w + " ") >= 0; }); });
+            var cq = left.length > 1 && ya.length ? handQuestion({ q: ya }, rnd, asked) : tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
             if (cq) { cq.block = i; ask(cq); }
           }
         }

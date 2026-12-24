@@ -213,7 +213,12 @@
     });
     // Comprehension in the target language (CILS, Celpe-Bras): true, false
     // or not said.  vf = [[statement, one of VF_OPTIONS (or an alias)], ...]
-    (ep.vf || []).forEach(function (x, i) {
+    // The three come one of each and in the same order: the last one was
+    // answered without reading.  Two of them, any two.
+    var vf = shuffle((ep.vf || []).map(function (x, i) { return [x, i]; }));
+    if (vf.length === 3) vf.pop();
+    vf.forEach(function (y) {
+      var x = y[0], i = y[1];
       var a = (VF.hasOwnProperty(String(x[1]).toLowerCase()) && VF[String(x[1]).toLowerCase()]) || x[1];
       out.push({ id: "lettura:" + ep.id + ":vf" + i, src: "lettura", ep: ep.id, type: "choice",
                  prompt: VF_CFG.prompt || "¿Verdadero, falso o no se dice?", stem: x[0], options: VF_OPTIONS.slice(),

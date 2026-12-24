@@ -95,15 +95,15 @@ eps.forEach(function (ep) {
   });
   // the session: 3 questions, 3 σωστό / λάθος / δεν αναφέρεται, the hunt
   var s = L.session(ep);
-  eq(s.length, 7, T + "tres preguntas, tres σωστό / λάθος y la caza");
+  eq(s.length, 6, T + "tres preguntas, dos de las tres σωστό / λάθος y la caza");
   s.forEach(function (it) {
     if (it.type === "choice") ok(it.options.indexOf(it.answer) >= 0, T + "la respuesta «" + it.answer + "» está entre las opciones");
   });
-  s.slice(3, 6).forEach(function (it) {
+  s.slice(3, 5).forEach(function (it) {
     eq(it.prompt, "Σωστό, λάθος ή δεν αναφέρεται;", T + "la consigna de σωστό / λάθος");
     eq(it.options.join("|"), "σωστό|λάθος|δεν αναφέρεται", T + "las tres opciones en griego");
   });
-  eq(s[6].type, "hunt", T + "la caza al final");
+  eq(s[5].type, "hunt", T + "la caza al final");
   ok(L.isOpen(ep, {}, ep.week) && !L.isOpen(ep, {}, ep.week - 1), T + "se abre en su semana, no antes");
 });
 

@@ -402,7 +402,7 @@
     var id = "own:lez:" + w.week + ":" + (q.block == null ? "x" : q.block) + ":" + hash(q.prompt + "|" + (q.stem || "") + "|" + q.answer);
     return enqueue(state, id, {
       src: "lezione", type: "choice", prompt: q.prompt, stem: q.stem || "", options: q.options.slice(),
-      answer: q.answer, accept: [q.answer], note: rule, ruleShown: rule.length <= 260 ? rule : "", fig: q.fig,
+      answer: q.answer, accept: [q.answer], note: q.why ? strip(q.why) : rule, ruleShown: rule.length <= 260 ? rule : "", fig: q.fig,
       week: w.week, block: q.block, from: "Chequeo de la lección " + w.week }, { src: "lezione", week: w.week, now: now });
   }
   // A question of a reading missed: back tomorrow, with its text.

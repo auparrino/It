@@ -5610,8 +5610,8 @@
     var gap = /_{3,}/.test(l.stem || ""), lang = ' lang="' + esc(LG.tts || "") + '"', why = "";
     if (l.why) why = String(DV ? DV.plain(l.why) : l.why).split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡*«])/)[0];
     if (why.length > 170 || (why.split("*").length - 1) % 2) why = "";
-    var head = gap ? "<span" + lang + ">" + esc(l.stem).replace(/_{3,}/, "<b>" + esc(l.answer) + "</b>") + "</span>"
-      : '<span class="muted">' + esc(l.es || l.stem || l.prompt || "") + "</span> <b" + lang + ">" + esc(l.answer) + "</b>";
+    var head = gap ? "<span" + lang + ">" + mk(l.stem).replace(/_{3,}/, "<b>" + esc(l.answer) + "</b>") + "</span>"
+      : '<span class="muted">' + mk(l.es || l.stem || l.prompt || "") + "</span> <b" + lang + ">" + esc(l.answer) + "</b>";
     var given = String(l.given || "").trim();
     return "<li>" + head + (given && given.length <= 90 && Engine.normalise(given) !== Engine.normalise(l.answer) ? ' <small class="puse">pusiste <span class="diff"><b class="bad"' + lang + ">" + esc(given) + "</b></span></small>" : "") +
       (why ? "<small>" + mk(why) + "</small>" : "") + "</li>";

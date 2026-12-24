@@ -972,7 +972,7 @@
     if (!bs.length) return "";
     var names = bs.slice(0, 4).map(function (b) { return mk(b.h || strip(b.r).slice(0, 40)); });
     return '<p class="note ref-lesnote">🧩 Queda en tu gramática: ' + names.join(" · ") + (bs.length > 4 ? " y " + (bs.length - 4) + " más" : "") +
-      '. <button class="tab" data-ref-gram="' + bs[0].id + '">Ver →</button></p>';
+      (/[?!]$/.test(names[names.length - 1]) && bs.length <= 4 ? "" : ".") + ' <button class="tab" data-ref-gram="' + bs[0].id + '">Ver →</button></p>';
   }
   // Open «Mi gramática» at a block (or at the top).
   function openGram(id) {

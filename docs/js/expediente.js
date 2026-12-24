@@ -112,7 +112,14 @@
         return "<li><b lang=\"" + esc(H.tts()) + '">' + esc(d.frag) + "</b>" + (ok ? " ✓" : '<small class="puse">anotaste <span class="diff"><b class="bad">' + esc(d.nota[p]) + "</b></span></small>") + "<small>" + mk(d.why) + "</small></li>";
       }).join("") + "</ul>" +
       '<div class="card pu-idea"><p class="muted small">Lo que hay de cierto</p><p>' + mk(c.real) + '</p><p class="muted small">' + c.src.map(function (s) { return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + "</a>"; }).join(" · ") + "</p></div>" +
-      '<div class="row centerrow"><button class="btn" id="exhome">Listo</button><button class="tab" id="exagain">Leerlo de nuevo</button></div>';
+      proximo(c) + '<div class="row centerrow"><button class="btn" id="exhome">Listo</button><button class="tab" id="exagain">Leerlo de nuevo</button></div>';
+  }
+
+  // Another one if it is open; if not, which one comes and when.
+  function proximo(c) {
+    var n = now(H.state(), week()), nx = D.filter(function (x) { return x.week > week(); })[0];
+    if (n && n.c !== c) return '<div class="card ex-card"><span class="muted">' + esc(n.c.emoji) + " Otro caso</span><b>" + lang(n.c.title) + '</b><span class="muted">' + esc(n.c.q) + '</span><span class="row" style="margin-top:10px"><button class="btn ghost" data-ex="' + n.c.id + '">Abrirlo</button></span></div>';
+    return nx ? '<p class="muted small">El próximo caso, en la semana ' + nx.week + ": " + lang(nx.title) + ". " + esc(nx.q) + "</p>" : "";
   }
 
   function save(id) {

@@ -110,7 +110,7 @@ var pausa = Drills.buildPausa(course, s1, course.weeks[0], { map: Drills.itemsBy
 ok(pausa.length >= 4 && pausa.every(function (it) { return it && (it.src === "vocab" || /^el\d/.test(it.id)); }),
    "la pausa trae solo griego: " + pausa.map(function (it) { return it && it.id; }).join(","));
 var s2 = Engine.load(), now = Date.now();
-s2.cards[course.items[0].id] = { due: now - 1000, s: 1, d: 5, reps: 1, lapses: 0, ok: 1, last: now - 86400000, state: 2 };
+s2.cards[course.items[0].id] = { due: now - 1000, s: 1, d: 5, reps: 1, lapses: 0, ok: 1, last: now - 11 * 86400000, state: 2 };
 var rev = Drills.buildReview(course, s2, 10, { map: Drills.itemsById(course) });
 ok(rev.length >= 1 && rev[0].id === course.items[0].id, "el repaso trae las fichas del griego");
 
