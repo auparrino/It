@@ -7588,7 +7588,8 @@
       dg.given = given;
       var r = Suoni.dgScore(t, given);
       scriviLexicon();
-      var chk = Scrivi.check(given, w.week);
+      // (German and Greek have no checker of a free text: the six blocks, and no marks)
+      var chk = Scrivi.check ? Scrivi.check(given, w.week) : { findings: [] };
       dg.findings = (chk.findings || []).filter(function (f) { return !f.soft; }).slice(0, 8);
       var first = !(state.dictogloss || {})[w.week];
       var xp = r.found.length * 8 + (r.partial || []).length * 4 + (r.found.length >= 5 ? 20 : 0) - Math.min(20, (dg.help || 0) * 5);
@@ -8616,7 +8617,7 @@
   // for padding or repetition, plus the checker's hard errors.  It is a
   // guide, not a grade: the page says so.
   function esLocalScore(task, text) {
-    var chk = Scrivi.check(text, 52), hard = chk.findings.filter(function (f) { return !f.soft; }).length;
+    var chk = Scrivi.check ? Scrivi.check(text, 52) : { findings: [] }, hard = chk.findings.filter(function (f) { return !f.soft; }).length;
     var words = esWords(text), score, detail = "";
     if (window.Tramo && Tramo.evaluate) {
       var genres = (window.TRAMO_DATA && TRAMO_DATA.GENRES) || {}, keys = Object.keys(genres), G = EX.genres || {};
