@@ -28,7 +28,7 @@
       { s: "Telefoni a Marco? Sì, ___ telefono stasera dopo cena.", a: "gli", b: "lo", cue: "a Marco", no: ["Telefoni", "telefono"], why: "«telefonare a qualcuno»: indirecto, gli (en castellano, «lo llamo»)." },
       { s: "Avvisi Anna? Sì, ___ avviso subito con un messaggio.", a: "la", b: "le", cue: "Avvisi Anna", no: ["avviso"], why: "«avvisare qualcuno», sin «a»: directo, la (en castellano, «le aviso»)." },
       { s: "Vuoi bene a tua nonna? Certo, ___ voglio bene da sempre.", a: "le", b: "la", cue: "a tua nonna", no: ["Vuoi", "bene", "voglio"], why: "«voler bene a qualcuno»: indirecto, le (en castellano, «la quiero»)." },
-      { s: "Aiuti tuo fratello? Sì, ___ aiuto sempre con i compiti.", a: "lo", b: "gli", cue: "Aiuti tuo fratello", no: ["aiuto"], why: "«aiutare qualcuno» es directo en italiano (en castellano, «le ayudo»)." },
+      { s: "Aiuti tuo fratello? Sì, ___ aiuto sempre con i compiti.", a: "lo", b: "gli", cue: "Aiuti tuo fratello", no: ["aiuto"], why: "«aiutare qualcuno» es directo en italiano (como «lo ayudo»)." },
       { s: "Assomigli a tuo padre? Sì, ___ assomiglio molto, dicono tutti.", a: "gli", b: "lo", cue: "a tuo padre", no: ["Assomigli", "assomiglio"], why: "«assomigliare a qualcuno»: indirecto, gli (en castellano, «me parezco a él»)." },
       { s: "Paghi la cameriera? Sì, ___ pago subito in contanti.", a: "la", b: "le", cue: "Paghi la cameriera", no: ["pago"], why: "«pagare qualcuno», sin «a»: directo, la (en castellano, «le pago»)." },
       { s: "Rispondi alla professoressa? Sì, ___ rispondo oggi pomeriggio.", a: "le", b: "la", cue: "alla professoressa", no: ["Rispondi", "rispondo"], why: "«rispondere a qualcuno»: indirecto, le." },

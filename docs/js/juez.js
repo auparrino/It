@@ -190,7 +190,7 @@
     }
     // *viu* where *veio* was asked: that they are two verbs is what has to be said (enredos.js)
     if (v === V.WRONG && root.Enredos && root.Enredos.entre && root.Hoja && it.src !== "enredo") {
-      var c2 = root.Hoja.compara(given, tg), en = c2.mal.length === 1 && c2.bien.length === 1 ? root.Enredos.entre(c2.mal[0], c2.bien[0]) : null;
+      var c2 = root.Hoja.compara(given, tg), en = c2.mal.length === 1 && c2.bien.length === 1 ? root.Enredos.entre(c2.mal[0], c2.bien[0], [it.stem, it.prompt, it.es, it.trad].join(" ")) : null;
       if (!en && root.Contrastes) { en = root.Contrastes.entre(given, tg, o.semana || 52); if (en) en.id = en.e.id; }
       if (en) { var tk = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: en.hint, explain: en.exp, nuevo: true, label: en.e ? (en.e.tipo === "modo" ? "Es otro modo" : "La preposición") : "Es otro verbo", enredo: en.id, given: d.given || (tk && tk.given) || [], fixed: d.fixed || (tk && tk.fixed) || [], target: tg, all: [] }); r.enredo = en.id; }
     }
@@ -271,6 +271,9 @@
     if (r.d && r.d.cat && !r.d.nuevo && !/[Aa]cá va|significa/.test(String(r.d.explain || ""))) return false;       // jogar / brincar: the diagnosis knows this pair
     if (it.note && H.nombra(it.note, H.compara(given, tg).mal)) return false;                                      // the note speaks of it
     var c = H.compara(given, tg), mal = c.mal.map(Nz).filter(Boolean), bien = c.bien.map(Nz).filter(Boolean);
+    // the note explains the verb of the form put («*salire* es subir», and *salgo di casa*): that is the mistake
+    if (it.note && mal.some(function (w) { var v = dv.verbo(w); return v && v.length && H.nombra(it.note, [v[0].v]); })) return false;
+    if (root.Diagnosi && root.Diagnosi.confunde && mal.some(function (w) { return bien.some(function (b) { return root.Diagnosi.confunde(w, b); }); })) return false;
     if (!mal.length || mal.length > 4 || bien.length > 4 || bien.length > mal.length + 1) return false;
     if (mal.slice().sort().join(" ") === bien.slice().sort().join(" ")) return false;         // the order
     if (mal.concat(bien).some(cerrada)) return false;

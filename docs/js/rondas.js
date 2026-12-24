@@ -124,7 +124,11 @@
     if (out.length < r.n) out = out.concat(D.firstRecognize(take(own, r.n - out.length), state, w.week, own));
     // a week with few items of its own: what the last weeks left unseen
     if (out.length < r.n) out = out.concat(D.buildRound(course, w, { map: map, state: state, silent: o.silent, size: r.n, only: o.only }).filter(ok).slice(0, r.n - out.length));
-    return order(out.slice(0, r.n));
+    // the same sentence written twice in the course is one
+    var dicha = {}, una = function (it) { var s = String(/_{2,}/.test(it.stem || "") ? it.stem.replace(/_{2,}/, it.answer).replace(/\s*\([^)]*\)/g, "") : it.answer).toLowerCase().replace(/[^\p{L} ]/gu, "").trim(); if (s.split(" ").length < 3) return true; if (dicha[s]) return false; return (dicha[s] = true); };
+    var unas = out.filter(una);
+    if (unas.length < r.n) unas = unas.concat(take(own, r.n * 2).map(function (it) { return r.id === "elegir" ? recog(it) : it; }).filter(function (it) { return it && unas.indexOf(it) < 0 && una(it); }));
+    return order(unas.slice(0, r.n));
   }
   // n questions of another module (the pairs, the verbs), no two of the same pair or verb.
   function de(M, f, week, state, n) {

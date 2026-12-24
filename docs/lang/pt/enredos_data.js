@@ -10,7 +10,7 @@
     lista: [
       { id: "irvirver", week: 6, v: ["ir", "vir", "ver"], es: ["ir", "venir", "ver"],
         extra: { ir: { gerundio: "indo", participio: "ido" }, vir: { gerundio: "vindo", participio: "vindo" }, ver: { gerundio: "vendo", participio: "visto" } },
-        por: "Son los tres verbos más cortos del idioma, y en casi todos los tiempos se diferencian en una letra. El castellano tiene el mismo trío: apoyate en él.",
+        por: "Son cortísimos y varias formas cambian en una letra: *vem* y *vê*, *vim* y *vi*, *vindo* y *vendo*. El castellano tiene el mismo trío: apoyate en él.",
         claves: [
           [6, "Mirá cómo termina: *vai*, va; *vem*, viene; *vê*, ve. La **m** es de *vir*, y el sombrero de *vê*, la ceja de un ojo.", "ve"],
           [6, "*Vem* es uno; *vêm*, con sombrero, son varios (como *tem* y *têm*). *Veem*, con dos **e**, es «ven»."],
@@ -75,7 +75,7 @@
         claves: [
           [6, "*Posso*, puedo; *ponho*, pongo. La **nh** es de *pôr*."],
           [6, "*Pode*, puede; *põe*, pone. *Põe* lleva el til de la nariz."],
-          [11, "*Pude*, pude; *pus*, puse. Con **d** es *poder*; con **s**, *pôr*."],
+          [11, "*Pude*, pude; *pus*, puse. En el pasado, con **d** es *poder*; con **s**, *pôr*."],
           [11, "*Pôde*, con sombrero, es «pudo» (ayer); *pode*, sin él, «puede» (hoy). *Pôs*, puso."],
           [15, "*Podia*, podía; *punha*, ponía."],
           [27, "*Quando eu puder*, cuando pueda; *quando eu puser*, cuando ponga."]

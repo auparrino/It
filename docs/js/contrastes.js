@@ -18,13 +18,15 @@
  */
 (function (root) {
   "use strict";
-  var D = root.CONTRASTES_DATA || [], H = null;
+  var D = root.CONTRASTES_DATA || [], llano = function (s) { return String(s == null ? "" : s); }, H = { esc: llano, mk: llano, lang: llano };
   D.forEach(function (e) { e.c = true; e.v = e.g.map(function (g) { return g.n; }); e.es = e.g.map(function (g) { return g.es; }); });
 
   function baja(s) { return String(s == null ? "" : s).toLowerCase().trim(); }
   function mezcla(a, rnd) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor((rnd || Math.random)() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function vin(g, clase) { return root.Vinetas && g ? root.Vinetas.verbo(g.vin, clase) : ""; }
   function fila(e, v) { return e.verbos.filter(function (r) { return r[0] === v; })[0] || null; }
+  // What the Spanish puts there: one group may stand for two («a» and «en»).
+  function es1(g, cast) { return !!g.cast && !!cast && g.cast.split("|").indexOf(cast.split(" ")[0]) >= 0; }
   function limpia(s) { return String(s).replace(/\*\*/g, ""); }
 
   /* The group of a form: in «modo», its column in the table; in «con», the preposition it begins with. */
@@ -54,10 +56,10 @@
   // What a verb asks for, against the Spanish.
   function regla(e, r) {
     var g = e.g[r[2]], su = "«" + r[1] + "», *" + junta(e, r) + "*.";
-    return r[3] === "sin" ? "*" + r[0] + "* va sin nada: " + su : r[3] === "con" ? "*" + r[0] + "* pide *" + g.n + "*, y el castellano no pone nada: " + su
+    return r[3] === "sin" ? "*" + r[0] + "* va sin " + (g.marca ? "preposición, con " + g.n : "nada") + ": " + su : r[3] === "con" ? "*" + r[0] + "* pide *" + g.n + "*, y el castellano no pone nada: " + su
       : r[3] === "otra" ? "*" + r[0] + "* pide *" + g.n + "*, no la del castellano: " + su : "*" + r[0] + "* va como en castellano: " + su;
   }
-  function junta(e, r) { var g = e.g[r[2]]; return r[0] + (g.p ? " " + g.p : "") + (r[5] ? " " + r[5] : ""); }
+  function junta(e, r) { var g = e.g[r[2]]; return e.frase ? r[5] : r[0] + (g.p ? " " + g.p : "") + (r[5] ? " " + r[5] : ""); }
   function porque(e, x) {
     if (e.tipo === "con") { var r = fila(e, x[4]); return (r ? regla(e, r) : "") + (x[6] ? " " + x[6] : ""); }
     var g = e.g[x[4]]; return (x[6] ? x[6] + " " : "") + "*" + x[2].toLowerCase() + "* es " + g.n + ": " + g.es + ".";
@@ -89,9 +91,9 @@
     return mezcla(out, rnd).map(function (y) {
       var r = y.r, g = e.g[r[2]], cast = (/\*\*([^*]+)\*\*/.exec(r[1]) || [])[1], op = [g];
       // what the Spanish would put, «sin nada», and another
-      e.g.forEach(function (z) { if (op.length < 3 && op.indexOf(z) < 0 && cast && z.cast === cast) op.push(z); });
+      e.g.forEach(function (z) { if (op.length < 3 && op.indexOf(z) < 0 && cast && es1(z, cast)) op.push(z); });
       e.g.forEach(function (z) { if (op.length < 3 && op.indexOf(z) < 0) op.push(z); });
-      return pregunta(e, "v" + y.k, "«" + limpia(r[1]) + "»", r[0] + " ___" + (r[5] ? " " + r[5] : ""), g, op, regla(e, r));
+      return pregunta(e, "v" + y.k, "«" + limpia(r[1]) + "»", e.frase ? r[0] : r[0] + " ___" + (r[5] ? " " + r[5] : ""), g, op, regla(e, r));
     });
   }
   function pregunta(e, k, pide, stem, g, gs, note) {
@@ -135,7 +137,7 @@
   }
   // The hint does not say the answer: it says where to look.
   function ojo(e, r, a) {
-    var cast = (/\*\*([^*]+)\*\*/.exec(r[1]) || [])[1], calco = cast && e.g[a].cast === cast;
+    var cast = (/\*\*([^*]+)\*\*/.exec(r[1]) || [])[1], calco = cast && es1(e.g[a], cast);
     return r[3] === "igual" ? "Acá " + e.lengua + " hace lo mismo que el castellano: «" + r[1] + "»." : calco ? "Eso es lo que hace el castellano: «" + r[1] + "». Con *" + r[0] + "*, " + e.lengua + " no."
       : r[3] === "con" ? "El castellano no pone nada: «" + r[1] + "». Con *" + r[0] + "*, " + e.lengua + " sí." : "Mirá qué pide *" + r[0] + "*: no es lo del castellano, «" + r[1] + "».";
   }
@@ -146,10 +148,12 @@
      the list, put, left out or changed.  → { e, k (what to note), a, b, hint, exp, par } or null */
   function entre(given, answer, week) {
     var c = root.Hoja ? root.Hoja.compara(given, answer) : null, out = null;
-    if (!c || c.mal.length > 1 || c.bien.length > 1 || !c.mal.length && !c.bien.length) return null;
+    if (!c || c.mal.length > 2 || c.bien.length > 2 || !c.mal.length && !c.bien.length) return null;
+    var uno = c.mal.length < 2 && c.bien.length < 2;
     var pela = function (w) { return String(w || "").replace(/^[«"(¿¡]+|[.,;:!?»")…]+$/g, ""); }, m = pela(c.mal[0]), b = pela(c.bien[0]), N = root.Engine.normalise;
     D.forEach(function (e) {
-      if (out || (week || 52) < e.week) return;
+      if (out || (week || 52) < e.week || !uno && !e.frase) return;
+      if (e.frase) { out = conCaso(e, c.mal.map(pela), c.bien.map(pela), answer, week); return; }
       if (e.tipo === "modo") {
         if (!m || !b) return;
         // ich habe, du kannst: by the subject; er, sie and es, the table
@@ -176,6 +180,19 @@
     });
     return out;
   }
+  /* German: the preposition and the case of what follows (den Arzt / dem Arzt, mit meiner Freundin
+     / meine Freundin), with the verb anywhere in the sentence. */
+  var DET = /^(d(er|ie|as|en|em|es)|(k|m|d|s)?ein(e|en|em|er|es)?|(ihr|unser|eur|euer|dies|jed)(e|en|em|er|es)?|mich|mir|dich|dir|ihn|ihm|sie|ihnen|uns|euch|vom|zum|zur|im|am|ins|ans|beim)$/;
+  function conCaso(e, mal, bien, answer, week) {
+    var P = function (l) { return l.map(function (w) { return prep(e, w); }).filter(Boolean)[0] || ""; }, pm = P(mal), pb = P(bien);
+    if (!mal.concat(bien).every(function (w) { return prep(e, w) || DET.test(baja(w)); })) return null;
+    var ws = String(answer).split(/\s+/).map(function (w) { return w.replace(/^[«"(¿¡]+|[.,;:!?»")…]+$/g, ""); });
+    var r = e.verbos.filter(function (z) { var g = e.g[z[2]]; return z[4] <= (week || 52) && baja(g.p || "") === pb && ws.some(function (w) { return z[6] ? new RegExp("^(" + z[6] + ")$", "i").test(w) : esDe(w, z[0]); }); })[0];
+    if (!r || pm === pb && (pb || r[2] > 1)) return null;
+    var g = -1; if (pm) e.g.forEach(function (y, k) { if (g < 0 && baja(y.p || "") === pm) g = k; }); else g = pb ? -1 : 1 - r[2];
+    var par = g < 0 ? "" : '<div class="enr-par">' + figura(e, g, mal.join(" ") || "—", "no") + figura(e, r[2], bien.join(" ") || "—", "si") + "</div>";
+    return { e: e, k: r[0], a: g, b: r[2], hint: g < 0 ? "Mirá qué pide *" + r[0] + "*: «" + r[1] + "»." : ojo(e, r, g), exp: regla(e, r), par: par };
+  }
   // An article: what is left when «ai nonni» loses its preposition.
   function art(w) { w = baja(w); return ((root.PREP_DATA || {}).preps || []).some(function (d) { return (d.junta || []).some(function (j) { return baja(j[0]) === w; }); }) || /^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|ο|η|το|οι|τα|τον|την|τη|τους|τις|του|της|των|il|lo|la|i|gli|le|o|a|os|as|l')$/.test(w); }
   function trozo(ws, at, w) { return ws.slice(at, at + 2).join(" ").replace(/[.,;:!?»")…]+$/, "") || w; }
@@ -195,7 +212,7 @@
     return ["sin", "con", "otra", "igual"].map(function (s) {
       var l = e.verbos.filter(function (r) { return r[3] === s; }); if (!l.length) return "";
       return '<details class="enr-d"' + (s === "igual" ? "" : " open") + '><summary>' + (root.Vinetas ? root.Vinetas.verbo("rg-" + s) : "") + "<span>" + SEC[s][0] + "</span></summary><ul class=\"enr-r\">" + l.map(function (r) {
-        var g = e.g[r[2]]; return "<li><span>" + mk(r[1]) + "</span><span><i>" + H.lang(r[0]) + "</i>" + (g.p ? " <b>" + H.lang(g.p) + "</b>" : g.marca ? ' <b class="nada">' + esc(g.marca) + "</b>" : ' <b class="nada" aria-label="sin nada">∅</b>') + (r[5] ? " " + H.lang(r[5]) : "") + "</span></li>"; }).join("") + "</ul></details>";
+        var g = e.g[r[2]]; return "<li><span>" + mk(r[1]) + "</span><span><i>" + H.lang(r[0]) + "</i>" + (g.p ? " <b>" + H.lang(g.p) + "</b>" : g.marca ? ' <b class="nada">' + esc(g.marca) + "</b>" : ' <b class="nada" aria-label="sin nada">∅</b>') + (r[5] && !e.frase ? " " + H.lang(r[5]) : "") + "</span></li>"; }).join("") + "</ul></details>";
     }).join("");
   }
 

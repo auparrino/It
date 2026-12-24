@@ -727,7 +727,9 @@
     if (prevGw === "di" && ctx.e[ctx.ei - 1] === "che" && isInfinitive(g) && verbForms(e).some(function (x) { return x.lemma === g; })) {
       return { ok: true, note: "" };
     }
-    var infG = g !== e && !isInfinitive(e) && /(are|ere|ire|rre)$/.test(g) && !/^(di|a|da|per|senza)$/.test(prevGw) &&
+    // «non voglio più parlare»: after a modal, the infinitive is what goes
+    var trasModal = (ctx.g || []).slice(Math.max(0, (ctx.gi || 0) - 3), ctx.gi || 0).some(function (w) { return verbForms(w).some(function (x) { return /^(volere|potere|dovere|sapere|fare|lasciare|preferire)$/.test(x.lemma); }); });
+    var infG = !trasModal && g !== e && !isInfinitive(e) && /(are|ere|ire|rre)$/.test(g) && !/^(di|a|da|per|senza)$/.test(prevGw) &&
       (isInfinitive(g) || (stemInf && stemInf[1].toLowerCase() === g));
     if (infG && (verbForms(e).some(function (x) { return x.lemma === g; }) ||
         (g.length - 3 >= 3 && e.slice(0, g.length - 3) === g.slice(0, -3) && !DATA.nouns[e] &&
@@ -3960,6 +3962,8 @@
   }
 
   var api = {
+    // two words that get confused: not «it may be right too» (juez.js)
+    confunde: function (a, b) { return !!(lexConfusion(a, b) || (DATA.falsi || {})[a]); },
     tokens: tokens,
     align: align,
     diagnose: diagnose,

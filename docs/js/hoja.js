@@ -45,12 +45,16 @@
     if (!l.length) return { de: 0, a: 0, nivel: 0, mas: false };
     // the label in bold is not a sentence: it goes with the one after it
     if (rot && l.length > 1 && l[0][1] <= rot + 1) { l[1] = [l[0][0], l[1][1]]; l.shift(); desde = rot; }
+    // a short note is read whole
+    if (t.trim().length <= 110) return { de: 0, a: t.length, nivel: nombra(t, mal) ? 3 : nombra(t, bien) ? 2 : 1, mas: false };
     var n = l.map(function (f, k) {
       var s = t.slice(k ? f[0] : desde, f[1]);
       return (nombra(s, mal) ? 3 : nombra(s, bien) ? 2 : 1);
     }), max = Math.max.apply(null, n), k = n.indexOf(max), f = l[k].slice();
     // names both, better than naming only one
     for (i = 0; i < l.length; i++) if (n[i] === max && nombra(t.slice(l[i][0], l[i][1]), bien) && !nombra(t.slice(f[0], f[1]), bien)) { k = i; f = l[i].slice(); break; }
+    // «Delante del verbo, en cambio…»: half of a comparison, with the other half
+    if (k > 0 && /^\s*[«*]*(Detrás|Delante|Antes|Después|Ahí|Sin |Al revés)|en cambio|al revés/i.test(t.slice(f[0], f[1])) && f[1] - l[k - 1][0] <= 230) f[0] = l[k - 1][0];
     if (f[1] - f[0] < 48 && l[k + 1] && l[k + 1][1] - f[0] <= 170) f[1] = l[k + 1][1];
     return { de: f[0], a: f[1], nivel: max, mas: f[1] - f[0] < t.trim().length - 2 };
   }

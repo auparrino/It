@@ -15,7 +15,8 @@
           [6, "*Vai*, vas; *vieni*, venís; *vedi*, ves. *Vieni* tiene la **ie** de «viene»."],
           [6, "*Vanno*, van; *vengono*, vienen; *vedono*, ven."],
           [11, "*Sono andato*, fui; *sono venuto*, vine; *ho visto*, vi: solo ver va con *avere*."],
-          [19, "En el futuro, contá las letras: *vedrò* guarda la **d** de *vedere*; *verrò* tiene doble **r** y es de *venire*.", "vedro"],
+          [14, "Adonde está el que te escucha no se va: se **viene**. «Voy a tu casa» es ***vengo** da te*, y «¡ya voy!», ***vengo**!*"],
+          [19, "En el futuro, mirá la del medio: *vedrò* guarda la **d** de *vedere*; *verrò* tiene doble **r** y es de *venire*.", "vedro"],
           [20, "Lo mismo en el condicional: *verrei*, vendría; *vedrei*, vería. Y *vorrei*, con **o**, es de *volere*: querría.", "verro"],
           [24, "*Vada*, vaya; *venga*, venga; *veda*, vea."],
           [37, "*Venne*, vino; *vide*, vio; *andò*, fue."]
@@ -35,6 +36,8 @@
           [11, "Ieri Marco è ___ a casa mia.", "venuto", "Ayer Marco vino a mi casa."],
           [11, "Hai ___ la partita ieri?", "visto", "¿Viste el partido ayer?"],
           [11, "Sono ___ al mercato e ho comprato il pane.", "andato", "Fui al mercado y compré pan."],
+          [14, "Aspettami a casa, ___ da te fra dieci minuti.", "vengo", "Esperame en casa, voy para allá en diez minutos."],
+          [14, "Stasera Marco ___ a casa tua o a casa mia?", "viene", "¿Marco va a tu casa esta noche, o viene a la mía?"],
           [15, "Da bambino ___ al mare ogni estate.", "andavo", "De chico iba al mar todos los veranos."],
           [15, "I nonni ___ da noi la domenica.", "venivano", "Los abuelos venían a casa los domingos."],
           [15, "Dalla mia finestra ___ il porto.", "vedevo", "Desde mi ventana veía el puerto."],
@@ -57,7 +60,7 @@
         ] },
       { id: "daredoveredire", week: 6, v: ["dare", "dire", "dovere"], es: ["dar", "decir", "tener que"],
         extra: { dare: { participio: "dato" }, dire: { participio: "detto" }, dovere: { participio: "dovuto" } },
-        por: "*Dai*, *dici*, *devi*; *darò*, *dirò*, *dovrò*. Los tres empiezan con **d** y uno de ellos, *dovere*, no se parece a nada del castellano: es «tener que».",
+        por: "*Dai*, *dici*, *devi*; *darò*, *dirò*, *dovrò*. Los tres empiezan con **d** y *dovere*, que es «deber», se usa para «tener que».",
         claves: [
           [6, "*Do*, doy; *dico*, digo; *devo*, tengo que. La **v** es de *dovere*, como «deber»."],
           [6, "*Dà*, con tilde, es «da». *Da*, sin ella, es «de, desde»."],

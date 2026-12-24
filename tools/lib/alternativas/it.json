@@ -1074,7 +1074,8 @@
 "No, mi spiace, niente vino oggi.",
 "No, mi spiace, oggi niente vino.",
 "No, scusami, oggi niente vino.",
-"No, scusami, niente vino oggi."
+"No, scusami, niente vino oggi.",
+"No, perdonami, oggi niente vino"
 ],
 "s:r14-01c:b": [
 "Il Monte Bianco non l'ha mai visto."
@@ -1305,7 +1306,8 @@
 "Quando vivevo a Londra mi piaceva visitare musei."
 ],
 "s:r20-03b:c": [
-"Ero già partito quando sono arrivate."
+"Ero già partito quando sono arrivate.",
+"Me ne ero già andato quando sono arrivati"
 ],
 "s:r21-08:e": [
 "Dicesti che potevi venire alle due."
@@ -1567,6 +1569,18 @@
 ],
 "s:r28-02d:f": [
 "Mi ha raccontato del suo lavoro."
+],
+"cx-a-30-02": [
+"È la miglior pizza che abbia mai mangiato"
+],
+"m3-48-05": [
+"Di questa storia non voglio più parlare con nessuno"
+],
+"s:r27-03:f": [
+"Dovresti far scegliere agli altri i colori"
+],
+"s:r28-03b:a": [
+"Bere alcol fa male al fegato"
 ]
 },
 "quitar": {

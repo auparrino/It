@@ -507,7 +507,7 @@
     pegar: ["agarrar, tomar; contagiar", "bater / colar", "«Pegar» (golpear) es *bater*; (con pegamento) *colar*."],
     fechar: ["cerrar", "datar", "*Fechar* es cerrar (fechar a porta)."],
     firma: ["empresa", "assinatura", "La firma de un documento es la *assinatura*; *firma* es una empresa."],
-    propina: ["soborno", "gorjeta", "La propina es la *gorjeta*; *propina* es un soborno."],
+    propina: ["soborno, coima", "gorjeta", "La propina es la *gorjeta*; *propina* existe, y es una coima."],
     cola: ["pegamento", "fila", "La cola de gente es la *fila*; *cola* es el pegamento."],
     novela: ["telenovela", "romance", "La novela (el libro) es *romance*; *novela* es la telenovela."],
     escova: ["cepillo", "vassoura", "La escoba es la *vassoura*; *escova* es el cepillo."],
@@ -3386,6 +3386,8 @@
   };
 
   var api = {
+    // two words that get confused: not «it may be right too» (juez.js)
+    confunde: function (a, b) { return !!(lexConfusion(a, b) || (DATA.falsi || {})[a]); },
     PORTUNOL: PORTUNOL,
     GROUPS: GROUPS,
     tokens: tokens,

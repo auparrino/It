@@ -51,6 +51,9 @@
     ayer: function () { return '<rect class="lm marco" x="12" y="6" width="72" height="60" rx="3"/><path class="leg" d="M20 56H76"/>' + casa(48, 56) + '<path class="mv" d="M14 20L28 6M70 66l14-14"/>'; },
     sueno: function () { return gente(17, 68) + '<circle class="lm" cx="28" cy="44" r="3"/><circle class="lm" cx="35" cy="37" r="4.500"/><ellipse class="lm" cx="65" cy="27" rx="29" ry="24"/><path class="mv pun" d="M52 28L65 16 78 28V42H52Z"/>'; },
     cita: function () { return gente(17, 68, "otro") + '<path class="lm" d="M34 5h50a7 7 0 0 1 7 7v32a7 7 0 0 1-7 7H46L32 62V51a7 7 0 0 1-5-7V12a7 7 0 0 1 7-7z"/><path class="tr" d="M34 21q0-8 7-9v4q-3 1-3 4h3v7h-7zM76 28v7h7q0 8-7 9v-4q3-1 3-4h-3z"/>' + '<path class="pin" d="M46 32L59 20 72 32V43H46Z"/>'; },
+    duda: function () { return gente(17, 68) + '<circle class="lm" cx="28" cy="44" r="3"/><circle class="lm" cx="35" cy="37" r="4.500"/><ellipse class="lm" cx="65" cy="27" rx="29" ry="24"/><path class="mv" d="M57 21a8.500 8.500 0 1 1 12 8q-4 2-4 7"/><circle class="tr" cx="65" cy="43" r="3.500"/>'; },
+    espera: function () { return suelo(64) + gente(14, 64) + '<path class="tie" d="M28 52H52"/><path class="mv pun" d="M58 48L73 34 88 48V64H58Z"/><circle class="lm" cx="40" cy="18" r="12"/><path class="mv" d="M40 11v7l6 4"/>'; },
+    condicion: function () { return '<path class="leg" d="M4 58H34M66 58H92"/><path class="mv pun" d="M35 58H65"/>' + gente(18, 58) + casa(80, 58) + '<path class="mv" d="M45 20a6 6 0 1 1 8 6q-3 1.500-3 6"/><circle class="tr" cx="50" cy="41" r="3"/>'; },
     // lo que pide un verbo
     "p-nada": function () { return '<rect class="tr" x="14" y="22" width="34" height="28" rx="5"/><rect class="lm" x="48" y="22" width="34" height="28" rx="5"/>'; },
     "p-a": function () { return '<circle class="tr" cx="16" cy="36" r="8"/>' + flecha(30, 36, 58, 36) + '<circle class="lm" cx="76" cy="36" r="14"/><circle class="pin" cx="76" cy="36" r="4"/>'; },

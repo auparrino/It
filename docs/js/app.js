@@ -4259,7 +4259,7 @@
     // the verbs that get tangled say their own hint: what that form means, and what is needed (enredos.js)
     if (it.src === "enredo" && verdict !== "giusto") {
       var pe = Enredos.pista(it, given), t0 = { w: String(given).trim(), bad: true };
-      if (pe) { round.lastDiag = null; var enV = it.enredo || (/^enr:([^:]+):/.exec(it.id || "") || [])[1]; if (!round.tried && round.kind !== "boss") { round.tried = true; round.lastGiven = String(given).trim(); round.promptAt = Date.now(); round.firstCat = ""; round.firstDiag = null; showPrompt({ hint: pe, enredo: enV, given: [t0], fixed: [{ w: it.answer, fix: true }] }, Enredos.rotulo(enV)); } else settle(verdict, given, ""); return; }
+      if (pe) { round.lastDiag = null; var enV = it.enredo || (/^enr:([^:]+):/.exec(it.id || "") || [])[1]; if (!round.tried && round.kind !== "boss") { round.tried = true; round.lastGiven = String(given).trim(); round.promptAt = Date.now(); round.firstCat = ""; round.firstDiag = null; showPrompt({ hint: pe, enredo: enV, given: [t0], fixed: [{ w: it.answer, fix: true }] }, Enredos.rotulo(enV, given, it.answer)); } else settle(verdict, given, ""); return; }
     }
     if (J.modo === "lejos") { settle("sbagliato", given, DV.farHtml(given, accept)); return; }
     if (verdict === "giusto") {
@@ -4559,10 +4559,13 @@
     var it = currentItem(), sinDiff = it && (it.src === "lettura" || it.type === "hunt" || it.type === "scopri"), eleccion = it && it.options;
     // (a gap: only what goes in it, not the sentence around it)
     var hueco = sol && sol.querySelector(".sol-f b"), buena = hueco ? hueco.textContent : sol && it && it.type !== "listen" && !solEs(it) && !eleccion ? sol.textContent : "";
-    var dif = q < 2 && it && String(given || "").trim() && !sinDiff ? Hoja.compara(given, buena || it.answer) : null;
+    // another right answer is not struck out
+    var vale = q === 1 && it && !eleccion && [it.answer].concat(it.accept || []).some(function (a) { return Engine.normalise(a) === Engine.normalise(given); });
+    var dif = q < 2 && it && String(given || "").trim() && !sinDiff && !vale ? Hoja.compara(given, buena || it.answer) : null;
     var mal = dif ? dif.mal : [], bien = dif ? dif.bien : q < 2 && it ? [it.answer] : [];
     var gen = q < 2 && box.querySelector(".gen-note"), nota = box.querySelector(".note:not(.gen-note):not(.slip):not(.also):not(.luego):not(.trad)"), dg = q < 2 && box.querySelector(".diag:not(.far):not(.selfrepair) p:not(.capa)");
-    var quees = q < 2 && !(it && it.src === "enredo") && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg ? fraseDe(dg, [], []) : null, por = [];
+    var quees = q < 2 && !(it && it.src === "enredo") && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg && !(nota && /\?\s*$|🧩|no es la que va\.?$/.test(dg.textContent.trim())) ? fraseDe(dg, [], []) : null, por = [];
+    if (!w2) dg = null;
     // (with a rule of the diagnosis, a note that names the mistake and not the answer is of something else: «*Non ho visto Lucia* también vale»)
     if (w1 && w1.nivel === 3 && (!w2 || Hoja.nombra(w1.el.textContent, bien)) || !dg && !quees) por = [w1];
     else {
@@ -4792,10 +4795,13 @@
     // over the field, not under it: there the keyboard covered it
     var fb = $("#fb"), campo = document.querySelector(".card .typed");
     if (campo && campo.parentNode === fb.parentNode) fb.parentNode.insertBefore(fb, campo);
+    // over what was written, as it was written («a le cinque», «c'è»)
+    var escrito = d.given && d.given.length > 1 && d.given.length <= 24 && malas.length && d.target && round && round.lastGiven ? Hoja.compara(round.lastGiven, d.target) : null;
+    if (escrito && (!escrito.mal.length || escrito.mal.length > 4)) escrito = null;
     fb.innerHTML = '<div class="feedback prompt">' +
       '<div class="verdict">' + esc(verdictText || "🔎 Casi. Revisalo:") + "</div>" + (d.enredo && malas[0] && window.Enredos ? Enredos.vineta(d.enredo, malas[0]) : "") +
       '<p class="fb-hint">' + mk(d.hint) + "</p>" +
-      (d.given && d.given.length > 1 && d.given.length <= 24 && malas.length ? '<p class="mia">' + tokHtml(d.given, "bad") + "</p>" : "") +
+      (d.given && d.given.length > 1 && d.given.length <= 24 && malas.length ? '<p class="mia">' + (escrito ? escrito.a.map(function (t) { return t.x ? '<b class="bad">' + esc(t.w) + "</b>" : esc(t.w); }).join(" ") : tokHtml(d.given, "bad")) + "</p>" : "") +
       '<div class="row">' + (masked ? '<button class="tab" id="morehint">💡 más pista</button>' : "") +
       (aiKey() && window.Scrivi && Scrivi.hints ? '<button class="tab" id="aihint">🤖 Explicame</button>' : "") +
       (o && o.duda ? '<button class="tab" id="dejar">Dejarla así</button>' : "") +
@@ -5079,7 +5085,7 @@
     if (round.boost) gained *= 2;
     round.xp += gained;
     Engine.addStrand(state, strandOf(it, round.kind), gained);
-    round.log.push({ id: it.id, verdict: verdict, given: given, answer: it.answer, retry: !!it.retry,
+    round.log.push({ id: it.id, verdict: verdict, given: given, mal: opts.fixed && round.lastGiven || given, answer: it.answer, retry: !!it.retry,
                      novel: !!it.novel, fixed: !!opts.fixed, skill: it.skill || "",
                      // (Dominala asks for the rules of an old week on purpose: there, only the ones brought from before)
                      old: !!it.old || oldRule && round.kind !== "domina",
@@ -5152,7 +5158,7 @@
       state: state, round: round, map: itemMap, course: course }) : null;
 
     // one verb for another that looks like it (viu / veio): noted, and offered apart
-    if (q < 2 && window.Enredos && !it.retry && it.dir !== "it-es") { try { Enredos.nota(state, it, String(given || "").trim() || round.lastGiven, it.recog || it.options ? it.answer : rightNear(it, given)); } catch (e) { /* */ } }
+    if (q < 2 && window.Enredos && !it.retry && it.dir !== "it-es") { try { Enredos.nota(state, it, round.tried && round.lastGiven || String(given || "").trim(), it.recog || it.options ? it.answer : rightNear(it, given)); } catch (e) { /* */ } }
     state.totals.attempts++;
     if (q === 2) state.totals.right++;
     else if (q === 1) state.totals.close++;
@@ -5360,7 +5366,8 @@
     else if (it.frase) copy = Frasi.pickItem(it.frase, { silent: state.silent, fresh: true });
     else if (it.options && it.options.length > 2) {
       // the same options in another order: with two it is a coin toss
-      copy = Drills.mixOptions(it);
+      copy = Drills.mixOptions(Object.assign({}, it, { mixed: 0 }));
+      if (copy.options.join("|") === it.options.join("|")) copy = Object.assign({}, copy, { options: copy.options.slice(1).concat(copy.options[0]) });
     } else if (!it.options) {
       /* What was to be written comes back to be written (recalling teaches
          more than recognising: Kang, McDermott & Roediger 2007; relearning
@@ -5820,13 +5827,14 @@
   function missHtml(l) {
     var gap = /_{3,}/.test(l.stem || ""), lang = ' lang="' + esc(LG.tts || "") + '"', why = "";
     // the same sentence the correction showed: the one that speaks of the mistake (hoja.js)
-    var dif = l.given && !spanishText(l.answer) ? Hoja.compara(l.given, l.answer) : { mal: [], bien: [] }, uno = dif.mal.length === 1 && dif.bien.length === 1;
+    // (what was wrong, and not what was put right after the hint)
+    var suyo = String(l.mal || l.given || "").trim(), dif = suyo && !spanishText(l.answer) ? Hoja.compara(suyo, l.answer) : { mal: [], bien: [] }, uno = dif.mal.length === 1 && dif.bien.length === 1;
     if (l.why) { var fr = Hoja.frase(DV ? DV.plain(l.why) : l.why, dif.mal, dif.bien); why = fr.nivel === 1 && uno && l.gap ? "" : fr.t; }
     if (!why && uno && Juez.significa(dif.mal[0])) why = Juez.dos(dif.mal[0], dif.bien[0]).exp;
     if (why.length > 230) why = "";
     var head = gap ? "<span" + lang + ">" + mk(String(l.stem).replace(/(_{3,}[^(]{0,12}?)\s*\([^)]*\)/, "$1")).replace(/_{3,}/, "<b>" + esc(l.answer) + "</b>") + "</span>"
       : '<span class="muted">' + mk(l.es || l.stem || l.prompt || "") + "</span> <b" + lang + ">" + esc(l.answer) + "</b>";
-    var given = String(l.given || "").trim();
+    var given = suyo;
     return "<li>" + head + (given && given.length <= 90 && Engine.normalise(given) !== Engine.normalise(l.answer) && !(DV && String(l.answer).split(/\s+/).length > String(given).split(/\s+/).length + 1 && DV.hasWord(l.answer, given)) ? ' <small class="puse">pusiste <span class="diff"><b class="bad"' + lang + ">" + esc(given) + "</b></span></small>" : "") +
       (why ? "<small>" + mk(why) + "</small>" : "") + "</li>";
   }

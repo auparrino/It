@@ -121,6 +121,71 @@
         [42, "Mi ha convinto ___.", "a restare", "Me convenció de quedarme.", "convincere", [["di restare", DI], ["restare", NADA]]],
         [42, "Ho smesso ___.", "di fumare", "Dejé de fumar.", "smettere", [["a fumare", A], ["fumare", NADA]]]
       ]
+    },
+    {
+      id: "modos", tipo: "modo", week: 25, t: "è · sia · sarebbe · fosse", sub: "Indicativo, congiuntivo y condizionale",
+      por: "«Creo que **está** en casa», pero *credo che **sia** a casa*. El italiano separa lo que **es** de lo que alguien **piensa, quiere o imagina**. Preguntate cuál de los cuatro dibujos es.",
+      pide: "¿Qué hace el que habla?",
+      g: [
+        { n: "indicativo", op: "Dice que es así", es: "es así, lo digo yo", corto: "es así", aca: "se dice que es así", vin: "hecho", week: 5 },
+        { n: "condizionale", op: "Dice qué pasaría", es: "qué pasaría, o lo pido con cuidado", corto: "lo que pasaría", aca: "se dice qué pasaría, o se pide con cuidado", vin: "sueno", week: 20 },
+        { n: "congiuntivo", op: "Es lo que alguien piensa o quiere", es: "es lo que alguien piensa, quiere o duda", corto: "lo piensa o lo quiere", aca: "es lo que alguien piensa, quiere o duda", vin: "duda", week: 24 },
+        { n: "congiuntivo imperfetto", op: "Pone una condición que no se da", es: "la condición que no se da: «si fuera»", corto: "si fuera", aca: "va la condición que no se da", vin: "condicion", week: 30 }
+      ],
+      tabla: [
+        ["essere", "è", "sarebbe", "sia", "fosse"], ["avere", "ha", "avrebbe", "abbia", "avesse"], ["potere", "può", "potrebbe", "possa", "potesse"], ["dovere", "deve", "dovrebbe", "debba", "dovesse"],
+        ["volere", "vuole", "vorrebbe", "voglia", "volesse"], ["sapere", "sa", "saprebbe", "sappia", "sapesse"], ["venire", "viene", "verrebbe", "venga", "venisse"], ["fare", "fa", "farebbe", "faccia", "facesse"],
+        ["andare", "va", "andrebbe", "vada", "andasse"], ["dire", "dice", "direbbe", "dica", "dicesse"]
+      ],
+      mas: {
+        io: [["essere", "sono", "sarei", "sia", "fossi"], ["avere", "ho", "avrei", "abbia", "avessi"], ["potere", "posso", "potrei", "possa", "potessi"], ["dovere", "devo", "dovrei", "debba", "dovessi"],
+             ["volere", "voglio", "vorrei", "voglia", "volessi"], ["sapere", "so", "saprei", "sappia", "sapessi"], ["venire", "vengo", "verrei", "venga", "venissi"], ["fare", "faccio", "farei", "faccia", "facessi"]],
+        loro: [], noi: [], voi: [], tu: []
+      },
+      nota: "Todo con *lui*, *lei* o *Lei*.",
+      claves: [
+        [25, "Creer, pensar y parecer piden *sia*, aunque el castellano diga «está»: *credo che **sia** a casa*. Es lo que pienso, no lo que sé.", 0, 1],
+        [25, "*So che*, *sono sicuro che* y *secondo me* van con *è*: el que habla se la juega.", 0, 1],
+        [25, "Al revés que el castellano: «cuando **venga**» es *quando **viene*** (o *verrà*). Es un hecho que va a pasar."],
+        [30, "Detrás de *se*, nunca el condizionale: *se **avesse** tempo, **verrebbe***. Igual que «si **tuviera**, **vendría**».", 0, 1],
+        [30, "*Magari*, *vorrei che* y *come se* piden *fosse*: ojalá fuera, querría que fuera, como si fuera."]
+      ],
+      leer: [
+        [25, "Marta è a casa.", 0, "Marta está en casa."],
+        [25, "Credo che Marta sia a casa.", 2, "Creo que Marta está en casa."],
+        [25, "Marta sarebbe contenta.", 1, "Marta estaría contenta."],
+        [25, "Spero che venga anche lui.", 2, "Espero que venga también él."],
+        [25, "So che viene anche lui.", 0, "Sé que viene también él."],
+        [25, "Lui verrebbe volentieri.", 1, "Él vendría con gusto."],
+        [25, "Non penso che abbia ragione.", 2, "No creo que tenga razón."],
+        [25, "Secondo me ha ragione.", 0, "Para mí, tiene razón."],
+        [30, "Se avesse tempo…", 3, "Si tuviera tiempo…"],
+        [30, "Magari fosse vero!", 3, "¡Ojalá fuera cierto!"],
+        [30, "Avrebbe più tempo.", 1, "Tendría más tiempo."],
+        [30, "Parla come se sapesse tutto.", 3, "Habla como si lo supiera todo."]
+      ],
+      items: [
+        [25, "Credo che Marta ___ a casa. (essere)", "sia", "Creo que Marta está en casa.", 2, 0, "El castellano dice «está»; acá es lo que yo creo."],
+        [25, "So che Marta ___ a casa. (essere)", "è", "Sé que Marta está en casa.", 0, 0, "*So che*: lo sé."],
+        [25, "Secondo me Marta ___ ragione. (avere)", "ha", "Para mí, Marta tiene razón.", 0, 0, "*Secondo me* es una opinión, pero sin *che*: va como una afirmación."],
+        [25, "Spero che lui ___ domani. (venire)", "venga", "Espero que venga mañana.", 2, 0, "Lo deseo, como en castellano."],
+        [25, "Quando lui ___, mangiamo. (venire)", "viene", "Cuando venga, comemos.", 0, 0, "Al revés que el castellano: *quando* no lleva congiuntivo.", ["verrà"]],
+        [25, "Penso che lui non ___ la verità. (sapere)", "sappia", "Pienso que no sabe la verdad.", 2, 0, "El castellano dice «sabe»; es lo que pienso."],
+        [25, "Lei ___ aiutarmi, per favore? (potere)", "potrebbe", "¿Usted me podría ayudar, por favor?", 1, 0, "«Podría»: se pide con cuidado."],
+        [25, "Con più tempo ___ anche lui. (venire)", "verrebbe", "Con más tiempo, vendría también él.", 1, 0, "No tiene tiempo: es lo que pasaría."],
+        [25, "È meglio che lei ___ subito dal medico. (andare)", "vada", "Es mejor que vaya enseguida al médico.", 2, 0, "Lo quiere el que habla; todavía no pasa."],
+        [25, "Sono sicuro che ___ tardi. (essere)", "è", "Estoy seguro de que es tarde.", 0, 0, "*Sono sicuro*: se la juega."],
+        [25, "Marta ___ un caffè, grazie. (volere)", "vorrebbe", "Marta querría un café, gracias.", 1, 0, "«Querría»: se pide con cuidado."],
+        [25, "Sembra che lui non ___ tempo. (avere)", "abbia", "Parece que no tiene tiempo.", 2, 0, "El castellano dice «tiene»; *sembra* no lo da por cierto."],
+        [25, "Benché ___ stanco, lavora ancora. (essere)", "sia", "Aunque está cansado, sigue trabajando.", 2, 0, "*Benché* siempre lo pide, aunque sea cierto."],
+        [30, "Se lui ___ più tempo, verrebbe. (avere)", "avesse", "Si tuviera más tiempo, vendría.", 3, 0, "No lo tiene: es la condición."],
+        [30, "Se avesse più tempo, ___ anche lui. (venire)", "verrebbe", "Si tuviera más tiempo, también vendría él.", 1, 0, "La condición es *se avesse*; esto es lo que pasaría."],
+        [30, "Vorrei che lei ___ qui. (essere)", "fosse", "Querría que ella estuviera acá.", 3, 0, "Con *vorrei che*, un paso más lejos que *voglio che sia*."],
+        [30, "Parla come se ___ tutto lui. (sapere)", "sapesse", "Habla como si lo supiera todo él.", 3, 0, "*Come se*: no lo sabe."],
+        [30, "Magari ___ vero! (essere)", "fosse", "¡Ojalá fuera cierto!", 3, 0, "Ojalá fuera: no lo es."],
+        [30, "Se ___ bel tempo, andiamo al mare. (fare)", "fa", "Si hace buen tiempo, vamos al mar.", 0, 0, "Puede pasar, y vamos: *se* con indicativo, como en castellano."],
+        [30, "Secondo i giornali il ministro ___ malato. (essere)", "sarebbe", "Según los diarios, el ministro estaría enfermo.", 1, 0, "La noticia sin confirmar, igual que «estaría»."]
+      ]
     }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

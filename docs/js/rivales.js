@@ -66,7 +66,11 @@
       (String(s == null ? "" : s).match(W) || []).forEach(function (w) { if (w.charAt(0) === w.charAt(0).toLowerCase()) MIN[low(w)] = 1; });
     };   // («vent'» is not the word «vent»)
     var bare = function (s) { return String(s || "").replace(/\*\*[^*]+\*\*/g, " ").replace(/\*/g, ""); };
-    (course.items || []).forEach(function (it) { add(it.answer); (it.accept || []).forEach(add); });
+    // (an answer in Spanish teaches no word of the language: «boca», «mucho»)
+    (course.items || []).forEach(function (it) {
+      if (it.dir === "it-es" || /[¿¡ñ]/.test(String(it.answer)) || /significa|quiere decir|significado|en (castellano|español)|¿qué (es|dice)/i.test(String(it.prompt || "") + String(it.stem || ""))) return;
+      add(it.answer); (it.accept || []).forEach(add);
+    });
     (course.weeks || []).forEach(function (w) {
       (w.vocab || []).forEach(function (v) { add(v[0]); add(v[2]); });
       ((w.lesson || {}).blocks || []).forEach(function (b) { (b.ex || []).forEach(function (p) { add(bare(p[0])); }); });

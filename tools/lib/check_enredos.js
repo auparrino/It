@@ -22,8 +22,8 @@ function contraste(l, x, e, id) {
     var g = e.g[r[2]], m = /\*\*([^*]+)\*\*/.exec(r[1]), q = id + r[0];
     ok(g && !usados[r[0]], q + ": repetido o sin grupo"); usados[r[0]] = 0;
     ok(r[3] === "con" ? !m && g.p : r[3] === "sin" ? m && !g.p : m && (g.p || g.marca), q + ": «" + r[1] + "» no va en «" + r[3] + "»");
-    if (r[3] === "igual" && m) ok(g.cast && m[1].split(" ")[0] === g.cast, q + ": dice que es igual, y no lo es");
-    if (r[3] === "otra" && m) ok(g.cast !== m[1], q + ": dice que es otra, y es la misma");
+    if (r[3] === "igual" && m) ok(g.cast && g.cast.split("|").indexOf(m[1].split(" ")[0]) >= 0, q + ": dice que es igual, y no lo es");
+    if (r[3] === "otra" && m) ok(!g.cast || g.cast.split("|").indexOf(m[1]) < 0, q + ": dice que es otra, y es la misma");
     ok(r[4] >= e.week, q + ": semana " + r[4]);
   }); else {
     e.tabla.forEach(function (t) { ok(t.length === e.g.length + 1, id + "tabla: " + t[0]); });
