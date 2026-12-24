@@ -845,7 +845,7 @@ La lección es la regla; todo lo demás apunta a ella y no la contradice.
   «*seit*: desde, desde hace».
 - **Tocar una palabra** también en alemán y griego (`data/toque.json`, lo arma
   `tools/lib/build_glosario_curso.js`; lo que falte o esté mal, en
-  `tools/<código>/glosario_curso.txt`). Antes de contestar no muestra el artículo ni
+  `tools/de/glosario_curso.txt` y `tools/el/glosario_curso.txt`). Antes de contestar no muestra el artículo ni
   la forma que se pide.
 - **La corrección** compara con la respuesta aceptada más parecida a lo escrito
   (`Devolucion.target`), y en alemán y griego da una pista y un segundo intento, como
@@ -858,8 +858,9 @@ La lección es la regla; todo lo demás apunta a ella y no la contradice.
   hilos con las lecturas.
 - **El debate por escrito** corrige sin clave de IA en italiano y portugués.
 - Controles nuevos, todos en `npm test`: `test_coherencia.js`, `test_apoyo.js`,
-  `test_norma43.py`, `test_tablas.js`, `test_pista.js`, `test_toque.js` y
-  `test_quees.js`. Lo revisado a mano y dado por bueno está, con su porqué, en
+  `test_norma43.py`, `test_tablas.js`, `test_pista.js`, `test_toque.js`,
+  `test_quees.js` y `test_porque_propio.js` (cada «falso» de una lectura cita el
+  texto, y cada oración de «Entender la gramática» y cada chequeo tienen su porqué). Lo revisado a mano y dado por bueno está, con su porqué, en
   `tools/lib/coherencia_vistos/` y `tools/lib/evidentes/`.
 - `npm run test:rapido` (`tools/lib/correr.js`) corre todo en paralelo;
   `npm run test:rapido -- de` corre lo que nombra al alemán.
