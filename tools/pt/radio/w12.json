@@ -38,7 +38,7 @@
   "fogo": "fuego"
  },
  "questions": [
-  ["¿Qué le pasó a Téo ayer?", ["Se lastimó la espalda en el gimnasio", "Se cayó de la bicicleta", "Se quemó con agua caliente", "Se durmió en la radio"], "Se lastimó la espalda en el gimnasio"],
+  ["¿Qué le pasó a Téo ayer?", ["Se lastimó la espalda", "Se lastimó un diente", "Se quemó con agua caliente", "Se quedó dormido en la radio"], "Se lastimó la espalda"],
   ["¿Qué le dice Nanda que haga hoy?", ["Ir al gimnasio más tarde, después de la radio", "Descansar y no levantar peso", "Ir al médico enseguida", "Tomar un café bien caliente"], "Descansar y no levantar peso"],
   ["¿Para qué sirve la receta de la abuela de Nanda?", ["Para el dolor de espalda", "Para la tos", "Para dormir", "Para el dolor de panza"], "Para la tos"]
  ],

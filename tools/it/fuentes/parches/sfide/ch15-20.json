@@ -4689,7 +4689,7 @@
    {
     "label": "a",
     "type": "cloze",
-    "stem": "Ho dovuto prendere un tassì. – Ma se lo ___ ti ___ a prendere. (sapere; venire)",
+    "stem": "Ho dovuto prendere un taxi. – Ma se lo ___ ti ___ a prendere. (sapere; venire)",
     "answer": "avessi saputo | sarei venuto",
     "alt": [
      "avessi saputo | sarei venuta",
@@ -4871,7 +4871,7 @@
   ]
  },
  "r20-01d": {
-  "consigna": "Completá con el trapassato prossimo en todos los casos menos uno. ¿Cuál es la excepción?",
+  "consigna": "Completá en trapassato prossimo si pasó antes que lo otro; si las dos cosas pasan seguidas, en passato prossimo.",
   "interactive": true,
   "items": [
    {

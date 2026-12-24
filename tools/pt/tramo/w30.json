@@ -89,7 +89,8 @@
       ],
       [
         "A avó voltou à Paraíba logo depois de se casar.",
-        "falso"
+        "falso",
+        "só pisou de novo na Paraíba quarenta anos depois"
       ],
       [
         "O avô da narradora sabia da existência das cartas.",
@@ -97,7 +98,8 @@
       ],
       [
         "Severino ainda está vivo e mora no sertão.",
-        "falso"
+        "falso",
+        "ele tinha morrido nos anos noventa"
       ],
       [
         "A avó criou cinco filhos em São Paulo.",
@@ -105,7 +107,7 @@
       ]
     ],
     "hunt": {
-      "label": "Toque nas formas do auxiliar ter nos tempos compostos (tinha, tivesse, teria…)",
+      "label": "Toque nas formas do auxiliar ter nos tempos compostos",
       "targets": ["tinha", "tivesse", "teria", "terá", "ter"]
     }
   },

@@ -44,8 +44,10 @@ WEEK = {
                 "warn": "*würde* (con diéresis) es Konjunktiv II; *wurde* (sin diéresis) es el Präteritum de *werden*: *Es wurde kalt* = se puso frío. Una rayita cambia todo, y también suena distinto: *ü* vs. *u*.",
                 "tip": "*Ich würde gern…* = «me gustaría…». Es la manera más fácil de hablar de lo que querrías hacer.",
                 "q": [
-                    q("Completá: *Was ___ du an meiner Stelle machen?*", "würdest", ["würdest", "würde", "wurdest"]),
-                    q("«Me gustaría vivir en el campo.»", "Ich würde gern auf dem Land leben.", ["Ich würde gern auf dem Land leben.", "Ich wurde gern auf dem Land leben.", "Ich würde gern auf dem Land lebe."]),
+                    q("Completá: *Was ___ du an meiner Stelle machen?*", "würdest", ["würdest", "würde", "wurdest"],
+                      why="Con *du* va *-st*: *du würdest*. *wurdest*, sin diéresis, es otra cosa: «te volviste»."),
+                    q("«Me gustaría vivir en el campo.»", "Ich würde gern auf dem Land leben.", ["Ich würde gern auf dem Land leben.", "Ich wurde gern auf dem Land leben.", "Ich würde gern auf dem Land lebe."],
+                      why="*würde* lleva diéresis, y el otro verbo va en infinitivo: *leben*. *wurde* es pasado."),
                 ],
             },
             {
@@ -68,8 +70,10 @@ WEEK = {
                 "warn": "*würde haben* y *würde sein* suenan muy pesados: decí *hätte* y *wäre*. «Sería lindo» = *Das wäre schön*.",
                 "tip": "*du wärst, ihr wärt* son las formas de todos los días; *du wärest, ihr wäret* son más formales.",
                 "q": [
-                    q("«Si tuviera tiempo…»", "Wenn ich Zeit hätte…", ["Wenn ich Zeit hätte…", "Wenn ich Zeit hatte…", "Wenn ich Zeit würde haben…"]),
-                    q("Completá: *Das ___ wirklich schön!*", "wäre", ["wäre", "würde", "hätte"]),
+                    q("«Si tuviera tiempo…»", "Wenn ich Zeit hätte…", ["Wenn ich Zeit hätte…", "Wenn ich Zeit hatte…", "Wenn ich Zeit würde haben…"],
+                      why="«Tuviera» es *hätte*, con diéresis. *hatte* es «tenía», de verdad."),
+                    q("Completá: *Das ___ wirklich schön!*", "wäre", ["wäre", "würde", "hätte"],
+                      why="«Sería» es *wäre*, el imaginado de *sein*. *würde* pide otro verbo al final."),
                 ],
             },
             {
@@ -92,8 +96,10 @@ WEEK = {
                 "warn": "*könnte* (podría) y *konnte* (pudo, podía) se distinguen solo por la diéresis. Leé con cuidado: *Ich konnte nicht kommen* es pasado; *Ich könnte morgen kommen*, una posibilidad.",
                 "more": ["Unos pocos verbos muy frecuentes también tienen forma propia: *wissen → wüsste*, *geben → gäbe* (*es gäbe* = habría), *kommen → käme*, *gehen → ginge*. En el habla, salvo *wüsste* y *gäbe*, se prefiere *würde* + infinitivo."],
                 "q": [
-                    q("«Podrías ayudarme.»", "Du könntest mir helfen.", ["Du könntest mir helfen.", "Du konntest mir helfen.", "Du würdest mir können helfen."]),
-                    q("Konjunktiv II de *müssen*:", "müsste", ["müsste", "musste", "möchte"]),
+                    q("«Podrías ayudarme.»", "Du könntest mir helfen.", ["Du könntest mir helfen.", "Du konntest mir helfen.", "Du würdest mir können helfen."],
+                      why="«Podrías» es *könntest*, con diéresis. *konntest* es «pudiste» o «podías»."),
+                    q("Konjunktiv II de *müssen*:", "müsste", ["müsste", "musste", "möchte"],
+                      why="A *musste* le sumás la diéresis: *müsste*, «tendría que». *möchte* es de *mögen*."),
                 ],
             },
             {
@@ -108,8 +114,10 @@ WEEK = {
                 "warn": "Después de la subordinada, la principal arranca con el verbo: *Wenn ich Zeit hätte, **würde** ich…*; nunca *…, ich würde…*. Y no metas *würde* con *sein* o *haben*: *Wenn ich reich wäre*, no *Wenn ich reich sein würde*.",
                 "tip": "Compará: *Wenn ich Zeit **habe**, komme ich* (real: si tengo tiempo, voy) con *Wenn ich Zeit **hätte**, würde ich kommen* (irreal: si tuviera, iría).",
                 "q": [
-                    q("¿Qué orden es correcto?", "Wenn ich Geld hätte, würde ich ein Auto kaufen.", ["Wenn ich Geld hätte, würde ich ein Auto kaufen.", "Wenn ich Geld hätte, ich würde ein Auto kaufen.", "Wenn ich hätte Geld, würde ich ein Auto kaufen."]),
-                    q("Completá: *Wenn ich du ___, würde ich das nicht machen.*", "wäre", ["wäre", "würde", "war"]),
+                    q("¿Qué orden es correcto?", "Wenn ich Geld hätte, würde ich ein Auto kaufen.", ["Wenn ich Geld hätte, würde ich ein Auto kaufen.", "Wenn ich Geld hätte, ich würde ein Auto kaufen.", "Wenn ich hätte Geld, würde ich ein Auto kaufen."],
+                      why="Dos cosas: *hätte* cierra la parte con *wenn*, y después de la coma viene el verbo, *würde*, no el sujeto."),
+                    q("Completá: *Wenn ich du ___, würde ich das nicht machen.*", "wäre", ["wäre", "würde", "war"],
+                      why="«Yo que vos» es «si yo fuera vos»: *wäre*. *war* es «era», de verdad."),
                 ],
             },
             {
@@ -124,8 +132,10 @@ WEEK = {
                 "warn": "«Ojalá» con algo **posible** (*ojalá llueva mañana*) no va en Konjunktiv II: se dice *Hoffentlich regnet es morgen*. El Konjunktiv II es para lo que **no es** así.",
                 "tip": "Después de *Ich wünschte,* la segunda oración tiene orden normal, sin *dass*: *Ich wünschte, ich **wäre** am Meer.*",
                 "q": [
-                    q("«¡Ojalá tuviera un auto!»", "Wenn ich doch ein Auto hätte!", ["Wenn ich doch ein Auto hätte!", "Wenn ich doch ein Auto habe!", "Hoffentlich hätte ich ein Auto!"]),
-                    q("«Ojalá mañana haya sol.» (es posible)", "Hoffentlich scheint morgen die Sonne.", ["Hoffentlich scheint morgen die Sonne.", "Hoffentlich schiene morgen die Sonne.", "Ich wünschte, morgen scheint die Sonne."]),
+                    q("«¡Ojalá tuviera un auto!»", "Wenn ich doch ein Auto hätte!", ["Wenn ich doch ein Auto hätte!", "Wenn ich doch ein Auto habe!", "Hoffentlich hätte ich ein Auto!"],
+                      why="Es un deseo que no se cumple: *hätte*. *Hoffentlich* va con lo que todavía puede pasar."),
+                    q("«Ojalá mañana haya sol.» (es posible)", "Hoffentlich scheint morgen die Sonne.", ["Hoffentlich scheint morgen die Sonne.", "Hoffentlich schiene morgen die Sonne.", "Ich wünschte, morgen scheint die Sonne."],
+                      why="Es posible, así que *Hoffentlich* y presente. *Ich wünschte* es para lo que no va a pasar."),
                 ],
             },
             {
@@ -139,8 +149,10 @@ WEEK = {
                 "warn": "«Cuando llegue, te aviso» no es *falls* (llegar es seguro): es *Wenn ich ankomme, …*. Y no traduzcas el subjuntivo castellano con *würde*: *falls es regnet*, no «falls es regnen würde». La única forma con Konjunktiv que vas a ver mucho es *sollte*: *Falls Sie Fragen haben sollten, …* El «si» de las preguntas («no sé si viene») tampoco es *falls*: es *ob* (semana 26).",
                 "tip": "*wenn* casi siempre sirve en lugar de *falls*; *falls* subraya que puede que no pase. En textos formales vas a ver *sofern* (siempre que): *Sofern nichts dagegen spricht, beginnen wir um neun.*",
                 "q": [
-                    q("«Por si tenés preguntas, escribime.»", "Falls du Fragen hast, schreib mir.", ["Falls du Fragen hast, schreib mir.", "Falls du Fragen hättest, schreib mir.", "Falls hast du Fragen, schreib mir."]),
-                    q("¿Cuál NO se dice con *falls*?", "Cuando llegue a casa, te llamo.", ["Cuando llegue a casa, te llamo.", "Por si no llego, empezá sin mí.", "En caso de que llueva, nos quedamos."]),
+                    q("«Por si tenés preguntas, escribime.»", "Falls du Fragen hast, schreib mir.", ["Falls du Fragen hast, schreib mir.", "Falls du Fragen hättest, schreib mir.", "Falls hast du Fragen, schreib mir."],
+                      why="*falls* es «si llega a pasar», algo posible: presente común, y el verbo al final."),
+                    q("¿Cuál NO se dice con *falls*?", "Cuando llegue a casa, te llamo.", ["Cuando llegue a casa, te llamo.", "Por si no llego, empezá sin mí.", "En caso de que llueva, nos quedamos."],
+                      why="Llegar a casa vas a llegar: es *wenn*. *falls* es para lo que quizá no pase."),
                 ],
             },
             {
@@ -156,8 +168,10 @@ WEEK = {
                 "warn": "*An deiner Stelle* ocupa el casillero 1: el verbo va enseguida. *An deiner Stelle ich würde…* está mal; va *An deiner Stelle **würde ich**…*",
                 "tip": "*Du sollst* (indicativo) transmite una orden o lo que dijo otro (semana 17); *Du solltest* es un consejo amable.",
                 "q": [
-                    q("Consejo: *Du ___ mehr schlafen.*", "solltest", ["solltest", "sollst", "solltet"]),
-                    q("«Yo que vos, lo llamaría.»", "An deiner Stelle würde ich ihn anrufen.", ["An deiner Stelle würde ich ihn anrufen.", "An deiner Stelle ich würde ihn anrufen.", "An deiner Stelle würde ich ihn anrufe."]),
+                    q("Consejo: *Du ___ mehr schlafen.*", "solltest", ["solltest", "sollst", "solltet"],
+                      why="Un consejo es *solltest*, «deberías». *sollst* transmite una orden, y *solltet* es de *ihr*."),
+                    q("«Yo que vos, lo llamaría.»", "An deiner Stelle würde ich ihn anrufen.", ["An deiner Stelle würde ich ihn anrufen.", "An deiner Stelle ich würde ihn anrufen.", "An deiner Stelle würde ich ihn anrufe."],
+                      why="*An deiner Stelle* ocupa el primer lugar: sigue *würde*. Y el final va en infinitivo, *anrufen*."),
                 ],
             },
             {
@@ -178,8 +192,10 @@ WEEK = {
                 "warn": "*Ich will…* en un negocio suena exigente («quiero»). Pedí con *Ich hätte gern…* o *Ich möchte…*",
                 "tip": "Sumá *bitte* y, para más suavidad, *vielleicht* o *kurz*: *Könnten Sie mir vielleicht kurz helfen?*",
                 "q": [
-                    q("¿Cuál es la más cortés?", "Könnten Sie mir bitte helfen?", ["Könnten Sie mir bitte helfen?", "Helfen Sie mir!", "Sie müssen mir helfen."]),
-                    q("En la panadería:", "Ich hätte gern zwei Brötchen.", ["Ich hätte gern zwei Brötchen.", "Ich will zwei Brötchen.", "Ich hatte gern zwei Brötchen."]),
+                    q("¿Cuál es la más cortés?", "Könnten Sie mir bitte helfen?", ["Könnten Sie mir bitte helfen?", "Helfen Sie mir!", "Sie müssen mir helfen."],
+                      why="*Könnten Sie…?* pregunta si podría: deja lugar a un no. Las otras dos ordenan."),
+                    q("En la panadería:", "Ich hätte gern zwei Brötchen.", ["Ich hätte gern zwei Brötchen.", "Ich will zwei Brötchen.", "Ich hatte gern zwei Brötchen."],
+                      why="*Ich hätte gern* es «quisiera». *hatte*, sin diéresis, es pasado, y *Ich will* suena mandón."),
                 ],
             },
             {
@@ -194,8 +210,10 @@ WEEK = {
                 "warn": "*sich leisten* lleva el reflexivo en dativo: *Ich kann **mir** das nicht leisten* (no me lo puedo permitir), *Kannst du **dir** das leisten?*",
                 "more": ["Con verbos regulares, en el *wenn* también se usa *würde* (*wenn du mehr lernen würdest*). En lo escrito se evita repetir *würde* en las dos partes y se prefiere *hätte, wäre, könnte* donde se pueda."],
                 "q": [
-                    q("Completá: *Was ___ du machen, wenn du Millionär wärst?*", "würdest", ["würdest", "wärst", "hättest"]),
-                    q("Completá: *Das kann ich ___ nicht leisten.*", "mir", ["mir", "mich", "mein"]),
+                    q("Completá: *Was ___ du machen, wenn du Millionär wärst?*", "würdest", ["würdest", "wärst", "hättest"],
+                      why="El *machen* del final pide *würdest*: «¿qué harías?». *wärst* y *hättest* van sin infinitivo."),
+                    q("Completá: *Das kann ich ___ nicht leisten.*", "mir", ["mir", "mich", "mein"],
+                      why="*sich leisten* es con dativo: hay otro objeto, *das*. *Das kann ich mir nicht leisten*."),
                 ],
             },
         ],
@@ -244,11 +262,11 @@ WEEK = {
         ch(1, "Elegí la forma correcta.", "Ich wünschte, ich ___ mehr Geld.", "hätte", ["hätte", "habe", "hatte"], "*Ich wünschte* + Konjunktiv II."),
         ch(1, "Elegí la forma correcta.", "Wenn es nicht so weit ___, würden wir dich öfter besuchen.", "wäre", ["wäre", "ist", "würde"], "*wenn* irreal + *wäre*."),
         cz(1, "Escribí el Konjunktiv II de *sein*.", "Wenn ich du ___, würde ich das Angebot annehmen.", "wäre", note="*Wenn ich du wäre* = yo que vos."),
-        cz(1, "Escribí la forma que falta.", "Wenn er mehr Zeit hätte, ___ er mehr Sport machen.", "würde", note="Principal: *würde* + infinitivo al final."),
+        cz(1, "Escribí la forma de werden que falta.", "Wenn er mehr Zeit hätte, ___ er mehr Sport machen.", "würde", note="Principal: *würde* + infinitivo al final."),
         cz(1, "Escribí el Konjunktiv II de *haben*.", "Wenn wir ein Auto ___, könnten wir ans Meer fahren.", "hätten", note="*wir hätten*."),
         cz(1, "Escribí el Konjunktiv II de *können*.", "Wenn ich doch nur fliegen ___!", "könnte", note="Deseo irreal: *könnte*."),
-        tr(1, "Si fuera rico, viajaría.", "Wenn ich reich wäre, würde ich reisen.", ["Wenn ich reich wäre, würde ich reisen.", "Ich würde reisen, wenn ich reich wäre.", "Wenn ich reich wäre würde ich reisen.", "Ich würde reisen wenn ich reich wäre."], "*wäre* en el *wenn*, *würde* + infinitivo en la principal."),
-        tr(1, "Si tuviera tiempo, te visitaría.", "Wenn ich Zeit hätte, würde ich dich besuchen.", ["Wenn ich Zeit hätte, würde ich dich besuchen.", "Ich würde dich besuchen, wenn ich Zeit hätte.", "Wenn ich Zeit hätte würde ich dich besuchen.", "Ich würde dich besuchen wenn ich Zeit hätte."], "*hätte* + *würde … besuchen*."),
+        tr(1, "Si fuera rico, viajaría.", "Wenn ich reich wäre, würde ich reisen.", ["Wenn ich reich wäre, würde ich reisen.", "Ich würde reisen, wenn ich reich wäre.", "Wenn ich reich wäre würde ich reisen.", "Ich würde reisen wenn ich reich wäre.", "Wäre ich reich, würde ich reisen."], "*wäre* en el *wenn*, *würde* + infinitivo en la principal."),
+        tr(1, "Si tuviera tiempo, te visitaría.", "Wenn ich Zeit hätte, würde ich dich besuchen.", ["Wenn ich Zeit hätte, würde ich dich besuchen.", "Ich würde dich besuchen, wenn ich Zeit hätte.", "Wenn ich Zeit hätte würde ich dich besuchen.", "Ich würde dich besuchen wenn ich Zeit hätte.", "Hätte ich Zeit, würde ich dich besuchen."], "*hätte* + *würde … besuchen*."),
         tr(1, "¡Ojalá no hiciera tanto frío!", "Wenn es nur nicht so kalt wäre!", ["Wenn es nur nicht so kalt wäre!", "Wenn es doch nicht so kalt wäre!", "Wenn es doch nur nicht so kalt wäre!", "Ich wünschte, es wäre nicht so kalt!", "Ich wünschte, es wäre nicht so kalt."], "Deseo irreal: *Wenn … nur / doch* + *wäre*."),
         ty(1, "Escribí el Konjunktiv II de *sein*.", "er ___", "wäre", note="*er war* → *er wäre*."),
         # parte 1 — falls
@@ -272,7 +290,7 @@ WEEK = {
         cz(2, "Consejo. Escribí la forma de *sollen*.", "Ihr ___ mehr Wasser trinken.", "solltet", note="*ihr solltet*."),
         cz(2, "Escribí el pronombre.", "Ich kann ___ kein neues Auto leisten.", "mir", note="*sich leisten* con dativo: *mir*."),
         cz(2, "Escribí el modal en Konjunktiv II.", "___ ich kurz Ihr Telefon benutzen?", "Dürfte", ["Dürfte", "Könnte"], "Pedir permiso con mucha cortesía: *Dürfte ich…?*"),
-        tr(2, "Deberías dormir más.", "Du solltest mehr schlafen.", note="Consejo: *du solltest* + infinitivo al final."),
+        tr(2, "Deberías dormir más.", "Du solltest mehr schlafen.", ["Du solltest mehr schlafen.", "Du solltest länger schlafen."], note="Consejo: *du solltest* + infinitivo al final."),
         tr(2, "¿Podría repetirlo, por favor?", "Könnten Sie das bitte wiederholen?", ["Könnten Sie das bitte wiederholen?", "Könnten Sie es bitte wiederholen?", "Könnten Sie das bitte noch einmal sagen?", "Würden Sie das bitte wiederholen?"], "*Könnten Sie…?*, con el infinitivo al final."),
         tr(2, "Yo que vos, no lo compraría.", "An deiner Stelle würde ich das nicht kaufen.", ["An deiner Stelle würde ich das nicht kaufen.", "An deiner Stelle würde ich es nicht kaufen.", "Ich an deiner Stelle würde das nicht kaufen.", "Ich würde das an deiner Stelle nicht kaufen.", "Wenn ich du wäre, würde ich das nicht kaufen.", "Wenn ich du wäre, würde ich es nicht kaufen.", "Wenn ich du wäre würde ich das nicht kaufen.", "Wenn ich du wäre würde ich es nicht kaufen."], "*An deiner Stelle* + verbo enseguida."),
         li(2, "hätte", ["hätte", "hatte", "Hütte"], "*hätte* (tendría), con *ä* abierta; *hatte* (tenía), con *a*."),

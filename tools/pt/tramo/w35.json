@@ -41,10 +41,10 @@
     ],
     "vf": [
       ["Neide trabalha como despachante há cerca de três décadas.", "verdadeiro"],
-      ["Rodrigo conseguiu registrar o terreno sozinho depois de três manhãs na fila.", "falso"],
+      ["Rodrigo conseguiu registrar o terreno sozinho depois de três manhãs na fila.", "falso", "recorreu a um despachante depois de perder três manhãs"],
       ["A associação presidida por Carlos Menezes tem sede em São Paulo.", "não se diz"],
       ["Juliana cobra menos que os despachantes tradicionais.", "não se diz"],
-      ["Neide pretende se aposentar nos próximos meses.", "falso"]
+      ["Neide pretende se aposentar nos próximos meses.", "falso", "Neide não pensa em se aposentar tão cedo"]
     ],
     "hunt": {
       "label": "Toque nos verbos cuja regência exige atenção (assistir a, obedecer a, visar a, namorar alguém, confiar em…)",
@@ -94,7 +94,7 @@
       ["Por que Patrícia ligou para o programa?", ["Foi demitida por namorar um colega.", "Um comunicado do RH a deixou insegura.", "O namorado passou a ser chefe dela.", "Quer processar a empresa por assédio."], "Um comunicado do RH a deixou insegura."],
       ["Segundo Helena, que regra a empresa pode criar?", ["Proibir qualquer namoro entre funcionários.", "Exigir detalhes da vida afetiva do casal.", "Separar o casal quando um chefia o outro.", "Demitir um dos dois se o namoro terminar."], "Separar o casal quando um chefia o outro."],
       ["Quando Helena diz que a empresa “extrapola o poder de direção”, ela quer dizer que a empresa:", ["ultrapassa os limites da sua autoridade.", "exerce corretamente o seu direito de mandar.", "delega decisões ao sindicato.", "muda a direção de um departamento."], "ultrapassa os limites da sua autoridade."],
-      ["Qual é a posição de Helena sobre informar o namoro ao RH?", ["É obrigatório e deve ser feito por escrito.", "Calar é um direito dela, mas informar pode evitar mal-entendidos.", "Deve ser evitado, porque pode gerar punição.", "Só é necessário se o namoro for sério."], "Calar é um direito dela, mas informar pode evitar mal-entendidos."],
+      ["Qual é a posição de Helena sobre informar o namoro ao RH?", ["É obrigatório e deve ser feito por escrito.", "Não é obrigatório, mas pode evitar mal-entendidos.", "Deve ser evitado, porque pode gerar punição.", "Só é necessário se o namoro for sério."], "Não é obrigatório, mas pode evitar mal-entendidos."],
       ["O que Helena aconselha Patrícia a fazer desde já?", ["Pedir transferência para outro andar.", "Guardar uma cópia do comunicado.", "Contratar um advogado imediatamente.", "Terminar o namoro para evitar problemas."], "Guardar uma cópia do comunicado."]
     ],
     "vf": [

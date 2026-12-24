@@ -286,10 +286,10 @@
     [
      "¿Qué dice Jonas de su hobby?",
      [
-      "Que cocina muy bien",
+      "Que le sale bien, y cocina para todos",
       "Que le gusta, pero no le sale bien",
-      "Que ya no tiene tiempo",
-      "Que es muy caro"
+      "Que le gusta, pero no tiene tiempo",
+      "Que le sale bien, pero es muy caro"
      ],
      "Que le gusta, pero no le sale bien"
     ],
@@ -1653,12 +1653,12 @@
     [
      "Warum ist die alte Hose so billig?",
      [
-      "Sie ist zu kurz",
-      "Sie ist zu klein",
-      "Herr Huber hat sie schon lange getragen",
-      "Sie ist nicht bequem"
+      "Herr Huber hat sie billig gekauft",
+      "Die Oma von Vroni hat sie getragen",
+      "Herr Huber hat sie lange getragen",
+      "Sie steht Jonas nicht so gut"
      ],
-     "Herr Huber hat sie schon lange getragen"
+     "Herr Huber hat sie lange getragen"
     ],
     [
      "Welchen Hut möchte Jonas kaufen?",
@@ -2272,12 +2272,12 @@
     [
      "Welchen Nachteil sieht Herr Huber?",
      [
-      "Die Autos fahren dann durch eine andere Straße",
-      "Die Kinder sind zu laut",
-      "Der Bus ist nie pünktlich",
-      "Am Abend kommt kein Bus"
+      "In der nächsten Straße ist es dann laut",
+      "Auf seiner Straße spielen dann Kinder",
+      "Rosi stellt dann Tische auf die Straße",
+      "Die Eltern diskutieren dann jeden Tag"
      ],
-     "Die Autos fahren dann durch eine andere Straße"
+     "In der nächsten Straße ist es dann laut"
     ],
     [
      "Was möchte Rosi auf der Straße machen?",
@@ -2700,12 +2700,12 @@
     [
      "Warum ist sie zum Geldautomaten gelaufen?",
      [
-      "Weil die Gebühr zu hoch war",
-      "Weil sie keine Karte hat",
+      "Weil die Gebühr sechzig Euro war",
+      "Weil sie keine Karte mehr hat",
       "Weil sie Geld für den Bus gebraucht hat",
-      "Weil man beim Zoll nicht mit der Karte bezahlen kann"
+      "Weil die Karte beim Zoll nicht geht"
      ],
-     "Weil man beim Zoll nicht mit der Karte bezahlen kann"
+     "Weil die Karte beim Zoll nicht geht"
     ]
    ],
    "info": [
@@ -3295,9 +3295,9 @@
      "Warum möchte Jonas einen Kurs machen?",
      [
       "Weil er seine Nachbarn oft nicht versteht",
-      "Weil Lucía den Kurs auch macht",
-      "Weil er Lehrer werden will",
-      "Weil der Kurs nichts kostet"
+      "Weil Lucía den gleichen Kurs machen wird",
+      "Weil er später Lehrer werden möchte",
+      "Weil Herr Huber den Kurs bezahlen wird"
      ],
      "Weil er seine Nachbarn oft nicht versteht"
     ],
@@ -3498,12 +3498,12 @@
     [
      "Was hat Carl von Linde gebaut?",
      [
-      "Einen Dosenöffner",
-      "Eine Maschine, mit der man Bier kühlen konnte",
+      "Eine Maschine, die Papier schneidet",
+      "Eine Maschine, die Bier kühlt",
       "Eine Brauerei in Buttenheim",
-      "Eine Schere für Papier"
+      "Ein Museum für alte Jeans"
      ],
-     "Eine Maschine, mit der man Bier kühlen konnte"
+     "Eine Maschine, die Bier kühlt"
     ],
     [
      "Woher hatte man früher das Eis für das Bier?",

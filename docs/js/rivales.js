@@ -32,7 +32,7 @@
 (function (root) {
   "use strict";
   var LG = root.LANG || {}, RV = (LG.rules || {}).rivals || {}, DR = (LG.rules || {}).distract || {}, CR = (LG.rules || {}).conj || {};
-  var LEX = null, VERB = null, STEMS = null, SEEN = null, NOUNS = {}, KNOWN = {}, FIRST = {};
+  var MIN = {}, LEX = null, VERB = null, STEMS = null, SEEN = null, NOUNS = {}, KNOWN = {}, FIRST = {};
   var W = /[a-zà-öø-ÿ\u0370-\u03ff\u1f00-\u1fff]+'?/gi;
 
   function low(s) { return String(s == null ? "" : s).replace(/’/g, "'").toLowerCase(); }
@@ -60,9 +60,17 @@
     SEEN = course; LEX = {}; KNOWN = {};
     (course.weeks || []).forEach(function (w) { KNOWN[w.week] = w.known; });
     STEMS = null; VERB = null;
-    var add = function (s) { (low(s).match(W) || []).forEach(function (w) { LEX[w] = (LEX[w] || 0) + 1; }); };   // («vent'» is not the word «vent»)
+    MIN = {};
+    var add = function (s) {
+      (low(s).match(W) || []).forEach(function (w) { LEX[w] = (LEX[w] || 0) + 1; });
+      (String(s == null ? "" : s).match(W) || []).forEach(function (w) { if (w.charAt(0) === w.charAt(0).toLowerCase()) MIN[low(w)] = 1; });
+    };   // («vent'» is not the word «vent»)
     var bare = function (s) { return String(s || "").replace(/\*\*[^*]+\*\*/g, " ").replace(/\*/g, ""); };
-    (course.items || []).forEach(function (it) { add(it.answer); (it.accept || []).forEach(add); });
+    // (an answer in Spanish teaches no word of the language: «boca», «mucho»)
+    (course.items || []).forEach(function (it) {
+      if (it.dir === "it-es" || /[¿¡ñ]/.test(String(it.answer)) || /significa|quiere decir|significado|en (castellano|español)|¿qué (es|dice)/i.test(String(it.prompt || "") + String(it.stem || ""))) return;
+      add(it.answer); (it.accept || []).forEach(add);
+    });
     (course.weeks || []).forEach(function (w) {
       (w.vocab || []).forEach(function (v) { add(v[0]); add(v[2]); });
       ((w.lesson || {}).blocks || []).forEach(function (b) { (b.ex || []).forEach(function (p) { add(bare(p[0])); }); });
@@ -202,6 +210,9 @@
     var push = function (f) {
       f = low(f).trim();
       if (/'$/.test(f) && !/'$/.test(l)) return;             // «l'» only against another elision
+      if (!RV.capitals && LEX && LEX[f] && !MIN[f] && !(VERB && VERB[f]) && !up) return;      // the Persians against «last year» (πέρσι / Πέρσες)
+      // «δωμάτιό» is only written before μου, σου…
+      if ((f.normalize("NFD").match(/\u0301/g) || []).length > 1 && (l.normalize("NFD").match(/\u0301/g) || []).length < 2) return;
       if (bothGenders(l, f, o.sentence)) return;
       if (!f || no[key(f)] || same.some(function (g) { return g.indexOf(f) >= 0; })) return;
       no[key(f)] = 1;
@@ -276,7 +287,10 @@
   function infinitive(w) {
     var D = root.Diagnosi, l = low(w);
     if (((root.VERBOS_DATA || {}).verbos || []).some(function (x) { return x.v === l; }) && !(LG.code === "el")) return true;
-    return !!(RV.infinitive && RV.infinitive.test(l) && D && D.verbForms);
+    if (!(RV.infinitive && RV.infinitive.test(l) && D && D.verbForms)) return false;
+    // «for», «puder», «vier» end like one, and are forms of ir, poder, vir
+    var vf = []; try { vf = D.verbForms(l) || []; } catch (e) { vf = []; }
+    return !vf.length || vf.some(function (x) { return low(x.lemma) === l; });
   }
   function isVerb(w) {
     var D = root.Diagnosi;
@@ -311,16 +325,21 @@
   /* The forms the prompt itself sets against each other («Elegí *hatte* o
      *war*», «con με o con χωρίς», «con a, di o da»): those are the options.
      When it names the verbs (haben o sein), the same person of each. */
+  var SOLO_ES = /^(el|la|los|las|un|una|unos|unas|de|del|al|lo|que|su)$/;
   function namedIn(it) {
     var ans = String(it.answer || "").trim(), l = low(ans), out = null;
     if (/\p{L}\/\p{L}/u.test((it.prompt || "") + ans)) return null;            // «alcuni/alcune»: two in one
     var T = "[«*“\"]*([\\p{L}'’]+(?: [\\p{L}'’]+)?)[»*”\"]*(?: \\([^)]*\\))?";
-    var re = new RegExp(T + "((?:, (?:con )?" + T + ")*),? (?:o|u|ou|oppure)(?: con| de| en)? " + T, "gu"), m;
+    // a prompt in Portuguese: there «o» is the article («com o artigo»)
+    var OR = /(^|\s)(com|você|não|uma|do|da|frase com)\s/i.test(it.prompt || "") ? "(?:ou)" : "(?:o|u|ou|oppure)";
+    var re = new RegExp(T + "((?:, (?:con )?" + T + ")*),? " + OR + "(?: con| de| en)? " + T, "gu"), m;
     while ((m = re.exec(String(it.prompt || "")))) {
       var ws = [m[1]].concat(m[2] ? m[2].split(/, /).slice(1) : [], m[4]).map(function (x) {
         return String(x).replace(/\([^)]*\)/g, "").replace(/[«»*“”"]/g, "").replace(/^con /, "").trim(); });
       // bare words: the last of the first piece, the first of the last («Completá con a o di según…»)
       var tryOn = function (list) {
+        // «*nicht* o la forma de *kein*»: that «la» is the Spanish of the prompt
+        if (RV.capitals && list.some(function (x) { return SOLO_ES.test(x) && low(x) !== l; })) return;
         if (out || list.length < 2 || !list.every(function (x) { return x && allReal(x); })) return;
         if (list.some(function (x) { return low(x) === l; })) { out = list; return; }
         // the verbs, or the same two in another person
@@ -346,6 +365,28 @@
     if (((root.VERBOS_DATA || {}).verbos || []).some(function (x) { return x.v === w; })) return true;
     try { return !!(C && C.conjugate && C.conjugate(w, "presente")[0]); } catch (e) { return false; }
   }
+  // Do these forms belong to several tenses (scrisse / scrive)?
+  function cruza(forms) {
+    var D = root.Diagnosi, all = null;
+    if (!(D && D.verbForms)) return false;
+    return forms.every(function (f) { var t = []; try { t = (D.verbForms(low(f)) || []).map(function (x) { return x.tense; }); } catch (e) { t = []; } all = all ? all.filter(function (x) { return t.indexOf(x) >= 0; }) : t; return t.length; }) && !all.length;
+  }
+  // Is this a form of the verb the label names («pagare (pagar)» → paghino)?
+  function esDe(form, label) {
+    var D = root.Diagnosi, l = low(form), ws = low(label).match(W) || [];
+    if (VERB && VERB[l] && VERB[l].some(function (x) { return ws.indexOf(low(x.v.v)) >= 0; })) return true;
+    try { return !!(D && D.verbForms) && (D.verbForms(l) || []).some(function (x) { return ws.indexOf(low(x.lemma)) >= 0; }); } catch (e) { return false; }
+  }
+  /* The tense all these forms share (a table of one tense), with its name and
+     whether a form is of it: { label, has(form) }, or null if they are of
+     several or are not verbs. */
+  function tenseOf(forms) {
+    var D = root.Diagnosi, C = root.Conjugator || root.Conj, all = null;
+    if (!(D && D.verbForms && C && C.TENSE_LABELS)) return null;
+    var of1 = function (f) { try { return (D.verbForms(low(f)) || []).map(function (x) { return x.tense; }); } catch (e) { return []; } };
+    var ok = forms.length > 1 && forms.every(function (f) { var t = of1(f); all = all ? all.filter(function (x) { return t.indexOf(x) >= 0; }) : t.filter(function (x, i) { return t.indexOf(x) === i; }); return all.length; });
+    return ok && all.length === 1 ? { label: C.TENSE_LABELS[all[0]] || all[0], has: function (f) { return of1(f).indexOf(all[0]) >= 0; } } : null;
+  }
   function namesTense(t) { return !!(t && RV.tenseWords && RV.tenseWords.test(t)); }
 
   /* ------------------------------------------------------- los ejercicios */
@@ -355,6 +396,7 @@
 
   // A written item, to choose: its answer among real forms, or null.
   function choice(it, o) {
+    if (it.type === "dictation") return null;                 // a dictation among options is not listened to
     o = o || {};
     var ans = String(it.answer || "").trim(), own = (RV.own || {})[it.id];
     if (own === null) return null;                // better written than chosen
@@ -403,6 +445,34 @@
     if (opts.length < 2) return null;
     return asChoice(it, opts.slice(0, 3).concat([ans]), o);
   }
+  /* A translation, to choose: the sentence with one gap, where its rule is
+     (the word the note marks; if it marks none, the verb or a short word), and
+     the forms that compete there.  Four whole sentences that differ in a word
+     are read four times, and the odd one is thrown out at a glance. */
+  function hueco(it, o) {
+    o = o || {};
+    var ans = String(it.answer || "").trim(), toks = ans.split(/\s+/), acc = (it.accept || []).concat([ans]);
+    if (toks.length < 3 || /[|\/]/.test(ans) || spanish(it) || (RV.own || {})[it.id] === null) return null;
+    var base = { week: o.week, known: o.known, rnd: o.rnd, text: text(it), not: [], sentence: ans, source: fromSpanish(it) };
+    var plano = function (s) { return fold(s).replace(/[^\p{L}\s']/gu, "").replace(/\s+/g, " ").trim(); }, ok = {}, nota = {};
+    acc.forEach(function (a) { ok[plano(a)] = 1; });
+    (String(it.note || "").replace(/\*\*/g, "").match(/\*[^*]+\*/g) || []).forEach(function (m) { (low(m).match(W) || []).forEach(function (w) { nota[w] = 1; }); });
+    // what the note speaks of, in that form or in the one of the dictionary (*sein*: sind)
+    var DV = root.Devolucion, dice = function (w) { w = low(w); if (nota[w] || w.length > 3 && DV && DV.hasWord(it.note, w)) return true; var v = DV && DV.verbo ? DV.verbo(w) : null; return !!(v && v.some(function (x) { return nota[low(x.v)]; })); };
+    var l = keysOf(toks, base).sort(function (a, b) { return (dice(b.w) ? 10 : 0) + b.s - (dice(a.w) ? 10 : 0) - a.s; });
+    for (var j = 0; j < l.length; j++) {
+      var k = l[j], m = /^([«"(¿¡]*)(.*?)([.,;:!?»")…]*)$/.exec(toks[k.i]), con = function (x) { var c = toks.slice(); c[k.i] = m[1] + x + m[3]; return c.join(" "); };
+      var r = k.r.filter(function (x) { var s = con(x); return !ok[plano(s)] && !/(^|\s)(\S+)\s\2(\s|$)/.test(low(s)); });
+      if (r.length < 2) continue;
+      var c = asChoice(it, r.slice(0, 3).concat([k.w]), o);
+      c.tema = dice(k.w);
+      // the word that can be asked is not the one of the lesson («Wir sind ___ Hause geblieben», in the week of sein): the whole sentence, with pieces
+      if (!c.tema && build(it, o)) return null;
+      c.prompt = "Completá: «" + String(it.stem || "").replace(/^[¡¿]?«|»[.!?]?$/g, "") + "»"; c.stem = con("___"); c.answer = k.w; c.accept = [k.w]; c.frase0 = ans;
+      return c;
+    }
+    return null;
+  }
   function asChoice(it, options, o) {
     var c = copyOf(it);
     c.type = "choice"; c.orig = it.type; c.recog = true;
@@ -424,6 +494,13 @@
       // after an article there is a noun, not a verb («il sei», «un bacio»)
       var before = i > 0 ? low(toks[i - 1]) : "", art = RV.nounAfter && RV.nounAfter.test(before) || [DR.artSg, DR.artPl].some(function (a) { return a && a.indexOf(before) >= 0; });
       var r = art && !NOUNS[low(w)] && isVerb(w) || infinitive(w) ? [] : of(w, Object.assign({}, base, { n: 3, named: false }));
+      // a pronoun without a verb beside it is no rival («Lhe advogado contestou»), nor «mim / ti» without its preposition
+      var next = low(String(toks[i + 1] || "").replace(/[.,;:!?…»]+$/, "")), conVerbo = isVerb(next) || infinitive(next);
+      if (!RV.capitals) r = r.filter(function (x) {
+        x = low(x);
+        return !(/^(lhe|lhes|me|te|se|nos|mi|ti|ci|vi|ne|gli|li)$/.test(x) && !conVerbo) && !(/^(mim|ti|si)$/.test(x) && !/^(a|para|de|por|com|em|sem|di|da|per|con|su|tra|fra)$/.test(before)) &&
+          !(/^(três|dois|tre|due)$/.test(x) && low(w).length > 3);
+      });
       if (!r.length) return;
       var v = VERB && VERB[low(w)] || (root.Diagnosi && root.Diagnosi.verbForms && (root.Diagnosi.verbForms(low(w)) || []).length);
       out.push({ i: i, w: w, r: r, s: (v ? 3 : low(w).length <= 5 ? 2 : 1) + (base.rnd || Math.random)() });
@@ -477,7 +554,7 @@
     return bad.some(function (x) { return (RV.marks ? low(x) !== low(answer) : fold(x) !== fold(answer)) && (low(x).match(W) || []).every(function (w) { return a[w] || real(w); }); });
   }
 
-  var api = { learn: learn, real: real, allReal: allReal, of: of, named: namedIn, choice: choice, build: build, gap: gap, fair: fair, fold: fold };
+  var api = { learn: learn, leido: function () { return !!LEX; }, real: real, allReal: allReal, of: of, named: namedIn, choice: choice, hueco: hueco, build: build, gap: gap, fair: fair, fold: fold, tenseOf: tenseOf, cruza: cruza, esDe: esDe };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Rivales = api;
 })(typeof window !== "undefined" ? window : globalThis);

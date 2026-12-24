@@ -54,8 +54,10 @@ WEEK = {
                 "warn": "El modal concuerda con el **sujeto de la pasiva**: *Die Fenster **müssen** geputzt werden* (plural), *Der Drucker **muss** repariert werden* (singular). Y *werden* queda en infinitivo, al final.",
                 "tip": "«Hay que arreglarlo», «se tiene que arreglar», «tiene que ser arreglado»: en alemán, todo eso es *muss repariert werden*.",
                 "q": [
-                    q("Completá: *Die Heizung muss repariert ___.*", "werden", ["werden", "wird", "worden"]),
-                    q("Completá: *Die Fenster ___ geputzt werden.*", "müssen", ["müssen", "muss", "musst"]),
+                    q("Completá: *Die Heizung muss repariert ___.*", "werden", ["werden", "wird", "worden"],
+                      why="Con un modal, el que cierra queda en infinitivo: *repariert werden*, ser reparada."),
+                    q("Completá: *Die Fenster ___ geputzt werden.*", "müssen", ["müssen", "muss", "musst"],
+                      why="El modal concuerda con *die Fenster*, que son varias: *müssen*. *geputzt werden* no cambia."),
                 ],
             },
             {
@@ -69,8 +71,10 @@ WEEK = {
                 ],
                 "warn": "En la subordinada el final es participio + *werden* + modal: *…, dass das Gerät repariert werden kann*, no *…, dass das Gerät kann repariert werden*.",
                 "q": [
-                    q("Completá: *Ich weiß nicht, ob das heute noch ___.*", "erledigt werden kann", ["erledigt werden kann", "kann erledigt werden", "werden erledigt kann"]),
-                    q("Completá: *Gestern ___ das Büro früher geschlossen werden.*", "musste", ["musste", "muss", "müssen"]),
+                    q("Completá: *Ich weiß nicht, ob das heute noch ___.*", "erledigt werden kann", ["erledigt werden kann", "kann erledigt werden", "werden erledigt kann"],
+                      why="Con *ob* cierra el modal, y delante quedan el participio y *werden*: *erledigt werden kann*."),
+                    q("Completá: *Gestern ___ das Büro früher geschlossen werden.*", "musste", ["musste", "muss", "müssen"],
+                      why="*Gestern* pide pasado, y *das Büro* es uno solo: *musste*."),
                 ],
             },
             {
@@ -89,9 +93,12 @@ WEEK = {
                     "Con ***nur zu*** es «solo tenés que»: *Du brauchst nur anzurufen* = solo tenés que llamar. Hablando, mucha gente se come el *zu* (*Du brauchst nicht kommen*), pero por escrito va siempre.",
                 ],
                 "q": [
-                    q("«No hace falta que me esperes»:", "Du brauchst nicht auf mich zu warten.", ["Du brauchst nicht auf mich zu warten.", "Du darfst nicht auf mich warten.", "Du brauchst nicht auf mich warten zu."]),
-                    q("¿Qué significa *Hier darf nicht geraucht werden*?", "Está prohibido fumar acá.", ["Está prohibido fumar acá.", "No hace falta fumar acá.", "Acá se fumó."]),
-                    q("«No hace falta firmarlo hoy.»", "Das muss nicht heute unterschrieben werden.", ["Das muss nicht heute unterschrieben werden.", "Das darf nicht heute unterschrieben werden.", "Das muss nicht heute unterschrieben worden."]),
+                    q("«No hace falta que me esperes»:", "Du brauchst nicht auf mich zu warten.", ["Du brauchst nicht auf mich zu warten.", "Du darfst nicht auf mich warten.", "Du brauchst nicht auf mich warten zu."],
+                      why="*brauchen nicht* lleva *zu* delante del verbo: *zu warten*. *darfst nicht* sería una prohibición."),
+                    q("¿Qué significa *Hier darf nicht geraucht werden*?", "Está prohibido fumar acá.", ["Está prohibido fumar acá.", "No hace falta fumar acá.", "Acá se fumó."],
+                      why="*darf nicht* prohíbe. «No hace falta» sería *muss nicht*."),
+                    q("«No hace falta firmarlo hoy.»", "Das muss nicht heute unterschrieben werden.", ["Das muss nicht heute unterschrieben werden.", "Das darf nicht heute unterschrieben werden.", "Das muss nicht heute unterschrieben worden."],
+                      why="«No hace falta» es *muss nicht*; *darf nicht* prohíbe. Y con un modal va *werden*, no *worden*."),
                 ],
             },
             {
@@ -111,8 +118,10 @@ WEEK = {
                 "warn": "El auxiliar es siempre ***sein***, nunca *haben*: *Die Tür **ist** repariert worden*, no *hat repariert worden*. Es porque *werden* hace su Perfekt con *sein*.",
                 "tip": "Hablando se usa más el Perfekt (*ist … worden*); por escrito, el Präteritum (*wurde*). Dicen lo mismo.",
                 "q": [
-                    q("Completá: *Die Fenster ___ geputzt worden.*", "sind", ["sind", "haben", "werden"]),
-                    q("Completá: *Der Brief ist schon geschickt ___.*", "worden", ["worden", "geworden", "werden"]),
+                    q("Completá: *Die Fenster ___ geputzt worden.*", "sind", ["sind", "haben", "werden"],
+                      why="La pasiva en Perfekt va siempre con *sein*, y *die Fenster* es plural: *sind geputzt worden*."),
+                    q("Completá: *Der Brief ist schon geschickt ___.*", "worden", ["worden", "geworden", "werden"],
+                      why="Alguien la mandó: es pasiva, y su participio va sin *ge-*, *worden*. *geworden* es «se puso»."),
                 ],
             },
             {
@@ -127,8 +136,10 @@ WEEK = {
                 "warn": "Si hay **otro participio** delante, va *worden*: *repariert worden, gebaut worden*. Si no lo hay, *geworden*: *teuer geworden, krank geworden*.",
                 "more": ["En la subordinada, *ist* se va al final: *Ich weiß, dass der Fehler schon korrigiert worden ist.*"],
                 "q": [
-                    q("Completá: *Das Wetter ist schlecht ___.*", "geworden", ["geworden", "worden", "werden"]),
-                    q("Completá: *Die Straße ist gesperrt ___.*", "worden", ["worden", "geworden", "werden"]),
+                    q("Completá: *Das Wetter ist schlecht ___.*", "geworden", ["geworden", "worden", "werden"],
+                      why="El tiempo «se puso» feo: *werden* solo, *geworden*. No hay nadie que lo haya hecho."),
+                    q("Completá: *Die Straße ist gesperrt ___.*", "worden", ["worden", "geworden", "werden"],
+                      why="Alguien cortó la calle: pasiva, *gesperrt worden*. *geworden* sería «se puso»."),
                 ],
             },
             {
@@ -143,8 +154,10 @@ WEEK = {
                 "warn": "No lo confundas con el Perfekt activo: *Ich bin gefahren* es «fui»; *Die Tür ist geschlossen* es «está cerrada». La pista: en el Zustandspassiv el sujeto **no hace** nada; algo le hicieron y así quedó.",
                 "tip": "Es nuestro par «se cierra / está cerrada»: *wird geschlossen* (la acción) ↔ *ist geschlossen* (el estado).",
                 "q": [
-                    q("«La tienda está cerrada.»", "Das Geschäft ist geschlossen.", ["Das Geschäft ist geschlossen.", "Das Geschäft wird geschlossen.", "Das Geschäft hat geschlossen worden."]),
-                    q("Completá: *Der Tisch ___ schon gedeckt.* (ya está puesta)", "ist", ["ist", "wird", "hat"]),
+                    q("«La tienda está cerrada.»", "Das Geschäft ist geschlossen.", ["Das Geschäft ist geschlossen.", "Das Geschäft wird geschlossen.", "Das Geschäft hat geschlossen worden."],
+                      why="Está así: *ist* + participio. *wird geschlossen* es que la están cerrando."),
+                    q("Completá: *Der Tisch ___ schon gedeckt.* (ya está puesta)", "ist", ["ist", "wird", "hat"],
+                      why="*schon* y «ya está» piden el resultado: *ist gedeckt*. *wird gedeckt* es que la están poniendo ahora."),
                 ],
             },
             {
@@ -161,8 +174,10 @@ WEEK = {
                 ],
                 "warn": "*Die Tür ist geöffnet worden* (alguien la abrió: Perfekt pasivo) ≠ *Die Tür ist geöffnet* (está abierta: estado). Un *worden* cambia todo.",
                 "q": [
-                    q("¿Proceso o estado? *Die Wohnung ist renoviert.*", "estado", ["estado", "proceso", "pasado"]),
-                    q("Completá: *Das Auto ___ gerade repariert.* (lo están arreglando)", "wird", ["wird", "ist", "hat"]),
+                    q("¿Proceso o estado? *Die Wohnung ist renoviert.*", "estado", ["estado", "proceso", "pasado"],
+                      why="*ist* + participio es cómo está: ya renovado. El proceso sería *wird renoviert*."),
+                    q("Completá: *Das Auto ___ gerade repariert.* (lo están arreglando)", "wird", ["wird", "ist", "hat"],
+                      why="*gerade*, «justo ahora», muestra la acción en marcha: *wird repariert*. *ist repariert* es que ya está."),
                 ],
             },
             {
@@ -182,8 +197,10 @@ WEEK = {
                 "warn": "En castellano el pedido va con «se» o con «ustedes» («¿lo pueden arreglar?»); en alemán, la pasiva con *kann* es igual de cortés y no nombra a nadie: *Kann das heute noch repariert werden?*",
                 "tip": "Con Konjunktiv II es todavía más amable: *Könnte das bis Freitag erledigt werden?*",
                 "q": [
-                    q("«¿Se puede terminar para el viernes?»", "Kann das bis Freitag erledigt werden?", ["Kann das bis Freitag erledigt werden?", "Kann das bis Freitag erledigt worden?", "Wird das bis Freitag erledigt können?"]),
-                    q("«La canilla pierde: hay que cambiarla.»", "Der Wasserhahn ist undicht, er muss ausgetauscht werden.", ["Der Wasserhahn ist undicht, er muss ausgetauscht werden.", "Der Wasserhahn wird undicht, er muss ausgetauscht worden.", "Der Wasserhahn ist undicht, er muss austauschen werden."]),
+                    q("«¿Se puede terminar para el viernes?»", "Kann das bis Freitag erledigt werden?", ["Kann das bis Freitag erledigt werden?", "Kann das bis Freitag erledigt worden?", "Wird das bis Freitag erledigt können?"],
+                      why="El modal manda y la pasiva cierra en infinitivo: participio + *werden*. *worden* va solo con *ist* o *sind*."),
+                    q("«La canilla pierde: hay que cambiarla.»", "Der Wasserhahn ist undicht, er muss ausgetauscht werden.", ["Der Wasserhahn ist undicht, er muss ausgetauscht werden.", "Der Wasserhahn wird undicht, er muss ausgetauscht worden.", "Der Wasserhahn ist undicht, er muss austauschen werden."],
+                      why="«Hay que cambiarla» es modal + participio + *werden*: *ausgetauscht werden*. Con *austauschen* no hay pasiva."),
                 ],
             },
         ],
@@ -218,7 +235,7 @@ WEEK = {
         cz(0, "Escribí *müssen* en Präteritum.", "Gestern ___ der Server neu gestartet werden.", "musste", note="Pasado: *musste* + participio + *werden*."),
         cz(0, "Escribí *können* en Präteritum.", "Das Problem ___ leider nicht gelöst werden.", "konnte", note="*konnte … gelöst werden* = no se pudo resolver."),
         cz(0, "Escribí el participio de *erledigen*.", "Das muss bis morgen ___ werden.", "erledigt", note="Sin *ge-* (empieza con *er-*): *erledigt*."),
-        tr(0, "Hay que arreglar la impresora.", "Der Drucker muss repariert werden.", ["Der Drucker muss repariert werden.", "Man muss den Drucker reparieren."], "«hay que» + pasiva: *muss repariert werden*."),
+        tr(0, "Hay que arreglar la impresora.", "Der Drucker muss repariert werden.", ["Der Drucker muss repariert werden.", "Man muss den Drucker reparieren.", "Wir müssen den Drucker reparieren."], "«hay que» + pasiva: *muss repariert werden*."),
         tr(0, "Acá no se puede estacionar. (es una prohibición)", "Hier darf nicht geparkt werden.", ["Hier darf nicht geparkt werden.", "Es darf hier nicht geparkt werden.", "Hier darf man nicht parken.", "Man darf hier nicht parken.", "Hier ist Parken verboten.", "Hier ist das Parken verboten.", "Parken ist hier verboten.", "Das Parken ist hier verboten."], "Prohibición: *darf nicht … werden*."),
         ty(0, "Pasá a pasiva con el modal.", "Man soll den Filter einmal im Jahr wechseln.", "Der Filter soll einmal im Jahr gewechselt werden.", ["Der Filter soll einmal im Jahr gewechselt werden.", "Einmal im Jahr soll der Filter gewechselt werden."], "*den Filter* → *der Filter*; *soll* + *gewechselt werden*."),
         li(0, "Steckdose", ["Steckdose", "Stecknadel", "Spraydose"], "*die Steckdose* = el enchufe de la pared."),
@@ -235,7 +252,7 @@ WEEK = {
         cz(1, "Escribí el participio de *renovieren*.", "Das Bad ist letztes Jahr ___ worden.", "renoviert", note="Verbos en *-ieren*: sin *ge-*: *renoviert*."),
         cz(1, "Escribí *sein* en Präteritum.", "Als wir ankamen, ___ das Fenster schon repariert worden.", "war", note="Plusquamperfekt pasivo: *war … worden*."),
         tr(1, "Ayer arreglaron la calefacción.", "Die Heizung ist gestern repariert worden.", ["Die Heizung ist gestern repariert worden.", "Gestern ist die Heizung repariert worden.", "Die Heizung wurde gestern repariert.", "Gestern wurde die Heizung repariert.", "Man hat die Heizung gestern repariert.", "Gestern hat man die Heizung repariert."], "«arreglaron» sin sujeto concreto = pasiva: *ist repariert worden*."),
-        tr(1, "¿Ya se pagó la factura?", "Ist die Rechnung schon bezahlt worden?", ["Ist die Rechnung schon bezahlt worden?", "Ist die Rechnung bereits bezahlt worden?", "Wurde die Rechnung schon bezahlt?", "Wurde die Rechnung bereits bezahlt?", "Ist die Rechnung schon bezahlt?", "Hat man die Rechnung schon bezahlt?", "Hat man die Rechnung bereits bezahlt?"], "*Ist … bezahlt worden?* (o, como estado, *Ist … bezahlt?*)."),
+        tr(1, "¿Ya se pagó la factura?", "Ist die Rechnung schon bezahlt worden?", ["Ist die Rechnung schon bezahlt worden?", "Ist die Rechnung bereits bezahlt worden?", "Wurde die Rechnung schon bezahlt?", "Wurde die Rechnung bereits bezahlt?", "Ist die Rechnung schon bezahlt?", "Hat man die Rechnung schon bezahlt?", "Hat man die Rechnung bereits bezahlt?", "Ist die Rechnung bereits bezahlt?"], "*Ist … bezahlt worden?* (o, como estado, *Ist … bezahlt?*)."),
         ty(1, "Pasá al Perfekt.", "Die Wohnung wurde verkauft.", "Die Wohnung ist verkauft worden.", note="*wurde* + participio → *ist* + participio + *worden*."),
         li(1, "worden", ["worden", "Norden", "geworden"], "*worden*: el participio de la pasiva, sin *ge-*."),
         # parte 2 — Zustandspassiv
@@ -251,7 +268,7 @@ WEEK = {
         cz(2, "Escribí el participio de *beschädigen*.", "Leider ist die Ware ___.", "beschädigt", note="*be-* no lleva *ge-*: *beschädigt*."),
         tr(2, "La oficina está cerrada.", "Das Büro ist geschlossen.", ["Das Büro ist geschlossen.", "Das Büro ist zu.", "Das Büro hat geschlossen."], "Estado: *ist geschlossen* (coloquial: *ist zu*)."),
         tr(2, "¿Se puede terminar para el viernes?", "Kann das bis Freitag erledigt werden?", ["Kann das bis Freitag erledigt werden?", "Kann es bis Freitag erledigt werden?", "Könnte das bis Freitag erledigt werden?", "Kann man das bis Freitag erledigen?", "Kann das bis Freitag fertig gemacht werden?", "Kann das bis Freitag fertiggemacht werden?", "Kann das bis Freitag fertiggestellt werden?", "Kann das bis Freitag beendet werden?", "Kann man das bis Freitag fertig machen?", "Kann man das bis Freitag fertigmachen?", "Kann man das bis Freitag beenden?"], "Pedido cortés con modal + pasiva."),
-        tr(2, "La canilla pierde.", "Der Wasserhahn ist undicht.", ["Der Wasserhahn ist undicht.", "Der Wasserhahn tropft."], "*undicht* = que pierde; *tropfen* = gotear."),
+        tr(2, "La canilla pierde.", "Der Wasserhahn ist undicht.", ["Der Wasserhahn ist undicht.", "Der Wasserhahn tropft.", "Der Hahn tropft."], "*undicht* = que pierde; *tropfen* = gotear."),
         ty(2, "Describí cómo quedó, con *sein* + participio.", "Man hat die Rechnung bezahlt.", "Die Rechnung ist bezahlt.", note="Resultado: *ist bezahlt* (está pagada)."),
         ty(2, "Escribí en alemán, con artículo.", "«el repuesto»", "das Ersatzteil", note="*der Ersatz* (reemplazo) + *das Teil* (pieza): neutro. " + MAY),
         # parte 0 — brauchen nicht / nur zu (= muss nicht), frente a darf nicht

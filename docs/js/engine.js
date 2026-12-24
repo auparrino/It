@@ -28,6 +28,7 @@
       .toLowerCase()
       .replace(/[’‘`´]/g, "'")
       .replace(/[“”«»]/g, '"')
+      .replace(/[¿¡]/g, "")
       .replace(/([a-zà-ÿ])\s*[-‐‑]\s*([a-zà-ÿ])/g, "$1-$2")
       .replace(/\s+/g, " ")
       .replace(/^[\s.,;:!?]+|[\s.,;:!?]+$/g, "")
@@ -180,6 +181,8 @@
       }
     });
 
+    // one letter is the whole answer («σ o ς»): there the spelling that norm levels is what is asked
+    if (GR.norm && raw.every(function (a) { return normaliseCore(a).length === 1; }) && !raw.some(function (a) { return normaliseCore(a) === normaliseCore(given); })) return VERDICT.WRONG;
     if (expanded.indexOf(g) >= 0) return VERDICT.RIGHT;
 
     // Multi-gap items: the gaps may come separated by commas, | or spaces
@@ -232,6 +235,7 @@
     // Typo tolerance scales with length.  On a single word a one-letter
     // difference is usually the grammatical ending the drill is testing
     // (parla vs parli, fala vs falo), so short answers must match exactly.
+    var lejos = false, regla = false;
     for (var i = 0; i < expanded.length; i++) {
       var want = expanded[i];
       var budget = want.length > 20 ? 2 : want.length > 8 ? 1 : 0;
@@ -239,9 +243,13 @@
       // With grade.typoIsGrammar, a slip that is grammar (an article, an
       // ending: ein for einen, wohnst for wohnt) is not a typo.
       var pt = GR.typoIsGrammar && pairs(g, want);
-      if (pt && pt.some(function (p) { return GR.typoIsGrammar(p[0], p[1]); })) continue;
+      if (pt && pt.some(function (p) { return GR.typoIsGrammar(p[0], p[1]); })) { regla = true; continue; }
+      if (GR.typoIsGrammar && !pt) { lejos = true; continue; }
       return VERDICT.CLOSE;
     }
+    // close to an answer of one word more or fewer: a slip, unless beside the
+    // one of as many words it is a mistake («τον χάρτης, παρακαλώ» is near «τον χάρτη, σε παρακαλώ»)
+    if (lejos && !regla) return VERDICT.CLOSE;
     // a finger slip on a short word too (mattina for matina, vpcê for você); with
     // three letters or fewer (pesce: «sc», «so») a letter is the whole answer
     if (!other && !expanded.some(function (x) { return x.length <= 3; }) && slipOf(g, expanded)) return VERDICT.CLOSE;
@@ -1182,6 +1190,8 @@
     BADGES: BADGES,
     normalise: normalise,
     deaccent: deaccent,
+    vecinas: near,
+    mismaGrafia: function (a, b) { return !!GR.fold && GR.fold(a) === GR.fold(b); },
     editDistance: editDistance,
     grade: grade,
     slipOf: slipOf,

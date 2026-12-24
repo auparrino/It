@@ -45,9 +45,12 @@ WEEK = {
                 "warn": "En castellano todo va con «haber»: «he ido», «he comido». En alemán, «fui a Berlín» no es *Ich habe nach Berlin gefahren*: es *Ich bin nach Berlin gefahren*.",
                 "tip": "Preguntate: ¿el sujeto se movió de A a B o cambió de estado? Entonces *sein*. Si no, *haben*.",
                 "q": [
-                    q("Completá: *Wir ___ nach Berlin gefahren.*", "sind", ["sind", "haben", "hat"]),
-                    q("Completá: *Er ___ nach Hause gegangen.*", "ist", ["ist", "hat", "sind"]),
-                    q("Completá: *Ich ___ einen Kaffee getrunken.*", "habe", ["habe", "bin", "ist"]),
+                    q("Completá: *Wir ___ nach Berlin gefahren.*", "sind", ["sind", "haben", "hat"],
+                      why="*fahren* es ir de un lugar a otro: en el pasado va con *sein*. Con *wir*, *sind*."),
+                    q("Completá: *Er ___ nach Hause gegangen.*", "ist", ["ist", "hat", "sind"],
+                      why="*gehen* es moverse: va con *sein*. Con *er*, *ist gegangen*."),
+                    q("Completá: *Ich ___ einen Kaffee getrunken.*", "habe", ["habe", "bin", "ist"],
+                      why="Tomar un café no es ir a ningún lado, y tiene objeto: va con *haben*, *ich habe getrunken*."),
                 ],
             },
             {
@@ -79,8 +82,10 @@ WEEK = {
                     "En el sur de Alemania, en Austria y en Suiza también se dice *ich bin gestanden, ich bin gesessen*. En el norte: *ich habe gestanden*.",
                 ],
                 "q": [
-                    q("Participio de *fliegen*:", "geflogen", ["geflogen", "gefliegt", "gefliegen"]),
-                    q("Completá: *Der Zug ist pünktlich ___.* (ankommen)", "angekommen", ["angekommen", "geankommen", "ankommt"]),
+                    q("Participio de *fliegen*:", "geflogen", ["geflogen", "geflohen", "geflossen"],
+                      why="*fliegen*, volar: *geflogen*. *geflohen* es de *fliehen*, huir, y *geflossen*, de *fließen*, fluir."),
+                    q("Completá: *Der Zug ist pünktlich ___.* (ankommen)", "angekommen", ["angekommen", "ankommen", "ankommt"],
+                      why="*ankommen* se separa: el *ge-* va en el medio, *an-ge-kommen*. *kommt* sería presente."),
                 ],
             },
             {
@@ -95,8 +100,10 @@ WEEK = {
                 "tip": "*bleiben* (quedarse) es lo contrario del movimiento, pero igual va con *sein*. Memorizalo en bloque: *ich bin geblieben*.",
                 "more": ["*werden* (volverse, llegar a ser) también: *Er ist Lehrer geworden*."],
                 "q": [
-                    q("Completá: *Was ___ passiert?*", "ist", ["ist", "hat", "sind"]),
-                    q("Completá: *Wir sind drei Tage in Rom ___.* (bleiben)", "geblieben", ["geblieben", "gebleibt", "gebliebt"]),
+                    q("Completá: *Was ___ passiert?*", "ist", ["ist", "hat", "sind"],
+                      why="*passieren* va con *sein*, y lo que pasó es uno solo: *Was ist passiert?*"),
+                    q("Completá: *Wir sind drei Tage in Rom ___.* (bleiben)", "geblieben", ["geblieben", "bleiben", "blieben"],
+                      why="*bleiben* pasa de *ei* a *ie* y lleva *ge-*: *geblieben*. Sin *ge-*, *blieben* no es un participio."),
                 ],
             },
             {
@@ -119,8 +126,10 @@ WEEK = {
                 "warn": "*war* vale por «era», «fue», «estaba», «estuvo» y «estuve»: el alemán no separa imperfecto e indefinido. *Das Hotel war schön* = el hotel era lindo / estuvo lindo.",
                 "tip": "*Ich bin in Rom gewesen* es correcto, pero suena pesado. En la charla: *Ich war in Rom*.",
                 "q": [
-                    q("Completá: *Wo ___ du?*", "warst", ["warst", "war", "wart"]),
-                    q("Completá: *Wir ___ in Italien.*", "waren", ["waren", "war", "wart"]),
+                    q("Completá: *Wo ___ du?*", "warst", ["warst", "war", "wart"],
+                      why="Con *du* va *-st*: *du warst*. *war* es de *ich* y *er*, y *wart*, de *ihr*."),
+                    q("Completá: *Wir ___ in Italien.*", "waren", ["waren", "war", "wart"],
+                      why="Con *wir* va *-en*: *wir waren*. *war* es de *ich* y *er*, y *wart*, de *ihr*."),
                 ],
             },
             {
@@ -143,8 +152,10 @@ WEEK = {
                 "warn": "*hatte* va con doble t y no es *hat* (presente): *Er hat Zeit* (tiene) / *Er hatte Zeit* (tenía, tuvo).",
                 "more": ["Con *war*, *hatte* y el Perfekt de los demás verbos ya contás casi todo: *Ich war in Rom. Ich hatte viel Zeit und bin viel gelaufen.*"],
                 "q": [
-                    q("Completá: *Er ___ keine Zeit.* (pasado)", "hatte", ["hatte", "hattet", "hat"]),
-                    q("Completá: *Ihr ___ Glück.* (pasado)", "hattet", ["hattet", "hattest", "hatten"]),
+                    q("Completá: *Er ___ keine Zeit.* (pasado)", "hatte", ["hatte", "hattet", "hat"],
+                      why="El pasado es *hatte*, igual con *ich* y con *er*. *hat* es «tiene», ahora, y *hattet* es de *ihr*."),
+                    q("Completá: *Ihr ___ Glück.* (pasado)", "hattet", ["hattet", "hattest", "hatten"],
+                      why="Con *ihr* va *-t*: *ihr hattet*. *hattest* es de *du*, y *hatten*, de *wir*."),
                 ],
             },
             {
@@ -167,8 +178,10 @@ WEEK = {
                 "warn": "*nach* va con ciudades y con países **sin artículo** (casi todos). Los países con artículo, como *die Schweiz* o *die USA*, van con *in die*: *Ich fliege in die USA*.",
                 "tip": "*nach Hause* = a casa (te movés); *zu Hause* = en casa (estás).",
                 "q": [
-                    q("Completá: *Wir sind ___ Italien geflogen.*", "nach", ["nach", "in", "zu"]),
-                    q("¿Cómo decís «Me quedé en casa»?", "Ich bin zu Hause geblieben.", ["Ich bin zu Hause geblieben.", "Ich bin nach Hause geblieben.", "Ich habe zu Hause geblieben."]),
+                    q("Completá: *Wir sind ___ Italien geflogen.*", "nach", ["nach", "in", "zu"],
+                      why="Ir a un país sin artículo es con *nach*. *in Italien* es estar ahí, y *zu* va con personas y lugares de la ciudad."),
+                    q("¿Cómo decís «Me quedé en casa»?", "Ich bin zu Hause geblieben.", ["Ich bin zu Hause geblieben.", "Ich bin nach Hause geblieben.", "Ich habe zu Hause geblieben."],
+                      why="Quedarse es estar, no ir: *zu Hause*. Y *bleiben* va con *sein*: *ich bin geblieben*."),
                 ],
             },
             {
@@ -192,8 +205,10 @@ WEEK = {
                 "warn": "«hace dos semanas» es *vor zwei Wochen*: *vor* va **adelante**. Nada de «macht zwei Wochen». Con días: *vor drei Tagen* (esa *-n* es del dativo, semana 13: por ahora, fórmula).",
                 "tip": "*letzt-* cambia con el género: *letzte Woche* (die), *letzten Monat* (der), *letztes Jahr* (das). Aprendelas como bloques.",
                 "q": [
-                    q("¿Qué oración es correcta?", "Letztes Jahr sind wir nach Peru geflogen.", ["Letztes Jahr sind wir nach Peru geflogen.", "Letztes Jahr wir sind nach Peru geflogen.", "Letztes Jahr sind wir geflogen nach Peru."]),
-                    q("¿Cómo decís «hace tres días»?", "vor drei Tagen", ["vor drei Tagen", "drei Tage vor", "macht drei Tage"]),
+                    q("¿Qué oración es correcta?", "Letztes Jahr sind wir nach Peru geflogen.", ["Letztes Jahr sind wir nach Peru geflogen.", "Letztes Jahr wir sind nach Peru geflogen.", "Letztes Jahr sind wir geflogen nach Peru."],
+                      why="*Letztes Jahr* va primero, el verbo sigue segundo, y el participio cierra la oración."),
+                    q("¿Cómo decís «hace tres días»?", "vor drei Tagen", ["vor drei Tagen", "drei Tage vor", "macht drei Tage"],
+                      why="«Hace», para algo que ya pasó, es *vor* y va adelante: *vor drei Tagen*."),
                 ],
             },
             {
@@ -210,8 +225,10 @@ WEEK = {
                 "warn": "*der Urlaub* es singular: «las vacaciones» = *der Urlaub*. Por eso *Wie war der Urlaub?*, con *war*.",
                 "tip": "*Wie war's?* (contracción de *war es*) es el «¿qué tal estuvo?» de todos los días.",
                 "q": [
-                    q("Completá: *Wie ___ die Reise?*", "war", ["war", "hatte", "warst"]),
-                    q("Completá: *Wie lange ___ ihr geblieben?*", "seid", ["seid", "habt", "sind"]),
+                    q("Completá: *Wie ___ die Reise?*", "war", ["war", "hatte", "warst"],
+                      why="El viaje es el sujeto y *war* es de *er/sie/es*: *Wie war die Reise?* *warst* es de *du*."),
+                    q("Completá: *Wie lange ___ ihr geblieben?*", "seid", ["seid", "habt", "sind"],
+                      why="*bleiben* va con *sein*, y con *ihr* es *seid*. *sind* es de *wir* o *sie*."),
                 ],
             },
             {
@@ -230,8 +247,10 @@ WEEK = {
                 "warn": "«Ich fahre nach Berlin morgen» se entiende, pero suena a traducción. Lo natural: *Ich fahre morgen nach Berlin*. Y si el tiempo va adelante, el lugar sigue al final: *Morgen fahre ich nach Berlin*.",
                 "tip": "Regla corta: **cuándo → dónde** (y el participio cierra). Más adelante vas a sumar el «por qué» y el «cómo».",
                 "q": [
-                    q("¿Cuál suena natural?", "Ich fliege im Juli nach Spanien.", ["Ich fliege im Juli nach Spanien.", "Ich fliege nach Spanien im Juli.", "Ich fliege nach im Juli Spanien."]),
-                    q("Completá en orden: *Wir sind ___ geflogen.*", "letztes Jahr nach Chile", ["letztes Jahr nach Chile", "nach Chile letztes Jahr", "Chile nach letztes Jahr"]),
+                    q("¿Cuál suena natural?", "Ich fliege im Juli nach Spanien.", ["Ich fliege im Juli nach Spanien.", "Ich fliege nach Spanien im Juli.", "Ich fliege nach im Juli Spanien."],
+                      why="Primero cuándo, después adónde: *im Juli nach Spanien*. Al revés que en castellano."),
+                    q("Completá en orden: *Wir sind ___ geflogen.*", "letztes Jahr nach Chile", ["letztes Jahr nach Chile", "nach Chile letztes Jahr", "Chile nach letztes Jahr"],
+                      why="El tiempo va antes que el lugar: *letztes Jahr* y después *nach Chile*."),
                 ],
             },
             {
@@ -252,8 +271,10 @@ WEEK = {
                 "warn": "Sin preposición: «in letztem Jahr» o «am nächsten Woche» están mal; es *letztes Jahr, nächste Woche*. Y ojo con la diferencia: *montags, morgens, abends* (con *-s* y minúscula) = **todos** los lunes, a la mañana como costumbre; *am Montag* = **un** lunes concreto.",
                 "more": ["*eines Tages* (un día, algún día) es genitivo: queda como fórmula para contar o soñar. Igual *eines Abends* (una noche)."],
                 "q": [
-                    q("Completá: *___ Tag gehe ich joggen.* (todos los días)", "Jeden", ["Jeden", "Jede", "Jedes"]),
-                    q("«Los lunes no trabajo.»", "Montags arbeite ich nicht.", ["Montags arbeite ich nicht.", "Am Montag arbeite ich nicht.", "In Montagen arbeite ich nicht."]),
+                    q("Completá: *___ Tag gehe ich joggen.* (todos los días)", "Jeden", ["Jeden", "Jede", "Jedes"],
+                      why="El tiempo sin preposición va en acusativo, y *der Tag* es masculino: *jeden Tag*."),
+                    q("«Los lunes no trabajo.»", "Montags arbeite ich nicht.", ["Montags arbeite ich nicht.", "Am Montag arbeite ich nicht.", "In Montagen arbeite ich nicht."],
+                      why="La *-s* es de costumbre: *montags*, todos los lunes. *Am Montag* se entiende como este lunes."),
                 ],
             },
         ],
@@ -281,8 +302,8 @@ WEEK = {
         ch(0, "¿haben o sein?", "Ich ___ nach Rom gefahren.", "bin", ["bin", "habe", "ist"], "Movimiento de A a B: *sein*."),
         ch(0, "¿haben o sein?", "Wir ___ viel Pasta gegessen.", "haben", ["haben", "sind", "hat"], "*essen* no es movimiento: *haben*."),
         ch(0, "¿haben o sein?", "Er ___ um sechs Uhr aufgestanden.", "ist", ["ist", "hat", "sind"], "Cambio de estado (de acostado a levantado): *sein*."),
-        ch(0, "Elegí el participio.", "Wir sind nach Madrid ___.", "geflogen", ["geflogen", "gefliegt", "gefliegen"], "*fliegen → geflogen*, con cambio de vocal."),
-        ch(0, "Elegí el participio.", "Was ist ___?", "passiert", ["passiert", "gepassiert", "passieren"], "Los verbos en *-ieren* no llevan *ge-*."),
+        ch(0, "Elegí el participio.", "Wir sind nach Madrid ___. (fliegen)", "geflogen", ["geflogen", "geflohen", "fliegen"], "*fliegen → geflogen*, con cambio de vocal. *geflohen* es de *fliehen*, huir."),
+        ch(0, "Elegí el participio.", "Was ist ___?", "passiert", ["passiert", "passierte", "passieren"], "Los verbos en *-ieren* no llevan *ge-*."),
         ch(0, "¿haben o sein?", "Er ___ mich zum Bahnhof gefahren.", "hat", ["hat", "ist", "sind"], "*fahren* = llevar a alguien/algo → *haben*."),
         ch(0, "¿haben o sein?", "Ich ___ zu Hause geblieben.", "bin", ["bin", "habe", "ist"], "*bleiben* va con *sein*."),
         cz(0, "Escribí la forma de *sein* que falta.", "Du ___ spät gekommen.", "bist", note="*du bist … gekommen*."),
@@ -291,9 +312,9 @@ WEEK = {
         cz(0, "Escribí el participio de *ankommen*.", "Der Zug ist um acht Uhr ___.", "angekommen", note="Separable: *an-ge-kommen*."),
         cz(0, "Escribí el participio de *bleiben*.", "Wir sind drei Tage in Rom ___.", "geblieben", note="*bleiben → ist geblieben*."),
         cz(0, "Escribí el participio de *reisen*.", "Sie ist nach Chile ___.", "gereist", note="*reisen* es regular: *gereist*."),
-        tr(0, "Fui en tren a Berlín.", "Ich bin mit dem Zug nach Berlin gefahren.", ["Ich bin mit dem Zug nach Berlin gefahren.", "Ich bin nach Berlin mit dem Zug gefahren."], "Movimiento: *bin … gefahren*; el participio, al final."),
+        tr(0, "Fui en tren a Berlín.", "Ich bin mit dem Zug nach Berlin gefahren.", ["Ich bin mit dem Zug nach Berlin gefahren.", "Ich bin nach Berlin mit dem Zug gefahren.", "Ich fuhr mit dem Zug nach Berlin."], "Movimiento: *bin … gefahren*, con el participio al final. A una ciudad, *nach*."),
         tr(0, "¿Qué pasó?", "Was ist passiert?", note="*passieren* va con *sein* y sin *ge-*."),
-        tr(0, "Nos quedamos en casa.", "Wir sind zu Hause geblieben.", ["Wir sind zu Hause geblieben.", "Wir sind daheim geblieben.", "Wir bleiben zu Hause.", "Wir bleiben daheim."], "*bleiben* con *sein*; *zu Hause* = en casa."),
+        tr(0, "Nos quedamos en casa.", "Wir sind zu Hause geblieben.", ["Wir sind zu Hause geblieben.", "Wir sind daheim geblieben.", "Wir bleiben zu Hause.", "Wir bleiben daheim."], "*bleiben* con *sein*. *zu Hause* es «en casa»; *nach Hause*, «a casa»."),
         # parte 1 — war y hatte
         ch(1, "Elegí la forma.", "Ich ___ letztes Jahr in Spanien.", "war", ["war", "bin", "warst"], "Pasado de *sein* con *ich*: *war*."),
         ch(1, "Elegí la forma.", "Wo ___ du gestern?", "warst", ["warst", "war", "wart"], "*du warst*."),
@@ -307,8 +328,8 @@ WEEK = {
         cz(1, "Escribí el pasado de *haben*.", "Ich ___ keine Zeit.", "hatte", note="*ich hatte*, con doble t."),
         cz(1, "Escribí el pasado de *haben*.", "Du ___ Glück.", "hattest", note="*du hattest*."),
         cz(1, "Escribí el pasado de *sein*.", "Die Kinder ___ müde.", "waren", note="*die Kinder* = *sie* → *waren*. (*müde* = cansado.)"),
-        tr(1, "¿Qué tal las vacaciones?", "Wie war der Urlaub?", ["Wie war der Urlaub?", "Wie war dein Urlaub?", "Wie war euer Urlaub?", "Wie war Ihr Urlaub?", "Wie waren die Ferien?", "Wie war's im Urlaub?"], "*der Urlaub* es singular: *war*."),
-        tr(1, "Tuvimos suerte.", "Wir hatten Glück.", ["Wir hatten Glück.", "Wir haben Glück gehabt."], "*hatten* es lo más natural."),
+        tr(1, "¿Qué tal las vacaciones?", "Wie war der Urlaub?", ["Wie war der Urlaub?", "Wie war dein Urlaub?", "Wie war euer Urlaub?", "Wie war Ihr Urlaub?", "Wie waren die Ferien?", "Wie war's im Urlaub?", "Wie waren deine Ferien?", "Wie waren eure Ferien?", "Wie war es im Urlaub?"], "*der Urlaub* es singular: *war*."),
+        tr(1, "Tuvimos suerte.", "Wir hatten Glück.", ["Wir hatten Glück.", "Wir haben Glück gehabt.", "Wir haben Schwein gehabt.", "Wir hatten Schwein.", "Da haben wir Schwein gehabt.", "Da haben wir Glück gehabt."], "*hatten* es lo más natural."),
         tr(1, "¿Dónde estabas?", "Wo warst du?", ["Wo warst du?", "Wo bist du gewesen?"], "*du warst*."),
         ty(1, "Escribí el pasado de *sein* para «ellos».", "sie (ellos) ___", "waren", ["waren", "sie waren"], "*sie waren*, igual que *wir waren*."),
         # parte 2 — contar un viaje
@@ -325,15 +346,15 @@ WEEK = {
         cz(2, "Escribí el participio de *wandern*.", "Im Urlaub sind wir viel ___.", "gewandert", note="*wandern* es regular y va con *sein*."),
         cz(2, "Escribí la forma de *sein* que falta.", "Wie lange ___ ihr geblieben?", "seid", note="*ihr seid … geblieben*."),
         tr(2, "El año pasado viajé a México.", "Letztes Jahr bin ich nach Mexiko gereist.", ["Letztes Jahr bin ich nach Mexiko gereist.", "Ich bin letztes Jahr nach Mexiko gereist.", "Letztes Jahr bin ich nach Mexiko gefahren.", "Ich bin letztes Jahr nach Mexiko gefahren.", "Letztes Jahr bin ich nach Mexiko geflogen.", "Ich bin letztes Jahr nach Mexiko geflogen."], "*reisen* va con *sein*: *bin … gereist*."),
-        tr(2, "Ayer llegué tarde.", "Gestern bin ich spät angekommen.", ["Gestern bin ich spät angekommen.", "Ich bin gestern spät angekommen.", "Gestern bin ich spät gekommen.", "Ich bin gestern spät gekommen.", "Gestern bin ich zu spät gekommen.", "Ich bin gestern zu spät gekommen."], "*ankommen → ist angekommen*."),
-        tr(2, "Estuvimos dos semanas en la playa.", "Wir waren zwei Wochen am Strand.", ["Wir waren zwei Wochen am Strand.", "Zwei Wochen waren wir am Strand.", "Wir waren zwei Wochen am Meer.", "Wir sind zwei Wochen am Strand gewesen.", "Wir sind zwei Wochen am Meer gewesen."], "Dónde: *am Strand* / *am Meer*."),
+        tr(2, "Ayer llegué tarde.", "Gestern bin ich spät angekommen.", ["Gestern bin ich spät angekommen.", "Ich bin gestern spät angekommen.", "Gestern bin ich spät gekommen.", "Ich bin gestern spät gekommen.", "Gestern bin ich zu spät gekommen.", "Ich bin gestern zu spät gekommen.", "Ich kam gestern zu spät.", "Gestern kam ich zu spät.", "Gestern kam ich spät an."], "*ankommen → ist angekommen*."),
+        tr(2, "Estuvimos dos semanas en la playa.", "Wir waren zwei Wochen am Strand.", ["Wir waren zwei Wochen am Strand.", "Zwei Wochen waren wir am Strand.", "Wir waren zwei Wochen am Meer.", "Wir sind zwei Wochen am Strand gewesen.", "Wir sind zwei Wochen am Meer gewesen.", "Wir waren zwei Wochen lang am Strand.", "Wir waren zwei Wochen lang am Meer."], "Dónde: *am Strand* / *am Meer*."),
         ty(2, "Escribí en alemán.", "«a casa» (voy a casa)", "nach Hause", note="Con movimiento: *nach Hause*; sin movimiento: *zu Hause*."),
         # parte 2 — cuándo antes que dónde
         ty(2, "Ordená: cuándo antes que dónde.", "Ich fahre / nach Berlin / morgen", "Ich fahre morgen nach Berlin.", ["Ich fahre morgen nach Berlin.", "Morgen fahre ich nach Berlin."], "Tiempo antes que lugar: *morgen nach Berlin*. Al revés que en castellano («a Berlín mañana»)."),
         ty(2, "Ordená: cuándo antes que dónde.", "Wir sind / geflogen / nach Peru / letztes Jahr", "Wir sind letztes Jahr nach Peru geflogen.", ["Wir sind letztes Jahr nach Peru geflogen.", "Letztes Jahr sind wir nach Peru geflogen."], "*letztes Jahr* antes de *nach Peru*; el participio, último."),
         ty(2, "Ordená: cuándo antes que dónde.", "Er ist / zu Hause / am Sonntag / geblieben", "Er ist am Sonntag zu Hause geblieben.", ["Er ist am Sonntag zu Hause geblieben.", "Am Sonntag ist er zu Hause geblieben."], "*am Sonntag* (cuándo) → *zu Hause* (dónde) → participio."),
         ch(2, "Elegí la oración más natural.", "(Fui a Viena en mayo.)", "Ich bin im Mai nach Wien gefahren.", ["Ich bin im Mai nach Wien gefahren.", "Ich bin nach Wien im Mai gefahren.", "Ich bin nach Wien gefahren im Mai."], "Tiempo antes que lugar, y el participio al final."),
-        tr(2, "Vamos a la playa el sábado.", "Wir fahren am Samstag ans Meer.", ["Wir fahren am Samstag ans Meer.", "Am Samstag fahren wir ans Meer.", "Wir fahren am Samstag an den Strand.", "Am Samstag fahren wir an den Strand.", "Wir gehen am Samstag an den Strand.", "Am Samstag gehen wir an den Strand."], "El castellano pone «el sábado» al final; en alemán el tiempo va antes del lugar: *am Samstag ans Meer*."),
+        tr(2, "Vamos a la playa el sábado.", "Wir fahren am Samstag ans Meer.", ["Wir fahren am Samstag ans Meer.", "Am Samstag fahren wir ans Meer.", "Wir fahren am Samstag an den Strand.", "Am Samstag fahren wir an den Strand.", "Wir gehen am Samstag an den Strand.", "Am Samstag gehen wir an den Strand.", "Wir fahren am Samstag zum Strand.", "Am Samstag fahren wir zum Strand.", "Wir gehen am Samstag zum Strand.", "Am Samstag gehen wir zum Strand."], "El castellano pone «el sábado» al final; en alemán el tiempo va antes del lugar: *am Samstag ans Meer*."),
         ch(2, "Elegí el orden correcto.", "(Comimos y después fuimos a la playa.)", "Wir haben gegessen, dann sind wir an den Strand gegangen.", ["Wir haben gegessen, dann sind wir an den Strand gegangen.", "Wir haben gegessen, dann wir sind an den Strand gegangen.", "Wir haben gegessen, dann sind wir gegangen an den Strand."], "Repaso: *dann* ocupa la posición 1 → *sind wir*; el participio cierra."),
         # parte 2 — repaso: plural, fechas y años
         cz(2, "Escribí el plural. (die Postkarte, -n)", "Ich habe zehn ___ geschrieben.", "Postkarten", note="Femeninos en *-e* → *-n*: *die Postkarten*. " + MAY),

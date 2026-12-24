@@ -471,7 +471,7 @@ ITEMS = [
        "*Valer a pena* lleva artículo *a*, como «valer la pena»: el verbo es *valer* y concuerda con el sujeto (*a exposição vale a pena*)."),
     co(8, "Machado de Assis ___ um papel central na fundação da Academia Brasileira de Letras.", ["desempenhou", "jogou", "brincou"], "desempenhou",
        "«Desempenhar (um) papel» = desempeñar/jugar un papel. «Jogar um papel» es calco. Machado fue su primer presidente (1897)."),
-    co(9, "No verão carioca, às vezes chove ___ no fim da tarde. (= llover a cántaros)", ["canivetes", "cântaros", "baldes"], "canivetes",
+    co(9, "No verão carioca, às vezes chove ___ no fim da tarde. (= llover a cántaros)", ["canivetes", "facas", "gatos"], "canivetes",
        "Expresión idiomática: «chover canivetes» (llueven navajas) = llover a cántaros. *Chover a cântaros* también existe, pero con *a*."),
     co(10, "Ela se ___ muito bem com a sogra. (= llevarse bien)", ["dá", "leva", "faz"], "dá",
        "«Llevarse bien con alguien» se dice *dar-se bem com alguém* (en Brasil, *se dar bem*): el verbo es *dar*, y ✗*se levar bem* es calco del español."),

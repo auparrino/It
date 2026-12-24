@@ -73,6 +73,9 @@
       .replace(/'$/, "");
   }
 
+  // The word as it is written in the text («π.Χ.», «Kleid»), without its punctuation.
+  function visto(tok) { var b = bare(tok), i = String(tok).toLowerCase().indexOf(b); return i >= 0 ? String(tok).slice(i, i + b.length) : b; }
+
   function paragraphs(ep) { return ep.text.split(/\n+/); }
 
   function allTokens(ep) {
@@ -213,12 +216,18 @@
     });
     // Comprehension in the target language (CILS, Celpe-Bras): true, false
     // or not said.  vf = [[statement, one of VF_OPTIONS (or an alias)], ...]
-    (ep.vf || []).forEach(function (x, i) {
+    // Five or more are written, and three come, any three and in any order (true,
+    // true, false…): with one of each, the last one was answered without reading.
+    var vf = shuffle((ep.vf || []).map(function (x, i) { return [x, i]; }));
+    if (vf.length === 3) vf.pop(); else if (ep.series !== "lunga") vf = vf.slice(0, 3);       // (the long reading keeps all of its own)
+    vf.forEach(function (y) {
+      var x = y[0], i = y[1];
       var a = (VF.hasOwnProperty(String(x[1]).toLowerCase()) && VF[String(x[1]).toLowerCase()]) || x[1];
       out.push({ id: "lettura:" + ep.id + ":vf" + i, src: "lettura", ep: ep.id, type: "choice",
                  prompt: VF_CFG.prompt || "¿Verdadero, falso o no se dice?", stem: x[0], options: VF_OPTIONS.slice(),
                  answer: a, accept: [a], withText: true,
-                 note: a === NOT_SAID ? "El texto no lo dice: no alcanza con que sea posible." : "" });
+                 // x[2], in a false one: the piece of the text that says otherwise
+                 note: a === NOT_SAID ? "El texto no lo dice: no alcanza con que sea posible." : x[2] ? "El texto dice: «" + x[2] + "»." : "" });
     });
     out.push({ id: "caccia:" + ep.id, src: "lettura", ep: ep.id, type: "hunt",
                // (without naming the forms: ep.grammar lists some of the ones to find)
@@ -229,23 +238,12 @@
     return out;
   }
 
-  /* The sentence of the text that answers a question: the one that shares most
-     words with it and with its answer, or "" when none stands out. */
+  /* The piece of the text that answers a question, chosen by hand
+     (citas_data.js: { id of the text: [one per question] }).  It used to be
+     guessed by the words in common, and one in four proved nothing. */
   function evidence(ep, it) {
-    if (!ep.text || it.type === "hunt" || it.answer === NOT_SAID) return "";
-    var ws = function (s) { return (String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").match(/[\p{L}\d]{3,}/gu) || []).filter(function (w) { return w.length > 3 || /\d/.test(w); }).map(function (w) { return w.slice(0, 5); }); };
-    var vf = VF_OPTIONS.indexOf(it.answer) >= 0, ans = vf ? [] : ws(it.answer), stem = ws(it.stem);
-    var best = "", bs = 0, second = 0;
-    String(ep.text).split(/\n+/).forEach(function (p) {
-      (p.match(/[^.!?;·]+(?:[.!?;·]+["»”]?|$)/g) || []).forEach(function (s) {
-        var has = {}, n = 0;
-        ws(s).forEach(function (w) { has[w] = 1; });
-        ans.forEach(function (w) { if (has[w]) { n += 2; has[w] = 0; } });
-        stem.forEach(function (w) { if (has[w]) { n += 1; has[w] = 0; } });
-        if (n > bs) { second = bs; bs = n; best = s.trim(); } else if (n > second) second = n;
-      });
-    });
-    return bs >= 2 && bs > second && best.length <= 260 ? best : "";
+    var m = /:(\d+)$/.exec(it.id || ""), c = (root.CITAS_DATA || {})[ep.id];
+    return m && c ? c[+m[1]] || "" : "";
   }
 
   function byId(id) {
@@ -394,7 +392,7 @@
     SERIES: SERIES,
     ofSeries: ofSeries,
     tokens: tokens,
-    bare: bare,
+    bare: bare, visto: visto,
     core: core,
     paragraphs: paragraphs,
     allTokens: allTokens,

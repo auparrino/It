@@ -54,8 +54,10 @@ WEEK = {
                 "warn": "En castellano se distingue (en teoría) «debe estar» (obligación) de «debe **de** estar» (suposición), aunque en el Río de la Plata casi siempre decimos «debe estar» para las dos. El alemán tampoco las distingue en la forma: fijate en el contexto.",
                 "tip": "Si podés agregar «seguramente», «me parece que» o «capaz que» en castellano, el modal alemán es subjetivo.",
                 "q": [
-                    q("*Sie muss zu Hause sein, das Licht ist an.* ¿Qué expresa *muss*?", "una suposición casi segura", ["una suposición casi segura", "una obligación", "un permiso"]),
-                    q("¿Qué modal expresa **imposibilidad**?", "kann nicht", ["kann nicht", "muss nicht", "darf nicht"]),
+                    q("*Sie muss zu Hause sein, das Licht ist an.* ¿Qué expresa *muss*?", "una suposición casi segura", ["una suposición casi segura", "una obligación", "un permiso"],
+                      why="La luz es el indicio y *muss* saca la conclusión: «debe de estar en casa». No la obliga nadie."),
+                    q("¿Qué modal expresa **imposibilidad**?", "kann nicht", ["kann nicht", "muss nicht", "darf nicht"],
+                      why="«No puede ser» es *kann nicht*. *muss nicht* es «no necesariamente», y *darf nicht*, una prohibición."),
                 ],
             },
             {
@@ -74,8 +76,10 @@ WEEK = {
                     "La pregunta típica para especular: *Wer könnte das sein?* (¿Quién podrá ser?)",
                 ],
                 "q": [
-                    q("«Probablemente tenga unos 40 años»: *Sie ___ etwa vierzig sein.*", "dürfte", ["dürfte", "darf", "muss"]),
-                    q("*Er muss nicht der Täter sein* significa…", "no necesariamente es el culpable", ["no necesariamente es el culpable", "no puede ser el culpable", "no debe ser el culpable"]),
+                    q("«Probablemente tenga unos 40 años»: *Sie ___ etwa vierzig sein.*", "dürfte", ["dürfte", "darf", "muss"],
+                      why="«Probablemente» es *dürfte*, siempre con diéresis. *darf* es permiso, y *muss*, casi seguro."),
+                    q("*Er muss nicht der Täter sein* significa…", "no necesariamente es el culpable", ["no necesariamente es el culpable", "no puede ser el culpable", "no debe ser el culpable"],
+                      why="*muss nicht* no niega que sea él: niega que tenga que serlo. «No puede ser él» es *kann nicht*."),
                 ],
             },
             {
@@ -95,8 +99,10 @@ WEEK = {
                 "warn": "El modal **no** pasa al pasado: «debe de haberlo olvidado» no es *Er hat es vergessen müssen* (eso es «tuvo que olvidarlo»). Lo que va al pasado es el infinitivo del final.",
                 "tip": "En subordinada, el modal conjugado cierra la oración: *…, dass er krank gewesen sein muss.*",
                 "q": [
-                    q("Completá: *Sie muss den Bus verpasst ___.*", "haben", ["haben", "sein", "hat"]),
-                    q("Completá: *Er kann nicht in Rom gewesen ___.*", "sein", ["sein", "haben", "ist"]),
+                    q("Completá: *Sie muss den Bus verpasst ___.*", "haben", ["haben", "sein", "hat"],
+                      why="*verpassen* va con *haben*, y detrás del modal queda en infinitivo: *verpasst haben*."),
+                    q("Completá: *Er kann nicht in Rom gewesen ___.*", "sein", ["sein", "haben", "ist"],
+                      why="*gewesen* es de *sein*, que va con *sein*, y detrás del modal queda en infinitivo: *gewesen sein*."),
                 ],
             },
             {
@@ -111,8 +117,10 @@ WEEK = {
                 "warn": "No lo confundas con el *sollen* de los consejos u órdenes ajenas: *Du sollst mehr schlafen* (tenés que / te dicen que duermas más). Con infinitivo perfecto o con *sein*, casi siempre es rumor.",
                 "more": ["Es la herramienta típica de las noticias junto al Konjunktiv I: *Der Minister soll von dem Plan gewusst haben* = el ministro habría sabido del plan."],
                 "q": [
-                    q("*Sie soll sehr klug sein* significa…", "dicen que es muy inteligente", ["dicen que es muy inteligente", "tiene que ser muy inteligente", "ella dice que es muy inteligente"]),
-                    q("«El autor habría huido al extranjero»: *Der Täter ___ ins Ausland geflohen sein.*", "soll", ["soll", "will", "muss"]),
+                    q("*Sie soll sehr klug sein* significa…", "dicen que es muy inteligente", ["dicen que es muy inteligente", "tiene que ser muy inteligente", "ella dice que es muy inteligente"],
+                      why="*soll* pasa lo que cuentan otros. Si lo dijera ella de sí misma, sería *will*."),
+                    q("«El autor habría huido al extranjero»: *Der Täter ___ ins Ausland geflohen sein.*", "soll", ["soll", "will", "muss"],
+                      why="Lo dicen otros, el diario no lo confirma: *soll*. *will* sería lo que dice el autor de sí mismo."),
                 ],
             },
             {
@@ -126,8 +134,10 @@ WEEK = {
                 "warn": "*soll* = lo dicen **otros** sobre el sujeto. *will* = lo dice **el sujeto** sobre sí mismo. *Er soll reich sein* (dicen que es rico) ≠ *Er will reich sein* (él dice que es rico… o quiere serlo: el contexto decide).",
                 "tip": "Con infinitivo perfecto, *will* casi nunca es «querer»: *Er will es nicht gewusst haben* solo puede ser «dice que no lo sabía».",
                 "q": [
-                    q("*Er will den ganzen Abend zu Hause gewesen sein.* ¿Quién lo afirma?", "él mismo", ["él mismo", "otras personas", "el que habla"]),
-                    q("«Ella asegura haber pagado la cuenta»: *Sie ___ die Rechnung bezahlt haben.*", "will", ["will", "soll", "dürfte"]),
+                    q("*Er will den ganzen Abend zu Hause gewesen sein.* ¿Quién lo afirma?", "él mismo", ["él mismo", "otras personas", "el que habla"],
+                      why="*will* + infinitivo perfecto es su propia versión, y uno la escucha con dudas. Lo que dicen otros va con *soll*."),
+                    q("«Ella asegura haber pagado la cuenta»: *Sie ___ die Rechnung bezahlt haben.*", "will", ["will", "soll", "dürfte"],
+                      why="«Asegura» de sí misma: *will … bezahlt haben*. Con *soll* lo contarían otros."),
                 ],
             },
             {
@@ -147,8 +157,10 @@ WEEK = {
                 ],
                 "warn": "Sin un adverbio de futuro, *wird wohl* casi siempre es una suposición sobre el presente: *Er wird wohl schlafen* = «estará durmiendo» (ahora). Con *morgen, nächste Woche…*, es futuro probable: *Er wird wohl morgen kommen*. Igual que nuestro futuro de probabilidad: «¿Qué hora será?»",
                 "q": [
-                    q("¿Qué adverbio equivale a *soll*?", "angeblich", ["angeblich", "sicher", "vielleicht"]),
-                    q("*Er wird wohl im Büro sein* significa…", "seguramente está en la oficina", ["seguramente está en la oficina", "mañana va a estar en la oficina", "quiere estar en la oficina"]),
+                    q("¿Qué adverbio equivale a *soll*?", "angeblich", ["angeblich", "sicher", "vielleicht"],
+                      why="*angeblich* es «según dicen», como *soll*. *vielleicht* es una duda del que habla."),
+                    q("*Er wird wohl im Büro sein* significa…", "seguramente está en la oficina", ["seguramente está en la oficina", "mañana va a estar en la oficina", "quiere estar en la oficina"],
+                      why="*wohl* con *wird* supone algo de ahora, no anuncia el futuro. «Quiere» sería *will*."),
                 ],
             },
             {
@@ -169,9 +181,12 @@ WEEK = {
                     "En la subordinada, el doble infinitivo no se deja pasar: *haben* se adelanta y queda **antes** de los dos infinitivos: *…, weil er **hat** arbeiten müssen* (no «weil er arbeiten müssen hat»). Como suena pesado, hablando y escribiendo casi todos usan el Präteritum: *…, weil er arbeiten musste*.",
                 ],
                 "q": [
-                    q("Completá: *Ich bin zu spät gekommen, weil ich noch ___.*", "habe arbeiten müssen", ["habe arbeiten müssen", "arbeiten müssen habe", "arbeiten gemusst habe"]),
-                    q("«No pudo venir» (no le fue posible):", "Sie konnte nicht kommen.", ["Sie konnte nicht kommen.", "Sie kann nicht gekommen sein.", "Sie hat nicht kommen gekonnt."]),
-                    q("«No puede haber venido» (lo descarto):", "Sie kann nicht gekommen sein.", ["Sie kann nicht gekommen sein.", "Sie konnte nicht kommen.", "Sie hat nicht kommen können."]),
+                    q("Completá: *Ich bin zu spät gekommen, weil ich noch ___.*", "habe arbeiten müssen", ["habe arbeiten müssen", "arbeiten müssen habe", "arbeiten gemusst habe"],
+                      why="Con dos infinitivos, *arbeiten müssen*, el auxiliar no cierra: se pone delante, *habe arbeiten müssen*."),
+                    q("«No pudo venir» (no le fue posible):", "Sie konnte nicht kommen.", ["Sie konnte nicht kommen.", "Sie kann nicht gekommen sein.", "Sie hat nicht kommen gekonnt."],
+                      why="El modal en pasado, *konnte*, cuenta lo que pasó. *kann nicht gekommen sein* es una deducción."),
+                    q("«No puede haber venido» (lo descarto):", "Sie kann nicht gekommen sein.", ["Sie kann nicht gekommen sein.", "Sie konnte nicht kommen.", "Sie hat nicht kommen können."],
+                      why="*kann nicht* + *gekommen sein* deduce: es imposible que haya venido. *konnte nicht kommen* cuenta que no pudo."),
                 ],
             },
             {
@@ -190,9 +205,12 @@ WEEK = {
                 "warn": "Para lo que va a estar terminado, en la charla el alemán prefiere el **Perfekt** con una palabra de tiempo: *Bis Freitag habe ich den Bericht geschrieben*. El Futur II suena escrito o formal. Para suponer, en cambio, *wird … haben* (casi siempre con *wohl* o *schon*) es muy común, igual que *muss / dürfte … haben*.",
                 "tip": "La estructura es la misma del Perfekt, pero con *werden* conjugado adelante y *haben/sein* en infinitivo al final: *er hat geschlafen* → *er wird geschlafen haben*.",
                 "q": [
-                    q("*Sie wird den Zug verpasst haben* significa…", "Habrá perdido el tren.", ["Habrá perdido el tren.", "Va a perder el tren.", "Tuvo que perder el tren."]),
-                    q("Completá: *Er wird schon nach Hause gegangen ___.*", "sein", ["sein", "haben", "werden"]),
-                    q("«Para junio habré terminado la carrera» (formal):", "Bis Juni werde ich das Studium abgeschlossen haben.", ["Bis Juni werde ich das Studium abgeschlossen haben.", "Bis Juni werde ich das Studium abschließen haben.", "Bis Juni habe ich das Studium abschließen werden."]),
+                    q("*Sie wird den Zug verpasst haben* significa…", "Habrá perdido el tren.", ["Habrá perdido el tren.", "Va a perder el tren.", "Tuvo que perder el tren."],
+                      why="*wird* + participio + *haben* supone algo que ya pasó. «Va a perder» sería *wird … verpassen*."),
+                    q("Completá: *Er wird schon nach Hause gegangen ___.*", "sein", ["sein", "haben", "werden"],
+                      why="*gehen* va con *sein*, y al final queda en infinitivo: *gegangen sein*. *haben* es para verbos como *vergessen*."),
+                    q("«Para junio habré terminado la carrera» (formal):", "Bis Juni werde ich das Studium abgeschlossen haben.", ["Bis Juni werde ich das Studium abgeschlossen haben.", "Bis Juni werde ich das Studium abschließen haben.", "Bis Juni habe ich das Studium abschließen werden."],
+                      why="Futur II: *werde* + participio + *haben*, en ese orden. El participio es *abgeschlossen*."),
                 ],
             },
         ],
@@ -231,8 +249,8 @@ WEEK = {
         cz(0, "Escribí el auxiliar.", "Sie muss den Zug verpasst ___.", "haben", note="*sie hat verpasst* → *verpasst haben*."),
         cz(0, "Escribí el auxiliar.", "Er kann nicht in Berlin gewesen ___.", "sein", note="*er ist gewesen* → *gewesen sein*."),
         tr(0, "Él debe de estar en casa.", "Er muss zu Hause sein.", ["Er muss zu Hause sein.", "Er muss zuhause sein.", "Er muss daheim sein.", "Er wird wohl zu Hause sein.", "Er wird wohl zuhause sein.", "Er wird zu Hause sein.", "Er wird zuhause sein.", "Er dürfte zu Hause sein.", "Er dürfte zuhause sein.", "Er ist wohl zu Hause.", "Er ist wohl zuhause."], "Suposición casi segura: *muss*. Con menos seguridad: *wird wohl* o *dürfte*."),
-        tr(0, "Eso no puede ser verdad.", "Das kann nicht wahr sein.", ["Das kann nicht wahr sein.", "Das kann nicht stimmen.", "Das kann doch nicht wahr sein."], "Lo imposible: *kann nicht*."),
-        tr(0, "Ella debe de haber perdido la llave.", "Sie muss den Schlüssel verloren haben.", ["Sie muss den Schlüssel verloren haben.", "Sie muss ihren Schlüssel verloren haben."], note="Modal en presente + *verloren haben*."),
+        tr(0, "Eso no puede ser verdad.", "Das kann nicht wahr sein.", ["Das kann nicht wahr sein.", "Das kann nicht stimmen.", "Das kann doch nicht wahr sein.", "Das kann unmöglich stimmen.", "Das kann unmöglich wahr sein."], "Lo imposible: *kann nicht*."),
+        tr(0, "Ella debe de haber perdido la llave.", "Sie muss den Schlüssel verloren haben.", ["Sie muss den Schlüssel verloren haben.", "Sie muss ihren Schlüssel verloren haben.", "Sie dürfte den Schlüssel verloren haben.", "Sie dürfte ihren Schlüssel verloren haben.", "Sie hat wohl den Schlüssel verloren.", "Sie hat wohl ihren Schlüssel verloren.", "Sie wird wohl den Schlüssel verloren haben."], note="Modal en presente + *verloren haben*."),
         # parte 1 — soll y will
         ch(1, "Elegí el modal.", "(Dicen que es muy rico.) Er ___ sehr reich sein.", "soll", ["soll", "will", "muss"], "Lo dicen otros: *soll*."),
         ch(1, "Elegí el modal.", "(Él asegura que es médico, pero no le creo.) Er ___ Arzt sein.", "will", ["will", "soll", "muss"], "Lo afirma el sujeto sobre sí mismo: *will*."),
@@ -272,7 +290,7 @@ WEEK = {
         # parte 2 — Perfekt de modales en subordinada y sin otro verbo
         ch(2, "Elegí el orden correcto.", "Ich konnte nicht kommen, weil er ___.", "hat arbeiten müssen", ["hat arbeiten müssen", "arbeiten müssen hat", "arbeiten gemusst hat"], "Con doble infinitivo, *hat* se adelanta en la subordinada: *weil er hat arbeiten müssen*. Más común todavía: *weil er arbeiten musste*."),
         tr(2, "No lo pude hacer.", "Ich habe es nicht machen können.", ["Ich habe es nicht machen können.", "Ich konnte es nicht machen.", "Ich habe das nicht machen können.", "Ich konnte das nicht machen.", "Ich habe es nicht tun können.", "Ich konnte es nicht tun.", "Das habe ich nicht machen können.", "Das konnte ich nicht machen."], "Perfekt con doble infinitivo (*machen können*, no «gekonnt»), o el Präteritum *konnte*, que es lo más usado."),
-        ch(2, "Elegí la forma correcta.", "(No pude con eso: la tarea era demasiado difícil.) Ich habe es nicht ___.", "gekonnt", ["gekonnt", "können", "gekönnt"], "**Sin otro verbo**, el modal va en participio: *Ich habe es nicht gekonnt*. Con otro verbo sería *nicht machen können*."),
+        ch(2, "Elegí la forma correcta.", "(No pude con eso: la tarea era demasiado difícil.) Ich habe es nicht ___.", "gekonnt", ["gekonnt", "können", "gekannt"], "**Sin otro verbo**, el modal va en participio: *Ich habe es nicht gekonnt*. Con otro verbo sería *nicht machen können*."),
         # parte 2 — Futur II
         ch(2, "¿Qué significa?", "Er wird den Bus verpasst haben.", "Habrá perdido el colectivo.", ["Habrá perdido el colectivo.", "Va a perder el colectivo.", "Tuvo que perder el colectivo."], "*werden* + infinitivo perfecto = suposición sobre el pasado, como nuestro «habrá perdido»."),
         ch(2, "¿Qué significa?", "Bis Montag werde ich das Buch gelesen haben.", "Para el lunes habré leído el libro.", ["Para el lunes habré leído el libro.", "El lunes voy a leer el libro.", "Hasta el lunes estuve leyendo el libro."], "Futur II: algo que va a estar terminado antes de un momento del futuro."),

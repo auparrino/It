@@ -35,7 +35,7 @@
   "Nisso a gente concorda": "en eso estamos de acuerdo"
  },
  "questions": [
-  ["Segundo o Téo, como as pessoas se vestem em São Paulo?", ["De chinelo e camiseta", "Melhor, de calça, casaco e gravata", "Com roupas de brechó", "De saia e tênis"], "Melhor, de calça, casaco e gravata"],
+  ["Segundo o Téo, como as pessoas se vestem em São Paulo?", ["De chinelo e camiseta", "De calça e gravata", "De sunga e casaco", "De saia e tênis"], "De calça e gravata"],
   ["O que a Nanda comprou ontem no brechó?", ["Um cinto e uma gravata", "Um casaco e uns brincos", "Uma saia e um tênis", "Uma sunga e um chinelo de praia"], "Um casaco e uns brincos"],
   ["Qual é o resultado do debate?", ["Ganha o Rio", "Ganha São Paulo", "Empate", "Não tem votos"], "Empate"]
  ],

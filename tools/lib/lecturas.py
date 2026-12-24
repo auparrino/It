@@ -17,7 +17,8 @@ Cada lectura es un dict:
   text (párrafos separados por una línea en blanco),
   gloss {forma exacta del texto, en minúsculas: significado en castellano},
   questions: 3 × [pregunta, [opciones], respuesta],
-  vf: 3 × [afirmación en la lengua, uno de los tres valores de la lengua],
+  vf: 3 × [afirmación en la lengua, uno de los tres valores de la lengua];
+      la falsa lleva además el trozo del texto que la desmiente, tal cual,
   hunt: {"label": consigna, "targets": [formas exactas, en minúsculas]}
 
 La salida tiene la forma de docs/lang/pt/letture_settimana.js
@@ -247,13 +248,17 @@ def check(cfg, r, rid, week, lex, errs, warns):
 
     # true / false / not said, in the language
     vf = r["vf"]
-    if not isinstance(vf, (list, tuple)) or len(vf) != 3:
-        err("vf: van 3 afirmaciones [afirmación en %s, valor]" % cfg.name)
+    if not isinstance(vf, (list, tuple)) or not 3 <= len(vf) <= 7:
+        err("vf: van cinco afirmaciones (test_preguntas.js) [afirmación en %s, valor]" % cfg.name)
         vf = []
     for i, x in enumerate(vf, 1):
-        if not isinstance(x, (list, tuple)) or len(x) != 2:
-            err("vf %d: va [afirmación, valor]" % i)
+        if not isinstance(x, (list, tuple)) or len(x) not in (2, 3):
+            err("vf %d: va [afirmación, valor] y, en la falsa, el trozo del texto que la desmiente" % i)
             continue
+        if len(x) == 3 and (x[1] != VF_OPTIONS[1] or not str(x[2]).strip() or x[2] not in " ".join(text.split())):
+            err("vf %d: el trozo «%s» va solo en la falsa, copiado tal cual del texto" % (i, x[2]))
+        if len(x) == 2 and x[1] == VF_OPTIONS[1]:
+            warns.append("%s (semana %d): vf %d, falsa sin el trozo que la desmiente" % (rid, week, i))
         if x[1] not in VF_OPTIONS:
             err("vf %d: «%s» no vale; va %s" % (i, x[1], " / ".join(VF_OPTIONS)))
         if not str(x[0]).strip() or (cfg.statement and not cfg.statement.search(str(x[0]))):
@@ -306,8 +311,8 @@ def check(cfg, r, rid, week, lex, errs, warns):
     return {"emoji": r["emoji"].strip(), "title": r["title"].strip(), "tema": r["tema"],
             "grammar": r["grammar"].strip(), "text": text, "gloss": dict(gloss),
             "questions": [[q[0], list(q[1]), q[2]] for q in qs if isinstance(q, (list, tuple)) and len(q) == 3],
-            "vf": [[x[0], x[1]] for x in vf if isinstance(x, (list, tuple)) and len(x) == 2],
-            "hunt": {"label": str(hunt["label"]).strip(), "targets": list(hunt["targets"])},
+            "vf": [list(x) for x in vf if isinstance(x, (list, tuple)) and len(x) in (2, 3)],
+            "hunt": {"label": str(hunt["label"]).strip(), "targets": list(hunt["targets"]), **({"skip": list(hunt["skip"])} if hunt.get("skip") else {})},
             "words": len(words)}
 
 

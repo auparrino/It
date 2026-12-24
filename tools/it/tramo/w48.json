@@ -90,11 +90,13 @@
     "vf": [
       [
         "Teresa a scuola poteva parlare liberamente in dialetto.",
-        "falso"
+        "falso",
+        "A Teresa, il dialetto, a scuola glielo avevano proibito"
       ],
       [
         "Giorgia parla il dialetto in modo fluente.",
-        "falso"
+        "falso",
+        "Non lo parlo bene"
       ],
       [
         "Marta Colonna insegna in un'università del Nord.",
@@ -110,7 +112,7 @@
       ]
     ],
     "hunt": {
-      "label": "Tocá los pronombres combinados o apostrofados que retoman un elemento dislocado (A Teresa, il dialetto, glielo…; il dialetto l'hanno…)",
+      "label": "Tocá los pronombres combinados o con apóstrofo que retoman lo que se dijo adelante",
       "targets": ["glielo", "l'ho", "l'hanno", "l'abbiamo", "l'ha"],
       "neutral": ["ce", "ne"]
     }

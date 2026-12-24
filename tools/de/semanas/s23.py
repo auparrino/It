@@ -45,8 +45,10 @@ WEEK = {
                 "warn": "*du wirst* y *er wird*: sin la *e* de la raíz y, en *wird*, con una sola *d*. En cambio *ihr werdet*, con *e* en el medio.",
                 "tip": "Su Präteritum es *wurde*: *Es wurde dunkel* = oscureció. Más adelante *werden* también arma la voz pasiva: vale la pena tenerlo firme.",
                 "q": [
-                    q("Completá: *Du ___ bestimmt eine gute Ärztin.*", "wirst", ["wirst", "wird", "werdest"]),
-                    q("Completá: *Im Herbst ___ es früh dunkel.*", "wird", ["wird", "werdet", "wirst"]),
+                    q("Completá: *Du ___ bestimmt eine gute Ärztin.*", "wirst", ["wirst", "wird", "werdet"],
+                      why="*werden* cambia con *du*: *du wirst*. *wird* es de *er*, y *werdet*, de *ihr*."),
+                    q("Completá: *Im Herbst ___ es früh dunkel.*", "wird", ["wird", "werdet", "wirst"],
+                      why="El sujeto es *es*: *es wird dunkel*, se pone oscuro. *werdet* es de *ihr*."),
                 ],
             },
             {
@@ -65,8 +67,10 @@ WEEK = {
                 ],
                 "warn": "En castellano el futuro es una palabra («estudiaré») o «voy a + infinitivo». En alemán son dos piezas separadas: *Ich werde nächstes Jahr studieren*, nunca *Ich werde studieren nächstes Jahr*. Y cuidado con el inglés: *Ich will* es «quiero», no «voy a».",
                 "q": [
-                    q("¿Qué orden es correcto?", "Ich werde dich morgen anrufen.", ["Ich werde dich morgen anrufen.", "Ich werde anrufen dich morgen.", "Ich werde dich morgen rufen an."]),
-                    q("«Quiero estudiar» es…", "Ich will studieren.", ["Ich will studieren.", "Ich werde studieren.", "Ich werde zu studieren."]),
+                    q("¿Qué orden es correcto?", "Ich werde dich morgen anrufen.", ["Ich werde dich morgen anrufen.", "Ich werde anrufen dich morgen.", "Ich werde dich morgen rufen an."],
+                      why="*werde* va segundo y el infinitivo cierra, entero: *anrufen* no se separa."),
+                    q("«Quiero estudiar» es…", "Ich will studieren.", ["Ich will studieren.", "Ich werde studieren.", "Ich werde zu studieren."],
+                      why="*Ich will* es «quiero», no el «will» del inglés. *Ich werde studieren* es «voy a estudiar»."),
                 ],
             },
             {
@@ -82,8 +86,10 @@ WEEK = {
                 "warn": "*Er wird wohl zu Hause sein* no habla del futuro: es una suposición sobre **ahora**, como nuestro «estará en casa» en *¿dónde estará Juan?*.",
                 "tip": "Para los propósitos de Año Nuevo (*Vorsätze*), el Futur I suena firme: *Nächstes Jahr werde ich mehr Sport machen.*",
                 "q": [
-                    q("*Sie wird wohl müde sein.* significa…", "Debe de estar cansada.", ["Debe de estar cansada.", "Mañana va a estar cansada.", "Quiere estar cansada."]),
-                    q("¿Cuál es correcta y natural para un plan con fecha?", "Morgen fahre ich nach Köln.", ["Morgen fahre ich nach Köln.", "Morgen ich fahre nach Köln.", "Morgen werde ich nach Köln fahre."]),
+                    q("*Sie wird wohl müde sein.* significa…", "Debe de estar cansada.", ["Debe de estar cansada.", "Mañana va a estar cansada.", "Quiere estar cansada."],
+                      why="*wohl* le cambia el sentido a *wird*: no es el futuro, es una suposición sobre ahora."),
+                    q("¿Cuál es correcta y natural para un plan con fecha?", "Morgen fahre ich nach Köln.", ["Morgen fahre ich nach Köln.", "Morgen ich fahre nach Köln.", "Morgen werde ich nach Köln fahre."],
+                      why="Con *morgen* ya se sabe que es futuro: alcanza el presente. Y con *werde* sería *fahren*, no *fahre*."),
                 ],
             },
             {
@@ -105,10 +111,14 @@ WEEK = {
                     "Con *bitten* (pedir), el que hace la acción es el otro, pero ya está nombrado como objeto: *Ich bitte dich, pünktlich **zu** kommen* (te pido que llegues puntual). Es muy común y más natural que *dass*.",
                 ],
                 "q": [
-                    q("Completá: *Ich habe keine Lust, heute ___ kochen.*", "zu", ["zu", "um", "für"]),
-                    q("¿Cuál está bien?", "Ich muss heute arbeiten.", ["Ich muss heute arbeiten.", "Ich muss heute zu arbeiten.", "Ich versuche heute arbeiten."]),
-                    q("«Espero que vengas»:", "Ich hoffe, dass du kommst.", ["Ich hoffe, dass du kommst.", "Ich hoffe, du zu kommen.", "Ich hoffe, zu kommen."]),
-                    q("«Hoy voy a nadar» (salgo a hacerlo):", "Ich gehe heute schwimmen.", ["Ich gehe heute schwimmen.", "Ich gehe heute zu schwimmen.", "Ich gehe heute um zu schwimmen."]),
+                    q("Completá: *Ich habe keine Lust, heute ___ kochen.*", "zu", ["zu", "um", "für"],
+                      why="Después de *Lust haben*, el otro verbo va con *zu*: *keine Lust, zu kochen*. *um* sería «para»."),
+                    q("¿Cuál está bien?", "Ich muss heute arbeiten.", ["Ich muss heute arbeiten.", "Ich muss heute zu arbeiten.", "Ich versuche heute arbeiten."],
+                      why="Después de un modal no va *zu*. *versuchen* sí lo pide: *Ich versuche zu arbeiten*."),
+                    q("«Espero que vengas»:", "Ich hoffe, dass du kommst.", ["Ich hoffe, dass du kommst.", "Ich hoffe, du zu kommen.", "Ich hoffe, zu kommen."],
+                      why="Espero yo, venís vos: con dos sujetos distintos va *dass*. *Ich hoffe zu kommen* es «espero venir yo»."),
+                    q("«Hoy voy a nadar» (salgo a hacerlo):", "Ich gehe heute schwimmen.", ["Ich gehe heute schwimmen.", "Ich gehe heute zu schwimmen.", "Ich gehe heute um zu schwimmen."],
+                      why="*gehen* + otro verbo va sin *zu*, como un modal: *Ich gehe schwimmen*."),
                 ],
             },
             {
@@ -131,8 +141,10 @@ WEEK = {
                 ],
                 "warn": "Los inseparables no se abren: *zu besuchen*, nunca *bezusuchen*; *zu verstehen*, nunca *verzustehen*.",
                 "q": [
-                    q("*aufhören* con *zu*:", "aufzuhören", ["aufzuhören", "zu aufhören", "auf zu hören"]),
-                    q("*verstehen* con *zu*:", "zu verstehen", ["zu verstehen", "verzustehen", "zuverstehen"]),
+                    q("*aufhören* con *zu*:", "aufzuhören", ["aufzuhören", "zu aufhören", "auf zu hören"],
+                      why="En los separables *zu* se mete en el medio y todo queda junto: *auf-zu-hören*."),
+                    q("Completá: *Ich versuche, dich ___.* (verstehen)", "zu verstehen", ["zu verstehen", "verstehen", "um zu verstehen"],
+                      why="*ver-* no se separa: *zu* queda suelto, delante, *zu verstehen*."),
                 ],
             },
             {
@@ -148,8 +160,10 @@ WEEK = {
                 "warn": "*um* adelante, *zu* + infinitivo al final, y todo lo demás en el medio: *um Deutsch zu lernen*, nunca *um zu lernen Deutsch*. Y «para estudiar» jamás es *für studieren*: *für* va con sustantivos (*für die Prüfung*).",
                 "tip": "Si la oración empieza con el grupo *Um … zu…*, la principal arranca con el verbo: *Um fit zu bleiben, **gehe** ich joggen.*",
                 "q": [
-                    q("Completá: *Ich spare, ___ ein Fahrrad zu kaufen.*", "um", ["um", "für", "damit"]),
-                    q("¿Cuál está bien?", "Er lernt viel, um die Prüfung zu bestehen.", ["Er lernt viel, um die Prüfung zu bestehen.", "Er lernt viel, um zu bestehen die Prüfung.", "Er lernt viel, für die Prüfung zu bestehen."]),
+                    q("Completá: *Ich spare, ___ ein Fahrrad zu kaufen.*", "um", ["um", "für", "damit"],
+                      why="«Para» + un verbo es *um … zu*, con el mismo sujeto. *für* va con un sustantivo, y *damit*, sin *zu*."),
+                    q("¿Cuál está bien?", "Er lernt viel, um die Prüfung zu bestehen.", ["Er lernt viel, um die Prüfung zu bestehen.", "Er lernt viel, um zu bestehen die Prüfung.", "Er lernt viel, für die Prüfung zu bestehen."],
+                      why="*um* abre, lo demás va en el medio y *zu bestehen* cierra. *für* no lleva verbo."),
                 ],
             },
             {
@@ -167,8 +181,10 @@ WEEK = {
                 "warn": "*damit* tiene dos vidas: conjunción («para que», verbo al final) y compuesto con *da-* de la semana 22 («con eso»: *Was machst du damit?*). Mirá dónde está el verbo.",
                 "more": ["Con el mismo sujeto también se puede usar *damit* (*Ich schreibe es auf, damit ich es nicht vergesse*), pero *um … zu* suena más natural."],
                 "q": [
-                    q("Completá: *Ich rufe dich an, ___ du nicht allein bist.*", "damit", ["damit", "um", "für"]),
-                    q("¿Cuál está bien?", "Sie arbeitet viel, damit ihr Sohn studieren kann.", ["Sie arbeitet viel, damit ihr Sohn studieren kann.", "Sie arbeitet viel, um ihr Sohn studieren kann.", "Sie arbeitet viel, damit ihr Sohn kann studieren."]),
+                    q("Completá: *Ich rufe dich an, ___ du nicht allein bist.*", "damit", ["damit", "um", "für"],
+                      why="Llamo yo para que vos no estés solo: cambia el sujeto, *damit*. *um* pediría *zu* y el mismo sujeto."),
+                    q("¿Cuál está bien?", "Sie arbeitet viel, damit ihr Sohn studieren kann.", ["Sie arbeitet viel, damit ihr Sohn studieren kann.", "Sie arbeitet viel, um ihr Sohn studieren kann.", "Sie arbeitet viel, damit ihr Sohn kann studieren."],
+                      why="Trabaja ella y estudia el hijo: *damit*, y *kann* va al final de todo."),
                 ],
             },
             {
@@ -184,8 +200,10 @@ WEEK = {
                 "warn": "*sich vornehmen* lleva el reflexivo en **dativo**: *Ich nehme **mir** vor…*, *Du nimmst **dir** vor…*; en Perfekt, *Ich habe mir vorgenommen…*.",
                 "tip": "En Alemania la *Ausbildung* (formación profesional en una empresa y una escuela) está muy bien vista y es una alternativa real a la universidad: muchos oficios se aprenden así.",
                 "q": [
-                    q("Completá: *___ gehst du in die Bibliothek? – Um in Ruhe zu lernen.*", "Wozu", ["Wozu", "Wohin", "Wann"]),
-                    q("Completá: *Ich nehme ___ vor, mehr Sport zu machen.*", "mir", ["mir", "mich", "mein"]),
+                    q("Completá: *___ gehst du in die Bibliothek? – Um in Ruhe zu lernen.*", "Wozu", ["Wozu", "Wohin", "Wann"],
+                      why="La respuesta es *Um … zu*, una finalidad: ¿para qué?, *Wozu*. *Wohin* pide un lugar."),
+                    q("Completá: *Ich nehme ___ vor, mehr Sport zu machen.*", "mir", ["mir", "mich", "mein"],
+                      why="*sich vornehmen* lleva dativo, porque hay otra cosa: lo que te proponés. *Ich nehme mir vor*."),
                 ],
             },
             {
@@ -207,9 +225,12 @@ WEEK = {
                 "warn": "*sich vorstellen* tiene dos caras: *Ich stelle **mich** vor* = me presento (a mí mismo); *Ich stelle **mir** das vor* = me lo imagino (una idea). Y «retener, que no se te olvide» es *sich etwas merken*, sin preposición: *Ich kann mir seinen Namen nicht merken* (no «mir von»). Para recordar algo pasado sigue siendo *sich erinnern an* (semana 22).",
                 "tip": "Con *er, sie, wir, ihr* no tenés que pensar: *sich, uns, euch* son iguales en acusativo y dativo. El problema es solo *mich/mir* y *dich/dir*.",
                 "q": [
-                    q("«¡Imaginate!» (a un amigo)", "Stell dir vor!", ["Stell dir vor!", "Stell dich vor!", "Stell vor dir!"]),
-                    q("Completá: *Ich wünsche ___ ein neues Handy.*", "mir", ["mir", "mich", "ich"]),
-                    q("Completá: *Darf ich ___ vorstellen? Ich heiße Lena.*", "mich", ["mich", "mir", "sich"]),
+                    q("«¡Imaginate!» (a un amigo)", "Stell dir vor!", ["Stell dir vor!", "Stell dich vor!", "Stell vor dir!"],
+                      why="«Imaginarse» algo es con dativo: *stell dir vor*. *stell dich vor* es «presentate»."),
+                    q("Completá: *Ich wünsche ___ ein neues Handy.*", "mir", ["mir", "mich", "ich"],
+                      why="Hay otro objeto, *ein neues Handy*: el reflexivo pasa a dativo, *mir*."),
+                    q("Completá: *Darf ich ___ vorstellen? Ich heiße Lena.*", "mich", ["mich", "mir", "sich"],
+                      why="Presentarse uno mismo es con acusativo: *mich vorstellen*. Con *mir* es «imaginarme»."),
                 ],
             },
         ],
@@ -234,7 +255,7 @@ WEEK = {
     ],
     "items": [
         # parte 0 — werden y el futuro
-        ch(0, "Elegí la forma de *werden*.", "Du ___ bestimmt eine gute Lehrerin.", "wirst", ["wirst", "wird", "werdest"], "*du wirst*: sin *e* en la raíz."),
+        ch(0, "Elegí la forma de *werden*.", "Du ___ bestimmt eine gute Lehrerin.", "wirst", ["wirst", "wird", "werdet"], "*du wirst*: sin *e* en la raíz."),
         ch(0, "Elegí la forma de *werden*.", "Ihr ___ das sicher schaffen.", "werdet", ["werdet", "wirst", "wird"], "*ihr werdet*, con *e*."),
         ch(0, "Elegí la forma de *werden*.", "Es ___ langsam dunkel.", "wird", ["wird", "werd", "wirst"], "*es wird*: una sola *d*."),
         ch(0, "Elegí el orden correcto.", "(El año que viene voy a estudiar en Viena.)", "Ich werde nächstes Jahr in Wien studieren.", ["Ich werde nächstes Jahr in Wien studieren.", "Ich werde studieren nächstes Jahr in Wien.", "Ich werde nächstes Jahr in Wien studiere."], "*werden* en la posición 2, infinitivo al final."),
@@ -258,7 +279,7 @@ WEEK = {
         ch(1, "Elegí la forma correcta.", "Es ist schwer, früh ___.", "aufzustehen", ["aufzustehen", "zu aufstehen", "aufstehen"], "Separable: *auf-zu-stehen*."),
         ch(1, "Elegí la forma correcta.", "Er versucht, mit dem Rauchen ___.", "aufzuhören", ["aufzuhören", "aufhören", "zu aufhören"], "*versuchen* + *zu*; separable: *aufzuhören*."),
         ch(1, "Elegí la forma correcta.", "Vergiss nicht, die Tür ___!", "abzuschließen", ["abzuschließen", "zu abschließen", "abschließen"], "*abschließen* es separable: *abzuschließen*."),
-        ch(1, "Elegí la forma correcta.", "Sie hat beschlossen, Medizin ___.", "zu studieren", ["zu studieren", "studieren", "zustudieren"], "*studieren* no es separable: *zu studieren*, separado."),
+        ch(1, "Elegí la forma correcta.", "Sie hat beschlossen, Medizin ___.", "zu studieren", ["zu studieren", "studieren", "studiert"], "*studieren* no es separable: *zu studieren*, separado."),
         cz(1, "Escribí la palabra que falta.", "Ich versuche, jeden Tag Deutsch ___ sprechen.", "zu", note="*versuchen* + *zu* + infinitivo."),
         cz(1, "Escribí la palabra que falta.", "Wir haben vor, im Sommer ans Meer ___ fahren.", "zu", note="*vorhaben* + *zu*."),
         cz(1, "Escribí *wiederholen* (repetir; no se separa) con *zu*.", "Es ist wichtig, die Wörter oft ___.", "zu wiederholen", note="*wiederholen* (repetir) es inseparable: *zu wiederholen*."),
@@ -266,7 +287,7 @@ WEEK = {
         cz(1, "Escribí *anrufen* con *zu*.", "Er hat mir versprochen, mich ___.", "anzurufen", note="Separable: *an-zu-rufen*."),
         cz(1, "Escribí *kennenlernen* con *zu*.", "Es macht Spaß, neue Leute ___.", "kennenzulernen", ["kennenzulernen", "kennen zu lernen"], "*kennen-zu-lernen*, todo junto."),
         tr(1, "Trato de leer más.", "Ich versuche, mehr zu lesen.", ["Ich versuche, mehr zu lesen.", "Ich versuche mehr zu lesen."], "*versuchen* + *zu* + infinitivo al final."),
-        tr(1, "¿Tenés ganas de ir al cine?", "Hast du Lust, ins Kino zu gehen?", ["Hast du Lust, ins Kino zu gehen?", "Hast du Lust ins Kino zu gehen?"], "*Lust haben, … zu…*"),
+        tr(1, "¿Tenés ganas de ir al cine?", "Hast du Lust, ins Kino zu gehen?", ["Hast du Lust, ins Kino zu gehen?", "Hast du Lust ins Kino zu gehen?", "Hast du Lust auf Kino?"], "*Lust haben, … zu…*"),
         ty(1, "Escribí *anfangen* con *zu*.", "anfangen → ?", "anzufangen", note="Separable: el *zu* va en el medio."),
         # parte 2 — um … zu, damit, wozu
         ch(2, "Elegí la conjunción.", "Ich lerne Deutsch, ___ in Berlin zu arbeiten.", "um", ["um", "damit", "für"], "Mismo sujeto (*ich*) y *zu* al final: *um … zu*."),
@@ -281,8 +302,8 @@ WEEK = {
         cz(2, "Escribí el pronombre.", "Ich nehme ___ vor, weniger zu arbeiten.", "mir", note="*sich vornehmen* con dativo: *ich nehme mir vor*."),
         cz(2, "Escribí el modal en presente.", "Er arbeitet viel, damit seine Kinder studieren ___.", "können", note="Con *damit*, el verbo conjugado va al final."),
         tr(2, "Ahorro para comprar una bici.", "Ich spare, um ein Fahrrad zu kaufen.", ["Ich spare, um ein Fahrrad zu kaufen.", "Ich spare Geld, um ein Fahrrad zu kaufen.", "Ich spare um ein Fahrrad zu kaufen.", "Ich spare Geld um ein Fahrrad zu kaufen.", "Ich spare, um mir ein Fahrrad zu kaufen.", "Ich spare um mir ein Fahrrad zu kaufen.", "Ich spare Geld, um mir ein Fahrrad zu kaufen.", "Ich spare, damit ich mir ein Fahrrad kaufen kann.", "Ich spare, um ein Fahrrad kaufen zu können."], "Mismo sujeto: *um … zu*."),
-        tr(2, "Lo anoto para no olvidarlo.", "Ich schreibe es auf, um es nicht zu vergessen.", ["Ich schreibe es auf, um es nicht zu vergessen.", "Ich schreibe es auf um es nicht zu vergessen.", "Ich schreibe es auf, damit ich es nicht vergesse.", "Ich schreibe es auf damit ich es nicht vergesse.", "Ich notiere es, um es nicht zu vergessen."], "*aufschreiben* + *um es nicht zu vergessen*."),
-        tr(2, "Me propuse leer todos los días.", "Ich habe mir vorgenommen, jeden Tag zu lesen.", ["Ich habe mir vorgenommen, jeden Tag zu lesen.", "Ich habe mir vorgenommen jeden Tag zu lesen.", "Ich nehme mir vor, jeden Tag zu lesen.", "Ich nehme mir vor jeden Tag zu lesen."], "*sich vornehmen* (dativo) + *zu*."),
+        tr(2, "Lo anoto para no olvidarlo.", "Ich schreibe es auf, um es nicht zu vergessen.", ["Ich schreibe es auf, um es nicht zu vergessen.", "Ich schreibe es auf um es nicht zu vergessen.", "Ich schreibe es auf, damit ich es nicht vergesse.", "Ich schreibe es auf damit ich es nicht vergesse.", "Ich notiere es, um es nicht zu vergessen.", "Ich schreibe es mir auf, um es nicht zu vergessen.", "Ich schreibe es mir auf, damit ich es nicht vergesse."], "*aufschreiben* + *um es nicht zu vergessen*."),
+        tr(2, "Me propuse leer todos los días.", "Ich habe mir vorgenommen, jeden Tag zu lesen.", ["Ich habe mir vorgenommen, jeden Tag zu lesen.", "Ich habe mir vorgenommen jeden Tag zu lesen.", "Ich nehme mir vor, jeden Tag zu lesen.", "Ich nehme mir vor jeden Tag zu lesen.", "Ich habe mir vorgenommen, täglich zu lesen."], "*sich vornehmen* (dativo) + *zu*."),
         ty(2, "Escribí en alemán.", "«¿Para qué?»", "Wozu?", ["Wozu?", "Wozu"], "*Wozu?* pregunta por la finalidad."),
         li(2, "damit", ["damit", "darin", "danach"], "*damit*: «para que» o «con eso»."),
         # parte 2 — reflexivos en dativo
@@ -300,7 +321,7 @@ WEEK = {
         ch(1, "Elegí la forma correcta.", "Ich bitte dich, morgen pünktlich ___.", "zu sein", ["zu sein", "sein", "dass du bist"], "*jemanden bitten, … zu*: el otro ya está nombrado (*dich*), así que va *zu*. «Te pido que…» se arma con *zu*, no con *dass*."),
         cz(1, "Escribí *einkaufen*, con *zu* solo si hace falta.", "Ich gehe heute Nachmittag ___.", "einkaufen", note="Después de *gehen* el infinitivo va solo: *Ich gehe einkaufen* (voy a hacer las compras). Con *Ich habe keine Lust* sí sería *einzukaufen*."),
         cz(1, "Escribí *einkaufen*, con *zu* solo si hace falta.", "Ich habe vergessen, ___.", "einzukaufen", note="*vergessen* pide *zu*; separable: *ein-zu-kaufen*. Compará con *Ich gehe einkaufen*, sin *zu*."),
-        tr(1, "Espero que mi hermana me visite.", "Ich hoffe, dass meine Schwester mich besucht.", ["Ich hoffe, dass meine Schwester mich besucht.", "Ich hoffe, dass mich meine Schwester besucht.", "Ich hoffe, dass meine Schwester mich besuchen kommt.", "Ich hoffe, meine Schwester besucht mich."], "Otro sujeto → *dass*, con el verbo al final y en **indicativo** (*besucht*). No hay subjuntivo como nuestro «visite»."),
+        tr(1, "Espero que mi hermana me visite.", "Ich hoffe, dass meine Schwester mich besucht.", ["Ich hoffe, dass meine Schwester mich besucht.", "Ich hoffe, dass mich meine Schwester besucht.", "Ich hoffe, dass meine Schwester mich besuchen kommt.", "Ich hoffe, meine Schwester besucht mich.", "Hoffentlich besucht mich meine Schwester."], "Otro sujeto → *dass*, con el verbo al final y en **indicativo** (*besucht*). No hay subjuntivo como nuestro «visite»."),
         ty(1, "Uní las dos oraciones con *zu* (el sujeto es el mismo).", "Ich hoffe. Ich bestehe die Prüfung.", "Ich hoffe, die Prüfung zu bestehen.", ["Ich hoffe, die Prüfung zu bestehen.", "Ich hoffe die Prüfung zu bestehen."], "Mismo sujeto (*ich*): se borra el sujeto de la segunda y el verbo va al final con *zu*."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error

@@ -16,6 +16,14 @@
       ["A Bia e eu *estamos* na praia", "somos", "Dónde están dos personas: *estar*. *Somos* diría quiénes son."],
       ["mas eu *estou* em casa", "sou", "*Em casa* dice dónde o cómo se siente: *estar em casa*."]
     ],
+    "i-01": [
+      ["Fernando Pessoa *é* um poeta português", "está", "Decir quién es alguien va con *ser*: *é um poeta*."],
+      ["e o mundo *está* bem assim", "é", "*Bem* va con *estar*: *está bem*. Con *ser* iría *bom*."],
+      ["Ricardo Reis *é* médico", "está", "La profesión va con *ser*: *é médico*, sin *um*."],
+      ["Os três não *são* pessoas reais", "somos", "Se habla de *os três*, ellos: *são*. *Somos* es «nosotros»."],
+      ["Um heterônimo não *é* um nome falso", "está", "Decir qué es una cosa: *ser*."],
+      ["*Somos* uma pessoa ou muitas", "São", "Viene de *E nós?*: la persona es *nós*, *somos*."]
+    ],
     "w-02": [
       ["A sala *tem* um sofá", "há", "Hay sujeto, *a sala*: va *ter*. *Há* quiere decir «hay» y no lleva sujeto."],
       ["*Há* também muitos livros", "Têm", "«Hay» no tiene plural: *há muitos livros*. *Têm* es «ellos tienen»."],
@@ -23,6 +31,14 @@
       ["*O* leite é para o café", "A", "*Leite* es masculino en portugués: *o leite*, al revés que «la leche»."],
       ["a gente vê *uma* árvore grande", "um", "*Árvore* es femenino: *uma árvore*, al revés que «un árbol»."],
       ["E os animais? *Há* só um", "Está", "«Hay uno solo»: *há*. *Está* ubica algo que ya se nombró."]
+    ],
+    "i-02": [
+      ["o Brasil tem três *capitais*", "capital", "Son tres: la *-l* pasa a *-is*, *capital → capitais*."],
+      ["é o retrato de *uma* época", "um", "*Época* es femenino, aunque venga detrás de *o retrato*."],
+      ["do açúcar, dos *portos*", "portas", "*Dos* pide masculino: *porto*, puerto. *Porta* es puerta."],
+      ["uma das grandes *portas* de entrada", "portos", "*Uma* pide femenino, y por ahí se entra: *porta*, puerta."],
+      ["e dos *primeiros* presidentes", "primeiras", "*Dos presidentes*: masculino plural, *primeiros*."],
+      ["É *o* sonho de uma nação", "a", "*Sonho* es masculino. La femenina es *nação*, que viene después."]
     ],
     "w-03": [
       ["*Na* esquina tem uma padaria", "À", "Dónde está algo: *em* + *a* = *na*. *À* es *a* + *a*, «a la»."],
@@ -32,6 +48,14 @@
       ["*Aos* domingos, a rua é das crianças", "Os", "«Los domingos» lleva *a*: *aos domingos*. *Os domingos* solo sería el sujeto."],
       ["há música *nos* bares da rua", "aos", "Dónde hay música: *em* + *os* = *nos*. *Aos* es «a los»."]
     ],
+    "i-03": [
+      ["o pânico está *nas* ruas", "das", "Dónde está el pánico: *em* + *as* = *nas*. *Das* es «de las»."],
+      ["a capital *de* um império", "do", "*Um* ya es el artículo: *de um império*. *Do* es *de* + *o*."],
+      ["está *no* centro da reconstrução", "do", "Dónde está: *em* + *o centro* = *no centro*."],
+      ["*Na* Europa, o terremoto", "À", "Dónde pasa: *em* + *a Europa* = *na*. *À* es «a la»."],
+      ["por que a dor *dos* inocentes", "nos", "De quién es el dolor: *de* + *os* = *dos*. *Nos* es «en los»."],
+      ["está debaixo *das* ruínas", "nas", "«Debajo de» es *debaixo de*: *de* + *as* = *das*."]
+    ],
     "w-04": [
       ["Há turistas franceses, ingleses, *alemães*", "alemãs", "Masculino, como *franceses* e *ingleses*: *alemão → alemães*. *Alemãs* es el femenino."],
       ["agora é um *pouco* carioca", "pouca", "*Um pouco* no cambia delante de un adjetivo, aunque se hable de Sofía."],
@@ -39,12 +63,30 @@
       ["há uma família *portuguesa*", "português", "*Família* es femenino: *-ês → -esa*, *portuguesa*."],
       ["tem um chapéu *amarelo* enorme", "amarela", "Lo amarillo es *o chapéu*, no la madre: masculino."]
     ],
+    "i-04": [
+      ["O país está *cansado*", "cansada", "Concuerda con *o país*, masculino."],
+      ["os jovens *portugueses* estão longe", "portuguesas", "*Os jovens*: masculino plural, *português → portugueses*."],
+      ["numa guerra *longa* e inútil", "longo", "*Guerra* es femenino: *numa guerra longa*."],
+      ["é o sinal *secreto*", "secreta", "Lo secreto es *o sinal*, no *uma canção*."],
+      ["oficiais jovens e *cansados* da guerra", "cansada", "Los cansados son *oficiais*, plural. *Da guerra* solo dice de qué."],
+      ["na rua com flores: cravos *vermelhos*", "vermelhas", "Lo rojo son *os cravos*, masculino. *Flores* es femenino en portugués."],
+      ["A revolução é quase *pacífica*", "pacífico", "Los sustantivos en *-ção* son femeninos: *a revolução pacífica*."]
+    ],
     "w-05": [
       ["É designer e *desenha* logotipos", "desenho", "Se habla de Sofía: *ela desenha*. *Desenho* es «yo dibujo», o «el dibujo»."],
       ["Depois, *bebe* um café forte", "beba", "*Beber* es de *-er*: *ela bebe*. La *-a* es de los verbos en *-ar*: *ela acorda*."],
       ["A Bia não trabalha *em* casa", "na", "La casa de uno va sin artículo: *em casa*, como en castellano."],
       ["a Bia *escreve* tudo num caderno", "escreva", "*Escrever* es de *-er*: *ela escreve*, con *-e*."],
       ["elas cozinham, *comem* na varanda", "comam", "*Comer* es de *-er*: *comem*. El *-am* es de los verbos en *-ar*, como *cozinham*."]
+    ],
+    "i-05": [
+      ["Portugal *cobra* um imposto", "cobre", "*Cobrar* es de *-ar*: *ele cobra*. *Cobre* es de *cobrir*, «tapa»."],
+      ["Um grupo de poetas, padres e oficiais *decide*", "decidem", "El que decide es *um grupo*: singular, aunque adentro sean muchos."],
+      ["que também *trabalha* como dentista", "trabalho", "*Ele trabalha*. *Trabalho* es «yo trabajo», o «el trabajo»."],
+      ["em troca, *recebe* o perdão", "recebo", "Se habla de Joaquim Silvério, él: *recebe*. *Recebo* es «yo»."],
+      ["os outros conspiradores *recebem*", "recebe", "*Os conspiradores* son varios: *recebem*."],
+      ["*morre* na forca", "morro", "*Ele morre*. *Morro* es «yo muero», o «cerro»."],
+      ["e *transforma* o alferes", "transformam", "La que lo transforma es *a república*: singular."]
     ],
     "w-06": [
       ["*põe* a prancha na areia", "pode", "Poner es *pôr*: *ele põe*. *Pode* es de *poder*."],
@@ -54,6 +96,15 @@
       ["\"*Posso*, sim!\", diz o João", "Pode", "Le preguntan *você pode?* y João contesta por él: *eu posso*."],
       ["todo mundo *aplaude*", "aplaudem", "*Todo mundo* es singular, aunque sean muchos: *aplaude*."]
     ],
+    "i-06": [
+      ["Antônio Vieira *diz* nos sermões", "digo", "*Ele diz*. *Digo* es «yo digo»."],
+      ["mas ninguém *quer* ouvir", "querem", "*Ninguém* es singular: *ninguém quer*."],
+      ["e *faz* uma coisa estranha", "faço", "*Ele faz*. *Faço* es «yo hago»."],
+      ["Os homens não *querem* ouvir?", "quer", "*Os homens* es plural: *querem*."],
+      ["Todos na igreja *veem* a mensagem", "vêm", "*Ver*: *eles veem*, con dos *e*. *Vêm* es de *vir*, «vienen»."],
+      ["Vieira *sabe* que as palavras", "conhece", "Saber un hecho: *saber que*. *Conhecer* va con personas y lugares."],
+      ["Fernando Pessoa *dá* a Vieira um título", "dão", "Lo da uno solo: *dá*. *Dão* es «dan»."]
+    ],
     "w-07": [
       ["*Às* nove e meia, ela tem", "São", "A qué hora pasa algo: *às nove e meia*. *São nove e meia* dice qué hora es."],
       ["*Na* terça, às duas da tarde", "A", "«El martes» lleva *em*: *em* + *a* = *na terça*."],
@@ -61,6 +112,15 @@
       ["as *duas* vão a um show", "dois", "Son dos mujeres, Sofía y Bia: *as duas*. *Dois* es masculino."],
       ["o ingresso custa *cento* e vinte reais", "cem", "*Cem* va solo; con algo detrás, *cento*: *cento e vinte*."],
       ["Dez *para* as dez", "menos", "Las diez menos diez = *dez para as dez*: lo que falta *para* la hora."]
+    ],
+    "i-07": [
+      ["Durante mais de *trezentos* anos", "trezentas", "Las centenas concuerdan: *anos* es masculino."],
+      ["*Em* 1850, uma lei proíbe", "No", "El año va con *em* solo: *em 1850*."],
+      ["Mas centenas de *milhares* de pessoas", "mil", "«Miles de» es *milhares de*. *Mil* cuenta sin *de*: *mil pessoas*."],
+      ["*No* domingo, dia 13", "Em", "El día de la semana lleva artículo: *em* + *o domingo* = *no*."],
+      ["A lei tem só *dois* artigos", "duas", "*Artigos* es masculino: *dois*. La femenina es *a lei*."],
+      ["Cerca de *setecentas* mil pessoas", "setecentos", "Concuerda con *pessoas*: *setecentas mil pessoas*."],
+      ["falta o *terceiro*", "três", "Es el que sigue a *o segundo*: ordinal, *terceiro*."]
     ],
     "w-08": [
       ["*Quem* vai?", "Qual", "Se pregunta por personas (*eu, o João e uns amigos*): *quem*. *Qual* elige una cosa."],
@@ -71,6 +131,15 @@
       ["Vou *tomar* um banho", "a tomar", "El futuro con *ir* va sin *a*: *vou tomar*, no como «voy a tomar»."],
       ["Onde *é* o encontro?", "está", "Dónde es un encuentro, una fiesta, una reunión: *ser*."]
     ],
+    "i-08": [
+      ["trabalhadores estão *aprendendo* a ler", "aprender", "Lo que está pasando: *estar* + gerundio."],
+      ["*Como* ele ensina?", "Quando", "La respuesta cuenta los pasos, no la hora: *como*."],
+      ["*O que* é um salário justo", "Qual", "Pide una definición: *o que é*. *Qual* elige entre varios."],
+      ["também *está* lendo o mundo", "é", "Con el gerundio va *estar*: *está lendo*."],
+      ["vai querer *mudar* o mundo", "mudando", "Detrás de *querer*, infinitivo: *querer mudar*."],
+      ["O governo vai *levar* o método", "levando", "*Ir* + infinitivo, y sin *a*: *vai levar*."],
+      ["Mas em 1964 *chega* um golpe", "chegam", "Llega uno solo, *um golpe*, aunque venga detrás del verbo."]
+    ],
     "w-09": [
       ["a Sofía e a Bia vão *a* Niterói", "ao", "*Niterói* va sin artículo: *a Niterói*. *Ao* tiene un *o* de más."],
       ["Pegam o metrô *em* Botafogo", "no", "*Botafogo* va sin artículo: *em Botafogo*. Distinto de *no Rio*."],
@@ -79,12 +148,29 @@
       ["Voltam *de* ônibus pela ponte", "em", "«En colectivo» = *de ônibus*: el transporte va con *de*."],
       ["a gente *volta* de barca", "voltamos", "*A gente* lleva el verbo en singular: *a gente volta*."]
     ],
+    "i-09": [
+      ["quatro navios saem *de* Lisboa", "para", "De dónde parten: *sair de*. Van para la India, no para Lisboa."],
+      ["e entram *no* oceano", "do", "Entrar en un lugar: *entrar em*, y *em* + *o* = *no*."],
+      ["passam *pelo* cabo da Boa Esperança", "para o", "Pasan por ahí y siguen: *por* + *o* = *pelo*."],
+      ["pela costa oriental *até* Melinde", "de", "Hasta dónde llegan: *até*. *De* diría de dónde salen."],
+      ["os navios chegam *a* Calicute", "de", "Adónde llegan: *chegar a*. *De* diría de dónde vienen."],
+      ["sem passar *pelas* mãos", "às", "*Passar por*: *por* + *as* = *pelas*."],
+      ["não volta *para* casa", "em", "Adónde vuelven: *voltar para casa*. *Em casa* es donde uno está."]
+    ],
     "w-10": [
       ["*Esta* aqui sou eu", "Aquela", "*Aqui* dice que está cerca de quien habla: *esta*. *Aquela* es la que está lejos."],
       ["aquela senhora de chapéu é a mãe *dele*", "dela", "Es la madre de él, *o meu pai*: *dele* concuerda con el dueño, no con *mãe*."],
       ["E *este* rapaz?", "isto", "Con un sustantivo detrás, *este*. *Isto* va solo: *o que é isto?*"],
       ["E *as suas fotos*, Sofía?", "as fotos dela", "Le habla a Sofía: *as suas*, «las tuyas». *Dela* sería de otra mujer."],
       ["*Nesta* estão os meus pais", "Esta", "«En esta están»: *em* + *esta* = *nesta*."]
+    ],
+    "i-10": [
+      ["*sua* família e toda a sua corte", "seu", "Concuerda con *família*, no con el príncipe."],
+      ["que invade o *seu* país", "sua", "*País* es masculino: *o seu país*."],
+      ["*Naquele* tempo o Brasil", "Neste", "Habla de entonces, no de ahora: *naquele tempo*."],
+      ["e *esta* cidade é a capital", "aquela", "*Agora* y *aqui*: lo que está cerca, *esta*."],
+      ["Esta terra é *nossa*", "nosso", "Concuerda con *terra*, no con los que hablan."],
+      ["e *aquele* filho é o seu", "aquilo", "Con un sustantivo va *aquele*; *aquilo* va solo."]
     ],
     "w-11": [
       ["a Sofía e a Bia *foram* a Paraty", "vão", "*No fim de semana passado*: ya pasó. *Ir* en perfeito: *foram*."],
@@ -94,6 +180,14 @@
       ["De tarde, *fizeram* um passeio", "fazem", "*Fazer* en pasado cambia de raíz: *fizeram*. *Fazem* es presente."],
       ["No domingo *choveu* o dia todo", "chove", "Se cuenta algo terminado, como *não ficaram tristes*: *choveu*."]
     ],
+    "i-11": [
+      ["Getúlio Vargas *governou* o Brasil", "governei", "Se habla de él: *-ou*. *Governei* es «yo goberné»."],
+      ["Para os adversários, *foi* só um ditador", "fui", "*Foi* es «él fue». *Fui*, aunque suene a «fue», es «yo fui»."],
+      ["os generais *tiraram* Vargas", "tirou", "Fueron los generales: plural, *tiraram*."],
+      ["os generais *exigiram* a renúncia", "exigiu", "*Os generais* son varios: *-iram*. *Exigiu* sería uno."],
+      ["Vargas *deu* um tiro", "dei", "*Dar*: *eu dei, ele deu*."],
+      ["O povo *saiu* às ruas", "saíram", "*O povo* es singular, aunque sea mucha gente: *saiu*."]
+    ],
     "w-12": [
       ["*se veste* e vai ao mercado", "veste", "Se viste a sí misma: *se vestir*, con el pronombre delante. *Veste* solo pide qué prenda."],
       ["*ponha* numa panela", "põe", "La receta escrita va con *anote*, *ponha*, *cozinhe*. *Põe* es de la charla."],
@@ -101,6 +195,15 @@
       ["*Espere* esfriar", "Espera", "Sigue la receta escrita: *-ar* cambia a *-e*, *espere*. *Espera* es de la charla."],
       ["passe manteiga nas mãos, *faça* bolinhas", "faz", "En la receta, como *passe*: el *eu faço* da *faça*. *Faz* es de la charla."],
       ["A Sofía *se diverte*", "diverte", "La que se divierte es ella: *se divertir*. *Diverte* solo es divertir a otro."]
+    ],
+    "i-12": [
+      ["*Imagine* Lisboa em 1871", "Imaginou", "Le habla al lector: imperativo de *você*. *Imaginou* contaría algo que pasó."],
+      ["jovens escritores *se* reúne", "nos", "*Um grupo*, tercera persona: *se reúne*. *Nos* es de *nós*."],
+      ["Eles *decidiram* falar em público", "decidimos", "*Eles*: *-iram*. *Decidimos* es «nosotros»."],
+      ["o governo se *assustou*", "assustaram", "*O governo* es uno: *-ou*."],
+      ["a proibição não *calou* o escritor", "calei", "La que no lo calló es *a proibição*: *-ou*. *Calei* es «yo»."],
+      ["*Esqueça* os livros de história", "Esqueceu", "Le pide algo al lector: imperativo. *Esqueceu* es «se olvidó»."],
+      ["*Leia* Eça", "Leio", "Otro pedido: *leia*. *Leio* es «yo leo»."]
     ],
     "w-13": [
       ["Ela não *foi* ao Sambódromo", "vai", "Va con *preferiu*: es pasado. *Ir* en perfeito: *foi*."],
@@ -110,6 +213,15 @@
       ["e o João, *uma* de sereia", "um", "Falta repetir *fantasia*, que es femenino: *uma (fantasia) de sereia*."],
       ["Amanhã a gente *vai* às Carmelitas", "vamos", "*A gente* va con el verbo en singular: *a gente vai*."]
     ],
+    "i-13": [
+      ["O exército alemão está *entrando*", "entrar", "Lo que está pasando: *estar* + gerundio."],
+      ["um navio *para a* América", "pela", "Adónde va: *para a América*. *Pela* sería el recorrido."],
+      ["O cônsul português *em* Bordeaux", "no", "Las ciudades casi nunca llevan artículo: *em Bordeaux*."],
+      ["vai *dar* vistos a todos", "dando", "*Ir* + infinitivo, sin *a*: *vai dar*."],
+      ["Milhares de pessoas *escaparam*", "escapou", "Son miles: plural, *escaparam*."],
+      ["em 2021, o nome *dele* entrou", "dela", "El nombre de Aristides: *de* + *ele* = *dele*."],
+      ["*Pense* nisso", "Penso", "Le habla al lector: imperativo de *você*. *Penso* es «yo pienso»."]
+    ],
     "w-14": [
       ["Ela gosta *do feijão preto*", "o feijão preto", "*Gostar* pide siempre *de*: *de* + *o feijão* = *do feijão*."],
       ["A Bia gosta *de* tudo", "em", "Todo lo que gusta va detrás de *de*: *gostar de tudo*."],
@@ -117,6 +229,14 @@
       ["A Sofía pensa *na* mãe dela", "da", "*Pensar* pide *em*: *em* + *a* = *na mãe*."],
       ["Acredito *em* você", "a", "«Te creo» = *acredito em você*: *acreditar* pide *em*, no *a*."],
       ["aqui você precisa *de feijoada*", "feijoada", "Necesitar algo es *precisar de*: con un sustantivo, el *de* no se cae."]
+    ],
+    "i-14": [
+      ["Não precisam *de remédio*", "remédio", "*Precisar* + una cosa pide *de*: *precisar de remédio*."],
+      ["A fábrica não gostou *do* resultado", "o", "*Gostar* pide siempre *de*: *de* + *o resultado* = *do resultado*."],
+      ["nunca se esqueceu *deles*", "neles", "*Esquecer-se de*: *de* + *eles*. *Neles* iría con *pensar*."],
+      ["as pessoas educadas não *gostam*", "gosta", "Las que gustan de algo son *as pessoas*: el verbo va en plural."],
+      ["Depende de quem tem a terra e *do* que planta", "o", "Sigue colgado de *depende*: *de quem…* y *do que…*."],
+      ["a ditadura *tirou* os direitos", "jogou", "*Tirar* es sacar. *Jogar* es tirar, y también jugar."]
     ],
     "w-15": [
       ["Quando a Dona Lúcia *era* menina", "foi", "La edad es el fondo de lo que se cuenta: imperfeito, *era menina*."],
@@ -126,12 +246,29 @@
       ["Um dia, o pai *chegou* em casa", "chegava", "*Um dia* abre un hecho único: perfeito, *chegou*."],
       ["O pai dela era músico e *tocava* violão", "tocou", "Su trabajo de entonces, no una noche sola: imperfeito, como *era*."]
     ],
+    "i-15": [
+      ["quem *mandava* ali era", "mandou", "El cuadro de la época, como *era*: imperfeito."],
+      ["e *deixava* rezar", "deixou", "Así gobernaba siempre, como *gostava* y *trazia*: imperfeito."],
+      ["*Fez* uma ponte enorme", "Fazia", "Un puente se hace una sola vez: perfeito, como *custou*."],
+      ["o conde *queria* duas coisas", "quis", "Lo que tenía en la cabeza ese día: imperfeito. Lo que hizo viene después: *prometeu*."],
+      ["A multidão *atravessou* a ponte", "atravessava", "Un paso del relato, y después otro: *atravessou, pagou*."],
+      ["Enquanto uns *riam*", "riram", "*Enquanto* pinta el fondo: imperfeito. Lo que irrumpe va en perfeito: *apareceu*."],
+      ["O conde *recuperou* uma parte", "recuperava", "Hecho terminado, como *voltou*: perfeito."]
+    ],
     "w-16": [
       ["comprou-*a* na hora", ["lhe", "la"], "Comprar algo, *a bolsa*: directo, *a*. El *la* solo va tras *-r, -s, -z*: *comprá-la*."],
       ["mostrou-*lhe* a bolsa", "o", "Mostrarle algo a alguien: *a bolsa* es lo que se muestra; João, *lhe*."],
       ["Você *me* conhece bem", "mim", "Pegado al verbo va *me*. *Mim* solo aparece tras preposición: *para mim*."],
       ["Vou buscá-*lo* agora", ["o", "lhe"], "*Buscar* + *o*: la *-r* se cae y el pronombre pasa a *lo*, *buscá-lo*."],
       ["está escrito \"eu *o* vi\"", "lhe", "Ver a alguien es directo: *eu o vi*. *Lhe* es para «a él»: *eu lhe disse*."]
+    ],
+    "i-16": [
+      ["nem *lhe* escrever", "o", "Escribirle a alguien: *a ele*, o sea *lhe*."],
+      ["mas não *as* explica", "lhes", "Lo que no explica son *as heresias*: directo, *as*."],
+      ["Uma universidade alemã *lhe* ofereceu", "o", "Ofrecerle algo a alguien: el cargo es lo ofrecido; a Bento va *lhe*."],
+      ["Ele *o* recusou", "lhe", "Rechazó *o cargo*: directo, *o*."],
+      ["Decidiu *mantê-lo*", "mantê-la", "Mantiene *o castigo*: masculino, *-lo*."],
+      ["tinha medo de *perdê-la*", "perdê-lo", "Lo que podía perder es *a permissão*: femenino, *-la*."]
     ],
     "w-17": [
       ["mais de dois milhões de pessoas *estarão* na praia", "estiveram", "La fiesta todavía no llegó (*já tem o plano*): futuro, *estarão*."],
@@ -142,6 +279,14 @@
       ["*farei* a trilha da Pedra da Gávea", "fiz", "Es una promesa para el año nuevo, como *falarei*: *fazer* da *farei*."],
       ["Surfar? *Veremos*!", "Vemos", "Habla de lo que va a pasar: futuro, *veremos*. *Vemos* es presente."]
     ],
+    "i-17": [
+      ["Portugal *tem* outro rei", "há", "Hay sujeto, *Portugal*: va *ter*. *Há* no lleva sujeto."],
+      ["*Voltará* numa manhã de nevoeiro", "Voltaria", "Es una promesa, no una hipótesis: futuro, *-rá*."],
+      ["e Portugal *será* livre", "seria", "Sigue la profecía: *voltará, trará, será*. *Seria* pondría una condición."],
+      ["os homens de Canudos ainda *cantavam*", "cantaram", "*Ainda* y una costumbre: imperfeito."],
+      ["Vocês *dirão* que isso", "darão", "*Dizer* pierde la *-ze-*: *dirão*. *Darão* es de *dar*."],
+      ["«vocês *verão*»", "virão", "*Ver* → *verão*, «van a ver». *Virão* es de *vir*, «van a venir»."]
+    ],
     "w-18": [
       ["chega ao Rio *na* sexta", "a", "«El viernes» = *na sexta*: *em* + *a*."],
       ["Eu gostaria *de reservar* um quarto", "reservar", "*Gostar* pide *de* también para pedir: *gostaria de reservar*."],
@@ -151,6 +296,14 @@
       ["Eu *iria* ao boteco da esquina", "irei", "Aconseja: «yo iría». *Irei* es «iré», y el que va no es él."],
       ["Muito *obrigada*", "obrigado", "La que agradece es Sofía: *obrigada* concuerda con quien habla."]
     ],
+    "i-18": [
+      ["Eles *escolheriam* para chefe", "escolheram", "En su lugar harían otra cosa: condicional. *Escolheram* diría que ya eligieron."],
+      ["não *aguentariam*: pegariam", "aguentaram", "Ellos, en ese lugar: hipótesis. *-riam* imagina, *-ram* cuenta."],
+      ["ou *poriam* fogo nas casas", "puseram", "*Pôr* hace *poriam*. *Puseram* es «pusieron», y nadie quemó nada."],
+      ["como faziam os seus vizinhos, *seria* civilizado", "foi", "Pregunta qué pensarías vos, no cuenta un hecho: *seria*."],
+      ["tudo isso não *estaria* nada mal", "esteve", "La ironía suaviza: «no estaría nada mal». *Esteve* contaría algo que pasó."],
+      ["O que eles *achariam* estranho", "acharam", "Hoy no están acá: hipótesis. *Acharam* fue en 1562."]
+    ],
     "w-19": [
       ["São Paulo é *maior* do que o Rio", "mais grande", "*Grande* tiene su propio comparativo: *maior*, nunca *mais grande*."],
       ["com mais *de* onze milhões", "do que", "Delante de una cantidad, *mais de*. *Mais do que* compara dos cosas."],
@@ -158,6 +311,13 @@
       ["O Rio é menor, *mas* é lindíssimo", "mais", "«Pero» es *mas*, sin *i*. *Mais* quiere decir «más»."],
       ["trabalham *tanto* quanto os cariocas", "tão", "Con un verbo, *tanto quanto*. *Tão* va delante de un adjetivo: *tão grande quanto*."],
       ["em São Paulo a pizza é *melhor*", "mais boa", "*Bom / boa* hace *melhor*; *mais boa* es error, como «más buena»."]
+    ],
+    "i-19": [
+      ["conhecia aquela terra *melhor* do que", "maior", "Cómo la conocía: *melhor*, de *bem*. *Maior* es «más grande»."],
+      ["foi a guerra *mais* difícil da África", "muito", "*A guerra… da África*: superlativo, *mais*. *Muito difícil* pediría *uma guerra*."],
+      ["muito menos armas *do que* eles", "quanto", "*Menos… do que*. *Quanto* va con *tão* o con *tanto*."],
+      ["é uma das *melhores* coisas", "melhor", "Concuerda con *coisas*: *as melhores coisas*."],
+      ["*tão* útil quanto uma enxada", "tanto", "Delante de un adjetivo va *tão*: *tão útil quanto*."]
     ],
     "w-20": [
       ["Ontem *nada deu* certo", "nada não deu", "Con *nada* delante del verbo no hace falta *não*: *nada deu certo*."],
@@ -168,6 +328,14 @@
       ["\"*Todo* mundo tem um dia assim", "Tudo", "Delante de un sustantivo (*mundo*), *todo*. *Tudo* va solo."],
       ["A Sofía comeu *tudo*", "todo", "Solo, sin sustantivo detrás: *tudo*. *Todo* acompaña: *todo dia*."]
     ],
+    "i-20": [
+      ["não há *nenhum* problema", "nada", "Con sustantivo, *nenhum*: *nenhum problema*. *Nada* va solo."],
+      ["E aí apareciam *todos* os problemas", "tudo", "Con sustantivo, *todos*. *Tudo* va solo y no cambia."],
+      ["pedir *alguma* coisa", "nenhuma", "No hay negación en la frase: *alguma coisa*, «algo»."],
+      ["também não ajudou em *nada*", "algo", "Con *não* delante, la palabra que sigue también niega: *nada*."],
+      ["e não mudaram *tudo*", "todo", "No hay sustantivo detrás: *tudo*."],
+      ["Quando *alguém* diz", "ninguém", "Una persona cualquiera, sin negación: *alguém*."]
+    ],
     "w-21": [
       ["porque tenho *recebido* projetos", "recebidos", "Con *ter*, el participio no cambia, aunque *projetos* sea plural."],
       ["*Tenho* estudado português", "Tinha", "Lo viene haciendo hasta hoy: *tenho estudado*. *Tinha estudado* es antes de otro pasado."],
@@ -176,6 +344,14 @@
       ["a Bia já *tinha feito* o jantar", ["fez", "tem feito"], "La cena estaba hecha antes de *quando voltei*: *tinha feito*, «había hecho»."],
       ["*tem chovido* muito", "tinha chovido", "Llueve hasta hoy, como *tem estado estranho*: *tem chovido*, «viene lloviendo»."],
       ["nunca *tinha visto* um março assim", "tem visto", "Antes de este marzo, nunca: *tinha visto*. *Tem visto* sería «viene viendo»."]
+    ],
+    "i-21": [
+      ["*tinham* se encontrado toda semana", "têm", "Fue antes de que saliera el libro: *tinham* + participio, «se habían»."],
+      ["tudo o que a ditadura *tinha* calado", "tem", "«Había callado», hasta ese libro: *tinha calado*. *Tem calado* seguiría hoy."],
+      ["e as três tinham *escrito* tudo", "escritas", "Con *ter*, el participio no cambia, aunque sean tres."],
+      ["o juiz *decidiu* que", "decidia", "Un hecho con fecha, el 7 de mayo: perfeito."],
+      ["muita gente *tem* procurado", "tinha", "*Desde então* y hasta hoy: *tem procurado*, «viene buscando»."],
+      ["e o segredo tem *resistido*", "resistindo", "*Tem* pide participio. El gerundio va con *está*."]
     ],
     "w-22": [
       ["O Cristo Redentor *foi* inaugurado em 12", "está", "Cuenta la acción, con su fecha: *ser* + participio, *foi inaugurado*."],
@@ -284,7 +460,7 @@
     "w-35": [
       ["referiu-se *ao* brasileiro", "o", "*Referir-se* pide *a*: *a* + *o brasileiro* = *ao*."],
       ["age *pelo* coração", "para o", "Lo que lo mueve va con *por*: *pelo coração*, *pela regra*. *Para o* sería la meta."],
-      ["prefere a intimidade *à* distância", "do que a", "*Preferir* una cosa *a* otra: *a* + *a distância* = *à*. Nunca *do que*."],
+      ["prefere a intimidade *à* distância", "do que a", "*Preferir* una cosa *a* otra: *a* + *a distância* = *à*. *Do que* es del habla."],
       ["o chefe que ajuda *os* amigos", "aos", "*Ajudar alguém* va sin *a*, también con personas: *ajuda os amigos*."],
       ["a Sofía assistiu *a uma* palestra", "uma", "*Assistir* con el sentido de ver pide *a*, en la norma: *assistiu a uma palestra*."],
       ["namorou *a* ideia de escrever", "com a", "*Namorar* va directo, sin *com*: *namorou a ideia*."],

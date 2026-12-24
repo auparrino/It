@@ -135,16 +135,19 @@
   }
   /* Before a mission not done yet, unless turned off: the first time that
      week for its group; and once more, «¿Te sirvió?», if it got no 👍/👎
-     the first time (the learner has tried it by then).  One a day at most:
-     four sheets in a row, one per step, are a toll and not an advice. */
+     the first time (the learner has tried it by then).  One every six days at
+     most: who opens the app three days a week met one each time, and a sheet
+     in the way at every start is a toll and not an advice. */
+  var CADA = 6;
+  function hace(day, now) { var d = String(day).split("-"), n = new Date(now || Date.now()); return Math.round((new Date(n.getFullYear(), n.getMonth(), n.getDate()) - new Date(+d[0], d[1] - 1, +d[2])) / 864e5); }
   function hoy(now) { var d = new Date(now || Date.now()); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
   function shouldShow(state, week, kind, done, now) {
     if (!state || done || !pick(week, kind)) return false;
     // the first day is for starting: an advice means something once there is work to look back on
     if ((week || 1) <= 1 && !((state.totals || {}).attempts >= 30)) return false;
-    if (state.strat && (state.strat.off || state.strat.day === hoy(now))) return false;
+    if (state.strat && (state.strat.off || (state.strat.day && hace(state.strat.day, now) < CADA))) return false;
     var n = times(state, week, kind);
-    return n === 0 || (n === 1 && !voted(state, week, kind));
+    return n === 0;      // once: the second time, with the same text, was in the way
   }
   function seen(state, week, kind, now) {
     var s = ensure(state), k = key(week, kind);

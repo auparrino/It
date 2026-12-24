@@ -38,7 +38,7 @@
  "questions": [
   ["Perché la famiglia di Dario è venuta a Bologna?", ["Per il compleanno di Dario", "Per il matrimonio della sorella", "Per vedere la radio", "Per le vacanze di Natale"], "Per il compleanno di Dario"],
   ["Chi è Sofia?", ["La cugina di Dario", "La figlia della sorella di Dario", "La zia di Dario, sorella del padre", "La moglie di Dario"], "La figlia della sorella di Dario"],
-  ["Dove hanno mangiato?", ["A casa di Dario, in cucina", "In un'osteria vicino alla casa di Dario", "In un ristorante di Napoli", "Nella sala della radio"], "In un'osteria vicino alla casa di Dario"]
+  ["Dove hanno mangiato?", ["A casa di Dario, in cucina", "In un'osteria vicino a casa sua", "In un ristorante di Napoli", "Nella sala della radio"], "In un'osteria vicino a casa sua"]
  ],
  "info": [
   ["Il padre di Dario ha cucinato.", true],

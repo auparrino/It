@@ -37,7 +37,7 @@
  },
  "questions": [
   ["Secondo Dario, perché Napoli è migliore per mangiare?", ["Perché la pizza e il caffè sono i migliori", "Perché i ristoranti sono più eleganti", "Perché ci sono più mercati del pesce", "Perché i tortellini napoletani sono famosi"], "Perché la pizza e il caffè sono i migliori"],
-  ["Che cosa dice Sara delle sere di Bologna?", ["Che alle dieci di sera non c'è nessuno", "Che in via del Pratello alle dieci la sera comincia", "Che è più caotica di quella di Napoli", "Che è troppo cara per gli studenti"], "Che in via del Pratello alle dieci la sera comincia"],
+  ["Che cosa dice Sara delle sere di Bologna?", ["Che alle dieci di sera non c'è nessuno", "Che alle dieci la sera comincia", "Che sono più caotiche che a Napoli", "Che sono care per gli studenti"], "Che alle dieci la sera comincia"],
   ["Come finisce la sfida?", ["Vince Napoli", "Vince Bologna", "Finisce in pareggio", "Non vota nessuno degli ascoltatori"], "Finisce in pareggio"]
  ],
  "info": [

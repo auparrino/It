@@ -168,7 +168,7 @@
       // Three places (4.0): the path of the week, the library with everything, and the profile
       tabs: [["oggi", "🧭", "Trilha"], ["biblio", "📚", "Biblioteca"], ["io", "👤", "Eu"]],
       // The steps of the path (docs/js/camino.js)
-      steps: { leccion: "Lição", palabras: "Palavras e frases", practica: "Prática", duelo: "Duelo", historia: "A história", leer: "Leia", escucha: "Escuta", escribir: "Escreva", dilema: "O dilema", repaso: "Revisão", jefe: "A prova" },
+      steps: { leccion: "Lição", palabras: "Palavras e frases", practica: "Prática", duelo: "Duelo", caso: "O caso", enigma: "O enigma", enredo: "O nó", historia: "A história", leer: "Leia", escucha: "Escuta", escribir: "Escreva", dilema: "O dilema", repaso: "Revisão", jefe: "A prova" },
       // Treino and Ler left the bar in 3.4 (their content lives in each week); still screens, reached from Eu
       allTabs: [["frasi", "🏄", "Treino"], ["leggi", "📖", "Ler"]],
       today: "Trilha", train: "Treino", read: "Ler", me: "Eu",

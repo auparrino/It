@@ -50,14 +50,16 @@
         gloss: { magra: "flaca", tonta: "mareada", sangue: "sangre", arruma: "(tudo se arruma) todo se arregla", turma: "curso, camada",
                  repente: "(de repente) de golpe", trazendo: "trayendo", vidro: "frasco de vidrio", cobra: "víbora", mínima: "mínima", pega: "agarra", pinça: "pinza", segurar: "sostener", inteira: "entera" },
         questions: [
-          ["¿Qué problema hay con la edad de Nise?", ["no llega a la que pide la facultad", "es demasiado grande para empezar", "nadie sabe cuándo nació"], "no llega a la que pide la facultad"],
-          ["¿Qué trae el ayudante?", ["un frasco con una víbora adentro", "una caja con pinzas nuevas", "los papeles de los alumnos"], "un frasco con una víbora adentro"],
-          ["¿Qué le pide el profesor a Nise?", ["que sostenga la víbora con las manos", "que salga de la clase", "que explique qué animal es"], "que sostenga la víbora con las manos"]
+          ["¿Qué problema hay con la edad de Nise?", ["es mayor que la de sus compañeros", "no llega a la que pide la facultad", "pasa la edad máxima de la facultad"], "no llega a la que pide la facultad"],
+          ["¿Qué trae el ayudante?", ["un frasco con una víbora", "una pinza para la clase", "los papeles de Nise"], "un frasco con una víbora"],
+          ["¿Qué le pide el profesor a Nise?", ["que mire de cerca la víbora", "que agarre el frasco con una pinza", "que sostenga la víbora"], "que sostenga la víbora"]
         ],
         vf: [
           ["Nise fica tonta com sangue.", "verdadeiro"],
-          ["Há outras mulheres na turma de Nise.", "falso"],
-          ["Pirajá da Silva tem filhas.", "não se diz"]
+          ["Há outras mulheres na turma de Nise.", "falso", "Na sala há mais de 150 homens e uma mulher"],
+          ["Pirajá da Silva tem filhas.", "não se diz"],
+          ["A idade de Nise nos papéis não está certa.", "verdadeiro"],
+          ["Os homens da turma têm medo da cobra.", "não se diz"]
         ],
         hunt: { label: "Tocá los gerundios (lo que está pasando)", targets: ["dando", "trazendo", "olhando", "esperando"] },
         guess: { q: "¿Qué hace Nise?", options: ["sale del aula sin decir nada", "estira los brazos y agarra la víbora", "le pide a un compañero que la agarre"], right: 1 },
@@ -75,14 +77,16 @@
           "Em 1932, vai mudar de casa. O quarto novo fica de frente para o mar. Só há um detalhe: fica dentro de um hospício.",
         gloss: { estende: "estira", braços: "brazos", médica: "médica", doente: "enfermo", dinheiro: "plata, dinero", medicina: "medicina", poeta: "poeta", poesia: "poesía", cobra: "víbora", morre: "muere", pianos: "pianos", pegam: "toman", navio: "barco", lendo: "leyendo", mudar: "(mudar de casa) mudarse", hospício: "hospicio, manicomio", firme: "firme" },
         questions: [
-          ["¿Qué plan tiene el padre?", ["irse a vivir a París", "comprar una casa en Maceió", "abrir un diario en Río"], "irse a vivir a París"],
-          ["¿Por qué la familia vende los pianos?", ["porque muere el padre y no hay plata", "porque la madre no toca más", "porque se van todos a Francia"], "porque muere el padre y no hay plata"],
-          ["¿Qué tiene de raro el cuarto nuevo?", ["está adentro de un hospicio", "está lejos del mar", "es de Manuel Bandeira"], "está adentro de un hospicio"]
+          ["¿Qué plan tiene el padre?", ["mudarse todos a Río", "irse a vivir a París", "comprar una casa en Maceió"], "irse a vivir a París"],
+          ["¿Por qué la familia vende los pianos?", ["porque se van a París", "porque se muere el padre", "porque enferma la madre"], "porque se muere el padre"],
+          ["¿Qué tiene de raro el cuarto nuevo?", ["está dentro de un hospicio", "tiene de vecino a un poeta", "da a la casa de un comunista"], "está dentro de un hospicio"]
         ],
         vf: [
           ["Nise viaja para o Rio com Mário.", "verdadeiro"],
-          ["A família vai morar em Paris.", "falso"],
-          ["Manuel Bandeira escreve um poema para Nise.", "não se diz"]
+          ["A família vai morar em Paris.", "falso", "Ninguém viaja para Paris"],
+          ["Manuel Bandeira escreve um poema para Nise.", "não se diz"],
+          ["Nise fica em Maceió depois da morte do pai.", "falso", "Eu não fico aqui"],
+          ["O pai de Nise é médico.", "falso", "Faustino, professor e jornalista"]
         ],
         hunt: { label: "Tocá el futuro del habla: vai y el infinitivo que lo sigue", targets: ["vai", "morar", "pagar", "mudar"], neutral: ["comprar"] },
         guess: { q: "¿Qué va a descubrir Nise viviendo en el hospicio?", options: ["que los libros de psiquiatría se equivocan", "que los médicos cobran sin trabajar", "que su padre estuvo internado ahí"], right: 0 },
@@ -100,14 +104,16 @@
         gloss: { hospício: "hospicio, manicomio", internadas: "internadas", sentimentos: "sentimientos", moça: "chica", corredor: "pasillo",
                  funcionária: "empleada", lavanderia: "lavadero", palavra: "palabra", peignoir: "(francés) bata de casa" },
         questions: [
-          ["¿Qué dicen los libros sobre esos enfermos?", ["que no tienen sentimientos", "que no saben idiomas", "que caminan demasiado"], "que no tienen sentimientos"],
-          ["¿Qué hace Luiza todos los días?", ["le lleva el desayuno a Nise", "camina por el pasillo", "escribe la lista de ropa"], "le lleva el desayuno a Nise"],
-          ["¿Cuándo se detiene la chica del pasillo?", ["cuando la empleada escribe «peignoir»", "cuando Nise se le acerca y le habla", "cuando llega el desayuno"], "cuando la empleada escribe «peignoir»"]
+          ["¿Qué dicen los libros sobre esos enfermos?", ["que no paran de caminar", "que no hablan con nadie", "que no sienten nada"], "que no sienten nada"],
+          ["¿Qué hace Luiza todos los días?", ["le lleva el desayuno", "la acompaña al otro edificio", "camina con ella por el pasillo"], "le lleva el desayuno"],
+          ["¿Cuándo se detiene la chica del pasillo?", ["cuando ve una palabra escrita", "cuando Nise le habla de cerca", "cuando le piden la ropa sucia"], "cuando ve una palabra escrita"]
         ],
         vf: [
           ["Nise vai a pé até o prédio da neurologia.", "verdadeiro"],
-          ["A moça do corredor responde a Nise.", "falso"],
-          ["Luiza vem de uma família rica.", "não se diz"]
+          ["A moça do corredor responde a Nise.", "falso", "A moça não responde. Passa pela médica e continua"],
+          ["Luiza vem de uma família rica.", "não se diz"],
+          ["Nise fala com as doentes do hospício.", "verdadeiro"],
+          ["O quarto de Nise tem poucos móveis.", "verdadeiro"]
         ],
         hunt: { label: "Tocá las contracciones de por + artículo", targets: ["pelo", "pela"] },
         guess: { q: "¿Qué hace la chica con la lista?", options: ["la rompe en pedazos", "corrige un error de francés", "escribe ahí su propio nombre"], right: 1 },
@@ -126,14 +132,16 @@
         gloss: { moça: "chica", palavra: "palabra", erro: "error", ideia: "idea", serviço: "servicio", medicina: "medicina", concurso: "concurso (examen para un cargo público)", hospício: "hospicio", mudando: "cambiando", revolta: "sublevación",
                  inimigos: "enemigos", enfermeira: "enfermera" },
         questions: [
-          ["¿Qué piensa Nise después de lo de la palabra?", ["que el problema está en los libros", "que la chica tiene que irse a Francia", "que la empleada no sabe leer"], "que el problema está en los libros"],
-          ["¿Qué ve la enfermera sobre la mesa?", ["libros de Marx, entre otros", "cartas de la policía", "plata del hospital"], "libros de Marx, entre otros"],
-          ["¿A quién le avisa la enfermera?", ["al director", "a Mário", "a los pacientes"], "al director"]
+          ["¿Qué piensa Nise después de lo de la palabra?", ["que el problema está en la palabra", "que el problema está en los libros", "que la chica ya no tiene problemas"], "que el problema está en los libros"],
+          ["¿Qué ve la enfermera sobre la mesa?", ["unos papeles del Partido", "una carta de la Unión Femenina", "algunos libros de Marx"], "algunos libros de Marx"],
+          ["¿A quién le avisa la enfermera?", ["a la policía", "al director", "al gobierno"], "al director"]
         ],
         vf: [
           ["A moça sabe francês.", "verdadeiro"],
-          ["Em 1933, Nise perde o concurso.", "falso"],
-          ["A enfermeira também lê livros de Marx.", "não se diz"]
+          ["Em 1933, Nise perde o concurso.", "falso", "ela faz um concurso difícil e ganha o lugar"],
+          ["A enfermeira também lê livros de Marx.", "não se diz"],
+          ["Nise vai a todas as reuniões do Partido Comunista.", "falso", "Nise vai a poucas reuniões do Partido Comunista"],
+          ["A moça do corredor vai embora do hospício.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos de movimiento", targets: ["volta", "vai", "entra", "sai", "chega"] },
         guess: { q: "¿Qué le espera a Nise?", options: ["pierde el puesto, pero sigue libre", "un barco que la saca del país", "más de un año presa, sin juicio"], right: 2 },
@@ -153,14 +161,16 @@
                  judia: "judía", grávida: "embarazada", companheiro: "compañero, pareja", revolta: "sublevación", preso: "preso", pavilhão: "pabellón", amizade: "amistad", chefe: "jefe", democracia: "democracia", ideias: "ideas",
                  pálida: "pálida", magra: "flaca", vergonha: "vergüenza", apelido: "sobrenombre", prisão: "cárcel" },
         questions: [
-          ["¿De qué acusan a Nise?", ["de tener ideas contra la democracia", "de ayudar a escapar a Olga", "de maltratar a los pacientes"], "de tener ideas contra la democracia"],
-          ["¿Cómo es el primer encuentro con Graciliano?", ["con vergüenza y casi sin hablar", "largo, con risas y poesía", "una pelea por política"], "con vergüenza y casi sin hablar"],
-          ["¿A quién viene a buscar la policía?", ["a Olga", "a Nise", "a Graciliano"], "a Olga"]
+          ["¿De qué acusan a Nise?", ["de ayudar a escapar a Olga", "de ideas contra la democracia", "de esconder a los rebeldes"], "de ideas contra la democracia"],
+          ["¿Cómo es el primer encuentro con Graciliano?", ["largo, con charla sobre Alagoas", "con vergüenza, casi sin hablar", "corto, porque llega la policía"], "con vergüenza, casi sin hablar"],
+          ["¿A quién viene a buscar la policía?", ["a Nise", "a Olga", "a Elisa"], "a Olga"]
         ],
         vf: [
           ["Olga está grávida.", "verdadeiro"],
-          ["Há um juiz e um processo contra Nise.", "falso"],
-          ["Graciliano escreve cartas para Olga.", "não se diz"]
+          ["Há um juiz e um processo contra Nise.", "falso", "Não há juiz nem processo, só uma frase"],
+          ["Graciliano escreve cartas para Olga.", "não se diz"],
+          ["Elisa Berger também está grávida.", "não se diz"],
+          ["Nise sabe falar alemão.", "não se diz"]
         ],
         hunt: { label: "Tocá los posesivos (sua, seu…, dela)", targets: ["sua", "seu", "suas", "dela"] },
         guess: { q: "¿Qué hacen los presos cuando vienen por Olga?", options: ["protestan, para que no se la lleven", "la esconden en la sala de los varones", "se quedan callados, por miedo"], right: 0 },
@@ -177,14 +187,16 @@
         gloss: { presos: "presos", protestam: "protestan", pavilhão: "pabellón", adianta: "(não adianta) no sirve de nada", navio: "barco", prisão: "cárcel", estranha: "rara", pega: "toma",
                  bonde: "tranvía", ministro: "ministro", processo: "(acá) causa judicial", necessidade: "necesidad", mania: "manía", embora: "(ir embora) irse" },
         questions: [
-          ["¿A dónde llevan a Olga?", ["a la Alemania de Hitler", "a otra cárcel de Río", "a Maceió"], "a la Alemania de Hitler"],
-          ["¿Qué hace Nise cuando sale?", ["sube y baja de cualquier tranvía", "vuelve al hospital a trabajar", "busca a la enfermera"], "sube y baja de cualquier tranvía"],
-          ["¿Qué es la «manía de libertad»?", ["la necesidad de ir y bajar donde quiere", "las ganas de volver a su cuarto", "el nombre de un barrio lindo"], "la necesidad de ir y bajar donde quiere"]
+          ["¿A dónde llevan a Olga?", ["a otra cárcel de Río", "a una cárcel de Alemania", "a su casa, en Alemania"], "a una cárcel de Alemania"],
+          ["¿Qué hace Nise cuando sale?", ["toma cualquier tranvía", "vuelve a su trabajo", "busca el barrio de su casa"], "toma cualquier tranvía"],
+          ["¿Qué es la «manía de libertad»?", ["el miedo de volver a la cárcel", "las ganas de elegir a dónde ir", "el nombre de un tranvía"], "las ganas de elegir a dónde ir"]
         ],
         vf: [
           ["Nise sai da prisão em junho de 1937.", "verdadeiro"],
-          ["Para Nise, o bairro Alegria é muito bonito.", "falso"],
-          ["Mário espera Nise na porta da prisão.", "não se diz"]
+          ["Para Nise, o bairro Alegria é muito bonito.", "falso", "O bairro é horrível, conta ela, mas isso não importa"],
+          ["Mário espera Nise na porta da prisão.", "não se diz"],
+          ["Nise passa mais de um ano na prisão.", "verdadeiro"],
+          ["Olga volta ao Brasil com a filha.", "falso", "A mãe nunca volta"]
         ],
         hunt: { label: "Tocá los demostrativos (solos o contraídos)", targets: ["aquele", "este", "nesse", "isso", "essa"] },
         guess: { q: "¿Qué hace Nise para no volver a la cárcel?", options: ["se va a vivir a otro país", "le pide perdón al gobierno", "pasa años lejos y sin hacer ruido"], right: 2 },
@@ -202,14 +214,16 @@
         gloss: { barulho: "ruido", companheiro: "compañero", hospício: "hospicio", prisão: "(acá) detención", enfermeira: "enfermera", bateu: "(bateu nela) le pegó",
                  apertou: "apretó", botão: "botón", filósofo: "filósofo", notícia: "noticia", colega: "colega", tratamentos: "tratamientos", ideias: "ideas", soube: "se enteró de" },
         questions: [
-          ["¿Quién acompaña a Nise en esos años, en los libros?", ["Spinoza", "Marx", "Graciliano Ramos"], "Spinoza"],
-          ["¿Qué hizo Luiza cuando se enteró de lo de Nise?", ["le pegó a la enfermera", "le escribió una carta", "se escapó del hospicio"], "le pegó a la enfermera"],
-          ["¿Qué le muestra el colega a Nise?", ["un tratamiento con descargas", "un taller nuevo", "un cuarto con vista al mar"], "un tratamiento con descargas"]
+          ["¿Quién acompaña a Nise en esos años, en los libros?", ["Spinoza", "Marx", "Graciliano"], "Spinoza"],
+          ["¿Qué hizo Luiza cuando se enteró de lo de Nise?", ["le pegó a la enfermera", "le pidió ayuda a la enfermera", "le escribió una carta a Nise"], "le pegó a la enfermera"],
+          ["¿Qué le muestra el colega a Nise?", ["un botón para pedir ayuda", "una sala de enfermos graves", "un tratamiento con descargas"], "un tratamiento con descargas"]
         ],
         vf: [
           ["Nise voltou ao serviço público em 1944.", "verdadeiro"],
-          ["Nesses anos, Nise trabalhou num hospital público do Norte.", "falso"],
-          ["Luiza saiu do hospício em 1937.", "não se diz"]
+          ["Nesses anos, Nise trabalhou num hospital público do Norte.", "falso", "não trabalhou em nenhum hospital público"],
+          ["Luiza saiu do hospício em 1937.", "não se diz"],
+          ["O hospital novo não fica perto do mar.", "verdadeiro"],
+          ["Mário também voltou ao serviço público.", "não se diz"]
         ],
         hunt: { label: "Tocá los perfeitos irregulares (de ir, fazer, ter, saber, querer, trazer)", targets: ["foi", "fez", "teve", "soube", "quis", "trouxeram"] },
         guess: { q: "¿Qué hace Nise?", options: ["aprieta el botón y después se arrepiente", "se niega a apretar el botón", "pide unos días para estudiar el aparato"], right: 1 },
@@ -228,14 +242,16 @@
         gloss: { aperto: "aprieto", palavras: "palabras", cena: "escena", rebelde: "rebelde", insulina: "insulina (se usaba para provocar un coma)", aplicou: "aplicó", glicose: "glucosa", setor: "sector", técnicas: "técnicas",
                  terapia: "terapia", varrer: "barrer", chão: "piso", tecidos: "telas", linhas: "hilos", bordados: "bordados", funcionário: "empleado", mandou: "mandó" },
         questions: [
-          ["¿Por qué Nise dejó de usar la insulina?", ["porque a una paciente le costó despertar", "porque era muy cara para el hospital", "porque el director la prohibió"], "porque a una paciente le costó despertar"],
-          ["¿Qué era hasta entonces la terapia ocupacional?", ["barrer y limpiar baños", "pintar y bordar", "leer y conversar"], "barrer y limpiar baños"],
-          ["¿Dónde se acerca el empleado a Nise?", ["en la fiesta de los bordados", "en la oficina del director", "al lado de la cama de un paciente"], "en la fiesta de los bordados"]
+          ["¿Por qué Nise dejó de usar la insulina?", ["porque una paciente no despertaba", "porque una paciente se murió", "porque el director se la prohibió"], "porque una paciente no despertaba"],
+          ["¿Qué era hasta entonces la terapia ocupacional?", ["coser y vender bordados", "barrer y limpiar baños", "pintar y mostrar cuadros"], "barrer y limpiar baños"],
+          ["¿Dónde se acerca el empleado a Nise?", ["en la oficina del director", "en la fiesta de los bordados", "en la puerta del hospital"], "en la fiesta de los bordados"]
         ],
         vf: [
           ["Nise aceitou o trabalho na terapia ocupacional.", "verdadeiro"],
-          ["Nise apertou o botão uma vez.", "falso"],
-          ["O funcionário comprou um bordado.", "não se diz"]
+          ["Nise apertou o botão uma vez.", "falso", "— Não aperto!"],
+          ["O funcionário comprou um bordado.", "não se diz"],
+          ["Muitos médicos trabalharam na terapia ocupacional antes de Nise.", "falso", "Nenhum médico trabalhou ali antes dela"],
+          ["A paciente da insulina morreu.", "falso", "Finalmente, a mulher acordou"]
         ],
         hunt: { label: "Tocá los perfeitos regulares de una sola persona (-ou, -eu, -iu)", targets: ["contou", "começou", "aplicou", "acordou", "mandou", "trabalhou", "aceitou", "abriu", "entrou", "olhou", "mudou"], neutral: ["disse", "deu", "quis", "foi", "fizeram", "fez", "trabalharam", "houve"] },
         guess: { q: "¿Qué le pregunta el empleado?", options: ["si puede pasarse a la sala de costura", "si no quiere abrir un taller de pintura", "si los bordados se venden afuera"], right: 1 },
@@ -254,14 +270,16 @@
         gloss: { ateliê: "taller de artista", rapaz: "muchacho", ensine: "enseñe", tintas: "pinturas (los colores)", modelos: "modelos", mostre: "muestre", revistas: "revistas", espere: "espere",
                  regras: "reglas", enfermarias: "salas del hospital", chapéu: "sombrero", riu: "se rio", bonecas: "muñecas", caixas: "cajas", embaixo: "debajo", paredes: "paredes", operário: "obrero", oficina: "taller (de oficio)", percebeu: "se dio cuenta de", canto: "(o canto do olho) el rabillo del ojo", internado: "internado", aceitou: "aceptó" },
         questions: [
-          ["¿De quién fue la idea del taller?", ["cada uno lo contó a su manera", "del director del hospital", "de Emygdio"], "cada uno lo contó a su manera"],
-          ["¿Qué tiene que hacer el que enseña?", ["mostrar la técnica y no corregir", "dar modelos para copiar", "elegir los colores de cada uno"], "mostrar la técnica y no corregir"],
-          ["¿Qué guarda Carlos debajo de la cama?", ["dibujos en cajas de zapatos", "muñecas de tela", "revistas de arte"], "dibujos en cajas de zapatos"]
+          ["¿De quién fue la idea del taller?", ["cada uno dice que fue suya", "Nise dice que fue de Almir", "Almir dice que fue de Nise"], "cada uno dice que fue suya"],
+          ["¿Qué tiene que hacer el que enseña?", ["mostrar modelos, sin pinturas", "mostrar la técnica y no corregir", "corregir sin mostrar la técnica"], "mostrar la técnica y no corregir"],
+          ["¿Qué guarda Carlos debajo de la cama?", ["unas cajas con muñecas", "unos zapatos viejos", "unas cajas con dibujos"], "unas cajas con dibujos"]
         ],
         vf: [
           ["Almir estuda pintura de noite.", "verdadeiro"],
-          ["No ateliê, os pacientes copiam revistas de arte.", "falso"],
-          ["Almir vende os quadros dele no hospital.", "não se diz"]
+          ["No ateliê, os pacientes copiam revistas de arte.", "falso", "Não dê modelos. Não mostre revistas de arte"],
+          ["Almir vende os quadros dele no hospital.", "não se diz"],
+          ["Nise e Almir ficaram amigos.", "verdadeiro"],
+          ["Emygdio fala muito pouco.", "verdadeiro"]
         ],
         hunt: { label: "Tocá los imperativos (las reglas del taller)", targets: ["ensine", "corrija", "dê", "mostre", "espere"] },
         guess: { q: "¿Qué pasa cuando Emygdio agarra el pincel?", options: ["lo deja y vuelve a su taller", "copia de memoria cuadros famosos", "pinta como un maestro desde el principio"], right: 2 },
@@ -281,14 +299,16 @@
         gloss: { ateliê: "taller de artista", elogiou: "elogió", operário: "obrero", piadas: "chistes", agachado: "agachado", razão: "razón", diploma: "diploma", guerreiros: "guerreros", lutam: "pelean", forças: "fuerzas",
                  mal: "(o mal) el mal", mesma: "misma", época: "época", quadros: "cuadros", quadro: "cuadro", obras: "obras", protestou: "protestó", decapitar: "decapitar" },
         questions: [
-          ["¿Qué contesta Emygdio al elogio?", ["que es un obrero, no un pintor", "que el cuadro está en venta", "que aprendió en Francia"], "que es un obrero, no un pintor"],
-          ["¿Qué sostiene Pedrosa?", ["que un diploma no hace a un artista", "que sin razón no hay arte", "que los diarios tienen gracia"], "que un diploma no hace a un artista"],
-          ["¿Quién decide la operación de Lúcio?", ["un médico y la familia", "Nise y Almir", "el museo de San Pablo"], "un médico y la familia"]
+          ["¿Qué contesta Emygdio al elogio?", ["que es un gran pintor", "que ese cuadro no es suyo", "que es un obrero"], "que es un obrero"],
+          ["¿Qué sostiene Pedrosa?", ["que un diploma no hace a un artista", "que sin razón no puede haber arte", "que Emygdio pinta como Van Gogh"], "que un diploma no hace a un artista"],
+          ["¿Quién decide la operación de Lúcio?", ["su familia y un médico", "Nise y otro médico", "el propio Lúcio y su familia"], "su familia y un médico"]
         ],
         vf: [
           ["Lúcio é um dos nove artistas.", "verdadeiro"],
-          ["Todos os críticos gostaram dos quadros em 1947.", "falso"],
-          ["Lúcio quis a operação.", "não se diz"]
+          ["Todos os críticos gostaram dos quadros em 1947.", "falso", "Outro crítico escreveu que, sem razão, não há arte"],
+          ["Lúcio quis a operação.", "não se diz"],
+          ["Em 1949 as obras foram para um museu do Rio.", "falso", "chegaram ao Museu de Arte Moderna de São Paulo"],
+          ["Djanira comprou o quadro de Emygdio.", "não se diz"]
         ],
         hunt: { label: "Tocá los perfeitos irregulares (de fazer, ver, querer)", targets: ["fizeram", "viu", "quis"] },
         guess: { q: "¿Qué pasa con la operación?", options: ["la suspenden por el escándalo", "la hacen, y Lúcio ya no esculpe igual", "Lúcio se escapa antes de la fecha"], right: 1 },
@@ -305,14 +325,16 @@
         gloss: { lobotomia: "lobotomía", fibras: "fibras", ateliê: "taller de artista", obras: "obras", quadros: "cuadros", autor: "autor", pegou: "agarró", guerreiros: "guerreros", guardou: "guardó",
                  milhares: "miles", ordem: "orden", joga: "(se joga fora) se tira", estranha: "rara", círculo: "círculo", dezenas: "decenas" },
         questions: [
-          ["¿Qué cambió en las figuras de Lúcio?", ["quedaron pobres y casi sin forma", "se hicieron más grandes", "se llenaron de color"], "quedaron pobres y casi sin forma"],
-          ["¿Qué publicó Nise en 1955?", ["fotos de las obras de antes y de después", "una carta contra el Nobel", "un libro sobre los círculos"], "fotos de las obras de antes y de después"],
-          ["¿Qué forma se repite en los cuadros?", ["el círculo", "la cruz", "el guerrero"], "el círculo"]
+          ["¿Qué cambió en las figuras de Lúcio?", ["siguieron siendo guerreros", "quedaron pobres, sin forma", "se volvieron todas círculos"], "quedaron pobres, sin forma"],
+          ["¿Qué publicó Nise en 1955?", ["fotos de la operación", "una lista de los cuadros", "fotos del antes y el después"], "fotos del antes y el después"],
+          ["¿Qué forma se repite en los cuadros?", ["el círculo", "el cerebro", "el guerrero"], "el círculo"]
         ],
         vf: [
           ["O museu abriu dentro do hospital.", "verdadeiro"],
-          ["O museu vende os quadros dos pacientes.", "falso"],
-          ["Egas Moniz visitou o museu.", "não se diz"]
+          ["O museu vende os quadros dos pacientes.", "falso", "Nada se vende, nada se joga fora"],
+          ["Egas Moniz visitou o museu.", "não se diz"],
+          ["Lúcio voltou para a casa da família.", "não se diz"],
+          ["A revista médica é de São Paulo.", "não se diz"]
         ],
         hunt: { label: "Tocá los perfeitos en -ou", targets: ["ganhou", "voltou", "pegou", "guardou", "publicou", "colocou", "ensinou"], neutral: ["ouviu", "voltaram", "abriu", "viu", "pintaram", "fizeram"] },
         guess: { q: "¿Qué hace Nise con el misterio de los círculos?", options: ["se los muestra a Egas Moniz", "le escribe a un psiquiatra famoso, en Suiza", "les pide que pinten otra cosa"], right: 1 },
@@ -332,14 +354,16 @@
         gloss: { esquizofrenia: "esquizofrenia", concordam: "están de acuerdo", psiquiatra: "psiquiatra", quadro: "cuadro", círculo: "círculo", rica: "rica", quebra: "(se quebra) se rompe", pedaço: "pedazo", costureira: "modista", classe: "clase", engenharia: "ingeniería", deixou: "(não deixou) no lo permitió",
                  ateliê: "taller de artista", tintas: "pinturas (los colores)", suíço: "suizo", mandalas: "mandalas (círculos sagrados)", envelope: "sobre", subúrbio: "suburbio", resposta: "respuesta", inteira: "entera", opinião: "opinión", atos: "actos", ousados: "atrevidos" },
         questions: [
-          ["¿Por qué son raros los círculos?", ["porque son formas enteras, no pedazos", "porque los copian de un libro suizo", "porque los pinta una sola persona"], "porque son formas enteras, no pedazos"],
-          ["¿Con qué soñaba Fernando?", ["con la ingeniería", "con la pintura", "con Suiza"], "con la ingeniería"],
-          ["¿Qué manda Nise a Suiza?", ["fotos de los cuadros y una pregunta", "un cuadro de Lúcio", "un pedido de trabajo"], "fotos de los cuadros y una pregunta"]
+          ["¿Por qué son raros los círculos?", ["porque están rotos en pedazos", "porque los pinta una sola persona", "porque son formas enteras"], "porque son formas enteras"],
+          ["¿Con qué soñaba Fernando?", ["con la pintura", "con las casas de los ricos", "con la ingeniería"], "con la ingeniería"],
+          ["¿Qué manda Nise a Suiza?", ["un cuadro y una respuesta", "unas pinturas y un libro", "unas fotos y una pregunta"], "unas fotos y una pregunta"]
         ],
         vf: [
           ["A mãe de Fernando foi costureira.", "verdadeiro"],
-          ["Fernando fala muito bem dos próprios quadros.", "falso"],
-          ["Nise falou da carta com Fernando.", "não se diz"]
+          ["Fernando fala muito bem dos próprios quadros.", "falso", "Responde: «Não sou eu, são as tintas»"],
+          ["Nise falou da carta com Fernando.", "não se diz"],
+          ["Fernando foi um bom aluno.", "verdadeiro"],
+          ["Jung respondeu um ano depois.", "falso", "Um mês depois, chegou uma carta da Suíça"]
         ],
         hunt: { label: "Tocá los verbos que piden preposición (gostar de, sonhar com, acreditar em, pensar em, precisar de)", targets: ["gosta", "sonhou", "acredita", "gostou", "precisou", "pensar"] },
         guess: { q: "¿Qué dice la carta?", options: ["que sí, y que ahí trabaja una fuerza que ordena", "que no, que son dibujos sin ningún sentido", "que Jung está enfermo y no puede contestar"], right: 0 },
@@ -358,14 +382,16 @@
         gloss: { desordem: "desorden", mente: "mente", doença: "enfermedad", defesa: "defensa", círculos: "círculos", melhorava: "mejoraba", medo: "miedo", mandalas: "mandalas (círculos sagrados)", camponeses: "campesinos", corredor: "pasillo", embora: "(ia embora) se iba", rosto: "cara", beijo: "beso",
                  cachorrinha: "perrita", abandonada: "abandonada", madeira: "madera", apelido: "sobrenombre", prisão: "cárcel", cães: "perros", bichos: "animales, bichos", reclamavam: "se quejaban", expulsavam: "echaban", veneno: "veneno", coterapeutas: "coterapeutas" },
         questions: [
-          ["Para Jung, ¿qué son los círculos?", ["una defensa de la mente", "un síntoma sin sentido", "una copia de sus libros"], "una defensa de la mente"],
-          ["¿Qué hizo Nise después del beso que tiró Adelina?", ["al otro día le ofreció la cara, sin hablar", "volvió corriendo a abrazarla", "le escribió a su familia"], "al otro día le ofreció la cara, sin hablar"],
-          ["¿De dónde sale el nombre de la perra?", ["del sobrenombre de Nise en la cárcel", "de un libro de Jung", "de la madre de Abelardo"], "del sobrenombre de Nise en la cárcel"]
+          ["Para Jung, ¿qué son los círculos?", ["un síntoma de la enfermedad", "una copia de sus libros", "una defensa de la mente"], "una defensa de la mente"],
+          ["¿Qué hizo Nise después del beso que tiró Adelina?", ["al otro día le ofreció la cara", "al otro día le dio un beso", "volvió corriendo a abrazarla"], "al otro día le ofreció la cara"],
+          ["¿De dónde sale el nombre de la perra?", ["del sobrenombre de Adelina", "de una princesa de cuento", "del sobrenombre de Nise"], "del sobrenombre de Nise"]
         ],
         vf: [
           ["Abelardo fez uma casa para a cachorra.", "verdadeiro"],
-          ["Adelina sempre respondia ao bom dia de Nise.", "falso"],
-          ["O diretor gostava de gatos.", "não se diz"]
+          ["Adelina sempre respondia ao bom dia de Nise.", "falso", "Ela nunca respondia"],
+          ["O diretor gostava de gatos.", "não se diz"],
+          ["Todos no hospital gostavam dos animais.", "falso", "havia gente no hospital que não queria bichos ali"],
+          ["Adelina também cuidava de um gato.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos en imperfeito", targets: ["dizia", "eram", "explicava", "sabia", "era", "estava", "falava", "passava", "respondia", "ia", "queria", "melhorava", "dava", "tinha", "chamava", "havia", "reclamavam", "expulsavam"] },
         guess: { q: "¿A quién golpea más ese veneno?", options: ["a Abelardo, el de la casita de madera", "a Fernando, el que soñaba con la ingeniería", "a Carlos, el de las cajas de zapatos"], right: 2 },
@@ -385,14 +411,16 @@
         gloss: { cão: "perro", morto: "muerto", bateu: "(bateu num espelho) dio en un espejo", espelho: "espejo", levaram: "llevaron", hospício: "hospicio", ateliê: "taller de artista", penteava: "peinaba", monitora: "monitora, encargada", clareza: "claridad", orelhinha: "orejita", bravura: "valentía", confiança: "confianza", instituto: "instituto", convidou: "invitó", prova: "prueba", devolveu: "devolvió", nonai: "palabra inventada por Carlos", machucou: "se lastimó", pata: "pata", emprestado: "prestado", troco: "vuelto",
                  curativo: "vendaje", "recebê-la": "recibirla", "respondê-la": "responderla", tens: "tenés", palavras: "palabras" },
         questions: [
-          ["¿Qué significa «nonai»?", ["valiente", "perro", "sol"], "valiente"],
-          ["¿Qué le pasó a Carlos cuando mataron a Sultão?", ["se volvió a encerrar en sí mismo", "se fue del hospital", "dejó de pintar para siempre"], "se volvió a encerrar en sí mismo"],
-          ["¿Para qué le pide plata a Nise?", ["para curar la pata de Sertanejo", "para comprar pinturas", "para viajar a Zúrich"], "para curar la pata de Sertanejo"]
+          ["¿Qué significa «nonai»?", ["bonito", "universo", "valiente"], "valiente"],
+          ["¿Qué le pasó a Carlos cuando mataron a Sultão?", ["se fue del hospital", "se encerró en sí mismo", "habló con claridad"], "se encerró en sí mismo"],
+          ["¿Para qué le pide plata a Nise?", ["para curar a Sertanejo", "para comprar pinturas", "para enterrar a Sultão"], "para curar a Sertanejo"]
         ],
         vf: [
           ["Carlos trabalhava numa fábrica de sapatos.", "verdadeiro"],
-          ["Carlos não devolveu o troco a Nise.", "falso"],
-          ["A família visitava Carlos aos domingos.", "não se diz"]
+          ["Carlos não devolveu o troco a Nise.", "falso", "lhe devolveu o troco certo"],
+          ["A família visitava Carlos aos domingos.", "não se diz"],
+          ["Os outros quase não entendiam Carlos.", "verdadeiro"],
+          ["Carlos foi para o hospício em 1939.", "verdadeiro"]
         ],
         hunt: { label: "Tocá los verbos que llevan el pronombre pegado con guion", targets: ["vê-lo", "traduzi-la", "recebê-la", "respondê-la"] },
         guess: { q: "¿Qué le pregunta Jung a Nise?", options: ["si estudia mitología", "si cree en Dios", "si ella también pinta"], right: 0 },
@@ -412,14 +440,16 @@
         gloss: { larga: "ancha", mestre: "maestro", mitos: "mitos", delírios: "delirios", contos: "cuentos", deuses: "dioses", mente: "mente", psiquiatra: "psiquiatra", quadros: "cuadros", colegas: "colegas", prova: "prueba", tarefa: "tarea", gregos: "griegos",
                  fadas: "hadas", congresso: "congreso", montará: "armará", próprio: "(o próprio Jung) Jung mismo", sintomas: "síntomas", piadas: "chistes", paredes: "paredes", repente: "(de repente) de golpe", lago: "lago", diante: "delante" },
         questions: [
-          ["¿Qué le dice Jung a Nise?", ["que sin los mitos no va a entender las imágenes", "que vuelva a la facultad de medicina", "que deje de estudiar sola"], "que sin los mitos no va a entender las imágenes"],
-          ["¿Quién va a armar la muestra?", ["Almir, que vive en Alemania", "Mário Pedrosa", "los psiquiatras del congreso"], "Almir, que vive en Alemania"],
-          ["¿Qué espera Nise de algunos colegas?", ["que vean solo síntomas o se burlen", "que compren los cuadros", "que no vayan a la muestra"], "que vean solo síntomas o se burlen"]
+          ["¿Qué le dice Jung a Nise?", ["que hay que conocer los mitos", "que le falta un maestro", "que vuelva a la facultad"], "que hay que conocer los mitos"],
+          ["¿Quién va a armar la muestra?", ["Nise", "el propio Jung", "Almir"], "Almir"],
+          ["¿Qué espera Nise de algunos colegas?", ["que lean los mitos griegos", "que vean solo síntomas", "que abran las puertas"], "que vean solo síntomas"]
         ],
         vf: [
           ["Jung abrirá a exposição de Zurique.", "verdadeiro"],
-          ["Nise já estudava mitologia na faculdade.", "falso"],
-          ["Mário viajou com Nise para a Suíça.", "não se diz"]
+          ["Nise já estudava mitologia na faculdade.", "falso", "Na faculdade, ninguém falava disso"],
+          ["Mário viajou com Nise para a Suíça.", "não se diz"],
+          ["Nise estudava sem professor.", "verdadeiro"],
+          ["Nise ficou dois meses em Zurique.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos en futuro simple", targets: ["entenderá", "lerá", "olhará", "procurará", "virá", "chegarão", "ocuparão", "montará", "abrirá", "será", "olharão", "verão", "farão", "dirá"] },
         guess: { q: "¿Qué le llama la atención a Jung en los cuadros?", options: ["los colores, demasiado violentos", "la armonía del fondo", "que casi no hay personas"], right: 1 },
@@ -437,14 +467,16 @@
           "Nise abriu essa casa em dezembro de 1956, antes da viagem, com outras quatro mulheres. Daria certo?",
         gloss: { acrescentou: "agregó", quadros: "cuadros", mandalas: "mandalas (círculos sagrados)", sinais: "señales", virava: "se convertía en", virou: "se convirtió en", delírio: "delirio", ficha: "ficha", moça: "chica", mito: "mito", grego: "griego", deus: "dios", fugia: "huía", obedeceu: "obedeció", hospício: "hospicio", grade: "reja", desastre: "desastre", avisava: "avisaba", certo: "(daria certo) saldría bien", nenhuma: "ninguna", doença: "enfermedad", qualquer: "cualquier" },
         questions: [
-          ["¿Qué lo sorprende a Jung?", ["que el fondo de los cuadros sea armonioso", "que los cuadros sean tan tristes", "que Nise no hable alemán"], "que el fondo de los cuadros sea armonioso"],
-          ["¿Qué tiene que ver Dafne con Adelina?", ["también se convierte en planta", "también era pintora", "también vivía en Zúrich"], "también se convierte en planta"],
-          ["¿Qué problema quiere resolver la casa nueva?", ["que la mayoría de los que salen vuelve", "que faltan salas para los cuadros", "que las familias piden visitas"], "que la mayoría de los que salen vuelve"]
+          ["¿Qué lo sorprende a Jung?", ["que las imágenes sean tristes", "que falten señales de enfermedad", "que el fondo sea armonioso"], "que el fondo sea armonioso"],
+          ["¿En qué se parece Dafne a la mujer que pinta Adelina?", ["obedece a la madre", "se convierte en planta", "quiere a un hombre prohibido"], "se convierte en planta"],
+          ["¿Qué problema quiere resolver la casa nueva?", ["que la mayoría vuelve al hospital", "que faltan camas en el hospital", "que la gente escapa del hospital"], "que la mayoría vuelve al hospital"]
         ],
         vf: [
           ["Sete de cada dez pacientes voltavam ao hospital.", "verdadeiro"],
-          ["A mãe de Adelina gostou do homem que ela amava.", "falso"],
-          ["Jung comprou um quadro de Adelina.", "não se diz"]
+          ["A mãe de Adelina gostou do homem que ela amava.", "falso", "A mãe não o aceitou, e ela obedeceu"],
+          ["Jung comprou um quadro de Adelina.", "não se diz"],
+          ["Jung visitou só uma sala da exposição.", "falso", "visitou as cinco salas"],
+          ["Nise abriu a casa depois da viagem.", "falso", "Nise abriu essa casa em dezembro de 1956, antes da viagem"]
         ],
         hunt: { label: "Tocá los verbos en condicional", targets: ["diria", "pintaria", "escreveria", "fecharia", "seria", "teria", "viriam", "dormiriam", "daria"], neutral: ["queria", "havia", "conhecia", "dizia", "fugia"] },
         guess: { q: "¿Qué pasa en la casa de puertas abiertas?", options: ["no pasa nada grave, y sigue abierta", "la policía la cierra al primer problema", "los vecinos consiguen que pongan rejas"], right: 0 },
@@ -463,14 +495,16 @@
         gloss: { desastre: "desastre", grade: "reja", guarda: "guardia", convênios: "convenios (contratos con el Estado o una obra social)", optou: "(optou por) eligió", pobreza: "pobreza", monitora: "encargada del taller", coleira: "collar de perro", adaptei: "(me adaptei) me adapté",
                  pedaço: "pedazo", veludo: "terciopelo", tecido: "tela", palavras: "palabras", lidar: "tratar con algo, trabajarlo con las manos", jogou: "(jogou fora) tiró", operário: "obrero", parentes: "parientes", serra: "sierra", tintas: "pinturas" },
         questions: [
-          ["¿Qué rechaza Nise para la casa?", ["los convenios, aunque falte plata", "los gatos y los perros", "a los que ya estuvieron internados"], "los convenios, aunque falte plata"],
-          ["¿De dónde sale la expresión «emoção de lidar»?", ["de lo que escribió un cliente", "de una carta de Jung", "de un libro de medicina"], "de lo que escribió un cliente"],
-          ["¿Por qué Emygdio casi dejó de pintar?", ["porque nadie más le llevó pinturas", "porque se quedó ciego", "porque se lo prohibieron"], "porque nadie más le llevó pinturas"]
+          ["¿Qué rechaza Nise para la casa, aunque falte plata?", ["los clientes pobres", "los talleres de tela", "los convenios"], "los convenios"],
+          ["¿De dónde sale la expresión «emoção de lidar»?", ["de lo que dijo la encargada", "de lo que escribió un cliente", "de un antiguo libro sobre terapia"], "de lo que escribió un cliente"],
+          ["¿Por qué Emygdio casi dejó de pintar?", ["porque la familia lo prohibió", "porque volvió al hospital", "porque nadie le llevó pinturas"], "porque nadie le llevó pinturas"]
         ],
         vf: [
           ["Luís Carlos fez um gato de veludo.", "verdadeiro"],
-          ["Na Casa das Palmeiras havia guardas.", "falso"],
-          ["Emygdio conhecia Luís Carlos.", "não se diz"]
+          ["Na Casa das Palmeiras havia guardas.", "falso", "nenhum guarda, nenhuma grade, nenhuma obrigação"],
+          ["Emygdio conhecia Luís Carlos.", "não se diz"],
+          ["Luís Carlos vendia os gatos que fazia.", "não se diz"],
+          ["A casa recebia mais de cem clientes por ano.", "não se diz"]
         ],
         hunt: { label: "Tocá los indefinidos negativos", targets: ["ninguém", "nada", "nenhum", "nenhuma"] },
         guess: { q: "¿Qué pasa con Emygdio?", options: ["muere a los pocos meses, sin pintar", "un museo le paga una casa afuera", "vuelve al taller y pinta de nuevo"], right: 2 },
@@ -488,14 +522,16 @@
           "Nise olhou para aquilo tudo. E disse que se sentia humilhada.",
         gloss: { incomum: "fuera de lo común", internado: "internado", esquecido: "olvidado", ateliê: "taller de artista", enfermarias: "salas del hospital", cinzentas: "grises", grades: "rejas", guardadas: "guardadas", aposentada: "jubilada", obedeceu: "obedeció", estagiária: "pasante", operário: "obrero", expostas: "expuestas", lançado: "presentado", pesquisa: "investigación", piada: "burla, chiste", elogiados: "elogiados", hospício: "hospicio", humilhada: "humillada", datado: "fechado", uniforme: "uniforme", vez: "(foi a vez de) le tocó a" },
         questions: [
-          ["¿Qué pinta Emygdio cuando vuelve al hospital?", ["salas grises y ventanas con rejas", "flores y montañas de la sierra", "la barca del sol"], "salas grises y ventanas con rejas"],
-          ["¿Qué hace Nise después de jubilarse?", ["sigue en el museo", "se va a vivir a Zúrich", "deja la psiquiatría"], "sigue en el museo"],
-          ["¿Qué pasa con los cuadros en 1981?", ["los elogian en la Bienal", "los venden en Europa", "los devuelven a las familias"], "los elogian en la Bienal"]
+          ["¿Qué pinta Emygdio cuando vuelve al hospital?", ["las sierras de su familia", "la barca del sol", "salas grises y rejas"], "salas grises y rejas"],
+          ["¿Qué hace Nise después de jubilarse?", ["vuelve a la Bienal", "deja de trabajar", "sigue en el museo"], "sigue en el museo"],
+          ["¿Qué pasa con los cuadros en 1981?", ["los críticos se burlan", "los mandan a Europa", "los críticos los elogian"], "los críticos los elogian"]
         ],
         vf: [
           ["Carlos deixou mais de vinte mil obras.", "verdadeiro"],
-          ["Emygdio nunca mais pintou depois de 1965.", "falso"],
-          ["Mário Pedrosa visitou a Bienal de 1981 com Nise.", "não se diz"]
+          ["Emygdio nunca mais pintou depois de 1965.", "falso", "O ateliê continuava aberto, e ele voltou a pintar"],
+          ["Mário Pedrosa visitou a Bienal de 1981 com Nise.", "não se diz"],
+          ["Nise continuou no museu depois dos 70 anos.", "verdadeiro"],
+          ["Carlos morreu em dezembro de 1976.", "falso", "Em março do ano seguinte, Carlos morreu"]
         ],
         hunt: { label: "Tocá los participios de la voz pasiva (foi / foram / eram + participio)", targets: ["internado", "esquecido", "guardadas", "aposentada", "datado", "chamada", "expostas", "lançado", "elogiados"], neutral: ["aberto", "dito", "feitas", "escrito", "sido", "passado"] },
         guess: { q: "¿Por qué se siente humillada?", options: ["porque su nombre no está en el catálogo", "porque los autores siguen encerrados", "porque los cuadros están en venta"], right: 1 },
@@ -515,14 +551,16 @@
         gloss: { hospícios: "hospicios", convide: "invite", enfermeiros: "enfermeros", basta: "alcanza", gentis: "amables", acabem: "se terminen", planejar: "planificar", desconfia: "desconfía", aplaude: "aplaude", alta: "(dar alta) dar el alta", boba: "tonta",
                  abandono: "abandono", virar: "convertirse en", desiste: "se da por vencido", mudando: "cambiando", certo: "(dê certo) salga bien", haja: "haya", cresce: "crece", apoio: "apoyo" },
         questions: [
-          ["¿Por qué se sentía humillada Nise?", ["los autores seguían encerrados y nadie los escuchaba", "la Bienal no le pagó el viaje", "los críticos preferían a los europeos"], "los autores seguían encerrados y nadie los escuchaba"],
-          ["¿Qué quiere el movimiento?", ["terminar con los hospicios", "hospicios más limpios", "más museos en los hospitales"], "terminar con los hospicios"],
-          ["¿Qué le preocupa a Nise?", ["adónde va a ir la gente si se cierra", "que se pierdan los cuadros", "que Amarante no sea médico"], "adónde va a ir la gente si se cierra"]
+          ["¿Por qué se sentía humillada Nise?", ["nadie escuchaba a los autores", "los críticos se burlaban", "nadie invitó a los médicos"], "nadie escuchaba a los autores"],
+          ["¿Qué quiere el movimiento?", ["cerrar los hospicios", "mejorar los hospicios", "abrir más hospicios"], "cerrar los hospicios"],
+          ["¿Qué le preocupa a Nise?", ["qué va a pasar con los cuadros", "adónde va a ir la gente", "quién va a pagar las camas"], "adónde va a ir la gente"]
         ],
         vf: [
           ["Nise desconfia da ideia de fechar o hospital.", "verdadeiro"],
-          ["Amarante desiste depois da primeira conversa.", "falso"],
-          ["Nise e Basaglia eram amigos.", "não se diz"]
+          ["Amarante desiste depois da primeira conversa.", "falso", "Amarante não desiste. Volta à casa dela"],
+          ["Nise e Basaglia eram amigos.", "não se diz"],
+          ["Basaglia fechou um hospital no Brasil.", "falso", "já fechou um, em Trieste"],
+          ["Amarante trabalhou com Nise na Casa das Palmeiras.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos en subjuntivo", targets: ["estejam", "convide", "sejam", "acabem", "comece", "dê", "abram", "haja", "seja"] },
         guess: { q: "¿Cuál es el argumento?", options: ["la Casa das Palmeiras", "la Sala 4 de la cárcel", "la carta de Jung"], right: 0 },
@@ -541,14 +579,16 @@
         gloss: { obrigue: "obligue", desconfiar: "desconfiar", bastam: "alcanzan", vazias: "vacías", cuidam: "cuidan", sofre: "sufre", portão: "portón",
                  prisão: "cárcel", bonde: "tranvía", acabava: "(acabava de sair) acababa de salir", caminhos: "caminos", internado: "internado", própria: "propia" },
         questions: [
-          ["¿Cómo convence Amarante a Nise?", ["le propone hacer muchas casas como la suya", "le muestra una ley de Italia", "le promete un museo más grande"], "le propone hacer muchas casas como la suya"],
-          ["¿Qué pasó el 26 de octubre de 2021?", ["salió el último paciente internado", "murió Nise", "se inauguró el museo"], "salió el último paciente internado"],
-          ["¿Qué opinaba Ferreira Gullar?", ["que en una crisis grave el hospital hace falta", "que había que cerrar todo enseguida", "que los cuadros no eran arte"], "que en una crisis grave el hospital hace falta"]
+          ["¿Cómo convence Amarante a Nise?", ["con la idea de muchas casas como la suya", "con una ley que limita las internaciones", "con un parque en lugar del hospital"], "con la idea de muchas casas como la suya"],
+          ["¿Qué pasó el 26 de octubre de 2021?", ["salió el último internado", "salió la ley sobre la internación", "murió Fernando Diniz"], "salió el último internado"],
+          ["¿Qué opinaba Ferreira Gullar?", ["que el hospital hacía mal a todos", "que a veces el hospital hace falta", "que las familias no cuidan bien"], "que a veces el hospital hace falta"]
         ],
         vf: [
           ["O hospital tem hoje o nome de Nise.", "verdadeiro"],
-          ["Nise viu a saída do último paciente.", "falso"],
-          ["O último paciente pintava no ateliê.", "não se diz"]
+          ["Nise viu a saída do último paciente.", "falso", "Ela não viu o final. Morreu em 30 de outubro de 1999 … Em 26 de outubro de 2021 saiu o último paciente internado"],
+          ["O último paciente pintava no ateliê.", "não se diz"],
+          ["Nise mudou de opinião sobre o plano de Amarante.", "verdadeiro"],
+          ["Fernando Diniz e Nise morreram no mesmo ano.", "verdadeiro"]
         ],
         hunt: { label: "Tocá los verbos en imperfeito", targets: ["era", "admirava", "conhecia", "dizia", "acabava", "podia", "queria"] },
         idea: { who: "Michel Foucault", title: "La frontera que se mueve",

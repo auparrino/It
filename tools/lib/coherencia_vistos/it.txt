@@ -1,0 +1,77 @@
+# Casos que test_coherencia.js marca y no son contradicciones: leídos uno por uno.
+# id que la da por mala o que la rechaza | la oración | por qué no se contradicen
+s8 b5 «Pedir con cortesía: mi scusi, per caso, un attimo» | Dov'è la stazione? | la consigna es la calle y una desconocida: ahí hace falta el trato de usted
+s11 b2 «Con essere, el participio concuerda» | Sono andato a Roma. | habla Ana, una mujer: andata; «Sono andato» lo dice un hombre
+s12 b4 «Adelanto: el formal es un congiuntivo» | Parla più piano, per favore! | la consigna pide el imperativo de Lei; parla es la orden a un amigo
+s20 b2 «Raíces irregulares» | Andremo al mare. | la consigna dice «iríamos», condizionale; andremo es «vamos a ir»
+a2-pr-01 | Dante ha scritto la Divina Commedia. | la consigna pide el passato remoto; en la semana 11 el remoto no se vio y el passato prossimo está bien dicho
+c1-ipot-04 | Se fossi ricco, comprerei una casa al mare. | la consigna pide cuál es la INCORRECTA: la buena y la mala están dadas vuelta a propósito
+cx-b-21-01 | un lugar ya nombrado | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-01 | el objeto directo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-02 | una cantidad de algo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-02 | el objeto directo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-03 | una cantidad de algo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-03 | un lugar ya nombrado | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-03 | el objeto directo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-04 | una cantidad de algo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-04 | un lugar ya nombrado | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-04 | el objeto directo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-05 | una cantidad de algo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-05 | un lugar ya nombrado | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-06 | una cantidad de algo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-06 | un lugar ya nombrado | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+cx-b-21-06 | el objeto directo | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo
+gr3-34-04 | Entraron solo los turistas que tenían entrada. | una lleva comas y la otra no: con comas entraron todos, sin comas solo algunos
+gr3-39-05 | Todos los turistas tenían entrada y entraron. | una lleva comas y la otra no: con comas entraron todos, sin comas solo algunos
+g2-sc-16-b | Vorrei un tavolo per due, per favore. | la consigna es de noi: vorremmo; vorrei es de uno solo
+pr-48-v01 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v01 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v02 | hablado, no escrito formal | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v02 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v03 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v03 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v04 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v04 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v05 | hablado, no escrito formal | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v05 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v06 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v06 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v07 | hablado, no escrito formal | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v07 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v08 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v08 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v09 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v09 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v10 | hablado, no escrito formal | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v10 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v11 | hablado, no escrito formal | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v11 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v12 | escrito formal y hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+pr-48-v12 | escrito formal, no hablado | son los nombres de los registros, no oraciones: cada frase tiene el suyo
+t4it27-27-j06 | Non è mica vero. | la consigna es un mail formal: affatto; mica está bien en la charla
+t4it27-31-u01 | el futuro visto desde el pasado | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u01 | una noticia sin confirmar | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u02 | lo que habría pasado y no pasó | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u02 | una noticia sin confirmar | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u03 | lo que habría pasado y no pasó | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u03 | el futuro visto desde el pasado | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u04 | lo que habría pasado y no pasó | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u04 | una noticia sin confirmar | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u05 | el futuro visto desde el pasado | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u05 | una noticia sin confirmar | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u06 | lo que habría pasado y no pasó | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+t4it27-31-u06 | el futuro visto desde el pasado | son los nombres de los tres usos del condizionale passato: cada frase tiene el suyo
+s:r22-08:a | no es sugerencia | son las etiquetas del ejercicio (sugerencia o no): cada frase tiene la suya
+s:r22-08:f | no es sugerencia | son las etiquetas del ejercicio (sugerencia o no): cada frase tiene la suya
+s:r24-02d:a | no se refiere al futuro | son las etiquetas del ejercicio (futuro o no): cada frase tiene la suya
+s:r24-02d:b | no se refiere al futuro | son las etiquetas del ejercicio (futuro o no): cada frase tiene la suya
+s:r24-02d:c | no se refiere al futuro | son las etiquetas del ejercicio (futuro o no): cada frase tiene la suya
+s:r24-02d:d | se refiere al futuro | son las etiquetas del ejercicio (futuro o no): cada frase tiene la suya
+s:r24-02d:e | se refiere al futuro | son las etiquetas del ejercicio (futuro o no): cada frase tiene la suya
+s:r24-02d:f | no se refiere al futuro | son las etiquetas del ejercicio (futuro o no): cada frase tiene la suya
+error 434 | Se sarei ricco, comprerei una casa al mare. | es la oración mala del banco; c1-ipot-04 la da de respuesta porque pregunta cuál es la incorrecta
+d12-040 | Ma dai, davvero? | el ejercicio pide la expresión con «su» (sul serio); davvero es otra manera de decir «en serio»
+d13-040 | i suoi libri | acá es «de ellos»: i loro libri; i suoi libri es de él o de ella
+g2-out-pro-11 | Gli scrivo domani. | acá es a ella: le scrivo; gli scrivo es a él
+g2-out-pro-11 | Gli scrivo domani | acá es a ella: le scrivo; gli scrivo es a él
+g2-out-acc-10 | Sono arrivati tardi. | acá son varias mujeres: arrivate; arrivati es de un grupo con algún varón

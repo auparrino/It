@@ -785,3 +785,103 @@ Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
   emparejaron unos 190 en los cuatro idiomas. Lo mide
   `tools/lib/test_exigencia.js`.
 
+
+## 4.3 · Usar el idioma para averiguar algo (diciembre de 2026)
+
+- **El expediente** (`docs/js/expediente.js`, datos en
+  `docs/lang/<código>/expediente_data.js`): ocho casos por idioma, con papeles
+  de época inventados sobre un hecho real. La pista está en la gramática: cada
+  papel deja en la libreta lo que el alumno entendió, bien o mal, y recién al
+  acusar la app dice si algo no cierra. Los papeles van sin colores
+  (`renderText` con `pista`): dirían el caso y el género. `state.casos`.
+- **Antes y después de leer** (`docs/js/hilo.js`): una pregunta para adivinar
+  (`antes_data.js`), que apunta a lo central del texto porque adivinar solo
+  ayuda a retener eso mismo; y al terminar, dos lecturas del mismo hilo, una
+  de otro idioma si se estudia (`docs/lang/hilos_data.js`; los títulos los saca
+  `node tools/lib/build_hilos.js`). `state.antes`.
+- **Lo propio de cada idioma** (`docs/js/finos.js`): el oído en la oración
+  (`oido_data.js`), «Suena bien, ¿pero se dice?» (`calcos_data.js`, italiano y
+  portugués) y las cadenas de casos (`cadena_data.js`, alemán y griego; las
+  dibuja `eligiendo.js`). Lo fallado vuelve en el repaso, y también lo de «La
+  misma frase» y los verbos, que antes no volvía.
+- **«Entender la gramática» en griego** (`docs/lang/el/lab_data.js`).
+- **La sesión alterna** (`alterna` y `aire` en `app.js`): después de dos cosas
+  iguales sigue otra (las palabras no esperan a las lecciones), y tras trece
+  pantallas ofrece un caso, la historia o una lectura.
+- **Palabras**: la mitad se pregunta adentro de su ejemplo y cada una se escribe
+  unos ejercicios después, no todas juntas al final.
+- **La portada** abre con lo que quedó en suspenso (`intriga` en `app.js`): el caso
+  a medias, el episodio de hoy o un caso nuevo; uno solo.
+- **Avanzar**: desde la semana 5, con las lecciones leídas y Dominala aprobada se
+  abre la siguiente (`pendingToAdvance`); lo que falta queda ofrecido.
+- **Repaso**: hasta 12 fichas, al empezar el día, tres con la misma consigna y
+  cuatro del mismo tema; lo acertado la única vez que se vio no vuelve antes de
+  diez días (`COPIA` en `drills.js`). Volver a los siete días recién se nota
+  (`VUELVE`).
+- **Chequeos de lección**: `why` en la fuente (hasta 140 letras) dice por qué esa
+  respuesta; en medio de una tabla solo se pregunta lo que ya se mostró.
+- **Verdadero, falso o no se dice**: dos de los tres, en cualquier orden.
+- **Jugar como el alumno**: `tools/audit/jugar/` y los informes de las dos rondas
+  en `auditorias/2026-12-jugando/`. Lo que sigue, en `auditorias/TRASPASO.md`.
+- Controles: `tools/lib/check_expediente.js`, `tools/lib/test_expediente.js` y
+  `tools/lib/test_segunda_vez.js` (la regla tapada no muestra la respuesta).
+
+## 4.4 · Todo dice lo mismo (diciembre de 2026)
+
+La lección es la regla; todo lo demás apunta a ella y no la contradice.
+
+- **La lupa** (`tools/audit/reglas.js`, sobre `tools/lib/dichos.js` y
+  `tools/lib/coherencia.js`): junta todo lo que la app afirma de una forma, venga de
+  donde venga (lección, chequeo, ejercicio, duelo, «Entender la gramática», ficha,
+  lectura, calco). `node tools/audit/reglas.js de "seit|vor"`, `--bloque S B`,
+  `--choques` (lo que un lado da por bueno y otro por malo), `--rechazos` (una
+  respuesta buena que otro ejercicio no acepta), `--parecidos`.
+- **La lección de cada cosa suelta** (`docs/lang/<código>/apoyo_data.js`,
+  `docs/js/apoyo.js`): cada duelo, par de «La misma frase», tema de «Entender la
+  gramática», calco y cadena dice de qué bloque de qué lección sale. De ahí salen
+  «¿Por qué?» y «📖 La regla».
+- **Qué era lo que tocaste** (`Devolucion.queEs`): al fallar eligiendo, además de por qué
+  va la buena, qué es la otra: «*hätte*: Konjunktiv II, con *ich* o *er/sie/es*»,
+  «*seit*: desde, desde hace».
+- **Tocar una palabra** también en alemán y griego (`data/toque.json`, lo arma
+  `tools/lib/build_glosario_curso.js`; lo que falte o esté mal, en
+  `tools/de/glosario_curso.txt` y `tools/el/glosario_curso.txt`). Antes de contestar no muestra el artículo ni
+  la forma que se pide.
+- **La corrección** compara con la respuesta aceptada más parecida a lo escrito
+  (`Devolucion.target`), y en alemán y griego da una pista y un segundo intento, como
+  ya hacían italiano y portugués.
+- **Elegir, en la oración**: una traducción para elegir es la oración con un hueco, no
+  cuatro oraciones iguales (`Rivales.hueco`).
+- **La lectura de la semana** es una sola (`lecturaDe`: ideas, cultura, historia y
+  después lo cotidiano) y la primera vez se lee eligiendo.
+- **Los casos** siguen: lo leído mal vuelve en el repaso con su papel, y están en los
+  hilos con las lecturas.
+- **El debate por escrito** corrige sin clave de IA en italiano y portugués.
+- **La corrección, por dentro** (`auditorias/2026-12-correccion.md`): `docs/js/juez.js` es el
+  único que decide qué vale una respuesta escrita (la app, las pruebas y
+  `tools/audit/corrige.js` lo usan); `docs/js/orden.js`, lo que en alemán y griego vale siempre
+  (otro orden, dos escrituras; las listas de cada idioma, en `LANG.rules.orden`);
+  `docs/js/hoja.js`, qué frase de la nota se muestra y qué palabras se marcan. Las respuestas
+  buenas que faltaban están en `tools/lib/alternativas/<código>.json` y las suma el build.
+  «Casi» es un dedo que se fue; otra palabra que existe está mal, y se dice cuál es. Si no hay
+  una regla que la contradiga, la app dice «No la tengo anotada» y la deja dar por buena.
+- **Enigmas** (`docs/js/enigmas.js`, `docs/lang/<código>/enigmas_data.js`,
+  `auditorias/2026-12-enigmas.md`): cuatro formatos en los que se averigua algo leyendo y nadie
+  pregunta «¿qué dice acá?». Los controla `tools/lib/check_enigmas.js`; sus textos entran en
+  `test_norma43.py`.
+- **Enredos** (`docs/js/enredos.js`, `docs/lang/<código>/enredos_data.js`,
+  `auditorias/2026-12-enredos.md`): los verbos cortos que se pisan (*ir, vir, ver*), con su mapa
+  sobre el castellano, sus claves y una ronda que vuelve otro día. `Enredos.nota` anota, en
+  cualquier ejercicio, cuando se puso un verbo por otro; `Enredos.aviso` lo ofrece.
+- **Claves, viñetas y contrastes** (`docs/js/claves.js`, `vinetas.js`, `vinetas_dic.js`, `contrastes.js`;
+  `auditorias/2026-12-claves.md`): la pregunta que decide, un dibujo por respuesta y con qué recordarla,
+  en la lección, el duelo y la corrección. Los contrastes son enredos (viven en `Enredos.DATA`, con su
+  ronda y su aviso) que preguntan por el modo del verbo o por la preposición.
+- Controles nuevos, todos en `npm test`: `test_corrige.js`, `test_hoja.js`,
+  `check_enigmas.js`, `check_enredos.js`, `check_claves.js`, `test_preguntas.js`, `test_coherencia.js`, `test_apoyo.js`,
+  `test_norma43.py`, `test_tablas.js`, `test_pista.js`, `test_toque.js`,
+  `test_quees.js` y `test_porque_propio.js` (cada «falso» de una lectura cita el
+  texto, y cada oración de «Entender la gramática» y cada chequeo tienen su porqué). Lo revisado a mano y dado por bueno está, con su porqué, en
+  `tools/lib/coherencia_vistos/` y `tools/lib/evidentes/`.
+- `npm run test:rapido` (`tools/lib/correr.js`) corre todo en paralelo;
+  `npm run test:rapido -- de` corre lo que nombra al alemán.

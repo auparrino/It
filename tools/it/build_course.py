@@ -481,7 +481,7 @@ WEEKS = [
 
     # ---------------- Stagione 4: La Vetta (B2 -> C1) ----------------
     dict(w=40, title="Il causativo: fare e lasciare", level="C1", d=[], r=[27],
-         focus="Hacer que alguien haga algo: una construcción sin equivalente directo.",
+         focus="Hacer que alguien haga algo, o mandarlo a hacer: fare + infinitivo.",
          keys=["fare + infinito: ho fatto riparare la macchina.",
                "farsi + infinito: mi sono fatto tagliare i capelli.",
                "lasciare + infinito = permitir.",
@@ -1680,6 +1680,9 @@ def main() -> None:
     import reglas_absolutas
     for line in reglas_absolutas.report(course):
         print(line)
+
+    import alternativas
+    alternativas.sumar(course, "it")
 
     out = os.path.join(DATA, "course.json")
     with open(out, "w", encoding="utf-8") as fh:

@@ -93,7 +93,7 @@
    ],
    [
     "Secondo il testo, le amicizie adulte sono sempre più superficiali.",
-    "falso"
+    "falso", "Le amicizie adulte, quando sopravvivono, sono spesso più profonde"
    ],
    [
     "Verdi ha perso molti amici dopo essersi sposato.",
@@ -105,11 +105,11 @@
    ],
    [
     "Il testo sostiene che i messaggi vocali distruggono l'amicizia.",
-    "falso"
+    "falso", "accettare che un'amicizia possa vivere anche di messaggi vocali"
    ]
   ],
   "hunt": {
-   "label": "Tocá los pronombres relativos cui, il quale / la quale y chi",
+   "label": "Tocá los pronombres relativos, menos che",
    "targets": [
     "cui",
     "quale",

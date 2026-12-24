@@ -65,24 +65,26 @@
         "questions": [
           [
             "¿Qué hacen los jueves en ese cuarto?",
-            ["leen un libro y lo discuten frase por frase", "escuchan música y toman vino", "preparan los exámenes de la universidad"],
-            "leen un libro y lo discuten frase por frase"
+            ["escriben un libro entre todos", "escuchan la clase de Schlick", "leen un libro frase por frase"],
+            "leen un libro frase por frase"
           ],
           [
             "¿Cómo empieza la reunión?",
-            ["Schlick golpea las manos", "Neurath cierra la puerta", "suena una campana"],
+            ["Schlick golpea las manos", "Neurath dice una palabra", "Carnap lee una frase"],
             "Schlick golpea las manos"
           ],
           [
             "¿Cómo firma Neurath sus cartas?",
-            ["con el dibujo de un elefante", "con una frase del libro", "con tres letras"],
+            ["con la palabra que grita siempre", "con el dibujo de un elefante", "con la letra de su nombre"],
             "con el dibujo de un elefante"
           ]
         ],
         "vf": [
           ["Das Buch ist kurz.", "richtig"],
-          ["Schlick und Carnap kommen am Montag.", "falsch"],
-          ["Carnap wohnt in der Boltzmanngasse.", "steht nicht im Text"]
+          ["Schlick und Carnap kommen am Montag.", "falsch", "Es ist Donnerstag, kurz vor acht"],
+          ["Carnap wohnt in der Boltzmanngasse.", "steht nicht im Text"],
+          ["Das Buch ist nicht schwer.", "falsch", "Es ist kurz, aber sehr schwer"],
+          ["Carnap kennt das Buch schon.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los prefijos que se separaron del verbo y se fueron al final",
@@ -135,24 +137,26 @@
         "questions": [
           [
             "¿Cuál es el problema con «el mundo tiene un alma», según el grupo?",
-            ["no hay manera de comprobarla", "ya se demostró que es falsa", "es demasiado larga"],
+            ["ya se demostró que es falsa", "no hay manera de comprobarla", "no se entiende lo que dice"],
             "no hay manera de comprobarla"
           ],
           [
             "¿Qué propone Hahn?",
-            ["que Neurath diga solo «M»", "que Neurath se vaya", "que Schlick lea más rápido"],
+            ["que Neurath no hable más", "que Schlick lea más rápido", "que Neurath diga solo «M»"],
             "que Neurath diga solo «M»"
           ],
           [
             "¿Quién escribió el libro que leen?",
-            ["Ludwig Wittgenstein", "Hans Hahn", "Rudolf Carnap"],
-            "Ludwig Wittgenstein"
+            ["Wittgenstein", "Moritz Schlick", "Hans Hahn"],
+            "Wittgenstein"
           ]
         ],
         "vf": [
-          ["Wittgenstein kommt jeden Donnerstag.", "falsch"],
+          ["Wittgenstein kommt jeden Donnerstag.", "falsch", "am Donnerstag kommt er nie"],
           ["Das Buch ist von Ludwig Wittgenstein.", "richtig"],
-          ["Das Buch ist teuer.", "steht nicht im Text"]
+          ["Das Buch ist teuer.", "steht nicht im Text"],
+          ["Satz eins kann man prüfen.", "richtig"],
+          ["Wittgenstein kennt Neurath gut.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá las dos partes de siehst … nach y de schlägt … vor",
@@ -207,7 +211,7 @@
         "questions": [
           [
             "¿Qué consejo da Schlick antes de la visita?",
-            ["escuchar mucho y preguntar poco", "discutir con él cada frase", "no nombrarle nunca su libro"],
+            ["escuchar mucho y preguntar poco", "discutir con él frase por frase", "hablarle de lógica desde el principio"],
             "escuchar mucho y preguntar poco"
           ],
           [
@@ -217,14 +221,16 @@
           ],
           [
             "¿Qué opina Carnap de Wittgenstein después de verlo?",
-            ["que es interesante, original y simpático", "que es frío, callado y muy aburrido", "que no entiende nada de matemática"],
+            ["que es raro, callado y bastante antipático", "que no entiende nada de matemática", "que es interesante, original y simpático"],
             "que es interesante, original y simpático"
           ]
         ],
         "vf": [
           ["Schlick wohnt in der Prinz-Eugen-Straße.", "richtig"],
-          ["Carnap findet Wittgenstein nicht interessant.", "falsch"],
-          ["Wittgenstein kommt mit der Straßenbahn.", "steht nicht im Text"]
+          ["Carnap findet Wittgenstein nicht interessant.", "falsch", "Sehr interessanter, origineller, sympathischer Mensch"],
+          ["Wittgenstein kommt mit der Straßenbahn.", "steht nicht im Text"],
+          ["Wittgenstein kommt am Donnerstag zu Schlick.", "falsch", "Montag, 20. Juni 1927. Heute kommt Wittgenstein."],
+          ["Wittgenstein liest ein Buch über Logik vor.", "falsch", "Es ist kein Buch über Logik"]
         ],
         "hunt": {
           "label": "Tocá los imperativos (con Sie y con du)",
@@ -277,12 +283,12 @@
         "questions": [
           [
             "¿Qué lee Wittgenstein algunas noches, según cuentan?",
-            ["poemas de la India, de espaldas a los demás", "cartas de Bonn, en voz muy baja", "noticias del diario, sentado en el piso"],
-            "poemas de la India, de espaldas a los demás"
+            ["versos sobre la ciudad de Viena", "poemas, de espaldas a los demás", "cartas de Bonn, en voz muy baja"],
+            "poemas, de espaldas a los demás"
           ],
           [
             "¿A quiénes quiere ver Wittgenstein desde 1929?",
-            ["solo a Schlick y a Waismann", "a todo el grupo de los jueves", "solo a Carnap"],
+            ["solo a Schlick y a Carnap", "solo a Carnap y a Waismann", "solo a Schlick y a Waismann"],
             "solo a Schlick y a Waismann"
           ],
           [
@@ -293,8 +299,10 @@
         ],
         "vf": [
           ["Die Verse von Busch sind lustig.", "richtig"],
-          ["1929 trifft Wittgenstein nur noch Carnap.", "falsch"],
-          ["Schlick wohnt gern in Bonn.", "steht nicht im Text"]
+          ["1929 trifft Wittgenstein nur noch Carnap.", "falsch", "will Wittgenstein nur noch Schlick und Waismann sehen"],
+          ["Schlick wohnt gern in Bonn.", "steht nicht im Text"],
+          ["Viele Kinder kennen «Max und Moritz».", "richtig"],
+          ["Schlick hat in Wien Freunde und Gegner.", "richtig"]
         ],
         "hunt": {
           "label": "Tocá los imperativos",
@@ -345,13 +353,13 @@
         "questions": [
           [
             "¿Qué hay en el museo de Neurath?",
-            ["dibujos que todos entienden", "cuadros de reyes antiguos", "monedas de oro y joyas"],
+            ["cuadros de los reyes de Austria", "monedas de oro muy antiguas", "dibujos que todos entienden"],
             "dibujos que todos entienden"
           ],
           [
             "¿Qué les falta a los departamentos del Karl-Marx-Hof?",
-            ["un cuarto para bañarse", "una cocina propia", "agua corriente"],
-            "un cuarto para bañarse"
+            ["una cocina propia", "un lugar para bañarse", "un baño con inodoro"],
+            "un lugar para bañarse"
           ],
           [
             "¿Por qué Carnap no puede empezar su curso?",
@@ -360,9 +368,11 @@
           ]
         ],
         "vf": [
-          ["Schlick geht nach Bonn.", "falsch"],
+          ["Schlick geht nach Bonn.", "falsch", "Schlick bleibt!"],
           ["Der Karl-Marx-Hof hat 1382 Wohnungen.", "richtig"],
-          ["Carnap wohnt im Karl-Marx-Hof.", "steht nicht im Text"]
+          ["Carnap wohnt im Karl-Marx-Hof.", "steht nicht im Text"],
+          ["Der Name «Wiener Kreis» kommt von Neurath.", "richtig"],
+          ["Carnap fängt am Freitag seine Vorlesung an.", "falsch", "Am Freitag will Carnap seine Vorlesung anfangen. Aber die Tür ist zu."]
         ],
         "hunt": {
           "label": "Tocá los posesivos (sein-, ihr-)",
@@ -425,19 +435,21 @@
           ],
           [
             "¿Qué descubre Gödel?",
-            ["que a todo sistema así se le escapa alguna verdad", "que la matemática está llena de errores", "que no hacen falta reglas"],
-            "que a todo sistema así se le escapa alguna verdad"
+            ["que la matemática tiene errores", "que con más reglas se arregla", "que a todo sistema le falta algo"],
+            "que a todo sistema le falta algo"
           ],
           [
             "¿Sobre qué trabaja Nelböck?",
-            ["sobre la lógica", "sobre la música", "sobre los disturbios"],
+            ["sobre la música", "sobre la lógica", "sobre la matemática"],
             "sobre la lógica"
           ]
         ],
         "vf": [
-          ["Kurt Gödel spricht sehr viel.", "falsch"],
+          ["Kurt Gödel spricht sehr viel.", "falsch", "Kurt Gödel sagt fast nichts"],
           ["Schlick ist Nelböcks Professor.", "richtig"],
-          ["Rose Rand hat eine Schwester.", "steht nicht im Text"]
+          ["Rose Rand hat eine Schwester.", "steht nicht im Text"],
+          ["Gödel trinkt im Café Reichsrat Tee.", "steht nicht im Text"],
+          ["Carnap findet Nelböcks Arbeit gut.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los posesivos (dein, sein-, ihr)",
@@ -496,7 +508,7 @@
         "questions": [
           [
             "¿Cómo se pagó Nelböck los estudios?",
-            ["dando clases particulares", "trabajando en una fábrica", "con la plata de Schlick"],
+            ["con la plata de su padre", "dando clases particulares", "trabajando en la granja"],
             "dando clases particulares"
           ],
           [
@@ -506,14 +518,16 @@
           ],
           [
             "¿Qué hizo Schlick cuando supo de la amenaza?",
-            ["llamó a la policía", "se fue de Viena", "habló con el padre de Nelböck"],
+            ["llamó a los médicos", "habló con Sylvia", "llamó a la policía"],
             "llamó a la policía"
           ]
         ],
         "vf": [
           ["Nelböck hat in Wien studiert.", "richtig"],
-          ["Sylvia hat Nelböck geliebt.", "falsch"],
-          ["Nelböck hat viele Geschwister.", "steht nicht im Text"]
+          ["Sylvia hat Nelböck geliebt.", "falsch", "Sie hat ihn nicht geliebt"],
+          ["Nelböck hat viele Geschwister.", "steht nicht im Text"],
+          ["Nelböcks Vater hat nicht viel Geld.", "richtig"],
+          ["Die Ärzte haben geschrieben: Er ist nicht gesund.", "falsch", "Dann haben sie geschrieben: Er ist gesund."]
         ],
         "hunt": {
           "label": "Tocá los participios del Perfekt",
@@ -574,7 +588,7 @@
         "questions": [
           [
             "¿Por qué la policía deja de proteger a Schlick?",
-            ["porque Nelböck solo había hablado", "porque Nelböck se fue de Viena", "porque Schlick no quiso más"],
+            ["porque Nelböck se fue de Viena", "porque Nelböck seguía en la clínica", "porque Nelböck solo había hablado"],
             "porque Nelböck solo había hablado"
           ],
           [
@@ -590,8 +604,10 @@
         ],
         "vf": [
           ["Schlick hat noch einmal die Polizei gerufen.", "richtig"],
-          ["Schlick hat dann nicht mehr unterrichtet.", "falsch"],
-          ["Der Student hat auch Gitarre gespielt.", "steht nicht im Text"]
+          ["Schlick hat dann nicht mehr unterrichtet.", "falsch", "Aber er hat weiter unterrichtet"],
+          ["Der Student hat auch Gitarre gespielt.", "steht nicht im Text"],
+          ["Die Ärzte haben Nelböck neun Wochen in der Klinik behalten.", "falsch", "die Ärzte haben Nelböck neun Tage in der Klinik behalten"],
+          ["Schlick hat abends auch Geige gespielt.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los participios del Perfekt",
@@ -645,7 +661,7 @@
         "questions": [
           [
             "¿Qué quería decir en realidad el telegrama?",
-            ["que no volviera a Viena", "que Carnap estaba enfermo", "que el museo tenía visitas"],
+            ["que Carnap estaba en peligro", "que no volviera a Viena", "que volviera pronto a Viena"],
             "que no volviera a Viena"
           ],
           [
@@ -655,14 +671,16 @@
           ],
           [
             "¿Qué hace Nelböck en mayo de 1935?",
-            ["compra una pistola", "consigue un trabajo", "se va a Praga"],
+            ["compra una pistola", "consigue un trabajo", "recibe una carta"],
             "compra una pistola"
           ]
         ],
         "vf": [
           ["Neurath war in Moskau.", "richtig"],
-          ["Schlick ist nach Holland gefahren.", "falsch"],
-          ["Neurath hat das Telegramm zu Hause vergessen.", "steht nicht im Text"]
+          ["Schlick ist nach Holland gefahren.", "falsch", "Schlick ist geblieben"],
+          ["Neurath hat das Telegramm zu Hause vergessen.", "steht nicht im Text"],
+          ["Nelböck hat die Stelle nicht bekommen.", "richtig"],
+          ["Carnap ist später auch nach Holland gefahren.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá war, waren y hatte (el Präteritum de sein y haben)",
@@ -717,24 +735,26 @@
         "questions": [
           [
             "¿Con quién hablaba Schlick en la escalera?",
-            ["con una alumna", "con Matejka", "con un policía"],
+            ["con Matejka", "con un colega", "con una alumna"],
             "con una alumna"
           ],
           [
             "¿Qué hizo Nelböck después de disparar?",
-            ["se quedó ahí hasta que se lo llevaron", "salió corriendo por la puerta", "subió al aula"],
-            "se quedó ahí hasta que se lo llevaron"
+            ["salió corriendo", "se quedó ahí quieto", "subió hasta el aula"],
+            "se quedó ahí quieto"
           ],
           [
             "¿Qué vio Matejka sobre la mesa?",
-            ["la pistola y un papel debajo", "los anteojos de Schlick", "un libro de filosofía"],
-            "la pistola y un papel debajo"
+            ["una pistola y un papel", "unos anteojos y un papel", "una pistola y un libro"],
+            "una pistola y un papel"
           ]
         ],
         "vf": [
           ["Nelböck hat viermal geschossen.", "richtig"],
-          ["Die Polizei hat Nelböck nicht gefunden.", "falsch"],
-          ["Die Studentin hat laut gesprochen.", "steht nicht im Text"]
+          ["Die Polizei hat Nelböck nicht gefunden.", "falsch", "Die Polizei hat ihn mitgenommen"],
+          ["Die Studentin hat laut gesprochen.", "steht nicht im Text"],
+          ["Schlick war schon im Hörsaal.", "falsch", "Den Hörsaal hat er nicht mehr erreicht"],
+          ["Nelböck hatte auch ein Buch in der Tasche.", "falsch", "Nelböck hatte nur dieses Papier in der Tasche"]
         ],
         "hunt": {
           "label": "Tocá los participios del Perfekt con sein (ist … gekommen)",
@@ -793,19 +813,21 @@
           ],
           [
             "¿A quién culpaba Nelböck por esa carta?",
-            ["a Schlick", "a Carnap", "a los médicos"],
+            ["a Matejka", "a Schlick", "a un médico"],
             "a Schlick"
           ],
           [
             "¿Qué dicen los historiadores sobre el motivo?",
-            ["que hay varias explicaciones posibles", "que fue solamente por la plata", "que nadie lo estudió todavía"],
-            "que hay varias explicaciones posibles"
+            ["que fue solamente por los celos", "que fue solamente por la política", "que hay varias causas posibles"],
+            "que hay varias causas posibles"
           ]
         ],
         "vf": [
           ["Der Brief war von Matejka.", "richtig"],
-          ["Schlick hat Nelböck den Brief geschickt.", "falsch"],
-          ["Carnap hat der Frau von Schlick geschrieben.", "steht nicht im Text"]
+          ["Schlick hat Nelböck den Brief geschickt.", "falsch", "Schlick hat diesen Brief nicht geschrieben"],
+          ["Carnap hat der Frau von Schlick geschrieben.", "steht nicht im Text"],
+          ["Carnap war in New York.", "richtig"],
+          ["Matejka hat Schlick gut gekannt.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los pronombres en dativo (ihm, uns, ihnen) y la palabra que pregunta por el dativo",
@@ -870,13 +892,13 @@
         "questions": [
           [
             "¿Qué hace el artículo de «Austriacus»?",
-            ["condena el crimen, pero culpa a la víctima", "pide perdón a la familia de Schlick", "cuenta la vida de Nelböck en la granja"],
+            ["condena el crimen y defiende a Schlick", "condena el crimen, pero culpa a la víctima", "condena a Nelböck y también a los jueces"],
             "condena el crimen, pero culpa a la víctima"
           ],
           [
             "¿Cómo une a Schlick con los judíos, si no era judío?",
-            ["dice que la lógica es cosa de judíos", "dice que cambió de nombre", "dice que su mujer era judía"],
-            "dice que la lógica es cosa de judíos"
+            ["dice que la lógica es judía", "dice que su mujer es judía", "dice que sus alumnos son judíos"],
+            "dice que la lógica es judía"
           ],
           [
             "¿Quién era «Austriacus»?",
@@ -886,8 +908,10 @@
         ],
         "vf": [
           ["Schlick war Protestant.", "richtig"],
-          ["Hilde Spiel hat Schlick nicht gekannt.", "falsch"],
-          ["Hilde Spiel kennt Sauter gut.", "steht nicht im Text"]
+          ["Hilde Spiel hat Schlick nicht gekannt.", "falsch", "hat früher in Schlicks Hörsaal gesessen"],
+          ["Hilde Spiel kennt Sauter gut.", "steht nicht im Text"],
+          ["Für Hilde Spiel war Schlick ein guter Lehrer.", "richtig"],
+          ["Einen Professor Austriacus gibt es an der Universität nicht.", "richtig"]
         ],
         "hunt": {
           "label": "Tocá los verbos de lugar: los que ponen (stellen, setzen) y los que dicen dónde está algo (liegen, stehen, sitzen, stecken)",
@@ -953,24 +977,26 @@
         "questions": [
           [
             "¿Qué contradicción hay en la defensa de Nelböck?",
-            ["su propia tesis iba contra la metafísica", "nunca había sido alumno de Schlick", "antes había dicho que era inocente"],
+            ["nunca había sido alumno de Schlick", "su propia tesis iba contra la metafísica", "antes había dicho que no conocía a Schlick"],
             "su propia tesis iba contra la metafísica"
           ],
           [
             "¿Qué dice la sentencia sobre los motivos?",
-            ["nombra tres y no elige uno", "dice que fue solo por celos", "dice que estaba loco"],
+            ["dice que fue solo por celos", "dice que fue por la locura", "nombra tres y no elige uno"],
             "nombra tres y no elige uno"
           ],
           [
             "¿Qué pasa en Viena en marzo de 1938?",
-            ["Hitler aparece ante una plaza llena", "cierran la cárcel por falta de plata", "Schuschnigg gana las elecciones"],
+            ["Hitler aparece ante una plaza llena", "la plaza se llena de gente contra Hitler", "Schuschnigg habla en el balcón"],
             "Hitler aparece ante una plaza llena"
           ]
         ],
         "vf": [
           ["Nelböck ist nicht verrückt, sagt das Gericht.", "richtig"],
-          ["Die Strafe ist zwanzig Jahre Gefängnis.", "falsch"],
-          ["Sylvia Borowicka steht am ersten Tag vor den Richtern.", "steht nicht im Text"]
+          ["Die Strafe ist zwanzig Jahre Gefängnis.", "falsch", "Die Strafe: zehn Jahre Gefängnis"],
+          ["Sylvia Borowicka steht am ersten Tag vor den Richtern.", "steht nicht im Text"],
+          ["1930 war Nelböck noch für die Metaphysik.", "falsch", "1930 hat Nelböck auch gegen die Metaphysik geschrieben"],
+          ["Albert Schlick hat auch Philosophie studiert.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los adjetivos declinados después de der, die, das, den, dem, diese (y neue, después de Schlicks)",
@@ -1033,7 +1059,7 @@
           ],
           [
             "¿Por qué Kraft perdió su trabajo?",
-            ["porque para los nazis su mujer era judía", "porque era demasiado viejo", "porque había defendido a Nelböck"],
+            ["porque era el más viejo de todo el grupo", "porque para los nazis su mujer era judía", "porque se fue a Inglaterra con Waismann"],
             "porque para los nazis su mujer era judía"
           ],
           [
@@ -1044,8 +1070,10 @@
         ],
         "vf": [
           ["Am 11. Oktober 1938 war Nelböck frei.", "richtig"],
-          ["Karl Menger ist nach Wien zurückgekommen.", "falsch"],
-          ["Rose Rand hat in Wien ein Restaurant aufgemacht.", "steht nicht im Text"]
+          ["Karl Menger ist nach Wien zurückgekommen.", "falsch", "Karl Menger ist in Amerika geblieben"],
+          ["Rose Rand hat in Wien ein Restaurant aufgemacht.", "steht nicht im Text"],
+          ["Rose Rand hat vierzehn Jahre lang studiert.", "richtig"],
+          ["Waismann hat seine Stelle erst 1938 verloren.", "falsch", "In Wien hat ihn die Universität noch früher entlassen, schon 1936"]
         ],
         "hunt": {
           "label": "Tocá los comparativos y superlativos",
@@ -1108,19 +1136,21 @@
           ],
           [
             "¿Qué opina el ejército de Gödel?",
-            ["que está sano para la guerra", "que está demasiado enfermo", "que es demasiado viejo"],
+            ["que está demasiado enfermo", "que está sano para la guerra", "que es demasiado viejo para pelear"],
             "que está sano para la guerra"
           ],
           [
-            "¿Por qué lo atacan?",
-            ["no se sabe: quizás lo toman por judío", "porque les debe plata desde hace tiempo", "porque él los insultó en la calle"],
-            "no se sabe: quizás lo toman por judío"
+            "¿Por qué lo atacan, según parece?",
+            ["porque saben que es profesor", "porque no quiere ir a la guerra", "porque lo toman por judío"],
+            "porque lo toman por judío"
           ]
         ],
         "vf": [
           ["Adele probiert das Essen zuerst.", "richtig"],
-          ["Gödel fühlt sich nach Schlicks Tod sehr gut.", "falsch"],
-          ["Adele hat sich den Arm gebrochen.", "steht nicht im Text"]
+          ["Gödel fühlt sich nach Schlicks Tod sehr gut.", "falsch", "Nach Schlicks Tod hatte er einen Zusammenbruch"],
+          ["Adele hat sich den Arm gebrochen.", "steht nicht im Text"],
+          ["Adele hat auch an der Universität studiert.", "steht nicht im Text"],
+          ["Die jungen Nazis waren Studenten.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá el pronombre reflexivo",
@@ -1185,14 +1215,16 @@
           ],
           [
             "¿Qué pasa en Holanda en mayo de 1940?",
-            ["entra el ejército alemán", "abre un museo nuevo", "llega Gödel"],
+            ["llegan Kurt y Adele Gödel", "entra el ejército alemán", "muere la mujer de Neurath"],
             "entra el ejército alemán"
           ]
         ],
         "vf": [
           ["Olga ist 1937 gestorben.", "richtig"],
-          ["Gödel ist später wieder nach Wien gezogen.", "falsch"],
-          ["Einstein hat Neurath in Holland besucht.", "steht nicht im Text"]
+          ["Gödel ist später wieder nach Wien gezogen.", "falsch", "Nach Wien kommt Gödel nie mehr zurück"],
+          ["Einstein hat Neurath in Holland besucht.", "steht nicht im Text"],
+          ["Einstein und Gödel gehen zusammen nach Hause.", "richtig"],
+          ["Von Russland fahren sie mit dem Zug nach Amerika.", "falsch", "Von Japan bringt sie ein Schiff nach Amerika"]
         ],
         "hunt": {
           "label": "Tocá las conjunciones que mandan el verbo al final",
@@ -1264,8 +1296,8 @@
           ],
           [
             "¿Qué quiere decir Neurath con el barco?",
-            ["que corregimos el saber mientras lo usamos", "que la ciencia ya llegó a puerto", "que hay que empezar todo de cero"],
-            "que corregimos el saber mientras lo usamos"
+            ["que el saber ya llegó a un puerto firme", "que el saber hay que empezarlo de cero", "que el saber se corrige mientras se usa"],
+            "que el saber se corrige mientras se usa"
           ],
           [
             "¿Por qué encierran a Neurath en Inglaterra?",
@@ -1275,8 +1307,10 @@
         ],
         "vf": [
           ["Das Boot ist für die vielen Menschen zu klein.", "richtig"],
-          ["Die Studenten haben das Boot gekauft.", "falsch"],
-          ["Neurath verliert im Boot seine Brille.", "steht nicht im Text"]
+          ["Die Studenten haben das Boot gekauft.", "falsch", "Vier Studenten haben es einfach genommen, ohne Erlaubnis"],
+          ["Neurath verliert im Boot seine Brille.", "steht nicht im Text"],
+          ["Der Kompass hilft ihnen in der Nacht.", "falsch", "Der Kompass funktioniert nicht, also fahren sie nach den Sternen"],
+          ["Marie bleibt mit Neurath im gleichen Lager.", "falsch", "Marie kommt in ein anderes Lager"]
         ],
         "hunt": {
           "label": "Tocá las preposiciones que siempre van con acusativo (durch, für, gegen, ohne)",
@@ -1337,19 +1371,21 @@
           ],
           [
             "¿Qué pide Nelböck en 1941?",
-            ["recuperar su título de doctor y enseñar", "volver a la granja de su familia", "plata para empezar otro juicio"],
-            "recuperar su título de doctor y enseñar"
+            ["volver a la granja de su familia", "recuperar su título y dar clases", "plata para empezar otro juicio"],
+            "recuperar su título y dar clases"
           ],
           [
             "¿Por qué dicen que no?",
-            ["porque también para ellos es un peligro", "porque la carta llegó tarde", "porque no creen que haya matado a nadie"],
+            ["porque también para ellos es un peligro", "porque la carta llegó demasiado tarde", "porque no creen que haya matado a nadie"],
             "porque también para ellos es un peligro"
           ]
         ],
         "vf": [
           ["Neurath heiratete Marie.", "richtig"],
-          ["Rose Rand kam mit viel Geld nach London.", "falsch"],
-          ["Wittgenstein antwortete Rose Rand sofort.", "steht nicht im Text"]
+          ["Rose Rand kam mit viel Geld nach London.", "falsch", "ohne Pass und fast ohne Geld"],
+          ["Wittgenstein antwortete Rose Rand sofort.", "steht nicht im Text"],
+          ["1941 sagte Nelböck etwas anderes als 1937.", "richtig"],
+          ["Einstein besuchte Neurath in Oxford.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los verbos en Präteritum que van con preposición (warten auf, bitten um, nachdenken über…)",
@@ -1406,24 +1442,26 @@
         "questions": [
           [
             "¿Por qué Nelböck le hace juicio a Kraft?",
-            ["porque el libro lo llama psicópata", "porque el libro cuenta su infancia", "porque Kraft le debe plata"],
+            ["porque el libro no lo nombra nunca", "porque el libro cuenta su infancia", "porque el libro lo llama psicópata"],
             "porque el libro lo llama psicópata"
           ],
           [
             "¿Por qué Kraft acepta un acuerdo?",
-            ["porque le tiene miedo", "porque se arrepiente del libro", "porque se va de Viena"],
+            ["porque el tribunal lo obliga", "porque le tiene miedo", "porque cambia de opinión"],
             "porque le tiene miedo"
           ],
           [
             "¿Qué había en la escalera en esos años?",
-            ["nada que recordara el crimen", "una foto de Schlick", "un policía de guardia"],
+            ["nada que recordara el crimen", "un cartel con el nombre de Schlick", "una placa contra el racismo"],
             "nada que recordara el crimen"
           ]
         ],
         "vf": [
           ["Ingeborg Bachmann studierte bei Kraft.", "richtig"],
-          ["Kraft lebte nach 1945 in Amerika.", "falsch"],
-          ["Nelböck schrieb selbst ein Buch über Schlick.", "steht nicht im Text"]
+          ["Kraft lebte nach 1945 in Amerika.", "falsch", "Viktor Kraft war der Mann, der in Wien blieb"],
+          ["Nelböck schrieb selbst ein Buch über Schlick.", "steht nicht im Text"],
+          ["Nelböck fand nach 1945 keine Arbeit.", "falsch", "Er lebte ruhig in Wien und arbeitete in einer Firma"],
+          ["Krafts Tochter hat auch bei Schlick studiert.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los pronombres relativos dem y den (con su preposición: bei dem, vor dem, über den, gegen den)",
@@ -1496,19 +1534,21 @@
           ],
           [
             "¿Por qué importan los protocolos de Rose Rand?",
-            ["porque cuentan qué se hablaba los jueves", "porque prueban quién mató a Schlick", "porque explican el juicio a Kraft"],
+            ["porque cuentan qué se hablaba los jueves", "porque explican por qué disparó Nelböck", "porque Kraft los usó en el juicio contra Nelböck"],
             "porque cuentan qué se hablaba los jueves"
           ],
           [
             "Según Schlick, ¿dónde está el sentido de la vida?",
-            ["en lo que se hace por gusto, como jugando", "en cumplir siempre con el propio deber", "en descubrir por fin una verdad segura"],
+            ["en cumplir siempre con el propio deber", "en lo que se hace por gusto, como jugando", "en hacer cada día algo útil para los demás"],
             "en lo que se hace por gusto, como jugando"
           ]
         ],
         "vf": [
           ["Die Inschrift ist im Boden der Treppe.", "richtig"],
-          ["Man weiß genau, was im Kopf des Mörders war.", "falsch"],
-          ["Die Inschrift war sehr teuer.", "steht nicht im Text"]
+          ["Man weiß genau, was im Kopf des Mörders war.", "falsch", "wissen wir bis heute nicht, was im Kopf des Mörders war"],
+          ["Die Inschrift war sehr teuer.", "steht nicht im Text"],
+          ["Gödels Idee ist auch heute noch wichtig.", "richtig"],
+          ["Die alte Straßenbahnlinie gibt es noch.", "richtig"]
         ],
         "hunt": {
           "label": "Tocá los artículos y demostrativos en genitivo (des, dieser, jedes)",

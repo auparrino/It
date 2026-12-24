@@ -49,7 +49,8 @@
   function item(d, k) {
     var x = d.items[k];
     return { id: "duel:" + d.id + ":" + k, src: "duello", type: "choice", topic: "duello",
-             prompt: "Duelo · " + d.title, stem: x.s, options: shuffle([x.a, x.b]),
+             // (the question that decides, if the duel has its key: claves.js)
+             prompt: root.Claves && root.Claves.porDuelo(d.id) ? root.Claves.porDuelo(d.id).pide : "Duelo · " + d.title, stem: x.s, options: shuffle([x.a, x.b]),
              answer: x.a, accept: [x.a], note: x.why, duel: d.id };
   }
   // «¿Qué te lo dijo?»: the cue among two other pieces of the sentence.
@@ -83,15 +84,17 @@
     var now = Date.now();
     var rank = function (k) {
       var c = cards["duel:" + d.id + ":" + k];
-      return (!c ? 1 : c.due <= now ? 0 : 2) + (rnd || Math.random)();
+      return (!c ? 1 : !c.reps ? 0 : 2) + (rnd || Math.random)();
     };
     var even = [], odd = [];
     d.items.forEach(function (x, k) { (side(d, x) === 0 ? even : odd).push(k); });
+    // the second time, other sentences: of the ones answered right and firm, two at most of each side
     var pick = function (l) { return l.map(function (k) { return { k: k, r: rank(k) }; }).sort(function (a, b) { return a.r - b.r; }).slice(0, 4).map(function (o) { return o.k; }); };
     var ks = shuffle(pick(even).concat(pick(odd)), rnd), out = [];
     ks.forEach(function (k, i) {
-      out.push(item(d, k));
       var c = i < 2 ? cueItem(d, k, rnd) : null;
+      // the clue is asked right after: the correction does not say it before
+      out.push(c ? Object.assign(item(d, k), { note: "", why0: d.items[k].why }) : item(d, k));
       if (c) out.push(c);
     });
     return out;

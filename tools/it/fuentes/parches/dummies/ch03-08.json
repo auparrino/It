@@ -1375,7 +1375,7 @@
   "d06-005": {
    "consigna": "Conjugá el verbo entre paréntesis en presente.",
    "type": "conjugate",
-   "stem": "Lei ___ (aspettare) un tassì.",
+   "stem": "Lei ___ (aspettare) un taxi.",
    "answer": "aspetta",
    "alt": [],
    "drop": false,
@@ -1914,7 +1914,7 @@
     "Paolo chiama Marisa e loro parlano."
    ],
    "drop": false,
-   "note": "En italiano se telefona a qualcuno (con a), igual que en castellano."
+   "note": "Dos maneras: *telefonare* pide *a* (*telefona a Marisa*) y *chiamare* va sin nada (*chiama Marisa*)."
   },
   "d06-062": {
    "consigna": "Traducí al italiano usando e, ma, o, perché.",

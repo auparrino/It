@@ -34,14 +34,16 @@
                  viaggio: "viaje", invece: "en cambio", prima: "antes", letto: "cama", "all'improvviso": "de repente",
                  servo: "criado", gondolieri: "gondoleros", adesso: "ahora", piano: "piso", sopra: "arriba", prigioniero: "prisionero", foglio: "hoja" },
         questions: [
-          ["¿Por qué Bruno no puede irse?", ["la puerta está cerrada y la llave la tiene Mocenigo", "está enfermo y no se levanta de la cama", "su barco para Alemania sale otro día"], "la puerta está cerrada y la llave la tiene Mocenigo"],
-          ["¿Qué hace Bruno en esa casa?", ["le da clases de memoria al dueño", "le vende libros al dueño", "trabaja de criado con Bortolo"], "le da clases de memoria al dueño"],
-          ["¿En qué no están de acuerdo los dos?", ["en si las clases terminaron", "en el precio de los libros", "en quién se queda con la casa"], "en si las clases terminaron"]
+          ["¿Por qué Bruno no puede irse?", ["Mocenigo tiene la llave", "está enfermo, en la cama", "espera un barco a Alemania"], "Mocenigo tiene la llave"],
+          ["¿Qué hace Bruno en esa casa?", ["le da clases de memoria al dueño", "le vende libros de filosofía", "le escribe las cartas al dueño"], "le da clases de memoria al dueño"],
+          ["¿En qué no están de acuerdo los dos?", ["en si las clases terminaron", "en si Bruno debe pagar la casa", "en si hay que escribir la carta"], "en si las clases terminaron"]
         ],
         vf: [
           ["Le cose di Bruno sono già in viaggio.", "vero"],
-          ["Nella camera ci sono solo Bruno e Mocenigo.", "falso"],
-          ["Il servo Bortolo ha tre figli.", "non si dice"]
+          ["Nella camera ci sono solo Bruno e Mocenigo.", "falso", "nella camera ci sono Mocenigo, il servo Bortolo e cinque o sei gondolieri"],
+          ["La lettera è per un amico.", "non si dice"],
+          ["Bruno è in casa di Mocenigo.", "vero"],
+          ["Per Mocenigo il corso non è completo.", "vero"]
         ],
         hunt: { label: "Tocá las preposiciones articuladas (del, nella, al…)", targets: ["del", "nella", "della", "al"], neutral: ["all'improvviso"] },
         guess: { q: "¿Para quién es la carta que escribe Mocenigo?", options: ["para los editores de Alemania", "para el inquisidor de Venecia", "para el embajador de Francia"], right: 1 },
@@ -59,14 +61,16 @@
                  invito: "invitación", cambio: "a cambio (in cambio)", rischio: "riesgo", frate: "fraile", convento: "convento", processo: "proceso, juicio", eresia: "herejía",
                  papa: "papa (de Roma)", lontano: "lejos", adesso: "ahora", nuovo: "otra vez (di nuovo)", terra: "planta baja (piano terra)", davanti: "delante" },
         questions: [
-          ["¿Qué ofrecen las dos cartas de Mocenigo?", ["buenas condiciones a cambio de clases", "dinero a cambio de un libro en latín", "un lugar en un convento de Nápoles"], "buenas condiciones a cambio de clases"],
-          ["¿Por qué volver a Italia es peligroso para Bruno?", ["tiene un viejo proceso por herejía", "le debe dinero al librero", "Venecia está en guerra con el papa"], "tiene un viejo proceso por herejía"],
-          ["¿Qué lo tranquiliza de Venecia?", ["es una república y el papa está lejos", "tiene muchos conventos amigos", "Ciotti es amigo del inquisidor"], "es una república y el papa está lejos"]
+          ["¿Qué ofrecen las dos cartas de Mocenigo?", ["buenas condiciones a cambio de clases", "dinero a cambio de un libro en latín", "un refugio a cambio de un secreto"], "buenas condiciones a cambio de clases"],
+          ["¿Por qué volver a Italia es peligroso para Bruno?", ["tiene un viejo proceso por herejía", "el papa ya lo condenó por un libro", "le debe dinero a un convento"], "tiene un viejo proceso por herejía"],
+          ["¿Qué lo tranquiliza de Venecia?", ["es una república, lejos del papa", "es una república, amiga del papa", "es una ciudad sin inquisidor"], "es una república, lejos del papa"]
         ],
         vf: [
           ["Il libro di Bruno è in latino.", "vero"],
-          ["Le due lettere arrivano a Napoli.", "falso"],
-          ["Mocenigo ha una casa anche a Roma.", "non si dice"]
+          ["Le due lettere arrivano a Napoli.", "falso", "Bruno è in Germania, a Francoforte. Lì arrivano le due lettere"],
+          ["Mocenigo ha una casa anche a Roma.", "non si dice"],
+          ["Per Bruno l'Italia non è un rischio.", "falso", "Per Bruno l'Italia è un rischio"],
+          ["Il libraio Ciotti è un amico di Mocenigo.", "non si dice"]
         ],
         hunt: { label: "Tocá los artículos un y una, y las palabras con el artículo l'", targets: ["un", "una", "l'inquisitore", "l'autore", "l'italia", "l'invito"], neutral: ["all'inizio", "dell'inquisizione"] },
         prev: "En Venecia, Mocenigo encierra con llave a su huésped, el filósofo Bruno, y esa noche escribe una carta.",
@@ -85,13 +89,15 @@
                  ogni: "cada", scienza: "ciencia", altra: "otra", accusa: "acusación", infiniti: "infinitos" },
         questions: [
           ["¿Qué palabra peligrosa hay en la carta?", ["magia", "memoria", "ciencia"], "magia"],
-          ["¿Qué quiere saber el rey de Francia?", ["si la memoria de Bruno es natural o mágica", "si Bruno es rico o pobre en su país", "si las clases de Bruno son caras o baratas"], "si la memoria de Bruno es natural o mágica"],
-          ["¿Cómo funciona el arte de la memoria?", ["con lugares ordenados e imágenes en la mente", "con palabras mágicas repetidas cada noche", "con un cuaderno lleno de dibujos antiguos"], "con lugares ordenados e imágenes en la mente"]
+          ["¿Qué quiere saber el rey de Francia?", ["si su memoria es natural", "si sus mundos son infinitos", "si su ciencia es antigua"], "si su memoria es natural"],
+          ["¿Cómo funciona el arte de la memoria?", ["con lugares e imágenes en la mente", "con palabras mágicas en la mente", "con dibujos antiguos en un libro"], "con lugares e imágenes en la mente"]
         ],
         vf: [
           ["Il re è contento di Bruno.", "vero"],
-          ["Per Bruno l'arte della memoria è una magia nuova.", "falso"],
-          ["Il re Enrico ha un fratello a Venezia.", "non si dice"]
+          ["Per Bruno l'arte della memoria è una magia nuova.", "falso", "È un'arte antica"],
+          ["Il re Enrico ha un fratello a Venezia.", "non si dice"],
+          ["A Parigi Bruno ha molti libri.", "non si dice"],
+          ["Il re Enrico III è un uomo religioso.", "non si dice"]
         ],
         hunt: { label: "Tocá los adjetivos en femenino singular que terminan en -a", targets: ["pericolosa", "vera", "straordinaria", "magica", "antica", "bella", "strana"], neutral: ["quella", "un'altra"] },
         prev: "Mocenigo denuncia a Bruno, y un capitán de la Inquisición llega a buscarlo.",
@@ -110,14 +116,16 @@
                  chiusa: "cerrada", chiuso: "cerrado", intorno: "alrededor", forse: "quizás", abitate: "habitadas", offeso: "ofendido", serata: "velada",
                  nasce: "nace", coraggioso: "valiente", ceneri: "cenizas (el Miércoles de Ceniza)", giudici: "jueces", domanda: "pregunta", fede: "fe" },
         questions: [
-          ["¿Cómo es el universo para los dos profesores?", ["una bola cerrada con la Tierra en el centro", "infinito y con el Sol en el centro", "infinito y sin ningún centro"], "una bola cerrada con la Tierra en el centro"],
-          ["¿Qué agrega Bruno a la idea de Copérnico?", ["que el universo no tiene límite ni centro", "que la Tierra está quieta en el medio", "que las estrellas giran alrededor del Sol"], "que el universo no tiene límite ni centro"],
-          ["¿Qué sale de esa mala noche?", ["un libro de Bruno", "un proceso en Oxford", "una amistad con los profesores"], "un libro de Bruno"]
+          ["¿Cómo es el universo para los dos profesores?", ["cerrado, con la Tierra en el centro", "cerrado, con el Sol en el centro", "infinito, con la Tierra en el centro"], "cerrado, con la Tierra en el centro"],
+          ["¿Qué agrega Bruno a la idea de Copérnico?", ["que el universo no tiene centro", "que el universo está cerrado", "que el universo gira solo"], "que el universo no tiene centro"],
+          ["¿Qué sale de esa mala noche?", ["un libro de Bruno", "un proceso en Oxford", "un viaje a Venecia"], "un libro de Bruno"]
         ],
         vf: [
           ["Per Bruno le stelle sono soli lontani.", "vero"],
-          ["La serata è bella e tranquilla.", "falso"],
-          ["Il medico è un vecchio amico di Copernico.", "non si dice"]
+          ["La serata è bella e tranquilla.", "falso", "La serata è un disastro"],
+          ["Il medico è un vecchio amico di Copernico.", "non si dice"],
+          ["Per Bruno altre terre sono forse abitate.", "vero"],
+          ["Per Copernico il centro è la Terra.", "falso", "Per Copernico il centro è il Sole"]
         ],
         hunt: { label: "Tocá las formas de questo y quello", targets: ["quell'universo", "quei", "questa", "quella", "questi"] },
         prev: "Ante los jueces, Bruno explica que su memoria no es magia; pero la carta también habla de mundos infinitos.",
@@ -136,14 +144,16 @@
                  spiega: "explica", ammette: "reconoce", dubbi: "dudas", accusa: "acusación", accuse: "acusaciones", debole: "débil", testimone: "testigo",
                  nemico: "enemigo", librai: "libreros", settimane: "semanas", luglio: "julio", volta: "vez", eretici: "herejes" },
         questions: [
-          ["¿Cómo explica Bruno los mundos infinitos?", ["un Dios infinito no crea un solo mundo", "los vio desde una torre en Londres", "los leyó en un libro de los herejes"], "un Dios infinito no crea un solo mundo"],
-          ["¿Por qué la acusación es débil?", ["hay un solo testigo y es enemigo de Bruno", "los jueces no saben latín", "Bruno perdió todos sus libros"], "hay un solo testigo y es enemigo de Bruno"],
-          ["¿Qué sospechan los jueces el 30 de julio?", ["que Bruno calla otros errores", "que Mocenigo escribió otra carta", "que los libreros se escapan"], "que Bruno calla otros errores"]
+          ["¿Cómo explica Bruno los mundos infinitos?", ["un Dios infinito no crea uno solo", "los leyó en los libros de los herejes", "la Trinidad los explica a todos"], "un Dios infinito no crea uno solo"],
+          ["¿Por qué la acusación es débil?", ["hay un solo testigo, y es enemigo", "hay dos testigos, pero son amigos", "los libreros defienden a Mocenigo"], "hay un solo testigo, y es enemigo"],
+          ["¿Qué sospechan los jueces el 30 de julio?", ["que Bruno calla otros errores", "que Mocenigo miente por odio", "que los libreros callan algo"], "que Bruno calla otros errores"]
         ],
         vf: [
           ["I librai non confermano le accuse di Mocenigo.", "vero"],
-          ["Bruno nasconde ai giudici l'idea dei mondi infiniti.", "falso"],
-          ["Il notaio legge i libri di Bruno a casa.", "non si dice"]
+          ["Bruno nasconde ai giudici l'idea dei mondi infiniti.", "falso", "Bruno non nasconde la sua idea"],
+          ["Il notaio legge i libri di Bruno a casa.", "non si dice"],
+          ["Per i giudici ci sono altri errori di Bruno.", "vero"],
+          ["Mocenigo parla con i librai.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos regulares en presente (-are, -ere, -ire)", targets: ["domandano", "risponde", "scrive", "ripete", "parla", "usa", "nasconde", "spiega", "crea", "ammette", "parlano", "confermano", "passano", "chiamano", "insistono", "aspettano", "prende"] },
         prev: "En Londres, una cena que termina mal le da a Bruno un libro sobre el universo infinito; ahora los jueces tienen la lista de sus libros.",
@@ -161,14 +171,16 @@
                  sembra: "parece", quasi: "casi", invece: "en cambio", divide: "comparte", cella: "celda", falegname: "carpintero", frate: "fraile",
                  mostra: "muestra", spiega: "explica", ascoltano: "escuchan", intanto: "mientras tanto", carte: "papeles", aspetta: "espera" },
         questions: [
-          ["¿Qué hacen los jueces cuando Bruno se arrodilla?", ["le ordenan que se levante", "lo dejan libre", "llaman a Mocenigo"], "le ordenan que se levante"],
-          ["¿Qué le explica Bruno al carpintero?", ["que esa estrella es un mundo", "que esa estrella guía a los barcos", "que las estrellas traen suerte"], "que esa estrella es un mundo"],
+          ["¿Qué hacen los jueces cuando Bruno se arrodilla?", ["le ordenan que se levante", "le ordenan que se quede así", "le perdonan los errores"], "le ordenan que se levante"],
+          ["¿Qué le explica Bruno al carpintero?", ["que esa estrella es un mundo", "que esa estrella es un santo", "que esa estrella es el infierno"], "que esa estrella es un mundo"],
           ["¿Quién reclama a Bruno desde Roma?", ["el cardenal Santori", "el fraile Celestino", "el maestro de Udine"], "el cardenal Santori"]
         ],
         vf: [
           ["Francesco è un falegname di Napoli.", "vero"],
-          ["Dopo il perdono Bruno torna in Germania.", "falso"],
-          ["Celestino conosce il cardinale Santori.", "non si dice"]
+          ["Dopo il perdono Bruno torna in Germania.", "falso", "Invece passano i mesi, e Bruno resta in carcere"],
+          ["Celestino conosce il cardinale Santori.", "non si dice"],
+          ["Nella cella Bruno è solo.", "falso", "Divide la cella con altri prigionieri"],
+          ["Per Santori il caso di Bruno è chiuso.", "falso", "Bruno è un caso per Roma"]
         ],
         hunt: { label: "Tocá los verbos regulares en presente (-are, -ere, -ire)", targets: ["cade", "chiede", "ripetono", "resta", "promette", "sembra", "passano", "divide", "parla", "chiama", "mostra", "spiega", "ascoltano", "arriva", "legge", "scrive", "discute", "aspetta"] },
         prev: "Bruno responde a todo ante los jueces de Venecia; el 30 de julio tiene que tomar una decisión.",
@@ -186,14 +198,16 @@
         gloss: { ottobre: "octubre", gennaio: "enero", febbraio: "febrero", cella: "celda", nave: "barco", stesse: "mismas", stesso: "mismo", carte: "papeles", accusatore: "acusador", testimone: "testigo", bastare: "alcanzar, bastar",
                  sperare: "tener esperanza", denuncia: "denuncia", tredici: "trece", accuse: "acusaciones", disperata: "desesperada", carcere: "cárcel" },
         questions: [
-          ["¿Qué ayuda a que Venecia ceda?", ["Bruno no es veneciano", "Bruno pide ir a Roma", "Mocenigo se va de Venecia"], "Bruno no es veneciano"],
-          ["¿Por qué Bruno todavía puede tener esperanza en Roma?", ["un solo testigo no alcanza", "el papa es amigo suyo", "los jueces perdieron las cartas"], "un solo testigo no alcanza"],
-          ["¿Qué tiene de raro la nueva denuncia?", ["cuenta lo que Bruno dice en la celda", "la firma otra vez Mocenigo", "defiende la idea de los mundos"], "cuenta lo que Bruno dice en la celda"]
+          ["¿Qué ayuda a que Venecia ceda?", ["Bruno no es veneciano", "Bruno pide ir a Roma", "aparece otro testigo"], "Bruno no es veneciano"],
+          ["¿Por qué Bruno todavía puede tener esperanza en Roma?", ["un solo testigo no alcanza", "Mocenigo retira la denuncia", "las cartas quedaron en Venecia"], "un solo testigo no alcanza"],
+          ["¿Qué tiene de raro la nueva denuncia?", ["cuenta lo que Bruno dice preso", "la firma otra vez Mocenigo", "trae las cartas de Venecia"], "cuenta lo que Bruno dice preso"]
         ],
         vf: [
           ["Bruno va ad Ancona con una nave.", "vero"],
-          ["La nuova denuncia viene da Mocenigo.", "falso"],
-          ["Sulla nave Bruno sta male.", "non si dice"]
+          ["La nuova denuncia viene da Mocenigo.", "falso", "Non viene da Mocenigo"],
+          ["Sulla nave Bruno sta male.", "non si dice"],
+          ["Alla fine Venezia dà Bruno a Roma.", "vero"],
+          ["La nuova denuncia parla anche delle stelle.", "vero"]
         ],
         hunt: { label: "Tocá los verbos irregulares y los modales conjugados en presente (è, va, vuole…)", targets: ["dice", "vuole", "è", "viene", "sale", "va", "hanno", "sanno", "può", "ha", "sa", "sono"] },
         prev: "Bruno pide perdón de rodillas, pero sigue preso; en la celda le muestra una estrella a un carpintero, y Roma lo reclama.",
@@ -211,14 +225,16 @@
         gloss: { denuncia: "denuncia", frate: "fraile", contro: "contra", accusatori: "acusadores", errori: "errores", giudici: "jueces", gesuita: "jesuita", scegliere: "elegir", abiura: "se retracta", abiurare: "retractarse",
                  carcere: "cárcel", muore: "muere", quaranta: "cuarenta", dicembre: "diciembre", solita: "de siempre", spalle: "espaldas", quasi: "casi", eresie: "herejías", domanda: "pregunta", natale: "Navidad" },
         questions: [
-          ["¿Qué orden recibe Bruno en 1597?", ["abandonar la idea de los muchos mundos", "escribir un libro contra Copérnico", "denunciar a Celestino"], "abandonar la idea de los muchos mundos"],
-          ["¿Qué pasa si Bruno se retracta?", ["sigue preso, pero vive", "queda libre ese mismo día", "vuelve a Venecia"], "sigue preso, pero vive"],
-          ["¿Qué hace Bruno durante 1599?", ["dice que sí y después vuelve a discutir", "no contesta ninguna pregunta", "pide que lo juzgue otro tribunal"], "dice que sí y después vuelve a discutir"]
+          ["¿Qué orden recibe Bruno en 1597?", ["abandonar los muchos mundos", "escribir contra Copérnico", "hacer una lista de errores"], "abandonar los muchos mundos"],
+          ["¿Qué pasa si Bruno se retracta?", ["sigue preso, pero vive", "queda libre, pero vigilado", "muere, pero sin tormento"], "sigue preso, pero vive"],
+          ["¿Qué hace Bruno durante 1599?", ["dice que sí y vuelve a discutir", "dice que no y no escribe más", "pide cuarenta días para pensar"], "dice que sí y vuelve a discutir"]
         ],
         vf: [
           ["Adesso ci sono due accusatori.", "vero"],
-          ["Nella lista di Bellarmino ci sono dodici frasi.", "falso"],
-          ["Il papa risponde a Bruno con una lettera.", "non si dice"]
+          ["Nella lista di Bellarmino ci sono dodici frasi.", "falso", "otto frasi di Bruno, otto eresie"],
+          ["Il papa risponde a Bruno con una lettera.", "non si dice"],
+          ["Se abiura, Bruno esce dal carcere.", "falso", "Se abiura, rimane in carcere, ma vive"],
+          ["Bellarmino parla con Celestino.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos irregulares y los modales conjugados en presente (è, va, vuole…)", targets: ["è", "fa", "danno", "sono", "dicono", "deve", "vuole", "può", "rimane", "dice", "fanno", "ha"], neutral: ["muore", "dire"] },
         prev: "Venecia entrega a Bruno, y a Roma llega una segunda denuncia: la escribe alguien de su vieja celda.",
@@ -237,14 +253,16 @@
                  senso: "sentido", forse: "quizás", paura: "miedo", ultimo: "último", lingua: "lengua", bloccata: "trabada", rogo: "hoguera",
                  muore: "muere", circa: "más o menos", carte: "papeles", restano: "quedan", secoli: "siglos" },
         questions: [
-          ["¿Cómo sabemos lo que Bruno contesta a la sentencia?", ["por la carta de un joven alemán", "por un libro del propio Bruno", "por el diario del papa"], "por la carta de un joven alemán"],
-          ["¿Qué quieren los siete religiosos esa noche?", ["que Bruno se retracte a último momento", "que Bruno escriba otro libro", "que Bruno se escape de la cárcel"], "que Bruno se retracte a último momento"],
-          ["¿Por qué Bruno no habla en la plaza?", ["tiene la lengua trabada", "promete no decir nada", "no hay nadie en la plaza"], "tiene la lengua trabada"]
+          ["¿Cómo sabemos lo que Bruno contesta a la sentencia?", ["por la carta de un alemán", "por un libro de Bruno", "por las notas de los jueces"], "por la carta de un alemán"],
+          ["¿Qué quieren los siete religiosos esa noche?", ["que se retracte a último momento", "que les cuente su último secreto", "que se prepare para la plaza"], "que se retracte a último momento"],
+          ["¿Por qué Bruno no habla en la plaza?", ["tiene la lengua trabada", "promete no decir una palabra", "no quiere hablar más"], "tiene la lengua trabada"]
         ],
         vf: [
           ["Kaspar Schoppe è un giovane tedesco.", "vero"],
-          ["Bruno ascolta la sentenza il 17 febbraio.", "falso"],
-          ["Mocenigo è in Campo de' Fiori.", "non si dice"]
+          ["Bruno ascolta la sentenza il 17 febbraio.", "falso", "L'8 febbraio 1600, in un palazzo di piazza Navona, Bruno ascolta la sentenza"],
+          ["Mocenigo è in Campo de' Fiori.", "non si dice"],
+          ["Bruno e Schoppe sono amici.", "non si dice"],
+          ["In carcere Bruno scrive alla famiglia.", "non si dice"]
         ],
         hunt: { label: "Tocá los números en palabras", targets: ["sette", "cinquantadue", "otto", "due"], neutral: ["un", "una"] },
         prev: "Después de siete años preso, Bruno tiene que contestar por última vez si se retracta.",
@@ -262,14 +280,16 @@
                  formaggi: "quesos", abito: "hábito", frate: "fraile", eroe: "héroe", insulto: "insulto", riassunto: "resumen", movimento: "movimiento",
                  invece: "en cambio", volte: "veces", storici: "historiadores", stesso: "igual (lo stesso)", bisogno: "necesita (ha bisogno di)", martire: "mártir" },
         questions: [
-          ["¿Dónde termina una parte de los procesos?", ["en negocios de fiambres y quesos", "en la biblioteca de Napoleón", "debajo de la estatua de Bruno"], "en negocios de fiambres y quesos"],
-          ["¿Qué encuentra Mercati en 1940?", ["un resumen del proceso", "una carta de Bruno al papa", "el proceso completo"], "un resumen del proceso"],
-          ["Según el resumen, ¿qué lugar tiene el movimiento de la Tierra?", ["es un punto más de la lista", "es la única acusación", "no aparece"], "es un punto más de la lista"]
+          ["¿Dónde termina una parte de los procesos?", ["en negocios de quesos", "en una biblioteca de París", "en el archivo del Vaticano"], "en negocios de quesos"],
+          ["¿Qué encuentra Mercati en 1940?", ["un resumen del proceso", "una carta escrita por Bruno", "el proceso completo"], "un resumen del proceso"],
+          ["Según el resumen, ¿qué lugar tiene el movimiento de la Tierra?", ["es un punto más de la lista", "es la acusación principal", "es lo único que falta"], "es un punto más de la lista"]
         ],
         vf: [
           ["La statua ha l'abito da frate.", "vero"],
-          ["Per il papa la statua è un regalo.", "falso"],
-          ["Mercati va spesso in Campo de' Fiori.", "non si dice"]
+          ["Per il papa la statua è un regalo.", "falso", "Per il papa è un insulto"],
+          ["Mercati va spesso in Campo de' Fiori.", "non si dice"],
+          ["Per gli studenti Bruno è un eroe.", "vero"],
+          ["Nel 1816 le carte di Bruno tornano a Roma.", "falso", "Le carte di Bruno non tornano a Roma"]
         ],
         hunt: { label: "Tocá el día de la semana, los meses y la hora", targets: ["domenica", "giugno", "undici", "novembre"] },
         prev: "Bruno no se retracta y muere en Campo de' Fiori; dos siglos después, los papeles de su proceso salen para París.",

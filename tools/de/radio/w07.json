@@ -38,7 +38,7 @@
   "Dann": "entonces"
  },
  "questions": [
-  ["¿Qué dice Jonas de su hobby?", ["Que cocina muy bien", "Que le gusta, pero no le sale bien", "Que ya no tiene tiempo", "Que es muy caro"], "Que le gusta, pero no le sale bien"],
+  ["¿Qué dice Jonas de su hobby?", ["Que le sale bien, y cocina para todos", "Que le gusta, pero no le sale bien", "Que le gusta, pero no tiene tiempo", "Que le sale bien, pero es muy caro"], "Que le gusta, pero no le sale bien"],
   ["¿Qué ropa hace falta para el curso?", ["Un pantalón de cuero, sí o sí", "Zapatos nuevos", "Un jean alcanza", "Ropa de Hamburgo"], "Un jean alcanza"],
   ["¿Qué le pide Vroni a Jonas?", ["Que no cante", "Que llegue temprano", "Que cocine para todos", "Que traiga agua"], "Que no cante"]
  ],

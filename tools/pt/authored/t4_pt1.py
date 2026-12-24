@@ -120,8 +120,8 @@ li(11, 0, "Ela falou com a Bia.", ["Ela fala com a Bia."],
    "falou (pasado) carga el acento al final, en una ô cerrada: «faló». fala (presente) lo carga en la raíz: «fála». El sujeto es el mismo: solo el final te dice el tiempo.")
 li(11, 1, "Eu vim de ônibus.", ["Eu vi o ônibus."],
    "vim (vine) es nasal: la i suena también por la nariz. vi (vi) es oral.")
-li(12, 0, "Me dê o sal, por favor.", ["Me de o sal, por favor."],
-   "dê (imperativo de dar) suena «dê», con e cerrada y tónica. de, la preposición, es átona y suena «yi». Por eso dê lleva circunflejo.")
+li(12, 0, "Me dê o sal, por favor.", ["Me dá o sal, por favor."],
+   "dê (imperativo de dar) suena con e cerrada; dá, el imperativo de la charla, con a abierta. Con acento los dos: de y da, sin él, son «de» y «de la».")
 
 di(7, 2, "O ingresso custa quarenta reais.",
    "quarenta (40), con qu; reais, plural de real.",

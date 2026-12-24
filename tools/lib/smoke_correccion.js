@@ -184,7 +184,7 @@ function aiAnswer(body) {
   await page.evaluate(() => { const s = window.__test.state(); s.unlocked = 30; });
   await page.click("#nav [data-tab=oggi]"); await page.click("#app [data-tab=percorso]"); await page.waitForTimeout(300);
   await page.click("[data-week='30']"); await page.evaluate(() => document.querySelectorAll("details.capa").forEach(d => { d.open = true; })); await page.waitForSelector(".missions");
-  const msc = await page.$$eval("[data-m='scrivi']", els => els.map(e => e.textContent));
+  const msc = await page.$$eval("[data-m='scrivi']", els => els.map(e => { const h = (e.closest(".missions") || e).previousElementSibling; return e.textContent + " " + (h ? h.textContent : ""); }));   // («Si querés más · todo opcional»)
   if (!msc.length || !/opcional/.test(msc[0])) fail("semana 30: el Scrivi corto no dice «opcional»: " + msc.join("|"));
   await page.$eval("[data-m='tr-scr']", b => b.click());
   if (await page.waitForSelector("#stratgo", { timeout: 1500 }).catch(() => null)) await page.click("#stratgo");
@@ -199,6 +199,30 @@ function aiAnswer(body) {
   seen.push("tramo: " + (tr.match(/Estructuras de la semana[^✓✗○]*/) || [""])[0].slice(0, 120));
   await page.$eval("#trout", e => e.scrollIntoView());
   await snap("pt-tramo-estructuras");
+
+  // 7. la hoja (4.4), sin clave: la pista encima del campo, el hueco lleno, la otra opción afuera, «No la tengo anotada»
+  const c2 = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: "block" }), q = await c2.newPage();
+  q.on("pageerror", e => errors.push("la hoja: " + e.message));
+  await q.goto(base + "?lang=de&test"); await q.waitForFunction(() => window.__test);
+  await q.evaluate(() => { const s = __test.state(); s.unlocked = 34; s.onboard = { step: 3, at: 1 }; localStorage.setItem(Engine.STORAGE_KEY, JSON.stringify(s)); });
+  await q.goto(base + "?lang=de&test"); await q.waitForFunction(() => window.__test); await q.waitForTimeout(2500);
+  const pone = async (id, t) => { await q.evaluate(i => __test.play([i], 34), id); await q.waitForSelector("#ans"); await q.fill("#ans", t); await q.keyboard.press("Enter"); await q.waitForTimeout(500); };
+  await pone("de15-031", "Ich nehme diese Kleid.");
+  const h1 = await q.evaluate(() => { const f = document.querySelector("#fb").getBoundingClientRect(), i = document.querySelector("#ans"), r = i.getBoundingClientRect(); return { arriba: f.bottom <= r.top + 2, sel: i.value.slice(i.selectionStart, i.selectionEnd), t: document.querySelector(".fb-hint").textContent }; });
+  if (!h1.arriba || h1.sel !== "diese") fail("la pista: encima del campo y con la palabra elegida: " + JSON.stringify(h1));
+  await q.click("#giveup"); await q.waitForTimeout(400);
+  const h2 = await q.evaluate(() => ({ mia: (document.querySelector(".mia b.bad") || {}).textContent, bien: (document.querySelector(".sol mark.fix") || {}).textContent }));
+  if (h2.mia !== "diese" || h2.bien !== "dieses") fail("la hoja marca lo que cambia: " + JSON.stringify(h2));
+  await pone("de15-031", "Ich bringe dieses Kleid.");
+  if (!await q.$("#dejar")) fail("una respuesta que puede valer no dice «No la tengo anotada»");
+  else { await q.click("#dejar"); await q.waitForTimeout(400); if (!await q.evaluate(() => { const b = document.querySelector("#claim"); return b && b.offsetParent && /también vale/.test(b.textContent); })) fail("la duda no deja darla por buena"); }
+  await q.evaluate(async () => { const co = await (await fetch("lang/de/data/course.json")).json(); __test.play([Rivales.hueco(co.items.find(i => i.id === "de12-014"), { week: 34 })], 34); }); await q.waitForSelector(".opt");
+  const buena = await q.evaluate(() => __test.item().answer);
+  for (const b of await q.$$(".opt")) if ((await b.textContent()).trim() !== buena) { await b.click(); break; }
+  await q.waitForTimeout(700);
+  const h3 = await q.evaluate(() => ({ hueco: (document.querySelector(".stem .gap") || {}).textContent, ven: [...document.querySelectorAll(".opt")].filter(o => o.offsetParent).length, tapa: [...document.querySelectorAll(".opt.right,.opt.wrong")].some(o => o.getBoundingClientRect().bottom > document.querySelector("#fb .feedback").getBoundingClientRect().top + 2) }));
+  if (h3.hueco !== buena || h3.ven !== 2 || h3.tapa) fail("elegir: el hueco lleno y las dos opciones a la vista: " + JSON.stringify(h3));
+  seen.push("la hoja: pista «" + h1.t + "», hueco «" + h3.hueco + "»");
 
   await browser.close();
   srv.kill();

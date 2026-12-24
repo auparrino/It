@@ -53,8 +53,10 @@ WEEK = {
                 "warn": "*oder* no da vuelta el orden, igual que *und* y *aber*: *…, oder ich mache eine Ausbildung*, no *…, oder mache ich eine Ausbildung*.",
                 "tip": "*Entweder … oder* suena más tajante que un *oder* solo: es «una de dos, elegí».",
                 "q": [
-                    q("Completá: *Ich studiere entweder Physik ___ Chemie.*", "oder", ["oder", "noch", "und"]),
-                    q("¿Qué oración es correcta?", "Entweder bleibe ich hier, oder ich gehe nach Berlin.", ["Entweder bleibe ich hier, oder ich gehe nach Berlin.", "Entweder bleibe ich hier, oder gehe ich nach Berlin.", "Entweder ich bleibe hier, oder gehe ich nach Berlin."]),
+                    q("Completá: *Ich studiere entweder Physik ___ Chemie.*", "oder", ["oder", "noch", "und"],
+                      why="*entweder* se completa siempre con *oder*. *noch* es el compañero de *weder*."),
+                    q("¿Qué oración es correcta?", "Entweder bleibe ich hier, oder ich gehe nach Berlin.", ["Entweder bleibe ich hier, oder ich gehe nach Berlin.", "Entweder bleibe ich hier, oder gehe ich nach Berlin.", "Entweder ich bleibe hier, oder gehe ich nach Berlin."],
+                      why="*oder* no ocupa lugar: detrás va el sujeto y después el verbo, *ich gehe*."),
                 ],
             },
             {
@@ -69,8 +71,10 @@ WEEK = {
                 "more": ["Con dos oraciones enteras, *weder* y *noch* ocupan el casillero 1 y el verbo va detrás: *Weder hat er gelernt, noch hat er geschlafen.*"],
                 "tip": "Es el opuesto de *sowohl … als auch*: *sowohl A als auch B* = A y B; *weder A noch B* = ni A ni B.",
                 "q": [
-                    q("Completá: *Er hat weder ein Auto ___ ein Fahrrad.*", "noch", ["noch", "oder", "nicht"]),
-                    q("«No tengo ni hambre ni sed.»", "Ich habe weder Hunger noch Durst.", ["Ich habe weder Hunger noch Durst.", "Ich habe nicht weder Hunger noch Durst.", "Ich habe weder keinen Hunger noch Durst."]),
+                    q("Completá: *Er hat weder ein Auto ___ ein Fahrrad.*", "noch", ["noch", "oder", "nicht"],
+                      why="*weder* pide siempre *noch*: ni … ni. *oder* va con *entweder*."),
+                    q("«No tengo ni hambre ni sed.»", "Ich habe weder Hunger noch Durst.", ["Ich habe weder Hunger noch Durst.", "Ich habe nicht weder Hunger noch Durst.", "Ich habe weder keinen Hunger noch Durst."],
+                      why="*weder* ya niega las dos cosas: no se le suma ni *nicht* ni *kein*."),
                 ],
             },
             {
@@ -84,7 +88,8 @@ WEEK = {
                 "warn": "Es *als auch*, no *und auch*. Y ese *als* no compara nada: no lo confundas con el *als* de *größer als*.",
                 "tip": "Si las dos cosas son el sujeto, el verbo suele ir en plural: *Sowohl Anna als auch Paul studieren*.",
                 "q": [
-                    q("Completá: *Ich brauche sowohl ein Zeugnis ___ einen Lebenslauf.*", "als auch", ["als auch", "sondern auch", "und auch"]),
+                    q("Completá: *Ich brauche sowohl ein Zeugnis ___ einen Lebenslauf.*", "als auch", ["als auch", "sondern auch", "und auch"],
+                      why="*sowohl* se completa con *als auch*. *sondern auch* es el compañero de *nicht nur*."),
                 ],
             },
             {
@@ -97,9 +102,12 @@ WEEK = {
                 ],
                 "warn": "*sondern* no es *aber*. Para corregir algo negado va *sondern*: *nicht Medizin, sondern Jura*. *aber* es «pero» sin corrección: *klein, aber gut*. Es la misma diferencia que entre «sino» y «pero».",
                 "tip": "Con dos oraciones completas, *sondern* va en el casillero 0 y *auch* se mete adentro: *…, sondern er arbeitet auch*.",
+                "more": ["El lugar de *nicht* cambia todo: *Er arbeitet **nicht nur** montags* = no solo los lunes, también otros días; *Er arbeitet **nur** montags **nicht*** = trabaja todos los días menos el lunes."],
                 "q": [
-                    q("Completá: *Er studiert nicht Medizin, ___ Jura.*", "sondern", ["sondern", "aber", "oder"]),
-                    q("Completá: *Die Uni ist nicht nur gut, sondern ___ günstig.*", "auch", ["auch", "noch", "als"]),
+                    q("Completá: *Er studiert nicht Medizin, ___ Jura.*", "sondern", ["sondern", "aber", "oder"],
+                      why="Niega una carrera y pone la otra en su lugar: *nicht … sondern*. *aber* no reemplaza."),
+                    q("Completá: *Die Uni ist nicht nur gut, sondern ___ günstig.*", "auch", ["auch", "noch", "als"],
+                      why="*nicht nur* se completa con *sondern auch*: «sino también»."),
                 ],
             },
             {
@@ -113,7 +121,8 @@ WEEK = {
                 "warn": "Si *zwar* abre la oración, el verbo va justo después: *Zwar **ist** die Uni teuer, aber…*, no *Zwar die Uni ist teuer*.",
                 "tip": "Es una forma elegante de discutir: primero le das un poco de razón al otro y después vas con tu argumento.",
                 "q": [
-                    q("¿Qué oración es correcta?", "Zwar ist die Uni teuer, aber sie ist gut.", ["Zwar ist die Uni teuer, aber sie ist gut.", "Zwar die Uni ist teuer, aber sie ist gut.", "Zwar ist die Uni teuer, aber ist sie gut."]),
+                    q("¿Qué oración es correcta?", "Zwar ist die Uni teuer, aber sie ist gut.", ["Zwar ist die Uni teuer, aber sie ist gut.", "Zwar die Uni ist teuer, aber sie ist gut.", "Zwar ist die Uni teuer, aber ist sie gut."],
+                      why="*zwar* ocupa el primer lugar y trae el verbo detrás; *aber* no cuenta, y sigue el orden normal, *sie ist*."),
                 ],
             },
             {
@@ -130,8 +139,10 @@ WEEK = {
                 ],
                 "warn": "Cada parte lleva su comparativo, igual que en castellano, pero ojo con el orden de la segunda: *desto mehr **weiß ich***, no *desto mehr ich weiß*.",
                 "q": [
-                    q("Completá: *Je mehr ich lese, desto ___.*", "mehr weiß ich", ["mehr weiß ich", "mehr ich weiß", "weiß ich mehr"]),
-                    q("¿Qué orden es correcto?", "Je älter man wird, desto weniger schläft man.", ["Je älter man wird, desto weniger schläft man.", "Je älter man wird, desto weniger man schläft.", "Je älter wird man, desto weniger schläft man."]),
+                    q("Completá: *Je mehr ich lese, desto ___.*", "mehr weiß ich", ["mehr weiß ich", "mehr ich weiß", "weiß ich mehr"],
+                      why="Después de *desto* + comparativo va enseguida el verbo, y recién ahí el sujeto: *desto mehr weiß ich*."),
+                    q("¿Qué orden es correcto?", "Je älter man wird, desto weniger schläft man.", ["Je älter man wird, desto weniger schläft man.", "Je älter man wird, desto weniger man schläft.", "Je älter wird man, desto weniger schläft man."],
+                      why="Con *je*, el verbo va al final (*wird*); con *desto* + comparativo, enseguida (*schläft*)."),
                 ],
             },
             {
@@ -152,8 +163,10 @@ WEEK = {
                 "warn": "*teuer* pierde una *e*: *teurer*, no *teuerer*. Y los irregulares de siempre: *gut → besser*, *viel → mehr*, *gern → lieber*.",
                 "tip": "*Je eher, desto besser* es una frase hecha que te va a servir en todos lados, sin verbo ni nada.",
                 "q": [
-                    q("Completá: *Je ___ das Wetter ist, desto lieber gehe ich raus.* (gut)", "besser", ["besser", "guter", "am besten"]),
-                    q("¿Qué podés usar en lugar de *desto*?", "umso", ["umso", "als", "dann"]),
+                    q("Completá: *Je ___ das Wetter ist, desto lieber gehe ich raus.* (gut)", "besser", ["besser", "guter", "am besten"],
+                      why="*je* y *desto* piden comparativo, y el de *gut* es irregular: *besser*. *guter* es «bueno» con terminación."),
+                    q("¿Qué podés usar en lugar de *desto*?", "umso", ["umso", "als", "dann"],
+                      why="*umso* hace lo mismo que *desto*: *je mehr, umso besser*. *als* va detrás de un comparativo, no delante."),
                 ],
             },
             {
@@ -173,8 +186,10 @@ WEEK = {
                 "warn": "*das Gymnasium* es una escuela, **no** un gimnasio: el gimnasio es *das Fitnessstudio*, y el de la escuela, *die Turnhalle*.",
                 "tip": "Las universidades públicas alemanas casi nunca cobran *Studiengebühren*, pero sí una contribución por semestre (*der Semesterbeitrag*).",
                 "q": [
-                    q("¿Qué es *das Gymnasium*?", "una escuela secundaria", ["una escuela secundaria", "un gimnasio", "una universidad"]),
-                    q("Completá: *Nach dem Abitur kann man entweder studieren ___ eine Ausbildung machen.*", "oder", ["oder", "noch", "aber"]),
+                    q("¿Qué es *das Gymnasium*?", "una escuela secundaria", ["una escuela secundaria", "un gimnasio", "una universidad"],
+                      why="Falso amigo: es el secundario que prepara para la universidad. El gimnasio con pesas es *das Fitnessstudio*."),
+                    q("Completá: *Nach dem Abitur kann man entweder studieren ___ eine Ausbildung machen.*", "oder", ["oder", "noch", "aber"],
+                      why="*entweder* anuncia dos opciones, y la segunda viene con *oder*. *noch* es la pareja de *weder*."),
                 ],
             },
         ],
@@ -209,7 +224,7 @@ WEEK = {
         cz(0, "Escribí el conector que falta.", "Ich mache entweder ein Fernstudium ___ eine Ausbildung.", "oder", note="*entweder … oder*."),
         cz(0, "Escribí el conector que falta.", "Das Kind kann ___ lesen noch schreiben.", "weder", note="«ni leer ni escribir»: *weder … noch*."),
         cz(0, "Escribí el participio de *bestehen*.", "Er hat die Prüfung weder beim ersten noch beim zweiten Mal ___.", "bestanden", note="Irregular: *bestehen* → *bestanden*."),
-        tr(0, "O estudio medicina o hago una formación profesional.", "Entweder studiere ich Medizin, oder ich mache eine Ausbildung.", ["Entweder studiere ich Medizin, oder ich mache eine Ausbildung.", "Entweder studiere ich Medizin oder ich mache eine Ausbildung.", "Entweder ich studiere Medizin, oder ich mache eine Ausbildung.", "Entweder ich studiere Medizin oder ich mache eine Ausbildung.", "Ich studiere entweder Medizin, oder ich mache eine Ausbildung."], "*entweder* + verbo (o sujeto); *oder* sin cambiar el orden."),
+        tr(0, "O estudio medicina o hago una formación profesional.", "Entweder studiere ich Medizin, oder ich mache eine Ausbildung.", ["Entweder studiere ich Medizin, oder ich mache eine Ausbildung.", "Entweder studiere ich Medizin oder ich mache eine Ausbildung.", "Entweder ich studiere Medizin, oder ich mache eine Ausbildung.", "Entweder ich studiere Medizin oder ich mache eine Ausbildung.", "Ich studiere entweder Medizin, oder ich mache eine Ausbildung.", "Ich studiere entweder Medizin oder mache eine Ausbildung.", "Entweder studiere ich Medizin oder mache eine Ausbildung.", "Entweder ich studiere Medizin oder mache eine Ausbildung."], "*entweder* + verbo (o sujeto); *oder* sin cambiar el orden."),
         tr(0, "No tengo ni tiempo ni plata.", "Ich habe weder Zeit noch Geld.", note="Sin *nicht*: *weder … noch* ya niega."),
         ty(0, "Uní las dos oraciones con *weder … noch*.", "Er hat kein Abitur. Er hat keine Ausbildung.", "Er hat weder Abitur noch eine Ausbildung.", ["Er hat weder Abitur noch eine Ausbildung.", "Er hat weder Abitur noch Ausbildung.", "Er hat weder das Abitur noch eine Ausbildung.", "Er hat weder ein Abitur noch eine Ausbildung."], "*kein* desaparece: *weder … noch* ya niega."),
         li(0, "durchgefallen", ["durchgefallen", "durchgefahren", "gefallen"], "*durchgefallen* = desaprobado, de *durchfallen*."),
@@ -225,13 +240,13 @@ WEEK = {
         cz(1, "Escribí lo que falta.", "Die Note ist ___ nicht perfekt, aber ich habe bestanden.", "zwar", note="*zwar … aber*: concedo, pero…"),
         cz(1, "Escribí lo que falta.", "Sie hat nicht nur das Abitur gemacht, ___ auch eine Ausbildung.", "sondern", note="Después de *nicht nur*, siempre *sondern*."),
         cz(1, "Escribí lo que falta.", "In Deutschland gibt es sowohl staatliche ___ auch private Hochschulen.", "als", note="*sowohl staatliche als auch private*: tanto públicas como privadas."),
-        tr(1, "Él habla tanto inglés como francés.", "Er spricht sowohl Englisch als auch Französisch.", note="«tanto … como» = *sowohl … als auch*."),
+        tr(1, "Él habla tanto inglés como francés.", "Er spricht sowohl Englisch als auch Französisch.", ["Er spricht sowohl Englisch als auch Französisch.", "Er spricht sowohl Englisch wie auch Französisch."], note="«tanto … como» = *sowohl … als auch*."),
         tr(1, "La carrera no solo es interesante, sino también útil (*nützlich*).","Das Studium ist nicht nur interessant, sondern auch nützlich.", ["Das Studium ist nicht nur interessant, sondern auch nützlich.", "Der Studiengang ist nicht nur interessant, sondern auch nützlich.", "Das Studium ist nicht nur interessant, sondern auch praktisch.", "Der Studiengang ist nicht nur interessant, sondern auch praktisch."], "*nicht nur … sondern auch*; «útil» = *nützlich*."),
         ty(1, "Uní las dos oraciones con *zwar … aber*.", "Das Stipendium ist klein. Es reicht.", "Das Stipendium ist zwar klein, aber es reicht.", ["Das Stipendium ist zwar klein, aber es reicht.", "Zwar ist das Stipendium klein, aber es reicht."], "*zwar* en la primera oración, *aber* abre la segunda."),
         li(1, "Zeugnis", ["Zeugnis", "Zeichnung", "Zeugen"], "*das Zeugnis* = el boletín, el certificado."),
         # parte 1 — repaso: aber o sondern
         ch(1, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich will nicht Medizin studieren, aber Jura.", ["Ich will nicht Medizin studieren, aber Jura.", "Ich will nicht Medizin studieren, sondern Jura.", "Ich will Medizin studieren, aber es ist sehr schwer."], "«no Medicina, sino Derecho»: corregís lo negado → *sondern*. *aber* es «pero» (agrega un contraste)."),
-        cz(1, "Escribí *aber* o *sondern*.", "Das Studium ist nicht kostenlos, ___ es ist günstig.", "aber", note="No reemplaza lo negado («no es gratis, pero es barato»): *aber*. Con «sino» sería *sondern* sin repetir el verbo: *nicht kostenlos, sondern günstig*."),
+        cz(1, "Escribí *aber* o *sondern*.", "Das Studium ist nicht kostenlos, ___ die Qualität ist sehr gut.", "aber", note="No corrige lo negado, agrega otra cosa: «no es gratis, pero la calidad es muy buena» → *aber*. *sondern* reemplaza: *nicht kostenlos, sondern günstig*."),
         tr(1, "No estudio en Berlín, sino en Leipzig.", "Ich studiere nicht in Berlin, sondern in Leipzig.", note="«sino» después de *nicht* = *sondern*."),
         # parte 2 — je … desto y el sistema educativo
         ch(2, "Elegí la palabra.", "Je mehr du lernst, ___ besser wird deine Note.", "desto", ["desto", "als", "dann"], "*je … desto*."),
@@ -246,7 +261,7 @@ WEEK = {
         cz(2, "Escribí lo que falta.", "Je teurer das Studium ist, ___ weniger Leute können es bezahlen.", "desto", ["desto", "umso"], "*desto* o *umso*."),
         tr(2, "Cuanto más estudio, más sé.", "Je mehr ich lerne, desto mehr weiß ich.", ["Je mehr ich lerne, desto mehr weiß ich.", "Je mehr ich lerne, umso mehr weiß ich.", "Je mehr ich studiere, desto mehr weiß ich.", "Je mehr ich studiere, umso mehr weiß ich."], "*desto mehr weiß ich*: verbo antes del sujeto."),
         tr(2, "Cuanto antes, mejor.", "Je früher, desto besser.", ["Je früher, desto besser.", "Je eher, desto besser.", "Je früher, umso besser.", "Je eher, umso besser."], "Frase hecha, sin verbo."),
-        tr(2, "Ella no solo aprobó, sino que también sacó una buena nota.", "Sie hat nicht nur bestanden, sondern auch eine gute Note bekommen.", ["Sie hat nicht nur bestanden, sondern auch eine gute Note bekommen.", "Sie hat nicht nur bestanden, sondern sie hat auch eine gute Note bekommen.", "Sie hat nicht nur bestanden, sondern auch eine gute Note gekriegt."], "Un solo *hat* para los dos participios, o repetido después de *sondern*."),
+        tr(2, "Ella no solo aprobó, sino que también sacó una buena nota.", "Sie hat nicht nur bestanden, sondern auch eine gute Note bekommen.", ["Sie hat nicht nur bestanden, sondern auch eine gute Note bekommen.", "Sie hat nicht nur bestanden, sondern sie hat auch eine gute Note bekommen.", "Sie hat nicht nur bestanden, sondern auch eine gute Note gekriegt.", "Sie hat die Prüfung nicht nur bestanden, sondern auch eine gute Note bekommen.", "Sie hat nicht nur bestanden, sondern hat auch eine gute Note bekommen."], "Un solo *hat* para los dos participios, o repetido después de *sondern*."),
         ty(2, "Uní con *je … desto*.", "Du schläfst mehr. Du bist fitter.", "Je mehr du schläfst, desto fitter bist du.", ["Je mehr du schläfst, desto fitter bist du.", "Je mehr du schläfst, umso fitter bist du."], "*je*: verbo al final; *desto fitter bist du*."),
         ty(2, "Escribí en alemán, con artículo.", "«la beca»", "das Stipendium", note="*das Stipendium*, plural *die Stipendien*. " + MAY),
         # parte 0 — repaso: acusativo o dativo después de la preposición (semana 20)
@@ -262,7 +277,7 @@ WEEK = {
         ty(0, "Escribí dos oraciones sobre tus planes: una con *entweder … oder* y otra con *nicht nur … sondern auch*.", "(estudiar en Alemania o trabajar · aprender no solo alemán sino también inglés)", "Entweder studiere ich in Deutschland oder ich arbeite. Ich lerne nicht nur Deutsch, sondern auch Englisch.", _mix(["Entweder studiere ich in Deutschland oder ich arbeite.", "Entweder ich studiere in Deutschland oder ich arbeite.", "Entweder studiere ich in Deutschland oder ich gehe arbeiten.", "Entweder ich studiere in Deutschland oder ich gehe arbeiten."], ["Ich lerne nicht nur Deutsch, sondern auch Englisch.", "Ich lerne nicht nur Deutsch, sondern auch noch Englisch."]), "*entweder* puede llevar el verbo enseguida o dejar el orden normal; *oder* no cuenta. *nicht nur … sondern auch*: «sino» es *sondern*, no *aber*."),
         cz(2, "Escribí el auxiliar del Perfekt.", "Er ___ in der Prüfung durchgefallen.", "ist", note="Repaso de la semana 12: *durchfallen* (desaprobar) es un cambio de estado → *sein*: *er ist durchgefallen*."),
         cz(2, "Escribí el relativo.", "Das ist der Studiengang, ___ ich gewählt habe.", "den", note="Repaso de la semana 24: en la relativa *der Studiengang* es lo que elegí, el objeto → acusativo masculino: *den*."),
-        tr(2, "No pudo venir por la lluvia. (él)", "Wegen des Regens konnte er nicht kommen.", ["Wegen des Regens konnte er nicht kommen.", "Er konnte wegen des Regens nicht kommen."], "Repaso de la semana 26: «por» + causa = *wegen* + genitivo: *des Regens*, con -s. Y el modal en pasado: *konnte*."),
+        tr(2, "No pudo venir por la lluvia. (él)", "Wegen des Regens konnte er nicht kommen.", ["Wegen des Regens konnte er nicht kommen.", "Er konnte wegen des Regens nicht kommen.", "Er hat wegen des Regens nicht kommen können."], "Repaso de la semana 26: «por» + causa = *wegen* + genitivo: *des Regens*, con -s. Y el modal en pasado: *konnte*."),
         cz(2, "Escribí la preposición.", "Ich warte noch ___ eine Antwort der Universität.", "auf", note="Repaso de la semana 22: *warten auf* + acusativo. En castellano «espero una respuesta» va sin preposición; en alemán no se puede sacar."),
     ],
 }

@@ -323,7 +323,7 @@
       labels: ["eu", "tu", "ele", "nós", "vós", "eles"],
       third: [["ele", "ela", "você"], ["eles", "elas", "vocês"]],
       weighted: [0, 0, 0, 2, 2, 2, 2, 3, 3, 3, 5, 5, 5, 1],
-      skip: [4],
+      skip: [4], rara: "tu",
       // a verb without «eu» (custar, doer): «isso custa», «elas doem»
       impersonal: { 2: "isso", 5: "elas" },
       // the imperative: «(você) ___!»
@@ -477,7 +477,7 @@
       artOptions: function () { return ["o", "a", "os", "as"]; },
       artWhy: function (word, g, n) {
         var why = g === "m" ? "Masculino: o, os." : "Femenino: a, as.";
-        if (/agem$/.test(n[0])) why = "Las palabras en -agem son femeninas: a viagem, a mensagem.";
+        if (/agem$/.test(n[0])) why = "Casi todas las palabras en -agem son femeninas: a viagem, a mensagem.";
         else if (/ção$|são$|dade$|tude$/.test(n[0])) why = "Las terminadas en -ção, -são, -dade y -tude son femeninas.";
         else if (/ma$/.test(n[0]) && g === "m") why = "Muchas en -ma son masculinas, como en español: o problema, o sistema.";
         return why;

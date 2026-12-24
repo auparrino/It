@@ -161,6 +161,10 @@ def check_lesson(week, lesson):
         for q in (b.get("q") or []) + (b.get("qq") or []):
             if q.get("answer") not in (q.get("options") or []) or len(set(q.get("options") or [])) != 3:
                 bad.append("semana %s bloque %d: chequeo «q» mal armado: %s" % (week, i, q.get("prompt")))
+            # «why»: por qué es ésa la respuesta, en una oración (la muestra
+            # lesRule de docs/js/app.js al fallar)
+            if len(q.get("why") or "") > 140:
+                bad.append("semana %s bloque %d: «why» de más de 140 letras: %s" % (week, i, q.get("prompt")))
         extra = set(b) - known
         if extra:
             bad.append("semana %s bloque %d: claves desconocidas %s" % (week, i, sorted(extra)))
@@ -411,6 +415,40 @@ def main():
         print("ATENCIÓN, %d problemas:" % len(problems))
         for p in problems:
             print("  -", p)
+
+    # Las otras maneras de decir lo mismo («O que é que…», el adverbio
+    # adelante, el sujeto dicho o callado): por clase, no ítem por ítem
+    # (tools/pt/variantes.js).  Al final, con todo lo demás ya decidido.
+    try:
+        import subprocess
+        import equivalencias
+        trad = [it for it in authored if it.get("type") == "translate"]
+        usadas = set()
+        for it in trad:
+            k = re.sub(r"\s*\([^)]*\)\s*", " ", it["stem"]).strip()
+            # lo coloquial no entra donde se pide lo formal
+            if it["stem"] in equivalencias.EQUIV:
+                k = it["stem"]
+                usadas.add(k)
+                it["accept"] += [a for a in equivalencias.EQUIV[k] if a not in it["accept"]]
+            elif k in equivalencias.EQUIV and "é que" not in it["stem"] and not re.search(r"formal|escrit", it["stem"] + (it.get("prompt_es") or it["prompt"]), re.I):
+                usadas.add(k)
+                it["accept"] += [a for a in equivalencias.EQUIV[k] if a not in it["accept"]]
+        for k in equivalencias.EQUIV:
+            if k not in usadas:
+                print("aviso: equivalencias.py: ningún ejercicio pide «%s»" % k)
+        res = subprocess.run(["node", os.path.join(ROOT, "tools", "pt", "variantes.js")], text=True, check=True, capture_output=True,
+                             input=json.dumps([{"id": it["id"], "accept": it["accept"], "stem": it["stem"],
+                                                "prompt": it.get("prompt_es") or it["prompt"]} for it in trad], ensure_ascii=False)).stdout
+        extra = json.loads(res)
+        for it in trad:
+            it["accept"] += extra.get(it["id"], [])
+        print("variantes: %d traducciones aceptan %d maneras más" % (len(extra), sum(len(v) for v in extra.values())))
+    except (OSError, subprocess.CalledProcessError) as e:
+        print("aviso: sin variantes (%s)" % e)
+
+    import alternativas
+    alternativas.sumar(course, "pt")
 
     out = os.path.join(DATA, "course.json")
     with open(out, "w", encoding="utf-8") as fh:

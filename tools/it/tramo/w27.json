@@ -39,15 +39,15 @@
     "questions": [
       ["Qual è lo scopo principale del reportage?", ["Criticare i giovani che lasciano il Sud", "Descrivere un rito sociale e come cambia", "Promuovere il turismo estivo nel Salento", "Raccontare la storia della parrocchia"], "Descrivere un rito sociale e come cambia"],
       ["Secondo Rosaria, che cosa è rimasto uguale rispetto al passato?", ["L'obbligo per le ragazze di uscire in gruppo", "Il controllo delle madri sulle figlie", "La voglia di sapere cosa succede agli altri", "L'abitudine di vestirsi in modo elegante"], "La voglia di sapere cosa succede agli altri"],
-      ["Che cosa trova paradossale l'autore riguardo ai giovani partiti?", ["Non partecipano più allo struscio d'estate", "Vorrebbero portare lo struscio in città", "Difendono un rito che prima trovavano noioso", "Preferiscono il lungomare alla piazza"], "Difendono un rito che prima trovavano noioso"],
+      ["Che cosa rimprovera don Franco allo struscio di oggi?", ["Che comincia troppo tardi, dopo la messa", "Che i giovani non salutano più nessuno", "Che molti ci vanno soprattutto per fotografarsi", "Che i bar tengono la musica troppo alta"], "Che molti ci vanno soprattutto per fotografarsi"],
       ["Che cosa intende l'autore con «una storia su Instagram non sostituisce l'incontro, ma lo prolunga»?", ["I social stanno distruggendo la tradizione del paese", "I social continuano l'incontro, non lo cancellano", "Le foto servono a chi non c'era", "I giovani preferiscono vedersi online"], "I social continuano l'incontro, non lo cancellano"],
       ["Secondo la conclusione, qual è il valore dello struscio?", ["Attira turisti nella stagione estiva", "Aiuta i commercianti a vendere di sera", "Conserva le regole morali e religiose di una volta", "Dà stabilità e comunità in tempi incerti"], "Dà stabilità e comunità in tempi incerti"]
     ],
     "vf": [
       ["Lo struscio si svolge sempre sullo stesso tratto di strada.", "vero"],
-      ["Rosaria ha cominciato a fare lo struscio da adulta.", "falso"],
+      ["Rosaria ha cominciato a fare lo struscio da adulta.", "falso", "lo fa regolarmente da quando era ragazzina"],
       ["Luca pensa di tornare a vivere a Casalbianco.", "non si dice"],
-      ["Don Franco approva il modo in cui si passeggia oggi.", "falso"],
+      ["Don Franco approva il modo in cui si passeggia oggi.", "falso", "osserva con una certa amarezza che lo struscio è diventato anche una vetrina"],
       ["Il bar principale della piazza resta aperto fino a mezzanotte.", "non si dice"]
     ],
     "hunt": {

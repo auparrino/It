@@ -1913,7 +1913,7 @@
 μυστικός = secreto
 η μύτη = la nariz; la punta
 το μωρό = el bebé
-να = que; para que; (na + verbo: infinitivo)
+να = que; para que (να + verbo con su persona)
 το νάζι = la coquetería, el mimo
 ναι = sí
 ο νάνος = el enano

@@ -4,9 +4,9 @@
 LESSONS = {
 
 40: {
-"intro": "Vas a usar el causativo: *fare* + infinitivo para «hacer que "
-         "alguien haga» o «mandar a hacer», donde el castellano arma una "
-         "subordinada entera.",
+"intro": "Vas a usar *fare* + infinitivo. Es nuestro «hacer reír», pero en "
+         "italiano se usa mucho más, y también para «mandar a hacer»: "
+         "*faccio riparare la macchina*.",
 "parts": [
  {"h": "fare + infinito: quién hace qué", "blocks": [0, 1, 2, 3, 6],
   "ids": ["mj-40-%02d" % n for n in (1, 2, 3, 4, 5, 6)],
@@ -31,13 +31,13 @@ LESSONS = {
        "corté el pelo» o «me operé».",
   "ex": [["*Si è fatto tagliare* i capelli.", "Se cortó el pelo (en la peluquería)."],
          ["*Mi sono fatto fare* un vestito.", "Me mandé a hacer un traje."],
-         ["*Si è fatta operare* al ginocchio.", "Se operó la rodilla."]],
+         ["Anna si è *fatta* operare al ginocchio.", "Ana se operó la rodilla."]],
   "warn": "*Mi sono tagliato i capelli* puede ser con tu tijera o, en el "
           "habla, en la peluquería. Para dejarlo claro: *mi sono fatto "
           "tagliare i capelli*."},
 
  {"h": "Quién hace qué",
-  "q": [{"prompt": "Reemplazá «il libro» y «a Marco».", "stem": "Faccio leggere il libro a Marco → ___ faccio leggere.", "answer": "Glielo", "options": ["Glielo", "Lo gli", "Gli"]}, {"prompt": "Reemplazá «Marco».", "stem": "Faccio lavorare Marco → ___ faccio lavorare.", "answer": "Lo", "options": ["Lo", "Gli", "Le"]}],
+  "q": [{"prompt": "Reemplazá «il libro» y «a Marco».", "stem": "Faccio leggere il libro a Marco → ___ faccio leggere.", "answer": "Glielo", "options": ["Glielo", "Lo gli", "Gli"], "why": "El infinitivo ya tiene objeto, *il libro*: Marco pasa a *gli*, y *gli* + *lo* = *glielo*."}, {"prompt": "Reemplazá «Marco».", "stem": "Faccio lavorare Marco → ___ faccio lavorare.", "answer": "Lo", "options": ["Lo", "Gli", "Le"], "why": "*Lavorare* no tiene objeto: entonces Marco es directo, *lo*."}],
   "r": "Si el infinitivo no tiene objeto, quien ejecuta es **directo** "
        "(*lo*). Si ya tiene uno, quien ejecuta pasa a **indirecto** (*gli*).",
   "ex": [["Faccio lavorare Marco. → *Lo* faccio lavorare.", "Hago trabajar a Marco. → Lo hago trabajar."],
@@ -83,8 +83,7 @@ LESSONS = {
   "table": {"head": ["Expresión", "Sentido", "Ejemplo"],
             "rows": [["far vedere", "mostrar", "Fammi vedere la foto."],
                      ["far sapere", "avisar", "Ti faccio sapere domani."],
-                     ["far notare", "señalar, hacer notar", "Gli ho fatto notare l'errore."],
-                     ["far presente", "advertir, poner en conocimiento", "Le ho fatto presente il problema."],
+                     ["far notare / far presente", "hacer notar (*presente*: formal)", "Le ho fatto presente il problema."],
                      ["farsi capire", "hacerse entender", "Non riesco a farmi capire."],
                      ["farsi vivo", "dar señales de vida", "Non si fa più vivo."],
                      ["far finta di", "hacer de cuenta que", "Fa finta di dormire."],
@@ -190,8 +189,8 @@ LESSONS = {
   "warn": "El castellano pone gerundio («se pasó el día leyendo»); el "
           "italiano prefiere *a* + infinitivo: *ha passato la giornata a leggere* "
           "(con *passare* también vale *leggendo*).",
-  "qq": [{"prompt": "Traducí: «Se pasa el día mirando la tele.»", "answer": "Passa la giornata a guardare la tv.", "options": ["Passa la giornata a guardare la tv.", "Passa la giornata guardare la tv.", "Passa la giornata di guardare la tv."]},
-         {"prompt": "¿Qué significa «Eccola che arriva»?", "answer": "Ahí viene.", "options": ["Ahí viene.", "Ya llegó.", "Va a llegar."]}]},
+  "qq": [{"prompt": "Traducí: «Se pasa el día mirando la tele.»", "answer": "Passa la giornata a guardare la tv.", "options": ["Passa la giornata a guardare la tv.", "Passa la giornata guardare la tv.", "Passa la giornata di guardare la tv."], "why": "*Passare la giornata* pide *a* + infinitivo: *a guardare*."},
+         {"prompt": "¿Qué significa «Eccola che arriva»?", "answer": "Ahí viene.", "options": ["Ahí viene.", "Ya llegó.", "Va a llegar."], "why": "*Ecco* muestra lo que tenés delante: está llegando ahora mismo."}]},
 ]},
 
 42: {
@@ -225,7 +224,8 @@ LESSONS = {
                      ["ir o venir para", "andare a, venire a, restare a (quedarse a)", "Vengo a trovarti."],
                      ["hacer mejor", "fare meglio a (mejor + verbo)", "Faresti meglio a partire."]]},
   "warn": "«Me convenció **de**» y «me obligó **a**»: en italiano los dos "
-          "con *a*: *mi ha convinto a restare*."},
+          "con *a*: *mi ha convinto a restare*.",
+  "tip": "*riuscire* va con *essere*, como *uscire*: *sono riuscito a finire*, logré terminar."},
 
  {"h": "Verbos con di + infinitivo",
   "r": "Terminar, dejar, tratar, decidir, pensar, recordar, prometer y "
@@ -245,7 +245,7 @@ LESSONS = {
                      ["compromiso", "promettere di (prometer), accettare di (aceptar), rifiutare di (negarse a)", "Ha accettato di venire."],
                      ["pedir o decir a otro", "chiedere di (pedir), dire di (decir que), ordinare di, pregare di (rogar), proibire di (prohibir)", "Gli ho detto di venire."],
                      ["sentimientos", "vergognarsi di (darle vergüenza), stufarsi di (hartarse), sforzarsi di (esforzarse)", "Mi sono stufato di aspettare."],
-                     ["expresiones", "avere bisogno di, avere voglia di, avere paura di, essere contento di", "Ho paura di sbagliare."]]},
+                     ["expresiones con avere", "avere bisogno di, avere voglia di, avere paura di (y essere contento di)", "Ho voglia di uscire."]]},
   "warn": "Donde el castellano no pone nada, suele ir *di*: *ho deciso di "
           "partire*, *spero di vederti*. Pero no con los modales (*voglio partire*) ni con "
           "*riuscire* y *provare*: piden *a*.",
@@ -315,12 +315,12 @@ LESSONS = {
          ["*Provvederemo a* rispondere entro una settimana.", "Nos ocuparemos de responder en una semana."],
          ["*Sono tenuto a* informarLa che il termine è scaduto.", "Estoy obligado a informarle que el plazo venció."]],
   "table": {"head": ["Verbo", "Régimen", "Ejemplo"],
-            "rows": [["pregare qn di + inf.", "directo", "La prego di attendere."],
-                     ["chiedere a qn di + inf.", "indirecto", "Le chiedo di attendere."],
-                     ["comunicare a qn che", "indirecto", "Le comunico che la pratica è chiusa."],
-                     ["essere tenuto a + inf.", "a", "Siamo tenuti a rispettare il termine."],
-                     ["riservarsi di + inf.", "di", "Mi riservo di ricorrere."],
-                     ["restare in attesa di + nombre", "di", "Resto in attesa di una risposta."]]},
+            "rows": [["pregare + persona", "directo", "La prego di attendere."],
+                     ["chiedere + persona", "indirecto", "Le chiedo di attendere."],
+                     ["comunicare + persona", "indirecto", "Le comunico che la pratica è chiusa."],
+                     ["essere tenuto + inf.", "a", "Siamo tenuti a rispettare il termine."],
+                     ["riservarsi + inf.", "di", "Mi riservo di ricorrere."],
+                     ["restare in attesa + nombre", "di", "Resto in attesa di una risposta."]]},
   "warn": "*La prego* lleva pronombre directo; *Le chiedo*, indirecto. No las mezcles: «la chiedo di» es un error, y «le prego di» no es la norma culta."},
 
  {"h": "Con la presente, in allegato, in attesa di",
@@ -369,13 +369,13 @@ LESSONS = {
          ["Credo di *aver capito*.", "Creo haber entendido."],
          ["Mi dispiace di *essere arrivato* tardi.", "Lamento haber llegado tarde."]],
   "warn": "*Dopo* + infinitivo pide el compuesto: *dopo aver...*, *dopo "
-          "essere...*. *Prima di* va con el simple (*prima di uscire*), salvo "
+          "essere...*. *Prima di* va con el simple (*prima di fare colazione*), salvo "
           "para subrayar lo terminado: *prima di aver finito*.",
   "tip": "Los pronombres se pegan al auxiliar: *dopo avergli parlato* "
          "(después de hablarle), *grazie di averci aiutato*, *sono contento "
          "di essermi divertito*."},
 
- {"q": [{"prompt": "En un cartel del museo, a todos: «No tocar.»", "answer": "Non toccare", "options": ["Non toccare", "Non tocca", "Non toccate"]}, {"prompt": "En el prospecto de un remedio: «Tomar después de comer.»", "stem": "___ dopo i pasti.", "answer": "Assumere", "options": ["Assumere", "Assuma", "Assumi"]}, {"prompt": "En una puerta de vidrio dice «Tirare». ¿Qué hacés?", "answer": "tirar de la puerta hacia vos", "options": ["tirar de la puerta hacia vos", "empujar la puerta", "tirar algo a la basura"]}],
+ {"q": [{"prompt": "En un cartel del museo, a todos: «No tocar.»", "answer": "Non toccare", "options": ["Non toccare", "Non tocca", "Non toccate"], "why": "En un cartel la orden va en infinitivo, a nadie en particular: *non toccare*."}, {"prompt": "En el prospecto de un remedio: «Tomar después de comer.»", "stem": "___ dopo i pasti.", "answer": "Assumere", "options": ["Assumere", "Assuma", "Assumi"], "why": "El prospecto no le habla a nadie en particular: infinitivo, *assumere*. *Assuma* sería a un *Lei*, cara a cara."}, {"prompt": "En una puerta de vidrio dice «Tirare». ¿Qué hacés?", "answer": "tirar de la puerta hacia vos", "options": ["tirar de la puerta hacia vos", "empujar la puerta", "tirar algo a la basura"], "why": "*Tirare* es traer hacia vos; empujar es *spingere*, y tirar a la basura, *buttare*."}],
   "h": "El infinitivo como orden impersonal",
   "r": "Instrucciones, recetas, carteles y prospectos dan la orden **en "
        "infinitivo**, a nadie en particular.",
@@ -442,7 +442,7 @@ LESSONS = {
        "puede llevar uno propio: *essendo Marco malato, restiamo a casa*.",
   "ex": [["*Uscendo* di casa, ho incontrato Marco.", "Al salir de casa, me encontré con Marco."],
          ["*Tornando* a casa, ho visto Luca.", "Volviendo a casa, vi a Luca."],
-         ["*Mentre uscivo* di casa, ha cominciato a piovere.", "Cuando salía de casa, empezó a llover."]],
+         ["*Mentre uscivo* di casa, ha cominciato a piovere.", "Mientras salía de casa, empezó a llover."]],
   "warn": "«Uscendo di casa, ha cominciato a piovere» está mal: la lluvia no "
           "salió de casa. Con sujetos distintos, usá *mentre* + verbo "
           "conjugado."},
@@ -462,7 +462,7 @@ LESSONS = {
   "ex": [["*Stavo dormendo* quando hai chiamato.", "Estaba durmiendo cuando llamaste."],
          ["*Stavamo uscendo* quando è arrivato Luca.", "Estábamos saliendo cuando llegó Luca."]],
   "warn": "Mucho menos que «estar + -ndo». No va en compuestos («estuve trabajando» → *ho lavorato*) ni con verbos de estado (*ho una macchina nuova*).",
-  "qq": [{"prompt": "Completá (dormire)", "stem": "Quando mi hai chiamato, ___.", "answer": "stavo dormendo", "options": ["stavo dormendo", "sto dormendo", "stavo dormito"]}]},
+  "qq": [{"prompt": "Completá (dormire)", "stem": "Quando mi hai chiamato, ___.", "answer": "stavo dormendo", "options": ["stavo dormendo", "sto dormendo", "stavo dormito"], "why": "Estaba en eso cuando llamaste: *stavo* + gerundio. *Sto* sería ahora."}]},
 
  {"h": "El participio pasado absoluto",
   "r": "Un participio solo, al principio, = «después de» o «como». "
@@ -596,9 +596,9 @@ LESSONS = {
          ["Non *fa che* lamentarsi.", "No hace más que quejarse."],
          ["*Hai un bel dire*, non ti crede nessuno.", "Por más que digas, nadie te cree."]],
   "table": {"head": ["Expresión", "Sentido", "Ejemplo"],
-            "rows": [["stare per + infinito", "estar a punto de", "Sto per uscire."],
+            "rows": [["stare per + infinito", "estar por, estar a punto de", "Sto per uscire."],
                      ["finire per + infinito", "terminar por", "Ha finito per accettare."],
-                     ["essere sul punto di", "estar por", "Era sul punto di piangere."],
+                     ["essere sul punto di", "estar a punto de", "Era sul punto di piangere."],
                      ["mettersi a", "ponerse a", "Si è messo a ridere."],
                      ["continuare a", "seguir + gerundio", "Continua a piovere."],
                      ["non fare che + infinito", "no hacer más que", "Non fa che lamentarsi."],
@@ -638,12 +638,12 @@ LESSONS = {
          ["È un libr*one* di mille pagine.", "Es un librazo de mil páginas."],
          ["Che temp*accio*!", "¡Qué tiempo horrible!"]],
   "table": {"head": ["Sufijo", "Valor", "Ejemplos"],
-            "rows": [["-ino / -ina", "pequeño, afectuoso", "gattino (gatito), sorellina (hermanita)"],
-                     ["-etto / -etta", "pequeño, simpático", "casetta (casita), poveretto (pobrecito)"],
-                     ["-ello / -ella", "pequeño, a veces despectivo", "alberello (arbolito), cattivello (pícaro)"],
+            "rows": [["-ino / -ina", "chico, con cariño", "gattino (gatito), sorellina (hermanita)"],
+                     ["-etto / -etta", "chico, con cariño", "casetta (casita), poveretto (pobrecito)"],
+                     ["-ello / -ella", "chico, con cariño o con sorna", "alberello (arbolito), cattivello (pícaro)"],
                      ["-one / -ona", "grande, aumentativo", "librone (librazo), pigrone (vagoneta)"],
                      ["-accio / -accia", "feo, malo, despectivo", "tempaccio (tiempo horrible), parolaccia (mala palabra)"],
-                     ["-uccio / -uccia", "cariñoso, un poco menor", "caruccio (lindito), Mariuccia (Mariíta)"],
+                     ["-uccio / -uccia", "chico, con cariño; o poca cosa", "caruccio (lindito), Mariuccia (Mariíta)"],
                      ["-astro / -astra", "despectivo; con colores, «-uzco»", "poetastro (poeta malo), giallastro (amarillento)"],
                      ["-otto / -ottello", "algo grande o regordete, con cariño", "grassottello (gordito), ragazzotto (muchachote)"]]},
   "warn": "*-one* suele volver masculino un sustantivo femenino: *la porta → "
@@ -849,8 +849,8 @@ LESSONS = {
                      ["gli anni Sessanta", "los años sesenta", "Negli anni Sessanta."]]},
   "warn": "*il Novecento* no es el siglo IX sino el XX: cuenta los cientos "
           "(1900). Para el ordinal, *il ventesimo secolo*.",
-  "qq": [{"prompt": "¿Qué es «il Settecento»?", "answer": "el siglo XVIII", "options": ["el siglo XVIII", "el siglo VII", "el siglo XVII"]},
-         {"prompt": "Completá", "stem": "È nato ___ 1985.", "answer": "nel", "options": ["nel", "in", "il"]}]},
+  "qq": [{"prompt": "¿Qué es «il Settecento»?", "answer": "el siglo XVIII", "options": ["el siglo XVIII", "el siglo VII", "el siglo XVII"], "why": "*Settecento* son los años 1700, el siglo XVIII. El siglo VII es *il settimo secolo*."},
+         {"prompt": "Completá", "stem": "È nato ___ 1985.", "answer": "nel", "options": ["nel", "in", "il"], "why": "El año lleva artículo: *in* + *il 1985* = *nel 1985*."}]},
 
  {"h": "Partitivo y cuantificadores",
   "r": "*del, della, dei, delle* + sustantivo = un poco o unos. Se suman *un po' di*, *qualche* y *alcuni*.",
@@ -949,7 +949,7 @@ LESSONS = {
           "texto entero invertido suena artificial."},
 
  {"h": "Congiuntivo sin verbo principal",
-  "q": [{"prompt": "¿Qué quiere decir? «Che sia già partito?»", "answer": "¿Se habrá ido ya?", "options": ["¿Se habrá ido ya?", "¡Que se vaya ya!", "Ya se fue."]}, {"prompt": "¿Qué quiere decir? «Che entri pure!»", "answer": "Que pase nomás.", "options": ["Que pase nomás.", "¿Habrá entrado?", "Entró igual."]}],
+  "q": [{"prompt": "¿Qué quiere decir? «Che sia già partito?»", "answer": "¿Se habrá ido ya?", "options": ["¿Se habrá ido ya?", "¡Que se vaya ya!", "Ya se fue."], "why": "*Che* + congiuntivo passato, en pregunta, es una sospecha: ¿se habrá ido?"}, {"prompt": "¿Qué quiere decir? «Che entri pure!»", "answer": "Que pase nomás.", "options": ["Que pase nomás.", "¿Habrá entrado?", "Entró igual."], "why": "*Che* + congiuntivo presente, en exclamación, es un deseo o un permiso: que pase."}],
   "r": "*che* + congiuntivo sin principal: orden a un tercero (*che "
        "entri*), duda (*che sia partito?*) o fórmula fija (*sia chiaro*).",
   "ex": [["*Che entri* pure!", "¡Que pase nomás!"],
@@ -1015,8 +1015,8 @@ LESSONS = {
          ["Hanno creato una commissione *ad hoc*.", "Crearon una comisión especial."],
          ["Il reddito *pro capite* è salito.", "El ingreso per cápita subió."]],
   "warn": "Nada de «i computers» ni «i weekends»: en italiano el préstamo no lleva *-s*. Y *la mail* es femenina aunque digas «el mail».",
-  "q": [{"prompt": "«Compré dos computadoras.»", "stem": "Ho comprato due ___.", "answer": "computer", "options": ["computer", "computers", "computeri"]},
-        {"prompt": "«Te mando un mail.»", "stem": "Ti mando ___ mail.", "answer": "una", "options": ["una", "un", "uno"]}]},
+  "q": [{"prompt": "«Compré dos computadoras.»", "stem": "Ho comprato ___.", "answer": "due computer", "options": ["due computer", "due computers", "dei computers"], "why": "Las palabras inglesas no llevan *-s* en italiano: *un computer*, *due computer*."},
+        {"prompt": "«Te mando un mail.»", "stem": "Ti mando ___ mail.", "answer": "una", "options": ["una", "un", "uno"], "why": "*Mail* es femenino, por *la posta*: *una mail*."}]},
 
  {"h": "Tiempos y registro en el relato",
   "r": "Biografías, efemérides y crónicas cuentan el pasado en **presente**: "
@@ -1031,8 +1031,8 @@ LESSONS = {
   "tip": "Contando algo oral, el presente en el momento clave (*a un certo "
          "punto arriva lui…*) da viveza. En un texto, elegí un tiempo: no "
          "saltes de *nasce* a *morì*.",
-  "q": [{"prompt": "En una biografía: «Leopardi nasce a Recanati nel 1798.» ¿Por qué presente?", "answer": "Es el presente histórico de las biografías.", "options": ["Es el presente histórico de las biografías.", "Es un error: debería ir en passato remoto.", "Habla de algo que pasa hoy."]},
-        {"prompt": "En un diario: «Alle 7 il treno lasciava Milano; alle 7.10 deragliava.» ¿Qué cuenta el imperfetto?", "answer": "Hechos puntuales, contados como en una película.", "options": ["Hechos puntuales, contados como en una película.", "Algo que el tren hacía todos los días.", "Un pedido cortés."]}]},
+  "q": [{"prompt": "En una biografía: «Leopardi nasce a Recanati nel 1798.» ¿Por qué presente?", "answer": "Es el presente histórico de las biografías.", "options": ["Es el presente histórico de las biografías.", "Es un error: debería ir en passato remoto.", "Habla de algo que pasa hoy."], "why": "Con una fecha pasada, *nasce* cuenta el pasado como si pasara ahora. *Nacque* también iría: no es un error, es estilo."},
+        {"prompt": "En un diario: «Alle 7 il treno lasciava Milano; alle 7.10 deragliava.» ¿Qué cuenta el imperfetto?", "answer": "Hechos puntuales, contados como en una película.", "options": ["Hechos puntuales, contados como en una película.", "Algo que el tren hacía todos los días.", "Un pedido cortés."], "why": "Es el imperfetto de los diarios: cuenta lo que pasó una vez como si lo estuvieras viendo."}]},
 ]},
 
 49: {
@@ -1041,7 +1041,7 @@ LESSONS = {
          "la estructura que esperan los examinadores.",
 "blocks": [
  {"h": "Conectores de registro alto",
-  "q": [{"prompt": "¿Qué conector sirve para oponer?", "answer": "tuttavia", "options": ["tuttavia", "inoltre", "pertanto"]}, {"prompt": "¿Qué conector expresa una consecuencia?", "answer": "pertanto", "options": ["pertanto", "altresì", "ovvero"]}],
+  "q": [{"prompt": "¿Qué conector sirve para oponer?", "answer": "tuttavia", "options": ["tuttavia", "inoltre", "pertanto"], "why": "*Tuttavia* es «sin embargo»: opone. *Inoltre* suma y *pertanto* concluye."}, {"prompt": "¿Qué conector expresa una consecuencia?", "answer": "pertanto", "options": ["pertanto", "altresì", "ovvero"], "why": "*Pertanto* es «por lo tanto». *Altresì* es «también», y *ovvero*, «o sea»."}],
   "r": "Un conector por función, **variado**: escribir culto es elegir bien "
        "el conector, no escribir difícil.",
   "ex": [["*Inoltre*, i costi sono aumentati.", "Además, los costos aumentaron."],
@@ -1095,7 +1095,7 @@ LESSONS = {
           "*va detto che* o *risulta evidente* sostienen la tesis sin "
           "primera persona."},
 
- {"q": [{"prompt": "«L'inquinamento cresce: ___ preoccupa gli esperti.» Retomalo con una palabra más general.", "answer": "il fenomeno", "options": ["il fenomeno", "il provvedimento", "il personaggio"]}, {"prompt": "«Il governo ha approvato la riforma; ___ entrerà in vigore a gennaio.»", "answer": "tale provvedimento", "options": ["tale provvedimento", "tale persona", "tali questioni"]}, {"prompt": "Retomá toda la idea anterior: «Ello implica un aumento de costos.»", "stem": "___ comporta un aumento dei costi.", "answer": "Ciò", "options": ["Ciò", "Ci", "Quello che"]}],
+ {"q": [{"prompt": "«L'inquinamento cresce: ___ preoccupa gli esperti.» Retomalo con una palabra más general.", "answer": "il fenomeno", "options": ["il fenomeno", "il provvedimento", "il personaggio"], "why": "*L'inquinamento* es algo que pasa: *il fenomeno*. *Provvedimento* es una medida."}, {"prompt": "«Il governo ha approvato la riforma; ___ entrerà in vigore a gennaio.»", "answer": "tale provvedimento", "options": ["tale provvedimento", "tale persona", "tali questioni"], "why": "Una reforma es una medida, *un provvedimento*, y es una sola: *tale*, singular."}, {"prompt": "Retomá toda la idea anterior: «Ello implica un aumento de costos.»", "stem": "___ comporta un aumento dei costi.", "answer": "Ciò", "options": ["Ciò", "Ci", "Quello che"], "why": "Toda una idea se retoma con *ciò*. *Ci* no puede ser sujeto, y *quello che* pide otro verbo."}],
   "h": "Cohesión: no repetir",
   "r": "No repitas el sustantivo: usá **pronombres**, sinónimos, una "
        "palabra más general (*la questione*, *il fenomeno*) o demostrativos "
@@ -1142,12 +1142,15 @@ LESSONS = {
          ["*Laddove* il primo studio indicava un calo, il secondo rileva una crescita.", "Mientras el primer estudio indicaba una caída, el segundo registra un aumento."]],
   "table": {"head": ["Conector", "Valor", "Ejemplo"],
             "rows": [["malgrado + sustantivo", "concesión (= nonostante)", "malgrado la pioggia"],
-                     ["laddove + adjetivo", "condición (= se, qualora)", "laddove possibile"],
+                     ["laddove + adjetivo", "condición (= qualora)", "laddove possibile"],
                      ["laddove + indicativo", "contraste (= mentre)", "laddove il primo indicava..."],
                      ["ove + adjetivo o congiuntivo", "condición (= qualora)", "ove necessario"]]},
   "warn": "Son de escritura formal: dichos en voz alta suenan a decreto. Para el lugar, en el habla, *dove*."},
 
  {"h": "Calcos del español que bajan el registro",
+  "q": [{"prompt": "¿Cuál está bien? «Gracias a que estudió, aprobó.»", "answer": "Grazie al fatto che ha studiato, ha passato l'esame.", "options": ["Grazie al fatto che ha studiato, ha passato l'esame.", "Grazie a che ha studiato, ha passato l'esame.", "Grazie che ha studiato, ha passato l'esame."], "why": "*Grazie a* pide un sustantivo: por eso *al fatto che*. «Grazie a che» es calco."},
+        {"prompt": "¿Cuál está bien? «Aunque está cansado, trabaja.»", "answer": "Benché sia stanco, lavora.", "options": ["Benché sia stanco, lavora.", "Anche se sia stanco, lavora.", "Benché è stanco, lavora."], "why": "*Benché* pide congiuntivo, y *anche se*, indicativo: *anche se è stanco*."},
+        {"prompt": "Completá: «Antes de que llegue Marco, ordenemos.»", "stem": "___ arrivi Marco, mettiamo in ordine.", "answer": "Prima che", "options": ["Prima che", "Prima di che", "Prima di"], "why": "*Prima che* + congiuntivo, sin *di*. *Prima di* va con infinitivo: *prima di uscire*."}],
   "r": "Cuatro conectores calcados del castellano bajan la nota. Cambian el modo o la forma entera.",
   "ex": [["*Benché sia* stanco, continua a lavorare.", "Aunque está cansado, sigue trabajando."],
          ["*Anche se* è stanco, continua a lavorare.", "Aunque está cansado, sigue trabajando."],
@@ -1165,8 +1168,8 @@ LESSONS = {
            "con *per quanto riguarda* (en cuanto a)."]},
 
  {"h": "Locuciones del estilo nominal",
-  "q": [{"prompt": "¿Cuál está bien? «Tras el accidente, la ruta está cortada.»", "answer": "A seguito dell'incidente, la strada è chiusa.", "options": ["A seguito dell'incidente, la strada è chiusa.", "A seguito di che è successo l'incidente, la strada è chiusa.", "Al seguire l'incidente, la strada è chiusa."]},
-        {"prompt": "¿Qué quiere decir «in vista delle elezioni»?", "answer": "de cara a las elecciones", "options": ["de cara a las elecciones", "a la vista de todos los votantes", "después de las elecciones"]}],
+  "q": [{"prompt": "¿Cuál está bien? «Tras el accidente, la ruta está cortada.»", "answer": "A seguito dell'incidente, la strada è chiusa.", "options": ["A seguito dell'incidente, la strada è chiusa.", "A seguito di che è successo l'incidente, la strada è chiusa.", "Al seguire l'incidente, la strada è chiusa."], "why": "*A seguito di* va con un sustantivo: *dell'incidente*. No lleva *che* ni infinitivo."},
+        {"prompt": "¿Qué quiere decir «in vista delle elezioni»?", "answer": "de cara a las elecciones", "options": ["de cara a las elecciones", "a la vista de todos los votantes", "después de las elecciones"], "why": "*In vista di* mira a lo que viene: son elecciones que todavía no fueron."}],
   "r": "Prensa y oficinas usan **preposición + sustantivo** donde el "
        "castellano hablado pone una oración: *a seguito dell'incidente*.",
   "ex": [["*A seguito dell'*incidente, la strada è chiusa.", "Tras el accidente, la ruta está cortada."],
@@ -1245,7 +1248,7 @@ LESSONS = {
                      ["andare via", "irse", "también andarsene"]]}},
 
  {"h": "Palabras que el castellano no distingue",
-  "q": [{"prompt": "¿Cuál está bien? «¿Venís a la fiesta? — Sí, voy.»", "answer": "Sì, vengo.", "options": ["Sì, vengo.", "Sì, vado.", "Sì, sto."]}, {"prompt": "¿Cuál está bien? «¿Conocés a Marco?»", "answer": "Conosci Marco?", "options": ["Conosci Marco?", "Sai Marco?", "Conosci a Marco?"]}],
+  "q": [{"prompt": "¿Cuál está bien? «¿Venís a la fiesta? — Sí, voy.»", "answer": "Sì, vengo.", "options": ["Sì, vengo.", "Sì, vado.", "Sì, sto."], "why": "Te acercás al que te invita: *vengo*. *Vado* sería irse para otro lado."}, {"prompt": "¿Cuál está bien? «¿Conocés a Marco?»", "answer": "Conosci Marco?", "options": ["Conosci Marco?", "Sai Marco?", "Conosci a Marco?"], "why": "A las personas se las conoce, *conoscere*, y sin «a». *Sapere* es para datos."}],
   "r": "El italiano y el castellano **no reparten igual** el significado: "
        "mirá qué cubre cada palabra del par.",
   "ex": [["*Conosci* Marco?", "¿Conocés a Marco?"],
@@ -1359,7 +1362,7 @@ LESSONS = {
                      ["hay que hacerlo", "va fatto / bisogna farlo"]]}},
 
  {"h": "Lista de control: pronombres",
-  "q": [{"prompt": "¿Cuál está bien? «Te lo digo.»", "answer": "Te lo dico.", "options": ["Te lo dico.", "Ti lo dico.", "Lo ti dico."]}, {"prompt": "¿Cuál está bien? «Tengo tres» (hermanos).", "answer": "Ne ho tre.", "options": ["Ne ho tre.", "Ho tre.", "Li ho tre."]}],
+  "q": [{"prompt": "¿Cuál está bien? «Te lo digo.»", "answer": "Te lo dico.", "options": ["Te lo dico.", "Ti lo dico.", "Lo ti dico."], "why": "*Ti* pasa a *te* delante de *lo*, y los dos van antes del verbo: *te lo dico*."}, {"prompt": "¿Cuál está bien? «Tengo tres» (hermanos).", "answer": "Ne ho tre.", "options": ["Ne ho tre.", "Ho tre.", "Li ho tre."], "why": "Das el número sin repetir *fratelli*: *ne*, obligatorio."}],
   "r": "Pronombres **delante** del verbo conjugado; **pegados** al "
        "infinitivo, gerundio e imperativo informal. Con modal, los dos: *lo devo fare*, *devo farlo*.",
   "ex": [["*Te lo* dico domani.", "Te lo digo mañana."],
@@ -1456,7 +1459,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "El sistema verbal entero",
-  "q": [{"prompt": "¿Qué forma es «che io parlassi»?", "answer": "congiuntivo imperfetto", "options": ["congiuntivo imperfetto", "condizionale presente", "indicativo imperfetto"]}, {"prompt": "¿Qué forma toma el imperativo de Lei?", "answer": "la del congiuntivo presente", "options": ["la del congiuntivo presente", "la del indicativo presente", "la del condizionale"]}],
+  "q": [{"prompt": "¿Qué forma es «che io parlassi»?", "answer": "congiuntivo imperfetto", "options": ["congiuntivo imperfetto", "condizionale presente", "indicativo imperfetto"], "why": "*-ssi* es la marca del congiuntivo imperfetto. El condizionale sería *parlerei*."}, {"prompt": "¿Qué forma toma el imperativo de Lei?", "answer": "la del congiuntivo presente", "options": ["la del congiuntivo presente", "la del indicativo presente", "la del condizionale"], "why": "Con *Lei* la orden usa el congiuntivo: *parli!*, *venga!*"}],
   "r": "Cuatro modos finitos y tres formas no finitas. **Todos** entran en "
        "el examen.",
   "ex": [["Vorrei che tu *parlassi* più piano.", "Quisiera que hablaras más despacio."],
@@ -1474,7 +1477,7 @@ LESSONS = {
            "finitos, en cambio, cambian con cada persona."]},
 
  {"h": "Las cinco reglas que sostienen todo",
-  "q": [{"prompt": "Futuro visto desde el pasado.", "stem": "Disse che ___.", "answer": "sarebbe venuto", "options": ["sarebbe venuto", "verrebbe", "verrà"]}, {"prompt": "Completá el período hipotético.", "stem": "Se ___ tempo, verrei.", "answer": "avessi", "options": ["avessi", "avrei", "ho avuto"]}],
+  "q": [{"prompt": "Futuro visto desde el pasado.", "stem": "Disse che ___.", "answer": "sarebbe venuto", "options": ["sarebbe venuto", "verrebbe", "verrà"], "why": "Lo que venía después, visto desde *disse*, va en condizionale compuesto."}, {"prompt": "Completá el período hipotético.", "stem": "Se ___ tempo, verrei.", "answer": "avessi", "options": ["avessi", "avrei", "ho avuto"], "why": "Detrás de *se* va el congiuntivo, *avessi*; el condizionale va del otro lado, *verrei*."}],
   "r": "Si dudás, volvé a estas cinco: resuelven **la mayoría** de las "
        "preguntas.",
   "ex": [["Maria *è arrivata* tardi.", "María llegó tarde."],

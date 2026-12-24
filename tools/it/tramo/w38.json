@@ -47,16 +47,7 @@
         ],
         "Il paese si svuotava e rischiava di perdere i servizi"
       ],
-      [
-        "Da quale osservazione è nata l'idea della sindaca?",
-        [
-          "I proprietari all'estero volevano vendere subito",
-          "Gli anziani del paese chiedevano più compagnia",
-          "Molte case erano vuote mentre i giovani cercavano casa",
-          "La Regione offriva fondi per ristrutturare"
-        ],
-        "Molte case erano vuote mentre i giovani cercavano casa"
-      ],
+      ["Come sono state date le case ai nuovi abitanti?", ["Vendute a un euro, senza nessuna condizione", "Regalate alle famiglie con figli piccoli", "In affitto a poco, con l'impegno di ristrutturarle", "Prestate soltanto per i mesi invernali"], "In affitto a poco, con l'impegno di ristrutturarle"],
       [
         "Che cosa pensa la sindaca degli anziani che si opponevano?",
         [
@@ -95,7 +86,8 @@
       ],
       [
         "Il Comune ha regalato le case ai nuovi residenti.",
-        "falso"
+        "falso",
+        "il Comune non aveva regalato niente"
       ],
       [
         "La traduttrice è arrivata a Roccavecchia da Milano.",
@@ -107,7 +99,8 @@
       ],
       [
         "L'illustratrice sostiene che vivere a Roccavecchia sia facile.",
-        "falso"
+        "falso",
+        "ci ha pregato di non scrivere che è tutto facile"
       ]
     ],
     "hunt": {

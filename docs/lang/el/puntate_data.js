@@ -52,14 +52,16 @@
           "κρυφό": "escondido, secreto"
         },
         questions: [
-          ["¿Por qué no hay gente en la marcha?", ["porque está prohibida", "porque es de noche", "porque llueve"], "porque está prohibida"],
-          ["¿Quiénes están en Maratón, además de Lambrakis?", ["la policía y la prensa", "otros diputados", "nadie más"], "la policía y la prensa"],
+          ["¿Por qué no hay gente en la marcha?", ["porque está prohibida", "porque está muy lejos", "porque es muy temprano"], "porque está prohibida"],
+          ["¿Quiénes están en Maratón, además de Lambrakis?", ["la policía y la prensa", "la policía y el ejército", "la prensa y otros diputados"], "la policía y la prensa"],
           ["¿Por qué Lambrakis puede estar ahí?", ["porque es diputado", "porque es médico", "porque vive en Maratón"], "porque es diputado"]
         ],
         vf: [
           ["Ο Λαμπράκης είναι γιατρός.", "σωστό"],
-          ["Ο δρόμος είναι ανοιχτός.", "λάθος"],
-          ["Το σακάκι είναι ωραίο.", "δεν αναφέρεται"]
+          ["Ο δρόμος είναι ανοιχτός.", "λάθος", "ο δρόμος είναι κλειστός"],
+          ["Το σακάκι είναι ωραίο.", "δεν αναφέρεται"],
+          ["Η Αθήνα δεν είναι μακριά.", "λάθος", "Η Αθήνα είναι μακριά: 42 χιλιόμετρα."],
+          ["Ο Λαμπράκης είναι από την Αθήνα.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los sustantivos femeninos (los que llevan η)", targets: ["ελλάδα", "αθήνα", "πορεία", "ειρήνη", "αστυνομία"] },
         guess: { q: "¿Qué lleva Lambrakis escondido debajo del saco?", options: ["una cámara de fotos", "un cartel de tela", "una carta al gobierno"], right: 1 },
@@ -99,14 +101,16 @@
           "αυτοκίνητο": "auto, vehículo"
         },
         questions: [
-          ["¿Cómo es el cartel?", ["chico", "grande", "redondo"], "chico"],
-          ["¿Qué palabra tiene escrita?", ["el nombre del país", "el nombre del diputado", "el nombre de la ciudad"], "el nombre del país"],
-          ["¿Quiénes se suman a la marcha?", ["un chico, un carnicero y un electricista", "tres médicos", "tres diputados"], "un chico, un carnicero y un electricista"]
+          ["¿Cómo es el cartel?", ["chico", "grande", "abierto"], "chico"],
+          ["¿Qué palabra tiene escrita?", ["el nombre del país", "la palabra «paz»", "el nombre del diputado"], "el nombre del país"],
+          ["¿Quiénes se suman a la marcha?", ["un chico, un carnicero y un electricista", "un médico, un chico y un electricista", "un diputado, un policía y un carnicero"], "un chico, un carnicero y un electricista"]
         ],
         vf: [
           ["Ο Μπάμπης είναι κρεοπώλης.", "σωστό"],
-          ["Το πανό είναι μεγάλο.", "λάθος"],
-          ["Ο Παντελής είναι από την Αθήνα.", "δεν αναφέρεται"]
+          ["Το πανό είναι μεγάλο.", "λάθος", "Είναι μικρό."],
+          ["Ο Παντελής είναι από την Αθήνα.", "δεν αναφέρεται"],
+          ["Ο Λαμπράκης δεν είναι μόνος.", "σωστό"],
+          ["Το αυτοκίνητο είναι καινούριο.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los adjetivos en neutro (terminan en -ο)", targets: ["ανοιχτό", "μικρό", "μεγάλο"] },
         guess: { q: "¿Qué hace la policía con el diputado?", options: ["lo encierra en una comisaría", "lo pasea durante horas y lo suelta", "lo deja llegar a Atenas a pie"], right: 1 },
@@ -147,14 +151,16 @@
           "περιμένει": "espera"
         },
         questions: [
-          ["¿Qué escribe Lambrakis en el telegrama?", ["que en Grecia no hay democracia", "que la marcha no se hizo", "que se va de Grecia"], "que en Grecia no hay democracia"],
-          ["¿Qué pasa con los pobres en su consultorio?", ["no pagan", "no entran", "pagan la mitad"], "no pagan"],
+          ["¿Qué escribe Lambrakis en el telegrama?", ["que en Grecia no hay democracia", "que la marcha está prohibida", "que la policía no tiene un plan"], "que en Grecia no hay democracia"],
+          ["¿Qué pasa con los pobres en su consultorio?", ["no pagan", "pagan menos", "pagan después"], "no pagan"],
           ["¿De qué va a hablar en Salónica?", ["de la paz", "de medicina", "de deporte"], "de la paz"]
         ],
         vf: [
           ["Ο Λαμπράκης μένει στην Αθήνα.", "σωστό"],
-          ["Ο Λαμπράκης είναι από μια μεγάλη πόλη.", "λάθος"],
-          ["Ο Λαμπράκης ξέρει αγγλικά.", "δεν αναφέρεται"]
+          ["Ο Λαμπράκης είναι από μια μεγάλη πόλη.", "λάθος", "Είναι από ένα μικρό χωριό"],
+          ["Ο Λαμπράκης ξέρει αγγλικά.", "δεν αναφέρεται"],
+          ["Στην ομιλία το θέμα είναι η δημοκρατία.", "λάθος", "Το θέμα είναι η ειρήνη."],
+          ["Ο Λαμπράκης δεν είναι αθλητής.", "λάθος", "Είναι και αθλητής"]
         ],
         hunt: { label: "Tocá los verbos en la persona de «él / ella» (terminan en -ει)", targets: ["ξέρει", "γράφει", "μένει", "δουλεύει", "έχει", "πληρώνει", "περιμένει"] },
         guess: { q: "En Salónica se prepara algo. ¿Quién va a oír hablar de eso primero?", options: ["un lustrador de muebles", "un ministro del gobierno", "un periodista de Atenas"], right: 0 },
@@ -194,14 +200,16 @@
           "ομιλία": "charla, discurso"
         },
         questions: [
-          ["¿De qué trabaja Spyros?", ["hace fletes con un triciclo", "arregla muebles viejos", "vende imágenes"], "hace fletes con un triciclo"],
-          ["¿Por qué Spyros no acepta el trabajo?", ["esa noche tiene otra cosa que hacer", "Yorgos paga poco", "el triciclo no anda"], "esa noche tiene otra cosa que hacer"],
+          ["¿De qué trabaja Spyros?", ["hace fletes con un triciclo", "arregla mesas en un negocio", "vende muebles en la calle"], "hace fletes con un triciclo"],
+          ["¿Por qué Spyros no acepta el trabajo?", ["esa noche tiene otra cosa que hacer", "Yorgos le ofrece muy poca plata", "no trabaja con muebles tan viejos"], "esa noche tiene otra cosa que hacer"],
           ["¿Qué hace Yorgos con lo que oye?", ["no le da importancia", "llama a la policía", "le avisa a Lambrakis"], "no le da importancia"]
         ],
         vf: [
           ["Ο Γιώργος έχει ένα μαγαζί.", "σωστό"],
-          ["Ο Σπύρος δουλεύει στο μαγαζί.", "λάθος"],
-          ["Ο Γιώργος μένει στο μαγαζί.", "δεν αναφέρεται"]
+          ["Ο Σπύρος δουλεύει στο μαγαζί.", "λάθος", "Ο Σπύρος δουλεύει στον δρόμο."],
+          ["Ο Γιώργος μένει στο μαγαζί.", "δεν αναφέρεται"],
+          ["Ο Σπύρος έχει ένα μικρό σπίτι.", "δεν αναφέρεται"],
+          ["Ο Σπύρος είναι φτωχός.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los verbos en la persona de «yo» (terminan en -ω o -ώ)", targets: ["έχω", "μπορώ", "πληρώνω", "κάνω"] },
         guess: { q: "Esa noche, cuando le tiren piedras a la sala, ¿qué hace la policía?", options: ["saca de ahí a los que tiran", "mira y no hace nada", "suspende la charla"], right: 1 },
@@ -243,14 +251,16 @@
           "μηχανή": "motor (η μηχανή δουλεύει: está en marcha)"
         },
         questions: [
-          ["¿Qué hace la policía cuando caen piedras?", ["nada", "detiene a la gente", "tira piedras también"], "nada"],
-          ["¿Qué denuncia Lambrakis por el micrófono?", ["que alguien lo quiere muerto", "que no lo dejan hablar", "que la charla se suspende"], "que alguien lo quiere muerto"],
+          ["¿Qué hace la policía cuando caen piedras?", ["mira y no hace nada", "detiene a un hombre", "cierra la calle"], "mira y no hace nada"],
+          ["¿Qué denuncia Lambrakis por el micrófono?", ["que alguien lo quiere muerto", "que la policía tira piedras", "que no lo dejan hablar"], "que alguien lo quiere muerto"],
           ["¿Cómo está la calle cuando sale?", ["cortada y vacía", "llena de autos", "llena de gente"], "cortada y vacía"]
         ],
         vf: [
           ["Ο Λαμπράκης έχει ένα χτύπημα στο κεφάλι.", "σωστό"],
-          ["Ο Λαμπράκης είναι χωρίς μικρόφωνο.", "λάθος"],
-          ["Ο Λαμπράκης πίνει νερό.", "δεν αναφέρεται"]
+          ["Ο Λαμπράκης είναι χωρίς μικρόφωνο.", "λάθος", "είναι στο μικρόφωνο"],
+          ["Ο Γιώργος είναι εκεί με τον κόσμο.", "δεν αναφέρεται"],
+          ["Τώρα ο δρόμος δεν έχει κόσμο.", "σωστό"],
+          ["Η αστυνομία δεν ξέρει τίποτα.", "λάθος", "Τώρα η αστυνομία ξέρει."]
         ],
         hunt: { label: "Tocá los sustantivos y nombres masculinos en acusativo (perdieron la -ς)", targets: ["λαμπράκη", "κόσμο", "δρόμο"] },
         guess: { q: "Hay un motor en marcha. Cuando aparezca, ¿quién va a reaccionar?", options: ["la policía, que lo persigue", "un hombre común, de un salto", "nadie, porque no hay testigos"], right: 1 },
@@ -292,14 +302,16 @@
           "για": "para"
         },
         questions: [
-          ["¿Qué hace el Tigre?", ["salta al triciclo", "corre al hospital", "llama a un médico"], "salta al triciclo"],
-          ["¿Quién detiene al conductor?", ["un agente de tránsito", "los 180 policías", "el Tigre solo"], "un agente de tránsito"],
+          ["¿Qué hace el Tigre?", ["salta al triciclo", "maneja el triciclo", "cae debajo del triciclo"], "salta al triciclo"],
+          ["¿Quién detiene al conductor?", ["un agente de tránsito", "uno de los 180 policías", "el Tigre, sin ayuda"], "un agente de tránsito"],
           ["¿Quién maneja el triciclo?", ["Spyros", "Yorgos", "Manolis"], "Spyros"]
         ],
         vf: [
           ["Ο Τίγρης παλεύει μόνος.", "σωστό"],
-          ["Ο Λαμπράκης πιάνει τον οδηγό.", "λάθος"],
-          ["Ο Τίγρης ξέρει τον Γιώργο.", "δεν αναφέρεται"]
+          ["Ο Λαμπράκης πιάνει τον οδηγό.", "λάθος", "Τώρα ένας τροχονόμος πιάνει τον οδηγό."],
+          ["Ο Τίγρης ξέρει τον Γιώργο.", "δεν αναφέρεται"],
+          ["Ο οδηγός είναι ο Σπύρος.", "σωστό"],
+          ["Στο τρίκυκλο είναι δύο άντρες.", "σωστό"]
         ],
         hunt: { label: "Tocá los artículos masculinos en acusativo (también el que va pegado a σε)", targets: ["έναν", "στον", "τον"] },
         guess: { q: "La policía ya tiene una palabra para lo que pasó. ¿Cuál?", options: ["atentado", "accidente", "pelea"], right: 1 },
@@ -342,12 +354,14 @@
         questions: [
           ["¿Qué dice la policía sobre lo que pasó?", ["que fue un accidente", "que fue un crimen", "que Spyros se escapó"], "que fue un accidente"],
           ["¿A quién le cuenta Yorgos lo que sabe?", ["a un juez", "a la policía", "a un diario"], "a un juez"],
-          ["Según Yorgos, ¿qué le ofrecen?", ["un departamento si dice que no sabe nada", "un trabajo en la policía", "un triciclo nuevo"], "un departamento si dice que no sabe nada"]
+          ["Según Yorgos, ¿qué le ofrecen?", ["un departamento para que se calle", "un trabajo para que deje el negocio", "plata para que cambie de ciudad"], "un departamento para que se calle"]
         ],
         vf: [
           ["Ο Γιώργος πάει σε έναν δικαστή.", "σωστό"],
-          ["Για τον Γιώργο είναι μια πτώση.", "λάθος"],
-          ["Το νοσοκομείο είναι κοντά στο μαγαζί.", "δεν αναφέρεται"]
+          ["Για τον Γιώργο είναι μια πτώση.", "λάθος", "Όχι, λέει ο Γιώργος, είναι χτύπημα."],
+          ["Το νοσοκομείο είναι κοντά στο μαγαζί.", "δεν αναφέρεται"],
+          ["Ο Γιώργος πάει στην αστυνομία.", "λάθος", "Πού πάει τώρα; Στην αστυνομία; Όχι."],
+          ["Ο στρατηγός ξέρει τον Σαρτζετάκη.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá las tres formas de σε + artículo", targets: ["στο", "στην", "στον"] },
         guess: { q: "¿Qué hace Yorgos con la propuesta?", options: ["la acepta y cambia su historia", "la rechaza y mantiene lo que dijo", "se escapa de Grecia esa noche"], right: 1 },
@@ -389,14 +403,16 @@
           "στρατηγό": "general (ο στρατηγός)"
         },
         questions: [
-          ["¿Qué grita la gente en Atenas?", ["que Lambrakis vive", "que fue un accidente", "que quiere elecciones"], "que Lambrakis vive"],
-          ["¿Por qué el texto habla de «otro triciclo»?", ["porque los periodistas son tres", "porque Spyros compró otro", "porque la policía tiene uno"], "porque los periodistas son tres"],
+          ["¿Qué grita la gente en Atenas?", ["que Lambrakis vive", "que Lambrakis murió", "que fue un accidente"], "que Lambrakis vive"],
+          ["¿Por qué el texto habla de «otro triciclo»?", ["porque los periodistas son tres", "porque los triciclos eran dos", "porque la policía tiene uno igual"], "porque los periodistas son tres"],
           ["¿A quién lleva el camino que sigue el juez?", ["al general", "a Yorgos", "a un periodista"], "al general"]
         ],
         vf: [
           ["Ο Σπύρος είναι μέλος σε μια οργάνωση.", "σωστό"],
-          ["Ο Γιώργος θέλει το διαμέρισμα.", "λάθος"],
-          ["Ο δικαστής πάει στην Αθήνα.", "δεν αναφέρεται"]
+          ["Ο Γιώργος θέλει το διαμέρισμα.", "λάθος", "Δεν θέλει διαμέρισμα."],
+          ["Ο δικαστής πάει στην Αθήνα.", "δεν αναφέρεται"],
+          ["Ο Ρωμαίος γράφει σε μια εφημερίδα.", "σωστό"],
+          ["Ο Μπέρτσος είναι φίλος με τον δικαστή.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá las palabras que dicen dónde (no los sustantivos)", targets: ["παντού", "εδώ", "πίσω", "δίπλα", "ψηλά"] },
         guess: { q: "El fiscal más importante de Grecia llama por teléfono al juez. ¿Qué le reclama?", options: ["que metió preso a un oficial", "que trabaja demasiado lento", "que habla con los periodistas"], right: 0 },
@@ -438,14 +454,16 @@
           "ανοίγει": "se abre"
         },
         questions: [
-          ["¿Por qué cae el gobierno, según el texto?", ["no se sabe seguro: hay más de una explicación", "solo por el rey", "solo por Lambrakis"], "no se sabe seguro: hay más de una explicación"],
+          ["¿Por qué cae el gobierno, según el texto?", ["no se sabe: hay más de una versión", "por el caso Lambrakis, y nada más", "por una pelea con el rey, y nada más"], "no se sabe: hay más de una versión"],
           ["¿Qué hace el juez después del llamado?", ["sigue adelante", "deja el caso", "pide disculpas"], "sigue adelante"],
           ["¿Cuánto tiempo está reunido el jurado?", ["doce horas", "once horas", "una hora"], "doce horas"]
         ],
         vf: [
           ["Ο στρατηγός πάει στη φυλακή τον Σεπτέμβριο.", "σωστό"],
-          ["Ο Σαρτζετάκης είναι πολιτικός.", "λάθος"],
-          ["Ο Κόλλιας αγαπάει τη θάλασσα.", "δεν αναφέρεται"]
+          ["Ο Σαρτζετάκης είναι πολιτικός.", "λάθος", "Ο Σαρτζετάκης δεν είναι πολιτικός."],
+          ["Ο Κόλλιας είναι φίλος με τον βασιλιά.", "δεν αναφέρεται"],
+          ["Ο βασιλιάς μιλάει με τον δικαστή στο τηλέφωνο.", "λάθος", "Είναι ο Κόλλιας, ο πρώτος εισαγγελέας στην Ελλάδα."],
+          ["Η πόρτα ανοίγει το πρωί.", "λάθος", "Στις έντεκα παρά τέταρτο το βράδυ η πόρτα ανοίγει."]
         ],
         hunt: { label: "Tocá los verbos en -άω (él: -άει; ellos: -άνε)", targets: ["ρωτάει", "χτυπάει", "σταματάει", "περνάει", "περνάνε"], neutral: ["πάει"] },
         guess: { q: "¿Qué decide el jurado?", options: ["condena a todos, también al general", "condena a los del triciclo; el general, libre", "deja libres a todos: fue un accidente"], right: 1 },
@@ -489,13 +507,15 @@
         },
         questions: [
           ["¿Qué pasa con el general en el juicio?", ["queda libre", "recibe once años", "recibe ocho años y medio"], "queda libre"],
-          ["¿Quién es el primer ministro después de los tanques?", ["el fiscal que llamó por teléfono", "el juez Sartzetakis", "el general"], "el fiscal que llamó por teléfono"],
-          ["¿Qué quiere decir la letra Ζ en la pared?", ["que Lambrakis vive", "el nombre de un partido", "que la calle está cerrada"], "que Lambrakis vive"]
+          ["¿Quién es el primer ministro después de los tanques?", ["el fiscal que llamó por teléfono", "el juez que siguió con el caso", "el general que quedó libre"], "el fiscal que llamó por teléfono"],
+          ["¿Qué quiere decir la letra Ζ en la pared?", ["que Lambrakis vive", "que vuelve la democracia", "que la calle está cerrada"], "que Lambrakis vive"]
         ],
         vf: [
           ["Το 1985 ο Σαρτζετάκης είναι πρόεδρος.", "σωστό"],
-          ["Το 1967 ο Σαρτζετάκης είναι πρωθυπουργός.", "λάθος"],
-          ["Ο Γιώργος μιλάει με τον Σπύρο στη φυλακή.", "δεν αναφέρεται"]
+          ["Το 1967 ο Σαρτζετάκης είναι πρωθυπουργός.", "λάθος", "Πρωθυπουργός είναι ο Κόλλιας"],
+          ["Ο Γιώργος μιλάει με τον Σπύρο στη φυλακή.", "δεν αναφέρεται"],
+          ["Το 1967 ο Σπύρος είναι ελεύθερος.", "σωστό"],
+          ["Το 1985 η χούντα δεν υπάρχει.", "σωστό"]
         ],
         hunt: { label: "Tocá los verbos en la persona de «él / ella» (terminan en -ει)", targets: ["ξυπνάει", "βγαίνει", "μπαίνει", "υπάρχει", "ζει", "πέφτει", "τρέχει", "μένει"] },
         idea: {

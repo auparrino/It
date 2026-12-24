@@ -38,5 +38,5 @@ w.jokerWeek = E.dayKey(day(3, 2));
 ok(E.checkStreak(w, day(3, 4)).status === "lost", "sin comodín ni escudos, se pierde");
 
 var APP = fs.readFileSync(path.join(pack.DOCS, "js", "app.js"), "utf8");
-ok(/var gentle = Engine\.daysAway\(state\) >= 2/.test(APP) && /dosCard\(gentle\)/.test(APP), "si ayer no hubo, arriba solo el botón de 2 minutos");
+ok(/var gentle = Engine\.daysAway\(state\) >= 5/.test(APP) && /dosCard\(gentle\)/.test(APP), "tras cinco días sin abrirla, arriba solo el botón de 2 minutos; antes, nada");
 T.done();

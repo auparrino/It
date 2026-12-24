@@ -50,14 +50,14 @@
         "Para ilustrar alguém que ficaria paralisado diante de tantas alternativas."
       ],
       [
-        "O que a fala do aluno Caio revela?",
+        "Como o autor propõe encarar as decisões?",
         [
-          "Que ele já tinha escolhido o curso errado.",
-          "Que ele prefere não fazer faculdade nenhuma.",
-          "Que os pais o pressionam para ser engenheiro.",
-          "Que a ansiedade vem da ideia de que a escolha é definitiva."
+          "Como tarefas que cabem à família.",
+          "Como sorteios, sem pensar muito no resultado.",
+          "Como contas que a escola deveria ensinar a fazer.",
+          "Como experimentos, e não como sentenças."
         ],
-        "Que a ansiedade vem da ideia de que a escolha é definitiva."
+        "Como experimentos, e não como sentenças."
       ],
       [
         "Qual é a atitude do autor em relação à liberdade de escolha?",
@@ -87,7 +87,8 @@
       ],
       [
         "O autor propõe que os vestibulandos sorteiem o curso.",
-        "falso"
+        "falso",
+        "nem que os vestibulandos sorteiem o curso"
       ],
       [
         "O autor dá aulas em um cursinho.",
@@ -99,7 +100,8 @@
       ],
       [
         "A senhora do supermercado ficou insatisfeita com a escolha.",
-        "falso"
+        "falso",
+        "e pareceu aliviada"
       ]
     ],
     "hunt": {
@@ -213,12 +215,12 @@
       [
         "O que Tati quer dizer com “fazer o papel de advogada do diabo”?",
         [
-          "Que vai apresentar objeções, mesmo sem ser contra o plano.",
+          "Que vai apresentar objeções, sem ser contra.",
           "Que vai defender Bruno diante da família.",
           "Que conhece as leis sobre pousadas.",
           "Que acha o sonho de Bruno perigoso e imoral."
         ],
-        "Que vai apresentar objeções, mesmo sem ser contra o plano."
+        "Que vai apresentar objeções, sem ser contra."
       ],
       [
         "Qual é a crítica da irmã de Bruno?",

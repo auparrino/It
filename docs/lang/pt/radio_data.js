@@ -259,12 +259,12 @@
     [
      "¿Qué quiere regalarle Sofía a Bia?",
      [
-      "Una entrada para un show de samba",
+      "Una entrada para un show",
       "Una torta de cumpleaños",
-      "Una tarjeta de crédito",
-      "Un viaje a la Lapa"
+      "Una clase de samba en la Lapa",
+      "Un viaje de fin de semana"
      ],
-     "Una entrada para un show de samba"
+     "Una entrada para un show"
     ],
     [
      "¿Cuánto paga Sofía por la entrada de Bia?",
@@ -631,12 +631,12 @@
     [
      "¿Por qué Téo no toma el subte al final?",
      [
-      "Porque la radio queda en Botafogo, no en Copacabana",
-      "Porque el subte está cerrado",
-      "Porque no tiene tarjeta",
-      "Porque Dona Lúcia lo lleva"
+      "Porque la radio está en Botafogo",
+      "Porque el subte está parado",
+      "Porque la fila es enorme",
+      "Porque Dona Lúcia lo pasa a buscar"
      ],
-     "Porque la radio queda en Botafogo, no en Copacabana"
+     "Porque la radio está en Botafogo"
     ]
    ],
    "info": [
@@ -997,12 +997,12 @@
     [
      "¿Qué hizo la dueña de la posada?",
      [
-      "Les preparó un desayuno enorme todos los días",
-      "Las llevó al aeropuerto",
-      "Les enseñó capoeira",
-      "Les cocinó acarajé"
+      "Les preparó desayunos enormes",
+      "Las esperó en el aeropuerto",
+      "Les enseñó a hacer capoeira",
+      "Las llevó a la playa a comer acarajé"
      ],
-     "Les preparó un desayuno enorme todos los días"
+     "Les preparó desayunos enormes"
     ],
     [
      "¿Qué se olvidó Sofía en la posada?",
@@ -1195,12 +1195,12 @@
     [
      "¿Qué le pasó a Téo ayer?",
      [
-      "Se lastimó la espalda en el gimnasio",
-      "Se cayó de la bicicleta",
+      "Se lastimó la espalda",
+      "Se lastimó un diente",
       "Se quemó con agua caliente",
-      "Se durmió en la radio"
+      "Se quedó dormido en la radio"
      ],
-     "Se lastimó la espalda en el gimnasio"
+     "Se lastimó la espalda"
     ],
     [
      "¿Qué le dice Nanda que haga hoy?",
@@ -1391,11 +1391,11 @@
      "Do que a Sofía gosta na comida brasileira?",
      [
       "Do açaí com banana",
-      "Do feijão com farofa e dos petiscos",
+      "Do feijão com farofa",
       "Do doce de leite do Rio",
-      "De tudo, sem exceção"
+      "De tudo o que já provou"
      ],
-     "Do feijão com farofa e dos petiscos"
+     "Do feijão com farofa"
     ],
     [
      "Por que a Sofía está aprendendo violão?",
@@ -2420,11 +2420,11 @@
      "Segundo o Téo, como as pessoas se vestem em São Paulo?",
      [
       "De chinelo e camiseta",
-      "Melhor, de calça, casaco e gravata",
-      "Com roupas de brechó",
+      "De calça e gravata",
+      "De sunga e casaco",
       "De saia e tênis"
      ],
-     "Melhor, de calça, casaco e gravata"
+     "De calça e gravata"
     ],
     [
      "O que a Nanda comprou ontem no brechó?",
@@ -3273,11 +3273,11 @@
      "O que a Nanda sugere ao Rafael?",
      [
       "Que mande cem mensagens",
-      "Que mande uma mensagem curta e peça um encontro",
+      "Que peça um encontro",
       "Que espere a Júlia ligar",
       "Que converse com os amigos dela"
      ],
-     "Que mande uma mensagem curta e peça um encontro"
+     "Que peça um encontro"
     ],
     [
      "Por que o Téo deve ir ao posto de saúde?",
@@ -3688,12 +3688,12 @@
     [
      "Como é a casa da Dona Lúcia?",
      [
-      "Um apartamento pequeno",
-      "Um sobrado antigo com uma varanda cheia de plantas",
-      "Uma barraca no calçadão",
+      "Um apartamento cheio de livros",
+      "Um sobrado cheio de plantas",
+      "Um sobrado novo no calçadão",
       "Uma casa nova com quintal"
      ],
-     "Um sobrado antigo com uma varanda cheia de plantas"
+     "Um sobrado cheio de plantas"
     ],
     [
      "Quem é o seu Tião?",

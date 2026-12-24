@@ -221,7 +221,7 @@ ul.exs.fic .es { font-size: .92rem; } ul.exs.fic .es .it { font-size: inherit; c
 .pz.ok { color: var(--prim); } .pz.un { background: var(--prim); color: var(--hoja); box-shadow: none; animation: une .34s cubic-bezier(.2, 1.5, .4, 1); }
 @keyframes une { from { transform: scale(.6); opacity: .2; } }
 .text.el p { line-height: 2.15; }
-.el-h { display: inline-flex; gap: 5px; vertical-align: middle; }
+.el-h { display: inline-flex; flex-wrap: wrap; gap: 8px; max-width: 100%; vertical-align: middle; }
 .el-h button { border: 0; border-radius: 10px; min-height: 40px; padding: 4px 13px; font: inherit; font-weight: 700; line-height: 1.2; background: color-mix(in srgb, var(--gri) 14%, transparent); color: var(--gri); }
 .el-h.now button { background: var(--hoja); color: var(--prim); box-shadow: 0 0 0 2px var(--prim), 0 3px 0 1px var(--prim); }
 .el-ok { border: 0; background: color-mix(in srgb, var(--bien) 16%, transparent); color: var(--bien); font: inherit; font-weight: 700; border-radius: 8px; padding: 1px 7px; }
@@ -255,9 +255,13 @@ body.ingame #app > .card { border-radius: 22px; box-shadow: 0 0 0 1.5px var(--fi
 body.ingame #app > .card::before { content: none; }
 .stem { font-size: 1.55rem; line-height: 1.38; font-weight: 700; text-wrap: balance; }
 .stem.long, .stem.small { font-size: 1.2rem; }
+.stem.papel { font-size: 1.12rem; font-weight: 400; line-height: 1.6; text-wrap: pretty; } .stem.papel mark { background: color-mix(in srgb, var(--oro, #f2c94c) 38%, transparent); color: inherit; font-weight: 700; border-radius: 5px; padding: 0 3px; }
 .prompt { color: var(--prim); }
 .opt { border: 0; border-radius: 16px; background: var(--hoja); color: var(--tin); min-height: 58px; font-size: 1.14rem;
   box-shadow: 0 0 0 1.5px var(--fil), 0 3px 0 1px var(--fil); }
+.feedback .sol-f { font-weight: 400; } .feedback .sol-f b { font-weight: 800; }
+.diff .dq { display: block; font-family: var(--sans); font-size: 1rem; line-height: 1.42; }
+.opt[data-con]::after { content: attr(data-con); display: block; margin-top: 3px; font-size: 1rem; font-style: italic; font-weight: 400; opacity: .78; }
 .opt:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 0 0 1.5px var(--fil), 0 1px 0 1px var(--fil); }
 body.ingame .opt.right, .opt.right, html[data-theme] .opt.right { background: var(--bien); color: var(--hoja); box-shadow: none; opacity: 1; }
 .opt.right::before { background: color-mix(in srgb, var(--hoja) 25%, transparent); border-color: transparent; color: inherit; }
@@ -305,3 +309,134 @@ body.ingame .feedback #next, body.ingame .feedback #lesnext2 { background: var(-
 .rondas li.ya::before { background: var(--bien); color: var(--hoja); box-shadow: none; }
 .rondas li.es b { text-decoration: underline; text-decoration-color: var(--ac); text-decoration-thickness: 3px; text-underline-offset: 4px; }
 .rondas li span { margin-left: auto; color: var(--gri); }
+/* qué era la opción tocada (Devolucion.queEs) */
+.feedback .quees, .lescard .quees { margin: 2px 0 6px; font-family: var(--sans); font-size: .95rem; line-height: 1.4; color: var(--gri); }
+
+/* Enigmas (docs/js/enigmas.js): una foto, un calendario, un intérprete, un camino */
+.en-fijo { position: sticky; top: calc(var(--hd, 60px) + 4px); z-index: 6; background: var(--suelo); padding: 6px 0 8px; margin: 0 -4px; }
+.en-tab { background: var(--hoja); border: 1px solid var(--fil); border-radius: 14px; padding: 8px; box-shadow: var(--sombra, var(--ombra)); }
+.en-fot { background: #2f2a24; border-color: #2f2a24; padding: 10px 8px 6px; }
+.en-fila > small { display: none; }
+.en-fila > div { display: flex; justify-content: center; gap: 6px; }
+.en-fila.f1 > div { gap: 16px; margin-top: -6px; }
+.en-lug { position: relative; flex: 0 1 84px; min-width: 0; background: none; border: 0; padding: 0; color: #cbbfa8; cursor: pointer; font: inherit; }
+.en-lug svg { display: block; width: 100%; max-height: 62px; fill: #857a66; }
+.en-lug span { display: block; margin-top: -15px; position: relative; font-size: .78rem; font-weight: 700; line-height: 1.15; padding: 3px 2px; border-radius: 5px; background: #4b4338; color: #e9dfca; overflow-wrap: anywhere; }
+.en-lug.con svg { fill: #b9ab8f; }
+.en-lug.con span { background: #f3ead6; color: #2d2820; }
+.en-lug.fijo span { background: #2d6a3a; color: #fff; }
+.en-lug:focus-visible, .en-dia:focus-visible { outline: 3px solid var(--k-acc); outline-offset: 2px; border-radius: 6px; }
+.en-pz { display: flex; gap: 6px; overflow-x: auto; padding: 8px 2px 4px; scrollbar-width: thin; }
+.en-pz .tab { flex: none; border: 1px solid var(--fil); background: var(--hoja); border-radius: 10px; text-align: left; line-height: 1.2; padding: 7px 11px; }
+.en-pz .tab small { display: block; font-weight: 400; opacity: .8; }
+.en-pz .tab.on { background: var(--k-acc); border-color: var(--k-acc); color: #fff; }
+.en-pz .tab.puesta { opacity: .6; }
+.en-guia { margin: 8px 2px 2px; }
+.en-cal > p { margin: 0 0 4px; text-align: center; }
+.en-sem { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.en-sem > small { text-align: center; font-size: .74rem; color: var(--gri); }
+.en-dia { position: relative; min-height: 40px; border: 1px solid var(--fil); border-radius: 7px; background: var(--suelo); color: var(--tin); font: inherit; padding: 2px 1px; cursor: pointer; line-height: 1.1; }
+.en-dia b { font-size: .86rem; font-weight: 600; display: block; }
+.en-dia small { display: block; font-size: .62rem; color: var(--gri); }
+.en-dia em { display: inline-block; font-style: normal; font-weight: 800; font-size: .78rem; min-width: 18px; padding: 1px 4px; border-radius: 5px; background: var(--k-acc); color: #fff; margin: 1px; }
+.en-dia em.fijo { background: #2d6a3a; }
+.en-dia.marca { background: var(--pedra); }
+.en-cuando { margin: 10px 0 0 !important; }
+.en-dos { margin-top: 12px; gap: 10px; }
+.en-dos .btn { flex: 1; }
+.en-voz { border-left: 5px solid var(--k-acc); }
+.en-voz p:last-child { font-size: 1.1rem; margin: 4px 0 0; }
+.en-croquis { position: relative; height: 150px; border-radius: 14px; background: linear-gradient(#e9e1c9, #dfe6cd); border: 1px solid #cdbf98; margin: 6px 0 10px; overflow: hidden; }
+.en-mapa { position: absolute; inset: 0; width: 100%; height: 100%; }
+.en-mapa path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.en-mapa .todo { stroke: #a8946a; stroke-width: 3; stroke-dasharray: 2 8; }
+.en-mapa .hecho { stroke: #7a3b1d; stroke-width: 4; }
+.en-punto { position: absolute; transform: translate(-50%, -50%); width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: #f7f1df; border: 2px solid #a8946a; font-style: normal; font-size: 1rem; }
+.en-punto.ya { border-color: #7a3b1d; }
+.en-punto.aca { width: 34px; height: 34px; border: 3px solid #7a3b1d; font-size: 1.25rem; box-shadow: 0 0 0 5px rgba(122, 59, 29, .2); }
+.en-punto.aca.mal { border-color: #b3261e; box-shadow: 0 0 0 5px rgba(179, 38, 30, .25); }
+.en-punto.meta { background: #dfeaf3; border-color: #4d7898; }
+.en-escena .text p, .en-llega .text p { margin: 2px 0 0; font-size: 1.12rem; line-height: 1.6; }
+.en-foto { margin: 12px 0; }
+.en-foto img { width: 100%; border-radius: 8px; display: block; }
+@media (min-width: 700px) { .en-lug { flex-basis: 110px; } .en-croquis { height: 260px; } }
+
+/* La hoja de corrección (hoja.js): la respuesta buena con lo que cambia resaltado, la
+   tuya debajo en la misma letra, y el porqué de tu error.  El botón de seguir es
+   siempre el mismo: el color dice el resultado arriba, no reta abajo. */
+.mia { margin: 2px 0 8px; font-size: 1.02rem; line-height: 1.45; color: var(--gri); overflow-wrap: anywhere; }
+.mia-k { margin-right: 4px; font-size: .92rem; }
+.mia b.bad, .diff b.bad { font-weight: 700; color: var(--mal); text-decoration: line-through; text-decoration-thickness: 1.5px; background: color-mix(in srgb, var(--mal) 10%, transparent); border-radius: 5px; padding: 0 3px; }
+.sol mark.fix, .diff b.fix { font-weight: 800; color: var(--bien); background: color-mix(in srgb, var(--bien) 14%, transparent); text-decoration: none; border-radius: 5px; padding: 0 4px; }
+.feedback .sol-f b { color: var(--bien); background: color-mix(in srgb, var(--bien) 14%, transparent); border-radius: 5px; padding: 0 4px; }
+.diff { font-family: var(--sans); font-size: 1rem; line-height: 1.55; }
+.diff .k { font-family: var(--sans); text-transform: none; letter-spacing: 0; font-size: .92rem; }
+.fb-short .fb-why { display: block; -webkit-line-clamp: none; overflow: visible; margin: 0 0 8px; font-size: 1.02rem; line-height: 1.45; }
+.fb-short .fb-why + .fb-why { color: var(--gri); }
+body.ingame .feedback.giusto #next, body.ingame .feedback.quasi #next, body.ingame .feedback.sbagliato #next, body.ingame .feedback.sbagliato #lesnext2, body.ingame .feedback.giusto #lesnext2 { background: var(--ac); color: var(--act); }
+.opt.fuera { display: none; }
+.feedback.prompt { margin: 0 0 14px; padding: 14px 16px 10px; }
+.feedback.prompt .verdict { margin-bottom: 4px; }
+.feedback.prompt .fb-hint { margin: 0 0 6px; font-size: 1.05rem; line-height: 1.45; }
+.feedback.prompt .row { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; gap: 4px 14px; margin-top: 2px; }
+body.ingame .feedback.prompt .row { flex-direction: row; }
+.feedback.prompt .row .tab { padding-left: 0; }
+.feedback.prompt .mia b.bad { text-decoration: underline wavy; text-decoration-thickness: 1.5px; text-underline-offset: 3px; background: none; padding: 0; }
+/* «Ver más»: lo tuyo ya está arriba, y las herramientas van de a dos */
+.mia ~ .fb-rest .diff.chosen > :not(.quees), .mia ~ .fb-rest .diag .diff { display: none; }
+.mia ~ .fb-rest .diff.chosen { font-size: 0; margin: 0; } .mia ~ .fb-rest .diff.chosen .quees { font-size: 1rem; }
+body.ingame .feedback:not(.prompt):not(.brief) .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; align-items: center; }
+body.ingame .feedback:not(.prompt):not(.brief) .row #next { grid-column: 1 / -1; }
+body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:not(.prompt):not(.brief) .row .btn:not(#next) { width: 100%; margin: 0; }
+/* El hueco, contestado: la palabra buena en su lugar */
+.stem .gap.lleno { display: inline; padding: 0 5px; margin: 0; min-width: 0; height: auto; border: 0; border-bottom: 3px solid var(--bien); border-radius: 5px 5px 0 0; background: color-mix(in srgb, var(--bien) 12%, transparent); color: var(--bien); font: inherit; }
+
+/* Enredos (enredos.js): los verbos que se pisan, en columnas */
+.enr-h, .enr-t tr { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; }
+.enr-h { position: sticky; top: calc(var(--hd, 60px)); z-index: 3; background: var(--suelo); padding: 8px 14px; border-bottom: 1.5px solid var(--fil); }
+.enr-h b { display: block; font-size: 1.12rem; } .enr-h small, .enr-t small { display: block; color: var(--gri); font-size: .92rem; font-weight: 400; }
+.enr-d { margin: 0; border-bottom: 1px solid var(--fil); } .enr-d summary { cursor: pointer; padding: 13px 2px; font-weight: 700; }
+.enr-t table, .enr-t tbody { display: block; width: 100%; } .enr-t tr { padding: 7px 14px; border-radius: 10px; } .enr-t tr:nth-child(odd) { background: color-mix(in srgb, var(--ac) 7%, transparent); }
+.enr-t td { display: block; padding: 0; } .enr-t td b { font-size: 1.14rem; }
+.enr-d .enr-t { padding-bottom: 12px; }
+.enr-claves ul { margin: 0; padding: 0; list-style: none; } .enr-claves li { padding: 9px 0; line-height: 1.45; border-top: 1px solid var(--fil); } .enr-claves li:first-child { border-top: 0; }
+.enr-claves h2 { margin: 0 0 4px; }
+.enr-mal p { margin: 4px 0; } .enr-mal b.bad { color: var(--mal); text-decoration: line-through; }
+.enr-claves details { border-top: 1px solid var(--fil); } .enr-claves summary { cursor: pointer; padding: 10px 0; font-weight: 700; color: var(--gri); }
+
+/* Viñetas (vinetas.js): un dibujo por verbo, y la letra que decide */
+.mapa-svg.vin .otro { opacity: .55; } .mapa-svg.vin .hueco { fill: var(--mapa-bg, #fff); stroke: var(--mapa-lm, #1a6fd8); stroke-width: 2.5; }
+.mapa-svg.vin .tinta { fill: none; stroke: var(--mapa-ink, #1f2630); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.mapa-svg.vin .mv { stroke-width: 3.5; stroke-linejoin: round; } .mapa-svg.vin.letra .mv { stroke-width: 6; }
+.enr-h .vin { width: 72px; max-width: 100%; margin: 0 0 4px; }
+.opt:has(.enop) { display: flex; align-items: center; } .opt .vin.enop { flex: none; display: inline-block; width: 58px; height: auto; vertical-align: middle; margin: -8px 12px -8px 0; background: var(--mapa-bg, #fff); border-radius: 8px; }
+.enr-claves li.con { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: center; } .enr-claves li .letra { width: 96px; }
+.enr-par { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 2px 0 10px; }
+.enr-par figure { margin: 0; padding: 6px 8px 8px; border-radius: 12px; text-align: center; background: var(--mapa-bg, var(--hoja)); box-shadow: 0 0 0 1.5px var(--fil); }
+.enr-par figure.si { box-shadow: 0 0 0 2px var(--bien); } .enr-par figure.no { opacity: .78; } .enr-par figure.no b { text-decoration: line-through; color: var(--mal); }
+.enr-par .vin { width: 86px; margin: 0 auto; } .enr-par figcaption { font-size: .98rem; line-height: 1.3; }
+.feedback.prompt .vin { float: right; width: 92px; margin: 0 0 4px 10px; }
+.mapa-svg.vin .pun { fill: none; stroke: var(--mapa-tr, #e0522b); stroke-width: 2.5; stroke-dasharray: 4 4; }
+/* Contrastes (contrastes.js): los grupos con su dibujo, la tabla y las listas de verbos */
+.enr-g { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 14px; } .enr-g > div { background: var(--mapa-bg, var(--hoja)); border-radius: 12px; padding: 8px 10px 10px; box-shadow: 0 0 0 1.5px var(--fil); }
+.enr-g .vin { width: 92px; margin: 0 0 4px; } .enr-g b, .enr-g small { display: block; } .enr-g small { color: var(--gri); line-height: 1.35; }
+.enr-m table { width: 100%; } .enr-m th { padding: 4px 2px; } .enr-m th .vin { width: 48px; margin: 0; } .enr-m td { padding: 7px 4px; font-size: .95rem; } .enr-m td small { color: var(--gri); }
+.enr-d summary:has(.vin) { display: flex; align-items: center; gap: 2px; } .enr-d summary .vin { flex: none; display: inline-block; width: 52px; height: auto; vertical-align: middle; margin: -6px 10px -6px 4px; }
+.enr-r { list-style: none; margin: 0 0 10px; padding: 0; } .enr-r li { display: grid; grid-template-columns: 1fr 1.15fr; gap: 10px; padding: 8px 2px; border-top: 1px solid var(--fil); line-height: 1.35; } .enr-r li > span:first-child { color: var(--gri); }
+.enr-r b { color: var(--ac); } .enr-r li > span:first-child b { color: var(--tin); } .enr-r .nada { opacity: .7; font-weight: 600; } .enr-r i { font-style: normal; font-weight: 650; }
+.mapa-svg.vin .claro { stroke: var(--mapa-bg, #fff); }
+.mapa-svg.vin .gm { fill: var(--gen-m, #2f6fd0); } .mapa-svg.vin .gf { fill: var(--gen-f, #d0433a); } .mapa-svg.vin .gn { fill: var(--gen-n, #2f9a55); }
+
+/* Claves (claves.js): la pregunta que decide, sus dibujos y con qué recordarla */
+.cl { margin: 12px 0 16px; padding: 14px 14px 12px; border-radius: 16px; background: var(--mapa-bg, var(--hoja)); box-shadow: 0 0 0 1.5px var(--fil); }
+.cl-q { margin: 0 0 10px; font-size: 1.12rem; font-weight: 700; line-height: 1.3; }
+.cl-g { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 10px; } .cl-g.n3 { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); }
+.cl-g figure { margin: 0; } .cl-g .vin { width: 92px; margin: 0 0 2px; } .cl-g.n3 .vin { width: 78px; }
+.cl-g b { display: block; line-height: 1.3; } .cl-g span + span, .cl-g b + span { display: block; color: var(--gri); font-size: .95rem; line-height: 1.3; }
+.cl-t { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--fil); line-height: 1.45; } .cl-t p { margin: 0; } .cl-t.con { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 12px; align-items: center; }
+.cl.plegada { padding: 0 14px; } .cl.plegada summary { cursor: pointer; padding: 11px 0; font-weight: 700; } .cl.plegada[open] { padding-bottom: 12px; }
+.enr-m table { table-layout: auto; } .enr-m td, .enr-m th { width: auto; } .enr-m td b { font-size: .92rem; letter-spacing: -.01em; } .enr-m th .vin { width: 44px; }
+.enr-m thead { display: block; } .enr-m tr { padding: 7px 8px; }
+.cl-t.sola { margin-top: 0; padding-top: 0; border-top: 0; }
+.prs .prp .prv { display: block; width: 58px; margin: 2px 0 0; } .prh .prv { width: 110px; margin: 0 0 6px; }
+.prs .prp.larga { font-size: 1.12rem; }

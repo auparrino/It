@@ -173,7 +173,7 @@ cl(13, 0, CP, "Comprei dois ___ (guarda-chuva) na feira.", "guarda-chuvas",
 # ===========================================================================
 # Comparar desde A1 y repaso tras la semana 19
 # ===========================================================================
-ch(4, 2, CM, "O Rio é ___ Niterói.", ["maior do que", "mais grande do que", "más grande que"],
+ch(4, 2, CM, "O Rio é ___ Niterói.", ["maior do que", "o maior do que", "maior de"],
    "maior do que",
    "«Más grande» es *maior*: «mais grande» no se usa así. *maior, menor, melhor, pior* ya son "
    "comparativos y no llevan *mais*.")
@@ -186,7 +186,7 @@ tr(4, 2, CM, "Lucas es mayor que yo.",
    "tamaño. Detrás de *que*, *eu*.")
 fx(4, 2, CM, "O açaí daqui é mais bom do que o de lá.", "mais bom", "melhor", "concordancia",
    "«Más bueno» no: *melhor*. Como *maior* y *pior*, ya es comparativo y no lleva *mais*.")
-ch(4, 2, CM, "Esse hotel é ___ do que o outro.", ["pior", "mais ruim", "peor"], "pior",
+ch(4, 2, CM, "Esse hotel é ___ do que o outro.", ["pior", "mau", "o pior"], "pior",
    "*ruim* → *pior* (peor). «Mais ruim» se oye, pero es error; «peor» es español.")
 cl(6, None, CM, "Minha irmã é ___ do que eu: ela tem vinte anos e eu, vinte e cinco.", "mais nova",
    "Para la edad: *mais novo / mais nova* (menor) y *mais velho / mais velha* (mayor). *menor do que "
@@ -206,7 +206,7 @@ fx(39, None, CM, "Ela fala português muito melhor do que mim.", "mim", "eu", "p
 cl(39, None, CM, "Não tenho ___ paciência quanto você.", "tanta",
    "Con sustantivo, *tanto* concuerda: *tanta paciência*, *tantos amigos*. Con adjetivo, *tão* "
    "invariable: *tão paciente quanto você*.")
-ch(51, None, CM, "O problema é ___ do que parecia.", ["maior", "mais grande", "mais maior"], "maior",
+ch(51, None, CM, "O problema é ___ do que parecia.", ["maior", "grande", "o maior"], "maior",
    "*grande* → *maior*. «Mais grande» es calco del español y «mais maior», doble comparativo.")
 tr(51, None, CM, "Es tan caro como en San Pablo.",
    _x(["É", "Está"], " tão caro ", ["quanto", "como"], " em São Paulo"),
@@ -220,7 +220,7 @@ ch(40, None, SP, "«Uma região paupérrima» es una región…",
    "*paupérrimo* es el superlativo culto de *pobre* (del latín *pauper*): pobrísimo. En la charla, "
    "*pobríssimo* o *muito pobre*.", prompt=SG)
 ch(40, None, SP, "Notícia de jornal: «O cantor, ___, lotou o estádio.»",
-   ["celebérrimo", "celebrissimo", "celébrimo"], "celebérrimo",
+   ["celebérrimo", "celebérrima", "celebérrimos"], "celebérrimo",
    "*célebre* → *celebérrimo* (famosísimo): superlativo en *-érrimo*, como *paupérrimo* y *libérrimo*. "
    "Es de la prensa y de los textos cultos.", prompt=EF)
 cl(51, None, SP, "O restaurante era ___ (caro, superlativo en -íssimo).", "caríssimo",
@@ -233,11 +233,11 @@ fx(51, None, SP, "É o bairro mais caro que a cidade.", "que a", "da", "preposic
 # ===========================================================================
 # Posición del adjetivo
 # ===========================================================================
-ch(19, 1, AP, "Ele tem dois metros de altura: é um ___.", ["homem grande", "grande homem", "gran homem"],
+ch(19, 1, AP, "Ele tem dois metros de altura: é um ___.", ["homem grande", "grande homem"],
    "homem grande",
    "Detrás, *grande* describe el tamaño: *um homem grande* (alto, grandote). Delante, valora: *um "
    "grande homem* (importante). «Gran» no existe.")
-ch(19, 1, AP, "Tiradentes é um herói nacional: foi um ___.", ["grande homem", "homem grande", "gran homem"],
+ch(19, 1, AP, "Tiradentes é um herói nacional: foi um ___.", ["grande homem", "homem grande"],
    "grande homem",
    "Delante, *grande* = gran, importante: *um grande homem*. Detrás sería «un hombre alto». Y en "
    "portugués no se apocopa: nunca «gran».")
@@ -274,7 +274,7 @@ ch(26, None, AP, "«Foi um simples erro.» Quiere decir que fue…",
 # ===========================================================================
 # Indefinidos: qualquer, cada, outro, vários, certo; tudo / todo
 # ===========================================================================
-ch(20, 0, IN, "___ pessoa pode entrar.", ["Qualquer", "Qualquier", "Cualquer"], "Qualquer",
+ch(20, 0, IN, "___ pessoa pode entrar.", ["Qualquer", "Quaisquer", "Todas"], "Qualquer",
    "*qualquer*: con *qu* y sin *i* final. No cambia de género: *qualquer homem*, *qualquer mulher*.")
 cl(20, 0, IN, "___ um paga o seu, tá?", "Cada",
    "*cada* no varía: *cada um*, *cada uma*, *cada dia*. Igual que en español.")
@@ -284,7 +284,7 @@ tr(20, 0, IN, "Quiero otra cerveza.",
    "mucho *mais uma*.")
 fx(20, 0, IN, "Já fui a Salvador vários vezes.", "vários", "várias", "concordancia",
    "*vários / várias* concuerda con el sustantivo: *vez* es femenino, *várias vezes*.")
-ch(20, 0, IN, "Estamos à disposição para ___ dúvidas.", ["quaisquer", "qualquers", "qualquer"], "quaisquer",
+ch(20, 0, IN, "Estamos à disposição para ___ dúvidas.", ["quaisquer", "qualquer", "cada"], "quaisquer",
    "El plural de *qualquer* es *quaisquer*: cambia en el medio (*qual → quais*). «Qualquers» no "
    "existe y «qualquer dúvidas» es error de concordancia.")
 cl(20, 0, TT, "___ bem? — ___ ótimo!", "Tudo | Tudo",
@@ -306,7 +306,7 @@ ch(20, 0, TT, "Choveu ___, de manhã até a noite.", ["o dia todo", "tudo o dia"
 tr(20, 0, TT, "Todo el mundo vino.",
    ["Todo mundo veio", "Veio todo mundo", "Todos vieram", "Vieram todos"],
    "En Brasil «todo el mundo» se dice *todo mundo*, sin artículo, y lleva el verbo en singular porque el núcleo es *mundo*. Con *todos*, el verbo va en plural.")
-ch(22, None, IN, "Me liga a ___ hora, tô em casa.", ["qualquer", "cualquer", "quaisquer"], "qualquer",
+ch(22, None, IN, "Me liga a ___ hora, tô em casa.", ["qualquer", "quaisquer", "qual"], "qualquer",
    "*qualquer hora*: en singular, *qualquer*. *quaisquer* es el plural, y va con plural: *quaisquer "
    "horas* (raro).")
 fx(22, None, TT, "Todo está pronto para a festa.", "Todo", "Tudo", "espanol",
@@ -330,7 +330,7 @@ tr(39, None, TT, "Estudié toda la noche.",
    _x(["Estudei", "Eu estudei"], [" a noite toda", " a noite inteira", " toda a noite"]),
    "«toda la noche» = *a noite toda* o *toda a noite* (el período entero). *toda noite* sería «cada "
    "noche».")
-ch(39, None, IN, "Esse remédio se vende em ___ farmácia.", ["qualquer", "quaisquer", "cualquier"], "qualquer",
+ch(39, None, IN, "Esse remédio se vende em ___ farmácia.", ["qualquer", "quaisquer", "todas"], "qualquer",
    "*qualquer farmácia*: singular. *quaisquer* solo va con plural (*quaisquer farmácias*).")
 
 # ===========================================================================
@@ -338,7 +338,7 @@ ch(39, None, IN, "Esse remédio se vende em ___ farmácia.", ["qualquer", "quais
 # ===========================================================================
 cl(12, 3, DM, "Vamos tomar um ___ (café, diminutivo)?", "cafezinho",
    "*café* termina en vocal tónica: *-zinho*. *cafezinho*, nunca «cafecito».")
-ch(12, 3, DM, "Só um ___, já volto!", ["minutinho", "minutito", "minutozinho"], "minutinho",
+ch(12, 3, DM, "Só um ___, já volto!", ["minutinho", "minutinhos", "miudinho"], "minutinho",
    "*minuto* termina en *-o* átona: se cambia por *-inho*, *minutinho*. «-ito» es español.")
 fx(12, 3, DM, "Volto rapidito, tá?", "rapidito", "rapidinho", "espanol",
    "El diminutivo portugués es *-inho*: *rapidinho* (enseguida). «-ito» no existe.")
@@ -349,7 +349,7 @@ tr(12, 3, DM, "Esperame un minutito.",
    "*minutinho* con *-inho*; el imperativo del habla lleva el pronombre adelante: *me espera*.")
 cl(14, None, DM, "Moro ___ (perto, diminutivo) da praia.", "pertinho",
    "El diminutivo también va con adverbios: *pertinho* (cerquita), *cedinho*, *agorinha*.")
-ch(14, None, DM, "casa → ___", ["casinha", "casita", "casazinha"], "casinha",
+ch(14, None, DM, "casa (chica) → ___", ["casinha", "casarão", "caseira"], "casinha",
    "*casa* termina en *-a* átona: se cambia por *-inha*. *-zinha* es tras vocal tónica o nasal "
    "(*cafezinho*, *pãozinho*).")
 tr(16, None, DM, "¿Me hacés un favorcito?",
@@ -409,7 +409,7 @@ tr(49, None, CL, "La directora me comunicó el resultado ayer.",
 # ===========================================================================
 fx(8, 0, IQ, "Qué linda essa praia!", "Qué", "Que", "ortografia",
    "Para exclamar, *que* sin tilde: *Que linda!*, *Que calor!* La tilde de «¡Qué…!» es del español.")
-ch(8, 0, IQ, "___ horas são?", ["Que", "Qué", "Quais"], "Que",
+ch(8, 0, IQ, "___ horas são?", ["Que", "O que", "Quais"], "Que",
    "*que* + sustantivo = «qué»: *Que horas são?* Sin tilde. *Quais horas* no se dice.")
 tr(8, 0, IQ, "¡Qué calor!",
    ["Que calor", "Nossa, que calor", "Que calor que está", "Está muito calor", "Está muito quente",
@@ -424,7 +424,7 @@ fx(12, None, IQ, "Qué bom que você veio!", "Qué", "Que", "ortografia",
 # ===========================================================================
 # Ordinales y fracciones
 # ===========================================================================
-ch(7, 0, NU, "Moro no ___ andar.", ["terceiro", "tercer", "três"], "terceiro",
+ch(7, 0, NU, "Moro no ___ andar.", ["terceiro", "três", "terço"], "terceiro",
    "Ordinal entero: *terceiro* (y *primeiro*). «Tercer» y «primer» son apócopes del español que el "
    "portugués no tiene.")
 cl(7, 0, NU, "É a ___ (1.ª) vez que estou no Brasil.", "primeira",
@@ -434,7 +434,7 @@ tr(7, 0, NU, "La mitad de la pizza es mía.",
    "«La mitad» se dice *a metade*, con *-de* como en *cidade*; nunca «mitade». *O meio* no es la mitad de una cantidad sino el centro de algo.")
 fx(7, 0, NU, "São Paulo tem doze milhões pessoas.", "milhões pessoas", "milhões de pessoas", "preposicion",
    "*milhão* es sustantivo y pide *de*: *doze milhões de pessoas*, como en español.")
-ch(7, 0, NU, "1/3 do bolo:", ["um terço", "um tercio", "um terceiro"], "um terço",
+ch(7, 0, NU, "1/3 do bolo:", ["um terço", "um terceiro", "três terços"], "um terço",
    "La fracción es *um terço*; *terceiro* es el ordinal (*o terceiro andar*). *um quarto* sirve para "
    "las dos.")
 cl(9, None, NU, "O banheiro fica no ___ (2.º) andar.", "segundo",

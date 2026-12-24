@@ -225,6 +225,7 @@ var review = Drills.buildReview(course, state, 20);
 ok(Array.isArray(review), "la cola de repaso es una lista");
 Object.keys(state.cards).filter(function (id) { return !Engine.retired(state.cards[id]); }).slice(0, 30).forEach(function (id) {
   state.cards[id].due = Date.now() - 1000;
+  state.cards[id].last = Date.now() - 11 * 86400000;         // (what was right the only time does not come back before ten days)
 });
 ok(Drills.dueCount(course, state) >= 30, "las fichas vencidas vuelven a la cola");
 
@@ -304,6 +305,8 @@ ok(Drills.dueCount(course, state) >= 30, "las fichas vencidas vuelven a la cola"
       n++;
       // una oración para armar: sus palabras y dos o tres piezas que compiten
       if (q.type === "tiles") { if (q.spare < 2 || words(q.tiles.join(" ")).length < words(it.answer).length + 2) far++; return; }
+      // la oración con un hueco: tres formas o más, y con la buena puesta es la oración
+      if (q.frase0) { if (q.options.length < 3 || words(q.stem.replace(/_{2,}/, q.answer)).join(" ") !== words(it.answer).join(" ")) { far++; console.log("  hueco: " + q.stem + " / " + q.answer); } return; }
       q.options.forEach(function (o) { if (o !== it.answer && shared(o, it.answer) < Math.ceil(words(it.answer).length / 3)) { far++; console.log("  lejana: " + it.answer + " / " + o); } });
     });
   });

@@ -42,9 +42,9 @@
     ],
     "vf": [
       ["Julián capisce il telegiornale ma non le chiacchiere dei colleghi.", "vero"],
-      ["Beppe consiglia di usare «fregarsene» con il capo per sembrare sinceri.", "falso"],
+      ["Beppe consiglia di usare «fregarsene» con il capo per sembrare sinceri.", "falso", "Fregarsene, per esempio, è molto espressivo ma poco diplomatico"],
       ["La vicina di Beppe ha appena perso il lavoro.", "non si dice"],
-      ["Secondo Beppe, a Julián servirà di più il passato remoto di questi verbi.", "falso"],
+      ["Secondo Beppe, a Julián servirà di più il passato remoto di questi verbi.", "falso", "ti servono più del passato remoto"],
       ["Julián ha già usato «me la cavo» con i suoi colleghi.", "non si dice"]
     ],
     "hunt": {

@@ -38,7 +38,7 @@ FIXED = {"chamo", "chama", "chamas", "gosto", "gosta", "gostaria", "obrigado", "
          "tudo", "bem", "prazer", "desculpe", "desculpa", "licença", "tchau", "oi", "olá",
          # expresiones fijas y formas que casi siempre son otra cosa
          # (sustantivos, contracciones): tomara que, há, deste, o trabalho
-         "tomara", "oxalá", "há", "deste", "desse", "neste", "nesse", "casa", "trabalho",
+         "tomara", "oxalá", "há", "deste", "desse", "neste", "nesse", "casa", "trabalho", "sonho",
          "passeio", "mate", "vira", "quer", "queres", "viras",
          # «em cima», «sobre a mesa», «o telefone», «onde fica» (explicado en la semana 1)
          "cima", "telefone", "fica", "sobre"}

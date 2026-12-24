@@ -83,7 +83,8 @@
         id: "capire:" + s.id + ":" + i, src: "lab", lab: "capire", group: s.id, week: x[2] || s.week,
         type: "choice", prompt: s.q, stem: x[0],
         options: s.opts.slice(), answer: x[1], accept: [x[1]],
-        note: s.h + " — " + s.body.replace(/\*\*/g, "")
+        // x[3]: the reason of this one; without it, the rule of the set
+        note: x[3] || s.h + " — " + s.body.replace(/\*\*/g, "")
       };
       BY_ID[it.id] = it;
     });
@@ -177,8 +178,10 @@
     var out = [card(g.h, g.body)];
     var pool = ids("capire:" + g.id + ":").filter(function (k) { return !week || !BY_ID[k].week || BY_ID[k].week <= week; });
     // unseen first, then the rest
-    shuffle(pool.filter(function (k) { return !cards[k]; })).concat(shuffle(pool.filter(function (k) { return cards[k]; })))
-      .slice(0, 10).forEach(function (k) { out.push(item(k)); });
+    // (six with the same answer at most: with eight of ten, the second one named is right without reading)
+    var lista = shuffle(pool.filter(function (k) { return !cards[k]; })).concat(shuffle(pool.filter(function (k) { return cards[k]; }))), veces = {}, van = [], quedan = [];
+    lista.forEach(function (k) { var a = item(k).answer; if (van.length < 10 && (veces[a] = (veces[a] || 0) + 1) <= 6) van.push(k); else quedan.push(k); });
+    shuffle(van.concat(quedan.slice(0, 10 - van.length))).forEach(function (k) { out.push(item(k)); });
     return out;
   }
 

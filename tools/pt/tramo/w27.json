@@ -32,15 +32,15 @@
     },
     "questions": [
       ["Qual é a ideia central da reportagem?", ["Mudar para o interior pode dar certo, mas exige preparação e expectativas realistas.", "As famílias que deixam as capitais quase sempre se arrependem e acabam voltando para lá.", "O trabalho remoto acabou com os problemas das cidades pequenas de Minas.", "Os psicólogos desaconselham qualquer mudança com filhos pequenos."], "Mudar para o interior pode dar certo, mas exige preparação e expectativas realistas."],
-      ["Por que o texto começa e termina falando da geladeira?", ["Para mostrar que a família gastou demais com a mudança.", "Porque ela simboliza as dificuldades iniciais que acabaram sendo resolvidas.", "Para criticar as casas mal construídas do interior.", "Porque Renata quer vendê-la antes de voltar a São Paulo."], "Porque ela simboliza as dificuldades iniciais que acabaram sendo resolvidas."],
+      ["Por que o texto começa e termina falando da geladeira?", ["Para mostrar que a família gastou demais com a mudança.", "Porque ela simboliza um problema que acabou sendo resolvido.", "Para criticar as casas mal construídas do interior.", "Porque Renata quer vendê-la antes de voltar a São Paulo."], "Porque ela simboliza um problema que acabou sendo resolvido."],
       ["Segundo Álvaro Tenório, qual deve ser a primeira pergunta de quem quer se mudar?", ["Quanto custa o aluguel na nova cidade.", "Se haverá boa internet e escola perto.", "O que a pessoa espera encontrar no novo lugar.", "Para qual cidade outros paulistanos foram."], "O que a pessoa espera encontrar no novo lugar."],
       ["No contexto, a expressão “depois da lua de mel” se refere a…", ["o período posterior ao casamento de Renata.", "o fim do encantamento inicial com a nova vida.", "as férias que a família tirou antes de se mudar.", "a época do ano em que chove mais em Minas."], "o fim do encantamento inicial com a nova vida."],
       ["Por que o psicólogo recomenda conversar com os moradores antigos?", ["Porque eles costumam oferecer aluguéis mais baratos aos recém-chegados da capital.", "Porque os outros paulistanos dão informações falsas.", "Porque é a única forma de ser convidado para as festas.", "Porque conhecem detalhes práticos que não aparecem nos anúncios."], "Porque conhecem detalhes práticos que não aparecem nos anúncios."]
     ],
     "vf": [
       ["A viagem de mudança de Renata durou menos de um dia.", "verdadeiro"],
-      ["Renata afirma que a vida no interior foi exatamente como ela imaginava.", "falso"],
-      ["Tenório sugere vender a casa na capital antes de fazer o período de teste.", "falso"],
+      ["Renata afirma que a vida no interior foi exatamente como ela imaginava.", "falso", "não foi o paraíso que eu tinha imaginado"],
+      ["Tenório sugere vender a casa na capital antes de fazer o período de teste.", "falso", "Alugue uma casa por alguns meses antes de vender tudo"],
       ["O marido de Renata também trabalha de forma remota.", "não se diz"],
       ["Renata admite que a família pode repensar a decisão no futuro.", "verdadeiro"]
     ],

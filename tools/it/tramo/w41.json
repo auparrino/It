@@ -83,16 +83,7 @@
         ],
         "Una stufetta elettrica lasciata accesa"
       ],
-      [
-        "Che cosa vuole sottolineare Loredana?",
-        [
-          "Che i soccorsi sono arrivati troppo tardi",
-          "Che l'emergenza ha fatto nascere una solidarietà insolita",
-          "Che l'anziano non dovrebbe vivere da solo",
-          "Che nel palazzo tutti si conoscono bene da anni"
-        ],
-        "Che l'emergenza ha fatto nascere una solidarietà insolita"
-      ]
+      ["Che cosa ricorda soprattutto l'infermiere?", ["Le urla della gente in strada", "Il buio che c'era nel corridoio", "Il freddo di quella notte", "Il rumore dei vetri rotti"], "Il buio che c'era nel corridoio"]
     ],
     "vf": [
       [
@@ -101,7 +92,8 @@
       ],
       [
         "I due soccorritori hanno trovato l'anziano svenuto in camera da letto.",
-        "falso"
+        "falso",
+        "I due hanno trovato l'anziano seduto per terra nel corridoio"
       ],
       [
         "Samuele conosceva già l'anziano prima dell'incendio.",
@@ -109,7 +101,8 @@
       ],
       [
         "L'anziano è ancora ricoverato in ospedale.",
-        "falso"
+        "falso",
+        "è stato dimesso ieri pomeriggio"
       ],
       [
         "Il sindaco incontrerà Samuele la settimana prossima.",

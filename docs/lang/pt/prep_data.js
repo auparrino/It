@@ -23,7 +23,7 @@
   root.PREP_DATA = {
     // «nos vemos»: también es otra palabra; en un texto no se abre sola
     dudosas: ["nos"], preps: [
-    { p: "de", week: 3, es: "de, desde (un lugar)",
+    { p: "de", vin: "p-de", week: 3, es: "de, desde (un lugar)",
       idea: "De dónde sale algo: su dueño, su origen, su materia, su comienzo.",
       caso: "",
       junta: [["o", "do"], ["a", "da"], ["os", "dos"], ["as", "das"], ["ele", "dele"], ["ela", "dela"], ["este", "deste", 10], ["esse", "desse", 10], ["aquele", "daquele", 10]],
@@ -54,7 +54,7 @@
         { s: "O resultado depende só ___ você.", a: "de", o: ["de", "em", "com"], u: 5, why: "*depender de*, como en castellano." }
       ] },
 
-    { p: "em", week: 3, es: "en",
+    { p: "em", vin: "p-en", week: 3, es: "en",
       idea: "Dentro de un marco: un lugar, un tiempo, un estado.",
       caso: "",
       junta: [["o", "no"], ["a", "na"], ["os", "nos"], ["as", "nas"], ["um", "num"], ["uma", "numa"], ["ele", "nele", 14], ["este", "neste", 10], ["esse", "nesse", 10], ["aquele", "naquele", 10]],
@@ -83,7 +83,7 @@
         { s: "Eu confio ___ minha médica.", a: "na", o: ["na", "da", "à"], u: 4, why: "*confiar em + a minha médica* = *na minha médica*." }
       ] },
 
-    { p: "a", week: 3, es: "a",
+    { p: "a", vin: "p-a", week: 3, es: "a",
       idea: "Un punto al que se llega o se apunta: un lugar, una hora, una persona.",
       caso: "",
       junta: [["o", "ao"], ["a", "à"], ["os", "aos"], ["as", "às"], ["aquele", "àquele", 10], ["aquela", "àquela", 10], ["aquilo", "àquilo", 10]],
@@ -115,7 +115,7 @@
         { s: "Dei o livro ___ ela ontem.", a: "a", o: ["a", "à", "na"], u: 5, why: "*ela* no lleva artículo: *a ela*, sin crase." }
       ] },
 
-    { p: "para", week: 9, es: "para, a (un destino)",
+    { p: "para", vin: "p-para", week: 9, es: "para, a (un destino)",
       idea: "Hacia dónde apunta algo: un destino, una meta, una persona, una fecha.",
       caso: "",
       junta: [],
@@ -143,7 +143,7 @@
         { s: "___ mim, esse é o melhor bar da Lapa.", a: "Para", o: ["Para", "A", "Em"], u: 4, why: "Tu opinión: *para mim*." }
       ] },
 
-    { p: "por", week: 3, es: "por",
+    { p: "por", vin: "p-por", week: 3, es: "por",
       idea: "Lo que se atraviesa para llegar a algo: un lugar, una causa, un medio, un precio.",
       caso: "",
       junta: [["o", "pelo"], ["a", "pela"], ["os", "pelos"], ["as", "pelas"]],
@@ -174,7 +174,7 @@
         { s: "A Ana está apaixonada ___ um músico.", a: "por", o: ["por", "de", "com"], u: 1, why: "«Enamorarse de» es *apaixonar-se por*; «enamorada de», *apaixonada por*." }
       ] },
 
-    { p: "com", week: 1, es: "con",
+    { p: "com", vin: "p-con", week: 1, es: "con",
       idea: "Dos cosas que van juntas: una persona y otra, o una persona y lo que siente, usa o lleva.",
       caso: "",
       junta: [["mim", "comigo", 16], ["ti", "contigo", 16], ["nós", "conosco", 16]],
@@ -202,7 +202,7 @@
         { s: "Ontem eu sonhei ___ você.", a: "com", o: ["com", "de", "em"], u: 4, why: "*sonhar com*, como «soñar con»." }
       ] },
 
-    { p: "sem", week: 6, es: "sin",
+    { p: "sem", vin: "rg-sin", week: 6, es: "sin",
       idea: "Lo que falta: es lo contrario de *com*.",
       caso: "",
       junta: [],
@@ -226,7 +226,7 @@
         { s: "A Bia lava a louça ___ que ninguém peça.", a: "sem", o: ["sem", "por", "em"], u: 2, why: "Nadie se lo pide: *sem que ninguém peça*." }
       ] },
 
-    { p: "até", week: 9, es: "hasta, incluso",
+    { p: "até", vin: "p-hasta", week: 9, es: "hasta, incluso",
       idea: "El límite: el último lugar, el último momento o lo último que esperabas.",
       caso: "",
       junta: [],
@@ -250,7 +250,7 @@
         { s: "Todo mundo dançou, ___ o meu avô, que nunca dança!", a: "até", o: ["até", "desde", "por"], u: 2, why: "Lo inesperado: *até o meu avô*." }
       ] },
 
-    { p: "sobre", week: 15, es: "sobre, acerca de",
+    { p: "sobre", vin: "p-sobre", week: 15, es: "sobre, acerca de",
       idea: "Algo que está por encima de otra cosa, o que la toma como tema.",
       caso: "",
       junta: [],
@@ -274,7 +274,7 @@
         { s: "O governo aumentou o imposto ___ os carros importados.", a: "sobre", o: ["sobre", "contra", "por"], u: 2, why: "A qué se aplica: *imposto sobre*." }
       ] },
 
-    { p: "entre", week: 7, es: "entre",
+    { p: "entre", vin: "p-entre", week: 7, es: "entre",
       idea: "En el medio: de dos lugares, de dos horas, de dos opciones, de un grupo.",
       caso: "",
       junta: [],
@@ -298,7 +298,7 @@
         { s: "___ as praias do Rio, qual você prefere?", a: "Entre", o: ["Entre", "Com", "A"], u: 2, why: "Una dentro de un conjunto: *entre as praias*." }
       ] },
 
-    { p: "desde", week: 9, es: "desde (un momento)",
+    { p: "desde", vin: "hasta-hoy", week: 9, es: "desde (un momento)",
       idea: "El punto de arranque de algo que sigue.",
       caso: "",
       junta: [],
@@ -322,7 +322,7 @@
         { s: "Eu faço o jantar, ___ que você lave a louça.", a: "desde", o: ["desde", "entre", "sobre"], u: 2, why: "Con tal de que laves: *desde que você lave*." }
       ] },
 
-    { p: "depois de", week: 9, es: "después de, tras",
+    { p: "depois de", vin: "despues", week: 9, es: "después de, tras",
       idea: "Lo que viene más tarde que otra cosa. En lo escrito, también *após*.",
       caso: "",
       junta: [["o", "depois do"], ["a", "depois da"], ["os", "depois dos"], ["as", "depois das"]],
@@ -346,7 +346,7 @@
         { s: "O hospital reabriu ___ dois anos de obras.", a: "após", o: ["após", "após de", "depois"], u: 2, why: "*Após* + sustantivo, sin *de*." }
       ] },
 
-    { p: "antes de", week: 9, es: "antes de",
+    { p: "antes de", vin: "ya-antes", week: 9, es: "antes de",
       idea: "Lo que viene más temprano que otra cosa.",
       caso: "",
       junta: [["o", "antes do"], ["a", "antes da"], ["os", "antes dos"], ["as", "antes das"]],
@@ -370,7 +370,7 @@
         { s: "Fale com o seu pai ___ seja tarde.", a: "antes que", o: ["antes que", "antes", "antes de"], u: 2, why: "«Antes de que sea» = *antes que seja*." }
       ] },
 
-    { p: "apesar de", week: 24, es: "a pesar de",
+    { p: "apesar de", vin: "aunque", week: 24, es: "a pesar de",
       idea: "Algo en contra que no alcanza para frenar lo otro.",
       caso: "",
       junta: [["o", "apesar do"], ["a", "apesar da"], ["os", "apesar dos"], ["as", "apesar das"], ["isso", "apesar disso"]],
@@ -394,7 +394,7 @@
         { s: "Ele é rico e, ___, só anda de ônibus.", a: "apesar disso", o: ["apesar disso", "apesar isso", "por isso"], u: 2, why: "No es la consecuencia de ser rico, es lo inesperado: *apesar disso*." }
       ] },
 
-    { p: "sob", week: 40, es: "bajo, debajo de",
+    { p: "sob", vin: "p-debajo", week: 40, es: "bajo, debajo de",
       idea: "Con algo por encima: un techo, una presión, una autoridad. Es de la lengua escrita.",
       caso: "",
       junta: [],
@@ -418,7 +418,7 @@
         { s: "___ vários aspectos, a vida no bairro melhorou.", a: "Sob", o: ["Sob", "Sobre", "Contra"], u: 2, why: "«En varios aspectos» = *sob vários aspectos*." }
       ] },
 
-    { p: "segundo, conforme", week: 43, es: "según",
+    { p: "segundo, conforme", vin: "cita", week: 43, es: "según",
       idea: "Lo que se dice o se hace siguiendo a otro: una fuente, un acuerdo, una regla.",
       caso: "",
       junta: [],

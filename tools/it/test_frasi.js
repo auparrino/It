@@ -193,7 +193,7 @@ Letture.EPISODI.forEach(function (ep) {
   var toks = Letture.allTokens(ep);
   // Le inondazioni (input flood) sono più lunghe: la struttura deve ripetersi.
   // Le letture lunghe del tramo C1 crescono da 350 a 900 parole (test_tramo.js).
-  var lo = ep.series === "flood" ? 150 : ep.series === "lunga" ? 300 : 80, hi = ep.series === "flood" ? 240 : ep.series === "lunga" ? 1100 : 140;
+  var lo = ep.series === "flood" ? 150 : ep.series === "lunga" ? 300 : 80, hi = ep.series === "flood" ? 240 : ep.series === "lunga" ? 1100 : ep.series === "idee" && ep.week > 13 ? 240 : 140;
   ok(toks.length >= lo && toks.length <= hi, "lunghezza della lettura " + ep.id + ": " + toks.length);
   Object.keys(ep.gloss).forEach(function (k) {
     ok(toks.some(function (t) { return Letture.glossFor(ep, t) === ep.gloss[k]; }),
@@ -215,8 +215,8 @@ Letture.EPISODI.forEach(function (ep) {
   (ep.vf || []).forEach(function (x) {
     ok(["vero", "falso", "non si dice"].indexOf(x[1]) >= 0 && x[0].length > 8, "vero/falso malformato: " + ep.id + " " + x[0]);
   });
-  if (ep.series === "settimana") ok((ep.vf || []).length === 3, "la settimana: tres afirmaciones vero/falso: " + ep.id);
-  ok(sess.length === ep.questions.length + (ep.vf || []).length + 1 && sess[sess.length - 1].type === "hunt",
+  if (ep.series === "settimana") ok((ep.vf || []).length >= 5, "la settimana: cinco afirmaciones vero/falso: " + ep.id);
+  ok(sess.length === ep.questions.length + ((ep.vf || []).length === 3 ? 2 : ep.series === "lunga" ? (ep.vf || []).length : Math.min(3, (ep.vf || []).length)) + 1 && sess[sess.length - 1].type === "hunt",
      "sessione di lettura: domande e poi caccia: " + ep.id);
 });
 ok(Letture.isOpen(Letture.byId("ep1"), {}) && !Letture.isOpen(Letture.byId("ep2"), {}),

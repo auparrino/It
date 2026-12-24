@@ -36,7 +36,7 @@
  },
  "questions": [
   ["Qual é o problema do Rafael?", ["Ele tem ciúme dos amigos da Júlia", "A Júlia tem ciúme das amigas do Rafael", "Ele quer terminar o namoro", "A Júlia vai se mudar"], "Ele tem ciúme dos amigos da Júlia"],
-  ["O que a Nanda sugere ao Rafael?", ["Que mande cem mensagens", "Que mande uma mensagem curta e peça um encontro", "Que espere a Júlia ligar", "Que converse com os amigos dela"], "Que mande uma mensagem curta e peça um encontro"],
+  ["O que a Nanda sugere ao Rafael?", ["Que mande cem mensagens", "Que peça um encontro", "Que espere a Júlia ligar", "Que converse com os amigos dela"], "Que peça um encontro"],
   ["Por que o Téo deve ir ao posto de saúde?", ["Porque sentiu tontura e enjoo", "Porque precisa fazer um curativo no joelho", "Porque brigou com a namorada", "Porque trabalha no posto"], "Porque sentiu tontura e enjoo"]
  ],
  "info": [

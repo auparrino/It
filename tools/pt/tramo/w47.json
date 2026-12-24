@@ -42,14 +42,14 @@
     },
     "questions": [
       [
-        "Qual é o objetivo principal do colunista?",
+        "Que benefício, segundo o autor, costuma ficar em segundo plano?",
         [
-          "Defender a implantação imediata e total da tarifa zero.",
-          "Mostrar que a tarifa zero é um delírio populista.",
-          "Deslocar o debate para a questão do financiamento.",
-          "Denunciar os lucros abusivos das empresas de ônibus da cidade."
+          "O do comércio local, que venderia mais.",
+          "O dos vereadores, que ganhariam votos.",
+          "O ambiental, difícil de medir em dinheiro.",
+          "O dos turistas, que circulariam melhor pela cidade."
         ],
-        "Deslocar o debate para a questão do financiamento."
+        "O ambiental, difícil de medir em dinheiro."
       ],
       [
         "No segundo parágrafo, o “círculo vicioso” se refere…",
@@ -99,7 +99,8 @@
       ],
       [
         "Para o autor, a tarifa zero deveria começar imediatamente em todas as linhas.",
-        "falso"
+        "falso",
+        "a implantação da gratuidade por etapas"
       ],
       [
         "O autor já foi vereador da cidade.",
@@ -111,7 +112,8 @@
       ],
       [
         "O texto afirma que hoje as empresas não arcam com nenhum custo do transporte dos funcionários.",
-        "falso"
+        "falso",
+        "que hoje já custeiam boa parte do vale-transporte"
       ]
     ],
     "hunt": {

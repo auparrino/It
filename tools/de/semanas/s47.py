@@ -55,8 +55,10 @@ WEEK = {
                 "tip": "Regla de bolsillo: **lo corto antes que lo largo**. Los pronombres (cortos) se adelantan a los sustantivos (largos).",
                 "more": ["*das* demostrativo (acentuado) se porta como un sustantivo: *Kannst du mir das erklären?* es perfecto, aunque con *es* sea *Kannst du es mir erklären?*"],
                 "q": [
-                    q("¿Cuál es correcta?", "Ich erkläre es dir.", ["Ich erkläre es dir.", "Ich erkläre dir es.", "Ich es dir erkläre."]),
-                    q("Con dos sustantivos, en el orden neutro, ¿qué va primero?", "el dativo", ["el dativo", "el acusativo", "el sujeto"]),
+                    q("¿Cuál es correcta?", "Ich erkläre es dir.", ["Ich erkläre es dir.", "Ich erkläre dir es.", "Ich es dir erkläre."],
+                      why="Con dos pronombres, primero la cosa: *es dir*. Con dos sustantivos es al revés."),
+                    q("Con dos sustantivos, en el orden neutro, ¿qué va primero?", "el dativo", ["el dativo", "el acusativo", "el sujeto"],
+                      why="Primero la persona y después la cosa: *Ich gebe dem Mann das Buch*."),
                 ],
             },
             {
@@ -71,8 +73,10 @@ WEEK = {
                 "warn": "Con un sujeto sustantivo las dos variantes existen (*Gestern hat mein Bruder mir geholfen* no está mal), pero la del pronombre adelante es la más natural. Con un sujeto **pronombre**, en cambio, el sujeto va primero: *Gestern hat **er mir** geholfen*.",
                 "tip": "El reflexivo *sich* también es un pronombre átono: *Hat sich der Minister entschuldigt?* suena mucho mejor que *Hat der Minister sich entschuldigt?*",
                 "q": [
-                    q("¿Cuál suena más natural?", "Morgen bringt es dir der Kurier.", ["Morgen bringt es dir der Kurier.", "Morgen bringt der Kurier dir es.", "Morgen bringt dir es der Kurier."]),
-                    q("Completá: *Dann hat ___ erklärt.* (ella, lo, a él)", "sie es ihm", ["sie es ihm", "sie ihm es", "ihm es sie"]),
+                    q("¿Cuál suena más natural?", "Morgen bringt es dir der Kurier.", ["Morgen bringt es dir der Kurier.", "Morgen bringt der Kurier dir es.", "Morgen bringt dir es der Kurier."],
+                      why="Los pronombres se adelantan al sujeto cuando es un sustantivo: *bringt es dir der Kurier*. Y *es* va antes que *dir*."),
+                    q("Completá: *Dann hat ___ erklärt.* (ella, lo, a él)", "sie es ihm", ["sie es ihm", "sie ihm es", "ihm es sie"],
+                      why="Pronombres: sujeto, acusativo, dativo. Al revés que con los sustantivos."),
                 ],
             },
             {
@@ -92,8 +96,10 @@ WEEK = {
                 "warn": "En castellano el tiempo suele ir al final: «Voy a Hamburgo mañana». En alemán va temprano: *Ich fahre morgen nach Hamburg*. *Ich fahre nach Hamburg morgen* suena a traducción.",
                 "tip": "La **dirección** (*wohin?*) está casi pegada al verbo: queda al final del campo medio, justo antes del participio o del infinitivo: *Ich bin gestern mit Freunden **ins Kino** gegangen.*",
                 "q": [
-                    q("Elegí el orden neutro.", "Ich bin gestern mit dem Rad zur Uni gefahren.", ["Ich bin gestern mit dem Rad zur Uni gefahren.", "Ich bin zur Uni mit dem Rad gestern gefahren.", "Ich bin mit dem Rad zur Uni gestern gefahren."]),
-                    q("¿Qué significa *Ka* en TeKaMoLo?", "kausal: ¿por qué?", ["kausal: ¿por qué?", "konzessiv: ¿a pesar de qué?", "Kasus: ¿qué caso?"]),
+                    q("Elegí el orden neutro.", "Ich bin gestern mit dem Rad zur Uni gefahren.", ["Ich bin gestern mit dem Rad zur Uni gefahren.", "Ich bin zur Uni mit dem Rad gestern gefahren.", "Ich bin mit dem Rad zur Uni gestern gefahren."],
+                      why="Cuándo, cómo, adónde: *gestern*, *mit dem Rad*, *zur Uni*."),
+                    q("¿Qué significa *Ka* en TeKaMoLo?", "kausal: ¿por qué?", ["kausal: ¿por qué?", "konzessiv: ¿a pesar de qué?", "Kasus: ¿qué caso?"],
+                      why="*Te-Ka-Mo-Lo*: temporal, kausal, modal, lokal. La causa va segunda, después del cuándo."),
                 ],
             },
             {
@@ -111,8 +117,10 @@ WEEK = {
                 "warn": "En castellano el *no* va siempre pegado delante del verbo. En alemán *nicht* no se pega al verbo conjugado: *Ich nicht kenne ihn* es imposible. Pensalo así: *nicht* viaja hacia el final hasta que choca con algo que «pertenece» al verbo.",
                 "tip": "Con el prefijo separable pasa lo mismo: *Sie kommt morgen **nicht mit**.* El prefijo es la segunda parte del verbo, así que *nicht* se queda delante.",
                 "q": [
-                    q("Elegí la oración correcta.", "Ich habe ihn gestern nicht gesehen.", ["Ich habe ihn gestern nicht gesehen.", "Ich nicht habe ihn gestern gesehen.", "Ich habe ihn gestern gesehen nicht."]),
-                    q("Elegí la oración correcta.", "Er interessiert sich nicht für Politik.", ["Er interessiert sich nicht für Politik.", "Er nicht interessiert sich für Politik.", "Er interessiert nicht sich für Politik."]),
+                    q("Elegí la oración correcta.", "Ich habe ihn gestern nicht gesehen.", ["Ich habe ihn gestern nicht gesehen.", "Ich nicht habe ihn gestern gesehen.", "Ich habe ihn gestern gesehen nicht."],
+                      why="*nicht* va casi al final, justo antes del participio. Nunca delante del verbo conjugado."),
+                    q("Elegí la oración correcta.", "Er interessiert sich nicht für Politik.", ["Er interessiert sich nicht für Politik.", "Er nicht interessiert sich für Politik.", "Er interessiert nicht sich für Politik."],
+                      why="*nicht* va antes del objeto con preposición, *für Politik*, y después de *sich*."),
                 ],
             },
             {
@@ -127,8 +135,10 @@ WEEK = {
                 "warn": "«Sino» después de una negación es *sondern*, no *aber*: *nicht heute, **sondern** morgen*. *aber* es «pero»: *Das Hotel ist nicht billig, aber schön.*",
                 "tip": "Comparalo: *Ich fahre morgen **nicht** nach Berlin* (no viajo) vs. *Ich fahre **nicht morgen** nach Berlin* (viajo, pero otro día). Un cambio de lugar, otro significado.",
                 "q": [
-                    q("Completá: *Ich habe nicht dich gemeint, ___ ihn.*", "sondern", ["sondern", "aber", "sonst"]),
-                    q("¿Qué niega *Ich fahre nicht morgen nach Berlin*?", "solo el día", ["solo el día", "el viaje entero", "el destino"]),
+                    q("Completá: *Ich habe nicht dich gemeint, ___ ihn.*", "sondern", ["sondern", "aber", "sonst"],
+                      why="«No a vos, sino a él»: después de una negación que se corrige, *sondern*."),
+                    q("¿Qué niega *Ich fahre nicht morgen nach Berlin*?", "solo el día", ["solo el día", "el viaje entero", "el destino"],
+                      why="*nicht* está pegado a *morgen*: niega eso y nada más. Para negar el viaje iría *morgen nicht*."),
                 ],
             },
             {
@@ -143,8 +153,10 @@ WEEK = {
                 "warn": "Si traducís palabra por palabra, el objeto queda pegado al verbo conjugado y el foco se pierde. En alemán, lo que querés destacar va **lo más atrás posible** del campo medio: el final es el lugar del énfasis.",
                 "tip": "Por eso, aunque con dos sustantivos el orden neutro sea dativo – acusativo, *Ich habe das Buch einem Kollegen geliehen* es perfecto: el libro ya es conocido; lo nuevo es a quién.",
                 "q": [
-                    q("¿Qué es lo nuevo en *Ich habe das Geld gestern meiner Schwester gegeben*?", "a quién se la di", ["a quién se la di", "qué di", "cuándo la di"]),
-                    q("¿Dónde va el foco en el campo medio?", "al final, antes del verbo final", ["al final, antes del verbo final", "justo después del verbo conjugado", "siempre en el Vorfeld"]),
+                    q("¿Qué es lo nuevo en *Ich habe das Geld gestern meiner Schwester gegeben*?", "a quién se la di", ["a quién se la di", "qué di", "cuándo la di"],
+                      why="Lo nuevo va al final: *meiner Schwester*. *das Geld* va temprano porque ya se sabía."),
+                    q("¿Dónde va el foco en el campo medio?", "al final, antes del verbo final", ["al final, antes del verbo final", "justo después del verbo conjugado", "siempre en el Vorfeld"],
+                      why="Lo conocido va adelante y lo nuevo, al final. El Vorfeld suele llevar lo que ya se nombró."),
                 ],
             },
             {
@@ -162,8 +174,10 @@ WEEK = {
                     "El *es* de relleno ocupa el Vorfeld cuando querés presentar algo nuevo sin poner nada adelante: *Es kamen viele Gäste.* Si otro elemento ocupa el lugar, desaparece: *Gestern kamen viele Gäste.* El verbo concuerda con el sujeto real (*Gäste* → *kamen*).",
                 ],
                 "q": [
-                    q("¿Cuál está bien?", "Den Kuchen hat meine Oma gebacken.", ["Den Kuchen hat meine Oma gebacken.", "Den Kuchen hat ihn meine Oma gebacken.", "Den Kuchen meine Oma hat gebacken."]),
-                    q("¿Qué pasa con el *es* de *Es kamen viele Gäste* si empezás con *Gestern*?", "desaparece", ["desaparece", "va detrás del verbo", "va al final"]),
+                    q("¿Cuál está bien?", "Den Kuchen hat meine Oma gebacken.", ["Den Kuchen hat meine Oma gebacken.", "Den Kuchen hat ihn meine Oma gebacken.", "Den Kuchen meine Oma hat gebacken."],
+                      why="Adelante entra una sola cosa, y no se repite con un pronombre. Segundo va el verbo."),
+                    q("¿Qué pasa con el *es* de *Es kamen viele Gäste* si empezás con *Gestern*?", "desaparece", ["desaparece", "va detrás del verbo", "va al final"],
+                      why="Ese *es* solo guarda el primer lugar. Si lo toma *Gestern*, ya no hace falta."),
                 ],
             },
             {
@@ -178,8 +192,10 @@ WEEK = {
                 "warn": "Meter todo dentro del corchete verbal es correcto pero pesado: *Ich habe gestern einen Mann, der dich kennt, getroffen.* Con una relativa larga, el verbo queda lejísimos; en el Nachfeld se lee mucho mejor.",
                 "tip": "La *Ausklammerung* del último ejemplo es típica de la lengua oral y de los titulares; en un texto formal, mejor dentro: *Wir haben lange über die Zukunft des Projekts diskutiert.*",
                 "q": [
-                    q("¿Qué suena más natural?", "Ich habe ihn öfter angerufen als dich.", ["Ich habe ihn öfter angerufen als dich.", "Ich habe als dich ihn öfter angerufen.", "Ich habe ihn öfter als angerufen dich."]),
-                    q("¿Qué va normalmente en el Nachfeld?", "una relativa larga", ["una relativa larga", "un pronombre átono", "el sujeto"]),
+                    q("¿Qué suena más natural?", "Ich habe ihn öfter angerufen als dich.", ["Ich habe ihn öfter angerufen als dich.", "Ich habe als dich ihn öfter angerufen.", "Ich habe ihn öfter als angerufen dich."],
+                      why="La comparación con *als* sale afuera, detrás del participio. En el medio traba la oración."),
+                    q("¿Qué va normalmente en el Nachfeld?", "una relativa larga", ["una relativa larga", "un pronombre átono", "el sujeto"],
+                      why="Una relativa larga pesa: se deja para después del verbo final. Un pronombre va siempre temprano."),
                 ],
             },
         ],
@@ -235,8 +251,8 @@ WEEK = {
         ty(1, "Negá toda la oración.", "Ich habe den Film gesehen.", "Ich habe den Film nicht gesehen.", note="Después del objeto, antes del participio."),
         ty(1, "Negá toda la oración.", "Er wartet auf seine Freundin.", "Er wartet nicht auf seine Freundin.", note="*nicht* va antes del objeto con preposición (*auf …*)."),
         ty(1, "Negá toda la oración.", "Sie kommt morgen mit.", "Sie kommt morgen nicht mit.", note="Después del tiempo, antes del prefijo separable."),
-        tr(1, "Mañana voy en tren a Berlín.", "Ich fahre morgen mit dem Zug nach Berlin.", ["Ich fahre morgen mit dem Zug nach Berlin.", "Morgen fahre ich mit dem Zug nach Berlin."], "Te – Mo – Lo: el tiempo temprano, el destino al final."),
-        tr(1, "No lo hice yo, sino mi hermano.", "Nicht ich habe das gemacht, sondern mein Bruder.", V("Nicht ich habe das gemacht, sondern mein Bruder.", "Nicht ich habe es gemacht, sondern mein Bruder.", "Das habe nicht ich gemacht, sondern mein Bruder."), "Negación de una parte: *nicht* delante de *ich*, y *sondern*."),
+        tr(1, "Mañana voy en tren a Berlín.", "Ich fahre morgen mit dem Zug nach Berlin.", ["Ich fahre morgen mit dem Zug nach Berlin.", "Morgen fahre ich mit dem Zug nach Berlin.", "Ich fahre morgen mit der Bahn nach Berlin.", "Morgen fahre ich mit der Bahn nach Berlin."], "Te – Mo – Lo: el tiempo temprano, el destino al final."),
+        tr(1, "No lo hice yo, sino mi hermano.", "Nicht ich habe das gemacht, sondern mein Bruder.", V("Nicht ich habe das gemacht, sondern mein Bruder.", "Nicht ich habe es gemacht, sondern mein Bruder.", "Das habe nicht ich gemacht, sondern mein Bruder.") + ["Das war nicht ich, sondern mein Bruder.", "Nicht ich war das, sondern mein Bruder."] + ["Nicht ich war es, sondern mein Bruder."], "Negación de una parte: *nicht* delante de *ich*, y *sondern*."),
         tr(1, "No me interesa el fútbol.", "Ich interessiere mich nicht für Fußball.", ["Ich interessiere mich nicht für Fußball.", "Fußball interessiert mich nicht.", "Für Fußball interessiere ich mich nicht.", "Mich interessiert Fußball nicht."], "*nicht* antes del objeto con preposición."),
         # parte 2 — foco, Vorfeld y Nachfeld
         ch(2, "¿Qué es correcto?", "(La película ya la vi.)", "Den Film habe ich schon gesehen.", ["Den Film habe ich schon gesehen.", "Den Film habe ich ihn schon gesehen.", "Den Film ich habe schon gesehen."], "En alemán no se duplica el objeto adelantado («la película **la** vi»)."),

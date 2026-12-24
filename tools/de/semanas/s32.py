@@ -68,8 +68,10 @@ WEEK = {
                 "warn": "No traduzcas el verbo del castellano: «tomar una decisión» no es *eine Entscheidung nehmen* sino ***treffen***; «hacer una pregunta» no es *eine Frage machen* sino ***stellen***.",
                 "tip": "Anotá siempre la pareja completa, con artículo y preposición: *die Entscheidung — treffen*, *die Frage — stellen*.",
                 "q": [
-                    q("Completá: *Wir müssen eine Entscheidung ___.*", "treffen", ["treffen", "nehmen", "machen"]),
-                    q("¿Qué verbo simple equivale a *eine Frage stellen*?", "fragen", ["fragen", "stellen", "antworten"]),
+                    q("Completá: *Wir müssen eine Entscheidung ___.*", "treffen", ["treffen", "nehmen", "machen"],
+                      why="La pareja es fija: *eine Entscheidung treffen*. El «tomar» castellano no se traduce con *nehmen*."),
+                    q("¿Qué verbo simple equivale a *eine Frage stellen*?", "fragen", ["fragen", "stellen", "antworten"],
+                      why="El significado está en el sustantivo, *die Frage*: el verbo simple es *fragen*. *stellen* acá casi no dice nada."),
                 ],
             },
             {
@@ -85,8 +87,10 @@ WEEK = {
                 "warn": "*Das kommt in Frage nicht* está mal: *nicht* va **antes** de la frase fija, nunca después. Y *Er hat nicht eine Entscheidung getroffen* suena raro: con *eine*, la negación normal es *keine*.",
                 "tip": "Pensá la Nomen-Verb-Verbindung como un verbo separable largo: *Bescheid … sagen* se comporta igual que *an … rufen*.",
                 "q": [
-                    q("¿Cuál es correcta?", "Das kommt nicht in Frage.", ["Das kommt nicht in Frage.", "Das kommt in Frage nicht.", "Das nicht kommt in Frage."]),
-                    q("Completá: *Wir haben noch ___ Entscheidung getroffen.*", "keine", ["keine", "nicht", "kein"]),
+                    q("¿Cuál es correcta?", "Das kommt nicht in Frage.", ["Das kommt nicht in Frage.", "Das kommt in Frage nicht.", "Das nicht kommt in Frage."],
+                      why="*in Frage* cierra la expresión, como un prefijo: el *nicht* va justo antes."),
+                    q("Completá: *Wir haben noch ___ Entscheidung getroffen.*", "keine", ["keine", "nicht", "kein"],
+                      why="*Entscheidung* es un sustantivo sin artículo, y femenino: *keine*."),
                 ],
             },
             {
@@ -111,8 +115,10 @@ WEEK = {
                 ],
                 "warn": "Aunque en castellano digas «tomar», no siempre es *nehmen*: «tomar una decisión» es *treffen*. Y al revés: *Rücksicht nehmen* no se traduce con «tomar» sino con «tener consideración».",
                 "q": [
-                    q("Completá: *Bitte nehmen Sie Rücksicht ___ die Nachbarn.*", "auf", ["auf", "an", "für"]),
-                    q("*Das nimmt viel Zeit in Anspruch* significa…", "Eso lleva mucho tiempo.", ["Eso lleva mucho tiempo.", "Eso ahorra mucho tiempo.", "Eso reclama por el tiempo."]),
+                    q("Completá: *Bitte nehmen Sie Rücksicht ___ die Nachbarn.*", "auf", ["auf", "an", "für"],
+                      why="*Rücksicht nehmen* va con *auf* y acusativo."),
+                    q("*Das nimmt viel Zeit in Anspruch* significa…", "Eso lleva mucho tiempo.", ["Eso lleva mucho tiempo.", "Eso ahorra mucho tiempo.", "Eso reclama por el tiempo."],
+                      why="*in Anspruch nehmen* es ocupar, insumir. No hay reclamo: reclamar por algo es *sich beschweren über*."),
                 ],
             },
             {
@@ -135,8 +141,10 @@ WEEK = {
                 "warn": "*in Frage kommen* y *in Frage stellen* **no** son un par: *Das kommt in Frage* = «es una opción, es posible»; *Er stellt den Plan in Frage* = «pone en duda el plan». *Das kommt nicht in Frage!* es un «¡ni hablar!» muy usado.",
                 "tip": "Las contracciones son fijas: *zur* (zu der), *zum* (zu dem). Y *in Frage* también se escribe junto: *infrage*; las dos formas están bien.",
                 "q": [
-                    q("Completá: *Der Drucker ___ allen zur Verfügung.*", "steht", ["steht", "stellt", "liegt"]),
-                    q("*Sie stellt den Plan in Frage* significa…", "Pone en duda el plan.", ["Pone en duda el plan.", "Pregunta por el plan.", "El plan es una opción."]),
+                    q("Completá: *Der Drucker ___ allen zur Verfügung.*", "steht", ["steht", "stellt", "liegt"],
+                      why="*zur Verfügung stehen* es estar disponible. *stellen* sería ponerla a disposición de alguien."),
+                    q("*Sie stellt den Plan in Frage* significa…", "Pone en duda el plan.", ["Pone en duda el plan.", "Pregunta por el plan.", "El plan es una opción."],
+                      why="*in Frage stellen* es cuestionar. Preguntar por el plan sería *nach dem Plan fragen*."),
                 ],
             },
             {
@@ -151,8 +159,10 @@ WEEK = {
                 "warn": "*Sag mich Bescheid* es un error típico: la persona va en dativo, *mir*. Y no lleva artículo: nada de «einen Bescheid sagen». Con artículo, *der Bescheid* es otra cosa: la **resolución oficial** que te manda una oficina pública (*Ich habe einen Bescheid vom Amt bekommen*).",
                 "more": ["Más formal que *Bescheid sagen*: *jemanden in Kenntnis setzen* (poner a alguien en conocimiento). En un mail: *Bitte setzen Sie mich in Kenntnis, sobald…*"],
                 "q": [
-                    q("Completá: *Sag ___ bitte Bescheid!*", "mir", ["mir", "mich", "zu mir"]),
-                    q("*Ich weiß Bescheid* significa…", "Estoy al tanto.", ["Estoy al tanto.", "Te aviso.", "Recibí una resolución."]),
+                    q("Completá: *Sag ___ bitte Bescheid!*", "mir", ["mir", "mich", "zu mir"],
+                      why="A quien le avisás va en dativo: *Sag mir Bescheid*, como *sag mir etwas*. *mich* es acusativo."),
+                    q("*Ich weiß Bescheid* significa…", "Estoy al tanto.", ["Estoy al tanto.", "Te aviso.", "Recibí una resolución."],
+                      why="*Bescheid wissen* es estar enterado. Avisar es *Bescheid sagen* o *Bescheid geben*."),
                 ],
             },
             {
@@ -172,8 +182,10 @@ WEEK = {
                 ],
                 "warn": "No las metas en una charla con amigos: *Ich treffe heute die Entscheidung, Pizza zu essen* suena a acta de directorio. En la oficina y por escrito, en cambio, son lo normal.",
                 "q": [
-                    q("¿Cuál suena más formal?", "Wir treffen morgen eine Entscheidung.", ["Wir treffen morgen eine Entscheidung.", "Wir entscheiden morgen.", "Morgen entscheiden wir."]),
-                    q("Completá: *Das Gesetz tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Frage"]),
+                    q("¿Cuál suena más formal?", "Wir treffen morgen eine Entscheidung.", ["Wir treffen morgen eine Entscheidung.", "Wir entscheiden morgen.", "Morgen entscheiden wir."],
+                      why="Un sustantivo con un verbo vacío, *eine Entscheidung treffen*, suena a acta. *entscheiden* es de todos los días."),
+                    q("Completá: *Das Gesetz tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Frage"],
+                      why="Una ley *tritt in Kraft*, entra en vigor. *in Gang* se pone algo en marcha, e *in Frage*, en duda."),
                 ],
             },
             {
@@ -197,8 +209,10 @@ WEEK = {
                 ],
                 "warn": "*einen Beschluss fassen*, no *machen*. *Einwand* va con *erheben* o *vorbringen* (*einen Einwand machen* existe, pero es más flojo y coloquial). Fijate también en el caso: *etwas **auf die** Tagesordnung setzen* (acusativo, movimiento) pero *Das steht **auf der** Tagesordnung* (dativo, lugar), como en la semana 14.",
                 "q": [
-                    q("Completá: *Der Vorstand hat einen Beschluss ___.*", "gefasst", ["gefasst", "gemacht", "genommen"]),
-                    q("Completá: *Wer führt heute das ___?*", "Protokoll", ["Protokoll", "Beschluss", "Bescheid"]),
+                    q("Completá: *Der Vorstand hat einen Beschluss ___.*", "gefasst", ["gefasst", "gemacht", "genommen"],
+                      why="*einen Beschluss* se *fasst*; *eine Entscheidung* se *trifft*. Decir lo mismo con *machen* suena a traducción."),
+                    q("Completá: *Wer führt heute das ___?*", "Protokoll", ["Protokoll", "Beschluss", "Bescheid"],
+                      why="*das Protokoll führen* es levantar el acta. *der Beschluss* es la resolución, y no va con *das*."),
                 ],
             },
         ],
@@ -233,10 +247,10 @@ WEEK = {
         cz(0, "Escribí el verbo que falta.", "Ich möchte eine Frage ___.", "stellen", note="*eine Frage stellen*: con el modal, el verbo va al final en infinitivo."),
         cz(0, "Escribí el participio de *treffen*.", "Wir haben gestern eine Entscheidung ___.", "getroffen", note="*treffen – traf – getroffen*."),
         cz(0, "Escribí la forma de *machen*.", "Mein Kollege ___ immer gute Vorschläge.", "macht", note="*einen Vorschlag machen*; acá en plural: *Vorschläge machen*."),
-        cz(0, "Escribí la negación.", "Das kommt ___ in Frage!", "nicht", note="Frase fija con preposición → *nicht*."),
+        cz(0, "Escribí la negación (no).", "Das kommt ___ in Frage!", "nicht", note="Frase fija con preposición → *nicht*."),
         cz(0, "Escribí la negación.", "Er hat mir ___ Antwort gegeben.", "keine", note="*eine Antwort* → *keine Antwort*."),
-        tr(0, "Tenemos que tomar una decisión.", "Wir müssen eine Entscheidung treffen.", note="*treffen* va al final, en infinitivo, por el modal."),
-        tr(0, "¿Puedo hacer una pregunta?", "Darf ich eine Frage stellen?", ["Darf ich eine Frage stellen?", "Kann ich eine Frage stellen?"], "*eine Frage stellen*, nunca *machen*."),
+        tr(0, "Tenemos que tomar una decisión.", "Wir müssen eine Entscheidung treffen.", ["Wir müssen eine Entscheidung treffen.", "Wir müssen uns entscheiden."], note="*treffen* va al final, en infinitivo, por el modal."),
+        tr(0, "¿Puedo hacer una pregunta?", "Darf ich eine Frage stellen?", ["Darf ich eine Frage stellen?", "Kann ich eine Frage stellen?", "Darf ich etwas fragen?", "Darf ich Sie etwas fragen?", "Darf ich dich etwas fragen?", "Dürfte ich eine Frage stellen?"], "*eine Frage stellen*, nunca *machen*."),
         ty(0, "Escribí la Nomen-Verb-Verbindung, en infinitivo.", "«dar una respuesta»", "eine Antwort geben", ["eine Antwort geben", "Antwort geben"], "*eine Antwort geben* = *antworten*."),
         # parte 1 — las más usadas
         ch(1, "Elegí el verbo.", "Bitte ___ Sie Rücksicht auf die Kollegen.", "nehmen", ["nehmen", "geben", "machen"], "*Rücksicht nehmen auf* + acusativo."),
@@ -254,7 +268,7 @@ WEEK = {
         cz(1, "Escribí el verbo en presente (el proyecto arranca).", "Endlich ___ das Projekt in Gang.", "kommt", note="Arranca solo, sin agente: *in Gang kommen*."),
         tr(1, "Avisame, por favor.", "Sag mir bitte Bescheid.", ["Sag mir bitte Bescheid.", "Bitte sag mir Bescheid.", "Sag mir Bescheid.", "Gib mir bitte Bescheid.", "Bitte gib mir Bescheid.", "Gib mir Bescheid."], "*Bescheid sagen/geben* + dativo, sin artículo."),
         tr(1, "La sala está a su disposición.", "Der Raum steht Ihnen zur Verfügung.", ["Der Raum steht Ihnen zur Verfügung.", "Der Saal steht Ihnen zur Verfügung.", "Der Raum steht zu Ihrer Verfügung.", "Der Saal steht zu Ihrer Verfügung.", "Der Sitzungsraum steht Ihnen zur Verfügung."], "La sala «está»: *zur Verfügung stehen* + dativo."),
-        tr(1, "Eso no es una opción.", "Das kommt nicht in Frage.", ["Das kommt nicht in Frage.", "Das kommt nicht infrage."], "*in Frage* o *infrage*: las dos grafías valen."),
+        tr(1, "Eso no es una opción.", "Das kommt nicht in Frage.", ["Das kommt nicht in Frage.", "Das kommt nicht infrage.", "Das ist keine Option."], "*in Frage* o *infrage*: las dos grafías valen."),
         ty(1, "Escribí el sustantivo, con artículo.", "«la consideración» (*___ nehmen auf*)", "die Rücksicht", note="*Rücksicht nehmen auf* + acusativo. " + MAY),
         # parte 2 — en la reunión
         ch(2, "Elegí el participio.", "Am Ende hat der Vorstand einen Beschluss ___.", "gefasst", ["gefasst", "gemacht", "genommen"], "*einen Beschluss fassen* = tomar una resolución."),

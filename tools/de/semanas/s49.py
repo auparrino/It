@@ -52,11 +52,13 @@ WEEK = {
                     ["Häufig *wird behauptet*, dass Zweisprachigkeit Kinder überfordert.", "A menudo se afirma que el bilingüismo sobreexige a los chicos."],
                     ["Im Folgenden *werden* die wichtigsten Ergebnisse *dargestellt*.", "A continuación se presentan los resultados más importantes."],
                 ],
-                "warn": "En castellano, el «se» impersonal no concuerda siempre con nada. En alemán, si hay un sujeto en plural, el verbo va en plural: *Im Folgenden **werden** die Ergebnisse dargestellt* (no *wird*).",
+                "warn": "Concuerda igual que «se presenta**n** los resultados»: si el sujeto está en plural, el verbo va en plural: *Im Folgenden **werden** die Ergebnisse dargestellt* (no *wird*).",
                 "tip": "*man* no está prohibido (*Man kann feststellen, dass …*), pero un texto lleno de *man* suena a redacción escolar. Alterná con la pasiva y con *sich lassen*.",
                 "q": [
-                    q("Completá: *___ wird angenommen, dass die Zahl steigt.*", "Es", ["Es", "Man", "Das"]),
-                    q("Completá: *Im Folgenden ___ zwei Modelle verglichen.*", "werden", ["werden", "wird", "ist"]),
+                    q("Completá: *___ wird angenommen, dass die Zahl steigt.*", "Es", ["Es", "Man", "Das"],
+                      why="Con pasiva y sin sujeto, el primer lugar lo llena *es*. *man* pediría el verbo activo: *Man nimmt an*."),
+                    q("Completá: *Im Folgenden ___ zwei Modelle verglichen.*", "werden", ["werden", "wird", "ist"],
+                      why="El sujeto es *zwei Modelle*, plural: *werden verglichen*. *Im Folgenden* solo ocupa el lugar."),
                 ],
             },
             {
@@ -71,8 +73,10 @@ WEEK = {
                 "warn": "*Der Text handelt sich um …* está mal. O *Der Text **handelt von** …* (trata de, cuenta), o *Bei dem Text **handelt es sich um** einen Essay* (el texto es un ensayo). En *sich handeln um*, el sujeto es siempre *es*.",
                 "tip": "No las confundas: *In dem Text geht es um …* dice el **tema** (el texto trata de…); *Bei dem Text handelt es sich um …* dice **qué es** (el texto es un ensayo, una carta…). Las dos sirven en un trabajo escrito.",
                 "q": [
-                    q("Completá: *Bei dem Artikel handelt ___ sich um eine Glosse.*", "es", ["es", "er", "man"]),
-                    q("¿Cuál es correcta?", "Der Roman handelt von einer Familie in Wien.", ["Der Roman handelt von einer Familie in Wien.", "Der Roman handelt sich um eine Familie in Wien.", "Der Roman handelt es um eine Familie in Wien."]),
+                    q("Completá: *Bei dem Artikel handelt ___ sich um eine Glosse.*", "es", ["es", "er", "man"],
+                      why="*sich handeln um* tiene siempre el mismo sujeto, *es*. Con *er* o *man* no existe."),
+                    q("¿Cuál es correcta?", "Der Roman handelt von einer Familie in Wien.", ["Der Roman handelt von einer Familie in Wien.", "Der Roman handelt sich um eine Familie in Wien.", "Der Roman handelt es um eine Familie in Wien."],
+                      why="Un libro *handelt von*. *sich handeln um* no admite otro sujeto que *es*."),
                 ],
             },
             {
@@ -88,8 +92,10 @@ WEEK = {
                 ],
                 "warn": "*Es sei* no es «es sea» ni un subjuntivo de duda: es una orden suave, impersonal, típica del registro escrito. En el habla nadie dice *Man beachte*.",
                 "q": [
-                    q("Completá: *Es ___ darauf hingewiesen, dass …*", "sei", ["sei", "wäre", "würde"]),
-                    q("¿Qué significa *Man beachte Tabelle 3*?", "Obsérvese la tabla 3.", ["Obsérvese la tabla 3.", "Se respetó la tabla 3.", "Uno debería haber mirado la tabla 3."]),
+                    q("Completá: *Es ___ darauf hingewiesen, dass …*", "sei", ["sei", "wäre", "würde"],
+                      why="*Es sei darauf hingewiesen* es una fórmula en Konjunktiv I: «señálese». *wäre* sería imaginado."),
+                    q("¿Qué significa *Man beachte Tabelle 3*?", "Obsérvese la tabla 3.", ["Obsérvese la tabla 3.", "Se respetó la tabla 3.", "Uno debería haber mirado la tabla 3."],
+                      why="*beachte*, sin *-t*, es Konjunktiv I: una invitación al lector, «obsérvese». No cuenta un hecho."),
                 ],
             },
             {
@@ -108,8 +114,10 @@ WEEK = {
                 "warn": "Solo el contexto dice si es «se puede» o «se debe»: *Das ist nicht zu ändern* = no se puede cambiar; *Die Regeln sind zu beachten* = hay que respetarlas. Con *kaum, leicht, nicht* suele ser «poder».",
                 "tip": "*Es ist davon auszugehen, dass …* es la fórmula estrella para presentar una suposición fundada: más elegante que *Ich glaube, dass …*",
                 "q": [
-                    q("Completá: *Es ist davon ___, dass …*", "auszugehen", ["auszugehen", "zu ausgehen", "ausgegangen"]),
-                    q("¿Qué significa *Das Risiko ist nicht zu unterschätzen*?", "No hay que subestimar el riesgo.", ["No hay que subestimar el riesgo.", "El riesgo no es subestimado.", "El riesgo no fue subestimado."]),
+                    q("Completá: *Es ist davon ___, dass …*", "auszugehen", ["auszugehen", "zu ausgehen", "ausgegangen"],
+                      why="*ausgehen* se separa: el *zu* va en el medio, *aus-zu-gehen*."),
+                    q("¿Qué significa *Das Risiko ist nicht zu unterschätzen*?", "No hay que subestimar el riesgo.", ["No hay que subestimar el riesgo.", "El riesgo no es subestimado.", "El riesgo no fue subestimado."],
+                      why="*ist nicht zu* + infinitivo es «no se debe» o «no se puede». Un hecho sería *wurde … unterschätzt*."),
                 ],
             },
             {
@@ -125,8 +133,10 @@ WEEK = {
                 "warn": "*haben + zu* tiene sujeto (el que tiene que hacer algo); *sein + zu*, no: el sujeto es la cosa. *Die Studierenden haben die Arbeit abzugeben* vs. *Die Arbeit ist abzugeben*.",
                 "more": ["El participio con *zu* se declina como cualquier adjetivo: *eine zu lösende Aufgabe, der zu erwartende Gewinn, mit den zu erwartenden Kosten*."],
                 "q": [
-                    q("*die Aufgabe, die gelöst werden muss* =", "die zu lösende Aufgabe", ["die zu lösende Aufgabe", "die lösende Aufgabe", "die zu gelöste Aufgabe"]),
-                    q("*Sie haben das Formular auszufüllen* significa…", "Tienen que completar el formulario.", ["Tienen que completar el formulario.", "Completaron el formulario.", "Pueden completar el formulario si quieren."]),
+                    q("*die Aufgabe, die gelöst werden muss* =", "die zu lösende Aufgabe", ["die zu lösende Aufgabe", "die lösende Aufgabe", "die zu gelöste Aufgabe"],
+                      why="*zu* + participio en *-d* es «que hay que…»: *die zu lösende Aufgabe*. Sin *zu*, resolvería ella."),
+                    q("*Sie haben das Formular auszufüllen* significa…", "Tienen que completar el formulario.", ["Tienen que completar el formulario.", "Completaron el formulario.", "Pueden completar el formulario si quieren."],
+                      why="*haben + zu* obliga. Ya hecho sería *haben … ausgefüllt*, con participio."),
                 ],
             },
             {
@@ -150,8 +160,10 @@ WEEK = {
                 ],
                 "warn": "El sustantivo del FVG no lleva el artículo que vos quieras: es fijo. *in Betracht ziehen* (sin artículo), *zur Sprache bringen* (con *zur*), *unter Beweis stellen*. Aprendelos como bloque.",
                 "q": [
-                    q("Completá: *Wir sollten diese Möglichkeit in Betracht ___.*", "ziehen", ["ziehen", "stellen", "nehmen"]),
-                    q("Completá: *Sie hat ihre Meinung klar zum Ausdruck ___.*", "gebracht", ["gebracht", "gestellt", "gezogen"]),
+                    q("Completá: *Wir sollten diese Möglichkeit in Betracht ___.*", "ziehen", ["ziehen", "stellen", "nehmen"],
+                      why="*in Betracht ziehen*, tomar en cuenta. *nehmen* tienta por nuestro «tomar»."),
+                    q("Completá: *Sie hat ihre Meinung klar zum Ausdruck ___.*", "gebracht", ["gebracht", "gestellt", "gezogen"],
+                      why="La expresión es *zum Ausdruck bringen*: con *zum* va *bringen*, y su participio es *gebracht*."),
                 ],
             },
             {
@@ -165,8 +177,10 @@ WEEK = {
                 ],
                 "warn": "«Tomar posición» no es *Position nehmen*: es *Stellung nehmen **zu*** + Dat. Y «hacer una crítica» en registro formal es *Kritik **üben** an*, no *Kritik machen*.",
                 "q": [
-                    q("Completá: *Die neue Regel tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Wirkung"]),
-                    q("Completá: *Er hat zu dem Thema Stellung ___.*", "genommen", ["genommen", "gegeben", "gemacht"]),
+                    q("Completá: *Die neue Regel tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Wirkung"],
+                      why="*in Kraft treten*, entrar en vigor. *in Gang* se *kommt*."),
+                    q("Completá: *Er hat zu dem Thema Stellung ___.*", "genommen", ["genommen", "gegeben", "gemacht"],
+                      why="*Stellung nehmen* es pronunciarse sobre algo: *genommen*."),
                 ],
             },
             {
@@ -186,8 +200,10 @@ WEEK = {
                 ],
                 "tip": "Con estos pares podés variar sin repetir *werden*: *Das Thema wurde angesprochen* → *Das Thema kam zur Sprache*.",
                 "q": [
-                    q("*Das Verfahren wird oft angewendet* =", "Das Verfahren findet oft Anwendung.", ["Das Verfahren findet oft Anwendung.", "Das Verfahren bringt oft Anwendung.", "Das Verfahren stellt oft Anwendung."]),
-                    q("Pasivo de *etwas zur Diskussion stellen*:", "zur Diskussion stehen", ["zur Diskussion stehen", "zur Diskussion kommen lassen", "zur Diskussion ziehen"]),
+                    q("*Das Verfahren wird oft angewendet* =", "Das Verfahren findet oft Anwendung.", ["Das Verfahren findet oft Anwendung.", "Das Verfahren bringt oft Anwendung.", "Das Verfahren stellt oft Anwendung."],
+                      why="*Anwendung finden* equivale a la pasiva: es aplicado. Los otros verbos no van con *Anwendung*."),
+                    q("Pasivo de *etwas zur Diskussion stellen*:", "zur Diskussion stehen", ["zur Diskussion stehen", "zur Diskussion kommen lassen", "zur Diskussion ziehen"],
+                      why="El par es *stellen* (alguien lo plantea) y *stehen* (ya está planteado). *kommen lassen* sería dejar que llegue."),
                 ],
             },
         ],
@@ -225,9 +241,9 @@ WEEK = {
         cz(0, "Escribí el Konjunktiv I de *beachten*.", "Man ___ den Unterschied zwischen beiden Gruppen.", "beachte", note="*Man beachte* = obsérvese (Konjunktiv I, tercera persona: *-e*)."),
         ty(0, "Pasalo a la pasiva impersonal, empezando con *Es*.", "Man nimmt an, dass die Zahl steigt.", "Es wird angenommen, dass die Zahl steigt.", V("Es wird angenommen, dass die Zahl steigt."), "*man nimmt an* → *es wird angenommen*."),
         ty(0, "Reescribilo sin «wir», empezando con *Im Folgenden*.", "Im Folgenden stellen wir die Methode vor.", "Im Folgenden wird die Methode vorgestellt.", note="Pasiva: *wird … vorgestellt*; no hace falta *es* porque *Im Folgenden* ocupa el Vorfeld."),
-        tr(0, "Se trata de un problema complejo.", "Es handelt sich um ein komplexes Problem.", ["Es handelt sich um ein komplexes Problem.", "Es handelt sich um ein vielschichtiges Problem.", "Es geht um ein komplexes Problem."], "*Es handelt sich um* + Akk."),
+        tr(0, "Se trata de un problema complejo.", "Es handelt sich um ein komplexes Problem.", ["Es handelt sich um ein komplexes Problem.", "Es handelt sich um ein vielschichtiges Problem.", "Es geht um ein komplexes Problem.", "Es handelt sich um ein kompliziertes Problem."], "*Es handelt sich um* + Akk."),
         tr(0, "Se demostró que la hipótesis es falsa.", "Es wurde nachgewiesen, dass die Hypothese falsch ist.", V("Es wurde nachgewiesen, dass die Hypothese falsch ist.", "Es wurde gezeigt, dass die Hypothese falsch ist.", "Es wurde bewiesen, dass die Hypothese falsch ist.", "Es wurde nachgewiesen, dass die Hypothese nicht stimmt.", "Es wurde gezeigt, dass die Hypothese nicht stimmt."), "Pasiva impersonal en Präteritum con *es*."),
-        tr(0, "Cabe señalar que los datos son de 2020.", "Es sei darauf hingewiesen, dass die Daten aus dem Jahr 2020 stammen.", V("Es sei darauf hingewiesen, dass die Daten aus dem Jahr 2020 stammen.", "Es sei darauf hingewiesen, dass die Daten von 2020 sind.", "Es sei darauf hingewiesen, dass die Daten aus dem Jahr 2020 sind.", "Es ist darauf hinzuweisen, dass die Daten aus dem Jahr 2020 stammen.", "Es ist darauf hinzuweisen, dass die Daten von 2020 sind."), "*Es sei darauf hingewiesen, dass …* (o *Es ist darauf hinzuweisen*)."),
+        tr(0, "Cabe señalar que los datos son de 2020.", "Es sei darauf hingewiesen, dass die Daten aus dem Jahr 2020 stammen.", V("Es sei darauf hingewiesen, dass die Daten aus dem Jahr 2020 stammen.", "Es sei darauf hingewiesen, dass die Daten von 2020 sind.", "Es sei darauf hingewiesen, dass die Daten aus dem Jahr 2020 sind.", "Es ist darauf hinzuweisen, dass die Daten aus dem Jahr 2020 stammen.", "Es ist darauf hinzuweisen, dass die Daten von 2020 sind.", "Es sei darauf hingewiesen, dass die Daten aus dem Jahre 2020 stammen.", "Es sei darauf hingewiesen, dass die Daten von 2020 stammen."), "*Es sei darauf hingewiesen, dass …* (o *Es ist darauf hinzuweisen*)."),
         # parte 1 — sein + zu y haben + zu
         ch(1, "Elegí la forma.", "Es ist davon ___, dass die Preise weiter steigen.", "auszugehen", ["auszugehen", "ausgehen", "zu ausgehen"], "Separable: el *zu* va en el medio: *aus-zu-gehen*."),
         ch(1, "Elegí la forma.", "Die Ergebnisse sind mit Vorsicht ___.", "zu interpretieren", ["zu interpretieren", "interpretiert zu", "interpretieren zu"], "*sein + zu + infinitivo* = deben ser interpretados."),
@@ -273,10 +289,10 @@ WEEK = {
         di(0, "Bei der vorliegenden Arbeit handelt es sich um einen kurzen Überblick.", note="*bei der vorliegenden Arbeit*: dativo femenino, *der* y adjetivo en *-en*. *um einen kurzen Überblick*: *um* pide acusativo, *-en* en el artículo y en el adjetivo."),
         di(2, "Die neue Methode findet in vielen Studien Anwendung.", note="*in vielen Studien*: dativo plural, *-en* en el adjetivo. *Anwendung finden* = se aplica: un FVG con sentido pasivo."),
         # repaso intercalado
-        cz(2, "Escribí el artículo.", "Die Autorin stellt die These in ___ Mittelpunkt ihrer Arbeit.", "den", note="Repaso (semana 14): *stellen* es poner (¿adónde?): acusativo, *in den Mittelpunkt*. Si la tesis ya está ahí (*stehen*), sería *im Mittelpunkt*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Die Autorin stellt die These in ___ Mittelpunkt ihrer Arbeit.", "den", note="Repaso (semana 14): *stellen* es poner (¿adónde?): acusativo, *in den Mittelpunkt*. Si la tesis ya está ahí (*stehen*), sería *im Mittelpunkt*."),
         tr(0, "Se hicieron entrevistas para comprobar la hipótesis. (llevar a cabo: durchführen)", "Es wurden Interviews durchgeführt, um die Hypothese zu überprüfen.", [a + b for a in ("Es wurden Interviews durchgeführt, ", "Es wurden Interviews geführt, ") for b in ("um die Hypothese zu überprüfen.", "um die Hypothese zu prüfen.")] + ["Um die Hypothese zu überprüfen, wurden Interviews durchgeführt.", "Um die Hypothese zu prüfen, wurden Interviews durchgeführt.", "Interviews wurden durchgeführt, um die Hypothese zu überprüfen.", "Interviews wurden durchgeführt, um die Hypothese zu prüfen."], "Repaso (semana 23): «para» + verbo es *um … zu*, con el infinitivo al final, nunca *für*. El *es* del comienzo es solo de relleno: si otra cosa ocupa la posición 1, desaparece."),
         tr(1, "Si se hubiera usado otro método, el resultado habría sido distinto.", "Wenn eine andere Methode verwendet worden wäre, wäre das Ergebnis anders gewesen.", [a + "wäre das Ergebnis anders gewesen." for a in ("Wäre eine andere Methode verwendet worden, ", "Wenn eine andere Methode angewendet worden wäre, ", "Wäre eine andere Methode angewendet worden, ", "Wenn man eine andere Methode verwendet hätte, ", "Hätte man eine andere Methode verwendet, ")], "Repaso (semanas 30 y 31): irreal del pasado en pasiva = *verwendet worden wäre*. Los tiempos compuestos de la pasiva van con *sein*, y *worden* va sin *ge-*."),
-        cz(0, "Escribí el artículo.", "Trotz ___ großen Aufwands blieben die Ergebnisse unklar.", "des", note="Repaso (semana 26): *trotz* va con genitivo: *des großen Aufwands* (masculino: *des*, *-en* en el adjetivo y *-s* en el sustantivo)."),
+        cz(0, "Escribí el artículo definido (el, la, los).", "Trotz ___ großen Aufwands blieben die Ergebnisse unklar.", "des", note="Repaso (semana 26): *trotz* va con genitivo: *des großen Aufwands* (masculino: *des*, *-en* en el adjetivo y *-s* en el sustantivo)."),
         # producción
         ty(1, "Escribí dos oraciones de un trabajo: que en el capítulo 2 se muestra que la hipótesis es correcta (pasiva, sin *es*) y que hay que tener en cuenta un problema (*sein + zu*).", "(Un trabajo académico, sin «yo»)", "Im zweiten Kapitel wird gezeigt, dass die Hypothese richtig ist. Ein Problem ist allerdings zu berücksichtigen.",
            [a + " " + b for a in ("Im zweiten Kapitel wird gezeigt, dass die Hypothese richtig ist.", "In Kapitel 2 wird gezeigt, dass die Hypothese richtig ist.", "Im zweiten Kapitel wird gezeigt, dass die Hypothese zutrifft.", "Im zweiten Kapitel wird gezeigt, dass die Hypothese korrekt ist.", "In Kapitel 2 wird gezeigt, dass die Hypothese zutrifft.")

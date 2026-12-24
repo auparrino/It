@@ -39,10 +39,10 @@
                ma: "pero", mappa: "mapa", gatto: "gato", nero: "negro", stanco: "cansado", contento: "contento, feliz", molto: "muy" },
       questions: [
         ["¿De dónde es Giulia?", ["de Nápoles", "de Bolonia", "de Buenos Aires", "de Roma"], "de Nápoles"],
-        ["¿Cómo es la casa?", ["chica pero linda", "grande y fea", "lejos del centro", "en Nápoles"], "chica pero linda"],
-        ["¿Cómo está Martín?", ["cansado pero contento", "triste porque extraña su casa", "enojado", "enfermo"], "cansado pero contento"]
+        ["¿Cómo es la casa?", ["chica pero linda", "grande y linda", "chica y vieja", "grande y fea"], "chica pero linda"],
+        ["¿Cómo está Martín?", ["cansado pero contento", "cansado y triste", "contento y descansado", "triste pero tranquilo"], "cansado pero contento"]
       ],
-      hunt: { label: "Tocá todas las formas de essere (sono, è)", targets: ["sono", "è"] } },
+      hunt: { label: "Tocá todas las formas de essere", targets: ["sono", "è"] } },
 
     { id: "ep2", week: 5, n: 2, level: "A1", emoji: "🧀", title: "Al mercato",
       grammar: "presente e articoli",
@@ -61,9 +61,9 @@
                stagionato: "curado, añejado", provare: "probar",
                occhi: "ojos", ride: "se ríe", spende: "gasta", sembra: "parece" },
       questions: [
-        ["¿Qué compra siempre Giulia?", ["pan fresco y fruta", "queso, mortadela y vino", "tortellini", "vino"], "pan fresco y fruta"],
-        ["¿Qué hace el señor del puesto?", ["le da a probar parmesano", "le cobra de más", "le vende fruta de la estación", "no lo atiende"], "le da a probar parmesano"],
-        ["¿Qué dice Giulia de la región?", ["se come bien pero se gasta mucho", "es barata", "la comida es mala y todo es caro", "es muy fría"], "se come bien pero se gasta mucho"]
+        ["¿Qué compra siempre Giulia?", ["pan fresco y fruta", "pan fresco y queso", "fruta y mortadela", "queso y tortellini"], "pan fresco y fruta"],
+        ["¿Qué hace el señor del puesto?", ["le da a probar un queso", "le regala medio kilo", "le corta mortadela", "le recomienda el pan"], "le da a probar un queso"],
+        ["¿Qué dice Giulia de la región?", ["se come bien y se gasta mucho", "se come bien y se gasta poco", "se come mucho y se gasta poco", "se come mal y se gasta mucho"], "se come bien y se gasta mucho"]
       ],
       hunt: { label: "Tocá las comidas que aparecen", targets:
         ["pane", "frutta", "tortellini", "mortadella", "formaggi", "parmigiano"] } },
@@ -84,9 +84,9 @@
                tardi: "tarde", colleghi: "compañeros de trabajo", arrabbiati: "enojados",
                pranzo: "almuerzo", stanco: "cansado", addormento: "(me) duermo" },
       questions: [
-        ["¿Por qué Giulia se levanta tarde?", ["trabaja de noche en un restaurante", "está enferma", "no tiene trabajo", "estudia de noche en la universidad"], "trabaja de noche en un restaurante"],
-        ["¿Cuándo hablan en dialecto los compañeros?", ["cuando están enojados", "en el almuerzo", "siempre", "con el jefe"], "cuando están enojados"],
-        ["¿Qué hace Martín antes de dormir?", ["estudia italiano veinte minutos", "mira series", "llama a su mamá a Buenos Aires por video", "sale a correr"], "estudia italiano veinte minutos"]
+        ["¿Por qué Giulia se levanta tarde?", ["trabaja a la noche", "estudia a la noche", "sale a la noche", "no tiene trabajo"], "trabaja a la noche"],
+        ["¿Cuándo hablan en dialecto los compañeros?", ["cuando están enojados", "cuando están cansados", "cuando almuerzan juntos", "cuando hablan con él"], "cuando están enojados"],
+        ["¿Qué hace Martín antes de dormir?", ["estudia italiano", "mira el teléfono", "prepara el café", "se da una ducha"], "estudia italiano"]
       ],
       hunt: { label: "Tocá los verbos reflexivos (los que van con mi / si)", targets:
         ["sveglio", "alzo", "faccio", "vesto", "alza", "addormento"] } },
@@ -109,8 +109,8 @@
                perso: "perdido" },
       questions: [
         ["¿Cómo viajaron a Florencia?", ["en tren", "en auto", "en colectivo", "en avión"], "en tren"],
-        ["¿Qué opina Giulia del bife?", ["que el de su abuela es mejor", "que está crudo", "que es carísimo", "que es el mejor de su vida"], "que el de su abuela es mejor"],
-        ["¿Por qué volvieron a medianoche?", ["perdieron el tren de las seis", "se quedaron a cenar", "el tren estaba demorado por la nieve", "se perdieron"], "perdieron el tren de las seis"]
+        ["¿Qué opina Giulia del bife?", ["que el de su abuela es mejor", "que es el mejor de su vida", "que nunca probó uno así", "que es demasiado grande"], "que el de su abuela es mejor"],
+        ["¿Por qué volvieron a medianoche?", ["perdieron el tren de las seis", "perdieron el tren de las ocho", "cenaron en una trattoria", "el tren se rompió en el camino"], "perdieron el tren de las seis"]
       ],
       hunt: { label: "Tocá los participios del passato prossimo", targets:
         ["andati", "partiti", "arrivati", "visitato", "camminato", "mangiato", "bevuto",
@@ -134,8 +134,8 @@
                rimasto: "quedado" },
       questions: [
         ["¿De qué trabajaba el padre de Giulia?", ["era pescador", "era cocinero", "era maestro", "era taxista"], "era pescador"],
-        ["¿Cuántos eran los domingos al mediodía?", ["veinte", "cuatro", "diez", "dos"], "veinte"],
-        ["¿Qué trajo el padre un día?", ["un perro mojado", "un pescado enorme", "un gato", "nada"], "un perro mojado"]
+        ["¿Cuántos eran los domingos al mediodía?", ["veinte", "quince", "doce", "cinco"], "veinte"],
+        ["¿Qué trajo el padre un día?", ["un perro mojado", "un gato mojado", "un pescado enorme", "una pelota vieja"], "un perro mojado"]
       ],
       hunt: { label: "Tocá los verbos en imperfetto (lo que pasaba siempre)", targets:
         ["ero", "abitavamo", "faceva", "usciva", "cucinava", "eravamo", "andavo", "giocavo"] } },
@@ -158,9 +158,9 @@
                affascina: "fascina", lentamente: "despacio", vergogna: "vergüenza",
                ripassa: "repasa", basta: "alcanza", tisana: "té de hierbas" },
       questions: [
-        ["¿Qué produce la empresa?", ["motores eléctricos", "autos deportivos de lujo", "software", "queso"], "motores eléctricos"],
-        ["¿Qué consejo le da Giulia si no entiende?", ["pedir que repitan", "hablar en español", "sonreír y asentir", "cambiar de tema"], "pedir que repitan"],
-        ["¿Cómo está Martín el domingo a la noche?", ["nervioso", "tranquilo", "enojado", "aburrido"], "nervioso"]
+        ["¿Qué produce la empresa?", ["motores eléctricos", "autos eléctricos", "motos eléctricas", "programas técnicos"], "motores eléctricos"],
+        ["¿Qué consejo le da Giulia si no entiende?", ["pedir que repitan", "pedir perdón", "cambiar de tema", "contestar en español"], "pedir que repitan"],
+        ["¿Cómo está Martín el domingo a la noche?", ["nervioso", "tranquilo", "cansado", "enfermo"], "nervioso"]
       ],
       hunt: { label: "Tocá los verbos en futuro", targets:
         ["avrà", "chiederanno", "risponderai", "faranno", "parlerai", "userai",
@@ -184,11 +184,11 @@
                spiegato: "explicado", entro: "a más tardar (entro venerdì = el viernes, a más tardar)",
                festeggiamo: "festejamos", stesso: "(lo stesso) igual, de todos modos" },
       questions: [
-        ["¿Qué le pidió el director?", ["el currículum, otra vez", "una carta de recomendación", "que hablara en inglés", "el pasaporte"], "el currículum, otra vez"],
-        ["¿Cuándo le van a contestar?", ["a más tardar el viernes", "mañana", "en un mes", "no le dijeron"], "a más tardar el viernes"],
-        ["¿Qué pide Martín al final?", ["dos pizzas", "una cerveza", "que Giulia lo llame", "silencio"], "dos pizzas"]
+        ["¿Qué le pidió el director?", ["el currículum, otra vez", "el proyecto, por escrito", "una carta de su jefe", "los papeles de Argentina"], "el currículum, otra vez"],
+        ["¿Cuándo le van a contestar?", ["a más tardar el viernes", "recién después del viernes", "esa misma noche, por mail", "al día siguiente, por mail"], "a más tardar el viernes"],
+        ["¿Qué pide Martín al final?", ["dos pizzas", "una pizza", "dos cervezas", "una fiesta"], "dos pizzas"]
       ],
-      hunt: { label: "Tocá los pronombres de objeto indirecto sueltos (mi, ti, gli, me, te)", targets:
+      hunt: { label: "Tocá los pronombres que dicen a quién, menos los pegados a otra palabra", targets:
         ["mi", "ti", "gli", "me", "te"] } },
 
     { id: "ep8", week: 20, n: 8, level: "B1", emoji: "✉️", title: "La risposta",
@@ -209,9 +209,9 @@
                traslocare: "mudarse", pendolare: "persona que viaja todos los días al trabajo",
                capo: "(da capo) desde cero", capace: "capaz" },
       questions: [
-        ["¿Qué le ofrece la empresa?", ["el puesto", "una beca", "un aumento", "un viaje"], "el puesto"],
-        ["¿Qué haría Giulia?", ["aceptaría enseguida", "lo pensaría un mes", "rechazaría la oferta", "se mudaría con él"], "aceptaría enseguida"],
-        ["¿Qué alternativa le propone?", ["viajar todos los días en tren", "trabajar desde casa", "volver a Argentina", "buscar otro trabajo en Bolonia"], "viajar todos los días en tren"]
+        ["¿Qué le ofrece la empresa?", ["el puesto", "una prueba", "un aumento", "una casa"], "el puesto"],
+        ["¿Qué haría Giulia?", ["aceptaría enseguida", "lo pensaría una noche", "se quedaría en Bolonia", "pediría más plata"], "aceptaría enseguida"],
+        ["¿Qué alternativa le propone?", ["viajar todos los días", "trabajar desde casa", "alquilar algo en Módena", "pedir un mes para pensar"], "viajar todos los días"]
       ],
       hunt: { label: "Tocá los verbos en condizionale", targets:
         ["dovrebbe", "faresti", "accetterei", "potresti", "mancherebbe", "sarei"] } },
@@ -234,9 +234,9 @@
                sbagliare: "equivocarse", scelta: "elección, decisión",
                qualunque: "cualquier", orgogliosa: "orgullosa" },
       questions: [
-        ["¿Por qué la respuesta llega a la mañana?", ["por la diferencia horaria", "porque la madre dormía la siesta", "porque se cortó internet", "porque estaba ocupada"], "por la diferencia horaria"],
-        ["Según la madre, ¿qué es lo que importa?", ["hacer un trabajo que lo apasione", "la ciudad", "ganar mucho", "estar cerca de ella"], "hacer un trabajo que lo apasione"],
-        ["¿Qué dice la posdata?", ["que ojalá haya aprendido a cocinar", "que ella lo va a visitar en Navidad", "que Giulia es su novia", "que vuelva a casa"], "que ojalá haya aprendido a cocinar"]
+        ["¿Por qué la respuesta llega a la mañana?", ["por la diferencia horaria", "por un problema de internet", "por el trabajo de la madre", "porque tardó en decidirse"], "por la diferencia horaria"],
+        ["Según la madre, ¿qué es lo que importa?", ["un trabajo que lo apasione", "la ciudad donde viva", "la opinión de los amigos", "no equivocarse al elegir"], "un trabajo que lo apasione"],
+        ["¿Qué dice la posdata?", ["que ojalá sepa cocinar", "que Giulia cocina muy bien", "que Giulia lo va a extrañar", "que está orgullosa de él"], "que ojalá sepa cocinar"]
       ],
       hunt: { label: "Tocá los verbos en congiuntivo", targets:
         ["sia", "conti", "faccia", "avessi", "decida", "abbia"] } },
@@ -259,9 +259,9 @@
                ripensa: "vuelve a pensar, recuerda", sogna: "sueña", litiga: "discute, se pelea",
                scherza: "bromea", perfino: "hasta, incluso", portici: "soportales, galerías techadas" },
       questions: [
-        ["¿Cómo va Martín a Módena?", ["en tren, todos los días", "en auto", "se mudó allá", "en bicicleta"], "en tren, todos los días"],
-        ["¿Dónde festejan?", ["en el bar donde tomaron el primer café juntos", "en Florencia", "en la empresa, con los compañeros de trabajo", "en Nápoles"], "en el bar donde tomaron el primer café juntos"],
-        ["¿Qué extrañaría Martín si volviera?", ["hasta los portici", "solo la comida", "el trabajo", "nada"], "hasta los portici"]
+        ["¿Cómo va Martín a Módena?", ["en tren, todos los días", "en tren, los fines de semana", "en auto, con un compañero", "en colectivo, a las 7:40"], "en tren, todos los días"],
+        ["¿Dónde festejan?", ["en el bar de abajo de casa", "en un restaurante argentino", "en la casa donde viven", "en la empresa, en Módena"], "en el bar de abajo de casa"],
+        ["¿Qué extrañaría Martín si volviera?", ["hasta los portici", "hasta el tren", "solo a Giulia", "solo el idioma"], "hasta los portici"]
       ],
       hunt: { label: "Tocá el verbo de cada condición con «se» (congiuntivo)", targets:
         ["avessi", "fossi", "dovessi"] } },
@@ -282,9 +282,9 @@
                urlare: "gritar", corridoio: "pasillo", "testa": "(mettere i piedi in testa) pisotear, abusar",
                ricevere: "(farsi ricevere) conseguir que lo atiendan", risparmiare: "ahorrar", accanto: "al lado" },
       questions: [
-        ["¿Qué hace Fabrizio en su primera semana?", ["hace rehacer los informes", "despide a Martín", "organiza una fiesta para el equipo", "se va de vacaciones"], "hace rehacer los informes"],
-        ["¿Qué le aconseja Giulia?", ["que no se deje pisotear", "que renuncie", "que grite también", "que llegue tarde"], "que no se deje pisotear"],
-        ["¿Cómo termina?", ["Fabrizio lo sienta a su lado", "Martín cambia de trabajo y de ciudad", "Fabrizio se va", "nadie habla más"], "Fabrizio lo sienta a su lado"]
+        ["¿Qué hace Fabrizio en su primera semana?", ["hace rehacer los informes", "rehace él los informes", "hace hablar a todo el equipo", "se reúne a solas con Martín"], "hace rehacer los informes"],
+        ["¿Qué le aconseja Giulia?", ["que no se deje pisotear", "que no levante la voz", "que no llegue tarde", "que no se siente adelante"], "que no se deje pisotear"],
+        ["¿Cómo termina?", ["Fabrizio lo sienta a su lado", "Fabrizio lo manda al pasillo", "Martín cambia de oficina", "Martín renuncia al puesto"], "Fabrizio lo sienta a su lado"]
       ],
       hunt: { label: "Tocá las formas de «fare» y «lasciare» seguidas de infinitivo (causativo)", targets:
         ["fa", "fatto", "lascia", "lasciarti"] } },
@@ -302,9 +302,9 @@
                ridono: "ríen", "parte": "(prendere da parte) llevar aparte", arrossendo: "sonrojándose",
                lusso: "lujo", portici: "soportales", abita: "(si abita) se habita, se vive" },
       questions: [
-        ["¿Por qué le toca el brindis a Martín?", ["porque es el único extranjero", "porque es el jefe", "porque cumple años ese mismo día", "porque lo pidió"], "porque es el único extranjero"],
-        ["¿Qué error comete?", ["una consonante doble", "un verbo en pasado", "el nombre del jefe", "el número de mesa"], "una consonante doble"],
-        ["¿Qué piensa al volver?", ["que la lengua se habita, no se aprende", "que quiere volver a Buenos Aires cuanto antes", "que odia los brindis", "que Fabrizio es malo"], "que la lengua se habita, no se aprende"]
+        ["¿Por qué le toca el brindis a Martín?", ["porque es el único extranjero", "porque es el más nuevo", "porque habla mejor que todos", "porque Fabrizio se lo pide"], "porque es el único extranjero"],
+        ["¿Qué error comete?", ["una consonante doble", "una palabra en español", "un nombre propio", "un tiempo verbal"], "una consonante doble"],
+        ["¿Qué piensa al volver?", ["que la lengua se habita", "que la lengua se estudia", "que la lengua se hereda", "que la lengua se olvida"], "que la lengua se habita"]
       ],
       hunt: { label: "Tocá todos los gerundios (essendo, sapendo…)", targets:
         ["essendo", "avendo", "sbagliando", "sapendo", "arrossendo", "tornando"] } },
@@ -324,11 +324,11 @@
                impasto: "mezcla, masa", tuttavia: "sin embargo", nemmeno: "ni siquiera", qualora: "en caso de que (+ congiuntivo)",
                lieto: "contento (registro alto)", volontario: "voluntario", stima: "estima", riconoscenza: "gratitud" },
       questions: [
-        ["¿A quién le escribe Martín?", ["a su profesora", "a Fabrizio", "a Giulia", "al Comune"], "a su profesora"],
-        ["¿Qué agradece?", ["que lo corrigiera sin impaciencia y sin dejar pasar errores", "que le regalara un diccionario y una gramática al final del curso", "que le diera trabajo", "que le enseñara a cocinar"], "que lo corrigiera sin impaciencia y sin dejar pasar errores"],
-        ["¿Qué descubrió después de un año?", ["que se aprende enseñando", "que el italiano es fácil", "que no quiere volver", "que odia las preposiciones"], "que se aprende enseñando"]
+        ["¿A quién le escribe Martín?", ["a su profesora", "a su jefe", "a sus compañeros", "a la universidad"], "a su profesora"],
+        ["¿Qué agradece?", ["que lo corrigiera con paciencia", "que le dejara pasar errores", "que le regalara un diccionario", "que lo eligiera como voluntario"], "que lo corrigiera con paciencia"],
+        ["¿Qué descubrió después de un año?", ["que se aprende enseñando", "que se aprende escribiendo", "que se enseña corrigiendo", "que se aprende de los errores"], "que se aprende enseñando"]
       ],
-      hunt: { label: "Tocá los conectores (affinché, nonostante, tuttavia, qualora, infatti)", targets:
+      hunt: { label: "Tocá los conectores", targets:
         ["affinché", "nonostante", "tuttavia", "qualora", "infatti"] } },
 
     /* ---------------------------------------------- Cultura: storia, idee, libri.
@@ -352,9 +352,9 @@
                accompagna: "acompaña", esilio: "exilio", cammin: "(cammino) camino",
                verso: "verso" },
       questions: [
-        ["¿Por qué escribe en volgare y no en latín?", ["para que lo lean todos", "porque no sabía latín", "porque se lo pidió el papa", "para vender más"], "para que lo lean todos"],
-        ["¿Quién lo guía en el Paraíso?", ["Beatrice", "Virgilio", "su padre", "nadie"], "Beatrice"],
-        ["¿Dónde muere Dante?", ["en el exilio, en Ravenna", "en Florencia", "en Roma", "en la cárcel, en Florencia"], "en el exilio, en Ravenna"]
+        ["¿Quién guía a Dante en el Infierno?", ["Virgilio", "Beatrice", "los dos juntos", "nadie: va solo"], "Virgilio"],
+        ["¿Quién lo guía en el Paraíso?", ["Beatrice", "Virgilio", "los dos juntos", "nadie: va solo"], "Beatrice"],
+        ["¿Dónde muere Dante?", ["en Ravena", "en Florencia", "en Verona", "en Roma"], "en Ravena"]
       ],
       hunt: { label: "Tocá los tres reinos del viaje (cada vez que aparecen)", targets:
         ["inferno", "purgatorio", "paradiso"] } },
@@ -377,9 +377,9 @@
                golpe: "zorra (italiano antiguo: volpe)", lione: "león (italiano antiguo: leone)",
                astuto: "astuto", volpe: "zorro", fine: "fin, objetivo", mezzi: "medios" },
       questions: [
-        ["¿Qué le pasó a Maquiavelo en 1513?", ["lo arrestaron y torturaron", "lo nombraron embajador en Francia", "se casó", "se fue a Francia"], "lo arrestaron y torturaron"],
-        ["¿Qué describe El Príncipe?", ["la política como es realmente", "el Estado ideal", "la vida de los santos y los papas", "la historia de Roma"], "la política como es realmente"],
-        ["¿Qué pasa con «el fin justifica los medios»?", ["no está en el libro", "es la primera frase", "la dijo un Medici", "es el título original"], "no está en el libro"]
+        ["¿Qué le pasó a Maquiavelo en 1513?", ["lo arrestaron y torturaron", "los Médici lo contrataron", "volvió a la política", "lo condenaron a muerte"], "lo arrestaron y torturaron"],
+        ["¿Qué describe El Príncipe?", ["la política tal como es", "el Estado ideal", "la vida de los Médici", "la historia de Florencia"], "la política tal como es"],
+        ["¿Cuándo se publicó El Príncipe?", ["cinco años después de su muerte", "cinco años antes de su muerte", "el año de su muerte", "apenas lo terminó, en 1513"], "cinco años después de su muerte"]
       ],
       hunt: { label: "Tocá los animales (en italiano antiguo y moderno)", targets:
         ["golpe", "lione", "volpe", "leone"] } },
@@ -404,9 +404,9 @@
                eppur: "(eppure) y sin embargo", prove: "pruebas",
                domiciliari: "(arresti domiciliari) prisión domiciliaria" },
       questions: [
-        ["¿Qué descubre Galileo alrededor de Júpiter?", ["cuatro satélites", "anillos", "montañas", "nada"], "cuatro satélites"],
-        ["¿Por qué escribe el Dialogo en italiano?", ["para que lo pueda leer todo el mundo", "porque la Iglesia se lo exigió por escrito", "porque no sabía latín", "para esconderlo"], "para que lo pueda leer todo el mundo"],
-        ["¿Dijo realmente «Eppur si muove»?", ["no hay pruebas de que lo haya dicho", "sí, delante del tribunal, en voz baja", "sí, en su libro", "lo dijo Copérnico"], "no hay pruebas de que lo haya dicho"]
+        ["¿De dónde venía el instrumento que Galileo mejoró?", ["de Holanda", "de Venecia", "de Polonia", "de Alemania"], "de Holanda"],
+        ["¿Por qué escribe el Dialogo en italiano?", ["para que todos lo puedan leer", "para que la Iglesia lo apruebe", "para que no lo lea el tribunal", "para que lo lean en Holanda"], "para que todos lo puedan leer"],
+        ["¿Dijo realmente «Eppur si muove»?", ["no hay pruebas", "sí, ante el tribunal", "sí, pero en voz baja", "no, lo dijo Copérnico"], "no hay pruebas"]
       ],
       hunt: { label: "Tocá los verbos en congiuntivo o condizionale", targets:
         ["possano", "avrebbe", "abbia"] } },
@@ -429,9 +429,9 @@
                minoranza: "minoría", dialetti: "dialectos",
                parte: "(non ne fa ancora parte) todavía no forma parte (de él)" },
       questions: [
-        ["¿Cuántos voluntarios llevaba Garibaldi?", ["unos mil", "unos cien", "diez mil", "trescientos"], "unos mil"],
-        ["¿Cuándo pasa Roma a ser capital?", ["en 1871", "en 1861", "en 1860", "en 1946"], "en 1871"],
-        ["¿Qué quiere decir la frase de d'Azeglio?", ["que faltaba crear una identidad común", "que los italianos no querían la unidad", "que Italia era demasiado grande", "que había que hacer la guerra"], "que faltaba crear una identidad común"]
+        ["¿Qué hace Garibaldi en Teano?", ["le entrega el Sur al rey", "le quita el Sur al rey", "desembarca con los Mil", "se despide de los Mil"], "le entrega el Sur al rey"],
+        ["¿Cuándo pasa Roma a ser capital?", ["en 1871", "en 1861", "en 1860", "en 1881"], "en 1871"],
+        ["¿Qué quiere decir la frase de d'Azeglio?", ["que faltaba una identidad común", "que faltaba conquistar el Sur", "que faltaba sumar a Roma", "que hacía falta otro rey"], "que faltaba una identidad común"]
       ],
       hunt: { label: "Tocá los lugares geográficos", targets: ["quarto", "genova", "marsala", "sicilia", "teano", "italia", "roma", "sicilie"], neutral: ["due", "sud", "regno"] } },
 
@@ -453,9 +453,9 @@
                quaderni: "cuadernos", egemonia: "hegemonía", consenso: "consenso",
                giornali: "diarios", riacquistato: "recuperado" },
       questions: [
-        ["¿Qué quería impedir el fiscal?", ["que su cerebro funcionara", "que escapara", "que hablara con la prensa", "que viera a su familia"], "que su cerebro funcionara"],
-        ["Según Gramsci, ¿cómo domina una clase?", ["sobre todo con el consenso", "solo con la fuerza", "con el dinero", "con la religión"], "sobre todo con el consenso"],
-        ["¿Por qué la escuela y los diarios son campos de batalla?", ["porque ahí se construye el consenso", "porque son del Estado", "porque ahí hubo violencia", "porque los cerró el fascismo en los años veinte"], "porque ahí se construye el consenso"]
+        ["¿Qué quería impedir el fiscal?", ["que su cerebro funcionara", "que escapara de la cárcel", "que hablara con la prensa", "que fundara otro partido"], "que su cerebro funcionara"],
+        ["¿Cuándo murió Gramsci?", ["pocos días después de salir", "pocos días antes de salir", "en la cárcel, escribiendo", "a los veinte años de cárcel"], "pocos días después de salir"],
+        ["¿Por qué la escuela y los diarios son campos de batalla?", ["porque ahí se gana el consenso", "porque ahí se usa la fuerza", "porque ahí manda el Estado", "porque los cerró el fascismo"], "porque ahí se gana el consenso"]
       ],
       hunt: { label: "Tocá los verbos en passato remoto", targets:
         ["fu", "arrestò", "condannò", "scrisse", "morì"] } },
@@ -478,9 +478,9 @@
                gridare: "gritar", commuovere: "conmover", sommersi: "hundidos",
                carnefici: "verdugos", avvenuto: "ocurrido", dovere: "deber" },
       questions: [
-        ["¿Qué lo ayudó a sobrevivir?", ["su oficio de químico", "un amigo guardia", "estar enfermo", "escapar"], "su oficio de químico"],
-        ["¿Cómo escribe sobre el Lager?", ["con una prosa clara, casi científica", "con mucho enojo", "en forma de poesía, con mucha rima y metáfora", "con humor"], "con una prosa clara, casi científica"],
-        ["¿Qué es la «zona gris»?", ["el espacio ambiguo entre víctimas y verdugos", "una parte del campo donde vivían los guardias", "el invierno polaco", "la memoria olvidada"], "el espacio ambiguo entre víctimas y verdugos"]
+        ["¿Qué lo ayudó a sobrevivir?", ["su oficio de químico", "su oficio de escritor", "su oficio de médico", "la ayuda de un guardia"], "su oficio de químico"],
+        ["¿Por qué recordar es un deber, según Levi?", ["porque puede volver a pasar", "porque lo manda la ley", "porque nadie lo quiere creer", "porque ayuda a perdonar"], "porque puede volver a pasar"],
+        ["¿Qué es la «zona gris»?", ["el espacio entre víctimas y verdugos", "el sector de los prisioneros enfermos", "el laboratorio donde trabajaba Levi", "los años después de la liberación"], "el espacio entre víctimas y verdugos"]
       ],
       hunt: { label: "Tocá los verbos en passato remoto", targets:
         ["fu", "rimase", "sopravvisse", "sentì", "scrisse"] } },
@@ -503,9 +503,9 @@
                oscuro: "oscuro", periferie: "periferias, suburbios", regole: "reglas",
                consumi: "consumo", cancellare: "borrar" },
       questions: [
-        ["¿Adónde se mudan millones de personas?", ["a las ciudades industriales del norte", "al extranjero", "al campo", "a Roma"], "a las ciudades industriales del norte"],
-        ["¿Qué hacía «Non è mai troppo tardi»?", ["enseñaba a leer y escribir a adultos", "era un concurso", "daba noticias", "vendía electrodomésticos por televisión"], "enseñaba a leer y escribir a adultos"],
-        ["¿De qué acusa Pasolini a la sociedad de consumo?", ["de borrar las culturas populares", "de empobrecer al norte", "de censurar la televisión y los diarios", "de cerrar fábricas"], "de borrar las culturas populares"]
+        ["¿Adónde se mudan millones de personas?", ["a Turín y a Milán", "a los campos del Sur", "a Roma y a Nápoles", "a otros países"], "a Turín y a Milán"],
+        ["¿Qué hacía «Non è mai troppo tardi»?", ["enseñaba a leer a adultos", "enseñaba a leer a chicos", "enseñaba a usar los aparatos", "daba noticias del Norte"], "enseñaba a leer a adultos"],
+        ["¿De qué acusa Pasolini a la sociedad de consumo?", ["de borrar la cultura popular", "de borrar las periferias", "de cerrar las fábricas", "de censurar la televisión"], "de borrar la cultura popular"]
       ],
       hunt: { label: "Tocá los aparatos que llegan a las casas", targets:
         ["frigorifero", "lavatrice", "televisione"] } },
@@ -527,9 +527,9 @@
                sogni: "sueños", genitori: "padres", leggerezza: "levedad, liviandad",
                difetto: "defecto" },
       questions: [
-        ["¿Entre quiénes es el diálogo?", ["Marco Polo y Kublai Kan", "Calvino y un lector", "dos emperadores", "Marco Polo y su padre Niccolò"], "Marco Polo y Kublai Kan"],
-        ["¿Qué ciudad se esconde detrás de todas?", ["Venecia", "Roma", "Pekín", "La Habana"], "Venecia"],
-        ["¿Qué pensaba Calvino de la levedad?", ["que era una virtud", "que era un defecto", "que era imposible", "que era aburrida"], "que era una virtud"]
+        ["¿Entre quiénes es el diálogo?", ["Marco Polo y Kublai Kan", "Calvino y Marco Polo", "Calvino y un emperador", "dos emperadores tártaros"], "Marco Polo y Kublai Kan"],
+        ["¿Qué nombres tienen las ciudades del libro?", ["nombres de mujer", "nombres de flores", "nombres de santos", "nombres de reyes"], "nombres de mujer"],
+        ["¿Qué pensaba Calvino de la levedad?", ["que era una virtud", "que era un defecto", "que era un sueño", "que era una moda"], "que era una virtud"]
       ],
       hunt: { label: "Tocá los nombres de ciudades", targets:
         ["zaira", "despina", "ottavia", "venezia"] } },
@@ -552,9 +552,9 @@
                smettere: "dejar de", scoraggiare: "desalentar (a scoraggiare... non è X, ma Y: lo que desalienta no es X sino Y)", certezza: "certeza",
                nonno: "abuelo" },
       questions: [
-        ["¿Por qué la tortura es inútil según Beccaria?", ["un culpable fuerte resiste y un inocente débil confiesa", "porque es cara", "porque la Iglesia la prohíbe en todos los tribunales desde hace siglos", "porque nadie confiesa"], "un culpable fuerte resiste y un inocente débil confiesa"],
-        ["¿Qué desalienta el crimen, según él?", ["la certeza de la pena", "la crueldad de la pena", "la religión", "la pobreza"], "la certeza de la pena"],
-        ["¿Qué pasó en Toscana en 1786?", ["abolió la pena de muerte", "prohibió el libro", "coronó a Beccaria", "invadió Milán"], "abolió la pena de muerte"]
+        ["¿Por qué la tortura es inútil según Beccaria?", ["porque el culpable fuerte resiste", "porque el inocente nunca confiesa", "porque nadie soporta tanto dolor", "porque la Iglesia la prohíbe"], "porque el culpable fuerte resiste"],
+        ["¿De qué escritor era abuelo Beccaria?", ["de Manzoni", "de Voltaire", "de Leopardi", "de Verga"], "de Manzoni"],
+        ["¿Qué pasó en Toscana en 1786?", ["abolió la pena de muerte", "abolió solo la tortura", "prohibió el libro", "tradujo el libro"], "abolió la pena de muerte"]
       ],
       hunt: { label: "Tocá las palabras del derecho penal", targets: ["delitti", "pene", "tortura", "pena", "crimine", "colpevole", "innocente"], neutral: ["confessare", "morte", "capitale"] } },
 
@@ -575,9 +575,9 @@
                dopoguerra: "posguerra", riconoscersi: "reconocerse", grotta: "gruta, cueva",
                buia: "oscura", sfondo: "fondo", razziali: "raciales", marito: "marido" },
       questions: [
-        ["¿Qué sigue el libro, en lugar de una trama?", ["las palabras de la familia", "la vida del padre", "la guerra", "un crimen"], "las palabras de la familia"],
-        ["¿Para qué sirven las expresiones familiares?", ["para reconocerse aun después de años", "para hablar en secreto", "para educar a los hijos con disciplina", "para escribir libros"], "para reconocerse aun después de años"],
-        ["¿Cuál es el tono del libro?", ["irónico y liviano", "trágico y solemne", "político y agresivo", "técnico"], "irónico y liviano"]
+        ["¿Qué sigue el libro, en lugar de una trama?", ["las palabras de la familia", "la vida del padre", "la historia del fascismo", "el arresto del marido"], "las palabras de la familia"],
+        ["¿Qué le pasó al marido de Natalia Ginzburg?", ["lo arrestaron y murió", "lo arrestaron y escapó", "volvió de la guerra", "ganó el Premio Strega"], "lo arrestaron y murió"],
+        ["¿Cuál es el tono del libro?", ["irónico y liviano", "trágico y solemne", "tierno y nostálgico", "seco y técnico"], "irónico y liviano"]
       ],
       hunt: { label: "Tocá las palabras que remiten a la historia del siglo XX", targets:
         ["dopoguerra", "fascismo", "razziali", "guerra", "arresto"] } },
@@ -610,11 +610,11 @@
                gatto: "gato", strano: "raro", penso: "pienso", "mezz'ora": "media hora",
                guarda: "mira", oggi: "hoy" },
       questions: [
-        ["¿Desde cuándo vive Martín en Bolonia?", ["desde hace tres meses", "desde hace un año", "desde hace dos años", "desde ayer"], "desde hace tres meses"],
-        ["¿Desde cuándo trabaja Paolo en el bar?", ["desde hace veinte años", "desde hace treinta años", "desde septiembre", "desde hace seis meses"], "desde hace veinte años"],
-        ["¿Qué tiene Paola desde hace seis meses?", ["un gato", "un perro", "un departamento", "un novio"], "un gato"]
+        ["¿Desde cuándo vive Martín en Bolonia?", ["desde hace tres meses", "desde hace un año", "desde hace dos años", "desde hace seis meses"], "desde hace tres meses"],
+        ["¿Desde cuándo trabaja Paolo en el bar?", ["desde hace veinte años", "desde hace treinta años", "desde hace dos años", "desde hace cuatro años"], "desde hace veinte años"],
+        ["¿Qué tiene Paola desde hace seis meses?", ["un gato", "un amigo", "un trabajo", "una casa"], "un gato"]
       ],
-      hunt: { label: "Tocá todos los da", targets: ["da"] } },
+      hunt: { label: "Tocá la preposición que dice desde cuándo", targets: ["da"] } },
 
     { id: "fl-mica", week: 18, series: "flood", n: 2, level: "A2", emoji: "🚫",
       title: "Non è mica tardi", grammar: "mica e le negazioni",
@@ -642,9 +642,9 @@
                stipendio: "sueldo", arrabbia: "(si arrabbia) se enoja", lamenta: "(si lamenta) se queja",
                piatti: "platos", lascia: "deja", ride: "se ríe" },
       questions: [
-        ["¿Por qué no hay nada en la heladera?", ["ninguno de los dos hizo las compras", "Giulia se comió todo", "se rompió la heladera el fin de semana", "Martín está de viaje"], "ninguno de los dos hizo las compras"],
-        ["¿Por qué Martín no puede pagar hoy?", ["el sueldo le llega mañana", "es tacaño", "Giulia se lo prohibió", "el restaurante es gratis"], "el sueldo le llega mañana"],
-        ["¿Qué hace Martín con las tagliatelle?", ["se come todo", "deja la mitad", "no las prueba", "las comparte con Marco"], "se come todo"]
+        ["¿Por qué no hay nada en la heladera?", ["nadie hizo las compras", "Giulia se comió todo", "la heladera no anda", "Martín olvidó las bolsas"], "nadie hizo las compras"],
+        ["¿Por qué Martín no puede pagar hoy?", ["cobra al otro día", "cobró el día antes", "ya gastó el sueldo", "perdió la billetera"], "cobra al otro día"],
+        ["¿Qué hace Martín con las tagliatelle?", ["se las come todas", "deja la mitad", "las deja en el plato", "se las da a Giulia"], "se las come todas"]
       ],
       hunt: { label: "Tocá todas las palabras negativas (mica, niente, mai, nessuno…)", targets:
         ["mica", "niente", "nulla", "nessuno", "mai", "neanche", "nemmeno", "più"] } },
@@ -673,11 +673,11 @@
                rimasti: "quedado (rimanere = quedar, sobrar)", pentola: "olla", nemmeno: "ni siquiera",
                dolci: "postres" },
       questions: [
-        ["¿Cuántos tortellini compra al final?", ["medio kilo", "un kilo", "dos kilos", "ninguno"], "medio kilo"],
-        ["¿Qué se olvidó de comprar?", ["las servilletas", "el vino", "el pan", "el queso"], "las servilletas"],
-        ["¿Qué sobró al final de la cena?", ["ni un tortellino, pero hay dos postres", "medio kilo de tortellini y un poco de vino", "todo el vino", "el pan"], "ni un tortellino, pero hay dos postres"]
+        ["¿Cuántos tortellini compra al final?", ["medio kilo", "un kilo", "dos kilos", "un kilo y medio"], "medio kilo"],
+        ["¿Qué se olvidó de comprar?", ["las servilletas", "las botellas", "los postres", "el parmesano"], "las servilletas"],
+        ["¿Qué queda para comer al final de la cena?", ["dos postres", "dos tortellini", "un solo postre", "un pan entero"], "dos postres"]
       ],
-      hunt: { label: "Tocá todos los ne", targets: ["ne"] } },
+      hunt: { label: "Tocá la palabrita que reemplaza una cantidad o «de eso»", targets: ["ne"] } },
 
     { id: "fl-ci", week: 21, series: "flood", n: 4, level: "B1", emoji: "📚",
       title: "Ci vado ogni giorno", grammar: "ci locativo",
@@ -703,11 +703,11 @@
                finestra: "ventana", forte: "(parlare forte) hablar alto", cornetti: "medialunas",
                nemmeno: "ni siquiera" },
       questions: [
-        ["¿Por qué Paola no vuelve a la biblioteca?", ["hace demasiado frío", "es muy ruidosa", "queda lejos", "cierra temprano los sábados"], "hace demasiado frío"],
-        ["¿Quién trabaja en el bar de via Saragozza?", ["la prima de Giulia", "la mamá de Paola", "Marco", "un amigo de Martín"], "la prima de Giulia"],
-        ["¿Cuántas páginas lee Martín en el bar?", ["ninguna", "una", "diez", "todo el libro"], "ninguna"]
+        ["¿Por qué Paola no vuelve a la biblioteca?", ["hace demasiado frío", "hay demasiado ruido", "cierra muy temprano", "queda demasiado lejos"], "hace demasiado frío"],
+        ["¿Quién trabaja en el bar de via Saragozza?", ["la prima de Giulia", "la prima de Paola", "una amiga de Martín", "una amiga de Paola"], "la prima de Giulia"],
+        ["¿Cuántas páginas lee Martín en el bar?", ["ninguna", "una sola", "tres y media", "unas cuantas"], "ninguna"]
       ],
-      hunt: { label: "Tocá todos los ci", targets: ["ci"] } },
+      hunt: { label: "Tocá la palabrita que reemplaza un lugar o «en eso»", targets: ["ci"] } },
 
     { id: "fl-combinati", week: 22, series: "flood", n: 5, level: "B1", emoji: "🎁",
       title: "Glielo porto io", grammar: "pronomi combinati",
@@ -736,9 +736,9 @@
                decina: "unos diez", direi: "diría", ricetta: "receta", assaggia: "prueba",
                compleanno: "cumpleaños" },
       questions: [
-        ["¿Qué tiene que devolver Martín?", ["un diccionario", "una torta", "una receta", "un libro de poesía"], "un diccionario"],
-        ["¿Qué decide la profesora?", ["se lo regala", "quiere que se lo mande por correo", "lo pide de vuelta enseguida", "se olvidó del libro"], "se lo regala"],
-        ["¿Quién prepara la torta?", ["Martín, con la receta de Giulia", "Giulia sola", "la profesora", "la prima de Giulia"], "Martín, con la receta de Giulia"]
+        ["¿Qué tiene que devolver Martín?", ["un diccionario", "unos apuntes", "una receta", "una torta"], "un diccionario"],
+        ["¿Qué decide la profesora?", ["se lo regala", "se lo pide enseguida", "se lo presta otro año", "se lo cambia por otro"], "se lo regala"],
+        ["¿Quién prepara la torta?", ["Martín", "Giulia", "la profesora", "los dos juntos"], "Martín"]
       ],
       hunt: { label: "Tocá todos los pronombres combinados (glielo, gliela, gliene…)", targets:
         ["glielo", "gliela", "glieli", "gliene", "restituirglielo", "dirglielo", "portaglielo"] } },
@@ -769,9 +769,9 @@
                dubito: "dudo", parlarne: "hablar de eso", racconti: "cuente", cervello: "cerebro",
                faccia: "(ce la faccia) pueda, dé abasto", birra: "cerveza" },
       questions: [
-        ["¿Qué cree Paolo, el barista?", ["que Martín está enamorado", "que está enfermo", "que trabaja demasiado", "que extraña a su madre y a Buenos Aires"], "que Martín está enamorado"],
-        ["¿Qué le pasa en realidad a Martín?", ["estudia inglés y el cerebro no le da abasto", "está enamorado", "está enfermo", "su madre está enferma"], "estudia inglés y el cerebro no le da abasto"],
-        ["¿Qué le propone Giulia al final?", ["una cerveza", "un café", "dormir", "dejar el inglés"], "una cerveza"]
+        ["¿Qué cree Paolo, el barista?", ["que Martín está enamorado", "que Martín extraña su casa", "que Martín trabaja mucho", "que Martín duerme poco"], "que Martín está enamorado"],
+        ["¿Qué le pasa en realidad a Martín?", ["estudia otro idioma", "extraña a su madre", "trabaja demasiado", "está enamorado"], "estudia otro idioma"],
+        ["¿Qué le propone Giulia al final?", ["una cerveza", "un café", "un descanso", "unas vacaciones"], "una cerveza"]
       ],
       hunt: { label: "Tocá todos los verbos en congiuntivo (sia, abbia, faccia…)", targets:
         ["sia", "lavori", "abbia", "manchi", "stia", "voglia", "racconti", "faccia"] } },
@@ -805,8 +805,8 @@
                stessa: "misma", altri: "(gli altri) los demás" },
       questions: [
         ["¿A qué hora debería haber puesto el despertador?", ["a las seis", "a las seis y media", "a las siete", "a las siete y veinte"], "a las seis"],
-        ["¿Qué pasó en la reunión?", ["el director presentó el proyecto sin él", "la cancelaron", "Martín llegó tarde pero presentó igual el proyecto", "el director no fue"], "el director presentó el proyecto sin él"],
-        ["¿Qué habría hecho Giulia en su lugar?", ["lo mismo, y comer dos medialunas", "llamar desde el tren", "renunciar", "escribir un mail"], "lo mismo, y comer dos medialunas"]
+        ["¿Qué pasó en la reunión?", ["mostraron su proyecto sin él", "él mostró mal su proyecto", "el director suspendió todo", "lo esperaron diez minutos"], "mostraron su proyecto sin él"],
+        ["¿Qué habría hecho Giulia en su lugar?", ["lo mismo que él", "llamar desde el tren", "tomar el tren anterior", "quedarse en el bar"], "lo mismo que él"]
       ],
       hunt: { label: "Tocá los verbos del condizionale passato (avrei dovuto, sarei arrivato…)", targets: ["avrei", "avresti", "avrebbe", "avremmo", "sarei", "saresti", "dovuto", "potuto", "voluto", "arrivato", "aspettato", "sentito", "stato", "fatto", "mangiato"], skip: ["stato un"] } },
 
@@ -836,10 +836,10 @@
                suonano: "suenan", fondo: "(in fondo a) al pie de", prima: "(prima o poi) tarde o temprano" },
       questions: [
         ["¿Cuántos kilómetros de portici tiene Bolonia?", ["cuarenta", "cuatro", "catorce", "cuatrocientos"], "cuarenta"],
-        ["¿Por qué vino Martín a Bolonia?", ["por el trabajo", "por Giulia", "por la universidad", "por la comida"], "por el trabajo"],
-        ["¿Qué pasa a las siete de la tarde?", ["las torres se ponen rojas y suenan las campanas", "cierra el bar", "llegan los estudiantes a la plaza y abren los bares", "empieza el curso"], "las torres se ponen rojas y suenan las campanas"]
+        ["¿Por qué vino Martín a Bolonia?", ["por el trabajo", "por los portici", "por la universidad", "por una amiga"], "por el trabajo"],
+        ["¿Qué pasa a las siete de la tarde?", ["suenan las campanas", "cierra la biblioteca", "pasan los estudiantes", "llega Giulia a casa"], "suenan las campanas"]
       ],
-      hunt: { label: "Tocá todos los cui, quale y quali", targets: ["cui", "quale", "quali"] } },
+      hunt: { label: "Tocá los relativos que van detrás de una preposición o un artículo", targets: ["cui", "quale", "quali"] } },
 
     { id: "fl-si", week: 36, series: "flood", n: 9, level: "B2", emoji: "☕",
       title: "Come si fa in Italia", grammar: "si impersonale e passivante",
@@ -866,11 +866,11 @@
                scarpe: "zapatos", padrone: "(padrone di casa) dueño de casa", vicini: "vecinos",
                ascensore: "ascensor", rinuncia: "renuncia", macchina: "auto" },
       questions: [
-        ["¿Cómo se toma el café en Italia?", ["de pie, en la barra", "sentado y con leche", "siempre como cappuccino", "en la calle"], "de pie, en la barra"],
-        ["¿Cuándo se come el pan, según el texto?", ["con el segundo plato o para limpiar el plato", "con la pasta", "antes de la comida", "nunca"], "con el segundo plato o para limpiar el plato"],
-        ["¿Qué hace la gente con el auto?", ["protesta contra el tráfico pero no renuncia al auto", "lo deja en casa", "lo usa solo el domingo, para ir a comer a lo de los suegros", "lo vende"], "protesta contra el tráfico pero no renuncia al auto"]
+        ["¿Cómo se toma el café en Italia?", ["de pie, en la barra", "sentado, en una mesa", "de pie, en la calle", "sentado, con leche"], "de pie, en la barra"],
+        ["¿Cuándo se come el pan, según el texto?", ["con el segundo plato", "junto con la pasta", "antes de la comida", "con los tortellini"], "con el segundo plato"],
+        ["¿Qué hace la gente con el auto?", ["protesta y lo sigue usando", "protesta y lo deja en casa", "lo cambia por la bicicleta", "lo usa solo el domingo"], "protesta y lo sigue usando"]
       ],
-      hunt: { label: "Tocá todos los si", targets: ["si"] } },
+      hunt: { label: "Tocá la palabrita que deja la acción sin nombrar quién la hace", targets: ["si"] } },
 
     { id: "fl-remoto", week: 37, series: "flood", n: 10, level: "B2", emoji: "🍲",
       title: "La leggenda del tortellino", grammar: "passato remoto narrativo",
@@ -896,9 +896,9 @@
                serratura: "cerradura", ombelico: "ombligo", riempì: "llenó (riempire)", dito: "dedo",
                brodo: "caldo", inventore: "inventor", mezzo: "(nel mezzo) en el medio" },
       questions: [
-        ["¿Dónde se detienen los dioses?", ["en una posada de Castelfranco Emilia", "en Bolonia", "en una posada de Módena, cerca del Duomo", "en Venecia"], "en una posada de Castelfranco Emilia"],
-        ["¿Qué vio el posadero por la cerradura?", ["el ombligo de Venus", "a Baco borracho", "a Marte dormido", "la cocina"], "el ombligo de Venus"],
-        ["¿Quién ganó la discusión sobre el inventor?", ["nadie: Bolonia y Módena siguen discutiendo", "Bolonia", "Módena", "Castelfranco"], "nadie: Bolonia y Módena siguen discutiendo"]
+        ["¿Dónde se detienen los dioses?", ["en Castelfranco", "en Bolonia", "en Módena", "en Venecia"], "en Castelfranco"],
+        ["¿Qué vio el posadero por la cerradura?", ["el ombligo de Venus", "los ojos de Venus", "la batalla de Marte", "a Baco borracho"], "el ombligo de Venus"],
+        ["¿Quién ganó la discusión sobre el inventor?", ["nadie todavía", "Bolonia", "Módena", "Castelfranco"], "nadie todavía"]
       ],
       hunt: { label: "Tocá todos los verbos en passato remoto", targets:
         ["scesero", "viaggiarono", "fermarono", "diede", "preparò", "bevve", "raccontò", "andò", "riuscì", "salì", "guardò", "vide", "corse", "prese", "riempì", "chiuse", "nacque", "partirono", "servì", "trovarono", "passò", "fu"] } },
@@ -928,9 +928,9 @@
                cuocere: "cocinar (al fuego)", riposare: "reposar", capotavola: "cabecera de la mesa",
                ospite: "invitado", cima: "(in cima) en la cima", sospira: "suspira", manca: "(ci manca) la extrañamos" },
       questions: [
-        ["¿Para qué hace venir a un plomero?", ["por una canilla que gotea", "por el sofá", "por las cortinas del living", "por la heladera"], "por una canilla que gotea"],
-        ["¿Cuánto tiempo hace cocinar el ragú?", ["seis horas", "una hora", "tres días", "una noche"], "seis horas"],
-        ["¿Adónde lleva Martín a la madre de Giulia a pie?", ["a San Luca", "a Módena", "al mercado", "a Nápoles"], "a San Luca"]
+        ["¿Para qué hace venir a un plomero?", ["por una canilla", "por las cortinas", "por el sofá", "por la heladera"], "por una canilla"],
+        ["¿Cuánto tiempo hace cocinar el ragú?", ["seis horas", "tres horas", "una noche", "tres días"], "seis horas"],
+        ["¿Hasta dónde hace subir Martín a la madre de Giulia, a pie?", ["hasta San Luca", "hasta las torres", "hasta Altamura", "hasta la estación"], "hasta San Luca"]
       ],
       hunt: { label: "Tocá las formas de fare y lasciare seguidas de infinitivo", targets:
         ["fa", "faccio", "fai", "fare", "fatto", "lasciare", "lascia", "lasciamo"] } },
@@ -961,9 +961,9 @@
                nebbia: "niebla", pianura: "llanura", fiato: "(riprendere fiato) recuperar el aliento",
                tratto: "tramo", fatta: "(ce l'ho fatta) lo logré", ingannato: "engañado" },
       questions: [
-        ["¿Cuántos arcos tiene el pórtico de San Luca?", ["666", "66", "1000", "40"], "666"],
-        ["¿Qué consejo le da Paola para cansarse menos?", ["respirar contando los escalones", "no mirar hacia arriba mientras sube", "correr más rápido", "tomar agua"], "respirar contando los escalones"],
-        ["¿A qué hora recibe la foto la madre?", ["a las tres de la mañana", "a las siete", "al mediodía", "a las nueve de la noche"], "a las tres de la mañana"]
+        ["¿Cuántos arcos tiene el pórtico de San Luca?", ["666", "66", "606", "660"], "666"],
+        ["¿Qué consejo le da Paola para cansarse menos?", ["contar los escalones", "mirar los escalones", "no parar en la mitad", "respirar por la boca"], "contar los escalones"],
+        ["¿A qué hora recibe la foto la madre?", ["a las tres de la mañana", "a las tres de la tarde", "a las siete de la mañana", "a las siete de la tarde"], "a las tres de la mañana"]
       ],
       hunt: { label: "Tocá todos los gerundios", targets:
         ["ridendo", "pensando", "attraversando", "arrivando", "sudando", "contando", "correndo", "sapendo", "appoggiandosi", "guardando", "riprendendo", "camminando", "parlando", "sedendosi", "essendo", "scendendo", "vedendolo"] } },
@@ -988,9 +988,9 @@
       gloss: { passaggio: "paso", banco: "barra (del bar)", cornetto: "medialuna", cassa: "caja", scontrino: "ticket (de caja)",
                servizio: "servicio de mesa", bevanda: "bebida", sorridere: "sonreír", vieta: "prohíbe" },
       questions: [
-        ["Dove fanno colazione molti italiani, la mattina?", ["al banco, in piedi", "seduti al tavolo", "a casa, a letto", "in ufficio, in riunione"], "al banco, in piedi"],
-        ["Che cosa fai prima di ordinare, nei bar di città?", ["paghi alla cassa", "chiedi il menù", "lasci la mancia", "ti siedi al tavolo"], "paghi alla cassa"],
-        ["Perché al tavolo il caffè costa di più?", ["perché paghi il servizio", "perché la tazza è più grande", "perché è più buono", "perché lo porta il capo"], "perché paghi il servizio"]
+        ["Dove fanno colazione molti italiani, la mattina?", ["al banco, in piedi", "al tavolo, seduti", "in ufficio, in piedi", "a casa, velocemente"], "al banco, in piedi"],
+        ["Che cosa fai prima di ordinare, nei bar di città?", ["paghi alla cassa", "ti siedi al tavolo", "prendi il cornetto", "chiedi il conto"], "paghi alla cassa"],
+        ["Perché al tavolo il caffè costa di più?", ["perché paghi il servizio", "perché paghi anche il cornetto", "perché la tazza è più grande", "perché è un caffè più buono"], "perché paghi il servizio"]
       ],
       hunt: { label: "Tocá los adverbios en -mente", targets: ["velocemente", "tranquillamente", "tradizionalmente", "naturalmente"] } },
 
@@ -1009,9 +1009,9 @@
                sindaco: "intendente", eleggono: "eligen", statuto: "estatuto", compito: "tarea, función", sanità: "salud pública",
                contano: "pesan, cuentan" },
       questions: [
-        ["Chi guida il Comune?", ["il sindaco", "il presidente", "il prefetto", "il ministro"], "il sindaco"],
-        ["Quante sono le Regioni italiane?", ["venti", "cinque", "cento", "dodici"], "venti"],
-        ["Che cosa organizzano le Regioni?", ["la sanità", "l'anagrafe", "la raccolta dei rifiuti", "le carte d'identità"], "la sanità"]
+        ["Chi guida il Comune?", ["il sindaco", "il presidente", "la Regione", "la Provincia"], "il sindaco"],
+        ["Quante sono le Regioni italiane?", ["venti", "cinque", "quindici", "venticinque"], "venti"],
+        ["Di che cosa si occupano oggi le Province?", ["di strade e scuole superiori", "di rifiuti e parcheggi", "di medici e ospedali", "di documenti e anagrafe"], "di strade e scuole superiori"]
       ],
       hunt: { label: "Tocá los conectores", targets: ["infatti", "cioè", "inoltre", "però", "insomma", "invece"] } },
 
@@ -1029,11 +1029,11 @@
       gloss: { strumento: "herramienta", monarchia: "monarquía", abrogativo: "derogatorio (anula una ley)", firme: "firmas",
                quorum: "quórum", elettori: "electores", raggiunto: "alcanzado", apposta: "a propósito" },
       questions: [
-        ["Che cosa hanno scelto gli italiani il 2 giugno 1946?", ["tra monarchia e repubblica", "il nuovo presidente", "una nuova legge sul lavoro", "tra due partiti"], "tra monarchia e repubblica"],
-        ["Quando è valido un referendum abrogativo?", ["se vota più della metà degli elettori", "se lo firmano cinquecentomila cittadini", "se il governo è d'accordo", "sempre, con qualsiasi risultato"], "se vota più della metà degli elettori"],
-        ["Che cosa pensano alcuni degli italiani di oggi?", ["che non si interessino più alla politica", "che votino troppo spesso", "che non abbiano mai capito come si vota", "che preferiscano la monarchia"], "che non si interessino più alla politica"]
+        ["Che cosa hanno scelto gli italiani il 2 giugno 1946?", ["tra monarchia e repubblica", "tra due partiti politici", "una legge da cancellare", "il primo presidente"], "tra monarchia e repubblica"],
+        ["Quando è valido un referendum abrogativo?", ["se vota più di metà degli elettori", "se lo chiedono 500.000 elettori", "se il governo è d'accordo", "se vince il «no» per poco"], "se vota più di metà degli elettori"],
+        ["Che cosa pensano alcuni degli italiani di oggi?", ["che la politica non li interessi più", "che le firme siano troppo poche", "che votino solo al referendum", "che restino a casa per paura"], "che la politica non li interessi più"]
       ],
-      hunt: { label: "Tocá los auxiliares del congiuntivo passato (abbiano, siano)", targets: ["abbiano", "siano"] } },
+      hunt: { label: "Tocá los auxiliares del congiuntivo passato", targets: ["abbiano", "siano"] } },
 
     { id: "cv-30", week: 30, series: "cultura", area: "Civiltà", n: 14, level: "B2", emoji: "📺",
       title: "La Rai e i giornali", grammar: "congiuntivo imperfetto",
@@ -1049,8 +1049,8 @@
       gloss: { televisore: "televisor", quiz: "programa de preguntas", maestro: "maestro de escuela", tardi: "tarde",
                canone: "abono, tasa", bolletta: "factura", quotidiani: "diarios", venduti: "vendidos", gratis: "gratis" },
       questions: [
-        ["Perché negli anni Cinquanta i vicini andavano al bar?", ["per vedere la televisione insieme", "per leggere il giornale", "per ascoltare la radio", "per giocare a carte con gli amici"], "per vedere la televisione insieme"],
-        ["Che cosa voleva lo Stato con il programma di Manzi?", ["che gli adulti imparassero a leggere", "che i bambini guardassero la tv", "che la gente comprasse un televisore", "che i giornali costassero meno"], "che gli adulti imparassero a leggere"],
+        ["Perché negli anni Cinquanta i vicini andavano al bar?", ["per vedere la tv insieme", "per leggere il giornale", "per imparare a leggere", "per pagare il canone"], "per vedere la tv insieme"],
+        ["Che cosa voleva lo Stato con il programma di Manzi?", ["che gli adulti imparassero a leggere", "che la gente comprasse i giornali", "che i bambini guardassero la tv", "che tutti pagassero il canone"], "che gli adulti imparassero a leggere"],
         ["Di che colore è la carta della Gazzetta dello Sport?", ["rosa", "bianca", "gialla", "verde"], "rosa"]
       ],
       hunt: { label: "Tocá el congiuntivo imperfetto", targets: ["potessero", "imparasse", "fossero"] } },
@@ -1070,9 +1070,9 @@
                stage: "pasantía", busta: "(busta paga) recibo de sueldo", lordo: "bruto", netto: "neto", stipendio: "sueldo",
                contributi: "aportes", pensione: "jubilación", tredicesima: "aguinaldo", somma: "suma" },
       questions: [
-        ["Che cos'è la tredicesima?", ["uno stipendio in più a dicembre", "una tassa per la pensione", "un contratto che dura tredici mesi", "un giorno di ferie"], "uno stipendio in più a dicembre"],
-        ["Dove vanno i contributi per la pensione?", ["all'INPS", "al Comune", "all'azienda", "alla banca"], "all'INPS"],
-        ["Che cosa avrebbe dovuto fare Martina?", ["leggere meglio il contratto", "chiedere uno stipendio più alto", "comprare meno cose", "cambiare lavoro subito"], "leggere meglio il contratto"]
+        ["Che cos'è la tredicesima?", ["uno stipendio in più", "una tassa in più", "un giorno di ferie in più", "un mese di lavoro in più"], "uno stipendio in più"],
+        ["Dove vanno i contributi per la pensione?", ["all'INPS", "all'azienda", "al TFR", "alla banca"], "all'INPS"],
+        ["Che cosa avrebbe dovuto fare Martina?", ["leggere meglio il contratto", "comprare meno cose", "chiedere uno stipendio più alto", "cominciare con uno stage"], "leggere meglio il contratto"]
       ],
       hunt: { label: "Tocá el auxiliar del condizionale passato", targets: ["avrei"] } },
 
@@ -1091,9 +1091,9 @@
                entrate: "(Agenzia delle Entrate) la oficina de impuestos", tessera: "tarjeta", sanitaria: "de salud",
                scaricare: "deducir", spese: "gastos", medicinali: "remedios" },
       questions: [
-        ["Che cosa pensava Julián quando è arrivato?", ["che bastasse il passaporto", "che il lavoro fosse facile", "che Torino fosse piccola", "che servisse un visto"], "che bastasse il passaporto"],
-        ["Quanti caratteri ha il codice fiscale?", ["sedici", "dieci", "otto", "venti"], "sedici"],
-        ["A che cosa serve la tessera in farmacia?", ["a scaricare le spese dalle tasse", "a pagare meno le medicine subito", "a comprare medicine senza ricetta", "a vedere il medico di base"], "a scaricare le spese dalle tasse"]
+        ["Che cosa pensava Julián quando è arrivato?", ["che bastasse il passaporto", "che servisse il codice fiscale", "che bastasse la tessera", "che servisse un contratto"], "che bastasse il passaporto"],
+        ["Quanti caratteri ha il codice fiscale?", ["sedici", "sessanta", "sette", "sei"], "sedici"],
+        ["A che cosa serve la tessera in farmacia?", ["a pagare meno tasse", "a pagare più tardi", "a comprare senza ricetta", "a scegliere il medico"], "a pagare meno tasse"]
       ],
       hunt: { label: "Tocá los verbos que dependen de otro en pasado (bastasse, doveva…)", targets: ["bastasse", "doveva", "servisse", "avrebbe"], neutral: ["pensava", "sapeva", "aveva", "l'aveva"] } },
 
@@ -1112,8 +1112,8 @@
                rifiutarlo: "rechazarlo", sessione: "turno de exámenes", corona: "corona", alloro: "laurel", indimenticabile: "inolvidable" },
       questions: [
         ["Quanto dura la laurea triennale?", ["tre anni", "due anni", "cinque anni", "sei anni"], "tre anni"],
-        ["Che cosa puoi fare se il voto non ti piace?", ["rifiutarlo e ripetere l'esame", "chiedere di cambiare professore subito", "pagare per cambiarlo", "scrivere al rettore"], "rifiutarlo e ripetere l'esame"],
-        ["Che cosa avrebbe fatto Tomás, se avesse saputo degli esami orali?", ["avrebbe studiato in un altro modo", "avrebbe scelto un'altra università", "non sarebbe venuto in Italia", "avrebbe cambiato facoltà"], "avrebbe studiato in un altro modo"]
+        ["Quanto dura Medicina?", ["sei anni", "cinque anni", "tre anni", "due anni"], "sei anni"],
+        ["Che cosa avrebbe fatto Tomás, se avesse saputo degli esami orali?", ["avrebbe studiato in un altro modo", "avrebbe scelto un'altra università", "avrebbe studiato in Argentina", "avrebbe rifiutato il voto"], "avrebbe studiato in un altro modo"]
       ],
       hunt: { label: "Tocá el congiuntivo después de se", targets: ["avessi", "dovessi"] } },
 
@@ -1131,9 +1131,9 @@
       gloss: { cenone: "gran cena", vigilia: "víspera (Nochebuena)", lenticchie: "lentejas", brindano: "brindan",
                spumante: "espumante", scopa: "escoba", carbone: "carbón", proverbio: "refrán", via: "(portare via) llevarse" },
       questions: [
-        ["Che cosa mangiano molte famiglie del Sud la sera del 24?", ["molto pesce", "solo carne", "le lenticchie", "il panettone e basta"], "molto pesce"],
-        ["Perché gli italiani mangiano le lenticchie a Capodanno?", ["perché portano soldi", "perché sono leggere", "perché costano poco", "perché piacciono ai bambini"], "perché portano soldi"],
-        ["Che cosa porta la Befana ai bambini cattivi?", ["il carbone", "i dolci", "i regali", "niente"], "il carbone"]
+        ["Che cosa mangiano molte famiglie del Sud la sera del 24?", ["molto pesce", "molta carne", "le lenticchie", "i dolci"], "molto pesce"],
+        ["Che cosa dice il proverbio dell'Epifania?", ["che chiude le feste", "che apre le feste", "che porta i soldi", "che porta i dolci"], "che chiude le feste"],
+        ["Che cosa porta la Befana ai bambini cattivi?", ["il carbone", "i dolci", "la scopa", "niente"], "il carbone"]
       ],
       hunt: { label: "Tocá los pronombres relativos", targets: ["cui", "che"] } },
 
@@ -1151,9 +1151,9 @@
                sacchetto: "bolsita", bidone: "tacho", ritirata: "retirada", adesivo: "calco, etiqueta", incubo: "pesadilla",
                riciclato: "reciclado" },
       questions: [
-        ["Come viene fatta la raccolta in alcuni Comuni?", ["porta a porta, con un calendario", "solo una volta al mese", "dai cittadini, con la propria macchina", "di notte, senza calendario"], "porta a porta, con un calendario"],
-        ["Che cosa rischia chi sbaglia?", ["una multa", "il carcere", "un corso obbligatorio", "niente"], "una multa"],
-        ["Quanti rifiuti vengono riciclati in alcune regioni del Nord?", ["più del settanta per cento", "meno della metà", "circa il dieci per cento", "tutti"], "più del settanta per cento"]
+        ["Che cosa serve per la raccolta porta a porta?", ["un calendario preciso", "un bidone in strada", "un adesivo rosso", "un permesso del Comune"], "un calendario preciso"],
+        ["Che cosa rischia chi sbaglia?", ["una multa", "una denuncia", "un controllo", "un corso"], "una multa"],
+        ["Quanti rifiuti vengono riciclati in alcune regioni del Nord?", ["più del 70 per cento", "meno del 70 per cento", "circa il 17 per cento", "quasi il 100 per cento"], "più del 70 per cento"]
       ],
       hunt: { label: "Tocá los auxiliares de la pasiva (venire, andare)", targets: ["vengono", "viene", "va"] } },
 
@@ -1171,11 +1171,11 @@
                stendono: "cuelgan (la ropa)", panni: "ropa lavada", androne: "hall de entrada", pulizie: "limpieza",
                millesimi: "milésimos (según el tamaño)", tetto: "techo", verbale: "acta" },
       questions: [
-        ["Quando non si può fare rumore?", ["dopo le dieci e dopo pranzo", "solo la domenica mattina", "mai, in nessun momento", "prima delle otto di mattina"], "dopo le dieci e dopo pranzo"],
-        ["Come si dividono le spese comuni?", ["in millesimi, secondo l'appartamento", "in parti uguali tra tutti", "le paga l'amministratore", "le paga chi abita al piano terra"], "in millesimi, secondo l'appartamento"],
-        ["Chi scrive il verbale dell'assemblea?", ["l'amministratore", "il vicino più anziano", "il portiere", "il sindaco"], "l'amministratore"]
+        ["Quando non si può fare rumore?", ["dopo le dieci e dopo pranzo", "prima delle dieci di mattina", "solo dopo le dieci di sera", "durante l'assemblea"], "dopo le dieci e dopo pranzo"],
+        ["Che cosa non si lascia nell'androne?", ["le biciclette", "i panni", "i rifiuti", "le scarpe"], "le biciclette"],
+        ["Chi scrive il verbale dell'assemblea?", ["l'amministratore", "il proprietario", "il portiere", "un vicino"], "l'amministratore"]
       ],
-      hunt: { label: "Tocá cada si impersonal o pasivante", targets: ["si"] } },
+      hunt: { label: "Tocá la palabrita que deja la acción sin nombrar quién la hace", targets: ["si"] } },
 
     { id: "cv-37", week: 37, series: "cultura", area: "Civiltà", n: 21, level: "B2", emoji: "🏥",
       title: "Il Servizio sanitario nazionale", grammar: "passato remoto",
@@ -1191,9 +1191,9 @@
       gloss: { assistenza: "atención médica", sanitario: "de salud", sanitaria: "sanitaria (de salud)", residente: "residente", base: "(medico di base) médico de cabecera", specialistiche: "de especialistas", mutue: "obras sociales (de antes)", casse: "cajas", copertura: "cobertura", stabilì: "estableció",
                diritto: "derecho", elenco: "lista", visite: "consultas", quota: "cuota", ticket: "copago", firmò: "firmó" },
       questions: [
-        ["Quando nacque il Servizio sanitario nazionale?", ["nel 1978", "nel 1946", "nel 1968", "nel 1990"], "nel 1978"],
-        ["Che cosa si paga spesso per gli esami?", ["il ticket", "la mutua", "il medico di base", "la tessera"], "il ticket"],
-        ["Chi era Tina Anselmi?", ["la ministra che firmò la legge", "la prima presidente della Repubblica", "una dottoressa della ASL", "la fondatrice delle mutue"], "la ministra che firmò la legge"]
+        ["Quando nacque il Servizio sanitario nazionale?", ["nel 1978", "nel 1976", "nel 1968", "nel 1987"], "nel 1978"],
+        ["Che cosa si paga spesso per gli esami?", ["il ticket", "la mutua", "la tessera", "la tassa ASL"], "il ticket"],
+        ["Chi era Tina Anselmi?", ["la ministra che firmò la legge", "la presidente della Repubblica", "la dottoressa che fondò la ASL", "la direttrice delle mutue"], "la ministra che firmò la legge"]
       ],
       hunt: { label: "Tocá el passato remoto", targets: ["nacque", "stabilì", "fu", "firmò"] } },
 
@@ -1213,9 +1213,9 @@
                trattativa: "negociación", fasce: "franjas", garanzia: "garantía",
                pendolare: "persona que viaja todos los días al trabajo" },
       questions: [
-        ["Che cosa chiedevano i sindacati?", ["contratti migliori", "meno ore di lavoro", "nuovi treni", "un ministro diverso"], "contratti migliori"],
-        ["Che cosa ha risposto il ministro?", ["che avrebbe aperto una trattativa", "che lo sciopero era illegale", "che gli stipendi sarebbero aumentati", "che non c'erano soldi"], "che avrebbe aperto una trattativa"],
-        ["Che cosa sono le fasce di garanzia?", ["ore in cui i mezzi devono circolare", "giorni in cui è vietato scioperare", "sconti sui biglietti del treno", "aumenti di stipendio garantiti"], "ore in cui i mezzi devono circolare"]
+        ["Che cosa chiedevano i sindacati?", ["contratti migliori", "orari migliori", "treni migliori", "fasce di garanzia"], "contratti migliori"],
+        ["Che cosa ha risposto il ministro?", ["che avrebbe aperto una trattativa", "che avrebbe chiuso la trattativa", "che avrebbe vietato lo sciopero", "che avrebbe alzato gli stipendi"], "che avrebbe aperto una trattativa"],
+        ["Che cosa sono le fasce di garanzia?", ["ore in cui i mezzi circolano", "ore in cui i mezzi si fermano", "giorni senza scioperi", "biglietti a prezzo ridotto"], "ore in cui i mezzi circolano"]
       ],
       hunt: { label: "Tocá los verbos que presentan lo que dijo otro", targets: ["spiegato", "risposto", "detto"] } },
 
@@ -1233,8 +1233,8 @@
                sportello: "ventanilla", impronte: "huellas", modulo: "formulario", cabina: "cabina (de fotos)",
                sbrigare: "resolver (un trámite)", impiegata: "empleada" },
       questions: [
-        ["Chi controlla l'indirizzo dopo la registrazione?", ["un vigile", "il sindaco", "un vicino di casa", "il proprietario"], "un vigile"],
-        ["Quanto tempo ci vuole per ricevere la carta?", ["circa sei giorni", "più o meno due mesi", "un anno", "un'ora"], "circa sei giorni"],
+        ["Quando si fa la foto per la carta d'identità?", ["prima di andare allo sportello", "allo sportello, con le impronte", "a casa, davanti al vigile", "dopo la firma del modulo"], "prima di andare allo sportello"],
+        ["Quanto tempo ci vuole per ricevere la carta?", ["circa sei giorni", "circa dieci giorni", "circa sedici giorni", "circa sei settimane"], "circa sei giorni"],
         ["Chi ha aiutato Camila?", ["una vicina", "l'impiegata", "un fotografo", "un vigile"], "una vicina"]
       ],
       hunt: { label: "Tocá las formas de fare y lasciare del causativo", targets: ["fa", "farti", "fanno", "fai", "lasciato", "fatta"] } },
@@ -1253,9 +1253,9 @@
       gloss: { carabinieri: "carabineros (policía militar)", pompieri: "bomberos", centrale: "central", smista: "deriva, distribuye",
                fumo: "humo", gridare: "gritar", riattaccare: "cortar (el teléfono)", finché: "hasta que", riempirsi: "llenarse" },
       questions: [
-        ["Che cosa fa la centrale unica?", ["smista la chiamata", "manda sempre la polizia", "chiama i parenti", "scrive una multa"], "smista la chiamata"],
-        ["Che cosa non devi fare durante la chiamata?", ["riattaccare prima del tempo", "descrivere quello che vedi", "dire dove ti trovi", "rispondere alle domande"], "riattaccare prima del tempo"],
-        ["Dopo quanti minuti sono arrivati i pompieri?", ["otto", "due", "venti", "quaranta"], "otto"]
+        ["Che cosa fa la centrale unica?", ["smista la chiamata", "registra la chiamata", "chiude la chiamata", "manda i carabinieri"], "smista la chiamata"],
+        ["Che cosa non devi fare durante la chiamata?", ["riattaccare per primo", "descrivere quello che senti", "dire dove ti trovi", "aspettare l'operatore"], "riattaccare per primo"],
+        ["Dopo quanti minuti sono arrivati i pompieri?", ["otto", "diciotto", "due", "venti"], "otto"]
       ],
       hunt: { label: "Tocá los infinitivos después de vedere y sentire", targets: ["uscire", "gridare", "rimanere", "riempirsi", "arrivare"] } },
 
@@ -1276,9 +1276,9 @@
                provvedere: "(provvedere a) encargarse de", attenersi: "atenerse", rivolgersi: "recurrir",
                patronato: "oficina gratuita de ayuda con trámites" },
       questions: [
-        ["A che cosa serve lo SPID?", ["ad accedere ai siti pubblici", "a mandare lettere certificate", "a pagare le tasse in banca", "a chiedere la residenza"], "ad accedere ai siti pubblici"],
-        ["Che valore ha un messaggio PEC?", ["quello di una raccomandata", "nessun valore legale", "quello di una firma dal notaio", "quello di una telefonata"], "quello di una raccomandata"],
-        ["Che cosa fanno molti stranieri alla fine?", ["si rivolgono a un patronato", "chiedono aiuto al sindaco", "rinunciano alla residenza", "pagano un avvocato"], "si rivolgono a un patronato"]
+        ["A che cosa serve lo SPID?", ["ad accedere ai siti pubblici", "a mandare lettere certificate", "a ricevere le raccomandate", "a parlare con lo sportello"], "ad accedere ai siti pubblici"],
+        ["Che valore ha un messaggio PEC?", ["quello di una raccomandata", "quello di una mail normale", "quello di un'identità", "quello di una firma"], "quello di una raccomandata"],
+        ["Che cosa fanno molti stranieri alla fine?", ["vanno da un patronato", "vanno da un avvocato", "tornano allo sportello", "mandano una mail normale"], "vanno da un patronato"]
       ],
       hunt: { label: "Tocá los verbos que piden a, di o per", targets: ["permette", "serve", "chiedono", "rifiutano", "invita", "provvedere", "ricorda", "attenersi", "finiscono", "rivolgersi"] } },
 
@@ -1296,9 +1296,9 @@
                impegnativa: "orden de derivación", prenota: "(prenotare) sacar turno", prenotazione: "turnos",
                ticket: "copago", rassicurante: "tranquilizador" },
       questions: [
-        ["Quanto costa una visita dal medico di base?", ["niente", "il ticket", "trenta euro", "dipende dalla ASL"], "niente"],
-        ["Che cosa serve per vedere uno specialista?", ["la ricetta del medico di base", "solo la tessera sanitaria", "una lettera firmata dall'ospedale", "il permesso del Comune"], "la ricetta del medico di base"],
-        ["Che cosa pensa oggi Lucía del medico di base?", ["che è comodo e rassicurante", "che è inutile e lento", "che costa troppo", "che non conosce la sua storia"], "che è comodo e rassicurante"]
+        ["Quanto costa una visita dal medico di base?", ["niente", "il ticket", "trenta euro", "metà del ticket"], "niente"],
+        ["Che cos'è il CUP?", ["il centro dove si prenota", "il medico che fa la ricetta", "il ticket per la visita", "l'elenco dei medici"], "il centro dove si prenota"],
+        ["Che cosa pensa oggi Lucía del medico di base?", ["che è comodo averlo", "che è inutile averlo", "che fa aspettare troppo", "che conosce poco la sua storia"], "che è comodo averlo"]
       ],
       hunt: { label: "Tocá los infinitivos", targets: ["scegliere", "fare", "aver", "vedere", "farsi", "scrivere", "prenotare", "aspettare", "passare", "sapere", "visitare"] } },
 
@@ -1317,9 +1317,9 @@
                gravità: "gravedad", assegna: "asigna", guardia: "(guardia medica) médico de guardia", festivi: "feriados",
                distorsione: "esguince", caviglia: "tobillo" },
       questions: [
-        ["Chi decide il codice?", ["un infermiere", "il primo medico libero", "il paziente", "la guardia medica"], "un infermiere"],
-        ["Che cosa significa il codice bianco?", ["un problema non urgente", "un pericolo di vita", "un caso da operare subito", "un paziente di passaggio"], "un problema non urgente"],
-        ["Perché Diego alla fine ha capito?", ["ha visto arrivare molte ambulanze", "un medico gli ha spiegato tutto", "la caviglia non gli faceva più male", "ha letto un cartello"], "ha visto arrivare molte ambulanze"]
+        ["Chi decide il codice?", ["un infermiere", "un medico", "il paziente", "la guardia medica"], "un infermiere"],
+        ["Che cosa significa il codice bianco?", ["un problema non urgente", "un caso da vedere subito", "un'attesa molto breve", "un pericolo di vita"], "un problema non urgente"],
+        ["Perché Diego alla fine ha capito?", ["ha visto molte ambulanze", "ha parlato con un medico", "ha letto il suo codice", "ha smesso di sentire male"], "ha visto molte ambulanze"]
       ],
       hunt: { label: "Tocá los gerundios", targets: ["parlando", "misurando", "avendo", "vedendo"] } },
 
@@ -1337,9 +1337,9 @@
                mancia: "propina", rimane: "(rimanerci male) ofenderse", romana: "(alla romana) en partes iguales",
                insalata: "ensalada", frega: "(fregarsene) no importarle nada" },
       questions: [
-        ["Quando porta il conto il cameriere?", ["quando lo chiedi tu", "subito dopo il dolce", "insieme al caffè", "prima di servire"], "quando lo chiedi tu"],
-        ["Che cos'è il coperto?", ["il pane e il servizio della tavola", "la mancia per il cameriere", "una tassa del Comune", "il prezzo del vino della casa e dell'acqua"], "il pane e il servizio della tavola"],
-        ["Che cosa significa pagare «alla romana»?", ["dividere il totale in parti uguali", "pagare solo quello che hai mangiato", "lasciare pagare chi ha invitato", "pagare in contanti"], "dividere il totale in parti uguali"]
+        ["Quando porta il conto il cameriere?", ["quando lo chiedi tu", "quando finisci il dolce", "quando vuole lui", "quando ti alzi"], "quando lo chiedi tu"],
+        ["Che cos'è il coperto?", ["il pane e il servizio", "la mancia al cameriere", "il vino della casa", "il primo piatto"], "il pane e il servizio"],
+        ["Che cosa significa pagare «alla romana»?", ["dividere in parti uguali", "pagare ognuno il suo", "far pagare uno solo", "non lasciare la mancia"], "dividere in parti uguali"]
       ],
       hunt: { label: "Tocá los verbos pronominales (ci vuole, se la prendono…)", targets: ["vuole", "andatevene", "prendono", "rimane", "sta", "frega"] } },
 
@@ -1358,9 +1358,9 @@
                volontari: "voluntarios", bancarelle: "puestitos", liscio: "baile de salón popular", palloncino: "globito",
                camminata: "caminata" },
       questions: [
-        ["Che cos'è una sagra?", ["una festa dedicata a un prodotto tipico", "una gara di cucina tra i ristoranti della regione", "un mercato di vestiti usati", "la festa del patrono in chiesa"], "una festa dedicata a un prodotto tipico"],
-        ["Chi cucina alla sagra?", ["i volontari del paese", "i ristoranti vicini", "un cuoco famoso", "le scuole"], "i volontari del paese"],
-        ["Qual è l'unico difetto della sagra?", ["il parcheggio", "i prezzi alti", "la musica", "il cibo freddo"], "il parcheggio"]
+        ["Che cos'è una sagra?", ["la festa di un prodotto tipico", "la festa del patrono del paese", "una gara tra cuochi volontari", "un mercato di cose usate"], "la festa di un prodotto tipico"],
+        ["Quanto costa un piatto di pasta alla sagra?", ["sette o otto euro", "due o tre euro", "diciassette euro", "cinque o sei euro"], "sette o otto euro"],
+        ["Qual è l'unico difetto della sagra?", ["il parcheggio", "i prezzi", "la musica", "la folla"], "il parcheggio"]
       ],
       hunt: { label: "Tocá las palabras con sufijo (-ino, -etto, -one, -ello…)", targets: ["paesino", "piazzetta", "tavoloni", "vinello", "formaggini", "salamini", "dolcetti", "orchestrina", "ragazzini", "palloncino"], neutral: ["tortellino", "porchetta", "bancarelle", "lontanissimo"] } },
 
@@ -1380,9 +1380,9 @@
                condominiali: "(spese condominiali) expensas", provvigione: "comisión",
                fuorisede: "que estudia lejos de su ciudad" },
       questions: [
-        ["Quanto dura il primo periodo del contratto «quattro più quattro»?", ["quattro anni", "otto anni", "due anni", "un anno"], "quattro anni"],
-        ["Che cos'è la caparra?", ["un deposito restituito alla fine", "una tassa del Comune che non si recupera", "il costo dell'agenzia", "l'affitto del primo mese"], "un deposito restituito alla fine"],
-        ["Quanti giovani vivono ancora con i genitori?", ["circa due su tre", "uno su dieci", "quasi tutti", "pochissimi"], "circa due su tre"]
+        ["Quanto dura il primo periodo del contratto «quattro più quattro»?", ["quattro anni", "otto anni", "due anni", "tre anni"], "quattro anni"],
+        ["Che cos'è la caparra?", ["un deposito che torna alla fine", "una tassa da pagare al Comune", "una quota mensile di spese", "una somma per l'agenzia"], "un deposito che torna alla fine"],
+        ["Che vantaggio ha il contratto «tre più due»?", ["l'affitto è più basso", "la caparra è più bassa", "si paga senza agenzia", "dura qualche anno in più"], "l'affitto è più basso"]
       ],
       hunt: { label: "Tocá los números", targets: ["quattro", "tre", "due", "cinquanta", "cento", "cinquecento"] } },
 
@@ -1401,11 +1401,11 @@
                fiducia: "confianza (del Parlamento)", cade: "cae", instabilità: "inestabilidad", eleggono: "eligen",
                arbitro: "árbitro", sciogliere: "disolver", vigore: "(entrare in vigore) entrar en vigencia" },
       questions: [
-        ["Che cosa significa «bicameralismo perfetto»?", ["le due Camere approvano lo stesso testo", "il presidente sceglie quale Camera vota la legge", "c'è una sola Camera", "il governo scrive le leggi"], "le due Camere approvano lo stesso testo"],
-        ["Che cosa succede se il governo perde la fiducia?", ["cade", "cambia nome", "va al Senato", "resta per un anno"], "cade"],
-        ["Ogni quanti anni viene eletto il presidente della Repubblica?", ["sette", "cinque", "quattro", "dieci"], "sette"]
+        ["Che cosa significa «bicameralismo perfetto»?", ["le due Camere approvano lo stesso testo", "le due Camere possono votare testi diversi", "le due Camere si dividono le leggi", "basta una sola Camera per approvare"], "le due Camere approvano lo stesso testo"],
+        ["Chi firma le leggi prima che entrino in vigore?", ["il presidente della Repubblica", "il presidente del Consiglio", "il presidente del Senato", "il ministro della Giustizia"], "il presidente della Repubblica"],
+        ["Ogni quanti anni viene eletto il presidente della Repubblica?", ["sette", "cinque", "sei", "quattro"], "sette"]
       ],
-      hunt: { label: "Tocá los pronombres que retoman lo ya dicho (lo, la, le)", targets: ["lo", "le", "la"], skip: ["le leggi", "le idee", "le camere", "la camera"] } },
+      hunt: { label: "Tocá los pronombres que retoman lo ya dicho", targets: ["lo", "le", "la"], skip: ["le leggi", "le idee", "le camere", "la camera"] } },
 
     { id: "cv-49", week: 49, series: "cultura", area: "Civiltà", n: 32, level: "C1", emoji: "🏫",
       title: "La scuola in Italia", grammar: "registro alto e coesione testuale",
@@ -1424,8 +1424,8 @@
                accolgono: "reciben", radicato: "arraigado" },
       questions: [
         ["Come chiamano molti la secondaria di primo grado?", ["le medie", "il liceo", "le elementari", "la maturità"], "le medie"],
-        ["A che età gli studenti scelgono la scuola superiore?", ["a quattordici anni", "a sedici anni", "a dieci anni", "a diciotto anni"], "a quattordici anni"],
-        ["Quanti alunni frequentano le scuole private?", ["meno di uno su dieci", "circa la metà", "quasi tutti", "uno su tre"], "meno di uno su dieci"]
+        ["Fino a che età dura l'obbligo scolastico?", ["fino a sedici anni", "fino a quattordici anni", "fino a diciotto anni", "fino a dieci anni"], "fino a sedici anni"],
+        ["Quanti alunni frequentano le scuole private?", ["meno di uno su dieci", "più di uno su dieci", "circa nove su dieci", "meno di uno su cento"], "meno di uno su dieci"]
       ],
       hunt: { label: "Tocá los conectores del registro alto", targets: ["successivamente", "tale", "sebbene", "pertanto", "peraltro", "inoltre", "conclusione"] } },
 
@@ -1445,9 +1445,9 @@
                imbarazzato: "incómodo, avergonzado (no «embarazado»)", esito: "resultado (no «éxito»)",
                centesimi: "centésimos", traccia: "consigna (del tema)" },
       questions: [
-        ["Quando conoscono gli studenti gli autori della prima prova?", ["la mattina stessa", "una settimana prima", "il giorno dopo", "a maggio"], "la mattina stessa"],
+        ["Quando conoscono gli studenti gli autori della prima prova?", ["la mattina stessa", "la settimana prima", "la sera prima", "il giorno dopo"], "la mattina stessa"],
         ["Che cosa significa «esito» in questo testo?", ["risultato", "successo", "uscita", "voto massimo"], "risultato"],
-        ["Com'è la seconda prova?", ["diversa per ogni tipo di scuola", "sempre di matematica, in tutte le scuole", "uguale per tutti", "solo orale"], "diversa per ogni tipo di scuola"]
+        ["Com'è la seconda prova?", ["diversa per ogni scuola", "uguale per ogni scuola", "sempre di matematica", "davanti a una commissione"], "diversa per ogni scuola"]
       ],
       hunt: { label: "Tocá los falsos amigos (tema, colloquio, disagio…)", targets: ["tema", "colloquio", "disagio", "imbarazzato", "esito", "traccia"] } },
 
@@ -1467,9 +1467,9 @@
                svuotavano: "vaciaban", cartello: "cartel", spezzano: "dividen", rito: "ritual", grigliata: "asado a la parrilla",
                fuochi: "(fuochi d'artificio) fuegos artificiales" },
       questions: [
-        ["Da dove viene il nome Ferragosto?", ["dal riposo concesso da Augusto", "da una festa della Chiesa", "dal nome di un santo", "da una battaglia romana"], "dal riposo concesso da Augusto"],
+        ["Perché una volta, ad agosto, le città si svuotavano?", ["perché le fabbriche chiudevano", "perché lo chiedeva la Chiesa", "perché la spiaggia era gratis", "perché cominciavano le sagre"], "perché le fabbriche chiudevano"],
         ["Quante settimane di ferie pagate hanno almeno i lavoratori?", ["quattro", "due", "sei", "otto"], "quattro"],
-        ["Che cosa fanno molti italiani il giorno di Ferragosto?", ["una grigliata con gli amici", "una visita ai nonni in città", "un pranzo di lavoro", "una gita in montagna da soli"], "una grigliata con gli amici"]
+        ["Che cosa fanno molti italiani il giorno di Ferragosto?", ["una grigliata con gli amici", "una gita nelle città vuote", "un pranzo con i colleghi", "una visita alla chiesa"], "una grigliata con gli amici"]
       ],
       hunt: { label: "Tocá el passato remoto y el congiuntivo", targets: ["concesse", "fece", "resti"] } }
   ];

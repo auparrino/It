@@ -50,6 +50,7 @@ def fx(w, p, stem, bad, good, cat, note, goodAlt=None, alt=None):
     extra = dict(bad=bad, good=good, cat=cat)
     if goodAlt:
         extra["goodAlt"] = goodAlt
+        alt = [stem.replace(bad, g, 1) for g in goodAlt] + list(alt or [])
     _add(w, p, "fixerr", FX, stem, stem.replace(bad, good, 1), note, alt, **extra)
 
 
@@ -114,7 +115,8 @@ ch(W, 2, "Freyre publicou Casa-Grande & Senzala em 1933; Sérgio Buarque, Raíze
    "aquele retoma lo nombrado primero (Freyre, de Recife); este, lo último (Sérgio Buarque, de São Paulo).")
 ch(W, 2, "___ mudanças importantes na zona portuária depois de 2016.",
    ["Observam-se", "Observa-se", "Se observam"], "Observam-se",
-   "Pasiva con se: el verbo concuerda con mudanças (plural). Al principio de la oración, la norma pide ênclise: Observam-se.")
+   "Pasiva con se: el verbo concuerda con mudanças (plural). Al principio de la oración, la norma pide ênclise: Observam-se.",
+   prompt="Elegí la forma de la norma escrita.")
 
 cl(W, 0, "A ___ (reduzir) da maioridade penal divide o Congresso.", "redução",
    "reduzir → a redução: -zir da -ção, y el sustantivo es femenino.")
@@ -281,8 +283,8 @@ ch(W, 2, "Ela trabalhou doze horas no plantão. — ___! Está exausta.",
    ["Pudera", "Tomara", "Quem me dera"], "Pudera",
    "*Pudera!* es «¡con razón!, ¡no es para menos!». *Tomara* y *quem me dera* expresan deseo, como «ojalá».")
 ch(W, 2, "___ ter uma casa em Paraty!",
-   ["Quem me dera", "Pudera", "Tomara que"], "Quem me dera",
-   "*Quem me dera* + infinitivo expresa un deseo difícil: «¡quién pudiera!, ¡ojalá!». *Tomara que* pediría un verbo conjugado.")
+   ["Quem me dera", "Oxalá", "Tomara que"], "Quem me dera",
+   "*Quem me dera* + infinitivo expresa un deseo difícil: «¡quién pudiera!, ¡ojalá!». *Tomara que* y *oxalá* pedirían un verbo conjugado.")
 ch(W, 2, "Era manhã de 1.º de novembro de 1755 em Lisboa. De repente, a terra ___.",
    ["tremeu", "tremia", "tremera"], "tremeu",
    "La acción que hace avanzar el relato va en perfeito: tremeu. El imperfeito pinta el fondo; el mais-que-perfeito, lo anterior.")
@@ -628,7 +630,7 @@ ch(W, 0, "___ Senhora Diretora,",
    "Apertura formal: Prezado(a), concordado con el destinatario. Querida es solo para gente cercana.")
 ch(W, 0, "Cierre de un mail al consulado: «___, Lucas Fernández».",
    ["Atenciosamente", "Um grande beijo", "Abraços"], "Atenciosamente",
-   "El cierre formal estándar en Brasil es Atenciosamente. «Um grande beijo» y «Abraços» son para gente cercana o colegas de confianza, no para un consulado. «Atentamente» también existe, pero es mucho menos frecuente y suena a traducción.")
+   "El cierre formal estándar en Brasil es Atenciosamente. «Um grande beijo» y «Abraços» son para gente cercana o colegas de confianza, no para un consulado. *Atentamente* es «con atención»: como cierre casi no se ve y suena a traducción.")
 ch(W, 0, "Mail a un grupo de profesores: «___ professores,»",
    ["Prezados", "Prezado", "Prezada"], "Prezados",
    "A un grupo, en plural: Prezados professores, Prezados(as).")
@@ -1064,7 +1066,7 @@ tr(W, 0, "Mi apellido es Silva y mi apodo, Tuca.", "Meu sobrenome é Silva e meu
    ["O meu sobrenome é Silva e o meu apelido, Tuca", "Meu sobrenome é Silva e meu apelido é Tuca",
     "O meu sobrenome é Silva e o meu apelido é Tuca"],
    "Falsos amigos cruzados: el apellido es *sobrenome* y el apodo *apelido*. «Mi apellido es Silva» se dice *meu sobrenome é Silva*.")
-tr(W, 0, "La calle es ancha y larga.", "A rua é larga e comprida.", ["A rua é larga e longa"],
+tr(W, 0, "La calle es ancha y larga.", "A rua é larga e comprida.", ["A rua é larga e longa", "A rua é comprida e larga", "A rua é longa e larga"],
    "Falso amigo: *largo* es «ancho» y «largo» (longitud) se dice *comprido* o *longo*: *a rua é larga e comprida*.")
 tr(W, 1, "¿Me das un vaso de agua?", "Me dá um copo d'água?",
    ["Me dá um copo de água", "Você me dá um copo d'água", "Você me dá um copo de água",
@@ -1178,9 +1180,9 @@ ch(W, 1, "No Rio, a mandioca se chama ___.",
 ch(W, 1, "Em Minas, «___» pode significar «cosa»: «que ___ é esse?».",
    ["trem", "bonde", "carro"], "trem",
    "En Minas Gerais, *trem* se usa para «cosa, cualquier cosa» (*que trem é esse?*), además de «tren». Y *uai* es la interjección típica mineira.")
-ch(W, 1, "(Porto Alegre) Bah, ___ viste o jogo do Grêmio?",
+ch(W, 1, "(Porto Alegre) Bah, ___ viu o jogo do Grêmio?",
    ["tu", "vós", "te"], "tu",
-   "En el Sur se usa tu como pronombre de 2.ª persona.")
+   "En el Sur se usa *tu*, casi siempre con el verbo de *você*: *tu viu*.")
 ch(W, 0, "«Estás a ver o jogo? Depois vou apanhar o autocarro.» De onde é essa fala?",
    ["de Portugal", "do Brasil", "do Rio Grande do Sul"], "de Portugal",
    "Tres pistas europeas: *tu* con su verbo (*estás*), *estar a* + infinitivo (*a ver*) y el léxico "
@@ -1462,12 +1464,12 @@ gd(W, 0, [["acho que é", "não acho que seja"], ["acho que vem", "não acho que
 sc(W, 1, ["Embora esteja cansado, vou.", "Ainda que chova, o bloco sai.", "Mesmo que seja caro, compro.",
           "Por mais que eu estude, erro.", "Embora a praia esteja suja, está cheia.",
           "Ainda que fosse difícil, tentaria."],
-   "¿Qué modo sigue a los conectores concesivos?",
+   "¿Qué modo sigue a embora, ainda que, mesmo que y por mais que?",
    ["Siempre subjuntivo, aunque el hecho sea real.",
     "Indicativo si el hecho es real, como en español.",
     "Infinitivo."],
    "Siempre subjuntivo, aunque el hecho sea real.",
-   "embora, ainda que, mesmo que, por mais que: subjuntivo siempre.")
+   "embora, ainda que, mesmo que, por mais que: subjuntivo siempre. *Apesar de* va aparte, con infinitivo.")
 sc(W, 0, ["É possível que chova.", "Pode ser que chova.", "É provável que chova.",
           "Tudo indica que vai chover.", "Parece que vai chover.", "Ao que parece, vai chover."],
    "¿Qué modo pide cada modalizador?",
@@ -1687,7 +1689,7 @@ ch(W, 1, "Vou te dizer a verdade. → (muy formal) ___ a verdade.",
    ["Dir-te-ei", "Direi-te", "Te direi"], "Dir-te-ei",
    "Futuro + pronombre al inicio = mesóclise: dir-te-ei. «Direi-te» es error.", prompt=FM)
 ch(W, 2, "Não temos grana para a obra. → Não temos ___ para a obra.",
-   ["recursos", "granas", "guita"], "recursos",
+   ["recursos", "trocados", "guita"], "recursos",
    "grana es coloquial; en lo formal, dinheiro o recursos.", prompt=FM)
 ch(W, 2, "Rolou um problema na reunião. → ___ um problema na reunião.",
    ["Ocorreu", "Teve", "Ocorreram"], "Ocorreu",
@@ -1882,7 +1884,7 @@ cl(W, 2, "Água mole em pedra dura, tanto bate até que ___.", "fura",
 cl(W, 2, "A prefeitura prometeu tomar ___ (medidas; empieza con «p»).", "providências",
    "«Tomar medidas» se dice *tomar providências*: *providência* es «medida, disposición», no la providencia divina.")
 cl(W, 2, "As partes chegaram ___ um acordo.", "a",
-   "*Chegar a um acordo* es «llegar a un acuerdo», con la misma preposición *a*. *Chegar* siempre pide *a* (en el habla, *em*).")
+   "*Chegar a um acordo* es «llegar a un acuerdo», con la misma preposición *a*. Acá va siempre *a*: el *chegar em* del habla es solo para lugares.")
 
 tr(W, 0, "Insisto en pagar la cena.", "Faço questão de pagar o jantar.",
    ["Eu faço questão de pagar o jantar"],
@@ -1893,7 +1895,7 @@ tr(W, 0, "Nadie se toma en serio la ley.", "Ninguém leva a lei a sério.",
 tr(W, 0, "El Cristo cumplió 90 años en 2021.", "O Cristo fez 90 anos em 2021.",
    ["O Cristo Redentor fez 90 anos em 2021", "O Cristo completou 90 anos em 2021",
     "O Cristo Redentor completou 90 anos em 2021"],
-   "fazer / completar anos, nunca «cumprir». El Cristo Redentor se inauguró en octubre de 1931.")
+   "Los años se dicen con *fazer* o *completar*, no con «cumprir». El Cristo Redentor se inauguró en octubre de 1931.")
 tr(W, 1, "Metí la pata con mi jefe.", "Pisei na bola com o meu chefe.",
    ["Pisei na bola com meu chefe", "Eu pisei na bola com o meu chefe", "Eu pisei na bola com meu chefe",
     "Dei uma mancada com o meu chefe", "Dei uma mancada com meu chefe",
@@ -1920,7 +1922,7 @@ fx(W, 0, "Amanhã eu cumpro 25 anos.", "cumpro", "faço", "falso_amigo",
    "«Cumplir años» se dice *fazer anos*: *amanhã eu faço 25 anos*. *Cumprir* es cumplir una promesa o una ley.", goodAlt=["completo"])
 fx(W, 0, "Faz falta reservar mesa no sábado.", "Faz falta", "É preciso", "espanol",
    "«Hace falta + infinitivo» = é preciso; faz falta es echar de menos.",
-   goodAlt=["É necessário"])
+   goodAlt=["É necessário", "Tem que", "Precisa"])
 fx(W, 2, "É preciso ter em cuenta o orçamento.", "ter em cuenta", "levar em conta", "espanol",
    "«Tener en cuenta» es *levar em conta*: la palabra es *conta*, no *cuenta*. *Ter em conta* también existe, pero en Brasil se usa menos.",
    goodAlt=["ter em conta"])
@@ -2094,7 +2096,7 @@ fx(W, 0, "Eu tenho estado em Lisboa uma vez.", "tenho estado", "estive", "perfei
 fx(W, 1, "Visitei a meus avós em Niterói.", "a meus avós", "meus avós", "a_personal",
    "Sin a personal: visitei meus avós (o os meus avós).", goodAlt=["os meus avós"])
 fx(W, 1, "Vou a praia amanhã cedo.", "a praia", "à praia", "crase",
-   "*Ir a* + *a praia* lleva *crase*: *vou à praia*. Sin el acento grave, falta la preposición.")
+   "*Ir a* + *a praia* lleva *crase*: *vou à praia*. Son dos «a» en una; sin el acento grave, falta una.")
 
 gd(W, 0, [["falar", "quando eu falar"], ["comer", "quando eu comer"], ["abrir", "quando eu abrir"]],
    "fazer → ___", "quando eu fizer", "quando eu fazer",

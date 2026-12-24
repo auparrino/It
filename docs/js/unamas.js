@@ -211,7 +211,7 @@
     if (!it || !it.unamas) return "";
     return '<div class="badge-new">✍️ Ahora vos: una más</div>' +
       '<div class="muted small">La misma regla' + (it.unamasH ? " (<b>" + esc(it.unamasH) + "</b>)" : "") +
-      ", con otras palabras. No quita vidas.</div>";
+      ", con otras palabras.</div>";
   }
 
   var api = { ROUNDS: ROUNDS, isRule: isRule, written: written, sentenceOf: sentenceOf, same: same, offer: offer, take: take,

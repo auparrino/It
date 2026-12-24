@@ -67,8 +67,10 @@ WEEK = {
                 ],
                 "warn": "El Partizip I **no arma tiempos verbales**: «estoy leyendo» no es *ich bin lesend*, sino *ich lese* o *ich lese gerade*. Solo se usa como adjetivo o como adverbio.",
                 "q": [
-                    q("¿Cuál es el Partizip I de *singen*?", "singend", ["singend", "gesungen", "singen"]),
-                    q("¿Cómo decís «estoy leyendo (ahora)»?", "Ich lese gerade.", ["Ich lese gerade.", "Ich bin lesend.", "Ich bin gelesen."]),
+                    q("¿Cuál es el Partizip I de *singen*?", "singend", ["singend", "gesungen", "singen"],
+                      why="El Partizip I es el infinitivo + *-d*: *singen → singend*. *gesungen* es el II, lo ya cantado."),
+                    q("¿Cómo decís «estoy leyendo (ahora)»?", "Ich lese gerade.", ["Ich lese gerade.", "Ich bin lesend.", "Ich bin gelesen."],
+                      why="«Estoy leyendo» es el presente común con *gerade*. El participio en *-d* no se conjuga con *sein*."),
                 ],
             },
             {
@@ -91,8 +93,10 @@ WEEK = {
                 "warn": "No te olvides la *d*: *das weinende Kind*, no *das weinene Kind*. La *d* es del participio; la terminación (*-e, -en, -es*) viene después.",
                 "tip": "Siempre lo podés desarmar en una relativa: *der lachende Mann* = *der Mann, der lacht*. Si la relativa funciona en presente activo, el Partizip I también.",
                 "q": [
-                    q("Completá: *Ein ___ Kind saß auf der Treppe.*", "weinendes", ["weinendes", "weinende", "weinenden"]),
-                    q("Completá: *Weck den ___ Hund nicht!*", "schlafenden", ["schlafenden", "schlafende", "schlafender"]),
+                    q("Completá: *Ein ___ Kind saß auf der Treppe.*", "weinendes", ["weinendes", "weinende", "weinenden"],
+                      why="Con *ein* y *das Kind*, el participio muestra el género como cualquier adjetivo: *-es*."),
+                    q("Completá: *Weck den ___ Hund nicht!*", "schlafenden", ["schlafenden", "schlafende", "schlafender"],
+                      why="Es *den Hund*, masculino y objeto: *-en*. *der schlafende Hund* sería el sujeto."),
                 ],
             },
             {
@@ -115,8 +119,10 @@ WEEK = {
                 "warn": "El orden es al revés que en castellano: «el auto comprado» → *das **gekaufte** Auto*. Y lleva terminación: *das gekauft Auto* está mal.",
                 "tip": "Los verbos en *-ieren* no llevan *ge-*: *der reparierte Fernseher*, *das renovierte Haus*.",
                 "q": [
-                    q("¿Cómo decís «la puerta cerrada»?", "die geschlossene Tür", ["die geschlossene Tür", "die Tür geschlossene", "die schließende Tür"]),
-                    q("Completá: *Wir wohnen in einem ___ Haus.* (renovieren)", "renovierten", ["renovierten", "renovierenden", "renoviertes"]),
+                    q("¿Cómo decís «la puerta cerrada»?", "die geschlossene Tür", ["die geschlossene Tür", "die Tür geschlossene", "die schließende Tür"],
+                      why="El adjetivo va delante, y lo que ya se cerró es *geschlossen*. *schließend* es la que está cerrando."),
+                    q("Completá: *Wir wohnen in einem ___ Haus.* (renovieren)", "renovierten", ["renovierten", "renovierenden", "renoviertes"],
+                      why="El edificio ya fue renovado: *renoviert*. Y después de *einem* va *-en*."),
                 ],
             },
             {
@@ -136,8 +142,10 @@ WEEK = {
                 ],
                 "warn": "Con verbos de *haben* **sin objeto** no funciona: «*der geschlafene Mann*» o «*die gearbeitete Frau*» no existen (*hat geschlafen*, *hat gearbeitet*). Ahí usás el Partizip I (*der schlafende Mann*) o una relativa.",
                 "q": [
-                    q("¿Cuál existe?", "das eingeschlafene Baby", ["das eingeschlafene Baby", "das geschlafene Baby", "das gearbeitete Baby"]),
-                    q("*die gefallenen Blätter* son las hojas…", "que ya cayeron", ["que ya cayeron", "que están cayendo", "que alguien tiró"]),
+                    q("¿Cuál existe?", "das eingeschlafene Baby", ["das eingeschlafene Baby", "das geschlafene Baby", "das gearbeitete Baby"],
+                      why="*einschlafen* es un cambio y va con *sein*: puede ir delante del sustantivo. *schlafen* y *arbeiten*, no."),
+                    q("*die gefallenen Blätter* son las hojas…", "que ya cayeron", ["que ya cayeron", "que están cayendo", "que alguien tiró"],
+                      why="*fallen* va con *sein*: el Partizip II es algo terminado, ya están en el piso. Las que están cayendo son *fallende*."),
                 ],
             },
             {
@@ -155,8 +163,10 @@ WEEK = {
                 ],
                 "warn": "«El libro leído» no puede ser *das lesende Buch*: el libro no lee. Preguntate siempre quién hace la acción.",
                 "q": [
-                    q("Completá: *Vorsicht, ___ Wasser!* (está hirviendo)", "kochendes", ["kochendes", "gekochtes", "kochende"]),
-                    q("«la madre amada» es…", "die geliebte Mutter", ["die geliebte Mutter", "die liebende Mutter", "die geliebende Mutter"]),
+                    q("Completá: *Vorsicht, ___ Wasser!* (está hirviendo)", "kochendes", ["kochendes", "gekochtes", "kochende"],
+                      why="Está hirviendo ahora: *kochend*. *gekochtes* es agua ya hervida. Y sin artículo, el neutro lleva *-es*."),
+                    q("«la madre amada» es…", "die geliebte Mutter", ["die geliebte Mutter", "die liebende Mutter", "die verliebte Mutter"],
+                      why="A la madre la aman: *geliebt*. *liebende* es la que ama, y *verliebte*, la enamorada."),
                 ],
             },
             {
@@ -180,8 +190,10 @@ WEEK = {
                 "tip": "*die Studierenden* (de *studieren*) se usa mucho en las universidades porque incluye a hombres y mujeres sin decir *Studentinnen und Studenten*.",
                 "more": ["Es lo mismo que *der Deutsche / ein Deutscher* y *etwas Neues* de la semana 19: también *das Gesagte* (lo dicho), *etwas Unerwartetes* (algo inesperado)."],
                 "q": [
-                    q("Completá: *Er ist ein ___.* (viajero)", "Reisender", ["Reisender", "Reisende", "Reisenden"]),
-                    q("Completá: *Alle ___ müssen aussteigen.*", "Reisenden", ["Reisenden", "Reisende", "Reisender"]),
+                    q("Completá: *Er ist ein ___.* (viajero)", "Reisender", ["Reisender", "Reisende", "Reisenden"],
+                      why="Es un adjetivo hecho sustantivo: con *ein*, el masculino lleva *-er*, *ein Reisender*."),
+                    q("Completá: *Alle ___ müssen aussteigen.*", "Reisenden", ["Reisenden", "Reisende", "Reisender"],
+                      why="Después de *alle* el adjetivo lleva *-en*, y también cuando es sustantivo: *alle Reisenden*."),
                 ],
             },
             {
@@ -196,8 +208,10 @@ WEEK = {
                 ],
                 "warn": "*spannend* (Partizip I: la película **genera** tensión) ≠ *gespannt* (Partizip II: **yo** estoy expectante). Es la misma lógica que *interessant* / *interessiert*: *Der Film ist spannend; ich bin gespannt*.",
                 "q": [
-                    q("Completá: *Ich bin ___, wer gewinnt.*", "gespannt", ["gespannt", "spannend", "spannende"]),
-                    q("*Sie kam lachend herein* significa…", "Entró riéndose.", ["Entró riéndose.", "Entró y después se rió.", "Entró a reírse."]),
+                    q("Completá: *Ich bin ___, wer gewinnt.*", "gespannt", ["gespannt", "spannend", "spannende"],
+                      why="El que siente la intriga está *gespannt*. *spannend* es lo que la causa: una película, un partido."),
+                    q("*Sie kam lachend herein* significa…", "Entró riéndose.", ["Entró riéndose.", "Entró y después se rió.", "Entró a reírse."],
+                      why="*lachend* dice cómo entró: riéndose, las dos cosas a la vez."),
                 ],
             },
             {
@@ -213,8 +227,10 @@ WEEK = {
                 "warn": "«Sentada» describe una posición actual, no algo que alguien le hizo: es *eine sitzende Frau* (Partizip I). «*eine gesessene Frau*» no existe: *sitzen* no tiene objeto ni es un cambio de estado.",
                 "more": ["En la semana 36 el participio se estira con complementos: *die im Park spielenden Kinder* (los chicos que juegan en el parque). Todo va entre el artículo y el sustantivo."],
                 "q": [
-                    q("Completá: *Im Vordergrund sieht man eine ___ Frau.*", "sitzende", ["sitzende", "gesessene", "sitzender"]),
-                    q("*im Hintergrund* es…", "al fondo", ["al fondo", "adelante", "en el medio"]),
+                    q("Completá: *Im Vordergrund sieht man eine ___ Frau.*", "sitzende", ["sitzende", "gesessene", "sitzender"],
+                      why="La mujer está sentada en ese momento: Partizip I. Y detrás de *eine*, femenino, *-e*."),
+                    q("*im Hintergrund* es…", "al fondo", ["al fondo", "adelante", "en el medio"],
+                      why="*hinter* es detrás: *der Hintergrund*, el fondo. Lo de adelante es *der Vordergrund*."),
                 ],
             },
         ],
@@ -285,7 +301,7 @@ WEEK = {
         cz(2, "Escribí la palabra (al fondo).", "Im ___ sieht man Berge, ganz klein.", "Hintergrund", note="*im Hintergrund* = al fondo. " + MAY),
         cz(2, "Completá con el participio sustantivado de *vorsitzen*.", "Der ___ eröffnet die Sitzung.", "Vorsitzende", note="Con *der*: *-e*. Con *ein* sería *ein Vorsitzender*."),
         cz(2, "Completá con el Partizip II de *restaurieren*.", "Auf dem Platz steht ein ___ Brunnen.", "restaurierter", note="Masculino con *ein*, nominativo: *-er*."),
-        tr(2, "Ella entró riéndose.", "Sie kam lachend herein.", ["Sie kam lachend herein.", "Sie kam lachend rein.", "Lachend kam sie herein.", "Sie ist lachend hereingekommen.", "Sie ist lachend reingekommen."], "Participio como adverbio, sin terminación."),
+        tr(2, "Ella entró riéndose.", "Sie kam lachend herein.", ["Sie kam lachend herein.", "Sie kam lachend rein.", "Lachend kam sie herein.", "Sie ist lachend hereingekommen.", "Sie ist lachend reingekommen.", "Sie kam lachend ins Zimmer."], "Participio como adverbio, sin terminación."),
         tr(2, "El cuadro muestra a una mujer leyendo.", "Das Bild zeigt eine lesende Frau.", ["Das Bild zeigt eine lesende Frau.", "Das Gemälde zeigt eine lesende Frau.", "Das Bild stellt eine lesende Frau dar.", "Das Gemälde stellt eine lesende Frau dar.", "Das Bild zeigt eine Frau, die liest.", "Das Bild zeigt eine Frau beim Lesen.", "Das Gemälde zeigt eine Frau, die liest.", "Das Gemälde zeigt eine Frau beim Lesen."], "Partizip I: la mujer lee mientras la vemos."),
         ty(2, "Escribí en alemán, con artículo.", "«el cuadro (la pintura)»", "das Gemälde", note="*das Gemälde*, de *malen* (pintar). " + MAY),
         li(2, "Vordergrund", ["Vordergrund", "Hintergrund", "Vorgarten"], "*der Vordergrund* = el primer plano."),
@@ -297,7 +313,7 @@ WEEK = {
         cz(2, "Escribí *frisch* con su terminación.", "Auf dem Bild sieht man einen Tisch mit ___ Obst.", "frischem", note="Sin artículo, dativo neutro (*mit dem*): *-em*, el artículo «escondido» en el adjetivo."),
         # parte 2 — repaso: wo o wohin (semana 14)
         ch(2, "Elegí.", "Häng das nasse Handtuch bitte ___ Balkon!", "auf den", ["auf den", "auf dem", "am"], "*hängen* con objeto = colgar algo: destino, acusativo: *auf den Balkon*."),
-        cz(2, "Escribí el artículo.", "Das frisch gewaschene Handtuch hängt auf ___ Balkon. (der Balkon)", "dem", note="*hängen* sin objeto = estar colgado: dónde, dativo: *auf dem Balkon*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Das frisch gewaschene Handtuch hängt auf ___ Balkon. (der Balkon)", "dem", note="*hängen* sin objeto = estar colgado: dónde, dativo: *auf dem Balkon*."),
         tr(2, "Las llaves están en el cajón.", "Die Schlüssel liegen in der Schublade.", ["Die Schlüssel liegen in der Schublade.", "Die Schlüssel sind in der Schublade."], "Sin movimiento: *in der Schublade* (dativo), con *liegen*."),
         # encontrá el error, dictado y repaso (semanas 12 a 30)
         fx(0, "Wir hörten die lachend Kinder im Garten.", "lachend Kinder", "lachenden Kinder", "adjetivo", "Delante del sustantivo, el participio se declina como cualquier adjetivo: *die lachenden Kinder*. Sin terminación solo va cuando dice «cómo»: *Sie kamen lachend herein*."),
@@ -308,7 +324,7 @@ WEEK = {
         ty(2, "Describí un cuadro en dos oraciones, con un participio I y un participio II delante del sustantivo.", "(adelante: una mujer leyendo · al fondo: una ventana abierta)", "Im Vordergrund sieht man eine lesende Frau. Im Hintergrund sieht man ein geöffnetes Fenster.", _mix(["Im Vordergrund sieht man eine lesende Frau.", "Im Vordergrund ist eine lesende Frau.", "Im Vordergrund sitzt eine lesende Frau.", "Im Vordergrund gibt es eine lesende Frau."], ["Im Hintergrund sieht man ein geöffnetes Fenster.", "Im Hintergrund ist ein geöffnetes Fenster.", "Im Hintergrund gibt es ein geöffnetes Fenster."]), "Participio I (*lesend*) = lo que está haciendo; participio II (*geöffnet*) = lo que ya está hecho. Los dos llevan la terminación del adjetivo: *eine lesende Frau*, *ein geöffnetes Fenster*."),
         cz(2, "Escribí el auxiliar del Perfekt.", "Wir ___ lange vor dem Gemälde stehen geblieben.", "sind", note="Repaso de la semana 12: *bleiben* va con *sein* aunque no haya movimiento: *wir sind geblieben*."),
         cz(2, "Escribí el relativo.", "Der Künstler, mit ___ ich gesprochen habe, kommt aus Wien.", "dem", note="Repaso de la semana 24: *mit* pide dativo → *dem* (masculino). El relativo toma el caso de su preposición, no el de *der Künstler*."),
-        tr(2, "Fui al museo para ver el cuadro.", "Ich bin ins Museum gegangen, um das Gemälde zu sehen.", _mix(["Ich bin ins Museum gegangen, um das Gemälde zu sehen.", "Ich ging ins Museum, um das Gemälde zu sehen.", "Ich bin ins Museum gegangen, um das Bild zu sehen.", "Ich ging ins Museum, um das Bild zu sehen."]), "Repaso de las semanas 12 y 23: *gehen* → Perfekt con *sein*. «Para» + infinitivo → *um … zu*, con el infinitivo al final."),
+        tr(2, "Fui al museo para ver el cuadro.", "Ich bin ins Museum gegangen, um das Gemälde zu sehen.", _mix(["Ich bin ins Museum gegangen, um das Gemälde zu sehen.", "Ich ging ins Museum, um das Gemälde zu sehen.", "Ich bin ins Museum gegangen, um das Bild zu sehen.", "Ich ging ins Museum, um das Bild zu sehen."]) + ["Ich bin ins Museum gegangen, um mir das Gemälde anzusehen.", "Ich bin ins Museum gegangen, um mir das Bild anzusehen."], "Repaso de las semanas 12 y 23: *gehen* → Perfekt con *sein*. «Para» + infinitivo → *um … zu*, con el infinitivo al final."),
         cz(2, "Escribí *hätte* o *wäre*.", "Wenn ich Zeit gehabt hätte, ___ ich auch ins Museum gegangen.", "wäre", note="Repaso de la semana 30: *gehen* hace el Perfekt con *sein* → el irreal también: *wäre … gegangen*."),
     ],
 }

@@ -15,7 +15,7 @@ WEEK = {
     "fare": "Hablar de lo que sentís (el enojo, los celos, la vergüenza, la soledad), pelearte y amigarte, decir que extrañás a alguien, resaltar de quién hablás, y leer la historia de Bizancio: Constantinopla, Justiniano y Santa Sofía.",
     "tema": "El orden marcado: el objeto adelante con su pronombre (το βιβλίο το διάβασα, τη Μαρία την ξέρω), el objeto repetido atrás (τον είδα τον Πέτρο), los pronombres fuertes (εμένα, εσένα, αυτόν, για μένα, εμένα μου αρέσει), μου λείπεις, los verbos de las emociones (θυμώνω με, ερωτεύομαι, εμπιστεύομαι), ο εαυτός μου, ο ένας τον άλλο; Bizancio, una pelea y una disculpa",
     "keys": [
-        "Si el objeto definido va adelante, se repite con el pronombre débil, como en castellano: *Τη Μαρία την ξέρω. Το βιβλίο το διάβασα.*",
+        "Si el objeto definido va adelante como tema, se repite con el pronombre débil, como en castellano: *Τη Μαρία την ξέρω. Το βιβλίο το διάβασα.*",
         "El objeto directo va sin preposición (*Τη Μαρία την ξέρω*); el indirecto lleva *σε* y se repite con el genitivo: *Στη Μαρία της είπα την αλήθεια.*",
         "Los pronombres fuertes son *εμένα, εσένα, αυτόν, αυτήν, αυτό, εμάς, εσάς, αυτούς*: se dicen solos, resaltan y van después de preposición (*για μένα, με σένα*).",
         "«A mí me gusta» es *Εμένα μου αρέσει*. «Te extraño» es *Μου λείπεις*: el que falta es el sujeto.",
@@ -32,7 +32,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Το βιβλίο το διάβασα: el objeto adelante",
-                "r": "Mirá estas dos frases: *Διάβασα το βιβλίο* y *Το βιβλίο το διάβασα*. Dicen lo mismo, pero la segunda habla **del libro**: lo pone adelante como tema, como «El libro lo leí». Cuando un objeto **definido** (con *τον, την, το, τους, τις, τα*) va antes del verbo como tema, se repite con su **pronombre débil**, y ese pronombre no se puede omitir. El pronombre concuerda con el sustantivo griego en género y número: *την πόλη την ξέρω* (la ciudad, femenino), *το πρόβλημα το λύσαμε* (neutro, aunque «el problema» sea masculino), *τους φίλους μου τους βλέπω*.",
+                "r": "Mirá estas dos frases: *Διάβασα το βιβλίο* y *Το βιβλίο το διάβασα*. Dicen lo mismo, pero la segunda habla **del libro**: lo pone adelante como tema, como «El libro lo leí». Cuando un objeto **definido** (con *τον, την, το, τους, τις, τα*) va antes del verbo como tema, se repite con su **pronombre débil**. Si lo sacás, la frase dice otra cosa: *Τον Γιώργο ξέρει η Άννα* (semana 5) remarca, «es a Yorgos al que conoce Anna», y no a otro. El pronombre concuerda con el sustantivo griego en género y número: *την πόλη την ξέρω* (la ciudad, femenino), *το πρόβλημα το λύσαμε* (neutro, aunque «el problema» sea masculino), *τους φίλους μου τους βλέπω*.",
                 "table": {"head": ["Objeto adelante", "Pronombre", "Ejemplo"], "rows": [
                     ["τον Νίκο", "τον", "Τον Νίκο τον ξέρω από παιδί."],
                     ["τη Μαρία", "την", "Τη Μαρία την είδα χθες."],
@@ -51,12 +51,15 @@ WEEK = {
                 "warn": "Dos errores típicos. Uno: ponerle a la persona la «a» del castellano: *Στη Μαρία την ξέρω* está mal; el objeto directo no lleva preposición: *Τη Μαρία την ξέρω*. Dos: elegir el pronombre por el género castellano: «el problema lo resolvimos» es *Το πρόβλημα το λύσαμε*, con *το*, porque *πρόβλημα* es neutro.",
                 "tip": "Lo que ponés adelante es *το θέμα* de la frase, aquello de lo que hablás. *θέμα* viene de un verbo antiguo que quería decir «poner»: el tema es «lo puesto», y de la misma raíz salen «tesis» y «síntesis» (lo puesto junto).",
                 "more": [
-                    "Si el objeto va adelante para **contrastar**, con la voz fuerte, no se repite: *ΤΗ ΜΑΡΙΑ είδα, όχι την Ελένη* («A MARÍA vi, no a Eleni»). Tampoco se repite un objeto indefinido: *Ένα βιβλίο αγόρασα, όχι δύο*. Para empezar, quedate con la regla de arriba: tema adelante, pronombre al lado.",
+                    "Si el objeto va adelante para **contrastar**, con la voz fuerte, no se repite, como en la semana 5: *ΤΗ ΜΑΡΙΑ είδα, όχι την Ελένη* («A MARÍA vi, no a Eleni»). Tampoco se repite un objeto indefinido: *Ένα βιβλίο αγόρασα, όχι δύο*. Para empezar, quedate con la regla de arriba: tema adelante, pronombre al lado.",
                 ],
                 "q": [
-                    q("«A Nikos lo conozco» es…", "Τον Νίκο τον ξέρω.", ["Τον Νίκο τον ξέρω.", "Στον Νίκο τον ξέρω.", "Ο Νίκος τον ξέρω."]),
-                    q("«La ciudad la conozco bien»: *Την πόλη ___ ξέρω καλά.*", "την", ["την", "τον", "το"]),
-                    q("En *Το κρασί το έφερε ο Νίκος*, ¿quién trajo el vino?", "Nikos", ["Nikos", "el vino", "no se sabe"]),
+                    q("«A Nikos lo conozco» es…", "Τον Νίκο τον ξέρω.", ["Τον Νίκο τον ξέρω.", "Στον Νίκο τον ξέρω.", "Ο Νίκος τον ξέρω."],
+                      why="Nikos es el conocido: *τον Νίκο*, y *τον* lo repite; con *ο* conocería él."),
+                    q("«La ciudad la conozco bien»: *Την πόλη ___ ξέρω καλά.*", "την", ["την", "τον", "το"],
+                      why="El pronombre repite a *την πόλη*, femenina: *την*."),
+                    q("En *Το κρασί το έφερε ο Νίκος*, ¿quién trajo el vino?", "Nikos", ["Nikos", "el vino", "no se sabe"],
+                      why="*ο Νίκος* está en nominativo, y el *το* repite al vino, que es lo traído."),
                 ],
             },
             {
@@ -78,8 +81,10 @@ WEEK = {
                 "warn": "El error es cruzar los dos objetos. Directo: *Τη Μαρία την ξέρω* (sin *σε*, pronombre *την*). Indirecto: *Στη Μαρία της είπα* (con *σε*, pronombre *της*). *Στη Μαρία την ξέρω* y *Τη Μαρία της είπα* están mal.",
                 "tip": "En España «lo vi a Juan» suena raro; en el Río de la Plata es lo normal. Al griego le pasa como a vos: *Τον είδα τον Γιάννη* es lo más natural del mundo. Tu oído ya está entrenado.",
                 "q": [
-                    q("«A Anna le dije todo» es…", "Στην Άννα της τα είπα όλα.", ["Στην Άννα της τα είπα όλα.", "Την Άννα της τα είπα όλα.", "Στην Άννα την τα είπα όλα."]),
-                    q("«Lo vi a Petros» es…", "Τον είδα τον Πέτρο.", ["Τον είδα τον Πέτρο.", "Τον είδα στον Πέτρο.", "Του είδα τον Πέτρο."]),
+                    q("«A Anna le dije todo» es…", "Στην Άννα της τα είπα όλα.", ["Στην Άννα της τα είπα όλα.", "Την Άννα της τα είπα όλα.", "Στην Άννα την τα είπα όλα."],
+                      why="«A Anna» es *στην Άννα*, y lo repite *της*; *τα* es «todo»."),
+                    q("«Lo vi a Petros» es…", "Τον είδα τον Πέτρο.", ["Τον είδα τον Πέτρο.", "Τον είδα στον Πέτρο.", "Του είδα τον Πέτρο."],
+                      why="Es al que viste: *τον* y *τον Πέτρο*, los dos en acusativo y sin *σε*."),
                 ],
             },
             {
@@ -105,8 +110,10 @@ WEEK = {
                 "warn": "Después de una preposición no va el débil: *για με* o *με σε* no existen; es *για μένα, με σένα*. Y no pongas *εγώ, εσύ*: el castellano dice «para mí», no «para yo», y el griego tampoco: *για μένα*, no *για εγώ*. Para «conmigo» y «con vos» tenés además *μαζί μου, μαζί σου*.",
                 "tip": "*αυτός* quería decir «él mismo», y así entró al castellano: «automóvil» (se mueve solo), «autónomo» (se da su propia ley, *νόμος*), «autógrafo» (escrito por uno mismo).",
                 "q": [
-                    q("«Es para vos» es *Είναι…*", "για σένα", ["για σένα", "για σε", "για εσύ"]),
-                    q("—¿A quién llamaste? —A ella: *— ___.*", "Αυτήν", ["Αυτήν", "Την", "Της"]),
+                    q("«Es para vos» es *Είναι…*", "για σένα", ["για σένα", "για σε", "για εσύ"],
+                      why="Después de una preposición va el fuerte: *σένα*; *σε* va pegado al verbo."),
+                    q("—¿A quién llamaste? —A ella: *— ___.*", "Αυτήν", ["Αυτήν", "Την", "Της"],
+                      why="Sin verbo va el fuerte: *Αυτήν*; *την* necesita un verbo al lado."),
                 ],
             },
             {
@@ -130,9 +137,12 @@ WEEK = {
                 "warn": "«Extraño a Nikos» no es *Λείπω τον Νίκο*, ni *Μου λείπει τον Νίκο*: el que falta va en nominativo, *Μου λείπει ο Νίκος*. Y cuidado con quién extraña a quién: *Μου λείπεις* es «te extraño», pero *Σου λείπω* es «me extrañás» (a vos te falto yo). Y «a mí me gusta» no es *Εγώ μου αρέσει*: la forma fuerte es *εμένα*.",
                 "tip": "*λείπω* es de la familia de «elipsis» (la palabra que falta en la frase) y de «eclipse» (el sol que falta en el cielo).",
                 "q": [
-                    q("«Te extraño» es…", "Μου λείπεις.", ["Μου λείπεις.", "Σου λείπω.", "Σε λείπω."]),
-                    q("«A mí me gusta» es…", "Εμένα μου αρέσει.", ["Εμένα μου αρέσει.", "Εγώ μου αρέσει.", "Μου εμένα αρέσει."]),
-                    q("«Extraño a María» es…", "Μου λείπει η Μαρία.", ["Μου λείπει η Μαρία.", "Λείπω τη Μαρία.", "Μου λείπει τη Μαρία."]),
+                    q("«Te extraño» es…", "Μου λείπεις.", ["Μου λείπεις.", "Σου λείπω.", "Σε λείπω."],
+                      why="El que falta sos vos, *λείπεις*, y a mí, *μου*: «me faltás»."),
+                    q("«A mí me gusta» es…", "Εμένα μου αρέσει.", ["Εμένα μου αρέσει.", "Εγώ μου αρέσει.", "Μου εμένα αρέσει."],
+                      why="A mí es *Εμένα*, y se repite con *μου*; *Εγώ* es el que hace la acción."),
+                    q("«Extraño a María» es…", "Μου λείπει η Μαρία.", ["Μου λείπει η Μαρία.", "Λείπω τη Μαρία.", "Μου λείπει τη Μαρία."],
+                      why="María es la que falta: es el sujeto, *η Μαρία*."),
                 ],
             },
             {
@@ -157,8 +167,10 @@ WEEK = {
                 "warn": "El castellano te hace poner una preposición que el griego no quiere: «me enamoré de ella» es *την ερωτεύτηκα*, no *ερωτεύτηκα από αυτήν*; «confío en vos» es, lo más natural, *σε εμπιστεύομαι* (*εμπιστεύομαι σε* se usa más con cosas: *στην κρίση του*). Pensalo como «la quiero», «te creo»: objeto directo.",
                 "tip": "*ο έρωτας* es Eros, el dios del amor: de ahí «erótico». *η αγάπη* es el amor que se da, el de «ágape» (la comida que compartían los primeros cristianos). Y *η ζήλια* viene de la misma palabra antigua que el latín tomó y nos dejó en «celo» y «celos».",
                 "q": [
-                    q("«Me enamoré de Anna» es…", "Ερωτεύτηκα την Άννα.", ["Ερωτεύτηκα την Άννα.", "Ερωτεύτηκα από την Άννα.", "Ερωτεύτηκα της Άννας."]),
-                    q("«Confío en vos» es…", "Σε εμπιστεύομαι.", ["Σε εμπιστεύομαι.", "Εμπιστεύομαι εσύ.", "Εμπιστεύομαι με σένα."]),
+                    q("«Me enamoré de Anna» es…", "Ερωτεύτηκα την Άννα.", ["Ερωτεύτηκα την Άννα.", "Ερωτεύτηκα από την Άννα.", "Ερωτεύτηκα της Άννας."],
+                      why="*ερωτεύομαι* va directo, con acusativo y sin «de»."),
+                    q("«Confío en vos» es…", "Σε εμπιστεύομαι.", ["Σε εμπιστεύομαι.", "Εμπιστεύομαι εσύ.", "Εμπιστεύομαι με σένα."],
+                      why="*εμπιστεύομαι* va directo, sin «en»: *σε*, pegado al verbo."),
                 ],
             },
             {
@@ -183,8 +195,10 @@ WEEK = {
                 "tip": "*εαυτός* tiene adentro a *αυτός*, «él mismo», el de «autobiografía» (la vida de uno mismo, escrita por uno mismo) y «autorretrato».",
                 "more": ["*είμαι ο εαυτός μου* es «soy yo mismo, me muestro como soy»; *δεν είμαι ο εαυτός μου* es «no ando bien, no me reconozco»."],
                 "q": [
-                    q("«María se quiere a sí misma» es…", "Η Μαρία αγαπάει τον εαυτό της.", ["Η Μαρία αγαπάει τον εαυτό της.", "Η Μαρία αγαπάει την εαυτή της.", "Η Μαρία αγαπάει τον εαυτό μου."]),
-                    q("«Lo hice solo, sin ayuda» es…", "Το έκανα μόνος μου.", ["Το έκανα μόνος μου.", "Το έκανα ο εαυτός μου.", "Το έκανα τον εαυτό μου."]),
+                    q("«María se quiere a sí misma» es…", "Η Μαρία αγαπάει τον εαυτό της.", ["Η Μαρία αγαπάει τον εαυτό της.", "Η Μαρία την αγαπάει.", "Η Μαρία αγαπάει τον εαυτό μου."],
+                      why="«A sí misma» es *τον εαυτό της*, siempre masculino; *την αγαπάει* es que quiere a otra."),
+                    q("«Lo hice solo, sin ayuda» es…", "Το έκανα μόνος μου.", ["Το έκανα μόνος μου.", "Το έκανα ο εαυτός μου.", "Το έκανα τον εαυτό μου."],
+                      why="*Μόνος μου* es «yo solo». *Ο εαυτός μου* es «mí mismo», cuando la acción cae sobre vos."),
                 ],
             },
             {
@@ -209,8 +223,10 @@ WEEK = {
                 "tip": "*άλλος* está en «alegoría» (decir una cosa para hablar de otra) y en «alergia», una palabra armada en el siglo XX con *άλλος* y *έργο*: una reacción «otra», distinta de la normal.",
                 "more": ["Con neutros, *το ένα το άλλο*: *Τα παιδιά βοηθάνε το ένα το άλλο.*"],
                 "q": [
-                    q("«Se ayudan (uno al otro)» es…", "Βοηθάνε ο ένας τον άλλο.", ["Βοηθάνε ο ένας τον άλλο.", "Τους βοηθάνε.", "Βοηθάνε τον ένα τον άλλο."]),
-                    q("Dos amigas «se escriben»:", "Γράφουν η μία στην άλλη.", ["Γράφουν η μία στην άλλη.", "Γράφουν η μία την άλλη.", "Γράφουν ο ένας στον άλλο."]),
+                    q("«Se ayudan (uno al otro)» es…", "Βοηθάνε ο ένας τον άλλο.", ["Βοηθάνε ο ένας τον άλλο.", "Τους βοηθάνε.", "Βοηθάνε τον ένα τον άλλο."],
+                      why="El que ayuda va en nominativo y el ayudado en acusativo: *ο ένας τον άλλο*."),
+                    q("Dos amigas «se escriben»:", "Γράφουν η μία στην άλλη.", ["Γράφουν η μία στην άλλη.", "Γράφουν η μία την άλλη.", "Γράφουν ο ένας στον άλλο."],
+                      why="Son dos mujeres, *η μία*, y se escribe «a» alguien: *στην άλλη*."),
                 ],
             },
         ],
@@ -288,7 +304,7 @@ WEEK = {
         cz(1, "Completá con el aoristo de λείπω.", "Μας ___ πολύ όταν ήσουν στην Κρήτη.", "έλειψες", note="«Te extrañamos» = «nos faltaste»: el sujeto es vos, *έλειψες*. El aoristo de *λείπω* es *έλειψα*."),
         cz(1, "Completá con el aoristo.", "Χθες ___ με τον αδερφό μου για τα λεφτά.", "τσακώθηκα", note="Aoristo de un verbo en -μαι: *τσακώνομαι → τσακώθηκα*. Y *με* como en castellano: «pelearse con»."),
         cz(1, "Completá con el aoristo.", "Ο Πέτρος ___ τη γυναίκα του από την πρώτη μέρα.", "ερωτεύτηκε", note="*ερωτεύομαι → ερωτεύτηκα, ερωτεύτηκε*. Y fijate: *τη γυναίκα του* va en acusativo, sin preposición, aunque el castellano diga «se enamoró de»."),
-        tr(1, "Confío en vos.", "Σε εμπιστεύομαι.", ["Εσένα σε εμπιστεύομαι.", "Εμπιστεύομαι εσένα.", "Εμπιστεύομαι σε σένα.", "Εμπιστεύομαι σε εσένα."], "*εμπιστεύομαι* va con acusativo: «confío en vos» es *σε εμπιστεύομαι*, sin preposición."),
+        tr(1, "Confío en vos.", "Σε εμπιστεύομαι.", ["Έχω εμπιστοσύνη σε σένα.", "Σου έχω εμπιστοσύνη.", "Εσένα σε εμπιστεύομαι.", "Εμπιστεύομαι εσένα.", "Εμπιστεύομαι σε σένα.", "Εμπιστεύομαι σε εσένα."], "*εμπιστεύομαι* va con acusativo: «confío en vos» es *σε εμπιστεύομαι*, sin preposición."),
         tr(1, "Extraño a mi mamá.", "Μου λείπει η μητέρα μου.", ["Μου λείπει η μαμά μου.", "Η μητέρα μου μου λείπει.", "Η μαμά μου μου λείπει."], "En griego la mamá es la que falta: sujeto en nominativo, *η μητέρα μου*, y a vos te falta: *μου λείπει*."),
         tr(1, "A mí no me gusta pelear.", "Εμένα δεν μου αρέσει να τσακώνομαι.", ["Εμένα δεν μου αρέσει να μαλώνω.", "Δεν μου αρέσει να τσακώνομαι.", "Δεν μου αρέσει να μαλώνω."], "«A mí me gusta» = *εμένα μου αρέσει*; con *δεν* en el medio: *Εμένα δεν μου αρέσει*. «Pelear» después de *αρέσει* va con *να*: *να τσακώνομαι* (en general, presente)."),
         ty(1, "Resaltá «a mí» con la forma fuerte adelante.", "Μου αρέσει η μουσική.", "Εμένα μου αρέσει η μουσική.", ["Εμένα μου αρέσει η μουσική"], note="La forma fuerte va adelante y el débil se queda: *Εμένα μου αρέσει*, como «A mí me gusta»."),
@@ -296,7 +312,7 @@ WEEK = {
         di(1, "Εμένα μου αρέσει η θάλασσα, εσένα το βουνό.", note="*Εμένα* y *εσένα* con ε al principio y al final; *θάλασσα* con doble σ."),
         # parte 2 — ο εαυτός μου, ο ένας τον άλλο (35-50)
         ch(2, "Elegí.", "Πρέπει να αγαπάς τον ___ σου.", "εαυτό", ["εαυτό", "εαυτός", "εαυτού"], "Después de *τον*, acusativo: *τον εαυτό σου*. *εαυτός* es nominativo y *εαυτού*, genitivo."),
-        ch(2, "Elegí: «Anna se cuida».", "Η Άννα προσέχει ___.", "τον εαυτό της", ["τον εαυτό της", "την εαυτή της", "τον εαυτό του"], "*εαυτός* es masculino aunque se trate de una mujer: *τον εαυτό*. Lo que cambia es el posesivo: *της*, porque es Anna."),
+        ch(2, "Elegí: «Anna se cuida».", "Η Άννα προσέχει ___.", "τον εαυτό της", ["τον εαυτό της", "αυτήν", "τον εαυτό του"], "*εαυτός* es masculino aunque se trate de una mujer: *τον εαυτό*. Lo que cambia es el posesivo: *της*, porque es Anna."),
         ch(2, "Elegí: «Lo arreglé solo, sin ayuda».", "Το έφτιαξα ___.", "μόνος μου", ["μόνος μου", "ο εαυτός μου", "τον εαυτό μου"], "«Solo, sin ayuda» es *μόνος μου*. *τον εαυτό μου* es «a mí mismo», el objeto de la acción: no lo que acá se dice."),
         ch(2, "Elegí: «Nikos y María se quieren».", "Ο Νίκος και η Μαρία αγαπάνε ___.", "ο ένας τον άλλο", ["ο ένας τον άλλο", "τον ένα τον άλλο", "ο ένας ο άλλος"], "El primero va en nominativo (es parte del sujeto) y el segundo en el caso que pide *αγαπάω*, acusativo: *ο ένας τον άλλο*."),
         ch(2, "Elegí: dos amigas «se escriben».", "Η Άννα και η Ελένη γράφουν ___ κάθε εβδομάδα.", "η μία στην άλλη", ["η μία στην άλλη", "η μία την άλλη", "ο ένας στον άλλο"], "Son dos mujeres: *η μία… την άλλη*. Y *γράφω* pide *σε* para la persona («escribirle a alguien»): *η μία στην άλλη*."),
@@ -306,7 +322,7 @@ WEEK = {
         cz(2, REC, "Μετά τον καβγά δεν μιλούσαν ο ένας ___ άλλο.", "στον", ["με τον"], note="*μιλάω σε κάποιον* (o *με κάποιον*): *ο ένας στον άλλο*. El primero queda en nominativo."),
         cz(2, REC, "Οι δύο αδερφές βοηθάνε η μία ___ άλλη.", "την", note="*βοηθάω* va con acusativo y son dos mujeres: *η μία την άλλη*."),
         cz(2, REC, "Ο Γιώργος και ο Κώστας ζηλεύουν ___ τον άλλο.", "ο ένας", note="El primero va en nominativo: *ο ένας*. No *τον ένα*: es parte del sujeto, como «uno» en «uno envidia al otro»."),
-        tr(2, "¡Cuidate!", "Πρόσεχε τον εαυτό σου!", ["Να προσέχεις τον εαυτό σου!", "Πρόσεχε τον εαυτό σου.", "Να προσέχεις τον εαυτό σου.", "Πρόσεξε τον εαυτό σου!", "Πρόσεξε τον εαυτό σου."], "«Cuidarse» es *προσέχω τον εαυτό μου*: con *ο εαυτός* y el posesivo de la persona, *σου*. Como es un consejo para siempre, lo más común es el imperativo presente, *πρόσεχε*, o *να προσέχεις*."),
+        tr(2, "¡Cuidate! (con εαυτός)", "Πρόσεχε τον εαυτό σου!", ["Να προσέχεις τον εαυτό σου!", "Πρόσεχε τον εαυτό σου.", "Να προσέχεις τον εαυτό σου.", "Πρόσεξε τον εαυτό σου!", "Πρόσεξε τον εαυτό σου."], "«Cuidarse» es *προσέχω τον εαυτό μου*: con *ο εαυτός* y el posesivo de la persona, *σου*. Como es un consejo para siempre, lo más común es el imperativo presente, *πρόσεχε*, o *να προσέχεις*."),
         tr(2, "Nos ayudamos uno al otro.", "Βοηθάμε ο ένας τον άλλο.", ["Βοηθάμε ο ένας τον άλλον.", "Βοηθούμε ο ένας τον άλλο.", "Βοηθούμε ο ένας τον άλλον.", "Βοηθάμε η μία την άλλη.", "Βοηθούμε η μία την άλλη."], "«Nos ayudamos» no lleva *μας*: el verbo va en plural (*βοηθάμε*) y después *ο ένας τον άλλο*."),
         ty(2, "Decilo con «uno al otro».", "Ο Νίκος αγαπάει τη Μαρία και η Μαρία αγαπάει τον Νίκο.", "Ο Νίκος και η Μαρία αγαπάνε ο ένας τον άλλο.", ["Ο Νίκος και η Μαρία αγαπούν ο ένας τον άλλο.", "Ο Νίκος και η Μαρία αγαπάνε ο ένας τον άλλον.", "Ο Νίκος και η Μαρία αγαπούν ο ένας τον άλλον.", "Ο Νίκος και η Μαρία αγαπιούνται."], "Los dos juntos son el sujeto, el verbo va en plural y después *ο ένας τον άλλο*: masculino, porque hay un hombre y una mujer."),
         fx(2, "Η Μαρία αγαπάει την εαυτή της.", "την εαυτή", "τον εαυτό", "genero", "*ο εαυτός* es masculino siempre, también para una mujer: *τον εαυτό της*. El femenino lo da el posesivo *της*."),
@@ -332,6 +348,8 @@ WEEK = {
 Η αυτοκρατορία κράτησε πάνω από χίλια χρόνια, μέχρι το 1453. Ήταν ορθόδοξη, μιλούσε ελληνικά και λεγόταν ρωμαϊκή. Γι' αυτό οι Έλληνες ονόμαζαν για αιώνες τον εαυτό τους «Ρωμιούς».
 """,
             "gloss": {
+                "ομάδων": "de los equipos",
+                "μελετούν": "estudian",
                 "ονόμασαν": "llamaron, pusieron de nombre (de ονομάζω)",
                 "ονόμαζαν": "llamaban (de ονομάζω)",
                 "απλώς": "simplemente",
@@ -354,13 +372,15 @@ WEEK = {
             },
             "questions": [
                 ["Πότε έγινε η Κωνσταντινούπολη πρωτεύουσα;", ["Το 330", "Το 532", "Το 1453"], "Το 330"],
-                ["Πώς ονόμαζαν τον εαυτό τους οι κάτοικοι της αυτοκρατορίας;", ["Ρωμαίους", "Βυζαντινούς", "Δυτικούς"], "Ρωμαίους"],
-                ["Τι έκανε ο Ιουστινιανός μετά τη στάση;", ["Έχτισε την Αγία Σοφία", "Έφυγε με πλοίο", "Έγραψε ένα βιβλίο ιστορίας"], "Έχτισε την Αγία Σοφία"],
+                ["Ποιος είπε, στη στάση του 532, ότι δεν θα έφευγε;", ["Η Θεοδώρα", "Ο Ιουστινιανός", "Ο Προκόπιος"], "Η Θεοδώρα"],
+                ["Τι έκανε ο Ιουστινιανός μετά τη στάση;", ["Έχτισε την Αγία Σοφία", "Έχτισε ξανά τον Ιππόδρομο", "Έφυγε από την Πόλη με πλοίο"], "Έχτισε την Αγία Σοφία"],
             ],
             "vf": [
-                ["Ο Ιουστινιανός έφυγε από την Πόλη την ώρα της στάσης.", "λάθος"],
+                ["Ο Ιουστινιανός έφυγε από την Πόλη την ώρα της στάσης.", "λάθος", "Ο Ιουστινιανός έμεινε"],
                 ["Η Αγία Σοφία χτίστηκε σε λιγότερο από έξι χρόνια.", "σωστό"],
-                ["Η Θεοδώρα είχε πολλά παιδιά.", "δεν αναφέρεται"],
+                ["Ο Προκόπιος έγραψε και για την Αγία Σοφία.", "δεν αναφέρεται"],
+                ["Οι «Βυζαντινοί» έλεγαν τον εαυτό τους «Ρωμαίους».", "σωστό"],
+                ["Ο Βελισάριος ήταν στον Ιππόδρομο την ώρα της στάσης.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá las palabras de esta semana sobre el imperio",
                      "targets": ["αυτοκράτορας", "πρωτεύουσα", "κώδικα", "θρόνο", "στάση", "αυτοκράτειρα", "τρούλο", "ορθόδοξη"]},
@@ -413,14 +433,16 @@ WEEK = {
                 "σημαίνει": "significa, quiere decir",
             },
             "questions": [
-                ["Γιατί θύμωσε η Κατερίνα;", ["Είδε ένα μήνυμα μιας συναδέλφου του Δημήτρη", "Ο Δημήτρης γύρισε στις δύο τη νύχτα", "Ο Δημήτρης ξέχασε τη γιορτή της"], "Είδε ένα μήνυμα μιας συναδέλφου του Δημήτρη"],
-                ["Πού κοιμήθηκε ο Δημήτρης μετά τον καβγά;", ["Στο σπίτι του αδερφού του", "Στη δουλειά", "Στο σπίτι της Κατερίνας"], "Στο σπίτι του αδερφού του"],
-                ["Τι είναι η εμπιστοσύνη για την Κατερίνα;", ["Να μιλάνε πριν θυμώσουν", "Να μη ζηλεύει κανείς ποτέ", "Να μη βγαίνει ο Δημήτρης"], "Να μιλάνε πριν θυμώσουν"],
+                ["Γιατί θύμωσε η Κατερίνα;", ["Είδε το μήνυμα μιας συναδέλφου", "Ο Δημήτρης έγραψε σε μια άλλη", "Ο Δημήτρης ξέχασε τη γιορτή της"], "Είδε το μήνυμα μιας συναδέλφου"],
+                ["Πού κοιμήθηκε ο Δημήτρης μετά τον καβγά;", ["Στο σπίτι του αδερφού του", "Στο σπίτι μιας συναδέλφου", "Στο σπίτι της Κατερίνας"], "Στο σπίτι του αδερφού του"],
+                ["Τι είναι η εμπιστοσύνη για την Κατερίνα;", ["Να μιλάνε πριν θυμώσουν", "Να μη ζηλεύει κανείς ποτέ", "Να μην τσακώνονται ποτέ"], "Να μιλάνε πριν θυμώσουν"],
             ],
             "vf": [
                 ["Η Κατερίνα ζήλευε και με τον προηγούμενο φίλο της.", "σωστό"],
-                ["Ο Δημήτρης ήρθε την Τρίτη χωρίς τίποτα στα χέρια.", "λάθος"],
+                ["Ο Δημήτρης ήρθε την Τρίτη χωρίς τίποτα στα χέρια.", "λάθος", "Ήταν ο Δημήτρης, με λουλούδια."],
                 ["Η συνάδελφος του Δημήτρη είναι παντρεμένη.", "δεν αναφέρεται"],
+                ["Μετά τον καβγά δεν μίλησαν για δύο μέρες.", "σωστό"],
+                ["Ο Δημήτρης ζήτησε πρώτος συγγνώμη.", "σωστό"],
             ],
             "hunt": {"label": "Tocá los verbos de las emociones y de la pelea, en cualquier forma",
                      "targets": ["ζήλεψε", "θύμωσε", "τσακώθηκαν", "έλειπε", "ντρεπόταν", "πλήγωσα", "εμπιστεύεσαι", "ζηλεύεις"]},

@@ -1,0 +1,43 @@
+# Alemán: oraciones que un lugar da por mala y otro por buena, y las dos cosas
+# son ciertas (tools/lib/test_coherencia.js).
+#   id que la da por mala | la oración | por qué no se contradicen
+
+# La oración está bien, pero la situación pide otra cosa
+s1 b7 «du o Sie» | Wie geht es Ihnen? | le preguntás a un amigo: va dir, no el trato de usted
+s2 b4 «Preguntar de du o de Sie» | Wie heißt du? | el señor es un desconocido: se lo trata de Sie
+de02-023 | Wie heißt du? | la señora mayor no te conoce: se la trata de Sie
+s6 b3 «Momentos del día» | in der Nacht | a las 21 todavía es Abend; in der Nacht es de madrugada
+de01-049 | Wie geht es Ihnen? | querés saber cómo se escribe el apellido, no cómo está
+de01-051 | Gut, danke. Und dir? | se pide una pregunta para un cliente (de usted), y ésta es una respuesta de vos
+de01-052 | Wie geht es dir? | la consigna pide el trato formal
+de02-045 | Woher kommst du? | es una pregunta con W, y se pide la de sí o no
+de08-044 | Ja, gern! Wann fängt der Film an? | eso acepta la invitación, y la consigna dice que no podés
+de18-064 | Ich bleibe zu Hause, denn ich bin krank. | ahí denn es «porque», y se busca el denn partícula
+de23-017 | Ich werde dich morgen anrufen. | es correcta, pero se pregunta por lo más natural en una charla: con «morgen», el presente
+de42-034 | Ich bin ganz Ihrer Meinung. | acuerda del todo, y se pide conceder antes de contradecir
+
+# Quiere decir otra cosa que la que se pregunta
+s7 b6 «Tiempo libre: hablar de hobbies» | Ich kann schwimmen. | es «sé nadar», y se pregunta «me gusta nadar»
+s12 b9 «jeden Tag, montags, eines Tages» | Am Montag arbeite ich nicht. | es un lunes concreto («el lunes no trabajo»); la costumbre, «los lunes», es montags
+s40 b0 «Cinco maneras de decir lo mismo» | Das Gerät muss repariert werden. | reparierbar es «se puede», y muss es «hay que»
+s44 b1 «Comida: Tomaten, Wurst, Keks, Senf» | me parece raro | es lo que significa «Das kommt mir spanisch vor», no «Das ist mir Wurst»
+s44 b6 «Refranes: Sprichwörter» | Übung macht den Meister. | es «la práctica hace al maestro», y se pide «de tal palo, tal astilla»
+s44 b6 «Refranes: Sprichwörter» | Aller Anfang ist schwer. | es «todo comienzo es difícil», y se pide «de tal palo, tal astilla»
+s51 b5 «Cómo suena el alemán hablado» | Hattest du Zeit? | haste es hast du, presente; hattest du es el pasado
+de51-033 | Ich hatte keine Zeit. | hab es presente (habe); hatte es el pasado
+de07-052 | Quiero aprender alemán. | Ich kann Deutsch es «sé alemán»; querer sería ich will
+de27-017 | Pasiva: «es ...-do». | la oración lleva infinitivo (kommen): es futuro
+de27-017 | Verbo solo: «llegar a ser». | la oración lleva infinitivo (kommen): es futuro
+de27-018 | Futuro: «va a ...». | la oración lleva participio (operiert): es pasiva
+de27-018 | Verbo solo: «llegar a ser». | la oración lleva participio (operiert): es pasiva
+de37-017 | Er muss sehr reich sein. | muss es lo que deduce el que habla, y se pide «dicen que» (soll)
+de37-036 | Er ist angeblich krank. | angeblich equivale a soll; dürfte es «probablemente»
+de37-038 | Er muss viel gearbeitet haben. | es la suposición, y se pide la obligación («tuvo que»)
+de37-039 | Er hat viel arbeiten müssen. | es la obligación, y se pide la suposición («debe de haber»)
+de43-047 | Er hat kommen müssen. | dice que vino, obligado, y la consigna aclara que no vino
+de43-048 | Er hätte kommen müssen. | dice que no vino, y la consigna aclara que vino obligado
+
+# Lo que cambia es un signo o la variedad
+s45 b1 «Saludo y despedida» | Mit freundlichen Grüßen, | la mala lleva coma al final; las otras van sin coma
+de07-040 | Hier darf man nicht parkieren. | parkieren es la palabra de Suiza (semana 51); en Alemania se dice parken
+de31-013 | Hier darf man nicht parkieren. | parkieren es la palabra de Suiza (semana 51); en Alemania se dice parken

@@ -54,8 +54,10 @@ WEEK = {
                 "warn": "La n-Deklination no lleva *-s* en el genitivo: *des Kollegen*, no *des Kollegens*. Excepción conocida: *der Name → des Namens* (también *der Gedanke, der Glaube*).",
                 "tip": "En el examen, guardá los últimos cinco minutos de *Schreiben* para una sola pasada: buscá cada preposición y cada adjetivo y preguntate qué caso es.",
                 "q": [
-                    q("Completá: *Wegen ___ Streiks fielen alle Züge aus.*", "des", ["des", "dem", "den"]),
-                    q("Completá: *Ich habe gestern mit ___ Nachbarn gesprochen.* (der Nachbar, uno solo)", "dem", ["dem", "den", "der"]),
+                    q("Completá: *Wegen ___ Streiks fielen alle Züge aus.*", "des", ["des", "dem", "den"],
+                      why="*wegen* + genitivo, y la *-s* de *Streiks* lo confirma: *des Streiks*."),
+                    q("Completá: *Ich habe gestern mit ___ Nachbarn gesprochen.* (der Nachbar, uno solo)", "dem", ["dem", "den", "der"],
+                      why="*mit* pide dativo y el vecino es uno solo: *dem Nachbarn*, con *-n*. *den Nachbarn* serían varios."),
                 ],
             },
             {
@@ -77,8 +79,10 @@ WEEK = {
                 ],
                 "warn": "*hätte … sollen*: con dos infinitivos, el auxiliar va **antes** en la subordinada: *…, dass du mich **hättest** anrufen sollen*. Y no mezcles los dos irreales: *Wenn ich Zeit gehabt hätte* (pasado) no es *Wenn ich Zeit hätte* (presente).",
                 "q": [
-                    q("Completá como en un diario (Konjunktiv de reemplazo): *Die Politiker sagten, sie ___ keine Lösung gefunden.*", "hätten", ["hätten", "haben", "habe"]),
-                    q("Completá: *Du ___ mich anrufen sollen!*", "hättest", ["hättest", "würdest", "wärst"]),
+                    q("Completá como en un diario (Konjunktiv de reemplazo): *Die Politiker sagten, sie ___ keine Lösung gefunden.*", "hätten", ["hätten", "haben", "habe"],
+                      why="*sie haben* no se distingue del indicativo, y por eso se usa el Konjunktiv II: *hätten*. *habe* es de uno solo."),
+                    q("Completá: *Du ___ mich anrufen sollen!*", "hättest", ["hättest", "würdest", "wärst"],
+                      why="«Me tendrías que haber llamado»: con dos infinitivos, *anrufen sollen*, va *hättest*."),
                 ],
             },
             {
@@ -100,8 +104,10 @@ WEEK = {
                 ],
                 "warn": "En el Perfekt de la pasiva el participio de *werden* es *worden*, sin *ge-*: *ist gebaut **worden***. *ist gebaut geworden* es un error clásico.",
                 "q": [
-                    q("Completá: *Das Rathaus ist 1890 gebaut ___.*", "worden", ["worden", "geworden", "gewesen"]),
-                    q("*Das kann man nicht reparieren* =", "Das ist nicht zu reparieren.", ["Das ist nicht zu reparieren.", "Das hat nicht zu reparieren.", "Das wird nicht reparieren."]),
+                    q("Completá: *Das Rathaus ist 1890 gebaut ___.*", "worden", ["worden", "geworden", "gewesen"],
+                      why="Ya hay un participio, *gebaut*: en la pasiva va *worden*, sin *ge-*. *geworden* es volverse algo."),
+                    q("*Das kann man nicht reparieren* =", "Das ist nicht zu reparieren.", ["Das ist nicht zu reparieren.", "Das hat nicht zu reparieren.", "Das wird nicht reparieren."],
+                      why="*ist nicht zu* + infinitivo es «no se puede»: lo mismo que *kann man nicht*."),
                 ],
             },
             {
@@ -120,8 +126,10 @@ WEEK = {
                 ],
                 "warn": "*obwohl* y *trotzdem* dicen lo mismo, pero no van en el mismo lugar: *obwohl* abre una subordinada (verbo al final); *trotzdem* ocupa la posición 1 de una principal (verbo segundo).",
                 "q": [
-                    q("Completá: *___ es regnete, gingen wir spazieren.*", "Obwohl", ["Obwohl", "Trotzdem", "Deshalb"]),
-                    q("Completá: *Er war müde. ___ arbeitete er weiter.*", "Trotzdem", ["Trotzdem", "Obwohl", "Weil"]),
+                    q("Completá: *___ es regnete, gingen wir spazieren.*", "Obwohl", ["Obwohl", "Trotzdem", "Deshalb"],
+                      why="El verbo, *regnete*, cierra la oración: la abre *obwohl*. *trotzdem* lo dejaría segundo."),
+                    q("Completá: *Er war müde. ___ arbeitete er weiter.*", "Trotzdem", ["Trotzdem", "Obwohl", "Weil"],
+                      why="Detrás viene enseguida el verbo, *arbeitete er*: *trotzdem*. *obwohl* lo mandaría al final."),
                 ],
             },
             {
@@ -142,8 +150,10 @@ WEEK = {
                 ],
                 "warn": "No nominalices todo: un texto solo de sustantivos se vuelve ilegible. En C1 se espera **variedad**: algunas nominalizaciones, algunos participios y subordinadas bien armadas.",
                 "q": [
-                    q("*Nachdem er angekommen war* =", "Nach seiner Ankunft", ["Nach seiner Ankunft", "Seit seiner Ankunft", "Bis zu seiner Ankunft"]),
-                    q("*die im Text genannten Gründe* =", "los motivos mencionados en el texto", ["los motivos mencionados en el texto", "los motivos que van a mencionarse", "los motivos que mencionan el texto"]),
+                    q("*Nachdem er angekommen war* =", "Nach seiner Ankunft", ["Nach seiner Ankunft", "Seit seiner Ankunft", "Bis zu seiner Ankunft"],
+                      why="*Nachdem* + verbo es *nach* + sustantivo: después de su llegada. *Seit* sería desde entonces."),
+                    q("*die im Text genannten Gründe* =", "los motivos mencionados en el texto", ["los motivos mencionados en el texto", "los motivos que van a mencionarse", "los motivos que mencionan el texto"],
+                      why="*genannt* ya pasó y es pasivo: los motivos fueron nombrados, en el texto."),
                 ],
             },
             {
@@ -161,8 +171,10 @@ WEEK = {
                 ],
                 "tip": "En *Schreiben*, la consigna suele traer varios puntos que tenés que tratar todos. Tachá cada punto cuando lo hayas desarrollado: un punto olvidado resta más que un error de caso.",
                 "q": [
-                    q("¿Cuántos módulos tiene un examen C1 como el Goethe?", "cuatro", ["cuatro", "dos", "seis"]),
-                    q("¿Qué suele pedir *Schreiben*?", "un texto argumentativo y un texto formal", ["un texto argumentativo y un texto formal", "un mail informal a un amigo", "una descripción de fotos"]),
+                    q("¿Cuántos módulos tiene un examen C1 como el Goethe?", "cuatro", ["cuatro", "dos", "seis"],
+                      why="Leer, escuchar, escribir y hablar: *Lesen, Hören, Schreiben, Sprechen*."),
+                    q("¿Qué suele pedir *Schreiben*?", "un texto argumentativo y un texto formal", ["un texto argumentativo y un texto formal", "un mail informal a un amigo", "una descripción de fotos"],
+                      why="Un aporte a un foro, con tu postura, y un mensaje formal. El mail a un amigo es de niveles más bajos."),
                 ],
             },
             {
@@ -183,8 +195,10 @@ WEEK = {
                 ],
                 "warn": "*Meines Erachtens* ya significa «en mi opinión»: no le sumes *nach* (*meines Erachtens nach* es un error frecuente). Lo que va con *nach* es *meiner Meinung nach*.",
                 "q": [
-                    q("Completá: *Meines ___ ist das keine gute Lösung.*", "Erachtens", ["Erachtens", "Erachtens nach", "Meinung"]),
-                    q("¿Cómo cerrás un mail formal?", "Mit freundlichen Grüßen", ["Mit freundlichen Grüßen", "Liebe Grüße", "Bis bald"]),
+                    q("Completá: *Meines ___ ist das keine gute Lösung.*", "Erachtens", ["Erachtens", "Erachtens nach", "Meinung"],
+                      why="*Meines Erachtens*, en genitivo y sin *nach*. *Meinung* es femenino: *Meiner Meinung nach*."),
+                    q("¿Cómo cerrás un mail formal?", "Mit freundlichen Grüßen", ["Mit freundlichen Grüßen", "Liebe Grüße", "Bis bald"],
+                      why="Es la despedida neutra y formal. *Liebe Grüße* es para gente cercana."),
                 ],
             },
             {
@@ -206,8 +220,10 @@ WEEK = {
                 "warn": "*Das ist falsch* o *Sie haben keine Ahnung* suenan agresivos en una discusión de examen. Suavizá con *etwas, eigentlich, doch* (semana 46): *Das sehe ich eigentlich etwas anders.*",
                 "tip": "*Ich drücke dir die Daumen!* (semana 44): eso te decimos nosotros. *Viel Erfolg bei der Prüfung!*",
                 "q": [
-                    q("¿Cómo discrepás con cortesía?", "Das sehe ich etwas anders.", ["Das sehe ich etwas anders.", "Das ist Quatsch.", "Sie haben keine Ahnung."]),
-                    q("Necesitás unos segundos para pensar:", "Lassen Sie mich kurz überlegen.", ["Lassen Sie mich kurz überlegen.", "Lassen Sie mir kurz überlegen.", "Lassen Sie mich kurz zu überlegen."]),
+                    q("¿Cómo discrepás con cortesía?", "Das sehe ich etwas anders.", ["Das sehe ich etwas anders.", "Das ist Quatsch.", "Sie haben keine Ahnung."],
+                      why="Muestra el desacuerdo sin atacar: «lo veo algo distinto». Las otras discuten a la persona, no la idea."),
+                    q("Necesitás unos segundos para pensar:", "Lassen Sie mich kurz überlegen.", ["Lassen Sie mich kurz überlegen.", "Lassen Sie mir kurz überlegen.", "Lassen Sie mich kurz zu überlegen."],
+                      why="*lassen* lleva la persona en acusativo, *mich*, y el otro verbo sin *zu*."),
                 ],
             },
         ],
@@ -233,7 +249,7 @@ WEEK = {
         # parte 0 — formas
         ch(0, "Elegí la forma.", "Trotz ___ fand das Konzert statt.", "des schlechten Wetters", ["des schlechten Wetters", "des schlechte Wetter", "dem schlechtem Wetter"], "*trotz* + genitivo; adjetivo débil tras *des*: *-en*."),
         ch(0, "Elegí la forma.", "Wir haben mit einem ___ Kollegen gesprochen.", "neuen", ["neuen", "neue", "neuem"], "Dativo tras *einem*: adjetivo en *-en*."),
-        ch(0, "Elegí la forma.", "Kennst du den Namen ___?", "des neuen Kollegen", ["des neuen Kollegen", "des neuen Kollegens", "der neue Kollege"], "n-Deklination: *des Kollegen*, sin *-s*."),
+        ch(0, "Elegí la forma.", "Kennst du den Namen ___?", "des neuen Kollegen", ["des neuen Kollegen", "dem neuen Kollegen", "der neue Kollege"], "n-Deklination: *des Kollegen*, sin *-s*."),
         ch(0, "Elegí la forma.", "Der Minister sagte, er ___ nichts von dem Skandal gewusst.", "habe", ["habe", "hat gehabt", "hätte gewesen"], "Discurso indirecto: Konjunktiv I (*er habe*)."),
         ch(0, "Elegí la forma.", "Die Journalisten berichteten, die Politiker ___ keine Lösung gefunden.", "hätten", ["hätten", "haben", "habe"], "*sie haben* (Konj. I) = indicativo → se reemplaza por *hätten*."),
         ch(0, "Elegí la forma.", "Wenn ich früher davon gewusst ___, hätte ich dir geholfen.", "hätte", ["hätte", "wäre", "würde"], "Irreal pasado: *gewusst hätte*."),
@@ -244,7 +260,7 @@ WEEK = {
         cz(0, "Escribí la palabra que falta.", "Das Museum ist 1902 eröffnet ___.", "worden", note="Perfekt de la pasiva: *ist … worden* (sin *ge-*)."),
         cz(0, "Escribí la palabra que falta.", "Diese Aufgabe lässt ___ leicht lösen.", "sich", note="*sich lassen* + infinitivo = se puede."),
         cz(0, "Escribí la palabra que falta.", "Die Kosten sind kaum ___ berechnen.", "zu", note="*sein + zu* = se pueden (con *kaum*: casi no se pueden)."),
-        cz(0, "Escribí el artículo.", "Wegen ___ Streiks fielen alle Züge aus.", "des", note="*wegen* + genitivo: *des Streiks*."),
+        cz(0, "Escribí el artículo definido (el, la, los).", "Wegen ___ Streiks fielen alle Züge aus.", "des", note="*wegen* + genitivo: *des Streiks*."),
         ty(0, "Pasalo a estilo indirecto con Konjunktiv I, sin *dass*.", "Sie sagt: «Ich komme morgen.»", "Sie sagt, sie komme morgen.", V("Sie sagt, sie komme morgen."), "*ich komme* → *sie komme* (Konjunktiv I)."),
         tr(0, "Si hubiera tenido tiempo, habría venido.", "Wenn ich Zeit gehabt hätte, wäre ich gekommen.", V("Wenn ich Zeit gehabt hätte, wäre ich gekommen.", "Hätte ich Zeit gehabt, wäre ich gekommen.", "Ich wäre gekommen, wenn ich Zeit gehabt hätte."), "Irreal pasado: *gehabt hätte … wäre gekommen*."),
         tr(0, "La ley fue aprobada el año pasado.", "Das Gesetz wurde letztes Jahr verabschiedet.", ["Das Gesetz wurde letztes Jahr verabschiedet.", "Das Gesetz wurde im letzten Jahr verabschiedet.", "Das Gesetz wurde vergangenes Jahr verabschiedet.", "Das Gesetz wurde im vergangenen Jahr verabschiedet.", "Das Gesetz ist letztes Jahr verabschiedet worden.", "Das Gesetz ist im letzten Jahr verabschiedet worden.", "Letztes Jahr wurde das Gesetz verabschiedet.", "Das Gesetz wurde letztes Jahr beschlossen.", "Das Gesetz wurde im letzten Jahr beschlossen.", "Das Gesetz wurde vergangenes Jahr beschlossen.", "Das Gesetz wurde im vergangenen Jahr beschlossen.", "Das Gesetz ist letztes Jahr beschlossen worden.", "Das Gesetz ist im letzten Jahr beschlossen worden.", "Letztes Jahr wurde das Gesetz beschlossen.", "Das Gesetz wurde letztes Jahr angenommen.", "Das Gesetz wurde im letzten Jahr angenommen.", "Das Gesetz wurde vergangenes Jahr angenommen.", "Das Gesetz wurde im vergangenen Jahr angenommen.", "Das Gesetz ist letztes Jahr angenommen worden.", "Das Gesetz ist im letzten Jahr angenommen worden.", "Letztes Jahr wurde das Gesetz angenommen."], "Pasiva en Präteritum: *wurde verabschiedet* (aprobar una ley = *verabschieden*)."),
@@ -257,7 +273,7 @@ WEEK = {
         ch(1, "Elegí el equivalente nominal.", "Nachdem er angekommen war, rief er seine Mutter an.", "Nach seiner Ankunft", ["Nach seiner Ankunft", "Seit seiner Ankunft", "Bis zu seiner Ankunft"], "*nachdem* + verbo → *nach* + sustantivo."),
         ch(1, "¿Qué significa?", "das vor zwei Jahren gekaufte Auto", "el auto que se compró hace dos años", ["el auto que se compró hace dos años", "el auto que se va a comprar en dos años", "el auto que compra desde hace dos años"], "Participio II = pasivo y anterior: *gekauft*."),
         ch(1, "Elegí el artículo.", "Infolge ___ Unfalls war die Autobahn gesperrt.", "eines", ["eines", "einem", "einen"], "*infolge* + genitivo."),
-        cz(1, "Escribí un conector (por eso).", "Sie ist krank. ___ kann sie nicht kommen.", "Deshalb", ["Deshalb", "Deswegen", "Daher", "Darum"], "Posición 1, verbo segundo."),
+        cz(1, "Escribí un conector (por eso).", "Sie ist krank. ___ kann sie nicht kommen.", "Deshalb", ["Deshalb", "Deswegen", "Daher", "Darum", "Folglich", "Also"], "Posición 1, verbo segundo."),
         cz(1, "Escribí un conector (mientras que, contraste).", "Er arbeitet sehr viel, ___ seine Frau eher entspannt ist.", "während", ["während", "wohingegen"], "*während* (contraste) = mientras que; verbo al final."),
         cz(1, "Escribí un conector (para que).", "Wir nehmen ein Taxi, ___ wir pünktlich ankommen.", "damit", ["damit"], "*damit* = para que (finalidad, con verbo conjugado al final). Con el mismo sujeto también se puede *um pünktlich anzukommen*; *sodass* = así que (consecuencia), no finalidad."),
         cz(1, "Escribí el participio declinado de *herstellen*.", "Die von der Firma ___ Produkte sind teuer.", "hergestellten", note="Atributo de participio: *die … hergestellten Produkte* (plural con artículo: *-en*)."),
@@ -276,7 +292,7 @@ WEEK = {
         ch(2, "Behördendeutsch. ¿Qué significa?", "Der Antrag ist fristgerecht einzureichen.", "Hay que presentar la solicitud dentro del plazo.", ["Hay que presentar la solicitud dentro del plazo.", "La solicitud ya fue presentada a tiempo.", "Se puede presentar la solicitud después del plazo."], "*sein + zu* = deber; *fristgerecht* = dentro del plazo."),
         cz(2, "Escribí el verbo (dirigirse).", "Ich ___ mich an Sie, weil ich eine Frage zu Ihrem Angebot habe.", "wende", note="*sich wenden an* + Akk. = dirigirse a."),
         cz(2, "Escribí la palabra (a mi entender).", "Meines ___ ist das keine gute Idee.", "Erachtens", note="*meines Erachtens* (sin *nach*). " + MAY),
-        cz(2, "Escribí el artículo.", "Ich bin ___ Meinung, dass wir mehr investieren sollten.", "der", note="*der Meinung sein* (genitivo): ser de la opinión."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Ich bin ___ Meinung, dass wir mehr investieren sollten.", "der", note="*der Meinung sein* (genitivo): ser de la opinión."),
         cz(2, "Escribí el modal.", "Abschließend ___ ich festhalten, dass die Vorteile überwiegen.", "möchte", ["möchte", "will", "darf", "kann", "muss"], "*Abschließend möchte ich festhalten, dass …*: cierre de un texto argumentativo."),
         ty(2, "Escribí la fórmula formal.", "«Quedo a la espera de su respuesta.»", "Ich freue mich auf Ihre Antwort.", ["Ich freue mich auf Ihre Antwort.", "Ich freue mich auf Ihre baldige Antwort.", "Ich freue mich auf Ihre Rückmeldung.", "Über eine baldige Antwort würde ich mich freuen.", "Über eine Antwort würde ich mich freuen.", "Ich würde mich über eine Antwort freuen.", "Ich würde mich über eine baldige Antwort freuen."], "*sich freuen auf* (algo futuro); *Ihre* con mayúscula: es el *Sie* formal."),
         tr(2, "En mi opinión, la propuesta tiene más ventajas que desventajas.", "Meiner Meinung nach hat der Vorschlag mehr Vorteile als Nachteile.", V("Meiner Meinung nach hat der Vorschlag mehr Vorteile als Nachteile.", "Meines Erachtens hat der Vorschlag mehr Vorteile als Nachteile.", "Meiner Ansicht nach hat der Vorschlag mehr Vorteile als Nachteile.", "Ich bin der Meinung, dass der Vorschlag mehr Vorteile als Nachteile hat.", "Ich finde, dass der Vorschlag mehr Vorteile als Nachteile hat.", "Ich finde, der Vorschlag hat mehr Vorteile als Nachteile."), "*Meiner Meinung nach* / *Meines Erachtens* ocupan la posición 1: verbo segundo."),
@@ -299,7 +315,7 @@ WEEK = {
         cz(1, "Escribí *als* o *wenn*.", "Jedes Mal, ___ ich deutsche Nachrichten hörte, lernte ich neue Wörter.", "wenn", note="«cada vez que» (repetido) → *wenn*, también en pasado."),
         tr(1, "Avisame en caso de que no puedas venir.", "Sag mir Bescheid, falls du nicht kommen kannst.", V("Sag mir Bescheid, falls du nicht kommen kannst.", "Gib mir Bescheid, falls du nicht kommen kannst.", "Sag mir Bescheid, wenn du nicht kommen kannst.", "Gib mir Bescheid, wenn du nicht kommen kannst.", "Falls du nicht kommen kannst, sag mir Bescheid.", "Falls du nicht kommen kannst, gib mir Bescheid."), "«en caso de que» + subjuntivo → *falls* + indicativo, con el modal al final (*kommen kannst*)."),
         # parte 0 — repaso: preposiciones y adjetivos con preposición
-        cz(0, "Escribí el artículo.", "Wir müssen leider ohne ___ Chef entscheiden. (der Chef)", "den", note="*ohne* + acusativo: *den Chef*."),
+        cz(0, "Escribí el artículo definido (el, la, los).", "Wir müssen leider ohne ___ Chef entscheiden. (der Chef)", "den", note="*ohne* + acusativo: *den Chef*."),
         ch(0, "Elegí preposición y caso.", "Ich habe gestern lange ___ Kollegin telefoniert. (con mi colega)", "mit meiner", ["mit meiner", "mit meine", "für meine"], "*mit* + dativo femenino: *meiner*."),
         tr(0, "Te dejé el informe sobre tu escritorio.", "Ich habe dir den Bericht auf deinen Schreibtisch gelegt.", ["Ich habe dir den Bericht auf deinen Schreibtisch gelegt.", "Ich habe den Bericht auf deinen Schreibtisch gelegt.", "Ich habe dir den Bericht auf den Schreibtisch gelegt.", "Ich habe den Bericht auf den Schreibtisch gelegt."], "*legen* = destino: *auf deinen Schreibtisch* (acusativo). Ahí queda: *Er liegt auf deinem Schreibtisch* (dativo)."),
         cz(0, "Escribí el posesivo.", "Der Bericht liegt auf ___ Schreibtisch. (tu)", "deinem", note="*liegen*: dónde, dativo: *auf deinem Schreibtisch*."),
@@ -317,7 +333,7 @@ WEEK = {
         di(2, "Ich bin davon überzeugt, dass man einen eigenen Weg finden muss.", note="*davon überzeugt*: el *da-* anuncia la oración con *dass*. *einen eigenen Weg*: acusativo masculino, *-en* en el artículo y en el adjetivo."),
         # repaso intercalado
         cz(2, "Escribí *beantworten* con *sein + zu*.", "Alle Fragen sind auf dem Antwortblatt ___.", "zu beantworten", note="Repaso (semana 40): *sein + zu* en una consigna = «hay que»: *sind zu beantworten*. *beantworten* es inseparable, así que *zu* va separado, delante."),
-        cz(1, "Escribí el artículo.", "Wegen ___ Lampenfiebers konnte sie kaum sprechen.", "des", note="Repaso (semana 26): *wegen* + genitivo en lo escrito: *des Lampenfiebers* (neutro, con *-s*). *wegen dem* se oye en la charla, pero en el examen es un error."),
+        cz(1, "Escribí el artículo definido (el, la, los).", "Wegen ___ Lampenfiebers konnte sie kaum sprechen.", "des", note="Repaso (semana 26): *wegen* + genitivo en lo escrito: *des Lampenfiebers* (neutro, con *-s*). *wegen dem* se oye en la charla, pero en el examen es un error."),
         tr(1, "Debido a mi enfermedad, no pude hacer el examen.", "Aufgrund meiner Krankheit konnte ich die Prüfung nicht machen.", [a + b for a in ("Aufgrund meiner Krankheit konnte ich ", "Wegen meiner Krankheit konnte ich ") for b in ("die Prüfung nicht machen.", "die Prüfung nicht ablegen.", "die Prüfung nicht schreiben.")], "Repaso (semana 41): *aufgrund* + genitivo: *meiner Krankheit* (femenino, *-er*). Ocupa la posición 1, así que el verbo va enseguida: *konnte ich*."),
         cz(1, "Escribí la palabra que falta.", "Je mehr du übst, ___ sicherer wirst du.", "desto", ["desto", "umso"], "Repaso (semana 29): *je* + verbo al final, *desto* (o *umso*) + verbo segundo: «cuanto más…, más…»."),
         # producción

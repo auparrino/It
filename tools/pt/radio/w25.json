@@ -37,7 +37,7 @@
   "ouvintes": "oyentes"
  },
  "questions": [
-  ["Como é a casa da Dona Lúcia?", ["Um apartamento pequeno", "Um sobrado antigo com uma varanda cheia de plantas", "Uma barraca no calçadão", "Uma casa nova com quintal"], "Um sobrado antigo com uma varanda cheia de plantas"],
+  ["Como é a casa da Dona Lúcia?", ["Um apartamento cheio de livros", "Um sobrado cheio de plantas", "Um sobrado novo no calçadão", "Uma casa nova com quintal"], "Um sobrado cheio de plantas"],
   ["Quem é o seu Tião?", ["O porteiro do prédio da esquina", "O homem da barraca do calçadão", "O irmão do Caio", "Um repórter da rádio"], "O homem da barraca do calçadão"],
   ["O que mostra que o Téo já é um pouco carioca?", ["Ele anda de bicicleta", "Ele já diz «biscoito» e não «bolacha»", "Ele não compara mais nada com a cidade de São Paulo", "Ele usa boné"], "Ele já diz «biscoito» e não «bolacha»"]
  ],

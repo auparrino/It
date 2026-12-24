@@ -49,9 +49,12 @@ WEEK = {
                 "warn": "Dos trampas. Con una fecha o un «cuándo» (*πέρσι, χθες, το 2019*) el perfecto no va: *πέρσι πήγα*, nunca *πέρσι έχω πάει*. Y los irregulares toman la forma de *θα*, no la del aoristo: *έχω δει* (no *έχω είδει*), *έχω βρει* (no *έχω βρήκει*).",
                 "tip": "*το δρομολόγιο* (el itinerario) es *δρόμος* + *λόγος*: el camino puesto en palabras. *δρόμος* es el de «hipódromo» y «aeródromo»; *λόγος*, el de «lógica» y «diálogo».",
                 "q": [
-                    q("«¿Estuviste alguna vez en Milos?» es…", "Έχεις πάει ποτέ στη Μήλο;", ["Έχεις πάει ποτέ στη Μήλο;", "Έχεις πήγει ποτέ στη Μήλο;", "Είχες πας ποτέ στη Μήλο;"]),
-                    q("*Πέρσι ___ στη Μήλο.*", "πήγαμε", ["πήγαμε", "έχουμε πάει", "θα πάμε"]),
-                    q("«El barco ya se había ido» es *το πλοίο…*", "είχε ήδη φύγει", ["είχε ήδη φύγει", "έχει ήδη έφυγε", "είχε ήδη φεύγει"]),
+                    q("«¿Estuviste alguna vez en Milos?» es…", "Έχεις πάει ποτέ στη Μήλο;", ["Έχεις πάει ποτέ στη Μήλο;", "Έχεις πήγες ποτέ στη Μήλο;", "Είχες πας ποτέ στη Μήλο;"],
+                      why="La segunda palabra sale de *θα πάει*: *έχεις πάει*, igual para todas las personas."),
+                    q("*Πέρσι ___ στη Μήλο.*", "πήγαμε", ["πήγαμε", "έχουμε πάει", "θα πάμε"],
+                      why="*Πέρσι* dice cuándo: va el aoristo, *πήγαμε*."),
+                    q("«El barco ya se había ido» es *το πλοίο…*", "είχε ήδη φύγει", ["είχε ήδη φύγει", "έχει ήδη έφυγε", "είχε ήδη φεύγει"],
+                      why="*είχε* más la forma de *θα φύγει*; ni *έφυγε* ni *φεύγει*."),
                 ],
             },
             {
@@ -75,9 +78,12 @@ WEEK = {
                 "warn": "El castellano dice «se vende» y «se venden» y el griego también concuerda: *πουλιέται ένα σπίτι*, *πουλιούνται εισιτήρια*. Lo que falla es el impersonal: *απαγορεύεται, αξίζει, χρειάζεται* quedan en tercera del singular aunque sigan muchas cosas: *αξίζει να δεις τα νησιά*.",
                 "tip": "*τυπώνω* viene de *ο τύπος*, el golpe que deja una marca: de ahí «tipo», «tipografía» y «prototipo». *Το τυπογραφείο* es la imprenta: el lugar donde se escribe con tipos.",
                 "q": [
-                    q("«Acá se venden pasajes» es *Εδώ ___ εισιτήρια.*", "πουλιούνται", ["πουλιούνται", "πουλιέται", "πουλιόταν"]),
-                    q("«Fue construido en 1834» es…", "χτίστηκε το 1834", ["χτίστηκε το 1834", "ήταν χτίζει το 1834", "χτίζεται το 1834"]),
-                    q("«Se va a mandar mañana» es *Αύριο…*", "θα σταλεί", ["θα σταλεί", "θα στάλθηκε", "θα στέλνει"]),
+                    q("«Acá se venden pasajes» es *Εδώ ___ εισιτήρια.*", "πουλιούνται", ["πουλιούνται", "πουλιέται", "πουλιόταν"],
+                      why="Los pasajes son varios: *-ιούνται*; *πουλιέται* es uno solo."),
+                    q("«Fue construido en 1834» es…", "χτίστηκε το 1834", ["χτίστηκε το 1834", "ήταν χτίζει το 1834", "χτίζεται το 1834"],
+                      why="«Fue construido» es una sola palabra en griego, *χτίστηκε*, sin *ήταν*."),
+                    q("«Se va a mandar mañana» es *Αύριο…*", "θα σταλεί", ["θα σταλεί", "θα στάλθηκε", "θα στέλνει"],
+                      why="Con *θα* va la forma en *-εί*: *σταλεί*; *θα στέλνει* es «va a mandar», él."),
                 ],
             },
             {
@@ -100,8 +106,10 @@ WEEK = {
                 "warn": "El gerundio griego no sirve para «estoy esperando»: eso es el presente solo, *περιμένω*. Y el participio concuerda como un adjetivo: *η πόρτα κλειδωμένη*, *τα παράθυρα κλειδωμένα*; no lo dejes en *-ο* por costumbre.",
                 "tip": "La *-μένος* griega es pariente de la «-mena» de «fenómeno» (*φαινόμενο*, «lo que aparece») y de «prolegómenos» (*τα προλεγόμενα*, «lo que se dice antes»).",
                 "q": [
-                    q("«La puerta está cerrada con llave» es *Η πόρτα είναι…*", "κλειδωμένη", ["κλειδωμένη", "κλειδωμένο", "κλειδώνοντας"]),
-                    q("«Estoy esperando el barco» es…", "Περιμένω το πλοίο.", ["Περιμένω το πλοίο.", "Είμαι περιμένοντας το πλοίο.", "Είμαι περιμένω το πλοίο."]),
+                    q("«La puerta está cerrada con llave» es *Η πόρτα είναι…*", "κλειδωμένη", ["κλειδωμένη", "κλειδωμένο", "κλειδώνοντας"],
+                      why="*πόρτα* es femenina: *κλειδωμένη*; *κλειδώνοντας* es «cerrando con llave»."),
+                    q("«Estoy esperando el barco» es…", "Περιμένω το πλοίο.", ["Περιμένω το πλοίο.", "Είμαι περιμένοντας το πλοίο.", "Είμαι περιμένω το πλοίο."],
+                      why="«Estoy esperando» es el presente solo: *Περιμένω*."),
                 ],
             },
             {
@@ -122,9 +130,12 @@ WEEK = {
                 "warn": "Después del *αν* de condición no va *θα*: *αν γίνει απεργία*, no *αν θα γίνει*. Y ojo con *ξέρω*: no tiene aoristo ni perfecto, así que «si lo hubiera sabido» se dice con el imperfecto, *αν το ήξερα*, o con otro verbo, *αν το είχα μάθει*. La forma *είχα ξέρει* no existe.",
                 "tip": "*αλλιώς* es *άλλος* + *-ως*, «de otro modo». De *άλλος* sale la «alegoría» (*αλληγορία*: decir una cosa para dar a entender otra).",
                 "q": [
-                    q("«Si hay paro mañana…» es…", "Αν γίνει απεργία αύριο…", ["Αν γίνει απεργία αύριο…", "Αν θα γίνει απεργία αύριο…", "Αν έγινε απεργία αύριο…"]),
-                    q("*Αν είχαμε χρόνο, ___ στη Μήλο.*", "θα πηγαίναμε", ["θα πηγαίναμε", "θα πάμε", "πήγαμε"]),
-                    q("«Si lo hubiera sabido» es…", "αν το ήξερα", ["αν το ήξερα", "αν το είχα ξέρει", "αν το θα ήξερα"]),
+                    q("«Si hay paro mañana…» es…", "Αν γίνει απεργία αύριο…", ["Αν γίνει απεργία αύριο…", "Αν θα γίνει απεργία αύριο…", "Αν έγινε απεργία αύριο…"],
+                      why="Después de *αν* va el verbo sin *θα*; *έγινε* ya pasó."),
+                    q("*Αν είχαμε χρόνο, ___ στη Μήλο.*", "θα πηγαίναμε", ["θα πηγαίναμε", "θα πάμε", "πήγαμε"],
+                      why="*αν* con imperfecto pide *θα* con imperfecto: *θα πηγαίναμε*, «iríamos»."),
+                    q("«Si lo hubiera sabido» es…", "αν το ήξερα", ["αν το ήξερα", "αν το είχα ξέρει", "αν το θα ήξερα"],
+                      why="*Ξέρω* no tiene perfecto: *αν το ήξερα* hace de «si supiera» y de «si hubiera sabido»."),
                 ],
             },
             {
@@ -148,8 +159,10 @@ WEEK = {
                 "warn": "«Ojalá» pide *να*: *μακάρι να έρθει*, no *μακάρι έρθει*. Y *ας* va con el tema de *θα*, no con el imperativo: *ας πάμε*, no *ας πηγαίνετε*. Para un pedido formal, el verbo va en segunda del plural aunque hables con una sola persona: *θα μπορούσατε*.",
                 "tip": "*μακάρι* viene de *μακάριος*, «dichoso», «bienaventurado»: el mismo de Macario. Ojalá es, en el fondo, «dichoso sería si…».",
                 "q": [
-                    q("Al recepcionista: «¿Podría cambiarnos la habitación?»", "Θα μπορούσατε να μας αλλάξετε το δωμάτιο;", ["Θα μπορούσατε να μας αλλάξετε το δωμάτιο;", "Θα μπορούσατε να μας αλλάζετε το δωμάτιο;", "Θα μπορέσατε μας αλλάξετε το δωμάτιο;"]),
-                    q("«Ojalá venga» es…", "Μακάρι να έρθει.", ["Μακάρι να έρθει.", "Μακάρι έρθει.", "Μακάρι θα έρθει."]),
+                    q("Al recepcionista: «¿Podría cambiarnos la habitación?»", "Θα μπορούσατε να μας αλλάξετε το δωμάτιο;", ["Θα μπορούσατε να μας αλλάξετε το δωμάτιο;", "Θα μπορούσατε να μας αλλάζετε το δωμάτιο;", "Θα μπορέσατε μας αλλάξετε το δωμάτιο;"],
+                      why="Es un pedido de una vez, un cambio: *να αλλάξετε*, tema del aoristo."),
+                    q("«Ojalá venga» es…", "Μακάρι να έρθει.", ["Μακάρι να έρθει.", "Μακάρι έρθει.", "Μακάρι θα έρθει."],
+                      why="*Μακάρι* pide *να*, como querer: *μακάρι να έρθει*. *Θα* no va con *μακάρι*."),
                 ],
             },
             {
@@ -171,8 +184,10 @@ WEEK = {
                 "warn": "La trampa es el subjuntivo del castellano: «nos dijo que esperáramos» no es *ότι*, es *να περιμένουμε*. Truco: si en castellano va subjuntivo («que espere»), en griego va *να*; si va indicativo («que espera»), *ότι*. Y la pregunta de sí o no va con *αν*, nunca con *ότι*.",
                 "tip": "*ανακοινώνω* (anunciar) lleva adentro *κοινός*, «común»: anunciar es hacer común una noticia. Es la *κοινή*, el griego común de Alejandro, y el «cenobio», la vida en común de los monjes.",
                 "q": [
-                    q("«Περιμένετε εδώ!» → *Μας είπε…*", "να περιμένουμε εκεί", ["να περιμένουμε εκεί", "ότι περιμένουμε εκεί", "αν περιμένουμε εκεί"]),
-                    q("«¿Tienen habitación?» → *Ρωτήσαμε…*", "αν έχουν δωμάτιο", ["αν έχουν δωμάτιο", "ότι έχουν δωμάτιο", "να έχουν δωμάτιο"]),
+                    q("«Περιμένετε εδώ!» → *Μας είπε…*", "να περιμένουμε εκεί", ["να περιμένουμε εκεί", "ότι περιμένουμε εκεί", "αν περιμένουμε εκεί"],
+                      why="Es una orden contada: *να*; y «acá» pasa a ser «allá»."),
+                    q("«¿Tienen habitación?» → *Ρωτήσαμε…*", "αν έχουν δωμάτιο", ["αν έχουν δωμάτιο", "ότι έχουν δωμάτιο", "να έχουν δωμάτιο"],
+                      why="Una pregunta de sí o no se cuenta con *αν*."),
                 ],
             },
             {
@@ -195,9 +210,12 @@ WEEK = {
                 "warn": "*η πρόοδος* es femenina aunque termine en *-ος*, como *η είσοδος* y *η έξοδος*: *μεγάλη πρόοδος*, no *μεγάλος*. Y *οι συγγραφείς* lleva *-είς* en el plural: el *-έας* es solo del singular.",
                 "tip": "*το σύνταγμα* es *συν-* + *τάσσω*, «ordenar juntos»: la misma raíz de «sintaxis» y «táctica». Y *πρόοδος* es *προ-* + *οδός*, «el camino hacia adelante»: la *οδός* de «éxodo», «método» y «período».",
                 "q": [
-                    q("El genitivo de *το σύνταγμα* es…", "του συντάγματος", ["του συντάγματος", "του σύνταγματος", "του συντάγματου"]),
-                    q("«Hizo un gran progreso» es *Έκανε…*", "μεγάλη πρόοδο", ["μεγάλη πρόοδο", "μεγάλο πρόοδο", "μεγάλη πρόοδη"]),
-                    q("«Los escritores» es…", "οι συγγραφείς", ["οι συγγραφείς", "οι συγγραφέας", "οι συγγραφέες"]),
+                    q("El genitivo de *το σύνταγμα* es…", "του συντάγματος", ["του συντάγματος", "του σύνταγμα", "των συνταγμάτων"],
+                      why="Suma *-τος* y el acento baja una sílaba: *συντάγματος*."),
+                    q("«Hizo un gran progreso» es *Έκανε…*", "μεγάλη πρόοδο", ["μεγάλη πρόοδο", "μεγάλο πρόοδο", "μεγάλος πρόοδος"],
+                      why="*πρόοδος* es femenina aunque termine en *-ος*: *μεγάλη*."),
+                    q("«Los escritores» es…", "οι συγγραφείς", ["οι συγγραφείς", "οι συγγραφέας", "οι συγγραφέων"],
+                      why="Los de *-έας* hacen el plural en *-είς*: *συγγραφείς*."),
                 ],
             },
             {
@@ -218,11 +236,13 @@ WEEK = {
                     ["*Εμένα* μου αρέσουν τα μικρά νησιά.", "A mí me gustan las islas chicas."],
                     ["Χρόνια πολλά, Μαρία! *Να 'σαι* καλά!", "¡Feliz cumpleaños, María! ¡Que estés bien!"],
                 ],
-                "warn": "«Aunque llueva» en castellano pide subjuntivo; *αν και* y *παρόλο που* van con el verbo normal: *παρόλο που βρέχει*. Y cuando ponés el objeto adelante, no te olvides del pronombre: *το κατάλυμα το κλείσαμε*, no *το κατάλυμα κλείσαμε*.",
+                "warn": "«Aunque llueva» en castellano pide subjuntivo; *αν και* y *παρόλο που* van con el verbo normal: *παρόλο που βρέχει*. Y cuando ponés el objeto adelante para hablar de él, repetilo con el pronombre: *το κατάλυμα το κλείσαμε*. Sin pronombre lo estás remarcando: «el alojamiento, y no otra cosa».",
                 "tip": "*το απρόοπτο* (el imprevisto) se desarma solo: *α-* (no) + *προ-* (antes) + la raíz de *όψη* (vista): «lo que no se vio venir». Es la raíz de «óptica» y «sinopsis».",
                 "q": [
-                    q("*___ έβρεχε, πήγαμε για μπάνιο.*", "Παρόλο που", ["Παρόλο που", "Εκτός αν", "Για να"]),
-                    q("«El pasaje lo compré ayer» es…", "Το εισιτήριο το αγόρασα χθες.", ["Το εισιτήριο το αγόρασα χθες.", "Το εισιτήριο τον αγόρασα χθες.", "Το εισιτήριο του αγόρασα χθες."]),
+                    q("*___ έβρεχε, πήγαμε για μπάνιο.*", "Παρόλο που", ["Παρόλο που", "Εκτός αν", "Για να"],
+                      why="Llovía, y fueron igual: «a pesar de que»; *Εκτός αν* es «salvo que»."),
+                    q("«El pasaje lo compré ayer» es…", "Το εισιτήριο το αγόρασα χθες.", ["Το εισιτήριο το αγόρασα χθες.", "Το εισιτήριο τον αγόρασα χθες.", "Το εισιτήριο του αγόρασα χθες."],
+                      why="*εισιτήριο* es neutro: el pronombre que lo repite es *το*."),
                 ],
             },
         ],
@@ -277,7 +297,7 @@ WEEK = {
     ],
     "items": [
         # parte 0 — perfecto, pluscuamperfecto, pasiva, participio y gerundio (1-19)
-        ch(0, "Elegí: «¿Encontraste alguna vez una playa vacía en agosto?»", "(a un amigo)", "Έχεις βρει ποτέ άδεια παραλία τον Αύγουστο;", ["Έχεις βρει ποτέ άδεια παραλία τον Αύγουστο;", "Έχεις βρήκει ποτέ άδεια παραλία τον Αύγουστο;", "Είχες βρεις ποτέ άδεια παραλία τον Αύγουστο;"], "Repaso de la semana 27: una experiencia, con *ποτέ*, va en perfecto: *έχεις βρει*. La segunda palabra es la forma de *θα* (*θα βρει*), no una que salga del aoristo *βρήκα*."),
+        ch(0, "Elegí: «¿Encontraste alguna vez una playa vacía en agosto?»", "(a un amigo)", "Έχεις βρει ποτέ άδεια παραλία τον Αύγουστο;", ["Έχεις βρει ποτέ άδεια παραλία τον Αύγουστο;", "Έχεις βρήκες ποτέ άδεια παραλία τον Αύγουστο;", "Είχες βρεις ποτέ άδεια παραλία τον Αύγουστο;"], "Repaso de la semana 27: una experiencia, con *ποτέ*, va en perfecto: *έχεις βρει*. La segunda palabra es la forma de *θα* (*θα βρει*), no una que salga del aoristo *βρήκα*."),
         ch(0, "Elegí.", "Όταν βγήκαμε από το ταξί, το λεωφορείο ___ ήδη.", "είχε φύγει", ["είχε φύγει", "έχει φύγει", "θα φύγει"], "Repaso de la semana 27: el micro se fue antes de que bajáramos del taxi, que ya es pasado: pluscuamperfecto, *είχε φύγει*, como «ya se había ido»."),
         li(0, "τυπώθηκε", ["τυπώθηκε", "τυπώνεται", "τυπώθηκαν"], "Repaso de la semana 29: *τυπώθηκε* es el aoristo pasivo, «se imprimió». *τυπώνεται* es presente («se imprime») y *τυπώθηκαν*, plural («se imprimieron»)."),
         cz(0, PERF, "Δεν ___ ακόμα τη βαλίτσα μου. (φτιάχνω, εγώ)", "έχω φτιάξει", note="Repaso de la semana 27: *ακόμα δεν* pide el perfecto: *έχω* + la forma de *θα φτιάξει*. Y fijate: «hacer la valija» es *φτιάχνω τη βαλίτσα*."),
@@ -298,7 +318,7 @@ WEEK = {
         di(0, "Όταν τηλεφώνησα, το κατάλυμα είχε ήδη κλείσει.", note="Repaso de la semana 27: el pluscuamperfecto, *είχε κλείσει*. *ήδη* lleva η; *κλείσει*, ει dos veces; *κατάλυμα*, υ."),
         # parte 1 — condicionales, cortesía y deseos, estilo indirecto (20-37)
         ch(1, "Elegí.", "Αν ___ νωρίς, θα βρούμε θέση στο πλοίο.", "φύγουμε", ["φύγουμε", "θα φύγουμε", "φεύγαμε"], "Repaso de la semana 31: condición real, algo que puede pasar una vez: *αν* + el tema de *θα*, pero sin *θα*: *αν φύγουμε*. Como «si salimos» y no «si saldremos»."),
-        ch(1, "Elegí.", "Αν είχαμε περισσότερα λεφτά, ___ ένα μήνα στα νησιά.", "θα μέναμε", ["θα μέναμε", "θα μείνουμε", "μείναμε"], "Repaso de la semana 31: *αν* + imperfecto (*είχαμε*) es «si tuviéramos»; la otra mitad, *θα* + imperfecto: *θα μέναμε*, «nos quedaríamos». Las dos mitades van del mismo tipo."),
+        ch(1, "Elegí.", "Αν είχαμε περισσότερα λεφτά, ___ έναν μήνα στα νησιά.", "θα μέναμε", ["θα μέναμε", "θα μείνουμε", "μείναμε"], "Repaso de la semana 31: *αν* + imperfecto (*είχαμε*) es «si tuviéramos»; la otra mitad, *θα* + imperfecto: *θα μέναμε*, «nos quedaríamos». Las dos mitades van del mismo tipo."),
         cz(1, "Completá con el pluscuamperfecto.", "Αν ___ ταξί, θα είχαμε φτάσει στην ώρα μας. (παίρνω, εμείς)", "είχαμε πάρει", note="Repaso de la semana 31: irreal del pasado, «si hubiéramos tomado»: *αν* + pluscuamperfecto. *παίρνω* → *θα πάρει* → *είχαμε πάρει*."),
         cz(1, "Completá con el pluscuamperfecto.", "Αν ___ για την απεργία, θα είχαμε φύγει μια μέρα πριν. (μαθαίνω, εμείς)", "είχαμε μάθει", note="Repaso de la semana 31: «si nos hubiéramos enterado del paro»: *αν* + pluscuamperfecto, *είχαμε μάθει*, y la otra mitad igual, *θα είχαμε φύγει*. Con *ξέρω* no se puede: no tiene esa forma, y se dice *αν το ήξερα*."),
         tr(1, "Si llueve mañana, nos quedamos en el hotel.", "Αν βρέξει αύριο, θα μείνουμε στο ξενοδοχείο.", ["Αν αύριο βρέξει, θα μείνουμε στο ξενοδοχείο.", "Θα μείνουμε στο ξενοδοχείο αν βρέξει αύριο.", "Αν βρέξει αύριο, μένουμε στο ξενοδοχείο.", "Αύριο, αν βρέξει, θα μείνουμε στο ξενοδοχείο.", "Αν βρέξει αύριο, θα μείνουμε στο ξενοδοχείο μας."], "Repaso de la semana 31: algo que puede pasar una vez: *αν βρέξει* (el tema de *θα*, sin *θα*), y en la otra mitad *θα μείνουμε*. El «nos quedamos» rioplatense es futuro."),
@@ -315,7 +335,7 @@ WEEK = {
         li(1, "θα ερχόταν", ["θα ερχόταν", "θα έρθει", "θα έρχεται"], "Repaso de las semanas 31 y 32: *θα ερχόταν* es *θα* + imperfecto, «vendría» (él o ella). *θα έρθει* es «va a venir» y *θα έρχεται*, «va a venir seguido»."),
         di(1, "Αν είχα λεφτά, θα αγόραζα ένα σπίτι στη Νάξο.", note="Repaso de la semana 31: el potencial, imperfecto en las dos mitades: *είχα* y *θα αγόραζα*. *είχα* lleva ει; *σπίτι*, ι dos veces."),
         # parte 2 — palabras cultas, formación de palabras, conectores, orden marcado, deseos (38-50)
-        ch(2, "Elegí el genitivo.", "Τα σύνορα ___ άλλαξαν πολλές φορές. (το κράτος)", "του κράτους", ["του κράτους", "του κράτου", "το κράτος"], "Repaso de la semana 34: los neutros en -ος hacen el genitivo en *-ους*: *του κράτους*. No van como *ο δρόμος → του δρόμου*."),
+        ch(2, "Elegí el genitivo.", "Τα σύνορα ___ άλλαξαν πολλές φορές. (το κράτος)", "του κράτους", ["του κράτους", "του κράτος", "το κράτος"], "Repaso de la semana 34: los neutros en -ος hacen el genitivo en *-ους*: *του κράτους*. No van como *ο δρόμος → του δρόμου*."),
         cz(2, "Completá con el plural.", "Οι ___ της εποχής έγραψαν για την επανάσταση. (ο συγγραφέας)", "συγγραφείς", note="Repaso de la semana 34: *ο συγγραφέας* hace el plural *οι συγγραφείς*, con *-είς*: la *-έας* es del singular."),
         li(2, "των λύσεων", ["των λύσεων", "τη λύση", "οι λύσεις"], "Repaso de la semana 34: *των λύσεων* es el genitivo plural de *η λύση*, con *-εων* y el acento en la antepenúltima."),
         ch(2, "Elegí.", "Η σπηλιά είναι πολύ ___.", "βαθιά", ["βαθιά", "βαθύ", "βαθύς"], "Repaso de la semana 34: *βαθύς* hace el femenino *βαθιά*, con -ι-. *η σπηλιά* es femenina; *βαθύ* es neutro y *βαθύς*, masculino."),
@@ -324,7 +344,7 @@ WEEK = {
         cz(2, "Completá: «salvo que».", "Το κατάστημα είναι ανοιχτό κάθε μέρα, ___ αν είναι γιορτή.", "εκτός", note="Repaso de la semana 35: «salvo que» es *εκτός αν*, y funciona como *αν*: *εκτός αν είναι γιορτή*."),
         tr(2, "Fuimos al puerto para comprar los pasajes.", "Πήγαμε στο λιμάνι για να αγοράσουμε τα εισιτήρια.", ["Πήγαμε στο λιμάνι, για να αγοράσουμε τα εισιτήρια.", "Για να αγοράσουμε τα εισιτήρια, πήγαμε στο λιμάνι."], "Repaso de la semana 35: «para» es *για να* + el verbo con persona: *για να αγοράσουμε*, «para (que) compremos». El infinitivo del castellano no existe en griego."),
         ty(2, "Escribí, con su artículo, la palabra en -τητα que sale de *δυνατός* (posible).", "δυνατός → la posibilidad", "η δυνατότητα", ["δυνατότητα"], "Repaso de la semana 36: *-τητα* es la «-dad» del castellano y hace femeninos: *δυνατός* → *η δυνατότητα*, como *ίσος* → *η ισότητα*."),
-        ch(2, "Elegí: «comprar otra vez».", "Χάσαμε το πλοίο και πρέπει να ___ εισιτήρια.", "ξαναγοράσουμε", ["ξαναγοράσουμε", "ξεαγοράσουμε", "ξαναγοράζουμε"], "Repaso de la semana 36: *ξανα-* es «otra vez»; *ξε-* deshace. Y se compra una vez, después de *να*: el tema del aoristo, *ξαναγοράσουμε*."),
+        ch(2, "Elegí: «comprar otra vez».", "Χάσαμε το πλοίο και πρέπει να ___ εισιτήρια.", "ξαναγοράσουμε", ["ξαναγοράσουμε", "πουλήσουμε", "ξαναγοράζουμε"], "Repaso de la semana 36: *ξανα-* es «otra vez»; *ξε-* deshace. Y se compra una vez, después de *να*: el tema del aoristo, *ξαναγοράσουμε*."),
         ch(2, "Elegí el pronombre.", "Τα δρομολόγια ___ έλεγξα χθες.", "τα", ["τα", "τους", "το"], "Repaso de la semana 37: con el objeto adelante, el griego lo repite con su pronombre. *τα δρομολόγια* es neutro plural: *τα*."),
         ch(2, "Elegí la fórmula.", "A una amiga que sale mañana en barco para Creta le decís…", "Καλό ταξίδι!", ["Καλό ταξίδι!", "Περαστικά!", "Καλή όρεξη!"], "Repaso de la semana 38: al que se va se le dice *καλό ταξίδι*. *περαστικά* es para alguien enfermo y *καλή όρεξη*, para la mesa."),
         fx(2, "Ο είσοδος του μουσείου είναι στην πλατεία.", "Ο είσοδος", "Η είσοδος", "genero", "Repaso de la semana 34: *η είσοδος* es femenina aunque termine en -ος, como *η πρόοδος* y *η έξοδος*."),
@@ -346,6 +366,7 @@ WEEK = {
 Ο Κοραής γεννήθηκε στη Σμύρνη το 1748, σπούδασε ιατρική στη Γαλλία και έζησε στο Παρίσι από το 1788 μέχρι τον θάνατό του, το 1833. Πίστευε ότι η ελευθερία χωρίς παιδεία δεν κρατάει. Γι' αυτό τύπωνε βιβλία με αρχαίους συγγραφείς για τους νέους Έλληνες. Για τη γλώσσα πρότεινε έναν μέσο δρόμο: ούτε τα αρχαία ούτε η γλώσσα του λαού όπως ήταν, αλλά η ζωντανή γλώσσα, πιο καθαρή. Όταν άρχισε η επανάσταση, έγραψε ότι είχε έρθει πολύ νωρίς. Τη βοήθησε όμως με όσα έγραφε μέχρι το τέλος της ζωής του.
 """,
             "gloss": {
+                "λαού": "del pueblo (ο λαός)",
                 "τέλη": "el final (de un siglo, de un mes)",
                 "οθωμανική": "otomana",
                 "αυτοκρατορία": "el imperio",
@@ -367,13 +388,15 @@ WEEK = {
             },
             "questions": [
                 ["Πού τύπωσε ο Ρήγας τον χάρτη και το σύνταγμά του;", ["στη Βιέννη", "στο Παρίσι", "στο Βελιγράδι"], "στη Βιέννη"],
-                ["Τι πίστευε ο Κοραής;", ["ότι η ελευθερία χρειάζεται παιδεία", "ότι η επανάσταση άργησε", "ότι πρέπει να μιλάμε αρχαία"], "ότι η ελευθερία χρειάζεται παιδεία"],
+                ["Τι πίστευε ο Κοραής;", ["ότι η ελευθερία χρειάζεται παιδεία", "ότι η επανάσταση έγινε πολύ αργά", "ότι οι νέοι πρέπει να μιλάνε αρχαία"], "ότι η ελευθερία χρειάζεται παιδεία"],
                 ["Ποιοι συνέλαβαν τον Ρήγα;", ["οι Αυστριακοί", "οι Τούρκοι", "οι Γάλλοι"], "οι Αυστριακοί"],
             ],
             "vf": [
                 ["Σύμφωνα με το σύνταγμα του Ρήγα, όλοι οι κάτοικοι θα ήταν ίσοι.", "σωστό"],
-                ["Ο Κοραής γύρισε στην Ελλάδα μετά την επανάσταση.", "λάθος"],
-                ["Ο Ρήγας είχε γυναίκα και παιδιά.", "δεν αναφέρεται"],
+                ["Ο Κοραής γύρισε στην Ελλάδα μετά την επανάσταση.", "λάθος", "έζησε στο Παρίσι από το 1788 μέχρι τον θάνατό του"],
+                ["Ο Ρήγας διάβασε τα βιβλία του Κοραή.", "δεν αναφέρεται"],
+                ["Ο Ρήγας πέθανε πριν από την επανάσταση.", "σωστό"],
+                ["Οι Τούρκοι θανάτωσαν τον Ρήγα μόνο του.", "λάθος", "μαζί με επτά συντρόφους του"],
             ],
             "hunt": {"label": "Tocá los verbos en aoristo activo (lo que pasó una vez: έγραψα, βρήκα)",
                      "targets": ["έφεραν", "δούλεψε", "διάβασε", "έμαθε", "τύπωσε", "έγραψε", "συνέλαβαν", "παρέδωσαν", "είδε", "σπούδασε", "έζησε", "πρότεινε", "άρχισε", "βοήθησε"]},
@@ -414,13 +437,15 @@ WEEK = {
             },
             "questions": [
                 ["Πού ιδρύθηκε η Φιλική Εταιρεία;", ["στην Οδησσό", "στην Πελοπόννησο", "στο Λονδίνο"], "στην Οδησσό"],
-                ["Τι έγινε στο Ναβαρίνο το 1827;", ["μια μεγάλη ναυμαχία", "ψηφίστηκε το σύνταγμα", "έφτασε ο Καποδίστριας"], "μια μεγάλη ναυμαχία"],
+                ["Τι έγινε στο Ναβαρίνο το 1827;", ["μια μεγάλη ναυμαχία", "μια σφαγή μουσουλμάνων", "μια νέα επανάσταση"], "μια μεγάλη ναυμαχία"],
                 ["Πότε αναγνωρίστηκε η Ελλάδα σαν ανεξάρτητο κράτος;", ["το 1830", "το 1821", "το 1827"], "το 1830"],
             ],
             "vf": [
                 ["Ο Βύρων πέθανε στο Μεσολόγγι.", "σωστό"],
-                ["Η Κρήτη ήταν μέρος του πρώτου ελληνικού κράτους.", "λάθος"],
+                ["Η Κρήτη ήταν μέρος του πρώτου ελληνικού κράτους.", "λάθος", "η Θεσσαλία, η Κρήτη και η Θεσσαλονίκη έμειναν έξω από τα σύνορά του"],
                 ["Ο Καποδίστριας είχε σπουδάσει ιατρική.", "δεν αναφέρεται"],
+                ["Ο Κολοκοτρώνης ήταν μέλος της Φιλικής Εταιρείας.", "δεν αναφέρεται"],
+                ["Ο Υψηλάντης πέθανε στη Μολδαβία.", "δεν αναφέρεται"],
             ],
             "hunt": {"label": "Tocá los aoristos en -θηκε, -στηκε o -θηκαν (pasiva y verbos en -μαι)",
                      "targets": ["ιδρύθηκε", "νικήθηκε", "ξεσηκώθηκε", "ψηφίστηκε", "τσακώθηκαν"]},

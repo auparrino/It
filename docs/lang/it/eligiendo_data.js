@@ -729,6 +729,185 @@
       ["sebbene agosto *resti* il mese", "resta", "*sebbene* pide siempre congiuntivo, aunque sea un hecho."],
       ["*Resta* intatto, invece, il rito", "Restano", "El sujeto viene después y es singular: *il rito*. La lista solo lo explica."],
       ["i fuochi d'artificio *sulla* spiaggia", "nella", "«En la playa» es *sulla spiaggia*, con *su*."]
+    ],
+    /* «Idee»: la lectura obligatoria de su semana (idee_data.js). */
+    "i-01": [
+      ["Pompei *è* una città romana", "ha", "Lo que una ciudad es va con *essere*: *è*. *Ha* pediría algo que tiene."],
+      ["Ma il Vesuvio *è* un vulcano", "ha", "Dice qué es el Vesuvio: *essere*, *è*."],
+      ["la città non *ha* nome", "è", "El nombre se tiene: *avere*, *non ha nome*."],
+      ["*Ha* diciassette anni", "È", "La edad se tiene, como en castellano: *ha diciassette anni*."],
+      ["Plinio il Vecchio, *è* il capo della flotta", "ha", "El cargo es lo que uno es: *è il capo*."],
+      ["Le case *hanno* ancora i colori", "ha", "*Le case* es plural: *hanno*. *Ha* es de una sola."]
+    ],
+    "i-02": [
+      ["Nelle strade ci sono *mercanti*", "mercante", "*Ci sono* pide plural, y los nombres en *-e* lo hacen en *-i*: *mercanti*."],
+      ["Hanno *banche* a Roma", "banca", "Son varias, una por ciudad: *banca* → *banche*, con *h* para no cambiar el sonido."],
+      ["i Medici non sono re né *principi*", "principe", "*I Medici* son varios: *principe* → *principi*. *Re* no cambia nunca."],
+      ["Cosimo de' Medici è un *uomo* prudente", "uomini", "*Un* es uno solo: *uomo*. *Uomini* es su plural, irregular."],
+      ["Con i soldi arrivano gli *artisti*", "artiste", "*Gli* es masculino: *artista* hace *artisti*. *Artiste* son mujeres, y lleva *le*."],
+      ["milioni di *turisti* visitano", "turista", "Millones: plural. *Il turista*, *i turisti*."]
+    ],
+    "i-03": [
+      ["i capi *della* città di Firenze", "del", "*La città* es femenino: *di* + *la* = *della*."],
+      ["*Nel* 1302 arriva la condanna", "In", "Los años llevan artículo: *in* + *il* = *nel 1302*."],
+      ["È *lo* straniero", "il", "Delante de *s* + consonante (*str-*) va *lo*, no *il*."],
+      ["Ma *nell'*esilio scrive", "nel", "*L'esilio*, con vocal: *in* + *l'* = *nell'*."],
+      ["ci sono anche *gli* amici", "i", "Masculino plural delante de vocal: *gli amici*."],
+      ["*Le* ossa del poeta", "I", "*L'osso* es masculino, pero los huesos del cuerpo son *le ossa*, femenino."]
+    ],
+    "i-04": [
+      ["un uomo intelligente, *curioso* e ironico", "curiosa", "Habla de *un uomo*: masculino, *-o*."],
+      ["Va in una *piccola* casa", "piccolo", "*Casa* es femenino: *piccola*."],
+      ["Il giorno è lungo e *noioso*", "noiosa", "*Il giorno* es masculino, como «el día»: *lungo e noioso*."],
+      ["in una lettera *famosa* a un amico", "famoso", "La famosa es *la lettera*, no el amigo: *-a*."],
+      ["mette vestiti *belli* ed eleganti", "bei", "Detrás del nombre va la forma entera, *belli*. *Bei* va delante: *bei vestiti*."],
+      ["Per Machiavelli un *buon* principe", "buono", "Delante del nombre *buono* se acorta, como *un*: *un buon principe*."]
+    ],
+    "i-05": [
+      ["i fratelli Pietro e Alessandro Verri, *discute* di leggi", "discutono", "*Con alcuni amici* es compañía: el que discute es Beccaria, uno solo."],
+      ["Un uomo forte *resiste* al dolore", "resisti", "Habla de *un uomo*: los verbos en *-ere* hacen *-e*. *Resisti* es de *tu*."],
+      ["Un uomo debole *parla*, anche se", "parli", "Habla él: los verbos en *-are* hacen *-a*. *Parli* es de *tu*."],
+      ["premia i forti e *punisce* i deboli", "punisci", "Castiga la tortura: *punire* hace *punisce*. *Punisci* es de *tu*."],
+      ["*Conta* una pena certa", "Contano", "El sujeto va detrás: *una pena*, singular. *Conta*."],
+      ["Il libro *viaggia* per l'Europa", "viaggi", "El que viaja es el libro: *-a*. *Viaggi* es de *tu*, o los viajes."],
+      ["il Granducato di Toscana *abolisce* la pena", "aboliscono", "*Il Granducato* es uno: *abolisce*, con *-isc-*."]
+    ],
+    "i-06": [
+      ["Ma la Chiesa non *vuole* questa idea", "vogliono", "*La Chiesa* es singular en italiano y en castellano: *vuole*."],
+      ["quasi settant'anni e deve *andare* a Roma", "va", "Después de *dovere*, infinitivo: *deve andare*."],
+      ["Galileo *sa* che non può vincere", "conosce", "Saber que algo es así es *sapere che*. *Conoscere* es para personas y lugares."],
+      ["dice che Copernico *ha* torto", "è", "No tener razón es *avere torto*: *ha torto*."],
+      ["e lì *rimane* fino alla morte", "rimani", "Se queda Galileo: *rimane*. *Rimani* es de *tu*."],
+      ["nei documenti del processo non *c'è*", "ci sono", "Lo que falta es la frase, una sola: *c'è*. Los documentos son el lugar."]
+    ],
+    "i-07": [
+      ["1946: gli italiani *votano*", "vota", "*Gli italiani* es plural: *votano*. *Vota* es de uno solo."],
+      ["Per la *prima* volta", "primo", "*Volta* es femenino: *la prima volta*."],
+      ["votano anche le *donne*", "donna", "*Le* es plural: *le donne*."],
+      ["È sul trono solo *dal* 9 maggio", "del", "Desde el 9: *da* + *il* = *dal*. *Del 9 maggio* sería «del 9 de mayo»."],
+      ["dieci *milioni* e settecentomila per", "milione", "*Milione* sí tiene plural: *un milione, dieci milioni*."],
+      ["*Il* 13 giugno Umberto parte", "Nel", "El día va con *il*, sin preposición. *Nel* es para el año: *nel 1946*."],
+      ["Ogni *anno*, il 2 giugno", "anni", "Detrás de *ogni*, siempre singular: *ogni anno*."]
+    ],
+    "i-08": [
+      ["*Quanti* mondi ci sono", "Quante", "*Mondi* es masculino plural: *quanti*."],
+      ["Per lui ogni *stella* è un sole", "stelle", "Detrás de *ogni*, siempre singular: *ogni stella*."],
+      ["*Chi* è questo frate", "Che cosa", "Pregunta por una persona: *chi*. *Che cosa* es para cosas."],
+      ["non è mai d'accordo con *nessuno*", "niente", "Se está de acuerdo con personas: *nessuno*. *Niente* es «nada»."],
+      ["Il processo dura quasi otto *anni*", "anno", "Son ocho: *anni*. *Anno* es uno."],
+      ["*Che cosa* è più forte, il fuoco", "Chi", "El fuego y una idea son cosas: *che cosa*. *Chi* es solo para personas."]
+    ],
+    "i-09": [
+      ["Circa mille volontari partono *da* Quarto", "di", "El punto de partida es *da*: *partire da*."],
+      ["un marinaio *di* Nizza", "da", "De dónde es alguien va con *di*. *Da* es de dónde viene ahora."],
+      ["i Mille sbarcano *a* Marsala", "in", "Con las ciudades va *a*; *in* es para la región: *in Sicilia*."],
+      ["e *da* Calatafimi a Palermo", "di", "De un lugar a otro: *da… a…*."],
+      ["passa lo stretto e va *in* Calabria", "a", "Las regiones van con *in*. *A* es para ciudades."],
+      ["Il 26 ottobre, vicino *a* Teano", "di", "«Cerca de» es *vicino a*."],
+      ["Emanuele II, e dà il Sud *al* re", "dal", "Se le da **a** alguien: *a* + *il* = *al*. *Dal re* sería «del rey» o «a lo del rey»."]
+    ],
+    "i-10": [
+      ["e non *lo* chiamano più", "gli", "*Chiamare* va directo: *lo*. *Gli* sería «a él», con verbos que piden *a*."],
+      ["La parola viene *dal* latino", "del", "*Venire* pide *da*: *da* + *il* = *dal*. *Del* es «del» de pertenencia."],
+      ["nessuno deve *avere* tutto il potere", "ha", "Después de *dovere*, infinitivo: *deve avere*."],
+      ["Il popolo *li* ascolta", "gli", "*Ascoltare* va sin *a* en italiano: directo, *li*."],
+      ["i tribuni *li* difendono", "gli", "*Difendere* va directo: *li*, a los pobres."]
+    ],
+    "i-11": [
+      ["Maria Montessori *è* nata nel 1870", "ha", "*Nascere* va con *essere*: *è nata*."],
+      ["Nel 1896 *ha* finito gli studi", "è", "Terminó algo, los estudios: con objeto directo, *avere*."],
+      ["Allora ha *studiato* pedagogia", "studiata", "Con *avere* el participio no concuerda con lo que sigue: *ha studiato pedagogia*."],
+      ["I bambini hanno *trovato* tavoli", "trovati", "Con *avere*, el participio no cambia: ni por los chicos ni por las mesas."],
+      ["Il metodo *è* andato in tutto il mondo", "ha", "*Andare* va con *essere*: *è andato*."],
+      ["il fascismo *ha* chiuso le scuole", "è", "Cerró algo, las escuelas: *avere*."],
+      ["È *morta* in Olanda", "morto", "Con *essere* concuerda con ella: *è morta*."]
+    ],
+    "i-12": [
+      ["Il giornale *si* rivolge agli operai", "ti", "Dirigirse a alguien es *rivolgersi a*, y el sujeto es el diario: *si*."],
+      ["«Istruitevi. *Agitatevi*. Organizzatevi.»", "Vi agitate", "En la orden el pronombre va pegado. *Vi agitate* cuenta lo que ya hacen."],
+      ["deve anche *studiare*, leggere, capire", "studia", "Después de *dovere*, infinitivo: *studiare*, como los dos que siguen."],
+      ["il regime fascista *lo* arresta", "gli", "*Arrestare* va directo: *lo*. *Gli* sería «a él»."],
+      ["ma non *si* ferma", "lo", "El que no para es él mismo: *fermarsi*. *Non lo ferma* sería «no lo para» a otro."],
+      ["e molte lettere *ai* figli", "i", "Se escriben cartas **a** alguien: *a* + *i* = *ai*."],
+      ["*Muore* a Roma nel 1937", "Si muore", "«Se muere» es *muore*, sin pronombre. *Si muore* es impersonal: la gente se muere."]
+    ],
+    "i-13": [
+      ["gli italiani hanno *votato* due volte", "votati", "Con *avere*, el participio no concuerda con el sujeto: *hanno votato*."],
+      ["Nell'assemblea *ci sono* 556 persone", "c'è", "Son 556: plural, *ci sono*. El castellano dice «hay» para todo."],
+      ["ma hanno lavorato insieme *per* un anno", "da", "Duró un año y medio y se terminó: *per*. *Da* es para lo que sigue."],
+      ["il primo gennaio 1948 *è* entrata in vigore", "ha", "*Entrare* va con *essere*: *è entrata*."],
+      ["*Leggi* l'articolo 1", "Legge", "Es una orden a vos: *leggi*. *Legge* es «lee» él, o «ley»."],
+      ["tutti i cittadini sono *uguali*", "uguale", "*Tutti i cittadini* es plural: *uguale* → *uguali*."],
+      ["Non *ricordarle* solo il 2 giugno", "ricordale", "Prohibirle algo a un *tu* es *non* + infinitivo: *non ricordarle*."]
+    ],
+    "i-14": [
+      ["L'Italia *la* deve abolire", "le", "*Abolire* va directo, y la pasta es femenina: *la*. *Le* sería «a ella»."],
+      ["A Marinetti *piacciono* le macchine", "piace", "Lo que gusta es el sujeto, y son varias cosas: *piacciono*."],
+      ["All'Italia nuova *servono* corpi leggeri", "serve", "Hacen falta *corpi*, plural: *servono*."],
+      ["questa idea non *dispiace*", "dispiacciono", "El sujeto es *questa idea*, una sola: *dispiace*."],
+      ["A Napoli il programma non *è* piaciuto", "ha", "*Piacere* en pasado va siempre con *essere*: *è piaciuto*."],
+      ["*Gli* sembrano buoni", "Lo", "Le parecen ricos a él: *sembrare* pide indirecto, *gli*."],
+      ["*gli* interessa davvero la tua cena", "lo", "*Interessare a qualcuno*: a él, *gli*."]
+    ],
+    "i-15": [
+      ["che cosa *ho fatto* oggi", "facevo", "Es la cuenta de un día que ya se cierra: *ho fatto*. *Facevo* sería «estaba haciendo»."],
+      ["E nessuno *mangiava* fave", "mangiavano", "*Nessuno* es singular: *mangiava*."],
+      ["e la discussione *finiva* lì", "finivano", "Lo que se terminaba es *la discussione*: *finiva*."],
+      ["Per loro il mondo *aveva* un ordine", "ha avuto", "Cómo era el mundo para ellos: descripción, imperfetto."],
+      ["Un giorno un uomo ricco, Cilone, *ha chiesto*", "chiedeva", "*Un giorno* marca algo que pasó una vez: *ha chiesto*."],
+      ["mentre i pitagorici *erano* riuniti", "sono stati", "*Mentre* pone el fondo de la escena: imperfetto, *erano*."]
+    ],
+    "i-16": [
+      ["un poeta che si *è* trasferito", "ha", "Los reflexivos van con *essere*, todos: *si è trasferito*."],
+      ["Il 30 gennaio si *sono* riuniti", "hanno", "Con *si*, siempre *essere*: *si sono riuniti*."],
+      ["Dolci e i suoi amici si *erano* fatti", "avevano", "*Farsi una domanda* es reflexivo: *si erano fatti*, con *essere* también en el trapassato."],
+      ["centinaia di persone si sono *alzate*", "alzati", "*Persone* es femenino: *si sono alzate*, aunque haya hombres."],
+      ["Il Comune l'aveva *dimenticata*", "dimenticato", "*L'* es la calle, *la strada*: el participio la copia, *-a*."],
+      ["Loro si sono *difesi*", "difeso", "Con *essere* concuerda: *loro* → *difesi*."],
+      ["Dolci *è* rimasto in carcere", "si è", "«Se quedó» es *è rimasto*: *rimanere* no lleva pronombre."]
+    ],
+    "i-17": [
+      ["Ha scritto un libro in *cui* ha messo", "che", "Detrás de una preposición va *cui*: *in cui*."],
+      ["Allora vende un anello *che* ha un bel diamante", "cui", "Sin preposición va *che*: *un anello che ha*…"],
+      ["ammirano Cartesio, per *cui* la vera scienza", "che", "*Per* + *cui*: «para quien». *Che* no va detrás de preposición."],
+      ["conosciamo davvero soltanto quello *che* abbiamo fatto", "cui", "«Lo que» es *quello che*, sin preposición."],
+      ["avevano una *loro* logica", "sua", "La lógica es de *i popoli*, varios: *loro*. *Sua* sería de uno solo."],
+      ["Ogni *favola* nasconde", "favole", "Detrás de *ogni*, singular: *ogni favola*."],
+      ["sono nostri anche i *suoi* disastri", "loro", "Los desastres son de *la storia*, una: *i suoi*. *Loro* sería de varios."]
+    ],
+    "i-18": [
+      ["Basaglia non dice *niente*", "nessuno", "No dice nada: *niente*. *Nessuno* es «nadie»."],
+      ["*Nessuno* l'aveva mai fatto prima", "Niente", "El que lo hace es alguien: *nessuno*, nadie."],
+      ["Non decidevano più niente, *neanche* l'ora", "anche", "Después de un *non* se suma con *neanche*, «ni siquiera». *Anche* es «también»."],
+      ["quella vita non *li* curava affatto", "gli", "*Curare* va directo: *li*, a los enfermos."],
+      ["*Che* bello! Ma non passava", "Come", "Exclamar con un adjetivo solo es *che bello!* *Come* pide verbo: *com'è bello!*"],
+      ["molte famiglie *sono* rimaste sole", "hanno", "*Rimanere* va con *essere*: *sono rimaste*."]
+    ],
+    "i-19": [
+      ["Quando il nazismo *avrà* perso", "ha", "Todavía no pasó, y *vorrà* también es futuro: *avrà perso*. El castellano dice «haya perdido»."],
+      ["i figli *combatteranno* la stessa guerra", "combatterà", "*I figli* es plural: *combatteranno*."],
+      ["Allora, scrivono, la politica *cambierà*", "cambiava", "Hablan de lo que viene: futuro, *cambierà*."],
+      ["Da una parte ci *sarà* chi vorrà", "saranno", "*Chi* es singular siempre: *ci sarà chi*…"],
+      ["Chi lo *leggerà*", "leggeranno", "*Chi* pide singular aunque sean muchos: *leggerà*."],
+      ["I tre dell'isola *avranno* sognato", "avrà", "*I tre* son varios: *avranno sognato*, «habrán soñado»."]
+    ],
+    "i-20": [
+      ["Il ladro *avrebbe* le mani veloci", "avrebbero", "El sujeto es *il ladro*, no las manos: *avrebbe*."],
+      ["Se la colpa *è* nell'osso", "sarebbe", "Detrás de *se* nunca va condizionale: *se la colpa è*…"],
+      ["Lombroso, almeno, *è* stato coerente", "ha", "*Essere* se conjuga con *essere*: *è stato*. El castellano dice «ha sido»."],
+      ["*Sarebbe* bello misurargli la mascella", "Starebbe", "«Estaría bueno» es *sarebbe bello*: con *essere*."],
+      ["Alcuni *vorrebbero* usarli", "vorrebbe", "*Alcuni* es plural: *vorrebbero*."],
+      ["E noi, *potremmo* fidarci", "potrebbero", "*Noi*: *potremmo*, con dos *m*. *Potrebbero* es de ellos."]
+    ],
+    "i-21": [
+      ["*Ci* resterà quasi un anno", "Ne", "Se queda **en** Lucania: un lugar, *ci*."],
+      ["ad Aliano non *ci* è mai arrivato nessuno", "ne", "*Ad Aliano*, *a* + lugar: lo retoma *ci*."],
+      ["e non *ne* aspettano niente di buono", "ci", "Nada bueno **de** Roma: *di* o *da* + algo es *ne*."],
+      ["La malaria, invece, *la* conoscono", "ne", "*Conoscere* va directo: *la malaria* → *la*."],
+      ["ma i malati lo chiamano, e lui *ci* va", "ne", "Va **a** lo de los enfermos: *ci*."],
+      ["il paese *ne* parla per giorni", "ci", "*Parlare di* qualcosa: *ne*."],
+      ["*Ci* pensa, ne scrive", "Ne", "*Pensare a* qualcosa: *ci*. *Ne* iría con *di*, como en *ne scrive*."],
+      ["o di chi *ci* è passato", "ne", "Pasó **por** ahí: el lugar es *ci*."]
     ]
   };
 })(typeof window !== "undefined" ? window : globalThis);

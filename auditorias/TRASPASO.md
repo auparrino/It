@@ -1,0 +1,99 @@
+# Traspaso: seguir mejorando la app
+
+Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé esto entero, después `CLAUDE.md`
+(las normas mandan) y las secciones 4.0 a 4.4 de `ARQUITECTURA.md`.
+
+## Dónde quedó (24 de diciembre de 2026)
+
+- Todo está en la rama `claude/coherencia-reglas`, versión 4.4.0. **Nada de esto está publicado**: `main` sigue en la 4.2. La rama
+  trae adentro la 4.3 (`claude/elegant-bell-pw8vnf`), así que publicar ésta publica las dos.
+- `docs/` se regeneró en un clon limpio (dos vueltas iguales), el registro está al día y las voces, grabadas.
+- **Lo primero de la próxima sesión:** preguntarle si la publica, en una frase y con lo que cambia. Antes de publicar: traer `main`, `npm test`
+  (o `node tools/lib/correr.js`, dos minutos), `sim_carriera.js` y `smoke_misiones.js` por idioma (el 24 pasó todo) y, con el pull request, los cuatro trabajos de GitHub en verde.
+- Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
+  escrito alcanza para seguir de a poco.
+
+## Qué es
+
+Una app web (PWA) para que un hispanohablante aprenda italiano, portugués de Brasil, alemán y griego moderno, 52 semanas
+cada uno, de cero a C1. Vive en https://auparrino.github.io/It/ y se publica sola desde `main/docs`. Código común en
+`docs/js/`, cada idioma en `docs/lang/<código>/`, las fuentes del curso en `tools/<código>/`.
+
+## Para quién es: lo que pidió, con sus palabras
+
+El dueño del repositorio es el alumno. Adulto rioplatense: contestale en español rioplatense, corto y sin tecnicismos. Casi
+siempre escribe desde el celular, con mensajes breves.
+
+- Quiere entender y leer, sobre todo historia, política, filosofía y sociología. **No propongas nada de hablar.**
+- «Este ejercicio es una estupidez. Y además, no hay fin»; «que los ejercicios sean realmente exigentes y que haya un plan».
+- «Me sirven mucho los ejercicios de elegir el caso en alemán o griego, el verbo, ese tipo de similitudes»; y las
+  preposiciones: con qué se usan y cuándo.
+- «Adictivo sin caer en voludeces estilo rachas o cofres». Nada de velocidad, vidas, monedas ni tablas de posiciones.
+- «Mmm, pero el camino tipo Duolingo con estructura me sirve»: quiere estructura y que esté todo, ordenado.
+- «La respuesta es muy extensa»: las correcciones, una línea; el resto, plegado.
+- La estética de cada idioma se cuida y no se mezcla (Amalfi; Río; Baviera, Múnich, celeste y blanco; las islas griegas).
+- Su ritmo real: unas tres noches por semana, 10 o 12 minutos, varios idiomas a la vez. Deja de entrar porque ejercitar
+  lo aburre, las sesiones se hacen largas y no siente que avanza. **Cada cambio se juzga por eso: ¿vuelve a abrirla el jueves?**
+- Pidió revisar la coherencia de las reglas, la corrección (qué marca bien y mal, cómo se ve) y más ejercicios del estilo de los casos.
+
+## Lo que ya se sabe que engancha, y lo que no
+
+Jugada dos veces por agentes que hacían de él, un informe por idioma y por ronda
+(`auditorias/2026-12-jugando/`; lo de la ronda 2 que quedó sin hacer está ahí):
+- **Engancha:** los expedientes (`expediente_data.js`, once casos por idioma), las historias por entregas con su apuesta para la próxima, la
+  pregunta antes de leer cuando va contra lo que uno cree, «La misma frase, otro sentido», leer eligiendo, los duelos y la ronda mezclada.
+- **Aburre:** palabras una tras otra, la misma consigna muchas veces, el repaso que copia lo ya sabido, la culpa («volviste
+  después de…»), la deuda, y toda pantalla que dice «mañana» cuando todavía tenía ganas.
+
+## El método: jugar, arreglar, volver a jugar
+
+1. Servir una copia congelada de `docs/` y jugar con `tools/audit/jugar/` (`yo.js`, un bot que simula sus días; `casos_cierran.js`,
+   `caso.js`, `ancho.js`, `hoja.js`). La consigna para que un agente juegue pensando está en `tools/audit/jugar/JUGAR.md`: es lo que más
+   encuentra. Un agente por idioma, y otro que corrige el contenido de ese idioma; el núcleo lo toca una sola persona.
+2. Verificar cada hallazgo antes de aplicarlo: un hallazgo falso cuesta más que uno perdido.
+3. Mirar con los ojos: capturas de cada pantalla que cambie.
+4. Dejar un control automático de lo que no debe volver a pasar.
+5. Repetir hasta que los hallazgos sean menores. Contarle al dueño poco y claro: qué cambia para él.
+
+## Hecho en la 4.4
+
+- **La coherencia de las reglas**, en los cuatro idiomas: la lección, el chequeo, el ejercicio, el duelo, «Entender la gramática»,
+  la ficha y la corrección dicen lo mismo, y dos ejercicios con el mismo castellano aceptan lo mismo. Lo controlan
+  `test_coherencia.js`, `test_norma43.py`, `test_porque_propio.js` y compañía (ARQUITECTURA, 4.4).
+- **La corrección** (`2026-12-correccion.md`), que él pidió revisar: un solo juez (`juez.js`), 2.300 respuestas buenas más,
+  otra palabra que existe ya no es un «casi», y la hoja muestra la frase que habla de su error.
+- **Enigmas** (`2026-12-enigmas.md`): cuatro formatos nuevos del estilo de los casos, los cuatro en cada idioma. «Me gustan.»
+- **Enredos** (`2026-12-enredos.md`): «en portugués me confundo el vai, ver, vir y esos verbos».
+- **Las claves** (`2026-12-claves.md`): «rehacé toda la app con esa lógica, de esas explicaciones que son muy buenas». Una pregunta que
+  decide, un dibujo por respuesta y con qué recordarla, arriba de la explicación de siempre: 648 claves, en todos los duelos y en 733
+  bloques de lección; también en la corrección y en las fichas de las preposiciones. Es norma en `CLAUDE.md`.
+- **Los modos y con o sin preposición** (`contrastes.js`): lo que él dijo que le cuesta del alemán y del italiano, en los cuatro idiomas.
+- **Las preguntas de las lecturas**: «este tipo de respuestas son obvias cuál es la correcta». 1.354 de 1.575 reescritas, y cinco
+  afirmaciones por texto en vez de tres, de las que salen tres cualesquiera.
+- Tres casos más por idioma (once), ocho textos de ideas más en italiano y portugués, y tocar una palabra también en alemán y griego.
+
+## Lo que sigue
+
+- **Ver cómo le van las claves**: si alguna no le sirve, cambiarla. Los cuatro idiomas se jugaron antes de que existieran (`2026-12-jugando/`): falta una partida con ellas puestas.
+- Lo que las partidas de italiano y portugués dejaron sin hacer: al final de `it-ronda3.md` y `pt-ronda3.md` está todo; faltan las pistas de *citazioni* y *gli conosco* (it), *a senhora* y *me acordo* (pt).
+- Enigmas para las semanas 5 a 9 en alemán y griego (los primeros están en la 14 y la 12).
+- Las respuestas que él marque con «La mía también vale» quedan en su perfil: cuando las mande, sumarlas a `tools/lib/alternativas/`.
+- Elegir: quedan 49 traducciones en italiano y 26 en alemán donde el hueco no cae en la palabra de la que habla la nota.
+- Más enredos y contrastes si aparecen: la app anota los pares que confunde (`state.enredos._`).
+
+## Detalles del núcleo sin resolver
+
+- `lezione.js`, `tableQuestion`: «scrivere → lui» no dice el tiempo cuando las opciones son del mismo verbo (italiano, semanas 24, 30 y 37).
+- `rivales.js`: en traducciones largas todavía aparece alguna opción que se descarta de vista.
+- `tools/lib/test_opciones.js` falló una vez, mientras se editaba portugués, y nunca más en decenas de corridas: si vuelve, guardar qué ítem fue.
+- La voz sintética de los pares del oído se comprobó por sus fonemas, no escuchándola.
+
+## Cómo se trabaja acá
+
+- Rama propia; nunca directo a `main`. **Publicar en `main` solo si él lo aprueba en ese momento**: preguntale en una frase, con lo que cambia.
+- Contenido: tocar la fuente, regenerar `docs/` en un clon limpio, `node tools/audit/inventario.js --sync`, grabar las voces que falten (`tools/audio/grabar.py`,
+  con Piper y Kokoro). El detalle, en «Procedimiento común» de `auditorias/PLAN.md`.
+- Antes de publicar: `npm test`, `node tools/lib/sim_carriera.js <idioma>`, las pruebas en navegador (`tools/lib/smoke_*.js`; `smoke_browser.js` falla en local por
+  Wikimedia y pasa en GitHub), y los cuatro trabajos de GitHub en verde. Después, abrir la app publicada en los cuatro idiomas.
+- La versión se cambia en `package.json`, `docs/js/app.js` y `docs/sw.js` a la vez.
+- No mandar a servicios de afuera ningún dato del dueño.

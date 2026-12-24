@@ -16,7 +16,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Formación en -mente",
-  "q": [{"prompt": "Formá el adverbio.", "stem": "facile → ___", "answer": "facilmente", "options": ["facilmente", "facilemente", "facilamente"]}, {"prompt": "Formá el adverbio.", "stem": "lento → ___", "answer": "lentamente", "options": ["lentamente", "lentomente", "lentemente"]}],
+  "q": [{"prompt": "Completá: «Normalmente ceno a las ocho.»", "stem": "___ ceno alle otto.", "answer": "Normalmente", "options": ["Normalmente", "Normale", "Normalità"], "why": "Hace falta el adverbio, y *normale* pierde la *e* delante de *-mente*."}, {"prompt": "Completá: «Abrió la puerta lentamente.»", "stem": "Ha aperto la porta ___.", "answer": "lentamente", "options": ["lentamente", "lenta", "lentezza"], "why": "Decís cómo la abrió: adverbio, el femenino *lenta* + *-mente*."}],
   "r": "Femenino singular del adjetivo + *-mente*: *lento → lentamente*. Si "
        "termina en *-e*, se agrega directo: *veloce → velocemente*.",
   "ex": [["Guida *lentamente*, per favore.", "Manejá despacio, por favor."],
@@ -33,7 +33,7 @@ LESSONS = {
            "sin pensar da «leggeramente» y «violentamente»."]},
 
  {"h": "Los que no llevan -mente",
-  "q": [{"prompt": "¿Cuál está bien? «Lo hace bien.»", "answer": "Lo fa bene.", "options": ["Lo fa bene.", "Lo fa buonamente.", "Lo fa buono."]}, {"prompt": "¿Cuál está bien? «Voy con gusto.»", "answer": "Vengo volentieri.", "options": ["Vengo volentieri.", "Vengo volentieramente.", "Vengo volentiero."]}, {"prompt": "¿Cuál está bien? «Llega siempre tarde.»", "answer": "Arriva sempre tardi.", "options": ["Arriva sempre tardi.", "Arriva sempre tarde.", "Arriva sempre tardamente."]}],
+  "q": [{"prompt": "¿Cuál está bien? «Lo hace bien.»", "answer": "Lo fa bene.", "options": ["Lo fa bene.", "Lo fa buono.", "Lo fa bravo."], "why": "El adverbio de *buono* es *bene*: dice cómo lo hace. *Buono* y *bravo* son adjetivos."}, {"prompt": "¿Cuál está bien? «Voy con gusto.»", "answer": "Vengo volentieri.", "options": ["Vengo volentieri.", "Vengo volutamente.", "Vengo volontario."], "why": "«Con gusto» es *volentieri*, que no cambia. *Volutamente* es «a propósito»."}, {"prompt": "¿Cuál está bien? «Llega siempre tarde.»", "answer": "Arriva sempre tardi.", "options": ["Arriva sempre tardi.", "Arriva sempre tarde.", "Arriva sempre tardo."], "why": "*Tardi* es el adverbio, fijo en *-i*. *Tardo* es un adjetivo, «lento» o «tardío»."}],
   "r": "Los más usados son formas propias, sin *-mente*: *bene, male, "
        "presto, tardi, spesso, sempre, subito, insieme, volentieri*.",
   "ex": [["Arrivo *subito*.", "Llego enseguida."],
@@ -101,8 +101,8 @@ LESSONS = {
                      ["lì, là", "ahí, allá (son iguales)", "Mettilo *lì*."],
                      ["magari", "ojalá; quizás", "*Magari* domani piove."],
                      ["addirittura", "incluso, hasta; nada menos que", "È venuto *addirittura* il sindaco."]]},
-  "qq": [{"prompt": "¿Qué significa «Non fumo più»?", "answer": "Ya no fumo.", "options": ["Ya no fumo.", "No fumo más que eso.", "Todavía no fumo."]},
-         {"prompt": "¿Qué significa «Sei mai stato a Roma?»", "answer": "¿Estuviste alguna vez en Roma?", "options": ["¿Estuviste alguna vez en Roma?", "¿Nunca estuviste en Roma?", "¿Ya estuviste en Roma?"]}]},
+  "qq": [{"prompt": "¿Qué significa «Non fumo più»?", "answer": "Ya no fumo.", "options": ["Ya no fumo.", "No fumo más que eso.", "Todavía no fumo."], "why": "*Non… più* es «ya no»: antes fumaba. «Todavía no» es *non ancora*."},
+         {"prompt": "¿Qué significa «Sei mai stato a Roma?»", "answer": "¿Estuviste alguna vez en Roma?", "options": ["¿Estuviste alguna vez en Roma?", "¿Nunca estuviste en Roma?", "¿Ya estuviste en Roma?"], "why": "*Mai* en una pregunta es «alguna vez». «Nunca» necesita *non*: *non sei mai stato*."}]},
 
  {"h": "Adjetivos que hacen de adverbio",
   "r": "Con algunos verbos, el adjetivo masculino singular hace de adverbio y no cambia: *parlare chiaro*, *andare piano*.",
@@ -131,20 +131,20 @@ LESSONS = {
             "rows": [["dunque", "bueno, entonces (para retomar)", "*Dunque*, cominciamo."],
                      ["insomma", "en fin, en resumen; más o menos", "*Insomma*, una giornata orribile."],
                      ["in effetti", "la verdad que sí, efectivamente", "*In effetti* hai ragione."],
-                     ["tra l'altro", "además, encima", "È lungo e *tra l'altro* noioso."],
+                     ["tra l'altro", "además, entre otras cosas", "È lungo e *tra l'altro* noioso."],
                      ["oltretutto", "encima, para colmo", "*Oltretutto* piove."],
-                     ["altro che", "¡y cómo!, ¡ni hablar!", "Bello? *Altro che*!"],
+                     ["altro che", "¡y cómo!, ¡ya lo creo!", "Bello? *Altro che*!"],
                      ["semmai", "en todo caso", "*Semmai* ti chiamo io."],
                      ["tutt'al più", "a lo sumo, como mucho", "Ci vuole *tutt'al più* un'ora."],
                      ["per carità", "¡por favor, no!, ¡ni loco!", "Ancora torta? *Per carità*!"]]},
   "tip": "*insomma* solo, con tono dudoso, es «más o menos, no tanto»: "
          "*Ti piace? — Insomma...*",
-  "qq": [{"prompt": "¿Qué significa «tutt'al più»?", "answer": "a lo sumo", "options": ["a lo sumo", "sobre todo", "más que nada"]},
-         {"prompt": "Elegí el marcador (en todo caso).", "stem": "Non sono io che devo scusarmi: ___ sei tu.", "answer": "semmai", "options": ["semmai", "insomma", "dunque"]}]},
+  "qq": [{"prompt": "¿Qué significa «tutt'al più»?", "answer": "a lo sumo", "options": ["a lo sumo", "sobre todo", "más que nada"], "why": "*Al più* es «como máximo»: a lo sumo. «Sobre todo» es *soprattutto*."},
+         {"prompt": "Elegí el marcador (en todo caso).", "stem": "Non sono io che devo scusarmi: ___ sei tu.", "answer": "semmai", "options": ["semmai", "insomma", "dunque"], "why": "*Semmai* da vuelta la cosa: «en todo caso, vos». *Insomma* resume y *dunque* concluye."}]},
 
  {"h": "forse o può darsi che",
-  "q": [{"prompt": "Elegí la que va.", "stem": "Forse Anna ___ a casa.", "answer": "è", "options": ["è", "sia", "stia"]},
-        {"prompt": "Elegí la que va.", "stem": "Può darsi che Anna ___ a casa.", "answer": "sia", "options": ["sia", "è", "sarà"]}],
+  "q": [{"prompt": "Elegí la que va.", "stem": "Forse Anna ___ a casa.", "answer": "è", "options": ["è", "sia", "stia"], "why": "*Forse* va con indicativo: *forse è*. El castellano «quizás esté» tienta a poner *sia*, que pide un *che*."},
+        {"prompt": "Elegí la que va.", "stem": "Può darsi che Anna ___ a casa.", "answer": "sia", "options": ["sia", "è", "sarà"], "why": "*Può darsi che* pide congiuntivo, por el *che*: *sia*. Con *forse* sería *è*."}],
   "r": "*forse* va con **indicativo** (*forse è a casa*); *può darsi che* y "
        "*è probabile che*, con **congiuntivo** (*può darsi che sia*).",
   "ex": [["*Forse* Marco *è* già a casa.", "Quizás Marco ya esté en casa."],
@@ -226,7 +226,7 @@ LESSONS = {
                      ["o... o", "o... o", "O resti o vai."],
                      ["né... né", "ni... ni", "Non è né carne né pesce."],
                      ["ma", "pero", "Mi piace, ma costa troppo."],
-                     ["però", "sin embargo", "Non posso, però ci provo."],
+                     ["però", "pero, sin embargo", "Non posso, però ci provo."],
                      ["eppure", "y sin embargo", "Sta male, eppure lavora."],
                      ["invece", "en cambio", "Io resto, lui invece parte."],
                      ["invece di + infinitivo", "en vez de", "Invece di parlare, ascolta."],
@@ -245,17 +245,19 @@ LESSONS = {
            "frase, sin *non*: *né Marco né Anna sono venuti*."]},
 
  {"h": "Causa y consecuencia",
+  "q": [{"prompt": "Completá: «Como llueve, me quedo en casa.»", "stem": "___ piove, resto a casa.", "answer": "Siccome", "options": ["Siccome", "Perché", "Quindi"], "why": "La causa que va adelante se abre con *siccome*. *Perché* va en el medio: *resto a casa perché piove*."},
+        {"prompt": "Completá: «Llueve, así que me quedo en casa.»", "stem": "Piove, ___ resto a casa.", "answer": "quindi", "options": ["quindi", "perché", "infatti"], "why": "Lo que sigue es la consecuencia: *quindi*. *Perché* daría la causa, y *infatti*, una confirmación."}],
   "r": "*perché* = porque. *siccome* (como) suele ir **al principio** de la oración. "
        "*quindi, dunque, perciò* = por lo tanto.",
   "table": {"head": ["Conector", "Sentido", "Nota"],
             "rows": [["perché", "porque", "el más común"],
                      ["poiché / siccome", "como / puesto que", "siccome suele ir al principio"],
                      ["dato che / visto che", "dado que", "coloquial y frecuente"],
-                     ["quindi / dunque / perciò", "por lo tanto", "los tres equivalen"],
-                     ["allora", "entonces", "también muletilla oral"],
+                     ["quindi / dunque / perciò", "así que, por lo tanto", "los tres equivalen"],
+                     ["allora", "así que", "también «entonces», muletilla oral"],
                      ["così", "así que", "Piove, così resto a casa."],
                      ["così / tanto... che", "tan... que", "Era così stanco che dormiva in piedi."],
-                     ["tanto che", "tanto es así que", "Era stanco, tanto che si è addormentato."],
+                     ["tanto che", "tanto que", "Era stanco, tanto che si è addormentato."],
                      ["altrimenti", "si no", "Corri, altrimenti perdi il treno."],
                      ["infatti", "en efecto (confirma o explica, no contradice)", "Non è venuto: infatti era malato."],
                      ["in realtà", "en realidad, de hecho (corrige o contradice)", "Sembra facile; in realtà è difficile."]]},
@@ -302,7 +304,7 @@ LESSONS = {
          ["*D'altra parte*, costa poco.", "Por otro lado, cuesta poco."],
          ["*Infine*, parliamo dei tempi.", "Por último, hablemos de los plazos."]],
   "table": {"head": ["Conector", "Significa", "Ejemplo"],
-            "rows": [["innanzitutto", "ante todo", "Innanzitutto, grazie."],
+            "rows": [["innanzitutto", "ante todo, en primer lugar", "Innanzitutto, grazie."],
                      ["in primo luogo", "en primer lugar", "In primo luogo è caro."],
                      ["poi", "después; además", "Poi è lontano."],
                      ["d'altra parte", "por otro lado", "D'altra parte, costa poco."],
@@ -571,6 +573,8 @@ LESSONS = {
   "tip": "*Avresti* o *avrebbe dovuto* + infinitivo es el reproche a otro; "
          "*avrei dovuto / potuto / voluto* + infinitivo, el arrepentimiento "
          "propio. Muy útiles y muy frecuentes.",
+  "warn": "Si todavía puede pasar, el presente: *domani verrei volentieri, a che ora?* "
+          "*Domani sarei venuto volentieri* dice que ya no vas.",
   "more": ["Si el infinitivo es de los que van con *essere* (*restare, "
            "partire, venire*), el modal puede tomar *essere*: *sarebbe "
            "dovuto restare* (se tendría que haber quedado), *sarebbe potuta "
@@ -646,8 +650,8 @@ LESSONS = {
          ["*Scusa se* ti rispondo solo ora.", "Perdón por contestarte recién ahora."],
          ["*Un abbraccio* e *a presto*!", "¡Un abrazo y hasta pronto!"]],
   "warn": "«Querido/a» se dice *caro* (*cara*, *cari*, *care*), y concuerda con quien lee. Y *Cordiali saluti* a un amigo suena frío: cerrá con *un abbraccio*.",
-  "q": [{"prompt": "Le escribís a tu amiga Giulia.", "stem": "___ Giulia, come stai?", "answer": "Cara", "options": ["Cara", "Caro", "Gentile"]},
-        {"prompt": "Cerrás un mensaje a un amigo.", "stem": "Un ___ e a presto!", "answer": "abbraccio", "options": ["abbraccio", "saluto distinto", "riscontro"]}]},
+  "q": [{"prompt": "Le escribís a tu amiga Giulia.", "stem": "___ Giulia, come stai?", "answer": "Cara", "options": ["Cara", "Caro", "Gentile"], "why": "A una amiga se le escribe *cara*, y concuerda con Giulia. *Gentile* es formal."},
+        {"prompt": "Cerrás un mensaje a un amigo.", "stem": "Un ___ e a presto!", "answer": "abbraccio", "options": ["abbraccio", "saluto distinto", "riscontro"], "why": "*Un abbraccio* es de amigos. *Distinti saluti* y *riscontro* son de carta formal."}]},
 ]},
 
 32: {
@@ -656,7 +660,7 @@ LESSONS = {
          "antes, a la vez o después?",
 "blocks": [
  {"h": "El cuadro con congiuntivo",
-  "q": [{"prompt": "Principal en pasado, acción anterior.", "stem": "Credevo che Marco ___ già partito.", "answer": "fosse", "options": ["fosse", "sia", "sarebbe"]}, {"prompt": "Principal en pasado, acción posterior.", "stem": "Credevo che Marco ___ il giorno dopo.", "answer": "sarebbe partito", "options": ["sarebbe partito", "partirà", "parta"]}],
+  "q": [{"prompt": "Principal en pasado, acción anterior.", "stem": "Credevo che Marco ___ già partito.", "answer": "fosse", "options": ["fosse", "sia", "sarebbe"], "why": "*Credevo* es pasado y lo otro pasó antes: trapassato, *fosse partito*."}, {"prompt": "Principal en pasado, acción posterior.", "stem": "Credevo che Marco ___ il giorno dopo.", "answer": "sarebbe partito", "options": ["sarebbe partito", "partirà", "parta"], "why": "Visto desde *credevo*, lo que viene después va en condizionale compuesto."}],
   "r": "Elegí la forma según **el principal** (presente o pasado) y **el "
        "momento** de la subordinada (antes, a la vez, después).",
   "warn": "Con verbos de voluntad o deseo, lo posterior también va en "
@@ -694,7 +698,7 @@ LESSONS = {
            "completa y sus otros usos los viste en la semana 31."]},
 
  {"h": "Con indicativo, la misma lógica",
-  "q": [{"prompt": "Principal en pasado, acción simultánea.", "stem": "Sapevo che Luca ___ a Milano.", "answer": "abitava", "options": ["abitava", "abiti", "abiterà"]}, {"prompt": "Principal en presente, acción posterior.", "stem": "So che domani Luca ___.", "answer": "partirà", "options": ["partirà", "partiva", "sarebbe partito"]}],
+  "q": [{"prompt": "Principal en pasado, acción simultánea.", "stem": "Sapevo che Luca ___ a Milano.", "answer": "abitava", "options": ["abitava", "abiti", "abiterà"], "why": "*Sapere che* no pide congiuntivo, y pasa a la vez que *sapevo*: imperfetto, *abitava*."}, {"prompt": "Principal en presente, acción posterior.", "stem": "So che domani Luca ___.", "answer": "partirà", "options": ["partirà", "partiva", "sarebbe partito"], "why": "*So* es presente y falta que pase: futuro, *partirà*. El condizionale pide un *sapevo*."}],
   "r": "Sin congiuntivo, igual. Principal en presente: passato prossimo, "
        "presente, futuro. En pasado: trapassato, imperfetto, condizionale "
        "passato.",
@@ -806,7 +810,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "che: sin preposición",
-  "q": [{"prompt": "Elegí el relativo", "stem": "Il libro ___ ho letto è bellissimo.", "answer": "che", "options": ["che", "cui", "a che"]}, {"prompt": "Elegí el relativo", "stem": "La ragazza ___ parla è mia sorella.", "answer": "che", "options": ["che", "cui", "di che"]}],
+  "q": [{"prompt": "Elegí el relativo", "stem": "Il libro ___ ho letto è bellissimo.", "answer": "che", "options": ["che", "cui", "a che"], "why": "*Ho letto il libro*, sin preposición: entonces *che*. *Cui* necesita una preposición adelante."}, {"prompt": "Elegí el relativo", "stem": "La ragazza ___ parla è mia sorella.", "answer": "che", "options": ["che", "cui", "di che"], "why": "*La ragazza* es la que habla: *che*. *Cui* necesita una preposición adelante."}],
   "r": "*che* es invariable: personas y cosas, sujeto u objeto directo. "
        "**Nunca** lleva preposición delante.",
   "ex": [["Il libro *che* ho letto è bellissimo.", "El libro que leí es hermoso."],
@@ -862,7 +866,7 @@ LESSONS = {
            "*secondo il quale* (según el cual)."]},
 
  {"h": "chi: sin antecedente",
-  "q": [{"prompt": "Elegí el relativo", "stem": "___ cerca trova.", "answer": "Chi", "options": ["Chi", "Che", "Cui"]}, {"prompt": "Elegí el verbo", "stem": "Chi ___ finito può uscire.", "answer": "ha", "options": ["ha", "hanno", "hai"]}],
+  "q": [{"prompt": "Elegí el relativo", "stem": "___ cerca trova.", "answer": "Chi", "options": ["Chi", "Che", "Cui"], "why": "Sin nadie nombrado antes, «el que» es *chi*. *Che* necesita un antecedente."}, {"prompt": "Elegí el verbo", "stem": "Chi ___ finito può uscire.", "answer": "ha", "options": ["ha", "hanno", "hai"], "why": "*Chi* va siempre con singular, aunque hable de muchos: *ha finito*."}],
   "r": "*chi* = «quien, el que», solo para personas y **sin antecedente**. "
        "El verbo va en singular.",
   "ex": [["*Chi* cerca trova.", "El que busca encuentra."],
@@ -899,8 +903,8 @@ LESSONS = {
            "respecta)."]},
 
  {"h": "Con comas o sin comas",
-  "q": [{"prompt": "«Gli studenti, che hanno studiato, hanno passato l'esame.» ¿Qué dice?", "answer": "Todos estudiaron y todos aprobaron.", "options": ["Todos estudiaron y todos aprobaron.", "Aprobaron solo los que estudiaron.", "Nadie aprobó."]},
-        {"prompt": "¿Cuál está bien?", "answer": "La ragazza che parla è mia sorella.", "options": ["La ragazza che parla è mia sorella.", "La ragazza la quale parla è mia sorella.", "La ragazza cui parla è mia sorella."]}],
+  "q": [{"prompt": "«Gli studenti, che hanno studiato, hanno passato l'esame.» ¿Qué dice?", "answer": "Todos estudiaron y todos aprobaron.", "options": ["Todos estudiaron y todos aprobaron.", "Aprobaron solo los que estudiaron.", "Nadie aprobó."], "why": "Las comas dicen que es un dato de todos. Sin comas serían solo los que estudiaron."},
+        {"prompt": "¿Cuál está bien?", "answer": "La ragazza che parla è mia sorella.", "options": ["La ragazza che parla è mia sorella.", "La ragazza la quale parla è mia sorella.", "La ragazza cui parla è mia sorella."], "why": "Es ella la que habla: *che*. *La quale* solo va entre comas, y *cui*, tras preposición."}],
   "r": "Sin comas, la relativa **elige** (solo esos); con comas, **agrega** "
        "un dato sobre todos. Igual que en castellano.",
   "ex": [["Gli studenti *che hanno studiato* hanno passato l'esame.", "Los estudiantes que estudiaron aprobaron (solo esos)."],
@@ -911,8 +915,8 @@ LESSONS = {
           "no «la ragazza la quale parla»."},
 
  {"h": "El primero en llegar: a + infinitivo",
-  "q": [{"prompt": "Elegí la que va", "stem": "È stato il primo ___ arrivare.", "answer": "ad", "options": ["ad", "in", "di"]},
-        {"prompt": "¿Cuál está bien? «Es la única que lo sabe.»", "answer": "È l'unica a saperlo.", "options": ["È l'unica a saperlo.", "È l'unica in saperlo.", "È l'unica di saperlo."]}],
+  "q": [{"prompt": "Elegí la que va", "stem": "È stato il primo ___ arrivare.", "answer": "ad", "options": ["ad", "in", "di"], "why": "Tras *il primo* va *a* + infinitivo: *ad arrivare*, con *d* para no chocar dos *a*."},
+        {"prompt": "¿Cuál está bien? «Es la única que lo sabe.»", "answer": "È l'unica a saperlo.", "options": ["È l'unica a saperlo.", "È l'unica in saperlo.", "È l'unica di saperlo."], "why": "Tras *l'unica* va *a* + infinitivo: *a saperlo*."}],
   "r": "Tras *il primo*, *l'ultimo*, *l'unico*, la relativa se acorta: "
        "**a + infinitivo** (*ad* ante otra *a*).",
   "ex": [["È stato *il primo ad arrivare*.", "Fue el primero en llegar."],
@@ -922,8 +926,8 @@ LESSONS = {
           "*il primo ad arrivare*, nunca «il primo in arrivare»."},
 
  {"h": "Relativas con congiuntivo y con da + infinitivo",
-  "q": [{"prompt": "Elegí la que va por escrito (todavía la buscás).", "stem": "Cerco una casa che ___ un giardino.", "answer": "abbia", "options": ["abbia", "ha", "avrebbe"]},
-        {"prompt": "Completá: «No tengo nada que hacer.»", "stem": "Non ho niente ___ fare.", "answer": "da", "options": ["da", "che", "di"]}],
+  "q": [{"prompt": "Elegí la que va por escrito (todavía la buscás).", "stem": "Cerco una casa che ___ un giardino.", "answer": "abbia", "options": ["abbia", "ha", "avrebbe"], "why": "Todavía no la encontraste, no sabés si existe: congiuntivo, *abbia*."},
+        {"prompt": "Completá: «No tengo nada que hacer.»", "stem": "Non ho niente ___ fare.", "answer": "da", "options": ["da", "che", "di"], "why": "«Nada **que** hacer» es *niente da fare*: *da* + infinitivo es lo que hay que hacer. *Che* no va con infinitivo."}],
   "r": "Lo que **se busca** y lo que sigue a un superlativo van en "
        "**congiuntivo**. «Para» + infinitivo: *da* (*una casa da affittare*).",
   "ex": [["Cerco un appartamento che *abbia* un balcone.", "Busco un departamento que tenga balcón."],
@@ -992,7 +996,7 @@ LESSONS = {
          "que»."},
 
  {"h": "andare en pasado: lo que se perdió",
-  "q": [{"prompt": "¿Qué quiere decir? «La lettera è andata persa.»", "answer": "La carta se perdió.", "options": ["La carta se perdió.", "Hay que perder la carta.", "La carta se fue."]}, {"prompt": "Elegí la que va: «Se extraviaron los documentos.»", "stem": "I documenti sono ___ smarriti.", "answer": "andati", "options": ["andati", "venuti", "andato"]}],
+  "q": [{"prompt": "¿Qué quiere decir? «La lettera è andata persa.»", "answer": "La carta se perdió.", "options": ["La carta se perdió.", "Hay que perder la carta.", "La carta se fue."], "why": "*Andare* + *perso* es lo que pasó sin querer: se perdió. «Hay que» sería *va persa*, en presente."}, {"prompt": "Elegí la que va: «Se extraviaron los documentos.»", "stem": "I documenti sono ___ smarriti.", "answer": "andati", "options": ["andati", "venuti", "andato"], "why": "Perderse sin querer es *andare smarrito*, y son varios: *sono andati*."}],
   "r": "En pasado, *andare* + *perso*, *distrutto* o *smarrito* no es "
        "obligación: dice que algo **se perdió o se destruyó**.",
   "ex": [["La lettera *è andata persa*.", "La carta se perdió."],
@@ -1005,7 +1009,7 @@ LESSONS = {
          "simple, *ho perso la chiave*."},
 
  {"h": "Cuándo conviene evitarla",
-  "q": [{"prompt": "¿Cuál es lo más natural? «Dicen que va a llover.»", "answer": "Dicono che pioverà.", "options": ["Dicono che pioverà.", "È detto che pioverà.", "Viene detto che pioverà."]}],
+  "q": [{"prompt": "¿Cuál es lo más natural? «Dicen que va a llover.»", "answer": "Dicono che pioverà.", "options": ["Dicono che pioverà.", "È detto che pioverà.", "Viene detto che pioverà."], "why": "«Dicen» sin saber quién es *dicono*. *È detto che* no se usa en la charla."}],
   "r": "Si el agente no importa, suena mejor el *si* (semana 36) o la "
        "tercera plural impersonal: *dicono che...*",
   "ex": [["*Dicono che* pioverà.", "Dicen que va a llover."],
@@ -1027,7 +1031,7 @@ LESSONS = {
  {"h": "Ecología e instituciones",
   "r": "En noticias y normas, *venire* cuenta lo que se hace; *andare*, lo que hay que hacer; *essere stato*, lo ya decidido.",
   "ex": [["I rifiuti *vengono raccolti* ogni martedì.", "Los residuos se recogen todos los martes."],
-         ["Le emissioni *vanno ridotte* entro il 2030.", "Hay que reducir las emisiones antes de 2030."],
+         ["Le emissioni *vanno ridotte* entro il 2030.", "Hay que reducir las emisiones para 2030, a más tardar."],
          ["La legge *è stata approvata* dal Parlamento.", "La ley fue aprobada por el Parlamento."],
          ["I fiumi *vanno protetti*.", "Los ríos deben ser protegidos."]],
   "table": {"head": ["Activa", "Pasiva", "Matiz"],
@@ -1118,7 +1122,7 @@ LESSONS = {
   "warn": "«Si lo beve» y «si ne parla» no existen. *Se lo beve* sí existe, pero es otra cosa: un reflexivo enfático («se lo toma él»)."},
 
  {"h": "El si toscano por noi",
-  "q": [{"prompt": "En el habla toscana, «andiamo al cinema» es…", "answer": "si va al cinema", "options": ["si va al cinema", "si andiamo al cinema", "si vanno al cinema"]}, {"prompt": "«Allora, si mangia?» quiere decir…", "answer": "Bueno, ¿comemos?", "options": ["Bueno, ¿comemos?", "Bueno, ¿comés?", "Bueno, ¿come él?"]}],
+  "q": [{"prompt": "En el habla toscana, «andiamo al cinema» es…", "answer": "si va al cinema", "options": ["si va al cinema", "si andiamo al cinema", "si vanno al cinema"], "why": "*Si* + tercera singular vale por *noi*. El verbo no pasa a *andiamo* ni a *vanno*."}, {"prompt": "«Allora, si mangia?» quiere decir…", "answer": "Bueno, ¿comemos?", "options": ["Bueno, ¿comemos?", "Bueno, ¿comés?", "Bueno, ¿come él?"], "why": "En la charla *si mangia* invita a todos: «comemos»."}],
   "r": "En el habla, sobre todo en Toscana, *si* + tercera singular "
        "reemplaza a *noi*: *si va* = *andiamo*.",
   "ex": [["Stasera *si va* al cinema.", "Esta noche vamos al cine."],
@@ -1286,7 +1290,7 @@ LESSONS = {
                      ["venire", "andare", "venir → ir"]]}},
 
  {"h": "Preguntas indirectas",
-  "q": [{"prompt": "¿Cuál está bien? «Me preguntó si iba.»", "answer": "Mi chiese se venissi.", "options": ["Mi chiese se venissi.", "Mi chiese se vengo.", "Mi chiese che venissi."]}, {"prompt": "Completá: «No sé si es cierto.»", "stem": "Non so ___ sia vero.", "answer": "se", "options": ["se", "si", "che"]}],
+  "q": [{"prompt": "¿Cuál está bien? «Me preguntó si iba.»", "answer": "Mi chiese se venissi.", "options": ["Mi chiese se venissi.", "Mi chiese se vengo.", "Mi chiese che venissi."], "why": "Una pregunta de sí o no se cuenta con *se*, y *vieni* pasa a *venissi* tras *chiese*."}, {"prompt": "Completá: «No sé si es cierto.»", "stem": "Non so ___ sia vero.", "answer": "se", "options": ["se", "si", "che"], "why": "«Si» de duda es *se*, sin tilde ni *i*. *Si* es el pronombre: *si lava*."}],
   "r": "Van con *se* o con la palabra interrogativa. Con *chiedere* y los "
        "verbos de duda, el italiano cuidado prefiere **congiuntivo**.",
   "ex": [["«Dove abiti?» → Mi chiese dove *abitassi*.", "Me preguntó dónde vivía."],
@@ -1322,7 +1326,7 @@ LESSONS = {
           "parta subito*. *ammettere* (reconocer) va con indicativo: *ammette "
           "che è difficile*."},
 
- {"q": [{"prompt": "¿Qué relación marca el gerundio? «Pur essendo stanca, è uscita.»", "answer": "a pesar de estar cansada", "options": ["a pesar de estar cansada", "por estar cansada", "cuando estaba cansada"]}, {"prompt": "«Essendo tardi, siamo andati via.» ¿Por qué se fueron?", "answer": "porque era tarde", "options": ["porque era tarde", "aunque era tarde", "hasta que fue tarde"]}, {"prompt": "«Aunque es rico, vive en una casa chica.»", "stem": "___ ricco, vive in una casa piccola.", "answer": "Pur essendo", "options": ["Pur essendo", "Essendo", "Stando"]}],
+ {"q": [{"prompt": "¿Qué relación marca el gerundio? «Pur essendo stanca, è uscita.»", "answer": "a pesar de estar cansada", "options": ["a pesar de estar cansada", "por estar cansada", "cuando estaba cansada"], "why": "*Pur* + gerundio es «aunque». Sin *pur* sería la causa: por estar cansada."}, {"prompt": "«Essendo tardi, siamo andati via.» ¿Por qué se fueron?", "answer": "porque era tarde", "options": ["porque era tarde", "aunque era tarde", "hasta que fue tarde"], "why": "El gerundio solo da la causa: como era tarde. «Aunque» necesita *pur*."}, {"prompt": "«Aunque es rico, vive en una casa chica.»", "stem": "___ ricco, vive in una casa piccola.", "answer": "Pur essendo", "options": ["Pur essendo", "Essendo", "Stando"], "why": "«Aunque» es *pur* + gerundio. *Essendo* solo diría «como es rico»."}],
   "h": "Reconocer el gerundio en lo que leés",
   "r": "En relatos y diarios aparece el **gerundio solo**, sin *stare*. "
        "Puede decir cuándo, por qué, a pesar de qué o cómo.",
@@ -1352,7 +1356,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Los cuatro congiuntivos",
-  "q": [{"prompt": "Principal en presente, acción anterior.", "stem": "Penso che Anna ___ ieri.", "answer": "sia partita", "options": ["sia partita", "partisse", "fosse partita"]}, {"prompt": "Principal en pasado, acción simultánea.", "stem": "Pensavo che Anna ___ a casa.", "answer": "fosse", "options": ["fosse", "sia", "sarà"]}],
+  "q": [{"prompt": "Principal en presente, acción anterior.", "stem": "Penso che Anna ___ ieri.", "answer": "sia partita", "options": ["sia partita", "partisse", "fosse partita"], "why": "*Penso* es presente y ella se fue ayer: congiuntivo passato, *sia partita*."}, {"prompt": "Principal en pasado, acción simultánea.", "stem": "Pensavo che Anna ___ a casa.", "answer": "fosse", "options": ["fosse", "sia", "sarà"], "why": "*Pensavo* es pasado y pasa a la vez: congiuntivo imperfetto, *fosse*."}],
   "r": "Elegí por **el tiempo del principal** y **el momento de la acción**. "
        "Lo posterior a un pasado va en condizionale passato.",
   "ex": [["Credo che Luca *abbia* ragione.", "Creo que Luca tiene razón."],

@@ -74,11 +74,11 @@
         "Qual è stato il problema delle traduzioni fatte a Buenos Aires?",
         [
           "Erano piene di errori di ortografia",
-          "Da sole non bastavano, serviva un passaggio in Italia",
+          "Mancava un passaggio in Italia",
           "Erano costate più di quelle italiane",
           "La commissione le aveva smarrite"
         ],
-        "Da sole non bastavano, serviva un passaggio in Italia"
+        "Mancava un passaggio in Italia"
       ],
       [
         "Qual è il tono generale dell'articolo?",
@@ -98,7 +98,8 @@
       ],
       [
         "Il vigile aveva avvisato l'autore del giorno del controllo.",
-        "falso"
+        "falso",
+        "Nessuno mi aveva detto quando sarebbe venuto"
       ],
       [
         "L'autore lavora già in uno studio di architettura torinese.",
@@ -106,7 +107,8 @@
       ],
       [
         "Secondo l'autore, la prima risposta negativa è quasi sempre definitiva.",
-        "falso"
+        "falso",
+        "spesso è la risposta di quel giorno, non quella definitiva"
       ],
       [
         "Alla fine la laurea dell'autore è stata riconosciuta.",

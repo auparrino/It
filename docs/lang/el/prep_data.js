@@ -19,7 +19,7 @@
   "use strict";
   root.PREP_DATA = { preps: [
     {
-      p: "σε",
+      p: "σε", vin: "p-a",
       week: 4,
       es: "en, a",
       idea: "El punto donde algo está o adonde llega: si es «en» o «a» lo dice el verbo, no la preposición.",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      p: "από",
+      p: "από", vin: "p-desde",
       week: 2,
       es: "de, desde, por, que (al comparar)",
       idea: "El origen: de dónde sale una persona, un viaje, un regalo, una acción o una comparación.",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      p: "με",
+      p: "με", vin: "p-con",
       week: 5,
       es: "con, en (un transporte)",
       idea: "Lo que va junto: la compañía, el ingrediente, la herramienta, el transporte.",
@@ -164,7 +164,7 @@
       ]
     },
     {
-      p: "για",
+      p: "για", vin: "p-para",
       week: 12,
       es: "para, por, sobre (un tema)",
       idea: "Hacia dónde apunta algo: un destino, una persona, un plazo, un tema.",
@@ -211,7 +211,7 @@
       ]
     },
     {
-      p: "πάνω σε, μέσα σε, δίπλα σε…",
+      p: "πάνω σε, μέσα σε, δίπλα σε…", vin: "p-sobre",
       week: 6,
       es: "encima de, adentro de, al lado de, cerca de, delante de, entre",
       idea: "El adverbio dice la posición exacta y *σε* la ata al lugar: van con *σε* las cosas que se tocan o están cerca.",
@@ -250,7 +250,7 @@
       ]
     },
     {
-      p: "κάτω από, πίσω από, έξω από…",
+      p: "κάτω από, πίσω από, έξω από…", vin: "p-debajo",
       week: 6,
       es: "debajo de, detrás de, afuera de, lejos de, enfrente de, por encima de",
       idea: "El adverbio dice la posición y *από* marca que una cosa queda aparte de la otra: abajo, atrás, afuera, lejos.",
@@ -289,7 +289,7 @@
       ]
     },
     {
-      p: "χωρίς",
+      p: "χωρίς", vin: "rg-sin",
       week: 5,
       es: "sin",
       idea: "Lo contrario de *με*: lo que falta, lo que no llevás, lo que no hacés.",
@@ -323,7 +323,7 @@
       ]
     },
     {
-      p: "πριν από, μετά",
+      p: "πριν από, μετά", vin: "ya-antes",
       week: 10,
       es: "antes de, después de, hace (dos días)",
       idea: "Lo que viene antes y lo que viene después de un momento: con un sustantivo, *πριν* lleva *από* y *μετά* va directo.",
@@ -359,7 +359,7 @@
       ]
     },
     {
-      p: "μέχρι",
+      p: "μέχρι", vin: "p-hasta",
       week: 22,
       es: "hasta",
       idea: "El límite: hasta qué momento, hasta qué lugar, hasta qué cantidad.",
@@ -396,7 +396,7 @@
       ]
     },
     {
-      p: "προς",
+      p: "προς", vin: "espera",
       week: 40,
       es: "hacia, para (el lado de), a (en una carta)",
       idea: "La dirección: vas o mirás para ese lado, sin decir si llegás.",
@@ -431,7 +431,7 @@
       ]
     },
     {
-      p: "κατά, υπέρ, εναντίον",
+      p: "κατά, υπέρ, εναντίον", vin: "pero",
       week: 40,
       es: "según, durante, contra; a favor de; en contra de",
       idea: "*κατά* con acusativo acompaña algo (según, durante, a eso de); con genitivo va en contra. *υπέρ* y *εναντίον* son los dos bandos.",
@@ -474,7 +474,7 @@
       ]
     },
     {
-      p: "λόγω, μέσω, βάσει",
+      p: "λόγω, μέσω, βάσει", vin: "porque",
       week: 40,
       es: "debido a, por medio de (vía), según",
       idea: "Palabras cultas que quedaron congeladas: el motivo, el medio y la base de algo.",
@@ -507,7 +507,7 @@
       ]
     },
     {
-      p: "εκτός από",
+      p: "εκτός από", vin: "p-menos-ese",
       week: 35,
       es: "salvo, además de; fuera de (εκτός)",
       idea: "Algo queda afuera del grupo: para restarlo («salvo») o para sumarle otro («además de»).",
@@ -541,7 +541,7 @@
       ]
     },
     {
-      p: "παρά",
+      p: "παρά", vin: "aunque",
       week: 7,
       es: "menos (en la hora), a pesar de, más que",
       idea: "Algo que resta o que juega en contra.",
@@ -572,7 +572,7 @@
       ]
     },
     {
-      p: "αντί",
+      p: "αντί", vin: "p-en-vez",
       week: 36,
       es: "en vez de, en lugar de",
       idea: "Una cosa ocupa el lugar de otra.",
@@ -601,7 +601,7 @@
       ]
     },
     {
-      p: "μεταξύ",
+      p: "μεταξύ", vin: "p-entre",
       week: 37,
       es: "entre",
       idea: "Lo que pasa o hay entre dos o más: una relación, una diferencia, un plazo.",

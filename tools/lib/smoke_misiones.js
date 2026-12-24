@@ -28,10 +28,11 @@ function chromiumPath() {
 
 // How many full plays a mission may need, by its own criterion (and why).
 const PLAYS = {
-  vocab: 4,        // up to 7 new words a round: 20 words, three rounds
+  vocab: 8,        // up to 7 new words a round: 20 words, three rounds; up to 50 in Greek, seven
   play: 3,         // the three rounds of the practice (rondas.js)
   lez: 1,          // a lesson read to the end
   play2: 1,        // Dominala: one session, 85 %
+  capire: 4,       // thirty pairs in German and Greek, ten a round
   scene: 1,        // 60 % of the phrases firm: back three days apart; one play only has to move it
   // a sheet delivered blank: two tries do not complete it, the third does (Engine.passed, 3.1)
   "tr-asc": 3, "tr-brv": 3, radio: 3, "esc-ordenar": 3, "b-forme": 2, "b-err": 2, "b-ident": 2,
@@ -42,7 +43,7 @@ const NEEDS_DAYS = { scene: 1 };
 
 (async () => {
   const port = +(process.env.PORT || 8745);
-  const langs = (process.env.LANGS || "it,pt").split(",");
+  const langs = (process.env.LANGS || "it,pt,de,el").split(",");
   const weeks = (process.env.WEEKS || "1,3,5,6,9,11,13,14,17,20,22,24,26,27,30,33,36,39,40,44,48").split(",").map(Number);
   const docs = path.join(__dirname, "..", "..", "docs");
   const srv = spawn("python3", ["-m", "http.server", String(port)], { cwd: docs, stdio: "ignore" });
@@ -85,7 +86,10 @@ const NEEDS_DAYS = { scene: 1 };
        would: the reading and its questions, the dictogloss, the long and
        short listening, the three rounds, a chapter of the Library. */
     async function finishScreen(screen, W) {
-      if (screen === "lettura") { if (await click("#lquiz")) { await page.waitForTimeout(60); await playOut(); return true; } return false; }
+      if (screen === "lettura") {
+        // the first time it is read choosing: every place, and on to the questions; or whole
+        for (let k = 0; k < 12 && (await page.$(".el-h.now button")); k++) { await click(".el-h.now button"); await page.waitForTimeout(30); }
+        if (await click("#elfin") || await click("#lquiz")) { await page.waitForTimeout(60); await playOut(); return true; } return false; }
       if (screen === "dictogloss") {
         await click("#dgwrite"); await page.waitForTimeout(60);
         const t = await page.evaluate((w) => (window.Suoni && Suoni.dgFor(w) || {}).text || "", W);
@@ -122,7 +126,8 @@ const NEEDS_DAYS = { scene: 1 };
       return false;
     }
 
-    for (const W of weeks) {
+    // German and Greek, by default, a week of each stretch: the missions are the same code
+    for (const W of !process.env.WEEKS && !process.env.LANGS && /^(de|el)$/.test(code) ? [5, 14, 30, 48] : weeks) {
       await page.evaluate((w) => { const s = window.__test.state(); s.unlocked = Math.max(s.unlocked, w); }, W);
       const plan = await page.evaluate((w) => window.__test.plan(w), W);
       for (const m0 of plan) {

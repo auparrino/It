@@ -10,7 +10,7 @@
  *                    Pan y otros 2019, con conjugaciones del español)
  *
  * Una ronda queda hecha con 60 % a la primera; si no llega, se hace otra vez
- * y con esa alcanza: lo que falló vuelve solo en el repaso.  Dentro de cada
+ * (más corta, de seis) y con esa alcanza: lo que falló vuelve solo en el repaso.  Dentro de cada
  * ronda va de lo corto a lo largo.
  *
  * state.weekStats[semana].rondas = { elegir: { pct, n }, escribir: …, mezclar: … }
@@ -28,11 +28,14 @@
 
   function byId(id) { return LISTA.filter(function (r) { return r.id === id; })[0] || null; }
   function box(state, week) { return ((state.weekStats || {})[week] || {}).rondas || null; }
+  // The second time, short: what failed comes first (26 questions with the same title sent anyone home).
+  var OTRA = 6;
+  function cuantas(r, b) { return b && b.n && !hecha(b) ? Math.min(OTRA, r.n) : r.n; }
   function hecha(b) { return !!b && (b.pct >= PASA || b.n >= 2); }
   // The practice of the week: { done, of, next, list: [{ id, name, para, n, pct, done }] }
   function plan(state, week) {
     var ws = (state.weekStats || {})[week] || {}, b = ws.rondas;
-    var list = LISTA.map(function (r) { var x = b && b[r.id]; return { id: r.id, name: r.name, para: r.para, n: r.n, pct: x ? x.pct : null, done: hecha(x) }; });
+    var list = LISTA.map(function (r) { var x = b && b[r.id]; return { id: r.id, name: r.name, para: r.para, n: cuantas(r, x), pct: x ? x.pct : null, done: hecha(x) }; });
     var left = list.filter(function (r) { return !r.done; });
     // the weeks practised before there were rounds: twenty right answers
     var old = !b && (ws.right || 0) >= 20;
@@ -56,15 +59,30 @@
   /* o: { map, only (the parts of the lesson already read), silent } */
   function build(course, w, state, id, o) {
     o = o || {};
-    var D = root.Drills, map = o.map || D.itemsById(course), r = byId(id) || LISTA[0], have = {};
+    var D = root.Drills, map = o.map || D.itemsById(course), r0 = byId(id) || LISTA[0], r = Object.assign({}, r0, { n: cuantas(r0, (box(state, w.week) || {})[r0.id]) }), have = {};
     var ok = function (it) { return it && !have[it.id] && !(o.silent && (it.type === "listen" || it.type === "dictation")); };
     var own = (w.items || []).filter(function (x) { return !o.only || o.only[x]; }).map(function (x) { return map[x]; }).filter(ok);
+    var viejas = null, antes = function () {
+      if (viejas) return viejas;
+      viejas = [];
+      (course.weeks || []).forEach(function (p) {
+        if (p.week < w.week && p.week >= w.week - 4 && !p.boss && !(p.week === 1 && w.week > 4)) (p.items || []).forEach(function (x) { if (map[x]) viejas.push(map[x]); });
+      });
+      return (viejas = D.pickFresh(viejas, 40, state));
+    };
+    // three with the same prompt at most («Escribí el número en letras» eight times is a punishment)
+    var dichas = {}, cabe = function (it) { var k = String(it.prompt || "").slice(0, 40); return (dichas[k] = (dichas[k] || 0) + 1) <= 3; };
     var take = function (list, n) {
-      var out = D.pickFresh(list.filter(ok), Math.max(0, n), state);
+      n = Math.max(0, n);
+      var rank = D.pickFresh(list.filter(ok), Math.min(60, n * 6), state), out = rank.filter(function (it) { return !n || cabe(it); }).slice(0, n);
+      // short, and the same prompt again: a sentence of the last weeks instead
+      if (out.length < n) antes().filter(function (it) { return ok(it) && out.indexOf(it) < 0 && (r.id !== "elegir" || CHOOSE[it.type]) && (r.id !== "escribir" || WRITE[it.type]) && cabe(it); }).slice(0, n - out.length).forEach(function (it) { out.push(it); });
+      if (out.length < n) out = out.concat(rank.filter(function (it) { return out.indexOf(it) < 0; }).slice(0, n - out.length));
       out.forEach(function (it) { have[it.id] = 1; });
       return out;
     };
-    var recog = function (it) { return CHOOSE[it.type] || it.options ? it : D.recognitionOf(it, own, w.week); };
+    // two of every three translations with one gap, the third to put together
+    var trad = 0, recog = function (it) { return CHOOSE[it.type] || it.options ? it : D.recognitionOf(it, own, w.week, it.type !== "translate" || ++trad % 3); };
     var out = [];
     if (r.id === "elegir") {
       // half written by hand, half forms that compete made from the written ones
@@ -72,8 +90,8 @@
       var made = [];
       D.pickFresh(own.filter(function (it) { return ok(it) && WRITE[it.type]; }), 40, state).forEach(function (it) {
         if (made.length >= r.n - hand.length) return;
-        var c = recog(it);
-        if (c) { have[it.id] = 1; made.push(c); }
+        var c = recog(it), igual = function (x) { return x.stem === c.stem && x.answer === c.answer; };
+        if (c && !hand.some(igual) && !made.some(igual)) { have[it.id] = 1; made.push(c); }
       });
       out = hand.concat(made);
       if (out.length < r.n) out = out.concat(take(own.filter(function (it) { return CHOOSE[it.type]; }), r.n - out.length));
@@ -87,7 +105,7 @@
     } else {
       var before = [];
       (course.weeks || []).forEach(function (p) {
-        if (p.week >= w.week || p.week < w.week - 8 || p.boss) return;
+        if (p.week >= w.week || p.week < w.week - 8 || p.boss || (p.week === 1 && w.week > 4)) return;   // the alphabet and the greetings are behind
         (p.items || []).forEach(function (x) { if (map[x]) before.push(map[x]); });
       });
       (w.extra || []).forEach(function (x) { if (map[x]) before.push(map[x]); });
@@ -97,7 +115,7 @@
       out = out.concat(take(before.filter(function (it) { return it.type !== "listen"; }), 5 - out.length));
       // two sentences where the form changes what is said, and one form of a verb:
       // what the learner asked for most lived only in the library
-      var otros = de(root.Sentido, "sesion", w.week, state, 2).concat(de(root.Verbos, "semana", w.week, state, 1));
+      var otros = de(root.Sentido, "sesion", w.week, state, 2).concat(de(root.Verbos, "semana", w.week, state, 1)).concat(de(root.Finos, "calcos", w.week, state, 1));
       out = out.concat(take(own, r.n - out.length - otros.length));
       out = mix(D.firstRecognize(out, state, w.week, own));
       otros.forEach(function (it, k) { out.splice(Math.min(out.length, 3 + 3 * k), 0, it); });
@@ -106,7 +124,11 @@
     if (out.length < r.n) out = out.concat(D.firstRecognize(take(own, r.n - out.length), state, w.week, own));
     // a week with few items of its own: what the last weeks left unseen
     if (out.length < r.n) out = out.concat(D.buildRound(course, w, { map: map, state: state, silent: o.silent, size: r.n, only: o.only }).filter(ok).slice(0, r.n - out.length));
-    return order(out.slice(0, r.n));
+    // the same sentence written twice in the course is one
+    var dicha = {}, una = function (it) { var s = String(/_{2,}/.test(it.stem || "") ? it.stem.replace(/_{2,}/, it.answer).replace(/\s*\([^)]*\)/g, "") : it.answer).toLowerCase().replace(/[^\p{L} ]/gu, "").trim(); if (s.split(" ").length < 3) return true; if (dicha[s]) return false; return (dicha[s] = true); };
+    var unas = out.filter(una);
+    if (unas.length < r.n) unas = unas.concat(take(own, r.n * 2).map(function (it) { return r.id === "elegir" ? recog(it) : it; }).filter(function (it) { return it && unas.indexOf(it) < 0 && una(it); }));
+    return order(unas.slice(0, r.n));
   }
   // n questions of another module (the pairs, the verbs), no two of the same pair or verb.
   function de(M, f, week, state, n) {

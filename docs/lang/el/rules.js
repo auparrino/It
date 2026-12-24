@@ -171,13 +171,43 @@
   function indefArt(word, g, plural) { return plural ? "" : g === "m" ? "ένας" : g === "f" ? "μία" : "ένα"; }
 
   // The closed words: articles, pronouns, είμαι and έχω.  A slip on them is grammar.
+  // Los verbos en -άω que también van en -ώ (la raíz, sin tildes: orden.js)
+  var B1V = {}; "ξυπν μιλ αγαπ ρωτ απαντ συναντ περπατ κρατ ξεκιν σταματ τηλεφων πειν διψ βοηθ χτυπ πετ πουλ κολυμπ τραγουδ γελ ξεχν περν κοιτ ακουμπ γυρν σπουδ".split(" ").forEach(function (w) { B1V[w] = 1; });
+  // Una palabra, dos escrituras (sin tildes y con σ por ς: orden.js)
+  var DOBLES = [["χθεσ", "χτεσ", "εχθεσ", "εχτεσ"], ["αν", "εαν"], ["επτα", "εφτα"], ["οκτω", "οχτω"], ["ντοματα", "τοματα"], ["ντοματεσ", "τοματεσ"], ["εννια", "εννεα"], ["συγγνωμη", "συγνωμη"], ["καμια", "καμμια"], ["αυγο", "αβγο"], ["αυγα", "αβγα"], ["πηγαινω", "παω"], ["πηγαινεισ", "πασ"], ["πηγαινει", "παει"], ["πηγαινουμε", "παμε"], ["πηγαινετε", "πατε"], ["πηγαινουν", "πανε", "παν"]];
   var CLOSED = {};
   ("ο η το οι τα τον την του της των τους τις ένας μία μια ένα έναν ενός μιας " +
    "εγώ εσύ αυτός αυτή αυτό εμείς εσείς αυτοί αυτές αυτά με σε μου σου μας σας " +
    "είμαι είσαι είναι είμαστε είστε έχω έχεις έχει έχουμε έχετε έχουν δεν μην να θα")
-    .split(" ").forEach(function (w) { CLOSED[w] = 1; });
-  // What is left after the common stem when the difference is an ending.
-  var ENDING = /^(|ς|ν|ω|ώ|ει|εις|α|ας|ες|ε|η|ης|ο|ος|ου|οι|ων|ους|ουμε|ετε|ουν|άω|άς|άει|άμε|άτε|άνε|αμε|ατε|αν|ι|ια)$/;
+    .split(" ").forEach(function (w) { CLOSED[sigma(w)] = 1; });
+  // What is left after the common stem when the difference is an ending:
+  // without accents and with σ for ς (grade.norm has already changed it).
+  var ENDING = /^(|σ|ν|ω|ει|εισ|α|ασ|εσ|ε|η|ησ|ο|οσ|ου|οι|ων|ουσ|ουμε|ετε|ουν|ουνε|ειτε|αω|αει|αμε|ατε|ανε|αν|ι|ια|ιου|ιων|εισα|ομαι|εσαι|εται|ομαστε|εστε|ονται|ουμαι|εισαι|ειται|ουνται)$/;
+  /* Una vez o seguido (semanas 11, 21 y 22): γράφω / γράψω, έμενα / έμεινα,
+     μιλούσα / μίλησα.  Cambiar un tema por el otro dice otra cosa: es
+     gramática y no un dedo que se fue, aunque sea una sola letra.  Llegan sin
+     acentos y con σ por ς. */
+  var FIN = "(ω|εισ|ει|ουμε|ετε|τε|ουνε?|α|εσ|ε|αμε|ατε|ανε?)";
+  var TEMAS = { "ζ σ": 1, "ζ ξ": 1, "φ ψ": 1, "β ψ": 1, "π ψ": 1, "πτ ψ": 1, "υ ψ": 1, "χ ξ": 1, "γ ξ": 1, "κ ξ": 1, "χν ξ": 1, "ν σ": 1 };
+  var RAROS = [["μεν", "μειν"], ["φευγ", "φυγ"], ["παιρν", "παρ"], ["στελν", "στειλ"], ["φερν", "φερ"], ["μαθαιν", "μαθ"], ["πεθαιν", "πεθαν"]];
+  var A_UNO = new RegExp("^(.{2,})[ηαε]σ" + FIN + "$"), A_SEG = /^(.{2,}?)(αω|ασ|αει|α|αμε|ατε|ανε?|ουνε?|ω|ουσα|ουσεσ|ουσε|ουσαμε|ουσατε|ουσανε?)$/;
+  function otroTema(a, b) {
+    var i = 0, j = 0, m, n;
+    while (i < a.length && i < b.length && a[i] === b[i]) i++;
+    while (j < a.length - i && j < b.length - i && a[a.length - 1 - j] === b[b.length - 1 - j]) j++;
+    var x = a.slice(i, a.length - j), y = b.slice(i, b.length - j);
+    if (i >= 2 && (TEMAS[x + " " + y] || TEMAS[y + " " + x]) && new RegExp("^" + FIN + "$").test(a.slice(a.length - j))) return true;
+    if (RAROS.some(function (r) { return a.replace(r[0], r[1]) === b && a !== b || b.replace(r[0], r[1]) === a && a !== b; })) return true;
+    return [[a, b], [b, a]].some(function (p) { m = A_UNO.exec(p[0]); n = A_SEG.exec(p[1]); return !!m && !!n && m[1] === n[1]; });
+  }
+  function sola(w) { return sigma(w).replace(/^[«»"'(]+|[«»"'(),.;:!·…]+$/g, ""); }
+  function sigma(w) { return String(w).replace(/ς/g, "σ"); }
+  // no accents, and the two spellings of a word as one (αδελφός / αδερφός,
+  // φθηνός / φτηνός, χθες / χτες, επτά / εφτά, συγγνώμη / συγνώμη)
+  function llana(w) {
+    return sigma(w).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/(.)\1/g, "$1")
+      .replace(/αδερφ/, "αδελφ").replace(/φτην/, "φθην").replace(/^χτε/, "χθε").replace(/εφτα/, "επτα").replace(/οχτ/, "οκτ").replace(/^κι$/, "και");
+  }
 
   /* ------------------------------------------------------ el color del género */
 
@@ -240,7 +270,7 @@
     if (n === 2 && g.m && ok === "mf" && /οι$/.test(eSin(noun))) return "m";
     return n === 1 ? Object.keys(g)[0] : null;
   }
-  var E_PREP = { "από": 1, "για": 1, "με": 1, "χωρίς": 1, "μέχρι": 1, "ως": 1, "προς": 1, "κατά": 1, "μετά": 1, "σαν": 1 };
+  var E_PREP = { "από": 1, "για": 1, "με": 1, "χωρίς": 1, "μέχρι": 1, "ως": 1, "προς": 1, "κατά": 1, "μετά": 1, "σαν": 1, "σε": 1 };
   // «τον Αύγουστο», «την Κυριακή»: the accusative of time, with no preposition
   var E_TIEMPO = /^(ιανουαρι|φεβρουαρι|μαρτι|απριλι|μαι|ιουνι|ιουλι|αυγουστ|σεπτεμβρι|οκτωβρι|νοεμβρι|δεκεμβρι|δευτερ|τριτη|τεταρτη|πεμπτη|παρασκευ|σαββατ|κυριακ|χειμων|καλοκαιρ|ανοιξ|φθινοπωρ|χρον|μηνα|βδομαδ|εβδομαδ|νυχτ|μερα|ημερα|ωρα|φορα|αιωνα|εποχη|βραδυ|πρωι|απογευμα|μεσημερ)/;
   function ePorque(art, g, prev, noun) {
@@ -248,16 +278,17 @@
     if (noun && /^(τον|την|τη|το|τους|τις|τα)$/.test(a) && !E_PREP[prev] && E_TIEMPO.test(eSin(noun))) return h + (/^(τον|την|τη|τους|τις)$/.test(a) ? "acusativo de tiempo: cuándo, si no es lo que recibe la acción" : "igual en nominativo y en acusativo");
     if (/^στ/.test(a)) return h + "acusativo, porque va con «σε» (" + art + " = σε + " + art.slice(1) + ")";
     if (/^(του|της|των|ενος|μιας)$/.test(a)) return h + "genitivo: de quién";
-    if (E_PREP[prev]) return h + "acusativo, porque va después de «" + prev + "»";
+    if (E_PREP[prev] && !/^(ο|η|οι|ενας)$/.test(a)) return h + "acusativo, porque va después de «" + prev + "»";   // («μετά ο Σόλων…»: ahí μετά es «después», y no manda)
     if (/^(ο|η|οι|ενας)$/.test(a)) return h + "nominativo: quién lo hace o qué es";
     if (/^(τον|την|τη|τους|τις|εναν)$/.test(a)) return h + "acusativo: lo que recibe la acción";
     return h + "igual en nominativo y en acusativo";
   }
   function eCaso(art, prev) {
     var a = eSin(art);
+    if (/^(ο|η|οι|ενας)$/.test(a)) return "nom";
     if (/^στ/.test(a) || E_PREP[prev] || /^(τον|την|τη|τους|τις|εναν)$/.test(a)) return "ak";
     if (/^(του|της|των|ενος|μιας)$/.test(a)) return "gen";
-    return /^(ο|η|οι|ενας)$/.test(a) ? "nom" : "";
+    return "";
   }
   /* Leer eligiendo (eligiendo.js): ο o τον, η o την (quién hace, quién recibe)
      y στον o στην (el género de lo que sigue). */
@@ -331,16 +362,56 @@
 
     /* Corrección (engine.js grade).  El acento cuenta (πότε ≠ ποτέ): el que
        falta es «casi»; uno en otra sílaba es otra palabra (strictMarks).
-       Las mayúsculas no cuentan.  La sigma final (ς) y la otra (σ) son la
-       misma letra, y el signo de pregunta griego (;) vale como «?». */
+       Las mayúsculas no cuentan.  Poner o sacar la -ς o la -ν del final, o
+       cambiar la terminación, es gramática (el caso), nunca un error de
+       tipeo; tampoco pasar de un tema al otro (typoIsGrammar).  La sigma final (ς) y la otra (σ) son la misma
+       letra, y el signo de pregunta griego (;) vale como «?». */
     grade: {
       strictMarks: true, graveIsGrammar: false, hyphen: false,
-      norm: function (s) { return s.replace(/ς/g, "σ").replace(/\u037e/g, ";").replace(/\?/g, ";").replace(/\u00b5/g, "μ"); },
+      norm: function (s) { return s.replace(/(^|\s)'\s+(?=\S)/g, "$1'").replace(/ς/g, "σ").replace(/\u037e/g, ";").replace(/\?/g, ";").replace(/\u00b5/g, "μ"); },
       typoIsGrammar: function (given, want) {
+        given = sola(given); want = sola(want);
         if (CLOSED[given] || CLOSED[want]) return true;
+        given = llana(given); want = llana(want);
+        if (given === want) return false;                            // only the accent
+        if (otroTema(given, want)) return true;                      // θα γράφω / θα γράψω
+        // the case is the last letter: άντρας / άντρα, χυμός / χυμό, τον / το
+        if (/^[σν]$/.test(given.slice(want.length)) && given.indexOf(want) === 0) return true;
+        if (/^[σν]$/.test(want.slice(given.length)) && want.indexOf(given) === 0) return true;
         var i = 0;
         while (i < given.length && i < want.length && given[i] === want[i]) i++;
-        return i >= 3 && ENDING.test(given.slice(i)) && ENDING.test(want.slice(i));
+        // and back, for the endings that begin the same: γιατρ-ός / γιατρ-ούς
+        for (; i >= 3; i--) if (ENDING.test(given.slice(i)) && ENDING.test(want.slice(i))) return true;
+        return false;
+      }
+    },
+
+    /* Lo mismo en otro orden o escrito de otra manera (orden.js).  En griego lo que se
+       sabe quién lo hace por el artículo se puede cambiar de lugar; y hay palabras con dos
+       escrituras: εφτά y επτά, χτες y χθες, la -ν que se escribe o no. */
+    orden: {
+      art: "ο η το οι τα τον την τη του της των τους τις ένας μία μια ένα έναν ενός μιας κάθε",
+      prep: "σε με από για προς χωρίς μέχρι στο στον στη στην στους στις στα του της κατά",
+      adv: "χθες χτες σήμερα αύριο τώρα πάντα συχνά εδώ εκεί ποτέ συνήθως μετά νωρίς αργά απόψε μεθαύριο μερικές ύστερα",
+      tiempo: "κάθε όλη όλο χθες αύριο σήμερα",
+      une: "δεν δε μην μη θα να ας πολύ πιο πρέπει σαν",
+      nexo: "και κι αλλά όμως ότι πως που αν όταν γιατί επειδή ή ούτε είτε να αφού ώστε μόλις όπου όπως όσο",
+      clit: "μου σου του της μας σας τους",
+      verbos: "είμαι είσαι είναι είμαστε είστε ήμουν ήσουν ήταν ήμασταν ήσασταν",
+      par: function (a, b, sig) {
+        for (var i = 0; i < DOBLES.length; i++) if (DOBLES[i].indexOf(a) >= 0 && DOBLES[i].indexOf(b) >= 0) return { nota: "" };
+        // ξυπνάω / ξυπνώ, μιλάει / μιλά, μιλάμε / μιλούμε: el mismo verbo, las dos formas
+        var B1 = [["αω", "ω"], ["αει", "α"], ["αμε", "ουμε"], ["ανε", "ουν"], ["ανε", "αν"], ["αν", "ουν"]];
+        for (i = 0; i < B1.length; i++) for (var z = 0; z < 2; z++) {
+          var f = B1[i][z], g = B1[i][1 - z];
+          if (a.slice(-f.length) === f && b.slice(-g.length) === g && a.length - f.length > 1 && a.slice(0, -f.length) === b.slice(0, -g.length) && B1V[a.slice(0, -f.length)]) return { nota: "" };
+        }
+        var x = a.replace(/ν$/, ""), y = b.replace(/ν$/, ""), fuerte = /^([αεηιουωκπτξψ]|γκ|μπ|ντ|τσ|τζ)/.test(sig);
+        if (x !== y || a === b || !sig) return null;
+        if (/^(τη|στη|δε|μη|αυτη)$/.test(x)) return fuerte && !/ν$/.test(a) ? { casi: true, nota: "Delante de vocal o de κ, π, τ, ξ, ψ se escribe con *-ν*." } : { nota: "La *-ν* del final se escribe delante de vocal o de κ, π, τ, ξ, ψ; delante de las demás se puede dejar." };
+        // το σταθμό: many write it; the -ν is what tells it from the neuter
+        if (/^(το|στο|ενα|αυτο)$/.test(x) && /ν$/.test(b) && !fuerte) return { casi: true, nota: "Con un masculino va con *-ν*: así no se confunde con el neutro." };
+        return null;
       }
     },
 
@@ -428,6 +499,11 @@
     /* Distractors that test the rule, not the eye (drills.js wordVariants). */
     // Las opciones de un ejercicio (js/rivales.js): formas que compiten.
     rivals: {
+      own: {
+        // the genitive is what is asked: not the article of the first word
+        "el15-014": ["το νοίκι το διαμέρισμα", "το νοίκι του διαμέρισμα", "του νοικιού το διαμέρισμα"],
+        "el03-014": ["η", "το"]
+      },
       gender: [["οσ", "η"], ["οσ", "α"], ["οι", "εσ"]], me: /(^|[^\u0370-\u03ff])(είμαι|είσαι|είμαστε|είστε|ήμουν|ήσουν|ήμασταν|ήσασταν|νιώθω|έγινα)([^\u0370-\u03ff]|$)/,
       endings: ["ματων", "ματοσ", "ματα", "ουμε", "ετε", "ουν", "ουσ", "ων", "οσ", "ου", "οι", "ησ", "εσ", "ασ", "αν", "εισ", "ει", "αμε", "ατε", "η", "α", "ο", "ε", "ω", "ι"],
       pairs: [["με", "χωρίς"], ["σε", "από"], ["για", "από"], ["όταν", "αν"], ["αλλά", "και"], ["που", "ότι", "πως"], ["επειδή", "παρόλο που"], ["δεν", "μην"], ["πολύ", "πολλά", "πολλοί", "πολλές"], ["πολύς", "πολλή", "πολύ"], ["ακόμα", "ήδη"], ["κάποιος", "κανένας"], ["πού", "πώς", "πότε"]],

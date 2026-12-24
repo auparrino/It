@@ -166,7 +166,7 @@
       // Three places (4.0): the path of the week, the library with everything, and the profile
       tabs: [["oggi", "🧭", "Δρόμος"], ["biblio", "📚", "Βιβλιοθήκη"], ["io", "👤", "Εγώ"]],
       // The steps of the path (docs/js/camino.js)
-      steps: { leccion: "Μάθημα", palabras: "Λέξεις", practica: "Εξάσκηση", duelo: "Μονομαχία", historia: "Η ιστορία", leer: "Διάβασμα", escucha: "Ακρόαση", escribir: "Γράψιμο", dilema: "Το δίλημμα", repaso: "Επανάληψη", jefe: "Η δοκιμασία" },
+      steps: { leccion: "Μάθημα", palabras: "Λέξεις", practica: "Εξάσκηση", duelo: "Μονομαχία", caso: "Η υπόθεση", enigma: "Ο γρίφος", enredo: "Ο κόμπος", historia: "Η ιστορία", leer: "Διάβασμα", escucha: "Ακρόαση", escribir: "Γράψιμο", dilema: "Το δίλημμα", repaso: "Επανάληψη", jefe: "Η δοκιμασία" },
       // The training of every week and the readings (app.js allMaterialCard).
       allTabs: [["frasi", "⛵", "Εξάσκηση"], ["leggi", "📖", "Διάβασμα"]],
       allDesc: { frasi: "la práctica de todas las semanas: palabras, repaso y lo que ya viste",

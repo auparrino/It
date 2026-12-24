@@ -101,6 +101,8 @@
     var c = String(d.caso || "").toLowerCase();
     return /^dos casos/.test(c) ? RIGE[1] : /^(siempre )?dativo/.test(c) ? RIGE[2] : /^(siempre )?acusativo/.test(c) ? RIGE[3] : /^genitivo|^(siempre )?genitivo/.test(c) ? RIGE[4] : RIGE[5];
   }
+  // Its picture, the same as in the keys (vinetas.js).
+  function dibujo(d) { return d.vin && root.Vinetas ? root.Vinetas.verbo(d.vin, "prv") : ""; }
   function lista() {
     var wk = week(), junta = L.some(function (d) { return d.week <= wk && (d.junta || []).length; });
     return '<button class="btn ghost" id="prback">← ' + esc(H.back()) + "</button><h1>Preposiciones</h1>" +
@@ -109,7 +111,7 @@
       '<div class="filas prs">' + L.slice().sort(function (a, b) { return RIGE.indexOf(rige(a)) - RIGE.indexOf(rige(b)); }).map(function (d, i, all) {
         var g = rige(d), h = g && (!i || rige(all[i - 1]) !== g) ? '<h2 class="sec prs-h">' + esc(g) + "</h2>" : "";
         var open = d.week <= wk, b = best(d.p);
-        return h + '<button class="fila" ' + (open ? 'data-prep="' + esc(d.p) + '"' : "disabled") + '><b class="prp" lang="' + esc(H.tts()) + '">' + esc(d.p) + "</b><span><b>" + esc(d.es) + "</b><small>" + mk(d.idea) + "</small></span><i>" +
+        return h + '<button class="fila" ' + (open ? 'data-prep="' + esc(d.p) + '"' : "disabled") + '><b class="prp' + (/[^\s\/,]{8}/.test(d.p) ? " larga" : "") + '" lang="' + esc(H.tts()) + '">' + esc(d.p) + dibujo(d) + "</b><span><b>" + esc(d.es) + "</b><small>" + mk(d.idea) + "</small></span><i>" +
           (open ? (b != null ? b + " %" : "") : "semana " + d.week) + "</i></button>";
       }).join("") + "</div>";
   }
@@ -126,7 +128,7 @@
       if (ids.length && (root.MAPAS_DATA.week || 1) <= wk) fig = root.Mapas.figure(ids);
     }
     return '<button class="btn ghost" id="prlist">← Todas</button>' +
-      '<h1 class="prh"><span lang="' + esc(H.tts()) + '">' + esc(d.p) + "</span> <small>" + esc(d.es) + "</small></h1>" +
+      '<h1 class="prh">' + (fig ? "" : dibujo(d)) + '<span lang="' + esc(H.tts()) + '">' + esc(d.p) + "</span> <small>" + esc(d.es) + "</small></h1>" +
       '<p class="lead">' + mk(d.idea) + "</p>" + (d.caso ? '<p class="prcaso">' + mk(d.caso) + "</p>" : "") +
       ((d.junta || []).length ? '<section class="blk fus"><h2>Se junta con el artículo</h2><p class="fus-r" id="fusr" aria-live="polite"><b class="pz">' + esc(d.p) + '</b><i>+</i><b class="pz va">?</b><i>=</i><b class="pz ok">…</b></p>' +
         '<div class="chips">' + d.junta.map(function (j, k) { return '<button class="tab" data-fus="' + k + '" lang="' + esc(H.tts()) + '">' + esc(j[0]) + "</button>"; }).join("") + "</div></section>" : "") +

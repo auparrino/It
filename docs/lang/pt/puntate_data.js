@@ -37,14 +37,16 @@
                  lixo: "basura", tábuas: "tablas (ahí se clavaban los avisos)", impostos: "impuestos", magro: "flaco", barba: "barba", túnica: "túnica",
                  povo: "pueblo, gente", estradas: "caminos, rutas", estrada: "camino, ruta", prisão: "cárcel", armas: "armas", conselheiro: "consejero (el que da consejos)" },
         questions: [
-          ["¿Qué arde en la fogata?", ["las tablas con los impuestos nuevos", "la basura de la feria", "los libros de la iglesia"], "las tablas con los impuestos nuevos"],
-          ["¿Cómo es el Conselheiro?", ["flaco, de barba larga y túnica azul", "joven, con uniforme y armas buenas", "rico, con una casa en la plaza"], "flaco, de barba larga y túnica azul"],
-          ["¿Qué orden tienen los policías?", ["meter preso al Conselheiro", "cobrar los impuestos en la feria", "apagar el fuego de la plaza"], "meter preso al Conselheiro"]
+          ["¿Qué arde en la fogata?", ["unas tablas con impuestos", "la basura que dejó la feria", "las armas de la policía"], "unas tablas con impuestos"],
+          ["¿Cómo es el Conselheiro?", ["flaco y de barba muy larga", "flaco, siempre a caballo", "joven, con buenas armas"], "flaco y de barba muy larga"],
+          ["¿Qué orden tienen los policías?", ["cobrar los impuestos nuevos", "meter preso al Conselheiro", "echar al grupo de la feria"], "meter preso al Conselheiro"]
         ],
         vf: [
           ["A praça está cheia porque é dia de feira.", "verdadeiro"],
-          ["No grupo do Conselheiro há 30 pessoas.", "falso"],
-          ["O Conselheiro tem dois filhos.", "não se diz"]
+          ["No grupo do Conselheiro há 30 pessoas.", "falso", "São umas 200 pessoas"],
+          ["O Conselheiro tem dois filhos.", "não se diz"],
+          ["O Conselheiro tem mais de sessenta anos.", "verdadeiro"],
+          ["As armas do grupo do Conselheiro são novas.", "não se diz"]
         ],
         hunt: { label: "Tocá las contracciones con artículo (da, no, ao, nas, do, na)", targets: ["da", "no", "ao", "nas", "do", "na"] },
         guess: { q: "¿Cómo termina el encuentro de Masseté?", options: ["la policía se lleva preso al Conselheiro", "los policías salen corriendo", "los dos grupos llegan a un acuerdo"], right: 1 },
@@ -63,14 +65,16 @@
                  sino: "campana", cheia: "llena", "ex-escravos": "exesclavos", milhares: "miles", terra: "tierra", cachaça: "aguardente de caña", delegado: "comisario", vaqueiros: "vaqueros, peones de a caballo",
                  dono: "dueño", arcebispo: "arzobispo", relatório: "informe", frade: "fraile", imposto: "impuesto", inimigos: "enemigos", guerra: "guerra" },
         questions: [
-          ["¿Quién vive en Canudos?", ["vaqueros, indígenas y exesclavos", "dueños de estancias con sus hijos", "frailes italianos y policías"], "vaqueros, indígenas y exesclavos"],
-          ["¿Qué problema tienen los dueños de las estancias?", ["se quedan sin trabajadores", "se quedan sin agua", "se quedan sin iglesia"], "se quedan sin trabajadores"],
-          ["¿Cuánta gente hay en Canudos?", ["miles, pero no se sabe cuántos", "unas doscientas personas", "exactamente cinco mil"], "miles, pero no se sabe cuántos"]
+          ["¿Quién vive en Canudos?", ["vaqueros, indígenas y exesclavos", "estancieros y sus vaqueros", "frailes, vaqueros y comisarios"], "vaqueros, indígenas y exesclavos"],
+          ["¿Qué problema tienen los dueños de las estancias?", ["no tienen agua del río", "no tienen escuela ni iglesia", "no tienen trabajadores"], "no tienen trabajadores"],
+          ["¿Cuánta gente hay en Canudos?", ["miles, sin un número seguro", "cinco mil, según el fraile", "unas doscientas, como antes"], "miles, sin un número seguro"]
         ],
         vf: [
           ["As casas de Canudos são de barro.", "verdadeiro"],
-          ["Em Canudos há um delegado.", "falso"],
-          ["O sino da igreja é muito grande.", "não se diz"]
+          ["Em Canudos há um delegado.", "falso", "não há delegado, não há dono"],
+          ["O sino da igreja é muito grande.", "não se diz"],
+          ["As casas de Canudos têm duas portas.", "falso", "com uma porta só"],
+          ["Canudos está longe do rio.", "falso", "perto do rio Vaza-Barris"]
         ],
         hunt: { label: "Tocá las contracciones con em (num, numa, no, na, nas)", targets: ["num", "numa", "no", "na", "nas"] },
         guess: { q: "¿Qué va a encender la guerra?", options: ["la muerte de un cura", "un robo de ganado", "un pedido de madera"], right: 2 },
@@ -88,14 +92,16 @@
                  boato: "rumor", estrada: "camino, ruta", furiosos: "furiosos", atrás: "(atrás de) en busca de", nervosa: "nerviosa", juiz: "juez", inimigo: "enemigo",
                  manda: "manda", resposta: "respuesta", soldados: "soldados", tenente: "teniente", prontos: "listos", vazia: "vacía" },
         questions: [
-          ["¿Por qué la iglesia nueva no tiene techo?", ["porque la madera pagada no llega", "porque no hay plata para la madera", "porque los hombres están en la guerra"], "porque la madera pagada no llega"],
-          ["¿Qué contesta el gobernador al primer telegrama?", ["que un rumor no alcanza para mandar una tropa", "que la madera sale en el próximo tren", "que el juez tiene que ir a Canudos"], "que un rumor no alcanza para mandar una tropa"],
-          ["¿Qué ven los soldados en el camino?", ["nada: el camino está vacío", "a cien hombres furiosos", "un carro con la madera"], "nada: el camino está vacío"]
+          ["¿Por qué la iglesia nueva no tiene techo?", ["porque falta pagar la madera", "porque las paredes son bajas", "porque la madera no llega"], "porque la madera no llega"],
+          ["¿Qué contesta el gobernador al primer telegrama?", ["que la tropa sale en tren", "que el juez espere dos días", "que un rumor no es un motivo"], "que un rumor no es un motivo"],
+          ["¿A quién encuentran los soldados en el camino?", ["a unos hombres furiosos", "a nadie, durante días", "a la gente con la madera"], "a nadie, durante días"]
         ],
         vf: [
           ["A madeira já está paga.", "verdadeiro"],
-          ["As árvores perto de Canudos são altas.", "falso"],
-          ["O tenente é um homem muito jovem.", "não se diz"]
+          ["As árvores perto de Canudos são altas.", "falso", "As árvores ali são baixas e finas"],
+          ["O tenente é um homem muito jovem.", "não se diz"],
+          ["A igreja nova tem paredes, mas não tem teto.", "verdadeiro"],
+          ["O juiz não é amigo do Conselheiro.", "verdadeiro"]
         ],
         hunt: { label: "Tocá los adjetivos en plural", targets: ["altas", "grossas", "baixas", "finas", "furiosos", "prontos"], neutral: ["dois", "uns"] },
         guess: { q: "¿Qué hace el teniente, con cien hombres y ningún enemigo a la vista?", options: ["sale con la tropa hacia Canudos", "se vuelve a la capital en el mismo tren", "busca la madera y la manda al pueblo"], right: 0 },
@@ -114,14 +120,16 @@
                  estranha: "rara", vazias: "vacías", moradores: "vecinos, habitantes", dormem: "duermen", madrugada: "madrugada", lenta: "lenta", cruz: "cruz",
                  madeira: "madera", bandeira: "bandera", centenas: "cientos", foices: "hoces", armas: "armas", arma: "arma", exército: "ejército" },
         questions: [
-          ["¿Cómo están las casas del pueblo la noche del 20?", ["oscuras y vacías", "llenas de soldados del Conselheiro", "abiertas y con música"], "oscuras y vacías"],
-          ["¿Qué llevan los hombres del Conselheiro?", ["una cruz, una bandera, santos y armas viejas", "uniformes nuevos y cañones", "la madera para la iglesia"], "una cruz, una bandera, santos y armas viejas"],
+          ["¿Cómo están las casas del pueblo la noche del 20?", ["oscuras y con familias", "oscuras y vacías", "abiertas y con música"], "oscuras y vacías"],
+          ["¿Qué llevan los hombres del Conselheiro?", ["una bandera y armas nuevas", "madera para el techo y santos", "una cruz, santos y armas viejas"], "una cruz, santos y armas viejas"],
           ["¿Cómo encuentra esa madrugada a los soldados?", ["en la cama, muchos sin uniforme", "en la plaza, listos para pelear", "en el camino, lejos del pueblo"], "en la cama, muchos sin uniforme"]
         ],
         vf: [
           ["Uauá tem duas ruas e uma praça.", "verdadeiro"],
-          ["A música é rápida e alegre.", "falso"],
-          ["A cruz é da igreja velha de Canudos.", "não se diz"]
+          ["A música é rápida e alegre.", "falso", "É lenta e triste, como uma música de igreja"],
+          ["A cruz é da igreja velha de Canudos.", "não se diz"],
+          ["Os soldados estão na estrada há dois dias.", "falso", "estão na estrada há uma semana"],
+          ["Na praça de Uauá há uma igreja.", "não se diz"]
         ],
         hunt: { label: "Tocá los adjetivos femeninos en -a, -as", targets: ["seca", "pequena", "estranha", "escuras", "vazias", "lenta", "vermelha", "velhas"], neutral: ["uma", "duas"] },
         guess: { q: "¿Cómo termina la pelea de Uauá?", options: ["los soldados se rinden en la cama, sin pelear", "los dos grupos rezan juntos y no hay pelea", "los soldados se quedan con el pueblo, pero se van"], right: 2 },
@@ -140,14 +148,16 @@
                  canhão: "cañón", descansar: "descansar", caminho: "camino", atacar: "atacar", gritam: "gritan", jogam: "tiran", chão: "suelo",
                  tiros: "tiros", cartões: "tarjetas", brinca: "bromea", param: "paran", poeira: "polvo", esconde: "esconde", sino: "campana" },
         questions: [
-          ["¿Qué cambia el coronel del plan?", ["atacar ese mismo día, sin descansar", "volver a Juazeiro por más soldados", "esperar a la noche para atacar"], "atacar ese mismo día, sin descansar"],
-          ["¿Qué son las «tarjetas de visita» del coronel?", ["dos tiros de cañón", "dos cartas para el Conselheiro", "dos soldados con una bandera"], "dos tiros de cañón"],
+          ["¿Qué cambia el coronel del plan?", ["descansar antes de atacar", "atacar ese mismo día", "almorzar antes de salir"], "atacar ese mismo día"],
+          ["¿Qué son las «tarjetas de visita» del coronel?", ["dos soldados con bandera", "dos tiros de cañón", "dos mochilas en el suelo"], "dos tiros de cañón"],
           ["¿Qué se oye debajo del polvo?", ["la campana de la iglesia", "los gritos de los soldados", "la voz del Conselheiro"], "la campana de la iglesia"]
         ],
         vf: [
           ["O coronel chega com quatro canhões.", "verdadeiro"],
-          ["Os soldados descansam um dia no caminho.", "falso"],
-          ["O coronel fala com o Conselheiro por carta.", "não se diz"]
+          ["Os soldados descansam um dia no caminho.", "falso", "o coronel reúne os oficiais e muda o plano: hoje eles almoçam em Canudos"],
+          ["O coronel fala com o Conselheiro por carta.", "não se diz"],
+          ["Canudos tem duas igrejas.", "verdadeiro"],
+          ["O tenente volta para Juazeiro sem feridos.", "falso", "o tenente volta para Juazeiro com os feridos"]
         ],
         hunt: { label: "Tocá los verbos regulares en presente (tercera persona)", targets: ["dura", "ficam", "volta", "marcham", "voltam", "chama", "chega", "reúne", "muda", "almoçam", "gritam", "jogam", "brinca", "param", "aparece", "atacam", "esconde", "responde", "toca"] },
         guess: { q: "¿Qué pasa después de la campana?", options: ["los soldados entran al pueblo, y ahí empieza el problema", "el pueblo se rinde antes de que caiga la noche", "el coronel frena y rodea el pueblo con paciencia"], right: 0 },
@@ -167,14 +177,16 @@
                  derrota: "derrota", acusam: "acusan", joga: "tira", móveis: "muebles", queima: "quema", fogueira: "fogata", acredita: "cree",
                  guerra: "guerra" },
         questions: [
-          ["¿Por qué los cañones ya no ayudan?", ["porque los propios soldados están en el pueblo", "porque se quedan sin balas", "porque el coronel se rinde"], "porque los propios soldados están en el pueblo"],
-          ["¿Qué gana Canudos con la derrota del ejército?", ["armas nuevas y cañones", "la madera para la iglesia", "dinero de los monárquicos"], "armas nuevas y cañones"],
-          ["¿Cómo explican los diarios la derrota?", ["con un plan de los monárquicos contra la República", "con los errores del coronel", "con el calor y el cansancio"], "con un plan de los monárquicos contra la República"]
+          ["¿Por qué los cañones ya no ayudan?", ["porque hay soldados en el pueblo", "porque los tiene la gente de Canudos", "porque se quedan sin balas"], "porque hay soldados en el pueblo"],
+          ["¿Qué gana Canudos con la derrota del ejército?", ["la madera para la iglesia", "armas nuevas y cañones", "un mapa de los soldados"], "armas nuevas y cañones"],
+          ["¿Cómo explican los diarios la derrota?", ["con un plan contra la República", "con armas de otro país", "con los errores del coronel"], "con un plan contra la República"]
         ],
         vf: [
           ["O coronel morre de madrugada.", "verdadeiro"],
-          ["Euclides da Cunha conhece bem Canudos.", "falso"],
-          ["O artigo de Euclides vende muitos jornais.", "não se diz"]
+          ["Euclides da Cunha conhece bem Canudos.", "falso", "Só há um problema: ele não conhece Canudos"],
+          ["O artigo de Euclides vende muitos jornais.", "não se diz"],
+          ["O engenheiro tem amigos monarquistas.", "não se diz"],
+          ["O coronel tem uma filha no Rio.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos regulares en plural (terminan en -am, -em)", targets: ["entram", "ajudam", "correm", "abandonam", "acusam"] },
         guess: { q: "Un diario manda a Euclides a la guerra. ¿Quién le va a dar la respuesta que no espera?", options: ["un espía extranjero", "un chico de catorce años", "un ministro del emperador"], right: 1 },
@@ -195,14 +207,16 @@
                  armas: "armas", ajuda: "ayuda", estrangeira: "extranjera", começo: "comienzo", lutas: "peleas", soldados: "soldados", milagres: "milagros", promete: "promete",
                  alma: "alma", resposta: "respuesta", inesperada: "inesperada", canhão: "cañón", sino: "campana", matadeira: "«la que mata»" },
         questions: [
-          ["Según Agostinho, ¿cuándo llegan las armas nuevas?", ["después de las peleas con los soldados", "antes de la guerra, desde otro país", "con la madera, desde Juazeiro"], "después de las peleas con los soldados"],
-          ["¿Qué promete el Conselheiro a los que mueren?", ["salvarles el alma", "volver a la vida", "la vuelta del rey"], "salvarles el alma"],
-          ["¿Qué le parece esa respuesta a Euclides?", ["del todo inesperada", "una mentira", "poco importante"], "del todo inesperada"]
+          ["Según Agostinho, ¿cuándo llegan las armas nuevas?", ["antes de la guerra, de afuera", "después de pelear con los soldados", "al comienzo, con el Conselheiro"], "después de pelear con los soldados"],
+          ["¿Qué promete el Conselheiro a los que mueren?", ["salvarles la vida", "curarles las heridas", "salvarles el alma"], "salvarles el alma"],
+          ["¿Qué le parece esa respuesta a Euclides?", ["difícil de creer", "igual a la de los diarios", "del todo inesperada"], "del todo inesperada"]
         ],
         vf: [
           ["Agostinho não conhece milagres do Conselheiro.", "verdadeiro"],
-          ["O menino não quer responder.", "falso"],
-          ["Agostinho sabe ler e escrever.", "não se diz"]
+          ["O menino não quer responder.", "falso", "O menino responde a tudo, na frente de muita gente"],
+          ["Agostinho sabe ler e escrever.", "não se diz"],
+          ["Para o menino, não há ajuda estrangeira.", "verdadeiro"],
+          ["Euclides dá comida ao menino.", "não se diz"]
         ],
         hunt: { label: "Tocá los verbos irregulares en presente (de trazer, querer, fazer, vir, dizer, ler)", targets: ["traz", "quer", "faz", "vêm", "diz", "lê"] },
         guess: { q: "¿Qué pasa con la campana?", options: ["los soldados la bajan y se la llevan a Río", "aguanta el cañón y sigue sonando cada tarde", "vuela por el aire y no suena nunca más"], right: 2 },
@@ -221,14 +235,16 @@
                  ferimento: "herida", doença: "enfermedad", fonte: "fuente (libro, testigo)", soldados: "soldados", caderneta: "libreta", arraial: "caserío, pueblo",
                  redes: "hamacas", baús: "baúles", pálido: "pálido", ruínas: "ruinas", belo: "(Belo Monte) Canudos, para su gente", aguenta: "aguanta", promete: "promete", medo: "miedo" },
         questions: [
-          ["¿De qué muere el Conselheiro?", ["las fuentes no coinciden", "de un tiro de cañón, seguro", "de viejo, en su casa"], "las fuentes no coinciden"],
-          ["¿Qué hay en las casas que ve Euclides?", ["un banco, hamacas y unos baúles", "armas extranjeras y mapas", "camas, mesas y libros"], "un banco, hamacas y unos baúles"],
-          ["¿Qué promete el general?", ["la vida de todos", "agua y comida para un mes", "la madera de la iglesia"], "la vida de todos"]
+          ["¿De qué muere el Conselheiro?", ["de un tiro de cañón", "de hambre, según todos", "no está claro"], "no está claro"],
+          ["¿Qué hay en las casas que ve Euclides?", ["camas, mesas y una libreta", "camas, bancos y armas", "un banco, hamacas y baúles"], "un banco, hamacas y baúles"],
+          ["¿Qué promete el general?", ["la vida de todos", "agua para todos", "la libertad de Beatinho"], "la vida de todos"]
         ],
         vf: [
           ["Euclides consegue ver casas do arraial.", "verdadeiro"],
-          ["No fim de setembro, as pessoas saem do arraial sem problema.", "falso"],
-          ["Beatinho é um velho amigo do general.", "não se diz"]
+          ["No fim de setembro, as pessoas saem do arraial sem problema.", "falso", "os soldados fecham o último caminho. Ninguém mais sai"],
+          ["Beatinho é um velho amigo do general.", "não se diz"],
+          ["Nas casas de Canudos há poucas camas.", "verdadeiro"],
+          ["No fim, falta água em Canudos.", "verdadeiro"]
         ],
         hunt: { label: "Tocá los verbos irregulares en presente (de cair, ouvir, dizer, sair, conseguir, ver, vir)", targets: ["cai", "ouve", "caem", "diz", "sai", "consegue", "vê", "vem"] },
         guess: { q: "¿Quién sale de Canudos con Beatinho?", options: ["los combatientes, uno por uno, con las armas", "mujeres, chicos y unos pocos viejos, con sed", "nadie: los de adentro no dejan salir a la gente"], right: 1 },
@@ -247,14 +263,16 @@
                  rende: "(não se rende) no se rinde", acaba: "se termina", exército: "ejército", queima: "quema", mortos: "muertos", milhares: "miles", imortal: "inmortal",
                  palavra: "palabra", sozinho: "solo" },
         questions: [
-          ["¿Qué pasa con la promesa del general?", ["dura una noche", "se cumple para todos", "nadie la acepta"], "dura una noche"],
-          ["Según Euclides, ¿cuántos quedan al final?", ["cuatro: un viejo, dos hombres y un chico", "cinco mil soldados del Conselheiro", "trescientas mujeres y seis viejos"], "cuatro: un viejo, dos hombres y un chico"],
-          ["¿Qué no cuenta Euclides en el diario?", ["lo que pasa con los presos", "que la República es inmortal", "que hay una guerra en Bahía"], "lo que pasa con los presos"]
+          ["¿Qué pasa con la promesa del general?", ["dura tres días", "se cumple para todos", "dura una noche"], "dura una noche"],
+          ["Según Euclides, ¿cuántos quedan al final?", ["seis viejos y muchas mujeres", "un viejo, dos hombres y un chico", "cinco mil soldados y un preso"], "un viejo, dos hombres y un chico"],
+          ["¿Qué no cuenta Euclides en el diario?", ["el destino de los presos", "el valor de la República", "el lugar de la guerra"], "el destino de los presos"]
         ],
         vf: [
           ["Euclides vai embora no dia três de outubro.", "verdadeiro"],
-          ["Canudos se rende no dia cinco de outubro.", "falso"],
-          ["O menino de sete anos é filho de Beatinho.", "não se diz"]
+          ["Canudos se rende no dia cinco de outubro.", "falso", "Canudos não se rende: acaba"],
+          ["O menino de sete anos é filho de Beatinho.", "não se diz"],
+          ["Beatinho volta com os homens armados.", "falso", "Os homens com armas ficam lá dentro"],
+          ["Euclides vai embora sozinho.", "falso", "ele não viaja sozinho"]
         ],
         hunt: { label: "Tocá los números escritos con letras (sin contar um, uma)", targets: ["trezentas", "seis", "três", "cinco", "quatro", "dois", "mil", "duzentas", "sete"], neutral: ["uma", "umas", "uns", "um", "milhares", "terça-feira"] },
         guess: { q: "¿Qué va a hacer Euclides con lo que calló?", options: ["escribir un libro que acusa al ejército", "contárselo en secreto al presidente", "guardar la libreta y no hablar más"], right: 0 },
@@ -274,14 +292,16 @@
                  luta: "pelea", guerra: "guerra", crime: "crimen", exemplares: "ejemplares", acabam: "se agotan", procura: "busca", favela: "el cerro de Canudos; de este morro de Río viene la palabra «favela»", soldados: "soldados", açude: "embalse, dique",
                  seca: "sequía", baixa: "baja", ruínas: "ruinas", começo: "comienzo", vitória: "victoria", lei: "ley" },
         questions: [
-          ["¿Qué dice el libro que las notas del diario no decían?", ["que no hubo complot y que la guerra fue un crimen", "que Canudos tenía ayuda de otro país", "que el Conselheiro sigue vivo"], "que no hubo complot y que la guerra fue un crimen"],
-          ["¿Quién es Ludgero?", ["el chico de Canudos, ya maestro", "el general de la última expedición", "el dueño del diario"], "el chico de Canudos, ya maestro"],
-          ["¿Dónde está hoy el viejo Canudos?", ["debajo del agua de un embalse", "en el centro de Salvador", "en un museo de São Paulo"], "debajo del agua de un embalse"]
+          ["¿Qué dice el libro que las notas del diario no decían?", ["que no hubo complot", "que Canudos tuvo ayuda de afuera", "que los presos murieron peleando"], "que no hubo complot"],
+          ["¿Quién es Ludgero?", ["un soldado del morro", "aquel chico de Canudos", "un hijo de Euclides"], "aquel chico de Canudos"],
+          ["¿Dónde está hoy el viejo Canudos?", ["debajo de un embalse", "en un morro de Río", "al lado de una cabaña"], "debajo de un embalse"]
         ],
         vf: [
           ["Euclides escreve o livro ao lado de um rio.", "verdadeiro"],
-          ["O livro sai em 1898.", "falso"],
-          ["Ludgero volta a Canudos em 1908.", "não se diz"]
+          ["O livro sai em 1898.", "falso", "Em dezembro de 1902 sai «Os Sertões»"],
+          ["Ludgero volta a Canudos em 1908.", "não se diz"],
+          ["Os primeiros exemplares do livro acabam em pouco tempo.", "verdadeiro"],
+          ["Para o livro, a guerra é uma vitória.", "falso", "a guerra é «um crime»"]
         ],
         hunt: { label: "Tocá los números escritos con letras (sin contar um, uma)", targets: ["seiscentas", "mil", "duzentos", "dois"], neutral: ["um", "uma"] },
         idea: { who: "Euclides da Cunha", title: "Un testigo valiente y equivocado",

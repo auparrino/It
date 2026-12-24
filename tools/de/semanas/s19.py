@@ -45,8 +45,10 @@ WEEK = {
                 "warn": "«Ich bin ein Lehrer» suena raro: con la profesión sola no va artículo. Pero si le agregás un adjetivo, vuelve: *Er ist **ein guter** Koch* (es un buen cocinero).",
                 "tip": "*Was machst du?* puede ser «¿qué estás haciendo?»; para el trabajo es más claro *Was machst du beruflich?*",
                 "q": [
-                    q("«Soy abogada.»", "Ich bin Anwältin.", ["Ich bin Anwältin.", "Ich bin eine Anwältin.", "Ich bin Anwaltin."]),
-                    q("El femenino de *der Koch* es…", "die Köchin", ["die Köchin", "die Kochin", "die Köche"]),
+                    q("«Soy abogada.»", "Ich bin Anwältin.", ["Ich bin Anwältin.", "Ich bin eine Anwältin.", "Ich bin Anwalt."],
+                      why="La profesión va sin artículo, y una mujer es *Anwältin*: *-in* y diéresis. *Anwalt* es el varón."),
+                    q("El femenino de *der Koch* es…", "die Köchin", ["die Köchin", "die Koch", "die Köche"],
+                      why="El femenino suma *-in* y muchas veces diéresis: *Koch, Köchin*. *die Köche* son varios cocineros."),
                 ],
             },
             {
@@ -66,8 +68,10 @@ WEEK = {
                 "warn": "«Trabajo en Siemens» no es «in Siemens»: con el nombre de una empresa va *bei*: *Ich arbeite bei Siemens*. Y *als* no lleva artículo: *als Koch*, no «als ein Koch».",
                 "more": ["*der Chef / die Chefin* = el jefe / la jefa; *der Kollege / die Kollegin* = el compañero / la compañera de trabajo."],
                 "q": [
-                    q("Completá: *Ich arbeite ___ Lehrer.*", "als", ["als", "wie", "bei"]),
-                    q("Completá: *Sie arbeitet ___ Siemens.*", "bei", ["bei", "in", "als"]),
+                    q("Completá: *Ich arbeite ___ Lehrer.*", "als", ["als", "wie", "bei"],
+                      why="«Trabajo de» o «como» es *als*: *als Lehrer*. *wie* compara: trabajo como si fuera uno."),
+                    q("Completá: *Sie arbeitet ___ Siemens.*", "bei", ["bei", "in", "als"],
+                      why="La empresa donde trabajás va con *bei*. *als* es para el oficio (*als Köchin*), e *in*, para el lugar (*in einem Büro*)."),
                 ],
             },
             {
@@ -88,9 +92,12 @@ WEEK = {
                 "warn": "En plural, *ein* no existe; con *meine, keine, deine…* el adjetivo lleva **-en**: *keine guten Ideen*. Sin artículo, otra cosa: *gute Ideen* (lo ves en la parte 3).",
                 "tip": "Mirá la *r* de *der* y la *s* de *das*: reaparecen en el adjetivo cuando el artículo no las tiene: *ein gute**r***, *ein gute**s***.",
                 "q": [
-                    q("Completá: *Das ist ein schwer___ Job.*", "schwerer", ["schwerer", "schwere", "schweres"]),
-                    q("Completá: *Das ist mein neu___ Auto.*", "neues", ["neues", "neue", "neuer"]),
-                    q("Completá: *Das sind keine gut___ Nachrichten.*", "guten", ["guten", "gute", "guter"]),
+                    q("Completá: *Das ist ein schwer___ Job.*", "schwerer", ["schwerer", "schwere", "schweres"],
+                      why="*ein* no muestra que *Job* es masculino, así que lo muestra el adjetivo: *-er*, la *-r* de *der*."),
+                    q("Completá: *Das ist mein neu___ Auto.*", "neues", ["neues", "neue", "neuer"],
+                      why="*mein* no muestra que *Auto* es neutro; lo muestra el adjetivo: *-es*, la *-s* de *das*."),
+                    q("Completá: *Das sind keine gut___ Nachrichten.*", "guten", ["guten", "gute", "guter"],
+                      why="En plural, después de *keine* va siempre *-en*: *keine guten Nachrichten*."),
                 ],
             },
             {
@@ -111,9 +118,12 @@ WEEK = {
                 "warn": "*bei, mit, in* (dónde) piden dativo: «bei eine große Firma» está mal; es *bei **einer großen** Firma*. Y en dativo plural el sustantivo suma *-n* (si no termina ya en *-n* o *-s*): *mit meinen neuen Freunde**n***, *mit den Kinder**n***. Ojo: *der Kollege* suma *-n* también en singular, fuera del nominativo: *mit einem netten Kollege**n*** (la regla, en la semana 13).",
                 "tip": "Regla corta: si el artículo termina en *-em, -er* (dativo) o *-en*, el adjetivo lleva *-en*.",
                 "q": [
-                    q("Completá: *Ich habe einen gut___ Chef.*", "guten", ["guten", "guter", "gutes"]),
-                    q("Completá: *Er arbeitet in einem groß___ Hotel.*", "großen", ["großen", "großes", "großem"]),
-                    q("Completá: *Sie sucht eine neu___ Stelle.*", "neue", ["neue", "neuen", "neuer"]),
+                    q("Completá: *Ich habe einen gut___ Chef.*", "guten", ["guten", "guter", "gutes"],
+                      why="*Chef* es masculino y es el objeto: *einen guten*. La *-en* va en los dos."),
+                    q("Completá: *Er arbeitet in einem groß___ Hotel.*", "großen", ["großen", "großes", "großem"],
+                      why="El hotel es dónde trabaja: dativo, y después de *einem* el adjetivo siempre termina en *-en*."),
+                    q("Completá: *Sie sucht eine neu___ Stelle.*", "neue", ["neue", "neuen", "neuer"],
+                      why="En acusativo el femenino no cambia: *eine neue Stelle*. *neuen* sería para un masculino."),
                 ],
             },
             {
@@ -131,8 +141,10 @@ WEEK = {
                 ],
                 "warn": "El error más común es poner *-e* en esos tres: «ein neue Chef», «ein gute Gehalt». Si hay *ein* sin terminación delante, el adjetivo necesita *-er* o *-es*.",
                 "q": [
-                    q("¿En cuál cambia la terminación respecto de *der/das*?", "ein großes Haus", ["ein großes Haus", "einem großen Haus", "einen großen Garten"]),
-                    q("Completá: *Er ist ein freundlich___ Mensch.*", "freundlicher", ["freundlicher", "freundliche", "freundlichen"]),
+                    q("¿En cuál cambia la terminación respecto de *der/das*?", "ein großes Haus", ["ein großes Haus", "einem großen Haus", "einen großen Garten"],
+                      why="*ein* no dice el género de *Haus*, y el adjetivo sí: *großes*, contra *das große Haus*. En las otras no cambia nada."),
+                    q("Completá: *Er ist ein freundlich___ Mensch.*", "freundlicher", ["freundlicher", "freundliche", "freundlichen"],
+                      why="*Mensch* es masculino y viene después de *ist*: *ein freundlicher Mensch*, con la *-r* de *der*."),
                 ],
             },
             {
@@ -153,9 +165,12 @@ WEEK = {
                 "tip": "Pensá que el artículo «se esconde» en el adjetivo: *(der) gut**er** Wein*, *(dem) mit gut**em** Wein*.",
                 "more": ["Lo mismo pasa detrás de un **número** y de *viele, einige, wenige, mehrere* (muchos, algunos, pocos, varios), que no son artículos: *zwei kleine Kinder, viele nette Leute, mit vielen netten Leuten* (los dos con *-en* en dativo).", "Y en los saludos de carta: *Lieber Peter, Liebe Anna* (masculino *-er*, femenino *-e*), *Liebe Grüße* (plural *-e*), *mit freundlichen Grüßen* (dativo plural *-en*)."],
                 "q": [
-                    q("Completá: *Ich trinke gern heiß___ Tee.*", "heißen", ["heißen", "heißer", "heiße"]),
-                    q("Completá: *Ich esse Brot mit frisch___ Butter.*", "frischer", ["frischer", "frische", "frischen"]),
-                    q("Completá: *Wir haben flexibl___ Arbeitszeiten.*", "flexible", ["flexible", "flexiblen", "flexibler"]),
+                    q("Completá: *Ich trinke gern heiß___ Tee.*", "heißen", ["heißen", "heißer", "heiße"],
+                      why="Sin artículo, el adjetivo toma su terminación: sería *den Tee*, así que *heißen Tee*."),
+                    q("Completá: *Ich esse Brot mit frisch___ Butter.*", "frischer", ["frischer", "frische", "frischen"],
+                      why="*mit* pide dativo, y *Butter* es femenina: sería *der Butter*, así que *frischer Butter*."),
+                    q("Completá: *Wir haben flexibl___ Arbeitszeiten.*", "flexible", ["flexible", "flexiblen", "flexibler"],
+                      why="Plural sin artículo: sería *die Arbeitszeiten*, así que *flexible*. Con *die* delante, sí, *flexiblen*."),
                 ],
             },
             {
@@ -174,8 +189,10 @@ WEEK = {
                     "En el CV alemán suele ir una foto, la fecha de nacimiento y todo en orden cronológico inverso.",
                 ],
                 "q": [
-                    q("Completá: *Wir bieten ein gut___ Gehalt.*", "gutes", ["gutes", "gute", "guten"]),
-                    q("Completá: *Er ___ sich bei einer Bank.* (bewerben)", "bewirbt", ["bewirbt", "bewerbt", "bewerben"]),
+                    q("Completá: *Wir bieten ein gut___ Gehalt.*", "gutes", ["gutes", "gute", "guten"],
+                      why="*Gehalt* es neutro, y *ein* no lo muestra: *ein gutes Gehalt*."),
+                    q("Completá: *Er ___ sich bei einer Bank.* (bewerben)", "bewirbt", ["bewirbt", "bewerbt", "bewerben"],
+                      why="La *e* pasa a *i* con *er*: *er bewirbt sich*. *bewerben* es de *wir* o *sie*."),
                 ],
             },
             {
@@ -197,9 +214,12 @@ WEEK = {
                 "tip": "Pensá en un sustantivo invisible: *ein Deutscher (Mann)*, *eine Deutsche (Frau)*. Por eso se declina igual que *ein deutscher Mann*.",
                 "more": ["Con *alles* va *-e*: *alles Gute* (lo mejor), *alles Neue*.", "Casi todos los demás gentilicios son sustantivos comunes con *-er / -in*: *der Argentinier, die Argentinierin; der Spanier*. *Deutsche* es la gran excepción.", "Los participios hacen lo mismo (*der Angestellte, ein Angestellter*): lo ves en la semana 33."],
                 "q": [
-                    q("Completá: *Paul ist ___.* (alemán)", "Deutscher", ["Deutscher", "Deutsche", "Deutsch"]),
-                    q("«algo nuevo»:", "etwas Neues", ["etwas Neues", "etwas neu", "etwas Neue"]),
-                    q("Completá: *Das ist meine ___.* (parienta, una mujer)", "Verwandte", ["Verwandte", "Verwandter", "Verwandten"]),
+                    q("Completá: *Paul ist ___.* (alemán)", "Deutscher", ["Deutscher", "Deutsche", "Deutsch"],
+                      why="«Alemán», de persona, es un adjetivo con mayúscula: *ein deutscher Mann*, *Deutscher*. *Deutsch* es el idioma."),
+                    q("«algo nuevo»:", "etwas Neues", ["etwas Neues", "etwas neu", "etwas Neue"],
+                      why="Después de *etwas* el adjetivo se vuelve sustantivo neutro: mayúscula y *-es*, *etwas Neues*."),
+                    q("Completá: *Das ist meine ___.* (parienta, una mujer)", "Verwandte", ["Verwandte", "Verwandter", "Verwandten"],
+                      why="Es una mujer: *meine Verwandte*, como *meine neue Freundin*. *Verwandter* es un varón."),
                 ],
             },
         ],
@@ -225,18 +245,18 @@ WEEK = {
     "items": [
         # parte 0 — profesiones y lugares de trabajo
         ch(0, "Elegí la forma correcta.", "«Soy ingeniero.»", "Ich bin Ingenieur.", ["Ich bin Ingenieur.", "Ich bin ein Ingenieur.", "Ich bin der Ingenieur."], "Profesión sola: sin artículo."),
-        ch(0, "Elegí el femenino.", "der Arzt → ?", "die Ärztin", ["die Ärztin", "die Arztin", "die Ärzte"], "*-in* con diéresis: *die Ärztin*. (*die Ärzte* es el plural.)"),
-        ch(0, "Elegí el femenino.", "der Anwalt → ?", "die Anwältin", ["die Anwältin", "die Anwaltin", "die Anwalte"], "*die Anwältin*, con *ä*."),
+        ch(0, "Elegí el femenino.", "der Arzt → ?", "die Ärztin", ["die Ärztin", "die Arzt", "die Ärzte"], "*-in* con diéresis: *die Ärztin*. (*die Ärzte* es el plural.)"),
+        ch(0, "Elegí el femenino.", "der Anwalt → ?", "die Anwältin", ["die Anwältin", "die Anwalt", "die Anwälte"], "*die Anwältin*, con *ä*."),
         ch(0, "Elegí la preposición.", "Ich arbeite ___ Kellner.", "als", ["als", "wie", "bei"], "Profesión: *als*."),
         ch(0, "Elegí la preposición.", "Sie arbeitet ___ BMW.", "bei", ["bei", "in", "als"], "Empresa: *bei*."),
         ch(0, "Elegí la preposición.", "Er arbeitet ___ einem Restaurant.", "in", ["in", "als", "nach"], "Lugar: *in* + dativo."),
         ch(0, "¿Qué significa?", "Was machst du beruflich?", "¿De qué trabajás?", ["¿De qué trabajás?", "¿Qué estás haciendo ahora?", "¿Dónde trabajás?"], "*beruflich* = en lo laboral."),
         ch(0, "Elegí la forma correcta.", "«Es un buen cocinero.»", "Er ist ein guter Koch.", ["Er ist ein guter Koch.", "Er ist guter Koch.", "Er ist ein gute Koch."], "Con adjetivo vuelve el artículo, y *ein* + *-er*."),
         cz(0, "Escribí la preposición.", "Ich arbeite ___ Verkäuferin in einem Supermarkt.", "als", note="*als* + profesión, sin artículo."),
-        cz(0, "Escribí la preposición.", "Mein Vater arbeitet ___ der Post.", "bei", note="*bei der Post*: la empresa, con *bei*."),
+        cz(0, "Escribí la preposición.", "Mein Vater arbeitet ___ der Post. (es la empresa)", "bei", note="*bei der Post*: la empresa, con *bei*."),
         cz(0, "Escribí el femenino.", "Sie ist ___ von Beruf. (cocinera)", "Köchin", note="*der Koch → die Köchin*. " + MAY),
         tr(0, "Soy enfermera.", "Ich bin Krankenpflegerin.", ["Ich bin Krankenpflegerin.", "Ich bin Krankenschwester."], "Sin artículo. (*Krankenschwester* es la palabra tradicional.)"),
-        tr(0, "¿De qué trabaja usted?", "Was sind Sie von Beruf?", ["Was sind Sie von Beruf?", "Was machen Sie beruflich?", "Was ist Ihr Beruf?", "Was arbeiten Sie?", "Als was arbeiten Sie?"], "La pregunta fija: *von Beruf*."),
+        tr(0, "¿De qué trabaja usted?", "Was sind Sie von Beruf?", ["Was sind Sie von Beruf?", "Was machen Sie beruflich?", "Was ist Ihr Beruf?", "Was arbeiten Sie?", "Als was arbeiten Sie?", "Welchen Beruf haben Sie?"], "La pregunta fija: *von Beruf*."),
         tr(0, "Trabajo en una empresa chica.", "Ich arbeite bei einer kleinen Firma.", ["Ich arbeite bei einer kleinen Firma.", "Ich arbeite in einer kleinen Firma."], "*bei* + dativo: *einer kleinen*."),
         ty(0, "Escribí en alemán, con artículo.", "«la profesión»", "der Beruf", note="*Was sind Sie von Beruf?* " + MAY),
         # parte 1 — adjetivo tras ein/kein/mein
@@ -291,10 +311,10 @@ WEEK = {
         # parte 2 — repaso: nicht o kein, y dónde va nicht
         ch(2, "Elegí la negación.", "Ich habe ___ Erfahrung als Koch.", "keine", ["keine", "nicht", "keinen"], "*Erfahrung* sin artículo → *keine Erfahrung*."),
         ch(2, "Elegí la negación normal.", "(No conozco a la jefa.)", "Ich kenne die Chefin nicht.", ["Ich kenne die Chefin nicht.", "Ich kenne keine Chefin.", "Ich nicht kenne die Chefin."], "Objeto con *die* → *nicht* al final. *keine Chefin* = «ninguna jefa»."),
-        tr(2, "Ayer no trabajé en la oficina.", "Gestern habe ich nicht im Büro gearbeitet.", ["Gestern habe ich nicht im Büro gearbeitet.", "Ich habe gestern nicht im Büro gearbeitet."], "*nicht* después del tiempo (*gestern*) y antes del lugar (*im Büro*); el participio cierra."),
+        tr(2, "Ayer no trabajé en la oficina.", "Gestern habe ich nicht im Büro gearbeitet.", ["Gestern habe ich nicht im Büro gearbeitet.", "Ich habe gestern nicht im Büro gearbeitet.", "Gestern arbeitete ich nicht im Büro.", "Ich arbeitete gestern nicht im Büro."], "*nicht* después del tiempo (*gestern*) y antes del lugar (*im Büro*); el participio cierra."),
         ty(2, "Negá la oración con *nicht*.", "Ich habe den Lebenslauf geschickt.", "Ich habe den Lebenslauf nicht geschickt.", note="Después del objeto (*den Lebenslauf*) y antes del participio."),
         # parte 2 — repaso: wo o wohin, hin/her, tiempo sin preposición (semanas 12 y 14)
-        cz(2, "Escribí el artículo.", "Ich stelle den Laptop auf ___ Schreibtisch. (der Schreibtisch)", "den", note="*stellen* = poner: destino (*Wohin?*), acusativo: *auf den Schreibtisch*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Ich stelle den Laptop auf ___ Schreibtisch. (der Schreibtisch)", "den", note="*stellen* = poner: destino (*Wohin?*), acusativo: *auf den Schreibtisch*."),
         ch(2, "Elegí.", "Mein Büro ist ___ dritten Stock.", "im", ["im", "ins", "in den"], "Dónde, sin movimiento: *in* + dativo → *im dritten Stock*."),
         tr(2, "Puse la llave en el cajón.", "Ich habe den Schlüssel in die Schublade gelegt.", ["Ich habe den Schlüssel in die Schublade gelegt.", "Ich habe den Schlüssel in die Schublade getan.", "Ich legte den Schlüssel in die Schublade."], "«Puse en» = destino: *in die Schublade* (acusativo). Después queda: *Der Schlüssel liegt in der Schublade*."),
         ch(2, "Elegí.", "Die Chefin ist in ihrem Büro und ruft: «Kommen Sie bitte ___!»", "rein", ["rein", "raus", "drinnen"], "Ella está adentro y el otro viene hacia ella: *rein* (*herein*). *drinnen* es dónde, no adónde."),

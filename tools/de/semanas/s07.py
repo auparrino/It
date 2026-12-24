@@ -42,8 +42,10 @@ WEEK = {
                 "warn": "En castellano los dos verbos van juntos: «puedo nadar». En alemán se separan: *Ich kann gut schwimmen*, nunca «Ich kann schwimmen gut».",
                 "tip": "El infinitivo no cambia nunca: la persona la marca solo el modal.",
                 "q": [
-                    q("¿Qué oración es correcta?", "Ich kann gut kochen.", ["Ich kann gut kochen.", "Ich kann kochen gut.", "Ich kann gut kocht."]),
-                    q("¿Dónde va el infinitivo?", "al final", ["al final", "en la posición 2", "al principio"]),
+                    q("¿Qué oración es correcta?", "Ich kann gut kochen.", ["Ich kann gut kochen.", "Ich kann kochen gut.", "Ich kann gut kocht."],
+                      why="El verbo modal va segundo y el otro cierra la oración, en infinitivo: *Ich kann gut kochen*."),
+                    q("¿Dónde va el infinitivo?", "al final", ["al final", "en la posición 2", "al principio"],
+                      why="El modal va segundo y el infinitivo cierra: *Ich kann heute nicht kommen*. En castellano van juntos, y de ahí sale el error."),
                 ],
             },
             {
@@ -65,8 +67,10 @@ WEEK = {
                 "warn": "«Er kannt» no existe: *er kann*, igual que *ich kann*. Y con *ich kann* no hay -e: nada de «ich kanne».",
                 "more": ["*Ich kann Deutsch* (sin infinitivo) = sé alemán. Se sobreentiende *sprechen*."],
                 "q": [
-                    q("Completá: *Sie (ella) ___ gut singen.*", "kann", ["kann", "kannt", "können"]),
-                    q("*Ich kann schwimmen* significa…", "Sé nadar.", ["Sé nadar.", "Quiero nadar.", "Tengo que nadar."]),
+                    q("Completá: *Sie (ella) ___ gut singen.*", "kann", ["kann", "kannst", "können"],
+                      why="En los modales, *ich* y *er/sie* son iguales y no llevan *-t*: *sie kann*. *kannst* es de *du*."),
+                    q("*Ich kann schwimmen* significa…", "Sé nadar.", ["Sé nadar.", "Quiero nadar.", "Tengo que nadar."],
+                      why="*können* también es «saber hacer». «Quiero nadar» sería *ich will*, y «tengo que», *ich muss*."),
                 ],
             },
             {
@@ -80,8 +84,10 @@ WEEK = {
                 "warn": "*Du musst nicht kommen* = no hace falta que vengas (si querés, vení). No es «no debés venir». Para prohibir se usa *nicht dürfen* (lo vemos en la parte 2).",
                 "tip": "*muss* tiene doble s (vocal corta): *ich muss, du musst*. Solo el plural vuelve a la *ü*: *wir müssen, ihr müsst*.",
                 "q": [
-                    q("Completá: *Du ___ viel lernen.*", "musst", ["musst", "muss", "müsst"]),
-                    q("*Ich muss nicht kochen* significa…", "No hace falta que cocine.", ["No hace falta que cocine.", "No puedo cocinar.", "Tengo prohibido cocinar."]),
+                    q("Completá: *Du ___ viel lernen.*", "musst", ["musst", "muss", "müsst"],
+                      why="Con *du* va *-st*: *du musst*. *muss* es de *ich* y *er*, y *müsst*, con diéresis, de *ihr*."),
+                    q("*Ich muss nicht kochen* significa…", "No hace falta que cocine.", ["No hace falta que cocine.", "No puedo cocinar.", "Tengo prohibido cocinar."],
+                      why="*nicht müssen* es «no hace falta». Prohibido sería *Ich darf nicht kochen*."),
                 ],
             },
             {
@@ -108,9 +114,12 @@ WEEK = {
                     "*möchte* viene de *mögen*, pero se usa como verbo aparte: *Ich mag Kaffee* = me gusta el café; *Ich möchte einen Kaffee* = quiero un café (ahora).",
                 ],
                 "q": [
-                    q("Completá: *Er ___ Musik machen.* (wollen)", "will", ["will", "willt", "wollt"]),
-                    q("«Me gustan los perros» es…", "Ich mag Hunde.", ["Ich mag Hunde.", "Ich möchte Hunde.", "Ich gern Hunde."]),
-                    q("En el café, ¿qué es más amable?", "Ich möchte einen Tee.", ["Ich möchte einen Tee.", "Ich will einen Tee.", "Ich mag einen Tee."]),
+                    q("Completá: *Er ___ Musik machen.* (wollen)", "will", ["will", "willst", "wollt"],
+                      why="*wollen* con *er* es *er will*, sin *-t*. *willst* es de *du*, y *wollt*, de *ihr*."),
+                    q("«Me gustan los perros» es…", "Ich mag Hunde.", ["Ich mag Hunde.", "Ich möchte Hunde.", "Ich gern Hunde."],
+                      why="Para lo que te gusta en general, *mögen*: *Ich mag Hunde*. *Ich möchte* es «querría»: los estarías pidiendo."),
+                    q("En el café, ¿qué es más amable?", "Ich möchte einen Tee.", ["Ich möchte einen Tee.", "Ich will einen Tee.", "Ich mag einen Tee."],
+                      why="*möchte* es «querría», y suena amable. *will* es «quiero», a secas, y *mag* dice que te gusta, no que lo pedís."),
                 ],
             },
             {
@@ -134,9 +143,12 @@ WEEK = {
                 "warn": "En castellano «poder» sirve para todo. En alemán: si es capacidad o posibilidad, *können*; si es permiso, *dürfen*. *Darf ich…?* es la forma educada de pedir permiso.",
                 "more": ["*man* va con la forma de *er*: *man darf, man muss, man kann*. Es nuestro «se» impersonal o el «uno», y también el «vos» genérico: *Man spricht hier Deutsch* = acá se habla alemán; *Das macht man nicht* = eso no se hace. No lo confundas con *der Mann* (el hombre): *man* va con minúscula y una sola n.", "*Soll ich…?* sirve para ofrecerte: *Soll ich helfen?* = ¿te ayudo?"],
                 "q": [
-                    q("Cartel de prohibido fumar: *Hier ___ man nicht rauchen.*", "darf", ["darf", "muss", "will"]),
-                    q("El médico te dice que tomes agua: *Ich ___ viel Wasser trinken.*", "soll", ["soll", "darf", "will"]),
-                    q("Completá: *Du ___ hier nicht spielen.* (dürfen)", "darfst", ["darfst", "darf", "dürfst"]),
+                    q("Cartel de prohibido fumar: *Hier ___ man nicht rauchen.*", "darf", ["darf", "muss", "will"],
+                      why="Permitido o prohibido es *dürfen*: *darf nicht*. *muss nicht* sería «no hace falta fumar»."),
+                    q("El médico te dice que tomes agua: *Ich ___ viel Wasser trinken.*", "soll", ["soll", "darf", "will"],
+                      why="Es lo que otro quiere que hagas: *sollen*. *darf* sería «tengo permiso», y *will*, «quiero»."),
+                    q("Completá: *Du ___ hier nicht spielen.* (dürfen)", "darfst", ["darfst", "darf", "dürft"],
+                      why="Con *du*, *dürfen* cambia la vocal y suma *-st*: *du darfst*. *darf* es de *ich* y *er*, y *dürft*, de *ihr*."),
                 ],
             },
             {
@@ -152,8 +164,10 @@ WEEK = {
                 "warn": "«Ich kann singen nicht» está mal: el infinitivo es lo último de todo, también detrás de *nicht*.",
                 "tip": "Si empezás con el tiempo, el modal sigue segundo y el sujeto va detrás: *Heute kann ich nicht kommen*.",
                 "q": [
-                    q("¿Qué oración es correcta?", "Heute kann ich nicht kommen.", ["Heute kann ich nicht kommen.", "Heute ich kann nicht kommen.", "Heute kann ich kommen nicht."]),
-                    q("Completá: *___ du tanzen?* (können)", "Kannst", ["Kannst", "Kann", "Könnt"]),
+                    q("¿Qué oración es correcta?", "Heute kann ich nicht kommen.", ["Heute kann ich nicht kommen.", "Heute ich kann nicht kommen.", "Heute kann ich kommen nicht."],
+                      why="*Heute* va primero, el modal segundo, y *nicht* justo antes del infinitivo, que cierra."),
+                    q("Completá: *___ du tanzen?* (können)", "Kannst", ["Kannst", "Kann", "Könnt"],
+                      why="Con *du* es *kannst*, también en la pregunta. *Kann* es de *ich* o *er*, y *Könnt*, de *ihr*."),
                 ],
             },
             {
@@ -169,8 +183,10 @@ WEEK = {
                 "warn": "*Was ist dein Hobby?* existe, pero los alemanes preguntan más *Was machst du gern?* o *Was machst du in der Freizeit?*",
                 "tip": "*gern* dice que algo te gusta; *können* dice que sabés hacerlo. *Ich singe gern, aber ich kann nicht gut singen* = me gusta cantar, pero no canto bien.",
                 "q": [
-                    q("«Me gusta nadar» es…", "Ich schwimme gern.", ["Ich schwimme gern.", "Ich kann schwimmen.", "Ich will schwimmen."]),
-                    q("*Ich muss jetzt nach Hause* significa…", "Ahora me tengo que ir a casa.", ["Ahora me tengo que ir a casa.", "Ahora puedo ir a casa.", "Ahora tengo que quedarme en casa."]),
+                    q("«Me gusta nadar» es…", "Ich schwimme gern.", ["Ich schwimme gern.", "Ich kann schwimmen.", "Ich will schwimmen."],
+                      why="«Me gusta» + verbo se dice con *gern*: *Ich schwimme gern*. *Ich kann schwimmen* es «sé nadar»."),
+                    q("*Ich muss jetzt nach Hause* significa…", "Ahora me tengo que ir a casa.", ["Ahora me tengo que ir a casa.", "Ahora puedo ir a casa.", "Ahora tengo que quedarme en casa."],
+                      why="*muss* es «tengo que». *nach Hause* ya dice que vas a tu casa: por eso no hace falta *gehen*."),
                 ],
             },
             {
@@ -195,9 +211,12 @@ WEEK = {
                 "warn": "«Sé nadar» no es «Ich weiß schwimmen»: una habilidad va con *können*. Y «Conozco a Anna» no es «Ich weiß Anna»: personas y lugares van con *kennen*. Ojo también con «er weißt»: es *er weiß*, sin -t, como *er kann*.",
                 "tip": "Preguntate qué viene después: ¿un infinitivo (nadar, cocinar)? → *können*. ¿Una persona, un lugar, una cosa conocida? → *kennen*. ¿Un dato o una pregunta (*wo, wann, ob*)? → *wissen*.",
                 "q": [
-                    q("Completá: *Er ___ die Antwort.*", "weiß", ["weiß", "weißt", "wisst"]),
-                    q("«Conozco a tu hermano» es…", "Ich kenne deinen Bruder.", ["Ich kenne deinen Bruder.", "Ich weiß deinen Bruder.", "Ich kann deinen Bruder."]),
-                    q("«¿Sabés cocinar?» es…", "Kannst du kochen?", ["Kannst du kochen?", "Weißt du kochen?", "Kennst du kochen?"]),
+                    q("Completá: *Er ___ die Antwort.*", "weiß", ["weiß", "weißt", "wisst"],
+                      why="*wissen* se conjuga como un modal: *er weiß*, sin *-t*. *weißt* es de *du*, y *wisst*, de *ihr*."),
+                    q("«Conozco a tu hermano» es…", "Ich kenne deinen Bruder.", ["Ich kenne deinen Bruder.", "Ich weiß deinen Bruder.", "Ich kann deinen Bruder."],
+                      why="Conocer a alguien es *kennen*. *wissen* es saber un dato, y *können*, saber hacer algo."),
+                    q("«¿Sabés cocinar?» es…", "Kannst du kochen?", ["Kannst du kochen?", "Weißt du kochen?", "Kennst du kochen?"],
+                      why="Saber hacer algo es *können*: *Kannst du kochen?* *wissen* es para un dato: *Weißt du, wo…?*"),
                 ],
             },
             {
@@ -217,8 +236,10 @@ WEEK = {
                 "warn": "*aber* no es como *heute*: no ocupa la posición 1. «aber habe ich keine Zeit» está mal; va *aber ich habe keine Zeit*. En cambio, si después de *aber* ponés otra cosa adelante (*morgen*), el verbo sigue segundo: *aber morgen habe ich Zeit*.",
                 "tip": "Tapá el *und / aber / oder* con el dedo: lo que queda tiene que ser una oración normal.",
                 "q": [
-                    q("¿Cuál es correcta?", "Ich bin müde, aber ich muss arbeiten.", ["Ich bin müde, aber ich muss arbeiten.", "Ich bin müde, aber muss ich arbeiten.", "Ich bin müde, aber ich arbeiten muss."]),
-                    q("Completá: *Ich kann heute nicht, aber morgen ___ ich.*", "kann", ["kann", "ich kann", "können"]),
+                    q("¿Cuál es correcta?", "Ich bin müde, aber ich muss arbeiten.", ["Ich bin müde, aber ich muss arbeiten.", "Ich bin müde, aber muss ich arbeiten.", "Ich bin müde, aber ich arbeiten muss."],
+                      why="*aber* no ocupa lugar: detrás empieza una oración común, con el sujeto primero y el verbo segundo."),
+                    q("Completá: *Ich kann heute nicht, aber morgen ___ ich.*", "kann", ["kann", "ich kann", "können"],
+                      why="*aber* no cuenta; *morgen* ocupa el primer lugar, así que sigue el verbo: *kann ich*."),
                 ],
             },
         ],
@@ -242,7 +263,7 @@ WEEK = {
     ],
     "items": [
         # parte 0 — können, müssen y el corchete
-        ch(0, "Elegí la forma correcta.", "Er ___ gut schwimmen.", "kann", ["kann", "kannt", "können"], "Con *er* el modal no lleva -t: *er kann*."),
+        ch(0, "Elegí la forma correcta.", "Er ___ gut schwimmen.", "kann", ["kann", "kannst", "können"], "Con *er* el modal no lleva -t: *er kann*."),
         ch(0, "Elegí la forma correcta.", "Du ___ heute arbeiten.", "musst", ["musst", "muss", "müsst"], "*du musst*: en singular, sin diéresis."),
         ch(0, "Elegí el orden correcto.", "(Sé tocar la guitarra.)", "Ich kann Gitarre spielen.", ["Ich kann Gitarre spielen.", "Ich kann spielen Gitarre.", "Ich kann Gitarre spiele."], "Modal en el casillero 2, infinitivo al final."),
         ch(0, "Elegí la forma correcta.", "Wir ___ am Montag arbeiten.", "müssen", ["müssen", "muss", "müsst"], "*wir müssen*: el plural recupera la *ü*."),
@@ -266,9 +287,9 @@ WEEK = {
         cz(0, "Escribí la forma de *wissen*.", "Ich ___ es nicht.", "weiß", note="*ich weiß*: sin -e ni -t, como los modales."),
         cz(0, "Escribí la forma de *kennen* o *wissen*.", "___ du meine Schwester?", "Kennst", note="Una persona: *kennen* → *du kennst*."),
         tr(0, "Conozco a Anna.", "Ich kenne Anna.", note="Conocer a una persona es *kennen*, sin «a»: el alemán no marca a la persona con preposición."),
-        tr(0, "No sé su número.", "Ich weiß seine Nummer nicht.", ["Ich weiß seine Nummer nicht.", "Ich weiß ihre Nummer nicht.", "Seine Nummer weiß ich nicht.", "Ihre Nummer weiß ich nicht.", "Ich kenne seine Nummer nicht.", "Ich kenne ihre Nummer nicht."], "Un dato: *wissen*. *nicht* va al final, después del objeto."),
+        tr(0, "No sé su número.", "Ich weiß seine Nummer nicht.", ["Ich weiß seine Nummer nicht.", "Ich weiß ihre Nummer nicht.", "Seine Nummer weiß ich nicht.", "Ihre Nummer weiß ich nicht.", "Ich kenne seine Nummer nicht.", "Ich kenne ihre Nummer nicht.", "Ich weiß seine Telefonnummer nicht.", "Ich weiß ihre Telefonnummer nicht.", "Ich kenne seine Telefonnummer nicht.", "Ich kenne ihre Telefonnummer nicht."], "Un dato: *wissen*. *nicht* va al final, después del objeto."),
         # parte 1 — wollen, möchten, dürfen, sollen
-        ch(1, "Elegí la forma correcta.", "Er ___ Musik machen.", "will", ["will", "willt", "wollt"], "*wollen* → *er will*, sin terminación."),
+        ch(1, "Elegí la forma correcta.", "Er ___ Musik machen.", "will", ["will", "willst", "wollt"], "*wollen* → *er will*, sin terminación."),
         ch(1, "¿Qué significa?", "Ich will Deutsch lernen.", "Quiero aprender alemán.", ["Quiero aprender alemán.", "Voy a aprender alemán.", "Debo aprender alemán."], "*will* es «quiero», no futuro."),
         ch(1, "Estás en un café. ¿Qué es lo más amable?", "(Querés un café.)", "Ich möchte einen Kaffee.", ["Ich möchte einen Kaffee.", "Ich will einen Kaffee.", "Ich mag einen Kaffee."], "*möchte* es el «querría» cortés; *will* suena exigente."),
         ch(1, "Elegí el modal.", "Hier ___ man nicht rauchen. (está prohibido)", "darf", ["darf", "muss", "will"], "Prohibición: *nicht dürfen*."),
@@ -283,7 +304,7 @@ WEEK = {
         cz(1, "Escribí la forma de *dürfen*.", "Hier ___ man nicht parken.", "darf", note="*man* va con la forma de *er*: *man darf*."),
         tr(1, "¿Puedo fumar acá?", "Darf ich hier rauchen?", ["Darf ich hier rauchen?", "Kann ich hier rauchen?"], "Permiso: *dürfen* (*Kann ich…?* también se oye)."),
         tr(1, "Quiero aprender alemán.", "Ich will Deutsch lernen.", ["Ich will Deutsch lernen.", "Ich möchte Deutsch lernen."], "*wollen* o, más suave, *möchten*."),
-        tr(1, "Acá no se puede estacionar.", "Hier darf man nicht parken.", ["Hier darf man nicht parken.", "Man darf hier nicht parken."], "Regla general: *man* + *nicht dürfen*."),
+        tr(1, "Acá no se puede estacionar. (está prohibido)", "Hier darf man nicht parken.", ["Hier darf man nicht parken.", "Man darf hier nicht parken.", "Hier darf nicht geparkt werden.", "Es darf hier nicht geparkt werden.", "Hier ist Parken verboten.", "Hier ist das Parken verboten.", "Parken ist hier verboten.", "Das Parken ist hier verboten."], "Regla general: *man* + *nicht dürfen*."),
         tr(1, "Acá se habla alemán.", "Hier spricht man Deutsch.", ["Hier spricht man Deutsch.", "Man spricht hier Deutsch.", "Hier wird Deutsch gesprochen."], "El «se» impersonal es *man* + verbo en 3.ª singular: *spricht*. No se traduce con *sich*."),
         ch(1, "Elegí la forma correcta.", "(Eso no se hace.)", "Das macht man nicht.", ["Das macht man nicht.", "Das machen man nicht.", "Das macht sich nicht."], "*man* va con la forma de *er*: *macht*. El «se» castellano acá es *man*, no *sich*."),
         ty(1, "Escribí en alemán.", "«¿Querés que vaya?» (con *sollen*, a un amigo)", "Soll ich kommen?", note="*Soll ich…?* para ofrecerte."),
@@ -309,16 +330,16 @@ WEEK = {
         tr(2, "El sábado quiero bailar.", "Am Samstag will ich tanzen.", ["Am Samstag will ich tanzen.", "Ich will am Samstag tanzen.", "Am Samstag möchte ich tanzen.", "Ich möchte am Samstag tanzen."], "Si empezás con *Am Samstag*, el modal va segundo."),
         tr(2, "¿Podés venir hoy?", "Kannst du heute kommen?", note="Modal primero, infinitivo al final."),
         tr(2, "No sé cantar.", "Ich kann nicht singen.", note="*nicht* antes del infinitivo."),
-        tr(2, "Tengo que irme a casa.", "Ich muss nach Hause.", ["Ich muss nach Hause.", "Ich muss nach Hause gehen."], "Con dirección, el modal puede ir solo."),
+        tr(2, "Tengo que irme a casa.", "Ich muss nach Hause.", ["Ich muss nach Hause.", "Ich muss nach Hause gehen.", "Ich muss jetzt nach Hause.", "Ich muss jetzt nach Hause gehen."], "Con dirección, el modal puede ir solo."),
         ty(2, "Escribí en alemán, con artículo.", "«el tiempo libre»", "die Freizeit", note="*frei* (libre) + *die Zeit*: manda *Zeit*. " + MAY),
         ty(2, "Escribí en alemán (con *wollen*, a un amigo).", "«¿Qué querés hacer?»", "Was willst du machen?", ["Was willst du machen?", "Was willst du tun?"], "W-Frage + modal + sujeto + infinitivo."),
         # parte 2 — und, aber, oder (posición 0)
         ch(2, "Elegí el orden correcto.", "Ich bin müde, aber ___", "ich muss arbeiten.", ["ich muss arbeiten.", "muss ich arbeiten.", "ich arbeiten muss."], "*aber* no cuenta: después va sujeto + verbo, como una oración normal."),
         ch(2, "Elegí el orden correcto.", "Heute kann ich nicht, aber ___", "morgen habe ich Zeit.", ["morgen habe ich Zeit.", "morgen ich habe Zeit.", "ich morgen habe Zeit."], "Después de *aber* empieza una oración normal: si *morgen* va primero, el verbo sigue segundo."),
         ch(2, "Encontrá el error.", "¿Qué oración tiene un error?", "Er spielt Gitarre und singt er gern.", ["Er spielt Gitarre und singt er gern.", "Er spielt Gitarre und er singt gern.", "Er spielt Gitarre und singt gern."], "*und* no ocupa la posición 1: *und er singt* o, sin repetir el sujeto, *und singt gern*. «und singt er» es un error."),
-        cz(2, "Escribí *und*, *aber* u *oder*.", "Ich kann nicht gut kochen, ___ ich will es lernen.", "aber", note="Contraste (no sé, pero quiero) → *aber*, con coma, y el orden no cambia."),
-        tr(2, "Soy de Chile, pero vivo en Berlín.", "Ich komme aus Chile, aber ich wohne in Berlin.", ["Ich komme aus Chile, aber ich wohne in Berlin.", "Ich komme aus Chile, aber wohne in Berlin.", "Ich bin aus Chile, aber ich wohne in Berlin."], "*aber* no cuenta como posición: después va *ich wohne*, no «wohne ich»."),
-        tr(2, "¿Tomás café o querés un té?", "Trinkst du Kaffee oder möchtest du einen Tee?", ["Trinkst du Kaffee oder möchtest du einen Tee?", "Trinkst du Kaffee oder willst du einen Tee?", "Trinkst du Kaffee oder möchtest du Tee?", "Trinkst du Kaffee oder willst du Tee?"], "*oder* une dos preguntas; cada una conserva su orden (verbo primero)."),
+        cz(2, "Escribí *und*, *aber* u *oder*.", "Ich kann nicht gut kochen, ___ ich will es lernen. (pero)", "aber", note="Contraste (no sé, pero quiero) → *aber*, con coma, y el orden no cambia."),
+        tr(2, "Soy de Chile, pero vivo en Berlín.", "Ich komme aus Chile, aber ich wohne in Berlin.", ["Ich komme aus Chile, aber ich wohne in Berlin.", "Ich komme aus Chile, aber wohne in Berlin.", "Ich bin aus Chile, aber ich wohne in Berlin.", "Ich komme aus Chile, aber ich lebe in Berlin.", "Ich bin aus Chile, aber ich lebe in Berlin.", "Ich komme aus Chile, wohne aber in Berlin.", "Ich komme aus Chile, lebe aber in Berlin."], "*aber* no cuenta como posición: después va *ich wohne*, no «wohne ich»."),
+        tr(2, "¿Tomás café o querés un té?", "Trinkst du Kaffee oder möchtest du einen Tee?", ["Trinkst du Kaffee oder möchtest du einen Tee?", "Trinkst du Kaffee oder willst du einen Tee?", "Trinkst du Kaffee oder möchtest du Tee?", "Trinkst du Kaffee oder willst du Tee?", "Trinkst du einen Kaffee oder möchtest du einen Tee?", "Trinkst du einen Kaffee oder willst du einen Tee?", "Nimmst du einen Kaffee oder möchtest du einen Tee?"], "*oder* une dos preguntas; cada una conserva su orden (verbo primero)."),
         # parte 2 — repaso: nicht y doch
         ch(2, "Contestá que sí.", "Kannst du nicht schwimmen? – ___, ich kann gut schwimmen.", "Doch", ["Doch", "Ja", "Nein"], "Pregunta con *nicht* y la respuesta la contradice → *doch*."),
         ty(2, "Contestá que sí, con oración completa.", "Musst du heute nicht arbeiten?", "Doch, ich muss heute arbeiten.", ["Doch, ich muss heute arbeiten.", "Doch ich muss heute arbeiten.", "Doch, heute muss ich arbeiten.", "Doch, ich muss arbeiten."], "Contradecís una pregunta negativa → *doch*; después la oración sin *nicht*."),

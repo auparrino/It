@@ -33,7 +33,7 @@
  },
  "questions": [
   ["Che cosa vuole fare il Comune?", ["Cancellare l'autobus della notte", "Aumentare il prezzo del biglietto", "Chiudere la stazione di notte", "Comprare autobus più grandi"], "Cancellare l'autobus della notte"],
-  ["Perché Leo non crede che i passeggeri siano pochi?", ["Perché lo dice il giornale", "Perché lui prende l'autobus il venerdì ed è sempre pieno", "Perché lo ha letto in un messaggio", "Perché lavora in un ristorante fino all'una"], "Perché lui prende l'autobus il venerdì ed è sempre pieno"],
+  ["Perché Leo non crede che i passeggeri siano pochi?", ["Perché lo dice il giornale di quartiere", "Perché il venerdì lo vede sempre pieno", "Perché lo ha letto in un messaggio", "Perché lavora di notte in un ristorante"], "Perché il venerdì lo vede sempre pieno"],
   ["Quale soluzione piace a Leo?", ["Un taxi gratis per tutti gli studenti", "Un autobus più piccolo, ogni ora", "Andare a casa a piedi", "Un autobus solo il venerdì"], "Un autobus più piccolo, ogni ora"]
  ],
  "info": [

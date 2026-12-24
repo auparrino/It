@@ -38,8 +38,8 @@
     ],
     "vf": [
       ["Segundo o guia, o estágio é, antes de tudo, um ato educativo.", "verdadeiro"],
-      ["O guia afirma que horas extras são permitidas se forem bem pagas.", "falso"],
-      ["O recesso de trinta dias vale para qualquer estagiário desde o primeiro mês.", "falso"],
+      ["O guia afirma que horas extras são permitidas se forem bem pagas.", "falso", "Hora extra não faz parte do estágio"],
+      ["O recesso de trinta dias vale para qualquer estagiário desde o primeiro mês.", "falso", "depois de um ano no mesmo lugar"],
       ["O Coletivo Estágio Justo oferece assessoria jurídica gratuita.", "não se diz"],
       ["No estágio não obrigatório, a empresa deve pagar bolsa e auxílio-transporte.", "verdadeiro"]
     ],

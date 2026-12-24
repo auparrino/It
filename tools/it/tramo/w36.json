@@ -95,7 +95,8 @@
     "vf": [
       [
         "L'autore rimpiange i centri storici degli anni Settanta.",
-        "falso"
+        "falso",
+        "sarebbe ipocrita rimpiangere i centri storici degli anni Settanta"
       ],
       [
         "In alcune scuole del centro si parla già di accorpamenti.",
@@ -111,7 +112,8 @@
       ],
       [
         "Per l'autore il turismo non porta alcun beneficio economico.",
-        "falso"
+        "falso",
+        "Si dice spesso che il turismo porta ricchezza, ed è vero"
       ]
     ],
     "hunt": {

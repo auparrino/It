@@ -52,8 +52,10 @@ WEEK = {
                 "warn": "*Schwein haben* no tiene nada de insulto: es positivo. En cambio, decirle *Schwein* a alguien sí es un insulto.",
                 "tip": "*der Kater* es también el gato macho: *mein Kater* puede ser tu gato o tu resaca. Decide el contexto.",
                 "q": [
-                    q("*Schwein haben* significa…", "tener suerte", ["tener suerte", "ser un chancho", "pasarla bomba"]),
-                    q("Si en una fiesta *steppt der Bär*…", "hay mucha diversión", ["hay mucha diversión", "hay un problema", "se terminó temprano"]),
+                    q("*Schwein haben* significa…", "tener suerte", ["tener suerte", "ser un chancho", "pasarla bomba"],
+                      why="En Alemania el chancho trae suerte. No tiene nada que ver con ser un chancho."),
+                    q("Si en una fiesta *steppt der Bär*…", "hay mucha diversión", ["hay mucha diversión", "hay un problema", "se terminó temprano"],
+                      why="Si el oso zapatea, hay fiesta. No es una amenaza ni un problema."),
                 ],
             },
             {
@@ -77,8 +79,10 @@ WEEK = {
                 "warn": "En *jemandem auf den Keks gehen* la persona va en **dativo**: *Du gehst* ***mir*** *auf den Keks*, no *mich*.",
                 "tip": "*Das ist mir Wurst* también se escribe con minúscula, *wurst*: las dos grafías son correctas.",
                 "q": [
-                    q("Completá: *Du gehst ___ auf den Keks!*", "mir", ["mir", "mich", "ich"]),
-                    q("*Das ist mir Wurst* significa…", "me da igual", ["me da igual", "me parece raro", "estoy harto"]),
+                    q("Completá: *Du gehst ___ auf den Keks!*", "mir", ["mir", "mich", "ich"],
+                      why="*jemandem auf den Keks gehen*: al que molestan va en dativo, *mir*. Como nuestro «me tenés harto»."),
+                    q("*Das ist mir Wurst* significa…", "me da igual", ["me da igual", "me parece raro", "estoy harto"],
+                      why="Salchicha es «me da igual». Lo que parece raro es *spanisch*, y estar harto, *die Nase voll haben*."),
                 ],
             },
             {
@@ -102,8 +106,10 @@ WEEK = {
                 "warn": "*die Daumen drücken* lleva dativo para la persona: *Ich drücke* ***dir*** *die Daumen*. Y *zudrücken* es separable: *Ich drücke ein Auge zu*.",
                 "tip": "*Ich kreuze die Finger* se entiende, pero suena a traducción del inglés. Lo natural es *die Daumen drücken* (y el gesto es el puño cerrado con el pulgar adentro).",
                 "q": [
-                    q("Tu amiga tiene una entrevista mañana. Le decís…", "Ich drücke dir die Daumen!", ["Ich drücke dir die Daumen!", "Ich habe die Nase voll!", "Ich drücke ein Auge zu!"]),
-                    q("*die Nase voll haben* significa…", "estar harto", ["estar harto", "estar resfriado", "ser curioso"]),
+                    q("Tu amiga tiene una entrevista mañana. Le decís…", "Ich drücke dir die Daumen!", ["Ich drücke dir die Daumen!", "Ich habe die Nase voll!", "Ich drücke ein Auge zu!"],
+                      why="*die Daumen drücken*, apretar los pulgares, es «cruzar los dedos» por alguien."),
+                    q("*die Nase voll haben* significa…", "estar harto", ["estar harto", "estar resfriado", "ser curioso"],
+                      why="La nariz llena es de hartazgo, no de resfrío. Resfriado es *erkältet*."),
                 ],
             },
             {
@@ -125,8 +131,10 @@ WEEK = {
                 "warn": "*Das kommt mir spanisch vor* no tiene nada que ver con el castellano: significa que algo es **raro**. *vorkommen* es separable: *kommt … vor*.",
                 "tip": "Su *Groschen* era la monedita de diez *Pfennig* de los viejos aparatos automáticos: misma imagen que nuestra ficha de teléfono, otra moneda.",
                 "q": [
-                    q("*Ich verstehe nur Bahnhof* significa…", "no entiendo nada", ["no entiendo nada", "solo entiendo de trenes", "me parece raro"]),
-                    q("*Das kommt mir spanisch vor* significa…", "me parece raro", ["me parece raro", "suena a castellano", "me suena conocido"]),
+                    q("*Ich verstehe nur Bahnhof* significa…", "no entiendo nada", ["no entiendo nada", "solo entiendo de trenes", "me parece raro"],
+                      why="De todo lo que oye solo reconoce «estación». Se dice de lo que no se entiende, no de trenes."),
+                    q("*Das kommt mir spanisch vor* significa…", "me parece raro", ["me parece raro", "suena a castellano", "me suena conocido"],
+                      why="Para un alemán, lo raro suena a español. No dice nada del idioma."),
                 ],
             },
             {
@@ -148,8 +156,10 @@ WEEK = {
                 ],
                 "warn": "*herumreden* es separable: *Er redet um den heißen Brei herum*. Y *ins Fettnäpfchen treten* hace el Perfekt con *sein*, porque hay movimiento: *Ich bin ins Fettnäpfchen getreten*.",
                 "q": [
-                    q("Le preguntaste a una mujer para cuándo espera el bebé, y no está embarazada. ¿Qué hiciste?", "ins Fettnäpfchen getreten", ["ins Fettnäpfchen getreten", "auf dem Schlauch gestanden", "die Kirche im Dorf gelassen"]),
-                    q("*um den heißen Brei herumreden* significa…", "andar con vueltas", ["andar con vueltas", "meter la pata", "hablar demasiado rápido"]),
+                    q("Le preguntaste a una mujer para cuándo espera el bebé, y no está embarazada. ¿Qué hiciste?", "ins Fettnäpfchen getreten", ["ins Fettnäpfchen getreten", "auf dem Schlauch gestanden", "die Kirche im Dorf gelassen"],
+                      why="Metiste la pata: *ins Fettnäpfchen treten*. *auf dem Schlauch stehen* es no caer, y *die Kirche im Dorf lassen*, no exagerar."),
+                    q("*um den heißen Brei herumreden* significa…", "andar con vueltas", ["andar con vueltas", "meter la pata", "hablar demasiado rápido"],
+                      why="Da vueltas alrededor de la papilla caliente y no la prueba. Meter la pata es *ins Fettnäpfchen treten*."),
                 ],
             },
             {
@@ -165,8 +175,10 @@ WEEK = {
                 "warn": "No traduzcas los nuestros palabra por palabra. «Estar en la luna» no es *auf dem Mond sein*: se dice *mit den Gedanken woanders sein*. Y ojo: *hinter dem Mond leben* existe, pero significa «vivir desactualizado».",
                 "tip": "Anotá cada modismo con su caso: *jemandem* (dativo) o *jemanden* (acusativo). Así sabés si va *mir* o *mich*.",
                 "q": [
-                    q("Completá: *Wir ___ euch die Daumen.*", "drücken", ["drücken", "drückt", "drücke"]),
-                    q("«Estoy en la luna» se dice…", "Ich bin mit den Gedanken woanders.", ["Ich bin mit den Gedanken woanders.", "Ich bin auf dem Mond.", "Ich lebe hinter dem Mond."]),
+                    q("Completá: *Wir ___ euch die Daumen.*", "drücken", ["drücken", "drückt", "drücke"],
+                      why="El verbo del modismo se conjuga como siempre: *wir drücken*."),
+                    q("«Estoy en la luna» se dice…", "Ich bin mit den Gedanken woanders.", ["Ich bin mit den Gedanken woanders.", "Ich bin auf dem Mond.", "Ich lebe hinter dem Mond."],
+                      why="Traducido literal, *auf dem Mond* solo existe para los astronautas; *hinter dem Mond leben* es estar atrasado."),
                 ],
             },
             {
@@ -186,8 +198,10 @@ WEEK = {
                 "tip": "En la conversación alcanza con la mitad: *Na ja, Übung macht …*, y el otro completa. Igual que nuestro «A caballo regalado…».",
                 "more": ["En un texto argumentativo un refrán puede cerrar un párrafo, pero en C1 se espera que no abuses: uno por texto alcanza."],
                 "q": [
-                    q("«De tal palo, tal astilla» es…", "Der Apfel fällt nicht weit vom Stamm.", ["Der Apfel fällt nicht weit vom Stamm.", "Übung macht den Meister.", "Aller Anfang ist schwer."]),
-                    q("Completá: *Lügen haben kurze ___.*", "Beine", ["Beine", "Pfoten", "Füße"]),
+                    q("«De tal palo, tal astilla» es…", "Der Apfel fällt nicht weit vom Stamm.", ["Der Apfel fällt nicht weit vom Stamm.", "Übung macht den Meister.", "Aller Anfang ist schwer."],
+                      why="La manzana cae cerca del tronco: el hijo sale al padre. Los otros hablan de practicar y de empezar."),
+                    q("Completá: *Lügen haben kurze ___.*", "Beine", ["Beine", "Pfoten", "Füße"],
+                      why="Son las piernas cortas de la mentira: *Beine*. *Füße* son los pies, y *Pfoten*, las patas de un animal."),
                 ],
             },
             {
@@ -207,8 +221,10 @@ WEEK = {
                 "warn": "Un modismo mal usado suena más raro que no usar ninguno. Primero aprendé a entenderlos; usalos cuando estés seguro del registro y de la forma exacta.",
                 "tip": "Para sonar natural sin riesgo: *Ich drücke dir die Daumen* y *Schwein gehabt!* sirven en casi cualquier contexto informal.",
                 "q": [
-                    q("En un mail formal, en vez de *Das ist mir Wurst*, escribís…", "Das ist mir gleichgültig.", ["Das ist mir gleichgültig.", "Das ist mir Käse.", "Das ist nicht mein Bier."]),
-                    q("*Ich glaub, mein Schwein pfeift!* expresa…", "asombro", ["asombro", "suerte", "tristeza"]),
+                    q("En un mail formal, en vez de *Das ist mir Wurst*, escribís…", "Das ist mir gleichgültig.", ["Das ist mir gleichgültig.", "Das ist mir Käse.", "Das ist nicht mein Bier."],
+                      why="*gleichgültig* es «indiferente», de registro neutro. *Käse* y *Bier* son tan de la charla como *Wurst*."),
+                    q("*Ich glaub, mein Schwein pfeift!* expresa…", "asombro", ["asombro", "suerte", "tristeza"],
+                      why="Es una exclamación de sorpresa: «¡no lo puedo creer!». La suerte es *Schwein haben*."),
                 ],
             },
             {
@@ -227,8 +243,10 @@ WEEK = {
                 "warn": "«El que…» al principio no es «Der, der…»: lo natural es *Wer zuletzt lacht, …*. El castellano pone subjuntivo («el que **tenga** preguntas»); el alemán, indicativo: *Wer Fragen **hat***. Y si los casos no coinciden, el pronombre que retoma es obligatorio: *Wem das nicht gefällt, **der** kann gehen* (*wem* es dativo, *der* nominativo).",
                 "tip": "Si *wer* y la principal piden el mismo caso (nominativo/nominativo), el *der* se puede omitir: *Wer zuletzt lacht, (der) lacht am besten.*",
                 "q": [
-                    q("«El que ríe último ríe mejor.»", "Wer zuletzt lacht, lacht am besten.", ["Wer zuletzt lacht, lacht am besten.", "Der zuletzt lacht, lacht am besten.", "Wer lacht zuletzt, lacht am besten."]),
-                    q("Completá: *___ das nicht passt, der kann ja gehen.*", "Wem", ["Wem", "Wer", "Wen"]),
+                    q("«El que ríe último ríe mejor.»", "Wer zuletzt lacht, lacht am besten.", ["Wer zuletzt lacht, lacht am besten.", "Der zuletzt lacht, lacht am besten.", "Wer lacht zuletzt, lacht am besten."],
+                      why="«El que», en general, es *wer*, y el verbo va al final: *wer zuletzt lacht*."),
+                    q("Completá: *___ das nicht passt, der kann ja gehen.*", "Wem", ["Wem", "Wer", "Wen"],
+                      why="*passen* pide dativo: «a quien no le guste», *wem*. Después *der*, porque ahí es el sujeto."),
                 ],
             },
         ],
@@ -282,7 +300,7 @@ WEEK = {
         ch(1, "Elegí el participio.", "Mit dieser Bemerkung hast du den Nagel auf den Kopf ___.", "getroffen", ["getroffen", "geschlagen", "gefunden"], "*den Nagel auf den Kopf treffen* = dar en el clavo."),
         ch(1, "Elegí la palabra.", "Red nicht um den heißen ___ herum!", "Brei", ["Brei", "Busch", "Stein"], "*um den heißen Brei herumreden* = andar con vueltas."),
         ch(1, "Elegí la palabra.", "Du willst mich doch auf den ___ nehmen!", "Arm", ["Arm", "Kopf", "Keks"], "*jemanden auf den Arm nehmen* = tomarle el pelo."),
-        ch(1, "Elegí la continuación correcta.", "Gestern …", "bin ich total ins Fettnäpfchen getreten.", ["bin ich total ins Fettnäpfchen getreten.", "habe ich total ins Fettnäpfchen getreten.", "bin ich total ins Fettnäpfchen getrittet."], "*treten* con dirección: Perfekt con *sein*; participio *getreten*."),
+        ch(1, "Elegí la continuación correcta.", "Gestern …", "bin ich total ins Fettnäpfchen getreten.", ["bin ich total ins Fettnäpfchen getreten.", "habe ich total ins Fettnäpfchen getreten.", "bin ich total im Fettnäpfchen getreten."], "*treten* con dirección: Perfekt con *sein*; participio *getreten*."),
         cz(1, "Escribí el participio («me cayó la ficha»).", "Ach so! Jetzt ist der Groschen ___.", "gefallen", note="*Der Groschen ist gefallen* = por fin entendí."),
         cz(1, "Escribí la palabra («no caigo»).", "Sorry, ich stehe gerade auf dem ___.", "Schlauch", note="*auf dem Schlauch stehen*. " + MAY),
         cz(1, "Escribí la palabra («no exageremos»).", "Wir sollten die Kirche im ___ lassen.", "Dorf", note="*die Kirche im Dorf lassen* = no exagerar. " + MAY),

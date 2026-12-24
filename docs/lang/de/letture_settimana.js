@@ -45,46 +45,56 @@
           "¿Dónde vive Hannah Arendt de chica?",
           [
             "en Königsberg",
-            "en Nueva York",
-            "en París"
+            "en Hannover",
+            "en Jerusalén"
           ],
           "en Königsberg"
         ],
         [
-          "¿Por qué Alemania es peligrosa para ella en 1933?",
+          "¿Dónde vive cuando Hitler ya es canciller?",
           [
-            "porque es judía y Hitler es canciller",
-            "porque es profesora",
-            "porque no habla alemán"
+            "en Hannover",
+            "en París",
+            "en Nueva York"
           ],
-          "porque es judía y Hitler es canciller"
+          "en París"
         ],
         [
-          "¿Cómo ve Arendt a Eichmann?",
+          "¿Qué hace en Nueva York?",
           [
-            "como un burócrata normal",
-            "como un monstruo",
-            "como un filósofo"
+            "trabaja de profesora",
+            "sigue el juicio a Eichmann",
+            "estudia en la universidad"
           ],
-          "como un burócrata normal"
+          "trabaja de profesora"
         ]
       ],
       "vf": [
         [
           "Hannah Arendt kommt aus Berlin.",
-          "falsch"
+          "falsch",
+          "Sie kommt aus Hannover"
         ],
         [
           "1941 wohnt Hannah Arendt in New York.",
           "richtig"
         ],
         [
-          "Hannah Arendt hat zwei Kinder.",
+          "Eichmann ist ein Monster.",
+          "falsch",
+          "Nein: er ist normal, ein Bürokrat"
+        ],
+        [
+          "In Paris ist Hannah Arendt Professorin.",
+          "steht nicht im Text"
+        ],
+        [
+          "Eichmann kommt aus Berlin.",
           "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá las preguntas con W y las formas de sein (wer, woher, wo, ist)",
+        "label": "Tocá las palabras que preguntan y las formas de sein",
         "targets": [
           "wer",
           "woher",
@@ -123,49 +133,59 @@
       },
       "questions": [
         [
-          "¿Dónde vive Lutero?",
+          "¿Qué es Wittenberg?",
           [
-            "en Wittenberg",
-            "en Berlín",
-            "en Roma"
+            "la ciudad de donde viene Lutero",
+            "la ciudad donde vive Lutero",
+            "una ciudad grande de Alemania"
           ],
-          "en Wittenberg"
+          "la ciudad donde vive Lutero"
         ],
         [
-          "¿Cuál es el problema con la Biblia?",
+          "¿Qué muebles hay en el cuarto de Lutero?",
           [
-            "está en latín",
-            "es muy cara",
-            "es muy larga"
+            "una mesa, una silla y una lámpara",
+            "una cama, una silla y una lámpara",
+            "una mesa, una cama y una lámpara"
           ],
-          "está en latín"
+          "una mesa, una silla y una lámpara"
         ],
         [
-          "¿Qué hace Lutero?",
+          "¿Cómo es el alemán de su Biblia?",
           [
-            "traduce la Biblia al alemán",
-            "escribe un libro en latín",
-            "compra una casa nueva"
+            "difícil de leer",
+            "fácil de leer",
+            "parecido al latín"
           ],
-          "traduce la Biblia al alemán"
+          "fácil de leer"
         ]
       ],
       "vf": [
         [
           "Wittenberg ist eine große Stadt.",
-          "falsch"
+          "falsch",
+          "Wittenberg ist keine große Stadt"
         ],
         [
           "Luther ist Lehrer.",
           "richtig"
         ],
         [
-          "Luther hat sechs Kinder.",
+          "Das Zimmer ist groß.",
+          "falsch",
+          "das Zimmer ist klein"
+        ],
+        [
+          "Das Haus von Luther ist nicht neu.",
+          "richtig"
+        ],
+        [
+          "Luther ist alt.",
           "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá ein, eine y kein, keine (el artículo indeterminado y su negación)",
+        "label": "Tocá los «un, una» y sus negaciones, los «ningún, ninguna»",
         "targets": [
           "ein",
           "eine",
@@ -209,46 +229,57 @@
           "¿Qué pasa en la familia Grimm en 1796?",
           [
             "muere el padre",
-            "nace Wilhelm",
-            "se mudan a Berlín"
+            "muere Jacob",
+            "se casa Wilhelm"
           ],
           "muere el padre"
         ],
         [
           "¿Qué hacen los hermanos con los cuentos?",
           [
-            "escuchan a amigos y los anotan",
-            "los inventan solos",
-            "los traducen del francés"
+            "los cuentan y otros los anotan",
+            "los anotan cuando otros los cuentan",
+            "los inventan y después los anotan"
           ],
-          "escuchan a amigos y los anotan"
+          "los anotan cuando otros los cuentan"
         ],
         [
-          "¿En qué palabra trabaja Jacob cuando muere?",
+          "¿Quién les cuenta muchos cuentos?",
           [
-            "«Frucht»",
-            "«Wort»",
-            "«Märchen»"
+            "la futura mujer de Jacob",
+            "una hermana de los Grimm",
+            "la futura mujer de Wilhelm"
           ],
-          "«Frucht»"
+          "la futura mujer de Wilhelm"
         ]
       ],
       "vf": [
         [
           "Die Familie Grimm hat viel Geld.",
-          "falsch"
+          "falsch",
+          "die Familie hat wenig Geld"
         ],
         [
           "Wilhelm heiratet Dortchen Wild.",
           "richtig"
         ],
         [
-          "Jacob hat drei Kinder.",
+          "Wilhelm macht den Buchstaben A.",
+          "falsch",
+          "Wilhelm macht den Buchstaben D"
+        ],
+        [
+          "Das Wörterbuch ist 1863 fertig.",
+          "falsch",
+          "Das Wörterbuch ist erst 1961 fertig"
+        ],
+        [
+          "Jacob hat keine Kinder.",
           "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá las formas de haben y los artículos en acusativo (einen, den)",
+        "label": "Tocá las formas de haben y los artículos masculinos en acusativo",
         "targets": [
           "haben",
           "hat",
@@ -289,43 +320,52 @@
         [
           "¿Cuál es la idea de Gutenberg?",
           [
-            "letras de metal",
-            "papel barato",
-            "una Biblia en alemán"
+            "vender papel barato",
+            "hacer letras de metal",
+            "prestar 1600 florines"
           ],
-          "letras de metal"
+          "hacer letras de metal"
         ],
         [
           "¿Cuántas líneas tiene una columna?",
           [
+            "24",
             "42",
-            "2",
-            "1282"
+            "2"
           ],
           "42"
         ],
         [
-          "¿Quién le presta plata a Gutenberg?",
+          "¿Cuántas de esas Biblias quedan hoy?",
           [
-            "Johann Fust",
-            "la Universidad de Texas",
-            "Martín Lutero"
+            "94",
+            "180",
+            "49"
           ],
-          "Johann Fust"
+          "49"
         ]
       ],
       "vf": [
         [
           "Pergament ist billig.",
-          "falsch"
+          "falsch",
+          "Pergament ist teuer"
         ],
         [
           "Die Bibel hat 1282 Seiten.",
           "richtig"
         ],
         [
-          "Gutenberg hat drei Kinder.",
+          "Eine Seite hat zwei Spalten.",
+          "richtig"
+        ],
+        [
+          "Johann Fust hat eine Bibel aus Pergament.",
           "steht nicht im Text"
+        ],
+        [
+          "Gutenberg braucht Geld für die Arbeit.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -386,47 +426,57 @@
         [
           "¿Qué hace Kant a la mañana?",
           [
+            "come con amigos",
             "lee y escribe",
-            "duerme hasta tarde",
-            "pasea con amigos"
+            "sale a pasear"
           ],
           "lee y escribe"
         ],
         [
           "¿De qué habla Kant en el almuerzo?",
           [
-            "de política, países y ciudades",
-            "solo de filosofía",
-            "de su familia"
+            "de amigos y de vecinos",
+            "de filosofía y de libros",
+            "de política y de países"
           ],
-          "de política, países y ciudades"
+          "de política y de países"
         ],
         [
-          "¿Por qué Kant es «el reloj de Königsberg»?",
+          "¿Cómo va Kant a la universidad?",
           [
-            "porque sale a pasear siempre a la misma hora",
-            "porque arregla relojes",
-            "porque se levanta muy temprano"
+            "a pie",
+            "a caballo",
+            "en coche"
           ],
-          "porque sale a pasear siempre a la misma hora"
+          "a pie"
         ]
       ],
       "vf": [
         [
           "Kant isst am Morgen Brot und Käse.",
-          "falsch"
+          "falsch",
+          "er isst kein Frühstück"
         ],
         [
           "Kant geht um halb vier spazieren.",
           "richtig"
         ],
         [
-          "Kant hat einen Hund.",
+          "Kant fährt gern in andere Städte.",
+          "falsch",
+          "er bleibt immer in Königsberg"
+        ],
+        [
+          "Kant spricht mit Freunden über Politik und Städte.",
+          "richtig"
+        ],
+        [
+          "Die Nachbarn sprechen mit Kant.",
           "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá los verbos que cambian la vocal con er (schläft, isst, liest, fährt, spricht, nimmt, sieht)",
+        "label": "Tocá los verbos que cambian la vocal con er",
         "targets": [
           "schläft",
           "isst",
@@ -467,29 +517,29 @@
         [
           "¿Quién hace las leyes en la Landsgemeinde?",
           [
-            "el pueblo, en la plaza",
-            "un parlamento",
-            "un rey"
+            "el Tribunal Federal",
+            "el pueblo de Appenzell",
+            "el parlamento nacional"
           ],
-          "el pueblo, en la plaza"
+          "el pueblo de Appenzell"
         ],
         [
           "¿Para qué sirve la espada?",
           [
-            "es el documento del hombre que vota",
-            "es para pelear",
-            "es un regalo"
+            "vale como documento",
+            "se levanta para votar",
+            "se entrega al Tribunal"
           ],
-          "es el documento del hombre que vota"
+          "vale como documento"
         ],
         [
-          "¿Desde cuándo las mujeres están en la plaza?",
+          "¿Cuándo se juntan en la plaza?",
           [
-            "desde 1991",
-            "desde 1971",
-            "desde abril de 1990"
+            "un domingo de noviembre",
+            "un domingo de abril",
+            "un sábado de abril"
           ],
-          "desde 1991"
+          "un domingo de abril"
         ]
       ],
       "vf": [
@@ -499,15 +549,24 @@
         ],
         [
           "1990 sagen die Männer Ja.",
-          "falsch"
+          "falsch",
+          "Auch 1990 sagen sie Nein"
         ],
         [
           "Die Landsgemeinde dauert vier Stunden.",
           "steht nicht im Text"
+        ],
+        [
+          "Auf dem Platz sind auch Kinder.",
+          "steht nicht im Text"
+        ],
+        [
+          "1991 wählen auch die Frauen auf dem Platz.",
+          "richtig"
         ]
       ],
       "hunt": {
-        "label": "Tocá los verbos modales (darf, kann, dürfen, wollen, muss)",
+        "label": "Tocá los verbos modales",
         "targets": [
           "darf",
           "kann",
@@ -547,49 +606,58 @@
       },
       "questions": [
         [
-          "¿Qué lee Schabowski a las siete menos poco?",
+          "¿Qué dice el papel que lee Schabowski?",
           [
-            "un papelito: la gente de la RDA puede viajar al Oeste",
-            "una carta del canciller",
-            "el diario de la mañana"
+            "que la gente puede viajar al Oeste",
+            "que el portón se abre a medianoche",
+            "que los soldados dejan la frontera"
           ],
-          "un papelito: la gente de la RDA puede viajar al Oeste"
+          "que la gente puede viajar al Oeste"
         ],
         [
-          "¿Qué responde a la pregunta «¿desde cuándo?»?",
+          "¿Qué orden tienen los soldados de la frontera?",
           [
-            "«ya, inmediatamente»",
-            "«mañana»",
-            "«el año que viene»"
+            "abrir el portón",
+            "cerrar la calle",
+            "no tienen ninguna"
           ],
-          "«ya, inmediatamente»"
+          "no tienen ninguna"
         ],
         [
           "¿Quién abre el portón en la Bornholmer Straße?",
           [
-            "el oficial Harald Jäger",
-            "Günter Schabowski",
+            "Schabowski",
+            "Harald Jäger",
             "un periodista"
           ],
-          "el oficial Harald Jäger"
+          "Harald Jäger"
         ]
       ],
       "vf": [
         [
           "Die Pressekonferenz fängt um neun Uhr an.",
-          "falsch"
+          "falsch",
+          "Um sechs Uhr fängt eine Pressekonferenz an"
         ],
         [
           "Um halb zwölf ist das Tor offen.",
           "richtig"
         ],
         [
-          "Schabowski hat zwei Kinder.",
+          "Viele Berliner gehen zur Grenze.",
+          "richtig"
+        ],
+        [
+          "Schabowski geht auch in den Westen.",
           "steht nicht im Text"
+        ],
+        [
+          "Um acht Uhr sehen viele die Nachricht im Fernsehen.",
+          "richtig"
         ]
       ],
       "hunt": {
-        "label": "Tocá las dos partes de los verbos separables (fängt … an, sehen … fern, liest … vor, macht … auf)",
+        "label": "Tocá las dos partes de cada verbo separable",
         "targets": [
           "fängt",
           "an",
@@ -599,6 +667,10 @@
           "vor",
           "macht",
           "auf"
+        ],
+        "skip": [
+          "an der",
+          "vor sieben"
         ]
       }
     },
@@ -636,26 +708,26 @@
           "¿Qué pregunta hace el pastor en 1783?",
           [
             "¿Qué es la Ilustración?",
-            "¿Quién es el rey?",
-            "¿Qué es la libertad?"
+            "¿Qué es la minoría de edad?",
+            "¿Qué es la obediencia?"
           ],
           "¿Qué es la Ilustración?"
         ],
         [
-          "¿Qué es la «Unmündigkeit» para Kant?",
+          "¿Cuánto tarda en llegar la respuesta de Kant?",
           [
-            "dejar que otro piense por uno",
-            "no tener plata",
-            "no saber latín"
+            "algunas semanas",
+            "cerca de un año",
+            "cerca de diez años"
           ],
-          "dejar que otro piense por uno"
+          "cerca de un año"
         ],
         [
           "¿Qué dice el rey en la cita?",
           [
-            "razonen, pero obedezcan",
-            "voten",
-            "no obedezcan"
+            "obedezcan sin razonar",
+            "razonen y no obedezcan",
+            "razonen, pero obedezcan"
           ],
           "razonen, pero obedezcan"
         ]
@@ -667,15 +739,25 @@
         ],
         [
           "«Sapere aude!» ist Deutsch.",
-          "falsch"
+          "falsch",
+          "Die Antwort ist auf Latein: «Sapere aude!»"
         ],
         [
           "Der Pfarrer wohnt in Königsberg.",
           "steht nicht im Text"
+        ],
+        [
+          "Kant sagt: Selbst denken ist bequem.",
+          "falsch",
+          "Ein Buch, ein Pfarrer oder ein Arzt denkt für sie. Das ist bequem."
+        ],
+        [
+          "Friedrich II. liest die Antwort von Kant.",
+          "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá los imperativos (habe, denk, frag, lies, räsoniert, gehorcht, antworten Sie)",
+        "label": "Tocá los imperativos: lo que alguien manda hacer",
         "targets": [
           "habe",
           "denk",
@@ -718,49 +800,59 @@
       },
       "questions": [
         [
-          "¿Cómo es la casa de Goethe?",
+          "¿De quién recibió Goethe su casa?",
           [
-            "grande y luminosa",
-            "chica y oscura",
-            "vieja y fea"
+            "de su amigo Schiller",
+            "de su mujer, Charlotte",
+            "del duque Carl August"
           ],
-          "grande y luminosa"
+          "del duque Carl August"
         ],
         [
           "¿Cuándo escribe Schiller a menudo?",
           [
-            "de noche",
-            "a la mañana",
-            "los domingos"
+            "de mañana",
+            "de tarde",
+            "de noche"
           ],
           "de noche"
         ],
         [
-          "¿Por qué hay manzanas podridas en la mesa de Schiller?",
+          "¿Qué son hoy las dos casas?",
           [
-            "porque necesita el olor para trabajar",
-            "porque no limpia nunca",
-            "porque le gustan las manzanas"
+            "museos",
+            "escuelas",
+            "viviendas"
           ],
-          "porque necesita el olor para trabajar"
+          "museos"
         ]
       ],
       "vf": [
         [
           "Schillers Wohnung ist sehr groß.",
-          "falsch"
+          "falsch",
+          "Seine Wohnung ist nicht groß"
         ],
         [
           "Goethes Haus ist ein Geschenk.",
           "richtig"
         ],
         [
-          "Goethe hat einen Hund.",
+          "Die zwei Häuser sind sehr weit.",
+          "falsch",
+          "Die zwei Häuser sind nicht weit"
+        ],
+        [
+          "Schiller arbeitet oft in der Nacht.",
+          "richtig"
+        ],
+        [
+          "Goethe besucht Schiller am Sonntag.",
           "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá los posesivos (sein, seine, ihre)",
+        "label": "Tocá los posesivos",
         "targets": [
           "sein",
           "seine",
@@ -802,8 +894,8 @@
         [
           "¿Qué pasa con un obrero enfermo hacia 1880?",
           [
+            "recibe ayuda del Estado",
             "se queda sin plata",
-            "va gratis a un buen hospital",
             "cobra una jubilación"
           ],
           "se queda sin plata"
@@ -811,20 +903,20 @@
         [
           "¿Qué hace Bismarck en 1878?",
           [
-            "prohíbe las asociaciones y los diarios socialdemócratas",
-            "crea el seguro de salud",
-            "funda un partido"
+            "prohíbe diarios y asociaciones",
+            "aprueba el seguro de salud",
+            "aprueba la jubilación obrera"
           ],
-          "prohíbe las asociaciones y los diarios socialdemócratas"
+          "prohíbe diarios y asociaciones"
         ],
         [
           "¿Quién paga el seguro de salud?",
           [
-            "los obreros y los patrones juntos",
-            "solo el Estado",
-            "solo los obreros"
+            "el Estado, con los patrones",
+            "solamente los patrones",
+            "los obreros y los patrones"
           ],
-          "los obreros y los patrones juntos"
+          "los obreros y los patrones"
         ]
       ],
       "vf": [
@@ -834,10 +926,19 @@
         ],
         [
           "Bismarck hat die Sozialdemokraten gemocht.",
-          "falsch"
+          "falsch",
+          "Otto von Bismarck hat die Sozialdemokraten nicht gemocht"
         ],
         [
           "Bismarck hat Fabriken gekauft.",
+          "steht nicht im Text"
+        ],
+        [
+          "Deutschland hat heute noch eine Krankenversicherung.",
+          "richtig"
+        ],
+        [
+          "1880 haben die Arbeiter zwölf Stunden am Tag gearbeitet.",
           "steht nicht im Text"
         ]
       ],
@@ -885,37 +986,37 @@
       },
       "questions": [
         [
-          "¿Qué era la Hansa?",
+          "¿Qué pasó en 1669?",
           [
-            "una liga de ciudades y comerciantes",
-            "un reino",
-            "un ejército"
+            "el último viaje de los barcos",
+            "la última reunión de la Hansa",
+            "la elección del rey de la Hansa"
           ],
-          "una liga de ciudades y comerciantes"
+          "la última reunión de la Hansa"
         ],
         [
           "¿Qué llegaba de Novgorod?",
           [
             "pieles y cera",
-            "bacalao seco",
-            "sal"
+            "bacalao y sal",
+            "cera y bacalao"
           ],
           "pieles y cera"
         ],
         [
           "¿Qué quiere decir HH en los autos de Hamburgo?",
           [
+            "Hafenstadt Hamburg",
             "Hansestadt Hamburg",
-            "Haus Hamburg",
-            "Hafen Hamburg"
+            "Hauptstadt Hamburg"
           ],
           "Hansestadt Hamburg"
         ]
       ],
       "vf": [
         [
-          "Die Hanse hatte einen König.",
-          "falsch"
+          "Die Hanse hatte mehr als tausend Schiffe.",
+          "steht nicht im Text"
         ],
         [
           "Die Kaufleute sind nach London gefahren.",
@@ -923,6 +1024,15 @@
         ],
         [
           "Eine Kogge war sehr teuer.",
+          "steht nicht im Text"
+        ],
+        [
+          "Aus Nowgorod ist Stockfisch gekommen.",
+          "falsch",
+          "Aus Bergen ist Stockfisch gekommen"
+        ],
+        [
+          "Kaufleute aus London sind nach Lübeck gefahren.",
           "steht nicht im Text"
         ]
       ],
@@ -966,29 +1076,29 @@
         [
           "¿Por qué las tierras pasan a Maria Theresia?",
           [
-            "porque su padre no tiene un hijo varón",
-            "porque se casa con un rey",
-            "porque gana una guerra"
+            "porque los príncipes están de acuerdo",
+            "porque se casa con un heredero francés",
+            "porque el padre no tiene hijos varones"
           ],
-          "porque su padre no tiene un hijo varón"
+          "porque el padre no tiene hijos varones"
         ],
         [
           "¿Quién la ayuda?",
           [
+            "los franceses",
             "los húngaros",
-            "Federico II",
-            "Francia"
+            "los prusianos"
           ],
           "los húngaros"
         ],
         [
-          "¿Qué trae la reforma de 1774?",
+          "¿Con qué tierras se queda María Teresa?",
           [
-            "la escuela obligatoria",
-            "un impuesto nuevo",
-            "un ejército nuevo"
+            "con Austria, Silesia y Prusia",
+            "con Austria, Hungría y Bohemia",
+            "con Hungría, Silesia y Francia"
           ],
-          "la escuela obligatoria"
+          "con Austria, Hungría y Bohemia"
         ]
       ],
       "vf": [
@@ -998,15 +1108,25 @@
         ],
         [
           "Friedrich II. hilft Maria Theresia.",
-          "falsch"
+          "falsch",
+          "Friedrich II. von Preußen nimmt ihr Schlesien weg"
         ],
         [
           "Maria Theresia spricht gut Französisch.",
           "steht nicht im Text"
+        ],
+        [
+          "Schlesien gehört jetzt Friedrich II.",
+          "richtig"
+        ],
+        [
+          "Marie Antoinette ist die Schwester von Maria Theresia.",
+          "falsch",
+          "Sie sucht ihren Töchtern Männer in ganz Europa: Marie Antoinette heiratet 1770 Ludwig"
         ]
       ],
       "hunt": {
-        "label": "Tocá los dativos (seiner, vielen, ihr, ihren, dem, den, allen)",
+        "label": "Tocá los dativos: el pronombre, o la palabra que va delante del sustantivo (el sustantivo no)",
         "targets": [
           "seiner",
           "vielen",
@@ -1015,6 +1135,9 @@
           "dem",
           "den",
           "allen"
+        ],
+        "skip": [
+          "den dauphin"
         ]
       }
     },
@@ -1061,35 +1184,36 @@
         [
           "¿Por qué el parlamento va a la Paulskirche?",
           [
-            "porque hay mucho lugar",
-            "porque ahí vive el presidente",
-            "porque es una orden del rey"
+            "porque no tiene altar",
+            "porque tiene mucho lugar",
+            "porque queda en el centro"
           ],
-          "porque hay mucho lugar"
+          "porque tiene mucho lugar"
         ],
         [
           "¿Qué tapa el cuadro de Germania?",
           [
-            "el órgano",
             "el altar",
-            "la mesa del presidente"
+            "la galería",
+            "el órgano"
           ],
           "el órgano"
         ],
         [
-          "¿De dónde sacan su nombre los grupos políticos?",
+          "¿Qué hace que ese parlamento se termine pronto?",
           [
-            "del café o la fonda donde se juntan",
-            "de sus ciudades",
-            "de sus líderes"
+            "el rey de Prusia rechaza la corona",
+            "los conservadores dejan la iglesia",
+            "los partidos no eligen presidente"
           ],
-          "del café o la fonda donde se juntan"
+          "el rey de Prusia rechaza la corona"
         ]
       ],
       "vf": [
         [
           "Die Konservativen sitzen in der Kirche links.",
-          "falsch"
+          "falsch",
+          "Rechts sitzen die Konservativen"
         ],
         [
           "Das Bild hängt über dem Tisch.",
@@ -1098,10 +1222,20 @@
         [
           "Der Präsident kommt aus Berlin.",
           "steht nicht im Text"
+        ],
+        [
+          "1848 gibt es in Deutschland schon Parteien.",
+          "falsch",
+          "Parteien gibt es noch nicht"
+        ],
+        [
+          "Der König von Preußen möchte die Krone.",
+          "falsch",
+          "Der König sagt Nein"
         ]
       ],
       "hunt": {
-        "label": "Tocá las preposiciones de dos casos, solas o pegadas al artículo (in, ins, im, am, auf, über, vor, hinter)",
+        "label": "Tocá las preposiciones de dos casos, solas o pegadas al artículo",
         "targets": [
           "in",
           "ins",
@@ -1164,29 +1298,29 @@
         [
           "¿Por qué Simmel no tiene sueldo?",
           [
-            "porque a sus colegas no les gusta que sea de familia judía",
-            "porque nadie va a sus clases",
-            "porque escribe sobre la moda"
+            "porque no tiene alumnos",
+            "porque su familia es judía",
+            "porque su familia es rica"
           ],
-          "porque a sus colegas no les gusta que sea de familia judía"
+          "porque su familia es judía"
         ],
         [
-          "¿Qué hace la señora rica cuando la vecina se viste igual?",
+          "¿Qué dice Simmel de la pollera angosta y de la ancha?",
           [
-            "busca otra moda",
-            "le presta los zapatos",
-            "vuelve a usar el sobretodo viejo"
+            "que la comodidad no importa",
+            "que la angosta es cómoda",
+            "que la ancha es más práctica"
           ],
-          "busca otra moda"
+          "que la comodidad no importa"
         ],
         [
           "¿Por qué el hombre del sobretodo viejo tampoco es libre?",
           [
-            "porque mira la moda para hacer lo contrario",
-            "porque no tiene plata",
-            "porque su mujer le elige la ropa"
+            "porque mira la moda y hace lo mismo",
+            "porque quiere parecerse a las familias ricas",
+            "porque mira la moda y hace lo contrario"
           ],
-          "porque mira la moda para hacer lo contrario"
+          "porque mira la moda y hace lo contrario"
         ]
       ],
       "vf": [
@@ -1196,11 +1330,21 @@
         ],
         [
           "Die Mode beginnt bei der Nachbarin.",
-          "falsch"
+          "falsch",
+          "Die Mode beginnt oben, bei den reichen Familien"
         ],
         [
           "Simmel trägt gern den schwarzen Mantel.",
           "steht nicht im Text"
+        ],
+        [
+          "Reiche Frauen tragen die neue Mode zuerst.",
+          "richtig"
+        ],
+        [
+          "Simmel sagt: Der Mann ohne Mode ist frei.",
+          "falsch",
+          "Ist er frei? Nein: Auch er schaut zuerst auf die Mode"
         ]
       ],
       "hunt": {
@@ -1270,44 +1414,54 @@
       },
       "questions": [
         [
-          "¿Por qué en 1816 casi no hay verano en Europa?",
+          "¿Qué comen los más pobres en Württemberg?",
           [
-            "por la ceniza y los gases de un volcán",
-            "por una guerra",
-            "por un invierno muy largo en Rusia"
+            "pan de cereal, y fruta",
+            "pan con paja, y pasto",
+            "carne de sus animales"
           ],
-          "por la ceniza y los gases de un volcán"
+          "pan con paja, y pasto"
         ],
         [
           "¿Qué hace la reina Katharina?",
           [
-            "organiza sopa y trabajo para los pobres",
-            "se va a América con los campesinos",
-            "funda el Oktoberfest de Múnich"
+            "organiza una fiesta anual para campesinos",
+            "funda una escuela para los campesinos",
+            "organiza sopa y trabajo para los pobres"
           ],
           "organiza sopa y trabajo para los pobres"
         ],
         [
-          "¿Quién recibe un premio en la fiesta de Cannstatt?",
+          "¿Qué campesinos reciben un premio en la fiesta de Cannstatt?",
           [
-            "los campesinos con los animales más lindos",
-            "las familias más pobres",
-            "los mejores estudiantes"
+            "los de los animales más lindos",
+            "los de los animales más grandes",
+            "los de la cosecha más grande"
           ],
-          "los campesinos con los animales más lindos"
+          "los de los animales más lindos"
         ]
       ],
       "vf": [
         [
           "1817 ist das Getreide billiger als 1815.",
-          "falsch"
+          "falsch",
+          "1817 kostet das Getreide fast dreimal so viel wie 1815"
         ],
         [
           "Katharina ist jünger als der König.",
           "richtig"
         ],
         [
-          "Katharina hat drei Kinder.",
+          "Heute gibt es das Fest in Cannstatt nicht mehr.",
+          "falsch",
+          "Das Fest gibt es noch heute"
+        ],
+        [
+          "Der Sommer 1817 ist auch sehr kalt.",
+          "steht nicht im Text"
+        ],
+        [
+          "Das Fest in Cannstatt ist billiger als das Oktoberfest.",
           "steht nicht im Text"
         ]
       ],
@@ -1376,20 +1530,20 @@
         [
           "¿Qué hace que Semmelweis entienda el problema?",
           [
-            "un médico sale lastimado de una autopsia y muere con la misma fiebre",
-            "una madre le escribe una carta",
-            "lee un libro sobre el jabón"
+            "la fiebre de un estudiante",
+            "la muerte de un médico herido",
+            "la muerte de una madre joven"
           ],
-          "un médico sale lastimado de una autopsia y muere con la misma fiebre"
+          "la muerte de un médico herido"
         ],
         [
-          "¿Por qué se enojan muchos colegas?",
+          "¿Qué cambia Semmelweis en el lavado de manos?",
           [
-            "no quieren oír que la culpa es de los médicos",
-            "la cal clorada es muy cara",
-            "quieren trabajar con las parteras"
+            "se lavan dos veces con jabón",
+            "se lavan antes de la autopsia",
+            "se lavan con cal clorada"
           ],
-          "no quieren oír que la culpa es de los médicos"
+          "se lavan con cal clorada"
         ]
       ],
       "vf": [
@@ -1399,15 +1553,24 @@
         ],
         [
           "1848 sterben in der ersten Klinik mehr Mütter als 1846.",
-          "falsch"
+          "falsch",
+          "1848 stirbt in der ersten Klinik nur noch etwa eine von hundert Müttern"
         ],
         [
-          "Semmelweis hat drei Kinder.",
+          "1850 geht Semmelweis aus Wien weg.",
+          "richtig"
+        ],
+        [
+          "Die zweite Klinik ist kleiner als die erste.",
           "steht nicht im Text"
+        ],
+        [
+          "Nach einer Autopsie stirbt auch ein Arzt.",
+          "richtig"
         ]
       ],
       "hunt": {
-        "label": "Tocá los pronombres reflexivos (sich, dich, dir)",
+        "label": "Tocá los pronombres reflexivos",
         "targets": [
           "sich",
           "dich",
@@ -1454,31 +1617,31 @@
       },
       "questions": [
         [
-          "¿Qué horario elige Schopenhauer para sus clases?",
+          "¿Qué piensa Schopenhauer de Hegel?",
           [
-            "el mismo que Hegel",
-            "uno bien temprano",
-            "uno en que Hegel no está"
+            "que es un gran filósofo",
+            "que es un charlatán",
+            "que vive de su padre"
           ],
-          "el mismo que Hegel"
+          "que es un charlatán"
         ],
         [
-          "¿Qué pasa en el invierno?",
+          "¿Qué espera Schopenhauer cuando elige la hora de Hegel?",
           [
-            "no hay clase porque van muy pocos",
-            "Hegel va a escucharlo",
-            "la sala se llena"
+            "que los alumnos lo prefieran",
+            "que Hegel vaya a escucharlo",
+            "que la universidad le pague"
           ],
-          "no hay clase porque van muy pocos"
+          "que los alumnos lo prefieran"
         ],
         [
           "¿Qué critica Schopenhauer de muchos profesores?",
           [
-            "que viven de la filosofía y no para la filosofía",
-            "que escriben libros gordos",
-            "que son demasiado viejos"
+            "que viven para la filosofía",
+            "que hablan mal de Hegel",
+            "que viven de la filosofía"
           ],
-          "que viven de la filosofía y no para la filosofía"
+          "que viven de la filosofía"
         ]
       ],
       "vf": [
@@ -1488,15 +1651,24 @@
         ],
         [
           "1820 kaufen viele Studenten das Buch von Schopenhauer.",
-          "falsch"
+          "falsch",
+          "aber fast niemand kauft es"
         ],
         [
           "Hegel findet, dass Schopenhauer recht hat.",
           "steht nicht im Text"
+        ],
+        [
+          "Zu Schopenhauer kommen nicht viele Studenten.",
+          "richtig"
+        ],
+        [
+          "Schopenhauer bekommt 1851 viel Geld für sein Buch.",
+          "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá las conjunciones wenn, dass, weil y denn",
+        "label": "Tocá las conjunciones que dicen «que», «si» o «cuando», y «porque»",
         "targets": [
           "wenn",
           "dass",
@@ -1556,37 +1728,38 @@
       },
       "questions": [
         [
-          "¿Qué esperan los estudiantes de Weber?",
+          "¿Cuánto cobra en América un académico joven?",
           [
-            "una respuesta clara para su vida",
-            "un trabajo en Estados Unidos",
-            "plata para estudiar"
+            "nada, al principio",
+            "poco, pero seguro",
+            "mucho, si tiene suerte"
           ],
-          "una respuesta clara para su vida"
+          "poco, pero seguro"
         ],
         [
           "Según Weber, ¿por qué un buen académico quizás no consigue un puesto fijo?",
           [
             "porque el azar pesa mucho",
-            "porque trabaja poco",
-            "porque es muy joven"
+            "porque le falta pasión",
+            "porque el sueldo es bajo"
           ],
           "porque el azar pesa mucho"
         ],
         [
-          "¿Qué no puede dar un profesor?",
+          "¿Qué hace falta para dedicarse a la ciencia, según Weber?",
           [
-            "una fe nueva",
-            "un pensamiento claro",
-            "un consejo simple"
+            "una creencia verdadera",
+            "un puesto bien pagado",
+            "una pasión verdadera"
           ],
-          "una fe nueva"
+          "una pasión verdadera"
         ]
       ],
       "vf": [
         [
           "In Deutschland bekommt ein junger Wissenschaftler zuerst ein gutes Gehalt.",
-          "falsch"
+          "falsch",
+          "In Deutschland bekommt er zuerst gar kein Gehalt"
         ],
         [
           "Studenten haben Weber eingeladen.",
@@ -1594,6 +1767,15 @@
         ],
         [
           "Weber trinkt am Abend mit den Studenten Bier.",
+          "steht nicht im Text"
+        ],
+        [
+          "Weber möchte den Studenten einen neuen Glauben geben.",
+          "falsch",
+          "aber keinen neuen Glauben geben"
+        ],
+        [
+          "Weber wohnt seit 1917 in München.",
           "steht nicht im Text"
         ]
       ],
@@ -1667,37 +1849,38 @@
       },
       "questions": [
         [
-          "¿Por qué los soldados le hacen caso a Voigt?",
+          "¿Por qué Voigt ya no puede vivir con su hermana?",
           [
-            "porque tiene puesto un uniforme",
-            "porque lo conocen",
-            "porque les paga"
+            "porque la policía no lo deja",
+            "porque no le dieron un pasaporte",
+            "porque vuelve a la cárcel"
           ],
-          "porque tiene puesto un uniforme"
+          "porque la policía no lo deja"
         ],
         [
           "¿Qué dice Voigt cuando lo encuentra la policía?",
           [
+            "que solo necesitaba la plata",
             "que solo buscaba un pasaporte",
-            "que la plata era suya",
-            "que es capitán de verdad"
+            "que solo cumplía una orden"
           ],
           "que solo buscaba un pasaporte"
         ],
         [
           "¿Por qué no le creen los jueces?",
           [
-            "en esa municipalidad no se dan pasaportes",
-            "él ya tenía pasaporte",
-            "los soldados lo contaron todo"
+            "porque ya tenía un pasaporte",
+            "porque los soldados lo acusaron",
+            "porque allá no daban pasaportes"
           ],
-          "en esa municipalidad no se dan pasaportes"
+          "porque allá no daban pasaportes"
         ]
       ],
       "vf": [
         [
           "Voigt unterschreibt mit seinem richtigen Namen.",
-          "falsch"
+          "falsch",
+          "Er unterschreibt sogar eine Quittung, mit einem falschen Namen"
         ],
         [
           "Voigt wohnt bei seiner Schwester.",
@@ -1706,10 +1889,19 @@
         [
           "Der Bürgermeister bekommt einen Brief von Voigt.",
           "steht nicht im Text"
+        ],
+        [
+          "Kein Soldat möchte wissen, wer Voigt ist.",
+          "richtig"
+        ],
+        [
+          "1906 ist Voigt seit fünfzehn Jahren frei.",
+          "falsch",
+          "Seit ein paar Monaten ist er frei, nach fünfzehn Jahren im Gefängnis"
         ]
       ],
       "hunt": {
-        "label": "Tocá las preposiciones que siempre van con el mismo caso (für, ohne, gegen, durch; seit, nach, bei, von, aus, mit, zur)",
+        "label": "Tocá las preposiciones que piden siempre el mismo caso, solas o pegadas al artículo (las de dónde / adónde no)",
         "targets": [
           "für",
           "ohne",
@@ -1768,9 +1960,9 @@
         [
           "¿Qué no podían hacer las mujeres en Prusia cuando Marie era chica?",
           [
-            "entrar en un partido",
             "trabajar en una fábrica",
-            "ir a la escuela"
+            "entrar en un partido",
+            "terminar la escuela"
           ],
           "entrar en un partido"
         ],
@@ -1778,19 +1970,19 @@
           "¿Qué pasa cuando ella empieza su discurso?",
           [
             "muchos se ríen",
-            "todos aplauden",
-            "el presidente la interrumpe"
+            "muchos aplauden",
+            "muchos se van"
           ],
           "muchos se ríen"
         ],
         [
-          "¿Por qué las mujeres no tenían que agradecerle al gobierno?",
+          "¿Qué hizo Marie Juchacz en 1908?",
           [
-            "votar no era un regalo, era lo que correspondía",
-            "el gobierno estaba en contra",
-            "ya votaban desde 1908"
+            "entró en un partido",
+            "votó por primera vez",
+            "habló en el parlamento"
           ],
-          "votar no era un regalo, era lo que correspondía"
+          "entró en un partido"
         ]
       ],
       "vf": [
@@ -1800,10 +1992,20 @@
         ],
         [
           "Im November 1918 wählten die Frauen zum ersten Mal.",
-          "falsch"
+          "falsch",
+          "im Januar 1919 wählten sie zum ersten Mal"
         ],
         [
           "Marie Juchacz sprach im Parlament eine Stunde lang.",
+          "steht nicht im Text"
+        ],
+        [
+          "Marie Juchacz dankte der Regierung für das Wahlrecht.",
+          "falsch",
+          "Die Frauen mussten der Regierung nicht danken"
+        ],
+        [
+          "Ihr Mann blieb allein in Landsberg.",
           "steht nicht im Text"
         ]
       ],
@@ -1865,44 +2067,53 @@
       },
       "questions": [
         [
-          "¿Qué pasó con la biblioteca cuando la gente tuvo más tiempo?",
+          "¿A cuánta gente del pueblo le faltaba el trabajo?",
           [
-            "se llevaban la mitad de los libros que antes",
-            "se llenó de lectores",
-            "cerró porque era cara"
+            "a la mitad de las familias",
+            "a la mayoría de las familias",
+            "a una de cada diez familias"
           ],
-          "se llevaban la mitad de los libros que antes"
+          "a la mayoría de las familias"
         ],
         [
           "¿Por qué las mujeres caminaban más rápido?",
           [
-            "en casa las esperaba mucho trabajo",
-            "tenían reloj",
-            "no querían hablar con los investigadores"
+            "las esperaban los hombres",
+            "las miraban los investigadores",
+            "las esperaba trabajo en casa"
           ],
-          "en casa las esperaba mucho trabajo"
+          "las esperaba trabajo en casa"
         ],
         [
-          "¿Qué muestra lo de los relojes?",
+          "¿Qué muestra que tantos hombres no llevaran reloj?",
           [
-            "que para muchos hombres la hora ya no importaba",
-            "que los relojes eran caros",
-            "que los hombres eran puntuales"
+            "que la hora ya no les importaba",
+            "que siempre andaban apurados",
+            "que estaban esperando a alguien"
           ],
-          "que para muchos hombres la hora ya no importaba"
+          "que la hora ya no les importaba"
         ]
       ],
       "vf": [
         [
           "Die Männer in Marienthal gingen schneller als die Frauen.",
-          "falsch"
+          "falsch",
+          "Die Frauen gingen schneller als die Männer"
         ],
         [
-          "Die Leute sprachen weniger über Politik als früher.",
+          "Die Bibliothek kostete nichts mehr.",
           "richtig"
         ],
         [
           "Marie Jahoda wohnte als Kind in Marienthal.",
+          "steht nicht im Text"
+        ],
+        [
+          "Viele Arbeitslose lasen keine Zeitung mehr.",
+          "richtig"
+        ],
+        [
+          "1932 kam eine neue Fabrik nach Marienthal.",
           "steht nicht im Text"
         ]
       ],
@@ -1956,49 +2167,60 @@
       },
       "questions": [
         [
-          "¿Qué hace Wittgenstein con su herencia?",
+          "¿Por qué deja de ser maestro?",
           [
-            "se la da a sus hermanos",
-            "compra una escuela",
-            "la pierde en la guerra"
+            "le ofrecieron un puesto en Cambridge",
+            "le pegó a un chico, que se desmayó",
+            "quiso hacerle una casa a la hermana"
           ],
-          "se la da a sus hermanos"
+          "le pegó a un chico, que se desmayó"
         ],
         [
           "¿Para qué hace un diccionario con los chicos?",
           [
-            "para que escriban mejor",
-            "para ganar plata",
-            "para volver a Cambridge"
+            "para que lean su libro",
+            "para que aprendan lógica",
+            "para que escriban mejor"
           ],
           "para que escriban mejor"
         ],
         [
           "¿Por qué vuelve a la filosofía?",
           [
-            "entiende que su libro no resuelve todos los problemas",
-            "su hermana se lo pide",
-            "necesita un sueldo"
+            "porque ve que su libro no alcanza",
+            "porque ya gastó toda su herencia",
+            "porque su hermana se lo pide"
           ],
-          "entiende que su libro no resuelve todos los problemas"
+          "porque ve que su libro no alcanza"
         ]
       ],
       "vf": [
         [
           "Wittgenstein wird Lehrer, um reich zu werden.",
-          "falsch"
+          "falsch",
+          "sein ganzes Geld seinen Geschwistern zu geben und Lehrer zu werden"
         ],
         [
           "1929 geht Wittgenstein nach Cambridge zurück.",
           "richtig"
         ],
         [
-          "Die Kinder in Trattenbach lernen mit Wittgenstein Englisch.",
+          "Wittgenstein war als Lehrer sehr geduldig.",
+          "falsch",
+          "er ist ungeduldig, und manchmal schlägt er die Kinder"
+        ],
+        [
+          "Wittgenstein plant das Haus für seine Schwester allein.",
+          "falsch",
+          "plant mit einem Freund ein Haus für seine Schwester"
+        ],
+        [
+          "Der Junge kommt nach einer Woche wieder in die Schule.",
           "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá las formas de werden y las palabritas um, zu y damit",
+        "label": "Tocá las formas de werden y las palabritas que dicen «para» o van delante de un infinitivo",
         "targets": [
           "wird",
           "werden",
@@ -2059,35 +2281,36 @@
         [
           "¿Qué leía Elias en Londres?",
           [
-            "libros viejos de buenos modales",
-            "novelas sobre reyes",
-            "diarios alemanes"
+            "libros de cuentos para chicos",
+            "libros sobre buenos modales",
+            "libros sobre la cocina antigua"
           ],
-          "libros viejos de buenos modales"
+          "libros sobre buenos modales"
         ],
         [
-          "¿Dónde buscó Elias la causa del cambio?",
+          "¿Cómo se comía a menudo en la época de Erasmo?",
           [
-            "en la corte, donde todos se observaban",
-            "en las escuelas",
-            "en las iglesias"
+            "cada uno con su tenedor",
+            "cada uno de su plato",
+            "todos de una misma fuente"
           ],
-          "en la corte, donde todos se observaban"
+          "todos de una misma fuente"
         ],
         [
-          "¿Qué pasa al final con las reglas que venían de afuera?",
+          "¿Qué hizo famoso a Elias?",
           [
-            "cada uno las lleva en la cabeza",
-            "nadie las respeta",
-            "desaparecen con la guerra"
+            "la primera edición suiza de 1939",
+            "la edición de bolsillo de 1976",
+            "la edición inglesa de 1933"
           ],
-          "cada uno las lleva en la cabeza"
+          "la edición de bolsillo de 1976"
         ]
       ],
       "vf": [
         [
           "Elias war 1939 schon berühmt.",
-          "falsch"
+          "falsch",
+          "Erst das Taschenbuch, das 1976 erschien, machte ihn berühmt"
         ],
         [
           "Elias ging aus Deutschland weg, weil er Jude war.",
@@ -2096,6 +2319,15 @@
         [
           "Elias aß immer mit einer Gabel aus Silber.",
           "steht nicht im Text"
+        ],
+        [
+          "Am Hof sah jeder, was die anderen machten.",
+          "richtig"
+        ],
+        [
+          "Erasmus schrieb sein Buch für die Leute am Hof.",
+          "falsch",
+          "In einem Buch, das Erasmus 1530 für Kinder schrieb"
         ]
       ],
       "hunt": {
@@ -2149,49 +2381,59 @@
       },
       "questions": [
         [
-          "¿Qué diría el demonio?",
+          "¿Cómo se le ocurrió la idea a Nietzsche?",
           [
-            "que vas a vivir la misma vida infinitas veces",
-            "que vas a morir mañana",
-            "que podés elegir otra vida"
+            "soñando, una noche de luna",
+            "enfermo, solo en su cuarto",
+            "caminando junto a un lago"
           ],
-          "que vas a vivir la misma vida infinitas veces"
+          "caminando junto a un lago"
         ],
         [
           "¿Por qué era difícil para Nietzsche decir que sí?",
           [
-            "también volverían sus dolores de cabeza",
-            "le tenía miedo a la noche",
-            "quería una vida distinta en la ciudad"
+            "volverían sus dolores de cabeza",
+            "tendría que vivir una vida nueva",
+            "el demonio no lo dejaría dormir"
           ],
-          "también volverían sus dolores de cabeza"
+          "volverían sus dolores de cabeza"
         ],
         [
           "¿Para qué sirve la pregunta?",
           [
-            "para ver cuánto pesa cada decisión",
-            "para adivinar el futuro",
-            "para dormir mejor"
+            "para conocer el futuro",
+            "para pesar cada decisión",
+            "para olvidar los dolores"
           ],
-          "para ver cuánto pesa cada decisión"
+          "para pesar cada decisión"
         ]
       ],
       "vf": [
         [
           "In dem neuen Leben wäre alles anders.",
-          "falsch"
+          "falsch",
+          "Nichts wäre neu"
         ],
         [
           "Nietzsche war oft krank.",
           "richtig"
         ],
         [
-          "Nietzsche hätte gern ein Haus am See.",
+          "Nietzsche war nie allein.",
+          "falsch",
+          "Er war oft krank und oft allein"
+        ],
+        [
+          "Nietzsche würde gern immer in der Schweiz leben.",
+          "steht nicht im Text"
+        ],
+        [
+          "Nietzsche sprach mit einem Freund über den Dämon.",
           "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá las formas del Konjunktiv II (würde, wäre, hätte, könnte, sollte…)",
+        "label": "Tocá las formas del Konjunktiv II: lo imaginado, no lo que pasó",
         "targets": [
           "wäre",
           "würde",
@@ -2249,35 +2491,36 @@
         [
           "¿Por qué tuvo que huir el gobierno?",
           [
-            "la mayoría de los generales no quiso ayudarlo",
-            "no había trenes",
-            "los obreros lo echaron"
+            "los obreros hicieron una huelga general",
+            "los generales no quisieron ayudarlo",
+            "los empleados no le dieron plata"
           ],
-          "la mayoría de los generales no quiso ayudarlo"
+          "los generales no quisieron ayudarlo"
         ],
         [
           "¿Qué hizo el Banco Central?",
           [
-            "no le dio plata a Kapp",
-            "les pagó a los soldados",
-            "se mudó a Stuttgart"
+            "le prestó plata a Kapp",
+            "les pagó a los huelguistas",
+            "no le dio plata a Kapp"
           ],
           "no le dio plata a Kapp"
         ],
         [
           "¿Cómo terminó el golpe?",
           [
-            "Kapp abandonó y después huyó a Suecia",
-            "los generales arrestaron a Kapp",
-            "Kapp ganó las elecciones"
+            "Kapp abandonó y huyó a Suecia",
+            "Kapp cayó preso en Stuttgart",
+            "los generales echaron a Kapp"
           ],
-          "Kapp abandonó y después huyó a Suecia"
+          "Kapp abandonó y huyó a Suecia"
         ]
       ],
       "vf": [
         [
           "Während des Streiks fuhren in Berlin alle Züge.",
-          "falsch"
+          "falsch",
+          "Während des Streiks fuhren fast keine Züge"
         ],
         [
           "Die Regierung ging zuerst nach Dresden.",
@@ -2286,10 +2529,18 @@
         [
           "Kapp fragte in Schweden, ob er dort Arbeit finden könnte.",
           "steht nicht im Text"
+        ],
+        [
+          "Der Putsch dauerte weniger als eine Woche.",
+          "richtig"
+        ],
+        [
+          "Kapp bekam von der Reichsbank kein Geld.",
+          "richtig"
         ]
       ],
       "hunt": {
-        "label": "Tocá wegen, trotz y während, el artículo des y las palabras que abren una pregunta indirecta (ob, wie)",
+        "label": "Tocá las preposiciones de genitivo, el artículo des y las palabras que abren una pregunta indirecta",
         "targets": [
           "wegen",
           "trotz",
@@ -2351,43 +2602,53 @@
         [
           "¿Cómo se repartían los volantes en 1942?",
           [
-            "por correo, en sobres",
-            "desde un avión",
-            "en los tranvías"
+            "lanzados desde aviones",
+            "enviados por correo",
+            "dejados en las puertas"
           ],
-          "por correo, en sobres"
+          "enviados por correo"
         ],
         [
-          "¿Quién retiene a los hermanos en la universidad?",
+          "¿Quién retiene primero a los hermanos en la universidad?",
           [
             "el portero",
-            "un profesor",
-            "un estudiante"
+            "la Gestapo",
+            "un profesor"
           ],
           "el portero"
         ],
         [
-          "¿Qué pasó con uno de los volantes después de las ejecuciones?",
+          "¿Con qué llaman la atención en la universidad?",
           [
-            "aviones británicos lo lanzaron sobre ciudades alemanas",
-            "la Gestapo lo publicó en un diario",
-            "quedó escondido en la universidad"
+            "con papeles en las puertas",
+            "con una valija olvidada",
+            "con papeles tirados al hall"
           ],
-          "aviones británicos lo lanzaron sobre ciudades alemanas"
+          "con papeles tirados al hall"
         ]
       ],
       "vf": [
         [
-          "Der Text wurde in England noch einmal gedruckt.",
+          "Christoph Probst wird zusammen mit den Geschwistern verurteilt.",
           "richtig"
         ],
         [
           "Der Prozess dauerte viele Tage.",
-          "falsch"
+          "falsch",
+          "Der Prozess dauert nur wenige Stunden"
         ],
         [
           "Der Hausmeister bekam Geld für seine Hilfe.",
           "steht nicht im Text"
+        ],
+        [
+          "Der Hausmeister wirft das Papier in die Halle.",
+          "falsch",
+          "Sophie wirft ihn vom zweiten Stock in die große Halle hinunter"
+        ],
+        [
+          "Ein Text der Gruppe wurde auch in England gedruckt.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -2460,34 +2721,35 @@
           "¿Por qué Hasso Herschel se suma al plan del túnel?",
           [
             "su hermana quedó en el Este",
-            "quiere filmar una película",
-            "quiere volver al Este"
+            "su bebé quedó en el Este",
+            "quiere filmar una película"
           ],
           "su hermana quedó en el Este"
         ],
         [
-          "¿Qué critican diecisiete de los que ayudaron?",
+          "¿Qué hacían los que cavaban cuando entraba agua?",
           [
-            "que se vendieran los derechos de la filmación",
-            "que el túnel fuera demasiado corto",
-            "que participaran italianos"
+            "la sacaban con baldes",
+            "esperaban a que se fuera",
+            "salían por el lado este"
           ],
-          "que se vendieran los derechos de la filmación"
+          "esperaban a que se fuera"
         ],
         [
           "¿De dónde sale el nombre «Tunnel 29»?",
           [
-            "del número de personas que escaparon",
-            "del número de la casa",
-            "de los metros de largo"
+            "de los metros que tenía",
+            "de los ayudantes que cavaron",
+            "de las personas que escaparon"
           ],
-          "del número de personas que escaparon"
+          "de las personas que escaparon"
         ]
       ],
       "vf": [
         [
           "Anita war 1961 mit ihrem Bruder geflohen.",
-          "falsch"
+          "falsch",
+          "seine Schwester Anita war mit ihrem Mann im Osten geblieben"
         ],
         [
           "Der Tunnel begann in einem Keller in der Bernauer Straße.",
@@ -2495,6 +2757,15 @@
         ],
         [
           "Hasso und Anita haben noch einen Bruder.",
+          "steht nicht im Text"
+        ],
+        [
+          "Astrid hat einen Film über ihren Vater gemacht.",
+          "falsch",
+          "machte 2011 einen Dokumentarfilm über ihren Onkel Hasso"
+        ],
+        [
+          "Der amerikanische Fernsehsender kam aus New York.",
           "steht nicht im Text"
         ]
       ],
@@ -2558,29 +2829,29 @@
       },
       "questions": [
         [
-          "¿De dónde salió la plata del instituto?",
+          "¿Qué idea trae «Dialektik der Aufklärung»?",
           [
-            "del comercio de granos en la Argentina",
-            "del Estado alemán",
-            "de una universidad de Nueva York"
+            "dominar la naturaleza nos hace más libres",
+            "el progreso trae libertad y menos violencia",
+            "dominar la naturaleza lleva a dominar a otros"
           ],
-          "del comercio de granos en la Argentina"
+          "dominar la naturaleza lleva a dominar a otros"
         ],
         [
           "¿Qué no decía el plan que recibieron las autoridades?",
           [
-            "que el instituto iba a ser marxista",
-            "que hacía falta plata",
-            "que el padre era comerciante"
+            "que iba a estar en Fráncfort",
+            "que sus ideas eran marxistas",
+            "que iba a estudiar la sociedad"
           ],
-          "que el instituto iba a ser marxista"
+          "que sus ideas eran marxistas"
         ],
         [
           "¿Por qué el trabajo pudo seguir en Nueva York?",
           [
             "la plata ya estaba en el extranjero",
-            "los nazis lo permitieron",
-            "Weil vendió su casa"
+            "Weil mandó plata desde Buenos Aires",
+            "los nazis devolvieron la plata"
           ],
           "la plata ya estaba en el extranjero"
         ]
@@ -2588,15 +2859,25 @@
       "vf": [
         [
           "Im Institut arbeiteten nur Philosophen.",
-          "falsch"
+          "falsch",
+          "Er wollte nicht nur Philosophen, sondern auch Ökonomen und Psychologen an einen Tisch bringen"
         ],
         [
           "Horkheimer und Adorno schrieben ein Buch zusammen.",
           "richtig"
         ],
         [
-          "Felix Weil hatte viele Geschwister.",
+          "1951 war das Institut noch in New York.",
+          "falsch",
+          "1951 war das Institut wieder in Frankfurt"
+        ],
+        [
+          "Die Mutter von Felix Weil kam aus Argentinien.",
           "steht nicht im Text"
+        ],
+        [
+          "Felix Weil ist in Argentinien geboren.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -2648,37 +2929,38 @@
       },
       "questions": [
         [
-          "¿Qué pasa en Portbou?",
+          "¿Cómo hizo Benjamin el cruce?",
           [
-            "desde ese día la policía no deja entrar refugiados",
-            "Benjamin pierde la visa",
-            "la guía los abandona"
+            "caminando toda la noche",
+            "parando cada diez minutos",
+            "parando diez minutos por hora"
           ],
-          "desde ese día la policía no deja entrar refugiados"
+          "parando cada diez minutos"
         ],
         [
           "¿Qué hicieron los otros del grupo después de esa noche?",
           [
-            "pudieron seguir viaje",
-            "volvieron a París",
-            "se quedaron en el pueblo"
+            "volvieron a Francia",
+            "se quedaron en el pueblo",
+            "pudieron seguir viaje"
           ],
           "pudieron seguir viaje"
         ],
         [
           "¿Qué idea de Arendt cuenta el texto?",
           [
-            "un día antes o un día después se habría salvado",
-            "Benjamin no quería irse de Francia",
-            "la culpa fue de la guía"
+            "otro día se habría salvado",
+            "en París se habría salvado",
+            "en América habría sido feliz"
           ],
-          "un día antes o un día después se habría salvado"
+          "otro día se habría salvado"
         ]
       ],
       "vf": [
         [
-          "Man hat das Manuskript aus der Tasche später gefunden.",
-          "falsch"
+          "Benjamin kam allein in Portbou an.",
+          "falsch",
+          "erreichte er mit einer kleinen Gruppe das spanische Dorf Portbou"
         ],
         [
           "Benjamin hatte ein Visum für die USA.",
@@ -2686,6 +2968,15 @@
         ],
         [
           "Lisa Fittko hat Benjamin vorher in Berlin kennengelernt.",
+          "steht nicht im Text"
+        ],
+        [
+          "Das Manuskript aus seiner Tasche ist heute in New York.",
+          "falsch",
+          "ein Manuskript, das bis heute niemand gefunden hat"
+        ],
+        [
+          "Benjamin sprach sehr gut Spanisch.",
           "steht nicht im Text"
         ]
       ],
@@ -2744,35 +3035,35 @@
         [
           "¿Qué quería lograr Lihotzky con su cocina?",
           [
-            "que el trabajo de la casa llevara menos movimientos",
-            "que cocinara toda la familia junta",
-            "que las mujeres dejaran la fábrica"
+            "que la familia cocinara junta",
+            "que la casa diera menos trabajo",
+            "que la mujer dejara la fábrica"
           ],
-          "que el trabajo de la casa llevara menos movimientos"
+          "que la casa diera menos trabajo"
         ],
         [
           "¿Qué criticaron las feministas cincuenta años después?",
           [
-            "que el ama de casa quedaba sola ahí adentro",
-            "que el color era feo",
-            "que la cocina era demasiado grande"
+            "que los chicos abrían los cajones",
+            "que no entraban dos personas",
+            "que el ama de casa quedaba sola"
           ],
-          "que el ama de casa quedaba sola ahí adentro"
+          "que el ama de casa quedaba sola"
         ],
         [
-          "¿Cuál es la ironía del final?",
+          "¿Qué le pasó a Lihotzky en 1941?",
           [
-            "la arquitecta nunca había cocinado",
-            "la arquitecta trabajaba en una fonda",
-            "su madre no sabía cocinar"
+            "la detuvo la Gestapo",
+            "diseñó otra cocina",
+            "quedó otra vez en libertad"
           ],
-          "la arquitecta nunca había cocinado"
+          "la detuvo la Gestapo"
         ]
       ],
       "vf": [
         [
-          "In der Küche hatten zwei Personen viel Platz.",
-          "falsch"
+          "Die Küche war auch in Wien sehr beliebt.",
+          "steht nicht im Text"
         ],
         [
           "In Frankfurt sind rund zehntausend solche Küchen gebaut worden.",
@@ -2781,10 +3072,19 @@
         [
           "Lihotzky hatte in ihrer eigenen Wohnung auch so eine Küche.",
           "steht nicht im Text"
+        ],
+        [
+          "Als junge Frau in Wien kochte Lihotzky selbst.",
+          "falsch",
+          "In Wien kochte ihre Mutter"
+        ],
+        [
+          "Zwei Personen hatten in der Küche nicht genug Platz.",
+          "richtig"
         ]
       ],
       "hunt": {
-        "label": "Tocá werden y worden: cierran la pasiva con modal y la pasiva en Perfekt (geworden no: es «llegar a ser»)",
+        "label": "Tocá la palabra que cierra la pasiva con modal y la que cierra la pasiva en Perfekt (ojo: «llegar a ser» no es pasiva)",
         "targets": [
           "werden",
           "worden"
@@ -2839,9 +3139,9 @@
         [
           "¿Cuándo decidió Brandt arrodillarse, según lo que escribió?",
           [
-            "en ese mismo momento",
-            "antes de viajar",
-            "después de una encuesta"
+            "unos días antes del viaje",
+            "al firmar el tratado",
+            "en ese mismo momento"
           ],
           "en ese mismo momento"
         ],
@@ -2849,25 +3149,26 @@
           "¿Por qué no se trataba de una culpa personal?",
           [
             "en 1933 había huido de los nazis",
-            "era demasiado joven",
-            "había nacido en Noruega"
+            "en 1933 era demasiado joven para votar",
+            "en 1933 había votado en contra"
           ],
           "en 1933 había huido de los nazis"
         ],
         [
-          "¿Qué mostró la encuesta?",
+          "¿Cómo mostraron el gesto algunos diarios polacos?",
           [
-            "a casi la mitad le pareció exagerado",
-            "casi todos estaban a favor",
-            "nadie conocía el tratado"
+            "con una foto enorme en la tapa",
+            "con una foto chica y poco clara",
+            "con un dibujo contra el tratado"
           ],
-          "a casi la mitad le pareció exagerado"
+          "con una foto chica y poco clara"
         ]
       ],
       "vf": [
         [
           "Der Vertrag trat noch 1970 in Kraft.",
-          "falsch"
+          "falsch",
+          "1972 trat der Vertrag in Kraft"
         ],
         [
           "Brandt bekam den Friedensnobelpreis ein Jahr nach dem Kniefall.",
@@ -2876,6 +3177,16 @@
         [
           "Brandt hat am Abend mit seiner Frau telefoniert.",
           "steht nicht im Text"
+        ],
+        [
+          "In der Umfrage fanden die meisten die Geste richtig.",
+          "falsch",
+          "fanden 41 Prozent die Geste richtig, 48 Prozent fanden sie übertrieben"
+        ],
+        [
+          "An den Text des Vertrags erinnern sich heute viele.",
+          "falsch",
+          "An den Text des Vertrags erinnert sich heute kaum jemand"
         ]
       ],
       "hunt": {
@@ -2944,29 +3255,29 @@
         [
           "¿Qué papel tuvo la madre en 1914?",
           [
-            "ayudó al hijo a conseguir el sí del padre",
-            "le prohibió ir a la guerra",
-            "no se enteró de nada"
+            "dejó que decidiera el padre",
+            "apoyó al padre frente al hijo",
+            "apoyó al hijo frente al padre"
           ],
-          "ayudó al hijo a conseguir el sí del padre"
+          "apoyó al hijo frente al padre"
         ],
         [
-          "¿Qué cambió en la obra durante esos años?",
+          "¿Qué dijo de la obra un diario nazi?",
           [
-            "desapareció la figura del hijo",
-            "se sumó un general",
-            "pasó de piedra a pintura"
+            "que faltaba la figura del hijo",
+            "que una madre alemana no es así",
+            "que había tardado demasiado"
           ],
-          "desapareció la figura del hijo"
+          "que una madre alemana no es así"
         ],
         [
-          "¿De quién son las caras de las figuras?",
+          "¿Qué había planeado Kollwitz al principio?",
           [
-            "de la artista y su marido",
-            "de dos vecinos belgas",
-            "de los padres de otro soldado"
+            "tres figuras, con el hijo acostado",
+            "una madre sola, sin el padre",
+            "un soldado tendido, sin sus padres"
           ],
-          "de la artista y su marido"
+          "tres figuras, con el hijo acostado"
         ]
       ],
       "vf": [
@@ -2976,11 +3287,20 @@
         ],
         [
           "Der Zeitung der Nazis gefiel das Werk sehr.",
-          "falsch"
+          "falsch",
+          "Einer Zeitung der Nazis gefiel das nicht"
         ],
         [
-          "Peter wollte vor dem Krieg Maler werden.",
+          "Auch der Enkel von Käthe Kollwitz starb als Soldat.",
+          "richtig"
+        ],
+        [
+          "Der Vater hat bei der Arbeit am Denkmal geholfen.",
           "steht nicht im Text"
+        ],
+        [
+          "Der Platz zwischen den beiden Eltern ist leer.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -3036,37 +3356,38 @@
       },
       "questions": [
         [
-          "¿Por qué recibe un ciclomotor?",
+          "¿Qué tenía de raro ese regalo para él?",
           [
-            "porque es el trabajador invitado número un millón",
-            "porque ganó un concurso de trabajo",
-            "porque se lo regala su familia"
+            "no entendía para qué servía",
+            "no tenía registro para manejarlo",
+            "ya tenía otro igual en Portugal"
           ],
-          "porque es el trabajador invitado número un millón"
+          "no tenía registro para manejarlo"
         ],
         [
           "¿Qué consecuencia tuvo pensar en «invitados»?",
           [
-            "casi no se previeron cursos, escuelas ni viviendas",
-            "todos recibieron la ciudadanía",
-            "nadie quiso ir a Alemania"
+            "nadie pensó en escuelas ni casas",
+            "faltaban obreros por todos lados",
+            "se firmaron acuerdos con más países"
           ],
-          "casi no se previeron cursos, escuelas ni viviendas"
+          "nadie pensó en escuelas ni casas"
         ],
         [
-          "¿En qué se fue la plata de la familia Rodrigues?",
+          "¿Dónde está hoy el ciclomotor?",
           [
-            "en el tratamiento de la enfermedad",
-            "en un viaje a Colonia",
-            "en comprar el ciclomotor"
+            "en su pueblo",
+            "en una fábrica",
+            "en un museo"
           ],
-          "en el tratamiento de la enfermedad"
+          "en un museo"
         ]
       ],
       "vf": [
         [
           "Alle Gastarbeiter gingen zurück in ihre Länder.",
-          "falsch"
+          "falsch",
+          "Die meisten gingen zurück, trotzdem blieben rund drei Millionen"
         ],
         [
           "Rodrigues schickte viel Geld nach Portugal.",
@@ -3075,10 +3396,18 @@
         [
           "Rodrigues hat in Deutschland einen Deutschkurs besucht.",
           "steht nicht im Text"
+        ],
+        [
+          "Die Behandlung kostete die Familie viel Geld.",
+          "richtig"
+        ],
+        [
+          "Ein Fotograf hat Rodrigues später in Portugal besucht.",
+          "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá los conectores de causa, consecuencia y «a pesar de» (obwohl, trotzdem, deshalb, folglich, weil)",
+        "label": "Tocá los conectores de causa, de consecuencia y de «a pesar de» (so … dass no cuenta)",
         "targets": [
           "obwohl",
           "trotzdem",
@@ -3142,27 +3471,27 @@
         [
           "¿Por qué Jaspers había perdido su puesto en 1937?",
           [
-            "porque su mujer era judía",
-            "porque criticó a sus alumnos",
-            "porque se fue a Suiza"
+            "porque él mismo era judío",
+            "porque se mudó a Suiza",
+            "porque su mujer era judía"
           ],
           "porque su mujer era judía"
         ],
         [
-          "¿Quiénes responden por la culpa política?",
+          "¿Quién tiene culpa criminal, según Jaspers?",
           [
             "todos los ciudadanos",
-            "solo los jueces",
-            "solo los que rompieron una ley"
+            "solo el que violó una ley",
+            "todos los sobrevivientes"
           ],
-          "todos los ciudadanos"
+          "solo el que violó una ley"
         ],
         [
           "¿Qué leyeron algunos con gusto en el libro?",
           [
             "que no hay culpa colectiva",
             "que todo el pueblo es criminal",
-            "que hay que examinar la propia conciencia"
+            "que cada uno mire su conciencia"
           ],
           "que no hay culpa colectiva"
         ]
@@ -3174,11 +3503,22 @@
         ],
         [
           "Jaspers sagt, dass er selbst keine Schuld habe.",
-          "falsch"
+          "falsch",
+          "Auch sich selbst meint er damit"
         ],
         [
           "Einige Studenten haben den Hörsaal verlassen.",
           "steht nicht im Text"
+        ],
+        [
+          "Jaspers sagt, das ganze Volk sei kriminell.",
+          "falsch",
+          "Andere behaupten, das ganze Volk sei kriminell. Jaspers antwortet, beides sei zu einfach."
+        ],
+        [
+          "1946 interessierten sich viele für das Buch.",
+          "falsch",
+          "Es fand wenig Interesse"
         ]
       ],
       "hunt": {
@@ -3246,29 +3586,29 @@
         [
           "¿Qué pasó justo después de que Beck terminara el libro?",
           [
+            "cambió el título por uno más raro",
             "explotó el reactor de Chernóbil",
-            "perdió su puesto en Bamberg",
-            "se mudó al extranjero"
+            "los expertos criticaron su teoría"
           ],
           "explotó el reactor de Chernóbil"
         ],
         [
           "¿Qué tienen de nuevo estos riesgos, según Beck?",
           [
-            "no se ven ni se huelen: dependemos de expertos",
-            "solo afectan a los pobres",
-            "vienen siempre de otros países"
+            "que solo afectan a los pobres",
+            "que solo vienen del extranjero",
+            "que solo los ve un experto"
           ],
-          "no se ven ni se huelen: dependemos de expertos"
+          "que solo los ve un experto"
         ],
         [
-          "¿Qué duda plantea el final sobre la frase del smog?",
+          "Según Beck, ¿por qué se peleaba antes la gente?",
           [
-            "no todos respiran el mismo aire",
-            "los ricos respiran peor aire",
-            "los autos ya no ensucian el aire"
+            "por los peligros de la industria",
+            "por el reparto de la plata",
+            "por la opinión de los expertos"
           ],
-          "no todos respiran el mismo aire"
+          "por el reparto de la plata"
         ]
       ],
       "vf": [
@@ -3278,10 +3618,19 @@
         ],
         [
           "Beck meint, dass man die neuen Gefahren leicht sehen kann.",
-          "falsch"
+          "falsch",
+          "Viele von der Industrie produzierte Gefahren kann man weder sehen noch riechen"
         ],
         [
           "Beck hat selbst in der Nähe einer Autobahn gewohnt.",
+          "steht nicht im Text"
+        ],
+        [
+          "Auch die Reichen müssen verschmutzte Luft atmen.",
+          "richtig"
+        ],
+        [
+          "Viele Kinder in Süddeutschland wurden 1986 krank.",
           "steht nicht im Text"
         ]
       ],
@@ -3344,42 +3693,52 @@
         [
           "¿Qué contaba Kaspar de su vida?",
           [
-            "que la había pasado encerrado en un cuarto oscuro",
-            "que era hijo de un rey",
-            "que venía de Innsbruck"
+            "que era el príncipe de Baden",
+            "que siempre vivió encerrado",
+            "que lo cambiaron al nacer"
           ],
-          "que la había pasado encerrado en un cuarto oscuro"
+          "que siempre vivió encerrado"
         ],
         [
-          "¿Qué creen hoy muchos investigadores sobre la herida de 1833?",
+          "¿Qué tenía Kaspar cuando apareció en Núremberg?",
           [
-            "que se la hizo él mismo",
-            "que fue un soldado de Baden",
-            "que nunca existió"
+            "una carta en la mano",
+            "una herida en la cabeza",
+            "la ropa de un príncipe"
           ],
-          "que se la hizo él mismo"
+          "una carta en la mano"
         ],
         [
-          "¿Qué mostró el análisis de 2024?",
+          "¿Qué se contó de la herida de 1833?",
           [
-            "que no era el príncipe de Baden",
-            "quién fue el asesino",
-            "en qué pueblo nació"
+            "que fue un hombre con máscara",
+            "que se cayó en la calle",
+            "que fue un desconocido de barba"
           ],
-          "que no era el príncipe de Baden"
+          "que fue un desconocido de barba"
         ]
       ],
       "vf": [
         [
           "Man hat den Täter von 1833 gefunden.",
-          "falsch"
+          "falsch",
+          "Der König bietet viel Geld für den Täter, aber niemand wird gefunden"
         ],
         [
           "Kaspar starb drei Tage nach der Stichwunde.",
           "richtig"
         ],
         [
-          "Kaspar konnte gut zeichnen.",
+          "1833 bot der König Geld für den Täter.",
+          "richtig"
+        ],
+        [
+          "2024 hat man einen Brief von Kaspar untersucht.",
+          "falsch",
+          "2024 haben Wissenschaftler in Innsbruck Haare von ihm untersucht"
+        ],
+        [
+          "Kaspar lernte in Nürnberg einen Beruf.",
           "steht nicht im Text"
         ]
       ],
@@ -3448,13 +3807,13 @@
       },
       "questions": [
         [
-          "¿Por qué Meitner tuvo que irse de Berlín?",
+          "¿Cómo siguió trabajando con Hahn?",
           [
-            "venía de una familia judía",
-            "la llamaron de Hiroshima",
-            "se peleó con Hahn"
+            "por teléfono",
+            "en persona",
+            "por carta"
           ],
-          "venía de una familia judía"
+          "por carta"
         ],
         [
           "¿Con qué comparan el núcleo de uranio?",
@@ -3468,17 +3827,18 @@
         [
           "¿Qué hizo Meitner en 1943?",
           [
-            "rechazó trabajar en la bomba atómica",
-            "recibió el Nobel de Química",
-            "volvió a Berlín"
+            "ayudó a construir la bomba",
+            "rechazó trabajar en la bomba",
+            "recibió el Nobel de Química"
           ],
-          "rechazó trabajar en la bomba atómica"
+          "rechazó trabajar en la bomba"
         ]
       ],
       "vf": [
         [
-          "Meitner und Hahn bekamen den Nobelpreis zusammen.",
-          "falsch"
+          "In Stockholm hatte Meitner Geld und ein gutes Labor.",
+          "falsch",
+          "fast ohne Geld und ohne ein gutes Labor"
         ],
         [
           "Der Name «fission» kommt von Otto Frisch.",
@@ -3487,6 +3847,14 @@
         [
           "Hahn hat Meitner nach dem Krieg in Stockholm besucht.",
           "steht nicht im Text"
+        ],
+        [
+          "Meitner wurde oft für den Nobelpreis vorgeschlagen.",
+          "richtig"
+        ],
+        [
+          "Meitner und ihr Neffe fanden die Lösung draußen im Schnee.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -3548,9 +3916,9 @@
         [
           "¿En qué situación funda Prusia la nueva universidad?",
           [
-            "después de perder una guerra",
-            "después de una gran victoria",
-            "cuando el país era muy rico"
+            "después de ganar una guerra",
+            "después de un siglo de paz",
+            "después de perder una guerra"
           ],
           "después de perder una guerra"
         ],
@@ -3558,32 +3926,42 @@
           "¿Qué tiene de curioso Humboldt para ese cargo?",
           [
             "no había terminado sus estudios",
-            "no sabía idiomas",
+            "no le interesaban los idiomas viejos",
             "había sido profesor en Halle"
           ],
           "no había terminado sus estudios"
         ],
         [
-          "¿Qué es la ciencia para Humboldt?",
+          "¿Por qué hace falta la soledad, según Humboldt?",
           [
-            "un problema que nunca se resuelve del todo",
-            "un paquete de conocimientos listos",
-            "un servicio al Estado"
+            "porque la ciudad distrae",
+            "porque nadie piensa por otro",
+            "porque hay pocos profesores"
           ],
-          "un problema que nunca se resuelve del todo"
+          "porque nadie piensa por otro"
         ]
       ],
       "vf": [
         [
           "Humboldt hatte das Amt viele Jahre lang.",
-          "falsch"
+          "falsch",
+          "Nach nur sechzehn Monaten gibt er das Amt wieder ab"
         ],
         [
           "Am Anfang gab es in Berlin nur 256 Studenten.",
           "richtig"
         ],
         [
-          "Humboldts Bruder hat in Berlin Vorlesungen gehalten.",
+          "Humboldt war Professor in Halle.",
+          "falsch",
+          "Er ist kein Professor"
+        ],
+        [
+          "Napoleon besuchte später die neue Universität in Berlin.",
+          "steht nicht im Text"
+        ],
+        [
+          "Humboldt schrieb seine Texte immer nachts.",
           "steht nicht im Text"
         ]
       ],
@@ -3657,20 +4035,20 @@
         [
           "¿Por qué al texto le parece rara la primera frase de la constitución?",
           [
-            "porque en 1949 todos sabían qué fácil es vulnerar la dignidad",
-            "porque es demasiado larga y solemne para abrir una ley",
-            "porque en 1949 nadie sabía qué significaba la palabra"
+            "porque es demasiado larga para abrir una constitución",
+            "porque en 1949 sabían lo fácil que era vulnerarla",
+            "porque en 1949 nadie entendía la palabra «dignidad»"
           ],
-          "porque en 1949 todos sabían qué fácil es vulnerar la dignidad"
+          "porque en 1949 sabían lo fácil que era vulnerarla"
         ],
         [
           "¿Qué permitía la ley de 2005?",
           [
-            "derribar un avión secuestrado que se usa como arma",
-            "juzgar a un piloto en un teatro",
-            "cambiar el primer artículo de la constitución"
+            "derribar un avión usado como arma",
+            "derribar un avión sin pasajeros",
+            "cambiar los primeros artículos"
           ],
-          "derribar un avión secuestrado que se usa como arma"
+          "derribar un avión usado como arma"
         ],
         [
           "¿Cómo defiende el autor al tribunal al final?",
@@ -3689,11 +4067,21 @@
         ],
         [
           "Mit zwei Dritteln der Stimmen lassen sich auch die Grundsätze des ersten Artikels abschaffen.",
-          "falsch"
+          "falsch",
+          "Sie lassen sich auch mit hundert Prozent der Stimmen nicht abschaffen"
         ],
         [
           "Ferdinand von Schirach war früher selbst Pilot.",
           "steht nicht im Text"
+        ],
+        [
+          "Das Publikum fand den Piloten meistens schuldig.",
+          "falsch",
+          "An den meisten Abenden wurde der Pilot freigesprochen"
+        ],
+        [
+          "Ein Grundrecht darf die Mehrheit auch stören.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -3769,18 +4157,18 @@
         [
           "¿Para qué sirve la imagen del hueso roto?",
           [
-            "para mostrar que algo puede sanar mal sin que se note",
-            "para contar un accidente que tuvo Mau de chico",
-            "para decir que el Este ya está sano del todo"
+            "para contar una fractura que tuvo Mau cuando era chico",
+            "para decir que el Este ya sanó, aunque haya tardado",
+            "para mostrar que algo puede sanar mal sin que se note"
           ],
           "para mostrar que algo puede sanar mal sin que se note"
         ],
         [
           "¿De dónde salen las fracturas, según Mau?",
           [
+            "de la Treuhand y de los jefes que vinieron del Oeste",
             "de la RDA y de la manera de unificar el país",
-            "solo del trabajo de la Treuhand después de 1990",
-            "solo de los últimos años de la RDA"
+            "de los sueldos y de las jubilaciones del Este"
           ],
           "de la RDA y de la manera de unificar el país"
         ],
@@ -3801,11 +4189,20 @@
         ],
         [
           "Für Mau ist allein die Treuhand an den Frakturen schuld.",
-          "falsch"
+          "falsch",
+          "Seiner Analyse zufolge haben die Frakturen zwei Ursachen"
         ],
         [
           "Maus Eltern verloren nach 1990 ihre Arbeit.",
           "steht nicht im Text"
+        ],
+        [
+          "Mau hat früher selbst bei der Treuhand gearbeitet.",
+          "steht nicht im Text"
+        ],
+        [
+          "Viele der neuen Chefs waren keine Ostdeutschen.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -3887,20 +4284,20 @@
         [
           "¿Por qué el tribunal rechazó la demanda?",
           [
-            "porque el nombre de una calle lo decide el distrito",
-            "porque decidió que la palabra vieja es racista",
-            "porque Aly no vivía cerca de la calle"
+            "porque la palabra vieja es racista",
+            "porque los vecinos no fueron consultados",
+            "porque el nombre lo decide el distrito"
           ],
-          "porque el nombre de una calle lo decide el distrito"
+          "porque el nombre lo decide el distrito"
         ],
         [
           "¿Por qué al autor le gusta el cartel tachado?",
           [
-            "porque dejaba ver que la ciudad había cambiado de opinión",
             "porque era más barato que poner una placa nueva",
+            "porque mostraba que la ciudad cambió de opinión",
             "porque el nombre viejo ya no se podía leer"
           ],
-          "porque dejaba ver que la ciudad había cambiado de opinión"
+          "porque mostraba que la ciudad cambió de opinión"
         ]
       ],
       "vf": [
@@ -3910,15 +4307,26 @@
         ],
         [
           "Die Anwohner durften über den neuen Namen abstimmen.",
-          "falsch"
+          "falsch",
+          "Man hatte sie informiert, aber nicht gefragt"
         ],
         [
           "Götz Aly wohnt noch heute in dieser Straße.",
           "steht nicht im Text"
+        ],
+        [
+          "Amo blieb bis zum Ende seines Lebens in Deutschland.",
+          "falsch",
+          "1747 kehrte Amo nach Afrika zurück"
+        ],
+        [
+          "Das Gericht entschied, dass das alte Wort rassistisch ist.",
+          "falsch",
+          "Ob das Wort rassistisch ist, hatte das Gericht nicht zu entscheiden"
         ]
       ],
       "hunt": {
-        "label": "Tocá los conectores que contraponen, matizan o suman (einerseits, andererseits, hingegen, während, wohingegen, allerdings, dennoch, außerdem, zudem)",
+        "label": "Tocá los conectores que contraponen, matizan o suman: hay nueve distintos (aber y und no cuentan)",
         "targets": [
           "allerdings",
           "hingegen",
@@ -3992,22 +4400,22 @@
       },
       "questions": [
         [
-          "¿Qué es «Der Wille zur Macht»?",
+          "¿Qué había fundado la hermana con su marido?",
           [
-            "un libro que la hermana mandó armar con notas de él",
-            "la última obra que Nietzsche llegó a terminar",
-            "una biografía de Nietzsche que escribió la hermana"
+            "un diario de Weimar",
+            "el archivo de Nietzsche",
+            "una colonia en Paraguay"
           ],
-          "un libro que la hermana mandó armar con notas de él"
+          "una colonia en Paraguay"
         ],
         [
-          "¿Por qué no alcanza con echarle la culpa a la hermana?",
+          "¿Qué quería lograr la hermana al falsificar cartas?",
           [
-            "porque hay ideas duras en libros que publicó el propio Nietzsche",
-            "porque al final se probó que ella no falsificó nada",
-            "porque Nietzsche apoyó la colonia de Paraguay"
+            "que se viera cuánto la admiraba él",
+            "que nadie supiera que él estaba enfermo",
+            "que el archivo valiera más plata"
           ],
-          "porque hay ideas duras en libros que publicó el propio Nietzsche"
+          "que se viera cuánto la admiraba él"
         ],
         [
           "¿Qué hace distinta a la edición de Colli y Montinari?",
@@ -4026,11 +4434,20 @@
         ],
         [
           "Domenico Losurdo sagt, dass Nietzsche ohne seine Schwester ein harmloser Autor wäre.",
-          "falsch"
+          "falsch",
+          "Das alles steht in Büchern, die er selbst veröffentlicht hat"
         ],
         [
           "Hitler hat in Weimar Nietzsches Notizen gelesen.",
           "steht nicht im Text"
+        ],
+        [
+          "Nietzsches Schwester war mit einem Antisemiten verheiratet.",
+          "richtig"
+        ],
+        [
+          "Auch Nietzsche selbst hat hart über die Schwachen geschrieben.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -4087,29 +4504,29 @@
       },
       "questions": [
         [
-          "¿Qué le falta al que busca los trenes por la ventanilla?",
+          "¿Qué creía Wittgenstein de joven sobre las oraciones?",
           [
-            "saber cómo se usa esa frase",
-            "un diccionario mejor",
-            "saber qué quiere decir «Bahnhof»"
+            "que eran una imagen de la realidad",
+            "que eran jugadas dentro de un juego",
+            "que escondían lo que uno siente adentro"
           ],
-          "saber cómo se usa esa frase"
+          "que eran una imagen de la realidad"
         ],
         [
           "¿Qué muestra la caja con el escarabajo?",
           [
-            "que la palabra funciona aunque nadie vea lo que tiene el otro",
-            "que todos sentimos exactamente lo mismo por dentro",
-            "que el dolor es una palabra sin ningún sentido"
+            "que todos sentimos lo mismo, aunque no lo digamos",
+            "que la palabra «dolor» no tiene ningún sentido",
+            "que la palabra sirve aunque nadie vea la caja ajena"
           ],
-          "que la palabra funciona aunque nadie vea lo que tiene el otro"
+          "que la palabra sirve aunque nadie vea la caja ajena"
         ],
         [
           "¿Cuándo se aprende de verdad un modismo, según el texto?",
           [
-            "cuando lo usás en el momento justo y nadie se extraña",
-            "cuando lo repetís hasta saberlo de memoria",
-            "cuando encontrás la traducción en el diccionario"
+            "cuando lo repetís tantas veces que lo sabés de memoria",
+            "cuando encontrás la traducción en el diccionario",
+            "cuando lo usás en el momento justo y nadie se extraña"
           ],
           "cuando lo usás en el momento justo y nadie se extraña"
         ]
@@ -4121,11 +4538,21 @@
         ],
         [
           "Der ältere Wittgenstein glaubte noch immer, dass jeder Satz ein Bild der Wirklichkeit ist.",
-          "falsch"
+          "falsch",
+          "Später merkte er, dass er Tomaten auf den Augen gehabt hatte"
         ],
         [
-          "Wittgenstein spielte in Wien gern Fußball.",
+          "Wer «Käfer» sagt, hat in die Schachteln der anderen geschaut.",
+          "falsch",
+          "jeder hätte eine Schachtel, in die kein anderer schauen kann"
+        ],
+        [
+          "Wittgenstein hat in Wien selbst Fußball gespielt.",
           "steht nicht im Text"
+        ],
+        [
+          "Für Wittgenstein lernt man eine Sprache wie ein Spiel.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -4197,29 +4624,29 @@
         [
           "¿Qué querían saber los que escribían a las autoridades?",
           [
-            "si la policía política tenía una ficha sobre ellos",
-            "si podían votar en contra de la policía",
-            "si había espías de Berlín en la Suiza neutral"
+            "si la policía vigilaba a otros partidos",
+            "si la policía tenía una ficha sobre ellos",
+            "si había espías alemanes en el gobierno suizo"
           ],
-          "si la policía política tenía una ficha sobre ellos"
+          "si la policía tenía una ficha sobre ellos"
         ],
         [
-          "¿Qué hizo Frisch con su ficha?",
+          "¿Por qué podía terminar alguien en una ficha?",
           [
-            "la corrigió y la completó",
-            "la quemó en una plaza",
-            "la devolvió sin leerla"
+            "por un discurso, un viaje o una marcha",
+            "por pedirle una copia a la policía",
+            "por escribirle una carta al Parlamento"
           ],
-          "la corrigió y la completó"
+          "por un discurso, un viaje o una marcha"
         ],
         [
           "Según el final, ¿en qué se reconoce una democracia?",
           [
-            "en que las autoridades tienen que contestarle a la gente",
-            "en que las autoridades no se equivocan nunca",
-            "en que no hay policía"
+            "en que las autoridades no se equivocan",
+            "en que las autoridades no vigilan a nadie",
+            "en que las autoridades tienen que contestar"
           ],
-          "en que las autoridades tienen que contestarle a la gente"
+          "en que las autoridades tienen que contestar"
         ]
       ],
       "vf": [
@@ -4229,15 +4656,24 @@
         ],
         [
           "Die Polizei beobachtete alle politischen Gruppen gleich stark.",
-          "falsch"
+          "falsch",
+          "Die Polizei aber hatte vor allem Linke beobachtet"
         ],
         [
           "Max Frisch nahm im März 1990 an der Demonstration in Bern teil.",
           "steht nicht im Text"
+        ],
+        [
+          "Auf Frischs Fiche stand auch sein Beruf.",
+          "steht nicht im Text"
+        ],
+        [
+          "Frisch schickte seinen Text an die Polizei.",
+          "steht nicht im Text"
         ]
       ],
       "hunt": {
-        "label": "Tocá los verbos formales de cartas y oficinas (beantragen, erhalten, mitteilen, einreichen, zusenden), en la forma en que aparecen",
+        "label": "Tocá los verbos formales de cartas y oficinas (pedir, recibir, comunicar, presentar, enviar), en la forma en que aparecen",
         "targets": [
           "beantrage",
           "erhielten",
@@ -4300,29 +4736,29 @@
         [
           "¿Qué era nuevo en los cafés de Londres?",
           [
-            "importaba el mejor argumento, no el título",
-            "se podía entrar sin pagar",
-            "el rey leía el diario en público"
+            "que valía el título, no la plata",
+            "que valía el argumento, no el título",
+            "que la corte iba a discutir con el público"
           ],
-          "importaba el mejor argumento, no el título"
+          "que valía el argumento, no el título"
         ],
         [
           "¿Qué objeta Nancy Fraser?",
           [
-            "que excluir gente era parte de esa esfera pública",
+            "que excluir era parte de esa esfera pública",
             "que en los cafés no se hablaba de política",
-            "que Habermas nunca vio un café"
+            "que Habermas nunca admitió sus errores"
           ],
-          "que excluir gente era parte de esa esfera pública"
+          "que excluir era parte de esa esfera pública"
         ],
         [
-          "¿Qué diferencia hay entre un diario y una plataforma?",
+          "¿Qué pasa en las redes, según Habermas?",
           [
-            "el diario controla los textos y responde por ellos",
-            "el diario tiene más autores",
-            "la plataforma acorta los comentarios"
+            "cada empresa corrige lo que la gente escribe",
+            "cada vez menos gente se anima a escribir",
+            "cada grupo se da la razón y no oye al resto"
           ],
-          "el diario controla los textos y responde por ellos"
+          "cada grupo se da la razón y no oye al resto"
         ]
       ],
       "vf": [
@@ -4332,15 +4768,25 @@
         ],
         [
           "In den Londoner Kaffeehäusern saßen genauso viele Frauen wie Männer.",
-          "falsch"
+          "falsch",
+          "Frauen saßen dort kaum"
         ],
         [
           "Habermas hatte selbst kein Konto bei den großen Plattformen.",
           "steht nicht im Text"
+        ],
+        [
+          "Habermas sieht in den Plattformen nur Nachteile.",
+          "falsch",
+          "Sie haben uns alle zu möglichen Autoren gemacht, und das ist erst einmal eine gute Nachricht"
+        ],
+        [
+          "Eine Zeitung ist für ihre Texte verantwortlich.",
+          "richtig"
         ]
       ],
       "hunt": {
-        "label": "Tocá las partículas modales, las palabritas que dan el tono (ja, doch, mal, denn, eigentlich, eben, halt, wohl, ruhig)",
+        "label": "Tocá las partículas modales, las palabritas que dan el tono: hay nueve distintas (überhaupt no cuenta)",
         "targets": [
           "eigentlich",
           "denn",
@@ -4414,20 +4860,20 @@
         [
           "¿Dónde está la frase en el manuscrito?",
           [
-            "en el margen, sin aclarar adónde va",
-            "en el título",
-            "en la última línea del texto principal"
+            "en el título, como un resumen del texto",
+            "al final, como la última línea del texto",
+            "en el margen, como un comentario suelto"
           ],
-          "en el margen, sin aclarar adónde va"
+          "en el margen, como un comentario suelto"
         ],
         [
-          "¿Qué les reprocha Luxemburg a Lenin y Trotsky?",
+          "¿Por qué defiende la libertad, según el texto?",
           [
-            "haber disuelto el parlamento y reprimido la prensa",
-            "haber hecho la revolución demasiado temprano",
-            "haber copiado la democracia burguesa"
+            "por su efecto: enseña y cura",
+            "por justicia, para todos igual",
+            "por respeto a la burguesía"
           ],
-          "haber disuelto el parlamento y reprimido la prensa"
+          "por su efecto: enseña y cura"
         ],
         [
           "¿Por qué lo de 1988 «demuestra» la frase?",
@@ -4445,16 +4891,26 @@
           "richtig"
         ],
         [
-          "Luxemburg lehnte die russische Revolution ganz und gar ab.",
-          "falsch"
+          "Paul Levi bekam für das Manuskript viel Geld.",
+          "steht nicht im Text"
         ],
         [
           "Lenin las das Manuskript und schrieb eine wütende Antwort.",
           "steht nicht im Text"
+        ],
+        [
+          "Luxemburg fand an Lenin und Trotzki nichts Gutes.",
+          "falsch",
+          "Lenin und Trotzki lobt sie ausdrücklich"
+        ],
+        [
+          "1988 konnten die Bürgerrechtler ihre Plakate bis zum Schluss tragen.",
+          "falsch",
+          "Die Plakate wurden heruntergerissen"
         ]
       ],
       "hunt": {
-        "label": "Tocá nicht, keineswegs y sondern, y fijate qué niega cada uno: toda la oración o una sola parte",
+        "label": "Tocá las palabras que niegan (kein y kaum no cuentan) y la que corrige lo negado, y fijate qué niega cada una: toda la oración o una sola parte",
         "targets": [
           "nicht",
           "keineswegs",
@@ -4523,28 +4979,28 @@
       },
       "questions": [
         [
-          "¿De qué duelo hablaba en primer lugar el libro de 1967?",
+          "¿Qué les llamaba la atención a los Mitscherlich?",
           [
-            "del que no se hizo por el Hitler que habían querido",
-            "del que las familias hicieron por sus soldados",
-            "del que hicieron los sobrevivientes por las víctimas"
+            "el orgullo por el pasado y la falta de trabajo",
+            "el orgullo por lo nuevo y el silencio sobre antes",
+            "el silencio sobre lo nuevo y la culpa por la guerra"
           ],
-          "del que no se hizo por el Hitler que habían querido"
+          "el orgullo por lo nuevo y el silencio sobre antes"
         ],
         [
           "¿Qué sostiene Lübbe?",
           [
-            "que el silencio hizo falta para tener ciudadanos democráticos",
+            "que el silencio hizo falta para llegar a la democracia",
             "que había que hablar de todo apenas terminó la guerra",
             "que casi nadie había apoyado de verdad a Hitler"
           ],
-          "que el silencio hizo falta para tener ciudadanos democráticos"
+          "que el silencio hizo falta para llegar a la democracia"
         ],
         [
           "¿Qué le critica Norbert Frei al discurso de 1985?",
           [
             "que habla mucho de Hitler y poco de las élites",
-            "que no nombra a los muertos de Polonia",
+            "que no nombra a los judíos ni a los homosexuales",
             "que habla de derrota y no de liberación"
           ],
           "que habla mucho de Hitler y poco de las élites"
@@ -4557,11 +5013,20 @@
         ],
         [
           "Vor 1985 sahen alle Konservativen im 8. Mai einen Tag der Befreiung.",
-          "falsch"
+          "falsch",
+          "Für viele Konservative war er bis dahin ein Tag der Niederlage gewesen"
         ],
         [
           "Margarete Mitscherlich saß 1985 bei der Rede im Bundestag.",
           "steht nicht im Text"
+        ],
+        [
+          "Die Westdeutschen sprachen wenig über die Vergangenheit.",
+          "richtig"
+        ],
+        [
+          "Norbert Frei ist mit der Rede von 1985 nicht zufrieden.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -4634,27 +5099,27 @@
         [
           "¿Qué le falta a la mejor copia, según Benjamin?",
           [
-            "estar en un lugar determinado, el «aquí y ahora»",
-            "los colores exactos que eligió el pintor",
-            "un público que la mire en silencio"
+            "una técnica tan fina como la original",
+            "un público que la mire con respeto",
+            "su presencia en un lugar determinado"
           ],
-          "estar en un lugar determinado, el «aquí y ahora»"
+          "su presencia en un lugar determinado"
         ],
         [
-          "¿Por qué Benjamin no solo lamenta que se pierda el aura?",
+          "¿Qué hace el fascismo con las masas, según Benjamin?",
           [
-            "porque la copia libera al arte del ritual",
-            "porque las copias son más lindas",
-            "porque el original deja de existir"
+            "les da derechos, sin dejarlas expresarse",
+            "las deja expresarse, sin darles derechos",
+            "las libera de la magia y de la religión"
           ],
-          "porque la copia libera al arte del ritual"
+          "las deja expresarse, sin darles derechos"
         ],
         [
           "¿Para qué usa el texto el caso de la «Mona Lisa»?",
           [
             "para sugerir que las copias pueden crear el aura",
-            "para probar que nadie mira los originales",
-            "para mostrar que Adorno no conocía el Louvre"
+            "para mostrar que las copias destruyen el aura",
+            "para probar que la gente ya no mira los originales"
           ],
           "para sugerir que las copias pueden crear el aura"
         ]
@@ -4666,11 +5131,21 @@
         ],
         [
           "Adorno hielt das Lachen des Publikums im Kino für revolutionär.",
-          "falsch"
+          "falsch",
+          "Das Lachen des Publikums im Kino sei keineswegs revolutionär"
         ],
         [
-          "Benjamin besuchte in Paris jede Woche das Kino.",
+          "Benjamin schrieb den Aufsatz in New York.",
+          "falsch",
+          "der Autor lebte als Flüchtling in Paris"
+        ],
+        [
+          "Benjamin ging in Paris gern ins Kino.",
           "steht nicht im Text"
+        ],
+        [
+          "Eine Maschine, die Bilder erzeugt, braucht kein Original.",
+          "richtig"
         ]
       ],
       "hunt": {
@@ -4734,11 +5209,11 @@
         [
           "¿Qué caracteriza a la «Gesellschaft» de Tönnies?",
           [
-            "los contratos, la plata y el interés propio",
+            "los contratos, la plata y la utilidad",
             "la familia, los amigos y la confianza",
             "la vida de pueblo y las tradiciones"
           ],
-          "los contratos, la plata y el interés propio"
+          "los contratos, la plata y la utilidad"
         ],
         [
           "¿Por qué Plessner defiende la cortesía y hasta la máscara?",
@@ -4766,15 +5241,24 @@
         ],
         [
           "Für Tönnies gibt es in der Wirklichkeit nur reine Gemeinschaften.",
-          "falsch"
+          "falsch",
+          "dass beide Formen in der Wirklichkeit immer gemischt vorkommen"
         ],
         [
           "Tönnies und Plessner haben sich an der Universität kennengelernt.",
           "steht nicht im Text"
+        ],
+        [
+          "Tönnies hat Plessners Essay gelesen.",
+          "steht nicht im Text"
+        ],
+        [
+          "Plessner meint, dass zu viel Nähe schaden kann.",
+          "richtig"
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras que remiten a lo ya dicho (dies, erstere, letztere, ersterer, letzterer, wobei, womit, wodurch, weshalb)",
+        "label": "Tocá las palabras que remiten a lo ya dicho: las que dicen «esto», «el primero», «el último» o «con lo cual, por lo cual»",
         "targets": [
           "erstere",
           "letztere",
@@ -4836,20 +5320,20 @@
         [
           "¿Qué quería decir el cartel del intendente?",
           [
-            "que Austria seguiría siendo Austria dentro de Europa",
-            "que la ensalada de papas iba a estar más barata",
-            "que había que votar en contra de la Unión Europea"
+            "que Austria iba a perder sus palabras en Europa",
+            "que Austria seguiría siendo Austria en Europa",
+            "que había que votar en contra de Europa"
           ],
-          "que Austria seguiría siendo Austria dentro de Europa"
+          "que Austria seguiría siendo Austria en Europa"
         ],
         [
-          "¿Qué les critican a las 23 palabras del protocolo?",
+          "¿Para qué le sirvieron a Austria sus palabras después de 1945?",
           [
-            "que todas son de comida",
-            "que son palabras suizas",
-            "que nadie las usa en Austria"
+            "para despegarse de los alemanes",
+            "para vender más en el extranjero",
+            "para entrar antes en Europa"
           ],
-          "que todas son de comida"
+          "para despegarse de los alemanes"
         ],
         [
           "¿Qué compara el texto con el «vos» de Buenos Aires?",
@@ -4867,12 +5351,23 @@
           "richtig"
         ],
         [
-          "Auf der Liste stehen vor allem Wörter aus Recht und Verwaltung.",
-          "falsch"
+          "In der Schweiz spricht man in der Bank Hochdeutsch.",
+          "falsch",
+          "im Alltag aber spricht man Mundart, im Spital genauso wie in der Bank"
         ],
         [
           "Helmut Zilk aß selbst am liebsten Erdäpfelsalat.",
           "steht nicht im Text"
+        ],
+        [
+          "Im Protokoll stehen auch Wörter aus dem Recht.",
+          "falsch",
+          "Wörter aus Recht und Verwaltung fehlen"
+        ],
+        [
+          "Im Protokoll stehen mehr als hundert österreichische Wörter.",
+          "falsch",
+          "ein eigenes Protokoll mit 23 österreichischen Wörtern"
         ]
       ],
       "hunt": {
@@ -4941,31 +5436,31 @@
       },
       "questions": [
         [
-          "¿Quiénes formaban el público de Bachmann en Bonn?",
+          "¿Por qué obra le dieron el premio a Bachmann?",
           [
-            "hombres que habían quedado ciegos en la guerra",
-            "estudiantes de literatura de la universidad",
-            "funcionarios austríacos de visita en Bonn"
+            "por un cuento sobre Viena",
+            "por un libro de poemas",
+            "por una obra de radioteatro"
           ],
-          "hombres que habían quedado ciegos en la guerra"
+          "por una obra de radioteatro"
         ],
         [
           "¿Qué muestra la escena de «Unter Mördern und Irren»?",
           [
-            "que la cortesía tapa lo que algunos piensan de la guerra",
-            "que en Viena ya nadie se acuerda de la guerra",
-            "que los judíos de la mesa no quieren volver más"
+            "que la cortesía tapa lo que algunos piensan",
+            "que en Viena ya nadie habla de la guerra",
+            "que los judíos y los nazis se hicieron amigos"
           ],
-          "que la cortesía tapa lo que algunos piensan de la guerra"
+          "que la cortesía tapa lo que algunos piensan"
         ],
         [
           "¿Qué condición pone el texto para la frase de Bachmann?",
           [
-            "exigirse la verdad primero a uno mismo",
-            "decirla siempre sin cuidado",
-            "guardarla para los médicos"
+            "exigírsela primero a los demás",
+            "exigírsela primero a uno mismo",
+            "decirla solo a quien la pide"
           ],
-          "exigirse la verdad primero a uno mismo"
+          "exigírsela primero a uno mismo"
         ]
       ],
       "vf": [
@@ -4974,11 +5469,20 @@
           "richtig"
         ],
         [
-          "Bachmann sagt, die Wahrheit mache den Menschen glücklich.",
-          "falsch"
+          "Das Wort «zumutbar» kommt aus der Kirche.",
+          "falsch",
+          "Es kommt aus der Sprache der Ämter"
         ],
         [
-          "Bachmann hat mit dem Geld aus dem Preis eine Wohnung in Rom gekauft.",
+          "Bachmann war noch ein Kind, als Hitlers Soldaten kamen.",
+          "richtig"
+        ],
+        [
+          "Nach der Rede stellten die Zuhörer viele Fragen.",
+          "steht nicht im Text"
+        ],
+        [
+          "Bachmann hat später noch andere Hörspiele geschrieben.",
           "steht nicht im Text"
         ]
       ],

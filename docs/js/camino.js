@@ -19,11 +19,14 @@
   var PASOS = [
     ["leccion", ["lez", "prep"]],
     ["palabras", ["vocab", "scene"]],
-    ["practica", ["play", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos"]],
+    ["practica", ["play", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos", "calcos", "cadena"]],
+    ["caso", ["expediente"]],
+    ["enigma", ["enigma"]],
     ["duelo", ["duello", "sentido", "crase"]],
+    ["enredo", ["enredo"]],
     ["historia", ["puntata"]],
     ["leer", ["ep", "eligiendo", "repleer", "lib", "reale"]],
-    ["escucha", ["suoni", "dictogloss", "tr-asc", "tr-brv", "radio"]],
+    ["escucha", ["oido", "suoni", "dictogloss", "tr-asc", "tr-brv", "radio"]],
     ["escribir", ["scrivi", "tr-scr", "trabajo", "parla", "tre"]],
     ["dilema", ["debate"]],
     ["repaso", ["estacion"]],
@@ -42,8 +45,8 @@
         key: p[0], items: it, req: req.length,
         n: it.filter(function (m) { return m.done; }).length,
         // an optional step counts as done with one of its pieces
-        done: req.length ? req.every(function (m) { return m.done; }) : it.some(function (m) { return m.done; }),
-        next: req.filter(function (m) { return !m.done; })[0] || open[0] || it[0]
+        done: req.length ? req.every(function (m) { return m.done; }) : it.some(function (m) { return m.done; }) && !it.some(function (m) { return m.abierto; }),
+        next: req.filter(function (m) { return !m.done; })[0] || it.filter(function (m) { return m.abierto; })[0] || open[0] || it[0]
       };
     });
   }

@@ -46,16 +46,7 @@
         ],
         "Perché si usano tanti diminutivi e come scegliere il suffisso"
       ],
-      [
-        "Secondo la professoressa, chi al bar chiede «un caffettino»…",
-        [
-          "vuole una tazza più piccola del solito",
-          "sta chiedendo con cortesia",
-          "preferisce un caffè più leggero",
-          "sta scherzando con il barista"
-        ],
-        "sta chiedendo con cortesia"
-      ],
+      ["Secondo la professoressa, come si sceglie tra «gattino» e «gattetto»?", ["Dipende da quanto è grande l'animale", "Non c'è una regola: conta soprattutto l'uso", "Con i nomi maschili va sempre -ino", "Vanno bene tutti e due, a piacere"], "Non c'è una regola: conta soprattutto l'uso"],
       [
         "In quale caso il diminutivo può risultare offensivo?",
         [
@@ -94,7 +85,8 @@
       ],
       [
         "Secondo la professoressa, «attimino» è accettato anche dai puristi.",
-        "falso"
+        "falso",
+        "fa inorridire i puristi"
       ],
       [
         "Il suffisso -one può rendere maschile un nome femminile.",
@@ -106,7 +98,8 @@
       ],
       [
         "Il fumetto si chiama così perché è un libro di piccole dimensioni.",
-        "falso"
+        "falso",
+        "il nome viene dalle nuvolette che contengono le battute dei personaggi"
       ]
     ],
     "hunt": {

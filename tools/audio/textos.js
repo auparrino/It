@@ -27,6 +27,9 @@ if (process.argv[3] === "--lecturas") {
     if (!e.text) return;
     ctx.Letture.paragraphs(e).forEach(function (p) { if (/\S/.test(p)) out.push(p); });
   });
+  // los papeles de los casos, enteros, y las dos oraciones de cada par del oído
+  ctx.Expediente.DATA.forEach(function (c) { c.docs.forEach(function (d) { out.push(d.text); }); });
+  ctx.Finos.OIDO.forEach(function (o) { out.push(o.a, o.b); });
   require("fs").writeFileSync(1, JSON.stringify(out));      // sync: exit() would cut a long output short
   process.exit(0);
 }
@@ -134,6 +137,12 @@ function add(t) {
 ((ctx.Verbos || {}).DATA || { verbos: [] }).verbos.forEach(function (x) {
   x.ej.forEach(function (e) { add(strip(e[0])); });
   ctx.Verbos.items(x.v, 52).forEach(function (it) { add(spoken(it)); });
+});
+// los enredos y los contrastes: la oración con su respuesta, la que se lee y la forma suelta
+((ctx.Enredos || {}).DATA || []).forEach(function (e) {
+  e.items.forEach(function (x, k) { add(spoken(ctx.Enredos.reviewItem("enr:" + e.id + ":" + k))); });
+  (e.leer || []).forEach(function (x) { add(x[1]); });
+  if (!e.c) ctx.Enredos.formas(e).forEach(function (f) { add(f.f); });
 });
 ((ctx.Sentido || {}).DATA || []).forEach(function (x) { add(strip(x.a)); add(strip(x.b)); });
 if (ctx.Suoni && ctx.Suoni.dgFor) for (var dgw = 1; dgw <= 52; dgw++) { var dgt = ctx.Suoni.dgFor(dgw); if (dgt) add(dgt.text); }

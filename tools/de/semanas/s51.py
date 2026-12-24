@@ -53,8 +53,10 @@ WEEK = {
                 "warn": "*der Sessel* en Austria es una **silla** común; en Alemania es un **sillón**. Si en Viena te dicen *Nimm dir einen Sessel*, te ofrecen una silla.",
                 "tip": "*Servus* sirve para saludar y para despedirse, como nuestro «hola» y «chau» juntos. Entre amigos, para despedirse, también *Baba!* (Viena) o *Pfiat di!* (= *Behüte dich*).",
                 "q": [
-                    q("En Viena, ¿qué es un *Paradeiser*?", "un tomate", ["un tomate", "un paraíso", "una papa"]),
-                    q("¿Qué significa *heuer*?", "este año", ["este año", "hoy", "ahora mismo"]),
+                    q("En Viena, ¿qué es un *Paradeiser*?", "un tomate", ["un tomate", "un paraíso", "una papa"],
+                      why="Viene de *Paradies*: la manzana del paraíso. En Alemania, *die Tomate*. La papa es *der Erdapfel*."),
+                    q("¿Qué significa *heuer*?", "este año", ["este año", "hoy", "ahora mismo"],
+                      why="*heuer* es *dieses Jahr*, en Austria y Baviera. Se parece a *heute*, y ahí está la trampa."),
                 ],
             },
             {
@@ -74,8 +76,10 @@ WEEK = {
                 "warn": "*Viertel acht* **no** es 8:15: como con *halb acht* (semana 6), la hora que se nombra es la que **viene**. *Viertel acht* = 7:15; *dreiviertel acht* = 7:45. Se usa en Austria y en partes del sur y del este de Alemania.",
                 "more": ["En el sur casi no se usa el Präteritum al hablar: se cuenta todo en Perfekt (*Ich bin gestern ins Kino gegangen*). Solo *war* y los modales resisten."],
                 "q": [
-                    q("En Viena, *Viertel acht* es…", "7:15", ["7:15", "8:15", "7:45"]),
-                    q("¿Qué forma es típica del sur y de Austria?", "Ich bin gesessen.", ["Ich bin gesessen.", "Ich habe gesitzt.", "Ich habe gesessen."]),
+                    q("En Viena, *Viertel acht* es…", "7:15", ["7:15", "8:15", "7:45"],
+                      why="*Viertel acht* es un cuarto del camino hacia las ocho: 7:15. Es la misma cuenta que *halb acht*."),
+                    q("¿Qué forma es típica del sur y de Austria?", "Ich bin gesessen.", ["Ich bin gesessen.", "Ich habe mich gesetzt.", "Ich habe gesessen."],
+                      why="En el sur, *sitzen, stehen, liegen* van con *sein*. *Ich habe gesessen* es lo del norte y de los manuales."),
                 ],
             },
             {
@@ -102,8 +106,10 @@ WEEK = {
                 "warn": "*Grüezi* es formal (equivale a *Grüß Gott* o *Guten Tag*), para gente que no conocés. A un amigo le decís *Hoi* o *Sali*.",
                 "tip": "*Spital* se usa también en Austria. Y *der Znüni* viene de «a las nueve» (*neun*): la merienda de media mañana; a la tarde está *der Zvieri* (a las cuatro).",
                 "q": [
-                    q("¿Cómo se escribe «Straße» en Suiza?", "Strasse", ["Strasse", "Straße", "Strase"]),
-                    q("En Suiza, *das Velo* es…", "la bicicleta", ["la bicicleta", "el velo", "la vela"]),
+                    q("¿Cómo se escribe «Straße» en Suiza?", "Strasse", ["Strasse", "Straße", "Strase"],
+                      why="Suiza no usa la *ß*: siempre *ss*, *Strasse*. En Alemania y Austria, *Straße*."),
+                    q("En Suiza, *das Velo* es…", "la bicicleta", ["la bicicleta", "el velo", "la vela"],
+                      why="Del francés *vélo*. En Alemania, *das Fahrrad*. El velo de novia es *der Schleier*."),
                 ],
             },
             {
@@ -122,8 +128,10 @@ WEEK = {
                 "warn": "No imites el dialecto suizo para caer simpático: suele sonar a burla. Hablá en estándar; si no entendés, pedí con amabilidad *Können Sie bitte Hochdeutsch sprechen?*",
                 "more": ["El dialecto suizo no tiene Präteritum ni genitivo; en su lugar usa Perfekt y construcciones con *vo* (*von*). Cada cantón tiene su variante: el de Berna suena muy distinto del de Zúrich o de Basilea."],
                 "q": [
-                    q("En Suiza, ¿cuándo se usa el dialecto?", "en casi todas las situaciones orales", ["en casi todas las situaciones orales", "solo en el campo", "solo entre gente mayor"]),
-                    q("*Chind* es, en estándar…", "Kind", ["Kind", "Kinn", "Kino"]),
+                    q("En Suiza, ¿cuándo se usa el dialecto?", "en casi todas las situaciones orales", ["en casi todas las situaciones orales", "solo en el campo", "solo entre gente mayor"],
+                      why="En Suiza el dialecto lo hablan todos, también en el banco y en la radio. El estándar es para escribir."),
+                    q("*Chind* es, en estándar…", "Kind", ["Kind", "Kinn", "Kino"],
+                      why="En suizo la *k* del principio raspa y se escribe *ch*: *Chind, Chuchi* (*Küche*)."),
                 ],
             },
             {
@@ -144,8 +152,10 @@ WEEK = {
                 "warn": "*Moin* no quiere decir «buenos días» (el origen se discute: quizás el bajo alemán *moi*, «lindo», quizás *Morgen*): en el norte se dice a **cualquier hora**, también a la noche. Y *Grüß Gott* no tiene nada de religioso en el uso diario: es el «buen día» del sur.",
                 "tip": "En Berlín *ick* = *ich*, *wat* = *was*, *dit / det* = *das*, *keene* = *keine*. En el Ruhr: *wat* y *dat*. Al norte, el bajo alemán (*Plattdeutsch*) es casi otra lengua.",
                 "q": [
-                    q("Son las 20 h en Hamburgo y te dicen *Moin!*. ¿Está bien?", "Sí, *Moin* sirve a cualquier hora.", ["Sí, *Moin* sirve a cualquier hora.", "No, *Moin* es solo a la mañana.", "No, *Moin* es una despedida."]),
-                    q("*…, gell?* significa…", "…, ¿no?", ["…, ¿no?", "…, ¡genial!", "…, ¡claro!"]),
+                    q("Son las 20 h en Hamburgo y te dicen *Moin!*. ¿Está bien?", "Sí, *Moin* sirve a cualquier hora.", ["Sí, *Moin* sirve a cualquier hora.", "No, *Moin* es solo a la mañana.", "No, *Moin* es una despedida."],
+                      why="Suena a *Morgen*, y ahí está la trampa: en el norte se saluda así también de noche."),
+                    q("*…, gell?* significa…", "…, ¿no?", ["…, ¿no?", "…, ¡genial!", "…, ¡claro!"],
+                      why="Es la coletilla del sur, como nuestro «¿viste?». En el norte dicen *ne?*"),
                 ],
             },
             {
@@ -165,8 +175,10 @@ WEEK = {
                 "warn": "En un mail formal o en el examen escrito, nada de esto: *haste, nich, 'n* son marcas de oralidad. En el chat entre amigos, en cambio, son normales.",
                 "tip": "Cuando falta el sujeto al principio (*Hab ich nich gesehen*), casi siempre se cayó un *das* o un *ich*: en la charla el Vorfeld puede quedar vacío.",
                 "q": [
-                    q("*Haste Zeit?* =", "Hast du Zeit?", ["Hast du Zeit?", "Hattest du Zeit?", "Habt ihr Zeit?"]),
-                    q("*'nen Kaffee* =", "einen Kaffee", ["einen Kaffee", "keinen Kaffee", "den Kaffee"]),
+                    q("*Haste Zeit?* =", "Hast du Zeit?", ["Hast du Zeit?", "Hattest du Zeit?", "Habt ihr Zeit?"],
+                      why="*hast* y *du* se funden en *haste*, en presente. *Hattest du* sería el pasado, con doble *t*."),
+                    q("*'nen Kaffee* =", "einen Kaffee", ["einen Kaffee", "keinen Kaffee", "den Kaffee"],
+                      why="*'nen* es *einen* sin el principio. *keinen* no se achica así."),
                 ],
             },
             {
@@ -192,8 +204,10 @@ WEEK = {
                 "warn": "*Ich habe eine interessante Notiz gelesen* no es «leí una noticia interesante» sino «leí un apunte»; la noticia es *die Nachricht* o *die Meldung*.",
                 "tip": "Un amigo verdadero que el inglés no tiene: *die Billion* = **billón** (un millón de millones), igual que en castellano. *die Milliarde* = mil millones.",
                 "q": [
-                    q("*die Firma* es…", "la empresa", ["la empresa", "la firma (en un documento)", "la marca"]),
-                    q("*Ich gehe aufs Gymnasium* lo dice…", "un alumno de secundaria", ["un alumno de secundaria", "alguien que va a entrenar", "un profesor de gimnasia"]),
+                    q("*die Firma* es…", "la empresa", ["la empresa", "la firma (en un documento)", "la marca"],
+                      why="Falso amigo: la firma de un papel es *die Unterschrift*, y la marca, *die Marke*."),
+                    q("*Ich gehe aufs Gymnasium* lo dice…", "un alumno de secundaria", ["un alumno de secundaria", "alguien que va a entrenar", "un profesor de gimnasia"],
+                      why="*das Gymnasium* es el colegio secundario. Para entrenar se va *ins Fitnessstudio*."),
                 ],
             },
         ],
@@ -224,13 +238,13 @@ WEEK = {
         ch(0, "¿Cómo saludás formalmente en Austria o en Baviera?", "(¡Buen día!)", "Grüß Gott!", ["Grüß Gott!", "Moin!", "Grüezi!"], "*Grüß Gott* es el saludo del sur; *Moin*, del norte; *Grüezi*, de Suiza."),
         ch(0, "¿Qué hora es en Viena?", "Es ist Viertel acht.", "7:15", ["7:15", "7:45", "8:15"], "*Viertel acht*: un cuarto de camino hacia las ocho = 7:15."),
         ch(0, "¿Qué hora es en Viena?", "Es ist dreiviertel acht.", "7:45", ["7:45", "8:45", "8:15"], "*dreiviertel acht* = tres cuartos hacia las ocho = 7:45."),
-        ch(0, "¿Qué versión es típica de Austria y del sur?", "(Estuve mucho tiempo sentado.)", "Ich bin lange gesessen.", ["Ich bin lange gesessen.", "Ich habe lange gesitzt.", "Ich habe lange gesessen."], "En el sur, *sitzen, stehen, liegen* van con *sein*; *habe gesessen* es la forma del norte. (*gesitzt* no existe.)"),
+        ch(0, "¿Qué versión es típica de Austria y del sur?", "(Estuve mucho tiempo sentado.)", "Ich bin lange gesessen.", ["Ich bin lange gesessen.", "Ich saß lange.", "Ich habe lange gesessen."], "En el sur, *sitzen, stehen, liegen* van con *sein*; *habe gesessen* es la forma del norte. (*gesitzt* no existe.)"),
         cz(0, "Escribí la palabra austríaca (bolsita).", "Brauchen Sie ein ___ für die Einkäufe?", "Sackerl", note="*das Sackerl* = *die Tüte*. Diminutivo austríaco en *-erl*. " + MAY),
         cz(0, "Escribí la palabra de Austria y Baviera (pancito).", "Zum Frühstück esse ich eine ___ mit Butter.", "Semmel", note="*die Semmel* = *das Brötchen*."),
         cz(0, "Escribí la palabra austríaca (crema batida).", "Den Apfelstrudel gibt es mit ___.", "Schlagobers", ["Schlagobers", "Obers"], "*das Schlagobers* = *die Schlagsahne*."),
         ty(0, "Escribí el equivalente de Alemania.", "die Erdäpfel (Austria) → die …", "Kartoffeln", ["Kartoffeln", "die Kartoffeln", "Kartoffel", "die Kartoffel"], "*Erdapfel* = «manzana de la tierra», como el francés *pomme de terre*."),
-        ty(0, "Escribí el equivalente de Alemania, con artículo.", "die Marille (Austria)", "die Aprikose", ["die Aprikose", "Aprikose"], "*die Marille* = *die Aprikose* = el damasco."),
-        tr(0, "Este año vamos a Viena. (en austríaco)", "Heuer fahren wir nach Wien.", ["Heuer fahren wir nach Wien.", "Wir fahren heuer nach Wien."], "*heuer* = este año."),
+        ty(0, "Escribí el equivalente de Alemania, con der, die o das.", "die Marille (Austria)", "die Aprikose", ["die Aprikose", "Aprikose"], "*die Marille* = *die Aprikose* = el damasco."),
+        tr(0, "Este año vamos a Viena. (en austríaco)", "Heuer fahren wir nach Wien.", ["Heuer fahren wir nach Wien.", "Wir fahren heuer nach Wien.", "Heuer fliegen wir nach Wien.", "Wir fliegen heuer nach Wien."], "*heuer* = este año."),
         tr(0, "Quisiera dos kilos de papas. (en austríaco)", "Ich hätte gern zwei Kilo Erdäpfel.", ["Ich hätte gern zwei Kilo Erdäpfel.", "Ich hätte gerne zwei Kilo Erdäpfel.", "Ich möchte zwei Kilo Erdäpfel."], "*Erdäpfel* en Austria; *Kartoffeln* en Alemania."),
         # parte 1 — Suiza
         ch(1, "¿Cómo saludás formalmente en Zúrich?", "(¡Buen día!)", "Grüezi!", ["Grüezi!", "Moin!", "Servus!"], "*Grüezi* = saludo formal suizo."),
@@ -245,7 +259,7 @@ WEEK = {
         cz(1, "Escribí la palabra suiza (colación de media mañana).", "Um zehn Uhr gibt es den ___.", "Znüni", note="*der Znüni*: «lo de las nueve»."),
         cz(1, "Escribí la palabra suiza (pasaje).", "Ein ___ nach Bern, bitte.", "Billett", note="*das Billett* = *die Fahrkarte*."),
         ty(1, "Escribí el verbo de Alemania.", "grillieren (Schweiz) → …", "grillen", note="Suiza: *grillieren, parkieren*; Alemania: *grillen, parken*."),
-        ty(1, "Escribí en estándar, con artículo.", "Chuchichäschtli → …", "das Küchenkästchen", ["das Küchenkästchen", "Küchenkästchen"], "*ch* suizo = *k* estándar; *-li* = diminutivo (*-chen*)."),
+        ty(1, "Escribí en estándar, con der, die o das.", "Chuchichäschtli → …", "das Küchenkästchen", ["das Küchenkästchen", "Küchenkästchen"], "*ch* suizo = *k* estándar; *-li* = diminutivo (*-chen*)."),
         tr(1, "Mañana estaciono acá. (en suizo)", "Morgen parkiere ich hier.", ["Morgen parkiere ich hier.", "Ich parkiere morgen hier."], "*parkieren* en Suiza."),
         li(1, "Grüezi", ["Grüezi", "Grüß di", "Grüß Sie"], "*Grüezi*: el saludo formal de la Suiza alemana; *Grüß di* y *Grüß Sie* son de Baviera y Austria."),
         # parte 2 — norte, sur, coloquial y falsos amigos

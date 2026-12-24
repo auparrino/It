@@ -38,7 +38,7 @@
       "tortos": "torcidos"
     },
     "questions": [
-      ["O que torna o testamento de Joaquim tão incomum?", ["O fato de ele deixar a casa para uma instituição de caridade.", "A condição de que o relógio fique com quem conseguir montá-lo.", "A exigência de que o tabelião guarde o relógio para sempre.", "A decisão de não deixar nada para os parentes distantes da vila."], "A condição de que o relógio fique com quem conseguir montá-lo."],
+      ["Por que Joaquim desmontara o relógio?", ["Porque o relógio já não funcionava e ninguém o queria.", "Porque aprendera que só é nosso o que sabemos refazer.", "Porque pretendia vender as peças separadamente.", "Porque o tabelião exigira ver o que havia dentro."], "Porque aprendera que só é nosso o que sabemos refazer."],
       ["Qual é a primeira reação do tabelião diante da cláusula?", ["Recusa-se a registrar o testamento e manda o velho embora.", "Aceita imediatamente, achando a ideia genial.", "Tenta convencer o velho a desistir, prevendo disputas.", "Oferece-se para montar o relógio ele mesmo."], "Tenta convencer o velho a desistir, prevendo disputas."],
       ["Por que todos os candidatos adultos fracassam?", ["Porque as peças estavam enferrujadas e quebradas.", "Porque o tabelião escondeu algumas peças da caixa.", "Porque o padre convenceu a vila de que era um mau presságio.", "Faltava-lhes o saber que Joaquim transmitira a alguém."], "Faltava-lhes o saber que Joaquim transmitira a alguém."],
       ["A frase “Quem o montar há de entender o que eu entendi” antecipa que…", ["o relógio tem um valor mais afetivo e simbólico do que material.", "o relógio esconde uma pequena fortuna em ouro entre as suas peças.", "Joaquim pretende voltar para buscar o relógio.", "o engenheiro da capital será o herdeiro."], "o relógio tem um valor mais afetivo e simbólico do que material."],
@@ -46,8 +46,8 @@
     ],
     "vf": [
       ["Joaquim Pereira trabalhou como relojoeiro durante quatro décadas.", "verdadeiro"],
-      ["A menina montou o relógio ali mesmo, no cartório.", "falso"],
-      ["O tabelião se recusou a entregar a caixa à menina.", "falso"],
+      ["A menina montou o relógio ali mesmo, no cartório.", "falso", "A menina levou-a para casa"],
+      ["O tabelião se recusou a entregar a caixa à menina.", "falso", "entregou-lhe a caixa"],
       ["A menina tornou-se relojoeira quando adulta.", "não se diz"],
       ["A menina aprendeu com Joaquim observando o trabalho dele na oficina.", "verdadeiro"]
     ],

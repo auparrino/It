@@ -507,7 +507,7 @@
     pegar: ["agarrar, tomar; contagiar", "bater / colar", "«Pegar» (golpear) es *bater*; (con pegamento) *colar*."],
     fechar: ["cerrar", "datar", "*Fechar* es cerrar (fechar a porta)."],
     firma: ["empresa", "assinatura", "La firma de un documento es la *assinatura*; *firma* es una empresa."],
-    propina: ["soborno", "gorjeta", "La propina es la *gorjeta*; *propina* es un soborno."],
+    propina: ["soborno, coima", "gorjeta", "La propina es la *gorjeta*; *propina* existe, y es una coima."],
     cola: ["pegamento", "fila", "La cola de gente es la *fila*; *cola* es el pegamento."],
     novela: ["telenovela", "romance", "La novela (el libro) es *romance*; *novela* es la telenovela."],
     escova: ["cepillo", "vassoura", "La escoba es la *vassoura*; *escova* es el cepillo."],
@@ -1047,7 +1047,7 @@
       if (pe0.art === g) {
         var lp0 = verbLemmas(prev);
         if (lp0.indexOf("gostar") >= 0) return { cat: "gostar", slip: false,
-          hint: "*gostar* nunca va solo: ¿qué le falta?",
+          hint: "Lo que gusta no va pegado a *gostar*: ¿qué falta en el medio?",
           explain: "*Gostar* lleva siempre *de*, que se funde con el artículo: " + it(prev + " " + e + " " + next) + " (gosto do Rio, gosto da praia, gosto dos livros)." };
         for (var r0 = 0; r0 < lp0.length; r0++) if (REGENCIA[lp0[r0]] && REGENCIA[lp0[r0]][0] === pe0.base) return { cat: "regencia", slip: false,
           hint: "Ese verbo pide una preposición que en español no va.",
@@ -1181,6 +1181,16 @@
       hint: it(g) + " suena a español. ¿Cómo se dice en portugués?",
       explain: it(g) + " viene del español; en portugués va " + it(e) + "." + (tr[1] ? " " + tr[1] : "") };
     if (direct) return spanishExplain(g, e, direct, ctx);
+
+    // 17b. Un posesivo por otro: de quién es, o con qué concuerda (nunca «el plural de meu»)
+    if (POSSESSIVE.indexOf(g) >= 0 && POSSESSIVE.indexOf(e) >= 0) {
+      var due = function (w) { return /^m/.test(w) ? 0 : /^t/.test(w) ? 1 : /^s/.test(w) ? 2 : /^n/.test(w) ? 3 : 4; }, POS_ES = ["mío", "tuyo", "suyo", "nuestro", "de ustedes"];
+      var fg = /a/.test(g.replace(/^(m|t|s|n|v)/, "").slice(-2)) || /nha/.test(g), fe = /a/.test(e.replace(/^(m|t|s|n|v)/, "").slice(-2)) || /nha/.test(e);
+      if (due(g) !== due(e)) return { cat: "lexico", slip: false, hint: it(g) + " es de otra persona («" + POS_ES[due(g)] + "»). ¿De quién es acá?",
+        explain: it(g) + " es «" + POS_ES[due(g)] + "»; acá va " + it(e) + ", «" + POS_ES[due(e)] + "»." };
+      return { cat: "concordancia", slip: false, hint: "El posesivo concuerda con lo que se tiene, no con el dueño. Mirá la palabra que sigue.",
+        explain: "El posesivo concuerda con lo que se tiene: " + it(e) + " va con un " + (fe ? "femenino" : "masculino") + (/s$/.test(e) ? " plural" : " singular") + "." };
+    }
 
     // 18. Plural en un ejercicio de plurales
     if (ctx.nominal) {
@@ -2034,7 +2044,7 @@
       (!/^(a|as)$/.test(w) || nounGender(next) === "f" || PLACE_ART[next] === "f");
     if ((PREP_BASE[w] || CONTR[w]) && !artFirst) {
       if (lemPrev.indexOf("gostar") >= 0 || (ctx.g && /^(gosto|gosta|gostam|gostamos|gostei|gostou|gostava)$/.test(prev))) return { cat: "gostar", slip: false,
-        hint: "*gostar* nunca va solo: ¿qué le falta?",
+        hint: "Lo que gusta no va pegado a *gostar*: ¿qué falta en el medio?",
         explain: "*Gostar* lleva siempre *de* (con artículo, *do, da, dos, das*): eu gosto " + it(w + " " + next) + ", ela gosta de dançar." };
       if (/^(que|quem|qual|quais|onde)$/.test(next)) {
         var after = ctx.e.slice(ctx.ei + 2, ctx.ei + 6), baseR = prepInfo(w).base;
@@ -2082,7 +2092,7 @@
     if (w === "não") return { cat: "faltante", slip: false, hint: "Falta la negación.",
       explain: "Falta *não* delante del verbo." };
     if (w === "de" && /^(gosto|gosta|gostam|gostamos|gostei|gostou)$/.test(prev)) return { cat: "gostar", slip: false,
-      hint: "*gostar* nunca va solo.", explain: "*Gostar de*: eu gosto de " + next + "." };
+      hint: "Lo que gusta no va pegado a *gostar*.", explain: "*Gostar de*: eu gosto de " + next + "." };
     return { cat: "faltante", slip: false,
       hint: "Te falta una palabra" + (prev ? " después de " + it(prev) : "") + ".",
       explain: "Falta " + it(w) + (prev ? " después de " + it(prev) : "") + "." };
@@ -3370,11 +3380,14 @@
   var GROUPS = {
     lexical: dict({ lexico: 1, espanol: 1, falso_amigo: 1, vuoto: 1 }),
     slips: dict({ tilde: 1, tipeo: 1 }),
+    tildes: dict({ tilde: 1, nasal: 1 }),
     generic: dict({ lexico: 1, faltante: 1, sobrante: 1, tipeo: 1, vuoto: 1 }),
     unrecorded: dict({ tipeo: 1, vuoto: 1 })
   };
 
   var api = {
+    // two words that get confused: not «it may be right too» (juez.js)
+    confunde: function (a, b) { return !!(lexConfusion(a, b) || (DATA.falsi || {})[a]); },
     PORTUNOL: PORTUNOL,
     GROUPS: GROUPS,
     tokens: tokens,

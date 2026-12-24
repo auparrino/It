@@ -6,6 +6,7 @@ Las usa cada semana de tools/el/semanas/: q (chequeo de la lección), ch
 (escribir), fx (encontrá el error) y di (dictado).
 """
 import re
+import unicodedata
 
 _G = "\u0370-\u03ff\u1f00-\u1fff"
 _B, _E = "(?<![%s])" % _G, "(?![%s])" % _G
@@ -15,19 +16,20 @@ _B, _E = "(?<![%s])" % _G, "(?![%s])" % _G
 _PALABRAS = [("μία", "μια"), ("δύο", "δυο"), ("επτά", "εφτά"), ("οκτώ", "οχτώ"), ("εννέα", "εννιά"),
              ("δεκαεπτά", "δεκαεφτά"), ("δεκαοκτώ", "δεκαοχτώ"), ("δεκαεννέα", "δεκαεννιά"),
              ("χθες", "χτες"), ("προχθές", "προχτές"), ("συγγνώμη", "συγνώμη"),
-             ("τέσσερις", "τέσσερεις"), ("μπίρα", "μπύρα"), ("μπίρες", "μπύρες")]
+             ("τέσσερις", "τέσσερεις"), ("μπίρα", "μπύρα"), ("μπίρες", "μπύρες"), ("δεκαέξι", "δεκάξι"),
+             ("πέρσι", "πέρυσι"), ("χρονών", "χρόνων"), ("ακόμα", "ακόμη"), ("αυγό", "αβγό"), ("αυγά", "αβγά"), ("πάρτι", "πάρτυ")]
 # … y raíces (αδελφός / αδερφός, αδέλφια / αδέρφια, φθηνός / φτηνός, en todas sus formas)
-_RAICES = [("αδελφ", "αδερφ"), ("αδέλφ", "αδέρφ"), ("φθην", "φτην"), ("φθήν", "φτήν")]
+_RAICES = [("αδελφ", "αδερφ"), ("αδέλφ", "αδέρφ"), ("φθην", "φτην"), ("φθήν", "φτήν"),
+           ("κτίρι", "κτήρι"), ("κτιρί", "κτηρί"), ("καινούρι", "καινούργι"), ("προσεκτικ", "προσεχτικ")]
 
-# La ν final de τον, την, έναν, στον, στην, δεν, μην: se conserva delante de
-# vocal y de κ, π, τ, ξ, ψ (y μπ, ντ, γκ, τσ, τζ); delante de las demás
-# consonantes valen las dos formas.
-_CON_NU = {"τον": "το", "την": "τη", "έναν": "ένα", "στον": "στο", "στην": "στη", "δεν": "δε", "μην": "μη"}
+# La ν final de την, στην, δεν, μην: se conserva delante de vocal y de κ, π,
+# τ, ξ, ψ (y μπ, ντ, γκ, τσ, τζ); delante de las demás consonantes valen las
+# dos formas.  El masculino (τον, έναν, στον) no la pierde nunca: es lo que lo
+# separa del neutro, y es lo que enseña la lección 5; «ένα χυμό» no vale en
+# ninguna parte del curso.
+_CON_NU = {"την": "τη", "στην": "στη", "δεν": "δε", "μην": "μη"}
 _SIN_NU = {"τη": "την", "στη": "στην", "δε": "δεν", "μη": "μην"}      # το, ένα y στο también son neutros: no se tocan
 _CAE = "βδζθλρσφχ"                                                   # γ, μ, ν: según la letra que siga (γκ, μπ, ντ)
-# «τον» delante de un verbo es el pronombre («Τον λένε Νίκο», «τον ξέρω») y
-# no pierde nunca la ν
-_VERBO = re.compile(r"^(?:λένε|ξέρ|βλέπ|είδ|δ(?:ω|εις|ει|ούμε|είτε|ουν)$|ρωτ|θυμ|φοβ|θέλ|περιμέν|αγαπ|βοηθ|πήρ|βρήκ|βρίσκ|έχ|είχ|άκου|ακού)")
 
 
 def nu_cae(palabra):
@@ -51,7 +53,7 @@ def _nu(texto):
         w, sig = m.group(1), m.group(2)
         low = w.lower()
         otra = None
-        if low in _CON_NU and nu_cae(sig) and not (low == "τον" and _VERBO.match(sig.lower())):
+        if low in _CON_NU and nu_cae(sig):
             otra = _CON_NU[low]
         elif low in _SIN_NU and nu_cae(sig):
             otra = _SIN_NU[low]
@@ -103,10 +105,101 @@ def var(*answers):
     return out
 
 
-def q(prompt, answer, options, stem=None):
+# Lo que las lecciones dan por igual de bueno, aunque enseñen la otra forma:
+# μιλώ / μιλάω (semana 7), μένουνε / μένουν (4), ήμουνα / ήμουν (13),
+# σηκωνόσαστε / σηκώνεστε (10), γραφόντουσαν / γράφονταν (28), σ' ένα /
+# σε ένα (6), απ' το / από το y
+# να 'ρθω / να έρθω (38), θες / θέλεις.  Cada regla se aplica sola, a toda la
+# respuesta, y no en el dictado: ahí vale lo que se oye.
+_AO = ("αγαπ απαντ βοηθ γελ διψ ζητ κολυμπ κρατ μιλ ξεκιν ξεχν ξυπν πειν περν περπατ πετ πον πουλ προτιμ ρωτ "
+       "σταματ συζητ τραγουδ φορ φυσ χρωστ χτυπ").split()
+_AO = "(%s)" % "|".join(sorted(_AO, key=len, reverse=True))
+_VOC = "αεηιουωάέήίόύώΑΕΗΙΟΥΩΆΈΉΊΌΎΏ"
+_UNA = {"πουν": "πούνε", "δουν": "δούνε", "ζουν": "ζούνε", "βγουν": "βγούνε", "μπουν": "μπούνε", "βρουν": "βρούνε", "πιουν": "πιούνε"}
+
+
+def _sin_tilde(w):
+    return unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", w) if c != "\u0301"))
+
+
+def _plural_largo(m):
+    w = m.group(0)
+    if w.lower() in _UNA:
+        return _may(w, _UNA[w.lower()])
+    if re.search("(ήμουν|ήσουν|όμουν|ούμουν|όσουν)$", w.lower()) or w.lower() == "ουν":
+        return w
+    return w + "ε" if w.endswith("ούν") or _sin_tilde(w) != w else w
+
+
+_IGUALES = [
+    (_B + _AO + "άω" + _E, r"\1ώ"), (_B + _AO + "ώ" + _E, r"\1άω"),
+    (_B + _AO + "άει" + _E, r"\1ά"), (_B + _AO + "άνε" + _E, r"\1ούν"), (_B + _AO + "άμε" + _E, r"\1ούμε"),
+    (_B + "θέλεις" + _E, "θες"), (_B + "Θέλεις" + _E, "Θες"), (_B + "θες" + _E, "θέλεις"), (_B + "Θες" + _E, "Θέλεις"),
+    (_B + "([%s]+ουν|[%s]+ούν)" % (_G, _G) + _E, _plural_largo),
+    (_B + "(ήμουν|ήσουν|Ήμουν|Ήσουν|[%s]+όμουν|[%s]+ούμουν|[%s]+όσουν)" % (_G, _G, _G) + _E, r"\1α"),
+    (_B + "([ήΉ])ταν" + _E, r"\1τανε"), (_B + "([ήΉ])μασταν" + _E, r"\1μαστε"), (_B + "([ήΉ])σασταν" + _E, r"\1σαστε"),
+    (_B + "([%s]{2,})ονταν" % _G + _E, lambda m: _sin_tilde(m.group(1)) + "όντουσαν"), (_B + "([%s]{2,})όταν" % _G + _E, r"\1ότανε"),
+    (_B + "([εΕ])ίστε" + _E, r"\1ίσαστε"),
+    (_B + "([%s]{2,})εστε" % _G + _E, lambda m: _sin_tilde(m.group(1)) + "όσαστε"),
+    (_B + "([σΣ])ε (?=[%s])" % _VOC, r"\1' "), (_B + "([μΜ])ε (?=[αεάέ])", r"\1' "),
+    (_B + "([αΑ])πό (?=(?:το|τον|τη|την|του|της|των|τους|τις|τα)" + _E + "|[%s])" % _VOC, r"\1π' "),
+    (_B + "([κΚ])αι (?=[%s])" % _VOC, r"\1ι "),
+    (_B + "(θα|να|Θα|Να) έρ(?=θ)", r"\1 'ρ"), (_B + "(θα|να|Θα|Να) εί(?=μαι|σαι|ναι)", r"\1 '"),
+    (_B + "([μσΜΣ])ου (?=αρέσ)", r"\1' "), (_B + "(το|τα|Το|Τα) [έεΈ]ί?(?=χ)", r"\1 '"),
+    (_B + "(αυτή|Αυτή) (?=τη)", r"\1ν "),
+    (_B + "(?:την|τη) μέρα" + _E, "την ημέρα"), (_B + "(κάθε|μία|μια|όλη) μέρα" + _E, r"\1 ημέρα"), (_B + "μέρες" + _E, "ημέρες"),
+    (_B + "την ημέρ", "τη μέρ"), (_B + "(?<!την )ημέρ", "μέρ"),
+    (_B + "(στ|τ)ην? εβδομάδ", r"\1η βδομάδ"), (_B + "(?<!την )(?<!τη )εβδομάδ", "βδομάδ"),
+]
+# … y, al traducir, dos palabras para lo mismo
+_IR = {"πάω": "πηγαίνω", "πας": "πηγαίνεις", "πάει": "πηγαίνει", "πάμε": "πηγαίνουμε", "πάτε": "πηγαίνετε", "πάνε": "πηγαίνουν"}
+_VIVIR = {"μένω": "ζω", "μένεις": "ζεις", "μένει": "ζει", "μένουμε": "ζούμε", "μένετε": "ζείτε", "μένουν": "ζουν",
+          "έμενα": "ζούσα", "έμενες": "ζούσες", "έμενε": "ζούσε", "μέναμε": "ζούσαμε", "έμεναν": "ζούσαν"}
+_TRABAJAR = {"δουλεύω": "εργάζομαι", "δουλεύεις": "εργάζεσαι", "δουλεύει": "εργάζεται", "δουλεύουμε": "εργαζόμαστε",
+             "δουλεύετε": "εργάζεστε", "δουλεύουν": "εργάζονται"}
+
+
+def _cambia(d, x, antes=""):
+    return re.sub(antes + _B + "(%s)" % "|".join(d) + _E, lambda m: _may(m.group(1), d[m.group(1).lower()]), x, flags=re.I)
+
+
+def iguales(acc, visto="", tr=False):
+    """Las respuestas con cada una de las formas que las lecciones dan por
+    buenas.  visto: la consigna y la oración; una forma que ya está ahí es la
+    que se pide cambiar, y no vale."""
+    ojo = set(re.findall("['%s]+" % _G, visto.lower()))
+    out = list(acc)
+    for x in acc:
+        ys = []
+        for de, a in _IGUALES:
+            ys.append(re.sub(de, a, x))
+        if tr:
+            ys.append(_cambia(_IR, x, "(?<!θα )(?<!να )(?<!μην )(?<!Θα )(?<!Να )(?<!έχω )(?<!έχεις )"))
+            if re.search(r"\b[Vv]iv", visto):
+                ys.append(_cambia(_VIVIR, x))
+            if re.search(r"\b[Tt]rabaj", visto):
+                ys.append(_cambia(_TRABAJAR, x))
+            ys.append(re.sub(_B + "ότι" + _E, "πως", x))
+            ys.append(re.sub(_B + "([πΠ])ριν από ", r"\1ριν ", x))
+        antes = set(re.findall("['%s]+" % _G, x.lower()))
+        for y in ys:
+            # δε δουλεύει → δεν εργάζεται: delante de una vocal la ν vuelve
+            y = re.sub(_B + "([Ττ]η|[Σσ]τη|[Δδ]ε|[Μμ]η)(?= ([%s]+))" % _G, lambda m: m.group(1) if nu_cae(m.group(2)) else m.group(1) + "ν", y)
+            nuevas = set(re.findall("['%s]+" % _G, y.lower())) - antes
+            if y != x and not (nuevas & ojo):
+                out += [z for z in [y] + _nu(y) if z not in out]
+    return out
+
+
+def q(prompt, answer, options, stem=None, why=None):
+    """Un chequeo de la lección.  why: el porqué de ESA respuesta, en una
+    oración corta (hasta 140 letras); la app lo muestra al fallar y, sin él,
+    busca la regla o el ejemplo del bloque que más se le parece."""
     d = {"prompt": prompt, "answer": answer, "options": list(options)}
     if stem:
         d["stem"] = stem
+    if why:
+        d["why"] = why
     return d
 
 
@@ -143,17 +236,17 @@ def li(part, word, options, note=""):
 
 def cz(part, prompt, stem, answer, accept=None, note=""):
     return {"type": "cloze", "part": part, "prompt": prompt, "stem": stem,
-            "answer": answer, "accept": _acc_hueco(stem, answer, accept), "note": note}
+            "answer": answer, "accept": iguales(_acc_hueco(stem, answer, accept), prompt + " " + stem), "note": note}
 
 
 def tr(part, stem, answer, accept=None, note=""):
     return {"type": "translate", "part": part, "prompt": "Traducí al griego.", "stem": stem,
-            "answer": answer, "accept": _acc(answer, accept), "note": note}
+            "answer": answer, "accept": iguales(_acc(answer, accept), stem, tr=True), "note": note}
 
 
 def ty(part, prompt, stem, answer, accept=None, note=""):
     return {"type": "typed", "part": part, "prompt": prompt, "stem": stem,
-            "answer": answer, "accept": _acc(answer, accept), "note": note}
+            "answer": answer, "accept": iguales(_acc(answer, accept), prompt + " " + stem), "note": note}
 
 
 def fx(part, stem, bad, good, cat, note, accept=None):
@@ -161,7 +254,7 @@ def fx(part, stem, bad, good, cat, note, accept=None):
     corrige (None: sobra).  La respuesta es la oración corregida."""
     answer = stem.replace(bad, good, 1) if good is not None else " ".join(stem.replace(bad, "", 1).split())
     return {"type": "fixerr", "part": part, "prompt": "Encontrá el error: tocá la palabra que está mal y corregila.",
-            "stem": stem, "answer": answer, "accept": _acc(answer, accept), "bad": bad, "good": good,
+            "stem": stem, "answer": answer, "accept": iguales(_acc(answer, accept), bad), "bad": bad, "good": good,
             "cat": cat, "note": note}
 
 

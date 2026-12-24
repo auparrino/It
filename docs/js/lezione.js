@@ -384,8 +384,9 @@
   function within(a, b) { return a.length >= 4 && a !== b && (" " + b.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ") + " ").indexOf(" " + a.replace(/[^a-zß-ÿ\u0370-\u03ff]+/g, " ").trim() + " ") >= 0; }
   // The beginning of a word of the row label is in the cell («mangiare →
   // mangeresti»): among cells of other verbs it is found by its looks.
-  function kin(label, cell) {
-    var pre = function (x) { return fold(strip(x)).split(/[^a-z\u0370-\u03ff]+/).filter(function (w) { return w.length >= 4; }).map(function (w) { return w.slice(0, 4); }); };
+  function kin(label, cell, k) {
+    k = k || 4;
+    var pre = function (x) { return fold(strip(x)).split(/[^a-z\u0370-\u03ff]+/).filter(function (w) { return w.length >= k; }).map(function (w) { return w.slice(0, k); }); };
     var a = pre(label);
     return pre(cell).some(function (w) { return a.indexOf(w) >= 0; });
   }
@@ -402,7 +403,10 @@
     var hasExample = head.some(function (h) { return EXAMPLE_COL.test(strip(h)); });
     var key = function (q) { return q.prompt + "|" + q.stem + "|" + q.answer; };
     var tries = [];
+    // a person the course hardly uses (*tu* in Brazil) is shown, not asked
+    var rara = (((root.LANG || {}).rules || {}).persons || {}).rara;
     t.rows.forEach(function (r, ri) {
+      if (rara && strip(r[0]).toLowerCase() === rara) return;
       for (var c = 1; c < r.length; c++) {
         var cell = strip(r[c]), hc = strip(head[c] || "");
         // A column without a name in a table that names them (the second
@@ -464,7 +468,9 @@
       if (p.rev && shows(p.answer, p.cell)) col = col.filter(function (x) { return shows(x, p.cell); });
       // the row's own word gives the cell away: only among cells that have
       // it too, or among other forms of the same word (rivales.js)
-      if (!p.rev && kin(rowLabel, p.cell) && col.filter(function (x) { return kin(rowLabel, x); }).length < 2) {
+      // (and the form of a verb, among forms of that verb: «pagare → paghino», not «studino»)
+      var suyo = !p.rev && root.Rivales && !/\s/.test(p.cell) && root.Rivales.esDe(p.cell, rowLabel) && col.filter(function (x) { return root.Rivales.esDe(x, rowLabel); }).length < 2;
+      if (!p.rev && (suyo || kin(rowLabel, p.cell, 3)) && col.filter(function (x) { return kin(rowLabel, x, 3); }).length < 2) {
         col = root.Rivales && !/\s/.test(p.cell) ? root.Rivales.of(p.cell, { week: week || 52, rnd: rnd, named: true, n: 3 }) : [];
       }
       // the heading is the answer («θα αγοράσω», «Nominativo singular: …»)
@@ -480,6 +486,17 @@
         : { kind: "table", prompt: "Completá la tabla",
             stem: (name0 ? name0 + ": " : "") + rowLabel + (colLabel ? " → " + colLabel : ""),
             answer: p.cell, options: shuffle([p.cell].concat(col.slice(0, 2)), rnd) };
+      // «scrivere → lui»: scrisse, scrive, scriveva are all right; the table is of one tense, so say which
+      if (!p.rev && root.Rivales && !/\s/.test(p.cell)) {
+        var tt = root.Rivales.tenseOf([].concat.apply([], (t.all || t.rows).map(function (x) { return x.slice(1); })).map(strip).filter(function (x) { return /^[a-zß-ÿ']{3,}$/i.test(x); }));
+        if (tt && q.options.some(function (o) { return !tt.has(o); })) q.prompt += " (" + tt.label.toLowerCase() + ")";
+        else if (!tt && b.h && root.Rivales.cruza(q.options)) q.prompt += ": " + strip(b.h);
+      }
+      // the only option that begins like what is asked is found by its looks («il dito → le dita»)
+      var pide = p.rev ? p.cell : rowLabel;
+      if (kin(pide, q.answer, 3) && !q.options.some(function (o) { return o !== q.answer && kin(pide, o, 3); })) continue;
+      var fila = t.rows[p.ri].map(function (x) { return String(x || "").trim(); }).filter(function (x) { return x && x !== "—"; }).join(" · ");
+      if (fila.length <= 160) q.why = fila;
       if (avoid && avoid[key(q)]) continue;
       return q;
     }
@@ -489,13 +506,14 @@
   // A check written by hand in tools/lessons («q»), for the blocks whose
   // text gives the generators nothing to work with (advice, a rule without
   // forms of the language, a table of labels).
+  function llano(s) { return String(s || "").toLowerCase().replace(/[^\p{L}\d]+/gu, " "); }
   function handQuestion(b, rnd, avoid) {
     var qs = (b.q || []).filter(function (q) { return !avoid || !avoid[q.prompt + "|" + (q.stem || "") + "|" + q.answer]; });
     if (!qs.length) qs = b.q || [];
     if (!qs.length) return null;
     var q = qs[Math.floor(rnd() * qs.length)];
     return { kind: "hand", prompt: q.prompt, stem: q.stem || "", answer: q.answer,
-             options: shuffle(q.options.slice(), rnd), fig: q.fig };
+             options: shuffle(q.options.slice(), rnd), fig: q.fig, why: q.why };
   }
 
   // A table that fits beside the rule: at most three rows of three columns.
@@ -527,7 +545,9 @@
     if (k) av[k] = 1;
     var qs = (b.q || []).concat(b.qq || []).filter(function (q) { return qkey(q) !== k; });
     var h = qs.length ? qs[Math.floor(rnd() * qs.length)] : null;
-    if (h) return { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer, options: shuffle(h.options.slice(), rnd), fig: h.fig };
+    // no other written by hand: the same one again, before one that asks something else
+    if (!h && not && not.options && not.options.length > 1 && !(b.table && b.table.rows)) h = not;
+    if (h) return { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer, options: shuffle(h.options.slice(), rnd), fig: h.fig, why: h.why };
     return gapQuestion(b, rnd, week, av);
   }
 
@@ -581,8 +601,11 @@
           out.push({ kind: "table", i: i, from: from, to: to, chunk: c, chunks: n });
           if (n > 1 && c < n - 1) {
             // one of the block's own checks, while there is another left for the end
-            var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; }).length;
-            var cq = left > 1 ? handQuestion(b, rnd, asked) : tableQuestion({ table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
+            // whose answer has been on the screen: the rest of the table comes later
+            var vistas = " " + llano(JSON.stringify([lesson.intro, lesson.blocks.slice(0, i), b.ex, b.r, b.h, b.table.head, rows.slice(0, to)])) + " ";
+            var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; });
+            var ya = left.filter(function (x) { return llano(x.answer).trim().split(" ").every(function (w) { return vistas.indexOf(" " + w + " ") >= 0; }); });
+            var cq = left.length > 1 && ya.length ? handQuestion({ q: ya }, rnd, asked) : tableQuestion({ h: b.h, table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
             if (cq) { cq.block = i; ask(cq); }
           }
         }
@@ -618,7 +641,7 @@
       // «qq»: checks written by hand, all of them asked, in order.
       (b.qq || []).forEach(function (h) {
         var hq = { kind: "hand", prompt: h.prompt, stem: h.stem || "", answer: h.answer,
-                   options: shuffle(h.options.slice(), rnd), block: i, fig: h.fig };
+                   options: shuffle(h.options.slice(), rnd), block: i, fig: h.fig, why: h.why };
         if (qkey(hq) !== last) ask(hq);
       });
     });
@@ -643,7 +666,9 @@
       var cs = row.map(function (c) { return String(c || "").trim(); }).filter(function (c) { return c && c !== "—"; });
       add(cs.map(function (c) { return /\*/.test(c) ? c : c; }).join(" · "), 0.4);
     });
-    (b.ex || []).forEach(function (p) { add(p[0] + (p[1] ? " = " + p[1] : ""), 0.2); });
+    // (not the example the question was made of: it says again what is on the screen)
+    var salio = ws(String(q.stem || "").replace(/_{3,}/, q.answer)).join(" ");
+    (b.ex || []).filter(function (p) { return !salio || ws(p[0]).join(" ").indexOf(salio) < 0; }).forEach(function (p) { add(p[0] + (p[1] ? " = " + p[1] : ""), 0.2); });
     var best = null, bs = 0;
     all.forEach(function (c) {
       var has = {}; ws(c.t).forEach(function (w) { has[w] = 1; });

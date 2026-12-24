@@ -514,6 +514,18 @@
       }
     },
 
+    /* Lo mismo en otro orden (orden.js): cualquier parte puede ir adelante si el verbo queda segundo. */
+    orden: {
+      v2: true,
+      art: "der die das den dem des ein eine einen einem einer eines kein keine keinen keinem keiner mein meine meinen meinem meiner dein deine deinen deinem deiner sein seine seinen seinem seiner ihr ihre ihren ihrem ihrer unser unsere unseren unserem unserer dieser diese dieses diesen diesem jeder jede jedes jeden jedem",
+      prep: "in im ins an am ans auf bei beim mit nach von vom zu zum zur aus für ohne um durch gegen seit vor hinter neben über unter zwischen während wegen trotz",
+      adv: "heute gestern morgen jetzt dann danach später früher oft immer manchmal hier dort da bald abends morgens nachmittags montags dienstags mittwochs donnerstags freitags samstags sonntags leider abend früh nacht",
+      tiempo: "heute gestern morgen jeden jede nächste nächsten letzte letzten nächstes letztes",
+      une: "sehr so zu ganz nicht", nexo: "und oder aber denn sondern dass weil wenn als ob obwohl damit während bevor nachdem der, die, das,",
+      clit: "mich dich sich uns euch mir dir ihm ihn ihnen es",
+      verbos: "bin bist ist sind seid war warst waren wart habe hast hat haben habt hatte hattest hatten kann kannst können könnt muss musst müssen will willst wollen soll sollst sollen darf darfst dürfen möchte möchtest möchten werde wirst wird werden würde würden wurde wurden"
+    },
+
     // The color of the gender (Signalgrammatik): app.js genderPaint.
     gender: GENDER,
 
@@ -607,8 +619,61 @@
       aux: [["haben", "sein"]],
       anchor: [[/(^|\s)(gestern|vorgestern|letzte[nsr]? (woche|jahr|monat|sommer|nacht)|damals)(\s|[.,;:!?]|$)/, ["pres", "fut"]]],
       versus: {},
+      // escritas a mano; null: es para escribir (dos oraciones, un mensaje), no para elegir
+      own: {
+        "de49-017": ["Es ist darauf hingewiesen, dass die Daten aus dem Jahr 2020 stammen.", "Es sei darauf hingewiesen, das die Daten aus dem Jahr 2020 stammen.", "Es sei davon hingewiesen, dass die Daten aus dem Jahr 2020 stammen."],
+        "de30-051": ["Er tut so, als ob er mich nicht sieht.", "Er tut so, als ob er würde mich nicht sehen.", "Er tut so, als er mich nicht sehen würde."],
+        "de43-011": ["Er tut so, als ob er mich nicht kennt.", "Er tut so, als ob er würde mich nicht kennen.", "Er tut so, als er mich nicht kennen würde."],
+        "de34-064": ["Er hat es geschafft, ohne ihm jemand zu helfen.", "Er hat es geschafft, ohne dass ihn jemand geholfen hat.", "Er hat es geschafft, ohne dass ihm niemand geholfen hat."],
+        "de20-087": ["Ich kann nicht zur Bank gehen, weil ich habe keine Zeit.", "Ich kann nicht zum Bank gehen, weil ich keine Zeit habe.", "Ich kann nicht gehen zur Bank, weil ich keine Zeit habe."],
+        "de28-063": ["Wenn er die Schule beendet hatte, ging er nach Mendoza.", "Als er die Schule beendet hatte, er ging nach Mendoza.", "Als er hatte die Schule beendet, ging er nach Mendoza."],
+        "de46-025": ["denn", "etwa", "mal"],
+        "de46-027": ["denn", "etwa", "bloß"],
+        "de04-063": ["kein", "keine", "keinen"], "de04-065": ["kein", "keine", "keinen"],
+        "de23-027": ["wiederzuholen", "wiederholen", "um zu wiederholen"],
+        "de28-026": ["gründet", "gegründet", "gründeten"],
+        "de38-013": ["die Schutz", "das Schutz", "der Schützer"],
+        "de49-027": ["beachten", "beachtet", "um zu beachten"],
+        "de05-062": ["Sonst nichts?", "Noch einmal?", "Sonst noch jemand?"],
+        "de08-062": ["Er ladet uns am Samstag ein.", "Er lädst uns am Samstag ein.", "Er lädt uns am Samstag an."],
+        "de12-046": ["Gestern habe ich spät angekommen.", "Gestern ich bin spät angekommen.", "Gestern bin ich spät gekommen an."],
+        "de17-038": ["sich verspäten", "sich erholen", "sich ausruhen"],
+        "de18-015": ["Ich komme zu spät, weil der Zug hat Verspätung.", "Ich komme zu spät, deshalb der Zug Verspätung hat.", "Ich komme zu spät, denn der Zug Verspätung hat."],
+        "de21-024": ["wohnen", "wohnte", "gewohnt"],
+        "de25-058": ["Konntest du es mir per Mail schicken?", "Könntest du es mich per Mail schicken?", "Könntest du ihn mir per Mail schicken?"],
+        "de27-055": ["Lass mir in Ruhe!", "Lasst mich in Ruhe!", "Lass mich zu Ruhe!"],
+        "de36-013": ["die von ihm geschriebenen Mail", "die von ihn geschriebene Mail", "die von ihm schreibende Mail"],
+        "de37-014": ["Er muss nach Hause sein.", "Er soll zu Hause sein.", "Er musste zu Hause sein."],
+        "de40-029": ["Der Antrag ist bis Ende Mai zu einreichen.", "Der Antrag hat bis Ende Mai einzureichen.", "Der Antrag ist bis Ende Mai eingereicht."],
+        "de42-028": ["Außerdem es ist zu spät.", "Außerdem ist es sehr spät.", "Dennoch ist es zu spät."],
+        "de43-043": ["Es ist so spät, als dass wir etwas ändern könnten.", "Es ist zu spät, als ob wir etwas ändern könnten.", "Es ist zu spät, als dass wir könnten etwas ändern."],
+        "de44-030": ["im Fettnäpfchen treten", "ins Fettnäpfchen gehen", "ins Fettnäpfchen fallen"],
+        "de44-050": ["Der Apfel fällt nicht weit zum Stamm.", "Der Apfel fällt weit vom Stamm.", "Dem Apfel fällt nicht weit vom Stamm."],
+        "de50-044": ["Der Autor schreibt, die Lage ist ernst.", "Der Autor schreibt, die Lage wäre ernst.", "Der Autor schreibt, die Lage seien ernst."],
+        "de52-075": ["beantworten", "zu antworten", "um zu beantworten"],
+        "de01-055": null, "de01-056": null, "de01-057": null, "de01-058": null, "de14-075": null, "de15-067": null, "de16-063": null, "de17-083": null, "de18-077": null, "de19-079": null, "de20-090": null,
+        "de21-096": null, "de22-076": null, "de24-068": null, "de25-071": null, "de26-083": null, "de27-063": null, "de28-076": null,
+        "de29-057": null, "de30-061": null, "de31-056": null, "de32-056": null, "de33-062": null, "de34-060": null, "de34-087": null,
+        "de35-067": null, "de36-060": null, "de37-071": null, "de38-060": null, "de39-068": null, "de40-062": null, "de41-086": null,
+        "de43-064": null, "de44-060": null, "de45-066": null, "de46-055": null, "de47-062": null, "de48-062": null, "de49-060": null,
+        "de50-061": null, "de51-056": null, "de52-055": null, "de52-079": null
+      },
       // el auxiliar y el modal van con lo que cierra la oración, no con el posesivo
-      place: function (w, s) {
+      place: function (w, s, o) {
+        var gap = /_{3,}/.test(s), wk = (o && o.week) || 52;
+        // «der Verlust», con artículo: compiten los otros dos, no «ein Verlust» (también está bien) ni «dass»
+        if (/^(der|die|das)$/.test(w) && /^(der|die|das)\s+\S+$/i.test(s)) return ["der", "die", "das"];
+        // un artículo o un relativo: las otras formas de «el», nunca «ein»
+        if (/^(der|die|das|den|dem)$/.test(w) && (gap || new RegExp("(^|\\s)" + w + "\\s+([a-zäöüß]+\\s+)?[A-ZÄÖÜ]", "").test(s)))
+          return ["der", "die", "das"].concat(wk >= 4 ? ["den"] : [], wk >= 13 ? ["dem"] : [], gap && w === "das" && /,\s*_{3,}/.test(s) ? ["dass"] : []);
+        // «nie» diría otra cosa bien dicha; en una oración entera, «kein» en su lugar se ve de lejos
+        if (w === "nicht") return gap ? ["kein", "keine", "nichts"] : [];
+        if (/^kein(e|en|em|er)?$/.test(w) && gap) return ["kein", "keine", "keinen", "nicht"];
+        if (w === "wegen" && gap) return ["trotz", "weil", "seit"];
+        // en una oración entera los sujetos no compiten; los objetos, con su otro caso
+        if (!gap && /^(ich|du|er|es|wir|uns|euch|sie|ihr)$/.test(w)) return [];
+        if (!gap && /^(mich|mir|dich|dir|ihn|ihm)$/.test(w)) return [{ mich: "mir", mir: "mich", dich: "dir", dir: "dich", ihn: "ihm", ihm: "ihn" }[w]];
+        if (!gap && w === "nach") return ["in", "zu", "bei"];
         if (w === "sein" && /_{3,}\s*[.,!?]?\s*$/.test(s)) return ["haben", "werden", "ist"];
         if (/^(ein|aus|an|auf|ab|mit|vor|zu|zurück|los|hin|her|weg)$/.test(w) && /_{3,}\s*[.!?]?\s*$/.test(s)) return w === "zu" ? ["ein", "an", "auf"] : [];
         if (w === "welche" && /_{3,}\s*[.!?]?\s*$/.test(s)) return ["keins", "eins", "ihnen"];

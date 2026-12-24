@@ -69,16 +69,7 @@
         ],
         "Scegliere tra fedeltà alla lettera e fedeltà all'effetto"
       ],
-      [
-        "Perché tradurre «esito» con «éxito» sarebbe grave nel caso di Levi?",
-        [
-          "Perché Levi odiava le parole di origine spagnola",
-          "Perché l'editore italiano non accetterebbe mai quella scelta",
-          "Perché attribuirebbe al testo un ottimismo che non ha",
-          "Perché «éxito» in spagnolo è una parola rara"
-        ],
-        "Perché attribuirebbe al testo un ottimismo che non ha"
-      ],
+      ["Perché tradurre Calvino è «come camminare su un filo»?", ["Perché le sue frasi sono lunghissime e difficili", "Perché i suoi libri non hanno una vera trama", "Perché una parola troppo pesante rompe l'incanto", "Perché usa molte parole del dialetto ligure"], "Perché una parola troppo pesante rompe l'incanto"],
       [
         "Nell'ultimo paragrafo, qual è l'atteggiamento dell'autrice verso i falsi amici?",
         [
@@ -97,7 +88,8 @@
       ],
       [
         "Nel Sistema periodico ogni capitolo porta il nome di una città.",
-        "falso"
+        "falso",
+        "ogni capitolo porta il nome di un elemento chimico"
       ],
       [
         "L'autrice ha tradotto in spagnolo tutti e quattro gli autori citati.",
@@ -105,7 +97,8 @@
       ],
       [
         "Secondo l'autrice, in spagnolo «éxito» può indicare anche un risultato negativo.",
-        "falso"
+        "falso",
+        "in spagnolo éxito indica soltanto un risultato positivo"
       ],
       [
         "Anche il professore di Buenos Aires era un traduttore.",

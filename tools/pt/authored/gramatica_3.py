@@ -184,7 +184,7 @@ ch(W, 0, "Querés que te confirmen algo: «Sos argentino, ¿no?»",
    "Brasil *viu?* remata un aviso o un pedido (*se cuida, viu?*). Y «no» es castellano.",
    T_PREG)
 ch(W, 0, "— Vou vender o carro. Te sorprende: ¿qué preguntás?",
-   ["Você vai vender o quê?", "Você vai vender o que?", "Você vai vender qué?"],
+   ["Você vai vender o quê?", "Você vai vender quem?", "Você vai vender a quê?"],
    "Você vai vender o quê?",
    "Para la sorpresa (o para que te repitan), la palabra de pregunta va al final: *você vai "
    "vender o quê?* Al final de la frase, *quê* lleva circunflejo.", T_PREG)
@@ -272,7 +272,7 @@ W = 24
 DESDE = ("*desde que* tiene dos caras: con subjuntivo es condición («siempre que, con tal de "
          "que»); con indicativo es tiempo («desde que»). ")
 ch(W, 1, "«Podés ir, siempre que vuelvas temprano.» Pode ir, desde que ___ cedo.",
-   ["volte", "volta", "volva"], "volte",
+   ["volte", "volta", "voltar"], "volte",
    DESDE + "Acá es condición: subjuntivo, *volte*. «Volva» es el calco de «vuelvas».", T_DESDE)
 ch(W, 1, "«Desde que llegué, no para de llover.» Desde que ___, só chove.",
    ["cheguei", "chegue", "chego"], "cheguei",
@@ -344,7 +344,7 @@ W = 38
 TEMA = ("Al hablar, el brasileño pone el tema adelante y lo comenta después; lo escrito vuelve "
         "al orden de siempre, sujeto + verbo + complemento. ")
 ch(W, 3, "«Ese libro ya lo leí.»", ["Esse livro, eu já li.", "Esse livro, já li-o.",
-                                   "Esse livro, eu já lo li."], "Esse livro, eu já li.",
+                                   "Esse livro, eu já li ela."], "Esse livro, eu já li.",
    TEMA + "El castellano repite el pronombre («**lo** leí»); en Brasil el hueco queda vacío: "
    "*esse livro, eu já li*. Con *já* delante, nunca *li-o*.", T_TEMA, prompt=HB)
 ch(W, 3, "«Já li esse livro» y «Esse livro, eu já li»: ¿cuál va en un informe?",
@@ -385,7 +385,7 @@ ch(W, 3, "«Você é que sabe.»", ["Vos sabrás (decidí vos).", "Vos sos el qu
    "destaca a *você*.", T_DEST, prompt=SG)
 fx(W, 3, "Foi eles que quebraram o vidro.", "Foi", "Foram", "concordancia",
    "En la hendida, *ser* concuerda con lo destacado: *foram eles que…*, *fui eu que…*, como "
-   "«fueron ellos los que». «Foi eles» se oye, pero es error.", T_DEST)
+   "«fueron ellos los que». «Foi eles que» se oye mucho al hablar.", T_DEST, prompt=FXF)
 cl(W, 0, "Cê tá ___? Tô te esperando faz meia hora! (¿dónde estás?)", "onde",
    "En la charla y en el chat la palabra de pregunta va al final: *cê tá onde?* (= *onde você "
    "está?*). Con *estar*, *onde*; *aonde* es para ir.", T_PREG)
@@ -395,7 +395,7 @@ fx(W, 0, "Onde é que está você? Tô na porta.", "está você", "você está",
 cl(W, 0, "Cê não veio ___? A festa foi ótima! (¿por qué?, al final)", "por quê",
    "Al final de la pregunta, *por quê*: separado y con circunflejo. Al principio, *por que* "
    "(*por que você não veio?*); en la respuesta, *porque*.", T_CONE)
-cl(W, 0, "Fiquei em casa ___ tava chovendo. (porque)", "porque",
+cl(W, 0, "Fiquei em casa ___ tava chovendo. (la causa, en una palabra)", "porque",
    "La respuesta, la causa, va junta y sin tilde: *porque*. Separado (*por que*) es la "
    "pregunta.", T_CONE)
 

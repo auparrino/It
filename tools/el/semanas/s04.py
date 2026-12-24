@@ -44,9 +44,12 @@ WEEK = {
                 "warn": "*μένεις* y *μένει* suenan casi igual («ménis», «méni»): la única diferencia es la *ς* final. Al escribir, no te la comas ni la pongas de más.",
                 "tip": "La *-ω* del «yo» es la misma o del castellano: viv**o**, trabaj**o**, quier**o** → *μένω, δουλεύω, θέλω*. Solo que se escribe con omega.",
                 "q": [
-                    q("¿Qué significa *μένω*?", "vivo", ["vivo", "vivís", "vive"]),
-                    q("Completá: *Εσύ πού ___;*", "μένεις", ["μένεις", "μένει", "μένω"]),
-                    q("Completá: *Ο Νίκος ___ εδώ.*", "δουλεύει", ["δουλεύει", "δουλεύεις", "δουλεύω"]),
+                    q("¿Qué significa *μένω*?", "vivo", ["vivo", "vivís", "vive"],
+                      why="*-ω* es siempre «yo»: *μένω*, vivo; *μένεις* es «vivís» y *μένει*, «vive»."),
+                    q("Completá: *Εσύ πού ___;*", "μένεις", ["μένεις", "μένει", "μένω"],
+                      why="*εσύ* pide *-εις*: *μένεις*; sin la *-ς*, *μένει*, es «él vive»."),
+                    q("Completá: *Ο Νίκος ___ εδώ.*", "δουλεύει", ["δουλεύει", "δουλεύεις", "δουλεύω"],
+                      why="Nikos es «él»: el verbo termina en *-ει*, sin *-ς*."),
                 ],
             },
             {
@@ -69,9 +72,12 @@ WEEK = {
                 "warn": "Dos personas juntas piden plural, como en castellano: *Ο Νίκος και η Ελένη μένουν*, no «μένει». Y *εσείς* sirve para «ustedes» y también para tratar de usted a una sola persona: el verbo va igual, en *-ετε*.",
                 "tip": "En *-ουμε* y *-ουν* está el par *ου*, que suena «u»: *μένουμε* «ménume», *μένουν* «ménun». Muchas veces vas a oír *μένουνε*, con una *-ε* de más al final: es lo mismo, más coloquial.",
                 "q": [
-                    q("Completá: *Εμείς ___ ελληνικά.*", "μαθαίνουμε", ["μαθαίνουμε", "μαθαίνουν", "μαθαίνετε"]),
-                    q("Completá: *Ο Νίκος και η Ελένη ___ εδώ.*", "μένουν", ["μένουν", "μένει", "μένουμε"]),
-                    q("Tratás de usted a un señor. ¿Qué forma usás?", "δουλεύετε", ["δουλεύετε", "δουλεύεις", "δουλεύει"]),
+                    q("Completá: *Εμείς ___ ελληνικά.*", "μαθαίνουμε", ["μαθαίνουμε", "μαθαίνουν", "μαθαίνετε"],
+                      why="*Εμείς* pide *-ουμε*: *μαθαίνουμε*. *Μαθαίνουν* es «ellos», y *μαθαίνετε*, «ustedes»."),
+                    q("Completá: *Ο Νίκος και η Ελένη ___ εδώ.*", "μένουν", ["μένουν", "μένει", "μένουμε"],
+                      why="Nikos y Eleni son dos: *-ουν*, *μένουν*. *Μένει* sería uno solo."),
+                    q("Tratás de usted a un señor. ¿Qué forma usás?", "δουλεύετε", ["δουλεύετε", "δουλεύεις", "δουλεύει"],
+                      why="«Usted» se dice con la forma de «ustedes», *-ετε*: *δουλεύετε*."),
                 ],
             },
             {
@@ -88,8 +94,10 @@ WEEK = {
                 "tip": "*μαθαίνω* y *καταλαβαίνω* terminan igual, en *-αίνω* («-éno»): si sabés conjugar uno, sabés el otro. Y *γράφω* es la raíz de «grafía», «autógrafo», «bolígrafo».",
                 "more": ["*Τι κάνεις;* ya lo conocías como «¿cómo andás?». Palabra por palabra es «¿qué hacés?», y también se usa así: *Τι κάνεις τώρα;* – *Διαβάζω.*"],
                 "q": [
-                    q("¿Cómo decís «estoy leyendo»?", "Διαβάζω.", ["Διαβάζω.", "Είμαι διαβάζω.", "Διαβάζει."]),
-                    q("¿Qué significa *Καταλαβαίνουμε*?", "Entendemos.", ["Entendemos.", "Entienden.", "Entendés."]),
+                    q("¿Cómo decís «estoy leyendo»?", "Διαβάζω.", ["Διαβάζω.", "Είμαι διαβάζω.", "Διαβάζει."],
+                      why="*Διαβάζω* ya es «leo» y «estoy leyendo». El griego no arma el «estoy -ndo» con *είμαι*."),
+                    q("¿Qué significa *Καταλαβαίνουμε*?", "Entendemos.", ["Entendemos.", "Entienden.", "Entendés."],
+                      why="*-ουμε* es «nosotros»: entendemos; «entienden» termina en *-ουν*."),
                 ],
             },
             {
@@ -112,8 +120,10 @@ WEEK = {
                 "warn": "Por ahora, lo que tenés que sea **neutro** (*ένα σπίτι, ένα βιβλίο, ένα κινητό*) o vaya **sin artículo** (*δουλειά, νερό*). Con las palabras masculinas el artículo cambia de forma (*έναν*): es el tema de la semana que viene.",
                 "tip": "*Έχω δουλειά* quiere decir «tengo trabajo» y también «estoy ocupado, tengo cosas que hacer».",
                 "q": [
-                    q("Completá: *Η Ελένη ___ ένα μικρό σπίτι.*", "έχει", ["έχει", "έχεις", "είναι"]),
-                    q("¿Cómo suena *έχω*?", "«éjo»", ["«éjo»", "«éko»", "«ésho»"]),
+                    q("Completá: *Η Ελένη ___ ένα μικρό σπίτι.*", "έχει", ["έχει", "έχεις", "είναι"],
+                      why="La que tiene la casa es ella: *έχει*; *είναι* sería «es»."),
+                    q("¿Cómo suena *έχω*?", "«éjo»", ["«éjo»", "«éko»", "«ésho»"],
+                      why="La *χ* suena j: *έχω*, «éjo»."),
                 ],
             },
             {
@@ -129,8 +139,10 @@ WEEK = {
                 "tip": "Las dos frases que más vas a usar al principio: *Δεν καταλαβαίνω* y *Συγγνώμη, δεν ξέρω*.",
                 "more": ["En muchos textos vas a ver *δε* sin la *ν* delante de algunas consonantes (*δε θέλω*). Si escribís siempre *δεν*, está bien."],
                 "q": [
-                    q("¿Cómo decís «no entiendo»?", "Δεν καταλαβαίνω.", ["Δεν καταλαβαίνω.", "Όχι καταλαβαίνω.", "Καταλαβαίνω δεν."]),
-                    q("– Έχεις κινητό; – ___, δεν έχω.", "Όχι", ["Όχι", "Δεν", "Ναι"]),
+                    q("¿Cómo decís «no entiendo»?", "Δεν καταλαβαίνω.", ["Δεν καταλαβαίνω.", "Όχι καταλαβαίνω.", "Καταλαβαίνω δεν."],
+                      why="*Δεν* va siempre delante del verbo. *Όχι* es el «no» de contestar, no el de negar un verbo."),
+                    q("– Έχεις κινητό; – ___, δεν έχω.", "Όχι", ["Όχι", "Δεν", "Ναι"],
+                      why="Para contestar «no», solo, va *όχι*; *δεν* va pegado a un verbo."),
                 ],
             },
             {
@@ -153,9 +165,12 @@ WEEK = {
                 "warn": "*πού* (dónde) lleva acento aunque tenga una sola sílaba: es la manera de distinguirlo de *που* («que»), que vas a ver más adelante. Lo mismo *πώς* (cómo).",
                 "tip": "Para devolver la pregunta alcanza con el pronombre: *Μένω στην Αθήνα. Εσύ;* (¿Y vos?)",
                 "q": [
-                    q("¿Cómo preguntás «¿Tenés trabajo?»?", "Έχεις δουλειά;", ["Έχεις δουλειά;", "Κάνεις έχεις δουλειά;", "Τι έχεις δουλειά;"]),
-                    q("¿Qué significa *Τι δουλειά κάνεις;*?", "¿De qué trabajás?", ["¿De qué trabajás?", "¿Tenés trabajo?", "¿Dónde trabajás?"]),
-                    q("– ___ μένεις; – Στην Αθήνα.", "Πού", ["Πού", "Τι", "Πώς"]),
+                    q("¿Cómo preguntás «¿Tenés trabajo?»?", "Έχεις δουλειά;", ["Έχεις δουλειά;", "Κάνεις έχεις δουλειά;", "Τι έχεις δουλειά;"],
+                      why="La pregunta de sí o no no agrega nada: el verbo, la cosa y el *;* al final."),
+                    q("¿Qué significa *Τι δουλειά κάνεις;*?", "¿De qué trabajás?", ["¿De qué trabajás?", "¿Tenés trabajo?", "¿Dónde trabajás?"],
+                      why="Palabra por palabra es «¿qué trabajo hacés?»; «¿dónde trabajás?» sería con *πού*."),
+                    q("– ___ μένεις; – Στην Αθήνα.", "Πού", ["Πού", "Τι", "Πώς"],
+                      why="La respuesta es un lugar, «en Atenas»: se pregunta con *πού*, «dónde»."),
                 ],
             },
             {
@@ -175,16 +190,19 @@ WEEK = {
                     ["Ο Κώστας μένει *στον* Πειραιά.", "Kostas vive en El Pireo."],
                     ["Η Σοφία δουλεύει *στην* Ελλάδα.", "Sofía trabaja en Grecia."],
                 ],
-                "warn": "Las ciudades y los países llevan artículo en griego (*η Αθήνα, η Ελλάδα*), y ese artículo queda adentro de la fórmula: «Μένω Αθήνα» o «Μένω σε Αθήνα» no se dice. Fijate también que *ο Πειραιάς* pierde la *ς*: *στον Πειραιά*.",
+                "warn": "Las ciudades y los países llevan artículo en griego (*η Αθήνα, η Ελλάδα*), y ese artículo queda adentro de la fórmula: «Μένω σε Αθήνα» no se dice. *Μένω Αθήνα*, sin nada, se oye mucho en la calle; vos escribí *στην Αθήνα*. Fijate también que *ο Πειραιάς* pierde la *ς*: *στον Πειραιά*.",
                 "tip": "Mirá el artículo del lugar y copiá su final: *η* → *στην*, *το* → *στο*, *ο* → *στον*.",
                 "more": [
                     "Con algunos femeninos vas a ver *στη* sin la *ν*: *στη Θεσσαλονίκη*, *στη Χιλή*, *στη Μαδρίτη*. La *ν* se mantiene delante de vocal y de *κ, π, τ* (*στην Αθήνα, στην Κρήτη*); la regla completa está en la semana 6.",
                     "Lo mismo vale para los lugares de todos los días: *στο σπίτι* (en casa), *στο γραφείο* (en la oficina).",
                 ],
                 "q": [
-                    q("Completá: *Μένω ___ Αθήνα.*", "στην", ["στην", "στο", "στον"]),
-                    q("Completá: *Δουλεύω ___ Μπουένος Άιρες.*", "στο", ["στο", "στην", "στον"]),
-                    q("Completá: *Ο Κώστας μένει ___ Πειραιά.*", "στον", ["στον", "στην", "στο"]),
+                    q("Completá: *Μένω ___ Αθήνα.*", "στην", ["στην", "στο", "στον"],
+                      why="*Αθήνα* es femenina, *η Αθήνα*: *στην*."),
+                    q("Completá: *Δουλεύω ___ Μπουένος Άιρες.*", "στο", ["στο", "στην", "στον"],
+                      why="*Μπουένος Άιρες* es neutro, *το*: *στο Μπουένος Άιρες*."),
+                    q("Completá: *Ο Κώστας μένει ___ Πειραιά.*", "στον", ["στον", "στην", "στο"],
+                      why="El Pireo es masculino, *ο Πειραιάς*: *στον Πειραιά*."),
                 ],
             },
             {
@@ -201,8 +219,10 @@ WEEK = {
                 "tip": "En *αγγλικά*, el par *γγ* suena «ng», como en *Αγγλία* (Inglaterra): «angliká». Y los tres idiomas llevan el acento en la última: «eliniká, ispaniká, angliká».",
                 "more": ["«Un poco de griego» se dice de dos maneras: *Ξέρω λίγο ελληνικά* o *Ξέρω λίγα ελληνικά* (con *λίγα*, que concuerda con el plural). Las dos se usan."],
                 "q": [
-                    q("¿Cómo decís «Aprendo griego»?", "Μαθαίνω ελληνικά.", ["Μαθαίνω ελληνικά.", "Μαθαίνω Ελλάδα.", "Μαθαίνω ελληνικός."]),
-                    q("¿Qué significa *Καταλαβαίνω λίγο*?", "Entiendo un poco.", ["Entiendo un poco.", "Entiendo mucho.", "No entiendo nada."]),
+                    q("¿Cómo decís «Aprendo griego»?", "Μαθαίνω ελληνικά.", ["Μαθαίνω ελληνικά.", "Μαθαίνω Ελλάδα.", "Μαθαίνω ελληνικός."],
+                      why="El idioma se dice en neutro plural, *ελληνικά*; *Ελλάδα* es el país."),
+                    q("¿Qué significa *Καταλαβαίνω λίγο*?", "Entiendo un poco.", ["Entiendo un poco.", "Entiendo mucho.", "No entiendo nada."],
+                      why="*λίγο* es «un poco»; «mucho» es *πολύ*."),
                 ],
             },
             {
@@ -217,8 +237,10 @@ WEEK = {
                 "warn": "*αλλά* lleva el acento en la última: «alá». No lo confundas con *άλλα* («ála»), que quiere decir «otras cosas».",
                 "tip": "Tu presentación completa ya sale de corrido: *Με λένε Μαρτίν, είμαι από την Αργεντινή, αλλά τώρα μένω στην Αθήνα και μαθαίνω ελληνικά.*",
                 "q": [
-                    q("Completá: *Ξέρω ισπανικά, ___ δεν ξέρω αγγλικά.*", "αλλά", ["αλλά", "και", "ή"]),
-                    q("¿Qué significa *τώρα*?", "ahora", ["ahora", "acá", "pero"]),
+                    q("Completá: *Ξέρω ισπανικά, ___ δεν ξέρω αγγλικά.*", "αλλά", ["αλλά", "και", "ή"],
+                      why="Las dos mitades se oponen, sí castellano y no inglés: *αλλά*, «pero»."),
+                    q("¿Qué significa *τώρα*?", "ahora", ["ahora", "acá", "pero"],
+                      why="*Τώρα* es ahora. «Acá» es *εδώ*, y «pero», *αλλά*."),
                 ],
             },
         ],

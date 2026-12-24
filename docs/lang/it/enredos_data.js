@@ -1,0 +1,98 @@
+/* Enredos del italiano (docs/js/enredos.js; los controla tools/lib/check_enredos.js).
+   Cada oración: [semana, oración con ___, forma, castellano, (cuál verbo, tiempo)]. */
+(function (root) {
+  "use strict";
+  root.ENREDOS_DATA = {
+    tiempos: { presente: "pres", participio: "part", imperfetto: "impf", futuro: "fut", condizionale: "cond", congiuntivo: "subj", congImperfetto: "subi", passatoRemoto: "perf" },
+    semanas: { presente: 6, participio: 11, imperfetto: 15, futuro: 19, condizionale: 20, congiuntivo: 24, congImperfetto: 30, passatoRemoto: 37 },
+    nombres: { presente: "Hoy (presente)", participio: "Ayer, con *essere* o *avere* (participio)", imperfetto: "Antes, siempre (imperfetto)", futuro: "Mañana (futuro)", condizionale: "Condicional", congiuntivo: "Quiero que… (congiuntivo)", congImperfetto: "Si…, con condicional (congiuntivo imperfetto)", passatoRemoto: "Lejos en el tiempo (passato remoto)" },
+    lista: [
+      { id: "andarevenirevedere", week: 6, v: ["andare", "venire", "vedere"], es: ["ir", "venir", "ver"],
+        extra: { andare: { participio: "andato" }, venire: { participio: "venuto" }, vedere: { participio: "visto" } },
+        por: "*Va*, *viene*, *vede*; *andrò*, *verrò*, *vedrò*. El castellano tiene el mismo trío, pero con las formas corridas de lugar: *vai* es «vas» y *vedi* no es «vení».",
+        claves: [
+          [6, "*Vado*, voy; *vengo*, vengo; *vedo*, veo. La **ng** es de *venire*; la **d** con **e**, de *vedere*."],
+          [6, "*Vai*, vas; *vieni*, venís; *vedi*, ves. *Vieni* tiene la **ie** de «viene»."],
+          [6, "*Vanno*, van; *vengono*, vienen; *vedono*, ven."],
+          [11, "*Sono andato*, fui; *sono venuto*, vine; *ho visto*, vi: solo ver va con *avere*."],
+          [14, "Adonde está el que te escucha no se va: se **viene**. «Voy a tu casa» es ***vengo** da te*, y «¡ya voy!», ***vengo**!*"],
+          [19, "En el futuro, mirá la del medio: *vedrò* guarda la **d** de *vedere*; *verrò* tiene doble **r** y es de *venire*.", "vedro"],
+          [20, "Lo mismo en el condicional: *verrei*, vendría; *vedrei*, vería. Y *vorrei*, con **o**, es de *volere*: querría.", "verro"],
+          [24, "*Vada*, vaya; *venga*, venga; *veda*, vea."],
+          [37, "*Venne*, vino; *vide*, vio; *andò*, fue."]
+        ],
+        items: [
+          [6, "Stasera ___ al cinema con Marta.", "vado", "Esta noche voy al cine con Marta."],
+          [6, "Da qui ___ tutta la città.", "vedo", "Desde acá veo toda la ciudad."],
+          [6, "___ da Rosario, in Argentina.", "Vengo", "Vengo de Rosario, en Argentina."],
+          [6, "Dove ___ in vacanza quest'anno?", "vai", "¿A dónde vas de vacaciones este año?"],
+          [6, "___ a cena da me stasera?", "Vieni", "¿Venís a cenar a casa esta noche?"],
+          [6, "___ quella casa rossa? È la mia.", "Vedi", "¿Ves esa casa roja? Es la mía."],
+          [6, "Luca non ___ bene senza occhiali.", "vede", "Luca no ve bien sin anteojos."],
+          [6, "Questo treno ___ a Bologna.", "va", "Este tren va a Bolonia."],
+          [6, "Domani mia madre ___ a trovarmi.", "viene", "Mañana mi madre viene a visitarme."],
+          [6, "I miei amici ___ dalla Spagna.", "vengono", "Mis amigos vienen de España."],
+          [6, "I bambini ___ a scuola a piedi.", "vanno", "Los chicos van a la escuela a pie."],
+          [11, "Ieri Marco è ___ a casa mia.", "venuto", "Ayer Marco vino a mi casa."],
+          [11, "Hai ___ la partita ieri?", "visto", "¿Viste el partido ayer?"],
+          [11, "Sono ___ al mercato e ho comprato il pane.", "andato", "Fui al mercado y compré pan."],
+          [14, "Aspettami a casa, ___ da te fra dieci minuti.", "vengo", "Esperame en casa, voy para allá en diez minutos."],
+          [14, "Stasera Marco ___ a casa tua o a casa mia?", "viene", "¿Marco va a tu casa esta noche, o viene a la mía?"],
+          [15, "Da bambino ___ al mare ogni estate.", "andavo", "De chico iba al mar todos los veranos."],
+          [15, "I nonni ___ da noi la domenica.", "venivano", "Los abuelos venían a casa los domingos."],
+          [15, "Dalla mia finestra ___ il porto.", "vedevo", "Desde mi ventana veía el puerto."],
+          [19, "Domani ___ il medico alle nove.", "vedrò", "Mañana voy a ver al médico a las nueve."],
+          [19, "Giulia ___ con il treno delle otto.", "verrà", "Giulia va a venir con el tren de las ocho."],
+          [19, "L'anno prossimo ___ in Grecia.", "andremo", "El año que viene vamos a ir a Grecia."],
+          [19, "Quando arrivi a Napoli, ___ il Vesuvio.", "vedrai", "Cuando llegues a Nápoles, vas a ver el Vesubio."],
+          [19, "Gli zii ___ a Natale.", "verranno", "Los tíos van a venir en Navidad."],
+          [20, "___ volentieri, ma devo lavorare.", "Verrei", "Vendría con gusto, pero tengo que trabajar.", 1, "condizionale", ["Vedrei", "Andrei", "Vorrei"]],
+          [20, "Al posto tuo ___ dal dentista.", "andrei", "En tu lugar iría al dentista."],
+          [20, "___ volentieri quel film.", "Vedrei", "Vería con gusto esa película.", 2, "condizionale", ["Verrei", "Andrei", "Vorrei"]],
+          [24, "Voglio che tu ___ qui subito.", "venga", "Quiero que vengas acá enseguida."],
+          [24, "Spero che lui non ___ questo disordine.", "veda", "Espero que no vea este desorden."],
+          [24, "È meglio che tu ___ in taxi.", "vada", "Es mejor que vayas en taxi."],
+          [30, "Se ___ da noi, saremmo felici.", "venissi", "Si vinieras a casa, estaríamos contentos."],
+          [30, "Se ___ la sua faccia!", "vedessi", "¡Si vieras la cara que puso!", 2, "congImperfetto"],
+          [37, "Garibaldi ___ da Genova con mille uomini.", "venne", "Garibaldi vino de Génova con mil hombres."],
+          [37, "Dante ___ Beatrice a nove anni.", "vide", "Dante vio a Beatriz a los nueve años."],
+          [37, "Poi ___ in esilio e non tornò più.", "andò", "Después fue al exilio y no volvió nunca más."]
+        ] },
+      { id: "daredoveredire", week: 6, v: ["dare", "dire", "dovere"], es: ["dar", "decir", "tener que"],
+        extra: { dare: { participio: "dato" }, dire: { participio: "detto" }, dovere: { participio: "dovuto" } },
+        por: "*Dai*, *dici*, *devi*; *darò*, *dirò*, *dovrò*. Los tres empiezan con **d** y *dovere*, que es «deber», se usa para «tener que».",
+        claves: [
+          [6, "*Do*, doy; *dico*, digo; *devo*, tengo que. La **v** es de *dovere*, como «deber»."],
+          [6, "*Dà*, con tilde, es «da». *Da*, sin ella, es «de, desde»."],
+          [6, "*Danno*, dan; *dicono*, dicen; *devono*, tienen que."],
+          [11, "*Dato*, dado; *detto*, dicho."],
+          [19, "La vocal manda: *darò*, voy a dar; *dirò*, voy a decir; *dovrò*, voy a tener que."],
+          [24, "*Dia*, dé; *dica*, diga; *debba*, tenga que."]
+        ],
+        items: [
+          [6, "Ti ___ il mio numero.", "do", "Te doy mi número."],
+          [6, "___ sempre la verità.", "Dico", "Digo siempre la verdad."],
+          [6, "Domani ___ alzarmi presto.", "devo", "Mañana tengo que levantarme temprano."],
+          [6, "Mi ___ una mano?", "dai", "¿Me das una mano?"],
+          [6, "Che cosa ___?", "dici", "¿Qué decís?"],
+          [6, "Non ___ mangiare tutto!", "devi", "¡No tenés que comer todo!"],
+          [6, "Mia madre mi ___ sempre buoni consigli.", "dà", "Mi madre siempre me da buenos consejos."],
+          [6, "Luca ___ che è stanco.", "dice", "Luca dice que está cansado."],
+          [6, "Marta ___ studiare di più.", "deve", "Marta tiene que estudiar más."],
+          [6, "Tutti ___ che è bello.", "dicono", "Todos dicen que es lindo."],
+          [6, "Gli studenti ___ consegnare il testo oggi.", "devono", "Los alumnos tienen que entregar el texto hoy."],
+          [11, "Che cosa ha ___ il medico?", "detto", "¿Qué dijo el médico?"],
+          [11, "Mi hanno ___ la chiave sbagliata.", "dato", "Me dieron la llave equivocada."],
+          [15, "Da bambino ___ sempre di no.", "dicevo", "De chico decía siempre que no."],
+          [15, "Il sabato ___ aiutare mio padre.", "dovevo", "Los sábados tenía que ayudar a mi padre."],
+          [15, "La nonna ci ___ sempre un biscotto.", "dava", "La abuela nos daba siempre una galletita."],
+          [19, "Domani ti ___ tutto.", "dirò", "Mañana te voy a decir todo."],
+          [19, "Domani ti ___ la risposta.", "darò", "Mañana te voy a dar la respuesta."],
+          [19, "Prima o poi ___ decidere.", "dovrai", "Tarde o temprano vas a tener que decidir."],
+          [24, "Voglio che mi ___ la verità.", "dica", "Quiero que me diga la verdad."],
+          [24, "Spero che ti ___ un aumento.", "diano", "Espero que te den un aumento."],
+          [24, "Credo che ___ partire subito.", "debba", "Creo que tiene que irse enseguida."]
+        ] }
+    ]
+  };
+})(typeof window !== "undefined" ? window : globalThis);

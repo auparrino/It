@@ -193,6 +193,7 @@ ok(Array.isArray(review), "la coda di ripasso è una lista");
 // (cards already learnt are retired and never come back: only the others)
 Object.keys(state.cards).filter(function (id) { return !Engine.retired(state.cards[id]); }).slice(0, 30).forEach(function (id) {
   state.cards[id].due = Date.now() - 1000;
+  state.cards[id].last = Date.now() - 11 * 86400000;
 });
 ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
 
@@ -249,6 +250,8 @@ ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
       n++;
       // una oración para armar: sus palabras y dos o tres piezas que compiten
       if (q.type === "tiles") { if (q.spare < 2 || words(q.tiles.join(" ")).length < words(it.answer).length + 2) far++; return; }
+      // la oración con un hueco: tres formas o más, y con la buena puesta es la oración
+      if (q.frase0) { if (q.options.length < 3 || words(q.stem.replace(/_{2,}/, q.answer)).join(" ") !== words(it.answer).join(" ")) { far++; console.log("  hueco: " + q.stem + " / " + q.answer); } return; }
       q.options.forEach(function (o) { if (o !== it.answer && shared(o, it.answer) < Math.ceil(words(it.answer).length / 3)) { far++; console.log("  lejana: " + it.answer + " / " + o); } });
     });
   });
@@ -277,8 +280,8 @@ ok(Drills.dueCount(course, state) >= 30, "le schede scadute rientrano in coda");
 (function () {
   ok(Drills.dominaMissing(25, 30) === 1 && Drills.dominaMissing(26, 30) === 0, "Dominala: 25 de 30 → falta 1");
   ok(Drills.dominaMissing(7, 10) === 2 && Drills.dominaMissing(15, 30) === 11, "Dominala: 7 de 10 → faltan 2; 15 de 30 → 11");
-  ok(Drills.dominaSize({}) === 20 && Drills.dominaSize({ domShort: 1 }) === 10 && Drills.dominaSize({ domShort: 5 }) === 15 &&
-     Drills.dominaSize({ domShort: 11 }) === 20, "Dominala: tamaño 20 / 10 / 15 / 20");
+  ok(Drills.dominaSize({}) === 20 && Drills.dominaSize({ domShort: 1 }) === 10 && Drills.dominaSize({ domShort: 6 }) === 12 &&
+     Drills.dominaSize({ domShort: 11 }) === 20, "Dominala: tamaño 20 / 10 / 12 / 20");
   var w = course.weeks[9];
   var short = Drills.buildDomina(course, w, { cards: {}, unlocked: w.week }, { size: 10 });
   ok(short.length === 10 && short.every(function (it) { return !it.old; }), "Dominala corta: 10 preguntas, sin reglas viejas (" + short.length + ")");

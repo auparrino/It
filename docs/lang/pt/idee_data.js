@@ -19,7 +19,7 @@
  * Largo: semanas 1-13, 80-160 palabras; 14-26, 120-240; 27-39, 180-350;
  * 40-52, 250-500.  Control: python3 tools/lib/check_idee.py pt
  *
- * Un texto por semana (1-13); en las semanas 1-4 los verbos que no son ser
+ * Un texto por semana (1-21); en las semanas 1-4 los verbos que no son ser
  * o estar van con glosa.
  */
 (function (root) {
@@ -39,16 +39,18 @@
                quase: "casi", nunca: "nunca", heterônimos: "heterónimos (otros autores inventados)", nome: "nombre",
                mão: "mano", mesma: "misma", então: "entonces", verdadeiro: "verdadero", palavra: "palabra" },
       questions: [
-        ["¿Qué es un heterónimo para Pessoa?", ["otro poeta, con su vida y su estilo", "un nombre falso", "un amigo de Lisboa"], "otro poeta, con su vida y su estilo"],
+        ["¿Qué es un heterónimo para Pessoa?", ["otro poeta, con otra vida y estilo", "un nombre falso para firmar poemas", "una persona real con otro nombre"], "otro poeta, con otra vida y estilo"],
         ["¿Cómo es Álvaro de Campos?", ["moderno e intenso", "simple y tranquilo", "clásico y serio"], "moderno e intenso"],
-        ["¿Qué coincidencia señala el texto?", ["«pessoa» quiere decir «persona»", "los tres poetas son de Roma", "Caeiro es médico"], "«pessoa» quiere decir «persona»"]
+        ["¿Qué coincidencia señala el texto?", ["los tres poetas son de la misma ciudad", "el apellido del poeta quiere decir «persona»", "Reis y Campos tienen el mismo estilo"], "el apellido del poeta quiere decir «persona»"]
       ],
       vf: [
         ["Ricardo Reis é médico.", "verdadeiro"],
-        ["Alberto Caeiro é engenheiro.", "falso"],
-        ["Pessoa é professor em Lisboa.", "não se diz"]
+        ["Alberto Caeiro é engenheiro.", "falso", "Alberto Caeiro é um poeta do campo"],
+        ["Pessoa é professor em Lisboa.", "não se diz"],
+        ["Os três poetas são uma invenção de Pessoa.", "verdadeiro"],
+        ["Um heterônimo é um nome falso.", "falso", "Um heterônimo não é um nome falso"]
       ],
-      hunt: { label: "Tocá las formas de ser y estar (é, são, somos, está)", targets: ["é", "são", "somos", "está"] } },
+      hunt: { label: "Tocá las formas de ser y estar", targets: ["é", "são", "somos", "está"] } },
 
     { id: "i-02", series: "idee", week: 2, level: "A1", emoji: "🏛️", title: "Três capitais, três Brasis",
       tema: "política", grammar: "ser en presente; el género y el plural de los sustantivos (capitais, portos, imperadores)",
@@ -62,16 +64,18 @@
                reis: "reyes", imperadores: "emperadores", desde: "desde", longe: "lejos", mar: "mar", largas: "anchas",
                palácios: "palacios", brancos: "blancos", sonho: "sueño", corte: "corte (el rey y su gente)" },
       questions: [
-        ["¿Cuál es la primera capital de Brasil?", ["Salvador", "Río de Janeiro", "Brasilia"], "Salvador"],
+        ["¿Cuál es la capital entre 1549 y 1763?", ["Río", "Salvador", "Brasilia"], "Salvador"],
         ["¿Desde cuándo es Brasilia la capital?", ["desde 1960", "desde 1763", "desde 1549"], "desde 1960"],
-        ["¿Qué idea representa Brasilia, según el texto?", ["el interior y el futuro", "el azúcar y el mar", "el oro y la corte"], "el interior y el futuro"]
+        ["¿Qué capital es la del oro de Minas?", ["Salvador", "Río", "Brasilia"], "Río"]
       ],
       vf: [
         ["O Rio de Janeiro é a capital de 1763 a 1960.", "verdadeiro"],
-        ["Brasília está perto do mar.", "falso"],
-        ["Salvador é a cidade mais bonita do Brasil.", "não se diz"]
+        ["Brasília está perto do mar.", "falso", "no centro do país, longe do mar"],
+        ["Salvador é a cidade mais bonita do Brasil.", "não se diz"],
+        ["Brasília é a segunda capital do Brasil.", "falso", "Brasília é a terceira"],
+        ["O Rio de Janeiro é a cidade do açúcar.", "falso", "É a capital do ouro de Minas"]
       ],
-      hunt: { label: "Tocá los plurales (capitais, portos, igrejas, imperadores, palácios, avenidas)", targets: ["capitais", "portos", "igrejas", "imperadores", "palácios", "avenidas"] } },
+      hunt: { label: "Tocá los sustantivos en plural", targets: ["capitais", "portos", "igrejas", "portas", "africanos", "reis", "imperadores", "presidentes", "avenidas", "palácios", "ideias"], neutral: ["escravizados"] } },
 
     { id: "i-03", series: "idee", week: 3, level: "A1", emoji: "🌊", title: "Lisboa, 1755: a terra treme",
       tema: "historia", grammar: "artículos y contracciones (do, da, no, na, nas, das, dos)",
@@ -85,16 +89,18 @@
                dezenas: "decenas", milhares: "miles", retas: "rectas", iguais: "iguales", madeira: "madera",
                terremotos: "terremotos", pergunta: "pregunta", dor: "dolor", debaixo: "debajo", século: "siglo" },
       questions: [
-        ["¿Qué día es el terremoto?", ["el 1 de noviembre, día de Todos los Santos", "un domingo de verano", "el día de Navidad"], "el 1 de noviembre, día de Todos los Santos"],
-        ["¿Por qué el río no es un lugar seguro?", ["porque llega una ola enorme", "porque está lleno de barcos", "porque hay fuego en el agua"], "porque llega una ola enorme"],
-        ["¿Qué pregunta Voltaire?", ["por qué sufren los inocentes, si Dios es bueno", "quién reconstruye Lisboa", "dónde está el rey"], "por qué sufren los inocentes, si Dios es bueno"]
+        ["¿Qué día es el terremoto?", ["el Sábado Santo, a la mañana", "el día de Todos los Santos", "el primer domingo de noviembre"], "el día de Todos los Santos"],
+        ["¿Quién está al frente de la reconstrucción?", ["un filósofo francés", "un ministro del gobierno", "el rey de Portugal"], "un ministro del gobierno"],
+        ["¿Qué pregunta Voltaire?", ["por qué sufren los inocentes", "por qué Dios no salva las iglesias", "por qué la gente es optimista"], "por qué sufren los inocentes"]
       ],
       vf: [
         ["As igrejas estão cheias de manhã.", "verdadeiro"],
-        ["A Baixa nova tem ruas estreitas e irregulares.", "falso"],
-        ["O rei de Portugal está em Lisboa nesse dia.", "não se diz"]
+        ["A Baixa nova tem ruas estreitas e irregulares.", "falso", "A Baixa nova é racional: ruas retas"],
+        ["O rei de Portugal está em Lisboa nesse dia.", "não se diz"],
+        ["Lisboa está em ruínas depois do terremoto.", "verdadeiro"],
+        ["As igrejas novas são de madeira.", "não se diz"]
       ],
-      hunt: { label: "Tocá las contracciones (da, nas, no, do, na, das, dos)", targets: ["da", "nas", "no", "do", "na", "das", "dos"] } },
+      hunt: { label: "Tocá las contracciones", targets: ["da", "nas", "no", "do", "na", "das", "dos"] } },
 
     { id: "i-04", series: "idee", week: 4, level: "A1", emoji: "🌹", title: "Cravos vermelhos nas armas",
       tema: "política", grammar: "adjetivos: concordancia, colores y nacionalidades",
@@ -108,16 +114,18 @@
                prontos: "listos", flores: "flores", cravos: "claveles", cravo: "clavel", vermelhos: "rojos",
                dá: "da", soldado: "soldado", põe: "pone", arma: "arma", armas: "armas", logo: "enseguida" },
       questions: [
-        ["¿Cuál es la señal secreta de la revolución?", ["una canción en la radio", "un clavel rojo", "un tanque en Lisboa"], "una canción en la radio"],
-        ["¿Qué hace Celeste Caeiro?", ["le da un clavel a un soldado", "canta en la radio", "organiza a los capitanes"], "le da un clavel a un soldado"],
-        ["¿Cómo es la guerra en África, según el texto?", ["larga e inútil", "corta y pacífica", "secreta y nueva"], "larga e inútil"]
+        ["¿Cuál es la señal secreta de la revolución?", ["una canción en la radio", "un clavel en un arma", "un tanque en el centro"], "una canción en la radio"],
+        ["¿Qué hace Celeste Caeiro?", ["pone un clavel en un arma", "canta «Grândola» en la radio", "le da un clavel a un soldado"], "le da un clavel a un soldado"],
+        ["¿Cómo es la guerra en África, según el texto?", ["casi pacífica", "vieja y fuerte", "larga e inútil"], "larga e inútil"]
       ],
       vf: [
-        ["Os capitães estão cansados da guerra.", "verdadeiro"],
-        ["A ditadura é nova em 1974.", "falso"],
-        ["Celeste Caeiro é de Lisboa.", "não se diz"]
+        ["A canção do sinal é de Zeca Afonso.", "verdadeiro"],
+        ["A ditadura é nova em 1974.", "falso", "tem quase cinquenta anos"],
+        ["Celeste Caeiro é de Lisboa.", "não se diz"],
+        ["Os cravos estão só na arma de um soldado.", "falso", "os cravos estão em todas as armas"],
+        ["Os capitães são quase todos de Lisboa.", "não se diz"]
       ],
-      hunt: { label: "Tocá los adjetivos de nacionalidad y de color (portugueses, angolanos, moçambicanos, guineenses, vermelhos)", targets: ["portugueses", "angolanos", "moçambicanos", "guineenses", "vermelhos"] } },
+      hunt: { label: "Tocá las palabras de nacionalidad y de color", targets: ["portugueses", "angolanos", "moçambicanos", "guineenses", "vermelhos"] } },
 
     { id: "i-05", series: "idee", week: 5, level: "A1", emoji: "🦷", title: "O dentista que sonha com uma república",
       tema: "historia", grammar: "presente de los verbos regulares (-ar, -er, -ir)",
@@ -131,16 +139,18 @@
                troca: "cambio (em troca: a cambio)", perdão: "perdón", dívidas: "deudas", assume: "asume", culpa: "culpa",
                morre: "muere", forca: "horca", nasce: "nace", herói: "héroe", feriado: "feriado" },
       questions: [
-        ["¿Por qué se llama Tiradentes?", ["porque también trabaja de dentista", "porque es un poeta", "porque es de Minas Gerais"], "porque también trabaja de dentista"],
-        ["¿Qué recibe Silvério dos Reis a cambio de la denuncia?", ["el perdón de sus deudas", "oro de Minas", "el exilio en África"], "el perdón de sus deudas"],
-        ["¿Qué pasa con los otros conspiradores?", ["casi todos van al exilio en África", "mueren en la horca", "reciben un perdón total"], "casi todos van al exilio en África"]
+        ["¿De qué trabaja Tiradentes?", ["es cura y dentista", "es poeta y dentista", "es alférez y dentista"], "es alférez y dentista"],
+        ["¿Qué recibe Silvério dos Reis a cambio de la denuncia?", ["el perdón de sus deudas", "el exilio en vez de la horca", "una parte de los impuestos"], "el perdón de sus deudas"],
+        ["¿Qué pasa con los otros conspiradores?", ["casi todos mueren en la horca", "casi todos reciben el perdón", "casi todos van al exilio"], "casi todos van al exilio"]
       ],
       vf: [
         ["O grupo sonha com uma universidade.", "verdadeiro"],
-        ["Tiradentes morre em Minas Gerais.", "falso"],
-        ["Tiradentes tem filhos.", "não se diz"]
+        ["Tiradentes morre em Minas Gerais.", "falso", "morre na forca, no Rio de Janeiro"],
+        ["Tiradentes tem filhos.", "não se diz"],
+        ["Um homem do grupo conta o plano ao governo.", "verdadeiro"],
+        ["A população de Minas paga impostos a Portugal.", "verdadeiro"]
       ],
-      hunt: { label: "Tocá los verbos regulares en presente (cobra, prepara, decide, sonham, trabalha, recebem, morre, nasce)", targets: ["cobra", "prepara", "decide", "sonham", "trabalha", "recebem", "morre", "nasce"] } },
+      hunt: { label: "Tocá los verbos regulares en presente", targets: ["fica", "cobra", "prepara", "decide", "sonham", "trabalha", "denuncia", "recebe", "recebem", "assume", "morre", "nasce", "transforma"] } },
 
     { id: "i-06", series: "idee", week: 6, level: "A1", emoji: "🐟", title: "Um sermão para os peixes",
       tema: "filosofía", grammar: "presente de los verbos irregulares (dizer, querer, fazer, ver, saber, dar)",
@@ -154,16 +164,18 @@
                medo: "miedo", ficam: "se quedan; quedan", expulsam: "expulsan", séculos: "siglos",
                imperador: "emperador", língua: "lengua" },
       questions: [
-        ["¿Qué dice Vieira en sus sermones sobre el trabajo de los indígenas esclavizados?", ["que es pecado", "que es necesario", "que es justo"], "que es pecado"],
-        ["¿Qué quiere decir la imagen de los peces grandes que comen a los chicos?", ["que en la colonia los ricos comen a los pobres", "que en el mar hay muchos peces", "que los peces escuchan mejor"], "que en la colonia los ricos comen a los pobres"],
-        ["¿Qué hacen los colonos pocos años después?", ["expulsan a Vieira y a los jesuitas", "escuchan a Vieira", "liberan a los indígenas"], "expulsan a Vieira y a los jesuitas"]
+        ["¿Qué es un pecado para Vieira?", ["no escuchar los sermones", "tener miedo de hablar", "vivir del trabajo esclavo"], "vivir del trabajo esclavo"],
+        ["¿Qué quiere decir la imagen de los peces grandes que comen a los chicos?", ["que los ricos se comen a los pobres", "que los colonos no quieren escuchar", "que los indígenas viven de la pesca"], "que los ricos se comen a los pobres"],
+        ["¿Qué hacen los colonos pocos años después?", ["liberan a los indígenas esclavizados", "le dan a Vieira un título", "echan a Vieira y a los jesuitas"], "echan a Vieira y a los jesuitas"]
       ],
       vf: [
         ["Vieira fala aos peixes no dia de Santo Antônio.", "verdadeiro"],
-        ["Vieira tem medo dos colonos.", "falso"],
-        ["Vieira escreve mais de duzentos sermões.", "não se diz"]
+        ["Vieira tem medo dos colonos.", "falso", "mas não tem medo"],
+        ["Vieira escreve mais de duzentos sermões.", "não se diz"],
+        ["O rei de Portugal lê os sermões de Vieira.", "não se diz"],
+        ["Vieira fala a língua dos indígenas.", "não se diz"]
       ],
-      hunt: { label: "Tocá los verbos irregulares (diz, quer, faz, veem, sabe, tem, dá)", targets: ["diz", "quer", "faz", "veem", "sabe", "tem", "dá"] } },
+      hunt: { label: "Tocá los verbos irregulares", targets: ["diz", "é", "quer", "querem", "faz", "são", "veem", "sabe", "tem", "dá"], neutral: ["sobe", "ouvir", "ouvem"] } },
 
     { id: "i-07", series: "idee", week: 7, level: "A1", emoji: "⛓️", title: "Dois artigos, trezentos anos",
       tema: "historia", grammar: "números y fechas, en presente",
@@ -177,16 +189,18 @@
                massa: "masa (em massa: en masa)", assina: "firma", escravidão: "esclavitud", anula: "anula",
                último: "último", abolir: "abolir", terra: "tierra", falta: "falta" },
       questions: [
-        ["¿Cuántos artículos tiene la Lei Áurea?", ["dos", "tres", "trece"], "dos"],
-        ["¿Qué hace la ley de 1871?", ["declara libres a los hijos de las mujeres esclavizadas", "prohíbe el tráfico de esclavos", "termina con la esclavitud"], "declara libres a los hijos de las mujeres esclavizadas"],
-        ["¿Qué quiere decir «falta o terceiro»?", ["que los liberados no reciben tierra, escuela ni dinero", "que la ley tiene un error", "que hay una tercera princesa"], "que los liberados no reciben tierra, escuela ni dinero"]
+        ["¿Qué prohíbe la ley de 1850?", ["toda la esclavitud", "las fugas de esclavos", "el tráfico de esclavos"], "el tráfico de esclavos"],
+        ["¿Qué hace la ley de 1871?", ["libera a las mujeres esclavizadas", "libera a los hijos de las esclavas", "les da escuela a los hijos de esclavas"], "libera a los hijos de las esclavas"],
+        ["¿Cuánta gente gana la libertad en 1888?", ["casi cinco millones", "unas setecientas mil", "unas trescientas mil"], "unas setecientas mil"]
       ],
       vf: [
         ["A princesa Isabel assina a lei num domingo.", "verdadeiro"],
-        ["O Brasil é o primeiro país das Américas a abolir a escravidão.", "falso"],
-        ["A princesa Isabel é abolicionista desde jovem.", "não se diz"]
+        ["O segundo artigo da lei dá terra aos antigos escravizados.", "falso", "o segundo anula as leis contrárias"],
+        ["A princesa Isabel é abolicionista desde jovem.", "não se diz"],
+        ["A Lei Áurea é um texto muito curto.", "verdadeiro"],
+        ["Os filhos das escravizadas ganham a liberdade em 1850.", "falso", "Em 1871, outra lei dá a liberdade aos filhos das mulheres escravizadas"]
       ],
-      hunt: { label: "Tocá los números escritos con letras (trezentos, cinco, dois, setecentas, primeiro, segundo, terceiro)", targets: ["trezentos", "cinco", "dois", "setecentas", "primeiro", "segundo", "terceiro"] } },
+      hunt: { label: "Tocá los números escritos con letras", targets: ["trezentos", "cinco", "milhões", "dois", "setecentas", "mil", "primeiro", "segundo", "terceiro"], neutral: ["um", "uma", "centenas", "milhares"] } },
 
     { id: "i-08", series: "idee", week: 8, level: "A1", emoji: "✏️", title: "Ler a palavra, ler o mundo",
       tema: "filosofía", grammar: "preguntas, ir + infinitivo y estar + gerundio",
@@ -200,16 +214,18 @@
                mudar: "cambiar", escrevendo: "escribiendo", levar: "llevar", golpe: "golpe", prisão: "prisión",
                exílio: "exilio", oprimido: "oprimido", inteiro: "entero" },
       questions: [
-        ["¿Con qué empieza Freire sus clases?", ["con una conversación sobre la vida de los alumnos", "con frases de libros para chicos", "con el alfabeto"], "con una conversación sobre la vida de los alumnos"],
-        ["Para Freire, ¿qué hace quien lee la palabra?", ["también lee el mundo", "solo junta letras", "aprende otra lengua"], "también lee el mundo"],
-        ["¿Qué le pasa a Freire después del golpe de 1964?", ["va a la cárcel y después al exilio", "lleva el método a todo el país", "vuelve a Angicos"], "va a la cárcel y después al exilio"]
+        ["¿Con qué empieza Freire sus clases?", ["con frases de libros para chicos", "con una charla sobre la vida diaria", "con las letras y las sílabas"], "con una charla sobre la vida diaria"],
+        ["Para Freire, ¿qué hace quien lee la palabra?", ["lee también el mundo", "junta letras y sílabas", "aprende en cuarenta horas"], "lee también el mundo"],
+        ["¿Qué le pasa a Freire después del golpe de 1964?", ["va preso y después al exilio", "lleva el método a todo el país", "escribe un libro en la cárcel"], "va preso y después al exilio"]
       ],
       vf: [
         ["Muitos alunos de Angicos têm mais de quarenta anos.", "verdadeiro"],
-        ["Freire escreve a «Pedagogia do Oprimido» em Pernambuco.", "falso"],
-        ["Os alunos de Angicos pagam pelas aulas.", "não se diz"]
+        ["Freire escreve a «Pedagogia do Oprimido» em Pernambuco.", "falso", "No Chile, ele escreve a «Pedagogia do Oprimido»"],
+        ["Os alunos de Angicos pagam pelas aulas.", "não se diz"],
+        ["Os trabalhadores aprendem a ler em quarenta dias.", "falso", "Em quarenta horas, os alunos estão lendo e escrevendo"],
+        ["Freire mora dez anos no Chile.", "não se diz"]
       ],
-      hunt: { label: "Tocá los gerundios (aprendendo, lendo, escrevendo)", targets: ["aprendendo", "lendo", "escrevendo"] } },
+      hunt: { label: "Tocá los gerundios", targets: ["aprendendo", "lendo", "escrevendo"] } },
 
     { id: "i-09", series: "idee", week: 9, level: "A2", emoji: "⛵", title: "De Lisboa até a Índia",
       tema: "historia", grammar: "preposiciones de lugar y movimiento (em, a, para, de, por, até)",
@@ -222,16 +238,18 @@
                atravessar: "atravesar", especiarias: "especias", mãos: "manos", escorbuto: "escorbuto",
                mata: "mata", metade: "mitad", tripulação: "tripulación", mapa: "mapa", épico: "épico" },
       questions: [
-        ["¿Por dónde pasan los barcos en noviembre?", ["por el cabo de Buena Esperanza", "por Venecia", "por Calicut"], "por el cabo de Buena Esperanza"],
-        ["¿Quién ayuda a cruzar el océano Índico?", ["un piloto local de Melinde", "Camões", "un mercader veneciano"], "un piloto local de Melinde"],
-        ["¿Qué gana Europa con este viaje?", ["un camino a las especias sin intermediarios", "una nueva colonia en Brasil", "un poema épico"], "un camino a las especias sin intermediarios"]
+        ["¿Por dónde pasan los barcos en noviembre?", ["por el sur de África", "por la costa de Melinde", "por el océano Índico"], "por el sur de África"],
+        ["¿Quién ayuda a cruzar el océano Índico?", ["un piloto de Melinde", "un mercader de Venecia", "un comandante árabe"], "un piloto de Melinde"],
+        ["¿Qué gana Europa con este viaje?", ["un acuerdo con los venecianos", "un camino propio a las especias", "un puerto propio en la India"], "un camino propio a las especias"]
       ],
       vf: [
         ["Os navios chegam a Calicute em maio de 1498.", "verdadeiro"],
-        ["Quase todos os homens voltam para Lisboa.", "falso"],
-        ["Vasco da Gama fala árabe.", "não se diz"]
+        ["Vasco da Gama sai de Lisboa com dez navios.", "falso", "quatro navios saem de Lisboa"],
+        ["Vasco da Gama fala árabe.", "não se diz"],
+        ["Menos da metade dos homens volta para Lisboa.", "verdadeiro"],
+        ["Camões escreve sobre a viagem de Vasco da Gama.", "verdadeiro"]
       ],
-      hunt: { label: "Tocá las preposiciones con artículo (pela, pelas, no, da, à)", targets: ["pela", "pelas", "no", "da", "à"] } },
+      hunt: { label: "Tocá las preposiciones unidas a un artículo", targets: ["pela", "pelas", "pelo", "no", "da", "do", "à", "num"] } },
 
     { id: "i-10", series: "idee", week: 10, level: "A2", emoji: "👑", title: "O rei que mora no Rio",
       tema: "historia", grammar: "el presente, los posesivos y los demostrativos",
@@ -242,16 +260,18 @@
                jornais: "diarios", portos: "puertos", navios: "barcos", cria: "crea", terra: "tierra", fica: "se queda",
                muda: "cambia", mora: "vive", vêm: "vienen", imperador: "emperador", fábricas: "fábricas", espera: "espera" },
       questions: [
-        ["¿Por qué el príncipe regente de Portugal va a Río?", ["porque Napoleón invade su país", "porque quiere conocer Brasil", "porque los brasileños lo llaman"], "porque Napoleón invade su país"],
-        ["¿Qué hace Dom João en Brasil?", ["abre los puertos y crea un banco", "cierra los diarios", "declara la independencia"], "abre los puertos y crea un banco"],
-        ["¿Quién es el primer emperador de Brasil?", ["Pedro, el hijo del rey", "Dom João", "Napoleón"], "Pedro, el hijo del rey"]
+        ["¿Por qué el príncipe regente de Portugal va a Río?", ["porque Napoleón invade su país", "porque los brasileños lo llaman", "porque la corte elige otra capital"], "porque Napoleón invade su país"],
+        ["¿Qué hace Dom João en Brasil?", ["abre los puertos y crea un banco", "declara la independencia", "crea fábricas y universidades"], "abre los puertos y crea un banco"],
+        ["¿Quién es el primer emperador de Brasil?", ["el propio Dom João", "un hijo de Napoleón", "el hijo de Dom João"], "el hijo de Dom João"]
       ],
       vf: [
         ["O rei volta para Portugal em 1821.", "verdadeiro"],
-        ["Antes de 1808 o Brasil tem muitas universidades.", "falso"],
-        ["A viagem de Lisboa ao Rio dura três meses.", "não se diz"]
+        ["Antes de 1808 o Brasil tem muitas universidades.", "falso", "não pode ter fábricas, jornais nem universidades"],
+        ["A viagem de Lisboa ao Rio dura três meses.", "não se diz"],
+        ["O príncipe chega ao Rio sozinho.", "falso", "sua família e toda a sua corte"],
+        ["O Brasil é independente desde 1808.", "falso", "Em 1821 o rei volta para Portugal … Um ano depois, o Brasil é um país independente"]
       ],
-      hunt: { label: "Tocá los posesivos y los demostrativos (sua, seu, nossa, este, esta, aquele)", targets: ["sua", "seu", "nossa", "este", "esta", "aquele"] } },
+      hunt: { label: "Tocá los posesivos y los demostrativos", targets: ["sua", "seu", "nossa", "este", "esta", "aquele", "naquele"] } },
 
     { id: "i-11", series: "idee", week: 11, level: "A2", emoji: "📜", title: "Sair da vida, entrar na história",
       tema: "política", grammar: "pretérito perfeito",
@@ -266,16 +286,18 @@
                renúncia: "renuncia", tiro: "tiro", próprio: "propio", coração: "corazón", deixou: "dejó",
                carta: "carta", ficou: "quedó", saio: "salgo", chorou: "lloró", atacou: "atacó" },
       questions: [
-        ["¿Qué creó Vargas en 1937?", ["el Estado Novo, una dictadura", "Petrobras", "el voto popular"], "el Estado Novo, una dictadura"],
-        ["¿Cómo volvió Vargas al poder después de 1945?", ["por el voto del pueblo", "con una revolución", "con un golpe militar"], "por el voto del pueblo"],
-        ["¿Qué hizo el pueblo después de su muerte?", ["salió a la calle, lloró y atacó diarios de la oposición", "festejó en las calles", "pidió un nuevo presidente militar"], "salió a la calle, lloró y atacó diarios de la oposición"]
+        ["¿Qué creó Vargas en 1937?", ["la empresa Petrobras", "una revolución contra el Congreso", "una dictadura con censura"], "una dictadura con censura"],
+        ["¿Cómo volvió Vargas al poder después de 1945?", ["por el voto del pueblo", "con otra revolución", "con ayuda de los generales"], "por el voto del pueblo"],
+        ["¿Cómo dejó Vargas el poder en 1945?", ["lo sacaron los generales", "se fue solo y dejó una carta", "se pegó un tiro en el palacio"], "lo sacaron los generales"]
       ],
       vf: [
         ["Vargas criou a Petrobras em 1953.", "verdadeiro"],
-        ["Vargas chegou ao poder pela primeira vez com uma eleição.", "falso"],
-        ["Vargas escreveu a carta na noite de 23 de agosto.", "não se diz"]
+        ["Vargas chegou ao poder pela primeira vez com uma eleição.", "falso", "Chegou ao poder em 1930, com uma revolução"],
+        ["Vargas escreveu a carta na noite de 23 de agosto.", "não se diz"],
+        ["Vargas governou o país duas vezes.", "verdadeiro"],
+        ["Os generais leram a carta de Vargas.", "não se diz"]
       ],
-      hunt: { label: "Tocá los verbos en pretérito perfeito (governou, chegou, fechou, criou, voltou, deu, ficou, chorou)", targets: ["governou", "chegou", "fechou", "criou", "voltou", "deu", "ficou", "chorou"] } },
+      hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["governou", "chegou", "fechou", "criou", "virou", "foi", "tiraram", "voltou", "cresceu", "exigiram", "deu", "deixou", "ficou", "saiu", "chorou", "atacou"] } },
 
     { id: "i-12", series: "idee", week: 12, level: "A2", emoji: "🎩", title: "Lisboa, 1871: as conferências proibidas",
       tema: "política", grammar: "imperativo con você, verbos reflexivos y pretérito perfeito",
@@ -291,16 +313,18 @@
                proibição: "prohibición", calou: "calló", seguintes: "siguientes", romances: "novelas",
                hipocrisia: "hipocresía", esqueça: "olvidate de", leia: "leé" },
       questions: [
-        ["¿Qué pregunta se hace el grupo de jóvenes escritores?", ["por qué Portugal está tan atrasado en Europa", "quién va a ser el próximo rey", "dónde publicar sus novelas"], "por qué Portugal está tan atrasado en Europa"],
-        ["¿Qué defendió Eça en su conferencia?", ["el realismo", "la monarquía", "la religión"], "el realismo"],
-        ["¿Qué hizo el gobierno después de cinco conferencias?", ["prohibió las demás", "organizó otras", "invitó a Eça al gobierno"], "prohibió las demás"]
+        ["¿Qué pregunta se hace el grupo de jóvenes escritores?", ["por qué el gobierno los prohíbe", "por qué nadie lee sus novelas", "por qué Portugal está atrasado"], "por qué Portugal está atrasado"],
+        ["¿Qué defendió Eça en su conferencia?", ["la enseñanza", "la religión", "el realismo"], "el realismo"],
+        ["¿De qué habló Antero de Quental?", ["de la decadencia de la península", "del realismo en la literatura", "de la hipocresía de los portugueses"], "de la decadencia de la península"]
       ],
       vf: [
         ["As conferências foram no Casino Lisbonense.", "verdadeiro"],
-        ["Depois da proibição, Eça parou de escrever.", "falso"],
-        ["Eça e Antero foram amigos a vida toda.", "não se diz"]
+        ["O governo proibiu as cinco primeiras conferências.", "falso", "Depois de cinco conferências, o governo se assustou e proibiu as outras"],
+        ["Eça e Antero foram amigos a vida toda.", "não se diz"],
+        ["O público pagou para ouvir as conferências.", "não se diz"],
+        ["Antero também escreveu romances.", "não se diz"]
       ],
-      hunt: { label: "Tocá los imperativos (imagine, preocupe, esqueça, leia)", targets: ["imagine", "preocupe", "esqueça", "leia"] } },
+      hunt: { label: "Tocá los imperativos", targets: ["imagine", "preocupe", "esqueça", "leia"] } },
 
     { id: "i-13", series: "idee", week: 13, level: "A2", emoji: "🛂", title: "O cônsul que disse não",
       tema: "historia", grammar: "todo lo de la estación: presente, estar + gerundio, ir + infinitivo, pretérito perfeito e imperativo",
@@ -316,15 +340,234 @@
                gesto: "gesto", justo: "justo", precisou: "necesitó", panteão: "panteón", caneta: "lapicera",
                escolha: "elección" },
       questions: [
-        ["¿Qué quieren los refugiados que llegan a Bordeaux?", ["una visa para Portugal y un barco para América", "quedarse en Francia", "volver a Alemania"], "una visa para Portugal y un barco para América"],
-        ["¿Qué decide Aristides después de tres días?", ["dar visas a todos, sin preguntar religión", "obedecer a Salazar", "volver a Lisboa"], "dar visas a todos, sin preguntar religión"],
-        ["¿Qué le pasó a Aristides después?", ["perdió la carrera y murió pobre", "fue ministro de Salazar", "se fue a vivir a América"], "perdió la carrera y murió pobre"]
+        ["¿Qué quieren los refugiados que llegan a Bordeaux?", ["quedarse a vivir en Portugal", "volver a Alemania por Francia", "llegar a América por Portugal"], "llegar a América por Portugal"],
+        ["¿Qué decide Aristides después de tres días?", ["dar visas a familia y amigos", "dar visas a todos", "consultar antes a Lisboa"], "dar visas a todos"],
+        ["¿Qué pasó en Portugal en 2021?", ["Aristides fue nombrado Justo", "Aristides entró en el Panteón", "Aristides recuperó la carrera"], "Aristides entró en el Panteón"]
       ],
       vf: [
         ["Israel reconheceu Aristides em 1966.", "verdadeiro"],
-        ["Salazar perdoou Aristides.", "falso"],
-        ["Aristides fala cinco línguas.", "não se diz"]
+        ["Aristides assinou todos os vistos sozinho.", "falso", "com a ajuda da família e de amigos"],
+        ["Aristides fala cinco línguas.", "não se diz"],
+        ["Salazar perdoou Aristides depois da guerra.", "falso", "Salazar não perdoou"],
+        ["Os refugiados chegaram a Bordeaux de trem.", "não se diz"]
       ],
-      hunt: { label: "Tocá los verbos en pretérito perfeito (passou, tomou, assinou, escaparam, perdoou, perdeu, morreu)", targets: ["passou", "tomou", "assinou", "escaparam", "perdoou", "perdeu", "morreu"] } }
+      hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["passou", "tomou", "assinou", "escaparam", "perdoou", "perdeu", "morreu", "reconheceu", "precisou", "entrou"] } },
+
+    { id: "i-14", series: "idee", week: 14, level: "A2", emoji: "🦀", title: "A fome não cai do céu",
+      tema: "política", grammar: "verbos con preposición: precisar de, gostar de, esquecer-se de, depender de, falar de",
+      text: "Recife, anos 30. Uma fábrica chama um médico jovem, Josué de Castro, para examinar os operários. O patrão diz que são preguiçosos: trabalham pouco e dormem em pé. Josué olha para eles, olha para o prato deles e dá o diagnóstico: «A doença dessa gente é fome». Não precisam de remédio, precisam de comida. A fábrica não gostou do resultado, e o médico perdeu o emprego.\n\n" +
+        "O assunto não é novo para ele. Nasceu perto do mangue, onde os pobres pescam caranguejos na lama, e nunca se esqueceu deles.\n\n" +
+        "Em 1946 publicou «Geografia da fome», um mapa do Brasil feito de pratos vazios. O livro fala de duas coisas incômodas. A primeira: a fome é um tabu, como o sexo; as pessoas educadas não gostam de falar dela. A segunda: não cai do céu, como a chuva. Depende de quem tem a terra e do que planta. Onde só cresce cana para vender, falta feijão no prato.\n\n" +
+        "O livro saiu em mais de vinte e cinco línguas. Em 1964, a ditadura tirou os direitos políticos de Josué, e ele morreu em Paris, em 1973, com saudade do Recife.\n\n" +
+        "Para uma fome natural, basta ter pena. Para esta, é preciso perguntar outra coisa: quem ganha com ela?",
+      gloss: { fome: "hambre", operários: "obreros", patrão: "patrón", examinar: "examinar", preguiçosos: "vagos", prato: "plato",
+               pratos: "platos", doença: "enfermedad", resultado: "resultado", emprego: "empleo", assunto: "asunto, tema",
+               mangue: "manglar", pescam: "pescan", caranguejos: "cangrejos", lama: "barro", mapa: "mapa", vazios: "vacíos",
+               incômodas: "incómodas", tabu: "tabú", sexo: "sexo", educadas: "educadas, finas", cai: "cae", terra: "tierra",
+               planta: "planta (de plantar)", cresce: "crece", cana: "caña", línguas: "lenguas", basta: "alcanza con", pena: "lástima",
+               ganha: "gana", ditadura: "dictadura" },
+      questions: [
+        ["¿Qué pasó después del diagnóstico?", ["los obreros perdieron el empleo", "el patrón les dio más comida", "el médico perdió el empleo"], "el médico perdió el empleo"],
+        ["¿Con qué compara Josué el tabú del hambre?", ["con la lluvia", "con la enfermedad", "con el sexo"], "con el sexo"],
+        ["Donde solo crece caña, ¿por qué hay hambre, según él?", ["porque se planta para vender", "porque la lluvia no alcanza", "porque nadie quiere plantar"], "porque se planta para vender"]
+      ],
+      vf: [
+        ["«Geografia da fome» saiu em muitas línguas.", "verdadeiro"],
+        ["Para Josué, a fome depende só da chuva.", "falso", "Depende de quem tem a terra e do que planta"],
+        ["O patrão da fábrica leu o livro de Josué.", "não se diz"],
+        ["Josué morreu longe da sua cidade.", "verdadeiro"],
+        ["Josué nasceu perto de gente muito pobre.", "verdadeiro"]
+      ],
+      hunt: { label: "Tocá los verbos que piden *de*", targets: ["precisam", "gostou", "esqueceu", "gostam", "depende"] } },
+
+    { id: "i-15", series: "idee", week: 15, level: "A2", emoji: "🐂", title: "O boi que voou",
+      tema: "historia", grammar: "imperfeito para el fondo y la costumbre, perfeito para lo que pasó",
+      text: "No século 17, o Recife era holandês, e quem mandava ali era um conde alemão, Maurício de Nassau. Era um governador estranho para a época: gostava de ciência, trazia pintores da Europa e deixava rezar os católicos e os judeus.\n\n" +
+        "Também gostava de obras. Fez uma ponte enorme, que custou uma fortuna, e ficou sem dinheiro. No dia da festa, 28 de fevereiro de 1644, o conde queria duas coisas: aplausos e dinheiro. Então prometeu que naquela tarde um boi ia voar.\n\n" +
+        "Todo mundo sabia que os bois não voam. Mas ninguém ficou em casa. A multidão atravessou a ponte, e cada pessoa pagou para passar, na ida e na volta. Enquanto uns riam e outros faziam apostas, apareceu um boi lá no alto. E voou! Era um couro cheio de palha, e ia de um lado para o outro preso numas cordas.\n\n" +
+        "Ninguém pediu o dinheiro de volta. O conde recuperou uma parte dos gastos e, poucos meses depois, voltou para a Europa. A ponte ainda está lá; quer dizer, outra ponte, no mesmo lugar.\n\n" +
+        "Ele enganou o povo? Talvez não: todos sabiam. A pergunta é outra. Por que a gente paga com gosto por um milagre e reclama quando paga por uma ponte?",
+      gloss: { século: "siglo", conde: "conde", estranho: "raro", época: "época", rezar: "rezar", judeus: "judíos", obras: "obras",
+               fortuna: "fortuna", aplausos: "aplausos", prometeu: "prometió", boi: "buey", bois: "bueyes", voar: "volar", voam: "vuelan",
+               voou: "voló", multidão: "multitud", atravessou: "cruzó", riam: "se reían", apostas: "apuestas", alto: "alto",
+               couro: "cuero", cheio: "lleno", palha: "paja", preso: "atado", cordas: "sogas", recuperou: "recuperó", gastos: "gastos",
+               meses: "meses", enganou: "engañó", povo: "pueblo", gosto: "gusto", milagre: "milagro", reclama: "protesta" },
+      questions: [
+        ["¿Para qué prometió el conde un buey volador?", ["para organizar unas apuestas", "para pagarles a los pintores", "para cobrar el paso por el puente"], "para cobrar el paso por el puente"],
+        ["¿Por qué era raro Nassau para su época?", ["hacía pagar a judíos y católicos", "dejaba rezar a judíos y católicos", "mandaba a los pintores a Europa"], "dejaba rezar a judíos y católicos"],
+        ["¿Qué hizo la gente al ver el truco?", ["no reclamó la plata", "pidió la plata de vuelta", "cruzó de vuelta sin pagar"], "no reclamó la plata"]
+      ],
+      vf: [
+        ["Cada pessoa pagou duas vezes para passar pela ponte.", "verdadeiro"],
+        ["O boi que passou por cima da ponte estava vivo.", "falso", "Era um couro cheio de palha"],
+        ["O conde comeu o boi depois da festa.", "não se diz"],
+        ["O conde era holandês.", "falso", "quem mandava ali era um conde alemão"],
+        ["A ponte de hoje é a mesma de Nassau.", "falso", "outra ponte, no mesmo lugar"]
+      ],
+      hunt: { label: "Tocá los verbos en imperfeito", targets: ["era", "mandava", "gostava", "trazia", "deixava", "queria", "ia", "sabia", "riam", "faziam", "sabiam"] } },
+
+    { id: "i-16", series: "idee", week: 16, level: "A2", emoji: "🕯️", title: "Proibido falar com Bento",
+      tema: "filosofía", grammar: "pronombres de objeto: o, a, lhe, -lo, -la, com ele",
+      text: "Amsterdã, 27 de julho de 1656. Na sinagoga, alguém lê um papel em voz alta. Está em português, porque ali rezam famílias que fugiram da Inquisição de Portugal. O papel fala de um rapaz de vinte e três anos, Bento de Espinosa. A partir de hoje, ninguém pode falar com ele nem lhe escrever; ninguém pode ajudá-lo, ficar com ele debaixo do mesmo teto ou ler um texto dele.\n\n" +
+        "Por quê? O papel fala de «horrendas heresias», mas não as explica. Outros castigos duravam um dia ou um mês. Este não terminou nunca.\n\n" +
+        "Bento deixou o comércio da família, aprendeu a polir lentes e escreveu. Uma universidade alemã lhe ofereceu um cargo, com uma condição: não incomodar a religião. Ele o recusou.\n\n" +
+        "O deus de Espinosa não nos vigia nem nos castiga: é a natureza inteira. E o medo, dizia ele, é a melhor ferramenta de quem manda; por isso, o Estado existe para nos deixar livres.\n\n" +
+        "Em 2015, em Amsterdã, a comunidade discutiu o castigo outra vez. Decidiu mantê-lo.\n\n" +
+        "Quem expulsou Bento conhecia bem a perseguição. Morava ali com permissão e tinha medo de perdê-la. Esse medo explica o castigo. Mas basta para desculpá-lo?",
+      gloss: { sinagoga: "sinagoga", voz: "voz", rezam: "rezan", fugiram: "huyeron", "ajudá-lo": "ayudarlo", debaixo: "debajo",
+               teto: "techo", horrendas: "horrendas", heresias: "herejías", castigos: "castigos", castigo: "castigo", duravam: "duraban",
+               terminou: "terminó", comércio: "comercio", polir: "pulir", lentes: "lentes", ofereceu: "ofreció", cargo: "cargo",
+               incomodar: "molestar", religião: "religión", recusou: "rechazó", deus: "dios", vigia: "vigila", castiga: "castiga",
+               natureza: "naturaleza", medo: "miedo", ferramenta: "herramienta", manda: "manda", existe: "existe", livres: "libres",
+               discutiu: "discutió", "mantê-lo": "mantenerlo", expulsou: "expulsó", perseguição: "persecución", permissão: "permiso",
+               "perdê-la": "perderlo (el permiso)", basta: "alcanza", "desculpá-lo": "disculparlo" },
+      questions: [
+        ["¿Por qué estaba en portugués el papel?", ["Bento solo entendía portugués", "allí rezaban familias portuguesas", "lo mandó la Inquisición"], "allí rezaban familias portuguesas"],
+        ["¿Qué hizo Espinosa con el cargo que le ofrecieron?", ["lo aceptó con una condición", "no lo aceptó", "lo dejó por el comercio"], "no lo aceptó"],
+        ["¿Qué hizo la comunidad en 2015?", ["terminó con el castigo", "confirmó el castigo", "explicó por fin el castigo"], "confirmó el castigo"]
+      ],
+      vf: [
+        ["Espinosa aprendeu a trabalhar com lentes.", "verdadeiro"],
+        ["Para Espinosa, Deus vigia os homens.", "falso", "O deus de Espinosa não nos vigia nem nos castiga"],
+        ["A família de Bento saiu da cidade com ele.", "não se diz"],
+        ["Bento tinha vinte e três anos quando o expulsaram.", "verdadeiro"],
+        ["Bento escreveu uma resposta à comunidade.", "não se diz"]
+      ],
+      hunt: { label: "Tocá los verbos con el pronombre pegado", targets: ["ajudá-lo", "mantê-lo", "perdê-la", "desculpá-lo"] } },
+
+    { id: "i-17", series: "idee", week: 17, level: "B1", emoji: "🌫️", title: "O rei que voltará",
+      tema: "historia", grammar: "futuro do presente: promesas y profecías",
+      text: "Portugal, 1578. O rei Dom Sebastião tem vinte e quatro anos, não tem filhos e atravessa o mar com o seu exército para conquistar o Marrocos. Em Alcácer-Quibir, num dia só, perde a batalha e desaparece. Dois anos depois, Portugal tem outro rei: o da Espanha.\n\n" +
+        "Ninguém contou como ele morreu. Então o povo inventou outra coisa: o rei não morreu, está escondido. Voltará numa manhã de nevoeiro, trará a justiça, e Portugal será livre e grande outra vez.\n\n" +
+        "Voltaram quatro. Nos vinte e cinco anos seguintes, quatro homens disseram: «sou eu». Um deles era padeiro. Não se pareciam com o rei, e quase todos acabaram na forca.\n\n" +
+        "O túmulo de Dom Sebastião fica em Lisboa, no mosteiro dos Jerónimos. Em cima dele, uma frase em latim diz que ali está o rei, «se a notícia é verdadeira». Nem o túmulo tem certeza.\n\n" +
+        "A espera também atravessou o mar. Trezentos anos depois, no sertão da Bahia, os homens de Canudos ainda cantavam versos sobre a volta de Dom Sebastião.\n\n" +
+        "Vocês dirão que isso é coisa do passado. Mas pensem no último político que prometeu: «eu resolverei», «tudo será diferente», «vocês verão». Ele não explicou como. E havia nevoeiro.",
+      gloss: { exército: "ejército", conquistar: "conquistar", batalha: "batalla", desaparece: "desaparece", povo: "pueblo",
+               escondido: "escondido", nevoeiro: "niebla", justiça: "justicia", livre: "libre", seguintes: "siguientes",
+               padeiro: "panadero", pareciam: "parecían", acabaram: "terminaron", forca: "horca", túmulo: "tumba", mosteiro: "monasterio",
+               latim: "latín", verdadeira: "verdadera", certeza: "certeza", espera: "espera", sertão: "sertón (el interior seco)",
+               versos: "versos", volta: "vuelta", político: "político", prometeu: "prometió", resolverei: "resolveré" },
+      questions: [
+        ["¿Qué le pasó a Portugal dos años después de la batalla?", ["lo gobernó un hijo de Sebastián", "lo gobernó el rey de España", "quedó sin rey por veinticinco años"], "lo gobernó el rey de España"],
+        ["¿Qué tiene de raro la tumba del rey?", ["la frase duda de que esté el rey", "la frase dice que el rey volverá", "la frase avisa que está vacía"], "la frase duda de que esté el rey"],
+        ["¿Qué tienen que ver los hombres de Canudos con esta historia?", ["uno de ellos dijo ser el rey", "fueron soldados de ese rey", "cantaban la vuelta del rey"], "cantaban la vuelta del rey"]
+      ],
+      vf: [
+        ["Quatro homens disseram que eram o rei.", "verdadeiro"],
+        ["Dom Sebastião deixou um filho pequeno.", "falso", "não tem filhos"],
+        ["O padeiro falava latim.", "não se diz"],
+        ["O povo não aceitou a morte do rei.", "verdadeiro"],
+        ["Os quatro homens eram iguais ao rei.", "falso", "Não se pareciam com o rei"]
+      ],
+      hunt: { label: "Tocá los verbos en futuro", targets: ["voltará", "trará", "será", "dirão", "resolverei", "verão"] } },
+
+    { id: "i-18", series: "idee", week: 18, level: "B1", emoji: "🪶", title: "Três respostas em Rouen",
+      tema: "filosofía", grammar: "condicional: lo que uno haría en el lugar del otro",
+      text: "Rouen, França, 1562. Três tupinambás do Brasil visitam a cidade. Os franceses mostram a eles as ruas, o luxo e o rei, Carlos IX, que tinha doze anos. Depois alguém pergunta o que acharam mais estranho.\n\n" +
+        "O filósofo Montaigne conta que estava lá. Os três deram três respostas; ele esqueceu uma, e sentia muito.\n\n" +
+        "A primeira: por que homens altos, fortes e armados obedeciam a uma criança? Eles escolheriam para chefe um dos soldados.\n\n" +
+        "A segunda: na língua deles, os homens são «metades» uns dos outros. E naquela cidade eles viram metades cheias de tudo e outras metades que pediam comida na porta, magras de fome. O estranho era a paciência dos pobres. Eles, naquele lugar, não aguentariam: pegariam os ricos pelo pescoço ou poriam fogo nas casas.\n\n" +
+        "Naquele tempo, todos chamavam os tupinambás de canibais. Montaigne não negava isso. Comer um morto é horrível, dizia; mas queimar um vivo por causa da religião, como faziam os seus vizinhos, seria civilizado? Cada um, dizia, chama de barbárie o que não é seu costume.\n\n" +
+        "O texto termina com uma piada: tudo isso não estaria nada mal, mas eles não usam calças!\n\n" +
+        "E hoje? O que eles achariam estranho na sua rua?",
+      gloss: { tupinambás: "tupinambás (un pueblo indígena)", luxo: "lujo", filósofo: "filósofo", respostas: "respuestas",
+               armados: "armados", obedeciam: "obedecían", chefe: "jefe", soldados: "soldados", metades: "mitades", cheias: "llenas",
+               magras: "flacas", fome: "hambre", estranho: "raro", paciência: "paciencia", aguentariam: "aguantarían", ricos: "ricos",
+               pescoço: "cuello", poriam: "pondrían", fogo: "fuego", canibais: "caníbales", negava: "negaba", queimar: "quemar",
+               vivo: "vivo", morto: "muerto", religião: "religión", vizinhos: "vecinos", civilizado: "civilizado", barbárie: "barbarie",
+               costume: "costumbre", piada: "chiste", calças: "pantalones" },
+      questions: [
+        ["¿Qué les llamó la atención del rey?", ["que viviera rodeado de tanto lujo", "que hombres armados le obedecieran", "que fuera tan alto y fuerte"], "que hombres armados le obedecieran"],
+        ["¿Qué pasó con la tercera respuesta?", ["Montaigne se la olvidó", "la prohibió la censura", "nadie la pudo traducir"], "Montaigne se la olvidó"],
+        ["¿De quién se burla la broma final?", ["de los que juzgan por la ropa", "de los indígenas que andan sin ropa", "de los pobres que no tienen ropa"], "de los que juzgan por la ropa"]
+      ],
+      vf: [
+        ["Os tupinambás escolheriam um soldado como chefe.", "verdadeiro"],
+        ["Para os três, era normal que uma criança mandasse nos soldados.", "falso", "por que homens altos, fortes e armados obedeciam a uma criança?"],
+        ["Os três tupinambás voltaram para o Brasil.", "não se diz"],
+        ["Montaigne esqueceu as três respostas.", "falso", "ele esqueceu uma"],
+        ["O rei conversou muito tempo com os três.", "não se diz"]
+      ],
+      hunt: { label: "Tocá los verbos en condicional", targets: ["escolheriam", "aguentariam", "pegariam", "poriam", "seria", "estaria", "achariam"] } },
+
+    { id: "i-19", series: "idee", week: 19, level: "B1", emoji: "🌾", title: "A melhor herança do inimigo",
+      tema: "política", grammar: "comparativos y superlativos: mais… do que, tão… quanto, melhor, pior, a mais difícil",
+      text: "Amílcar Cabral era agrônomo. Nos anos 50, andou de aldeia em aldeia pela Guiné, que era colônia portuguesa, para contar quanto arroz e quanto amendoim cada família plantava. No fim, conhecia aquela terra melhor do que o governador. Com esse mapa na cabeça, fundou um partido e começou uma guerra contra Portugal.\n\n" +
+        "Para os portugueses, foi a guerra mais difícil da África. Cabral tinha muito menos armas do que eles, mas tinha as aldeias.\n\n" +
+        "Nas zonas livres, o partido abriu escolas, e aí veio a pergunta: em que língua ensinar? O crioulo era muito mais falado do que o português. O português era a língua dos patrões, dos impostos e da polícia. A resposta de Cabral surpreendeu os companheiros: a língua, disse, é uma das melhores coisas que os «tugas» nos deixaram. («Tugas» é o nome menos carinhoso dos portugueses.)\n\n" +
+        "Para ele, uma língua não é uma bandeira: é uma ferramenta, tão útil quanto uma enxada, e serve para estudar medicina e para falar com o mundo. Outros pensam o contrário: a língua do dono seria a prisão mais segura, porque a gente a leva na cabeça.\n\n" +
+        "Cabral morreu assassinado em 1973. No ano seguinte, os capitães portugueses, cansados daquela guerra, acabaram com a ditadura em Lisboa. Quem libertou quem?",
+      gloss: { agrônomo: "agrónomo", aldeia: "aldea", aldeias: "aldeas", colônia: "colonia", amendoim: "maní", plantava: "plantaba",
+               terra: "tierra", governador: "gobernador", mapa: "mapa", fundou: "fundó", partido: "partido", guerra: "guerra",
+               armas: "armas", livres: "libres", crioulo: "criollo (la lengua)", patrões: "patrones", impostos: "impuestos",
+               resposta: "respuesta", surpreendeu: "sorprendió", companheiros: "compañeros", carinhoso: "cariñoso", bandeira: "bandera",
+               ferramenta: "herramienta", útil: "útil", enxada: "azada", medicina: "medicina", dono: "dueño", prisão: "cárcel",
+               segura: "segura", assassinado: "asesinado", seguinte: "siguiente", capitães: "capitanes", acabaram: "terminaron",
+               ditadura: "dictadura", libertou: "liberó" },
+      questions: [
+        ["¿Qué ventaja tenía Cabral en la guerra?", ["tenía más armas", "tenía al gobernador de su lado", "conocía cada aldea"], "conocía cada aldea"],
+        ["¿Qué era para él una lengua?", ["una herramienta", "la bandera del país", "la cárcel del pueblo"], "una herramienta"],
+        ["¿Qué insinúa la última pregunta?", ["que la guerra también liberó a Portugal", "que Portugal liberó a Guinea sin pelear", "que Cabral murió sin liberar a su pueblo"], "que la guerra también liberó a Portugal"]
+      ],
+      vf: [
+        ["O crioulo era mais falado do que o português.", "verdadeiro"],
+        ["Cabral tinha mais armas do que os portugueses.", "falso", "Cabral tinha muito menos armas do que eles"],
+        ["Cabral escreveu poemas em crioulo.", "não se diz"],
+        ["Para Cabral, era bom ensinar em português.", "verdadeiro"],
+        ["A ditadura em Portugal acabou depois da morte de Cabral.", "verdadeiro"]
+      ],
+      hunt: { label: "Tocá las palabras que comparan", targets: ["melhor", "mais", "menos", "melhores", "tão", "quanto"] } },
+
+    { id: "i-20", series: "idee", week: 20, level: "B1", emoji: "🐸", title: "Quem falta em «todos»?",
+      tema: "política", grammar: "indefinidos y negación: todo, tudo, ninguém, nenhum, algum, nada, também não",
+      text: "San Francisco, 1945. Cinquenta países escrevem a Carta das Nações Unidas. Das cento e sessenta pessoas que a assinaram, só quatro eram mulheres. Uma era brasileira: Bertha Lutz, bióloga, especialista em sapos, que antes brigou pelo voto feminino no Brasil.\n\n" +
+        "A Carta falava dos direitos do homem. Bertha perguntou pelas mulheres. A resposta era sempre a mesma: «homem» quer dizer todo mundo, não falta ninguém. Então não há nenhum problema em escrever também «mulheres», dizia ela. E aí apareciam todos os problemas.\n\n" +
+        "Muita gente acha que essa ideia nasceu nos países ricos. Foi ao contrário. A delegada dos Estados Unidos avisou que pedir alguma coisa para as mulheres seria muito vulgar. A inglesa também não ajudou em nada: dizia que as mulheres já estavam lá em cima, porque ela era ministra. «Isso só mostra que a senhora chegou», respondeu Bertha. Quem ficou do lado dela? Algumas latino-americanas, como Minerva Bernardino, da República Dominicana, e Isabel Pinto de Vidal, do Uruguai.\n\n" +
+        "No fim, a Carta diz: «igualdade de direitos dos homens e das mulheres». São poucas palavras e não mudaram tudo. Mas, desde aquele dia, nenhum governo pode dizer que ninguém avisou.\n\n" +
+        "Faça a prova. Quando alguém diz «todos», quem aparece na sua cabeça? E quem você esqueceu?",
+      gloss: { carta: "carta", assinaram: "firmaron", bióloga: "bióloga", sapos: "sapos", brigou: "peleó", feminino: "femenino",
+               voto: "voto", direitos: "derechos", resposta: "respuesta", falta: "falta", apareciam: "aparecían", ricos: "ricos",
+               contrário: "revés", delegada: "delegada", avisou: "avisó", vulgar: "vulgar", igualdade: "igualdad", governo: "gobierno",
+               prova: "prueba", ministra: "ministra", mostra: "muestra", respondeu: "respondió" },
+      questions: [
+        ["¿Qué le contestaban a Bertha?", ["que no era el momento de votar", "que había que esperar a otros países", "que «hombre» ya incluía a todos"], "que «hombre» ya incluía a todos"],
+        ["¿Qué pasaba cuando ella pedía agregar una sola palabra?", ["nadie veía ningún problema", "aparecían todos los problemas", "todas las delegadas la apoyaban"], "aparecían todos los problemas"],
+        ["¿Qué contesta el texto a los que dicen «eso cambió poco»?", ["que todo cambió de un día para otro", "que ya nadie puede decir que no sabía", "que pocas palabras no cambian nada"], "que ya nadie puede decir que no sabía"]
+      ],
+      vf: [
+        ["Bertha estudava os sapos.", "verdadeiro"],
+        ["Quase metade das pessoas que assinaram a Carta eram mulheres.", "falso", "só quatro eram mulheres"],
+        ["Bertha votou pela primeira vez em 1945.", "não se diz"],
+        ["Minerva Bernardino também era bióloga.", "não se diz"],
+        ["A ministra inglesa mudou de ideia no fim.", "não se diz"]
+      ],
+      hunt: { label: "Tocá los indefinidos y las negaciones", targets: ["todo", "ninguém", "nenhum", "todos", "alguma", "nada", "algumas", "tudo", "alguém"] } },
+
+    { id: "i-21", series: "idee", week: 21, level: "B1", emoji: "✒️", title: "Quem escreveu o quê?",
+      tema: "política", grammar: "tinha + participio (lo que había pasado antes) y tenho + participio (lo que viene pasando)",
+      text: "Lisboa, 1972. Durante meses, três escritoras, as três chamadas Maria, tinham se encontrado toda semana para ler em voz alta o que cada uma tinha escrito. Daí saiu um livro, «Novas Cartas Portuguesas». Falava de tudo o que a ditadura tinha calado: a guerra na África, a pobreza, o corpo das mulheres, o poder dos maridos.\n\n" +
+        "A censura levou três dias para proibi-lo: era «imoral». E a polícia fez a pergunta que a polícia sempre faz: quem escreveu o quê? Queria separar as três e achar a culpada das páginas mais fortes. Maria Isabel Barreno, Maria Teresa Horta e Maria Velho da Costa não disseram. O livro era das três, e as três tinham escrito tudo.\n\n" +
+        "Quando o julgamento começou, em outubro de 1973, alguns exemplares já tinham saído de Portugal às escondidas, e houve protestos em Paris e em Nova York. Em 7 de maio de 1974, doze dias depois da Revolução dos Cravos, o juiz decidiu que o livro não era imoral.\n\n" +
+        "A ditadura tinha acabado, e elas já podiam contar. Não contaram. Desde então, muita gente tem procurado pistas no estilo de cada carta. As três já morreram, e o segredo tem resistido.\n\n" +
+        "A gente quer saber quem é o autor para dar um prêmio, para vender ou para prender. E você, por que quer saber?",
+      gloss: { escritoras: "escritoras", encontrado: "encontrado", calado: "callado", ditadura: "dictadura", guerra: "guerra",
+               pobreza: "pobreza", poder: "poder", maridos: "maridos", censura: "censura", imoral: "inmoral", polícia: "policía",
+               separar: "separar", culpada: "culpable", julgamento: "juicio", exemplares: "ejemplares", escondidas: "escondidas",
+               protestos: "protestas", juiz: "juez", acabado: "terminado", pistas: "pistas", estilo: "estilo", autor: "autor",
+               prêmio: "premio", prender: "meter preso", segredo: "secreto", resistido: "resistido" },
+      questions: [
+        ["¿Para qué quería la policía saber quién escribió cada parte?", ["para prohibir solo unas páginas", "para encontrar a la más culpable", "para darle un premio a la autora"], "para encontrar a la más culpable"],
+        ["¿Qué había cambiado cuando el juez decidió?", ["ya había caído la dictadura", "ya se sabía quién lo escribió", "ya habían muerto las autoras"], "ya había caído la dictadura"],
+        ["¿De qué hablaba el libro?", ["del juicio contra las tres Marías", "de temas que estaban callados", "de la Revolución de los Claveles"], "de temas que estaban callados"]
+      ],
+      vf: [
+        ["O livro falava da guerra na África.", "verdadeiro"],
+        ["A censura proibiu o livro depois de um ano.", "falso", "A censura levou três dias para proibi-lo"],
+        ["O juiz tinha lido o livro em Paris.", "não se diz"],
+        ["Elas contaram o segredo depois da ditadura.", "falso", "elas já podiam contar. Não contaram"],
+        ["O juiz decidiu antes da revolução.", "falso", "doze dias depois da Revolução dos Cravos, o juiz decidiu"]
+      ],
+      hunt: { label: "Tocá los participios", targets: ["encontrado", "escrito", "calado", "saído", "acabado", "procurado", "resistido"] } }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

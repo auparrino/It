@@ -49,8 +49,10 @@ WEEK = {
                 "warn": "«Esto» referido a una idea entera es *dies* o *das*, no *dieser* ni *dieses* con sustantivo implícito: *Dies zeigt, dass …*",
                 "tip": "*Dies* es la palabra de remisión más típica de los textos académicos; en el habla, *das*.",
                 "q": [
-                    q("Completá: *Die Preise sind gestiegen. ___ zeigt, dass die Nachfrage groß ist.*", "Dies", ["Dies", "Dieser", "Welches"]),
-                    q("Completá: *___ ist klar: Wir brauchen mehr Zeit.*", "Eines", ["Eines", "Einer", "Ein"]),
+                    q("Completá: *Die Preise sind gestiegen. ___ zeigt, dass die Nachfrage groß ist.*", "Dies", ["Dies", "Dieser", "Welches"],
+                      why="Retoma toda la oración anterior, no un sustantivo: neutro, *dies*. *dieser* buscaría un masculino."),
+                    q("Completá: *___ ist klar: Wir brauchen mehr Zeit.*", "Eines", ["Eines", "Einer", "Ein"],
+                      why="*Eines* anuncia una sola cosa y es neutro, como *das*: «una cosa está clara»."),
                 ],
             },
             {
@@ -70,8 +72,10 @@ WEEK = {
                 "warn": "*Letzterer* retoma lo **último mencionado**, no «el último de una serie» en el tiempo. Y concuerda en género con aquello a lo que remite: *die Assistentin* → *Letztere*.",
                 "more": ["*derselbe* se escribe junto y declina las dos partes: *demselben, derselben, denselben*. En registro neutro, *der gleiche* se usa a menudo igual (*das gleiche Auto*), aunque en sentido estricto *derselbe* es «el mismo ejemplar»."],
                 "q": [
-                    q("*Paris und Rom sind schön; ___ ist aber teurer.* (Rom; los nombres de ciudad son neutros)", "Letzteres", ["Letzteres", "Letzterer", "Letztere"]),
-                    q("*Kaffee oder Tee? ___ macht mich nervös.* (el café)", "Ersterer", ["Ersterer", "Erstere", "Letzterer"]),
+                    q("*Paris und Rom sind schön; ___ ist aber teurer.* (Rom; los nombres de ciudad son neutros)", "Letzteres", ["Letzteres", "Letzterer", "Letztere"],
+                      why="Roma se nombró última, y las ciudades son neutras: *Letzteres*. *Letzterer* sería masculino."),
+                    q("*Kaffee oder Tee? ___ macht mich nervös.* (el café)", "Ersterer", ["Ersterer", "Erstere", "Letzterer"],
+                      why="El café va primero en la lista y es masculino: *Ersterer*. *Letzterer* sería el té."),
                 ],
             },
             {
@@ -92,8 +96,10 @@ WEEK = {
                 "warn": "«Lo cual» nunca es *das*: *Er kam zu spät, **was** mich ärgerte*, no *…, das mich ärgerte*. *das* retoma un sustantivo neutro; *was*, una oración entera.",
                 "tip": "*wobei* es oro en el C1: matiza lo que acabás de decir sin empezar otra oración. *Der Film war gut, wobei das Ende etwas schwach war.*",
                 "q": [
-                    q("Completá: *Sie hat die Prüfung bestanden, ___ niemand gerechnet hatte.*", "womit", ["womit", "was", "wodurch"]),
-                    q("Completá: *Er hat sich entschuldigt, ___ mich überrascht hat.*", "was", ["was", "das", "der"]),
+                    q("Completá: *Sie hat die Prüfung bestanden, ___ niemand gerechnet hatte.*", "womit", ["womit", "was", "wodurch"],
+                      why="El verbo es *rechnen mit*: con lo cual nadie contaba, *womit*."),
+                    q("Completá: *Er hat sich entschuldigt, ___ mich überrascht hat.*", "was", ["was", "das", "der"],
+                      why="Se refiere a toda la acción, «lo cual»: *was*. *das* necesitaría un sustantivo neutro antes."),
                 ],
             },
             {
@@ -113,8 +119,10 @@ WEEK = {
                 ],
                 "warn": "Después del conector no va coma ni sujeto: *Darüber hinaus **spielt die Familie** …*, no *Darüber hinaus, die Familie spielt …* (calco del «Además, la familia…»).",
                 "q": [
-                    q("¿Cuál es correcta?", "Darüber hinaus ist die Methode billig.", ["Darüber hinaus ist die Methode billig.", "Darüber hinaus, die Methode ist billig.", "Darüber hinaus die Methode ist billig."]),
-                    q("¿Qué significa *demnach*?", "según eso, por lo tanto", ["según eso, por lo tanto", "sin embargo", "además"]),
+                    q("¿Cuál es correcta?", "Darüber hinaus ist die Methode billig.", ["Darüber hinaus ist die Methode billig.", "Darüber hinaus, die Methode ist billig.", "Darüber hinaus die Methode ist billig."],
+                      why="*Darüber hinaus* ocupa el primer lugar, sin coma: segundo va el verbo, *ist*."),
+                    q("¿Qué significa *demnach*?", "según eso, por lo tanto", ["según eso, por lo tanto", "sin embargo", "además"],
+                      why="*demnach* es «según eso»: saca una conclusión de lo anterior. «Sin embargo» sería *jedoch*."),
                 ],
             },
             {
@@ -135,8 +143,10 @@ WEEK = {
                 "warn": "*nämlich* parece *denn*, pero no se porta igual: *denn* va al principio y une dos oraciones (*…, denn ich bin krank*); *nämlich* va **adentro** de la segunda (*…, ich bin nämlich krank*). *Nämlich bin ich krank* está mal.",
                 "tip": "*beziehungsweise* con dos pares significa «respectivamente»: *Kinder bzw. Rentner zahlen 5 bzw. 7 Euro* = los chicos pagan 5 y los jubilados, 7.",
                 "q": [
-                    q("Completá: *Er kommt heute nicht, er ist ___ krank.*", "nämlich", ["nämlich", "denn", "und zwar"]),
-                    q("Completá: *Ich rufe dich an, ___ heute Abend.*", "und zwar", ["und zwar", "nämlich", "demnach"]),
+                    q("Completá: *Er kommt heute nicht, er ist ___ krank.*", "nämlich", ["nämlich", "denn", "und zwar"],
+                      why="*nämlich* da la razón y va adentro de la oración, después del verbo. *denn* iría antes de *er*."),
+                    q("Completá: *Ich rufe dich an, ___ heute Abend.*", "und zwar", ["und zwar", "nämlich", "demnach"],
+                      why="Agrega un detalle a lo ya dicho, cuándo: *und zwar*. *nämlich* daría la razón."),
                 ],
             },
             {
@@ -150,8 +160,10 @@ WEEK = {
                 ],
                 "warn": "*kurz gesagt* y *kurzum* suelen ir con dos puntos o coma y no cuentan como posición 1 (*Kurzum, es war ein Desaster*); *alles in allem* y *unterm Strich*, en cambio, ocupan la posición 1 y piden inversión: *Alles in allem **war** es ein Erfolg.*",
                 "q": [
-                    q("Completá: *Alles in allem ___.*", "war es ein gutes Jahr", ["war es ein gutes Jahr", "es war ein gutes Jahr", "es ein gutes Jahr war"]),
-                    q("¿Qué significa *unterm Strich*?", "en resumidas cuentas", ["en resumidas cuentas", "entre líneas", "por debajo de lo esperado"]),
+                    q("Completá: *Alles in allem ___.*", "war es ein gutes Jahr", ["war es ein gutes Jahr", "es war ein gutes Jahr", "es ein gutes Jahr war"],
+                      why="*Alles in allem* ocupa el primer lugar: sigue *war*, y después *es*."),
+                    q("¿Qué significa *unterm Strich*?", "en resumidas cuentas", ["en resumidas cuentas", "entre líneas", "por debajo de lo esperado"],
+                      why="Es el resultado debajo de la raya de la suma. «Entre líneas» es *zwischen den Zeilen*."),
                 ],
             },
             {
@@ -171,13 +183,15 @@ WEEK = {
                 ],
                 "warn": "«Llegar a la conclusión» es *zu **dem** Schluss kommen* (o *zum Schluss kommen, dass*), no *zur Konklusion*. Y *der Schluss* acá es «la conclusión», no «el final».",
                 "q": [
-                    q("Completá: *Der Text befasst sich ___ der Frage, ob …*", "mit", ["mit", "von", "über"]),
-                    q("Completá: *Abschließend kommt der Autor zu dem ___, dass …*", "Schluss", ["Schluss", "Ende", "Abschluss"]),
+                    q("Completá: *Der Text befasst sich ___ der Frage, ob …*", "mit", ["mit", "von", "über"],
+                      why="*sich befassen mit* + dativo: ocuparse de. El «de» tienta a poner *von*."),
+                    q("Completá: *Abschließend kommt der Autor zu dem ___, dass …*", "Schluss", ["Schluss", "Ende", "Abschluss"],
+                      why="*zu dem Schluss kommen*, llegar a la conclusión. *Ende* es el final de algo, no lo que se deduce."),
                 ],
             },
             {
                 "h": "Referir: qué hace el autor con lo que dice",
-                "r": "Para referir, elegí el verbo que muestra **qué hace** el autor: no es lo mismo *behaupten* (afirmar, a veces sin pruebas) que *einräumen* (admitir, conceder). Lo que dice va en **Konjunktiv I** (semana 35) o con *dass*. Para atribuir: *laut* + Dat., *nach Ansicht* + Gen., *der Autorin zufolge*, *wie die Autorin schreibt*.",
+                "r": "Para referir, elegí el verbo que muestra **qué hace** el autor: no es lo mismo *behaupten* (afirmar, a veces sin pruebas) que *einräumen* (admitir, conceder). Lo que dice va en **Konjunktiv I** (semana 35) o con *dass*. Para atribuir: *laut* + Dat. o Gen., *nach Ansicht* + Gen., *der Autorin zufolge*, *wie die Autorin schreibt*.",
                 "table": {"head": ["Verbo", "Qué hace el autor"], "rows": [
                     ["behaupten", "afirma (sin que esté probado)"],
                     ["betonen, hervorheben", "destaca, subraya"],
@@ -194,8 +208,10 @@ WEEK = {
                 ],
                 "warn": "*einräumen* es separable: *Sie **räumt** ein, dass …* / *Sie hat **eingeräumt**, dass …*. Y no confundas *betonen* (subrayar una idea) con *bemerken* (comentar al pasar).",
                 "q": [
-                    q("El autor admite un punto débil. Él…", "räumt ein, dass …", ["räumt ein, dass …", "behauptet, dass …", "fordert, dass …"]),
-                    q("Completá: *Die Autorin schreibt, die Lage ___ ernst.*", "sei", ["sei", "wäre gewesen", "würde"]),
+                    q("El autor admite un punto débil. Él…", "räumt ein, dass …", ["räumt ein, dass …", "behauptet, dass …", "fordert, dass …"],
+                      why="*einräumen* es admitir. *behaupten* es afirmar algo sin probarlo, y *fordern*, exigir."),
+                    q("Completá: *Die Autorin schreibt, die Lage ___ ernst.*", "sei", ["sei", "wäre gewesen", "würde"],
+                      why="Cita sin hacerse cargo: Konjunktiv I, *sei*. *würde* pediría un infinitivo."),
                 ],
             },
         ],
@@ -244,13 +260,13 @@ WEEK = {
         ch(1, "Elegí el conector.", "In Spanien isst man spät zu Abend. ___ isst man in Deutschland oft schon um sechs.", "Im Gegensatz dazu", ["Im Gegensatz dazu", "Darüber hinaus", "Folglich"], "Contraste entre dos casos: *im Gegensatz dazu*."),
         ch(1, "¿Qué significa?", "Kinder bzw. Rentner zahlen 5 bzw. 7 Euro.", "Los chicos pagan 5 euros y los jubilados, 7.", ["Los chicos pagan 5 euros y los jubilados, 7.", "Los chicos y los jubilados pagan entre 5 y 7 euros.", "Los chicos o los jubilados pagan 12 euros."], "*bzw.* con dos pares = respectivamente."),
         cz(1, "Escribí el conector (en segundo lugar).", "Erstens ist das Modell zu teuer, ___ ist es zu kompliziert.", "zweitens", note="*erstens … zweitens*: posición 1, verbo segundo."),
-        cz(1, "Escribí un conector de conclusión.", "Die Ergebnisse sind eindeutig. ___ ist die Hypothese bestätigt.", "Somit", ["Somit", "Demnach", "Folglich", "Daher", "Deshalb", "Damit", "Also", "Deswegen", "Infolgedessen"], "*somit, demnach, folglich*: concluyen y piden verbo segundo."),
+        cz(1, "Escribí un conector de conclusión.", "Die Ergebnisse sind eindeutig. ___ ist die Hypothese bestätigt.", "Somit", ["Somit", "Demnach", "Folglich", "Daher", "Deshalb", "Damit", "Also", "Deswegen", "Infolgedessen", "Darum"], "*somit, demnach, folglich*: concluyen y piden verbo segundo."),
         cz(1, "Escribí un conector para sumar (además).", "Das Hotel liegt zentral. ___ ist es günstig.", "Darüber hinaus", ["Darüber hinaus", "Außerdem", "Zudem", "Ferner", "Des Weiteren"], "Conector aditivo en posición 1: verbo segundo."),
         cz(1, "Escribí la palabra que falta.", "Mit anderen ___: Wir haben kein Geld mehr.", "Worten", note="*mit anderen Worten* = en otras palabras (*Worte*, no *Wörter*: son palabras con sentido)."),
         ty(1, "Reescribí empezando con *Darüber hinaus*.", "Die Methode ist außerdem billig.", "Darüber hinaus ist die Methode billig.", note="Conector en posición 1, verbo segundo, sujeto detrás."),
         ty(1, "Reescribí con *nämlich* en vez de *denn*.", "Ich bleibe zu Hause, denn ich bin krank.", "Ich bleibe zu Hause, ich bin nämlich krank.", V("Ich bleibe zu Hause, ich bin nämlich krank.", "Ich bleibe zu Hause. Ich bin nämlich krank."), "*nämlich* va dentro de la segunda oración, nunca primero."),
         tr(1, "En otras palabras: el proyecto fracasó.", "Mit anderen Worten: Das Projekt ist gescheitert.", V("Mit anderen Worten: Das Projekt ist gescheitert.", "Mit anderen Worten, das Projekt ist gescheitert.", "Mit anderen Worten ist das Projekt gescheitert.", "Mit anderen Worten: Das Projekt scheiterte.", "Mit anderen Worten: Das Projekt ist fehlgeschlagen.", "Mit anderen Worten, das Projekt ist fehlgeschlagen.", "Mit anderen Worten ist das Projekt fehlgeschlagen."), "*mit anderen Worten* con dos puntos, o en posición 1 con inversión."),
-        tr(1, "Primero se describe el problema.", "Zunächst wird das Problem beschrieben.", ["Zunächst wird das Problem beschrieben.", "Zuerst wird das Problem beschrieben.", "Zunächst wird das Problem dargestellt.", "Zuerst wird das Problem dargestellt."], "*Zunächst* en posición 1 + pasiva."),
+        tr(1, "Primero se describe el problema.", "Zunächst wird das Problem beschrieben.", ["Zunächst wird das Problem beschrieben.", "Zuerst wird das Problem beschrieben.", "Zunächst wird das Problem dargestellt.", "Zuerst wird das Problem dargestellt.", "Als Erstes wird das Problem beschrieben."], "*Zunächst* en posición 1 + pasiva."),
         li(1, "beziehungsweise", ["beziehungsweise", "bezüglich", "beispielsweise"], "*beziehungsweise* (bzw.) = o bien / respectivamente; *beispielsweise* = por ejemplo."),
         # parte 2 — resumir y referir
         ch(2, "Elegí la preposición.", "Der Artikel befasst sich ___ der Frage, ob Homeoffice produktiver ist.", "mit", ["mit", "von", "über"], "*sich befassen mit* + Dat."),
@@ -259,7 +275,7 @@ WEEK = {
         ch(2, "Elegí el verbo.", "Im ersten Abschnitt ___ der Autor auf die Ursachen ein.", "geht", ["geht", "kommt", "nimmt"], "*eingehen auf* = ocuparse de, tratar."),
         ch(2, "Elegí el orden.", "Alles in allem ___.", "war die Konferenz ein Erfolg", ["war die Konferenz ein Erfolg", "die Konferenz war ein Erfolg", "die Konferenz ein Erfolg war"], "*alles in allem* ocupa la posición 1: inversión."),
         ch(2, "¿Qué expresión sirve para resumir?", "(en resumidas cuentas)", "unterm Strich", ["unterm Strich", "unter anderem", "unter Umständen"], "*unterm Strich* = en resumidas cuentas; *unter anderem* = entre otras cosas; *unter Umständen* = eventualmente."),
-        cz(2, "Escribí la palabra que falta (según).", "___ der Studie schlafen Jugendliche zu wenig.", "Laut", ["Laut", "Nach"], "*laut* + Dat. = según."),
+        cz(2, "Escribí la palabra que falta (según).", "___ der Studie schlafen Jugendliche zu wenig.", "Laut", ["Laut", "Nach", "Gemäß"], "*laut* = según: acá *der Studie* puede ser dativo o genitivo, las dos valen."),
         cz(2, "Escribí el verbo de decir.", "Der Autor ___, die Regierung habe versagt.", "behauptet", ["behauptet", "meint", "schreibt", "betont", "sagt", "erklärt", "kritisiert"], "Verbo de decir + Konjunktiv I (*habe*)."),
         cz(2, "Escribí el presente de *einräumen*.", "Sie ___ jedoch ein, dass die Datenlage dünn sei.", "räumt", note="*einräumen* es separable: *sie räumt … ein*."),
         cz(2, "Escribí la palabra que falta.", "___ gesagt: Das Projekt war zu teuer.", "Kurz", note="*Kurz gesagt:* = en pocas palabras."),

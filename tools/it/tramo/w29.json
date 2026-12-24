@@ -35,16 +35,16 @@
     "questions": [
       ["Qual è l'intenzione principale dell'autore?", ["Chiedere che il centro venga riaperto alle auto", "Fare un bilancio equilibrato del primo anno", "Difendere l'assessore dalle critiche", "Raccontare la storia del centro di Valmarina"], "Fare un bilancio equilibrato del primo anno"],
       ["Secondo l'autore, la chiusura di alcuni negozi storici…", ["è stata causata dalle navette elettriche", "è una notizia falsa diffusa dai commercianti", "non dipende solo dalla pedonalizzazione", "è compensata da molti negozi nuovi in via Garibaldi"], "non dipende solo dalla pedonalizzazione"],
-      ["Qual è stato, per l'autore, l'errore principale del Comune?", ["Non aver ascoltato le associazioni dei commercianti", "Aver chiuso il centro durante l'inverno", "Non aver pensato ai residenti che non guidano", "Aver speso troppo denaro per le navette"], "Non aver pensato ai residenti che non guidano"],
+      ["Com'è andata a bar, gelaterie e librerie?", ["Hanno chiuso quasi tutti in pochi mesi", "Hanno guadagnato meno dei negozi storici", "Sembra che ne abbiano approfittato", "Hanno chiesto di riaprire le strade alle auto"], "Sembra che ne abbiano approfittato"],
       ["Nel testo, «a denti stretti» significa…", ["con entusiasmo", "controvoglia", "in silenzio", "pubblicamente"], "controvoglia"],
       ["Che cosa rimprovera l'autore al Comune sui parcheggi?", ["Di averli costruiti troppo lontani dal porto", "Di aver aumentato le tariffe della sosta", "Di averli riservati soltanto ai residenti", "Di non aver rispettato i tempi promessi"], "Di non aver rispettato i tempi promessi"]
     ],
     "vf": [
       ["Oggi l'aria del centro è più pulita di un anno fa.", "vero"],
-      ["Il servizio di navette è partito insieme alla chiusura del centro.", "falso"],
+      ["Il servizio di navette è partito insieme alla chiusura del centro.", "falso", "è arrivato solo a marzo, dopo mesi di proteste"],
       ["L'assessore ha dato le dimissioni.", "non si dice"],
       ["Delle tre aree di sosta promesse ne è stata aperta una.", "vero"],
-      ["L'autore è contrario alla pedonalizzazione.", "falso"]
+      ["L'autore è contrario alla pedonalizzazione.", "falso", "penso … che la decisione sia stata giusta"]
     ],
     "hunt": {
       "label": "Tocá los auxiliares del congiuntivo passato",

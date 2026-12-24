@@ -53,16 +53,7 @@
         ],
         "Raccontare dall'interno il lavoro e il senso del laboratorio"
       ],
-      [
-        "Perché i laboratori si trovano sotto la montagna?",
-        [
-          "Per proteggere gli strumenti dai terremoti",
-          "Perché lo spazio in superficie era troppo costoso",
-          "Perché la roccia ferma quasi tutti i raggi cosmici",
-          "Per non disturbare il traffico dell'autostrada"
-        ],
-        "Perché la roccia ferma quasi tutti i raggi cosmici"
-      ],
+      ["Perché tante università lavorano insieme nei laboratori?", ["Perché lo impone una legge dell'Unione europea", "Perché in Italia non ci sono abbastanza fisici", "Perché gli esperimenti costano troppo per un solo paese", "Perché ogni gruppo vuole controllare gli altri"], "Perché gli esperimenti costano troppo per un solo paese"],
       [
         "L'episodio del rame scartato serve a mostrare…",
         [
@@ -101,7 +92,8 @@
       ],
       [
         "Chiara lavora alla ricerca della materia oscura.",
-        "falso"
+        "falso",
+        "Altri gruppi, lavorando nelle sale accanto, danno la caccia alla materia oscura"
       ],
       [
         "Davide vorrebbe lasciare il laboratorio dopo il dottorato.",

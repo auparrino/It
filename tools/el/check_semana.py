@@ -10,9 +10,10 @@ Lo propio del griego:
     el segundo acento de «το όνομά μου»);
   - la sigma final es ς y la de adentro σ; la pregunta termina en «;», no «?»;
   - nada de griego politónico;
-  - la ν final (τον, την, έναν, στον, στην, δεν, μην): delante de vocal y de
-    κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ no se acepta la forma sin ν; delante de
-    las demás consonantes se aceptan las dos (base.var) y ninguna es distractor;
+  - la ν final (την, στην, δεν, μην): delante de vocal y de κ, π, τ, ξ, ψ, μπ,
+    ντ, γκ, τσ, τζ no se acepta la forma sin ν; delante de las demás
+    consonantes se aceptan las dos (base.var) y ninguna es distractor; el
+    masculino (τον, έναν, στον) la lleva siempre;
   - un distractor no puede ser una variante tolerada de su respuesta
     (αδελφός / αδερφός, μία / μια…);
   - en las semanas 1 a 4, cada «cómo suena» escrito a mano al lado de una
@@ -89,16 +90,20 @@ def greek_problems(text):
         out.append("griego politónico")
     if "¿" not in s and re.search(r"[\u0370-\u03ff]\*?\s?\?", s):
         out.append("pregunta griega con «?» (va «;»)")
-    for wd in GWORD.findall(s.replace("*", "")):
+    limpio = s.replace("*", "")
+    for m in GWORD.finditer(limpio):
+        wd = m.group(0)
         if len(wd) == 1 or wd.isupper():
             continue
-        if re.search(r"σ$", wd) or re.search(r"ς.", wd):
+        # con apóstrofo falta una vocal: «δώσ' μου» termina en σ y «να 'ξερες» perdió su acento
+        cortada, comida = limpio[m.end():m.end() + 1] in ("'", "’"), limpio[max(0, m.start() - 1):m.start()] in ("'", "’")
+        if (re.search(r"σ$", wd) and not cortada) or re.search(r"ς.", wd):
             out.append("sigma final mal en «%s»" % wd)
         acc = sum(1 for c in unicodedata.normalize("NFD", wd) if c == "\u0301")
         if acc > 2:
             out.append("más de dos acentos en «%s»" % wd)
         low = wd.lower()
-        if acc == 0 and syllables(wd) >= 2 and low not in NO_ACCENT:
+        if acc == 0 and syllables(wd) >= 2 and low not in NO_ACCENT and not comida:
             # ι / υ / ει / οι sin acento delante de vocal: una sola sílaba (παιδιά, but «μια»)
             glide = re.sub(r"(?:ει|οι|ι|υ)(?=[αεοωου])", "", strip(low))
             if syllables(glide) >= 2:
@@ -262,6 +267,9 @@ def check(w, errs, warns=None):
             o = qq["options"]
             if qq["answer"] not in o or len(set(o)) != len(o):
                 bad("bloque %d: chequeo %r" % (i, qq["prompt"]))
+            why = qq.get("why") or ""
+            if len(why) > 140 or why.count("*") % 2 or not nfc(why) or MIXED.search(why.replace("*", "")):
+                bad("bloque %d: chequeo %r: el porqué, en una oración de 140 letras y con sus *marcas* cerradas (%d)" % (i, qq["prompt"], len(why)))
             igual = variantes_de(qq) & set(o)
             if igual:
                 bad("bloque %d: chequeo %r: el distractor %r también es correcto (es una variante de la respuesta)" % (i, qq["prompt"], sorted(igual)))
@@ -332,6 +340,14 @@ def check(w, errs, warns=None):
         if it["type"] == "dictation" and SPANISH.search(it["stem"]):
             bad("%s: dictado que no es en griego" % t)
         if it["type"] in ("translate", "typed", "cloze", "fixerr", "dictation"):
+            # el masculino sin ν no vale en ningún lado: si «ένα χυμό» está mal en
+            # un hueco, no puede estar bien en la traducción de al lado
+            con = set(it.get("accept", []))
+            for a in sorted(con):
+                for neutro, masc in (("το", "τον"), ("στο", "στον"), ("ένα", "έναν")):
+                    for f, g in ((neutro, masc), (neutro.capitalize(), masc.capitalize())):
+                        if re.sub(r"(?<![\u0370-\u03ff])%s(?![\u0370-\u03ff])" % f, g, a, count=1) in con - {a}:
+                            bad("%s: acepta «%s» y «%s»: el masculino lleva siempre la ν" % (t, a, g))
             for a in it.get("accept", []):
                 if SPANISH.search(a):
                     bad("%s: respuesta escrita con letras latinas %r" % (t, a))

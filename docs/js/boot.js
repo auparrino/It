@@ -41,19 +41,19 @@
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
                     "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
-          data: ["course.json"] },
+          data: ["course.json", "toque.json"] },
     // El griego moderno: las temporadas que ya están escritas (tools/el/curso.py).
     el: { name: "Ελληνικά", flag: "🇬🇷", brand: "Δρόμος C1", storage: "dromosc1",
           blurb: "Griego moderno desde el alfabeto, con el blanco de cal y el azul de las islas del Egeo.",
           themeColor: { light: "#a9d8ee", dark: "#0c2238" }, bg: "#fbfcfd",
           fonts: ["fonts/gfs-didot-greek.woff2", "fonts/gfs-didot-latin.woff2", "fonts/noto-greek-400.woff2", "fonts/noto-greek-700.woff2", "fonts/noto-greek-400-italic.woff2"],
-          missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js", "lab_data.js",
+          missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js",
                     "tramo_data.js", "idee_data.js", "diagnosi.js",
                     "freq_data.js", "ascolto_data.js", "esame_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
                     "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
                     "fuera_data.js", "grilla_data.js"],
-          data: ["course.json"] }
+          data: ["course.json", "toque.json"] }
   };
 
   // {lang: archivo} vive en docs/lang/<código>/; {core: archivo} en docs/js/;
@@ -64,7 +64,7 @@
     { lang: "frasi_data.js" }, { lang: "trabajo_data.js" }, { core: "frasi.js" },
     { lang: "formule_data.js" }, { core: "formule.js" },
     { lang: "lab_data.js" }, { core: "lab.js" },
-    { lang: "letture_settimana.js" }, { lang: "tramo_data.js" }, { lang: "letture_data.js" }, { lang: "idee_data.js" }, { lang: "puntate_data.js" }, { lang: "puntate2_data.js" }, { lang: "debate_data.js" }, { lang: "reale_data.js" }, { core: "letture.js" }, { core: "puntate.js" }, { core: "debate.js" }, { core: "reale.js" }, { core: "escuchar.js" },
+    { lang: "letture_settimana.js" }, { lang: "tramo_data.js" }, { lang: "letture_data.js" }, { lang: "idee_data.js" }, { lang: "puntate_data.js" }, { lang: "puntate2_data.js" }, { lang: "debate_data.js" }, { lang: "reale_data.js" }, { core: "letture.js" }, { core: "puntate.js" }, { core: "debate.js" }, { core: "reale.js" }, { lang: "expediente_data.js" }, { core: "expediente.js" }, { lang: "enigmas_data.js" }, { core: "enigmas.js" }, { lang: "antes_data.js" }, { shared: "hilos_data.js" }, { shared: "hilos_titulos.js" }, { core: "hilo.js" }, { core: "escuchar.js" },
     { lang: "notar_data.js" }, { core: "lezione.js" },
     { lang: "mapas_data.js" }, { core: "mapas.js" },
     { lang: "diagnosi.js" }, { lang: "scrivi.js" },
@@ -73,8 +73,10 @@
     { core: "suoni.js" },
     { core: "ubicacion.js" },
     { lang: "duelli_data.js" }, { core: "duelli.js" },
-    { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { lang: "eligiendo_data.js" }, { core: "eligiendo.js" }, { lang: "crase_data.js", solo: ["pt"] }, { core: "crase.js" }, { lang: "verbos_data.js" }, { core: "verbos.js" },
-    { lang: "devolucion_data.js" }, { core: "devolucion.js" },
+    { lang: "sentido_data.js" }, { core: "sentido.js" }, { lang: "prep_data.js" }, { core: "preposiciones.js" }, { lang: "eligiendo_data.js" }, { core: "eligiendo.js" }, { lang: "crase_data.js", solo: ["pt"] }, { core: "crase.js" }, { lang: "verbos_data.js" }, { core: "verbos.js" }, { lang: "enredos_data.js" }, { core: "vinetas.js" }, { core: "vinetas_dic.js" }, { lang: "contrastes_data.js" }, { core: "contrastes.js" }, { core: "enredos.js" }, { lang: "claves_data.js" }, { core: "claves.js" },
+    { lang: "oido_data.js" }, { lang: "calcos_data.js", solo: ["it", "pt"] }, { lang: "cadena_data.js", solo: ["de", "el"] }, { core: "finos.js" },
+    { lang: "devolucion_data.js" }, { core: "devolucion.js" }, { core: "orden.js" }, { core: "juez.js" }, { core: "hoja.js" },
+    { lang: "apoyo_data.js" }, { core: "apoyo.js" }, { lang: "citas_data.js" },
     { lang: "porque_data.js" }, { core: "porque.js" },
     { lang: "escritura_plus_data.js" }, { core: "escritura_plus.js" },
     { lang: "grilla_data.js" }, { core: "grilla.js" },

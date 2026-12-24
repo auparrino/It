@@ -1956,11 +1956,11 @@
       "Por que o texto começa e termina falando da geladeira?",
       [
        "Para mostrar que a família gastou demais com a mudança.",
-       "Porque ela simboliza as dificuldades iniciais que acabaram sendo resolvidas.",
+       "Porque ela simboliza um problema que acabou sendo resolvido.",
        "Para criticar as casas mal construídas do interior.",
        "Porque Renata quer vendê-la antes de voltar a São Paulo."
       ],
-      "Porque ela simboliza as dificuldades iniciais que acabaram sendo resolvidas."
+      "Porque ela simboliza um problema que acabou sendo resolvido."
      ],
      [
       "Segundo Álvaro Tenório, qual deve ser a primeira pergunta de quem quer se mudar?",
@@ -2000,11 +2000,13 @@
      ],
      [
       "Renata afirma que a vida no interior foi exatamente como ela imaginava.",
-      "falso"
+      "falso",
+      "não foi o paraíso que eu tinha imaginado"
      ],
      [
       "Tenório sugere vender a casa na capital antes de fazer o período de teste.",
-      "falso"
+      "falso",
+      "Alugue uma casa por alguns meses antes de vender tudo"
      ],
      [
       "O marido de Renata também trabalha de forma remota.",
@@ -2370,14 +2372,14 @@
       "Para ilustrar alguém que ficaria paralisado diante de tantas alternativas."
      ],
      [
-      "O que a fala do aluno Caio revela?",
+      "Como o autor propõe encarar as decisões?",
       [
-       "Que ele já tinha escolhido o curso errado.",
-       "Que ele prefere não fazer faculdade nenhuma.",
-       "Que os pais o pressionam para ser engenheiro.",
-       "Que a ansiedade vem da ideia de que a escolha é definitiva."
+       "Como tarefas que cabem à família.",
+       "Como sorteios, sem pensar muito no resultado.",
+       "Como contas que a escola deveria ensinar a fazer.",
+       "Como experimentos, e não como sentenças."
       ],
-      "Que a ansiedade vem da ideia de que a escolha é definitiva."
+      "Como experimentos, e não como sentenças."
      ],
      [
       "Qual é a atitude do autor em relação à liberdade de escolha?",
@@ -2407,7 +2409,8 @@
      ],
      [
       "O autor propõe que os vestibulandos sorteiem o curso.",
-      "falso"
+      "falso",
+      "nem que os vestibulandos sorteiem o curso"
      ],
      [
       "O autor dá aulas em um cursinho.",
@@ -2419,7 +2422,8 @@
      ],
      [
       "A senhora do supermercado ficou insatisfeita com a escolha.",
-      "falso"
+      "falso",
+      "e pareceu aliviada"
      ]
     ],
     "hunt": {
@@ -2536,12 +2540,12 @@
      [
       "O que Tati quer dizer com “fazer o papel de advogada do diabo”?",
       [
-       "Que vai apresentar objeções, mesmo sem ser contra o plano.",
+       "Que vai apresentar objeções, sem ser contra.",
        "Que vai defender Bruno diante da família.",
        "Que conhece as leis sobre pousadas.",
        "Que acha o sonho de Bruno perigoso e imoral."
       ],
-      "Que vai apresentar objeções, mesmo sem ser contra o plano."
+      "Que vai apresentar objeções, sem ser contra."
      ],
      [
       "Qual é a crítica da irmã de Bruno?",
@@ -2829,11 +2833,13 @@
      ],
      [
       "O guia afirma que horas extras são permitidas se forem bem pagas.",
-      "falso"
+      "falso",
+      "Hora extra não faz parte do estágio"
      ],
      [
       "O recesso de trinta dias vale para qualquer estagiário desde o primeiro mês.",
-      "falso"
+      "falso",
+      "depois de um ano no mesmo lugar"
      ],
      [
       "O Coletivo Estágio Justo oferece assessoria jurídica gratuita.",
@@ -3263,7 +3269,8 @@
      ],
      [
       "A avó voltou à Paraíba logo depois de se casar.",
-      "falso"
+      "falso",
+      "só pisou de novo na Paraíba quarenta anos depois"
      ],
      [
       "O avô da narradora sabia da existência das cartas.",
@@ -3271,7 +3278,8 @@
      ],
      [
       "Severino ainda está vivo e mora no sertão.",
-      "falso"
+      "falso",
+      "ele tinha morrido nos anos noventa"
      ],
      [
       "A avó criou cinco filhos em São Paulo.",
@@ -3279,7 +3287,7 @@
      ]
     ],
     "hunt": {
-     "label": "Toque nas formas do auxiliar ter nos tempos compostos (tinha, tivesse, teria…)",
+     "label": "Toque nas formas do auxiliar ter nos tempos compostos",
      "targets": [
       "tinha",
       "tivesse",
@@ -3623,14 +3631,14 @@
       "A crise de um jornal local e o que sua possível perda significa."
      ],
      [
-      "Segundo o professor Henrique Sales, o que acontece em um “deserto de notícias”?",
+      "Por que Marlene fica em silêncio diante da coleção?",
       [
-       "A população passa a ler apenas jornais das capitais.",
-       "Os poderes locais ficam sem fiscalização e os boatos se espalham.",
-       "Os anunciantes migram todos para as rádios comunitárias.",
-       "Os jornalistas se mudam para cidades maiores."
+       "Porque não sabe quem encadernou os volumes.",
+       "Porque prefere não pensar no fim do jornal.",
+       "Porque o filho já prometeu a coleção a um museu da capital.",
+       "Porque a pergunta lhe parece uma ofensa."
       ],
-      "Os poderes locais ficam sem fiscalização e os boatos se espalham."
+      "Porque prefere não pensar no fim do jornal."
      ],
      [
       "Qual é a função do episódio da água contaminada na reportagem?",
@@ -3670,7 +3678,8 @@
      ],
      [
       "A tiragem do jornal hoje é maior do que nos anos de maior sucesso.",
-      "falso"
+      "falso",
+      "caíra para pouco mais de mil"
      ],
      [
       "Tiago já trabalhou em um jornal digital de Salvador.",
@@ -3678,7 +3687,8 @@
      ],
      [
       "Marlene disse que nunca pensou em fechar o jornal.",
-      "falso"
+      "falso",
+      "Ela respondeu que pensava nisso todos os dias"
      ],
      [
       "Segundo Tiago, quinhentos assinantes bastariam para sustentar o site.",
@@ -4095,7 +4105,8 @@
      ],
      [
       "A placa da padaria da Boa Vista foi colocada na semana passada.",
-      "falso"
+      "falso",
+      "está pendurada há meses"
      ],
      [
       "Seu Everaldo acha que a piada do fiado funciona melhor que um aviso sério.",
@@ -4103,7 +4114,8 @@
      ],
      [
       "O projeto de lei já foi aprovado pela Câmara Municipal.",
-      "falso"
+      "falso",
+      "Discute-se agora, na Câmara Municipal, um projeto"
      ],
      [
       "O autor mora no bairro da Boa Vista.",
@@ -4480,14 +4492,14 @@
     },
     "questions": [
      [
-      "O que torna o testamento de Joaquim tão incomum?",
+      "Por que Joaquim desmontara o relógio?",
       [
-       "O fato de ele deixar a casa para uma instituição de caridade.",
-       "A condição de que o relógio fique com quem conseguir montá-lo.",
-       "A exigência de que o tabelião guarde o relógio para sempre.",
-       "A decisão de não deixar nada para os parentes distantes da vila."
+       "Porque o relógio já não funcionava e ninguém o queria.",
+       "Porque aprendera que só é nosso o que sabemos refazer.",
+       "Porque pretendia vender as peças separadamente.",
+       "Porque o tabelião exigira ver o que havia dentro."
       ],
-      "A condição de que o relógio fique com quem conseguir montá-lo."
+      "Porque aprendera que só é nosso o que sabemos refazer."
      ],
      [
       "Qual é a primeira reação do tabelião diante da cláusula?",
@@ -4537,11 +4549,13 @@
      ],
      [
       "A menina montou o relógio ali mesmo, no cartório.",
-      "falso"
+      "falso",
+      "A menina levou-a para casa"
      ],
      [
       "O tabelião se recusou a entregar a caixa à menina.",
-      "falso"
+      "falso",
+      "entregou-lhe a caixa"
      ],
      [
       "A menina tornou-se relojoeira quando adulta.",
@@ -4907,14 +4921,14 @@
       "uma contestação da desculpa da chuva “fora do normal”."
      ],
      [
-      "Segundo o segundo parágrafo, por que os bairros mais pobres costumam sofrer mais?",
+      "O que uma “cidade-esponja” faz com a água da chuva?",
       [
-       "Porque os governantes não investem em asfalto nem em saneamento nessas regiões.",
-       "Porque as casas são construídas perto dos parques inundáveis.",
-       "Porque ali chove mais do que nos bairros ricos.",
-       "Porque a água escorre para os pontos mais baixos, onde eles costumam ficar."
+       "Leva a água para o rio o mais rápido possível.",
+       "Guarda tudo em reservatórios subterrâneos de concreto.",
+       "Desvia a água para os bairros mais altos.",
+       "Retém a água, para que o solo volte a absorvê-la."
       ],
-      "Porque a água escorre para os pontos mais baixos, onde eles costumam ficar."
+      "Retém a água, para que o solo volte a absorvê-la."
      ],
      [
       "Como a autora trata as objeções dos críticos?",
@@ -4944,11 +4958,13 @@
      ],
      [
       "Segundo o texto, a ideia de cidade-esponja surgiu no Brasil.",
-      "falso"
+      "falso",
+      "desenvolvida por urbanistas na China"
      ],
      [
       "A autora defende o abandono total das obras de engenharia tradicionais.",
-      "falso"
+      "falso",
+      "Ninguém sério propõe abandonar as obras de engenharia"
      ],
      [
       "A autora participou da elaboração do plano diretor de sua cidade.",
@@ -5106,9 +5122,9 @@
        "Com Ronaldo mudando totalmente de opinião.",
        "Sem nenhum ponto de acordo entre os dois.",
        "Com Carla desistindo de defender a proibição.",
-       "Com um acordo: proibição com prazo e crédito para os pequenos."
+       "Com uma proposta comum, de prazo e crédito."
       ],
-      "Com um acordo: proibição com prazo e crédito para os pequenos."
+      "Com uma proposta comum, de prazo e crédito."
      ]
     ],
     "vf": [
@@ -5367,7 +5383,8 @@
      ],
      [
       "Rodrigo conseguiu registrar o terreno sozinho depois de três manhãs na fila.",
-      "falso"
+      "falso",
+      "recorreu a um despachante depois de perder três manhãs"
      ],
      [
       "A associação presidida por Carlos Menezes tem sede em São Paulo.",
@@ -5379,7 +5396,8 @@
      ],
      [
       "Neide pretende se aposentar nos próximos meses.",
-      "falso"
+      "falso",
+      "Neide não pensa em se aposentar tão cedo"
      ]
     ],
     "hunt": {
@@ -5530,11 +5548,11 @@
       "Qual é a posição de Helena sobre informar o namoro ao RH?",
       [
        "É obrigatório e deve ser feito por escrito.",
-       "Calar é um direito dela, mas informar pode evitar mal-entendidos.",
+       "Não é obrigatório, mas pode evitar mal-entendidos.",
        "Deve ser evitado, porque pode gerar punição.",
        "Só é necessário se o namoro for sério."
       ],
-      "Calar é um direito dela, mas informar pode evitar mal-entendidos."
+      "Não é obrigatório, mas pode evitar mal-entendidos."
      ],
      [
       "O que Helena aconselha Patrícia a fazer desde já?",
@@ -5763,14 +5781,14 @@
       "Porque, sem artigo no primeiro termo, não há crase no segundo."
      ],
      [
-      "Como o autor interpreta erros como “à partir das 10h”?",
+      "Segundo o texto, qual destes horários está bem escrito?",
       [
-       "Como sinal de zelo excessivo.",
-       "Como prova de ignorância da norma.",
-       "Como influência do espanhol.",
-       "Como erro de digitação sem importância."
+       "“Das 8h às 22h.”",
+       "“Das 8h as 22h.”",
+       "“De 8h às 22h.”",
+       "“Das 8h a 22h.”"
       ],
-      "Como sinal de zelo excessivo."
+      "“Das 8h às 22h.”"
      ],
      [
       "Que crítica o autor faz à fórmula “8h–17h”?",
@@ -5786,17 +5804,18 @@
       "No 4º parágrafo, reconhecer uma expressão “de ouvido” significa:",
       [
        "ouvi-la pela primeira vez em voz alta.",
-       "identificá-la pela familiaridade, sem pensar na regra.",
+       "identificá-la sem precisar pensar na regra.",
        "pronunciá-la de acordo com a escrita.",
        "confundi-la com uma expressão parecida."
       ],
-      "identificá-la pela familiaridade, sem pensar na regra."
+      "identificá-la sem precisar pensar na regra."
      ]
     ],
     "vf": [
      [
       "Na fala, a crase costuma ser pronunciada como uma vogal longa.",
-      "falso"
+      "falso",
+      "na fala, a crase é quase sempre imperceptível"
      ],
      [
       "Trocar a palavra feminina por uma masculina ajuda a decidir a maioria dos casos.",
@@ -5816,7 +5835,7 @@
      ]
     ],
     "hunt": {
-     "label": "Toque em todas as formas com acento grave (à, às, àquele, àquela, àquilo), inclusive as mal colocadas dos cartazes",
+     "label": "Toque em todas as formas com acento grave, inclusive as mal colocadas dos cartazes",
      "targets": [
       "à",
       "às",
@@ -5949,11 +5968,11 @@
       "O que os depoimentos colhidos por Tiago sugerem?",
       [
        "Que os usuários preferem estudar em casa.",
-       "Que o horário noturno era essencial para quem trabalha de dia.",
+       "Que a noite era essencial para quem trabalha.",
        "Que a biblioteca era pouco frequentada à noite.",
        "Que os aposentados apoiam a mudança."
       ],
-      "Que o horário noturno era essencial para quem trabalha de dia."
+      "Que a noite era essencial para quem trabalha."
      ],
      [
       "Onde fica o balcão de atendimento da Secretaria de Cultura?",
@@ -6234,7 +6253,8 @@
      ],
      [
       "O sistema previu os deslizamentos com vários dias de antecedência.",
-      "falso"
+      "falso",
+      "com cerca de quarenta minutos de antecedência"
      ],
      [
       "A assistente social mora num dos morros monitorados.",
@@ -6679,7 +6699,8 @@
     "vf": [
      [
       "“A gente” é usado sobretudo por pessoas com pouca escolaridade.",
-      "falso"
+      "falso",
+      "inclusive entre pessoas com alta escolaridade"
      ],
      [
       "As formas orais podem ajudar a respeitar o limite de caracteres.",
@@ -6699,7 +6720,12 @@
      ]
     ],
     "hunt": {
-     "label": "Toque nas formas típicas do português falado no Brasil (né, tá, tô, cadê, a gente, pra, pro, tamo)",
+     "label": "Toque nas formas típicas do português falado no Brasil",
+     "neutral": [
+      "tipo",
+      "assim",
+      "sabe"
+     ],
      "targets": [
       "né",
       "tá",
@@ -7116,11 +7142,11 @@
       "A possível existência de “viés” refere-se ao fato de que:",
       [
        "os pesquisadores conheciam pessoalmente os entrevistados.",
-       "quem aceitou a entrevista talvez tivesse uma visão menos crítica da universidade.",
+       "os que aceitaram talvez fossem os menos críticos.",
        "os registros acadêmicos continham erros de digitação.",
        "a amostra incluía apenas estudantes de cálculo."
       ],
-      "quem aceitou a entrevista talvez tivesse uma visão menos crítica da universidade."
+      "os que aceitaram talvez fossem os menos críticos."
      ],
      [
       "Qual recomendação responde mais diretamente ao isolamento dos calouros?",
@@ -7136,7 +7162,8 @@
     "vf": [
      [
       "O estudo analisou dados de várias universidades federais.",
-      "falso"
+      "falso",
+      "em uma universidade federal da região Centro-Oeste"
      ],
      [
       "Os abandonos concentraram-se no segundo semestre.",
@@ -7144,7 +7171,8 @@
      ],
      [
       "O relatório considera os auxílios financeiros irrelevantes para a permanência.",
-      "falso"
+      "falso",
+      "cuja importância, contudo, não se questiona"
      ],
      [
       "Poucos entrevistados recorreram à monitoria.",
@@ -7212,7 +7240,14 @@
       "acolhimento",
       "nivelamento",
       "trancamento",
-      "consentimento"
+      "consentimento",
+      "abordagem",
+      "insuficiência",
+      "ausência",
+      "inexistência",
+      "graduação",
+      "frequência",
+      "residência"
      ]
     }
    },
@@ -7585,14 +7620,14 @@
       "Que o pai tirara o retrato quando a filha foi embora."
      ],
      [
-      "Ao encontrar as próprias cartas na gaveta, Helena percebe que o pai:",
+      "Por que Helena e o pai discutiram na cozinha?",
       [
-       "nunca as abrira.",
-       "as lera muitas vezes.",
-       "as devolvera ao correio.",
-       "as mostrara à vizinha."
+       "Porque ela não quis aprender o ofício dele.",
+       "Por causa do namorado com quem ela foi para São Paulo.",
+       "Porque ele tirara da parede o retrato de casamento.",
+       "Porque ela deixara de responder às cartas dele."
       ],
-      "as lera muitas vezes."
+      "Por causa do namorado com quem ela foi para São Paulo."
      ],
      [
       "Segundo Dona Aurora, por que o pai nunca enviara as cartas que escrevera?",
@@ -7618,7 +7653,8 @@
     "vf": [
      [
       "Helena reconheceu a voz da vizinha ao telefone.",
-      "falso"
+      "falso",
+      "numa voz de mulher que ela não reconhecera"
      ],
      [
       "O namorado de Helena não ficou com ela por muito tempo.",
@@ -7630,7 +7666,8 @@
      ],
      [
       "Helena conseguiu consertar o relógio da praça.",
-      "falso"
+      "falso",
+      "o relógio continuava marcando três e dez"
      ],
      [
       "A estação ao lado da oficina já não recebia trens.",
@@ -8068,7 +8105,8 @@
     "vf": [
      [
       "O cronista sempre gostou do barulho da feira.",
-      "falso"
+      "falso",
+      "Acordando com aquele barulho, eu reclamava nos primeiros meses"
      ],
      [
       "A mudança foi adiada, mas não cancelada.",
@@ -8517,14 +8555,14 @@
       "a concordância em terceira pessoa com o pronome de tratamento."
      ],
      [
-      "Por que o autor prefere relatar que o documento foi pedido “há quarenta dias”?",
+      "Que descuidos o texto aponta nos e-mails?",
       [
-       "Porque fatos objetivos fortalecem o pedido.",
-       "Porque é proibido usar adjetivos em cartas formais.",
-       "Porque o prazo legal de resposta é de quarenta dias.",
-       "Porque a palavra “vergonha” é considerada ofensiva por lei."
+       "Assunto vago e anexos esquecidos.",
+       "Excesso de datas e de números de protocolo.",
+       "Assinaturas longas demais, com cargo e telefone.",
+       "Frases de cortesia antes do fecho."
       ],
-      "Porque fatos objetivos fortalecem o pedido."
+      "Assunto vago e anexos esquecidos."
      ],
      [
       "Qual é a ideia central do último parágrafo?",
@@ -8544,7 +8582,8 @@
      ],
      [
       "O texto proíbe o uso da expressão “venho por meio desta”.",
-      "falso"
+      "falso",
+      "podem ser substituídas por formulações mais diretas"
      ],
      [
       "O autor do guia trabalha numa coordenação universitária.",
@@ -8556,7 +8595,8 @@
      ],
      [
       "Segundo o texto, “Cordialmente” é o fecho mais adequado para escrever a um ministro.",
-      "falso"
+      "falso",
+      "recomendam “Respeitosamente” para autoridades de hierarquia superior"
      ]
     ],
     "hunt": {
@@ -9006,8 +9046,9 @@
     ],
     "vf": [
      [
-      "Quem pede “um cafezinho rapidinho” quer, necessariamente, um café pequeno.",
-      "falso"
+      "“Refri” e “niver” são palavras formadas por composição.",
+      "falso",
+      "O encurtamento, muito comum entre os jovens, corta a palavra pela metade"
      ],
      [
       "Palavras como “portão” e “salão” já não transmitem a ideia de tamanho grande.",
@@ -9019,7 +9060,8 @@
      ],
      [
       "Segundo o texto, o sufixo -eiro deixou de formar palavras novas.",
-      "falso"
+      "falso",
+      "hoje produz concurseiro"
      ],
      [
       "Para a pesquisadora, o diminutivo permite pedir e reclamar sem confronto.",
@@ -9479,14 +9521,14 @@
       "confundiu o apelido com o sobrenome."
      ],
      [
-      "Com a frase do amigo professor, a narradora sugere que…",
+      "O que aconteceu com a amiga carioca numa loja de Buenos Aires?",
       [
-       "o português é, no fundo, mais difícil que o espanhol.",
-       "a falsa sensação de compreensão é o maior risco.",
-       "os professores costumam exagerar os perigos da língua.",
-       "é melhor evitar as palavras parecidas com o espanhol."
+       "Pagou por um vestido que não queria.",
+       "Entendeu um elogio como se fosse uma crítica.",
+       "Ficou amiga da vendedora.",
+       "Pediu poeira sem perceber."
       ],
-      "a falsa sensação de compreensão é o maior risco."
+      "Entendeu um elogio como se fosse uma crítica."
      ]
     ],
     "vf": [
@@ -9496,7 +9538,8 @@
      ],
      [
       "Segundo a narradora, no Brasil, “propina” é o dinheiro deixado para o garçom.",
-      "falso"
+      "falso",
+      "aqui significa suborno"
      ],
      [
       "A narradora pretende voltar a morar na Argentina.",
@@ -9508,7 +9551,8 @@
      ],
      [
       "Em português, “escritório” designa o móvel onde se escreve.",
-      "falso"
+      "falso",
+      "não é o móvel onde escrevo estas linhas"
      ]
     ],
     "hunt": {
@@ -9941,7 +9985,8 @@
      ],
      [
       "Em Cabo Verde, a maior parte da população usa o português no dia a dia.",
-      "falso"
+      "falso",
+      "o português fica reservado à escola, à administração e à imprensa"
      ],
      [
       "Palavras como “cafuné” e “caçula” vêm de línguas do grupo banto.",
@@ -9949,7 +9994,8 @@
      ],
      [
       "O Acordo Ortográfico de 1990 pretendia unificar também a pronúncia.",
-      "falso"
+      "falso",
+      "nem era essa a intenção"
      ],
      [
       "Nas escolas portuguesas, os alunos estudam o português do Brasil.",
@@ -10360,14 +10406,14 @@
     },
     "questions": [
      [
-      "Qual é o objetivo principal do colunista?",
+      "Que benefício, segundo o autor, costuma ficar em segundo plano?",
       [
-       "Defender a implantação imediata e total da tarifa zero.",
-       "Mostrar que a tarifa zero é um delírio populista.",
-       "Deslocar o debate para a questão do financiamento.",
-       "Denunciar os lucros abusivos das empresas de ônibus da cidade."
+       "O do comércio local, que venderia mais.",
+       "O dos vereadores, que ganhariam votos.",
+       "O ambiental, difícil de medir em dinheiro.",
+       "O dos turistas, que circulariam melhor pela cidade."
       ],
-      "Deslocar o debate para a questão do financiamento."
+      "O ambiental, difícil de medir em dinheiro."
      ],
      [
       "No segundo parágrafo, o “círculo vicioso” se refere…",
@@ -10417,7 +10463,8 @@
      ],
      [
       "Para o autor, a tarifa zero deveria começar imediatamente em todas as linhas.",
-      "falso"
+      "falso",
+      "a implantação da gratuidade por etapas"
      ],
      [
       "O autor já foi vereador da cidade.",
@@ -10429,7 +10476,8 @@
      ],
      [
       "O texto afirma que hoje as empresas não arcam com nenhum custo do transporte dos funcionários.",
-      "falso"
+      "falso",
+      "que hoje já custeiam boa parte do vale-transporte"
      ]
     ],
     "hunt": {
@@ -10813,14 +10861,14 @@
       "Um estudo associa o sono curto dos adolescentes ao horário escolar."
      ],
      [
-      "Segundo Beatriz Lacerda, por que o adolescente sente sono mais tarde?",
+      "O que os alunos faziam nos fins de semana?",
       [
-       "Pelo excesso de tarefas escolares feitas à noite.",
-       "Porque dorme demais nos fins de semana.",
-       "Por um atraso natural do relógio biológico.",
-       "Porque consome muita cafeína ao longo da tarde."
+       "Dormiam tantas horas quanto nos dias de aula.",
+       "Acordavam cedo para trabalhar.",
+       "Dormiam muito mais, para compensar a semana.",
+       "Deixavam o celular fora do quarto."
       ],
-      "Por um atraso natural do relógio biológico."
+      "Dormiam muito mais, para compensar a semana."
      ],
      [
       "Com a frase “Seria irresponsável da nossa parte prometer…”, a pesquisadora…",
@@ -10860,11 +10908,13 @@
      ],
      [
       "O estudo comprovou que o horário, sozinho, explica as diferenças de notas.",
-      "falso"
+      "falso",
+      "os dados não permitem afirmar que o horário, sozinho, explique"
      ],
      [
       "O pediatra ouvido pela reportagem participou da pesquisa.",
-      "falso"
+      "falso",
+      "que não participou da pesquisa"
      ],
      [
       "O estudo foi financiado pelo governo do estado de Minas Gerais.",
@@ -11308,14 +11358,14 @@
       "Ampliar o repertório do aluno sem apagar a sua variedade."
      ],
      [
-      "Como o autor interpreta, no final, quem hesita antes de enviar uma mensagem?",
+      "O que muitos jovens acham de um e-mail que começa com “Prezado”?",
       [
-       "Como alguém que leva a comunicação a sério.",
-       "Como um falante inseguro e dividido entre duas línguas.",
-       "Como alguém que ainda não domina a norma culta.",
-       "Como um usuário que exagera nas formalidades."
+       "Que é antiquado.",
+       "Que é desrespeitoso.",
+       "Que é a única forma correta.",
+       "Que é coisa de estrangeiro que aprendeu com livro didático."
       ],
-      "Como alguém que leva a comunicação a sério."
+      "Que é antiquado."
      ]
     ],
     "vf": [
@@ -11325,7 +11375,8 @@
      ],
      [
       "O autor considera que o estagiário do exemplo cometeu um erro gramatical.",
-      "falso"
+      "falso",
+      "não comete propriamente um erro gramatical"
      ],
      [
       "O autor trabalha como professor de português para estrangeiros.",
@@ -11333,7 +11384,8 @@
      ],
      [
       "Para o autor, o WhatsApp continua sendo usado apenas em conversas pessoais.",
-      "falso"
+      "falso",
+      "virou ferramenta de trabalho em muitas empresas"
      ],
      [
       "O texto afirma que muitos gestores consideram “blz” desrespeitoso.",
@@ -11789,7 +11841,8 @@
      ],
      [
       "Segundo Marta, “chutar o balde” significa morrer.",
-      "falso"
+      "falso",
+      "é desistir de tudo, perder a paciência de vez"
      ],
      [
       "A expressão “cair a ficha” vem da época dos telefones públicos.",
@@ -11797,7 +11850,8 @@
      ],
      [
       "Marta recomenda que os alunos decorem o dicionário dela.",
-      "falso"
+      "falso",
+      "foi feito para consultar, não para decorar"
      ],
      [
       "O dicionário de Marta também será lançado na Argentina.",
@@ -11992,12 +12046,12 @@
      [
       "Como a noiva reagiu ao perceber o problema?",
       [
-       "Ficou furiosa, e Bruno temeu que ela cancelasse a festa.",
+       "Ficou furiosa, e Bruno temeu pela festa.",
        "Não percebeu nada até o final da festa.",
        "Pediu aos convidados que fossem embora.",
        "Agradeceu a Bruno pela solução encontrada."
       ],
-      "Ficou furiosa, e Bruno temeu que ela cancelasse a festa."
+      "Ficou furiosa, e Bruno temeu pela festa."
      ],
      [
       "Por que Bruno diz que o organizador sempre “paga o pato”?",
@@ -12284,14 +12338,14 @@
       "Falta moradia enquanto prédios bem localizados ficam vazios."
      ],
      [
-      "Segundo Camila Rocha, por que muitos proprietários preferem esperar?",
+      "O que é, no texto, o “retrofit”?",
       [
-       "Porque a prefeitura proíbe reformas nas áreas centrais.",
-       "Porque esperam que as empresas voltem a alugar as salas.",
-       "Porque o prédio vazio mantém o seu valor no papel.",
-       "Porque os moradores das ocupações impedem as obras."
+       "A demolição de edifícios tombados pelo patrimônio.",
+       "Um imposto sobre os imóveis que ficam vazios.",
+       "A reforma profunda de prédios antigos para novos usos.",
+       "O aluguel de salas para quem trabalha a distância."
       ],
-      "Porque o prédio vazio mantém o seu valor no papel."
+      "A reforma profunda de prédios antigos para novos usos."
      ],
      [
       "O que dona Cida quer dizer com “não é revitalização, é substituição”?",
@@ -12321,7 +12375,8 @@
      ],
      [
       "Segundo o texto, qualquer prédio do centro pode ser reformado sem restrições.",
-      "falso"
+      "falso",
+      "Alguns são tombados pelo patrimônio histórico, o que exige cuidados adicionais"
      ],
      [
       "Dona Cida defende que parte dos apartamentos reformados seja destinada à habitação social.",
@@ -12333,7 +12388,8 @@
      ],
      [
       "Os especialistas afirmam que o retrofit, sozinho, resolve o problema do centro.",
-      "falso"
+      "falso",
+      "não existe solução única"
      ]
     ],
     "hunt": {

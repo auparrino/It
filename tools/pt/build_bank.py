@@ -519,6 +519,21 @@ def main():
             print("  palabras del banco que no aparecen en ningún lado: %s" % ", ".join(
                 "%s %d" % x for x in rep["unknown"][:25]))
 
+    # Las otras maneras de decir lo mismo, por clase (tools/pt/variantes.js):
+    # al final, para que la semana la decidan las respuestas escritas a mano.
+    try:
+        res = subprocess.run(["node", os.path.join(ROOT, "tools", "pt", "variantes.js")], text=True, check=True, capture_output=True,
+                             input=json.dumps([{"id": str(i), "accept": s["it"], "stem": s["es"], "prompt": ""}
+                                               for i, s in enumerate(bank["sentences"])], ensure_ascii=False)).stdout
+        extra = json.loads(res)
+        for i, s in enumerate(bank["sentences"]):
+            s["it"] += [v for v in extra.get(str(i), []) if not spanish_leak(v)]
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(bank, fh, ensure_ascii=False, separators=(",", ":"))
+        print("variantes: %d oraciones aceptan %d maneras más" % (len(extra), sum(len(v) for v in extra.values())))
+    except (OSError, subprocess.CalledProcessError) as e:
+        warn("sin variantes (%s)" % e)
+
     for p in problems[:80]:
         print("  ! " + p)
     if len(problems) > 80:

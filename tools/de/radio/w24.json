@@ -50,7 +50,7 @@
   "kaputt": "roto"
  },
  "questions": [
-  ["Was hat Carl von Linde gebaut?", ["Einen Dosenöffner", "Eine Maschine, mit der man Bier kühlen konnte", "Eine Brauerei in Buttenheim", "Eine Schere für Papier"], "Eine Maschine, mit der man Bier kühlen konnte"],
+  ["Was hat Carl von Linde gebaut?", ["Eine Maschine, die Papier schneidet", "Eine Maschine, die Bier kühlt", "Eine Brauerei in Buttenheim", "Ein Museum für alte Jeans"], "Eine Maschine, die Bier kühlt"],
   ["Woher hatte man früher das Eis für das Bier?", ["Aus Amerika", "Aus dem Kühlschrank", "Aus den Bergen in Italien", "Aus den Seen"], "Aus den Seen"],
   ["Wer hatte die beste Idee für die Jeans?", ["Ein Schneider, mit dem Strauss arbeitete", "Der Großvater, der in der Brauerei arbeitete", "Eine Frau aus Buttenheim", "Levi Strauss allein"], "Ein Schneider, mit dem Strauss arbeitete"]
  ],

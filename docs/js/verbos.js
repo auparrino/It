@@ -49,7 +49,7 @@
   }
   function item(x, k, rnd) {
     var q = x.q[k], t = tiempo(q.t);
-    return { id: "verb:" + x.v + ":" + k, src: "verbos", type: "choice", topic: "verbos", prompt: "¿Qué forma va? · " + x.v + ", " + x.es, stem: q.s,
+    return { id: "verb:" + x.v + ":" + k, src: "verbos", type: "choice", topic: "verbos", prompt: "¿Qué forma va? · " + x.v + (x.es === x.v ? "" : ", " + x.es), stem: q.s,
              options: mezcla(reales(x, k, rnd), rnd), answer: q.a, accept: [q.a], note: (t ? "**" + (D.enEspanol ? t.es.charAt(0).toUpperCase() + t.es.slice(1) : t.n) + ".** " : "") + q.why };
   }
   // The week a verb opens a tense: the one of the tense, or its own (x.desde: σηκώθηκα is taught after έγραψα).
@@ -123,7 +123,13 @@
     if ($("#vgo")) $("#vgo").onclick = function () { H.round("verbos", v); };
   }
 
-  var api = { DATA: D, byId: byId, tiempo: tiempo, abiertos: abiertos, tiempos: tiempos, items: items, semana: semana, semanaDe: semanaDe, render: render, wire: wire, attach: function (h) { H = h; } };
+  // «verb:andare:3»: one question, for the review
+  function reviewItem(id) {
+    var m = /^verb:(.+):(\d+)$/.exec(String(id)), x = m && byId(m[1]);
+    return x && x.q[+m[2]] ? item(x, +m[2]) : null;
+  }
+
+  var api = { reviewItem: reviewItem, DATA: D, byId: byId, tiempo: tiempo, abiertos: abiertos, tiempos: tiempos, items: items, semana: semana, semanaDe: semanaDe, render: render, wire: wire, attach: function (h) { H = h; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Verbos = api;
 })(typeof window !== "undefined" ? window : globalThis);

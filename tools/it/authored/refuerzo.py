@@ -449,7 +449,8 @@ ITEMS = [
     dict(id="rf-22-23", type="translate", topic="comparativi", level="B1",
          prompt=TR, stem="Es el peor día de mi vida.",
          answer="È il giorno peggiore della mia vita",
-         alt=["È il peggior giorno della mia vita", "È il peggiore giorno della mia vita"],
+         alt=["È il peggior giorno della mia vita", "È il peggiore giorno della mia vita", "È la giornata peggiore della mia vita",
+              "È la peggiore giornata della mia vita", "È la peggior giornata della mia vita", "È il giorno più brutto della mia vita"],
          note="peggiore puede ir antes o después; delante se acorta a menudo: il peggior giorno."),
     dict(id="rf-22-24", type="translate", topic="comparativi", level="B1",
          prompt=TR, stem="Hoy hace menos frío que ayer.",
@@ -974,9 +975,9 @@ ITEMS = [
          note="Objeto femenino plural → le; el participio concuerda (scattate)."),
     dict(id="rf-48-15", type="cloze", topic="ordine", level="C1",
          prompt="Completá con el pronombre de retoma.",
-         stem="A Marco ___ piace il calcio, a me no.", answer="gli",
-         note="Indirecto masculino dislocado → gli, igual que el «le» del español. Es el registro "
-              "hablado (como «a me mi piace»): en un texto cuidado, sin retoma: «A Marco piace il calcio»."),
+         stem="A Marco ___ ho già detto tutto, a sua madre no.", answer="gli",
+         note="Indirecto masculino dislocado → gli, igual que el «le» del español. Es de la charla. Con piacere, "
+              "en cambio, no se repite: «A Marco piace il calcio» (semana 14)."),
     dict(id="rf-48-16", type="cloze", topic="ordine", level="C1",
          prompt="Completá con el pronombre de retoma.",
          stem="Del viaggio in Patagonia ___ parliamo domani.", answer="ne",

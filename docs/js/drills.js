@@ -359,24 +359,27 @@
      longer sentence is chosen among real forms.  Without two real rivals the
      item is written from the first time: an option that nobody would pick
      («yo kann», «fur») asks nothing. */
-  function recognitionOf(it, pool, week) {
+  function recognitionOf(it, pool, week, elegir) {
     if (!it || !TYPED[it.type] || /\|/.test(it.answer || "") || !it.answer) return null;
     var answer = String(it.answer), Rv = root.Rivales;
-    if (!Rv || answer.length > 90) return null;
+    if (!Rv || answer.length > 90 || /[.!?]\s+[^\s\d(]/.test(answer)) return null;       // a message of two sentences is written, not picked
     // «Copiá con el teclado: παρακαλώ»: among options it asks nothing
     if (norm(it.stem || "") === norm(answer)) return null;
     var o = { week: week }, own = named(it), copy = null;
     if (own) copy = own;
     else {
-      if (/^(translate|qa|typed)$/.test(it.type)) copy = Rv.build(it, o);
+      // elegir: the round of telling forms apart asks for the form, not for the whole sentence
+      if (/^(translate|qa|typed)$/.test(it.type) && !(elegir && it.type === "translate" && Rv.hueco(it, o))) copy = Rv.build(it, o);
       // a translation is built from the sentence on the screen; anything else
       // keeps what it asks («Pasá al passato prossimo», «Te dicen: Vai a Roma?»)
       if (copy) copy.prompt = it.type === "translate" ? TX.buildQ || "Armá la frase. Sobran piezas: elegí la forma justa."
         : String(it.prompt || "").replace(/^Reescrib[íi]/, "Rearmá").replace(/\bEscrib[íi](?=[\s:,.;])/g, "Armá").replace(/\bescrib[íi](?=[\s:,.;])/g, "armá").replace(/\s+$/, "") + " " + (TX.spare || "Sobran piezas.");
       else {
-        copy = Rv.choice(it, o);
+        // (a short one, whole: «la gente», «Llueve»; a sentence, with one gap)
+        var frase = it.type === "translate" && answer.trim().split(/\s+/).length > 2;
+        copy = frase ? Rv.hueco(it, o) : Rv.choice(it, o);
         if (!copy) return null;
-        copy.prompt = it.type === "translate" ? (TX.translateQ || it.prompt) : it.prompt;
+        if (!frase) copy.prompt = it.type === "translate" ? (TX.translateQ || it.prompt) : it.prompt;
         // Buttons, not a box: the prompt says choose («Escribí…» → «Elegí…»).
         if (root.Devolucion) copy.prompt = root.Devolucion.choicePrompt(copy.prompt);
       }
@@ -482,13 +485,15 @@
     ["persona", /^(yo|vos|él|ella|nosotros|ustedes|ellos|ellas|usted|alguien|nadie|cada uno|todos|algo|nada|cualquier|ningún|algún|otro)/],
     ["cantidad", /^(mucho|poco|un poco|bastante|demasiado|más|menos|casi|apenas|muy|tan|tanto|medio|la mitad|todo|solo)\b/],
     ["pregunta", /^¿/],
-    ["comida", /^(el |la |los |las )?(pan|agua|café|té|vino|cerveza|leche|queso|carne|pollo|pescado|fruta|verdura|manzana|naranja|tomate|papa|arroz|huevo|sal|azúcar|aceite|manteca|sopa|ensalada|postre|torta|helado|desayuno|almuerzo|cena|plato|vaso|taza|cuchillo|tenedor|cuchara|jugo|jamón|limón|ajo|cebolla)\b/],
+    ["comida", /^(el |la |los |las )?(pan|pancito|agua|café|té|vino|cerveza|leche|queso|carne|pollo|pescado|fruta|verdura|manzana|naranja|tomate|papa|arroz|huevo|sal|azúcar|aceite|manteca|sopa|ensalada|postre|torta|helado|desayuno|almuerzo|cena|plato|vaso|taza|cuchillo|tenedor|cuchara|jugo|jamón|limón|ajo|cebolla)\b/],
     ["lugar", /^(el |la |los |las )?(casa|calle|plaza|ciudad|pueblo|barrio|escuela|oficina|hospital|farmacia|banco|correo|estación|aeropuerto|puerto|playa|mar|montaña|río|bosque|iglesia|museo|mercado|supermercado|tienda|negocio|restaurante|hotel|cocina|baño|dormitorio|habitación|jardín|puente|isla|campo|biblioteca|teatro|cine)\b/],
     ["cuerpo", /^(el |la |los |las )?(cabeza|mano|pie|ojo|boca|nariz|oreja|brazo|pierna|espalda|panza|estómago|corazón|pelo|cara|diente|dedo|rodilla|garganta|piel|sangre)/],
     ["ropa", /^(el |la |los |las )?(ropa|camisa|remera|pantalón|pollera|vestido|zapato|campera|abrigo|saco|sombrero|bufanda|medias|anteojos|paraguas)/],
     ["trabajo", /^(el |la |los |las )?(médic|doctor|enfermer|abogad|maestr|profesor|ingenier|vendedor|cociner|moz|periodist|escritor|obrer|emplead|jef|director|estudiante|alumn|panader|polic|soldad|president|ministr|alcalde|rey|reina)/],
     ["clima", /^(el |la |los |las )?(sol|lluvia|nieve|viento|nube|tormenta|calor|frío|niebla|hielo|llover|nevar)\b/],
-    ["fam", /^(madre|padre|hermano|hermana|hijo|hija|tío|tía|abuel[oa]|prim[oa]|espos[oa]|marido|mujer|novi[oa]|sobrin[oa]|niet[oa]|suegr[oa]|cuñad[oa]|mamá|papá|padres|parientes)\b/]];
+    ["fam", /^(el |la |los |las )?(madre|padre|hermano|hermana|hijo|hija|tío|tía|abuel[oa]|prim[oa]|espos[oa]|marido|mujer|novi[oa]|sobrin[oa]|niet[oa]|suegr[oa]|cuñad[oa]|mamá|papá|padres|parientes)\b/]];
+  // (\b does not see an accent: «el té» was not food)
+  FIELDS.forEach(function (f) { f[1] = new RegExp(f[1].source.replace(/\\b$/, "(?![a-záéíóúñü])")); });
   function fieldOf(es) {
     var e = String(es || "").toLowerCase().trim();
     for (var i = 0; i < FIELDS.length; i++) if (FIELDS[i][1].test(e)) return FIELDS[i][0];
@@ -550,7 +555,46 @@
     var B = ws(b);
     return ws(a).some(function (w) { return B.indexOf(w) >= 0; });
   }
-  function vocabItem(word, state, write) {
+  /* The word inside its example, when it is there as it is learnt: «¿Qué quiere
+     decir *Konto* acá?».  Every other new word is asked so: nine times «¿Qué
+     significa?» in a row put anyone to sleep. */
+  function inExample(v) {
+    var ex = v[2], art = (R.vocab || {}).article, bare = art ? v[0].replace(art, "").trim() : v[0];
+    if (!ex || bare.length < 3 || /[(/,…]/.test(bare)) return null;
+    var at = ex.toLowerCase().indexOf(bare.toLowerCase()), L = /[A-Za-zÀ-ÿ\u0370-\u03ff]/;
+    if (at < 0 || L.test(ex.charAt(at - 1)) || L.test(ex.charAt(at + bare.length))) return null;
+    return ex.substr(at, bare.length);
+  }
+  // A verb is in its example conjugated («Lei *parla* italiano?»): to say what it means, that form will do.
+  function enEjemplo(v) {
+    var w = inExample(v), Rv = root.Rivales;
+    if (w || !Rv || !v[2] || /\s/.test(v[0]) || v[0].length < 4) return w;
+    return (v[2].match(/[\p{L}]+/gu) || []).filter(function (t) { return t.length > 2 && Rv.esDe(t, v[0]); })[0] || null;
+  }
+  /* Its example with the word out; with its article too, when it is the one it
+     is learnt with («___ kostet 1,20 Euro»: die Milch). */
+  function ejemploCon(v) {
+    var w = inExample(v), ex = v[2], art = (R.vocab || {}).article, m = art && art.exec(v[0]);
+    if (!w) return null;
+    var at = ex.toLowerCase().indexOf(w.toLowerCase()), a = m ? m[0].trim() : "", ini = ex.slice(0, at);
+    if (a && new RegExp("(^|\\s)" + a + "\\s$", "i").test(ini)) { at -= a.length + 1; w = ex.substr(at, a.length + 1 + w.length); }
+    var stem = ex.slice(0, at) + "___" + ex.slice(at + w.length);
+    return /\p{L}/u.test(stem) && stem.toLowerCase().indexOf(w.toLowerCase()) < 0 ? { stem: stem, answer: w } : null;
+  }
+  function plano(s) { return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
+  function dist(a, b) {
+    var p = [], i, j, c;
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) { c = [i]; for (j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; }
+    return p[b.length];
+  }
+  var TRAMPA = null;
+  function falso(w) {
+    if (!TRAMPA) { TRAMPA = {}; ((Lab && Lab.FALSI) || []).forEach(function (f) { TRAMPA[String(f[0]).toLowerCase()] = String(f[2]).replace(/\s*\([^)]*\)/g, "").trim(); }); }
+    var art = (R.vocab || {}).article, k = String(w).toLowerCase();
+    return TRAMPA[k] || TRAMPA[art ? k.replace(art, "").trim() : k] || "";
+  }
+  function vocabItem(word, state, write, ctx) {
     var e = VOC && VOC[word];
     if (!e) return null;
     var v = e.v, id = "v:" + v[0], card = state && state.cards && state.cards[id];
@@ -569,16 +613,25 @@
                           (Math.abs(x.v[1].length - v[1].length) <= 6 ? 1 : 0) };
       }).sort(function (a, b) { return b.s - a.s; });
       var opts = [v[1]];
+      // the false friend is the meaning anyone would pick: it is always there
+      var trap = falso(v[0]);
+      if (trap && !sameSense(trap, v[1])) opts.push(trap);
       var field = topic ? topicGlosses(topic, v) : [];
       ranked.filter(function (r) { return r.s >= 4; }).forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
       shuffle(field).filter(function (g) { return !sameSense(g, v[1]); }).forEach(function (g) { if (opts.length < 4 && opts.indexOf(g) < 0) opts.push(g); });
       ranked.forEach(function (r) { if (opts.length < 4 && opts.indexOf(r.x.v[1]) < 0) opts.push(r.x.v[1]); });
       return { id: id, src: "vocab", type: "choice", topic: "vocabolario",
-               prompt: "¿Qué significa?", stem: v[0], options: shuffle(opts), answer: v[1],
-               accept: [v[1]], note: wordNote(v), say: v[0] };
+               prompt: ctx && enEjemplo(v) ? "¿Qué quiere decir *" + enEjemplo(v) + "* acá?" : "¿Qué significa?",
+               stem: ctx && enEjemplo(v) ? v[2] : v[0], word: v[0], options: shuffle(opts), answer: v[1],
+               accept: [v[1]], note: wordNote(v), say: ctx && enEjemplo(v) ? v[2] : v[0] };
     }
+    // every other time inside its example («Ich nehme zwei ___.»): thirteen times the same prompt is a punishment
+    var enEj = (ctx == null ? ((card && card.reps) || 0) % 2 === 1 : ctx) && ejemploCon(v);
+    if (enEj) return { id: id, src: "vocab", type: "cloze", topic: "vocabolario", prompt: "Completá el ejemplo: «" + v[1] + "».", stem: enEj.stem, answer: enEj.answer,
+             // the sentence is written: only what goes in it («Ich trinke ___»: Tee, never «der Tee» nor another word that means the same)
+             accept: (R.vocab || {}).article && R.vocab.article.test(v[0]) ? [enEj.answer] : [enEj.answer].concat(wordAccept(v)), note: wordNote(v), say: v[2] };
     return { id: id, src: "vocab", type: "cloze", topic: "vocabolario",
-             prompt: TX.howSay || "¿Cómo se dice?", stem: "«" + v[1] + "» → ___", answer: v[0],
+             prompt: (TX.howSay || "¿Cómo se dice?") + ((R.vocab || {}).article && R.vocab.article.test(v[0]) ? " Con el artículo." : ""), stem: "«" + v[1] + "» → ___", answer: v[0],
              accept: wordAccept(v), note: wordNote(v), say: v[0] };
   }
 
@@ -593,8 +646,8 @@
     var cards = (state && state.cards) || {}, out = list.slice(), done = {};
     for (var i = 0; i < out.length; i++) {
       var it = out[i];
-      if (!it || it.src !== "vocab" || it.type !== "choice" || cards[it.id] || done[it.id]) continue;
-      var v = VOC && VOC[it.stem];
+      if (!it || it.src !== "vocab" || cards[it.id] || done[it.id]) continue;
+      var v = VOC && VOC[it.word || (it.type === "choice" ? it.stem : it.answer)];
       if (!v) continue;
       done[it.id] = 1;
       var at = Math.max(0, i - 2);
@@ -611,7 +664,9 @@
      mission («written at least once») stayed at 0 after playing it.
      With a small size (two words inside a round, shuffled) there is no
      pair: the new ones are only recognised, as before. */
-  var VOCAB_NEW = 8;        // new words in a round, at most: 15 are 8 + 7, not 7 + 7 + 1
+  // new words in a round, at most: 15 are 5 + 5 + 5 (with 8, a round was 24
+  // screens); from B2 on, eight: they are to be read, and only a dozen written
+  function vocabNew(week) { return week >= 27 ? 8 : 6; }
   /* Two new words that look alike (schenken / schmecken, madre / padre) are
      not met in the same round: they get mixed up (Nation 2014, ch. 5).  The
      second one stays new, for the next session. */
@@ -650,8 +705,8 @@
     var own = (week.vocab || []).map(function (v) { return v[0]; }).filter(function (w) { return VOC[w]; });
     var pair = size >= 6;
     var left = own.filter(function (w) { return !cards["v:" + w]; });
-    var share = Math.ceil(left.length / Math.ceil(left.length / VOCAB_NEW || 1)) || 0;       // rounds of the same size
-    var fresh = apart(left).slice(0, pair ? Math.min(share, fixed ? Math.floor(size / 2) : VOCAB_NEW) : size);
+    var most = vocabNew(week.week), share = Math.ceil(left.length / Math.ceil(left.length / most || 1)) || 0;       // rounds of the same size
+    var fresh = apart(left).slice(0, pair ? Math.min(share, fixed ? Math.floor(size / 2) : most) : size);
     if (!fixed) size = Math.max(size, 2 * fresh.length);
     var unwritten = shuffle(own.filter(function (w) { return cards["v:" + w] && !cards["v:" + w].prod; }));
     var written = shuffle(own.filter(function (w) { return cards["v:" + w] && cards["v:" + w].prod; }));
@@ -659,14 +714,23 @@
       var c = cards["v:" + w];
       return VOC[w].week < week.week && c && c.due <= now;
     })).slice(0, 4);
-    var recog = fresh.map(function (w) { return vocabItem(w, state); });
-    // the new words written after all the recognitions, in another order
-    var writeNew = pair ? shuffle(fresh).map(function (w) { return vocabItem(w, state, true); }) : [];
+    // a word that is almost the Spanish one (pagare, cena) is not asked twice
+    var clara = function (w) {
+      var v = VOC[w].v, art = (R.vocab || {}).article, a = plano(art ? v[0].replace(art, "") : v[0]), b = plano(String(v[1]).split(/[;,(]/)[0].replace(/^(el|la|los|las|un|una)\s+/, ""));
+      return !falso(w) && a.length > 2 && b.length > 2 && dist(a, b) <= Math.max(a.length, b.length) * 0.3;
+    };
+    // (its card, its meaning, writing it: three screens for each word were eighteen for six.
+    //  One of every two goes from the card straight to writing it, which is what fixes it)
+    var recog = fresh.filter(function (w, k) { return !pair || !clara(w) && k % 2 === 0; }).map(function (w, k) { return vocabItem(w, state, false, k % 2 === 1); });
+    // each new word written later in the round, three or more after it was met
+    var writeNew = pair ? fresh.map(function (w, k) { return vocabItem(w, state, true, k % 2 === 0); }) : [];
     var room = Math.max(0, size - recog.length - writeNew.length);
     // something of the week still to write: only that (one word left is a round of one, not of twelve)
     var rest = unwritten.concat(fresh.length || unwritten.length ? [] : written, due).slice(0, Math.max(room, fresh.length ? 0 : size))
-      .map(function (w) { return vocabItem(w, state); });
-    return recog.concat(writeNew, rest).filter(Boolean).slice(0, size);
+      .map(function (w, k) { return vocabItem(w, state, false, cards["v:" + w] ? k % 2 === 1 : undefined); });
+    var both = [];
+    recog.forEach(function (it, k) { both.push(it); if (k >= 3 && writeNew[k - 3]) both.push(writeNew[k - 3]); });
+    return both.concat(shuffle(writeNew.slice(Math.max(0, recog.length - 3))), rest).filter(Boolean).slice(0, size);
   }
 
   /* Una ronda mezcla tres fuentes para que ninguna sesión sea igual: los
@@ -1023,6 +1087,8 @@
     var c = {};
     Object.keys(it).forEach(function (k) { c[k] = it[k]; });
     c.prompt = q.prompt; c.stem = q.stem || ""; c.options = q.options; c.answer = q.answer; c.accept = [q.answer]; c.fig = q.fig;
+    // another question of the block: its own reason, not the one of the question that was missed
+    if (q.answer !== it.answer || q.prompt !== it.prompt) c.note = q.why ? String(q.why) : it.ruleShown || it.note;
     return c;
   }
   function reviewItem(map, id, opts) {
@@ -1032,6 +1098,11 @@
     if (Lab && Lab.BY_ID[id]) return Lab.item(id);
     if (Banca && id.indexOf("b:") === 0) return Banca.item(id);
     if (Duelli && id.indexOf("duel:") === 0) return Duelli.reviewItem(id);
+    if (root.Finos && /^(oido|calco):/.test(id)) return root.Finos.reviewItem(id);
+    if (root.Sentido && id.indexOf("sent:") === 0) return root.Sentido.reviewItem(id);
+    if (root.Expediente && id.indexOf("caso:") === 0) return root.Expediente.reviewItem(id);   // a paper of a case misread
+    if (root.Verbos && id.indexOf("verb:") === 0) return root.Verbos.reviewItem(id);
+    if (root.Enredos && id.indexOf("enr:") === 0) return root.Enredos.reviewItem(id);
     if (root.EscrituraPlus && id.indexOf("ep:") === 0) return root.EscrituraPlus.reviewItem(id, opts && opts.state);   // reformulación
     if (root.Biblioteca && id.indexOf("lib:") === 0) return root.Biblioteca.reviewItem(id, opts && opts.state);   // 📌 de la Biblioteca
     if (root.TresLenguas && id.indexOf("tres:") === 0) return root.TresLenguas.reviewItem(id);   // lo fallado en Tres lenguas
@@ -1051,6 +1122,11 @@
               (id.indexOf("own:") === 0 && id.indexOf("own:dg:") !== 0 && state && state.own && state.own[id] &&
                !(id.indexOf("own:ct:") === 0 && (state.own[id].it || {}).prompt !== "Completá la palabra")) ||
               (Banca && Banca.loaded() && id.indexOf("b:") === 0 && Banca.item(id)) ||
+              (root.Finos && /^(oido|calco):/.test(id) && !!root.Finos.reviewItem(id)) ||
+              (root.Sentido && id.indexOf("sent:") === 0 && !!root.Sentido.reviewItem(id)) ||
+              (root.Expediente && id.indexOf("caso:") === 0 && !!root.Expediente.reviewItem(id)) ||
+              (root.Verbos && id.indexOf("verb:") === 0 && !!root.Verbos.reviewItem(id)) ||
+              (root.Enredos && id.indexOf("enr:") === 0 && !!root.Enredos.reviewItem(id)) ||
               (root.EscrituraPlus && id.indexOf("ep:") === 0) ||
               (root.Biblioteca && id.indexOf("lib:") === 0) ||
               (root.TresLenguas && id.indexOf("tres:") === 0 && !!root.TresLenguas.reviewItem(id)) ||
@@ -1073,6 +1149,9 @@
     Object.keys(state.cards).forEach(function (id) {
       var card = state.cards[id];
       if (!card || !card.due || card.due > now || !knownId(map, id, state)) return;
+      // an exercise answered right the only time it was seen: the same one three
+      // days later is a copy, not a review (the words are another matter)
+      if (map[id] && card.reps === 1 && !card.lapses && card.last && now - card.last < COPIA) return;
       var isMaint = card.state === "maint" || (card.s == null && Engine && Engine.retired && Engine.retired(card));
       var rw = id.indexOf("r:") === 0 ? +id.split(":")[1] : map[id] ? (map[id].week || map[id].wk) : 0;
       var pri = card.night && card.night === today ? -1
@@ -1093,15 +1172,25 @@
       return ++maint <= MAINT_A_DAY;
     });
   }
+  var COPIA = 10 * 86400000;
   var RULES_A_DAY = 4, MIO_A_DAY = 3, LEZ_A_DAY = 4;
 
   function buildReview(course, state, size, opts) {
     var map = (opts && opts.map) || itemsById(course);
-    var seen = {}, out = [], list = dueList(map, state);
+    var seen = {}, out = [], list = dueList(map, state), dichas = {}, temas = {};
     for (var k = 0; k < list.length && out.length < (size || 20); k++) {
       var it = reviewItem(map, list[k].id, Object.assign({ state: state }, opts));
       // a rule brings a sentence that may be due on its own too: once
       if (!it || seen[it.id]) continue;
+      var dice = [it.prompt, it.stem, it.answer].join("|");
+      if (seen[dice]) continue;                 // two cards that ask the same thing
+      seen[dice] = 1;
+      // not twelve of the same: three with one prompt, four of one theme (the words, apart)
+      if (it.src !== "vocab" && (size || 20) <= 20) {
+        var p = String(it.prompt || "").slice(0, 40), t = it.topic || "";
+        if ((dichas[p] || 0) >= 3 || (t && (temas[t] || 0) >= 4)) continue;
+        dichas[p] = (dichas[p] || 0) + 1; temas[t] = (temas[t] || 0) + 1;
+      }
       seen[it.id] = 1;
       out.push(it);
     }
@@ -1142,12 +1231,12 @@
   var DOMINA_SIZE = 20;         // the whole mission: 16 of the week and 4 of a month ago or more
   var DOMINA_OLD = 4;
   /* An attempt that fell short leaves ws.domShort (the right answers it
-     lacked); the next attempt is then a short one, three questions per
-     missing answer, between 10 and the full 30, with the same 85 %. */
+     lacked); the next attempt is then a short one, two questions per
+     missing answer, between 10 and the full 20, with the same 85 %. */
   var DOMINA_MIN = 10;
   function dominaSize(ws) {
     var s = ws && ws.domShort;
-    return s > 0 ? Math.max(DOMINA_MIN, Math.min(DOMINA_SIZE, 3 * s)) : DOMINA_SIZE;
+    return s > 0 ? Math.max(DOMINA_MIN, Math.min(DOMINA_SIZE, 2 * s)) : DOMINA_SIZE;
   }
   // How many more right answers out of n would have reached the 85 %
   // (rounded as the score is shown).
@@ -1174,12 +1263,15 @@
       });
     }
     // Half to choose among forms that compete, half to write
-    var chosen = 0;
+    // (a translation with one gap can turn out to be the gap that is already there)
+    var chosen = 0, huecos = {}, clave = function (it) { return norm(it.stem || "") + "|" + norm(it.answer || ""); };
+    out.forEach(function (it) { huecos[clave(it)] = 1; });
     out = shuffle(out).map(function (it) {
       if (it.options || CHOSEN[it.type]) { chosen++; return it; }
       if (chosen * 2 >= out.length) return it;
       var r = recognitionOf(it, pool, week.week);
-      if (r) { chosen++; delete r.recogNote; }
+      if (r && clave(r) !== clave(it) && huecos[clave(r)]) r = null;
+      if (r) { chosen++; delete r.recogNote; huecos[clave(r)] = 1; }
       return r || it;
     });
     out = shuffle(out);
@@ -1351,7 +1443,7 @@
     dominaMissing: dominaMissing,
     weakItems: weakItems,
     weakness: weakness,
-    buildReview: buildReview,
+    buildReview: buildReview, reviewItem: reviewItem, vocabNew: vocabNew,
     buildColdest: buildColdest,
     roundMix: roundMix,
     knownId: knownId,

@@ -1325,7 +1325,7 @@ _RAW = [
     ("A2", "pronome", "Conosci Giulia? Sì, le conosco bene.", "le", "la",
      "Conoscere es directo: la conosco (a ella). Le sería el indirecto o «a ellas»."),
     ("A2", "pronome", "Aiuto mio padre: gli aiuto ogni sabato.", "gli", "lo",
-     "Aiutare es directo en italiano: lo aiuto. En castellano decís «le ayudo», por eso se pega gli."),
+     "Aiutare es directo en italiano: lo aiuto, como «lo ayudo»."),
     ("A2", "pronome", "Chiamo Paola e gli chiedo un favore.", "gli", "le",
      "Paola es una mujer: le chiedo un favore. Gli es para un hombre."),
     ("A1", "a_personale", "Ringrazio a Marco per il regalo.", "a", "",

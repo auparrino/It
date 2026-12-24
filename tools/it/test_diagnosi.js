@@ -58,6 +58,44 @@ var CASES = [
   ["Mangiavo una pizza ieri sera", "Ho mangiato una pizza ieri sera", null]
 ];
 
+/* Lo que el curso enseña como regla no es «un error de tipeo», aunque esté a
+   una letra: -iamo, la h, una sola i, -isc-, -rei. */
+var REGOLE = [
+  ["Noi cercamo una casa", "Noi cerchiamo una casa", "persona_verbale"],
+  ["Pagamo il conto", "Paghiamo il conto", "persona_verbale"],
+  ["Noi parlamo italiano", "Noi parliamo italiano", "persona_verbale"],
+  ["Vendemo la casa", "Vendiamo la casa", "persona_verbale"],
+  ["Dormimo poco", "Dormiamo poco", "persona_verbale"],
+  ["Noi andamo al mare", "Noi andiamo al mare", "persona_verbale"],
+  ["Non capiso", "Non capisco", "irregolare"],
+  ["Tu mangii troppo", "Tu mangi troppo", "ortografia"],
+  ["Studii molto", "Studi molto", "ortografia"],
+  ["Le ragazze sono simpatice", "Le ragazze sono simpatiche", "ortografia"],
+  ["Ance io", "Anche io", "ortografia"],
+  ["le amice", "le amiche", "plurale"],
+  ["i gioci", "i giochi", "plurale"],
+  ["gli amichi", "gli amici", "ortografia"],
+  ["Io parleria con lui", "Io parlerei con lui", "condizionale"],
+  ["Mangeria una pizza", "Mangerei una pizza", "condizionale"],
+  ["Noi parleriamo con lui", "Noi parleremmo con lui", "condizionale"],
+  ["Benché piove, usciamo lo stesso", "Anche se piove, usciamo lo stesso", "congiuntivo"],
+  ["Benché costa molto, lo compro", "Anche se costa molto, lo compro", "congiuntivo"]
+];
+/* E quello che vale lo stesso, vale. */
+var VALGONO = [
+  ["Ho perduto il treno", "Ho perso il treno"], ["abbia perduto", "abbia perso"], ["L'ho veduta ieri", "L'ho vista ieri"],
+  ["Il mio compleanno è in maggio", "Il mio compleanno è a maggio"], ["È soltanto un bambino", "È solo un bambino"],
+  ["Benché piova, usciamo lo stesso", "Anche se piove, usciamo lo stesso"], ["Sebbene costi molto, lo compro", "Anche se costa molto, lo compro"]
+];
+REGOLE.forEach(function (c) {
+  var d = D.diagnose(c[0], [c[1]]);
+  ok(d.cat === c[2] && d.verdict === "sbagliato" && !d.slip && !/tipeo/i.test(d.hint + d.explain), "«" + c[0] + "»: " + d.cat + " / " + d.verdict + ", e doveva essere " + c[2]);
+});
+VALGONO.forEach(function (c) { ok(D.diagnose(c[0], [c[1]]).verdict === "giusto", "«" + c[0] + "» vale come «" + c[1] + "»"); });
+[["Vivo da soltanto", "Vivo da solo"], ["Vado in Roma", "Vado a Roma"], ["Noi parlaimo", "Noi parliamo"]].forEach(function (c) {
+  ok(D.diagnose(c[0], [c[1]]).verdict !== "giusto", "«" + c[0] + "» no vale");
+});
+
 CASES.forEach(function (c) {
   var d = D.diagnose(c[0], [c[1]]);
   if (c[2]) ok(d.cat === c[2], "«" + c[0] + "» → atteso " + c[2] + ", ottenuto " + d.cat);

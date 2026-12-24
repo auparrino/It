@@ -783,12 +783,12 @@
     [
      "¿Qué le aconseja Sara para comprar las entradas?",
      [
-      "Comprarlas en el teatro o pedirle ayuda a la hija",
+      "Ir al teatro o llamar a la hija",
       "Comprarlas por internet con Tommaso",
       "Pedirle las entradas a la radio",
       "Esperar el cumpleaños de Tommaso"
      ],
-     "Comprarlas en el teatro o pedirle ayuda a la hija"
+     "Ir al teatro o llamar a la hija"
     ]
    ],
    "info": [
@@ -1947,11 +1947,11 @@
      "Dove hanno mangiato?",
      [
       "A casa di Dario, in cucina",
-      "In un'osteria vicino alla casa di Dario",
+      "In un'osteria vicino a casa sua",
       "In un ristorante di Napoli",
       "Nella sala della radio"
      ],
-     "In un'osteria vicino alla casa di Dario"
+     "In un'osteria vicino a casa sua"
     ]
    ],
    "info": [
@@ -2973,12 +2973,12 @@
     [
      "Perché la bottiglia di vino non va nel pacco?",
      [
-      "Perché Dario la beve prima",
-      "Perché la posta non la spedisce se non è protetta",
+      "Perché Dario la beve prima di Pasqua",
+      "Perché così la posta non la spedisce",
       "Perché Gennaro non beve vino",
-      "Perché costa troppo spedirla"
+      "Perché la spedizione costa troppo"
      ],
-     "Perché la posta non la spedisce se non è protetta"
+     "Perché così la posta non la spedisce"
     ],
     [
      "Che cosa farà Dario per Sara in cambio?",
@@ -3179,11 +3179,11 @@
      "Che cosa dice Sara delle sere di Bologna?",
      [
       "Che alle dieci di sera non c'è nessuno",
-      "Che in via del Pratello alle dieci la sera comincia",
-      "Che è più caotica di quella di Napoli",
-      "Che è troppo cara per gli studenti"
+      "Che alle dieci la sera comincia",
+      "Che sono più caotiche che a Napoli",
+      "Che sono care per gli studenti"
      ],
-     "Che in via del Pratello alle dieci la sera comincia"
+     "Che alle dieci la sera comincia"
     ],
     [
      "Come finisce la sfida?",
@@ -3376,12 +3376,12 @@
     [
      "Perché Leo non crede che i passeggeri siano pochi?",
      [
-      "Perché lo dice il giornale",
-      "Perché lui prende l'autobus il venerdì ed è sempre pieno",
+      "Perché lo dice il giornale di quartiere",
+      "Perché il venerdì lo vede sempre pieno",
       "Perché lo ha letto in un messaggio",
-      "Perché lavora in un ristorante fino all'una"
+      "Perché lavora di notte in un ristorante"
      ],
-     "Perché lui prende l'autobus il venerdì ed è sempre pieno"
+     "Perché il venerdì lo vede sempre pieno"
     ],
     [
      "Quale soluzione piace a Leo?",

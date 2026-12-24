@@ -358,6 +358,8 @@ async function smokeEsame(page, code, P, snap, note, errors) {
         const box = document.querySelector("#fb .feedback"), nx = document.querySelector("#next");
         const r = nx ? nx.getBoundingClientRect() : null;
         return { cls: box ? box.className : "", text: box ? box.innerText : "", sol: box && box.querySelector(".sol") ? box.querySelector(".sol").textContent.trim() : "",
+                 // a gap: the sentence whole, with what went in it in bold (hoja.js)
+                 hueco: box && box.querySelector(".sol .sol-f b") ? box.querySelector(".sol .sol-f b").textContent.trim() : "",
                  trap: !!(box && box.querySelector(".diag.trap")), also: !!(box && box.querySelector(".note.also")),
                  whyOk: !!(box && box.querySelector("details.why-ok")), desglose: !!(box && box.querySelector(".desglose")),
                  nextIn: !!r && r.top >= 0 && r.bottom <= innerHeight };
@@ -366,7 +368,7 @@ async function smokeEsame(page, code, P, snap, note, errors) {
       if (/También:/.test(fb.text)) errors.push(code + ": correcta «" + kind + "» con «También: …»");
       if (!fb.nextIn) errors.push(code + ": correcta «" + kind + "»: «Siguiente» fuera de la pantalla");
       if (kind === "trampa" && !fb.trap) errors.push(code + ": el garden path acertado no dice «Esquivaste la trampa»");
-      if (kind === "variante" && (!fb.also || fb.sol !== typed)) errors.push(code + ": otra forma aceptada: sin «También se dice» o la respuesta no es la suya (" + fb.sol + ")");
+      if (kind === "variante" && (!fb.also || (fb.hueco || fb.sol) !== typed)) errors.push(code + ": otra forma aceptada: sin «También se dice» o la respuesta no es la suya (" + fb.sol + ")");
       if (kind === "conocida" && (!fb.whyOk || fb.desglose)) errors.push(code + ": una conocida rápida: el porqué no está plegado o hay desglose");
       await snap(page, P("correcta-" + kind));
       note(code + " · correcta «" + kind + "»: " + fb.text.replace(/\s+/g, " ").slice(0, 120));

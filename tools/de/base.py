@@ -7,10 +7,16 @@ alemán), li (escuchar) y ty (escribir).
 """
 
 
-def q(prompt, answer, options, stem=None):
+def q(prompt, answer, options, stem=None, why=None):
+    """why: por qué ésa, en una oración (140 letras como mucho); es lo que se
+    ve al fallar el chequeo.  Sin why, la app busca la regla en el bloque."""
     d = {"prompt": prompt, "answer": answer, "options": list(options)}
     if stem:
         d["stem"] = stem
+    if why:
+        if len(why) > 140:
+            raise SystemExit("why de más de 140 letras: %s" % why)
+        d["why"] = why
     return d
 
 
@@ -36,9 +42,17 @@ def cz(part, prompt, stem, answer, accept=None, note=""):
             "answer": answer, "accept": _acc(answer, accept), "note": note}
 
 
+# dos grafías o formas de lo mismo: si una está bien, la otra también
+_GEMELAS = [("zu Hause", "zuhause"), ("hätte gern ", "hätte gerne "), ("würde gern ", "würde gerne "),
+            ("m Samstag", "m Sonnabend")]
+
+
 def tr(part, stem, answer, accept=None, note=""):
+    acc = _acc(answer, accept)
+    for una, otra in _GEMELAS:
+        acc += [a.replace(una, otra) for a in acc if una in a and a.replace(una, otra) not in acc]
     return {"type": "translate", "part": part, "prompt": "Traducí al alemán.", "stem": stem,
-            "answer": answer, "accept": _acc(answer, accept), "note": note}
+            "answer": answer, "accept": acc, "note": note}
 
 
 def ty(part, prompt, stem, answer, accept=None, note=""):
@@ -62,4 +76,4 @@ def di(part, sentence, accept=None, note=""):
             "stem": sentence, "answer": sentence, "accept": _acc(sentence, accept), "note": note}
 
 
-MAY = "La app no corrige mayúsculas, pero en alemán los sustantivos van siempre con mayúscula."
+MAY = "No te cuenta como error, pero en alemán los sustantivos van siempre con mayúscula."

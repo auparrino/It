@@ -59,24 +59,26 @@
         "questions": [
           [
             "¿Dónde está Georg?",
-            ["arriba, en la galería del salón", "abajo, al lado de la puerta", "afuera, en la calle"],
-            "arriba, en la galería del salón"
+            ["abajo, con los dos perros", "arriba, en la galería", "abajo, junto a la puerta"],
+            "arriba, en la galería"
           ],
           [
             "¿Por qué su linterna da poca luz?",
-            ["porque la tapa un pañuelo", "porque es muy vieja", "porque está rota"],
+            ["porque la tapa un pañuelo", "porque la tapa la columna", "porque le queda poca pila"],
             "porque la tapa un pañuelo"
           ],
           [
             "¿Qué pasa al final?",
-            ["entra otro hombre con linterna", "Georg sale por la puerta", "entran los dos perros"],
+            ["Georg baja con su linterna", "entran los perros a la galería", "entra otro hombre con linterna"],
             "entra otro hombre con linterna"
           ]
         ],
         "vf": [
-          ["Georg ist Kellner.", "falsch"],
+          ["Georg ist Kellner.", "falsch", "Ist er Kellner? Nein."],
           ["Der Saal ist groß.", "richtig"],
-          ["Georg kommt aus München.", "steht nicht im Text"]
+          ["Georg kommt aus München.", "steht nicht im Text"],
+          ["Georg ist nicht groß.", "richtig"],
+          ["Oben sind zwei Hunde.", "falsch", "Unten sind zwei Hunde"]
         ],
         "hunt": {
           "label": "Tocá ein, eine y kein, keine (el artículo indeterminado y su negación)",
@@ -128,24 +130,26 @@
         "questions": [
           [
             "¿De qué trabaja Georg?",
-            ["es carpintero", "es mozo del salón", "es policía"],
+            ["es relojero", "es carpintero", "es sereno"],
             "es carpintero"
           ],
           [
             "¿Qué les dice a los demás en Múnich?",
-            ["que es inventor", "que es profesor", "que es mozo"],
+            ["que es carpintero", "que es músico", "que es inventor"],
             "que es inventor"
           ],
           [
             "¿Por qué importa esa columna?",
-            ["porque Hitler habla ahí delante todos los años", "porque es la más vieja de Múnich", "porque Georg la hizo con sus manos"],
-            "porque Hitler habla ahí delante todos los años"
+            ["porque Hitler habla ahí delante", "porque Georg la hizo de madera", "porque es la más grande del salón"],
+            "porque Hitler habla ahí delante"
           ]
         ],
         "vf": [
-          ["Königsbronn ist eine Stadt.", "falsch"],
+          ["Königsbronn ist eine Stadt.", "falsch", "Das ist keine Stadt, das ist ein Dorf"],
           ["Georg ist Schreiner und Musiker.", "richtig"],
-          ["Die Säule ist schön.", "steht nicht im Text"]
+          ["Die Säule ist schön.", "steht nicht im Text"],
+          ["Georg wohnt jetzt in Königsbronn.", "falsch", "Jetzt wohnt er in München"],
+          ["Hitler wohnt in München.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los pronombres er, sie, es (también reemplazan cosas: el trabajo, el pueblo, la columna)",
@@ -199,24 +203,26 @@
         "questions": [
           [
             "¿Por qué tienen miedo los obreros en 1938?",
-            ["porque puede venir una guerra", "porque la fábrica va a cerrar", "porque hay un ladrón en el pueblo"],
+            ["porque la fábrica va a cerrar", "porque puede venir una guerra", "porque los vigila la policía"],
             "porque puede venir una guerra"
           ],
           [
             "¿Quién más conoce el plan?",
-            ["nadie, ni siquiera un amigo", "un jefe del partido", "dos compañeros de la fábrica"],
+            ["solo su jefe de la fábrica", "solo un amigo de Múnich", "nadie, ni siquiera un amigo"],
             "nadie, ni siquiera un amigo"
           ],
           [
             "¿Para qué entra el hombre al escondite?",
-            ["para buscar una caja", "para buscar a Georg", "para dormir un rato"],
+            ["para buscar una caja", "para dejar una caja", "para buscar a Georg"],
             "para buscar una caja"
           ]
         ],
         "vf": [
-          ["Georg macht den Hitlergruß.", "falsch"],
+          ["Georg macht den Hitlergruß.", "falsch", "Georg macht ihn nicht"],
           ["Georg hat einen Plan und keinen Chef.", "richtig"],
-          ["Die Fabrik ist in München.", "steht nicht im Text"]
+          ["Die Fabrik ist in München.", "steht nicht im Text"],
+          ["Ein Mann findet Georg im Versteck.", "richtig"],
+          ["Georgs Freunde haben auch Angst.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá el acusativo masculino (einen, keinen, den, ihn)",
@@ -272,24 +278,26 @@
         "questions": [
           [
             "¿Para qué escribe Georg la carta?",
-            ["para disimular", "para avisarle a su familia", "para pedirle trabajo al director"],
+            ["para pedir trabajo", "para disimular", "para despedirse"],
             "para disimular"
           ],
           [
             "¿Cuándo trabaja Georg en la columna?",
-            ["cuando también hace ruido el baño", "cuando el director está en el jardín", "cuando ladran los perros"],
-            "cuando también hace ruido el baño"
+            ["cuando ladran los perros", "cuando no está el director", "cuando hace ruido el baño"],
+            "cuando hace ruido el baño"
           ],
           [
             "¿Qué encuentra Georg en el escondite vacío?",
-            ["su pantalón de trabajo, bien doblado", "una carta del director", "una caja con herramientas"],
-            "su pantalón de trabajo, bien doblado"
+            ["su pantalón de trabajo, doblado", "la caja de cartón de siempre", "la carta que escribió el otro día"],
+            "su pantalón de trabajo, doblado"
           ]
         ],
         "vf": [
           ["Georg trinkt im Garten einen Kaffee.", "richtig"],
-          ["Im Herbst ist im Versteck eine Schachtel.", "falsch"],
-          ["Der Direktor wohnt in München.", "steht nicht im Text"]
+          ["Im Herbst ist im Versteck eine Schachtel.", "falsch", "Im Versteck ist keine Schachtel!"],
+          ["Der Direktor wohnt in München.", "steht nicht im Text"],
+          ["In der Nacht arbeitet Georg nicht.", "falsch", "In der Nacht arbeitet er an der Säule"],
+          ["Der Mann mit der Schachtel fragt viel.", "falsch", "Er sagt kein Wort und geht"]
         ],
         "hunt": {
           "label": "Tocá los verbos regulares en presente con la terminación -t",
@@ -345,8 +353,8 @@
         "questions": [
           [
             "¿Qué le explica Georg a su hermana?",
-            ["que tiene que cruzar la frontera, y nada más", "que hay una bomba en un salón", "que busca trabajo en Stuttgart"],
-            "que tiene que cruzar la frontera, y nada más"
+            ["que hay una bomba en un salón", "que tiene que cruzar la frontera", "que necesita plata para el médico"],
+            "que tiene que cruzar la frontera"
           ],
           [
             "¿Cuánta plata le da Maria?",
@@ -355,14 +363,16 @@
           ],
           [
             "¿Adónde va Georg después de Stuttgart?",
-            ["de vuelta a Múnich", "directo a la frontera", "a su pueblo"],
+            ["directo a Suiza", "de vuelta a Königsbronn", "de vuelta a Múnich"],
             "de vuelta a Múnich"
           ]
         ],
         "vf": [
-          ["Das Zimmer kostet sechzig Mark.", "falsch"],
+          ["Das Zimmer kostet sechzig Mark.", "falsch", "kostet siebzehn Mark fünfzig"],
           ["Georg braucht einen Arzt.", "richtig"],
-          ["Maria hat zwei Kinder.", "steht nicht im Text"]
+          ["Maria hat zwei Kinder.", "steht nicht im Text"],
+          ["Georgs Arbeit ist im November fertig.", "richtig"],
+          ["Maria wohnt nicht in München.", "richtig"]
         ],
         "hunt": {
           "label": "Tocá los números escritos con letras",
@@ -416,24 +426,26 @@
         "questions": [
           [
             "¿Para qué vuelve Georg al salón?",
-            ["para escuchar si los relojes andan", "para buscar plata", "para hablar con el director"],
-            "para escuchar si los relojes andan"
+            ["para escuchar el discurso", "para escuchar los relojes", "para cambiar los relojes"],
+            "para escuchar los relojes"
           ],
           [
             "¿Qué hace en Friedrichshafen mientras espera el barco?",
-            ["va al peluquero", "visita a un amigo", "compra una postal"],
+            ["compra el pasaje", "toma dos cafés", "va al peluquero"],
             "va al peluquero"
           ],
           [
             "¿Qué cosa peligrosa para él lleva en el bolsillo?",
-            ["una postal del Bürgerbräukeller", "un plano de la columna", "una carta para su hermana"],
+            ["una postal del Bürgerbräukeller", "una foto de los dos relojes", "un plano del salón de la cervecería"],
             "una postal del Bürgerbräukeller"
           ]
         ],
         "vf": [
           ["Die Fahrkarte kostet elf Mark.", "richtig"],
-          ["Georg kennt Konstanz nicht.", "falsch"],
-          ["Das Schiff ist teuer.", "steht nicht im Text"]
+          ["Georg kennt Konstanz nicht.", "falsch", "Er kennt die Stadt gut"],
+          ["Das Schiff ist teuer.", "steht nicht im Text"],
+          ["Zwei Kaffee kosten eine Mark.", "steht nicht im Text"],
+          ["Der Friseur ist auch Musiker.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los números escritos con letras",
@@ -487,12 +499,12 @@
         "questions": [
           [
             "¿Por qué se va Hitler tan temprano?",
-            ["porque tiene que tomar el tren a Berlín", "porque está enfermo", "porque alguien le avisa del peligro"],
-            "porque tiene que tomar el tren a Berlín"
+            ["para tomar el avión a Berlín", "para tomar el tren a Berlín", "para dar otro discurso esa noche"],
+            "para tomar el tren a Berlín"
           ],
           [
             "¿Por qué no viaja en avión?",
-            ["por el mal tiempo", "porque sale muy caro", "porque el avión está roto"],
+            ["por lo caro que es", "por miedo a una bomba", "por el mal tiempo"],
             "por el mal tiempo"
           ],
           [
@@ -503,8 +515,10 @@
         ],
         "vf": [
           ["Hitler fährt mit dem Zug nach Berlin.", "richtig"],
-          ["Um zwanzig nach neun ist der Saal leer.", "falsch"],
-          ["Maria Henle kommt aus München.", "steht nicht im Text"]
+          ["Um zwanzig nach neun ist der Saal leer.", "falsch", "Über hundert Menschen sind noch da"],
+          ["Maria Henle kommt aus München.", "steht nicht im Text"],
+          ["Um zwanzig nach neun ist Hitler nicht im Saal.", "richtig"],
+          ["Die Frauen bringen Bier, und Hitler spricht.", "falsch", "Hitler spricht, und niemand bringt Bier"]
         ],
         "hunt": {
           "label": "Tocá los verbos que cambian la vocal con er (spricht, fährt, nimmt, verlässt)",
@@ -558,12 +572,12 @@
         "questions": [
           [
             "¿Qué hace sospechoso a Georg en Konstanz?",
-            ["la postal del Bürgerbräukeller", "la rodilla enferma", "el pasaje de tren"],
-            "la postal del Bürgerbräukeller"
+            ["la rodilla enferma", "la postal del salón", "el pasaje de barco"],
+            "la postal del salón"
           ],
           [
             "¿Qué lo delata en Múnich?",
-            ["la rodilla enferma", "una carta de su hermana", "el pantalón de trabajo"],
+            ["la postal del salón", "la carta a su hermana", "la rodilla enferma"],
             "la rodilla enferma"
           ],
           [
@@ -573,9 +587,11 @@
           ]
         ],
         "vf": [
-          ["Maria Henle lebt.", "falsch"],
+          ["Maria Henle lebt.", "falsch", "Auch Maria Henle ist tot"],
           ["In Berlin fragen drei Kommissare.", "richtig"],
-          ["Die Postkarte ist neu.", "steht nicht im Text"]
+          ["Die Postkarte ist neu.", "steht nicht im Text"],
+          ["Georg spricht am 8. November über die Bombe.", "falsch", "In der Nacht auf den 14. November spricht Georg"],
+          ["Der Kommissar kommt aus Berlin.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los verbos que cambian la vocal con él, ella o man (stirbt, liest, sieht, fährt, schlägt, spricht)",
@@ -631,24 +647,26 @@
         "questions": [
           [
             "¿Cómo demuestra Georg que la bomba es suya?",
-            ["la construye otra vez", "dibuja la columna", "muestra una foto del salón"],
+            ["dibuja la columna", "la construye otra vez", "muestra los relojes"],
             "la construye otra vez"
           ],
           [
             "¿Qué dicen los diarios nazis?",
-            ["que la culpa es de Inglaterra", "que Georg está loco", "que fue un accidente"],
+            ["que el plan era solo de Georg", "que la bomba la pusieron dos suizos", "que la culpa es de Inglaterra"],
             "que la culpa es de Inglaterra"
           ],
           [
             "¿Qué tiene prohibido Georg en el campo?",
-            ["hablar con otros presos", "tocar la cítara", "trabajar la madera"],
+            ["tocar música en la celda", "hablar con otros presos", "trabajar con madera"],
             "hablar con otros presos"
           ]
         ],
         "vf": [
           ["Georg darf in der Zelle Zither spielen.", "richtig"],
-          ["Georg kann die Bombe nicht noch einmal bauen.", "falsch"],
-          ["Georg will in der Zelle ein Buch lesen.", "steht nicht im Text"]
+          ["Georg kann die Bombe nicht noch einmal bauen.", "falsch", "Georg muss die Bombe noch einmal bauen, und er kann es"],
+          ["Georg will in der Zelle ein Buch lesen.", "steht nicht im Text"],
+          ["Die Nazis glauben: Ein Schreiner kann das nicht allein machen.", "richtig"],
+          ["Die Zither kommt aus Königsbronn.", "steht nicht im Text"]
         ],
         "hunt": {
           "label": "Tocá los verbos modales (will, wollen, können, muss, kann, soll, darf)",
@@ -703,24 +721,26 @@
         "questions": [
           [
             "¿Qué quiere saber la madre en 1946?",
-            ["si su hijo todavía vive", "quién vendió la bomba", "dónde está la cítara"],
+            ["quién mató a su hijo", "si su hijo todavía vive", "dónde enterraron al hijo"],
             "si su hijo todavía vive"
           ],
           [
             "¿En qué se basa Niemöller?",
-            ["en rumores del campo de concentración", "en una confesión de Georg", "en un documento de Berlín"],
-            "en rumores del campo de concentración"
+            ["en el acta de Georg", "en una carta de la madre", "en rumores del campo"],
+            "en rumores del campo"
           ],
           [
             "¿Qué pasa cada noche a las 21:20 junto a la Türkenstraße?",
-            ["se prende una luz por un minuto", "suena una campana", "se cierra una puerta"],
-            "se prende una luz por un minuto"
+            ["se prende una luz", "suena una cítara", "se lee su nombre"],
+            "se prende una luz"
           ]
         ],
         "vf": [
           ["1979 bekommt Zipperer einen Orden für seine Firma.", "richtig"],
-          ["Man kann das Licht an der Türkenstraße am Morgen sehen.", "falsch"],
-          ["Georgs Mutter will nach München fahren.", "steht nicht im Text"]
+          ["Man kann das Licht an der Türkenstraße am Morgen sehen.", "falsch", "jeden Abend um 21.20 Uhr"],
+          ["Georgs Mutter will nach München fahren.", "steht nicht im Text"],
+          ["1946 kann man Georgs Protokoll lesen.", "falsch", "Erst 1970 kann man Georgs Protokoll lesen"],
+          ["Georgs Grab ist in Dachau.", "falsch", "Georg hat kein Grab"]
         ],
         "hunt": {
           "label": "Tocá los modales y las formas de wissen y kennen",

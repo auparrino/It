@@ -39,11 +39,13 @@ WEEK = {
                     ["Der Akku *lässt sich* leicht *wechseln*.", "La batería se cambia fácilmente."],
                     ["Der Akku ist *austauschbar*.", "La batería es reemplazable."],
                 ],
-                "warn": "En castellano todo esto se resuelve con «se»: «se puede reparar», «se repara». El alemán no tiene un «se» impersonal: elegí una de estas formas, pero nunca traduzcas «se puede» como «sich kann».",
+                "warn": "En castellano todo esto se resuelve con «se»: «se puede reparar», «se repara». El alemán no tiene **una** palabra que haga todo lo del «se»: según el caso va *man*, la pasiva o una de estas formas. Nunca traduzcas «se puede» como «sich kann».",
                 "tip": "Si una oración tuya tiene *kann … werden*, probá reemplazarla por *lässt sich*: suele sonar más natural.",
                 "q": [
-                    q("*Das Gerät ist reparierbar* =", "Das Gerät kann repariert werden.", ["Das Gerät kann repariert werden.", "Das Gerät muss repariert werden.", "Das Gerät wurde repariert."]),
-                    q("«Se puede reparar» no es…", "Es kann sich reparieren.", ["Es kann sich reparieren.", "Es lässt sich reparieren.", "Man kann es reparieren."]),
+                    q("*Das Gerät ist reparierbar* =", "Das Gerät kann repariert werden.", ["Das Gerät kann repariert werden.", "Das Gerät muss repariert werden.", "Das Gerät wurde repariert."],
+                      why="*-bar* es «se puede»: *kann repariert werden*. *muss* diría que hay que arreglarlo."),
+                    q("«Se puede reparar» no es…", "Es kann sich reparieren.", ["Es kann sich reparieren.", "Es lässt sich reparieren.", "Man kann es reparieren."],
+                      why="*sich lassen*, *man kann* y *-bar* dicen «se puede». *kann sich reparieren* sería que se arregla solo."),
                 ],
             },
             {
@@ -64,8 +66,10 @@ WEEK = {
                 "warn": "Sin *sich*, *lassen* es «hacer que otro haga»: *Ich lasse das Handy reparieren* = mando a arreglar el celular. Con *sich* y una cosa como sujeto, es posibilidad: *Das Handy lässt sich reparieren* = el celular se puede arreglar.",
                 "more": ["En el Perfekt, *lassen* va en infinitivo, como los modales: *hat sich nicht öffnen lassen* (nunca «gelassen» con otro verbo)."],
                 "q": [
-                    q("Completá: *Der Fehler ___ sich leicht beheben.*", "lässt", ["lässt", "lassen", "ist"]),
-                    q("*Ich lasse das Auto reparieren* significa…", "mando a arreglar el auto", ["mando a arreglar el auto", "el auto se puede arreglar", "dejo de arreglar el auto"]),
+                    q("Completá: *Der Fehler ___ sich leicht beheben.*", "lässt", ["lässt", "lassen", "ist"],
+                      why="El sujeto es *der Fehler*, uno: *lässt sich beheben*. *ist* pediría *zu*: *ist zu beheben*."),
+                    q("*Ich lasse das Auto reparieren* significa…", "mando a arreglar el auto", ["mando a arreglar el auto", "el auto se puede arreglar", "dejo de arreglar el auto"],
+                      why="Sin *sich*, con una persona de sujeto, es encargarlo. «Se puede arreglar» es *Das Auto lässt sich reparieren*."),
                 ],
             },
             {
@@ -86,8 +90,10 @@ WEEK = {
                 ],
                 "warn": "*-bar* solo funciona con verbos que tienen objeto directo: «schlafbar» o «gehbar» no existen (salvo *begehbar*, con *be-*: transitable).",
                 "q": [
-                    q("«La campera se puede lavar»: *Die Jacke ist ___.*", "waschbar", ["waschbar", "gewaschen", "waschbare"]),
-                    q("«Los alquileres en Múnich no se pueden pagar»: *Die Mieten in München sind ___.*", "unbezahlbar", ["unbezahlbar", "unbezahlt", "bezahlbar"]),
+                    q("«La campera se puede lavar»: *Die Jacke ist ___.*", "waschbar", ["waschbar", "gewaschen", "waschbare"],
+                      why="*-bar* es «que se puede»: *waschbar*. *gewaschen* es «lavada». Y después de *ist* no lleva terminación."),
+                    q("«Los alquileres en Múnich no se pueden pagar»: *Die Mieten in München sind ___.*", "unbezahlbar", ["unbezahlbar", "unbezahlt", "bezahlbar"],
+                      why="*un-* + *-bar*: que no se puede pagar. *unbezahlt* es que todavía no se pagó."),
                 ],
             },
             {
@@ -107,8 +113,10 @@ WEEK = {
                 "warn": "Con verbos separables, *zu* va entre el prefijo y el verbo, todo junto: *zurückzuschicken, auszufüllen, einzureichen*. Nunca «zu zurückschicken».",
                 "tip": "Pensá en nuestro «a + infinitivo» de los papeles: «total a pagar», «asuntos a tratar». *Der zu zahlende Betrag* es exactamente eso.",
                 "q": [
-                    q("*Die Rechnung ist bis Freitag zu bezahlen* =", "La factura debe pagarse hasta el viernes.", ["La factura debe pagarse hasta el viernes.", "La factura fue pagada el viernes.", "La factura se pagará el viernes."]),
-                    q("Completá: *Das Formular ist bis Montag ___.* (abgeben)", "abzugeben", ["abzugeben", "zu abgeben", "abgeben"]),
+                    q("*Die Rechnung ist bis Freitag zu bezahlen* =", "La factura debe pagarse hasta el viernes.", ["La factura debe pagarse hasta el viernes.", "La factura fue pagada el viernes.", "La factura se pagará el viernes."],
+                      why="*ist … zu bezahlen* es una obligación que falta cumplir. Ya pagada sería *ist bezahlt*."),
+                    q("Completá: *Das Formular ist bis Montag ___.* (abgeben)", "abzugeben", ["abzugeben", "zu abgeben", "abgeben"],
+                      why="En un separable el *zu* va en el medio: *ab-zu-geben*."),
                 ],
             },
             {
@@ -123,8 +131,10 @@ WEEK = {
                 "warn": "*haben + zu* suena autoritario: *Sie haben pünktlich zu sein!* es una orden seca. En un mail amable, usá *müssen* o *bitte*.",
                 "more": ["*sein + zu* y *haben + zu* vuelven en la semana 49, en la lengua académica: *Es ist davon auszugehen, dass …*"],
                 "q": [
-                    q("*Sie haben die Gebühr bis Montag zu zahlen* =", "Sie müssen die Gebühr bis Montag zahlen.", ["Sie müssen die Gebühr bis Montag zahlen.", "Sie haben die Gebühr bis Montag gezahlt.", "Sie können die Gebühr bis Montag zahlen."]),
-                    q("«Queda por ver»:", "Es bleibt abzuwarten.", ["Es bleibt abzuwarten.", "Es bleibt abwarten.", "Es bleibt zu abwarten."]),
+                    q("*Sie haben die Gebühr bis Montag zu zahlen* =", "Sie müssen die Gebühr bis Montag zahlen.", ["Sie müssen die Gebühr bis Montag zahlen.", "Sie haben die Gebühr bis Montag gezahlt.", "Sie können die Gebühr bis Montag zahlen."],
+                      why="*haben + zu* es obligación, como «tener que». Ya pagado sería *haben … gezahlt*, sin *zu*."),
+                    q("«Queda por ver»:", "Es bleibt abzuwarten.", ["Es bleibt abzuwarten.", "Es bleibt abwarten.", "Es bleibt zu abwarten."],
+                      why="*abwarten* se separa: *abzuwarten*. *Es bleibt* + *zu* es «queda por»."),
                 ],
             },
             {
@@ -142,8 +152,10 @@ WEEK = {
                 ],
                 "warn": "*Wenn man einen Mangel findet, sollte er …* está mal: después de *man*, otra vez *man*. Y nuestro «uno» o el «vos» genérico («si comprás online, tenés derecho…») también se traducen con *man*.",
                 "q": [
-                    q("Completá: *Das Geschäft muss ___ das Geld erstatten.*", "einem", ["einem", "man", "einen"]),
-                    q("Completá: *Wenn man einen Mangel findet, sollte ___ ihn melden.*", "man", ["man", "er", "es"]),
+                    q("Completá: *Das Geschäft muss ___ das Geld erstatten.*", "einem", ["einem", "man", "einen"],
+                      why="Al que le devuelven va en dativo, y *man* no tiene: se usa *einem*. *einen* es el acusativo."),
+                    q("Completá: *Wenn man einen Mangel findet, sollte ___ ihn melden.*", "man", ["man", "er", "es"],
+                      why="*man* se retoma con *man*. Con *er* parecería que habla de otra persona."),
                 ],
             },
             {
@@ -162,8 +174,10 @@ WEEK = {
                 ],
                 "warn": "*sein + zu* es ambiguo: *Das Gerät ist zu reparieren* puede ser «se puede reparar» o «hay que repararlo». Si querés ser claro, usá *lässt sich* (posibilidad) o *muss … werden* (obligación).",
                 "q": [
-                    q("¿Cuál **no** equivale a *Das Gerät kann repariert werden*?", "Das Gerät muss repariert werden.", ["Das Gerät muss repariert werden.", "Das Gerät lässt sich reparieren.", "Das Gerät ist reparierbar."]),
-                    q("*Das Buch verkauft sich gut* =", "El libro se vende bien.", ["El libro se vende bien.", "El libro tiene que venderse.", "El libro fue vendido."]),
+                    q("¿Cuál **no** equivale a *Das Gerät kann repariert werden*?", "Das Gerät muss repariert werden.", ["Das Gerät muss repariert werden.", "Das Gerät lässt sich reparieren.", "Das Gerät ist reparierbar."],
+                      why="*muss* es que hay que arreglarlo. *lässt sich* y *-bar* dicen, como *kann*, que se puede."),
+                    q("*Das Buch verkauft sich gut* =", "El libro se vende bien.", ["El libro se vende bien.", "El libro tiene que venderse.", "El libro fue vendido."],
+                      why="El sujeto es el libro y hay *sich*: es nuestro «se vende». No dice que haya que venderlo."),
                 ],
             },
         ],
@@ -204,7 +218,7 @@ WEEK = {
         cz(0, "Escribí el sufijo (se puede rescindir).", "Der Vertrag ist jederzeit künd___.", "bar", note="*kündbar* = rescindible."),
         ty(0, "Reescribí con *sich lassen*.", "Der Preis kann nicht geändert werden.", "Der Preis lässt sich nicht ändern.", note="*kann nicht … werden* → *lässt sich nicht* + infinitivo."),
         ty(0, "Reescribí con un adjetivo en *-bar*.", "Man kann den Kundenservice telefonisch erreichen.", "Der Kundenservice ist telefonisch erreichbar.", note="*erreichen → erreichbar*."),
-        tr(0, "Eso se puede hacer.", "Das lässt sich machen.", ["Das lässt sich machen.", "Das ist machbar.", "Das kann man machen.", "Das kann gemacht werden."], "*Das lässt sich machen*: la frase de la semana."),
+        tr(0, "Eso se puede hacer.", "Das lässt sich machen.", ["Das lässt sich machen.", "Das ist machbar.", "Das kann man machen.", "Das kann gemacht werden.", "Das ist zu machen."], "*Das lässt sich machen*: la frase de la semana."),
         tr(0, "La batería no se puede cambiar.", "Der Akku lässt sich nicht wechseln.", ["Der Akku lässt sich nicht wechseln.", "Die Batterie lässt sich nicht wechseln.", "Der Akku lässt sich nicht austauschen.", "Die Batterie lässt sich nicht austauschen.", "Der Akku ist nicht austauschbar.", "Die Batterie ist nicht austauschbar.", "Man kann den Akku nicht wechseln.", "Man kann die Batterie nicht wechseln.", "Der Akku kann nicht gewechselt werden.", "Die Batterie kann nicht gewechselt werden."], "«No se puede» = *lässt sich nicht*, *ist nicht …bar* o *man kann nicht*."),
         # parte 1 — sein + zu, es gilt zu, haben + zu
         ch(1, "¿Qué significa?", "Die Rechnung ist bis Freitag zu bezahlen.", "La factura debe pagarse hasta el viernes.", ["La factura debe pagarse hasta el viernes.", "La factura se puede pagar el viernes.", "La factura fue pagada el viernes."], "En normas y facturas, *sein + zu* = obligación."),
@@ -220,7 +234,7 @@ WEEK = {
         ty(1, "Reescribí con *sein + zu*.", "Der Antrag muss bis Ende Mai eingereicht werden.", "Der Antrag ist bis Ende Mai einzureichen.", note="*einreichen → einzureichen*; *muss … werden* → *ist … zu*."),
         ty(1, "Reescribí con *sein + zu*.", "Das Problem kann leicht gelöst werden.", "Das Problem ist leicht zu lösen.", note="Posibilidad con *leicht*: *ist leicht zu lösen*."),
         ty(1, "Reescribí con *sein + zu*.", "Man muss den Kassenbon aufbewahren.", "Der Kassenbon ist aufzubewahren.", note="El objeto pasa a sujeto; *aufbewahren → aufzubewahren*."),
-        tr(1, "Eso no se puede creer.", "Das ist nicht zu glauben.", ["Das ist nicht zu glauben.", "Das kann man nicht glauben.", "Das ist kaum zu glauben."], "*nicht zu* + infinitivo = no se puede."),
+        tr(1, "Eso no se puede creer.", "Das ist nicht zu glauben.", ["Das ist nicht zu glauben.", "Das kann man nicht glauben.", "Das ist kaum zu glauben.", "Das kann man kaum glauben."], "*nicht zu* + infinitivo = no se puede."),
         tr(1, "El formulario debe firmarse.", "Das Formular ist zu unterschreiben.", ["Das Formular ist zu unterschreiben.", "Das Formular muss unterschrieben werden.", "Man muss das Formular unterschreiben.", "Das Formular ist zu unterzeichnen.", "Das Formular muss unterzeichnet werden."], "*unterschreiben* es inseparable: *zu unterschreiben*, separado."),
         li(1, "die Gewährleistung", ["die Gewährleistung", "die Gewährung", "die Gewöhnung"], "*die Gewährleistung* = la garantía legal que da la ley."),
         # parte 2 — man, reflexivo pasivo, elegir
@@ -252,7 +266,7 @@ WEEK = {
         di(0, "Die neue Jacke lässt sich mit kaltem Wasser waschen.", note="*mit kaltem Wasser*: sin artículo, el adjetivo carga la marca del dativo, *-em*. *die neue Jacke*: después de *die*, solo *-e*."),
         di(2, "Das Geschäft muss einem den ganzen Kaufpreis erstatten.", note="*einem*: dativo de *man*. *den ganzen Kaufpreis*: acusativo masculino, *-en* en el artículo y en el adjetivo. Las dos terminaciones casi no se oyen."),
         # repaso intercalado
-        cz(2, "Escribí el artículo.", "Ich habe die Rechnung in ___ Schublade gelegt. (en el cajón de siempre: die Schublade)", "die", note="Repaso (semana 14): *legen* es poner, con destino (¿adónde?): acusativo, *in die Schublade*. Si dijeras dónde está (*liegen*), sería *in der Schublade*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Ich habe die Rechnung in ___ Schublade gelegt. (en el cajón de siempre: die Schublade)", "die", note="Repaso (semana 14): *legen* es poner, con destino (¿adónde?): acusativo, *in die Schublade*. Si dijeras dónde está (*liegen*), sería *in der Schublade*."),
         tr(2, "El paquete llegó ayer, pero ya lo devolví.", "Das Paket ist gestern angekommen, aber ich habe es schon zurückgeschickt.", [a + b for a in ("Das Paket ist gestern angekommen, aber ", "Das Paket ist gestern gekommen, aber ", "Das Paket kam gestern an, aber ", "Gestern ist das Paket angekommen, aber ") for b in ("ich habe es schon zurückgeschickt.", "ich habe es bereits zurückgeschickt.", "ich habe es schon zurückgegeben.")], "Repaso (semanas 11-12): *ankommen* (llegar) es cambio de lugar y va con *sein*; *zurückschicken* tiene objeto y va con *haben*. En castellano los dos llevan «haber»."),
         cz(2, "Escribí *weil*, *denn* o *deshalb*.", "Ich habe den Drucker zurückgeschickt, ___ er sich nicht reparieren ließ.", "weil", note="Repaso (semana 18): el verbo conjugado (*ließ*) está al final, así que va *weil*. Con *denn* el orden sería normal (*denn er ließ sich nicht reparieren*), y con *deshalb*, el verbo justo después."),
         cz(1, "Escribí *wurde* o *würde*.", "Das Gerät ___ letzte Woche repariert, aber es funktioniert schon wieder nicht.", "wurde", note="Repaso (semana 27): pasiva en pasado = *wurde* + participio (fue reparado). *würde* (con *ü*) es condicional: «se repararía». En el habla rápida la diéresis casi no se oye, pero cambia todo."),

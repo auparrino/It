@@ -183,14 +183,14 @@
       "La voglia di sapere cosa succede agli altri"
      ],
      [
-      "Che cosa trova paradossale l'autore riguardo ai giovani partiti?",
+      "Che cosa rimprovera don Franco allo struscio di oggi?",
       [
-       "Non partecipano più allo struscio d'estate",
-       "Vorrebbero portare lo struscio in città",
-       "Difendono un rito che prima trovavano noioso",
-       "Preferiscono il lungomare alla piazza"
+       "Che comincia troppo tardi, dopo la messa",
+       "Che i giovani non salutano più nessuno",
+       "Che molti ci vanno soprattutto per fotografarsi",
+       "Che i bar tengono la musica troppo alta"
       ],
-      "Difendono un rito che prima trovavano noioso"
+      "Che molti ci vanno soprattutto per fotografarsi"
      ],
      [
       "Che cosa intende l'autore con «una storia su Instagram non sostituisce l'incontro, ma lo prolunga»?",
@@ -220,7 +220,8 @@
      ],
      [
       "Rosaria ha cominciato a fare lo struscio da adulta.",
-      "falso"
+      "falso",
+      "lo fa regolarmente da quando era ragazzina"
      ],
      [
       "Luca pensa di tornare a vivere a Casalbianco.",
@@ -228,7 +229,8 @@
      ],
      [
       "Don Franco approva il modo in cui si passeggia oggi.",
-      "falso"
+      "falso",
+      "osserva con una certa amarezza che lo struscio è diventato anche una vetrina"
      ],
      [
       "Il bar principale della piazza resta aperto fino a mezzanotte.",
@@ -646,7 +648,8 @@
      ],
      [
       "Secondo l'autore, l'iniziativa è stata un fallimento completo.",
-      "falso"
+      "falso",
+      "sarebbe ingiusto parlare di un fallimento"
      ],
      [
       "L'autore ha visitato di persona alcuni borghi.",
@@ -658,7 +661,8 @@
      ],
      [
       "Chi compra una casa a un euro non ha alcun obbligo.",
-      "falso"
+      "falso",
+      "chi la compra si impegna di solito a ristrutturarla entro pochi anni"
      ]
     ],
     "hunt": {
@@ -1018,14 +1022,14 @@
       "non dipende solo dalla pedonalizzazione"
      ],
      [
-      "Qual è stato, per l'autore, l'errore principale del Comune?",
+      "Com'è andata a bar, gelaterie e librerie?",
       [
-       "Non aver ascoltato le associazioni dei commercianti",
-       "Aver chiuso il centro durante l'inverno",
-       "Non aver pensato ai residenti che non guidano",
-       "Aver speso troppo denaro per le navette"
+       "Hanno chiuso quasi tutti in pochi mesi",
+       "Hanno guadagnato meno dei negozi storici",
+       "Sembra che ne abbiano approfittato",
+       "Hanno chiesto di riaprire le strade alle auto"
       ],
-      "Non aver pensato ai residenti che non guidano"
+      "Sembra che ne abbiano approfittato"
      ],
      [
       "Nel testo, «a denti stretti» significa…",
@@ -1055,7 +1059,8 @@
      ],
      [
       "Il servizio di navette è partito insieme alla chiusura del centro.",
-      "falso"
+      "falso",
+      "è arrivato solo a marzo, dopo mesi di proteste"
      ],
      [
       "L'assessore ha dato le dimissioni.",
@@ -1067,7 +1072,8 @@
      ],
      [
       "L'autore è contrario alla pedonalizzazione.",
-      "falso"
+      "falso",
+      "penso … che la decisione sia stata giusta"
      ]
     ],
     "hunt": {
@@ -1401,14 +1407,14 @@
       "Un documentario moralista che la colpevolizzasse"
      ],
      [
-      "Perché, secondo la serie, la notizia falsa si è diffusa così in fretta?",
+      "Che cosa ammette oggi la giornalista che rilanciò la notizia?",
       [
-       "Perché l'aveva diffusa un politico molto noto",
-       "Perché i telegiornali nazionali l'avevano confermata",
-       "Perché sembrava banale e nessuno la controllava",
-       "Perché il sindaco non l'aveva mai smentita"
+       "Che il post l'aveva scritto proprio lei, per scherzo",
+       "Che il sindaco le aveva mentito",
+       "Che avrebbe voluto essere fermata da qualcuno",
+       "Che rifarebbe tutto allo stesso modo"
       ],
-      "Perché sembrava banale e nessuno la controllava"
+      "Che avrebbe voluto essere fermata da qualcuno"
      ],
      [
       "Quale personaggio sembra commuovere di più l'autrice?",
@@ -1448,7 +1454,8 @@
      ],
      [
       "Secondo la regista, la bugia ha un solo colpevole.",
-      "falso"
+      "falso",
+      "Ventura non cerca un colpevole unico"
      ],
      [
       "Il ragazzo di Caserta è stato denunciato.",
@@ -1460,7 +1467,8 @@
      ],
      [
       "Per l'autrice la quarta puntata è la meno riuscita.",
-      "falso"
+      "falso",
+      "Nella quarta puntata, la più riuscita"
      ]
     ],
     "hunt": {
@@ -1818,14 +1826,14 @@
       "Come una carriera lineare fino a diventare socia"
      ],
      [
-      "Che cosa ha fatto scattare la decisione di Laura?",
+      "Come passa oggi i pomeriggi Laura?",
       [
-       "Un litigio violento con il suo capo",
-       "Aver perso un momento importante in famiglia",
-       "Un esaurimento dovuto allo stress",
-       "La proposta di un'amica di aprire un'azienda agricola"
+       "Munge le capre insieme ai suoi soci",
+       "Fa le consegne ai ristoranti della zona",
+       "Prepara i formaggi in laboratorio",
+       "Segue ancora le cause dei vecchi clienti"
       ],
-      "Aver perso un momento importante in famiglia"
+      "Fa le consegne ai ristoranti della zona"
      ],
      [
       "Come hanno reagito all'inizio i genitori di Laura?",
@@ -1865,7 +1873,8 @@
      ],
      [
       "Il capo di Laura approvava la sua scelta.",
-      "falso"
+      "falso",
+      "Il mio capo mi ha detto che avrei rovinato una carriera brillante"
      ],
      [
       "Oggi il caseificio ha alcuni dipendenti.",
@@ -1873,7 +1882,8 @@
      ],
      [
       "Laura ha aperto il caseificio insieme a dei soci.",
-      "falso"
+      "falso",
+      "Cominciare da sola è stato un errore"
      ],
      [
       "A Laura manca lo stipendio di una volta.",
@@ -2264,14 +2274,14 @@
       "Sembra intuire subito il motivo della visita"
      ],
      [
-      "Che cosa scopre il narratore sul «mare» del nonno?",
+      "Che fine ha fatto la casa dei Mancuso?",
       [
-       "Era un lago vicino al paese",
-       "Era un'invenzione della madre",
-       "Erano luci lontane nella pianura",
-       "Si vedeva davvero dalla cucina"
+       "È stata venduta a Nunziata",
+       "È diventata il bar del paese",
+       "È crollata dopo un terremoto",
+       "È rimasta chiusa, con la porta verde"
       ],
-      "Erano luci lontane nella pianura"
+      "È crollata dopo un terremoto"
      ],
      [
       "Quale ipotesi fa il narratore sul mancato ritorno del nonno?",
@@ -2301,7 +2311,8 @@
      ],
      [
       "La casa dei Mancuso esiste ancora.",
-      "falso"
+      "falso",
+      "la casa dei Mancuso era crollata dopo un terremoto"
      ],
      [
       "Il narratore è tornato a Pietrafonda l'estate successiva.",
@@ -2313,7 +2324,8 @@
      ],
      [
       "Il narratore arriva in paese in primavera.",
-      "falso"
+      "falso",
+      "Arrivai a Pietrafonda un pomeriggio di ottobre"
      ]
     ],
     "hunt": {
@@ -2649,14 +2661,14 @@
       "Scegliere tra sicurezza a casa e carriera altrove"
      ],
      [
-      "Come è cambiato nel tempo il punto di vista di Anna?",
+      "Come vedeva Anna la carriera, vent'anni fa?",
       [
-       "Oggi è più favorevole alla carriera",
-       "Oggi è più prudente di un tempo",
-       "Non ha mai cambiato idea sul tema",
-       "Oggi pensa che partire sia sempre un errore"
+       "Come un rischio da evitare",
+       "Come una scala da salire in fretta",
+       "Come un dovere verso i genitori",
+       "Come una cosa meno importante dell'amore"
       ],
-      "Oggi è più prudente di un tempo"
+      "Come una scala da salire in fretta"
      ],
      [
       "Perché Anna consiglia di fare domande all'azienda?",
@@ -2679,14 +2691,14 @@
       "Esprime un rimpianto suo, non un criterio"
      ],
      [
-      "Qual è il messaggio finale della rubrica?",
+      "Che cosa pensa Anna del contratto di due anni?",
       [
-       "Conta decidere con consapevolezza, non per paura",
-       "È sempre meglio partire da giovani",
-       "È sempre meglio restare vicino alla propria famiglia",
-       "Bisogna seguire il parere dei genitori"
+       "Che non è né una condanna né una garanzia",
+       "Che vale più di un posto fisso a Bari",
+       "Che Giorgia dovrebbe rifiutarlo subito",
+       "Che nasconde quasi certamente una truffa"
       ],
-      "Conta decidere con consapevolezza, non per paura"
+      "Che non è né una condanna né una garanzia"
      ]
     ],
     "vf": [
@@ -2696,7 +2708,8 @@
      ],
      [
       "L'offerta di Milano è a tempo indeterminato.",
-      "falso"
+      "falso",
+      "Il problema è che il contratto è di due anni"
      ],
      [
       "Il fidanzato di Giorgia ha ricevuto un'offerta a Milano.",
@@ -2708,7 +2721,8 @@
      ],
      [
       "Secondo Anna, i genitori di Giorgia hanno già bisogno di assistenza quotidiana.",
-      "falso"
+      "falso",
+      "se avessero davvero bisogno di assistenza quotidiana, la situazione sarebbe diversa"
      ]
     ],
     "hunt": {
@@ -3145,7 +3159,8 @@
      ],
      [
       "Secondo il testo, le amicizie adulte sono sempre più superficiali.",
-      "falso"
+      "falso",
+      "Le amicizie adulte, quando sopravvivono, sono spesso più profonde"
      ],
      [
       "Verdi ha perso molti amici dopo essersi sposato.",
@@ -3157,11 +3172,12 @@
      ],
      [
       "Il testo sostiene che i messaggi vocali distruggono l'amicizia.",
-      "falso"
+      "falso",
+      "accettare che un'amicizia possa vivere anche di messaggi vocali"
      ]
     ],
     "hunt": {
-     "label": "Tocá los pronombres relativos cui, il quale / la quale y chi",
+     "label": "Tocá los pronombres relativos, menos che",
      "targets": [
       "cui",
       "quale",
@@ -3640,7 +3656,8 @@
      ],
      [
       "I dati del monitoraggio vengono pubblicati una volta all'anno.",
-      "falso"
+      "falso",
+      "i dati vengono pubblicati ogni tre mesi"
      ],
      [
       "Il progetto è stato finanziato in gran parte dall'Unione europea.",
@@ -3648,7 +3665,8 @@
      ],
      [
       "Secondo gli esperti, il modello di Vallombra va applicato così com'è a qualsiasi lago.",
-      "falso"
+      "falso",
+      "Un lago piccolo … non va confuso con un grande bacino"
      ],
      [
       "Oggi è di nuovo permesso fare il bagno nel lago.",
@@ -4072,7 +4090,8 @@
     "vf": [
      [
       "L'autore rimpiange i centri storici degli anni Settanta.",
-      "falso"
+      "falso",
+      "sarebbe ipocrita rimpiangere i centri storici degli anni Settanta"
      ],
      [
       "In alcune scuole del centro si parla già di accorpamenti.",
@@ -4088,7 +4107,8 @@
      ],
      [
       "Per l'autore il turismo non porta alcun beneficio economico.",
-      "falso"
+      "falso",
+      "Si dice spesso che il turismo porta ricchezza, ed è vero"
      ]
     ],
     "hunt": {
@@ -4590,7 +4610,8 @@
      ],
      [
       "Il marito di Teresa sapeva per chi aveva votato la moglie.",
-      "falso"
+      "falso",
+      "lei rispose che era una cosa sua"
      ],
      [
       "Rosa votò per la monarchia.",
@@ -4598,7 +4619,8 @@
      ],
      [
       "Il seggio si trovava nella chiesa del paese.",
-      "falso"
+      "falso",
+      "Il seggio era stato allestito nella scuola elementare"
      ],
      [
       "Il narratore conserva ancora il certificato elettorale della nonna.",
@@ -4998,14 +5020,14 @@
       "Il paese si svuotava e rischiava di perdere i servizi"
      ],
      [
-      "Da quale osservazione è nata l'idea della sindaca?",
+      "Come sono state date le case ai nuovi abitanti?",
       [
-       "I proprietari all'estero volevano vendere subito",
-       "Gli anziani del paese chiedevano più compagnia",
-       "Molte case erano vuote mentre i giovani cercavano casa",
-       "La Regione offriva fondi per ristrutturare"
+       "Vendute a un euro, senza nessuna condizione",
+       "Regalate alle famiglie con figli piccoli",
+       "In affitto a poco, con l'impegno di ristrutturarle",
+       "Prestate soltanto per i mesi invernali"
       ],
-      "Molte case erano vuote mentre i giovani cercavano casa"
+      "In affitto a poco, con l'impegno di ristrutturarle"
      ],
      [
       "Che cosa pensa la sindaca degli anziani che si opponevano?",
@@ -5045,7 +5067,8 @@
      ],
      [
       "Il Comune ha regalato le case ai nuovi residenti.",
-      "falso"
+      "falso",
+      "il Comune non aveva regalato niente"
      ],
      [
       "La traduttrice è arrivata a Roccavecchia da Milano.",
@@ -5057,7 +5080,8 @@
      ],
      [
       "L'illustratrice sostiene che vivere a Roccavecchia sia facile.",
-      "falso"
+      "falso",
+      "ci ha pregato di non scrivere che è tutto facile"
      ]
     ],
     "hunt": {
@@ -5474,11 +5498,11 @@
       "Qual è stato il problema delle traduzioni fatte a Buenos Aires?",
       [
        "Erano piene di errori di ortografia",
-       "Da sole non bastavano, serviva un passaggio in Italia",
+       "Mancava un passaggio in Italia",
        "Erano costate più di quelle italiane",
        "La commissione le aveva smarrite"
       ],
-      "Da sole non bastavano, serviva un passaggio in Italia"
+      "Mancava un passaggio in Italia"
      ],
      [
       "Qual è il tono generale dell'articolo?",
@@ -5498,7 +5522,8 @@
      ],
      [
       "Il vigile aveva avvisato l'autore del giorno del controllo.",
-      "falso"
+      "falso",
+      "Nessuno mi aveva detto quando sarebbe venuto"
      ],
      [
       "L'autore lavora già in uno studio di architettura torinese.",
@@ -5506,7 +5531,8 @@
      ],
      [
       "Secondo l'autore, la prima risposta negativa è quasi sempre definitiva.",
-      "falso"
+      "falso",
+      "spesso è la risposta di quel giorno, non quella definitiva"
      ],
      [
       "Alla fine la laurea dell'autore è stata riconosciuta.",
@@ -5933,14 +5959,14 @@
       "Una stufetta elettrica lasciata accesa"
      ],
      [
-      "Che cosa vuole sottolineare Loredana?",
+      "Che cosa ricorda soprattutto l'infermiere?",
       [
-       "Che i soccorsi sono arrivati troppo tardi",
-       "Che l'emergenza ha fatto nascere una solidarietà insolita",
-       "Che l'anziano non dovrebbe vivere da solo",
-       "Che nel palazzo tutti si conoscono bene da anni"
+       "Le urla della gente in strada",
+       "Il buio che c'era nel corridoio",
+       "Il freddo di quella notte",
+       "Il rumore dei vetri rotti"
       ],
-      "Che l'emergenza ha fatto nascere una solidarietà insolita"
+      "Il buio che c'era nel corridoio"
      ]
     ],
     "vf": [
@@ -5950,7 +5976,8 @@
      ],
      [
       "I due soccorritori hanno trovato l'anziano svenuto in camera da letto.",
-      "falso"
+      "falso",
+      "I due hanno trovato l'anziano seduto per terra nel corridoio"
      ],
      [
       "Samuele conosceva già l'anziano prima dell'incendio.",
@@ -5958,7 +5985,8 @@
      ],
      [
       "L'anziano è ancora ricoverato in ospedale.",
-      "falso"
+      "falso",
+      "è stato dimesso ieri pomeriggio"
      ],
      [
       "Il sindaco incontrerà Samuele la settimana prossima.",
@@ -6419,14 +6447,14 @@
       "Analizzare il burocratese: cause, costi, rimedi"
      ],
      [
-      "Perché, secondo Calvino, si usa l'antilingua?",
+      "Che cosa mostra l'avviso appeso nell'atrio?",
       [
-       "Perché la legge obbliga a usare certe formule",
-       "Per farsi capire meglio dai cittadini stranieri",
-       "Perché i brigadieri non conoscono l'italiano",
-       "Per paura delle parole concrete, che sembrano meno serie"
+       "Che gli uffici pubblici chiudono sempre il pomeriggio",
+       "Che i cittadini non leggono mai gli avvisi",
+       "Che una frase breve perde sempre informazioni",
+       "Che si può dire la stessa cosa con molte meno parole"
       ],
-      "Per paura delle parole concrete, che sembrano meno serie"
+      "Che si può dire la stessa cosa con molte meno parole"
      ],
      [
       "Che cosa intende l'autore quando dice che con il soggetto sparisce «la responsabilità»?",
@@ -6466,11 +6494,13 @@
      ],
      [
       "Secondo l'autore, il burocratese è un fenomeno nato negli ultimi anni.",
-      "falso"
+      "falso",
+      "Il fenomeno non è nuovo"
      ],
      [
       "Tutte le amministrazioni italiane ormai si attengono alle guide alla scrittura chiara.",
-      "falso"
+      "falso",
+      "Molti uffici si sono attenuti alle nuove indicazioni per qualche mese, per poi tornare alle vecchie abitudini"
      ],
      [
       "L'autore lavora come consulente linguistico per un Comune.",
@@ -6873,14 +6903,14 @@
       "Insegnare a valutare le notizie scientifiche"
      ],
      [
-      "Secondo l'autore, come nasce spesso una notizia scientifica esagerata?",
+      "Perché conviene aspettare prima di credere a uno studio?",
       [
-       "Da ricercatori che inventano i dati",
-       "Da siti che copiano notizie straniere",
-       "Da una serie di semplificazioni di uno studio vero",
-       "Da lettori che non leggono gli articoli"
+       "Perché le riviste serie pubblicano sempre tardi",
+       "Perché i giornalisti prima correggono gli errori",
+       "Perché servono altri studi che lo confermino",
+       "Perché l'azienda che paga deve approvarlo"
       ],
-      "Da una serie di semplificazioni di uno studio vero"
+      "Perché servono altri studi che lo confermino"
      ],
      [
       "Perché uno studio sui topi non basta, secondo il testo?",
@@ -6916,7 +6946,8 @@
     "vf": [
      [
       "Secondo l'autore, uno studio finanziato da un'azienda è sempre falso.",
-      "falso"
+      "falso",
+      "Essere finanziati da un'azienda non rende automaticamente falsa una ricerca"
      ],
      [
       "Per l'autore, un singolo studio è un indizio e non una prova.",
@@ -6928,7 +6959,8 @@
      ],
      [
       "Secondo l'articolo, per giudicare uno studio bisogna essere esperti di statistica.",
-      "falso"
+      "falso",
+      "Non occorre saper calcolare le statistiche"
      ],
      [
       "L'autore attribuisce una parte di responsabilità anche ai giornalisti e alle università.",
@@ -7324,14 +7356,14 @@
       "Raccontare dall'interno il lavoro e il senso del laboratorio"
      ],
      [
-      "Perché i laboratori si trovano sotto la montagna?",
+      "Perché tante università lavorano insieme nei laboratori?",
       [
-       "Per proteggere gli strumenti dai terremoti",
-       "Perché lo spazio in superficie era troppo costoso",
-       "Perché la roccia ferma quasi tutti i raggi cosmici",
-       "Per non disturbare il traffico dell'autostrada"
+       "Perché lo impone una legge dell'Unione europea",
+       "Perché in Italia non ci sono abbastanza fisici",
+       "Perché gli esperimenti costano troppo per un solo paese",
+       "Perché ogni gruppo vuole controllare gli altri"
       ],
-      "Perché la roccia ferma quasi tutti i raggi cosmici"
+      "Perché gli esperimenti costano troppo per un solo paese"
      ],
      [
       "L'episodio del rame scartato serve a mostrare…",
@@ -7371,7 +7403,8 @@
      ],
      [
       "Chiara lavora alla ricerca della materia oscura.",
-      "falso"
+      "falso",
+      "Altri gruppi, lavorando nelle sale accanto, danno la caccia alla materia oscura"
      ],
      [
       "Davide vorrebbe lasciare il laboratorio dopo il dottorato.",
@@ -7830,7 +7863,8 @@
      ],
      [
       "Beppe consiglia di usare «fregarsene» con il capo per sembrare sinceri.",
-      "falso"
+      "falso",
+      "Fregarsene, per esempio, è molto espressivo ma poco diplomatico"
      ],
      [
       "La vicina di Beppe ha appena perso il lavoro.",
@@ -7838,7 +7872,8 @@
      ],
      [
       "Secondo Beppe, a Julián servirà di più il passato remoto di questi verbi.",
-      "falso"
+      "falso",
+      "ti servono più del passato remoto"
      ],
      [
       "Julián ha già usato «me la cavo» con i suoi colleghi.",
@@ -8218,14 +8253,14 @@
       "Perché si usano tanti diminutivi e come scegliere il suffisso"
      ],
      [
-      "Secondo la professoressa, chi al bar chiede «un caffettino»…",
+      "Secondo la professoressa, come si sceglie tra «gattino» e «gattetto»?",
       [
-       "vuole una tazza più piccola del solito",
-       "sta chiedendo con cortesia",
-       "preferisce un caffè più leggero",
-       "sta scherzando con il barista"
+       "Dipende da quanto è grande l'animale",
+       "Non c'è una regola: conta soprattutto l'uso",
+       "Con i nomi maschili va sempre -ino",
+       "Vanno bene tutti e due, a piacere"
       ],
-      "sta chiedendo con cortesia"
+      "Non c'è una regola: conta soprattutto l'uso"
      ],
      [
       "In quale caso il diminutivo può risultare offensivo?",
@@ -8265,7 +8300,8 @@
      ],
      [
       "Secondo la professoressa, «attimino» è accettato anche dai puristi.",
-      "falso"
+      "falso",
+      "fa inorridire i puristi"
      ],
      [
       "Il suffisso -one può rendere maschile un nome femminile.",
@@ -8277,7 +8313,8 @@
      ],
      [
       "Il fumetto si chiama così perché è un libro di piccole dimensioni.",
-      "falso"
+      "falso",
+      "il nome viene dalle nuvolette che contengono le battute dei personaggi"
      ]
     ],
     "hunt": {
@@ -8732,7 +8769,8 @@
     "vf": [
      [
       "Federica vive attualmente da sola in un monolocale.",
-      "falso"
+      "falso",
+      "oggi divide con altre due ragazze un trilocale in periferia"
      ],
      [
       "Il numero di alloggi turistici è più che triplicato in cinque anni.",
@@ -8748,7 +8786,8 @@
      ],
      [
       "Per sfrattare un inquilino moroso servono in media dodici mesi.",
-      "falso"
+      "falso",
+      "per sfrattarlo servono in media diciotto mesi"
      ]
     ],
     "hunt": {
@@ -9208,11 +9247,13 @@
     "vf": [
      [
       "Teresa a scuola poteva parlare liberamente in dialetto.",
-      "falso"
+      "falso",
+      "A Teresa, il dialetto, a scuola glielo avevano proibito"
      ],
      [
       "Giorgia parla il dialetto in modo fluente.",
-      "falso"
+      "falso",
+      "Non lo parlo bene"
      ],
      [
       "Marta Colonna insegna in un'università del Nord.",
@@ -9228,7 +9269,7 @@
      ]
     ],
     "hunt": {
-     "label": "Tocá los pronombres combinados o apostrofados que retoman un elemento dislocado (A Teresa, il dialetto, glielo…; il dialetto l'hanno…)",
+     "label": "Tocá los pronombres combinados o con apóstrofo que retoman lo que se dijo adelante",
      "targets": [
       "glielo",
       "l'ho",
@@ -9748,7 +9789,8 @@
     "vf": [
      [
       "Secondo l'autore, la proposta è del tutto nuova nel dibattito italiano.",
-      "falso"
+      "falso",
+      "una proposta che, periodicamente, riaffiora"
      ],
      [
       "L'autore suggerisce di cominciare dalle elezioni amministrative.",
@@ -10172,14 +10214,14 @@
       "Scegliere tra fedeltà alla lettera e fedeltà all'effetto"
      ],
      [
-      "Perché tradurre «esito» con «éxito» sarebbe grave nel caso di Levi?",
+      "Perché tradurre Calvino è «come camminare su un filo»?",
       [
-       "Perché Levi odiava le parole di origine spagnola",
-       "Perché l'editore italiano non accetterebbe mai quella scelta",
-       "Perché attribuirebbe al testo un ottimismo che non ha",
-       "Perché «éxito» in spagnolo è una parola rara"
+       "Perché le sue frasi sono lunghissime e difficili",
+       "Perché i suoi libri non hanno una vera trama",
+       "Perché una parola troppo pesante rompe l'incanto",
+       "Perché usa molte parole del dialetto ligure"
       ],
-      "Perché attribuirebbe al testo un ottimismo che non ha"
+      "Perché una parola troppo pesante rompe l'incanto"
      ],
      [
       "Nell'ultimo paragrafo, qual è l'atteggiamento dell'autrice verso i falsi amici?",
@@ -10199,7 +10241,8 @@
      ],
      [
       "Nel Sistema periodico ogni capitolo porta il nome di una città.",
-      "falso"
+      "falso",
+      "ogni capitolo porta il nome di un elemento chimico"
      ],
      [
       "L'autrice ha tradotto in spagnolo tutti e quattro gli autori citati.",
@@ -10207,7 +10250,8 @@
      ],
      [
       "Secondo l'autrice, in spagnolo «éxito» può indicare anche un risultato negativo.",
-      "falso"
+      "falso",
+      "in spagnolo éxito indica soltanto un risultato positivo"
      ],
      [
       "Anche il professore di Buenos Aires era un traduttore.",
@@ -10641,7 +10685,8 @@
      ],
      [
       "Durante la sperimentazione la produzione è leggermente diminuita.",
-      "falso"
+      "falso",
+      "La produzione non solo non è diminuita, ma è cresciuta"
      ],
      [
       "Luca usa il venerdì libero anche per seguire un corso serale.",
@@ -10649,7 +10694,8 @@
      ],
      [
       "Tutti i reparti hanno applicato la settimana corta senza difficoltà.",
-      "falso"
+      "falso",
+      "in un reparto, quello della manutenzione, la gestione delle urgenze si è rivelata più complicata del previsto"
      ],
      [
       "Sara ha chiesto di tornare all'orario di cinque giorni.",

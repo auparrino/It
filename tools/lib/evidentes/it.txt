@@ -1,0 +1,8 @@
+# Palabras de los casos que un rioplatense lee sin ayuda: iguales o casi iguales
+# al castellano.  Las usa tools/lib/test_norma43.py: no hace falta glosarlas.
+# Los tratos y los cargos
+ingegner professor cavalier don capitano eccellenza eminenza contessa
+# El resto
+papa onore sala attenti monarchica accuso grandissimo comando
+# Los nombres propios
+Elvira

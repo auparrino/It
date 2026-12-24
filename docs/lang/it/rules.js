@@ -281,6 +281,8 @@
        (parlerò ≠ parlero): a missing or different accent is «quasi», never
        a silent pass (no strictMarks). */
     grade: {},
+    /* Lo mismo dicho en otro orden (juez.js): «Ancora non ho trovato» = «Non ho ancora trovato». */
+    varia: [[/^ancora non (\S+)/i, "non $1 ancora"], [/^non ancora (\S+)/i, "non $1 ancora"]],
 
     /* Leer eligiendo (eligiendo.js): la preposición con su artículo, y essere
        con los verbos que no admiten otra cosa. */
@@ -405,7 +407,7 @@
       plural: function (n) { var s = n.slice(0, -1); return [s + "i", s + "e", s + "hi", s + "he"]; },
       pairs: [["non", "no"], ["mai", "più"], ["di", "a"], ["in", "a"], ["da", "di"], ["per", "da"], ["che", "cui"], ["qualche", "alcuni"], ["ogni", "tutti"], ["molto", "molti", "molta"], ["bene", "buono"], ["meglio", "migliore"], ["ci", "ne"], ["gli", "lo", "le"],
         ["però", "perciò"], ["quando", "mentre"], ["perché", "siccome"], ["ancora", "già"],
-        ["me lo", "te lo", "ce lo", "ve lo", "se lo", "glielo"], ["me la", "te la", "ce la", "ve la", "se la", "gliela"], ["me li", "te li", "ce li", "ve li", "se li", "glieli"],
+        ["me lo", "te lo", "ce lo", "ve lo", "se lo", "glielo"], ["me la", "te la", "ce la", "ve la", "se la", "gliela"], ["me li", "te li", "ce li", "ve li", "se li", "glieli"], ["me le", "te le", "ce le", "ve le", "se le", "gliele"],
         ["me ne", "te ne", "ce ne", "ve ne", "se ne", "gliene"], ["me l'", "te l'", "ce l'", "ve l'", "se l'", "gliel'"]],
       aux: [["essere", "avere"]],
       versus: { congiuntivo: ["presente"], congImperfetto: ["presente", "condizionale"], presente: ["congiuntivo", "congImperfetto"], condizionale: ["congImperfetto"], imperfetto: ["congImperfetto"], passatoRemoto: ["congImperfetto"], futuro: ["congImperfetto"] },
@@ -416,13 +418,22 @@
       // «___ partire alle tre»: nada dice quién
       open: /^[^a-zà-ÿ]*((non|ma|e|poi|oggi|domani|ieri|adesso|stasera|stamattina|sempre|spesso|(dal|nel|dopo|prima|ogni|per|da|a|in|di|con|tra|fra|alle|la)( \S+){1,3}),? )?(non )?_{3,}/i,
       own: {
-        "d16-002": ["veduta", "visse", "vide"], "d17-012": ["mi sono preoccupato", "mi preoccupai"]
+        // «i bambini → loro», pronoun of the subject: among the others of the subject
+        "d08-001": ["noi", "voi", "lui"],
+        "d16-002": ["vissuto", "vinto", "vide"], "d04-025": ["il ventesimo", "la venti", "nel venti"], "d17-012": ["mi sono preoccupato", "mi preoccupai"],
+        // delante o detrás: con opciones, el lugar ya viene resuelto
+        "s:r11-01b:b": ["Magari", "Figurati", "Boh"], "rf2-38-07": ["il giorno prima", "quel giorno", "ieri"],
+        "d05-023": null, "d05-025": null, "d05-027": null, "d05-028": null
       },
       // tiempos que se toman uno por otro, y en una oración suelta pueden estar bien los dos
       swap: { presente: ["futuro"], futuro: ["presente", "futuroAnteriore"], imperfetto: ["passatoRemoto", "condizionale"],
               passatoRemoto: ["imperfetto"], condizionale: ["imperfetto", "futuro"], futuroAnteriore: ["futuro"], congiuntivo: ["congImperfetto"] },
       tenseWords: /presente|imperfetto|futuro|passato|condizionale|congiuntivo|imperativ|gerundi|particip|subjuntiv|condicional/i
     },
+    // Columnas de las tablas de las lecciones que comentan la fila y no se
+    // preguntan (lezione.js): el porqué, el registro (que tiene matices) y la
+    // forma mala, que no se premia.
+    commentCols: /^(ejemplos?|notas?|ojo( con)?|qué pasa|pista del español|dónde|no es|no significa|calco( a evitar| \(error\))?|diferencia|por qué|registro)$/i,
     distract: {
       artSg: ["il", "lo", "la", "l'", "un", "uno", "una", "un'"],
       artPl: ["i", "gli", "le"],

@@ -37,16 +37,16 @@
     },
     "questions": [
       ["Come immaginava Laura il suo futuro all'inizio della carriera?", ["Pensava che avrebbe lasciato Milano dopo pochi anni", "Come una carriera lineare fino a diventare socia", "Sognava già di aprire un'attività tutta sua", "Voleva lavorare poco e guadagnare molto"], "Come una carriera lineare fino a diventare socia"],
-      ["Che cosa ha fatto scattare la decisione di Laura?", ["Un litigio violento con il suo capo", "Aver perso un momento importante in famiglia", "Un esaurimento dovuto allo stress", "La proposta di un'amica di aprire un'azienda agricola"], "Aver perso un momento importante in famiglia"],
+      ["Come passa oggi i pomeriggi Laura?", ["Munge le capre insieme ai suoi soci", "Fa le consegne ai ristoranti della zona", "Prepara i formaggi in laboratorio", "Segue ancora le cause dei vecchi clienti"], "Fa le consegne ai ristoranti della zona"],
       ["Come hanno reagito all'inizio i genitori di Laura?", ["Con entusiasmo immediato", "Con indifferenza", "Con preoccupazione", "Con rabbia e minacce"], "Con preoccupazione"],
       ["Che cosa farebbe diversamente Laura, col senno di poi?", ["Non lascerebbe mai lo studio legale", "Aprirebbe il caseificio più vicino a Milano", "Chiederebbe alla banca un prestito più alto", "Si preparerebbe meglio e non partirebbe da sola"], "Si preparerebbe meglio e non partirebbe da sola"],
       ["Che cosa intende Laura quando dice di non fidarsi delle storie «compresa la mia»?", ["Che in passato ha mentito ai giornalisti per farsi pubblicità", "Che i racconti di svolta tacciono le difficoltà", "Che il suo caseificio in realtà va male", "Che sconsiglia a tutti di cambiare vita"], "Che i racconti di svolta tacciono le difficoltà"]
     ],
     "vf": [
       ["Laura ha lavorato dodici anni come avvocata.", "vero"],
-      ["Il capo di Laura approvava la sua scelta.", "falso"],
+      ["Il capo di Laura approvava la sua scelta.", "falso", "Il mio capo mi ha detto che avrei rovinato una carriera brillante"],
       ["Oggi il caseificio ha alcuni dipendenti.", "non si dice"],
-      ["Laura ha aperto il caseificio insieme a dei soci.", "falso"],
+      ["Laura ha aperto il caseificio insieme a dei soci.", "falso", "Cominciare da sola è stato un errore"],
       ["A Laura manca lo stipendio di una volta.", "vero"]
     ],
     "hunt": {

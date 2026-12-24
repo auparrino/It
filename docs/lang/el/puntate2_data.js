@@ -62,14 +62,16 @@
           "γαλλικό": "francés (el Instituto)"
         },
         questions: [
-          ["¿Qué pasó en Atenas el diciembre anterior?", ["una batalla dentro de la ciudad", "un terremoto", "una fiesta por la paz"], "una batalla dentro de la ciudad"],
-          ["¿Qué anuncia el papel de la pared?", ["becas para Francia", "un concierto francés", "clases de idiomas"], "becas para Francia"],
-          ["¿Cuál es el problema de Merlier?", ["hay muchos más pedidos que becas", "nadie quiere irse a Francia", "no tiene dónde guardar las carpetas"], "hay muchos más pedidos que becas"]
+          ["¿Qué pasó en Atenas el diciembre anterior?", ["una batalla dentro de la ciudad", "una batalla contra los alemanes", "una huelga de los estudiantes"], "una batalla dentro de la ciudad"],
+          ["¿Qué anuncia el papel de la pared?", ["becas para Francia", "clases de francés", "trabajo en Francia"], "becas para Francia"],
+          ["¿Cuál es el problema de Merlier?", ["hay muchos más pedidos que becas", "casi nadie quiere irse a Francia", "las becas son solo para médicos"], "hay muchos más pedidos que becas"]
         ],
         vf: [
           ["Ο Μερλιέ είναι Γάλλος.", "σωστό"],
-          ["Οι φάκελοι είναι σαράντα.", "λάθος"],
-          ["Ο Μερλιέ έχει δύο παιδιά.", "δεν αναφέρεται"]
+          ["Οι φάκελοι είναι σαράντα.", "λάθος", "Οκτακόσιοι!"],
+          ["Στο Ινστιτούτο δουλεύει και η γυναίκα του Μερλιέ.", "δεν αναφέρεται"],
+          ["Η γυναίκα του Μερλιέ είναι από την Ελλάδα.", "σωστό"],
+          ["Ο Μερλιέ έχει οκτακόσιες υποτροφίες.", "λάθος", "Και οι υποτροφίες; Είναι σαράντα."]
         ],
         hunt: { label: "Tocá los sustantivos en plural", targets: ["γερμανοί", "έλληνες", "κομμουνιστές", "άγγλοι", "υποτροφίες", "φάκελοι", "γιατροί", "μουσικοί", "φοιτητές", "άνθρωποι"] },
         guess: { q: "¿Cómo hace Merlier para que alcance para más gente?", options: ["suma becas viejas sin usar y las parte", "les pide plata a los ingleses de Atenas", "sortea las cuarenta entre los ochocientos"], right: 0 },
@@ -119,14 +121,16 @@
           "θέλει": "quiere"
         },
         questions: [
-          ["¿De dónde salen las becas de más?", ["de los años de la guerra, cuando nadie viajaba", "de la plata de los estudiantes ricos", "de otra embajada"], "de los años de la guerra, cuando nadie viajaba"],
-          ["¿Quién tiene dos enemigos?", ["Kornilios", "Nelly", "Mimika"], "Kornilios"],
-          ["¿Qué hizo Kostas antes de los 21?", ["estuvo preso y se fugó", "escribió un libro", "enseñó en la universidad"], "estuvo preso y se fugó"]
+          ["¿De dónde salen las becas de más?", ["de los años de la guerra", "de otro instituto francés", "de la plata de los viajeros"], "de los años de la guerra"],
+          ["¿Quién tiene dos enemigos?", ["Kornilios", "Kostas", "Konstantinos"], "Kornilios"],
+          ["¿Qué hizo Kostas antes de los 21?", ["estuvo preso y se fugó", "estudió para escultor", "enseñó en la universidad"], "estuvo preso y se fugó"]
         ],
         vf: [
           ["Η Μιμίκα είναι 25 χρονών.", "σωστό"],
-          ["Οι κομμουνιστές αγαπάνε τον Κορνήλιο.", "λάθος"],
-          ["Η Νέλλη έχει έναν αδελφό.", "δεν αναφέρεται"]
+          ["Οι κομμουνιστές αγαπάνε τον Κορνήλιο.", "λάθος", "Οι εχθροί του είναι δύο: η αστυνομία και οι παλιοί του σύντροφοι, οι κομμουνιστές."],
+          ["Η Νέλλη έχει έναν αδελφό.", "δεν αναφέρεται"],
+          ["Κανένας δεν ταξιδεύει με τα λεφτά του.", "λάθος", "άλλοι 78 ταξιδεύουν με τα λεφτά τους"],
+          ["Ο Δεσποτόπουλος μιλάει γαλλικά.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá las personas en plural (los sustantivos)", targets: ["εχθροί", "σύντροφοι", "κομμουνιστές", "φοιτητές"] },
         guess: { q: "¿Qué contesta Despotopoulos?", options: ["que sí, y le guardan un lugar", "que no, por sus alumnos", "que manda a un alumno por él"], right: 1 },
@@ -178,14 +182,16 @@
           "χαρτιά": "papeles"
         },
         questions: [
-          ["¿Por qué se queda Despotopoulos?", ["por sus estudiantes", "porque está enfermo", "porque no habla francés"], "por sus estudiantes"],
-          ["¿Por qué no salen en octubre?", ["porque no hay barco", "porque no tienen papeles", "porque Merlier se va"], "porque no hay barco"],
+          ["¿Por qué se queda Despotopoulos?", ["por sus estudiantes", "por sus hijos pequeños", "por su mala salud"], "por sus estudiantes"],
+          ["¿Por qué no salen en octubre?", ["porque no hay barco", "porque no tienen papeles", "porque les falta plata"], "porque no hay barco"],
           ["Según dicen, ¿qué significa «Mataroa»?", ["la mujer de los ojos grandes", "el barco de los soldados", "la isla de los niños"], "la mujer de los ojos grandes"]
         ],
         vf: [
           ["Το πλοίο μεταφέρει στρατιώτες.", "σωστό"],
-          ["Οι φοιτητές δεν έχουν βαλίτσες.", "λάθος"],
-          ["Το «Ματαρόα» είναι πράσινο.", "δεν αναφέρεται"]
+          ["Οι φοιτητές δεν έχουν βαλίτσες.", "λάθος", "Έχουν τις βαλίτσες τους"],
+          ["Το «Ματαρόα» είναι πολύ παλιό.", "δεν αναφέρεται"],
+          ["Το πλοίο φτάνει τον Νοέμβριο.", "λάθος", "Τον Δεκέμβριο φτάνει ένα πλοίο"],
+          ["Το «Ματαρόα» είναι πλοίο για τουρίστες.", "λάθος", "Δεν είναι πλοίο για τουρίστες."]
         ],
         hunt: { label: "Tocá los sustantivos en acusativo plural (lo que uno tiene, deja o lleva; también los que van después de με y για)", targets: ["φοιτητές", "βαλίτσες", "χαρτιά", "νάρκες", "μάτια", "τουρίστες", "στρατιώτες", "παιδιά", "άγγλους", "κομμουνιστές"] },
         guess: { q: "¿Qué hace la policía en el puerto?", options: ["revisa las valijas y aparta a dos", "deja pasar a todos sin mirar nada", "prohíbe subir a los comunistas"], right: 0 },
@@ -235,14 +241,16 @@
           "γιατί": "por qué"
         },
         questions: [
-          ["¿Qué lleva Nelly?", ["una plancha de su madre", "un martillo de escultor", "una bicicleta"], "una plancha de su madre"],
-          ["¿Qué dice que busca la policía?", ["plata", "armas", "comida"], "plata"],
-          ["¿Qué tienen en común los dos que se lleva la policía?", ["son comunistas", "son escultores", "no tienen pasaje"], "son comunistas"]
+          ["¿Qué lleva Nelly?", ["una plancha de su madre", "un martillo de su madre", "unos libros de su madre"], "una plancha de su madre"],
+          ["¿Qué dice que busca la policía?", ["plata", "libros", "armas"], "plata"],
+          ["¿Qué tienen en común los dos que se lleva la policía?", ["son comunistas", "son escultores", "son escritores"], "son comunistas"]
         ],
         vf: [
           ["Οι μουσικοί παίρνουν τις παρτιτούρες τους.", "σωστό"],
-          ["Η Νέλλη έχει ένα σίδερο από τον πατέρα της.", "λάθος"],
-          ["Ο Μέμος έχει τρεις βαλίτσες.", "δεν αναφέρεται"]
+          ["Η Νέλλη έχει ένα σίδερο από τον πατέρα της.", "λάθος", "Είναι από τη μητέρα της."],
+          ["Ο Μέμος έχει τρεις βαλίτσες.", "δεν αναφέρεται"],
+          ["Η Έλλη γράφει βιβλία.", "σωστό"],
+          ["Η Έλλη είναι παντρεμένη με τον Μέμο.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los sustantivos en plural que llevan τα o τις", targets: ["σφυριά", "παρτιτούρες", "βιβλία", "ρούχα", "βαλίτσες"] },
         guess: { q: "¿Qué pasa con Memos y Elli?", options: ["los sueltan y llegan a subir", "pierden el barco y viajan después", "van presos y no viajan nunca"], right: 0 },
@@ -295,13 +303,15 @@
         },
         questions: [
           ["¿Para qué sube Merlier al barco?", ["para despedirse", "para viajar con ellos", "para buscar a Memos"], "para despedirse"],
-          ["¿Por qué hay pasajeros que no duermen?", ["tienen miedo de la policía", "hay demasiado ruido", "no hay camas"], "tienen miedo de la policía"],
-          ["¿Qué piensan muchos al salir?", ["que van a volver pronto", "que no van a volver más", "que van a vivir en el mar"], "que van a volver pronto"]
+          ["¿Por qué hay pasajeros que no duermen?", ["tienen miedo de la policía", "escuchan cantar a los otros", "tienen miedo del mar"], "tienen miedo de la policía"],
+          ["¿Qué piensan muchos al salir?", ["que van a volver pronto", "que no van a volver más", "que se van por muchos años"], "que van a volver pronto"]
         ],
         vf: [
           ["Το πλοίο φεύγει το πρωί.", "σωστό"],
-          ["Ο Μέμος μένει στον Πειραιά.", "λάθος"],
-          ["Η Μιμίκα τραγουδάει με τον Κώστα.", "δεν αναφέρεται"]
+          ["Ο Μέμος μένει στον Πειραιά.", "λάθος", "Ανεβαίνουν και αυτοί στο πλοίο."],
+          ["Η Μιμίκα τραγουδάει με τον Κώστα.", "δεν αναφέρεται"],
+          ["Ο Μέμος φοβάται τη θάλασσα.", "δεν αναφέρεται"],
+          ["Η Έλλη κάθεται δίπλα στη Νέλλη.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los verbos en -μαι (terminan en -ται o -νται)", targets: ["έρχεται", "κάθονται", "κοιμούνται", "φοβούνται", "γίνεται"] },
         guess: { q: "A bordo hay oficiales ingleses, los enemigos de hace un año. ¿Qué pasa esa noche en el mar?", options: ["una pelea en la cubierta", "un concierto con aplausos", "un silencio de los dos lados"], right: 1 },
@@ -349,13 +359,15 @@
         },
         questions: [
           ["¿Por qué llevan siempre un salvavidas?", ["porque hay minas", "porque hay tormenta", "porque el barco es viejo"], "porque hay minas"],
-          ["¿Qué hacen los oficiales ingleses?", ["escuchan y aplauden", "prohíben la música", "tocan el piano"], "escuchan y aplauden"],
-          ["¿Cuál es el secreto de Kostas?", ["que rompe con su partido", "que quiere volver a Atenas", "que no sabe nadar"], "que rompe con su partido"]
+          ["¿Qué hacen los oficiales ingleses?", ["escuchan y aplauden", "tocan el piano viejo", "tocan el violín"], "escuchan y aplauden"],
+          ["¿Cuál es el secreto de Kostas?", ["que rompe con su partido", "que le tiene miedo al partido", "que quiere volver a Grecia"], "que rompe con su partido"]
         ],
         vf: [
           ["Ένας Έλληνας παίζει βιολί.", "σωστό"],
-          ["Ο Κορνήλιος αγαπάει το κόμμα.", "λάθος"],
-          ["Η Μιμίκα παίζει πιάνο.", "δεν αναφέρεται"]
+          ["Ο Κορνήλιος αγαπάει το κόμμα.", "λάθος", "ο Κορνήλιος φοβάται το κόμμα"],
+          ["Η Μιμίκα παίζει πιάνο.", "δεν αναφέρεται"],
+          ["Οι Άγγλοι ακούνε τη μουσική.", "σωστό"],
+          ["Τη Δευτέρα το πρωί το πλοίο είναι στην Ιταλία.", "σωστό"]
         ],
         hunt: { label: "Tocá los verbos en -μαι (terminan en -ται o -νται)", targets: ["κοιμάται", "θυμούνται", "κάθονται", "φοβάται", "χρειάζονται"] },
         guess: { q: "¿Cómo es ese tren?", options: ["unos vagones sin vidrios ni luz", "un tren militar con camas", "un tren de lujo italiano"], right: 0 },
@@ -403,14 +415,16 @@
           "παλιό": "viejo, antiguo"
         },
         questions: [
-          ["¿Con qué pagan las naranjas?", ["con cigarrillos", "con plata italiana", "con trabajo"], "con cigarrillos"],
-          ["¿Qué proponen los oficiales ingleses?", ["quedarse y festejar juntos la Navidad", "volver a Grecia en el barco", "seguir viaje en camión"], "quedarse y festejar juntos la Navidad"],
-          ["¿Qué decide el jefe del grupo?", ["que hay que irse", "que hay que esperar otro tren", "que cada uno elija"], "que hay que irse"]
+          ["¿Con qué pagan las naranjas?", ["con cigarrillos", "con plata italiana", "con pan del barco"], "con cigarrillos"],
+          ["¿Qué proponen los oficiales ingleses?", ["quedarse hasta después de Navidad", "festejar la Navidad en el tren", "volver al barco para comer"], "quedarse hasta después de Navidad"],
+          ["¿Qué decide el jefe del grupo?", ["que hay que irse", "que hay que quedarse", "que hay que votar"], "que hay que irse"]
         ],
         vf: [
           ["Το τρένο δεν έχει τζάμια.", "σωστό"],
-          ["Οι Έλληνες μένουν για Χριστούγεννα στον Τάραντα.", "λάθος"],
-          ["Η Νέλλη τρώει τρία πορτοκάλια.", "δεν αναφέρεται"]
+          ["Οι Έλληνες μένουν για Χριστούγεννα στον Τάραντα.", "λάθος", "Το βράδυ το τρένο φεύγει"],
+          ["Ο Πάνος Τζελέπης είναι φίλος με τους Άγγλους.", "δεν αναφέρεται"],
+          ["Για τον αρχηγό, δεν πρέπει να μείνουν.", "σωστό"],
+          ["Το τρένο έχει φως και νερό.", "λάθος", "χωρίς φως, χωρίς νερό"]
         ],
         hunt: { label: "Tocá los verbos que van después de να", targets: ["φύγουν", "μείνουν", "κάνουν", "μείνει", "φύγουμε"] },
         guess: { q: "¿Qué les va a pasar por culpa de esa enfermedad?", options: ["los encierran en la frontera suiza", "los mandan de vuelta al barco", "se contagia una de las viajeras"], right: 0 },
@@ -461,14 +475,16 @@
           "κανένας": "nadie"
         },
         questions: [
-          ["¿Qué les pasa a las dos mujeres en Milán?", ["pierden el tren por ver la iglesia", "se quedan a vivir ahí", "les roban las valijas"], "pierden el tren por ver la iglesia"],
-          ["¿Por qué nadie puede bajar en Suiza?", ["porque en Tarento hay peste", "porque no tienen pasaporte", "porque es de noche"], "porque en Tarento hay peste"],
-          ["¿Qué les tiran encima en Basilea?", ["un polvo contra los piojos", "agua fría", "nieve"], "un polvo contra los piojos"]
+          ["¿Qué les pasa a las dos mujeres en Milán?", ["pierden el tren por ver la iglesia", "pierden las valijas en la estación", "se bajan porque están enfermas"], "pierden el tren por ver la iglesia"],
+          ["¿Por qué nadie puede bajar en Suiza?", ["porque en Tarento hay peste", "porque no tienen pasaporte", "porque hay mucha nieve"], "porque en Tarento hay peste"],
+          ["¿Qué les tiran encima en Basilea?", ["un polvo contra los piojos", "un remedio contra la peste", "agua, porque están sucios"], "un polvo contra los piojos"]
         ],
         vf: [
           ["Οι δύο γυναίκες πρέπει να βρουν αυτοκίνητο.", "σωστό"],
-          ["Στη Βασιλεία οι γυναίκες και οι άντρες κοιμούνται μαζί.", "λάθος"],
-          ["Ο γιατρός μιλάει ελληνικά.", "δεν αναφέρεται"]
+          ["Στη Βασιλεία οι γυναίκες και οι άντρες κοιμούνται μαζί.", "λάθος", "Από εδώ οι γυναίκες, από εκεί οι άντρες."],
+          ["Ο γιατρός μιλάει ελληνικά.", "δεν αναφέρεται"],
+          ["Στην Ελβετία δεν έχει χιόνι.", "λάθος", "Έχει χιόνι, ήλιο και καθαρά βαγόνια."],
+          ["Μία από τις δύο γυναίκες είναι η Νέλλη.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los verbos que van después de να", targets: ["δουν", "βρουν", "φτάσουν", "κατέβει", "περιμένουν"] },
         guess: { q: "¿Cuánto los tienen encerrados?", options: ["una sola noche", "una semana entera", "cuarenta días"], right: 0 },
@@ -514,13 +530,15 @@
         },
         questions: [
           ["¿Cuánto duró la cuarentena?", ["una noche", "cuarenta días", "una semana"], "una noche"],
-          ["¿Cómo encuentran París?", ["oscura", "llena de luces", "en fiesta"], "oscura"],
-          ["¿Qué va a hacer Manos?", ["películas", "esculturas", "casas"], "películas"]
+          ["¿Cómo encuentran París?", ["oscura", "iluminada", "desierta"], "oscura"],
+          ["¿Qué va a hacer Manos?", ["películas", "esculturas", "libros"], "películas"]
         ],
         vf: [
           ["Η Μιμίκα θα γράψει ένα βιβλίο.", "σωστό"],
-          ["Στον σταθμό δεν περιμένει κανένας.", "λάθος"],
-          ["Ο Μέμος θα μείνει σε ένα μικρό ξενοδοχείο.", "δεν αναφέρεται"]
+          ["Στον σταθμό δεν περιμένει κανένας.", "λάθος", "Στον σταθμό περιμένουν φίλοι."],
+          ["Ο Μέμος θα μείνει σε ένα μικρό ξενοδοχείο.", "δεν αναφέρεται"],
+          ["Το τρένο φτάνει στο Παρίσι το πρωί.", "λάθος", "28 Δεκεμβρίου, μεσάνυχτα. Το τρένο σταματάει."],
+          ["Ο Μερλιέ λέει: κανένας δεν θα γυρίσει.", "λάθος", "όλοι θα γυρίσουν στην Ελλάδα"]
         ],
         hunt: { label: "Tocá los verbos en futuro (los que van después de θα)", targets: ["δούμε", "αρχίσουν", "μάθει", "κάνει", "γράψει", "γυρίσουν", "θυμηθεί"] },
         guess: { q: "¿Qué es ese puente que se levanta detrás de ellos?", options: ["una guerra que les va a cerrar la vuelta", "una beca que se termina antes de tiempo", "una familia que deja de escribirles"], right: 0 },
@@ -570,14 +588,16 @@
           "αυτούς": "ellos"
         },
         questions: [
-          ["¿Para qué llama el gobierno a los jóvenes?", ["para el ejército", "para reconstruir casas", "para dar examen"], "para el ejército"],
-          ["¿Qué pasa con los que no van?", ["se quedan sin pasaporte válido", "pierden la beca de música", "los llevan a la fuerza"], "se quedan sin pasaporte válido"],
+          ["¿Para qué llama el gobierno a los jóvenes?", ["para el ejército", "para la universidad", "para la policía"], "para el ejército"],
+          ["¿Qué pasa con los que no van?", ["se quedan sin pasaporte válido", "los llevan presos a Grecia", "pierden la beca y la casa"], "se quedan sin pasaporte válido"],
           ["¿Quién decide volver a la guerra?", ["Manos", "Kostas", "Kornilios"], "Manos"]
         ],
         vf: [
           ["Ο Κορνήλιος δεν θα πάει στον στρατό.", "σωστό"],
-          ["Όλοι θα πάνε στο βουνό.", "λάθος"],
-          ["Ο Μάνος θα μιλήσει με τη Μιμίκα.", "δεν αναφέρεται"]
+          ["Όλοι θα πάνε στο βουνό.", "λάθος", "Ο Κορνήλιος δεν θα πάει."],
+          ["Ο Μάνος θα μιλήσει με τη Μιμίκα.", "δεν αναφέρεται"],
+          ["Ο Νίκος θα μείνει στο Παρίσι.", "σωστό"],
+          ["Η Νέλλη θα βοηθήσει τον Μάνο.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los verbos en futuro (los que van después de θα)", targets: ["πάει", "βάλει", "βοηθήσω", "περάσει", "γυρίσει", "πάρει"] },
         guess: { q: "¿Qué se lleva Manos a la guerra?", options: ["dos cámaras de cine", "armas para la guerrilla", "remedios para los heridos"], right: 0 },
@@ -627,14 +647,16 @@
           "άλλους": "otros, demás"
         },
         questions: [
-          ["¿Qué hizo Manos en la montaña?", ["filmó la guerra", "curó heridos", "escribió para un diario"], "filmó la guerra"],
-          ["¿Cuándo volvió Manos a Atenas?", ["unos treinta años después", "en 1949, con la derrota", "a los dos años"], "unos treinta años después"],
-          ["¿Por qué volvió Nelly?", ["porque se enfermó su madre", "porque se quedó sin beca", "porque la llamó el partido"], "porque se enfermó su madre"]
+          ["¿Qué hizo Manos en la montaña?", ["filmó la guerra", "peleó con armas", "curó a los heridos"], "filmó la guerra"],
+          ["¿Cuándo volvió Manos a Atenas?", ["unos treinta años después", "en 1949, al terminar la guerra", "dos años después, con Nelly"], "unos treinta años después"],
+          ["¿Por qué volvió Nelly?", ["porque se enfermó su madre", "porque se enfermó ella", "porque extrañaba su casa"], "porque se enfermó su madre"]
         ],
         vf: [
           ["Ο Μάνος πήγε στη Μόσχα.", "σωστό"],
-          ["Η Νέλλη έμεινε στο Παρίσι τριάντα χρόνια.", "λάθος"],
-          ["Ο Μάνος έγραψε ένα γράμμα στη Νέλλη.", "δεν αναφέρεται"]
+          ["Η Νέλλη έμεινε στο Παρίσι τριάντα χρόνια.", "λάθος", "Η Νέλλη γύρισε νωρίς, μετά από δύο χρόνια."],
+          ["Ο Μάνος έγραψε ένα γράμμα στη Νέλλη.", "δεν αναφέρεται"],
+          ["Ο Μάνος πήγε στο βουνό χωρίς όπλα.", "σωστό"],
+          ["Οι κομμουνιστές έχασαν τον πόλεμο.", "σωστό"]
         ],
         hunt: { label: "Tocá los verbos en aoristo, lo que pasó y terminó (ήταν no cuenta)", targets: ["πήρε", "πέρασε", "έφτασε", "έκανε", "πήγε", "βρήκε", "είδε", "τελείωσε", "έχασαν", "έφυγε", "γύρισε", "αρρώστησε", "άφησε", "είπε"] },
         guess: { q: "El compositor Iannis Xenakis, ¿dónde estaba la mañana en que salió el barco?", options: ["escondido en la bodega", "en Atenas: no subió nunca", "en París, esperándolos"], right: 1 },
@@ -691,14 +713,16 @@
           "γνώρισε": "conoció (γνωρίζω)"
         },
         questions: [
-          ["¿Qué le pasó a Xenakis en la batalla de Atenas?", ["perdió un ojo", "cayó preso", "viajó a Italia"], "perdió un ojo"],
-          ["¿Cómo salió de Grecia?", ["con un pasaporte falso, en un carguero", "con una beca, en el «Mataroa»", "en avión, con el ejército"], "con un pasaporte falso, en un carguero"],
-          ["Según el texto, ¿por qué lo ponen en el barco?", ["porque se parece a los que sí viajaron", "porque él lo dijo muchas veces", "porque su nombre está en la lista"], "porque se parece a los que sí viajaron"]
+          ["¿Qué le pasó a Xenakis en la batalla de Atenas?", ["perdió un ojo", "perdió la beca", "perdió a un amigo"], "perdió un ojo"],
+          ["¿Cómo salió de Grecia?", ["en un carguero, con papeles falsos", "en un camión, con papeles falsos", "en el «Mataroa», con una beca"], "en un carguero, con papeles falsos"],
+          ["Según el texto, ¿por qué lo ponen en el barco?", ["porque se parece a los que viajaron", "porque su nombre está en la lista", "porque él lo contó muchas veces"], "porque se parece a los que viajaron"]
         ],
         vf: [
           ["Ο Κανδύλης ήταν στο «Ματαρόα».", "σωστό"],
-          ["Ο πατέρας του Ξενάκη δεν τον βοήθησε.", "λάθος"],
-          ["Ο Ξενάκης έμαθε μουσική από τη μητέρα του Μάνου.", "δεν αναφέρεται"]
+          ["Ο πατέρας του Ξενάκη δεν τον βοήθησε.", "λάθος", "Ο πατέρας του τον βοήθησε"],
+          ["Ο Ξενάκης έμαθε μουσική από τη μητέρα του Μάνου.", "δεν αναφέρεται"],
+          ["Ο Ξενάκης έφτασε στο Παρίσι το 1945.", "λάθος", "Στις 22 Δεκεμβρίου 1945 ήταν στην Αθήνα"],
+          ["Ο Λε Κορμπιζιέ άκουσε τη μουσική του Ξενάκη.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los verbos que llevan delante un pronombre (τον, την, το)", targets: ["βρίσκουμε", "χτύπησε", "κάλεσε", "βοήθησε", "πήρε", "έβαλε", "ακούνε", "βάζουν"] },
         guess: { q: "¿Dónde aparece Despotopoulos, el que dijo que no?", options: ["al frente de la universidad", "preso en una isla", "camino a París, tarde"], right: 1 },
@@ -751,14 +775,16 @@
           "βρήκε": "encontró"
         },
         questions: [
-          ["¿Qué fue la isla de Makronisos en esos años?", ["un lugar de destierro para la izquierda", "una base del ejército inglés", "un hospital de guerra"], "un lugar de destierro para la izquierda"],
-          ["¿Qué hizo la policía con Merlier en 1948?", ["no le renovó el permiso de residencia", "lo mandó a Makronisos", "le dio un premio"], "no le renovó el permiso de residencia"],
-          ["¿Quiénes festejaron a Merlier en enero de 1950?", ["ministros en la embajada y presos en la isla", "solamente los ministros", "los estudiantes de París"], "ministros en la embajada y presos en la isla"]
+          ["¿Qué fue la isla de Makronisos en esos años?", ["una cárcel para gente de izquierda", "una cárcel para gente de derecha", "una base de los barcos franceses"], "una cárcel para gente de izquierda"],
+          ["¿Qué hizo la policía con Merlier en 1948?", ["no le renovó el permiso de residencia", "lo mandó preso a la isla de Makronisos", "lo echó de Grecia por comunista"], "no le renovó el permiso de residencia"],
+          ["¿Quiénes festejaron a Merlier en enero de 1950?", ["ministros y presos, en dos fiestas", "solo los ministros, en la embajada", "solo los presos, en la isla"], "ministros y presos, en dos fiestas"]
         ],
         vf: [
           ["Η ιδέα της γιορτής στη Μακρόνησο ήταν του Δεσποτόπουλου.", "σωστό"],
-          ["Οι καλεσμένοι της πρεσβείας ήταν τριάντα.", "λάθος"],
-          ["Η γυναίκα του Μερλιέ πήγε στη Μακρόνησο.", "δεν αναφέρεται"]
+          ["Οι καλεσμένοι της πρεσβείας ήταν τριάντα.", "λάθος", "Οι καλεσμένοι είναι τριακόσιοι."],
+          ["Η γυναίκα του Μερλιέ πήγε στη Μακρόνησο.", "δεν αναφέρεται"],
+          ["Και μετά το 1948 ο Μερλιέ έμεινε στην Αθήνα.", "σωστό"],
+          ["Το 1947 ο Δεσποτόπουλος πήρε μια θέση στο πανεπιστήμιο.", "λάθος", "Το 1947 έχασε τη θέση του στο πανεπιστήμιο"]
         ],
         hunt: { label: "Tocá los sustantivos y nombres en genitivo: de quién, de qué (Μερλιέ no cambia: no cuenta)", targets: ["εμφυλίου", "αριστεράς", "δεξιάς", "κομμουνιστών", "παραμονής", "γαλλίας", "μακρονήσου", "εξόριστων", "δεσποτόπουλου", "ζωής", "ελευθερίας"] },
         guess: { q: "¿A quién echa Francia en 1950?", options: ["a Memos, el escultor", "a Kornilios, el economista", "a Mimika, la escritora"], right: 0 },
@@ -810,14 +836,16 @@
           "κανένας": "nadie"
         },
         questions: [
-          ["¿Qué le dio Hungría a Memos?", ["asilo y trabajo", "un pasaporte francés", "un premio de historia"], "asilo y trabajo"],
-          ["¿Qué hizo el gobierno griego con Svoronos en 1955?", ["le sacó la nacionalidad", "le tradujo el libro", "lo invitó a volver"], "le sacó la nacionalidad"],
+          ["¿Qué le dio Hungría a Memos?", ["asilo y trabajo", "asilo y pasaporte", "un premio de escultura"], "asilo y trabajo"],
+          ["¿Qué hizo el gobierno griego con Svoronos en 1955?", ["le sacó la nacionalidad", "le devolvió la nacionalidad", "le prohibió salir del país"], "le sacó la nacionalidad"],
           ["¿Cuánto tiempo estuvo Svoronos sin país?", ["seis años", "quince años", "dos años"], "seis años"]
         ],
         vf: [
           ["Ο Σβορώνος έγραψε το βιβλίο στα γαλλικά.", "σωστό"],
-          ["Η Γαλλία έδωσε στον Μέμο ιθαγένεια το 1950.", "λάθος"],
-          ["Ο Μέμος έστειλε στον Νίκο γράμματα από την Ουγγαρία.", "δεν αναφέρεται"]
+          ["Η Γαλλία έδωσε στον Μέμο ιθαγένεια το 1950.", "λάθος", "Το 1950 η Γαλλία έδιωξε τον Μέμο"],
+          ["Ο Μέμος έστειλε στον Νίκο γράμματα από την Ουγγαρία.", "δεν αναφέρεται"],
+          ["Το βιβλίο άρεσε πολύ στην κυβέρνηση της Αθήνας.", "λάθος", "Στην κυβέρνηση της Αθήνας το βιβλίο δεν άρεσε καθόλου."],
+          ["Η Γαλλία έδιωξε και τον Κορνήλιο.", "λάθος", "αυτόν δεν τον έδιωξε κανένας"]
         ],
         hunt: { label: "Tocá los verbos que llevan delante «a quién» (του, της, σου)", targets: ["έδωσε", "έκανε", "πήρε", "δίνει", "ανοίγει"] },
         guess: { q: "¿Por qué no echan a Kornilios?", options: ["firma con nombres falsos", "escribe solamente en griego", "tiene amigos en el gobierno"], right: 0 },
@@ -874,14 +902,16 @@
           "χάνεις": "perdés (χάνω)"
         },
         questions: [
-          ["¿Por qué no aparece el nombre Castoriadis en la revista?", ["porque firma con nombres falsos", "porque no escribe en ella", "porque lo borró un amigo"], "porque firma con nombres falsos"],
-          ["¿A quién critica la revista?", ["a Moscú y también a Occidente", "solamente a Moscú", "a los obreros"], "a Moscú y también a Occidente"],
+          ["¿Por qué no aparece el nombre Castoriadis en la revista?", ["porque firma con nombres falsos", "porque todavía no escribe en ella", "porque un amigo escribe por él"], "porque firma con nombres falsos"],
+          ["¿A quién critica la revista?", ["a Moscú y también a Occidente", "a Moscú, pero no a Occidente", "a Occidente, pero no a Moscú"], "a Moscú y también a Occidente"],
           ["¿Qué les dice a los obreros?", ["que decidan ellos mismos", "que esperen a un jefe", "que entren al partido"], "que decidan ellos mismos"]
         ],
         vf: [
           ["Ο Πωλ Καρντάν είναι ο Κορνήλιος.", "σωστό"],
-          ["Το περιοδικό λέει στους εργάτες: περιμένετε τον αρχηγό.", "λάθος"],
-          ["Το περιοδικό ήταν πολύ ακριβό.", "δεν αναφέρεται"]
+          ["Το περιοδικό λέει στους εργάτες: περιμένετε τον αρχηγό.", "λάθος", "μην περιμένετε έναν αρχηγό"],
+          ["Το περιοδικό ήταν πολύ ακριβό.", "δεν αναφέρεται"],
+          ["Ο Κον-Μπεντίτ έγραψε στο περιοδικό.", "δεν αναφέρεται"],
+          ["Ο Γάλλος φίλος του Κορνήλιου ήταν εργάτης.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los imperativos (los que mandan hacer algo; μην + verbo no cuenta)", targets: ["έλα", "πάρε", "άνοιξε", "ψάξε", "κοίταξε", "διάβασε", "πρόσεξε", "αποφασίστε", "γύρισε", "σβήσε", "γράψε", "βρες", "δες"] },
         guess: { q: "¿Qué palabra está al lado del nombre de Kostas?", options: ["muerte", "perdón", "deuda"], right: 0 },
@@ -930,14 +960,16 @@
           "άλλες": "otras"
         },
         questions: [
-          ["¿Dónde está Kostas cuando lo condenan?", ["en París, escribiendo un libro", "en una cárcel de Atenas", "en Córcega, de vacaciones"], "en París, escribiendo un libro"],
-          ["¿Qué pregunta comparten los tres filósofos?", ["cómo una idea de libertad se volvió cárcel", "cómo volver a Grecia sin pasaporte", "quién va a ser el jefe del grupo"], "cómo una idea de libertad se volvió cárcel"],
-          ["¿Qué hace Kornilios con Marx?", ["lo deja", "lo defiende", "lo traduce"], "lo deja"]
+          ["¿Dónde está Kostas cuando lo condenan?", ["en París, escribiendo un libro", "en Atenas, preso en una cárcel", "en Córcega, de vacaciones"], "en París, escribiendo un libro"],
+          ["¿Qué pregunta comparten los tres filósofos?", ["cómo una idea libre se volvió cárcel", "cómo volver a Grecia sin pasaporte", "cómo se salva a Marx de Stalin"], "cómo una idea libre se volvió cárcel"],
+          ["¿Qué hace Kornilios con Marx?", ["lo deja", "lo salva", "lo relee"], "lo deja"]
         ],
         vf: [
           ["Οι φίλοι πήγαν διακοπές στην Κορσική τρία καλοκαίρια.", "σωστό"],
-          ["Ο Κώστας Αξελός ήταν στο δικαστήριο.", "λάθος"],
-          ["Ο Παπαϊωάννου μιλάει ιταλικά.", "δεν αναφέρεται"]
+          ["Ο Κώστας Αξελός ήταν στο δικαστήριο.", "λάθος", "ο Κώστας Αξελός δεν είναι στο δικαστήριο"],
+          ["Ο Παπαϊωάννου μιλάει ιταλικά.", "δεν αναφέρεται"],
+          ["Οι δύο από τους τέσσερις φίλους λέγονται Κώστας.", "σωστό"],
+          ["Μετά τα τρία καλοκαίρια οι φίλοι δεν κάνουν διακοπές μαζί.", "σωστό"]
         ],
         hunt: { label: "Tocá los verbos en -ώ (terminan en -εί o -ούν; también ζω)", targets: ["ζει", "προσπαθεί", "αποκαλούν", "συζητούν"] },
         guess: { q: "¿De qué escribió Mimika en 1950, en la revista de Sartre?", options: ["de la vida lejos de su país", "de la guerra en la montaña", "de su pelea con los filósofos"], right: 0 },
@@ -988,14 +1020,16 @@
           "έβρεχε": "llovía (βρέχει)"
         },
         questions: [
-          ["¿Qué esperaba Mimika a las nueve?", ["cartas de Grecia", "el tren a la universidad", "a sus alumnos"], "cartas de Grecia"],
-          ["¿En qué idioma escribía sus novelas?", ["en griego", "en francés", "en los dos a la vez"], "en griego"],
-          ["¿Qué pasó en Atenas en 1967?", ["los coroneles tomaron el poder", "volvieron los exiliados", "abrió la revista de Sartre"], "los coroneles tomaron el poder"]
+          ["¿Qué esperaba Mimika a las nueve?", ["cartas de Grecia", "cartas de Sartre", "un diario de Grecia"], "cartas de Grecia"],
+          ["¿En qué idioma escribía sus novelas?", ["en griego", "en francés", "en ambos"], "en griego"],
+          ["¿Qué pasó en Atenas en 1967?", ["los coroneles tomaron el poder", "los estudiantes salieron a la calle", "los exiliados pudieron volver"], "los coroneles tomaron el poder"]
         ],
         vf: [
           ["Τον πρώτο καιρό οι Έλληνες περπατούσαν μαζί στο Παρίσι.", "σωστό"],
-          ["Η Μιμίκα έγραφε τη φιλοσοφία της στα ελληνικά.", "λάθος"],
-          ["Ο ταχυδρόμος ήταν φίλος της Μιμίκας.", "δεν αναφέρεται"]
+          ["Η Μιμίκα έγραφε τη φιλοσοφία της στα ελληνικά.", "λάθος", "Τη φιλοσοφία την έγραφε στα γαλλικά."],
+          ["Ο ταχυδρόμος ήταν φίλος της Μιμίκας.", "δεν αναφέρεται"],
+          ["Το 1950 η Μιμίκα ήταν ακόμα στο κόμμα.", "λάθος", "Το 1947 το κόμμα την έδιωξε."],
+          ["Ο Σαρτρ διάβασε τα μυθιστορήματα της Μιμίκας.", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los verbos en imperfecto (ήταν y είχε no cuentan)", targets: ["περίμενε", "άρχιζε", "έγραφε", "έλειπε", "περπατούσαν", "φοβόνταν", "έλεγαν", "έβρεχε", "θυμόταν", "κατέβαινε", "δίδασκε"] },
         guess: { q: "Cuando caiga la dictadura y puedan volver, ¿qué van a hacer?", options: ["vuelven todos para quedarse", "unos vuelven, otros van y vienen", "no vuelve ninguno, ni de visita"], right: 1 },
@@ -1042,14 +1076,16 @@
           "κατέβηκε": "bajó (κατεβαίνω)"
         },
         questions: [
-          ["¿Qué diferencia hay entre las dos formas del título?", ["ir una vez y quedarse, o ir y venir", "ir en barco o ir en tren", "ir solo o ir acompañado"], "ir una vez y quedarse, o ir y venir"],
-          ["¿Quién volvió para enseñar en Grecia?", ["Nikos Svoronos", "Mimika", "Kornilios"], "Nikos Svoronos"],
-          ["¿Qué dijo Mimika del regreso?", ["que es un exilio nuevo", "que es una fiesta", "que es un error"], "que es un exilio nuevo"]
+          ["¿Qué diferencia hay entre las dos formas del título?", ["ir una vez y quedarse, o ir y venir", "ir este año, o ir el año que viene", "irse para siempre, o no ir nunca"], "ir una vez y quedarse, o ir y venir"],
+          ["¿Quién volvió para enseñar en Grecia?", ["Nikos", "Mimika", "Kornilios"], "Nikos"],
+          ["¿Qué dijo Mimika del regreso?", ["que es un exilio nuevo", "que es el fin del exilio", "que es mejor que el exilio"], "que es un exilio nuevo"]
         ],
         vf: [
           ["Ο Μέμος πήρε πίσω την ιθαγένειά του.", "σωστό"],
-          ["Το «Ματαρόα» ταξίδευε ακόμα το 1974.", "λάθος"],
-          ["Ο Νίκος αγόρασε ένα σπίτι στην Κρήτη.", "δεν αναφέρεται"]
+          ["Το «Ματαρόα» ταξίδευε ακόμα το 1974.", "λάθος", "το 1957 το διέλυσαν"],
+          ["Ο Νίκος αγόρασε ένα σπίτι στην Κρήτη.", "δεν αναφέρεται"],
+          ["Η Μιμίκα γύριζε στην Ελλάδα τα καλοκαίρια.", "σωστό"],
+          ["Ο Μάνος έκανε μια ταινία για το «Ματαρόα».", "δεν αναφέρεται"]
         ],
         hunt: { label: "Tocá los futuros de lo que se repite o dura (como θα πηγαίνω)", targets: ["πηγαίνω", "διδάσκει", "λέει"] },
         guess: { q: "¿Cuántos estudiantes figuran en la lista de embarque?", options: ["124", "154", "215"], right: 0 },
@@ -1100,14 +1136,16 @@
           "περισσότεροι": "la mayoría"
         },
         questions: [
-          ["¿Qué dice la lista sobre Kostas y Nelly?", ["que se pagaron el pasaje", "que viajaron escondidos", "que no estaban en el barco"], "que se pagaron el pasaje"],
+          ["¿Qué dice la lista sobre Kostas y Nelly?", ["que se pagaron el pasaje", "que viajaron con una beca", "que viajaron con otro nombre"], "que se pagaron el pasaje"],
           ["¿Qué posible explicación da el texto para las cifras más altas?", ["que sumaban a los que viajaron después", "que alguien falsificó la lista", "que contaban a los soldados ingleses"], "que sumaban a los que viajaron después"],
-          ["¿En qué no coinciden Manitakis y Jollivet?", ["en si Merlier quiso salvarlos", "en la fecha del viaje", "en quién escribió la lista"], "en si Merlier quiso salvarlos"]
+          ["¿En qué no coinciden Manitakis y Jollivet?", ["en si Merlier quiso salvarlos", "en cuántos eran los comunistas", "en quién organizó el viaje"], "en si Merlier quiso salvarlos"]
         ],
         vf: [
           ["Οι περισσότεροι επιβάτες δεν ήταν κομμουνιστές.", "σωστό"],
-          ["Ο Μανιτάκης πιστεύει ότι ο Μερλιέ είχε σχέδιο διάσωσης.", "λάθος"],
-          ["Ο Μανιτάκης γνώρισε τον Μερλιέ.", "δεν αναφέρεται"]
+          ["Ο Μανιτάκης πιστεύει ότι ο Μερλιέ είχε σχέδιο διάσωσης.", "λάθος", "πιστεύει ότι δεν υπήρχε τέτοιο σχέδιο"],
+          ["Ο Μανιτάκης γνώρισε τον Μερλιέ.", "δεν αναφέρεται"],
+          ["Εκείνο το φθινόπωρο ο Ροζέ Μιλλιέξ δεν ήταν στην Αθήνα.", "σωστό"],
+          ["Κανένας από τους φοιτητές δεν γύρισε στην Ελλάδα.", "λάθος", "Πολλοί σπούδασαν και γύρισαν στην Ελλάδα."]
         ],
         hunt: { label: "Tocá las palabras que unen oraciones: που, ότι, αν, επειδή", targets: ["που", "ότι", "αν", "επειδή"] },
         guess: { q: "¿De quién es la cara de bronce del Politécnico?", options: ["de un estudiante muerto en 1973", "de un pasajero del «Mataroa»", "de un dios de la Grecia antigua"], right: 1 },
@@ -1156,13 +1194,15 @@
         },
         questions: [
           ["¿Quién fue el modelo de la escultura?", ["Nikos Svoronos", "un estudiante de 1973", "Octave Merlier"], "Nikos Svoronos"],
-          ["¿Qué hizo Nikos el día de la inauguración?", ["dejó una corona ante su propia cara", "dio una clase de historia", "se negó a ir"], "dejó una corona ante su propia cara"],
-          ["Según Nelly, ¿qué es lo más importante para un pueblo?", ["no perder a sus jóvenes", "tener buenas leyes", "recordar sus barcos"], "no perder a sus jóvenes"]
+          ["¿Qué hizo Nikos el día de la inauguración?", ["dejó una corona ante su propia cara", "dejó una corona ante la puerta caída", "habló de los estudiantes muertos"], "dejó una corona ante su propia cara"],
+          ["Según Nelly, ¿qué es lo más importante para un pueblo?", ["no perder a sus jóvenes", "recordar a sus muertos", "no olvidar su historia"], "no perder a sus jóvenes"]
         ],
         vf: [
           ["Ο Μέμος χάρισε το κεφάλι στο Πολυτεχνείο.", "σωστό"],
-          ["Το πρόσωπο είναι ενός φοιτητή του 1973.", "λάθος"],
-          ["Η Μιμίκα ήταν στην αυλή του Πολυτεχνείου εκείνη τη μέρα.", "δεν αναφέρεται"]
+          ["Το πρόσωπο είναι ενός φοιτητή του 1973.", "λάθος", "Το πρόσωπο δεν είναι ενός φοιτητή."],
+          ["Η Μιμίκα ήταν στην αυλή του Πολυτεχνείου εκείνη τη μέρα.", "δεν αναφέρεται"],
+          ["Ο Μέμος άρχισε το κεφάλι στην Ουγγαρία.", "λάθος", "Ο Μέμος το άρχισε στο Παρίσι"],
+          ["Η Νέλλη έγραψε την ιστορία του ταξιδιού όταν ήταν νέα.", "λάθος", "όταν ήταν πια πάνω από ογδόντα χρονών"]
         ],
         hunt: { label: "Tocá los verbos en aoristo, lo que pasó y terminó", targets: ["έριξε", "άρχισε", "ταξίδεψαν", "πήρε", "άφησε", "έκαναν", "έχτισε", "έζησε", "έγραψε", "είπε", "έσωσε", "έχασε"] },
         idea: {

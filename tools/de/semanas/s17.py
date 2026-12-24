@@ -50,8 +50,10 @@ WEEK = {
                 "warn": "*der Hals* es el cuello por fuera **y** la garganta por dentro: *Halsschmerzen* es dolor de garganta. Y *die Hand* es femenino, como en castellano, pero *der Arm* y *der Fuß* son masculinos.",
                 "tip": "*der Rücken* no cambia en plural (*die Rücken*): pasa con muchos sustantivos en *-en*, *-er*, *-el*.",
                 "q": [
-                    q("¿Cuál es el plural de *der Fuß*?", "die Füße", ["die Füße", "die Fuße", "die Füßen"]),
-                    q("*der Hals* es…", "el cuello o la garganta", ["el cuello o la garganta", "la panza", "la espalda"]),
+                    q("¿Cuál es el plural de *der Fuß*?", "die Füße", ["die Füße", "die Fuße", "die Füßen"],
+                      why="*Fuß* lleva diéresis y *-e*: *die Füße*. *Füßen* existe, pero en dativo: *mit den Füßen*."),
+                    q("*der Hals* es…", "el cuello o la garganta", ["el cuello o la garganta", "la panza", "la espalda"],
+                      why="*Hals* es las dos cosas, por fuera y por dentro: *Halsschmerzen* es dolor de garganta. La panza es *der Bauch*."),
                 ],
             },
             {
@@ -73,8 +75,10 @@ WEEK = {
                 "warn": "*wehtun* es separable: *tut … weh*. Y concuerda con lo que duele: un pie → *tut*, los pies → *tun*. El que sufre va en dativo: *mir, dir, ihm, ihr*, nunca *ich*: «Ich tue der Kopf weh» no existe.",
                 "tip": "*Schmerzen* casi siempre va en plural: *Ich habe Kopfschmerzen* (no «einen Kopfschmerz»). *Fieber*, *Husten* y *Schnupfen* van sin artículo.",
                 "q": [
-                    q("¿Cómo decís «me duele la espalda»?", "Mir tut der Rücken weh.", ["Mir tut der Rücken weh.", "Ich tue der Rücken weh.", "Mich tut der Rücken weh."]),
-                    q("Completá: *Mir ___ die Augen weh.*", "tun", ["tun", "tut", "tue"]),
+                    q("¿Cómo decís «me duele la espalda»?", "Mir tut der Rücken weh.", ["Mir tut der Rücken weh.", "Ich tue der Rücken weh.", "Mich tut der Rücken weh."],
+                      why="Es como «me duele»: a mí, dativo, *mir*, y la espalda es el sujeto. *mich* es acusativo."),
+                    q("Completá: *Mir ___ die Augen weh.*", "tun", ["tun", "tut", "tue"],
+                      why="Los ojos son el sujeto, y son dos: *tun*. *tut* es para una sola cosa."),
                 ],
             },
             {
@@ -102,9 +106,12 @@ WEEK = {
                     "*uns, euch, sich* en plural también son **recíprocos**, como nuestro «nos»: *Wir kennen uns seit Jahren* (nos conocemos), *Sie sehen sich jeden Tag* (se ven). Si hace falta aclarar que es «uno al otro», se usa *einander*, y con preposición va todo junto: *miteinander* (entre ellos, uno con otro), *voneinander, aufeinander*: *Die Kollegen sprechen oft miteinander*.",
                 ],
                 "q": [
-                    q("Completá: *Wir fühlen ___ müde.*", "uns", ["uns", "sich", "euch"]),
-                    q("Completá: *Ich habe ___ erkältet.*", "mich", ["mich", "mir", "sich"]),
-                    q("¿Cuál es correcta?", "Er hat sich erkältet.", ["Er hat sich erkältet.", "Er ist sich erkältet.", "Er hat ihn erkältet."]),
+                    q("Completá: *Wir fühlen ___ müde.*", "uns", ["uns", "sich", "euch"],
+                      why="Con *wir* el reflexivo es *uns*: *wir fühlen uns*. *sich* es de *er, sie* y *Sie*."),
+                    q("Completá: *Ich habe ___ erkältet.*", "mich", ["mich", "mir", "sich"],
+                      why="No hay otro objeto: el reflexivo va en acusativo, *mich*. *mir* aparece cuando hay otra cosa: *mir die Hände*."),
+                    q("¿Cuál es correcta?", "Er hat sich erkältet.", ["Er hat sich erkältet.", "Er ist sich erkältet.", "Er hat ihn erkältet."],
+                      why="Los reflexivos hacen el pasado con *haben*, y con *er* va *sich*. *ihn* sería a otra persona."),
                 ],
             },
             {
@@ -128,8 +135,10 @@ WEEK = {
                 "warn": "«Me quedo en casa» no es «Ich bleibe mich zu Hause»: *bleiben* nunca lleva reflexivo. Y «descansá» no es «Ruh aus!»: falta *dich*: *Ruh dich aus!*",
                 "tip": "Aprendé cada verbo con o sin *sich* desde el principio, como aprendés el artículo con el sustantivo.",
                 "q": [
-                    q("«Me quedo en la cama.»", "Ich bleibe im Bett.", ["Ich bleibe im Bett.", "Ich bleibe mich im Bett.", "Ich bleibe mir im Bett."]),
-                    q("«Descansá.»", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"]),
+                    q("«Me quedo en la cama.»", "Ich bleibe im Bett.", ["Ich bleibe im Bett.", "Ich bleibe mich im Bett.", "Ich bleibe mir im Bett."],
+                      why="*bleiben* no lleva reflexivo, aunque digamos «me quedo»: *Ich bleibe im Bett*."),
+                    q("«Descansá.»", "Ruh dich aus!", ["Ruh dich aus!", "Ruh aus!", "Ruh dir aus!"],
+                      why="*sich ausruhen* va con el pronombre en acusativo, *dich*. Sin él queda trunco, y *dir* pediría otro objeto."),
                 ],
             },
             {
@@ -152,9 +161,12 @@ WEEK = {
                 "warn": "Como en castellano, con las partes del cuerpo va el **artículo**, no el posesivo: «me lavo **las** manos» = *Ich wasche mir **die** Hände*, no «meine Hände».",
                 "tip": "Truco: contá los objetos. ¿Hay uno solo (yo mismo)? → *mich*. ¿Hay otro más (los dientes)? → *mir*.",
                 "q": [
-                    q("Completá: *Ich putze ___ die Zähne.*", "mir", ["mir", "mich", "sich"]),
-                    q("Completá: *Du wäschst ___.* (sin otro objeto)", "dich", ["dich", "dir", "sich"]),
-                    q("Completá: *Sie (ella) hat ___ den Fuß gebrochen.* (ella se rompió el pie)", "sich", ["sich", "ihr", "mir"]),
+                    q("Completá: *Ich putze ___ die Zähne.*", "mir", ["mir", "mich", "sich"],
+                      why="Ya hay un objeto, *die Zähne*: el reflexivo pasa a dativo, *mir*."),
+                    q("Completá: *Du wäschst ___.* (sin otro objeto)", "dich", ["dich", "dir", "sich"],
+                      why="No hay otro objeto: acusativo, *dich*. Con *die Hände* sería *dir*."),
+                    q("Completá: *Sie (ella) hat ___ den Fuß gebrochen.* (ella se rompió el pie)", "sich", ["sich", "ihr", "mir"],
+                      why="El pie es de ella misma: *sich*, igual en dativo. *ihr* sería el pie de otra mujer."),
                 ],
             },
             {
@@ -177,8 +189,10 @@ WEEK = {
                 "warn": "*müssen* es una necesidad (*Ich muss zum Arzt* = tengo que ir al médico); *sollen* es la voz de otro (*Ich soll zum Arzt* = me dijeron que vaya al médico). Y *ich soll / er soll* van sin -t, como todos los modales.",
                 "more": ["*Du solltest…* («deberías») es otra forma, el Konjunktiv II: la vas a ver en la semana 25."],
                 "q": [
-                    q("Completá: *Der Arzt sagt, du ___ nicht rauchen.*", "sollst", ["sollst", "soll", "sollt"]),
-                    q("«Me dijeron que me quede en cama» se dice con…", "sollen", ["sollen", "müssen", "können"]),
+                    q("Completá: *Der Arzt sagt, du ___ nicht rauchen.*", "sollst", ["sollst", "soll", "sollt"],
+                      why="Con *du* va *-st*: *du sollst*. *soll* es de *ich* y *er*, y *sollt*, de *ihr*."),
+                    q("«Me dijeron que me quede en cama» se dice con…", "sollen", ["sollen", "müssen", "können"],
+                      why="Es el encargo de otro: *sollen*. *müssen* sería una necesidad tuya."),
                 ],
             },
             {
@@ -195,9 +209,12 @@ WEEK = {
                 "tip": "*Soll ich das Fenster aufmachen?* = ¿abro la ventana? Es la forma más natural de ofrecer algo.",
                 "more": ["Para calmar o retar a alguien vas a necesitar *haben* y *sein* en imperativo: *Hab keine Angst!* (¡no tengas miedo!; la raíz de *haben*, sin *-en*: *hab*), *Sei leise!* / *Seid leise!* (¡no hagas ruido! / ¡no hagan ruido!), *Seien Sie vorsichtig!* (¡tenga cuidado!). Ojo: *Sei ruhig!* suele ser «¡callate!»; para «quedate tranquilo» se dice *Bleib ruhig!*. «Habe keine Angst» es correcto pero suena a libro."],
                 "q": [
-                    q("«¡No tengas miedo!» (a un amigo)", "Hab keine Angst!", ["Hab keine Angst!", "Hast keine Angst!", "Habst keine Angst!"]),
-                    q("«¿Querés que te traiga agua?»", "Soll ich dir Wasser bringen?", ["Soll ich dir Wasser bringen?", "Muss ich dir Wasser bringen?", "Soll ich dich Wasser bringen?"]),
-                    q("«¡Sentate!» (a un amigo)", "Setz dich!", ["Setz dich!", "Setz dir!", "Setz!"]),
+                    q("«¡No tengas miedo!» (a un amigo)", "Hab keine Angst!", ["Hab keine Angst!", "Hast keine Angst!", "Habt keine Angst!"],
+                      why="La orden con *du* pierde la *-st*: *Hab!* *Hast* es una pregunta o una afirmación, y *Habt* es para varios."),
+                    q("«¿Querés que te traiga agua?»", "Soll ich dir Wasser bringen?", ["Soll ich dir Wasser bringen?", "Muss ich dir Wasser bringen?", "Soll ich dich Wasser bringen?"],
+                      why="El que ofrece pregunta *Soll ich…?* Y el agua es para vos: dativo, *dir*."),
+                    q("«¡Sentate!» (a un amigo)", "Setz dich!", ["Setz dich!", "Setz dir!", "Setz!"],
+                      why="*sich setzen* lleva acusativo: *dich*. *Setz!* solo pregunta «¿a quién?»: es sentar a alguien."),
                 ],
             },
             {
@@ -216,8 +233,10 @@ WEEK = {
                     "Un turno urgente: *Ist es dringend?* – *Ja, sehr.*",
                 ],
                 "q": [
-                    q("La receta del médico se lleva a…", "die Apotheke", ["die Apotheke", "die Drogerie", "die Praxis"]),
-                    q("¿Qué le decís a alguien que está enfermo?", "Gute Besserung!", ["Gute Besserung!", "Gesundheit!", "Gute Verbesserung!"]),
+                    q("La receta del médico se lleva a…", "die Apotheke", ["die Apotheke", "die Drogerie", "die Praxis"],
+                      why="Con receta, a la farmacia: *die Apotheke*. *die Drogerie* vende jabón y champú, y *die Praxis* es el consultorio."),
+                    q("¿Qué le decís a alguien que está enfermo?", "Gute Besserung!", ["Gute Besserung!", "Gesundheit!", "Gute Verbesserung!"],
+                      why="*Gute Besserung!* es «que te mejores». *Gesundheit!* se dice cuando alguien estornuda."),
                 ],
             },
             {
@@ -242,8 +261,10 @@ WEEK = {
                 "warn": "Con persona, «estoy aburrido» o «tengo frío» **no** es *Ich bin …*: *Ich bin kalt* significa «soy frío» (de carácter) y *Ich bin langweilig*, «soy aburrido» (un plomo). Lo que sentís va con dativo: *Mir ist kalt, mir ist langweilig*.",
                 "tip": "Pista: si en castellano lo decís con «me» (*me* da igual, *me* da vergüenza, *me* queda chico), casi seguro en alemán va *mir*.",
                 "q": [
-                    q("«Tengo frío.»", "Mir ist kalt.", ["Mir ist kalt.", "Ich bin kalt.", "Ich habe kalt."]),
-                    q("Completá: *Er ist ___ Vater sehr ähnlich.*", "seinem", ["seinem", "seinen", "sein"]),
+                    q("«Tengo frío.»", "Mir ist kalt.", ["Mir ist kalt.", "Ich bin kalt.", "Ich habe kalt."],
+                      why="El frío lo siente alguien, y va en dativo: *Mir ist kalt*. *Ich bin kalt* es ser frío con la gente."),
+                    q("Completá: *Er ist ___ Vater sehr ähnlich.*", "seinem", ["seinem", "seinen", "sein"],
+                      why="*ähnlich* pide dativo: *seinem Vater*. *seinen* es acusativo."),
                 ],
             },
         ],
@@ -270,8 +291,8 @@ WEEK = {
         # parte 0 — el cuerpo y lo que te duele
         ch(0, "Elegí el artículo.", "___ Kopf", "der", ["der", "die", "das"], "*der Kopf*, masculino."),
         ch(0, "Elegí el artículo.", "___ Bein", "das", ["das", "der", "die"], "*das Bein*, neutro (plural *die Beine*)."),
-        ch(0, "Elegí el plural.", "die Hand → ?", "die Hände", ["die Hände", "die Handen", "die Hands"], "*die Hand → die Hände*, con diéresis."),
-        ch(0, "Elegí el plural.", "der Zahn → ?", "die Zähne", ["die Zähne", "die Zahnen", "die Zahne"], "*der Zahn → die Zähne*: diéresis y *-e*."),
+        ch(0, "Elegí el plural.", "die Hand → ?", "die Hände", ["die Hände", "die Händen", "die Hand"], "*die Hand → die Hände*, con diéresis."),
+        ch(0, "Elegí el plural.", "der Zahn → ?", "die Zähne", ["die Zähne", "die Zähnen", "die Zahn"], "*der Zahn → die Zähne*: diéresis y *-e*."),
         ch(0, "¿Qué significa?", "Halsschmerzen", "dolor de garganta", ["dolor de garganta", "dolor de espalda", "dolor de panza"], "*der Hals* es cuello y garganta."),
         ch(0, "Elegí la forma correcta.", "Mir ___ der Bauch weh.", "tut", ["tut", "tun", "tue"], "Duele una cosa (*der Bauch*): *tut*."),
         ch(0, "Elegí la forma correcta.", "Mir ___ die Füße weh.", "tun", ["tun", "tut", "tust"], "Duelen varias (*die Füße*): *tun*."),
@@ -303,7 +324,7 @@ WEEK = {
         cz(1, "Escribí el reflexivo.", "Setzen Sie ___, bitte!", "sich", note="*Sie* (usted) → *sich*, en minúscula."),
         cz(1, "Escribí el reflexivo.", "Hast du ___ den Arm gebrochen?", "dir", note="Otro objeto (*den Arm*): dativo, *dir*."),
         cz(1, "Escribí la forma de *sich fühlen*.", "Anna ___ sich nicht gut.", "fühlt", note="*sie fühlt sich*."),
-        tr(1, "Me siento bien.", "Ich fühle mich gut.", note="*sich fühlen* + *mich*."),
+        tr(1, "Me siento bien.", "Ich fühle mich gut.", ["Ich fühle mich gut.", "Mir geht es gut.", "Es geht mir gut.", "Mir geht's gut."], note="*sich fühlen* + *mich*."),
         tr(1, "Me resfrié.", "Ich habe mich erkältet.", note="Perfekt con *haben*: *habe mich erkältet*."),
         tr(1, "Me lavo las manos.", "Ich wasche mir die Hände.", note="Otro objeto → *mir*; y artículo, no posesivo."),
         tr(1, "¿Cómo te sentís?", "Wie fühlst du dich?", note="*du* → *dich*."),
@@ -329,8 +350,8 @@ WEEK = {
         cz(2, "Escribí el imperativo de *haben* con *du*.", "___ keine Angst, das ist nicht schlimm!", "Hab", ["Habe"], "*haben → Hab!*: la raíz, sin *-en* (ojo, no sale de *du hast*). *Habe!* también vale, pero suena a libro."),
         ch(2, "Elegí el imperativo de *sein*.", "Kinder, ___ bitte leise, Papa schläft!", "seid", ["seid", "sind", "seit"], "A varios (*ihr*): *Seid!*, con *d*. *seit* es «desde»."),
         cz(2, "Escribí el imperativo de *sein* con *du*.", "___ nicht so nervös! Das ist nur ein Test.", "Sei", note="*sein* es irregular: *Sei!* (du), *Seid!* (ihr), *Seien Sie!* (usted)."),
-        tr(2, "El médico dice que me quede en cama.", "Der Arzt sagt, ich soll im Bett bleiben.", ["Der Arzt sagt, ich soll im Bett bleiben.", "Die Ärztin sagt, ich soll im Bett bleiben.", "Der Arzt sagt ich soll im Bett bleiben."], "La indicación de otro: *sollen*."),
-        tr(2, "¿Querés que te haga un té?", "Soll ich dir einen Tee machen?", ["Soll ich dir einen Tee machen?", "Soll ich dir Tee machen?", "Soll ich einen Tee für dich machen?"], "*Soll ich…?* para ofrecer."),
+        tr(2, "El médico dice que me quede en cama.", "Der Arzt sagt, ich soll im Bett bleiben.", ["Der Arzt sagt, ich soll im Bett bleiben.", "Die Ärztin sagt, ich soll im Bett bleiben.", "Der Arzt sagt ich soll im Bett bleiben.", "Der Arzt sagt, dass ich im Bett bleiben soll.", "Die Ärztin sagt, dass ich im Bett bleiben soll.", "Der Arzt sagt, ich solle im Bett bleiben."], "La indicación de otro: *sollen*."),
+        tr(2, "¿Querés que te haga un té?", "Soll ich dir einen Tee machen?", ["Soll ich dir einen Tee machen?", "Soll ich dir Tee machen?", "Soll ich einen Tee für dich machen?", "Soll ich dir einen Tee kochen?", "Möchtest du, dass ich dir einen Tee mache?", "Willst du, dass ich dir einen Tee mache?"], "*Soll ich…?* para ofrecer."),
         tr(2, "Tenés que tomar mucha agua.", "Du sollst viel Wasser trinken.", ["Du sollst viel Wasser trinken.", "Du musst viel Wasser trinken."], "Si es el consejo del médico, *sollst*; *musst* también es correcto."),
         ty(2, "Escribí en alemán, con artículo.", "«la farmacia»", "die Apotheke", note="*die Drogerie* vende cosméticos, no remedios. " + MAY),
         # parte 2 — repaso: dos objetos y sein/ihr
@@ -345,8 +366,8 @@ WEEK = {
         tr(0, "¿Tenés frío?", "Ist dir kalt?", ["Ist dir kalt?", "Ist dir auch kalt?"], "*dir* (dativo) + *ist kalt*. «Bist du kalt?» pregunta si sos frío de carácter."),
         ch(0, "Encontrá el error.", "¿Qué oración tiene un error?", "Ich bin schlecht, ich gehe nach Hause.", ["Ich bin schlecht, ich gehe nach Hause.", "Mir ist schlecht, ich gehe nach Hause.", "Das ist mir egal."], "«Estoy descompuesto» = *Mir ist schlecht*. *Ich bin schlecht* es «soy malo»."),
         # parte 2 — repaso: wo o wohin (semana 14)
-        cz(2, "Escribí el artículo.", "Leg das Rezept bitte auf ___ Tisch. (der Tisch)", "den", note="*legen* = poner: hay destino (*Wohin?*), acusativo: *auf den Tisch*."),
-        cz(2, "Escribí el artículo.", "Das Rezept liegt auf ___ Tisch. (der Tisch)", "dem", note="*liegen* = estar: sin destino (*Wo?*), dativo: *auf dem Tisch*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Leg das Rezept bitte auf ___ Tisch. (der Tisch)", "den", note="*legen* = poner: hay destino (*Wohin?*), acusativo: *auf den Tisch*."),
+        cz(2, "Escribí el artículo definido (el, la, los).", "Das Rezept liegt auf ___ Tisch. (der Tisch)", "dem", note="*liegen* = estar: sin destino (*Wo?*), dativo: *auf dem Tisch*."),
         tr(2, "Puse los remedios en el cajón.", "Ich habe die Medikamente in die Schublade gelegt.", ["Ich habe die Medikamente in die Schublade gelegt.", "Ich habe die Medikamente in die Schublade getan.", "Ich habe die Tabletten in die Schublade gelegt.", "Ich habe die Tabletten in die Schublade getan."], "«Puse… en» tiene destino: *in die Schublade* (acusativo), con *legen → gelegt*."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error

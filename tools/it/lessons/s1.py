@@ -16,7 +16,7 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Un alfabeto de 21 letras",
-  "q": [{"prompt": "¿Cómo se escribe «señor» en italiano?", "answer": "signore", "options": ["signore", "señore", "sinnore"]}, {"prompt": "¿Qué letra no suena nunca en italiano?", "answer": "h", "options": ["h", "g", "s"]}],
+  "q": [{"prompt": "¿Cómo se escribe en italiano el sonido «ñ» de «señor»?", "answer": "gn", "options": ["gn", "nn", "gl"], "why": "El sonido «ñ» se escribe *gn*: *signore*, *lasagna*. *Gli* es la «ll» de antes y *nn*, una *n* larga."}, {"prompt": "¿Qué letra no suena nunca en italiano?", "answer": "h", "options": ["h", "g", "s"], "why": "*Ho*, *hai*, *ha*: la *h* se escribe y no suena. En *g* y *s* siempre hay sonido."}],
   "r": "Sin *j, k, w, x, y* (salvo préstamos) ni *ñ*. La *h* no suena "
        "nunca. Las vocales, limpias como en castellano.",
   "ex": [["il *j*azz, il *w*eekend", "préstamos: se escriben como en el original"],
@@ -76,7 +76,7 @@ LESSONS = {
            "que aprenderlas con el oído."]},
 
  {"h": "Detalles que se pegan rápido",
-  "q": [{"prompt": "¿Cómo suena «questo»?", "answer": "«cuésto»", "options": ["«cuésto»", "«késto»", "«güésto»"]}, {"prompt": "¿Cuál se pronuncia con r vibrante, como «perro»?", "answer": "carro", "options": ["carro", "caro", "cara"]}],
+  "q": [{"prompt": "¿Cómo suena «questo»?", "answer": "«cuésto»", "options": ["«cuésto»", "«késto»", "«güésto»"], "why": "En *qu* la *u* siempre suena: *questo* es «cuésto». El sonido «ke» se escribe *che*."}, {"prompt": "¿Cuál se pronuncia con r vibrante, como «perro»?", "answer": "carro", "options": ["carro", "caro", "cara"], "why": "La *rr* vibra como en «perro». *Caro* y *cara* llevan una *r* de un solo golpe."}],
   "r": "*qu* suena «cu». La *s* entre vocales suele ser sonora. La *r* "
        "simple es un toque; la *rr*, vibrante.",
   "ex": [["*qu*esto", "«cuésto», nunca «késto»"],
@@ -200,7 +200,7 @@ LESSONS = {
           "allergie*, *energia → energie*."},
 
  {"h": "Los que no cambian",
-  "q": [{"prompt": "Plural de «la città»", "answer": "le città", "options": ["le città", "le cittàs", "le citte"]}, {"prompt": "Plural de «il film»", "answer": "i film", "options": ["i film", "i filmi", "i films"]}, {"prompt": "Plural de «la crisi»", "answer": "le crisi", "options": ["le crisi", "le crise", "le crisis"]}],
+  "q": [{"prompt": "Plural de «la città»", "answer": "le città", "options": ["le città", "la città", "i città"], "why": "Lo que termina en vocal con tilde no cambia: el plural lo dice solo el artículo, *le città*."}, {"prompt": "Plural de «il film»", "answer": "i film", "options": ["i film", "il film", "gli film"], "why": "*Film* termina en consonante y no cambia. El plural va en el artículo: *il film*, *i film*."}, {"prompt": "Plural de «la crisi»", "answer": "le crisi", "options": ["le crisi", "la crisi", "i crisi"], "why": "Lo que termina en *-i* no cambia, y *crisi* es femenino: *la crisi*, *le crisi*."}],
   "r": "**Invariables**: terminados en consonante, en vocal con tilde, "
        "monosílabos y en *-i*. Solo cambia el artículo.",
   "ex": [["*il* film → *i* film", "la película → las películas"],
@@ -230,7 +230,7 @@ LESSONS = {
           "nunca «gli uova»."},
 
  {"h": "Géneros que no coinciden",
-  "q": [{"prompt": "¿Cuál está bien? «la leche»", "answer": "il latte", "options": ["il latte", "la latte", "lo latte"]}, {"prompt": "¿Cuál está bien? «la sangre»", "answer": "il sangue", "options": ["il sangue", "la sangue", "lo sangue"]}, {"prompt": "¿Cuál está bien? «los problemas»", "answer": "i problemi", "options": ["i problemi", "le probleme", "i problema"]}],
+  "q": [{"prompt": "¿Cuál está bien? «la leche»", "answer": "il latte", "options": ["il latte", "la latte", "lo latte"], "why": "*Latte* es masculino, al revés que «la leche». Y con *l-* adelante el artículo es *il*, no *lo*."}, {"prompt": "¿Cuál está bien? «la sangre»", "answer": "il sangue", "options": ["il sangue", "la sangue", "lo sangue"], "why": "*Sangue* es masculino, al revés que «la sangre». *Lo* es para *z* o *s* + consonante."}, {"prompt": "¿Cuál está bien? «los problemas»", "answer": "i problemi", "options": ["i problemi", "le problemi", "i problema"], "why": "*Problema* es masculino aunque termine en *-a*, y esos masculinos hacen el plural en *-i*."}],
   "r": "No confíes en el castellano: muchos géneros no coinciden. *il "
        "latte, il fiore* son masculinos; *la fine* es femenino.",
   "ex": [["*il* latte", "la leche"],
@@ -250,10 +250,12 @@ LESSONS = {
            "tavola* (la mesa servida).",
            "Los helenismos en *-ma* y *-eta* son masculinos como en "
            "castellano y hacen el plural en *-i*: *il problema → i "
-           "problemi*, *il programma, il sistema, il tema, il poeta*."]},
+           "problemi*, *il programma, il sistema, il tema, il poeta*. Y hay "
+           "femeninos que valen también para un hombre: *la persona*, *la "
+           "guida* (el o la guía), *la spia* (el o la espía)."]},
 
  {"h": "Los de -ista",
-  "q": [{"prompt": "Plural de «la turista» (mujeres)", "answer": "le turiste", "options": ["le turiste", "le turisti", "le turista"]}, {"prompt": "Plural de «il giornalista»", "answer": "i giornalisti", "options": ["i giornalisti", "i giornaliste", "i giornalista"]}],
+  "q": [{"prompt": "Plural de «la turista» (mujeres)", "answer": "le turiste", "options": ["le turiste", "le turisti", "le turista"], "why": "Con mujeres, *-ista* hace el plural en *-iste*. *Turisti* son varones o un grupo mixto."}, {"prompt": "Plural de «il giornalista»", "answer": "i giornalisti", "options": ["i giornalisti", "i giornaliste", "i giornalista"], "why": "*Il giornalista* es un varón: plural en *-isti*. *Le giornaliste* son todas mujeres."}],
   "r": "En singular sirven para los dos géneros (*il / la giornalista*); en "
        "plural se separan: *i giornalisti* / *le giornaliste*.",
   "ex": [["*il* turista / *la* turista", "el turista / la turista"],
@@ -342,9 +344,9 @@ LESSONS = {
   "warn": "Distinto del castellano: *il latte* (la leche), *il fiore* (la "
           "flor), *il sale* (la sal). Y *la mano*, *la foto*, *la radio* son "
           "femeninos aunque terminen en -o.",
-  "qq": [{"prompt": "¿Qué artículo lleva «latte» (la leche)?", "answer": "il", "options": ["il", "la", "le"]},
-         {"prompt": "¿Masculino o femenino? «stazione»", "answer": "femenino", "options": ["femenino", "masculino", "los dos"]},
-         {"prompt": "¿Qué artículo lleva «mano»?", "answer": "la", "options": ["la", "il", "le"]}]},
+  "qq": [{"prompt": "¿Qué artículo lleva «latte» (la leche)?", "answer": "il", "options": ["il", "la", "le"], "why": "*Latte* es masculino, al revés que «la leche»: *il latte*."},
+         {"prompt": "¿Masculino o femenino? «stazione»", "answer": "femenino", "options": ["femenino", "masculino", "los dos"], "why": "Lo que termina en *-zione* es siempre femenino, como «-ción»: *la stazione*, *la lezione*."},
+         {"prompt": "¿Qué artículo lleva «mano»?", "answer": "la", "options": ["la", "il", "le"], "why": "*Mano* es femenino aunque termine en *-o*, igual que «la mano»."}]},
 
  {"h": "il y la: delante de consonante",
   "r": "Delante de consonante: *il* para el masculino, *la* para el "
@@ -356,8 +358,8 @@ LESSONS = {
          ["*il* pane e *la* pasta", "el pan y la pasta"]],
   "tip": "Nunca aprendas un sustantivo solo: *il pane*, *la chiave*. El "
          "artículo es la única pista segura del género.",
-  "qq": [{"prompt": "Elegí el artículo", "stem": "___ pane", "answer": "il", "options": ["il", "la", "l'"]},
-         {"prompt": "Elegí el artículo", "stem": "___ chiave (la llave)", "answer": "la", "options": ["la", "il", "l'"]}]},
+  "qq": [{"prompt": "Elegí el artículo", "stem": "___ pane", "answer": "il", "options": ["il", "la", "l'"], "why": "*Pane* es masculino, como «el pan», y empieza con una consonante común: *il*."},
+         {"prompt": "Elegí el artículo", "stem": "___ chiave (la llave)", "answer": "la", "options": ["la", "il", "l'"], "why": "*Chiave* es femenino, como «la llave», y empieza con consonante: *la*."}]},
 
  {"h": "l': delante de vocal, para los dos géneros",
   "r": "Delante de vocal, *il* y *la* pierden la vocal y quedan en *l'*: "
@@ -369,8 +371,8 @@ LESSONS = {
          ["*l'*hotel", "el hotel"]],
   "warn": "*l'* no dice el género: *l'amico*, *l'amica*. Y ojo: en castellano "
           "«el agua», pero *l'acqua* es femenino (*l'acqua fresca*).",
-  "qq": [{"prompt": "Elegí el artículo", "stem": "___ amica", "answer": "l'", "options": ["l'", "la", "il"]},
-         {"prompt": "Elegí el artículo", "stem": "___ ora (la hora)", "answer": "l'", "options": ["l'", "la", "il"]}]},
+  "qq": [{"prompt": "Elegí el artículo", "stem": "___ amica", "answer": "l'", "options": ["l'", "la", "il"], "why": "*Amica* es femenino y empieza con vocal: *la* pierde la *a* y queda *l'amica*."},
+         {"prompt": "Elegí el artículo", "stem": "___ ora (la hora)", "answer": "l'", "options": ["l'", "la", "il"], "why": "*Ora* empieza con vocal: *la* + *ora* da *l'ora*."}]},
 
  # ---------------------------------------------------------------- parte 2
  {"h": "lo: para los comienzos difíciles",
@@ -385,9 +387,9 @@ LESSONS = {
           "*s* seguida de consonante.",
   "tip": "El castellano dice «estudiante», con una *e* de apoyo. El italiano "
          "no la pone en la palabra: la pone en el artículo, *lo studente*.",
-  "qq": [{"prompt": "Elegí el artículo", "stem": "___ zucchero", "answer": "lo", "options": ["lo", "il", "la"]},
-         {"prompt": "Elegí el artículo", "stem": "___ sole (el sol)", "answer": "il", "options": ["il", "lo", "l'"]},
-         {"prompt": "Elegí el artículo", "stem": "___ specchio (el espejo)", "answer": "lo", "options": ["lo", "il", "la"]}]},
+  "qq": [{"prompt": "Elegí el artículo", "stem": "___ zucchero", "answer": "lo", "options": ["lo", "il", "la"], "why": "*Zucchero* es masculino y empieza con *z*: *lo*, nunca *il*."},
+         {"prompt": "Elegí el artículo", "stem": "___ sole (el sol)", "answer": "il", "options": ["il", "lo", "l'"], "why": "*Sole* empieza con *s* + vocal, que es fácil: *il sole*. *Lo* pide *s* + consonante."},
+         {"prompt": "Elegí el artículo", "stem": "___ specchio (el espejo)", "answer": "lo", "options": ["lo", "il", "la"], "why": "*Specchio* es masculino y empieza con *s* + consonante: *lo specchio*."}]},
 
  {"h": "El plural: i, gli, le",
   "r": "*il* → *i*. *lo* y *l'* masculino → *gli*. *la* y *l'* femenino → "
@@ -404,9 +406,9 @@ LESSONS = {
          ["*le* amiche", "las amigas"]],
   "warn": "*gli* y *le* no se apostrofan: *gli amici*, *le amiche*. Y *i "
           "amici* no existe: delante de vocal, siempre *gli*.",
-  "qq": [{"prompt": "Plural de «lo zaino»", "answer": "gli zaini", "options": ["gli zaini", "i zaini", "le zaini"]},
-         {"prompt": "Plural de «l'amica»", "answer": "le amiche", "options": ["le amiche", "gli amiche", "l'amiche"]},
-         {"prompt": "Plural de «l'errore» (el error)", "answer": "gli errori", "options": ["gli errori", "i errori", "le errori"]}]},
+  "qq": [{"prompt": "Plural de «lo zaino»", "answer": "gli zaini", "options": ["gli zaini", "i zaini", "le zaini"], "why": "El plural de *lo* es *gli*: *lo zaino*, *gli zaini*. *I* es el plural de *il*."},
+         {"prompt": "Plural de «l'amica»", "answer": "le amiche", "options": ["le amiche", "gli amiche", "l'amiche"], "why": "En femenino el plural es siempre *le*, sin apóstrofo: *l'amica*, *le amiche*."},
+         {"prompt": "Plural de «l'errore» (el error)", "answer": "gli errori", "options": ["gli errori", "i errori", "le errori"], "why": "*Errore* es masculino y empieza con vocal: *l'* pasa a *gli*."}]},
 
  {"h": "Palabras que no cambian: el artículo dice el número",
   "r": "Vocal con tilde (*città*), palabras extranjeras (*film*) y "
@@ -422,8 +424,8 @@ LESSONS = {
          ["*le* foto", "las fotos"]],
   "tip": "*la gente* es singular, como en castellano: *la gente è "
          "simpatica*.",
-  "qq": [{"prompt": "Traducí: «las ciudades»", "answer": "le città", "options": ["le città", "le cittàs", "i città"]},
-         {"prompt": "Traducí: «las películas»", "answer": "i film", "options": ["i film", "le film", "i films"]}]},
+  "qq": [{"prompt": "Traducí: «las ciudades»", "answer": "le città", "options": ["le città", "la città", "i città"], "why": "*Città* no cambia: que son varias lo dice *le*. Y es femenino: nunca *i*."},
+         {"prompt": "Traducí: «las películas»", "answer": "i film", "options": ["i film", "le film", "gli film"], "why": "*Film* no cambia y es masculino: *i film*. *Gli* va delante de vocal, *z* o *s* + consonante."}]},
 
  # ---------------------------------------------------------------- parte 3
  {"h": "un, uno, una: la misma lógica",
@@ -444,9 +446,9 @@ LESSONS = {
           "nunca lleva apóstrofo: *un amico*, *un errore*. Pregunta clásica de examen.",
   "tip": "En plural no hay indeterminado: «unos amigos» es *degli amici* o "
          "simplemente *amici*. Lo ves en la última parte.",
-  "qq": [{"prompt": "Elegí el artículo", "stem": "___ zaino", "answer": "uno", "options": ["uno", "un", "una"]},
-         {"prompt": "Elegí el artículo", "stem": "___ entrata (la entrada)", "answer": "un'", "options": ["un'", "un", "uno"]},
-         {"prompt": "Elegí el artículo", "stem": "___ errore (el error)", "answer": "un", "options": ["un", "un'", "uno"]}]},
+  "qq": [{"prompt": "Elegí el artículo", "stem": "___ zaino", "answer": "uno", "options": ["uno", "un", "una"], "why": "Donde va *lo* va *uno*: *lo zaino*, *uno zaino*."},
+         {"prompt": "Elegí el artículo", "stem": "___ entrata (la entrada)", "answer": "un'", "options": ["un'", "un", "uno"], "why": "*Entrata* es femenino y empieza con vocal: *una* pierde la *a* y lleva apóstrofo."},
+         {"prompt": "Elegí el artículo", "stem": "___ errore (el error)", "answer": "un", "options": ["un", "un'", "uno"], "why": "*Errore* es masculino: *un*, sin apóstrofo. *Un'* es solo para el femenino."}]},
 
  # ---------------------------------------------------------------- parte 4
  {"h": "Posesivos: con artículo",
@@ -469,12 +471,12 @@ LESSONS = {
           "padre*).",
   "tip": "Si se entiende de quién es, alcanza el artículo: *arriva con la "
          "moglie*, llega con su mujer.",
-  "qq": [{"prompt": "Traducí: «mi libro»", "answer": "il mio libro", "options": ["il mio libro", "mio libro", "la mia libro"]},
-         {"prompt": "Traducí: «mi madre»", "answer": "mia madre", "options": ["mia madre", "la mia madre", "mia la madre"]},
-         {"prompt": "Traducí: «mis hermanos»", "answer": "i miei fratelli", "options": ["i miei fratelli", "miei fratelli", "il mio fratelli"]},
-         {"prompt": "Traducí: «sus libros» (de ella)", "answer": "i suoi libri", "options": ["i suoi libri", "le sue libri", "i sui libri"]},
-         {"prompt": "Traducí: «nuestra casa»", "answer": "la nostra casa", "options": ["la nostra casa", "il nostro casa", "nostra casa"]},
-         {"prompt": "Traducí: «tus amigas»", "answer": "le tue amiche", "options": ["le tue amiche", "le tuoi amiche", "i tuoi amiche"]}]},
+  "qq": [{"prompt": "Traducí: «mi libro»", "answer": "il mio libro", "options": ["il mio libro", "mio libro", "la mia libro"], "why": "El posesivo lleva artículo, y los dos concuerdan con *libro*: *il mio libro*."},
+         {"prompt": "Traducí: «mi madre»", "answer": "mia madre", "options": ["mia madre", "la mia madre", "mia la madre"], "why": "Con un pariente en singular el artículo se va: *mia madre*, *mio padre*."},
+         {"prompt": "Traducí: «mis hermanos»", "answer": "i miei fratelli", "options": ["i miei fratelli", "miei fratelli", "il mio fratelli"], "why": "Con parientes en plural el artículo vuelve: *i miei fratelli*."},
+         {"prompt": "Traducí: «sus libros» (de ella)", "answer": "i suoi libri", "options": ["i suoi libri", "le sue libri", "i sui libri"], "why": "*Suoi* concuerda con *libri*, masculino plural, y no con ella. *Sui* es «sobre los»."},
+         {"prompt": "Traducí: «nuestra casa»", "answer": "la nostra casa", "options": ["la nostra casa", "il nostro casa", "nostra casa"], "why": "*Casa* es femenino: artículo y posesivo también, *la nostra casa*."},
+         {"prompt": "Traducí: «tus amigas»", "answer": "le tue amiche", "options": ["le tue amiche", "le tuoi amiche", "i tuoi amiche"], "why": "*Amiche* es femenino plural, y todo concuerda: *le tue amiche*."}]},
 
  {"h": "Países sí, ciudades no",
   "r": "Países, regiones y continentes llevan artículo: *l'Italia*, *la "
@@ -487,8 +489,8 @@ LESSONS = {
          ["*Le* Filippine sono in Asia.", "Filipinas está en Asia."]],
   "warn": "Muchas islas van sin artículo: *Malta*, *Cuba*, *Capri*. Otras "
           "lo llevan: *la Sicilia*, *la Sardegna*. Se memorizan.",
-  "qq": [{"prompt": "Completá", "stem": "___ Francia è grande.", "answer": "La", "options": ["La", "(nada)", "Il"]},
-         {"prompt": "Completá", "stem": "___ Milano è in Lombardia.", "answer": "(nada)", "options": ["(nada)", "Il", "La"]}]},
+  "qq": [{"prompt": "Completá", "stem": "___ Francia è grande.", "answer": "La", "options": ["La", "(nada)", "Il"], "why": "Los países llevan artículo: *la Francia*, *l'Italia*."},
+         {"prompt": "Completá", "stem": "___ Milano è in Lombardia.", "answer": "(nada)", "options": ["(nada)", "Il", "La"], "why": "Las ciudades van sin artículo: *Milano*, *Roma*. Países y regiones sí lo llevan."}]},
 
  {"h": "Lo general, los idiomas, los días",
   "r": "Llevan artículo lo general (*la musica*), los idiomas "
@@ -502,8 +504,8 @@ LESSONS = {
          ["*Il* vino italiano è buono.", "El vino italiano es bueno."]],
   "tip": "*il sabato* = todos los sábados; *sabato*, sin artículo = este "
          "sábado.",
-  "qq": [{"prompt": "Traducí: «Me gusta el café»", "answer": "Mi piace il caffè", "options": ["Mi piace il caffè", "Mi piace caffè", "Mi piace lo caffè"]},
-         {"prompt": "¿Qué significa «Il sabato lavoro»?", "answer": "Los sábados trabajo.", "options": ["Los sábados trabajo.", "Este sábado trabajo.", "El sábado pasado trabajé."]}]},
+  "qq": [{"prompt": "Traducí: «Me gusta el café»", "answer": "Mi piace il caffè", "options": ["Mi piace il caffè", "Mi piace caffè", "Mi piace lo caffè"], "why": "Lo que te gusta en general lleva artículo, como en castellano. Y *caffè* pide *il*."},
+         {"prompt": "¿Qué significa «Il sabato lavoro»?", "answer": "Los sábados trabajo.", "options": ["Los sábados trabajo.", "Este sábado trabajo.", "El sábado pasado trabajé."], "why": "El artículo dice que pasa siempre: *il sabato*, los sábados. Este sábado es *sabato*, a secas."}]},
 
  # ---------------------------------------------------------------- parte 5
  {"h": "Preposición + artículo = una sola palabra",
@@ -526,9 +528,9 @@ LESSONS = {
            "*di* pasa a *de-*, *in* a *ne-*; pegalos y doblá la *l*: *nello "
            "studio*, *della macchina*, *dei miei figli*, *all'amico*. *da* es "
            "«desde», «de» y también «en lo de»: *dal medico*, *dai nonni*."],
-  "qq": [{"prompt": "in + lo studio", "answer": "nello studio", "options": ["nello studio", "nel studio", "in lo studio"]},
-         {"prompt": "di + i miei figli", "answer": "dei miei figli", "options": ["dei miei figli", "di i miei figli", "degli miei figli"]},
-         {"prompt": "a + l'amico", "answer": "all'amico", "options": ["all'amico", "al amico", "a l'amico"]}]},
+  "qq": [{"prompt": "in + lo studio", "answer": "nello studio", "options": ["nello studio", "nel studio", "in lo studio"], "why": "*In* + *lo* se funden en *nello*. *Nel* es *in* + *il*, y *studio* no lleva *il*."},
+         {"prompt": "di + i miei figli", "answer": "dei miei figli", "options": ["dei miei figli", "di i miei figli", "degli miei figli"], "why": "*Di* + *i* se funden en *dei*. *Degli* viene de *di* + *gli*, y acá el artículo es *i*."},
+         {"prompt": "a + l'amico", "answer": "all'amico", "options": ["all'amico", "al amico", "a l'amico"], "why": "*A* + *l'* se funden en *all'*, con dos *l* y apóstrofo."}]},
 
  {"h": "Sin artículo, no hay fusión",
   "r": "Si la palabra va sin artículo, la preposición queda sola: *di "
@@ -550,9 +552,9 @@ LESSONS = {
            "*di* sola, delante de vocal, puede apostrofarse: *d'*. Es común en "
            "frases hechas: *l'isola d'Elba*, *un po' d'acqua*, *d'inverno* (en "
            "invierno), *un anello d'oro* (un anillo de oro)."],
-  "qq": [{"prompt": "Completá", "stem": "Lavoro ___ Francia.", "answer": "in", "options": ["in", "nella", "alla"]},
-         {"prompt": "Completá", "stem": "La capitale ___ Italia è Roma.", "answer": "dell'", "options": ["dell'", "nell'", "della"]},
-         {"prompt": "Completá", "stem": "La capitale ___ Cuba è L'Avana.", "answer": "di", "options": ["di", "della", "del"]}]},
+  "qq": [{"prompt": "Completá", "stem": "Lavoro ___ Francia.", "answer": "in", "options": ["in", "nella", "alla"], "why": "Estar en un país se dice con *in* sin artículo: *in Francia*, *in Italia*."},
+         {"prompt": "Completá", "stem": "La capitale ___ Italia è Roma.", "answer": "dell'", "options": ["dell'", "nell'", "della"], "why": "«Capital de»: *di* + *l'Italia* da *dell'Italia*. *Nell'* sería «en»."},
+         {"prompt": "Completá", "stem": "La capitale ___ Cuba è L'Avana.", "answer": "di", "options": ["di", "della", "del"], "why": "*Cuba* es de los países sin artículo: sin artículo no hay fusión, *di Cuba*."}]},
 
  # ---------------------------------------------------------------- parte 6
  {"h": "El partitivo: «algo de», «unos»",
@@ -574,10 +576,10 @@ LESSONS = {
            "indeterminado: *non ho nessun problema*, *nessuno studente*, "
            "*nessuna idea*. *neanche* vuelve con las demás negaciones en la "
            "semana 18."],
-  "qq": [{"prompt": "Completá", "stem": "Avete ___ pasta fresca?", "answer": "della", "options": ["della", "del", "delle"]},
-         {"prompt": "Completá", "stem": "Compro ___ olio.", "answer": "dell'", "options": ["dell'", "del", "degli"]},
-         {"prompt": "Completá", "stem": "Non ho ___ fratelli.", "answer": "(nada)", "options": ["(nada)", "dei", "nessuni"]},
-         {"prompt": "Completá", "stem": "Non c'è ___ lenzuolo.", "answer": "nessun", "options": ["nessun", "nessuno", "nessuna"]}]},
+  "qq": [{"prompt": "Completá", "stem": "Avete ___ pasta fresca?", "answer": "della", "options": ["della", "del", "delle"], "why": "«Un poco de» es *di* + artículo: *la pasta*, *della pasta*."},
+         {"prompt": "Completá", "stem": "Compro ___ olio.", "answer": "dell'", "options": ["dell'", "del", "degli"], "why": "*Olio* empieza con vocal: *l'olio*, y entonces *dell'olio*."},
+         {"prompt": "Completá", "stem": "Non ho ___ fratelli.", "answer": "(nada)", "options": ["(nada)", "dei", "nessuni"], "why": "En negativo el partitivo desaparece: *non ho fratelli*, a secas."},
+         {"prompt": "Completá", "stem": "Non c'è ___ lenzuolo.", "answer": "nessun", "options": ["nessun", "nessuno", "nessuna"], "why": "*Nessun* copia a *un*: *un lenzuolo*, *nessun lenzuolo*. *Nessuno* iría donde va *uno*."}]},
 
  {"h": "Otras maneras: un po' di, qualche, alcuni",
   "r": "*un po' di* + lo que no se cuenta; *qualche* + **singular**; "
@@ -589,8 +591,8 @@ LESSONS = {
          ["*alcuni* articoli", "algunos artículos"]],
   "warn": "*qualche* va siempre con singular aunque signifique «algunos»: "
           "*qualche giorno*, nunca *qualche giorni*.",
-  "qq": [{"prompt": "«algunos días», con qualche", "answer": "qualche giorno", "options": ["qualche giorno", "qualche giorni", "qualcuni giorni"]},
-         {"prompt": "Completá", "stem": "Ho ___ lettere da scrivere.", "answer": "alcune", "options": ["alcune", "alcuni", "qualche"]}]},
+  "qq": [{"prompt": "«algunos días», con qualche", "answer": "qualche giorno", "options": ["qualche giorno", "qualche giorni", "alcuni giorno"], "why": "*Qualche* va siempre con singular, aunque sean varios: *qualche giorno*."},
+         {"prompt": "Completá", "stem": "Ho ___ lettere da scrivere.", "answer": "alcune", "options": ["alcune", "alcuni", "qualche"], "why": "*Lettere* es femenino plural: *alcune*. *Qualche* pediría singular: *qualche lettera*."}]},
 ]},
 
 4: {
@@ -624,7 +626,9 @@ LESSONS = {
          ["un uomo *povero* / un *povero* uomo", "un hombre pobre / un pobre hombre"],
          ["una borsa *cara* / una *cara* amica", "una cartera cara / una amiga querida"]],
   "warn": "Colores, nacionalidades y formas van siempre detrás: *una "
-          "macchina rossa*, *un vino italiano*, nunca «una rossa macchina»."},
+          "macchina rossa*, *un vino italiano*, nunca «una rossa macchina».",
+  "tip": "Falso amigo de los adjetivos: *largo* es ancho. Lo que mide mucho "
+         "de punta a punta es *lungo*: *un viaggio lungo*."},
 
  {"h": "bello y quello copian al artículo",
   "r": "Delante del sustantivo, *bello* y *quello* cambian como el "
@@ -658,10 +662,12 @@ LESSONS = {
          ["*quest'*anno", "este año"]],
   "warn": "No existe «esto» aparte: *questo* sirve para las dos cosas (*Questo "
           "è il mio libro*). Y el plural masculino es *questi*, nunca «questos».",
-  "qq": [{"prompt": "Traducí: «estas casas»", "answer": "queste case", "options": ["queste case", "questi case", "questas case"]},
-         {"prompt": "Traducí: «estos libros»", "answer": "questi libri", "options": ["questi libri", "questos libri", "queste libri"]}]},
+  "qq": [{"prompt": "Traducí: «estas casas»", "answer": "queste case", "options": ["queste case", "questi case", "questa case"], "why": "*Case* es femenino plural: *queste*. *Questi* es para el masculino."},
+         {"prompt": "Traducí: «estos libros»", "answer": "questi libri", "options": ["questi libri", "questo libri", "queste libri"], "why": "*Libri* es masculino plural: *questi*. El plural en *-e* es femenino."}]},
 
  {"h": "buono, grande, santo se acortan",
+  "q": [{"prompt": "¿Cuál está bien? «un buen estudiante»", "answer": "un buono studente", "options": ["un buono studente", "un buon studente", "un bel studente"], "why": "Delante de *s* + consonante vuelve la forma entera, como en *uno studente*."},
+        {"prompt": "Completá: «San Esteban»", "stem": "___ Stefano", "answer": "Santo", "options": ["Santo", "San", "Sant'"], "why": "Delante de *s* + consonante va entero: *Santo Stefano*. *San* es para los comienzos fáciles."}],
   "r": "*buono* delante copia a *un / uno / una / un'*. *grande* → *gran*, "
        "*grand'*. *santo* → *san*, *sant'*.",
   "ex": [["un *buon* amico, un *buono* studente", "un buen amigo, un buen estudiante"],
@@ -700,7 +706,7 @@ LESSONS = {
   "table": {"head": ["Ante...", "Ejemplo", "¿Cambia?"],
             "rows": [["adjetivo", "Anna è molto stanca.", "no: molto"],
                      ["sustantivo", "Ho molti amici. Ho molta fame.", "sí: molto, molta, molti, molte"],
-                     ["poco, igual", "Sono poco simpatici. Ho poche amiche.", "igual que molto"]]},
+                     ["poco y troppo (demasiado), igual", "Sono poco simpatici. È troppo caldo. Ho poche amiche.", "igual que molto"]]},
   "ex": [["Le case sono *molto* grandi.", "Las casas son muy grandes."],
          ["Ho *molte* amiche a Roma.", "Tengo muchas amigas en Roma."],
          ["Ho *molta* fame e *molto* sonno.", "Tengo mucha hambre y mucho sueño."],
@@ -709,8 +715,8 @@ LESSONS = {
           "*ha caldo*, *abbiamo fame*. «Sono freddo» dice que sos frío de carácter.",
   "tip": "El error típico es «sono molti stanchi»: ante adjetivo, *molto* "
          "queda igual.",
-  "qq": [{"prompt": "Completá", "stem": "Le ragazze sono ___ simpatiche.", "answer": "molto", "options": ["molto", "molte", "molti"]},
-         {"prompt": "Completá", "stem": "Ho ___ amiche a Roma.", "answer": "molte", "options": ["molte", "molto", "molti"]}]},
+  "qq": [{"prompt": "Completá", "stem": "Le ragazze sono ___ simpatiche.", "answer": "molto", "options": ["molto", "molte", "molti"], "why": "Delante de un adjetivo *molto* es «muy» y no cambia: *molto simpatiche*."},
+         {"prompt": "Completá", "stem": "Ho ___ amiche a Roma.", "answer": "molte", "options": ["molte", "molto", "molti"], "why": "Delante de un sustantivo *molto* es «muchas» y concuerda: *molte amiche*."}]},
 
 
  {"h": "Nacionalidades y profesiones",
@@ -742,6 +748,9 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Las tres conjugaciones",
+  "q": [{"prompt": "Completá: «Hablamos mucho.»", "stem": "___ molto. (parlare)", "answer": "Parliamo", "options": ["Parliamo", "Parlate", "Parlano"], "why": "*Noi* es siempre *-iamo*. *Parlate* es de ustedes y *parlano*, de ellos."},
+        {"prompt": "Completá: «Hablan inglés.» (ellos)", "stem": "___ inglese. (parlare)", "answer": "Parlano", "options": ["Parlano", "Parlate", "Parliamo"], "why": "*Loro* termina en *-ano*. *Parlate* es de *voi*, cuando les hablás a varios."},
+        {"prompt": "Completá: «Vendemos la casa.»", "stem": "___ la casa. (vendere)", "answer": "Vendiamo", "options": ["Vendiamo", "Vendono", "Vendete"], "why": "*-iamo* vale para las tres conjugaciones, también para *-ere*: *vendiamo*."}],
   "r": "*tu* termina **siempre en -i** y *noi* **siempre en -iamo**, en las "
        "tres conjugaciones.",
   "table": {"head": ["", "-are (parlare)", "-ere (vendere)", "-ire (dormire)", "-ire -isc (finire)"],
@@ -777,6 +786,8 @@ LESSONS = {
          "costruire, unire, guarire, colpire, restituire*."},
 
  {"h": "Grafías que cambian la raíz",
+  "q": [{"prompt": "Completá: «¿Qué buscás?»", "stem": "Cosa ___? (cercare)", "answer": "cerchi", "options": ["cerchi", "cerca", "cerco"], "why": "*Tu* termina en *-i*, y la *h* guarda el sonido «k». *Cerca* es de él o ella."},
+        {"prompt": "Completá: «¿Comés pizza?»", "stem": "___ la pizza? (mangiare)", "answer": "Mangi", "options": ["Mangi", "Mangia", "Mangio"], "why": "*Tu* termina en *-i*, y la raíz ya trae una: queda una sola. *Mangia* es de él o ella."}],
   "r": "La escritura sigue al **sonido**: *cercare → cerchi* (conserva la "
        "k); *mangiare → mangi* (la *i* sobra).",
   "table": {"head": ["Infinitivo", "Qué pasa", "tu", "noi"],
@@ -792,6 +803,8 @@ LESSONS = {
           "«studii»: una sola *i*."},
 
  {"h": "El sujeto se omite; Lei para usted",
+  "q": [{"prompt": "A una señora, de usted", "stem": "Signora, Lei ___ di Roma?", "answer": "è", "options": ["è", "sei", "siete"], "why": "Con *Lei* el verbo va en tercera persona, como «usted es». *Sei* es para un *tu*."},
+        {"prompt": "A un señor, de usted", "stem": "Signor Rossi, ___ parla spagnolo?", "answer": "Lei", "options": ["Lei", "Lui", "Voi"], "why": "*Lei* sirve para un hombre y para una mujer. *Lui* es «él», otra persona."}],
   "r": "La terminación ya dice quién habla: *io, tu, lui* solo para "
        "enfatizar. El trato formal es **Lei** + tercera persona singular.",
   "ex": [["Parl*o* italiano.", "Hablo italiano."],
@@ -861,8 +874,8 @@ LESSONS = {
   "tip": "Saber hacer algo es *sapere*: *so nuotare*, *sai guidare?* Poder "
          "(te dejan, estás en condiciones) es *potere*: *oggi non posso "
          "nuotare, ho la febbre*.",
-  "q": [{"prompt": "«No sé cocinar.»", "stem": "Non ___ cucinare.", "answer": "so", "options": ["so", "posso", "conosco"]},
-        {"prompt": "«Hoy no puedo salir: tengo que estudiar.»", "stem": "Oggi non ___ uscire: devo studiare.", "answer": "posso", "options": ["posso", "so", "conosco"]}],
+  "q": [{"prompt": "«No sé cocinar.»", "stem": "Non ___ cucinare.", "answer": "so", "options": ["so", "posso", "conosco"], "why": "Saber hacer algo es *sapere*: *so cucinare*. *Non posso cucinare* sería que algo te lo impide: no hay gas."},
+        {"prompt": "«Hoy no puedo salir: tengo que estudiar.»", "stem": "Oggi non ___ uscire: devo studiare.", "answer": "posso", "options": ["posso", "so", "conosco"], "why": "Salir sabés; hoy algo te lo impide: *posso*. *Non so uscire* sería que no sabés cómo se sale."}],
   "more": ["*fare* arma muchas frases hechas: *fare colazione* (desayunar), "
            "*fare la doccia* (ducharse), *fare la spesa* (hacer las compras), "
            "*fare una passeggiata* (dar un paseo), *fare la fila* (hacer "
@@ -901,6 +914,8 @@ LESSONS = {
            "*dare del tu / del Lei* (tutear / tratar de usted)."]},
 
  {"h": "Sin los diptongos del castellano",
+  "q": [{"prompt": "Completá: «No puedo venir.»", "stem": "Non ___ venire.", "answer": "posso", "options": ["posso", "può", "puoi"], "why": "En *io* la vocal queda entera: *posso*. El *uo* aparece en *puoi* y *può*."},
+        {"prompt": "Completá: «¿Venís con nosotros?» (a un amigo)", "stem": "___ con noi?", "answer": "Vieni", "options": ["Vieni", "Viene", "Vengo"], "why": "Este verbo sí tiene su *ie*: *vieni*, *viene*. Con *tu* termina en *-i*."}],
   "r": "En los verbos, donde el castellano rompe la vocal (*puedo, duermo, "
        "pienso*), el italiano **la deja entera**: *posso, dormo, penso*.",
   "ex": [["Non *posso* venire.", "No puedo venir."],
@@ -910,6 +925,8 @@ LESSONS = {
   "warn": "El italiano tiene sus propios *ie/uo* tónicos: *vieni, tieni, vuoi, può, siedo, muore*. En *gioco* la *i* es solo gráfica. Ante la duda, memorizá el *io*."},
 
  {"h": "essere o stare",
+  "q": [{"prompt": "Completá: «Estoy cansado.»", "stem": "___ stanco.", "answer": "Sono", "options": ["Sono", "Sto", "Ho"], "why": "Un estado va con *essere*. *Stare* queda para *sto bene*, *sto male* y quedarse."},
+        {"prompt": "Completá: «¿Cómo estás?»", "stem": "Come ___? — Bene, grazie.", "answer": "stai", "options": ["stai", "sei", "hai"], "why": "La salud va con *stare*. *Come sei?* pregunta cómo es alguien."}],
   "r": "*stare* = «estar» **de salud** y «quedarse». Estados, cualidades y "
        "ubicación van con *essere*.",
   "ex": [["Come *stai*?", "¿Cómo estás?"],
@@ -925,6 +942,8 @@ LESSONS = {
            "de humor), *essere d'accordo* (estar de acuerdo)."]},
 
  {"h": "stare + gerundio",
+  "q": [{"prompt": "Completá: «Estoy leyendo un libro.»", "stem": "Sto ___ un libro.", "answer": "leggendo", "options": ["leggendo", "letto", "leggere"], "why": "Los verbos en *-ere* hacen el gerundio en *-endo*: *leggendo*."},
+        {"prompt": "Completá: «Esta noche salgo con Ana.»", "stem": "Stasera ___ con Anna.", "answer": "esco", "options": ["esco", "sto uscendo", "uscendo"], "why": "Un plan va en presente, *esco*. *Sto uscendo* es estar cruzando la puerta ahora."}],
   "r": "*stare* + gerundio = acción **en curso ahora mismo**. Gerundio: "
        "*-are → -ando*, *-ere / -ire → -endo*.",
   "ex": [["*Sto leggendo* un libro.", "Estoy leyendo un libro."],
@@ -939,6 +958,8 @@ LESSONS = {
            "uscire* (estoy por salir), *il treno sta per partire*."]},
 
  {"h": "tenere y salire",
+  "q": [{"prompt": "Completá: «Tengo hambre.»", "stem": "___ fame.", "answer": "Ho", "options": ["Ho", "Tengo", "Sono"], "why": "Hambre, años o hijos van con *avere*. *Tenere* es sostener o guardar."},
+        {"prompt": "Completá: «Subo al tercer piso.»", "stem": "___ al terzo piano.", "answer": "Salgo", "options": ["Salgo", "Esco", "Sale"], "why": "*Salgo* es «subo», aunque suene a «salgo». Salir es *uscire*: *esco*."}],
   "r": "*tenere* (sostener, guardar) y *salire* (subir) también meten la **g** "
        "en *io* y *loro*: *tengo / tengono*, *salgo / salgono*.",
   "table": {"head": ["", "tenere", "salire"],
@@ -971,6 +992,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Cardinales: una sola palabra",
+  "q": [{"prompt": "¿Cómo se escribe 2.000?", "answer": "duemila", "options": ["duemila", "due mille", "duecento"], "why": "En plural *mille* pasa a *mila*, y va pegado: *duemila*."},
+        {"prompt": "¿Cómo se escribe 28?", "answer": "ventotto", "options": ["ventotto", "venti otto", "ottanta"], "why": "Va pegado, y *venti* pierde la *i* delante de *otto*."}],
   "r": "Se escriben **pegados**: *ventidue*. *-uno* y *-otto* comen la "
        "vocal de la decena: *ventuno, ventotto*. *-tré* final lleva tilde.",
   "table": {"head": ["", "", "", ""],
@@ -1012,6 +1035,8 @@ LESSONS = {
            "siglo XX), *la Seconda Guerra Mondiale*, *il Terzo Mondo*."]},
 
  {"h": "Fechas",
+  "q": [{"prompt": "Completá: «Hoy es 5 de mayo.»", "stem": "Oggi è ___.", "answer": "il 5 maggio", "options": ["il 5 maggio", "il 5 di maggio", "5 di maggio"], "why": "La fecha lleva *il* y no lleva *di*."},
+        {"prompt": "Completá: «En 2003.»", "stem": "___ 2003.", "answer": "Nel", "options": ["Nel", "In", "Nello"], "why": "El año lleva artículo: *in* + *il* = *nel 2003*."}],
   "r": "*il* + número + mes, **sin «de»**. Cardinal para todos los días "
        "salvo el 1, que es *primo*.",
   "table": {"head": ["Días (lunes → domingo)", "Meses (enero → diciembre)"],
@@ -1031,6 +1056,8 @@ LESSONS = {
            "día: *giovedì quindici*, *il tre*."]},
 
  {"h": "La hora",
+  "q": [{"prompt": "Completá: «El tren sale a la una.»", "stem": "Il treno parte ___.", "answer": "all'una", "options": ["all'una", "alle una", "a una"], "why": "La una es la única hora en singular: *all'una*. Las demás, *alle due*, *alle tre*."},
+        {"prompt": "Completá: «Son las tres.»", "stem": "___ le tre.", "answer": "Sono", "options": ["Sono", "È", "Hanno"], "why": "Las horas van en plural. Solo *è l'una*, *è mezzogiorno* y *è mezzanotte*."}],
   "r": "Se pregunta *Che ore sono?* y se responde en **plural** con *le*: "
        "*Sono le tre*. Salvo *l'una*, *mezzogiorno*, *mezzanotte*.",
   "ex": [["*Sono le* tre. / *È l'*una.", "Son las tres. / Es la una."],
@@ -1049,9 +1076,11 @@ LESSONS = {
            "tarde). También se dice *le sette e quarantacinque*."]},
 
  {"h": "Días, meses y estaciones",
+  "q": [{"prompt": "Completá: «Los sábados voy al mar.»", "stem": "___ vado al mare.", "answer": "Il sabato", "options": ["Il sabato", "Sabato", "Questo sabato"], "why": "Con artículo son todos los sábados. *Sabato*, a secas, es el que viene."},
+        {"prompt": "Completá: «Mi cumpleaños es en agosto.»", "stem": "Il mio compleanno è ___ agosto.", "answer": "ad", "options": ["ad", "nel", "per"], "why": "El mes va sin artículo, con *a* o *in*: *a maggio*, *in maggio*. Delante de otra *a*, *ad*."}],
   "r": "Día **sin artículo** = este (*lunedì vado*); **con artículo** = "
-       "todos (*il lunedì lavoro*). Meses y estaciones: *a / in maggio*, "
-       "*in primavera*, *d'estate*.",
+       "todos (*il lunedì lavoro*). Los meses, con *a* o *in*: *a maggio*, "
+       "*in maggio*.",
   "ex": [["*Sabato* vado al mare.", "Este sábado voy al mar."],
          ["*Il sabato* vado al mare.", "Los sábados voy al mar."],
          ["Il mio compleanno è *a maggio*.", "Mi cumpleaños es en mayo."],
@@ -1079,6 +1108,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Sí o no: solo entonación",
+  "q": [{"prompt": "¿Cuál está bien? «¿Marco está en casa?»", "answer": "Marco è a casa?", "options": ["Marco è a casa?", "¿Marco è a casa?", "Sta Marco a casa?"], "why": "No lleva «¿» ni cambia el orden: alcanza con la entonación y el *?* del final."},
+        {"prompt": "Completá: «Se van el lunes, ¿no?»", "stem": "Partono lunedì, ___?", "answer": "vero", "options": ["vero", "bene", "ancora"], "why": "Para pedir confirmación, *vero?* o *no?* al final."}],
   "r": "La pregunta es la afirmación con **entonación** de pregunta. Solo "
        "se escribe el signo de cierre.",
   "ex": [["Parli italiano. → *Parli italiano?*", "Hablás italiano. → ¿Hablás italiano?"],
@@ -1131,6 +1162,8 @@ LESSONS = {
          ["*Di che cosa* parlate?", "¿De qué hablan?"]]},
 
  {"h": "che o quale; qual è",
+  "q": [{"prompt": "Completá: «¿Cuál es el problema?»", "stem": "___ il problema?", "answer": "Qual è", "options": ["Qual è", "Qual'è", "Cos'è"], "why": "*Qual è* va sin apóstrofo: *qual* ya es una forma entera. *Cos'è?* pregunta «¿qué es?»."},
+        {"prompt": "Completá: «¿Qué libro preferís, este o ese?»", "stem": "___ libro preferisci, questo o quello?", "answer": "Quale", "options": ["Quale", "Quali", "Chi"], "why": "Elegís entre dos que tenés adelante: *quale*. *Quali* es para varios libros."}],
   "r": "*che* pregunta qué tipo de cosa; *quale* pide **elegir** entre "
        "opciones conocidas.",
   "ex": [["*Che* libro leggi?", "¿Qué (tipo de) libro leés?"],
@@ -1169,7 +1202,7 @@ LESSONS = {
            "semanas 12, 15 y 20.",
            "Pasarse también es un error: tres disculpas seguidas y dos *per favore* "
            "suenan a súplica o a burla. Una fórmula al principio alcanza."],
-  "qq": [{"prompt": "En la calle, a una señora que no conocés", "answer": "Mi scusi, sa dov'è la stazione?", "options": ["Mi scusi, sa dov'è la stazione?", "Dov'è la stazione?", "Scusa, dov'è la stazione?"]}]},
+  "qq": [{"prompt": "En la calle, a una señora que no conocés", "answer": "Mi scusi, sa dov'è la stazione?", "options": ["Mi scusi, sa dov'è la stazione?", "Dov'è la stazione?", "Scusa, dov'è la stazione?"], "why": "A una desconocida se la trata de *Lei*: *mi scusi*, *sa*. *Scusa* es para un *tu*."}]},
 ]},
 
 9: {
@@ -1212,6 +1245,8 @@ LESSONS = {
            "*dietro di me*, *verso di lui*."]},
 
  {"h": "a o in",
+  "q": [{"prompt": "Completá: «Vivo en Roma.»", "stem": "Vivo ___ Roma.", "answer": "a", "options": ["a", "in", "di"], "why": "Con ciudades va *a*, también donde decimos «en». *In* es para países y regiones."},
+        {"prompt": "Completá: «Voy a Francia.»", "stem": "Vado ___ Francia.", "answer": "in", "options": ["in", "a", "per"], "why": "Con países va *in*, también donde decimos «a». *A* es para ciudades."}],
   "r": "**a** con ciudades; **in** con países, regiones y continentes. Con "
        "los lugares de todos los días, aprendé el par de memoria.",
   "ex": [["Vivo *a* Bologna, *in* Italia.", "Vivo en Bolonia, en Italia."],
@@ -1233,6 +1268,8 @@ LESSONS = {
            "Sicilia*). Meses y fiestas: *a dicembre, a Natale*."]},
 
  {"h": "da, la que no tiene equivalente",
+  "q": [{"prompt": "Completá: «Esta noche ceno en lo de Ana.»", "stem": "Stasera ceno ___ Anna.", "answer": "da", "options": ["da", "a", "in"], "why": "A lo de una persona, o en lo de ella, es *da*: *ceno da Anna*, *vado da Marco*."},
+        {"prompt": "Completá: «los anteojos de sol»", "stem": "gli occhiali ___ sole", "answer": "da", "options": ["da", "di", "per"], "why": "Para qué sirve algo va con *da*. *Di* dice de qué está hecho o de quién es."}],
   "r": "*da* no tiene traducción única. Estos cinco usos aparecen **todo el "
        "tiempo**.",
   "table": {"head": ["Uso", "Ejemplo", "Castellano"],
@@ -1250,9 +1287,13 @@ LESSONS = {
            "tomar), *compiti da fare* (tarea para hacer). También el paso: "
            "*non guardare dalla finestra* (por la ventana). Y ojo: *un "
            "bicchiere di vino* está lleno de vino; *un bicchiere da vino* es "
-           "el vaso para vino."]},
+           "el vaso para vino.",
+           "Ese *da* dice para qué sirve la cosa. Para qué hacés algo va con "
+           "*per*: *studio per lavorare a Roma*, *esco per prendere il treno*."]},
 
  {"h": "Presente + da: lo que sigue pasando",
+  "q": [{"prompt": "Completá: «Estudio italiano desde hace dos años.»", "stem": "Studio italiano ___ due anni.", "answer": "da", "options": ["da", "fa", "in"], "why": "Lo que sigue va en presente con *da*. *Fa* va detrás, y es para lo que ya pasó."},
+        {"prompt": "Completá: «¡Hace una hora que te espero!»", "stem": "Ti aspetto ___ un'ora!", "answer": "da", "options": ["da", "fa", "a"], "why": "La espera no terminó: presente con *da*. Ese «hace… que» no se traduce con *fa*."}],
   "r": "Para algo que empezó antes y **sigue**: **presente + da** + tiempo. "
        "En presente, no en pasado.",
   "ex": [["*Abito* qui *da* cinque anni.", "Vivo acá desde hace cinco años."],
@@ -1262,6 +1303,8 @@ LESSONS = {
           "acá: *studio da due anni*, no «studio fa due anni»."},
 
  {"h": "Verbos con su preposición",
+  "q": [{"prompt": "Completá: «Espero a Marco.»", "stem": "Aspetto ___.", "answer": "Marco", "options": ["Marco", "a Marco", "per Marco"], "why": "*Aspettare* va sin preposición, también con personas."},
+        {"prompt": "Completá: «Pienso en vos.»", "stem": "Penso ___ te.", "answer": "a", "options": ["a", "in", "su"], "why": "*Pensare* pide *a*: *penso a te*. *In* es calco de «pensar en»."}],
   "r": "Muchos verbos llevan una preposición fija, distinta del castellano. "
        "Aprendé **verbo + preposición** juntos.",
   "ex": [["*Penso a* te.", "Pienso en vos."],
@@ -1286,6 +1329,8 @@ LESSONS = {
            "*dovere* + infinitivo."]},
 
  {"h": "Medios de transporte: in, a piedi, con",
+  "q": [{"prompt": "Completá: «Voy al trabajo en tren.»", "stem": "Vado al lavoro ___ treno.", "answer": "in", "options": ["in", "nel", "a"], "why": "El medio en general va con *in*, sin artículo. *Nel treno* es adentro del vagón."},
+        {"prompt": "Completá: «Volvemos a pie.»", "stem": "Torniamo ___.", "answer": "a piedi", "options": ["a piedi", "in piedi", "con i piedi"], "why": "*A piedi* es caminando. *In piedi* es estar parado."}],
   "r": "El medio en general va con **in**, sin artículo: *in treno*. Andando: "
        "**a piedi**. Con un medio concreto, *con* + artículo.",
   "table": {"head": ["Medio", "Se dice", "Ejemplo"],
@@ -1305,6 +1350,8 @@ LESSONS = {
          "general: *in* es la forma neutra."},
 
  {"h": "Repaso: al, nel, dal, sul con lugares",
+  "q": [{"prompt": "Completá: «Trabajo en el banco de via Roma.»", "stem": "Lavoro ___ banca di via Roma.", "answer": "nella", "options": ["nella", "in", "alla"], "why": "Es un banco en concreto: vuelve el artículo, *in* + *la* = *nella*. A secas, *in banca*."},
+        {"prompt": "Completá: «El tren sale de la estación.»", "stem": "Il treno parte ___ stazione.", "answer": "dalla", "options": ["dalla", "della", "nella"], "why": "El punto de partida es *da*: *da* + *la* = *dalla*. *Della* es de quién o de qué es algo."}],
   "r": "En la semana 3 viste que **a, da, in, su** + artículo se funden. Con "
        "lugares las vas a usar siempre.",
   "table": {"head": ["", "il", "lo", "la", "l'", "i", "gli", "le"],
@@ -1329,8 +1376,8 @@ LESSONS = {
                      ["tra / fra", "a partir de ahora", "Parto tra tre giorni."],
                      ["fa (va detrás)", "hace, mirando al pasado", "Sono arrivato due anni fa."],
                      ["entro", "a más tardar", "Finisco entro venerdì."]]},
-  "q": [{"prompt": "«Termino el viernes, a más tardar.»", "stem": "Finisco ___ venerdì.", "answer": "entro", "options": ["entro", "tra", "per"]},
-        {"prompt": "«Estudio italiano desde hace dos años (y sigo).»", "stem": "Studio italiano ___ due anni.", "answer": "da", "options": ["da", "fa", "per"]}],
+  "q": [{"prompt": "«Termino el viernes, a más tardar.»", "stem": "Finisco ___ venerdì.", "answer": "entro", "options": ["entro", "tra", "per"], "why": "*Entro* pone el límite: hasta ese día como máximo. *Tra* dice cuánto falta para algo."},
+        {"prompt": "«Estudio italiano desde hace dos años (y sigo).»", "stem": "Studio italiano ___ due anni.", "answer": "da", "options": ["da", "fa", "per"], "why": "Lo que empezó y sigue va en presente con *da*. *Fa* es para lo que ya pasó: *due anni fa*."}],
   "ex": [["Resto a Roma *per* una settimana.", "Me quedo en Roma una semana."],
          ["*Da* quanto tempo studi italiano?", "¿Desde hace cuánto estudiás italiano?"],
          ["*Da* quando lavori qui?", "¿Desde cuándo trabajás acá?"],
@@ -1341,8 +1388,8 @@ LESSONS = {
          "si ya pasó, *fa* (*due anni fa*). *Entro venerdì* = el viernes, a más tardar."},
 
  {"h": "Repaso: di + artículo = el partitivo",
-  "q": [{"prompt": "Completá", "stem": "Al mercato compro ___ uova.", "answer": "delle", "options": ["delle", "dei", "degli"]},
-        {"prompt": "Completá", "stem": "In classe ci sono ___ studenti.", "answer": "degli", "options": ["degli", "dei", "delle"]}],
+  "q": [{"prompt": "Completá", "stem": "Al mercato compro ___ uova.", "answer": "delle", "options": ["delle", "dei", "degli"], "why": "*Uova* es femenino plural: *di* + *le* = *delle*."},
+        {"prompt": "Completá", "stem": "In classe ci sono ___ studenti.", "answer": "degli", "options": ["degli", "dei", "delle"], "why": "*Studenti* empieza con *s* + consonante: *gli studenti*, y *di* + *gli* = *degli*."}],
   "r": "*di* + artículo también es el **partitivo** (semana 3): una cantidad "
        "sin precisar. *del pane* = pan; *dei libri* = unos libros.",
   "table": {"head": ["Artículo", "Partitivo", "Ejemplo"],
@@ -1385,6 +1432,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "El cuadro entero",
+  "q": [{"prompt": "Completá: «¿Venís conmigo?»", "stem": "Vieni con ___?", "answer": "me", "options": ["me", "mi", "io"], "why": "Detrás de una preposición va *me*. *Mi* va delante del verbo: *mi chiami*."},
+        {"prompt": "Completá: «Te llamo esta noche.»", "stem": "___ chiamo stasera.", "answer": "Ti", "options": ["Ti", "Te", "Tu"], "why": "Delante del verbo va *ti*. *Te* es para después de una preposición: *con te*."}],
   "r": "Los **átonos** van delante del verbo: *ti vedo*. Los **tónicos**, "
        "después de preposición o para enfatizar: *con me*, *per te*.",
   "table": {"head": ["Sujeto", "Directo", "Indirecto", "Tónico (tras prep.)"],
@@ -1407,7 +1456,7 @@ LESSONS = {
            "stesso*, *lei stessa*, *conosci te stesso*."]},
 
  {"h": "Directo o indirecto",
-  "q": [{"prompt": "Reemplazá con un pronombre.", "stem": "Telefono a Marco → ___ telefono.", "answer": "Gli", "options": ["Gli", "Lo", "Le"]}, {"prompt": "Reemplazá con un pronombre.", "stem": "Vedo Anna → ___ vedo.", "answer": "La", "options": ["La", "Le", "Gli"]}],
+  "q": [{"prompt": "Reemplazá con un pronombre.", "stem": "Telefono a Marco → ___ telefono.", "answer": "Gli", "options": ["Gli", "Lo", "Le"], "why": "Se telefona *a* alguien: es indirecto, y Marco es varón, *gli*. *Le* sería a ella."}, {"prompt": "Reemplazá con un pronombre.", "stem": "Vedo Anna → ___ vedo.", "answer": "La", "options": ["La", "Le", "Gli"], "why": "*Vedere* va sin preposición: es directo, y Anna es *la*. *Le* sería «a ella», con *a*."}],
   "r": "Directo: sin preposición (*vedo Marco → lo vedo*). Indirecto: con "
        "*a* (*telefono a Marco → gli telefono*). Solo cambia en tercera "
        "persona.",
@@ -1416,6 +1465,8 @@ LESSONS = {
          ["Vedo Anna → *La* vedo.", "Veo a Ana → La veo."],
          ["Scrivo ad Anna → *Le* scrivo.", "Le escribo a Ana."],
          ["Conosco i tuoi amici → *Li* conosco.", "Conozco a tus amigos → Los conozco."]],
+  "tip": "No siempre coincide con el castellano: *ringraziare*, *aiutare* y *pagare* van directos "
+         "(*la ringrazio*); *telefonare*, *rispondere* y *voler bene* piden *a* (*telefono alla nonna*).",
   "more": ["*gli* sirve también para «a ellos / a ellas»: *devi rispondere "
            "alle ragazze → devi rispondergli*; *loro* detrás del verbo es formal. *lo* "
            "puede reemplazar una frase entera (*lo so*, lo sé) o un adjetivo "
@@ -1424,7 +1475,7 @@ LESSONS = {
            "la* van con *ce* delante."]},
 
  {"h": "Sin leísmo y sin «a» personal",
-  "q": [{"prompt": "¿Cuál está bien? «Lo veo» (a Marco).", "answer": "Lo vedo.", "options": ["Lo vedo.", "Le vedo.", "Gli vedo."]}, {"prompt": "¿Cuál está bien? «Veo a Marco.»", "answer": "Vedo Marco.", "options": ["Vedo Marco.", "Vedo a Marco.", "Vedo di Marco."]}],
+  "q": [{"prompt": "¿Cuál está bien? «Lo veo» (a Marco).", "answer": "Lo vedo.", "options": ["Lo vedo.", "Le vedo.", "Gli vedo."], "why": "*Vedo Marco* va sin preposición: directo, *lo*. *Gli* es «a él» y *le*, «a ella»."}, {"prompt": "¿Cuál está bien? «Veo a Marco.»", "answer": "Vedo Marco.", "options": ["Vedo Marco.", "Vedo a Marco.", "Vedo di Marco."], "why": "En italiano no hay «a» delante de la persona que es objeto directo: *vedo Marco*."}],
   "r": "*le* singular es **siempre indirecto** femenino. Y el objeto directo "
        "de persona va **sin *a***: *vedo Marco*.",
   "ex": [["*Lo* vedo.", "Lo veo (a él)."],
@@ -1435,7 +1486,7 @@ LESSONS = {
           "«las veo». Y nunca «vedo a Marco»."},
 
  {"h": "Dónde se coloca el pronombre",
-  "q": [{"prompt": "¿Cuál está bien? «Quiero llamarte.»", "answer": "Voglio chiamarti.", "options": ["Voglio chiamarti.", "Voglio ti chiamare.", "Ti voglio chiamarti."]}, {"prompt": "¿Cuál está bien? «No lo conozco.»", "answer": "Non lo conosco.", "options": ["Non lo conosco.", "Lo non conosco.", "Non conoscolo."]}],
+  "q": [{"prompt": "¿Cuál está bien? «Quiero llamarte.»", "answer": "Voglio chiamarti.", "options": ["Voglio chiamarti.", "Voglio ti chiamare.", "Ti voglio chiamarti."], "why": "Con infinitivo el pronombre va pegado al final, *chiamarti*, una sola vez."}, {"prompt": "¿Cuál está bien? «No lo conozco.»", "answer": "Non lo conosco.", "options": ["Non lo conosco.", "Lo non conosco.", "Non conosco lo."], "why": "El pronombre va delante del verbo conjugado, y *non* delante de los dos: *non lo conosco*."}],
   "r": "Delante del verbo conjugado (*ti chiamo*); **pegado** al infinitivo "
        "(*chiamarti*). Con modales, las dos: *ti voglio vedere* = *voglio "
        "vederti*.",
@@ -1466,6 +1517,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "La forma",
+  "q": [{"prompt": "Completá: «Ayer comí pizza.»", "stem": "Ieri ___ la pizza.", "answer": "ho mangiato", "options": ["ho mangiato", "mangio", "mangiato"], "why": "El pasado de todos los días es *ho* + participio, también con *ieri*."},
+        {"prompt": "Completá: «Vendí el auto.»", "stem": "Ho ___ la macchina.", "answer": "venduto", "options": ["venduto", "venduta", "vendere"], "why": "*-ere* hace *-uto*. Con *avere* no cambia, aunque *macchina* sea femenino."}],
   "r": "Presente de *avere* o *essere* + participio. Participios regulares: "
        "*-are → -ato*, *-ere → -uto*, *-ire → -ito*.",
   "table": {"head": ["con avere", "", "con essere", ""],
@@ -1479,6 +1532,8 @@ LESSONS = {
           "No lo guardes solo para el «he comido»."},
 
  {"h": "Cuál auxiliar",
+  "q": [{"prompt": "Completá: «Caminé mucho.»", "stem": "___ camminato molto.", "answer": "Ho", "options": ["Ho", "Sono", "È"], "why": "*Camminare* va con *avere*, aunque sea moverse. Igual *viaggiare* y *nuotare*."},
+        {"prompt": "Completá: «Fui a Roma.» (habla Marco)", "stem": "___ andato a Roma.", "answer": "Sono", "options": ["Sono", "Ho", "Sto"], "why": "*Andare* va con *essere*: ir de un lugar a otro. «Haber» acá no sirve de guía."}],
   "r": "*avere* si el verbo puede llevar objeto directo. *essere* con "
        "movimiento, permanencia, cambio de estado y la familia de *piacere*.",
   "table": {"head": ["Grupo (con essere)", "Verbos", "Ejemplo"],
@@ -1486,7 +1541,7 @@ LESSONS = {
                      ["permanencia", "restare, rimanere (quedarse), stare", "Sono rimasta a casa. (Me quedé en casa.)"],
                      ["cambio de estado", "nascere (nacer), morire (morir), diventare (volverse), crescere (crecer), guarire (curarse), dimagrire (adelgazar)", "È nata a Roma. (Nació en Roma.)"],
                      ["existencia", "essere, esserci (haber)", "C'è stato un problema. (Hubo un problema.)"],
-                     ["gustar y afines", "piacere, mancare (faltar), sembrare (parecer), costare, servire (servir, hacer falta), bastare (alcanzar), succedere (pasar)", "È successo ieri. (Pasó ayer.)"],
+                     ["gustar y afines", "piacere, mancare (faltar), sembrare (parecer), costare, durare, servire (servir, hacer falta), bastare (alcanzar), succedere (pasar)", "È successo ieri. (Pasó ayer.)"],
                      ["todos los reflexivos", "alzarsi (levantarse), lavarsi, divertirsi...", "mi sono alzato (me levanté): semana 16"]]},
   "ex": [["*Ho letto* il libro.", "Leí el libro."],
          ["*Sono andato* a Roma.", "Fui a Roma."],
@@ -1498,6 +1553,8 @@ LESSONS = {
            "nevicato* o *ha nevicato*."]},
 
  {"h": "Con essere, el participio concuerda",
+  "q": [{"prompt": "Habla Ana: «Fui a Roma.»", "stem": "Sono ___ a Roma.", "answer": "andata", "options": ["andata", "andato", "andate"], "why": "Con *essere* el participio sigue al sujeto: habla una mujer, *andata*."},
+        {"prompt": "Completá: «Las chicas salieron.»", "stem": "Le ragazze sono ___.", "answer": "uscite", "options": ["uscite", "usciti", "uscita"], "why": "Son varias mujeres: *-e*. *Usciti* sería con algún varón en el grupo."}],
   "r": "Con *essere*, el participio **concuerda con el sujeto** en género y "
        "número: *-o, -a, -i, -e*.",
   "ex": [["Marco è partit*o*. / Anna è partit*a*.", "Marco se fue. / Ana se fue."],
@@ -1524,6 +1581,8 @@ LESSONS = {
            "il corso / il corso è iniziato*."]},
 
  {"h": "Modales: manda el infinitivo",
+  "q": [{"prompt": "Completá: «Quise ver la película.»", "stem": "___ voluto vedere il film.", "answer": "Ho", "options": ["Ho", "Sono", "È"], "why": "Manda el infinitivo: *vedere* va con *avere*, y entonces *ho voluto vedere*."},
+        {"prompt": "Habla Ana: «Tuve que irme temprano.»", "stem": "___ dovuta partire presto.", "answer": "Sono", "options": ["Sono", "Ho", "Ha"], "why": "Manda el infinitivo: *partire* va con *essere*, y por eso *dovuta* concuerda con Ana."}],
   "r": "Con *potere, volere, dovere*, el auxiliar lo elige el infinitivo que "
        "sigue: *ho dovuto studiare*, pero *sono dovuto andare*.",
   "ex": [["*Ho voluto* vedere il film.", "Quise ver la película."],
@@ -1533,6 +1592,8 @@ LESSONS = {
          "el examen, usá la forma canónica."},
 
  {"h": "Participios irregulares imprescindibles",
+  "q": [{"prompt": "Completá: «¿Qué hiciste ayer?»", "stem": "Cosa hai ___ ieri?", "answer": "fatto", "options": ["fatto", "detto", "stato"], "why": "*Fare* hace *fatto*. *Detto* es de *dire*, y *stato*, de *essere* y *stare*."},
+        {"prompt": "Completá: «Abrí la ventana.»", "stem": "Ho ___ la finestra.", "answer": "aperto", "options": ["aperto", "offerto", "coperto"], "why": "*Aprire* hace *aperto*, irregular como «abierto». *Offerto* es ofrecido y *coperto*, cubierto."}],
   "r": "Muchos verbos frecuentes, sobre todo en *-ere*, tienen participio "
        "irregular. Aprendelos de memoria junto con el infinitivo.",
   "table": {"head": ["Verbo", "Participio", "Verbo", "Participio"],
@@ -1569,7 +1630,7 @@ LESSONS = {
   "tip": "Los largos en *-mente* van después: *ho parlato chiaramente*."},
 
  {"h": "Pronombre directo: el participio concuerda",
-  "q": [{"prompt": "Completá: «Las leí» (las cartas).", "stem": "Le ho ___.", "answer": "lette", "options": ["lette", "letto", "letti"]}, {"prompt": "¿Cuál está bien? «La vi» (a Anna).", "answer": "L'ho vista.", "options": ["L'ho vista.", "L'ho visto.", "La ho visto."]}],
+  "q": [{"prompt": "Completá: «Las leí» (las cartas).", "stem": "Le ho ___.", "answer": "lette", "options": ["lette", "letto", "letti"], "why": "Con *le* delante, el participio la copia: *le* → *lette*, femenino plural. *Letti* iría con *li* (los libros)."}, {"prompt": "¿Cuál está bien? «La vi» (a Anna).", "answer": "L'ho vista.", "options": ["L'ho vista.", "L'ho visto.", "La ho visto."], "why": "El pronombre va antes, y el participio lo copia: *la* → *vista*. Y *la ho* se escribe *l'ho*."}],
   "r": "Con *lo, la, li, le* delante, el participio **concuerda** aunque el "
        "auxiliar sea *avere*. Con *mi, ti, ci, vi*, es opcional.",
   "ex": [["Ho visto Anna → *L'*ho vist*a*.", "Vi a Ana → La vi."],
@@ -1600,6 +1661,8 @@ LESSONS = {
 ],
 "blocks": [
  {"h": "Los reflexivos",
+  "q": [{"prompt": "Completá: «Tengo que levantarme.»", "stem": "Devo ___.", "answer": "alzarmi", "options": ["alzarmi", "alzarsi", "alzarti"], "why": "Pegado al infinitivo va el pronombre de quien habla: *devo alzarmi*, no el *-si* del diccionario."},
+        {"prompt": "Completá: «Nos vemos mañana.»", "stem": "___ vediamo domani.", "answer": "Ci", "options": ["Ci", "Si", "Vi"], "why": "El de *noi* es *ci*. *Si* es de él, de ella o de ellos."}],
   "r": "Pronombre *mi, ti, si, ci, vi, si* delante del verbo. El infinitivo "
        "se cita con *-si* pegado: *alzarsi, lavarsi, chiamarsi*.",
   "table": {"head": ["", "alzarsi (sing.)", "", "alzarsi (pl.)"],
@@ -1620,6 +1683,8 @@ LESSONS = {
            "fuma* (acá no se fuma)."]},
 
  {"h": "Reflexivos que no coinciden",
+  "q": [{"prompt": "Completá: «Esta noche me quedo en casa.»", "stem": "Stasera ___ a casa.", "answer": "rimango", "options": ["rimango", "mi rimango", "mi resto"], "why": "*Rimanere* y *restare* van sin pronombre, aunque digas «me quedo»."},
+        {"prompt": "Completá: «Me acuerdo de vos.»", "stem": "Mi ricordo ___ te.", "answer": "di", "options": ["di", "a", "da"], "why": "*Ricordarsi* pide *di*, igual que «acordarse de»."}],
   "r": "Algunos verbos son reflexivos solo en una de las dos lenguas, o "
        "piden otra preposición. Aprendelos con su pronombre.",
   "ex": [["*Mi riposo* un po'.", "Descanso un poco."],
@@ -1634,6 +1699,8 @@ LESSONS = {
            "(recibirse), *trasferirsi* (mudarse)."]},
 
  {"h": "El imperativo informal",
+  "q": [{"prompt": "Completá: «¡Hablá despacio!» (a un amigo)", "stem": "___ piano!", "answer": "Parla", "options": ["Parla", "Parli", "Parlare"], "why": "En los verbos en *-are* la orden a un *tu* termina en *-a*. *Parli* cuenta que hablás."},
+        {"prompt": "Completá: «¡Llamame!»", "stem": "___!", "answer": "Chiamami", "options": ["Chiamami", "Mi chiami", "Mi chiama"], "why": "En la orden el pronombre va pegado al final. *Mi chiami* es «me llamás»."}],
   "r": "Igual que el presente, salvo *tu* de los verbos en **-are**, que "
        "termina en *-a*: *tu parli* → *Parla!*",
   "table": {"head": ["", "-are (parlare)", "-ere (prendere)", "-ire (dormire)", "-isc (finire)"],
@@ -1656,6 +1723,8 @@ LESSONS = {
            "paciencia)."]},
 
  {"h": "El negativo de tu",
+  "q": [{"prompt": "Completá: «¡No hables!» (a un amigo)", "stem": "Non ___!", "answer": "parlare", "options": ["parlare", "parla", "parli"], "why": "Prohibirle algo a un *tu* es *non* + infinitivo. *Non parla* es «no habla»."},
+        {"prompt": "Completá: «¡No hablen!» (a dos amigos)", "stem": "Non ___!", "answer": "parlate", "options": ["parlate", "parlare", "parlano"], "why": "Con *voi* alcanza con poner *non* adelante. El infinitivo es solo para un *tu*."}],
   "r": "*tu* negativo = **non + infinitivo**. En *noi* y *voi* alcanza con "
        "anteponer *non*.",
   "ex": [["*Non parlare*!", "¡No hables!"],
@@ -1695,11 +1764,13 @@ LESSONS = {
   "tip": "*rimanere → rimanga*, *sedersi → si sieda*, *uscire → esca*: si "
          "sabés el *io* del presente, casi siempre tenés el formal. Aparte: *dia, "
          "stia, sia, abbia, sappia*.",
-  "qq": [{"prompt": "Imperativo de Lei", "stem": "___ più piano, per favore! (parlare)", "answer": "Parli", "options": ["Parli", "Parla", "Parlate"]},
-         {"prompt": "Imperativo de Lei", "stem": "___ subito! (partire)", "answer": "Parta", "options": ["Parta", "Parti", "Parte"]},
-         {"prompt": "Imperativo de Lei", "stem": "___ dentro, signora! (venire)", "answer": "Venga", "options": ["Venga", "Vieni", "Viene"]}]},
+  "qq": [{"prompt": "Imperativo de Lei", "stem": "___ più piano, per favore! (parlare)", "answer": "Parli", "options": ["Parli", "Parla", "Parlate"], "why": "*Parlare* es de *-are*: con *Lei* la orden termina en *-i*, *parli*. *Parla* es para *tu*."},
+         {"prompt": "Imperativo de Lei", "stem": "___ subito! (partire)", "answer": "Parta", "options": ["Parta", "Parti", "Parte"], "why": "*Partire* es de *-ire*: con *Lei* la orden termina en *-a*, *parta*. *Parti* es para *tu*."},
+         {"prompt": "Imperativo de Lei", "stem": "___ dentro, signora! (venire)", "answer": "Venga", "options": ["Venga", "Vieni", "Viene"], "why": "*Venga* sale de *vengo*. *Vieni* es para *tu*, y *viene* solo cuenta que ella viene."}]},
 
  {"h": "Formas cortas: consonante doble",
+  "q": [{"prompt": "Completá: «¡Decime todo!»", "stem": "___ tutto!", "answer": "Dimmi", "options": ["Dimmi", "Dammi", "Fammi"], "why": "*Di'* + *mi* = *dimmi*, con doble *m*. *Dammi* es «dame», y *fammi*, «haceme»."},
+        {"prompt": "Completá: «¡Dale el libro!» (a Marco)", "stem": "___ il libro!", "answer": "Dagli", "options": ["Dagli", "Dalle", "Dallo"], "why": "*Gli* es el único que no duplica: *da'* + *gli* = *dagli*. *Dalle* sería a ella."}],
   "r": "*va', da', fa', sta', di'* + pronombre **duplican** la consonante "
        "del pronombre: *da'* + *mi* → *dammi*.",
   "ex": [["*Dammi* la mano!", "¡Dame la mano!"],
@@ -1710,6 +1781,8 @@ LESSONS = {
           "«daggli»."},
 
  {"h": "El cuerpo: artículo, no posesivo",
+  "q": [{"prompt": "Completá: «Me lavo las manos.»", "stem": "Mi lavo ___ mani.", "answer": "le", "options": ["le", "le mie", "mie"], "why": "El *mi* ya dice de quién son: va el artículo solo, como en castellano."},
+        {"prompt": "Completá: «Me duelen los pies.»", "stem": "Mi ___ male i piedi.", "answer": "fanno", "options": ["fanno", "fa", "faccio"], "why": "Lo que duele es el sujeto: *i piedi* son varios, *fanno*. Con *la testa*, *fa*."}],
   "r": "Con partes del cuerpo el italiano usa el **artículo**, no el posesivo: *mi lavo le mani*, no «le mie mani».",
   "ex": [["*Mi lavo le* mani.", "Me lavo las manos."],
          ["*Ti lavi i* denti?", "¿Te lavás los dientes?"],
@@ -1719,9 +1792,9 @@ LESSONS = {
           "*fanno*. Y con *mi* delante: *mi fa*, no «fa mi»."},
 
  {"h": "En la farmacia: síntomas y consejos",
-  "q": [{"prompt": "A un amigo con tos: «Tomá un té caliente.»", "stem": "___ un tè caldo.", "answer": "Bevi", "options": ["Bevi", "Beva", "Beve"]},
-        {"prompt": "A un amigo afónico: «No hables demasiado.»", "stem": "Non ___ troppo.", "answer": "parlare", "options": ["parlare", "parla", "parli"]},
-        {"prompt": "«Me duele la cabeza.»", "stem": "Ho mal ___ testa.", "answer": "di", "options": ["di", "alla", "della"]}],
+  "q": [{"prompt": "A un amigo con tos: «Tomá un té caliente.»", "stem": "___ un tè caldo.", "answer": "Bevi", "options": ["Bevi", "Beva", "Beve"], "why": "A un amigo, de *tu*: *bevi*. *Beva* es para un *Lei*."},
+        {"prompt": "A un amigo afónico: «No hables demasiado.»", "stem": "Non ___ troppo.", "answer": "parlare", "options": ["parlare", "parla", "parli"], "why": "Prohibirle algo a un *tu* es *non* + infinitivo: *non parlare*."},
+        {"prompt": "«Me duele la cabeza.»", "stem": "Ho mal ___ testa.", "answer": "di", "options": ["di", "alla", "della"], "why": "*Mal di* + parte del cuerpo, sin artículo: *mal di testa*, *mal di gola*."}],
   "r": "Para aconsejar, imperativo de *tu*. Para el síntoma, *ho mal di* + parte del cuerpo, sin artículo.",
   "table": {"head": ["Síntoma", "Consejo"],
             "rows": [["Ho mal di testa.", "Prendi una pastiglia."],
@@ -1738,6 +1811,8 @@ LESSONS = {
          "pomata, la ricetta*."},
 
  {"h": "Imperativo de tu con forma propia",
+  "q": [{"prompt": "Completá: «¡Tené paciencia!»", "stem": "___ pazienza!", "answer": "Abbi", "options": ["Abbi", "Hai", "Tieni"], "why": "*Avere* tiene orden propia, *abbi*. *Hai* es «tenés», y *tieni*, «agarrá»."},
+        {"prompt": "Completá: «¡Sé amable!»", "stem": "___ gentile!", "answer": "Sii", "options": ["Sii", "Sei", "Sai"], "why": "*Essere* tiene orden propia, *sii*. *Sei* es «sos», y *sai*, «sabés»."}],
   "r": "*essere, avere, sapere* tienen imperativo propio. *andare, fare, dire, dare, stare* usan formas cortas con apóstrofo.",
   "table": {"head": ["Verbo", "tu", "voi"],
             "rows": [["essere", "sii", "siate"],
@@ -1798,6 +1873,8 @@ LESSONS = {
          ["Loro scriv*ono* molto.", "Ellos escriben mucho."]]},
 
  {"h": "Irregulares: essere a fare",
+  "q": [{"prompt": "Te llaman a comer: «¡Ya voy!»", "stem": "___!", "answer": "Vengo", "options": ["Vengo", "Vado", "Viene"], "why": "Vas hacia el que te llama: *vengo*. *Vado* es irse para otro lado."},
+        {"prompt": "Completá: «¿Qué hacés esta noche?»", "stem": "Cosa ___ stasera?", "answer": "fai", "options": ["fai", "fa", "fate"], "why": "*Tu* termina siempre en *-i*. *Fa* es de él, de ella o de usted."}],
   "r": "Los que más aparecen en el examen. **Sin el diptongo del castellano** "
        "(*posso, dormo*), aunque *venire* tiene el suyo: *vieni, viene*. Y con "
        "el acento de *loro* en la raíz.",
@@ -1829,7 +1906,7 @@ LESSONS = {
          ["Stasera *esco* con Anna.", "Esta noche salgo con Ana."]]},
 
  {"h": "Pronombres",
-  "q": [{"prompt": "¿Cuál está bien? «Vengo con vos.»", "answer": "Vengo con te.", "options": ["Vengo con te.", "Vengo con ti.", "Vengo con tu."]}, {"prompt": "¿Cuál está bien? «Le escribo» (a ella).", "answer": "Le scrivo.", "options": ["Le scrivo.", "Gli scrivo.", "La scrivo."]}],
+  "q": [{"prompt": "¿Cuál está bien? «Vengo con vos.»", "answer": "Vengo con te.", "options": ["Vengo con te.", "Vengo con ti.", "Vengo con tu."], "why": "Detrás de una preposición, «vos» es *te*: *con te*, *per te*. *Ti* va con el verbo."}, {"prompt": "¿Cuál está bien? «Le escribo» (a ella).", "answer": "Le scrivo.", "options": ["Le scrivo.", "Gli scrivo.", "La scrivo."], "why": "Se le escribe *a* ella: indirecto femenino, *le*. *Gli* es a él."}],
   "r": "Átonos **delante** del verbo conjugado; tónicos **después** de "
        "preposición.",
   "table": {"head": ["Persona", "Directo", "Indirecto", "Reflexivo", "Tónico"],
@@ -1846,6 +1923,8 @@ LESSONS = {
          ["Vengo *con te*.", "Voy con vos."]]},
 
  {"h": "Passato prossimo: auxiliar y participio",
+  "q": [{"prompt": "Completá: «Ana se fue ayer.»", "stem": "Anna ___ ieri.", "answer": "è partita", "options": ["è partita", "ha partito", "è partito"], "why": "*Partire* va con *essere*, y el participio sigue a Ana: *partita*."},
+        {"prompt": "Completá: «Escribí una carta.»", "stem": "Ho ___ una lettera.", "answer": "scritto", "options": ["scritto", "scritta", "scrivere"], "why": "*Scrivere* hace *scritto*. Con *avere* no concuerda con *una lettera*."}],
   "r": "*avere* con objeto directo; *essere* con movimiento, cambio de "
        "estado y reflexivos, y entonces el participio **concuerda**.",
   "table": {"head": ["", "con avere", "con essere"],
@@ -1869,7 +1948,7 @@ LESSONS = {
          ["*Dimmi*!", "¡Decime!"]]},
 
  {"h": "Las cinco trampas del hispanohablante",
-  "q": [{"prompt": "¿Cuál está bien? «Estudio italiano desde hace dos años.»", "answer": "Studio italiano da due anni.", "options": ["Studio italiano da due anni.", "Ho studiato italiano da due anni.", "Studio italiano fa due anni."]}, {"prompt": "¿Cuál está bien? «Mi libro es nuevo.»", "answer": "Il mio libro è nuovo.", "options": ["Il mio libro è nuovo.", "Mio libro è nuovo.", "Mi libro è nuovo."]}],
+  "q": [{"prompt": "¿Cuál está bien? «Estudio italiano desde hace dos años.»", "answer": "Studio italiano da due anni.", "options": ["Studio italiano da due anni.", "Ho studiato italiano da due anni.", "Studio italiano fa due anni."], "why": "Lo que empezó y sigue va en presente con *da*: *studio da due anni*."}, {"prompt": "¿Cuál está bien? «Mi libro es nuevo.»", "answer": "Il mio libro è nuovo.", "options": ["Il mio libro è nuovo.", "Mio libro è nuovo.", "Mi libro è nuovo."], "why": "El posesivo lleva artículo: *il mio libro*. *Mi* solo es pronombre: *mi piace*."}],
   "r": "Repasalas antes del examen: son las que más puntos cuestan.",
   "ex": [["*posso*, *dormo*, penso", "1. Sin el diptongo del castellano."],
          ["*PAR*lano, *A*bitano", "2. loro: acento en la raíz."],
@@ -1878,6 +1957,8 @@ LESSONS = {
          ["Studio *da* due anni.", "5. Presente + da para lo que sigue."]]},
 
  {"h": "Preposiciones: a, in, da, di",
+  "q": [{"prompt": "Completá: «Vivo en Bolonia.»", "stem": "Vivo ___ Bologna.", "answer": "a", "options": ["a", "in", "da"], "why": "Con ciudades va *a*, aunque digas «en»."},
+        {"prompt": "Completá: «Llegué hace dos años.»", "stem": "Sono arrivato due anni ___.", "answer": "fa", "options": ["fa", "da", "per"], "why": "Ya pasó: *due anni fa*. *Da due anni* es para lo que todavía sigue."}],
   "r": "*a* + ciudad, *in* + país o región; *da* + persona (a lo de) y "
        "«desde hace»; *di* + origen con *essere*.",
   "table": {"head": ["", "Ejemplo", "Castellano"],

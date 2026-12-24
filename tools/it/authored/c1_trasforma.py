@@ -303,7 +303,7 @@ tf(38, 6, "Il vigile: «Qui non si parcheggia». → Il vigile ha detto che ___ 
    "*Qui* → *lì* (o *là*): el lugar ya no es el de quien cuenta.", alt=["là"], prompt=P_IND)
 tf(38, 7, "Paolo: «Partirò la settimana prossima». → Paolo disse che ___ la settimana dopo.", "sarebbe partito",
    "Futuro → condizionale passato; *la settimana prossima* → *la settimana dopo* (o *seguente*).", prompt=P_IND)
-tf(38, 8, "Sara mi ha chiesto se ero libero. → Sara: «___ libero?»", "Sei",
+tf(38, 8, "Sara, una mia amica, mi ha chiesto se ero libero. → Sara: «___ libero?»", "Sei",
    "Del indirecto al directo: el imperfetto vuelve al presente y la persona a la 2ª: *Sei libero?*", prompt=P_IND)
 tf(38, 9, "Il professore ci ha detto di studiare di più. → Il professore: «___ di più!»", "Studiate",
    "*Di* + infinitivo vuelve a ser un imperativo; *ci* → *voi*: *Studiate di più!*", prompt=P_IND)
