@@ -32,7 +32,7 @@
  "questions": [
   ["¿Dónde está Téo cuando Nanda lo llama?", ["En un colectivo parado en un semáforo", "En el subte, en una estación cerca de Copacabana", "En la terminal de micros", "En el auto de Dona Lúcia"], "En un colectivo parado en un semáforo"],
   ["¿De dónde vuelve Téo?", ["De Copacabana", "De São Paulo", "De la playa", "De la casa de Dona Lúcia"], "De São Paulo"],
-  ["¿Por qué Téo no toma el subte al final?", ["Porque la radio queda en Botafogo, no en Copacabana", "Porque el subte está cerrado", "Porque no tiene tarjeta", "Porque Dona Lúcia lo lleva"], "Porque la radio queda en Botafogo, no en Copacabana"]
+  ["¿Por qué Téo no toma el subte al final?", ["Porque la radio está en Botafogo", "Porque el subte está parado", "Porque la fila es enorme", "Porque Dona Lúcia lo pasa a buscar"], "Porque la radio está en Botafogo"]
  ],
  "info": [
   ["Téo viaja de São Paulo en avión.", false],

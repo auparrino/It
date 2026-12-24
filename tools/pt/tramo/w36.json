@@ -35,7 +35,7 @@
       ["Por que “de segunda à sexta” está errado, segundo o texto?", ["Porque os dias da semana nunca aceitam artigo.", "Porque a crase só aparece antes de números de horas.", "Porque, sem artigo no primeiro termo, não há crase no segundo.", "Porque a preposição correta seria “até”, e não “a”."], "Porque, sem artigo no primeiro termo, não há crase no segundo."],
       ["Segundo o texto, qual destes horários está bem escrito?", ["“Das 8h às 22h.”", "“Das 8h as 22h.”", "“De 8h às 22h.”", "“Das 8h a 22h.”"], "“Das 8h às 22h.”"],
       ["Que crítica o autor faz à fórmula “8h–17h”?", ["Confunde o leitor sobre o horário real.", "Evita o erro, mas empobrece o texto.", "Contraria as normas da redação oficial.", "Ocupa mais espaço do que a forma com crase."], "Evita o erro, mas empobrece o texto."],
-      ["No 4º parágrafo, reconhecer uma expressão “de ouvido” significa:", ["ouvi-la pela primeira vez em voz alta.", "identificá-la pela familiaridade, sem pensar na regra.", "pronunciá-la de acordo com a escrita.", "confundi-la com uma expressão parecida."], "identificá-la pela familiaridade, sem pensar na regra."]
+      ["No 4º parágrafo, reconhecer uma expressão “de ouvido” significa:", ["ouvi-la pela primeira vez em voz alta.", "identificá-la sem precisar pensar na regra.", "pronunciá-la de acordo com a escrita.", "confundi-la com uma expressão parecida."], "identificá-la sem precisar pensar na regra."]
     ],
     "vf": [
       ["Na fala, a crase costuma ser pronunciada como uma vogal longa.", "falso", "na fala, a crase é quase sempre imperceptível"],
@@ -90,7 +90,7 @@
       ["Por que a avenida principal vai ficar fechada no domingo?", ["Por causa de obras na via.", "Por causa de uma corrida de rua.", "Por causa de uma manifestação.", "Por causa da feira de artesanato."], "Por causa de uma corrida de rua."],
       ["Qual será o novo horário da biblioteca?", ["De segunda a sábado, das 8h às 21h.", "De segunda a sexta, das 10h às 17h.", "De terça a sábado, das 10h às 17h.", "De terça a domingo, das 8h às 17h."], "De terça a sábado, das 10h às 17h."],
       ["Segundo o comunicado, a redução se deve:", ["à falta de funcionários e ao corte de gastos.", "à baixa procura de leitores no período noturno.", "a uma reforma no prédio da biblioteca.", "à transferência do acervo para outro local."], "à falta de funcionários e ao corte de gastos."],
-      ["O que os depoimentos colhidos por Tiago sugerem?", ["Que os usuários preferem estudar em casa.", "Que o horário noturno era essencial para quem trabalha de dia.", "Que a biblioteca era pouco frequentada à noite.", "Que os aposentados apoiam a mudança."], "Que o horário noturno era essencial para quem trabalha de dia."],
+      ["O que os depoimentos colhidos por Tiago sugerem?", ["Que os usuários preferem estudar em casa.", "Que a noite era essencial para quem trabalha.", "Que a biblioteca era pouco frequentada à noite.", "Que os aposentados apoiam a mudança."], "Que a noite era essencial para quem trabalha."],
       ["Onde fica o balcão de atendimento da Secretaria de Cultura?", ["No térreo da prefeitura, à esquerda da entrada.", "Na própria biblioteca, junto à recepção.", "No primeiro andar, à direita do elevador.", "Na estação central do metrô."], "No térreo da prefeitura, à esquerda da entrada."]
     ],
     "vf": [

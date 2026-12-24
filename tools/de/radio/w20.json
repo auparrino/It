@@ -42,7 +42,7 @@
  "questions": [
   ["Warum ist Lucía zum Zollamt gefahren?", ["Weil sie einen neuen Ausweis braucht", "Weil ihr Paket dort war", "Weil ihre Kollegin dort arbeitet", "Weil man dort Yerba kaufen kann"], "Weil ihr Paket dort war"],
   ["Was hat Lucía für die Leute am Schalter gemacht?", ["Einen Mate", "Einen Kaffee", "Ein Foto", "Einen Kuchen"], "Einen Mate"],
-  ["Warum ist sie zum Geldautomaten gelaufen?", ["Weil die Gebühr zu hoch war", "Weil sie keine Karte hat", "Weil sie Geld für den Bus gebraucht hat", "Weil man beim Zoll nicht mit der Karte bezahlen kann"], "Weil man beim Zoll nicht mit der Karte bezahlen kann"]
+  ["Warum ist sie zum Geldautomaten gelaufen?", ["Weil die Gebühr sechzig Euro war", "Weil sie keine Karte mehr hat", "Weil sie Geld für den Bus gebraucht hat", "Weil die Karte beim Zoll nicht geht"], "Weil die Karte beim Zoll nicht geht"]
  ],
  "info": [
   ["Das Formular hat vier Seiten.", true],

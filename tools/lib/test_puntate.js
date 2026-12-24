@@ -31,6 +31,6 @@ pack.ALL.forEach(function (code) {
   ok(n.st === "week" && n.ep.week > wk, code + ": el siguiente espera a su semana");
   ok(eps.every(function (e) { return L.byId(e.id) === e; }), code + ": Letture.byId los conoce");
   ok(L.EPISODI.every(function (e) { return e.series !== "puntate"; }), code + ": no entran en las listas de cada semana");
-  ok(eps.every(function (e) { return L.session(e).length === 6; }), code + ": «Practicar con este texto» arma la ronda");
+  ok(eps.every(function (e) { return L.session(e).length === 7; }), code + ": «Practicar con este texto» arma la ronda");
 });
 T.done();

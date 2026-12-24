@@ -34,7 +34,7 @@
   "ouvintes": "oyentes"
  },
  "questions": [
-  ["Do que a Sofía gosta na comida brasileira?", ["Do açaí com banana", "Do feijão com farofa e dos petiscos", "Do doce de leite do Rio", "De tudo, sem exceção"], "Do feijão com farofa e dos petiscos"],
+  ["Do que a Sofía gosta na comida brasileira?", ["Do açaí com banana", "Do feijão com farofa", "Do doce de leite do Rio", "De tudo o que já provou"], "Do feijão com farofa"],
   ["Por que a Sofía está aprendendo violão?", ["Para tocar samba com os amigos", "Porque quer tocar na rádio com a Nanda", "Porque o violão é argentino", "Para dar aulas de música"], "Para tocar samba com os amigos"],
   ["Por que a Sofía gosta do Botafogo?", ["Porque é o time da Argentina", "Porque é o time do bairro dela", "Porque o goleiro do time também é argentino", "Porque o time ganha sempre"], "Porque é o time do bairro dela"]
  ],

@@ -19,9 +19,11 @@
   var PASOS = [
     ["leccion", ["lez", "prep"]],
     ["palabras", ["vocab", "scene"]],
-    ["practica", ["play", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos", "enredo", "calcos", "cadena"]],
-    ["caso", ["expediente", "enigma"]],
+    ["practica", ["play", "b-forme", "b-gap", "b-tr", "b-ident", "b-err", "ponte", "falsi", "capire", "debil", "esc-ordenar", "esc-var", "verbos", "calcos", "cadena"]],
+    ["caso", ["expediente"]],
+    ["enigma", ["enigma"]],
     ["duelo", ["duello", "sentido", "crase"]],
+    ["enredo", ["enredo"]],
     ["historia", ["puntata"]],
     ["leer", ["ep", "eligiendo", "repleer", "lib", "reale"]],
     ["escucha", ["oido", "suoni", "dictogloss", "tr-asc", "tr-brv", "radio"]],

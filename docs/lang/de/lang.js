@@ -150,7 +150,7 @@
       // Three places (4.0): the path of the week, the library with everything, and the profile
       tabs: [["oggi", "🧭", "Weg"], ["biblio", "📚", "Bibliothek"], ["io", "👤", "Ich"]],
       // The steps of the path (docs/js/camino.js)
-      steps: { leccion: "Lektion", palabras: "Wörter", practica: "Übung", duelo: "Duell", caso: "Der Fall", historia: "Die Geschichte", leer: "Lesen", escucha: "Hören", escribir: "Schreiben", dilema: "Das Dilemma", repaso: "Wiederholung", jefe: "Die Probe" },
+      steps: { leccion: "Lektion", palabras: "Wörter", practica: "Übung", duelo: "Duell", caso: "Der Fall", enigma: "Das Rätsel", enredo: "Der Knoten", historia: "Die Geschichte", leer: "Lesen", escucha: "Hören", escribir: "Schreiben", dilema: "Das Dilemma", repaso: "Wiederholung", jefe: "Die Probe" },
       // The training of every week and the readings («Lesen»: app.js allMaterialCard).
       allTabs: [["frasi", "🚋", "Training"], ["leggi", "📖", "Lesen"]],
       allDesc: { frasi: "la práctica de todas las semanas: palabras, repaso y lo que ya viste",

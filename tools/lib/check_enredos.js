@@ -42,6 +42,12 @@ function contraste(l, x, e, id) {
     // the pictures and the hint of each rival
     r.forEach(function (o) { var it = E.reviewItem("enr:" + e.id + ":" + k); x.Enredos.init({ state: function () { return { unlocked: 52 }; }, tts: function () { return l; }, esc: String, mk: String }); ok(E.pista(it, o) && (/si/.test(E.pares(it, o))), q + ": «" + o + "» no tiene pista o dibujo"); });
   });
+  // a word to write was seen by that week, in the lessons, the words or the exercises
+  var visto = {}, W = /[\p{L}]+/gu, ve0 = function (t, k) { (low(t || "").match(W) || []).forEach(function (w) { if (!visto[w] || visto[w] > k) visto[w] = k; }); };
+  x.Juez.curso.weeks.forEach(function (w) { (w.vocab || []).forEach(function (v) { ve0(v[0], w.week); ve0(v[2], w.week); }); ((w.lesson || {}).blocks || []).forEach(function (b) { ve0(JSON.stringify([b.h, b.r, b.p, b.ex, b.table, b.warn, b.tip, b.more]), w.week); }); });
+  x.Juez.curso.items.forEach(function (i) { var k = i.wk || i.week || 1; ve0(i.answer, k); if (i.dir !== "it-es") (i.accept || []).forEach(function (a) { ve0(a, k); }); else ve0(i.stem, k); });
+  (e.claves || []).forEach(function (k) { ve0(k[1], k[0]); }); (e.tabla || []).forEach(function (t) { ve0(t.join(" "), e.week); });
+  e.items.forEach(function (i) { (low(i[2]).match(W) || []).forEach(function (w) { ok(visto[w] <= i[0] || low(i[3]).indexOf(w) >= 0, id + "«" + i[1].replace("___", i[2]) + "»: pide «" + w + "», que " + (visto[w] ? "se ve en la semana " + visto[w] : "no se vio")); }); });
   Object.keys(usados).forEach(function (v) { ok(usados[v] >= 1, id + "«" + v + "» no tiene oración"); });
   if (e.tipo === "modo") e.g.forEach(function (g, k) { ok((por[k] || 0) >= 3, id + "«" + g.n + "»: " + (por[k] || 0) + " oraciones"); });
   for (var w = e.week; w <= 52; w += 3) {

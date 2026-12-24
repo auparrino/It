@@ -219,7 +219,7 @@
     // Five or more are written, and three come, any three and in any order (true,
     // true, false…): with one of each, the last one was answered without reading.
     var vf = shuffle((ep.vf || []).map(function (x, i) { return [x, i]; }));
-    if (vf.length === 3) vf.pop(); else vf = vf.slice(0, 3);
+    if (vf.length === 3) vf.pop(); else if (ep.series !== "lunga") vf = vf.slice(0, 3);       // (the long reading keeps all of its own)
     vf.forEach(function (y) {
       var x = y[0], i = y[1];
       var a = (VF.hasOwnProperty(String(x[1]).toLowerCase()) && VF[String(x[1]).toLowerCase()]) || x[1];

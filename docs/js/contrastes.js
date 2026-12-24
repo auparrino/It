@@ -41,7 +41,8 @@
   function de(e, x) { return e.tipo === "con" ? (fila(e, x[4]) || [])[2] : x[4]; }
   // The preposition of a word, alone or joined to its article (alla → a); "" if it is none.
   function prep(e, w) {
-    w = baja(w); var j = root.Prep && root.Prep.partes ? root.Prep.partes(w) : null, p = j ? j.p : w;
+    w = baja(w); if (e.junta && e.junta[w]) return e.junta[w];
+    var j = root.Prep && root.Prep.partes ? root.Prep.partes(w) : null, p = j ? j.p : w;
     return e.g.some(function (g) { return g.p && baja(g.p) === p; }) ? p : "";
   }
 
@@ -200,7 +201,7 @@
   function esDe(w, v) {
     var l = root.Devolucion && root.Devolucion.verbo ? root.Devolucion.verbo(w) || [] : [];
     if (l.some(function (y) { return y.v === v || y.v + "si" === v; })) return true;
-    var s = baja(v).split(" ")[0].replace(/(ar|er|ir|r)si$/, "$1e").replace(/(are|ere|ire|ar|er|ir|en|ώ|ω|άω)$/, ""); return s.length > 2 && baja(w).indexOf(s) === 0;
+    var s = baja(v).split(" ")[0].replace(/(ar|er|ir|r)si$/, "$1e").replace(/(are|ere|ire|ar|er|ir|en|ομαι|άμαι|ούμαι|ώ|ω|άω)$/, ""); return s.length > 2 && baja(w).indexOf(s) === 0;
   }
 
   /* --------------------------------------------------------------- la hoja */

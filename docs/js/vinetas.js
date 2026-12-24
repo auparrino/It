@@ -112,7 +112,9 @@
   function verbo(es, clase) { return ESCENAS[es] ? svg(96, ESCENAS[es](), "", clase) : ""; }
   function letra(id) { return LETRAS[id] ? svg(120, LETRAS[id].d(), LETRAS[id].alt, "letra") : ""; }
 
-  var api = { verbo: verbo, letra: letra, ESCENAS: Object.keys(ESCENAS), LETRAS: Object.keys(LETRAS) };
+  // the dictionary of meanings (vinetas_dic.js) adds its own
+  function suma(mas) { Object.keys(mas).forEach(function (k) { if (!ESCENAS[k]) api.ESCENAS.push(k); ESCENAS[k] = mas[k]; }); }
+  var api = { verbo: verbo, letra: letra, suma: suma, piezas: { gente: gente, casa: casa, flecha: flecha, suelo: suelo }, ESCENAS: Object.keys(ESCENAS), LETRAS: Object.keys(LETRAS) };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Vinetas = api;
 })(typeof window !== "undefined" ? window : globalThis);

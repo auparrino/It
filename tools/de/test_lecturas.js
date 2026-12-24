@@ -110,15 +110,15 @@ eps.forEach(function (ep) {
     ok(!D.MC_SKIP.test(o.word), T + "«" + o.word + "» no es una palabra gramatical");
   });
   var s = L.session(ep);
-  eq(s.length, 6, T + "tres preguntas, dos de las tres richtig / falsch y la caza");
+  ok(s.length === 7, T + "tres preguntas, tres richtig / falsch y la caza");
   s.forEach(function (it) {
     if (it.type === "choice") ok(it.options.indexOf(it.answer) >= 0, T + "la respuesta «" + it.answer + "» está entre las opciones");
   });
-  s.slice(3, 5).forEach(function (it) {
+  s.slice(3, 6).forEach(function (it) {
     eq(it.prompt, "Richtig, falsch oder steht nicht im Text?", T + "la consigna de richtig / falsch");
     eq(it.options.join("|"), "richtig|falsch|steht nicht im Text", T + "las tres opciones en alemán");
   });
-  eq(s[5].type, "hunt", T + "la caza al final");
+  eq(s[6].type, "hunt", T + "la caza al final");
   ok(L.isOpen(ep, {}, ep.week) && !L.isOpen(ep, {}, ep.week - 1), T + "se abre en su semana, no antes");
 });
 
@@ -149,9 +149,9 @@ eps.forEach(function (ep) {
     });
     eq(Li.gradeHunt(ep, want).verdict, "giusto", T + "la caza completa da bien");
     var s = Li.session(ep);
-    eq(s.length, 6, T + "tres preguntas, dos de las tres vf y la caza");
-    s.slice(0, 5).forEach(function (it) { ok(it.options.indexOf(it.answer) >= 0, T + "la respuesta «" + it.answer + "» está entre las opciones"); });
-    s.slice(3, 5).forEach(function (it) { eq(it.options.join("|"), x[2].join("|"), T + "las opciones de vf"); });
+    ok(s.length === 7, T + "tres preguntas, tres vf y la caza");
+    s.slice(0, 6).forEach(function (it) { ok(it.options.indexOf(it.answer) >= 0, T + "la respuesta «" + it.answer + "» está entre las opciones"); });
+    s.slice(3, 6).forEach(function (it) { eq(it.options.join("|"), x[2].join("|"), T + "las opciones de vf"); });
     ok(Li.wordsOf(ep) >= 80, T + "80 palabras o más");
   });
 });

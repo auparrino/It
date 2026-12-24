@@ -831,8 +831,8 @@ def main():
         for q in ep.get("questions", []):
             if q[2] not in q[1] or len(set(q[1])) != len(q[1]):
                 probs.append("pregunta mal armada: %s" % q[0])
-        if len(ep.get("vf", [])) != 3 or any(v[1] not in VF for v in ep.get("vf", [])):
-            probs.append("vf: tres afirmaciones con %s" % " / ".join(VF))
+        if not 3 <= len(ep.get("vf", [])) <= 7 or any(v[1] not in VF for v in ep.get("vf", [])):
+            probs.append("vf: cinco afirmaciones con %s" % " / ".join(VF))
         clean = [g for g, v in gloss.items() if mc_clean(g, v)]
         if len(clean) < 3:
             probs.append("pocas glosas para opción múltiple (%d)" % len(clean))

@@ -345,7 +345,7 @@
     return (DATA.nombres || {})[t] || (C && C.TENSE_LABELS && C.TENSE_LABELS[t]) || (T ? T.n + (T.es ? " · " + T.es : "") : t);
   }
   function render(id) {
-    if (!id) return '<button class="btn ghost" id="enrback">← ' + esc(H.back()) + "</button><h1>Verbos que se enredan</h1>" + list();
+    if (!id) return '<button class="btn ghost" id="enrback">← ' + esc(H.back()) + "</button><h1>Lo que se enreda</h1>" + list();
     var e = byId(id) || (String(id).indexOf("auto:") === 0 ? auto(id) : null); if (!e) return "";
     var wk = Math.max(semana(), e.week), r = (H.state().enredos || {})[id] || {}, mal = Object.keys(r.mal || {}).sort(function (a, b) { return r.mal[b] - r.mal[a]; }).slice(0, 4);
     var ts = Object.keys(DATA.tiempos).filter(function (t) { return formas(e).some(function (f) { return f.t === t; }); }), ab = ts.filter(function (t) { return semanaT(t) <= wk; }), luego = ts.filter(function (t) { return semanaT(t) > wk; });
@@ -378,10 +378,12 @@
   }
   function list() {
     var st = H.state().enredos || {}, wk = semana();
-    return '<p class="muted">Verbos cortos que se parecen, juntos: un mapa, dos o tres claves y una ronda. Si la app nota que confundís otros dos, te arma el suyo.</p><div class="eps">' + D.map(function (e) {
+    var fila = function (e) {
       var r = st[e.id] || {}, ok = e.week <= wk;
-      return '<button class="ep' + (r.pct >= 80 && r.n > 1 ? " done" : "") + '" data-enr="' + e.id + '"' + "" + '><span class="e">' + (ok ? "🧶" : "🔒") + "</span><span><b>" + lang(titulo(e)) + '</b><span class="muted">' + esc(e.sub || e.es.join(" · ")) + (r.n ? " · mejor: " + r.pct + " %" : "") + (ok ? "" : " · se practica desde la semana " + e.week) + "</span></span></button>";
-    }).join("") + "</div>";
+      return '<button class="ep' + (r.pct >= 80 && r.n > 1 ? " done" : "") + '" data-enr="' + e.id + '"><span class="e">' + (ok ? "🧶" : "📖") + "</span><span><b>" + lang(titulo(e)) + '</b><span class="muted">' + esc(e.sub || e.es.join(" · ")) + (r.n ? " · mejor: " + r.pct + " %" : "") + (ok ? "" : " · para leer ya; se practica desde la semana " + e.week) + "</span></span></button>";
+    }, con = D.filter(function (e) { return e.c; });
+    return (con.length ? '<h3>Distinto del castellano</h3><p class="muted">Lo que acá se dice de otra manera: una pregunta para decidir, un dibujo por respuesta y una ronda.</p><div class="eps">' + con.map(fila).join("") + "</div>" : "") +
+      '<h3>Verbos que se parecen</h3><p class="muted">Juntos, con el castellano debajo y dos o tres claves. Si la app nota que confundís otros dos, te arma el suyo.</p><div class="eps">' + D.filter(function (e) { return !e.c; }).map(fila).join("") + "</div>";
   }
 
   var api = { DATA: D, byId: byId, formas: formas, cual: cual, rivales: rivales, rotulo: rotulo, porque: porque, pista: pista, entre: entre, pares: pares, vineta: vineta, castellano: castellano, semanaT: semanaT, sesion: sesion, reviewItem: reviewItem, nota: nota, aviso: aviso, auto: auto, hecha: hecha, de: de,

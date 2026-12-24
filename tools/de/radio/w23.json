@@ -41,7 +41,7 @@
  },
  "questions": [
   ["Wozu wird Jonas ab Montag früher aufstehen?", ["Um pünktlich im Studio zu sein", "Um mit Herrn Huber zu frühstücken", "Um vor der Arbeit zu laufen", "Um mehr Deutsch zu lernen"], "Um vor der Arbeit zu laufen"],
-  ["Warum möchte Jonas einen Kurs machen?", ["Weil er seine Nachbarn oft nicht versteht", "Weil Lucía den Kurs auch macht", "Weil er Lehrer werden will", "Weil der Kurs nichts kostet"], "Weil er seine Nachbarn oft nicht versteht"],
+  ["Warum möchte Jonas einen Kurs machen?", ["Weil er seine Nachbarn oft nicht versteht", "Weil Lucía den gleichen Kurs machen wird", "Weil er später Lehrer werden möchte", "Weil Herr Huber den Kurs bezahlen wird"], "Weil er seine Nachbarn oft nicht versteht"],
   ["Was hat sich Vroni vorgenommen?", ["Mehr Geld zu sparen", "Nichts", "Nach Argentinien zu fliegen", "Jonas jeden Tag anzurufen"], "Nichts"]
  ],
  "info": [

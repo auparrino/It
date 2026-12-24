@@ -1829,7 +1829,7 @@
       UI.capire + " es input estructurado: primero interpretar la forma, después producirla (VanPatten).</p>");
     if (window.Escritos && window.ESCRITOS_DATA) html += fold("al:esc", "✍️ Escritura guiada", "variaciones · C-test · ordená", noH2(Escritos.treinoHtml(state)));
 
-    if (window.Enredos && Enredos.DATA.length) html += fold("al:enredos", "🧶 Verbos que se enredan", Enredos.DATA.filter(function (e) { return e.week <= week; }).length + " / " + Enredos.DATA.length + " abiertos", Enredos.list());
+    if (window.Enredos && Enredos.DATA.length) html += fold("al:enredos", "🧶 Lo que se enreda", Enredos.DATA.filter(function (e) { return e.week <= week; }).length + " / " + Enredos.DATA.length + " abiertos", Enredos.list());
     if (window.Duelli && Duelli.DUELLI.length) {
       var list = Duelli.DUELLI.slice().sort(function (a, b) { return a.week - b.week; });
       var openD = list.filter(function (d) { return d.week <= week; }).length;
@@ -2632,6 +2632,8 @@
     var A = part !== "b", B = part !== "a";
     var html = '<section class="blk">';
     if (b.h) html += "<h2>" + mk(b.h) + (part === "b" ? ' <span class="muted">· ejemplos</span>' : "") + "</h2>";
+    // The key first: the question that decides, its pictures and what to remember it by (claves.js)
+    if (b.clave && A && window.Claves) html += Claves.tarjeta(b.clave);
     // La regla corta primero; el detalle, plegado.
     if (b.r && A) html += '<p class="rule">' + mk(b.r) + "</p>";
     if (A) (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });
@@ -2796,7 +2798,7 @@
   // 📐 The rule, alone (with its table when it is small).
   function renderRule(b, i) {
     var nh = noticeHead(i);
-    var html = '<section class="blk">' + stepBadge("📐", "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") +
+    var html = '<section class="blk">' + stepBadge("📐", "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") + (b.clave && window.Claves ? Claves.tarjeta(b.clave) : "") +
       (b.r ? '<p class="rule solo">' + mk(b.r) + "</p>" : "");
     (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });
     if (b.fig && window.Mapas) html += Mapas.figure(b.fig);
@@ -4564,7 +4566,7 @@
     var dif = q < 2 && it && String(given || "").trim() && !sinDiff && !vale ? Hoja.compara(given, buena || it.answer) : null;
     var mal = dif ? dif.mal : [], bien = dif ? dif.bien : q < 2 && it ? [it.answer] : [];
     var gen = q < 2 && box.querySelector(".gen-note"), nota = box.querySelector(".note:not(.gen-note):not(.slip):not(.also):not(.luego):not(.trad)"), dg = q < 2 && box.querySelector(".diag:not(.far):not(.selfrepair) p:not(.capa)");
-    var quees = q < 2 && !(it && it.src === "enredo") && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg && !(nota && /\?\s*$|🧩|no es la que va\.?$/.test(dg.textContent.trim())) ? fraseDe(dg, [], []) : null, por = [];
+    var quees = q < 2 && !(it && (it.src === "enredo" || it.src === "duello" && window.Claves && Claves.porDuelo(it.duel))) && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg && !(nota && /\?\s*$|🧩|no es la que va\.?$/.test(dg.textContent.trim())) ? fraseDe(dg, [], []) : null, por = [];
     if (!w2) dg = null;
     // (with a rule of the diagnosis, a note that names the mistake and not the answer is of something else: «*Non ho visto Lucia* también vale»)
     if (w1 && w1.nivel === 3 && (!w2 || Hoja.nombra(w1.el.textContent, bien)) || !dg && !quees) por = [w1];
@@ -4586,7 +4588,7 @@
     if (mia) (sol || box.querySelector(":scope > .verdict")).insertAdjacentHTML("afterend", mia);
     if (dif && sol && !eleccion && !hueco && dif.b.length > 1) marcaSol(sol, dif.bien);
     if (q < 2 && it && window.Enredos && it.dir !== "it-es") {
-      var ep = Enredos.pares(it, given);                                       // the two verbs, drawn (enredos.js)
+      var ep = Enredos.pares(it, given) || (window.Claves ? Claves.pares(it, given) : "");                                       // the two verbs, drawn (enredos.js)
       if (ep) { short.insertAdjacentHTML("beforeend", ep); if (mia) { var m0 = box.querySelector(":scope > .mia"); if (m0) m0.parentNode.removeChild(m0); } }
     }
     por.forEach(function (x) { short.appendChild(x.el); });
@@ -10088,6 +10090,7 @@
     quiet: function () { try { speechSynthesis.cancel(); } catch (e) { /* */ } }, tap: function () { fx.tap(); }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
   });
+  if (window.Claves) Claves.init({ esc: esc, mk: mk, tts: function () { return LG.tts; } });
   if (window.Enredos) Enredos.init({
     state: function () { return state; }, esc: esc, mk: mk, tts: function () { return LG.tts; }, back: backTo, leave: leave,
     open: function (id) { view.ep = id; showScreen("enredo"); }, round: function (id) { startRound("enredo", id); }
@@ -10233,6 +10236,7 @@
         if (window.Errores && Errores.mioClean && Errores.mioClean(state)) persist();
         if (genderRules()) genderRules().learn(course);
         if (window.Mapas) Mapas.install(course);
+        if (window.Claves) Claves.install(course);
         itemMap = Drills.itemsById(course);
         // the words that exist: what is a slip and what is another word (juez.js); after the first screen, it takes a while
         Juez.curso = course;

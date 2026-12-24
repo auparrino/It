@@ -35,7 +35,7 @@ for lang in EVIDENTES:
 
 JS = """
 var pack=require(%s),out={};
-pack.ALL.forEach(function(c){var x=pack(c);out[c]={casos:x.EXPEDIENTE_DATA||[],enigmas:x.ENIGMAS_DATA||[],enredos:(x.ENREDOS_DATA||{lista:[]}).lista,oido:x.OIDO_DATA||[],calcos:x.CALCOS_DATA||[],cadenas:x.CADENA_DATA||[],sentido:x.SENTIDO_DATA||[]};});
+pack.ALL.forEach(function(c){var x=pack(c);out[c]={casos:x.EXPEDIENTE_DATA||[],enigmas:x.ENIGMAS_DATA||[],enredos:(x.ENREDOS_DATA||{lista:[]}).lista,contrastes:(x.CONTRASTES_DATA||[]).map(function(e){return{id:e.id,items:e.items,leer:e.leer||[]}}),oido:x.OIDO_DATA||[],calcos:x.CALCOS_DATA||[],cadenas:x.CADENA_DATA||[],sentido:x.SENTIDO_DATA||[]};});
 console.log(JSON.stringify(out));""" % json.dumps(os.path.join(HERE, "pack.js"))
 DATA = json.loads(subprocess.run(["node", "-e", JS], capture_output=True, text=True, check=True).stdout)
 only = sys.argv[1] if len(sys.argv) > 1 else None
@@ -149,12 +149,13 @@ for lang in ("it", "pt", "de", "el"):
     for s in D["sentido"]:
         mira("la misma frase", s["id"], s["week"], s["a"] + " " + s["b"], s.get("gloss") or {}, " ".join(q[0] for q in s["q"]))
     # los enredos (enredos.js): el castellano está en la consigna; el tiempo, no antes de su semana
-    for e in D["enredos"]:
+    # y los contrastes (contrastes.js), también las oraciones que se leen
+    for e in D["enredos"] + [dict(x, items=x["items"] + x.get("leer", [])) for x in D["contrastes"]]:
         for i in e["items"]:
             checks += 1
-            for f, w in feats(i[1].replace("___", i[2]), i[0]).items():
+            for f, w in feats((i[1].replace("___", i[2]) if "___" in i[1] else i[1]), i[0]).items():
                 if w and w > i[0]:
-                    bad.append("%s enredo %s (semana %d): usa «%s», que se explica en la %d: «%s»" % (lang, e["id"], i[0], f, w, i[1].replace("___", i[2])))
+                    bad.append("%s enredo %s (semana %d): usa «%s», que se explica en la %d: «%s»" % (lang, e["id"], i[0], f, w, (i[1].replace("___", i[2]) if "___" in i[1] else i[1])))
     for c in D["calcos"]:
         checks += 1
         for f, w in feats(c["s"] if c["ok"] else c["otras"][c["a"]], c["week"]).items():

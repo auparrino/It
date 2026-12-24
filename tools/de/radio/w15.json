@@ -38,7 +38,7 @@
  },
  "questions": [
   ["Was ist das Problem mit der neuen Lederhose?", ["Sie ist zu lang", "Sie ist zu eng", "Die Farbe steht Jonas nicht", "Sie ist zu groß"], "Sie ist zu eng"],
-  ["Warum ist die alte Hose so billig?", ["Sie ist zu kurz", "Sie ist zu klein", "Herr Huber hat sie schon lange getragen", "Sie ist nicht bequem"], "Herr Huber hat sie schon lange getragen"],
+  ["Warum ist die alte Hose so billig?", ["Herr Huber hat sie billig gekauft", "Die Oma von Vroni hat sie getragen", "Herr Huber hat sie lange getragen", "Sie steht Jonas nicht so gut"], "Herr Huber hat sie lange getragen"],
   ["Welchen Hut möchte Jonas kaufen?", ["Den grünen Hut von der Oma", "Den alten Hut von Herrn Huber", "Den Hut mit der großen Feder", "Den billigen für achtzig Euro"], "Den Hut mit der großen Feder"]
  ],
  "info": [

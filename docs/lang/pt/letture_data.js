@@ -56,9 +56,9 @@
                no: "en el (em + o; no es la negación, que es não)", na: "en la (em + a)",
                da: "desde la (de + a)", em: "en (é em Santa Teresa = queda en Santa Teresa)" },
       questions: [
-        ["¿De dónde es Bia?", ["de Río de Janeiro", "de Buenos Aires", "de São Paulo", "de Salvador"], "de Río de Janeiro"],
-        ["¿Cómo es el departamento?", ["chico pero lindo", "grande pero muy oscuro", "nuevo y caro", "lejos del mar"], "chico pero lindo"],
-        ["¿Qué se ve desde la ventana?", ["el mar, las montañas y el Pan de Azúcar", "el mar y los edificios altos de Copacabana", "un estadio", "un parque"], "el mar, las montañas y el Pan de Azúcar"]
+        ["¿De dónde es Bia?", ["de Buenos Aires", "de São Paulo", "de Río", "de Salvador"], "de Río"],
+        ["¿Cómo es el departamento?", ["chico pero lindo", "grande pero oscuro", "chico y oscuro", "antiguo y caro"], "chico pero lindo"],
+        ["¿Qué se ve desde la ventana?", ["unos techos viejos", "el Cristo y la playa", "el mar y la feria", "el mar y las montañas"], "el mar y las montañas"]
       ],
       hunt: { label: "Tocá todas las formas de ser y estar", targets: ["sou", "é", "estou", "está"] } },
 
@@ -86,9 +86,9 @@
                caldo: "(caldo de cana) jugo de caña de azúcar", vem: "(que vem) que viene",
                conta: "(por minha conta) invito yo", combinado: "trato hecho", passeio: "paseo" },
       questions: [
-        ["¿Dónde compra Bia siempre la fruta?", ["en el puesto de don Zé", "en el supermercado", "en un puesto de la esquina", "en Santa Teresa"], "en el puesto de don Zé"],
-        ["¿Qué le pasa a Martín con el cajú?", ["le deja la boca áspera", "le encanta", "le da alergia en la boca", "no lo quiere probar"], "le deja la boca áspera"],
-        ["¿Qué hay el sábado?", ["un paseo al Pan de Azúcar", "otra feria", "una fiesta", "trabajo"], "un paseo al Pan de Azúcar"]
+        ["¿Dónde compra Bia siempre la fruta?", ["en el puesto de la esquina", "en una calle de Santa Teresa", "en el supermercado", "en el puesto de don Zé"], "en el puesto de don Zé"],
+        ["¿Qué le pasa a Martín con el cajú?", ["le gusta más que el jugo", "le encanta el sabor", "le deja la boca áspera", "le da alergia"], "le deja la boca áspera"],
+        ["¿Qué hay el sábado?", ["otra feria", "una fiesta", "un almuerzo", "un paseo"], "un paseo"]
       ],
       hunt: { label: "Tocá las contracciones de preposición y artículo", targets: ["no", "na", "da", "do", "numa", "à"] } },
 
@@ -118,9 +118,9 @@
                vivo: "(ao vivo) en vivo", sambar: "bailar samba", pisou: "pisó", chorou: "lloró",
                menina: "nena", cachorro: "perro", molhado: "mojado" },
       questions: [
-        ["¿Cómo subieron al Morro da Urca?", ["a pie, por un sendero", "en el teleférico, desde la Urca", "en colectivo", "en taxi"], "a pie, por un sendero"],
-        ["¿Qué pasó cuando Martín intentó bailar samba?", ["pisó a todo el mundo", "bailó muy bien", "se cayó", "se fue temprano"], "pisó a todo el mundo"],
-        ["¿Cómo volvieron a casa?", ["en taxi, porque perdieron el último subte", "en subte, antes de que cerrara la estación", "caminando", "en colectivo"], "en taxi, porque perdieron el último subte"]
+        ["¿Cómo subieron al Morro da Urca?", ["en colectivo, hasta arriba", "por la escalera del cerro", "a pie, por un sendero", "en el teleférico"], "a pie, por un sendero"],
+        ["¿Qué pasó cuando Martín intentó bailar samba?", ["pisó a todo el mundo", "se cayó en el bar", "le pisaron los pies", "bailó hasta llorar"], "pisó a todo el mundo"],
+        ["¿Cómo volvieron a casa?", ["en taxi", "en el último subte", "en colectivo", "a pie"], "en taxi"]
       ],
       hunt: { label: "Tocá los verbos en pretérito perfeito", targets:
         ["pegaram", "compraram", "subiram", "viram", "explicou", "tirou", "vi", "disse", "foram",
@@ -152,9 +152,9 @@
                jogador: "jugador (Garrincha, crack del fútbol brasileño)", ficou: "se quedó",
                sorriu: "sonrió", longe: "lejos", emprego: "empleo, trabajo", justamente: "justo" },
       questions: [
-        ["¿De qué trabajaba el padre de Bia?", ["era pescador", "era cocinero", "era maestro", "era taxista"], "era pescador"],
-        ["¿Qué trajo el padre un día?", ["un perro mojado", "un pescado enorme", "un gato", "nada"], "un perro mojado"],
-        ["¿Por qué el perro se llamaba Garrincha?", ["tenía las piernas torcidas, como el jugador", "jugaba al fútbol en la playa", "era muy rápido", "era del Botafogo"], "tenía las piernas torcidas, como el jugador"]
+        ["¿De qué trabajaba el padre de Bia?", ["era cocinero", "era pescador", "era jugador", "era maestro"], "era pescador"],
+        ["¿Qué trajo el padre un día?", ["un pescado enorme", "un bote abandonado", "un perro mojado", "una pelota de fútbol"], "un perro mojado"],
+        ["¿Por qué el perro se llamaba Garrincha?", ["porque corría muy rápido", "porque jugaba con la pelota", "por el equipo del hermano", "por sus piernas torcidas"], "por sus piernas torcidas"]
       ],
       hunt: { label: "Tocá los verbos en imperfeito (lo que pasaba siempre)", targets:
         ["era", "morava", "saía", "cozinhava", "éramos", "ia", "jogava", "sabia", "vinha", "tinha"] } },
@@ -184,9 +184,9 @@
                barca: "ferry", atravessando: "cruzando", terno: "traje", gravata: "corbata",
                cais: "muelle", fundo: "(respirar fundo) respirar hondo" },
       questions: [
-        ["¿Qué fabrica la empresa?", ["paneles solares", "barcos", "autos eléctricos", "software"], "paneles solares"],
-        ["¿Por qué Bia habla «como un libro»?", ["porque en una entrevista todo es más formal", "porque está nerviosa", "porque es profesora", "porque está leyendo"], "porque en una entrevista todo es más formal"],
-        ["¿Cómo va a ir Martín a Niterói?", ["en ferry, cruzando la bahía", "en subte", "en colectivo, por el puente", "en bicicleta"], "en ferry, cruzando la bahía"]
+        ["¿Qué fabrica la empresa?", ["paneles solares", "barcos para la bahía", "autos eléctricos", "ropa de trabajo"], "paneles solares"],
+        ["¿Por qué Bia habla «como un libro»?", ["porque no quiere que la entienda", "porque es profesora de portugués", "porque está leyendo las preguntas", "porque así se habla en una entrevista"], "porque así se habla en una entrevista"],
+        ["¿Cómo va a ir Martín a Niterói?", ["en subte", "en colectivo", "en ferry", "en taxi"], "en ferry"]
       ],
       hunt: { label: "Tocá los verbos en futuro simple (perguntarão, saberei…)", targets:
         ["perguntarão", "responderá", "falará", "usará", "pedirá", "saberei", "será"] } },
@@ -221,9 +221,9 @@
                morrendo: "(morrendo de fome) muerto de hambre", senta: "(se senta) se sienta",
                "conhecê-la": "conocerla", prazer: "placer, gusto" },
       questions: [
-        ["¿Qué le pidió el director?", ["el currículum, otra vez", "una carta de recomendación", "que hablara en inglés", "el pasaporte"], "el currículum, otra vez"],
-        ["¿Hasta cuándo le van a contestar?", ["hasta el viernes", "hasta mañana", "en un mes", "no le dijeron"], "hasta el viernes"],
-        ["¿Qué le llama la atención de la señora del ferry?", ["que hable tan formal", "que hable español", "que lo conozca de Buenos Aires", "que no lo salude"], "que hable tan formal"]
+        ["¿Qué le pidió el director?", ["una carta de recomendación", "el proyecto por escrito", "un mail con sus datos", "el currículum, otra vez"], "el currículum, otra vez"],
+        ["¿Hasta cuándo le van a contestar?", ["en dos semanas", "hasta el viernes", "hasta el lunes", "esa misma tarde"], "hasta el viernes"],
+        ["¿Qué le llama la atención de la señora del ferry?", ["que no lo salude al sentarse", "que hable tan formal", "que sepa hablar español", "que hable como Bia"], "que hable tan formal"]
       ],
       hunt: { label: "Tocá los pronombres átonos, sueltos o pegados al verbo (el de «eu o vi» no cuenta)", targets: ["me", "te", "se", "contatá-lo", "conhecê-la"] } },
 
@@ -247,9 +247,9 @@
                boteco: "bar de barrio", ladeiras: "calles en pendiente", meia: "media", nem: "ni",
                vezes: "veces", zero: "(do zero) desde cero" },
       questions: [
-        ["¿Qué le ofrece la empresa?", ["el puesto", "una beca", "un aumento", "un viaje"], "el puesto"],
-        ["¿Qué haría Bia?", ["aceptaría enseguida", "lo pensaría un mes", "rechazaría la oferta", "se mudaría a Niterói"], "aceptaría enseguida"],
-        ["¿Qué extrañaría Martín?", ["la vida del barrio: el bar, las calles en pendiente", "Buenos Aires", "su trabajo anterior", "el ferry"], "la vida del barrio: el bar, las calles en pendiente"]
+        ["¿Qué le ofrece la empresa?", ["el puesto", "otra entrevista", "una casa en Niterói", "un aumento"], "el puesto"],
+        ["¿Qué haría Bia?", ["lo pensaría dos veces", "aceptaría enseguida", "se mudaría a Niterói", "pediría más tiempo"], "aceptaría enseguida"],
+        ["¿Qué extrañaría Martín?", ["la vida del barrio", "la comida de su madre", "su trabajo de antes", "el viaje en ferry"], "la vida del barrio"]
       ],
       hunt: { label: "Tocá los verbos en condicional (faria, poderia…)", targets:
         ["deveria", "faria", "aceitaria", "poderia", "sentiria", "seria", "pensaria"] } },
@@ -275,9 +275,9 @@
                saudade: "(estar com saudade) extrañar", beijo: "beso", tomara: "ojalá",
                cozinhar: "cocinar", jantar: "cena" },
       questions: [
-        ["¿Por qué la respuesta llega a la mañana?", ["porque la madre estaba durmiendo", "por la diferencia horaria con Buenos Aires", "porque se cortó internet", "porque estaba ocupada"], "porque la madre estaba durmiendo"],
-        ["Según la madre, ¿qué es lo importante?", ["hacer un trabajo que lo apasione", "la ciudad", "ganar mucha plata y ahorrar para el futuro", "estar cerca de ella"], "hacer un trabajo que lo apasione"],
-        ["¿Qué hace Martín al final?", ["le escribe a la empresa que acepta", "llama a su madre", "rechaza el puesto", "le pregunta a Bia"], "le escribe a la empresa que acepta"]
+        ["¿Por qué la respuesta llega a la mañana?", ["porque la madre lo pensó mucho", "porque la madre trabajaba", "porque la madre dormía", "porque se cortó internet"], "porque la madre dormía"],
+        ["Según la madre, ¿qué es lo importante?", ["que Bia siga cerca", "un puesto que pague bien", "una ciudad que le guste", "un trabajo que lo apasione"], "un trabajo que lo apasione"],
+        ["¿Qué hace Martín al final?", ["rechaza el puesto", "acepta el puesto", "le pide consejo a Bia", "llama a su madre"], "acepta el puesto"]
       ],
       hunt: { label: "Tocá los verbos en subjuntivo (importe, faça, seja…)", targets:
         ["perceba", "importe", "faça", "apaixone", "tenha", "dê", "seja", "venha", "saiba"] } },
@@ -309,9 +309,9 @@
                "sapucaí": "(la Sapucaí) la pasarela del Carnaval de Río", prata: "plata", chapéu: "sombrero",
                esquece: "olvida", mexo: "muevo", sorrio: "sonrío", contas: "(fazer as contas) sacar la cuenta" },
       questions: [
-        ["Qual é o plano da Bia?", ["desfilar com ele numa escola de samba", "ir para Buenos Aires", "se mudar para Niterói", "ver o desfile pela televisão, em casa"], "desfilar com ele numa escola de samba"],
-        ["O que o Martín tem que fazer enquanto aprende?", ["ficar no meio da ala e fazer o que os outros fazem", "não desfilar", "ter aulas particulares com um mestre da escola todas as noites", "desfilar na frente de todo mundo"], "ficar no meio da ala e fazer o que os outros fazem"],
-        ["O que o Martín percebe no metrô?", ["que daqui a dois meses faz um ano no Rio", "que perdeu o chapéu", "que está atrasado para o trabalho", "que esqueceu a letra"], "que daqui a dois meses faz um ano no Rio"]
+        ["Qual é o plano da Bia?", ["desfilar com ele", "costurar as fantasias", "ver o desfile de fora", "viajar no Carnaval"], "desfilar com ele"],
+        ["O que o Martín tem que fazer enquanto aprende?", ["saber a letra do samba", "imitar os outros da ala", "ficar na frente da ala", "olhar sem dançar"], "imitar os outros da ala"],
+        ["O que o Martín percebe no metrô?", ["que já faz mais de um ano no Rio", "que esqueceu a letra do samba", "que está atrasado para o trabalho", "que vai fazer um ano no Rio"], "que vai fazer um ano no Rio"]
       ],
       hunt: { label: "Toque nos verbos no futuro do subjuntivo (quiser, tiver…)", targets:
         ["chegar", "quiser", "souber", "estiver", "fizerem", "tiver", "vier", "esquecer"] } },
@@ -339,9 +339,9 @@
                piada: "(fazer piada) hacer chistes", estranho: "raro", falta: "(sentir falta) extrañar",
                ladeiras: "calles en pendiente", embora: "(ir embora) irse", brinde: "brindis" },
       questions: [
-        ["Onde eles comemoram?", ["no bar do seu Almir, onde tomaram o primeiro chope", "em Niterói", "na escola de samba, na festa depois do último ensaio", "em Copacabana"], "no bar do seu Almir, onde tomaram o primeiro chope"],
-        ["O que não teria acontecido se o Martín não tivesse vindo?", ["a Bia não teria provado alfajor", "a Bia não teria aprendido espanhol", "não teria havido Carnaval", "o seu Almir não teria o bar"], "a Bia não teria provado alfajor"],
-        ["Do que o Martín sentiria falta se voltasse para Buenos Aires?", ["até das ladeiras de Santa Teresa", "só da comida, do mar e dos amigos da escola", "do trabalho", "de nada"], "até das ladeiras de Santa Teresa"]
+        ["Onde eles comemoram?", ["na casa de Santa Teresa", "na quadra da escola", "no bar do seu Almir", "num bar de Niterói"], "no bar do seu Almir"],
+        ["O que não teria acontecido se o Martín não tivesse vindo?", ["a Bia não teria provado alfajor", "a Bia não falaria espanhol", "a Bia não teria mudado de casa", "o bar não teria mais bolinhos"], "a Bia não teria provado alfajor"],
+        ["Do que o Martín diz que sentiria falta em Buenos Aires?", ["dos bolinhos de bacalhau", "do trabalho em Niterói", "das ladeiras do bairro", "da barca de todo dia"], "das ladeiras do bairro"]
       ],
       hunt: { label: "Toque nos infinitivos pessoais e nos verbos das hipóteses", targets: ["comemorarem", "pensarmos", "irmos", "tivesse", "teria", "sentiria"] } },
 
@@ -374,9 +374,9 @@
                letras: "letras (de canciones)", garota: "chica", moça: "muchacha",
                caminho: "(a caminho de) camino a", frente: "(em frente a) enfrente de" },
       questions: [
-        ["¿Quién hacía qué en las canciones de Jobim y Vinicius?", ["Jobim la música y Vinicius las letras", "Vinicius la música y Jobim las letras", "los dos las letras, y João Gilberto la música", "Jobim cantaba y Vinicius tocaba la guitarra"], "Jobim la música y Vinicius las letras"],
+        ["¿Quién hacía qué en las canciones de Jobim y Vinicius?", ["Vinicius la música, Jobim la letra", "Jobim la música, Vinicius la letra", "Jobim la letra, João Gilberto la música", "Vinicius la música, Elizeth la letra"], "Jobim la música, Vinicius la letra"],
         ["¿Quién tocaba la guitarra en el disco de Elizeth Cardoso?", ["João Gilberto", "Tom Jobim", "Vinicius de Moraes", "Stan Getz"], "João Gilberto"],
-        ["¿Qué inspiró «Garota de Ipanema»?", ["una chica que pasaba camino a la playa", "una novia de Vinicius", "una película", "un viaje a Estados Unidos"], "una chica que pasaba camino a la playa"]
+        ["¿Qué inspiró «Garota de Ipanema»?", ["una chica que cantaba ahí", "una chica que iba a la playa", "una calle frente al mar", "una novia de Vinicius"], "una chica que iba a la playa"]
       ],
       hunt: { label: "Tocá los verbos en imperfeito", targets:
         ["era", "acompanhava", "compunha", "escrevia", "passava", "encontravam"] } },
@@ -407,9 +407,9 @@
                projetado: "proyectado", inaugurado: "inaugurado", ensaios: "ensayos",
                quadra: "galpón (de la escuela de samba)" },
       questions: [
-        ["¿Qué era la «Pequeña África»?", ["la zona del puerto y la Praça Onze, donde vivían muchos negros bahianos", "un barrio de Salvador, en Bahía, donde nacieron los primeros sambistas", "una escuela de samba", "un país africano"], "la zona del puerto y la Praça Onze, donde vivían muchos negros bahianos"],
-        ["¿Por qué se discute «Pelo Telefone»?", ["otros músicos decían que la canción era de todos", "no es un samba", "nunca se grabó en disco, solo se cantaba en fiestas", "la prohibió la policía"], "otros músicos decían que la canción era de todos"],
-        ["Según Ismael Silva, ¿de dónde viene el nombre «escola»?", ["de una escuela de maestros que quedaba cerca", "de una escuela de baile", "de la policía", "de la iglesia"], "de una escuela de maestros que quedaba cerca"]
+        ["¿Qué era la «Pequeña África»?", ["una escuela de samba", "un barrio de Salvador", "la casa de Tia Ciata", "la zona del puerto de Río"], "la zona del puerto de Río"],
+        ["¿Por qué se discute «Pelo Telefone»?", ["otros la habían grabado antes", "la policía la había prohibido", "otros decían que era de todos", "para muchos no era un samba"], "otros decían que era de todos"],
+        ["Según Ismael Silva, ¿de dónde viene el nombre «escola»?", ["de un lugar de ensayo", "de la casa de una maestra", "de una escuela de baile", "de una escuela de maestros"], "de una escuela de maestros"]
       ],
       hunt: { label: "Tocá los lugares de Río y las escuelas de samba", targets: ["praça", "onze", "estácio", "mangueira", "portela", "sambódromo"], neutral: ["rio", "porto", "pequena", "áfrica", "deixa", "falar", "quadra"] } },
 
@@ -435,9 +435,9 @@
                sucesso: "éxito", frieza: "frialdad", enterrada: "enterrada", enterro: "entierro",
                aterro: "(Aterro do Flamengo) parque junto a la bahía", estrangeiros: "extranjeros" },
       questions: [
-        ["¿Dónde nació Carmen Miranda?", ["en el norte de Portugal", "en la Lapa, en el centro de Río", "en Salvador", "en Hollywood"], "en el norte de Portugal"],
-        ["¿Qué imitaba su ropa de «baiana»?", ["la ropa de las mujeres negras que vendían comida en Salvador", "la ropa de Hollywood", "un traje portugués", "la ropa de las bailarinas de los casinos de Río en los años treinta"], "la ropa de las mujeres negras que vendían comida en Salvador"],
-        ["¿Cómo les contestó a los que la criticaban?", ["con un samba", "con una carta en los diarios", "con una película filmada en Río", "no volvió a cantar en Brasil"], "con un samba"]
+        ["¿Dónde nació Carmen Miranda?", ["en Portugal", "en Estados Unidos", "en Salvador", "en la Lapa"], "en Portugal"],
+        ["¿Qué imitaba su ropa de «baiana»?", ["la de las vendedoras de sombreros", "la de las bailarinas de Hollywood", "la de las vendedoras de Salvador", "la de las campesinas de Portugal"], "la de las vendedoras de Salvador"],
+        ["¿Cómo les contestó a los que la criticaban?", ["con un samba", "con una película", "con una carta", "con su silencio"], "con un samba"]
       ],
       hunt: { label: "Tocá los lugares (Portugal, Lapa, Salvador, Hollywood…)", targets: ["portugal", "rio", "lapa", "salvador", "hollywood", "flamengo", "broadway", "beverly", "hills"], neutral: ["estados", "unidos", "brasil", "aterro"] } },
 
@@ -465,9 +465,9 @@
                lembrança: "recuerdo", leitor: "lector", apaixonou: "(se apaixonou) se enamoró",
                ressaca: "resaca (del mar)", desconfiar: "sospechar", traiu: "traicionó" },
       questions: [
-        ["¿Cómo aprendió Machado?", ["solo, casi sin ir a la escuela", "en la universidad", "en Portugal", "con un profesor privado en casa"], "solo, casi sin ir a la escuela"],
-        ["¿Quién narra Memórias Póstumas de Brás Cubas?", ["un muerto", "un gusano", "Capitu", "el propio Machado"], "un muerto"],
-        ["¿De qué trabajó antes de ser un escritor conocido?", ["de tipógrafo y corrector", "de maestro en una escuela", "de pintor de paredes, con el padre", "de abogado"], "de tipógrafo y corrector"]
+        ["¿Cómo aprendió Machado?", ["con un profesor particular", "en una escuela de maestros", "en la universidad", "solo, casi sin escuela"], "solo, casi sin escuela"],
+        ["¿Quién narra Memórias Póstumas de Brás Cubas?", ["un muerto", "un gusano", "un lector", "Bentinho"], "un muerto"],
+        ["¿De qué trabajó antes de ser periodista?", ["de tipógrafo", "de maestro de escuela", "de empleado público", "de cronista"], "de tipógrafo"]
       ],
       hunt: { label: "Tocá las palabras del mundo del libro (romance, leitor, capítulos…)", targets:
         ["romance", "narrado", "dedicatória", "leitor", "capítulos", "cronista", "revisor"] } },
@@ -495,9 +495,9 @@
                prédios: "edificios", pinturas: "cuadros", joias: "joyas", tecidos: "telas",
                mato: "yuyos", sítio: "quinta, finca" },
       questions: [
-        ["¿De dónde viene el dibujo de las ondas?", ["de una plaza de Lisboa, el Rossio", "de un cuadro de Burle Marx", "de las olas del mar de Copacabana", "de una bandera"], "de una plaza de Lisboa, el Rossio"],
-        ["¿Qué cambió Burle Marx en 1970?", ["puso las ondas paralelas al mar", "borró las ondas", "cambió los colores", "hizo las ondas más chicas y más juntas"], "puso las ondas paralelas al mar"],
-        ["¿Qué es hoy el lugar donde juntaba sus plantas?", ["Patrimonio Mundial de la Unesco", "una plaza de Copacabana", "un hotel frente al mar", "un vivero que vende plantas de todo el mundo"], "Patrimonio Mundial de la Unesco"]
+        ["¿De dónde viene el dibujo de las ondas?", ["de un cuadro de Burle Marx", "de la playa de Copacabana", "de un jardín de São Paulo", "de una plaza de Lisboa"], "de una plaza de Lisboa"],
+        ["¿Qué cambió Burle Marx en 1970?", ["el tamaño de las ondas", "la piedra de las ondas", "el color de las ondas", "la dirección de las ondas"], "la dirección de las ondas"],
+        ["¿Qué es hoy el lugar donde juntaba sus plantas?", ["parte del Aterro do Flamengo", "Patrimonio Mundial", "un vivero de plantas", "una plaza pública"], "Patrimonio Mundial"]
       ],
       hunt: { label: "Tocá las palabras del diseño (ondas, desenho, paralelas…)", targets:
         ["ondas", "desenho", "desenhos", "perpendiculares", "paralelas", "abstratos", "pinturas"] } },
@@ -530,8 +530,8 @@
                voador: "(disco voador) plato volador", pousado: "posado" },
       questions: [
         ["Quem fez o plano urbanístico de Brasília?", ["Lúcio Costa", "Oscar Niemeyer", "Burle Marx", "Juscelino Kubitschek"], "Lúcio Costa"],
-        ["Quem eram os candangos?", ["os operários que construíram a cidade, vindos sobretudo do Nordeste", "os políticos da nova capital", "os arquitetos", "os indígenas que viviam no cerrado antes da construção da capital"], "os operários que construíram a cidade, vindos sobretudo do Nordeste"],
-        ["O que atraía Niemeyer, segundo ele mesmo?", ["a curva livre e sensual", "o ângulo reto", "o concreto cinza", "as torres altas"], "a curva livre e sensual"]
+        ["Quem eram os candangos?", ["os políticos da capital", "os indígenas do cerrado", "os operários da construção", "os arquitetos do plano"], "os operários da construção"],
+        ["O que atraía Niemeyer, segundo ele mesmo?", ["o desenho em cruz", "o ângulo reto", "a torre alta", "a curva livre"], "a curva livre"]
       ],
       hunt: { label: "Toque nos edifícios", targets: ["congresso", "catedral", "palácio", "museu"], neutral: ["nacional", "alvorada", "arte", "contemporânea"] } },
 
@@ -568,9 +568,9 @@
                moleque: "pibe", senzalas: "barracas de los esclavos", sobras: "sobras",
                feijão: "poroto", provas: "pruebas", feriado: "feriado" },
       questions: [
-        ["O que é o Cais do Valongo?", ["o cais do Rio onde desembarcaram centenas de milhares de africanos", "um museu do Centro do Rio sobre a história do samba e do porto", "uma praia de Salvador", "uma lei de 1888"], "o cais do Rio onde desembarcaram centenas de milhares de africanos"],
-        ["O que a Lei Áurea não deu aos libertos?", ["terra, escola nem indenização", "a liberdade", "o direito de ir embora", "um nome"], "terra, escola nem indenização"],
-        ["O que o texto diz sobre a origem da feijoada?", ["que a ideia de que nasceu nas senzalas é provavelmente um mito", "que foi inventada pela cozinheira da princesa Isabel em 1888", "que vem de Angola", "que foi criada em 1888"], "que a ideia de que nasceu nas senzalas é provavelmente um mito"]
+        ["O que é o Cais do Valongo?", ["uma praia onde se reuniam os libertos", "um porto de saída de açúcar e café", "um porto de chegada de escravizados", "um museu da história do samba"], "um porto de chegada de escravizados"],
+        ["O que a Lei Áurea não deu aos libertos?", ["direito de ir embora", "liberdade em todo o país", "terra e indenização", "liberdade imediata"], "terra e indenização"],
+        ["O que o texto diz sobre a origem da feijoada?", ["que nasceu das sobras da casa-grande", "que foi inventada depois da abolição", "que veio pronta da África", "que a história das senzalas é um mito"], "que a história das senzalas é um mito"]
       ],
       hunt: { label: "Toque nas palavras que dão nome a cada lei", targets: ["eusébio", "ventre", "sexagenários", "áurea"], neutral: ["lei", "livre", "queirós"] } },
 
@@ -602,9 +602,9 @@
                marido: "marido", aniversário: "cumpleaños", pertence: "pertenece",
                colecionador: "coleccionista" },
       questions: [
-        ["Como parte do público reagiu em 1922?", ["vaiou, gritou, latiu e miou", "aplaudiu de pé e pediu outra leitura", "dormiu", "comprou todos os quadros"], "vaiou, gritou, latiu e miou"],
-        ["O que o Manifesto Antropófago propunha?", ["«devorar» a cultura europeia e transformá-la em algo próprio", "copiar os modelos europeus", "voltar à cultura indígena e rejeitar tudo o que vinha da Europa", "proibir a arte estrangeira"], "«devorar» a cultura europeia e transformá-la em algo próprio"],
-        ["Onde está hoje o Abaporu?", ["no MALBA, em Buenos Aires", "no Theatro Municipal", "em Lisboa", "na casa de Tarsila"], "no MALBA, em Buenos Aires"]
+        ["Como parte do público reagiu em 1922?", ["comprou os quadros", "aplaudiu de pé", "vaiou e gritou", "saiu no meio"], "vaiou e gritou"],
+        ["O que o Manifesto Antropófago propunha?", ["rejeitar a cultura europeia", "copiar a cultura europeia", "devorar a cultura europeia", "voltar à cultura indígena"], "devorar a cultura europeia"],
+        ["Onde está hoje o Abaporu?", ["num teatro paulista", "num museu argentino", "num museu de Lisboa", "na casa de Tarsila"], "num museu argentino"]
       ],
       hunt: { label: "Toque nos nomes dos artistas", targets: ["mário", "oswald", "anita", "cavalcanti", "villa-lobos", "tarsila"], neutral: ["andrade", "malfatti", "di", "amaral", "caetano", "veloso", "gilberto", "gil", "shakespeare"] } },
 
@@ -634,9 +634,9 @@
                alagoana: "del estado de Alagoas", desconfie: "desconfiá", estudiosos: "especialistas",
                desmentindo: "desmintiendo" },
       questions: [
-        ["Onde Clarice Lispector nasceu?", ["numa aldeia da Ucrânia", "no Recife", "no Rio", "em Lisboa"], "numa aldeia da Ucrânia"],
-        ["O que acontece em A Paixão segundo G.H.?", ["uma mulher vê uma barata e entra numa crise sobre o que é existir", "uma empregada vai embora da casa", "uma família foge da guerra", "um escritor conta a vida de Macabéa, uma moça nordestina que vive no Rio"], "uma mulher vê uma barata e entra numa crise sobre o que é existir"],
-        ["O que o texto recomenda sobre as citações de Clarice na internet?", ["desconfiar: muitas são falsas", "compartilhá-las", "compartilhá-las: quase todas são dela", "traduzi-las"], "desconfiar: muitas são falsas"]
+        ["Onde Clarice Lispector nasceu?", ["em Alagoas", "no Recife", "no Rio", "na Ucrânia"], "na Ucrânia"],
+        ["O que acontece em A Paixão segundo G.H.?", ["um escritor conta uma vida", "uma mulher encontra uma barata", "uma moça pobre vive no Rio", "uma empregada deixa a casa"], "uma mulher encontra uma barata"],
+        ["O que o texto recomenda sobre as citações de Clarice na internet?", ["que a gente desconfie delas", "que a gente leia só as mais populares", "que a gente as compartilhe", "que a gente procure outras"], "que a gente desconfie delas"]
       ],
       hunt: { label: "Toque nos verbos no pretérito perfeito da vida de Clarice", targets: ["nasceu", "chegou", "cresceu", "mudou-se", "estudou", "trabalhou", "publicou", "espantou", "morreu", "escreveu"], neutral: ["começou"] } },
 
@@ -667,9 +667,9 @@
                oração: "oración", afaste: "aparte", censor: "censor", vetar: "vetar", farsa: "farsa",
                entrelinhas: "entrelíneas" },
       questions: [
-        ["O que aconteceu com «Apesar de Você»?", ["passou pela censura, mas depois o disco foi recolhido", "foi proibida antes da gravação e nunca saiu em disco", "nunca foi lançada", "foi cantada por Gilberto Gil"], "passou pela censura, mas depois o disco foi recolhido"],
-        ["Que jogo de palavras há em «Cálice»?", ["soa igual a «cale-se»", "é o nome de uma mulher", "significa «vinho» em latim", "é uma palavra inventada"], "soa igual a «cale-se»"],
-        ["Quantas músicas ele gravou com o nome inventado?", ["três, até a farsa ser descoberta", "nenhuma: os censores perceberam logo", "só uma, «Cálice»", "um disco inteiro, gravado na Itália"], "três, até a farsa ser descoberta"]
+        ["O que aconteceu com «Apesar de Você»?", ["saiu com outro nome", "saiu e depois foi recolhida", "foi proibida antes de sair", "saiu primeiro na Itália"], "saiu e depois foi recolhida"],
+        ["Que jogo de palavras há em «Cálice»?", ["soa igual a «cale-se»", "é uma palavra inventada", "é um nome de mulher", "quer dizer «vinho»"], "soa igual a «cale-se»"],
+        ["Quantas músicas ele gravou com o nome inventado?", ["nenhuma", "só uma", "três", "dez"], "três"]
       ],
       hunt: { label: "Toque nas palavras da censura", targets: ["censura", "censores", "proibida", "vetar", "recolhido", "silêncio", "censor"] } },
 
@@ -700,9 +700,9 @@
                compartilhada: "compartida", libertadora: "liberadora", resumo: "resumen",
                patrono: "patrono", brigas: "peleas" },
       questions: [
-        ["O que aconteceu com Freire depois do golpe de 1964?", ["foi preso e partiu para o exílio", "voltou a dar aulas em Angicos", "foi nomeado ministro da Educação", "parou de escrever durante dezesseis anos"], "foi preso e partiu para o exílio"],
-        ["O que é a «educação bancária»?", ["o professor «deposita» conteúdos no aluno", "ensinar economia", "o aluno pagar ao professor por cada aula", "estudar num banco"], "o professor «deposita» conteúdos no aluno"],
-        ["O que acontece com a frase sobre o oprimido e o opressor?", ["não está assim no livro: é um resumo", "é a primeira frase do livro", "foi dita em Angicos", "é de outro autor, chileno"], "não está assim no livro: é um resumo"]
+        ["O que aconteceu com Freire depois do golpe de 1964?", ["virou ministro da Educação", "publicou o livro no Brasil", "foi preso e se exilou", "voltou a Angicos"], "foi preso e se exilou"],
+        ["O que é a «educação bancária»?", ["encher o aluno de conteúdos", "partir da vida do aluno", "ensinar economia ao aluno", "cobrar do aluno cada aula"], "encher o aluno de conteúdos"],
+        ["O que acontece com a frase sobre o oprimido e o opressor?", ["foi cortada na edição brasileira", "é de outro pensador", "foi dita em Angicos", "não está assim no livro"], "não está assim no livro"]
       ],
       hunt: { label: "Toque nas formas de «educar» e «educação»", targets:
         ["educação", "educa", "educam"] } },
@@ -740,10 +740,10 @@
                riqueza: "riqueza", cotidiano: "vida cotidiana", gostemos: "(gostemos ou não) nos guste o no",
                "discuti-lo": "discutirlo" },
       questions: [
-        ["O que Freyre pensava da mestiçagem?", ["que era a grande originalidade do Brasil", "que condenava o país ao atraso e à pobreza", "que devia ser evitada", "que era uma invenção europeia"], "que era a grande originalidade do Brasil"],
-        ["Que materiais Freyre usou para escrever o livro?", ["cartas, anúncios de jornal, receitas e diários", "só documentos oficiais da Coroa portuguesa", "entrevistas com senhores de engenho", "romances brasileiros do século XIX"], "cartas, anúncios de jornal, receitas e diários"],
-        ["O que acontece com a expressão «democracia racial»?", ["não aparece no livro de 1933, mas ficou associada a ele", "é o título do livro", "foi criada por Florestan Fernandes nos anos sessenta para elogiá-lo", "é de Franz Boas"], "não aparece no livro de 1933, mas ficou associada a ele"],
-        ["Por que Freyre continua sendo lido, segundo o texto?", ["pela riqueza com que descreve a colônia e pelas imagens com que o Brasil se pensa", "porque tem razão em tudo", "porque é leitura obrigatória na escola", "porque é curto"], "pela riqueza com que descreve a colônia e pelas imagens com que o Brasil se pensa"]
+        ["O que Freyre pensava da mestiçagem?", ["que era só um mito brasileiro", "que condenava o país ao atraso", "que vinha dos Estados Unidos", "que era a marca original do país"], "que era a marca original do país"],
+        ["Que materiais Freyre usou para escrever o livro?", ["entrevistas com ex-escravizados", "cartas, receitas e diários", "romances, poemas e canções", "leis, mapas e discursos"], "cartas, receitas e diários"],
+        ["O que acontece com a expressão «democracia racial»?", ["não aparece no livro", "foi criada por Lélia Gonzalez", "é o subtítulo do livro", "é de Franz Boas"], "não aparece no livro"],
+        ["Por que Freyre continua sendo lido, segundo o texto?", ["porque acabou com o preconceito racial", "porque denuncia a escravidão", "porque acertou em tudo", "porque descreve bem a colônia"], "porque descreve bem a colônia"]
       ],
       hunt: { label: "Toque nos dois espaços que organizam o engenho", targets: ["casa-grande", "senzala"], neutral: ["engenho"] } },
 
@@ -781,10 +781,10 @@
                cais: "muelle", ameaça: "amenaza", tormentas: "tormentas", prêmio: "premio",
                leva: "lleva" },
       questions: [
-        ["O que aconteceu em 1498?", ["Vasco da Gama chegou à Índia", "Cabral chegou ao Brasil com sua frota", "Ceuta foi conquistada", "Os Lusíadas foram publicados"], "Vasco da Gama chegou à Índia"],
-        ["O que há de lenda na vida de Camões?", ["que salvou o manuscrito nadando com ele erguido", "que perdeu um olho lutando no norte da África", "que viveu no Oriente", "que morreu em Lisboa"], "que salvou o manuscrito nadando com ele erguido"],
-        ["Quem é o herói do poema?", ["um povo, os portugueses", "Vasco da Gama sozinho", "Adamastor", "o próprio Camões"], "um povo, os portugueses"],
-        ["Quem é Adamastor?", ["um gigante que personifica o cabo das Tormentas", "o piloto que guia a frota até a Índia", "o rei que recebe os portugueses em Calecute", "um soldado amigo de Camões"], "um gigante que personifica o cabo das Tormentas"]
+        ["O que aconteceu em 1498?", ["Vasco da Gama chegou à Índia", "Bartolomeu Dias passou o Cabo", "Portugal conquistou Ceuta", "Cabral chegou ao Brasil"], "Vasco da Gama chegou à Índia"],
+        ["O que há de lenda na vida de Camões?", ["que passou por um naufrágio", "que nadou com o manuscrito na mão", "que perdeu um olho numa batalha", "que morreu pobre em Lisboa"], "que nadou com o manuscrito na mão"],
+        ["Quem é o herói do poema?", ["o gigante Adamastor", "o próprio Camões", "Vasco da Gama", "o povo português"], "o povo português"],
+        ["Quem é Adamastor?", ["um rei que recebe a frota", "um velho que critica a viagem", "um gigante que é o próprio cabo", "um piloto que guia a frota"], "um gigante que é o próprio cabo"]
       ],
       hunt: { label: "Toque nos lugares da viagem (Ceuta, Calecute, Índia, Mekong…)", targets: ["ceuta", "calecute", "índia", "brasil", "oriente", "mekong", "taprobana", "restelo", "áfrica", "atlântico", "esperança"], neutral: ["cabo", "boa", "tormentas", "lisboa", "europa"] } },
 
@@ -822,10 +822,10 @@
                esclarecendo: "aclarando", reescreveu: "reescribió", elogiar: "elogiar",
                equívoco: "malentendido", desfazer: "deshacer" },
       questions: [
-        ["De onde vem a palavra «cordial» no sentido de Sérgio Buarque?", ["do latim cor, coração", "da cortesia francesa", "de uma palavra tupi", "de Ribeiro Couto, que a inventou com outro sentido"], "do latim cor, coração"],
-        ["Como age o «homem cordial»?", ["movido pelas emoções e pela intimidade, não por regras impessoais", "sempre com gentileza", "de acordo com a lei", "com frieza e distância, sempre segundo regras impessoais e escritas"], "movido pelas emoções e pela intimidade, não por regras impessoais"],
-        ["Que erro Cassiano Ricardo cometeu?", ["entendeu a cordialidade como bondade", "disse que o livro era dele", "disse que o livro negava a herança ibérica", "reescreveu o livro"], "entendeu a cordialidade como bondade"],
-        ["Qual é a relação entre Sérgio Buarque e Chico Buarque?", ["é o pai dele", "é o irmão dele", "é o avô dele", "nenhuma"], "é o pai dele"]
+        ["De onde vem a palavra «cordial» no sentido de Sérgio Buarque?", ["do latim", "do francês", "do grego", "do tupi"], "do latim"],
+        ["Como age o «homem cordial»?", ["segundo regras impessoais", "com frieza e distância", "com muita gentileza", "movido pelas emoções"], "movido pelas emoções"],
+        ["Que erro Cassiano Ricardo cometeu?", ["confundiu o autor com o poeta Couto", "disse que o livro era de Freyre", "confundiu cordialidade com bondade", "leu só a última edição do livro"], "confundiu cordialidade com bondade"],
+        ["Qual é a relação entre Sérgio Buarque e Chico Buarque?", ["é o irmão dele", "é o filho dele", "é o avô dele", "é o pai dele"], "é o pai dele"]
       ],
       hunt: { label: "Toque nas palavras da família de «coração»", targets: ["cordial", "cordialidade", "coração", "cor", "cordis"] } },
 
@@ -865,10 +865,10 @@
                trovas: "coplas", sapateiro: "zapatero", desaparecido: "desaparecido",
                anulada: "anulada", fruto: "fruto" },
       questions: [
-        ["Por que Vieira prega aos peixes?", ["porque os colonos não queriam ouvi-lo", "porque era uma tradição do Maranhão", "porque o rei pediu", "porque estava num navio"], "porque os colonos não queriam ouvi-lo"],
-        ["Quem são os «peixes grandes que comem os pequenos»?", ["os colonos que escravizavam os indígenas", "os jesuítas", "os holandeses", "os reis de Portugal e seus governadores no Brasil"], "os colonos que escravizavam os indígenas"],
-        ["Para que Vieira foi a Lisboa pouco depois do sermão?", ["para defender leis de proteção aos indígenas", "para fugir de uma invasão holandesa", "para responder à Inquisição", "para publicar os seus duzentos sermões"], "para defender leis de proteção aos indígenas"],
-        ["Por que a Inquisição o processou?", ["pelas profecias do Quinto Império", "por defender os indígenas contra os colonos", "por roubo", "por escrever em português"], "pelas profecias do Quinto Império"]
+        ["Por que Vieira prega aos peixes?", ["porque os colonos não o ouviam", "porque o rei o proibiu de pregar", "porque era o dia dos pescadores", "porque estava num navio"], "porque os colonos não o ouviam"],
+        ["Quem são os «peixes grandes que comem os pequenos»?", ["os inquisidores", "os colonos", "os indígenas", "os jesuítas"], "os colonos"],
+        ["Para que Vieira foi a Lisboa pouco depois do sermão?", ["para defender os indígenas", "para pedir mais escravizados ao rei", "para responder à Inquisição", "para publicar os sermões"], "para defender os indígenas"],
+        ["Por que a Inquisição o processou?", ["por criticar os colonos", "por defender os indígenas", "por profecias sobre Portugal", "por aceitar a escravidão"], "por profecias sobre Portugal"]
       ],
       hunt: { label: "Toque nas palavras das famílias de «pregar» e de «sermão»", targets: ["sermões", "sermão", "pregado", "pregou", "pregador", "pregar", "prega"] } },
 
@@ -906,10 +906,10 @@
                prédios: "edificios", madeira: "madera", gaiola: "jaula", ferro: "hierro",
                expulsou: "expulsó", minas: "minas" },
       questions: [
-        ["O que aconteceu com quem fugiu para a beira do Tejo?", ["foi atingido por um tsunami", "se salvou em barcos", "foi preso pela polícia", "viu o incêndio de longe"], "foi atingido por um tsunami"],
-        ["O que Voltaire ridiculariza em Cândido?", ["o otimismo de Leibniz", "os jesuítas", "o rei de Portugal", "a ciência moderna"], "o otimismo de Leibniz"],
-        ["O que se sabe da frase «enterrar os mortos e cuidar dos vivos»?", ["não há provas de que Pombal a tenha dito", "Pombal a disse num discurso", "é de Voltaire", "está escrita na lei da reconstrução"], "não há provas de que Pombal a tenha dito"],
-        ["Qual é a relação de Pombal com o Rio de Janeiro?", ["no governo dele, o Rio passou a ser a capital do Brasil", "nasceu no Rio", "reconstruiu o Rio depois de um terremoto que o destruiu", "expulsou os cariocas"], "no governo dele, o Rio passou a ser a capital do Brasil"]
+        ["O que aconteceu com quem fugiu para a beira do Tejo?", ["viu o incêndio do outro lado do rio", "foi atingido pelo fogo", "foi atingido pelas ondas", "se salvou em barcos"], "foi atingido pelas ondas"],
+        ["O que Voltaire ridiculariza em Cândido?", ["a culpa segundo Rousseau", "a reconstrução de Pombal", "o otimismo de Leibniz", "a fé dos portugueses"], "o otimismo de Leibniz"],
+        ["O que se sabe da frase «enterrar os mortos e cuidar dos vivos»?", ["que está nos questionários", "que Pombal a disse à corte", "que Voltaire a escreveu", "que talvez não seja de Pombal"], "que talvez não seja de Pombal"],
+        ["Qual é a relação de Pombal com o Rio de Janeiro?", ["mandou para o Rio o ouro", "reconstruiu o Centro do Rio", "expulsou do Rio os nobres", "fez do Rio a capital do Brasil"], "fez do Rio a capital do Brasil"]
       ],
       hunt: { label: "Toque nas palavras da catástrofe (abalos, tsunami, incêndios…)", targets: ["abalos", "desabamentos", "tsunami", "incêndios", "ruínas", "catástrofe", "tremores", "terremoto", "abalo", "desastre"], neutral: ["tremeu", "ondas", "mortos"] } },
 
@@ -948,10 +948,10 @@
                esperança: "esperanza", generalizante: "generalizador", afinal: "al fin y al cabo",
                leem: "leen" },
       questions: [
-        ["O que Darcy Ribeiro fez nos anos 1960?", ["foi o primeiro reitor da Universidade de Brasília", "construiu o Sambódromo", "escreveu O Povo Brasileiro", "foi presidente"], "foi o primeiro reitor da Universidade de Brasília"],
-        ["Quais são as três matrizes do povo brasileiro, segundo Darcy?", ["a indígena, a portuguesa e a africana", "a europeia, a asiática e a norte-americana", "a do Norte, a do Sul e a do Centro", "a católica, a judaica e a africana"], "a indígena, a portuguesa e a africana"],
-        ["O que eram os CIEPs?", ["escolas de tempo integral", "aldeias protegidas no Xingu", "escolas de samba do Rio", "partidos políticos de oposição ao golpe"], "escolas de tempo integral"],
-        ["O que alguns criticam hoje no livro?", ["que generaliza e fala por povos que observava de fora", "que é curto demais e deixa de fora os povos indígenas do Sul", "que não fala do Brasil", "que não tem humor"], "que generaliza e fala por povos que observava de fora"]
+        ["O que Darcy Ribeiro fez nos anos 1960?", ["foi reitor em Brasília", "escreveu O Povo Brasileiro", "viveu entre os kadiwéu", "idealizou o Sambódromo"], "foi reitor em Brasília"],
+        ["Quais são as três matrizes do povo brasileiro, segundo Darcy?", ["portuguesa, africana e asiática", "indígena, portuguesa e africana", "indígena, crioula e sertaneja", "cabocla, caipira e sulina"], "indígena, portuguesa e africana"],
+        ["O que eram os CIEPs?", ["escolas de tempo integral", "aldeias protegidas no Xingu", "escolas de samba do Rio", "universidades populares"], "escolas de tempo integral"],
+        ["O que alguns criticam hoje no livro?", ["que fala só dos indígenas", "que esconde a escravidão", "que tem pouco humor", "que generaliza demais"], "que generaliza demais"]
       ],
       hunt: { label: "Toque nos «Brasis» regionais e nas três matrizes (a palavra «indígena» conta sempre que aparece)", targets:
         ["indígena", "portuguesa", "africana", "crioulo", "caboclo", "sertanejo", "caipira", "sulino"] } },
@@ -989,10 +989,10 @@
                preciso: "necesario", remonta: "se remonta", discordam: "discrepan",
                justamente: "justamente" },
       questions: [
-        ["O que é um heterônimo, segundo o texto?", ["um autor completo, com biografia e estilo próprios", "um pseudônimo qualquer, sem biografia nem estilo próprio", "um personagem de romance", "um poema longo"], "um autor completo, com biografia e estilo próprios"],
-        ["O que os especialistas descobriram sobre o «dia triunfal»?", ["que a história foi, no mínimo, embelezada", "que foi em 1935", "que os poemas desse dia eram de Ricardo Reis", "que Caeiro nunca existiu"], "que a história foi, no mínimo, embelezada"],
-        ["De quem vem «Navegar é preciso»?", ["do general romano Pompeu, segundo Plutarco", "de Pessoa", "de Camões, no canto primeiro de Os Lusíadas", "de Caetano Veloso"], "do general romano Pompeu, segundo Plutarco"],
-        ["O que quer dizer «preciso» nessa frase?", ["necessário", "exato", "caro", "rápido"], "necessário"]
+        ["O que é um heterônimo, segundo o texto?", ["um autor inventado por inteiro", "um amigo poeta de Lisboa", "um nome falso para publicar", "um personagem de romance"], "um autor inventado por inteiro"],
+        ["O que os especialistas descobriram sobre o «dia triunfal»?", ["que Caeiro já existia antes", "que os poemas eram de Reis", "que ele exagerou a história", "que ele o viveu em 1935"], "que ele exagerou a história"],
+        ["De quem vem «Navegar é preciso»?", ["de Bernardo Soares", "do general Pompeu", "de Caetano Veloso", "de Luís de Camões"], "do general Pompeu"],
+        ["O que quer dizer «preciso» nessa frase?", ["impossível", "perigoso", "exato", "necessário"], "necessário"]
       ],
       hunt: { label: "Toque nos sobrenomes dos heterônimos", targets: ["caeiro", "reis", "campos", "soares"] } },
 
@@ -1031,10 +1031,10 @@
                fuzil: "fusil", rendeu: "(se rendeu) se rindió", retornados: "repatriados",
                saudou: "saludó", censurada: "censurada", gravação: "grabación" },
       questions: [
-        ["O que foi o Estado Novo?", ["a ditadura de Salazar em Portugal", "a ditadura militar do Brasil nos anos sessenta", "um partido de oposição", "uma revolução de 1974"], "a ditadura de Salazar em Portugal"],
-        ["Que sinal fez as tropas saírem?", ["a canção «Grândola, Vila Morena» no rádio", "um tiro de canhão", "um discurso de Marcelo Caetano na televisão", "os sinos de Lisboa"], "a canção «Grândola, Vila Morena» no rádio"],
-        ["Por que se chama Revolução dos Cravos?", ["porque os soldados puseram cravos nos fuzis", "porque foi feita na primavera", "porque Salazar tinha proibido a venda de flores em Lisboa", "por causa de uma canção de Chico Buarque"], "porque os soldados puseram cravos nos fuzis"],
-        ["Onde Marcelo Caetano morreu?", ["no Rio de Janeiro", "em Lisboa", "em Paris", "em Luanda"], "no Rio de Janeiro"]
+        ["O que foi o Estado Novo?", ["a ditadura do Brasil", "a ditadura de Salazar", "uma guerra na África", "um partido político"], "a ditadura de Salazar"],
+        ["Que sinal fez as tropas saírem?", ["um discurso no rádio", "um cravo num fuzil", "uma canção no rádio", "um tiro de canhão"], "uma canção no rádio"],
+        ["Por que se chama Revolução dos Cravos?", ["pelo nome de um restaurante", "pelo mês em que aconteceu", "pelas flores nos fuzis", "por uma canção de Chico"], "pelas flores nos fuzis"],
+        ["Onde Marcelo Caetano morreu?", ["em Lisboa", "em Luanda", "em Paris", "no Rio"], "no Rio"]
       ],
       hunt: { label: "Toque nos países que se tornaram independentes (Angola, Moçambique…)", targets:
         ["angola", "guiné-bissau", "moçambique", "cabo", "verde", "são", "tomé", "príncipe"] } },
@@ -1075,9 +1075,9 @@
                perante: "ante", escravista: "esclavista", serviam: "servían", desajuste: "desajuste",
                estrangeiro: "extranjero", demora: "tarda", marcar: "(vamos marcar) arreglemos un día" },
       questions: [
-        ["Quando aparece o «Você sabe com quem está falando?», segundo DaMatta?", ["quando uma regra impessoal ameaça alguém", "no Carnaval", "quando alguém se apresenta numa festa formal", "nas procissões"], "quando uma regra impessoal ameaça alguém"],
-        ["Como DaMatta via o «jeitinho»?", ["como um modo de navegar entre a lei e as relações, não só como corrupção", "como pura corrupção, um vício a eliminar com leis mais duras e castigos", "como algo inofensivo", "como uma invenção portuguesa"], "como um modo de navegar entre a lei e as relações, não só como corrupção"],
-        ["Por que as ideias liberais estavam «fora do lugar»?", ["porque foram adotadas numa sociedade escravista", "porque vinham da Ásia", "porque ninguém as conhecia", "porque o Império as proibiu"], "porque foram adotadas numa sociedade escravista"],
+        ["Quando aparece o «Você sabe com quem está falando?», segundo DaMatta?", ["quando uma regra ameaça alguém", "quando duas pessoas discutem", "quando alguém quer um favor", "quando a festa vira briga"], "quando uma regra ameaça alguém"],
+        ["Como DaMatta via o «jeitinho»?", ["como a arma dos poderosos", "como algo inofensivo", "como pura corrupção", "como um modo de negociar a lei"], "como um modo de negociar a lei"],
+        ["Por que as ideias liberais estavam «fora do lugar»?", ["porque o Império as proibiu", "porque não davam prestígio", "porque ninguém as repetia", "porque havia escravidão"], "porque havia escravidão"],
         ["Que relação dominava entre proprietários e homens livres pobres, segundo Schwarz?", ["o favor", "o contrato", "a lei", "a amizade"], "o favor"]
       ],
       hunt: { label: "Toque nos verbos com o pronome «se» depois do hífen", targets: ["negocia-se", "conversa-se", "apela-se", "dá-se"] } },
@@ -1120,10 +1120,10 @@
                vetou: "vetó", alegando: "alegando", ofendia: "ofendía", cegueira: "ceguera",
                comboio: "tren (en Portugal)", rapariga: "chica (en Portugal); ofensivo en Brasil" },
       questions: [
-        ["Quando Saramago se tornou um romancista conhecido?", ["depois dos cinquenta anos", "ainda na escola técnica", "aos vinte, com o primeiro livro", "só depois de ganhar o Nobel, em 1998"], "depois dos cinquenta anos"],
-        ["O que a pontuação de Saramago tem de estranho?", ["diálogos sem travessões nem aspas, separados por vírgulas e maiúsculas", "não usa pontos", "escreve tudo em maiúsculas", "usa pontos de interrogação e exclamação no começo, como em espanhol"], "diálogos sem travessões nem aspas, separados por vírgulas e maiúsculas"],
-        ["Por que ele foi morar em Lanzarote?", ["porque o governo vetou a candidatura de um livro dele a um prêmio", "porque ganhou o Nobel e queria viver em paz, longe dos jornalistas", "porque se aposentou", "por causa do clima"], "porque o governo vetou a candidatura de um livro dele a um prêmio"],
-        ["O que o leitor brasileiro encontra nos livros dele?", ["o português europeu: «estava a fazer», «o comboio»", "o português do Brasil de sempre: «estava fazendo», «o trem»", "traduções para o espanhol", "notas em inglês"], "o português europeu: «estava a fazer», «o comboio»"]
+        ["Quando Saramago se tornou um romancista conhecido?", ["ao mudar para Lanzarote", "aos vinte e poucos anos", "depois do Prêmio Nobel", "depois dos cinquenta anos"], "depois dos cinquenta anos"],
+        ["O que a pontuação de Saramago tem de estranho?", ["separa cada frase com um travessão", "não usa maiúsculas", "não usa vírgulas", "não marca os diálogos"], "não marca os diálogos"],
+        ["Por que ele foi morar em Lanzarote?", ["por um livro vetado", "por um emprego de tradutor", "por causa do Nobel", "por saudade do avô"], "por um livro vetado"],
+        ["O que o leitor brasileiro encontra nos livros dele?", ["notas em português brasileiro", "um glossário de palavras", "o português de Portugal", "o português do Brasil"], "o português de Portugal"]
       ],
       hunt: { label: "Toque no vocabulário da pontuação", targets: ["pontuação", "travessão", "aspas", "vírgulas", "maiúsculas"], neutral: ["letras", "frases"] } },
 
@@ -1165,9 +1165,9 @@
                modinha: "canción sentimental brasileña", imaterial: "inmaterial", leve: "liviana",
                matar: "(matar a saudade) volver a ver lo que se extrañaba", tuas: "tuyas" },
       questions: [
-        ["É verdade que «saudade» só existe em português?", ["não: o galego também tem, e outras línguas têm palavras parecidas", "sim, é única no mundo", "sim: nenhuma outra língua do mundo tem palavra para isso, nem o galego", "não: vem do espanhol"], "não: o galego também tem, e outras línguas têm palavras parecidas"],
-        ["Quem já escreveu sobre a saudade no século XV?", ["o rei D. Duarte", "Camões", "Eduardo Lourenço", "Amália Rodrigues"], "o rei D. Duarte"],
-        ["Segundo Lourenço, o que obrigou Portugal a encarar o próprio tamanho?", ["o 25 de Abril e a perda das colônias", "o terremoto de 1755", "a entrada de Portugal na Comunidade Europeia", "o fado"], "o 25 de Abril e a perda das colônias"],
+        ["É verdade que «saudade» só existe em português?", ["sim: só os portugueses têm", "não: ela veio do espanhol", "não: o galego também tem", "sim: nem o galego tem"], "não: o galego também tem"],
+        ["Quem já escreveu sobre a saudade no século XV?", ["Eduardo Lourenço", "o rei D. Duarte", "Amália Rodrigues", "Luís de Camões"], "o rei D. Duarte"],
+        ["Segundo Lourenço, o que obrigou Portugal a encarar o próprio tamanho?", ["a emigração para a França", "a grandeza das Navegações", "a perda das colônias", "a fama do fado"], "a perda das colônias"],
         ["Como se diz «sinto sua falta» em Portugal, segundo o texto?", ["tenho saudades tuas", "estou com saudade de você", "vim matar a saudade", "que saudade"], "tenho saudades tuas"]
       ],
       hunt: { label: "Toque em todas as saudades", targets: ["saudade", "saudades"] } },
@@ -1210,9 +1210,9 @@
                morna: "género musical de Cabo Verde", estranham: "les resultan raras",
                sotaques: "tonadas, acentos" },
       questions: [
-        ["Como Mia Couto vê o português de Moçambique?", ["como uma língua que também se tornou africana", "como um desvio do português de Lisboa", "como uma língua que vai desaparecer", "como uma cópia do português do Brasil"], "como uma língua que também se tornou africana"],
-        ["O que o velho e o menino encontram em Terra Sonâmbula?", ["cadernos que contam outra história", "um tesouro escondido debaixo de um baobá", "um caminhão", "os pais"], "cadernos que contam outra história"],
-        ["O que o título «Estórias Abensonhadas» junta?", ["«abençoadas» e «sonhadas»", "«histórias» e «estrelas»", "duas línguas bantas", "português e inglês"], "«abençoadas» e «sonhadas»"],
+        ["Como Mia Couto vê o português de Moçambique?", ["como uma cópia do brasileiro", "como um desvio do de Lisboa", "como uma língua africana", "como uma língua estrangeira"], "como uma língua africana"],
+        ["O que o velho e o menino encontram em Terra Sonâmbula?", ["um livro de palavras novas", "cadernos de um biólogo", "os pais do menino", "cadernos com outra história"], "cadernos com outra história"],
+        ["O que o título «Estórias Abensonhadas» junta?", ["«abraçadas» e «sonhadas»", "«abençoadas» e «sonhadas»", "«histórias» e «estrelas»", "«abertas» e «sonhadas»"], "«abençoadas» e «sonhadas»"],
         ["Como se diz «estou lendo» em Maputo?", ["estou a ler", "estou lendo", "estou ler", "leio agora"], "estou a ler"]
       ],
       hunt: { label: "Toque nos países e cidades da lusofonia", targets: ["brasil", "angola", "moçambique", "beira", "lisboa", "cabo", "verde", "maputo", "rio"] } },
@@ -1252,9 +1252,9 @@
                peixe: "pescado", feijão: "porotos", aplaude: "aplaude", "pôr": "(pôr do sol) atardecer",
                pedras: "piedras" },
       questions: [
-        ["¿Dónde desayuna Martín?", ["en la panadería de la esquina", "en la playa", "en la casa de Bia, en la cocina", "en un quiosco"], "en la panadería de la esquina"],
-        ["¿Qué extraña el vendedor de coco?", ["la comida de su tierra", "a su familia", "el frío", "el mar de Bahía"], "la comida de su tierra"],
-        ["¿Qué hace la gente al final de la tarde en el Arpoador?", ["aplaude la puesta del sol", "se va a su casa antes de que oscurezca", "baila samba", "surfea"], "aplaude la puesta del sol"]
+        ["¿Dónde desayuna Martín?", ["en la panadería", "en la rambla", "en el quiosco", "en la playa"], "en la panadería"],
+        ["¿Qué extraña el vendedor de coco?", ["el pescado de la playa", "a su familia de Bahía", "la comida de su tierra", "el mar de su tierra"], "la comida de su tierra"],
+        ["¿Qué hace la gente al final de la tarde en el Arpoador?", ["junta sus cosas y se va a casa", "aplaude la puesta del sol", "aplaude a los surfistas", "mira a los pescadores"], "aplaude la puesta del sol"]
       ],
       hunt: { label: "Tocá todas las contracciones (no, na, do, da, num, dela…)", targets: ["no", "na", "nas", "do", "da", "dos", "num", "numa", "neste", "dela", "às"] } },
 
@@ -1281,9 +1281,9 @@
                mímica: "mímica", ri: "se ríe", janta: "cena", varanda: "balcón",
                embaixo: "(lá embaixo) allá abajo", dinheiro: "plata" },
       questions: [
-        ["¿Por qué se despiertan temprano?", ["por el tranvía, que pasa a las siete", "por el gato", "por el trabajo, que empieza a las ocho", "por la feria"], "por el tranvía, que pasa a las siete"],
-        ["¿Qué hacen el sábado?", ["limpieza general y después van a la feria", "van a la playa", "duermen hasta tarde y después van a la playa", "cocinan pizza"], "limpieza general y después van a la feria"],
-        ["¿Qué hacen cuando Martín no sabe una palabra?", ["la buscan en el diccionario o él hace mímica", "hablan en español", "llaman a la mamá de Bia para que les traduzca", "no hablan más"], "la buscan en el diccionario o él hace mímica"]
+        ["¿Por qué se despiertan temprano?", ["por la limpieza del sábado", "por el trabajo de Martín", "por el gato, que maúlla", "por el ruido del tranvía"], "por el ruido del tranvía"],
+        ["¿Qué hacen el sábado?", ["lavan los platos y duermen", "van al mercado y cocinan", "limpian y van a la feria", "salen a cenar afuera"], "limpian y van a la feria"],
+        ["¿Qué hacen cuando Martín no sabe una palabra?", ["la escriben en la heladera", "le preguntan a un vecino", "siguen en español", "la buscan o él hace gestos"], "la buscan o él hace gestos"]
       ],
       hunt: { label: "Tocá todos los «gente» de «a gente»", targets: ["gente"] } },
 
@@ -1316,9 +1316,9 @@
                milho: "(milho verde) choclo", ciclovia: "bicisenda", carrinho: "(carrinho de bebê) cochecito", sombra: "sombra", toca: "suena",
                chegando: "llegando", saindo: "saliendo", parado: "quieto" },
       questions: [
-        ["¿Qué hace el señor de ochenta años?", ["corre en malla", "vende choclo", "juega al fútbol-vóley", "hace yoga"], "corre en malla"],
-        ["¿Qué vende el vendedor del isopor?", ["mate y galletitas", "choclo", "agua de coco y cerveza", "helados"], "mate y galletitas"],
-        ["¿Dónde está Bia cuando llama?", ["saliendo del subte", "en la playa", "en casa", "en el colectivo"], "saliendo del subte"]
+        ["¿Qué hace el señor de ochenta años?", ["corre en malla", "anda en bicicleta", "juega al fútbol-vóley", "toma clase de yoga"], "corre en malla"],
+        ["¿Qué vende el vendedor del isopor?", ["mate y galletitas", "agua de coco y cerveza", "helados y galletitas", "choclo y mate"], "mate y galletitas"],
+        ["¿Dónde está Bia cuando llama?", ["saliendo del subte", "sentada en la rambla", "esperando el colectivo", "comiendo a la sombra"], "saliendo del subte"]
       ],
       hunt: { label: "Tocá todos los gerundios (olhando, correndo…)", targets:
         ["olhando", "fazendo", "correndo", "andando", "jogando", "passeando", "passando", "gritando", "vendendo", "comendo", "chegando", "saindo"] } },
@@ -1352,7 +1352,7 @@
                vermelha: "colorada", "tá": "(tá bom) bueno, está bien (coloquial)" },
       questions: [
         ["¿De quién es el estante de arriba?", ["de Bia", "de Martín", "de Carol", "de Rafa"], "de Bia"],
-        ["¿Por qué los brasileños prefieren «dele» y «dela»?", ["porque «seu» puede ser de você, de él o de ella", "porque «seu» es grosero", "porque es más corto", "porque «seu» se usa solo en Portugal, no en Brasil"], "porque «seu» puede ser de você, de él o de ella"],
+        ["¿Por qué los brasileños prefieren «dele» y «dela»?", ["porque «seu» es ambiguo", "porque «seu» es muy formal", "porque «seu» es poco amable", "porque «seu» es de Portugal"], "porque «seu» es ambiguo"],
         ["¿De quién es el chocolate?", ["de Carol", "de Bia", "de Martín", "de Rafa"], "de Carol"]
       ],
       hunt: { label: "Tocá los posesivos que concuerdan con el dueño, no con la cosa", targets: ["dele", "dela", "deles", "delas"] } },
@@ -1386,9 +1386,9 @@
                acordar: "despertarse", cedo: "temprano", menos: "menos", serve: "sirve",
                pudim: "flan", leite: "leche", adorei: "me encantó", receita: "receta" },
       questions: [
-        ["¿Qué pasa con la caipirinha?", ["a Martín le gusta, pero solo una", "no le gusta", "toma muchas", "no le gusta: prefiere la cerveza"], "a Martín le gusta, pero solo una"],
-        ["¿De qué equipo es la familia de Bia?", ["del Botafogo", "del Flamengo", "de Boca", "del Vasco"], "del Botafogo"],
-        ["¿Qué pide Martín al final?", ["la receta del flan", "otra caipirinha", "más feijoada", "un café"], "la receta del flan"]
+        ["¿Qué pasa con la caipirinha?", ["le gusta, pero solo una", "le gusta menos que la feijoada", "prefiere la cerveza", "no le gusta nada"], "le gusta, pero solo una"],
+        ["¿De qué equipo es la familia de Bia?", ["del Flamengo", "del Fluminense", "del Vasco", "del Botafogo"], "del Botafogo"],
+        ["¿Qué pide Martín al final?", ["la receta de la feijoada", "otro pedazo de flan", "otra caipirinha", "la receta del flan"], "la receta del flan"]
       ],
       hunt: { label: "Tocá todas las formas de gostar", targets:
         ["gosta", "gosto", "gostam", "gostamos", "gostei", "gostou"] } },
@@ -1421,8 +1421,8 @@
                pede: "pide", escrita: "escritura" },
       questions: [
         ["¿Adónde se mudó Carol?", ["a Botafogo", "a Santa Teresa", "a Niterói", "a Copacabana"], "a Botafogo"],
-        ["¿Dónde se encuentran el sábado?", ["en la puerta del subte, a las ocho", "en la casa de Carol", "en la playa", "en la puerta del trabajo de Martín, a las siete"], "en la puerta del subte, a las ocho"],
-        ["¿Qué dice el texto de la escritura formal en Brasil?", ["la gramática pide no empezar la frase con «me» o «te»", "que se usa siempre «me liga»", "que se escribe exactamente igual que en los mensajes de WhatsApp", "que no se usan pronombres"], "la gramática pide no empezar la frase con «me» o «te»"]
+        ["¿Dónde se encuentran el sábado?", ["en la puerta de la casa de Bia", "en la casa de Martín", "en la casa de Carol", "en la puerta del subte"], "en la puerta del subte"],
+        ["¿Qué dice la gramática sobre la escritura formal de Brasil?", ["que «me» va siempre primero", "que «me» no se usa nunca", "que «me» no va al principio", "que «me» suena a Portugal"], "que «me» no va al principio"]
       ],
       hunt: { label: "Tocá todos los pronombres átonos, también los de Portugal", targets: ["me", "te", "se", "liga-me", "espero-te"] } },
 
@@ -1454,8 +1454,8 @@
                séries: "series", cozinhado: "cocinado", acabou: "terminó", sonhado: "soñado",
                chovido: "llovido", janela: "ventana" },
       questions: [
-        ["¿Por qué Martín viene llegando tarde al trabajo?", ["porque el tranvía no pasa y las calles parecen ríos", "porque se queda dormido todas las mañanas desde que se mudó", "porque se mudó", "porque trabaja de noche"], "porque el tranvía no pasa y las calles parecen ríos"],
-        ["¿Qué viene vendiendo seu Almir?", ["más caldo verde que chopp", "más chopp que caldo verde", "paraguas", "nada"], "más caldo verde que chopp"],
+        ["¿Por qué Martín viene llegando tarde al trabajo?", ["porque mira series", "porque se queda dormido", "porque se mudó más lejos", "porque el tranvía no pasa"], "porque el tranvía no pasa"],
+        ["¿Qué viene vendiendo seu Almir?", ["más chopp que caldo verde", "caldo verde y paraguas", "lo mismo que siempre", "más caldo verde que chopp"], "más caldo verde que chopp"],
         ["¿Cómo se traduce casi siempre «he estudiado»?", ["estudei", "tenho estudado", "estudava", "tinha estudado"], "estudei"]
       ],
       hunt: { label: "Tocá los auxiliares (tenho, tem, têm) y sus participios", targets: ["tem", "têm", "tenho", "sido", "chegado", "passado", "trabalhado", "dormido", "reclamado", "colocado", "vendido", "feito", "visto", "cozinhado", "estudado", "falado", "sonhado", "chovido"], neutral: ["atrasado"] } },
@@ -1486,8 +1486,8 @@
                embora: "(ir embora) irse", areia: "arena", nascer: "salir (el sol)" },
       questions: [
         ["De que cor a tradição manda se vestir?", ["de branco", "de vermelho", "de amarelo", "de preto"], "de branco"],
-        ["O que acontece se você deixar o bilhete do metrô para a última hora?", ["vai pegar horas de fila", "não vai poder entrar na praia", "fica mais barato", "nada"], "vai pegar horas de fila"],
-        ["O que se faz no mar depois dos fogos?", ["pular sete ondas fazendo um pedido em cada uma", "nadar até uma boia e voltar antes do amanhecer", "jogar garrafas", "tomar banho de roupa vermelha"], "pular sete ondas fazendo um pedido em cada uma"]
+        ["O que acontece se você deixar o bilhete do metrô para a última hora?", ["vai perder os fogos", "vai ter que andar muito", "vai pagar mais caro", "vai pegar uma longa fila"], "vai pegar uma longa fila"],
+        ["O que se faz no mar depois dos fogos?", ["nadar até o amanhecer", "pular sete ondas", "jogar flores amarelas", "lavar a roupa branca"], "pular sete ondas"]
       ],
       hunt: { label: "Toque nos verbos no futuro do subjuntivo (quiser, puder, der…)", targets:
         ["passar", "sair", "quiser", "puder", "deixar", "vier", "der", "tiver", "chover", "houver", "acabar"] } },
@@ -1520,9 +1520,9 @@
                pernas: "piernas", descansar: "descansar", desce: "baja", devagar: "despacio",
                lixo: "basura", escuta: "escucha" },
       questions: [
-        ["Por que é melhor sair cedo?", ["para não pegar sol forte na subida", "porque a favela fecha", "porque o metrô para de funcionar no meio da manhã", "para ver o nascer do sol"], "para não pegar sol forte na subida"],
-        ["Como eles chegam ao começo da trilha?", ["de mototáxi", "a pé, de Ipanema", "de ônibus", "de teleférico"], "de mototáxi"],
-        ["Segundo a Bia, para que serve o infinitivo pessoal?", ["para não haver dúvida sobre quem faz o quê", "para falar de modo mais formal", "para falar do passado", "para dar ordens"], "para não haver dúvida sobre quem faz o quê"]
+        ["Por que é melhor sair cedo?", ["para não pegar fila no metrô", "para ver o nascer do sol", "para não encontrar lixo", "para não pegar sol forte"], "para não pegar sol forte"],
+        ["Como eles chegam ao começo da trilha?", ["no carro do Rafa", "de mototáxi", "a pé, desde Ipanema", "de ônibus"], "de mototáxi"],
+        ["Segundo a Bia, para que serve o infinitivo pessoal?", ["para mostrar quem faz a ação", "para mostrar o passado", "para falar de modo formal", "para dar ordens ao grupo"], "para mostrar quem faz a ação"]
       ],
       hunt: { label: "Toque em todos os infinitivos pessoais (sairmos, beberem…)", targets:
         ["sairmos", "pegarmos", "chegarmos", "beberem", "começarmos", "pegarem", "estarem", "pararmos", "tirarmos", "voltarmos"] } },
@@ -1556,9 +1556,9 @@
                ajudante: "ayudante", perdido: "perdido", atende: "(atende pelo nome de) responde al nombre de",
                pipoca: "pochoclo", tomara: "ojalá" },
       questions: [
-        ["O que se faz no chaveiro da Lapa?", ["cópias de chaves na hora", "bicicletas", "consertos de pranchas de surfe e de bicicletas", "gelo"], "cópias de chaves na hora"],
-        ["Por que às vezes o verbo vai para o plural?", ["porque concorda com a coisa: pranchas são vendidas", "porque há muitos vendedores: os que vendem pranchas", "porque é mais educado", "porque é um erro"], "porque concorda com a coisa: pranchas são vendidas"],
-        ["Como se chama o cachorro perdido?", ["Pipoca", "Pranchas", "Botafogo", "Catete"], "Pipoca"]
+        ["O que se faz no chaveiro da Lapa?", ["cópias de chaves na hora", "consertos de bicicletas", "pranchas de surfe", "placas de aluguel"], "cópias de chaves na hora"],
+        ["Por que às vezes o verbo vai para o plural?", ["porque concorda com a coisa", "porque há muitos vendedores", "porque a placa está errada", "porque é mais educado"], "porque concorda com a coisa"],
+        ["Como se chama o cachorro perdido?", ["Botafogo", "Catete", "Lapa", "Pipoca"], "Pipoca"]
       ],
       hunt: { label: "Toque em todos os verbos com se (aluga-se, vendem-se…)", targets: ["aluga-se", "vendem-se", "consertam-se", "fazem-se", "aceitam-se", "se", "vende-se", "procura-se", "precisa-se"], skip: ["se é", "se como", "se venden"], neutral: ["aceitam"] } },
 
@@ -1591,9 +1591,9 @@
                barca: "ferry", volta: "vuelta", devolve: "devuelve", repara: "fijate",
                academia: "gimnasio" },
       questions: [
-        ["Onde eles jantam na sexta à noite?", ["no bar do seu Almir, na mesa da janela", "em Niterói", "num restaurante de Ipanema, na mesa de fora", "em casa"], "no bar do seu Almir, na mesa da janela"],
-        ["Por que «ida a Niterói» não tem crase?", ["porque se diz «venho de Niterói», sem artigo", "porque Niterói é masculino: se diz «o Niterói»", "porque é uma cidade pequena", "porque é um erro"], "porque se diz «venho de Niterói», sem artigo"],
-        ["Aonde a mãe não quer ir?", ["à academia", "à praia", "à feira", "ao museu"], "à academia"]
+        ["Onde eles jantam na sexta à noite?", ["numa feira da Glória", "no bar do seu Almir", "num bar do Arpoador", "no Museu do Amanhã"], "no bar do seu Almir"],
+        ["Por que «ida a Niterói» não tem crase?", ["porque se vai de barca", "porque Niterói é uma cidade", "porque Niterói é masculino", "porque Niterói não leva artigo"], "porque Niterói não leva artigo"],
+        ["Aonde a mãe não quer ir?", ["ao Museu do Amanhã", "à praia", "à feira", "à academia"], "à academia"]
       ],
       hunt: { label: "Toque em todas as crases", targets: ["à", "às", "àquela", "àquele"] } },
 
@@ -1627,9 +1627,9 @@
                "paliçada": "empalizada", "vê-la": "verla", flecha: "flecha", atingiu: "alcanzó",
                rosto: "cara", tio: "tío", cronistas: "cronistas" },
       questions: [
-        ["Por que, segundo a tradição, a cidade se chama «Rio de Janeiro»?", ["os navegantes acharam que a baía era a foz de um rio", "em janeiro havia um rio enorme que desaguava na baía de Guanabara", "era o nome do navio", "por causa de um santo de janeiro"], "os navegantes acharam que a baía era a foz de um rio"],
-        ["O que os franceses fundaram em 1555?", ["a França Antártica, numa ilha da baía", "a cidade do Rio", "um forte no Pão de Açúcar", "uma aldeia tupinambá"], "a França Antártica, numa ilha da baía"],
-        ["Como Estácio de Sá morreu?", ["de uma flechada no rosto, na batalha de 1567", "de velhice, em Lisboa", "num naufrágio", "no ataque ao forte francês da ilha, em 1560"], "de uma flechada no rosto, na batalha de 1567"]
+        ["Por que, segundo a tradição, a cidade se chama «Rio de Janeiro»?", ["porque confundiram a baía com um rio", "porque lembraram um santo de janeiro", "porque encontraram um rio enorme", "porque o navio tinha esse nome"], "porque confundiram a baía com um rio"],
+        ["O que os franceses fundaram em 1555?", ["uma aldeia tupi", "o forte da Urca", "a cidade do Rio", "a França Antártica"], "a França Antártica"],
+        ["Como Estácio de Sá morreu?", ["num ataque ao forte", "de uma flechada no rosto", "num naufrágio da armada", "de velhice, no Castelo"], "de uma flechada no rosto"]
       ],
       hunt: { label: "Toque em todos os verbos no mais-que-perfeito simples (entrara, fizera…)", targets: ["entrara", "achara", "dera", "fizera", "demorara", "esquecera", "destruíra", "fora", "mandara", "lutara", "chegara", "dissera"], neutral: ["ocuparam", "fundaram"] } }
   ];

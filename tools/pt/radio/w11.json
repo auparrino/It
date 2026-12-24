@@ -39,7 +39,7 @@
  },
  "questions": [
   ["¿Qué pasó con la valija de Sofía en Salvador?", ["Se perdió para siempre", "Tardó mucho en llegar", "Llegó abierta", "Quedó en Río de Janeiro"], "Tardó mucho en llegar"],
-  ["¿Qué hizo la dueña de la posada?", ["Les preparó un desayuno enorme todos los días", "Las llevó al aeropuerto", "Les enseñó capoeira", "Les cocinó acarajé"], "Les preparó un desayuno enorme todos los días"],
+  ["¿Qué hizo la dueña de la posada?", ["Les preparó desayunos enormes", "Las esperó en el aeropuerto", "Les enseñó a hacer capoeira", "Las llevó a la playa a comer acarajé"], "Les preparó desayunos enormes"],
   ["¿Qué se olvidó Sofía en la posada?", ["La valija", "El pasaje", "El celular", "La billetera"], "El celular"]
  ],
  "info": [

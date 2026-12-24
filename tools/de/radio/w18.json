@@ -41,7 +41,7 @@
  },
  "questions": [
   ["Warum braucht Herr Huber sein Auto?", ["Weil er jeden Tag in der Stadt arbeitet", "Weil er nicht mehr gut gehen kann", "Weil der Bus zu teuer ist", "Weil Rosi nicht Fahrrad fährt"], "Weil er nicht mehr gut gehen kann"],
-  ["Welchen Nachteil sieht Herr Huber?", ["Die Autos fahren dann durch eine andere Straße", "Die Kinder sind zu laut", "Der Bus ist nie pünktlich", "Am Abend kommt kein Bus"], "Die Autos fahren dann durch eine andere Straße"],
+  ["Welchen Nachteil sieht Herr Huber?", ["In der nächsten Straße ist es dann laut", "Auf seiner Straße spielen dann Kinder", "Rosi stellt dann Tische auf die Straße", "Die Eltern diskutieren dann jeden Tag"], "In der nächsten Straße ist es dann laut"],
   ["Was möchte Rosi auf der Straße machen?", ["Fahrrad fahren", "Mit den Kindern spielen", "Mit den Nachbarn essen", "Blumen verkaufen"], "Mit den Nachbarn essen"]
  ],
  "info": [

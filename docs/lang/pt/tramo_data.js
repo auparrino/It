@@ -1956,11 +1956,11 @@
       "Por que o texto começa e termina falando da geladeira?",
       [
        "Para mostrar que a família gastou demais com a mudança.",
-       "Porque ela simboliza as dificuldades iniciais que acabaram sendo resolvidas.",
+       "Porque ela simboliza um problema que acabou sendo resolvido.",
        "Para criticar as casas mal construídas do interior.",
        "Porque Renata quer vendê-la antes de voltar a São Paulo."
       ],
-      "Porque ela simboliza as dificuldades iniciais que acabaram sendo resolvidas."
+      "Porque ela simboliza um problema que acabou sendo resolvido."
      ],
      [
       "Segundo Álvaro Tenório, qual deve ser a primeira pergunta de quem quer se mudar?",
@@ -2540,12 +2540,12 @@
      [
       "O que Tati quer dizer com “fazer o papel de advogada do diabo”?",
       [
-       "Que vai apresentar objeções, mesmo sem ser contra o plano.",
+       "Que vai apresentar objeções, sem ser contra.",
        "Que vai defender Bruno diante da família.",
        "Que conhece as leis sobre pousadas.",
        "Que acha o sonho de Bruno perigoso e imoral."
       ],
-      "Que vai apresentar objeções, mesmo sem ser contra o plano."
+      "Que vai apresentar objeções, sem ser contra."
      ],
      [
       "Qual é a crítica da irmã de Bruno?",
@@ -5122,9 +5122,9 @@
        "Com Ronaldo mudando totalmente de opinião.",
        "Sem nenhum ponto de acordo entre os dois.",
        "Com Carla desistindo de defender a proibição.",
-       "Com um acordo: proibição com prazo e crédito para os pequenos."
+       "Com uma proposta comum, de prazo e crédito."
       ],
-      "Com um acordo: proibição com prazo e crédito para os pequenos."
+      "Com uma proposta comum, de prazo e crédito."
      ]
     ],
     "vf": [
@@ -5548,11 +5548,11 @@
       "Qual é a posição de Helena sobre informar o namoro ao RH?",
       [
        "É obrigatório e deve ser feito por escrito.",
-       "Calar é um direito dela, mas informar pode evitar mal-entendidos.",
+       "Não é obrigatório, mas pode evitar mal-entendidos.",
        "Deve ser evitado, porque pode gerar punição.",
        "Só é necessário se o namoro for sério."
       ],
-      "Calar é um direito dela, mas informar pode evitar mal-entendidos."
+      "Não é obrigatório, mas pode evitar mal-entendidos."
      ],
      [
       "O que Helena aconselha Patrícia a fazer desde já?",
@@ -5804,11 +5804,11 @@
       "No 4º parágrafo, reconhecer uma expressão “de ouvido” significa:",
       [
        "ouvi-la pela primeira vez em voz alta.",
-       "identificá-la pela familiaridade, sem pensar na regra.",
+       "identificá-la sem precisar pensar na regra.",
        "pronunciá-la de acordo com a escrita.",
        "confundi-la com uma expressão parecida."
       ],
-      "identificá-la pela familiaridade, sem pensar na regra."
+      "identificá-la sem precisar pensar na regra."
      ]
     ],
     "vf": [
@@ -5968,11 +5968,11 @@
       "O que os depoimentos colhidos por Tiago sugerem?",
       [
        "Que os usuários preferem estudar em casa.",
-       "Que o horário noturno era essencial para quem trabalha de dia.",
+       "Que a noite era essencial para quem trabalha.",
        "Que a biblioteca era pouco frequentada à noite.",
        "Que os aposentados apoiam a mudança."
       ],
-      "Que o horário noturno era essencial para quem trabalha de dia."
+      "Que a noite era essencial para quem trabalha."
      ],
      [
       "Onde fica o balcão de atendimento da Secretaria de Cultura?",
@@ -7142,11 +7142,11 @@
       "A possível existência de “viés” refere-se ao fato de que:",
       [
        "os pesquisadores conheciam pessoalmente os entrevistados.",
-       "quem aceitou a entrevista talvez tivesse uma visão menos crítica da universidade.",
+       "os que aceitaram talvez fossem os menos críticos.",
        "os registros acadêmicos continham erros de digitação.",
        "a amostra incluía apenas estudantes de cálculo."
       ],
-      "quem aceitou a entrevista talvez tivesse uma visão menos crítica da universidade."
+      "os que aceitaram talvez fossem os menos críticos."
      ],
      [
       "Qual recomendação responde mais diretamente ao isolamento dos calouros?",
@@ -12046,12 +12046,12 @@
      [
       "Como a noiva reagiu ao perceber o problema?",
       [
-       "Ficou furiosa, e Bruno temeu que ela cancelasse a festa.",
+       "Ficou furiosa, e Bruno temeu pela festa.",
        "Não percebeu nada até o final da festa.",
        "Pediu aos convidados que fossem embora.",
        "Agradeceu a Bruno pela solução encontrada."
       ],
-      "Ficou furiosa, e Bruno temeu que ela cancelasse a festa."
+      "Ficou furiosa, e Bruno temeu pela festa."
      ],
      [
       "Por que Bruno diz que o organizador sempre “paga o pato”?",

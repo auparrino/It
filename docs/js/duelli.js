@@ -49,7 +49,8 @@
   function item(d, k) {
     var x = d.items[k];
     return { id: "duel:" + d.id + ":" + k, src: "duello", type: "choice", topic: "duello",
-             prompt: "Duelo · " + d.title, stem: x.s, options: shuffle([x.a, x.b]),
+             // (the question that decides, if the duel has its key: claves.js)
+             prompt: root.Claves && root.Claves.porDuelo(d.id) ? root.Claves.porDuelo(d.id).pide : "Duelo · " + d.title, stem: x.s, options: shuffle([x.a, x.b]),
              answer: x.a, accept: [x.a], note: x.why, duel: d.id };
   }
   // «¿Qué te lo dijo?»: the cue among two other pieces of the sentence.
