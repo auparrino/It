@@ -9,8 +9,7 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
   trae adentro la 4.3 (`claude/elegant-bell-pw8vnf`), así que publicar ésta publica las dos.
 - `docs/` se regeneró en un clon limpio (dos vueltas iguales), el registro está al día y las voces, grabadas.
 - **Lo primero de la próxima sesión:** preguntarle si la publica, en una frase y con lo que cambia. Antes de publicar: traer `main`, `npm test`
-  (o `node tools/lib/correr.js`, dos minutos), `sim_carriera.js` y `smoke_misiones.js` por idioma (lleva unos minutos cada uno; en esta
-  versión todavía no se corrió entero) y, con el pull request, los cuatro trabajos de GitHub en verde.
+  (o `node tools/lib/correr.js`, dos minutos), `sim_carriera.js` y `smoke_misiones.js` por idioma (el 24 pasó todo) y, con el pull request, los cuatro trabajos de GitHub en verde.
 - Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
   escrito alcanza para seguir de a poco.
 
