@@ -1,7 +1,7 @@
 # Traspaso: seguir mejorando la app
 
 Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé esto entero, después `CLAUDE.md`
-(las normas mandan) y las secciones 4.0 a 4.3 de `ARQUITECTURA.md`.
+(las normas mandan) y las secciones 4.0 a 4.4 de `ARQUITECTURA.md`.
 
 ## Qué es
 
@@ -24,13 +24,13 @@ siempre escribe desde el celular, con mensajes breves.
 - La estética de cada idioma se cuida y no se mezcla (Amalfi; Río; Baviera, Múnich, celeste y blanco; las islas griegas).
 - Su ritmo real: unas tres noches por semana, 10 o 12 minutos, varios idiomas a la vez. Deja de entrar porque ejercitar
   lo aburre, las sesiones se hacen largas y no siente que avanza. **Cada cambio se juzga por eso: ¿vuelve a abrirla el jueves?**
-- Pidió expresamente **revisar la coherencia de las reglas de los ejercicios** (ver abajo).
+- Pidió revisar la coherencia de las reglas, la corrección (qué marca bien y mal, cómo se ve) y más ejercicios del estilo de los casos.
 
 ## Lo que ya se sabe que engancha, y lo que no
 
 Jugada dos veces por agentes que hacían de él, un informe por idioma y por ronda
 (`auditorias/2026-12-jugando/`; lo de la ronda 2 que quedó sin hacer está ahí):
-- **Engancha:** los expedientes (`expediente_data.js`, ocho casos por idioma), las historias por entregas con su apuesta para la próxima, la
+- **Engancha:** los expedientes (`expediente_data.js`, once casos por idioma), las historias por entregas con su apuesta para la próxima, la
   pregunta antes de leer cuando va contra lo que uno cree, «La misma frase, otro sentido», leer eligiendo, los duelos y la ronda mezclada.
 - **Aburre:** palabras una tras otra, la misma consigna muchas veces, el repaso que copia lo ya sabido, la culpa («volviste
   después de…»), la deuda, y toda pantalla que dice «mañana» cuando todavía tenía ganas.
@@ -45,34 +45,29 @@ Jugada dos veces por agentes que hacían de él, un informe por idioma y por ron
 4. Dejar un control automático de lo que no debe volver a pasar.
 5. Repetir hasta que los hallazgos sean menores. Contarle al dueño poco y claro: qué cambia para él.
 
-## Primera tarea: la coherencia de las reglas de los ejercicios
+## Hecho en la 4.4
 
-Recorrer las cinco reglas de `CLAUDE.md` contra toda la app, idioma por idioma, y dejar un control de lo que se pueda controlar:
-- **Nada antes de explicarse.** Lo de la 4.3 (expedientes, cadenas, oído, calcos) todavía no pasa por el control de gramática y vocabulario
-  (`sillabo.py`, `lessico.py`, `vocab_norma.py`): cadenas y oído no tienen dónde poner una glosa.
-- **Que exijan.** Opciones que existen, compiten y no se descartan de vista (`rivales.js`; en oraciones largas todavía sale alguna absurda).
-- **Principio y fin.** Toda ronda dice cuántas son.
-- **Nada de memoria** de un texto que no está a la vista.
-- **Que no se contradigan.** La lección, el chequeo, el ejercicio, el duelo, «Entender la gramática», la ficha y la corrección tienen que decir lo mismo de la misma
-  regla, y una respuesta buena no puede figurar mal en otro lado. Las que aparecieron jugando están corregidas; falta el barrido completo:
-  regla por regla, juntar todo lo que la app dice de ella y compararlo.
+- **La coherencia de las reglas**, en los cuatro idiomas: la lección, el chequeo, el ejercicio, el duelo, «Entender la gramática»,
+  la ficha y la corrección dicen lo mismo, y dos ejercicios con el mismo castellano aceptan lo mismo. Lo controlan
+  `test_coherencia.js`, `test_norma43.py`, `test_porque_propio.js` y compañía (ARQUITECTURA, 4.4).
+- **La corrección** (`2026-12-correccion.md`), que él pidió revisar: un solo juez (`juez.js`), 2.300 respuestas buenas más,
+  otra palabra que existe ya no es un «casi», y la hoja muestra la frase que habla de su error.
+- **Enigmas** (`2026-12-enigmas.md`): cuatro formatos nuevos del estilo de los casos, los cuatro en cada idioma. «Me gustan.»
+- **Enredos** (`2026-12-enredos.md`): «en portugués me confundo el vai, ver, vir y esos verbos».
+- Tres casos más por idioma (once), ocho textos de ideas más en italiano y portugués, y tocar una palabra también en alemán y griego.
 
-## Ideas que quedaron
+## Lo que sigue
 
-- Más expedientes: gustan más que nada, y entre las semanas 7 y 14 no hay ninguno.
-- Que la lectura obligatoria de la semana sea «leer eligiendo», y que sea la de historia o ideas cuando la hay.
-- El porqué de los chequeos según la opción tocada; el porqué propio de cada ítem en «Entender la gramática» (`lab.js` arma uno por tema).
-- Que las pistas mal leídas de un caso vuelvan en el repaso.
-- El debate por escrito casi no corrige.
-- Casos y episodios adentro de los hilos (`hilos_data.js`).
+- **Jugar italiano y portugués** como él, con la hoja nueva: alemán y griego ya se jugaron (`2026-12-jugando/`).
+- Enigmas para las semanas 5 a 9 en alemán y griego (los primeros están en la 14 y la 12).
+- Las respuestas que él marque con «La mía también vale» quedan en su perfil: cuando las mande, sumarlas a `tools/lib/alternativas/`.
+- Elegir: quedan 49 traducciones en italiano y 26 en alemán donde el hueco no cae en la palabra de la que habla la nota.
+- Más enredos si aparecen: la app anota los pares que confunde (`state.enredos._`).
 
 ## Detalles del núcleo sin resolver
 
 - `lezione.js`, `tableQuestion`: «scrivere → lui» no dice el tiempo cuando las opciones son del mismo verbo (italiano, semanas 24, 30 y 37).
-- `engine.js`: un caso mal puesto puede salir «casi» si otra respuesta aceptada tiene una palabra más o menos (griego, el26-015).
-- `diagnosi.js` elige la primera respuesta aceptada para comparar, y no la más parecida a lo que se escribió (italiano, d06-061).
-- `rivales.js`: en traducciones largas todavía aparece alguna opción que se descarta de vista (alemán: «Ich kann … hast»).
-- La palabra escrita sin su artículo se marca mal sin decir que era solo eso; falta el porqué de un «falso» fallado en las lecturas.
+- `rivales.js`: en traducciones largas todavía aparece alguna opción que se descarta de vista.
 - `tools/lib/test_opciones.js` falló una vez, mientras se editaba portugués, y nunca más en decenas de corridas: si vuelve, guardar qué ítem fue.
 - La voz sintética de los pares del oído se comprobó por sus fonemas, no escuchándola.
 
