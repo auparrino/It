@@ -128,11 +128,20 @@
 
   /* The hint before the answer, for a language without a diagnosis: only when
      it is sure.  → { hint, given, fixed } as the diagnosis gives them, or null */
+  // The same letters, and only the marks change: *mochte* / *möchte*, *που* / *πού*.  It is another word, and it is said.
+  function marcas(given, tg) {
+    var H = root.Hoja, N = root.Engine && root.Engine.normalise, c = H && N ? H.compara(given, tg) : null;
+    if (!c || c.mal.length !== c.bien.length || !c.mal.length) return null;
+    var w = c.mal[0].replace(/^[«"“(¿¡]+|[»"”).,;:!?…]+$/g, ""), b = N(c.bien[0]), dos = /[äöüß]/.test(b + N(w));
+    if (deaccent(N(w)).replace(/ß/g, "ss") !== deaccent(b).replace(/ß/g, "ss")) return null;
+    return { hint: dos ? "Mirá los puntitos de *" + w + "*: *a*, *o*, *u* no suenan ni dicen lo mismo que *ä*, *ö*, *ü*." : "Mirá la tilde de *" + w + "*: con o sin ella, o en otro lugar, es otra palabra.", cat: "",
+      given: c.a.map(function (x) { return { w: x.w, bad: x.x || undefined }; }), fixed: c.b.map(function (x) { return { w: x.w, fix: x.x || undefined }; }), target: tg };
+  }
   function pista(given, accept, articles) {
     var tg = target(given, accept);
     if (!tg || far(given, accept, null)) return null;
     var d = difiere(given, tg, articles), h = "";
-    if (!d) return null;
+    if (!d) return marcas(given, tg);
     if (d.art) h = "La palabra está bien. " + (d.art.mal ? "Revisá el artículo." : "Falta el artículo.");
     else if (d.orden) h = "Están todas las palabras. Mirá el orden.";
     else if (d.forma) {

@@ -119,7 +119,7 @@
     return true;
   }
   function E() { return root.Engine; }
-  function lev(x, y) { return E().editDistance(x, y); }
+  function lev(x, y) { return E().editDistance(E().deaccent(x).replace(/ß/g, "ss"), E().deaccent(y).replace(/ß/g, "ss")); }
   // Is that verb about who speaks or who listens?  «sono» is io or loro; «era», eu or ele.
   function persona(D, v, adj, todo) {
     var ps = D.verbForms(v).filter(function (x) { return COPULA.test(x.lemma); }).map(function (x) { return x.p; });
