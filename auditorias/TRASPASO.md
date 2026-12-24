@@ -54,15 +54,22 @@ Jugada dos veces por agentes que hacían de él, un informe por idioma y por ron
   otra palabra que existe ya no es un «casi», y la hoja muestra la frase que habla de su error.
 - **Enigmas** (`2026-12-enigmas.md`): cuatro formatos nuevos del estilo de los casos, los cuatro en cada idioma. «Me gustan.»
 - **Enredos** (`2026-12-enredos.md`): «en portugués me confundo el vai, ver, vir y esos verbos».
+- **Las claves** (`2026-12-claves.md`): «rehacé toda la app con esa lógica, de esas explicaciones que son muy buenas». Una pregunta que
+  decide, un dibujo por respuesta y con qué recordarla, arriba de la explicación de siempre: 648 claves, en todos los duelos y en 733
+  bloques de lección; también en la corrección y en las fichas de las preposiciones. Es norma en `CLAUDE.md`.
+- **Los modos y con o sin preposición** (`contrastes.js`): lo que él dijo que le cuesta del alemán y del italiano, en los cuatro idiomas.
+- **Las preguntas de las lecturas**: «este tipo de respuestas son obvias cuál es la correcta». 1.354 de 1.575 reescritas, y cinco
+  afirmaciones por texto en vez de tres, de las que salen tres cualesquiera.
 - Tres casos más por idioma (once), ocho textos de ideas más en italiano y portugués, y tocar una palabra también en alemán y griego.
 
 ## Lo que sigue
 
-- **Jugar italiano y portugués** como él, con la hoja nueva: alemán y griego ya se jugaron (`2026-12-jugando/`).
+- **Ver cómo le van las claves**: si alguna no le sirve, cambiarla. Los cuatro idiomas se jugaron antes de que existieran (`2026-12-jugando/`): falta una partida con ellas puestas.
+- Lo que las partidas de italiano y portugués dejaron sin hacer: al final de `it-ronda3.md` y `pt-ronda3.md` está todo; faltan las pistas de *citazioni* y *gli conosco* (it), *a senhora* y *me acordo* (pt).
 - Enigmas para las semanas 5 a 9 en alemán y griego (los primeros están en la 14 y la 12).
 - Las respuestas que él marque con «La mía también vale» quedan en su perfil: cuando las mande, sumarlas a `tools/lib/alternativas/`.
 - Elegir: quedan 49 traducciones en italiano y 26 en alemán donde el hueco no cae en la palabra de la que habla la nota.
-- Más enredos si aparecen: la app anota los pares que confunde (`state.enredos._`).
+- Más enredos y contrastes si aparecen: la app anota los pares que confunde (`state.enredos._`).
 
 ## Detalles del núcleo sin resolver
 
