@@ -24,14 +24,14 @@
   function antes(ep) {
     var q = A[ep.id], g = dicho(ep.id);
     if (!q || ((H.state().letture || {})[ep.id] && g == null)) return "";
-    if (g != null) return '<p class="note an-dicho">🤔 ' + esc(q.q) + " Dijiste: <b>" + esc(q.o[g]) + "</b>. Leé y fijate.</p>";
-    return '<div class="card an-caja" id="antes"><p class="muted small">Antes de leer, adiviná</p><b>' + esc(q.q) + '</b><div class="options">' +
-      q.o.map(function (x, k) { return '<button class="opt" data-an="' + k + '">' + esc(x) + "</button>"; }).join("") + "</div></div>";
+    if (g != null) return '<p class="note an-dicho">🤔 ' + H.mk(q.q) + " Dijiste: <b>" + H.mk(q.o[g]) + "</b>. Leé y fijate.</p>";
+    return '<div class="card an-caja" id="antes"><p class="muted small">Antes de leer, adiviná</p><b>' + H.mk(q.q) + '</b><div class="options">' +
+      q.o.map(function (x, k) { return '<button class="opt" data-an="' + k + '">' + H.mk(x) + "</button>"; }).join("") + "</div></div>";
   }
   function respuesta(ep) {
     var q = ep && A[ep.id], g = q && dicho(ep.id);
     if (!q || g == null) return "";
-    return '<div class="card an-caja"><p class="muted small">Antes de leer</p><b>' + esc(q.q) + "</b><p>" + (g === q.a ? "🎯 Lo habías adivinado: " : "Dijiste «" + esc(q.o[g]) + "». ") + esc(q.r) + "</p>" +
+    return '<div class="card an-caja"><p class="muted small">Antes de leer</p><b>' + H.mk(q.q) + "</b><p>" + (g === q.a ? "🎯 Lo habías adivinado: " : "Dijiste «" + H.mk(q.o[g]) + "». ") + H.mk(q.r) + "</p>" +
       '<p class="muted small">📄 <span lang="' + esc(H.tts()) + '">«' + esc(q.frag) + "»</span></p></div>";
   }
 
@@ -60,7 +60,7 @@
     if (!l.length) return "";
     return '<div class="card hi-caja"><p class="muted small">Seguir el hilo</p><b>' + esc(l[0].hilo.t) + "</b>" + (l[0].code === H.where().code && A[l[0].id] ? "" : "<p>" + esc(l[0].hilo.p) + "</p>") + '<div class="filas">' + l.map(function (x, k) {
       var t = H.title(x.code, x.id), q = x.code === H.where().code && A[x.id] ? A[x.id].q : "";     // the question of that reading, not of the whole thread
-      return '<button class="fila" data-hi="' + esc(x.id) + '" data-hl="' + x.code + '"><span><b>' + esc(t.title) + "</b>" + (q ? "<small>" + esc(q) + "</small>" : "") + "<small>" + (k && x.hilo !== l[0].hilo ? esc(x.hilo.t) + " · " : "") + esc(t.sub) + "</small></span><i>→</i></button>";
+      return '<button class="fila" data-hi="' + esc(x.id) + '" data-hl="' + x.code + '"><span><b>' + esc(t.title) + "</b>" + (q ? "<small>" + H.mk(q) + "</small>" : "") + "<small>" + (k && x.hilo !== l[0].hilo ? esc(x.hilo.t) + " · " : "") + esc(t.sub) + "</small></span><i>→</i></button>";
     }).join("") + "</div></div>";
   }
   function despues(ep) { return ep ? respuesta(ep) + hilo(ep) : ""; }

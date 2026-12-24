@@ -50,8 +50,8 @@
     var st = H.state(), wk = week();
     return '<p class="muted">Papeles de un caso, y una pregunta. La pista está en cómo está dicho: si se te escapa, acusás al que no era.</p><div class="eps">' + D.map(function (c) {
       var r = rec(st, c.id) || {}, ok = c.week <= wk;
-      return '<button class="ep' + (r.at ? " done" : "") + '" data-ex="' + c.id + '"' + (ok ? "" : " disabled") + '><span class="e">' + (ok ? c.emoji : "🔒") + "</span><span><b>" + (ok ? lang(c.title) : "Un caso") +
-        '</b><span class="muted">' + (r.at ? "✓ " + (r.ok ? "resuelto a la primera" : "resuelto") : !ok ? "se abre en la semana " + c.week : r.i ? "abierto · " + r.i + " de " + c.docs.length + " papeles" : esc(c.q)) + "</span></span></button>";
+      return '<button class="ep' + (r.at ? " done" : "") + '" data-ex="' + c.id + '"' + (ok ? "" : " disabled") + '><span class="e">' + (ok ? c.emoji : "🔒") + "</span><span><b>" + lang(c.title) +
+        '</b><span class="muted">' + (r.at ? "✓ " + (r.ok ? "resuelto a la primera" : "resuelto") : !ok ? esc(c.q) + " · semana " + c.week : r.i ? "abierto · " + r.i + " de " + c.docs.length + " papeles" : esc(c.q)) + "</span></span></button>";
     }).join("") + "</div>";
   }
 

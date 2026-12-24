@@ -83,10 +83,11 @@
     var now = Date.now();
     var rank = function (k) {
       var c = cards["duel:" + d.id + ":" + k];
-      return (!c ? 1 : c.due <= now ? 0 : 2) + (rnd || Math.random)();
+      return (!c ? 1 : !c.reps ? 0 : 2) + (rnd || Math.random)();
     };
     var even = [], odd = [];
     d.items.forEach(function (x, k) { (side(d, x) === 0 ? even : odd).push(k); });
+    // the second time, other sentences: of the ones answered right and firm, two at most of each side
     var pick = function (l) { return l.map(function (k) { return { k: k, r: rank(k) }; }).sort(function (a, b) { return a.r - b.r; }).slice(0, 4).map(function (o) { return o.k; }); };
     var ks = shuffle(pick(even).concat(pick(odd)), rnd), out = [];
     ks.forEach(function (k, i) {

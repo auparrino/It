@@ -232,7 +232,7 @@
   /* The sentence of the text that answers a question: the one that shares most
      words with it and with its answer, or "" when none stands out. */
   function evidence(ep, it) {
-    if (!ep.text || it.type === "hunt" || it.answer === NOT_SAID) return "";
+    if (!ep.text || it.type === "hunt" || it.answer === NOT_SAID || it.answer === VF_OPTIONS[1]) return "";       // what is false is not written anywhere: the nearest sentence proves nothing
     var ws = function (s) { return (String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").match(/[\p{L}\d]{3,}/gu) || []).filter(function (w) { return w.length > 3 || /\d/.test(w); }).map(function (w) { return w.slice(0, 5); }); };
     var vf = VF_OPTIONS.indexOf(it.answer) >= 0, ans = vf ? [] : ws(it.answer), stem = ws(it.stem);
     var best = "", bs = 0, second = 0;

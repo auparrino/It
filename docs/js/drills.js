@@ -560,6 +560,13 @@
     if (at < 0 || L.test(ex.charAt(at - 1)) || L.test(ex.charAt(at + bare.length))) return null;
     return ex.substr(at, bare.length);
   }
+  function plano(s) { return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
+  function dist(a, b) {
+    var p = [], i, j, c;
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) { c = [i]; for (j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; }
+    return p[b.length];
+  }
   var TRAMPA = null;
   function falso(w) {
     if (!TRAMPA) { TRAMPA = {}; ((Lab && Lab.FALSI) || []).forEach(function (f) { TRAMPA[String(f[0]).toLowerCase()] = String(f[2]).replace(/\s*\([^)]*\)/g, "").trim(); }); }
@@ -613,8 +620,8 @@
     var cards = (state && state.cards) || {}, out = list.slice(), done = {};
     for (var i = 0; i < out.length; i++) {
       var it = out[i];
-      if (!it || it.src !== "vocab" || it.type !== "choice" || cards[it.id] || done[it.id]) continue;
-      var v = VOC && VOC[it.word || it.stem];
+      if (!it || it.src !== "vocab" || cards[it.id] || done[it.id]) continue;
+      var v = VOC && VOC[it.word || (it.type === "choice" ? it.stem : it.answer)];
       if (!v) continue;
       done[it.id] = 1;
       var at = Math.max(0, i - 2);
@@ -679,7 +686,12 @@
       var c = cards["v:" + w];
       return VOC[w].week < week.week && c && c.due <= now;
     })).slice(0, 4);
-    var recog = fresh.map(function (w, k) { return vocabItem(w, state, false, k % 2 === 1); });
+    // a word that is almost the Spanish one (pagare, cena) is not asked twice
+    var clara = function (w) {
+      var v = VOC[w].v, art = (R.vocab || {}).article, a = plano(art ? v[0].replace(art, "") : v[0]), b = plano(String(v[1]).split(/[;,(]/)[0].replace(/^(el|la|los|las|un|una)\s+/, ""));
+      return !falso(w) && a.length > 2 && b.length > 2 && dist(a, b) <= Math.max(a.length, b.length) * 0.3;
+    };
+    var recog = fresh.filter(function (w) { return !pair || !clara(w); }).map(function (w, k) { return vocabItem(w, state, false, k % 2 === 1); });
     // each new word written later in the round, three or more after it was met
     var writeNew = pair ? fresh.map(function (w) { return vocabItem(w, state, true); }) : [];
     var room = Math.max(0, size - recog.length - writeNew.length);

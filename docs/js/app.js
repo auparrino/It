@@ -675,7 +675,7 @@
     if (tab === "percorso") trailW = 0;
     if (karaoke) { stopKaraoke(); document.body.classList.remove("kar-partial", "kar-audio"); }
     view.tab = view.screen = tab;
-    if (tab === "oggi") { runScreens = 0; runKinds = []; }
+    if (tab === "oggi") { runScreens = 0; runKinds = []; runT0 = Date.now(); }
     render();
     window.scrollTo(0, 0);
     // The path opens at the week you are in, not at week 1 (52 nodes).
@@ -866,12 +866,14 @@
   /* An open reading of the current week or an earlier one, still unread
      (this week's first, then the latest): what modo sobrio offers to close
      a session with, and the dead end of a package. */
+  // History, politics and philosophy before the scenes of daily life: what this learner reads for.
+  function gusto(ep) { return /^(idee|cultura|lunga)$/.test(ep.series) ? 1 : 0; }
   function unreadReading() {
     if (!window.Letture || !Letture.EPISODI) return null;
     var done = state.letture || {}, week = Math.min(state.unlocked || 1, 52);
     return Letture.EPISODI.filter(function (ep) {
       return ep.text && ep.questions && !done[ep.id] && readingWeek(ep) <= week && Letture.isOpen(ep, done, state.unlocked);
-    }).sort(function (a, b) { return readingWeek(b) - readingWeek(a); })[0] || null;
+    }).sort(function (a, b) { return gusto(b) - gusto(a) || readingWeek(b) - readingWeek(a); })[0] || null;
   }
   /* «Repasar leyendo» (repasoleer.js): the open reading with most due words. */
   var repLeer = null;            // { ep, targets, vocab, done: {i: ok}, asked }
@@ -1933,7 +1935,7 @@
       (wk.length ? '<div class="eps">' + wk.join("") + "</div>" : '<p class="muted">Esta semana no trae lectura nueva: elegí una de abajo.</p>') +
       '<p class="small muted capa-input">⏱️ En 7 días: <b>' + inp.read + " min</b> leyendo · <b>" + inp.listen + " min</b> escuchando" +
         (inp.out ? " · <b>" + inp.out + " min</b> fuera de la app" : "") +
-        (lastSpeed ? " · leés a ~" + lastSpeed + " palabras por minuto" : "") + "</p></div>";
+        (lastSpeed && state.reloj ? " · leés a ~" + lastSpeed + " palabras por minuto" : "") + "</p></div>";
     if (C) html += C.entryHtml(true);
 
     if (window.Puntate && Puntate.eps().length) html += fold("lg:puntate", "🎬 Por entregas", Object.keys(state.puntate || {}).length + " / " + Puntate.eps().length, Puntate.list());
@@ -2011,7 +2013,7 @@
     var lastAt = {};
     if (sp) sp.runs.forEach(function (r) { lastAt[r.id] = Math.max(lastAt[r.id] || 0, r.at); });
     bestIds.sort(function (a, b) { return (lastAt[b] || 0) - (lastAt[a] || 0); });
-    html += fold("lg:speed", "⏱️ Tu velocidad de lectura", lastSpeed ? "~" + lastSpeed + " palabras por minuto" : "todavía sin medir",
+    if (state.reloj) html += fold("lg:speed", "⏱️ Tu velocidad de lectura", lastSpeed ? "~" + lastSpeed + " palabras por minuto" : "todavía sin medir",
       '<p class="muted">Cada lectura se cronometra sola: desde que abrís el texto hasta «Terminé». Cuenta si después contestás bien el 70 % o más ' +
         "(leer rápido sin entender no es leer).</p>" +
       '<div class="row"><button class="tab" id="relojset">' + (state.reloj ? "No mostrarme el reloj al leer" : "Mostrarme el reloj al leer") + "</button></div>" +
@@ -2925,7 +2927,9 @@
      cuenta las pantallas seguidas desde que se salió de la pantalla de hoy;
      al terminar una lección o una ronda con trece o más, lo principal pasa
      a ser cortar, y lo que sigue queda como segunda opción. */
-  var runScreens = 0;
+  var runScreens = 0, runT0 = 0;
+  // A long sitting: thirteen screens and eight minutes (a duel alone is thirteen), or thirty screens.
+  function largo() { return LES_CUT < 13 ? runScreens >= LES_CUT : runScreens >= LES_CUT && (Date.now() - runT0 >= 8 * 60000 || runScreens >= 30); }
   /* What was done in this sitting, in order («lez», «play»…).  Two of the same
      in a row and the next step is something else, if the week has it: the
      words do not wait for the lessons.  And after a long sitting, a change of
@@ -2944,7 +2948,7 @@
     return e ? { kind: "ep", id: e.id, t: (e.emoji || "📖") + " " + e.title } : null;
   }
   function cutNote() {
-    return runScreens >= LES_CUT ? '<p class="note cutnote">☕ Llevás ' + runScreens + " pantallas seguidas: buen punto para cortar. Lo que sigue te espera en la pantalla de inicio.</p>" : "";
+    return largo() ? '<p class="note cutnote">☕ Llevás ' + runScreens + " pantallas seguidas: buen punto para cortar. Lo que sigue te espera en la pantalla de inicio.</p>" : "";
   }
   function cutButtons(html) {
     var rowOpen = '<div class="row centerrow" style="margin-top:14px">';
@@ -2952,13 +2956,13 @@
     if (sob()) {
       var ep = unreadReading();
       html = sobButtons(html, rowOpen);
-      if (runScreens >= LES_CUT && !ep) {
+      if (largo() && !ep) {
         html = html.replace(/class="btn" id="(lesnextpart|lesplay|again)"/g, 'class="btn ghost" id="$1"')
           .replace(rowOpen, rowOpen + '<button class="btn" id="cutstop">Listo por hoy</button>');
       }
       return html.replace(rowOpen, cutNote() + sobNextLine() + rowOpen);
     }
-    if (runScreens < LES_CUT) return html;
+    if (!largo()) return html;
     // what goes on becomes the second choice
     return html.replace(/class="btn" id="(lesnextpart|lesplay|again)"/g, 'class="btn ghost" id="$1"')
       .replace('<div class="row centerrow" style="margin-top:14px">', cutNote() + '<div class="row centerrow" style="margin-top:14px"><button class="btn" id="cutstop">Listo por hoy</button>');
@@ -5619,13 +5623,13 @@
   function nextStepHtml(week, extra) {
     var w = course.weeks[week - 1], left = w && !w.boss ? weekPlan(w).filter(function (x) { return !x.done && !x.opt; }) : [];
     if (!w || w.boss) return "";
-    var nm = alterna(left), air = runScreens >= LES_CUT && (round || {}).kind !== "lettura" ? aire() : null, P = nm && nm.kind === "play" && window.Rondas ? Rondas.plan(state, w.week) : null;
+    var nm = alterna(left), air = largo() && (round || {}).kind !== "lettura" ? aire() : null, P = nm && nm.kind === "play" && window.Rondas ? Rondas.plan(state, w.week) : null;
     var name = !nm ? "" : P && P.next ? "Ronda " + (P.list.indexOf(P.next) + 1) + ": " + P.next.name.toLowerCase() + ", " + P.next.n + " ejercicios" : String(nm.title).replace(/<[^>]+>/g, "");
     if (P && P.next && round && round.kind === "practica" && P.next.id === round.arg && view.screen === "risultato") name = "Repetir la ronda, con otros ejercicios";
     return '<div class="sigue">' + (nm
       ? '<button class="btn wide" id="siguepaso" data-mk="' + esc(nm.kind) + '" data-ma="' + esc(nm.arg == null ? "" : nm.arg) + '" data-mw="' + w.week + '"><small>Sigue</small> ' + esc(name) + " →</button>"
       : '<p class="note">✓ La semana ' + w.week + ' está completa.</p><button class="btn wide" id="backweek">Ver el camino →</button>') +
-      (runScreens >= LES_CUT ? '<p class="muted small">☕ Llevás ' + runScreens + " pantallas: buen punto para cortar" + (air ? " o para cambiar de aire" : "") + ". Queda todo guardado.</p>" : "") +
+      (largo() ? '<p class="muted small">☕ Llevás ' + runScreens + " pantallas: buen punto para cortar" + (air ? " o para cambiar de aire" : "") + ". Queda todo guardado.</p>" : "") +
       (air ? '<button class="btn ghost wide" id="aire" data-ak="' + air.kind + '" data-ai="' + esc(air.id) + '"><small>Cambiar de aire</small> <span lang="' + LG.tts + '">' + esc(air.t) + "</span></button>" : "") +
       '<div class="row centerrow"><button class="btn ghost" id="cutstop">Listo por hoy</button>' + (extra || "") + "</div></div>";
   }
@@ -5732,7 +5736,7 @@
     var sigue = (round.from === "briefing" || round.kind === "practica") && round.kind !== "boss" ? nextStepHtml(round.week || view.week, '<button class="tab" id="again">Otra ronda igual</button>') : "";
     if (sigue) return html + sigue + "</div>";
     var rowH = cutNote() + '<div class="row" style="margin-top:16px">' +
-      (runScreens >= LES_CUT ? '<button class="btn" id="cutstop">Listo por hoy</button>' : "") +
+      (largo() ? '<button class="btn" id="cutstop">Listo por hoy</button>' : "") +
       (round.from === "hoy" && window.Inicio ? Inicio.resultButton() : "") +       // el plan de hoy sigue (inicio.js)
       (round.kind === "practica" && !Rondas.plan(state, round.week).all ? '<button class="btn" id="ronda2">' + (Rondas.plan(state, round.week).next.id === round.arg ? "Repetir la ronda" : "Seguir: " + Rondas.plan(state, round.week).next.name.toLowerCase()) + "</button>" : "") +
       (round.from === "briefing" ? '<button class="btn' + (round.kind === "practica" && !Rondas.plan(state, round.week).all ? " ghost" : "") + '" id="backweek">← Seguir ' + UI.pathEl + "</button>" : "") +
@@ -5744,7 +5748,7 @@
       '<button class="btn ghost" id="toggi">Inicio</button>' +
       "</div></div>";
     // the plan goes on: its next round is the button, not the reading
-    if (round.kind === "practica" && runScreens < LES_CUT && !Rondas.plan(state, round.week).all) return html + rowH;
+    if (round.kind === "practica" && !largo() && !Rondas.plan(state, round.week).all) return html + rowH;
     return html + (so ? sobNextLine() + sobButtons(rowH, '<div class="row" style="margin-top:16px">') : rowH);
   }
 
@@ -5834,7 +5838,7 @@
   function sobButtons(html, rowOpen) {
     var ep = unreadReading();
     if (!ep || (round && round.kind === "lettura" && view.screen === "risultato" && round.arg === ep.id)) return html;
-    var cut = runScreens >= LES_CUT;
+    var cut = largo();
     return html.replace(/class="btn" /g, 'class="btn ghost" ')
       .replace(rowOpen, rowOpen + readBtn(ep, cut ? "Cerrá con una lectura:" : "📖 Leer:"));
   }
@@ -6986,7 +6990,7 @@
     on("#lez", function () { startLezione(); });
     on("#aire", function () {
       var b = $("#aire"), k = b.dataset.ak;
-      runScreens = 0; runKinds = [];
+      runScreens = 0; runKinds = []; runT0 = Date.now();
       view.ep = b.dataset.ai; view.epFrom = "hoy";
       showScreen(k === "ep" ? "lettura" : k);
     });
@@ -7042,7 +7046,7 @@
     on("#lesgo", function () { les.pause = false; render(); window.scrollTo(0, 0); });
     on("#cutstop", function () { go("oggi"); });
     on("#lescut", function () { les.pause = false; savePending(); go("oggi"); toast("Guardado: la seguís desde «Dejaste algo a medias».", 3000); });
-    on("#lesquit", function () { clearPending(); view.screen = "briefing"; render(); });
+    on("#lesquit", function () { if (les && les.i > 0 && les.i < les.steps.length) savePending(); else clearPending(); view.screen = "briefing"; render(); });
     on("#resume", resumePending);
     on("#discard", function () { clearPending(); render(); });
     wireHabit();
@@ -9819,7 +9823,7 @@
     gain: function (n) { Engine.touchStreak(state); gain(n); Engine.addStrand(state, "input", n); renderHeader(); }
   });
   Hilo.init({
-    state: function () { return state; }, persist: persist, esc: esc, tts: function () { return LG.tts; }, tap: function () { fx.tap(); },
+    state: function () { return state; }, persist: persist, esc: esc, mk: mk, tts: function () { return LG.tts; }, tap: function () { fx.tap(); },
     ep: function () { return Letture.byId(view.ep); },
     // what can be opened here and in the other languages being studied
     where: function () {
