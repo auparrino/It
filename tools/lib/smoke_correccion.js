@@ -213,7 +213,7 @@ function aiAnswer(body) {
   await q.click("#giveup"); await q.waitForTimeout(400);
   const h2 = await q.evaluate(() => ({ mia: (document.querySelector(".mia b.bad") || {}).textContent, bien: (document.querySelector(".sol mark.fix") || {}).textContent }));
   if (h2.mia !== "diese" || h2.bien !== "dieses") fail("la hoja marca lo que cambia: " + JSON.stringify(h2));
-  await pone("de08-041", "Es ist zehn Minuten vor neun.");
+  await pone("de15-031", "Ich kaufe dieses Kleid.");
   if (!await q.$("#dejar")) fail("una respuesta que puede valer no dice «No la tengo anotada»");
   else { await q.click("#dejar"); await q.waitForTimeout(400); if (!await q.evaluate(() => { const b = document.querySelector("#claim"); return b && b.offsetParent && /también vale/.test(b.textContent); })) fail("la duda no deja darla por buena"); }
   await q.evaluate(async () => { const co = await (await fetch("lang/de/data/course.json")).json(); __test.play([Rivales.hueco(co.items.find(i => i.id === "de12-014"), { week: 34 })], 34); }); await q.waitForSelector(".opt");
