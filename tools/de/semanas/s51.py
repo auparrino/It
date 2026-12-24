@@ -74,8 +74,9 @@ WEEK = {
                 "warn": "*Viertel acht* **no** es 8:15: como con *halb acht* (semana 6), la hora que se nombra es la que **viene**. *Viertel acht* = 7:15; *dreiviertel acht* = 7:45. Se usa en Austria y en partes del sur y del este de Alemania.",
                 "more": ["En el sur casi no se usa el Präteritum al hablar: se cuenta todo en Perfekt (*Ich bin gestern ins Kino gegangen*). Solo *war* y los modales resisten."],
                 "q": [
-                    q("En Viena, *Viertel acht* es…", "7:15", ["7:15", "8:15", "7:45"]),
-                    q("¿Qué forma es típica del sur y de Austria?", "Ich bin gesessen.", ["Ich bin gesessen.", "Ich habe gesitzt.", "Ich habe gesessen."]),
+                    q("En Viena, *Viertel acht* es…", "7:15", ["7:15", "8:15", "7:45"],
+                      why="*Viertel acht* es un cuarto del camino hacia las ocho: 7:15. Es la misma cuenta que *halb acht*."),
+                    q("¿Qué forma es típica del sur y de Austria?", "Ich bin gesessen.", ["Ich bin gesessen.", "Ich habe mich gesetzt.", "Ich habe gesessen."]),
                 ],
             },
             {
@@ -102,7 +103,8 @@ WEEK = {
                 "warn": "*Grüezi* es formal (equivale a *Grüß Gott* o *Guten Tag*), para gente que no conocés. A un amigo le decís *Hoi* o *Sali*.",
                 "tip": "*Spital* se usa también en Austria. Y *der Znüni* viene de «a las nueve» (*neun*): la merienda de media mañana; a la tarde está *der Zvieri* (a las cuatro).",
                 "q": [
-                    q("¿Cómo se escribe «Straße» en Suiza?", "Strasse", ["Strasse", "Straße", "Strase"]),
+                    q("¿Cómo se escribe «Straße» en Suiza?", "Strasse", ["Strasse", "Straße", "Strase"],
+                      why="Suiza no usa la *ß*: siempre *ss*, *Strasse*. En Alemania y Austria, *Straße*."),
                     q("En Suiza, *das Velo* es…", "la bicicleta", ["la bicicleta", "el velo", "la vela"]),
                 ],
             },
@@ -122,7 +124,8 @@ WEEK = {
                 "warn": "No imites el dialecto suizo para caer simpático: suele sonar a burla. Hablá en estándar; si no entendés, pedí con amabilidad *Können Sie bitte Hochdeutsch sprechen?*",
                 "more": ["El dialecto suizo no tiene Präteritum ni genitivo; en su lugar usa Perfekt y construcciones con *vo* (*von*). Cada cantón tiene su variante: el de Berna suena muy distinto del de Zúrich o de Basilea."],
                 "q": [
-                    q("En Suiza, ¿cuándo se usa el dialecto?", "en casi todas las situaciones orales", ["en casi todas las situaciones orales", "solo en el campo", "solo entre gente mayor"]),
+                    q("En Suiza, ¿cuándo se usa el dialecto?", "en casi todas las situaciones orales", ["en casi todas las situaciones orales", "solo en el campo", "solo entre gente mayor"],
+                      why="En Suiza el dialecto lo hablan todos, también en el banco y en la radio. El estándar es para escribir."),
                     q("*Chind* es, en estándar…", "Kind", ["Kind", "Kinn", "Kino"]),
                 ],
             },
@@ -166,7 +169,8 @@ WEEK = {
                 "tip": "Cuando falta el sujeto al principio (*Hab ich nich gesehen*), casi siempre se cayó un *das* o un *ich*: en la charla el Vorfeld puede quedar vacío.",
                 "q": [
                     q("*Haste Zeit?* =", "Hast du Zeit?", ["Hast du Zeit?", "Hattest du Zeit?", "Habt ihr Zeit?"]),
-                    q("*'nen Kaffee* =", "einen Kaffee", ["einen Kaffee", "keinen Kaffee", "den Kaffee"]),
+                    q("*'nen Kaffee* =", "einen Kaffee", ["einen Kaffee", "keinen Kaffee", "den Kaffee"],
+                      why="*'nen* es *einen* sin el principio. *keinen* no se achica así."),
                 ],
             },
             {
@@ -193,7 +197,8 @@ WEEK = {
                 "tip": "Un amigo verdadero que el inglés no tiene: *die Billion* = **billón** (un millón de millones), igual que en castellano. *die Milliarde* = mil millones.",
                 "q": [
                     q("*die Firma* es…", "la empresa", ["la empresa", "la firma (en un documento)", "la marca"]),
-                    q("*Ich gehe aufs Gymnasium* lo dice…", "un alumno de secundaria", ["un alumno de secundaria", "alguien que va a entrenar", "un profesor de gimnasia"]),
+                    q("*Ich gehe aufs Gymnasium* lo dice…", "un alumno de secundaria", ["un alumno de secundaria", "alguien que va a entrenar", "un profesor de gimnasia"],
+                      why="*das Gymnasium* es el colegio secundario. Para entrenar se va *ins Fitnessstudio*."),
                 ],
             },
         ],
@@ -224,7 +229,7 @@ WEEK = {
         ch(0, "¿Cómo saludás formalmente en Austria o en Baviera?", "(¡Buen día!)", "Grüß Gott!", ["Grüß Gott!", "Moin!", "Grüezi!"], "*Grüß Gott* es el saludo del sur; *Moin*, del norte; *Grüezi*, de Suiza."),
         ch(0, "¿Qué hora es en Viena?", "Es ist Viertel acht.", "7:15", ["7:15", "7:45", "8:15"], "*Viertel acht*: un cuarto de camino hacia las ocho = 7:15."),
         ch(0, "¿Qué hora es en Viena?", "Es ist dreiviertel acht.", "7:45", ["7:45", "8:45", "8:15"], "*dreiviertel acht* = tres cuartos hacia las ocho = 7:45."),
-        ch(0, "¿Qué versión es típica de Austria y del sur?", "(Estuve mucho tiempo sentado.)", "Ich bin lange gesessen.", ["Ich bin lange gesessen.", "Ich habe lange gesitzt.", "Ich habe lange gesessen."], "En el sur, *sitzen, stehen, liegen* van con *sein*; *habe gesessen* es la forma del norte. (*gesitzt* no existe.)"),
+        ch(0, "¿Qué versión es típica de Austria y del sur?", "(Estuve mucho tiempo sentado.)", "Ich bin lange gesessen.", ["Ich bin lange gesessen.", "Ich saß lange.", "Ich habe lange gesessen."], "En el sur, *sitzen, stehen, liegen* van con *sein*; *habe gesessen* es la forma del norte. (*gesitzt* no existe.)"),
         cz(0, "Escribí la palabra austríaca (bolsita).", "Brauchen Sie ein ___ für die Einkäufe?", "Sackerl", note="*das Sackerl* = *die Tüte*. Diminutivo austríaco en *-erl*. " + MAY),
         cz(0, "Escribí la palabra de Austria y Baviera (pancito).", "Zum Frühstück esse ich eine ___ mit Butter.", "Semmel", note="*die Semmel* = *das Brötchen*."),
         cz(0, "Escribí la palabra austríaca (crema batida).", "Den Apfelstrudel gibt es mit ___.", "Schlagobers", ["Schlagobers", "Obers"], "*das Schlagobers* = *die Schlagsahne*."),

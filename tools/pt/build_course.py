@@ -161,6 +161,10 @@ def check_lesson(week, lesson):
         for q in (b.get("q") or []) + (b.get("qq") or []):
             if q.get("answer") not in (q.get("options") or []) or len(set(q.get("options") or [])) != 3:
                 bad.append("semana %s bloque %d: chequeo «q» mal armado: %s" % (week, i, q.get("prompt")))
+            # «why»: por qué es ésa la respuesta, en una oración (la muestra
+            # lesRule de docs/js/app.js al fallar)
+            if len(q.get("why") or "") > 140:
+                bad.append("semana %s bloque %d: «why» de más de 140 letras: %s" % (week, i, q.get("prompt")))
         extra = set(b) - known
         if extra:
             bad.append("semana %s bloque %d: claves desconocidas %s" % (week, i, sorted(extra)))

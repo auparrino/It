@@ -68,7 +68,8 @@ WEEK = {
                 "warn": "El Partizip I **no arma tiempos verbales**: «estoy leyendo» no es *ich bin lesend*, sino *ich lese* o *ich lese gerade*. Solo se usa como adjetivo o como adverbio.",
                 "q": [
                     q("¿Cuál es el Partizip I de *singen*?", "singend", ["singend", "gesungen", "singen"]),
-                    q("¿Cómo decís «estoy leyendo (ahora)»?", "Ich lese gerade.", ["Ich lese gerade.", "Ich bin lesend.", "Ich bin gelesen."]),
+                    q("¿Cómo decís «estoy leyendo (ahora)»?", "Ich lese gerade.", ["Ich lese gerade.", "Ich bin lesend.", "Ich bin gelesen."],
+                      why="«Estoy leyendo» es el presente común con *gerade*. El participio en *-d* no se conjuga con *sein*."),
                 ],
             },
             {
@@ -115,8 +116,10 @@ WEEK = {
                 "warn": "El orden es al revés que en castellano: «el auto comprado» → *das **gekaufte** Auto*. Y lleva terminación: *das gekauft Auto* está mal.",
                 "tip": "Los verbos en *-ieren* no llevan *ge-*: *der reparierte Fernseher*, *das renovierte Haus*.",
                 "q": [
-                    q("¿Cómo decís «la puerta cerrada»?", "die geschlossene Tür", ["die geschlossene Tür", "die Tür geschlossene", "die schließende Tür"]),
-                    q("Completá: *Wir wohnen in einem ___ Haus.* (renovieren)", "renovierten", ["renovierten", "renovierenden", "renoviertes"]),
+                    q("¿Cómo decís «la puerta cerrada»?", "die geschlossene Tür", ["die geschlossene Tür", "die Tür geschlossene", "die schließende Tür"],
+                      why="El adjetivo va delante, y lo que ya se cerró es *geschlossen*. *schließend* es la que está cerrando."),
+                    q("Completá: *Wir wohnen in einem ___ Haus.* (renovieren)", "renovierten", ["renovierten", "renovierenden", "renoviertes"],
+                      why="El edificio ya fue renovado: *renoviert*. Y después de *einem* va *-en*."),
                 ],
             },
             {
@@ -136,7 +139,8 @@ WEEK = {
                 ],
                 "warn": "Con verbos de *haben* **sin objeto** no funciona: «*der geschlafene Mann*» o «*die gearbeitete Frau*» no existen (*hat geschlafen*, *hat gearbeitet*). Ahí usás el Partizip I (*der schlafende Mann*) o una relativa.",
                 "q": [
-                    q("¿Cuál existe?", "das eingeschlafene Baby", ["das eingeschlafene Baby", "das geschlafene Baby", "das gearbeitete Baby"]),
+                    q("¿Cuál existe?", "das eingeschlafene Baby", ["das eingeschlafene Baby", "das geschlafene Baby", "das gearbeitete Baby"],
+                      why="*einschlafen* es un cambio y va con *sein*: puede ir delante del sustantivo. *schlafen* y *arbeiten*, no."),
                     q("*die gefallenen Blätter* son las hojas…", "que ya cayeron", ["que ya cayeron", "que están cayendo", "que alguien tiró"]),
                 ],
             },
@@ -155,8 +159,10 @@ WEEK = {
                 ],
                 "warn": "«El libro leído» no puede ser *das lesende Buch*: el libro no lee. Preguntate siempre quién hace la acción.",
                 "q": [
-                    q("Completá: *Vorsicht, ___ Wasser!* (está hirviendo)", "kochendes", ["kochendes", "gekochtes", "kochende"]),
-                    q("«la madre amada» es…", "die geliebte Mutter", ["die geliebte Mutter", "die liebende Mutter", "die geliebende Mutter"]),
+                    q("Completá: *Vorsicht, ___ Wasser!* (está hirviendo)", "kochendes", ["kochendes", "gekochtes", "kochende"],
+                      why="Está hirviendo ahora: *kochend*. *gekochtes* es agua ya hervida. Y sin artículo, el neutro lleva *-es*."),
+                    q("«la madre amada» es…", "die geliebte Mutter", ["die geliebte Mutter", "die liebende Mutter", "die verliebte Mutter"],
+                      why="A la madre la aman: *geliebt*. *liebende* es la que ama, y *verliebte*, la enamorada."),
                 ],
             },
             {
@@ -180,8 +186,10 @@ WEEK = {
                 "tip": "*die Studierenden* (de *studieren*) se usa mucho en las universidades porque incluye a hombres y mujeres sin decir *Studentinnen und Studenten*.",
                 "more": ["Es lo mismo que *der Deutsche / ein Deutscher* y *etwas Neues* de la semana 19: también *das Gesagte* (lo dicho), *etwas Unerwartetes* (algo inesperado)."],
                 "q": [
-                    q("Completá: *Er ist ein ___.* (viajero)", "Reisender", ["Reisender", "Reisende", "Reisenden"]),
-                    q("Completá: *Alle ___ müssen aussteigen.*", "Reisenden", ["Reisenden", "Reisende", "Reisender"]),
+                    q("Completá: *Er ist ein ___.* (viajero)", "Reisender", ["Reisender", "Reisende", "Reisenden"],
+                      why="Es un adjetivo hecho sustantivo: con *ein*, el masculino lleva *-er*, *ein Reisender*."),
+                    q("Completá: *Alle ___ müssen aussteigen.*", "Reisenden", ["Reisenden", "Reisende", "Reisender"],
+                      why="Después de *alle* el adjetivo lleva *-en*, y también cuando es sustantivo: *alle Reisenden*."),
                 ],
             },
             {
@@ -197,7 +205,8 @@ WEEK = {
                 "warn": "*spannend* (Partizip I: la película **genera** tensión) ≠ *gespannt* (Partizip II: **yo** estoy expectante). Es la misma lógica que *interessant* / *interessiert*: *Der Film ist spannend; ich bin gespannt*.",
                 "q": [
                     q("Completá: *Ich bin ___, wer gewinnt.*", "gespannt", ["gespannt", "spannend", "spannende"]),
-                    q("*Sie kam lachend herein* significa…", "Entró riéndose.", ["Entró riéndose.", "Entró y después se rió.", "Entró a reírse."]),
+                    q("*Sie kam lachend herein* significa…", "Entró riéndose.", ["Entró riéndose.", "Entró y después se rió.", "Entró a reírse."],
+                      why="*lachend* dice cómo entró: riéndose, las dos cosas a la vez."),
                 ],
             },
             {

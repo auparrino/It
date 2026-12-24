@@ -66,7 +66,8 @@ WEEK = {
                 "warn": "La terminación de adjetivo va **en el participio**, no en los complementos: *die im Park spielend**en** Kinder*. Y el participio va siempre **pegado al sustantivo**: «*die spielenden im Park Kinder*» está mal.",
                 "q": [
                     q("¿Cuál es correcta?", "die im Park spielenden Kinder", ["die im Park spielenden Kinder", "die spielenden im Park Kinder", "die im Park spielend Kinder"]),
-                    q("¿Cuál es el sustantivo en *der um acht Uhr angekommene Zug*?", "Zug", ["Zug", "Uhr", "acht"]),
+                    q("¿Cuál es el sustantivo en *der um acht Uhr angekommene Zug*?", "Zug", ["Zug", "Uhr", "acht"],
+                      why="El artículo, *der*, abre, y su sustantivo está al final del corchete: *Zug*. En el medio va cuándo."),
                 ],
             },
             {
@@ -80,8 +81,10 @@ WEEK = {
                 "warn": "Dentro del corchete puede haber **otros** artículos y sustantivos que te despistan: en *mit dem von der Stadt geplanten Projekt*, el *dem* no va con *Stadt* (eso es *von der Stadt*), sino con *Projekt*. Fijate en el género y el caso: *dem* → masculino o neutro en dativo → *Projekt*.",
                 "tip": "Si leés en voz alta, hacé una pausa mental después del artículo: «*die* … [im letzten Jahr veröffentlichte] … *Studie*».",
                 "q": [
-                    q("En *mit dem von der Stadt geplanten Projekt*, *dem* va con…", "Projekt", ["Projekt", "Stadt", "von"]),
-                    q("*die im letzten Jahr veröffentlichte Studie* es…", "el estudio publicado el año pasado", ["el estudio publicado el año pasado", "el estudio del año pasado que publica", "el último estudio del año"]),
+                    q("En *mit dem von der Stadt geplanten Projekt*, *dem* va con…", "Projekt", ["Projekt", "Stadt", "von"],
+                      why="*von der Stadt* tiene su propio artículo. *dem* quedó suelto y cierra recién con *Projekt*."),
+                    q("*die im letzten Jahr veröffentlichte Studie* es…", "el estudio publicado el año pasado", ["el estudio publicado el año pasado", "el estudio del año pasado que publica", "el último estudio del año"],
+                      why="*im letzten Jahr veröffentlicht* va entre *die* y *Studie*: dice cuándo se publicó. *die letzte Studie* sería el último."),
                 ],
             },
             {
@@ -99,7 +102,8 @@ WEEK = {
                 ],
                 "warn": "El Partizip I no tiene tiempo propio: lo toma de la oración principal. Si la principal está en pasado, la relativa también: *Ich sah die Kinder, die im Park spielten.*",
                 "q": [
-                    q("*die im Büro arbeitenden Kollegen* =", "die Kollegen, die im Büro arbeiten", ["die Kollegen, die im Büro arbeiten", "die Kollegen, die im Büro gearbeitet haben", "die Kollegen, die im Büro gearbeitet werden"]),
+                    q("*die im Büro arbeitenden Kollegen* =", "die Kollegen, die im Büro arbeiten", ["die Kollegen, die im Büro arbeiten", "die Kollegen, die im Büro gearbeitet haben", "die Kollegen, die im Büro gearbeitet werden"],
+                      why="El participio en *-d* es activo y al mismo tiempo: *die im Büro arbeiten*."),
                 ],
             },
             {
@@ -136,7 +140,8 @@ WEEK = {
                 ],
                 "warn": "Acá no hay pasiva: «*der Zug, der angekommen wurde*» no existe. El tren llegó solo: *der angekommen **ist***.",
                 "q": [
-                    q("*die gestern gelandete Maschine* =", "die Maschine, die gestern gelandet ist", ["die Maschine, die gestern gelandet ist", "die Maschine, die gestern gelandet wurde", "die Maschine, die gestern landet"]),
+                    q("*die gestern gelandete Maschine* =", "die Maschine, die gestern gelandet ist", ["die Maschine, die gestern gelandet ist", "die Maschine, die gestern gelandet wurde", "die Maschine, die gestern landet"],
+                      why="*landen* va con *sein*: el avión aterrizó él mismo, *gelandet ist*. No es pasiva."),
                 ],
             },
             {
@@ -167,8 +172,10 @@ WEEK = {
                 "warn": "*laut* (según) no tiene nada que ver con *laut* (fuerte, ruidoso): *laut Angaben* = según datos. Va con genitivo o dativo: *laut des Berichts* / *laut dem Bericht*.",
                 "more": ["En textos formales vas a ver también *zu* + Partizip I: *das zu lösende Problem* = el problema que hay que resolver (*das Problem, das gelöst werden muss*). Lo retomás en la semana 40."],
                 "q": [
-                    q("*die Befragten* son…", "los encuestados", ["los encuestados", "las preguntas", "los que preguntan"]),
-                    q("*einen Rückgang verzeichnen* significa…", "registrar una baja", ["registrar una baja", "registrar un aumento", "volver atrás"]),
+                    q("*die Befragten* son…", "los encuestados", ["los encuestados", "las preguntas", "los que preguntan"],
+                      why="*befragt* es «encuestado», a quien le preguntan: *die Befragten*. Las preguntas son *die Fragen*."),
+                    q("*einen Rückgang verzeichnen* significa…", "registrar una baja", ["registrar una baja", "registrar un aumento", "volver atrás"],
+                      why="*zurückgehen* es bajar: *der Rückgang* es la baja. *verzeichnen* es registrar."),
                 ],
             },
         ],
@@ -243,7 +250,7 @@ WEEK = {
         ty(2, "Pasá al Präteritum, como en una noticia.", "Der Minister ist gestern nach Brüssel geflogen.", "Der Minister flog gestern nach Brüssel.", note="*fliegen – flog – ist geflogen* (ie → o)."),
         ty(2, "Pasá al Präteritum, como en una noticia.", "Die Partei hat die Wahl verloren.", "Die Partei verlor die Wahl.", note="*verlieren – verlor – verloren*."),
         ty(2, "Pasá al Präteritum, como en una noticia.", "Der Präsident hat lange mit den Journalisten gesprochen.", "Der Präsident sprach lange mit den Journalisten.", note="*sprechen – sprach – gesprochen* (e → a)."),
-        ch(2, "Elegí el Präteritum.", "Der Unfall ___ sich gegen 8 Uhr. (ereignen, regular)", "ereignete", ["ereignete", "ereignet", "ereignte"], "Regular con raíz en *-n* tras consonante: lleva *e* de apoyo, *ereignete*, como *öffnete*."),
+        ch(2, "Elegí el Präteritum.", "Der Unfall ___ sich gegen 8 Uhr. (ereignen, regular)", "ereignete", ["ereignete", "ereignet", "ereigneten"], "Regular con raíz en *-n* tras consonante: lleva *e* de apoyo, *ereignete*, como *öffnete*."),
         cz(2, "Escribí el Präteritum de *bringen*.", "Ein Hubschrauber ___ die Verletzten ins Krankenhaus.", "brachte", note="Mixto: *bringen – brachte – gebracht*. Cambia la vocal **y** lleva *-te*."),
         # parte 1 — repaso: relativo en genitivo y con preposición (semanas 24 y 26)
         ch(1, "Elegí el relativo.", "Die Autorin, ___ Roman gerade verfilmt wird, lebt in Wien.", "deren", ["deren", "dessen", "die"], "«cuya novela»: el dueño es *die Autorin* → *deren*, aunque *Roman* sea masculino."),

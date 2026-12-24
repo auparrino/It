@@ -272,7 +272,7 @@ W = 24
 DESDE = ("*desde que* tiene dos caras: con subjuntivo es condición («siempre que, con tal de "
          "que»); con indicativo es tiempo («desde que»). ")
 ch(W, 1, "«Podés ir, siempre que vuelvas temprano.» Pode ir, desde que ___ cedo.",
-   ["volte", "volta", "volva"], "volte",
+   ["volte", "volta", "voltar"], "volte",
    DESDE + "Acá es condición: subjuntivo, *volte*. «Volva» es el calco de «vuelvas».", T_DESDE)
 ch(W, 1, "«Desde que llegué, no para de llover.» Desde que ___, só chove.",
    ["cheguei", "chegue", "chego"], "cheguei",

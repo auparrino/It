@@ -53,8 +53,10 @@ WEEK = {
                 "warn": "El castellano formal también nominaliza («tras el análisis de las muestras»), pero el alemán lo lleva mucho más lejos. No es un error de estilo: en un informe, escribir todo con subordinadas suena a charla.",
                 "tip": "Para **entender** una frase nominal, preguntate: ¿qué verbo hay escondido en el sustantivo? ¿Quién hace qué? Y armá mentalmente la oración verbal.",
                 "q": [
-                    q("¿Cuál está en estilo nominal?", "Nach der Auswertung der Daten …", ["Nach der Auswertung der Daten …", "Nachdem wir die Daten ausgewertet hatten, …", "Wir werten die Daten aus, dann …"]),
-                    q("¿Dónde es más típico el estilo nominal?", "en un informe técnico", ["en un informe técnico", "en un chat con amigos", "en una charla en un bar"]),
+                    q("¿Cuál está en estilo nominal?", "Nach der Auswertung der Daten …", ["Nach der Auswertung der Daten …", "Nachdem wir die Daten ausgewertet hatten, …", "Wir werten die Daten aus, dann …"],
+                      why="La acción es un sustantivo, *die Auswertung*, y no hay ningún verbo conjugado."),
+                    q("¿Dónde es más típico el estilo nominal?", "en un informe técnico", ["en un informe técnico", "en un chat con amigos", "en una charla en un bar"],
+                      why="El estilo nominal es de lo escrito y técnico. Con amigos se cuenta con verbos."),
                 ],
             },
             {
@@ -78,8 +80,10 @@ WEEK = {
                     "La semana que viene vas a ver en detalle los sufijos *-ung, -heit, -keit, -schaft*.",
                 ],
                 "q": [
-                    q("¿Qué artículo lleva *Forschen*?", "das", ["das", "die", "der"]),
-                    q("El sustantivo de *ansteigen* es…", "der Anstieg", ["der Anstieg", "die Ansteigung", "das Anstieg"]),
+                    q("¿Qué artículo lleva *Forschen*?", "das", ["das", "die", "der"],
+                      why="Un infinitivo hecho sustantivo es siempre neutro: *das Forschen*, el investigar."),
+                    q("El sustantivo de *ansteigen* es…", "der Anstieg", ["der Anstieg", "die Steigung", "das Anstieg"],
+                      why="Es la raíz del verbo sin nada, y esos sustantivos son masculinos: *der Anstieg*. *die Steigung* es la pendiente."),
                 ],
             },
             {
@@ -100,8 +104,10 @@ WEEK = {
                 "warn": "En castellano todo va con «de»: «el descubrimiento del virus de los investigadores» es ambiguo. En alemán, el genitivo es para el objeto y el agente va con *durch*. Y un plural sin artículo no puede ir en genitivo solo: *die Produktion von Autos*, no «die Produktion Autos».",
                 "tip": "Un pronombre sujeto se vuelve posesivo: *er forscht → seine Forschung*, *sie entscheiden → ihre Entscheidung*.",
                 "q": [
-                    q("*Man löst das Problem* →", "die Lösung des Problems", ["die Lösung des Problems", "die Lösung das Problem", "die Lösung dem Problem"]),
-                    q("*Man testet Medikamente* →", "das Testen von Medikamenten", ["das Testen von Medikamenten", "das Testen Medikamente", "das Testen der Medikamenten"]),
+                    q("*Man löst das Problem* →", "die Lösung des Problems", ["die Lösung des Problems", "die Lösung das Problem", "die Lösung dem Problem"],
+                      why="El objeto del verbo pasa a genitivo: *des Problems*, con *-s*."),
+                    q("*Man testet Medikamente* →", "das Testen von Medikamenten", ["das Testen von Medikamenten", "das Testen Medikamente", "das Testen der Medikamenten"],
+                      why="Un plural sin artículo no puede mostrar el genitivo: va con *von*, *von Medikamenten*."),
                 ],
             },
             {
@@ -138,7 +144,8 @@ WEEK = {
                 "warn": "*bei* no es solo «en lo de»: en estilo nominal es nuestro «al» + infinitivo: «al limpiar» = *bei der Reinigung*. Y *nach* + sustantivo es «después de / tras»: *nach dem Essen*.",
                 "tip": "Con *vor* y *nach*, a veces el artículo desaparece en el estilo técnico: *vor Beginn des Versuchs*, *nach Ende der Messung*.",
                 "q": [
-                    q("*Nachdem die Daten ausgewertet waren* → ___ der Auswertung der Daten", "Nach", ["Nach", "Vor", "Bei"]),
+                    q("*Nachdem die Daten ausgewertet waren* → ___ der Auswertung der Daten", "Nach", ["Nach", "Vor", "Bei"],
+                      why="*Nachdem* + verbo pasa a *nach* + sustantivo. *Bei* es para lo que pasa a la vez."),
                     q("*Wenn man das Gerät benutzt* → ___ der Benutzung des Geräts", "Bei", ["Bei", "Seit", "Nach"]),
                 ],
             },
@@ -162,7 +169,8 @@ WEEK = {
                 "warn": "*zum* va con sustantivos masculinos y neutros (*zum Schutz, zum Testen*); *zur*, con femeninos (*zur Einsparung, zur Lösung*). Fijate en el género del sustantivo, no en el verbo.",
                 "q": [
                     q("*Obwohl die Ergebnisse gut sind* → ___ der guten Ergebnisse", "Trotz", ["Trotz", "Wegen", "Während"]),
-                    q("*Um das Problem zu lösen* → ___ Lösung des Problems", "Zur", ["Zur", "Zum", "Beim"]),
+                    q("*Um das Problem zu lösen* → ___ Lösung des Problems", "Zur", ["Zur", "Zum", "Beim"],
+                      why="*um … zu* pasa a *zu* + sustantivo, y *die Lösung* es femenina: *zur Lösung*."),
                 ],
             },
             {
@@ -177,7 +185,8 @@ WEEK = {
                 "tip": "Los *Nomen-Verb-Verbindungen* de la semana 32 son primos del estilo nominal: *zur Verfügung stellen* en vez de *geben*, *eine Entscheidung treffen* en vez de *entscheiden*.",
                 "q": [
                     q("*Bei steigender Temperatur* = …", "Wenn die Temperatur steigt", ["Wenn die Temperatur steigt", "Obwohl die Temperatur steigt", "Bevor die Temperatur steigt"]),
-                    q("*Durch die Analyse der Daten* = …", "Indem man die Daten analysiert", ["Indem man die Daten analysiert", "Obwohl man die Daten analysiert", "Nachdem man die Daten analysiert"]),
+                    q("*Durch die Analyse der Daten* = …", "Indem man die Daten analysiert", ["Indem man die Daten analysiert", "Obwohl man die Daten analysiert", "Nachdem man die Daten analysiert"],
+                      why="*durch* dice con qué medio, y con un verbo eso es *indem*. *obwohl* sería «aunque»."),
                 ],
             },
         ],
@@ -203,11 +212,11 @@ WEEK = {
     "items": [
         # parte 0 — del verbo al sustantivo
         ch(0, "Elegí el sustantivo.", "lösen →", "die Lösung", ["die Lösung", "die Löse", "das Lösung"], "*-ung* + femenino: *die Lösung*."),
-        ch(0, "Elegí el sustantivo.", "ansteigen →", "der Anstieg", ["der Anstieg", "die Ansteigung", "das Anstieg"], "Sustantivo de raíz, masculino y con cambio vocálico: *der Anstieg*."),
+        ch(0, "Elegí el sustantivo.", "ansteigen →", "der Anstieg", ["der Anstieg", "die Steigung", "das Anstieg"], "Sustantivo de raíz, masculino y con cambio vocálico: *der Anstieg*."),
         ch(0, "Elegí el artículo.", "___ Untersuchung", "die", ["die", "der", "das"], "Los sustantivos con el sufijo *-ung* (verbo + *-ung*) son femeninos (ojo: *der Sprung, der Schwung* no llevan sufijo)."),
         ch(0, "Elegí el artículo.", "___ Lesen ist anstrengend.", "das", ["das", "die", "der"], "Infinitivo sustantivado: siempre neutro."),
-        ch(0, "Elegí el sustantivo.", "verbrauchen →", "der Verbrauch", ["der Verbrauch", "die Verbrauchung", "die Verbrauche"], "Sustantivo de raíz: *der Verbrauch*."),
-        ch(0, "Elegí el sustantivo.", "analysieren →", "die Analyse", ["die Analyse", "die Analysierung", "die Analysation"], "*die Analyse*; «Analysierung» no se usa."),
+        ch(0, "Elegí el sustantivo.", "verbrauchen →", "der Verbrauch", ["der Verbrauch", "der Verbraucher", "das Verbrauch"], "Sustantivo de raíz: *der Verbrauch*."),
+        ch(0, "Elegí el sustantivo.", "analysieren →", "die Analyse", ["die Analyse", "die Analytik", "das Analyse"], "*die Analyse*, femenina. *die Analytik* es la disciplina o el método."),
         ch(0, "¿Cuál está en estilo nominal?", "(Después de evaluar los datos …)", "Nach der Auswertung der Daten …", ["Nach der Auswertung der Daten …", "Nachdem wir die Daten ausgewertet hatten, …", "Wir haben die Daten ausgewertet und …"], "Preposición + sustantivo + genitivo: estilo nominal."),
         ty(0, "Escribí el sustantivo de *entwickeln* (no el infinitivo sustantivado), con artículo.", "entwickeln →", "die Entwicklung", note="*-ung*, femenino. " + MAY),
         ty(0, "Escribí el sustantivo de *entdecken* (no el infinitivo sustantivado), con artículo.", "entdecken →", "die Entdeckung", note="*-ung*, femenino. " + MAY),

@@ -42,7 +42,7 @@
       ["A maioria dos espectadores prefere legendas no registro formal.", "não se diz"]
     ],
     "hunt": {
-      "label": "Toque nas formas típicas do português falado no Brasil (né, tá, tô, cadê, a gente, pra, pro, tamo)",
+      "label": "Toque nas formas típicas do português falado no Brasil", "neutral": ["tipo", "assim", "sabe"],
       "targets": ["né", "tá", "tô", "cadê", "gente", "pra", "pro", "tamo"]
     }
   },

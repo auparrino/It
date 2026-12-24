@@ -36,8 +36,10 @@ WEEK = {
                 ],
                 "warn": "En castellano el adjetivo suele ir **después**: «el pulóver azul». En alemán va siempre **antes** del sustantivo: *der blaue Pullover*, nunca «der Pullover blaue».",
                 "q": [
-                    q("¿Qué oración es correcta?", "Ich kaufe den blauen Pullover.", ["Ich kaufe den blauen Pullover.", "Ich kaufe den Pullover blauen.", "Ich kaufe den blau Pullover."]),
-                    q("En *Die Jacke ist teuer*, ¿*teuer* lleva terminación?", "No: va después del verbo", ["No: va después del verbo", "Sí: -e", "Sí: -en"]),
+                    q("¿Qué oración es correcta?", "Ich kaufe den blauen Pullover.", ["Ich kaufe den blauen Pullover.", "Ich kaufe den Pullover blauen.", "Ich kaufe den blau Pullover."],
+                      why="Delante del sustantivo el adjetivo lleva terminación, y con *den* es *-en*: *den blauen Pullover*."),
+                    q("En *Die Jacke ist teuer*, ¿*teuer* lleva terminación?", "No: va después del verbo", ["No: va después del verbo", "Sí: -e", "Sí: -en"],
+                      why="Después de *sein* el adjetivo queda pelado: *teuer*. La terminación es solo delante del sustantivo."),
                 ],
             },
             {
@@ -57,7 +59,8 @@ WEEK = {
                 "tip": "Si el artículo cambió respecto del nominativo (*der → den*), el adjetivo también: *-en*.",
                 "q": [
                     q("Completá: *Ich kaufe den schwarz___ Mantel.*", "-en", ["-en", "-e", "-er"]),
-                    q("Completá: *Das neu___ Kleid ist schön.*", "-e", ["-e", "-en", "-es"]),
+                    q("Completá: *Das neu___ Kleid ist schön.*", "-e", ["-e", "-en", "-es"],
+                      why="*das Kleid* es el sujeto y el artículo ya muestra el género: alcanza con *-e*, *das neue Kleid*."),
                 ],
             },
             {
@@ -78,8 +81,10 @@ WEEK = {
                 "tip": "Ante la duda, *-en* es la apuesta más segura: sale en once de los dieciséis casilleros.",
                 "more": ["*teuer* y *dunkel* pierden la *e* al declinarse: *die teuren Schuhe, der dunkle Mantel*."],
                 "q": [
-                    q("Completá: *mit dem schwarz___ Mantel*", "-en", ["-en", "-e", "-em"]),
-                    q("Completá: *Die rot___ Schuhe sind teuer.*", "-en", ["-en", "-e", "-es"]),
+                    q("Completá: *mit dem schwarz___ Mantel*", "-en", ["-en", "-e", "-em"],
+                      why="*dem* es dativo, y en dativo el adjetivo siempre termina en *-en*. La *-m* ya la lleva el artículo."),
+                    q("Completá: *Die rot___ Schuhe sind teuer.*", "-en", ["-en", "-e", "-es"],
+                      why="*Schuhe* es plural: después de *die* plural va *-en*. Con *-e* sería una sola cosa, *die rote Jacke*."),
                 ],
             },
             {
@@ -101,8 +106,10 @@ WEEK = {
                 "tip": "Mirá la última letra del artículo: *der → dieser, die → diese, das → dieses, den → diesen, dem → diesem*.",
                 "more": ["*welcher* pregunta **cuál** dentro de un grupo concreto (*Welcher Pullover, der blaue oder der graue?*). *Was für ein…?* pregunta **qué tipo, qué clase**: *Was für eine Jacke suchst du? – Eine Regenjacke.* Ahí *ein* se declina según el verbo (*Was für einen Mantel suchen Sie?*): *für* no decide nada. En plural va sin *ein*: *Was für Schuhe?*"],
                 "q": [
-                    q("Completá: *___ Jacke nimmst du?*", "Welche", ["Welche", "Welcher", "Welches"]),
-                    q("Completá: *Ich kaufe dies___ Mantel.*", "-en", ["-en", "-er", "-es"]),
+                    q("Completá: *___ Jacke nimmst du?*", "Welche", ["Welche", "Welcher", "Welches"],
+                      why="*Jacke* es femenina: *welche*, como *die*. *welcher* es como *der*, y *welches*, como *das*."),
+                    q("Completá: *Ich kaufe dies___ Mantel.*", "-en", ["-en", "-er", "-es"],
+                      why="*der Mantel* es lo que comprás, acusativo: *diesen*, como *den*. *dieser* sería el sujeto."),
                 ],
             },
             {
@@ -116,8 +123,10 @@ WEEK = {
                 ],
                 "warn": "«el azul» en castellano no cambia; en alemán el caso sigue mandando: *Der blaue gefällt mir* (sujeto) / *Ich nehme den blauen* (objeto).",
                 "q": [
-                    q("*Welchen Rock kaufst du?* – (la corta)", "Den kurzen.", ["Den kurzen.", "Der kurze.", "Den kurze."]),
-                    q("*Welche Schuhe?* – (los negros)", "Die schwarzen.", ["Die schwarzen.", "Die schwarze.", "Den schwarzen."]),
+                    q("*Welchen Rock kaufst du?* – (la corta)", "Den kurzen.", ["Den kurzen.", "Der kurze.", "Den kurze."],
+                      why="El *Rock* sigue siendo el objeto, aunque no se diga: *den kurzen*. *der kurze* sería el sujeto."),
+                    q("*Welche Schuhe?* – (los negros)", "Die schwarzen.", ["Die schwarzen.", "Die schwarze.", "Den schwarzen."],
+                      why="Los zapatos son plural: *die schwarzen*. *die schwarze* sería una sola cosa, femenina."),
                 ],
             },
             {
@@ -141,8 +150,10 @@ WEEK = {
                     "*lila* y *rosa*, en el alemán estándar, no se declinan: *das rosa Kleid*.",
                 ],
                 "q": [
-                    q("¿Cómo se dice «la pollera»?", "der Rock", ["der Rock", "die Rock", "das Rock"]),
-                    q("«un pantalón» es…", "eine Hose", ["eine Hose", "ein Hose", "eine Hosen"]),
+                    q("¿Cómo se dice «la pollera»?", "der Rock", ["der Rock", "die Rock", "das Rock"],
+                      why="La pollera es masculina en alemán: *der Rock*. El género castellano acá engaña."),
+                    q("«un pantalón» es…", "eine Hose", ["eine Hose", "ein Hose", "eine Hosen"],
+                      why="*die Hose* es femenina y singular, aunque tenga dos piernas: *eine Hose*."),
                 ],
             },
             {
@@ -160,8 +171,10 @@ WEEK = {
                 "warn": "*zu* delante de un adjetivo es «demasiado»: *zu teuer, zu groß*. No lo confundas con *sehr* (muy): *sehr schön* es un elogio; *zu klein*, un problema.",
                 "tip": "*passen* = el talle; *stehen* = cómo te queda. Una campera puede *passen* y no *stehen*.",
                 "q": [
-                    q("«Me queda chico»:", "Das ist mir zu klein.", ["Das ist mir zu klein.", "Das ist mir sehr klein.", "Das bleibt mir klein."]),
-                    q("«¿Me puedo probar el vestido?»", "Kann ich das Kleid anprobieren?", ["Kann ich das Kleid anprobieren?", "Kann ich das Kleid probieren an?", "Kann ich anprobieren das Kleid?"]),
+                    q("«Me queda chico»:", "Das ist mir zu klein.", ["Das ist mir zu klein.", "Das ist mir sehr klein.", "Das bleibt mir klein."],
+                      why="«Me queda chico» es *zu klein*, demasiado chico para mí. *sehr* solo dice «muy», y *bleiben* es quedarse en un lugar."),
+                    q("«¿Me puedo probar el vestido?»", "Kann ich das Kleid anprobieren?", ["Kann ich das Kleid anprobieren?", "Kann ich das Kleid probieren an?", "Kann ich anprobieren das Kleid?"],
+                      why="Con *kann*, el verbo va entero y al final: *anprobieren*. No se parte ni se adelanta."),
                 ],
             },
             {
@@ -183,9 +196,12 @@ WEEK = {
                 "tip": "Con personas suena coloquial y a veces un poco despectivo (*Der da?* = ¿ese?). Para hablar con respeto de alguien, mejor *er / sie*.",
                 "more": ["Estas mismas formas, con *denen* incluido, vuelven en la semana 24 como pronombres relativos: *der Film, den ich gesehen habe*."],
                 "q": [
-                    q("*Wie findest du den Rock? – ___ finde ich zu kurz.*", "Den", ["Den", "Der", "Das"]),
-                    q("*Die Schuhe? ___ sind zu teuer.*", "Die", ["Die", "Denen", "Das"]),
-                    q("*Die Kollegen? Mit ___ arbeite ich gern.*", "denen", ["denen", "den", "die"]),
+                    q("*Wie findest du den Rock? – ___ finde ich zu kurz.*", "Den", ["Den", "Der", "Das"],
+                      why="*der Rock* es lo que encuentro corto: objeto, *den*. Con *der* sería el sujeto."),
+                    q("*Die Schuhe? ___ sind zu teuer.*", "Die", ["Die", "Denen", "Das"],
+                      why="Los zapatos son el sujeto, en plural: *die*. *denen* es dativo."),
+                    q("*Die Kollegen? Mit ___ arbeite ich gern.*", "denen", ["denen", "den", "die"],
+                      why="*mit* pide dativo, y el *den* plural, solo, se alarga: *denen*."),
                 ],
             },
         ],

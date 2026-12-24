@@ -50,14 +50,14 @@ Am Abend gehen sie ins Gasthaus oder ins Café. Die Demokraten gehen in den «De
             "questions": [
                 ["¿Por qué el parlamento va a la Paulskirche?", ["porque hay mucho lugar", "porque ahí vive el presidente", "porque es una orden del rey"], "porque hay mucho lugar"],
                 ["¿Qué tapa el cuadro de Germania?", ["el órgano", "el altar", "la mesa del presidente"], "el órgano"],
-                ["¿De dónde sacan su nombre los grupos políticos?", ["del café o la fonda donde se juntan", "de sus ciudades", "de sus líderes"], "del café o la fonda donde se juntan"],
+                ["¿Qué hace que ese parlamento se termine pronto?", ["el rey de Prusia no acepta la corona", "los demócratas se van a su casa", "los soldados entran en la iglesia"], "el rey de Prusia no acepta la corona"],
             ],
             "vf": [
                 ["Die Konservativen sitzen in der Kirche links.", "falsch"],
                 ["Das Bild hängt über dem Tisch.", "richtig"],
                 ["Der Präsident kommt aus Berlin.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá las preposiciones de dos casos, solas o pegadas al artículo (in, ins, im, am, auf, über, vor, hinter)",
+            "hunt": {"label": "Tocá las preposiciones de dos casos, solas o pegadas al artículo",
                      "targets": ["in", "ins", "im", "am", "auf", "über", "vor", "hinter"]},
         },
     ],
@@ -89,7 +89,7 @@ Welchen Pullover trägst du heute? Und wer hat diese Farbe gewählt: du oder die
             },
             "questions": [
                 ["¿Por qué Simmel no tiene sueldo?", ["porque a sus colegas no les gusta que sea de familia judía", "porque nadie va a sus clases", "porque escribe sobre la moda"], "porque a sus colegas no les gusta que sea de familia judía"],
-                ["¿Qué hace la señora rica cuando la vecina se viste igual?", ["busca otra moda", "le presta los zapatos", "vuelve a usar el sobretodo viejo"], "busca otra moda"],
+                ["¿Qué dice Simmel de la pollera angosta y de la ancha?", ["que nadie las elige por lo cómodas o prácticas", "que la angosta es más cómoda", "que la ancha dura más tiempo"], "que nadie las elige por lo cómodas o prácticas"],
                 ["¿Por qué el hombre del sobretodo viejo tampoco es libre?", ["porque mira la moda para hacer lo contrario", "porque no tiene plata", "porque su mujer le elige la ropa"], "porque mira la moda para hacer lo contrario"],
             ],
             "vf": [
@@ -128,7 +128,7 @@ Die Königin heißt Katharina. Sie ist jünger als der König und kennt die mäc
                 "familien": "familias", "leben": "vida", "leute": "gente", "tieren": "animales", "fast": "casi",
             },
             "questions": [
-                ["¿Por qué en 1816 casi no hay verano en Europa?", ["por la ceniza y los gases de un volcán", "por una guerra", "por un invierno muy largo en Rusia"], "por la ceniza y los gases de un volcán"],
+                ["¿Qué comen los más pobres en Württemberg?", ["pan con paja, y pasto", "carne de los animales premiados", "fruta que llega de Rusia"], "pan con paja, y pasto"],
                 ["¿Qué hace la reina Katharina?", ["organiza sopa y trabajo para los pobres", "se va a América con los campesinos", "funda el Oktoberfest de Múnich"], "organiza sopa y trabajo para los pobres"],
                 ["¿Quién recibe un premio en la fiesta de Cannstatt?", ["los campesinos con los animales más lindos", "las familias más pobres", "los mejores estudiantes"], "los campesinos con los animales más lindos"],
             ],
@@ -175,7 +175,7 @@ Heute sagt jeder Arzt: Fühlst du dich krank? Dann ruh dich aus, und wasch dir d
                 ["1848 sterben in der ersten Klinik mehr Mütter als 1846.", "falsch"],
                 ["Semmelweis hat drei Kinder.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá los pronombres reflexivos (sich, dich, dir)",
+            "hunt": {"label": "Tocá los pronombres reflexivos",
                      "targets": ["sich", "dich", "dir"]},
         },
     ],
@@ -207,7 +207,7 @@ Und was meinst du? Hat man recht, wenn der Saal voll ist?
             },
             "questions": [
                 ["¿Qué horario elige Schopenhauer para sus clases?", ["el mismo que Hegel", "uno bien temprano", "uno en que Hegel no está"], "el mismo que Hegel"],
-                ["¿Qué pasa en el invierno?", ["no hay clase porque van muy pocos", "Hegel va a escucharlo", "la sala se llena"], "no hay clase porque van muy pocos"],
+                ["¿Qué espera Schopenhauer al elegir ese horario?", ["que los comparen y lo elijan a él", "que Hegel se vaya de Berlín", "que la universidad le pague más"], "que los comparen y lo elijan a él"],
                 ["¿Qué critica Schopenhauer de muchos profesores?", ["que viven de la filosofía y no para la filosofía", "que escriben libros gordos", "que son demasiado viejos"], "que viven de la filosofía y no para la filosofía"],
             ],
             "vf": [
@@ -215,7 +215,7 @@ Und was meinst du? Hat man recht, wenn der Saal voll ist?
                 ["1820 kaufen viele Studenten das Buch von Schopenhauer.", "falsch"],
                 ["Hegel findet, dass Schopenhauer recht hat.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá las conjunciones wenn, dass, weil y denn",
+            "hunt": {"label": "Tocá las conjunciones que dicen «que», «si» o «cuando», y «porque»",
                      "targets": ["wenn", "dass", "weil", "denn"]},
         },
     ],
@@ -285,7 +285,7 @@ Ganz Deutschland lacht. Ohne Uniform ist Voigt niemand, mit Uniform kann er alle
                 "fabrik": "fábrica", "polizei": "policía", "kasse": "caja", "lacht": "se ríe", "lässt": "(lässt ihn frei: lo deja libre)", "kaiser": "emperador", "bronze": "bronce",
             },
             "questions": [
-                ["¿Por qué los soldados le hacen caso a Voigt?", ["porque tiene puesto un uniforme", "porque lo conocen", "porque les paga"], "porque tiene puesto un uniforme"],
+                ["¿Por qué Voigt ya no puede vivir con su hermana?", ["porque la policía se lo prohibió", "porque ella lo echó", "porque la fábrica cerró"], "porque la policía se lo prohibió"],
                 ["¿Qué dice Voigt cuando lo encuentra la policía?", ["que solo buscaba un pasaporte", "que la plata era suya", "que es capitán de verdad"], "que solo buscaba un pasaporte"],
                 ["¿Por qué no le creen los jueces?", ["en esa municipalidad no se dan pasaportes", "él ya tenía pasaporte", "los soldados lo contaron todo"], "en esa municipalidad no se dan pasaportes"],
             ],
@@ -294,7 +294,7 @@ Ganz Deutschland lacht. Ohne Uniform ist Voigt niemand, mit Uniform kann er alle
                 ["Voigt wohnt bei seiner Schwester.", "richtig"],
                 ["Der Bürgermeister bekommt einen Brief von Voigt.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá las preposiciones que siempre van con el mismo caso (für, ohne, gegen, durch; seit, nach, bei, von, aus, mit, zur)",
+            "hunt": {"label": "Tocá las preposiciones que piden siempre el mismo caso, solas o pegadas al artículo (las de dónde / adónde no)",
                      "targets": ["für", "ohne", "gegen", "durch", "seit", "nach", "bei", "von", "aus", "mit", "zur"]},
         },
     ],
@@ -325,7 +325,7 @@ Damals saßen 37 Frauen im Parlament. Heute lacht niemand mehr, wenn eine Frau i
             "questions": [
                 ["¿Qué no podían hacer las mujeres en Prusia cuando Marie era chica?", ["entrar en un partido", "trabajar en una fábrica", "ir a la escuela"], "entrar en un partido"],
                 ["¿Qué pasa cuando ella empieza su discurso?", ["muchos se ríen", "todos aplauden", "el presidente la interrumpe"], "muchos se ríen"],
-                ["¿Por qué las mujeres no tenían que agradecerle al gobierno?", ["votar no era un regalo, era lo que correspondía", "el gobierno estaba en contra", "ya votaban desde 1908"], "votar no era un regalo, era lo que correspondía"],
+                ["¿Qué hizo Marie Juchacz en 1908?", ["entró en un partido", "votó por primera vez", "habló en el parlamento"], "entró en un partido"],
             ],
             "vf": [
                 ["Marie Juchacz ging mit ihren Kindern nach Berlin.", "richtig"],
@@ -361,7 +361,7 @@ Die Forscher standen auch mit einer Uhr hinter einem Fenster und achteten auf di
                 "forscher": "investigadores", "trugen": "llevaban puesto", "dorfstraße": "calle del pueblo", "achteten": "(achten auf: prestar atención a, observar)", "erschien": "salió, se publicó", "form": "forma",
             },
             "questions": [
-                ["¿Qué pasó con la biblioteca cuando la gente tuvo más tiempo?", ["se llevaban la mitad de los libros que antes", "se llenó de lectores", "cerró porque era cara"], "se llevaban la mitad de los libros que antes"],
+                ["¿A cuánta gente del pueblo le faltaba el trabajo?", ["a la mayoría de las familias", "a la mitad de los hombres", "solo a las mujeres"], "a la mayoría de las familias"],
                 ["¿Por qué las mujeres caminaban más rápido?", ["en casa las esperaba mucho trabajo", "tenían reloj", "no querían hablar con los investigadores"], "en casa las esperaba mucho trabajo"],
                 ["¿Qué muestra lo de los relojes?", ["que para muchos hombres la hora ya no importaba", "que los relojes eran caros", "que los hombres eran puntuales"], "que para muchos hombres la hora ya no importaba"],
             ],
@@ -395,7 +395,7 @@ Er arbeitet als Gärtner und plant mit einem Freund ein Haus für seine Schweste
                 "gärtner": "jardinero", "löst": "resuelve", "verändern": "cambiar", "reichsten": "más ricos", "nun": "ahora", "selbst": "él mismo", "wieder": "de nuevo (nie wieder: nunca más)", "ungeduldig": "impaciente", "manchmal": "a veces",
             },
             "questions": [
-                ["¿Qué hace Wittgenstein con su herencia?", ["se la da a sus hermanos", "compra una escuela", "la pierde en la guerra"], "se la da a sus hermanos"],
+                ["¿Por qué deja de ser maestro?", ["le pegó a un chico, que se desmayó", "le ofrecieron un puesto en Cambridge", "el pueblo se quedó sin escuela"], "le pegó a un chico, que se desmayó"],
                 ["¿Para qué hace un diccionario con los chicos?", ["para que escriban mejor", "para ganar plata", "para volver a Cambridge"], "para que escriban mejor"],
                 ["¿Por qué vuelve a la filosofía?", ["entiende que su libro no resuelve todos los problemas", "su hermana se lo pide", "necesita un sueldo"], "entiende que su libro no resuelve todos los problemas"],
             ],
@@ -404,7 +404,7 @@ Er arbeitet als Gärtner und plant mit einem Freund ein Haus für seine Schweste
                 ["1929 geht Wittgenstein nach Cambridge zurück.", "richtig"],
                 ["Die Kinder in Trattenbach lernen mit Wittgenstein Englisch.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá las formas de werden y las palabritas um, zu y damit",
+            "hunt": {"label": "Tocá las formas de werden y las palabritas que dicen «para» o van delante de un infinitivo",
                      "targets": ["wird", "werden", "um", "zu", "damit"]},
         },
     ],
@@ -467,7 +467,7 @@ Die Frage ist wie eine Prüfung. Wenn alles zurückkommen würde, hätte jede kl
                 "schöneres": "más lindo", "prüfung": "prueba, examen", "entscheidung": "decisión", "gewicht": "peso", "streit": "pelea",
             },
             "questions": [
-                ["¿Qué diría el demonio?", ["que vas a vivir la misma vida infinitas veces", "que vas a morir mañana", "que podés elegir otra vida"], "que vas a vivir la misma vida infinitas veces"],
+                ["¿Dónde se le ocurrió la idea a Nietzsche?", ["caminando junto a un lago, en la montaña", "en la cama, una noche de fiebre", "leyendo un libro sobre demonios"], "caminando junto a un lago, en la montaña"],
                 ["¿Por qué era difícil para Nietzsche decir que sí?", ["también volverían sus dolores de cabeza", "le tenía miedo a la noche", "quería una vida distinta en la ciudad"], "también volverían sus dolores de cabeza"],
                 ["¿Para qué sirve la pregunta?", ["para ver cuánto pesa cada decisión", "para adivinar el futuro", "para dormir mejor"], "para ver cuánto pesa cada decisión"],
             ],
@@ -476,7 +476,7 @@ Die Frage ist wie eine Prüfung. Wenn alles zurückkommen würde, hätte jede kl
                 ["Nietzsche war oft krank.", "richtig"],
                 ["Nietzsche hätte gern ein Haus am See.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá las formas del Konjunktiv II (würde, wäre, hätte, könnte, sollte…)",
+            "hunt": {"label": "Tocá las formas del Konjunktiv II: lo imaginado, no lo que pasó",
                      "targets": ["wäre", "würde", "würden", "würdest", "könntest", "hätte", "solltest"]},
         },
     ],
@@ -513,7 +513,7 @@ Die Regierung kam zurück, aber eine Frage blieb offen: ob die Republik ihrer ei
                 ["Die Regierung ging zuerst nach Dresden.", "richtig"],
                 ["Kapp fragte in Schweden, ob er dort Arbeit finden könnte.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá wegen, trotz y während, el artículo des y las palabras que abren una pregunta indirecta (ob, wie)",
+            "hunt": {"label": "Tocá las preposiciones de genitivo, el artículo des y las palabras que abren una pregunta indirecta",
                      "targets": ["wegen", "trotz", "während", "des", "ob", "wie"]},
         },
     ],

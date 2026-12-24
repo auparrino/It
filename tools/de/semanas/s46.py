@@ -51,7 +51,8 @@ WEEK = {
                 "tip": "Escuchá una serie o un podcast en alemán prestando atención solo a estas palabritas: aparecen en casi cada oración.",
                 "q": [
                     q("¿Dónde va una partícula modal?", "en el campo medio, después del verbo conjugado", ["en el campo medio, después del verbo conjugado", "siempre en la posición 1", "al final, después de todo"]),
-                    q("*Was ist denn los?* suena…", "interesado o preocupado", ["interesado o preocupado", "más formal", "más distante y frío"]),
+                    q("*Was ist denn los?* suena…", "interesado o preocupado", ["interesado o preocupado", "más formal", "más distante y frío"],
+                      why="*denn* en una pregunta muestra interés: «¿qué pasa?». No la hace ni formal ni fría."),
                 ],
             },
             {
@@ -74,7 +75,8 @@ WEEK = {
                 "tip": "Nuestro «¡pero si…!» de queja (*¡Pero si te lo dije!*) es casi siempre *doch*: *Ich habe es dir doch gesagt!*",
                 "q": [
                     q("«¡Pero si te lo dije ayer!»", "Ich habe es dir doch gestern gesagt!", ["Ich habe es dir doch gestern gesagt!", "Ich habe es dir ja gestern nicht gesagt!", "Ich habe doch es dir gestern gesagt!"]),
-                    q("*Du bist ja ganz blass!* expresa…", "sorpresa", ["sorpresa", "un reproche", "una suposición"]),
+                    q("*Du bist ja ganz blass!* expresa…", "sorpresa", ["sorpresa", "un reproche", "una suposición"],
+                      why="*ja* en una exclamación es «¡pero mirá!»: recién lo notaste. No reprocha nada."),
                 ],
             },
             {
@@ -123,8 +125,10 @@ WEEK = {
                 "warn": "*Er ist schon da* (tiempo) = ya está acá. *Das wird schon* (partícula) = va a salir bien. Y *wohl* no es «bien» (eso es *gut*): *Er ist wohl zu Hause* = probablemente está en casa.",
                 "tip": "*wohl* se parece a los modales de suposición de la semana 37: *Er ist wohl krank* ≈ *Er dürfte krank sein*.",
                 "q": [
-                    q("*Er ist wohl müde.* significa…", "Seguramente está cansado.", ["Seguramente está cansado.", "Está bien cansado.", "Ya está cansado."]),
-                    q("Tu amigo está nervioso por un examen. Le decís…", "Das schaffst du schon!", ["Das schaffst du schon!", "Das schaffst du halt!", "Das schaffst du etwa!"]),
+                    q("*Er ist wohl müde.* significa…", "Seguramente está cansado.", ["Seguramente está cansado.", "Está bien cansado.", "Ya está cansado."],
+                      why="*wohl* es una suposición: «debe de estar». *schon* sería «ya»."),
+                    q("Tu amigo está nervioso por un examen. Le decís…", "Das schaffst du schon!", ["Das schaffst du schon!", "Das schaffst du halt!", "Das schaffst du etwa!"],
+                      why="Ese *schon* tranquiliza: «vas a ver que podés». *halt* sería resignarse."),
                 ],
             },
             {
@@ -186,7 +190,8 @@ WEEK = {
                 "tip": "Si dudás, empezá por tres combinaciones seguras: *doch mal* (invitar), *ja wohl* (indignarte) y *denn eigentlich* (preguntar).",
                 "q": [
                     q("¿Qué orden es correcto?", "Komm doch mal vorbei!", ["Komm doch mal vorbei!", "Komm mal doch vorbei!", "Komm vorbei doch mal!"]),
-                    q("*Das ist ja wohl nicht dein Ernst!* expresa…", "indignación", ["indignación", "sorpresa agradable", "una suposición neutra"]),
+                    q("*Das ist ja wohl nicht dein Ernst!* expresa…", "indignación", ["indignación", "sorpresa agradable", "una suposición neutra"],
+                      why="*ja wohl* + *nicht dein Ernst*: «no me vas a decir que va en serio». Es enojo."),
                 ],
             },
         ],

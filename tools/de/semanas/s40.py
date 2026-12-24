@@ -42,7 +42,8 @@ WEEK = {
                 "warn": "En castellano todo esto se resuelve con «se»: «se puede reparar», «se repara». El alemán no tiene un «se» impersonal: elegí una de estas formas, pero nunca traduzcas «se puede» como «sich kann».",
                 "tip": "Si una oración tuya tiene *kann … werden*, probá reemplazarla por *lässt sich*: suele sonar más natural.",
                 "q": [
-                    q("*Das Gerät ist reparierbar* =", "Das Gerät kann repariert werden.", ["Das Gerät kann repariert werden.", "Das Gerät muss repariert werden.", "Das Gerät wurde repariert."]),
+                    q("*Das Gerät ist reparierbar* =", "Das Gerät kann repariert werden.", ["Das Gerät kann repariert werden.", "Das Gerät muss repariert werden.", "Das Gerät wurde repariert."],
+                      why="*-bar* es «se puede»: *kann repariert werden*. *muss* diría que hay que arreglarlo."),
                     q("«Se puede reparar» no es…", "Es kann sich reparieren.", ["Es kann sich reparieren.", "Es lässt sich reparieren.", "Man kann es reparieren."]),
                 ],
             },
@@ -86,8 +87,10 @@ WEEK = {
                 ],
                 "warn": "*-bar* solo funciona con verbos que tienen objeto directo: «schlafbar» o «gehbar» no existen (salvo *begehbar*, con *be-*: transitable).",
                 "q": [
-                    q("«La campera se puede lavar»: *Die Jacke ist ___.*", "waschbar", ["waschbar", "gewaschen", "waschbare"]),
-                    q("«Los alquileres en Múnich no se pueden pagar»: *Die Mieten in München sind ___.*", "unbezahlbar", ["unbezahlbar", "unbezahlt", "bezahlbar"]),
+                    q("«La campera se puede lavar»: *Die Jacke ist ___.*", "waschbar", ["waschbar", "gewaschen", "waschbare"],
+                      why="*-bar* es «que se puede»: *waschbar*. *gewaschen* es «lavada». Y después de *ist* no lleva terminación."),
+                    q("«Los alquileres en Múnich no se pueden pagar»: *Die Mieten in München sind ___.*", "unbezahlbar", ["unbezahlbar", "unbezahlt", "bezahlbar"],
+                      why="*un-* + *-bar*: que no se puede pagar. *unbezahlt* es que todavía no se pagó."),
                 ],
             },
             {
@@ -107,8 +110,10 @@ WEEK = {
                 "warn": "Con verbos separables, *zu* va entre el prefijo y el verbo, todo junto: *zurückzuschicken, auszufüllen, einzureichen*. Nunca «zu zurückschicken».",
                 "tip": "Pensá en nuestro «a + infinitivo» de los papeles: «total a pagar», «asuntos a tratar». *Der zu zahlende Betrag* es exactamente eso.",
                 "q": [
-                    q("*Die Rechnung ist bis Freitag zu bezahlen* =", "La factura debe pagarse hasta el viernes.", ["La factura debe pagarse hasta el viernes.", "La factura fue pagada el viernes.", "La factura se pagará el viernes."]),
-                    q("Completá: *Das Formular ist bis Montag ___.* (abgeben)", "abzugeben", ["abzugeben", "zu abgeben", "abgeben"]),
+                    q("*Die Rechnung ist bis Freitag zu bezahlen* =", "La factura debe pagarse hasta el viernes.", ["La factura debe pagarse hasta el viernes.", "La factura fue pagada el viernes.", "La factura se pagará el viernes."],
+                      why="*ist … zu bezahlen* es una obligación que falta cumplir. Ya pagada sería *ist bezahlt*."),
+                    q("Completá: *Das Formular ist bis Montag ___.* (abgeben)", "abzugeben", ["abzugeben", "zu abgeben", "abgeben"],
+                      why="En un separable el *zu* va en el medio: *ab-zu-geben*."),
                 ],
             },
             {
@@ -124,7 +129,8 @@ WEEK = {
                 "more": ["*sein + zu* y *haben + zu* vuelven en la semana 49, en la lengua académica: *Es ist davon auszugehen, dass …*"],
                 "q": [
                     q("*Sie haben die Gebühr bis Montag zu zahlen* =", "Sie müssen die Gebühr bis Montag zahlen.", ["Sie müssen die Gebühr bis Montag zahlen.", "Sie haben die Gebühr bis Montag gezahlt.", "Sie können die Gebühr bis Montag zahlen."]),
-                    q("«Queda por ver»:", "Es bleibt abzuwarten.", ["Es bleibt abzuwarten.", "Es bleibt abwarten.", "Es bleibt zu abwarten."]),
+                    q("«Queda por ver»:", "Es bleibt abzuwarten.", ["Es bleibt abzuwarten.", "Es bleibt abwarten.", "Es bleibt zu abwarten."],
+                      why="*abwarten* se separa: *abzuwarten*. *Es bleibt* + *zu* es «queda por»."),
                 ],
             },
             {
@@ -162,7 +168,8 @@ WEEK = {
                 ],
                 "warn": "*sein + zu* es ambiguo: *Das Gerät ist zu reparieren* puede ser «se puede reparar» o «hay que repararlo». Si querés ser claro, usá *lässt sich* (posibilidad) o *muss … werden* (obligación).",
                 "q": [
-                    q("¿Cuál **no** equivale a *Das Gerät kann repariert werden*?", "Das Gerät muss repariert werden.", ["Das Gerät muss repariert werden.", "Das Gerät lässt sich reparieren.", "Das Gerät ist reparierbar."]),
+                    q("¿Cuál **no** equivale a *Das Gerät kann repariert werden*?", "Das Gerät muss repariert werden.", ["Das Gerät muss repariert werden.", "Das Gerät lässt sich reparieren.", "Das Gerät ist reparierbar."],
+                      why="*muss* es que hay que arreglarlo. *lässt sich* y *-bar* dicen, como *kann*, que se puede."),
                     q("*Das Buch verkauft sich gut* =", "El libro se vende bien.", ["El libro se vende bien.", "El libro tiene que venderse.", "El libro fue vendido."]),
                 ],
             },

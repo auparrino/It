@@ -42,8 +42,10 @@ WEEK = {
                 "warn": "En castellano todo es «que»; en alemán el pronombre cambia según el sustantivo: *der Mann, der…*, *die Frau, die…*, *das Kind, das…*. Y no confundas *das* (relativo, «que») con *dass* (conjunción): *das Buch, das ich lese* vs. *Ich weiß, dass…*",
                 "tip": "Si la relativa queda en el medio, la principal sigue después de la segunda coma: *Der Mann, der dort steht, **ist** mein Lehrer.*",
                 "q": [
-                    q("Completá: *Das ist die Frau, ___ im dritten Stock wohnt.*", "die", ["die", "der", "das"]),
-                    q("Completá: *Wo ist das Kind, ___ so laut singt?*", "das", ["das", "dass", "der"]),
+                    q("Completá: *Das ist die Frau, ___ im dritten Stock wohnt.*", "die", ["die", "der", "das"],
+                      why="El relativo copia el género de *die Frau*, y ahí es el sujeto de *wohnt*: *die*."),
+                    q("Completá: *Wo ist das Kind, ___ so laut singt?*", "das", ["das", "dass", "der"],
+                      why="*das Kind* es neutro, y el relativo es *das*, con una *s*. *dass* une otra cosa: *ich weiß, dass…*"),
                 ],
             },
             {
@@ -63,8 +65,10 @@ WEEK = {
                 "warn": "*der Mann, **den** ich kenne* (al que conozco: él es objeto) no es lo mismo que *der Mann, **der** mich kennt* (que me conoce: él es sujeto). El sustantivo es el mismo; cambia su papel en la relativa.",
                 "tip": "Truco: armá la relativa como oración suelta. *Ich kenne **den** Mann* → *der Mann, **den** ich kenne*.",
                 "q": [
-                    q("Completá: *Der Film, ___ wir gestern gesehen haben, war super.*", "den", ["den", "der", "dem"]),
-                    q("Completá: *Wie heißt der Kuchen, ___ du gebacken hast?*", "den", ["den", "der", "das"]),
+                    q("Completá: *Der Film, ___ wir gestern gesehen haben, war super.*", "den", ["den", "der", "dem"],
+                      why="*wir* es el sujeto, y la película, lo que vimos: objeto masculino, *den*."),
+                    q("Completá: *Wie heißt der Kuchen, ___ du gebacken hast?*", "den", ["den", "der", "das"],
+                      why="El que horneó sos vos, *du*; la torta es el objeto, y *der Kuchen* es masculino: *den*."),
                 ],
             },
             {
@@ -80,7 +84,8 @@ WEEK = {
                 "tip": "Fijate que en castellano el subjuntivo marca lo que buscás y no conocés («un departamento que **cueste** poco»); en alemán, indicativo normal: *eine Wohnung, die wenig **kostet***.",
                 "q": [
                     q("¿Qué orden es correcto?", "Das ist die Frau, die gestern angerufen hat.", ["Das ist die Frau, die gestern angerufen hat.", "Das ist die Frau, die hat gestern angerufen.", "Das ist die Frau, die gestern hat angerufen."]),
-                    q("Completá: *Ich kaufe das Handy, ___.*", "das mir gefällt", ["das mir gefällt", "das gefällt mir", "der mir gefällt"]),
+                    q("Completá: *Ich kaufe das Handy, ___.*", "das mir gefällt", ["das mir gefällt", "das gefällt mir", "der mir gefällt"],
+                      why="*das Handy* da *das*, y en la relativa el verbo va al final: *das mir gefällt*."),
                 ],
             },
             {
@@ -100,8 +105,10 @@ WEEK = {
                 "warn": "Dativo plural: **denen**, no *den*: *die Leute, denen ich helfe*. Es el error más típico, porque el artículo sí es *den* (*den Leuten*).",
                 "more": ["Existe también un genitivo relativo (*dessen, deren*: «cuyo, cuya»): *der Mann, dessen Auto…*. Lo vas a ver en la semana 26, junto con el genitivo."],
                 "q": [
-                    q("Completá: *Das ist die Kollegin, ___ ich oft helfe.*", "der", ["der", "die", "den"]),
-                    q("Completá: *Die Kinder, ___ wir Geschenke kaufen, sind meine Neffen.*", "denen", ["denen", "den", "die"]),
+                    q("Completá: *Das ist die Kollegin, ___ ich oft helfe.*", "der", ["der", "die", "den"],
+                      why="*helfen* pide dativo, y ella es femenina: *der*. *die* sería sujeto u objeto directo."),
+                    q("Completá: *Die Kinder, ___ wir Geschenke kaufen, sind meine Neffen.*", "denen", ["denen", "den", "die"],
+                      why="A los chicos les compramos algo: dativo plural, que en el relativo es *denen*, no *den*."),
                 ],
             },
             {
@@ -117,8 +124,10 @@ WEEK = {
                 "warn": "En castellano coloquial a veces se pierde la preposición («la chica que salí con ella»); en alemán **nunca**: la preposición va siempre adelante del pronombre. *der Freund, dem ich reise mit* es imposible.",
                 "tip": "Con los verbos con preposición de la semana 22 sale solo: *warten auf* → *der Bus, auf den ich warte*; *sich freuen auf* → *die Reise, auf die ich mich freue*.",
                 "q": [
-                    q("Completá: *Das ist der Freund, mit ___ ich in Urlaub fahre.*", "dem", ["dem", "den", "der"]),
-                    q("Completá: *Das ist die Firma, für ___ ich arbeite.*", "die", ["die", "der", "denen"]),
+                    q("Completá: *Das ist der Freund, mit ___ ich in Urlaub fahre.*", "dem", ["dem", "den", "der"],
+                      why="*mit* pide dativo, y *der Freund* es masculino: *mit dem*."),
+                    q("Completá: *Das ist die Firma, für ___ ich arbeite.*", "die", ["die", "der", "denen"],
+                      why="*für* pide acusativo, y *die Firma* es femenina: *für die*. *der* sería dativo."),
                 ],
             },
             {
@@ -132,8 +141,10 @@ WEEK = {
                 ],
                 "warn": "El *wo* relativo es solo para **lugares**. Para personas, jamás: *der Mann, wo dort steht* se oye en dialectos del sur, pero no es estándar; va *der Mann, der dort steht*.",
                 "q": [
-                    q("Completá: *Wien ist die Stadt, ___ ich am liebsten lebe.*", "wo", ["wo", "was", "die"]),
-                    q("Completá: *Das ist das Hotel, ___ wir gewohnt haben.*", "in dem", ["in dem", "in das", "das"]),
+                    q("Completá: *Wien ist die Stadt, ___ ich am liebsten lebe.*", "wo", ["wo", "was", "die"],
+                      why="Vivo **en** la ciudad: *wo*, o *in der*. *die* sola sería la ciudad que hace algo o que veo."),
+                    q("Completá: *Das ist das Hotel, ___ wir gewohnt haben.*", "in dem", ["in dem", "in das", "das"],
+                      why="Nos alojamos ahí: dónde, dativo, *in dem*. *in das* sería entrando, y *das* solo no dice «en»."),
                 ],
             },
             {
@@ -149,8 +160,10 @@ WEEK = {
                 ]},
                 "warn": "Con *alles* y *nichts* va *was* (*alles, **was** ich weiß*); con *etwas* lo más común es *was*, aunque *das* también se usa. Con un sustantivo neutro, en cambio, sí va *das*: *das Buch, das ich lese*.",
                 "q": [
-                    q("Completá: *Das ist alles, ___ ich habe.*", "was", ["was", "das", "dass"]),
-                    q("Completá: *Er hat die Prüfung bestanden, ___ alle überrascht hat.*", "was", ["was", "das", "der"]),
+                    q("Completá: *Das ist alles, ___ ich habe.*", "was", ["was", "das", "dass"],
+                      why="Después de *alles* el relativo es *was*. *das* es para una cosa con nombre: *das Buch, das…*"),
+                    q("Completá: *Er hat die Prüfung bestanden, ___ alle überrascht hat.*", "was", ["was", "das", "der"],
+                      why="Lo que sorprendió no es el examen: es todo lo anterior. Para una oración entera, *was*."),
                 ],
             },
             {
@@ -166,8 +179,10 @@ WEEK = {
                 "warn": "El pronombre concuerda con la palabra **general** que elegiste, no con la que definís: *Eine Schere ist **ein Gegenstand, mit dem**…* (masculino por *der Gegenstand*).",
                 "tip": "Para personas, *jemand, der…*; para cosas, *ein Gegenstand / ein Gerät, mit dem…*; para lugares, *ein Ort, wo…*; y si no sabés nada, *etwas, was…*.",
                 "q": [
-                    q("Completá: *Ein Lehrer ist jemand, ___ unterrichtet.*", "der", ["der", "den", "was"]),
-                    q("Completá: *Ein Werkzeug ist ein Gegenstand, mit ___ man arbeitet.*", "dem", ["dem", "den", "das"]),
+                    q("Completá: *Ein Lehrer ist jemand, ___ unterrichtet.*", "der", ["der", "den", "was"],
+                      why="*jemand* cuenta como masculino, y es el que enseña: *der*. *den* sería el objeto."),
+                    q("Completá: *Ein Werkzeug ist ein Gegenstand, mit ___ man arbeitet.*", "dem", ["dem", "den", "das"],
+                      why="*mit* pide dativo, y *der Gegenstand* es masculino: *mit dem*."),
                 ],
             },
         ],

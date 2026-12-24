@@ -37,8 +37,10 @@ WEEK = {
                 "warn": "En castellano duplicamos: «*le* doy la manzana *al* nene». En alemán alcanza con el dativo: *Ich gebe dem Kind den Apfel*, sin agregar *ihm*.",
                 "tip": "*Wer?* (sujeto) → *Wen?* (acusativo) → *Wem?* (dativo). La última letra te dice el caso, como en *der → den → dem*.",
                 "q": [
-                    q("¿Qué pregunta busca el dativo?", "Wem?", ["Wem?", "Wen?", "Wer?"]),
-                    q("En *Ich gebe dem Kind einen Apfel*, ¿quién recibe?", "dem Kind", ["dem Kind", "einen Apfel", "ich"]),
+                    q("¿Qué pregunta busca el dativo?", "Wem?", ["Wem?", "Wen?", "Wer?"],
+                      why="*Wem?* termina en *-m*, como *dem*: es «¿a quién le…?». *Wen?* es del acusativo, y *Wer?*, del que hace."),
+                    q("En *Ich gebe dem Kind einen Apfel*, ¿quién recibe?", "dem Kind", ["dem Kind", "einen Apfel", "ich"],
+                      why="*dem* marca al que recibe: el chico. *einen Apfel* es lo que doy, y *ich* soy el que da."),
                 ],
             },
             {
@@ -57,8 +59,10 @@ WEEK = {
                 "warn": "*der* puede ser nominativo masculino (*der Mann*) o dativo femenino (*der Frau*). Mirá el resto de la oración: en *Ich helfe der Frau*, el sujeto ya es *ich*.",
                 "more": ["Los posesivos y *kein* copian a *ein*: *meinem Bruder, deiner Mutter, keinem Kind, unseren Eltern*."],
                 "q": [
-                    q("Completá: *Ich helfe ___ Mann.*", "dem", ["dem", "den", "der"]),
-                    q("Completá: *Das Buch gehört ___ Lehrerin.*", "der", ["der", "dem", "die"]),
+                    q("Completá: *Ich helfe ___ Mann.*", "dem", ["dem", "den", "der"],
+                      why="*helfen* pide dativo, y *der Mann* en dativo es *dem Mann*. *den* es acusativo."),
+                    q("Completá: *Das Buch gehört ___ Lehrerin.*", "der", ["der", "dem", "die"],
+                      why="*gehören* pide dativo, y el femenino *die* pasa a *der*: *der Lehrerin*. *dem* es para masculino y neutro."),
                 ],
             },
             {
@@ -79,8 +83,10 @@ WEEK = {
                 ],
                 "warn": "Es la *n* que más se olvida: *mit den Kinder* está mal; es *mit den Kindern*.",
                 "q": [
-                    q("Completá: *Ich helfe den ___.* (Kinder)", "Kindern", ["Kindern", "Kinder", "Kinders"]),
-                    q("Completá: *mit den ___* (Autos)", "Autos", ["Autos", "Autosn", "Auto"]),
+                    q("Completá: *Ich helfe den ___.* (Kinder)", "Kindern", ["Kindern", "Kinder", "Kind"],
+                      why="En dativo plural el sustantivo suma *-n*: *den Kindern*."),
+                    q("Completá: *Ich komme mit ___.* (los autos)", "den Autos", ["den Autos", "die Autos", "dem Autos"],
+                      why="Los plurales en *-s* no suman *-n*: *den Autos*. Pero el artículo sí cambia: *mit* pide dativo."),
                 ],
             },
             {
@@ -107,8 +113,10 @@ WEEK = {
                 "tip": "*Wie geht es dir?* lo venís diciendo desde la semana 1: ese *dir* ya era dativo.",
                 "more": ["*ihn* (acusativo) ≠ *ihm* (dativo): *Ich besuche ihn* (lo visito), *Ich helfe ihm* (lo ayudo). El «lo/le» castellano no sirve de guía: decide el verbo alemán."],
                 "q": [
-                    q("Completá: *Kannst du ___ helfen?* (a mí)", "mir", ["mir", "mich", "ich"]),
-                    q("«a él», en dativo:", "ihm", ["ihm", "ihn", "ihr"]),
+                    q("Completá: *Kannst du ___ helfen?* (a mí)", "mir", ["mir", "mich", "ich"],
+                      why="*helfen* pide dativo: «a mí» es *mir*. *mich* es el acusativo."),
+                    q("«a él», en dativo:", "ihm", ["ihm", "ihn", "ihr"],
+                      why="«A él», en dativo, es *ihm*, con *-m* como *dem*. *ihn* es acusativo, y *ihr*, «a ella»."),
                 ],
             },
             {
@@ -124,8 +132,10 @@ WEEK = {
                 "warn": "«Ayudo a mi hermano» es *Ich helfe meinem Bruder*, no «meinen Bruder». *helfen* nunca va con acusativo, aunque en castellano digas «lo ayudo».",
                 "tip": "*Wem gehört das?* = ¿de quién es esto? – *Das gehört mir.* = es mío.",
                 "q": [
-                    q("Completá: *Ich helfe ___ Bruder.*", "meinem", ["meinem", "meinen", "mein"]),
-                    q("¿Cómo decís «Es mío» (de un objeto)?", "Das gehört mir.", ["Das gehört mir.", "Das gehört mich.", "Das gehört ich."]),
+                    q("Completá: *Ich helfe ___ Bruder.*", "meinem", ["meinem", "meinen", "mein"],
+                      why="*helfen* pide dativo, y el masculino lleva *-m*: *meinem Bruder*. *meinen* es acusativo."),
+                    q("¿Cómo decís «Es mío» (de un objeto)?", "Das gehört mir.", ["Das gehört mir.", "Das gehört mich.", "Das gehört ich."],
+                      why="*gehören* pide dativo: *mir*. La cosa es el sujeto, y el dueño va en dativo."),
                 ],
             },
             {
@@ -144,8 +154,10 @@ WEEK = {
                     "En Perfekt, el participio de *gefallen* es *gefallen*: *Die Party hat mir gefallen*.",
                 ],
                 "q": [
-                    q("¿Cómo decís «Me gusta la ciudad»?", "Die Stadt gefällt mir.", ["Die Stadt gefällt mir.", "Ich gefalle die Stadt.", "Die Stadt gefällt mich."]),
-                    q("Completá: *Die Schuhe ___ mir.*", "gefallen", ["gefallen", "gefällt", "gefällst"]),
+                    q("¿Cómo decís «Me gusta la ciudad»?", "Die Stadt gefällt mir.", ["Die Stadt gefällt mir.", "Ich gefalle die Stadt.", "Die Stadt gefällt mich."],
+                      why="Como en castellano: la ciudad es el sujeto y a mí me gusta, *mir*. *mich* es acusativo."),
+                    q("Completá: *Die Schuhe ___ mir.*", "gefallen", ["gefallen", "gefällt", "gefällst"],
+                      why="Los zapatos son el sujeto, y son varios: *gefallen*. *gefällt* es para una sola cosa."),
                 ],
             },
             {
@@ -159,8 +171,10 @@ WEEK = {
                 ],
                 "warn": "En castellano decimos «le regalo un libro a mi mamá». En alemán, con dos sustantivos, la persona va antes: *Ich schenke meiner Mutter ein Buch*.",
                 "q": [
-                    q("Completá: *Er schenkt ___ Freundin Blumen.*", "seiner", ["seiner", "seine", "seinen"]),
-                    q("Completá: *Wir zeigen ___ Gästen die Stadt.*", "den", ["den", "dem", "die"]),
+                    q("Completá: *Er schenkt ___ Freundin Blumen.*", "seiner", ["seiner", "seine", "seinen"],
+                      why="La novia recibe: dativo, y con femenino es *-er*, *seiner Freundin*. *seinen* sería un masculino en acusativo."),
+                    q("Completá: *Wir zeigen ___ Gästen die Stadt.*", "den", ["den", "dem", "die"],
+                      why="Los invitados reciben y son varios: dativo plural, *den Gästen*. *dem* es para uno solo."),
                 ],
             },
             {
@@ -179,8 +193,10 @@ WEEK = {
                 "warn": "En castellano «se lo doy» pone primero a la persona (se) y después la cosa (lo). En alemán es al revés: *Ich gebe es ihm*.",
                 "tip": "*es* es tan corto que casi siempre va primero: *es ihm, es dir, es euch*.",
                 "q": [
-                    q("«Se lo doy a él» (lo = das Buch):", "Ich gebe es ihm.", ["Ich gebe es ihm.", "Ich gebe ihm es.", "Ich gebe ihn es."]),
-                    q("¿Qué oración es correcta?", "Ich zeige ihr die Stadt.", ["Ich zeige ihr die Stadt.", "Ich zeige sie die Stadt.", "Ich zeige ihr der Stadt."]),
+                    q("«Se lo doy a él» (lo = das Buch):", "Ich gebe es ihm.", ["Ich gebe es ihm.", "Ich gebe ihm es.", "Ich gebe ihn es."],
+                      why="El orden es *es ihm*: con dos pronombres, primero la cosa. Al revés que «se lo»."),
+                    q("¿Qué oración es correcta?", "Ich zeige ihr die Stadt.", ["Ich zeige ihr die Stadt.", "Ich zeige sie die Stadt.", "Ich zeige ihr der Stadt."],
+                      why="A ella se la muestro: dativo, *ihr*. La ciudad es lo que muestro, acusativo: *die Stadt*."),
                 ],
             },
             {
@@ -202,9 +218,12 @@ WEEK = {
                 "tip": "Si es un masculino de persona terminado en *-e*, casi seguro es de este grupo. En el diccionario aparecen así: *der Kollege, -n, -n*.",
                 "more": ["*der Name* va casi igual (*den Namen, dem Namen*), pero en genitivo es *des Namens*: lo ves en la semana 26."],
                 "q": [
-                    q("Completá: *Ich helfe dem ___.* (der Nachbar)", "Nachbarn", ["Nachbarn", "Nachbar", "Nachbars"]),
-                    q("Completá: *Kennst du den ___?* (der Student)", "Studenten", ["Studenten", "Student", "Students"]),
-                    q("¿Cuándo *der Kollege* NO suma *-n*?", "en el nominativo singular", ["en el nominativo singular", "en acusativo", "en dativo"]),
+                    q("Completá: *Ich helfe dem ___.* (der Nachbar)", "Nachbarn", ["Nachbarn", "Nachbar", "Nachbarin"],
+                      why="*der Nachbar* es de los que suman *-n* en todo menos en el sujeto: *dem Nachbarn*."),
+                    q("Completá: *Kennst du den ___?* (der Student)", "Studenten", ["Studenten", "Student", "Studentin"],
+                      why="*der Student* suma *-en* apenas deja de ser el sujeto: *den Studenten*. *Studentin* es una mujer."),
+                    q("¿Cuándo *der Kollege* NO suma *-n*?", "en el nominativo singular", ["en el nominativo singular", "en acusativo", "en dativo"],
+                      why="La *-n* falta solo cuando es el sujeto: *Der Kollege kommt*. En acusativo y dativo, *den / dem Kollegen*."),
                 ],
             },
         ],
@@ -232,7 +251,7 @@ WEEK = {
         ch(0, "Elegí el artículo.", "Ich gebe ___ Kind einen Apfel.", "dem", ["dem", "den", "das"], "*das Kind* en dativo: *dem*."),
         ch(0, "Elegí el artículo.", "Wir helfen ___ Frau.", "der", ["der", "die", "dem"], "Femenino en dativo: *der*."),
         ch(0, "Elegí el artículo.", "Sie schenkt ___ Vater eine Uhr.", "dem", ["dem", "den", "der"], "*der Vater* recibe: dativo *dem*."),
-        ch(0, "Elegí la forma.", "Er spielt mit den ___.", "Kindern", ["Kindern", "Kinder", "Kinders"], "Dativo plural: *den Kindern*, con *-n*."),
+        ch(0, "Elegí la forma.", "Er spielt mit den ___.", "Kindern", ["Kindern", "Kinder", "Kind"], "Dativo plural: *den Kindern*, con *-n*."),
         ch(0, "Elegí la pregunta.", "___ schenkst du die Blumen? – Meiner Oma.", "Wem", ["Wem", "Wen", "Wer"], "Preguntás por quien recibe: *Wem?*"),
         ch(0, "Elegí el artículo.", "Ich danke ___ Gästen.", "den", ["den", "dem", "der"], "Plural en dativo: *den Gästen*."),
         cz(0, "Escribí el artículo en dativo.", "Ich zeige ___ Lehrer (der) das Foto.", "dem", note="Masculino en dativo: *dem*."),

@@ -53,7 +53,8 @@ WEEK = {
                 "warn": "El error más común no es olvidarse del *Sie*, sino **mezclar**: arrancar con *Sehr geehrte Frau Weber* y seguir con *Ich hab das nicht kapiert*. Elegí un registro y sostenelo.",
                 "q": [
                     q("¿Cuál es el equivalente formal de *kriegen*?", "erhalten", ["erhalten", "kapieren", "holen"]),
-                    q("*mitteilen* es la versión formal de…", "sagen", ["sagen", "schicken", "fragen"]),
+                    q("*mitteilen* es la versión formal de…", "sagen", ["sagen", "schicken", "fragen"],
+                      why="*mitteilen* es comunicar algo: lo que hablando es *sagen* o *Bescheid sagen*."),
                 ],
             },
             {
@@ -73,7 +74,8 @@ WEEK = {
                 "warn": "*geehrt-* concuerda: *Sehr geehrt****er*** *Herr*, *Sehr geehrt****e*** *Frau*. En castellano ponemos dos puntos («Estimado señor:»); en alemán, **coma**. Nunca *Mit freundlichen Grüßen,* con coma, ni la abreviatura *MfG* en una carta seria.",
                 "tip": "Los títulos académicos se mantienen: *Sehr geehrte Frau Dr. Schmidt*.",
                 "q": [
-                    q("Completá: *Sehr ___ Herr Müller,*", "geehrter", ["geehrter", "geehrte", "geehrten"]),
+                    q("Completá: *Sehr ___ Herr Müller,*", "geehrter", ["geehrter", "geehrte", "geehrten"],
+                      why="*Herr* es masculino y no hay artículo: el adjetivo lleva la *-r*, *geehrter*."),
                     q("¿Qué despedida es correcta en una carta formal?", "Mit freundlichen Grüßen", ["Mit freundlichen Grüßen", "Mit freundlichen Grüßen,", "MfG"]),
                 ],
             },
@@ -99,7 +101,8 @@ WEEK = {
                 "more": ["*Bezug nehmend auf* también se escribe junto: *bezugnehmend auf*. Las dos grafías están admitidas."],
                 "q": [
                     q("En *Ich danke Ihnen*, *Ihnen* es…", "usted (formal)", ["usted (formal)", "ellos", "ella"]),
-                    q("¿Con qué empieza el texto de una carta formal alemana?", "con el motivo, directo", ["con el motivo, directo", "preguntando cómo está el otro", "con una disculpa por la molestia"]),
+                    q("¿Con qué empieza el texto de una carta formal alemana?", "con el motivo, directo", ["con el motivo, directo", "preguntando cómo está el otro", "con una disculpa por la molestia"],
+                      why="El alemán va al grano: primera línea, para qué escribís. Los saludos largos ahí sobran."),
                 ],
             },
             {
@@ -120,7 +123,8 @@ WEEK = {
                 "tip": "*Sollte ich … erhalten, …*: con *sollte* adelante no hace falta *wenn*. Es el condicional típico de las cartas (lo ves en el bloque siguiente).",
                 "q": [
                     q("Completá: *Ich wende ___ an Sie, weil …*", "mich", ["mich", "mir", "sich"]),
-                    q("*den Betrag erstatten* significa…", "devolver el importe", ["devolver el importe", "pagar una multa", "cobrar intereses"]),
+                    q("*den Betrag erstatten* significa…", "devolver el importe", ["devolver el importe", "pagar una multa", "cobrar intereses"],
+                      why="*erstatten* es devolver plata, y *der Betrag*, el importe."),
                 ],
             },
             {
@@ -139,8 +143,10 @@ WEEK = {
                 ],
                 "warn": "Después de *Sollten Sie Fragen haben*, la principal arranca con el **verbo**: *Sollten Sie Fragen haben, wenden Sie sich bitte an …*. Y este *sollte* no significa «deber»: es solo un «si».",
                 "q": [
-                    q("¿Cuál es la versión formal de *Wenn Sie Fragen haben*?", "Sollten Sie Fragen haben", ["Sollten Sie Fragen haben", "Sollen Sie Fragen haben", "Sie sollten Fragen haben"]),
-                    q("Completá: *Ich ___ Ihnen dankbar, wenn Sie mir helfen könnten.*", "wäre", ["wäre", "würde", "werde"]),
+                    q("¿Cuál es la versión formal de *Wenn Sie Fragen haben*?", "Sollten Sie Fragen haben", ["Sollten Sie Fragen haben", "Sollen Sie Fragen haben", "Sie sollten Fragen haben"],
+                      why="*Sollten Sie…* con el verbo adelante es un «si…» muy cortés. *Sie sollten* sería un consejo."),
+                    q("Completá: *Ich ___ Ihnen dankbar, wenn Sie mir helfen könnten.*", "wäre", ["wäre", "würde", "werde"],
+                      why="*dankbar* va con *sein*, y «estaría» es *wäre*. *würde* pide un infinitivo al final."),
                 ],
             },
             {
@@ -161,8 +167,10 @@ WEEK = {
                 "warn": "*ist einzureichen* parece activa, pero es una **obligación** con sentido pasivo: «debe presentarse». No significa «está presentado».",
                 "tip": "Para entender un compuesto largo, leelo **de atrás para adelante**: *Aufenthalts·erlaubnis* = el permiso (*Erlaubnis*) de residencia (*Aufenthalt*).",
                 "q": [
-                    q("*Die Unterlagen sind beizufügen* significa…", "hay que adjuntar la documentación", ["hay que adjuntar la documentación", "la documentación ya está adjunta", "no hace falta la documentación"]),
-                    q("*Widerspruch einlegen* significa…", "presentar una impugnación formal", ["presentar una impugnación formal", "romper un contrato", "pedir un turno"]),
+                    q("*Die Unterlagen sind beizufügen* significa…", "hay que adjuntar la documentación", ["hay que adjuntar la documentación", "la documentación ya está adjunta", "no hace falta la documentación"],
+                      why="*sind … beizufügen* es una obligación: hay que adjuntarla. Ya adjunta sería *sind beigefügt*."),
+                    q("*Widerspruch einlegen* significa…", "presentar una impugnación formal", ["presentar una impugnación formal", "romper un contrato", "pedir un turno"],
+                      why="*der Widerspruch* es la impugnación, e *einlegen*, presentarla: es la palabra que vas a buscar en un *Bescheid*."),
                 ],
             },
             {
@@ -179,7 +187,8 @@ WEEK = {
                 "more": ["*bewilligt* = aprobado (una solicitud); *abgelehnt* = rechazado; *vorläufig* = provisorio; *unverzüglich* = sin demora."],
                 "q": [
                     q("¿Qué es *die Frist*?", "el plazo", ["el plazo", "la multa", "el formulario"]),
-                    q("*Ihr Antrag wurde bewilligt* significa…", "su solicitud fue aprobada", ["su solicitud fue aprobada", "su solicitud fue rechazada", "su solicitud está incompleta"]),
+                    q("*Ihr Antrag wurde bewilligt* significa…", "su solicitud fue aprobada", ["su solicitud fue aprobada", "su solicitud fue rechazada", "su solicitud está incompleta"],
+                      why="*bewilligt* es aprobada. Rechazada sería *abgelehnt*."),
                 ],
             },
             {

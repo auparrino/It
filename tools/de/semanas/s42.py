@@ -50,8 +50,10 @@ WEEK = {
                 "warn": "*während* puede ser temporal o de contraste, y el contexto decide. Si no querés dejar dudas, usá *wohingegen*. Y si la subordinada va primero, la principal **arranca con el verbo**: *Während A teuer ist, ist B billig*.",
                 "tip": "*wohingegen* casi siempre va **después** de la principal; *während* puede ir antes o después.",
                 "q": [
-                    q("Completá: *Er spricht gern, ___ sie lieber zuhört.*", "wohingegen", ["wohingegen", "hingegen", "außerdem"]),
-                    q("¿Qué orden es correcto?", "Während er spart, gibt sie viel aus.", ["Während er spart, gibt sie viel aus.", "Während er spart, sie gibt viel aus.", "Während spart er, gibt sie viel aus."]),
+                    q("Completá: *Er spricht gern, ___ sie lieber zuhört.*", "wohingegen", ["wohingegen", "hingegen", "außerdem"],
+                      why="El verbo, *zuhört*, está al final: hace falta *wohingegen*. *hingegen* lo dejaría segundo."),
+                    q("¿Qué orden es correcto?", "Während er spart, gibt sie viel aus.", ["Während er spart, gibt sie viel aus.", "Während er spart, sie gibt viel aus.", "Während spart er, gibt sie viel aus."],
+                      why="*während* manda *spart* al final, y después de la coma viene el otro verbo: *gibt sie*."),
                 ],
             },
             {
@@ -67,7 +69,8 @@ WEEK = {
                 "tip": "El patrón *sujeto + hingegen + verbo* (*Ich hingegen sehe das anders*) es el más usado en textos de opinión: subraya justo lo que contrastás.",
                 "q": [
                     q("¿Qué oración es correcta?", "Die Gegner hingegen warnen davor.", ["Die Gegner hingegen warnen davor.", "Hingegen die Gegner warnen davor.", "Die Gegner hingegen davor warnen."]),
-                    q("*hingegen* es…", "un adverbio: no manda el verbo al final", ["un adverbio: no manda el verbo al final", "un subordinante como *weil*", "una preposición con dativo"]),
+                    q("*hingegen* es…", "un adverbio: no manda el verbo al final", ["un adverbio: no manda el verbo al final", "un subordinante como *weil*", "una preposición con dativo"],
+                      why="Se mete adentro de una oración común: *Die Gegner hingegen warnen*. El verbo queda segundo."),
                 ],
             },
             {
@@ -81,8 +84,10 @@ WEEK = {
                 "warn": "Después de *einerseits* en posición 1 viene el verbo, no el sujeto: *Einerseits ist das Auto bequem*, no *Einerseits das Auto ist bequem*.",
                 "more": ["En la redacción argumentativa alemana (*die Erörterung*) es clásico el esquema pro – contra – opinión propia: *Einerseits spricht für …, dass … Andererseits darf man nicht vergessen, dass … Insgesamt bin ich der Meinung, dass …*"],
                 "q": [
-                    q("Completá: *Einerseits ist die Wohnung schön, ___ ist sie sehr laut.*", "andererseits", ["andererseits", "außerdem", "deshalb"]),
-                    q("¿Qué orden es correcto?", "Einerseits ist es teuer, andererseits ist es praktisch.", ["Einerseits ist es teuer, andererseits ist es praktisch.", "Einerseits es ist teuer, andererseits es ist praktisch.", "Einerseits ist es teuer, andererseits es ist praktisch."]),
+                    q("Completá: *Einerseits ist die Wohnung schön, ___ ist sie sehr laut.*", "andererseits", ["andererseits", "außerdem", "deshalb"],
+                      why="*einerseits* se completa con *andererseits*: por un lado, por el otro."),
+                    q("¿Qué orden es correcto?", "Einerseits ist es teuer, andererseits ist es praktisch.", ["Einerseits ist es teuer, andererseits ist es praktisch.", "Einerseits es ist teuer, andererseits es ist praktisch.", "Einerseits ist es teuer, andererseits es ist praktisch."],
+                      why="Las dos mitades empiezan igual: *einerseits ist*, *andererseits ist*, con el verbo enseguida."),
                 ],
             },
             {
@@ -97,7 +102,8 @@ WEEK = {
                 "warn": "*aber* va en la posición 0 y no cambia el orden: *aber die Qualität ist schlecht*. *allerdings* ocupa la posición 1: *allerdings ist die Qualität schlecht*. Si los mezclás sale *allerdings die Qualität ist schlecht*, que está mal.",
                 "tip": "Sola, como respuesta, *Allerdings!* confirma con fuerza: «¡y sí, claro que sí!».",
                 "q": [
-                    q("Completá: *Das Hotel ist schön, allerdings ___ weit vom Zentrum.*", "liegt es", ["liegt es", "es liegt", "liegt"]),
+                    q("Completá: *Das Hotel ist schön, allerdings ___ weit vom Zentrum.*", "liegt es", ["liegt es", "es liegt", "liegt"],
+                      why="*allerdings* ocupa el primer lugar: sigue el verbo, *liegt*, y después *es*."),
                     q("¿Qué conector puede ir en posición 0, como *aber*, sin cambiar el orden?", "jedoch", ["jedoch", "allerdings", "dennoch"]),
                 ],
             },
@@ -117,7 +123,8 @@ WEEK = {
                 ],
                 "warn": "*obwohl* y *dennoch* dicen casi lo mismo pero ordenan distinto: *Obwohl die Kritik heftig war, …* (verbo al final), *Die Kritik war heftig, dennoch hielt …* (verbo segundo).",
                 "q": [
-                    q("Completá: *Es war teuer, ___ haben wir es gekauft.*", "dennoch", ["dennoch", "obwohl", "trotz"]),
+                    q("Completá: *Es war teuer, ___ haben wir es gekauft.*", "dennoch", ["dennoch", "obwohl", "trotz"],
+                      why="El verbo le sigue enseguida, *haben wir*: es un adverbio, *dennoch*. *obwohl* lo mandaría al final."),
                     q("*nichtsdestotrotz* significa…", "no obstante, aun así", ["no obstante, aun así", "por lo tanto", "además"]),
                 ],
             },
@@ -139,8 +146,10 @@ WEEK = {
                 "warn": "«Además, pienso…» no es *Außerdem ich denke…*: el verbo va segundo, *Außerdem denke ich, dass…*. Y no confundas *zudem* (además) con *trotzdem* (aun así).",
                 "tip": "En un texto no repitas *außerdem* tres veces: alterná con *zudem*, *darüber hinaus* y *Hinzu kommt, dass…* («a esto se suma que…»).",
                 "q": [
-                    q("¿Qué orden es correcto?", "Zudem kostet das Projekt viel Geld.", ["Zudem kostet das Projekt viel Geld.", "Zudem das Projekt kostet viel Geld.", "Zudem das Projekt viel Geld kostet."]),
-                    q("¿Cuál NO suma un argumento?", "dennoch", ["dennoch", "zudem", "darüber hinaus"]),
+                    q("¿Qué orden es correcto?", "Zudem kostet das Projekt viel Geld.", ["Zudem kostet das Projekt viel Geld.", "Zudem das Projekt kostet viel Geld.", "Zudem das Projekt viel Geld kostet."],
+                      why="*Zudem* ocupa el primer lugar: segundo va el verbo, *kostet*."),
+                    q("¿Cuál NO suma un argumento?", "dennoch", ["dennoch", "zudem", "darüber hinaus"],
+                      why="*dennoch* es «aun así»: contradice. *zudem* y *darüber hinaus* suman."),
                 ],
             },
             {
@@ -263,7 +272,7 @@ WEEK = {
         ch(2, "Elegí la forma correcta.", "Da muss ich ___ widersprechen.", "Ihnen", ["Ihnen", "Sie", "Ihr"], "*widersprechen* lleva dativo: *Ihnen*."),
         ch(2, "¿Qué frase concede antes de contradecir?", "Querés reconocer un punto del otro y después oponerte.", "Da haben Sie zwar recht, aber …", ["Da haben Sie zwar recht, aber …", "Das ist völliger Unsinn.", "Ich bin ganz Ihrer Meinung."], "*zwar …, aber*: primero concedés, después contradecís."),
         ch(2, "Elegí la forma correcta.", "Ich bin ___ Meinung. (otra opinión)", "anderer", ["anderer", "andere", "anderen"], "Genitivo fijo y sin artículo: *Ich bin anderer Meinung*."),
-        ch(2, "Completá la fórmula formal.", "Meines ___ fehlt eine klare Strategie.", "Erachtens", ["Erachtens", "Erachten", "Erachtung"], "*Meines Erachtens* (m. E.) = a mi juicio."),
+        ch(2, "Completá la fórmula formal.", "Meines ___ fehlt eine klare Strategie.", "Erachtens", ["Erachtens", "Erachten", "Erachtet"], "*Meines Erachtens* (m. E.) = a mi juicio."),
         ch(2, "Elegí el verbo («negar un hecho», registro alto).", "Es lässt sich nicht ___, dass sich das Klima verändert.", "leugnen", ["leugnen", "lügen", "ablehnen"], "*leugnen* = negar (un hecho). *Es lässt sich nicht leugnen* = no se puede negar."),
         cz(2, "Escribí el verbo («sostengo»).", "Ich ___ den Standpunkt, dass das Tempolimit sinnvoll ist.", "vertrete", note="*einen Standpunkt vertreten* = sostener una postura."),
         cz(2, "Escribí la partícula separable («admito»).", "Ich gebe ___, dass das Argument nicht ganz falsch ist.", "zu", note="*zugeben* es separable: *Ich gebe zu, dass…*"),

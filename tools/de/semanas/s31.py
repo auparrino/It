@@ -54,7 +54,8 @@ WEEK = {
                 "warn": "El modal concuerda con el **sujeto de la pasiva**: *Die Fenster **müssen** geputzt werden* (plural), *Der Drucker **muss** repariert werden* (singular). Y *werden* queda en infinitivo, al final.",
                 "tip": "«Hay que arreglarlo», «se tiene que arreglar», «tiene que ser arreglado»: en alemán, todo eso es *muss repariert werden*.",
                 "q": [
-                    q("Completá: *Die Heizung muss repariert ___.*", "werden", ["werden", "wird", "worden"]),
+                    q("Completá: *Die Heizung muss repariert ___.*", "werden", ["werden", "wird", "worden"],
+                      why="Con un modal, el que cierra queda en infinitivo: *repariert werden*, ser reparada."),
                     q("Completá: *Die Fenster ___ geputzt werden.*", "müssen", ["müssen", "muss", "musst"]),
                 ],
             },
@@ -69,8 +70,10 @@ WEEK = {
                 ],
                 "warn": "En la subordinada el final es participio + *werden* + modal: *…, dass das Gerät repariert werden kann*, no *…, dass das Gerät kann repariert werden*.",
                 "q": [
-                    q("Completá: *Ich weiß nicht, ob das heute noch ___.*", "erledigt werden kann", ["erledigt werden kann", "kann erledigt werden", "werden erledigt kann"]),
-                    q("Completá: *Gestern ___ das Büro früher geschlossen werden.*", "musste", ["musste", "muss", "müssen"]),
+                    q("Completá: *Ich weiß nicht, ob das heute noch ___.*", "erledigt werden kann", ["erledigt werden kann", "kann erledigt werden", "werden erledigt kann"],
+                      why="Con *ob* cierra el modal, y delante quedan el participio y *werden*: *erledigt werden kann*."),
+                    q("Completá: *Gestern ___ das Büro früher geschlossen werden.*", "musste", ["musste", "muss", "müssen"],
+                      why="*Gestern* pide pasado, y *das Büro* es uno solo: *musste*."),
                 ],
             },
             {
@@ -89,9 +92,12 @@ WEEK = {
                     "Con ***nur zu*** es «solo tenés que»: *Du brauchst nur anzurufen* = solo tenés que llamar. Hablando, mucha gente se come el *zu* (*Du brauchst nicht kommen*), pero por escrito va siempre.",
                 ],
                 "q": [
-                    q("«No hace falta que me esperes»:", "Du brauchst nicht auf mich zu warten.", ["Du brauchst nicht auf mich zu warten.", "Du darfst nicht auf mich warten.", "Du brauchst nicht auf mich warten zu."]),
-                    q("¿Qué significa *Hier darf nicht geraucht werden*?", "Está prohibido fumar acá.", ["Está prohibido fumar acá.", "No hace falta fumar acá.", "Acá se fumó."]),
-                    q("«No hace falta firmarlo hoy.»", "Das muss nicht heute unterschrieben werden.", ["Das muss nicht heute unterschrieben werden.", "Das darf nicht heute unterschrieben werden.", "Das muss nicht heute unterschrieben worden."]),
+                    q("«No hace falta que me esperes»:", "Du brauchst nicht auf mich zu warten.", ["Du brauchst nicht auf mich zu warten.", "Du darfst nicht auf mich warten.", "Du brauchst nicht auf mich warten zu."],
+                      why="*brauchen nicht* lleva *zu* delante del verbo: *zu warten*. *darfst nicht* sería una prohibición."),
+                    q("¿Qué significa *Hier darf nicht geraucht werden*?", "Está prohibido fumar acá.", ["Está prohibido fumar acá.", "No hace falta fumar acá.", "Acá se fumó."],
+                      why="*darf nicht* prohíbe. «No hace falta» sería *muss nicht*."),
+                    q("«No hace falta firmarlo hoy.»", "Das muss nicht heute unterschrieben werden.", ["Das muss nicht heute unterschrieben werden.", "Das darf nicht heute unterschrieben werden.", "Das muss nicht heute unterschrieben worden."],
+                      why="«No hace falta» es *muss nicht*; *darf nicht* prohíbe. Y con un modal va *werden*, no *worden*."),
                 ],
             },
             {
@@ -112,7 +118,8 @@ WEEK = {
                 "tip": "Hablando se usa más el Perfekt (*ist … worden*); por escrito, el Präteritum (*wurde*). Dicen lo mismo.",
                 "q": [
                     q("Completá: *Die Fenster ___ geputzt worden.*", "sind", ["sind", "haben", "werden"]),
-                    q("Completá: *Der Brief ist schon geschickt ___.*", "worden", ["worden", "geworden", "werden"]),
+                    q("Completá: *Der Brief ist schon geschickt ___.*", "worden", ["worden", "geworden", "werden"],
+                      why="Alguien la mandó: es pasiva, y su participio va sin *ge-*, *worden*. *geworden* es «se puso»."),
                 ],
             },
             {
@@ -127,8 +134,10 @@ WEEK = {
                 "warn": "Si hay **otro participio** delante, va *worden*: *repariert worden, gebaut worden*. Si no lo hay, *geworden*: *teuer geworden, krank geworden*.",
                 "more": ["En la subordinada, *ist* se va al final: *Ich weiß, dass der Fehler schon korrigiert worden ist.*"],
                 "q": [
-                    q("Completá: *Das Wetter ist schlecht ___.*", "geworden", ["geworden", "worden", "werden"]),
-                    q("Completá: *Die Straße ist gesperrt ___.*", "worden", ["worden", "geworden", "werden"]),
+                    q("Completá: *Das Wetter ist schlecht ___.*", "geworden", ["geworden", "worden", "werden"],
+                      why="El tiempo «se puso» feo: *werden* solo, *geworden*. No hay nadie que lo haya hecho."),
+                    q("Completá: *Die Straße ist gesperrt ___.*", "worden", ["worden", "geworden", "werden"],
+                      why="Alguien cortó la calle: pasiva, *gesperrt worden*. *geworden* sería «se puso»."),
                 ],
             },
             {
@@ -143,7 +152,8 @@ WEEK = {
                 "warn": "No lo confundas con el Perfekt activo: *Ich bin gefahren* es «fui»; *Die Tür ist geschlossen* es «está cerrada». La pista: en el Zustandspassiv el sujeto **no hace** nada; algo le hicieron y así quedó.",
                 "tip": "Es nuestro par «se cierra / está cerrada»: *wird geschlossen* (la acción) ↔ *ist geschlossen* (el estado).",
                 "q": [
-                    q("«La tienda está cerrada.»", "Das Geschäft ist geschlossen.", ["Das Geschäft ist geschlossen.", "Das Geschäft wird geschlossen.", "Das Geschäft hat geschlossen worden."]),
+                    q("«La tienda está cerrada.»", "Das Geschäft ist geschlossen.", ["Das Geschäft ist geschlossen.", "Das Geschäft wird geschlossen.", "Das Geschäft hat geschlossen worden."],
+                      why="Está así: *ist* + participio. *wird geschlossen* es que la están cerrando."),
                     q("Completá: *Der Tisch ___ schon gedeckt.* (ya está puesta)", "ist", ["ist", "wird", "hat"]),
                 ],
             },
@@ -161,7 +171,8 @@ WEEK = {
                 ],
                 "warn": "*Die Tür ist geöffnet worden* (alguien la abrió: Perfekt pasivo) ≠ *Die Tür ist geöffnet* (está abierta: estado). Un *worden* cambia todo.",
                 "q": [
-                    q("¿Proceso o estado? *Die Wohnung ist renoviert.*", "estado", ["estado", "proceso", "pasado"]),
+                    q("¿Proceso o estado? *Die Wohnung ist renoviert.*", "estado", ["estado", "proceso", "pasado"],
+                      why="*ist* + participio es cómo está: ya renovado. El proceso sería *wird renoviert*."),
                     q("Completá: *Das Auto ___ gerade repariert.* (lo están arreglando)", "wird", ["wird", "ist", "hat"]),
                 ],
             },

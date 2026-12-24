@@ -68,7 +68,8 @@ WEEK = {
                 "warn": "Nada de cambio vocálico: *er fahre*, *er spreche*, *er nehme*, aunque en indicativo sea *er fährt, er spricht, er nimmt*. Y los modales pierden la irregularidad: *er könne, er müsse, er wolle, er dürfe*.",
                 "q": [
                     q("Konjunktiv I de *er fährt*:", "er fahre", ["er fahre", "er führe", "er fähre"]),
-                    q("Completá con el Konjunktiv I: *Er sagt, er ___ heute arbeiten.* (müssen)", "müsse", ["müsse", "muss", "musse"]),
+                    q("Completá con el Konjunktiv I: *Er sagt, er ___ heute arbeiten.* (müssen)", "müsse", ["müsse", "muss", "müsste"],
+                      why="El Konjunktiv I conserva la diéresis del infinitivo y suma *-e*: *müsse*. *müsste* es el II."),
                 ],
             },
             {
@@ -89,8 +90,10 @@ WEEK = {
                 ],
                 "warn": "*sie seien* (Konjunktiv I) nunca se confunde con *sie sind*: por eso acá no hace falta reemplazo. Y no confundas *seid* (indicativo de *ihr*: *ihr seid*) con *seit* (desde hace): suenan igual.",
                 "q": [
-                    q("Completá con el Konjunktiv I: *Er sagt, das Hotel ___ zu teuer.*", "sei", ["sei", "ist", "seie"]),
-                    q("Completá con el Konjunktiv I: *Sie sagen, sie ___ müde.*", "seien", ["seien", "sind", "seiet"]),
+                    q("Completá con el Konjunktiv I: *Er sagt, das Hotel ___ zu teuer.*", "sei", ["sei", "ist", "wäre"],
+                      why="El Konjunktiv I de *sein* es *sei*, sin *-e*. *wäre* es el II, el de lo imaginado."),
+                    q("Completá con el Konjunktiv I: *Sie sagen, sie ___ müde.*", "seien", ["seien", "sind", "wären"],
+                      why="En plural suma *-en*: *sie seien*. *wären* es el II, y acá el I se distingue bien."),
                 ],
             },
             {
@@ -113,7 +116,8 @@ WEEK = {
                 "more": ["*kämen* sale del Präteritum *kamen* + diéresis. Así se forma el Konjunktiv II de todos los verbos irregulares (*ging → ginge*, *blieb → bliebe*): lo ves en el bloque «Leer el Konjunktiv II de los irregulares», al final de esta parte."],
                 "q": [
                     q("Completá como en un diario (con el reemplazo): *Die Nachbarn sagen, sie ___ nichts gehört.*", "hätten", ["hätten", "haben", "habe"]),
-                    q("Completá como en un diario (con el reemplazo): *Die Firmen sagen, sie ___ keine Fachkräfte finden.* (können)", "könnten", ["könnten", "können", "könne"]),
+                    q("Completá como en un diario (con el reemplazo): *Die Firmen sagen, sie ___ keine Fachkräfte finden.* (können)", "könnten", ["könnten", "können", "könne"],
+                      why="*sie können* sería igual al indicativo: por eso se pasa al II, *könnten*. *könne* es de *er*."),
                 ],
             },
             {
@@ -132,8 +136,10 @@ WEEK = {
                 ],
                 "warn": "«*Er sagte, er war krank gewesen*» o «*er sei krank war*» están mal. La forma es siempre auxiliar en Konjunktiv + participio: *er sei krank gewesen*. Elegí *haben* o *sein* como en el Perfekt (semanas 11 y 12).",
                 "q": [
-                    q("„Ich ging nach Hause.“ → *Er sagt, er ___ nach Hause gegangen.* (Konjunktiv I)", "sei", ["sei", "habe", "ist"]),
-                    q("„Ich kaufte ein Auto.“ → *Sie sagt, sie ___ ein Auto gekauft.* (Konjunktiv I)", "habe", ["habe", "sei", "hat"]),
+                    q("„Ich ging nach Hause.“ → *Er sagt, er ___ nach Hause gegangen.* (Konjunktiv I)", "sei", ["sei", "habe", "ist"],
+                      why="*gehen* va con *sein*, en Konjunktiv I: *sei gegangen*. *ist* lo afirmaría el que escribe."),
+                    q("„Ich kaufte ein Auto.“ → *Sie sagt, sie ___ ein Auto gekauft.* (Konjunktiv I)", "habe", ["habe", "sei", "hat"],
+                      why="*kaufen* va con *haben*, en Konjunktiv I: *habe gekauft*. *hat* es el indicativo."),
                 ],
             },
             {
@@ -152,7 +158,8 @@ WEEK = {
                 "warn": "En castellano el pedido indirecto va en subjuntivo («me dijo que esperara»). En alemán **no** se conjuga el verbo del pedido: va *sollen* en Konjunktiv + infinitivo al final: *Er sagte, ich solle warten.*",
                 "q": [
                     q("„Warte hier!“ → *Sie sagte, ich ___ hier warten.* (Konjunktiv I)", "solle", ["solle", "soll", "wolle"]),
-                    q("„Ich werde helfen.“ → *Er sagt, er ___ helfen.* (Konjunktiv I)", "werde", ["werde", "wird", "wurde"]),
+                    q("„Ich werde helfen.“ → *Er sagt, er ___ helfen.* (Konjunktiv I)", "werde", ["werde", "wird", "wurde"],
+                      why="El futuro contado es *werde*, el Konjunktiv I de *er wird*. *wurde* es pasado."),
                 ],
             },
             {
@@ -173,8 +180,10 @@ WEEK = {
                 ],
                 "warn": "Con *dass*, el verbo se va al final: *Er sagt, dass er krank sei*. Sin *dass*, queda en 2.º lugar: *Er sagt, er sei krank*. Mezclarlos («*Er sagt, dass er sei krank*») es un error muy frecuente.",
                 "q": [
-                    q("Completá con el Konjunktiv I: *Er sagt, dass er keine Zeit ___.*", "habe", ["habe", "hat", "haben"]),
-                    q("„Ich komme morgen.“ (dicho hace un mes) → *Sie sagte, sie komme ___.*", "am nächsten Tag", ["am nächsten Tag", "morgen", "am Tag davor"]),
+                    q("Completá con el Konjunktiv I: *Er sagt, dass er keine Zeit ___.*", "habe", ["habe", "hat", "haben"],
+                      why="El Konjunktiv I de *haben* con *er* es *habe*, que cierra la oración. *hat* es el indicativo."),
+                    q("„Ich komme morgen.“ (dicho hace un mes) → *Sie sagte, sie komme ___.*", "am nächsten Tag", ["am nächsten Tag", "morgen", "am Tag davor"],
+                      why="Contado un mes después, «mañana» ya es otro día: *am nächsten Tag*, al día siguiente."),
                 ],
             },
             {
@@ -188,8 +197,10 @@ WEEK = {
                 ],
                 "warn": "En la pregunta indirecta no va el orden de pregunta: «*Er fragte, ob hat sie Zeit*» está mal. Es una subordinada: *ob* / W- + … + verbo al final.",
                 "q": [
-                    q("„Ist das Museum geöffnet?“ → *Sie fragte, ob das Museum geöffnet ___.*", "sei", ["sei", "ist es", "seien"]),
-                    q("„Wo arbeitet er?“ → *Ich fragte, wo er ___.*", "arbeite", ["arbeite", "arbeitet er", "arbeiten"]),
+                    q("„Ist das Museum geöffnet?“ → *Sie fragte, ob das Museum geöffnet ___.*", "sei", ["sei", "ist es", "seien"],
+                      why="Con *ob* el verbo cierra, sin el *es* de la pregunta, y en Konjunktiv I: *sei*."),
+                    q("„Wo arbeitet er?“ → *Ich fragte, wo er ___.*", "arbeite", ["arbeite", "arbeitet er", "arbeiten"],
+                      why="En la pregunta contada el verbo cierra, en Konjunktiv I y sin repetir *er*: *arbeite*."),
                 ],
             },
             {
@@ -210,8 +221,10 @@ WEEK = {
                 "warn": "El Konjunktiv I **no** expresa duda del periodista ni que la frase sea falsa: es una cita neutra. Si el diario quiere marcar duda, lo dice con el verbo: *behaupten* (afirmar sin pruebas) ya sugiere «eso dice él».",
                 "tip": "En los titulares se ve a menudo la versión corta con dos puntos: *Minister: Lage unter Kontrolle.* (los dos puntos ya marcan la cita, sin Konjunktiv)",
                 "q": [
-                    q("*Er dementierte den Bericht* significa…", "Desmintió el informe.", ["Desmintió el informe.", "Confirmó el informe.", "Escribió el informe."]),
-                    q("En una charla con amigos, lo más natural es…", "Er hat gesagt, dass er krank ist.", ["Er hat gesagt, dass er krank ist.", "Er hat gesagt, dass er ist krank.", "Er hat gesagt, er seie krank."]),
+                    q("*Er dementierte den Bericht* significa…", "Desmintió el informe.", ["Desmintió el informe.", "Confirmó el informe.", "Escribió el informe."],
+                      why="*dementieren* es desmentir. Confirmar es *bestätigen*."),
+                    q("En una charla con amigos, lo más natural es…", "Er hat gesagt, dass er krank ist.", ["Er hat gesagt, dass er krank ist.", "Er hat gesagt, dass er ist krank.", "Er hat gesagt, er sei krank."],
+                      why="Hablando alcanza con *dass* y el indicativo al final. *er sei krank* está bien, pero suena a diario."),
                 ],
             },
             {
@@ -239,8 +252,8 @@ WEEK = {
                 "tip": "Si el Präteritum no tiene *a, o, u*, no hay diéresis y solo suma la *-e*: *ging → ginge*, *blieb → bliebe*, *hielt → hielte*. En esos verbos sin diéresis, *wir/sie* es igual al Präteritum (*sie gingen*): por eso ahí se pasa a *würden gehen*. Con diéresis no hay problema: *sie kamen / sie kämen*.",
                 "q": [
                     q("*Wenn sie käme, …* ¿Pasó o es irreal?", "irreal: si viniera", ["irreal: si viniera", "pasó: cuando vino", "futuro: cuando venga"]),
-                    q("Konjunktiv II de *finden* (Präteritum *fand*):", "fände", ["fände", "fande", "fünde"]),
-                    q("Konjunktiv II de *bleiben* (Präteritum *blieb*):", "bliebe", ["bliebe", "bliebte", "bleibe"]),
+                    q("Konjunktiv II de *finden* (Präteritum *fand*):", "fände", ["fände", "finde", "fanden"]),
+                    q("Konjunktiv II de *bleiben* (Präteritum *blieb*):", "bliebe", ["bliebe", "blieben", "bleibe"]),
                 ],
             },
         ],
@@ -267,7 +280,7 @@ WEEK = {
         # parte 0 — el Konjunktiv I
         ch(0, "Elegí el Konjunktiv I.", "Er sagt, er ___ morgen. (kommen)", "komme", ["komme", "kommt", "käme"], "Raíz *komm-* + *-e*."),
         ch(0, "Elegí el Konjunktiv I.", "Sie sagt, sie ___ keine Zeit. (haben)", "habe", ["habe", "hat", "hatte"], "*sie habe*: distinto de *sie hat*, así que sirve."),
-        ch(0, "Elegí el Konjunktiv I.", "Er sagt, er ___ krank.", "sei", ["sei", "ist", "seie"], "*sein* → *er sei*."),
+        ch(0, "Elegí el Konjunktiv I.", "Er sagt, er ___ krank.", "sei", ["sei", "ist", "wäre"], "*sein* → *er sei*."),
         ch(0, "Elegí el Konjunktiv I.", "Sie erklärt, sie ___ nach Wien. (fahren)", "fahre", ["fahre", "fährt", "fähre"], "Sin cambio vocálico: *sie fahre*."),
         ch(0, "Elegí el Konjunktiv I.", "Der Minister sagt, er ___ dazu nichts sagen. (können)", "könne", ["könne", "kann", "konnte"], "Modal sin irregularidad: *er könne*."),
         ch(0, "Elegí el Konjunktiv I.", "Die Kunden sagen, sie ___ zufrieden.", "seien", ["seien", "sind", "sei"], "Plural de *sein*: *sie seien*."),

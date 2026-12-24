@@ -43,8 +43,10 @@ WEEK = {
                 "warn": "El error típico es dejar el orden del castellano: «weil ich habe keine Zeit» está mal (aunque lo vas a escuchar en la calle). En el examen y por escrito: *weil ich keine Zeit **habe***.",
                 "tip": "Después de *weil* casi siempre viene el sujeto y al final el verbo: *weil + sujeto + … + verbo*.",
                 "q": [
-                    q("¿Cuál es correcta?", "Ich lerne, weil ich eine Prüfung habe.", ["Ich lerne, weil ich eine Prüfung habe.", "Ich lerne, weil ich habe eine Prüfung.", "Ich lerne, weil habe ich eine Prüfung."]),
-                    q("Completá: *Er bleibt im Bett, weil er Fieber ___.*", "hat", ["hat", "haben", "habe"]),
+                    q("¿Cuál es correcta?", "Ich lerne, weil ich eine Prüfung habe.", ["Ich lerne, weil ich eine Prüfung habe.", "Ich lerne, weil ich habe eine Prüfung.", "Ich lerne, weil habe ich eine Prüfung."],
+                      why="*weil* manda el verbo al final de todo: *weil ich eine Prüfung **habe***."),
+                    q("Completá: *Er bleibt im Bett, weil er Fieber ___.*", "hat", ["hat", "haben", "habe"],
+                      why="El verbo es de *er*: *er … hat*. Que vaya al final no lo pasa a infinitivo."),
                 ],
             },
             {
@@ -65,8 +67,10 @@ WEEK = {
                 "warn": "«weil ich stehe früh auf» y «weil ich früh auf stehe» están mal: el separable va **junto y al final**: *weil ich früh aufstehe*.",
                 "tip": "Pensalo así: armá la oración normal y después mandá el verbo conjugado a la cola, detrás de todo.",
                 "q": [
-                    q("…, weil ich morgen früh ___.", "anfange", ["anfange", "fange an", "anfangen"]),
-                    q("…, weil er keine Zeit ___.", "gehabt hat", ["gehabt hat", "hat gehabt", "gehabt ist"]),
+                    q("…, weil ich morgen früh ___.", "anfange", ["anfange", "fange an", "anfangen"],
+                      why="En la subordinada el separable se junta otra vez, al final: *anfange*. Y sigue siendo de *ich*."),
+                    q("…, weil er keine Zeit ___.", "gehabt hat", ["gehabt hat", "hat gehabt", "gehabt ist"],
+                      why="Al final va primero el participio y después el conjugado: *gehabt hat*. Y *haben* va con *haben*, no con *sein*."),
                 ],
             },
             {
@@ -84,8 +88,10 @@ WEEK = {
                 "warn": "A *Warum?* se contesta con *weil*, nunca con *denn*: «Denn ich habe Hunger» solo, como respuesta, está mal.",
                 "more": ["Las otras conjunciones que no mueven el verbo son *und, aber, oder, sondern*: con *denn* forman el grupo de las «posición cero»."],
                 "q": [
-                    q("Completá: *Ich gehe schlafen, denn ich ___ müde.*", "bin", ["bin", "ist", "sein"]),
-                    q("Respondé: *Warum lachst du?*", "Weil der Film lustig ist.", ["Weil der Film lustig ist.", "Denn der Film ist lustig.", "Weil der Film ist lustig."]),
+                    q("Completá: *Ich gehe schlafen, denn ich ___ müde.*", "bin", ["bin", "ist", "sein"],
+                      why="*denn* no mueve nada: *ich bin* queda junto y conjugado, como en una oración suelta."),
+                    q("Respondé: *Warum lachst du?*", "Weil der Film lustig ist.", ["Weil der Film lustig ist.", "Denn der Film ist lustig.", "Weil der Film ist lustig."],
+                      why="Una respuesta suelta empieza con *Weil*, y el verbo va al final. *Denn* necesita una oración antes."),
                 ],
             },
             {
@@ -100,8 +106,10 @@ WEEK = {
                 "warn": "*dass* (conjunción, «que») se escribe con **ss**; *das* (artículo o «eso») con **una s**: *Ich weiß, dass das stimmt* = sé que eso es cierto. Y el «que» de «el libro que leo» no es *dass*: eso es otra cosa (semana 24).",
                 "tip": "Donde en castellano viene subjuntivo («espero que **vengas**»), en alemán va presente común: *Ich hoffe, dass du kommst*.",
                 "q": [
-                    q("Completá: *Ich denke, ___ das eine gute Idee ist.*", "dass", ["dass", "das", "weil"]),
-                    q("¿Cuál es correcta?", "Ich hoffe, dass du kommst.", ["Ich hoffe, dass du kommst.", "Ich hoffe, dass kommst du.", "Ich hoffe, dass du kommen."]),
+                    q("Completá: *Ich denke, ___ das eine gute Idee ist.*", "dass", ["dass", "das", "weil"],
+                      why="Une dos oraciones: *dass*, con doble *s*. *das* es «el» o «eso», y *weil*, «porque»."),
+                    q("¿Cuál es correcta?", "Ich hoffe, dass du kommst.", ["Ich hoffe, dass du kommst.", "Ich hoffe, dass kommst du.", "Ich hoffe, dass du kommen."],
+                      why="*dass* manda el verbo al final, conjugado con *du*: *dass du kommst*."),
                 ],
             },
             {
@@ -122,8 +130,10 @@ WEEK = {
                 "warn": "«Tenés razón» es *du hast recht*, con *haben*: «du bist recht» no existe. Y *Meiner Meinung nach ich finde…* está mal: después de *Meiner Meinung nach* va el verbo.",
                 "more": ["*Das ist mir egal* = me da igual. *Mir ist das egal* también."],
                 "q": [
-                    q("«Tenés razón.»", "Du hast recht.", ["Du hast recht.", "Du bist recht.", "Du hast Grund."]),
-                    q("Completá: *Meiner Meinung nach ___ das Essen zu teuer.*", "ist", ["ist", "das ist", "sein"]),
+                    q("«Tenés razón.»", "Du hast recht.", ["Du hast recht.", "Du bist recht.", "Du hast Grund."],
+                      why="En alemán la razón se tiene: *recht haben*, *du hast recht*. *Grund* es el motivo."),
+                    q("Completá: *Meiner Meinung nach ___ das Essen zu teuer.*", "ist", ["ist", "das ist", "sein"],
+                      why="*Meiner Meinung nach* ocupa el primer lugar: sigue el verbo, *ist*, y después *das Essen*."),
                 ],
             },
             {
@@ -138,8 +148,10 @@ WEEK = {
                 "warn": "Donde en castellano usás subjuntivo («cuando **llegue**»), en alemán va el presente común: *wenn ich ankomme*. Y para contar **una sola vez en el pasado** («cuando era chico») no va *wenn*: eso lo ves en la semana 21.",
                 "tip": "*wenn* casi nunca es «si» en una pregunta indirecta («no sé si viene»): eso es otra palabra, que vas a ver más adelante.",
                 "q": [
-                    q("«Si llueve, me quedo en casa.» ¿Qué conector?", "wenn", ["wenn", "weil", "ob"]),
-                    q("Completá: *Ich helfe dir, wenn ich Zeit ___.*", "habe", ["habe", "hat", "haben"]),
+                    q("«Si llueve, me quedo en casa.» ¿Qué conector?", "wenn", ["wenn", "weil", "ob"],
+                      why="«Si» de condición es *wenn*. *ob* es el «si» de «no sé si…», y *weil*, «porque»."),
+                    q("Completá: *Ich helfe dir, wenn ich Zeit ___.*", "habe", ["habe", "hat", "haben"],
+                      why="El verbo va al final, pero sigue siendo de *ich*: *habe*."),
                 ],
             },
             {
@@ -158,8 +170,10 @@ WEEK = {
                 "warn": "«Wenn es regnet, ich bleibe zu Hause» está mal: la subordinada ya es la posición 1, así que el verbo de la principal va ya, antes del sujeto: *…, bleibe ich zu Hause*.",
                 "tip": "Es la misma regla de *Am Montag arbeite ich*: lo que sea que vaya primero, el verbo sigue segundo.",
                 "q": [
-                    q("¿Cuál es correcta?", "Wenn ich Zeit habe, lese ich.", ["Wenn ich Zeit habe, lese ich.", "Wenn ich Zeit habe, ich lese.", "Wenn ich habe Zeit, lese ich."]),
-                    q("Completá: *Weil es kalt ist, ___ ich eine Jacke an.*", "ziehe", ["ziehe", "ich ziehe", "anziehe"]),
+                    q("¿Cuál es correcta?", "Wenn ich Zeit habe, lese ich.", ["Wenn ich Zeit habe, lese ich.", "Wenn ich Zeit habe, ich lese.", "Wenn ich habe Zeit, lese ich."],
+                      why="Toda la primera parte ocupa el primer lugar: después de la coma viene el verbo, *lese ich*."),
+                    q("Completá: *Weil es kalt ist, ___ ich eine Jacke an.*", "ziehe", ["ziehe", "ich ziehe", "anziehe"],
+                      why="Después de la coma va el verbo, y el *ich* ya está escrito detrás. *an* queda al final: *ziehe … an*."),
                 ],
             },
             {
@@ -177,8 +191,10 @@ WEEK = {
                 "warn": "Calco del castellano: «deshalb ich bleibe zu Hause». Está mal: después de *deshalb* va el **verbo**: *deshalb bleibe ich*. Y no lo confundas con *weil*: «Ich bleibe zu Hause, deshalb ich krank bin» dice otra cosa (y está mal armado).",
                 "tip": "Pregunta para elegir: ¿lo que sigue es el motivo («porque…»)? → *weil/denn*. ¿Es el resultado («por eso…»)? → *deshalb*.",
                 "q": [
-                    q("¿Cuál es correcta?", "Ich habe Hunger, deshalb koche ich.", ["Ich habe Hunger, deshalb koche ich.", "Ich habe Hunger, deshalb ich koche.", "Ich habe Hunger, deshalb ich koche nicht."]),
-                    q("«Estoy cansado, por eso me voy a dormir.»", "Ich bin müde, deshalb gehe ich schlafen.", ["Ich bin müde, deshalb gehe ich schlafen.", "Ich bin müde, weil ich schlafen gehe.", "Ich bin müde, deshalb ich gehe schlafen."]),
+                    q("¿Cuál es correcta?", "Ich habe Hunger, deshalb koche ich.", ["Ich habe Hunger, deshalb koche ich.", "Ich habe Hunger, deshalb ich koche.", "Ich habe Hunger, deshalb ich koche nicht."],
+                      why="*deshalb* ocupa el primer lugar, así que sigue el verbo: *deshalb koche ich*."),
+                    q("«Estoy cansado, por eso me voy a dormir.»", "Ich bin müde, deshalb gehe ich schlafen.", ["Ich bin müde, deshalb gehe ich schlafen.", "Ich bin müde, weil ich schlafen gehe.", "Ich bin müde, deshalb ich gehe schlafen."],
+                      why="El sueño es la causa y dormir, la consecuencia: *deshalb*, con el verbo enseguida. *weil* lo daría vuelta."),
                 ],
             },
             {
@@ -194,7 +210,8 @@ WEEK = {
                 "tip": "Prueba: si en castellano entra «sino», es *sondern*; si entra «pero», es *aber*.",
                 "q": [
                     q("Completá: *Er kommt nicht heute, ___ morgen.*", "sondern", ["sondern", "aber", "denn"]),
-                    q("Completá: *Ich bin müde, ___ ich komme mit.*", "aber", ["aber", "sondern", "deshalb"]),
+                    q("Completá: *Ich bin müde, ___ ich komme mit.*", "aber", ["aber", "sondern", "deshalb"],
+                      why="No hay ninguna negación que corregir: «pero» es *aber*. *sondern* necesita un *nicht* o un *kein* antes."),
                 ],
             },
             {
@@ -215,8 +232,10 @@ WEEK = {
                 "tip": "Estas partículas no se traducen palabra por palabra: en castellano el mismo efecto lo hacen el tono, «che», «dale», «un toque».",
                 "more": ["La lista completa de partículas (*ja, eben, halt, wohl, schon…*) llega en la semana 46."],
                 "q": [
-                    q("¿Qué hace *denn* en *Wie heißt du denn?*", "suaviza la pregunta", ["suaviza la pregunta", "significa «porque»", "significa «entonces»"]),
-                    q("Pedido amable: *Kannst du ___ das Fenster aufmachen?*", "mal", ["mal", "denn", "aber"]),
+                    q("¿Qué hace *denn* en *Wie heißt du denn?*", "suaviza la pregunta", ["suaviza la pregunta", "significa «porque»", "significa «entonces»"],
+                      why="Adentro de la pregunta, *denn* solo la hace más amable: «¿y cómo te llamás?». «Porque» es entre dos oraciones."),
+                    q("Pedido amable: *Kannst du ___ das Fenster aufmachen?*", "mal", ["mal", "denn", "aber"],
+                      why="*mal* le saca peso a un pedido: «¿me abrís un toque la ventana?». *denn* es de las preguntas de curiosidad."),
                 ],
             },
         ],

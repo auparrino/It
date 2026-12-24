@@ -45,8 +45,10 @@ WEEK = {
                 "warn": "«más grande que» es *größer als*, nunca «mehr groß als». *mehr* es solo «más cantidad»: *mehr Zeit, mehr Geld*.",
                 "more": ["*teuer* y *dunkel* pierden la *e*: *teurer, dunkler*."],
                 "q": [
-                    q("Completá: *Der Zug ist schnell___ als der Bus.*", "-er", ["-er", "-est", "-e"]),
-                    q("Completá: *Berlin ist größer ___ Hamburg.*", "als", ["als", "wie", "dass"]),
+                    q("Completá: *Der Zug ist ___ als der Bus.* (schnell)", "schneller", ["schneller", "schnell", "am schnellsten"],
+                      why="«Más rápido» es una sola palabra: *schneller*, con *-er*. *am schnellsten* es el más rápido de todos."),
+                    q("Completá: *Berlin ist größer ___ Hamburg.*", "als", ["als", "wie", "dass"],
+                      why="Después de un *-er* de comparar, «que» es *als*. *wie* va con *so … wie*, tan como."),
                 ],
             },
             {
@@ -69,8 +71,10 @@ WEEK = {
                 "warn": "«Es más grande que yo» (de edad) es *älter*, no *größer*: *größer* es de tamaño o altura.",
                 "more": ["No todos los cortos llevan diéresis: *laut → lauter, voll → voller*. Con los de la tabla cubrís casi todo."],
                 "q": [
-                    q("Comparativo de *alt*:", "älter", ["älter", "alter", "mehr alt"]),
-                    q("Completá: *Im Winter ist es ___ als im Herbst.* (kalt)", "kälter", ["kälter", "kalter", "kältest"]),
+                    q("Comparativo de *alt*:", "älter", ["älter", "alter", "mehr alt"],
+                      why="*alt* suma *-er* y diéresis: *älter*. No existe el «más» aparte, y *alter* es otra forma de «viejo»."),
+                    q("Completá: *Im Winter ist es ___ als im Herbst.* (kalt)", "kälter", ["kälter", "kalter", "kältest"],
+                      why="*kalt* suma *-er* y diéresis: *kälter*. *kalter* es «frío» delante de un masculino."),
                 ],
             },
             {
@@ -85,8 +89,10 @@ WEEK = {
                 "warn": "Muchos alemanes dicen «größer wie» al hablar, pero en el estándar es *größer als*. *wie* va solo con la igualdad.",
                 "tip": "*als* = desigualdad (más, menos); *wie* = igualdad (tan, igual de).",
                 "q": [
-                    q("Completá: *Köln ist nicht so groß ___ Berlin.*", "wie", ["wie", "als", "so"]),
-                    q("Completá: *Paris ist teurer ___ Rom.*", "als", ["als", "wie", "dass"]),
+                    q("Completá: *Köln ist nicht so groß ___ Berlin.*", "wie", ["wie", "als", "so"],
+                      why="Con *so* va *wie*: *nicht so groß wie*, no tan grande como. *als* va con el *-er*: *größer als*."),
+                    q("Completá: *Paris ist teurer ___ Rom.*", "als", ["als", "wie", "dass"],
+                      why="*teurer* ya compara: «que» es *als*. *wie* es para «tan … como»."),
                 ],
             },
             {
@@ -100,8 +106,10 @@ WEEK = {
                 ],
                 "warn": "«es el más caro» después de *sein* es *Er ist am teuersten*: ni «am meisten teuer» ni «der meist teuer».",
                 "q": [
-                    q("Superlativo de *schön* (después del verbo):", "am schönsten", ["am schönsten", "am schönesten", "am schönste"]),
-                    q("Superlativo de *heiß*:", "am heißesten", ["am heißesten", "am heißsten", "am heißten"]),
+                    q("Superlativo de *schön* (después del verbo):", "am schönsten", ["am schönsten", "am schöner", "am schönste"],
+                      why="Después del verbo, el superlativo es *am* + *-sten*: *am schönsten*. *schöner* es solo «más lindo»."),
+                    q("Superlativo de *heiß*:", "am heißesten", ["am heißesten", "am heißer", "am heißeste"],
+                      why="*heiß* termina en *ß*: lleva una *e* de apoyo, *am heißesten*. *heißer* es solo «más caliente»."),
                 ],
             },
             {
@@ -123,8 +131,10 @@ WEEK = {
                 "warn": "*gern – lieber – am liebsten* es cómo decís **qué preferís**: *Ich fahre lieber mit dem Zug* (prefiero ir en tren). «gerner» no existe.",
                 "more": ["*hoch* pierde la *c* delante del sustantivo y en el comparativo: *der hohe Berg, höher*; en el superlativo vuelve: *am höchsten*."],
                 "q": [
-                    q("Completá: *Ich trinke ___ Wasser als Saft.* (preferencia)", "lieber", ["lieber", "gerner", "mehr gern"]),
-                    q("Comparativo de *gut*:", "besser", ["besser", "guter", "mehr gut"]),
+                    q("Completá: *Ich trinke ___ Wasser als Saft.* (preferencia)", "lieber", ["lieber", "am liebsten", "mehr gern"],
+                      why="*gern* compara con otra palabra: *lieber … als*. *am liebsten* es lo que más te gusta, sin *als*."),
+                    q("Comparativo de *gut*:", "besser", ["besser", "guter", "mehr gut"],
+                      why="*gut* es irregular, como «bueno, mejor»: *besser*."),
                 ],
             },
             {
@@ -145,8 +155,10 @@ WEEK = {
                 "warn": "*am* va solo cuando el superlativo está **solo**, después del verbo: *Diese Stadt ist am schönsten* / *Das ist die schönste Stadt*. «die am schönsten Stadt» está mal.",
                 "more": ["El comparativo delante del sustantivo lleva **dos** colas: la del comparativo (*-er*) y la del caso (*-e / -en*): *der billig-er-e Pullover, mit dem billig-er-en Ticket*. «el más barato de los dos» también es comparativo: *der billigere*. Con *ein* se usan las terminaciones de la semana 19: *ein größeres Auto*."],
                 "q": [
-                    q("Completá: *Der Juli ist der ___ Monat.* (heiß)", "heißeste", ["heißeste", "heißesten", "am heißesten"]),
-                    q("Completá: *Wir nehmen das billig___ Zimmer.* (el más barato)", "-ste", ["-ste", "-sten", "-er"]),
+                    q("Completá: *Der Juli ist der ___ Monat.* (heiß)", "heißeste", ["heißeste", "heißesten", "am heißesten"],
+                      why="Delante del sustantivo va sin *am* y con la terminación de *der*: *der heißeste Monat*."),
+                    q("Completá: *Wir nehmen das billig___ Zimmer.* (el más barato)", "-ste", ["-ste", "-sten", "-er"],
+                      why="«El más barato» delante del sustantivo es *-ste*: *das billigste Zimmer*. *-er* es solo «más barato»."),
                 ],
             },
             {
@@ -165,8 +177,10 @@ WEEK = {
                 "warn": "«Hace frío» = *Es ist kalt*; «tengo frío» = *Mir ist kalt* (dativo, como en la semana 13). *Ich bin kalt* sería «soy frío», de carácter.",
                 "tip": "Bajo cero: *minus fünf Grad*. Y *das Wetter* es el tiempo de hoy; *das Klima*, el de todo el año.",
                 "q": [
-                    q("¿Cómo decís «Llueve»?", "Es regnet.", ["Es regnet.", "Es macht Regen.", "Es ist regnet."]),
-                    q("«Tengo frío» es…", "Mir ist kalt.", ["Mir ist kalt.", "Ich bin kalt.", "Ich habe kalt."]),
+                    q("¿Cómo decís «Llueve»?", "Es regnet.", ["Es regnet.", "Es macht Regen.", "Es ist regnet."],
+                      why="El tiempo usa un verbo propio: *Es regnet*. No hay «hacer», y *ist* no se le suma."),
+                    q("«Tengo frío» es…", "Mir ist kalt.", ["Mir ist kalt.", "Ich bin kalt.", "Ich habe kalt."],
+                      why="El frío te pasa a vos: dativo, *mir ist kalt*. *Ich bin kalt* es «soy una persona fría»."),
                 ],
             },
             {
@@ -187,8 +201,10 @@ WEEK = {
                 "warn": "Ojo con las estaciones al revés: *im Dezember* en Alemania es invierno; en el Río de la Plata, verano. Si hablás de tu ciudad, aclaralo: *Bei uns ist im Juli Winter*.",
                 "tip": "Tu estación favorita: *Der Herbst gefällt mir am besten* o *Den Herbst mag ich am liebsten* (*ich mag, du magst* = me gusta, te gusta: del verbo *mögen*).",
                 "q": [
-                    q("Completá: *___ Winter schneit es.*", "Im", ["Im", "Am", "In"]),
-                    q("¿Qué estación es *der Herbst*?", "el otoño", ["el otoño", "la primavera", "el invierno"]),
+                    q("Completá: *___ Winter schneit es.*", "Im", ["Im", "Am", "In"],
+                      why="Las estaciones van con *im*: *im Winter*. *am* es para los días."),
+                    q("¿Qué estación es *der Herbst*?", "el otoño", ["el otoño", "la primavera", "el invierno"],
+                      why="*der Herbst* es el otoño. La primavera es *der Frühling*, y el invierno, *der Winter*."),
                 ],
             },
         ],
@@ -230,12 +246,12 @@ WEEK = {
         tr(0, "Hoy hace más calor que ayer.", "Heute ist es wärmer als gestern.", ["Heute ist es wärmer als gestern.", "Es ist heute wärmer als gestern.", "Heute ist es heißer als gestern.", "Es ist heute heißer als gestern."], "*es ist* + comparativo + *als*."),
         tr(0, "Soy tan alto como vos.", "Ich bin so groß wie du.", ["Ich bin so groß wie du.", "Ich bin genauso groß wie du.", "Ich bin so gross wie du.", "Ich bin genauso gross wie du."], "Igualdad: *so … wie*. Para personas, «alto» es *groß*."),
         # parte 1 — superlativo e irregulares
-        ch(1, "Elegí el superlativo.", "Im Juli ist es ___. (heiß)", "am heißesten", ["am heißesten", "am heißsten", "am meisten heiß"], "*heiß* termina en *ß*: *am heißesten*."),
-        ch(1, "Elegí.", "Ich trinke ___ Tee als Kaffee.", "lieber", ["lieber", "gerner", "besser"], "Preferencia: *gern → lieber*."),
+        ch(1, "Elegí el superlativo.", "Im Juli ist es ___. (heiß)", "am heißesten", ["am heißesten", "am heißer", "am meisten heiß"], "*heiß* termina en *ß*: *am heißesten*."),
+        ch(1, "Elegí.", "Ich trinke ___ Tee als Kaffee.", "lieber", ["lieber", "am liebsten", "besser"], "Preferencia: *gern → lieber*."),
         ch(1, "Elegí.", "Pizza schmeckt mir ___ als Pasta.", "besser", ["besser", "guter", "mehr gut"], "*gut → besser*."),
         ch(1, "Elegí.", "Wer hat ___ Geld, Anna oder Paul?", "mehr", ["mehr", "viel", "mehrere"], "*viel → mehr*."),
         ch(1, "Elegí.", "Das ist ___ Stadt in Deutschland.", "die größte", ["die größte", "die am größten", "die größer"], "Delante del sustantivo, sin *am*: *die größte Stadt*."),
-        ch(1, "Elegí.", "Am Sonntag schlafe ich ___ lange.", "am liebsten", ["am liebsten", "am gernsten", "am meisten"], "*gern → lieber → am liebsten*."),
+        ch(1, "Elegí.", "Am Sonntag schlafe ich ___ lange.", "am liebsten", ["am liebsten", "mehr", "am meisten"], "*gern → lieber → am liebsten*."),
         ch(1, "Elegí.", "Der Winter ist die ___ Jahreszeit.", "kälteste", ["kälteste", "kältesten", "am kältesten"], "Nominativo femenino tras *die*: *-e*."),
         li(1, "lieber", ["lieber", "Leber", "liebe"], "*lieber* (preferentemente) tiene *ie* larga y termina en *-er*. *die Leber* es el hígado."),
         cz(1, "Escribí el superlativo con *am*. (schnell)", "Das Flugzeug ist ___.", "am schnellsten", note="*am* + *-sten*."),

@@ -43,8 +43,10 @@ WEEK = {
                 "warn": "«Ich aufstehe» no existe. En una oración simple en presente el prefijo no queda pegado: *Ich stehe auf*. Y va realmente al **final**, después de todo lo demás: *Ich stehe am Montag um sechs Uhr auf*.",
                 "tip": "En el diccionario y en el infinitivo se ven juntos: *aufstehen*. El acento cae siempre en el prefijo: *AUFstehen, EINkaufen*.",
                 "q": [
-                    q("¿Qué oración es correcta?", "Ich stehe um sieben Uhr auf.", ["Ich stehe um sieben Uhr auf.", "Ich aufstehe um sieben Uhr.", "Ich stehe auf um sieben Uhr."]),
-                    q("Completá: *Wir kaufen am Samstag ___.*", "ein", ["ein", "an", "auf"]),
+                    q("¿Qué oración es correcta?", "Ich stehe um sieben Uhr auf.", ["Ich stehe um sieben Uhr auf.", "Ich aufstehe um sieben Uhr.", "Ich stehe auf um sieben Uhr."],
+                      why="El verbo se parte: *stehe* va segundo y *auf*, al final de todo, después de la hora."),
+                    q("Completá: *Wir kaufen am Samstag ___.*", "ein", ["ein", "an", "auf"],
+                      why="El verbo es *einkaufen*, hacer las compras: al final queda *ein*. *ankaufen* y *aufkaufen* son otros verbos."),
                 ],
             },
             {
@@ -65,8 +67,10 @@ WEEK = {
                 ],
                 "warn": "*ihr ladet ein* lleva una e de apoyo (raíz en *-d*), como *ihr arbeitet*. Y *er lädt* lleva diéresis, como *er fährt*.",
                 "q": [
-                    q("Completá: *Der Kurs ___ um neun Uhr an.*", "fängt", ["fängt", "fangt", "fängst"]),
-                    q("Completá: *Du ___ viel fern.*", "siehst", ["siehst", "sehst", "sieht"]),
+                    q("Completá: *Der Kurs ___ um neun Uhr an.*", "fängt", ["fängt", "fangt", "fängst"],
+                      why="Es *anfangen*, y con *er* la *a* lleva diéresis: *fängt … an*. *fängst* es de *du*."),
+                    q("Completá: *Du ___ viel fern.*", "siehst", ["siehst", "seht", "sieht"],
+                      why="Es *fernsehen*, y con *du* la *e* pasa a *ie*: *du siehst fern*. *sieht* es de *er*, y *seht*, de *ihr*."),
                 ],
             },
             {
@@ -83,7 +87,8 @@ WEEK = {
                 "tip": "Pista: si el prefijo también existe como palabra suelta (*auf, an, mit, ab, ein* ~ *in*), casi siempre se separa. *be-* y *ver-* no son palabras solas: no se separan.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich will heute einkaufen.", ["Ich will heute einkaufen.", "Ich will heute kaufen ein.", "Ich will einkaufen heute."]),
-                    q("¿Cuál **no** es separable?", "besuchen", ["besuchen", "anrufen", "mitkommen"]),
+                    q("¿Cuál **no** es separable?", "besuchen", ["besuchen", "anrufen", "mitkommen"],
+                      why="*be-* nunca se separa: *ich besuche dich*. *an-* y *mit-* sí: *ich rufe an*, *ich komme mit*."),
                 ],
             },
             {
@@ -103,8 +108,10 @@ WEEK = {
                 "warn": "*Viertel vor neun* es 8:45 (nueve menos cuarto), no 9:45. La hora que se nombra es la **siguiente**, como en «nueve menos cuarto».",
                 "more": ["En el este y el sur de Alemania y en Austria vas a escuchar *viertel neun* (= 8:15) y *dreiviertel neun* (= 8:45). Si no estás seguro, preguntá: *Also um acht Uhr fünfzehn?*"],
                 "q": [
-                    q("*Viertel vor zehn* es…", "9:45", ["9:45", "10:15", "10:45"]),
-                    q("¿Cómo decís 6:15 en la calle?", "Viertel nach sechs", ["Viertel nach sechs", "Viertel vor sechs", "Viertel nach sieben"]),
+                    q("*Viertel vor zehn* es…", "9:45", ["9:45", "10:15", "10:45"],
+                      why="*vor* es lo que falta: un cuarto **antes** de las diez, 9:45. *Viertel nach zehn* son las 10:15."),
+                    q("¿Cómo decís 6:15 en la calle?", "Viertel nach sechs", ["Viertel nach sechs", "Viertel vor sechs", "Viertel nach sieben"],
+                      why="6:15 es un cuarto **después** de las seis: *Viertel nach sechs*. Con *vor* serían las 5:45."),
                 ],
             },
             {
@@ -127,8 +134,10 @@ WEEK = {
                 "warn": "*fünf vor halb neun* parece un trabalenguas: pensá «cinco antes de la media hacia las nueve» = 8:25. Si te mareás, *zwanzig nach acht* y *fünfundzwanzig nach acht* también se entienden.",
                 "tip": "Para preguntar la hora: *Wie spät ist es?* Para preguntar a qué hora: *Um wie viel Uhr…?* o *Wann…?*",
                 "q": [
-                    q("*zehn vor sieben* es…", "6:50", ["6:50", "7:10", "7:50"]),
-                    q("*fünf nach halb vier* es…", "3:35", ["3:35", "4:35", "3:25"]),
+                    q("*zehn vor sieben* es…", "6:50", ["6:50", "7:10", "7:50"],
+                      why="*vor* es «antes de»: diez minutos antes de las siete, 6:50. Con *nach* serían las 7:10."),
+                    q("*fünf nach halb vier* es…", "3:35", ["3:35", "4:35", "3:25"],
+                      why="*halb vier* son las 3:30; cinco después (*nach*), las 3:35. *fünf vor halb vier* serían las 3:25."),
                 ],
             },
             {
@@ -144,7 +153,8 @@ WEEK = {
                 "warn": "*Termin* no es «término»: es «turno» o «cita». Y para un encuentro con amigos se dice más *Wir treffen uns…* (nos encontramos) o *Wir sind verabredet*.",
                 "tip": "En Alemania la puntualidad se toma en serio: *pünktlich* es llegar a la hora, no quince minutos después.",
                 "q": [
-                    q("«¿Tenés tiempo el viernes?»", "Hast du am Freitag Zeit?", ["Hast du am Freitag Zeit?", "Bist du am Freitag Zeit?", "Hast du im Freitag Zeit?"]),
+                    q("«¿Tenés tiempo el viernes?»", "Hast du am Freitag Zeit?", ["Hast du am Freitag Zeit?", "Bist du am Freitag Zeit?", "Hast du im Freitag Zeit?"],
+                      why="«Tener tiempo» es con *haben*, y los días van con *am*: *Hast du am Freitag Zeit?*"),
                     q("*der Termin* es…", "el turno, la cita", ["el turno, la cita", "el final", "el término"]),
                 ],
             },
@@ -162,8 +172,10 @@ WEEK = {
                 "tip": "Aprendé *dich* y *mich* como fórmula: son «te» y «me» como objeto (*Ich hole dich ab* = te paso a buscar; *Ruf mich an* = llamame), los pronombres en acusativo de la semana 4. Van después del verbo, no antes como en castellano.",
                 "more": ["*Ich lade dich ein* también quiere decir «yo invito» (pago yo) en un bar.", "*ins Kino* = al cine: por ahora, frase hecha."],
                 "q": [
-                    q("¿Cómo rechazás con amabilidad?", "Leider kann ich nicht.", ["Leider kann ich nicht.", "Nein.", "Ich will nicht."]),
-                    q("Completá: *Kommst du ___?*", "mit", ["mit", "zusammen", "ein"]),
+                    q("¿Cómo rechazás con amabilidad?", "Leider kann ich nicht.", ["Leider kann ich nicht.", "Nein.", "Ich will nicht."],
+                      why="*Leider* («lamentablemente») es lo que lo hace amable. *Ich will nicht* es «no quiero»."),
+                    q("Completá: *Kommst du ___?*", "mit", ["mit", "zusammen", "ein"],
+                      why="El verbo es *mitkommen*, venir con uno: *Kommst du mit?* «Con uno» ya está en *mit*."),
                 ],
             },
             {
@@ -190,9 +202,12 @@ WEEK = {
                 "warn": "El cambio no pasa con *ihr* ni con *wir*: *ihr gebt, ihr lauft*, nunca «ihr gibt» ni «ihr läuft». Y fijate en la doble consonante: *treffen → trifft* (con ff), *vergessen → vergisst* (con ss: *du vergisst* y *er vergisst* son iguales).",
                 "tip": "En el diccionario estos verbos aparecen con la forma de *er*: *geben (gibt)*, *laufen (läuft)*. Aprendelos de a pares.",
                 "q": [
-                    q("Completá: *Er ___ mir das Buch.* (geben)", "gibt", ["gibt", "gebt", "gibst"]),
-                    q("Completá: *Ihr ___ jeden Tag.* (laufen)", "lauft", ["lauft", "läuft", "läufst"]),
-                    q("Completá: *Lisa ___ ihre Freundin im Café.* (treffen)", "trifft", ["trifft", "treft", "trefft"]),
+                    q("Completá: *Er ___ mir das Buch.* (geben)", "gibt", ["gibt", "gebt", "gibst"],
+                      why="*geben* cambia la *e* con *er*: *er gibt*. *gibst* es de *du*, y *gebt*, de *ihr*."),
+                    q("Completá: *Ihr ___ jeden Tag.* (laufen)", "lauft", ["lauft", "läuft", "läufst"],
+                      why="El cambio es de *du* y *er*. Con *ihr* la vocal no cambia: *ihr lauft*."),
+                    q("Completá: *Lisa ___ ihre Freundin im Café.* (treffen)", "trifft", ["trifft", "triffst", "trefft"],
+                      why="*treffen* cambia con *sie* (ella): *sie trifft*. *triffst* es de *du*, y *trefft*, de *ihr*."),
                 ],
             },
         ],
@@ -221,8 +236,8 @@ WEEK = {
         ch(0, "Elegí la forma correcta.", "Er ___ am Abend fern.", "sieht", ["sieht", "seht", "siehst"], "*fernsehen*: como *sehen* → *er sieht fern*."),
         ch(0, "Elegí la forma correcta.", "Der Film ___ um acht Uhr an.", "fängt", ["fängt", "fangt", "fange"], "*anfangen*: *a → ä* con *er/sie/es*."),
         ch(0, "Elegí el orden correcto.", "(Mañana tengo que levantarme temprano.)", "Ich muss morgen früh aufstehen.", ["Ich muss morgen früh aufstehen.", "Ich muss morgen früh stehe auf.", "Ich muss aufstehen morgen früh."], "Con modal, el separable va entero al final."),
-        ch(0, "Elegí la forma correcta.", "(No lo entiendo.)", "Ich verstehe das nicht.", ["Ich verstehe das nicht.", "Ich stehe das nicht ver.", "Ich verstehe nicht das."], "*ver-* no se separa nunca: *ich verstehe*."),
-        ch(0, "Elegí la forma correcta.", "Sie ___ uns zum Essen ein.", "lädt", ["lädt", "ladet", "ladt"], "*einladen* → *sie lädt ein*."),
+        ch(0, "Elegí la forma correcta.", "(No lo entiendo.)", "Ich verstehe das nicht.", ["Ich verstehe das nicht.", "Ich nicht verstehe das.", "Ich verstehe nicht das."], "*ver-* no se separa nunca: *ich verstehe*."),
+        ch(0, "Elegí la forma correcta.", "Sie ___ uns zum Essen ein.", "lädt", ["lädt", "ladet", "lädst"], "*einladen* → *sie lädt ein*."),
         cz(0, "Escribí el prefijo que falta.", "Ich rufe dich am Abend ___.", "an", note="*anrufen* → *Ich rufe dich an*."),
         cz(0, "Escribí el prefijo que falta.", "Kommst du ___? Wir gehen ins Kino.", "mit", note="*mitkommen* → *Kommst du mit?*"),
         cz(0, "Escribí la forma de *aufstehen* (la parte que se conjuga).", "Wann ___ du auf?", "stehst", note="*du stehst … auf*."),

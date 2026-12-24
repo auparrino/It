@@ -37,8 +37,10 @@ WEEK = {
                 "warn": "*Gehen Sie…?* con entonación que sube es una pregunta («¿Va usted…?»). Para que sea un pedido, la entonación baja. Y *sein* es irregular: *Seien Sie…!*",
                 "tip": "*bitte* suaviza cualquier imperativo: *Kommen Sie bitte mit!* Puede ir casi en cualquier lugar después del verbo.",
                 "q": [
-                    q("«¡Tome el colectivo!» (usted)", "Nehmen Sie den Bus!", ["Nehmen Sie den Bus!", "Sie nehmen den Bus!", "Nimm Sie den Bus!"]),
-                    q("Imperativo de *sein* con *Sie*:", "Seien Sie…!", ["Seien Sie…!", "Sind Sie…!", "Sein Sie…!"]),
+                    q("«¡Tome el colectivo!» (usted)", "Nehmen Sie den Bus!", ["Nehmen Sie den Bus!", "Sie nehmen den Bus!", "Nimm Sie den Bus!"],
+                      why="En la orden el verbo va primero y *Sie* se queda detrás: *Nehmen Sie…!* *Nimm* es para *du*, sin pronombre."),
+                    q("Imperativo de *sein* con *Sie*:", "Seien Sie…!", ["Seien Sie…!", "Sind Sie…!", "Sein Sie…!"],
+                      why="*sein* es irregular también acá: *Seien Sie…!* *Sind Sie…?* es una pregunta."),
                 ],
             },
             {
@@ -63,8 +65,10 @@ WEEK = {
                 "warn": "En el imperativo con *du* no va el pronombre: *Komm!*, no «Komm du!». Y nada de *-st*: «Nimmst!» no es imperativo.",
                 "more": ["En registro cuidado a veces se agrega *-e*: *Gehe!*, *Komme!* Es correcto pero suena anticuado. Con los verbos que cambian *e → i* nunca: *Nimm!*, no «Nimme!»."],
                 "q": [
-                    q("Imperativo con *du* de *nehmen*:", "Nimm!", ["Nimm!", "Nehm!", "Nimmst!"]),
-                    q("Imperativo con *du* de *fahren*:", "Fahr!", ["Fahr!", "Fähr!", "Fährst!"]),
+                    q("Imperativo con *du* de *nehmen*:", "Nimm!", ["Nimm!", "Nehmt!", "Nimmst!"],
+                      why="Se saca la *-st* de *du nimmst* y queda *Nimm!*, con la *i*. *Nehmt!* es para varios."),
+                    q("Imperativo con *du* de *fahren*:", "Fahr!", ["Fahr!", "Fahrt!", "Fährst!"],
+                      why="Se saca la *-st*, y la diéresis de *du fährst* también se va: *Fahr!* *Fahrt!* es para varios."),
                 ],
             },
             {
@@ -86,8 +90,10 @@ WEEK = {
                 "warn": "*Seid!* (imperativo de *sein* con *ihr*) se escribe con *d*; *seit* con *t* es «desde». Suenan igual.",
                 "tip": "*mal* y *doch* hacen el pedido más amable y natural: *Komm mal her!* (vení un toque), *Komm doch mit!* (dale, vení).",
                 "q": [
-                    q("Imperativo con *ihr* de *nehmen*:", "Nehmt!", ["Nehmt!", "Nimmt!", "Nehmen!"]),
-                    q("«¡Bajate acá!» (du)", "Steig hier aus!", ["Steig hier aus!", "Aussteig hier!", "Steigst hier aus!"]),
+                    q("Imperativo con *ihr* de *nehmen*:", "Nehmt!", ["Nehmt!", "Nimmt!", "Nehmen!"],
+                      why="Con *ihr* es la forma de siempre, sin el pronombre: *ihr nehmt*, *Nehmt!* La *i* es solo de *du*."),
+                    q("«¡Bajate acá!» (du)", "Steig hier aus!", ["Steig hier aus!", "Steigt hier aus!", "Steigst hier aus!"],
+                      why="A uno solo se le dice *Steig*, sin *-st*, y *aus* se va al final. *Steigt … aus!* es para varios."),
                 ],
             },
             {
@@ -110,9 +116,12 @@ WEEK = {
                 "warn": "En castellano decimos «en colectivo», pero en alemán no es «in dem Bus»: es *mit dem Bus*. Y con *zu Fuß* el verbo es *gehen*, no *fahren*: *Ich gehe zu Fuß*.",
                 "tip": "*Ich fahre Fahrrad* (ando en bici, la actividad) y *Ich fahre mit dem Fahrrad* (voy en bici a algún lado) son las dos correctas.",
                 "q": [
-                    q("«en tren»", "mit dem Zug", ["mit dem Zug", "mit der Zug", "zu Zug"]),
-                    q("«en subte»", "mit der U-Bahn", ["mit der U-Bahn", "mit dem U-Bahn", "mit die U-Bahn"]),
-                    q("«a pie»", "zu Fuß", ["zu Fuß", "mit Fuß", "mit dem Fuß"]),
+                    q("«en tren»", "mit dem Zug", ["mit dem Zug", "mit der Zug", "zu Zug"],
+                      why="El medio de transporte va con *mit*, y detrás de *mit* *der Zug* pasa a *dem Zug*."),
+                    q("«en subte»", "mit der U-Bahn", ["mit der U-Bahn", "mit dem U-Bahn", "mit die U-Bahn"],
+                      why="*die U-Bahn* es femenina: detrás de *mit*, *die* pasa a *der*. *dem* es para masculino y neutro."),
+                    q("«a pie»", "zu Fuß", ["zu Fuß", "mit Fuß", "mit dem Fuß"],
+                      why="«A pie» es una frase fija: *zu Fuß*, sin artículo. *mit* es para los vehículos."),
                 ],
             },
             {
@@ -128,8 +137,10 @@ WEEK = {
                 "warn": "«Subir al colectivo» no es *aufsteigen* (eso es subir a un caballo o ascender): es *einsteigen*. Y «bajar» es *aussteigen*, no *absteigen*.",
                 "more": ["*fahren* también es «salir» un tren o un colectivo: *Der Bus fährt um acht*.", "La *S-Bahn* es el tren urbano y suburbano; la *U-Bahn* (*Untergrundbahn*), el subte."],
                 "q": [
-                    q("«Combinar» (cambiar de línea) es…", "umsteigen", ["umsteigen", "einsteigen", "aussteigen"]),
-                    q("Completá: *Wo steige ich ___?* (bajar)", "aus", ["aus", "ein", "um"]),
+                    q("«Combinar» (cambiar de línea) es…", "umsteigen", ["umsteigen", "einsteigen", "aussteigen"],
+                      why="*um-* es cambiar: *umsteigen*, pasar a otra línea. *ein-* es subir, y *aus-*, bajar."),
+                    q("Completá: *Wo steige ich ___?* (bajar)", "aus", ["aus", "ein", "um"],
+                      why="Bajar es *aussteigen*: el *aus* va al final. *ein* sería subir, y *um*, combinar."),
                 ],
             },
             {
@@ -150,8 +161,10 @@ WEEK = {
                 "warn": "«Wie komme ich zu der Bahnhof» está mal: es *zum Bahnhof* (masculino) y *zur Post* (femenino). Si no sabés el género, preguntá *Wo ist…?* y te salvás.",
                 "tip": "*Tut mir leid, ich bin nicht von hier* es lo que te van a decir muchas veces. Agradecé igual: *Trotzdem danke!* (¡gracias igual!).",
                 "q": [
-                    q("¿Cómo llego a la estación? (*der Bahnhof*)", "Wie komme ich zum Bahnhof?", ["Wie komme ich zum Bahnhof?", "Wie komme ich zur Bahnhof?", "Wie komme ich nach Bahnhof?"]),
-                    q("Completá: *Wie komme ich ___ Haltestelle?*", "zur", ["zur", "zum", "zu die"]),
+                    q("¿Cómo llego a la estación? (*der Bahnhof*)", "Wie komme ich zum Bahnhof?", ["Wie komme ich zum Bahnhof?", "Wie komme ich zur Bahnhof?", "Wie komme ich nach Bahnhof?"],
+                      why="*zu dem* se junta en *zum*, y *Bahnhof* es masculino. *zur* es para femenino, y *nach*, para ciudades y países."),
+                    q("Completá: *Wie komme ich ___ Haltestelle?*", "zur", ["zur", "zum", "zu die"],
+                      why="*die Haltestelle* es femenina: *zu der* se junta en *zur*. *zum* es para masculino y neutro."),
                 ],
             },
             {
@@ -167,8 +180,10 @@ WEEK = {
                 "warn": "En alemán no se cuentan «cuadras»: se cuentan las calles (*die erste / zweite / dritte Straße links*) o se usa un punto de referencia (*bis zur Ampel*). Y *rechts* (derecha) y *links* (izquierda) son fáciles de cruzar: practicá.",
                 "more": ["*die erste* (primera), *die zweite* (segunda), *die dritte* (tercera) Straße.", "*über die Straße gehen* = cruzar la calle."],
                 "q": [
-                    q("*geradeaus* es…", "derecho, todo recto", ["derecho, todo recto", "a la derecha", "a la izquierda"]),
-                    q("«En el semáforo, a la izquierda.»", "An der Ampel links.", ["An der Ampel links.", "An der Ampel rechts.", "Am Ampel links."]),
+                    q("*geradeaus* es…", "derecho, todo recto", ["derecho, todo recto", "a la derecha", "a la izquierda"],
+                      why="*geradeaus* es seguir derecho. «A la derecha» es *rechts*: ojo, no es lo mismo."),
+                    q("«En el semáforo, a la izquierda.»", "An der Ampel links.", ["An der Ampel links.", "An der Ampel rechts.", "Am Ampel links."],
+                      why="*links* es la izquierda y *rechts*, la derecha. *die Ampel* es femenina: *an der Ampel*, no *am*."),
                 ],
             },
         ],
@@ -194,11 +209,11 @@ WEEK = {
     "items": [
         # parte 0 — imperativo
         ch(0, "Elegí el imperativo con *Sie*.", "(¡Siga derecho!)", "Gehen Sie geradeaus!", ["Gehen Sie geradeaus!", "Sie gehen geradeaus!", "Geh Sie geradeaus!"], "*Sie*: infinitivo + *Sie*, verbo primero."),
-        ch(0, "Elegí el imperativo con *du*.", "___ die U-Bahn! (nehmen)", "Nimm", ["Nimm", "Nehm", "Nimmst"], "*du nimmst → Nimm!*: el *e → i* se queda."),
-        ch(0, "Elegí el imperativo con *du*.", "___ nicht so schnell! (fahren)", "Fahr", ["Fahr", "Fähr", "Fährst"], "El *a → ä* se va: *Fahr!*"),
+        ch(0, "Elegí el imperativo con *du*.", "___ die U-Bahn! (nehmen)", "Nimm", ["Nimm", "Nehmt", "Nimmst"], "*du nimmst → Nimm!*: el *e → i* se queda."),
+        ch(0, "Elegí el imperativo con *du*.", "___ nicht so schnell! (fahren)", "Fahr", ["Fahr", "Fahrt", "Fährst"], "El *a → ä* se va: *Fahr!*"),
         ch(0, "Elegí el imperativo con *ihr*.", "Kinder, ___ bitte! (kommen)", "kommt", ["kommt", "kommen", "komm"], "*ihr kommt → Kommt!*"),
         ch(0, "Elegí el imperativo de *sein*.", "___ bitte pünktlich! (du)", "Sei", ["Sei", "Bist", "Sein"], "*sein* → *Sei!* con *du*."),
-        ch(0, "Elegí el imperativo con *du*.", "(¡Bajate acá!)", "Steig hier aus!", ["Steig hier aus!", "Aussteig hier!", "Steigst hier aus!"], "Separable: *aus* al final."),
+        ch(0, "Elegí el imperativo con *du*.", "(¡Bajate acá!)", "Steig hier aus!", ["Steig hier aus!", "Steigt hier aus!", "Steigst hier aus!"], "Separable: *aus* al final."),
         ch(0, "Elegí el imperativo con *du*.", "___ das Buch! (lesen)", "Lies", ["Lies", "Les", "Liest"], "*du liest → Lies!*"),
         cz(0, "Escribí el imperativo con *du*.", "___ schnell! (kommen)", "Komm", ["Komm", "Komme"], "*du kommst → Komm!*"),
         cz(0, "Escribí el imperativo con *Sie* (solo el verbo).", "___ Sie bitte hier! (warten)", "Warten", note="*Sie*: el infinitivo."),
@@ -212,7 +227,7 @@ WEEK = {
         cz(0, "Escribí el imperativo con *du*.", "___ mir bitte die Adresse! (geben)", "Gib", note="*du gibst → Gib!*: el *e → i* se queda. «Geb!» es un error muy común."),
         cz(0, "Escribí el imperativo con *du*.", "___ mal, da ist der Bahnhof! (sehen)", "Sieh", note="*du siehst → Sieh!* (e → ie se queda). En la charla también se oye *Guck mal!*"),
         cz(0, "Escribí el imperativo con *du*.", "___ deinen Schlüssel nicht! (vergessen)", "Vergiss", note="*du vergisst → Vergiss!* Se saca *-st* y queda *vergiss*, con ss."),
-        ch(0, "Elegí el imperativo con *du*.", "___ schneller! Der Bus kommt! (laufen)", "Lauf", ["Lauf", "Läuf", "Läufst"], "*a → ä* (y *au → äu*) se va en el imperativo: *du läufst → Lauf!*, como *Fahr!*"),
+        ch(0, "Elegí el imperativo con *du*.", "___ schneller! Der Bus kommt! (laufen)", "Lauf", ["Lauf", "Lauft", "Läufst"], "*a → ä* (y *au → äu*) se va en el imperativo: *du läufst → Lauf!*, como *Fahr!*"),
         tr(0, "¡Ayudame, por favor! (a un amigo)", "Hilf mir bitte!", ["Hilf mir bitte!", "Bitte hilf mir!", "Hilf mir, bitte!"], "*du hilfst → Hilf!* (el *e → i* se queda). *mir* = me; con *helfen* va así (semana 13)."),
         # parte 1 — mit + transporte
         ch(1, "Elegí la forma correcta.", "Ich fahre ___ Bus. (der Bus)", "mit dem", ["mit dem", "mit der", "mit den"], "*der* → *mit dem*."),

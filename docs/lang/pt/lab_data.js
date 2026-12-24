@@ -345,7 +345,7 @@
               ["Estudam português.", P[3]], ["Estudo português.", P[0]]] },
 
     { id: "contracao", week: 3, h: "¿Qué preposición hay adentro?",
-      body: "Las contracciones son obligatorias: **no, na, nos, nas, num, numa** = *em* + artículo; **do, da** = *de* + artículo; **ao, à** = *a* + artículo; **pelo, pela** = *por* + artículo. Leé la contracción y sabés la preposición.",
+      body: "Leé la contracción: **no, na, nos, nas, num, numa** = *em* + artículo; **do, da** = *de* + artículo; **ao, à** = *a* + artículo; **pelo, pela** = *por* + artículo. Son obligatorias: no se dice *em o*.",
       q: "¿Qué preposición está dentro de la contracción?",
       opts: ["em (en)", "de", "a", "por"],
       // Semana 3: solo ser, estar, ter (el presente regular llega en la 5).
@@ -358,7 +358,7 @@
               ["Um beijo às meninas!", "a"]] },
 
     { id: "dele", week: 10, h: "¿De quién es?",
-      body: "*dele, dela, deles, delas* = de + ele, ela, eles, elas. El género y el número son **del dueño**, no de la cosa: *o carro dela* = el auto de ella. Van después del sustantivo.",
+      body: "**dele** = de él, **dela** = de ella, **deles** = de ellos, **delas** = de ellas: el género y el número son **del dueño**, no de la cosa (*o carro dela* = el auto de ella). Salen de *de* + ele, ela, eles, elas, y van después del sustantivo.",
       q: "¿De quién es?",
       opts: ["de él", "de ella", "de ellos", "de ellas"],
       items: [["O carro dele é azul.", "de él"], ["O carro dela é azul.", "de ella"],
@@ -372,7 +372,7 @@
     // quem y «é… que», desde la 8, cuando llegan las palabras para
     // preguntar; los ítems en perfeito, desde la 11).
     { id: "gostar", week: 6, h: "¿A quién le gusta quién?",
-      body: "Al revés que *gustar*: en *gostar de* el sujeto es **el que siente**, y lo que gusta va después de **de** (*do, da*). Mirá quién va con *de*: esa es la persona que gusta.",
+      body: "El sujeto es **el que siente**, y la persona que gusta va después de **de** (*do, da*): *A Ana gosta do João* = a Ana le gusta João. Es al revés que *gustar*, donde el sujeto es lo que gusta.",
       q: "¿Qué dice la oración?",
       opts: G,
       items: [["A Ana gosta do João.", G[0]], ["O João gosta da Ana.", G[1]],
@@ -407,7 +407,7 @@
               ["Você deveria descansar.", "cortés / suave"], ["Você tem que descansar.", "directo"]] },
 
     { id: "composto", week: 21, h: "¿Una vez o viene pasando?",
-      body: "*Tenho estudado* no es «he estudiado»: es algo que **se viene repitiendo hasta hoy** («vengo estudiando»). Lo que pasó, una vez o ya terminado, va en perfeito simple: *estudei* («estudié» y también «he estudiado»).",
+      body: "*Tenho estudado* = «vengo estudiando», algo que **se repite hasta hoy**; *estudei* = pasó y terminó. Ojo: *tenho estudado* no es «he estudiado»; eso también se dice *estudei*.",
       q: "¿Qué dice el verbo?",
       opts: ["pasó y terminó", "viene pasando hasta hoy"],
       items: [["Estudei muito.", "pasó y terminó"], ["Tenho estudado muito.", "viene pasando hasta hoy"],
@@ -418,7 +418,7 @@
               ["Eles saíram bastante.", "pasó y terminó"], ["Eles têm saído bastante.", "viene pasando hasta hoy"]] },
 
     { id: "certeza", week: 23, h: "¿Hecho o deseo?",
-      body: "Con *acho que, acredito que, sei que, tenho certeza de que, parece que* va **indicativo**: el hablante lo da por cierto o lo cree (ojo: en portugués *acho que* no pide subjuntivo). Con *espero que, quero que, duvido que, talvez, tomara que, é possível que, não acho que* va **subjuntivo**.",
+      body: "*Acho que, acredito que, sei que, tenho certeza de que, parece que* + **indicativo** = lo da por cierto o lo cree; *espero que, quero que, duvido que, talvez, tomara que, é possível que, não acho que* + **subjuntivo** = deseo, duda o posibilidad. En portugués *acho que* no pide subjuntivo.",
       q: "¿Cómo lo presenta el hablante?",
       opts: ["como un hecho o algo que cree", "como deseo, duda o posibilidad"],
       items: [["Acho que ele vem.", "como un hecho o algo que cree"], ["Não acho que ele venha.", "como deseo, duda o posibilidad"],
@@ -430,7 +430,7 @@
               ["Acredito que faz sol lá.", "como un hecho o algo que cree"]] },
 
     { id: "futsubj", week: 27, h: "¿Ya pasó o todavía no?",
-      body: "*Quando, se, assim que, sempre que* + **futuro do subjuntivo** (*vier, tiver, puder, fizer*) = algo que **todavía no pasó** («cuando venga»). Con presente (*vem*) es un hábito; con perfeito (*veio*), ya pasó.",
+      body: "*Quando, se, assim que, sempre que* + **futuro do subjuntivo** (*vier, tiver, puder, fizer*) = **todavía no pasó** («cuando venga»); con presente (*vem*) es un hábito, y con perfeito (*veio*) ya pasó.",
       q: "¿Qué dice la oración?",
       opts: F,
       items: [["Quando ela vem ao Rio, fica em Santa Teresa.", F[1]],
@@ -445,7 +445,7 @@
               ["Quando a gente fez feijoada, chamou os amigos.", F[0]]] },
 
     { id: "infpessoal", week: 29, h: "¿Quién, en el infinitivo?",
-      body: "El **infinitivo pessoal** lleva la persona en la terminación: **-mos** = nós, **-em** = eles, elas, vocês. Sin terminación, el infinitivo es general: nadie en particular.",
+      body: "El infinitivo lleva la persona en la terminación: **-mos** = nós, **-em** = eles, elas, vocês; sin terminación, es general, nadie en particular. Se llama **infinitivo pessoal** y el castellano no lo tiene.",
       q: "¿Quién hace lo que dice el infinitivo?",
       opts: I,
       items: [["Antes de sairmos, vamos jantar.", I[0]], ["Antes de saírem, vão jantar.", I[1]],
@@ -459,7 +459,7 @@
     // Tanda 4: un set por cada tema de la temporada donde el castellano
     // confunde quién hace qué, cuándo o si pasó.
     { id: "objeto", week: 16, h: "¿Quién vio a quién?",
-      body: "En este set hay dos personas: la Bia y el João. **o** = a él; **a** = a ella. Ojo: *A Bia o viu* no es «a la Bia la vio»: en portugués no hay «a» delante del objeto, así que *a Bia* (con artículo) es **el sujeto**: la Bia lo vio a él. En el habla: *a Bia viu ele*.",
+      body: "Ve el que va pegado delante del verbo, y el visto es el pronombre, **o** = a él, **a** = a ella (*A Bia o viu* = Bia lo vio), o el nombre separado con coma (*A Bia, o João viu* = la vio João). No es «a la Bia la vio»: en portugués no hay «a» delante del objeto, y la *a* de *a Bia* es el artículo. En el habla: *a Bia viu ele*.",
       q: "¿Quién vio a quién?",
       opts: V,
       items: [["A Bia o viu.", V[0]], ["O João a viu.", V[1]],
@@ -483,7 +483,7 @@
               ["Foi o ladrão que empurrou o policial.", "el ladrón"], ["Na esquina, o ladrão foi detido pelo policial.", "el policía"]] },
 
     { id: "relativo", week: 25, h: "¿A quién le gusta quién?",
-      body: "*gostar de* lleva su **de** también en la relativa: *o vizinho de quem a Bia gosta* = el vecino que le gusta a la Bia (ella siente). *o vizinho que gosta da Bia* = el vecino al que le gusta la Bia (él siente). Mirá dónde está el **de**: va con lo que gusta. En el habla se oye *o vizinho que a Bia gosta*, sin **de**: quiere decir lo mismo que *de quem a Bia gosta*.",
+      body: "El **de** va con la persona que gusta: *o vizinho de quem a Bia gosta* = a la Bia le gusta el vecino; *o vizinho que gosta da Bia* = al vecino le gusta la Bia. En el habla se oye *o vizinho que a Bia gosta*, sin **de**: quiere decir lo mismo que *de quem a Bia gosta*.",
       q: "¿Qué dice la oración?",
       opts: R,
       items: [["O vizinho de quem a Bia gosta mora no quinto andar.", R[0]],
@@ -500,7 +500,7 @@
               ["Quem gosta da Bia é o vizinho.", R[1]]] },
 
     { id: "hipotese", week: 28, h: "¿Puede pasar o es imaginario?",
-      body: "*se* + **futuro do subjuntivo** (*vier, tiver, chover*) = algo que **puede pasar**; del otro lado, presente, futuro o imperativo. *se* + **imperfeito do subjuntivo** (*viesse, tivesse, chovesse*) = algo **imaginado**; del otro lado, condicional (*iria, faria*).",
+      body: "*se* + **futuro do subjuntivo** (*vier, tiver, chover*) = algo que **puede pasar**; *se* + **imperfeito do subjuntivo** (*viesse, tivesse, chovesse*) = algo **imaginado**. Del otro lado también se nota: presente, futuro o imperativo con lo posible; condicional (*iria, faria*) con lo imaginado.",
       q: "¿Qué presenta la oración?",
       opts: ["algo que puede pasar", "algo imaginado"],
       items: [["Se ele vier, a gente sai.", "algo que puede pasar"], ["Se ele viesse, a gente sairia.", "algo imaginado"],
@@ -511,7 +511,7 @@
               ["Se ganhar na loteria, ela vai viajar.", "algo que puede pasar"], ["Se ganhasse na loteria, ela viajaria.", "algo imaginado"]] },
 
     { id: "passou", week: 30, h: "¿Pasó o no pasó?",
-      body: "*se* + **tivesse** + participio = algo que **no pasó** (lo imaginamos al revés). *quando / assim que* + **tiver** + participio = algo que **todavía no pasó**. *talvez, espero que, é possível que* + **tenha** + participio = puede que **haya pasado**: no se sabe.",
+      body: "**tivesse** + participio, con *se* = **no pasó**, lo imaginamos al revés; **tiver** + participio, con *quando* o *assim que* = **todavía no pasó**; **tenha** + participio, con *talvez, espero que, é possível que* = puede que **haya pasado**, no se sabe.",
       q: "¿Qué dice la oración?",
       opts: H,
       items: [["Se tivesse chovido, a festa teria acabado.", H[0]],
@@ -528,7 +528,7 @@
               ["Talvez ela já tenha lido o livro.", H[2]]] },
 
     { id: "vigente", week: 31, h: "¿Sigue siendo así hoy?",
-      body: "En el discurso indirecto, *disse que morava* cuenta lo que era cierto **cuando lo dijo** (hoy, no se sabe). Si lo dicho **sigue valiendo hoy**, también va el presente: *disse que mora em Niterói* = todavía vive ahí.",
+      body: "*disse que mora em Niterói* = todavía vive ahí, vale **también hoy**; *disse que morava* = vivía **cuando lo dijo**, y hoy no se sabe. Con el verbo de decir en pasado, el presente solo queda si lo dicho sigue siendo cierto.",
       q: "¿Qué dice el que cuenta?",
       opts: ["lo da por cierto también hoy", "lo cuenta como era al decirlo"],
       items: [["A Bia disse que mora em Niterói.", "lo da por cierto también hoy"], ["A Bia disse que morava em Niterói.", "lo cuenta como era al decirlo"],
@@ -539,7 +539,7 @@
               ["Ele me disse que gosta de jazz.", "lo da por cierto también hoy"], ["Ele me disse que gostava de jazz.", "lo cuenta como era al decirlo"]] },
 
     { id: "agente", week: 32, h: "¿Alguien concreto o nadie en particular?",
-      body: "Con sujeto (*eles roubaram*), son **unos concretos**. Sin sujeto, en tercera del plural (*roubaram meu celular*), o con **se** (*vendem-se casas*, *precisa-se de ajuda*), **no importa quién**: es el «se» o el «me robaron» del castellano. Ojo: en el habla, *eles* sin nadie a quien referirse (*lá eles cobram caro*) también es «nadie en particular»; acá, *eles* son personas concretas.",
+      body: "Con sujeto (*eles roubaram*) son **unos concretos**; sin sujeto, en tercera del plural (*roubaram meu celular*) o con **se** (*vendem-se casas*, *precisa-se de ajuda*), **no importa quién**. Es el «se» o el «me robaron» del castellano. Ojo: en el habla, *eles* sin nadie a quien referirse (*lá eles cobram caro*) también es «nadie en particular»; acá, *eles* son personas concretas.",
       q: "¿Quién hace la acción?",
       opts: ["unos concretos (eles)", "nadie en particular"],
       items: [["Eles roubaram o carro.", "unos concretos (eles)"], ["Roubaram o carro.", "nadie en particular"],
@@ -551,7 +551,7 @@
               ["Os meus vizinhos consertam bicicletas.", "unos concretos (eles)"], ["Consertam-se bicicletas.", "nadie en particular"]] },
 
     { id: "clitico", week: 33, h: "¿La carta o el director?",
-      body: "En este set hay una carta (*a carta*, femenino) y un director (*o diretor*). **-a** = la (la carta); **-o** = lo (el director, objeto directo); **-lhe** = le (al director, el que recibe). *Entregou-a ao diretor* = la entregó; *entregou-lhe a carta* = le entregó la carta.",
+      body: "**-a** = la, la carta (*a carta*); **-o** = lo, el director (*o diretor*); **-lhe** = le, al director, el que recibe. *Entregou-a ao diretor* = la entregó; *entregou-lhe a carta* = le entregó la carta.",
       q: "¿A qué se refiere el pronombre?",
       opts: ["a la carta", "al director"],
       items: [["Entregou-a ao diretor.", "a la carta"], ["Entregou-lhe a carta.", "al director"],
@@ -563,7 +563,7 @@
               ["Cumprimentou-o com um aperto de mão.", "al director"]] },
 
     { id: "assistir", week: 35, h: "¿Ver o ayudar?",
-      body: "*assistir a* (con **a**, *ao, à*) = ver, presenciar: *assistiu ao jogo*. *assistir* sin preposición = **ayudar, atender**: *o médico assistiu o paciente*. En el habla se oye *assisti o jogo*; en la norma, ver lleva **a** y ayudar va sin ella (aunque algunos aceptan también *assistir ao paciente*). Acá, mirá la **a** y lo que viene después.",
+      body: "Con **a** (*ao, à*) es **ver**: *assistiu ao jogo*; sin preposición, **ayudar, atender**: *o médico assistiu o paciente*. En el habla se oye *assisti o jogo*, y algunos aceptan *assistir ao paciente*; acá vale la norma: mirá la **a** y lo que viene después.",
       q: "¿Qué significa assistir acá?",
       opts: ["ver, presenciar", "ayudar, atender"],
       items: [["O médico assistiu o paciente.", "ayudar, atender"], ["O médico assistiu ao jogo.", "ver, presenciar"],
@@ -574,7 +574,7 @@
               ["Assisti ao debate pela TV.", "ver, presenciar"], ["Os voluntários assistiram os moradores.", "ayudar, atender"]] },
 
     { id: "maisqueperfeito", week: 41, h: "¿Había pasado, pasó o es subjuntivo?",
-      body: "El **-ra** portugués (*saíra, dissera, vira*) es pluscuamperfecto: «había salido». No es el «saliera» del castellano: ese es **-sse** (*saísse*), y va con *se, embora, que*. *saiu* es el pretérito simple: «salió».",
+      body: "**-ra** (*saíra, dissera, vira*) = «había salido»; *saiu* = «salió»; **-sse** (*saísse*), con *se, embora, que* = subjuntivo, «saliera». El **-ra** portugués engaña porque se parece al «saliera» del castellano.",
       q: "¿Qué dice el verbo?",
       opts: M,
       items: [["Quando o médico chegou, o paciente já morrera.", M[0]],

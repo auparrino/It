@@ -48,7 +48,7 @@
         ["Alberto Caeiro é engenheiro.", "falso"],
         ["Pessoa é professor em Lisboa.", "não se diz"]
       ],
-      hunt: { label: "Tocá las formas de ser y estar (é, são, somos, está)", targets: ["é", "são", "somos", "está"] } },
+      hunt: { label: "Tocá las formas de ser y estar", targets: ["é", "são", "somos", "está"] } },
 
     { id: "i-02", series: "idee", week: 2, level: "A1", emoji: "🏛️", title: "Três capitais, três Brasis",
       tema: "política", grammar: "ser en presente; el género y el plural de los sustantivos (capitais, portos, imperadores)",
@@ -64,14 +64,14 @@
       questions: [
         ["¿Cuál es la primera capital de Brasil?", ["Salvador", "Río de Janeiro", "Brasilia"], "Salvador"],
         ["¿Desde cuándo es Brasilia la capital?", ["desde 1960", "desde 1763", "desde 1549"], "desde 1960"],
-        ["¿Qué idea representa Brasilia, según el texto?", ["el interior y el futuro", "el azúcar y el mar", "el oro y la corte"], "el interior y el futuro"]
+        ["¿Qué capital fue la del oro de Minas?", ["Río de Janeiro", "Salvador", "Brasilia"], "Río de Janeiro"]
       ],
       vf: [
         ["O Rio de Janeiro é a capital de 1763 a 1960.", "verdadeiro"],
         ["Brasília está perto do mar.", "falso"],
         ["Salvador é a cidade mais bonita do Brasil.", "não se diz"]
       ],
-      hunt: { label: "Tocá los plurales (capitais, portos, igrejas, imperadores, palácios, avenidas)", targets: ["capitais", "portos", "igrejas", "imperadores", "palácios", "avenidas"] } },
+      hunt: { label: "Tocá los sustantivos en plural", targets: ["capitais", "portos", "igrejas", "portas", "africanos", "reis", "imperadores", "presidentes", "avenidas", "palácios", "ideias"], neutral: ["escravizados"] } },
 
     { id: "i-03", series: "idee", week: 3, level: "A1", emoji: "🌊", title: "Lisboa, 1755: a terra treme",
       tema: "historia", grammar: "artículos y contracciones (do, da, no, na, nas, das, dos)",
@@ -86,7 +86,7 @@
                terremotos: "terremotos", pergunta: "pregunta", dor: "dolor", debaixo: "debajo", século: "siglo" },
       questions: [
         ["¿Qué día es el terremoto?", ["el 1 de noviembre, día de Todos los Santos", "un domingo de verano", "el día de Navidad"], "el 1 de noviembre, día de Todos los Santos"],
-        ["¿Por qué el río no es un lugar seguro?", ["porque llega una ola enorme", "porque está lleno de barcos", "porque hay fuego en el agua"], "porque llega una ola enorme"],
+        ["¿Quién está al frente de la reconstrucción?", ["el futuro marqués de Pombal", "Voltaire", "el rey, desde las ruinas"], "el futuro marqués de Pombal"],
         ["¿Qué pregunta Voltaire?", ["por qué sufren los inocentes, si Dios es bueno", "quién reconstruye Lisboa", "dónde está el rey"], "por qué sufren los inocentes, si Dios es bueno"]
       ],
       vf: [
@@ -94,7 +94,7 @@
         ["A Baixa nova tem ruas estreitas e irregulares.", "falso"],
         ["O rei de Portugal está em Lisboa nesse dia.", "não se diz"]
       ],
-      hunt: { label: "Tocá las contracciones (da, nas, no, do, na, das, dos)", targets: ["da", "nas", "no", "do", "na", "das", "dos"] } },
+      hunt: { label: "Tocá las contracciones", targets: ["da", "nas", "no", "do", "na", "das", "dos"] } },
 
     { id: "i-04", series: "idee", week: 4, level: "A1", emoji: "🌹", title: "Cravos vermelhos nas armas",
       tema: "política", grammar: "adjetivos: concordancia, colores y nacionalidades",
@@ -113,11 +113,11 @@
         ["¿Cómo es la guerra en África, según el texto?", ["larga e inútil", "corta y pacífica", "secreta y nueva"], "larga e inútil"]
       ],
       vf: [
-        ["Os capitães estão cansados da guerra.", "verdadeiro"],
+        ["A canção do sinal é de Zeca Afonso.", "verdadeiro"],
         ["A ditadura é nova em 1974.", "falso"],
         ["Celeste Caeiro é de Lisboa.", "não se diz"]
       ],
-      hunt: { label: "Tocá los adjetivos de nacionalidad y de color (portugueses, angolanos, moçambicanos, guineenses, vermelhos)", targets: ["portugueses", "angolanos", "moçambicanos", "guineenses", "vermelhos"] } },
+      hunt: { label: "Tocá las palabras de nacionalidad y de color", targets: ["portugueses", "angolanos", "moçambicanos", "guineenses", "vermelhos"] } },
 
     { id: "i-05", series: "idee", week: 5, level: "A1", emoji: "🦷", title: "O dentista que sonha com uma república",
       tema: "historia", grammar: "presente de los verbos regulares (-ar, -er, -ir)",
@@ -140,7 +140,7 @@
         ["Tiradentes morre em Minas Gerais.", "falso"],
         ["Tiradentes tem filhos.", "não se diz"]
       ],
-      hunt: { label: "Tocá los verbos regulares en presente (cobra, prepara, decide, sonham, trabalha, recebem, morre, nasce)", targets: ["cobra", "prepara", "decide", "sonham", "trabalha", "recebem", "morre", "nasce"] } },
+      hunt: { label: "Tocá los verbos regulares en presente", targets: ["fica", "cobra", "prepara", "decide", "sonham", "trabalha", "denuncia", "recebe", "recebem", "assume", "morre", "nasce", "transforma"] } },
 
     { id: "i-06", series: "idee", week: 6, level: "A1", emoji: "🐟", title: "Um sermão para os peixes",
       tema: "filosofía", grammar: "presente de los verbos irregulares (dizer, querer, fazer, ver, saber, dar)",
@@ -163,7 +163,7 @@
         ["Vieira tem medo dos colonos.", "falso"],
         ["Vieira escreve mais de duzentos sermões.", "não se diz"]
       ],
-      hunt: { label: "Tocá los verbos irregulares (diz, quer, faz, veem, sabe, tem, dá)", targets: ["diz", "quer", "faz", "veem", "sabe", "tem", "dá"] } },
+      hunt: { label: "Tocá los verbos irregulares", targets: ["diz", "é", "quer", "faz", "são", "veem", "sabe", "tem", "dá"], neutral: ["sobe", "ouvir", "ouvem"] } },
 
     { id: "i-07", series: "idee", week: 7, level: "A1", emoji: "⛓️", title: "Dois artigos, trezentos anos",
       tema: "historia", grammar: "números y fechas, en presente",
@@ -179,14 +179,14 @@
       questions: [
         ["¿Cuántos artículos tiene la Lei Áurea?", ["dos", "tres", "trece"], "dos"],
         ["¿Qué hace la ley de 1871?", ["declara libres a los hijos de las mujeres esclavizadas", "prohíbe el tráfico de esclavos", "termina con la esclavitud"], "declara libres a los hijos de las mujeres esclavizadas"],
-        ["¿Qué quiere decir «falta o terceiro»?", ["que los liberados no reciben tierra, escuela ni dinero", "que la ley tiene un error", "que hay una tercera princesa"], "que los liberados no reciben tierra, escuela ni dinero"]
+        ["¿Cuánta gente gana la libertad en 1888?", ["unas setecientas mil personas", "casi cinco millones de personas", "trescientas personas"], "unas setecientas mil personas"]
       ],
       vf: [
         ["A princesa Isabel assina a lei num domingo.", "verdadeiro"],
         ["O Brasil é o primeiro país das Américas a abolir a escravidão.", "falso"],
         ["A princesa Isabel é abolicionista desde jovem.", "não se diz"]
       ],
-      hunt: { label: "Tocá los números escritos con letras (trezentos, cinco, dois, setecentas, primeiro, segundo, terceiro)", targets: ["trezentos", "cinco", "dois", "setecentas", "primeiro", "segundo", "terceiro"] } },
+      hunt: { label: "Tocá los números escritos con letras", targets: ["trezentos", "cinco", "milhões", "dois", "setecentas", "mil", "primeiro", "segundo", "terceiro"], neutral: ["um", "uma", "centenas", "milhares"] } },
 
     { id: "i-08", series: "idee", week: 8, level: "A1", emoji: "✏️", title: "Ler a palavra, ler o mundo",
       tema: "filosofía", grammar: "preguntas, ir + infinitivo y estar + gerundio",
@@ -209,7 +209,7 @@
         ["Freire escreve a «Pedagogia do Oprimido» em Pernambuco.", "falso"],
         ["Os alunos de Angicos pagam pelas aulas.", "não se diz"]
       ],
-      hunt: { label: "Tocá los gerundios (aprendendo, lendo, escrevendo)", targets: ["aprendendo", "lendo", "escrevendo"] } },
+      hunt: { label: "Tocá los gerundios", targets: ["aprendendo", "lendo", "escrevendo"] } },
 
     { id: "i-09", series: "idee", week: 9, level: "A2", emoji: "⛵", title: "De Lisboa até a Índia",
       tema: "historia", grammar: "preposiciones de lugar y movimiento (em, a, para, de, por, até)",
@@ -228,10 +228,10 @@
       ],
       vf: [
         ["Os navios chegam a Calicute em maio de 1498.", "verdadeiro"],
-        ["Quase todos os homens voltam para Lisboa.", "falso"],
+        ["Vasco da Gama sai de Lisboa com dez navios.", "falso"],
         ["Vasco da Gama fala árabe.", "não se diz"]
       ],
-      hunt: { label: "Tocá las preposiciones con artículo (pela, pelas, no, da, à)", targets: ["pela", "pelas", "no", "da", "à"] } },
+      hunt: { label: "Tocá las preposiciones unidas a un artículo", targets: ["pela", "pelas", "pelo", "no", "da", "do", "à", "num"] } },
 
     { id: "i-10", series: "idee", week: 10, level: "A2", emoji: "👑", title: "O rei que mora no Rio",
       tema: "historia", grammar: "el presente, los posesivos y los demostrativos",
@@ -251,7 +251,7 @@
         ["Antes de 1808 o Brasil tem muitas universidades.", "falso"],
         ["A viagem de Lisboa ao Rio dura três meses.", "não se diz"]
       ],
-      hunt: { label: "Tocá los posesivos y los demostrativos (sua, seu, nossa, este, esta, aquele)", targets: ["sua", "seu", "nossa", "este", "esta", "aquele"] } },
+      hunt: { label: "Tocá los posesivos y los demostrativos", targets: ["sua", "seu", "nossa", "este", "esta", "aquele", "naquele"] } },
 
     { id: "i-11", series: "idee", week: 11, level: "A2", emoji: "📜", title: "Sair da vida, entrar na história",
       tema: "política", grammar: "pretérito perfeito",
@@ -268,14 +268,14 @@
       questions: [
         ["¿Qué creó Vargas en 1937?", ["el Estado Novo, una dictadura", "Petrobras", "el voto popular"], "el Estado Novo, una dictadura"],
         ["¿Cómo volvió Vargas al poder después de 1945?", ["por el voto del pueblo", "con una revolución", "con un golpe militar"], "por el voto del pueblo"],
-        ["¿Qué hizo el pueblo después de su muerte?", ["salió a la calle, lloró y atacó diarios de la oposición", "festejó en las calles", "pidió un nuevo presidente militar"], "salió a la calle, lloró y atacó diarios de la oposición"]
+        ["¿Cómo dejó Vargas el poder en 1945?", ["lo sacaron los generales", "perdió una elección", "se fue solo, y dejó una carta de despedida"], "lo sacaron los generales"]
       ],
       vf: [
         ["Vargas criou a Petrobras em 1953.", "verdadeiro"],
         ["Vargas chegou ao poder pela primeira vez com uma eleição.", "falso"],
         ["Vargas escreveu a carta na noite de 23 de agosto.", "não se diz"]
       ],
-      hunt: { label: "Tocá los verbos en pretérito perfeito (governou, chegou, fechou, criou, voltou, deu, ficou, chorou)", targets: ["governou", "chegou", "fechou", "criou", "voltou", "deu", "ficou", "chorou"] } },
+      hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["governou", "chegou", "fechou", "criou", "virou", "foi", "tiraram", "voltou", "cresceu", "exigiram", "deu", "deixou", "ficou", "saiu", "chorou", "atacou"] } },
 
     { id: "i-12", series: "idee", week: 12, level: "A2", emoji: "🎩", title: "Lisboa, 1871: as conferências proibidas",
       tema: "política", grammar: "imperativo con você, verbos reflexivos y pretérito perfeito",
@@ -297,10 +297,10 @@
       ],
       vf: [
         ["As conferências foram no Casino Lisbonense.", "verdadeiro"],
-        ["Depois da proibição, Eça parou de escrever.", "falso"],
+        ["O governo organizou as conferências.", "falso"],
         ["Eça e Antero foram amigos a vida toda.", "não se diz"]
       ],
-      hunt: { label: "Tocá los imperativos (imagine, preocupe, esqueça, leia)", targets: ["imagine", "preocupe", "esqueça", "leia"] } },
+      hunt: { label: "Tocá los imperativos", targets: ["imagine", "preocupe", "esqueça", "leia"] } },
 
     { id: "i-13", series: "idee", week: 13, level: "A2", emoji: "🛂", title: "O cônsul que disse não",
       tema: "historia", grammar: "todo lo de la estación: presente, estar + gerundio, ir + infinitivo, pretérito perfeito e imperativo",
@@ -318,13 +318,13 @@
       questions: [
         ["¿Qué quieren los refugiados que llegan a Bordeaux?", ["una visa para Portugal y un barco para América", "quedarse en Francia", "volver a Alemania"], "una visa para Portugal y un barco para América"],
         ["¿Qué decide Aristides después de tres días?", ["dar visas a todos, sin preguntar religión", "obedecer a Salazar", "volver a Lisboa"], "dar visas a todos, sin preguntar religión"],
-        ["¿Qué le pasó a Aristides después?", ["perdió la carrera y murió pobre", "fue ministro de Salazar", "se fue a vivir a América"], "perdió la carrera y murió pobre"]
+        ["¿Qué pasó en Portugal en 2021?", ["el nombre de Aristides entró en el Panteón", "Aristides recibió el título de Justo", "se abrió un museo en su casa de Bordeaux"], "el nombre de Aristides entró en el Panteón"]
       ],
       vf: [
         ["Israel reconheceu Aristides em 1966.", "verdadeiro"],
         ["Salazar perdoou Aristides.", "falso"],
         ["Aristides fala cinco línguas.", "não se diz"]
       ],
-      hunt: { label: "Tocá los verbos en pretérito perfeito (passou, tomou, assinou, escaparam, perdoou, perdeu, morreu)", targets: ["passou", "tomou", "assinou", "escaparam", "perdoou", "perdeu", "morreu"] } }
+      hunt: { label: "Tocá los verbos en pretérito perfeito", targets: ["passou", "tomou", "assinou", "escaparam", "perdoou", "perdeu", "morreu", "reconheceu", "precisou", "entrou"] } }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

@@ -50,7 +50,8 @@ WEEK = {
                 "tip": "*Dies* es la palabra de remisión más típica de los textos académicos; en el habla, *das*.",
                 "q": [
                     q("Completá: *Die Preise sind gestiegen. ___ zeigt, dass die Nachfrage groß ist.*", "Dies", ["Dies", "Dieser", "Welches"]),
-                    q("Completá: *___ ist klar: Wir brauchen mehr Zeit.*", "Eines", ["Eines", "Einer", "Ein"]),
+                    q("Completá: *___ ist klar: Wir brauchen mehr Zeit.*", "Eines", ["Eines", "Einer", "Ein"],
+                      why="*Eines* anuncia una sola cosa y es neutro, como *das*: «una cosa está clara»."),
                 ],
             },
             {
@@ -71,7 +72,8 @@ WEEK = {
                 "more": ["*derselbe* se escribe junto y declina las dos partes: *demselben, derselben, denselben*. En registro neutro, *der gleiche* se usa a menudo igual (*das gleiche Auto*), aunque en sentido estricto *derselbe* es «el mismo ejemplar»."],
                 "q": [
                     q("*Paris und Rom sind schön; ___ ist aber teurer.* (Rom; los nombres de ciudad son neutros)", "Letzteres", ["Letzteres", "Letzterer", "Letztere"]),
-                    q("*Kaffee oder Tee? ___ macht mich nervös.* (el café)", "Ersterer", ["Ersterer", "Erstere", "Letzterer"]),
+                    q("*Kaffee oder Tee? ___ macht mich nervös.* (el café)", "Ersterer", ["Ersterer", "Erstere", "Letzterer"],
+                      why="El café va primero en la lista y es masculino: *Ersterer*. *Letzterer* sería el té."),
                 ],
             },
             {
@@ -92,7 +94,8 @@ WEEK = {
                 "warn": "«Lo cual» nunca es *das*: *Er kam zu spät, **was** mich ärgerte*, no *…, das mich ärgerte*. *das* retoma un sustantivo neutro; *was*, una oración entera.",
                 "tip": "*wobei* es oro en el C1: matiza lo que acabás de decir sin empezar otra oración. *Der Film war gut, wobei das Ende etwas schwach war.*",
                 "q": [
-                    q("Completá: *Sie hat die Prüfung bestanden, ___ niemand gerechnet hatte.*", "womit", ["womit", "was", "wodurch"]),
+                    q("Completá: *Sie hat die Prüfung bestanden, ___ niemand gerechnet hatte.*", "womit", ["womit", "was", "wodurch"],
+                      why="El verbo es *rechnen mit*: con lo cual nadie contaba, *womit*."),
                     q("Completá: *Er hat sich entschuldigt, ___ mich überrascht hat.*", "was", ["was", "das", "der"]),
                 ],
             },
@@ -113,8 +116,10 @@ WEEK = {
                 ],
                 "warn": "Después del conector no va coma ni sujeto: *Darüber hinaus **spielt die Familie** …*, no *Darüber hinaus, die Familie spielt …* (calco del «Además, la familia…»).",
                 "q": [
-                    q("¿Cuál es correcta?", "Darüber hinaus ist die Methode billig.", ["Darüber hinaus ist die Methode billig.", "Darüber hinaus, die Methode ist billig.", "Darüber hinaus die Methode ist billig."]),
-                    q("¿Qué significa *demnach*?", "según eso, por lo tanto", ["según eso, por lo tanto", "sin embargo", "además"]),
+                    q("¿Cuál es correcta?", "Darüber hinaus ist die Methode billig.", ["Darüber hinaus ist die Methode billig.", "Darüber hinaus, die Methode ist billig.", "Darüber hinaus die Methode ist billig."],
+                      why="*Darüber hinaus* ocupa el primer lugar, sin coma: segundo va el verbo, *ist*."),
+                    q("¿Qué significa *demnach*?", "según eso, por lo tanto", ["según eso, por lo tanto", "sin embargo", "además"],
+                      why="*demnach* es «según eso»: saca una conclusión de lo anterior. «Sin embargo» sería *jedoch*."),
                 ],
             },
             {
@@ -135,8 +140,10 @@ WEEK = {
                 "warn": "*nämlich* parece *denn*, pero no se porta igual: *denn* va al principio y une dos oraciones (*…, denn ich bin krank*); *nämlich* va **adentro** de la segunda (*…, ich bin nämlich krank*). *Nämlich bin ich krank* está mal.",
                 "tip": "*beziehungsweise* con dos pares significa «respectivamente»: *Kinder bzw. Rentner zahlen 5 bzw. 7 Euro* = los chicos pagan 5 y los jubilados, 7.",
                 "q": [
-                    q("Completá: *Er kommt heute nicht, er ist ___ krank.*", "nämlich", ["nämlich", "denn", "und zwar"]),
-                    q("Completá: *Ich rufe dich an, ___ heute Abend.*", "und zwar", ["und zwar", "nämlich", "demnach"]),
+                    q("Completá: *Er kommt heute nicht, er ist ___ krank.*", "nämlich", ["nämlich", "denn", "und zwar"],
+                      why="*nämlich* da la razón y va adentro de la oración, después del verbo. *denn* iría antes de *er*."),
+                    q("Completá: *Ich rufe dich an, ___ heute Abend.*", "und zwar", ["und zwar", "nämlich", "demnach"],
+                      why="Agrega un detalle a lo ya dicho, cuándo: *und zwar*. *nämlich* daría la razón."),
                 ],
             },
             {
@@ -150,7 +157,8 @@ WEEK = {
                 ],
                 "warn": "*kurz gesagt* y *kurzum* suelen ir con dos puntos o coma y no cuentan como posición 1 (*Kurzum, es war ein Desaster*); *alles in allem* y *unterm Strich*, en cambio, ocupan la posición 1 y piden inversión: *Alles in allem **war** es ein Erfolg.*",
                 "q": [
-                    q("Completá: *Alles in allem ___.*", "war es ein gutes Jahr", ["war es ein gutes Jahr", "es war ein gutes Jahr", "es ein gutes Jahr war"]),
+                    q("Completá: *Alles in allem ___.*", "war es ein gutes Jahr", ["war es ein gutes Jahr", "es war ein gutes Jahr", "es ein gutes Jahr war"],
+                      why="*Alles in allem* ocupa el primer lugar: sigue *war*, y después *es*."),
                     q("¿Qué significa *unterm Strich*?", "en resumidas cuentas", ["en resumidas cuentas", "entre líneas", "por debajo de lo esperado"]),
                 ],
             },
@@ -194,8 +202,10 @@ WEEK = {
                 ],
                 "warn": "*einräumen* es separable: *Sie **räumt** ein, dass …* / *Sie hat **eingeräumt**, dass …*. Y no confundas *betonen* (subrayar una idea) con *bemerken* (comentar al pasar).",
                 "q": [
-                    q("El autor admite un punto débil. Él…", "räumt ein, dass …", ["räumt ein, dass …", "behauptet, dass …", "fordert, dass …"]),
-                    q("Completá: *Die Autorin schreibt, die Lage ___ ernst.*", "sei", ["sei", "wäre gewesen", "würde"]),
+                    q("El autor admite un punto débil. Él…", "räumt ein, dass …", ["räumt ein, dass …", "behauptet, dass …", "fordert, dass …"],
+                      why="*einräumen* es admitir. *behaupten* es afirmar algo sin probarlo, y *fordern*, exigir."),
+                    q("Completá: *Die Autorin schreibt, die Lage ___ ernst.*", "sei", ["sei", "wäre gewesen", "würde"],
+                      why="Cita sin hacerse cargo: Konjunktiv I, *sei*. *würde* pediría un infinitivo."),
                 ],
             },
         ],

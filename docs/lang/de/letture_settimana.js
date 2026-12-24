@@ -60,13 +60,13 @@
           "porque es judía y Hitler es canciller"
         ],
         [
-          "¿Cómo ve Arendt a Eichmann?",
+          "¿Para qué está en Jerusalén en 1961?",
           [
-            "como un burócrata normal",
-            "como un monstruo",
-            "como un filósofo"
+            "para seguir el juicio a Eichmann",
+            "para dar clases de filosofía",
+            "para escapar de Hitler"
           ],
-          "como un burócrata normal"
+          "para seguir el juicio a Eichmann"
         ]
       ],
       "vf": [
@@ -84,7 +84,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las preguntas con W y las formas de sein (wer, woher, wo, ist)",
+        "label": "Tocá las palabras que preguntan y las formas de sein",
         "targets": [
           "wer",
           "woher",
@@ -132,13 +132,13 @@
           "en Wittenberg"
         ],
         [
-          "¿Cuál es el problema con la Biblia?",
+          "Según Lutero, ¿para quién es la Biblia?",
           [
-            "está en latín",
-            "es muy cara",
-            "es muy larga"
+            "para todos",
+            "para los monjes",
+            "para los que saben latín"
           ],
-          "está en latín"
+          "para todos"
         ],
         [
           "¿Qué hace Lutero?",
@@ -165,7 +165,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá ein, eine y kein, keine (el artículo indeterminado y su negación)",
+        "label": "Tocá los «un, una» y sus negaciones, los «ningún, ninguna»",
         "targets": [
           "ein",
           "eine",
@@ -248,7 +248,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las formas de haben y los artículos en acusativo (einen, den)",
+        "label": "Tocá las formas de haben y los artículos masculinos en acusativo",
         "targets": [
           "haben",
           "hat",
@@ -426,7 +426,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los verbos que cambian la vocal con er (schläft, isst, liest, fährt, spricht, nimmt, sieht)",
+        "label": "Tocá los verbos que cambian la vocal con er",
         "targets": [
           "schläft",
           "isst",
@@ -483,13 +483,13 @@
           "es el documento del hombre que vota"
         ],
         [
-          "¿Desde cuándo las mujeres están en la plaza?",
+          "¿Quién decide al final que las mujeres pueden votar ahí?",
           [
-            "desde 1991",
-            "desde 1971",
-            "desde abril de 1990"
+            "el Tribunal Federal",
+            "los hombres de la plaza",
+            "el parlamento suizo"
           ],
-          "desde 1991"
+          "el Tribunal Federal"
         ]
       ],
       "vf": [
@@ -507,7 +507,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los verbos modales (darf, kann, dürfen, wollen, muss)",
+        "label": "Tocá los verbos modales",
         "targets": [
           "darf",
           "kann",
@@ -589,7 +589,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las dos partes de los verbos separables (fängt … an, sehen … fern, liest … vor, macht … auf)",
+        "label": "Tocá las dos partes de cada verbo separable",
         "targets": [
           "fängt",
           "an",
@@ -675,7 +675,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los imperativos (habe, denk, frag, lies, räsoniert, gehorcht, antworten Sie)",
+        "label": "Tocá los imperativos: lo que alguien manda hacer",
         "targets": [
           "habe",
           "denk",
@@ -736,13 +736,13 @@
           "de noche"
         ],
         [
-          "¿Por qué hay manzanas podridas en la mesa de Schiller?",
+          "¿Qué son hoy las dos casas?",
           [
-            "porque necesita el olor para trabajar",
-            "porque no limpia nunca",
-            "porque le gustan las manzanas"
+            "museos",
+            "escuelas",
+            "casas de familia"
           ],
-          "porque necesita el olor para trabajar"
+          "museos"
         ]
       ],
       "vf": [
@@ -760,7 +760,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los posesivos (sein, seine, ihre)",
+        "label": "Tocá los posesivos",
         "targets": [
           "sein",
           "seine",
@@ -885,13 +885,13 @@
       },
       "questions": [
         [
-          "¿Qué era la Hansa?",
+          "¿Qué pasó en 1669?",
           [
-            "una liga de ciudades y comerciantes",
-            "un reino",
-            "un ejército"
+            "la Hansa se reunió por última vez",
+            "se hundieron los barcos de la Hansa",
+            "Lübeck eligió un rey"
           ],
-          "una liga de ciudades y comerciantes"
+          "la Hansa se reunió por última vez"
         ],
         [
           "¿Qué llegaba de Novgorod?",
@@ -982,13 +982,13 @@
           "los húngaros"
         ],
         [
-          "¿Qué trae la reforma de 1774?",
+          "¿Con quién se casa Marie Antoinette?",
           [
-            "la escuela obligatoria",
-            "un impuesto nuevo",
-            "un ejército nuevo"
+            "con el heredero de Francia",
+            "con Federico II de Prusia",
+            "con el rey de Hungría"
           ],
-          "la escuela obligatoria"
+          "con el heredero de Francia"
         ]
       ],
       "vf": [
@@ -1006,7 +1006,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los dativos (seiner, vielen, ihr, ihren, dem, den, allen)",
+        "label": "Tocá los dativos: el pronombre, o la palabra que va delante del sustantivo (el sustantivo no)",
         "targets": [
           "seiner",
           "vielen",
@@ -1077,13 +1077,13 @@
           "el órgano"
         ],
         [
-          "¿De dónde sacan su nombre los grupos políticos?",
+          "¿Qué hace que ese parlamento se termine pronto?",
           [
-            "del café o la fonda donde se juntan",
-            "de sus ciudades",
-            "de sus líderes"
+            "el rey de Prusia no acepta la corona",
+            "los demócratas se van a su casa",
+            "los soldados entran en la iglesia"
           ],
-          "del café o la fonda donde se juntan"
+          "el rey de Prusia no acepta la corona"
         ]
       ],
       "vf": [
@@ -1101,7 +1101,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las preposiciones de dos casos, solas o pegadas al artículo (in, ins, im, am, auf, über, vor, hinter)",
+        "label": "Tocá las preposiciones de dos casos, solas o pegadas al artículo",
         "targets": [
           "in",
           "ins",
@@ -1171,13 +1171,13 @@
           "porque a sus colegas no les gusta que sea de familia judía"
         ],
         [
-          "¿Qué hace la señora rica cuando la vecina se viste igual?",
+          "¿Qué dice Simmel de la pollera angosta y de la ancha?",
           [
-            "busca otra moda",
-            "le presta los zapatos",
-            "vuelve a usar el sobretodo viejo"
+            "que nadie las elige por lo cómodas o prácticas",
+            "que la angosta es más cómoda",
+            "que la ancha dura más tiempo"
           ],
-          "busca otra moda"
+          "que nadie las elige por lo cómodas o prácticas"
         ],
         [
           "¿Por qué el hombre del sobretodo viejo tampoco es libre?",
@@ -1270,13 +1270,13 @@
       },
       "questions": [
         [
-          "¿Por qué en 1816 casi no hay verano en Europa?",
+          "¿Qué comen los más pobres en Württemberg?",
           [
-            "por la ceniza y los gases de un volcán",
-            "por una guerra",
-            "por un invierno muy largo en Rusia"
+            "pan con paja, y pasto",
+            "carne de los animales premiados",
+            "fruta que llega de Rusia"
           ],
-          "por la ceniza y los gases de un volcán"
+          "pan con paja, y pasto"
         ],
         [
           "¿Qué hace la reina Katharina?",
@@ -1407,7 +1407,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los pronombres reflexivos (sich, dich, dir)",
+        "label": "Tocá los pronombres reflexivos",
         "targets": [
           "sich",
           "dich",
@@ -1463,13 +1463,13 @@
           "el mismo que Hegel"
         ],
         [
-          "¿Qué pasa en el invierno?",
+          "¿Qué espera Schopenhauer al elegir ese horario?",
           [
-            "no hay clase porque van muy pocos",
-            "Hegel va a escucharlo",
-            "la sala se llena"
+            "que los comparen y lo elijan a él",
+            "que Hegel se vaya de Berlín",
+            "que la universidad le pague más"
           ],
-          "no hay clase porque van muy pocos"
+          "que los comparen y lo elijan a él"
         ],
         [
           "¿Qué critica Schopenhauer de muchos profesores?",
@@ -1496,7 +1496,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las conjunciones wenn, dass, weil y denn",
+        "label": "Tocá las conjunciones que dicen «que», «si» o «cuando», y «porque»",
         "targets": [
           "wenn",
           "dass",
@@ -1667,13 +1667,13 @@
       },
       "questions": [
         [
-          "¿Por qué los soldados le hacen caso a Voigt?",
+          "¿Por qué Voigt ya no puede vivir con su hermana?",
           [
-            "porque tiene puesto un uniforme",
-            "porque lo conocen",
-            "porque les paga"
+            "porque la policía se lo prohibió",
+            "porque ella lo echó",
+            "porque la fábrica cerró"
           ],
-          "porque tiene puesto un uniforme"
+          "porque la policía se lo prohibió"
         ],
         [
           "¿Qué dice Voigt cuando lo encuentra la policía?",
@@ -1709,7 +1709,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las preposiciones que siempre van con el mismo caso (für, ohne, gegen, durch; seit, nach, bei, von, aus, mit, zur)",
+        "label": "Tocá las preposiciones que piden siempre el mismo caso, solas o pegadas al artículo (las de dónde / adónde no)",
         "targets": [
           "für",
           "ohne",
@@ -1784,13 +1784,13 @@
           "muchos se ríen"
         ],
         [
-          "¿Por qué las mujeres no tenían que agradecerle al gobierno?",
+          "¿Qué hizo Marie Juchacz en 1908?",
           [
-            "votar no era un regalo, era lo que correspondía",
-            "el gobierno estaba en contra",
-            "ya votaban desde 1908"
+            "entró en un partido",
+            "votó por primera vez",
+            "habló en el parlamento"
           ],
-          "votar no era un regalo, era lo que correspondía"
+          "entró en un partido"
         ]
       ],
       "vf": [
@@ -1865,13 +1865,13 @@
       },
       "questions": [
         [
-          "¿Qué pasó con la biblioteca cuando la gente tuvo más tiempo?",
+          "¿A cuánta gente del pueblo le faltaba el trabajo?",
           [
-            "se llevaban la mitad de los libros que antes",
-            "se llenó de lectores",
-            "cerró porque era cara"
+            "a la mayoría de las familias",
+            "a la mitad de los hombres",
+            "solo a las mujeres"
           ],
-          "se llevaban la mitad de los libros que antes"
+          "a la mayoría de las familias"
         ],
         [
           "¿Por qué las mujeres caminaban más rápido?",
@@ -1956,13 +1956,13 @@
       },
       "questions": [
         [
-          "¿Qué hace Wittgenstein con su herencia?",
+          "¿Por qué deja de ser maestro?",
           [
-            "se la da a sus hermanos",
-            "compra una escuela",
-            "la pierde en la guerra"
+            "le pegó a un chico, que se desmayó",
+            "le ofrecieron un puesto en Cambridge",
+            "el pueblo se quedó sin escuela"
           ],
-          "se la da a sus hermanos"
+          "le pegó a un chico, que se desmayó"
         ],
         [
           "¿Para qué hace un diccionario con los chicos?",
@@ -1998,7 +1998,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las formas de werden y las palabritas um, zu y damit",
+        "label": "Tocá las formas de werden y las palabritas que dicen «para» o van delante de un infinitivo",
         "targets": [
           "wird",
           "werden",
@@ -2149,13 +2149,13 @@
       },
       "questions": [
         [
-          "¿Qué diría el demonio?",
+          "¿Dónde se le ocurrió la idea a Nietzsche?",
           [
-            "que vas a vivir la misma vida infinitas veces",
-            "que vas a morir mañana",
-            "que podés elegir otra vida"
+            "caminando junto a un lago, en la montaña",
+            "en la cama, una noche de fiebre",
+            "leyendo un libro sobre demonios"
           ],
-          "que vas a vivir la misma vida infinitas veces"
+          "caminando junto a un lago, en la montaña"
         ],
         [
           "¿Por qué era difícil para Nietzsche decir que sí?",
@@ -2191,7 +2191,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las formas del Konjunktiv II (würde, wäre, hätte, könnte, sollte…)",
+        "label": "Tocá las formas del Konjunktiv II: lo imaginado, no lo que pasó",
         "targets": [
           "wäre",
           "würde",
@@ -2289,7 +2289,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá wegen, trotz y während, el artículo des y las palabras que abren una pregunta indirecta (ob, wie)",
+        "label": "Tocá las preposiciones de genitivo, el artículo des y las palabras que abren una pregunta indirecta",
         "targets": [
           "wegen",
           "trotz",
@@ -2367,13 +2367,13 @@
           "el portero"
         ],
         [
-          "¿Qué pasó con uno de los volantes después de las ejecuciones?",
+          "¿Cómo llegó a Inglaterra uno de los volantes?",
           [
-            "aviones británicos lo lanzaron sobre ciudades alemanas",
-            "la Gestapo lo publicó en un diario",
-            "quedó escondido en la universidad"
+            "de contrabando, por Escandinavia",
+            "en un avión alemán",
+            "en una carta de Sophie"
           ],
-          "aviones británicos lo lanzaron sobre ciudades alemanas"
+          "de contrabando, por Escandinavia"
         ]
       ],
       "vf": [
@@ -2466,13 +2466,13 @@
           "su hermana quedó en el Este"
         ],
         [
-          "¿Qué critican diecisiete de los que ayudaron?",
+          "¿Qué hacían los que cavaban cuando entraba agua?",
           [
-            "que se vendieran los derechos de la filmación",
-            "que el túnel fuera demasiado corto",
-            "que participaran italianos"
+            "esperaban a que se fuera",
+            "empezaban otro túnel",
+            "salían por el lado este"
           ],
-          "que se vendieran los derechos de la filmación"
+          "esperaban a que se fuera"
         ],
         [
           "¿De dónde sale el nombre «Tunnel 29»?",
@@ -2558,13 +2558,13 @@
       },
       "questions": [
         [
-          "¿De dónde salió la plata del instituto?",
+          "¿Qué idea trae «Dialektik der Aufklärung»?",
           [
-            "del comercio de granos en la Argentina",
-            "del Estado alemán",
-            "de una universidad de Nueva York"
+            "dominar la naturaleza ayuda a dominar a otros",
+            "el progreso siempre trae más libertad",
+            "los ricos pagan las revoluciones"
           ],
-          "del comercio de granos en la Argentina"
+          "dominar la naturaleza ayuda a dominar a otros"
         ],
         [
           "¿Qué no decía el plan que recibieron las autoridades?",
@@ -2760,13 +2760,13 @@
           "que el ama de casa quedaba sola ahí adentro"
         ],
         [
-          "¿Cuál es la ironía del final?",
+          "¿Qué le pasó a Lihotzky en 1941?",
           [
-            "la arquitecta nunca había cocinado",
-            "la arquitecta trabajaba en una fonda",
-            "su madre no sabía cocinar"
+            "la detuvo la Gestapo",
+            "volvió a Viena a cocinar",
+            "diseñó otra cocina"
           ],
-          "la arquitecta nunca había cocinado"
+          "la detuvo la Gestapo"
         ]
       ],
       "vf": [
@@ -2784,7 +2784,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá werden y worden: cierran la pasiva con modal y la pasiva en Perfekt (geworden no: es «llegar a ser»)",
+        "label": "Tocá la palabra que cierra la pasiva con modal y la que cierra la pasiva en Perfekt (ojo: «llegar a ser» no es pasiva)",
         "targets": [
           "werden",
           "worden"
@@ -2855,13 +2855,13 @@
           "en 1933 había huido de los nazis"
         ],
         [
-          "¿Qué mostró la encuesta?",
+          "¿Cómo mostraron el gesto algunos diarios polacos?",
           [
-            "a casi la mitad le pareció exagerado",
-            "casi todos estaban a favor",
-            "nadie conocía el tratado"
+            "con una foto chica donde casi no se lo ve",
+            "con una foto enorme en la tapa",
+            "con un dibujo en contra del tratado"
           ],
-          "a casi la mitad le pareció exagerado"
+          "con una foto chica donde casi no se lo ve"
         ]
       ],
       "vf": [
@@ -2951,13 +2951,13 @@
           "ayudó al hijo a conseguir el sí del padre"
         ],
         [
-          "¿Qué cambió en la obra durante esos años?",
+          "¿Qué dijo de la obra un diario nazi?",
           [
-            "desapareció la figura del hijo",
-            "se sumó un general",
-            "pasó de piedra a pintura"
+            "que una madre alemana no es así",
+            "que faltaba la figura del hijo",
+            "que había costado demasiado"
           ],
-          "desapareció la figura del hijo"
+          "que una madre alemana no es así"
         ],
         [
           "¿De quién son las caras de las figuras?",
@@ -3078,7 +3078,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los conectores de causa, consecuencia y «a pesar de» (obwohl, trotzdem, deshalb, folglich, weil)",
+        "label": "Tocá los conectores de causa, de consecuencia y de «a pesar de» (so … dass no cuenta)",
         "targets": [
           "obwohl",
           "trotzdem",
@@ -3351,13 +3351,13 @@
           "que la había pasado encerrado en un cuarto oscuro"
         ],
         [
-          "¿Qué creen hoy muchos investigadores sobre la herida de 1833?",
+          "¿Qué tenía Kaspar cuando apareció en Núremberg?",
           [
-            "que se la hizo él mismo",
-            "que fue un soldado de Baden",
-            "que nunca existió"
+            "una carta en la mano",
+            "una herida en la cabeza",
+            "la ropa de un príncipe"
           ],
-          "que se la hizo él mismo"
+          "una carta en la mano"
         ],
         [
           "¿Qué mostró el análisis de 2024?",
@@ -3918,7 +3918,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los conectores que contraponen, matizan o suman (einerseits, andererseits, hingegen, während, wohingegen, allerdings, dennoch, außerdem, zudem)",
+        "label": "Tocá los conectores que contraponen, matizan o suman: hay nueve distintos (aber y und no cuentan)",
         "targets": [
           "allerdings",
           "hingegen",
@@ -4001,13 +4001,13 @@
           "un libro que la hermana mandó armar con notas de él"
         ],
         [
-          "¿Por qué no alcanza con echarle la culpa a la hermana?",
+          "¿Qué quería lograr la hermana al falsificar cartas?",
           [
-            "porque hay ideas duras en libros que publicó el propio Nietzsche",
-            "porque al final se probó que ella no falsificó nada",
-            "porque Nietzsche apoyó la colonia de Paraguay"
+            "que se viera cuánto la admiraba él",
+            "que nadie supiera que él estaba enfermo",
+            "que el archivo valiera más plata"
           ],
-          "porque hay ideas duras en libros que publicó el propio Nietzsche"
+          "que se viera cuánto la admiraba él"
         ],
         [
           "¿Qué hace distinta a la edición de Colli y Montinari?",
@@ -4087,13 +4087,13 @@
       },
       "questions": [
         [
-          "¿Qué le falta al que busca los trenes por la ventanilla?",
+          "¿Qué creía Wittgenstein de joven sobre las oraciones?",
           [
-            "saber cómo se usa esa frase",
-            "un diccionario mejor",
-            "saber qué quiere decir «Bahnhof»"
+            "que eran una imagen de la realidad",
+            "que eran jugadas de un juego",
+            "que escondían lo que uno siente"
           ],
-          "saber cómo se usa esa frase"
+          "que eran una imagen de la realidad"
         ],
         [
           "¿Qué muestra la caja con el escarabajo?",
@@ -4204,13 +4204,13 @@
           "si la policía política tenía una ficha sobre ellos"
         ],
         [
-          "¿Qué hizo Frisch con su ficha?",
+          "¿Por qué podía terminar alguien en una ficha?",
           [
-            "la corrigió y la completó",
-            "la quemó en una plaza",
-            "la devolvió sin leerla"
+            "por un discurso, un viaje o una marcha",
+            "por pedirle una copia a la policía",
+            "por no ir a votar"
           ],
-          "la corrigió y la completó"
+          "por un discurso, un viaje o una marcha"
         ],
         [
           "Según el final, ¿en qué se reconoce una democracia?",
@@ -4237,7 +4237,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá los verbos formales de cartas y oficinas (beantragen, erhalten, mitteilen, einreichen, zusenden), en la forma en que aparecen",
+        "label": "Tocá los verbos formales de cartas y oficinas (pedir, recibir, comunicar, presentar, enviar), en la forma en que aparecen",
         "targets": [
           "beantrage",
           "erhielten",
@@ -4316,13 +4316,13 @@
           "que excluir gente era parte de esa esfera pública"
         ],
         [
-          "¿Qué diferencia hay entre un diario y una plataforma?",
+          "¿Qué pasa en las redes, según Habermas?",
           [
-            "el diario controla los textos y responde por ellos",
-            "el diario tiene más autores",
-            "la plataforma acorta los comentarios"
+            "cada grupo se da la razón y no oye a los otros",
+            "casi nadie se anima a escribir",
+            "las empresas corrigen cada comentario"
           ],
-          "el diario controla los textos y responde por ellos"
+          "cada grupo se da la razón y no oye a los otros"
         ]
       ],
       "vf": [
@@ -4340,7 +4340,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las partículas modales, las palabritas que dan el tono (ja, doch, mal, denn, eigentlich, eben, halt, wohl, ruhig)",
+        "label": "Tocá las partículas modales, las palabritas que dan el tono: hay nueve distintas (überhaupt no cuenta)",
         "targets": [
           "eigentlich",
           "denn",
@@ -4454,7 +4454,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá nicht, keineswegs y sondern, y fijate qué niega cada uno: toda la oración o una sola parte",
+        "label": "Tocá las palabras que niegan (kein y kaum no cuentan) y la que corrige lo negado, y fijate qué niega cada una: toda la oración o una sola parte",
         "targets": [
           "nicht",
           "keineswegs",
@@ -4523,13 +4523,13 @@
       },
       "questions": [
         [
-          "¿De qué duelo hablaba en primer lugar el libro de 1967?",
+          "¿Qué les llamaba la atención a los Mitscherlich?",
           [
-            "del que no se hizo por el Hitler que habían querido",
-            "del que las familias hicieron por sus soldados",
-            "del que hicieron los sobrevivientes por las víctimas"
+            "el orgullo por lo nuevo y el silencio sobre antes",
+            "que todos hablaran de la guerra a toda hora",
+            "que nadie quisiera reconstruir el país"
           ],
-          "del que no se hizo por el Hitler que habían querido"
+          "el orgullo por lo nuevo y el silencio sobre antes"
         ],
         [
           "¿Qué sostiene Lübbe?",
@@ -4641,13 +4641,13 @@
           "estar en un lugar determinado, el «aquí y ahora»"
         ],
         [
-          "¿Por qué Benjamin no solo lamenta que se pierda el aura?",
+          "¿Qué hace el fascismo con las masas, según Benjamin?",
           [
-            "porque la copia libera al arte del ritual",
-            "porque las copias son más lindas",
-            "porque el original deja de existir"
+            "las deja expresarse, pero no les da derechos",
+            "les prohíbe ir al cine",
+            "les enseña a mirar el arte antiguo"
           ],
-          "porque la copia libera al arte del ritual"
+          "las deja expresarse, pero no les da derechos"
         ],
         [
           "¿Para qué usa el texto el caso de la «Mona Lisa»?",
@@ -4774,7 +4774,7 @@
         ]
       ],
       "hunt": {
-        "label": "Tocá las palabras que remiten a lo ya dicho (dies, erstere, letztere, ersterer, letzterer, wobei, womit, wodurch, weshalb)",
+        "label": "Tocá las palabras que remiten a lo ya dicho: las que dicen «esto», «el primero», «el último» o «con lo cual, por lo cual»",
         "targets": [
           "erstere",
           "letztere",

@@ -307,7 +307,7 @@ def check(cfg, r, rid, week, lex, errs, warns):
             "grammar": r["grammar"].strip(), "text": text, "gloss": dict(gloss),
             "questions": [[q[0], list(q[1]), q[2]] for q in qs if isinstance(q, (list, tuple)) and len(q) == 3],
             "vf": [[x[0], x[1]] for x in vf if isinstance(x, (list, tuple)) and len(x) == 2],
-            "hunt": {"label": str(hunt["label"]).strip(), "targets": list(hunt["targets"])},
+            "hunt": {"label": str(hunt["label"]).strip(), "targets": list(hunt["targets"]), **({"skip": list(hunt["skip"])} if hunt.get("skip") else {})},
             "words": len(words)}
 
 

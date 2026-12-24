@@ -209,7 +209,7 @@ W = 15
 _GP15 = "Mirá los tres ejemplos (imperfeito, eu) y completá el cuarto."
 ITEMS += [
     # --- part 0: forma ---
-    ch(W, 0, "Antigamente nós ___ na rua todo dia.", ["brincávamos", "brincavamos", "brincábamos"], "brincávamos",
+    ch(W, 0, "Antigamente nós ___ na rua todo dia.", ["brincávamos", "brincava", "brincamos"], "brincávamos",
        "Imperfeito de -ar: -ava, con v. La forma de nós lleva tilde: brincávamos."),
     ch(W, 0, "Meu avô ___ um bar na Lapa.", ["tinha", "tinham", "tínhamos"], "tinha",
        "ter es irregular en imperfeito: tinha, tinha, tínhamos, tinham. Meu avô es ele: tinha (nunca «tenia», el calco del español)."),
@@ -319,7 +319,7 @@ ITEMS += [
        "Acción en curso interrumpida: estava + gerúndio."),
     ch(W, 2, "Eu não ___ que ela era casada; soube ontem.", ["sabia", "soube", "sei"], "sabia",
        "Estado de conocimiento (no lo sabía): imperfeito. Soube = me enteré."),
-    ch(W, 2, "___ a Bia numa festa em Santa Teresa em 2018.", ["Conheci", "Conhecia", "Conhecí"], "Conheci",
+    ch(W, 2, "___ a Bia numa festa em Santa Teresa em 2018.", ["Conheci", "Conhecia", "Conheço"], "Conheci",
        "El momento de conocer a alguien es un hecho: perfeito, sin tilde (conheci)."),
     cl(W, 2, "Enquanto eu ___ (tomar) banho, o telefone tocou.", "tomava",
        "Acción de fondo interrumpida: imperfeito (o estava tomando).", alt=["estava tomando"]),
@@ -383,7 +383,7 @@ ITEMS += [
        "La próclise es la marca de Brasil: me dá, te amo. La norma escrita evita empezar la frase con el pronombre (Dê-me)."),
 
     # --- part 1 ---
-    ch(W, 1, "Quero ___ amanhã. (vender + a casa, escrito)", ["vendê-la", "vender-la", "vendé-la"], "vendê-la",
+    ch(W, 1, "Quero ___ amanhã. (vender + a casa, escrito)", ["vendê-la", "vendê-lo", "vender-lhe"], "vendê-la",
        "Tras -r el pronombre pasa a -la y la r cae: vendê-la. La tilde es circunfleja porque la e es cerrada."),
     ch(W, 1, "Esse bolo? Vou ___ agora. (escrito)", ["comê-lo", "comer-lo", "comê-o"], "comê-lo",
        "comer + o = comê-lo: cae la r, o se vuelve lo y la e lleva circunflejo."),
@@ -470,15 +470,15 @@ ITEMS += [
 W = 17
 ITEMS += [
     # --- part 0 ---
-    ch(W, 0, "Amanhã eu ___ com o gerente.", ["falarei", "falaré", "falará"], "falarei",
+    ch(W, 0, "Amanhã eu ___ com o gerente.", ["falarei", "falará", "falaremos"], "falarei",
        "Futuro: infinitivo + -ei para eu (falará es de ele/você). «falaré» es español."),
     ch(W, 0, "No ano que vem, eles ___ em julho.", ["viajarão", "viajaram", "viajará"], "viajarão",
        "Futuro de eles: -ão (viajará es de ele). Viajaram (sin tilde, con la fuerza en -ja-) es el perfeito: no va con *no ano que vem*."),
-    ch(W, 0, "Nós ___ tudo amanhã.", ["faremos", "fazeremos", "farão"], "faremos",
+    ch(W, 0, "Nós ___ tudo amanhã.", ["faremos", "farão", "fizemos"], "faremos",
        "fazer pierde -ze-: farei, fará, faremos, farão."),
     ch(W, 0, "Você ___ tempo na sexta?", ["terá", "terão", "teremos"], "terá",
        "ter es regular en futuro: terá, con você en 3.ª persona del singular (nunca «tendrá», el calco del español)."),
-    ch(W, 0, "O que ela ___ amanhã na reunião?", ["dirá", "dizerá", "dirão"], "dirá",
+    ch(W, 0, "O que ela ___ amanhã na reunião?", ["dirá", "dirão", "disse"], "dirá",
        "dizer → direi, dirá, diremos, dirão."),
     ch(W, 0, "Os convidados ___ de Recife.", ["virão", "viram", "virá"], "virão",
        "vir es regular en futuro: virei, virá, viremos, virão («vendrán»). *Viram* (sin tilde, fuerza en vi-) es el perfeito de ver: «vieron»."),
@@ -552,7 +552,7 @@ ITEMS += [
     tr(W, 1, "Te voy a llamar a la noche.", "Vou te ligar à noite",
        ["Eu vou te ligar à noite", "Vou ligar para você à noite", "Eu vou ligar para você à noite",
         "Vou ligar pra você à noite", "Te ligo à noite", "Eu te ligo à noite", "Vou te ligar hoje à noite",
-        "Eu vou te ligar hoje à noite"],
+        "Eu vou te ligar hoje à noite", "Vou te ligar de noite", "Te ligo de noite"],
        "El pronombre va delante del infinitivo en Brasil: vou te ligar. «a la noche» = à noite."),
     fx(W, 1, "Irei ir à praia amanhã.", "Irei ir", "Irei", "tempo",
        "Futuro de ir: irei, sin repetir el verbo. Al hablar: vou à praia amanhã."),
@@ -571,9 +571,9 @@ ITEMS += [
        "Será que...? es la forma brasileña de la pregunta dudosa: ¿irá a llover?"),
     ch(W, 2, "Hoje ___ muito calor no Rio.", ["faz", "fazem", "é"], "faz",
        "fazer + calor/frio es impersonal: faz, en singular. Con ser no va (é muito calor, no). Al hablar también se oye *tá (um) calor*, y con el adjetivo, *está quente*."),
-    ch(W, 2, "Olha o céu: amanhã ___ sol.", ["fará", "fazerá", "farão"], "fará",
+    ch(W, 2, "Olha o céu: amanhã ___ sol.", ["fará", "farão", "fez"], "fará",
        "fazer → fará en futuro."),
-    ch(W, 2, "Prometo que ___ todo dia.", ["ligarei", "ligaré", "ligarão"], "ligarei",
+    ch(W, 2, "Prometo que ___ todo dia.", ["ligarei", "ligar", "ligaria"], "ligarei",
        "Promesa de eu: ligarei."),
     cl(W, 2, "Segundo a previsão, ___ (chover) muito no fim de semana.", "choverá",
        "Pronóstico escrito: futuro simple. Al hablar: vai chover.", alt=["vai chover"]),
@@ -603,15 +603,15 @@ ITEMS += [
 W = 18
 ITEMS += [
     # --- part 0 ---
-    ch(W, 0, "Eu ___ de um suco de caju.", ["gostaria", "gostaría", "gostarei"], "gostaria",
+    ch(W, 0, "Eu ___ de um suco de caju.", ["gostaria", "gostarei", "gostariam"], "gostaria",
        "Condicional: infinitivo + -ia, sin tilde en eu: gostaria. El futuro *gostarei* promete algo; para pedir, condicional."),
-    ch(W, 0, "Com mais dinheiro, nós ___ em Santa Teresa.", ["moraríamos", "morariamos", "moraríam"], "moraríamos",
+    ch(W, 0, "Com mais dinheiro, nós ___ em Santa Teresa.", ["moraríamos", "moraria", "morariam"], "moraríamos",
        "Solo la forma de nós lleva tilde: moraríamos."),
-    ch(W, 0, "Eu nunca ___ isso.", ["faria", "fazeria", "fariam"], "faria",
+    ch(W, 0, "Eu nunca ___ isso.", ["faria", "fariam", "faríamos"], "faria",
        "fazer → faria (como farei en futuro)."),
     ch(W, 0, "Vocês ___ um quarto livre para hoje?", ["teriam", "teria", "teríamos"], "teriam",
        "ter es regular en condicional: teriam («tendrían»)."),
-    ch(W, 0, "O que você ___ para ele?", ["diria", "dizeria", "diriam"], "diria",
+    ch(W, 0, "O que você ___ para ele?", ["diria", "diriam", "diríamos"], "diria",
        "dizer → diria, sin tilde (diriam es de eles)."),
     cl(W, 0, "Você ___ (poder) repetir, por favor? (podrías)", "poderia",
        "poder es regular: poderia («podría»)."),
@@ -652,11 +652,11 @@ ITEMS += [
        "far- + -íamos: faríamos, con tilde."),
 
     # --- part 1 ---
-    ch(W, 1, "Garçom, você ___ me trazer a conta?", ["poderia", "podria", "poderiam"], "poderia",
+    ch(W, 1, "Garçom, você ___ me trazer a conta?", ["poderia", "poderiam", "pudesse"], "poderia",
        "Cortesía: poderia. poder es regular: poder + ia."),
     ch(W, 1, "Eu ___ fazer uma reserva para quatro pessoas.", ["gostaria de", "gostaria", "gostava de"], "gostaria de",
        "gostar pide de también en condicional: gostaria de fazer. *Gostava de* es «me gustaba» (antes, por costumbre)."),
-    ch(W, 1, "___ possível trocar de quarto?", ["Seria", "Sería", "Seriam"], "Seria",
+    ch(W, 1, "___ possível trocar de quarto?", ["Seria", "Seriam", "Fosse"], "Seria",
        "Seria possível...? es un pedido muy cortés. Sin tilde en la i."),
     ch(W, 1, "Eu ___ um mate e um biscoito Globo.", ["queria", "quero", "quis"], "queria",
        "Al pedir, el imperfeito queria suaviza como un condicional. Quero suena brusco.",
@@ -692,13 +692,13 @@ ITEMS += [
        "En el habla de Brasil, queria, podia e ia + infinitivo hacen el trabajo del condicional."),
 
     # --- part 2 ---
-    ch(W, 2, "Você ___ conhecer a Lapa.", ["deveria", "deveriam", "devería"], "deveria",
+    ch(W, 2, "Você ___ conhecer a Lapa.", ["deveria", "deveriam", "devesse"], "deveria",
        "«Deberías» es *deveria* (futuro do pretérito de *dever*): con *v* y sin tilde. Con *você*, en 3.ª persona."),
-    ch(W, 2, "No seu lugar, eu ___ a moqueca.", ["pediria", "pediriam", "pediría"], "pediria",
+    ch(W, 2, "No seu lugar, eu ___ a moqueca.", ["pediria", "pediriam", "pedisse"], "pediria",
        "pedir es regular en condicional: pediria."),
-    ch(W, 2, "Ela disse que ___ às oito.", ["chegaria", "chegaría", "chegariam"], "chegaria",
+    ch(W, 2, "Ela disse que ___ às oito.", ["chegaria", "chegariam", "chegasse"], "chegaria",
        "Futuro visto desde el pasado: condicional. Ela → chegaria."),
-    ch(W, 2, "Eu sabia que você ___ do Rio.", ["gostaria", "gostaría", "gostariam"], "gostaria",
+    ch(W, 2, "Eu sabia que você ___ do Rio.", ["gostaria", "gostariam", "gostasse"], "gostaria",
        "Sabía que te gustaría: condicional, y gostar con de."),
     cl(W, 2, "___ (ser) melhor ir de metrô. (sería)", "Seria",
        "Seria melhor + infinitivo: sugerencia suave."),
@@ -800,7 +800,7 @@ ITEMS += [
     # --- part 1 ---
     ch(W, 1, "É a praia mais bonita ___ Brasil.", ["do", "de o", "que o"], "do",
        "Superlativo: o mais ... de (contraído): do Brasil."),
-    ch(W, 1, "Esse restaurante é ___.", ["caríssimo", "carísimo", "carissimo"], "caríssimo",
+    ch(W, 1, "Esse restaurante é ___.", ["caríssimo", "caríssima", "caríssimos"], "caríssimo",
        "-íssimo, con doble s y tilde: caríssimo."),
     ch(W, 1, "O hotel é ___ perto da praia.", ["bem", "muita", "bom"], "bem",
        "bem delante de adjetivo o adverbio = muy: bem perto. *Perto* es adverbio y no concuerda: nunca «muita perto» (muito perto, sí)."),
@@ -930,7 +930,7 @@ ITEMS += [
        "«ni» = nem: (não) nem ... nem. *Sem* es «sin»."),
     ch(W, 1, "— Você vai ao jogo? — ___.", ["Vou", "Fui", "Vai"], "Vou",
        "En Brasil se contesta repitiendo el verbo en tu persona y en el mismo tiempo: vou (vai sería «va», de él; fui, «fui»)."),
-    ch(W, 1, "Eu ___ fui a Manaus.", ["nunca", "jamás", "não nunca"], "nunca",
+    ch(W, 1, "Eu ___ fui a Manaus.", ["nunca", "não nunca", "ninguém"], "nunca",
        "nunca delante del verbo va solo, sin não."),
     cl(W, 1, "Não comi ___ hoje. (nada)", "nada",
        "não ... nada."),
@@ -982,9 +982,9 @@ ITEMS += [
     # --- part 0 ---
     ch(W, 0, "Eles ___ estudado muito.", ["têm", "tem", "temos"], "têm",
        "ter en presente, eles: têm (con circunflejo)."),
-    ch(W, 0, "O que você tem ___ ultimamente?", ["feito", "fazido", "fazendo"], "feito",
+    ch(W, 0, "O que você tem ___ ultimamente?", ["feito", "fazendo", "fazer"], "feito",
        "fazer → feito (participio irregular). Tem + gerundio no existe: tem feito."),
-    ch(W, 0, "Não tenho ___ a Bia.", ["visto", "vido", "vista"], "visto",
+    ch(W, 0, "Não tenho ___ a Bia.", ["visto", "vista", "vendo"], "visto",
        "ver → visto; con ter el participio no concuerda."),
     ch(W, 0, "Ela tem ___ com o Rafa.", ["saído", "saída", "saindo"], "saído",
        "Con ter, participio invariable en -o: tem saído."),
@@ -1109,7 +1109,7 @@ W = 22
 _GP22 = "Mirá los tres ejemplos (voz pasiva) y completá el cuarto."
 ITEMS += [
     # --- part 0 ---
-    ch(W, 0, "O Cristo está ___ de nuvens.", ["coberto", "cobertos", "cobrido"], "coberto",
+    ch(W, 0, "O Cristo está ___ de nuvens.", ["coberto", "cobertos", "coberta"], "coberto",
        "cobrir → coberto: la u del español se vuelve o. Concuerda con o Cristo: coberto, en singular."),
     ch(W, 0, "A encomenda foi ___ ontem.", ["entregue", "entregada", "entregado"], "entregue",
        "Con ser / estar va el participio corto: foi entregue. *Entregado* va con ter (tinha entregado; en Brasil también se oye tinha entregue), nunca con ser."),
@@ -1167,7 +1167,7 @@ ITEMS += [
        "imprimir → impresso (con ser / estar); imprimido con ter."),
 
     # --- part 1 ---
-    ch(W, 1, "A casa foi ___ em 1920.", ["construída", "construído", "construida"], "construída",
+    ch(W, 1, "A casa foi ___ em 1920.", ["construída", "construído", "construir"], "construída",
        "El participio concuerda con el sujeto (a casa) y lleva tilde: construída."),
     ch(W, 1, "As provas foram corrigidas ___ professora.", ["pela", "para a", "por a"], "pela",
        "Agente: por + a = pela (siempre contraída). *Para a* marcaría el destino, no quién lo hizo."),
@@ -1233,7 +1233,7 @@ ITEMS += [
        "saber → saiba, saibam: con eles, saibam."),
     ch(W, 0, "Quero que você ___ comigo ao show.", ["vá", "ir", "vai"], "vá",
        "ir → vá (con tilde). Quero que + otra persona pide subjuntivo, no infinitivo."),
-    ch(W, 0, "Espero que o ônibus ___ logo.", ["chegue", "chege", "chega"], "chegue",
+    ch(W, 0, "Espero que o ônibus ___ logo.", ["chegue", "chega", "chegar"], "chegue",
        "chegar → chegue: g → gu ante e."),
     cl(W, 0, "É importante que você ___ (fazer) o exame.", "faça",
        "faço → faça."),
@@ -1643,7 +1643,7 @@ ITEMS += [
        "Costumbre en el pasado: imperfeito. ir → ia."),
     ch(W, 0, "O carro ___ é azul. (de él)", ["dele", "seu dele", "de ele"], "dele",
        "de + ele = dele; en Brasil seu es «tuyo»."),
-    ch(W, 0, "Eu ___ tudo amanhã.", ["farei", "fazerei", "fará"], "farei",
+    ch(W, 0, "Eu ___ tudo amanhã.", ["farei", "fará", "fizer"], "farei",
        "fazer → farei."),
     cl(W, 0, "Estava dormindo quando você ___ (ligar).", "ligou",
        "Lo que interrumpe: perfeito."),

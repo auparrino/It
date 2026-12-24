@@ -2370,14 +2370,14 @@
       "Para ilustrar alguém que ficaria paralisado diante de tantas alternativas."
      ],
      [
-      "O que a fala do aluno Caio revela?",
+      "Como o autor propõe encarar as decisões?",
       [
-       "Que ele já tinha escolhido o curso errado.",
-       "Que ele prefere não fazer faculdade nenhuma.",
-       "Que os pais o pressionam para ser engenheiro.",
-       "Que a ansiedade vem da ideia de que a escolha é definitiva."
+       "Como tarefas que cabem à família.",
+       "Como sorteios, sem pensar muito no resultado.",
+       "Como contas que a escola deveria ensinar a fazer.",
+       "Como experimentos, e não como sentenças."
       ],
-      "Que a ansiedade vem da ideia de que a escolha é definitiva."
+      "Como experimentos, e não como sentenças."
      ],
      [
       "Qual é a atitude do autor em relação à liberdade de escolha?",
@@ -3279,7 +3279,7 @@
      ]
     ],
     "hunt": {
-     "label": "Toque nas formas do auxiliar ter nos tempos compostos (tinha, tivesse, teria…)",
+     "label": "Toque nas formas do auxiliar ter nos tempos compostos",
      "targets": [
       "tinha",
       "tivesse",
@@ -3623,14 +3623,14 @@
       "A crise de um jornal local e o que sua possível perda significa."
      ],
      [
-      "Segundo o professor Henrique Sales, o que acontece em um “deserto de notícias”?",
+      "Por que Marlene fica em silêncio diante da coleção?",
       [
-       "A população passa a ler apenas jornais das capitais.",
-       "Os poderes locais ficam sem fiscalização e os boatos se espalham.",
-       "Os anunciantes migram todos para as rádios comunitárias.",
-       "Os jornalistas se mudam para cidades maiores."
+       "Porque não sabe quem encadernou os volumes.",
+       "Porque prefere não pensar no fim do jornal.",
+       "Porque o filho já prometeu a coleção a um museu da capital.",
+       "Porque a pergunta lhe parece uma ofensa."
       ],
-      "Os poderes locais ficam sem fiscalização e os boatos se espalham."
+      "Porque prefere não pensar no fim do jornal."
      ],
      [
       "Qual é a função do episódio da água contaminada na reportagem?",
@@ -4480,14 +4480,14 @@
     },
     "questions": [
      [
-      "O que torna o testamento de Joaquim tão incomum?",
+      "Por que Joaquim desmontara o relógio?",
       [
-       "O fato de ele deixar a casa para uma instituição de caridade.",
-       "A condição de que o relógio fique com quem conseguir montá-lo.",
-       "A exigência de que o tabelião guarde o relógio para sempre.",
-       "A decisão de não deixar nada para os parentes distantes da vila."
+       "Porque o relógio já não funcionava e ninguém o queria.",
+       "Porque aprendera que só é nosso o que sabemos refazer.",
+       "Porque pretendia vender as peças separadamente.",
+       "Porque o tabelião exigira ver o que havia dentro."
       ],
-      "A condição de que o relógio fique com quem conseguir montá-lo."
+      "Porque aprendera que só é nosso o que sabemos refazer."
      ],
      [
       "Qual é a primeira reação do tabelião diante da cláusula?",
@@ -4907,14 +4907,14 @@
       "uma contestação da desculpa da chuva “fora do normal”."
      ],
      [
-      "Segundo o segundo parágrafo, por que os bairros mais pobres costumam sofrer mais?",
+      "O que uma “cidade-esponja” faz com a água da chuva?",
       [
-       "Porque os governantes não investem em asfalto nem em saneamento nessas regiões.",
-       "Porque as casas são construídas perto dos parques inundáveis.",
-       "Porque ali chove mais do que nos bairros ricos.",
-       "Porque a água escorre para os pontos mais baixos, onde eles costumam ficar."
+       "Leva a água para o rio o mais rápido possível.",
+       "Guarda tudo em reservatórios subterrâneos de concreto.",
+       "Desvia a água para os bairros mais altos.",
+       "Retém a água, para que o solo volte a absorvê-la."
       ],
-      "Porque a água escorre para os pontos mais baixos, onde eles costumam ficar."
+      "Retém a água, para que o solo volte a absorvê-la."
      ],
      [
       "Como a autora trata as objeções dos críticos?",
@@ -5763,14 +5763,14 @@
       "Porque, sem artigo no primeiro termo, não há crase no segundo."
      ],
      [
-      "Como o autor interpreta erros como “à partir das 10h”?",
+      "Segundo o texto, qual destes horários está bem escrito?",
       [
-       "Como sinal de zelo excessivo.",
-       "Como prova de ignorância da norma.",
-       "Como influência do espanhol.",
-       "Como erro de digitação sem importância."
+       "“Das 8h às 22h.”",
+       "“Das 8h as 22h.”",
+       "“De 8h às 22h.”",
+       "“Das 8h a 22h.”"
       ],
-      "Como sinal de zelo excessivo."
+      "“Das 8h às 22h.”"
      ],
      [
       "Que crítica o autor faz à fórmula “8h–17h”?",
@@ -5816,7 +5816,7 @@
      ]
     ],
     "hunt": {
-     "label": "Toque em todas as formas com acento grave (à, às, àquele, àquela, àquilo), inclusive as mal colocadas dos cartazes",
+     "label": "Toque em todas as formas com acento grave, inclusive as mal colocadas dos cartazes",
      "targets": [
       "à",
       "às",
@@ -6699,7 +6699,12 @@
      ]
     ],
     "hunt": {
-     "label": "Toque nas formas típicas do português falado no Brasil (né, tá, tô, cadê, a gente, pra, pro, tamo)",
+     "label": "Toque nas formas típicas do português falado no Brasil",
+     "neutral": [
+      "tipo",
+      "assim",
+      "sabe"
+     ],
      "targets": [
       "né",
       "tá",
@@ -7585,14 +7590,14 @@
       "Que o pai tirara o retrato quando a filha foi embora."
      ],
      [
-      "Ao encontrar as próprias cartas na gaveta, Helena percebe que o pai:",
+      "Por que Helena e o pai discutiram na cozinha?",
       [
-       "nunca as abrira.",
-       "as lera muitas vezes.",
-       "as devolvera ao correio.",
-       "as mostrara à vizinha."
+       "Porque ela não quis aprender o ofício dele.",
+       "Por causa do namorado com quem ela foi para São Paulo.",
+       "Porque ele tirara da parede o retrato de casamento.",
+       "Porque ela deixara de responder às cartas dele."
       ],
-      "as lera muitas vezes."
+      "Por causa do namorado com quem ela foi para São Paulo."
      ],
      [
       "Segundo Dona Aurora, por que o pai nunca enviara as cartas que escrevera?",
@@ -8517,14 +8522,14 @@
       "a concordância em terceira pessoa com o pronome de tratamento."
      ],
      [
-      "Por que o autor prefere relatar que o documento foi pedido “há quarenta dias”?",
+      "Que descuidos o texto aponta nos e-mails?",
       [
-       "Porque fatos objetivos fortalecem o pedido.",
-       "Porque é proibido usar adjetivos em cartas formais.",
-       "Porque o prazo legal de resposta é de quarenta dias.",
-       "Porque a palavra “vergonha” é considerada ofensiva por lei."
+       "Assunto vago e anexos esquecidos.",
+       "Excesso de datas e de números de protocolo.",
+       "Assinaturas longas demais, com cargo e telefone.",
+       "Frases de cortesia antes do fecho."
       ],
-      "Porque fatos objetivos fortalecem o pedido."
+      "Assunto vago e anexos esquecidos."
      ],
      [
       "Qual é a ideia central do último parágrafo?",
@@ -9006,7 +9011,7 @@
     ],
     "vf": [
      [
-      "Quem pede “um cafezinho rapidinho” quer, necessariamente, um café pequeno.",
+      "“Refri” e “niver” são palavras formadas por composição.",
       "falso"
      ],
      [
@@ -9479,14 +9484,14 @@
       "confundiu o apelido com o sobrenome."
      ],
      [
-      "Com a frase do amigo professor, a narradora sugere que…",
+      "O que aconteceu com a amiga carioca numa loja de Buenos Aires?",
       [
-       "o português é, no fundo, mais difícil que o espanhol.",
-       "a falsa sensação de compreensão é o maior risco.",
-       "os professores costumam exagerar os perigos da língua.",
-       "é melhor evitar as palavras parecidas com o espanhol."
+       "Pagou por um vestido que não queria.",
+       "Entendeu um elogio como se fosse uma crítica.",
+       "Ficou amiga da vendedora.",
+       "Pediu poeira sem perceber."
       ],
-      "a falsa sensação de compreensão é o maior risco."
+      "Entendeu um elogio como se fosse uma crítica."
      ]
     ],
     "vf": [
@@ -10360,14 +10365,14 @@
     },
     "questions": [
      [
-      "Qual é o objetivo principal do colunista?",
+      "Que benefício, segundo o autor, costuma ficar em segundo plano?",
       [
-       "Defender a implantação imediata e total da tarifa zero.",
-       "Mostrar que a tarifa zero é um delírio populista.",
-       "Deslocar o debate para a questão do financiamento.",
-       "Denunciar os lucros abusivos das empresas de ônibus da cidade."
+       "O do comércio local, que venderia mais.",
+       "O dos vereadores, que ganhariam votos.",
+       "O ambiental, difícil de medir em dinheiro.",
+       "O dos turistas, que circulariam melhor pela cidade."
       ],
-      "Deslocar o debate para a questão do financiamento."
+      "O ambiental, difícil de medir em dinheiro."
      ],
      [
       "No segundo parágrafo, o “círculo vicioso” se refere…",
@@ -10813,14 +10818,14 @@
       "Um estudo associa o sono curto dos adolescentes ao horário escolar."
      ],
      [
-      "Segundo Beatriz Lacerda, por que o adolescente sente sono mais tarde?",
+      "O que os alunos faziam nos fins de semana?",
       [
-       "Pelo excesso de tarefas escolares feitas à noite.",
-       "Porque dorme demais nos fins de semana.",
-       "Por um atraso natural do relógio biológico.",
-       "Porque consome muita cafeína ao longo da tarde."
+       "Dormiam tantas horas quanto nos dias de aula.",
+       "Acordavam cedo para trabalhar.",
+       "Dormiam muito mais, para compensar a semana.",
+       "Deixavam o celular fora do quarto."
       ],
-      "Por um atraso natural do relógio biológico."
+      "Dormiam muito mais, para compensar a semana."
      ],
      [
       "Com a frase “Seria irresponsável da nossa parte prometer…”, a pesquisadora…",
@@ -11308,14 +11313,14 @@
       "Ampliar o repertório do aluno sem apagar a sua variedade."
      ],
      [
-      "Como o autor interpreta, no final, quem hesita antes de enviar uma mensagem?",
+      "O que muitos jovens acham de um e-mail que começa com “Prezado”?",
       [
-       "Como alguém que leva a comunicação a sério.",
-       "Como um falante inseguro e dividido entre duas línguas.",
-       "Como alguém que ainda não domina a norma culta.",
-       "Como um usuário que exagera nas formalidades."
+       "Que é antiquado.",
+       "Que é desrespeitoso.",
+       "Que é a única forma correta.",
+       "Que é coisa de estrangeiro que aprendeu com livro didático."
       ],
-      "Como alguém que leva a comunicação a sério."
+      "Que é antiquado."
      ]
     ],
     "vf": [
@@ -12284,14 +12289,14 @@
       "Falta moradia enquanto prédios bem localizados ficam vazios."
      ],
      [
-      "Segundo Camila Rocha, por que muitos proprietários preferem esperar?",
+      "O que é, no texto, o “retrofit”?",
       [
-       "Porque a prefeitura proíbe reformas nas áreas centrais.",
-       "Porque esperam que as empresas voltem a alugar as salas.",
-       "Porque o prédio vazio mantém o seu valor no papel.",
-       "Porque os moradores das ocupações impedem as obras."
+       "A demolição de edifícios tombados pelo patrimônio.",
+       "Um imposto sobre os imóveis que ficam vazios.",
+       "A reforma profunda de prédios antigos para novos usos.",
+       "O aluguel de salas para quem trabalha a distância."
       ],
-      "Porque o prédio vazio mantém o seu valor no papel."
+      "A reforma profunda de prédios antigos para novos usos."
      ],
      [
       "O que dona Cida quer dizer com “não é revitalização, é substituição”?",

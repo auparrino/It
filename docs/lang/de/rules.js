@@ -607,6 +607,36 @@
       aux: [["haben", "sein"]],
       anchor: [[/(^|\s)(gestern|vorgestern|letzte[nsr]? (woche|jahr|monat|sommer|nacht)|damals)(\s|[.,;:!?]|$)/, ["pres", "fut"]]],
       versus: {},
+      // escritas a mano; null: es para escribir (dos oraciones, un mensaje), no para elegir
+      own: {
+        "de04-063": ["kein", "keine", "keinen"], "de04-065": ["kein", "keine", "keinen"],
+        "de23-027": ["wiederzuholen", "wiederholen", "um zu wiederholen"],
+        "de28-026": ["gründet", "gegründet", "gründeten"],
+        "de49-027": ["beachten", "beachtet", "um zu beachten"],
+        "de05-062": ["Sonst nichts?", "Noch einmal?", "Sonst noch jemand?"],
+        "de08-062": ["Er ladet uns am Samstag ein.", "Er lädst uns am Samstag ein.", "Er lädt uns am Samstag an."],
+        "de12-046": ["Gestern habe ich spät angekommen.", "Gestern ich bin spät angekommen.", "Gestern bin ich spät gekommen an."],
+        "de17-038": ["sich verspäten", "sich erholen", "sich ausruhen"],
+        "de18-015": ["Ich komme zu spät, weil der Zug hat Verspätung.", "Ich komme zu spät, deshalb der Zug Verspätung hat.", "Ich komme zu spät, denn der Zug Verspätung hat."],
+        "de21-024": ["wohnen", "wohnte", "gewohnt"],
+        "de25-058": ["Konntest du es mir per Mail schicken?", "Könntest du es mich per Mail schicken?", "Könntest du ihn mir per Mail schicken?"],
+        "de27-055": ["Lass mir in Ruhe!", "Lasst mich in Ruhe!", "Lass mich zu Ruhe!"],
+        "de36-013": ["die von ihm geschriebenen Mail", "die von ihn geschriebene Mail", "die von ihm schreibende Mail"],
+        "de37-014": ["Er muss nach Hause sein.", "Er soll zu Hause sein.", "Er musste zu Hause sein."],
+        "de40-029": ["Der Antrag ist bis Ende Mai zu einreichen.", "Der Antrag hat bis Ende Mai einzureichen.", "Der Antrag ist bis Ende Mai eingereicht."],
+        "de42-028": ["Außerdem es ist zu spät.", "Außerdem ist es sehr spät.", "Dennoch ist es zu spät."],
+        "de43-043": ["Es ist so spät, als dass wir etwas ändern könnten.", "Es ist zu spät, als ob wir etwas ändern könnten.", "Es ist zu spät, als dass wir könnten etwas ändern."],
+        "de44-030": ["im Fettnäpfchen treten", "ins Fettnäpfchen gehen", "ins Fettnäpfchen fallen"],
+        "de44-050": ["Der Apfel fällt nicht weit zum Stamm.", "Der Apfel fällt weit vom Stamm.", "Dem Apfel fällt nicht weit vom Stamm."],
+        "de50-044": ["Der Autor schreibt, die Lage ist ernst.", "Der Autor schreibt, die Lage wäre ernst.", "Der Autor schreibt, die Lage seien ernst."],
+        "de52-075": ["beantworten", "zu antworten", "um zu beantworten"],
+        "de14-075": null, "de15-067": null, "de16-063": null, "de17-083": null, "de18-077": null, "de19-079": null, "de20-090": null,
+        "de21-096": null, "de22-076": null, "de24-068": null, "de25-071": null, "de26-083": null, "de27-063": null, "de28-076": null,
+        "de29-057": null, "de30-061": null, "de31-056": null, "de32-056": null, "de33-062": null, "de34-060": null, "de34-087": null,
+        "de35-067": null, "de36-060": null, "de37-071": null, "de38-060": null, "de39-068": null, "de40-062": null, "de41-086": null,
+        "de43-064": null, "de44-060": null, "de45-066": null, "de46-055": null, "de47-062": null, "de48-062": null, "de49-060": null,
+        "de50-061": null, "de51-056": null, "de52-055": null, "de52-079": null
+      },
       // el auxiliar y el modal van con lo que cierra la oración, no con el posesivo
       place: function (w, s) {
         if (w === "sein" && /_{3,}\s*[.,!?]?\s*$/.test(s)) return ["haben", "werden", "ist"];

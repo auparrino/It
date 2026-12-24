@@ -57,7 +57,8 @@ WEEK = {
                 "tip": "El participio va al final, como en el Perfekt: es el mismo corchete verbal de siempre.",
                 "q": [
                     q("Completá: *Die Flaschen ___ gesammelt.*", "werden", ["werden", "wird", "wirst"]),
-                    q("¿Qué significa *Ich werde gefragt*?", "Me preguntan.", ["Me preguntan.", "Voy a preguntar.", "Pregunté."]),
+                    q("¿Qué significa *Ich werde gefragt*?", "Me preguntan.", ["Me preguntan.", "Voy a preguntar.", "Pregunté."],
+                      why="*werde* + participio es pasiva: lo recibo yo, «me preguntan». «Voy a preguntar» sería *Ich werde fragen*."),
                 ],
             },
             {
@@ -75,8 +76,10 @@ WEEK = {
                     "*man* + activa y la pasiva dicen casi lo mismo: *Man trennt den Müll* = *Der Müll wird getrennt*. La pasiva suena más a texto escrito.",
                 ],
                 "q": [
-                    q("Pasá a pasiva: *Man baut eine Schule.*", "Eine Schule wird gebaut.", ["Eine Schule wird gebaut.", "Einer Schule wird gebaut.", "Eine Schule werden gebaut."]),
-                    q("Pasá a pasiva: *Man sammelt die Batterien.*", "Die Batterien werden gesammelt.", ["Die Batterien werden gesammelt.", "Die Batterien wird gesammelt.", "Die Batterien werden sammeln."]),
+                    q("Pasá a pasiva: *Man baut eine Schule.*", "Eine Schule wird gebaut.", ["Eine Schule wird gebaut.", "Einer Schule wird gebaut.", "Eine Schule werden gebaut."],
+                      why="La escuela pasa a ser el sujeto: *eine Schule*, en nominativo y singular, *wird gebaut*."),
+                    q("Pasá a pasiva: *Man sammelt die Batterien.*", "Die Batterien werden gesammelt.", ["Die Batterien werden gesammelt.", "Die Batterien wird gesammelt.", "Die Batterien werden sammeln."],
+                      why="Las pilas pasan a ser el sujeto, en plural: *werden*. Y el otro verbo va en participio, *gesammelt*."),
                 ],
             },
             {
@@ -91,7 +94,8 @@ WEEK = {
                 "tip": "Es la regla de la semana 18: en la subordinada, el verbo conjugado cierra la oración. La pasiva no cambia nada.",
                 "q": [
                     q("Completá: *Ich glaube, dass das Papier ___.*", "recycelt wird", ["recycelt wird", "wird recycelt", "recycelt werden"]),
-                    q("Completá: *Er ärgert sich, weil die Tonnen nicht ___.*", "geleert werden", ["geleert werden", "werden geleert", "geleert wird"]),
+                    q("Completá: *Er ärgert sich, weil die Tonnen nicht ___.*", "geleert werden", ["geleert werden", "werden geleert", "geleert wird"],
+                      why="*die Tonnen* es plural: *werden*. Y con *weil* el conjugado cierra la oración, después del participio."),
                 ],
             },
             {
@@ -113,7 +117,8 @@ WEEK = {
                 "warn": "*wurde* (se hizo, fue) y *würde* (haría, semana 25) se distinguen solo por la diéresis, y cambian todo: *Das Haus wurde verkauft* = la casa se vendió; *Ich würde das Haus verkaufen* = yo vendería la casa.",
                 "tip": "*ich wurde* y *er wurde* son iguales, sin -t, como *ich war / er war*.",
                 "q": [
-                    q("Completá: *Die Flaschen ___ gestern abgeholt.*", "wurden", ["wurden", "wurde", "würden"]),
+                    q("Completá: *Die Flaschen ___ gestern abgeholt.*", "wurden", ["wurden", "wurde", "würden"],
+                      why="*Flaschen* es plural y fue ayer: *wurden*. *würden*, con diéresis, es imaginado."),
                     q("*Das Haus wurde verkauft* significa…", "La casa se vendió.", ["La casa se vendió.", "La casa se vendería.", "La casa se va a vender."]),
                 ],
             },
@@ -128,8 +133,10 @@ WEEK = {
                 "warn": "El «por» de la pasiva no es *für*: *für* es «para». *Das Projekt wird für die Stadt finanziert* sería «para la ciudad».",
                 "tip": "Casi siempre el agente se calla: si no importa o es obvio, la pasiva va sin *von*. Por eso es tan común en noticias e instrucciones.",
                 "q": [
-                    q("Completá: *Das Fest wird ___ den Schülern organisiert.*", "von", ["von", "für", "mit"]),
-                    q("Completá: *Der Bericht wurde von ___ Chefin geschrieben.*", "der", ["der", "die", "den"]),
+                    q("Completá: *Das Fest wird ___ den Schülern organisiert.*", "von", ["von", "für", "mit"],
+                      why="El que lo hace, en la pasiva, va con *von* y dativo. *für* sería para quién se hace."),
+                    q("Completá: *Der Bericht wurde von ___ Chefin geschrieben.*", "der", ["der", "die", "den"],
+                      why="*von* pide dativo, y *die Chefin* es femenina: *von der Chefin*."),
                 ],
             },
             {
@@ -148,8 +155,10 @@ WEEK = {
                 "warn": "*durch* pide **acusativo**: *durch **den** Sturm*, no *durch dem Sturm*. Y *von* pide **dativo**: *von **dem** (vom) Hausmeister*.",
                 "more": ["Con fuerzas de la naturaleza también vas a oír *von*: *vom Sturm zerstört*. Con un medio o una causa, *durch* es la opción segura."],
                 "q": [
-                    q("Completá: *Das Meer wird ___ Plastik verschmutzt.*", "durch", ["durch", "von", "für"]),
-                    q("Completá: *Die Stadt wurde durch ___ Hochwasser zerstört.*", "das", ["das", "dem", "des"]),
+                    q("Completá: *Das Meer wird ___ Plastik verschmutzt.*", "durch", ["durch", "von", "für"],
+                      why="El plástico no decide nada, es la causa: *durch*. *von* es para el que lo hace a propósito."),
+                    q("Completá: *Die Stadt wurde durch ___ Hochwasser zerstört.*", "das", ["das", "dem", "des"],
+                      why="*durch* pide siempre acusativo, y *Hochwasser* es neutro: *das*."),
                 ],
             },
             {
@@ -166,7 +175,8 @@ WEEK = {
                 "tip": "Es nuestro «se» impersonal: se fuma, se trabaja, se baila. También podés decirlo con *man*: *Hier raucht man nicht*.",
                 "q": [
                     q("Completá: *Am Wochenende ___ nicht gearbeitet.*", "wird", ["wird", "werden", "wirst"]),
-                    q("¿Qué oración es correcta?", "Hier wird viel gelacht.", ["Hier wird viel gelacht.", "Hier es wird viel gelacht.", "Hier wird es viel gelacht."]),
+                    q("¿Qué oración es correcta?", "Hier wird viel gelacht.", ["Hier wird viel gelacht.", "Hier es wird viel gelacht.", "Hier wird es viel gelacht."],
+                      why="En una pasiva sin sujeto, *es* solo sirve para llenar el primer lugar. Si ahí está *Hier*, desaparece."),
                 ],
             },
             {
@@ -186,8 +196,10 @@ WEEK = {
                 "warn": "*Dann wird es sortiert*, no *Dann es wird sortiert*: el conector ocupa el casillero 1 y el verbo va segundo.",
                 "tip": "El *es* de *Dann wird es sortiert* no es de relleno: reemplaza a *das Glas*, es un sujeto de verdad.",
                 "q": [
-                    q("Completá: *Zuerst ___ das Glas gesammelt.*", "wird", ["wird", "werden", "wirst"]),
-                    q("¿Qué orden es correcto?", "Dann wird es geschmolzen.", ["Dann wird es geschmolzen.", "Dann es wird geschmolzen.", "Dann es geschmolzen wird."]),
+                    q("Completá: *Zuerst ___ das Glas gesammelt.*", "wird", ["wird", "werden", "wirst"],
+                      why="El vidrio es uno solo, *das Glas*: *wird*."),
+                    q("¿Qué orden es correcto?", "Dann wird es geschmolzen.", ["Dann wird es geschmolzen.", "Dann es wird geschmolzen.", "Dann es geschmolzen wird."],
+                      why="*Dann* ocupa el primer lugar: sigue *wird*, después *es*, y el participio cierra."),
                 ],
             },
             {
@@ -210,8 +222,10 @@ WEEK = {
                 "tip": "Pensá en la pasiva: *Das Auto wird repariert* (alguien lo arregla). Con *lassen* decís, además, que **vos** lo encargaste: *Ich lasse das Auto reparieren*.",
                 "q": [
                     q("*Ich lasse meinen Computer reparieren* significa…", "Llevo la computadora a arreglar.", ["Llevo la computadora a arreglar.", "Arreglo mi computadora yo mismo.", "Dejo de arreglar la computadora."]),
-                    q("Completá: *Ich habe meine Brille zu Hause ___.*", "gelassen", ["gelassen", "lassen", "gelasst"]),
-                    q("Completá: *Wir haben das Dach reparieren ___.*", "lassen", ["lassen", "gelassen", "lässt"]),
+                    q("Completá: *Ich habe meine Brille zu Hause ___.*", "gelassen", ["gelassen", "lassen", "lässt"],
+                      why="*lassen* solo, «dejar algo», hace el participio común: *gelassen*."),
+                    q("Completá: *Wir haben das Dach reparieren ___.*", "lassen", ["lassen", "gelassen", "lässt"],
+                      why="Con otro verbo delante (*reparieren*) no va el participio: quedan dos infinitivos, *reparieren lassen*."),
                 ],
             },
         ],
@@ -287,8 +301,8 @@ WEEK = {
         ty(2, "Pasá a pasiva.", "Man produziert hier Strom.", "Hier wird Strom produziert.", ["Hier wird Strom produziert.", "Strom wird hier produziert.", "Es wird hier Strom produziert."], "*Strom* pasa a sujeto; *wird* segundo, *produziert* al final."),
         ty(2, "Escribí en alemán, con artículo.", "«el medio ambiente»", "die Umwelt", note="*die Umwelt*: «el mundo de alrededor». " + MAY),
         # parte 2 — lassen
-        ch(2, "Elegí la forma.", "Ich habe mein Handy im Büro ___.", "gelassen", ["gelassen", "lassen", "gelasst"], "Sin otro verbo, *lassen* = dejar en un lugar, y en el Perfekt va el participio: *gelassen*."),
-        ch(2, "Elegí la forma.", "Ich habe mein Handy reparieren ___.", "lassen", ["lassen", "gelassen", "gelasst"], "Con otro verbo (*reparieren*), doble infinitivo, como los modales: *reparieren lassen*."),
+        ch(2, "Elegí la forma.", "Ich habe mein Handy im Büro ___.", "gelassen", ["gelassen", "lassen", "lässt"], "Sin otro verbo, *lassen* = dejar en un lugar, y en el Perfekt va el participio: *gelassen*."),
+        ch(2, "Elegí la forma.", "Ich habe mein Handy reparieren ___.", "lassen", ["lassen", "gelassen", "lässt"], "Con otro verbo (*reparieren*), doble infinitivo, como los modales: *reparieren lassen*."),
         ch(2, "¿Qué significa?", "Ich habe mir die Haare geschnitten.", "Me corté el pelo yo mismo.", ["Me corté el pelo yo mismo.", "Fui a la peluquería a cortarme el pelo.", "Dejé que me crezca el pelo."], "Sin *lassen*, lo hiciste vos. Si fue el peluquero: *Ich habe mir die Haare schneiden lassen*."),
         tr(2, "Me corté el pelo. (en la peluquería)", "Ich habe mir die Haare schneiden lassen.", ["Ich habe mir die Haare schneiden lassen.", "Ich ließ mir die Haare schneiden."], "Lo hizo otro: *lassen* + infinitivo, y en Perfekt doble infinitivo (*schneiden lassen*, nunca «gelassen»). «Ich habe mir die Haare geschnitten» diría que te lo cortaste solo."),
         tr(2, "Mandamos a arreglar el auto.", "Wir haben das Auto reparieren lassen.", ["Wir haben das Auto reparieren lassen.", "Wir ließen das Auto reparieren.", "Wir lassen das Auto reparieren."], "*lassen* + infinitivo = hacer que otro lo haga. Perfekt: *haben … reparieren lassen*."),

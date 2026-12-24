@@ -638,7 +638,9 @@
      mission («written at least once») stayed at 0 after playing it.
      With a small size (two words inside a round, shuffled) there is no
      pair: the new ones are only recognised, as before. */
-  var VOCAB_NEW = 6;        // new words in a round, at most: 15 are 5 + 5 + 5 (with 8, a round was 24 screens)
+  // new words in a round, at most: 15 are 5 + 5 + 5 (with 8, a round was 24
+  // screens); from B2 on, eight: they are to be read, and only a dozen written
+  function vocabNew(week) { return week >= 27 ? 8 : 6; }
   /* Two new words that look alike (schenken / schmecken, madre / padre) are
      not met in the same round: they get mixed up (Nation 2014, ch. 5).  The
      second one stays new, for the next session. */
@@ -677,8 +679,8 @@
     var own = (week.vocab || []).map(function (v) { return v[0]; }).filter(function (w) { return VOC[w]; });
     var pair = size >= 6;
     var left = own.filter(function (w) { return !cards["v:" + w]; });
-    var share = Math.ceil(left.length / Math.ceil(left.length / VOCAB_NEW || 1)) || 0;       // rounds of the same size
-    var fresh = apart(left).slice(0, pair ? Math.min(share, fixed ? Math.floor(size / 2) : VOCAB_NEW) : size);
+    var most = vocabNew(week.week), share = Math.ceil(left.length / Math.ceil(left.length / most || 1)) || 0;       // rounds of the same size
+    var fresh = apart(left).slice(0, pair ? Math.min(share, fixed ? Math.floor(size / 2) : most) : size);
     if (!fixed) size = Math.max(size, 2 * fresh.length);
     var unwritten = shuffle(own.filter(function (w) { return cards["v:" + w] && !cards["v:" + w].prod; }));
     var written = shuffle(own.filter(function (w) { return cards["v:" + w] && cards["v:" + w].prod; }));
@@ -1391,7 +1393,7 @@
     dominaMissing: dominaMissing,
     weakItems: weakItems,
     weakness: weakness,
-    buildReview: buildReview, reviewItem: reviewItem,
+    buildReview: buildReview, reviewItem: reviewItem, vocabNew: vocabNew,
     buildColdest: buildColdest,
     roundMix: roundMix,
     knownId: knownId,

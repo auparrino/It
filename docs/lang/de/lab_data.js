@@ -37,7 +37,7 @@
 
   var CAPIRE = [
     { id: "objeto", week: 4, h: "¿Quién hace qué?",
-      body: "En alemán el orden no dice quién hace la acción: lo dice el **artículo**. ***der*** (masculino) es el sujeto; ***den*** es el objeto, vaya donde vaya. *Den Hund kennt der Mann* = el hombre conoce al perro, aunque el perro esté adelante.",
+      body: "***der*** hace la acción; ***den, einen, ihn*** la recibe, vaya donde vaya. *Den Bruder kennt der Vater* = el padre conoce al hermano, aunque el hermano esté adelante. En alemán el orden no dice quién hace qué: lo dice el artículo.",
       q: "¿Quién hace la acción?",
       opts: HM,
       items: [["Den Hund kennt der Mann.", HM[0]], ["Der Hund kennt den Mann.", HM[1]],
@@ -50,7 +50,7 @@
               ["Den Mann sieht der Hund nicht.", HM[1], 6]] },
 
     { id: "sein-ihr", week: 10, h: "¿De quién es?",
-      body: "El posesivo mira al **dueño**, no a la cosa: ***sein*** = de él; ***ihr*** = de ella o de ellos; ***Ihr*** (con mayúscula) = de usted. La terminación sí copia la cosa: *Anna und ihr Balkon* es de ella aunque *Balkon* sea masculino.",
+      body: "Mirá al **dueño**, no a la cosa: ***sein*** = de él; ***ihr*** = de ella o de ellos; ***Ihr*** (con mayúscula) = de usted. La terminación sí copia la cosa: *Lisa und ihr Schrank* es de ella aunque *Schrank* sea masculino.",
       q: "¿De quién es?",
       opts: S,
       items: [["Anna und ihr Bruder.", S[1]], ["Paul und seine Schwester.", S[0]],
@@ -63,7 +63,7 @@
               ["Der Mann sucht seinen Hund.", S[0]]] },
 
     { id: "dativo", week: 13, h: "¿Quién recibe?",
-      body: "El que recibe va en **dativo**: ***dem*** para el masculino (*dem Lehrer*) y ***der*** para el femenino (*der Schülerin*). Ojo: *der* también es sujeto masculino. *Der Schülerin gibt der Lehrer das Heft*: el profesor da, la alumna recibe.",
+      body: "El que recibe va en **dativo**: ***dem*** para el masculino (*dem Lehrer*) y ***der*** para el femenino (*der Schülerin*). Ojo: *der* también es sujeto masculino. *Der Mutter gibt der Vater den Schlüssel*: el padre da, la madre recibe.",
       q: "¿Quién recibe?",
       opts: LS,
       items: [["Dem Lehrer gibt die Schülerin das Heft.", LS[0]], ["Die Schülerin gibt dem Lehrer das Heft.", LS[0]],
@@ -75,7 +75,7 @@
               ["Ein Buch schenkt der Lehrer der Schülerin.", LS[1]], ["Einen Kaffee bringt die Schülerin dem Lehrer.", LS[0]]] },
 
     { id: "tiempo", week: 23, h: "¿Cuándo pasa?",
-      body: "Mirá el verbo conjugado: *haben* o *sein* **+ participio** (*hat gegessen, ist gefahren*) = ya pasó; ***war, hatte*** también. *werden* **+ infinitivo** al final (*wird essen*) = va a pasar. El verbo solo, en presente, = ahora o siempre.",
+      body: "*haben* o *sein* **+ participio** (*hat gegessen*), o ***war, hatte***: ya pasó; *werden* **+ infinitivo** (*wird essen*): va a pasar; el verbo solo, en presente: ahora o siempre. La clave está casi siempre en la última palabra: *Er ist krank* no tiene participio, así que es ahora.",
       q: "¿Cuándo pasa?",
       opts: T,
       items: [["Ich habe Pizza gegessen.", T[0]], ["Ich esse Pizza.", T[1]],
@@ -88,7 +88,7 @@
               ["Du arbeitest zu viel.", T[1]], ["Du hast zu viel gearbeitet.", T[0]]] },
 
     { id: "relativo", week: 24, h: "¿Quién lo hizo?",
-      body: "El pronombre relativo lleva el caso: ***der*** = el antecedente hace la acción; ***den*** = la recibe (objeto); ***dem*** = también la recibe, en dativo (*folgen, helfen*). *Der Mann, den der Hund gebissen hat*: el perro mordió al hombre.",
+      body: "***der*** = el que se nombra adelante hace la acción; ***den*** = la recibe; ***dem*** = también la recibe, en dativo (*folgen, helfen*). El relativo lleva el caso. *Der Vater, den der Sohn gerufen hat*: el hijo llamó al padre.",
       q: "En la relativa, ¿quién hace la acción?",
       opts: HM,
       items: [["Der Mann, den der Hund gebissen hat, ist im Krankenhaus.", HM[1]],
@@ -107,7 +107,7 @@
               ["Das ist der Mann, der den Hund jeden Tag füttert.", HM[0]]] },
 
     { id: "konj2", week: 25, h: "¿Pasó o es imaginado?",
-      body: "La diéresis cambia todo: ***war, hatte, konnte*** = pasó de verdad; ***wäre, hätte, könnte*** (Konjunktiv II) = imaginado, deseado o posible. *würde* + infinitivo, también. *Ich war in Rom* = estuve; *Ich wäre gern in Rom* = me gustaría estar.",
+      body: "***war, hatte, konnte*** = pasó de verdad; ***wäre, hätte, könnte, würde***, con diéresis = imaginado, deseado o posible. La diéresis cambia todo. *Ich war in Wien* = estuve; *Ich wäre gern in Wien* = me gustaría estar.",
       q: "¿Pasó de verdad o es imaginado?",
       opts: K,
       items: [["Gestern hatte ich keine Zeit.", K[0]], ["Wenn ich Zeit hätte, würde ich mitkommen.", K[1]],
@@ -120,7 +120,7 @@
               ["Ich hatte das nicht gewusst.", K[0], 30], ["Hätte ich das nur gewusst!", K[1], 30]] },
 
     { id: "werden", week: 27, h: "¿Es pasiva?",
-      body: "*werden* tiene tres trabajos y lo que va al final decide: **+ participio** (*wird gemacht*) = pasiva; **+ sustantivo o adjetivo** (*wird Arzt, wird kalt*) = se vuelve, llega a ser; **+ infinitivo** (*wird kommen*) = futuro.",
+      body: "Lo que va al final decide: **+ participio** (*wird gemacht*) = pasiva; **+ sustantivo o adjetivo** (*wird Arzt, wird kalt*) = se vuelve, llega a ser; **+ infinitivo** (*wird kommen*) = futuro.",
       q: "¿Qué hace *werden* acá?",
       opts: W,
       items: [["Das Haus wird gebaut.", W[0]], ["Er wird Arzt.", W[1]],
@@ -133,7 +133,7 @@
               ["Die Fabrik wurde 1990 gebaut.", W[0]]] },
 
     { id: "konj1", week: 35, h: "¿Lo dice él o lo dice el diario?",
-      body: "En las noticias, el **Konjunktiv I** (*er sei, er habe, er komme*: sin *-t*) marca que el diario reproduce lo que dijo otro, sin hacerse cargo. El indicativo (*ist, hat, kommt*) lo afirma el diario. *soll* + infinitivo = «dicen que».",
+      body: "Con ***sei, habe, komme*** (Konjunktiv I, sin *-t*) o con ***soll***, el diario cuenta lo que dijo otro; con ***ist, hat, kommt***, lo afirma él. El Konjunktiv I marca que el diario no se hace cargo; *soll* + infinitivo es «dicen que».",
       q: "Lo leés en el diario. ¿Quién lo afirma?",
       opts: D,
       items: [["Der Minister ist krank.", D[0]], ["Der Minister sei krank.", D[1]],
@@ -148,7 +148,7 @@
     // ¿Quién a quién?, dos sets: tres de cada cuatro oraciones llevan el
     // objeto adelante, y el sentido no ayuda (cualquiera pudo hacerlo).
     { id: "quien-acusativo", week: 14, h: "¿Quién a quién? El que va adelante",
-      body: "En castellano, el que va adelante casi siempre es el que hace algo. En alemán no: adelante puede ir cualquiera. Mirá el masculino: ***der, ein, mein, er*** hace la acción; ***den, einen, meinen, ihn*** la recibe. Si uno de los dos es femenino o neutro, te lo dice el otro: *Den Mann hat das Kind gesucht* = el chico buscó al hombre.",
+      body: "***der, ein, mein, er*** hace la acción; ***den, einen, meinen, ihn, mich, dich*** la recibe, aunque vaya adelante. Si uno de los dos es femenino o neutro, te lo dice el otro: *Den Chef hat das Mädchen gesucht* = la chica buscó al jefe. En castellano, el que va adelante casi siempre es el que hace algo; en alemán, adelante puede ir cualquiera.",
       q: "¿Quién hace la acción?",
       opts: O,
       items: [["Den Lehrer fragt der Vater.", O[1]], ["Den Bruder ruft der Freund an.", O[1]],
@@ -165,7 +165,7 @@
               ["Meinen Sohn hat die Lehrerin getroffen.", O[1]], ["Der Vermieter kennt meinen Vater gut.", O[0]]] },
 
     { id: "quien-dativo", week: 18, h: "¿Quién a quién? Con dativo",
-      body: "El dativo adelante engaña más todavía: ***der*** puede ser el que hace (*der Koch*) o la que recibe (*der Köchin*). Mirá los dos: *Der Kollegin hat der Chef gratuliert* = el jefe la felicitó a ella. Recibe el que va en dativo (***dem, der*** + femenino, ***den … -n, ihm, ihr, mir, uns***); hace la acción el otro.",
+      body: "Recibe el que va en dativo (***dem, der*** + femenino, ***den … -n, ihm, ihr, mir, uns***), aunque vaya adelante; hace la acción el otro. Ojo con ***der***: puede ser el que hace (*der Koch*) o la que recibe (*der Köchin*). Mirá los dos: *Der Nachbarin hat der Koch gedankt* = el cocinero le dio las gracias a ella.",
       q: "¿Quién hace la acción?",
       opts: O,
       items: [["Dem Nachbarn hilft der Lehrer.", O[1]], ["Der Lehrerin antwortet der Junge nicht.", O[1]],
@@ -182,7 +182,7 @@
               ["Mir widerspricht der Chef immer.", O[1]], ["Die Nachbarin hat ihm ein Buch geschenkt.", O[0]]] },
 
     { id: "als-wenn", week: 21, h: "¿Una vez o cada vez?",
-      body: "Para el pasado hay dos «cuando»: ***als*** = pasó una sola vez (o fue una sola época); ***wenn*** = cada vez que se daba. *Als Paul anrief, war ich im Bad*: aquella vez. *Wenn Paul anrief, war ich im Bad*: siempre me agarraba ahí.",
+      body: "***als*** = pasó una sola vez (o fue una sola época); ***wenn*** = cada vez que se daba. Son los dos «cuando» del pasado. *Als Lisa kam, schlief ich*: aquella vez. *Wenn Lisa kam, schlief ich*: siempre me agarraba durmiendo.",
       q: "Lo que cuenta, ¿pasó una sola vez o se repetía?",
       opts: V,
       items: [["Als Paul anrief, war ich im Bad.", V[0]], ["Wenn Paul anrief, war ich im Bad.", V[1]],
@@ -195,7 +195,7 @@
               ["Sie war traurig, wenn ihr Bruder nicht da war.", V[1]], ["Sie war traurig, als ihr Bruder nicht da war.", V[0]]] },
 
     { id: "irreal-pasado", week: 30, h: "¿Anna llamó o no?",
-      body: "***hätte / wäre*** **+ participio** cuenta lo contrario de lo que pasó. Sin *nicht*, no pasó: *Wenn Anna angerufen hätte…* = no llamó. Con *nicht*, sí pasó: *Wenn Anna nicht angerufen hätte…* = llamó. Con *hatte*, *hat* o *rief*, en cambio, pasó de verdad.",
+      body: "***hätte*** **+ participio** cuenta lo contrario de lo que pasó: sin *nicht*, no llamó; con *nicht*, sí llamó. *Wenn Anna angerufen hätte…* = no llamó; *Wenn Anna nicht angerufen hätte…* = llamó. Con *hatte*, *rief* o *Annas Anruf*, en cambio, pasó de verdad.",
       q: "¿Anna llamó?",
       opts: L,
       items: [["Wenn Anna angerufen hätte, wären wir gekommen.", L[1]], ["Wenn Anna nicht angerufen hätte, wären wir nicht gekommen.", L[0]],
@@ -208,7 +208,7 @@
               ["Anna hätte mich anrufen sollen.", L[1], 43], ["Anna hätte mich nicht anrufen sollen.", L[0], 43]] },
 
     { id: "estado", week: 31, h: "¿Se hace, está hecho o falta?",
-      body: "***wird*** **+ participio** = lo están haciendo. ***ist*** **+ participio** (*ist repariert*, o *ist repariert worden*) = ya está. ***muss / soll*** **+ participio +** ***werden*** = falta hacerlo. Y ***ist … zu*** **+ infinitivo** también: *ist zu bezahlen* = hay que pagarla.",
+      body: "***wird*** **+ participio** = lo están haciendo; ***ist*** **+ participio** = ya está; ***muss, soll*** o ***ist … zu*** = falta hacerlo. *Der Schrank wird gebaut*, lo están haciendo; *ist gebaut* o *ist gebaut worden*, ya está; *muss gebaut werden*, falta. Y *ist zu lesen* no es «está leído»: es «hay que leerlo».",
       q: "¿En qué anda la cosa?",
       opts: E,
       items: [["Das Auto wird repariert.", E[0]], ["Das Auto ist repariert.", E[1]],
@@ -221,7 +221,7 @@
               ["Die Rechnung ist sofort zu bezahlen.", E[2], 40], ["Der Brief ist bis Freitag zu schreiben.", E[2], 40]] },
 
     { id: "soll-will", week: 37, h: "¿Quién lo dice?",
-      body: "Hablando de lo que es o de lo que ya pasó, el modal dice de dónde sale el dato: ***soll*** = lo dicen otros; ***will*** = lo dice él de sí mismo, y uno duda; ***muss, dürfte, könnte, kann nicht*** = lo deduce el que habla. *Er will in Paris studiert haben* = según él, estudió en París.",
+      body: "***soll*** = lo dicen otros; ***will*** = lo dice él de sí mismo, y uno duda; ***muss, dürfte, könnte, kann nicht*** = lo deduce el que habla. Es el modal hablando de lo que es o de lo que ya pasó: dice de dónde sale el dato. *Er will in Rom gewohnt haben* = según él, vivió en Roma.",
       q: "¿De dónde sale el dato?",
       opts: Q,
       items: [["Er soll sehr reich sein.", Q[0]], ["Er muss sehr reich sein.", Q[2]],

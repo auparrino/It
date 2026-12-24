@@ -164,7 +164,7 @@ cl(6, 2, AV, "Eu ___ (sentir) muita saudade de Buenos Aires.", "sinto",
 fx(6, 2, AV, "No inverno eu sento muito frio.", "sento", "sinto", "verbo_irregular",
    "«Siento frío» es *sinto frio* (de *sentir*). *Sento* es de *sentar*: *eu me sento aqui* (me "
    "siento acá).")
-ch(6, 2, AV, "Ela sempre ___ a mesma pergunta.", ["repete", "repite", "repita"], "repete",
+ch(6, 2, AV, "Ela sempre ___ a mesma pergunta.", ["repete", "repita", "repito"], "repete",
    "*repetir* cambia solo en *eu* (*repito*); *ela repete*, con *e*. «Repite» es castellano y "
    "*repita* es imperativo o subjuntivo.")
 cl(6, 2, AV, "Nos fins de semana eu trabalho num bar: ___ (servir) as mesas.", "sirvo",
@@ -220,7 +220,7 @@ fx(12, 0, IM, "Passa-me o sal, por favor!", "Passa-me", "Me passa", "pronome",
    "Así se escribe, y así se dice en Portugal. Entre amigos, en Brasil: *me passa o sal*, con el pronombre "
    "adelante.", goodAlt=["Me passe"])
 
-ch(24, 2, IM, "(a un amigo) ___ devagar, que eu não entendo nada!", ["Fala", "Falá", "Falas"], "Fala",
+ch(24, 2, IM, "(a un amigo) ___ devagar, que eu não entendo nada!", ["Fala", "Falas", "Falar"], "Fala",
    "Con un amigo, el imperativo del habla: *fala devagar!* «Falá» es el voseo porteño, que no existe "
    "en portugués; «falas» es la 2.ª del presente, no una orden.", prompt="Elegí la forma que se usa en el habla.")
 tr(24, 2, IM, "Ayudame con las valijas.",
@@ -306,7 +306,7 @@ tr(15, 3, FI, "Me quedé mirando el mar.",
 fx(15, 3, FI, "Quando vi a nota, me pus muito nervoso.", "me pus", "fiquei", "espanol",
    "«Me puse nervioso» = *fiquei nervoso*. *Pôr-se* no sirve para estados de ánimo: es calco del "
    "castellano.")
-ch(15, 3, FI, "Ontem a gente ___ em casa vendo filme.", ["ficou", "se ficou", "quedou"], "ficou",
+ch(15, 3, FI, "Ontem a gente ___ em casa vendo filme.", ["ficou", "se ficou", "fiquei"], "ficou",
    "«Quedarse» (en un lugar) = *ficar*, sin pronombre: *a gente ficou em casa*. *A gente* va con el "
    "verbo en singular.")
 cl(15, 3, FI, "Eu ___ (ficar) esperando o ônibus uma hora.", "fiquei",

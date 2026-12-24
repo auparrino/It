@@ -33,7 +33,7 @@
     "questions": [
       ["Qual é o objetivo principal do texto?", ["Denunciar o descuido das prefeituras com a sinalização urbana.", "Mostrar como a crase aparece nos avisos e placas da cidade.", "Defender que a crase seja abolida dos textos oficiais.", "Ensinar a pronunciar as vogais contraídas na fala."], "Mostrar como a crase aparece nos avisos e placas da cidade."],
       ["Por que “de segunda à sexta” está errado, segundo o texto?", ["Porque os dias da semana nunca aceitam artigo.", "Porque a crase só aparece antes de números de horas.", "Porque, sem artigo no primeiro termo, não há crase no segundo.", "Porque a preposição correta seria “até”, e não “a”."], "Porque, sem artigo no primeiro termo, não há crase no segundo."],
-      ["Como o autor interpreta erros como “à partir das 10h”?", ["Como sinal de zelo excessivo.", "Como prova de ignorância da norma.", "Como influência do espanhol.", "Como erro de digitação sem importância."], "Como sinal de zelo excessivo."],
+      ["Segundo o texto, qual destes horários está bem escrito?", ["“Das 8h às 22h.”", "“Das 8h as 22h.”", "“De 8h às 22h.”", "“Das 8h a 22h.”"], "“Das 8h às 22h.”"],
       ["Que crítica o autor faz à fórmula “8h–17h”?", ["Confunde o leitor sobre o horário real.", "Evita o erro, mas empobrece o texto.", "Contraria as normas da redação oficial.", "Ocupa mais espaço do que a forma com crase."], "Evita o erro, mas empobrece o texto."],
       ["No 4º parágrafo, reconhecer uma expressão “de ouvido” significa:", ["ouvi-la pela primeira vez em voz alta.", "identificá-la pela familiaridade, sem pensar na regra.", "pronunciá-la de acordo com a escrita.", "confundi-la com uma expressão parecida."], "identificá-la pela familiaridade, sem pensar na regra."]
     ],
@@ -45,7 +45,7 @@
       ["Os erros de crase nas placas são mais comuns no Nordeste.", "não se diz"]
     ],
     "hunt": {
-      "label": "Toque em todas as formas com acento grave (à, às, àquele, àquela, àquilo), inclusive as mal colocadas dos cartazes",
+      "label": "Toque em todas as formas com acento grave, inclusive as mal colocadas dos cartazes",
       "targets": ["à", "às", "àquele", "àquela", "àquilo"]
     }
   },

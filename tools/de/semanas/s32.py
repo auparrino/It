@@ -68,8 +68,10 @@ WEEK = {
                 "warn": "No traduzcas el verbo del castellano: «tomar una decisión» no es *eine Entscheidung nehmen* sino ***treffen***; «hacer una pregunta» no es *eine Frage machen* sino ***stellen***.",
                 "tip": "Anotá siempre la pareja completa, con artículo y preposición: *die Entscheidung — treffen*, *die Frage — stellen*.",
                 "q": [
-                    q("Completá: *Wir müssen eine Entscheidung ___.*", "treffen", ["treffen", "nehmen", "machen"]),
-                    q("¿Qué verbo simple equivale a *eine Frage stellen*?", "fragen", ["fragen", "stellen", "antworten"]),
+                    q("Completá: *Wir müssen eine Entscheidung ___.*", "treffen", ["treffen", "nehmen", "machen"],
+                      why="La pareja es fija: *eine Entscheidung treffen*. El «tomar» castellano no se traduce con *nehmen*."),
+                    q("¿Qué verbo simple equivale a *eine Frage stellen*?", "fragen", ["fragen", "stellen", "antworten"],
+                      why="El significado está en el sustantivo, *die Frage*: el verbo simple es *fragen*. *stellen* acá casi no dice nada."),
                 ],
             },
             {
@@ -86,7 +88,8 @@ WEEK = {
                 "tip": "Pensá la Nomen-Verb-Verbindung como un verbo separable largo: *Bescheid … sagen* se comporta igual que *an … rufen*.",
                 "q": [
                     q("¿Cuál es correcta?", "Das kommt nicht in Frage.", ["Das kommt nicht in Frage.", "Das kommt in Frage nicht.", "Das nicht kommt in Frage."]),
-                    q("Completá: *Wir haben noch ___ Entscheidung getroffen.*", "keine", ["keine", "nicht", "kein"]),
+                    q("Completá: *Wir haben noch ___ Entscheidung getroffen.*", "keine", ["keine", "nicht", "kein"],
+                      why="*Entscheidung* es un sustantivo sin artículo, y femenino: *keine*."),
                 ],
             },
             {
@@ -111,7 +114,8 @@ WEEK = {
                 ],
                 "warn": "Aunque en castellano digas «tomar», no siempre es *nehmen*: «tomar una decisión» es *treffen*. Y al revés: *Rücksicht nehmen* no se traduce con «tomar» sino con «tener consideración».",
                 "q": [
-                    q("Completá: *Bitte nehmen Sie Rücksicht ___ die Nachbarn.*", "auf", ["auf", "an", "für"]),
+                    q("Completá: *Bitte nehmen Sie Rücksicht ___ die Nachbarn.*", "auf", ["auf", "an", "für"],
+                      why="*Rücksicht nehmen* va con *auf* y acusativo."),
                     q("*Das nimmt viel Zeit in Anspruch* significa…", "Eso lleva mucho tiempo.", ["Eso lleva mucho tiempo.", "Eso ahorra mucho tiempo.", "Eso reclama por el tiempo."]),
                 ],
             },
@@ -135,7 +139,8 @@ WEEK = {
                 "warn": "*in Frage kommen* y *in Frage stellen* **no** son un par: *Das kommt in Frage* = «es una opción, es posible»; *Er stellt den Plan in Frage* = «pone en duda el plan». *Das kommt nicht in Frage!* es un «¡ni hablar!» muy usado.",
                 "tip": "Las contracciones son fijas: *zur* (zu der), *zum* (zu dem). Y *in Frage* también se escribe junto: *infrage*; las dos formas están bien.",
                 "q": [
-                    q("Completá: *Der Drucker ___ allen zur Verfügung.*", "steht", ["steht", "stellt", "liegt"]),
+                    q("Completá: *Der Drucker ___ allen zur Verfügung.*", "steht", ["steht", "stellt", "liegt"],
+                      why="*zur Verfügung stehen* es estar disponible. *stellen* sería ponerla a disposición de alguien."),
                     q("*Sie stellt den Plan in Frage* significa…", "Pone en duda el plan.", ["Pone en duda el plan.", "Pregunta por el plan.", "El plan es una opción."]),
                 ],
             },
@@ -172,7 +177,8 @@ WEEK = {
                 ],
                 "warn": "No las metas en una charla con amigos: *Ich treffe heute die Entscheidung, Pizza zu essen* suena a acta de directorio. En la oficina y por escrito, en cambio, son lo normal.",
                 "q": [
-                    q("¿Cuál suena más formal?", "Wir treffen morgen eine Entscheidung.", ["Wir treffen morgen eine Entscheidung.", "Wir entscheiden morgen.", "Morgen entscheiden wir."]),
+                    q("¿Cuál suena más formal?", "Wir treffen morgen eine Entscheidung.", ["Wir treffen morgen eine Entscheidung.", "Wir entscheiden morgen.", "Morgen entscheiden wir."],
+                      why="Un sustantivo con un verbo vacío, *eine Entscheidung treffen*, suena a acta. *entscheiden* es de todos los días."),
                     q("Completá: *Das Gesetz tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Frage"]),
                 ],
             },
@@ -198,7 +204,8 @@ WEEK = {
                 "warn": "*einen Beschluss fassen*, no *machen*. *Einwand* va con *erheben* o *vorbringen* (*einen Einwand machen* existe, pero es más flojo y coloquial). Fijate también en el caso: *etwas **auf die** Tagesordnung setzen* (acusativo, movimiento) pero *Das steht **auf der** Tagesordnung* (dativo, lugar), como en la semana 14.",
                 "q": [
                     q("Completá: *Der Vorstand hat einen Beschluss ___.*", "gefasst", ["gefasst", "gemacht", "genommen"]),
-                    q("Completá: *Wer führt heute das ___?*", "Protokoll", ["Protokoll", "Beschluss", "Bescheid"]),
+                    q("Completá: *Wer führt heute das ___?*", "Protokoll", ["Protokoll", "Beschluss", "Bescheid"],
+                      why="*das Protokoll führen* es levantar el acta. *der Beschluss* es la resolución, y no va con *das*."),
                 ],
             },
         ],

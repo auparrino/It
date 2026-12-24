@@ -88,8 +88,10 @@ WEEK = {
                 ],
                 "warn": "*Es sei* no es «es sea» ni un subjuntivo de duda: es una orden suave, impersonal, típica del registro escrito. En el habla nadie dice *Man beachte*.",
                 "q": [
-                    q("Completá: *Es ___ darauf hingewiesen, dass …*", "sei", ["sei", "wäre", "würde"]),
-                    q("¿Qué significa *Man beachte Tabelle 3*?", "Obsérvese la tabla 3.", ["Obsérvese la tabla 3.", "Se respetó la tabla 3.", "Uno debería haber mirado la tabla 3."]),
+                    q("Completá: *Es ___ darauf hingewiesen, dass …*", "sei", ["sei", "wäre", "würde"],
+                      why="*Es sei darauf hingewiesen* es una fórmula en Konjunktiv I: «señálese». *wäre* sería imaginado."),
+                    q("¿Qué significa *Man beachte Tabelle 3*?", "Obsérvese la tabla 3.", ["Obsérvese la tabla 3.", "Se respetó la tabla 3.", "Uno debería haber mirado la tabla 3."],
+                      why="*beachte*, sin *-t*, es Konjunktiv I: una invitación al lector, «obsérvese». No cuenta un hecho."),
                 ],
             },
             {
@@ -108,7 +110,8 @@ WEEK = {
                 "warn": "Solo el contexto dice si es «se puede» o «se debe»: *Das ist nicht zu ändern* = no se puede cambiar; *Die Regeln sind zu beachten* = hay que respetarlas. Con *kaum, leicht, nicht* suele ser «poder».",
                 "tip": "*Es ist davon auszugehen, dass …* es la fórmula estrella para presentar una suposición fundada: más elegante que *Ich glaube, dass …*",
                 "q": [
-                    q("Completá: *Es ist davon ___, dass …*", "auszugehen", ["auszugehen", "zu ausgehen", "ausgegangen"]),
+                    q("Completá: *Es ist davon ___, dass …*", "auszugehen", ["auszugehen", "zu ausgehen", "ausgegangen"],
+                      why="*ausgehen* se separa: el *zu* va en el medio, *aus-zu-gehen*."),
                     q("¿Qué significa *Das Risiko ist nicht zu unterschätzen*?", "No hay que subestimar el riesgo.", ["No hay que subestimar el riesgo.", "El riesgo no es subestimado.", "El riesgo no fue subestimado."]),
                 ],
             },
@@ -125,7 +128,8 @@ WEEK = {
                 "warn": "*haben + zu* tiene sujeto (el que tiene que hacer algo); *sein + zu*, no: el sujeto es la cosa. *Die Studierenden haben die Arbeit abzugeben* vs. *Die Arbeit ist abzugeben*.",
                 "more": ["El participio con *zu* se declina como cualquier adjetivo: *eine zu lösende Aufgabe, der zu erwartende Gewinn, mit den zu erwartenden Kosten*."],
                 "q": [
-                    q("*die Aufgabe, die gelöst werden muss* =", "die zu lösende Aufgabe", ["die zu lösende Aufgabe", "die lösende Aufgabe", "die zu gelöste Aufgabe"]),
+                    q("*die Aufgabe, die gelöst werden muss* =", "die zu lösende Aufgabe", ["die zu lösende Aufgabe", "die lösende Aufgabe", "die zu gelöste Aufgabe"],
+                      why="*zu* + participio en *-d* es «que hay que…»: *die zu lösende Aufgabe*. Sin *zu*, resolvería ella."),
                     q("*Sie haben das Formular auszufüllen* significa…", "Tienen que completar el formulario.", ["Tienen que completar el formulario.", "Completaron el formulario.", "Pueden completar el formulario si quieren."]),
                 ],
             },
@@ -151,7 +155,8 @@ WEEK = {
                 "warn": "El sustantivo del FVG no lleva el artículo que vos quieras: es fijo. *in Betracht ziehen* (sin artículo), *zur Sprache bringen* (con *zur*), *unter Beweis stellen*. Aprendelos como bloque.",
                 "q": [
                     q("Completá: *Wir sollten diese Möglichkeit in Betracht ___.*", "ziehen", ["ziehen", "stellen", "nehmen"]),
-                    q("Completá: *Sie hat ihre Meinung klar zum Ausdruck ___.*", "gebracht", ["gebracht", "gestellt", "gezogen"]),
+                    q("Completá: *Sie hat ihre Meinung klar zum Ausdruck ___.*", "gebracht", ["gebracht", "gestellt", "gezogen"],
+                      why="La expresión es *zum Ausdruck bringen*: con *zum* va *bringen*, y su participio es *gebracht*."),
                 ],
             },
             {
@@ -166,7 +171,8 @@ WEEK = {
                 "warn": "«Tomar posición» no es *Position nehmen*: es *Stellung nehmen **zu*** + Dat. Y «hacer una crítica» en registro formal es *Kritik **üben** an*, no *Kritik machen*.",
                 "q": [
                     q("Completá: *Die neue Regel tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Wirkung"]),
-                    q("Completá: *Er hat zu dem Thema Stellung ___.*", "genommen", ["genommen", "gegeben", "gemacht"]),
+                    q("Completá: *Er hat zu dem Thema Stellung ___.*", "genommen", ["genommen", "gegeben", "gemacht"],
+                      why="*Stellung nehmen* es pronunciarse sobre algo: *genommen*."),
                 ],
             },
             {

@@ -53,8 +53,10 @@ WEEK = {
                 "warn": "*oder* no da vuelta el orden, igual que *und* y *aber*: *…, oder ich mache eine Ausbildung*, no *…, oder mache ich eine Ausbildung*.",
                 "tip": "*Entweder … oder* suena más tajante que un *oder* solo: es «una de dos, elegí».",
                 "q": [
-                    q("Completá: *Ich studiere entweder Physik ___ Chemie.*", "oder", ["oder", "noch", "und"]),
-                    q("¿Qué oración es correcta?", "Entweder bleibe ich hier, oder ich gehe nach Berlin.", ["Entweder bleibe ich hier, oder ich gehe nach Berlin.", "Entweder bleibe ich hier, oder gehe ich nach Berlin.", "Entweder ich bleibe hier, oder gehe ich nach Berlin."]),
+                    q("Completá: *Ich studiere entweder Physik ___ Chemie.*", "oder", ["oder", "noch", "und"],
+                      why="*entweder* se completa siempre con *oder*. *noch* es el compañero de *weder*."),
+                    q("¿Qué oración es correcta?", "Entweder bleibe ich hier, oder ich gehe nach Berlin.", ["Entweder bleibe ich hier, oder ich gehe nach Berlin.", "Entweder bleibe ich hier, oder gehe ich nach Berlin.", "Entweder ich bleibe hier, oder gehe ich nach Berlin."],
+                      why="*oder* no ocupa lugar: detrás va el sujeto y después el verbo, *ich gehe*."),
                 ],
             },
             {
@@ -70,7 +72,8 @@ WEEK = {
                 "tip": "Es el opuesto de *sowohl … als auch*: *sowohl A als auch B* = A y B; *weder A noch B* = ni A ni B.",
                 "q": [
                     q("Completá: *Er hat weder ein Auto ___ ein Fahrrad.*", "noch", ["noch", "oder", "nicht"]),
-                    q("«No tengo ni hambre ni sed.»", "Ich habe weder Hunger noch Durst.", ["Ich habe weder Hunger noch Durst.", "Ich habe nicht weder Hunger noch Durst.", "Ich habe weder keinen Hunger noch Durst."]),
+                    q("«No tengo ni hambre ni sed.»", "Ich habe weder Hunger noch Durst.", ["Ich habe weder Hunger noch Durst.", "Ich habe nicht weder Hunger noch Durst.", "Ich habe weder keinen Hunger noch Durst."],
+                      why="*weder* ya niega las dos cosas: no se le suma ni *nicht* ni *kein*."),
                 ],
             },
             {
@@ -84,7 +87,8 @@ WEEK = {
                 "warn": "Es *als auch*, no *und auch*. Y ese *als* no compara nada: no lo confundas con el *als* de *größer als*.",
                 "tip": "Si las dos cosas son el sujeto, el verbo suele ir en plural: *Sowohl Anna als auch Paul studieren*.",
                 "q": [
-                    q("Completá: *Ich brauche sowohl ein Zeugnis ___ einen Lebenslauf.*", "als auch", ["als auch", "sondern auch", "und auch"]),
+                    q("Completá: *Ich brauche sowohl ein Zeugnis ___ einen Lebenslauf.*", "als auch", ["als auch", "sondern auch", "und auch"],
+                      why="*sowohl* se completa con *als auch*. *sondern auch* es el compañero de *nicht nur*."),
                 ],
             },
             {
@@ -99,7 +103,8 @@ WEEK = {
                 "tip": "Con dos oraciones completas, *sondern* va en el casillero 0 y *auch* se mete adentro: *…, sondern er arbeitet auch*.",
                 "q": [
                     q("Completá: *Er studiert nicht Medizin, ___ Jura.*", "sondern", ["sondern", "aber", "oder"]),
-                    q("Completá: *Die Uni ist nicht nur gut, sondern ___ günstig.*", "auch", ["auch", "noch", "als"]),
+                    q("Completá: *Die Uni ist nicht nur gut, sondern ___ günstig.*", "auch", ["auch", "noch", "als"],
+                      why="*nicht nur* se completa con *sondern auch*: «sino también»."),
                 ],
             },
             {
@@ -153,7 +158,8 @@ WEEK = {
                 "tip": "*Je eher, desto besser* es una frase hecha que te va a servir en todos lados, sin verbo ni nada.",
                 "q": [
                     q("Completá: *Je ___ das Wetter ist, desto lieber gehe ich raus.* (gut)", "besser", ["besser", "guter", "am besten"]),
-                    q("¿Qué podés usar en lugar de *desto*?", "umso", ["umso", "als", "dann"]),
+                    q("¿Qué podés usar en lugar de *desto*?", "umso", ["umso", "als", "dann"],
+                      why="*umso* hace lo mismo que *desto*: *je mehr, umso besser*. *als* va detrás de un comparativo, no delante."),
                 ],
             },
             {

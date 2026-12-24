@@ -3087,7 +3087,7 @@
       var prodV = w.vocab.filter(function (v) { return (state.cards["v:" + v[0]] || {}).prod; }).length;
       // From B2 on, to read: all of them known, and a dozen written (it was four sessions of typing)
       var needV = w.week >= 27 ? Math.min(12, w.vocab.length) : w.vocab.length;
-      var doneV = seenV >= w.vocab.length && prodV >= needV, tandas = Math.ceil(w.vocab.length / 8), tanda = Math.min(tandas, Math.floor(seenV / Math.ceil(w.vocab.length / tandas)) + 1);
+      var doneV = seenV >= w.vocab.length && prodV >= needV, tandas = Math.ceil(w.vocab.length / Drills.vocabNew(w.week)), tanda = Math.min(tandas, Math.floor(seenV / Math.ceil(w.vocab.length / tandas)) + 1);
       m({ kind: "vocab", done: doneV, half: seenV >= w.vocab.length && !doneV, ico: "📚", title: "Palabras de la semana",
           sub: (doneV ? "" : seenV >= w.vocab.length ? "te falta escribir " + (needV - prodV) + " · " : "tanda " + tanda + " de " + tandas + " · ") +
             seenV + " de " + w.vocab.length + " vistas, " + prodV + " escritas" });

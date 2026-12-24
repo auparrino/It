@@ -58,7 +58,8 @@ WEEK = {
                 "tip": "*sich interessieren für* (verbo) pero *interessiert an* (adjetivo) e *Interesse an* (sustantivo). Aprendelos de a tres.",
                 "q": [
                     q("Completá: *Sie ist stolz ___ ihren Sohn.*", "auf", ["auf", "von", "über"]),
-                    q("Completá: *Ich bin an ___ gewöhnt.*", "die Kälte", ["die Kälte", "der Kälte", "von der Kälte"]),
+                    q("Completá: *Ich bin an ___ gewöhnt.*", "die Kälte", ["die Kälte", "der Kälte", "von der Kälte"],
+                      why="*gewöhnt an* pide acusativo: *an die Kälte*. No hay movimiento, pero el caso es fijo."),
                 ],
             },
             {
@@ -84,7 +85,8 @@ WEEK = {
                 "warn": "«Depender de»: *abhängig **von*** (dependencia, a veces negativa) o *angewiesen **auf*** (necesitar algo para salir adelante). «Casado **con**» sí coincide: *verheiratet **mit***.",
                 "tip": "El adjetivo suele ir al final, después del complemento: *Ich bin **mit dem Ergebnis** zufrieden.* Es el orden más natural en el campo medio.",
                 "q": [
-                    q("Completá: *Ich bin ___ dem Ergebnis zufrieden.*", "mit", ["mit", "von", "über"]),
+                    q("Completá: *Ich bin ___ dem Ergebnis zufrieden.*", "mit", ["mit", "von", "über"],
+                      why="*zufrieden* va con *mit* y dativo. *von* sería el calco de otra preposición."),
                     q("Completá: *Er ist ___ seinen Eltern abhängig.*", "von", ["von", "an", "auf"]),
                     q("Completá: *Die Eltern sind besorgt ___ ihre Tochter.*", "um", ["um", "für", "über"]),
                 ],
@@ -102,8 +104,10 @@ WEEK = {
                 "warn": "*darauf, dass*: el castellano dice «orgulloso **de que**», con la preposición pegada al *que*. En alemán la preposición se queda en la oración principal, dentro del *da-*: *stolz darauf, **dass***.",
                 "more": ["Con algunos adjetivos el *da-* es opcional: *Ich bin (davon) überzeugt, dass …* Con otros es casi obligatorio: *Ich bin stolz darauf, dass …*"],
                 "q": [
-                    q("Completá: *Er ist ___ angewiesen, dass du ihm hilfst.*", "darauf", ["darauf", "dafür", "davon"]),
-                    q("Completá: *Bist du ___ einverstanden, dass wir später kommen?*", "damit", ["damit", "dabei", "dazu"]),
+                    q("Completá: *Er ist ___ angewiesen, dass du ihm hilfst.*", "darauf", ["darauf", "dafür", "davon"],
+                      why="El adjetivo es *angewiesen auf*: *da- + r + auf*, *darauf*."),
+                    q("Completá: *Bist du ___ einverstanden, dass wir später kommen?*", "damit", ["damit", "dabei", "dazu"],
+                      why="*einverstanden* va con *mit*: *da- + mit*, *damit*."),
                 ],
             },
             {
@@ -128,7 +132,8 @@ WEEK = {
                 "warn": "«Miedo **a**» → *Angst **vor***; «ganas **de**» → *Lust **auf***; «nostalgia **de**» → *Sehnsucht **nach***. Traducir la preposición del castellano casi nunca funciona.",
                 "tip": "*Lust auf* + sustantivo, pero con un verbo: *Ich habe Lust, ins Kino zu gehen* (infinitivo con *zu*, sin *auf*).",
                 "q": [
-                    q("Completá: *Hast du Lust ___ einen Kaffee?*", "auf", ["auf", "nach", "für"]),
+                    q("Completá: *Hast du Lust ___ einen Kaffee?*", "auf", ["auf", "nach", "für"],
+                      why="«Ganas de» es *Lust auf*, con acusativo."),
                     q("Completá: *Er hat Angst ___ Hunden.*", "vor", ["vor", "von", "an"]),
                 ],
             },

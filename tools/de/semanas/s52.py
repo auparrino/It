@@ -55,7 +55,8 @@ WEEK = {
                 "tip": "En el examen, guardá los últimos cinco minutos de *Schreiben* para una sola pasada: buscá cada preposición y cada adjetivo y preguntate qué caso es.",
                 "q": [
                     q("Completá: *Wegen ___ Streiks fielen alle Züge aus.*", "des", ["des", "dem", "den"]),
-                    q("Completá: *Ich habe gestern mit ___ Nachbarn gesprochen.* (der Nachbar, uno solo)", "dem", ["dem", "den", "der"]),
+                    q("Completá: *Ich habe gestern mit ___ Nachbarn gesprochen.* (der Nachbar, uno solo)", "dem", ["dem", "den", "der"],
+                      why="*mit* pide dativo y el vecino es uno solo: *dem Nachbarn*, con *-n*. *den Nachbarn* serían varios."),
                 ],
             },
             {
@@ -78,7 +79,8 @@ WEEK = {
                 "warn": "*hätte … sollen*: con dos infinitivos, el auxiliar va **antes** en la subordinada: *…, dass du mich **hättest** anrufen sollen*. Y no mezcles los dos irreales: *Wenn ich Zeit gehabt hätte* (pasado) no es *Wenn ich Zeit hätte* (presente).",
                 "q": [
                     q("Completá como en un diario (Konjunktiv de reemplazo): *Die Politiker sagten, sie ___ keine Lösung gefunden.*", "hätten", ["hätten", "haben", "habe"]),
-                    q("Completá: *Du ___ mich anrufen sollen!*", "hättest", ["hättest", "würdest", "wärst"]),
+                    q("Completá: *Du ___ mich anrufen sollen!*", "hättest", ["hättest", "würdest", "wärst"],
+                      why="«Me tendrías que haber llamado»: con dos infinitivos, *anrufen sollen*, va *hättest*."),
                 ],
             },
             {
@@ -101,7 +103,8 @@ WEEK = {
                 "warn": "En el Perfekt de la pasiva el participio de *werden* es *worden*, sin *ge-*: *ist gebaut **worden***. *ist gebaut geworden* es un error clásico.",
                 "q": [
                     q("Completá: *Das Rathaus ist 1890 gebaut ___.*", "worden", ["worden", "geworden", "gewesen"]),
-                    q("*Das kann man nicht reparieren* =", "Das ist nicht zu reparieren.", ["Das ist nicht zu reparieren.", "Das hat nicht zu reparieren.", "Das wird nicht reparieren."]),
+                    q("*Das kann man nicht reparieren* =", "Das ist nicht zu reparieren.", ["Das ist nicht zu reparieren.", "Das hat nicht zu reparieren.", "Das wird nicht reparieren."],
+                      why="*ist nicht zu* + infinitivo es «no se puede»: lo mismo que *kann man nicht*."),
                 ],
             },
             {
@@ -120,8 +123,10 @@ WEEK = {
                 ],
                 "warn": "*obwohl* y *trotzdem* dicen lo mismo, pero no van en el mismo lugar: *obwohl* abre una subordinada (verbo al final); *trotzdem* ocupa la posición 1 de una principal (verbo segundo).",
                 "q": [
-                    q("Completá: *___ es regnete, gingen wir spazieren.*", "Obwohl", ["Obwohl", "Trotzdem", "Deshalb"]),
-                    q("Completá: *Er war müde. ___ arbeitete er weiter.*", "Trotzdem", ["Trotzdem", "Obwohl", "Weil"]),
+                    q("Completá: *___ es regnete, gingen wir spazieren.*", "Obwohl", ["Obwohl", "Trotzdem", "Deshalb"],
+                      why="El verbo, *regnete*, cierra la oración: la abre *obwohl*. *trotzdem* lo dejaría segundo."),
+                    q("Completá: *Er war müde. ___ arbeitete er weiter.*", "Trotzdem", ["Trotzdem", "Obwohl", "Weil"],
+                      why="Detrás viene enseguida el verbo, *arbeitete er*: *trotzdem*. *obwohl* lo mandaría al final."),
                 ],
             },
             {
@@ -142,8 +147,10 @@ WEEK = {
                 ],
                 "warn": "No nominalices todo: un texto solo de sustantivos se vuelve ilegible. En C1 se espera **variedad**: algunas nominalizaciones, algunos participios y subordinadas bien armadas.",
                 "q": [
-                    q("*Nachdem er angekommen war* =", "Nach seiner Ankunft", ["Nach seiner Ankunft", "Seit seiner Ankunft", "Bis zu seiner Ankunft"]),
-                    q("*die im Text genannten Gründe* =", "los motivos mencionados en el texto", ["los motivos mencionados en el texto", "los motivos que van a mencionarse", "los motivos que mencionan el texto"]),
+                    q("*Nachdem er angekommen war* =", "Nach seiner Ankunft", ["Nach seiner Ankunft", "Seit seiner Ankunft", "Bis zu seiner Ankunft"],
+                      why="*Nachdem* + verbo es *nach* + sustantivo: después de su llegada. *Seit* sería desde entonces."),
+                    q("*die im Text genannten Gründe* =", "los motivos mencionados en el texto", ["los motivos mencionados en el texto", "los motivos que van a mencionarse", "los motivos que mencionan el texto"],
+                      why="*genannt* ya pasó y es pasivo: los motivos fueron nombrados, en el texto."),
                 ],
             },
             {
@@ -207,7 +214,8 @@ WEEK = {
                 "tip": "*Ich drücke dir die Daumen!* (semana 44): eso te decimos nosotros. *Viel Erfolg bei der Prüfung!*",
                 "q": [
                     q("¿Cómo discrepás con cortesía?", "Das sehe ich etwas anders.", ["Das sehe ich etwas anders.", "Das ist Quatsch.", "Sie haben keine Ahnung."]),
-                    q("Necesitás unos segundos para pensar:", "Lassen Sie mich kurz überlegen.", ["Lassen Sie mich kurz überlegen.", "Lassen Sie mir kurz überlegen.", "Lassen Sie mich kurz zu überlegen."]),
+                    q("Necesitás unos segundos para pensar:", "Lassen Sie mich kurz überlegen.", ["Lassen Sie mich kurz überlegen.", "Lassen Sie mir kurz überlegen.", "Lassen Sie mich kurz zu überlegen."],
+                      why="*lassen* lleva la persona en acusativo, *mich*, y el otro verbo sin *zu*."),
                 ],
             },
         ],
@@ -233,7 +241,7 @@ WEEK = {
         # parte 0 — formas
         ch(0, "Elegí la forma.", "Trotz ___ fand das Konzert statt.", "des schlechten Wetters", ["des schlechten Wetters", "des schlechte Wetter", "dem schlechtem Wetter"], "*trotz* + genitivo; adjetivo débil tras *des*: *-en*."),
         ch(0, "Elegí la forma.", "Wir haben mit einem ___ Kollegen gesprochen.", "neuen", ["neuen", "neue", "neuem"], "Dativo tras *einem*: adjetivo en *-en*."),
-        ch(0, "Elegí la forma.", "Kennst du den Namen ___?", "des neuen Kollegen", ["des neuen Kollegen", "des neuen Kollegens", "der neue Kollege"], "n-Deklination: *des Kollegen*, sin *-s*."),
+        ch(0, "Elegí la forma.", "Kennst du den Namen ___?", "des neuen Kollegen", ["des neuen Kollegen", "dem neuen Kollegen", "der neue Kollege"], "n-Deklination: *des Kollegen*, sin *-s*."),
         ch(0, "Elegí la forma.", "Der Minister sagte, er ___ nichts von dem Skandal gewusst.", "habe", ["habe", "hat gehabt", "hätte gewesen"], "Discurso indirecto: Konjunktiv I (*er habe*)."),
         ch(0, "Elegí la forma.", "Die Journalisten berichteten, die Politiker ___ keine Lösung gefunden.", "hätten", ["hätten", "haben", "habe"], "*sie haben* (Konj. I) = indicativo → se reemplaza por *hätten*."),
         ch(0, "Elegí la forma.", "Wenn ich früher davon gewusst ___, hätte ich dir geholfen.", "hätte", ["hätte", "wäre", "würde"], "Irreal pasado: *gewusst hätte*."),

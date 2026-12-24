@@ -7,10 +7,16 @@ alemán), li (escuchar) y ty (escribir).
 """
 
 
-def q(prompt, answer, options, stem=None):
+def q(prompt, answer, options, stem=None, why=None):
+    """why: por qué ésa, en una oración (140 letras como mucho); es lo que se
+    ve al fallar el chequeo.  Sin why, la app busca la regla en el bloque."""
     d = {"prompt": prompt, "answer": answer, "options": list(options)}
     if stem:
         d["stem"] = stem
+    if why:
+        if len(why) > 140:
+            raise SystemExit("why de más de 140 letras: %s" % why)
+        d["why"] = why
     return d
 
 

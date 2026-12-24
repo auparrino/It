@@ -51,7 +51,7 @@ War alles umsonst? Nein. Ein Flugblatt wurde aus Deutschland geschmuggelt und ka
             "questions": [
                 ["¿Cómo se repartían los volantes en 1942?", ["por correo, en sobres", "desde un avión", "en los tranvías"], "por correo, en sobres"],
                 ["¿Quién retiene a los hermanos en la universidad?", ["el portero", "un profesor", "un estudiante"], "el portero"],
-                ["¿Qué pasó con uno de los volantes después de las ejecuciones?", ["aviones británicos lo lanzaron sobre ciudades alemanas", "la Gestapo lo publicó en un diario", "quedó escondido en la universidad"], "aviones británicos lo lanzaron sobre ciudades alemanas"],
+                ["¿Cómo llegó a Inglaterra uno de los volantes?", ["de contrabando, por Escandinavia", "en un avión alemán", "en una carta de Sophie"], "de contrabando, por Escandinavia"],
             ],
             "vf": [
                 ["Der Text wurde in England noch einmal gedruckt.", "richtig"],
@@ -91,7 +91,7 @@ Heute erinnert eine Tafel in der Schönholzer Straße an den «Tunnel 29». Und 
             },
             "questions": [
                 ["¿Por qué Hasso Herschel se suma al plan del túnel?", ["su hermana quedó en el Este", "quiere filmar una película", "quiere volver al Este"], "su hermana quedó en el Este"],
-                ["¿Qué critican diecisiete de los que ayudaron?", ["que se vendieran los derechos de la filmación", "que el túnel fuera demasiado corto", "que participaran italianos"], "que se vendieran los derechos de la filmación"],
+                ["¿Qué hacían los que cavaban cuando entraba agua?", ["esperaban a que se fuera", "empezaban otro túnel", "salían por el lado este"], "esperaban a que se fuera"],
                 ["¿De dónde sale el nombre «Tunnel 29»?", ["del número de personas que escaparon", "del número de la casa", "de los metros de largo"], "del número de personas que escaparon"],
             ],
             "vf": [
@@ -131,7 +131,7 @@ Im Exil schrieb Horkheimer mit Theodor W. Adorno ein dunkles Buch: «Dialektik d
                 "fortschritt": "progreso", "gewalt": "violencia", "startkapital": "capital inicial",
             },
             "questions": [
-                ["¿De dónde salió la plata del instituto?", ["del comercio de granos en la Argentina", "del Estado alemán", "de una universidad de Nueva York"], "del comercio de granos en la Argentina"],
+                ["¿Qué idea trae «Dialektik der Aufklärung»?", ["dominar la naturaleza ayuda a dominar a otros", "el progreso siempre trae más libertad", "los ricos pagan las revoluciones"], "dominar la naturaleza ayuda a dominar a otros"],
                 ["¿Qué no decía el plan que recibieron las autoridades?", ["que el instituto iba a ser marxista", "que hacía falta plata", "que el padre era comerciante"], "que el instituto iba a ser marxista"],
                 ["¿Por qué el trabajo pudo seguir en Nueva York?", ["la plata ya estaba en el extranjero", "los nazis lo permitieron", "Weil vendió su casa"], "la plata ya estaba en el extranjero"],
             ],
@@ -209,14 +209,14 @@ Und Lihotzky? 1941 ist sie als Kommunistin von der Gestapo verhaftet worden, und
             "questions": [
                 ["¿Qué quería lograr Lihotzky con su cocina?", ["que el trabajo de la casa llevara menos movimientos", "que cocinara toda la familia junta", "que las mujeres dejaran la fábrica"], "que el trabajo de la casa llevara menos movimientos"],
                 ["¿Qué criticaron las feministas cincuenta años después?", ["que el ama de casa quedaba sola ahí adentro", "que el color era feo", "que la cocina era demasiado grande"], "que el ama de casa quedaba sola ahí adentro"],
-                ["¿Cuál es la ironía del final?", ["la arquitecta nunca había cocinado", "la arquitecta trabajaba en una fonda", "su madre no sabía cocinar"], "la arquitecta nunca había cocinado"],
+                ["¿Qué le pasó a Lihotzky en 1941?", ["la detuvo la Gestapo", "volvió a Viena a cocinar", "diseñó otra cocina"], "la detuvo la Gestapo"],
             ],
             "vf": [
                 ["In der Küche hatten zwei Personen viel Platz.", "falsch"],
                 ["In Frankfurt sind rund zehntausend solche Küchen gebaut worden.", "richtig"],
                 ["Lihotzky hatte in ihrer eigenen Wohnung auch so eine Küche.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá werden y worden: cierran la pasiva con modal y la pasiva en Perfekt (geworden no: es «llegar a ser»)",
+            "hunt": {"label": "Tocá la palabra que cierra la pasiva con modal y la que cierra la pasiva en Perfekt (ojo: «llegar a ser» no es pasiva)",
                      "targets": ["werden", "worden"]},
         },
     ],
@@ -246,7 +246,7 @@ In Deutschland stellten viele Menschen die Frage: Durfte ein Kanzler das tun? In
             "questions": [
                 ["¿Cuándo decidió Brandt arrodillarse, según lo que escribió?", ["en ese mismo momento", "antes de viajar", "después de una encuesta"], "en ese mismo momento"],
                 ["¿Por qué no se trataba de una culpa personal?", ["en 1933 había huido de los nazis", "era demasiado joven", "había nacido en Noruega"], "en 1933 había huido de los nazis"],
-                ["¿Qué mostró la encuesta?", ["a casi la mitad le pareció exagerado", "casi todos estaban a favor", "nadie conocía el tratado"], "a casi la mitad le pareció exagerado"],
+                ["¿Cómo mostraron el gesto algunos diarios polacos?", ["con una foto chica donde casi no se lo ve", "con una foto enorme en la tapa", "con un dibujo en contra del tratado"], "con una foto chica donde casi no se lo ve"],
             ],
             "vf": [
                 ["Der Vertrag trat noch 1970 in Kraft.", "falsch"],
@@ -284,7 +284,7 @@ Hier gibt es keine kämpfenden Helden und keine triumphierenden Generäle. Einer
             },
             "questions": [
                 ["¿Qué papel tuvo la madre en 1914?", ["ayudó al hijo a conseguir el sí del padre", "le prohibió ir a la guerra", "no se enteró de nada"], "ayudó al hijo a conseguir el sí del padre"],
-                ["¿Qué cambió en la obra durante esos años?", ["desapareció la figura del hijo", "se sumó un general", "pasó de piedra a pintura"], "desapareció la figura del hijo"],
+                ["¿Qué dijo de la obra un diario nazi?", ["que una madre alemana no es así", "que faltaba la figura del hijo", "que había costado demasiado"], "que una madre alemana no es así"],
                 ["¿De quién son las caras de las figuras?", ["de la artista y su marido", "de dos vecinos belgas", "de los padres de otro soldado"], "de la artista y su marido"],
             ],
             "vf": [
@@ -328,7 +328,7 @@ Das Foto von 1964 ist trotzdem berühmt geblieben, und das Moped steht heute im 
                 ["Rodrigues schickte viel Geld nach Portugal.", "richtig"],
                 ["Rodrigues hat in Deutschland einen Deutschkurs besucht.", "steht nicht im Text"],
             ],
-            "hunt": {"label": "Tocá los conectores de causa, consecuencia y «a pesar de» (obwohl, trotzdem, deshalb, folglich, weil)",
+            "hunt": {"label": "Tocá los conectores de causa, de consecuencia y de «a pesar de» (so … dass no cuenta)",
                      "targets": ["obwohl", "trotzdem", "deshalb", "folglich", "weil"]},
         },
     ],
@@ -437,7 +437,7 @@ War es Mord? Es könnte ein politisches Verbrechen gewesen sein, meinten seine F
             },
             "questions": [
                 ["¿Qué contaba Kaspar de su vida?", ["que la había pasado encerrado en un cuarto oscuro", "que era hijo de un rey", "que venía de Innsbruck"], "que la había pasado encerrado en un cuarto oscuro"],
-                ["¿Qué creen hoy muchos investigadores sobre la herida de 1833?", ["que se la hizo él mismo", "que fue un soldado de Baden", "que nunca existió"], "que se la hizo él mismo"],
+                ["¿Qué tenía Kaspar cuando apareció en Núremberg?", ["una carta en la mano", "una herida en la cabeza", "la ropa de un príncipe"], "una carta en la mano"],
                 ["¿Qué mostró el análisis de 2024?", ["que no era el príncipe de Baden", "quién fue el asesino", "en qué pueblo nació"], "que no era el príncipe de Baden"],
             ],
             "vf": [

@@ -259,7 +259,7 @@ ch(0, "Se eu ___ carioca, iria à praia todo dia.", ["fosse", "for", "seria"], "
    "Hipótesis del presente: se + imperfeito do subjuntivo. «For» es para condiciones futuras reales; tras el «se» de condición nunca va «seria».")
 ch(0, "Se nós ___ mais tempo, ficaríamos em Paraty.", ["tivéssemos", "tivemos", "tivermos"], "tivéssemos",
    "ter → tiveram → tivesse; nós: tivéssemos, con tilde. «Tivermos» es futuro do subjuntivo (condición real).")
-ch(0, "Se você ___ o que eu sei…", ["soubesse", "sabesse", "souber"], "soubesse",
+ch(0, "Se você ___ o que eu sei…", ["soubesse", "souber", "saiba"], "soubesse",
    "saber → souberam → soubesse. El tronco sale del perfeito, nunca del infinitivo: «sabesse» no existe.")
 ch(0, "Se eles ___ ao Brasil, adorariam.", ["viessem", "vissem", "venham"], "viessem",
    "vir → vieram → viessem. «Vissem» es de ver (viram → visse).")
@@ -275,11 +275,11 @@ ch(1, "Se D. Pedro II ___ hoje, o que pensaria do Brasil?", ["vivesse", "viveria
    "Hipótesis irreal del presente: se vivesse. «Vivera» es el pluscuamperfecto literario (semana 41), no «viviera».")
 ch(2, "Ela queria que você ___ ao Maracanã com ela.", ["fosse", "vá", "for"], "fosse",
    "Principal en pasado (queria) → imperfeito do subjuntivo: que você fosse. «Que vá» es el calco rioplatense.")
-ch(2, "Era importante que eles ___ a verdade.", ["soubessem", "saibam", "sabessem"], "soubessem",
+ch(2, "Era importante que eles ___ a verdade.", ["soubessem", "saibam", "souberem"], "soubessem",
    "«Era importante que» está en pasado: imperfeito do subjuntivo, soubessem.")
 ch(2, "Ele fala como se ___ o dono do bar.", ["fosse", "é", "seja"], "fosse",
    "«Como se» pide siempre imperfeito do subjuntivo, como «como si fuera».")
-ch(2, "Seria ótimo que vocês ___ o violão.", ["trouxessem", "trazessem", "tragam"], "trouxessem",
+ch(2, "Seria ótimo que vocês ___ o violão.", ["trouxessem", "tragam", "trouxerem"], "trouxessem",
    "Principal en condicional → imperfeito do subjuntivo. trazer → trouxeram → trouxessem.")
 
 cl(0, "Se eu ___ (ter) grana, comprava um apê no Leblon.", "tivesse",
@@ -1614,29 +1614,29 @@ cb(0, "A loja abre às nove. Fecha às seis. (e)", "A loja abre às nove e fecha
 # ============================================================================
 wk(37, "B2", "verbos irregulares")
 
-ch(0, "Eles ___ a tradição do samba de roda.", ["mantêm", "mantém", "mantêem"], "mantêm",
+ch(0, "Eles ___ a tradição do samba de roda.", ["mantêm", "mantém", "mantenham"], "mantêm",
    "manter se conjuga como ter: eles têm → eles mantêm (circunflejo en plural, agudo en singular). "
    "«Mantêem» copia *leem, veem*: los derivados de *ter* no duplican la e.")
-ch(0, "A equipe da Fiocruz ___ ótimos resultados com a vacina.", ["obteve", "obteu", "obtive"], "obteve",
+ch(0, "A equipe da Fiocruz ___ ótimos resultados com a vacina.", ["obteve", "obtive", "obtiver"], "obteve",
    "obter como ter: teve → obteve. «Obteu» regulariza el verbo; *obtive* es eu (como *tive*).")
-ch(0, "Palmares ___ a resistência por quase um século.", ["manteve", "manteu", "mantive"], "manteve",
+ch(0, "Palmares ___ a resistência por quase um século.", ["manteve", "mantive", "mantiver"], "manteve",
    "manter → manteve, como teve. El quilombo de Palmares resistió en la sierra da Barriga durante buena parte del siglo XVII.")
-ch(0, "O governo ___ no porto.", ["interveio", "interviu", "interveu"], "interveio",
+ch(0, "O governo ___ no porto.", ["interveio", "intervim", "intervier"], "interveio",
    "intervir como vir: veio → interveio. «Interviu» es el error más común (lo confundís con ver).")
-ch(0, "___ chegar cedo ao cartório.", ["Convém", "Convêm", "Conviu"], "Convém",
+ch(0, "___ chegar cedo ao cartório.", ["Convém", "Convêm", "Convir"], "Convém",
    "convir como vir: vem → convém (singular, con tilde aguda). *Convêm* es plural; «conviu» lo "
    "confunde con *ver* (el pasado sería *conveio*, como *veio*).")
-ch(1, "Depois do terremoto de 1755, Pombal ___ uma Lisboa nova.", ["propôs", "propós", "propus"], "propôs",
+ch(1, "Depois do terremoto de 1755, Pombal ___ uma Lisboa nova.", ["propôs", "propus", "propuser"], "propôs",
    "propor como pôr: pôs → propôs, con circunflejo. *Propus* es eu (como *pus*).")
-ch(1, "Tom Jobim ___ «Garota de Ipanema» com Vinicius de Moraes.", ["compôs", "compós", "compus"], "compôs",
+ch(1, "Tom Jobim ___ «Garota de Ipanema» com Vinicius de Moraes.", ["compôs", "compus", "compuser"], "compôs",
    "compor como pôr: ele pôs → ele compôs. *Compus* es eu.")
-ch(1, "Os cientistas ___ mais calor para o próximo verão.", ["preveem", "prevêem", "prevém"], "preveem",
+ch(1, "Os cientistas ___ mais calor para o próximo verão.", ["preveem", "prevê", "prevejam"], "preveem",
    "prever como ver: veem → preveem, sin circunflejo desde el Acuerdo de 1990.")
-ch(1, "Ninguém ___ a tempestade.", ["previu", "preveu", "preveio"], "previu",
+ch(1, "Ninguém ___ a tempestade.", ["previu", "previ", "previr"], "previu",
    "prever como ver: viu → previu. «Preveio» lo confunde con *vir* (*interveio*).")
-ch(2, "Eu ___ no calçadão todo domingo.", ["passeio", "passeo", "passeia"], "passeio",
+ch(2, "Eu ___ no calçadão todo domingo.", ["passeio", "passeia", "passeie"], "passeio",
    "-ear: la e se vuelve ei en las formas acentuadas en la raíz: passeio. *Passeia* es ele.")
-ch(2, "Eu ___ acordar cedo.", ["odeio", "odio", "odeia"], "odeio",
+ch(2, "Eu ___ acordar cedo.", ["odeio", "odeia", "odeie"], "odeio",
    "odiar es uno de los cinco -iar que van como -ear (MARIO): odeio. *Odeia* es ele.")
 ch(2, "Eu não ___ nessa roupa.", ["caibo", "cabo", "caiba"], "caibo",
    "caber: eu caibo (y que eu caiba, en subjuntivo). «Cabo» lo regulariza.")
@@ -1760,7 +1760,7 @@ wk(38, "B2", "português falado")
 _HB = "Elegí cómo se dice en el habla de Brasil."
 ch(0, "«Vou para o Arpoador», dicho rápido:", ["Vou pro Arpoador.", "Vou pra o Arpoador.", "Vou po Arpoador."], "Vou pro Arpoador.",
    "para o → pro; para a → pra. «Pra o» no se dice.", prompt=_HB)
-ch(0, "«Estoy llegando» en un chat:", ["Tô chegando.", "Tá chegando.", "Estô chegando."], "Tô chegando.",
+ch(0, "«Estoy llegando» en un chat:", ["Tô chegando.", "Tá chegando.", "Tão chegando."], "Tô chegando.",
    "estou → tô; está → tá. «Tá chegando» = está llegando (él, ella, vos).", prompt=_HB)
 ch(0, "«Es para vos.»", ["É pra você.", "É pra cê.", "É pa cê."], "É pra você.",
    "«cê» no va después de preposición ni al final: é pra você, com você.", prompt=_HB)

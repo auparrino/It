@@ -11,8 +11,8 @@
 
   root.CADENA_DATA = [
     { id: "cd-01", week: 5, t: "der Hund", es: "el perro / un perro", f: ["der Hund", "den Hund", "ein Hund", "einen Hund"],
-      text: "Frau Klein hat *einen Hund*. Aber heute ist *der Hund* nicht da. Sie sucht *den Hund* im Haus und im Café. Im Café sitzt ein Mann und trinkt Tee. «Ist hier *ein Hund*?», fragt Frau Klein. «Ja», sagt der Mann, «hier ist *der Hund*. Ich möchte *den Hund* kaufen. Was kostet er?»",
-      why: ["lo que ella tiene: objeto", "el que no está: sujeto", "lo que ella busca: objeto", "con *ist*, sujeto", "con *ist*, sujeto", "lo que él quiere comprar: objeto"] },
+      text: "Frau Klein hat eine Katze und *einen Hund* (un perro). Aber heute ist *der Hund* (el perro) nicht da. Sie sucht *den Hund* (el perro) im Haus und im Café. Im Café sitzt ein Mann und trinkt Tee. «Ist hier *ein Hund* (un perro)?», fragt Frau Klein. «Ja», sagt der Mann, «hier ist *der Hund* (el perro). Ich möchte *den Hund* (el perro) kaufen. Was kostet er?»",
+      why: ["«un», y es lo que ella tiene: objeto", "«el», y es el que no está: sujeto", "«el», y es lo que ella busca: objeto", "«un», y con *ist* no hay objeto: sujeto", "«el», y con *ist* no hay objeto: sujeto", "«el», y es lo que él quiere comprar: objeto"] },
 
     { id: "cd-02", week: 13, t: "mein Bruder", es: "mi hermano", f: ["mein Bruder", "meinen Bruder", "meinem Bruder"],
       text: "Morgen hat *mein Bruder* Geburtstag, und ich habe kein Geschenk. Was kann ich *meinem Bruder* schenken? Er hat alles. Meine Mutter kennt *meinen Bruder* gut und sagt: «Kauf ein Buch!» Aber *mein Bruder* liest nicht. Dann habe ich *meinen Bruder* gefragt. «Ich brauche nur Zeit», hat er gesagt. Also habe ich *meinem Bruder* meine Uhr geschenkt.",

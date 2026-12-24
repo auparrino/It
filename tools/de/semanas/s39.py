@@ -55,8 +55,10 @@ WEEK = {
                 "warn": "No todo adjetivo acepta *un-*: el contrario de *gut* es *schlecht* («ungut» casi no se usa) y el de *alt* es *jung* o *neu*. *un-* se usa sobre todo con adjetivos derivados (*-lich, -bar, -ig*) y participios.",
                 "tip": "*unfreundlich* es más fuerte que *nicht freundlich*: el primero es «antipático»; el segundo, «no del todo amable».",
                 "q": [
-                    q("Lo contrario de *möglich*:", "unmöglich", ["unmöglich", "inmöglich", "möglichlos"]),
-                    q("*die Unordnung* significa…", "el desorden", ["el desorden", "la orden", "el pedido"]),
+                    q("Lo contrario de *möglich*:", "unmöglich", ["unmöglich", "womöglich", "möglichst"],
+                      why="*un-* da vuelta el adjetivo: *unmöglich*. *womöglich* es «quizás», y *möglichst*, «lo más posible»."),
+                    q("*die Unordnung* significa…", "el desorden", ["el desorden", "la orden", "el pedido"],
+                      why="*un-* da vuelta también a algunos sustantivos: *die Ordnung*, el orden; *die Unordnung*, el desorden."),
                 ],
             },
             {
@@ -76,7 +78,8 @@ WEEK = {
                 ],
                 "warn": "*misslingen* es como *gefallen*: lo que sale mal es el sujeto y la persona va en dativo: *Der Versuch ist mir misslungen* = «el intento me salió mal».",
                 "q": [
-                    q("«Me malinterpretaste»:", "Du hast mich missverstanden.", ["Du hast mich missverstanden.", "Du hast mich gemissverstanden.", "Du hast mich unverstanden."]),
+                    q("«Me malinterpretaste»:", "Du hast mich missverstanden.", ["Du hast mich missverstanden.", "Du hast mich verstanden.", "Du hast mich unverstanden."],
+                      why="*miss-* es «mal»: *missverstanden*, entendido mal. Y no suma *ge-*."),
                 ],
             },
             {
@@ -98,8 +101,10 @@ WEEK = {
                 "warn": "Con *be-* desaparece la preposición: *auf die Frage antworten* pero *die Frage beantworten* (nunca «auf die Frage beantworten»). Y los tres prefijos son inseparables: *beantwortet, zerstört, verbessert*, sin *ge-*.",
                 "tip": "*sich verlaufen* (a pie) y *sich verfahren* (en auto): «perderse» depende de cómo ibas.",
                 "q": [
-                    q("Completá: *Bitte ___ Sie die E-Mail bis Freitag.*", "beantworten", ["beantworten", "antworten", "verantworten"]),
-                    q("*Das Glas ist ___.* (se hizo pedazos)", "zerbrochen", ["zerbrochen", "verbrochen", "gezerbrochen"]),
+                    q("Completá: *Bitte ___ Sie die E-Mail bis Freitag.*", "beantworten", ["beantworten", "antworten", "verantworten"],
+                      why="*be-* le da un objeto directo a *antworten*: *die E-Mail beantworten*. Con *antworten* iría *auf*."),
+                    q("*Das Glas ist ___.* (se hizo pedazos)", "zerbrochen", ["zerbrochen", "verbrochen", "unterbrochen"],
+                      why="*zer-* es «en pedazos»: *zerbrochen*. *unterbrochen* es «interrumpido», y *verbrochen*, «cometido»."),
                 ],
             },
             {
@@ -119,7 +124,8 @@ WEEK = {
                 ],
                 "warn": "*die Vorlesung* no es «la lectura» sino la clase magistral del profesor. Y *die Übung* en la facultad es la clase práctica, no solo un ejercicio.",
                 "q": [
-                    q("Plural de *die Prüfung*:", "die Prüfungen", ["die Prüfungen", "die Prüfunge", "die Prüfungs"]),
+                    q("Plural de *die Prüfung*:", "die Prüfungen", ["die Prüfungen", "die Prüfung", "die Prüfer"],
+                      why="Las palabras en *-ung* son femeninas y hacen el plural en *-en*: *die Prüfungen*."),
                     q("El sustantivo de *sich anmelden*:", "die Anmeldung", ["die Anmeldung", "die Anmelde", "die Abmeldung"]),
                 ],
             },
@@ -140,8 +146,10 @@ WEEK = {
                 "warn": "Aunque la base sea masculina o neutra, el resultado es femenino: *der Freund → die Freundschaft*, *das Kind → die Kindheit*.",
                 "tip": "Muchas palabras en *-dad / -tad* son *-heit / -keit*: libertad = *Freiheit*, seguridad = *Sicherheit*, posibilidad = *Möglichkeit*.",
                 "q": [
-                    q("*schwierig* →", "die Schwierigkeit", ["die Schwierigkeit", "die Schwierigheit", "die Schwere"]),
-                    q("¿Qué artículo lleva *Wissenschaft*?", "die", ["die", "das", "der"]),
+                    q("*schwierig* →", "die Schwierigkeit", ["die Schwierigkeit", "die Schwerkraft", "die Schwere"],
+                      why="Los adjetivos en *-ig* toman *-keit*: *Schwierigkeit*. *die Schwere* es el peso o la gravedad."),
+                    q("¿Qué artículo lleva *Wissenschaft*?", "die", ["die", "das", "der"],
+                      why="Las palabras en *-schaft* son siempre femeninas, igual que las de *-heit* y *-keit*."),
                 ],
             },
             {
@@ -183,7 +191,8 @@ WEEK = {
                 "more": ["Las piezas se combinan: *un-ver-gess-lich* (inolvidable), *Un-abhängig-keit* (independencia), *Un-vergleich-bar-keit*."],
                 "q": [
                     q("«Se comporta de forma inmadura»: *Er ist sehr ___.*", "kindisch", ["kindisch", "kindlich", "kinderlos"]),
-                    q("«Todos los días» →", "täglich", ["täglich", "tagsüber", "tägig"]),
+                    q("«Todos los días» →", "täglich", ["täglich", "tagsüber", "tagelang"],
+                      why="*Tag* + *-lich*, con diéresis: *täglich*, cada día. *tagsüber* es «de día», y *tagelang*, «días y días»."),
                 ],
             },
             {
@@ -207,7 +216,8 @@ WEEK = {
                 "tip": "Si ves *ent-*, probá traducir con «des-»: *entdecken, entwickeln, enttäuschen* (des-ilusionar, decepcionar), *entladen* (descargar).",
                 "q": [
                     q("«Descubrir» →", "entdecken", ["entdecken", "erdecken", "verdecken"]),
-                    q("Completá: *Wir haben das Ziel ___.* (logramos)", "erreicht", ["erreicht", "entreicht", "gereicht"]),
+                    q("Completá: *Wir haben das Ziel ___.* (logramos)", "erreicht", ["erreicht", "überreicht", "gereicht"],
+                      why="*erreichen* es llegar a algo, lograrlo. *überreicht* es «entregado», y *gereicht*, «alcanzado con la mano»."),
                 ],
             },
             {
@@ -227,8 +237,9 @@ WEEK = {
                 "warn": "El error típico es «Ich habe den Text übergesetzt» o «Ich setze den Text über»: «traducir» es inseparable: *Ich übersetze, ich habe übersetzt*. Lo mismo «repetir»: *Ich wiederhole, ich habe wiederholt*.",
                 "tip": "El significado más usado en el día a día suele ser el **inseparable**: *übersetzen* (traducir), *wiederholen* (repetir), *sich unterhalten* (charlar).",
                 "q": [
-                    q("Perfekt de «traducir»: *Ich habe den Brief ___.*", "übersetzt", ["übersetzt", "übergesetzt", "geübersetzt"]),
-                    q("*Wir haben den Stau umfahren* significa…", "Esquivamos el embotellamiento.", ["Esquivamos el embotellamiento.", "Chocamos el embotellamiento.", "Volvimos al embotellamiento."]),
+                    q("Perfekt de «traducir»: *Ich habe den Brief ___.*", "übersetzt", ["übersetzt", "übergesetzt", "ersetzt"]),
+                    q("*Wir haben den Stau umfahren* significa…", "Esquivamos el embotellamiento.", ["Esquivamos el embotellamiento.", "Chocamos el embotellamiento.", "Volvimos al embotellamiento."],
+                      why="Con *um-* inseparable, *umfahren* es rodear. El que se lleva algo por delante es *umgefahren*."),
                 ],
             },
             {
@@ -251,7 +262,8 @@ WEEK = {
                 "warn": "La -s- **no** depende del género de la última parte: *der Arbeitsplatz, die Arbeitszeit, das Arbeitsamt*: la pone la **primera** (*Arbeit*). Y no hay «de» en el medio: «la búsqueda **de** departamento» es una sola palabra, leída de atrás para adelante.",
                 "tip": "Si el primer elemento es un verbo, va solo la raíz: *schreib-en → der Schreibtisch, wohn-en → das Wohnzimmer*. Si es un adjetivo, sin terminación: *die Großstadt*.",
                 "q": [
-                    q("die Wohnung + die Suche →", "die Wohnungssuche", ["die Wohnungssuche", "die Wohnungsuche", "die Wohnungensuche"]),
+                    q("*die Wohnung* + *die Suche* = *die Wohnung___suche*: ¿qué va en el medio?", "una -s-", ["una -s-", "una -en-", "nada"],
+                      why="Después de *-ung* siempre va una *-s-* de unión: *Wohnungssuche*."),
                     q("¿Qué género tiene *Arbeitsplatz*?", "der", ["der", "die", "das"]),
                 ],
             },
@@ -277,13 +289,13 @@ WEEK = {
     ],
     "items": [
         # parte 0 — prefijos
-        ch(0, "Elegí lo contrario.", "möglich ↔ ?", "unmöglich", ["unmöglich", "inmöglich", "möglichlos"], "*un-* niega adjetivos."),
-        ch(0, "Elegí la palabra.", "Ich habe dich falsch verstanden. = Ich habe dich ___.", "missverstanden", ["missverstanden", "gemissverstanden", "unverstanden"], "*miss-* = mal: *missverstehen*, participio sin *ge-*."),
-        ch(0, "Elegí la palabra.", "Das Glas ist in tausend Stücke ___.", "zerbrochen", ["zerbrochen", "verbrochen", "gezerbrochen"], "*zer-* = en pedazos."),
+        ch(0, "Elegí lo contrario.", "möglich ↔ ?", "unmöglich", ["unmöglich", "womöglich", "möglichst"], "*un-* niega adjetivos."),
+        ch(0, "Elegí la palabra.", "Ich habe dich falsch verstanden. = Ich habe dich ___.", "missverstanden", ["missverstanden", "verstanden", "unverstanden"], "*miss-* = mal: *missverstehen*, participio sin *ge-*."),
+        ch(0, "Elegí la palabra.", "Das Glas ist in tausend Stücke ___.", "zerbrochen", ["zerbrochen", "verbrochen", "unterbrochen"], "*zer-* = en pedazos."),
         ch(0, "Elegí el verbo.", "Bitte ___ Sie die Fragen schriftlich.", "beantworten", ["beantworten", "antworten", "verantworten"], "*be-* + acusativo: *die Fragen beantworten*. *antworten* necesitaría *auf*."),
         ch(0, "Elegí el verbo.", "Ich habe ___ und die Vorlesung verpasst.", "verschlafen", ["verschlafen", "überschlafen", "eingeschlafen"], "*ver-* = equivocarse: *verschlafen*, quedarse dormido."),
-        ch(0, "Elegí el participio.", "Wir haben das Thema im Seminar ___.", "besprochen", ["besprochen", "gebesprochen", "besprecht"], "*be-* es inseparable: sin *ge-*."),
-        ch(0, "Elegí el participio.", "Leider ist der Versuch ___.", "misslungen", ["misslungen", "gemisslungen", "misslingt"], "*misslingen* → *ist misslungen*, sin *ge-*."),
+        ch(0, "Elegí el participio.", "Wir haben das Thema im Seminar ___.", "besprochen", ["besprochen", "gesprochen", "besprecht"], "*be-* es inseparable: sin *ge-*."),
+        ch(0, "Elegí el participio.", "Leider ist der Versuch ___.", "misslungen", ["misslungen", "gelungen", "misslingt"], "*misslingen* → *ist misslungen*, sin *ge-*."),
         cz(0, "Escribí el prefijo (increíble).", "Das ist ___glaublich!", "un", note="*unglaublich* = increíble."),
         cz(0, "Escribí el prefijo (tramitar, procesar).", "Bitte ___arbeiten Sie den Antrag bis Freitag.", "be", note="*an etwas arbeiten → etwas bearbeiten*."),
         cz(0, "Escribí el prefijo (destruir).", "Der Sturm hat viele Häuser ___stört.", "zer", note="*zerstören* = destruir."),
@@ -294,13 +306,13 @@ WEEK = {
         tr(0, "Tenemos que mejorar el texto.", "Wir müssen den Text verbessern.", note="*besser → verbessern*: el *ver-* del cambio de estado."),
         li(0, "zerstören", ["zerstören", "verstören", "stören"], "*zerstören* = destruir; *stören* = molestar."),
         # parte 1 — sustantivos
-        ch(1, "Elegí el sustantivo.", "frei →", "die Freiheit", ["die Freiheit", "die Freikeit", "die Freizeit"], "*-heit* después de la mayoría de los adjetivos."),
-        ch(1, "Elegí el sustantivo.", "möglich →", "die Möglichkeit", ["die Möglichkeit", "die Möglichheit", "die Ermöglichung"], "Después de *-lich* va *-keit*."),
-        ch(1, "Elegí el sustantivo.", "der Freund →", "die Freundschaft", ["die Freundschaft", "die Freundheit", "die Freundlichkeit"], "*-schaft* forma relaciones a partir de sustantivos."),
+        ch(1, "Elegí el sustantivo.", "frei →", "die Freiheit", ["die Freiheit", "die Befreiung", "die Freizeit"], "*-heit* después de la mayoría de los adjetivos."),
+        ch(1, "Elegí el sustantivo.", "möglich →", "die Möglichkeit", ["die Möglichkeit", "die Unmöglichkeit", "die Ermöglichung"], "Después de *-lich* va *-keit*."),
+        ch(1, "Elegí el sustantivo.", "der Freund →", "die Freundschaft", ["die Freundschaft", "die Freundin", "die Freundlichkeit"], "*-schaft* forma relaciones a partir de sustantivos."),
         ch(1, "Elegí el artículo.", "___ Wissenschaft", "die", ["die", "das", "der"], "*-schaft* siempre es femenino."),
-        ch(1, "Elegí el sustantivo.", "schwierig →", "die Schwierigkeit", ["die Schwierigkeit", "die Schwierigheit", "die Schwere"], "Después de *-ig* va *-keit*."),
+        ch(1, "Elegí el sustantivo.", "schwierig →", "die Schwierigkeit", ["die Schwierigkeit", "die Schwerkraft", "die Schwere"], "Después de *-ig* va *-keit*."),
         ch(1, "Elegí el sustantivo.", "sich anmelden →", "die Anmeldung", ["die Anmeldung", "die Anmelde", "die Abmeldung"], "De verbo: *-ung*."),
-        ch(1, "Elegí el plural.", "die Vorlesung →", "die Vorlesungen", ["die Vorlesungen", "die Vorlesunge", "die Vorlesungs"], "*-ung* hace el plural en *-en*."),
+        ch(1, "Elegí el plural.", "die Vorlesung →", "die Vorlesungen", ["die Vorlesungen", "die Vorlesung", "die Vorleser"], "*-ung* hace el plural en *-en*."),
         cz(1, "Escribí el final.", "Ich habe Schwierig___ mit der Hausarbeit. (plural)", "keiten", note="*die Schwierigkeit, die Schwierigkeiten*."),
         cz(1, "Escribí el sufijo.", "Die Gesund___ ist das Wichtigste.", "heit", note="*gesund → die Gesundheit*."),
         cz(1, "Escribí el sufijo.", "Die Sicher___ der Daten ist wichtig.", "heit", note="*sicher → die Sicherheit* (nunca «Sicherkeit»)."),
@@ -314,9 +326,9 @@ WEEK = {
         ch(2, "Elegí el adjetivo.", "Das kann man machen. = Das ist ___.", "machbar", ["machbar", "mächtig", "gemacht"], "*-bar* = que se puede."),
         ch(2, "Elegí el adjetivo.", "ohne Kosten = ___", "kostenlos", ["kostenlos", "kostbar", "kostspielig"], "*-los* = sin."),
         ch(2, "Elegí el adjetivo.", "Er benimmt sich wie ein kleines Kind. (crítica) Er ist ___.", "kindisch", ["kindisch", "kindlich", "kinderlos"], "*kindisch* critica; *kindlich* es neutro."),
-        ch(2, "Elegí el adjetivo.", "Der Kurs dauert zwei Wochen. = ein ___ Kurs", "zweiwöchiger", ["zweiwöchiger", "zweiwöchentlicher", "zweiwochiger"], "*-ig* = duración; *-lich* = frecuencia (cada dos semanas)."),
+        ch(2, "Elegí el adjetivo.", "Der Kurs dauert zwei Wochen. = ein ___ Kurs", "zweiwöchiger", ["zweiwöchiger", "zweiwöchentlicher", "zweiwöchiges"], "*-ig* = duración; *-lich* = frecuencia (cada dos semanas)."),
         ch(2, "Elegí el adjetivo.", "Das Wasser kann man trinken. = Das Wasser ist ___.", "trinkbar", ["trinkbar", "getrunken", "trinkfest"], "*-bar* sobre la raíz de *trinken*."),
-        ch(2, "Elegí el adjetivo.", "jeden Tag = ___", "täglich", ["täglich", "tagsüber", "tägig"], "*der Tag → täglich*, con diéresis."),
+        ch(2, "Elegí el adjetivo.", "jeden Tag = ___", "täglich", ["täglich", "tagsüber", "tagelang"], "*der Tag → täglich*, con diéresis."),
         cz(2, "Escribí el sufijo (sin costo).", "Die Beratung ist kosten___.", "los", note="*kostenlos* = gratis."),
         cz(2, "Escribí el sufijo.", "Diese Arbeit ist sehr wissenschaft___.", "lich", note="*die Wissenschaft → wissenschaftlich*."),
         cz(2, "Escribí el sufijo (que se puede leer).", "Seine Handschrift ist kaum les___.", "bar", note="*lesbar* = legible."),
@@ -328,8 +340,8 @@ WEEK = {
         tr(2, "Este plan no es realizable.", "Dieser Plan ist nicht machbar.", ["Dieser Plan ist nicht machbar.", "Der Plan ist nicht machbar.", "Dieser Plan ist undurchführbar.", "Der Plan ist undurchführbar.", "Dieser Plan ist nicht realisierbar.", "Der Plan ist nicht realisierbar.", "Dieser Plan ist nicht durchführbar.", "Der Plan ist nicht durchführbar.", "Dieser Plan ist nicht umsetzbar.", "Der Plan ist nicht umsetzbar."], "*machbar* = realizable."),
         li(2, "unvergesslich", ["unvergesslich", "unverständlich", "unverzichtbar"], "*un-ver-gess-lich* = inolvidable."),
         # parte 0 — er- y ent-
-        ch(0, "Elegí el verbo.", "Kolumbus hat 1492 Amerika ___.", "entdeckt", ["entdeckt", "erdeckt", "verdeckt"], "*ent-* ≈ «des-»: *entdecken* = des-cubrir. *verdecken* es tapar."),
-        ch(0, "Elegí el verbo.", "Wir haben den letzten Zug gerade noch ___.", "erreicht", ["erreicht", "entreicht", "gereicht"], "*er-* = llegar al resultado: *erreichen* (alcanzar), con acusativo y sin *ge-*."),
+        ch(0, "Elegí el verbo.", "Kolumbus hat 1492 Amerika ___.", "entdeckt", ["entdeckt", "gedeckt", "verdeckt"], "*ent-* ≈ «des-»: *entdecken* = des-cubrir. *verdecken* es tapar."),
+        ch(0, "Elegí el verbo.", "Wir haben den letzten Zug gerade noch ___.", "erreicht", ["erreicht", "überreicht", "gereicht"], "*er-* = llegar al resultado: *erreichen* (alcanzar), con acusativo y sin *ge-*."),
         cz(0, "Escribí el verbo con *ent-* (relajarse).", "Nach der Arbeit will ich mich nur ___.", "entspannen", note="*spannen* = tensar; *entspannen* = dis-tender, relajar(se). Reflexivo: *sich entspannen*."),
         tr(0, "La empresa desarrolla un producto nuevo.", "Die Firma entwickelt ein neues Produkt.", ["Die Firma entwickelt ein neues Produkt.", "Das Unternehmen entwickelt ein neues Produkt."], "«des-arrollar» = *ent-wickeln* (des-envolver). Inseparable: *entwickelt*."),
         # parte 0 — separable o no
@@ -341,7 +353,7 @@ WEEK = {
         ty(1, "Armá el compuesto, con artículo.", "die Arbeit + der Platz", "der Arbeitsplatz", note="*Arbeit* pide la -s- de unión; el género lo pone *der Platz*. " + MAY),
         ty(1, "Armá el compuesto, con artículo.", "die Straße + die Bahn", "die Straßenbahn", ["die Straßenbahn", "die Strassenbahn"], "Muchos femeninos en *-e* llevan *-n-* de unión: *Straße-n-bahn*. (Otros pierden la *-e*: *die Schule* → *der Schulbus*.) " + MAY),
         ty(1, "Armá el compuesto, con artículo.", "die Stadt + das Zentrum", "das Stadtzentrum", note="Sin letra de unión; el género lo pone *das Zentrum*. " + MAY),
-        ch(1, "Elegí la forma.", "die Wohnung + die Suche", "die Wohnungssuche", ["die Wohnungssuche", "die Wohnungsuche", "die Wohnungensuche"], "Después de *-ung* va siempre *-s-*: *Wohnung-s-suche* (con dos s)."),
+        ch(1, "Elegí la forma.", "die Zeitung + der Artikel", "der Zeitungsartikel", ["der Zeitungsartikel", "die Zeitungsartikel", "das Zeitungsartikel"], "Después de *-ung* va siempre una *-s-*, y el género lo pone la última palabra: *der Artikel*. *die Zeitungsartikel* son varios."),
         ch(1, "Elegí el artículo.", "___ Universitätsbibliothek", "die", ["die", "der", "das"], "Manda la última parte: *die Bibliothek*. La *-s-* es de unión, viene de *-tät*."),
         ty(1, "Armá el compuesto, con artículo.", "schreiben + der Tisch", "der Schreibtisch", note="Verbo como primera parte: solo la raíz (*schreib-*). " + MAY),
         # encontrá el error, dictado y repaso (semanas 21 a 35)

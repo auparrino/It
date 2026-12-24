@@ -47,8 +47,10 @@ WEEK = {
                 "warn": "En castellano «mi» no cambia con el género (mi casa, mi auto). En alemán sí: *mein Balkon*, pero *meine Küche*. Mirá el género del **objeto**, no el tuyo.",
                 "tip": "Si sabés *ein, eine, ein*, ya sabés los posesivos: es la misma cola pegada a *mein-, dein-, sein-*…",
                 "q": [
-                    q("Completá: *Das ist ___ Wohnung.* (mi)", "meine", ["meine", "mein", "meinen"]),
-                    q("Completá: *Wo ist ___ Schlüssel?* (tu; der Schlüssel)", "dein", ["dein", "deine", "deinen"]),
+                    q("Completá: *Das ist ___ Wohnung.* (mi)", "meine", ["meine", "mein", "meinen"],
+                      why="El posesivo termina como *ein, eine*. *Wohnung* es femenina: *eine Wohnung*, *meine Wohnung*."),
+                    q("Completá: *Wo ist ___ Schlüssel?* (tu; der Schlüssel)", "dein", ["dein", "deine", "deinen"],
+                      why="*der Schlüssel* es el sujeto, y con masculino es *dein*, sin nada, como *ein Schlüssel*. *deinen* sería el objeto."),
                 ],
             },
             {
@@ -63,9 +65,12 @@ WEEK = {
                 "warn": "Las terminaciones dependen de la cosa, pero la raíz depende del dueño: *Anna und ihr Balkon* (de ella, aunque *Balkon* sea masculino), *Paul und seine Küche* (de él, aunque *Küche* sea femenino).",
                 "more": ["*ihr* también es el pronombre «ustedes» (*ihr wohnt*) y «a ella» (*mit ihr*). El contexto decide."],
                 "q": [
-                    q("Anna y su cocina: *Anna und ___ Küche*", "ihre", ["ihre", "seine", "ihr"]),
-                    q("Paul y su balcón: *Paul und ___ Balkon*", "sein", ["sein", "seine", "ihr"]),
-                    q("A un desconocido: «¿Es su departamento?»", "Ist das Ihre Wohnung?", ["Ist das Ihre Wohnung?", "Ist das ihre Wohnung?", "Ist das deine Wohnung?"]),
+                    q("Anna y su cocina: *Anna und ___ Küche*", "ihre", ["ihre", "seine", "ihr"],
+                      why="La dueña es ella: *ihr-*. Y *Küche* es femenina: *ihre Küche*. *seine* sería la cocina de él."),
+                    q("Paul y su balcón: *Paul und ___ Balkon*", "sein", ["sein", "seine", "ihr"],
+                      why="El dueño es él: *sein-*. *Balkon* es masculino: *sein Balkon*, sin *-e*. *ihr* sería el de ella."),
+                    q("A un desconocido: «¿Es su departamento?»", "Ist das Ihre Wohnung?", ["Ist das Ihre Wohnung?", "Ist das ihre Wohnung?", "Ist das deine Wohnung?"],
+                      why="El «su» de usted se escribe con mayúscula: *Ihre*. Con minúscula, *ihre*, es «de ella» o «de ellos»."),
                 ],
             },
             {
@@ -85,8 +90,10 @@ WEEK = {
                 ],
                 "warn": "*euer* pierde la segunda *e* cuando lleva terminación: *eure Küche, euren Balkon*: lo normal es *eure*, *euren*; *euere* existe pero casi no se usa. *unser* en cambio la mantiene: *unsere, unseren*.",
                 "q": [
-                    q("Completá: *Ich suche ___ Schlüssel.* (mi)", "meinen", ["meinen", "mein", "meine"]),
-                    q("Completá: *Findet ihr ___ Balkon schön?* (de ustedes)", "euren", ["euren", "eure", "euer"]),
+                    q("Completá: *Ich suche ___ Schlüssel.* (mi)", "meinen", ["meinen", "mein", "meine"],
+                      why="Busco la llave: es el objeto, y *der Schlüssel* es masculino. *mein* pasa a *meinen*, como *einen*."),
+                    q("Completá: *Findet ihr ___ Balkon schön?* (de ustedes)", "euren", ["euren", "eure", "euer"],
+                      why="*der Balkon* es el objeto: lleva *-en*. Y *euer* pierde una *e* al sumarlo: *euren*."),
                 ],
             },
             {
@@ -108,8 +115,10 @@ WEEK = {
                 "warn": "En castellano el adjetivo concuerda: «las habitaciones son chicas». En alemán, después de *sein*, nada: *Die Zimmer sind klein*, no «kleine».",
                 "tip": "Para matizar: *sehr* (muy), *ziemlich* (bastante), *zu* (demasiado), *nicht so* (no tan). *zu teuer* es una queja: más de lo que querés.",
                 "q": [
-                    q("Completá: *Die Zimmer sind ___.*", "groß", ["groß", "große", "großen"]),
-                    q("*zu laut* significa…", "demasiado ruidoso", ["demasiado ruidoso", "muy ruidoso", "bastante ruidoso"]),
+                    q("Completá: *Die Zimmer sind ___.*", "groß", ["groß", "große", "großen"],
+                      why="Después de *sein* el adjetivo no cambia nunca, ni en plural: *Die Zimmer sind groß*."),
+                    q("*zu laut* significa…", "demasiado ruidoso", ["demasiado ruidoso", "muy ruidoso", "bastante ruidoso"],
+                      why="*zu* delante de un adjetivo es «demasiado». «Muy» es *sehr*, y «bastante», *ziemlich*."),
                 ],
             },
             {
@@ -126,8 +135,10 @@ WEEK = {
                 "tip": "*Die Wohnung hat einen Balkon* (el departamento tiene un balcón) dice lo mismo que *Es gibt einen Balkon*. Las dos llevan acusativo.",
                 "more": ["Si empezás con otro elemento, *es* va después del verbo: *Hier gibt es…*, *Im Bad gibt es…*"],
                 "q": [
-                    q("Completá: *Es gibt ___ Balkon.*", "einen", ["einen", "ein", "eine"]),
-                    q("«Hay tres habitaciones.»", "Es gibt drei Zimmer.", ["Es gibt drei Zimmer.", "Es geben drei Zimmer.", "Es gibt drei Zimmers."]),
+                    q("Completá: *Es gibt ___ Balkon.*", "einen", ["einen", "ein", "eine"],
+                      why="Lo que hay va en acusativo, y *Balkon* es masculino: *einen*."),
+                    q("«Hay tres habitaciones.»", "Es gibt drei Zimmer.", ["Es gibt drei Zimmer.", "Es geben drei Zimmer.", "Es gibt drei Zimmers."],
+                      why="*es gibt* no cambia, aunque haya tres. Y el plural de *Zimmer* es igual al singular: *drei Zimmer*."),
                 ],
             },
             {
@@ -149,8 +160,10 @@ WEEK = {
                 "warn": "*das Bad* (el baño, la habitación) no es *die Toilette* (el inodoro o el baño de un bar). En una casa preguntá *Wo ist das Bad?* o *Wo ist die Toilette?*: las dos se usan.",
                 "tip": "*der Kühlschrank* = *kühl* (fresco) + *der Schrank* (armario): un «armario frío». Los compuestos te regalan el género.",
                 "q": [
-                    q("¿Qué artículo lleva *Wohnzimmer*?", "das", ["das", "der", "die"]),
-                    q("*der Schrank* es…", "el ropero, el armario", ["el ropero, el armario", "la cama", "el pasillo"]),
+                    q("¿Qué artículo lleva *Wohnzimmer*?", "das", ["das", "der", "die"],
+                      why="El género lo pone la última palabra: *das Zimmer*, así que *das Wohnzimmer*."),
+                    q("*der Schrank* es…", "el ropero, el armario", ["el ropero, el armario", "la cama", "el pasillo"],
+                      why="*der Schrank* es el ropero. La cama es *das Bett*, y el pasillo, *der Flur*."),
                 ],
             },
             {
@@ -167,7 +180,8 @@ WEEK = {
                 "more": ["*die WG* (*Wohngemeinschaft*) es un departamento compartido: muy común entre estudiantes. *Zimmer in WG frei* = se alquila pieza en departamento compartido.", "*der Vermieter / die Vermieterin* es quien te alquila; vos sos *der Mieter / die Mieterin*."],
                 "q": [
                     q("*eine Zweizimmerwohnung* es…", "un dos ambientes", ["un dos ambientes", "un monoambiente", "una casa de dos pisos"]),
-                    q("«¿Cuánto es el alquiler?» (lo más habitual)", "Wie hoch ist die Miete?", ["Wie hoch ist die Miete?", "Wie groß ist die Miete?", "Wie hoch kostet die Miete?"]),
+                    q("«¿Cuánto es el alquiler?» (lo más habitual)", "Wie hoch ist die Miete?", ["Wie hoch ist die Miete?", "Wie groß ist die Miete?", "Wie hoch kostet die Miete?"],
+                      why="El alquiler, en alemán, es «alto»: *Wie hoch ist die Miete?* *Wie groß* pregunta por el tamaño."),
                 ],
             },
             {
@@ -190,9 +204,12 @@ WEEK = {
                 "tip": "*nichts* (nada) no es *nicht* (no): *Ich habe nichts* = no tengo nada; «Ich habe nicht» a secas no se dice.",
                 "more": ["*welche* es el «unos» o «algo» que reemplaza a un plural o a algo que no se cuenta: *Brauchst du Eier? – Nein, ich habe noch welche* (todavía tengo).", "En acusativo, *jemand* y *niemand* pueden sumar *-en*: *Ich kenne hier niemanden*; en la charla también se oye *niemand*."],
                 "q": [
-                    q("*Hast du einen Kuli? – Ja, ich habe ___.*", "einen", ["einen", "ein", "eins"]),
-                    q("¿Cómo decís «No veo nada»?", "Ich sehe nichts.", ["Ich sehe nichts.", "Ich sehe nicht nichts.", "Ich sehe nicht."]),
-                    q("*Gibt es noch Brötchen? – Ja, es gibt noch ___.*", "welche", ["welche", "eins", "einen"]),
+                    q("*Hast du einen Kuli? – Ja, ich habe ___.*", "einen", ["einen", "ein", "eins"],
+                      why="Reemplaza a *einen Kuli*, masculino y objeto: *einen*. *eins* es para un neutro."),
+                    q("¿Cómo decís «No veo nada»?", "Ich sehe nichts.", ["Ich sehe nichts.", "Ich sehe nicht nichts.", "Ich sehe nicht."],
+                      why="*nichts* ya dice «nada» y ya niega: no lleva otro *nicht*. *Ich sehe nicht* es «no veo»."),
+                    q("*Gibt es noch Brötchen? – Ja, es gibt noch ___.*", "welche", ["welche", "eins", "einen"],
+                      why="«Quedan algunos», en plural, es *welche*. *eins* sería uno solo, y *einen*, uno masculino."),
                 ],
             },
         ],

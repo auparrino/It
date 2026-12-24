@@ -59,8 +59,10 @@ WEEK = {
                 "warn": "*obwohl* es para **hechos**. Si el «aunque» castellano es hipotético («aunque llueva mañana, vamos»), en alemán es ***auch wenn*** o ***selbst wenn***: *Auch wenn es morgen regnet, gehen wir.*",
                 "tip": "Pista: si en castellano usás subjuntivo después de «aunque» porque **no sabés** si pasa, no es *obwohl*.",
                 "q": [
-                    q("Completá: *Er kommt, obwohl er keine Zeit ___.*", "hat", ["hat", "haben", "hätte"]),
-                    q("¿Cuál es correcta?", "Obwohl es regnet, gehen wir spazieren.", ["Obwohl es regnet, gehen wir spazieren.", "Obwohl es regnet, wir gehen spazieren.", "Obwohl regnet es, gehen wir spazieren."]),
+                    q("Completá: *Er kommt, obwohl er keine Zeit ___.*", "hat", ["hat", "haben", "hätte"],
+                      why="*obwohl* manda el verbo al final, pero sigue siendo de *er*: *hat*. Es un hecho, no algo imaginado."),
+                    q("¿Cuál es correcta?", "Obwohl es regnet, gehen wir spazieren.", ["Obwohl es regnet, gehen wir spazieren.", "Obwohl es regnet, wir gehen spazieren.", "Obwohl regnet es, gehen wir spazieren."],
+                      why="*obwohl* manda *regnet* al final, y después de la coma va el otro verbo: *gehen wir*."),
                 ],
             },
             {
@@ -75,8 +77,10 @@ WEEK = {
                 "warn": "*Trotzdem er arbeitet* está mal: después de *trotzdem* en posición 1 viene **el verbo**. Es la misma regla que *Heute arbeite ich* (semana 6).",
                 "tip": "Nuestro «igual» rioplatense («está lloviendo, pero voy igual») es casi siempre *trotzdem*.",
                 "q": [
-                    q("¿Cuál es correcta?", "Trotzdem kommt sie mit.", ["Trotzdem kommt sie mit.", "Trotzdem sie kommt mit.", "Trotzdem sie mitkommt."]),
-                    q("Completá: *Es ist kalt. Wir gehen ___ schwimmen.*", "trotzdem", ["trotzdem", "obwohl", "trotz"]),
+                    q("¿Cuál es correcta?", "Trotzdem kommt sie mit.", ["Trotzdem kommt sie mit.", "Trotzdem sie kommt mit.", "Trotzdem sie mitkommt."],
+                      why="*Trotzdem* ocupa el primer lugar: segundo va el verbo, y *mit*, al final."),
+                    q("Completá: *Es ist kalt. Wir gehen ___ schwimmen.*", "trotzdem", ["trotzdem", "obwohl", "trotz"],
+                      why="Es un adverbio, va adentro de la oración: *trotzdem*. *trotz* pide un sustantivo, y *obwohl*, otra oración."),
                 ],
             },
             {
@@ -91,8 +95,10 @@ WEEK = {
                 "warn": "*trotz* va con **sustantivo**, nunca con una oración: «*trotz es regnet*» está mal. Y *obwohl* necesita verbo: «*obwohl des Regens*» tampoco existe.",
                 "more": ["En el habla vas a oír *trotz dem Regen* (con dativo). Por escrito, usá el genitivo: *trotz des Regens*."],
                 "q": [
-                    q("Completá: *___ der Kritik hält die Regierung an dem Plan fest.*", "Trotz", ["Trotz", "Trotzdem", "Obwohl"]),
-                    q("Completá: *___ die Kritik groß ist, hält die Regierung an dem Plan fest.*", "Obwohl", ["Obwohl", "Trotz", "Trotzdem"]),
+                    q("Completá: *___ der Kritik hält die Regierung an dem Plan fest.*", "Trotz", ["Trotz", "Trotzdem", "Obwohl"],
+                      why="*der Kritik* es un sustantivo: *trotz*. *obwohl* necesita un verbo al final."),
+                    q("Completá: *___ die Kritik groß ist, hält die Regierung an dem Plan fest.*", "Obwohl", ["Obwohl", "Trotz", "Trotzdem"],
+                      why="La oración termina en su verbo, *ist*: la abre *obwohl*. *trotz* va con un sustantivo."),
                 ],
             },
             {
@@ -105,8 +111,10 @@ WEEK = {
                 ]},
                 "warn": "Mirá hacia dónde apunta: después de *weil* va **la causa**; después de *deshalb*, **el efecto**. «*Ich lerne Deutsch, deshalb ich will in Wien arbeiten*» tiene dos errores: la lógica al revés y el orden. Bien: *Ich will in Wien arbeiten, deshalb lerne ich Deutsch.*",
                 "q": [
-                    q("Completá: *Er ist krank, ___ bleibt er zu Hause.*", "deshalb", ["deshalb", "weil", "obwohl"]),
-                    q("Completá: *Er bleibt zu Hause, ___ er krank ist.*", "weil", ["weil", "deshalb", "denn"]),
+                    q("Completá: *Er ist krank, ___ bleibt er zu Hause.*", "deshalb", ["deshalb", "weil", "obwohl"],
+                      why="Estar enfermo es la causa; detrás viene la consecuencia, con el verbo enseguida: *deshalb*."),
+                    q("Completá: *Er bleibt zu Hause, ___ er krank ist.*", "weil", ["weil", "deshalb", "denn"],
+                      why="Acá viene la causa y el verbo cierra: *weil*. *denn* también es «porque», pero no mueve el verbo."),
                 ],
             },
             {
@@ -121,7 +129,8 @@ WEEK = {
                 "warn": "«Tan … que» es *so … dass*, no «*zu … dass*» ni «*sehr … dass*». *zu* significa «demasiado» y va con *um … zu*: *Er ist zu müde, um zu arbeiten.*",
                 "q": [
                     q("Completá: *Der Kurs war ___ voll, dass viele warten mussten.*", "so", ["so", "zu", "sehr"]),
-                    q("Completá: *Es regnete, sodass das Fest ___.*", "ausfiel", ["ausfiel", "fiel aus", "ausfallen"]),
+                    q("Completá: *Es regnete, sodass das Fest ___.*", "ausfiel", ["ausfiel", "fiel aus", "ausfallen"],
+                      why="*sodass* manda el verbo al final y el separable se junta: *ausfiel*."),
                 ],
             },
             {
@@ -157,8 +166,10 @@ WEEK = {
                 "warn": "*denn* y *weil* significan casi lo mismo, pero el orden no: *denn er ist krank* / *weil er krank ist*. Y *aber* no cuenta, *trotzdem* sí: *…, aber er kommt trotzdem* / *…, trotzdem kommt er*.",
                 "tip": "Prueba rápida: ¿podés mover la palabra al medio de la oración (*Er bleibt deshalb zu Hause*)? Entonces es un adverbio y el verbo va detrás de ella cuando la ponés primero.",
                 "q": [
-                    q("¿Cuál es correcta?", "…, denn er ist krank.", ["…, denn er ist krank.", "…, denn ist er krank.", "…, denn er krank ist."]),
-                    q("¿Qué tipo de conector es *trotzdem*?", "un adverbio", ["un adverbio", "un subordinante", "de posición 0"]),
+                    q("¿Cuál es correcta?", "…, denn er ist krank.", ["…, denn er ist krank.", "…, denn ist er krank.", "…, denn er krank ist."],
+                      why="*denn* no ocupa lugar: sigue una oración común, *er ist krank*. Con *weil*, sí, *ist* al final."),
+                    q("¿Qué tipo de conector es *trotzdem*?", "un adverbio", ["un adverbio", "un subordinante", "de posición 0"],
+                      why="Ocupa el primer lugar y el verbo le sigue: *trotzdem kommt er*. Un subordinante lo mandaría al final."),
                 ],
             },
             {
@@ -174,7 +185,8 @@ WEEK = {
                 "warn": "En un texto argumentativo no repitas *aber* y *weil* en cada frase: alternalos con *trotzdem, obwohl, deshalb, folglich*. Pero ojo con el verbo cada vez que cambiás de tipo de conector.",
                 "q": [
                     q("Completá: *Viele sprechen gut Deutsch. ___ finden sie keine Arbeit.*", "Trotzdem", ["Trotzdem", "Deshalb", "Obwohl"]),
-                    q("Completá: *Das Viertel ist vielfältig, deshalb ___ es viele Feste.*", "gibt", ["gibt", "es gibt", "geben"]),
+                    q("Completá: *Das Viertel ist vielfältig, deshalb ___ es viele Feste.*", "gibt", ["gibt", "es gibt", "geben"],
+                      why="*deshalb* ocupa el primer lugar: sigue el verbo, y el *es* ya está escrito detrás."),
                 ],
             },
             {
@@ -195,9 +207,12 @@ WEEK = {
                 "warn": "El gerundio no se traduce con un participio: «Ich lerne hörend» no se dice; es *Ich lerne, **indem** ich zuhöre* (o *durch Zuhören*). Con «sin» o «en vez de» + infinitivo, no te olvides el *zu*: *ohne **zu** fragen*, nunca «ohne fragen». Y el subjuntivo castellano («sin que nadie lo viera») va en indicativo: *ohne dass ihn jemand **sah***.",
                 "tip": "¿El gerundio responde a *Wie?* (¿cómo?, ¿de qué manera?) → *indem*. Si es «mientras» («Caminando por la calle, vi a Ana»), no es *indem*: *Als ich durch die Straße ging, …*",
                 "q": [
-                    q("«Se aprende practicando.»", "Man lernt, indem man übt.", ["Man lernt, indem man übt.", "Man lernt übend.", "Man lernt, indem übt man."]),
-                    q("«Se fue sin pagar.»", "Er ging, ohne zu bezahlen.", ["Er ging, ohne zu bezahlen.", "Er ging, ohne bezahlen.", "Er ging, ohne dass bezahlen."]),
-                    q("«Lo hizo sin que yo lo supiera.»", "Er hat es gemacht, ohne dass ich es wusste.", ["Er hat es gemacht, ohne dass ich es wusste.", "Er hat es gemacht, ohne es zu wissen.", "Er hat es gemacht, ohne dass ich es wüsste zu."]),
+                    q("«Se aprende practicando.»", "Man lernt, indem man übt.", ["Man lernt, indem man übt.", "Man lernt übend.", "Man lernt, indem übt man."],
+                      why="*indem* dice cómo, y manda el verbo al final. El participio en *-d* no traduce este gerundio."),
+                    q("«Se fue sin pagar.»", "Er ging, ohne zu bezahlen.", ["Er ging, ohne zu bezahlen.", "Er ging, ohne bezahlen.", "Er ging, ohne dass bezahlen."],
+                      why="Es el mismo el que se va y el que no paga: *ohne … zu*. Sin el *zu* no se puede."),
+                    q("«Lo hizo sin que yo lo supiera.»", "Er hat es gemacht, ohne dass ich es wusste.", ["Er hat es gemacht, ohne dass ich es wusste.", "Er hat es gemacht, ohne es zu wissen.", "Er hat es gemacht, ohne dass ich es wüsste zu."],
+                      why="Lo hizo él y no lo sabía yo: con dos sujetos va *ohne dass*. *ohne es zu wissen* sería «sin saberlo él»."),
                 ],
             },
         ],

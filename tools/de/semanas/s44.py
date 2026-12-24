@@ -102,7 +102,8 @@ WEEK = {
                 "warn": "*die Daumen drücken* lleva dativo para la persona: *Ich drücke* ***dir*** *die Daumen*. Y *zudrücken* es separable: *Ich drücke ein Auge zu*.",
                 "tip": "*Ich kreuze die Finger* se entiende, pero suena a traducción del inglés. Lo natural es *die Daumen drücken* (y el gesto es el puño cerrado con el pulgar adentro).",
                 "q": [
-                    q("Tu amiga tiene una entrevista mañana. Le decís…", "Ich drücke dir die Daumen!", ["Ich drücke dir die Daumen!", "Ich habe die Nase voll!", "Ich drücke ein Auge zu!"]),
+                    q("Tu amiga tiene una entrevista mañana. Le decís…", "Ich drücke dir die Daumen!", ["Ich drücke dir die Daumen!", "Ich habe die Nase voll!", "Ich drücke ein Auge zu!"],
+                      why="*die Daumen drücken*, apretar los pulgares, es «cruzar los dedos» por alguien."),
                     q("*die Nase voll haben* significa…", "estar harto", ["estar harto", "estar resfriado", "ser curioso"]),
                 ],
             },
@@ -165,7 +166,8 @@ WEEK = {
                 "warn": "No traduzcas los nuestros palabra por palabra. «Estar en la luna» no es *auf dem Mond sein*: se dice *mit den Gedanken woanders sein*. Y ojo: *hinter dem Mond leben* existe, pero significa «vivir desactualizado».",
                 "tip": "Anotá cada modismo con su caso: *jemandem* (dativo) o *jemanden* (acusativo). Así sabés si va *mir* o *mich*.",
                 "q": [
-                    q("Completá: *Wir ___ euch die Daumen.*", "drücken", ["drücken", "drückt", "drücke"]),
+                    q("Completá: *Wir ___ euch die Daumen.*", "drücken", ["drücken", "drückt", "drücke"],
+                      why="El verbo del modismo se conjuga como siempre: *wir drücken*."),
                     q("«Estoy en la luna» se dice…", "Ich bin mit den Gedanken woanders.", ["Ich bin mit den Gedanken woanders.", "Ich bin auf dem Mond.", "Ich lebe hinter dem Mond."]),
                 ],
             },
@@ -208,7 +210,8 @@ WEEK = {
                 "tip": "Para sonar natural sin riesgo: *Ich drücke dir die Daumen* y *Schwein gehabt!* sirven en casi cualquier contexto informal.",
                 "q": [
                     q("En un mail formal, en vez de *Das ist mir Wurst*, escribís…", "Das ist mir gleichgültig.", ["Das ist mir gleichgültig.", "Das ist mir Käse.", "Das ist nicht mein Bier."]),
-                    q("*Ich glaub, mein Schwein pfeift!* expresa…", "asombro", ["asombro", "suerte", "tristeza"]),
+                    q("*Ich glaub, mein Schwein pfeift!* expresa…", "asombro", ["asombro", "suerte", "tristeza"],
+                      why="Es una exclamación de sorpresa: «¡no lo puedo creer!». La suerte es *Schwein haben*."),
                 ],
             },
             {
@@ -227,8 +230,10 @@ WEEK = {
                 "warn": "«El que…» al principio no es «Der, der…»: lo natural es *Wer zuletzt lacht, …*. El castellano pone subjuntivo («el que **tenga** preguntas»); el alemán, indicativo: *Wer Fragen **hat***. Y si los casos no coinciden, el pronombre que retoma es obligatorio: *Wem das nicht gefällt, **der** kann gehen* (*wem* es dativo, *der* nominativo).",
                 "tip": "Si *wer* y la principal piden el mismo caso (nominativo/nominativo), el *der* se puede omitir: *Wer zuletzt lacht, (der) lacht am besten.*",
                 "q": [
-                    q("«El que ríe último ríe mejor.»", "Wer zuletzt lacht, lacht am besten.", ["Wer zuletzt lacht, lacht am besten.", "Der zuletzt lacht, lacht am besten.", "Wer lacht zuletzt, lacht am besten."]),
-                    q("Completá: *___ das nicht passt, der kann ja gehen.*", "Wem", ["Wem", "Wer", "Wen"]),
+                    q("«El que ríe último ríe mejor.»", "Wer zuletzt lacht, lacht am besten.", ["Wer zuletzt lacht, lacht am besten.", "Der zuletzt lacht, lacht am besten.", "Wer lacht zuletzt, lacht am besten."],
+                      why="«El que», en general, es *wer*, y el verbo va al final: *wer zuletzt lacht*."),
+                    q("Completá: *___ das nicht passt, der kann ja gehen.*", "Wem", ["Wem", "Wer", "Wen"],
+                      why="*passen* pide dativo: «a quien no le guste», *wem*. Después *der*, porque ahí es el sujeto."),
                 ],
             },
         ],
@@ -282,7 +287,7 @@ WEEK = {
         ch(1, "Elegí el participio.", "Mit dieser Bemerkung hast du den Nagel auf den Kopf ___.", "getroffen", ["getroffen", "geschlagen", "gefunden"], "*den Nagel auf den Kopf treffen* = dar en el clavo."),
         ch(1, "Elegí la palabra.", "Red nicht um den heißen ___ herum!", "Brei", ["Brei", "Busch", "Stein"], "*um den heißen Brei herumreden* = andar con vueltas."),
         ch(1, "Elegí la palabra.", "Du willst mich doch auf den ___ nehmen!", "Arm", ["Arm", "Kopf", "Keks"], "*jemanden auf den Arm nehmen* = tomarle el pelo."),
-        ch(1, "Elegí la continuación correcta.", "Gestern …", "bin ich total ins Fettnäpfchen getreten.", ["bin ich total ins Fettnäpfchen getreten.", "habe ich total ins Fettnäpfchen getreten.", "bin ich total ins Fettnäpfchen getrittet."], "*treten* con dirección: Perfekt con *sein*; participio *getreten*."),
+        ch(1, "Elegí la continuación correcta.", "Gestern …", "bin ich total ins Fettnäpfchen getreten.", ["bin ich total ins Fettnäpfchen getreten.", "habe ich total ins Fettnäpfchen getreten.", "bin ich total im Fettnäpfchen getreten."], "*treten* con dirección: Perfekt con *sein*; participio *getreten*."),
         cz(1, "Escribí el participio («me cayó la ficha»).", "Ach so! Jetzt ist der Groschen ___.", "gefallen", note="*Der Groschen ist gefallen* = por fin entendí."),
         cz(1, "Escribí la palabra («no caigo»).", "Sorry, ich stehe gerade auf dem ___.", "Schlauch", note="*auf dem Schlauch stehen*. " + MAY),
         cz(1, "Escribí la palabra («no exageremos»).", "Wir sollten die Kirche im ___ lassen.", "Dorf", note="*die Kirche im Dorf lassen* = no exagerar. " + MAY),
