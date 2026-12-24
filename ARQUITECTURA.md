@@ -825,3 +825,41 @@ Nace de la auditoría jugada (`auditorias/2026-12-exigencia.md`).
   en `auditorias/2026-12-jugando/`. Lo que sigue, en `auditorias/TRASPASO.md`.
 - Controles: `tools/lib/check_expediente.js`, `tools/lib/test_expediente.js` y
   `tools/lib/test_segunda_vez.js` (la regla tapada no muestra la respuesta).
+
+## 4.4 · Todo dice lo mismo (diciembre de 2026)
+
+La lección es la regla; todo lo demás apunta a ella y no la contradice.
+
+- **La lupa** (`tools/audit/reglas.js`, sobre `tools/lib/dichos.js` y
+  `tools/lib/coherencia.js`): junta todo lo que la app afirma de una forma, venga de
+  donde venga (lección, chequeo, ejercicio, duelo, «Entender la gramática», ficha,
+  lectura, calco). `node tools/audit/reglas.js de "seit|vor"`, `--bloque S B`,
+  `--choques` (lo que un lado da por bueno y otro por malo), `--rechazos` (una
+  respuesta buena que otro ejercicio no acepta), `--parecidos`.
+- **La lección de cada cosa suelta** (`docs/lang/<código>/apoyo_data.js`,
+  `docs/js/apoyo.js`): cada duelo, par de «La misma frase», tema de «Entender la
+  gramática», calco y cadena dice de qué bloque de qué lección sale. De ahí salen
+  «¿Por qué?» y «📖 La regla».
+- **Qué era lo que tocaste** (`Devolucion.queEs`): al fallar eligiendo, además de por qué
+  va la buena, qué es la otra: «*hätte*: Konjunktiv II, con *ich* o *er/sie/es*»,
+  «*seit*: desde, desde hace».
+- **Tocar una palabra** también en alemán y griego (`data/toque.json`, lo arma
+  `tools/lib/build_glosario_curso.js`; lo que falte o esté mal, en
+  `tools/<código>/glosario_curso.txt`). Antes de contestar no muestra el artículo ni
+  la forma que se pide.
+- **La corrección** compara con la respuesta aceptada más parecida a lo escrito
+  (`Devolucion.target`), y en alemán y griego da una pista y un segundo intento, como
+  ya hacían italiano y portugués.
+- **Elegir, en la oración**: una traducción para elegir es la oración con un hueco, no
+  cuatro oraciones iguales (`Rivales.hueco`).
+- **La lectura de la semana** es una sola (`lecturaDe`: ideas, cultura, historia y
+  después lo cotidiano) y la primera vez se lee eligiendo.
+- **Los casos** siguen: lo leído mal vuelve en el repaso con su papel, y están en los
+  hilos con las lecturas.
+- **El debate por escrito** corrige sin clave de IA en italiano y portugués.
+- Controles nuevos, todos en `npm test`: `test_coherencia.js`, `test_apoyo.js`,
+  `test_norma43.py`, `test_tablas.js`, `test_pista.js`, `test_toque.js` y
+  `test_quees.js`. Lo revisado a mano y dado por bueno está, con su porqué, en
+  `tools/lib/coherencia_vistos/` y `tools/lib/evidentes/`.
+- `npm run test:rapido` (`tools/lib/correr.js`) corre todo en paralelo;
+  `npm run test:rapido -- de` corre lo que nombra al alemán.
