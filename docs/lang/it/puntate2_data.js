@@ -44,7 +44,7 @@
         ],
         vf: [
           ["L'auto è nera ed elegante.", "vero"],
-          ["I tre uomini restano sempre dentro l'auto.", "falso"],
+          ["I tre uomini restano sempre dentro l'auto.", "falso", "Ci sono anche tre uomini a piedi: vanno su e giù per la strada"],
           ["Ester e Domenico hanno due figli.", "non si dice"]
         ],
         hunt: { label: "Tocá las palabras que abren las preguntas (chi, perché, dove…)", targets: ["perché", "chi", "che", "cosa", "dove", "quale"] },
@@ -68,7 +68,7 @@
         ],
         vf: [
           ["Matteotti parla per oltre un'ora.", "vero"],
-          ["Per il presidente, Matteotti deve gridare.", "falso"],
+          ["Per il presidente, Matteotti deve gridare.", "falso", "Può continuare, dice il presidente, «ma prudentemente»"],
           ["Velia ascolta il discorso alla Camera.", "non si dice"]
         ],
         hunt: { label: "Tocá las palabras que abren las preguntas (chi, che, come…)", targets: ["chi", "come", "che", "cosa"], skip: ["che vota", "cosa enorme"] },
@@ -92,7 +92,7 @@
         ],
         vf: [
           ["Giacomo ha una busta bianca.", "vero"],
-          ["Il carabiniere va con Giacomo fino al fiume.", "falso"],
+          ["Il carabiniere va con Giacomo fino al fiume.", "falso", "va verso il fiume, a piedi, da solo"],
           ["Il cappello di Giacomo è nuovo.", "non si dice"]
         ],
         hunt: { label: "Tocá las preposiciones a, da, in (solas, sin artículo pegado)", targets: ["a", "da", "in"], neutral: ["dalla", "alla", "all'angolo", "dall'auto"] },
@@ -117,7 +117,7 @@
         ],
         vf: [
           ["Velia aspetta sul balcone fino alla mattina.", "vero"],
-          ["Le due lettere di Velia sono per la polizia.", "falso"],
+          ["Le due lettere di Velia sono per la polizia.", "falso", "Tutte e due sono per Giacomo"],
           ["Il giardino del piano di sopra è di un medico.", "non si dice"]
         ],
         hunt: { label: "Tocá las preposiciones con artículo pegado (alla, dal, sul…)", targets: ["sul", "alle", "dal", "del", "alla", "al", "nel"], neutral: ["dei"] },
@@ -142,7 +142,7 @@
         ],
         vf: [
           ["Giacomo lotta contro gli uomini.", "vero"],
-          ["Il numero dei portieri è diverso dal numero dell'avvocato.", "falso"],
+          ["Il numero dei portieri è diverso dal numero dell'avvocato.", "falso", "Lo leggono sul calendario: è uguale"],
           ["Amilcare va a scuola in via Pisanelli.", "non si dice"]
         ],
         hunt: { label: "Tocá los pronombres lo, li, gli, la (los que reemplazan a alguien o algo)", targets: ["li", "lo", "gli", "la"], skip: ["la polizia", "la sua", "la sera"] },
@@ -167,7 +167,7 @@
         ],
         vf: [
           ["Il colloquio di Velia con Mussolini è breve.", "vero"],
-          ["Velia torna a casa con la macchina del governo.", "falso"],
+          ["Velia torna a casa con la macchina del governo.", "falso", "Velia non la vuole e prende un taxi"],
           ["Mussolini scrive una lettera ai figli di Velia.", "non si dice"]
         ],
         hunt: { label: "Tocá los pronombres de objeto (la, lo, gli, le y los pegados al infinitivo)", targets: ["la", "lo", "gli", "le", "portarla"], skip: ["la mattina"], neutral: ["lei", "lui"] },
@@ -191,7 +191,7 @@
         ],
         vf: [
           ["Dumini è salito sul treno, ma non è partito per Milano.", "vero"],
-          ["La polizia ha portato Rossi in carcere con la forza.", "falso"],
+          ["La polizia ha portato Rossi in carcere con la forza.", "falso", "Il 22 giugno è andato da solo al carcere"],
           ["La madre di Dumini è andata alla stazione.", "non si dice"]
         ],
         hunt: { label: "Tocá los participios del passato prossimo", targets: ["salito", "visto", "sceso", "fermato", "trovato", "preso", "andato", "fatto", "venuta", "mandato", "capito", "scritto"], neutral: ["nata"] },
@@ -215,7 +215,7 @@
         ],
         vf: [
           ["I fiori sono tornati ogni giorno.", "vero"],
-          ["Il 27 giugno i deputati dell'opposizione sono tornati in aula.", "falso"],
+          ["Il 27 giugno i deputati dell'opposizione sono tornati in aula.", "falso", "Non entrano più in aula"],
           ["Ester ha portato un garofano sul Lungotevere.", "non si dice"]
         ],
         hunt: { label: "Tocá los participios que van con essere (arrivati, tornati…)", targets: ["arrivati", "tornati", "rimaste", "uscito", "andato"] },
@@ -239,7 +239,7 @@
         ],
         vf: [
           ["Gli amici di Velia si fermano lontano da lei.", "vero"],
-          ["Benedetto Croce vota contro il governo.", "falso"],
+          ["Benedetto Croce vota contro il governo.", "falso", "c'è anche il sì del filosofo Benedetto Croce"],
           ["L'operaio si mette la giacca.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos reflexivos (el verbo, sin el si) y el imperativo", targets: ["muove", "moltiplicano", "cercate", "mettono", "mette", "fermano", "ferma"], skip: ["mette la"] },
@@ -264,7 +264,7 @@
         ],
         vf: [
           ["Il cane Trapani si agita nel bosco.", "vero"],
-          ["I giudici riescono a provare i loro sospetti.", "falso"],
+          ["I giudici riescono a provare i loro sospetti.", "falso", "non riescono a provarlo"],
           ["Caratelli conosce Giacomo da molti anni.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos reflexivos (sin el si) y los imperativos", targets: ["agita", "ferma", "aspetta", "partire", "decide"] },
@@ -288,7 +288,7 @@
         ],
         vf: [
           ["Mille operai sono arrivati in bicicletta.", "vero"],
-          ["Velia ha chiesto una carrozza speciale.", "falso"],
+          ["Velia ha chiesto una carrozza speciale.", "falso", "Niente carrozze speciali, niente favori"],
           ["Turati ha parlato al cimitero di Fratta.", "non si dice"]
         ],
         hunt: { label: "Tocá los participios del passato prossimo", targets: ["scritto", "partito", "salita", "arrivata", "circondato", "preso", "portata", "venute", "arrivati", "chiuso", "saltato", "gridato", "risposto"], neutral: ["nascosto"] },
@@ -314,7 +314,7 @@
         ],
         vf: [
           ["In carcere a Dumini non manca niente.", "vero"],
-          ["Il giudice crede alla storia di Dumini.", "falso"],
+          ["Il giudice crede alla storia di Dumini.", "falso", "Ai due magistrati non è sembrata vera"],
           ["A Tancredi piace molto il mare.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos que funcionan como piacere (bastano, serve, manca…)", targets: ["bastano", "serve", "manca", "piaciuto", "sembrata", "restano"] },
@@ -339,7 +339,7 @@
         ],
         vf: [
           ["Donati dirigeva un giornale cattolico.", "vero"],
-          ["I senatori hanno restituito le carte in pochi giorni.", "falso"],
+          ["I senatori hanno restituito le carte in pochi giorni.", "falso", "Passavano i mesi, e i segreti dell'inchiesta non erano più segreti"],
           ["Donati conosceva Velia da bambino.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos en imperfetto", targets: ["dirigeva", "era", "aveva", "volevano", "aiutava", "diceva", "nascondeva", "voleva", "poteva", "aspettava", "leggevano", "dovevano", "passavano", "erano", "veniva", "c'erano", "lavorava", "parlava"] },
@@ -365,7 +365,7 @@
         ],
         vf: [
           ["Alcuni fascisti avevano restituito la tessera.", "vero"],
-          ["Il 3 gennaio tutti i deputati dell'opposizione si sono seduti in aula.", "falso"],
+          ["Il 3 gennaio tutti i deputati dell'opposizione si sono seduti in aula.", "falso", "Molti posti erano vuoti"],
           ["Rossi ha passato il Natale con Dumini.", "non si dice"]
         ],
         hunt: { label: "Tocá los participios de los verbos con si (si è alzato, si erano seduti…)", targets: ["mossa", "chiesti", "allontanati", "riempita", "fatto", "presentati", "seduti", "alzato", "fermato"], skip: ["fatto una"] },
@@ -390,7 +390,7 @@
         ],
         vf: [
           ["Secondo Mussolini, la Ceka non esisteva.", "vero"],
-          ["Mussolini ha detto: «Ho dato io l'ordine».", "falso"],
+          ["Mussolini ha detto: «Ho dato io l'ordine».", "falso", "Mussolini non ha detto «ho dato io l'ordine»"],
           ["Velia ha ascoltato il discorso alla radio.", "non si dice"]
         ],
         hunt: { label: "Tocá los indefinidos (nessuno, tutti, qualche, ognuno…)", targets: ["nessuno", "tutti", "tutto", "ognuno", "tutte", "qualsiasi", "molti", "troppi", "qualche", "qualcuno"], neutral: ["altra", "l'altra", "quanto"] },
@@ -415,7 +415,7 @@
         ],
         vf: [
           ["Tancredi non lavorava più con Del Giudice.", "vero"],
-          ["Del Giudice ha firmato la sentenza che voleva il regime.", "falso"],
+          ["Del Giudice ha firmato la sentenza che voleva il regime.", "falso", "Mai, ha risposto Del Giudice"],
           ["A Catania Del Giudice non conosceva nessuno.", "non si dice"]
         ],
         hunt: { label: "Tocá las palabras negativas que acompañan a non, y mica (niente, più, né…)", targets: ["niente", "più", "mai", "né", "neanche", "nessuno", "mica", "nessun"], neutral: ["non"] },
@@ -441,7 +441,7 @@
         ],
         vf: [
           ["Renato ha riconosciuto Dumini.", "vero"],
-          ["Gli storici hanno trovato la busta bianca di Giacomo.", "falso"],
+          ["Gli storici hanno trovato la busta bianca di Giacomo.", "falso", "Della sua busta bianca non sappiamo più niente"],
           ["Farinacci ha pagato la toga con i suoi soldi.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos en condizionale", targets: ["sarebbe", "vorrebbe", "preferirebbe", "riconoscerebbe", "servirebbe", "potrebbe", "avrebbe"] },
@@ -466,7 +466,7 @@
         ],
         vf: [
           ["De Ritis portava i ragazzi allo stadio.", "vero"],
-          ["Velia ha scoperto subito il segreto di De Ritis.", "falso"],
+          ["Velia ha scoperto subito il segreto di De Ritis.", "falso", "Velia, a quanto sappiamo, non se n'è mai accorta"],
           ["De Ritis aveva una moglie francese.", "non si dice"]
         ],
         hunt: { label: "Tocá los pronombres combinados (glielo, gliene, se lo…)", targets: ["gliel'avevano", "gliel'ha", "gliene", "gliele", "glieli", "glielo", "se"], neutral: ["ne", "lo", "n'è"] },
@@ -492,7 +492,7 @@
         ],
         vf: [
           ["Un funzionario ha fatto togliere i fiori rossi.", "vero"],
-          ["Gli amici di Parigi hanno pagato i debiti di Velia.", "falso"],
+          ["Gli amici di Parigi hanno pagato i debiti di Velia.", "falso", "loro avevano pochi soldi, e lui lavorava per la polizia: è tornato a mani vuote"],
           ["Gian Carlo ha scritto una lettera a Mussolini.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos en congiuntivo presente", targets: ["faccia", "voglia", "speri", "accetti", "abbia", "possa", "finisca", "venga"] },
@@ -517,7 +517,7 @@
         ],
         vf: [
           ["Due figli di Giacomo sono entrati nell'assemblea.", "vero"],
-          ["Dumini è rimasto in carcere fino alla morte.", "falso"],
+          ["Dumini è rimasto in carcere fino alla morte.", "falso", "nel 1956 è libero"],
           ["Del Giudice ha votato per la repubblica.", "non si dice"]
         ],
         hunt: { label: "Tocá los verbos en congiuntivo, futuro y condizionale", targets: ["credano", "scriverà", "sia", "manchi", "resterà", "sapremmo", "dipenda"] },

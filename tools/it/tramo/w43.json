@@ -85,7 +85,8 @@
     "vf": [
       [
         "Secondo l'autore, uno studio finanziato da un'azienda è sempre falso.",
-        "falso"
+        "falso",
+        "Essere finanziati da un'azienda non rende automaticamente falsa una ricerca"
       ],
       [
         "Per l'autore, un singolo studio è un indizio e non una prova.",
@@ -97,7 +98,8 @@
       ],
       [
         "Secondo l'articolo, per giudicare uno studio bisogna essere esperti di statistica.",
-        "falso"
+        "falso",
+        "Non occorre saper calcolare le statistiche"
       ],
       [
         "L'autore attribuisce una parte di responsabilità anche ai giornalisti e alle università.",

@@ -43,7 +43,7 @@
       ],
       vf: [
         ["Plinio il Giovane ha diciassette anni.", "vero"],
-        ["Plinio il Vecchio torna a casa.", "falso"],
+        ["Plinio il Vecchio torna a casa.", "falso", "va verso il vulcano e non torna"],
         ["Plinio il Giovane ha un fratello.", "non si dice"]
       ],
       hunt: { label: "Tocá las formas de essere y avere", targets: ["è", "ha", "hanno", "abbiamo"] } },
@@ -65,7 +65,7 @@
       ],
       vf: [
         ["I Medici hanno una banca a Londra.", "vero"],
-        ["Cosimo de' Medici ha una corona.", "falso"],
+        ["Cosimo de' Medici ha una corona.", "falso", "Non ha una corona, ma ha amici in tutti i consigli della città"],
         ["Cosimo ha cinque figli.", "non si dice"]
       ],
       hunt: { label: "Tocá los sustantivos en plural en -i y en -e", targets: ["mercanti", "pittori", "banchieri", "banche", "papi", "uomini", "chiese", "palazzi"], neutral: ["medici", "tutti", "molte", "strade", "artigiani", "soldi", "principi", "amici", "consigli", "cose", "artisti", "architetti", "scultori", "opere", "milioni", "turisti"] } },
@@ -86,7 +86,7 @@
         ["¿Dónde está Dante cuando ganan sus enemigos?", ["en Roma, con el papa", "en Florencia, en su casa", "en Ravena, con un amigo"], "en Roma, con el papa"]
       ],
       vf: [
-        ["Dante è con i Neri.", "falso"],
+        ["Dante è con i Neri.", "falso", "Dante è con i Bianchi"],
         ["Nell'Inferno di Dante ci sono persone di Firenze.", "vero"],
         ["Dante ha tre figli.", "non si dice"]
       ],
@@ -110,7 +110,7 @@
       ],
       vf: [
         ["Machiavelli gioca a carte all'osteria.", "vero"],
-        ["Machiavelli è vivo quando il libro è pubblicato.", "falso"],
+        ["Machiavelli è vivo quando il libro è pubblicato.", "falso", "Il libro è pubblicato nel 1532, dopo la morte dell'autore"],
         ["Machiavelli ha molti figli.", "non si dice"]
       ],
       hunt: { label: "Tocá los adjetivos que concuerdan con su sustantivo", targets: ["intelligente", "piccola", "noioso", "belli", "eleganti", "grandi", "antichi", "breve", "scandaloso", "buon", "furbo", "vera", "ideale", "curioso", "ironico", "lungo", "famosa", "piccolo", "buono", "forte"] } },
@@ -132,7 +132,7 @@
       ],
       vf: [
         ["Beccaria scrive il libro a Milano.", "vero"],
-        ["Per Beccaria la tortura trova la verità.", "falso"],
+        ["Per Beccaria la tortura trova la verità.", "falso", "la tortura non trova la verità: premia i forti e punisce i deboli"],
         ["Beccaria parla con Voltaire a Parigi.", "non si dice"]
       ],
       hunt: { label: "Tocá los verbos regulares en presente (-are, -ere, -ire)", targets: ["discute", "scrive", "domanda", "usiamo", "resiste", "parla", "trova", "premia", "punisce", "conta", "viaggia", "abolisce"] } },
@@ -154,7 +154,7 @@
       ],
       vf: [
         ["Dopo il processo Galileo vive ad Arcetri.", "vero"],
-        ["Ad Arcetri Galileo non fa più niente.", "falso"],
+        ["Ad Arcetri Galileo non fa più niente.", "falso", "fa esperimenti e scrive un altro libro"],
         ["Galileo ha molti amici a Roma.", "non si dice"]
       ],
       hunt: { label: "Tocá los verbos irregulares y los modales", targets: ["sta", "dice", "vuole", "ha", "deve", "andare", "sa", "può", "va", "rimane", "fa", "è", "uscire"] } },
@@ -175,7 +175,7 @@
       ],
       vf: [
         ["La repubblica vince con due milioni di voti in più.", "vero"],
-        ["Il Sud vota in gran parte repubblica.", "falso"],
+        ["Il Sud vota in gran parte repubblica.", "falso", "il Sud in gran parte monarchia"],
         ["Umberto II ha due figli.", "non si dice"]
       ],
       hunt: { label: "Tocá las palabras de los números", targets: ["dodici", "milioni", "settecentomila", "dieci", "due", "vent'anni"] } },
@@ -197,7 +197,7 @@
       ],
       vf: [
         ["Per Bruno ogni stella è un sole.", "vero"],
-        ["Bruno cambia idea durante il processo.", "falso"],
+        ["Bruno cambia idea durante il processo.", "falso", "Bruno non cambia idea"],
         ["A Londra Bruno abita con la regina.", "non si dice"]
       ],
       hunt: { label: "Tocá las palabras para preguntar", targets: ["quanti", "chi", "perché", "che", "cosa"] } },
@@ -218,7 +218,7 @@
       ],
       vf: [
         ["Garibaldi è di Nizza.", "vero"],
-        ["Il re Francesco II aspetta Garibaldi a Napoli.", "falso"],
+        ["Il re Francesco II aspetta Garibaldi a Napoli.", "falso", "il re Francesco II è già a Gaeta"],
         ["Molti volontari sono studenti.", "non si dice"]
       ],
       hunt: { label: "Tocá las preposiciones a, in, da y las articuladas", targets: ["da", "a", "in", "ad", "del", "delle", "al", "nel"] } },
@@ -239,7 +239,7 @@
       ],
       vf: [
         ["I consoli restano al potere per un anno.", "vero"],
-        ["Il senato è fatto di uomini poveri.", "falso"],
+        ["Il senato è fatto di uomini poveri.", "falso", "trecento uomini di famiglie ricche"],
         ["I tribuni sono dieci.", "non si dice"]
       ],
       hunt: { label: "Tocá los pronombres de objeto directo", targets: ["lo", "li"] } },
@@ -262,7 +262,7 @@
       ],
       vf: [
         ["La prima Casa dei Bambini è a Roma.", "vero"],
-        ["Il fascismo ha aperto molte scuole Montessori.", "falso"],
+        ["Il fascismo ha aperto molte scuole Montessori.", "falso", "il fascismo ha chiuso le scuole Montessori"],
         ["A San Lorenzo ci sono cinquanta bambini.", "non si dice"]
       ],
       hunt: { label: "Tocá los participios del passato prossimo", targets: ["nata", "finito", "stata", "lavorato", "capito", "studiato", "cercato", "aperto", "trovato", "dato", "osservato", "andato", "chiuso", "partita", "morta"] } },
@@ -285,7 +285,7 @@
       ],
       vf: [
         ["Gramsci scrive in carcere.", "vero"],
-        ["In prigione Gramsci smette di scrivere.", "falso"],
+        ["In prigione Gramsci smette di scrivere.", "falso", "non si ferma: scrive migliaia di pagine"],
         ["L'Ordine Nuovo costa poco.", "non si dice"]
       ],
       hunt: { label: "Tocá los imperativos y los verbos reflexivos (con si)", targets: ["istruitevi", "agitatevi", "organizzatevi", "rivolge", "ammala", "ferma", "si"], skip: ["si tiene", "si leggono"] } },
@@ -307,7 +307,7 @@
       ],
       vf: [
         ["Nell'assemblea ci sono partiti diversi.", "vero"],
-        ["La Costituzione è entrata in vigore nel 1946.", "falso"],
+        ["La Costituzione è entrata in vigore nel 1946.", "falso", "il primo gennaio 1948 è entrata in vigore"],
         ["L'assemblea si riunisce a Milano.", "non si dice"]
       ],
       hunt: { label: "Tocá los participios del passato prossimo y los imperativos", targets: ["votato", "lavorato", "approvato", "entrata", "leggi", "ricordarle", "chiediti"] } }

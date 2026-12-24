@@ -91,7 +91,8 @@
     "vf": [
       [
         "Federica vive attualmente da sola in un monolocale.",
-        "falso"
+        "falso",
+        "oggi divide con altre due ragazze un trilocale in periferia"
       ],
       [
         "Il numero di alloggi turistici è più che triplicato in cinque anni.",
@@ -107,7 +108,8 @@
       ],
       [
         "Per sfrattare un inquilino moroso servono in media dodici mesi.",
-        "falso"
+        "falso",
+        "per sfrattarlo servono in media diciotto mesi"
       ]
     ],
     "hunt": {

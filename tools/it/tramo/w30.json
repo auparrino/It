@@ -47,10 +47,10 @@
     ],
     "vf": [
       ["La serie è composta da sei puntate.", "vero"],
-      ["Secondo la regista, la bugia ha un solo colpevole.", "falso"],
+      ["Secondo la regista, la bugia ha un solo colpevole.", "falso", "Ventura non cerca un colpevole unico"],
       ["Il ragazzo di Caserta è stato denunciato.", "non si dice"],
       ["Il giudizio complessivo dell'autrice è positivo.", "vero"],
-      ["Per l'autrice la quarta puntata è la meno riuscita.", "falso"]
+      ["Per l'autrice la quarta puntata è la meno riuscita.", "falso", "Nella quarta puntata, la più riuscita"]
     ],
     "hunt": {
       "label": "Tocá los verbos en congiuntivo imperfetto y trapassato",

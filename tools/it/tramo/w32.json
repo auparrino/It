@@ -51,10 +51,10 @@
     ],
     "vf": [
       ["Il nonno partì con l'indirizzo di un cugino.", "vero"],
-      ["La casa dei Mancuso esiste ancora.", "falso"],
+      ["La casa dei Mancuso esiste ancora.", "falso", "la casa dei Mancuso era crollata dopo un terremoto"],
       ["Il narratore è tornato a Pietrafonda l'estate successiva.", "non si dice"],
       ["Nunziata regala al narratore una fotografia.", "vero"],
-      ["Il narratore arriva in paese in primavera.", "falso"]
+      ["Il narratore arriva in paese in primavera.", "falso", "Arrivai a Pietrafonda un pomeriggio di ottobre"]
     ],
     "hunt": {
       "label": "Tocá los verbos que dependen de un verbo en pasado (congiuntivo imperfetto/trapassato y condizionale passato)",

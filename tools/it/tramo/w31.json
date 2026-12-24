@@ -44,9 +44,9 @@
     ],
     "vf": [
       ["Laura ha lavorato dodici anni come avvocata.", "vero"],
-      ["Il capo di Laura approvava la sua scelta.", "falso"],
+      ["Il capo di Laura approvava la sua scelta.", "falso", "Il mio capo mi ha detto che avrei rovinato una carriera brillante"],
       ["Oggi il caseificio ha alcuni dipendenti.", "non si dice"],
-      ["Laura ha aperto il caseificio insieme a dei soci.", "falso"],
+      ["Laura ha aperto il caseificio insieme a dei soci.", "falso", "Cominciare da sola è stato un errore"],
       ["A Laura manca lo stipendio di una volta.", "vero"]
     ],
     "hunt": {
