@@ -375,7 +375,7 @@ LESSONS = {
          "(después de hablarle), *grazie di averci aiutato*, *sono contento "
          "di essermi divertito*."},
 
- {"q": [{"prompt": "En un cartel del museo, a todos: «No tocar.»", "answer": "Non toccare", "options": ["Non toccare", "Non tocca", "Non toccate"], "why": "En un cartel la orden va en infinitivo, a nadie en particular: *non toccare*."}, {"prompt": "En el prospecto de un remedio: «Tomar después de comer.»", "stem": "___ dopo i pasti.", "answer": "Assumere", "options": ["Assumere", "Assuma", "Assumi"]}, {"prompt": "En una puerta de vidrio dice «Tirare». ¿Qué hacés?", "answer": "tirar de la puerta hacia vos", "options": ["tirar de la puerta hacia vos", "empujar la puerta", "tirar algo a la basura"], "why": "*Tirare* es traer hacia vos; empujar es *spingere*, y tirar a la basura, *buttare*."}],
+ {"q": [{"prompt": "En un cartel del museo, a todos: «No tocar.»", "answer": "Non toccare", "options": ["Non toccare", "Non tocca", "Non toccate"], "why": "En un cartel la orden va en infinitivo, a nadie en particular: *non toccare*."}, {"prompt": "En el prospecto de un remedio: «Tomar después de comer.»", "stem": "___ dopo i pasti.", "answer": "Assumere", "options": ["Assumere", "Assuma", "Assumi"], "why": "El prospecto no le habla a nadie en particular: infinitivo, *assumere*. *Assuma* sería a un *Lei*, cara a cara."}, {"prompt": "En una puerta de vidrio dice «Tirare». ¿Qué hacés?", "answer": "tirar de la puerta hacia vos", "options": ["tirar de la puerta hacia vos", "empujar la puerta", "tirar algo a la basura"], "why": "*Tirare* es traer hacia vos; empujar es *spingere*, y tirar a la basura, *buttare*."}],
   "h": "El infinitivo como orden impersonal",
   "r": "Instrucciones, recetas, carteles y prospectos dan la orden **en "
        "infinitivo**, a nadie en particular.",
@@ -1031,7 +1031,7 @@ LESSONS = {
   "tip": "Contando algo oral, el presente en el momento clave (*a un certo "
          "punto arriva lui…*) da viveza. En un texto, elegí un tiempo: no "
          "saltes de *nasce* a *morì*.",
-  "q": [{"prompt": "En una biografía: «Leopardi nasce a Recanati nel 1798.» ¿Por qué presente?", "answer": "Es el presente histórico de las biografías.", "options": ["Es el presente histórico de las biografías.", "Es un error: debería ir en passato remoto.", "Habla de algo que pasa hoy."]},
+  "q": [{"prompt": "En una biografía: «Leopardi nasce a Recanati nel 1798.» ¿Por qué presente?", "answer": "Es el presente histórico de las biografías.", "options": ["Es el presente histórico de las biografías.", "Es un error: debería ir en passato remoto.", "Habla de algo que pasa hoy."], "why": "Con una fecha pasada, *nasce* cuenta el pasado como si pasara ahora. *Nacque* también iría: no es un error, es estilo."},
         {"prompt": "En un diario: «Alle 7 il treno lasciava Milano; alle 7.10 deragliava.» ¿Qué cuenta el imperfetto?", "answer": "Hechos puntuales, contados como en una película.", "options": ["Hechos puntuales, contados como en una película.", "Algo que el tren hacía todos los días.", "Un pedido cortés."], "why": "Es el imperfetto de los diarios: cuenta lo que pasó una vez como si lo estuvieras viendo."}]},
 ]},
 

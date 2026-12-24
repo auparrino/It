@@ -950,7 +950,7 @@ LESSONS = {
  {"h": "Adelanto: el tema adelante, y un pronombre lo retoma",
   "q": [{"prompt": "Elegí la que va", "stem": "Il caffè ___ prendo amaro.", "answer": "lo", "options": ["lo", "ne", "ci"], "why": "*Il caffè* pasó adelante y *lo* lo retoma, como «el café lo tomo»."},
         {"prompt": "Elegí la que va", "stem": "Di pane ___ compro due chili.", "answer": "ne", "options": ["ne", "lo", "ci"], "why": "*Di pane* es una cantidad de algo: lo retoma *ne*."},
-        {"prompt": "¿Cuál está bien? «A Marco lo conozco bien.»", "answer": "Marco lo conosco bene.", "options": ["Marco lo conosco bene.", "A Marco lo conosco bene.", "Marco conosco bene."]}],
+        {"prompt": "¿Cuál está bien? «A Marco lo conozco bien.»", "answer": "Marco lo conosco bene.", "options": ["Marco lo conosco bene.", "A Marco lo conosco bene.", "Marco conosco bene."], "why": "*Conoscere* va sin *a*, también con el nombre adelante; y al nombre lo retoma *lo*. La «a» es del castellano."}],
   "r": "Lo que ya se nombró va **al principio**, y un pronombre lo retoma: "
        "*lo/la/li/le*, *ne* o *ci*.",
   "ex": [["*Il caffè lo* prendo amaro.", "El café lo tomo amargo."],

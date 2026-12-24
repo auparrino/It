@@ -874,8 +874,8 @@ LESSONS = {
   "tip": "Saber hacer algo es *sapere*: *so nuotare*, *sai guidare?* Poder "
          "(te dejan, estás en condiciones) es *potere*: *oggi non posso "
          "nuotare, ho la febbre*.",
-  "q": [{"prompt": "«No sé cocinar.»", "stem": "Non ___ cucinare.", "answer": "so", "options": ["so", "posso", "conosco"]},
-        {"prompt": "«Hoy no puedo salir: tengo que estudiar.»", "stem": "Oggi non ___ uscire: devo studiare.", "answer": "posso", "options": ["posso", "so", "conosco"]}],
+  "q": [{"prompt": "«No sé cocinar.»", "stem": "Non ___ cucinare.", "answer": "so", "options": ["so", "posso", "conosco"], "why": "Saber hacer algo es *sapere*: *so cucinare*. *Non posso cucinare* sería que algo te lo impide: no hay gas."},
+        {"prompt": "«Hoy no puedo salir: tengo que estudiar.»", "stem": "Oggi non ___ uscire: devo studiare.", "answer": "posso", "options": ["posso", "so", "conosco"], "why": "Salir sabés; hoy algo te lo impide: *posso*. *Non so uscire* sería que no sabés cómo se sale."}],
   "more": ["*fare* arma muchas frases hechas: *fare colazione* (desayunar), "
            "*fare la doccia* (ducharse), *fare la spesa* (hacer las compras), "
            "*fare una passeggiata* (dar un paseo), *fare la fila* (hacer "
@@ -1630,7 +1630,7 @@ LESSONS = {
   "tip": "Los largos en *-mente* van después: *ho parlato chiaramente*."},
 
  {"h": "Pronombre directo: el participio concuerda",
-  "q": [{"prompt": "Completá: «Las leí» (las cartas).", "stem": "Le ho ___.", "answer": "lette", "options": ["lette", "letto", "letti"]}, {"prompt": "¿Cuál está bien? «La vi» (a Anna).", "answer": "L'ho vista.", "options": ["L'ho vista.", "L'ho visto.", "La ho visto."], "why": "El pronombre va antes, y el participio lo copia: *la* → *vista*. Y *la ho* se escribe *l'ho*."}],
+  "q": [{"prompt": "Completá: «Las leí» (las cartas).", "stem": "Le ho ___.", "answer": "lette", "options": ["lette", "letto", "letti"], "why": "Con *le* delante, el participio la copia: *le* → *lette*, femenino plural. *Letti* iría con *li* (los libros)."}, {"prompt": "¿Cuál está bien? «La vi» (a Anna).", "answer": "L'ho vista.", "options": ["L'ho vista.", "L'ho visto.", "La ho visto."], "why": "El pronombre va antes, y el participio lo copia: *la* → *vista*. Y *la ho* se escribe *l'ho*."}],
   "r": "Con *lo, la, li, le* delante, el participio **concuerda** aunque el "
        "auxiliar sea *avere*. Con *mi, ti, ci, vi*, es opcional.",
   "ex": [["Ho visto Anna → *L'*ho vist*a*.", "Vi a Ana → La vi."],
