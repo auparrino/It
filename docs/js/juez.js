@@ -47,6 +47,7 @@
      Sin el curso leído, no se sabe: nada existe. */
   function existe(w) {
     var R = root.Rivales, D = root.Diagnosi;
+    if (w && R && R.leido && !R.leido() && root.Juez.curso) R.learn(root.Juez.curso);
     if (!w || w.length < 2 || !R || !R.leido || !R.leido()) return false;
     return R.real(w) || !!(D && D.knownWord && D.knownWord(w));
   }
@@ -294,7 +295,7 @@
     return out.join(" · ");
   }
 
-  var api = { dic: null, significa: significa, dos: dos, juzga: juzga, existe: existe, mensaje: mensaje, registro: registro, articulos: articulos, copia: copia };
+  var api = { dic: null, curso: null, significa: significa, dos: dos, juzga: juzga, existe: existe, mensaje: mensaje, registro: registro, articulos: articulos, copia: copia };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Juez = api;
 })(typeof window !== "undefined" ? window : globalThis);

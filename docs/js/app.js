@@ -4540,7 +4540,7 @@
     var hueco = sol && sol.querySelector(".sol-f b"), buena = hueco ? hueco.textContent : sol && it && it.type !== "listen" && !solEs(it) && !eleccion ? sol.textContent : "";
     var dif = q < 2 && it && String(given || "").trim() && !sinDiff ? Hoja.compara(given, buena || it.answer) : null;
     var mal = dif ? dif.mal : [], bien = dif ? dif.bien : q < 2 && it ? [it.answer] : [];
-    var gen = q < 2 && box.querySelector(".gen-note"), nota = box.querySelector(".note:not(.gen-note):not(.slip):not(.also)"), dg = q < 2 && box.querySelector(".diag:not(.far):not(.selfrepair) p:not(.capa)");
+    var gen = q < 2 && box.querySelector(".gen-note"), nota = box.querySelector(".note:not(.gen-note):not(.slip):not(.also):not(.luego):not(.trad)"), dg = q < 2 && box.querySelector(".diag:not(.far):not(.selfrepair) p:not(.capa)");
     var quees = q < 2 && box.querySelector(".diff .quees"), w1 = gen ? { el: trozo(gen, 0, gen.textContent.length), nivel: 3 } : fraseDe(nota, mal, bien), w2 = !gen && dg ? fraseDe(dg, [], []) : null, por = [];
     // (with a rule of the diagnosis, a note that names the mistake and not the answer is of something else: «*Non ho visto Lucia* también vale»)
     if (w1 && w1.nivel === 3 && (!w2 || Hoja.nombra(w1.el.textContent, bien)) || !dg && !quees) por = [w1];
@@ -5118,7 +5118,7 @@
          in the review. */
       if (round.items.length - clues(round.items.length) - round.n < REPASAR) {
         round.items.push(retryVersion(it, given || round.lastGiven));
-        relearn = '<div class="note">🔁 Al final de la ronda te la vuelvo a preguntar.</div>';
+        relearn = '<div class="note luego">🔁 Al final de la ronda te la vuelvo a preguntar.</div>';
       }
     }
     // «Ahora vos: una más» (unamas.js): after a mistake of a rule, one new
@@ -5175,7 +5175,7 @@
       '<div class="verdict">' + label +
         (gained ? ' <span class="xpgain">+' + gained + " xp</span>" : "") + "</div>" +
       (it.type === "hunt" ? "" : '<div class="sol">' + (it.frase || it.src === "lettura" || it.dir === "it-es" || it.type === "scopri" ? esc(sol) : solHtml(it, sol) || glossifyAny(sol)) + "</div>") +
-      (it.frase && it.type !== "listen" ? '<div class="note">' + esc(it.frase.es) + "</div>" : "") +
+      (it.frase && it.type !== "listen" ? '<div class="note trad">' + esc(it.frase.es) + "</div>" : "") +
       (it.type === "hunt" ? "" : soundHtml(sol, "div")) +
       (q < 2 ? genderNotice(claimGiven, sol) : "") +
       rp.top +
@@ -5183,7 +5183,7 @@
       (q < 2 && it.note && !it.options ? noteHtml + (extra || "") : (extra || "") + noteHtml) +
       (q < 2 && it.src === "lettura" ? evidenceHtml(it) : "") +
       rp.bottom +
-      (q === 2 && it.recogNote ? '<div class="note">' + esc(it.recogNote) + "</div>" : "") +
+      (q === 2 && it.recogNote ? '<div class="note luego">' + esc(it.recogNote) + "</div>" : "") +
       (it.hint && it.src === "dummies"
         ? '<div class="note">Consigna original: ' + esc(it.hint) + "</div>" : "") +
       (withDesglose ? desgloseHtml(tt, (verdict !== "giusto" && !explained) || it.type === "guess") : "") +
@@ -10189,7 +10189,9 @@
         if (genderRules()) genderRules().learn(course);
         if (window.Mapas) Mapas.install(course);
         itemMap = Drills.itemsById(course);
-        if (window.Rivales) Rivales.learn(course);   // the words that exist: what is a slip and what is another word (juez.js)
+        // the words that exist: what is a slip and what is another word (juez.js); after the first screen, it takes a while
+        Juez.curso = course;
+        setTimeout(function () { (window.requestIdleCallback || setTimeout)(function () { Rivales.learn(course); }); }, 1200);
         registerStories();
         // A course shorter than 52 weeks (German, under construction): never
         // open a week it does not have (an old placement test could).
