@@ -47,7 +47,7 @@ WEEK = {
                 "q": [
                     q("Completá: *Er tut so, als ob er krank ___.*", "wäre", ["wäre", "ist", "war"],
                       why="No está enfermo, lo hace creer: *wäre*. *ist* lo daría por cierto."),
-                    q("*als wenn* es…", "lo mismo que *als ob*", ["lo mismo que *als ob*", "«cuando»", "«aunque»"],
+                    q("*als wenn* es…", "lo mismo que als ob", ["lo mismo que als ob", "«cuando»", "«aunque»"],
                       why="*als wenn* también es «como si», menos usado. No tiene nada que ver con el *wenn* de «cuando»."),
                 ],
             },

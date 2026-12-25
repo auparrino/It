@@ -195,6 +195,9 @@
           H.sound(ok);
           if (ok) { setTimeout(function () { if (box.isConnected) step(k + 1); }, 650); return; }
           // missed: time to look at it (and at the text, above), and on with a tap
+          var ev = root.Letture && root.Letture.evidence(e, { id: e.id + ":" + k });
+          if (ev) { var pr = document.createElement("p"); pr.className = "pu-ev"; pr.innerHTML = "📄 El texto dice: " + lang("«" + ev + "»"); b.parentNode.parentNode.appendChild(pr); }
+          if (root.Explicame) { var ia = document.createElement("div"); ia.innerHTML = root.Explicame.boton({ id: e.id + ":" + k, prompt: "Comprensión de un texto. " + e.questions[k][0], stem: e.text, options: e.questions[k][1], answer: e.questions[k][2], given: b.dataset.puq, note: ev ? "El texto dice: " + ev : "" }); b.parentNode.parentNode.appendChild(ia); }
           var nx = document.createElement("button");
           nx.className = "btn"; nx.textContent = "Seguir"; nx.style.marginTop = "10px";
           nx.onclick = function () { step(k + 1); };

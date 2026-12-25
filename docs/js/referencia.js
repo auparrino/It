@@ -865,6 +865,7 @@
       why.innerHTML = (ok ? "<b>¡Bien!</b> " : "<b>Era la otra.</b> ") +
         (ex.good && ex.bad ? "Se dice <i class=\"it\">" + esc(ex.good) + "</i>, no <i class=\"it\">" + esc(ex.bad) + "</i>. " : ok ? "" : 'Va <i class="it">' + esc(ex.answer) + "</i>. ") +
         (ex.why ? esc(ex.why) : "") +
+        (ok || !root.Explicame ? "" : root.Explicame.boton({ id: "ref:" + (ex.stem || ex.answer), prompt: ex.stem ? "¿Qué forma va?" : "¿Cuál está bien?", stem: ex.stem || "", options: ex.options, answer: ex.answer, given: given, note: ex.why })) +
         '<div class="row"><button class="btn" id="refnext">' + (end ? "Terminar" : "Siguiente") + "</button></div>";
       if (why.scrollIntoView) why.scrollIntoView({ block: "nearest" });
     }

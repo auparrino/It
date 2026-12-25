@@ -206,7 +206,7 @@ WEEK = {
                       why="Para negar el verbo va *δεν* justo adelante; *όχι* es el «no» que se contesta solo."),
                     q("¿Qué significa *Πού είναι;*", "¿Dónde está?", ["¿Dónde está?", "¿Cómo está?", "¿Quién es?"],
                       why="*πού* es «dónde»; «cómo» es *πώς*."),
-                    q("¿Cómo se convierte *Είσαι εδώ.* en una pregunta?", "se cambia el punto por *;* y sube la voz", ["se cambia el punto por *;* y sube la voz", "se pone el verbo al final", "se agrega *δεν*"],
+                    q("¿Cómo se convierte *Είσαι εδώ.* en una pregunta?", "se cambia el punto por ; y sube la voz", ["se cambia el punto por ; y sube la voz", "se pone el verbo al final", "se agrega δεν"],
                       why="Las palabras quedan igual: cambian el signo y la voz. *Δεν* no pregunta, niega."),
                 ],
             },

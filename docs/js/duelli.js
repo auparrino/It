@@ -53,16 +53,17 @@
              prompt: root.Claves && root.Claves.porDuelo(d.id) ? root.Claves.porDuelo(d.id).pide : "Duelo · " + d.title, stem: x.s, options: shuffle([x.a, x.b]),
              answer: x.a, accept: [x.a], note: x.why, duel: d.id };
   }
+  function llana(t) { return String(t).toLowerCase(); }
   // «¿Qué te lo dijo?»: the cue among two other pieces of the sentence.
   function cueItem(d, k, rnd) {
     var x = d.items[k], full = filled(x), cue = x.cue.toLowerCase();
     var ans = x.a.toLowerCase().split(" ");
-    var toks = full.replace(/[.,;:!?]/g, "").split(/\s+/).filter(function (t) {
+    var toks = full.replace(/[.,;:!?«»"“”„…()]/g, "").split(/\s+/).filter(function (t) {
       var l = t.toLowerCase();
       return l.length >= 3 && cue.split(" ").indexOf(l) < 0 && ans.indexOf(l) < 0 && cue.indexOf(l) < 0 &&
         !(x.no || []).some(function (n) { return n.toLowerCase() === l; });
     });
-    var others = shuffle(toks, rnd).filter(function (t, i, a) { return a.indexOf(t) === i; }).slice(0, 2);
+    var others = shuffle(toks, rnd).filter(function (t, i, a) { return a.map(llana).indexOf(llana(t)) === i; }).slice(0, 2);
     if (others.length < 2) return null;
     return { id: "duel:" + d.id + ":" + k + ":cue", src: "duello", type: "choice", topic: "duello", nocard: true, cue: true,
              prompt: "¿Qué te lo dijo? Tocá la pista", stem: full, options: shuffle([x.cue].concat(others), rnd),

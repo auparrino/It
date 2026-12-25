@@ -1,6 +1,8 @@
 /* Fallar enseña si se dice por qué, en esa oración y no en general:
  *   - cada afirmación falsa de una lectura cita el trozo del texto que la desmiente;
- *   - cada pregunta de comprensión, el que la contesta (citas_data.js);
+ *     y cada verdadera, el que la dice (CITAS_VF, citas_data.js);
+ *   - cada pregunta de comprensión, también la de los textos reales, el que la contesta;
+ *   - cada hueco de un texto (cloze y C-test, porque_hueco.js) tiene su porqué;
  *   - cada oración de «Entender la gramática» tiene su porqué;
  *   - cada chequeo de lección, el suyo.
  *   node tools/lib/test_porque_propio.js [it|pt|de|el] */
@@ -12,7 +14,12 @@ function plano(s) { return String(s || "").replace(/\s+/g, " ").replace(/[’']/
   var x = pack(l), course = pack.data(l, "course.json");
   x.Letture.EPISODI.concat((x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
     var t = plano(typeof e.text === "string" ? e.text : JSON.stringify(e.text || e.dialog || ""));
-    (e.vf || []).forEach(function (a) {
+    (e.vf || []).forEach(function (a, i) {
+      if (/^(vero|verdadeiro|richtig|σωστό)$/i.test(a[1]) && !a[2]) {
+        var c = ((x.CITAS_VF || {})[e.id] || {})[i];
+        ok(c, l + " " + e.id + ": «" + a[0] + "» es verdadero y no dice dónde lo dice el texto (CITAS_VF)");
+        if (c) ok(t.indexOf(plano(c)) >= 0, l + " " + e.id + ": «" + c + "» no está así en el texto");
+      }
       if (!/^(fals[oa]|falsch|λάθος)$/i.test(a[1])) return;
       ok(a[2], l + " " + e.id + ": «" + a[0] + "» es falso y no dice qué dice el texto");
       if (a[2]) ok(a[2].split(/\s*…\s*/).every(function (p) { return t.indexOf(plano(p)) >= 0; }), l + " " + e.id + ": «" + a[2] + "» no está así en el texto");
@@ -20,12 +27,31 @@ function plano(s) { return String(s || "").replace(/\s+/g, " ").replace(/[’']/
   });
   // the questions of comprehension: the piece of the text that answers each (citas_data.js)
   var citas = x.CITAS_DATA || {}, vacias = 0, preg = 0;
-  x.Letture.EPISODI.concat((x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
+  x.Letture.EPISODI.concat((x.Reale || {}).DATA || [], (x.PUNTATE_DATA || {}).episodes || [], (x.PUNTATE2_DATA || {}).episodes || []).forEach(function (e) {
     var q = e.questions || [], c = citas[e.id], t = plano(e.text); if (!q.length) return;
     ok(c && c.length === q.length, l + " " + e.id + ": " + q.length + " preguntas y " + (c || []).length + " citas (docs/lang/" + l + "/citas_data.js)");
     (c || []).forEach(function (f, i) { preg++; if (!f) vacias++; else ok(t.indexOf(plano(f)) >= 0, l + " " + e.id + ", pregunta " + i + ": «" + f + "» no está así en el texto"); });
   });
   ok(vacias <= preg / 15, l + ": " + vacias + " preguntas de " + preg + " sin cita");
+  // the gaps of a text: each one with its why, whatever was written
+  if (x.PorqueHueco && x.ESCRITOS_DATA) {
+    var G = pack.data(l, "glossario.json");
+    x.Escritos.allSources({ unlocked: 52, read: {} }).forEach(function (s) {
+      var b = x.CTest.build(s.text, "cloze", x.CTest.level(s.week).cloze);
+      b.gaps.forEach(function (g, k) {
+        ["", "di", "de", "ma", "mas", "nella", "na"].forEach(function (puesto) {
+          if (puesto === g.answer.toLowerCase()) return;
+          var t = x.PorqueHueco.dice(g, puesto, "", "Roma", { dic: G });
+          ok(t && !/undefined|null/.test(t), l + " " + s.id + ": el hueco «" + g.answer + "» no dice por qué («" + puesto + "»)");
+          ok(x.PorqueHueco.pista(g, puesto), l + " " + s.id + ": «" + g.answer + "» sin pista");
+        });
+      });
+    });
+  }
+  // what is read raw, without marks: a stem, an option, a meaning
+  var crudo = function (t, d) { ok(!/\*[^\s*][^*]*\*/.test(String(t || "")), l + " " + d + ": asteriscos a la vista: «" + t + "»"); };
+  course.items.forEach(function (i) { crudo(i.stem, i.id); (i.options || []).forEach(function (o) { crudo(o, i.id); }); });
+  (course.weeks || []).forEach(function (w) { (w.vocab || []).forEach(function (v) { crudo(v[1], "semana " + w.week); }); (((w.lesson || {}).blocks) || []).forEach(function (b) { (b.q || []).forEach(function (q) { crudo(q.stem, "semana " + w.week); (q.options || []).forEach(function (o) { crudo(o, "semana " + w.week); }); }); }); });
   ((x.LAB_DATA || {}).CAPIRE || []).forEach(function (c) { (c.items || []).forEach(function (i) {
     ok(i[3] && i[3].length <= 170, l + " «Entender» " + c.id + ": «" + i[0] + "» " + (i[3] ? "tiene un porqué de " + i[3].length + " letras" : "no tiene su porqué"));
   }); });

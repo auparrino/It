@@ -477,7 +477,7 @@
    {
     "label": "a",
     "type": "cloze",
-    "stem": "Ci hanno appena avvisato che ___ (el avión debería salir en una hora) / che ___ (la autopista podría estar bloqueada por la nieve). (autopista = *autostrada*; «por la nieve» = *dalla neve*)",
+    "stem": "Ci hanno appena avvisato che ___ (el avión debería salir en una hora) / che ___ (la autopista podría estar bloqueada por la nieve). (autopista = «autostrada»; «por la nieve» = «dalla neve»)",
     "answer": "l'aereo dovrebbe partire fra un'ora | l'autostrada potrebbe essere bloccata dalla neve",
     "alt": [
      "l'aereo dovrebbe partire tra un'ora | l'autostrada potrebbe essere bloccata dalla neve"
@@ -487,7 +487,7 @@
    {
     "label": "b",
     "type": "cloze",
-    "stem": "Alla radio avevo sentito che ___ (el avión tendría que haber salido una hora antes) / che ___ (la autopista podría haber estado bloqueada por la nieve). (autopista = *autostrada*; «por la nieve» = *dalla neve*)",
+    "stem": "Alla radio avevo sentito che ___ (el avión tendría que haber salido una hora antes) / che ___ (la autopista podría haber estado bloqueada por la nieve). (autopista = «autostrada»; «por la nieve» = «dalla neve»)",
     "answer": "l'aereo sarebbe dovuto partire un'ora prima | l'autostrada avrebbe potuto essere bloccata dalla neve",
     "alt": [
      "l'aereo avrebbe dovuto partire un'ora prima | l'autostrada avrebbe potuto essere bloccata dalla neve",
@@ -611,7 +611,7 @@
    {
     "label": "a",
     "type": "translate",
-    "stem": "Al parecer, el ministro no estaría dispuesto a renunciar. (renunciar a un cargo = *dimettersi*)",
+    "stem": "Al parecer, el ministro no estaría dispuesto a renunciar. (renunciar a un cargo = «dimettersi»)",
     "answer": "Il ministro non sarebbe disposto a dare le dimissioni.",
     "alt": [
      "Il ministro non sarebbe disposto a dimettersi.",
@@ -623,7 +623,7 @@
    {
     "label": "b",
     "type": "translate",
-    "stem": "Según las fuentes, el avión se habría caído diez minutos después del despegue. (despegue = *decollo*)",
+    "stem": "Según las fuentes, el avión se habría caído diez minutos después del despegue. (despegue = «decollo»)",
     "answer": "L'aereo sarebbe caduto dieci minuti dopo il decollo.",
     "alt": [
      "Secondo le fonti, l'aereo sarebbe caduto dieci minuti dopo il decollo.",
@@ -634,7 +634,7 @@
    {
     "label": "c",
     "type": "translate",
-    "stem": "Según parece, el asaltante habría disparado dos veces. (asaltante = *rapinatore*; disparar = *sparare*)",
+    "stem": "Según parece, el asaltante habría disparado dos veces. (asaltante = «rapinatore»; disparar = «sparare»)",
     "answer": "Il rapinatore avrebbe sparato due volte.",
     "alt": [
      "A quanto pare, il rapinatore avrebbe sparato due volte.",
@@ -2353,7 +2353,7 @@
    {
     "label": "d",
     "type": "cloze",
-    "stem": "___, non avrebbe perso il posto. (Si no se hubiera peleado con el jefe…; pelearse = *litigare*)",
+    "stem": "___, non avrebbe perso il posto. (Si no se hubiera peleado con el jefe…; pelearse = «litigare»)",
     "answer": "Se non avesse litigato con il capo",
     "alt": [
      "Se non avesse litigato col capo"
@@ -2611,7 +2611,7 @@
    {
     "label": "e",
     "type": "cloze",
-    "stem": "Mi rendo conto di quanto ___ dato da fare in questi giorni. (darsi, lui; *mi rendo conto* = me doy cuenta; *darsi da fare* = ponerse las pilas)",
+    "stem": "Mi rendo conto di quanto ___ dato da fare in questi giorni. (darsi, lui; «mi rendo conto» = me doy cuenta; «darsi da fare» = ponerse las pilas)",
     "answer": "si sia",
     "alt": [
      "si è"
@@ -3339,7 +3339,7 @@
    {
     "label": "c",
     "type": "translate",
-    "stem": "Según los bomberos la casa no podía ser salvada. (bomberos = *vigili del fuoco* o *pompieri*)",
+    "stem": "Según los bomberos la casa no podía ser salvada. (bomberos = «vigili del fuoco» o «pompieri»)",
     "answer": "Secondo i vigili del fuoco la casa non poteva essere salvata.",
     "alt": [
      "Secondo i pompieri la casa non poteva essere salvata.",

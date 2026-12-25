@@ -14,6 +14,10 @@
  * en la lengua del curso; con el teclado de la app, la caja lleva
  * inputmode="none" (el del teléfono no se abre) y al tomar el foco aparece
  * este.  Solo en pantallas táctiles: con mouse y teclado físico, nada.
+ * Como el del teléfono: la letra tocada se ve en un globito; una vocal (o la
+ * c, la s) mantenida abre sus acentos y se elige deslizando; dos toques en ⇧
+ * dejan la mayúscula fija; el dedo que se desliza por la barra de espacio
+ * mueve el cursor; ⌫ mantenida borra letras y después palabras enteras.
  * El botón ⌨️ pasa al teclado del teléfono, y en la fila de acentos de
  * cada ejercicio hay uno para volver.  La elección queda en este teléfono
  * («c1.kb2»: app | phone), para todos los idiomas.  «c1.kb2» y no «c1.kb»:
@@ -60,7 +64,7 @@
   function marked(el) { return !!(el && el.getAttribute && el.getAttribute("data-kb") === "1"); }
   function remark() { Array.prototype.forEach.call(doc.querySelectorAll("[data-kb='1']"), mark); }
 
-  var panel = null, target = null, shift = false, layer = "abc", hideTimer = null, lastBox = null, chip = null;
+  var panel = null, target = null, shift = false, fija = false, shiftAt = 0, pop = null, hold = null, espacio = null, layer = "abc", hideTimer = null, lastBox = null, chip = null;
 
   /* With the phone's keyboard: a button to bring the app's one back, on top
      of the screen (the phone's keyboard covers the bottom), while an answer
@@ -81,6 +85,13 @@
   function hideChip() { if (chip) chip.hidden = true; }
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  // The letters a key hides: a → à á â ã, those of the language first in its own row
+  function sinSigno(c) { return c === "ß" ? "s" : c === "ς" ? "σ" : c.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function variantes(ch) {
+    var b = sinSigno(ch); if (ch.toLowerCase() !== b) return [];
+    return (ui().keys || []).filter(function (c) { return c.length === 1 && c !== b && sinSigno(c) === b; }).map(function (c) { return ch !== b && c !== "ß" ? c.toUpperCase() : c; });
+  }
+  function buzz(n) { try { if (touch() && root.navigator.vibrate) root.navigator.vibrate(n || 6); } catch (e) { /* */ } }
   function key(ch, cls, label, title) {
     return '<button type="button" class="kbk' + (cls ? " " + cls : "") + '" data-k="' + esc(ch) + '"' +
       (title ? ' aria-label="' + esc(title) + '"' : "") + ">" + esc(label || ch) + "</button>";
@@ -89,7 +100,7 @@
     var L = layout(), rows = layer === "abc" ? L.rows : SYMBOLS;
     // the way to the phone's keyboard says what it does (the ⌨️ of before
     // looked like Gboard's «hide the keyboard» and was pressed for that)
-    var html = '<div class="kbtop"><button type="button" class="kblink" data-k="phone">' +
+    var html = '<div class="kbtop"><span class="kbflechas">' + key("left", "kbmini", "◀", "cursor a la izquierda") + key("right", "kbmini", "▶", "cursor a la derecha") + '</span><button type="button" class="kblink" data-k="phone">' +
       (touch() ? "Usar el teclado del teléfono" : "Ocultar: escribo con mi teclado") + "</button></div>";
     if (layer === "abc" && L.extra.length) {
       html += '<div class="kbrow kbextra">' + L.extra.map(function (c) { return key(shift && c !== "ß" ? c.toUpperCase() : c); }).join("") + "</div>";
@@ -98,7 +109,7 @@
       // ß has no capital on the keyboard («SS» is two letters): it stays.
       var keys = r.split("").map(function (c) { return key(shift && layer === "abc" && c !== "ß" ? c.toUpperCase() : c); }).join("");
       if (i === rows.length - 1) {
-        keys = (layer === "abc" ? key("shift", "kbmod" + (shift ? " on" : ""), "⇧", "mayúscula") : key("abc", "kbmod", "abc", "letras")) +
+        keys = (layer === "abc" ? key("shift", "kbmod" + (shift ? " on" : ""), fija ? "⇪" : "⇧", fija ? "mayúscula fija" : "mayúscula") : key("abc", "kbmod", "abc", "letras")) +
                keys + key("back", "kbmod", "⌫", "borrar");
       }
       html += '<div class="kbrow">' + keys + "</div>";
@@ -114,6 +125,7 @@
       (layer === "abc" ? key(".", "kbpunct") + key(ui().kbQuestion || "?", "kbpunct") : "") +
       key("enter", "kbmod kbenter", "↵", "enviar") + "</div>";
     panel.innerHTML = html;
+    if (pop) panel.appendChild(pop);
   }
   function ensure() {
     if (panel) return;
@@ -134,12 +146,30 @@
       var b = keyAt(e);
       if (!b || !target) return;
       lastDown = Date.now();
-      flash(b);
+      try { panel.setPointerCapture(e.pointerId); } catch (x) { /* */ }
+      suelta();                                   // the finger before this one, if it is still down
+      flash(b); buzz();
       var k = b.getAttribute("data-k");
+      // the space bar writes when it is let go: slid, it moves the caret
+      if (k === " ") { espacio = { id: e.pointerId, x: e.clientX, movio: false }; return; }
+      // (typing may draw the keys again, and the finger goes on over the panel)
+      if (k.length === 1) { var caja = b.getBoundingClientRect(); globo(caja, k); espera(caja, k, e); }
       press(k);
       if (k === "back") repeatBack();
     });
-    ["pointerup", "pointercancel", "pointerleave"].forEach(function (t) { panel.addEventListener(t, stopRepeat); });
+    panel.addEventListener("pointermove", function (e) {
+      if (espacio && espacio.id === e.pointerId) {
+        var paso = Math.trunc((e.clientX - espacio.x) / 11);
+        if (paso) { espacio.movio = true; espacio.x += paso * 11; mueve(paso); }
+      } else if (hold && hold.abierto && hold.id === e.pointerId) marca(e.clientX);
+    });
+    ["pointerup", "pointercancel"].forEach(function (t) { panel.addEventListener(t, function (e) {
+      stopRepeat();
+      if (espacio && espacio.id === e.pointerId || hold && hold.id === e.pointerId) suelta(t === "pointercancel");
+      else globo(null);
+    }); });
+    panel.addEventListener("pointerleave", stopRepeat);
+    panel.addEventListener("contextmenu", function (e) { e.preventDefault(); });
     panel.addEventListener("mousedown", function (e) { e.preventDefault(); });
     // a click without a pointerdown before it (a screen reader, a test): the key too
     panel.addEventListener("click", function (e) {
@@ -164,16 +194,66 @@
     });
     return best;
   }
+  /* The finger is up (or another one came down): what was waiting for it. */
+  function suelta(nada) {
+    var h = hold, s = espacio;
+    hold = null; espacio = null; globo(null);
+    if (s && !s.movio && !nada && target) press(" ");
+    if (h) {
+      clearTimeout(h.t);
+      if (h.abierto && !nada && target && h.o[h.i] !== h.k) { back(target); insert(target, h.o[h.i]); keepVisible(); }
+    }
+  }
+  function mueve(n) {
+    if (!target) return;
+    var p = target.selectionStart == null ? target.value.length : target.selectionStart, q = Math.max(0, Math.min(target.value.length, p + n));
+    try { target.setSelectionRange(q, q); } catch (e) { /* */ }
+  }
+  // The letter over the finger
+  function globo(b, k) {
+    if (!pop) { pop = doc.createElement("div"); pop.className = "kbpop"; pop.setAttribute("aria-hidden", "true"); panel.appendChild(pop); }
+    if (!b || !touch()) { pop.hidden = true; return; }
+    pone(b, [k], 0);
+  }
+  function pone(r, o, i) {
+    var p = panel.getBoundingClientRect(), w = Math.max(44, r.width + 10);
+    if (pop.parentNode !== panel) panel.appendChild(pop);           // (drawing the keys again takes it off)
+    pop.className = "kbpop" + (o.length > 1 ? " varios" : "");
+    pop.innerHTML = o.map(function (c, j) { return '<span class="' + (j === i ? "on" : "") + '" style="width:' + w + 'px">' + esc(c) + "</span>"; }).join("");
+    pop.hidden = false;
+    var x = Math.max(4, Math.min(p.width - w * o.length - 4, r.left - p.left + r.width / 2 - w * (i + 0.5)));
+    pop.style.left = x + "px"; pop.style.top = r.top - p.top - 58 + "px";
+    return { x: p.left + x, w: w };
+  }
+  // A letter held down: its accents
+  function espera(b, k, e) {
+    var v = variantes(k);
+    hold = { id: e.pointerId, k: k, o: v.concat(k), i: 0, abierto: false, t: 0 };
+    if (!v.length) return;
+    hold.t = setTimeout(function () {
+      if (!hold || !target) return;
+      hold.abierto = true; buzz(12);
+      var g = pone(b, hold.o, 0); hold.x = g.x; hold.w = g.w; hold.x0 = e.clientX;
+    }, 330);
+  }
+  function marca(x) {
+    var i = Math.max(0, Math.min(hold.o.length - 1, Math.floor((x - hold.x) / hold.w)));
+    if (Math.abs(x - hold.x0) < 10) i = 0;
+    if (i === hold.i) return;
+    hold.i = i; [].forEach.call(pop.children, function (s, j) { s.className = j === i ? "on" : ""; });
+  }
   // the pressed look, also when the press was not on the key itself
   function flash(b) { b.classList.add("down"); setTimeout(function () { b.classList.remove("down"); }, 110); }
   // ⌫ held down keeps erasing, as on the phone's keyboard
   function repeatBack() {
     stopRepeat();
+    var n = 0;
     repeatTimer = setTimeout(function step() {
       if (!target) return;
-      press("back");
-      repeatTimer = setTimeout(step, 70);
-    }, 450);
+      // letters first; held longer, whole words
+      if (++n > 14) backWord(target); else press("back");
+      repeatTimer = setTimeout(step, n > 14 ? 190 : 70);
+    }, 400);
   }
   function stopRepeat() { clearTimeout(repeatTimer); repeatTimer = null; }
 
@@ -197,9 +277,24 @@
     try { el.setSelectionRange(st, st); } catch (e) { /* */ }
     fire(el, "input");
   }
+  function backWord(el) {
+    var st = el.selectionStart == null ? el.value.length : el.selectionStart, a = el.value.slice(0, st).replace(/\S+\s*$|\s+$/, "");
+    if (a.length === st) return;
+    el.value = a + el.value.slice(st);
+    try { el.setSelectionRange(a.length, a.length); } catch (e) { /* */ }
+    fire(el, "input"); keepVisible();
+  }
+  // A whole sentence starts with a capital: the first letter comes with it.
+  function mayuscula(el) { return /^sentences$/.test(el.getAttribute("autocapitalize") || "") && !fija && /(^|[.!?…]\s+)$/.test(el.value.slice(0, el.selectionStart == null ? el.value.length : el.selectionStart)); }
   function press(k) {
     var el = target;
-    if (k === "shift") { shift = !shift; draw(); return; }
+    if (k === "shift") {
+      var ya = Date.now(), dos = ya - shiftAt < 380;
+      shiftAt = ya;
+      if (fija) { fija = false; shift = false; } else if (dos) { fija = true; shift = true; } else shift = !shift;
+      draw(); return;
+    }
+    if (k === "left" || k === "right") { mueve(k === "left" ? -1 : 1); return; }
     if (k === "123" || k === "abc") { layer = k === "123" ? "sym" : "abc"; draw(); return; }
     if (k === "back") { back(el); keepVisible(); return; }
     if (k === "phone") { usePhone(); return; }
@@ -220,7 +315,8 @@
       return;
     }
     insert(el, k);
-    if (shift) { shift = false; draw(); }
+    var s = fija || mayuscula(el);
+    if (shift !== s) { shift = s; draw(); }
     keepVisible();
   }
   // The box stays above the keyboard while it is written in: a box that
@@ -240,7 +336,7 @@
     ensure();
     clearTimeout(hideTimer);
     target = el;
-    if (panel.hidden) { shift = false; layer = "abc"; draw(); panel.hidden = false; }
+    if (panel.hidden || !el.value) { fija = false; shift = mayuscula(el); layer = "abc"; draw(); panel.hidden = false; }
     doc.body.classList.add("kb-open");
     // the box and its button above the keyboard
     root.requestAnimationFrame(function () {
@@ -249,6 +345,7 @@
   }
   function hide() {
     if (!panel) return;
+    suelta(true);
     panel.hidden = true;
     target = null;
     stopRepeat();

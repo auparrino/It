@@ -626,6 +626,9 @@
     if (vg || va) return "";
     var dg = D[g] || D[g.toLowerCase()], da = D[a] || D[a.toLowerCase()];
     if (!dg || !da || glosa(dg[1], o.week) === glosa(da[1], o.week) || (bare(dg[0]) === bare(da[0]) && /\s/.test(dg[0] + da[0])) || dg[2] > weekNow(o.week)) return "";
+    // «lange» for «langen»: another ending of the same word, though the dictionary has it as another one
+    var raiz = Math.min(g.length, a.length) - 2;
+    if (raiz >= 3 && g.toLowerCase() !== a.toLowerCase() && g.slice(0, raiz + 1).toLowerCase() === a.slice(0, raiz + 1).toLowerCase() && (root.LANG || {}).code === "de" && /^(e[nmrs]?|)$/.test(g.slice(raiz + 1)) && /^(e[nmrs]?|)$/.test(a.slice(raiz + 1))) return "";
     if (dg[0].toLowerCase() !== g.toLowerCase() && /^[a-záéíóúñü]+([aeií]r)(se)?\b/.test(dg[1])) return "";   // «έκλεισα: cerrar» does not say which form it is
     return "*" + g + "*: " + glosa(dg[1], o.week).replace(/\.$/, "") + ".";
   }

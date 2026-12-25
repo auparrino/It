@@ -112,10 +112,13 @@
     (D.prep || []).forEach(function (w) { prep[w] = 1; });
     (D.equiv || []).forEach(function (g) { g.forEach(function (w) { equiv[w] = g; }); });
     var toks = tokenize(text), gaps = [], since = gapEvery, seen = {};
-    toks.forEach(function (t) {
+    toks.forEach(function (t, at) {
+      var prev = at && toks[at - 1].sent === t.sent ? toks[at - 1].raw : "";
       since++;
       if (gaps.length >= max || t.sent < 1 || !t.word) return;
       var w = t.word.toLowerCase(), cat = conn[w] ? "conector" : prep[w] ? "preposición" : null;
+      // («ele se chama»: the pronoun, not the «se» of a condition: D.antes says what comes before the connector)
+      if (cat === "conector" && D.antes && D.antes[w] && !D.antes[w].test(prev)) cat = null;
       if (!cat || since < gapEvery || w.length < (opts.minLen || 1)) return;
       // variety: the same word at most three times
       if ((seen[w] = (seen[w] || 0) + 1) > 3) return;

@@ -13,6 +13,20 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
   escrito alcanza para seguir de a poco.
 
+## La 4.7, en la rama `claude/coherencia-reglas`, sin publicar
+
+Las 208 semanas jugadas por un jugador automático que toca la pantalla (lecciones, palabras, rondas, duelo, lectura, Dominala), se equivoca una de cada tres
+veces, corta una ronda por la mitad y la retoma. Lo que encontró y lo que pidió el dueño:
+
+- **El portugués no pasaba de la semana 12** (y en las 16, 20… 44, ni el griego de la 49): la página de solo leer, en el medio de una parte, se contaba como
+  lección sin hacer y «Dominala» no abría. Estaba publicado desde que esas páginas pasaron a ser de leer.
+- **Todo error dice por qué** (norma nueva en `CLAUDE.md`). Leer eligiendo se para en el error y al final junta los que se escaparon; los huecos de un texto
+  explican la preposición y el artículo por separado (`docs/js/porque_hueco.js`); las 801 afirmaciones verdaderas y los 48 textos reales citan el texto; las
+  escuchas muestran dónde lo dice.
+- **«🤖 Explicame este error»** en todas las correcciones (`docs/js/explicame.js`), con el lugar para poner la clave ahí mismo.
+- **Teclado**: globito, acentos manteniendo la letra, cursor deslizando en la barra, mayúscula fija, ⌫ por palabras, flechas.
+- Asteriscos a la vista en 60 textos; «el error es de .»; opciones repetidas en «¿qué te lo dijo?».
+
 ## La 4.6, publicada (PR 110)
 
 - **«¿Cuál va?»** (`docs/js/cual.js`, en Consultar): el índice por la palabra castellana de las claves que reparten un sentido (`es: ["quedar", "quedarse"]` en

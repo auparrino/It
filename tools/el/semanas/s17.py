@@ -195,7 +195,7 @@ WEEK = {
                       why="Prohibir es *μην* + la forma de *να*: *να πας, μην πας*. *Δεν* no da órdenes."),
                     q("«No lo digas» es…", "μην το πεις", ["μην το πεις", "μην πες το", "μην πεις το"],
                       why="Al prohibir, el pronombre vuelve adelante y el verbo es el de *να*: *μην το πεις*."),
-                    q("¿Qué forma del verbo va después de *μην*?", "la que va con *να*", ["la que va con *να*", "el imperativo", "el pasado (*έφυγες*)"],
+                    q("¿Qué forma del verbo va después de *μην*?", "la que va con να", ["la que va con να", "el imperativo", "el pasado (έφυγες)"],
                       why="*Να φύγεις, μην φύγεις*: es la misma forma. El imperativo nunca se niega."),
                 ],
             },

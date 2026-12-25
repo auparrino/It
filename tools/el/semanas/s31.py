@@ -74,7 +74,7 @@ WEEK = {
                 "q": [
                     q("«Si venís mañana…» es…", "Αν έρθεις αύριο…", ["Αν έρθεις αύριο…", "Αν θα έρθεις αύριο…", "Αν να έρθεις αύριο…"],
                       why="Después del *αν* de condición no va *θα* ni *να*: el verbo solo."),
-                    q("En *Αν βρέξει, θα μείνουμε στο σπίτι*, ¿qué forma va después de *αν*?", "el tema del aoristo, como con να y θα", ["el tema del aoristo, como con να y θα", "el aoristo con aumento, como *έβρεξε*", "el futuro con θα"],
+                    q("En *Αν βρέξει, θα μείνουμε στο σπίτι*, ¿qué forma va después de *αν*?", "el tema del aoristo, como con να y θα", ["el tema del aoristo, como con να y θα", "el aoristo con aumento, como έβρεξε", "el futuro con θα"],
                       why="Es la forma de *θα βρέξει* sin el *θα*; *έβρεξε* ya pasó."),
                     q("¿Cuál está bien?", "Δεν ξέρω αν θα έρθει.", ["Δεν ξέρω αν θα έρθει.", "Αν θα έρθει, θα του το πω.", "Αν να έρθει, θα του το πω."],
                       why="Ese *αν* es una duda, «no sé si», y ahí sí puede ir *θα*."),

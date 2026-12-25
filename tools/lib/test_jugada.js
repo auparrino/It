@@ -11,6 +11,16 @@ ok(/items: round\.items, n: round\.n,/.test(APP) && /if \(!round\.n\) round\.n =
 // «Sigue» and the path name the same step
 ok((APP.match(/tocaAhora\(w, ps\)/g) || []).length >= 3 && !/i = Camino\.toca\(ps\);/.test(APP), "el camino y «Sigue» dicen lo mismo");
 
+// a page only to read, in the middle of a part, is not waited for: the week counts as read without it
+// (from 4.4 to 4.6, Portuguese from week 12 and Greek 49 could not go on)
+ok(/x\.part !== les\.part \|\| x\.leer \|\|/.test(APP) && /return x\.leer \|\| !!rs\[k\] \|\| \(x\.part/.test(APP), "una página de solo leer no traba la semana");
+// a mistake while reading stops and says why; the button of the AI is on every correction
+var EL = fs.readFileSync(path.join(__dirname, "..", "..", "docs", "js", "eligiendo.js"), "utf8");
+ok(/id="elsig">Seguir/.test(EL) && /S\.stop = x\.pick === x\.bien \? null/.test(EL), "leer eligiendo: un error se para y dice por qué");
+[["app", /iaDe\(\{ id: "les:/], ["app", /id="aiexp">' \+ \(q < 2 \? "🤖 Explicame este error"/], ["eligiendo", /Explicame\.boton/], ["escritos", /Explicame\.boton/], ["puntate", /Explicame\.boton/], ["reale", /Explicame\.boton/], ["tramo", /Explicame\.boton/], ["crase", /Explicame\.boton/], ["referencia", /Explicame\.boton/]].forEach(function (z) {
+  ok(z[1].test(fs.readFileSync(path.join(__dirname, "..", "..", "docs", "js", z[0] + ".js"), "utf8")), z[0] + ".js: la corrección no ofrece «Explicame este error»");
+});
+
 pack.ALL.forEach(function (l) {
   if (solo && pack.ALL.indexOf(solo) >= 0 && l !== solo) return;
   var x = pack(l), co = pack.data(l, "course.json"), D = x.Drills;

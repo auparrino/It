@@ -84,7 +84,7 @@ LESSONS = {
          ["ca*r*o / ca*rr*o", "querido (r simple) / carro (rr vibrante)"]]},
 
  {"h": "Siete vocales, no cinco",
-  "q": [{"prompt": "«Me gusta el durazno.» *Mi piace la ___.* ¿Cómo suena esa *e*?", "answer": "abierta: *pèsca*", "options": ["abierta: *pèsca*", "cerrada: *pésca*", "da lo mismo: suenan igual"], "why": "*Pèsca*, abierta, es el durazno; *pésca*, cerrada, la pesca. Escritas son iguales, sin tilde: *pesca*."}, {"prompt": "¿Cómo se dice *studente*?", "answer": "«studente», sin e adelante", "options": ["«studente», sin e adelante", "«estudente»", "«shtudente»"], "why": "Arranca en la *s*: *studente, scuola*. La «e» la ponemos nosotros."}],
+  "q": [{"prompt": "«Me gusta el durazno.» *Mi piace la ___.* ¿Cómo suena esa *e*?", "answer": "abierta: pèsca", "options": ["abierta: pèsca", "cerrada: pésca", "da lo mismo: suenan igual"], "why": "*Pèsca*, abierta, es el durazno; *pésca*, cerrada, la pesca. Escritas son iguales, sin tilde: *pesca*."}, {"prompt": "¿Cómo se dice *studente*?", "answer": "«studente», sin e adelante", "options": ["«studente», sin e adelante", "«estudente»", "«shtudente»"], "why": "Arranca en la *s*: *studente, scuola*. La «e» la ponemos nosotros."}],
   "r": "La *e* y la *o* acentuadas pueden ser **abiertas** (*è*, *ò*) o "
        "**cerradas** (*é*, *ó*). A veces cambian la palabra.",
   "ex": [["p*è*sca / p*é*sca", "durazno / pesca (de pescar)"],

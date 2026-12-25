@@ -134,7 +134,7 @@ WEEK = {
                 "q": [
                     q("*η λύσις* hoy es…", "η λύση", ["η λύση", "οι λύσεις", "η λύσεις"],
                       why="El *-ις* culto hoy es *-η*, y con *η* adelante es una sola: *η λύση*."),
-                    q("En *η Ιθάκες*, *η* es…", "el artículo plural (hoy *οι*)", ["el artículo plural (hoy *οι*)", "el artículo singular", "la conjunción «o»"],
+                    q("En *η Ιθάκες*, *η* es…", "el artículo plural (hoy οι)", ["el artículo plural (hoy οι)", "el artículo singular", "la conjunción «o»"],
                       why="Kavafis escribe «las Ítacas»: *Ιθάκες* es plural, así que *η* es el *οι* de hoy."),
                     q("*του ποιητού* hoy es…", "του ποιητή", ["του ποιητή", "οι ποιητές", "τον ποιητή"],
                       why="Los en *-ής* hacían *-ού*, *του ποιητού*. Hoy, *του ποιητή*, igual que el acusativo."),

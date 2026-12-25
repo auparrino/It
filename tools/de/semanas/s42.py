@@ -70,7 +70,7 @@ WEEK = {
                 "q": [
                     q("¿Qué oración es correcta?", "Die Gegner hingegen warnen davor.", ["Die Gegner hingegen warnen davor.", "Hingegen die Gegner warnen davor.", "Die Gegner hingegen davor warnen."],
                       why="*hingegen* puede ir pegado al sujeto, sin contar: el verbo sigue segundo. Si abre él, viene el verbo."),
-                    q("*hingegen* es…", "un adverbio: no manda el verbo al final", ["un adverbio: no manda el verbo al final", "un subordinante como *weil*", "una preposición con dativo"],
+                    q("*hingegen* es…", "un adverbio: no manda el verbo al final", ["un adverbio: no manda el verbo al final", "un subordinante como weil", "una preposición con dativo"],
                       why="Se mete adentro de una oración común: *Die Gegner hingegen warnen*. El verbo queda segundo."),
                 ],
             },

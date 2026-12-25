@@ -411,9 +411,36 @@
       html += '<div class="accents">' + (UI().keys || []).map(function (c) { return '<button data-escins="' + esc(c) + '">' + esc(c) + "</button>"; }).join("") + "</div>" +
         '<div class="row" style="margin-top:12px"><button class="btn" id="esccheck">' + (cur.pass === 1 ? "Corregir de nuevo" : (UI().check || "Corregir")) + "</button>" +
         (cur.pass === 1 ? '<button class="btn ghost" id="escshow">Ver las respuestas</button>' : "") + "</div>";
-      if (cur.pass === 1) html += '<p class="note">🔁 En verde lo que va, en amarillo casi (falta o sobra una tilde), en rojo lo que no: <b>corregí lo rojo</b> y volvé a controlar.</p>';
+      if (cur.pass === 1) html += '<p class="note">🔁 En verde lo que va, en amarillo casi (falta o sobra una tilde), en rojo lo que no: <b>corregí lo rojo</b> y volvé a controlar.</p>' + porquesHtml(cur.status, cur.vals, false);
     } else html += resultHtml();
     return html + "</div>";
+  }
+
+  // A gap in its sentence, and why (porque_hueco.js): { antes, desp, frase }
+  function lugar(k) {
+    var b = cur.built, i = 0, f = function (p) { return !p ? "" : p.t != null ? p.t : b.gaps[p.gap].full; };
+    b.parts.forEach(function (p, j) { if (p.gap === k) i = j; });
+    var a = b.parts.slice(Math.max(0, i - 6), i).map(f).join(""), d = b.parts.slice(i + 1, i + 7).map(f).join("");
+    return { antes: a.split(/[.!?…]["»”)]*\s+|\n/).pop(), desp: d.split(/(?<=[.!?…])["»”)]*\s+|\n/)[0] };
+  }
+  function corto(l, medio) {
+    var a = l.antes.split(/\s+/), d = l.desp.split(/\s+/);
+    return (a.length > 7 ? "… " + a.slice(-6).join(" ") : esc(l.antes)) + medio + (d.length > 7 ? d.slice(0, 6).join(" ") + " …" : esc(l.desp));
+  }
+  // The ones missed, one by one: a hint while they can be corrected; at the end, which, and why.
+  function porquesHtml(per, vals, fin) {
+    var PH = root.PorqueHueco, g = cur.built.gaps, out = "";
+    if (!PH) return "";
+    per.forEach(function (v, k) {
+      if (v === "giusto") return;
+      var l = lugar(k), puso = String(vals[k] || "").trim(), o = { dic: H.dic ? H.dic() : null, week: cur.week }, tilde = v === "quasi";
+      var why = tilde ? "La palabra es ésa: falta o sobra una tilde." : fin ? PH.dice(g[k], puso, l.antes, l.desp, o) : PH.pista(g[k], puso);
+      out += '<div class="el-una"><p class="el-fr it">' + corto(l, fin ? "<b>" + esc(g[k].full) + "</b>" : '<b class="falta">' + esc(g[k].shown + (puso || "…")) + "</b>") + "</p>" +
+        (fin ? '<p class="el-dif">' + (puso ? "<s>" + esc(g[k].shown + puso) + "</s> → " : "") + "<b>" + esc(g[k].full) + "</b></p>" : "") + "<p>" + H.mk(why) + "</p>" +
+        (fin && root.Explicame ? root.Explicame.boton({ id: "esc:" + cur.src.id + ":" + cur.mode + ":" + g[k].full + ":" + l.antes.slice(-20), prompt: cur.mode === "ctest" ? "Completar la segunda mitad de una palabra en un texto" : "Completar en un texto la preposición o el conector que falta",
+          stem: l.antes + "___" + l.desp, answer: g[k].full, given: puso ? g[k].shown + puso : "", note: why }) : "") + "</div>";
+    });
+    return out && '<section class="el-rep esc-rep"><h3>' + (fin ? "Las que fallaste, y por qué" : "Pistas para corregir") + "</h3>" + out + "</section>";
   }
 
   function resultHtml() {
@@ -428,6 +455,7 @@
         ? "las <b>preposiciones</b>: mirá qué verbo o qué sustantivo las pide y si llevan el artículo pegado."
         : "los <b>conectores</b>: preguntate qué relación hay entre las dos partes (suma, contraste, causa, consecuencia, tiempo).") + "</p>";
     } else if (r.n - r.right > 0) html += '<p class="note">Lo que quedó sin completar está debajo de cada hueco. En el C-test cuenta la palabra exacta: la terminación dice género, número, persona y tiempo.</p>';
+    html += porquesHtml(r.per, cur.primeras || cur.vals, true);
     return html + '<div class="row" style="margin-top:14px"><button class="btn" id="escdone">← ' + (cur.from === "briefing" ? "Seguir con la semana" : "Volver") + "</button>" +
       '<button class="btn ghost" id="escagain">' + (cur.pas && cur.pas.of > 1 ? "Otro pasaje" : "Otra vez") + "</button></div>";
   }
@@ -517,7 +545,7 @@
     var sc = root.CTest.score(cur.built.gaps, cur.vals);
     cur.status = sc.per;
     if (cur.pass === 0) {
-      cur.first = sc;
+      cur.first = sc; cur.primeras = cur.vals.slice();
       if (sc.right + sc.close === sc.n) { cur.final = sc; finishCtest(); return; }
       cur.pass = 1;
       if (H.fx) (sc.pct >= 70 ? H.fx.right : H.fx.close)();
@@ -607,7 +635,7 @@
       var firstOpen = document.querySelector(".esc-in:not(:disabled)");
       if (firstOpen && cur.pass === 1) {
         var bad = document.querySelector(".dgmiss .esc-in:not(:disabled)");
-        if (bad) bad.focus();
+        if (bad && !document.querySelector(".esc-rep")) bad.focus();      // (with the hints there, first they are read)
       }
     }
     // ordenar

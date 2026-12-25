@@ -56,9 +56,9 @@ cl("Mande os meus ___ à sua mãe. (saludos)", "cumprimentos", "Se mandan saludo
 cl("___, eu não gostava dele; hoje somos amigos. (al principio)", "A princípio", "Hay un antes y un después, *hoje somos amigos*: es el comienzo, *a princípio*. *Em princípio* es «en teoría».")
 cl("___ cheguei em casa, o telefone tocou. (apenas)", "Mal", "Delante del verbo, *mal* dice que las dos cosas pasaron casi juntas: «apenas llegué…».")
 tr("¡Buen viaje!", "Boa viagem!", "*A viagem*: femenina y con *g*.")
-tr("Apagá el fuego, si no se quema el arroz. (vos: *você*)", "Apague o fogo, senão o arroz queima.", "«Si no» = «de lo contrario»: *senão*, junto.",
+tr("Apagá el fuego, si no se quema el arroz. (vos: «você»)", "Apague o fogo, senão o arroz queima.", "«Si no» = «de lo contrario»: *senão*, junto.",
    ["Apaga o fogo, senão o arroz queima.", "Desligue o fogo, senão o arroz queima.", "Desliga o fogo, senão o arroz queima.", "Apague o fogo, senão queima o arroz.", "Apague o fogo, senão o arroz vai queimar.", "Apaga o fogo, senão o arroz vai queimar.", "Desligue o fogo, senão o arroz vai queimar."])
-tr("El auto se fue contra el árbol. (con *encontro*)", "O carro foi de encontro à árvore.", "Contra algo: *de encontro a*. Con *a árvore*, *à*.",
+tr("El auto se fue contra el árbol. (con «encontro»)", "O carro foi de encontro à árvore.", "Contra algo: *de encontro a*. Con *a árvore*, *à*.",
    ["O carro foi de encontro a uma árvore."])
 tr("Si no llueve, vamos a la playa.", "Se não chover, vamos à praia.", "Sigue el verbo: *se não*, separado. Y es futuro: *chover*.",
    ["Se não chover, nós vamos à praia.", "Se não chover, a gente vai à praia.", "Vamos à praia se não chover.", "Se não chover, vamos para a praia."])

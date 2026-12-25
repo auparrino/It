@@ -88,7 +88,7 @@ WEEK = {
                       why="La segunda palabra sale de *θα πάει*, no de *πήγα*: *έχω πάει*."),
                     q("«Ya la vi» es…", "Την έχω δει.", ["Την έχω δει.", "Έχω την δει.", "Την έχω δω."],
                       why="El pronombre va delante de *έχω*, y la segunda palabra sale de *θα δει*."),
-                    q("¿De dónde sale *έχω φάει*?", "de *θα φάει*", ["de *θα φάει*", "de *έφαγα*", "de *τρώει*"],
+                    q("¿De dónde sale *έχω φάει*?", "de θα φάει", ["de θα φάει", "de έφαγα", "de τρώει"],
                       why="Se saca el *θα* y queda la segunda palabra: *θα φάει*, *έχω φάει*."),
                 ],
             },
@@ -141,7 +141,7 @@ WEEK = {
                 "q": [
                     q("«El año pasado fui a Creta» es…", "Πέρσι πήγα στην Κρήτη.", ["Πέρσι πήγα στην Κρήτη.", "Πέρσι έχω πάει στην Κρήτη.", "Πέρσι πάω στην Κρήτη."],
                       why="*Πέρσι* dice cuándo: va el aoristo, *πήγα*."),
-                    q("¿Por qué *σήμερα έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta *ποτέ*", "porque *φάει* va con *θα* solamente"],
+                    q("¿Por qué *σήμερα έχω φάει ψάρι* está mal?", "porque dice cuándo: va el aoristo", ["porque dice cuándo: va el aoristo", "porque falta ποτέ", "porque φάει va con θα solamente"],
                       why="*Σήμερα* dice cuándo: *σήμερα έφαγα ψάρι*. El perfecto no lleva fecha."),
                     q("«Aprobé los exámenes» es…", "Πέρασα τις εξετάσεις.", ["Πέρασα τις εξετάσεις.", "Έχασα τις εξετάσεις.", "Πέρασα από τις εξετάσεις."],
                       why="*περνάω* va directo, sin *από*; *έχασα* es «perdí»."),

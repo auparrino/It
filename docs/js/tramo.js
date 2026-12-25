@@ -442,10 +442,7 @@
     if (cur.done) {
       var r = cur.done;
       return head + '<div class="card"><div class="scorebig"><b>' + r.pct + " %</b><span>" + r.ok + " / " + r.n + "</span></div>" +
-        '<table class="res">' + r.detail.map(function (d) {
-          var dl = a.qlang === "es" ? "" : langAttr();   // the Radio series asks in Spanish up to week 13
-          return "<tr><td" + dl + ">" + esc(d[0]) + "</td><td>" + (d[1] ? "✓" : "✗ <span" + dl + ">" + esc(d[2]) + "</span>") + "</td></tr>";
-        }).join("") + "</table></div>" +
+        filas(r.detail, a.turns.map(function (t) { return t[1]; }), a.qlang === "es" ? "" : langAttr(), a.title) + "</div>" +
         (rad ? '<p class="muted small" id="trverdict">' + esc(R().verdict(H.state(), cur.week)) + "</p>" : "") +
         '<div class="card"><h3>Transcripción</h3>' + transcript(a) +
         (tts ? '<div class="row" style="margin-top:10px"><button class="btn" id="trplay">🔊 Escuchar de nuevo con el texto</button><button class="tab" id="trstop">⏹</button></div>' : "") +
@@ -546,22 +543,46 @@
       onend: function (sec) { played(token, sec); } });
   }
 
+  /* Where the audio says it: the sentence with most of the words of the answer
+     and of what was asked; nothing when none has enough of them. */
+  function donde(trozos, q, ans) {
+    var st = function (x) { return (String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").match(/[\p{L}\d]{4,}|\d+/gu) || []).map(function (w) { return w.slice(0, 5); }); };
+    var A = st(ans), Q = st(q), best = null;
+    trozos.join(" ").split(/(?<=[.!?…;])\s+/).forEach(function (f) {
+      var t = st(f), n = 0, a = 0;
+      A.forEach(function (w) { if (t.indexOf(w) >= 0) { n += 2; a++; } }); Q.forEach(function (w) { if (t.indexOf(w) >= 0) n++; });
+      if (n && (!best || n > best.n)) best = { f: f, n: n, a: a };
+    });
+    return best && best.n >= Math.max(2, (A.length * 2 + Q.length) * 0.34) ? best.f : "";
+  }
+  // Each answer: the ones missed with what was marked, what goes and where it is said
+  function filas(detail, trozos, dl, title) {
+    return '<div class="trf">' + detail.map(function (d) {
+      if (d[1]) return '<div class="trf-1 si"><span' + dl + ">" + esc(d[0]) + "</span> ✓</div>";
+      var ev = d[5] === false ? "" : donde(trozos, d[0], d[4] || d[4] === undefined ? d[2] : "");
+      var why = !trozos.length ? "" : d[5] === false ? "El audio no dice eso: fijate en la transcripción, acá abajo, qué dice en su lugar o si no lo nombra." : ev ? "" : "Buscalo en la transcripción, acá abajo.";
+      return '<div class="trf-1 no"><b' + dl + ">" + esc(d[0]) + '</b><p class="el-dif">' + (d[3] ? "<s" + dl + ">" + esc(d[3]) + "</s> → " : d[3] == null ? "" : "Sin contestar → ") + "<b" + dl + ">" + esc(d[2]) + "</b></p>" +
+        (ev ? "<p>📄 En el audio: <span" + langAttr() + ">«" + esc(ev) + "»</span></p>" : "<p>" + why + "</p>") +
+        (root.Explicame ? root.Explicame.boton({ id: "asc:" + title + ":" + d[0], prompt: "Comprensión de una escucha («" + title + "»): " + d[0], stem: trozos.join(" ").slice(0, 3500), options: d[4], answer: d[2], given: d[3], note: ev ? "En el audio: " + ev : why }) : "") + "</div>";
+    }).join("") + "</div>";
+  }
+
   function deliverAsc() {
     var a = cur.s.ascolto, ok = 0, detail = [];
     a.questions.forEach(function (q, i) {
       var sel = document.querySelector('input[name="tq' + i + '"]:checked'), right = !!sel && sel.value === q[2];
       if (right) ok++;
-      detail.push([q[0], right, q[2]]);
+      detail.push([q[0], right, q[2], sel ? sel.value : "", q[1]]);
     });
     (a.info || []).forEach(function (v, i) {
       var sel = document.querySelector('input[name="ti' + i + '"]:checked'), right = !!sel && (sel.value === "y") === v[1];
       if (right) ok++;
-      detail.push([v[0], right, v[1] ? a.infoYes : a.infoNo]);
+      detail.push([v[0], right, v[1] ? a.infoYes : a.infoNo, sel ? sel.value === "y" ? a.infoYes : a.infoNo : "", null, v[1]]);
     });
     (a.info ? [] : a.vf).forEach(function (v, i) {
       var sel = document.querySelector('input[name="tv' + i + '"]:checked'), right = !!sel && sel.value === v[1];
       if (right) ok++;
-      detail.push([v[0], right, v[1]]);
+      detail.push([v[0], right, v[1], sel ? sel.value : "", null, !/non si|não se|no se|nicht|δεν/i.test(v[1])]);
     });
     var n = a.questions.length + (a.info ? a.info.length : a.vf.length), pct = Math.round(ok / n * 100);
     stop();
@@ -590,9 +611,7 @@
     if (cur.done) {
       var r = cur.done;
       return head + '<div class="card"><div class="scorebig"><b>' + r.pct + " %</b><span>" + r.ok + " / " + r.n + "</span></div>" +
-        '<table class="res">' + r.detail.map(function (d) {
-          return "<tr><td" + langAttr() + ">" + esc(d[0]) + "</td><td>" + (d[1] ? "✓" : "✗ <span" + langAttr() + ">" + esc(d[2]) + "</span>") + "</td></tr>";
-        }).join("") + "</table></div>" +
+        filas(r.detail, b.text, langAttr(), b.title) + "</div>" +
         '<div class="card"><h3>Transcripción</h3>' + text +
         (tts ? '<div class="row" style="margin-top:10px"><button class="btn" id="trplay">🔊 Escuchar de nuevo con el texto</button><button class="tab" id="trstop">⏹</button></div>' : "") +
         glossHtml(b.gloss) + "</div>" +
@@ -632,13 +651,13 @@
     b.tabella.forEach(function (c, i) {
       var inp = document.querySelector('[data-cell="' + i + '"]'), right = !!inp && cellOk(inp.value, c);
       if (right) ok++;
-      detail.push([c[0], right, c[1]]);
+      detail.push([c[0], right, c[1], inp ? inp.value.trim() : ""]);
     });
     var yes = LG().code === "pt" ? ["Diz", "Não diz"] : ["Lo dice", "No lo dice"];
     b.info.forEach(function (v, i) {
       var sel = document.querySelector('input[name="tb' + i + '"]:checked'), right = !!sel && (sel.value === "y") === v[1];
       if (right) ok++;
-      detail.push([v[0], right, v[1] ? yes[0] : yes[1]]);
+      detail.push([v[0], right, v[1] ? yes[0] : yes[1], sel ? sel.value === "y" ? yes[0] : yes[1] : "", null, v[1]]);
     });
     var n = b.tabella.length + b.info.length, pct = Math.round(ok / n * 100);
     stop();
@@ -954,7 +973,7 @@
 
   function attach(host) { H = host; }
 
-  var api = { attach: attach, missions: missions, handles: handles, owns: owns, go: go, open: open, render: render, wire: wire,
+  var api = { filas: filas, donde: donde, attach: attach, missions: missions, handles: handles, owns: owns, go: go, open: open, render: render, wire: wire,
               leggiHtml: leggiHtml, episodes: episodes, lexTexts: lexTexts, evaluate: evaluate, variety: variety, connectors: connectors,
               fichaHtml: fichaHtml, sourceUse: sourceUse, countList: countList, fichaOf: fichaOf,
               week: week, weeks: weeks, words: words, copied: copied, readAI: readAI, stop: stop, busy: function () { return !!cur; }, registroOf: registroOf,

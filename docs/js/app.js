@@ -778,7 +778,7 @@
       return '<p class="tarea-q"><b>' + esc(q.q) + '</b></p><div class="options">' + q.opciones.map(function (o, j) {
         var cls = pick == null ? "" : j === q.correcta ? " right" : j === pick ? " wrong" : "";
         return '<button class="opt' + cls + '" data-tq="' + k + '" data-to="' + j + '"' + (pick != null ? " disabled" : "") + ">" + esc(o) + "</button>";
-      }).join("") + "</div>";
+      }).join("") + "</div>" + (pick == null || pick === q.correcta ? "" : iaDe({ id: "tarea:" + q.q, prompt: "Comprensión de un mensaje: " + q.q, stem: t.texto, options: q.opciones, answer: q.opciones[q.correcta], given: q.opciones[pick], note: "" }));
     }).join("") + "</div>";
     var answered = t.preguntas.every(function (q, k) { return tarea.picks[k] != null; });
     var write = !answered ? "" : '<div class="card"><h3 style="margin-top:0">Contestá</h3><p>' + esc(t.pedido) + "</p>" +
@@ -959,6 +959,15 @@
     var s = window.RepasoLeer ? RepasoLeer.sentence(ep, i) : ["", Letture.allTokens(ep)[i], ""];
     return '<p class="it insent" lang="' + LG.tts + '">' + esc(s[0]) + " <mark>" + esc(s[1]) + "</mark> " + esc(s[2]) + "</p>";
   }
+  // A meaning missed in a text: what the word is, and which word would mean what was chosen.
+  function glosaPorque(box, w, es, given, ep, i, opts) {
+    var G = ep.gloss || {}, o = Object.keys(G).filter(function (k) { return G[k] === given; })[0] || "", d = document.createElement("div"), s = window.RepasoLeer ? RepasoLeer.sentence(ep, i).join(" ") : "";
+    w = w || Letture.bare(Letture.allTokens(ep)[i]);
+    var why = "*" + w + "* es «" + es + "»." + (o ? " «" + given + "» es *" + o + "*." : "");
+    d.innerHTML = "<p>" + mk(why) + "</p>" + iaDe({ id: "gl:" + ep.id + ":" + w, prompt: "¿Qué significa la palabra «" + w + "» en esta oración?", stem: s, options: opts, answer: es, given: given, note: why });
+    box.insertBefore(d, box.querySelector("#mcclose"));
+    box.querySelector("#mcclose").textContent = "Seguir leyendo →";
+  }
   // The word asked in its sentence: recall first, then the card.
   function plain(s) { return String(s || "").replace(/\*/g, ""); }
   /* «¿Por qué va así?»: the reason of a form, in its sentence.  Right or
@@ -996,6 +1005,7 @@
         if (repLeer.n === repLeer.targets.length) closeRepLeer();
         persist();
         $("#rgx").hidden = false; $("#mcclose").textContent = "Seguir leyendo →";
+        if (!ok) $("#rgx").insertAdjacentHTML("afterend", iaDe({ id: "rg:" + t.key, prompt: plain(q.q), stem: RepasoLeer.sentence(repLeer.ep, t.i).join(" "), options: q.o, answer: q.o[q.a], given: q.o[+b.dataset.mco], note: q.x }));
       };
     });
   }
@@ -1031,7 +1041,8 @@
         gain(ok ? 4 : 1);
         if (repLeer.n === repLeer.targets.length) closeRepLeer();
         persist();
-        setTimeout(function () {
+        if (!ok) glosaPorque(box, t.w || "", t.es, opts[+b.dataset.mco], repLeer.ep, t.i, opts);
+        (ok ? function (f) { setTimeout(f, 900); } : function (f) { on("#mcclose", f); })(function () {
           box.classList.remove("on");
           if (view.screen !== "repleer") return;
           // the word changes in place: drawing the page again would lose the thread
@@ -1734,7 +1745,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v4.6";
+  var APP_VERSION = "v4.7";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -2298,7 +2309,8 @@
         span.classList.remove("mcg"); span.classList.add("gl");
         span.removeAttribute("data-mc"); span.dataset.gl = i;
         span.onclick = function () { showGloss(glossIndex[i]); speak(Letture.bare(span.textContent), false); };
-        setTimeout(function () { box.classList.remove("on"); }, ok ? 900 : 1800);
+        if (ok) setTimeout(function () { box.classList.remove("on"); }, 900);
+        else glosaPorque(box, o.word, o.answer, o.options[+b.dataset.mco], ep, i, o.options);
       };
     });
   }
@@ -2574,7 +2586,13 @@
       .replace(/\*([^*]+)\*/g, '<i class="it">$1</i>');
   }
 
-  function lessonRead(n) { return !!(state.read || {})[n]; }
+  // read: said when its last lesson ends, or every lesson of it read (until 4.6 a page
+  // only to read, in the middle of a part, was waited for: the week never counted)
+  function lessonRead(n) {
+    if ((state.read || {})[n]) return true;
+    var rs = (state.readSess || {})[n], w = rs && course && course.weeks[n - 1], ss = w ? sessionsOf(w) : [], rp = (state.readParts || {})[n] || {};
+    return ss.length > 0 && ss.every(function (x, k) { return x.leer || !!rs[k] || (x.part != null && !!rp[x.part]); });
+  }
   /* A lesson in parts (week.parts): each part is read on its own and the
      training only asks what the parts already read cover. */
   function partsOf(w) { return w && w.parts && w.parts.length ? w.parts : null; }
@@ -2628,6 +2646,11 @@
       });
     });
     return (sessCache[w.week] = out);
+  }
+  // «3 de 7»: as the path counts them, without the pages only to read
+  function cualSess(ss, s) {
+    if (ss[s] && ss[s].leer) return "para leer";
+    return ss.slice(0, s + 1).filter(function (x) { return !x.leer; }).length + " de " + ss.filter(function (x) { return !x.leer; }).length;
   }
   function sessRead(w, s) {
     var ss = sessionsOf(w)[s];
@@ -2823,7 +2846,7 @@
     var st = les ? les.steps.filter(function (x) { return x.kind === "notice" && x.i === i; })[0] : null;
     if (!st || st.pick == null) return "";
     return st.got ? '<p class="notice-res ok"><b>¡Eso!</b> ' + esc(st.n.answer) + ".</p>"
-      : '<p class="notice-res no">Elegiste «' + esc(st.pick) + "», pero es «<b>" + esc(st.n.answer) + "</b>». " + mk(st.n.no || "") + "</p>";
+      : '<p class="notice-res no">Elegiste «' + esc(st.pick) + "», pero es «<b>" + esc(st.n.answer) + "</b>». " + mk(st.n.no || "") + "</p>" + iaDe({ id: "not:" + les.w.week + ":" + i, prompt: st.n.q || st.n.stem || "¿Qué notás?", stem: ((les.w.lesson.blocks[i] || {}).ex || []).slice(0, 4).map(function (e) { return e[0] + " = " + e[1]; }).join(" · "), options: st.n.options, answer: st.n.answer, given: st.pick, note: st.n.no, block: les.w.lesson.blocks[i] });
   }
   // 📐 The rule, alone (with its table when it is small).
   // The rule in pieces (Lezione.partes): the idea in its box, short paragraphs, the words as a list.
@@ -2974,7 +2997,7 @@
       var lesB = w.lesson.blocks[ssd[les.sess] ? ssd[les.sess].blocks[0] : 0] || {};
       var lesH = lesB.r || (w.keys || [])[0] || "";
       return cutButtons('<div class="card lesdone center' + (sob() ? ' sobres">' : '"><div class="bigstar">★</div>') +
-        "<h1>" + (nextS == null ? "¡Lección completa!" : "¡Lección " + (les.sess + 1) + " de " + ssd.length + " lista!") + "</h1>" +
+        "<h1>" + (nextS == null ? "¡Lección completa!" : "¡Lección " + cualSess(ssd, les.sess) + " lista!") + "</h1>" +
         '<p class="lead">Semana ' + w.week + " · " + esc(ssd[les.sess] ? ssd[les.sess].h : w.title) + "</p>" +
         (sob() ? sobSumHtml(lesH ? ["<b>📐 Una regla nueva</b><span>" + mk(lesH) + "</span>"] : []) +
             (les.asked ? '<p class="muted small sum-pct">' + les.right + " de " + les.asked + " en los chequeos</p>" : "")
@@ -2992,7 +3015,7 @@
           (nextS != null ? '<button class="btn ghost" id="lesnextpart" data-part="' + nextS + '">📘 Lección ' + (nextS + 1) + " →</button>" : "")) +
         '<button class="btn ghost" id="lesback">Volver a la semana</button></div>') + "</div>");
     }
-    var partLabel = les.sess != null && sessionsOf(w).length > 1 ? " · lección " + (les.sess + 1) + " de " + sessionsOf(w).length
+    var partLabel = les.sess != null && sessionsOf(w).length > 1 ? " · " + (sessionsOf(w)[les.sess].leer ? "para leer" : "lección " + cualSess(sessionsOf(w), les.sess))
                   : les.part != null ? " · parte " + (les.part + 1) + " de " + partsOf(w).length : "";
     // where we are, on the first screen: inside the card (over the landscape it could not be read)
     var donde = (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "");
@@ -3053,7 +3076,8 @@
       '<div class="verdict">' + (ok ? pick(UI.right) : UI.wasThis) + "</div>" +
       '<div class="sol">' + esc(q.answer) + "</div>" +
       (ok ? "" : '<p class="mia"><span class="mia-k">Elegiste</span> ' + (llano ? esc(puso) : dif.a.map(function (t) { return t.x ? '<b class="bad">' + esc(t.w) + "</b>" : esc(t.w); }).join(" ")) + "</p>" +
-        queEsHtml(puso, q.answer, q.why, les.w.week) + lesRule(q)) +
+        queEsHtml(puso, q.answer, q.why, les.w.week) + lesRule(q) +
+        iaDe({ id: "les:" + les.w.week + ":" + q.block + ":" + (q.stem || q.prompt || ""), prompt: q.prompt, stem: q.stem, options: q.options, answer: q.answer, given: puso, note: q.why, block: les.w.lesson.blocks[q.block] })) +
       '<div class="row" style="margin-top:10px"><button class="btn" id="lesnext2">' + UI.next + "</button></div></div>";
     genderPaint($("#lesfb"), ".sol, .note");
     genderPaint(document, ".blk .stem");   // answered: the sentence of the check too
@@ -3159,10 +3183,10 @@
         if (!state.readParts) state.readParts = {};
         var rp = state.readParts[w.week] || (state.readParts[w.week] = {});
         // the part is read when every session of it is
-        if (ss.every(function (x, k) { return x.part !== les.part || !!rs[k] || !!rp[les.part]; })) rp[les.part] = rp[les.part] || Date.now();
+        if (ss.every(function (x, k) { return x.part !== les.part || x.leer || !!rs[k] || !!rp[les.part]; })) rp[les.part] = rp[les.part] || Date.now();
         var all = partsOf(w).every(function (p, k) { return !!rp[k] || p.blocks.every(function (i) { return !!w.lesson.blocks[i].leer; }); });
         if (all && !state.read[w.week]) state.read[w.week] = Date.now();
-      } else if (ss.every(function (x, k) { return !!rs[k]; }) && !state.read[w.week]) state.read[w.week] = Date.now();
+      } else if (ss.every(function (x, k) { return x.leer || !!rs[k]; }) && !state.read[w.week]) state.read[w.week] = Date.now();
       // the lesson's xp shared among its sessions
       var share = mine ? mine.blocks.length / Math.max(1, w.lesson.blocks.length) : 1;
       les.xp = (first ? Math.max(5, Math.round(Engine.XP.lesson * share)) : 5) + les.right * 2;
@@ -4202,7 +4226,12 @@
   var GROUPS = (window.Diagnosi && Diagnosi.GROUPS) || LG.diagGroups || {};
   // The name of an error category; German has no diagnosis (diagnosi.js),
   // and its «encontrá el error» items bring their own category.
-  function catLabel(c) { return ((window.Diagnosi && Diagnosi.LABEL) || {})[c] || c; }
+  // The ones written by hand in an item, said in words («plurali_co_go», «conjugacion»).
+  var CAT_ES = { conjugacion: "conjugación", articulo: "artículo", genero: "género", negacion: "negación", preposicion: "preposición", puntuacion: "puntuación", ortografia: "ortografía", concesion: "conector", lexico: "palabra elegida", "léxico": "palabra elegida",
+    particula: "partícula", imperativo_pronome: "el pronombre con el imperativo", concordanza: "concordancia", genere: "género", plurali_co_go: "plural", avere_eta: "la edad", corpo_possessivo: "el posesivo con el cuerpo", forme_corte: "formas cortas", stare_gerundio: "stare + gerundio",
+    dittongo: "conjugación", essere_stare: "essere o stare", a_piedi: "preposición", con_articolo: "artículo", da_persona: "preposición", modo_verbale: "modo del verbo", discorso_indiretto: "estilo indirecto", collocazione: "palabras que van juntas", posizione: "orden", calco: "calco del castellano",
+    "gramática": "forma", forma: "forma", tilde: "la tilde", "du/Sie": "du o Sie", caso: "caso", orden: "orden de las palabras" };
+  function catLabel(c) { return ((window.Diagnosi && Diagnosi.LABEL) || {})[c] || CAT_ES[c] || String(c || "").replace(/_/g, " "); }
   var GENERIC = GROUPS.generic || {};
   var LEXICAL = GROUPS.lexical || {};
   var SLIPS = GROUPS.slips || {};
@@ -4678,7 +4707,7 @@
     rest.appendChild(link);
     box.insertBefore(rest, row);
     if (short.childNodes.length) box.insertBefore(short, rest);
-    tabs.forEach(function (el) { el.classList.add("fb-tool"); });
+    tabs.forEach(function (el) { if (el.id !== "aiexp" || q === 2) el.classList.add("fb-tool"); });      // (on a mistake, the AI is in sight)
     box.classList.add("brief");
     var more = document.createElement("button");
     more.type = "button"; more.id = "fbmore"; more.className = "tab"; more.textContent = "Ver más ▾";
@@ -4986,22 +5015,42 @@
       "\nLo que la app le mostró en pantalla (ya lo leyó y no le alcanzó): " + (x.feedback || "(nada)") +
       (x.appSaid ? "\nEl diagnóstico de la app: " + x.appSaid : "") +
       (x.ctx ? "\n\n" + (window.Errores && Errores.promptCtx && typeof x.ctx === "object" ? Errores.promptCtx(x.ctx) : String(x.ctx)) : "") +
+      (ok ? "" : "\n\nEs la corrección DETALLADA de ese error. En este orden: 1) qué dice en realidad lo que puso el alumno (traducido) y por qué no va ahí; " +
+        "2) qué parte de la oración lo decide; 3) la regla; 4) un ejemplo nuevo donde SÍ iría lo que puso, si existe, y otro con la forma buena.") +
       "\n\nLeé con atención la explicación de la app y la teoría, y explicalo de una forma NUEVA: no repitas esas frases ni el mismo ejemplo. " +
       "Elegí otro camino: la regla de fondo dicha más simple, una comparación con el castellano, un truco para acordarse, o el razonamiento paso a paso, " +
       "y un ejemplo distinto del ejercicio." +
       (ok && x.options && x.options.length ? " Decí también por qué las otras opciones no van." : "") +
       "\nNo inventes errores ni reglas; verificá la regla antes de afirmarla y, si no estás seguro, decilo. " +
-      "Todo en castellano rioplatense (vos), 3 a 5 oraciones, sin comillas dobles ni HTML (las formas en " + L + ", entre *asteriscos*)." +
+      "Todo en castellano rioplatense (vos), " + (ok ? "3 a 5" : "4 a 7") + " oraciones cortas, sin comillas dobles ni HTML (las formas en " + L + ", entre *asteriscos*)." +
       "\nNo le des la razón por cortesía: «tambien_correcta» solo si su respuesta es correcta y cumple la consigna aunque la app la haya marcado mal; " +
       "«app_equivocada» si la corrección o la explicación de la app está mal o confunde." +
       "\nRespondé SOLO con JSON: {\"tambien_correcta\": true o false, \"app_equivocada\": true o false, \"explicacion\": \"...\"}";
   }
+  // The same button on the screens that are not a round (explicame.js)
+  function iaDe(x) { return window.Explicame ? Explicame.boton(x) : ""; }
+  function iaAsk(x, done) {
+    var li = function (s) { return String(s == null ? "" : s).replace(/<[^>]+>/g, ""); }, bl = x.block, id = "ex:" + x.id;
+    var out = function (d, m) {
+      return '<div class="aiout"><p>🤖 ' + mk(DV ? DV.plain(String(d.explicacion || "")) : String(d.explicacion || "")) + "</p>" +
+        (d.tambien_correcta || d.app_equivocada ? '<p class="muted small">La IA cree que ' + (d.tambien_correcta ? "tu respuesta también vale" : "la corrección de la app no es buena") + ". Quedó anotado en " + UI.me + " → «Correcciones para revisar».</p>" : "") +
+        (m ? modelLine(m) : '<p class="muted small modelline">IA: ya lo había explicado (guardado en el teléfono).</p>') + "</div>";
+    };
+    var c = window.Errores ? Errores.cacheGet("explain2", [id, x.given]) : null;
+    if (c) return done(out(c, null), true);
+    var y = { prompt: li(x.prompt), stem: li(x.stem), options: x.options, given: li(x.given), answer: li(x.answer), note: li(x.note), feedback: li(x.note),
+              theory: x.theory || (bl ? [bl.h, bl.r, bl.warn, bl.tip].filter(Boolean).join(" · ").replace(/\*\*/g, "").slice(0, 900) : ""), ctx: aiCtx({}) };
+    IA.llm(explainAgainPrompt(y, 0), aiKeys(), function (err, data, meta) {
+      if (err || !data) return done('<p class="muted small">No pude usar la IA (' + esc(String((err && err.message) || err || "respuesta vacía")) + ").</p>", false);
+      var k = { explicacion: String(data.explicacion || "").slice(0, 1600), tambien_correcta: !!data.tambien_correcta, app_equivocada: !!data.app_equivocada };
+      if (window.Errores) Errores.cacheSet("explain2", [id, x.given], k, (y.stem || y.prompt).slice(0, 120) + " · " + y.given);
+      if (k.tambien_correcta || k.app_equivocada) addAiNote({ id: id, prompt: y.prompt, stem: y.stem.slice(0, 300), given: y.given, answer: y.answer, app: y.note, ai: k.explicacion, kind: "ia" });
+      done(out(k, meta), true);
+    });
+  }
   function aiExplainMore(it, given, sol, dg, fbText, q) {
-    if (!aiKey() || !window.IA) {
-      toast("🤔 Para que la IA te lo explique de otra forma, poné tu clave de Anthropic en " + UI.me + " → IA.", 4200);
-      return;
-    }
     var b = $("#aiexp"), outE = $("#aiexpout");
+    if (!aiKey()) { if (outE) Explicame.clave(outE, function () { aiExplainMore(it, given, sol, dg, fbText, q); }); return; }
     if (b) b.disabled = true;
     var show = function (data, meta) {
       var o = $("#aiexpout");
@@ -5022,7 +5071,7 @@
       var o = $("#aiexpout");
       if (!o) return;
       if (err || !data) { o.innerHTML = '<p class="muted small">No pude usar la IA (' + esc(String((err && err.message) || err || "respuesta vacía")) + ").</p>"; if (b) b.disabled = false; return; }
-      var keep = { explicacion: String(data.explicacion || "").slice(0, 1200), tambien_correcta: !!data.tambien_correcta && q < 2, app_equivocada: !!data.app_equivocada };
+      var keep = { explicacion: String(data.explicacion || "").slice(0, 1600), tambien_correcta: !!data.tambien_correcta && q < 2, app_equivocada: !!data.app_equivocada };
       if (window.Errores) Errores.cacheSet("explain2", [it.id, given], keep, (it.stem || it.prompt || it.id) + " · " + given);
       if (keep.tambien_correcta || keep.app_equivocada) {
         addAiNote({ id: it.id, prompt: it.prompt, stem: it.stem, given: given, answer: sol, app: fbText, ai: keep.explicacion, kind: "ia" });
@@ -5312,7 +5361,7 @@
         '<button class="btn" id="next">' + UI.next + "</button>" +
         (oneMore ? UnaMas.button() : "") +
         '<button class="tab" id="say2">🔊 escuchar</button>' +
-        (it.type !== "hunt" && !SAY_TYPES[it.type] ? '<button class="tab" id="aiexp">🤔 No lo entiendo</button>' : "") +
+        ('<button class="tab" id="aiexp">' + (q < 2 ? "🤖 Explicame este error" : "🤔 No lo entiendo") + "</button>") +
         (q < 2 && canClaim(it, claimGiven, extra) ? '<button class="tab" id="claim">🙋 ' + (opts.duda ? "La mía también vale" : "Mi respuesta es válida") + "</button>" : "") +
       '</div><div id="aiexpout"></div><div id="claimout"></div></div>';
 
@@ -5545,6 +5594,7 @@
       desgloseHtml(targetText(it), true) +
       '<div class="note">🔬 Intentar adivinar antes de aprender ayuda a recordar, ' +
         "aunque te equivoques (efecto de la prueba previa).</div>" +
+      (q === 2 ? "" : iaDe({ id: it.id, prompt: it.prompt, stem: it.stem, options: it.options, answer: it.answer, given: given, note: it.note })) +
       '<div class="row" style="margin-top:10px"><button class="btn" id="next">' + UI.next + "</button></div></div>";
     document.querySelectorAll(".opt").forEach(function (o) {
       o.disabled = true;
@@ -6244,6 +6294,16 @@
       '<p class="muted center">Error = −3 segundos. Récord: ' + ((state.best || {})[lampo.mode === "parole" ? "lampoParole" : "lampo"] || 0) + "</p>";
   }
 
+  // The ones missed, for the end: with the clock running nobody reads why
+  function lampoMal(it, given) { (lampo.mal = lampo.mal || []).push({ it: it, g: String(given).trim() }); }
+  function lampoMalHtml() {
+    var m = (lampo.mal || []).slice(-12);
+    return m.length ? '<div class="card"><h3 style="margin-top:0">Las que fallaste</h3>' + m.map(function (x) {
+      var w = x.it.note ? '<p>' + mk(x.it.note) + "</p>" : queEsHtml(x.g, x.it.answer, "", state.unlocked);
+      return '<div class="el-una"><p>' + esc(x.it.stem) + '</p><p class="el-dif"><s>' + esc(x.g) + "</s> → <b>" + esc(x.it.answer) + "</b></p>" + w +
+        iaDe({ id: "la:" + x.it.stem, prompt: lampo.mode === "parole" ? "¿Es una palabra que existe?" : "¿Cómo se dice?", stem: x.it.stem, options: x.it.options, answer: x.it.answer, given: x.g, note: x.it.note }) + "</div>";
+    }).join("") + "</div>" : "";
+  }
   function lampoAnswer(btn) {
     if (lampo.lock || lampo.done) return;
     lampo.lock = true;
@@ -6252,7 +6312,7 @@
     btn.classList.add(ok ? "right" : "wrong");
     if (ok) { lampo.right++; fx.right(); }
     else {
-      lampo.wrong++; fx.wrong();
+      lampo.wrong++; fx.wrong(); lampoMal(it, btn.textContent);
       lampo.end -= 3000;
       document.querySelectorAll("[data-lopt]").forEach(function (b) {
         if (b.textContent === it.answer) b.classList.add("right");
@@ -6273,7 +6333,7 @@
     lampo.lock = true;
     var it = lampo.item, v = Frasi.gradeWritten(box.value, it.answer).verdict, ok = v === "giusto";
     box.disabled = true;
-    if (ok) { lampo.right++; fx.right(); } else { lampo.wrong++; fx.wrong(); }
+    if (ok) { lampo.right++; fx.right(); } else { lampo.wrong++; fx.wrong(); lampoMal(it, box.value); }
     $("#lfb").innerHTML = ok ? '<p class="lw-ok">✓</p>'
       : '<p class="lw-no">' + (v === "quasi" ? "Casi: " : "Era: ") + "<b>" + esc(it.answer) + "</b></p>";
     // the time spent reading the right phrase is given back
@@ -6318,7 +6378,7 @@
         return "<p>🏅 <b>" + esc(b.name) + "</b> — " + esc(b.desc) + "</p>";
       }).join("")) +
       '<div class="row centerrow"><button class="btn" id="lagain">Otra vez</button>' +
-      '<button class="btn ghost" id="toggi">Inicio</button></div></div>';
+      '<button class="btn ghost" id="toggi">Inicio</button></div></div>' + lampoMalHtml();
   }
 
   /* ------------------------------------------------------------ desafíos */
@@ -8515,7 +8575,8 @@
         v.ricostruzione.paragraphs.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ol>";
     }
     return '<div class="card"><div class="scorebig"><b>' + r.pct + " %</b><span>" + r.ok + " / " + r.n + "</span></div>" +
-      (r.detail ? '<table class="res">' + r.detail.map(function (d) {
+      (r.detail && window.Tramo && Tramo.filas ? Tramo.filas(r.detail, es.prova === "ascolto" ? v.ascolto.turns.map(function (t) { return t[1]; }).concat(v.monologo ? v.monologo.text : []) : [], ' lang="' + LG.tts + '"', "Examen C1")
+        : r.detail ? '<table class="res">' + r.detail.map(function (d) {
         return '<tr><td lang="' + LG.tts + '">' + esc(d[0]) + "</td><td>" + (d[1] ? "✓" : "✗ " + esc(d[2] || "")) + "</td></tr>";
       }).join("") + "</table>" : "") + tail +
       '<div class="row" style="margin-top:12px"><button class="btn" id="eback3">← Volver al examen</button></div></div>';
@@ -9512,7 +9573,7 @@
         el.classList.add("bad");
         if (misses === 1) {
           $("#fb").innerHTML = '<div class="feedback prompt"><div class="verdict">🔎 Esa está bien.</div>' +
-            "<p>Pista: el error es de <b>" + esc(label) + "</b>.</p></div>";
+            "<p>" + (label ? "Pista: el error es de <b>" + esc(label) + "</b>." : "Leela de nuevo, palabra por palabra: el error está en otra.") + "</p></div>";
         } else reveal();
       };
     });
@@ -9965,7 +10026,9 @@
   Crase.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
     first: function () { return !state.crase; }, fx: function (ok) { if (ok) fx.right(); else fx.wrong(); },
     done: function (n, of) { var was = state.crase; state.crase = { pct: Math.max(Math.round(n / of * 100), was ? was.pct : 0), at: Date.now() }; gain(10 + n); persist(); renderHeader(); } });
-  Eligiendo.attach({ esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
+  if (window.Explicame) Explicame.attach({ esc: esc, mk: mk, key: aiKey, ask: iaAsk,
+    save: function (k) { k = cleanKey(k); try { if (k) localStorage.setItem(AI_KEY, k); } catch (e) { /* */ } } });
+  Eligiendo.attach({ was: function () { return UI.wasThis; }, esc: esc, mk: mk, tts: function () { return LG.tts; }, render: render, back: backTo, leave: leave,
     // a piece of the text with its glossed words to tap, like the reading itself
     words: function (ep, s) {
       return String(s).split(/(\s+)/).map(function (t) {
@@ -10015,7 +10078,7 @@
   // Escritura guiada (escritos.js): lo que necesita de la app.
   if (window.Escritos) Escritos.attach({
     state: function () { return state; }, persist: persist, gain: gain, render: render, go: go, toast: toast,
-    esc: esc, plate: plate, fx: fx, startRound: startRound,
+    esc: esc, mk: mk, dic: function () { return glossario || toque; }, plate: plate, fx: fx, startRound: startRound,
     show: function (s) { view.screen = s; render(); window.scrollTo(0, 0); },
     toWeek: function () { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
   });

@@ -162,12 +162,18 @@
         if (ok) S.q++;
         all("[data-req]", function (x) { x.disabled = true; if (x.dataset.req === a) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
         H.sound(ok);
-        setTimeout(function () {
+        var sigue = function () {
           if (S !== mineS || !b.isConnected) return;
           S.k++; S.opts = null;
           if (S.k >= t.questions.length) finish(t);
           H.render();
-        }, ok ? 650 : 1600);
+        };
+        if (ok) return void setTimeout(sigue, 650);
+        // missed: where the text says it, and on with a tap
+        var ev = root.Letture && root.Letture.evidence(t, { id: t.id + ":" + S.k }), d = document.createElement("div");
+        d.innerHTML = (ev ? '<p class="pu-ev">📄 El texto dice: ' + lang("«" + ev + "»") + "</p>" : "") + (root.Explicame ? root.Explicame.boton({ id: t.id + ":" + S.k, prompt: "Comprensión de un texto. " + t.questions[S.k][0], stem: t.text, options: t.questions[S.k][1], answer: a, given: b.dataset.req, note: ev ? "El texto dice: " + ev : "" }) : "") + '<button class="btn re-sig" style="margin-top:10px">Seguir</button>';
+        b.parentNode.parentNode.appendChild(d);
+        d.querySelector(".re-sig").onclick = sigue; d.querySelector(".re-sig").focus();
       };
     });
   }

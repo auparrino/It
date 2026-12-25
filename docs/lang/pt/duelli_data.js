@@ -1276,7 +1276,7 @@
       B("Ele fala rápido, ___ eu entendo tudo.", "mas", "mais", "eu entendo tudo", "Rápido, **pero** lo entiendo → *mas*."),
       A("Quem ___ vem com a gente?", "mais", "mas", "Quem", "«¿Quién **más** viene?» → *mais*."),
       B("Ela vem, ___ vai chegar tarde.", "mas", "mais", "vai chegar tarde", "Viene, **pero** tarde → *mas*."),
-      A("Dois ___ dois são quatro.", "mais", "mas", "são quatro", "La cuenta: «dos **más** dos» → *mais*."),
+      A("Até o meu gato sabe: dois ___ dois são quatro.", "mais", "mas", "são quatro", "La cuenta: «dos **más** dos» → *mais*."),
       B("O filme é longo, ___ vale a pena.", "mas", "mais", "vale a pena", "Largo, **pero** vale la pena → *mas*.")
     ] },
 

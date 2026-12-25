@@ -53,7 +53,7 @@ WEEK = {
                       why="*Την* es «la» y *ξέρω* es «yo conozco»: la conozco a ella."),
                     q("Perdiste la billetera (*το πορτοφόλι*). «La perdí» es…", "Το έχασα.", ["Το έχασα.", "Την έχασα.", "Έχασα το."],
                       why="*το πορτοφόλι* es neutro: *το*, y va delante del verbo."),
-                    q("¿A qué se parecen *τον, την, το*?", "al artículo en acusativo", ["al artículo en acusativo", "a los posesivos", "al verbo *είμαι*"],
+                    q("¿A qué se parecen *τον, την, το*?", "al artículo en acusativo", ["al artículo en acusativo", "a los posesivos", "al verbo είμαι"],
                       why="*Τον Νίκο* y *τον ξέρω*: es la misma palabra, sin el sustantivo."),
                 ],
             },

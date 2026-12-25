@@ -114,7 +114,7 @@ WEEK = {
                       why="*παίξ-* más *-α* da dos sílabas: falta una para el acento y se agrega *έ-*."),
                     q("«Nos quedamos» (ayer) es…", "μείναμε", ["μείναμε", "έμειναν", "μένουμε"],
                       why="*-αμε* es «nosotros», y con tres sílabas no hace falta la *έ-*; *έμειναν* es «se quedaron»."),
-                    q("¿Por qué *αγόρασα* no lleva έ-?", "porque ya tiene sílabas de sobra para el acento", ["porque ya tiene sílabas de sobra para el acento", "porque termina en *-α*", "porque es irregular"],
+                    q("¿Por qué *αγόρασα* no lleva έ-?", "porque ya tiene sílabas de sobra para el acento", ["porque ya tiene sílabas de sobra para el acento", "porque termina en -α", "porque es irregular"],
                       why="*Αγόρασα* ya tiene dónde llevar el acento: la tercera desde el final. El *έ-* se agrega solo si falta esa sílaba."),
                 ],
             },
