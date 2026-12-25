@@ -711,7 +711,7 @@
     "stem": "tenere la destra → tu: ___ la destra · Lei: ___ la destra",
     "answer": "tieni | tenga",
     "alt": [],
-    "note": "Tenere diptonga en tu (tieni) y lleva -g- en Lei (tenga)."
+    "note": "Con *tu*, la e se vuelve «ie», como en «tienes»: *tieni*. Con *Lei* aparece una g: *tenga*."
    },
    {
     "label": "d",
@@ -794,7 +794,7 @@
     "stem": "Sentate. / Siéntense. (sedersi) → tu: ___ · voi: ___",
     "answer": "siediti | sedetevi",
     "alt": [],
-    "note": "Sedersi diptonga en tu (sièditi) pero no en voi (sedètevi)."
+    "note": "Con *tu* la e se vuelve «ie», *siediti*; con *voi* no, *sedetevi*."
    },
    {
     "label": "d",
@@ -2409,7 +2409,7 @@
     "stem": "Possiamo stare a casa se tu non vuoi uscire. → Possiamo stare a casa a meno che tu non ___ uscire.",
     "answer": "voglia",
     "alt": [],
-    "note": "A meno che (non) rige congiuntivo; el non es expletivo."
+    "note": "A meno che (non) pide congiuntivo; el *non* no niega nada."
    },
    {
     "label": "d",

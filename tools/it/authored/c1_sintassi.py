@@ -189,7 +189,7 @@ ITEMS = [
          prompt="Elegí la correcta (sin preposición).",
          stem="Preferisco ___ restare qui.",
          options=["—", "di", "a"], answer="—",
-         note="Modales y preferire/desiderare/amare van con infinitivo desnudo."),
+         note="*Preferire* va pegado al verbo que sigue, sin nada en el medio, como «prefiero quedarme». Igual *volere*, *potere*, *dovere*, *desiderare* y *amare*."),
     dict(id="c1-prep-04", type="choice", topic="preposizioni",
          prompt="Elegí la correcta.",
          stem="Mi dimentico sempre ___ chiamarla.",

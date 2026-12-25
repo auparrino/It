@@ -78,7 +78,7 @@ ITEMS = [
     dict(id="b2-prep-05", type="choice", topic="articoli",
          prompt="Elegí el artículo correcto.",
          stem="___ zio di Marco.", options=["Lo", "Il", "L'"], answer="Lo",
-         note="«Lo» ante z, s+consonante, gn, ps, x, y semiconsonántica."),
+         note="*Lo* va delante de z, de s + consonante, de *gn*, *ps*, *x* e *y*: *lo zio*, *lo studente*, *lo yogurt*."),
     dict(id="b2-prep-06", type="choice", topic="articoli",
          prompt="Elegí el artículo correcto.",
          stem="___ studenti sono in classe.", options=["Gli", "I", "Li"], answer="Gli",

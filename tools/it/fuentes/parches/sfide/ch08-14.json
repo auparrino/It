@@ -1939,7 +1939,7 @@
     "alt": [
      "bello quel giardino"
     ],
-    "note": "Bello delante del sustantivo se trunca como el artículo: bel giardino."
+    "note": "Delante del sustantivo, *bello* se corta como el artículo: *il giardino*, *bel giardino*."
    },
    {
     "label": "b",
@@ -2821,7 +2821,7 @@
     "stem": "Non c'è ___ problema.",
     "answer": "nessun",
     "alt": [],
-    "note": "Nessuno se trunca como uno: nessun problema."
+    "note": "*Nessuno* se corta igual que *uno*: *un problema*, *nessun problema*."
    },
    {
     "label": "b",

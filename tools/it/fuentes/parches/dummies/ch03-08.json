@@ -222,7 +222,7 @@
    "answer": "medici",
    "alt": [],
    "drop": false,
-   "note": "*medico* es esdrújula: pierde el sonido duro y hace *medici* (como *amico → amici*); las graves suelen conservarlo (*fuoco → fuochi*)."
+   "note": "Mirá dónde va la fuerza. En *mèdico* cae lejos del final, y la c cambia de sonido: *medici*, como en *amico → amici*. En *fuoco* cae justo antes de la última sílaba, y la c se queda como está: *fuochi*."
   },
   "d03-019": {
    "consigna": "Escribí el plural del sustantivo.",
@@ -231,7 +231,7 @@
    "answer": "baci",
    "alt": [],
    "drop": false,
-   "note": "En -cio con i átona la i desaparece en plural: *bacio → baci* (no «bacii»)."
+   "note": "La i de *bacio* no se pronuncia fuerte, así que en plural queda una sola: *baci*, no «bacii»."
   },
   "d03-020": {
    "consigna": "Escribí el plural del sustantivo.",
@@ -240,7 +240,7 @@
    "answer": "vecchi",
    "alt": [],
    "drop": false,
-   "note": "En -io con i átona queda una sola i: *vecchio → vecchi*; se escriben dos solo si la i es tónica (*zio → zii*)."
+   "note": "Queda una sola i: *vecchio → vecchi*. Se escriben dos solo cuando la fuerza cae en esa i, como en *zìo → zii*."
   },
   "d03-021": {
    "consigna": "Escribí el plural. Ojo: algunos sustantivos no cambian y otros tienen plural masculino y femenino.",
@@ -1089,7 +1089,7 @@
    "answer": "grandi",
    "alt": [],
    "drop": false,
-   "note": "Los adjetivos en -e tienen una sola forma para M y F: plural en -i."
+   "note": "Los adjetivos en -e son iguales para masculino y femenino, y hacen el plural en -i."
   },
   "d05-005": {
    "consigna": "Concordá el adjetivo entre paréntesis con el sustantivo (género y número).",
@@ -1712,7 +1712,7 @@
    "answer": "dorme",
    "alt": [],
    "drop": false,
-   "note": "*dormire* no lleva -isc- y no diptonga como en castellano: *dorme* (no «duerme»)."
+   "note": "*dormire* no lleva -isc-, y la o no se vuelve «ue» como en castellano: *dorme*, no «duerme»."
   },
   "d06-043": {
    "consigna": "Conjugá el verbo entre paréntesis en presente (algunos -ire llevan -isc-).",
@@ -1766,7 +1766,7 @@
    "answer": "preferisco",
    "alt": [],
    "drop": false,
-   "note": "*preferire* lleva -isc-: *preferisco* (no «prefiero» con diptongo)."
+   "note": "*preferire* lleva -isc-: *preferisco*. La e no se vuelve «ie» como en «prefiero»."
   },
   "d06-049": {
    "consigna": "Conjugá el verbo entre paréntesis en presente (algunos -ire llevan -isc-).",
@@ -2029,7 +2029,7 @@
     "Scii o fai sport?"
    ],
    "drop": false,
-   "note": "*sciare* conserva las dos i en *tu scii* porque la i es tónica; «hacer un deporte» = *fare uno sport* (con *uno* ante s + consonante)."
+   "note": "*sciare* conserva las dos i en *tu scii* porque la fuerza cae en la primera; «hacer un deporte» = *fare uno sport* (con *uno* ante s + consonante)."
   },
   "d06-071": {
    "consigna": "Traducí al italiano.",

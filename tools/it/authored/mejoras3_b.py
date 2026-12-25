@@ -295,7 +295,7 @@ ITEMS = [
          "disponibili sono {insufficienti|limitate|scarse}.",
          "Il progetto è ambizioso. {Tuttavia|Ciononostante|Ciò nonostante|Nondimeno}{,|} le risorse "
          "disponibili sono {insufficienti|limitate|scarse}."],
-        "*Tuttavia* (sin embargo) es el conector adversativo del texto escrito; un *ma* bajaría el tono.",
+        "*Tuttavia* (sin embargo) es el «pero» del texto escrito; un *ma* bajaría el tono.",
         prompt=TRF),
     _tr("m3-49-04", 49, R49,
         "En caso de que surgieran problemas, le rogamos que se comunique con nosotros.",

@@ -512,7 +512,7 @@ ITEMS += [
     _var(10, "Dico loro la verità.", "escrito formal, no hablado",
          "*Loro* después del verbo es la forma cuidada, sobre todo escrita; hablando se dice *gli dico la verità*."),
     _var(11, "Il libro, l'ho letto ieri.", "escrito formal y hablado",
-         "La dislocación con pronombre (*il libro, l'ho letto*) es neostandard aceptado: se oye en todas partes y se escribe en textos no burocráticos."),
+         "La dislocación con pronombre (*il libro, l'ho letto*) es el italiano de hoy: se oye en todas partes y se escribe en textos no burocráticos."),
     _var(12, "Mo' arrivo.", "hablado, no escrito formal",
          "*Mo'* (ahora) es del centro y del sur, solo hablado; por escrito, *adesso* o *ora*."),
 ]
