@@ -490,3 +490,10 @@ details.cual > summary { display: flex; flex-wrap: wrap; gap: 2px 10px; align-it
 details.cual > summary::-webkit-details-marker { display: none; }
 .cual-f { flex: 1 1 8em; min-width: 0; color: var(--gri); font-size: .92rem; }
 details.cual > .row { padding-bottom: 14px; }
+/* lo que la interfaz dice en griego, con su traducción mientras el alfabeto es nuevo */
+.glosa, .dai small { font-weight: 400; color: var(--gri); font-size: .8em; } .dai:has(small) { display: inline-flex; flex-direction: column; line-height: 1.05; padding-top: 3px; padding-bottom: 3px; } nav button .tab-es { display: flex; flex-direction: column; align-items: center; line-height: 1.1; font-size: .8rem; } .tab-es small { font-weight: 400; font-size: .7rem; }
+table.gram .say { border: 0; background: none; padding: 6px 4px; color: var(--gri); cursor: pointer; }
+/* letters and an example: the sound beside it, not under it */
+.chica table.gram td:has(> .say) { white-space: nowrap; } .chica table.gram :is(th, td) { padding-left: 3px; padding-right: 3px; vertical-align: middle; } .chica table.gram th { font-size: .74rem; } .chica table.gram .say { padding: 6px 0 6px 2px; }
+/* las otras rondas de la práctica, desde la lista del resultado: toda la fila se toca */
+ol.rondas li:has(> .ronda-ir) { position: relative; } .ronda-ir { font: inherit; color: var(--prim); background: none; border: 0; padding: 0; cursor: pointer; } .ronda-ir::after { content: ""; position: absolute; inset: 0; }

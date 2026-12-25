@@ -104,7 +104,7 @@ ITEMS = [
          note="En italiano ch = [k] siempre: Michelangelo, Chianti, chiesa."),
     dict(id="rf-1-19", type="choice", topic="ortografia", level="A1",
          prompt="Elegí la forma correcta (ellos tienen).",
-         stem="Loro ___ fame.", options=["hanno", "anno", "hano"], answer="hanno",
+         stem="Loro ___ fame.", options=["hanno", "anno", "ha"], answer="hanno",
          note="La h no suena, pero distingue: «hanno» (tienen) vs «anno» (año)."),
     dict(id="rf-1-20", type="cloze", topic="ortografia", level="A1",
          prompt="Completá con «o» (conjunción) o «ho» (verbo).",

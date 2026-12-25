@@ -25,6 +25,7 @@
 
   var LANG = {
     code: "pt",
+    glosaHasta: 0, wordsAfter: {},       // only where the interface cannot be guessed (de, el)
     name: "Português",
     brand: "Rumo C1",
     tts: "pt-BR",
@@ -178,6 +179,7 @@
       logo: "Rumo C1", level: "nível",
       week: "Semana", weekLow: "semana", romanWeeks: false,
       of: " de ",
+      glosa: {},
       cheer: { last: "Última!", almost: "Quase lá!", half: "Metade!" },
       hello: function (h) { return h < 12 ? "Bom dia! ☀️" : h < 18 ? "Boa tarde! 🌴" : "Boa noite! 🌙"; },
       pausaUna: "un cafezinho",

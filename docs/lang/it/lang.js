@@ -12,6 +12,7 @@
 
   var LANG = {
     code: "it",
+    glosaHasta: 0, wordsAfter: {},       // only where the interface cannot be guessed (de, el)
     name: "Italiano",
     brand: "La Via C1",
     tts: "it-IT",
@@ -168,6 +169,7 @@
       logo: "Via C1", level: "livello",
       week: "Settimana", weekLow: "settimana", romanWeeks: true,
       of: " di ",
+      glosa: {},
       cheer: { last: "Ultima!", almost: "Ci sei quasi.", half: "A metà." },
       hello: function (h) { return (h < 13 ? "Buongiorno" : h < 19 ? "Buon pomeriggio" : "Buonasera") + "! 👋"; },
       pausaUna: "una pausa caffè",

@@ -422,7 +422,9 @@
     /* La ayuda de lectura (app.js): debajo de una palabra griega, cómo
        suena, hasta la semana «until» (después el alumno ya lee solo; se
        apaga antes desde el perfil). */
-    sound: { of: sound, until: 4 },
+    sound: { of: sound, until: 4,
+             // two spellings of the same sound (devolucion.js)
+             mismo: "Suena bien, pero se escribe con otra letra: la «i» puede ser *ι, η, υ, ει, οι*; la «o», *ο, ω*; la «e», *ε, αι*." },
 
     slip: { falta_tilde: "lleva acento escrito", sobra_tilde: "va sin acento", otra_tilde: "el acento va en otra sílaba" },
 

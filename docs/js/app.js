@@ -482,11 +482,18 @@
   /* «Cómo se arma»: the sentence word by word (docs/js/desglose.js): the
      verb each form comes from with its tense and person, the contractions,
      what each piece means.  Open when it is new or was missed. */
-  function desgloseHtml(text, open) {
+  function desgloseHtml(text, open, solo) {
     if (!window.Desglose || !glossario || !text || spanishText(text)) return "";
     var ls;
     // the student's week: tense names only once the theory has taught them
     try { ls = Desglose.lines(text, { gloss: glossario, week: (state && state.unlocked) || 1, max: 7 }); } catch (e) { return ""; }
+    // a word learnt whole (arrivederci, prego) is that word: not «arrivedere + ci, pegado al final del infinitivo»
+    var enteras = Drills.vocabWords ? Drills.vocabWords(course, state.unlocked || 1) : {};
+    ls = ls.map(function (l) {
+      var m = /^\*([^*]+)\*/.exec(l), v = m && enteras[m[1].toLowerCase()];
+      return v && !/ — «/.test(l.slice(0, m[0].length + 4)) ? m[0] + " — «" + v + "»" : l;
+    });
+    if (solo) ls = ls.filter(function (l) { var m = /^\*([^*]+)\*/.exec(l); return !m || m[1].toLowerCase() !== String(solo).toLowerCase(); });
     if (!ls.length) return "";
     return '<details class="desglose"' + (open ? " open" : "") + "><summary>🔎 Palabra por palabra</summary><ul>" +
       ls.slice(0, 7).map(function (l) {
@@ -670,7 +677,7 @@
     var ch = UI.cheer || {};
     var t = n < 3 ? "" : i === n - 1 ? ch.last : i >= Math.ceil(n * 0.75) ? ch.almost
           : n >= 6 && i === Math.floor(n / 2) ? ch.half : "";
-    return t ? '<span class="dai">' + t + "</span>" : "";
+    return t ? '<span class="dai">' + t + (glosa(t) ? " <small>" + esc(glosa(t)) + "</small>" : "") + "</span>" : "";
   }
 
   function stopLampo() {
@@ -1383,10 +1390,12 @@
   function isCurrent(w) { return w.week === Math.min(state.unlocked || 1, NW()); }
   // The mission of the step to do now (the button of the path).
   function nextStep(w) {
-    var ps = pasosOf(w, isCurrent(w)), i = Camino.toca(ps);
+    var ps = pasosOf(w, isCurrent(w)), i = tocaAhora(w, ps);
     return i >= 0 ? ps[i].next : nextMission(w);
   }
   function stepName(k) { return (UI.steps || {})[k] || k; }
+  // The interface speaks the language: while the alphabet is new, with what it says next to it (UI.glosa, LANG.glosaHasta).
+  function glosa(t) { return (state.unlocked || 1) <= (LG.glosaHasta || 0) ? (UI.glosa || {})[t] || "" : ""; }
   function night() { return themeNow() === "dark"; }
   function trailWidth() { return Math.max(320, Math.min(430, document.documentElement.clientWidth || 390)); }
   function plainText(h) { return String(h == null ? "" : h).replace(/<[^>]*>/g, ""); }
@@ -1434,13 +1443,13 @@
   function caminoHtml(w, o) {
     o = o || {};
     view.week = w.week;
-    var cur = isCurrent(w), ps = pasosOf(w, cur), ac = Camino.toca(ps);
+    var cur = isCurrent(w), ps = pasosOf(w, cur), ac = tocaAhora(w, ps);
     if (ac < 0 && !w.boss && cur) ps.some(function (p, i) { if (!p.done) ac = i; return !p.done; });
     var started = weekStat(w.week).attempts || lessonRead(w.week) || nextSession(w) > 0;
     var kick = '<button class="kick" data-tab="percorso">' + "Semana " + w.week + " de " + NW() + " · " + esc(w.level) + ' <span aria-hidden="true">▾</span><span class="sr"> · ver el curso entero</span></button>';
     var nodes = ps.map(function (p, i) {
       var st = p.done && i !== ac ? "ya" : i === ac ? "ac" : "", nx = p.next, name = stepName(p.key);
-      return { key: p.key, st: st, cls: p.req ? "" : "libre", title: esc(name),
+      return { key: p.key, st: st, cls: p.req ? "" : "libre", title: esc(name) + (glosa(name) ? ' <small class="glosa">' + esc(glosa(name)) + "</small>" : ""),
         // the name of the step says what it is: «Lección 2/5: …» loses its first word
         sub: st === "ya" ? "Hecho" + (p.items.length > p.n ? " · " + (p.items.length - p.n) + " más, si querés" : "") : nx.title.replace(p.key === "leccion" ? /^Lección:? / : /^(Lectura y comprensión|Lectura larga|Lectura|Cultura|Duelo|Frases|Escucha larga|Escucha corta|Dictogloss): /, "") + (p.req || st === "ac" ? "" : ' <i class="op">opcional</i>'),
         attr: 'data-paso="' + p.key + '"', btn: i === ac ? (started ? "Seguir" : "Empezar") : "",
@@ -2782,7 +2791,8 @@
   function renderLook(b, i) {
     return '<section class="blk">' + stepBadge("👀", "Mirá") + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") +
       lookList(b, b.ex, String(i)) +
-      '<p class="muted small">Fijate en lo marcado. La regla, en la pantalla siguiente.</p></section>';
+      // every word marked whole: there is nothing in particular to look at
+      '<p class="muted small">' + (b.ex.every(function (p) { return /^\*[^*]+\*$/.test(String(p[0]).trim()); }) ? "Escuchalos y leelos en voz alta." : "Fijate en lo marcado.") + " La regla, en la pantalla siguiente.</p></section>";
   }
   /* 🤔 «¿Qué notás?» (Lezione.notice): the examples and a question on the
      rule, answered before the rule.  No heading: it often says the rule.
@@ -2868,11 +2878,13 @@
     var t = b.table, head = t.head || [], rows = t.rows || [];
     var from = st && st.from != null ? st.from : 0, to = st && st.to != null ? st.to : rows.length;
     var chunks = (st && st.chunks) || 1, chunk = (st && st.chunk) || 0;
-    var cards = tarjetasDe(b, i, from, to);
+    // letters and short words fit side by side: a table, not a card for each letter
+    var angosta = head.length >= 3 && [head].concat(rows).reduce(function (c, f) { f.forEach(function (x, j) { c[j] = Math.max(c[j] || 0, strip(x || "").length); }); return c; }, []).reduce(function (a, x) { return a + x; }, 0) <= 38;
+    var cards = angosta ? renderBlock({ table: { head: head, rows: rows.slice(from, to) } }, i, "a").replace(/^<section class="blk">|<\/section>$/g, "") : tarjetasDe(b, i, from, to);
     return '<section class="blk">' + stepBadge("🗂️", chunks > 1 ? "La tabla · " + (chunk + 1) + " de " + chunks : "La tabla") +
       (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") +
-      '<div class="rowcards">' + cards + "</div>" +
-      (chunk === chunks - 1 ? '<details class="more"><summary>Ver la tabla entera</summary>' +
+      (angosta ? '<div class="chica">' + cards + "</div>" : '<div class="rowcards">' + cards + "</div>") +
+      (chunk === chunks - 1 && chunks > 1 ? '<details class="more"><summary>Ver la tabla entera</summary>' +
         renderBlock({ table: b.table }, i, "a").replace(/^<section class="blk">|<\/section>$/g, "") + "</details>" : "") +
       "</section>";
   }
@@ -3082,7 +3094,18 @@
   function alterna(left) {
     var a = runKinds.slice(-2), k = a[0];
     if (a.length < 2 || a[1] !== k || !left[0] || left[0].kind !== k) return left[0];
+    // the words are written: where the alphabet is new, not before the lesson that says how (LANG.wordsAfter: { week: session })
+    var espera = (LG.wordsAfter || {})[view.week];
+    if (espera && left.some(function (x) { return x.kind === "lez" && +x.arg < espera; })) return left[0];
     return left.filter(function (x) { return x.kind === "vocab" && k !== "vocab"; })[0] || left[0];
+  }
+  // The step of the path that is on: the one «Sigue» has just named, or the first with something left.
+  function tocaAhora(w, ps) {
+    var ac = Camino.toca(ps);
+    if (ac < 0 || !isCurrent(w)) return ac;
+    var m = alterna(weekPlan(w).filter(function (x) { return !x.done && !x.opt; })), i = -1;
+    if (m) ps.forEach(function (p, k) { if (i < 0 && !p.done && p.next && p.next.kind === m.kind && p.next.arg === m.arg) i = k; });
+    return i >= 0 ? i : ac;
   }
   function aire() {
     var x = Expediente.now(state, state.unlocked || 1), p = window.Puntate ? Puntate.now(state, Math.min(state.unlocked || 1, 52)) : null, e;
@@ -3990,7 +4013,7 @@
         '<div class="fes">' + esc(wv[1]) + "</div>" +
         (wv[3] ? '<div class="call tip"><b>Cómo se usa</b><p>' + mk(wv[3]) + "</p></div>" : "") +
         (wv[2] ? '<div class="note">' + esc(wv[2]) + "</div>" : "") +
-        desgloseHtml(wv[2], false) +
+        desgloseHtml(wv[2], false, wv[0]) +
         '<div class="row" style="margin-top:14px"><button class="btn ghost" id="sayit">🔊 Escuchar</button></div>' +
         '<p class="muted">En un rato te pregunto qué significa.</p>' +
         keywordBox(wv[0]) +
@@ -5241,6 +5264,7 @@
     if (gained) xpFly(gained);
 
     var label = opts.label || { giusto: pick(UI.giusto), quasi: UI.quasi, sbagliato: pick(UI.sbagliato) }[verdict];
+    label = String(label).replace(/^[^.!¡]+[.!]/, function (x) { return glosa(x) ? x + " (" + glosa(x) + ")" : x; });
     // what the learner can claim as valid: this answer, or the one before «Ver la respuesta»
     var claimGiven = String(given || "").trim() ? given : round.tried ? round.lastGiven || "" : "";
     var rp = rightParts(it, given, q, extra, { ms: took, seen: seenBefore, fixed: !!opts.fixed, target: dg && dg.target });
@@ -5554,12 +5578,12 @@
       var p = null;
       if (view.screen === "gioco" && round && round.i < round.items.length) {
         p = { type: "round", week: view.week, tab: view.tab, at: Date.now(),
-              round: { kind: round.kind, arg: round.arg, from: round.from, items: round.items, i: round.i,
+              round: { kind: round.kind, arg: round.arg, from: round.from, items: round.items, n: round.n, i: round.i,
                        right: round.right, close: round.close, wrong: round.wrong, fixed: round.fixed || 0,
                        combo: round.combo, bestCombo: round.bestCombo,
                        lives: round.lives === Infinity ? null : round.lives, maxLives: round.maxLives,
                        xp: round.xp, again: round.again, log: round.log, askPredict: !!round.askPredict, predict: round.predict,
-                       week: round.week, planDone: round.planDone } };
+                       week: round.week, planDone: round.planDone, plan0: round.plan0 } };
       } else if (view.screen === "lezione" && les && les.i < les.steps.length) {
         p = { type: "lezione", week: les.w.week, part: les.part, sess: les.sess, at: Date.now(), steps: les.steps, i: les.i, right: les.right, asked: les.asked };
       }
@@ -5602,6 +5626,8 @@
     if (p.type === "round") {
       round = Object.assign({ answered: false, picked: [], tried: false, lastGiven: null, firstCat: null }, p.round);
       if (round.lives === null) round.lives = Infinity;
+      // its length, without the misses asked again (a round saved before 4.6 does not say it)
+      if (!round.n) round.n = round.items.filter(function (x) { return x && !x.retry && !x.ins && !x.unamas; }).length;
       view.week = p.week; view.tab = p.tab || "oggi"; view.screen = "gioco";
     } else {
       les = { w: course.weeks[p.week - 1], sess: pendingSession(p), part: p.part == null ? null : p.part, steps: p.steps, i: p.i, right: p.right, asked: p.asked, answered: false };
@@ -5877,7 +5903,7 @@
     if (round.kind !== "practica") return "";
     var P = Rondas.plan(state, round.week), me = P.list.filter(function (x) { return x.id === round.arg; })[0];
     return '<ol class="rondas">' + P.list.map(function (x) {
-      return '<li class="' + (x.done ? "ya" : "") + (x === me ? " es" : "") + '"><b>' + x.name + "</b> <span>" + (x.pct != null ? x.pct + " %" + (x.done ? "" : " · otra vez") : x.n + " ejercicios") + "</span></li>";
+      return '<li class="' + (x.done ? "ya" : "") + (x === me ? " es" : "") + '">' + (x === me || !lessonRead(round.week) ? "<b>" + x.name + "</b>" : '<button class="ronda-ir" data-ronda="' + x.id + '"><b>' + x.name + "</b></button>") + " <span>" + (x.pct != null ? x.pct + " %" + (x.done ? "" : " · otra vez") : x.n + " ejercicios") + "</span></li>";
     }).join("") + "</ol>" + (P.all ? '<p class="note">La práctica de la semana está completa.</p>'
       : me && !me.done ? '<p class="note">Con menos de ' + Rondas.PASA + " % conviene repetirla ahora, con otros ejercicios. Con la segunda vez queda hecha.</p>" : "");
   }
@@ -7005,7 +7031,7 @@
     var LIB = { frasi: 1, leggi: 1, biblio: 1 }, at = LIB[view.tab] ? "biblio" : view.tab === "io" ? "io" : "oggi", ICO = { oggi: "camino", biblio: "biblio", io: "yo" };
     nav.innerHTML = TABS.map(function (t) {
       return '<button class="' + (at === t[0] ? "on" : "") + '" data-tab="' + t[0] + '"' + (at === t[0] ? ' aria-current="page"' : "") + ">" +
-        "<span>" + (Iconos.svg(ICO[t[0]], 26) || t[1]) + "</span>" + t[2] + "</button>";
+        "<span>" + (Iconos.svg(ICO[t[0]], 26) || t[1]) + "</span>" + (glosa(t[2]) ? '<span class="tab-es">' + t[2] + "<small>" + esc(glosa(t[2])) + "</small></span>" : t[2]) + "</button>";
     }).join("");
     nav.querySelectorAll("[data-tab]").forEach(function (b) {
       b.onclick = function () { go(b.dataset.tab); };
@@ -7391,6 +7417,10 @@
       view.week = +b.dataset.mw; view.tab = "percorso";
       goMission(b.dataset.mk, b.dataset.ma === "" ? undefined : b.dataset.ma);
       if (round && view.screen === "gioco") round.from = "briefing";
+    });
+    // the other rounds of the practice, from the list: it looked like a menu and did nothing
+    document.querySelectorAll("[data-ronda]").forEach(function (b) {
+      b.onclick = function () { var from = round.from; view.week = round.week; startRound("practica", b.getAttribute("data-ronda")); if (round) round.from = from; };
     });
     on("#ronda2", function () { var from = round.from; view.week = round.week; goMission("play"); if (round) round.from = from; });
     on("#totrampas", function () { if (window.Capas) Capas.openSub("trampas"); });
