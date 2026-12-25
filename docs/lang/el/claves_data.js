@@ -722,6 +722,22 @@
       clave: "*Χρόνος* está en «**crono**grama» y en «**cróni**co». *Καιρός* se mira por la ventana. Y *ώρα* es la hora, y también «un buen rato»: *πολλή ώρα*." },
     { id: "me-quedo-me-va-quedamos", week: 28, b: { "28.7": "Μένω" }, pide: "¿Seguís ahí, te queda lindo, o arreglaron algo?",
       g: [["μένω, έμεινα", "seguís ahí", "=me **quedé** en casa"], ["μου πάει", "te queda lindo", "=te **queda** bien el azul"], ["κανονίζω", "arreglaron algo", "=**quedamos** a las ocho"]],
-      clave: "*Μου πάει* es nuestro «no **me va**»: la ropa te «va» o no te «va». Y *μένω* es quedarse y también vivir: uno vive donde se queda." }
+      clave: "*Μου πάει* es nuestro «no **me va**»: la ropa te «va» o no te «va». Y *μένω* es quedarse y también vivir: uno vive donde se queda." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "me-o-mou", week: 25, b: { "25.7": "Με νοιάζει" }, d: ["menoiazei"], pide: "¿Con «a él», ese verbo pide τον o του?",
+      g: [["με, σε, τον", "τον: importa, interesa, molesta", "=**me importa**"], ["μου, σου, του", "του: gusta, falta, parece", "=**me gusta**"]],
+      clave: "El castellano dice «me» para todo y no ayuda: son dos listas. La de *με* es la de lo que te **toca**: te importa, te interesa, te molesta, te duele." },
+    { id: "llena-de-o-para", week: 30, b: { "30.7": "Ένα ποτήρι" }, pide: "¿Llena de, o para?",
+      g: [["ποτήρι κρασί", "llena de", "=una copa **con** vino"], ["ποτήρι του κρασιού", "para", "=una copa **para** vino, vacía"]],
+      clave: "Si te lo podés tomar, van las dos palabras juntas: *ένα ποτήρι κρασί*. Si lo podés lavar y guardar, va el genitivo: *ένα ποτήρι του κρασιού*." },
+    { id: "vago-comilon-marron", week: 34, b: { "34.7": "Τεμπέλης" }, pide: "¿Cómo es, qué hace de más, o de qué color?",
+      g: [["τεμπέλης, -α, -ικο", "cómo es", "=es un **vago**"], ["φαγάς, -ού", "qué hace de más", "=es un **comilón**"], ["καφετής, -ιά, -ί", "de qué color", "=es **marrón**"]],
+      clave: "El *-άς* es nuestro «-**ón**»: *φαγάς*, comil**ón**; *υπναράς*, dormil**ón**. Y *καφετί* es el color del *καφές*: café." },
+    { id: "idea-o-hecho", week: 41, b: { "41.8": "Το να ζεις" }, d: ["tonaoti"], pide: "¿Es una idea, o pasó de verdad?",
+      g: [["το να + verbo", "una idea", "=**encontrar** casa es difícil"], ["το ότι + verbo", "pasó de verdad", "=**que hayas venido** me alegra"]],
+      clave: "Es el mismo reparto de siempre: *να* para lo que se quiere o se imagina, *ότι* para lo que se sabe. El *το* de adelante solo lo vuelve tema." },
+    { id: "a-ojo", week: 43, b: { "43.6": "Καμιά δεκαριά" },
+      clave: "*-αριά* es nuestro «-**ena**»: *δεκαριά*, dec**ena**; *εικοσαριά*, veint**ena**. Y *καμιά* adelante es el «**unas**» de «unas veinte personas»." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

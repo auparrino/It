@@ -33,7 +33,7 @@ WEEK = {
         "parts": [
             {"h": "Objetos y pronombres en el campo medio", "blocks": [0, 1]},
             {"h": "TeKaMoLo y el lugar de nicht", "blocks": [2, 3, 4]},
-            {"h": "Foco, Vorfeld y Nachfeld", "blocks": [5, 6, 7]},
+            {"h": "Foco, Vorfeld y Nachfeld", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -198,6 +198,86 @@ WEEK = {
                       why="Una relativa larga pesa: se deja para después del verbo final. Un pronombre va siempre temprano."),
                 ],
             },
+            {
+             "h": "Keineswegs, kaum, nirgends: negar más y negar menos",
+             "r": "Entre *ja* y *nicht* hay grados. Negar **del todo**: ***gar nicht***, ***überhaupt nicht*** y, por escrito, ***keineswegs***. Negar **casi** todo: ***kaum***, apenas. En **ningún lado**: ***nirgends***. Y dos negaciones se anulan: *nicht unwichtig* es «bastante importante».",
+             "table": {
+              "head": [
+               "Alemán",
+               "Castellano",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "gar nicht, überhaupt nicht",
+                "para nada",
+                "Das stimmt gar nicht."
+               ],
+               [
+                "keineswegs",
+                "de ninguna manera (escrito)",
+                "Das ist keineswegs sicher."
+               ],
+               [
+                "kaum",
+                "apenas, casi no",
+                "Ich habe kaum geschlafen."
+               ],
+               [
+                "nirgends, nirgendwo",
+                "en ningún lado",
+                "Ich finde ihn nirgends."
+               ],
+               [
+                "nicht unwichtig",
+                "nada despreciable, bastante importante",
+                "Der Preis ist nicht unwichtig."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Das ist *keineswegs* sicher.",
+               "No es seguro ni mucho menos."
+              ],
+              [
+               "Ich habe heute Nacht *kaum* geschlafen.",
+               "Anoche casi no dormí."
+              ],
+              [
+               "Ich kann meinen Schlüssel *nirgends* finden.",
+               "No encuentro la llave en ningún lado."
+              ],
+              [
+               "Es war *kaum* jemand da.",
+               "No había casi nadie."
+              ]
+             ],
+             "warn": "El castellano niega dos veces, «**no** vino **nadie**»; el alemán, una: *Es kam **niemand***. *Es kam nicht niemand* querría decir que alguien vino.",
+             "tip": "*kaum* ya niega: *Ich habe kaum geschlafen*, sin *nicht*. Es nuestro «**apenas** dormí».",
+             "q": [
+              {
+               "prompt": "«No lo encuentro en ningún lado.»",
+               "answer": "Ich finde ihn nirgends.",
+               "options": [
+                "Ich finde ihn nirgends.",
+                "Ich finde ihn nicht nirgends.",
+                "Ich finde ihn niemand."
+               ],
+               "why": "Una sola negación, y de lugar: *nirgends*."
+              },
+              {
+               "prompt": "«Die Frage ist nicht unwichtig» quiere decir…",
+               "answer": "que la pregunta importa",
+               "options": [
+                "que la pregunta importa",
+                "que la pregunta no importa",
+                "que no hay pregunta"
+               ],
+               "why": "*Nicht* + *un-*: dos negaciones que se anulan."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -292,5 +372,13 @@ WEEK = {
            [a + " " + b for a in ("Ja, ich habe es ihr gestern gegeben.", "Ja, gestern habe ich es ihr gegeben.", "Ja, ich habe es ihr schon gestern gegeben.", "Ja, ich habe es ihr gestern schon gegeben.")
             for b in ("Aber sie hat es mir noch nicht zurückgegeben.", "Sie hat es mir aber noch nicht zurückgegeben.", "Aber sie hat es mir immer noch nicht zurückgegeben.")],
            "Dos pronombres: acusativo antes que dativo, *es ihr*, *es mir*. *nicht* va al final del campo medio, justo antes del participio: *noch nicht zurückgegeben*."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Ich bin müde: Ich habe ___ geschlafen.", "kaum", ["kaum", "nirgends", "niemand"], "Casi nada → *kaum*, «apenas»."),
+        ch(2, "Elegí la forma correcta.", "Mein Handy ist weg, ich finde es ___!", "nirgends", ["nirgends", "niemand", "keineswegs"], "En ningún lado → *nirgends*."),
+        ch(2, "Elegí la forma correcta.", "Die Frage ist nicht unwichtig. Sie ist also ___.", "ziemlich wichtig", ["ziemlich wichtig", "ganz unwichtig", "kaum wichtig"], "Dos negaciones se anulan."),
+        cz(2, "Completá.", "Es war ___ jemand da, nur zwei Leute. (casi nadie)", "kaum", note="«Casi nadie» es *kaum jemand*."),
+        cz(2, "Completá.", "Der Plan ist ___ sicher, es gibt noch viele Probleme. (de ninguna manera; escrito)", "keineswegs", note="Negar del todo, por escrito → *keineswegs*."),
+        tr(2, "No encuentro la llave en ningún lado.", "Ich finde den Schlüssel nirgends", accept=["Ich finde den Schlüssel nirgends", "Ich finde den Schlüssel nirgendwo", "Ich kann den Schlüssel nirgends finden", "Ich kann den Schlüssel nirgendwo finden", "Ich finde meinen Schlüssel nirgends", "Ich finde meinen Schlüssel nirgendwo", "Ich kann meinen Schlüssel nirgends finden", "Ich kann meinen Schlüssel nirgendwo finden"], note="Una sola negación: *nirgends*."),
+        fx(2, "Gestern ist nicht niemand gekommen.", "nicht niemand", "niemand", "negacion", "El alemán niega una sola vez: *niemand*."),
     ],
 }

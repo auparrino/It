@@ -67,6 +67,7 @@
     "duel:mudartrocar": [22, "Cambiar: mudar ou trocar"],
     "duel:tentarexperimentar": [25, "Probar: experimentar, tentar, provar"],
     "duel:buscarprocurar": [21, "Llevar, traer, buscar: levar, trazer, buscar, procurar"],
+    "duel:vemvai": [42, "Vem crescendo, vai melhorando: vir e ir con gerúndio"],
     /* «La misma frase, otro sentido» */
     "sent:se-01": [4, "Describir a alguien: ser, estar, ter"],
     "sent:se-02": [7, "¿Cuándo? em, no, às, daqui a"],

@@ -46,6 +46,9 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - **Portugués sin preguntas regionales** («es al pedo, que sean de aprender portugués»): `tools/pt/regional.py` saca 46 ejercicios de la semana 46 y
   deja «Sotaque da semana» y esa lección solo para leer. El alemán de Austria y Suiza (semana 51) sigue con sus preguntas: no lo dijo de ése.
 - Falta: que él la apruebe. Y sigue la prioridad 2 (cómo se ven y explican las lecciones).
+- **Comparación con programas oficiales, manuales y apps** (`auditorias/2026-12-temarios.md`): 19 lecciones que faltaban, con clave, ejercicios y cinco duelos;
+  las del italiano, en `tools/it/lessons/programas.py` y `tools/it/authored/programas.py`. «Mi gramática» tiene el estado «floja», el mapa por nivel y la ronda
+  de lo más flojo (`referencia.js`: `weakList`, `weakItems`, `roundDone`; `startRound("flojo")`). Lo que quedó sin hacer, al final de ese archivo.
 
 ## Qué es
 

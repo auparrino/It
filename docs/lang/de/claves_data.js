@@ -862,6 +862,25 @@
       clave: "*Überlegen* es el de «lo voy a pensar»: todavía no decidiste, y por eso va con *ob*. *Denken **an*** es el de los enamorados: «pienso **en** vos»." },
     { id: "ya-esta-en-la-cabeza", week: 32, b: {}, d: ["denkenueberlegen"], pide: "¿Pensás en alguien o en algo, o estás por decidir?",
       g: [["denken an", "en alguien, en algo", "=**pienso en** vos"], ["überlegen", "estás por decidir", "=lo voy a **pensar**"]],
-      clave: "Mirá qué hay cerca: un *an* o un *daran* pide *denken*; un *ob*, un *was* o un *mir* suelto, *überlegen*, porque falta elegir." }
+      clave: "Mirá qué hay cerca: un *an* o un *daran* pide *denken*; un *ob*, un *was* o un *mir* suelto, *überlegen*, porque falta elegir." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "depende-de-que", week: 34, b: { "34.9": "«Depende»" }, pide: "¿Contestás «depende» a secas, decís de qué, o unís con «según»?",
+      g: [["es kommt darauf an", "a secas", "=¿Venís? – **Depende**"], ["hängt von … ab", "decís de qué", "=**depende del** precio"], ["je nachdem, wie", "unís: según", "=**según cómo** esté el día"]],
+      clave: "*Abhängen* tiene adentro *hängen*, colgar: también nuestro «depender» viene de «pender», **estar colgado de** algo. Por eso el *von*." },
+    { id: "llegado-a-casa", week: 36, b: { "36.8": "Zu Hause angekommen" }, pide: "¿Eso ya había pasado, o pasa al mismo tiempo?",
+      g: [["angekommen, geweckt", "ya había pasado", "=**llegado** a casa, llamó"], ["lachend, weinend", "al mismo tiempo", "=**riéndose**, contestó"]],
+      clave: "Es nuestro «**dicho esto**, se fue» y nuestro «**riéndose**, se fue». Y lo que sigue a la coma es el verbo, porque el grupo ya ocupó el primer lugar." },
+    { id: "lo-veo-lo-oigo-me-parece", week: 37, b: { "37.8": "Parecer" }, pide: "¿Lo ves, lo oís, o es tu opinión?",
+      g: [["aussehen", "lo ves", "=tenés **cara** de cansado"], ["klingen", "lo oís", "=**suena** bien"], ["finden", "es tu opinión", "=**me parece** caro"]],
+      clave: "Probá cambiar «parece» por «tiene cara de», «suena» o «para mí es». La que te salga te dice el verbo. Si no sale ninguna, *scheinen … zu*." },
+    { id: "el-que-recibe", week: 40, b: { "40.7": "Etwas geschenkt" }, d: ["bekommtwird"], pide: "¿La oración habla del que recibe, o de la cosa?",
+      g: [["bekommt … geschenkt", "del que recibe", "=**a Ana** le regalan una bici"], ["wird … geschenkt", "de la cosa", "=**la bici** se regala"]],
+      clave: "*Bekommen* es «recibir»: *Ana bekommt ein Rad geschenkt*, Ana recibe una bici regalada. Una bici no recibe nada: *das Rad **wird** geschenkt*." },
+    { id: "la-imagen-adelante", week: 44, b: { "44.9": "Todmüde" },
+      clave: "Hacé la foto: **muerto** de cansancio, *todmüde*; frío como el **hielo**, *eiskalt*; rápido como un **rayo**, *blitzschnell*. En castellano la imagen va detrás; en alemán, pegada adelante." },
+    { id: "cuanto-niega", week: 47, b: { "47.8": "Keineswegs" }, pide: "¿Niega del todo, casi, o un lugar?",
+      g: [["gar nicht, keineswegs", "del todo", "=no me gusta **para nada**"], ["kaum", "casi", "=**apenas** dormí"], ["nirgends", "un lugar", "=no está **en ningún lado**"]],
+      clave: "Hacé la cuenta de los «no». En castellano pueden ir dos, «**no** vino **nadie**»; en alemán, si ponés dos, se anulan: *nicht unwichtig*, importante." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

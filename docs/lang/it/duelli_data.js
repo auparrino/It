@@ -1181,6 +1181,29 @@
       { s: "Mio fratello è ___ padre a trent'anni.", a: "diventato", b: "tornato", cue: "padre", why: "Eso es ahora → *diventare*.", k: 1 },
       { s: "L'idraulico è ___ ieri per finire il lavoro.", a: "tornato", b: "diventato", cue: "ieri", why: "Vino otra vez → *tornare*.", k: 0 },
       { s: "Il suo sogno è ___ realtà.", a: "diventato", b: "tornato", cue: "realtà", why: "El sueño se convirtió en realidad → *diventare*.", k: 1 }
+    ] },
+
+    { id: "mimanchi", week: 21, title: "mi manchi o ti manco", sub: "¿quién falta: vos (mi manchi) o yo (ti manco)?", items: [
+      { s: "Torna presto, Giulia: ___ tantissimo!", a: "mi manchi", b: "ti manco", cue: "Torna presto", why: "Falta Giulia, y le hablás a ella → *mi manchi*.", k: 0 },
+      { s: "Sono partito ieri: ___ già un po'?", a: "ti manco", b: "mi manchi", cue: "Sono partito", why: "El que se fue soy yo → *ti manco*.", k: 1 },
+      { s: "Da quando sei andata via, ___ ogni giorno.", a: "mi manchi", b: "ti manco", cue: "sei andata via", why: "La que se fue sos vos → *mi manchi*.", k: 0 },
+      { s: "Da quando sono andato via, ___ almeno un po'?", a: "ti manco", b: "mi manchi", cue: "sono andato via", why: "El que se fue soy yo → *ti manco*.", k: 1 },
+      { s: "Quando torni a casa? ___ da morire!", a: "Mi manchi", b: "Ti manco", cue: "torni", why: "Tenés que volver vos → *mi manchi*.", k: 0 },
+      { s: "Quando torno a casa? Perché, ___ così tanto?", a: "ti manco", b: "mi manchi", cue: "torno", why: "Tengo que volver yo → *ti manco*.", k: 1 },
+      { s: "La casa è vuota senza di te: ___ molto.", a: "mi manchi", b: "ti manco", cue: "senza di te", why: "Faltás vos → *mi manchi*.", k: 0 },
+      { s: "Dici che la casa è vuota senza di me: allora ___!", a: "ti manco", b: "mi manchi", cue: "senza di me", why: "Falto yo → *ti manco*.", k: 1 },
+      { s: "Guardo le tue foto perché ___.", a: "mi manchi", b: "ti manco", cue: "le tue foto", why: "Miro las **tuyas**: faltás vos → *mi manchi*.", k: 0 },
+      { s: "Guardi le mie foto perché ___?", a: "ti manco", b: "mi manchi", cue: "le mie foto", why: "Mirás las **mías**: falto yo → *ti manco*.", k: 1 },
+      { s: "Sei lontana da tre mesi e ___ sempre di più.", a: "mi manchi", b: "ti manco", cue: "Sei lontana", why: "La que está lejos sos vos → *mi manchi*.", k: 0 },
+      { s: "Sono lontano da tre mesi: ___ ancora?", a: "ti manco", b: "mi manchi", cue: "Sono lontano", why: "El que está lejos soy yo → *ti manco*.", k: 1 },
+      { s: "Non riesco a dormire se non ci sei: ___!", a: "mi manchi", b: "ti manco", cue: "non ci sei", why: "No estás vos → *mi manchi*.", k: 0 },
+      { s: "Non riesci a dormire se non ci sono: è vero che ___?", a: "ti manco", b: "mi manchi", cue: "non ci sono", why: "No estoy yo → *ti manco*.", k: 1 },
+      { s: "Vorrei tanto vederti: ___.", a: "mi manchi", b: "ti manco", cue: "vederti", why: "Quiero ver**te**: faltás vos → *mi manchi*.", k: 0 },
+      { s: "Vorresti vedermi? Vuol dire che ___!", a: "ti manco", b: "mi manchi", cue: "vedermi", why: "Querés ver**me**: falto yo → *ti manco*.", k: 1 },
+      { s: "Anche quando lavoro penso sempre a te: ___ davvero.", a: "mi manchi", b: "ti manco", cue: "a te", why: "Pienso en **vos** → *mi manchi*.", k: 0 },
+      { s: "Pensi mai a me? ___ ogni tanto?", a: "Ti manco", b: "Mi manchi", cue: "Pensi mai a me", why: "¿Pensás en **mí**? → *ti manco*.", k: 1 },
+      { s: "Perché non mi vieni a trovare? ___ tanto.", a: "Mi manchi", b: "Ti manco", cue: "vieni", why: "Tenés que venir vos → *mi manchi*.", k: 0 },
+      { s: "Mi hai scritto dieci volte oggi: ___ così tanto?", a: "ti manco", b: "mi manchi", cue: "scritto", why: "Me escribiste a **mí**: falto yo → *ti manco*.", k: 1 }
     ] }
   ];
 

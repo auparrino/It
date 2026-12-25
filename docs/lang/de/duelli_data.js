@@ -1902,6 +1902,29 @@
       B("Wollen Sie noch kurz ___, oder nehmen Sie die Jacke?", "überlegen", "denken", "oder nehmen Sie", "Está por decidir → *überlegen*."),
       A("Danke, dass du an meinen Geburtstag ___ hast!", "gedacht", "überlegt", "an meinen Geburtstag", "Lo tuvo en la cabeza: *an* → *gedacht*."),
       B("Vor einer Operation sollte man genau ___, was besser ist.", "überlegen", "denken", "was besser ist", "Hay que elegir → *überlegen*.")
+    ] },
+
+    { id: "bekommtwird", week: 40, title: "bekommt o wird", sub: "¿habla del que recibe (bekommt) o de la cosa (wird)?", items: [
+      A("Anna ___ von ihrer Oma ein Fahrrad geschenkt.", "bekommt", "wird", "Anna", "Anna recibe → *bekommt*."),
+      B("Das Fahrrad ___ dem Kind morgen geschenkt.", "wird", "bekommt", "dem Kind", "La cosa es el sujeto; el que recibe está en dativo → *wird*."),
+      A("Der Patient ___ vom Arzt alles genau erklärt.", "bekommt", "wird", "vom Arzt", "El paciente recibe la explicación → *bekommt*."),
+      B("Die Übung ___ den Schülern noch einmal erklärt.", "wird", "bekommt", "den Schülern", "El ejercicio es la cosa → *wird*."),
+      A("Mein Bruder ___ jeden Monat Geld geschickt.", "bekommt", "wird", "Mein Bruder", "Él recibe la plata → *bekommt*."),
+      B("Das Paket ___ dem Kunden nach Hause geschickt.", "wird", "bekommt", "dem Kunden", "El paquete es la cosa → *wird*."),
+      A("Die Studentin ___ die Miete vom Amt bezahlt.", "bekommt", "wird", "Die Studentin", "Ella recibe el pago → *bekommt*."),
+      B("Die Miete ___ der Studentin vom Amt bezahlt.", "wird", "bekommt", "der Studentin", "El alquiler es la cosa → *wird*."),
+      A("Der Chef ___ jeden Morgen einen Kaffee gebracht.", "bekommt", "wird", "einen Kaffee", "El jefe recibe; el café está en acusativo → *bekommt*."),
+      B("Der Kaffee ___ dem Chef jeden Morgen gebracht.", "wird", "bekommt", "dem Chef", "El café es la cosa → *wird*."),
+      A("Das Kind ___ jeden Abend eine Geschichte vorgelesen.", "bekommt", "wird", "Das Kind", "El chico recibe el cuento → *bekommt*."),
+      B("Die Geschichte ___ dem Kind jeden Abend vorgelesen.", "wird", "bekommt", "dem Kind", "El cuento es la cosa → *wird*."),
+      A("Der neue Kollege ___ heute das Büro gezeigt.", "bekommt", "wird", "Der neue Kollege", "Él recibe la visita guiada → *bekommt*."),
+      B("Das Büro ___ dem neuen Kollegen heute gezeigt.", "wird", "bekommt", "dem neuen Kollegen", "La oficina es la cosa → *wird*."),
+      A("Meine Mutter ___ zum Geburtstag immer Blumen geschenkt.", "bekommt", "wird", "Meine Mutter", "Ella recibe → *bekommt*."),
+      B("Der Brief ___ dem Mieter mit der Post geschickt.", "wird", "bekommt", "dem Mieter", "La carta es la cosa → *wird*."),
+      A("Jeder Gast ___ am Eingang einen Plan in die Hand gedrückt.", "bekommt", "wird", "einen Plan", "Cada huésped recibe un plano → *bekommt*."),
+      B("Der Schlüssel ___ den Gästen am Eingang gegeben.", "wird", "bekommt", "den Gästen", "La llave es la cosa → *wird*."),
+      A("Die Großmutter ___ das Essen nach Hause gebracht.", "bekommt", "wird", "Die Großmutter", "Ella recibe la comida → *bekommt*."),
+      B("Das Essen ___ der Großmutter nach Hause gebracht.", "wird", "bekommt", "der Großmutter", "La comida es la cosa → *wird*.")
     ] }
   ];
 

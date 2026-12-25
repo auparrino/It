@@ -684,6 +684,19 @@
       clave: "Mirá qué viene detrás: un lugar o una hora, *tornare*; cómo es o qué es ahora, *diventare*. Los dos van con *essere*: *è tornato, è diventato*." },
     { id: "me-quedo-me-queda-quedamos", week: 29, b: { "29.6": "Quedar" }, pide: "¿Seguís ahí, te queda lindo, o arreglaron algo?",
       g: [["rimanere", "seguís ahí", "=me **quedé** en casa"], ["stare bene", "te queda lindo", "=te **queda** bien"], ["mettersi d'accordo", "arreglaron algo", "=**quedamos** a las ocho"]],
-      clave: "*Mettersi d'accordo* es «ponerse **de acuerdo**», ni más ni menos. Y lo que sobra en la olla *avanza*: lo de ayer son *gli avanzi*, las sobras." }
+      clave: "*Mettersi d'accordo* es «ponerse **de acuerdo**», ni más ni menos. Y lo que sobra en la olla *avanza*: lo de ayer son *gli avanzi*, las sobras." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "quien-gusta-quien-falta", week: 21, b: { "21.9": "Mi piaci" }, d: ["mimanchi"], pide: "¿Quién falta: vos o yo?",
+      g: [["mi manchi, mi piaci", "vos", "=te extraño: **me faltás**"], ["ti manco, ti piaccio", "yo", "=me extrañás: **te falto**"]],
+      clave: "Decilo con «faltar», que funciona igual: «**me faltás**», *mi manchi*; «**te falto**», *ti manco*. Con *piacere* es más fácil: «me gustás», *mi piaci*." },
+    { id: "se-puede-sacar", week: 38, b: { "38.7": "A quanto pare" },
+      clave: "Tapalo con el dedo: si la oración sigue entera, es un inciso, va entre comas y no toca el verbo. *Il museo (a quanto pare) è chiuso*." },
+    { id: "en-vez-de-antes-que", week: 43, b: { "43.6": "En vez de" }, pide: "¿Una cosa en lugar de otra, o cualquier cosa con tal de no hacer esa?",
+      g: [["invece di, anziché", "una en lugar de otra", "=**en vez de** salir, leo"], ["piuttosto che", "con tal de no hacer esa", "=**antes que** mentir, me callo"]],
+      clave: "*Invece* solo es «en cambio»; con *di*, «en vez **de**». Y *anziché* lleva adentro *anzi*, «más bien»." },
+    { id: "jefes-o-paraguas", week: 46, b: { "46.9": "I capolavori" }, pide: "¿Son varios jefes, ya hay un plural adentro, o nada de eso?",
+      g: [["i capistazione", "varios jefes", "=los **jefes** de estación"], ["i portachiavi", "ya hay un plural", "=los para**guas**"], ["i capolavori", "nada de eso", "=los pasaporte**s**"]],
+      clave: "Como «el paraguas, los paraguas»: *portachiavi* ya trae el plural puesto. El resto agrega el suyo al final, como «pasaporte**s**»." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

@@ -28,7 +28,7 @@ WEEK = {
         "parts": [
             {"h": "Sumar y oponer: επιπλέον, όχι μόνο… αλλά και, ωστόσο", "blocks": [0, 1, 2]},
             {"h": "Ordenar y concluir: αφενός… αφετέρου, επομένως", "blocks": [3, 4, 5]},
-            {"h": "Qué tan seguro estás: προφανώς, ενδέχεται, αμφιβάλλω", "blocks": [6, 7]},
+            {"h": "Qué tan seguro estás: προφανώς, ενδέχεται, αμφιβάλλω", "blocks": [6, 7, 8]},
         ],
         "blocks": [
             {
@@ -237,6 +237,80 @@ WEEK = {
                       why="Si no dudás, lo das por cierto: *ότι*."),
                 ],
             },
+            {
+             "h": "Το να ζεις, το ότι ήρθες: una oración hecha sustantivo",
+             "r": "Con **το** adelante, una oración entera pasa a ser el tema, como nuestro «**el** vivir solo» o «**el hecho de que** viniste». **Το να** + verbo es una **idea**, algo que se podría hacer: *Το να ζεις μόνος δεν είναι εύκολο.* **Το ότι** (o *το γεγονός ότι*) es un **hecho**, algo que pasó: *Το ότι ήρθες σημαίνει πολλά.*",
+             "table": {
+              "head": [
+               "Griego",
+               "Castellano",
+               "Qué es"
+              ],
+              "rows": [
+               [
+                "Το να βρεις δουλειά…",
+                "Encontrar trabajo…",
+                "una idea"
+               ],
+               [
+                "Το να ζεις μόνος…",
+                "Vivir solo…",
+                "una idea"
+               ],
+               [
+                "Το ότι βρήκες δουλειά…",
+                "Que hayas encontrado trabajo…",
+                "un hecho"
+               ],
+               [
+                "Το γεγονός ότι έφυγε…",
+                "El hecho de que se fue…",
+                "un hecho"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "*Το να μάθεις* μια ξένη γλώσσα θέλει χρόνο.",
+               "Aprender un idioma extranjero lleva tiempo."
+              ],
+              [
+               "Δεν αρκεί *το να ζητήσεις* συγγνώμη.",
+               "No alcanza con pedir perdón."
+              ],
+              [
+               "*Το ότι ήρθες* σημαίνει πολλά για μένα.",
+               "Que hayas venido significa mucho para mí."
+              ],
+              [
+               "*Το γεγονός ότι δεν απάντησε* λέει πολλά.",
+               "El hecho de que no contestó dice mucho."
+              ]
+             ],
+             "warn": "El griego no tiene infinitivo: «encontrar trabajo», como tema, es *το να βρ**εις** δουλειά*, con el verbo en «vos», que ahí vale por «uno».",
+             "q": [
+              {
+               "prompt": "«Encontrar casa es difícil» es…",
+               "answer": "Το να βρεις σπίτι είναι δύσκολο.",
+               "options": [
+                "Το να βρεις σπίτι είναι δύσκολο.",
+                "Το ότι βρεις σπίτι είναι δύσκολο.",
+                "Το βρεις σπίτι είναι δύσκολο."
+               ],
+               "why": "Es una idea, no pasó todavía: *το να*."
+              },
+              {
+               "prompt": "«Que hayas venido significa mucho» es…",
+               "answer": "Το ότι ήρθες σημαίνει πολλά.",
+               "options": [
+                "Το ότι ήρθες σημαίνει πολλά.",
+                "Το να ήρθες σημαίνει πολλά.",
+                "Το αν ήρθες σημαίνει πολλά."
+               ],
+               "why": "Pasó de verdad: *το ότι*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -345,6 +419,13 @@ WEEK = {
         tr(2, "Evidentemente no leíste el libro.", "Προφανώς δεν διάβασες το βιβλίο.", ["Προφανώς δεν έχεις διαβάσει το βιβλίο.", "Προφανώς, δεν διάβασες το βιβλίο.", "Είναι προφανές ότι δεν διάβασες το βιβλίο."], "«Evidentemente» es *προφανώς*. «No leíste», una vez y terminado: aoristo, *δεν διάβασες*."),
         ty(2, "Decilo más formal, con ενδέχεται.", "Μπορεί να αργήσω λίγο.", "Ενδέχεται να αργήσω λίγο.", note="*ενδέχεται να* ocupa el lugar de *μπορεί να* y no cambia nada más: es impersonal, como *πρέπει*."),
         fx(2, "Αμφιβάλλω να έρθει ο Νίκος.", "να", "αν θα", "conector", "«Dudo que venga» lleva subjuntivo en castellano, pero *αμφιβάλλω* va con *αν*: *Αμφιβάλλω αν θα έρθει ο Νίκος*.", ["Αμφιβάλλω αν ο Νίκος θα έρθει."]),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Το ___ βρεις καλή δουλειά σήμερα δεν είναι εύκολο.", "να", ["να", "ότι", "που"], "Es una idea, todavía no pasó → *το **να***."),
+        ch(2, "Elegí la forma correcta.", "Το ___ ήρθες στο νοσοκομείο σημαίνει πολλά για μένα.", "ότι", ["ότι", "να", "αν"], "Pasó de verdad → *το **ότι***."),
+        cz(2, "Completá.", "Το ___ ζήσεις στο εξωτερικό είναι μεγάλη εμπειρία. (una idea)", "να", note="*Το να* + verbo: nuestro «**el** vivir afuera»."),
+        cz(2, "Completá.", "Το ___ ότι δεν απάντησε λέει πολλά. (el hecho)", "γεγονός", note="*Το γεγονός ότι* es «el hecho de que»."),
+        cz(2, "Completá.", "Το ___ έφυγε χωρίς να πει τίποτα λέει πολλά. (pasó)", "ότι", note="Es un hecho → *το ότι*."),
+        fx(2, "Το ότι βρεις σπίτι στην Αθήνα είναι δύσκολο.", "ότι", "να", "conector", "Es una idea, no pasó: *το να βρεις*."),
     ],
     "lecturas": [
         {

@@ -475,3 +475,12 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .cl-g.n3.fila { grid-template-columns: 1fr; gap: 8px; }
 .cl-g.n3.fila figure { display: grid; grid-row: auto; grid-template-columns: 44% minmax(0, 1fr); grid-template-rows: auto; gap: 10px; align-items: center; }
 .cl-g.n3.fila .vin-ej { margin: 0; height: 100%; }
+/* «Mi gramática»: el mapa, una barra por nivel */
+.ref-lv { display: grid; grid-template-columns: 2.4em minmax(0, 1fr); gap: 4px 10px; align-items: center; width: 100%; min-height: 48px; padding: 8px 10px; margin: 0 0 6px; border: 1px solid transparent; border-radius: 12px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.ref-lv.on { border-color: var(--prim); background: color-mix(in srgb, var(--prim) 8%, transparent); }
+.ref-bar { display: flex; gap: 2px; height: 14px; border-radius: 7px; overflow: hidden; }
+.ref-bar i { min-width: 5px; background: color-mix(in srgb, var(--gri) 32%, transparent); }
+.ref-bar i.dominada { background: var(--bien); } .ref-bar i.practicada { background: var(--prim); } .ref-bar i.floja { background: var(--mal); }
+.ref-say { grid-column: 2; font-size: .82rem; color: var(--gri); }
+.ref-map .row { margin-top: 8px; }
+.ref-st.floja { background: color-mix(in srgb, var(--mal) 20%, transparent); }

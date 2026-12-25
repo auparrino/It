@@ -34,7 +34,7 @@ WEEK = {
         "parts": [
             {"h": "Suponer: qué tan seguro estás", "blocks": [0, 1, 2]},
             {"h": "Lo que dicen otros: soll y will", "blocks": [3, 4]},
-            {"h": "Otras formas de suponer y el pasado objetivo", "blocks": [5, 6, 7]},
+            {"h": "Otras formas de suponer y el pasado objetivo", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -213,6 +213,91 @@ WEEK = {
                       why="Futur II: *werde* + participio + *haben*, en ese orden. El participio es *abgeschlossen*."),
                 ],
             },
+            {
+             "h": "Parecer: aussehen, klingen, scheinen, finden",
+             "r": "«Parece» se reparte según **de dónde lo sacás**. Si lo **ves**: ***aussehen*** (*Du siehst müde aus*). Si lo **oís**: ***klingen*** (*Das klingt gut*). Si es una impresión: ***scheinen*** + *zu* (*Er scheint zu schlafen*). Y si es tu opinión, «me parece caro», ***finden***: *Ich finde es teuer.*",
+             "table": {
+              "head": [
+               "Castellano",
+               "Alemán",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "parecés cansado (te veo)",
+                "aussehen",
+                "Du siehst müde aus."
+               ],
+               [
+                "parece buena idea (la oigo)",
+                "klingen",
+                "Das klingt gut."
+               ],
+               [
+                "parece estar enferma",
+                "scheinen … zu",
+                "Sie scheint krank zu sein."
+               ],
+               [
+                "me parece caro",
+                "finden",
+                "Ich finde das teuer."
+               ],
+               [
+                "se parece a su madre",
+                "jemandem ähnlich sehen",
+                "Sie sieht ihrer Mutter ähnlich."
+               ],
+               [
+                "parece que está enfermo",
+                "anscheinend",
+                "Er ist anscheinend krank."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Du *siehst* müde *aus*. Alles gut?",
+               "Parecés cansado. ¿Todo bien?"
+              ],
+              [
+               "Ein Wochenende am Meer? Das *klingt* toll!",
+               "¿Un fin de semana en el mar? ¡Suena genial!"
+              ],
+              [
+               "Das Licht ist aus: Er *scheint* schon *zu* schlafen.",
+               "La luz está apagada: parece que ya duerme."
+              ],
+              [
+               "Ich *finde* den Film langweilig.",
+               "La película me parece aburrida."
+              ]
+             ],
+             "warn": "*Anscheinend* y *scheinbar* no dicen lo mismo en un texto cuidado: *Er ist **anscheinend** krank*, por lo que se ve, está enfermo; *Er ist **scheinbar** krank*, parece enfermo, pero no lo está.",
+             "tip": "El *aus* de *aussehen* se va al final: *Du **siehst** heute sehr müde **aus***. Sin él, *du siehst* es «vos ves».",
+             "q": [
+              {
+               "prompt": "Por teléfono: «Parecés triste.»",
+               "answer": "Du klingst traurig.",
+               "options": [
+                "Du klingst traurig.",
+                "Du siehst traurig aus.",
+                "Du findest traurig."
+               ],
+               "why": "No lo ves: lo oís en la voz. *Klingen*."
+              },
+              {
+               "prompt": "«Me parece caro.»",
+               "answer": "Ich finde es teuer.",
+               "options": [
+                "Ich finde es teuer.",
+                "Ich scheine teuer.",
+                "Ich sehe teuer aus."
+               ],
+               "why": "Es tu opinión: *finden*. Las otras dicen que el caro sos vos."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -323,5 +408,14 @@ WEEK = {
         ch(0, "¿Qué quiere decir?", "Er muss heute bis acht arbeiten.", "Tiene que trabajar hasta las ocho.", ["Tiene que trabajar hasta las ocho.", "Debe de estar trabajando.", "Puede que trabaje hasta las ocho."], "Acá sí es obligación: trabajar es algo que se manda."),
         ch(0, "¿Qué quiere decir?", "Das kann nicht stimmen!", "No puede ser cierto.", ["No puede ser cierto.", "No sabe si es cierto.", "No hace falta que sea cierto."], "*Kann nicht* + un hecho: estás seguro de que no."),
         ch(0, "Elegí la forma (casi seguro).", "Sie ist nicht zu Hause. Sie ___ schon im Zug sitzen.", "muss", ["muss", "kann", "darf"], "Casi seguro: *muss*. *Kann* es solo «puede ser»."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Was ist los? Du ___ so müde aus!", "siehst", ["siehst", "klingst", "scheinst"], "Lo ves, y al final está el *aus* → *aussehen*."),
+        ch(2, "Elegí la forma correcta.", "Am Telefon ___ sie sehr traurig.", "klang", ["klang", "sah", "fand"], "Por teléfono la oís → *klingen*."),
+        ch(2, "Elegí la forma correcta.", "Das Licht ist aus: Er scheint schon ___.", "zu schlafen", ["zu schlafen", "schlafen", "geschlafen"], "*Scheinen* pide ***zu*** + infinitivo."),
+        cz(2, "Completá.", "Ein Wochenende am Meer? Das ___ toll! (parece, suena)", "klingt", note="Es una idea que oís → *klingen*."),
+        cz(2, "Completá.", "Ich ___ das Kleid zu teuer. (me parece)", "finde", note="Tu opinión → *finden*."),
+        cz(2, "Completá.", "Er sieht seinem Vater sehr ___. (se parece)", "ähnlich", note="Parecerse a alguien: *jemandem **ähnlich** sehen*."),
+        tr(2, "Parecés cansado.", "Du siehst müde aus", note="Lo ves → *aussehen*, con el *aus* al final."),
+        fx(2, "Sie scheint krank sein.", "krank sein", "krank zu sein", "infinitivo", "*Scheinen* pide *zu*."),
     ],
 }

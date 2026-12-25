@@ -74,6 +74,8 @@
     "duel:sygcharsyllyp": [38, "Συγχαρητήρια, περαστικά, συλλυπητήρια: la vida y la muerte"],
     "duel:antina": [35, "Αντί να, αντί για, προκειμένου να: en vez de, con el fin de"],
     "duel:fernopairno": [17, "Φέρνω, παίρνω, πηγαίνω: traer, llevarse, llevar"],
+    "duel:menoiazei": [25, "Με νοιάζει, μου αρέσει: ¿με o μου?"],
+    "duel:tonaoti": [41, "Το να ζεις, το ότι ήρθες: una oración hecha sustantivo"],
     "sent:se-01": [5, "Con las personas también: Ξέρω τον Νίκο"],
     "sent:se-02": [10, "Los de todos los días: πλένομαι, έρχομαι, χρειάζομαι…"],
     "sent:se-03": [10, "πριν y μετά: antes y después"],

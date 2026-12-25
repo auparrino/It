@@ -25,7 +25,7 @@ WEEK = {
         "parts": [
             {"h": "Los verbos en -ιέμαι", "blocks": [0, 1]},
             {"h": "El pasado: βαριόμουν y βαρέθηκα", "blocks": [2, 3]},
-            {"h": "Los verbos en -ούμαι, depender y el ánimo", "blocks": [4, 5, 6]},
+            {"h": "Los verbos en -ούμαι, depender y el ánimo", "blocks": [4, 5, 6, 7]},
         ],
         "blocks": [
             {
@@ -237,6 +237,101 @@ WEEK = {
                       why="*κέφι* son las ganas; *κίνδυνος* es peligro y *ψήφος*, voto."),
                 ],
             },
+            {
+             "h": "Με νοιάζει, μου αρέσει: ¿με o μου?",
+             "r": "Hay verbos que van en tercera persona, como nuestro «me gusta». La cosa es el sujeto y la persona, una palabrita adelante. Con unos es **μου**: *μου αρέσει, μου λείπει, μου φαίνεται*. Con otros, **με**: *με νοιάζει* (me importa), *με ενδιαφέρει* (me interesa), *με πειράζει* (me molesta). Para vos y para él pasa lo mismo: *σου αρέσει* pero ***σε** ενδιαφέρει*; *του αρέσει* pero ***τον** ενδιαφέρει*.",
+             "table": {
+              "head": [
+               "Griego",
+               "Castellano",
+               "¿Cuál?"
+              ],
+              "rows": [
+               [
+                "με νοιάζει",
+                "me importa",
+                "με"
+               ],
+               [
+                "με ενδιαφέρει",
+                "me interesa",
+                "με"
+               ],
+               [
+                "με πειράζει",
+                "me molesta",
+                "με"
+               ],
+               [
+                "με πονάει",
+                "me duele",
+                "με"
+               ],
+               [
+                "μου αρέσει",
+                "me gusta",
+                "μου"
+               ],
+               [
+                "μου λείπει",
+                "extraño, me falta",
+                "μου"
+               ],
+               [
+                "μου φαίνεται",
+                "me parece",
+                "μου"
+               ],
+               [
+                "μου χρειάζεται",
+                "me hace falta",
+                "μου"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Δεν *με νοιάζει* τι λένε.",
+               "No me importa lo que dicen."
+              ],
+              [
+               "*Σε πειράζει* να ανοίξω το παράθυρο;",
+               "¿Te molesta si abro la ventana?"
+              ],
+              [
+               "*Μου λείπουν* οι φίλοι μου.",
+               "Extraño a mis amigos."
+              ],
+              [
+               "*Την ενδιαφέρει* πολύ η ιστορία.",
+               "A ella le interesa mucho la historia."
+              ]
+             ],
+             "warn": "«Te extraño» es *μου λείπεις*: «me faltás». El que falta es el otro, y el verbo cambia con él: *μου λείπ**εις***, te extraño; *μου λείπ**ουν***, los extraño.",
+             "tip": "Probá con «a él»: si en griego dirías *τον*, es de los de *με*; si dirías *του*, de los de *μου*. *Τον νοιάζει*, *του αρέσει*.",
+             "q": [
+              {
+               "prompt": "«No me importa» es…",
+               "answer": "Δεν με νοιάζει.",
+               "options": [
+                "Δεν με νοιάζει.",
+                "Δεν μου νοιάζει.",
+                "Δεν εγώ νοιάζει."
+               ],
+               "why": "*Νοιάζει* es de los de *με*."
+              },
+              {
+               "prompt": "«Te extraño» es…",
+               "answer": "Μου λείπεις.",
+               "options": [
+                "Μου λείπεις.",
+                "Σου λείπω.",
+                "Με λείπεις."
+               ],
+               "why": "«Me faltás»: *μου*, y el verbo en vos. *Σου λείπω* es «me extrañás»."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -331,6 +426,16 @@ WEEK = {
         ty(2, "Decilo sin decir quién lo considera: empezá con *Ο Αριστείδης* y usá *θεωρούμαι*.", "Οι Αθηναίοι θεωρούν τον Αριστείδη δίκαιο.", "Ο Αριστείδης θεωρείται δίκαιος.", ["Ο Αριστείδης θεωρείται δίκαιος από τους Αθηναίους."], "Con *θεωρείται* todo pasa al nominativo: *ο Αριστείδης… δίκαιος*, con su -ς."),
         fx(2, "Ο ψήφος του πολίτη είναι ελεύθερη.", "Ο", "Η", "genero", "*η ψήφος* es femenina: por eso *ελεύθερη*. Lo que está mal es el artículo."),
         di(2, "Λυπάμαι, αλλά δεν έχω διάθεση σήμερα.", note="*λυπάμαι* con υ y -αι; *διάθεση* con η al final, como *η απόφαση* y *η ερώτηση*."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Εμένα δεν ___ ενδιαφέρει το ποδόσφαιρο.", "με", ["με", "μου", "το"], "*Ενδιαφέρει* es de los de ***με***."),
+        ch(2, "Elegí la forma correcta.", "Ο Νίκος κολυμπάει κάθε μέρα: ___ αρέσει πολύ η θάλασσα.", "του", ["του", "τον", "το"], "*Αρέσει* es de los de ***μου***: a él, *του*."),
+        ch(2, "Elegí la forma correcta.", "Η Άννα διαβάζει πολύ: ___ ενδιαφέρει η ιστορία.", "την", ["την", "της", "τη"], "A ella, con los de ***με*** → *την*."),
+        cz(2, "Completá.", "___ πειράζει να καθίσω εδώ; (a vos)", "Σε", note="*Πειράζει* es de los de *με*: a vos, *σε*."),
+        cz(2, "Completá.", "___ λείπεις πολύ! Πότε θα γυρίσεις; (a mí)", "Μου", note="«Me faltás»: *λείπει* es de los de *μου*."),
+        tr(2, "Te extraño.", "Μου λείπεις", note="«Me faltás»: *μου λείπεις*."),
+        fx(2, "Δεν μου νοιάζει τι λένε οι άλλοι.", "μου", "με", "pronombre", "*Νοιάζει* es de los de *με*."),
+        ch(2, "Elegí la forma correcta.", "Χαίρομαι ___ ήρθες στο πάρτι!", "που", ["που", "να", "αν"], "Con lo que sentís, el «que» es *που*."),
+        cz(2, "Completá.", "Λυπάμαι ___ άργησα τόσο πολύ. (que)", "που", note="*Λυπάμαι **που***: con los verbos de sentir."),
     ],
     "lecturas": [
         {

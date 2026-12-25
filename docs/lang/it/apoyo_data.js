@@ -67,6 +67,7 @@
     "duel:spendereconsumare": [30, "Gastar: spendere, consumare, sprecare"],
     "duel:chiederedise": [32, "Pedir o preguntar: chiedere di, chiedere se, ordinare"],
     "duel:tornarediventare": [19, "Volver: tornare, diventare, di nuovo"],
+    "duel:mimanchi": [21, "Mi piaci, ti manco: cuando gusta o falta una persona"],
     // La misma frase
     "sent:se-01": [3, "Otras maneras: un po' di, qualche, alcuni"],
     "sent:se-02": [4, "Delante o detrás: cambia el sentido"],

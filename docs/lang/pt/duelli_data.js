@@ -1508,6 +1508,29 @@
       B("Cansei de ___ essa rua: ninguém conhece.", "procurar", "buscar", "ninguém conhece", "No aparece → *procurar*."),
       A("Fique aqui, eu vou ___ o carro na garagem.", "buscar", "procurar", "na garagem", "Vas y volvés con el auto → *buscar*."),
       B("Perdemos o gato ontem. Vamos ___ outra vez no jardim?", "procurar", "buscar", "Perdemos", "No aparece → *procurar*.")
+    ] },
+
+    { id: "vemvai", week: 42, title: "vem ou vai + gerúndio", sub: "¿viene de antes (vem) o avanza de acá en más (vai)?", items: [
+      A("Desde março o preço do café ___ subindo.", "vem", "vai", "Desde março", "Viene de antes → *vem*."),
+      B("Calma: aos poucos você ___ se acostumando.", "vai", "vem", "aos poucos", "De a poco, de acá en más → *vai*."),
+      A("Nos últimos anos a cidade ___ mudando muito.", "vem", "vai", "Nos últimos anos", "Viene de antes → *vem*."),
+      B("Daqui pra frente a prova ___ ficando mais difícil.", "vai", "vem", "Daqui pra frente", "De acá en más → *vai*."),
+      A("Há meses a empresa ___ perdendo clientes.", "vem", "vai", "Há meses", "Viene de antes → *vem*."),
+      B("Pratique todo dia e você ___ melhorando.", "vai", "vem", "Pratique", "Empieza ahora y avanza → *vai*."),
+      A("Desde criança ele ___ sonhando com isso.", "vem", "vai", "Desde criança", "Viene de antes → *vem*."),
+      B("Um dia de cada vez você ___ aprendendo.", "vai", "vem", "Um dia de cada vez", "De a poco, día por día → *vai*."),
+      A("Ultimamente ela ___ chegando atrasada.", "vem", "vai", "Ultimamente", "Viene de antes → *vem*."),
+      B("Com o tempo a dor ___ passando, você vai ver.", "vai", "vem", "Com o tempo", "De a poco, de acá en más → *vai*."),
+      A("Desde o ano passado o desemprego ___ caindo.", "vem", "vai", "Desde o ano passado", "Viene de antes → *vem*."),
+      B("Tome o remédio e a febre ___ baixando.", "vai", "vem", "Tome", "Empieza cuando lo tomes → *vai*."),
+      A("Nas últimas semanas o time ___ jogando melhor.", "vem", "vai", "Nas últimas semanas", "Viene de antes → *vem*."),
+      B("Leia sem pressa: o texto ___ ficando mais claro.", "vai", "vem", "Leia", "A medida que leas → *vai*."),
+      A("Há muito tempo o bairro ___ crescendo.", "vem", "vai", "Há muito tempo", "Viene de antes → *vem*."),
+      B("A partir de amanhã o frio ___ diminuindo.", "vai", "vem", "A partir de amanhã", "De mañana en más → *vai*."),
+      A("Desde a mudança ele ___ dormindo mal.", "vem", "vai", "Desde a mudança", "Viene de antes → *vem*."),
+      B("Coloque o leite devagar, e a massa ___ engrossando.", "vai", "vem", "devagar", "De a poco, a medida que lo hacés → *vai*."),
+      A("Nos últimos tempos ela ___ tendo dores de cabeça.", "vem", "vai", "Nos últimos tempos", "Viene de antes → *vem*."),
+      B("Pouco a pouco você ___ entendendo tudo.", "vai", "vem", "Pouco a pouco", "De a poco → *vai*.")
     ] }
   ];
   root.DUELLI_DATA = { DUELLI: DUELLI };

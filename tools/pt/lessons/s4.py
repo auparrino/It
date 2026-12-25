@@ -296,6 +296,7 @@ LESSONS = {
  {"h": "Gerundio e infinitivo", "blocks": [0, 1, 2]},
  {"h": "El participio que abre la frase", "blocks": [3, 4, 5]},
  {"h": "Desarmar y armar", "blocks": [6, 7]},
+ {"h": "Vem crescendo, vai melhorando", "blocks": [8]},
 ],
 "blocks": [
  {"h": "Reducida de gerundio",
@@ -404,6 +405,81 @@ LESSONS = {
   "warn": "Dos calcos de la noticia: «hacer la denuncia» es *registrar um "
           "boletim de ocorrência* (*o BO*), no «denunciar»; y el penal se "
           "*bate*, no se «tira»."},
+
+ {
+  "h": "Vem crescendo, vai melhorando: vir e ir con gerúndio",
+  "r": "*Vir* + gerúndio cuenta lo que **viene de antes** y sigue: *vem crescendo desde março*. *Ir* + gerúndio, lo que avanza **de a poco**: *vai melhorando*. Como en castellano.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Castellano",
+    "Pista"
+   ],
+   "rows": [
+    [
+     "vem crescendo",
+     "viene creciendo",
+     "desde março, nos últimos anos"
+    ],
+    [
+     "vai melhorando",
+     "va mejorando",
+     "aos poucos, com o tempo"
+    ],
+    [
+     "foi ficando",
+     "se fue quedando",
+     "de a poco, en pasado"
+    ],
+    [
+     "Vai entrando!",
+     "¡Andá entrando!",
+     "una invitación"
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "As vendas *vêm crescendo* desde março.",
+    "Las ventas vienen creciendo desde marzo."
+   ],
+   [
+    "Com o tempo você *vai aprendendo*.",
+    "Con el tiempo vas aprendiendo."
+   ],
+   [
+    "A festa estava boa e a gente *foi ficando*.",
+    "La fiesta estaba linda y nos fuimos quedando."
+   ],
+   [
+    "*Vai entrando*, já desço!",
+    "¡Andá entrando, ya bajo!"
+   ]
+  ],
+  "warn": "*Vem* y *vêm* suenan casi igual, pero el sombrerito es el plural: *o preço **vem** subindo*, *os preços **vêm** subindo*.",
+  "q": [
+   {
+    "prompt": "«Viene lloviendo desde el lunes.»",
+    "answer": "Vem chovendo desde segunda.",
+    "options": [
+     "Vem chovendo desde segunda.",
+     "Vai chovendo desde segunda.",
+     "Vêm chovendo desde segunda."
+    ],
+    "why": "Empezó antes y sigue: *vem*, en singular."
+   },
+   {
+    "prompt": "«De a poco vas aprendiendo.»",
+    "answer": "Aos poucos você vai aprendendo.",
+    "options": [
+     "Aos poucos você vai aprendendo.",
+     "Aos poucos você vão aprendendo.",
+     "Aos poucos você vêm aprendendo."
+    ],
+    "why": "Avanza de a poco: *vai* + gerúndio."
+   }
+  ]
+ },
 ]},
 
 43: {
@@ -1105,6 +1181,7 @@ LESSONS = {
  {"h": "Afirmar con matices", "blocks": [0, 1, 6, 7]},
  {"h": "Conceder y contraargumentar", "blocks": [2, 3]},
  {"h": "Ordenar y concluir", "blocks": [4, 5]},
+ {"h": "Há de, não há como, haja vista", "blocks": [8]},
 ],
 "blocks": [
  {"h": "Modalizadores: sin afirmarlo todo",
@@ -1232,6 +1309,86 @@ LESSONS = {
           "el punto justo es cordial e indirecto.",
   "tip": "Para criticar un trabajo: primero lo bueno (*ficou bom!*), después "
          "la sugerencia (*só acho que…*)."},
+
+ {
+  "h": "Há de, não há como, haja vista: fórmulas con haver",
+  "r": "*Haver* sigue vivo en fórmulas. *Há de* + infinitivo: un deseo firme, «ya va a…». *Não há como*: no hay manera. *Haja vista*: prueba de ello.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Castellano",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "há de + infinitivo",
+     "ya va a, tiene que",
+     "Tudo há de dar certo."
+    ],
+    [
+     "não há como + infinitivo",
+     "no hay manera de",
+     "Não há como negar."
+    ],
+    [
+     "não há por que + infinitivo",
+     "no hay por qué",
+     "Não há por que se preocupar."
+    ],
+    [
+     "haja vista + sustantivo",
+     "como lo muestra",
+     "Deu certo, haja vista os resultados."
+    ],
+    [
+     "haja o que houver",
+     "pase lo que pase",
+     "Haja o que houver, eu vou."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "Um dia você *há de* conseguir!",
+    "¡Algún día lo vas a lograr!"
+   ],
+   [
+    "*Não há como* negar: o texto é bom.",
+    "No hay manera de negarlo: el texto es bueno."
+   ],
+   [
+    "*Não há por que* se preocupar.",
+    "No hay por qué preocuparse."
+   ],
+   [
+    "O plano funcionou, *haja vista* os resultados.",
+    "El plan funcionó, como lo muestran los resultados."
+   ]
+  ],
+  "warn": "*Haja vista* es fijo: *haja vista **os resultados***, sin concordar, y nunca *haja visto*, que es de otro verbo (*espero que ele **haja visto***).",
+  "q": [
+   {
+    "prompt": "«Todo va a salir bien (vas a ver).»",
+    "answer": "Tudo há de dar certo.",
+    "options": [
+     "Tudo há de dar certo.",
+     "Tudo haja vista dar certo.",
+     "Tudo há como dar certo."
+    ],
+    "why": "Un deseo firme: *há de* + infinitivo."
+   },
+   {
+    "prompt": "«No hay manera de negarlo.»",
+    "answer": "Não há como negar.",
+    "options": [
+     "Não há como negar.",
+     "Não há de como negar.",
+     "Não haja vista negar."
+    ],
+    "why": "No hay manera: *não há como* + infinitivo."
+   }
+  ]
+ },
 ]},
 
 48: {

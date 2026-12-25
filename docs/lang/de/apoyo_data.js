@@ -85,6 +85,7 @@
     "duel:ausgebenverbrauchen": [30, "Gastar: ausgeben, verbrauchen, verschwenden"],
     "duel:hochlaut": [31, "Alto y bajo: groß, hoch, laut"],
     "duel:denkenueberlegen": [32, "Pensar y creer: glauben, denken an, überlegen"],
+    "duel:bekommtwird": [40, "Etwas geschenkt bekommen: la pasiva del que recibe"],
 
     // La misma frase
     "sent:se-01": [4, "El acusativo: solo cambia el masculino"],

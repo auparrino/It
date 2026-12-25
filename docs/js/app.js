@@ -3764,6 +3764,8 @@
     else if (kind === "b-ident") items = Banca.weakSession(state, 12);
     else if (kind === "clinica") items = Banca.clinicaSession(state, 12);
     // after the placement test: where Spanish gets in the way (ubicacion.js)
+    // «Mi gramática»: a sentence for each of the weakest rules (referencia.js)
+    else if (kind === "flojo") items = window.Referencia ? Referencia.weakItems(state, 8) : [];
     else if (kind === "diag") items = window.Ubicacion && Ubicacion.diagnosis ? Ubicacion.diagnosis(state) : [];
     else if (kind === "sfida") {
       var ch = course.challenges.filter(function (c) { return c.id === arg; })[0];
@@ -5574,7 +5576,7 @@
     } catch (e) { return null; }
   }
   var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
-                    scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
+                    scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", flojo: "Mi gramática", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
                     ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", enredo: "Enredo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", oido: "El oído: ¿qué dijo?", calcos: "Suena bien, ¿pero se dice?", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
@@ -5784,6 +5786,7 @@
     if (round.kind === "estacion" && window.Estacion) pct = Estacion.roundDone(state, round.arg, round.log, course).pct;
     // «¿Ya podés…?»: whether the test came out, kept for the balance (puedo.js)
     if (round.kind === "puedo" && window.Puedo) Puedo.roundDone(state, round.arg, round.log, course);
+    if (round.kind === "flojo" && window.Referencia) Referencia.roundDone(state, round.log);
 
     if (round.kind === "sfida") {
       var prevS = state.challengeLog[round.arg];
@@ -6024,6 +6027,7 @@
       }).join("") : "") +
       (round.kind === "practica" && !Rondas.plan(state, round.week).all ? "" : '<button class="btn' + (round.from === "briefing" ? " ghost" : "") + '" id="again">Otra ronda</button>') +
       (round.kind === "trampas" ? '<button class="btn ghost" id="totrampas">← Trampas</button>' : "") +
+      (round.kind === "flojo" ? '<button class="btn ghost" data-ref-gram="1">← Mi gramática</button>' : "") +
       '<button class="btn ghost" id="toggi">Inicio</button>' +
       "</div></div>";
     // the plan goes on: its next round is the button, not the reading
@@ -7393,6 +7397,7 @@
       else clearPending();
       if (round.kind === "trabajo" && window.Trabajo && Trabajo.reopen(round.arg)) return;   // back to the scene (trabajo.js)
       if (round.kind === "trampas" && window.Capas) { Capas.openSub("trampas"); return; }   // back to the lists (trampas.js)
+      if (round.kind === "flojo" && window.Referencia) { Referencia.openGram(); return; }     // back to the map (referencia.js)
       if (round.from === "briefing") { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
       else if (round.from === "hoy") go("oggi");
       else if (round.kind === "lettura") go("leggi");
@@ -9895,6 +9900,7 @@
     course: function () { return course; }, glossary: function () { return glossario; },
     fx: function (ok) { if (ok) fx.right(); else fx.wrong(); gain(ok ? 3 : 1); },
     open: function () { if (view.screen !== "gramatica") view.gramFrom = view.screen; view.screen = "gramatica"; render(); window.scrollTo(0, 0); },
+    start: function () { startRound("flojo"); },
     back: function () {
       if (view.gramFrom === "consultar") { view.gramFrom = null; view.screen = "consultar"; render(); window.scrollTo(0, 0); }
       else go(view.tab || "io");

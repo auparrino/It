@@ -631,6 +631,20 @@
     // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
     { id: "sigue-sobra-arreglan", week: 31, b: { "31.7": "Quedar" }, pide: "¿Sigue ahí, sobró, o arreglaron algo?",
       g: [["ficar", "sigue o está ahí", "=me **quedé** en casa"], ["sobrar", "sobró", "=**quedó** torta"], ["combinar", "arreglaron algo", "=**quedamos** a las ocho"]],
-      clave: "*Combinar* es hacer que dos cosas peguen: dos colores o dos agendas. *Tá combinado!* es nuestro «¡**quedamos** así!»." }
+      clave: "*Combinar* es hacer que dos cosas peguen: dos colores o dos agendas. *Tá combinado!* es nuestro «¡**quedamos** así!»." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "cuanto-mas-practiques", week: 27, b: { "27.7": "Quanto mais" }, pide: "¿Pasa siempre, o todavía no pasó?",
+      g: [["quanto mais leio", "siempre", "=cuanto más **leo**"], ["quanto mais eu praticar", "todavía no", "=cuanto más **practique**"]],
+      clave: "Donde el castellano pone subjuntivo, «cuanto más **practiques**», el portugués pone su futuro do subjuntivo: *quanto mais você **praticar***." },
+    { id: "encargo-permiso-provoca", week: 29, b: { "29.7": "Mandar" }, pide: "¿Lo encargás, lo permitís, o algo lo provoca?",
+      g: [["mandar", "lo encargás", "=lo **mandé a** arreglar"], ["deixar", "lo permitís", "=**dejame** ver"], ["fazer", "algo lo provoca", "=me **hizo** reír"]],
+      clave: "Se cruzan: «mandar **a** arreglar» pierde la *a*, *mandar consertar*; «hizo **que**» gana un *com*, *fez **com** que*." },
+    { id: "viene-de-antes-va-de-a-poco", week: 42, b: { "42.8": "Vem crescendo" }, d: ["vemvai"], pide: "¿Viene de antes, o avanza de a poco de acá en más?",
+      g: [["vem crescendo", "viene de antes", "=**viene** creciendo desde marzo"], ["vai melhorando", "de acá en más", "=de a poco **va** mejorando"]],
+      clave: "Igual que en castellano: el que **viene** llega desde atrás, *desde março*; el que **va** sale para adelante, *aos poucos*." },
+    { id: "deseo-manera-prueba", week: 47, b: { "47.8": "Há de" }, pide: "¿Es un deseo firme, no hay manera, o traés la prueba?",
+      g: [["há de", "un deseo firme", "=ya **va a** salir bien"], ["não há como", "no hay manera", "=**no hay cómo** negarlo"], ["haja vista", "traés la prueba", "=**como lo muestra** el resultado"]],
+      clave: "*Não há como* es nuestro «**no hay cómo**». Y *haja vista* pide «tenga a la vista esto»: señala la prueba, y por eso no cambia nunca." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);
