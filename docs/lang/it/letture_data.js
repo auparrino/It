@@ -1341,7 +1341,7 @@
         ["Che cos'è il coperto?", ["il pane e il servizio", "la mancia al cameriere", "il vino della casa", "il primo piatto"], "il pane e il servizio"],
         ["Che cosa significa pagare «alla romana»?", ["dividere in parti uguali", "pagare ognuno il suo", "far pagare uno solo", "non lasciare la mancia"], "dividere in parti uguali"]
       ],
-      hunt: { label: "Tocá los verbos pronominales (ci vuole, se la prendono…)", targets: ["vuole", "andatevene", "prendono", "rimane", "sta", "frega"] } },
+      hunt: { label: "Tocá los verbos que llevan palabritas fijas (ci vuole, se la prendono…)", targets: ["vuole", "andatevene", "prendono", "rimane", "sta", "frega"] } },
 
     { id: "cv-46", week: 46, series: "cultura", area: "Civiltà", n: 29, level: "C1", emoji: "🎪",
       title: "Sagre e feste di paese", grammar: "suffissi e alterazione",

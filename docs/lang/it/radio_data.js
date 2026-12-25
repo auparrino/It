@@ -3144,7 +3144,7 @@
     ],
     [
      "A",
-     "Bene, arrivano i risultati. Hanno votato più di trecento ascoltatori. Per Napoli... centoquarantotto voti. Per Bologna... centoquarantotto!"
+     "Bene, arrivano i risultati. Hanno votato quasi trecento ascoltatori. Per Napoli... centoquarantotto voti. Per Bologna... centoquarantotto!"
     ],
     [
      "B",

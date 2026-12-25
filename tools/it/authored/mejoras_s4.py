@@ -60,7 +60,7 @@ ITEMS = [
     dict(id="mj-45-11", type="choice", topic="costruzioni", level="C1", w=45, prompt=CE,
          stem="Ieri Marta ___ comoda e siamo arrivati tardi.",
          options=["se l'è presa", "se la è preso", "ha preso"], answer="se l'è presa",
-         note="Prendersela comoda es pronominal, con essere, y el participio en -a: se l'è presa."),
+         note="Prendersela comoda va con essere en el pasado, y termina siempre en -a: se l'è presa."),
     dict(id="mj-45-12", type="cloze", topic="costruzioni", level="C1", w=45,
          prompt="Completá con la forma de sentirsela.",
          stem="Io non ___ di parlarle stasera.", answer="me la sento",

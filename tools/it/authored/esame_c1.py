@@ -251,7 +251,7 @@ ITEMS = [
     # ------------------------------------------------------------------
     fp(1, "efficace → ___ (sostantivo: «eficacia»)", "efficacia", "Adjetivos en -ace → sustantivo en -acia: efficace → efficacia, tenace → tenacia."),
     fp(2, "sicuro → ___ (sostantivo)", "sicurezza", "Sufijo -ezza para cualidades: sicurezza, bellezza, ricchezza. En castellano suele ser -idad o -eza."),
-    fp(3, "libero → ___ (sostantivo)", "libertà", "Sufijo -tà (tónico: por eso lleva tilde; invariable en plural): libertà, le libertà."),
+    fp(3, "libero → ___ (sostantivo)", "libertà", "Con -tà al final. La fuerza cae ahí, por eso lleva tilde, y en plural no cambia: libertà, le libertà."),
     fp(4, "crescere → ___ (sostantivo)", "crescita", "Nombres de acción en -ita a partir del participio: crescere → crescita, perdere → perdita."),
     fp(5, "scegliere → ___ (sostantivo)", "scelta", "Sustantivo derivado del participio irregular: scelto → la scelta (elección)."),
     fp(6, "produrre → ___ (sostantivo dell'azione)", "produzione", "Verbos en -durre → -duzione: produzione, traduzione, riduzione. «Prodotto» es el resultado.",

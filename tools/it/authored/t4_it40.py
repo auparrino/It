@@ -465,7 +465,7 @@ li(48, ANNO, "È nato nel millenovecentottantotto.", ["1988", "1898", "1978"],
    "*millenovecento* = 1900, *ottantotto* = 88: 1988. Los años se dicen de corrido, en una palabra.",
    answer="1988")
 di(48, "Il caffè lo prendo sempre al bar.",
-   "Dislocación a la izquierda: *il caffè* va primero y el pronombre *lo* lo retoma.")
+   "*Il caffè* va primero, y *lo* lo repite delante del verbo.")
 rb(48, "Il barista Gino",
    "Il caffè, ___ prendo sempre al bar sotto casa. Il barista, Gino, ___ conosco da vent'anni. Di calcio, "
    "con lui, ___ parlo ogni mattina. Lo scudetto ___ vince l'Inter.",

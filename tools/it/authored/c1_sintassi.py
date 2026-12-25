@@ -151,28 +151,28 @@ ITEMS = [
 
     # --- ordine delle parole e dislocazioni (cap. 29) ---
     dict(id="c1-ord-01", type="choice", topic="ordine",
-         prompt="Elegí la dislocación correcta.",
+         prompt="«El pan lo compro yo»: elegí lo que falta.",
          stem="Il pane ___ compro io.",
          options=["lo", "ne", "—"], answer="lo",
-         note="Dislocación a la izquierda: el objeto anticipado se retoma "
-              "obligatoriamente con pronombre. Rasgo muy italiano y muy oral."),
+         note="El pan va primero, y *lo* lo repite delante del verbo, como en "
+              "castellano. Es muy común al hablar."),
     dict(id="c1-ord-02", type="choice", topic="ordine",
-         prompt="Elegí la forma marcada (focalización).",
+         prompt="«Es esto lo que no entiendo»: elegí cómo empieza.",
          stem="___ che non capisco.",
          options=["È questo", "Questo è", "Ecco questo"], answer="È questo",
-         note="Frase escindida: «è questo che...» pone el foco en el elemento."),
+         note="«È questo che…» señala una sola cosa: esto, y no otra."),
     dict(id="c1-ord-03", type="choice", topic="ordine",
          prompt="Elegí la correcta.",
          stem="A Roma ___ sono stato molte volte.",
          options=["ci", "vi ci", "ne"], answer="ci",
-         note="Dislocación de un locativo: se retoma con «ci»."),
+         note="El lugar va primero, y «ci» lo repite delante del verbo."),
     dict(id="c1-ord-04", type="translate", topic="ordine",
-         prompt="Traducí al italiano con dislocación a la derecha.",
+         prompt="Traducí al italiano, dejando «eso» para el final como en castellano.",
          stem="Ya lo sabía, eso.",
          answer="Lo sapevo già, questo",
          alt=["Già lo sapevo, questo"],
-         note="Dislocación a la derecha: el pronombre anticipa y el elemento "
-              "aparece al final como refuerzo."),
+         note="*Lo* adelanta de qué hablás, y la palabra aparece al final "
+              "para aclararlo."),
 
     # --- preposizioni con verbi (cap. 28) ---
     dict(id="c1-prep-01", type="choice", topic="preposizioni",

@@ -338,7 +338,7 @@ ITEMS = [
     dict(id="mj-51-05", type="choice", topic="ripasso", level="B2", w=51, prompt=CE,
          stem="Il pane? ___ compro io, tu prendi il vino.",
          options=["Lo", "Ne", "Gli"], answer="Lo",
-         note="Dislocación a la izquierda: el objeto adelantado se retoma con el pronombre directo lo."),
+         note="El pan va primero, y *lo* lo repite delante del verbo."),
     dict(id="mj-51-06", type="fixerr", topic="ripasso", level="C1", w=51, prompt=FX, cat="ci_ne",
          stem="Di problemi non ho, grazie.", bad="non ho", good="non ne ho",
          answer="Di problemi non ne ho, grazie.",

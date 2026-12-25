@@ -476,21 +476,21 @@ tf(47, 7, "gli anni dal 1900 al 1999 → il ___", "Novecento",
 # --------------------------------------------------------------------------
 # 48 · dislocazioni e frase scissa
 # --------------------------------------------------------------------------
-_P48 = "Reescribí con el orden marcado (dislocación o frase escindida): escribí solo lo que falta."
+_P48 = "Cambiá el orden de la frase para remarcar una parte: escribí solo lo que falta."
 tf(48, 1, "Compro io il pane. → Il pane ___ compro io.", "lo",
-   "Dislocación a la izquierda: el objeto adelante se retoma con el pronombre (*il pane lo compro io*).", prompt=_P48)
+   "El pan va primero, y *lo* lo repite delante del verbo: *il pane lo compro io*.", prompt=_P48)
 tf(48, 2, "Non ho mai visto quel film. → Quel film non ___ mai visto.", "l'ho",
-   "El pronombre de retoma es obligatorio: *quel film non l'ho mai visto*.", prompt=_P48)
+   "La película va primero, y hay que repetirla con *l'*: *quel film non l'ho mai visto*.", prompt=_P48)
 tf(48, 3, "Ho parlato con Marta di questo problema. → Di questo problema ___ ho parlato con Marta.", "ne",
-   "Con *di*, el pronombre de retoma es *ne*.", prompt=_P48)
+   "Lo que va primero empieza con *di*, así que se repite con *ne*.", prompt=_P48)
 tf(48, 4, "Non capisco questo. → È questo ___ non capisco.", "che",
-   "Frase escindida: *è… che*. En castellano, «es esto lo que no entiendo»; en italiano, solo *che*.", prompt=_P48)
+   "Para señalar una sola cosa: *è… che*. En castellano, «es esto lo que no entiendo»; en italiano, solo *che*.", prompt=_P48)
 tf(48, 5, "Marco ti aspetta. → C'è Marco ___ ti aspetta.", "che",
    "*C'è* + sustantivo + *che*: presenta una novedad (*c'è Marco che ti aspetta*).", prompt=_P48)
 tf(48, 6, "Sono andata a Roma molte volte. → A Roma ___ sono andata molte volte.", "ci",
-   "Lugar dislocado a la izquierda → *ci*.", prompt=_P48, alt=["vi"])
+   "El lugar va primero, y se repite con *ci*.", prompt=_P48, alt=["vi"])
 tf(48, 7, "Giulia ha rotto il vaso. → È stata Giulia ___ il vaso.", "a rompere",
-   "Frase escindida con infinitivo: *è stata Giulia a rompere*. «Es Giulia la que…» no se calca con *la che*.",
+   "Para señalar quién fue: *è stata Giulia a rompere*, con *a* y el verbo como en el diccionario. «Es Giulia la que…» no se calca con *la che*.",
    alt=["che ha rotto"], prompt=_P48)
 
 # --------------------------------------------------------------------------
@@ -554,7 +554,7 @@ tf(51, 7, "Le vendite sono crollate e l'azienda chiude. → Il ___ delle vendite
 tf(51, 8, "Credo che abbiano già deciso. → Credevo che ___ già deciso.", "avessero",
    "Concordanza: principal en pasado + hecho anterior → congiuntivo trapassato.", prompt=_P32)
 tf(51, 9, "Non ho mai letto quel libro. → Quel libro non ___ mai letto.", "l'ho",
-   "Dislocación a la izquierda con pronombre de retoma.", prompt=_P48)
+   "El libro va primero, y hay que repetirlo con *l'*: *quel libro non l'ho mai letto*.", prompt=_P48)
 
 # --------------------------------------------------------------------------
 # Registro: dos por semana desde la 42

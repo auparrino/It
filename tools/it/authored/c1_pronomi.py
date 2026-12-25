@@ -53,7 +53,7 @@ ITEMS = [
     dict(id="c1-ne-04", type="choice", topic="ne",
          prompt="Elegí la traducción correcta de «me voy de aquí».",
          stem="___ vado.", options=["Me ne", "Mi ne", "Ne mi"], answer="Me ne",
-         note="«Andarsene» es pronominal doble: me ne vado, te ne vai, se ne va."),
+         note="«Andarsene» lleva siempre dos palabritas: me ne vado, te ne vai, se ne va."),
     dict(id="c1-ne-05", type="translate", topic="ne",
          prompt="Traducí al italiano.",
          stem="No puedo más. (usá «farcela»)",

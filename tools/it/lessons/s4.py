@@ -489,8 +489,8 @@ LESSONS = {
    ["*Arrivata* la primavera, tutto cambia.", "Llegada la primavera, todo cambia."],
    ["*Letta* la lettera, si è messa a piangere.", "Leída la carta, se puso a llorar."],
    ["Una volta *capito* il meccanismo, è facile.", "Una vez entendido el mecanismo, es fácil."]],
-  "more": [("Con verbos transitivos concuerda con el **objeto** (*letta la lettera*); con "
-    "intransitivos, con el sujeto (*arrivata la primavera*).")]},
+  "more": [("El final copia a lo que viene después: *letta la lettera*, porque *lettera* es "
+    "femenina; *arrivati gli ospiti*, porque los invitados son varios.")]},
 
  {"h": "Interessante, seguente, residente",
   "r": ("Las palabras en *-ante* y *-ente* casi siempre son adjetivos, como en castellano: *un "
@@ -1375,7 +1375,7 @@ LESSONS = {
    ["una giacca *di* lana", "una campera de lana"],
    ["una gonna *a* quadri", "una pollera a cuadros"],
    ["Torno *fra* un'ora.", "Vuelvo dentro de una hora."]],
-  "more": [("Delante de un pronombre tónico, *dopo, senza, dietro, dentro, verso, sopra, sotto* "
+  "more": [("Delante de *me, te, lui, lei*, las palabras *dopo, senza, dietro, dentro, verso, sopra, sotto* "
     "suelen sumar *di* (*senza te* también se oye): *senza di te* (sin vos), *dopo di me*, "
     "*dietro di te*. Con sustantivo, no: *senza musica*, *dopo cena*, *dietro la porta*."),
    ("Muchos adjetivos tienen su preposición: *interessato a*, *deciso a*, *soddisfatto di*, "
@@ -1393,9 +1393,9 @@ LESSONS = {
   "match": r"condicional|condizionale|futuro|imperfetto|passato|remoto|puedo / podría"},
  {"h": "Pronombres y las faltas más caras", "blocks": [2, 3, 4],
   "match": r"\S"},
- {"h": "Repaso C1: causativo, pasiva, dislocaciones, periodo mixto", "blocks": [5, 6, 7],
+ {"h": "Repaso C1: mandar a hacer, la pasiva, el orden de la frase", "blocks": [5, 6, 7],
   "ids": ["mj-51-%02d" % n for n in range(1, 15)],
-  "match": r"causativ|dislocaci|periodo misto"},
+  "match": r"causativ|orden de la frase|periodo misto"},
 ],
 "blocks": [
  {"h": "¿Hecho o no? El verbo que cambia",
@@ -1592,14 +1592,14 @@ LESSONS = {
   "r": ("No es saber más reglas. Es animarte a usar lo que uno suele esquivar: *ho **fatto "
    "riparare***, ***finito** il lavoro*, *il pane **lo** compro io*, *non **ce la faccio***."),
   "table": {"head": ["Recurso", "Ejemplo"],
-   "rows": [["causativo", "ho fatto riparare la macchina"],
-    ["participio absoluto", "finito il lavoro"],
-    ["gerundio compuesto", "avendo capito"],
-    ["dislocaciones", "il pane lo compro io"],
-    ["pronominales idiomáticos", "non ce la faccio"],
-    ["ne y ci en todos sus valores", "ne ho tre, ci penso io"],
+   "rows": [["mandar a hacer algo", "ho fatto riparare la macchina"],
+    ["«terminado el trabajo»", "finito il lavoro"],
+    ["«habiendo entendido»", "avendo capito"],
+    ["poner algo adelante y repetirlo", "il pane lo compro io"],
+    ["los verbos con palabritas fijas", "non ce la faccio"],
+    ["*ne* y *ci* en todos sus usos", "ne ho tre, ci penso io"],
     ["pasiva con andare y venire", "va fatto, viene pubblicato"],
-    ["conectores de registro alto", "benché sia, qualora fosse"]]},
+    ["los «aunque» y «si» de lo escrito", "benché sia, qualora fosse"]]},
   "ex": [["*Ho fatto riparare* la macchina.", "Mandé a arreglar el auto."],
    ["*Finito* il lavoro, siamo usciti.", "Terminado el trabajo, salimos."],
    ["Il pane *lo* compro io.", "El pan lo compro yo."],

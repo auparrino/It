@@ -115,7 +115,7 @@
     // che lo tiene nei tempi; il fallback vale senza corso).
     past: { tense: "passatoProssimo", week: 11,
             note: "*avere* o *essere* + participio.",
-            agree: "Con *essere* (verbos de movimiento y pronominales) el participio concuerda: *sono andato / andata*." },
+            agree: "Si el pasado se arma con *essere*, el final cambia según quién: *sono andato / andata*." },
     // Settimana da cui si propone ogni tipo di cambio.
     weeks: { per: 1, neg: 1, obj: 3, plu: 2 }
   };

@@ -65,7 +65,7 @@
               ["viento", "vento"], ["serpiente", "serpente"]] },
 
     { id: "effe", week: 7, h: "h- → f-",
-      body: "La **h-** inicial del español viene de una **f** latina que el italiano conservó: *hacer → fare*, *harina → farina*.",
+      body: "Muchas **h-** iniciales del español vienen de una **f** latina que el italiano conservó: *hacer → fare*, *harina → farina*.",
       ex: [["harina", "farina"], ["humo", "fumo"]],
       words: [["harina", "farina"], ["horno", "forno"], ["humo", "fumo"], ["hambre", "fame"],
               ["hierro", "ferro"], ["hoja", "foglia"], ["higo", "fico"], ["hilo", "filo"],
@@ -88,7 +88,7 @@
               ["aterrizaje", "atterraggio"]] },
 
     { id: "colte", week: 10, h: "Palabras cultas: -ía → -ia, -cia → -zia",
-      body: "El vocabulario de las ideas es casi igual: **-logía → -logia**, **-fía → -fia**, **-ía → -ia** (sin tilde). La **-cia** del español pasa a **-zia**: *democracia → democrazia*, *justicia → giustizia*. Ojo: **historia → storia**, sin *h* ni *i* inicial.",
+      body: "El vocabulario de las ideas es casi igual: **-logía → -logia**, **-fía → -fia**, **-ía → -ia** (sin tilde). La **-cia** del español pasa casi siempre a **-zia**: *democracia → democrazia*, *justicia → giustizia*. Ojo: **historia → storia**, sin *h* ni *i* inicial.",
       ex: [["sociología", "sociologia"], ["democracia", "democrazia"]],
       words: [["sociología", "sociologia"], ["filosofía", "filosofia"], ["ideología", "ideologia"],
               ["teoría", "teoria"], ["economía", "economia"], ["antropología", "antropologia"],

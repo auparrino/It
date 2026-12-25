@@ -697,7 +697,7 @@
       g: [["mi manchi, mi piaci", "vos", "=te extraño: **me faltás**"], ["ti manco, ti piaccio", "yo", "=me extrañás: **te falto**"]],
       clave: "Decilo con «faltar», que funciona igual: «**me faltás**», *mi manchi*; «**te falto**», *ti manco*. Con *piacere* es más fácil: «me gustás», *mi piaci*." },
     { id: "se-puede-sacar", week: 38, b: { "38.7": "A quanto pare, se non sbaglio" },
-      clave: "Tapalo con el dedo: si la oración sigue entera, es un inciso, va entre comas y no toca el verbo. *Il museo (a quanto pare) è chiuso*." },
+      clave: "Tapalo con el dedo: si la oración sigue entera, es un comentario al pasar: va entre comas y no toca el verbo. *Il museo (a quanto pare) è chiuso*." },
     { id: "en-vez-de-antes-que", es: ["en vez de", "antes que"], week: 43, b: { "43.6": "Invece di, anziché, piuttosto che: en vez de" }, pide: "¿Una cosa en lugar de otra, o cualquier cosa con tal de no hacer esa?",
       g: [["invece di, anziché", "una en lugar de otra", "=**en vez de** salir, leo"], ["piuttosto che", "con tal de no hacer esa", "=**antes que** mentir, me callo"]],
       clave: "*Invece* solo es «en cambio»; con *di*, «en vez **de**». Y *anziché* lleva adentro *anzi*, «más bien»." },

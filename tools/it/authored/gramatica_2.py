@@ -221,7 +221,7 @@ cz(28, "dc", DC, DC_P, "Leggo più giornali ___ libri.", "che",
    "dos cosas respecto de una cualidad.")
 tr(28, "dc", DC, "Mi hermana es más alta que yo, pero yo corro mejor que ella.",
    _combo("Mia sorella è più alta di me", [", ma", " ma", ", però", " però"], " io corro meglio di lei", ["", "."]),
-   "«Que yo» = *di me* (pronombre tónico, nunca «di io»). *Correre meglio*: adverbio, *meglio*, "
+   "«Que yo» = *di me* (nunca «di io»). *Correre meglio*: adverbio, *meglio*, "
    "no *migliore*.")
 fx(28, "dc", DC, "preposizione", "Mi piace più camminare di correre.", "di", "che",
    "Dos verbos (*camminare*, *correre*): *che*. *di* va ante sustantivo o pronombre.")
