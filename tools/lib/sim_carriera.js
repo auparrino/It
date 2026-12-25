@@ -282,6 +282,14 @@ course.weeks.forEach(function (w) {
                     noExample: w.vocab.filter(function (v) { return !v[2]; }).length });
   }
 
+  // «Más palabras»: hasta haberlas visto todas
+  if (w.mas && w.mas.length) {
+    var am = null, ms = 0;
+    do { am = play(Drills.withWordIntros(Drills.masSession(course, w, state), state), "vocab2", w.week, am); ms++; }
+    while (ms < 4 && Drills.masLeft(w, state).length);
+    missions.push({ m: "más palabras", n: w.mas.length, asked: am.asked, sec: am.sec });
+  }
+
   // 3. entrenamiento hasta dominar (o el jefe)
   var pool = (w.items || []).concat(w.extra || []);
   var poolServed = {};
