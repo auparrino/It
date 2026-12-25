@@ -81,99 +81,30 @@ EXTRA_BLOCKS = {
    ["*Al posto tuo* non direi niente.", "En tu lugar no diría nada."]]},
     ],
     46: [
-        {
-         "h": "I capolavori, i capistazione: el plural de los compuestos",
-         "r": "Lo normal: cambia el final, *i capolavor**i***. Si adentro ya hay un plural, no cambia nada: *i portachiavi*. Si *capo* es **el jefe**, cambia *capo*: *i cap**i**stazione*.",
-         "table": {
-          "head": [
-           "Singular",
-           "Plural",
-           "Por qué"
-          ],
-          "rows": [
-           [
-            "il capolavoro",
-            "i capolavori",
-            "cambia el final"
-           ],
-           [
-            "il francobollo",
-            "i francobolli",
-            "cambia el final"
-           ],
-           [
-            "il portachiavi",
-            "i portachiavi",
-            "*chiavi* ya es plural"
-           ],
-           [
-            "l'apribottiglie",
-            "gli apribottiglie",
-            "*bottiglie* ya es plural"
-           ],
-           [
-            "il capostazione",
-            "i capistazione",
-            "son los jefes"
-           ],
-           [
-            "il caposquadra",
-            "i capisquadra",
-            "son los jefes"
-           ],
-           [
-            "la cassaforte",
-            "le casseforti",
-            "cambian las dos partes"
-           ],
-           [
-            "il fuoristrada",
-            "i fuoristrada",
-            "no cambia: «fuera del camino»"
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "Il museo ha tre *capolavori* di Caravaggio.",
-           "El museo tiene tres obras maestras de Caravaggio."
-          ],
-          [
-           "I *capistazione* hanno scioperato.",
-           "Los jefes de estación hicieron huelga."
-          ],
-          [
-           "Ho perso due *portachiavi* in un mese.",
-           "Perdí dos llaveros en un mes."
-          ],
-          [
-           "La banca ha due *casseforti*.",
-           "El banco tiene dos cajas fuertes."
-          ]
-         ],
-         "warn": "*Capolavoro* no es un jefe: es la obra **capital**. Por eso no hace *capilavoro*, sino *capolavori*, como *capoluogo, capoluoghi*.",
-         "q": [
-          {
-           "prompt": "El plural de *il capolavoro* es…",
-           "answer": "i capolavori",
-           "options": [
-            "i capolavori",
-            "i capolavoro",
-            "le capolavori"
-           ],
-           "why": "No hay ningún jefe: cambia el final."
-          },
-          {
-           "prompt": "El plural de *il capostazione* es…",
-           "answer": "i capistazione",
-           "options": [
-            "i capistazione",
-            "i capostazioni",
-            "i capostazione"
-           ],
-           "why": "Son varios jefes de una estación: cambia *capo*."
-          }
-         ]
-        },
+        {"h": "I capolavori, i portachiavi, i capistazione",
+  "q": [{"prompt": "El plural de *il capolavoro* es…",
+    "answer": "i capolavori",
+    "options": ["i capolavori", "i capolavoro", "le capolavori"],
+    "why": "No hay ningún jefe: cambia el final."},
+   {"prompt": "El plural de *il capostazione* es…",
+    "answer": "i capistazione",
+    "options": ["i capistazione", "i capostazioni", "i capostazione"],
+    "why": "Son varios jefes de una estación: cambia *capo*."}],
+  "r": ("Las palabras hechas de dos casi siempre cambian al final: *il capolavoro*, *i "
+   "capolavor**i***, las obras maestras. Si adentro ya hay un plural, no cambian: *i "
+   "portachiavi*. Si *capo* es un jefe, cambia el jefe: *i cap**i**stazione*."),
+  "table": {"head": ["Singular", "Plural", "Por qué"],
+   "rows": [["il capolavoro", "i capolavori", "cambia el final"],
+    ["il francobollo", "i francobolli", "cambia el final"],
+    ["il portachiavi", "i portachiavi", "*chiavi* ya es plural"],
+    ["l'apribottiglie", "gli apribottiglie", "*bottiglie* ya es plural"],
+    ["il capostazione", "i capistazione", "son los jefes"],
+    ["il caposquadra", "i capisquadra", "son los jefes"],
+    ["la cassaforte", "le casseforti", "cambian las dos partes"],
+    ["il fuoristrada", "i fuoristrada", "no cambia: «fuera del camino»"]]},
+  "ex": [["Il museo ha tre *capolavori* di Caravaggio.", "El museo tiene tres obras maestras de Caravaggio."],
+   ["I *capistazione* hanno scioperato.", "Los jefes de estación hicieron huelga."],
+   ["Ho perso due *portachiavi* in un mese.", "Perdí dos llaveros en un mes."],
+   ["La banca ha due *casseforti*.", "El banco tiene dos cajas fuertes."]]},
     ],
 }

@@ -111,8 +111,11 @@
     "43|Dopo aver mangiato, credo di aver capito": "*Dopo* quiere decir que lo primero ya está terminado, y el italiano lo muestra en el verbo. *Prima di* mira algo que todavía no pasó, y ahí no hay nada terminado que mostrar.",
     "44|Finito il lavoro, letta la lettera": "El participio ya trae las dos cosas: que la acción terminó y sobre qué cayó. *Letta la lettera* no necesita ni *dopo* ni verbo conjugado. Concuerda porque es la carta la que quedó leída.",
     "44|Uscendo di casa, ho visto Luca: quién sale": "*Uscendo* no dice quién. El que lee tiene que buscarlo, y lo busca en el verbo de al lado. Por eso los dos tienen que ser el mismo.",
-    "46|Los sufijos alterativos": "El sufijo no solo mide: dice cómo te cae la cosa. Una *casetta* puede ser grande y querida, y un *tempaccio* no es un tiempo grande, es uno que te arruina el día. *-one* pasa a masculino porque la palabra ya nombra otra cosa: *il portone* no es una puerta grande cualquiera.",
-    "48|Dislocación a la izquierda": "Primero va el tema, lo que los dos ya tienen en la cabeza: *il pane*. Después, lo nuevo: *lo compro io*. El pronombre está para que el verbo no quede sin su objeto, porque el que se fue adelante ya no cuenta como tal.",
-    "48|Frase escindida: è... che": "En italiano hablado y escrito, partir la frase hace lo que la voz hace con el énfasis: *è Marco che ha telefonato*, no otro. Lo que queda entre *è* y *che* es la respuesta, y el resto se da por sabido."
+    "45|Ce l'ho: lo tengo": "*L'ho* solo es tan corto que casi no se oye, y además se confunde con el *ho* de los pasados. El *ce* le da cuerpo: avisa que hablás de tener.",
+    "45|Ce l'ho fatta: siempre con -a": "Esa *la* no se refiere a nada que se pueda señalar. Quizás fue «la cosa», «la prueba». Como es femenina, el final la copia, igual que en *l'ho vista*.",
+    "46|Casetta, librone, tempaccio, boccuccia": "El sufijo no solo mide: dice cómo te cae la cosa. Una *casetta* puede ser grande y querida, y un *tempaccio* no es un tiempo grande, es uno que te arruina el día. *-one* pasa a masculino porque la palabra ya nombra otra cosa: *il portone* no es una puerta grande cualquiera.",
+    "48|Il pane lo compro io": "Primero ponés sobre la mesa de qué vas a hablar, el pan, y después decís lo nuevo: que lo compro yo. Es el orden en que uno piensa cuando charla, y por eso aparece en los dos idiomas.",
+    "48|È Marco che ha telefonato": "En italiano hablado y escrito, partir la frase hace lo que la voz hace con el énfasis: *è Marco che ha telefonato*, no otro. Lo que queda entre *è* y *che* es la respuesta, y el resto se da por sabido.",
+    "49|L'aumento dei prezzi, all'arrivo del treno": "Un verbo pide decir quién y cuándo. Una cosa no: *l'aumento* se puede medir, criticar o comparar sin contar toda la historia. Por eso la usan los diarios y los informes."
   };
 })(typeof window !== "undefined" ? window : globalThis);

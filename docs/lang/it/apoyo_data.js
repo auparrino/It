@@ -55,12 +55,12 @@
     "duel:adi": [[42, "Comincio a capire, riesco a dormire: con a"], [42, "Ho deciso di partire, smetto di fumare: con di"]],
     "duel:dopoprima": [43, "Dopo aver mangiato, credo di aver capito"],
     "duel:gerpart": [[44, "Facendo, essendo, pur sapendo"], [44, "Finito il lavoro, letta la lettera"]],
-    "duel:cela": [45, "Cómo se conjugan"],
+    "duel:cela": [45, "Me la cavo, ce l'ho fatta: cómo se usan"],
     "duel:homisono": [[16, "Mi sono lavato: siempre con essere"], [16, "Ho lavato la macchina, mi sono lavato"]],
     "duel:vieneva": [[35, "La porta viene chiusa alle otto"], [35, "Va fatto così: hay que hacerlo"]],
     "duel:metamezzo": [47, "Fracciones"],
-    "duel:bencheanchese": [[28, "Benché, purché, perché: con el verbo cambiado"], [49, "Calcos del español que bajan el registro"]],
-    "duel:buonobravo": [50, "Palabras que el castellano no distingue"],
+    "duel:bencheanchese": [[28, "Benché, purché, perché: con el verbo cambiado"], [49, "Cuatro errores al unir frases"]],
+    "duel:buonobravo": [50, "Dos palabras donde nosotros tenemos una"],
     "duel:fosseavesse": [30, "Che fosse partito, che avessero mangiato"],
     "duel:domanigiornodopo": [38, "Oggi, quel giorno; domani, il giorno dopo"],
     "duel:suonaretoccare": [23, "Assaggiare, provare, toccare, suonare"],
@@ -96,11 +96,11 @@
     "sent:se-25": [[42, "Ho deciso di partire, smetto di fumare: con di"], [38, "Mi chiese se venivo: contar una pregunta"]],
     "sent:se-26": [[41, "Ho visto Maria uscire"], [44, "Uscendo di casa, ho visto Luca: quién sale"]],
     "sent:se-27": [44, "Facendo, essendo, pur sapendo"],
-    "sent:se-28": [[45, "averci: el ci de apoyo"], [45, "Los imprescindibles"]],
-    "sent:se-29": [45, "stare a, finire con l', infischiarsene, prendersela comoda"],
-    "sent:se-30": [48, "Dislocación a la izquierda"],
-    "sent:se-31": [50, "Los clásicos que hay que saber"],
-    "sent:se-32": [50, "Preposiciones de nivel: da, di, a, fra"],
+    "sent:se-28": [[45, "Ce l'ho: lo tengo"], [45, "Farcela, andarsene, cavarsela"]],
+    "sent:se-29": [45, "Sta a te, me ne infischio, prendersela comoda"],
+    "sent:se-30": [48, "Il pane lo compro io"],
+    "sent:se-31": [50, "Burro, imbarazzata, salire"],
+    "sent:se-32": [50, "Una tazza da tè, di tè; una camicia a righe"],
     // Entender la gramática
     "capire:numero": [[3, "El plural: i, gli, le"], [3, "Palabras que no cambian: el artículo dice el número"]],
     "capire:persona": [5, "Las tres conjugaciones"],
@@ -115,8 +115,8 @@
     "capire:chifa": [[40, "Lo faccio lavorare, gli faccio leggere un libro"], [40, "Dal meccanico, da Gino: por quién"]],
     "capire:percezione": [41, "Ho visto Maria uscire"],
     "capire:partabs": [[44, "Finito il lavoro, letta la lettera"], [44, "Facendo, essendo, pur sapendo"]],
-    "capire:ovs": [48, "Dislocación a la izquierda"],
-    "capire:scissa": [48, "Frase escindida: è... che"],
+    "capire:ovs": [48, "Il pane lo compro io"],
+    "capire:scissa": [48, "È Marco che ha telefonato"],
     // Los calcos
     "calco:ca-01": [3, "El plural: i, gli, le"],
     "calco:ca-02": [4, "bello y quello copian al artículo"],
@@ -176,7 +176,7 @@
     "calco:ca-56": [[32, "Colocaciones de la semana"], [16, "Mi sono lavato: siempre con essere"]],
     "calco:ca-57": [44, "Facendo, essendo, pur sapendo"],
     "calco:ca-58": [9, "Studio da due anni: desde hace"],
-    "calco:ca-59": [45, "volerci vs metterci: qué hace falta, cuánto tardás"],
-    "calco:ca-60": [50, "Los clásicos que hay que saber"]
+    "calco:ca-59": [45, "Ci vuole un'ora, ci metto un'ora"],
+    "calco:ca-60": [50, "Burro, imbarazzata, salire"]
   };
 })(typeof window !== "undefined" ? window : globalThis);
