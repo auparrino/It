@@ -135,7 +135,7 @@ ITEMS = [
     dict(id="mj-46-13", type="cloze", topic="suffissi", level="C1", w=46,
          prompt="Completá con el pedacito que va delante y quiere decir «a distancia».",
          stem="Faccio ___lavoro tre giorni a settimana da casa.", answer="tele", alt=["telelavoro"],
-         note="Tele- (a distancia) + lavoro = telelavoro. Va pegado, sin guion."),
+         note="*Tele-* quiere decir «a distancia», como en «teléfono» o «televisión». Va pegado a la palabra, sin guion: *telelavoro*."),
     dict(id="mj-46-14", type="typed", topic="suffissi", level="C1", w=46, prompt=TR,
          stem="Pasame el control remoto.", answer="Passami il telecomando.",
          alt=["Passami il telecomando"],
