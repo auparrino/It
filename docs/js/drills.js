@@ -609,7 +609,7 @@
       var all = Object.keys(VOC).map(function (k) { return VOC[k]; }).filter(function (x) { return x.v[0] !== v[0] && x.v[1] !== v[1] && !sameSense(x.v[1], v[1]); });
       var ranked = shuffle(all).map(function (x) {
         return { x: x, s: (fld && fieldOf(x.v[1]) === fld ? 8 : 0) + (topic && wordTopic(x.v[0]) === topic ? 4 : 0) +
-                          (wordKind(x.v[0], x.v[1]) === kind ? 3 : 0) + (x.week === e.week ? 3 : Math.abs(x.week - e.week) <= 3 ? 1 : x.week > e.week ? -4 : 0) +
+                          (wordKind(x.v[0], x.v[1]) === kind ? 3 : 0) + (x.week === e.week ? 3 : Math.abs(x.week - e.week) <= 3 ? 1 : x.week > e.week + 8 ? -9 : x.week > e.week ? -4 : 0) +
                           (Math.abs(x.v[1].length - v[1].length) <= 6 ? 1 : 0) };
       }).sort(function (a, b) { return b.s - a.s; });
       var opts = [v[1]];

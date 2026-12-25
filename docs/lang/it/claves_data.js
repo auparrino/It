@@ -9,7 +9,10 @@
     /* ------------------------------------------------ 1 a 4: sonidos, nombres, artículos */
     { id: "che-ce", week: 1, b: { "1.1": "c y g cambian" }, d: [], pide: "¿Hay una h entre la c o la g y la vocal?",
       clave: "La **h** hace el trabajo de nuestra «u» muda: *c**h**e, c**h**i* son «q**u**e, q**u**i», y *g**h**e, g**h**i*, «g**u**e, g**u**i». Sin ella, *ce, ci* ya son la «ch» de «chico»." },
-    { id: "dobles", week: 1, b: { "1.2": "Las dobles" }, d: ["dobles"], pide: "¿Quiero la palabra corta o la que se sostiene?",
+    { id: "dobles-par", week: 1, b: {}, d: ["dobles"], pide: "¿Qué quiere decir: con una sola letra, o con dos?",
+      g: [["casa, sete, nono, pena, sono", "con una", "=casa, **sed**, noveno, pena, soy"], ["cassa, sette, nonno, penna, sonno", "con dos", "=caja, **siete**, abuelo, lapicera, sueño"]],
+      clave: "Van en el mismo orden: *casa*, casa; *ca**ss**a*, caja. *Sete*, sed; *se**tt**e*, siete. *Nono*, noveno; *no**nn**o*, abuelo. *Pena*, pena; *pe**nn**a*, lapicera. Y *ho so**nn**o*, tengo sueño." },
+    { id: "dobles", week: 1, b: { "1.2": "Las dobles" }, d: [], pide: "¿Quiero la palabra corta o la que se sostiene?",
       g: [["casa, sete, nono, pena, sono", "una sola letra: corta", "=ca**s**a"], ["cassa, sette, nonno, penna, sonno", "dos letras: se sostiene", "=ca**ss**a"]],
       clave: "Algunas dobles se adivinan. La «ñ» de «sueño» y «año» nació como dos enes, una arriba de la otra: *so**nn**o, a**nn**o*. Y la «ch» de «ocho» y «noche» allá es **tt**: *o**tt**o, no**tt**e*." },
     { id: "tilde", week: 1, b: { "1.3": "El acento" }, d: [], pide: "¿El golpe cae en la última?",

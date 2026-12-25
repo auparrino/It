@@ -3874,7 +3874,7 @@
   // the three it is and what it is for.
   function roundName() {
     var R = round.kind === "practica" ? Rondas.byId(round.arg) : null, name = KIND_NAME[round.kind];
-    if (R) name = "Ronda " + (Rondas.LISTA.indexOf(R) + 1) + " de " + Rondas.LISTA.length + " · " + R.name + ": " + R.para;
+    if (R) name = "Ronda " + (Rondas.LISTA.indexOf(R) + 1) + " de " + Rondas.LISTA.length + " · " + R.name + ": " + Rondas.paraQue(R, round.week);
     return name ? '<p class="round-name">' + esc(name) + "</p>" : "";
   }
 
@@ -7436,6 +7436,8 @@
       if (round.kind === "flojo" && window.Referencia) { Referencia.openGram(); return; }     // back to the map (referencia.js)
       if (round.from === "briefing") { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
       else if (round.from === "hoy") go("oggi");
+      // begun on the path (or taken up again from it): back to the path, not to a shelf never opened
+      else if ((view.tab === "oggi" || view.tab === "percorso") && round.kind !== "sfida" && round.kind !== "esame") go("oggi");
       else if (round.kind === "lettura") go("leggi");
       else if (["ponte", "falsi", "capire", "scene", "b-voc", "b-forme", "b-tr", "b-gap", "b-err", "b-ident", "b-freq", "clinica", "suoni", "duello", "enredo", "sentido", "prep", "fusion", "verbos", "variaciones"].indexOf(round.kind) >= 0) go("frasi");
       else if (round.kind === "pausa" || round.kind === "review" || round.kind === "giorno" || round.kind === "ritorno" || round.kind === "micro" || round.kind === "dos") go("oggi");

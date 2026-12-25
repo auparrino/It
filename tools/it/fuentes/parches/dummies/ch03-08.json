@@ -2203,7 +2203,9 @@
    "stem": "Tienen sueño.",
    "answer": "Hanno sonno.",
    "alt": [
-    "Loro hanno sonno."
+    "Loro hanno sonno.",
+    "Avete sonno.",
+    "Voi avete sonno."
    ],
    "drop": false,
    "note": "*avere sonno* = «tener sueño»: misma construcción con *avere* + sustantivo sin artículo."
