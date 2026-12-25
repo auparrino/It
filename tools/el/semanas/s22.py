@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 22 — Θα γράφω ή θα γράψω;  El aspecto en el futuro, con να y en el imperativo; όταν / μόλις / αφού / πριν / μέχρι να."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 FUT = "Completá con el futuro (θα + verbo). Fijate si es una costumbre o una sola vez."
 SUB = "Completá con el verbo en la forma que va después de να."
@@ -404,11 +404,11 @@ WEEK = {
         fx(2, "Όταν να γυρίσω, θα φάμε μαζί.", "να γυρίσω", "γυρίσω", "subordinada", "Detrás de *όταν* no va *να*: *όταν γυρίσω*. El subjuntivo del castellano («cuando vuelva») tienta a poner *να*, pero el griego usa el verbo solo."),
         di(2, "Μόλις φτάσω, θα σου γράψω.", note="*μόλις* con ο e ι; *φτάσω* y *γράψω* terminan en ω, la de «yo»."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "___ να καπνίζω πριν από έναν χρόνο. (dejé de)", "Σταμάτησα", ["Σταμάτησα", "Άφησα", "Παράτησα"], "«Dejar **de**» → *σταματάω να*."),
-        ch(2, "Elegí la forma correcta.", "___ την τσάντα μου στο λεωφορείο! (dejé)", "Άφησα", ["Άφησα", "Σταμάτησα", "Έμεινα"], "Quedó en un lugar → *αφήνω*."),
-        cz(2, "Completá.", "___ με να κοιμηθώ! (dejame)", "Άσε", ["Άσε", "Άφησε"], note="Hablando, *άφησε* se acorta a *άσε*."),
-        cz(2, "Completá.", "Επιτέλους ___ να βρέχει. (dejó de)", "σταμάτησε", note="«Dejó **de** llover» → *σταμάτησε να*, con el tema del presente."),
-        tr(2, "Dejé las llaves en casa.", "Άφησα τα κλειδιά στο σπίτι", note="Las pusiste en un lugar y te fuiste → *αφήνω*."),
+        bl(7, ch(2, "Elegí la forma correcta.", "___ να καπνίζω πριν από έναν χρόνο. (dejé de)", "Σταμάτησα", ["Σταμάτησα", "Άφησα", "Παράτησα"], "«Dejar **de**» → *σταματάω να*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "___ την τσάντα μου στο λεωφορείο! (dejé)", "Άφησα", ["Άφησα", "Σταμάτησα", "Έμεινα"], "Quedó en un lugar → *αφήνω*.")),
+        bl(7, cz(2, "Completá.", "___ με να κοιμηθώ! (dejame)", "Άσε", ["Άσε", "Άφησε"], note="Hablando, *άφησε* se acorta a *άσε*.")),
+        bl(7, cz(2, "Completá.", "Επιτέλους ___ να βρέχει. (dejó de)", "σταμάτησε", note="«Dejó **de** llover» → *σταμάτησε να*, con el tema del presente.")),
+        bl(7, tr(2, "Dejé las llaves en casa.", "Άφησα τα κλειδιά στο σπίτι", note="Las pusiste en un lugar y te fuiste → *αφήνω*.")),
     ],
     "lecturas": [
         {

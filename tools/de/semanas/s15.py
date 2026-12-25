@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 15 — Der blaue Pullover (A2): el adjetivo tras artículo definido, dieser y welcher, la ropa."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 WEEK = {
     "week": 15,
@@ -307,9 +307,9 @@ WEEK = {
             for b in ("Die blaue Jacke ist zu klein.", "Die blaue Jacke ist mir zu klein.", "Die blaue Jacke ist leider zu klein.")],
            "*die Hose* y *die Jacke* son femeninos: con *die*, en nominativo o acusativo, el adjetivo va en *-e* (*die schwarze Hose, die blaue Jacke*). Con *kann/darf*, *anprobieren* va al final."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(0, "Elegí la forma correcta.", "Der Pullover ist ___.", "blau", ["blau", "blaue", "blauen"], "Después de *ist*, sin terminación."),
-        ch(0, "Elegí la forma correcta.", "Der ___ Pullover ist teuer.", "blaue", ["blaue", "blau", "blauen"], "Pegado a la cosa, lleva terminación: *der blaue*."),
-        cz(0, "Completá.", "Die Schuhe sind ___, aber die Hose ist blau. (negros)", "schwarz", note="Después de *sind* no cambia, ni en plural."),
-        fx(0, "Die Jacke ist sehr teure.", "teure", "teuer", "adjetivo", "Suelto, después de *ist*, el adjetivo no lleva nada: *teuer*."),
+        bl(0, ch(0, "Elegí la forma correcta.", "Der Pullover ist ___.", "blau", ["blau", "blaue", "blauen"], "Después de *ist*, sin terminación.")),
+        bl(0, ch(0, "Elegí la forma correcta.", "Der ___ Pullover ist teuer.", "blaue", ["blaue", "blau", "blauen"], "Pegado a la cosa, lleva terminación: *der blaue*.")),
+        bl(0, cz(0, "Completá.", "Die Schuhe sind ___, aber die Hose ist blau. (negros)", "schwarz", note="Después de *sind* no cambia, ni en plural.")),
+        bl(0, fx(0, "Die Jacke ist sehr teure.", "teure", "teuer", "adjetivo", "Suelto, después de *ist*, el adjetivo no lleva nada: *teuer*.")),
     ],
 }

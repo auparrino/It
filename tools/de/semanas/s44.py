@@ -2,7 +2,7 @@
 """Semana 44 — Da steppt der Bär (C1): expresiones idiomáticas, refranes y lengua coloquial."""
 from itertools import product
 
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def V(*parts):
@@ -448,17 +448,20 @@ WEEK = {
             for b in ("Mein Freund hat nur Bahnhof verstanden.", "Meine Freundin hat nur Bahnhof verstanden.", "Und mein Freund hat nur Bahnhof verstanden.", "Mein Freund hat mal wieder nur Bahnhof verstanden.")],
            "*treten* (pisar) va con *sein*: *bin … getreten*; *verstehen* tiene objeto y va con *haben*. En el modismo solo se conjuga el verbo: *ins Fettnäpfchen* y *nur Bahnhof* no cambian."),
         # lo que la lección explicaba y casi no se practicaba
-        cz(1, "Completá.", "Morgen habt ihr die Prüfung? Wir drücken ___ die Daumen! (a ustedes)", "euch", note="El pronombre cambia con la persona: *euch die Daumen drücken*."),
-        ch(1, "Elegí la forma correcta.", "Ich bin gestern leider ins Fettnäpfchen ___.", "getreten", ["getreten", "gegangen", "gefallen"], "El modismo es fijo: *ins Fettnäpfchen **treten***."),
-        ch(1, "Elegí la forma correcta.", "Nach drei Stunden Warten ___ ich die Nase voll.", "hatte", ["hatte", "war", "wurde"], "*Die Nase voll **haben***: el verbo se conjuga, lo demás no."),
-        cz(1, "Completá.", "Kannst du nicht ein Auge ___? Es war nur ein kleiner Fehler. (hacer la vista gorda)", "zudrücken", note="Con *kannst*, el verbo va entero al final: *zudrücken*."),
+        bl(5, cz(1, "Completá.", "Morgen habt ihr die Prüfung? Wir drücken ___ die Daumen! (a ustedes)", "euch", note="El pronombre cambia con la persona: *euch die Daumen drücken*.")),
+        bl(5, ch(1, "Elegí la forma correcta.", "Ich bin gestern leider ins Fettnäpfchen ___.", "getreten", ["getreten", "gegangen", "gefallen"], "El modismo es fijo: *ins Fettnäpfchen **treten***.")),
+        bl(5, ch(1, "Elegí la forma correcta.", "Nach drei Stunden Warten ___ ich die Nase voll.", "hatte", ["hatte", "war", "wurde"], "*Die Nase voll **haben***: el verbo se conjuga, lo demás no.")),
+        bl(5, cz(1, "Completá.", "Kannst du nicht ein Auge ___? Es war nur ein kleiner Fehler. (hacer la vista gorda)", "zudrücken", note="Con *kannst*, el verbo va entero al final: *zudrücken*.")),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Nach zwölf Stunden Arbeit war ich ___.", "todmüde", ["todmüde", "steinreich", "kinderleicht"], "Muerto de cansancio → *todmüde*."),
-        ch(2, "Elegí la forma correcta.", "Mach das Licht an, hier ist es ___!", "stockdunkel", ["stockdunkel", "blitzschnell", "nagelneu"], "Una boca de lobo → *stockdunkel*."),
-        ch(2, "Elegí la forma correcta.", "Er hat drei Häuser und ein Schloss: Er ist ___.", "steinreich", ["steinreich", "eiskalt", "todmüde"], "Forrado en plata → *steinreich*."),
-        cz(2, "Completá.", "Ich habe das Auto gestern gekauft, es ist ___. (cero kilómetro)", "nagelneu", note="Nuevo como un clavo sin usar."),
-        cz(2, "Completá.", "Die Prüfung war ___: Alle haben bestanden. (un juego de chicos)", "kinderleicht", note="*Leicht* con chicos adelante."),
-        cz(2, "Completá.", "Das Wasser war ___, keiner wollte rein. (como el hielo)", "eiskalt", note="*Kalt* con hielo adelante."),
-        fx(2, "Ich war gestern Abend sehr todmüde.", "sehr todmüde", "todmüde", "lexico", "Ya está reforzado: no lleva *sehr*."),
+        bl(9, ch(2, "Elegí la forma correcta.", "Nach zwölf Stunden Arbeit war ich ___.", "todmüde", ["todmüde", "steinreich", "kinderleicht"], "Muerto de cansancio → *todmüde*.")),
+        bl(9, ch(2, "Elegí la forma correcta.", "Mach das Licht an, hier ist es ___!", "stockdunkel", ["stockdunkel", "blitzschnell", "nagelneu"], "Una boca de lobo → *stockdunkel*.")),
+        bl(9, ch(2, "Elegí la forma correcta.", "Er hat drei Häuser und ein Schloss: Er ist ___.", "steinreich", ["steinreich", "eiskalt", "todmüde"], "Forrado en plata → *steinreich*.")),
+        bl(9, cz(2, "Completá.", "Ich habe das Auto gestern gekauft, es ist ___. (cero kilómetro)", "nagelneu", note="Nuevo como un clavo sin usar.")),
+        bl(9, cz(2, "Completá.", "Die Prüfung war ___: Alle haben bestanden. (un juego de chicos)", "kinderleicht", note="*Leicht* con chicos adelante.")),
+        bl(9, cz(2, "Completá.", "Das Wasser war ___, keiner wollte rein. (como el hielo)", "eiskalt", note="*Kalt* con hielo adelante.")),
+        bl(9, fx(2, "Ich war gestern Abend sehr todmüde.", "sehr todmüde", "todmüde", "lexico", "Ya está reforzado: no lleva *sehr*.")),
+        # más práctica (4.6)
+        bl(5, ch(1, "Elegí la forma correcta.", "Morgen hast du die Prüfung: Ich drücke ___ die Daumen!", "dir", ["dir", "dich", "du"], "*Jemand**em*** die Daumen drücken → *dir*.")),
+        bl(5, cz(1, "Completá.", "Kannst du nicht ein Auge ___? (hacer la vista gorda)", "zudrücken", note="El separable, junto y al final: *zudrücken*.")),
     ],
 }

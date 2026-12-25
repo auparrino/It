@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Semana 34 — Το πρόβλημα του κράτους.  Las declinaciones cultas: neutros en -ος, -μα y femeninos en -η / -εις,
 masculinos en -έας y -ής, femeninos en -ος; adjetivos en -ής / -ές y en -ύς / -ιά / -ύ."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 GEN = "Completá con el genitivo."
 PL = "Completá con el plural."
@@ -407,12 +407,12 @@ WEEK = {
         fx(2, "Η θάλασσα είναι βαθύ εδώ.", "βαθύ", "βαθιά", "concordancia", "*η θάλασσα* es femenina: *βαθιά*. *βαθύ* es neutro."),
         di(2, "Ο δρόμος είναι μακρύς και η βαλίτσα βαριά.", note="*μακρύς* con υ y acento al final; *βαριά* con ι: la -ύ queda solo en el masculino y neutro singular."),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Ο αδελφός μου είναι ___: κοιμάται ως το μεσημέρι!", "υπναράς", ["υπναράς", "υπναρού", "υπναράδες"], "Es él → *-άς*."),
-        ch(2, "Elegí la forma correcta.", "Η γάτα μας είναι πολύ ___: τρώει όλη μέρα!", "φαγού", ["φαγού", "φαγάς", "φαγάδες"], "Es ella → *-ού*."),
-        ch(2, "Elegí la forma correcta.", "Η Άννα δεν είναι ___, είναι κουρασμένη.", "τεμπέλα", ["τεμπέλα", "τεμπέλης", "τεμπέλικο"], "Es ella → *τεμπέλ**α***."),
-        cz(2, "Completá.", "Οι μαθητές δεν είναι ___, διαβάζουν πολύ. (τεμπέλης)", "τεμπέληδες", note="Ellos → *τεμπέλ**ηδες***."),
-        cz(2, "Completá.", "Φοράει μια ___ φούστα. (καφετής)", "καφετιά", note="*Η φούστα* es femenina → *-ιά*."),
-        fx(2, "Η Μαρία είναι λίγο τεμπέλης.", "τεμπέλης", "τεμπέλα", "genero", "Es ella: *τεμπέλα*."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Ο αδελφός μου είναι ___: κοιμάται ως το μεσημέρι!", "υπναράς", ["υπναράς", "υπναρού", "υπναράδες"], "Es él → *-άς*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Η γάτα μας είναι πολύ ___: τρώει όλη μέρα!", "φαγού", ["φαγού", "φαγάς", "φαγάδες"], "Es ella → *-ού*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Η Άννα δεν είναι ___, είναι κουρασμένη.", "τεμπέλα", ["τεμπέλα", "τεμπέλης", "τεμπέλικο"], "Es ella → *τεμπέλ**α***.")),
+        bl(7, cz(2, "Completá.", "Οι μαθητές δεν είναι ___, διαβάζουν πολύ. (τεμπέλης)", "τεμπέληδες", note="Ellos → *τεμπέλ**ηδες***.")),
+        bl(7, cz(2, "Completá.", "Φοράει μια ___ φούστα. (καφετής)", "καφετιά", note="*Η φούστα* es femenina → *-ιά*.")),
+        bl(7, fx(2, "Η Μαρία είναι λίγο τεμπέλης.", "τεμπέλης", "τεμπέλα", "genero", "Es ella: *τεμπέλα*.")),
     ],
     "lecturas": [
         {

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 19 — Mein Beruf (A2): el adjetivo tras artículo indefinido y sin artículo, profesiones, el trabajo, buscar empleo."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 WEEK = {
     "week": 19,
@@ -423,12 +423,12 @@ WEEK = {
             for b in ("Ich habe viel Erfahrung.", "Ich habe sehr viel Erfahrung.")],
            "La profesión va sin artículo (*Ich bin Koch*, *als Köchin*). *in einem kleinen Restaurant*: dativo neutro con *einem*, adjetivo en *-en*."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Kommst du heute Abend zu uns? Kannst du Brot ___?", "mitbringen", ["mitbringen", "mitnehmen", "tragen"], "**Llega** a casa con pan → *mitbringen*."),
-        ch(2, "Elegí la forma correcta.", "Es ist kalt draußen. Du musst eine Jacke ___!", "mitnehmen", ["mitnehmen", "mitbringen", "abholen"], "**Se va** con la campera → *mitnehmen*."),
-        ch(2, "Elegí la forma correcta.", "Mein Bruder ___ seit drei Jahren eine Brille.", "trägt", ["trägt", "bringt", "holt"], "Lo lleva puesto → *tragen*."),
-        ch(2, "Elegí la forma correcta.", "Bleib sitzen, ich ___ dir ein Glas Wasser aus der Küche.", "hole", ["hole", "trage", "nehme"], "Va, lo agarra y vuelve → *holen*."),
-        cz(2, "Completá.", "Was hast du mir aus Berlin ___? (traer)", "mitgebracht", note="**Llegó** con algo para vos → *mitgebracht*."),
-        cz(2, "Completá.", "Der Koffer ist schwer. Kannst du ihn ___? (llevar, cargar)", "tragen", note="Cargarlo con los brazos → *tragen*."),
-        tr(2, "¿Me puedo llevar el diario?", "Darf ich die Zeitung mitnehmen?", note="Te vas con el diario → *mitnehmen*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Kommst du heute Abend zu uns? Kannst du Brot ___?", "mitbringen", ["mitbringen", "mitnehmen", "tragen"], "**Llega** a casa con pan → *mitbringen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Es ist kalt draußen. Du musst eine Jacke ___!", "mitnehmen", ["mitnehmen", "mitbringen", "abholen"], "**Se va** con la campera → *mitnehmen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Mein Bruder ___ seit drei Jahren eine Brille.", "trägt", ["trägt", "bringt", "holt"], "Lo lleva puesto → *tragen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Bleib sitzen, ich ___ dir ein Glas Wasser aus der Küche.", "hole", ["hole", "trage", "nehme"], "Va, lo agarra y vuelve → *holen*.")),
+        bl(8, cz(2, "Completá.", "Was hast du mir aus Berlin ___? (traer)", "mitgebracht", note="**Llegó** con algo para vos → *mitgebracht*.")),
+        bl(8, cz(2, "Completá.", "Der Koffer ist schwer. Kannst du ihn ___? (llevar, cargar)", "tragen", note="Cargarlo con los brazos → *tragen*.")),
+        bl(8, tr(2, "¿Me puedo llevar el diario?", "Darf ich die Zeitung mitnehmen?", note="Te vas con el diario → *mitnehmen*.")),
     ],
 }

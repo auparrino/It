@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 34 — Obwohl, trotzdem, deshalb (B2): concesivos y consecutivos, y dónde va el verbo."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -417,12 +417,12 @@ WEEK = {
         tr(2, "En Alemania se habla mucho de la inmigración.", "In Deutschland wird viel über Einwanderung gesprochen.", ["In Deutschland wird viel über Einwanderung gesprochen.", "In Deutschland wird viel über die Einwanderung gesprochen.", "Es wird in Deutschland viel über Einwanderung gesprochen.", "Es wird in Deutschland viel über die Einwanderung gesprochen.", "In Deutschland spricht man viel über Einwanderung.", "In Deutschland spricht man viel über die Einwanderung."], "Repaso de las semanas 22 y 27: «se habla» → pasiva sin sujeto, siempre en singular: *wird … gesprochen*. Y «hablar de» = *sprechen über* + acusativo."),
         cz(2, "Escribí el artículo definido (el, la, los).", "Wegen ___ Krieges mussten viele Menschen ihre Heimat verlassen.", "des", note="Repaso de la semana 26: *wegen* + genitivo; *der Krieg* → *des Krieges*, con -es."),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Kommst du morgen mit? – Es kommt darauf ___, wie lange ich arbeite.", "an", ["an", "ab", "auf"], "«Depende» → *es kommt darauf **an***."),
-        ch(2, "Elegí la forma correcta.", "Der Preis hängt ___ der Größe ab.", "von", ["von", "auf", "an"], "*Abhängen* va con ***von***."),
-        ch(2, "Elegí la forma correcta.", "Ich nehme das Rad oder den Bus, je ___, wie das Wetter ist.", "nachdem", ["nachdem", "desto", "mehr"], "«Según cómo» → *je nachdem, wie*."),
-        cz(2, "Completá.", "Das hängt vom Wetter ___. (depende)", "ab", note="*abhängen*: el *ab* se va al final."),
-        cz(2, "Completá.", "Es kommt ___ an, ob er Zeit hat. (depende)", "darauf", note="*Ankommen **auf*** → *darauf*."),
-        tr(2, "Depende de vos.", "Das hängt von dir ab", accept=["Das hängt von dir ab", "Es hängt von dir ab", "Das kommt auf dich an", "Es kommt auf dich an"], note="*Abhängen **von** dir*, o *ankommen **auf** dich*."),
-        fx(2, "Das hängt auf dem Wetter ab.", "auf dem", "vom", "preposicion", "*Abhängen* va con *von*: *vom Wetter*."),
+        bl(9, ch(2, "Elegí la forma correcta.", "Kommst du morgen mit? – Es kommt darauf ___, wie lange ich arbeite.", "an", ["an", "ab", "auf"], "«Depende» → *es kommt darauf **an***.")),
+        bl(9, ch(2, "Elegí la forma correcta.", "Der Preis hängt ___ der Größe ab.", "von", ["von", "auf", "an"], "*Abhängen* va con ***von***.")),
+        bl(9, ch(2, "Elegí la forma correcta.", "Ich nehme das Rad oder den Bus, je ___, wie das Wetter ist.", "nachdem", ["nachdem", "desto", "mehr"], "«Según cómo» → *je nachdem, wie*.")),
+        bl(9, cz(2, "Completá.", "Das hängt vom Wetter ___. (depende)", "ab", note="*abhängen*: el *ab* se va al final.")),
+        bl(9, cz(2, "Completá.", "Es kommt ___ an, ob er Zeit hat. (depende)", "darauf", note="*Ankommen **auf*** → *darauf*.")),
+        bl(9, tr(2, "Depende de vos.", "Das hängt von dir ab", accept=["Das hängt von dir ab", "Es hängt von dir ab", "Das kommt auf dich an", "Es kommt auf dich an"], note="*Abhängen **von** dir*, o *ankommen **auf** dich*.")),
+        bl(9, fx(2, "Das hängt auf dem Wetter ab.", "auf dem", "vom", "preposicion", "*Abhängen* va con *von*: *vom Wetter*.")),
     ],
 }

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 4 — Μένω στην Αθήνα.  El presente de los verbos en -ω, έχω, δεν y las preguntas."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 FORMA = "Elegí la forma correcta."
 
@@ -341,8 +341,8 @@ WEEK = {
         tr(2, "Somos de Argentina.", "Είμαστε από την Αργεντινή.", ["Είμαστε από την Αργεντινή.", "Εμείς είμαστε από την Αργεντινή.", "Από την Αργεντινή είμαστε."], "Repaso de la semana 2: *είμαι από* + el país con su artículo, *την Αργεντινή*."),
         fx(2, "Η πόρτα είναι μεγάλος.", "μεγάλος", "μεγάλη", "concordancia", "Repaso de la semana 3: el adjetivo sigue al género de la palabra. *η πόρτα* es femenino → *μεγάλη*."),
         # lo que la lección explicaba y casi no se practicaba
-        cz(0, "Completá.", "___ μαθαίνω ελληνικά και η Άννα μαθαίνει ισπανικά. (yo)", "Εγώ", note="Hay contraste, yo y Ana: ahí sí se dice *εγώ*."),
-        tr(0, "Leo un libro.", "Διαβάζω ένα βιβλίο", note="La *-ω* ya dice que sos vos: no hace falta *εγώ*."),
-        ch(0, "Elegí la forma correcta.", "Εγώ μένω εδώ. Εσύ πού ___;", "μένεις", ["μένεις", "μένω", "μένει"], "Con *εσύ*, *-εις*: *μένεις*."),
+        bl(2, cz(0, "Completá.", "___ μαθαίνω ελληνικά και η Άννα μαθαίνει ισπανικά. (yo)", "Εγώ", note="Hay contraste, yo y Ana: ahí sí se dice *εγώ*.")),
+        bl(2, tr(0, "Leo un libro.", "Διαβάζω ένα βιβλίο", note="La *-ω* ya dice que sos vos: no hace falta *εγώ*.")),
+        bl(2, ch(0, "Elegí la forma correcta.", "Εγώ μένω εδώ. Εσύ πού ___;", "μένεις", ["μένεις", "μένω", "μένει"], "Con *εσύ*, *-εις*: *μένεις*.")),
     ],
 }

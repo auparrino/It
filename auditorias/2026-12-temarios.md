@@ -25,7 +25,9 @@ Todas con clave y ejercicios; duelo donde de verdad hay que elegir (*bekommtwird
 
 ## Lo que queda anotado
 
-- Alemán: *zumal*; *machen* y *tun*; *-frei* y *-los*; *per, pro*; *scheinen, drohen, pflegen* + *zu* (solo está *scheinen*).
+- Alemán: *zumal*; *-frei* y *-los*; *per, pro*; *scheinen, drohen, pflegen* + *zu* (solo está *scheinen*).
 - Italiano: el imperfetto narrativo (se nombra en la 48); los verbos defectivos (*urgere, solere*), que el CILS C1 pide.
-- Portugués: *sob*; *dar para* tiene poca práctica; *bem-* y *mal-*.
-- Griego: *και οι δύο, οι τρεις μας*; los aumentativos (*-άρα*); los de dos plurales (*οι λόγοι, τα λόγια*); *-τατος* y *χωρίς να* se explican y casi no se practican.
+- Portugués: *sob*; *bem-* y *mal-*.
+- Griego: los aumentativos (*-άρα*); *-τατος* y *χωρίς να* se explican y casi no se practican.
+
+Hechos en la 4.6: «hacer» (de 32), *riuscire a* (it 24), *dá para* (pt 38), *και οι δύο* (el 24) y los dobles plurales (el 42).

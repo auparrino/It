@@ -3,7 +3,7 @@
 concordancia (χίλιοι / χίλιες / χίλια, τρεις χιλιάδες, τρία εκατομμύρια, δισεκατομμύριο),
 decimales y porcentajes (δύο κόμμα πέντε, τρία τοις εκατό), fracciones (το ένα τρίτο),
 múltiplos (διπλάσιος, τριπλάσιος) y cómo se dice un cambio (αυξήθηκε κατά 3%, από … σε …)."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 NUM = "Completá con el número en la forma que va."
 LET = "Escribí la cifra en letras."
@@ -390,12 +390,12 @@ WEEK = {
         fx(2, "Η τιμή του ψωμιού είναι διπλάσιος από πέρσι.", "διπλάσιος", "διπλάσια", "concordancia", "Lo que se compara es *η τιμή*, femenino: *διπλάσια*. *του ψωμιού* es solo el genitivo que la acompaña."),
         di(2, "Ο πληθωρισμός αυξήθηκε κατά τρία τοις εκατό.", note="*πληθωρισμός* con η y ω; *αυξήθηκε* con αυ, ξ y η; *τοις* con οι."),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Στο πάρτι ήρθαν καμιά ___ άτομα.", "δεκαριά", ["δεκαριά", "δέκατη", "δεκαετία"], "Unos diez, a ojo → *καμιά δεκ**αριά***."),
-        ch(2, "Elegí la forma correcta.", "Το εισιτήριο κοστίζει γύρω ___ είκοσι ευρώ.", "στα", ["στα", "στις", "στους"], "*Τα είκοσι ευρώ*, neutro → *γύρω **στα***."),
-        cz(2, "Completá.", "Ο γιατρός είναι ___ σαράντα χρονών. (más o menos)", "περίπου", note="Con el número de siempre → *περίπου*."),
-        cz(2, "Completá.", "Περίμεναν ___ εικοσαριά άνθρωποι. (unos)", "καμιά", note="Acá *καμιά* no es «ninguna»: es «unos»."),
-        cz(2, "Completá.", "Έστειλα καμιά ___ μηνύματα. (unos treinta)", "τριανταριά", note="Treinta a ojo → *τριαντ**αριά***."),
-        tr(2, "Vinieron unos diez amigos.", "Ήρθαν καμιά δεκαριά φίλοι", accept=["Ήρθαν καμιά δεκαριά φίλοι", "Ήρθαν περίπου δέκα φίλοι", "Ήρθαν γύρω στους δέκα φίλους"], note="*Καμιά δεκαριά*, o *περίπου δέκα*."),
+        bl(6, ch(2, "Elegí la forma correcta.", "Στο πάρτι ήρθαν καμιά ___ άτομα.", "δεκαριά", ["δεκαριά", "δέκατη", "δεκαετία"], "Unos diez, a ojo → *καμιά δεκ**αριά***.")),
+        bl(6, ch(2, "Elegí la forma correcta.", "Το εισιτήριο κοστίζει γύρω ___ είκοσι ευρώ.", "στα", ["στα", "στις", "στους"], "*Τα είκοσι ευρώ*, neutro → *γύρω **στα***.")),
+        bl(6, cz(2, "Completá.", "Ο γιατρός είναι ___ σαράντα χρονών. (más o menos)", "περίπου", note="Con el número de siempre → *περίπου*.")),
+        bl(6, cz(2, "Completá.", "Περίμεναν ___ εικοσαριά άνθρωποι. (unos)", "καμιά", note="Acá *καμιά* no es «ninguna»: es «unos».")),
+        bl(6, cz(2, "Completá.", "Έστειλα καμιά ___ μηνύματα. (unos treinta)", "τριανταριά", note="Treinta a ojo → *τριαντ**αριά***.")),
+        bl(6, tr(2, "Vinieron unos diez amigos.", "Ήρθαν καμιά δεκαριά φίλοι", accept=["Ήρθαν καμιά δεκαριά φίλοι", "Ήρθαν περίπου δέκα φίλοι", "Ήρθαν γύρω στους δέκα φίλους"], note="*Καμιά δεκαριά*, o *περίπου δέκα*.")),
     ],
     "lecturas": [
         {

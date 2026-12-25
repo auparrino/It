@@ -1579,6 +1579,7 @@ LESSONS = {
  {"h": "cadê y ter por haver", "blocks": [3, 4]},
  {"h": "Pronombres del habla y registro", "blocks": [5, 6]},
  {"h": "Orden y énfasis del habla", "blocks": [7, 8]},
+ {"h": "Dá para", "blocks": [9]},
 ],
 "blocks": [
  {"h": "tá, tô, pra, pro, cê",
@@ -1697,6 +1698,81 @@ LESSONS = {
           "(o *quem*).",
   "tip": "*é que* tras la palabra de pregunta es relleno (*onde é que…?*, "
          "semana 8); tras el sujeto, destaca: *ele é que sabe*."},
+
+ {
+  "h": "Dá para: se puede, alcanza",
+  "r": "*Dá para* (o *dá pra*) + infinitivo es «se puede»: *dá para ir a pé*. Con una cantidad, «alcanza»: *dá para dez pessoas*. No cambia con la persona.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Castellano",
+    "Qué dice"
+   ],
+   "rows": [
+    [
+     "Dá pra ir a pé?",
+     "¿Se puede ir caminando?",
+     "se puede"
+    ],
+    [
+     "Não deu pra ir.",
+     "No pude ir.",
+     "no se pudo"
+    ],
+    [
+     "O bolo dá pra dez pessoas.",
+     "La torta alcanza para diez.",
+     "alcanza"
+    ],
+    [
+     "Dá pra falar mais baixo?",
+     "¿Podés hablar más bajo?",
+     "un pedido"
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "Fica perto: *dá para* ir a pé.",
+    "Queda cerca: se puede ir caminando."
+   ],
+   [
+    "Ontem não *deu para* passar na sua casa.",
+    "Ayer no pude pasar por tu casa."
+   ],
+   [
+    "Essa comida *dá para* todo mundo?",
+    "¿Esta comida alcanza para todos?"
+   ],
+   [
+    "*Dá pra* abrir a janela?",
+    "¿Se puede abrir la ventana?"
+   ]
+  ],
+  "warn": "El verbo queda siempre en singular: *não **deu** para a gente ir*, nunca *não demos para ir*. Y *para eu*, no *para mim*: *não deu para **eu** ir*.",
+  "q": [
+   {
+    "prompt": "«Ayer no pude ir.»",
+    "answer": "Ontem não deu para ir.",
+    "options": [
+     "Ontem não deu para ir.",
+     "Ontem não dei para ir.",
+     "Ontem não pôde para ir."
+    ],
+    "why": "No cambia con la persona: *não deu*."
+   },
+   {
+    "prompt": "«¿Se puede ir caminando?»",
+    "answer": "Dá para ir a pé?",
+    "options": [
+     "Dá para ir a pé?",
+     "Pode para ir a pé?",
+     "Dão para ir a pé?"
+    ],
+    "why": "*Dá para* + infinitivo."
+   }
+  ]
+ },
 ]},
 
 39: {

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 12 — Θα πάμε στο νησί.  El futuro con θα, los meses, las estaciones y el clima."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 FUT = "Completá con el futuro (θα + verbo)."
 
@@ -348,5 +348,8 @@ WEEK = {
         tr(2, "Tengo que comprar un pasaje.", "Πρέπει να αγοράσω ένα εισιτήριο.", ["Πρέπει να αγοράσω εισιτήριο.", "Εγώ πρέπει να αγοράσω ένα εισιτήριο."], "Repaso de la semana 11: *πρέπει* no cambia nunca; la persona va en el verbo, *να αγοράσω*."),
         ch(2, "Elegí.", "Το πρωί εγώ ___ στις επτά.", "σηκώνομαι", ["σηκώνομαι", "σηκώνεται", "σηκώνεσαι"], "Repaso de la semana 10: los verbos en -μαι; con *εγώ*, *σηκώνομαι*."),
         tr(2, "Me gustan las naranjas.", "Μου αρέσουν τα πορτοκάλια.", ["Τα πορτοκάλια μου αρέσουν."], "Repaso de la semana 9: si lo que gusta es plural, el verbo también, *μου αρέσουν*."),
+        # más práctica (4.6)
+        bl(7, ch(2, "Elegí la forma correcta.", "Θα μείνουμε εκεί ___ δύο εβδομάδες.", "για", ["για", "σε", "από"], "Cuánto dura → *για*.")),
+        bl(7, cz(2, "Completá.", "Θα φύγουμε ___ δύο μέρες. (dentro de)", "σε", note="Cuánto falta → *σε δύο μέρες*.")),
     ],
 }

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 32 — Eine Entscheidung treffen (B1): Nomen-Verb-Verbindungen en el trabajo."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -45,7 +45,7 @@ WEEK = {
         "parts": [
             {"h": "Qué son y cómo funcionan", "blocks": [0, 1]},
             {"h": "Las más usadas en el trabajo", "blocks": [2, 3, 4]},
-            {"h": "En la reunión", "blocks": [5, 6, 7]},
+            {"h": "En la reunión", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -300,6 +300,91 @@ WEEK = {
               }
              ]
             },
+            {
+             "h": "Hacer: machen, tun, lassen, es ist",
+             "r": "«Hacer» se reparte. Una actividad, o algo que preparás: ***machen*** (*Ich mache Kaffee*). Que lo haga otro: ***lassen*** (*Ich lasse mir die Haare schneiden*). El clima no «hace»: ***es ist*** *kalt*. Y ***tun*** quedó para lo que no dice qué (*viel zu tun*) y para frases hechas: *Es tut weh*, *Es tut mir leid*.",
+             "table": {
+              "head": [
+               "Castellano",
+               "Alemán",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "hacer café, deporte, ruido",
+                "machen",
+                "Wer macht heute das Abendessen?"
+               ],
+               [
+                "hacerse cortar el pelo",
+                "lassen",
+                "Ich lasse mir die Haare schneiden."
+               ],
+               [
+                "hace frío, hace sol",
+                "es ist, die Sonne scheint",
+                "Heute ist es kalt."
+               ],
+               [
+                "tener mucho que hacer",
+                "viel zu tun haben",
+                "Ich habe viel zu tun."
+               ],
+               [
+                "hacer mal, doler",
+                "weh tun",
+                "Mein Fuß tut weh."
+               ],
+               [
+                "hacer como si",
+                "so tun, als ob",
+                "Er tut so, als ob er schläft."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Ich *mache* gerade Kaffee. Willst du auch einen?",
+               "Estoy haciendo café. ¿Querés uno?"
+              ],
+              [
+               "Ich *lasse* mir morgen die Haare schneiden.",
+               "Mañana me hago cortar el pelo."
+              ],
+              [
+               "Zieh dich warm an, es *ist* kalt!",
+               "Abrigate, ¡hace frío!"
+              ],
+              [
+               "Heute habe ich viel zu *tun*.",
+               "Hoy tengo mucho que hacer."
+              ]
+             ],
+             "warn": "«**Hace** dos años» tampoco es *machen*: *Ich bin **vor** zwei Jahren gekommen* (llegué) o *Ich wohne **seit** zwei Jahren hier* (vivo acá).",
+             "tip": "Con *etwas, nichts, viel, was*, se puede *tun* o *machen*: *Was kann ich tun?*, *Was kann ich machen?* Con una cosa concreta, *machen*.",
+             "q": [
+              {
+               "prompt": "«Hace frío.»",
+               "answer": "Es ist kalt.",
+               "options": [
+                "Es ist kalt.",
+                "Es macht kalt.",
+                "Es tut kalt."
+               ],
+               "why": "El clima **es**, no hace."
+              },
+              {
+               "prompt": "«Me duele el pie.»",
+               "answer": "Mein Fuß tut weh.",
+               "options": [
+                "Mein Fuß tut weh.",
+                "Mein Fuß macht weh.",
+                "Mein Fuß lässt weh."
+               ],
+               "why": "Frase hecha con *tun*: *weh tun*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -385,12 +470,20 @@ WEEK = {
         tr(2, "Después de escribir el acta, se la mandé al jefe.", "Nachdem ich das Protokoll geschrieben hatte, schickte ich es dem Chef.", _mix(["Nachdem ich das Protokoll geschrieben hatte, schickte ich es dem Chef.", "Nachdem ich das Protokoll geschrieben hatte, schickte ich es an den Chef.", "Nachdem ich das Protokoll geschrieben hatte, habe ich es dem Chef geschickt.", "Nachdem ich das Protokoll geschrieben hatte, habe ich es an den Chef geschickt."]), "Repaso de la semana 28: *nachdem* + Plusquamperfekt (*geschrieben hatte*) para lo anterior. Después de la coma, el verbo enseguida: *schickte ich*."),
         cz(2, "Escribí la pregunta (wo- + preposición).", "___ denkst du? – An die Sitzung morgen.", "Woran", note="Repaso de la semana 22: *denken an* + cosa → se pregunta con *wo(r)-* + preposición: *Woran?* Para una persona: *An wen?*"),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Das ist ein gutes Angebot. Ich muss es mir ___.", "überlegen", ["überlegen", "glauben", "denken"], "«Lo voy a pensar» → *sich überlegen*."),
-        ch(2, "Elegí la forma correcta.", "Ich denke oft ___ meine Großmutter.", "an", ["an", "in", "über"], "Pensar **en** alguien: *denken **an***."),
-        ch(2, "Elegí la forma correcta.", "Ich ___, es regnet gleich.", "glaube", ["glaube", "überlege", "halte"], "Te parece → *glauben*."),
-        cz(2, "Completá.", "Wir überlegen noch, ___ wir das Haus kaufen.", "ob", note="Todavía hay un sí y un no → *überlegen, ob*."),
-        cz(2, "Completá.", "Ich halte ihn ___ einen guten Arzt. (me parece)", "für", note="*Halten **für***: considerar."),
-        tr(2, "Pienso en vos.", "Ich denke an dich", note="*Denken **an*** + acusativo."),
-        fx(2, "Ich denke immer in dich.", "in", "an", "adjetivo", "«Pensar **en**» es *denken **an***."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Das ist ein gutes Angebot. Ich muss es mir ___.", "überlegen", ["überlegen", "glauben", "denken"], "«Lo voy a pensar» → *sich überlegen*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Ich denke oft ___ meine Großmutter.", "an", ["an", "in", "über"], "Pensar **en** alguien: *denken **an***.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Ich ___, es regnet gleich.", "glaube", ["glaube", "überlege", "halte"], "Te parece → *glauben*.")),
+        bl(7, cz(2, "Completá.", "Wir überlegen noch, ___ wir das Haus kaufen.", "ob", note="Todavía hay un sí y un no → *überlegen, ob*.")),
+        bl(7, cz(2, "Completá.", "Ich halte ihn ___ einen guten Arzt. (me parece)", "für", note="*Halten **für***: considerar.")),
+        bl(7, tr(2, "Pienso en vos.", "Ich denke an dich", note="*Denken **an*** + acusativo.")),
+        bl(7, fx(2, "Ich denke immer in dich.", "in", "an", "adjetivo", "«Pensar **en**» es *denken **an***.")),
+        # más práctica (4.6)
+        bl(8, ch(2, "Elegí la forma correcta.", "Au! Das ___ weh!", "tut", ["tut", "macht", "lässt"], "Frase hecha con *tun*: *weh tun*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Ich ___ mir morgen beim Friseur die Haare schneiden.", "lasse", ["lasse", "mache", "tue"], "Lo hace otro → *lassen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Zieh dich warm an, heute ___ es kalt!", "ist", ["ist", "macht", "tut"], "El clima **es**, no hace.")),
+        bl(8, cz(2, "Completá.", "Es ___ mir leid, ich habe keine Zeit.", "tut", note="Frase hecha: *es tut mir leid*.")),
+        bl(8, cz(2, "Completá.", "Wer ___ heute das Abendessen? (preparar)", "macht", note="Algo concreto que preparás → *machen*.")),
+        bl(8, tr(2, "Hoy hace mucho frío.", "Heute ist es sehr kalt", accept=["Heute ist es sehr kalt", "Es ist heute sehr kalt"], note="El clima **es**: *es ist kalt*.")),
+        bl(8, fx(2, "Heute macht es sehr kalt.", "macht", "ist", "calco", "El clima **es**, no hace: *ist es kalt*.")),
     ],
 }

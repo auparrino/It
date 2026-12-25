@@ -77,3 +77,9 @@ def di(part, sentence, accept=None, note=""):
 
 
 MAY = "No te cuenta como error, pero en alemán los sustantivos van siempre con mayúscula."
+
+
+def bl(bloque, it):
+    """Este ejercicio es de ese bloque de la lección: el «¿Por qué?» lo abre sin adivinar."""
+    it["bloque"] = bloque
+    return it

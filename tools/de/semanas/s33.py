@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 33 — Der lachende Mann (B2): el participio I y II como adjetivo."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -402,12 +402,12 @@ WEEK = {
         tr(2, "Fui al museo para ver el cuadro.", "Ich bin ins Museum gegangen, um das Gemälde zu sehen.", _mix(["Ich bin ins Museum gegangen, um das Gemälde zu sehen.", "Ich ging ins Museum, um das Gemälde zu sehen.", "Ich bin ins Museum gegangen, um das Bild zu sehen.", "Ich ging ins Museum, um das Bild zu sehen."]) + ["Ich bin ins Museum gegangen, um mir das Gemälde anzusehen.", "Ich bin ins Museum gegangen, um mir das Bild anzusehen."], "Repaso de las semanas 12 y 23: *gehen* → Perfekt con *sein*. «Para» + infinitivo → *um … zu*, con el infinitivo al final."),
         cz(2, "Escribí *hätte* o *wäre*.", "Wenn ich Zeit gehabt hätte, ___ ich auch ins Museum gegangen.", "wäre", note="Repaso de la semana 30: *gehen* hace el Perfekt con *sein* → el irreal también: *wäre … gegangen*."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la palabra.", "Im Zug war kein ___ mehr frei.", "Platz", ["Platz", "Ort", "Stelle"], "Un asiento: lo ocupás → *Platz*."),
-        ch(2, "Elegí la palabra.", "Wir suchen einen ruhigen ___ in den Bergen.", "Ort", ["Ort", "Platz", "Stelle"], "Está en el mapa → *Ort*."),
-        ch(2, "Elegí la palabra.", "An dieser ___ ist die Wand feucht.", "Stelle", ["Stelle", "Ort", "Platz"], "Lo señalás con el dedo → *Stelle*."),
-        ch(2, "Elegí la palabra.", "Nach dem Studium hat sie sofort eine ___ gefunden.", "Stelle", ["Stelle", "Ort", "Platz"], "Un puesto de trabajo → *Stelle*."),
-        cz(2, "Completá.", "An deiner ___ würde ich noch warten. (lugar)", "Stelle", note="«Yo en tu lugar» va con *Stelle*."),
-        cz(2, "Completá.", "Im Koffer ist kein ___ mehr für die Schuhe. (lugar)", "Platz", note="Espacio para poner algo → *Platz*, sin artículo."),
-        fx(2, "Ist dieser Ort noch frei, oder sitzt hier jemand?", "Ort", "Platz", "adjetivo", "Es un asiento: *Platz*. *Ort* es un pueblo o una ciudad."),
+        bl(8, ch(2, "Elegí la palabra.", "Im Zug war kein ___ mehr frei.", "Platz", ["Platz", "Ort", "Stelle"], "Un asiento: lo ocupás → *Platz*.")),
+        bl(8, ch(2, "Elegí la palabra.", "Wir suchen einen ruhigen ___ in den Bergen.", "Ort", ["Ort", "Platz", "Stelle"], "Está en el mapa → *Ort*.")),
+        bl(8, ch(2, "Elegí la palabra.", "An dieser ___ ist die Wand feucht.", "Stelle", ["Stelle", "Ort", "Platz"], "Lo señalás con el dedo → *Stelle*.")),
+        bl(8, ch(2, "Elegí la palabra.", "Nach dem Studium hat sie sofort eine ___ gefunden.", "Stelle", ["Stelle", "Ort", "Platz"], "Un puesto de trabajo → *Stelle*.")),
+        bl(8, cz(2, "Completá.", "An deiner ___ würde ich noch warten. (lugar)", "Stelle", note="«Yo en tu lugar» va con *Stelle*.")),
+        bl(8, cz(2, "Completá.", "Im Koffer ist kein ___ mehr für die Schuhe. (lugar)", "Platz", note="Espacio para poner algo → *Platz*, sin artículo.")),
+        bl(8, fx(2, "Ist dieser Ort noch frei, oder sitzt hier jemand?", "Ort", "Platz", "adjetivo", "Es un asiento: *Platz*. *Ort* es un pueblo o una ciudad.")),
     ],
 }

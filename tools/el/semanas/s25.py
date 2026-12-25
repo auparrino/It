@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 25 — Βαριέμαι!  Los verbos en -ιέμαι y -ούμαι: presente, imperfecto y aoristo."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 AOR = "Completá con el aoristo."
 PRES = "Completá con el presente."
@@ -427,15 +427,15 @@ WEEK = {
         fx(2, "Ο ψήφος του πολίτη είναι ελεύθερη.", "Ο", "Η", "genero", "*η ψήφος* es femenina: por eso *ελεύθερη*. Lo que está mal es el artículo."),
         di(2, "Λυπάμαι, αλλά δεν έχω διάθεση σήμερα.", note="*λυπάμαι* con υ y -αι; *διάθεση* con η al final, como *η απόφαση* y *η ερώτηση*."),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Εμένα δεν ___ ενδιαφέρει το ποδόσφαιρο.", "με", ["με", "μου", "το"], "*Ενδιαφέρει* es de los de ***με***."),
-        ch(2, "Elegí la forma correcta.", "Ο Νίκος κολυμπάει κάθε μέρα: ___ αρέσει πολύ η θάλασσα.", "του", ["του", "τον", "το"], "*Αρέσει* es de los de ***μου***: a él, *του*."),
-        ch(2, "Elegí la forma correcta.", "Η Άννα διαβάζει πολύ: ___ ενδιαφέρει η ιστορία.", "την", ["την", "της", "τη"], "A ella, con los de ***με*** → *την*."),
-        cz(2, "Completá.", "___ πειράζει να καθίσω εδώ; (a vos)", "Σε", note="*Πειράζει* es de los de *με*: a vos, *σε*."),
-        cz(2, "Completá.", "___ λείπεις πολύ! Πότε θα γυρίσεις; (a mí)", "Μου", note="«Me faltás»: *λείπει* es de los de *μου*."),
-        tr(2, "Te extraño.", "Μου λείπεις", note="«Me faltás»: *μου λείπεις*."),
-        fx(2, "Δεν μου νοιάζει τι λένε οι άλλοι.", "μου", "με", "pronombre", "*Νοιάζει* es de los de *με*."),
-        ch(2, "Elegí la forma correcta.", "Χαίρομαι ___ ήρθες στο πάρτι!", "που", ["που", "να", "αν"], "Con lo que sentís, el «que» es *που*."),
-        cz(2, "Completá.", "Λυπάμαι ___ άργησα τόσο πολύ. (que)", "που", note="*Λυπάμαι **που***: con los verbos de sentir."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Εμένα δεν ___ ενδιαφέρει το ποδόσφαιρο.", "με", ["με", "μου", "το"], "*Ενδιαφέρει* es de los de ***με***.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Ο Νίκος κολυμπάει κάθε μέρα: ___ αρέσει πολύ η θάλασσα.", "του", ["του", "τον", "το"], "*Αρέσει* es de los de ***μου***: a él, *του*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Η Άννα διαβάζει πολύ: ___ ενδιαφέρει η ιστορία.", "την", ["την", "της", "τη"], "A ella, con los de ***με*** → *την*.")),
+        bl(7, cz(2, "Completá.", "___ πειράζει να καθίσω εδώ; (a vos)", "Σε", note="*Πειράζει* es de los de *με*: a vos, *σε*.")),
+        bl(7, cz(2, "Completá.", "___ λείπεις πολύ! Πότε θα γυρίσεις; (a mí)", "Μου", note="«Me faltás»: *λείπει* es de los de *μου*.")),
+        bl(7, tr(2, "Te extraño.", "Μου λείπεις", note="«Me faltás»: *μου λείπεις*.")),
+        bl(7, fx(2, "Δεν μου νοιάζει τι λένε οι άλλοι.", "μου", "με", "pronombre", "*Νοιάζει* es de los de *με*.")),
+        bl(6, ch(2, "Elegí la forma correcta.", "Χαίρομαι ___ ήρθες στο πάρτι!", "που", ["που", "να", "αν"], "Con lo que sentís, el «que» es *που*.")),
+        bl(6, cz(2, "Completá.", "Λυπάμαι ___ άργησα τόσο πολύ. (que)", "που", note="*Λυπάμαι **που***: con los verbos de sentir.")),
     ],
     "lecturas": [
         {

@@ -13,7 +13,15 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
   escrito alcanza para seguir de a poco.
 
-## La 4.5, en la rama `claude/coherencia-reglas`, sin publicar
+## La 4.6, en la rama `claude/coherencia-reglas`, sin publicar
+
+- **«¿Cuál va?»** (`docs/js/cual.js`, en Consultar): el índice por la palabra castellana de las claves que reparten un sentido (`es: ["quedar", "quedarse"]` en
+  `claves_data.js`); se busca, se practica una o todas mezcladas. Una clave nueva que reparta una palabra nuestra lleva su `es`. Control: `tools/lib/test_cual.js`.
+- **El «¿Por qué?» ya no adivina** cuando el ejercicio dice su bloque: `topic="lección 11.3"` en italiano y portugués, `bl(9, ch(…))` en las semanas de alemán y griego.
+  De 275 ejercicios con lección escrita, 84 abrían otra. Un ejercicio nuevo escrito para un bloque lo dice siempre.
+- Cinco lecciones de lo anotado en `2026-12-temarios.md` (hacer, lograr, *dá para*, los dos, los dobles plurales) y más práctica donde había poca.
+
+## La 4.5, publicada (PR 109, 25 de diciembre)
 
 - **La corrección, probada con errores típicos** (`2026-12-tropiezos.md`): en alemán y griego ahora dice la regla
   (caso, orden del verbo, terminación, parejas); en italiano y portugués se sacaron explicaciones falsas.

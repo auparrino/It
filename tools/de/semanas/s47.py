@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 47 — Wer, wann, wie, wo (C1): el orden fino de la oración (campo medio, nicht, Vorfeld y Nachfeld)."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def V(*xs):
@@ -373,12 +373,12 @@ WEEK = {
             for b in ("Aber sie hat es mir noch nicht zurückgegeben.", "Sie hat es mir aber noch nicht zurückgegeben.", "Aber sie hat es mir immer noch nicht zurückgegeben.")],
            "Dos pronombres: acusativo antes que dativo, *es ihr*, *es mir*. *nicht* va al final del campo medio, justo antes del participio: *noch nicht zurückgegeben*."),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Ich bin müde: Ich habe ___ geschlafen.", "kaum", ["kaum", "nirgends", "niemand"], "Casi nada → *kaum*, «apenas»."),
-        ch(2, "Elegí la forma correcta.", "Mein Handy ist weg, ich finde es ___!", "nirgends", ["nirgends", "niemand", "keineswegs"], "En ningún lado → *nirgends*."),
-        ch(2, "Elegí la forma correcta.", "Die Frage ist nicht unwichtig. Sie ist also ___.", "ziemlich wichtig", ["ziemlich wichtig", "ganz unwichtig", "kaum wichtig"], "Dos negaciones se anulan."),
-        cz(2, "Completá.", "Es war ___ jemand da, nur zwei Leute. (casi nadie)", "kaum", note="«Casi nadie» es *kaum jemand*."),
-        cz(2, "Completá.", "Der Plan ist ___ sicher, es gibt noch viele Probleme. (de ninguna manera; escrito)", "keineswegs", note="Negar del todo, por escrito → *keineswegs*."),
-        tr(2, "No encuentro la llave en ningún lado.", "Ich finde den Schlüssel nirgends", accept=["Ich finde den Schlüssel nirgends", "Ich finde den Schlüssel nirgendwo", "Ich kann den Schlüssel nirgends finden", "Ich kann den Schlüssel nirgendwo finden", "Ich finde meinen Schlüssel nirgends", "Ich finde meinen Schlüssel nirgendwo", "Ich kann meinen Schlüssel nirgends finden", "Ich kann meinen Schlüssel nirgendwo finden"], note="Una sola negación: *nirgends*."),
-        fx(2, "Gestern ist nicht niemand gekommen.", "nicht niemand", "niemand", "negacion", "El alemán niega una sola vez: *niemand*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Ich bin müde: Ich habe ___ geschlafen.", "kaum", ["kaum", "nirgends", "niemand"], "Casi nada → *kaum*, «apenas».")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Mein Handy ist weg, ich finde es ___!", "nirgends", ["nirgends", "niemand", "keineswegs"], "En ningún lado → *nirgends*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Die Frage ist nicht unwichtig. Sie ist also ___.", "ziemlich wichtig", ["ziemlich wichtig", "ganz unwichtig", "kaum wichtig"], "Dos negaciones se anulan.")),
+        bl(8, cz(2, "Completá.", "Es war ___ jemand da, nur zwei Leute. (casi nadie)", "kaum", note="«Casi nadie» es *kaum jemand*.")),
+        bl(8, cz(2, "Completá.", "Der Plan ist ___ sicher, es gibt noch viele Probleme. (de ninguna manera; escrito)", "keineswegs", note="Negar del todo, por escrito → *keineswegs*.")),
+        bl(8, tr(2, "No encuentro la llave en ningún lado.", "Ich finde den Schlüssel nirgends", accept=["Ich finde den Schlüssel nirgends", "Ich finde den Schlüssel nirgendwo", "Ich kann den Schlüssel nirgends finden", "Ich kann den Schlüssel nirgendwo finden", "Ich finde meinen Schlüssel nirgends", "Ich finde meinen Schlüssel nirgendwo", "Ich kann meinen Schlüssel nirgends finden", "Ich kann meinen Schlüssel nirgendwo finden"], note="Una sola negación: *nirgends*.")),
+        bl(8, fx(2, "Gestern ist nicht niemand gekommen.", "nicht niemand", "niemand", "negacion", "El alemán niega una sola vez: *niemand*.")),
     ],
 }

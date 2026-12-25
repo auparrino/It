@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 20 — Für, mit, seit (A2): preposiciones con acusativo y con dativo, seit + presente, banco, correo y trámites."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 WEEK = {
     "week": 20,
@@ -409,10 +409,10 @@ WEEK = {
             for b in ("Ich fahre mit meinem Bruder zur Arbeit.", "Ich gehe mit meinem Bruder zur Arbeit.", "Mit meinem Bruder fahre ich zur Arbeit.", "Ich fahre mit meinem Bruder zusammen zur Arbeit.", "Ich fahre mit meinem Bruder mit dem Bus zur Arbeit.")],
            "*seit* + dativo (*fünf Jahren*, con *-n*) y verbo en presente. *mit meinem Bruder* (dativo) y *zur Arbeit* (*zu der*, dativo)."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(1, "Elegí aus o von.", "Ich komme ___ Argentinien.", "aus", ["aus", "von", "nach"], "De qué país sos: *aus*."),
-        ch(1, "Elegí aus o von.", "Das ist ein Brief ___ meinem Vater.", "von", ["von", "aus", "zu"], "De parte de quién: *von*."),
-        ch(1, "Elegí aus o von.", "Er nimmt das Buch ___ der Tasche.", "aus", ["aus", "von", "bei"], "Sale de adentro: *aus*."),
-        cz(1, "Escribí aus o von.", "Der Zug fährt ___ Köln nach Bonn.", "von", note="*Von … nach …*: de un punto a otro."),
-        cz(1, "Escribí aus o von.", "Ich komme gerade ___ der Arbeit.", "von", note="Venís de un lugar puntual: *von der Arbeit*."),
+        bl(4, ch(1, "Elegí aus o von.", "Ich komme ___ Argentinien.", "aus", ["aus", "von", "nach"], "De qué país sos: *aus*.")),
+        bl(4, ch(1, "Elegí aus o von.", "Das ist ein Brief ___ meinem Vater.", "von", ["von", "aus", "zu"], "De parte de quién: *von*.")),
+        bl(4, ch(1, "Elegí aus o von.", "Er nimmt das Buch ___ der Tasche.", "aus", ["aus", "von", "bei"], "Sale de adentro: *aus*.")),
+        bl(4, cz(1, "Escribí aus o von.", "Der Zug fährt ___ Köln nach Bonn.", "von", note="*Von … nach …*: de un punto a otro.")),
+        bl(4, cz(1, "Escribí aus o von.", "Ich komme gerade ___ der Arbeit.", "von", note="Venís de un lugar puntual: *von der Arbeit*.")),
     ],
 }

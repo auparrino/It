@@ -2,7 +2,7 @@
 """Semana 36 — Ξανα-, συν-, -τητα.  Formación de palabras: prefijos (ξανα-, ξε-, συν-, προ-, υπερ-, αντι-),
 sufijos (-τής / -τρια, -ση, -μός, -τητα, -ικός, -σιμος), la α- que niega, diminutivos (-άκι, -ούλα, -ίτσα)
 y compuestos (ασπρόμαυρος, μακρυμάλλης)."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 WEEK = {
     "week": 36,
@@ -417,10 +417,10 @@ WEEK = {
         ty(2, "Pasá los animales al diminutivo (fijate en el artículo).", "Ο σκύλος και η γάτα παίζουν στον κήπο.", "Το σκυλάκι και η γατούλα παίζουν στον κήπο.", ["το σκυλάκι και η γατούλα παίζουν στον κήπο", "Το σκυλάκι και η γατούλα παίζουν στον κήπο"], "Con -άκι, *ο σκύλος* se vuelve neutro: *το σκυλάκι*. *η γάτα* con -ούλα sigue femenina: *η γατούλα*."),
         fx(2, "Ο σκυλάκι του γείτονα είναι πολύ γλυκό.", "Ο", "Το", "genero", "Con -άκι, todo es neutro: *το σκυλάκι*, aunque *ο σκύλος* sea masculino. Fijate que *γλυκό* ya está en neutro."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Χθες ___ εκατό ευρώ στην αγορά.", "ξόδεψα", ["ξόδεψα", "κατανάλωσα", "έκλεισα"], "Es plata → *ξοδεύω*."),
-        ch(2, "Elegí la forma correcta.", "Το εργοστάσιο ___ τεράστιες ποσότητες ενέργειας.", "καταναλώνει", ["καταναλώνει", "πληρώνει", "κερδίζει"], "La energía se acaba al usarla → *καταναλώνω*."),
-        ch(2, "Elegí la forma correcta.", "Μη ___ τον χρόνο σου με αυτό το παιχνίδι!", "σπαταλάς", ["σπαταλάς", "κερδίζεις", "πληρώνεις"], "Al divino botón → *σπαταλάω*."),
-        cz(2, "Completá.", "Πόσα λεφτά ___ στο ταξίδι; (gastaste)", "ξόδεψες", note="Es plata → *ξοδεύω*, aoristo *ξόδεψες*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Χθες ___ εκατό ευρώ στην αγορά.", "ξόδεψα", ["ξόδεψα", "κατανάλωσα", "έκλεισα"], "Es plata → *ξοδεύω*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Το εργοστάσιο ___ τεράστιες ποσότητες ενέργειας.", "καταναλώνει", ["καταναλώνει", "πληρώνει", "κερδίζει"], "La energía se acaba al usarla → *καταναλώνω*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Μη ___ τον χρόνο σου με αυτό το παιχνίδι!", "σπαταλάς", ["σπαταλάς", "κερδίζεις", "πληρώνεις"], "Al divino botón → *σπαταλάω*.")),
+        bl(8, cz(2, "Completá.", "Πόσα λεφτά ___ στο ταξίδι; (gastaste)", "ξόδεψες", note="Es plata → *ξοδεύω*, aoristo *ξόδεψες*.")),
     ],
     "lecturas": [
         {

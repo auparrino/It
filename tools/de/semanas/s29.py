@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 29 — Entweder … oder (B1): conectores dobles para elegir, sumar, conceder y comparar."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -360,12 +360,12 @@ WEEK = {
         tr(2, "No pudo venir por la lluvia. (él)", "Wegen des Regens konnte er nicht kommen.", ["Wegen des Regens konnte er nicht kommen.", "Er konnte wegen des Regens nicht kommen.", "Er hat wegen des Regens nicht kommen können."], "Repaso de la semana 26: «por» + causa = *wegen* + genitivo: *des Regens*, con -s. Y el modal en pasado: *konnte*."),
         cz(2, "Escribí la preposición.", "Ich warte noch ___ eine Antwort der Universität.", "auf", note="Repaso de la semana 22: *warten auf* + acusativo. En castellano «espero una respuesta» va sin preposición; en alemán no se puede sacar."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Er hat mich um Hilfe ___.", "gebeten", ["gebeten", "gefragt", "bestellt"], "Un favor, con *um* → *bitten*, *gebeten*."),
-        ch(2, "Elegí la forma correcta.", "Guten Abend! Möchten Sie schon ___?", "bestellen", ["bestellen", "bitten", "verlangen"], "Lo dice el mozo → *bestellen*."),
-        ch(2, "Elegí la forma correcta.", "Der Kunde war wütend und ___ sein Geld zurück.", "verlangte", ["verlangte", "bestellte", "fragte"], "Lo exige → *verlangen*."),
-        cz(2, "Completá.", "Darf ich Sie ___ einen Gefallen bitten?", "um", note="*Bitten **um*** + acusativo."),
-        cz(2, "Completá.", "Sie hat ___ gebeten, leise zu sein. (a mí)", "mich", note="La persona va en acusativo: *mich*, nunca *mir*."),
-        tr(2, "Pedimos dos cafés. (en el bar)", "Wir haben zwei Kaffee bestellt", note="Al mozo → *bestellen*."),
-        fx(2, "Er hat mir gebeten, früher zu kommen.", "mir", "mich", "adjetivo", "*Bitten* lleva a la persona en acusativo: *mich*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Er hat mich um Hilfe ___.", "gebeten", ["gebeten", "gefragt", "bestellt"], "Un favor, con *um* → *bitten*, *gebeten*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Guten Abend! Möchten Sie schon ___?", "bestellen", ["bestellen", "bitten", "verlangen"], "Lo dice el mozo → *bestellen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Der Kunde war wütend und ___ sein Geld zurück.", "verlangte", ["verlangte", "bestellte", "fragte"], "Lo exige → *verlangen*.")),
+        bl(8, cz(2, "Completá.", "Darf ich Sie ___ einen Gefallen bitten?", "um", note="*Bitten **um*** + acusativo.")),
+        bl(8, cz(2, "Completá.", "Sie hat ___ gebeten, leise zu sein. (a mí)", "mich", note="La persona va en acusativo: *mich*, nunca *mir*.")),
+        bl(8, tr(2, "Pedimos dos cafés. (en el bar)", "Wir haben zwei Kaffee bestellt", note="Al mozo → *bestellen*.")),
+        bl(8, fx(2, "Er hat mir gebeten, früher zu kommen.", "mir", "mich", "adjetivo", "*Bitten* lleva a la persona en acusativo: *mich*.")),
     ],
 }

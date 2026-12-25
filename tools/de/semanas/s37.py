@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 37 — Er soll reich sein (B2): los modales subjetivos para suponer y para repetir lo que dicen otros."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -404,18 +404,21 @@ WEEK = {
         tr(2, "Aunque tenía coartada, la policía sospechaba de él.", "Obwohl er ein Alibi hatte, verdächtigte ihn die Polizei.", _mix(["Obwohl er ein Alibi hatte, verdächtigte ihn die Polizei.", "Obwohl er ein Alibi hatte, verdächtigte die Polizei ihn.", "Obwohl er ein Alibi hatte, hat ihn die Polizei verdächtigt.", "Obwohl er ein Alibi hatte, hat die Polizei ihn verdächtigt.", "Die Polizei verdächtigte ihn, obwohl er ein Alibi hatte."]), "Repaso de la semana 34: *obwohl* manda el verbo al final; después de la coma, el verbo enseguida. Y *verdächtigen* + acusativo: *ihn*, sin «de»."),
         cz(2, "Escribí *um* o *damit*.", "Ich schließe die Tür ab, ___ niemand einbrechen kann.", "damit", note="Repaso de la semana 23: sujetos distintos (*ich* / *niemand*) → *damit*, con el verbo al final. *um … zu* va solo con el mismo sujeto."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(0, "¿Qué quiere decir?", "Er muss krank sein, er hustet die ganze Zeit.", "Debe de estar enfermo.", ["Debe de estar enfermo.", "Tiene que quedarse en la cama.", "Puede ser que se enferme."], "Nadie lo obliga a estar enfermo: el que habla lo supone."),
-        ch(0, "¿Qué quiere decir?", "Er muss heute bis acht arbeiten.", "Tiene que trabajar hasta las ocho.", ["Tiene que trabajar hasta las ocho.", "Debe de estar trabajando.", "Puede que trabaje hasta las ocho."], "Acá sí es obligación: trabajar es algo que se manda."),
-        ch(0, "¿Qué quiere decir?", "Das kann nicht stimmen!", "No puede ser cierto.", ["No puede ser cierto.", "No sabe si es cierto.", "No hace falta que sea cierto."], "*Kann nicht* + un hecho: estás seguro de que no."),
-        ch(0, "Elegí la forma (casi seguro).", "Sie ist nicht zu Hause. Sie ___ schon im Zug sitzen.", "muss", ["muss", "kann", "darf"], "Casi seguro: *muss*. *Kann* es solo «puede ser»."),
+        bl(0, ch(0, "¿Qué quiere decir?", "Er muss krank sein, er hustet die ganze Zeit.", "Debe de estar enfermo.", ["Debe de estar enfermo.", "Tiene que quedarse en la cama.", "Puede ser que se enferme."], "Nadie lo obliga a estar enfermo: el que habla lo supone.")),
+        bl(0, ch(0, "¿Qué quiere decir?", "Er muss heute bis acht arbeiten.", "Tiene que trabajar hasta las ocho.", ["Tiene que trabajar hasta las ocho.", "Debe de estar trabajando.", "Puede que trabaje hasta las ocho."], "Acá sí es obligación: trabajar es algo que se manda.")),
+        bl(0, ch(0, "¿Qué quiere decir?", "Das kann nicht stimmen!", "No puede ser cierto.", ["No puede ser cierto.", "No sabe si es cierto.", "No hace falta que sea cierto."], "*Kann nicht* + un hecho: estás seguro de que no.")),
+        bl(0, ch(0, "Elegí la forma (casi seguro).", "Sie ist nicht zu Hause. Sie ___ schon im Zug sitzen.", "muss", ["muss", "kann", "darf"], "Casi seguro: *muss*. *Kann* es solo «puede ser».")),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Was ist los? Du ___ so müde aus!", "siehst", ["siehst", "klingst", "scheinst"], "Lo ves, y al final está el *aus* → *aussehen*."),
-        ch(2, "Elegí la forma correcta.", "Am Telefon ___ sie sehr traurig.", "klang", ["klang", "sah", "fand"], "Por teléfono la oís → *klingen*."),
-        ch(2, "Elegí la forma correcta.", "Das Licht ist aus: Er scheint schon ___.", "zu schlafen", ["zu schlafen", "schlafen", "geschlafen"], "*Scheinen* pide ***zu*** + infinitivo."),
-        cz(2, "Completá.", "Ein Wochenende am Meer? Das ___ toll! (parece, suena)", "klingt", note="Es una idea que oís → *klingen*."),
-        cz(2, "Completá.", "Ich ___ das Kleid zu teuer. (me parece)", "finde", note="Tu opinión → *finden*."),
-        cz(2, "Completá.", "Er sieht seinem Vater sehr ___. (se parece)", "ähnlich", note="Parecerse a alguien: *jemandem **ähnlich** sehen*."),
-        tr(2, "Parecés cansado.", "Du siehst müde aus", note="Lo ves → *aussehen*, con el *aus* al final."),
-        fx(2, "Sie scheint krank sein.", "krank sein", "krank zu sein", "infinitivo", "*Scheinen* pide *zu*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Was ist los? Du ___ so müde aus!", "siehst", ["siehst", "klingst", "scheinst"], "Lo ves, y al final está el *aus* → *aussehen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Am Telefon ___ sie sehr traurig.", "klang", ["klang", "sah", "fand"], "Por teléfono la oís → *klingen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Das Licht ist aus: Er scheint schon ___.", "zu schlafen", ["zu schlafen", "schlafen", "geschlafen"], "*Scheinen* pide ***zu*** + infinitivo.")),
+        bl(8, cz(2, "Completá.", "Ein Wochenende am Meer? Das ___ toll! (parece, suena)", "klingt", note="Es una idea que oís → *klingen*.")),
+        bl(8, cz(2, "Completá.", "Ich ___ das Kleid zu teuer. (me parece)", "finde", note="Tu opinión → *finden*.")),
+        bl(8, cz(2, "Completá.", "Er sieht seinem Vater sehr ___. (se parece)", "ähnlich", note="Parecerse a alguien: *jemandem **ähnlich** sehen*.")),
+        bl(8, tr(2, "Parecés cansado.", "Du siehst müde aus", note="Lo ves → *aussehen*, con el *aus* al final.")),
+        bl(8, fx(2, "Sie scheint krank sein.", "krank sein", "krank zu sein", "infinitivo", "*Scheinen* pide *zu*.")),
+        # más práctica (4.6)
+        bl(0, ch(0, "Elegí la forma correcta.", "Er hustet die ganze Zeit. Er ___ krank sein!", "muss", ["muss", "darf", "möchte"], "Lo deducís → *muss*, «debe de».")),
+        bl(0, cz(0, "Completá.", "Sie ist sonst immer pünktlich. Sie ___ im Stau stehen! (debe de)", "muss", note="Casi segura → *muss*.")),
     ],
 }

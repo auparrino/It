@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 24 — Der Mann, der… (B1): oraciones de relativo (nominativo, acusativo, dativo, con preposición, wo y was)."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 WEEK = {
     "week": 24,
@@ -370,11 +370,11 @@ WEEK = {
             for b in ("Mein Chef ist ein Mann, den niemand versteht.", "Mein Chef ist ein Mann, den keiner versteht.")],
            "La vecina es quien ayuda (sujeto) → *die*; al jefe nadie lo entiende (objeto) → *den*. En las dos relativas, el verbo al final."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Ist noch Suppe ___? Ich habe Hunger.", "übrig", ["übrig", "verabredet", "gelegen"], "Lo que sobra → *übrig*."),
-        ch(2, "Elegí la forma correcta.", "Ich kann nicht, ich bin schon mit Paul ___.", "verabredet", ["verabredet", "übrig", "geblieben"], "Arreglaste un encuentro → *verabredet*."),
-        ch(2, "Elegí la forma correcta.", "Das blaue Hemd ___ dir sehr gut!", "steht", ["steht", "bleibt", "liegt"], "La ropa que te queda lindo *steht dir*."),
-        cz(2, "Completá.", "Gestern bin ich zu Hause ___. (quedarse)", "geblieben", note="*Bleiben* va con *sein* y sin «se»: *bin … geblieben*."),
-        cz(2, "Completá.", "Wo ___ das Hotel? – Direkt am Bahnhof. (quedar)", "liegt", note="Dónde queda un lugar → *liegen*."),
-        fx(2, "Ich bleibe mich heute zu Hause.", "bleibe mich", "bleibe", "adjetivo", "«**Me** quedo» no lleva nada en alemán: *ich bleibe*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Ist noch Suppe ___? Ich habe Hunger.", "übrig", ["übrig", "verabredet", "gelegen"], "Lo que sobra → *übrig*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Ich kann nicht, ich bin schon mit Paul ___.", "verabredet", ["verabredet", "übrig", "geblieben"], "Arreglaste un encuentro → *verabredet*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Das blaue Hemd ___ dir sehr gut!", "steht", ["steht", "bleibt", "liegt"], "La ropa que te queda lindo *steht dir*.")),
+        bl(8, cz(2, "Completá.", "Gestern bin ich zu Hause ___. (quedarse)", "geblieben", note="*Bleiben* va con *sein* y sin «se»: *bin … geblieben*.")),
+        bl(8, cz(2, "Completá.", "Wo ___ das Hotel? – Direkt am Bahnhof. (quedar)", "liegt", note="Dónde queda un lugar → *liegen*.")),
+        bl(8, fx(2, "Ich bleibe mich heute zu Hause.", "bleibe mich", "bleibe", "adjetivo", "«**Me** quedo» no lleva nada en alemán: *ich bleibe*.")),
     ],
 }

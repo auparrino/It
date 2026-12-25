@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 30 — Κλειστό, χαλασμένο.  El participio en -μένος y el gerundio en -οντας / -ώντας."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 PART = "Completá con el participio."
 GER = "Completá con el gerundio."
@@ -412,12 +412,12 @@ WEEK = {
         fx(2, "Μπήκε στο σπίτι τρεχόντας.", "τρεχόντας", "τρέχοντας", "tilde", "En los verbos en -ω el acento queda donde estaba en el presente: *τρέχω* → *τρέχοντας*."),
         di(2, "Φεύγοντας, έσβησε το φως και έκλεισε την πόρτα.", note="*φεύγοντας* con ευ y ο; *έσβησε* con η; *την πόρτα*, con ν delante de π."),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Διψάω πολύ! Θέλω ένα ποτήρι ___.", "νερό", ["νερό", "του νερού", "νερά"], "Querés lo que hay adentro → las dos palabras juntas."),
-        ch(2, "Elegí la forma correcta.", "Αγόρασα έξι ποτήρια ___, αλλά δεν πίνω!", "του κρασιού", ["του κρασιού", "κρασί", "κρασιά"], "Están vacías, y son **para** vino → genitivo."),
-        cz(2, "Completá.", "Θα ήθελα ένα φλιτζάνι ___, παρακαλώ. (café)", "καφέ", note="Lo de adentro va solo, en acusativo."),
-        cz(2, "Completá.", "Τα φλιτζάνια ___ είναι άδεια στο ντουλάπι. (para café)", "του καφέ", note="Para qué son → genitivo con artículo."),
-        tr(2, "Quiero un vaso de agua.", "Θέλω ένα ποτήρι νερό", note="Lo que hay adentro, sin nada en el medio."),
-        fx(2, "Διψάω, φέρε μου ένα ποτήρι του νερού!", "του νερού", "νερό", "caso", "Querés el agua, no el vaso: *ένα ποτήρι νερό*."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Διψάω πολύ! Θέλω ένα ποτήρι ___.", "νερό", ["νερό", "του νερού", "νερά"], "Querés lo que hay adentro → las dos palabras juntas.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Αγόρασα έξι ποτήρια ___, αλλά δεν πίνω!", "του κρασιού", ["του κρασιού", "κρασί", "κρασιά"], "Están vacías, y son **para** vino → genitivo.")),
+        bl(7, cz(2, "Completá.", "Θα ήθελα ένα φλιτζάνι ___, παρακαλώ. (café)", "καφέ", note="Lo de adentro va solo, en acusativo.")),
+        bl(7, cz(2, "Completá.", "Τα φλιτζάνια ___ είναι άδεια στο ντουλάπι. (para café)", "του καφέ", note="Para qué son → genitivo con artículo.")),
+        bl(7, tr(2, "Quiero un vaso de agua.", "Θέλω ένα ποτήρι νερό", note="Lo que hay adentro, sin nada en el medio.")),
+        bl(7, fx(2, "Διψάω, φέρε μου ένα ποτήρι του νερού!", "του νερού", "νερό", "caso", "Querés el agua, no el vaso: *ένα ποτήρι νερό*.")),
     ],
     "lecturas": [
         {

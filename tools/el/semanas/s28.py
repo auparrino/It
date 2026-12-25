@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 28 — Απαγορεύεται το κάπνισμα.  La pasiva en presente e imperfecto; los impersonales."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 PRES = "Completá con la pasiva en presente."
 IMP = "Completá con la pasiva en imperfecto."
@@ -420,11 +420,11 @@ WEEK = {
         fx(2, "Απαγορεύεται την είσοδο μετά τις δέκα.", "την είσοδο", "η είσοδος", "caso", "Lo prohibido no es objeto: es el sujeto, en nominativo, *η είσοδος*."),
         di(2, "Αξίζει να δεις τη Νάξο.", note="*αξίζει* con ξ y ει; *δεις* con ει, como *να δει*."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Το μπλε σου ___ πολύ!", "πάει", ["πάει", "μένει", "είναι"], "La ropa te «va» → *σου πάει*."),
-        ch(2, "Elegí la forma correcta.", "___ να φάμε μαζί το Σάββατο.", "Κανονίσαμε", ["Κανονίσαμε", "Μείναμε", "Πήγαμε"], "Arreglaron un plan → *κανονίζω να*."),
-        cz(2, "Completá.", "Χθες ___ στο σπίτι όλη μέρα. (me quedé)", "έμεινα", note="*Μένω*, aoristo *έμεινα*, y sin «me»."),
-        cz(2, "Completá.", "Δεν ___ ψωμί, πρέπει να αγοράσουμε. (quedó)", "έμεινε", note="Lo que queda *μένει*: *έμεινε*."),
-        tr(2, "No quedó nada.", "Δεν έμεινε τίποτα", note="Lo que queda → *μένει*, *έμεινε*."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Το μπλε σου ___ πολύ!", "πάει", ["πάει", "μένει", "είναι"], "La ropa te «va» → *σου πάει*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "___ να φάμε μαζί το Σάββατο.", "Κανονίσαμε", ["Κανονίσαμε", "Μείναμε", "Πήγαμε"], "Arreglaron un plan → *κανονίζω να*.")),
+        bl(7, cz(2, "Completá.", "Χθες ___ στο σπίτι όλη μέρα. (me quedé)", "έμεινα", note="*Μένω*, aoristo *έμεινα*, y sin «me».")),
+        bl(7, cz(2, "Completá.", "Δεν ___ ψωμί, πρέπει να αγοράσουμε. (quedó)", "έμεινε", note="Lo que queda *μένει*: *έμεινε*.")),
+        bl(7, tr(2, "No quedó nada.", "Δεν έμεινε τίποτα", note="Lo que queda → *μένει*, *έμεινε*.")),
     ],
     "lecturas": [
         {

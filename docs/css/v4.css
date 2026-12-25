@@ -484,3 +484,9 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .ref-say { grid-column: 2; font-size: .82rem; color: var(--gri); }
 .ref-map .row { margin-top: 8px; }
 .ref-st.floja { background: color-mix(in srgb, var(--mal) 20%, transparent); }
+/* «¿Cuál va?»: la palabra nuestra y las de allá */
+details.cual { margin: 6px 0; padding: 0 12px; border-radius: 12px; background: color-mix(in srgb, currentColor 5%, transparent); }
+details.cual > summary { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; min-height: 48px; padding: 12px 0; cursor: pointer; list-style: none; }
+details.cual > summary::-webkit-details-marker { display: none; }
+.cual-f { flex: 1 1 8em; min-width: 0; color: var(--gri); font-size: .92rem; }
+details.cual > .row { padding-bottom: 14px; }

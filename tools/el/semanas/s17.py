@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 17 — Έλα! Πάρε!  El imperativo (γράψε / γράφε), los irregulares, el pronombre detrás y la prohibición con μην."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 IMP = "Completá con el imperativo (εσύ, una sola vez)."
 IMPS = "Completá con el imperativo (εσείς, una sola vez)."
@@ -438,11 +438,11 @@ WEEK = {
         fx(2, "Παιδιά, κόψε τις ντομάτες.", "κόψε", "κόψτε", "conjugacion", "*παιδιά* son varios: *κόψτε*, con -τε."),
         di(2, "Κόψε το κρεμμύδι και πρόσθεσε αλάτι.", note="*κρεμμύδι* con dos μ y con υ; *πρόσθεσε* con el acento en la primera sílaba."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "___ μου ένα ποτήρι νερό από την κουζίνα!", "Φέρε", ["Φέρε", "Πήγαινε", "Φόρα"], "Viene con el vaso → *φέρνω*, imperativo *φέρε*."),
-        ch(2, "Elegí la forma correcta.", "Βρέχει και φεύγεις. ___ ομπρέλα μαζί σου!", "Πάρε", ["Πάρε", "Φέρε", "Πήγαινε"], "Se va con el paraguas → *παίρνω*, imperativo *πάρε*."),
-        ch(2, "Elegí la forma correcta.", "Κάθε πρωί ___ τα παιδιά στο σχολείο.", "πηγαίνω", ["πηγαίνω", "φοράω", "πηγαίνει"], "Los llevás a un lugar → *πηγαίνω*, y sos vos: *-ω*."),
-        cz(2, "Completá.", "Η Άννα ___ μια κόκκινη φούστα σήμερα. (lleva puesta)", "φοράει", ["φοράει", "φορά"], note="Llevar puesto → *φοράω*."),
-        tr(2, "¡Traeme el libro!", "Φέρε μου το βιβλίο!", note="Viene con la cosa → *φέρε*."),
+        bl(7, ch(2, "Elegí la forma correcta.", "___ μου ένα ποτήρι νερό από την κουζίνα!", "Φέρε", ["Φέρε", "Πήγαινε", "Φόρα"], "Viene con el vaso → *φέρνω*, imperativo *φέρε*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Βρέχει και φεύγεις. ___ ομπρέλα μαζί σου!", "Πάρε", ["Πάρε", "Φέρε", "Πήγαινε"], "Se va con el paraguas → *παίρνω*, imperativo *πάρε*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Κάθε πρωί ___ τα παιδιά στο σχολείο.", "πηγαίνω", ["πηγαίνω", "φοράω", "πηγαίνει"], "Los llevás a un lugar → *πηγαίνω*, y sos vos: *-ω*.")),
+        bl(7, cz(2, "Completá.", "Η Άννα ___ μια κόκκινη φούστα σήμερα. (lleva puesta)", "φοράει", ["φοράει", "φορά"], note="Llevar puesto → *φοράω*.")),
+        bl(7, tr(2, "¡Traeme el libro!", "Φέρε μου το βιβλίο!", note="Viene con la cosa → *φέρε*.")),
     ],
     "lecturas": [
         {

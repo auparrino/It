@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 14 — Wo oder wohin? (A2): preposiciones de dos casos, poner y estar, la mudanza."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 WEEK = {
     "week": 14,
@@ -259,7 +259,7 @@ WEEK = {
         ch(0, "Elegí el artículo.", "Die Katze springt auf ___ Sofa.", "das", ["das", "dem", "der"], "*Wohin?* (salta hacia) → acusativo: *auf das Sofa*."),
         ch(0, "Elegí.", "Ich gehe heute ___ Kino.", "ins", ["ins", "im", "in"], "Adónde: *in das* = *ins*."),
         ch(0, "Elegí.", "Wir waren gestern ___ Kino.", "im", ["im", "ins", "in"], "Dónde: *in dem* = *im*."),
-        ch(0, "Elegí la preposición.", "Das Bild hängt ___ der Wand.", "an", ["an", "auf", "in"], "Pegado a algo vertical: *an*."),
+        bl(1, ch(0, "Elegí la preposición.", "Das Bild hängt ___ der Wand.", "an", ["an", "auf", "in"], "Pegado a algo vertical: *an*.")),
         ch(0, "Elegí la preposición.", "Die Lampe hängt ___ dem Tisch. (encima, sin tocarlo)", "über", ["über", "auf", "an"], "Encima sin tocar: *über*."),
         ch(0, "Elegí el artículo.", "Der Hund liegt unter ___ Tisch.", "dem", ["dem", "den", "der"], "*Wo?* → dativo: *unter dem Tisch*."),
         cz(0, "Escribí el artículo definido (el, la, los).", "Der Garten ist hinter ___ Haus.", "dem", note="*Wo?* → dativo neutro: *dem*."),
@@ -345,5 +345,8 @@ WEEK = {
             for b in ("Ich habe den Teppich in den Flur gelegt.", "Den Teppich habe ich in den Flur gelegt.")
             for c in ("Ich habe den Spiegel an die Wand gehängt.", "Den Spiegel habe ich an die Wand gehängt.")],
            "Las tres son acciones con destino (¿adónde?), así que van en acusativo: *ins Wohnzimmer, in den Flur, an die Wand*. Participios: *gestellt, gelegt, gehängt*, todos con *haben*."),
+        # más práctica (4.6)
+        bl(1, ch(0, "Elegí la forma correcta.", "Das Bild hängt ___ der Wand.", "an", ["an", "auf", "in"], "Pegado a algo vertical → *an*.")),
+        bl(1, cz(0, "Completá.", "Das Buch liegt ___ dem Tisch. (sobre)", "auf", note="Arriba de una superficie → *auf*.")),
     ],
 }

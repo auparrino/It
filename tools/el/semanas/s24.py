@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 24 — Που, ότι ή να;  Los tres «que» del castellano, αν y μήπως, επειδή y γι' αυτό, ό,τι / όποιος / όπου."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 QUE = "Completá con el «que» que corresponde: που, ότι o να."
 
@@ -24,7 +24,7 @@ WEEK = {
         "parts": [
             {"h": "Που: el «que» que describe", "blocks": [0, 1]},
             {"h": "Ότι, να, αν y μήπως", "blocks": [2, 3, 4]},
-            {"h": "Por qué, lo que, el que", "blocks": [5, 6]},
+            {"h": "Por qué, lo que, el que", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -225,6 +225,79 @@ WEEK = {
                       why="*όπου* es «donde sea»; preguntar es *πού* y «cuando» es *όταν*."),
                 ],
             },
+            {
+             "h": "Και οι δύο, οι τρεις μας: los dos, nosotros tres",
+             "r": "«Los dos», uno **y** el otro, es **και οι δύο**, con *και* adelante: *Ήρθαν και οι δύο.* Cambia con el género y con el caso: *και τα δύο παιδιά*, *και τις δύο φορές*. «Nosotros tres» es **οι τρεις μας**, el número y la palabrita de «nuestro». Y «ninguno de los dos», **κανένας από τους δύο**, con *δεν* en el verbo.",
+             "table": {
+              "head": [
+               "Griego",
+               "Castellano"
+              ],
+              "rows": [
+               [
+                "και οι δύο φίλοι",
+                "los dos amigos, ambos"
+               ],
+               [
+                "και τα δύο",
+                "los dos (cosas, chicos)"
+               ],
+               [
+                "οι δυο μας, οι τρεις μας",
+                "nosotros dos, nosotros tres"
+               ],
+               [
+                "οι δυο σας",
+                "ustedes dos"
+               ],
+               [
+                "κανένας από τους δύο",
+                "ninguno de los dos"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Ο Νίκος και ο Πέτρος; Ήρθαν *και οι δύο*.",
+               "¿Nikos y Petros? Vinieron los dos."
+              ],
+              [
+               "Ποιο θέλεις; – Θέλω *και τα δύο*!",
+               "¿Cuál querés? – ¡Quiero los dos!"
+              ],
+              [
+               "Θα πάμε *οι τρεις μας*.",
+               "Vamos a ir nosotros tres."
+              ],
+              [
+               "*Κανένας από τους δύο* δεν απάντησε.",
+               "Ninguno de los dos contestó."
+              ]
+             ],
+             "warn": "Sin *και* cambia: *οι δύο φίλοι* son «los dos amigos» de los que venimos hablando; ***και** οι δύο φίλοι*, los dos, no uno solo.",
+             "q": [
+              {
+               "prompt": "«Quiero los dos» (los libros, *τα βιβλία*) es…",
+               "answer": "Θέλω και τα δύο.",
+               "options": [
+                "Θέλω και τα δύο.",
+                "Θέλω και οι δύο.",
+                "Θέλω και τους δύο."
+               ],
+               "why": "*Τα βιβλία* es neutro: *και **τα** δύο*."
+              },
+              {
+               "prompt": "«Vamos nosotros tres» es…",
+               "answer": "Πάμε οι τρεις μας.",
+               "options": [
+                "Πάμε οι τρεις μας.",
+                "Πάμε και μας τρεις.",
+                "Πάμε οι τρεις τους."
+               ],
+               "why": "El número y *μας*, detrás."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -319,6 +392,13 @@ WEEK = {
         ty(2, "Uní las dos oraciones con *γι' αυτό* (por eso).", "Δεν είχα χρόνο. Δεν διάβασα την εφημερίδα.", "Δεν είχα χρόνο, γι' αυτό δεν διάβασα την εφημερίδα.", ["Δεν είχα χρόνο, γι’ αυτό δεν διάβασα την εφημερίδα.", "Δεν είχα χρόνο γι’ αυτό δεν διάβασα την εφημερίδα.", "Δεν είχα χρόνο, για αυτό δεν διάβασα την εφημερίδα.", "Δεν είχα χρόνο και γι' αυτό δεν διάβασα την εφημερίδα.", "Δεν είχα χρόνο, και γι' αυτό δεν διάβασα την εφημερίδα.", "Δεν είχα χρόνο. Γι' αυτό δεν διάβασα την εφημερίδα.", "Δεν είχα χρόνο. Γι’ αυτό δεν διάβασα την εφημερίδα."], "Primero la causa, después *γι' αυτό* y la consecuencia. Se escribe con apóstrofo: *γι' αυτό*."),
         fx(2, "Γιατί ήταν αργά, πήραμε ταξί.", "Γιατί", "Επειδή", "conector", "Cuando la causa abre una oración de dos partes va *επειδή*. *γιατί* abre solo la respuesta a una pregunta."),
         di(2, "Όποιος θέλει, μπορεί να αλλάξει γνώμη.", note="*όποιος* con οι; *αλλάξει* con dos λ y ξ; *γνώμη* con ω y η."),
+        # más práctica (4.6)
+        bl(7, ch(2, "Elegí la forma correcta.", "Ποιο βιβλίο θέλεις; – Θέλω ___!", "και τα δύο", ["και τα δύο", "και οι δύο", "και τις δύο"], "*Το βιβλίο* es neutro → *και **τα** δύο*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Θα πάμε οι τρεις ___: εσύ, εγώ και η Άννα.", "μας", ["μας", "σας", "τους"], "«Nosotros» tres → *οι τρεις **μας***.")),
+        bl(7, cz(2, "Completá.", "Ο Νίκος και ο Πέτρος; Ήρθαν ___ οι δύο! (los dos)", "και", note="Uno **y** el otro: *και οι δύο*.")),
+        bl(7, cz(2, "Completá.", "Κανένας από ___ δύο δεν ήρθε. (de los dos amigos)", "τους", note="*Από* + acusativo → *τους δύο*.")),
+        bl(7, tr(2, "Quiero los dos. (los libros)", "Θέλω και τα δύο", note="*Τα βιβλία*: *και τα δύο*.")),
+        bl(7, fx(2, "Κανένας από τους δύο ήρθε.", "ήρθε", "δεν ήρθε", "negacion", "*Κανένας* pide *δεν* en el verbo.")),
     ],
     "lecturas": [
         {

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 19 — Σηκώθηκα αργά.  El aoristo de los verbos en -μαι y su tema con να y θα."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 AOR = "Completá con el aoristo."
 TEMA = "Completá con la forma que va con να y θα."
@@ -362,11 +362,11 @@ WEEK = {
         fx(2, "Αύριο θα σηκώθηκα νωρίς.", "σηκώθηκα", "σηκωθώ", "conjugacion", "Para el futuro (*αύριο*), con *θα* no va el aoristo: va el tema que sale de él, *σηκωθώ*."),
         di(2, "Δυστυχώς, η ουρά ήταν πολύ μεγάλη.", note="*δυστυχώς* tiene dos υ y termina en -ώς, con ω; *ουρά* se acentúa al final."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Θέλεις να ___; (sentarte)", "καθίσεις", ["καθίσεις", "κάθισες", "κάθεσαι"], "*Κάθισα* da *να καθίσω, να καθίσεις*."),
-        cz(2, "Completá.", "Η κόρη μου θέλει να ___ γιατρός. (ser)", "γίνει", note="«Quiere ser» es «quiere hacerse»: *να γίνει*."),
-        ch(2, "Elegí la forma correcta.", "Πού θα ___ αύριο; (nosotros)", "βρεθούμε", ["βρεθούμε", "βρεθήκαμε", "βρισκόμαστε"], "*Βρέθηκα* da *θα βρεθώ, θα βρεθούμε*."),
-        cz(2, "Completá.", "Τι θα ___ τώρα; (pasar)", "γίνει", note="*Τι έγινε;* es «¿qué pasó?»; *τι θα γίνει;*, «¿qué va a pasar?»."),
-        ch(2, "Elegí la forma correcta.", "Θα ___ πολύ να σε δω.", "χαρώ", ["χαρώ", "χάρηκα", "χαίρομαι"], "*Χάρηκα* da *θα χαρώ*: me va a alegrar."),
+        bl(6, ch(2, "Elegí la forma correcta.", "Θέλεις να ___; (sentarte)", "καθίσεις", ["καθίσεις", "κάθισες", "κάθεσαι"], "*Κάθισα* da *να καθίσω, να καθίσεις*.")),
+        bl(6, cz(2, "Completá.", "Η κόρη μου θέλει να ___ γιατρός. (ser)", "γίνει", note="«Quiere ser» es «quiere hacerse»: *να γίνει*.")),
+        bl(6, ch(2, "Elegí la forma correcta.", "Πού θα ___ αύριο; (nosotros)", "βρεθούμε", ["βρεθούμε", "βρεθήκαμε", "βρισκόμαστε"], "*Βρέθηκα* da *θα βρεθώ, θα βρεθούμε*.")),
+        bl(6, cz(2, "Completá.", "Τι θα ___ τώρα; (pasar)", "γίνει", note="*Τι έγινε;* es «¿qué pasó?»; *τι θα γίνει;*, «¿qué va a pasar?».")),
+        bl(6, ch(2, "Elegí la forma correcta.", "Θα ___ πολύ να σε δω.", "χαρώ", ["χαρώ", "χάρηκα", "χαίρομαι"], "*Χάρηκα* da *θα χαρώ*: me va a alegrar.")),
     ],
     "lecturas": [
         {

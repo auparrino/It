@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 6 — Πού είναι;  σε + artículo, πάω, el transporte y las indicaciones."""
-from base import q, ch, li, cz, tr, ty, fx, di, var  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, var  # noqa: F401
 
 ART = "Completá con στον, στην o στο."
 PAO = "Completá con la forma de πάω."
@@ -356,5 +356,7 @@ WEEK = {
         ch(2, "Elegí la forma correcta.", "Εμείς ___ στην Αθήνα.", "μένουμε", ["μένουμε", "μένετε", "μένουν"], "Repaso de la semana 4: con *εμείς*, *-ουμε*: *μένουμε*."),
         tr(2, "No entendemos griego.", "Δεν καταλαβαίνουμε ελληνικά.", ["Δεν καταλαβαίνουμε ελληνικά.", "Εμείς δεν καταλαβαίνουμε ελληνικά.", "Δεν καταλαβαίνουμε τα ελληνικά."], "Repaso de la semana 4: *δεν* va delante del verbo, y «nosotros» termina en *-ουμε*: *δεν καταλαβαίνουμε*."),
         ch(2, "Elegí la forma correcta.", "Το σπίτι είναι ___.", "μεγάλο", ["μεγάλο", "μεγάλος", "μεγάλη"], "Repaso de la semana 3: *το σπίτι* es neutro, y el adjetivo también: *μεγάλο*."),
+        # más práctica (4.6)
+        bl(7, ch(2, "Elegí la forma correcta.", "___ φαρμακείο εδώ κοντά;", "Υπάρχει", ["Υπάρχει", "Είναι", "Είσαι"], "«¿Hay…?» → *υπάρχει*.")),
     ],
 }
