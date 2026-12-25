@@ -13,7 +13,7 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
   escrito alcanza para seguir de a poco.
 
-## La 4.7, en la rama `claude/coherencia-reglas`, sin publicar
+## La 4.7, publicada (PR 111)
 
 Las 208 semanas jugadas por un jugador automático que toca la pantalla (lecciones, palabras, rondas, duelo, lectura, Dominala), se equivoca una de cada tres
 veces, corta una ronda por la mitad y la retoma. Lo que encontró y lo que pidió el dueño:
