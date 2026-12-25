@@ -351,7 +351,7 @@ tr(18, ACC, "No vi a nadie.",
    ["Non ho visto nessuno"],
    ACCN + " Y la doble negación es obligatoria: *non ho visto nessuno*.")
 fx(18, ACC, "a_personale", "Aspetto a mia sorella alla stazione.", "a mia sorella", "mia sorella",
-   ACCN + " *Aspettare* es transitivo: *aspetto mia sorella*.")
+   ACCN + " *Aspettare* va directo, sin «a»: *aspetto mia sorella*.")
 
 tr(27, ACC, "Saludé a sus padres.",
    ["Ho salutato i suoi genitori", "Ho salutato i loro genitori"],

@@ -195,7 +195,7 @@ ITEMS = [
     cz(36, T2, "«Se eu ___ (estar) aí, iria a pé até o Arpoador ver o pôr do sol.»",
        "estivesse", "Condicional irreal del presente: se + subjuntivo imperfeito (estivesse) + futuro do pretérito (iria)."),
     cz(37, T2, "Bia leu as cartas sentada no chão, ___ (esquecer) o calor e a hora.",
-       "esquecendo", "Gerundio modal: cómo leyó. «Esquecer» transitivo (esquecer o calor) o pronominal con «de» (esquecendo-se do calor)."),
+       "esquecendo", "Dice cómo leyó: *esquecendo*. Se puede decir *esquecer o calor* o *esquecer-se do calor*."),
     cz(38, T2, "Soube depois que o avô só pôde voltar ___ Brasil com a Lei da Anistia, em 1979.",
        "ao", "«Voltar a» + «o Brasil» = ao Brasil. Brasil lleva artículo (o Brasil); Portugal, no (voltar a Portugal)."),
     cz(39, T2, "A mãe lhe contou que ele chorara ___ ver o Pão de Açúcar da janela do avião.",

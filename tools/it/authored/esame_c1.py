@@ -176,7 +176,7 @@ ITEMS = [
     cz(42, T2, "Elena rimase a lungo seduta, ___ (pensare) a quella vita che non era stata vissuta.",
        "pensando", "Gerundio simple: acción simultánea a la principal. Sin preposición (no ✗a pensando)."),
     cz(43, T2, "Chissà che cosa ___ (succedere) se la nonna avesse risposto.",
-       "sarebbe successo", "Apódosis irreal en el pasado: condizionale passato. «Succedere» va con essere: sarebbe successo."),
+       "sarebbe successo", "Es lo que habría pasado si…, y ya no puede pasar: condizionale passato. «Succedere» va con essere: sarebbe successo."),
     cz(44, T2, "Uscì di casa che era già buio e ___ (dirigersi) verso l'unico bar del paese.",
        "si diresse", "Passato remoto irregular de dirigere: diressi, dirigesti, diresse. Reflexivo: si diresse."),
     cz(45, T2, "Il barista, un uomo anziano, la guardò ___ dire nulla.",

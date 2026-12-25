@@ -822,7 +822,7 @@
     "stem": "¡Divertite! / ¡Diviértanse! (divertirsi) → tu: ___ · voi: ___",
     "answer": "divertiti | divertitevi",
     "alt": [],
-    "note": "Reflexivo con pronombre enclítico: divèrtiti, divertìtevi."
+    "note": "El pronombre va pegado al final y la fuerza no se mueve: divèrtiti, divertìtevi."
    }
   ]
  },
@@ -3402,7 +3402,7 @@
     "stem": "Il tetto ___ riparato. (tiene que ser)",
     "answer": "va",
     "alt": [],
-    "note": "*andare* + participio = «tiene que ser»: *va riparato*. Solo con verbos transitivos."
+    "note": "*andare* + participio = «tiene que ser»: *va riparato*. Solo con verbos que llevan una cosa detrás, como *riparare qualcosa*."
    },
    {
     "label": "b",
@@ -3718,7 +3718,7 @@
     ],
     "answer": "lo",
     "alt": [],
-    "note": "Dormire es intransitivo: pronombre directo."
+    "note": "«Dormir» no lleva ninguna cosa detrás, así que Andrea va directo: *lo*."
    },
    {
     "label": "e",
@@ -4088,7 +4088,7 @@
     "stem": "___ tornare presto la sera. (Hacelos…)",
     "answer": "Falli",
     "alt": [],
-    "note": "Tornare es intransitivo: pronombre directo li."
+    "note": "«Volver» no lleva ninguna cosa detrás, así que a quienes hacés volver va directo: *li*."
    },
    {
     "label": "d",
@@ -4108,7 +4108,7 @@
     "alt": [
      "Falla"
     ],
-    "note": "Lasciare + intransitivo: pronombre directo la."
+    "note": "«Salir» no lleva ninguna cosa detrás, así que a quien dejás va directo: *la*."
    },
    {
     "label": "f",
@@ -4150,7 +4150,7 @@
      "la polizia non l'ha lasciato passare",
      "la polizia non lo ha lasciato passare"
     ],
-    "note": "Fare/lasciare + infinitivo con pronombre directo (passare es intransitivo)."
+    "note": "«Pasar» no lleva ninguna cosa detrás, así que a quien no dejan va directo: *l'* (*lo*)."
    },
    {
     "label": "c",

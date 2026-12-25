@@ -308,8 +308,8 @@ rb(44, "Tornando a casa",
    "___ (tornare) a casa dal lavoro, Silvia ha incontrato una vecchia amica. ___ (finire) la cena, hanno "
    "camminato lungo il fiume. ___ (arrivare) al ponte, si sono fermate a guardare le luci.",
    [["Tornando"], ["Finita"], ["Arrivate"]],
-   "Gerundio para lo que pasa mientras (*tornando*); participio absoluto para lo ya terminado. Con "
-   "transitivo concuerda con el objeto (*finita la cena*); con *essere*, con el sujeto (*arrivate*).",
+   "Gerundio para lo que pasa mientras (*tornando*); participio solo para lo ya terminado. "
+   "*Finita* concuerda con la cena, que es lo que se terminó; *arrivate*, con las que llegaron.",
    prompt="Racconto a buchi: es la lectura de la semana («%s»). Usá gerundio o participio, como el texto.",
    topic=T_GER)
 

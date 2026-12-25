@@ -466,7 +466,7 @@ tf(47, 4, "il cinquanta per cento degli studenti → la ___ degli studenti", "me
 tf(47, 5, "Oggi costa mille euro; cinque anni fa ne costava cinquecento. → Oggi costa il ___ di cinque anni fa.", "doppio",
    "*Il doppio* (el doble), *il triplo*.", prompt=_P47)
 tf(47, 6, "Il prezzo è passato da cento a trecento euro. → Il prezzo è ___.", "triplicato",
-   "*Raddoppiare, triplicare*: *è triplicato* (con *essere* cuando es intransitivo).", prompt=_P47)
+   "*Raddoppiare, triplicare*: *è triplicato* (con *essere*, porque el precio subió solo).", prompt=_P47)
 tf(47, 7, "gli anni dal 1900 al 1999 → il ___", "Novecento",
    "Los siglos del 1200 en adelante se nombran por la centena: *il Novecento* = el siglo XX.", alt=["novecento"], prompt=_P47)
 

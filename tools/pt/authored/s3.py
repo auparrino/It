@@ -1400,7 +1400,7 @@ trv(2, "La persona de la que te hablé es carioca.",
 
 fx(0, "A Bia namora com o Rafa desde o carnaval.", "namora com", "namora",
    "A Bia namora o Rafa desde o carnaval.", "regencia",
-   "En la norma escrita, namorar alguém (transitivo directo); al hablar, «namorar com» es muy común.")["prompt"] = "Texto formal. " + FX
+   "En la norma escrita, namorar alguém va sin *com*; al hablar, «namorar com» es muy común.")["prompt"] = "Texto formal. " + FX
 fx(0, "Prefiro mais praia do que montanha.", "mais praia do que", "praia a",
    "Prefiro praia a montanha.", "regencia",
    "preferir ya compara: preferir X a Y, sin «mais» ni «do que».")
@@ -1424,7 +1424,7 @@ gd(1, [["ir a Río", "ir ao Rio"], ["llegar a Salvador", "chegar a Salvador"], [
    prompt=_GP35)
 gd(1, [["ir a Río", "ir ao Rio"], ["llegar a Salvador", "chegar a Salvador"], ["volver a Recife", "voltar a Recife"]],
    "visitar a los abuelos → ___", "visitar os avós", "visitar aos avós",
-   "visitar es transitivo directo: visitar os avós. La «a» personal del español no se usa en portugués "
+   "*Visitar* va directo: visitar os avós. La «a» personal del español no se usa en portugués "
    "(salvo casos fijos como *amar a Deus*).",
    prompt=_GP35)
 

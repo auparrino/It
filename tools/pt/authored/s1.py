@@ -782,7 +782,7 @@ ty(W, 1, "Escribí la forma de «pôr» para «eu».", "eu ___", "ponho", "pôr 
 # ============================================================================
 W = 7
 ch(W, 0, "16 → ___", ["dezesseis", "dezessete", "sessenta"], "dezesseis",
-   "Los números 16, 17 y 19 se escriben con *dez-* + *e* + unidad (*dezesseis*, *dezessete*, *dezenove*): *dezesseis* lleva doble *s* para que suene [s] entre vocales. El 18 es *dezoito*, sin *e*. Nada de *dieci-* como en español.", prompt="¿Cómo se escribe el número?")
+   "Los números 16, 17 y 19 se escriben con *dez-* + *e* + unidad (*dezesseis*, *dezessete*, *dezenove*): *dezesseis* lleva doble *s* para que suene como nuestra s; con una sola, zumbaría. El 18 es *dezoito*, sin *e*. Nada de *dieci-* como en español.", prompt="¿Cómo se escribe el número?")
 ch(W, 0, "19 → ___", ["dezenove", "noventa", "dezoito"], "dezenove",
    "19 = dezenove: dez + e + nove.", prompt="¿Cómo se escribe el número?")
 ch(W, 0, "500 → ___", ["quinhentos", "cinquenta", "cinco mil"], "quinhentos",
@@ -818,8 +818,8 @@ cz(W, 0, "São ___ reais. (22)", "vinte e dois", "22 = vinte e dois: decena + e 
    prompt="Escribí el número en letras.")
 cz(W, 0, "Tem ___ pessoas. (21)", "vinte e uma", "Pessoas es femenino: vinte e uma pessoas.",
    prompt="Escribí el número en letras.")
-cz(W, 0, "O açaí custa ___ reais. (15)", "quinze", "15 es *quinze*, con *z* que suena [z] sonora. Los precios en reales: *custa quinze reais* (plural de *real*).", prompt="Escribí el número en letras.")
-cz(W, 0, "Moro no número ___. (300)", "trezentos", "300 es *trezentos*, con *z* (suena [z]), no *trescientos*. Las centenas concuerdan en género: *trezentas pessoas*.", prompt="Escribí el número en letras.")
+cz(W, 0, "O açaí custa ___ reais. (15)", "quinze", "15 es *quinze*, con *z*, que zumba como una abeja. Los precios en reales: *custa quinze reais* (plural de *real*).", prompt="Escribí el número en letras.")
+cz(W, 0, "Moro no número ___. (300)", "trezentos", "300 es *trezentos*, con *z*, que zumba, y no *trescientos*. Las centenas concuerdan en género: *trezentas pessoas*.", prompt="Escribí el número en letras.")
 cz(W, 0, "Quero ___ águas de coco. (2)", "duas", "Água es femenino: duas águas.", prompt="Escribí el número en letras.")
 cz(W, 1, "O carnaval é ___ fevereiro.", "em", "Los meses van con em, sin artículo: em fevereiro.")
 cz(W, 1, "Hoje é ___ 15 de março. (el día)", "dia", "Fechas: hoje é dia 15 de março.")
@@ -874,7 +874,7 @@ sc(W, 0, ["uma cerveja", "duas cervejas", "um chope", "dois chopes", "duzentas p
    "um/uma, dois/duas y las centenas (duzentos/duzentas).",
    "Como en español (un/una, doscientos/as), pero además dois/duas.")
 
-ty(W, 0, "Escribí 17 en letras.", "17 → ___", "dezessete", "Del 16 al 19, *dez-* se une a la unidad: *dezessete* (17), con doble *s* para que suene [s]. En español decimos «diecisiete».")
+ty(W, 0, "Escribí 17 en letras.", "17 → ___", "dezessete", "Del 16 al 19, *dez-* se une a la unidad: *dezessete* (17), con doble *s* para que suene como nuestra s. En castellano decimos «diecisiete».")
 ty(W, 0, "Escribí 700 en letras.", "700 → ___", "setecentos", "700 es *setecentos*: *sete* + *-centos* (en español, «setecientos», con *-cientos*).")
 
 # ============================================================================

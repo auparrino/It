@@ -1549,7 +1549,7 @@ cl(W, 0, "Sérgio Buarque ___ (sustentar, presente) que o brasileiro age pelo co
 cl(W, 0, "Schwarz ___ (apontar, perfeito) a contradição entre liberalismo e escravidão.", "apontou",
    "*Apontar* es «señalar» (una idea, un error): *apontou a contradição*. Es la tesis de «As ideias fora do lugar», de Roberto Schwarz.")
 cl(W, 0, "O estudo ___ (ressaltar, presente) a importância do saneamento.", "ressalta",
-   "*Ressaltar* es «destacar, subrayar»: *o estudo ressalta*. Se escribe con doble *s*, para el sonido [s] entre vocales.")
+   "*Ressaltar* es «destacar, subrayar»: *o estudo ressalta*. Se escribe con doble *s*, para que suene como nuestra s.")
 cl(W, 0, "A matéria faz referência ___ Constituição de 1988.", "à",
    "*Fazer referência a* + *a Constituição* lleva *crase*: *à Constituição*. «Hacer referencia a», con la misma preposición.")
 cl(W, 1, "De acordo ___ a pesquisa, 40% dos cariocas usam o transporte público.", "com",

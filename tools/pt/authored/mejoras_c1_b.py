@@ -207,7 +207,7 @@ tr(W, 0, "Encontramos al director en el seminario y lo invitamos a dar una charl
    _x(["Encontramos o diretor", "Nós encontramos o diretor"], " no seminário e ",
       ["o convidamos", "convidamo-lo"], " ", ["para dar", "a dar", "para fazer"], " uma palestra."),
    "Dos trampas: sin «a» personal (*encontramos o diretor*) y el objeto formal *o*, no *ele*: "
-   "*o convidamos*. Ojo: tras -s la forma enclítica es *convidamo-lo*.", prompt=TRF)
+   "*o convidamos*. Pegado atrás, el verbo pierde la *-s*: *convidamo-lo*.", prompt=TRF)
 tr(W, 1, "Le agradezco su respuesta y le enviaré los documentos el lunes.",
    _x(["Agradeço a sua resposta", "Agradeço sua resposta", "Agradeço-lhe a resposta",
        "Agradeço pela sua resposta", "Agradeço pela resposta"], " e ",

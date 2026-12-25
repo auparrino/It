@@ -30,8 +30,7 @@ ITEMS = [
          stem="Voglio dirtelo. / Te lo voglio dire.",
          options=["Las dos son correctas", "Solo «Voglio dirtelo»", "Solo «Te lo voglio dire»"],
          answer="Las dos son correctas",
-         note="Con modales el pronombre puede ir enclítico al infinitivo o "
-              "delante del verbo modal."),
+         note="Con *volere*, *potere* y *dovere* el pronombre va pegado al infinitivo (*dirtelo*) o delante de todo (*te lo voglio dire*)."),
 
     # --- ne ---
     dict(id="c1-ne-01", type="choice", topic="ne",

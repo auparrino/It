@@ -4,18 +4,21 @@ Regla de esta hoja: solo se anota como «leído» lo que se leyó entero, línea
 
 ## Preguntas de las lecciones
 
-| Idioma | Total | Leídas | Faltan |
-|---|---|---|---|
-| Italiano | 314 | 314 | 0 |
-| Portugués | 381 | 13 a 52 | 1 a 12 (94) |
-| Alemán | 935 | 935 | 0 |
-| Griego | 1.099 | 1.099 | 0 |
+Leídas todas: italiano 314, portugués 381, alemán 935, griego 1.099.
 
 ## Ejercicios de práctica
 
-| Idioma | Semanas leídas | Ejercicios leídos | Total |
-|---|---|---|---|
-| Alemán | 1 a 13 | 969 | 3.838 |
-| Griego | 1 a 13 | 750 | 2.771 |
-| Italiano | — | 0 | 6.184 |
-| Portugués | — | 0 | 3.809 |
+| Idioma | Semanas leídas | Leídos | Total | Sin leer |
+|---|---|---|---|---|
+| Italiano | 10 a 20 | 1.812 | 6.184 | 1 a 9 (parte) y 21 a 52, más el examen |
+| Alemán | 1 a 13 | 969 | 3.838 | 14 a 52 |
+| Griego | 1 a 13 | 750 | 2.771 | 14 a 52 |
+| Portugués | ninguna | 0 | 3.809 | todas |
+
+## Qué apareció leyendo
+
+- Italiano: tres consignas decían «*haben* o *sein*», que es alemán (un reemplazo automático mal hecho, publicado en la 5.1). Control nuevo: `tools/lib/test_consignas.js`.
+- Italiano y portugués: 102 correcciones empezaban por la regla general y dejaban para el final la razón de ese error (`tools/lib/propio_primero.py`).
+- Italiano y portugués: unas 60 correcciones con abreviaturas (OD, OI), símbolos de fonética o palabras de gramática sin explicar.
+- Alemán y griego, semanas 1 a 13: «tema del aoristo», «aumento», «antepenúltima», «sorda y sonora» y «auxiliar» se usaban sin presentarlas.
+- Ninguna respuesta equivocada en lo leído.
