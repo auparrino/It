@@ -369,6 +369,18 @@ def main():
         wk["vocab"] = [] if wk["boss"] else [list(v[:4]) + [""] * (4 - len(v[:4])) for v in vocab.get(wk["week"], [])]
         if not wk["boss"] and not wk["vocab"]:
             problems.append("semana %d: sin palabras de la semana" % wk["week"])
+    # «Más palabras»: el segundo juego de la semana, para reconocer (vocab/mais.py)
+    import rasgos_banco
+    from vocab.mais import MAIS
+    given = {v[0].lower() for wk in weeks for v in wk["vocab"]}
+    for wk in weeks:
+        for v in MAIS.get(wk["week"], []):
+            if v[0].lower() in given:
+                raise SystemExit("vocab/mais.py repite una palabra de la semana: %s" % v[0])
+            if rasgos_banco.grammar(v[2]) > wk["week"]:
+                raise SystemExit("semana %d: el ejemplo de «%s» (vocab/mais.py) usa gramática posterior: %s" % (wk["week"], v[0], v[2]))
+        if wk["week"] in MAIS:
+            wk["mas"] = [list(v) for v in MAIS[wk["week"]]]
 
     course = {
         "title": "Rumo C1",

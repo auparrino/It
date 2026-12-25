@@ -376,7 +376,7 @@ cl(W, "(Portugal) Se tu ___ (vir) a Lisboa, vamos tomar um café.", "vieres",
    "En Portugal *tu* es lo normal, y el futuro do subjuntivo agrega *-es*: *se tu vieres* "
    "(*vieram → vier + -es*). En Brasil: *se você vier*.")
 tr(W, "Cuando vengas a Recife, te llevo a Olinda.",
-   _combo(["Quando você vier ", "Quando vier "], ["a Recife", "para Recife", "pra Recife"], ", ",
+   _combo(["Quando você vier ", "Quando vier "], ["a Recife", "ao Recife", "para Recife", "pra Recife"], ", ",
           ["eu te levo", "te levo", "levo você", "eu levo você", "vou te levar", "eu vou te levar"],
           [" a Olinda", " para Olinda", " pra Olinda"]),
    "«Cuando vengas» → *quando você vier* (*vieram → vier*). «Quando você venha» es el calco y "

@@ -103,7 +103,7 @@ EQUIV = {
     "¿Dónde están las llaves?": _x("Cadê ", ["minhas chaves", "as minhas chaves"]),
     "No hay problema.": ["Não tem problema não", "Sem problemas"],
     "Hay un bar buenísimo en la esquina.": ["Tem um barzinho ótimo na esquina", "Tem um barzinho muito bom na esquina"],
-    "Estoy cansado, ¿viste?": ["Tô cansado, sabe", "Estou cansado, sabe"],
+    "Estoy cansado, ¿viste?": ["Tô cansado, sabe", "Estou cansado, sabe", "Tô cansado, viu", "Estou cansado, viu"],
     # --- 40 a 52
     "La reunión se realizó en el Palácio Tiradentes.": ["A reunião aconteceu no Palácio Tiradentes", "A reunião ocorreu no Palácio Tiradentes", "A reunião foi no Palácio Tiradentes"],
     "El aumento de los precios preocupa al gobierno.": ["A alta dos preços preocupa o governo", "A alta de preços preocupa o governo"],

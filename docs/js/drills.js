@@ -651,7 +651,8 @@
     for (var i = 0; i < out.length; i++) {
       var it = out[i];
       if (!it || it.src !== "vocab" || cards[it.id] || done[it.id]) continue;
-      var v = VOC && VOC[it.word || (it.type === "choice" ? it.stem : it.answer)];
+      // by its id: inside its example the answer is only what goes in («fracasso» of «o fracasso»), and the card was skipped
+      var v = VOC && (VOC[String(it.id).slice(2)] || VOC[it.word || (it.type === "choice" ? it.stem : it.answer)]);
       if (!v) continue;
       done[it.id] = 1;
       var at = Math.max(ult + 1, i - 2, 0);      // after the card before it: they are met in order

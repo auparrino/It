@@ -204,7 +204,9 @@
     legal: 1, apelido: 1, sobrenome: 1, cadeira: 2, borracha: 2, copo: 2, garrafa: 2,
     "calçada": 3, "prédio": 3, esquisito: 4, chato: 4, roxo: 4, "engraçado": 4,
     acordar: 5, "escritório": 5, oficina: 5, balada: 6, ingresso: 6, "sítio": 8,
-    pegar: 9, carteira: 10, mala: 11
+    pegar: 9, carteira: 10, mala: 11,
+    // los que tira el inglés, desde la semana que los enseña
+    "atualmente": 27, "eventualmente": 27, "pretender": 28, "assumir": 29, "o resumo": 29, "a data": 7, "o lanche": 18, "o costume": 23, "bravo": 38, "a livraria": 32, "a decepção": 30, "o parente": 45
   };
 
   // [portugués, lo que significa de verdad, la trampa que parece, nota]
@@ -313,7 +315,20 @@
     ["bilhete", "nota, mensaje escrito", "billete (dinero)", "El billete = *nota* o *cédula*."],
     ["legal", "copado, buena onda", "legal (según la ley)", "*Que legal!* = ¡qué bueno! También significa «legal»."],
     ["prédio", "edificio", "predio (terreno)", "El terreno = *terreno*, *lote*. *Um prédio de dez andares* = un edificio de diez pisos."],
-    ["balada", "boliche, salida nocturna", "balada (canción)", "*Ir para a balada* = salir a bailar. La canción lenta = *balada* también, pero en la noche (nació en São Paulo y hoy se dice en todo Brasil) es el boliche."]
+    ["balada", "boliche, salida nocturna", "balada (canción)", "*Ir para a balada* = salir a bailar. La canción lenta = *balada* también, pero en la noche (nació en São Paulo y hoy se dice en todo Brasil) es el boliche."],
+    // los que tira el inglés (para quien ya lo sabe)
+    ["atualmente", "actualmente, hoy", "en realidad (en inglés, actually)", "En realidad = *na verdade*."],
+    ["eventualmente", "de vez en cuando; dado el caso", "al final (en inglés, eventually)", "Al final = *no fim*."],
+    ["pretender", "tener intención de", "fingir (en inglés, pretend)", "*Pretendo ir* = pienso ir. Fingir es *fingir*."],
+    ["assumir", "hacerse cargo de", "suponer (en inglés, assume)", "Suponer = *supor*."],
+    ["o resumo", "el resumen", "el currículum (en inglés, résumé)", "El currículum es *o currículo*."],
+    ["a data", "la fecha", "los datos (en inglés, data)", "Los datos = *os dados*."],
+    ["o lanche", "el sándwich, la merienda", "el almuerzo (en inglés, lunch)", "El almuerzo = *o almoço*."],
+    ["o costume", "la costumbre", "el disfraz (en inglés, costume)", "El disfraz = *a fantasia*."],
+    ["bravo", "enojado", "valiente (en inglés, brave)", "Valiente = *corajoso*."],
+    ["a livraria", "la librería (libros)", "la biblioteca (en inglés, library)", "La biblioteca = *a biblioteca*. La de útiles, *a papelaria*."],
+    ["a decepção", "la decepción", "el engaño (en inglés, deception)", "El engaño = *o engano*, *a mentira*."],
+    ["o parente", "el pariente", "el padre o la madre (en inglés, parent)", "Los padres = *os pais*."]
   ];
 
   /* ------------------------------------------------------------- capire */

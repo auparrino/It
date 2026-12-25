@@ -624,6 +624,9 @@
       clave: "*Tentar* lleva un verbo pegado, *tentei **abrir***; *experimentar*, casi siempre una cosa, *experimentei **o bolo***. Y *provar que* es demostrar, como un abogado." },
 
     // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "ahora-en-realidad-al-final", es: ["en realidad", "actualmente", "al final"], week: 35, b: { "35.7": "Si sabés inglés" }, d: [], pide: "¿Pasa ahora, corrijo algo, es cada tanto o es cómo terminó?",
+      g: [["atualmente", "ahora", "=**hoy** vive en Recife"], ["na verdade", "corrijo", "=parece fácil, pero **en serio** es difícil"], ["eventualmente", "cada tanto", "=**de vez en cuando** lo veo"], ["no fim", "cómo terminó", "=**después de todo eso** dijo que sí"]],
+      clave: "*Atualmente* es nuestro «actualmente», y punto. El que engaña es el inglés: *actually* corrige, y eso es *na verdade*, «la verdad»; *eventually* cuenta el final, y eso es *no fim*." },
     { id: "sabes-donde-esta", es: ["buscar", "pasar a buscar"], week: 21, b: { "21.7": "Llevar, traer" }, d: ["buscarprocurar"], pide: "¿Sabés dónde está, o no aparece?",
       g: [["buscar", "sabés: vas y volvés con eso", "=te **paso a buscar**"], ["procurar", "no aparece, o no sabés cuál", "=**busco** mis llaves"]],
       clave: "*Buscar* es nuestro «**ir a** buscar»: a los chicos a la escuela, el pan. *Procurar* es dar vuelta la casa: las llaves, trabajo, departamento." },

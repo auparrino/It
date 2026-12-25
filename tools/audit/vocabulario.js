@@ -1,8 +1,8 @@
 /*
  * ¿Hasta dónde llega el vocabulario que enseña el camino?
  *
- *   node tools/audit/vocabulario.js            italiano: cuántas de las más usadas, semana por semana
- *   node tools/audit/vocabulario.js faltan 60  las más usadas que nadie enseña y no se adivinan
+ *   node tools/audit/vocabulario.js it            cuántas de las más usadas, semana por semana (it, pt)
+ *   node tools/audit/vocabulario.js it faltan 60  las más usadas que nadie enseña y no se adivinan
  *
  * «Enseñada»: está en las palabras de la semana (vocab, mas) o en un ejemplo
  * o una tabla de la lección.  «Se adivina»: su traducción (bank.json) es casi
@@ -11,10 +11,11 @@
  */
 "use strict";
 var path = require("path"), P = require(path.join(__dirname, "..", "lib", "pack.js"));
-var x = P("it"), course = P.data("it", "course.json"), bank = P.data("it", "bank.json"), fr = P.data("it", "frequenza.json");
+var IDIOMA = process.argv[2] || "it";
+var x = P(IDIOMA), course = P.data(IDIOMA, "course.json"), bank = P.data(IDIOMA, "bank.json"), fr = P.data(IDIOMA, "frequenza.json");
 var FORM = fr.forme, L = fr.lemmi, stop = {}, week = {}, glosa = {};
 (x.FREQ_DATA.STOP || []).forEach(function (w) { stop[w] = 1; });
-// lo que no es italiano o es ruido de las listas de subtítulos
+// lo que no es del idioma o es ruido de las listas de subtítulos
 var RUIDO = /^(ale|the|dellare|questare|quere|nellare|agliare|quare|sarare|neo|and|you|new|usa|max|don|jack|gay|one|big|tom|man|york|john|sam|san|ing|ted|bob|che|usare|fai|vero|perca|qualcun|tesoro|dollaro)$/;
 
 function put(s, w) {
@@ -33,7 +34,7 @@ bank.nouns.forEach(function (n) { glosa[n[0]] = n[3]; }); bank.verbs.forEach(fun
 bank.adjectives.forEach(function (n) { glosa[n[0]] = n[4]; }); bank.words.forEach(function (n) { glosa[n[0]] = n[1]; });
 
 function raiz(s) {
-  return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/zione$/, "cion").replace(/ggio$/, "je").replace(/ta$/, "dad")
+  return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/zione$|cao$/, "cion").replace(/coes$/, "ciones").replace(/ggio$|gem$/, "je").replace(/(.)ta$/, IDIOMA === "it" ? "$1dad" : "$1ta").replace(/dade$/, "dad").replace(/vel$/, "ble").replace(/lh/g, "ll").replace(/nh/g, "n")
     .replace(/(.)\1/g, "$1").replace(/[eoa]$/, "").replace(/ph/g, "f").replace(/qu|z|ch/g, "c").replace(/v/g, "b");
 }
 function lejos(a, b) {
@@ -48,11 +49,11 @@ function seAdivina(w) {
     return a.length > 2 && lejos(a, b) <= Math.max(1, Math.floor(a.length / 5));
   });
 }
-var orden = Object.keys(L).filter(function (l) { return !stop[l] && !RUIDO.test(l) && /^[a-zà-ù]{3,}$/.test(l); })
+var orden = Object.keys(L).filter(function (l) { return !stop[l] && !RUIDO.test(l) && /^[a-zà-ÿ-]{3,}$/.test(l); })
   .sort(function (a, b) { return L[b][0] + L[b][1] - L[a][0] - L[a][1]; });
 
-if (process.argv[2] === "faltan") {
-  console.log(orden.slice(0, 5000).filter(function (l) { return !week[l] && !seAdivina(l); }).slice(0, +process.argv[3] || 100).join(" "));
+if (process.argv[3] === "faltan") {
+  console.log(orden.slice(0, 5000).filter(function (l) { return !week[l] && !seAdivina(l); }).slice(0, +process.argv[4] || 100).join(" "));
 } else {
   console.log("de las más usadas: enseñadas (con las que se adivinan)");
   [13, 26, 39, 52].forEach(function (W) {
