@@ -31,166 +31,54 @@ EXTRA_BLOCKS = {
   "warn": "«**Te** extraño» no empieza con *ti*. El que lo siente soy yo: *mi manchi*."},
     ],
     38: [
-        {
-         "h": "A quanto pare, se non sbaglio: los incisos",
-         "r": "Un inciso va **entre comas** y dice qué tan seguro estás, o cómo lo decís. Si lo sacás, la oración sigue entera: *Il museo, a quanto pare, è chiuso.*",
-         "table": {
-          "head": [
-           "Italiano",
-           "Castellano",
-           "Ejemplo"
-          ],
-          "rows": [
-           [
-            "a quanto pare",
-            "por lo que parece",
-            "A quanto pare, hanno vinto."
-           ],
-           [
-            "se non sbaglio",
-            "si no me equivoco",
-            "Se non sbaglio, è sabato."
-           ],
-           [
-            "a dire il vero",
-            "a decir verdad",
-            "A dire il vero, non lo so."
-           ],
-           [
-            "per così dire",
-            "por así decir",
-            "È un artista, per così dire."
-           ],
-           [
-            "tra l'altro",
-            "entre otras cosas, además",
-            "Tra l'altro, costa poco."
-           ],
-           [
-            "guarda caso",
-            "qué casualidad",
-            "Guarda caso, era malato."
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "Il museo, *a quanto pare*, è chiuso.",
-           "El museo, por lo que parece, está cerrado."
-          ],
-          [
-           "*Se non sbaglio*, ci siamo già visti.",
-           "Si no me equivoco, ya nos vimos."
-          ],
-          [
-           "*A dire il vero*, il film mi ha annoiato.",
-           "A decir verdad, la película me aburrió."
-          ],
-          [
-           "E quel giorno, *guarda caso*, era malato!",
-           "Y ese día, qué casualidad, ¡estaba enfermo!"
-          ]
-         ],
-         "warn": "*A quanto pare* es un inciso: no lleva *che* ni congiuntivo, *a quanto pare **è** chiuso*. En *pare che **sia** chiuso* sí, porque de *pare che* cuelga todo.",
-         "q": [
-          {
-           "prompt": "«Por lo que parece, está cerrado.»",
-           "answer": "A quanto pare è chiuso.",
-           "options": [
-            "A quanto pare è chiuso.",
-            "A quanto pare che sia chiuso.",
-            "A quanto pare sia chiuso."
-           ],
-           "why": "El inciso no cambia nada de lo que sigue: indicativo."
-          },
-          {
-           "prompt": "«Si no me equivoco, es el sábado.»",
-           "answer": "Se non sbaglio, è sabato.",
-           "options": [
-            "Se non sbaglio, è sabato.",
-            "Per così dire, è sabato.",
-            "Guarda caso, è sabato."
-           ],
-           "why": "*Sbagliare* es equivocarse, y acá va sin «me»."
-          }
-         ]
-        },
+        {"h": "A quanto pare, se non sbaglio",
+  "q": [{"prompt": "«Por lo que parece, está cerrado.»",
+    "answer": "A quanto pare è chiuso.",
+    "options": ["A quanto pare è chiuso.", "A quanto pare che sia chiuso.", "A quanto pare sia chiuso."],
+    "why": "El inciso no cambia nada de lo que sigue: indicativo."},
+   {"prompt": "«Si no me equivoco, es el sábado.»",
+    "answer": "Se non sbaglio, è sabato.",
+    "options": ["Se non sbaglio, è sabato.", "Per così dire, è sabato.", "Guarda caso, è sabato."],
+    "why": "*Sbagliare* es equivocarse, y acá va sin «me»."}],
+  "r": ("Son frases cortas entre comas que dicen cuánto respondés por lo que decís: *il museo, "
+   "**a quanto pare**, è chiuso*, por lo que parece; ***se non sbaglio**, ci siamo già "
+   "visti*, si no me equivoco."),
+  "p": ["Si las sacás, la frase queda entera. Por eso el verbo no cambia: *a quanto pare **è** chiuso*."],
+  "table": {"head": ["Italiano", "Castellano", "Ejemplo"],
+   "rows": [["a quanto pare", "por lo que parece", "A quanto pare, hanno vinto."],
+    ["se non sbaglio", "si no me equivoco", "Se non sbaglio, è sabato."],
+    ["a dire il vero", "a decir verdad", "A dire il vero, non lo so."],
+    ["per così dire", "por así decir", "È un artista, per così dire."],
+    ["tra l'altro", "entre otras cosas, además", "Tra l'altro, costa poco."],
+    ["guarda caso", "qué casualidad", "Guarda caso, era malato."]]},
+  "ex": [["Il museo, *a quanto pare*, è chiuso.", "El museo, por lo que parece, está cerrado."],
+   ["*Se non sbaglio*, ci siamo già visti.", "Si no me equivoco, ya nos vimos."],
+   ["*A dire il vero*, il film mi ha annoiato.", "A decir verdad, la película me aburrió."],
+   ["E quel giorno, *guarda caso*, era malato!", "Y ese día, qué casualidad, ¡estaba enfermo!"]],
+  "warn": "*Pare che* es otra cosa. Ahí hay un *che*, y sí cambia: *pare che **sia** chiuso*."},
     ],
     43: [
-        {
-         "h": "En vez de: invece di, anziché, piuttosto che",
-         "r": "«En vez de» es *invece di* + infinitivo; por escrito, *anziché*. *Piuttosto che* es «**antes que**»: con tal de no hacer una cosa, hacés otra.",
-         "table": {
-          "head": [
-           "Italiano",
-           "Castellano",
-           "Ejemplo"
-          ],
-          "rows": [
-           [
-            "invece di",
-            "en vez de",
-            "Invece di uscire, studia."
-           ],
-           [
-            "anziché",
-            "en vez de (escrito)",
-            "Ha scelto il treno anziché l'aereo."
-           ],
-           [
-            "piuttosto che",
-            "antes que",
-            "Piuttosto che mentire, sto zitto."
-           ],
-           [
-            "al posto di",
-            "en el lugar de",
-            "Al posto tuo, accetterei."
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "*Invece di* lamentarti, fai qualcosa!",
-           "En vez de quejarte, ¡hacé algo!"
-          ],
-          [
-           "Ha preso il treno *anziché* l'aereo.",
-           "Tomó el tren en vez del avión."
-          ],
-          [
-           "*Piuttosto che* chiedergli un favore, vado a piedi.",
-           "Antes que pedirle un favor, voy caminando."
-          ],
-          [
-           "*Al posto tuo* non direi niente.",
-           "En tu lugar no diría nada."
-          ]
-         ],
-         "warn": "En la tele vas a oír *il mare piuttosto che la montagna* por «el mar **o** la montaña». Entendelo, pero no lo uses: se lee «antes que».",
-         "q": [
-          {
-           "prompt": "«En vez de salir, me quedé.»",
-           "answer": "Invece di uscire, sono rimasto.",
-           "options": [
-            "Invece di uscire, sono rimasto.",
-            "Invece uscire, sono rimasto.",
-            "Al posto uscire, sono rimasto."
-           ],
-           "why": "*Invece* pide su *di*. Solo, *invece* es «en cambio»."
-          },
-          {
-           "prompt": "«Antes que mentir, me callo.»",
-           "answer": "Piuttosto che mentire, sto zitto.",
-           "options": [
-            "Piuttosto che mentire, sto zitto.",
-            "Prima che mentire, sto zitto.",
-            "Al posto mentire, sto zitto."
-           ],
-           "why": "No es de tiempo: elegís una cosa para no hacer la otra."
-          }
-         ]
-        },
+        {"h": "Invece di, anziché, piuttosto che: en vez de",
+  "q": [{"prompt": "«En vez de salir, me quedé.»",
+    "answer": "Invece di uscire, sono rimasto.",
+    "options": ["Invece di uscire, sono rimasto.", "Invece uscire, sono rimasto.", "Al posto uscire, sono rimasto."],
+    "why": "*Invece* pide su *di*. Solo, *invece* es «en cambio»."},
+   {"prompt": "«Antes que mentir, me callo.»",
+    "answer": "Piuttosto che mentire, sto zitto.",
+    "options": ["Piuttosto che mentire, sto zitto.", "Prima che mentire, sto zitto.", "Al posto mentire, sto zitto."],
+    "why": "No es de tiempo: elegís una cosa para no hacer la otra."}],
+  "r": ("«En vez de» es *invece di*: *invece di lamentarti, fai qualcosa!* *Anziché* dice lo "
+   "mismo, más escrito. *Piuttosto che* es más fuerte, «antes que»: *piuttosto che "
+   "chiedergli un favore, vado a piedi*."),
+  "table": {"head": ["Italiano", "Castellano", "Ejemplo"],
+   "rows": [["invece di", "en vez de", "Invece di uscire, studia."],
+    ["anziché", "en vez de (escrito)", "Ha scelto il treno anziché l'aereo."],
+    ["piuttosto che", "antes que", "Piuttosto che mentire, sto zitto."],
+    ["al posto di", "en el lugar de", "Al posto tuo, accetterei."]]},
+  "ex": [["*Invece di* lamentarti, fai qualcosa!", "En vez de quejarte, ¡hacé algo!"],
+   ["Ha preso il treno *anziché* l'aereo.", "Tomó el tren en vez del avión."],
+   ["*Piuttosto che* chiedergli un favore, vado a piedi.", "Antes que pedirle un favor, voy caminando."],
+   ["*Al posto tuo* non direi niente.", "En tu lugar no diría nada."]]},
     ],
     46: [
         {

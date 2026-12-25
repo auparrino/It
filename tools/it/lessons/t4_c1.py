@@ -24,44 +24,37 @@ _H = ["Forma", "Ejemplo", "Registro"]
 
 EXTRA_BLOCKS = {
     42: [
-        {"h": "Latinismos del registro formal",
-         "r": "El italiano formal usa latinismos **invariables**. Algunos los conocés del castellano (*ad hoc*, "
-              "*in extremis*, *a priori*); otros no: *una tantum*, *pro capite*.",
-         "table": {"head": ["Latinismo", "Castellano", "Ejemplo"],
-                   "rows": [["una tantum", "por única vez", "un contributo una tantum"],
-                            ["ad hoc", "hecho para eso", "una commissione ad hoc"],
-                            ["pro capite", "por persona, per cápita", "il reddito pro capite"],
-                            ["de facto", "de hecho", "un divieto de facto"],
-                            ["sui generis", "muy particular, único", "un museo sui generis"],
-                            ["in extremis", "a último momento", "salvarsi in extremis"],
-                            ["a priori", "de antemano", "escludere a priori"]]},
-         "ex": [["Il Comune darà un bonus *una tantum* alle famiglie.",
-                 "La municipalidad va a dar un bono por única vez a las familias."],
-                ["La squadra si è salvata *in extremis*.", "El equipo se salvó a último momento."],
-                ["È un artista *sui generis*.", "Es un artista muy particular."],
-                ["Non possiamo escludere *a priori* questa ipotesi.", "No podemos descartar de antemano esta hipótesis."]],
-         "warn": "No llevan plural: *due contributi una tantum*, *commissioni ad hoc*. *De facto* y *di fatto* "
-                 "valen los dos; *di fatto* es más común."},
+        {"h": "Una tantum, ad hoc, a priori",
+  "r": ("Algunos los usamos igual, *ad hoc*, *a priori*. Dos no: *una tantum* es «por única vez» "
+   "y *pro capite*, «por cabeza». No cambian en plural."),
+  "table": {"head": ["Latinismo", "Castellano", "Ejemplo"],
+   "rows": [["una tantum", "por única vez", "un contributo una tantum"],
+    ["ad hoc", "hecho para eso", "una commissione ad hoc"],
+    ["pro capite", "por persona, per cápita", "il reddito pro capite"],
+    ["de facto", "de hecho", "un divieto de facto"],
+    ["sui generis", "muy particular, único", "un museo sui generis"],
+    ["in extremis", "a último momento", "salvarsi in extremis"],
+    ["a priori", "de antemano", "escludere a priori"]]},
+  "ex": [["Il Comune darà un bonus *una tantum* alle famiglie.",
+    "La municipalidad va a dar un bono por única vez a las familias."],
+   ["La squadra si è salvata *in extremis*.", "El equipo se salvó a último momento."],
+   ["È un artista *sui generis*.", "Es un artista muy particular."],
+   ["Non possiamo escludere *a priori* questa ipotesi.", "No podemos descartar de antemano esta hipótesis."]]},
     ],
     44: [
-        {"h": "Gerundio con sujeto propio y participio presente",
-         "r": "Si el gerundio tiene **su propio** sujeto, lo nombra después: *essendo il treno in ritardo*. "
-              "Es de la prensa y del registro formal.",
-         "ex": [["*Permanendo il maltempo*, le scuole resteranno chiuse.",
-                 "Como sigue el mal tiempo, las escuelas van a seguir cerradas."],
-                ["*Essendo il treno* in ritardo, abbiamo preso un taxi.",
-                 "Como el tren venía con retraso, tomamos un taxi."],
-                ["I cittadini *residenti* all'estero votano per posta.",
-                 "Los ciudadanos que residen en el exterior votan por correo."],
-                ["Gli studenti *provenienti* da altre città pagano meno.",
-                 "Los estudiantes que vienen de otras ciudades pagan menos."]],
-         "warn": "Sin sujeto propio, el gerundio toma el de la principal: en «uscendo di casa, ha cominciato a "
-                 "piovere» no queda claro quién salía. Va *mentre uscivo*.",
-         "tip": "El participio presente con valor de verbo (*residenti*, *provenienti*, *aventi diritto*) es "
-                "de avisos y reglamentos; hablando, relativa: *che vengono da*.",
-         "more": ["En los diarios vas a leer gerundios «sospesi», con un sujeto distinto del de la principal "
-                  "y sin nombrarlo (*Andando in stampa, il governo ha deciso…*). Se toleran en una crónica "
-                  "apurada, pero en tu examen cuentan como error: nombrá el sujeto o usá *mentre*, *dopo che*."]},
+        {"h": "Essendo il treno in ritardo: en los diarios",
+  "r": ("En los textos formales, el que hace la primera cosa puede ser otro, y entonces se lo "
+   "nombra detrás: ***essendo il treno** in ritardo, abbiamo preso un taxi*, como el tren "
+   "venía con retraso."),
+  "ex": [["*Permanendo il maltempo*, le scuole resteranno chiuse.",
+    "Como sigue el mal tiempo, las escuelas van a seguir cerradas."],
+   ["*Essendo il treno* in ritardo, abbiamo preso un taxi.", "Como el tren venía con retraso, tomamos un taxi."],
+   ["I cittadini *residenti* all'estero votano per posta.", "Los ciudadanos que residen en el exterior votan por correo."],
+   ["Gli studenti *provenienti* da altre città pagano meno.", "Los estudiantes que vienen de otras ciudades pagan menos."]],
+  "more": [("En los diarios vas a leer gerundios «sospesi», con un sujeto distinto del de la "
+    "principal y sin nombrarlo (*Andando in stampa, il governo ha deciso…*). Se toleran en "
+    "una crónica apurada, pero en tu examen cuentan como error: nombrá el sujeto o usá "
+    "*mentre*, *dopo che*.")]},
     ],
     45: [
         {"h": "Suponer con el futuro, también en negativo",

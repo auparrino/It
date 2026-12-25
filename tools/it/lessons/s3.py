@@ -1330,109 +1330,135 @@ LESSONS = {
 ]},
 
 38: {
-"intro": "Vas a pasar cualquier frase al discurso indirecto, integrando "
-         "concordancia de tiempos, condizionale passato, congiuntivo y "
-         "pronombres.",
+"intro": ("«Dijo que estaba cansado», «me preguntó si venía»: contar lo que dijo otro. Funciona "
+   "como en castellano, con el verbo que se corre un paso hacia atrás. Ya tenés todas las "
+   "formas; esta semana las juntás."),
 "blocks": [
- {"h": "Los desplazamientos de tiempo",
-  "r": "Si el verbo de decir está **en pasado**, todo baja un escalón.",
-  "ex": [["«Sono stanco» → Disse che *era* stanco.", "Dijo que estaba cansado."],
-         ["«Ho finito» → Disse che *aveva finito*.", "Dijo que había terminado."],
-         ["«Verrò» → Disse che *sarebbe venuto*.", "Dijo que vendría."],
-         ["«Vieni!» → Mi disse *di venire*.", "Me dijo que fuera."]],
+ {"h": "Disse che era stanco: el verbo se corre",
+  "r": ("Al contar lo que dijo otro, si «dijo» está en pasado, lo demás da un paso atrás: "
+   "*«**Sono** stanco»*, *disse che **era** stanco*; *«**Ho finito**»*, *disse che **aveva "
+   "finito***."),
+  "p": [("En castellano hacemos lo mismo, «estoy», «dijo que estaba». La única que cambia es el "
+    "futuro: *«**Verrò**»*, *disse che **sarebbe venuto***."),
+   "Las órdenes se cuentan con *di*: *«Vieni!»*, *mi disse **di venire***."],
   "table": {"head": ["Discurso directo", "Discurso indirecto", "Ejemplo"],
-            "rows": [["presente", "imperfetto", "«Sono stanco» → disse che era stanco"],
-                     ["passato prossimo / remoto", "trapassato prossimo", "«Ho finito» → disse che aveva finito"],
-                     ["imperfetto", "imperfetto (no cambia)", "«Ero malato» → disse che era malato"],
-                     ["futuro", "condizionale passato", "«Verrò» → disse che sarebbe venuto"],
-                     ["condizionale presente", "condizionale passato", "«Verrei» → disse che sarebbe venuto"],
-                     ["imperativo", "di + infinito", "«Vieni!» → mi disse di venire"],
-                     ["congiuntivo presente", "congiuntivo imperfetto", "«Credo che sia vero» → disse che credeva che fosse vero"],
-                     ["futuro tras se / quando", "congiuntivo trapassato", "«Quando avrò finito...» → quando avesse finito"]]},
-  "more": ["El imperativo también puede pasar a *che* + congiuntivo "
-           "imperfetto: *mi disse che venissi*. Es más formal que *di "
-           "venire*. Los pronombres se pegan al infinitivo: «Aspettami!» → "
-           "*mi disse di aspettarlo*.",
-           "Un futuro que dependía de *se*, *quando* o *chiunque* pasa a "
-           "congiuntivo trapassato: «Se cambierai lavoro, non ti parlerò» → "
-           "*disse che se avessi cambiato lavoro non mi avrebbe parlato*."]},
+   "rows": [["presente", "imperfetto", "«Sono stanco» → disse che era stanco"],
+    ["passato prossimo / remoto", "trapassato prossimo", "«Ho finito» → disse che aveva finito"],
+    ["imperfetto", "imperfetto (no cambia)", "«Ero malato» → disse che era malato"],
+    ["futuro", "condizionale passato", "«Verrò» → disse che sarebbe venuto"],
+    ["condizionale presente", "condizionale passato", "«Verrei» → disse che sarebbe venuto"],
+    ["imperativo", "di + infinito", "«Vieni!» → mi disse di venire"],
+    ["congiuntivo presente", "congiuntivo imperfetto", "«Credo che sia vero» → disse che credeva che fosse vero"],
+    ["futuro tras se / quando", "congiuntivo trapassato", "«Quando avrò finito...» → quando avesse finito"]]},
+  "ex": [["«Sono stanco» → Disse che *era* stanco.", "Dijo que estaba cansado."],
+   ["«Ho finito» → Disse che *aveva finito*.", "Dijo que había terminado."],
+   ["«Verrò» → Disse che *sarebbe venuto*.", "Dijo que vendría."],
+   ["«Vieni!» → Mi disse *di venire*.", "Me dijo que fuera."]],
+  "more": [("El imperativo también puede pasar a *che* + congiuntivo imperfetto: *mi disse che "
+    "venissi*. Es más formal que *di venire*. Los pronombres se pegan al infinitivo: "
+    "«Aspettami!» → *mi disse di aspettarlo*."),
+   ("Un futuro que dependía de *se*, *quando* o *chiunque* pasa a congiuntivo trapassato: «Se"
+    " cambierai lavoro, non ti parlerò» → *disse che se avessi cambiato lavoro non mi avrebbe"
+    " parlato*.")]},
 
- {"h": "Personas, lugares y tiempos",
-  "r": "También se desplazan **personas, demostrativos, lugar y tiempo**: el "
-       "punto de vista ya no es el del que habla.",
-  "ex": [["«Vengo qui domani» → Disse che sarebbe andato *lì* *il giorno dopo*.", "Dijo que iría allá al día siguiente."],
-         ["«Questo libro è mio» → Disse che *quel* libro era *suo*.", "Dijo que ese libro era suyo."],
-         ["«Ieri ero malato» → Disse che *il giorno prima* era malato.", "Dijo que el día anterior estaba enfermo."]],
+ {"h": "Oggi, quel giorno; domani, il giorno dopo",
+  "r": ("También se corren las palabras que dependían de quién hablaba y cuándo: «acá» pasa a ser"
+   " «allá», «hoy», *quel giorno*, «mañana», *il giorno dopo*, «ayer», *il giorno prima*."),
+  "p": [("No hace falta una lista. Pensá desde dónde lo contás vos: lo que para el otro era "
+    "«mañana», para vos ya pasó.")],
   "table": {"head": ["Directo", "Indirecto", "Castellano"],
-            "rows": [["io, tu", "lui, lei (según el caso)", "yo, vos → él, ella"],
-                     ["questo", "quello", "este → ese, aquel"],
-                     ["qui, qua", "lì, là", "acá → ahí, allá"],
-                     ["ora, adesso", "allora, in quel momento", "ahora → entonces, en ese momento"],
-                     ["oggi", "quel giorno", "hoy → ese día"],
-                     ["ieri", "il giorno prima", "ayer → el día anterior"],
-                     ["domani", "il giorno dopo", "mañana → al día siguiente"],
-                     ["fa (due giorni fa)", "prima (due giorni prima)", "hace dos días → dos días antes"],
-                     ["venire", "andare", "venir → ir"]]}},
+   "rows": [["io, tu", "lui, lei (según el caso)", "yo, vos → él, ella"],
+    ["questo", "quello", "este → ese, aquel"],
+    ["qui, qua", "lì, là", "acá → ahí, allá"],
+    ["ora, adesso", "allora, in quel momento", "ahora → entonces, en ese momento"],
+    ["oggi", "quel giorno", "hoy → ese día"],
+    ["ieri", "il giorno prima", "ayer → el día anterior"],
+    ["domani", "il giorno dopo", "mañana → al día siguiente"],
+    ["fa (due giorni fa)", "prima (due giorni prima)", "hace dos días → dos días antes"],
+    ["venire", "andare", "venir → ir"]]},
+  "ex": [["«Vengo qui domani» → Disse che sarebbe andato *lì* *il giorno dopo*.",
+    "Dijo que iría allá al día siguiente."],
+   ["«Questo libro è mio» → Disse che *quel* libro era *suo*.", "Dijo que ese libro era suyo."],
+   ["«Ieri ero malato» → Disse che *il giorno prima* era malato.", "Dijo que el día anterior estaba enfermo."]]},
 
- {"h": "Preguntas indirectas",
-  "q": [{"prompt": "¿Cuál está bien? «Me preguntó si iba.»", "answer": "Mi chiese se venissi.", "options": ["Mi chiese se venissi.", "Mi chiese se vengo.", "Mi chiese che venissi."], "why": "Una pregunta de sí o no se cuenta con *se*, y *vieni* pasa a *venissi* tras *chiese*."}, {"prompt": "Completá: «No sé si es cierto.»", "stem": "Non so ___ sia vero.", "answer": "se", "options": ["se", "si", "che"], "why": "«Si» de duda es *se*, sin tilde ni *i*. *Si* es el pronombre: *si lava*."}],
-  "r": "Van con *se* o con la palabra interrogativa. Con *chiedere* y los "
-       "verbos de duda, el italiano cuidado prefiere **congiuntivo**.",
+ {"h": "Mi chiese se venivo: contar una pregunta",
+  "q": [{"prompt": "¿Cuál está bien? «Me preguntó si iba.»",
+    "answer": "Mi chiese se venissi.",
+    "options": ["Mi chiese se venissi.", "Mi chiese se vengo.", "Mi chiese che venissi."],
+    "why": "Una pregunta de sí o no se cuenta con *se*, y *vieni* pasa a *venissi* tras *chiese*."},
+   {"prompt": "Completá: «No sé si es cierto.»",
+    "stem": "Non so ___ sia vero.",
+    "answer": "se",
+    "options": ["se", "si", "che"],
+    "why": "«Si» de duda es *se*, sin tilde ni *i*. *Si* es el pronombre: *si lava*."}],
+  "r": ("Si la pregunta era de sí o no, va *se*, nuestro «si»: *mi chiese **se** venivo*. Si "
+   "tenía una palabra como *dove*, queda: *mi chiese **dove** abitavo*."),
+  "p": ["Al escribir se prefiere el congiuntivo, *mi chiese dove **abitassi***. Al hablar, no hace falta."],
   "ex": [["«Dove abiti?» → Mi chiese dove *abitassi*.", "Me preguntó dónde vivía."],
-         ["«Vieni?» → Mi chiese *se venissi*.", "Me preguntó si iba."],
-         ["Non so *se sia* vero.", "No sé si es cierto."],
-         ["*Chissà* se domani piove.", "Quién sabe si mañana llueve."]],
-  "warn": "Este *se* no es el hipotético: es «si» de pregunta y admite "
-          "condizionale. *Mi chiedo se sarebbe d'accordo* es perfectamente "
-          "correcto.",
-  "tip": "En el habla también se oye el indicativo: *mi chiese dove "
-         "andavo*. Vale; el congiuntivo (*dove andassi*) es el registro "
-         "cuidado.",
-  "more": ["Al hablar, la pregunta indirecta más común empieza con *chissà* "
-           "(«quién sabe», «me pregunto»), sin otro verbo antes: *chissà se "
-           "domani piove*, *chissà dove l'avrà messo* (¿dónde lo habrá "
-           "puesto?), *chissà chi era*. Va con indicativo o futuro."]},
+   ["«Vieni?» → Mi chiese *se venissi*.", "Me preguntó si iba."],
+   ["Non so *se sia* vero.", "No sé si es cierto."],
+   ["*Chissà* se domani piove.", "Quién sabe si mañana llueve."]],
+  "more": [("Al hablar, la pregunta indirecta más común empieza con *chissà* («quién sabe», «me "
+    "pregunto»), sin otro verbo antes: *chissà se domani piove*, *chissà dove l'avrà messo* "
+    "(¿dónde lo habrá puesto?), *chissà chi era*. Va con indicativo o futuro.")]},
 
- {"h": "Los verbos para reportar",
-  "r": "**No repitas *dire***: el C1 se nota en la variedad del verbo que "
-       "introduce lo dicho.",
-  "ex": [["Ha *ammesso* di aver sbagliato.", "Admitió que se había equivocado."],
-         ["Mi *ha suggerito* di riposare.", "Me sugirió que descansara."],
-         ["Ha *promesso* che sarebbe tornato presto.", "Prometió que volvería pronto."],
-         ["*Ha ribadito* che non era d'accordo.", "Reiteró que no estaba de acuerdo."]],
+ {"h": "Ha ammesso, ha promesso, ha ribadito: no solo dire",
+  "r": ("Para no repetir «dijo», contá qué hizo al decirlo: *ha **ammesso***, admitió; *ha "
+   "**promesso***, prometió; *mi ha **suggerito***, me sugirió; *ha **ribadito***, insistió "
+   "en que."),
+  "p": ["Con una sola palabra decís lo que dijo y cómo lo dijo."],
   "table": {"head": ["Para", "Verbos", "Ejemplo"],
-            "rows": [["afirmar", "affermare (afirmar), sostenere (sostener), dichiarare (declarar)", "Ha dichiarato che è innocente."],
-                     ["agregar o insistir", "aggiungere (agregar), precisare (aclarar), ribadire (reiterar)", "Ha aggiunto che era tardi."],
-                     ["reconocer o negar", "ammettere (admitir), negare (negar)", "Ha negato di averlo visto."],
-                     ["proponer", "suggerire (sugerir), proporre (proponer)", "Ha proposto di partire."],
-                     ["comprometer o amenazar", "promettere (prometer), minacciare (amenazar)", "Ha minacciato di andarsene."],
-                     ["quejarse o señalar", "lamentarsi (quejarse), far notare (hacer notar)", "Si è lamentato del rumore."]]},
-  "warn": "Algunos piden congiuntivo: *nega che sia vero*, *propone che si "
-          "parta subito*. *ammettere* (reconocer) va con indicativo: *ammette "
-          "che è difficile*."},
+   "rows": [["afirmar",
+     "affermare (afirmar), sostenere (sostener), dichiarare (declarar)",
+     "Ha dichiarato che è innocente."],
+    ["agregar o insistir",
+     "aggiungere (agregar), precisare (aclarar), ribadire (reiterar)",
+     "Ha aggiunto che era tardi."],
+    ["reconocer o negar", "ammettere (admitir), negare (negar)", "Ha negato di averlo visto."],
+    ["proponer", "suggerire (sugerir), proporre (proponer)", "Ha proposto di partire."],
+    ["comprometer o amenazar", "promettere (prometer), minacciare (amenazar)", "Ha minacciato di andarsene."],
+    ["quejarse o señalar", "lamentarsi (quejarse), far notare (hacer notar)", "Si è lamentato del rumore."]]},
+  "ex": [["Ha *ammesso* di aver sbagliato.", "Admitió que se había equivocado."],
+   ["Mi *ha suggerito* di riposare.", "Me sugirió que descansara."],
+   ["Ha *promesso* che sarebbe tornato presto.", "Prometió que volvería pronto."],
+   ["*Ha ribadito* che non era d'accordo.", "Reiteró que no estaba de acuerdo."]],
+  "warn": ("Los que niegan o proponen piden congiuntivo: *nega che **sia** vero*, *propone che si "
+   "**parta** subito*.")},
 
- {"q": [{"prompt": "¿Qué relación marca el gerundio? «Pur essendo stanca, è uscita.»", "answer": "a pesar de estar cansada", "options": ["a pesar de estar cansada", "por estar cansada", "cuando estaba cansada"], "why": "*Pur* + gerundio es «aunque». Sin *pur* sería la causa: por estar cansada."}, {"prompt": "«Essendo tardi, siamo andati via.» ¿Por qué se fueron?", "answer": "porque era tarde", "options": ["porque era tarde", "aunque era tarde", "hasta que fue tarde"], "why": "El gerundio solo da la causa: como era tarde. «Aunque» necesita *pur*."}, {"prompt": "«Aunque es rico, vive en una casa chica.»", "stem": "___ ricco, vive in una casa piccola.", "answer": "Pur essendo", "options": ["Pur essendo", "Essendo", "Stando"], "why": "«Aunque» es *pur* + gerundio. *Essendo* solo diría «como es rico»."}],
-  "h": "Reconocer el gerundio en lo que leés",
-  "r": "En relatos y diarios aparece el **gerundio solo**, sin *stare*. "
-       "Puede decir cuándo, por qué, a pesar de qué o cómo.",
-  "ex": [["*Tornando* a casa, ho visto Marco.", "Volviendo a casa (cuando volvía), vi a Marco."],
-         ["*Essendo* tardi, siamo andati via.", "Como era tarde, nos fuimos."],
-         ["*Pur essendo* stanca, è uscita.", "Aunque estaba cansada, salió."],
-         ["Ha imparato l'italiano *guardando* film.", "Aprendió italiano mirando películas."]],
+ {"h": "Tornando a casa: al leer",
+  "q": [{"prompt": "¿Qué relación marca el gerundio? «Pur essendo stanca, è uscita.»",
+    "answer": "a pesar de estar cansada",
+    "options": ["a pesar de estar cansada", "por estar cansada", "cuando estaba cansada"],
+    "why": "*Pur* + gerundio es «aunque». Sin *pur* sería la causa: por estar cansada."},
+   {"prompt": "«Essendo tardi, siamo andati via.» ¿Por qué se fueron?",
+    "answer": "porque era tarde",
+    "options": ["porque era tarde", "aunque era tarde", "hasta que fue tarde"],
+    "why": "El gerundio solo da la causa: como era tarde. «Aunque» necesita *pur*."},
+   {"prompt": "«Aunque es rico, vive en una casa chica.»",
+    "stem": "___ ricco, vive in una casa piccola.",
+    "answer": "Pur essendo",
+    "options": ["Pur essendo", "Essendo", "Stando"],
+    "why": "«Aunque» es *pur* + gerundio. *Essendo* solo diría «como es rico»."}],
+  "r": ("En los relatos vas a encontrar *tornando*, *essendo*, *guardando* sueltos. Preguntate "
+   "qué está diciendo: cuándo, *tornando a casa*; por qué, *essendo tardi*, como era tarde; "
+   "o cómo, *guardando film*."),
+  "p": [("Con *pur* adelante es «aunque»: *pur essendo stanca*, aunque estaba cansada. A "
+    "escribirlo aprendés en la semana 44.")],
   "table": {"head": ["Relación", "Pista", "Equivale a"],
-            "rows": [["tiempo", "una acción que acompaña: tornando, uscendo", "quando / mentre + verbo"],
-                     ["causa", "suele ir al principio: essendo, avendo perso", "siccome / dato che + verbo"],
-                     ["concesión", "con *pur* delante", "anche se / benché + verbo"],
-                     ["modo", "después del verbo: guardando, studiando", "«cómo»"]]},
-  "tip": "El sujeto del gerundio es el de la principal: *tornando a casa, "
-         "ho visto Marco* = yo volvía. Producirlo, con sus trampas, es de la "
-         "semana 44."},
+   "rows": [["tiempo", "una acción que acompaña: tornando, uscendo", "quando / mentre + verbo"],
+    ["causa", "suele ir al principio: essendo, avendo perso", "siccome / dato che + verbo"],
+    ["concesión", "con *pur* delante", "anche se / benché + verbo"],
+    ["modo", "después del verbo: guardando, studiando", "«cómo»"]]},
+  "ex": [["*Tornando* a casa, ho visto Marco.", "Volviendo a casa (cuando volvía), vi a Marco."],
+   ["*Essendo* tardi, siamo andati via.", "Como era tarde, nos fuimos."],
+   ["*Pur essendo* stanca, è uscita.", "Aunque estaba cansada, salió."],
+   ["Ha imparato l'italiano *guardando* film.", "Aprendió italiano mirando películas."]]},
 ]},
 
 39: {
-"intro": "Jefe de la tercera estación: congiuntivo y concordancia, "
-         "hipotéticos, pasiva y *si*, relativos, passato remoto y discurso "
-         "indirecto. Esta es tu hoja de repaso.",
+"intro": ("Cierre de la tercera estación, sin teoría nueva. Acá tenés, en pocas pantallas, lo que "
+   "más conviene repasar antes del examen: congiuntivo, «si», las formas con *si* y cómo "
+   "contar lo que dijo otro."),
 "parts": [
  {"h": "Repaso: congiuntivo e hipotético", "blocks": [0, 1],
   "match": r"congiuntivo|subjuntivo|«se»|condicional compuesto|condizionale passato|hipot"},
@@ -1440,73 +1466,82 @@ LESSONS = {
   "match": r"\S"},
 ],
 "blocks": [
- {"h": "Los cuatro congiuntivos",
-  "q": [{"prompt": "Principal en presente, acción anterior.", "stem": "Penso che Anna ___ ieri.", "answer": "sia partita", "options": ["sia partita", "partisse", "fosse partita"], "why": "*Penso* es presente y ella se fue ayer: congiuntivo passato, *sia partita*."}, {"prompt": "Principal en pasado, acción simultánea.", "stem": "Pensavo che Anna ___ a casa.", "answer": "fosse", "options": ["fosse", "sia", "sarà"], "why": "*Pensavo* es pasado y pasa a la vez: congiuntivo imperfetto, *fosse*."}],
-  "r": "Elegí por **el tiempo del principal** y **el momento de la acción**. "
-       "Lo posterior a un pasado va en condizionale passato.",
-  "ex": [["Credo che Luca *abbia* ragione.", "Creo que Luca tiene razón."],
-         ["Credo che *sia* già *uscito*.", "Creo que ya salió."],
-         ["Credevo che *fosse* a casa.", "Creía que estaba en casa."],
-         ["Credevo che *fosse* già *uscito*.", "Creía que ya había salido."]],
+ {"h": "Abbia, sia uscito, fosse, fosse uscito",
+  "q": [{"prompt": "Principal en presente, acción anterior.",
+    "stem": "Penso che Anna ___ ieri.",
+    "answer": "sia partita",
+    "options": ["sia partita", "partisse", "fosse partita"],
+    "why": "*Penso* es presente y ella se fue ayer: congiuntivo passato, *sia partita*."},
+   {"prompt": "Principal en pasado, acción simultánea.",
+    "stem": "Pensavo che Anna ___ a casa.",
+    "answer": "fosse",
+    "options": ["fosse", "sia", "sarà"],
+    "why": "*Pensavo* es pasado y pasa a la vez: congiuntivo imperfetto, *fosse*."}],
+  "r": ("Dos preguntas alcanzan. ¿El primer verbo está en presente o en pasado? ¿Lo otro pasa a "
+   "la vez o ya había pasado? *Credo che **abbia** ragione*; *credevo che **fosse** già "
+   "**uscito***."),
   "table": {"head": ["Tiempo", "Forma", "Cuándo"],
-            "rows": [["presente", "che io parli / prenda", "principal presente; a la vez o después"],
-                     ["passato", "che io abbia parlato / sia andato", "principal presente; antes"],
-                     ["imperfetto", "che io parlassi / prendessi", "principal pasado o condizionale; a la vez"],
-                     ["trapassato", "che io avessi parlato / fossi andato", "principal pasado; antes"]]}},
+   "rows": [["presente", "che io parli / prenda", "principal presente; a la vez o después"],
+    ["passato", "che io abbia parlato / sia andato", "principal presente; antes"],
+    ["imperfetto", "che io parlassi / prendessi", "principal pasado o condizionale; a la vez"],
+    ["trapassato", "che io avessi parlato / fossi andato", "principal pasado; antes"]]},
+  "ex": [["Credo che Luca *abbia* ragione.", "Creo que Luca tiene razón."],
+   ["Credo che *sia* già *uscito*.", "Creo que ya salió."],
+   ["Credevo che *fosse* a casa.", "Creía que estaba en casa."],
+   ["Credevo che *fosse* già *uscito*.", "Creía que ya había salido."]]},
 
- {"h": "El período hipotético",
-  "r": "Tres tipos: real, posible, imposible. Detrás del *se* hipotético, "
-       "**nunca** condizionale; el *se* de pregunta indirecta sí lo admite.",
+ {"h": "Se ho, se avessi, se avessi avuto",
+  "r": ("Puede pasar, *se **ho** tempo, ti chiamo*. Lo imaginás, *se **avessi** tempo, ti "
+   "chiamerei*. Ya no puede ser, *se **avessi avuto** tempo, ti avrei chiamato*. Detrás de "
+   "*se*, nunca una forma en *-rei*."),
   "ex": [["Se *ho* tempo, ti *chiamo*.", "Si tengo tiempo, te llamo."],
-         ["Se *avessi* tempo, ti *chiamerei*.", "Si tuviera tiempo, te llamaría."],
-         ["Se *avessi avuto* tempo, ti *avrei chiamato*.", "Si hubiera tenido tiempo, te habría llamado."]]},
+   ["Se *avessi* tempo, ti *chiamerei*.", "Si tuviera tiempo, te llamaría."],
+   ["Se *avessi avuto* tempo, ti *avrei chiamato*.", "Si hubiera tenido tiempo, te habría llamado."]]},
 
  {"h": "Pasiva y si",
-  "r": "Tres auxiliares para la pasiva, dos *si* para lo impersonal. Repasá "
-       "qué aporta cada uno.",
-  "ex": [["La porta *viene chiusa* alle otto.", "La puerta se cierra a las ocho."],
-         ["Il modulo *va compilato*.", "El formulario tiene que llenarse."],
-         ["*Si vendono* libri usati.", "Se venden libros usados."],
-         ["Quando si è *stanchi*, si dorme male.", "Cuando uno está cansado, duerme mal."]],
+  "r": ("Lo que se hace, *viene chiusa*. Lo que hay que hacer, *va compilato*. Lo que se hace en "
+   "general, *si vendono libri*. Y con *si* y un adjetivo, plural: *si è stanchi*."),
   "table": {"head": ["Construcción", "Ejemplo", "Ojo"],
-            "rows": [["essere + participio", "Il libro è stato scritto da Calvino.", "cualquier tiempo"],
-                     ["venire + participio", "La porta viene chiusa alle otto.", "acción; solo tiempos simples"],
-                     ["andare + participio", "Il modulo va compilato.", "= debe ser"],
-                     ["si passivante", "Si vendono libri.", "concuerda con el objeto"],
-                     ["si impersonale", "Quando si è stanchi...", "verbo singular, adjetivo masc. plural"]]}},
+   "rows": [["essere + participio", "Il libro è stato scritto da Calvino.", "cualquier tiempo"],
+    ["venire + participio", "La porta viene chiusa alle otto.", "acción; solo tiempos simples"],
+    ["andare + participio", "Il modulo va compilato.", "= debe ser"],
+    ["si passivante", "Si vendono libri.", "concuerda con el objeto"],
+    ["si impersonale", "Quando si è stanchi...", "verbo singular, adjetivo masc. plural"]]},
+  "ex": [["La porta *viene chiusa* alle otto.", "La puerta se cierra a las ocho."],
+   ["Il modulo *va compilato*.", "El formulario tiene que llenarse."],
+   ["*Si vendono* libri usati.", "Se venden libros usados."],
+   ["Quando si è *stanchi*, si dorme male.", "Cuando uno está cansado, duerme mal."]]},
 
- {"h": "Passato remoto y discurso indirecto",
-  "r": "El **passato remoto** narra el pasado cerrado: *fu, ebbe, fece, "
-       "disse*. Al reportar, los tiempos **retroceden** un paso.",
-  "ex": [["Garibaldi *partì* da Quarto nel 1860.", "Garibaldi partió de Quarto en 1860."],
-         ["«Vengo» → Disse che *veniva*.", "Dijo que venía."],
-         ["«Verrò» → Disse che *sarebbe venuto*.", "Dijo que vendría."]],
+ {"h": "Partì nel 1860; disse che sarebbe venuto",
+  "r": ("Para la historia y los cuentos, *partì*, *disse*, *fece*. Para contar lo que dijo otro, "
+   "el verbo da un paso atrás: *«Verrò»*, *disse che **sarebbe venuto***."),
   "table": {"head": ["Dijo", "Se reporta"],
-            "rows": [["«Vengo»", "disse che veniva"],
-                     ["«Sono venuto»", "disse che era venuto"],
-                     ["«Verrò»", "disse che sarebbe venuto"],
-                     ["«Vieni!»", "gli disse di venire"]]},
-  "tip": "Cambian también *oggi → quel giorno*, *domani → il giorno dopo*, "
-         "*qui → lì*."},
+   "rows": [["«Vengo»", "disse che veniva"],
+    ["«Sono venuto»", "disse che era venuto"],
+    ["«Verrò»", "disse che sarebbe venuto"],
+    ["«Vieni!»", "gli disse di venire"]]},
+  "ex": [["Garibaldi *partì* da Quarto nel 1860.", "Garibaldi partió de Quarto en 1860."],
+   ["«Vengo» → Disse che *veniva*.", "Dijo que venía."],
+   ["«Verrò» → Disse che *sarebbe venuto*.", "Dijo que vendría."]]},
 
- {"h": "Las trampas de la estación",
-  "r": "Las faltas que más delatan al hispanohablante. Tapá la columna de la "
-       "derecha y corregí vos.",
-  "ex": [["Credo che *sia* tardi.", "Creo que es tarde."],
-         ["Se *avessi* tempo, verrei.", "Si tuviera tiempo, vendría."],
-         ["Ha detto che *sarebbe venuto*.", "Dijo que vendría."],
-         ["La città *in cui* vivo.", "La ciudad en la que vivo."]],
+ {"h": "Los cuatro errores que más nos salen",
+  "r": ("Cuatro frases que el castellano nos hace decir mal. Tapá la columna de la derecha, "
+   "corregilas vos y después mirá."),
   "table": {"head": ["No", "Sí"],
-            "rows": [["credo che è tardi", "credo che sia tardi"],
-                     ["che lui parla (-are)", "che lui parli"],
-                     ["ha detto che verrebbe", "ha detto che sarebbe venuto"],
-                     ["se avrei tempo", "se avessi tempo"],
-                     ["come se è", "come se fosse"],
-                     ["si vende libri", "si vendono libri"],
-                     ["quando si è stanco", "quando si è stanchi"],
-                     ["mi lo dai?", "me lo dai?"],
-                     ["ho tre", "ne ho tre"],
-                     ["la città che vivo", "la città in cui vivo"]]}},
+   "rows": [["credo che è tardi", "credo che sia tardi"],
+    ["che lui parla (-are)", "che lui parli"],
+    ["ha detto che verrebbe", "ha detto che sarebbe venuto"],
+    ["se avrei tempo", "se avessi tempo"],
+    ["come se è", "come se fosse"],
+    ["si vende libri", "si vendono libri"],
+    ["quando si è stanco", "quando si è stanchi"],
+    ["mi lo dai?", "me lo dai?"],
+    ["ho tre", "ne ho tre"],
+    ["la città che vivo", "la città in cui vivo"]]},
+  "ex": [["Credo che *sia* tardi.", "Creo que es tarde."],
+   ["Se *avessi* tempo, verrei.", "Si tuviera tiempo, vendría."],
+   ["Ha detto che *sarebbe venuto*.", "Dijo que vendría."],
+   ["La città *in cui* vivo.", "La ciudad en la que vivo."]]},
 ]},
 
 }

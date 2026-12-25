@@ -4,9 +4,9 @@
 LESSONS = {
 
 40: {
-"intro": "Vas a usar *fare* + infinitivo. Es nuestro «hacer reír», pero en "
-         "italiano se usa mucho más, y también para «mandar a hacer»: "
-         "*faccio riparare la macchina*.",
+"intro": ("«Hice arreglar el auto», «me corté el pelo en la peluquería», «dejá hablar a tu "
+   "hermano»: el italiano arma todo eso con *fare* y *lasciare* y otro verbo pegado. En "
+   "castellano también existe, pero ellos lo usan mucho más."),
 "parts": [
  {"h": "fare + infinito: quién hace qué", "blocks": [0, 1, 2, 3, 6],
   "ids": ["mj-40-%02d" % n for n in (1, 2, 3, 4, 5, 6)],
@@ -16,186 +16,189 @@ LESSONS = {
   "match": r"lasciare|Lascia|Consejos|Problemas de viaje|Dejo que"},
 ],
 "blocks": [
- {"h": "fare + infinito",
-  "r": "*fare* conjugado + infinitivo = hacer que alguien haga o mandar a "
-       "hacer. Van **pegados**, salvo un adverbio: *mi fa sempre ridere*.",
+ {"h": "Faccio riparare la macchina: hacer que otro lo haga",
+  "r": ("*Fare* y otro verbo pegado sirven para dos cosas. Provocar algo, *mi fai ridere*, me "
+   "hacés reír. Y encargarlo, *ho fatto riparare la macchina*, mandé a arreglar el auto."),
+  "p": ["Los dos verbos van juntos, y la cosa, después."],
   "ex": [["*Ho fatto riparare* la macchina.", "Mandé a arreglar el auto."],
-         ["Mi *fai ridere*.", "Me hacés reír."],
-         ["Il professore ci *fa studiare* molto.", "El profesor nos hace estudiar mucho."],
-         ["*Fammi sapere*.", "Avisame. (literalmente: hacé que yo sepa)"]],
-  "warn": "El objeto va después del infinitivo, nunca entre los dos: *faccio "
-          "riparare la macchina*, no «faccio la macchina riparare»."},
+   ["Mi *fai ridere*.", "Me hacés reír."],
+   ["Il professore ci *fa studiare* molto.", "El profesor nos hace estudiar mucho."],
+   ["*Fammi sapere*.", "Avisame. (literalmente: hacé que yo sepa)"]]},
 
- {"h": "farsi + infinito: para uno mismo",
-  "r": "*farsi* + infinitivo = hacerse hacer algo por otro. Así se dice «me "
-       "corté el pelo» o «me operé».",
+ {"h": "Mi sono fatto tagliare i capelli",
+  "r": ("Si te lo hace otro a vos, *farsi*: *mi sono fatto tagliare i capelli*, me corté el pelo "
+   "en la peluquería. Nosotros decimos «me corté», aunque no hayamos agarrado la tijera."),
   "ex": [["*Si è fatto tagliare* i capelli.", "Se cortó el pelo (en la peluquería)."],
-         ["*Mi sono fatto fare* un vestito.", "Me mandé a hacer un traje."],
-         ["Anna si è *fatta* operare al ginocchio.", "Ana se operó la rodilla."]],
-  "warn": "*Mi sono tagliato i capelli* puede ser con tu tijera o, en el "
-          "habla, en la peluquería. Para dejarlo claro: *mi sono fatto "
-          "tagliare i capelli*."},
+   ["*Mi sono fatto fare* un vestito.", "Me mandé a hacer un traje."],
+   ["Anna si è *fatta* operare al ginocchio.", "Ana se operó la rodilla."]]},
 
- {"h": "Quién hace qué",
-  "q": [{"prompt": "Reemplazá «il libro» y «a Marco».", "stem": "Faccio leggere il libro a Marco → ___ faccio leggere.", "answer": "Glielo", "options": ["Glielo", "Lo gli", "Gli"], "why": "El infinitivo ya tiene objeto, *il libro*: Marco pasa a *gli*, y *gli* + *lo* = *glielo*."}, {"prompt": "Reemplazá «Marco».", "stem": "Faccio lavorare Marco → ___ faccio lavorare.", "answer": "Lo", "options": ["Lo", "Gli", "Le"], "why": "*Lavorare* no tiene objeto: entonces Marco es directo, *lo*."}],
-  "r": "Si el infinitivo no tiene objeto, quien ejecuta es **directo** "
-       "(*lo*). Si ya tiene uno, quien ejecuta pasa a **indirecto** (*gli*).",
+ {"h": "Lo faccio lavorare, gli faccio leggere un libro",
+  "q": [{"prompt": "Reemplazá «il libro» y «a Marco».",
+    "stem": "Faccio leggere il libro a Marco → ___ faccio leggere.",
+    "answer": "Glielo",
+    "options": ["Glielo", "Lo gli", "Gli"],
+    "why": "El infinitivo ya tiene objeto, *il libro*: Marco pasa a *gli*, y *gli* + *lo* = *glielo*."},
+   {"prompt": "Reemplazá «Marco».",
+    "stem": "Faccio lavorare Marco → ___ faccio lavorare.",
+    "answer": "Lo",
+    "options": ["Lo", "Gli", "Le"],
+    "why": "*Lavorare* no tiene objeto: entonces Marco es directo, *lo*."}],
+  "r": ("Al que hace trabajar lo llamás *lo*: ***lo** faccio lavorare*. Si además hay una cosa, "
+   "pasa a *gli*: ***gli** faccio leggere **un libro***. En castellano pasa igual: «**lo** "
+   "hago trabajar», «**le** hago leer un libro»."),
   "ex": [["Faccio lavorare Marco. → *Lo* faccio lavorare.", "Hago trabajar a Marco. → Lo hago trabajar."],
-         ["Il film fa ridere i bambini. → *Li* fa ridere.", "La película hace reír a los chicos. → Los hace reír."],
-         ["Faccio leggere il libro *a Marco*.", "Le hago leer el libro a Marco."],
-         ["*Glielo* faccio leggere.", "Se lo hago leer."]],
-  "warn": "Sin objeto no hay *a*: *faccio lavorare Marco*, no «faccio "
-          "lavorare a Marco». La *a* aparece solo si el infinitivo ya lleva "
-          "objeto.",
-  "more": ["Quien ejecuta también puede ir con *da* (por): es lo normal con "
-           "*farsi* y con un profesional que presta un servicio: *mi faccio "
-           "tagliare i capelli da Dina*, *farò riparare la veranda "
-           "dall'architetto*. Con *a*, es alguien a quien le pedís el favor: "
-           "*faccio scegliere il vino a Marco*."]},
+   ["Il film fa ridere i bambini. → *Li* fa ridere.", "La película hace reír a los chicos. → Los hace reír."],
+   ["Faccio leggere il libro *a Marco*.", "Le hago leer el libro a Marco."],
+   ["*Glielo* faccio leggere.", "Se lo hago leer."]],
+  "warn": ("Si nombrás a la persona y no hay una cosa, no va la «a»: *faccio lavorare Marco*, hago "
+   "trabajar **a** Marco."),
+  "more": [("Quien ejecuta también puede ir con *da* (por): es lo normal con *farsi* y con un "
+    "profesional que presta un servicio: *mi faccio tagliare i capelli da Dina*, *farò "
+    "riparare la veranda dall'architetto*. Con *a*, es alguien a quien le pedís el favor: "
+    "*faccio scegliere il vino a Marco*.")]},
 
- {"h": "Los pronombres van delante de fare",
-  "r": "Los pronombres van **delante de *fare***, no del infinitivo: *lo "
-       "faccio venire*, jamás «faccio venirlo».",
+ {"h": "Te lo faccio vedere: dónde van",
+  "r": ("Van con *fare*, no con el otro verbo: ***lo** faccio venire*, ***te lo** faccio vedere*,"
+   " te lo muestro."),
+  "p": [("Si *fare* está sin cambiar o es una orden, se pegan a él: *devo far**lo** venire*, "
+    "*fal**lo** entrare*.")],
   "ex": [["*Lo* faccio venire.", "Lo hago venir."],
-         ["*Te lo* faccio vedere.", "Te lo muestro."],
-         ["*Fallo* entrare.", "Hacelo entrar."],
-         ["Devo *farlo* venire.", "Tengo que hacerlo venir."]],
-  "warn": "Se pegan a *fare* solo cuando está en infinitivo, gerundio o "
-          "imperativo informal: *devo farlo venire*, *facendolo entrare*, "
-          "*fallo entrare*."},
+   ["*Te lo* faccio vedere.", "Te lo muestro."],
+   ["*Fallo* entrare.", "Hacelo entrar."],
+   ["Devo *farlo* venire.", "Tengo que hacerlo venir."]]},
 
- {"h": "lasciare: permitir en vez de obligar",
-  "r": "*lasciare* + infinitivo = «dejar que», y se arma igual que *fare*. "
-       "También existe *lasciare che* + congiuntivo.",
+ {"h": "Lascia parlare tuo fratello: dejar",
+  "r": ("*Lasciare* se arma igual que *fare* y es «dejar»: *non mi lasciano uscire*, no me dejan "
+   "salir; *lascialo stare*, dejalo en paz."),
   "ex": [["*Lascia parlare* tuo fratello.", "Dejá hablar a tu hermano."],
-         ["Non mi *lasciano uscire*.", "No me dejan salir."],
-         ["*Lascialo stare*.", "Dejalo en paz."],
-         ["*Lascia che* ti *spieghi*.", "Dejá que te explique."]],
-  "warn": "Igual que con *fare*, sin *a* delante de la persona: *lascia "
-          "parlare tuo fratello*, no «lascia parlare a tuo fratello»."},
+   ["Non mi *lasciano uscire*.", "No me dejan salir."],
+   ["*Lascialo stare*.", "Dejalo en paz."],
+   ["*Lascia che* ti *spieghi*.", "Dejá que te explique."]],
+  "warn": "Tampoco lleva la «a»: *lascia parlare tuo fratello*, dejá hablar **a** tu hermano."},
 
- {"h": "Expresiones fijas con fare",
-  "r": "Estas combinaciones se usan todo el tiempo: aprendelas enteras.",
-  "ex": [["*Fammi vedere* la foto.", "Mostrame la foto."],
-         ["Ti *faccio sapere* domani.", "Te aviso mañana."],
-         ["Non *si fa* più *vivo*.", "Ya no da señales de vida."],
-         ["*Fa finta di* niente.", "Se hace el distraído."]],
+ {"h": "Fammi vedere, ti faccio sapere",
+  "r": ("Se usan a toda hora y conviene aprenderlas enteras: *fammi vedere*, mostrame; *ti faccio"
+   " sapere*, te aviso; *fa finta di niente*, se hace el distraído; *non si fa vivo*, no da "
+   "señales de vida."),
   "table": {"head": ["Expresión", "Sentido", "Ejemplo"],
-            "rows": [["far vedere", "mostrar", "Fammi vedere la foto."],
-                     ["far sapere", "avisar", "Ti faccio sapere domani."],
-                     ["far notare / far presente", "hacer notar (*presente*: formal)", "Le ho fatto presente il problema."],
-                     ["farsi capire", "hacerse entender", "Non riesco a farmi capire."],
-                     ["farsi vivo", "dar señales de vida", "Non si fa più vivo."],
-                     ["far finta di", "hacer de cuenta que", "Fa finta di dormire."],
-                     ["far cadere", "tirar sin querer (se me cayó)", "Ho fatto cadere il vaso."],
-                     ["far entrare", "hacer pasar", "Fallo entrare."],
-                     ["far conoscere", "presentar a alguien", "Te lo faccio conoscere."],
-                     ["dare da fare", "dar trabajo", "Questo lavoro mi dà da fare."],
-                     ["farcela", "lograrlo", "Ce l'ho fatta!"]]},
-  "tip": "Para cosas concretas se dice *far vedere*: *fammi vedere*. "
-         "*Mostrare* es normal, pero más formal o abstracto: *mostrare interesse*."},
+   "rows": [["far vedere", "mostrar", "Fammi vedere la foto."],
+    ["far sapere", "avisar", "Ti faccio sapere domani."],
+    ["far notare / far presente", "hacer notar (*presente*: formal)", "Le ho fatto presente il problema."],
+    ["farsi capire", "hacerse entender", "Non riesco a farmi capire."],
+    ["farsi vivo", "dar señales de vida", "Non si fa più vivo."],
+    ["far finta di", "hacer de cuenta que", "Fa finta di dormire."],
+    ["far cadere", "tirar sin querer (se me cayó)", "Ho fatto cadere il vaso."],
+    ["far entrare", "hacer pasar", "Fallo entrare."],
+    ["far conoscere", "presentar a alguien", "Te lo faccio conoscere."],
+    ["dare da fare", "dar trabajo", "Questo lavoro mi dà da fare."],
+    ["farcela", "lograrlo", "Ce l'ho fatta!"]]},
+  "ex": [["*Fammi vedere* la foto.", "Mostrame la foto."],
+   ["Ti *faccio sapere* domani.", "Te aviso mañana."],
+   ["Non *si fa* più *vivo*.", "Ya no da señales de vida."],
+   ["*Fa finta di* niente.", "Se hace el distraído."]]},
 
- {"h": "El agente con da: mandar a alguien",
-  "r": "Con *fare* y *farsi*, quien ejecuta puede ir con *da*: sobre todo un oficio, un profesional o una empresa.",
-  "ex": [["Ho fatto riparare la macchina *dal meccanico*.", "Mandé a arreglar el auto al mecánico."],
-         ["Si è fatto tagliare i capelli *da Gino*.", "Se cortó el pelo con Gino."],
-         ["Mi sono fatta operare *dal dottor Rossi*.", "Me operó el doctor Rossi."],
-         ["Faccio pulire l'ufficio *da una ditta* esterna.", "Hago limpiar la oficina a una empresa externa."]],
+ {"h": "Dal meccanico, da Gino: por quién",
+  "r": ("Quién lo hizo va con *da*: *mi sono fatto tagliare i capelli **da** Gino*; *ho fatto "
+   "riparare la macchina **dal** meccanico*."),
   "table": {"head": ["Construcción", "Quién ejecuta", "Ejemplo"],
-            "rows": [["fare + inf. + a", "alguien cercano, un dato más", "Faccio leggere il libro a Marco."],
-                     ["fare + inf. + da", "un servicio o un oficio", "Faccio riparare l'auto dal meccanico."],
-                     ["farsi + inf. + da", "siempre con da", "Mi sono fatto visitare da un medico."]]},
-  "warn": "Con *farsi* el agente va siempre con *da*, nunca con *a*: *mi sono fatto fare un vestito da una sarta*."},
+   "rows": [["fare + inf. + a", "alguien cercano, un dato más", "Faccio leggere il libro a Marco."],
+    ["fare + inf. + da", "un servicio o un oficio", "Faccio riparare l'auto dal meccanico."],
+    ["farsi + inf. + da", "siempre con da", "Mi sono fatto visitare da un medico."]]},
+  "ex": [["Ho fatto riparare la macchina *dal meccanico*.", "Mandé a arreglar el auto al mecánico."],
+   ["Si è fatto tagliare i capelli *da Gino*.", "Se cortó el pelo con Gino."],
+   ["Mi sono fatta operare *dal dottor Rossi*.", "Me operó el doctor Rossi."],
+   ["Faccio pulire l'ufficio *da una ditta* esterna.", "Hago limpiar la oficina a una empresa externa."]]},
 
- {"h": "Pronombres, participio y modales",
-  "r": "El participio concuerda con el pronombre directo que va delante: *l'ho fatta riparare*, *li ho lasciati uscire*.",
+ {"h": "L'ho fatta riparare: en pasado",
+  "r": ("En pasado, el final copia a la palabrita de adelante, como siempre: *la macchina? L'ho "
+   "fatt**a** riparare*; *i bambini? Li ho lasciat**i** uscire*."),
   "ex": [["*L'ho fatta* riparare ieri.", "La mandé a arreglar ayer."],
-         ["*Li ho lasciati* uscire.", "Los dejé salir."],
-         ["*Gliel'ho fatta* leggere.", "Se la hice leer."],
-         ["*Fammelo* sapere presto.", "Avisame pronto."],
-         ["Non *lo posso far* entrare.", "No puedo hacerlo entrar."]],
-  "warn": "Concuerda con el pronombre, no con el infinitivo: *l'ho fatta riparare* (la macchina), *l'ho fatto riparare* (il computer).",
-  "tip": "Con un modal, el pronombre elige lugar: *lo devo far venire* o *devo farlo venire*, pero nunca «devo far venirlo»."},
+   ["*Li ho lasciati* uscire.", "Los dejé salir."],
+   ["*Gliel'ho fatta* leggere.", "Se la hice leer."],
+   ["*Fammelo* sapere presto.", "Avisame pronto."],
+   ["Non *lo posso far* entrare.", "No puedo hacerlo entrar."]]},
 ]},
 
 41: {
-"intro": "Vas a elegir entre tres construcciones después de ver, oír y "
-         "sentir, cada una con otro enfoque. El castellano casi siempre usa "
-         "una sola.",
+"intro": ("«Vi a María salir», «la oí cantar»: después de ver y oír, el castellano y el italiano "
+   "hacen casi lo mismo. Esta semana mirás los pocos lugares donde no, y todo lo que puede "
+   "querer decir *sentire*."),
 "blocks": [
- {"h": "Las tres opciones",
-  "r": "Tras *vedere* y *sentire*: infinitivo, *che* + indicativo o "
-       "relativa con *che*. En el habla gana el **infinitivo**.",
-  "ex": [["Ho visto Maria *uscire*.", "Vi a María salir."],
-         ["Ho visto *che* Maria *usciva*.", "Vi que María estaba saliendo."],
-         ["Ho visto Maria *che usciva*.", "Vi a María que salía."]],
+ {"h": "Ho visto Maria uscire",
+  "r": ("«Vi a María salir» es *ho visto Maria uscire*, con el verbo sin cambiar. También se "
+   "puede decir *ho visto Maria **che usciva***, vi a María que salía."),
+  "p": ["Las dos son normales. La primera cuenta el hecho entero; la segunda la muestra mientras sale."],
   "table": {"head": ["Construcción", "Enfoque", "Ejemplo"],
-            "rows": [["+ infinitivo", "el hecho completo", "Ho visto Maria uscire."],
-                     ["+ che + indicativo", "lo que constatás (me di cuenta de que)", "Ho visto che Maria usciva."],
-                     ["+ che (relativa)", "la acción en curso, sorprendida", "Ho visto Maria che usciva."]]},
-  "warn": "Sin *a* delante de la persona: *ho visto Maria uscire*, no «ho "
-          "visto a Maria uscire».",
-  "tip": "Con *guardare* y *ascoltare*, solo infinitivo o relativa: *guardo i bambini giocare*, *guardo i bambini che giocano*.",
+   "rows": [["+ infinitivo", "el hecho completo", "Ho visto Maria uscire."],
+    ["+ che + indicativo", "lo que constatás (me di cuenta de que)", "Ho visto che Maria usciva."],
+    ["+ che (relativa)", "la acción en curso, sorprendida", "Ho visto Maria che usciva."]]},
+  "ex": [["Ho visto Maria *uscire*.", "Vi a María salir."],
+   ["Ho visto *che* Maria *usciva*.", "Vi que María estaba saliendo."],
+   ["Ho visto Maria *che usciva*.", "Vi a María que salía."]],
+  "warn": "La «a» de «vi **a** María» no va: *ho visto Maria*.",
   "more": ["*udire* (oír) funciona igual, pero es de registro escrito."]},
 
- {"h": "Dónde va el objeto",
-  "r": "El sustantivo puede ir antes o después del infinitivo. El pronombre "
-       "va **delante del verbo de percepción**.",
+ {"h": "L'ho sentita cantare",
+  "r": ("La palabrita va con *vedere* o *sentire*, igual que en castellano: ***l'**ho sentita "
+   "cantare*, la oí cantar; ***li** ho visti entrare*, los vi entrar."),
   "ex": [["Ho sentito cantare *Maria*.", "Oí cantar a María."],
-         ["Ho sentito *Maria* cantare.", "Oí a María cantar."],
-         ["*L'ho sentita* cantare.", "La oí cantar."],
-         ["*Li ho visti* entrare.", "Los vi entrar."]],
-  "warn": "El participio concuerda con el pronombre directo, como siempre: "
-          "*l'ho vista uscire*, *li ho sentiti parlare*. Los correctores lo "
-          "buscan."},
+   ["Ho sentito *Maria* cantare.", "Oí a María cantar."],
+   ["*L'ho sentita* cantare.", "La oí cantar."],
+   ["*Li ho visti* entrare.", "Los vi entrar."]],
+  "warn": "En pasado, el final la copia: *l'ho sentit**a***, *li ho vist**i***."},
 
- {"h": "La pasiva de percepción",
-  "r": "Si la acción recae sobre el sujeto: verbo de percepción "
-       "**reflexivo** + infinitivo.",
+ {"h": "Si è sentito chiamare: oyó que lo llamaban",
+  "r": ("Si lo que oíste te lo hacían a vos, *mi sono sentito* y el verbo: ***mi sono sentito "
+   "chiamare** per nome*, oí que me llamaban por mi nombre. Es corto y no hace falta decir "
+   "quién."),
   "ex": [["*Si è sentito chiamare*.", "Oyó que lo llamaban."],
-         ["*Mi sono sentito chiamare* per nome.", "Oí que me llamaban por mi nombre."],
-         ["*Si è visto rifiutare* la richiesta.", "Vio cómo le rechazaban el pedido."]]},
+   ["*Mi sono sentito chiamare* per nome.", "Oí que me llamaban por mi nombre."],
+   ["*Si è visto rifiutare* la richiesta.", "Vio cómo le rechazaban el pedido."]]},
 
- {"h": "sentire, un verbo que abarca mucho",
-  "r": "*sentire* cubre oír, sentir, probar y enterarse. Con pronombres "
-       "forma *sentirsi* y *sentirsela*.",
-  "ex": [["Non ti *sento*.", "No te escucho."],
-         ["*Senti* che buono!", "¡Probá qué rico!"],
-         ["*Ho sentito* che parti.", "Me enteré de que te vas."],
-         ["Come *ti senti*?", "¿Cómo te sentís?"]],
+ {"h": "Senti! Oír, sentir, probar, enterarse",
+  "r": ("*Sentire* reúne varios de los nuestros: oír, *non ti sento*; probar o percibir, *senti "
+   "che buono!*; enterarse, *ho sentito che parti*; y sentirse, *come ti senti?*"),
+  "p": ["Al teléfono, *ci sentiamo!* es «¡hablamos!». Y *senti…* al empezar es nuestro «mirá…»."],
   "table": {"head": ["Uso", "Ejemplo", "Castellano"],
-            "rows": [["oír", "Non ti sento.", "No te escucho."],
-                     ["sentir físicamente", "Sento freddo.", "Tengo frío."],
-                     ["probar / oler", "Senti che buono!", "¡Probá qué rico!"],
-                     ["saber por alguien", "Ho sentito che parti.", "Me enteré de que te vas."],
-                     ["sentirsi", "Come ti senti?", "¿Cómo te sentís?"],
-                     ["sentirsela", "Non me la sento.", "No me animo."]]},
-  "tip": "*Ci sentiamo!* = «hablamos» (despedida telefónica). *Senti...* "
-         "abre un tema, como el «mirá» rioplatense."},
+   "rows": [["oír", "Non ti sento.", "No te escucho."],
+    ["sentir físicamente", "Sento freddo.", "Tengo frío."],
+    ["probar / oler", "Senti che buono!", "¡Probá qué rico!"],
+    ["saber por alguien", "Ho sentito che parti.", "Me enteré de que te vas."],
+    ["sentirsi", "Come ti senti?", "¿Cómo te sentís?"],
+    ["sentirsela", "Non me la sento.", "No me animo."]]},
+  "ex": [["Non ti *sento*.", "No te escucho."],
+   ["*Senti* che buono!", "¡Probá qué rico!"],
+   ["*Ho sentito* che parti.", "Me enteré de que te vas."],
+   ["Come *ti senti*?", "¿Cómo te sentís?"]]},
 
- {"h": "stare a guardare, eccolo che arriva",
-  "r": "Quedarse haciendo algo es *stare* + ***a*** + infinitivo, no "
-       "gerundio. Y «ahí viene» es *eccolo che* + presente.",
-  "ex": [["Stava alla finestra *a guardare* la gente.", "Estaba en la ventana mirando a la gente."],
-         ["Non stare lì *a guardarmi*: aiutami!", "No te quedes ahí mirándome: ¡ayudame!"],
-         ["Ha passato la giornata *a leggere*.", "Se pasó el día leyendo."],
-         ["*Eccola che* arriva.", "Ahí viene."],
-         ["*Eccoli che* parlano con Nina.", "Ahí están, hablando con Nina."]],
+ {"h": "Stare a guardare; eccolo che arriva",
+  "qq": [{"prompt": "Traducí: «Se pasa el día mirando la tele.»",
+    "answer": "Passa la giornata a guardare la tv.",
+    "options": ["Passa la giornata a guardare la tv.", "Passa la giornata guardare la tv.", "Passa la giornata di guardare la tv."],
+    "why": "*Passare la giornata* pide *a* + infinitivo: *a guardare*."},
+   {"prompt": "¿Qué significa «Eccola che arriva»?",
+    "answer": "Ahí viene.",
+    "options": ["Ahí viene.", "Ya llegó.", "Va a llegar."],
+    "why": "*Ecco* muestra lo que tenés delante: está llegando ahora mismo."}],
+  "r": ("«Quedarse mirando» no lleva «-ando»: es *stare **a guardare***. *Ha passato la giornata "
+   "**a leggere***, se pasó el día leyendo."),
+  "p": ["«Ahí viene» es *eccolo che arriva*, y si es ella, *eccola che arriva*."],
   "table": {"head": ["Construcción", "Significa", "Ejemplo"],
-            "rows": [["stare (lì) a + infinitivo", "quedarse haciendo algo", "Sto qui a guardare il mare."],
-                     ["passare il tempo a + infinitivo", "pasarse el tiempo haciendo algo", "Passa la sera a studiare."],
-                     ["essere seduto a + infinitivo", "estar sentado haciendo algo", "Erano seduti a giocare a carte."],
-                     ["eccolo / eccola che + presente", "ahí está, haciendo algo", "Eccolo che arriva."]]},
-  "warn": "El castellano pone gerundio («se pasó el día leyendo»); el "
-          "italiano prefiere *a* + infinitivo: *ha passato la giornata a leggere* "
-          "(con *passare* también vale *leggendo*).",
-  "qq": [{"prompt": "Traducí: «Se pasa el día mirando la tele.»", "answer": "Passa la giornata a guardare la tv.", "options": ["Passa la giornata a guardare la tv.", "Passa la giornata guardare la tv.", "Passa la giornata di guardare la tv."], "why": "*Passare la giornata* pide *a* + infinitivo: *a guardare*."},
-         {"prompt": "¿Qué significa «Eccola che arriva»?", "answer": "Ahí viene.", "options": ["Ahí viene.", "Ya llegó.", "Va a llegar."], "why": "*Ecco* muestra lo que tenés delante: está llegando ahora mismo."}]},
+   "rows": [["stare (lì) a + infinitivo", "quedarse haciendo algo", "Sto qui a guardare il mare."],
+    ["passare il tempo a + infinitivo", "pasarse el tiempo haciendo algo", "Passa la sera a studiare."],
+    ["essere seduto a + infinitivo", "estar sentado haciendo algo", "Erano seduti a giocare a carte."],
+    ["eccolo / eccola che + presente", "ahí está, haciendo algo", "Eccolo che arriva."]]},
+  "ex": [["Stava alla finestra *a guardare* la gente.", "Estaba en la ventana mirando a la gente."],
+   ["Non stare lì *a guardarmi*: aiutami!", "No te quedes ahí mirándome: ¡ayudame!"],
+   ["Ha passato la giornata *a leggere*.", "Se pasó el día leyendo."],
+   ["*Eccola che* arriva.", "Ahí viene."],
+   ["*Eccoli che* parlano con Nina.", "Ahí están, hablando con Nina."]]},
 ]},
 
 42: {
-"intro": "Vas a usar la preposición correcta entre verbo e infinitivo. No "
-         "hay regla: se memoriza, pero por grupos bastante estables.",
+"intro": ("*Cominciare **a***, *smettere **di***, *preferire* sin nada: cada verbo trae su palabra,"
+   " y no hay regla que la adivine. Lo que ayuda es aprenderlos en grupos y siempre dentro "
+   "de una frase. Al final, las fórmulas para un mail formal."),
 "parts": [
  {"h": "Verbos con a y con di + infinitivo", "blocks": [0, 1],
   "ids": ["mj-42-%02d" % n for n in range(1, 6)],
@@ -208,205 +211,217 @@ LESSONS = {
   "match": r"Con la presente|La prego|allegato|Le chiedo|riscontro"},
 ],
 "blocks": [
- {"h": "Verbos con a + infinitivo",
-  "r": "Empezar, seguir, lograr, aprender, ayudar y empujar a otro llevan "
-       "**a** (*ad* ante otra *a*).",
+ {"h": "Comincio a capire, riesco a dormire: con a",
+  "r": ("Con *a* van los de empezar y seguir, *comincio a*, *continuo a*; los de lograr y "
+   "aprender, *riesco a*, *imparo a*; y los de empujar a otro, *aiutare a*, *convincere a*."),
+  "table": {"head": ["Idea", "Verbos", "Ejemplo"],
+   "rows": [["empezar / seguir",
+     "cominciare a (empezar a), continuare a (seguir + -ndo), mettersi a (ponerse a)",
+     "Continuo a studiare."],
+    ["lograr / intentar", "riuscire a (lograr), provare a (probar, intentar)", "Provo a dormire."],
+    ["aprender / enseñar / ayudar", "imparare a, insegnare a, aiutare a", "Mi aiuti a cucinare?"],
+    ["empujar a otro",
+     "invitare a (invitar), convincere a (convencer de), costringere a (obligar)",
+     "L'ho invitato a cena."],
+    ["actitud",
+     ("abituarsi a (acostumbrarse), rinunciare a (renunciar), decidersi a (decidirse), "
+      "sbrigarsi a (apurarse)"),
+     "Sbrigati a finire!"],
+    ["ir o venir para", "andare a, venire a, restare a (quedarse a)", "Vengo a trovarti."],
+    ["hacer mejor", "fare meglio a (mejor + verbo)", "Faresti meglio a partire."]]},
   "ex": [["Ho *cominciato a* studiare italiano.", "Empecé a estudiar italiano."],
-         ["Non *riesco a* capire.", "No logro entender."],
-         ["Mi sono *messo a* ridere.", "Me puse a reír."],
-         ["Mi ha *convinto a* restare.", "Me convenció de quedarme."]],
-  "table": {"head": ["Idea", "Verbos", "Ejemplo"],
-            "rows": [["empezar / seguir", "cominciare a (empezar a), continuare a (seguir + -ndo), mettersi a (ponerse a)", "Continuo a studiare."],
-                     ["lograr / intentar", "riuscire a (lograr), provare a (probar, intentar)", "Provo a dormire."],
-                     ["aprender / enseñar / ayudar", "imparare a, insegnare a, aiutare a", "Mi aiuti a cucinare?"],
-                     ["empujar a otro", "invitare a (invitar), convincere a (convencer de), costringere a (obligar)", "L'ho invitato a cena."],
-                     ["actitud", "abituarsi a (acostumbrarse), rinunciare a (renunciar), decidersi a (decidirse), sbrigarsi a (apurarse)", "Sbrigati a finire!"],
-                     ["ir o venir para", "andare a, venire a, restare a (quedarse a)", "Vengo a trovarti."],
-                     ["hacer mejor", "fare meglio a (mejor + verbo)", "Faresti meglio a partire."]]},
-  "warn": "«Me convenció **de**» y «me obligó **a**»: en italiano los dos "
-          "con *a*: *mi ha convinto a restare*.",
-  "tip": "*riuscire* va con *essere*, como *uscire*: *sono riuscito a finire*, logré terminar."},
+   ["Non *riesco a* capire.", "No logro entender."],
+   ["Mi sono *messo a* ridere.", "Me puse a reír."],
+   ["Mi ha *convinto a* restare.", "Me convenció de quedarme."]],
+  "warn": "«Me convenció **de** quedarme» es *mi ha convinto **a** restare*."},
 
- {"h": "Verbos con di + infinitivo",
-  "r": "Terminar, dejar, tratar, decidir, pensar, recordar, prometer y "
-       "muchas expresiones con *avere* o *essere* llevan **di**.",
-  "tip": "Con *a*, en cambio: *essere pronto a*, *essere abituato a*, "
-         "*essere disposto a* (*sono pronto a partire*).",
+ {"h": "Ho deciso di partire, smetto di fumare: con di",
+  "r": ("Con *di* van los de terminar, *finire di*, *smettere di*; los de pensar y decidir, "
+   "*pensare di*, *decidere di*; los de decir, *promettere di*, *dire di*; y *avere voglia "
+   "di*, *avere bisogno di*."),
+  "p": ["En muchos el castellano no pone nada, «decidí irme», «espero verte», y ahí es donde se olvida."],
+  "table": {"head": ["Idea", "Verbos", "Ejemplo"],
+   "rows": [["terminar / dejar",
+     "finire di (terminar de), smettere di (dejar de); finire per = acabar haciendo",
+     "Ho smesso di fumare."],
+    ["intentar / decidir",
+     "cercare di (tratar de), tentare di (intentar), decidere di (decidir)",
+     "Cerca di dormire."],
+    ["pensar / creer / esperar", "pensare di (pensar + verbo), credere di, sperare di", "Spero di vederti."],
+    ["memoria", "dimenticare di (olvidarse de), ricordarsi di (acordarse de)", "Ricordati di chiamare."],
+    ["compromiso",
+     "promettere di (prometer), accettare di (aceptar), rifiutare di (negarse a)",
+     "Ha accettato di venire."],
+    ["pedir o decir a otro",
+     "chiedere di (pedir), dire di (decir que), ordinare di, pregare di (rogar), proibire di (prohibir)",
+     "Gli ho detto di venire."],
+    ["sentimientos",
+     "vergognarsi di (darle vergüenza), stufarsi di (hartarse), sforzarsi di (esforzarse)",
+     "Mi sono stufato di aspettare."],
+    ["expresiones con avere",
+     "avere bisogno di, avere voglia di, avere paura di (y essere contento di)",
+     "Ho voglia di uscire."]]},
   "ex": [["Ho *smesso di* fumare.", "Dejé de fumar."],
-         ["*Cerca di* capire.", "Tratá de entender."],
-         ["Ho *deciso di* partire.", "Decidí irme."],
-         ["Ho *voglia di* uscire.", "Tengo ganas de salir."],
-         ["Alla fine *ha finito per* accettare.", "Al final terminó aceptando."]],
-  "table": {"head": ["Idea", "Verbos", "Ejemplo"],
-            "rows": [["terminar / dejar", "finire di (terminar de), smettere di (dejar de); finire per = acabar haciendo", "Ho smesso di fumare."],
-                     ["intentar / decidir", "cercare di (tratar de), tentare di (intentar), decidere di (decidir)", "Cerca di dormire."],
-                     ["pensar / creer / esperar", "pensare di (pensar + verbo), credere di, sperare di", "Spero di vederti."],
-                     ["memoria", "dimenticare di (olvidarse de), ricordarsi di (acordarse de)", "Ricordati di chiamare."],
-                     ["compromiso", "promettere di (prometer), accettare di (aceptar), rifiutare di (negarse a)", "Ha accettato di venire."],
-                     ["pedir o decir a otro", "chiedere di (pedir), dire di (decir que), ordinare di, pregare di (rogar), proibire di (prohibir)", "Gli ho detto di venire."],
-                     ["sentimientos", "vergognarsi di (darle vergüenza), stufarsi di (hartarse), sforzarsi di (esforzarse)", "Mi sono stufato di aspettare."],
-                     ["expresiones con avere", "avere bisogno di, avere voglia di, avere paura di (y essere contento di)", "Ho voglia di uscire."]]},
-  "warn": "Donde el castellano no pone nada, suele ir *di*: *ho deciso di "
-          "partire*, *spero di vederti*. Pero no con los modales (*voglio partire*) ni con "
-          "*riuscire* y *provare*: piden *a*.",
-  "more": ["«Pedirle a alguien que haga» no lleva *che*: persona con *a* "
-           "(indirecto) + *di* + infinitivo: *le ho chiesto di rimanere*, "
-           "*gli ho detto di venire*. Con *convincere*, *costringere*, "
-           "*invitare* la persona es directa y va *a*: *la costringo a "
-           "rimanere*.",
-           "Ojo con *decidere di* (decidir) y *decidersi a* (decidirse): *ho "
-           "deciso di partire*, *mi sono decisa a lasciarlo*."]},
+   ["*Cerca di* capire.", "Tratá de entender."],
+   ["Ho *deciso di* partire.", "Decidí irme."],
+   ["Ho *voglia di* uscire.", "Tengo ganas de salir."],
+   ["Alla fine *ha finito per* accettare.", "Al final terminó aceptando."]],
+  "more": [("«Pedirle a alguien que haga» no lleva *che*: persona con *a* (indirecto) + *di* + "
+    "infinitivo: *le ho chiesto di rimanere*, *gli ho detto di venire*. Con *convincere*, "
+    "*costringere*, *invitare* la persona es directa y va *a*: *la costringo a rimanere*."),
+   ("Ojo con *decidere di* (decidir) y *decidersi a* (decidirse): *ho deciso di partire*, *mi"
+    " sono decisa a lasciarlo*.")]},
 
- {"h": "Verbos sin preposición",
-  "r": "**Sin preposición**: los modales (*volere, potere, dovere, sapere*), "
-       "*preferire, desiderare, osare* y *basta, bisogna, conviene, è "
-       "meglio*.",
+ {"h": "Preferisco restare, so nuotare: sin nada",
+  "r": ("Van directo los mismos que en castellano: *volere*, *potere*, *dovere*, *sapere*, "
+   "*preferire*. Y también *mi piace leggere*, *conviene partire presto*, *è meglio "
+   "aspettare*."),
   "ex": [["*Preferisco restare* a casa.", "Prefiero quedarme en casa."],
-         ["*So nuotare*.", "Sé nadar."],
-         ["*Conviene partire* presto.", "Conviene salir temprano."],
-         ["*Mi piace leggere*.", "Me gusta leer."]],
-  "tip": "Tampoco llevan preposición *fare*, *lasciare*, los de percepción "
-         "(*vedo uscire*), *piacere*, *odiare* ni *è necessario, è "
-         "importante, sembra* + infinitivo."},
+   ["*So nuotare*.", "Sé nadar."],
+   ["*Conviene partire* presto.", "Conviene salir temprano."],
+   ["*Mi piace leggere*.", "Me gusta leer."]]},
 
- {"h": "Los que cambian respecto del castellano",
-  "r": "Estos verbos rigen **distinto** que en castellano: con otra "
-       "preposición o sin ninguna.",
-  "ex": [["*Ho sposato* Laura.", "Me casé con Laura."],
-         ["*Aspetto* Marco.", "Espero a Marco."],
-         ["*Le telefono* stasera.", "La llamo esta noche."],
-         ["*Penso a* te.", "Pienso en vos."]],
+ {"h": "Ho sposato Laura, le telefono",
+  "r": ("Algunos se arman distinto que los nuestros. Sin nada: *ho sposato Laura*, me casé "
+   "**con** Laura; *aspetto Marco*, espero **a** Marco. Con otra palabra: *penso **a** te*, "
+   "pienso **en** vos."),
   "table": {"head": ["Italiano", "Castellano"],
-            "rows": [["pensare a qualcosa / pensare di fare", "pensar en algo / pensar hacer"],
-                     ["che pensi di...?", "¿qué opinás de...? (*di* = opinión)"],
-                     ["sognare qualcuno", "soñar con alguien"],
-                     ["entrare in casa", "entrar a / en casa"],
-                     ["salire su un treno", "subir a un tren"],
-                     ["innamorarsi di", "enamorarse de"],
-                     ["sposare qualcuno", "casarse con alguien"],
-                     ["telefonare a qualcuno", "llamar a alguien (gli telefono)"],
-                     ["cercare qualcosa / aspettare qualcuno", "buscar algo / esperar a alguien"],
-                     ["chiedere a qualcuno di fare", "pedirle a alguien que haga"],
-                     ["dipendere da, fidarsi di, accorgersi di", "depender de, fiarse de, darse cuenta de"],
-                     ["occuparsi di, servire a, credere in", "ocuparse de, servir para, creer en"],
-                     ["credere a qualcuno", "creerle a alguien (gli credo)"],
-                     ["pagare qualcosa a qualcuno", "pagarle algo a alguien"],
-                     ["partecipare a", "participar en"],
-                     ["contare su, informarsi su", "contar con, informarse sobre (con pronombre, *su di*: *su di te*)"],
-                     ["scusarsi con qualcuno", "pedirle disculpas a alguien"],
-                     ["ringraziare qualcuno per / di", "agradecerle algo a alguien"]]},
-  "warn": "*Sposare* y *aspettare* van sin *a*: *ho sposato Laura*, *aspetto "
-          "Marco*. Y *telefonare* pide indirecto: *le telefono*, nunca «la "
-          "telefono»."},
+   "rows": [["pensare a qualcosa / pensare di fare", "pensar en algo / pensar hacer"],
+    ["che pensi di...?", "¿qué opinás de...? (*di* = opinión)"],
+    ["sognare qualcuno", "soñar con alguien"],
+    ["entrare in casa", "entrar a / en casa"],
+    ["salire su un treno", "subir a un tren"],
+    ["innamorarsi di", "enamorarse de"],
+    ["sposare qualcuno", "casarse con alguien"],
+    ["telefonare a qualcuno", "llamar a alguien (gli telefono)"],
+    ["cercare qualcosa / aspettare qualcuno", "buscar algo / esperar a alguien"],
+    ["chiedere a qualcuno di fare", "pedirle a alguien que haga"],
+    ["dipendere da, fidarsi di, accorgersi di", "depender de, fiarse de, darse cuenta de"],
+    ["occuparsi di, servire a, credere in", "ocuparse de, servir para, creer en"],
+    ["credere a qualcuno", "creerle a alguien (gli credo)"],
+    ["pagare qualcosa a qualcuno", "pagarle algo a alguien"],
+    ["partecipare a", "participar en"],
+    ["contare su, informarsi su",
+     "contar con, informarse sobre (con pronombre, *su di*: *su di te*)"],
+    ["scusarsi con qualcuno", "pedirle disculpas a alguien"],
+    ["ringraziare qualcuno per / di", "agradecerle algo a alguien"]]},
+  "ex": [["*Ho sposato* Laura.", "Me casé con Laura."],
+   ["*Aspetto* Marco.", "Espero a Marco."],
+   ["*Le telefono* stasera.", "La llamo esta noche."],
+   ["*Penso a* te.", "Pienso en vos."]],
+  "warn": "*Telefonare* lleva *a*, y por eso «la llamo» es ***le** telefono*."},
 
  {"h": "Cómo estudiar esto",
-  "r": "No memorices listas: memorizá **la frase entera**, con la "
-       "preposición pegada al verbo.",
+  "r": ("No estudies una lista. Guardá una frase tuya con cada uno, *non riesco a dormire*, *ho "
+   "smesso di fumare*. Cuando la necesites, va a salir entera."),
   "ex": [["Non *riesco a* capire.", "No logro entender."],
-         ["Mi sono *abituato ad* alzarmi presto.", "Me acostumbré a levantarme temprano."],
-         ["Ho *bisogno di* dormire.", "Necesito dormir."]],
+   ["Mi sono *abituato ad* alzarmi presto.", "Me acostumbré a levantarme temprano."],
+   ["Ho *bisogno di* dormire.", "Necesito dormir."]],
   "tip": "Así la preposición se recupera sola al hablar: sale con la frase."},
 
- {"h": "Verbos del mail formal",
-  "r": "En el mail formal manda el régimen: *pregare* pide objeto directo, *chiedere* indirecto; *rivolgersi* y *provvedere* piden *a*.",
-  "ex": [["*La prego di* inviarmi il documento.", "Le ruego que me envíe el documento."],
-         ["*Le chiedo di* confermare la data.", "Le pido que confirme la fecha."],
-         ["*Mi sono rivolto* all'ufficio competente.", "Me dirigí a la oficina competente."],
-         ["*Provvederemo a* rispondere entro una settimana.", "Nos ocuparemos de responder en una semana."],
-         ["*Sono tenuto a* informarLa che il termine è scaduto.", "Estoy obligado a informarle que el plazo venció."]],
+ {"h": "La prego di, Le chiedo di",
+  "r": ("Para pedir en un mail formal, *La prego di inviarmi il documento*, le ruego que me envíe"
+   " el documento, o *Le chiedo di confermare la data*."),
   "table": {"head": ["Verbo", "Régimen", "Ejemplo"],
-            "rows": [["pregare + persona", "directo", "La prego di attendere."],
-                     ["chiedere + persona", "indirecto", "Le chiedo di attendere."],
-                     ["comunicare + persona", "indirecto", "Le comunico che la pratica è chiusa."],
-                     ["essere tenuto + inf.", "a", "Siamo tenuti a rispettare il termine."],
-                     ["riservarsi + inf.", "di", "Mi riservo di ricorrere."],
-                     ["restare in attesa + nombre", "di", "Resto in attesa di una risposta."]]},
-  "warn": "*La prego* lleva pronombre directo; *Le chiedo*, indirecto. No las mezcles: «la chiedo di» es un error, y «le prego di» no es la norma culta."},
+   "rows": [["pregare + persona", "directo", "La prego di attendere."],
+    ["chiedere + persona", "indirecto", "Le chiedo di attendere."],
+    ["comunicare + persona", "indirecto", "Le comunico che la pratica è chiusa."],
+    ["essere tenuto + inf.", "a", "Siamo tenuti a rispettare il termine."],
+    ["riservarsi + inf.", "di", "Mi riservo di ricorrere."],
+    ["restare in attesa + nombre", "di", "Resto in attesa di una risposta."]]},
+  "ex": [["*La prego di* inviarmi il documento.", "Le ruego que me envíe el documento."],
+   ["*Le chiedo di* confermare la data.", "Le pido que confirme la fecha."],
+   ["*Mi sono rivolto* all'ufficio competente.", "Me dirigí a la oficina competente."],
+   ["*Provvederemo a* rispondere entro una settimana.", "Nos ocuparemos de responder en una semana."],
+   ["*Sono tenuto a* informarLa che il termine è scaduto.", "Estoy obligado a informarle que el plazo venció."]],
+  "warn": "Una lleva *La* y la otra *Le*. *Pregare* va sin *a*, y *chiedere **a** qualcuno*, con *a*."},
 
- {"h": "Con la presente, in allegato, in attesa di",
-  "r": "Apertura, adjunto y cierre del mail formal son fórmulas fijas: usalas enteras, sin traducir del castellano.",
-  "ex": [["*Con la presente* chiedo di essere informato sull'esito.", "Por la presente solicito que se me informe sobre el resultado."],
-         ["*In allegato* trova il modulo compilato.", "Adjunto encontrará el formulario completo."],
-         ["*Resto a disposizione per* eventuali chiarimenti.", "Quedo a disposición para eventuales aclaraciones."],
-         ["Non *sono in grado di* fornire altri dettagli.", "No estoy en condiciones de dar más detalles."],
-         ["*In attesa di* Suo riscontro, porgo *distinti saluti*.", "En espera de su respuesta, saludo atentamente."]],
+ {"h": "In allegato, resto a disposizione",
+  "r": ("Un mail formal se arma con frases hechas, y conviene copiarlas tal cual. Para empezar, "
+   "*con la presente chiedo…* Para el adjunto, *in allegato trova…* Para cerrar, *resto a "
+   "disposizione*."),
   "table": {"head": ["Fórmula", "Función", "En castellano"],
-            "rows": [["Gentile Signora / Gentile Dott.ssa Rossi", "saludo de apertura (el más usado)", "Estimada señora / doctora Rossi"],
-                     ["Egregio Dottore / Egregio Avvocato", "apertura muy formal, a un hombre", "Distinguido doctor / abogado"],
-                     ["Spettabile Ditta (Spett.le)", "apertura a una empresa o una oficina", "Señores (de la empresa)"],
-                     ["con la presente", "abrir el motivo", "por la presente"],
-                     ["in allegato", "señalar el adjunto", "adjunto"],
-                     ["essere in grado di", "capacidad", "estar en condiciones de"],
-                     ["avere la possibilità di", "posibilidad", "tener la posibilidad de"],
-                     ["mostrarsi disposto a", "actitud", "mostrarse dispuesto a"],
-                     ["resto in attesa di", "cierre", "quedo a la espera de"]]},
-  "warn": "En un mail formal, *Lei* y sus formas van con mayúscula: *Le scrivo*, *Suo riscontro*, *informarLa*."},
+   "rows": [["Gentile Signora / Gentile Dott.ssa Rossi", "saludo de apertura (el más usado)", "Estimada señora / doctora Rossi"],
+    ["Egregio Dottore / Egregio Avvocato", "apertura muy formal, a un hombre", "Distinguido doctor / abogado"],
+    ["Spettabile Ditta (Spett.le)", "apertura a una empresa o una oficina", "Señores (de la empresa)"],
+    ["con la presente", "abrir el motivo", "por la presente"],
+    ["in allegato", "señalar el adjunto", "adjunto"],
+    ["essere in grado di", "capacidad", "estar en condiciones de"],
+    ["avere la possibilità di", "posibilidad", "tener la posibilidad de"],
+    ["mostrarsi disposto a", "actitud", "mostrarse dispuesto a"],
+    ["resto in attesa di", "cierre", "quedo a la espera de"]]},
+  "ex": [["*Con la presente* chiedo di essere informato sull'esito.",
+    "Por la presente solicito que se me informe sobre el resultado."],
+   ["*In allegato* trova il modulo compilato.", "Adjunto encontrará el formulario completo."],
+   ["*Resto a disposizione per* eventuali chiarimenti.", "Quedo a disposición para eventuales aclaraciones."],
+   ["Non *sono in grado di* fornire altri dettagli.", "No estoy en condiciones de dar más detalles."],
+   ["*In attesa di* Suo riscontro, porgo *distinti saluti*.", "En espera de su respuesta, saludo atentamente."]],
+  "warn": "*Lei*, *Le* y *Suo* se escriben con mayúscula."},
 ]},
 
 43: {
-"intro": "Vas a aprovechar el infinitivo como sustantivo, como orden "
-         "impersonal y en lugar de una subordinada. Acorta las frases y sube "
-         "el registro.",
+"intro": ("El verbo sin cambiar, *mangiare*, *partire*, sirve para mucho más que el diccionario: "
+   "para nombrar una acción, para dar instrucciones en un cartel y para acortar una frase "
+   "larga. Casi todo coincide con el castellano."),
 "blocks": [
- {"h": "El infinitivo sustantivado",
-  "r": "Con artículo, el infinitivo funciona como **sustantivo masculino**: "
-       "*il mangiare*, *il dolce far niente*.",
+ {"h": "Il camminare fa bene",
+  "r": ("Igual que «el comer» o «el andar», un verbo con artículo se vuelve una cosa: *il "
+   "camminare fa bene*, *con l'andare del tempo*, con el paso del tiempo."),
   "ex": [["*Il camminare* fa bene alla salute.", "Caminar hace bien a la salud."],
-         ["Con *l'andare* del tempo.", "Con el paso del tiempo."],
-         ["*Sul far* del giorno.", "Al despuntar el día."],
-         ["C'era *un continuo andare e venire*.", "Había un ir y venir constante."]],
-  "more": ["Es más frecuente que en castellano y suena literario pero "
-           "natural."],
-  "tip": "Lleva complementos y pronombres como un sustantivo: *il suo "
-         "continuo lamentarsi* (sus quejas constantes). En castellano "
-         "suele quedar mejor un sustantivo."},
+   ["Con *l'andare* del tempo.", "Con el paso del tiempo."],
+   ["*Sul far* del giorno.", "Al despuntar el día."],
+   ["C'era *un continuo andare e venire*.", "Había un ir y venir constante."]],
+  "more": ["Es más frecuente que en castellano y suena literario pero natural."]},
 
- {"h": "El infinitivo compuesto",
-  "r": "*avere* o *essere* + participio. **Obligatorio después de *dopo***, "
-       "y frecuente para hablar de algo ya hecho.",
+ {"h": "Dopo aver mangiato, credo di aver capito",
+  "r": ("Para algo que ya está hecho, *aver* o *essere* y el verbo: *credo di **aver capito***, "
+   "creo haber entendido. Después de *dopo* va siempre así: *dopo **aver mangiato***."),
   "ex": [["*Dopo aver mangiato*, siamo usciti.", "Después de comer, salimos."],
-         ["*Dopo essere arrivati*, ci siamo riposati.", "Después de llegar, descansamos."],
-         ["Credo di *aver capito*.", "Creo haber entendido."],
-         ["Mi dispiace di *essere arrivato* tardi.", "Lamento haber llegado tarde."]],
-  "warn": "*Dopo* + infinitivo pide el compuesto: *dopo aver...*, *dopo "
-          "essere...*. *Prima di* va con el simple (*prima di fare colazione*), salvo "
-          "para subrayar lo terminado: *prima di aver finito*.",
-  "tip": "Los pronombres se pegan al auxiliar: *dopo avergli parlato* "
-         "(después de hablarle), *grazie di averci aiutato*, *sono contento "
-         "di essermi divertito*."},
+   ["*Dopo essere arrivati*, ci siamo riposati.", "Después de llegar, descansamos."],
+   ["Credo di *aver capito*.", "Creo haber entendido."],
+   ["Mi dispiace di *essere arrivato* tardi.", "Lamento haber llegado tarde."]],
+  "warn": ("Nosotros decimos «después de **comer**», y sale *dopo mangiare*. Con *prima di* sí va el"
+   " simple: *prima di mangiare*, *prima di fare colazione*.")},
 
- {"q": [{"prompt": "En un cartel del museo, a todos: «No tocar.»", "answer": "Non toccare", "options": ["Non toccare", "Non tocca", "Non toccate"], "why": "En un cartel la orden va en infinitivo, a nadie en particular: *non toccare*."}, {"prompt": "En el prospecto de un remedio: «Tomar después de comer.»", "stem": "___ dopo i pasti.", "answer": "Assumere", "options": ["Assumere", "Assuma", "Assumi"], "why": "El prospecto no le habla a nadie en particular: infinitivo, *assumere*. *Assuma* sería a un *Lei*, cara a cara."}, {"prompt": "En una puerta de vidrio dice «Tirare». ¿Qué hacés?", "answer": "tirar de la puerta hacia vos", "options": ["tirar de la puerta hacia vos", "empujar la puerta", "tirar algo a la basura"], "why": "*Tirare* es traer hacia vos; empujar es *spingere*, y tirar a la basura, *buttare*."}],
-  "h": "El infinitivo como orden impersonal",
-  "r": "Instrucciones, recetas, carteles y prospectos dan la orden **en "
-       "infinitivo**, a nadie en particular.",
+ {"h": "Spingere, tirare, agitare prima dell'uso",
+  "q": [{"prompt": "En un cartel del museo, a todos: «No tocar.»",
+    "answer": "Non toccare",
+    "options": ["Non toccare", "Non tocca", "Non toccate"],
+    "why": "En un cartel la orden va en infinitivo, a nadie en particular: *non toccare*."},
+   {"prompt": "En el prospecto de un remedio: «Tomar después de comer.»",
+    "stem": "___ dopo i pasti.",
+    "answer": "Assumere",
+    "options": ["Assumere", "Assuma", "Assumi"],
+    "why": ("El prospecto no le habla a nadie en particular: infinitivo, *assumere*. *Assuma* sería a"
+     " un *Lei*, cara a cara.")},
+   {"prompt": "En una puerta de vidrio dice «Tirare». ¿Qué hacés?",
+    "answer": "tirar de la puerta hacia vos",
+    "options": ["tirar de la puerta hacia vos", "empujar la puerta", "tirar algo a la basura"],
+    "why": "*Tirare* es traer hacia vos; empujar es *spingere*, y tirar a la basura, *buttare*."}],
+  "r": ("Los carteles, las recetas y los prospectos dan la orden con el verbo sin cambiar, a "
+   "nadie en particular: *non fumare*, *agitare prima dell'uso*. Es lo mismo que «no fumar»."),
   "ex": [["*Non fumare*.", "No fumar."],
-         ["*Spingere* / *Tirare*.", "Empujar / Tirar."],
-         ["*Cuocere* per dieci minuti.", "Cocinar diez minutos."],
-         ["*Agitare* prima dell'uso.", "Agitar antes de usar."]],
-  "tip": "Dicho a una persona, *non fumare!* es el imperativo negativo de "
-         "*tu*; en un cartel, es impersonal. La forma es la misma."},
+   ["*Spingere* / *Tirare*.", "Empujar / Tirar."],
+   ["*Cuocere* per dieci minuti.", "Cocinar diez minutos."],
+   ["*Agitare* prima dell'uso.", "Agitar antes de usar."]]},
 
- {"h": "En lugar de una subordinada",
-  "r": "Con **el mismo sujeto** en los dos verbos, usá infinitivo en vez de "
-       "*che* + verbo conjugado.",
+ {"h": "Penso di partire, senza salutare",
+  "r": ("Si las dos cosas las hace la misma persona, el italiano prefiere la frase corta: *penso "
+   "**di partire** domani*; *sono uscito **senza salutare***, salí sin saludar."),
+  "p": ["También después de una pregunta: *non so come **ringraziarti***, no sé cómo agradecerte."],
   "ex": [["Penso *di partire* domani.", "Pienso salir mañana."],
-         ["Sono uscito *senza salutare*.", "Salí sin saludar."],
-         ["È troppo tardi *per telefonare*.", "Es muy tarde para llamar."],
-         ["*Invece di* lamentarti, aiutami.", "En vez de quejarte, ayudame."],
-         ["Non so *come ringraziarti*.", "No sé cómo agradecerte."]],
-  "warn": "«Pienso que parto mañana» no se calca: *penso di partire domani*. "
-          "*Penso che* va cuando cambia el sujeto.",
-  "more": ["Igual que en castellano, después de un interrogativo va el "
-           "infinitivo solo: *non so cosa fare* (no sé qué hacer), *mi ha "
-           "detto dove andare* (me dijo adónde ir)."],
-  "tip": "Cuatro conectores + infinitivo: *per* (finalidad), *senza* "
-         "(ausencia), *invece di* (sustitución), *oltre a* (adición)."},
+   ["Sono uscito *senza salutare*.", "Salí sin saludar."],
+   ["È troppo tardi *per telefonare*.", "Es muy tarde para llamar."],
+   ["*Invece di* lamentarti, aiutami.", "En vez de quejarte, ayudame."],
+   ["Non so *come ringraziarti*.", "No sé cómo agradecerte."]],
+  "more": [("Igual que en castellano, después de un interrogativo va el infinitivo solo: *non so cosa"
+    " fare* (no sé qué hacer), *mi ha detto dove andare* (me dijo adónde ir).")]},
 ]},
 
 44: {
-"intro": "Vas a comprimir dos frases en una con gerundio y participio, el "
-         "recurso estrella de la prosa italiana donde el castellano pone "
-         "«como», «cuando» o «después de que».",
+"intro": ("«Volviendo a casa», «terminado el trabajo», «como había terminado»: maneras de meter dos"
+   " frases en una. En italiano escrito aparecen a cada rato. Para leer alcanza con "
+   "reconocerlas, y para escribir, con usar dos o tres."),
 "parts": [
  {"h": "El gerundio", "blocks": [0, 1, 2, 3],
   "match": r"^(?!.*(particip|concisa|terminación)).*(gerundio|mientras|Cómo lo hacés|\bstare\b|ando\b|endo\b|Continuo a)"},
@@ -417,94 +432,89 @@ LESSONS = {
   "match": r"^(?!)"},
 ],
 "blocks": [
- {"h": "El gerundio simple",
-  "r": "*-ando* para *-are*, *-endo* para *-ere* e *-ire*. Irregulares por "
-       "la raíz latina: *facendo, dicendo, bevendo, traducendo, ponendo*.",
-  "ex": [["*Sbagliando* s'impara.", "Equivocándose se aprende."],
-         ["*Essendo* stanco, sono rimasto a casa.", "Como estaba cansado, me quedé en casa."],
-         ["Ho capito il problema *facendo* un disegno.", "Entendí el problema haciendo un dibujo."],
-         ["*Pur sapendolo*, non ha detto niente.", "Aun sabiéndolo, no dijo nada."]],
-  "tip": "*pur* + gerundio = «aunque»: *pur sapendolo* = aunque lo sabía.",
-  "warn": "El gerundio no cuenta algo **posterior**: «se recibió en 2010, "
-          "consiguiendo trabajo en 2012» va con *e*: *si è laureato nel "
-          "2010 e ha trovato lavoro nel 2012*.",
+ {"h": "Facendo, essendo, pur sapendo",
+  "r": ("*Facendo* solo, sin *stare*, une dos frases. Puede decir cómo, *ho capito **facendo** un"
+   " disegno*, o por qué, ***essendo** stanco, sono rimasto a casa*, como estaba cansado."),
+  "p": ["Con *pur* es «aunque»: ***pur sapendolo**, non ha detto niente*."],
   "table": {"head": ["Valor", "Castellano", "Ejemplo"],
-            "rows": [["modo (cómo)", "gerundio, «-ndo»", "Sbagliando s'impara."],
-                     ["causa (por qué)", "como, ya que", "Essendo stanco, resto a casa."],
-                     ["tiempo (cuándo)", "al, mientras", "Tornando a casa, ho visto Luca."],
-                     ["concesión (con pur)", "aunque", "Pur sapendolo, non ha detto niente."]]},
-  "more": ["Los pronombres se pegan al final: *sapendolo*, *guardandoti*, "
-           "*alzandosi*. Y para «seguir haciendo» no va gerundio sino "
-           "*continuare a*: *continuo a studiare* (sigo estudiando)."]},
+   "rows": [["modo (cómo)", "gerundio, «-ndo»", "Sbagliando s'impara."],
+    ["causa (por qué)", "como, ya que", "Essendo stanco, resto a casa."],
+    ["tiempo (cuándo)", "al, mientras", "Tornando a casa, ho visto Luca."],
+    ["concesión (con pur)", "aunque", "Pur sapendolo, non ha detto niente."]]},
+  "ex": [["*Sbagliando* s'impara.", "Equivocándose se aprende."],
+   ["*Essendo* stanco, sono rimasto a casa.", "Como estaba cansado, me quedé en casa."],
+   ["Ho capito il problema *facendo* un disegno.", "Entendí el problema haciendo un dibujo."],
+   ["*Pur sapendolo*, non ha detto niente.", "Aun sabiéndolo, no dijo nada."]],
+  "warn": ("No sirve para lo que pasó después. «Chocó, **muriendo** en el acto» también está mal en "
+   "italiano. Se unen con *e*."),
+  "more": [("Los pronombres se pegan al final: *sapendolo*, *guardandoti*, *alzandosi*. Y para "
+    "«seguir haciendo» no va gerundio sino *continuare a*: *continuo a studiare* (sigo "
+    "estudiando).")]},
 
- {"h": "El gerundio y su sujeto",
-  "r": "El gerundio toma **el sujeto** de la principal; en registro escrito "
-       "puede llevar uno propio: *essendo Marco malato, restiamo a casa*.",
+ {"h": "Uscendo di casa, ho visto Luca: quién sale",
+  "r": ("El que hace las dos cosas tiene que ser el mismo: ***uscendo** di casa, **ho "
+   "incontrato** Marco*, salía yo y lo encontré yo."),
   "ex": [["*Uscendo* di casa, ho incontrato Marco.", "Al salir de casa, me encontré con Marco."],
-         ["*Tornando* a casa, ho visto Luca.", "Volviendo a casa, vi a Luca."],
-         ["*Mentre uscivo* di casa, ha cominciato a piovere.", "Mientras salía de casa, empezó a llover."]],
-  "warn": "«Uscendo di casa, ha cominciato a piovere» está mal: la lluvia no "
-          "salió de casa. Con sujetos distintos, usá *mentre* + verbo "
-          "conjugado."},
+   ["*Tornando* a casa, ho visto Luca.", "Volviendo a casa, vi a Luca."],
+   ["*Mentre uscivo* di casa, ha cominciato a piovere.", "Mientras salía de casa, empezó a llover."]],
+  "warn": ("«Saliendo de casa, empezó a llover» dice que la lluvia salió de casa. Si son dos "
+   "distintos, *mentre*: ***mentre uscivo**, ha cominciato a piovere*.")},
 
- {"h": "El gerundio compuesto",
-  "r": "*avendo* o *essendo* + participio: expresa **anterioridad**. "
-       "Registro escrito y elegante.",
+ {"h": "Avendo finito: como había terminado",
+  "r": ("Para algo que pasó antes, *avendo* o *essendo* y el verbo: ***avendo finito** il lavoro,"
+   " sono uscito*, como había terminado el trabajo, salí. Es de la escritura."),
   "ex": [["*Avendo finito* il lavoro, sono uscito.", "Como había terminado el trabajo, salí."],
-         ["*Essendo arrivati* tardi, abbiamo perso il treno.", "Como llegamos tarde, perdimos el tren."],
-         ["Non *avendo capito*, ho chiesto di nuovo.", "Como no había entendido, pregunté de nuevo."]],
-  "tip": "Con *essendo*, el participio concuerda con el sujeto: *essendo "
-         "arrivata tardi, Maria...*"},
+   ["*Essendo arrivati* tardi, abbiamo perso il treno.", "Como llegamos tarde, perdimos el tren."],
+   ["Non *avendo capito*, ho chiesto di nuovo.", "Como no había entendido, pregunté de nuevo."]]},
 
- {"h": "stare + gerundio: ya lo viste en la semana 6",
-  "r": "Repaso de la semana 6: *stare* + gerundio = acción **en desarrollo**. "
-       "Con *stavo* va al pasado: la acción interrumpida.",
+ {"h": "Stavo dormendo quando hai chiamato",
+  "qq": [{"prompt": "Completá (dormire)",
+    "stem": "Quando mi hai chiamato, ___.",
+    "answer": "stavo dormendo",
+    "options": ["stavo dormendo", "sto dormendo", "stavo dormito"],
+    "why": "Estaba en eso cuando llamaste: *stavo* + gerundio. *Sto* sería ahora."}],
+  "r": ("Un repaso: *stavo dormendo* es «estaba durmiendo», lo que estaba pasando cuando otra "
+   "cosa lo cortó."),
   "ex": [["*Stavo dormendo* quando hai chiamato.", "Estaba durmiendo cuando llamaste."],
-         ["*Stavamo uscendo* quando è arrivato Luca.", "Estábamos saliendo cuando llegó Luca."]],
-  "warn": "Mucho menos que «estar + -ndo». No va en compuestos («estuve trabajando» → *ho lavorato*) ni con verbos de estado (*ho una macchina nuova*).",
-  "qq": [{"prompt": "Completá (dormire)", "stem": "Quando mi hai chiamato, ___.", "answer": "stavo dormendo", "options": ["stavo dormendo", "sto dormendo", "stavo dormito"], "why": "Estaba en eso cuando llamaste: *stavo* + gerundio. *Sto* sería ahora."}]},
+   ["*Stavamo uscendo* quando è arrivato Luca.", "Estábamos saliendo cuando llegó Luca."]],
+  "warn": "«**Estuve** trabajando» no se arma así. Es *ho lavorato*."},
 
- {"h": "El participio pasado absoluto",
-  "r": "Un participio solo, al principio, = «después de» o «como». "
-       "Concuerda con su sustantivo: *letta la lettera*.",
+ {"h": "Finito il lavoro, letta la lettera",
+  "r": ("Igual que «terminado el trabajo»: *finit**o** il lavoro, siamo usciti*. El final "
+   "acompaña a la cosa: *lett**a** la lettera, si è messa a piangere*."),
+  "p": ["En los libros esta construcción se llama *participio absoluto*."],
   "ex": [["*Finito* il lavoro, siamo usciti.", "Terminado el trabajo, salimos."],
-         ["*Arrivata* la primavera, tutto cambia.", "Llegada la primavera, todo cambia."],
-         ["*Letta* la lettera, si è messa a piangere.", "Leída la carta, se puso a llorar."],
-         ["Una volta *capito* il meccanismo, è facile.", "Una vez entendido el mecanismo, es fácil."]],
-  "tip": "Es la construcción más culta de la semana: un solo participio "
-         "reemplaza a «después de que...».",
-  "more": ["Con verbos transitivos concuerda con el **objeto** (*letta la "
-           "lettera*); con intransitivos, con el sujeto (*arrivata la "
-           "primavera*)."]},
+   ["*Arrivata* la primavera, tutto cambia.", "Llegada la primavera, todo cambia."],
+   ["*Letta* la lettera, si è messa a piangere.", "Leída la carta, se puso a llorar."],
+   ["Una volta *capito* il meccanismo, è facile.", "Una vez entendido el mecanismo, es fácil."]],
+  "more": [("Con verbos transitivos concuerda con el **objeto** (*letta la lettera*); con "
+    "intransitivos, con el sujeto (*arrivata la primavera*).")]},
 
- {"h": "El participio presente",
-  "r": "*-ante* / *-ente*. Casi siempre ya es **adjetivo o sustantivo**: "
-       "*interessante, seguente, cantante, insegnante*.",
+ {"h": "Interessante, seguente, residente",
+  "r": ("Las palabras en *-ante* y *-ente* casi siempre son adjetivos, como en castellano: *un "
+   "libro interessante*, *la settimana seguente*. En avisos y formularios hacen de verbo: *i"
+   " cittadini **residenti** all'estero*, los que viven en el exterior."),
   "ex": [["Un libro *interessante*.", "Un libro interesante."],
-         ["La settimana *seguente*.", "La semana siguiente."],
-         ["I cittadini *residenti* all'estero.", "Los ciudadanos residentes en el exterior."],
-         ["Le persone *aventi* diritto.", "Las personas que tienen derecho."]],
-  "warn": "El gerundio no describe a un sustantivo: «una cassa contenendo "
-          "documenti» está mal. Decí *una cassa che conteneva documenti* o, "
-          "en registro escrito, *contenente*.",
-  "more": ["Como verbo activo sobrevive en el registro jurídico y "
-           "administrativo: *i cittadini residenti all'estero*, *le persone "
-           "aventi diritto*."]},
+   ["La settimana *seguente*.", "La semana siguiente."],
+   ["I cittadini *residenti* all'estero.", "Los ciudadanos residentes en el exterior."],
+   ["Le persone *aventi* diritto.", "Las personas que tienen derecho."]],
+  "warn": ("Para describir una cosa no uses *-ando* ni *-endo*. «Una caja **conteniendo** "
+   "documentos» es *una cassa **che conteneva** documenti*."),
+  "more": [("Como verbo activo sobrevive en el registro jurídico y administrativo: *i cittadini "
+    "residenti all'estero*, *le persone aventi diritto*.")]},
 
- {"h": "Ironía y sobreentendidos",
-  "r": "La ironía dice **lo contrario** con tono de elogio: *complimenti!*, *bella "
-       "roba!*. *Non male* elogia **quitándole peso**.",
+ {"h": "Complimenti! Bella roba! Decir lo contrario",
+  "r": ("Como en castellano, un elogio en el momento equivocado es una queja: llegás dos horas "
+   "tarde y te dicen ***complimenti!*** En cambio, *non male*, nada mal, es un elogio de "
+   "verdad."),
   "ex": [["Due ore di ritardo? *Complimenti!*", "¿Dos horas tarde? ¡Felicitaciones! (es un reproche)"],
-         ["Ha perso di nuovo le chiavi: *bella roba!*", "Perdió otra vez las llaves: ¡qué lindo! (es una queja)"],
-         ["Il tuo risotto? *Non male*, davvero.", "¿Tu risotto? Nada mal, en serio (es un elogio)."],
-         ["Pagare io? *Ma va'!*", "¿Pagar yo? ¡Ni loco! (rechazo en broma)"]],
-  "warn": "La ironía depende del tono: por escrito, a un desconocido o a un "
-          "superior se lee como agresión. Con ellos, decilo directo.",
-  "tip": "*Figurati!* puede ser «¡no es nada!» (a un gracias) o «¡ni lo sueñes!»: "
-         "*Lui, aiutarmi? Figurati!*",
-  "more": ["*Understatement*: *non è proprio un genio* (no es muy vivo), *non è il "
-           "massimo* (es bastante malo), *mica male* (bastante bueno). Decir menos "
-           "para decir más es muy italiano y muy de la charla."]},
+   ["Ha perso di nuovo le chiavi: *bella roba!*", "Perdió otra vez las llaves: ¡qué lindo! (es una queja)"],
+   ["Il tuo risotto? *Non male*, davvero.", "¿Tu risotto? Nada mal, en serio (es un elogio)."],
+   ["Pagare io? *Ma va'!*", "¿Pagar yo? ¡Ni loco! (rechazo en broma)"]],
+  "warn": "Escrita y a un desconocido, la ironía parece agresión, porque falta el tono.",
+  "more": [("*Understatement*: *non è proprio un genio* (no es muy vivo), *non è il massimo* (es "
+    "bastante malo), *mica male* (bastante bueno). Decir menos para decir más es muy italiano"
+    " y muy de la charla.")]},
 ]},
 
 45: {

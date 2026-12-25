@@ -31,104 +31,32 @@ EXTRA_BLOCKS = {
    ["Adesso *tocca* a te!", "¡Ahora te toca a vos!"]]},
     ],
     42: [
-        {
-         "h": "Via, su, giù, fuori: el verbo con remate",
-         "r": "Una palabrita detrás cambia el verbo: *via* aleja, *giù* baja, *su* levanta, *fuori* saca. *Buttare* es arrojar; *buttare via*, tirar a la basura.",
-         "table": {
-          "head": [
-           "Italiano",
-           "Castellano",
-           "Ejemplo"
-          ],
-          "rows": [
-           [
-            "andare via",
-            "irse",
-            "Devo andare via."
-           ],
-           [
-            "buttare via",
-            "tirar a la basura",
-            "Non buttare via il pane!"
-           ],
-           [
-            "portare via",
-            "llevarse",
-            "Pizza da portare via."
-           ],
-           [
-            "mettere via",
-            "guardar",
-            "Metti via il telefono."
-           ],
-           [
-            "tirare fuori",
-            "sacar",
-            "Tira fuori le chiavi."
-           ],
-           [
-            "buttare giù",
-            "tirar abajo; anotar rápido",
-            "Butto giù due idee."
-           ],
-           [
-            "tirare su",
-            "levantar; criar",
-            "Ha tirato su tre figli."
-           ],
-           [
-            "mettere su",
-            "armar, poner",
-            "Hanno messo su un bar."
-           ],
-           [
-            "venire fuori",
-            "salir a la luz",
-            "È venuta fuori la verità."
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "Ho *buttato via* le scarpe vecchie.",
-           "Tiré los zapatos viejos."
-          ],
-          [
-           "*Metti via* i giocattoli!",
-           "¡Guardá los juguetes!"
-          ],
-          [
-           "Hanno *messo su* un ristorante.",
-           "Pusieron un restaurante."
-          ],
-          [
-           "Alla fine è *venuta fuori* la verità.",
-           "Al final salió la verdad."
-          ]
-         ],
-         "warn": "El pronombre se queda con el verbo, no con la palabrita: *lo butto via*, *mettilo via*, *portali via*.",
-         "q": [
-          {
-           "prompt": "«¡No lo tires!» (a la basura)",
-           "answer": "Non buttarlo via!",
-           "options": [
-            "Non buttarlo via!",
-            "Non buttarlo giù!",
-            "Non buttarlo su!"
-           ],
-           "why": "A la basura va *via*, lejos. *Buttare giù* es tirarlo abajo, o tragarlo."
-          },
-          {
-           "prompt": "«Pusieron un bar» es…",
-           "answer": "Hanno messo su un bar.",
-           "options": [
-            "Hanno messo su un bar.",
-            "Hanno messo via un bar.",
-            "Hanno messo giù un bar."
-           ],
-           "why": "*Mettere su* es armar algo desde cero. *Mettere via* es guardarlo."
-          }
-         ]
-        },
+        {"h": "Buttare via, mettere su, venire fuori",
+  "q": [{"prompt": "«¡No lo tires!» (a la basura)",
+    "answer": "Non buttarlo via!",
+    "options": ["Non buttarlo via!", "Non buttarlo giù!", "Non buttarlo su!"],
+    "why": "A la basura va *via*, lejos. *Buttare giù* es tirarlo abajo, o tragarlo."},
+   {"prompt": "«Pusieron un bar» es…",
+    "answer": "Hanno messo su un bar.",
+    "options": ["Hanno messo su un bar.", "Hanno messo via un bar.", "Hanno messo giù un bar."],
+    "why": "*Mettere su* es armar algo desde cero. *Mettere via* es guardarlo."}],
+  "r": ("Una palabrita detrás cambia el verbo. *Buttare* es arrojar, y *buttare **via***, tirar a"
+   " la basura. *Mettere **via*** es guardar; *mettere **su***, poner un negocio; *venire "
+   "**fuori***, salir a la luz."),
+  "table": {"head": ["Italiano", "Castellano", "Ejemplo"],
+   "rows": [["andare via", "irse", "Devo andare via."],
+    ["buttare via", "tirar a la basura", "Non buttare via il pane!"],
+    ["portare via", "llevarse", "Pizza da portare via."],
+    ["mettere via", "guardar", "Metti via il telefono."],
+    ["tirare fuori", "sacar", "Tira fuori le chiavi."],
+    ["buttare giù", "tirar abajo; anotar rápido", "Butto giù due idee."],
+    ["tirare su", "levantar; criar", "Ha tirato su tre figli."],
+    ["mettere su", "armar, poner", "Hanno messo su un bar."],
+    ["venire fuori", "salir a la luz", "È venuta fuori la verità."]]},
+  "ex": [["Ho *buttato via* le scarpe vecchie.", "Tiré los zapatos viejos."],
+   ["*Metti via* i giocattoli!", "¡Guardá los juguetes!"],
+   ["Hanno *messo su* un ristorante.", "Pusieron un restaurante."],
+   ["Alla fine è *venuta fuori* la verità.", "Al final salió la verdad."]],
+  "warn": "*Lo* y *la* van con el verbo, no con la palabrita: *lo butto via*."},
     ],
 }
