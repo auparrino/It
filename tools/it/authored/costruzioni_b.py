@@ -327,7 +327,7 @@ li(22, "Ce ne sono due.", ["Ci sono due.", "Ce n'è due."],
 
 # --- 22 -------------------------------------------------------------------
 li(22, "Gliel'ho detto ieri.", ["Gli ho detto ieri.", "L'ho detto ieri."],
-   "*gliel'ho* = *glie* + *l'* + *ho*: suena «lliéló», con una *l* de más que *gli ho* («lliò»). "
+   "*gliel'ho* = *glie* + *l'* + *ho*: suena «llieló», con una *l* de más que *gli ho* («lliò»). "
    "Es «se lo dije»; *gli ho detto* sería «le dije», sin decir qué.")
 li(22, "Me l'ha data Marco.", ["Me l'ha dato Marco.", "Me l'hai data, Marco."],
    "Con *l'* no se oye si era *lo* o *la*: lo dice la última vocal del participio. *data* = la, *dato* = lo. "
