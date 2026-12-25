@@ -466,7 +466,8 @@ LESSONS = {
          ["Il film *di cui* ti ho parlato è stupendo.", "La película de la que te hablé es buenísima."]],
   "warn": "«Con la que», «en el que», «del que»: el castellano pone artículo; "
           "el italiano no. Nunca «con che» ni «con la che»: *con cui*.",
-  "tip": "¿Hay preposición delante del «que»? Sí: *cui*. No: *che*.",
+  "tip": "¿Hay preposición delante del «que»? *cui*. ¿No hay? *che*. La «a» de persona no cuenta: "
+         "«el hombre al que vi» es *l'uomo che ho visto*.",
   "more": ["*il cui* (cuyo), *il quale* y *chi* llegan en la semana 34."]},
 
  {"h": "Dónde está: vicino a, davanti a, lontano da",
@@ -734,7 +735,7 @@ LESSONS = {
  {"h": "Pedir con registro: tú, Lei, voi",
   "q": [{"prompt": "A un señor que no conocés", "stem": "Scusi, ___ ripetere?", "answer": "potrebbe", "options": ["potrebbe", "potresti", "potreste"], "why": "Con *Lei*, tercera persona. *Potresti* es para un *tu*."},
         {"prompt": "A dos amigos", "stem": "Ragazzi, ___ aspettare?", "answer": "potreste", "options": ["potreste", "potresti", "potrebbe"], "why": "Son varios, *voi*: *potreste*. *Potresti* es para uno solo."}],
-  "r": "El condizionale cambia según a quién le hablás: *Potresti* (tú), "
+  "r": "El condizionale cambia según a quién le hablás: *Potresti* (tu), "
        "*Potrebbe* (Lei), *Potreste* (voi).",
   "ex": [["Marco, *potresti* aiutarmi con questo?", "Marco, ¿podrías ayudarme con esto?"],
          ["Scusi, *potrebbe* ripetere?", "Disculpe, ¿podría repetir?"],
@@ -744,8 +745,8 @@ LESSONS = {
   "warn": "Con Lei el verbo va en tercera persona: *potrebbe*, no *potresti*. "
           "Y en un bar o una oficina, *vorrei* (no *voglio*) y *avrei "
           "bisogno di* suenan naturales y corteses.",
-  "tip": "Para el español «quisiera / querría / me gustaría» el italiano usa "
-         "una sola forma: *vorrei* (o *mi piacerebbe* + infinitivo)."},
+  "tip": "«Quisiera» y «querría» son *vorrei*; «me gustaría», *mi piacerebbe* + infinitivo. "
+         "En un pedido, casi siempre *vorrei*."},
 
  {"h": "Lei: verbo en 3ª, adjetivo según la persona",
   "r": "Con *Lei* el verbo va en 3ª persona, pero adjetivo y participio "

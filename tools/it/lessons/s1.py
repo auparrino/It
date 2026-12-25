@@ -614,7 +614,7 @@ LESSONS = {
   "warn": "En *-co / -go* valen las reglas de *h* de la semana 2: femenino "
           "plural siempre *-che, -ghe* (*simpatiche, lunghe*); masculino "
           "*simpatici* (esdrújula) pero *lunghi, antichi* (llanas).",
-  "tip": "Colores que vienen de sustantivos no cambian: *blu, rosa, viola, "
+  "tip": "Hay colores que no cambian nunca: *blu, rosa, viola, "
          "beige* (*le borse blu*). *arancione* admite plural *arancioni*."},
 
  {"h": "Delante o detrás: cambia el sentido",
@@ -1466,8 +1466,8 @@ LESSONS = {
          ["Vedo Anna → *La* vedo.", "Veo a Ana → La veo."],
          ["Scrivo ad Anna → *Le* scrivo.", "Le escribo a Ana."],
          ["Conosco i tuoi amici → *Li* conosco.", "Conozco a tus amigos → Los conozco."]],
-  "tip": "No siempre coincide con el castellano: *ringraziare*, *aiutare* y *pagare* van directos "
-         "(*la ringrazio*); *telefonare*, *rispondere* y *voler bene* piden *a* (*telefono alla nonna*).",
+  "tip": "Cuatro no van como en castellano. Directos: *ringraziare* y *pagare* a alguien (*la ringrazio*, "
+         "le agradezco). Con *a*: *telefonare* y *voler bene* (*le voglio bene*, la quiero).",
   "more": ["*gli* sirve también para «a ellos / a ellas»: *devi rispondere "
            "alle ragazze → devi rispondergli*; *loro* detrás del verbo es formal. *lo* "
            "puede reemplazar una frase entera (*lo so*, lo sé) o un adjetivo "
@@ -1535,8 +1535,8 @@ LESSONS = {
  {"h": "Cuál auxiliar",
   "q": [{"prompt": "Completá: «Caminé mucho.»", "stem": "___ camminato molto.", "answer": "Ho", "options": ["Ho", "Sono", "È"], "why": "*Camminare* va con *avere*, aunque sea moverse. Igual *viaggiare* y *nuotare*."},
         {"prompt": "Completá: «Fui a Roma.» (habla Marco)", "stem": "___ andato a Roma.", "answer": "Sono", "options": ["Sono", "Ho", "Sto"], "why": "*Andare* va con *essere*: ir de un lugar a otro. «Haber» acá no sirve de guía."}],
-  "r": "*avere* si el verbo puede llevar objeto directo. *essere* con "
-       "movimiento, permanencia, cambio de estado y la familia de *piacere*.",
+  "r": "*essere* con ir y venir, quedarse, cambiar de estado y la familia de "
+       "*piacere*. Los demás, *avere*: con objeto (*ho letto*) o sin él (*ho dormito*).",
   "table": {"head": ["Grupo (con essere)", "Verbos", "Ejemplo"],
             "rows": [["movimiento", "andare (ir), venire, arrivare (llegar), partire (irse), uscire (salir), entrare, tornare (volver), salire (subir), scendere (bajar), cadere (caerse)", "Sono arrivato tardi. (Llegué tarde.)"],
                      ["permanencia", "restare, rimanere (quedarse), stare", "Sono rimasta a casa. (Me quedé en casa.)"],
