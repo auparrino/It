@@ -6,7 +6,7 @@ s4 b7 «Ovo, ovos: la o que se abre» | ovo → ovos | acá se pregunta cuál NO
 gr2-4-05 | bolo → bolos | acá se pregunta cuál abre la o; en el chequeo de la s4, cuál no la abre
 gr2-4-06 | cerrada [ô], la de avô | es la o de «nova», que es abierta; la cerrada es la de «novo»
 gr2-14-02 | casa → casarão | pide la casa chica; *casarão* es la grande
-s15 b2 «Para qué sirve el imperfeito» | Faz muito calor. | se pide el pasado («hacía»); con *faz* es hoy
+s15 b2 «Eu tinha dez anos: cómo eran las cosas» | Faz muito calor. | se pide el pasado («hacía»); con *faz* es hoy
 s2-26-02 | O carro dela é azul. | la consigna dice «de él»; *dela* es de ella
 t4pt1-12-05 | Te llamo mañana. | traduce «Me liga amanhã», que es al revés: llamame vos
 
@@ -29,7 +29,7 @@ t4pt14-16-08 | Dei-lhe o presente | pide lo coloquial de Brasil; *lhe* es de lo 
 t4pt14-16-08 | Eu lhe dei o presente | pide lo coloquial de Brasil; *lhe* es de lo escrito, y la nota lo dice
 
 # --- el uso de cada verbo
-s14 b5 «Cada verbo con su preposición» | Penso nele o dia todo. | el hueco es de *gostar*, que pide «de»; con *pensar* va «em»
+s14 b5 «Penso em você, sonhei com o Rio» | Penso nele o dia todo. | el hueco es de *gostar*, que pide «de»; con *pensar* va «em»
 
 # --- la consigna pide justamente esa construcción
 cx-c-8-02 | O que você vai fazer no sábado? | la consigna pide «é que»; sin él está bien, pero no es lo que se practica

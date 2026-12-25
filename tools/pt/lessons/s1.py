@@ -2083,93 +2083,103 @@ LESSONS = {
 ]},
 
 13: {
-"intro": "Semana de CHEFÃO: no hay teoría nueva. Es la hoja de repaso de "
-         "la primera estación: leela antes de entrar y volvé cada vez que "
-         "falles.",
+"intro": ("Esta semana no hay teoría nueva. Es el repaso de la primera estación, para entrar al "
+   "examen con las cosas claras. Si algo no te suena, volvé a la semana donde lo aprendiste."),
 "parts": [
  {"h": "Repaso: palabras, artículos y contracciones", "blocks": [0, 1, 2]},
  {"h": "Repaso: el presente y el perfeito", "blocks": [3, 4, 5]},
  {"h": "Repaso: posesivos, lugares y las trampas", "blocks": [6, 7]},
 ],
 "blocks": [
- {"h": "Plurales y géneros",
-  "q": [{"prompt": "Plural de «a estação»:", "answer": "as estações", "options": ["as estações", "os estações", "as estação"], "why": "Pista: «estaciones» termina en *-ones*, y entonces va *-ões*: *estações*. Y sigue siendo femenina: *as*."}],
-  "r": "*-ão → -ões* (casi siempre), *-l → -is*, *-m → -ns*. Géneros al "
-       "revés: *o leite, a árvore*, y casi todo *-agem* femenino (excepción: *o pajem*; *personagem* va con los dos, *o* y *a*).",
+ {"h": "Limões, animais, homens: plurales y géneros",
+  "q": [{"prompt": "Plural de «a estação»:",
+    "answer": "as estações",
+    "options": ["as estações", "os estações", "as estação"],
+    "why": ("Pista: «estaciones» termina en *-ones*, y entonces va *-ões*: *estações*. Y sigue siendo"
+     " femenina: *as*.")}],
+  "r": ("Las palabras en *-ão* casi siempre hacen *-ões*, las que terminan en *-l*, *-is*, y las "
+   "que terminan en *-m*, *-ns*. Y acordate de las que tienen el género cambiado: *o leite*,"
+   " *a viagem*, *a árvore*."),
   "ex": [["limão → *limões*, pão → *pães*, mão → *mãos*", "los tres plurales de -ão"],
-         ["animal → *animais*, papel → *papéis*", "-l → -is"],
-         ["homem → *homens*", "-m → -ns"],
-         ["*o* leite, *o* sangue, *a* ponte, *a* viagem", "géneros al revés"]]},
+   ["animal → *animais*, papel → *papéis*", "-l → -is"],
+   ["homem → *homens*", "-m → -ns"],
+   ["*o* leite, *o* sangue, *a* ponte, *a* viagem", "géneros al revés"]]},
 
- {"h": "Contracciones",
-  "r": "Obligatorias con *em, de, a, por* + artículo (*no, da, ao, à, "
-       "pelo*) y con *em, de* + demostrativo o *ele* (*neste, daquele, "
-       "dele*). Con *a*, solo *àquele, àquela, àquilo*.",
+ {"h": "Na praia, do Rio, neste prédio",
+  "r": ("*Em*, *de*, *a* y *por* se juntan con el artículo, y no es opcional: *na*, *do*, *ao*, "
+   "*pela*. *Em* y *de* se juntan también con «este» y con «él»: *neste*, *dele*."),
   "table": {"head": ["", "o", "a", "este", "aquele", "ele"],
-            "rows": [["em (en)", "no", "na", "neste", "naquele", "nele (semana 14)"],
-                     ["de (de)", "do", "da", "deste", "daquele", "dele"],
-                     ["a (a)", "ao", "à", "a este (separado)", "àquele", "a ele (separado)"],
-                     ["por (por)", "pelo", "pela", "por este (separado)", "por aquele (separado)", "por ele (separado)"]]},
+   "rows": [["em (en)", "no", "na", "neste", "naquele", "nele (semana 14)"],
+    ["de (de)", "do", "da", "deste", "daquele", "dele"],
+    ["a (a)", "ao", "à", "a este (separado)", "àquele", "a ele (separado)"],
+    ["por (por)", "pelo", "pela", "por este (separado)", "por aquele (separado)", "por ele (separado)"]]},
   "ex": [["Estou *na* praia *do* Leblon.", "Estoy en la playa de Leblon."],
-         ["Vou *ao* Maracanã e depois *à* Lapa.", "Voy al Maracaná y después a Lapa."],
-         ["Passo *pelo* calçadão.", "Paso por la rambla."],
-         ["Moro *neste* prédio; o carro *dele* está na rua.", "Vivo en este edificio; el auto de él está en la calle."],
-         ["Vamos *àquele* bar *da* esquina?", "¿Vamos a aquel bar de la esquina?"]]},
+   ["Vou *ao* Maracanã e depois *à* Lapa.", "Voy al Maracaná y después a Lapa."],
+   ["Passo *pelo* calçadão.", "Paso por la rambla."],
+   ["Moro *neste* prédio; o carro *dele* está na rua.", "Vivo en este edificio; el auto de él está en la calle."],
+   ["Vamos *àquele* bar *da* esquina?", "¿Vamos a aquel bar de la esquina?"]]},
 
  {"h": "Adjetivos, números y muito",
-  "r": "*muito* = muy (invariable) y mucho (concuerda). *um / uma*, *dois / "
-       "duas*, *duzentos / duzentas* concuerdan.",
+  "r": ("*Muito* no cambia cuando es «muy» y cambia cuando es «mucho»: *muito bonitas*, *muitas "
+   "amigas*. Y el uno, el dos y las centenas cambian con lo que contás: *duas cervejas*, "
+   "*duzentas pessoas*."),
   "ex": [["*muito* bonitas / *muitas* amigas", "muy lindas / muchas amigas"],
-         ["*duas* cervejas, vinte e *uma* pessoas", "números con género"],
-         ["olhos *azuis*, exercícios *fáceis*", "plurales en -l"],
-         ["Ela é *portuguesa*; ele é *alemão*.", "nacionalidades"]]},
+   ["*duas* cervejas, vinte e *uma* pessoas", "números con género"],
+   ["olhos *azuis*, exercícios *fáceis*", "plurales en -l"],
+   ["Ela é *portuguesa*; ele é *alemão*.", "nacionalidades"]]},
 
- {"h": "Presente regular e irregular",
-  "r": "*você* y *a gente* con verbo en tercera. Irregulares en *eu*: "
-       "*faço, digo, posso, sei, vejo, dou, saio, ouço, peço, durmo*.",
+ {"h": "Eu faço, você faz, a gente vai",
+  "r": ("*Você* y *a gente* llevan el verbo de «él». Los irregulares cambian casi todos solo con "
+   "*eu*: *faço*, *posso*, *sei*, *vejo*, *saio*, *durmo*."),
   "table": {"head": ["", "falar", "ir", "fazer", "poder"],
-            "rows": [["eu", "falo", "vou", "faço", "posso"],
-                     ["ele / você / a gente", "fala", "vai", "faz", "pode"],
-                     ["nós", "falamos", "vamos", "fazemos", "podemos"],
-                     ["eles / vocês", "falam", "vão", "fazem", "podem"]]},
+   "rows": [["eu", "falo", "vou", "faço", "posso"],
+    ["ele / você / a gente", "fala", "vai", "faz", "pode"],
+    ["nós", "falamos", "vamos", "fazemos", "podemos"],
+    ["eles / vocês", "falam", "vão", "fazem", "podem"]]},
   "ex": [["*A gente vai* à praia?", "¿Vamos a la playa?"],
-         ["*Você quer* um mate?", "¿Querés un mate?"],
-         ["Ela *dorme* pouco.", "Duerme poco: sin diptongo."]]},
+   ["*Você quer* um mate?", "¿Querés un mate?"],
+   ["Ela *dorme* pouco.", "Duerme poco: sin diptongo."]]},
 
- {"h": "ir + infinitivo y estar + gerúndio",
-  "r": "*vou* + infinitivo sin «a»; *estou* + *-ando, -endo, -indo*.",
+ {"h": "Vou viajar, estou comendo",
+  "r": ("Lo que vas a hacer, *vou viajar*, sin la «a» del castellano. Lo que está pasando ahora, "
+   "*estou comendo*."),
   "ex": [["*Vou viajar* amanhã.", "Voy a viajar mañana."],
-         ["*Estou comendo* um pastel.", "Estoy comiendo una empanada."],
-         ["O que você *está fazendo*?", "¿Qué estás haciendo?"]]},
+   ["*Estou comendo* um pastel.", "Estoy comiendo una empanada."],
+   ["O que você *está fazendo*?", "¿Qué estás haciendo?"]]},
 
- {"h": "Pretérito perfeito",
-  "q": [{"prompt": "«Anoche vinieron a casa.»", "answer": "Ontem à noite eles vieram aqui em casa.", "options": ["Ontem à noite eles vieram aqui em casa.", "Ontem à noite eles viram aqui em casa.", "Ontem à noite eles vêm aqui em casa."], "why": "«Vinieron», de *vir*, es *vieram*; *viram* es «vieron», de *ver*, y *vêm*, «vienen»."}],
-  "r": "*-ei / -ou*, *-i / -eu*, *-i / -iu*. Irregulares clave: *fui, "
-       "tive, estive, fiz, pude, quis, disse, vi, vim, dei, soube, "
-       "trouxe, pus*.",
+ {"h": "Fui, vi, vim, trouxe: lo que pasó",
+  "q": [{"prompt": "«Anoche vinieron a casa.»",
+    "answer": "Ontem à noite eles vieram aqui em casa.",
+    "options": ["Ontem à noite eles vieram aqui em casa.", "Ontem à noite eles viram aqui em casa.", "Ontem à noite eles vêm aqui em casa."],
+    "why": "«Vinieron», de *vir*, es *vieram*; *viram* es «vieron», de *ver*, y *vêm*, «vienen»."}],
+  "r": ("Para lo que pasó, una sola palabra: *falei*, *comi*, *abri*. Los irregulares que más vas"
+   " a usar son *fui*, *tive*, *fiz*, *disse*, *vi*, *vim* y *trouxe*."),
   "ex": [["*Fui* ao Rio e *vi* o Cristo.", "Fui a Río y vi el Cristo."],
-         ["Ela *veio* e *trouxe* um bolo.", "Vino y trajo una torta."],
-         ["Hoje eu *comi* muito.", "Hoy comí / he comido mucho."]],
-  "warn": "*foi* ≠ *fui*; *vi* ≠ *vim*; *viu* ≠ *veio*. Y «he comido» es "
-          "*comi*, nunca «tenho comido»."},
+   ["Ela *veio* e *trouxe* um bolo.", "Vino y trajo una torta."],
+   ["Hoje eu *comi* muito.", "Hoy comí / he comido mucho."]],
+  "warn": ("Tres pares se cruzan siempre: *fui* (yo) y *foi* (él); *vi* (de ver) y *vim* (de venir);"
+   " *viu* (vio) y *veio* (vino).")},
 
- {"h": "Posesivos, lugares y imperativo",
-  "r": "*seu* = de *você*; *dele / dela* para terceros. *em* para estar, "
-       "*a / para* para ir, *de* + transporte. Imperativo: *fale / fala*.",
+ {"h": "O carro dele, no Rio, vira à direita",
+  "r": ("*Seu* es «tu», y para «de él», *dele* detrás. Dónde estás, con *em*; en qué viajás, con "
+   "*de*. Para dar una orden, *vira!* al hablar y *vire* al escribir."),
   "ex": [["O carro *dele* é vermelho.", "El auto de él es rojo."],
-         ["Moro *no* Rio e vou *de* metrô.", "Vivo en Río y voy en subte."],
-         ["*Vire* à direita. / *Vira* à direita!", "Doble a la derecha (escrito / habla)."]]},
+   ["Moro *no* Rio e vou *de* metrô.", "Vivo en Río y voy en subte."],
+   ["*Vire* à direita. / *Vira* à direita!", "Doble a la derecha (escrito / habla)."]]},
 
- {"h": "Las seis trampas del hispanohablante",
-  "q": [{"prompt": "¿Cuál está bien?", "answer": "Conheci o Pedro na praia.", "options": ["Conheci o Pedro na praia.", "Conheci ao Pedro na praia.", "Conheci a Pedro na praia."], "why": "El portugués no pone «a» delante de personas: *conheci o Pedro*, y esa *o* es el artículo."}],
-  "r": "Repasalas antes del examen: son las que más puntos cuestan.",
+ {"h": "Los seis errores que más nos salen",
+  "q": [{"prompt": "¿Cuál está bien?",
+    "answer": "Conheci o Pedro na praia.",
+    "options": ["Conheci o Pedro na praia.", "Conheci ao Pedro na praia.", "Conheci a Pedro na praia."],
+    "why": "El portugués no pone «a» delante de personas: *conheci o Pedro*, y esa *o* es el artículo."}],
+  "r": "Seis cosas que el castellano nos empuja a decir mal. Leelas despacio y fijate cuál es la tuya.",
   "ex": [["*Estou na* praia.", "1. Contracción obligatoria."],
-         ["*muito* bonita", "2. Nunca «muy»."],
-         ["*a gente fala*", "3. a gente + tercera singular."],
-         ["*Vou viajar.*", "4. ir + infinitivo sin «a»."],
-         ["Vi *o* João.", "5. Sin «a» personal."]],
-  "warn": "6. *acordar* = despertarse, *esquisito* = raro, *roxo* = "
-          "violeta, *escritório* = oficina: los falsos amigos no avisan."},
+   ["*muito* bonita", "2. Nunca «muy»."],
+   ["*a gente fala*", "3. a gente + tercera singular."],
+   ["*Vou viajar.*", "4. ir + infinitivo sin «a»."],
+   ["Vi *o* João.", "5. Sin «a» personal."]],
+  "warn": ("La sexta son las palabras que engañan: *acordar* es despertarse, *esquisito* es raro, "
+   "*roxo* es violeta y *escritório*, oficina.")},
 ]},
 
 }

@@ -86,7 +86,7 @@
       }
     },
     16: {
-      "El pronombre va delante": {
+      "Me dá, te ligo: siempre adelante": {
         ex: [["*Me* empresta sua caneta?", "¿Me prestás tu lapicera?"],
              ["Vou *te* ligar amanhã.", "Te voy a llamar mañana."],
              ["Ele não *me* viu.", "Él no me vio."],

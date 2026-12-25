@@ -306,7 +306,7 @@
       docs: [
         { tipo: "Circular de la administración, lunes 22, seis de la mañana",
           text: "Aviso aos trabalhadores. O relógio de ponto do portão desapareceu esta noite. No sábado, no refeitório, o operário Raimundo disse na frente de todos que o jogaria no rio. Quem sabe de alguma coisa deve falar hoje. Sem relógio, ninguém vai receber as horas.",
-          gloss: { "relógio de ponto": "reloj de fichar", "portão": "portón", "refeitório": "comedor", "operário": "obrero", "alguma": "alguna", "ninguém": "nadie", "receber": "cobrar" },
+          gloss: { "desapareceu": "desapareció", "relógio de ponto": "reloj de fichar", "portão": "portón", "refeitório": "comedor", "operário": "obrero", "alguma": "alguna", "ninguém": "nadie", "receber": "cobrar" },
           q: "¿Qué dijo Raimundo en el comedor?",
           o: ["Que iba a tirar el reloj al río", "Que ya había tirado el reloj al río"], a: 0,
           nota: ["Raimundo dijo que iba a tirar el reloj al río", "Raimundo dijo que ya había tirado el reloj al río"],
