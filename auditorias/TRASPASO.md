@@ -23,8 +23,8 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
   (`tools/audit/jugar/lecciones_ancho.js` recorre todas las pantallas). Después, unas 270 claves más en los cuatro
   idiomas, con el peso en intermedio y avanzado: seis de cada diez bloques tienen la suya (lo que queda sin clave son listas de vocabulario,
   colocaciones y temas sin nada que elegir).
-- **25 duelos nuevos** (500 oraciones) de la semana 16 a la 50, donde casi no había: pidió «lo intermedio y avanzado también». Semanas que
-  siguen sin duelo propio: `node -e` sobre `Duelli.DUELLI`; en alemán 25, 36, 39, 40, 42, 44, 46 y 47; en griego 25, 26, 34, 36, 38, 39.
+- **37 duelos nuevos** (740 oraciones) de la semana 16 a la 50, donde casi no había: pidió «lo intermedio y avanzado también». Semanas que
+  siguen sin duelo propio: `Duelli.DUELLI`; en alemán 39, 40, 44 y 47; en griego 25, 26 y 39. (*κερδίζω/νικάω* no va: con un rival se dicen los dos.)
 - **Las preguntas de tabla** son una pregunta («¿Qué quiere decir?», «¿Cómo suena?») o la ficha de la fila con un hueco (`q.par`), y al fallar
   la fila sale con el nombre de cada columna; `test_tablas.js` lo controla.
 - **Las reglas largas** (sobre todo del griego) van en dos pantallas, cortadas donde termina una idea (`Lezione.pantallas`; `test_partes.js`).

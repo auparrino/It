@@ -535,7 +535,8 @@
       clave: "Las dos hablan de más adelante. Con *quando* o *se* adelante, *tiver*; suelto, *terei*." },
     { id: "voy-iba", week: 31, b: { "31.0": "Ele disse que ia" },
       clave: "Un paso para atrás, como acá: «**voy**», «dijo que **iba**», *disse que **ia***; «**estoy**», «dijo que **estaba**», *disse que **estava***." },
-    { id: "aca-alla-pt", week: 31, b: { "31.3": "Pronombres, lugar y tiempo" },
+    { id: "aca-alla-pt", week: 31, b: { "31.3": "Pronombres, lugar y tiempo" }, d: ["amanhadiaseguinte"], pide: "¿Lo dice ahí mismo, o lo contás vos después?",
+      g: [["amanhã, aqui, hoje", "lo dice él, ahí mismo", "cita"], ["no dia seguinte, lá, naquele dia", "lo contás vos, después", "ya-antes"]],
       clave: "Todo lo que estaba cerca se aleja, como en castellano: *aqui, **lá***; *hoje, **naquele dia***; *amanhã, **no dia seguinte***." },
     { id: "tratamiento-mento", week: 40, b: { "40.0": "-ção y -mento", "44.1": "-ção, -mento" }, d: ["acaomento"], pide: "¿Cómo termina la palabra?",
       g: [["-ção, -são, -agem", "va con a", "femenino"], ["-mento", "va con o", "masculino"]],
@@ -578,6 +579,11 @@
     // ------------------------------------------------------------ los duelos nuevos (4.5)
     { id: "terminada-terminando", week: 42, b: {}, d: ["chegandoterminada"], pide: "¿Lo hace el de la frase, o ya quedó hecho?",
       g: [["chegando, lendo, saindo", "lo hace el de la frase", "el-que-hace"], ["terminada, feitas, assinado", "ya quedó hecho", "quedo-asi"]],
-      clave: "Fijate si copia a la palabra de al lado: *terminad**a a** reunião*, *feit**as as** malas*. El de *-ndo* no copia a nadie." }
+      clave: "Fijate si copia a la palabra de al lado: *terminad**a a** reunião*, *feit**as as** malas*. El de *-ndo* no copia a nadie." },
+
+    // ------------------------------------------------------------ los duelos nuevos (4.5)
+    { id: "de-aca-o-de-alla", week: 46, b: { "46.1": "Léxico: ônibus" }, d: ["brasilportugal"], pide: "¿Quién habla: alguien de Brasil, o de Portugal?",
+      g: [["ônibus, trem, celular", "de Brasil: você, tô, cara", "un-pais"], ["autocarro, comboio, telemóvel", "de Portugal: tu, estás a…, pá", "lejos-de-mi"]],
+      clave: "Antes de la palabra, escuchá el trato: *você* con un amigo es Brasil; *tu viste* y *estás **a** fazer*, Portugal. El resto viene con eso." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

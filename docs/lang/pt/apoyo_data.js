@@ -62,6 +62,8 @@
     "duel:acaomento": [40, "-ção y -mento: el verbo hecho sustantivo"],
     "duel:chegandoterminada": [[42, "Reducida de gerundio"], [42, "Reducida de participio"]],
     "duel:apesarembora": [47, "Contraargumentar"],
+    "duel:amanhadiaseguinte": [31, "Pronombres, lugar y tiempo"],
+    "duel:brasilportugal": [[46, "Léxico: ônibus o autocarro"], [46, "Gramática: tres diferencias"]],
     /* «La misma frase, otro sentido» */
     "sent:se-01": [4, "Describir a alguien: ser, estar, ter"],
     "sent:se-02": [7, "¿Cuándo? em, no, às, daqui a"],

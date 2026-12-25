@@ -1043,6 +1043,52 @@
       { s: "I musicisti erano così ___ che nessuno voleva andare via.", a: "bravi", b: "buoni", cue: "musicisti", why: "Tocaban **bien** → *bravi*.", k: 1 },
       { s: "Questi pomodori sono ___ anche senza sale.", a: "buoni", b: "bravi", cue: "pomodori", why: "Tomates **ricos** → *buoni*.", k: 0 },
       { s: "I nuovi studenti sono ___: imparano in fretta.", a: "bravi", b: "buoni", cue: "imparano in fretta", why: "Aprenden rápido: les **sale bien** → *bravi*.", k: 1 }
+    ] },
+
+    { id: "fosseavesse", week: 30, title: "fosse o avesse", sub: "«creía que había…»: ¿el verbo va con *essere* (fosse arrivato) o con *avere* (avesse capito)?", items: [
+      { s: "Credevo che Marco ___ già arrivato.", a: "fosse", b: "avesse", cue: "arrivato", why: "*È arrivato* → *fosse arrivato*.", k: 0 },
+      { s: "Credevo che Marco ___ già mangiato.", a: "avesse", b: "fosse", cue: "mangiato", why: "*Ha mangiato* → *avesse mangiato*.", k: 1 },
+      { s: "Pensavo che il treno ___ partito.", a: "fosse", b: "avesse", cue: "partito", why: "*È partito* → *fosse partito*.", k: 0 },
+      { s: "Pensavo che il treno ___ preso un'altra strada.", a: "avesse", b: "fosse", cue: "preso", why: "*Ha preso* → *avesse preso*.", k: 1 },
+      { s: "Sembrava che ___ passati dieci anni.", a: "fossero", b: "avessero", cue: "passati", why: "*Sono passati*: el tiempo pasa, con *essere* → *fossero passati*.", k: 0 },
+      { s: "Sembrava che i ragazzi ___ capito tutto.", a: "avessero", b: "fossero", cue: "capito", why: "*Hanno capito* → *avessero capito*.", k: 1 },
+      { s: "Non sapevo che Lucia ___ nata a Buenos Aires.", a: "fosse", b: "avesse", cue: "nata", why: "*È nata*, y la **-a** la mira → *fosse nata*.", k: 0 },
+      { s: "Non sapevo che Lucia ___ vissuto anche a Buenos Aires tanti anni.", a: "avesse", b: "fosse", cue: "vissuto", why: "Con la **-o** quieta, es de *avere*: *ha vissuto* → *avesse vissuto*.", k: 1 },
+      { s: "Era strano che nessuno ___ venuto alla festa.", a: "fosse", b: "avesse", cue: "venuto", why: "*È venuto* → *fosse venuto*.", k: 0 },
+      { s: "Era strano che nessuno ___ telefonato prima della festa.", a: "avesse", b: "fosse", cue: "telefonato", why: "*Ha telefonato* → *avesse telefonato*.", k: 1 },
+      { s: "Magari ___ andata al mare con voi!", a: "fossi", b: "avessi", cue: "andata", why: "*Sono andata* → *fossi andata*.", k: 0 },
+      { s: "Magari ___ ascoltato i tuoi consigli!", a: "avessi", b: "fossi", cue: "ascoltato", why: "*Ho ascoltato* → *avessi ascoltato*.", k: 1 },
+      { s: "Se ___ uscito prima, non avresti trovato traffico.", a: "fossi", b: "avessi", cue: "uscito", why: "*Sei uscito* → *fossi uscito*.", k: 0 },
+      { s: "Se ___ guidato più piano, non avresti preso la multa.", a: "avessi", b: "fossi", cue: "guidato", why: "*Hai guidato* → *avessi guidato*.", k: 1 },
+      { s: "Temevano che la nonna ___ caduta per le scale.", a: "fosse", b: "avesse", cue: "caduta", why: "*È caduta* → *fosse caduta*.", k: 0 },
+      { s: "Temevano che la nonna ___ perso le chiavi per strada.", a: "avesse", b: "fosse", cue: "perso", why: "*Ha perso* → *avesse perso*.", k: 1 },
+      { s: "Mi pareva che voi vi ___ già conosciuti.", a: "foste", b: "aveste", cue: "conosciuti", why: "Con *vi* adelante, siempre *essere*: *vi siete conosciuti* → *foste conosciuti*.", k: 0 },
+      { s: "Mi pareva che voi ___ già conosciuto mia sorella.", a: "aveste", b: "foste", cue: "mia sorella", why: "Conocieron **a mi hermana**: *avete conosciuto* → *aveste conosciuto*.", k: 1 },
+      { s: "Speravo che il pacco ___ rimasto in ufficio.", a: "fosse", b: "avesse", cue: "rimasto", why: "*È rimasto* → *fosse rimasto*.", k: 0 },
+      { s: "Speravo che qualcuno ___ portato il pacco in ufficio.", a: "avesse", b: "fosse", cue: "portato", why: "*Ha portato* → *avesse portato*.", k: 1 }
+    ] },
+
+    { id: "domanigiornodopo", week: 38, title: "domani o il giorno dopo", sub: "¿lo dice él mismo ahí (domani, qui) o lo contás vos después (il giorno dopo, lì)?", items: [
+      { s: "Marco mi ha detto: «Parto ___ mattina presto».", a: "domani", b: "il giorno dopo", cue: "Parto", why: "Son sus palabras, entre comillas → *domani*.", k: 0 },
+      { s: "Un anno fa Marco mi disse che sarebbe partito ___.", a: "il giorno dopo", b: "domani", cue: "Un anno fa", why: "Lo contás un año más tarde: su «mañana» ya pasó → *il giorno dopo*.", k: 1 },
+      { s: "Anna ha scritto: «Resto ___ fino a domenica».", a: "qui", b: "lì", cue: "Resto", why: "Habla Anna, desde donde está → *qui*.", k: 0 },
+      { s: "Anna scrisse da Roma che restava ___ fino a domenica.", a: "lì", b: "qui", cue: "da Roma", why: "Vos no estás en Roma: para vos es «allá» → *lì*.", k: 1 },
+      { s: "Il ministro ha dichiarato: «___ firmo la legge».", a: "Oggi", b: "Quel giorno", cue: "firmo", why: "Cita textual: *firmo*, yo → *oggi*.", k: 0 },
+      { s: "Nel libro si legge che ___ il ministro firmò la legge.", a: "quel giorno", b: "oggi", cue: "firmò", why: "Se cuenta mucho después: «**ese día**» → *quel giorno*.", k: 1 },
+      { s: "La nonna diceva sempre: «___ casa è piena di ricordi».", a: "Questa", b: "Quella", cue: "diceva sempre", why: "Habla ella, adentro de su casa → *questa*.", k: 0 },
+      { s: "La nonna diceva sempre che ___ casa era piena di ricordi.", a: "quella", b: "questa", cue: "era piena", why: "Lo contás vos, desde lejos → *quella*.", k: 1 },
+      { s: "Luca ha gridato: «Ho perso il treno un'ora ___!»", a: "fa", b: "prima", cue: "Ho perso", why: "Habla Luca, en ese momento → *fa*.", k: 0 },
+      { s: "Luca raccontò che aveva perso il treno un'ora ___.", a: "prima", b: "fa", cue: "aveva perso", why: "Contado después: «una hora **antes**» → *prima*.", k: 1 },
+      { s: "Il medico mi ha detto: «Torni la settimana ___».", a: "prossima", b: "dopo", cue: "Torni", why: "Son las palabras del médico → *prossima*.", k: 0 },
+      { s: "Il medico mi disse di tornare la settimana ___.", a: "dopo", b: "prossima", cue: "mi disse di tornare", why: "Lo contás vos más tarde: «la semana **siguiente**» → *dopo*.", k: 1 },
+      { s: "Paola ha risposto: «___ non posso, ho da fare».", a: "Adesso", b: "In quel momento", cue: "non posso", why: "Paola habla de su ahora → *adesso*.", k: 0 },
+      { s: "Paola rispose che ___ non poteva, aveva da fare.", a: "in quel momento", b: "adesso", cue: "non poteva", why: "Contado después: «en **ese** momento» → *in quel momento*.", k: 1 },
+      { s: "Giulia ha scritto: «Sono arrivata ___ sera».", a: "ieri", b: "il giorno prima", cue: "Sono arrivata", why: "La que escribe es Giulia → *ieri*.", k: 0 },
+      { s: "Giulia scrisse che era arrivata ___.", a: "il giorno prima", b: "ieri", cue: "era arrivata", why: "Su «ayer» visto por vos: «el día **anterior**» → *il giorno prima*.", k: 1 },
+      { s: "Il sindaco promette: «La scuola apre ___, il primo settembre».", a: "domani", b: "il giorno dopo", cue: "promette", why: "Lo promete ahora y con sus palabras → *domani*.", k: 0 },
+      { s: "Il sindaco aveva promesso che la scuola avrebbe aperto ___.", a: "il giorno dopo", b: "domani", cue: "aveva promesso", why: "La promesa ya es vieja: «al día siguiente» → *il giorno dopo*.", k: 1 },
+      { s: "Mio zio urlava: «Venite ___!»", a: "qua", b: "là", cue: "Venite", why: "El tío llama hacia él → *qua*.", k: 0 },
+      { s: "Mio zio urlava ai bambini di andare ___, lontano dalla strada.", a: "là", b: "qua", cue: "andare", why: "Contado desde afuera, y lejos → *là*.", k: 1 }
     ] }
   ];
 

@@ -1393,6 +1393,52 @@
       B("___ tenhamos pouco tempo, vamos visitar o museu.", "Embora", "Apesar de", "tenhamos pouco", "*Tenhamos*, «tengamos» → *embora*."),
       A("Ele aceitou o trabalho ___ o salário ser baixo.", "apesar de", "embora", "ser baixo", "Fijate en el verbo: *ser*, entero → *apesar de*."),
       B("Ele aceitou o trabalho, ___ o salário fosse baixo.", "embora", "apesar de", "fosse baixo", "*Fosse*, «fuera» → *embora*.")
+    ] },
+
+    { id: "amanhadiaseguinte", week: 33, title: "amanhã o no dia seguinte", sub: "¿lo dice él mismo ahí (amanhã, aqui) o lo contás vos después (no dia seguinte, lá)?", items: [
+      A("O João me disse: «Viajo ___ cedo».", "amanhã", "no dia seguinte", "Viajo", "Son sus palabras, entre comillas → *amanhã*."),
+      B("No ano passado o João disse que viajava ___.", "no dia seguinte", "amanhã", "No ano passado", "Lo contás un año más tarde: ese «mañana» ya pasó → *no dia seguinte*."),
+      A("A Ana escreveu: «Fico ___ até domingo».", "aqui", "lá", "Fico", "Habla Ana, desde donde está → *aqui*."),
+      B("A Ana escreveu do Recife que ficava ___ até domingo.", "lá", "aqui", "do Recife", "Vos no estás en Recife: para vos es «allá» → *lá*."),
+      A("O ministro declarou: «___ eu assino a lei».", "Hoje", "Naquele dia", "eu assino", "Cita textual: *eu assino* → *hoje*."),
+      B("O livro conta que ___ o ministro assinou a lei.", "naquele dia", "hoje", "O livro conta", "Contado mucho después: «**aquel día**» → *naquele dia*."),
+      A("Minha avó dizia: «___ casa é cheia de lembranças».", "Esta", "Aquela", "é cheia", "Habla ella, adentro de su casa → *esta*."),
+      B("Minha avó dizia que ___ casa era cheia de lembranças.", "aquela", "esta", "era cheia", "Lo contás vos, desde lejos → *aquela*."),
+      A("O Pedro gritou: «Cheguei ___ à noite!»", "ontem", "na véspera", "Cheguei", "El que habla es Pedro → *ontem*."),
+      B("O Pedro contou que tinha chegado ___.", "na véspera", "ontem", "tinha chegado", "Su «ayer» visto por vos: «el día **antes**» → *na véspera*."),
+      A("A médica disse: «Volte na semana ___».", "que vem", "seguinte", "Volte", "Son las palabras de la médica → *que vem*."),
+      B("A médica me disse para voltar na semana ___.", "seguinte", "que vem", "me disse para voltar", "Contado después: «la semana **siguiente**» → *seguinte*."),
+      A("A Júlia respondeu: «___ não posso, estou ocupada».", "Agora", "Naquele momento", "estou ocupada", "Julia habla de su ahora → *agora*."),
+      B("A Júlia respondeu que ___ não podia, estava ocupada.", "naquele momento", "agora", "não podia", "Contado después: «en **ese** momento» → *naquele momento*."),
+      A("O vizinho avisa: «A festa é ___, às oito».", "amanhã", "no dia seguinte", "avisa", "Lo avisa ahora, con sus palabras → *amanhã*."),
+      B("O vizinho tinha avisado que a festa seria ___.", "no dia seguinte", "amanhã", "tinha avisado", "El aviso ya es viejo → *no dia seguinte*."),
+      A("Meu tio gritava: «Venham ___!»", "cá", "lá", "Venham", "El tío llama hacia él → *cá*."),
+      B("Meu tio mandava as crianças irem para ___, longe da rua.", "lá", "cá", "longe da rua", "Contado desde afuera, y lejos → *lá*."),
+      A("A professora disse: «Leiam ___ texto em casa».", "este", "aquele", "Leiam", "La profesora tiene el texto en la mano → *este*."),
+      B("A professora pediu que lêssemos ___ texto em casa.", "aquele", "este", "pediu que lêssemos", "Lo contás vos, después → *aquele*.")
+    ] },
+
+    { id: "brasilportugal", week: 46, title: "Brasil o Portugal", sub: "¿quién habla: alguien de Brasil (ônibus, celular) o de Portugal (autocarro, telemóvel)?", items: [
+      A("Peguei o ___ para Copacabana e desci na praia.", "ônibus", "autocarro", "Copacabana", "Copacabana está en Río → *ônibus*."),
+      B("Apanhei o ___ no Porto e saí na Ribeira.", "autocarro", "ônibus", "no Porto", "Porto está en Portugal, y *apanhar* también lo dice → *autocarro*."),
+      A("Você viu meu ___? Estava na mesa.", "celular", "telemóvel", "Você viu", "*Você* para un amigo: Brasil → *celular*."),
+      B("Viste o meu ___, pá? Estava na mesa.", "telemóvel", "celular", "pá", "*Pá* y *viste*, con *tu*: Portugal → *telemóvel*."),
+      A("O ___ de São Paulo para o interior acabou há anos.", "trem", "comboio", "São Paulo", "São Paulo: Brasil → *trem*."),
+      B("O ___ de Lisboa para Sintra sai às dez.", "comboio", "trem", "Lisboa", "Lisboa: Portugal → *comboio*."),
+      A("A gente tomou ___ na padaria em Salvador.", "café da manhã", "pequeno-almoço", "A gente", "*A gente* y Salvador: Brasil → *café da manhã*."),
+      B("Tomámos o ___ num café de Coimbra.", "pequeno-almoço", "café da manhã", "Coimbra", "*Tomámos*, con tilde, y Coimbra: Portugal → *pequeno-almoço*."),
+      A("Com licença, onde fica o ___? Tô apertado, cara!", "banheiro", "casa de banho", "cara", "*Tô* y *cara*: Brasil → *banheiro*."),
+      B("Se faz favor, menina, onde é a ___ neste restaurante?", "casa de banho", "banheiro", "Se faz favor", "*Se faz favor*: Portugal → *casa de banho*."),
+      A("Tá calor demais, vou comprar um ___ na praia de Ipanema.", "sorvete", "gelado", "Ipanema", "*Tá* e Ipanema: Brasil → *sorvete*."),
+      B("Está imenso calor, vou comprar um ___ em Cascais.", "gelado", "sorvete", "Cascais", "*Imenso* y Cascais: Portugal → *gelado*."),
+      A("O que você está ___ aí, menino?", "fazendo", "a fazer", "você está", "*Estar* + *-ndo*: Brasil → *fazendo*."),
+      B("O que é que estás ___ aí, miúdo?", "a fazer", "fazendo", "miúdo", "*Miúdo* y *estás*: Portugal → *a fazer*."),
+      A("O ___ do Flamengo fez três gols no Maracanã.", "time", "equipa", "Maracanã", "El Maracaná está en Río → *time*."),
+      B("A ___ do Benfica marcou três golos na Luz.", "equipa", "time", "Benfica", "Benfica es de Lisboa, y *golos* también lo dice → *equipa*."),
+      A("Aquela ___ de Belo Horizonte canta muito bem, cara!", "garota", "rapariga", "Belo Horizonte", "Belo Horizonte: Brasil → *garota*. En Portugal *rapariga* es normal; en Brasil, ojo."),
+      B("Conheces aquela ___ de Braga, a irmã do Rui?", "rapariga", "garota", "Braga", "*Conheces* y Braga: Portugal. Allá *rapariga* es «chica», sin nada feo → *rapariga*."),
+      A("Ele vestiu um ___ azul para a entrevista em Brasília.", "terno", "fato", "Brasília", "Brasilia → *terno*. Un *fato*, en Brasil, es un hecho."),
+      B("Ele vestiu um ___ azul para o casamento em Faro.", "fato", "terno", "Faro", "Faro está en el Algarve: Portugal → *fato*, un traje.")
     ] }
   ];
   root.DUELLI_DATA = { DUELLI: DUELLI };

@@ -61,6 +61,8 @@
     "duel:metamezzo": [47, "Fracciones"],
     "duel:bencheanchese": [[28, "Los que piden congiuntivo"], [49, "Calcos del español que bajan el registro"]],
     "duel:buonobravo": [50, "Palabras que el castellano no distingue"],
+    "duel:fosseavesse": [30, "Trapassato del congiuntivo"],
+    "duel:domanigiornodopo": [38, "Personas, lugares y tiempos"],
     // La misma frase
     "sent:se-01": [3, "Otras maneras: un po' di, qualche, alcuni"],
     "sent:se-02": [4, "Delante o detrás: cambia el sentido"],

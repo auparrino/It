@@ -472,7 +472,7 @@
       clave: "*Zufolge* va detrás, como el «mediante» de «Dios **mediante**»: *dem Bericht **zufolge***. *Laut* va adelante, como nuestro «según»: ***laut** Bericht*." },
 
     // ------------------------------------------------------------ semana 42
-    { id: "sumaofrena", week: 42, b: { "42.5": "außerdem" }, d: [], pide: "¿Suma otro argumento, o va contra lo anterior?",
+    { id: "sumaofrena", week: 42, b: { "42.5": "außerdem" }, d: ["ausserdemtrotzdem"], pide: "¿Suma otro argumento, o va contra lo anterior?",
       g: [["außerdem, zudem", "además: suma", "y-ademas"], ["trotzdem, dennoch", "aun así: va en contra", "pero"]],
       clave: "En estas palabras *dem* es «eso», y adelante está la respuesta: *zu·dem*, sumado **a** eso; *außer·dem*, **aparte de** eso; *trotz·dem*, **a pesar de** eso." },
 
@@ -707,7 +707,7 @@
       clave: "Cada mitad dice su tiempo: *wenn ich **studiert hätte***, si hubiera estudiado, antes; ***wäre** ich **jetzt** Arzt*, sería médico, hoy." },
     { id: "tienequeser", week: 31, b: { "31.0": "modal + participio" },
       clave: "Es «**tiene que ser** reparada», con el «ser» al final: *sie **muss** repariert **werden***." },
-    { id: "prohibidoonohacefalta", week: 31, b: { "31.2": "Instrucciones, carteles" }, pide: "¿Está prohibido, o no hace falta?",
+    { id: "prohibidoonohacefalta", week: 31, b: { "31.2": "Instrucciones, carteles" }, d: ["darfmuss"], pide: "¿Está prohibido, o no hace falta?",
       g: [["darf nicht geöffnet werden", "está prohibido", "prohibido"], ["muss nicht geöffnet werden", "no hace falta", "no-hace-falta"]],
       clave: "*Muss nicht* engaña: parece «no debe» y es «**no hace falta**». El que prohíbe es *darf nicht*." },
     { id: "avisame", week: 32, b: { "32.4": "Bescheid" },
@@ -742,6 +742,14 @@
       clave: "Mirá el fondo de la frase. Si hay un *ge-*, ya fue: *ich **hätte** es **ge**sagt*. Si está el verbo entero, todavía puede ser: *ich **würde** es **sagen***." },
     { id: "sudeustedodeella", week: 45, b: {}, d: ["ihregross"], pide: "¿Es de quien la lee, o de otra persona?",
       g: [["Ihre Nachricht", "de quien la lee: de usted", "de-usted"], ["ihre Nachricht", "de otra persona: de ella, de ellos", "otra-persona"]],
-      clave: "La mayúscula es un saludo con el sombrero: *Sie, **I**hnen, **I**hr* solo se la sacan a quien tienen enfrente. De los que no están, se habla con minúscula." }
+      clave: "La mayúscula es un saludo con el sombrero: *Sie, **I**hnen, **I**hr* solo se la sacan a quien tienen enfrente. De los que no están, se habla con minúscula." },
+
+    // ------------------------------------------------------------ los duelos nuevos (4.5)
+    { id: "pudoopodria", week: 25, b: {}, d: ["konntekoennte"], pide: "¿Pasó de verdad, o es imaginado o un pedido amable?",
+      g: [["konnte, war, hatte", "pasó de verdad", "hecho"], ["könnte, wäre, hätte", "imaginado, o amable", "sueno"]],
+      clave: "Los puntos son globitos: lo que está en el aire. *Konnte*, pudo; *k**ö**nnte*, podría. Un *gestern* los pincha; un *vielleicht* o un *gern* los infla." },
+    { id: "preguntaopedido", week: 46, b: {}, d: ["dennmal"], pide: "¿Es una pregunta, o es un pedido?",
+      g: [["Was machst du denn?", "una pregunta", "una-pregunta"], ["Komm mal her!", "un pedido", "una-orden"]],
+      clave: "*Denn* es la «**y**» de «¿**y** qué hacés?»; *mal*, el «un cachito» de «vení **un cachito**». Una vive en las preguntas; la otra, en los pedidos." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

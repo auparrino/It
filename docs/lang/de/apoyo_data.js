@@ -70,6 +70,10 @@
     "duel:wegentrotz": [26, "wegen y trotz"],
     "duel:haettewuerde": [[30, "Un pasado que pesa en el presente"], [43, "hätte + doble infinitivo"]],
     "duel:ihregross": [45, "La estructura de la carta"],
+    "duel:konntekoennte": [25, "könnte, müsste, sollte, dürfte"],
+    "duel:darfmuss": [31, "Instrucciones, carteles y normas"],
+    "duel:ausserdemtrotzdem": [42, "außerdem, zudem, darüber hinaus: sumar argumentos"],
+    "duel:dennmal": [[18, "denn, mal, doch: hacer amable el alemán"], [46, "denn y eigentlich: preguntar con interés"], [46, "mal (y doch mal)"]],
 
     // La misma frase
     "sent:se-01": [4, "El acusativo: solo cambia el masculino"],
