@@ -332,11 +332,20 @@
   function pqNext() {
     var job = pq.shift();
     pqOn = !!job;
-    if (job) job();
+    if (job) job(); else if (window.Ambiente) Ambiente.apaga();
+  }
+  // «En un bar»: the murmur behind the recorded voices, made of six of them (ambiente.js)
+  function murmullo() {
+    if (!state.calle || !window.Ambiente || !adHave) return;
+    var ks = Object.keys(adHave), u = [];
+    for (var i = 0; i < 6 && ks.length; i++) { var k = ks[Math.floor(Math.random() * ks.length)]; u.push((LG.base || "") + AUDIO_DATA.dir + k + ".mp3?v=" + adHave[k]); }
+    Ambiente.cerca(u);
+    Ambiente.prende();
   }
   function pqStop() {
     pq = [];
     pqOn = false;
+    if (window.Ambiente) Ambiente.apaga();
     if (player) { player.onended = player.onerror = player.onplay = null; try { player.pause(); } catch (e) { /* */ } }
   }
   // a turn of the phone's voice inside the queue: when it ends, the next one
@@ -349,6 +358,7 @@
   function playFile(file, text, rate, opts) {
     if (!player) player = new Audio();
     var a = player, settled = false;
+    murmullo();
     a.onended = function () {
       if (settled) return;
       settled = true;
@@ -1745,7 +1755,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v4.8";
+  var APP_VERSION = "v5.0";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -6513,7 +6523,9 @@
         (window.Estrategia ? '<label class="set"><span>Estrategia de la semana 💡<small>una táctica corta antes de la misión donde sirve, una vez por semana, con 👍/👎 para el cierre</small></span>' +
           '<input type="checkbox" id="stratset"' + ((state.strat || {}).off ? "" : " checked") + "></label>" : "") +
         (window.AUDIO_DATA ? '<label class="set"><span>Voz del teléfono<small>apagado: la radio, las escuchas largas, los diálogos y los dictados suenan con voces grabadas (Piper), menos robóticas; prendido: con la voz que tenga el teléfono</small></span>' +
-          '<input type="checkbox" id="phonevoice"' + (state.phoneVoice ? " checked" : "") + "></label>" : "") +
+          '<input type="checkbox" id="phonevoice"' + (state.phoneVoice ? " checked" : "") + "></label>" +
+        '<label class="set"><span>Escuchar en un bar 🍻<small>las voces grabadas suenan con gente hablando atrás, en el mismo idioma: más difícil, y más parecido a la calle</small></span>' +
+          '<input type="checkbox" id="calle"' + (state.calle ? " checked" : "") + "></label>" : "") +
         '<label class="set"><span>Modo sobrio<small>prendido: sin racha, escudos, cofre, niveles, xp ni confeti a la vista; al terminar, lo que aprendiste. El repaso y las misiones no cambian</small></span>' +
           '<input type="checkbox" id="sobrio"' + (sob() ? " checked" : "") + "></label>" +
         '<label class="set"><span>Modo silencioso 🤫<small>nada suena solo y los ejercicios de escuchar se cambian por otros escritos; el 🔊 sigue andando si lo tocás</small></span>' +
@@ -9681,6 +9693,8 @@
     var kbm = $("#kbmode");
     if (kbm) kbm.onchange = function () { Teclado.setMode(kbm.value); toast(kbm.value === "app" ? "Respondés con el teclado de la app." : "Respondés con el teclado del teléfono."); };
     var pvo = $("#phonevoice");
+    var cal = $("#calle");
+    if (cal) cal.onchange = function () { state.calle = cal.checked; persist(); if (!state.calle && window.Ambiente) Ambiente.apaga(); speak(UI.hi || "Ciao", true); };
     if (pvo) pvo.onchange = function () { state.phoneVoice = pvo.checked; persist(); speak(UI.hi || "Ciao", true); };
     var sa = $("#soundaid");
     if (sa) sa.onchange = function () { state.soundAid = !!sa.checked; persist(); toast(sa.checked ? "Ayuda de lectura prendida." : "Ayuda de lectura apagada."); };
@@ -10148,7 +10162,7 @@
     },
     show: function (sc) { view.screen = sc; render(); window.scrollTo(0, 0); },
     toWeek: function () { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); },
-    openReading: function (id) { view.ep = id; view.epFrom = "briefing"; view.screen = "lettura"; render(); window.scrollTo(0, 0); }
+    openReading: function (id) { view.ep = id; view.entera = id; view.epFrom = "briefing"; view.screen = "lettura"; render(); window.scrollTo(0, 0); }
   });
 
   // Mediación (mediacion.js): contar en castellano lo escuchado o leído.

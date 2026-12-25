@@ -60,7 +60,7 @@
   // {shared: archivo} en docs/lang/ (datos de los dos idiomas, van con el núcleo).
   var ORDER = [
     { lang: "lang.js" }, { lang: "escena.js" }, { core: "colores.js" }, { lang: "rules.js" }, { lang: "conjugator.js" },
-    { core: "iconos.js" }, { core: "camino.js" }, { core: "engine.js" }, { core: "voces.js" }, { core: "ia.js" }, { core: "errores.js" },
+    { core: "iconos.js" }, { core: "camino.js" }, { core: "engine.js" }, { core: "voces.js" }, { core: "ambiente.js" }, { core: "ia.js" }, { core: "errores.js" },
     { lang: "frasi_data.js" }, { lang: "trabajo_data.js" }, { core: "frasi.js" },
     { lang: "formule_data.js" }, { core: "formule.js" },
     { lang: "lab_data.js" }, { core: "lab.js" },

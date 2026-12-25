@@ -268,7 +268,7 @@ class Kokoro:
 
 class Supertonic:
     """Supertonic 3 (ONNX, corre local): diez voces en los cuatro idiomas."""
-    tries = 4
+    tries = 2
     PACE = (1.0, 0.97, 1.03, 0.95)
     model = None
 
@@ -400,7 +400,10 @@ def main(args):
             again = {k for k, _, x in jobs if "total" in [melodia.kind(p, lang) for p in melodia.split(x, lang)]}
             have -= again
         for m in [a[6:] for a in args_ if a.startswith("--voz=")]:     # a voice that changed
-            have -= {k for k, s, _ in jobs if VOICES[lang][s if s in VOICES[lang] else ""][0] == m}
+            # --hechos=<segundos unix>: los grabados después de esa hora ya son de la voz nueva (para retomar)
+            t0 = max([float(a[9:]) for a in args_ if a.startswith("--hechos=")] or [0])
+            have -= {k for k, s, _ in jobs if VOICES[lang][s if s in VOICES[lang] else ""][0] == m
+                     and not (t0 and k in have and os.path.getmtime(os.path.join(d, k + ".mp3")) > t0)}
         todo = [j for j in jobs if j[0] not in have]
         print("%s: %d textos, %d ya grabados, %d por grabar" % (lang, len(jobs), len(jobs) - len(todo), len(todo)))
         if only_list:
