@@ -31,7 +31,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Είπε ότι…: el tiempo se queda como estaba",
-                "r": "Para contar lo que dijo otro, el griego usa *ότι* (o *πως*), el «que» de la semana 24: *Ο Νίκος είπε ότι θα έρθει*. La diferencia con el castellano está en el tiempo. El castellano lo corre para atrás: «estoy cansado» → «dijo que **estaba** cansado»; «voy a ir» → «dijo que **iba a ir**». El griego, en general, **deja el tiempo que usó el que habló**: *«Είμαι κουρασμένος» → είπε ότι **είναι** κουρασμένος*. Es más fácil: copiás el verbo y le cambiás la persona.",
+                "r": "Nosotros corremos el verbo: «**estoy** cansado», dijo que **estaba** cansado. El griego lo deja como lo dijo el otro: *«**Είμαι** κουρασμένος»*, *είπε ότι **είναι** κουρασμένος*.",
+                "p": ["Con el futuro, lo mismo: *«**Θα έρθω**»*, *είπε ότι **θα έρθει***, dijo que iba a venir. Cambia quién habla, pero no el tiempo."],
                 "table": {"head": ["Lo que dijo", "Lo que contás", "Castellano"], "rows": [
                     ["«Είμαι κουρασμένος.»", "Είπε ότι είναι κουρασμένος.", "Dijo que estaba cansado."],
                     ["«Θα έρθω αργότερα.»", "Είπε ότι θα έρθει αργότερα.", "Dijo que vendría más tarde."],
@@ -44,8 +45,6 @@ WEEK = {
                     ["Ο διευθυντής ανακοίνωσε ότι το γραφείο *θα μείνει* κλειστό τη Δευτέρα.", "El director anunció que la oficina iba a estar cerrada el lunes."],
                     ["Ο Σωκράτης είπε ότι *δεν είναι* σοφός.", "Sócrates dijo que no era sabio."],
                 ],
-                "warn": "No hace falta correr el tiempo como en castellano. *«Θα έρθω» → είπε ότι θα ερχόταν* también se dice (es el «vendría» del castellano), pero para pasar un mensaje lo más común y lo más seguro es dejar el tiempo como estaba: *είπε ότι θα έρθει*.",
-                "tip": "*ότι* y *πως* son lo mismo; *πως* va sin acento. Con acento, *πώς* es «¿cómo?». Y *είπε* es el aoristo de *λέω*, el verbo de *με λένε*.",
                 "q": [
                     q("Nikos dijo: «Θα έρθω». → *Ο Νίκος είπε ότι…*", "θα έρθει", ["θα έρθει", "θα έρθω", "να έρθει"],
                       why="El tiempo queda igual, *θα*; cambia la persona: el que viene es él, *έρθει*."),
@@ -55,7 +54,7 @@ WEEK = {
             },
             {
                 "h": "Yo, vos, él: las personas cambian",
-                "r": "Como en castellano, al contar cambian las personas: lo que el otro dijo de sí mismo pasa a *él* o *ella*, y lo que te dijo a vos pasa a *yo*. Cambia el verbo y cambian los pronombres chicos: *μου* → *του / της*, *σε* → *με*. Eleni te dice *«Σε περιμένω»* y vos contás: *Η Ελένη είπε ότι **με** περιμένει*. A quién se lo dijo va con el pronombre (*μου είπε*, «me dijo») o con *σε* (*είπε στη Μαρία*), como los verbos de dar de la semana 16.",
+                "r": "Como en castellano, cambia quién es quién. Eleni te dice *«**Σε** περιμένω»*, te espero, y vos contás *η Ελένη είπε ότι **με** περιμένει*, que me espera.",
                 "table": {"head": ["Lo que dijo", "Lo que contás", "Castellano"], "rows": [
                     ["Ελένη: «Σε περιμένω.»", "Η Ελένη είπε ότι με περιμένει.", "Eleni dijo que me esperaba."],
                     ["Νίκος: «Θα σου τηλεφωνήσω.»", "Ο Νίκος μου είπε ότι θα μου τηλεφωνήσει.", "Nikos me dijo que me iba a llamar."],
@@ -68,8 +67,7 @@ WEEK = {
                     ["Είπα *στον Γιώργο* ότι δεν μπορώ να έρθω.", "Le dije a Yorgos que no podía ir."],
                     ["*Της* είπαμε ότι την περιμένουμε.", "Le dijimos que la esperábamos."],
                 ],
-                "warn": "El verbo lo cambiás solo, como en castellano; donde se tropieza es en los pronombres chicos. *«Θα σου τηλεφωνήσω»*, contado por vos, es *μου είπε ότι θα **μου** τηλεφωνήσει*, no *θα σου*. Y el posesivo de ella es *της*: *η μητέρα της*, aunque ella haya dicho *η μητέρα μου*.",
-                "tip": "*λέω* no dejó hijos en castellano, pero su primo *λόγος* (la palabra, el discurso) sí: está en *diálogo*, *monólogo* y en todas las *-logías*.",
+                "warn": "Donde se tropieza es en las palabritas. *«Θα **σου** τηλεφωνήσω»* pasa a *μου είπε ότι θα **μου** τηλεφωνήσει*.",
                 "q": [
                     q("Eleni te dijo a vos: «Σε περιμένω». → *Η Ελένη είπε ότι…*", "με περιμένει", ["με περιμένει", "σε περιμένω", "με περιμένω"],
                       why="El «te» era para vos: cuando lo contás, es «me», y Eleni pasa a él o ella: *με περιμένει*."),
@@ -79,7 +77,7 @@ WEEK = {
             },
             {
                 "h": "Εδώ → εκεί, αύριο → την άλλη μέρα",
-                "r": "Si contás el mensaje en otro lugar o en otro día, cambian también las palabras de lugar y de tiempo, igual que en castellano («mañana» → «al día siguiente»). Si lo contás el mismo día y en el mismo lugar, quedan como estaban. *προηγούμενος* es «anterior».",
+                "r": "Si lo contás otro día o en otro lugar, cambian también *εδώ*, que pasa a *εκεί*, y *αύριο*, que pasa a *την άλλη μέρα*, al día siguiente.",
                 "table": {"head": ["Lo que dijo", "Contado otro día, en otro lugar"], "rows": [
                     ["εδώ", "εκεί"],
                     ["τώρα", "τότε"],
@@ -93,8 +91,7 @@ WEEK = {
                     ["Τη Δευτέρα η Μαρία είπε: «Θα τελειώσω αύριο.» → Η Μαρία είπε ότι θα τελειώσει *την άλλη μέρα*.", "María dijo que terminaría al día siguiente."],
                     ["Στο λιμάνι ο Κώστας είπε: «Θα σας περιμένω εδώ.» → Ο Κώστας είπε ότι θα μας περιμένει *εκεί*, στο λιμάνι.", "Kostas dijo que nos iba a esperar ahí, en el puerto."],
                 ],
-                "warn": "No cambies por reflejo. Si Nikos te dice hoy *«Θα έρθω αύριο»* y se lo contás a María hoy mismo, sigue siendo *αύριο*: *ο Νίκος είπε ότι θα έρθει αύριο*.",
-                "tip": "*εκεί* y *εκείνος* son de la misma familia: lo que está lejos, en el espacio o en el tiempo. *τότε* («entonces») ya lo usaste con el imperfecto de la semana 20.",
+                "warn": "Si lo contás ese mismo día, mañana sigue siendo *αύριο*.",
                 "q": [
                     q("Te lo cuentan una semana después: «Θα έρθω αύριο». → *Είπε ότι θα έρθει…*", "την άλλη μέρα", ["την άλλη μέρα", "χθες", "την προηγούμενη μέρα"],
                       why="Una semana después, «mañana» ya no sirve: es «al día siguiente»."),
@@ -104,7 +101,7 @@ WEEK = {
             },
             {
                 "h": "Με ρώτησε αν…: las preguntas de sí o no",
-                "r": "Una pregunta de sí o no se cuenta con *αν*, el «si» de *δεν ξέρω αν…* (semana 24): *«Θα έρθεις;» → Με ρώτησε αν θα έρθω*. Este *αν* no es el de la condición (semana 31): por eso después puede ir *θα*. El verbo es *ρωτάω* («preguntar»), con aoristo *ρώτησα*; a quién se le pregunta va en acusativo: *με ρώτησε* («me preguntó»), *ρώτησα τη Μαρία*. El «;» se va: ya no es una pregunta.",
+                "r": "Una pregunta de sí o no se cuenta con *αν*: *«Θα έρθεις;»*, *με ρώτησε **αν** θα έρθω*, me preguntó si iba a ir.",
                 "table": {"head": ["Lo que preguntó", "Lo que contás", "Castellano"], "rows": [
                     ["«Θα έρθεις;»", "Με ρώτησε αν θα έρθω.", "Me preguntó si iba a ir."],
                     ["«Είσαι κουρασμένη;»", "Ρώτησα την Άννα αν είναι κουρασμένη.", "Le pregunté a Anna si estaba cansada."],
@@ -117,8 +114,7 @@ WEEK = {
                     ["Η Μαρία ρώτησε *μήπως* έχει κανείς ένα κινητό.", "María preguntó si por casualidad alguien tenía un celular."],
                     ["Δεν μου είπε *αν* θα έρθει.", "No me dijo si iba a venir."],
                 ],
-                "warn": "En castellano es «**le** pregunté **a** María». En griego *ρωτάω* va con acusativo y sin *σε*: *ρώτησα τη Μαρία*, *τη ρώτησα*. No *ρώτησα στη Μαρία* ni *της ρώτησα*.",
-                "tip": "*μήπως* (semana 24) es un *αν* con cuidado: *με ρώτησε μήπως ξέρω…*, «me preguntó si por casualidad sabía…».",
+                "warn": "Nosotros preguntamos **a** alguien. En griego va directo: *ρώτησα **τη** Μαρία*, *με ρώτησε*.",
                 "q": [
                     q("«¿Vas a venir?», te preguntó. → *Με ρώτησε…*", "αν θα έρθω", ["αν θα έρθω", "ότι θα έρθω", "αν θα έρθεις"],
                       why="De sí o no se cuenta con *αν*, y ahora el que viene sos vos que hablás: *έρθω*."),
@@ -128,7 +124,7 @@ WEEK = {
             },
             {
                 "h": "Πού, πότε, τι: la palabra que pregunta se queda",
-                "r": "Si la pregunta empieza con una palabra de pregunta (*πού, πότε, πώς, τι, ποιος, γιατί, πόσο*), esa palabra se queda, con su acento, como el castellano deja «dónde» y «qué» con tilde: *«Πού μένεις;» → Με ρώτησε πού μένω*. No se agrega *αν* ni *ότι*.",
+                "r": "Si la pregunta tenía su palabra, queda, con tilde: *«**Πού** μένεις;»*, *με ρώτησε **πού** μένω*. No se agrega nada más.",
                 "table": {"head": ["Lo que preguntó", "Lo que contás", "Castellano"], "rows": [
                     ["«Πού μένεις;»", "Με ρώτησε πού μένω.", "Me preguntó dónde vivía."],
                     ["«Τι ώρα είναι;»", "Με ρώτησε τι ώρα είναι.", "Me preguntó qué hora era."],
@@ -142,8 +138,7 @@ WEEK = {
                     ["Ο δικαστής ρώτησε τον μάρτυρα *τι* είδε.", "El juez le preguntó al testigo qué había visto."],
                     ["Δεν ξέρω *ποιος* το είπε.", "No sé quién lo dijo."],
                 ],
-                "warn": "Dos trampas. Una: no metas *ότι* ni *αν* delante: *με ρώτησε πού μένω*, no *με ρώτησε ότι πού μένω*. Otra: el «qué» de pregunta es *τι*; *ό,τι* (con coma) es «lo que, todo lo que»: *με ρώτησε τι θέλω* («me preguntó qué quería»), pero *πάρε ό,τι θέλεις* («llevate lo que quieras»).",
-                "tip": "La palabra que pregunta conserva el acento aunque ya no haya «;»: *πού* (dónde) contra *που* (que). El castellano hace lo mismo con «dónde» y «donde».",
+                "warn": "«Qué» es *τι*: *με ρώτησε **τι** θέλω*. *Ό,τι* es «lo que»: *πάρε **ό,τι** θέλεις*.",
                 "q": [
                     q("«¿Dónde vivís?», te preguntó. → *Με ρώτησε…*", "πού μένω", ["πού μένω", "ότι πού μένω", "αν πού μένω"],
                       why="La palabra que pregunta, *πού*, alcanza sola: ni *ότι* ni *αν* adelante."),
@@ -153,7 +148,7 @@ WEEK = {
             },
             {
                 "h": "Δήλωσε, ισχυρίστηκε, παραδέχτηκε: otros verbos para contar",
-                "r": "*λέω* no es el único verbo para contar. Como «declaró», «sostuvo» o «admitió» en castellano, estos verbos dicen **cómo** se dijo algo, y van con *ότι* igual que *είπε*. Los vas a encontrar en las noticias y en los juicios. *ψιθυρίζω* y *φωνάζω* dicen con qué voz.",
+                "r": "Para no repetir *είπε*: *δήλωσε*, declaró; *ισχυρίστηκε*, sostuvo; *παραδέχτηκε*, admitió; *ψιθύρισε*, susurró; *φώναξε*, gritó. Todos van con *ότι*.",
                 "table": {"head": ["Presente", "Aoristo", "Castellano"], "rows": [
                     ["δηλώνω", "δήλωσα", "declarar"],
                     ["ισχυρίζομαι", "ισχυρίστηκα", "afirmar, sostener"],
@@ -172,8 +167,6 @@ WEEK = {
                     ["Ο μάρτυρας είπε ότι δεν είδε τίποτα και *συμπλήρωσε* ότι δεν ξέρει τον κατηγορούμενο.", "El testigo dijo que no había visto nada y agregó que no conocía al acusado."],
                     ["Μου *ψιθύρισε* ότι θέλει να φύγει.", "Me susurró que quería irse."],
                 ],
-                "warn": "*ισχυρίζομαι* y *παραδέχομαι* terminan en -μαι, pero no son pasivos: «sostuvo» es *ισχυρίστηκε* y «admitió», *παραδέχτηκε*, con el aoristo en -θηκα / -τηκα de la semana 19. No busques un *ισχύρισε*: no existe.",
-                "tip": "*η απολογία* es la defensa del acusado: de ahí nuestra *apología*, que primero fue «defensa» y después «elogio». *ο μάρτυρας* es el testigo: los *mártires* eran los que daban testimonio de su fe. Y *η άγνοια* (la ignorancia) es pariente de *agnóstico*, el que dice que no sabe.",
                 "more": [
                     "Dos palabras para opinar sobre lo que contás: *δήθεν* lo pone en duda (*ήταν δήθεν άρρωστος*: «supuestamente estaba enfermo», y no le creo); *πράγματι* lo confirma (*ήταν πράγματι άρρωστος*: «efectivamente estaba enfermo»).",
                     "Las palabras del juicio: *ο κατήγορος* acusa, *ο κατηγορούμενος* es el acusado (termina en -μενος, como los participios de la semana 30), *ο μάρτυρας* declara, *οι ένορκοι* (el jurado) deciden; el tribunal *καταδικάζει* (condena) o *αθωώνει* (absuelve).",
@@ -187,7 +180,8 @@ WEEK = {
             },
             {
                 "h": "Μου είπε να περιμένω: órdenes y pedidos",
-                "r": "Fijate en estas dos: «me dijo que **espera**» y «me dijo que **espere**». El castellano las separa con el subjuntivo; el griego, con la palabrita: *ότι* para la información y *να* para la orden o el pedido. *«Περίμενε!» → Μου είπε **να** περιμένω.* El imperativo se vuelve *να* + verbo, con la persona que cambia, y la prohibición con *μην* se vuelve *να μην*.",
+                "r": "«Me dijo que **espera**» y «me dijo que **espere**» se separan con una palabrita. Un dato lleva *ότι*, *μου είπε **ότι** περιμένει*. Una orden, *να*: *μου είπε **να** περιμένω*.",
+                "p": ["Si la orden era de no hacer algo, ***να μην***: *μου είπε **να μην** φύγω*."],
                 "table": {"head": ["Lo que dijo", "Lo que contás", "Castellano"], "rows": [
                     ["«Περίμενε!»", "Μου είπε να περιμένω.", "Me dijo que esperara."],
                     ["«Έλα νωρίς!»", "Μου είπε να έρθω νωρίς.", "Me dijo que viniera temprano."],
@@ -201,8 +195,7 @@ WEEK = {
                     ["Η μαμά είπε στον Νίκο *να μην ξεχάσει* τα κλειδιά.", "Mamá le dijo a Nikos que no se olvidara las llaves."],
                     ["Ο γιατρός μάς είπε *να πίνουμε* πολύ νερό.", "El médico nos dijo que tomáramos mucha agua."],
                 ],
-                "warn": "Si ponés *ότι* donde va *να*, cambia todo: *μου είπε ότι φεύγει* es «me dijo que (él) se iba», y *μου είπε ότι φύγω* no existe. Para una orden, *να*: *μου είπε να φύγω* («me dijo que me fuera»).",
-                "tip": "Truco: si en castellano va el subjuntivo («que espere, que viniera»), en griego va *να*; si va el indicativo («que espera, que venía»), *ότι*. Y el aspecto se queda: *πίνετε* (siempre) → *να πίνουμε*; *φέρε* (una vez) → *να φέρει*.",
+                "tip": "Si en castellano el verbo cambia, «que espere», va *να*.",
                 "q": [
                     q("«Me dijo que (yo) esperara» es…", "Μου είπε να περιμένω.", ["Μου είπε να περιμένω.", "Μου είπε ότι περιμένω.", "Μου είπε ότι να περιμένω."],
                       why="Es un pedido, no una noticia: *να*, solo, y el verbo en «yo»."),
@@ -212,7 +205,7 @@ WEEK = {
             },
             {
                 "h": "Ζήτησε, προειδοποίησε, υπενθύμισε: pedir, avisar, mandar",
-                "r": "Otros verbos traen una orden o un pedido y van con *να*: *ζητάω* (pedir), *υπενθυμίζω* (hacer acordar), *προειδοποιώ* (advertir), *διατάζω* (ordenar) y *φωνάζω* (llamar a los gritos). *υπενθυμίζω* y *προειδοποιώ* también van con *ότι* cuando avisan de un hecho: *μου υπενθύμισε ότι έχουμε συνάντηση*. Ojo con a quién: unos van con *μου, σου, του* y otros con *με, σε, τον*.",
+                "r": "Otros verbos que llevan *να*: *μου **ζήτησε** να*, me pidió que; *μου **υπενθύμισε** να*, me hizo acordar de; *με **προειδοποίησε** να*, me advirtió que; *με **διέταξε** να*, me ordenó.",
                 "table": {"head": ["Verbo", "Aoristo", "A quién", "Ejemplo"], "rows": [
                     ["ζητάω", "ζήτησα", "μου, σου, του…", "Μου ζήτησε να τον βοηθήσω."],
                     ["υπενθυμίζω", "υπενθύμισα", "μου, σου, του…", "Μου υπενθύμισε να πάρω τα κλειδιά."],
@@ -227,8 +220,7 @@ WEEK = {
                     ["Η γραμμή ήταν κακή: δεν κατάλαβα τι μου είπε.", "La línea andaba mal: no entendí qué me dijo."],
                     ["Είχα τρεις κλήσεις και ένα μήνυμα στον τηλεφωνητή.", "Tenía tres llamadas y un mensaje en el contestador."],
                 ],
-                "warn": "En castellano todos llevan «le»: «le pedí, le recordé, le advertí». En griego *ζητάω* y *υπενθυμίζω* van con *μου, σου, του*, como *λέω*; pero *προειδοποιώ* va con *με, σε, τον*: *τον προειδοποίησα*, no *του προειδοποίησα*.",
-                "tip": "*η κλήση* (la llamada) sale de *καλώ* (llamar, semana 18). *ο τηλεφωνητής* (el contestador), de *τηλέφωνο*: *τηλε-* es «lejos», como en *televisión*, y *φωνή* es la voz, como en *fonética*.",
+                "warn": "Nosotros decimos siempre «le». Acá hay dos grupos: ***του** ζήτησα*, pero ***τον** προειδοποίησα*.",
                 "q": [
                     q("«Me pidió que lo ayudara» es…", "Μου ζήτησε να τον βοηθήσω.", ["Μου ζήτησε να τον βοηθήσω.", "Μου ζήτησε ότι τον βοηθάω.", "Με ζήτησε να τον βοηθήσω."],
                       why="*ζητάω* va con *μου*, «a mí», y lo pedido, con *να*."),

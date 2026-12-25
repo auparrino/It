@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Που: el «que» que describe",
-                "r": "Mirá estas dos: *Ο άνθρωπος **που** μένει δίπλα είναι γιατρός* y *Το βιβλίο **που** διαβάζω είναι καλό*. Cuando el «que» viene detrás de un sustantivo y dice cuál es o cómo es, en griego es **που**. Es más fácil que en castellano: *που* no cambia con el género, el número ni el caso, y sirve para «que», «quien» y «el cual».",
+                "r": "Detrás de una persona o una cosa, «que» es *που*, y no cambia nunca: *ο άνθρωπος **που** μένει δίπλα*, *το βιβλίο **που** διαβάζω*. Sirve también para «quien».",
                 "table": {"head": ["Griego", "Castellano", "Qué hace που"], "rows": [
                     ["ο άνθρωπος που μένει εδώ", "la persona que vive acá", "es el sujeto"],
                     ["η γυναίκα που δουλεύει εδώ", "la mujer que trabaja acá", "es el sujeto"],
@@ -43,8 +43,7 @@ WEEK = {
                     ["Πού είναι τα γυαλιά *που* αγόρασα χθες;", "¿Dónde están los anteojos que compré ayer?"],
                     ["Έχω μια φίλη *που* μιλάει πέντε γλώσσες.", "Tengo una amiga que habla cinco idiomas."],
                 ],
-                "warn": "No lo confundas con *πού*, con acento, que pregunta «¿dónde?»: *Πού μένεις;* El relativo *που* va sin acento. En el tercer ejemplo están los dos. Y no busques una palabra para «quien»: *η γυναίκα που δουλεύει εδώ*, no *η γυναίκα ποια δουλεύει*.",
-                "tip": "En castellano a veces se puede sacar el relativo y poner un adjetivo; en griego también. Pero *που* no se puede omitir como el «that» del inglés: *το βιβλίο που διαβάζω*, con *που*.",
+                "warn": "*Πού*, con tilde, pregunta dónde: ***πού** μένεις;*",
                 "more": [
                     "Cuando *που* es el objeto, vas a oír muchas veces un pronombre de más: *ο φίλος που τον ξέρεις* (el amigo que conocés), *ένα βιβλίο που το διάβασα πέρσι*. Está bien dicho, sobre todo al hablar. Sin el pronombre también está bien: empezá por ahí.",
                     "En los diarios y en los textos formales vas a leer *ο οποίος, η οποία, το οποίο* («el cual, la cual, lo cual»), que se declina como un adjetivo: *ο άνθρωπος ο οποίος μένει εδώ*. Por ahora alcanza con reconocerlo: al hablar, *που*.",
@@ -60,7 +59,8 @@ WEEK = {
             },
             {
                 "h": "A quien, con quien, cuyo, donde: που + un pronombre",
-                "r": "El castellano cambia el relativo: «a quien», «con la que», «cuyo», «donde». El griego hablado deja *που* como está y agrega adentro de la oración un **pronombre chico** que dice el papel: *ο φίλος που **του** έδωσα το βιβλίο* (palabra por palabra: «el amigo que le di el libro»), *η φίλη που μένω μαζί **της***. Para el lugar y el momento, *που* solo: *το χωριό που γεννήθηκα*.",
+                "r": "Al hablar decimos «el pibe **que le** presté la bici». En griego esa es la manera normal: *ο φίλος **που του** έδωσα το βιβλίο*, el amigo al que le di el libro; *η φίλη **που** μένω **μαζί της***, con la que vivo.",
+                "p": ["Para un lugar o un momento alcanza con *που*: *το χωριό **που** γεννήθηκα*, el pueblo donde nací."],
                 "table": {"head": ["Castellano", "Griego", "Palabra por palabra"], "rows": [
                     ["el amigo al que le di el libro", "ο φίλος που του έδωσα το βιβλίο", "el amigo que le di el libro"],
                     ["la amiga con la que vivo", "η φίλη που μένω μαζί της", "la amiga que vivo con ella"],
@@ -74,8 +74,7 @@ WEEK = {
                     ["Έχω έναν φίλο που η αδελφή *του* δουλεύει σε εφημερίδα.", "Tengo un amigo cuya hermana trabaja en un diario."],
                     ["Το σπίτι *που* μένω είναι κοντά στη θάλασσα.", "La casa donde vivo queda cerca del mar."],
                 ],
-                "warn": "No traduzcas «con la que» palabra por palabra: *η φίλη με που μένω* no existe. La preposición no puede ir delante de *που*: va al final, con su pronombre (*μαζί της*). Y el pronombre copia al sustantivo: *ο φίλος… του*, *η φίλη… της*, *οι φίλοι… τους*.",
-                "tip": "Es lo que hacemos al hablar rápido en el Río de la Plata: «el pibe que le presté la bici», «la chica que salgo con ella». En castellano está mal visto; en griego es la manera normal de decirlo.",
+                "warn": "«Con la que» no se traduce palabra por palabra. Delante de *που* no puede ir nada.",
                 "q": [
                     q("«La amiga con la que vivo» es *η φίλη που μένω…*", "μαζί της", ["μαζί της", "μαζί του", "με που"],
                       why="El *που* no lleva preposición: la repetís atrás, *μαζί της*, «con ella»."),
@@ -87,7 +86,8 @@ WEEK = {
             },
             {
                 "h": "Ότι y πως: lo que se sabe, se dice o se cree",
-                "r": "Ahora el «que» viene detrás de un **verbo**: «creo que…», «dice que…», «sé que…». Si lo que sigue es una información (algo que se sabe, se dice, se cree, se ve o se lee), el griego pone **ότι**. *πως* (sin acento) es lo mismo, un poco más coloquial. Detrás va un verbo normal, en el tiempo que haga falta.",
+                "r": "Detrás de *νομίζω*, *λέω* o *ξέρω*, «que» es ***ότι***: *νομίζω **ότι** θα βρέξει*, creo que va a llover. *Πως*, sin tilde, es lo mismo, más de la calle.",
+                "p": ["Nosotros cambiamos el verbo en «no creo que **venga**». El griego no: *δεν νομίζω ότι **θα έρθει***."],
                 "table": {"head": ["Verbo", "Ejemplo", "Castellano"], "rows": [
                     ["νομίζω", "Νομίζω ότι έχεις δίκιο.", "Creo que tenés razón."],
                     ["πιστεύω", "Πιστεύω ότι θα αλλάξει γνώμη.", "Creo que va a cambiar de opinión."],
@@ -102,8 +102,8 @@ WEEK = {
                     ["*Συμφωνώ* μαζί σου: *πιστεύω πως* είναι λάθος.", "Estoy de acuerdo con vos: creo que es un error."],
                     ["*Δεν νομίζω ότι* θα έρθει.", "No creo que venga."],
                 ],
-                "warn": "En castellano «no creo que venga» pide subjuntivo. En griego no hace falta cambiar nada: *δεν νομίζω ότι θα έρθει*, con el futuro de siempre. Y ojo con los parecidos: *πως* (que) no lleva acento y *πώς* (¿cómo?) sí; *ότι* (que) es una palabra y *ό,τι* (lo que), con coma, es otra: la ves al final de la lección.",
-                "tip": "Para opinar: *νομίζω ότι…* (me parece que), *πιστεύω ότι…* (creo que, más firme), *κατά τη γνώμη μου…* (en mi opinión), *έχεις δίκιο* (tenés razón), *συμφωνώ μαζί σου* y *διαφωνώ με τον Κώστα*. *συμφωνώ* es «sonar juntos»: de ahí viene «sinfonía».",
+                "warn": "Hay otro casi igual, *ό,τι*, con una coma en el medio. Es «lo que», y lo ves en esta misma lección.",
+                "tip": "Para opinar: *κατά τη γνώμη μου*, en mi opinión; *έχεις δίκιο*, tenés razón; *συμφωνώ*, estoy de acuerdo; *διαφωνώ*, no estoy de acuerdo.",
                 "more": [
                     "Después de los verbos de sentimiento, el «que» es *που*: *Χαίρομαι που ήρθες* (me alegro de que hayas venido), *Συγγνώμη που άργησα* (perdón por llegar tarde). Lo que alegra o molesta es un hecho, no una opinión.",
                     "Vas a oír también *δεν νομίζω να έρθει*: con la negación, *νομίζω* acepta *να*. Para escribir, quedate con *ότι*.",
@@ -119,7 +119,8 @@ WEEK = {
             },
             {
                 "h": "Να: lo que se quiere, se pide o se espera",
-                "r": "Si lo que sigue al «que» no es una información sino algo que **se quiere, se pide o se aconseja**, el griego usa **να**, el mismo de la semana 11. La novedad es que el sujeto puede ser otro: *θέλω να έρθω* (quiero venir) y *θέλω να έρθ**εις*** (quiero que vengas). Donde el castellano pone «que» + subjuntivo, el griego pone *να*.",
+                "r": "Si es algo que querés o pedís, «que» es *να*: *θέλω **να** έρθεις*, quiero que vengas. Si el que viene sos vos, lo mismo con otro final: *θέλω **να** έρθω*, quiero venir.",
+                "p": ["La prueba está en el castellano. Si el verbo cambia, «que **vengas**», en griego va *να*. Si no cambia, «que **viene**», va *ότι*."],
                 "table": {"head": ["Con ότι: una información", "Con να: un deseo o un pedido"], "rows": [
                     ["Λέει ότι έρχεται. (Dice que viene.)", "Μου λέει να έρθω. (Me dice que vaya.)"],
                     ["Ξέρω ότι διαβάζεις. (Sé que estudiás.)", "Θέλω να διαβάσεις. (Quiero que estudies.)"],
@@ -132,8 +133,7 @@ WEEK = {
                     ["*Ελπίζω να είσαι* καλά.", "Espero que estés bien."],
                     ["Η Μαρία *λέει ότι* θα έρθει, αλλά εγώ *θέλω να* έρθει νωρίς.", "María dice que va a venir, pero yo quiero que venga temprano."],
                 ],
-                "warn": "El error del hispanohablante es traducir «que» por *ότι* en todos lados: *θέλω ότι έρθεις* no existe. Con *θέλω* va *να*. Y *λέω* cambia de sentido según lo que siga: con *ότι* cuenta, con *να* manda.",
-                "tip": "*ελπίζω* acepta los dos: *ελπίζω να έρθεις* y *ελπίζω ότι θα έρθεις* dicen casi lo mismo. Para despedirte en un mensaje: *Ελπίζω να είσαι καλά.* La Esperanza que quedó en la caja de Pandora se llamaba *Ελπίς*: es la misma palabra.",
+                "warn": "Con *λέω* cambia el sentido. *Λέει **ότι** έρχεται*, dice que viene. *Λέει **να** έρθεις*, dice que vengas.",
                 "q": [
                     q("«Quiero que vengas» es…", "Θέλω να έρθεις.", ["Θέλω να έρθεις.", "Θέλω ότι έρθεις.", "Θέλω που έρθεις."],
                       why="Lo que se quiere va con *να*, y el verbo lleva la persona: *έρθεις*, vos."),
@@ -145,7 +145,9 @@ WEEK = {
             },
             {
                 "h": "Αν y μήπως: preguntar sin preguntar",
-                "r": "Una pregunta puede ir adentro de otra oración: «no sé **si** viene», «pregunta **dónde** está». El «si» de la duda es **αν**. Las palabras que preguntan (*πού, πότε, πώς, τι, ποιος, γιατί*) se quedan como están, con su acento. **μήπως** es un «si» con cuidado: «¿no será que…?», «¿por casualidad…?». Con *φοβάμαι* dice lo que temés que pase.",
+                "r": "El «si» de la duda es *αν*: *δεν ξέρω **αν** θα έρθει*, no sé si viene. Las otras preguntas quedan igual: *δεν ξέρω **πού** είναι*, no sé dónde está.",
+                "p": ["*Μήπως* es «¿no será que…?», y vuelve amable cualquier pregunta: ***μήπως** έχετε ώρα;*, ¿no tendría hora?",
+                 "También va detrás de *φοβάμαι*, tengo miedo de que: *φοβάμαι **μήπως** αργήσει*."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Δεν ξέρω αν θα έρθει.", "No sé si va a venir."],
                     ["Ρώτησε αν έχουμε χρόνο.", "Preguntó si tenemos tiempo."],
@@ -162,8 +164,6 @@ WEEK = {
                     ["Φοβάμαι *μήπως* είναι ψέμα.", "Tengo miedo de que sea mentira."],
                     ["Εξήγησέ μου *τι* σημαίνει αυτή η λέξη.", "Explicame qué significa esta palabra."],
                 ],
-                "warn": "Para la duda («no sé si…», «pregunta si…»), después de *δεν ξέρω* y de *ρωτάω* va *αν*, no *ότι* (con *ότι*, *δεν ξέρω* es «no sé que…», otra cosa). Y en la pregunta de adentro no se cambia el orden ni el tiempo: *Πού είναι;* → *Δεν ξέρω πού είναι.* Con *φοβάμαι* hay tres caminos: *ότι* + futuro (lo doy por seguro), *μήπως* + el tema de *να* (puede pasar) y *να* (me da miedo hacerlo).",
-                "tip": "*Μήπως…;* al principio vuelve amable cualquier pregunta: *Μήπως έχετε ώρα;* (¿no tendrá hora?), *Μήπως μπορείς να με βοηθήσεις;* Usalo con desconocidos.",
                 "q": [
                     q("«No sé si va a venir» es *Δεν ξέρω … θα έρθει*.", "αν", ["αν", "ότι να", "που"],
                       why="Es una duda, «si»: *αν*; con *ότι* lo darías por cierto."),
@@ -175,7 +175,7 @@ WEEK = {
             },
             {
                 "h": "Επειδή, γιατί, γι' αυτό: la causa y la consecuencia",
-                "r": "*γιατί* ya lo usás para preguntar «¿por qué?» y para contestar «porque». **επειδή** también es «porque», y es el que puede abrir la oración («como…»). **γι' αυτό** («por eso») va del otro lado: presenta la consecuencia. La misma idea, dos caminos: *Δεν ήρθα επειδή ήμουν άρρωστος* y *Ήμουν άρρωστος, γι' αυτό δεν ήρθα*.",
+                "r": "*Γιατί* pregunta «¿por qué?» y también contesta «porque». *Επειδή* es otro «porque». Lo que sale de eso va con *γι' αυτό*, por eso: *ήμουν άρρωστος, **γι' αυτό** δεν ήρθα*.",
                 "table": {"head": ["Palabra", "Presenta…", "Ejemplo"], "rows": [
                     ["γιατί", "la causa (en el medio)", "Δεν ήρθα γιατί ήμουν άρρωστος."],
                     ["επειδή", "la causa (en el medio o al principio)", "Επειδή έβρεχε, μείναμε στο σπίτι."],
@@ -187,8 +187,7 @@ WEEK = {
                     ["Η οθόνη του κινητού μου έσπασε, *γι' αυτό* δεν είδα το μήνυμά σου.", "Se me rompió la pantalla del celular, por eso no vi tu mensaje."],
                     ["*Γιατί* διαφωνείς; – *Γιατί* νομίζω ότι είναι λάθος.", "¿Por qué no estás de acuerdo? – Porque me parece que es un error."],
                 ],
-                "warn": "El «como» de causa del castellano («como llovía, nos quedamos») no es *όπως* ni *σαν*, que comparan: es *επειδή*. Y cuando la causa va primero en una oración de dos partes, no la abras con *γιατί*: *Επειδή έβρεχε, μείναμε*. *γιατί* abre la oración cuando contestás una pregunta.",
-                "tip": "*γι' αυτό* es *για αυτό*, «para eso, por eso»: la α se cae y queda el apóstrofo. Se escribe en dos palabras.",
+                "warn": "Si la causa va primero, «como llovía», es *επειδή*: ***επειδή** έβρεχε, μείναμε*. *Γιατί* no puede abrir, y *όπως* compara.",
                 "q": [
                     q("«Como era tarde, tomamos un taxi» empieza con…", "Επειδή", ["Επειδή", "Όπως", "Γι' αυτό"],
                       why="La causa va adelante, «como, porque»: *Επειδή*; *γι' αυτό* es «por eso»."),
@@ -200,7 +199,8 @@ WEEK = {
             },
             {
                 "h": "Ό,τι, όποιος, όπου: lo que, el que, donde",
-                "r": "Tres relativos que no necesitan un sustantivo adelante. **ό,τι** (con coma adentro) es «lo que, todo lo que»: *Πάρε ό,τι θέλεις*. **όποιος** es «el que, quien»: *Όποιος θέλει, μπορεί να έρθει*; se declina como un adjetivo (*όποιος, όποια, όποιο*; *όποιον*). **όπου** es «donde, en cualquier lado que»: *Κάθισε όπου θέλεις*. Los tres dejan abierta la elección. Para un «lo que» preciso, *αυτό που*: *Αυτό που λες είναι σωστό*.",
+                "r": "Tres que dejan abierto: ***ό,τι** θέλεις*, lo que quieras; ***όποιος** θέλει*, el que quiera; ***όπου** θέλεις*, donde quieras.",
+                "p": ["*Όποιος* cambia como un adjetivo: *όπ**οια***, *όπ**οιον***. Las otras dos, no."],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["ό,τι", "lo que, todo lo que", "Κάνε ό,τι θέλεις."],
                     ["όποιος, όποια, όποιο", "el que, la que, quien", "Όποιος διαφωνεί, μπορεί να μιλήσει."],
@@ -214,8 +214,7 @@ WEEK = {
                     ["*Όπου* πάω, παίρνω μαζί μου τον υπολογιστή.", "A donde voy, llevo la computadora."],
                     ["*Αυτό που* λες είναι σωστό, αλλά δεν συμφωνώ.", "Lo que decís es correcto, pero no estoy de acuerdo."],
                 ],
-                "warn": "*ότι* y *ό,τι* suenan igual y solo los separa una coma: *Ξέρω ότι θέλεις* (sé que querés) y *Ξέρω ό,τι θέλεις* (sé todo lo que querés). Y fijate en los acentos: *πού* pregunta, *που* describe, *όπου* deja elegir.",
-                "tip": "Varias palabras de la semana están escondidas en el castellano: *η εφημερίδα* es «la de un día», como «efímero»; *το ποτάμι* está en «hipopótamo» (caballo de río) y en «Mesopotamia» (entre ríos); *το ψέμα* en «seudónimo» (nombre falso); *σημαίνει* en «semáforo» y «semántica»; *εξηγώ* en «exégesis»; *η γνώμη* en «diagnóstico».",
+                "warn": "Una coma cambia todo. *Ξέρω **ότι** θέλεις*, sé que querés. *Ξέρω **ό,τι** θέλεις*, sé lo que querés.",
                 "q": [
                     q("«Hacé lo que quieras» es *Κάνε … θέλεις*.", "ό,τι", ["ό,τι", "ότι", "που"],
                       why="«Lo que» es *ό,τι*, con coma; *ότι* es el «que» de «dijo que»."),
@@ -227,7 +226,7 @@ WEEK = {
             },
             {
              "h": "Και οι δύο, οι τρεις μας: los dos, nosotros tres",
-             "r": "«Los dos», uno **y** el otro, es **και οι δύο**, con *και* adelante: *Ήρθαν και οι δύο.* Cambia con el género y con el caso: *και τα δύο παιδιά*, *και τις δύο φορές*. «Nosotros tres» es **οι τρεις μας**, el número y la palabrita de «nuestro». Y «ninguno de los dos», **κανένας από τους δύο**, con *δεν* en el verbo.",
+             "r": "«Los dos», uno y el otro, es ***και οι δύο***: *ήρθαν **και οι δύο***. «Nosotros tres» es ***οι τρεις μας***. Y «ninguno de los dos», ***κανένας από τους δύο***, con *δεν*.",
              "table": {
               "head": [
                "Griego",
@@ -274,7 +273,7 @@ WEEK = {
                "Ninguno de los dos contestó."
               ]
              ],
-             "warn": "Sin *και* cambia: *οι δύο φίλοι* son «los dos amigos» de los que venimos hablando; ***και** οι δύο φίλοι*, los dos, no uno solo.",
+             "warn": "Sin *και*, *οι δύο φίλοι* son «los dos amigos» de los que venís hablando.",
              "q": [
               {
                "prompt": "«Quiero los dos» (los libros, *τα βιβλία*) es…",

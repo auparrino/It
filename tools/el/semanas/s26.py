@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Τον ξέρω, μου το έδωσε: los pronombres chicos",
-                "r": "Para no repetir un nombre, el griego hace como el castellano: un pronombre chico **delante del verbo**. *Ξέρεις τον οδηγό; – Ναι, τον ξέρω* («lo conozco»). Hay dos series: la del objeto directo («lo, la, los») y la del indirecto («le, les»), que es el genitivo. Si van los dos, primero el indirecto: *μου το έδωσε*, «me lo dio». Con *δεν*, *να* y *θα* quedan pegados al verbo: *δεν τον βρήκα*, *θα σου το στείλω*.",
+                "r": "Van pegados delante del verbo: ***τον** ξέρω*, lo conozco; ***του** έδωσα*, le di. Si van los dos, primero a quién: ***μου το** έδωσε*, me lo dio.",
                 "table": {"head": ["", "Directo (lo, la)", "Indirecto (le)"], "rows": [
                     ["εγώ", "με", "μου"],
                     ["εσύ", "σε", "σου"],
@@ -49,8 +49,7 @@ WEEK = {
                     ["Το σχέδιο; Θα *σου το* στείλω αύριο.", "¿El plan? Te lo mando mañana."],
                     ["Δεν *την* είδα στο πλοίο.", "No la vi en el barco."],
                 ],
-                "warn": "En castellano «lo vi» y «le di» ya separan los dos pronombres; en griego la diferencia es una letra: *τον είδα* (lo vi), *του έδωσα* (le di). Y ojo con el «le» que duplicamos en el Río de la Plata («le di el pasaje a Nikos»): en griego alcanza con *έδωσα το εισιτήριο στον Νίκο*.",
-                "tip": "*μας* y *σας* sirven para las dos series, y *του / της / τους* son los mismos posesivos de la semana 8: *το σπίτι του* (su casa), *του έδωσα* (le di). La forma no cambia; cambia el lugar: después del sustantivo o delante del verbo.",
+                "warn": "Una letra separa «lo» de «le»: *το**ν** είδα*, lo vi; *το**υ** έδωσα*, le di.",
                 "q": [
                     q("«No lo encontré» (el pasaje, *το εισιτήριο*) es…", "δεν το βρήκα", ["δεν το βρήκα", "δεν βρήκα το", "δεν του βρήκα"],
                       why="El pasaje es neutro, *το*, y va entre *δεν* y el verbo."),
@@ -62,7 +61,7 @@ WEEK = {
             },
             {
                 "h": "Το ημερολόγιο της Άννας: el genitivo",
-                "r": "El genitivo es el «de» del castellano, pero sin preposición: cambia el artículo (*του, της, του*; en plural, *των*) y la terminación. Va **después** de lo que se tiene: *το ημερολόγιο της Άννας*, «el diario de Anna». En plural todos terminan en *-ων*. Y en algunas palabras el acento baja una sílaba: *ο σύμμαχος* → *του συμμάχου*.",
+                "r": "El «de» del dueño no tiene palabra: cambian el artículo y el final. *Το ημερολόγιο **της Άννας***, el diario de Anna. En plural, siempre *των* y *-ων*.",
                 "table": {"head": ["Nominativo", "Genitivo singular", "Genitivo plural"], "rows": [
                     ["ο εχθρός", "του εχθρού", "των εχθρών"],
                     ["ο σύμμαχος", "του συμμάχου", "των συμμάχων"],
@@ -83,8 +82,7 @@ WEEK = {
                     ["Τα χωριά *του βουνού* είναι πιο ήσυχα.", "Los pueblos de la montaña son más tranquilos."],
                     ["Στις 28 *Οκτωβρίου* θα είμαστε στη Νάξο.", "El 28 de octubre vamos a estar en Naxos."],
                 ],
-                "warn": "El error del hispanohablante es traducir el «de» con *από*: «la casa de María» no es *το σπίτι από τη Μαρία*, es *το σπίτι της Μαρίας*. *από* queda para el origen: *είμαι από την Αργεντινή*. Y el nombre propio no pierde su artículo: *της Μαρίας*, *του Νίκου*.",
-                "tip": "*ο ναύτης* es el de «náutico» y el de «astronauta», que es un marinero de las estrellas. Y *η ναυμαχία* es *ναυ-* (nave) + *μάχη* (batalla): la misma *-maquia* de «tauromaquia».",
+                "warn": "*Από* es solo para de dónde venís: *είμαι **από** την Αργεντινή*.",
                 "q": [
                     q("«La vista de la montaña» es *η θέα…*", "του βουνού", ["του βουνού", "το βουνό", "από βουνό"],
                       why="«De la montaña» es genitivo, y *βουνό* es neutro: *του βουνού*."),
@@ -96,7 +94,7 @@ WEEK = {
             },
             {
                 "h": "Έλα! Πάρε! Μην ξεχάσεις!: el imperativo",
-                "r": "Para pedir, invitar o dar una indicación: el imperativo. El más usado sale del tema del aoristo y es para algo que se hace una vez: *γράψε* (vos), *γράψτε* (ustedes o usted). Los verbos más comunes hay que saberlos de memoria. El pronombre va **detrás**: *πες μου*, *δώσε μου*. Para prohibir no hay imperativo: va *μην* + el subjuntivo, como en castellano («no vengas»): *μην έρθεις*.",
+                "r": "Para pedir algo, *γράψε* a uno y *γράψτε* a varios. La palabrita va detrás: ***πες μου***, decime. Para prohibir, *μην* y la forma de *να*: ***μην έρθεις***, no vengas.",
                 "table": {"head": ["Verbo", "εσύ", "εσείς", "No…"], "rows": [
                     ["έρχομαι", "έλα", "ελάτε", "μην έρθεις"],
                     ["παίρνω", "πάρε", "πάρτε", "μην πάρεις"],
@@ -114,8 +112,7 @@ WEEK = {
                     ["*Μην ξεχάσεις* το διαβατήριο.", "No te olvides del pasaporte."],
                     ["*Δώσε μου* τον χάρτη, σε παρακαλώ.", "Dame el mapa, por favor."],
                 ],
-                "warn": "Con *μην* no va el imperativo: *μην έλα* no existe, es *μην έρθεις*. Y la negación de una orden es *μην*, no *δεν*: *δεν* niega lo que pasa (*δεν έρχεται*, «no viene»); *μην*, lo que no querés que pase.",
-                "tip": "En la calle vas a oír el imperativo corto delante del pronombre: *δώσ' μου* por *δώσε μου*, *φέρ' το* por *φέρε το*. Es lo mismo, dicho rápido.",
+                "warn": "*Μην έλα* no existe. Y *δεν έρχεται* no prohíbe nada: es «no viene».",
                 "q": [
                     q("A un amigo: «¡Vení!»", "Έλα!", ["Έλα!", "Ελάτε!", "Έρθεις!"],
                       why="A uno solo, de vos: *Έλα*; *Ελάτε* es para varios o para usted."),
@@ -127,7 +124,7 @@ WEEK = {
             },
             {
                 "h": "Βγήκα, σηκώθηκα, βαρέθηκα: los pasados de la temporada",
-                "r": "En esta temporada el aoristo creció por tres lados. **Los irregulares** de moverse y de dar: *βγήκα, μπήκα, ανέβηκα, κατέβηκα, έβαλα, βρήκα, έδωσα, έστειλα, έφερα, έδειξα*. **Los verbos en -ώ**: *τηλεφώνησα, οδήγησα, άργησα*. Y **los verbos en -μαι**, con *-θηκα* o *-τηκα*: *σηκώθηκα, κοιμήθηκα, επισκέφτηκα, βαρέθηκα*. Las terminaciones son las de la semana 13 (*-α, -ες, -ε, -αμε, -ατε, -αν*) y el acento va en la antepenúltima: *σηκώθηκα*, pero *σηκωθήκαμε*.",
+                "r": "Repasá tres grupos. Los de memoria: *βγήκα*, *μπήκα*, *έδωσα*, *έφερα*, *βρήκα*. Los de *-ώ*: *τηλεφώνησα*, *άργησα*. Y los de *-μαι*: *σηκώθηκα*, *κοιμήθηκα*, *βαρέθηκα*.",
                 "table": {"head": ["Presente", "Aoristo", "Con να / θα", "Castellano"], "rows": [
                     ["βγαίνω", "βγήκα", "να βγω", "salí"],
                     ["ανεβαίνω", "ανέβηκα", "να ανέβω", "subí"],
@@ -151,8 +148,7 @@ WEEK = {
                     ["Δεν *άντεξα* τη ζέστη και *μπήκα* στο ξενοδοχείο.", "No aguanté el calor y entré al hotel."],
                     ["Τα παιδιά *βαρέθηκαν* στο μουσείο.", "Los chicos se aburrieron en el museo."],
                 ],
-                "warn": "El castellano tiene un solo «ganar»; el griego, dos: *κερδίζω* lo que se gana (*κέρδισα το παιχνίδι*, *κέρδισαν τη μάχη*) y *νικάω* al que se le gana (*νίκησαν τον εχθρό*). Y *επισκέπτομαι* va con acusativo directo, sin *σε*: *επισκέφτηκα το μουσείο*, *επισκέφτηκα τη γιαγιά μου*.",
-                "tip": "*η νίκη* está en la marca de zapatillas, en la Victoria de Samotracia (*η Νίκη της Σαμοθράκης*) y en Nicolás: *Νικόλαος*, de *νίκη* y *λαός* (pueblo).",
+                "warn": "Hay dos «ganar». Un partido se gana con *κερδίζω*. A un rival se le gana con *νικάω*.",
                 "more": [
                     "En *καταστρέφω* el aumento va adentro, después de *κατα-*: *κατέστρεψα*. Cuando hay sílabas de sobra se cae, como en la semana 13: *καταστρέψαμε*. Es lo mismo que viste con *επιστρέφω* → *επέστρεψα*, *επιστρέψαμε*.",
                     "Los verbos en -ιέμαι de la semana 25, en presente: *βαριέμαι, βαριέσαι, βαριέται, βαριόμαστε, βαριέστε, βαριούνται*.",
@@ -168,7 +164,7 @@ WEEK = {
             },
             {
                 "h": "Περπατούσαμε όταν άρχισε να βρέχει: imperfecto contra aoristo",
-                "r": "Acá el castellano te regala todo: es el contraste de «caminábamos» y «caminamos». El **imperfecto** pinta lo que duraba o se repetía; el **aoristo** cuenta lo que pasó. El imperfecto sale del tema del presente: *έγραφα* (con el acento corrido, como en el aoristo), *μιλούσα*, *ερχόμουν*. Y hay cuatro de memoria: *έλεγα, έτρωγα, πήγαινα, έβλεπα*.",
+                "r": "«Caminábamos cuando empezó a llover» es ***περπατούσαμε** όταν **άρχισε** να βρέχει*. Lo que duraba, en un pasado, y lo que pasó, en el otro. Igual que en castellano.",
                 "table": {"head": ["Presente", "Imperfecto (duraba)", "Aoristo (pasó)"], "rows": [
                     ["γράφω", "έγραφα", "έγραψα"],
                     ["μιλάω", "μιλούσα", "μίλησα"],
@@ -188,8 +184,7 @@ WEEK = {
                     ["Χθες *κοιμήθηκα* δέκα ώρες.", "Ayer dormí diez horas."],
                     ["Δεν *ήρθε* κανείς και δεν *είδαμε* τίποτα.", "No vino nadie y no vimos nada."],
                 ],
-                "warn": "«Estaba leyendo» no se arma con dos verbos: es el imperfecto solo, *διάβαζα*. Y cuando el tiempo está cerrado (*δέκα ώρες*, *όλη μέρα*, *για δύο ώρες*) va el aoristo, igual que en castellano: «dormí diez horas», *κοιμήθηκα δέκα ώρες*.",
-                "tip": "Las palabras que avisan: *κάθε μέρα, πάντα, συχνά, ενώ, όταν ήμουν παιδί* llaman al imperfecto; *ξαφνικά, μια φορά, χθες στις οκτώ, τελικά* llaman al aoristo.",
+                "warn": "«Dormí diez horas» ya terminó: ***κοιμήθηκα** δέκα ώρες*. Que haya durado no cambia nada.",
                 "q": [
                     q("*Διάβαζα όταν ξαφνικά ___ το τηλέφωνο.*", "χτύπησε", ["χτύπησε", "χτυπούσε", "χτυπάει"],
                       why="*ξαφνικά* trae lo que corta: aoristo, *χτύπησε*."),
@@ -201,7 +196,8 @@ WEEK = {
             },
             {
                 "h": "Θα γράφω ή θα γράψω;: una vez o seguido",
-                "r": "Después de *θα* y de *να* el griego te hace elegir algo que el castellano no marca. Con el **tema del aoristo**, lo que se hace una vez: *αύριο θα σου γράψω*. Con el **tema del presente**, lo que se repite o dura: *θα σου γράφω κάθε μέρα*. Y cuando el futuro está en una subordinada de tiempo (*όταν, μόλις, αφού, πριν, μέχρι να*), el verbo va en subjuntivo (la forma de *να*, pero sin *να*) y sin *θα*: *όταν φτάσω, θα σου τηλεφωνήσω*.",
+                "r": "Detrás de *θα* y *να* elegís. Una vez, *αύριο θα σου **γράψω***. Seguido, *θα σου **γράφω** κάθε μέρα*.",
+                "p": ["Con «cuando llegue» no va *θα*: ***όταν φτάσω**, θα σου τηλεφωνήσω*."],
                 "table": {"head": ["", "Una vez", "Seguido, todos los días"], "rows": [
                     ["γράφω", "θα γράψω", "θα γράφω"],
                     ["τρώω", "θα φάω", "θα τρώω"],
@@ -216,8 +212,7 @@ WEEK = {
                     ["*Μόλις δεις* τη θέα, θα καταλάβεις.", "Apenas veas la vista, vas a entender."],
                     ["Πρέπει *να γυμνάζομαι* τακτικά.", "Tengo que hacer ejercicio regularmente."],
                 ],
-                "warn": "En la subordinada, el castellano dice «cuando llegue» y no «cuando llegaré»: el griego hace lo mismo, *όταν φτάσω*. *Όταν θα φτάσω* se oye, pero lo común, y lo que usás acá, es sin *θα*. Lo que no va nunca es *όταν να φτάσω*.",
-                "tip": "Si en la oración podés agregar «todos los días» o «siempre» sin que suene raro, va el tema del presente. Si podés agregar «mañana a las ocho», va el del aoristo.",
+                "tip": "Probá con «todos los días». Si entra, la de seguido. Si entra «mañana a las ocho», la de una vez.",
                 "q": [
                     q("«Te voy a escribir todos los días» es *κάθε μέρα…*", "θα σου γράφω", ["θα σου γράφω", "θα σου γράψω", "σου έγραψα"],
                       why="Todos los días pide *γράφω*, con φ. *Θα γράψω* sería una sola vez."),
@@ -229,7 +224,7 @@ WEEK = {
             },
             {
                 "h": "Πιο ψηλό, το ψηλότερο: comparar",
-                "r": "Para comparar hay dos caminos que valen lo mismo: *πιο* + el adjetivo (*πιο ψηλός*) o la terminación *-τερος* (*ψηλότερος*). El «que» de «más alto que» es **από** + acusativo: *πιο ψηλός από τον Νίκο*. Con el artículo adelante sale el superlativo: *ο πιο ψηλός*, *ο ψηλότερος*, «el más alto». Los irregulares se aprenden de memoria.",
+                "r": "«Más alto» es *πιο ψηλός* o *ψηλότερος*. «Que» es *από*: *πιο ψηλός **από τον** Νίκο*. Con el artículo adelante, «el más alto»: ***ο** πιο ψηλός*.",
                 "table": {"head": ["Adjetivo", "Comparativo", "Superlativo"], "rows": [
                     ["ψηλός", "πιο ψηλός / ψηλότερος", "ο πιο ψηλός / ο ψηλότερος"],
                     ["ωραίος", "πιο ωραίος / ωραιότερος", "ο πιο ωραίος / ο ωραιότερος"],
@@ -246,8 +241,7 @@ WEEK = {
                     ["Αυτή η παραλία έχει *λιγότερους* τουρίστες.", "Esta playa tiene menos turistas."],
                     ["Ο Πέτρος κολυμπάει *σαν* ψάρι.", "Petros nada como un pez."],
                 ],
-                "warn": "El «que» de la comparación no es *που* ni *ότι*: es *από*. Y después de *από* va el acusativo: *από τον Νίκο*, no *από ο Νίκος*. Tampoco se suman los dos caminos: *πιο καλύτερος* es como decir «más mejor».",
-                "tip": "*μεγάλος* es el *mega-* de «megáfono» y «megalómano». Y fijate que en el superlativo «de Grecia» va en genitivo, sin preposición: *το ψηλότερο βουνό της Ελλάδας*.",
+                "warn": "Las dos juntas, no: *πιο καλύτερος* es «más mejor».",
                 "q": [
                     q("«Más grande que la casa» es *πιο μεγάλο…*", "από το σπίτι", ["από το σπίτι", "που το σπίτι", "ότι το σπίτι"],
                       why="El «que» de comparar es *από*, con acusativo. *Που* y *ότι* unen oraciones."),
@@ -259,7 +253,7 @@ WEEK = {
             },
             {
                 "h": "Που, ότι ή να: los tres «que»",
-                "r": "El «que» del castellano hace tres trabajos, y el griego tiene una palabra para cada uno. *που* pega una oración a un sustantivo: *ο ναύτης που είδαμε*. *ότι* (o *πως*) trae lo que se dice, se sabe o se cree: *νομίζω ότι θα βρέξει*. *να* trae lo que se quiere, se puede o se espera: *θέλω να μείνω*. Para la pregunta indirecta, *αν*: *δεν ξέρω αν θα έρθει*.",
+                "r": "Detrás de una cosa, *που*: *ο ναύτης **που** είδαμε*. Detrás de «creo» o «sé», *ότι*: *νομίζω **ότι** θα βρέξει*. Detrás de «quiero», *να*: *θέλω **να** έρθεις*.",
                 "table": {"head": ["El «que» del castellano", "Griego", "Ejemplo"], "rows": [
                     ["el que, la que (relativo)", "που", "ο ναύτης που είδαμε"],
                     ["digo, sé, creo que", "ότι / πως", "νομίζω ότι θα βρέξει"],
@@ -274,8 +268,7 @@ WEEK = {
                     ["Ρώτησα *αν* το πλοίο φεύγει στις οκτώ.", "Pregunté si el barco sale a las ocho."],
                     ["Δεν ήρθαμε, *επειδή* το πλοίο είχε καθυστέρηση.", "No vinimos porque el barco tuvo demora."],
                 ],
-                "warn": "«Quiero que vengas» no lleva *ότι*: es *θέλω να έρθεις*. La prueba: si en castellano el verbo que sigue va en subjuntivo («que vengas», «que llueva»), casi seguro en griego va *να*. Y no confundas *ότι* (que) con *ό,τι*, con coma, que es «lo que»: *πάρε ό,τι θέλεις*.",
-                "tip": "*ο ξένος* es el extranjero y también el huésped: de ahí «xenofobia», el miedo al de afuera. Y *ο βάρβαρος* era, para los griegos antiguos, el que hablaba otra lengua, que a sus oídos sonaba «bar-bar».",
+                "warn": "El «si» de la duda es *αν*: *δεν ξέρω **αν** θα έρθει*.",
                 "q": [
                     q("*Ο ναύτης ___ μας βοήθησε…*", "που", ["που", "ότι", "να"],
                       why="Dice cuál marinero: *που*. *Ότι* va después de decir o creer, y *να*, de querer."),

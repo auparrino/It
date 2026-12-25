@@ -30,7 +30,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Χτίστηκε: el -θηκα que ya conocés, ahora en la pasiva",
-                "r": "Mirá estas dos: *Οι Αθηναίοι έχτισαν τον Παρθενώνα* (los atenienses construyeron el Partenón) y *Ο Παρθενώνας χτίστηκε τον πέμπτο αιώνα π.Χ.* (el Partenón se construyó en el siglo V a. C.). En la segunda el sujeto no hace nada: le hacen algo. Eso es la **pasiva**. Y la forma ya la conocés: es el *-θηκα* de *σηκώθηκα* (semana 19), pegado ahora a un verbo común: *χτίζω* (construir) → *χτίστηκε*. El castellano lo dice de dos maneras, «se construyó» y «fue construido»; el griego, con una sola palabra.",
+                "r": "*Έχτισαν τον Παρθενώνα* es «construyeron el Partenón». *Ο Παρθενώνας **χτίστηκε*** es «el Partenón se construyó». El final es el de *σηκώθηκα*, que ya sabés.",
+                "p": ["Va cuando a la cosa le hacen algo, y sirve para lo que pasó una vez: una fecha, una guerra, un robo."],
                 "table": {"head": ["Activa (alguien lo hace)", "Pasiva (se hace, le hacen)", "En castellano"], "rows": [
                     ["έχτισε", "χτίστηκε", "construyó → se construyó, fue construido"],
                     ["έχτισαν", "χτίστηκαν", "construyeron → se construyeron"],
@@ -46,8 +47,7 @@ WEEK = {
                     ["Δύο άνθρωποι *τραυματίστηκαν* στο ατύχημα.", "Dos personas resultaron heridas en el accidente."],
                     ["Χθες *ανακαλύφθηκε* ένα αρχαίο άγαλμα.", "Ayer se descubrió una estatua antigua."],
                 ],
-                "warn": "El «se» de «se construyó» tienta a buscar un pronombre: en griego no hay ninguno, todo va en la terminación, *χτίστηκε*. Y no confundas *έχτισε* (alguien construyó algo) con *χτίστηκε* (algo se construyó): si el sujeto hace, activa; si el sujeto recibe, pasiva.",
-                "tip": "*χτίζω* y *το κτίριο* (el edificio) son de la misma familia: el griego antiguo decía *κτίζω*. Y otras palabras de la semana viven en castellano: *ο σεισμός* en «sísmico» y «sismógrafo», *τραυματίζω* en «trauma».",
+                "warn": "Nuestro «se» no se traduce. Ya está en *-θηκε*.",
                 "q": [
                     q("*Το σπίτι χτίστηκε το 1950* quiere decir…", "la casa se construyó en 1950", ["la casa se construyó en 1950", "construyo la casa en 1950", "la casa se va a construir en 1950"],
                       why="*χτίστηκε* es pasado y pasiva: la construyeron; «se va a construir» es *θα χτιστεί*."),
@@ -59,7 +59,8 @@ WEEK = {
             },
             {
                 "h": "¿-θηκα, -στηκα, -φτηκα o -χτηκα? Mirá el aoristo activo",
-                "r": "Para armar la pasiva partí del aoristo activo, que ya sabés, y mirá cómo termina. **-ησα** da **-ήθηκα** (*κατέκτησα* → *κατακτήθηκα*); **-ωσα** da **-ώθηκα** (*σκότωσα* → *σκοτώθηκα*); **-ισα / -ασα** de los verbos en -ίζω y -άζω dan **-ίστηκα / -άστηκα** (*έχτισα* → *χτίστηκα*, *κατασκεύασα* → *κατασκευάστηκα*); **-ψα** da **-φτηκα** (*έγραψα* → *γράφτηκα*); **-εψα** de los verbos en -εύω da **-εύτηκα** (*μαγείρεψα* → *μαγειρεύτηκα*); **-ξα** da **-χτηκα** (*έπαιξα* → *παίχτηκα*, *έδιωξα* → *διώχτηκα*). El aumento έ- del activo no pasa a la pasiva. Hay excepciones (*ίδρυσα* → *ιδρύθηκα*, *έσωσα* → *σώθηκα*): aprendé cada verbo con sus dos aoristos.",
+                "r": "Partí del pasado que ya sabés y mirá su letra. *Έχτι**σ**α*, *χτί**στ**ηκε*; *έγρα**ψ**α*, *γρά**φτ**ηκε*; *άνοι**ξ**α*, *ανοί**χτ**ηκε*.",
+                "p": ["Los que terminan en *-ησα* y *-ωσα* llevan *θ*: *κατέκτησα*, *κατακτ**ήθ**ηκε*, fue conquistado; *σκότωσα*, *σκοτ**ώθ**ηκε*, lo mataron."],
                 "table": {"head": ["Aoristo activo", "Aoristo pasivo", "Ejemplo"], "rows": [
                     ["-ησα: κατέκτησα", "-ήθηκα: κατακτήθηκε", "Η πόλη κατακτήθηκε. (La ciudad fue conquistada.)"],
                     ["-ωσα: σκότωσα", "-ώθηκα: σκοτώθηκε", "Σκοτώθηκε στον πόλεμο. (Murió en la guerra.)"],
@@ -76,8 +77,7 @@ WEEK = {
                     ["Το έργο *παίχτηκε* για πρώτη φορά το 1950.", "La obra se representó por primera vez en 1950."],
                     ["Ο Αριστείδης *διώχτηκε* από την Αθήνα.", "Arístides fue echado de Atenas."],
                 ],
-                "warn": "La trampa es el aumento: *έχτισα* y *έγραψα* tienen έ-, pero la pasiva ya tiene sílabas de sobra y no lo lleva: *χτίστηκε*, *γράφτηκε*; *έχτιστηκε* no existe. Lo mismo con el aumento de adentro de los verbos con prefijo: *κατέκτησα*, pero *κατακτήθηκε*.",
-                "tip": "La consonante se adivina por el sonido: la σ del activo se vuelve στ (*έχτισα* → *χτίστηκα*), la ψ se vuelve φτ (*έγραψα* → *γράφτηκα*) y la ξ se vuelve χτ (*έπαιξα* → *παίχτηκα*). Es el mismo juego que *χρειάστηκα* y *σκέφτηκα* de la semana 19.",
+                "warn": "La *έ-* del principio se cae: *χτίστηκε*, no *έχτιστηκε*.",
                 "more": ["En los textos escritos vas a ver *-φθηκα* y *-χθηκα* donde se habla con *-φτηκα* y *-χτηκα*: *ανακαλύπτω* (descubrir) hace *ανακαλύφθηκε* y también *ανακαλύφτηκε*. Las dos valen; en los libros y en los diarios manda la primera."],
                 "q": [
                     q("La pasiva de *έχτισα* es…", "χτίστηκα", ["χτίστηκα", "χτίσω", "χτίζομαι"],
@@ -90,7 +90,7 @@ WEEK = {
             },
             {
                 "h": "Se construyeron, por los atenienses: las personas y el agente",
-                "r": "Las terminaciones son las del aoristo de siempre, y el acento va en la antepenúltima, así que se corre cuando la palabra crece: *χτίστηκαν*, *χτιστήκαμε*. Como en la pasiva del presente (semana 28), el que hace la acción, si se nombra, va con **από** + acusativo: *από τους Αθηναίους*. Si el sujeto es plural, el verbo también: *Τα αγάλματα μεταφέρθηκαν* (las estatuas se trasladaron). Y con las personas la pasiva sale en todas las formas, como «me lastimé»: *τραυματίστηκα*.",
+                "r": "Si son varios, *-αν*: *τα σπίτια **χτίστηκαν***, las casas se construyeron. Quién lo hizo va con *από*: *χτίστηκε **από τους** Αθηναίους*.",
                 "table": {"head": ["", "τραυματίζω → τραυματίστηκα", "En castellano"], "rows": [
                     ["εγώ", "τραυματίστηκα", "me lastimé, resulté herido"],
                     ["εσύ", "τραυματίστηκες", "te lastimaste"],
@@ -106,8 +106,8 @@ WEEK = {
                     ["*Τραυματίστηκα* στο πόδι όταν έπεσα.", "Me lastimé el pie cuando me caí."],
                     ["*Χτίστηκαν* τρία νέα κτίρια στην πλατεία.", "Se construyeron tres edificios nuevos en la plaza."],
                 ],
-                "warn": "«Por» no es *για* ni el genitivo: es *από* + acusativo, *από τους Αθηναίους*, *από τον σεισμό*. Y el verbo va con su sujeto: *χτίστηκε ένα σπίτι*, pero *χτίστηκαν σπίτια*.",
-                "tip": "*μεταφέρω* (trasladar) es, palabra por palabra, «llevar al otro lado»: de ahí viene «metáfora», que lleva una palabra a otro sentido. En Grecia vas a ver *ΜΕΤΑΦΟΡΕΣ* escrito en los camiones de mudanza.",
+                "warn": "Nuestro «por» acá no es *για*. Es *από*.",
+                "tip": "*Μεταφέρθηκε* es «fue trasladado». En los camiones de mudanza griegos dice *ΜΕΤΑΦΟΡΕΣ*.",
                 "q": [
                     q("«Nos lastimamos» es…", "τραυματιστήκαμε", ["τραυματιστήκαμε", "τραυματίστηκα", "τραυματίστηκαν"],
                       why="«Nosotros» es *-ήκαμε*, con el acento en la antepenúltima; *-ηκαν* es «ellos»."),
@@ -119,7 +119,8 @@ WEEK = {
             },
             {
                 "h": "Los irregulares: βρέθηκε, στάλθηκε, δόθηκε, ειπώθηκε",
-                "r": "Los verbos más usados tienen una pasiva que no sale de la regla y hay que saberla de memoria. Muchas cambian la vocal (*στέλνω* → *στάλθηκε*, *καταστρέφω* → *καταστράφηκε*) y otras pierden la θ (*κλάπηκε*, *μετατράπηκε*). Al lado va la forma de *θα*, que sale igual que siempre.",
+                "r": "Los más usados se aprenden de memoria: ***βρέθηκε***, fue encontrado; ***στάλθηκε***, fue mandado; ***δόθηκε***, fue dado; ***χάθηκε***, se perdió; ***κλάπηκε***, fue robado.",
+                "p": ["Dos para contar historia: ***καταστράφηκε***, fue destruido, y ***μετατράπηκε σε***, se convirtió en."],
                 "table": {"head": ["Presente", "Aoristo pasivo (eso)", "Con θα", "Castellano"], "rows": [
                     ["βρίσκω", "βρέθηκε", "θα βρεθεί", "se encontró, apareció"],
                     ["στέλνω", "στάλθηκε", "θα σταλεί", "se mandó"],
@@ -139,8 +140,6 @@ WEEK = {
                     ["Δύο αγάλματα *κλάπηκαν* από το μουσείο.", "Robaron dos estatuas del museo."],
                     ["Πολλά *ειπώθηκαν* για εκείνο το βράδυ.", "Se dijeron muchas cosas sobre aquella noche."],
                 ],
-                "warn": "*μετατράπηκε* va con *σε* + acusativo: *μετατράπηκε σε τζαμί*, «se convirtió en mezquita»; el «en» del castellano no es *από* ni *για*. Y *χάθηκε* sirve para cosas y para gente: *χάθηκε το πορτοφόλι μου* (se me perdió la billetera), *χάθηκα στην Πλάκα* (me perdí en Plaka).",
-                "tip": "*κλάπηκε* viene de *κλέβω*, la raíz de «cleptómano», el que roba sin poder evitarlo. *Ο κλέφτης* es el ladrón; en la historia griega, *κλέφτες* se les dijo también a los rebeldes de las montañas que peleaban contra los otomanos.",
                 "more": [
                     "*συνελήφθη* (fue detenido) es una forma culta que no sigue el modelo de las otras: es la de los diarios y la televisión. En la conversación también se oye *συλλήφθηκε*. Con *θα* y *να*: *θα συλληφθεί*.",
                     "De *κλέβω* se oye también *κλέφτηκε*, más coloquial.",
@@ -156,7 +155,7 @@ WEEK = {
             },
             {
                 "h": "Θα σταλεί, να χτιστεί: la pasiva con θα y να",
-                "r": "Para *θα* y *να* se hace lo mismo que en la semana 19 (*σηκώθηκα* → *να σηκωθώ*): sacás *-ηκα* y ponés *-ώ*, con el acento al final. Las terminaciones son **-ώ, -είς, -εί, -ούμε, -είτε, -ούν**. En la pasiva se usan sobre todo las de tercera persona: *θα χτιστεί* (se va a construir), *πρέπει να χτιστούν* (tienen que construirse). Es el aspecto de una vez (semana 22): algo que se va a hacer y terminar.",
+                "r": "Con *θα* y *να*, sacale *-ηκε* y poné *-εί*: *χτίστ**ηκε***, *θα χτιστ**εί***, se va a construir; *πρέπει να χτιστ**ούν***, tienen que construirse. Es lo mismo que hiciste con *σηκωθώ*.",
                 "table": {"head": ["Aoristo pasivo", "Con θα / να (eso)", "Con θα / να (ellos)", "Castellano"], "rows": [
                     ["χτίστηκε", "θα χτιστεί", "θα χτιστούν", "se va a construir"],
                     ["κατασκευάστηκε", "θα κατασκευαστεί", "θα κατασκευαστούν", "se va a construir, fabricar"],
@@ -171,8 +170,7 @@ WEEK = {
                     ["Ελπίζω *να σωθεί* το παλιό κάστρο.", "Espero que se salve el castillo viejo."],
                     ["Το γράμμα *θα σταλεί* αύριο.", "La carta se va a mandar mañana."],
                 ],
-                "warn": "No mezcles las dos formas: *θα χτίστηκε* no existe. Después de *θα* y *να* va la forma corta, con el acento al final: *θα χτιστεί*. Y *θα χτίσει* es otra cosa: «va a construir» (alguien, algo).",
-                "tip": "Si ya decís *θα σηκωθώ* y *να κοιμηθείς*, la pasiva con *θα* no tiene nada nuevo: *θα χτιστεί* se arma igual.",
+                "warn": "*Θα χτίσει* es «va a construir» algo. *Θα χτιστεί*, «va a ser construido».",
                 "q": [
                     q("«Se va a construir» es…", "θα χτιστεί", ["θα χτιστεί", "θα χτίστηκε", "θα χτίσει"],
                       why="Con *θα* va *-εί*, sin *-θηκ-*: *χτιστεί*; *θα χτίσει* es «va a construir», él."),
@@ -184,7 +182,7 @@ WEEK = {
             },
             {
                 "h": "Έχει χτιστεί: el perfecto pasivo",
-                "r": "El perfecto (semana 27) se arma con *έχω* y la forma de *θα* en tercera persona: *έχω γράψει*. En la pasiva, igual: *έχει χτιστεί* (ha sido construido), *έχουν βρεθεί* (se han encontrado), *δεν έχει σταλεί ακόμα* (todavía no se mandó). Lo de después de *έχω* no cambia nunca; cambia *έχω*. Va donde va el perfecto activo: con *ακόμα*, *ήδη*, *μέχρι τώρα*. Con *είχε* es el pluscuamperfecto: *είχε χτιστεί* (había sido construido).",
+                "r": "Con *έχω* va esa misma forma: ***έχει χτιστεί***, está construido ya; ***δεν έχει βρεθεί** ακόμα*, todavía no apareció.",
                 "table": {"head": ["", "Perfecto pasivo", "Castellano"], "rows": [
                     ["αυτό", "έχει χτιστεί", "ha sido construido"],
                     ["αυτά", "έχουν χτιστεί", "han sido construidos"],
@@ -199,8 +197,7 @@ WEEK = {
                     ["Ο κλέφτης *έχει* ήδη *συλληφθεί*.", "Al ladrón ya lo detuvieron."],
                     ["Όταν ήρθαν οι Βενετοί, ο ναός *είχε* ήδη *μετατραπεί* σε τζαμί.", "Cuando llegaron los venecianos, el templo ya se había convertido en mezquita."],
                 ],
-                "warn": "No traduzcas «se construyó en 1834» con *έχει χτιστεί*: con una fecha o un «cuándo» va el aoristo, *χτίστηκε το 1834*. El perfecto griego se usa mucho menos que el «ha sido» de España. Y *έχει χτίστηκε* no existe: después de *έχω* va la forma de *θα*.",
-                "tip": "*Δεν έχει βρεθεί ακόμα* (todavía no apareció) es una frase de todos los días: para las llaves, para un perro perdido y en las noticias.",
+                "warn": "Si decís cuándo, va el otro: ***χτίστηκε** το 1834*.",
                 "q": [
                     q("«Todavía no se mandó» es *Δεν…*", "έχει σταλεί ακόμα", ["έχει σταλεί ακόμα", "έχει στάλθηκε ακόμα", "έχει στείλει ακόμα"],
                       why="Después de *έχει* va la forma de *να*, en pasiva: *σταλεί*; *στείλει* es activa."),
@@ -210,7 +207,8 @@ WEEK = {
             },
             {
                 "h": "Contar la historia de un monumento",
-                "r": "Para contar la vida de un edificio alcanza con unos pocos verbos en pasiva: *χτίστηκε* o *ιδρύθηκε* (se fundó), *μετατράπηκε σε…*, *καταστράφηκε*, *σώθηκε*, *μεταφέρθηκε*. Los años, como en la semana 18: *το 1687*, *το 447 π.Χ.*; los siglos, con el ordinal y *ο αιώνας* (el siglo): *τον πέμπτο αιώνα* (en el siglo V). Para ordenar: *πρώτα*, *αργότερα* (más tarde), *μετά από* + acusativo, *σήμερα*.",
+                "r": "Para contar la vida de un edificio: *ιδρύθηκε*, se fundó; *χτίστηκε*, se construyó; *καταστράφηκε*, fue destruido; *μετατράπηκε σε*, se convirtió en; *σώθηκε*, se salvó.",
+                "p": ["El año va con *το*, ***το** 1687*. El siglo, con *τον*, ***τον** πέμπτο αιώνα*, en el siglo V."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Χτίστηκε τον πέμπτο αιώνα π.Χ.", "Se construyó en el siglo V a. C."],
                     ["Ιδρύθηκε το 1834.", "Se fundó en 1834."],
@@ -226,8 +224,7 @@ WEEK = {
                     ["Στην *ανασκαφή* *βρέθηκαν* *κολόνες* από *μάρμαρο*.", "En la excavación se encontraron columnas de mármol."],
                     ["*Αργότερα* το *τζαμί* *μετατράπηκε* σε μουσείο.", "Más tarde la mezquita se convirtió en museo."],
                 ],
-                "warn": "Los años van con *το* y sin preposición: *το 1834*, no *στο 1834* (el castellano dice «en 1834»). Y *ο αιώνας* es masculino aunque «centuria» no lo sea: *τον πέμπτο αιώνα*, *του πέμπτου αιώνα*.",
-                "tip": "Muchas palabras de la semana viven en castellano: *ο αρχαιολόγος* (*αρχαίος* + *λόγος*); *ο αρχιτέκτονας* (*αρχι-*, «jefe», + *τέκτων*, «constructor»); *ο γλύπτης*, el escultor, está en «gliptoteca», el museo de esculturas; *το μνημείο* en «mnemotecnia» y «amnesia»; *η πολιορκία* en «poliorcética», el arte de sitiar ciudades; *το μάρμαρο* es el «mármol». Y *ο Παρθενώνας* es el templo de la *Παρθένος*, la virgen Atenea: la misma raíz de «partenogénesis».",
+                "warn": "«En 1834» no lleva «en»: *το 1834*, no *στο 1834*.",
                 "q": [
                     q("«En 1834» es…", "το 1834", ["το 1834", "στο 1834", "σε 1834"],
                       why="El año va con *το*, sin *σε*: *το 1834*. «En» no se traduce."),
@@ -239,7 +236,7 @@ WEEK = {
             },
             {
                 "h": "Τι έγινε χθες: la pasiva de las noticias",
-                "r": "Las noticias usan la pasiva cuando importa lo que pasó y no quién lo hizo: *τραυματίστηκαν δύο άνθρωποι*, *κλάπηκε ένα άγαλμα*. Fijate en el orden: muchas veces el verbo va primero y el sujeto después. Cuando se sabe quién fue, vuelve la activa: *Η αστυνομία συνέλαβε τον κλέφτη*. La fuente va con **σύμφωνα με** + acusativo: *σύμφωνα με την αστυνομία* (según la policía).",
+                "r": "En las noticias el verbo va muchas veces primero: ***τραυματίστηκαν** δύο άνθρωποι*, dos personas resultaron heridas; ***κλάπηκε** ένα άγαλμα*, robaron una estatua. De dónde sale el dato se dice con ***σύμφωνα με***, según.",
                 "table": {"head": ["Pasiva (lo que pasó)", "Activa (quién lo hizo)", "Castellano"], "rows": [
                     ["Συνελήφθη ένας άντρας.", "Η αστυνομία συνέλαβε έναν άντρα.", "Detuvieron a un hombre."],
                     ["Τραυματίστηκαν δύο άνθρωποι.", "Ο σεισμός τραυμάτισε δύο ανθρώπους.", "Dos personas resultaron heridas."],
@@ -253,8 +250,7 @@ WEEK = {
                     ["Ο *δημοσιογράφος* ρώτησε πού *βρέθηκε* το *θύμα*.", "El periodista preguntó dónde encontraron a la víctima."],
                     ["Μετά την *επιστροφή* του, ο κλέφτης *συνελήφθη* στο αεροδρόμιο.", "A su regreso, el ladrón fue detenido en el aeropuerto."],
                 ],
-                "warn": "«Murió en el accidente» se dice casi siempre *σκοτώθηκε*, no *πέθανε*: *πεθαίνω* es morir de viejo o de una enfermedad; en un accidente, un terremoto o una guerra, «lo mataron» las cosas. Y *το θύμα* es neutro aunque sea un hombre o una mujer: *το θύμα ήταν ένας άντρας*.",
-                "tip": "*η πυρκαγιά* y *η πυρίτιδα* (la pólvora) llevan adentro *πυρ*, el fuego del griego antiguo: el de «pirómano», «pirotecnia» y «pira». En la conversación el fuego es *η φωτιά*; *πυρκαγιά* es la palabra de las noticias. Y *ο δημοσιογράφος* es el que escribe (*γράφω*) para el público (*δημόσιος*).",
+                "warn": "En un accidente o una guerra no se dice *πέθανε*, que es morir de viejo o enfermo. Es ***σκοτώθηκε***.",
                 "q": [
                     q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα από την αστυνομία", "σύμφωνα της αστυνομίας"],
                       why="*Σύμφωνα* pide *με* y acusativo: «de acuerdo con». No es *από*."),

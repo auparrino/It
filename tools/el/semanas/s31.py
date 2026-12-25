@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Αν + presente: si pasa esto, pasa aquello",
-                "r": "Para una condición real, el griego hace lo mismo que el castellano: *αν* («si») + presente, y en la otra mitad presente o imperativo. *Αν βρέχει, παίρνω ταξί* (si llueve, tomo un taxi). Sirve para lo que pasa cada vez que se cumple la condición, o para lo que es cierto ahora. La palabra *αν* ya la conocés de la semana 24 (*δεν ξέρω αν…*).",
+                "r": "*Αν* es «si»: ***αν** βρέχει, παίρνω ταξί*, si llueve, tomo un taxi. Los dos en presente, como en castellano.",
                 "table": {"head": ["Si… (αν)", "…entonces", "Castellano"], "rows": [
                     ["Αν βρέχει,", "παίρνω ταξί.", "Si llueve, tomo un taxi."],
                     ["Αν θέλεις,", "έλα μαζί μας.", "Si querés, vení con nosotros."],
@@ -43,8 +43,8 @@ WEEK = {
                     ["*Αν δεν καταλαβαίνεις*, ρώτα.", "Si no entendés, preguntá."],
                     ["Το ρίσκο είναι μεγάλο, *αν δεν ξέρεις* τι κάνεις.", "El riesgo es grande si no sabés lo que hacés."],
                 ],
-                "warn": "Después de *αν* se niega con *δεν*, como el verbo suelto: *αν δεν θέλεις*. No *αν μην*: *μην* es para *να* y para el imperativo.",
-                "tip": "*αν* tiene una forma más formal, *εάν*, que vas a ver en carteles y documentos. Es la misma palabra.",
+                "warn": "Para decir que no, *δεν*: *αν **δεν** θέλεις*. *Μην* acá no va.",
+                "tip": "En carteles y papeles vas a ver *εάν*. Es lo mismo.",
                 "q": [
                     q("«Si no entendés» es…", "αν δεν καταλαβαίνεις", ["αν δεν καταλαβαίνεις", "αν μην καταλαβαίνεις", "αν να μην καταλαβαίνεις"],
                       why="Después de *αν* se niega con *δεν*; *μην* va con *να*."),
@@ -54,7 +54,7 @@ WEEK = {
             },
             {
                 "h": "Αν + el tema de θα: si pasa una vez, más adelante",
-                "r": "Para algo que puede pasar más adelante, una vez, el griego pone después de *αν* el **tema del aoristo**, el mismo de *να* y *θα*, pero sin *να* ni *θα*: *Αν βρέξει αύριο, θα μείνουμε στο σπίτι* (si llueve mañana, nos vamos a quedar en casa). La otra mitad va con *θα* o en imperativo: *Αν δεις τη Μαρία, πες της γεια*.",
+                "r": "Para algo que puede pasar una vez, más adelante, la forma de *θα* pero sin *θα*: ***αν βρέξει** αύριο, θα μείνουμε στο σπίτι*, si llueve mañana, nos quedamos en casa.",
                 "table": {"head": ["Presente", "Αν + tema", "…y la otra mitad"], "rows": [
                     ["βρέχει", "αν βρέξει", "θα μείνουμε στο σπίτι"],
                     ["έρχομαι", "αν έρθεις", "θα σου δείξω την πόλη"],
@@ -69,8 +69,7 @@ WEEK = {
                     ["*Αν κερδίσουμε* το λαχείο, θα ταξιδέψουμε σε όλο τον κόσμο.", "Si ganamos la lotería, vamos a viajar por todo el mundo."],
                     ["*Αν δεν φύγουμε* τώρα, θα χάσουμε το πλοίο.", "Si no salimos ahora, vamos a perder el barco."],
                 ],
-                "warn": "En la condición no va *θα*: *αν έρθεις*, no *αν θα έρθεις* (tampoco decimos «si vendrás»). Ojo: *δεν ξέρω αν θα έρθει* sí está bien, porque ahí *αν* es el «si» de pregunta de la semana 24 («no sé si va a venir»), no el de condición.",
-                "tip": "Si ya sabés *θέλω να έρθεις*, ya sabés *αν έρθεις*: es la misma forma; cambia la palabrita de adelante.",
+                "warn": "Nosotros tampoco decimos «si vendrás». *Αν **θα** έρθεις* está mal como condición. Solo va en la duda, *δεν ξέρω αν θα έρθει*.",
                 "q": [
                     q("«Si venís mañana…» es…", "Αν έρθεις αύριο…", ["Αν έρθεις αύριο…", "Αν θα έρθεις αύριο…", "Αν να έρθεις αύριο…"],
                       why="Después del *αν* de condición no va *θα* ni *να*: el verbo solo."),
@@ -82,7 +81,7 @@ WEEK = {
             },
             {
                 "h": "Si no…: αλλιώς y οπωσδήποτε",
-                "r": "La condición puede ir antes o después: *Αν βρέξει, θα μείνουμε* = *Θα μείνουμε, αν βρέξει*. Para el «si no» de un consejo o una advertencia, el griego tiene una palabra: **αλλιώς**. *Φύγε τώρα, αλλιώς θα χάσεις το πλοίο.* Y para lo que va a pasar sí o sí: **οπωσδήποτε**.",
+                "r": "Para el «si no» de una advertencia, *αλλιώς*: *φύγε τώρα, **αλλιώς** θα χάσεις το πλοίο*. Para «sí o sí», *οπωσδήποτε*.",
                 "table": {"head": ["Con αν δεν", "Con αλλιώς"], "rows": [
                     ["Αν δεν φύγεις τώρα, θα χάσεις το πλοίο.", "Φύγε τώρα, αλλιώς θα χάσεις το πλοίο."],
                     ["Αν δεν πληρώσεις το δάνειο, θα έχεις πρόβλημα.", "Πλήρωσε το δάνειο, αλλιώς θα έχεις πρόβλημα."],
@@ -94,8 +93,7 @@ WEEK = {
                     ["Θα έρθω *οπωσδήποτε*.", "Voy a ir sí o sí."],
                     ["Δεν είναι *πιθανό* να βρέξει σήμερα.", "No es probable que llueva hoy."],
                 ],
-                "warn": "*αλλιώς* no es «pero» (*αλλά*) ni «otro» (*άλλος*), aunque se parecen: es «de otro modo», «si no». Sola, también quiere decir «de otra manera»: *το έκανα αλλιώς* (lo hice de otra manera).",
-                "tip": "*αλλιώς* sale de *άλλος* (otro). Es pariente de las palabras castellanas con *alo-* y *ale-*: *alopatía* (otro mal), *alegoría* (decir otra cosa).",
+                "warn": "Se parecen tres. *Αλλά* es «pero»; *άλλος*, «otro»; y *αλλιώς*, «si no».",
                 "q": [
                     q("«Si no» (= de otro modo) es…", "αλλιώς", ["αλλιώς", "αλλά", "άλλος"],
                       why="*Αλλιώς* es «de otro modo». *Αλλά* es «pero», y *άλλος*, «otro»."),
@@ -105,7 +103,8 @@ WEEK = {
             },
             {
                 "h": "Αν είχα χρόνο, θα ερχόμουν: lo que no es así",
-                "r": "Para lo que no es así o ves difícil («si tuviera tiempo, vendría»), el griego usa el **imperfecto** en las dos mitades: *αν* + imperfecto y *θα* + imperfecto. *Αν είχα χρόνο, θα ερχόμουν.* El castellano pone dos tiempos distintos (el subjuntivo «tuviera» y el condicional «vendría»); el griego, uno solo: el imperfecto de la semana 20.",
+                "r": "«Si **tuviera** tiempo, **vendría**» son en castellano dos formas distintas. El griego usa una sola, la de «tenía» y «venía»: ***αν είχα** χρόνο, **θα ερχόμουν***.",
+                "p": ["La primera mitad va con *αν* y la segunda, con *θα*."],
                 "table": {"head": ["Castellano", "αν + imperfecto", "θα + imperfecto"], "rows": [
                     ["Si tuviera tiempo, vendría.", "Αν είχα χρόνο,", "θα ερχόμουν."],
                     ["Si fuera rico, viajaría.", "Αν ήμουν πλούσιος,", "θα ταξίδευα."],
@@ -118,8 +117,7 @@ WEEK = {
                     ["*Αν ζούσαμε* στην Ελλάδα, *θα κολυμπούσαμε* κάθε μέρα.", "Si viviéramos en Grecia, nadaríamos todos los días."],
                     ["Τι *θα έκανες*, αν *κέρδιζες* το λαχείο;", "¿Qué harías si ganaras la lotería?"],
                 ],
-                "warn": "El error del hispanohablante es buscar un subjuntivo para «tuviera»: no hay. Va el imperfecto común, *αν είχα*. Y en la otra mitad, *θα* + imperfecto (*θα ερχόμουν*), no *θα* + tema: *θα έρθω* es «voy a venir».",
-                "tip": "*θα ήθελα* (semana 9) era esto mismo: *θα* + el imperfecto de *θέλω*, «querría».",
+                "warn": "*Θα **έρθω*** es «voy a venir». *Θα **ερχόμουν***, «vendría».",
                 "q": [
                     q("«Si tuviera tiempo» es…", "αν είχα χρόνο", ["αν είχα χρόνο", "αν έχω χρόνο", "αν θα είχα χρόνο"],
                       why="Hoy no lo tenés: *αν* con imperfecto, *είχα*, y sin *θα*."),
@@ -131,7 +129,7 @@ WEEK = {
             },
             {
                 "h": "Θα + imperfecto: el «-ría» del castellano",
-                "r": "*θα* + imperfecto es el condicional castellano: «compraría, hablaría, vendría». Las formas son las del imperfecto de la semana 20 con *θα* delante: tipo A *θα αγόραζα*, tipo B *θα μιλούσα*, los -μαι *θα ερχόμουν*, y *θα ήμουν*, *θα είχα*.",
+                "r": "Nuestro «-ría» es *θα* con la forma de «compraba» o «hablaba»: ***θα αγόραζα***, compraría; ***θα μιλούσα***, hablaría; ***θα ήμουν***, sería.",
                 "table": {"head": ["", "αγοράζω", "μιλάω", "έρχομαι", "είμαι"], "rows": [
                     ["εγώ", "θα αγόραζα", "θα μιλούσα", "θα ερχόμουν", "θα ήμουν"],
                     ["εσύ", "θα αγόραζες", "θα μιλούσες", "θα ερχόσουν", "θα ήσουν"],
@@ -146,8 +144,8 @@ WEEK = {
                     ["Ένα δάνειο *θα ήταν* μεγάλο ρίσκο.", "Un préstamo sería un gran riesgo."],
                     ["Δεν *θα έλεγα* ποτέ τέτοιο πράγμα.", "Nunca diría una cosa así."],
                 ],
-                "warn": "En dos verbos muy usados el imperfecto y el aoristo se escriben igual: *έκανα* y *είχα*. Por eso *θα έκανα* es «haría», no «voy a hacer» (*θα κάνω*). Y la negación va adelante de todo: *δεν θα ερχόμουν*.",
-                "tip": "Para pedir algo con cortesía vas a oír mucho *θα μπορούσες…;* (¿podrías…?). Se ve la semana que viene, pero ya la entendés.",
+                "warn": "*Θα **έκανα*** es «haría», y *θα **κάνω***, «voy a hacer».",
+                "tip": "Ya lo usabas en *θα ήθελα*, quisiera.",
                 "q": [
                     q("«Ellos vendrían» es…", "θα έρχονταν", ["θα έρχονταν", "θα έρθουν", "θα ερχόταν"],
                       why="*-ονταν* es «ellos»; *θα ερχόταν* es «él vendría»."),
@@ -157,7 +155,8 @@ WEEK = {
             },
             {
                 "h": "Αν το είχα μάθει: lo que no pasó",
-                "r": "Para lo que no pasó («si lo hubiera sabido, habría venido»), el griego usa el **pluscuamperfecto** de la semana 27 en las dos mitades: *αν* + *είχα* + la forma en -ει, y *θα* + *είχα* + la forma en -ει. *Αν το είχα μάθει, θα είχα έρθει.* Acá el castellano ayuda: «habría venido» = *θα είχα έρθει*. Ojo: *ξέρω* no tiene esta forma; para «si lo hubiera sabido» se usa *μαθαίνω* («enterarse»): *αν το είχα μάθει*, o el imperfecto *αν το ήξερα*.",
+                "r": "«Si lo hubiera sabido, habría venido» es ***αν** το **είχα μάθει**, **θα είχα έρθει***. En las dos mitades va *είχα*, y la segunda agrega *θα*.",
+                "p": ["Al hablar también se acorta, como cuando decimos «si sabía, venía»: *αν το ήξερα, θα ερχόμουν*."],
                 "table": {"head": ["Castellano", "αν + είχα …", "θα + είχα …"], "rows": [
                     ["Si lo hubiera sabido, habría venido.", "Αν το είχα μάθει,", "θα είχα έρθει."],
                     ["Si hubieras estudiado, habrías aprobado.", "Αν είχες διαβάσει,", "θα είχες περάσει."],
@@ -169,8 +168,7 @@ WEEK = {
                     ["*Αν δεν είχαμε χάσει* το λεωφορείο, *θα είχαμε φτάσει* νωρίς.", "Si no hubiéramos perdido el colectivo, habríamos llegado temprano."],
                     ["*Θα σου είχα τηλεφωνήσει*, αλλά δεν είχα τον αριθμό σου.", "Te habría llamado, pero no tenía tu número."],
                 ],
-                "warn": "Las dos mitades llevan *είχα*: la condición sin *θα* (*αν το είχα μάθει*) y el resultado con *θα* (*θα είχα έρθει*). Y la forma que va después de *είχα* no cambia con la persona: *είχα έρθει, είχαμε έρθει*.",
-                "tip": "En el Río de la Plata decimos a veces «si sabía, venía»; el griego hablado también acorta y usa el imperfecto: *αν το ήξερα, θα ερχόμουν* puede querer decir «si lo hubiera sabido, habría venido». Las dos maneras valen.",
+                "warn": "*Ξέρω* no tiene esta forma. Por eso se dice con *μαθαίνω*, enterarse.",
                 "q": [
                     q("«Si lo hubiera sabido» es…", "αν το είχα μάθει", ["αν το είχα μάθει", "αν θα το είχα μάθει", "αν το ξέρω"],
                       why="*είχα* con *μάθει* es «hubiera sabido», y después de *αν* no va *θα*."),
@@ -180,7 +178,7 @@ WEEK = {
             },
             {
                 "h": "¿Cuál de los tres?",
-                "r": "Los tres condicionales dicen cuánto creés en la condición. **Real**: puede pasar (*αν κερδίσω, θα αγοράσω*). **Potencial**: no es así o lo ves difícil (*αν κέρδιζα, θα αγόραζα*). **Irreal del pasado**: ya no puede pasar (*αν είχα κερδίσει, θα είχα αγοράσει*). Lo normal es que las dos mitades vayan del mismo tipo.",
+                "r": "Puede pasar, *αν **κερδίσω**, θα **αγοράσω***. Lo imaginás, *αν **κέρδιζα**, θα **αγόραζα***. Ya no fue, *αν **είχα κερδίσει**, θα **είχα αγοράσει***.",
                 "table": {"head": ["", "Condición", "Resultado", "Castellano"], "rows": [
                     ["Real", "αν κερδίσω", "θα αγοράσω", "si gano, voy a comprar"],
                     ["Potencial", "αν κέρδιζα", "θα αγόραζα", "si ganara, compraría"],
@@ -191,8 +189,7 @@ WEEK = {
                     ["*Αν έπαιρνα* το δάνειο, *θα άνοιγα* ένα κατάστημα. Αλλά η τράπεζα λέει όχι.", "Si sacara el préstamo, abriría un negocio. Pero el banco dice que no."],
                     ["*Αν είχα πάρει* το δάνειο, *θα είχα ανοίξει* ένα κατάστημα.", "Si hubiera sacado el préstamo, habría abierto un negocio."],
                 ],
-                "warn": "Lo que no se mezcla son las mitades: *αν κέρδιζα, θα αγοράσω* está mal. Si la condición va en imperfecto, el resultado también: *θα αγόραζα*.",
-                "tip": "*αν δεν* y *αλλιώς* sirven en los tres: *αν δεν είχε βρέξει, θα είχαμε πάει στη θάλασσα*.",
+                "warn": "Las dos mitades van del mismo tipo. *Αν κέρδιζα, θα αγοράσω* las mezcla.",
                 "q": [
                     q("«Si ganara, compraría» es…", "αν κέρδιζα, θα αγόραζα", ["αν κέρδιζα, θα αγόραζα", "αν κερδίσω, θα αγοράσω", "αν κέρδιζα, θα αγοράσω"],
                       why="Lo imaginado va con dos imperfectos, y *θα* solo en la segunda mitad."),
@@ -202,7 +199,7 @@ WEEK = {
             },
             {
                 "h": "Las palabras de la plata y del poder",
-                "r": "Las palabras de la semana van en dos grupos: la plata (*το λαχείο, η τύχη, το δάνειο, η επένδυση, το ποσό, το κέρδος*) y el poder (*ισχυρός, αδύναμος, ουδέτερος, η απειλή, η συμμαχία*). Estos son los verbos, con su tema y su aoristo. *αρνούμαι* es como *ασχολούμαι* (semana 25) y *παραδίνομαι* hace el aoristo en -θηκα.",
+                "r": "De plata: *το λαχείο*, la lotería; *το δάνειο*, el préstamo; *η επένδυση*, la inversión; *το κέρδος*, la ganancia. De poder: *ισχυρός*, poderoso; *αδύναμος*, débil; *η απειλή*, la amenaza; *η συμμαχία*, la alianza.",
                 "table": {"head": ["Presente", "Tema (να, θα, αν)", "Aoristo", "Castellano"], "rows": [
                     ["ξοδεύω", "ξοδέψω", "ξόδεψα", "gastar"],
                     ["διαλέγω", "διαλέξω", "διάλεξα", "elegir"],
@@ -219,8 +216,7 @@ WEEK = {
                     ["Οι Μήλιοι *αρνήθηκαν* να *παραδοθούν*: ήθελαν να μείνουν *ουδέτεροι*.", "Los melios se negaron a rendirse: querían quedarse neutrales."],
                     ["*Ξόδεψα* όλο το ποσό σε μία μέρα.", "Gasté todo el monto en un día."],
                 ],
-                "warn": "*έχω δίκιο* es «tengo razón», con *έχω* como en castellano y sin artículo. No lo confundas con *η δικαιοσύνη* (la justicia) ni con *δίκαιος* (justo, semana 16).",
-                "tip": "*αδύναμος* es «sin *δύναμη*», y de *δύναμη* vienen *dinamita* y *dinámico*. *ο διάλογος* es nuestro «diálogo», palabra por palabra.",
+                "warn": "«Tengo razón» es *έχω **δίκιο***. La justicia es *η δικαιοσύνη*.",
                 "more": ["*ο φόβος* está escondido en todas las «fobias»: *claustrofobia* es el miedo al lugar cerrado. Y *ο ιστορικός* es el que escribe *ιστορία*: el historiador."],
                 "q": [
                     q("«Tenés razón» es…", "έχεις δίκιο", ["έχεις δίκιο", "έχεις δικαιοσύνη", "είσαι δίκιο"],
