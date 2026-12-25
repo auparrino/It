@@ -144,7 +144,9 @@ WEEK = {
             },
             {
                 "h": "¿A quién le gusta?",
-                "r": "Para decir a quién le gusta se usan las mismas palabritas de los posesivos de la semana 8, pero **delante** del verbo: *μου, σου, του, της, μας, σας, τους*. *Του αρέσει* (a él le gusta), *της αρέσει* (a ella le gusta), *τους αρέσει* (a ellos o a ellas les gusta).",
+                "r": "A quién le gusta se dice antes del verbo: ***μου** αρέσει*, me gusta; ***σου** αρέσει*, te gusta; ***μας** αρέσει*, nos gusta.",
+                "p": ["Son las mismas palabritas de «mi», «tu», «nuestro», pero en otro lugar. Detrás de una cosa dicen de quién es: *η μητέρα **μου***. Delante del verbo, a quién: ***μου** αρέσει*.",
+                 "«Le gusta» se parte en dos, como «su»: ***του** αρέσει* a él y ***της** αρέσει* a ella. «Les gusta» es *τους αρέσει*."],
                 "table": {"head": ["A quién", "Una cosa", "Varias cosas"], "rows": [
                     ["a mí", "μου αρέσει", "μου αρέσουν"],
                     ["a vos", "σου αρέσει", "σου αρέσουν"],
@@ -160,8 +162,7 @@ WEEK = {
                     ["*Μας* αρέσει η αγορά.", "Nos gusta el mercado."],
                     ["*Σας* αρέσουν οι ελιές; – Όχι, δεν *μας* αρέσουν.", "¿Les gustan las aceitunas? – No, no nos gustan."],
                 ],
-                "warn": "«Le gusta» se reparte otra vez en *του* (a él) y *της* (a ella). Y cuidado con el lugar: *η μητέρα μου* (mi madre: después del sustantivo) no es lo mismo que *μου αρέσει* (me gusta: delante del verbo).",
-                "tip": "El verbo solo mira lo que gusta, no a quién: *Τους αρέσει το κρασί* (a ellos, una cosa: singular), *Μου αρέσουν τα μήλα* (a mí, varias cosas: plural).",
+                "warn": "El verbo mira lo que gusta, no a cuántos les gusta: *τους **αρέσει** το κρασί*, a ellos les gusta el vino.",
                 "more": ["Con un nombre se dice de otra manera (*Στον Νίκο αρέσει το ψάρι*): se ve más adelante."],
                 "q": [
                     q("¿Cómo decís «a ella le gusta el vino»?", "Της αρέσει το κρασί.", ["Της αρέσει το κρασί.", "Του αρέσει το κρασί.", "Αυτή αρέσει το κρασί."],
@@ -174,7 +175,8 @@ WEEK = {
             },
             {
                 "h": "Los colores",
-                "r": "Los colores son adjetivos como *μεγάλος*: tres terminaciones en singular (*-ος, -η, -ο*) y tres en plural (*-οι, -ες, -α*). Solo *μπλε* (azul) es de otra familia: **no cambia nunca**.",
+                "r": "Los colores van como *μεγάλος*, con un final para cada género: *η **κόκκινη** ντομάτα*, el tomate rojo; *το **πράσινο** μήλο*, la manzana verde; *οι **μαύρες** ελιές*, las aceitunas negras.",
+                "p": ["Hay uno que no cambia nunca, *μπλε*, azul: *η μπλε πόρτα*, *το μπλε παράθυρο*."],
                 "table": {"head": ["Color", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["rojo", "κόκκινος", "κόκκινη", "κόκκινο"],
                     ["verde", "πράσινος", "πράσινη", "πράσινο"],
@@ -190,8 +192,7 @@ WEEK = {
                     ["το *άσπρο* κρασί / το *κόκκινο* κρασί", "el vino blanco / el vino tinto"],
                     ["η *μπλε* πόρτα, το *μπλε* παράθυρο", "la puerta azul, la ventana azul"],
                 ],
-                "warn": "El vino tinto es *κόκκινο*, «rojo». Y *μαύρος* suena «mávros»: *αυ* delante de *ρ* se lee «av».",
-                "tip": "*κόκκινος, πράσινος, κίτρινος* llevan el acento en la antepenúltima y lo conservan en todas las formas: *κόκκινη, κόκκινα, κόκκινες*.",
+                "warn": "El vino tinto es «vino rojo», *κόκκινο κρασί*. Y para el color mirá el género griego: el tomate es *η ντομάτα*.",
                 "q": [
                     q("Completá: *η ___ ντομάτα*", "κόκκινη", ["κόκκινη", "κόκκινος", "κόκκινο"],
                       why="*ντομάτα* es femenina: *κόκκινη*, aunque digamos «el tomate rojo»."),
@@ -260,7 +261,9 @@ WEEK = {
             },
             {
                 "h": "En el puesto: Πόσο κάνουν;",
-                "r": "Para preguntar el precio de **una** cosa: *Πόσο κάνει;* De **varias**: *Πόσο κάνουν;* El precio se da por kilo: *δύο ευρώ το κιλό*. Para pedir con amabilidad está la fórmula *Θα ήθελα…* («querría…»): aprendela entera, como *παρακαλώ*; cómo se arma se ve más adelante. Con *θέλω* también está bien.",
+                "r": "Si preguntás por varias cosas, el verbo va en plural: *πόσο **κάνουν** οι ντομάτες;*, ¿cuánto salen los tomates? Por una sola, *πόσο **κάνει** το ψάρι;*",
+                "p": ["El precio se da así: *δύο ευρώ **το κιλό***, dos euros el kilo.",
+                 "Para pedir con amabilidad, *θα ήθελα*, quisiera: *θα ήθελα ένα κιλό, παρακαλώ*. Aprendela entera; cómo se arma lo ves mucho más adelante."],
                 "table": {"head": ["Quién", "Dice", "En castellano"], "rows": [
                     ["vos", "Καλημέρα! Πόσο κάνουν οι ντομάτες;", "¡Buen día! ¿Cuánto salen los tomates?"],
                     ["el puestero", "Δύο ευρώ το κιλό.", "Dos euros el kilo."],
@@ -274,8 +277,7 @@ WEEK = {
                     ["*Θα ήθελα* μισό κιλό ελιές.", "Querría medio kilo de aceitunas."],
                     ["Τα μήλα είναι φτηνά, αλλά το κρέας είναι ακριβό.", "Las manzanas están baratas, pero la carne está cara."],
                 ],
-                "warn": "Si preguntás por varias cosas, el verbo va en plural: no «πόσο κάνει οι ντομάτες;» sino *Πόσο κάνουν οι ντομάτες;* Lo que preguntás va en nominativo, con *οι* o *τα*.",
-                "tip": "«El kilo» en el precio va con artículo y sin preposición, como en castellano: *τρία ευρώ το κιλό*.",
+                "warn": "Los tomates son los que salen tanto, y no lo que comprás. Por eso ahí es *οι ντομάτες*, y no *τις*.",
                 "q": [
                     q("¿Cómo preguntás el precio de las manzanas?", "Πόσο κάνουν τα μήλα;", ["Πόσο κάνουν τα μήλα;", "Πόσο κάνει τα μήλα;", "Πόσα κάνω τα μήλα;"],
                       why="Las manzanas son varias: *κάνουν*, y con «cuánto» el que pregunta dice *πόσο*."),

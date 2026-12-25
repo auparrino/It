@@ -89,7 +89,8 @@ WEEK = {
             {
                 "h": "Έγραψα: la έ que se agrega",
                 "r": "Si el verbo es muy corto, no hay tres sílabas para contar. Entonces se agrega una *έ* adelante, que lleva la fuerza: *γράψω*, pero *έγραψα*, escribí.",
-                "p": ["Está solo cuando hace falta. *Γρά-ψα-με*, escribimos, ya tiene tres sílabas, y la *έ* desaparece."],
+                "p": ["Está solo cuando hace falta. *Γρά-ψα-με*, escribimos, ya tiene tres sílabas, y la *έ* desaparece.",
+                 "Esa *έ* agregada tiene un nombre, **aumento**, y lo vas a ver en las correcciones."],
                 "table": {"head": ["", "γράφω", "παίζω", "κάνω"], "rows": [
                     ["εγώ", "έγραψα", "έπαιξα", "έκανα"],
                     ["εσύ", "έγραψες", "έπαιξες", "έκανες"],
@@ -106,7 +107,7 @@ WEEK = {
                     ["Η Σοφία *έκλεισε* την πόρτα.", "Sofía cerró la puerta."],
                 ],
                 "warn": "Con *θα* y *να* no va nunca: *θα γράψω*.",
-                "tip": "Con aumento, de los verbos que ya conocés: *έγραψα, έπαιξα, έκανα, έμεινα* (de *μένω*), *έκλεισα* (de *κλείνω*) y *έφυγα* (de *φεύγω*).",
+                "tip": "Otros que la llevan: *έπαιξα* (jugué), *έκανα* (hice), *έμεινα* (me quedé), *έκλεισα* (cerré) y *έφυγα* (me fui).",
                 "more": [
                     "Los verbos que empiezan con vocal tampoco llevan aumento: *ανοίγω* → *άνοιξα*, *αγοράζω* → *αγόρασα*.",
                     "Los verbos en -μαι (*σηκώνομαι, κοιμάμαι*) hacen el aoristo de otra manera, que se ve en la temporada que viene. Por ahora, para contar tu día usá los demás.",
@@ -122,7 +123,9 @@ WEEK = {
             },
             {
                 "h": "Los irregulares",
-                "r": "Los verbos más usados tienen un aoristo que hay que saber de memoria. Las terminaciones son las de siempre (*-α, -ες, -ε, -αμε, -ατε, -αν*) y, en los de dos sílabas, el acento no se mueve: *πήγα, πήγαμε*.",
+                "r": "Los verbos más usados tienen un pasado propio: *πήγα*, fui; *έφαγα*, comí; *ήπια*, tomé; *είδα*, vi; *είπα*, dije; *ήρθα*, vine; *πήρα*, agarré.",
+                "p": ["Los finales son los de siempre: *πήγ**α**, πήγ**ες**, πήγ**ε***.",
+                 "Varios se reconocen por la forma de *θα*: *θα **φά**ω*, *έ**φα**γα*; *θα **έρθ**ω*, ***ήρθ**α*."],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Él / ella", "Nosotros", "Castellano"], "rows": [
                     ["πάω", "πήγα", "πήγε", "πήγαμε", "fui"],
                     ["τρώω", "έφαγα", "έφαγε", "φάγαμε", "comí"],
@@ -141,8 +144,7 @@ WEEK = {
                     ["Η Μαρία *ήρθε* με το λεωφορείο.", "María vino en colectivo."],
                     ["*Ήπιαμε* έναν καφέ στο λιμάνι.", "Tomamos un café en el puerto."],
                 ],
-                "warn": "*ήπια* y *είπα* se confunden al oído: *ήπια* «ípia» es «tomé» y *είπα* «ípa» es «dije». Y *πήγα* (fui) no es *πήρα* (tomé, agarré): una letra de diferencia.",
-                "tip": "Varios se parecen al tema de *θα*: *θα φάω* → *έφαγα*, *θα δω* → *είδα*, *θα πω* → *είπα*, *θα έρθω* → *ήρθα*, *θα πάρω* → *πήρα*.",
+                "warn": "Tres pares se cruzan por una letra. *Πήγα* es fui y *πήρα*, agarré. *Είδα* es vi y *είπα*, dije. Y *ήπια*, tomé, suena casi como *είπα*.",
                 "q": [
                     q("¿Cómo se dice «fui»?", "πήγα", ["πήγα", "πήρα", "ήρθα"],
                       why="*Πήγα* es fui. *Πήρα*, con ρ, es tomé, y *ήρθα*, vine."),
@@ -154,7 +156,9 @@ WEEK = {
             },
             {
                 "h": "Ήμουν: era, estaba, fui, estuve",
-                "r": "*είμαι* tiene un solo pasado: *ήμουν* sirve para «era», «estaba», «fui» y «estuve». Como en el presente, «él» y «ellos» comparten forma: *ήταν*.",
+                "r": "*Είμαι* tiene un solo pasado, *ήμουν*, y vale por «era», «fui», «estaba» y «estuve»: *χθες **ήμουν** στο σπίτι*, ayer estuve en casa.",
+                "p": ["*Ήταν* es él, ella y también ellos, igual que pasaba con *είναι*.",
+                 "Todas empiezan con *ή-*: *ήμουν, ήσουν, ήταν*. En plural, *ήμασταν* y *ήσασταν*."],
                 "table": {"head": ["", "είμαι → ήμουν", "Castellano"], "rows": [
                     ["εγώ", "ήμουν", "era, estaba"],
                     ["εσύ", "ήσουν", "eras, estabas"],
@@ -169,8 +173,7 @@ WEEK = {
                     ["Η ταινία *ήταν* πολύ καλή.", "La película estuvo muy buena."],
                     ["*Ήμασταν* στο πάρτι. *Ήταν* τέλεια!", "Estuvimos en la fiesta. ¡Estuvo bárbaro!"],
                 ],
-                "warn": "El castellano distingue «era» de «fue» y «estaba» de «estuvo»; el griego, con este verbo, no: todo es *ήταν*. No busques dos formas.",
-                "tip": "Todas empiezan con *ή-* y llevan el acento ahí: *ήμουν, ήσουν, ήταν, ήμασταν, ήσασταν*.",
+                "warn": "Nosotros elegimos entre «era» y «fue». Acá no hay que elegir nada: *η ταινία **ήταν** καλή* sirve para las dos.",
                 "more": ["Vas a oír y leer también *ήμουνα, ήσουνα, ήτανε*: son las mismas formas, más coloquiales."],
                 "q": [
                     q("«Estábamos» es…", "ήμασταν", ["ήμασταν", "ήσασταν", "είμαστε"],
@@ -181,7 +184,9 @@ WEEK = {
             },
             {
                 "h": "Είχα, la negación y las preguntas",
-                "r": "*έχω* hace *είχα* (tenía, tuve), con las terminaciones de siempre: *είχα, είχες, είχε, είχαμε, είχατε, είχαν*. Para negar, *δεν* delante del verbo, como en el presente: *δεν πήγα*. Y la pregunta de la semana: *Τι έκανες χθες;*",
+                "r": "«Tenía» y «tuve» son *είχα*: *χθες **είχα** δουλειά*, ayer tuve trabajo. Va con los finales de *αγόρασα*: *είχα, είχες, είχε*.",
+                "p": ["Para decir que no, *δεν* adelante, como en el presente: ***δεν** πήγα*, no fui. Y con *τίποτα*, nada, también se queda: ***δεν** έκανα **τίποτα***.",
+                 "La pregunta de la semana es *τι έκανες χθες;*, ¿qué hiciste ayer?"],
                 "table": {"head": ["", "έχω → είχα", "Castellano"], "rows": [
                     ["εγώ", "είχα", "tenía, tuve"],
                     ["εσύ", "είχες", "tenías"],
@@ -197,8 +202,7 @@ WEEK = {
                     ["*Είχατε* καλό καιρό στο νησί;", "¿Tuvieron buen tiempo en la isla?"],
                     ["*Δεν είδα* την ταινία.", "No vi la película."],
                 ],
-                "warn": "*είχα* (tenía), *είπα* (dije) y *είδα* (vi) empiezan igual: mirá la consonante del medio, χ, π o δ. Y con *τίποτα* la negación se queda, como en castellano: *δεν είδα τίποτα*, «no vi nada».",
-                "tip": "Para devolver la pregunta: *Εσύ τι έκανες;* (¿y vos qué hiciste?).",
+                "warn": "*Είχα* es tenía, *είπα*, dije, y *είδα*, vi. Mirá la letra del medio.",
                 "q": [
                     q("«Teníamos» es…", "είχαμε", ["είχαμε", "είδαμε", "είπαμε"],
                       why="*είχαμε* es de tener; *είδαμε* es «vimos» y *είπαμε*, «dijimos»."),
@@ -210,7 +214,9 @@ WEEK = {
             },
             {
                 "h": "Cuándo fue",
-                "r": "Las palabras del pasado: *χθες* (ayer), *προχθές* (anteayer), *πέρσι* (el año pasado), *την περασμένη εβδομάδα* (la semana pasada), *το Σαββατοκύριακο* (el fin de semana) y *πριν από δύο μέρες* (hace dos días). *ήδη* es «ya» y *ακόμα*, «todavía».",
+                "r": "«Ayer» es *χθες* y «anteayer», *προχθές*. «Hace dos días» es ***πριν από** δύο μέρες*, «antes de dos días». «El año pasado» es *πέρσι*.",
+                "p": ["«La semana pasada» es *την **περασμένη** εβδομάδα*, y va sin nada adelante, como *την άλλη εβδομάδα*.",
+                 "«Ya» es *ήδη*, y «todavía no», *δεν … ακόμα*: *έφαγα ήδη*, ya comí; *δεν έφαγα ακόμα*, todavía no comí."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["χθες", "ayer"],
                     ["χθες το βράδυ", "anoche"],
@@ -228,8 +234,8 @@ WEEK = {
                     ["Έφαγες; – Ναι, έφαγα *ήδη*.", "¿Comiste? – Sí, ya comí."],
                     ["Ο Πέτρος δεν ήρθε *ακόμα*.", "Petros todavía no vino."],
                 ],
-                "warn": "«Hace dos días» no lleva el verbo «hacer»: es *πριν από δύο μέρες*, palabra por palabra «antes de dos días». Y *χθες* también se dice y se escribe *χτες*: es la misma palabra.",
-                "tip": "Hacen pareja con las del futuro: *χθες* / *αύριο*, *προχθές* / *μεθαύριο*, *πέρσι* / *του χρόνου*, *την περασμένη* / *την άλλη εβδομάδα*.",
+                "warn": "Nuestro «hace» no se traduce con *κάνει*. Es *πριν από*.",
+                "tip": "*Χθες* también se escribe *χτες*. Es la misma palabra.",
                 "q": [
                     q("¿Qué significa *προχθές*?", "anteayer", ["anteayer", "pasado mañana", "anoche"],
                       why="*προ-* es «antes»: el día antes de ayer; pasado mañana es *μεθαύριο*."),
@@ -241,7 +247,9 @@ WEEK = {
             },
             {
                 "h": "Los verbos de esta semana y cómo contar tu día",
-                "r": "Los seis verbos nuevos, en aoristo: *ακούω* → *άκουσα*, *αρχίζω* → *άρχισα*, *τελειώνω* → *τελείωσα*, *φτάνω* → *έφτασα*, *χάνω* → *έχασα* y el irregular *βρίσκω* → *βρήκα*. Para ordenar lo que contás: *το πρωί… το μεσημέρι… μετά… το βράδυ…*",
+                "r": "Para contar un día te sirven estos seis: *άρχισε*, empezó; *τελείωσε*, terminó; *έφτασα*, llegué; *έχασα*, perdí; *άκουσα*, escuché; *βρήκα*, encontré.",
+                "p": ["Cinco son regulares: salen de *αρχίζω*, *τελειώνω*, *φτάνω*, *χάνω* y *ακούω*. El sexto, *βρήκα*, no se parece a su presente, *βρίσκω*, y va de memoria.",
+                 "Para ordenar lo que contás, *το πρωί*, *μετά*, *το βράδυ*. «Salí a pasear» es *πήγα βόλτα*, y «fui de excursión», *πήγα εκδρομή*, sin artículo."],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Él / ella", "Nosotros", "Castellano"], "rows": [
                     ["ακούω", "άκουσα", "άκουσε", "ακούσαμε", "escuché, oí"],
                     ["αρχίζω", "άρχισα", "άρχισε", "αρχίσαμε", "empecé"],
@@ -257,8 +265,7 @@ WEEK = {
                     ["*Άκουσες* το τηλέφωνο;", "¿Oíste el teléfono?"],
                     ["Κάναμε μια *βόλτα* στο λιμάνι και μετά φάγαμε σε ένα *εστιατόριο*.", "Dimos una vuelta por el puerto y después comimos en un restaurante."],
                 ],
-                "warn": "*φτάνω* es llegar; *έρχομαι* es venir: *έφτασα στο αεροδρόμιο* (llegué al aeropuerto), *ήρθα εδώ με το μετρό* (vine acá en subte). Y *βρήκα* no tiene nada del presente *βρίσκω*: de memoria.",
-                "tip": "*πάω βόλτα* es «salir a pasear» y *πάω εκδρομή*, «ir de excursión», los dos sin artículo: *Την Κυριακή πήγαμε εκδρομή.*",
+                "warn": "Nosotros mezclamos «llegué» y «vine». *Έφτασα* es llegar a un lugar, y *ήρθα*, venir hasta acá.",
                 "q": [
                     q("«Llegamos» (ayer) es…", "φτάσαμε", ["φτάσαμε", "έφτασαν", "φτάνουμε"],
                       why="*-αμε* es «nosotros»; *έφτασαν* es «llegaron» y *φτάνουμε* es presente."),
@@ -270,7 +277,9 @@ WEEK = {
             },
             {
                 "h": "Las cuatro caras de un verbo: repaso de la temporada",
-                "r": "Con esto cerrás la temporada: de cada verbo ya manejás **cuatro formas**. El presente (lo que hacés), *να* + tema (lo que querés, podés o tenés que hacer), *θα* + tema (lo que vas a hacer) y el aoristo (lo que hiciste).",
+                "r": "Con cada verbo ya podés decir cuatro cosas. Lo que hacés, *πίνω*. Lo que querés hacer, *θέλω να **πιω***. Lo que vas a hacer, *θα **πιω***. Lo que hiciste, *ήπια*.",
+                "p": ["La segunda y la tercera usan la misma forma, así que en realidad son tres para aprender.",
+                 "Lo que viene después del verbo no se entera del tiempo: *πίνω **έναν καφέ***, *ήπια **έναν καφέ***."],
                 "table": {"head": ["Presente", "Con να", "Con θα", "Aoristo"], "rows": [
                     ["αγοράζω", "να αγοράσω", "θα αγοράσω", "αγόρασα"],
                     ["γράφω", "να γράψω", "θα γράψω", "έγραψα"],
@@ -286,8 +295,7 @@ WEEK = {
                     ["Αύριο *θα πιω* τσάι.", "Mañana voy a tomar té."],
                     ["Χθες *ήπια* έναν χυμό.", "Ayer tomé un jugo."],
                 ],
-                "warn": "Lo que no cambia desde la semana 5: después del verbo, el acusativo. *Είδα τον Νίκο*, *θα πάρω έναν καφέ*: el tiempo del verbo no toca los casos.",
-                "tip": "Cuando aprendas un verbo nuevo, aprendelo de a dos: el presente y el tema (*αγοράζω, αγοράσω*). Con esos dos armás todo lo demás.",
+                "tip": "Cuando aprendas un verbo nuevo, aprendé dos formas juntas: *αγοράζω, αγοράσω*. Con esas dos armás el resto.",
                 "q": [
                     q("«Quiero ver» es…", "θέλω να δω", ["θέλω να δω", "θέλω θα δω", "θέλω είδα"],
                       why="Después de «quiero» va *να* y el tema de *θα*: *να δω*."),

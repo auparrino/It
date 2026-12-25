@@ -29,7 +29,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "El verbo termina en -ω",
-                "r": "En el diccionario, el verbo griego aparece en la forma de **yo**: *μένω* quiere decir «vivo» (y por eso lo traducimos «vivir»). No hay infinitivo. Para cambiar de persona se cambia la terminación: **-ω** (yo), **-εις** (vos), **-ει** (él, ella).",
+                "r": "En el diccionario griego los verbos están en la forma de «yo»: *μέν**ω*** es «vivo». Para «vos» el final es *-εις*, *μέν**εις***; para él o ella, *-ει*, *μέν**ει***.",
+                "p": ["No hay una forma como «vivir». Cuando busques un verbo, buscalo como si dijeras «yo vivo».",
+                 "El «yo» termina en «o», como en castellano: viv**o**, trabaj**o**; *μένω*, *δουλεύω*."],
                 "table": {"head": ["Persona", "μένω (vivir)", "Suena", "Terminación"], "rows": [
                     ["εγώ", "μένω", "«méno»", "-ω"],
                     ["εσύ", "μένεις", "«ménis»", "-εις"],
@@ -41,8 +43,7 @@ WEEK = {
                     ["Η Μαρία *μένει* στην Αθήνα.", "María vive en Atenas: «méni stin athína»"],
                     ["Ο Νίκος *δουλεύει* εδώ.", "Nikos trabaja acá: «dulévi edó»"],
                 ],
-                "warn": "*μένεις* y *μένει* suenan casi igual («ménis», «méni»): la única diferencia es la *ς* final. Al escribir, no te la comas ni la pongas de más.",
-                "tip": "La *-ω* del «yo» es la misma o del castellano: viv**o**, trabaj**o**, quier**o** → *μένω, δουλεύω, θέλω*. Solo que se escribe con omega.",
+                "warn": "*Μένεις* y *μένει* se diferencian en una sola letra. La *-ς* es de «vos», como nuestra s de «vivís».",
                 "q": [
                     q("¿Qué significa *μένω*?", "vivo", ["vivo", "vivís", "vive"],
                       why="*-ω* es siempre «yo»: *μένω*, vivo; *μένεις* es «vivís» y *μένει*, «vive»."),
@@ -104,7 +105,9 @@ WEEK = {
             },
             {
                 "h": "έχω: tener",
-                "r": "*έχω* («éjo») es «tengo» y se conjuga como todos: *έχω, έχεις, έχει, έχουμε, έχετε, έχουν*. Lo que tenés va detrás, con *ένα* o sin nada: *Έχω ένα κινητό*, *Έχω δουλειά*.",
+                "r": "«Tener» es *έχω*, que se lee «éjo», y va igual que *μένω*: *έχω ένα κινητό*, tengo un celular; *έχεις δουλειά;*, ¿tenés trabajo?",
+                "p": ["*Έχω δουλειά* también es «estoy ocupado», «tengo cosas que hacer».",
+                 "Por ahora usalo con cosas de *το* o sin artículo. Con las de *ο* hay un cambio que ves la semana que viene."],
                 "table": {"head": ["Persona", "έχω", "Suena"], "rows": [
                     ["εγώ", "έχω", "«éjo»"],
                     ["εσύ", "έχεις", "«éjis»"],
@@ -119,8 +122,6 @@ WEEK = {
                     ["Η Ελένη *έχει* ένα μικρό σπίτι.", "Eleni tiene una casa chica."],
                     ["*Έχουμε* ένα παιδί.", "Tenemos un hijo."],
                 ],
-                "warn": "Por ahora, lo que tenés que sea **neutro** (*ένα σπίτι, ένα βιβλίο, ένα κινητό*) o vaya **sin artículo** (*δουλειά, νερό*). Con las palabras masculinas el artículo cambia de forma (*έναν*): es el tema de la semana que viene.",
-                "tip": "*Έχω δουλειά* quiere decir «tengo trabajo» y también «estoy ocupado, tengo cosas que hacer».",
                 "q": [
                     q("Completá: *Η Ελένη ___ ένα μικρό σπίτι.*", "έχει", ["έχει", "έχεις", "είναι"],
                       why="La que tiene la casa es ella: *έχει*; *είναι* sería «es»."),
@@ -130,15 +131,16 @@ WEEK = {
             },
             {
                 "h": "Decir que no: δεν",
-                "r": "Para negar, **δεν** justo delante del verbo, igual que con *είμαι* en la semana 2: *Δεν ξέρω* (no sé), *Δεν καταλαβαίνω* (no entiendo), *Δεν έχω κινητό*. El «no» suelto, el de la respuesta, es *όχι*: *Όχι, δεν θέλω*.",
+                "r": "Para decir que no hacés algo, poné *δεν* justo antes del verbo: ***δεν** ξέρω*, no sé; ***δεν** καταλαβαίνω*, no entiendo.",
+                "p": ["El «no» que contesta solo es otro, *όχι*. En una respuesta larga van los dos: *όχι, δεν θέλω*, no, no quiero."],
                 "ex": [
                     ["*Δεν* ξέρω.", "No sé: «den xéro»"],
                     ["*Δεν* καταλαβαίνω.", "No entiendo: «den katalavéno»"],
                     ["Η Άννα *δεν* δουλεύει τώρα.", "Anna no trabaja ahora."],
                     ["*Όχι*, *δεν* έχουμε κινητό.", "No, no tenemos celular."],
                 ],
-                "warn": "El castellano tiene un solo «no»; el griego, dos. «Όχι ξέρω» no existe: delante del verbo va siempre *δεν*. Y *δεν* nunca va solo como respuesta: ahí va *όχι*.",
-                "tip": "Las dos frases que más vas a usar al principio: *Δεν καταλαβαίνω* y *Συγγνώμη, δεν ξέρω*.",
+                "warn": "Nosotros usamos «no» para las dos cosas, y sale *όχι ξέρω*. Pegado a un verbo va siempre *δεν*.",
+                "tip": "Dos frases que te salvan desde hoy: *δεν καταλαβαίνω*, y *συγγνώμη, δεν ξέρω*.",
                 "more": ["En muchos textos vas a ver *δε* sin la *ν* delante de algunas consonantes (*δε θέλω*). Si escribís siempre *δεν*, está bien."],
                 "q": [
                     q("¿Cómo decís «no entiendo»?", "Δεν καταλαβαίνω.", ["Δεν καταλαβαίνω.", "Όχι καταλαβαίνω.", "Καταλαβαίνω δεν."],
@@ -231,15 +233,16 @@ WEEK = {
             },
             {
                 "h": "και, αλλά, τώρα",
-                "r": "*και* («ke») suma: «y». *αλλά* («alá») opone: «pero». Unen dos palabras o dos oraciones enteras, sin cambiar nada del orden. Delante de *αλλά* se escribe coma. *τώρα* («tóra») es «ahora» y puede ir al principio o al final.",
+                "r": "«Y» es *και*, «ke». «Pero» es *αλλά*, «alá». «Ahora» es *τώρα*, «tóra».",
+                "p": ["Se usan como en castellano y no cambian el orden de nada: *είμαι από την Αργεντινή, **αλλά** τώρα μένω στην Αθήνα*.",
+                 "Antes de *αλλά* va coma, igual que antes de nuestro «pero»."],
                 "ex": [
                     ["Ξέρω ισπανικά *και* αγγλικά.", "Sé español e inglés."],
                     ["Είμαι από την Αργεντινή, *αλλά* μένω στην Αθήνα.", "Soy de Argentina, pero vivo en Atenas."],
                     ["Καταλαβαίνω, *αλλά* δεν γράφω καλά.", "Entiendo, pero no escribo bien."],
                     ["*Τώρα* δουλεύω στον Πειραιά.", "Ahora trabajo en El Pireo."],
                 ],
-                "warn": "*αλλά* lleva el acento en la última: «alá». No lo confundas con *άλλα* («ála»), que quiere decir «otras cosas».",
-                "tip": "Tu presentación completa ya sale de corrido: *Με λένε Μαρτίν, είμαι από την Αργεντινή, αλλά τώρα μένω στην Αθήνα και μαθαίνω ελληνικά.*",
+                "warn": "*Αλλά*, con la fuerza al final, es «pero». *Άλλα*, con la fuerza al principio, es «otras cosas».",
                 "q": [
                     q("Completá: *Ξέρω ισπανικά, ___ δεν ξέρω αγγλικά.*", "αλλά", ["αλλά", "και", "ή"],
                       why="Las dos mitades se oponen, sí castellano y no inglés: *αλλά*, «pero»."),

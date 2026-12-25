@@ -55,7 +55,9 @@ WEEK = {
             },
             {
                 "h": "Los participios del viaje",
-                "r": "Casi todos los verbos de movimiento son **irregulares**: participio en *-en*, a veces con otra vocal. Los separables meten el *ge-* en el medio: *an-ge-kommen*.",
+                "r": "Los verbos de viajar van casi todos con *sein*, y casi todos cambian la vocal: *fliegen* (volar), *ich bin **geflogen***; *gehen* (ir caminando), *ich bin **gegangen***.",
+                "p": ["Con los que se separan, el *ge-* va en el medio: *der Zug ist **angekommen***, el tren llegó; *ich bin **aufgestanden***, me levanté.",
+                 "Dos son de los fáciles, con *-t*: *reisen* (viajar), *gereist*, y *wandern* (caminar por la montaña), *gewandert*."],
                 "table": {"head": ["Infinitivo", "Perfekt", "Castellano"], "rows": [
                     ["fahren", "ist gefahren", "ir (en vehículo)"],
                     ["fliegen", "ist geflogen", "volar"],
@@ -76,7 +78,7 @@ WEEK = {
                     ["Wir *sind* im Meer *geschwommen*.", "Nadamos en el mar."],
                     ["Sie *ist* nach Lissabon *gereist*.", "Ella viajó a Lisboa."],
                 ],
-                "warn": "*schwimmen* y *wandern* van con *sein* aunque no vayas «a ningún lado»: el cuerpo se desplaza. Y *reisen* y *wandern* son regulares: *gereist, gewandert*.",
+                "warn": "Nadar o caminar una hora puede terminar donde empezaste, pero el cuerpo se movió, y va *sein* igual: *ich **bin** geschwommen*.",
                 "more": [
                     "*fahren* con objeto directo (llevar algo o a alguien a un lugar) va con *haben*: *Ich habe das Auto in die Garage gefahren*. Sin objeto, *sein*: *Ich bin nach Köln gefahren*.",
                     "En el sur de Alemania, en Austria y en Suiza también se dice *ich bin gestanden, ich bin gesessen*. En el norte: *ich habe gestanden*.",
@@ -90,14 +92,15 @@ WEEK = {
             },
             {
                 "h": "sein, bleiben, passieren",
-                "r": "Tres verbos que no son de movimiento también van con *sein*: *sein → ist gewesen*, *bleiben → ist geblieben*, *passieren → ist passiert*.",
+                "r": "Tres verbos van con *sein* aunque nadie se mueva: *bleiben* (quedarse), *ich bin zu Hause **geblieben***; *passieren* (pasar), *was ist **passiert**?*; y el propio *sein*, *ich bin in Wien **gewesen***.",
+                "p": ["La prueba de si terminaste en otro lugar no sirve para estos, y son pocos: aprendelos con su frase."],
                 "ex": [
                     ["Ich *bin* zu Hause *geblieben*.", "Me quedé en casa."],
                     ["Was *ist passiert*?", "¿Qué pasó?"],
                     ["*Bist* du schon mal in Wien *gewesen*?", "¿Alguna vez estuviste en Viena?"],
                 ],
-                "warn": "*passieren* termina en *-ieren*, así que no lleva *ge-*: *ist passiert*, nunca «gepassiert».",
-                "tip": "*bleiben* (quedarse) es lo contrario del movimiento, pero igual va con *sein*. Memorizalo en bloque: *ich bin geblieben*.",
+                "warn": "«Quedarse» es lo contrario de irse, así que tienta con *haben*. Es *ich **bin** geblieben*.",
+                "tip": "*Passieren* termina en *-ieren*, y esos no llevan *ge-*: *passiert*.",
                 "more": ["*werden* (volverse, llegar a ser) también: *Er ist Lehrer geworden*."],
                 "q": [
                     q("Completá: *Was ___ passiert?*", "ist", ["ist", "hat", "sind"],
@@ -159,7 +162,9 @@ WEEK = {
             },
             {
                 "h": "Adónde y dónde",
-                "r": "Para viajar, el alemán separa **adónde vas** de **dónde estás**. Por ahora aprendelo como fórmulas: la regla completa llega en la semana 14.",
+                "r": "El alemán separa ir de estar. «A casa» es ***nach** Hause* y «en casa», ***zu** Hause*. «A Berlín» es ***nach** Berlin* y «en Berlín», ***in** Berlin*.",
+                "p": ["Con los países es igual: *nach Italien*, voy; *in Italien*, estoy. Los que llevan artículo van con *in* las dos veces, y lo que cambia es el artículo: *in **die** Schweiz*, voy; *in **der** Schweiz*, estoy.",
+                 "Con el mar, *ans Meer* si vas y *am Meer* si estás. Aprendelos de a pares, que la regla viene en la semana 14."],
                 "table": {"head": ["Wohin? (adónde)", "Wo? (dónde)"], "rows": [
                     ["nach Spanien", "in Spanien"],
                     ["nach Berlin", "in Berlin"],
@@ -174,8 +179,7 @@ WEEK = {
                     ["Sie ist *in die Schweiz* geflogen.", "Voló a Suiza."],
                     ["Ich bin *zu Hause* geblieben.", "Me quedé en casa."],
                 ],
-                "warn": "*nach* va con ciudades y con países **sin artículo** (casi todos). Los países con artículo, como *die Schweiz* o *die USA*, van con *in die*: *Ich fliege in die USA*.",
-                "tip": "*nach Hause* = a casa (te movés); *zu Hause* = en casa (estás).",
+                "warn": "Nosotros también cambiamos, «a» y «en», así que preguntate cuál dirías. El problema es que cada lugar pide su propia palabra.",
                 "q": [
                     q("Completá: *Wir sind ___ Italien geflogen.*", "nach", ["nach", "in", "zu"],
                       why="Ir a un país sin artículo es con *nach*. *in Italien* es estar ahí, y *zu* va con personas y lugares de la ciudad."),
@@ -212,7 +216,9 @@ WEEK = {
             },
             {
                 "h": "Wie war's? Preguntar por el viaje",
-                "r": "En una charla sobre un viaje se mezclan *war / hatte* y el Perfekt. Este es un diálogo típico.",
+                "r": "Cuando alguien vuelve de viaje se pregunta *wie war's?*, ¿qué tal?, o *wie war dein Urlaub?*, ¿qué tal tus vacaciones?",
+                "p": ["En la charla se mezclan los dos pasados. Para ser, estar y tener, la forma corta: *ich **war** in Portugal*, *ich **hatte** viel Zeit*. Para todo lo demás, las dos piezas: *ich **bin** viel **gewandert***.",
+                 "«¿Cuánto te quedaste?» es *wie lange bist du geblieben?*"],
                 "ex": [
                     ["Wie *war* dein Urlaub? – Super!", "¿Qué tal tus vacaciones? – ¡Bárbaras!"],
                     ["Wo *warst* du? – Ich *war* in Portugal.", "¿Dónde estuviste? – Estuve en Portugal."],
@@ -221,8 +227,7 @@ WEEK = {
                     ["Was *hast* du *gemacht*? – Ich *bin* viel *gewandert*.", "¿Qué hiciste? – Hice mucho senderismo."],
                     ["*Hattet* ihr gutes Wetter? – Nein, es hat viel geregnet.", "¿Tuvieron buen tiempo? – No, llovió mucho."],
                 ],
-                "warn": "*der Urlaub* es singular: «las vacaciones» = *der Urlaub*. Por eso *Wie war der Urlaub?*, con *war*.",
-                "tip": "*Wie war's?* (contracción de *war es*) es el «¿qué tal estuvo?» de todos los días.",
+                "warn": "«Las vacaciones» son una sola cosa en alemán, *der Urlaub*. Por eso es *wie **war** der Urlaub?*, y no *waren*.",
                 "q": [
                     q("Completá: *Wie ___ die Reise?*", "war", ["war", "hatte", "warst"],
                       why="El viaje es el sujeto y *war* es de *er/sie/es*: *Wie war die Reise?* *warst* es de *du*."),

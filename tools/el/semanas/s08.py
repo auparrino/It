@@ -85,7 +85,7 @@ WEEK = {
             {
                 "h": "El segundo acento: η οικογένειά μου",
                 "r": "*Μου* se dice pegada a la palabra de adelante, y a veces la palabra queda muy larga. Entonces aparece un segundo acento al final: *το όνομα*, pero *το όνομ**ά** μου*.",
-                "p": ["Pasa cuando la fuerza cae en la tercera sílaba contando desde atrás: *ό-νο-μα*, *οι-κο-γέ-νει-α*. Si cae más cerca del final, como en *πατέρας*, no se agrega nada."],
+                "p": ["Pasa cuando la fuerza cae en la tercera sílaba contando desde atrás: *ό-νο-μα*, *οι-κο-γέ-νει-α*. Esa sílaba se llama **antepenúltima**. Si la fuerza cae más cerca del final, como en *πατέρας*, no se agrega nada."],
                 "table": {"head": ["Sola", "Con posesivo", "En castellano"], "rows": [
                     ["η οικογένεια", "η οικογένειά μου", "mi familia"],
                     ["το όνομα", "το όνομά σου", "tu nombre"],
@@ -137,7 +137,9 @@ WEEK = {
             },
             {
                 "h": "El plural de los masculinos",
-                "r": "Los masculinos en *-ος* hacen el plural en *-οι*: *ο φίλος → οι φίλοι*. Los que terminan en *-ας* y en *-ης* lo hacen en *-ες*: *ο πατέρας → οι πατέρες*, *ο χάρτης → οι χάρτες*. El acento se queda donde estaba.",
+                "r": "Los que terminan en *-ος* hacen el plural en *-οι*: *ο φίλος*, *οι φίλ**οι***. Los que terminan en *-ας* o en *-ης*, en *-ες*: *ο πατέρας*, *οι πατέρ**ες***; *ο χάρτης*, *οι χάρτ**ες***.",
+                "p": ["*Οι* se lee «i», así que *οι φίλοι* suena «i fíli». La *-ς* del final se perdió: en griego no es señal de plural.",
+                 "Unos pocos se alargan una sílaba, sobre todo los de la familia: *ο παππούς*, *οι παππούδες*; *ο μπαμπάς*, *οι μπαμπάδες*."],
                 "table": {"head": ["Singular", "Plural", "En castellano"], "rows": [
                     ["ο αδελφός", "οι αδελφοί", "los hermanos"],
                     ["ο σκύλος", "οι σκύλοι", "los perros"],
@@ -152,8 +154,7 @@ WEEK = {
                     ["Οι σκύλ*οι* είναι στον δρόμο.", "Los perros están en la calle."],
                     ["Οι άντρ*ες* δουλεύουν στο λιμάνι.", "Los hombres trabajan en el puerto."],
                 ],
-                "warn": "*-οι* se lee «i», no «oi»: *οι φίλοι* suena «i fíli». Y cuidado: *οι πατέρες* son solo los papás varones; «mis padres» (papá y mamá) es *οι γονείς μου*.",
-                "tip": "Unos pocos agregan una sílaba: *ο παππούς → οι παππούδες*, *ο μπαμπάς → οι μπαμπάδες*, *ο καφές → οι καφέδες*. Son masculinos con el acento en la última que no terminan en *-ος*.",
+                "warn": "En castellano la s es de varios. Acá es al revés: *φίλο**ς*** es uno solo.",
                 "q": [
                     q("¿Cuál es el plural de *ο σκύλος*?", "οι σκύλοι", ["οι σκύλοι", "οι σκύλες", "οι σκύλος"],
                       why="Los masculinos en *-ος* hacen el plural en *-οι*: *οι σκύλοι*."),
@@ -226,7 +227,9 @@ WEEK = {
             },
             {
                 "h": "La familia: οι γονείς, τα αδέλφια, τα παιδιά",
-                "r": "Para los grupos mixtos el griego tiene palabras propias: *οι γονείς* (los padres: papá y mamá), *τα αδέλφια* (los hermanos y las hermanas) y *τα παιδιά* (los hijos; los chicos). «Mi marido» y «mi mujer» son *ο άντρας μου* y *η γυναίκα μου*.",
+                "r": "«Mis padres», papá y mamá, es *οι γονείς μου*. «Mis hermanos», si hay varones y mujeres, *τα αδέλφια μου*. «Mis hijos», *τα παιδιά μου*.",
+                "p": ["Nosotros usamos el plural masculino para los grupos mezclados. El griego tiene una palabra aparte para cada uno.",
+                 "«Mi marido» es *ο άντρας μου*, y «mi mujer», *η γυναίκα μου*: palabra por palabra, «mi hombre» y «mi mujer»."],
                 "table": {"head": ["Él", "Ella", "Juntos"], "rows": [
                     ["ο πατέρας", "η μητέρα", "οι γονείς"],
                     ["ο αδελφός", "η αδελφή", "τα αδέλφια"],
@@ -240,8 +243,8 @@ WEEK = {
                     ["Η *γυναίκα* μου είναι από την Κρήτη.", "Mi mujer es de Creta."],
                     ["Έχεις *αδέλφια*; – Όχι, δεν έχω.", "¿Tenés hermanos? – No, no tengo."],
                 ],
-                "warn": "«Mis padres» no es «οι πατέρες μου» (eso serían varios papás) sino *οι γονείς μου*. Y «mis hermanos», si hay alguna mujer, es *τα αδέλφια μου*, neutro.",
-                "tip": "Después de *έχω*, los femeninos y los neutros en plural quedan igual: *έχω δύο αδελφές*, *έχω τρία παιδιά*. Los masculinos cambian, y eso es de la semana que viene. Por ahora, para decir cuántos hermanos tenés: *έχω δύο αδέλφια*.",
+                "warn": "*Οι πατέρες μου* existe, pero serían varios papás.",
+                "tip": "Para contar cuántos tenés: *έχω δύο αδέλφια*, *έχω τρία παιδιά*. Con mujeres, *τρεις*: *έχω τρεις αδελφές*.",
                 "more": [
                     "Con masculinos y femeninos, «tres» y «cuatro» son *τρεις* y *τέσσερις*; con neutros, *τρία* y *τέσσερα*: *τρεις αδελφές*, *τρία παιδιά*. «Uno» ya lo conocés: *ένας, μία, ένα*.",
                     "*Πόσα* (cuántos) es neutro plural: *Πόσα παιδιά έχετε;*, *Πόσα αδέλφια έχεις;*",
@@ -257,15 +260,15 @@ WEEK = {
             },
             {
                 "h": "La edad: Πόσων χρονών είσαι;",
-                "r": "Para preguntar la edad se usa una fórmula fija: *Πόσων χρονών είσαι;* (palabra por palabra, «¿de cuántos años sos?»). Se contesta con *είμαι* + el número + *χρονών*: *Είμαι τριάντα χρονών*. De usted: *Πόσων χρονών είστε;* De otra persona: *Πόσων χρονών είναι ο αδελφός σου;*",
+                "r": "«¿Cuántos años tenés?» es *πόσων χρονών είσαι;*, «¿de cuántos años sos?». Se contesta igual, con «soy»: ***είμαι** τριάντα **χρονών***.",
+                "p": ["Aprendé *πόσων χρονών* como una pieza. Lo único que cambia es el verbo: *πόσων χρονών **είναι** ο αδελφός σου;*, y de usted, *πόσων χρονών **είστε**;*"],
                 "ex": [
                     ["*Πόσων χρονών* είσαι; – Είμαι είκοσι πέντε *χρονών*.", "¿Cuántos años tenés? – Tengo veinticinco años."],
                     ["Η κόρη μου είναι δέκα *χρονών*.", "Mi hija tiene diez años."],
                     ["*Πόσων χρονών* είναι ο παππούς σου; – Είναι ογδόντα.", "¿Cuántos años tiene tu abuelo? – Tiene ochenta."],
                     ["Τα παιδιά είναι έξι και οκτώ *χρονών*.", "Los chicos tienen seis y ocho años."],
                 ],
-                "warn": "En castellano los años se «tienen»; en griego se **es** de tantos años. No digas «έχω τριάντα χρόνια»: *Είμαι τριάντα χρονών*.",
-                "tip": "Aprendela como un bloque: *πόσων χρονών* es «de cuántos años». *χρονών* sale de *ο χρόνος* (el año); cómo se arma esa forma se explica más adelante, y por ahora va siempre igual.",
+                "warn": "Nuestros años se tienen, y sale *έχω τριάντα*. En griego se es de tantos años.",
                 "more": ["Los números que terminan en 1, 3 y 4 cambian delante de *χρονών* (*είκοσι τριών χρονών*, veintitrés años). Todavía no hace falta: en los ejercicios de esta semana no aparecen."],
                 "q": [
                     q("¿Cómo le preguntás la edad a un amigo?", "Πόσων χρονών είσαι;", ["Πόσων χρονών είσαι;", "Πόσα χρόνια έχεις;", "Πόσο κάνεις;"],

@@ -58,7 +58,8 @@ WEEK = {
             },
             {
                 "h": "τσ y τζ",
-                "r": "*τσ* suena «ts», las dos juntas, como en «pizza»: *πίτσα* «pítsa». *τζ* es lo mismo con zumbido, «dz»: *τζατζίκι* «dzadzíki». El griego no tiene nuestra **ch**: las palabras de afuera que la traen se escriben con *τσ*.",
+                "r": "*Τσ* son dos letras que se dicen juntas, «ts», como en «pizza»: *πίτσα*. *Τζ* es lo mismo con zumbido, «dz»: *τζατζίκι*, «dzadzíki».",
+                "p": ["Nuestra «ch» no existe en griego. Las palabras de afuera que la traen se dicen con *τσ*: el «chau» italiano es *τσάο*, «tsáo»."],
                 "ex": [
                     ["*τσ*άι", "té: «tsái»"],
                     ["πί*τσ*α", "pizza: «pítsa»"],
@@ -66,8 +67,7 @@ WEEK = {
                     ["*τζ*α*τζ*ίκι", "tzatziki, la salsa de yogur y pepino: «dzadzíki»"],
                     ["*τζ*ιν", "jean: «dzin»"],
                 ],
-                "warn": "No hay sonido «ch»: «Chile» en griego es *Χιλή* «jilí», y el «chau» italiano sale *τσάο* «tsáo».",
-                "tip": "Ya tenías una con *τσ*: *έτσι κι έτσι* «étsi ki étsi» (más o menos), de la semana pasada.",
+                "warn": "«Chile» tampoco suena con «ch»: es *Χιλή*, «jilí».",
                 "q": [
                     q("¿Cómo se lee *τσάι* (té)?", "«tsái»", ["«tsái»", "«tái»", "«sái»"],
                       why="*τσ* son los dos sonidos juntos, t y s: «tsái»."),
@@ -165,7 +165,9 @@ WEEK = {
             },
             {
                 "h": "El verbo είμαι: ser y estar",
-                "r": "*είμαι* es **ser** y también **estar**: *Είμαι από την Αργεντινή* (soy de Argentina), *Είμαι εδώ* (estoy acá). Tiene cinco formas distintas, porque la de «él / ella» y la de «ellos» es la misma: *είναι*.",
+                "r": "«Ser» y «estar» son un solo verbo, *είμαι*: *είμαι από την Αργεντινή*, soy de Argentina; *είμαι εδώ*, estoy acá.",
+                "p": ["Una forma vale por dos: *είναι* es «él es», «ella es» y también «ellos son». Quién es lo dice el resto de la frase.",
+                 "Las de una sola persona se distinguen por la letra del medio: *εί**μ**αι*, yo; *εί**σ**αι*, vos; *εί**ν**αι*, él o ella."],
                 "table": {"head": ["Persona", "Forma", "Suena", "Castellano"], "rows": [
                     ["εγώ", "είμαι", "«íme»", "soy, estoy"],
                     ["εσύ", "είσαι", "«íse»", "sos, estás"],
@@ -181,8 +183,7 @@ WEEK = {
                     ["*Είμαστε* από την Αργεντινή.", "Somos de Argentina."],
                     ["*Είστε* εδώ;", "¿Están acá?"],
                 ],
-                "warn": "No busques dos verbos: el griego no separa «ser» de «estar». Y cuidado al leer el final: *είμαι* es «íme», con el *αι* que suena «e».",
-                "tip": "Todas empiezan igual, con *ει* acentuado, y las tres del singular terminan en *αι*: *είμαι, είσαι, είναι*. La *μ* es la de «yo» (*με*) y la *σ* la de «vos» (*εσύ*).",
+                "warn": "*Αι* suena «e», así que *είμαι* se lee «íme», no «ímai».",
                 "more": ["Delante de *μαμά* y *μπαμπάς* el griego pone el artículo: *η μαμά*, *ο μπαμπάς*. También lo pone delante de los nombres cuando habla de la persona (*ο Νίκος*, *η Μαρία*): lo vemos la semana que viene."],
                 "q": [
                     q("¿Cómo se dice «somos»?", "είμαστε", ["είμαστε", "είστε", "είμαι"],

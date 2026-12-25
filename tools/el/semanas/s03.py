@@ -30,7 +30,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Tres géneros, tres artículos",
-                "r": "El griego tiene **tres** géneros: masculino, femenino y **neutro**. Cada uno tiene su artículo: *ο* (masculino), *η* (femenino), *το* (neutro). El neutro no es «el de las cosas»: es un tercer cajón, y hay cosas en los tres. Por eso cada palabra se aprende **con su artículo**.",
+                "r": "Nosotros tenemos «el» y «la». El griego tiene tres: *ο* (masculino), *η* (femenino) y *το* (neutro, ni uno ni otro). *Ο δρόμος*, la calle; *η πόρτα*, la puerta; *το σπίτι*, la casa.",
+                "p": ["El neutro no es «el de las cosas». Hay cosas en los tres grupos, y hay personas en el neutro: un chico es *το παιδί*.",
+                 "Por eso cada palabra se aprende con su artículo, como si fueran una sola."],
                 "table": {"head": ["Género", "Artículo", "Suena", "Ejemplo"], "rows": [
                     ["masculino", "ο", "«o»", "ο άντρας «o ándras», el hombre"],
                     ["femenino", "η", "«i»", "η γυναίκα «i yinéka», la mujer"],
@@ -42,8 +44,7 @@ WEEK = {
                     ["*το* σπίτι", "la casa: «to spíti»"],
                     ["*το* παιδί", "el chico, la chica, el nene: «to pedí»"],
                 ],
-                "warn": "*το παιδί* es neutro aunque hable de una persona, y *το σπίτι* es neutro aunque «casa» sea femenino. El género es de la **palabra**, no de la cosa.",
-                "tip": "El artículo *η* suena «i»: al oído, *η πόρτα* es «i pórta». No lo tomes por nuestra «y».",
+                "warn": "*Η* suena «i», y al oído parece nuestra «y». *Η πόρτα* no es «y puerta», es «la puerta».",
                 "q": [
                     q("¿Cuántos géneros tiene el griego?", "tres", ["tres", "dos", "cuatro"],
                       why="Masculino, femenino y neutro: *ο, η, το*. El tercero es el que el castellano no tiene."),
@@ -86,7 +87,8 @@ WEEK = {
             },
             {
                 "h": "El género no es el del castellano",
-                "r": "No traduzcas el género: muchas palabras cambian de cajón. Varias de las más comunes de la casa son **neutras** en griego y femeninas en castellano.",
+                "r": "Traducir el género casi nunca sirve. «La casa», «la mesa» y «la isla» son neutras: *το σπίτι*, *το τραπέζι*, *το νησί*. Y «el mar» es femenino: *η θάλασσα*.",
+                "p": ["Mirá el final de la palabra griega. Con *-ι* o con *-ο* va *το*; con *-α*, casi siempre *η*."],
                 "table": {"head": ["Griego", "Género", "Castellano"], "rows": [
                     ["το σπίτι «spíti»", "neutro", "la casa"],
                     ["το παράθυρο «paráthiro»", "neutro", "la ventana"],
@@ -105,8 +107,8 @@ WEEK = {
                     ["*το* κινητό", "el celular: «to kinitó»"],
                     ["*το* βιβλίο", "el libro: «to vivlío»"],
                 ],
-                "warn": "El error típico es arrastrar el género del castellano: *η σπίτι*, *η νησί*, *ο θάλασσα*. Mirá la terminación: *-ι* pide *το*; *-α* pide *η*.",
-                "tip": "Anotá siempre la palabra con su artículo: no «σπίτι = casa», sino «το σπίτι = la casa».",
+                "warn": "Decir *η σπίτι*, porque en castellano es «la casa», es el error más común de esta semana.",
+                "tip": "Anotá *το σπίτι*, la casa, y no *σπίτι* solo.",
                 "q": [
                     q("¿Cómo se dice «la isla»?", "το νησί", ["το νησί", "η νησί", "ο νησί"],
                       why="*νησί* termina en *-ι*: es neutra, aunque digamos «la isla»."),
@@ -118,7 +120,8 @@ WEEK = {
             },
             {
                 "h": "Un, una: ένας, μία, ένα",
-                "r": "El artículo indefinido también tiene tres formas: *ένας* (masculino), *μία* (femenino), *ένα* (neutro). Son, además, el número «uno». *μία* se dice muchas veces de corrido, *μια* «mia», sin acento: valen las dos.",
+                "r": "«Un» y «una» también son tres: ***ένας** δρόμος* con los de *ο*, ***μία** πόρτα* con los de *η*, ***ένα** σπίτι* con los de *το*.",
+                "p": ["Son las mismas palabras que el número uno. *Μία* dicha rápido se vuelve *μια*, sin acento, y es exactamente lo mismo."],
                 "table": {"head": ["Género", "El / la", "Un / una", "Ejemplo"], "rows": [
                     ["masculino", "ο", "ένας «énas»", "ένας δρόμος, una calle"],
                     ["femenino", "η", "μία «mía»", "μία πόρτα, una puerta"],
@@ -131,8 +134,8 @@ WEEK = {
                     ["Είναι *ένα* νησί.", "Es una isla."],
                     ["Η Ελένη είναι *μια* φίλη.", "Eleni es una amiga."],
                 ],
-                "warn": "«una casa» no es *μία σπίτι*: *σπίτι* es neutro, así que va *ένα σπίτι*. El indefinido sigue el género griego, igual que *ο, η, το*.",
-                "tip": "*ένας* termina en *-ς*, como las palabras masculinas: *ένας δρόμος, ένας χάρτης, ένας φίλος*.",
+                "warn": "«Una casa» tienta con *μία*. Es *ένα σπίτι*, porque manda *το*, y no nuestro «una».",
+                "tip": "*Ένας* termina en *-ς*, igual que las palabras que acompaña: *ένας δρόμος*, *ένας φίλος*.",
                 "more": ["Después de *είναι*, cuando decís qué es algo, el griego muchas veces se saltea el indefinido: *Είναι βιβλίο* o *Είναι ένα βιβλίο*. Valen las dos."],
                 "q": [
                     q("¿Cómo se dice «una casa»?", "ένα σπίτι", ["ένα σπίτι", "μία σπίτι", "ένας σπίτι"],
@@ -232,7 +235,9 @@ WEEK = {
             },
             {
                 "h": "Dónde va el adjetivo",
-                "r": "Pegado al sustantivo, el adjetivo va **adelante**, entre el artículo y el sustantivo: *το μεγάλο σπίτι*, *ένα μικρό νησί*. Al revés que en castellano («la casa grande»). Y los tres concuerdan: artículo, adjetivo y sustantivo, del mismo género.",
+                "r": "El adjetivo va **antes** de la cosa: *το **μεγάλο** σπίτι*, «la grande casa»; *ένα **μικρό** νησί*, una isla chica.",
+                "p": ["Los tres hacen juego: si la cosa es de *το*, el adjetivo termina en *-ο*; si es de *η*, en *-η*; si es de *ο*, en *-ος*.",
+                 "«Muy» es *πολύ*, y no cambia: *ένα **πολύ** ωραίο νησί*."],
                 "ex": [
                     ["το *μεγάλο* σπίτι", "la casa grande"],
                     ["ένα *μικρό* νησί", "una isla chica"],
@@ -240,8 +245,7 @@ WEEK = {
                     ["ο *ωραίος* δρόμος", "la calle linda"],
                     ["Η Κρήτη είναι ένα *μεγάλο* νησί.", "Creta es una isla grande."],
                 ],
-                "warn": "No traduzcas el orden: «una isla chica» se dice *ένα μικρό νησί*, con el adjetivo adelante.",
-                "tip": "Con *πολύ* (muy) delante: *ένα πολύ ωραίο νησί*, *Το σπίτι είναι πολύ μεγάλο*. Acá *πολύ* no cambia.",
+                "warn": "Nosotros lo ponemos atrás, y por eso sale *ένα νησί μικρό*. Con «es» sí queda atrás, como en castellano: *το νησί είναι μικρό*.",
                 "q": [
                     q("¿Cómo se dice «una casa grande»?", "ένα μεγάλο σπίτι", ["ένα μεγάλο σπίτι", "μία μεγάλη σπίτι", "ένας μεγάλος σπίτι"],
                       why="*σπίτι* es neutro, aunque «casa» sea femenina: *ένα* y *μεγάλο*, los dos en neutro."),
@@ -251,7 +255,8 @@ WEEK = {
             },
             {
                 "h": "Preguntar por las cosas: τι y ή",
-                "r": "*τι* es «qué»: *Τι είναι αυτό;* No cambia nunca y va sin acento. *ή*, con acento, es «o»: *Είναι μεγάλο ή μικρό;* El acento es lo único que lo separa del artículo *η*.",
+                "r": "«¿Qué es esto?» es ***τι** είναι αυτό;* Y para dar a elegir se usa *ή*, «o»: *είναι μεγάλο **ή** μικρό;*, ¿es grande o chico?",
+                "p": ["*Τι* no cambia nunca y va sin acento. Es el mismo de *τι κάνεις;*"],
                 "ex": [
                     ["– *Τι* είναι αυτό; – Είναι ένας χάρτης.", "– ¿Qué es esto? – Es un mapa.: «ti íne aftó»"],
                     ["Είναι βιβλίο *ή* κινητό;", "¿Es un libro o un celular?"],
@@ -259,8 +264,7 @@ WEEK = {
                     ["Το σπίτι είναι μεγάλο *ή* μικρό;", "¿La casa es grande o chica?"],
                     ["Πού είναι το κλειδί; – Εδώ.", "¿Dónde está la llave? – Acá."],
                 ],
-                "warn": "*η πόρτα* (la puerta) y *ή πόρτα* (o puerta) suenan igual, «i»: al escribir, el acento de *ή* no es un detalle.",
-                "tip": "Ya conocías *τι* de *Τι κάνεις;*: palabra por palabra, «¿qué hacés?».",
+                "warn": "*Ή*, «o», y *η*, «la», suenan igual. Por escrito los separa el acento, así que ese no te lo olvides.",
                 "q": [
                     q("¿Qué significa *ή*, con acento?", "o", ["o", "la", "y"],
                       why="*Ή*, con acento, es «o». Sin acento, *η* es el artículo «la»."),

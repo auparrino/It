@@ -62,7 +62,8 @@ WEEK = {
                 "h": "Αγοράζω, αγοράσω: las dos formas de cada verbo",
                 "r": "Cada verbo griego tiene dos formas. *Αγοράζω* es comprar como algo que dura o que se repite. *Αγοράσω* es comprar una vez, y listo. Después de *να* va casi siempre la segunda: *θέλω να αγοράσω ψωμί*, quiero comprar pan.",
                 "p": ["Nosotros hacemos esa diferencia solo en el pasado, con «compraba» y «compré». El griego la hace también cuando querés o tenés que hacer algo.",
-                 "Pensá si es una vez o una costumbre. Una vez, la forma nueva. Con «todos los días» o «siempre», la de antes."],
+                 "Pensá si es una vez o una costumbre. Una vez, la forma nueva. Con «todos los días» o «siempre», la de antes.",
+                 "Cada una tiene un nombre, que vas a ver en los ejercicios. La de antes, *αγοράζω*, es el **tema del presente**. La nueva, *αγοράσω*, es el **tema del aoristo**."],
                 "table": {"head": ["", "Tema del presente", "Tema del aoristo"], "rows": [
                     ["cómo muestra la acción", "dura o se repite", "entera, una vez"],
                     ["comprar", "αγοράζω", "αγοράσω"],
@@ -143,7 +144,9 @@ WEEK = {
             },
             {
                 "h": "-ήσω, μείνω y los que no cambian",
-                "r": "Los verbos en *-άω* de la semana 7 cambian *-άω* por **-ήσω**: *μιλάω → μιλήσω*, *ρωτάω → ρωτήσω*, *βοηθάω → βοηθήσω*, *ξυπνάω → ξυπνήσω*. Otros cambian por dentro: *μένω → μείνω*. Y algunos tienen un solo tema para todo: *κάνω, έχω, ξέρω, περιμένω* y *είμαι* quedan igual después de *να*.",
+                "r": "Los verbos en *-άω* hacen la forma nueva en *-ήσω*: *μιλάω*, *να μιλ**ήσω***; *ρωτάω*, *να ρωτ**ήσω***; *βοηθάω* (ayudar), *να βοηθ**ήσω***.",
+                "p": ["*Μένω* cambia por adentro: *να **μείνω***, quedarme. Suena casi igual, y al escribir se ve.",
+                 "Y algunos no cambian nada: *να κάνω*, *να έχω*, *να ξέρω*, *να περιμένω* y *να είμαι*."],
                 "table": {"head": ["Presente", "Tema del aoristo", "Ejemplo"], "rows": [
                     ["μιλάω", "μιλήσω", "Θέλω να μιλήσω με τη Μαρία."],
                     ["ρωτάω", "ρωτήσω", "Θέλω να ρωτήσω κάτι."],
@@ -158,8 +161,8 @@ WEEK = {
                     ["Θέλουμε να *μείνουμε* στην Κρήτη.", "Queremos quedarnos en Creta."],
                     ["Θέλω να *έχω* έναν σκύλο.", "Quiero tener un perro."],
                 ],
-                "warn": "Dos verbos en *-άω* se escapan de la regla: *πεινάω* y *διψάω* hacen *-άσω*. Y los verbos en *-μαι* de la semana pasada arman este tema de otra manera, que se ve más adelante: por ahora, de ellos, solo *έρχομαι*.",
-                "tip": "*Μένω* y *μείνω* suenan casi igual; la diferencia se ve al escribir: *ε* contra *ει*. *Μένω* es «vivo» y también «me quedo».",
+                "warn": "*Περιμένω* parece de la familia de *μένω*, pero no lo sigue: es *να περιμένω*, igual que siempre.",
+                "tip": "*Πεινάω* y *διψάω* hacen *-άσω*. Son los dos que se escapan.",
                 "q": [
                     q("¿Cuál es el tema del aoristo de *μιλάω*?", "μιλήσω", ["μιλήσω", "μιλάω", "μιλάει"],
                       why="Los en *-άω* hacen *-ήσω*: *μιλάω, να μιλήσω*. *Μιλάω* es el tema del presente."),
@@ -206,7 +209,9 @@ WEEK = {
             },
             {
                 "h": "μπορώ να: poder",
-                "r": "*Μπορώ* es «puedo». Lleva el acento en la terminación y se conjuga un poco distinto de *θέλω*; después va *να* + verbo, igual. Con *Μπορείς να…;* y *Μπορείτε να…;* pedís un favor; con *Μπορώ να…;* pedís permiso.",
+                "r": "«Puedo» es *μπορώ*, y después va *να* y el otro verbo: ***μπορώ να** έρθω αύριο*, puedo venir mañana.",
+                "p": ["Sirve para pedir un favor, ***μπορείς να** ανοίξεις την πόρτα;*, ¿podés abrir la puerta?, y para pedir permiso, ***μπορώ να** κλείσω το παράθυρο;*",
+                 "Los finales llevan siempre la fuerza: *μπορώ, μπορείς, μπορεί*, y en plural *μπορούμε, μπορείτε, μπορούν*."],
                 "table": {"head": ["Persona", "μπορώ", "Ejemplo"], "rows": [
                     ["εγώ", "μπορώ", "Μπορώ να έρθω."],
                     ["εσύ", "μπορείς", "Μπορείς να ανοίξεις την πόρτα;"],
@@ -221,8 +226,7 @@ WEEK = {
                     ["*Μπορώ* να κλείσω το παράθυρο;", "¿Puedo cerrar la ventana?"],
                     ["*Μπορούμε* να πάμε μαζί.", "Podemos ir juntos."],
                 ],
-                "warn": "No lo conjugues como *θέλω*: el acento va siempre al final (*μπορώ, μπορείς, μπορεί*), y «nosotros» y «ellos» llevan *ου*: *μπορούμε, μπορούν*.",
-                "tip": "*Δεν μπορώ* solo ya es una respuesta completa: «no puedo».",
+                "warn": "Nosotros decimos «puedo venir», y el segundo verbo no cambia. En griego los dos dicen quién: *μπορ**είς** να έρθ**εις***.",
                 "q": [
                     q("¿Cómo se dice «podemos»?", "μπορούμε", ["μπορούμε", "μπορείτε", "μπορούν"],
                       why="«Nosotros» es *-ούμε*, con la fuerza en la *ού*: *μπορούμε*."),
@@ -232,7 +236,8 @@ WEEK = {
             },
             {
                 "h": "πρέπει να: tener que",
-                "r": "*Πρέπει* es «hay que, tener que», y **no cambia nunca**: es siempre *πρέπει*. La persona la marca solo el verbo que viene después de *να*: *πρέπει να πάω* (tengo que ir), *πρέπει να πας* (tenés que ir).",
+                "r": "«Tengo que» es *πρέπει να*, y *πρέπει* no cambia nunca. Quién tiene que hacerlo lo dice el otro verbo: *πρέπει να **πάω***, tengo que ir; *πρέπει να **πας***, tenés que ir.",
+                "p": ["Se parece a nuestro «hace falta que»: hace falta que yo vaya, hace falta que vayas."],
                 "table": {"head": ["Persona", "πρέπει να πληρώσω", "Castellano"], "rows": [
                     ["εγώ", "πρέπει να πληρώσω", "tengo que pagar"],
                     ["εσύ", "πρέπει να πληρώσεις", "tenés que pagar"],
@@ -247,8 +252,7 @@ WEEK = {
                     ["*Πρέπει να περιμένουμε* τον Γιάννη.", "Tenemos que esperar a Yanis."],
                     ["Δεν *πρέπει να πιεις* πολύ καφέ.", "No tenés que tomar mucho café."],
                 ],
-                "warn": "«Tengo que» no se conjuga: no existen *πρέπω* ni *πρέπεις*. Siempre *πρέπει*, y la persona va en el otro verbo.",
-                "tip": "Funciona como nuestro «hay que», pero diciendo quién: «hay que que-yo-pague».",
+                "warn": "*Πρέπω* y *πρέπεις* no existen, aunque digamos «tengo» y «tenés».",
                 "q": [
                     q("¿Cómo se dice «tenés que ir»?", "πρέπει να πας", ["πρέπει να πας", "πρέπει πας", "πρέπει να πάω"],
                       why="*πρέπει* no cambia nunca; «vos» lo dice el segundo verbo, *πας*."),
@@ -258,7 +262,9 @@ WEEK = {
             },
             {
                 "h": "να μην, e invitar",
-                "r": "Dentro de la parte con *να*, «no» no es *δεν* sino **μην**: *Να μην ανοίξεις την πόρτα!* (¡No abras la puerta!). Si lo que negás es el primer verbo, sigue siendo *δεν*: *Δεν θέλω να πάω*. Para invitar: *Θέλεις να…;* con el segundo verbo en «nosotros»: *Θέλεις να φάμε μαζί;*",
+                "r": "Después de *να*, «no» se dice *μην*: *μπορείς να **μην** έρθεις*, podés no venir. También sirve para prohibir: *να μην ανοίξεις την πόρτα!*, ¡no abras la puerta!",
+                "p": ["Fijate qué estás negando. Si es «quiero», va *δεν* adelante, como siempre: ***δεν** θέλω να πάω*. Si es lo que viene después de *να*, va *μην*.",
+                 "Para invitar, *θέλεις να…;* y el otro verbo en «nosotros»: *θέλεις να **φάμε** μαζί;*, ¿querés que comamos juntos?"],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Θέλεις να πιούμε έναν καφέ;", "¿Querés que tomemos un café?"],
                     ["Θέλεις να δούμε μια ταινία;", "¿Querés que veamos una película?"],
@@ -274,8 +280,8 @@ WEEK = {
                     ["*Γιατί* δεν έρχεσαι; – *Γιατί* πρέπει να διαβάσω.", "¿Por qué no venís? – Porque tengo que estudiar."],
                     ["Θέλεις να έρθεις *μαζί μας*;", "¿Querés venir con nosotros?"],
                 ],
-                "warn": "*Να δεν* no existe: después de *να*, siempre *μην*. Y *τίποτα* (nada) pide *δεν*, igual que *ποτέ*: *Δεν θέλω τίποτα*.",
-                "tip": "*Γιατί* es la pregunta y la respuesta: «¿por qué?» y «porque». *Μαζί* es «juntos»; con *μου, σου, μας* es «conmigo, con vos, con nosotros»: *μαζί μου, μαζί σου, μαζί μας*.",
+                "warn": "*Να δεν* no existe.",
+                "tip": "*Γιατί* es «¿por qué?» y también «porque». Y *μαζί μου* es «conmigo»; *μαζί σου*, «con vos».",
                 "more": [
                     "Delante de algunas consonantes *μην* pierde la *ν* (*να μη φας*). Si escribís siempre *μην*, está bien.",
                     "En una pregunta, *τίποτα* quiere decir «algo»: *Θέλεις τίποτα;* (¿Querés algo?).",

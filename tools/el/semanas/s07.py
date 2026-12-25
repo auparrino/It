@@ -32,7 +32,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Del 11 al 19",
-                "r": "*έντεκα* (11) y *δώδεκα* (12) son especiales. Del 13 al 19 es *δέκα* más la unidad, **todo junto** y con un solo acento, el de la unidad: *δεκατρία, δεκατέσσερα, δεκαπέντε*…",
+                "r": "Del 13 al 19 se dice «diez» y el número, todo pegado: *δεκατρία*, trece; *δεκαπέντε*, quince. Es como nuestro «dieciséis».",
+                "p": ["Solo hay dos distintos, *έντεκα* (11) y *δώδεκα* (12). Se aprenden solos.",
+                 "La fuerza va donde la tiene el número chico: *πέντε*, *δεκαπέντε*."],
                 "table": {"head": ["Número", "Griego", "Cómo se arma"], "rows": [
                     ["11", "έντεκα", "ένα + δέκα, cambiado"],
                     ["12", "δώδεκα", "δύο + δέκα, cambiado"],
@@ -50,8 +52,7 @@ WEEK = {
                     ["Ο λογαριασμός είναι *δεκαπέντε* ευρώ.", "La cuenta es de quince euros."],
                     ["Το κρασί κάνει *δεκαοκτώ* ευρώ.", "El vino sale dieciocho euros."],
                 ],
-                "warn": "En *έντεκα* y *δώδεκα* el diez va **al final**; desde el 13 va **adelante**. Y la palabra lleva un solo acento, el de la unidad: *δεκαπέντε*, no «δέκα πέντε».",
-                "tip": "*επτά, οκτώ, εννέα* tienen una forma más de calle: *εφτά, οχτώ, εννιά*. Acá también: *δεκαεφτά, δεκαοχτώ, δεκαεννιά*. Valen las dos.",
+                "warn": "En *δώδεκα* se oye *δέκα* al final, y es 12. Desde el 13, *δέκα* pasa adelante.",
                 "q": [
                     q("¿Cómo se dice 15?", "δεκαπέντε", ["δεκαπέντε", "πέντε", "πενήντα"],
                       why="Primero el diez y después la unidad, todo junto: *δεκαπέντε*; *πενήντα* es 50."),
@@ -63,7 +64,9 @@ WEEK = {
             },
             {
                 "h": "Las decenas y el cien",
-                "r": "Las decenas terminan casi todas en *-ντα*: *τριάντα, σαράντα, πενήντα*… Solo *είκοσι* (20) es distinta. Para seguir contando, la decena y la unidad van **separadas y sin «y»**: *είκοσι ένα* (21), *τριάντα πέντε* (35). Cien es *εκατό*.",
+                "r": "Las decenas terminan en *-ντα*: *τριάντα* (30), *σαράντα* (40), *πενήντα* (50). La única distinta es *είκοσι* (20). Cien es *εκατό*.",
+                "p": ["Para el resto se pone la decena y el número al lado, separados: *είκοσι ένα*, 21; *τριάντα πέντε*, 35.",
+                 "Muchas se parecen a su número: *τρία* y *τριάντα*, *πέντε* y *πενήντα*, *έξι* y *εξήντα*."],
                 "table": {"head": ["Número", "Griego", "Ejemplo"], "rows": [
                     ["20", "είκοσι", "είκοσι δύο (22)"],
                     ["30", "τριάντα", "τριάντα ένα (31)"],
@@ -81,8 +84,7 @@ WEEK = {
                     ["Το ξενοδοχείο κάνει *εξήντα πέντε* ευρώ.", "El hotel sale sesenta y cinco euros."],
                     ["*εκατό* ευρώ", "cien euros"],
                 ],
-                "warn": "Nada de «y» entre la decena y la unidad: «τριάντα και πέντε» no se dice. Y ojo con los parecidos: *εξήντα* es 60 y *εβδομήντα* es 70; *πέντε* es 5 y *πενήντα* es 50.",
-                "tip": "Varias decenas se parecen a su unidad: *τρία → τριάντα*, *πέντε → πενήντα*, *έξι → εξήντα*, *εννέα → ενενήντα*. *σαράντα* (40) y *ογδόντα* (80) hay que aprenderlas aparte.",
+                "warn": "Nosotros decimos «treinta **y** cinco», y sale *τριάντα και πέντε*. En griego no lleva «y».",
                 "more": ["Delante de un sustantivo masculino o femenino, el 1, el 3 y el 4 cambian también adentro de un número: *είκοσι μία*, *είκοσι τρεις*. Con *ευρώ*, que es neutro, quedan como los aprendiste: *είκοσι ένα ευρώ*."],
                 "q": [
                     q("¿Cómo se dice 21?", "είκοσι ένα", ["είκοσι ένα", "είκοσι και ένα", "ένα είκοσι"],
@@ -95,7 +97,9 @@ WEEK = {
             },
             {
                 "h": "Τι ώρα είναι; – La hora en punto",
-                "r": "Se pregunta *Τι ώρα είναι;* y se contesta *Είναι* + el número, sin artículo. Como *η ώρα* es femenina, el 1, el 3 y el 4 van **en femenino**: *μία, τρεις, τέσσερις*. Los demás números no cambian. «En punto» es *ακριβώς*.",
+                "r": "Se pregunta *τι ώρα είναι;* y se contesta con *είναι* y el número, sin artículo: *είναι δέκα*, son las diez. «En punto» es *ακριβώς*.",
+                "p": ["*Η ώρα* es femenina, y tres números lo notan: *μία* (la una), *τρεις* (las tres) y *τέσσερις* (las cuatro). Los demás son los de siempre.",
+                 "Podés agregar *η ώρα* al final para que quede claro que hablás de la hora: *είναι πέντε η ώρα*."],
                 "table": {"head": ["Hora", "Griego"], "rows": [
                     ["1:00", "Είναι μία."],
                     ["2:00", "Είναι δύο."],
@@ -111,8 +115,7 @@ WEEK = {
                     ["Είναι *τέσσερις* το απόγευμα.", "Son las cuatro de la tarde."],
                     ["Είναι *δέκα η ώρα*.", "Son las diez."],
                 ],
-                "warn": "El castellano dice «**son las** tres»; el griego, siempre *είναι* y sin artículo: *Είναι τρεις*. Y no uses el número de contar: «Είναι τρία» está mal para la hora.",
-                "tip": "Si querés, agregás *η ώρα* atrás: *Είναι πέντε η ώρα*. Sirve para que quede claro que hablás de la hora.",
+                "warn": "Al contar decís *τρία*, y por eso sale *είναι τρία*. Para la hora es *είναι **τρεις***.",
                 "more": ["En la calle se cuenta de 1 a 12 y se aclara con la parte del día: *οκτώ το πρωί*, *οκτώ το βράδυ*. En los horarios escritos (barcos, colectivos) van las 24 horas."],
                 "q": [
                     q("¿Cómo se dice «son las tres»?", "Είναι τρεις.", ["Είναι τρεις.", "Είναι τρία.", "Είναι οι τρεις."],
@@ -125,7 +128,9 @@ WEEK = {
             },
             {
                 "h": "Y media, y cuarto, menos cuarto",
-                "r": "Primero la hora y después los minutos, como en castellano. *και* suma y *παρά* resta. La media es *μισή* y el cuarto, *τέταρτο*. Los minutos van con el número de contar: *και πέντε, και δέκα, και είκοσι*.",
+                "r": "Va en el mismo orden que en castellano. «Y» es *και* y «menos» es *παρά*: *δύο **και μισή***, las dos y media; *εννέα **παρά τέταρτο***, las nueve menos cuarto.",
+                "p": ["*Μισή* es la media y *τέταρτο*, el cuarto. Para los minutos se usa el número de contar: *πέντε **και δέκα***, las cinco y diez.",
+                 "Hasta la media sumás, y después restás de la hora que viene: 7:40 es *οκτώ παρά είκοσι*."],
                 "table": {"head": ["Hora", "Griego", "Palabra por palabra"], "rows": [
                     ["5:10", "πέντε και δέκα", "cinco y diez"],
                     ["5:15", "πέντε και τέταρτο", "cinco y cuarto"],
@@ -140,8 +145,7 @@ WEEK = {
                     ["Είναι εννέα *παρά τέταρτο*.", "Son las nueve menos cuarto."],
                     ["Είναι μία *παρά είκοσι*.", "Es la una menos veinte."],
                 ],
-                "warn": "*παρά* es «menos», no «para»: *έξι παρά τέταρτο* son las seis **menos** cuarto (5:45). Y es *μισή*, con *η* final, porque acompaña a *η ώρα*.",
-                "tip": "Hasta la media se suma con *και*; pasada la media, se resta de la hora que viene con *παρά*: 7:40 es *οκτώ παρά είκοσι*.",
+                "warn": "*Παρά* se parece a nuestro «para», y es «menos». *Έξι παρά τέταρτο* son las 5:45.",
                 "more": ["Vas a oír también la media pegada a la hora: *δυόμισι* (2:30), *τρεισήμισι* (3:30). Con *δύο και μισή* te entienden siempre."],
                 "q": [
                     q("¿Qué hora es *τρεις και μισή*?", "3:30", ["3:30", "2:30", "3:15"],
@@ -239,7 +243,9 @@ WEEK = {
             },
             {
                 "h": "Los verbos en -άω: μιλάω",
-                "r": "Hasta acá los verbos terminaban en *-ω* sin acento (*μένω, δουλεύω*): son el tipo A. Los del tipo B terminan en **-άω**, con el acento en la terminación, y tienen sus propias terminaciones: *-άω, -άς, -άει, -άμε, -άτε, -άνε*. El acento no se mueve nunca de la *ά*.",
+                "r": "Hay un segundo grupo de verbos, los que terminan en *-άω*. «Hablar» es *μιλάω*, y se parece mucho al nuestro: *μιλ**άς***, hablás; *μιλ**άμε***, hablamos.",
+                "p": ["Los finales son *-άω, -άς, -άει, -άμε, -άτε, -άνε*. La fuerza está siempre en la *ά*.",
+                 "Son los mismos de *πάω*, que ya sabés: *πας, μιλάς*; *πάμε, μιλάμε*."],
                 "table": {"head": ["Persona", "μιλάω (hablar)", "μένω (para comparar)"], "rows": [
                     ["εγώ", "μιλάω", "μένω"],
                     ["εσύ", "μιλάς", "μένεις"],
@@ -254,8 +260,7 @@ WEEK = {
                     ["Η Μαρία *μιλάει* πολύ καλά αγγλικά.", "María habla muy bien inglés."],
                     ["Δεν *μιλάμε* ελληνικά στο σπίτι.", "No hablamos griego en casa."],
                 ],
-                "warn": "No les pongas las terminaciones de *μένω*: «μιλάεις», «μιλάουμε» y «μιλάετε» no existen. Es *μιλάς, μιλάμε, μιλάτε*: más cortas.",
-                "tip": "Se parece al castellano: «hablás, hablamos» → *μιλάς, μιλάμε*. Y es el mismo molde de *πάω, πας, πάει, πάμε, πάτε, πάνε*, que ya sabés.",
+                "warn": "No les pongas los de *μένω*. *Μιλάεις* y *μιλάουμε* no existen.",
                 "more": ["Hay formas más cortas que vas a leer seguido: *μιλώ* (igual a *μιλάω*), *μιλά* (igual a *μιλάει*), *μιλούν* (igual a *μιλάνε*). Son las mismas personas; vos usá las de la tabla."],
                 "q": [
                     q("Completá: *Εσύ ___ ελληνικά;*", "μιλάς", ["μιλάς", "μιλάω", "μιλάει"],
@@ -268,7 +273,9 @@ WEEK = {
             },
             {
                 "h": "ξυπνάω, ρωτάω, περπατάω, αγαπάω, πεινάω, διψάω",
-                "r": "Todos van como *μιλάω*: *ξυπνάω* (despertarse), *ρωτάω* (preguntar), *περπατάω* (caminar), *αγαπάω* (querer, amar). Y dos que en castellano no son verbos: *πεινάω* es «tener hambre» y *διψάω*, «tener sed», en una sola palabra.",
+                "r": "Estos seis van como *μιλάω*. Dos dicen en una palabra lo que nosotros decimos en dos: *πεινάω* es «tengo hambre» y *διψάω*, «tengo sed».",
+                "p": ["Los otros son *ξυπνάω* (me despierto), *ρωτάω* (pregunto), *περπατάω* (camino) y *αγαπάω* (quiero, amo).",
+                 "Con *ρωτάω*, la persona va sin «a»: *ρωτάω **τον Νίκο***, le pregunto a Nikos."],
                 "table": {"head": ["Verbo", "Significa", "Ejemplo"], "rows": [
                     ["ξυπνάω", "despertarse", "Ξυπνάω στις επτά."],
                     ["ρωτάω", "preguntar", "Ρωτάω τον κύριο."],
@@ -284,8 +291,7 @@ WEEK = {
                     ["Ο Πέτρος *αγαπάει* την Ελένη.", "Petros quiere a Eleni."],
                     ["*Ρωτάω* πού είναι ο σταθμός.", "Pregunto dónde queda la estación."],
                 ],
-                "warn": "No traduzcas «tengo hambre» con *έχω*: se dice *πεινάω*, y «tengo sed», *διψάω*. Y *ξυπνάω* no lleva «me»: *Ξυπνάω στις επτά*, me despierto a las siete.",
-                "tip": "La persona a la que le preguntás va en acusativo, directa: *Ρωτάω τον Νίκο*, «le pregunto a Nikos». Lo mismo con *αγαπάω*: *Αγαπάω την Ελλάδα*.",
+                "warn": "El hambre no se tiene: nada de *έχω*. Y *ξυπνάω* no lleva «me»: *ξυπνάω στις επτά*, me despierto a las siete.",
                 "q": [
                     q("¿Cómo se dice «tengo hambre»?", "Πεινάω.", ["Πεινάω.", "Έχω πεινάω.", "Διψάω."],
                       why="El hambre es un verbo: *πεινάω*. No se «tiene», así que *έχω* sobra. *Διψάω* es tengo sed."),

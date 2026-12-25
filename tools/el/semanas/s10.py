@@ -107,7 +107,9 @@ WEEK = {
             },
             {
                 "h": "El otro grupo: -άμαι",
-                "r": "Tres verbos muy usados terminan en **-άμαι**, con la *α* acentuada: *κοιμάμαι* (duermo), *θυμάμαι* (me acuerdo, recuerdo) y *φοβάμαι* (tengo miedo). Se parecen a los otros, pero con *α* en el singular y *ου* en «ellos».",
+                "r": "Tres verbos muy usados terminan en *-άμαι*: *κοιμάμαι*, duermo; *θυμάμαι*, me acuerdo; *φοβάμαι*, tengo miedo. *Θυμ**άσαι** τον Νίκο;*, ¿te acordás de Nikos?",
+                "p": ["Van casi igual que *σηκώνομαι*, con una *α* en el medio: *κοιμ**άμαι**, κοιμ**άσαι**, κοιμ**άται***.",
+                 "«Nosotros» es igual en los dos grupos, *κοιμ**όμαστε***. El que cambia es «ellos», *κοιμ**ούνται***."],
                 "table": {"head": ["Persona", "κοιμάμαι", "θυμάμαι", "φοβάμαι"], "rows": [
                     ["εγώ", "κοιμάμαι", "θυμάμαι", "φοβάμαι"],
                     ["εσύ", "κοιμάσαι", "θυμάσαι", "φοβάσαι"],
@@ -122,8 +124,7 @@ WEEK = {
                     ["Το παιδί *φοβάται* τον σκύλο.", "El nene le tiene miedo al perro."],
                     ["Τα παιδιά *κοιμούνται*.", "Los chicos duermen."],
                 ],
-                "warn": "En castellano decimos «me acuerdo **de** María» y «le tengo miedo **al** perro». En griego no hay preposición: *θυμάμαι* y *φοβάμαι* llevan directamente el acusativo: *θυμάμαι τη Μαρία*, *φοβάμαι τον σκύλο*.",
-                "tip": "«Nosotros» es igual en los dos grupos: *-όμαστε*. Lo que cambia es «ellos»: *σηκώνονται*, pero *κοιμούνται*.",
+                "warn": "Nos acordamos «de» algo y le tenemos miedo «a» algo. En griego no va nada en el medio: *θυμάμαι **τη Μαρία***, *φοβάμαι **τον σκύλο***.",
                 "q": [
                     q("¿Cómo se dice «duermen»?", "κοιμούνται", ["κοιμούνται", "κοιμόμαστε", "κοιμάται"],
                       why="En este grupo «ellos» es *-ούνται*: *κοιμούνται*; *κοιμάται* es «duerme»."),
@@ -135,7 +136,8 @@ WEEK = {
             },
             {
                 "h": "¿Cada cuánto? Los adverbios de frecuencia",
-                "r": "De más a menos: *πάντα* (siempre), *συνήθως* (normalmente), *συχνά* (a menudo), *μερικές φορές* (a veces) y *σπάνια* (rara vez, casi nunca). Van delante del verbo o después, igual que en castellano.",
+                "r": "De más a menos: *πάντα*, siempre; *συνήθως*, normalmente; *συχνά*, seguido; *μερικές φορές*, a veces; *σπάνια*, casi nunca.",
+                "p": ["Van antes o después del verbo, como te salga en castellano: *πάντα σηκώνομαι νωρίς* o *σηκώνομαι πάντα νωρίς*."],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["πάντα", "siempre", "Πάντα πίνω καφέ το πρωί."],
                     ["συνήθως", "normalmente", "Συνήθως τρώω στο σπίτι."],
@@ -149,8 +151,8 @@ WEEK = {
                     ["Η Άννα έρχεται *συχνά* εδώ.", "Anna viene seguido acá."],
                     ["*Σπάνια* πίνω κρασί.", "Rara vez tomo vino."],
                 ],
-                "warn": "*Συχνά* y *σπάνια* empiezan parecido y son contrarios: *συχνά* es «seguido» y *σπάνια* es «casi nunca».",
-                "tip": "*Μερικές φορές* es, palabra por palabra, «algunas veces»: *η φορά* es «la vez».",
+                "warn": "*Συχνά* y *σπάνια* empiezan con la misma letra y dicen lo contrario: la primera es seguido, la segunda, casi nunca.",
+                "tip": "*Μερικές φορές* es «algunas veces». *Η φορά* es la vez.",
                 "q": [
                     q("¿Cuál indica MENOS frecuencia?", "σπάνια", ["σπάνια", "συχνά", "συνήθως"],
                       why="*Σπάνια* es rara vez. *Συχνά*, que empieza parecido, es lo contrario: seguido."),
@@ -160,15 +162,16 @@ WEEK = {
             },
             {
                 "h": "κάθε: todos los días",
-                "r": "*Κάθε* es «cada», y con él se dice «todos los…»: *κάθε μέρα* (todos los días), *κάθε πρωί* (todas las mañanas), *κάθε Σάββατο* (todos los sábados). No cambia nunca, y la palabra que sigue va en **singular y sin artículo**.",
+                "r": "«Todos los días» es *κάθε μέρα*, como decir «cada día». Igual *κάθε πρωί*, todas las mañanas, y *κάθε Σάββατο*, todos los sábados.",
+                "p": ["*Κάθε* no cambia nunca. Lo que sigue va en singular y sin artículo.",
+                 "Con los días hay dos sentidos: *τη Δευτέρα* es este lunes, y *κάθε Δευτέρα*, todos los lunes."],
                 "ex": [
                     ["*Κάθε μέρα* σηκώνομαι στις επτά.", "Todos los días me levanto a las siete."],
                     ["*Κάθε βράδυ* διαβάζω λίγο.", "Todas las noches leo un poco."],
                     ["*Κάθε Κυριακή* τρώμε με τη γιαγιά.", "Todos los domingos comemos con la abuela."],
                     ["Πάω στην αγορά *κάθε εβδομάδα*.", "Voy al mercado todas las semanas."],
                 ],
-                "warn": "El castellano dice «todos **los** día**s**», con artículo y en plural. En griego, ni una cosa ni la otra: *κάθε μέρα*.",
-                "tip": "Con los días de la semana: *τη Δευτέρα* es «el lunes» y *κάθε Δευτέρα* es «todos los lunes».",
+                "warn": "«Todos **los** día**s**» lleva artículo y plural. Con *κάθε* no va ninguna de las dos cosas.",
                 "q": [
                     q("¿Cómo se dice «todas las mañanas»?", "κάθε πρωί", ["κάθε πρωί", "κάθε τα πρωινά", "κάθε το πρωί"],
                       why="Después de *κάθε* va el singular y sin artículo: *κάθε πρωί*."),
@@ -178,15 +181,15 @@ WEEK = {
             },
             {
                 "h": "ποτέ + δεν: nunca",
-                "r": "*Ποτέ* es «nunca» y va **siempre con δεν**: *Δεν πίνω ποτέ καφέ*. Hasta ahí, como en castellano («no tomo nunca café»). La diferencia: si *ποτέ* va adelante, el *δεν* **se queda**: *Ποτέ δεν πίνω καφέ*.",
+                "r": "«Nunca» es *ποτέ*, y necesita siempre a *δεν*: ***δεν** πίνω **ποτέ** καφέ*, no tomo nunca café. Si lo ponés adelante, *δεν* se queda: ***ποτέ δεν** πίνω καφέ*.",
+                "p": ["Solo, como respuesta, va sin *δεν*: *ποτέ!*, ¡nunca!"],
                 "ex": [
                     ["*Δεν* τρώω *ποτέ* κρέας.", "No como nunca carne."],
                     ["*Ποτέ δεν* κοιμάμαι το μεσημέρι.", "Nunca duermo al mediodía."],
                     ["Ο Γιάννης *δεν* έρχεται *ποτέ* νωρίς.", "Yanis no viene nunca temprano."],
                     ["Πίνεις μπίρα; – *Ποτέ*!", "¿Tomás cerveza? – ¡Nunca!"],
                 ],
-                "warn": "«Nunca tomo café» va sin «no» en castellano. En griego no se puede: el *δεν* no se va, *Ποτέ δεν πίνω καφέ*. Y ojo con el acento: *ποτέ* es «nunca», *πότε* es «cuándo».",
-                "tip": "Solo, como respuesta corta, sí va sin *δεν*: *Ποτέ!*",
+                "warn": "«Nunca tomo café» no lleva «no» en castellano, y ahí es donde se te va a escapar *δεν*. Y ojo con la fuerza: *ποτέ* es nunca y *πότε*, cuándo.",
                 "q": [
                     q("¿Cuál está bien?", "Ποτέ δεν πίνω γάλα.", ["Ποτέ δεν πίνω γάλα.", "Ποτέ πίνω γάλα.", "Πότε δεν πίνω γάλα."],
                       why="«Nunca» necesita también el *δεν*, y con la fuerza al final: *ποτέ*; *πότε* es «cuándo»."),
@@ -215,7 +218,9 @@ WEEK = {
             },
             {
                 "h": "Tu día, de la mañana a la noche",
-                "r": "Para contar la rutina: *τρώω πρωινό* (desayuno), *κάνω μπάνιο* (me baño), *πάω στη δουλειά* (voy al trabajo), *πάω στο κρεβάτι* (me voy a la cama). *Τρώω πρωινό* y *κάνω μπάνιο* van **sin artículo**. Y al final del día: *είμαι κουρασμένος* (un hombre) o *κουρασμένη* (una mujer).",
+                "r": "Para contar tu día te faltan tres frases hechas: *τρώω πρωινό*, desayuno; *κάνω μπάνιο*, me baño; *πάω στο κρεβάτι*, me voy a la cama.",
+                "p": ["Las dos primeras van sin artículo, como «tomo mate».",
+                 "Al final del día, un hombre dice *είμαι κουρασμένος* y una mujer, *είμαι κουρασμένη*, estoy cansada."],
                 "table": {"head": ["Cuándo", "Qué hago"], "rows": [
                     ["στις επτά", "Σηκώνομαι και κάνω μπάνιο."],
                     ["στις επτά και μισή", "Ντύνομαι και τρώω πρωινό."],
@@ -230,8 +235,7 @@ WEEK = {
                     ["Στις έντεκα *πάω στο κρεβάτι*.", "A las once me voy a la cama."],
                     ["Η Ελένη είναι πολύ *κουρασμένη*.", "Eleni está muy cansada."],
                 ],
-                "warn": "*Το πρωί* es «la mañana» y *το πρωινό* es «el desayuno»: se parecen, no los mezcles.",
-                "tip": "*Κουρασμένος* concuerda como *μεγάλος*: *κουρασμένος, κουρασμένη, κουρασμένο*; en plural, *κουρασμένοι, κουρασμένες, κουρασμένα*.",
+                "warn": "*Το πρωί* es la mañana y *το πρωινό*, el desayuno. Son dos letras de diferencia.",
                 "more": ["*Το μπάνιο* es el cuarto de baño y también el baño que te das. En la playa, *κάνω μπάνιο* es «me meto al mar»."],
                 "q": [
                     q("¿Qué significa *το πρωινό*?", "el desayuno", ["el desayuno", "la mañana", "temprano"],
