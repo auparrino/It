@@ -23,6 +23,7 @@
 
   var LANG = {
     code: "de",
+    glosaHasta: 4, wordsAfter: {},       // see docs/lang/el/lang.js
     name: "Deutsch",
     brand: "Weg C1",
     tts: "de-DE",
@@ -162,6 +163,11 @@
       logo: "Weg C1", level: "Stufe",
       week: "Woche", weekLow: "semana", romanWeeks: false,
       of: " de ",
+      // what the interface says in the language, with its translation while it is new (LANG.glosaHasta)
+      glosa: { "Weg": "camino", "Bibliothek": "biblioteca", "Ich": "yo",
+               "Lektion": "lección", "Wörter": "palabras", "Übung": "práctica", "Duell": "duelo", "Lesen": "leer", "Hören": "escuchar", "Schreiben": "escribir", "Wiederholung": "repaso", "Die Probe": "la prueba",
+               "Die letzte!": "la última", "Fast geschafft!": "ya casi", "Halbzeit!": "la mitad",
+               "Richtig!": "correcto", "Genau!": "exacto", "Sehr gut!": "muy bien", "Prima!": "bárbaro", "Toll!": "genial", "Macht nichts.": "no importa", "Kein Problem.": "no hay problema" },
       cheer: { last: "Die letzte!", almost: "Fast geschafft!", half: "Halbzeit!" },
       hello: function (h) { return h < 11 ? "Guten Morgen! ☀️" : h < 18 ? "Guten Tag! 🥨" : "Guten Abend! 🌙"; },
       pausaUna: "una Kaffeepause",

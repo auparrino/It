@@ -266,3 +266,9 @@ def di(part, sentence, accept=None, note=""):
 
 
 TON = "Toda palabra de dos sílabas o más lleva su acento escrito: sin él, la app te la marca como «casi»."
+
+
+def bl(bloque, it):
+    """Este ejercicio es de ese bloque de la lección: el «¿Por qué?» lo abre sin adivinar."""
+    it["bloque"] = bloque
+    return it

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 28 — Nachdem er gegessen hatte (B1): Plusquamperfekt y conectores temporales para contar una historia."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -397,13 +397,15 @@ WEEK = {
         cz(2, "Escribí el adjetivo con su terminación.", "Sie war eine ___ Schriftstellerin. (berühmt)", "berühmte", note="Repaso de la semana 19: después de *eine*, femenino en nominativo → *-e*: *eine berühmte Schriftstellerin*."),
         tr(2, "El libro fue escrito en 1950.", "Das Buch wurde 1950 geschrieben.", ["Das Buch wurde 1950 geschrieben.", "1950 wurde das Buch geschrieben.", "Das Buch wurde im Jahr 1950 geschrieben.", "Im Jahr 1950 wurde das Buch geschrieben.", "Das Buch ist 1950 geschrieben worden."], "Repaso de la semana 27: «fue + participio» cuenta un hecho → *wurde* + participio. «war geschrieben» diría otra cosa (que ya estaba escrito)."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Mein Zahnarzt ist umgezogen, also muss ich den Zahnarzt ___.", "wechseln", ["wechseln", "ändern", "tauschen"], "Cambiar **de** dentista: sacás uno y ponés otro → *wechseln*."),
-        ch(2, "Elegí la forma correcta.", "Der Plan gefällt mir nicht. Können wir ihn ___?", "ändern", ["ändern", "wechseln", "umziehen"], "El plan sigue, y queda distinto → *ändern*."),
-        ch(2, "Elegí la forma correcta.", "Du sitzt am Fenster und ich am Gang. Wollen wir ___?", "tauschen", ["tauschen", "ändern", "umziehen"], "Vos me das tu asiento y yo te doy el mío → *tauschen*."),
-        ch(2, "Elegí la forma correcta.", "Die Hose ist zu klein. Ich möchte sie ___.", "umtauschen", ["umtauschen", "wechseln", "umziehen"], "La devolvés en el negocio y te llevás otra → *umtauschen*."),
-        cz(2, "Completá.", "Entschuldigung, können Sie mir fünfzig Euro ___? (cambiar)", "wechseln", note="Un billete por otros más chicos → *wechseln*."),
-        cz(2, "Completá.", "Ich habe den letzten Satz ___. (cambiar)", "geändert", note="El texto es el mismo, con otro final → *geändert*."),
-        tr(2, "Cambiemos de tema.", "Wechseln wir das Thema", note="Cambiar **de** tema → *wechseln*."),
-        fx(2, "Sie will den Beruf ändern und Lehrerin werden.", "ändern", "wechseln", "adjetivo", "Cambiar **de** profesión: deja una y toma otra → *wechseln*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Mein Zahnarzt ist umgezogen, also muss ich den Zahnarzt ___.", "wechseln", ["wechseln", "ändern", "tauschen"], "Cambiar **de** dentista: sacás uno y ponés otro → *wechseln*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Der Plan gefällt mir nicht. Können wir ihn ___?", "ändern", ["ändern", "wechseln", "umziehen"], "El plan sigue, y queda distinto → *ändern*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Du sitzt am Fenster und ich am Gang. Wollen wir ___?", "tauschen", ["tauschen", "ändern", "umziehen"], "Vos me das tu asiento y yo te doy el mío → *tauschen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Die Hose ist zu klein. Ich möchte sie ___.", "umtauschen", ["umtauschen", "wechseln", "umziehen"], "La devolvés en el negocio y te llevás otra → *umtauschen*.")),
+        bl(8, cz(2, "Completá.", "Entschuldigung, können Sie mir fünfzig Euro ___? (cambiar)", "wechseln", note="Un billete por otros más chicos → *wechseln*.")),
+        bl(8, cz(2, "Completá.", "Ich habe den letzten Satz ___. (cambiar)", "geändert", note="El texto es el mismo, con otro final → *geändert*.")),
+        bl(8, tr(2, "Cambiemos de tema.", "Wechseln wir das Thema", note="Cambiar **de** tema → *wechseln*.")),
+        bl(8, fx(2, "Sie will den Beruf ändern und Lehrerin werden.", "ändern", "wechseln", "adjetivo", "Cambiar **de** profesión: deja una y toma otra → *wechseln*.")),
+        # más práctica (4.6)
+        bl(5, cz(2, "Completá.", "___ sie studierte, arbeitete sie in einem Café. (mientras)", "Während", note="Al mismo tiempo → *während*, y el verbo al final.")),
     ],
 }

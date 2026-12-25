@@ -609,7 +609,7 @@
       var all = Object.keys(VOC).map(function (k) { return VOC[k]; }).filter(function (x) { return x.v[0] !== v[0] && x.v[1] !== v[1] && !sameSense(x.v[1], v[1]); });
       var ranked = shuffle(all).map(function (x) {
         return { x: x, s: (fld && fieldOf(x.v[1]) === fld ? 8 : 0) + (topic && wordTopic(x.v[0]) === topic ? 4 : 0) +
-                          (wordKind(x.v[0], x.v[1]) === kind ? 3 : 0) + (Math.abs(x.week - e.week) <= 3 ? 1 : 0) +
+                          (wordKind(x.v[0], x.v[1]) === kind ? 3 : 0) + (x.week === e.week ? 3 : Math.abs(x.week - e.week) <= 3 ? 1 : x.week > e.week + 8 ? -9 : x.week > e.week ? -4 : 0) +
                           (Math.abs(x.v[1].length - v[1].length) <= 6 ? 1 : 0) };
       }).sort(function (a, b) { return b.s - a.s; });
       var opts = [v[1]];
@@ -629,7 +629,7 @@
     var enEj = (ctx == null ? ((card && card.reps) || 0) % 2 === 1 : ctx) && ejemploCon(v);
     if (enEj) return { id: id, src: "vocab", type: "cloze", topic: "vocabolario", prompt: "Completá el ejemplo: «" + v[1] + "».", stem: enEj.stem, answer: enEj.answer,
              // the sentence is written: only what goes in it («Ich trinke ___»: Tee, never «der Tee» nor another word that means the same)
-             accept: (R.vocab || {}).article && R.vocab.article.test(v[0]) ? [enEj.answer] : [enEj.answer].concat(wordAccept(v)), note: wordNote(v), say: v[2] };
+             accept: (R.vocab || {}).article && R.vocab.article.test(v[0]) ? [enEj.answer] : [enEj.answer].concat(wordAccept(v)), note: v[3] || "", say: v[2] };      // (the example is the sentence itself)
     return { id: id, src: "vocab", type: "cloze", topic: "vocabolario",
              prompt: (TX.howSay || "¿Cómo se dice?") + ((R.vocab || {}).article && R.vocab.article.test(v[0]) ? " Con el artículo." : ""), stem: "«" + v[1] + "» → ___", answer: v[0],
              accept: wordAccept(v), note: wordNote(v), say: v[0] };
@@ -643,15 +643,15 @@
              stem: v[0], answer: v[0], word: v, say: v[0] };
   }
   function withWordIntros(list, state) {
-    var cards = (state && state.cards) || {}, out = list.slice(), done = {};
+    var cards = (state && state.cards) || {}, out = list.slice(), done = {}, ult = -1;
     for (var i = 0; i < out.length; i++) {
       var it = out[i];
       if (!it || it.src !== "vocab" || cards[it.id] || done[it.id]) continue;
       var v = VOC && VOC[it.word || (it.type === "choice" ? it.stem : it.answer)];
       if (!v) continue;
       done[it.id] = 1;
-      var at = Math.max(0, i - 2);
-      out.splice(at, 0, wordIntro(v.v));
+      var at = Math.max(ult + 1, i - 2, 0);      // after the card before it: they are met in order
+      out.splice(at, 0, wordIntro(v.v)); ult = at;
       i++;
     }
     return out;
@@ -697,6 +697,14 @@
       return now;
     }, []);
   }
+  // { word: its meaning } of the words of the weeks up to that one, in one piece (no article, no phrase)
+  var VW = {};
+  function vocabWords(course, hasta) {
+    if (VW[hasta]) return VW[hasta];
+    var o = VW[hasta] = {};
+    ((course && course.weeks) || []).slice(0, hasta).forEach(function (w) { (w.vocab || []).forEach(function (v) { if (!/\s/.test(v[0])) o[String(v[0]).toLowerCase()] = v[1]; }); });
+    return o;
+  }
   function vocabSession(course, week, state, size) {
     if (!VOC) indexVocab(course);
     var fixed = !!size;
@@ -707,6 +715,7 @@
     var left = own.filter(function (w) { return !cards["v:" + w]; });
     var most = vocabNew(week.week), share = Math.ceil(left.length / Math.ceil(left.length / most || 1)) || 0;       // rounds of the same size
     var fresh = apart(left).slice(0, pair ? Math.min(share, fixed ? Math.floor(size / 2) : most) : size);
+    fresh.sort(function (a, b) { return own.indexOf(a) - own.indexOf(b); });     // in the order of the course: «hola» before «buenas noches»
     if (!fixed) size = Math.max(size, 2 * fresh.length);
     var unwritten = shuffle(own.filter(function (w) { return cards["v:" + w] && !cards["v:" + w].prod; }));
     var written = shuffle(own.filter(function (w) { return cards["v:" + w] && cards["v:" + w].prod; }));
@@ -1430,7 +1439,7 @@
     sceneWeek: sceneWeek,
     scenesOfWeek: scenesOfWeek,
     firstRecognize: firstRecognize,
-    vocabSession: vocabSession,
+    vocabSession: vocabSession, vocabWords: vocabWords,
     vocabItem: vocabItem,
     lookalike: lookalike,
     pickFresh: pickFresh,

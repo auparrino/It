@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 36 — Die von ihm geschriebene Mail (B2): atributos de participio extendidos y su paráfrasis con relativa."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -439,20 +439,20 @@ WEEK = {
         tr(2, "El estudio fue hecho por una universidad.", "Die Studie wurde von einer Universität durchgeführt.", ["Die Studie wurde von einer Universität durchgeführt.", "Die Studie wurde von einer Universität gemacht.", "Die Studie wurde von einer Uni durchgeführt.", "Die Studie wurde von einer Uni gemacht.", "Die Studie ist von einer Universität durchgeführt worden.", "Die Studie ist von einer Universität gemacht worden.", "Die Studie ist von einer Uni durchgeführt worden.", "Die Studie ist von einer Uni gemacht worden."], "Repaso de la semana 27: «por» + quien lo hace → *von* + dativo: *von einer Universität*. No *durch*, que es para la causa o el medio."),
         cz(2, "Escribí *hätte* o *wäre*.", "Ohne die Studie ___ niemand das Problem bemerkt.", "hätte", note="Repaso de la semana 30: *bemerken* hace el Perfekt con *haben* → *hätte … bemerkt*."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Er hat vor drei Jahren ___ zu rauchen.", "aufgehört", ["aufgehört", "gelassen", "verlassen"], "«Dejar **de** fumar» → *aufhören zu*."),
-        ch(2, "Elegí la forma correcta.", "Sie hat ihre Heimat mit zwanzig ___.", "verlassen", ["verlassen", "gelassen", "aufgehört"], "Se fue de un lugar → *verlassen*."),
-        ch(2, "Elegí la forma correcta.", "Meine Eltern haben mich nie allein reisen ___.", "lassen", ["lassen", "verlassen", "aufhören"], "Permitir → *lassen*. Con otro infinitivo queda *lassen*, no *gelassen*."),
-        cz(2, "Completá.", "Du kannst dich auf mich ___. (contar conmigo)", "verlassen", note="*Sich verlassen auf*: contar con alguien. Casi lo contrario de *verlassen*."),
-        cz(2, "Completá.", "___ bitte auf zu schreien! (dejar de, a un amigo)", "Hör", note="*Aufhören* se parte: *Hör … auf*."),
-        tr(2, "Dejó de llover.", "Es hat aufgehört zu regnen", note="«Dejar **de**» → *aufhören zu*."),
-        fx(2, "Er hat gestern seine Freundin gelassen.", "gelassen", "verlassen", "adjetivo", "A una pareja se la deja con *verlassen*: uno se va."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Er hat vor drei Jahren ___ zu rauchen.", "aufgehört", ["aufgehört", "gelassen", "verlassen"], "«Dejar **de** fumar» → *aufhören zu*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Sie hat ihre Heimat mit zwanzig ___.", "verlassen", ["verlassen", "gelassen", "aufgehört"], "Se fue de un lugar → *verlassen*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Meine Eltern haben mich nie allein reisen ___.", "lassen", ["lassen", "verlassen", "aufhören"], "Permitir → *lassen*. Con otro infinitivo queda *lassen*, no *gelassen*.")),
+        bl(7, cz(2, "Completá.", "Du kannst dich auf mich ___. (contar conmigo)", "verlassen", note="*Sich verlassen auf*: contar con alguien. Casi lo contrario de *verlassen*.")),
+        bl(7, cz(2, "Completá.", "___ bitte auf zu schreien! (dejar de, a un amigo)", "Hör", note="*Aufhören* se parte: *Hör … auf*.")),
+        bl(7, tr(2, "Dejó de llover.", "Es hat aufgehört zu regnen", note="«Dejar **de**» → *aufhören zu*.")),
+        bl(7, fx(2, "Er hat gestern seine Freundin gelassen.", "gelassen", "verlassen", "adjetivo", "A una pareja se la deja con *verlassen*: uno se va.")),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "In Berlin ___, suchte er sofort ein Hotel.", "angekommen", ["angekommen", "ankommend", "ankommen"], "Primero llegó, después buscó → Partizip II."),
-        ch(2, "Elegí la forma correcta.", "Zu Hause angekommen, ___ ihre Mutter an.", "rief sie", ["rief sie", "sie rief", "sie anrief"], "El grupo ocupa el primer lugar → después, el verbo."),
-        ch(2, "Elegí la forma correcta.", "Ehrlich ___ gefällt mir der Film nicht.", "gesagt", ["gesagt", "sagend", "sagen"], "Ya está dicho → *gesagt*."),
-        cz(2, "Completá.", "Abgesehen ___ Wetter war der Urlaub schön. (aparte del)", "vom", note="*Abgesehen **von*** + dativo: *vom*."),
-        cz(2, "Completá.", "Kurz ___: Es war ein Erfolg! (en pocas palabras)", "gesagt", note="*Kurz gesagt*, como *ehrlich gesagt*."),
-        tr(2, "La verdad, no tengo ganas.", "Ehrlich gesagt habe ich keine Lust", accept=["Ehrlich gesagt habe ich keine Lust", "Ehrlich gesagt, habe ich keine Lust", "Ehrlich gesagt, ich habe keine Lust"], note="*Ehrlich gesagt* ocupa el primer lugar, y sigue el verbo."),
-        fx(2, "In Wien angekommen, sie rief sofort an.", "sie rief", "rief sie", "orden", "Después del grupo, el verbo: *rief sie*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "In Berlin ___, suchte er sofort ein Hotel.", "angekommen", ["angekommen", "ankommend", "ankommen"], "Primero llegó, después buscó → Partizip II.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Zu Hause angekommen, ___ ihre Mutter an.", "rief sie", ["rief sie", "sie rief", "sie anrief"], "El grupo ocupa el primer lugar → después, el verbo.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Ehrlich ___ gefällt mir der Film nicht.", "gesagt", ["gesagt", "sagend", "sagen"], "Ya está dicho → *gesagt*.")),
+        bl(8, cz(2, "Completá.", "Abgesehen ___ Wetter war der Urlaub schön. (aparte del)", "vom", note="*Abgesehen **von*** + dativo: *vom*.")),
+        bl(8, cz(2, "Completá.", "Kurz ___: Es war ein Erfolg! (en pocas palabras)", "gesagt", note="*Kurz gesagt*, como *ehrlich gesagt*.")),
+        bl(8, tr(2, "La verdad, no tengo ganas.", "Ehrlich gesagt habe ich keine Lust", accept=["Ehrlich gesagt habe ich keine Lust", "Ehrlich gesagt, habe ich keine Lust", "Ehrlich gesagt, ich habe keine Lust"], note="*Ehrlich gesagt* ocupa el primer lugar, y sigue el verbo.")),
+        bl(8, fx(2, "In Wien angekommen, sie rief sofort an.", "sie rief", "rief sie", "orden", "Después del grupo, el verbo: *rief sie*.")),
     ],
 }

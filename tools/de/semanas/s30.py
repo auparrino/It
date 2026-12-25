@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 30 — Hätte ich das gewusst! (B1): Konjunktiv II del pasado, irreales, lamentos y als ob."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -353,12 +353,12 @@ WEEK = {
         tr(2, "Ahorro para poder viajar.", "Ich spare, um reisen zu können.", _mix(["Ich spare, um reisen zu können.", "Ich spare Geld, um reisen zu können.", "Ich spare, damit ich reisen kann.", "Ich spare Geld, damit ich reisen kann."]), "Repaso de la semana 23: «para» + infinitivo, con el mismo sujeto → *um … zu*, y el modal queda último: *reisen zu können*."),
         cz(2, "Escribí el auxiliar.", "Als wir ankamen, ___ der Zug schon abgefahren.", "war", note="Repaso de la semana 28: lo que pasó antes va en Plusquamperfekt; *abfahren* es moverse → *sein*: *war … abgefahren*."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Wie viel hast du für die Schuhe ___?", "ausgegeben", ["ausgegeben", "verbraucht", "verschwendet"], "Es plata, y nadie se queja → *ausgeben*."),
-        ch(2, "Elegí la forma correcta.", "Der alte Kühlschrank ___ zu viel Strom.", "verbraucht", ["verbraucht", "spart", "bezahlt"], "La luz se acaba al usarla → *verbrauchen*."),
-        ch(2, "Elegí la forma correcta.", "___ nicht deine Zeit mit diesem Spiel!", "Verschwende", ["Verschwende", "Verbrauche", "Spare"], "Al divino botón → *verschwenden*."),
-        cz(2, "Completá.", "Sie gibt viel Geld ___ Kleidung aus.", "für", note="«Gastar **en**» es *ausgeben **für***."),
-        cz(2, "Completá.", "Wir haben im Urlaub tausend Euro ___. (gastar)", "ausgegeben", note="Es plata → *ausgeben*, *ausgegeben*."),
-        tr(2, "Este auto gasta mucha nafta.", "Dieses Auto verbraucht viel Benzin", note="La nafta se acaba → *verbrauchen*."),
-        fx(2, "Ich habe gestern hundert Euro verbraucht.", "verbraucht", "ausgegeben", "adjetivo", "La plata pasa a la mano de otro: *ausgeben*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Wie viel hast du für die Schuhe ___?", "ausgegeben", ["ausgegeben", "verbraucht", "verschwendet"], "Es plata, y nadie se queja → *ausgeben*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Der alte Kühlschrank ___ zu viel Strom.", "verbraucht", ["verbraucht", "spart", "bezahlt"], "La luz se acaba al usarla → *verbrauchen*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "___ nicht deine Zeit mit diesem Spiel!", "Verschwende", ["Verschwende", "Verbrauche", "Spare"], "Al divino botón → *verschwenden*.")),
+        bl(8, cz(2, "Completá.", "Sie gibt viel Geld ___ Kleidung aus.", "für", note="«Gastar **en**» es *ausgeben **für***.")),
+        bl(8, cz(2, "Completá.", "Wir haben im Urlaub tausend Euro ___. (gastar)", "ausgegeben", note="Es plata → *ausgeben*, *ausgegeben*.")),
+        bl(8, tr(2, "Este auto gasta mucha nafta.", "Dieses Auto verbraucht viel Benzin", note="La nafta se acaba → *verbrauchen*.")),
+        bl(8, fx(2, "Ich habe gestern hundert Euro verbraucht.", "verbraucht", "ausgegeben", "adjetivo", "La plata pasa a la mano de otro: *ausgeben*.")),
     ],
 }

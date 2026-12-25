@@ -41,6 +41,10 @@
 
   var LANG = {
     code: "el",
+    // week 1: writing in Greek is explained in the fifth lesson; the words (they are written) come after
+    wordsAfter: { 1: 5 },
+    // how long the Greek of the interface goes with its translation (ui.glosa)
+    glosaHasta: 4,
     name: "Ελληνικά",
     brand: "Δρόμος C1",
     tts: "el-GR",
@@ -178,6 +182,10 @@
       logo: "Δρόμος C1", level: "Nivel",
       week: "Semana", weekLow: "semana", romanWeeks: false,
       of: " de ",
+      glosa: { "Δρόμος": "camino", "Βιβλιοθήκη": "biblioteca", "Εγώ": "yo",
+               "Μάθημα": "lección", "Λέξεις": "palabras", "Εξάσκηση": "práctica", "Μονομαχία": "duelo", "Η δοκιμασία": "la prueba", "Διάβασμα": "leer", "Ακρόαση": "escuchar", "Γράψιμο": "escribir", "Επανάληψη": "repaso",
+               "Η τελευταία!": "la última", "Σχεδόν!": "casi", "Στα μισά!": "la mitad",
+               "Σωστά!": "correcto", "Μπράβο!": "bravo", "Τέλεια!": "perfecto", "Πολύ καλά!": "muy bien", "Ωραία!": "qué bien", "Έτσι!": "así es", "Δεν πειράζει.": "no importa" },
       cheer: { last: "Η τελευταία!", almost: "Σχεδόν!", half: "Στα μισά!" },
       hello: function (h) { return h < 12 ? "Καλημέρα! ☀️" : h < 20 ? "Καλησπέρα! ⛵" : "Καλησπέρα! 🌙"; },
       pausaUna: "un διάλειμμα",

@@ -142,8 +142,20 @@
     if (!c || c.mal.length !== c.bien.length || !c.mal.length) return null;
     var w = c.mal[0].replace(/^[«"“(¿¡]+|[»"”).,;:!?…]+$/g, ""), b = N(c.bien[0]), dos = /[äöüß]/.test(b + N(w));
     if (deaccent(N(w)).replace(/ß/g, "ss") !== deaccent(b).replace(/ß/g, "ss")) return null;
-    return { hint: dos ? "Mirá los puntitos de *" + w + "*: *a*, *o*, *u* no suenan ni dicen lo mismo que *ä*, *ö*, *ü*." : "Mirá la tilde de *" + w + "*: con o sin ella, o en otro lugar, es otra palabra.", cat: "",
+    return { hint: dos ? "Mirá los puntitos de *" + w + "*: *a*, *o*, *u* no suenan ni dicen lo mismo que *ä*, *ö*, *ü*." : tilde(N(w), b), cat: "",
       given: c.a.map(function (x) { return { w: x.w, bad: x.x || undefined }; }), fixed: c.b.map(function (x) { return { w: x.w, fix: x.x || undefined }; }), target: tg };
+  }
+  // What is wrong with the accent: missing, not wanted, or in another place.
+  function tilde(w, b) {
+    var con = function (s) { return s.normalize("NFD").replace(/[^\u0301]/g, "").length; }, w1 = con(w), b1 = con(b);
+    return w1 && !b1 ? "*" + w + "* va sin tilde" + (/[\u0370-\u03ff]/.test(w) ? ": las palabras de una sílaba no la llevan." : ".")
+      : !w1 && b1 ? "Le falta la tilde a *" + w + "*. ¿Dónde va la fuerza?" : "Mirá la tilde de *" + w + "*: en otro lugar, es otra palabra.";
+  }
+  // Greek writes one sound in several ways: καλινιχτα sounds right and is misspelt.
+  function suenaIgual(a, b) {
+    var S = ((root.LANG || {}).rules || {}).sound;
+    if (!S || !S.of || !S.mismo) return "";
+    try { return deaccent(S.of(a)) === deaccent(S.of(b)) && deaccent(a) !== deaccent(b) ? S.mismo : ""; } catch (e) { return ""; }
   }
   function pista(given, accept, articles) {
     var tg = target(given, accept);
@@ -152,6 +164,7 @@
     if (!d) return marcas(given, tg);
     if (d.art) h = "La palabra está bien. " + (d.art.mal ? "Revisá el artículo." : "Falta el artículo.");
     else if (d.orden) h = "Están todas las palabras. Mirá el orden.";
+    else if (d.sobra.length === 1 && d.falta.length === 1 && suenaIgual(d.sobra[0], d.falta[0])) h = suenaIgual(d.sobra[0], d.falta[0]);
     else if (d.forma) {
       var v1 = verbo(d.sobra[0]), v2 = verbo(d.falta[0]), otro = v1 && v2 && v1.length && v2.length && v1[0].v !== v2[0].v;   // wurden / waren
       h = otro ? "*" + d.sobra[0] + "* es de *" + v1[0].v + "*: acá va otro verbo." : words(tg).length > 1 ? "Mirá la forma de *" + d.sobra[0] + "*." : "Es esa palabra, en otra forma.";

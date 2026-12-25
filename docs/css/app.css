@@ -993,7 +993,7 @@ svg.speed-curve text { font-size: 9px; fill: currentColor; opacity: .6; }
 .suena { font-size: .82em; font-weight: 500; font-style: italic; color: var(--k-muted); letter-spacing: .01em; }
 .mission.word .suena { margin-left: .5em; }
 div.suena { margin: 2px 0 6px; font-size: .95rem; }
-.card.intro div.suena { text-align: center; font-size: 1.05rem; }
+.card.intro div.suena { font-size: 1.05rem; }
 
 /* «Para practicar más» dentro de la semana del percorso (3.3) */
 .wextras h3 { margin: 14px 0 6px; font-size: .95rem; }

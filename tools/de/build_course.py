@@ -100,6 +100,10 @@ def build():
             for key in ("type", "prompt", "stem", "answer", "options", "note", "bad", "cat"):
                 if it.get(key) not in (None, ""):
                     out[key] = it[key]
+            if it.get("bloque") is not None:      # the block that explains it (porque.js)
+                if it["bloque"] >= len(lesson["blocks"]):
+                    raise SystemExit("semana %d, ejercicio %d: no hay bloque %d" % (n, k, it["bloque"]))
+                out["bl"] = "%d.%d" % (n, it["bloque"])
             # the prompt and the stem are shown as plain text: no *marks* in sight
             for key in ("prompt", "stem"):
                 if key in out:

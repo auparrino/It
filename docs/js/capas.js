@@ -199,7 +199,7 @@
     if (q.length < 2) return "";
     var list = R.suggest(q, 8), week = curWeek();
     var blocks = R.search ? R.search(R.blocks(), q).slice(0, 4) : [];
-    var html = "";
+    var html = root.Cual ? root.Cual.hits(q) : "";
     if (list.length) html += '<div class="cq-sug">' + list.map(function (s) {
       return '<button class="ep cq-pick" data-cword="' + esc(s.lemma) + '"><span><b class="it">' + esc(s.lemma) + "</b>" +
         '<span class="muted">' + esc(s.es) + (s.week > week ? " · 🔒 semana " + s.week : "") + "</span></span></button>";
@@ -230,7 +230,7 @@
       '<input type="search" id="cq" class="ref-q" placeholder="Una palabra, en ' + esc(UI().langEs || "la lengua") + ' o en castellano" value="' + esc(cq.q) + '" autocomplete="off" autocapitalize="off" spellcheck="false">' +
       '<div id="cqres">' + resultsHtml() + "</div></div>";
     if (R && R.entry) html += R.entry();
-    html += '<div class="labs cq-tools">' +
+    html += '<div class="labs cq-tools">' + (root.Cual ? root.Cual.entryButton() : "") +
       '<button class="lab" data-csub="desglose"><span class="e">🔎</span><b>Palabra por palabra</b><span class="muted">Pegá una frase y te la desarmo: pronombres, tiempos, elisiones, locuciones.</span></button>' +
       (root.Mapas && root.Mapas.data && root.Mapas.data() ? '<button class="lab" data-csub="mapas"><span class="e">🗺️</span><b>Mapas de preposiciones</b><span class="muted">Dónde estás, adónde vas, de dónde venís: en dibujos.</span></button>' : "") +
       (root.Formule && Object.keys(root.Formule.DATA || {}).length ? '<button class="lab" data-csub="formule"><span class="e">🧱</span><b>Fórmulas fijas</b><span class="muted">Las frases que usás enteras antes de su gramática, y cuándo llega la regla.</span></button>' : "") +
@@ -261,6 +261,8 @@
     }
     // «Trampas del castellano» (trampas.js): the lists and their rounds of 10
     if (cq.sub === "trampas" && root.Trampas) return back + root.Trampas.page();
+    // «¿Cuál va?» (cual.js): a word of ours that there is several
+    if (cq.sub === "cual" && root.Cual) return back + root.Cual.page();
     if (cq.sub === "formule") {
       var F = root.Formule, Fr = root.Frasi, by = {};
       Object.keys((F && F.DATA) || {}).forEach(function (id) {

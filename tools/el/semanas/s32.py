@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 32 — Θα ήθελα να σας ρωτήσω.  θα + imperfecto (cortesía y suposición), μακάρι, ας y el registro formal."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 CORT = "Completá con θα + imperfecto."
 
@@ -423,11 +423,11 @@ WEEK = {
         fx(2, "Αγαπητέ κυρία Παπαδοπούλου,", "Αγαπητέ", "Αγαπητή", "genero", "A una señora: *Αγαπητή*. *Αγαπητέ* es la forma para llamar a un señor."),
         di(2, "Σας ευχαριστώ για την εξυπηρέτηση.", note="*ευχαριστώ* con ευ, que suena «ef»; *εξυπηρέτηση* con υ, η, έ y η al final."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Μου ___ να κλείσω την πόρτα.", "ζήτησε", ["ζήτησε", "ρώτησε", "παρήγγειλε"], "Quería que lo hicieras → *ζητάω να*."),
-        ch(2, "Elegí la forma correcta.", "Στην ταβέρνα ___ ψάρι και σαλάτα.", "παραγγείλαμε", ["παραγγείλαμε", "ρωτήσαμε", "παρακαλέσαμε"], "Al mozo → *παραγγέλνω*."),
-        ch(2, "Elegí la forma correcta.", "Ζήτησα βοήθεια ___ τον γείτονα.", "από", ["από", "σε", "με"], "Al que le pedís va con *από*."),
-        cz(2, "Completá.", "Του ζήτησα ___ έρθει νωρίς. (que)", "να", note="«Pedir **que**» es *ζητάω **να***."),
-        cz(2, "Completá.", "Σε ___, μη φύγεις! (te ruego)", "παρακαλώ", ["παρακαλώ", "παρακαλάω"], note="Rogar → *παρακαλώ*, el mismo de «por favor»."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Μου ___ να κλείσω την πόρτα.", "ζήτησε", ["ζήτησε", "ρώτησε", "παρήγγειλε"], "Quería que lo hicieras → *ζητάω να*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Στην ταβέρνα ___ ψάρι και σαλάτα.", "παραγγείλαμε", ["παραγγείλαμε", "ρωτήσαμε", "παρακαλέσαμε"], "Al mozo → *παραγγέλνω*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Ζήτησα βοήθεια ___ τον γείτονα.", "από", ["από", "σε", "με"], "Al que le pedís va con *από*.")),
+        bl(8, cz(2, "Completá.", "Του ζήτησα ___ έρθει νωρίς. (que)", "να", note="«Pedir **que**» es *ζητάω **να***.")),
+        bl(8, cz(2, "Completá.", "Σε ___, μη φύγεις! (te ruego)", "παρακαλώ", ["παρακαλώ", "παρακαλάω"], note="Rogar → *παρακαλώ*, el mismo de «por favor».")),
     ],
     "lecturas": [
         {

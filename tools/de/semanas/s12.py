@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 12 — Wir sind gefahren (A2): Perfekt con sein, war y hatte, contar un viaje."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 WEEK = {
     "week": 12,
@@ -381,9 +381,9 @@ WEEK = {
         tr(2, "Anna y su hermano viven en Bremen.", "Anna und ihr Bruder wohnen in Bremen.", ["Anna und ihr Bruder wohnen in Bremen.", "Anna und ihr Bruder leben in Bremen."], "Repaso de la semana 10: «su» de ella → *ihr Bruder*. *sein* sería de él."),
         cz(2, "Escribí el imperativo de *aussteigen* (de usted).", "___ Sie bitte am Bahnhof aus!", "Steigen", note="Repaso de la semana 9: imperativo de *Sie* = infinitivo + *Sie*, con el verbo primero; el prefijo *aus* va al final."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Wie ___ dein Urlaub? – Super, aber viel zu kurz!", "war", ["war", "hatte", "hat"], "*Wie war…?* = ¿qué tal estuvo…? *Der Urlaub* es singular."),
-        cz(2, "Completá.", "Wo ___ du im Sommer? – In Portugal. (sein, pasado)", "warst", note="*Du warst* = estuviste."),
-        ch(2, "Elegí la forma correcta.", "___ du geflogen? – Nein, ich bin mit dem Zug gefahren.", "Bist", ["Bist", "Hast", "Warst"], "*Fliegen* es moverse: Perfekt con *sein*."),
-        tr(2, "¿Cuánto te quedaste?", "Wie lange bist du geblieben?", note="*Bleiben* también va con *sein*: *bist … geblieben*."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Wie ___ dein Urlaub? – Super, aber viel zu kurz!", "war", ["war", "hatte", "hat"], "*Wie war…?* = ¿qué tal estuvo…? *Der Urlaub* es singular.")),
+        bl(7, cz(2, "Completá.", "Wo ___ du im Sommer? – In Portugal. (sein, pasado)", "warst", note="*Du warst* = estuviste.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "___ du geflogen? – Nein, ich bin mit dem Zug gefahren.", "Bist", ["Bist", "Hast", "Warst"], "*Fliegen* es moverse: Perfekt con *sein*.")),
+        bl(7, tr(2, "¿Cuánto te quedaste?", "Wie lange bist du geblieben?", note="*Bleiben* también va con *sein*: *bist … geblieben*.")),
     ],
 }

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 21 — Έγραφα ή έγραψα;  Imperfecto contra aoristo; los indefinidos, la doble negación y ούτε."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 SENAL = "Completá con el imperfecto o el aoristo, según la señal."
 FONDO = "Completá: lo que duraba va en imperfecto; lo que pasó de golpe, en aoristo."
@@ -417,11 +417,11 @@ WEEK = {
         fx(2, "Χθες είδα κανέναν στην πλατεία.", "είδα", "δεν είδα", "negacion", "*κανέναν* pide *δεν* delante del verbo: *δεν είδα κανέναν*, «no vi a nadie»."),
         di(2, "Όλος ο κόσμος ήταν στην πλατεία, αλλά εγώ δεν ήξερα κανέναν.", note="*όλος ο κόσμος*, con el artículo detrás de *όλος*; *κανέναν* termina en ν porque es acusativo masculino."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Τι ωραίος ___ σήμερα! Πάμε στη θάλασσα;", "καιρός", ["καιρός", "χρόνος", "τόπος"], "Es el del cielo → *καιρός*."),
-        ch(2, "Elegí la forma correcta.", "Έχω πάει στην Κρήτη τρεις ___.", "φορές", ["φορές", "ώρες", "χρόνοι"], "Se cuentan: una, dos, tres → *φορά*."),
-        ch(2, "Elegí la forma correcta.", "Ο ___ περνάει γρήγορα όταν είμαστε μαζί.", "χρόνος", ["χρόνος", "καιρός", "δρόμος"], "El que pasa → *χρόνος*."),
-        cz(2, "Completá.", "Σε περίμενα πολλή ___ στη στάση. (un buen rato)", "ώρα", note="*Πολλή ώρα* es «un buen rato»."),
-        cz(2, "Completá.", "Την πρώτη ___ δεν κατάλαβα τίποτα. (vez)", "φορά", note="Primera, segunda, tercera → *φορά*."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Τι ωραίος ___ σήμερα! Πάμε στη θάλασσα;", "καιρός", ["καιρός", "χρόνος", "τόπος"], "Es el del cielo → *καιρός*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Έχω πάει στην Κρήτη τρεις ___.", "φορές", ["φορές", "ώρες", "χρόνοι"], "Se cuentan: una, dos, tres → *φορά*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Ο ___ περνάει γρήγορα όταν είμαστε μαζί.", "χρόνος", ["χρόνος", "καιρός", "δρόμος"], "El que pasa → *χρόνος*.")),
+        bl(7, cz(2, "Completá.", "Σε περίμενα πολλή ___ στη στάση. (un buen rato)", "ώρα", note="*Πολλή ώρα* es «un buen rato».")),
+        bl(7, cz(2, "Completá.", "Την πρώτη ___ δεν κατάλαβα τίποτα. (vez)", "φορά", note="Primera, segunda, tercera → *φορά*.")),
     ],
     "lecturas": [
         {

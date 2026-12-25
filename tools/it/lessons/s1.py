@@ -23,14 +23,14 @@ LESSONS = {
          ["*h*o / o", "tengo / o: la h no suena"],
          ["*h*otel", "se lee «otel»"],
          ["si*gn*ore", "señor: la ñ se escribe gn"]],
-  "tip": "Ya tenés el 80% de la pronunciación: las vocales son las tuyas."},
+  "tip": "Lo que más se oye ya lo tenés: *a, e, i, o, u* son las tuyas."},
 
  {"h": "c y g cambian según la vocal",
   "r": "*c* y *g*: duras ante *a, o, u*; blandas ante *e, i*. La *h* las "
        "endurece; una *i* muda las ablanda.",
   "table": {"head": ["Se escribe", "Suena", "Ejemplo"],
             "rows": [["ca, co, cu", "ka, ko, ku", "casa, cosa (cosa), cubo"],
-                     ["ce, ci", "ch de chico (tʃe, tʃi)", "cena, cinema (cine)"],
+                     ["ce, ci", "ch de «chico»", "cena, cinema (cine)"],
                      ["che, chi", "k de queso (ke, ki)", "perché (porque), chiave (llave)"],
                      ["cia, cio, ciu", "cha, cho, chu", "ciao (chau), cioccolata"],
                      ["ga, go, gu", "ga, go, gu", "gatto (gato), gonna (pollera)"],
@@ -38,7 +38,7 @@ LESSONS = {
                      ["ghe, ghi", "gue, gui", "spaghetti, ghiaccio (hielo)"],
                      ["gn", "ñ", "signore (señor), bagno (baño)"],
                      ["gli", "la «ll» tradicional (no la porteña): lengua en el paladar, no «li»", "figlio (hijo), aglio (ajo)"],
-                     ["sce, sci", "sh inglesa", "pesce (pescado), sciare (esquiar)"],
+                     ["sce, sci", "nuestra «ll» porteña, «sh»", "pesce (pescado), sciare (esquiar)"],
                      ["z", "ts o dz", "grazie (gracias), zero (cero)"]]},
   "ex": [["*ce*na / *che*", "cena / que: «chena», «ke»"],
          ["*ge*lato / spa*ghe*tti", "helado / spaghetti: «dyelato», «spaguetti»"],
@@ -84,6 +84,7 @@ LESSONS = {
          ["ca*r*o / ca*rr*o", "querido (r simple) / carro (rr vibrante)"]]},
 
  {"h": "Siete vocales, no cinco",
+  "q": [{"prompt": "«Me gusta el durazno.» *Mi piace la ___.* ¿Cómo suena esa *e*?", "answer": "abierta: *pèsca*", "options": ["abierta: *pèsca*", "cerrada: *pésca*", "da lo mismo: suenan igual"], "why": "*Pèsca*, abierta, es el durazno; *pésca*, cerrada, la pesca. Escritas son iguales, sin tilde: *pesca*."}, {"prompt": "¿Cómo se dice *studente*?", "answer": "«studente», sin e adelante", "options": ["«studente», sin e adelante", "«estudente»", "«shtudente»"], "why": "Arranca en la *s*: *studente, scuola*. La «e» la ponemos nosotros."}],
   "r": "La *e* y la *o* acentuadas pueden ser **abiertas** (*è*, *ò*) o "
        "**cerradas** (*é*, *ó*). A veces cambian la palabra.",
   "ex": [["p*è*sca / p*é*sca", "durazno / pesca (de pescar)"],
@@ -116,13 +117,12 @@ LESSONS = {
   "warn": "*è* (es) lleva tilde; *e* (y), no. Y *ho, hai, ha, hanno* se leen "
           "«o, ai, a, anno». Para negar, *non* delante del verbo: *non sono*, "
           "*non ho*.",
-  "tip": "Edad y sensaciones van con *avere*: *ho fame, ho sete, ho sonno, "
-         "ho fretta* (estoy apurado). «Hay» = *c'è* + singular, *ci sono* + "
-         "plural.",
-  "more": ["Con *avere* también: *ho freddo / ho caldo* (frío / calor), *ho "
-           "paura* (miedo), *ho vergogna* (vergüenza), *ho voglia di* (tengo "
-           "ganas de), *ho bisogno di* (necesito), *ho ragione / ho torto* "
-           "(tengo razón / estoy equivocado). Con *essere*: *sono d'accordo* "
+  "tip": "Van con *avere*: *ho fame, ho "
+         "sete, ho sonno, ho freddo, ho caldo*; *ho paura* (miedo), *ho "
+         "vergogna* (vergüenza), *ho fretta* (estoy apurado), *ho torto* "
+         "(estoy equivocado).",
+  "more": ["Con *avere* también: *ho voglia di* (tengo ganas de), *ho bisogno di* "
+           "(necesito), *ho ragione* (tengo razón). Con *essere*: *sono d'accordo* "
            "(estoy de acuerdo), *sono in ritardo* (llego tarde).",
            "*sono* sirve para «yo soy» y para «ellos son»: el contexto decide. "
            "*voi* es «ustedes» en confianza; el trato de usted, *Lei*, viene en el "
@@ -130,6 +130,7 @@ LESSONS = {
            "*io e Marco* = *noi* (*siamo*)."]},
 
  {"h": "Saludar, tu / Lei y deletrear",
+  "q": [{"prompt": "Te despedís de la señora de la farmacia.", "stem": "Tu: – Grazie, signora. ___", "answer": "Arrivederci!", "options": ["Arrivederci!", "Ciao!", "Piacere!"], "why": "*Ciao* es para amigos. Con quien tratás de *Lei*, *arrivederci*."}, {"prompt": "Le preguntás el nombre a un señor mayor.", "stem": "Tu: – Buongiorno, signore. ___", "answer": "Come si chiama?", "options": ["Come si chiama?", "Come ti chiami?", "Come si scrive?"], "why": "De usted, *Lei*: *Come **si** chiama?* Con un amigo, *Come **ti** chiami?*"}],
   "r": "*ciao* saluda y despide entre amigos; *buongiorno* y *arrivederci* "
        "son más neutros. Con desconocidos y en lo formal, **Lei**; con "
        "amigos, *tu*.",

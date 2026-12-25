@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 35 — Παρόλο που….  Los conectores: concesión (αν και, παρόλο που, ενώ, όμως), condición (εκτός αν, εφόσον, με την προϋπόθεση ότι) y finalidad y consecuencia (για να, ώστε, όσο… τόσο, άρα, δηλαδή)."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 UNI = "Uní las dos oraciones con el conector que se pide."
 
@@ -497,11 +497,11 @@ WEEK = {
         di(2, "Πρέπει να μειώσουμε τα σκουπίδια για να προστατέψουμε το περιβάλλον.",
            note="*μειώσουμε* con ει y ω; *σκουπίδια* con ου; *προστατέψουμε* con ψ; *περιβάλλον* con dos λ."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "___ πάρει ταξί, πήγε με τα πόδια.", "Αντί να", ["Αντί να", "Αντί για", "Εκτός από"], "Sigue un verbo, *πάρει* → *αντί να*."),
-        ch(2, "Elegí la forma correcta.", "Ήπια νερό ___ κρασί.", "αντί για", ["αντί για", "αντί να", "προκειμένου να"], "Sigue una cosa → *αντί για*."),
-        cz(2, "Completá.", "Έμεινε στο σπίτι ___ να έρθει μαζί μας. (en vez de)", "αντί", note="*Αντί να* + verbo: en vez de venir."),
-        ch(2, "Elegí la forma correcta.", "Έκλεισαν τον δρόμο ___ γίνουν έργα.", "προκειμένου να", ["προκειμένου να", "αντί για", "παρόλο που"], "Es la finalidad, en lengua de diario → *προκειμένου να*."),
-        cz(2, "Completá.", "Θέλω ψάρι αντί ___ κρέας.", "για", note="Una cosa en lugar de otra → *αντί για*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "___ πάρει ταξί, πήγε με τα πόδια.", "Αντί να", ["Αντί να", "Αντί για", "Εκτός από"], "Sigue un verbo, *πάρει* → *αντί να*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Ήπια νερό ___ κρασί.", "αντί για", ["αντί για", "αντί να", "προκειμένου να"], "Sigue una cosa → *αντί για*.")),
+        bl(8, cz(2, "Completá.", "Έμεινε στο σπίτι ___ να έρθει μαζί μας. (en vez de)", "αντί", note="*Αντί να* + verbo: en vez de venir.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Έκλεισαν τον δρόμο ___ γίνουν έργα.", "προκειμένου να", ["προκειμένου να", "αντί για", "παρόλο που"], "Es la finalidad, en lengua de diario → *προκειμένου να*.")),
+        bl(8, cz(2, "Completá.", "Θέλω ψάρι αντί ___ κρέας.", "για", note="Una cosa en lugar de otra → *αντί για*.")),
     ],
     "lecturas": [
         {

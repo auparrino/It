@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 40 — Das lässt sich machen (B2): alternativas a la pasiva (sich lassen, -bar, sein + zu, es gilt zu, man)."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 WEEK = {
     "week": 40,
@@ -347,12 +347,12 @@ WEEK = {
             for b in ("Die Heizung ist nicht reparierbar.", "Die Heizung ist nicht mehr reparierbar.", "Und die Heizung ist nicht reparierbar.", "Außerdem ist die Heizung nicht reparierbar.")],
            "*lässt sich nicht* + infinitivo al final = no se puede. *-bar* sobre la raíz del verbo: *reparieren → reparierbar*, y con *nicht* adelante (o *unreparierbar*, que casi no se usa)."),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Ich habe zum Geburtstag eine Uhr geschenkt ___.", "bekommen", ["bekommen", "geworden", "gewesen"], "El que recibe es *ich* → *bekommen*."),
-        ch(2, "Elegí la forma correcta.", "___ bekommt die Miete vom Amt bezahlt.", "Er", ["Er", "Ihm", "Ihn"], "El que recibe pasa a ser el sujeto → nominativo."),
-        ch(2, "Elegí la forma correcta.", "Er hat den Weg genau ___ bekommen.", "erklärt", ["erklärt", "erklären", "erklärend"], "*Bekommen* + Partizip II → *erklärt*."),
-        cz(2, "Completá.", "Wir bekommen die Tickets per Post ___. (schicken)", "geschickt", note="*Bekommen* + Partizip II al final."),
-        cz(2, "Completá.", "Der Patient ___ jeden Tag alles erklärt. (le explican)", "bekommt", note="El que recibe la explicación es el sujeto → *bekommt*."),
-        tr(2, "Me regalaron una bici. (con *bekommen*)", "Ich habe ein Fahrrad geschenkt bekommen", accept=["Ich habe ein Fahrrad geschenkt bekommen", "Ich habe ein Rad geschenkt bekommen", "Ich bekam ein Fahrrad geschenkt", "Ich bekam ein Rad geschenkt"], note="El «me» pasa a ser *ich*."),
-        fx(2, "Ich habe ein Buch geschenkt geworden.", "geworden", "bekommen", "auxiliar", "El que recibe va con *bekommen*, no con *werden*."),
+        bl(7, ch(2, "Elegí la forma correcta.", "Ich habe zum Geburtstag eine Uhr geschenkt ___.", "bekommen", ["bekommen", "geworden", "gewesen"], "El que recibe es *ich* → *bekommen*.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "___ bekommt die Miete vom Amt bezahlt.", "Er", ["Er", "Ihm", "Ihn"], "El que recibe pasa a ser el sujeto → nominativo.")),
+        bl(7, ch(2, "Elegí la forma correcta.", "Er hat den Weg genau ___ bekommen.", "erklärt", ["erklärt", "erklären", "erklärend"], "*Bekommen* + Partizip II → *erklärt*.")),
+        bl(7, cz(2, "Completá.", "Wir bekommen die Tickets per Post ___. (schicken)", "geschickt", note="*Bekommen* + Partizip II al final.")),
+        bl(7, cz(2, "Completá.", "Der Patient ___ jeden Tag alles erklärt. (le explican)", "bekommt", note="El que recibe la explicación es el sujeto → *bekommt*.")),
+        bl(7, tr(2, "Me regalaron una bici. (con *bekommen*)", "Ich habe ein Fahrrad geschenkt bekommen", accept=["Ich habe ein Fahrrad geschenkt bekommen", "Ich habe ein Rad geschenkt bekommen", "Ich bekam ein Fahrrad geschenkt", "Ich bekam ein Rad geschenkt"], note="El «me» pasa a ser *ich*.")),
+        bl(7, fx(2, "Ich habe ein Buch geschenkt geworden.", "geworden", "bekommen", "auxiliar", "El que recibe va con *bekommen*, no con *werden*.")),
     ],
 }

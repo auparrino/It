@@ -2,7 +2,7 @@
 """Semana 42 — Σύμφωνα με πληροφορίες.  La lengua de la prensa: titulares, nominalización
 (η αύξηση των τιμών), la pasiva impersonal (λέγεται ότι, φέρεται να, αναμένεται, εκτιμάται),
 las citas y las fuentes; dato, declaración y rumor."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 SUS = "Completá con el sustantivo que sale del verbo."
 PAS = "Completá con la pasiva impersonal."
@@ -27,7 +27,7 @@ WEEK = {
         "parts": [
             {"h": "El titular y el sustantivo: η αύξηση των τιμών", "blocks": [0, 1]},
             {"h": "Λέγεται ότι, φέρεται να: el «se dice» y el «habría»", "blocks": [2, 3]},
-            {"h": "Σύμφωνα με: las fuentes, las citas y el rumor", "blocks": [4, 5]},
+            {"h": "Σύμφωνα με: las fuentes, las citas y el rumor", "blocks": [4, 5, 6]},
         ],
         "blocks": [
             {
@@ -200,6 +200,75 @@ WEEK = {
                       why="*φέρεται να* es «habría»; *δήλωσε* y *ανακοίνωσε* tienen quien responda."),
                 ],
             },
+            {
+             "h": "Οι λόγοι, τα λόγια: dos plurales, dos sentidos",
+             "r": "Algunos masculinos en *-ος* tienen dos plurales, y cada uno dice otra cosa. De *ο λόγος*: **οι λόγοι** son las razones, o los discursos; **τα λόγια**, las palabras, lo que uno dice. De *ο χρόνος*: **τα χρόνια** son los años; **οι χρόνοι**, los tiempos del verbo.",
+             "table": {
+              "head": [
+               "Singular",
+               "Plural en -οι",
+               "Plural en -ια, -α"
+              ],
+              "rows": [
+               [
+                "ο λόγος",
+                "οι λόγοι: las razones, los discursos",
+                "τα λόγια: las palabras"
+               ],
+               [
+                "ο χρόνος",
+                "οι χρόνοι: los tiempos del verbo",
+                "τα χρόνια: los años"
+               ],
+               [
+                "ο καπνός",
+                "οι καπνοί: el humo",
+                "τα καπνά: el tabaco"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Υπάρχουν πολλοί *λόγοι* για αυτή την απόφαση.",
+               "Hay muchas razones para esta decisión."
+              ],
+              [
+               "Τα *λόγια* του υπουργού προκάλεσαν αντιδράσεις.",
+               "Las palabras del ministro provocaron reacciones."
+              ],
+              [
+               "Πέρασαν δέκα *χρόνια* από τις εκλογές.",
+               "Pasaron diez años desde las elecciones."
+              ],
+              [
+               "Με λίγα *λόγια*, δεν άλλαξε τίποτα.",
+               "En pocas palabras, no cambió nada."
+              ]
+             ],
+             "warn": "Lo que acompaña sigue el género del plural: *πολλ**οί** λόγοι*, pero *πολλ**ά** λόγια*; *για προσωπικ**ούς** λόγους*, por motivos personales.",
+             "q": [
+              {
+               "prompt": "«Por motivos personales» es…",
+               "answer": "για προσωπικούς λόγους",
+               "options": [
+                "για προσωπικούς λόγους",
+                "για προσωπικά λόγια",
+                "για προσωπικούς χρόνους"
+               ],
+               "why": "Son razones: *οι λόγοι*, y en acusativo *λόγους*."
+              },
+              {
+               "prompt": "«En pocas palabras» es…",
+               "answer": "με λίγα λόγια",
+               "options": [
+                "με λίγα λόγια",
+                "με λίγους λόγους",
+                "με λίγα χρόνια"
+               ],
+               "why": "Lo que se dice: *τα λόγια*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -308,6 +377,13 @@ WEEK = {
         ty(2, "Pasalo a cita textual: la cita adelante, después el verbo y el sujeto.", "Ο δήμαρχος δήλωσε ότι δεν ήξερε τίποτα.", "«Δεν ήξερα τίποτα», δήλωσε ο δήμαρχος.", ["\"Δεν ήξερα τίποτα\", δήλωσε ο δήμαρχος.", "Δεν ήξερα τίποτα, δήλωσε ο δήμαρχος."], "En la cita habla él: la persona cambia (*ήξερε → ήξερα*, semana 33). El verbo de cita va después: *δήλωσε ο δήμαρχος*."),
         fx(2, "Σύμφωνα με του υπουργού, η απόφαση δεν θα αλλάξει.", "του υπουργού", "τον υπουργό", "caso", "*σύμφωνα με* pide acusativo: *σύμφωνα με τον υπουργό*. El genitivo no va después de *με*."),
         di(2, "Σύμφωνα με πληροφορίες, το κανάλι θα κλείσει.", note="*Σύμφωνα* con υ y ω; *πληροφορίες* con η, dos ο y -ίες al final."),
+        # más práctica (4.6)
+        bl(6, ch(2, "Elegí la forma correcta.", "Ο υπουργός παραιτήθηκε για προσωπικούς ___.", "λόγους", ["λόγους", "λόγια", "λόγοι"], "Son motivos → *οι λόγοι*, en acusativo.")),
+        bl(6, ch(2, "Elegí la forma correcta.", "Τα ___ του προέδρου ήταν σκληρά.", "λόγια", ["λόγια", "λόγοι", "λόγους"], "Lo que dijo → *τα λόγια*.")),
+        bl(6, cz(2, "Completá.", "Υπάρχουν πολλοί ___ για αυτή την απόφαση. (razones)", "λόγοι", note="Razones → *οι λόγοι*.")),
+        bl(6, cz(2, "Completá.", "Με λίγα ___, δεν άλλαξε τίποτα. (palabras)", "λόγια", note="Lo que se dice → *τα λόγια*.")),
+        bl(6, cz(2, "Completá.", "Πέρασαν πέντε ___ από τις εκλογές. (años)", "χρόνια", note="Los años → *τα χρόνια*.")),
+        bl(6, fx(2, "Παραιτήθηκε για προσωπικά λόγια.", "προσωπικά λόγια", "προσωπικούς λόγους", "lexico", "Son motivos, no palabras: *λόγους*.")),
     ],
     "lecturas": [
         {

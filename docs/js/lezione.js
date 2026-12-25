@@ -627,7 +627,13 @@
             // whose answer has been on the screen: the rest of the table comes later
             var vistas = " " + llano(JSON.stringify([lesson.intro, lesson.blocks.slice(0, i), b.ex, b.r, b.h, b.table.head, rows.slice(0, to)])) + " ";
             var left = (b.q || []).filter(function (x) { return !asked[qkey({ prompt: x.prompt, stem: x.stem, answer: x.answer })]; });
-            var ya = left.filter(function (x) { return llano(x.answer).trim().split(" ").every(function (w) { return vistas.indexOf(" " + w + " ") >= 0; }); });
+            // nor what it asks about: «¿cómo se lee Wein?» waits for the row of *ei*
+            var faltan = " " + llano(JSON.stringify(rows.slice(to))) + " ";
+            var deDespues = function (x) {
+              return llano([x.stem || ""].concat(String(x.prompt || "").match(/\*[^*]+\*/g) || []).join(" ")).trim().split(" ")
+                .some(function (w) { return w.length > 2 && faltan.indexOf(" " + w + " ") >= 0 && vistas.indexOf(" " + w + " ") < 0; });
+            };
+            var ya = left.filter(function (x) { return !deDespues(x) && llano(x.answer).trim().split(" ").every(function (w) { return vistas.indexOf(" " + w + " ") >= 0; }); });
             var cq = left.length > 1 && ya.length ? handQuestion({ q: ya }, rnd, asked) : tableQuestion({ h: b.h, table: { head: b.table.head, rows: rows.slice(from, to), all: rows } }, rnd, asked, week);
             if (cq) { cq.block = i; ask(cq); }
           }

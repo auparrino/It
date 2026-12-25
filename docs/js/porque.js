@@ -272,6 +272,9 @@
     if (!course || !eligibleForBlock(it) || /^duel:/.test(it.id || "") || it.src === "duello") return null;
     var I = index(course);
     if (!I.N) return null;
+    // an exercise written for a block says which («lección 11.3»): nothing to guess
+    var de = /^(?:lección )?(\d+)\.(\d+)$/.exec(it.bl || it.topic || ""), suyo = de && (I.byWeek[+de[1]] || []).filter(function (x) { return x.i === +de[2]; })[0];
+    if (suyo) return found(suyo, 0, true);
     var P = DATA(), MIN = P.minScore || 6;
     var unlocked = Math.max(1, Math.min(52, ctx.unlocked || 52));
     var q = query(it), meta = metaOf(it), r;

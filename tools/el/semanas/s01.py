@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Las letras que ya leés",
-                "r": "Siete letras se escriben y suenan como las nuestras: **Α α, Ε ε, Ι ι, Ο ο, Κ κ, Μ μ, Τ τ**. Las vocales suenan siempre igual, claras como en castellano: no hay vocales abiertas, cerradas ni mudas.",
+                "r": "Siete letras se escriben y suenan como las nuestras: **Α α, Ε ε, Ι ι, Ο ο, Κ κ, Μ μ, Τ τ**. Las vocales suenan siempre igual, claras como en castellano: no hay vocales abiertas, cerradas ni mudas.",
                 "table": {"head": ["Mayúscula", "Minúscula", "Suena", "Ejemplo"], "rows": [
                     ["Α", "α", "a", "μαμά «mamá»"],
                     ["Ε", "ε", "e", "με «me»"],
@@ -56,7 +56,7 @@ WEEK = {
             },
             {
                 "h": "Las falsas amigas",
-                "r": "Estas letras se parecen a una nuestra, pero suenan a **otra**. Son pocas y hay que mirarlas dos veces: *Ρ ρ* es **r**, *Ν ν* es **n**, *Η η* es **i**, *Χ χ* es **j**, *Β β* es **v**, *Υ υ* es **i** y *ω* es **o**.",
+                "r": "Estas letras se parecen a una nuestra, pero suenan a **otra**. Son pocas y hay que mirarlas dos veces: *Ρ ρ* es **r**, *Ν ν* es **n**, *Η η* es **i**, *Χ χ* es **j**, *Β β* es **v**, *Υ υ* es **i** y *ω* es **o**.",
                 "table": {"head": ["Letra", "Parece", "Suena", "Ejemplo"], "rows": [
                     ["Ρ ρ", "una p", "r suave, la de «pero»", "νερό «neró», agua"],
                     ["Ν ν", "la minúscula, una v", "n", "ένα «éna», uno"],
@@ -306,7 +306,7 @@ WEEK = {
         ch(1, "¿Cómo se lee?", "ούζο", "«úzo»", ["«úzo»", "«oízo»", "«oúzo»"], "*ου* se lee «u», y el acento se escribe sobre la segunda letra."),
         ch(1, "¿Cómo se lee?", "είναι (es)", "«íne»", ["«íne»", "«éinai»", "«eíne»"], "*ει* = i y *αι* = e: «íne»."),
         ch(1, "¿Dónde va la fuerza?", "ευχαριστώ", "en la última sílaba: «efjaristó»", ["en la última sílaba: «efjaristó»", "en la primera: «éfjaristo»", "en la anteúltima: «efjarísto»"], "El acento escrito está sobre la *ώ* final."),
-        ch(1, "¿Cuál está bien escrita?", "«amigo»", "φίλος", ["φίλος", "φιλος", "φιλός"], "Sigma final (*ς*) y acento escrito: *φίλος*."),
+        ch(1, "¿Cuál está bien escrita?", "«amigo»", "φίλος", ["φίλος", "φιλος", "φιλός"], "La fuerza va adelante, «fílos», y se escribe: *φίλος*. Al final, *ς*."),
         ch(1, "¿Qué significa?", "ποτέ (con el acento en la última)", "nunca", ["nunca", "cuándo", "siempre"], "*ποτέ* es «nunca»; *πότε*, con el acento en la primera, es «cuándo»."),
         li(1, "ναι", ["ναι", "και", "με"], "*ναι* «ne»: sí."),
         ty(1, "Escribí en letras griegas, con el acento.", "«mamá»", "μαμά", note="*μ, α, μ, ά*: el acento, en la última. " + TON),

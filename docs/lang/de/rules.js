@@ -621,6 +621,7 @@
       versus: {},
       // escritas a mano; null: es para escribir (dos oraciones, un mensaje), no para elegir
       own: {
+        "de01-040": ["Guten Abend", "Gute Nacht", "Guten Tag"],
         "de49-017": ["Es ist darauf hingewiesen, dass die Daten aus dem Jahr 2020 stammen.", "Es sei darauf hingewiesen, das die Daten aus dem Jahr 2020 stammen.", "Es sei davon hingewiesen, dass die Daten aus dem Jahr 2020 stammen."],
         "de30-051": ["Er tut so, als ob er mich nicht sieht.", "Er tut so, als ob er würde mich nicht sehen.", "Er tut so, als er mich nicht sehen würde."],
         "de43-011": ["Er tut so, als ob er mich nicht kennt.", "Er tut so, als ob er würde mich nicht kennen.", "Er tut so, als er mich nicht kennen würde."],

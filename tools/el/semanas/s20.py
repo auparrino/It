@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 20 — Όταν ήμουν παιδί.  El imperfecto; όταν, δεν … πια; los plurales con una sílaba más."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 IMP = "Completá con el imperfecto."
 ANTES = "Pasá a «antes»: cambiá *τώρα* por *τότε* y poné el verbo en imperfecto."
@@ -323,6 +323,8 @@ WEEK = {
         tr(2, "Mis abuelos vivían en un pueblo.", "Οι παππούδες μου έμεναν σε ένα χωριό.", ["Οι παππούδες μου ζούσαν σε ένα χωριό.", "Οι παππούδες μου έμεναν σ' ένα χωριό.", "Οι παππούδες μου ζούσαν σ' ένα χωριό.", "Οι παππούδες μου μένανε σε ένα χωριό."], "*οι παππούδες*, con la sílaba de más. «Vivían»: *έμεναν* o *ζούσαν*, imperfecto."),
         fx(2, "Οι παππούς μου μένουν ακόμα στο χωριό.", "παππούς", "παππούδες", "plural", "*ο παππούς* → *οι παππούδες*: el plural suma *-δες*."),
         di(2, "Όταν ήμουν παιδί, δεν φοβόμουν τίποτα.", note="*όταν* con ό; *φοβόμουν* rima con *ήμουν*; y *τίποτα* va con *δεν*, como «no… nada»."),
+        # más práctica (4.6)
+        bl(4, ch(2, "Elegí la forma correcta.", "Παλιά, κάθε καλοκαίρι ___ στο χωριό.", "πηγαίναμε", ["πηγαίναμε", "πήγαμε", "πηγαίνουμε"], "«Íbamos», una y otra vez.")),
     ],
     "lecturas": [
         {

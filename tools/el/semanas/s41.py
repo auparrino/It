@@ -2,7 +2,7 @@
 """Semana 41 — Αφενός… αφετέρου.  Argumentar: επιπλέον, ωστόσο, εντούτοις, συνεπώς,
 επομένως, αφενός … αφετέρου, όχι μόνο … αλλά και, εξάλλου, άλλωστε; la modalidad
 (ενδέχεται, είναι πιθανό να, φαίνεται ότι, προφανώς)."""
-from base import q, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, TON  # noqa: F401
 
 SUMA = "Completá con un conector que suma («además»)."
 OPONE = "Completá con «sin embargo»."
@@ -420,12 +420,12 @@ WEEK = {
         ty(2, "Decilo más formal, con ενδέχεται.", "Μπορεί να αργήσω λίγο.", "Ενδέχεται να αργήσω λίγο.", note="*ενδέχεται να* ocupa el lugar de *μπορεί να* y no cambia nada más: es impersonal, como *πρέπει*."),
         fx(2, "Αμφιβάλλω να έρθει ο Νίκος.", "να", "αν θα", "conector", "«Dudo que venga» lleva subjuntivo en castellano, pero *αμφιβάλλω* va con *αν*: *Αμφιβάλλω αν θα έρθει ο Νίκος*.", ["Αμφιβάλλω αν ο Νίκος θα έρθει."]),
         # lo que piden los programas oficiales y no estaba
-        ch(2, "Elegí la forma correcta.", "Το ___ βρεις καλή δουλειά σήμερα δεν είναι εύκολο.", "να", ["να", "ότι", "που"], "Es una idea, todavía no pasó → *το **να***."),
-        ch(2, "Elegí la forma correcta.", "Το ___ ήρθες στο νοσοκομείο σημαίνει πολλά για μένα.", "ότι", ["ότι", "να", "αν"], "Pasó de verdad → *το **ότι***."),
-        cz(2, "Completá.", "Το ___ ζήσεις στο εξωτερικό είναι μεγάλη εμπειρία. (una idea)", "να", note="*Το να* + verbo: nuestro «**el** vivir afuera»."),
-        cz(2, "Completá.", "Το ___ ότι δεν απάντησε λέει πολλά. (el hecho)", "γεγονός", note="*Το γεγονός ότι* es «el hecho de que»."),
-        cz(2, "Completá.", "Το ___ έφυγε χωρίς να πει τίποτα λέει πολλά. (pasó)", "ότι", note="Es un hecho → *το ότι*."),
-        fx(2, "Το ότι βρεις σπίτι στην Αθήνα είναι δύσκολο.", "ότι", "να", "conector", "Es una idea, no pasó: *το να βρεις*."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Το ___ βρεις καλή δουλειά σήμερα δεν είναι εύκολο.", "να", ["να", "ότι", "που"], "Es una idea, todavía no pasó → *το **να***.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Το ___ ήρθες στο νοσοκομείο σημαίνει πολλά για μένα.", "ότι", ["ότι", "να", "αν"], "Pasó de verdad → *το **ότι***.")),
+        bl(8, cz(2, "Completá.", "Το ___ ζήσεις στο εξωτερικό είναι μεγάλη εμπειρία. (una idea)", "να", note="*Το να* + verbo: nuestro «**el** vivir afuera».")),
+        bl(8, cz(2, "Completá.", "Το ___ ότι δεν απάντησε λέει πολλά. (el hecho)", "γεγονός", note="*Το γεγονός ότι* es «el hecho de que».")),
+        bl(8, cz(2, "Completá.", "Το ___ έφυγε χωρίς να πει τίποτα λέει πολλά. (pasó)", "ότι", note="Es un hecho → *το ότι*.")),
+        bl(8, fx(2, "Το ότι βρεις σπίτι στην Αθήνα είναι δύσκολο.", "ότι", "να", "conector", "Es una idea, no pasó: *το να βρεις*.")),
     ],
     "lecturas": [
         {

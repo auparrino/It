@@ -33,9 +33,11 @@
   function cuantas(r, b) { return b && b.n && !hecha(b) ? Math.min(OTRA, r.n) : r.n; }
   function hecha(b) { return !!b && (b.pct >= PASA || b.n >= 2); }
   // The practice of the week: { done, of, next, list: [{ id, name, para, n, pct, done }] }
+  // in the first week there is nothing before it to mix with
+  function paraQue(r, w) { return r.id === "mezclar" && +w === 1 ? "todo lo de la semana, salteado" : r.para; }
   function plan(state, week) {
     var ws = (state.weekStats || {})[week] || {}, b = ws.rondas;
-    var list = LISTA.map(function (r) { var x = b && b[r.id]; return { id: r.id, name: r.name, para: r.para, n: cuantas(r, x), pct: x ? x.pct : null, done: hecha(x) }; });
+    var list = LISTA.map(function (r) { var x = b && b[r.id]; return { id: r.id, name: r.name, para: paraQue(r, week), n: cuantas(r, x), pct: x ? x.pct : null, done: hecha(x) }; });
     var left = list.filter(function (r) { return !r.done; });
     // the weeks practised before there were rounds: twenty right answers
     var old = !b && (ws.right || 0) >= 20;
@@ -157,7 +159,7 @@
     return hecha(x);
   }
 
-  var api = { LISTA: LISTA, PASA: PASA, byId: byId, plan: plan, build: build, done: done };
+  var api = { LISTA: LISTA, PASA: PASA, byId: byId, paraQue: paraQue, plan: plan, build: build, done: done };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Rondas = api;
 })(typeof window !== "undefined" ? window : globalThis);

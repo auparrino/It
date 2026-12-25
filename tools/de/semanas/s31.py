@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Semana 31 — Das muss gemacht werden (B1): pasiva con modales, pasiva en Perfekt y Zustandspassiv."""
-from base import q, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
+from base import q, bl, ch, li, cz, tr, ty, fx, di, MAY  # noqa: F401
 
 
 def _mix(*slots):
@@ -364,11 +364,11 @@ WEEK = {
         cz(2, "Escribí la forma de *werden* que falta.", "Ich ___ den Wasserhahn gern selbst reparieren, aber ich habe keine Zeit.", "würde", note="Repaso de la semana 25: lo que harías → *würde* + infinitivo, con ü. *wurde* (sin ü) es el pasado."),
         cz(2, "Escribí *als* o *wie*.", "Der neue Drucker ist genauso laut ___ der alte.", "wie", note="Repaso de la semana 16: igualdad (*so*, *genauso* + adjetivo) → *wie*. *als* solo después de un comparativo: *lauter als*."),
         # lo que la lección explicaba y casi no se practicaba
-        ch(2, "Elegí la forma correcta.", "Mein Vater ist sehr ___, fast zwei Meter.", "groß", ["groß", "hoch", "laut"], "Una persona es *groß*, aunque mida dos metros."),
-        ch(2, "Elegí la forma correcta.", "Der Lohn ist hier leider sehr ___.", "niedrig", ["niedrig", "klein", "leise"], "Un sueldo es un número → *niedrig*."),
-        ch(2, "Elegí la forma correcta.", "Sprich bitte ___, wir sind in der Bibliothek!", "leiser", ["leiser", "niedriger", "kleiner"], "La voz → *leise*, *leiser*."),
-        cz(2, "Completá.", "Die Preise sind zu ___. (altos)", "hoch", note="Un precio es un número → *hoch*."),
-        cz(2, "Completá.", "Mach die Musik aus, sie ist zu ___! (alta)", "laut", note="La música se oye → *laut*."),
-        fx(2, "Meine Schwester ist höher als ich.", "höher", "größer", "adjetivo", "Entre personas se compara con *größer*. *Höher* es una torre."),
+        bl(8, ch(2, "Elegí la forma correcta.", "Mein Vater ist sehr ___, fast zwei Meter.", "groß", ["groß", "hoch", "laut"], "Una persona es *groß*, aunque mida dos metros.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Der Lohn ist hier leider sehr ___.", "niedrig", ["niedrig", "klein", "leise"], "Un sueldo es un número → *niedrig*.")),
+        bl(8, ch(2, "Elegí la forma correcta.", "Sprich bitte ___, wir sind in der Bibliothek!", "leiser", ["leiser", "niedriger", "kleiner"], "La voz → *leise*, *leiser*.")),
+        bl(8, cz(2, "Completá.", "Die Preise sind zu ___. (altos)", "hoch", note="Un precio es un número → *hoch*.")),
+        bl(8, cz(2, "Completá.", "Mach die Musik aus, sie ist zu ___! (alta)", "laut", note="La música se oye → *laut*.")),
+        bl(8, fx(2, "Meine Schwester ist höher als ich.", "höher", "größer", "adjetivo", "Entre personas se compara con *größer*. *Höher* es una torre.")),
     ],
 }
