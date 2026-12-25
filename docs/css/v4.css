@@ -443,3 +443,13 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 
 /* una terminación (-am, -st) no se corta después del guion */
 .nw { white-space: nowrap; }
+
+/* una regla larga, en trozos: la idea en su recuadro, párrafos cortos, las palabras en lista */
+.rule-p { margin: 12px 0 0; line-height: 1.55; }
+.rule-c { margin: 16px 0 6px; font-weight: 600; }
+.rule-l { margin: 0; }
+.rule-l > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 10px; padding: 7px 0; border-top: 1px dashed color-mix(in srgb, var(--tin) 18%, transparent); }
+.rule-l dt, .rule-l dd { margin: 0; line-height: 1.4; overflow-wrap: anywhere; }
+.rule-u { margin: 12px 0 0; padding: 0; list-style: none; }
+.rule-u li { padding: 9px 0 9px 12px; border-left: 3px solid color-mix(in srgb, var(--prim) 35%, transparent); margin: 0 0 6px; line-height: 1.5; }
+.rule-u + .rule-p, .rule-l + .rule-p { margin-top: 16px; }

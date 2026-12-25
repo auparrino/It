@@ -2653,7 +2653,7 @@
     // The key first: the question that decides, its pictures and what to remember it by (claves.js)
     if (b.clave && A && window.Claves) html += Claves.tarjeta(b.clave);
     // La regla corta primero; el detalle, plegado.
-    if (b.r && A) html += '<p class="rule">' + mk(b.r) + "</p>";
+    if (b.r && A) html += reglaHtml(b.r, "");
     if (A) (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });
     if (A && b.fig && window.Mapas) html += Mapas.figure(b.fig);
 
@@ -2814,10 +2814,19 @@
       : '<p class="notice-res no">Elegiste «' + esc(st.pick) + "», pero es «<b>" + esc(st.n.answer) + "</b>». " + mk(st.n.no || "") + "</p>";
   }
   // 📐 The rule, alone (with its table when it is small).
+  // The rule in pieces (Lezione.partes): the idea in its box, short paragraphs, the words as a list.
+  function reglaHtml(r, cls) {
+    if (!r) return "";
+    return Lezione.partes(r).map(function (x) {
+      return x.k === "idea" ? '<p class="rule' + (cls ? " " + cls : "") + '">' + mk(x.t) + "</p>"
+        : x.k === "p" ? '<p class="rule-p">' + mk(x.t) + "</p>"
+        : (x.t ? '<p class="rule-c">' + mk(x.t) + "</p>" : "") + (x.k === "puntos" ? '<ul class="rule-u">' + x.items.map(function (y) { return "<li>" + mk(y) + "</li>"; }).join("") + "</ul>" : '<dl class="rule-l">' + x.items.map(function (y) { return "<div><dt>" + mk(y[0]) + "</dt><dd>" + mk(y[1]) + "</dd></div>"; }).join("") + "</dl>");
+    }).join("");
+  }
   function renderRule(b, i) {
     var nh = noticeHead(i);
     var html = '<section class="blk">' + stepBadge("📐", "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") + (b.clave && window.Claves ? Claves.tarjeta(b.clave) : "") +
-      (b.r ? '<p class="rule solo">' + mk(b.r) + "</p>" : "");
+      reglaHtml(b.r, "solo");
     (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });
     if (b.fig && window.Mapas) html += Mapas.figure(b.fig);
     if (b.table && Lezione.smallTable(b.table)) html += renderBlock({ table: b.table }, i, "a").replace(/^<section class="blk">|<\/section>$/g, "");

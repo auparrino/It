@@ -682,7 +682,56 @@
     return (r.split("*").length - 1) % 2 === 0 ? r : "";
   }
 
-  var api = { reason: reason, steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
+  /* A long rule, in pieces to be read on a phone: the idea first, the rest in short
+     paragraphs, and a run of «*palabra* (qué es), *palabra* (qué es)…» as a list.
+     Nothing is left out: only laid out.  → [{ k: "idea" | "p" | "lista", t, items: [[palabra, qué es], …] }] */
+  function trozos(t, sep) {                                 // cut at sep, outside parentheses, quotations and marks
+    var out = [], n = 0, q = 0, de = 0, ast = 0;
+    for (var i = 0; i < t.length; i++) {
+      var c = t[i];
+      if (c === "(") n++; else if (c === ")") n--; else if (c === "«") q++; else if (c === "»") q--; else if (c === "*") ast ^= 1;
+      else if (!n && !q && !ast && sep.test(c) && t[i + 1] === " ") { out.push(t.slice(de, i)); de = i + 2; }
+    }
+    out.push(t.slice(de)); return out;
+  }
+  function lista(s) {
+    var i = -1, n = 0; for (var k = 0; k < s.length; k++) { if (s[k] === "(") n++; else if (s[k] === ")") n--; else if (s[k] === ":" && !n && s[k + 1] === " ") { i = k; break; } }
+    var cab = i > 0 && i < 90 ? s.slice(0, i + 1) : "", l = trozos((cab ? s.slice(i + 2) : s).replace(/\.$/, ""), /[,;]/), items = [];
+    if (l.length < 4 || (cab.split("*").length - 1) % 2) return null;
+    for (k = 0; k < l.length; k++) { var m = /^(?:y |e )?(\*[^*]+\*)\s+\((.+)\)$/.exec(l[k].trim()); if (!m) return null; items.push([m[1], m[2]]); }
+    return { k: "lista", t: cab, items: items };
+  }
+  // «A da a; B da b; C da c»: one line each.  With its heading, if there is one («Las fórmulas: …»).
+  function puntos(s) {
+    var l = trozos(s, /;/), cab = ""; if (l.length < 3) return null;
+    var m = /^(.{3,110}?):\s+(?=\*)/.exec(l[0]); if (m && !((m[1].split("*").length - 1) % 2) && m[1].split("(").length === m[1].split(")").length) { cab = m[1] + ":"; l[0] = l[0].slice(m[0].length); }
+    l = l.map(function (x) { return x.trim().replace(/^(?:y|e|o) (?=\*)/, ""); });
+    if (!l.every(function (x) { return /^\*/.test(x) && !((x.split("*").length - 1) % 2); })) return null;
+    return { k: "puntos", t: cab, items: l };
+  }
+  function partes(r) {
+    r = String(r || "").trim();
+    var H = root.Hoja; if (r.length <= 260 || !H) return [{ k: "idea", t: r }];
+    var fr = [], pend = ""; H.frases(r).forEach(function (f) { var s = (pend ? pend + " " : "") + r.slice(f[0], f[1]); if ((s.split("*").length - 1) % 2) pend = s; else { fr.push(s); pend = ""; } });
+    if (pend) { if (fr.length) fr[fr.length - 1] += " " + pend; else fr.push(pend); }
+    // «… termina. **-ησα** da…»: a sentence that begins by its word in bold, in small letters
+    fr = [].concat.apply([], fr.map(function (s) { return s.split(/(?<=[^\s.]\.)\s+(?=\*\*[^*]+\*\* )/).reduce(function (o, x) { var u = o.length - 1; if (u >= 0 && ((o[u].split("*").length - 1) % 2 || o[u].split("(").length > o[u].split(")").length)) o[u] += " " + x; else o.push(x); return o; }, []); }));
+    var out = [], neg = fr.map(function (s) { return /^(?:Y |Pero )?\*\*/.test(s); });
+    fr.forEach(function (s, i) {
+      var l = lista(s) || i && puntos(s), u = out[out.length - 1];
+      // «**υπέρ** es… **εναντίον** es…»: each one, its line
+      if (!l && i && neg[i] && (neg[i - 1] && i > 1 || neg[i + 1])) { if (u && u.k === "puntos" && u.fila) return void u.items.push(s); l = { k: "puntos", t: "", items: [s], fila: true }; }
+      if (l && !u && !l.t) l = null;
+      if (l && !u) { out.push({ k: "idea", t: l.t }); l.t = ""; }                       // the heading of the first list is the idea
+      if (l) out.push(l);
+      else if (!u) out.push({ k: "idea", t: s });
+      else if (!u.items && u.t.length + s.length < (u.k === "idea" ? 170 : 200)) u.t += " " + s;
+      else out.push({ k: "p", t: s });
+    });
+    return out;
+  }
+
+  var api = { partes: partes, reason: reason, steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Lezione = api;
 })(this);

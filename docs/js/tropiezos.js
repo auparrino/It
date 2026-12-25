@@ -70,6 +70,16 @@
     // the same words: only the order changes
     if (ga.length === ta.length && junta(ga) === junta(ta)) return D.orden ? sal(D.orden(ga, ta, String(answer), week || 52, U)) : null;
     if (!c.mal.length && c.bien.length === 1 && D.falta) return sal(D.falta(pela(c.bien[0]), ta, c.b.findIndex(function (x) { return x.x; }), week || 52, U));
+    // two or three words changed, each in its place: every one by itself, with the rest right
+    if (ga.length === ta.length && c.mal.length > 1 && c.mal.length < 4 && c.mal.length === c.bien.length && c.a.every(function (x, i) { return x.x === c.b[i].x; })) {
+      var l = [], puestos = 0; c.a.forEach(function (x, i) {
+        if (!x.x) return;
+        var uno = c.b.map(function (y, j) { return j === i ? x.w : y.w; }).join(" "), r1 = entre(uno, answer, week); puestos++;
+        if (r1 && !l.some(function (y) { return y.exp === r1.exp; })) l.push({ hint: r1.hint, exp: r1.exp, label: r1.label, mal: pela(x.w) });
+      });
+      if (!l.length) return null;
+      return { label: l[0].label, d: "", hint: "Hay " + (puestos === 2 ? "dos" : "tres") + " cosas. Empezá por *" + l[0].mal + "*: " + l[0].hint.replace(/^([¿«]*)(\p{Lu})/u, function (m, x, y) { return x + y.toLowerCase(); }), exp: l.slice(0, 2).map(function (y) { return y.exp; }).join(" ") };
+    }
     if (c.mal.length !== 1 || c.bien.length > 1) return null;
     var m = low(c.mal[0]), b = low(c.bien[0]), at = -1, pos = 0, re = null;
     c.b.forEach(function (x) { if (x.x && at < 0) at = pos; pos += x.w.length + 1; });
