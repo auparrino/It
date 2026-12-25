@@ -1376,10 +1376,10 @@
       }
       // A viagem foi longo · As informações foi
       if (/^(?:o|a|os|as)$/.test(w) && nounGN(n.replace(/ões$/, "ão").replace(/s$/, "")) && (i === 0 || t.start || /^(?:que|mas|porque|e)$/.test(p) || tk[i - 1].p) && /^(?:foi|é|era|está|estava|ficou|foram|são|eram|estão|estavam|ficaram)$/.test(n2)) {
-        var plu = w.length > 1, uno = /^(?:foi|é|era|está|estava|ficou)$/.test(n2), nx = W(i + 3), nx2 = /^(?:muito|bem|tão|mais|bastante|pouco|um)$/.test(nx) ? W(i + 4) : nx, q2 = nx2 === nx ? i + 3 : i + 4;
+        var plu = w.length > 1, uno = /^(?:foi|é|era|está|estava|ficou)$/.test(n2), nx = W(i + 3), nx2 = /^(?:muito|bem|tão|mais|bastante|pouco|um)$/.test(nx) ? W(i + 4) : nx, posAdj = nx2 === nx ? i + 3 : i + 4;
         if (plu && uno && !(p === "que")) push(i + 2, 1, "concordancia", "El sujeto es plural: " + it({ foi: "foram", "é": "são", era: "eram", "está": "estão", estava: "estavam", ficou: "ficaram" }[n2]) + ".");
-        else if (!plu && w === "a" && /^(?:long|curt|cansativ|bonit|fei|car|barat|nov|velh|pequen|boníssim|maravilhos|perigos|clar|pront|abert|fechad|cheí|chei|vazi|limp|suj|segur|quebrad|demorad|complicad|necessári|ótim|péssim)o$/.test(nx2)) push(q2, 1, "genero", "Concuerda con " + it("a " + n) + ": " + it(nx2.slice(0, -1) + "a") + ".");
-        else if (!plu && w === "o" && /^(?:long|curt|cansativ|bonit|fei|car|barat|nov|velh|pequen|maravilhos|perigos|clar|pront|abert|fechad|chei|vazi|limp|suj|segur|quebrad|demorad|complicad|necessári|ótim|péssim)a$/.test(nx2)) push(q2, 1, "genero", "Concuerda con " + it("o " + n) + ": " + it(nx2.slice(0, -1) + "o") + ".");
+        else if (!plu && w === "a" && /^(?:long|curt|cansativ|bonit|fei|car|barat|nov|velh|pequen|boníssim|maravilhos|perigos|clar|pront|abert|fechad|cheí|chei|vazi|limp|suj|segur|quebrad|demorad|complicad|necessári|ótim|péssim)o$/.test(nx2)) push(posAdj, 1, "genero", "Concuerda con " + it("a " + n) + ": " + it(nx2.slice(0, -1) + "a") + ".");
+        else if (!plu && w === "o" && /^(?:long|curt|cansativ|bonit|fei|car|barat|nov|velh|pequen|maravilhos|perigos|clar|pront|abert|fechad|chei|vazi|limp|suj|segur|quebrad|demorad|complicad|necessári|ótim|péssim)a$/.test(nx2)) push(posAdj, 1, "genero", "Concuerda con " + it("o " + n) + ": " + it(nx2.slice(0, -1) + "o") + ".");
       }
       if (/^(?:preciso|precisa|precisamos|precisam|precisava)$/.test(w) && n === "de" && n2 === "que" && W(i + 3)) push(i, 3, "preposicion", "Delante de *que* el *de* cae, y el verbo va en subjuntivo: " + it(w + " que você me ajude") + ".");
       if (/^(?:gostaria|gostaríamos|gostariam)$/.test(w) && /(?:ar|er|ir|or|ôr)$/.test(n)) push(i, 1, "gostar", "*Gostar* lleva siempre *de*: " + it(w + " de " + n) + ".");
