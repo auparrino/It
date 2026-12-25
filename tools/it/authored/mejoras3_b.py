@@ -147,7 +147,7 @@ ITEMS = [
     # ================= Settimana 46: suffissi e alterazione =================
     _tr("m3-46-01", 46, S46,
         "Te traje un regalito para tu cumpleaños, nada importante.",
-        ["Ti ho portato un {pensierino|regalino} per il {tuo |}compleanno, {niente|nulla} di {importante|speciale}."],
+        ["Ti ho portato un {pensierino|regalino} per il {tuo |}compleanno, {niente|nulla} di {importante|speciale|che}."],
         "*Pensierino* (de *pensiero*) es el regalo chico y simbólico; *regalino* también va. El "
         "diminutivo le quita importancia, como en castellano."),
     _tr("m3-46-02", 46, S46,

@@ -301,7 +301,7 @@ ch(21, CI, "Il tuo progetto? ___ trovo molto interessante.", ["Lo", "Ci", "Ne"],
    prompt="Elegí el pronombre.")
 
 tr(28, CI, "Lo intenté varias veces, pero al final no pude.",
-   _combo("Ci ho provato ", ["più volte", "diverse volte", "varie volte", "molte volte"],
+   _combo(["Ci ho provato ", "Ho provato "], ["più volte", "diverse volte", "varie volte", "molte volte"],
           ", ma alla fine non ", ["ci sono riuscito", "ci sono riuscita", "ce l'ho fatta"]),
    CIA + " *Alla fine* (al final) cierra la frase; *ma* contrasta.")
 tr(28, CI, "Pensalo bien, ya que después no podés cambiar de idea.",

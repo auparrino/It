@@ -1652,6 +1652,20 @@ def main() -> None:
         w["vocab"] = best
         given.update(v[0] for v in best)
     print("palabras de la semana: %d en total" % sum(len(w["vocab"]) for w in weeks))
+    # The second set of the week («Más palabras»): frequent words no week
+    # taught, to be recognised (tools/it/bank/parole_piu.py).
+    from bank.parole_piu import PAROLE_PIU
+    twice = [e[0] for w in weeks for e in PAROLE_PIU.get(w["week"], []) if e[0] in given]
+    if twice:
+        raise SystemExit("parole_piu.py repite palabras de la semana: %s" % ", ".join(twice))
+    for w in weeks:
+        for entry in PAROLE_PIU.get(w["week"], []):
+            if ex_week(entry[2]) > w["week"]:
+                raise SystemExit("semana %d: el ejemplo de «%s» (parole_piu.py) usa gramática de la semana %d: %s"
+                                 % (w["week"], entry[0], ex_week(entry[2]), entry[2]))
+        if w["week"] in PAROLE_PIU:
+            w["mas"] = [list(e) for e in PAROLE_PIU[w["week"]]]
+    print("más palabras: %d" % sum(len(w.get("mas", [])) for w in weeks))
     if late_examples:
         print("  palabras que esperan a una semana posterior (su ejemplo usa gramática que falta): %d"
               % len({k for _, k, _ in late_examples}))

@@ -2352,7 +2352,10 @@
     "type": "cloze",
     "stem": "Non c'è ___ in giro. (por ahí)",
     "answer": "nessuno",
-    "alt": ["niente", "nulla"],
+    "alt": [
+     "niente",
+     "nulla"
+    ],
     "note": "Nadie con non: nessuno. Con niente también es italiano, pero dice «no hay nada por ahí»."
    },
    {
@@ -2627,7 +2630,8 @@
     "answer": "In tutti e quattro i ristoranti i camerieri sono antipatici.",
     "alt": [
      "In ognuno dei quattro ristoranti i camerieri sono antipatici.",
-     "In tutti e quattro i ristoranti i camerieri sono sgradevoli."
+     "In tutti e quattro i ristoranti i camerieri sono sgradevoli.",
+     "Nei quattro ristoranti i camerieri sono antipatici."
     ],
     "note": "Tutti e + número + artículo + sustantivo."
    },

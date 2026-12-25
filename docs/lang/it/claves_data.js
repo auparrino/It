@@ -703,6 +703,9 @@
       clave: "Como «el paraguas, los paraguas»: *portachiavi* ya trae el plural puesto. El resto agrega el suyo al final, como «pasaporte**s**»." },
 
     // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "ahora-o-en-realidad", es: ["en realidad", "actualmente", "al final"], week: 33, b: { "33.8": "Si sabés inglés" }, d: [], pide: "¿Pasa ahora, corrijo algo, es por si acaso o es cómo terminó?",
+      g: [["attualmente", "ahora", "=**hoy** vive en Turín"], ["in realtà", "corrijo", "=parece fácil, pero **la verdad** es difícil"], ["eventualmente", "por si acaso", "=**si hace falta** te llamo"], ["alla fine", "cómo terminó", "=**después de todo eso** dijo que sí"]],
+      clave: "*Attualmente* es nuestro «actualmente», y punto. *Eventualmente* viene de «evento»: si el evento se da. El que engaña es el inglés: *actually* corrige y *eventually* cuenta el final." },
     { id: "me-sale-o-me-dejan", es: ["lograr", "poder", "no me sale", "saber"], week: 24, b: { "24.7": "Lograr" }, pide: "¿Te dejan, lo aprendiste, o te sale?",
       g: [["posso", "te dejan, tenés tiempo", "=hoy no **puedo**: trabajo"], ["so", "lo aprendiste", "=**sé** nadar"], ["riesco a", "te sale", "=no **me sale**, no logro"]],
       clave: "Cambiá «puedo» por «**me sale**»: si queda bien, *riesco a*. «No puedo dormir», no me sale: *non riesco a dormire*. «No puedo ir» no: *non posso*." }

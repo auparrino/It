@@ -128,8 +128,28 @@
     ["lontano", "lejos", "lento", "Suena a «lento», pero es lejos. *Vicino* = cerca."],
     ["compito", "tarea", "cómputo", "*I compiti* = los deberes."],
     ["squadra", "equipo", "cuadra (de la calle)", "La cuadra es *isolato*. *La mia squadra* = mi equipo de fútbol."],
-    ["stanza", "habitación / cuarto", "estancia (campo)", "*Una stanza doppia* = una habitación doble."]
+    ["stanza", "habitación / cuarto", "estancia (campo)", "*Una stanza doppia* = una habitación doble."],
+    // los que tira el inglés (para quien ya lo sabe): la trampa es la palabra inglesa
+    ["romanzo", "novela", "romance (en inglés, romance)", "*La novella* es un cuento largo."],
+    ["patente", "registro de conducir", "patente de invento (en inglés, patent)", "La de un invento es *brevetto*; la del auto, *targa*."],
+    ["tasto", "tecla / botón", "gusto (en inglés, taste)", "El gusto es *gusto* o *sapore*."],
+    ["delusione", "decepción", "delirio (en inglés, delusion)", "*Che delusione!* = ¡qué decepción!"],
+    ["libreria", "librería (se compran)", "biblioteca (en inglés, library)", "La biblioteca es *biblioteca*. *Libreria* es también el mueble."],
+    ["fattoria", "granja", "fábrica (en inglés, factory)", "La fábrica es *fabbrica*."],
+    ["crudo", "crudo", "grosero (en inglés, crude)", "Grosero es *volgare*. *Prosciutto crudo*: el jamón crudo."],
+    ["editore", "editorial (la empresa)", "el que corrige textos (en inglés, editor)", "El que corrige es *redattore*."],
+    ["argomento", "tema", "discusión (en inglés, argument)", "Una pelea es *lite* o *discussione*. *Cambiamo argomento* = cambiemos de tema."],
+    ["magazzino", "depósito", "revista (en inglés, magazine)", "La revista es *rivista*. *I grandi magazzini*: las tiendas por departamentos."],
+    ["pretendere", "exigir", "fingir (en inglés, pretend)", "Fingir es *fare finta*."],
+    ["eventualmente", "dado el caso", "al final (en inglés, eventually)", "Al final es *alla fine*."],
+    ["attualmente", "actualmente", "en realidad (en inglés, actually)", "En realidad es *in realtà*."],
+    ["casuale", "por azar", "informal (en inglés, casual)", "Informal es *informale*. *Un incontro casuale*: un encuentro de casualidad."],
+    ["sensibile", "sensible", "sensato (en inglés, sensible)", "Sensato es *ragionevole* o *sensato*."],
+    ["consistente", "considerable", "coherente (en inglés, consistent)", "Coherente es *coerente*."]
   ];
+  // la semana de cada uno, cuando no es la general: la que lo enseña
+  var FALSI_WEEKS = { romanzo: 11, patente: 12, tasto: 12, delusione: 19, libreria: 21, fattoria: 23, crudo: 22, editore: 24, argomento: 24,
+    magazzino: 29, pretendere: 30, eventualmente: 33, attualmente: 33, casuale: 33, sensibile: 44, consistente: 47 };
 
   /* ------------------------------------------------------------- capire */
 
@@ -404,6 +424,7 @@
     RULES: RULES,
     FALSI: FALSI,
     FALSI_WEEK: 11,
+    FALSI_WEEKS: FALSI_WEEKS,
     CAPIRE: CAPIRE,
     ui: { ponte: "Pasalo al italiano", falsi: "¿Qué significa en italiano?" }
   };

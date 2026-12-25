@@ -3295,6 +3295,14 @@
           sub: (doneV ? "" : seenV >= w.vocab.length ? "te falta escribir " + (needV - prodV) + " · " : "tanda " + tanda + " de " + tandas + " · ") +
             seenV + " de " + w.vocab.length + " vistas, " + prodV + " escritas" });
     }
+    /* «Más palabras» (4.8): the second set, only to be recognised.  It is what
+       takes the vocabulary to an advanced level; a week already behind keeps it
+       as an extra, so nobody finds an old week open again. */
+    if (w.mas && w.mas.length) {
+      var faltan = Drills.masLeft(w, state).length, vistas = w.mas.length - faltan;
+      m({ kind: "vocab2", done: !faltan, ico: "🧺", opt: w.week < (state.unlocked || 1) || undefined, title: "Más palabras",
+          sub: vistas + " de " + w.mas.length + " vistas · alcanza con reconocerlas" });
+    }
     // the practice: three rounds, each with its job, its count and its end (rondas.js)
     var pr = Rondas.plan(state, w.week), rn = pr.next;
     m({ kind: "play", done: pr.all, ico: "🎯", title: pr.all ? "La práctica de la semana" : "Ronda " + (pr.list.indexOf(rn) + 1) + " de " + pr.of + ": " + rn.name.toLowerCase(),
@@ -3457,7 +3465,7 @@
     }
     return out;
   }
-  var CORE = { lez: 1, vocab: 1, play: 1, play2: 1, duello: 1 };
+  var CORE = { lez: 1, vocab: 1, vocab2: 1, play: 1, play2: 1, duello: 1 };
   // From this week on, Dominala opens the next one (before, the lesson and
   // the twenty right answers, so as not to scare anyone off).
   var DOMINA_GATE = 5;
@@ -3496,7 +3504,7 @@
     if (pd && pd.type === "round" && pd.week === view.week && ((kind === "play" && pd.round.kind === "practica") || (pd.round.kind === kind && String(pd.round.arg || "") === String(arg || "")))) return resumePending();
     var w = course.weeks[view.week - 1];
     if (kind === "lez") startLezione(arg != null ? +arg : undefined);
-    else if (kind === "vocab") startRound("vocab");
+    else if (kind === "vocab" || kind === "vocab2") startRound(kind);
     else if (kind === "play") {
       if (w.week === 52 && window.EsameData) { view.screen = "esame"; render(); window.scrollTo(0, 0); }
       else if (w.boss) startRound("boss");
@@ -3666,7 +3674,7 @@
      in half teaches nothing).  Phrase sessions have none: they are for flow. */
   var WITH_LIVES = { round: 1, boss: 1, gym: 1 };
   // Only these rounds count towards unlocking the next grammar week.
-  var WEEK_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, vocab: 1, giorno: 1, debil: 1, domina: 1 };
+  var WEEK_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, vocab: 1, vocab2: 1, giorno: 1, debil: 1, domina: 1 };
   // Rounds whose answers count as the week's progress (review mixes weeks).
   var COUNT_KINDS = { round: 1, practica: 1, gym: 1, pausa: 1, boss: 1, vocab: 1, giorno: 1, debil: 1, domina: 1 };
 
@@ -3761,9 +3769,10 @@
         } catch (e) { /* salta */ }
       }
       items = Drills.firstRecognize(items, state, w.week);
-    } else if (kind === "vocab") items = Drills.withWordIntros(Drills.vocabSession(course, w, state), state);
+    } else if (kind === "vocab2") items = Drills.withWordIntros(Drills.masSession(course, w, state), state);
+    else if (kind === "vocab") items = Drills.withWordIntros(Drills.vocabSession(course, w, state), state);
     else if (kind === "ponte") items = Lab.ponteSession(state.cards, arg);
-    else if (kind === "falsi") items = Lab.falsiSession(state.cards);
+    else if (kind === "falsi") items = Lab.falsiSession(state.cards, state.unlocked || 1);
     else if (kind === "capire") items = Lab.capireSession(state.cards, arg, state.unlocked);
     else if (kind === "lettura") {
       var epL = Letture.byId(arg);
@@ -5652,7 +5661,7 @@
     } catch (e) { return null; }
   }
   var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
-                    scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", flojo: "Mi gramática", cual: "¿Cuál va?", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
+                    scene: "Frases", vocab: "Palabras de la semana", vocab2: "Más palabras", trampas: "Trampas del castellano", flojo: "Mi gramática", cual: "¿Cuál va?", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
                     ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", enredo: "Enredo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", oido: "El oído: ¿qué dijo?", calcos: "Suena bien, ¿pero se dice?", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",

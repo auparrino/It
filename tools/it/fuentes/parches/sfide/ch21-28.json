@@ -416,7 +416,10 @@
     "stem": "Avresti voluto finire il lavoro? – Sì, ___ (Sí, me habría gustado terminar el trabajo. Me gustaría terminarlo pronto.)",
     "answer": "avrei voluto finire il lavoro. Vorrei finirlo presto",
     "alt": [
-     "avrei voluto finire il lavoro. Lo vorrei finire presto"
+     "avrei voluto finire il lavoro. Lo vorrei finire presto",
+     "avrei voluto finirlo. Vorrei finirlo presto",
+     "avrei voluto finirlo. Lo vorrei finire presto",
+     "avrei voluto finire il lavoro. Mi piacerebbe finirlo presto"
     ],
     "note": "Avrei voluto + infinitivo para el pasado, vorrei + infinitivo para el futuro."
    }
