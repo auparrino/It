@@ -28,85 +28,29 @@ EXTRA_BLOCKS = {
   "warn": "«Volvió a llover» no se arma con *tornare*: es *piove di nuovo*."},
     ],
     29: [
-        {
-         "h": "Quedar: rimanere, stare bene, mettersi d'accordo",
-         "r": "Quedarse es *rimanere* o *restare*. La ropa te *sta bene*. Si sobra, *avanza*. Y quedar con alguien es *mettersi d'accordo* o *darsi appuntamento*.",
-         "table": {
-          "head": [
-           "Castellano",
-           "Italiano",
-           "Ejemplo"
-          ],
-          "rows": [
-           [
-            "quedarse",
-            "rimanere, restare",
-            "Rimango a casa."
-           ],
-           [
-            "quedar lindo",
-            "stare bene",
-            "Il rosso ti sta bene."
-           ],
-           [
-            "quedar, sobrar",
-            "avanzare, restare",
-            "È avanzata della pasta."
-           ],
-           [
-            "quedar con alguien",
-            "mettersi d'accordo",
-            "Ci siamo messi d'accordo per le otto."
-           ],
-           [
-            "quedar en un lugar",
-            "trovarsi, essere",
-            "Dove si trova l'albergo?"
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "*Sono rimasto* a casa.",
-           "Me quedé en casa."
-          ],
-          [
-           "Quel cappello ti *sta bene*!",
-           "¡Ese sombrero te queda lindo!"
-          ],
-          [
-           "Non *è avanzato* niente.",
-           "No quedó nada."
-          ],
-          [
-           "*Ci siamo messi d'accordo* per sabato.",
-           "Quedamos para el sábado."
-          ]
-         ],
-         "warn": "*Rimanere* no lleva «me»: *rimango*, nunca *mi rimango*. Y *mi sta bene* con una cosa que te proponen es «me parece bien».",
-         "q": [
-          {
-           "prompt": "«Te queda lindo ese saco.»",
-           "answer": "Quella giacca ti sta bene.",
-           "options": [
-            "Quella giacca ti sta bene.",
-            "Quella giacca ti rimane bene.",
-            "Quella giacca ti resta bella."
-           ],
-           "why": "La ropa te *sta*: *stare bene*."
-          },
-          {
-           "prompt": "«Quedó un poco de pan.»",
-           "answer": "È avanzato un po' di pane.",
-           "options": [
-            "È avanzato un po' di pane.",
-            "È stato bene un po' di pane.",
-            "Si è trovato d'accordo un po' di pane."
-           ],
-           "why": "Sobró: *avanzare*, y va con *essere*."
-          }
-         ]
-        },
+        {"h": "Rimanere, stare bene, mettersi d'accordo: quedar",
+  "q": [{"prompt": "«Te queda lindo ese saco.»",
+    "answer": "Quella giacca ti sta bene.",
+    "options": ["Quella giacca ti sta bene.", "Quella giacca ti rimane bene.", "Quella giacca ti resta bella."],
+    "why": "La ropa te *sta*: *stare bene*."},
+   {"prompt": "«Quedó un poco de pan.»",
+    "answer": "È avanzato un po' di pane.",
+    "options": ["È avanzato un po' di pane.", "È stato bene un po' di pane.", "Si è trovato d'accordo un po' di pane."],
+    "why": "Sobró: *avanzare*, y va con *essere*."}],
+  "r": ("Nuestro «quedar» se reparte. Quedarse en un lugar es *rimanere*: *rimango a casa*. Que "
+   "algo te quede lindo, *stare bene*: *ti sta bene*. Quedar con alguien, *mettersi "
+   "d'accordo*: *ci siamo messi d'accordo per sabato*."),
+  "table": {"head": ["Castellano", "Italiano", "Ejemplo"],
+   "rows": [["quedarse", "rimanere, restare", "Rimango a casa."],
+    ["quedar lindo", "stare bene", "Il rosso ti sta bene."],
+    ["quedar, sobrar", "avanzare, restare", "È avanzata della pasta."],
+    ["quedar con alguien", "mettersi d'accordo", "Ci siamo messi d'accordo per le otto."],
+    ["quedar en un lugar", "trovarsi, essere", "Dove si trova l'albergo?"]]},
+  "ex": [["*Sono rimasto* a casa.", "Me quedé en casa."],
+   ["Quel cappello ti *sta bene*!", "¡Ese sombrero te queda lindo!"],
+   ["Non *è avanzato* niente.", "No quedó nada."],
+   ["*Ci siamo messi d'accordo* per sabato.", "Quedamos para el sábado."]],
+  "warn": "*Rimanere* va sin «me»: *rimango*."},
     ],
     33: [
         {

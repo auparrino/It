@@ -3,76 +3,26 @@
 
 EXTRA_BLOCKS = {
     30: [
-        {
-         "h": "Gastar: spendere, consumare, sprecare",
-         "r": "La plata se *spende*. La nafta, la luz y el agua se *consumano*. Y si es al divino botón, plata, comida o tiempo, *sprecare*.",
-         "table": {
-          "head": [
-           "Italiano",
-           "Qué se gasta",
-           "Ejemplo"
-          ],
-          "rows": [
-           [
-            "spendere",
-            "plata",
-            "Ho speso venti euro."
-           ],
-           [
-            "consumare",
-            "nafta, luz, agua",
-            "La macchina consuma poco."
-           ],
-           [
-            "sprecare",
-            "algo, y al divino botón",
-            "Non sprecare il pane!"
-           ],
-           [
-            "risparmiare",
-            "lo contrario: ahorrar",
-            "Risparmio per le vacanze."
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "Quanto hai *speso*?",
-           "¿Cuánto gastaste?"
-          ],
-          [
-           "Il frigorifero vecchio *consuma* troppa corrente.",
-           "La heladera vieja gasta demasiada luz."
-          ],
-          [
-           "Abbiamo *sprecato* un'ora.",
-           "Perdimos una hora al divino botón."
-          ]
-         ],
-         "warn": "El participio de *spendere* es irregular: *ho **speso***. Y «gastar **en** zapatos» es *spendere **per** le scarpe*, o *in scarpe*.",
-         "q": [
-          {
-           "prompt": "«Gasté mucho.» (plata)",
-           "answer": "Ho speso molto.",
-           "options": [
-            "Ho speso molto.",
-            "Ho consumato molto.",
-            "Ho sprecato molto."
-           ],
-           "why": "Es plata, y nadie dijo que fuera al divino botón: *spendere*, *speso*."
-          },
-          {
-           "prompt": "«Este auto gasta poco.»",
-           "answer": "Questa macchina consuma poco.",
-           "options": [
-            "Questa macchina consuma poco.",
-            "Questa macchina spende poco.",
-            "Questa macchina spreca poco."
-           ],
-           "why": "Se acaba la nafta: *consumare*. Un auto no tiene billetera."
-          }
-         ]
-        },
+        {"h": "Spendere, consumare, sprecare: gastar",
+  "q": [{"prompt": "«Gasté mucho.» (plata)",
+    "answer": "Ho speso molto.",
+    "options": ["Ho speso molto.", "Ho consumato molto.", "Ho sprecato molto."],
+    "why": "Es plata, y nadie dijo que fuera al divino botón: *spendere*, *speso*."},
+   {"prompt": "«Este auto gasta poco.»",
+    "answer": "Questa macchina consuma poco.",
+    "options": ["Questa macchina consuma poco.", "Questa macchina spende poco.", "Questa macchina spreca poco."],
+    "why": "Se acaba la nafta: *consumare*. Un auto no tiene billetera."}],
+  "r": ("La plata se gasta con *spendere*: *ho speso venti euro*. La nafta, la luz o el agua, con"
+   " *consumare*. Y si es al divino botón, *sprecare*: *non sprecare il pane!*"),
+  "table": {"head": ["Italiano", "Qué se gasta", "Ejemplo"],
+   "rows": [["spendere", "plata", "Ho speso venti euro."],
+    ["consumare", "nafta, luz, agua", "La macchina consuma poco."],
+    ["sprecare", "algo, y al divino botón", "Non sprecare il pane!"],
+    ["risparmiare", "lo contrario: ahorrar", "Risparmio per le vacanze."]]},
+  "ex": [["Quanto hai *speso*?", "¿Cuánto gastaste?"],
+   ["Il frigorifero vecchio *consuma* troppa corrente.", "La heladera vieja gasta demasiada luz."],
+   ["Abbiamo *sprecato* un'ora.", "Perdimos una hora al divino botón."]],
+  "warn": "«Gastar **en** zapatos» es *spendere **per** le scarpe*."},
     ],
     32: [
         {
