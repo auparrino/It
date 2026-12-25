@@ -66,7 +66,7 @@ VOICES = {
            "m1": ("kokoro/pm_alex", 1.0), "m2": ("supertonic/M3", 1.0), "m3": ("supertonic/M4", 1.0),
            "f1": ("kokoro/pf_dora", 1.0), "f2": ("supertonic/F1", 1.0), "f3": ("supertonic/F3", 1.0)},
     "de": {"": ("de_DE-thorsten-medium", 1.0),
-           "leca": ("supertonic/F1", 1.0), "lecb": ("supertonic/M1", 1.0),
+           "leca": ("supertonic/F1", 1.0), "lecb": ("de_DE-thorsten-medium", 1.0),
            "m1": ("de_DE-thorsten-medium", 1.0), "m2": ("supertonic/M1", 1.0), "m3": ("supertonic/M3", 1.0),
            "f1": ("supertonic/F1", 1.0), "f2": ("supertonic/F3", 1.0), "f3": ("supertonic/F2", 1.0)},
     # Piper tiene una sola voz griega (de mujer): hasta la 5.0 los hombres eran ella, más grave.
