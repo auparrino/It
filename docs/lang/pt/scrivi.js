@@ -392,6 +392,8 @@
     if (h[w]) return { g: h[w], n: "s" };
     if (/s$/.test(w) && h[w.replace(/s$/, "")]) return { g: h[w.replace(/s$/, "")], n: "p" };
     if (/(ções|dades|agens)$/.test(w)) return { g: "f", n: "p" };
+    if (w === "coração") return { g: "m", n: "s" };
+    if (w === "corações") return { g: "m", n: "p" };
     if (/(ção|dade|agem)$/.test(w)) return { g: "f", n: "s" };
     return null;
   }
@@ -1366,6 +1368,26 @@
       // en un texto formal, «que tem muitos…» también es el «hay» del habla
       if (formal && w === "tem" && p === "que" && /^(muito|muitos|muitas|pouco|poucos|poucas|um|uma|uns|umas|vários|várias|mais|menos|algum|alguma|alguns|algumas|nenhum|nenhuma)$/.test(n))
         push(i, 1, "registro", REGNOTE("tem", "há") + " (*tem* por «hay» es del habla).", false, { level: "close", good: "há" });
+
+      /* 29 b. lo que se escapaba en un texto avanzado (5.0, auditorias/2026-12-version-5.0.md) */
+      if (/^(?:os|uns|muitos|todos|alguns|esses|estes|aqueles|nossos|meus|seus)$/.test(w)) {
+        var gPl = nounGN(n.replace(/ões$/, "ão").replace(/ns$/, "m").replace(/ais$/, "al").replace(/es$/, "e").replace(/s$/, ""));
+        if (/s$/.test(n) && gPl && gPl.g === "f" && !lemmas(n).length && !/^(?:avós|guias?|guardas?|caixas?|capitais|cabeças?|grandes?|estudantes?|jovens)$/.test(n)) push(i, 1, "genero", it(n) + " es femenino: " + it({ os: "as", uns: "umas", muitos: "muitas", todos: "todas", alguns: "algumas", esses: "essas", estes: "estas", aqueles: "aquelas", nossos: "nossas", meus: "minhas", seus: "suas" }[w] + " " + n) + ".");
+      }
+      // A viagem foi longo · As informações foi
+      if (/^(?:o|a|os|as)$/.test(w) && nounGN(n.replace(/ões$/, "ão").replace(/s$/, "")) && (i === 0 || t.start || /^(?:que|mas|porque|e)$/.test(p) || tk[i - 1].p) && /^(?:foi|é|era|está|estava|ficou|foram|são|eram|estão|estavam|ficaram)$/.test(n2)) {
+        var plu = w.length > 1, uno = /^(?:foi|é|era|está|estava|ficou)$/.test(n2), nx = W(i + 3), nx2 = /^(?:muito|bem|tão|mais|bastante|pouco|um)$/.test(nx) ? W(i + 4) : nx, q2 = nx2 === nx ? i + 3 : i + 4;
+        if (plu && uno && !(p === "que")) push(i + 2, 1, "concordancia", "El sujeto es plural: " + it({ foi: "foram", "é": "são", era: "eram", "está": "estão", estava: "estavam", ficou: "ficaram" }[n2]) + ".");
+        else if (!plu && w === "a" && /^(?:long|curt|cansativ|bonit|fei|car|barat|nov|velh|pequen|boníssim|maravilhos|perigos|clar|pront|abert|fechad|cheí|chei|vazi|limp|suj|segur|quebrad|demorad|complicad|necessári|ótim|péssim)o$/.test(nx2)) push(q2, 1, "genero", "Concuerda con " + it("a " + n) + ": " + it(nx2.slice(0, -1) + "a") + ".");
+        else if (!plu && w === "o" && /^(?:long|curt|cansativ|bonit|fei|car|barat|nov|velh|pequen|maravilhos|perigos|clar|pront|abert|fechad|chei|vazi|limp|suj|segur|quebrad|demorad|complicad|necessári|ótim|péssim)a$/.test(nx2)) push(q2, 1, "genero", "Concuerda con " + it("o " + n) + ": " + it(nx2.slice(0, -1) + "o") + ".");
+      }
+      if (/^(?:preciso|precisa|precisamos|precisam|precisava)$/.test(w) && n === "de" && n2 === "que" && W(i + 3)) push(i, 3, "preposicion", "Delante de *que* el *de* cae, y el verbo va en subjuntivo: " + it(w + " que você me ajude") + ".");
+      if (/^(?:gostaria|gostaríamos|gostariam)$/.test(w) && /(?:ar|er|ir|or|ôr)$/.test(n)) push(i, 1, "gostar", "*Gostar* lleva siempre *de*: " + it(w + " de " + n) + ".");
+      if (w === "sem" && n === "embargo") push(i, 2, "espanol", "Es castellano: en portugués, " + it("no entanto") + " o " + it("porém") + ".");
+      if (w === "tu" && /^(?:por|com|de|em|para|a|sem|sobre)$/.test(p) && nounGN(n) && (!lemmas(n).length || /^(?:por|com|sem|sobre)$/.test(p) && !W(i + 2))) push(i, 1, "posesivo", "«Tu» delante de un sustantivo es " + it(nounGN(n).g === "f" ? "sua" : "seu") + " (o " + it(nounGN(n).g === "f" ? "tua" : "teu") + ").");
+      if (w === "em" && /^(?:segunda|terça|quarta|quinta|sexta)(?:-feira)?$|^(?:sábado|domingo)$/.test(n)) push(i, 1, "contraccion", "El día lleva artículo: " + it((/^(?:sábado|domingo)$/.test(n) ? "no " : "na ") + n) + ".");
+      if (/^(?:há|faz)$/.test(w)) for (var z9 = i + 1; z9 < i + 5 && W(z9); z9++) if (W(z9) === "atrás" && /^(?:anos?|meses|mês|dias?|semanas?|tempo|horas?|minutos?)$/.test(W(z9 - 1))) { push(z9, 1, "sobrante", "O " + it("há dois anos") + ", o " + it("dois anos atrás") + ": las dos juntas repiten.", true); break; }
+      if (i === 0 && /^prezad[oa]s?$/.test(w)) for (var y9 = 1; y9 < tk.length; y9++) if (/^(?:beijo|beijos|beijinhos|abração)$/.test(W(y9))) { push(y9, 1, "registro", "Una carta que empieza con " + it(t.o) + " cierra con " + it("Atenciosamente") + " o " + it("Cordialmente") + "."); break; }
 
       /* 30. palabras de más */
       if (w === "mais" && /^(maior|maiores|menor|menores|melhor|melhores|pior|piores)$/.test(n) && ni === i + 1) push(i, 1, "sobrante", it(n) + " ya es comparativo: sin " + it("mais") + ".");

@@ -120,8 +120,92 @@
   function llano(w) { return String(w).normalize("NFD").replace(/\u0301/g, "").normalize("NFC"); }
   // How many syllables: the vowels, with the digraphs and the unstressed ι before a vowel as one
   function silabas(w) { return (llano(w).replace(/ου|αι|ει|οι|υι|αυ|ευ/g, "α").replace(/ι(?=[αεοωη])/g, "").match(/[αεηιουωϊϋ]/g) || []).length; }
+  /* Lo que más se le escapa a un hispanohablante (5.0): el acusativo detrás de
+     verbo y preposición, la concordancia con *είναι*, dónde va cada negación
+     (δεν, μην), νομίζω ότι, el aoristo con «mañana» y «todos los días». */
+  var ACC = { "ο": "τον", "η": "την", "οι": "τους / τις" };
+  var ADJ = /^(καλ|κακ|μεγαλ|μικρ|ωραι|ομορφ|ακριβ|φτην|φθην|παλι|ευκολ|δυσκολ|ψηλ|χαμηλ|σημαντικ|ετοιμ|ησυχ|κουρασμεν|χαρουμεν|ευχαριστημεν|κλειστ|ανοιχτ|γεματ|αδει|ζεστ|κρυ|νοστιμ|αρρωστ|ελευθερ|διαφορετικ|ενδιαφερ|γνωστ|σοβαρ|ακριβο|απλ|σπανι|τελει|στεν|δυνατ|ευγενικ|πλουσι|φτωχ|χρησιμ|απαραιτητ|επικινδυν)(ος|η|α|ο|οι|ες)$/;
+  var TOCA = { "ο": /^ος$/, "η": /^(?:η|α)$/, "το": /^ο$/, "οι": /^(?:οι|ες)$/, "τα": /^α$/ };
+  var VA = { "ο": "ος", "η": "η", "το": "ο", "τα": "α" };
+  var PRIMERA = /(?:ω|ώ)$/, NO1 = /^(?:εγώ|εδώ|κάτω|πάνω|έξω|πίσω|γύρω|λόγω|μέσω|επάνω|μακάρι|καλώ)$/;
+  var ASP = { "πηγαίνω": "πάω", "τρώω": "φάω", "πίνω": "πιω", "βλέπω": "δω", "αγοράζω": "αγοράσω", "γράφω": "γράψω", "διαβάζω": "διαβάσω", "φεύγω": "φύγω", "έρχομαι": "έρθω", "παίρνω": "πάρω", "λέω": "πω", "βρίσκω": "βρω", "μένω": "μείνω", "πηγαίνουμε": "πάμε", "τρώμε": "φάμε", "βλέπουμε": "δούμε", "φεύγουμε": "φύγουμε" };
+  var MANANA = /(?<!\p{L})(?:αύριο|απόψε|μεθαύριο)(?!\p{L})/iu;
+  var PAST = { "πάω": "πήγα", "πηγαίνω": "πήγα", "ταξιδεύω": "ταξίδεψα", "κάνω": "έκανα", "τρώω": "έφαγα", "βλέπω": "είδα", "δουλεύω": "δούλεψα", "μένω": "έμεινα", "διαβάζω": "διάβασα", "γράφω": "έγραψα", "πίνω": "ήπια", "αγοράζω": "αγόρασα", "μιλάω": "μίλησα", "έρχομαι": "ήρθα", "φεύγω": "έφυγα", "είμαι": "ήμουν", "έχω": "είχα" };
+  var IMPF = { "πήγα": "πήγαινα", "είδα": "έβλεπα", "έφαγα": "έτρωγα", "ήπια": "έπινα", "πήρα": "έπαιρνα", "διάβασα": "διάβαζα", "έγραψα": "έγραφα", "έφυγα": "έφευγα", "ήρθα": "ερχόμουν", "έμεινα": "έμενα", "έπαιξα": "έπαιζα", "πήγαμε": "πηγαίναμε", "φάγαμε": "τρώγαμε", "παίξαμε": "παίζαμε" };
+  var NUM = /^(?:\d+|δέκα|δεκα\p{L}+|έντεκα|δώδεκα|είκοσι|τριάντα|σαράντα|πενήντα|εξήντα|εβδομήντα|ογδόντα|ένα|δύο|τρία|τέσσερα|πέντε|έξι|επτά|εφτά|οκτώ|οχτώ|εννέα|εννιά)$/u;
+  // nouns for a man or a woman (η γιατρός, στην υπάλληλο) and words that are not only a noun
+  var DOBLE = /^(?:υπάλληλο|συνάδελφο|γιατρό|δημοσιογράφο|σύζυγο|υπουργό|βουλευτή|δικηγόρο|ηθοποιό|ψυχολόγο|αρχαιολόγο|πρόεδρο|πρώτο|δεύτερο|τρίτο|τέταρτο|πέμπτο|κακό|καλό|νέο)$/;
+  var HORA = /^(?:σάββατο|σαββατοκύριακο|πρωί|βράδυ|μεσημέρι|απόγευμα|καλοκαίρι|πάσχα)$/;
+  function neutroOmasc(b, G) { return G[b + "ς"] === "ο" && !G[b] ? "m" : G[b] === "το" ? "n" : G[b] === "η" ? "f" : ""; }
+  function reglas2(c, i, tk, w, G) {
+    var t = tk[i], a = w(i), b = w(i + 1), k, x, m, art;
+    // με ο Γιάννης, για η βοήθεια
+    if (/^(?:με|για|από|χωρίς|προς|σε)$/.test(a) && ACC[b] && w(i + 2) && !(a === "χωρίς" && [3, 4, 5].some(function (z) { return w(i + z) === "να"; }))) {
+      x = b === "η" && !/^[αεηιουωάέήίόύώκπτξψγχβμ]/.test(w(i + 2)) ? "τη" : ACC[b];
+      if (a === "σε") x = "σ" + x;
+      c.marca(i, 2, "caso", a === "σε" ? x : t.o + " " + x, "Detrás de una preposición va el acusativo: *" + x + "*."); return true;
+    }
+    if (/^(?:με|για|από)$/.test(a) && /^(?:εγώ|εσύ)$/.test(b)) { c.marca(i, 2, "pronombre", t.o + " " + (b === "εγώ" ? "εμένα" : "εσένα"), "Detrás de una preposición, la forma fuerte: *εμένα, εσένα*."); return true; }
+    // βλέπω ο Νίκος: el verbo está en «yo», así que lo que sigue es el objeto
+    if (/^(?:βλέπω|ξέρω|θέλω|αγαπάω|αγαπώ|ακούω|διαβάζω|παίρνω|αγοράζω|ψάχνω|βρίσκω|γνωρίζω|καταλαβαίνω|έχω|πίνω|τρώω|γράφω|κάνω|ρωτάω|βοηθάω|είδα|βρήκα|πήρα|αγόρασα|έφαγα|διάβασα|γνώρισα)$/.test(a) && (b === "ο" || b === "η") && w(i + 2) && !/^ίδι/.test(w(i + 2))) {
+      c.marca(i + 1, 1, "caso", ACC[b], "Es el objeto: el artículo va en acusativo, *" + ACC[b] + "*" + (b === "ο" ? ", y el nombre pierde la *-ς*." : ".")); return true;
+    }
+    // στην κύριο, μια βιβλίο: el género, en acusativo
+    if (/^(?:την|στην|τη|στη|μια|μία)$/.test(a) && b && !DOBLE.test(b) && !G[b] && !(tk[i + 1] || {}).cita) {
+      m = neutroOmasc(b, G);
+      if (m === "m") { x = { "την": "τον", "τη": "τον", "στην": "στον", "στη": "στον", "μια": "έναν", "μία": "έναν" }[a]; c.marca(i, 2, "genero", (t.cap ? x.charAt(0).toUpperCase() + x.slice(1) : x) + " " + tk[i + 1].o, "*" + tk[i + 1].o + "ς* es masculino."); return true; }
+    }
+    if (/^(?:την|στην|τη|στη|μια|μία|τον|στον|έναν)$/.test(a) && G[b] === "το" && !DOBLE.test(b) && !(tk[i + 1] || {}).cita && !/^(?:μου|σου|του|της|μας|σας|τους)$/.test(b)) {
+      x = { "την": "το", "τη": "το", "τον": "το", "στην": "στο", "στη": "στο", "στον": "στο", "μια": "ένα", "μία": "ένα", "έναν": "ένα" }[a]; c.marca(i, 2, "genero", (t.cap ? x.charAt(0).toUpperCase() + x.slice(1) : x) + " " + tk[i + 1].o, "*" + tk[i + 1].o + "* es neutro."); return true;
+    }
+    if (/^(?:τον|στον|έναν)$/.test(a) && G[b] === "η" && !(tk[i + 1] || {}).cita) { x = { "τον": "την", "στον": "στην", "έναν": "μια" }[a]; c.marca(i, 2, "genero", (t.cap ? x.charAt(0).toUpperCase() + x.slice(1) : x) + " " + tk[i + 1].o, "*" + tk[i + 1].o + "* es femenino."); return true; }
+    // το πρόβλημα είναι μεγάλος: la concordancia con είναι
+    if (/^(?:είναι|ήταν)$/.test(a)) {
+      k = i - 1; if (/^(?:μου|σου|του|της|μας|σας|τους)$/.test(w(k))) k--;
+      art = w(k - 1);
+      x = i + 1; while (/^(?:πολύ|πιο|τόσο|λίγο|αρκετά|πάντα|πάρα|ακόμα)$/.test(w(x))) x++;
+      m = ADJ.exec(llano(w(x))); if (m) m[1] = w(x).slice(0, m[1].length);
+      if (TOCA[art] && w(k) && !HORA.test(w(k)) && m && !TOCA[art].test(m[2]) && (tk[k - 1].start || tk[k - 2] && (tk[k - 2].p || /^(?:ότι|αλλά|γιατί|επειδή)$/.test(w(k - 2)))) && !/^(?:που|αυτ)/.test(w(x + 1)) && (!w(x + 1) || /^(?:και|αλλά|για|στ|σε|με|από|γιατί|επειδή|ότι)/.test(w(x + 1)))) {
+        c.marca(x, 1, "concordancia", VA[art] ? m[1] + (/[άέήίόύώ]/.test(m[1]) ? VA[art] : { "ος": "ός", "η": "ή", "ο": "ό", "α": "ά" }[VA[art]]) : null, "Concuerda con *" + tk[k - 1].o + " " + tk[k].o + "*."); return true;
+      }
+    }
+    // las negaciones
+    if (a === "να" && b === "δεν") { c.marca(i, 2, "negacion", t.o + " μην", "Con *να* se niega con *μην*."); return true; }
+    if (/^μην?$/.test(a) && t.start && PRIMERA.test(b) && !NO1.test(b) && b.length > 2 && c.lex.forma[b]) { c.marca(i, 1, "negacion", t.cap ? "Δεν" : "δεν", "Para decir que no pasa algo, *δεν*; *μην* es para pedir que no (*μην τρέχεις*) y con *να*."); return true; }
+    if (/^(?:έχω|θέλω|μπορώ|ξέρω|είμαι|πάω|κάνω|έχει|είναι)$/.test(a) && b === "δεν" && w(i + 2) && !/^(?:έχ|θέλ|μπορ|ξέρ|είν|είμ|πά|κάν|θα|το|τον|την|μου|με|σε)/.test(w(i + 2))) { c.marca(i, 2, "orden", "δεν " + t.o.toLowerCase(), "La negación va delante del verbo."); return true; }
+    // νομίζω ότι
+    if (/^(?:νομίζω|πιστεύω|νομίζει|πιστεύει|νομίζουμε|πιστεύουμε)$/.test(a) && b === "να") { c.marca(i, 2, "conector", t.o + " ότι", "Lo que uno cree va con *ότι* (o *πως*) y el verbo común; *να* es para lo que se quiere o se puede."); return true; }
+    if (a === "αν" && b === "θα" && t.start) { c.marca(i, 2, "conector", t.o, "Detrás de *αν* (el «si» de condición) no va *θα*: *αν έχω χρόνο, θα έρθω*."); return true; }
+    // la edad
+    if (/^(?:είμαι|είσαι|ήμουν)$/.test(a)) {
+      for (k = i + 1; k < i + 4 && NUM.test(tk[k] && (tk[k].w || tk[k].o) || ""); k++) { /* the number */ }
+      if (k > i + 1 && w(k) === "χρόνια" && !/^(?:που|από|εδώ|σ)/.test(w(k + 1))) { c.marca(k, 1, "caso", "χρονών", "La edad va en genitivo: «de tantos años»."); return true; }
+    }
+    if (/^περιμέν/.test(a) && b === "για" && /^(?:το|τον|την|τη|τα|τους|τις|έναν|ένα|μια)$/.test(w(i + 2))) { c.marca(i, 2, "preposicion", t.o, "*Περιμένω* lleva el objeto directo, sin *για*."); return true; }
+    // el aspecto: mañana es una sola vez
+    if ((a === "να" || a === "θα") && ASP[b]) {
+      for (x = i; x < tk.length && !(tk[x].p && /[.!;\u037e]/.test(tk[x].p)); x++) { /* the end of the sentence */ }
+      for (k = i; k > 0 && !(tk[k - 1].p && /[.!;\u037e]/.test(tk[k - 1].p)); k--) { /* its start */ }
+      m = String(c.text).slice(tk[k].at, tk[x] ? tk[x].at : undefined);
+      if (MANANA.test(m) && !/(?<!\p{L})(?:κάθε|πάντα|συνέχεια)(?!\p{L})/iu.test(m)) { c.marca(i, 2, "aspecto", t.o + " " + ASP[b], "Una vez, mañana: el verbo corto (aoristo). *" + t.o + " " + b + "* es para lo que se repite."); return true; }
+    }
+    // ayer + presente o futuro; todos los días + aoristo
+    if (t.start && /^(?:χθες|χτες|προχθές|προχτές|πέρυσι|πέρσι)$/.test(a)) {
+      if (b === "θα" && /^(?:πάω|κάνω|φάω|δω|έρθω|μείνω|πάμε|κάνουμε|δούμε)$/.test(w(i + 2))) { c.marca(i + 1, 2, "tiempo", null, "*" + t.o + "* pide pasado, no futuro."); return true; }
+      if (PAST[b]) { c.marca(i + 1, 1, "tiempo", PAST[b], "*" + t.o + "* pide pasado."); return true; }
+    }
+    if (t.start && a === "κάθε" && b && IMPF[w(i + 2)]) { c.marca(i + 2, 1, "aspecto", IMPF[w(i + 2)], "Lo que pasaba todos los días va en imperfecto."); return true; }
+    return false;
+  }
+  function trato(c, tk, w) {
+    if (!/(?<!\p{L})(?:Αγαπητέ κύριε|Αγαπητή κυρία|Αξιότιμ\p{L}+)/u.test(c.text)) return;
+    for (var i = 0; i < tk.length; i++) if (/^(?:σου|εσύ|εσένα|σε)$/.test(w(i)) && (w(i) !== "σε" || /^(?:ευχαριστώ|παρακαλώ|ενημερώνω|ρωτήσω)$/.test(w(i + 1))) && !/^[«„]/.test(c.text.charAt(tk[i].at - 1))) {
+      c.marca(i, 1, "registro", { "εσύ": "εσείς", "εσένα": "εσάς" }[w(i)] || "σας", "Una carta formal va de *εσείς* hasta el final."); return;
+    }
+  }
   function reglas(c) {
     var tk = c.toks, G = c.lex.generos || {}, w = function (i) { return tk[i] && tk[i].w || ""; };
+    trato(c, tk, w);
     for (var i = 0; i < tk.length; i++) {
       var t = tk[i], a = w(i), b = w(i + 1);
       if (!a) { if (t.p === "?") c.marca(i, 1, "puntuacion", ";", "En griego se pregunta con punto y coma."); continue; }
@@ -133,6 +217,7 @@
       if (/[α-ωά-ώ]/.test(a) && /[a-z]/.test(a)) { c.marca(i, 1, "ortografia", null, "Hay una letra latina entre las griegas."); continue; }
       if (/σ$/.test(t.o) && a.length > 1 && !/['’]/.test(String(c.text).charAt(t.at + t.len))) { c.marca(i, 1, "ortografia", t.o.slice(0, -1) + "ς", "Al final de la palabra, la sigma es *ς*."); continue; }
       if (/ς./.test(t.o)) { c.marca(i, 1, "ortografia", t.o.replace(/ς(?=.)/g, "σ"), "La *ς* va solo al final; en el medio, *σ*."); continue; }
+      if (reglas2(c, i, tk, w, G)) continue;
       // la tilde
       if (t.o !== t.o.toUpperCase() && !/[άέήίόύώΐΰ]/.test(a) && !/['’]/.test(String(c.text).charAt(t.at + t.len)) && !(a.length <= 3 && String(c.text).charAt(t.at + t.len) === ".") && !MONO.test(a)) {
         var con = Object.keys(c.lex.baja[a] || {});

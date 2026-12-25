@@ -159,12 +159,117 @@
   var MAL_ER = { bin: "ist", bist: "ist", habe: "hat", hast: "hat", kannst: "kann", muss: null, komme: "kommt", gehe: "geht", wohne: "wohnt", arbeite: "arbeitet", mache: "macht" };
   var MAL_WIR = { bin: "sind", ist: "sind", bist: "sind", habe: "haben", hat: "haben", hast: "haben", kann: "können", muss: "müssen", will: "wollen", gehe: "gehen", geht: "gehen", komme: "kommen", kommt: "kommen" };
 
+  /* Lo que más se le escapa a un hispanohablante de B1 para arriba (5.0): el
+     verbo al final, la coma antes de la subordinada, el caso después de cada
+     preposición, el orden con participio y con «um … zu». */
+  var SUB = /^(?:weil|dass|obwohl|wenn|ob|bevor|nachdem|sobald|solange|falls|indem|sodass)$/;
+  var FINC = /^(?:bin|bist|ist|sind|seid|habe|hast|hat|haben|habt|kann|kannst|muss|musst|will|willst|soll|sollst|darf|darfst|möchte|möchtest|war|waren|hatte|hatten|wird|werde|würde|würden|wäre|wären|hätte|hätten|könnte|kommt|komme|geht|gehe|gibt|macht|mache|bleibt|bleibe)$/;
+  var ANTES_COMA = /^(?:und|oder|aber|sondern|denn|auch|nur|so|als|erst|selbst|besonders|gerade|vor|allem|sogar|bis|ohne|außer|anstatt|statt|dadurch|nicht|wie|weder|noch|zwar|insbesondere|immer|nachdem|kurz|lange|jahre|tage|wochen|monate|stunden|minuten|egal|vielleicht|gleich|entweder|was|wer|wo|sowie|etwa|zumal|vorausgesetzt)$/;
+  var VERBPREP = { warte: ["für", "auf"], wartest: ["für", "auf"], wartet: ["für", "auf"], warten: ["für", "auf"], gewartet: ["für", "auf"], "träume": ["mit", "von"], "träumt": ["mit", "von"], "geträumt": ["mit", "von"], interessiert: ["an", "für"], interessiere: ["an", "für"], erinnere: ["von", "an"], erinnert: ["von", "an"], "verliebt": ["von", "in"], "hängt": ["an", "von"], glaube: ["in", "an"] };
+  var NOMI = { mir: "ich", mich: "ich", dir: "du", dich: "du", ihm: "er", ihn: "er" };
+  var ARRANCA = /^(?:seit|im|am|in|nach|vor|mit|bei|für|ohne|meiner|heute|gestern|morgen|jetzt|dann|danach|deshalb|trotzdem|letzte|letztes|letzten|nächste|nächstes|jeden|jedes|früher|zuerst|außerdem|leider|vielleicht|manchmal|oft)$/;
+  var CORTO = /^(?:ich|er|wir|es|man)$/;
+  function reglas2(c, i, tk, w, G) {
+    var t = tk[i], a = w(i), b = w(i + 1), k, g, x;
+    // la coma antes de la subordinada
+    if (/^(?:weil|dass|obwohl|ob)$/.test(a) && !t.cap && !t.start && w(i - 1) && !tk[i].cita && !ANTES_COMA.test(w(i - 1))) {
+      c.marca(i - 1, 2, "puntuacion", tk[i - 1].o + ", " + t.o, "Delante de *" + a + "* va siempre coma: abre una oración subordinada."); return true;
+    }
+    // el verbo conjugado, al final de la subordinada
+    if (SUB.test(a) && !(a === "ob" && w(i - 1) === "als")) {
+      for (k = i + 2; k < i + 9 && w(k); k++) {
+        if (!FINC.test(w(k))) continue;
+        if (!w(k + 1) || /^(?:und|oder|als|wie|aber|sondern|weil|dass|ob)$/.test(w(k + 1)) || tk[k + 1].cita) break;
+        for (x = k + 1; w(x) && /(?:en|n|te)$/.test(w(x)) && !tk[x].cap; x++) { /* «hat machen wollen» */ }
+        if (!w(x)) break;
+        if (FINC.test(w(x)) || /^(?:ich|du|er|wir|es|sie|man)$/.test(w(k + 1))) break;
+        for (x = k + 1; w(x) && !/^(?:und|oder)$/.test(w(x)); x++) { /* the end of the clause */ }
+        c.marca(k, 1, "orden", null, "Detrás de *" + a + "* el verbo conjugado va al final de la oración: *… " + tk[x - 1].o + " " + tk[k].o + "*."); return true;
+      }
+    }
+    // für der, gegen der…: acusativo
+    if (/^(?:für|gegen|durch|ohne)$/.test(a) && (b === "der" || b === "einer" || b === "meiner" || b === "deiner" || b === "seiner" || b === "ihrer") && G[w(i + 2)] && tk[i + 2].cap) {
+      g = G[w(i + 2)]; x = b === "der" ? (g === "m" ? "den" : g === "n" ? "das" : "die") : b.slice(0, -2) + (g === "m" ? "en" : g === "n" ? "" : "e");
+      c.marca(i, 2, "caso", t.o + " " + x, "*" + a + "* pide siempre acusativo."); return true;
+    }
+    // mit seiner Bruder: el dativo de un masculino o un neutro
+    if (DAT_NO[a] && /^(?:der|einer|meiner|deiner|seiner|ihrer|unserer|keiner)$/.test(b) && tk[i + 2] && tk[i + 2].cap && /^[mn]$/.test(G[w(i + 2)] || "") && !/^[A-ZÄÖÜ]/.test((tk[i + 3] || {}).o || "")) {
+      x = b === "der" ? "dem" : b.slice(0, -1) + "m";
+      c.marca(i, 3, "caso", t.o + " " + x + " " + tk[i + 2].o, "*" + a + "* pide dativo, y *" + tk[i + 2].o + "* es " + (G[w(i + 2)] === "m" ? "masculino" : "neutro") + ": *" + x + "*."); return true;
+    }
+    // trotz dem Regen, wegen den Problemen
+    if (/^(?:trotz|wegen)$/.test(a) && /^(?:dem|den|einem|meinem|seinem|ihrem)$/.test(b) && tk[i + 2]) {
+      x = b === "den" ? "der" : b === "dem" ? "des" : b.slice(0, -1) + "s";
+      c.marca(i, 2, "caso", t.o + " " + x, "Por escrito, *" + a + "* pide genitivo: *" + a + " " + x + " …*" + (x !== "der" ? ", y el sustantivo toma *-s* o *-es*." : ".")); return true;
+    }
+    // ich habe vergessen das Buch
+    if (HABEN.test(a)) {
+      for (k = i + 1; k < i + 5 && w(k); k++) if (PART.test(w(k)) && !tk[k].cap && /^(?:das|den|die|ein|eine|einen|mein|meine|meinen|viel|viele)$/.test(w(k + 1)) && tk[k + 2] && tk[k + 2].cap && !tk[k + 1].cita && (!w(k + 3) || /^(?:und|oder)$/.test(w(k + 3)))) {
+        c.marca(k, 3, "orden", tk[k + 1].o + " " + tk[k + 2].o + " " + tk[k].o, "El participio va al final: todo lo demás queda antes."); return true;
+      }
+    }
+    // die Leute ist
+    if (/^(?:leute|eltern|ferien|geschwister)$/.test(a) && (t.start || /^(?:die|meine|deine|seine|ihre|unsere)$/.test(w(i - 1))) && /^(?:ist|hat|war|hatte|kommt|geht|macht|will|kann|muss)$/.test(b)) {
+      x = { ist: "sind", hat: "haben", war: "waren", hatte: "hatten", kommt: "kommen", geht: "gehen", macht: "machen", will: "wollen", kann: "können", muss: "müssen" }[b];
+      c.marca(i + 1, 1, "conjugacion", x, "*" + t.o + "* es siempre plural."); return true;
+    }
+    // warten für, träumen mit…
+    if (VERBPREP[a]) for (k = i + 1; k < i + 4 && w(k); k++) if (w(k) === VERBPREP[a][0] && w(k + 1) && !tk[k + 1].p) {
+      if (a === "glaube" && !/^(?:gott|dich|die|den|das)$/.test(w(k + 1)) || a === "hängt" && w(i + 1) !== "an" || /^interessiert?$/.test(a) && k > i + 2) break;
+      if (a === "hängt" && !/^(?:ab)$/.test(w(k + 3)) && !/^(?:ab)$/.test(w(k + 4))) break;
+      c.marca(k, 1, "preposicion", VERBPREP[a][1], "Este verbo lleva *" + VERBPREP[a][1] + "*, no lo que se traduce del castellano."); return true;
+    }
+    // größer als mir
+    if (a === "als" && NOMI[b] && /er$|^(?:mehr|weniger)$/.test(w(i - 1)) && /^(?:ist|sind|bin|bist|war|waren|viel|noch)$/.test(w(i - 2)) && !w(i + 2)) {
+      c.marca(i, 2, "caso", "als " + NOMI[b], "Se compara con el sujeto: *als ich*, *als du* (en castellano, «que yo»)."); return true;
+    }
+    // es gibt ein Mann
+    if (a === "gibt" && (b === "es" || w(i - 1) === "es")) {
+      k = b === "es" ? i + 2 : i + 1;
+      if (/^(?:ein|der|kein)$/.test(w(k)) && G[w(k + 1)] === "m" && tk[k + 1].cap && !tk[k + 1].cita) { x = w(k) === "der" ? "den" : w(k) + "en"; c.marca(k, 1, "caso", x, "*Es gibt* lleva acusativo."); return true; }
+    }
+    // ich muss zu gehen
+    if (/^(?:kann|kannst|können|muss|musst|müssen|will|willst|wollen|soll|sollst|sollen|darf|darfst|dürfen|möchte|möchten)$/.test(a) && b === "zu" && /en$/.test(w(i + 2)) && !tk[i + 2].cap && !w(i + 3)) {
+      c.marca(i + 1, 2, "verbo", tk[i + 2].o, "Con *können, müssen, wollen…* el infinitivo va solo, sin *zu*."); return true;
+    }
+    // um zu lernen Deutsch
+    if (a === "um" && b === "zu" && /e?n$/.test(w(i + 2)) && !tk[i + 2].cap && w(i + 3) && !/^(?:und|oder|als)$/.test(w(i + 3))) {
+      c.marca(i, 4, "orden", t.o + " " + tk[i + 3].o + " … zu " + tk[i + 2].o, "En *um … zu*, el infinitivo va al final y lo demás queda en el medio."); return true;
+    }
+    // der Mann, der ich kenne
+    if (a === "der" && tk[i - 1] && tk[i - 1].p === "," && /^(?:ich|du|wir)$/.test(b) && G[w(i - 2)] === "m") {
+      c.marca(i, 1, "caso", "den", "En la relativa, el que hace la acción es *" + b + "*: *" + tk[i - 2].o + "* es el objeto, *den*."); return true;
+    }
+    // «Seit drei Jahren ich lerne»: el verbo, segundo
+    if (t.start && ARRANCA.test(a) && !(ADV.test(a) && SUJ.test(b) && FIN.test(w(i + 2)))) {
+      for (k = i + 1; k < i + 7 && w(k); k++) {
+        if (/^(?:\p{L}+(?:e|t|st|te|ten))$/u.test(w(k)) && !tk[k].cap && !/^(?:heute|letzte|nächste|erste|zweite|beste|ganze|meine|deine|eine|diese|jede|seine|ihre|alte|kurze|viele|nicht|recht|fast|jetzt|oft|zuletzt)$/.test(w(k)) || FINC.test(w(k)) || SUB.test(w(k)) || /^(?:als|wo|was|wer|die|das|der)$/.test(w(k)) && k > i + 1) break;
+        if (!CORTO.test(w(k))) continue;
+        if (k === i + 1 && !/^(?:heute|gestern|morgen|jetzt|dann|danach|deshalb|trotzdem|früher|zuerst|außerdem|leider|vielleicht|manchmal|oft)$/.test(a)) break;
+        x = w(k + 1);
+        if (x && !tk[k + 1].cap && (FINC.test(x) || w(k) === "ich" && /[^aeiou]e$/.test(x) && !/^(?:heute|gerne|alle|keine|meine|eine|diese|müde|beide|bitte)$/.test(x) || w(k) === "wir" && /en$/.test(x) && c.lex.forma[x] || /^(?:er|es|man)$/.test(w(k)) && /[^aeiou]t$/.test(x) && !/^(?:nicht|jetzt|oft|fast|recht|selbst|dort|erst|sonst)$/.test(x))) {
+          c.marca(k, 2, "orden", tk[k + 1].o + " " + tk[k].o, "El verbo va segundo: lo del principio cuenta como lo primero, y el sujeto pasa detrás."); return true;
+        }
+        break;
+      }
+    }
+    return false;
+  }
+  function tratoDe(c, tk, w) {
+    if (!/(?<!\p{L})Sehr geehrte/u.test(c.text)) return;
+    for (var i = 0; i < tk.length; i++) if (/^(?:du|dich|dir|dein|deine|deinen|deinem|deiner)$/.test(w(i))) {
+      c.marca(i, 1, "registro", { du: "Sie", dich: "Sie", dir: "Ihnen" }[w(i)] || "Ihr" + w(i).slice(4), "Una carta que empieza con *Sehr geehrte…* va de *Sie* hasta el final."); return;
+    }
+  }
+
   function reglas(c) {
     var tk = c.toks, G = c.lex.generos || {}, w = function (i) { return tk[i] && tk[i].w || ""; }, i;
+    tratoDe(c, tk, w);
     var finOracion = function (k) { return !tk[k] || !!tk[k].p; };
     for (i = 0; i < tk.length; i++) {
       var t = tk[i], a = w(i), b = w(i + 1);
-      if (!a) { if (t.p === ";" && 0) continue; continue; }
+      if (!a) continue;
+      if (reglas2(c, i, tk, w, G)) continue;
       // castellano metido
       if (Object.prototype.hasOwnProperty.call(ES, a) && !t.cap && (a === "y" ? !!w(i - 1) && !!b : !c.lex.forma[a])) { c.marca(i, 1, "espanol", ES[a], "Es castellano."); continue; }
       // ß de antes de 1996

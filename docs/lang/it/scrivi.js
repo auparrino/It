@@ -1654,6 +1654,44 @@
       }
 
       lintB2(tk, i, push, it, W, finite, nextW);
+      lintC1(tk, i, push, it, W);
+    }
+  }
+  /* Lo que se le escapaba al corrector probado con errores de un hispanohablante
+     avanzado (5.0, auditorias/2026-12-version-5.0.md). */
+  var IND_CONG = { piove: "piova", nevica: "nevichi", "è": "sia", sono: "siano", ha: "abbia", hanno: "abbiano", fa: "faccia", fanno: "facciano", va: "vada", vanno: "vadano", "può": "possa", possono: "possano", deve: "debba", vuole: "voglia", costa: "costi", manca: "manchi", era: "fosse", erano: "fossero", aveva: "avesse", avevano: "avessero", faceva: "facesse", pioveva: "piovesse" };
+  var ELIDE = { al: "all'", dal: "dall'", del: "dell'", nel: "nell'", sul: "sull'", allo: "all'", dello: "dell'", nello: "nell'", alla: "all'", della: "dell'", nella: "nell'" };
+  function lintC1(tk, i, push, it, W) {
+    var t = tk[i], w = t.w, n = W(i + 1), n2 = W(i + 2), n3 = W(i + 3), p = W(i - 1);
+    var next = tk[i + 1];
+    if (/^(?:al|dal|del|nel|sul|allo|dello|nello)$/.test(w) && /^[aeiouàèéìòù]/.test(n) && !/^(?:i[aeiou])/.test(n) && next && !next.cap && nounGN(n) && !V(n).length)
+      push(i, 2, "articolo", "Delante de vocal: " + it(ELIDE[w] + n) + ".");
+    if (w === "lo" && /^(?![szxy]|gn|ps|pn|[aeiouàèéìòùh])/.test(n) && nounGN(n) && !V(n).length && !DATA.adj[n] && (t.start || !V(n2).length || /^(?:è|sono|era|ha)$/.test(n2)))
+      push(i, 1, "articolo", it("lo") + " va delante de *s* + consonante, *z, gn, ps*: " + it("il " + n) + ".");
+    if (w === "qualche" && nounGN(n) && nounGN(n).n === "p") push(i, 2, "concordanza", it("qualche") + " va siempre con el singular, aunque sean varios: " + it("qualche persona") + ", " + it("qualche giorno") + ". Con plural, " + it("alcuni / alcune") + ".");
+    if (/^(?:nonostante|sebbene|benché|malgrado|affinché|purché)$/.test(w)) {
+      var k = IND_CONG[n] ? i + 1 : (/^(?:il|la|lo|i|le|gli|non|un|una|mio|mia)$/.test(n) && IND_CONG[n2]) ? i + 2 : IND_CONG[n3] && !V(n2).length && /^(?:il|la|lo|i|le|gli)$/.test(n) ? i + 3 : -1;
+      if (k > 0 && !(k === i + 1 && n === "sono" && false)) push(k, 1, "congiuntivo", "Después de " + it(w) + " va el congiuntivo: " + it(IND_CONG[W(k)]) + ".");
+    }
+    // il libro che ti ho parlato; gli studenti che ho parlato con loro
+    if (w === "che" && p && nounGN(p)) {
+      var a = /^(?:mi|ti|ci|vi|gli|le)$/.test(n) ? i + 2 : i + 1;
+      if (/^(?:ho|hai|ha|abbiamo|avete|hanno|avevo|aveva)$/.test(W(a)) && W(a + 1) === "parlato") {
+        if (/^(?:con|di)$/.test(W(a + 2)) && /^(?:loro|lui|lei|esso|essa)$/.test(W(a + 3))) push(i, 1, "relativo", "La preposición va delante del relativo, y no se repite la persona: " + it(W(a + 2) + " cui ho parlato") + ".");
+        else if (!/^(?:di|con|a)$/.test(W(a + 2)) && a === i + 2) push(i, 1, "relativo", "Se habla *de* algo: " + it("di cui " + n + " " + W(a) + " parlato") + ".");
+      }
+    }
+    if (/^(?:cerco|cerca|cercano|cercavo|vedo|vede|conosco|conosce|aspetto|aspetta|chiamo|chiama|aiuto|aiuta|incontro|visito|ascolto|amo|saluto|cercato|visto|conosciuto|aspettato|chiamato|aiutato|incontrato|visitato|salutato)$/.test(w) && n === "a" && /^(?:mio|mia|tuo|tua|suo|sua|nostro|nostra|miei|mie|un|una|questo|questa|quel|quella)$/.test(n2) && n3)
+      push(i + 1, 1, "a_personale", "El objeto directo va sin " + it("a") + ", aunque sea una persona: " + it(w + " " + n2 + " " + n3) + ".");
+    // ha detto che verrebbe
+    if (w === "che" && /^(?:detto|promesso|assicurato|scritto|risposto)$/.test(p) && /^(?:ha|aveva|hanno|avevano|avevo|ho)$/.test(W(i - 2))) for (var x = i + 1; x < i + 5 && W(x); x++) {
+      if (/(?:rebbe|rebbero|rei)$/.test(W(x)) && !/^(?:vor|pot|dov|sa|av|piac|sap)/.test(W(x))) { push(x, 1, "tempo_modo", "El futuro visto desde el pasado va con el condicional compuesto: " + it("ha detto che sarebbe venuto") + ", " + it("che avrebbe chiamato") + ".", true); break; }
+    }
+    if (/^(?:stato|stata)$/.test(w) && p === "è" && /^(?:un|una|due|tre|molto)$/.test(n) && /^(?:anno|mese|settimana|giorno|anni|mesi|settimane|giorni|tempo)$/.test(n2) && n3 === "che")
+      push(i - 1, 4, "parola_spagnola", "«Hace un año que…» es " + it("è " + n + " " + n2 + " che…") + " o " + it("da " + n + " " + n2) + ".");
+    // una carta de Lei
+    if (i === 0 && /^(?:gentile|egregio|egregia|spettabile)$/.test(w)) for (var y = 1; y < tk.length; y++) if (/^(?:ti|tu|te|tuo|tua|tuoi|tue)$/.test(W(y)) && !(tk[y] || {}).cap) {
+      push(y, 1, "registro", "Una carta que empieza con " + it(t.o) + " va de " + it("Lei") + " hasta el final: " + it({ ti: "Le", tu: "Lei", te: "Lei", tuo: "Suo", tua: "Sua", tuoi: "Suoi", tue: "Sue" }[W(y)]) + "."); break;
     }
   }
 
