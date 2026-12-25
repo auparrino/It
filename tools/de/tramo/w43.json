@@ -1,0 +1,48 @@
+{
+ "week": 43,
+ "level": "C1",
+ "fuente": "w-43",
+ "compito": {
+  "punti": [
+   [
+    "qué hizo la hermana",
+    [
+     "schwester",
+     "gefälscht",
+     "fälsch"
+    ]
+   ],
+   [
+    "por qué la versión simple no alcanza",
+    [
+     "einfach",
+     "selbst veröffentlicht",
+     "sklaverei"
+    ]
+   ],
+   [
+    "las reglas",
+    [
+     "herausgeber",
+     "regel"
+    ]
+   ],
+   [
+    "la conclusión",
+    [
+     "schluss",
+     "abschließend",
+     "zusammenfassend"
+    ]
+   ]
+  ],
+  "genre": "eroerterung",
+  "title": "Wem gehört ein toter Autor?",
+  "fonte": "lettura",
+  "min": 172,
+  "max": 232,
+  "t": "Darf man ein Werk verändern oder für politische Zwecke benutzen, wenn der Autor sich nicht mehr wehren kann? Schreib eine Erörterung und geh dabei vom Fall Nietzsche aus: Was hat die Schwester getan, warum ist die einfache Version der Geschichte falsch, und welche Regeln sollten für Herausgeber gelten?",
+  "es": "Texto argumentativo a partir del caso Nietzsche: qué hizo la hermana, por qué la versión simple no alcanza y qué reglas pondrías para quien edita a un muerto. Usá *als ob, als hätte, hätte … müssen, es sei denn*.",
+  "model": "Ein toter Autor kann sich nicht verteidigen. Deshalb tragen diejenigen, die seine Schriften herausgeben, eine besondere Verantwortung. Wie sehr sie missbraucht werden kann, zeigt der Fall Nietzsche.\n\nSeine Schwester Elisabeth machte aus einzelnen Notizen ein dickes Buch und verkaufte es, als wäre es sein letztes großes Werk. Sogar Briefe hat sie gefälscht. Das hätte sie niemals tun dürfen, denn der Leser konnte nicht erkennen, was vom Bruder stammte und was von ihr.\n\nTrotzdem wäre es zu einfach, ihr allein die Schuld zu geben. Viele harte Sätze über das Mitleid und die Schwachen stehen in Büchern, die Nietzsche selbst veröffentlicht hat. Wer so tut, als ob er ohne seine Schwester harmlos wäre, verändert ihn ebenfalls, nur in die andere Richtung.\n\nWelche Regeln sollten also gelten? Erstens müssen Herausgeber zeigen, was im Manuskript steht und was sie ergänzt haben. Zweitens sollten sie Widersprüche nicht glätten. Drittens darf ein Zitat nicht allein stehen, wenn der Zusammenhang seinen Sinn verändert.\n\nAbschließend lässt sich sagen: Benutzen darf man jeden Autor, denn dafür sind Bücher da. Fälschen darf man keinen, es sei denn, man unterschreibt mit dem eigenen Namen."
+ }
+}

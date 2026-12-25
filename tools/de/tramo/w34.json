@@ -1,0 +1,45 @@
+{
+ "week": 34,
+ "level": "B2",
+ "fuente": "w-34",
+ "compito": {
+  "punti": [
+   [
+    "quién fue",
+    [
+     "rodrigues",
+     "portug"
+    ]
+   ],
+   [
+    "por qué se hizo famoso",
+    [
+     "million",
+     "moped"
+    ]
+   ],
+   [
+    "lo que la foto no muestra",
+    [
+     "krank",
+     "versichert",
+     "krebs"
+    ]
+   ],
+   [
+    "por qué importa hoy",
+    [
+     "heute"
+    ]
+   ]
+  ],
+  "genre": "bericht",
+  "title": "Der Mann mit dem Moped",
+  "fonte": "lettura",
+  "min": 144,
+  "max": 204,
+  "t": "Schreib für die Webseite deiner Sprachschule einen kurzen Artikel über Armando Rodrigues de Sá: Wer war er, warum wurde er berühmt, was sieht man auf dem Foto nicht, und warum ist seine Geschichte heute noch wichtig? Erste Zeile: ein Titel.",
+  "es": "Nota para la web de la escuela: quién fue, por qué se hizo famoso, qué no muestra la foto y por qué importa hoy. En la primera línea, un título. Usá *obwohl, trotzdem, deshalb, so … dass*.",
+  "model": "Ein Moped und eine vergessene Geschichte\n\nIm September 1964 stieg der Zimmermann Armando Rodrigues de Sá in Köln aus dem Zug. Er kam aus Portugal, sprach kaum Deutsch und wollte nur arbeiten. Plötzlich rief man seinen Namen: Er war der millionste Gastarbeiter. Obwohl er keinen Führerschein hatte, schenkte man ihm ein Moped. Das Foto ging durch alle Zeitungen, deshalb kennen es viele Deutsche bis heute.\n\nWas das Bild nicht zeigt, ist der Rest des Lebens. Rodrigues arbeitete jahrelang und schickte sein Geld nach Hause. Dann wurde er schwer krank und kehrte in sein Dorf zurück. Die Behandlung war so teuer, dass seine Familie alles Ersparte verlor. Dabei war er in Deutschland versichert. Offenbar hatte ihm das niemand erklärt. Er starb mit nur 53 Jahren.\n\nSeine Geschichte ist noch immer aktuell. Damals sprach man von «Gästen» und dachte weder an Sprachkurse noch an Wohnungen. Trotzdem blieben etwa drei Millionen Menschen. Wer heute neue Arbeitskräfte sucht, sollte deshalb nicht nur Blumen mitbringen, sondern auch Informationen."
+ }
+}

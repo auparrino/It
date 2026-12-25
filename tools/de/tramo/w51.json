@@ -1,0 +1,47 @@
+{
+ "week": 51,
+ "level": "C1",
+ "fuente": "w-51",
+ "compito": {
+  "punti": [
+   [
+    "el ejemplo de Austria",
+    [
+     "österreich",
+     "protokoll"
+    ]
+   ],
+   [
+    "el ejemplo de Suiza",
+    [
+     "schweiz",
+     "mundart",
+     "zürich"
+    ]
+   ],
+   [
+    "las razones y las objeciones",
+    [
+     "identität",
+     "kritiker",
+     "gegner"
+    ]
+   ],
+   [
+    "la conclusión",
+    [
+     "zentren",
+     "schluss"
+    ]
+   ]
+  ],
+  "genre": "zusammenfassung",
+  "title": "Wem gehört die deutsche Sprache?",
+  "fonte": "lettura",
+  "min": 200,
+  "max": 260,
+  "t": "Schreib für Leute, die nach Wien oder Zürich ziehen, eine Zusammenfassung des Textes «Erdäpfelsalat bleibt Erdäpfelsalat»: die Beispiele aus Österreich und aus der Schweiz, die Gründe, die der Text nennt, die Gegenargumente und die Schlussfolgerung. Sachlich und mit eigenen Worten.",
+  "es": "Resumen para quien se muda a Viena o a Zúrich: los ejemplos de Austria y de Suiza, las razones, las objeciones y la conclusión. Con tus palabras, sin opinar.",
+  "model": "Der Text beschäftigt sich mit der Frage, warum über einzelne Wörter der deutschen Sprache so heftig gestritten wird. Als Beispiele dienen Österreich und die Schweiz.\n\nVor der Volksabstimmung über den Beitritt zur Europäischen Union fürchteten 1994 viele Österreicher, ihre Eigenart zu verlieren. Aus diesem Grund wurde dem Vertrag ein Protokoll mit 23 Ausdrücken beigefügt, die in der EU den bundesdeutschen gleichgestellt sind. Kritiker bemängelten allerdings, dass es darin nur um Lebensmittel geht. Der Text erklärt das Bedürfnis nach eigenen Wörtern auch historisch: Nach 1945 wollte sich das Land von Deutschland abgrenzen, nicht zuletzt, um weniger über die eigene Beteiligung sprechen zu müssen.\n\nIn der Schweiz ist die Lage komplizierter, denn dort unterscheiden sich Schrift und gesprochene Sprache. 2011 entschied sich eine knappe Mehrheit im Kanton Zürich dafür, dass im Kindergarten Mundart gesprochen wird. Die Befürworter verwiesen auf Kultur und Identität. Die Gegner gaben zu bedenken, dass Kinder aus anderssprachigen Familien so später mit der Sprache der Schule in Kontakt kommen.\n\nDer Text kommt zu dem Schluss, dass die deutsche Sprache mehrere gleichberechtigte Zentren hat. Als Vergleich nennt er das Spanische in Argentinien, das ebenfalls keine Erlaubnis aus Europa brauche. Wer umzieht, wird mit dem Wortschatz aus Deutschland zwar verstanden, gewinnt aber Sympathie, wenn er die Wörter des Ortes benutzt."
+ }
+}

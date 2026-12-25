@@ -43,5 +43,5 @@ function build(code) {
 }
 
 var codes = process.argv.slice(2);
-if (!codes.length) codes = ["it", "pt"];
+if (!codes.length) codes = ["it", "pt", "de", "el"].filter(function (c) { return fs.existsSync(path.join(ROOT, "tools", c, "tramo", "generi.json")); });
 codes.forEach(function (c) { console.log("tramo " + c + ": " + build(c) + " semanas"); });

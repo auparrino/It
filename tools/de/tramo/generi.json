@@ -1,0 +1,30 @@
+{
+ "series": { "id": "lunga", "name": "Lange Texte", "emoji": "📰",
+  "blurb": "De la semana 27 en adelante, textos largos de géneros reales (reportaje, comentario, ensayo, cuento, artículo), con las preguntas en alemán como en el examen de C1." },
+ "names": { "ascolto": "Lange Hörtexte", "breve": "Kurze Hörtexte" },
+ "GENRES": {
+  "formeller_brief": { "name": "Formeller Brief", "paragraphs": 3, "registro": "formal",
+   "open": ["sehr geehrte"], "close": ["mit freundlichen grüßen"],
+   "openHint": "Sehr geehrte Frau …, Sehr geehrte Damen und Herren,", "closeHint": "Mit freundlichen Grüßen + firma",
+   "hint": "Siempre con *Sie*: asunto, qué pasó, qué pedís y hasta cuándo, cierre y firma." },
+  "mail_informell": { "name": "Informelle Mail", "paragraphs": 3, "registro": "informal",
+   "open": ["(^|\\n)(liebe|lieber|hallo|hi)\\b"], "close": ["\\b(deine?|bis bald|liebe grüße|viele grüße|umarme|schreib mir|ruf mich)\\b"],
+   "openHint": "Liebe …, Lieber …, Hallo …", "closeHint": "Viele Grüße, Bis bald, Deine …",
+   "hint": "Con *du*, cercano pero en párrafos: saludo, motivo, desarrollo, una pregunta para el otro y despedida." },
+  "leserbrief": { "name": "Leserbrief", "paragraphs": 3, "registro": "formal",
+   "open": ["sehr geehrte"], "close": ["mit freundlichen grüßen"],
+   "openHint": "Sehr geehrte Redaktion,", "closeHint": "Mit freundlichen Grüßen + firma",
+   "hint": "Se responde a un artículo o a un hecho: nombralo, tomá posición, argumentá y cerrá con una propuesta o una pregunta." },
+  "forumsbeitrag": { "name": "Forumsbeitrag", "paragraphs": 3,
+   "hint": "La tarea clásica del C1: decir de qué se habla, dar tu opinión con razones, contar algo tuyo y comparar. El registro es cuidado, aunque se tutee." },
+  "eroerterung": { "name": "Erörterung", "paragraphs": 4, "registro": "formal",
+   "hint": "Presentación y tesis, argumentos con ejemplos, una objeción con su respuesta y una conclusión que no repita: que diga qué se sigue." },
+  "zusammenfassung": { "name": "Zusammenfassung", "paragraphs": 3, "registro": "formal",
+   "hint": "Las ideas principales con tus palabras y en orden, sin opinar. De quién es cada idea se dice con *laut*, *zufolge* o el Konjunktiv I." },
+  "bericht": { "name": "Bericht", "paragraphs": 3, "title": true, "registro": "formal",
+   "hint": "Un título en la primera línea; qué, quién, cuándo y dónde en el primer párrafo; después los detalles, y lo que dijo cada uno en discurso indirecto." },
+  "rezension": { "name": "Rezension", "paragraphs": 4, "title": true,
+   "hint": "Un título; de qué trata (sin contar el final), lo que está bien y lo que no, con ejemplos, y a quién se la recomendás." }
+ },
+ "CONNETTIVI": ["außerdem", "allerdings", "jedoch", "dennoch", "trotzdem", "deshalb", "deswegen", "daher", "folglich", "obwohl", "während", "einerseits", "andererseits", "erstens", "zweitens", "drittens", "zwar", "dagegen", "hingegen", "zum beispiel", "schließlich", "zunächst", "anschließend", "insgesamt", "zusammenfassend", "abschließend", "stattdessen", "sondern", "sowohl", "weder", "nachdem", "sobald", "seitdem", "damals", "dabei", "dafür", "denn", "weil", "darum", "infolge", "aufgrund", "trotz", "demnach", "übrigens", "später", "zuerst", "dann", "daraus", "ebenso", "ebenfalls", "bisher", "immerhin", "vor allem", "insbesondere"]
+}

@@ -1,0 +1,47 @@
+{
+ "week": 30,
+ "level": "B2",
+ "fuente": "w-30",
+ "compito": {
+  "punti": [
+   [
+    "contar qué pasó",
+    [
+     "benjamin",
+     "grenze",
+     "spanien",
+     "spanisch"
+    ]
+   ],
+   [
+    "imaginar otra historia",
+    [
+     "wäre",
+     "hätte"
+    ]
+   ],
+   [
+    "una casualidad tuya",
+    [
+     "zufall",
+     "zufällig"
+    ]
+   ],
+   [
+    "saludo informal",
+    [
+     "liebe",
+     "lieber"
+    ]
+   ]
+  ],
+  "genre": "mail_informell",
+  "title": "Einen Tag früher",
+  "fonte": "lettura",
+  "min": 130,
+  "max": 190,
+  "t": "Du hast «Ein Tag zu spät» gelesen. Schreib einer Freundin eine Mail: Erzähl ihr kurz, was Walter Benjamin passiert ist, überlegt, was gewesen wäre, wenn …, und erzähl von einem Zufall in deinem eigenen Leben (er darf klein sein).",
+  "es": "Mail a una amiga: contale qué le pasó a Benjamin, qué habría pasado si…, y una casualidad de tu vida, aunque sea chica. Usá *wäre … gekommen, hätte … gewusst*. Registro informal.",
+  "model": "Liebe Sofía,\n\nich muss dir von einem Text erzählen, der mir nicht aus dem Kopf geht. Er handelt von Walter Benjamin, dem Philosophen. 1940 floh er zu Fuß über die Berge nach Spanien, denn in Frankreich war er nicht mehr sicher. Er war krank, trotzdem trug er eine schwere Tasche. Als er ankam, durfte plötzlich niemand mehr ins Land. In der Nacht hat er sich wahrscheinlich das Leben genommen. Am nächsten Tag konnten die anderen weiterfahren.\n\nWäre er einen Tag früher gekommen, hätte er alles geschafft! Er wäre nach New York gereist und hätte vielleicht noch zehn Bücher geschrieben. Ist das nicht furchtbar? Ein einziger Tag.\n\nSeitdem denke ich über Zufälle nach. Mein größter Zufall war zum Glück ein schöner: Wenn ich damals den Bus nicht verpasst hätte, hätte ich Lucas nie kennengelernt. Er stand auch zu spät an der Haltestelle und fluchte. Jetzt sind wir seit vier Jahren zusammen.\n\nUnd du? Gibt es bei dir auch so einen Tag?\n\nIch umarme dich\nDeine Paula"
+ }
+}

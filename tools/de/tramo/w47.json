@@ -1,0 +1,46 @@
+{
+ "week": 47,
+ "level": "C1",
+ "fuente": "w-47",
+ "compito": {
+  "punti": [
+   [
+    "de dónde sale la frase",
+    [
+     "gefängnis",
+     "1918",
+     "manuskript",
+     "rand"
+    ]
+   ],
+   [
+    "qué quería decir",
+    [
+     "sozialis",
+     "revolution"
+    ]
+   ],
+   [
+    "qué tiene de malo el afiche",
+    [
+     "plakat"
+    ]
+   ],
+   [
+    "cómo citar",
+    [
+     "zitier",
+     "zitat"
+    ]
+   ]
+  ],
+  "genre": "leserbrief",
+  "title": "Ein halbes Zitat",
+  "fonte": "lettura",
+  "min": 186,
+  "max": 246,
+  "t": "Auf einem Wahlplakat steht: «Freiheit ist immer nur Freiheit des anders Denkenden. Rosa Luxemburg». Die Partei, die damit wirbt, hat mit Luxemburgs Ideen wenig zu tun. Schreib einen Leserbrief: Erklär, woher der Satz stammt, was Luxemburg damit meinte, was am Plakat problematisch ist und wie man deiner Meinung nach zitieren sollte.",
+  "es": "Carta de lector: de dónde sale la frase, qué quería decir, qué tiene de malo el afiche y cómo habría que citar. Cuidá el orden: *nicht … sondern*, y qué va en el Vorfeld.",
+  "model": "Sehr geehrte Damen und Herren,\n\nseit einer Woche hängt an meiner Bushaltestelle ein Plakat mit dem berühmten Satz von Rosa Luxemburg über die Freiheit der anders Denkenden. Dagegen habe ich nichts. Gestört hat mich etwas anderes.\n\nGeschrieben wurde der Satz 1918 im Gefängnis, und zwar am Rand eines Manuskripts über die russische Revolution. Eine Liberale war Luxemburg nicht. Sie wollte keine bürgerliche, sondern eine sozialistische Demokratie. Kritisiert hat sie mit diesem Satz nicht irgendeinen Gegner, sondern die eigene Seite: eine Partei, die Wahlen und Presse unterdrückte. Gerade darin liegt seine Kraft.\n\nAuf dem Plakat bleibt davon nichts übrig. Dort klingt der Satz, als gehöre er jedem, der gerade Stimmen braucht. Ausgerechnet die Partei, die ihn benutzt, hat ihre eigenen Kritiker letztes Jahr ausgeschlossen.\n\nNatürlich darf man zitieren, auch politische Gegner. Allerdings ist ein Zitat keine Dekoration. Wer es benutzt, sollte zumindest sagen, wogegen es gerichtet war, und bereit sein, es auf sich selbst anzuwenden. Nicht der Satz ist zu groß für das Plakat, sondern der Name darunter für die Partei.\n\nVielleicht hilft ein einfacher Test: Würde der Autor neben diesem Plakat stehen wollen?\n\nMit freundlichen Grüßen\nJoaquín Herrera"
+ }
+}

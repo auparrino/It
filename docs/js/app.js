@@ -2039,7 +2039,7 @@
     var asc = "", TD = window.TRAMO_DATA;
     if (TD && (TD.SETTIMANE || []).length) {
       var tasc = (state.tramo || {}).asc || {};
-      var aItems = TD.SETTIMANE.map(function (s) {
+      var aItems = TD.SETTIMANE.filter(function (s) { return s.ascolto; }).map(function (s) {
         var open = s.week <= week, d = tasc[s.week];
         return { week: s.week, done: !!d, html: '<button class="ep' + (d ? " done" : "") + '" data-trasc="' + s.week + '"' + (open ? "" : " disabled") + ">" +
           '<span class="e">' + (open ? "🎧" : "🔒") + '</span><span><b lang="' + LG.tts + '">' + esc(s.ascolto.title) + "</b>" +
@@ -3229,6 +3229,9 @@
   var IDEAS = /^(historia|filosof|pol[ií]tica|sociolog|ideas|sociedad)/i;
   function lecturaDe(week) {
     if (!window.Letture) return "";
+    // from the 27th on, the long one: it is what takes the reading to a C1 (5.0)
+    var larga = Letture.EPISODI.filter(function (e) { return e.series === "lunga" && readingWeek(e) === week; })[0];
+    if (larga) return larga.id;
     var l = Letture.EPISODI.filter(function (e) { return (e.series === "idee" || e.series === "cultura" || e.series === "settimana") && readingWeek(e) === week; });
     var hecha = l.filter(function (e) { var d = (state.letture || {})[e.id]; return d && Engine.passed(d, 70, d.n || 1); })[0];
     var peso = function (e) { return e.series === "idee" ? 4 : e.series === "cultura" ? 3 : IDEAS.test(e.tema || "") ? 2 : 1; };
@@ -3447,8 +3450,13 @@
     /* What a week asks, and nothing else: its lessons, its words, the three
        rounds of the practice, its duel, its reading and Dominala.  The rest
        is all there, optional: a week of twenty compulsory missions was a debt
-       from its first day (audit, December 2026). */
+       from its first day (audit, December 2026).  Since 5.0, also a text of
+       one's own: reading and writing up to C1 is what the course is for, and
+       nobody learns to write by choosing.  A week already behind keeps it as
+       an extra. */
+    var tarea = out.some(function (x) { return x.kind === "tr-scr"; }), pasada = w.week < (state.unlocked || 1);
     out.forEach(function (x) {
+      if ((x.kind === "tr-scr" || x.kind === "scrivi" && !tarea && w.week >= 5) && (x.done || !pasada)) { x.opt = false; return; }
       if (CORE[x.kind] || (x.kind === "ep" && x.arg === lectura)) return;
       if (!x.opt) { x.opt = true; if (!x.done && !/^Opcional/.test(x.sub || "")) x.sub = "Opcional · " + x.sub; }
     });
@@ -8853,7 +8861,7 @@
   function scriviLexicon() {
     if (!window.Scrivi || !Scrivi.learnCourse) return;
     Scrivi.learnCourse({ items: course.items, bank: Banca.loaded() ? Banca.bank() : null,
-      phrases: window.Frasi ? Frasi.ALL : [], readings: window.Letture ? Letture.EPISODI : [], glossario: glossario || {},
+      phrases: window.Frasi ? Frasi.ALL : [], readings: window.Letture ? Letture.EPISODI : [], glossario: glossario || {}, weeks: course.weeks, genders: course.genders,
       extra: window.Tramo ? Tramo.lexTexts() : [] });
   }
 

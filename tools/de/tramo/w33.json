@@ -1,0 +1,172 @@
+{
+ "week": 33,
+ "level": "B2",
+ "lettura": {
+  "title": "Die Nachtwache",
+  "emoji": "🏛️",
+  "genre": "Erzählung",
+  "grammar": "participios como adjetivo: der schlafende Hund, die geschlossene Tür",
+  "text": "Um zehn Uhr abends gehörte das Museum Herrn Lindner. So sah er es jedenfalls. Tagsüber kamen die redenden, fotografierenden, kauenden Menschen, und sie sahen nichts. Nachts kam er, mit einer Taschenlampe und einer Thermoskanne, und ging langsam durch die verlassenen Säle.\n\nSeit einunddreißig Jahren machte er dieselbe Runde. Er kannte die knarrende Stelle im Parkett vor den Holländern und den tropfenden Wasserhahn im Keller. Er kannte vor allem die Bilder. Nicht aus Büchern; er hatte nie eines über Kunst gelesen. Er kannte sie, wie man Nachbarn kennt. Den müde blickenden Kaufmann in Saal vier grüßte er mit einem Nicken. Mit der lesenden Frau in Saal sieben sprach er manchmal sogar. Sie las seit 1662 denselben Brief, und Herr Lindner hatte im Laufe der Jahre viele Vermutungen darüber angestellt, was darin stand.\n\nIn dieser Nacht, seiner vorletzten, war etwas anders. Zuerst wusste er nicht, was. Der Kaufmann blickte müde wie immer. Die geschlossenen Fenster waren geschlossen. Dann, in Saal sieben, blieb der wandernde Lichtkreis der Taschenlampe stehen. Auf der Bank gegenüber der lesenden Frau lag ein zusammengefalteter Zettel.\n\nGefundene Gegenstände waren abzugeben, das stand in der Vorschrift. Herr Lindner setzte sich. Er sah den Zettel an, dann die Frau, dann wieder den Zettel. In einunddreißig Jahren hatte er nie etwas getan, was nicht in der Vorschrift stand. Er faltete ihn auf.\n\n«Liebe Unbekannte», stand da in einer kindlichen, stark nach links fallenden Schrift. «Wir waren heute mit der Klasse hier. Alle sind weitergegangen, aber ich nicht. Ich glaube, in deinem Brief steht, dass jemand nicht kommt. Du siehst aus wie meine Mutter, wenn sie so etwas liest. Ich wollte dir nur sagen, dass es irgendwann besser wird. Deine Mira, 5b.»\n\nHerr Lindner las den Zettel zweimal. Dann hob er die Taschenlampe und betrachtete das Gesicht der Frau, das er Tausende Male gesehen hatte: die gesenkten Augen, den leicht geöffneten Mund, die Hand, die den Brief eine Spur zu fest hielt. Er hatte immer gedacht, es sei ein Liebesbrief. Ein Heiratsantrag vielleicht. In all den Jahren war ihm die Hand nicht aufgefallen.\n\nDraußen fuhr die erste Straßenbahn. Er hätte längst im Keller sein müssen, beim tropfenden Wasserhahn. Stattdessen nahm er den Bleistift aus der Brusttasche, mit dem er sonst die Uhrzeiten eintrug, und drehte den Zettel um. Er schrieb langsam, denn er war das Schreiben nicht gewohnt.\n\n«Liebe Mira», schrieb er. «Du hast recht mit dem Brief. Ich habe einunddreißig Jahre gebraucht und du einen Vormittag. Es ist übrigens schon besser geworden. Sie hat ja jetzt uns.»\n\nDann fiel ihm ein, dass er nicht wusste, wohin damit. Eine 5b gab es an jeder Schule der Stadt. Er dachte eine Weile nach. Schließlich faltete er den Zettel wieder zusammen, genau wie er gelegen hatte, und legte ihn auf die Bank zurück. Kinder, die stehen bleiben, dachte er, kommen wieder.\n\nIn sein Heft trug er ein: «Saal 7, 5.40 Uhr. Keine besonderen Vorkommnisse.» Es war die erste Lüge in einunddreißig Jahren, und sie war sehr gut geschrieben.",
+  "gloss": {
+   "kauenden": "que mastican",
+   "taschenlampe": "linterna",
+   "säle": "salas",
+   "knarrende": "que cruje",
+   "parkett": "piso de madera",
+   "tropfenden": "que gotea",
+   "kaufmann": "comerciante",
+   "nicken": "gesto con la cabeza",
+   "vermutungen": "(Vermutungen anstellen) hacer conjeturas",
+   "vorletzten": "anteúltima",
+   "lichtkreis": "círculo de luz",
+   "zusammengefalteter": "doblado",
+   "zettel": "papelito",
+   "abzugeben": "(waren abzugeben) había que entregarlos",
+   "vorschrift": "reglamento",
+   "faltete": "(auffalten) desdobló",
+   "schrift": "letra",
+   "gesenkten": "bajos (los ojos)",
+   "spur": "(eine Spur zu) un poquito demasiado",
+   "heiratsantrag": "propuesta de casamiento",
+   "aufgefallen": "llamado la atención",
+   "bleistift": "lápiz",
+   "brusttasche": "bolsillo del pecho",
+   "eintrug": "(eintragen) anotaba",
+   "gewohnt": "acostumbrado",
+   "vorkommnisse": "novedades, incidentes"
+  },
+  "questions": [
+   [
+    "Was unterscheidet Herrn Lindner von den Besuchern?",
+    [
+     "Er arbeitet erst seit Kurzem hier",
+     "Er schaut die Bilder wirklich an",
+     "Er versteht viel von Kunst",
+     "Er fotografiert nur nachts"
+    ],
+    "Er schaut die Bilder wirklich an"
+   ],
+   [
+    "Warum ist es für ihn ungewöhnlich, den Zettel zu öffnen?",
+    [
+     "Er hält sich sonst immer an die Regeln",
+     "Er kann nicht gut lesen",
+     "Er hat Angst vor der Frau",
+     "Er hat in all den Jahren nie etwas gefunden"
+    ],
+    "Er hält sich sonst immer an die Regeln"
+   ],
+   [
+    "Was hat Mira an der Frau bemerkt?",
+    [
+     "Dass sie eine traurige Nachricht liest",
+     "Dass der Brief gar nicht von einem Mann ist",
+     "Dass sie auf den Zug wartet",
+     "Dass sie sehr jung ist"
+    ],
+    "Dass sie eine traurige Nachricht liest"
+   ],
+   [
+    "Welches Detail sieht Herr Lindner jetzt zum ersten Mal?",
+    [
+     "Dass das Fenster im Bild offen steht",
+     "Wie fest die Hand den Brief hält",
+     "Welche Farbe das Kleid hat",
+     "Wer das Bild gemalt hat"
+    ],
+    "Wie fest die Hand den Brief hält"
+   ],
+   [
+    "Warum schreibt er «Keine besonderen Vorkommnisse»?",
+    [
+     "Er behält das Erlebte für sich",
+     "Es ist wirklich nichts passiert",
+     "Er hat alles schon vergessen",
+     "Er will den Zettel verkaufen"
+    ],
+    "Er behält das Erlebte für sich"
+   ]
+  ],
+  "vf": [
+   [
+    "Mira kommt später noch einmal ins Museum.",
+    "steht nicht im Text"
+   ],
+   [
+    "Mira war mit ihrer Schulklasse im Museum.",
+    "richtig"
+   ],
+   [
+    "Es ist seine allerletzte Nacht im Museum.",
+    "falsch",
+    "In dieser Nacht, seiner vorletzten"
+   ],
+   [
+    "Herr Lindner hat viele Bücher über Kunst gelesen.",
+    "falsch",
+    "er hatte nie eines über Kunst gelesen"
+   ],
+   [
+    "Herr Lindner lässt seine Antwort im Museum liegen.",
+    "richtig"
+   ]
+  ],
+  "hunt": {
+   "label": "Tocá los participios que hacen de adjetivo (knarrende, geschlossenen)",
+   "targets": [
+    "redenden",
+    "verlassenen",
+    "knarrende",
+    "tropfenden",
+    "blickenden",
+    "lesenden",
+    "geschlossenen",
+    "wandernde",
+    "zusammengefalteter",
+    "gesenkten",
+    "geöffneten"
+   ]
+  }
+ },
+ "compito": {
+  "punti": [
+   [
+    "de qué trata",
+    [
+     "lindner",
+     "museum"
+    ]
+   ],
+   [
+    "lo que te gustó",
+    [
+     "gefällt",
+     "gelungen",
+     "stark"
+    ]
+   ],
+   [
+    "lo que menos",
+    [
+     "allerdings",
+     "weniger",
+     "schwäche"
+    ]
+   ],
+   [
+    "a quién se la recomendás",
+    [
+     "empfehl"
+    ]
+   ]
+  ],
+  "genre": "rezension",
+  "title": "Eine Erzählung, die nachwirkt",
+  "fonte": "lettura",
+  "min": 141,
+  "max": 201,
+  "t": "Schreib für das Schülermagazin eine Rezension der Erzählung «Die Nachtwache»: Worum geht es (ohne das Ende zu verraten), was gefällt dir, was weniger, und wem würdest du sie empfehlen? Erste Zeile: ein Titel.",
+  "es": "Reseña del cuento: de qué trata, sin contar el final; qué te gustó y qué no; a quién se lo recomendás. En la primera línea, un título. Usá participios como adjetivo.",
+  "model": "Ein Mann, ein Bild, ein Zettel\n\n«Die Nachtwache» erzählt von Herrn Lindner, der seit einunddreißig Jahren nachts ein Museum bewacht. Er versteht nichts von Kunst, aber er kennt jedes Bild wie einen alten Nachbarn. In seiner vorletzten Nacht findet er vor der lesenden Frau in Saal sieben einen gefalteten Zettel. Was darauf steht und was er damit macht, soll hier nicht verraten werden.\n\nBesonders gelungen finde ich die Sprache. Mit wenigen Worten sieht man die verlassenen Säle und hört den tropfenden Wasserhahn. Die Erzählung ist leise, und gerade deshalb berührt sie. Mir gefällt auch der Humor: Die Hauptfigur nimmt ihre Vorschriften sehr ernst und bricht sie dann doch.\n\nWeniger überzeugt hat mich der Brief des Kindes. So klug schreibt in der fünften Klasse kaum jemand. Allerdings stört das nicht lange, denn es geht hier weniger um das Kind als um den Blick des alten Mannes.\n\nEmpfehlen würde ich die Geschichte allen, die im Museum zu schnell gehen. Nach dem Lesen bleibt man automatisch stehen. Und wer Deutsch lernt, findet nebenbei schöne Beispiele für Partizipien."
+ }
+}

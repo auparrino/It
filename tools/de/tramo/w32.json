@@ -1,0 +1,48 @@
+{
+ "week": 32,
+ "level": "B2",
+ "fuente": "w-32",
+ "compito": {
+  "punti": [
+   [
+    "el gesto de Brandt",
+    [
+     "brandt",
+     "kniefall"
+    ]
+   ],
+   [
+    "cómo reaccionó la gente",
+    [
+     "prozent",
+     "kritik",
+     "übertrieben"
+    ]
+   ],
+   [
+    "tu posición",
+    [
+     "meiner meinung",
+     "ich finde",
+     "überzeugt"
+    ]
+   ],
+   [
+    "otro ejemplo",
+    [
+     "argentinien",
+     "in meinem land",
+     "heute"
+    ]
+   ]
+  ],
+  "genre": "leserbrief",
+  "title": "Eine Geste ohne Worte",
+  "fonte": "lettura",
+  "min": 137,
+  "max": 197,
+  "t": "Eine Zeitschrift fragt: «Können Gesten in der Politik mehr bewirken als Worte?» Schreib einen Leserbrief: Nimm den Kniefall von Willy Brandt als Beispiel, sag, wie die Leute damals reagierten, nimm Stellung und nenn ein Beispiel von heute oder aus deinem Land.",
+  "es": "Carta de lector sobre si los gestos pueden más que las palabras: el ejemplo de Brandt, cómo reaccionó la gente, tu posición y un ejemplo tuyo. Usá *eine Entscheidung treffen, eine Rolle spielen, zum Ausdruck bringen*.",
+  "model": "Sehr geehrte Redaktion,\n\nSie fragen, ob Gesten in der Politik mehr bewirken als Worte. Meiner Meinung nach lautet die Antwort: manchmal schon.\n\nDas beste Beispiel ist der Kniefall von Willy Brandt in Warschau 1970. In Deutschland war er damals umstritten. Laut einer Umfrage fand fast die Hälfte der Befragten die Geste übertrieben, und die Opposition übte scharfe Kritik. Trotzdem hat sie eine größere Rolle gespielt als viele Reden. Den Vertrag kennt heute kaum noch jemand, das Bild kennen Millionen.\n\nDer Grund ist einfach: Brandt traf die Entscheidung in diesem Moment, und das hat man ihm geglaubt. Er brachte etwas zum Ausdruck, was man nicht sagen konnte. Eine geplante Geste mit zehn Kameras wirkt dagegen oft leer. Auch in Argentinien gibt es Politiker, die gern Kinder umarmen, sobald ein Fotograf in der Nähe ist. Daran erinnert sich niemand.\n\nEine Geste ersetzt keinen Vertrag. Aber ohne sie bleibt ein Vertrag nur Papier.\n\nMit freundlichen Grüßen\nDiego Ferrari"
+ }
+}

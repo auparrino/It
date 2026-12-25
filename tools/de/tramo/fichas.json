@@ -1,0 +1,870 @@
+{
+ "formeller_brief": [
+  {
+   "h": "Wozu?",
+   "p": "Para pedir, reclamar o proponer algo a alguien que no conocés: una empresa, una oficina, una escuela. Se escribe de *Sie*, sin exclamaciones y sin pedir perdón por escribir.",
+   "list": [
+    [
+     "Sehr geehrte Damen und Herren,",
+     "si no sabés quién lo lee"
+    ],
+    [
+     "Sehr geehrte Frau Klein,",
+     "si sabés el nombre"
+    ]
+   ]
+  },
+  {
+   "h": "Aufbau",
+   "p": "Una idea por párrafo. Después de la coma del saludo se sigue en minúscula.",
+   "list": [
+    [
+     "Betreff: Bestellung 48-1207",
+     "el asunto: de qué se trata, sin verbo"
+    ],
+    [
+     "am 2. März habe ich bei Ihnen …",
+     "qué pasó, con fecha"
+    ],
+    [
+     "Leider musste ich feststellen, dass …",
+     "el problema"
+    ],
+    [
+     "Ich bitte Sie daher, … bis zum …",
+     "qué pedís y hasta cuándo"
+    ],
+    [
+     "Mit freundlichen Grüßen",
+     "cierre, sin coma"
+    ]
+   ]
+  },
+  {
+   "h": "Redemittel",
+   "p": "Fórmulas que sirven tal cual.",
+   "list": [
+    [
+     "ich wende mich an Sie, weil …",
+     "me dirijo a usted porque…"
+    ],
+    [
+     "Hiermit beantrage ich …",
+     "por la presente solicito…"
+    ],
+    [
+     "Leider muss ich Ihnen mitteilen, dass …",
+     "lamento informarle que…"
+    ],
+    [
+     "Das entspricht nicht unserer Vereinbarung.",
+     "no es lo que acordamos"
+    ],
+    [
+     "Ich bitte Sie, mir … zu erstatten.",
+     "le pido que me devuelva…"
+    ],
+    [
+     "Ich fordere Sie auf, … zu + infinitivo",
+     "lo intimo a…"
+    ],
+    [
+     "Sollte ich bis dahin nichts von Ihnen hören, …",
+     "si para entonces no tengo noticias…"
+    ],
+    [
+     "Für eine baldige Antwort wäre ich Ihnen dankbar.",
+     "le agradecería una pronta respuesta"
+    ],
+    [
+     "In der Anlage finden Sie …",
+     "adjunto encontrará…"
+    ]
+   ]
+  },
+  {
+   "h": "Beispiel mit Anmerkungen",
+   "p": "Corto y completo: a la derecha, qué hace cada parte.",
+   "model": [
+    [
+     "Sehr geehrter Herr Schulte,",
+     "saludo con nombre"
+    ],
+    [
+     "am 6. Mai war Ihr Techniker bei mir.",
+     "el hecho, con fecha"
+    ],
+    [
+     "Die Reparatur war jedoch nicht nötig, denn das Gerät funktioniert wieder.",
+     "el problema, sin insultar"
+    ],
+    [
+     "Ich bitte Sie, mir die 79 Euro bis zum 30. Mai zu erstatten.",
+     "pedido concreto + plazo"
+    ],
+    [
+     "Mit freundlichen Grüßen, Martín Pereyra",
+     "cierre y firma"
+    ]
+   ]
+  }
+ ],
+ "mail_informell": [
+  {
+   "h": "Wozu?",
+   "p": "A un amigo o a un familiar. Se escribe de *du*, casi como se habla, pero en párrafos. Acá sí van *ja, doch, mal, eigentlich*: sin ellas suena frío.",
+   "list": [
+    [
+     "Liebe Jana, / Lieber Tom,",
+     "a una mujer / a un varón"
+    ],
+    [
+     "Hallo zusammen,",
+     "a varios"
+    ]
+   ]
+  },
+  {
+   "h": "Aufbau",
+   "p": "Primero el otro, después vos, al final una pregunta que invite a contestar.",
+   "list": [
+    [
+     "Wie geht's dir? Danke für deine Mail!",
+     "el otro primero"
+    ],
+    [
+     "Du glaubst nicht, was mir passiert ist.",
+     "entrar en tema"
+    ],
+    [
+     "Zuerst … Dann … Am Ende …",
+     "contar en orden"
+    ],
+    [
+     "Und du? Was meinst du?",
+     "devolver la pelota"
+    ],
+    [
+     "Bis bald! Deine Paula",
+     "despedida"
+    ]
+   ]
+  },
+  {
+   "h": "Redemittel",
+   "p": "Para sonar cercano.",
+   "list": [
+    [
+     "Ich muss dir unbedingt etwas erzählen.",
+     "tengo que contarte algo"
+    ],
+    [
+     "Stell dir vor, …",
+     "imaginate"
+    ],
+    [
+     "Übrigens, …",
+     "a propósito"
+    ],
+    [
+     "Ehrlich gesagt …",
+     "la verdad"
+    ],
+    [
+     "Das kannst du dir ja vorstellen.",
+     "ya te imaginás"
+    ],
+    [
+     "Mach dir keine Sorgen.",
+     "no te preocupes"
+    ],
+    [
+     "An deiner Stelle würde ich …",
+     "yo en tu lugar…"
+    ],
+    [
+     "Meld dich mal!",
+     "¡escribime!"
+    ],
+    [
+     "Ich drücke dir die Daumen.",
+     "te cruzo los dedos"
+    ]
+   ]
+  },
+  {
+   "h": "Beispiel mit Anmerkungen",
+   "p": "Corto y completo: a la derecha, qué hace cada parte.",
+   "model": [
+    [
+     "Lieber Tom,",
+     "saludo"
+    ],
+    [
+     "wie war dein Urlaub? Ich hoffe, du bist gut erholt.",
+     "el otro primero"
+    ],
+    [
+     "Stell dir vor, ich habe gestern Frau Weber getroffen! Sie ist ja jetzt Bürgermeisterin.",
+     "la novedad, con *ja*"
+    ],
+    [
+     "Hast du am Samstag Zeit? Wir könnten mal wieder kochen.",
+     "propuesta, con *mal*"
+    ],
+    [
+     "Viele Grüße, dein Lucas",
+     "despedida"
+    ]
+   ]
+  }
+ ],
+ "leserbrief": [
+  {
+   "h": "Wozu?",
+   "p": "Le contestás a un diario o a una revista. Le hablás a la redacción, pero te leen los otros lectores: hay que decir a qué respondés y qué pensás.",
+   "list": [
+    [
+     "Sehr geehrte Redaktion,",
+     "destinatario"
+    ],
+    [
+     "zustimmen, widersprechen, ergänzen, vorschlagen",
+     "para qué se escribe"
+    ]
+   ]
+  },
+  {
+   "h": "Aufbau",
+   "p": "Corto: tres o cuatro párrafos. Se concede algo antes de discrepar.",
+   "list": [
+    [
+     "mit Interesse habe ich Ihren Artikel «…» gelesen.",
+     "a qué respondés"
+    ],
+    [
+     "Ich stimme dem Autor nur zum Teil zu.",
+     "tu posición"
+    ],
+    [
+     "Bei uns im Viertel sieht man das jeden Tag: …",
+     "un ejemplo tuyo"
+    ],
+    [
+     "Deshalb schlage ich vor, …",
+     "la propuesta"
+    ]
+   ]
+  },
+  {
+   "h": "Redemittel",
+   "p": "Para tomar posición sin gritar.",
+   "list": [
+    [
+     "Ich kann dem Autor nur zustimmen.",
+     "coincido"
+    ],
+    [
+     "In einem Punkt muss ich widersprechen.",
+     "en algo discrepo"
+    ],
+    [
+     "Es stimmt zwar, dass …, aber …",
+     "es cierto que… pero…"
+    ],
+    [
+     "Dabei wird oft vergessen, dass …",
+     "se suele olvidar que…"
+    ],
+    [
+     "Aus eigener Erfahrung weiß ich, dass …",
+     "por experiencia sé que…"
+    ],
+    [
+     "Das mag sein. Trotzdem …",
+     "puede ser; igual…"
+    ],
+    [
+     "Meiner Meinung nach …",
+     "en mi opinión (y después, el verbo)"
+    ],
+    [
+     "Es wäre wünschenswert, dass …",
+     "sería deseable que…"
+    ],
+    [
+     "Was fehlt, ist …",
+     "lo que falta es…"
+    ]
+   ]
+  },
+  {
+   "h": "Beispiel mit Anmerkungen",
+   "p": "Corto y completo: a la derecha, qué hace cada parte.",
+   "model": [
+    [
+     "Sehr geehrte Redaktion,",
+     "saludo"
+    ],
+    [
+     "in Ihrem Artikel über das Freibad fehlt ein Argument.",
+     "referencia y posición"
+    ],
+    [
+     "Es stimmt zwar, dass die Reparatur teuer ist. Aber wo sollen die Kinder schwimmen lernen?",
+     "concede y discrepa"
+    ],
+    [
+     "Ich schlage vor, die Schulen an den Kosten zu beteiligen.",
+     "propuesta"
+    ],
+    [
+     "Mit freundlichen Grüßen, Nora Paz",
+     "cierre"
+    ]
+   ]
+  }
+ ],
+ "forumsbeitrag": [
+  {
+   "h": "Wozu?",
+   "p": "La tarea más típica del C1: una pregunta para discutir y tu aporte. Se escribe para gente que no conocés, con cuidado pero en primera persona.",
+   "list": [
+    [
+     "Hallo zusammen,",
+     "saludo, optativo"
+    ],
+    [
+     "Meinung, Gründe, Beispiel, Vergleich, Vorschlag",
+     "los cinco ingredientes"
+    ]
+   ]
+  },
+  {
+   "h": "Aufbau",
+   "p": "Respondé todos los puntos de la consigna y enlazalos: el que corrige los va tildando.",
+   "list": [
+    [
+     "Die Frage ist nicht neu, aber …",
+     "entrar en tema"
+    ],
+    [
+     "Ich bin der Ansicht, dass …",
+     "la opinión"
+    ],
+    [
+     "Dafür spricht vor allem, dass …",
+     "la razón más fuerte"
+    ],
+    [
+     "Ich habe selbst erlebt, wie …",
+     "la experiencia"
+    ],
+    [
+     "Bei uns ist es anders: …",
+     "la comparación"
+    ],
+    [
+     "Vielleicht könnte man …",
+     "la propuesta"
+    ]
+   ]
+  },
+  {
+   "h": "Redemittel",
+   "p": "Para enlazar una idea con otra.",
+   "list": [
+    [
+     "Einerseits … andererseits …",
+     "por un lado… por el otro…"
+    ],
+    [
+     "Nicht nur …, sondern auch …",
+     "no solo… sino también…"
+    ],
+    [
+     "Im Vergleich zu …",
+     "en comparación con…"
+    ],
+    [
+     "Ein gutes Beispiel dafür ist …",
+     "un buen ejemplo es…"
+    ],
+    [
+     "Das liegt daran, dass …",
+     "se debe a que…"
+    ],
+    [
+     "Im Gegensatz dazu …",
+     "en cambio…"
+    ],
+    [
+     "Daraus schließe ich, dass …",
+     "de ahí concluyo que…"
+    ],
+    [
+     "Ich kann nachvollziehen, dass …",
+     "entiendo que…"
+    ],
+    [
+     "Was mich betrifft, …",
+     "en lo que a mí respecta…"
+    ]
+   ]
+  },
+  {
+   "h": "Beispiel mit Anmerkungen",
+   "p": "Corto y completo: a la derecha, qué hace cada parte.",
+   "model": [
+    [
+     "Ob man allein oder zusammen besser lernt, hängt vom Typ ab.",
+     "la pregunta, con tu matiz"
+    ],
+    [
+     "Ich bin der Ansicht, dass eine Gruppe hilft.",
+     "opinión"
+    ],
+    [
+     "Das liegt daran, dass man anderen etwas erklären muss.",
+     "razón"
+    ],
+    [
+     "Als ich Deutsch lernte, haben wir uns jeden Montag getroffen.",
+     "experiencia"
+    ],
+    [
+     "Vielleicht könnte der Kurs feste Gruppen bilden.",
+     "propuesta"
+    ]
+   ]
+  }
+ ],
+ "eroerterung": [
+  {
+   "h": "Wozu?",
+   "p": "Un texto que piensa: hay una pregunta que se puede contestar de más de una manera y vos llevás al lector hasta tu respuesta.",
+   "list": [
+    [
+     "These, Argument, Beispiel, Einwand, Schluss",
+     "las piezas"
+    ],
+    [
+     "man, es, lässt sich",
+     "poco «ich»: convence el argumento"
+    ]
+   ]
+  },
+  {
+   "h": "Aufbau",
+   "p": "Cuatro o cinco párrafos. El mejor argumento va último: es el que queda.",
+   "list": [
+    [
+     "Die Frage, ob …, wird heftig diskutiert.",
+     "presentación"
+    ],
+    [
+     "Im Folgenden soll gezeigt werden, dass …",
+     "la tesis"
+    ],
+    [
+     "Zunächst … Darüber hinaus … Entscheidend ist jedoch …",
+     "argumentos, de menor a mayor"
+    ],
+    [
+     "Dagegen lässt sich einwenden, dass …",
+     "la objeción"
+    ],
+    [
+     "Zusammenfassend lässt sich sagen, dass …",
+     "la conclusión"
+    ]
+   ]
+  },
+  {
+   "h": "Redemittel",
+   "p": "El andamio del texto.",
+   "list": [
+    [
+     "Dafür spricht, dass …",
+     "a favor está que…"
+    ],
+    [
+     "Dagegen spricht, dass …",
+     "en contra está que…"
+    ],
+    [
+     "Dies zeigt sich zum Beispiel daran, dass …",
+     "se ve por ejemplo en que…"
+    ],
+    [
+     "Zwar …, jedoch …",
+     "si bien… sin embargo…"
+    ],
+    [
+     "Dieser Einwand ist berechtigt, er übersieht aber …",
+     "la objeción es válida, pero pasa por alto…"
+    ],
+    [
+     "Hinzu kommt, dass …",
+     "a eso se suma que…"
+    ],
+    [
+     "Man darf nicht vergessen, dass …",
+     "no hay que olvidar que…"
+    ],
+    [
+     "Daraus folgt, dass …",
+     "de esto se sigue que…"
+    ],
+    [
+     "Es bleibt die Frage, ob …",
+     "queda la pregunta de si…"
+    ]
+   ]
+  },
+  {
+   "h": "Beispiel mit Anmerkungen",
+   "p": "Corto y completo: a la derecha, qué hace cada parte.",
+   "model": [
+    [
+     "Sollte man Handys in der Schule verbieten?",
+     "la pregunta"
+    ],
+    [
+     "Vieles spricht dafür: Ohne Handy sind die Pausen lauter, aber lebendiger.",
+     "un argumento, con imagen"
+    ],
+    [
+     "Dagegen lässt sich einwenden, dass Schüler den Umgang damit lernen müssen.",
+     "la objeción"
+    ],
+    [
+     "Das stimmt, gelingt aber besser im Unterricht als in der Pause.",
+     "la respuesta"
+    ],
+    [
+     "Ein Verbot in den Pausen ist daher sinnvoll, ein völliges nicht.",
+     "conclusión con matiz"
+    ]
+   ]
+  }
+ ],
+ "zusammenfassung": [
+  {
+   "h": "Wozu?",
+   "p": "Contar un texto a quien no lo leyó. No se opina, no se copia y no se agrega nada: quien lee tiene que poder ahorrarse el original.",
+   "list": [
+    [
+     "Präsens",
+     "el tiempo del resumen, aunque el texto cuente el pasado"
+    ],
+    [
+     "laut, zufolge, Konjunktiv I",
+     "para que se vea de quién es la idea"
+    ]
+   ]
+  },
+  {
+   "h": "Aufbau",
+   "p": "En la primera oración, el tema y la fuente. Después, el orden de las ideas y no el de las oraciones.",
+   "list": [
+    [
+     "Der Text handelt von … / beschäftigt sich mit …",
+     "tema"
+    ],
+    [
+     "Der Autor vertritt die These, dass …",
+     "la idea central"
+    ],
+    [
+     "Als Beispiel nennt er …",
+     "un ejemplo, el mejor"
+    ],
+    [
+     "Allerdings räumt er ein, dass …",
+     "la salvedad"
+    ],
+    [
+     "Der Text kommt zu dem Schluss, dass …",
+     "cierre"
+    ]
+   ]
+  },
+  {
+   "h": "Redemittel",
+   "p": "Verbos y giros para no decir siempre *er sagt*.",
+   "list": [
+    [
+     "Der Artikel geht der Frage nach, ob …",
+     "el artículo se pregunta si…"
+    ],
+    [
+     "Laut der Autorin …",
+     "según la autora"
+    ],
+    [
+     "Studien zufolge …",
+     "según los estudios (detrás del sustantivo)"
+    ],
+    [
+     "Er weist darauf hin, dass …",
+     "señala que…"
+    ],
+    [
+     "Sie betont, dass …",
+     "subraya que…"
+    ],
+    [
+     "Als Beleg dient …",
+     "como prueba se usa…"
+    ],
+    [
+     "Im Gegensatz dazu …",
+     "por el contrario…"
+    ],
+    [
+     "Anschließend geht der Text auf … ein.",
+     "después el texto trata…"
+    ],
+    [
+     "Abschließend wird … gefordert.",
+     "por último se pide…"
+    ]
+   ]
+  },
+  {
+   "h": "Beispiel mit Anmerkungen",
+   "p": "Corto y completo: a la derecha, qué hace cada parte.",
+   "model": [
+    [
+     "Der Text beschäftigt sich mit der Vier-Tage-Woche.",
+     "tema, en presente"
+    ],
+    [
+     "Der Autor vertritt die These, dass sie einen Versuch wert ist.",
+     "idea central"
+    ],
+    [
+     "Als Beleg dient der freie Samstag, der ebenfalls lange als unmöglich galt.",
+     "el mejor ejemplo"
+    ],
+    [
+     "Allerdings räumt er ein, dass in der Pflege Personal fehlt.",
+     "la salvedad"
+    ]
+   ]
+  }
+ ],
+ "bericht": [
+  {
+   "h": "Wozu?",
+   "p": "Informar: qué pasó, sin opinar. El lector tiene que saber lo principal aunque lea solo el primer párrafo.",
+   "list": [
+    [
+     "Wer? Was? Wann? Wo? Warum?",
+     "las preguntas del primer párrafo"
+    ],
+    [
+     "er sagte, das sei …",
+     "lo que dijo otro, en Konjunktiv I"
+    ]
+   ]
+  },
+  {
+   "h": "Aufbau",
+   "p": "De lo más importante a lo menos. El título, sin punto.",
+   "list": [
+    [
+     "Ein Plan für das Freibad",
+     "título corto"
+    ],
+    [
+     "Am Dienstagabend diskutierten …",
+     "cuándo, quién, qué"
+    ],
+    [
+     "Die Bürgermeisterin erklärte, …",
+     "una voz"
+    ],
+    [
+     "Dagegen meinte …",
+     "la otra"
+    ],
+    [
+     "Entschieden wird im November.",
+     "cómo sigue"
+    ]
+   ]
+  },
+  {
+   "h": "Redemittel",
+   "p": "Para contar lo que dicen otros.",
+   "list": [
+    [
+     "Er erklärte, er habe …",
+     "explicó que él…"
+    ],
+    [
+     "Sie betonte, es gehe um …",
+     "subrayó que se trata de…"
+    ],
+    [
+     "Nach Angaben der Polizei …",
+     "según la policía"
+    ],
+    [
+     "Wie … mitteilte, …",
+     "según informó…"
+    ],
+    [
+     "Rund dreihundert Personen nahmen teil.",
+     "participaron unas…"
+    ],
+    [
+     "Zu Beginn … Anschließend … Zum Schluss …",
+     "al principio… después… al final…"
+    ],
+    [
+     "Umstritten ist, ob …",
+     "se discute si…"
+    ],
+    [
+     "Bisher ist unklar, …",
+     "por ahora no está claro…"
+    ]
+   ]
+  },
+  {
+   "h": "Beispiel mit Anmerkungen",
+   "p": "Corto y completo: a la derecha, qué hace cada parte.",
+   "model": [
+    [
+     "Schule sammelt 611 Unterschriften",
+     "título"
+    ],
+    [
+     "Am Dienstag hat eine Schülerin im Rathaus einen Plan für das Freibad vorgestellt.",
+     "lo principal"
+    ],
+    [
+     "Man könne das Bad gemeinsam führen, sagte sie.",
+     "su voz, en Konjunktiv I"
+    ],
+    [
+     "Die Stadt will den Vorschlag bis November prüfen.",
+     "cómo sigue"
+    ]
+   ]
+  }
+ ],
+ "rezension": [
+  {
+   "h": "Wozu?",
+   "p": "Ayudar a otro a decidir si vale la pena. Se cuenta poco y se valora con ejemplos: «me gustó» solo no le sirve a nadie.",
+   "list": [
+    [
+     "Inhalt, Stärken, Schwächen, Empfehlung",
+     "las cuatro partes"
+    ],
+    [
+     "ohne das Ende zu verraten",
+     "sin contar el final"
+    ]
+   ]
+  },
+  {
+   "h": "Aufbau",
+   "p": "El argumento, en presente y en pocas líneas.",
+   "list": [
+    [
+     "Ein Mann, ein Bild, ein Zettel",
+     "título que dé ganas"
+    ],
+    [
+     "Die Geschichte spielt in …",
+     "dónde"
+    ],
+    [
+     "Im Mittelpunkt steht …",
+     "de quién se trata"
+    ],
+    [
+     "Besonders gelungen ist …",
+     "lo mejor, con un ejemplo"
+    ],
+    [
+     "Weniger überzeugt hat mich …",
+     "lo flojo"
+    ],
+    [
+     "Empfehlen würde ich das Buch allen, die …",
+     "para quién es"
+    ]
+   ]
+  },
+  {
+   "h": "Redemittel",
+   "p": "Para valorar con precisión.",
+   "list": [
+    [
+     "Der Roman handelt von …",
+     "la novela trata de…"
+    ],
+    [
+     "Die Figuren wirken lebendig.",
+     "los personajes parecen vivos"
+    ],
+    [
+     "Die Handlung ist spannend / vorhersehbar.",
+     "la trama es atrapante / previsible"
+    ],
+    [
+     "Die Sprache ist knapp und genau.",
+     "el lenguaje es sobrio y preciso"
+    ],
+    [
+     "Was mich gestört hat, ist …",
+     "lo que me molestó es…"
+    ],
+    [
+     "Trotz dieser Schwächen …",
+     "a pesar de esos puntos flojos…"
+    ],
+    [
+     "Es lohnt sich, … zu lesen.",
+     "vale la pena leer…"
+    ],
+    [
+     "Wer … mag, wird … lieben.",
+     "a quien le guste… le va a encantar…"
+    ]
+   ]
+  },
+  {
+   "h": "Beispiel mit Anmerkungen",
+   "p": "Corto y completo: a la derecha, qué hace cada parte.",
+   "model": [
+    [
+     "Leise und stark",
+     "título"
+    ],
+    [
+     "Im Mittelpunkt steht ein Nachtwächter kurz vor der Rente.",
+     "de qué trata"
+    ],
+    [
+     "Besonders gelungen ist die Sprache: Man hört den Wasserhahn tropfen.",
+     "lo bueno, con ejemplo"
+    ],
+    [
+     "Weniger überzeugt hat mich der Brief des Kindes.",
+     "lo flojo"
+    ],
+    [
+     "Es lohnt sich trotzdem, die Geschichte zu lesen.",
+     "recomendación"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "week": 38,
+ "level": "B2",
+ "fuente": "w-38",
+ "compito": {
+  "punti": [
+   [
+    "proponer el nombre",
+    [
+     "vorschlag",
+     "vorschlagen"
+    ]
+   ],
+   [
+    "su vida y su logro",
+    [
+     "kernspaltung",
+     "uran",
+     "physik"
+    ]
+   ],
+   [
+    "por qué es un ejemplo",
+    [
+     "vorbild",
+     "atombombe",
+     "nobelpreis"
+    ]
+   ],
+   [
+    "sumar a los alumnos",
+    [
+     "schüler"
+    ]
+   ]
+  ],
+  "genre": "formeller_brief",
+  "title": "Ein Name für die Schule",
+  "fonte": "lettura",
+  "min": 158,
+  "max": 218,
+  "t": "Eine Schule in deiner Stadt sucht einen neuen Namen. Schreib der Schulleitung einen formellen Brief: Schlag Lise Meitner vor, stell ihr Leben und ihre Leistung kurz vor, begründe, warum sie ein gutes Vorbild ist, und schlag vor, wie man die Schüler beteiligen kann.",
+  "es": "Carta formal a la dirección de una escuela que busca nombre: proponés a Lise Meitner, contás su vida y su logro, justificás y sugerís cómo sumar a los alumnos. Usá estilo nominal: *nach der Flucht, trotz ihrer Leistung*.",
+  "model": "Sehr geehrte Frau Direktorin Hartmann,\n\nmit Freude habe ich gelesen, dass Ihre Schule einen neuen Namen sucht. Ich möchte Ihnen Lise Meitner vorschlagen.\n\nDie Physikerin arbeitete mehr als dreißig Jahre in Berlin. Wegen ihrer jüdischen Herkunft musste sie 1938 fliehen. Trotz dieser schwierigen Lage fand sie noch im selben Winter gemeinsam mit ihrem Neffen die Erklärung für die Kernspaltung. Den Nobelpreis erhielt jedoch allein ihr Kollege Otto Hahn.\n\nMeiner Ansicht nach ist sie aus zwei Gründen ein Vorbild. Erstens zeigt ihr Leben, dass Mut und Neugier stärker sein können als Ungerechtigkeit. Zweitens hat sie Verantwortung übernommen: Die Mitarbeit am Bau der Atombombe lehnte sie ab. Gerade für junge Menschen, die sich für Naturwissenschaften interessieren, ist diese Haltung wichtig.\n\nAußerdem möchte ich anregen, die Schüler an der Entscheidung zu beteiligen. Jede Klasse könnte eine Person vorstellen, und am Ende würde gemeinsam abgestimmt. So wäre der neue Name von Anfang an auch ihr Name.\n\nÜber eine Antwort würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nValentina Ríos"
+ }
+}
