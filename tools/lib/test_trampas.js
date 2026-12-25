@@ -156,10 +156,11 @@ pack.ALL.forEach(function (code) {
 
 // A package with nothing: the section hides
 (function () {
-  var x = load("de"), Tr = x.Tr;
+  var x = load("de"), Tr = x.Tr, F = x.c.Lab.FALSI, suyos = F.splice(0);      // (the Lab of German has its own since 4.8)
   Tr._reset();
   ok(!Tr.available({ course: { weeks: [], items: [] }, state: st(52) }), "sin datos, la sección no aparece");
   eq(Tr.entryButton({ course: { weeks: [], items: [] } }), "", "sin datos, sin entrada en Consultar");
+  Array.prototype.push.apply(F, suyos);
   Tr._reset();
 })();
 
