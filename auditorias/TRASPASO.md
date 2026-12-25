@@ -21,6 +21,12 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
   De 275 ejercicios con lección escrita, 84 abrían otra. Un ejercicio nuevo escrito para un bloque lo dice siempre.
 - Cinco lecciones de lo anotado en `2026-12-temarios.md` (hacer, lograr, *dá para*, los dos, los dobles plurales) y más práctica donde había poca.
 
+- **Jugada desde cero, a mano, en los cuatro idiomas** (semana 1, tocando la pantalla y contestando con errores de principiante). Lo que salió quedó arreglado y
+  en `tools/lib/test_jugada.js`: la ronda retomada decía «7 de 11» y no volvía a preguntar lo fallado; en griego se pedía escribir antes de la lección que lo
+  explica (`LANG.wordsAfter`); el camino y «Sigue» se contradecían; chequeos sobre filas de la tabla que todavía no salieron; significados absurdos entre las
+  opciones; salir de un duelo dejaba en la Biblioteca; la interfaz en griego y alemán va con traducción hasta la semana 4 (`ui.glosa`).
+  Jugar encontró lo que las pruebas no: conviene repetirlo con las semanas 2 a 5.
+
 ## La 4.5, publicada (PR 109, 25 de diciembre)
 
 - **La corrección, probada con errores típicos** (`2026-12-tropiezos.md`): en alemán y griego ahora dice la regla
