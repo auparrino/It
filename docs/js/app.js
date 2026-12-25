@@ -2873,6 +2873,11 @@
       "</section>";
   }
   function strip(x) { return Lezione.strip(x); }
+  // A cell asked: the card of its row, with a hole (Lezione: q.par).
+  function fichaHtml(p) {
+    return '<div class="stem ficha"><div class="rowcard">' + (p[0] ? '<span class="rc-k">' + esc(p[0]) + "</span>" : "") +
+      '<div class="rc-h">' + esc(p[1]) + '</div><div class="rc-line"><span class="rc-k">' + esc(p[2]) + '</span><span class="rc-v"><b class="hueco">?</b></span></div></div></div>';
+  }
   // ⚠️ The trap and the shortcut, on their own screen.
   function renderTrap(b, i) {
     return renderBlock({ h: b.h, warn: b.warn, tip: b.tip, more: b.more }, i).replace('<section class="blk">',
@@ -3006,7 +3011,7 @@
     return hudH + '<div class="card lescard quiz"><div class="badge-new">⚡ Chequeo rápido</div>' +
       '<div class="prompt"><span>' + mk(q.prompt) + "</span></div>" +
       (q.fig && window.Mapas ? Mapas.figure(q.fig, { bare: true }) : "") +
-      (q.stem ? '<div class="stem">' + mk(q.stem) + "</div>" : "") +
+      (q.par ? fichaHtml(q.par) : q.stem ? '<div class="stem">' + mk(q.stem) + "</div>" : "") +
       '<div class="options">' + q.options.map(function (o, k) {
         return '<button class="opt" data-lq="' + k + '">' + esc(o) + "</button>";
       }).join("") + '</div><div id="lesfb"></div></div>';
@@ -3036,6 +3041,7 @@
       '<div class="row" style="margin-top:10px"><button class="btn" id="lesnext2">' + UI.next + "</button></div></div>";
     genderPaint($("#lesfb"), ".sol, .note");
     genderPaint(document, ".blk .stem");   // answered: the sentence of the check too
+    var hueco = document.querySelector(".ficha .hueco"); if (hueco) { hueco.textContent = q.answer; hueco.classList.add("lleno"); }
     if (dif && !llano && dif.b.length > 1) marcaSol($("#lesfb .sol"), dif.bien);
     on("#lesnext2", lesNext);
     aLaVista("#lesfb .feedback");
@@ -4109,7 +4115,7 @@
       '<div class="card">' +
         prompt.replace("</div>", sayBtn + "</div>") +
         lead +
-        (stem ? '<div class="stem' + (it.src === "caso" ? " papel" : "") + '"' + (it.type === "translate" || (it.src === "vocab" && it.type !== "choice") || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
+        (it.par ? fichaHtml(it.par) : stem ? '<div class="stem' + (it.src === "caso" ? " papel" : "") + '"' + (it.type === "translate" || (it.src === "vocab" && it.type !== "choice") || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
         body +
         // read aloud when it changes: the verdict and the correction
         '<div id="fb" aria-live="polite"></div>' +

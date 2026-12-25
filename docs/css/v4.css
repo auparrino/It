@@ -458,3 +458,9 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 /* neunzehnhundertfünfundachtzig: una palabra más ancha que el botón se parte, no se sale */
 .opt { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
 .opt > span, .rc-h, .rc-v, .rowcard span, .lescard h2, .lescard .stem { overflow-wrap: anywhere; min-width: 0; }
+/* la ficha de una fila de la tabla, con el hueco que se pregunta */
+.stem.ficha { font-size: 1rem; font-weight: 400; text-wrap: wrap; margin: 10px 0 16px; }
+.ficha .rc-line { align-items: center; }
+.ficha .rc-line .rc-k { flex: 0 1 auto; max-width: 62%; }
+.ficha .hueco { display: inline-block; min-width: 2.6em; padding: 1px 10px; text-align: center; border: 2px dashed var(--prim); border-radius: 8px; }
+.ficha .hueco.lleno { border-style: solid; border-color: var(--bien); color: var(--bien); }

@@ -19,6 +19,8 @@ pack.ALL.forEach(function (code) {
         var q = x.Lezione.tableQuestion(b, r, null, w.week); if (!q) return; if (seen[q.stem]) continue; seen[q.stem] = 1;
         var id = code + " s" + w.week + " b" + i + ": " + q.prompt + " · " + q.stem + " → " + q.answer + " [" + q.options.join(" / ") + "]";
         if (/número/.test(q.prompt)) continue;
+        // said as a question, or as the card of its row with a hole; never «Colocación: x → Castellano»
+        ok(/^¿/.test(q.prompt) ? q.stem.indexOf(" → ") < 0 || !q.par : q.par && q.par[1] && q.par[2], "ni pregunta ni ficha: " + id);
         var pide = ini(q.stem.split(" → ")[0].replace(/^[^:]*: /, "")), como = function (o) { return ini(o).some(function (t) { return pide.indexOf(t) >= 0; }); };
         ok(!(como(q.answer) && !q.options.some(function (o) { return o !== q.answer && como(o); })), "se contesta de vista: " + id);
         // a column or a heading that names it, or the name beside the question

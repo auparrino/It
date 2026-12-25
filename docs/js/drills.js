@@ -1086,7 +1086,7 @@
     if (!q) return it;
     var c = {};
     Object.keys(it).forEach(function (k) { c[k] = it[k]; });
-    c.prompt = q.prompt; c.stem = q.stem || ""; c.options = q.options; c.answer = q.answer; c.accept = [q.answer]; c.fig = q.fig;
+    c.prompt = q.prompt; c.stem = q.stem || ""; c.options = q.options; c.answer = q.answer; c.accept = [q.answer]; c.fig = q.fig; c.par = q.par;
     // another question of the block: its own reason, not the one of the question that was missed
     if (q.answer !== it.answer || q.prompt !== it.prompt) c.note = q.why ? String(q.why) : it.ruleShown || it.note;
     return c;
