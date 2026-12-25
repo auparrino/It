@@ -32,7 +32,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Αξιότιμε κύριε: cómo empieza y cómo termina una carta formal",
-                "r": "Mirá el principio de un mail a una oficina: *Αξιότιμε κύριε Παπαδόπουλε,* y el final: *Με εκτίμηση, Ελένη Γεωργίου*. Es el «Estimado señor… Atentamente» del castellano, con una diferencia que se ve en la terminación: el encabezado está en **vocativo**, el caso con que se le habla a alguien. *αξιότιμος* (estimado, distinguido: *άξιος* + *τιμή*, «digno de honor») pasa a *αξιότιμε* con un señor, igual que *κύριος → κύριε* y *Παπαδόπουλος → Παπαδόπουλε*. Con una señora, *Αξιότιμη κυρία*; a una oficina o a varios, *Αξιότιμοι κύριοι,*. A alguien que ya conocés le podés escribir *Αγαπητέ κύριε / Αγαπητή κυρία* (estimado, más cercano). Arriba, en una carta, van **Προς:** (a quién: *Προς: τον Δήμο Αθηναίων*) y **Θέμα:** (el asunto). Para empezar: *Σας γράφω σχετικά με…* (le escribo en relación con…) o *Με την παρούσα επιστολή…* (por la presente). Para pedir: *Θα ήθελα να σας παρακαλέσω να…*. Para cerrar: *Ευχαριστώ εκ των προτέρων* (gracias de antemano), *Παραμένω στη διάθεσή σας* (quedo a su disposición) y la firma después de **Με εκτίμηση,** (atentamente) o, en una solicitud a una autoridad, **Με τιμή,** (saluda a usted atentamente).",
+                "r": "Una carta formal empieza con ***Αξιότιμε κύριε** Παπαδόπουλε,* o ***Αξιότιμη κυρία** Παπαδοπούλου,* y termina con ***Με εκτίμηση***. En el medio, todo de usted.",
                 "table": {"head": ["Parte", "Griego", "Castellano"], "rows": [
                     ["a un señor", "Αξιότιμε κύριε Παπαδόπουλε,", "Estimado señor Papadópoulos:"],
                     ["a una señora", "Αξιότιμη κυρία Νικολάου,", "Estimada señora Nikoláu:"],
@@ -49,8 +49,8 @@ WEEK = {
                     ["*Αξιότιμοι κύριοι*, με την παρούσα επιστολή ζητώ την επιστροφή των χρημάτων.", "De mi consideración: por la presente pido la devolución del dinero."],
                     ["Ευχαριστώ εκ των προτέρων. *Με εκτίμηση*, Ελένη Γεωργίου", "Gracias de antemano. Atentamente, Eleni Yeoryíu"],
                 ],
-                "warn": "El error típico es dejar el nominativo, porque en castellano «Estimado señor» no cambia: *Αξιότιμος κύριος Παπαδόπουλος* está mal como encabezado; es *Αξιότιμε κύριε Παπαδόπουλε*. Y no traduzcas «Querido» por *αγαπητέ* en un mail a una oficina que no conocés: ahí va *αξιότιμε*. Ojo también con el *εσείς*: en todo el mail, *σας* y el verbo en -ετε, nunca el *εσύ*.",
-                "tip": "*αξιότιμος* tiene adentro *άξιος*, «digno, que vale», el mismo de «axioma»: lo que vale por sí solo y no hace falta demostrar. Y *τιμή* es el honor, pero también el precio: lo que una cosa «vale».",
+                "warn": "Con *-ος* se le habla **de** él. Para hablarle **a** él, *-ε*: *κύρι**ε***.",
+                "tip": "*Αγαπητέ* es para alguien que ya conocés.",
                 "more": ["En una solicitud oficial, al pie, se firma a veces como *Ο αιτών* (el solicitante) o *Η αιτούσα* (la solicitante): son participios cultos como *ο ισχύων* de la semana 40."],
                 "q": [
                     q("«Estimado señor Petrou:» es…", "Αξιότιμε κύριε Πέτρου,", ["Αξιότιμε κύριε Πέτρου,", "Αξιότιμος κύριος Πέτρου,", "Αγαπητός κύριος Πέτρου,"],
@@ -63,7 +63,8 @@ WEEK = {
             },
             {
                 "h": "Η αίτηση, η βεβαίωση: los papeles y los verbos del trámite",
-                "r": "Un trámite en griego se cuenta con pocas palabras. Llenás un **έντυπο** (formulario) y presentás una **αίτηση** (solicitud) con sus **δικαιολογητικά** (los papeles que la acompañan) antes de que venza la **προθεσμία** (plazo). En la ventanilla le ponen **σφραγίδα** (sello) y un número de **πρωτόκολλο** (registro de entrada). Después, la **υπηρεσία** (la oficina pública) la **εγκρίνει** (aprueba) y te **εκδίδει** (expide) un **πιστοποιητικό** (certificado) o una **βεβαίωση** (constancia). Para todo lo que hay que jurar, la **υπεύθυνη δήλωση**: la declaración jurada, donde *υπεύθυνος* es «responsable». Los verbos tienen una trampa: son compuestos de un prefijo y un verbo, y el aumento del aoristo va **entre los dos**: *κατα-θέτω → κατ-έ-θεσα*, *υπο-βάλλω → υπ-έ-βαλα*, *εκ-δίδω → εξ-έ-δωσα*, *εγ-κρίνω → εν-έ-κρινα*, *υπο-γράφω → υπ-έ-γραψα*. Como en *κατέληξα* (semana 41), cuando el acento se corre más adelante el aumento cae: *καταθέσαμε, υπογράψαμε, εγκρίναμε*. Y *υποβάλλω* tiene λλ solo en el presente: *υπέβαλα*, *να υποβάλω*.",
+                "r": "Llenás un formulario, *το έντυπο*, y presentás una solicitud, *η αίτηση*, con los papeles, *τα δικαιολογητικά*, antes del plazo, *η προθεσμία*. Te dan un certificado, *η βεβαίωση*, con sello, *η σφραγίδα*.",
+                "p": ["Presentar es *καταθέτω* o *υποβάλλω*; firmar, *υπογράφω*; expedir, *εκδίδω*."],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Aoristo (nosotros)", "Con να / θα"], "rows": [
                     ["καταθέτω (presentar, depositar)", "κατέθεσα", "καταθέσαμε", "να καταθέσω"],
                     ["υποβάλλω (presentar, elevar)", "υπέβαλα", "υποβάλαμε", "να υποβάλω"],
@@ -78,8 +79,7 @@ WEEK = {
                     ["Πρέπει να *υποβάλω* την υπεύθυνη δήλωση μέχρι την Παρασκευή.", "Tengo que presentar la declaración jurada hasta el viernes."],
                     ["*Υπογράψαμε* τη σύμβαση στον συμβολαιογράφο.", "Firmamos el contrato en la escribanía."],
                 ],
-                "warn": "El castellano pone todo adelante y te empuja a escribir *έκαταθεσα* o *κατάθεσα*: el aumento no va al principio de la palabra sino después del prefijo, *κατέθεσα*. Y cuidado con la doble λ: *υποβάλλω* (presente) pero *να υποβάλω* (una vez), con una λ como *να βάλω*. Otra trampa: *η άδεια* (el permiso, la licencia) se escribe igual que *άδεια*, «vacía»; el contexto decide.",
-                "tip": "Estos verbos están llenos de castellano: *υπογράφω* es «escribir debajo», con el *γράφω* de «grafía» y «autógrafo»; *εκδίδω* tiene el *δίδω* (dar) de «dosis» y «antídoto»; *καταθέτω* tiene el *θέτω* (poner) de «tesis» y «síntesis»; y *πρωτόκολλο* es «la primera (*πρώτο*) hoja pegada (*κόλλα*)» a un rollo de papiro: de ahí «protocolo».",
+                "warn": "En pasado la *έ-* va en el medio: *κατ**έ**θεσα την αίτηση*.",
                 "more": ["En la ventanilla vas a oír también *συμπληρώνω το έντυπο* (llenar el formulario) y *η υπογραφή* (la firma). La oficina de impuestos es *η εφορία*."],
                 "q": [
                     q("«Firmé el contrato» es…", "Υπέγραψα τη σύμβαση.", ["Υπέγραψα τη σύμβαση.", "Υπογράφω τη σύμβαση.", "Υπογράφτηκε η σύμβαση."],
@@ -92,7 +92,7 @@ WEEK = {
             },
             {
                 "h": "Παρακαλείσθε, απαιτείται: «se ruega», «se requiere»",
-                "r": "Fijate en estos carteles: *Απαιτείται διαβατήριο.* *Παρακαλούνται οι επιβάτες να κρατούν τα εισιτήριά τους.* *Παρακαλείσθε να περιμένετε.* Son la pasiva de dos verbos en -ώ, *παρακαλώ* (rogar) y *απαιτώ* (exigir, requerir), con las terminaciones de *θεωρούμαι* que ya conocés (semanas 25 y 28): **-είται** para uno, **-ούνται** para varios. Es exactamente el «se» de nuestras oficinas: «se ruega», «se requiere». Para hablarles a **ustedes**, los carteles usan una terminación vieja, de la *katharévousa*: **παρακαλείσθε** (se les ruega). En lo hablado sería *παρακαλείστε*, con τ; en lo escrito formal, la forma con θ es la más común en carteles y cartas. Lo que la persona tiene que hacer va con **να**: *Παρακαλείσθε να συμπληρώσετε το έντυπο*.",
+                "r": "En carteles y formularios, ***απαιτείται** διαβατήριο*, se requiere pasaporte, y ***παρακαλείσθε να** περιμένετε*, se les ruega esperar.",
                 "table": {"head": ["Forma", "A quién", "Ejemplo"], "rows": [
                     ["παρακαλείται", "a uno (él, ella)", "Παρακαλείται ο κύριος Πέτρου να έρθει στο γραφείο 3."],
                     ["παρακαλούνται", "a varios (ellos)", "Παρακαλούνται οι επιβάτες να κρατούν τα εισιτήριά τους."],
@@ -107,8 +107,7 @@ WEEK = {
                     ["Για την άδεια *απαιτείται* βεβαίωση εργασίας.", "Para el permiso se requiere una constancia de trabajo."],
                     ["Για το διαβατήριο *απαιτούνται* δύο φωτογραφίες.", "Para el pasaporte se requieren dos fotos."],
                 ],
-                "warn": "El castellano dice «se requiere» y «se requieren» casi sin pensar, pero en lo escrito muchos dicen «se requiere dos fotos». En griego no hay perdón: con un plural, **-ούνται**: *απαιτούνται δύο φωτογραφίες*. Y no mezcles personas: *Παρακαλείσθε να περιμένετε* (ustedes… ustedes), no *να περιμένουν*.",
-                "tip": "*παρακαλώ* es el «por favor» de todos los días y también «rogar, pedir»: *σας παρακαλώ*. En la pasiva, el pedido no tiene dueño: lo ruega «la oficina», como nuestro «se ruega puntualidad».",
+                "warn": "Si se piden varias cosas, en plural: ***απαιτούνται** δύο φωτογραφίες*.",
                 "q": [
                     q("«Se requieren tres documentos»: *___ τρία δικαιολογητικά.*", "Απαιτούνται", ["Απαιτούνται", "Απαιτείται", "Απαιτούν"],
                       why="Son tres papeles: *-ούνται*; *Απαιτείται* es para uno solo."),
@@ -118,7 +117,7 @@ WEEK = {
             },
             {
                 "h": "Παρέχεται, υποβάλλεται: la pasiva de los formularios",
-                "r": "Los verbos de la oficina en -ω forman la pasiva como *γράφεται* (semana 28): *παρέχω → παρέχεται / παρέχονται* (se brinda, se brindan), *υποβάλλω → υποβάλλεται / υποβάλλονται* (se presenta, se presentan), *εκδίδω → εκδίδεται* (se expide), *εγκρίνω → εγκρίνεται* (se aprueba). Uno es irregular y muy frecuente: *καταθέτω → κατατίθεται / κατατίθενται* (se presenta, se deposita). El **aoristo pasivo** (semana 29) cuenta lo que ya se hizo: *υποβλήθηκε* (fue presentada), *εκδόθηκε* (fue expedido), *εγκρίθηκε* (fue aprobada), *κατατέθηκε* (fue presentada), *υπογράφτηκε* (fue firmado). Con *θα* y *να*, el tema corto: *θα εκδοθεί, να εγκριθεί*. Si querés decir quién lo hace, **από**: *Η βεβαίωση εκδίδεται από τον δήμο*.",
+                "r": "Nuestros «se presenta», «se expide», «se aprueba»: *υποβάλλ**εται***, *εκδίδ**εται***, *εγκρίν**εται***. En pasado, *εγκρίθ**ηκε***, fue aprobada.",
                 "table": {"head": ["Activo", "Pasiva, presente", "Pasiva, aoristo", "Con θα / να"], "rows": [
                     ["παρέχω", "παρέχεται / παρέχονται", "παρασχέθηκε (culto)", "θα παρασχεθεί"],
                     ["υποβάλλω", "υποβάλλεται / υποβάλλονται", "υποβλήθηκε", "θα υποβληθεί"],
@@ -134,8 +133,7 @@ WEEK = {
                     ["Η αίτησή σας *εγκρίθηκε*.", "Su solicitud fue aprobada."],
                     ["Η άδεια *θα εκδοθεί* σε δέκα μέρες.", "El permiso va a ser expedido en diez días."],
                 ],
-                "warn": "El aoristo pasivo no lleva aumento: *εγκρίθηκε*, no *ενεκρίθηκε* (eso es *katharévousa* de diario viejo). Y no confundas *παρέχεται* (se brinda) con *παρέχετε* (ustedes brindan): suenan igual y las separa la ortografía, -ται contra -τε.",
-                "tip": "*υποβάλλω* es «tirar (*βάλλω*) debajo», «elevar» un escrito a quien está arriba. El mismo *βάλλω* está en «balística», en «parábola» y en «símbolo», *σύμβολο*, de *συμβάλλω*, «juntar»: de ahí también *η σύμβαση* y *το συμβόλαιο*, el contrato que «junta» a dos.",
+                "warn": "*Παρέχ**εται*** es «se brinda», y *παρέχ**ετε***, «ustedes brindan». Suenan igual.",
                 "q": [
                     q("«El certificado fue expedido ayer»: *Το πιστοποιητικό ___ χθες.*", "εκδόθηκε", ["εκδόθηκε", "εξέδωσε", "εκδίδεται"],
                       why="El certificado no expide, lo expiden: *εκδόθηκε*, y ayer ya pasó."),
@@ -145,7 +143,7 @@ WEEK = {
             },
             {
                 "h": "Άρθρο, παράγραφος: cómo está escrita una ley",
-                "r": "Una ley griega (*ο νόμος*) se arma como una argentina: **άρθρα** (artículos) divididos en **παράγραφοι** (párrafos, incisos); cada regla es una **διάταξη** (disposición), y el conjunto de las leyes es **η νομοθεσία** (la legislación). Al citarla se dice *το άρθρο 16 παράγραφος 4 του Συντάγματος*, y se escribe abreviado *άρθ. 16 παρ. 4*. Ojo: *η παράγραφος* es **femenina** aunque termine en -ος, como *η μέθοδος* (semana 34): *την παράγραφο 2*. Y lo más importante: la ley habla en **presente**. Donde el castellano jurídico pone futuro («El Presidente será elegido por el Congreso»), el griego dice *Ο Πρόεδρος εκλέγεται από τη Βουλή* (de *εκλέγω*, elegir, el de *οι εκλογές*). El presente de la ley no describe: manda. Los derechos se «garantizan» con **κατοχυρώνω** (*Το Σύνταγμα κατοχυρώνει την ελευθερία του Τύπου*) y se «violan» con **παραβιάζω**.",
+                "r": "Una ley, *ο νόμος*, tiene artículos, *το άρθρο*, y párrafos, *η παράγραφος*. Está escrita en presente: *ο Πρόεδρος **εκλέγεται***, el Presidente es elegido.",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["το άρθρο", "el artículo", "Το άρθρο 4 μιλάει για την ισότητα."],
                     ["η παράγραφος", "el párrafo, el inciso", "Διάβασε την παράγραφο 2."],
@@ -160,8 +158,7 @@ WEEK = {
                     ["Το Σύνταγμα *κατοχυρώνει* την ελευθερία του Τύπου.", "La Constitución garantiza la libertad de prensa."],
                     ["Αυτή η *διάταξη* *παραβιάζει* το Σύνταγμα.", "Esta disposición viola la Constitución."],
                 ],
-                "warn": "El castellano jurídico te empuja al futuro («será elegido», «deberá presentar»). En una ley griega, *θα εκλεγεί* suena a pronóstico, no a norma: la regla va en presente, *εκλέγεται*. Y no hagas masculina a *η παράγραφος*: *στην παράγραφο 3*, no *στον παράγραφο*.",
-                "tip": "*η νομοθεσία* es *νόμος* + *θέτω* (poner): «poner leyes». El *νόμος* está en «autónomo» (el que se da su propia ley) y en «economía»; *θέτω* en «tesis». Y *παράγραφος* era la rayita que se escribía «al costado» (*παρά*) del texto para marcar dónde cambiaba el tema.",
+                "warn": "Nosotros escribimos «será elegido». En griego el futuro suena a pronóstico. Y *η παράγραφος* es femenina.",
                 "q": [
                     q("En una ley: «El Presidente será elegido por el Parlamento».", "Ο Πρόεδρος εκλέγεται από τη Βουλή.", ["Ο Πρόεδρος εκλέγεται από τη Βουλή.", "Ο Πρόεδρος εκλέγει τη Βουλή.", "Ο Πρόεδρος εκλέγεται τη Βουλή."],
                       why="El que elige va con *από*: *από τη Βουλή*; y las leyes griegas van en presente."),
@@ -171,7 +168,7 @@ WEEK = {
             },
             {
                 "h": "Οφείλει να, δικαιούται να: el deber y el derecho",
-                "r": "Las leyes se escriben con dos verbos. **οφείλω να** es «estar obligado a», «deber» como obligación: *Ο εργοδότης οφείλει να πληρώνει τον μισθό στην ώρα του*. (También es «deber plata»: *οφείλω χρήματα στην εφορία*.) **δικαιούμαι να** es «tener derecho a»: *Κάθε εργαζόμενος δικαιούται να πάρει άδεια*. *δικαιούμαι* se conjuga como *θεωρούμαι*: *δικαιούμαι, δικαιούσαι, δικαιούται, δικαιούμαστε, δικαιούστε, δικαιούνται*. Puede ir también con un sustantivo: *δικαιούται επίδομα* (tiene derecho a un subsidio). Su pareja, más fuerte que *οφείλω*, es **υποχρεούμαι να** (estar obligado a): *οι πολίτες υποχρεούνται να ψηφίζουν*. En la charla todo esto es *πρέπει να* y *έχω (το) δικαίωμα να*; en la ley y en una carta formal, *οφείλει* y *δικαιούται*.",
+                "r": "***Οφείλει να*** es «está obligado a»: *ο εργοδότης **οφείλει να** πληρώνει*. ***Δικαιούται να***, «tiene derecho a»: *κάθε εργαζόμενος **δικαιούται να** πάρει άδεια*.",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["οφείλει να", "está obligado a, debe", "Κάθε πολίτης οφείλει να πληρώνει τους φόρους του."],
                     ["υποχρεούται να", "está obligado a", "Ο ιδιοκτήτης υποχρεούται να επισκευάσει τη ζημιά."],
@@ -185,8 +182,7 @@ WEEK = {
                     ["Οι πολίτες *δικαιούνται να* ζητήσουν πληροφορίες από τις υπηρεσίες.", "Los ciudadanos tienen derecho a pedir información a las oficinas públicas."],
                     ["Σας *οφείλω* εκατό ευρώ.", "Le debo cien euros."],
                 ],
-                "warn": "«Deber» en castellano también sirve para suponer: «debe de estar en casa». *οφείλω* no supone: obliga. Para suponer va *θα* o *πρέπει να*: *Θα είναι σπίτι*, *Πρέπει να είναι σπίτι*. Y no armes «tiene derecho» con *έχει δικαιούται*: o *δικαιούται*, o *έχει δικαίωμα*.",
-                "tip": "*δικαιούμαι* sale de *δίκαιος* (justo) y de *το δίκαιο* (el derecho), los parientes de *ο δικαστής* y *το δικαστήριο*. Y *το δικαίωμα* es «un derecho» (el que tenés vos), mientras que *το δίκαιο* es «el Derecho» (el que se estudia).",
+                "warn": "*Οφείλω* obliga, no supone. Para «debe de estar en casa», *πρέπει να είναι* o *θα είναι*.",
                 "q": [
                     q("«Tiene derecho a una licencia»: *___ άδεια.*", "Δικαιούται", ["Δικαιούται", "Οφείλει", "Παρέχεται"],
                       why="*Δικαιούται* es tener derecho; *Οφείλει* es tener la obligación."),
@@ -196,7 +192,7 @@ WEEK = {
             },
             {
                 "h": "Νόμιμος, άκυρος, εκτελεστικός: los adjetivos del derecho",
-                "r": "Para decir si algo vale ante la ley: **νόμιμος** (legal, legítimo) y **παράνομος** (ilegal); **έγκυρος** (válido) y **άκυρος** (nulo, que no vale: un voto, un contrato, un pasaporte vencido). El Estado tiene tres poderes, *οι τρεις εξουσίες*: la **νομοθετική** (legislativa: hace las leyes), la **εκτελεστική** (ejecutiva: las aplica) y la **δικαστική** (judicial: juzga). Su separación es *η διάκριση των εξουσιών*; *η διάκριση* quiere decir también «discriminación» y «distinción». Lo que respeta la Constitución es **συνταγματικός**; lo que la viola, *αντισυνταγματικός* (con el *αντι-* de la semana 36). En el Parlamento, *το κοινοβούλιο* (en Grecia, *η Βουλή*), se vota en una **ψηφοφορία**, y el *Πρόεδρος της Δημοκρατίας* tiene una **θητεία** (mandato) de cinco años; *η θητεία* es también el servicio militar.",
+                "r": "*Νόμιμος*, legal, y *παράνομος*, ilegal. *Έγκυρος*, que vale, y *άκυρος*, que no vale. Los tres poderes son *η νομοθετική*, *η εκτελεστική* y *η δικαστική εξουσία*.",
                 "table": {"head": ["Sí", "No", "Ejemplo"], "rows": [
                     ["νόμιμος (legal)", "παράνομος (ilegal)", "Είναι παράνομο να καπνίζεις στο λεωφορείο."],
                     ["έγκυρος (válido)", "άκυρος (nulo)", "Χωρίς υπογραφή η σύμβαση είναι άκυρη."],
@@ -209,8 +205,7 @@ WEEK = {
                     ["Η *νομοθετική* εξουσία ανήκει στη Βουλή και στον Πρόεδρο της Δημοκρατίας.", "El poder legislativo le corresponde al Parlamento y al Presidente de la República."],
                     ["Η *εκτελεστική* εξουσία ανήκει στην κυβέρνηση και στον Πρόεδρο.", "El poder ejecutivo le corresponde al gobierno y al Presidente."],
                 ],
-                "warn": "*άκυρος* no es «ilegal»: un contrato sin firma es *άκυρος* (no vale), no *παράνομος* (no está prohibido firmar mal). Y estos adjetivos concuerdan como cualquier otro: *η σύμβαση είναι άκυρη*, *το διαβατήριο είναι έγκυρο*. Con «es ilegal + verbo», neutro: *είναι παράνομο να…*.",
-                "tip": "*ά-κυρος* es «sin *κύρος*» (sin autoridad), con la *α-* que niega en «ateo», «anarquía» y «amorfo». *παρά-νομος* es lo que está «al costado de la ley», como «paranormal» está al costado de lo normal. Y *κοινοβούλιο* es *κοινός* (común) + *βουλή* (consejo): pariente de «cenobio», el convento donde se vive en común (*κοινός βίος*).",
+                "warn": "Un contrato sin firma no es ilegal. Es *άκυρος*: no vale.",
                 "q": [
                     q("«Nulo, que no vale» (un voto, un contrato) es…", "άκυρος", ["άκυρος", "παράνομος", "εκτελεστικός"],
                       why="*Ά-κυρος*: sin validez. *Παράνομος* es contra la ley, y no es lo mismo."),

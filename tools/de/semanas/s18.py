@@ -28,7 +28,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "weil: el verbo al final",
-                "r": "*weil* (porque) abre una **subordinada**, y en las subordinadas el **verbo conjugado va al final**. Entre la oración principal y la subordinada siempre va **coma**.",
+                "r": "*Weil* es «porque», y manda el verbo al final de todo: *ich komme nicht, **weil** ich keine Zeit **habe***, no voy porque no tengo tiempo. Delante de *weil* va siempre una coma.",
+                "p": ["Una frase así, que no puede ir sola y cuelga de otra, se llama **subordinada**. En alemán todas hacen lo mismo: el verbo se va al final."],
                 "table": {"head": ["Principal", "Subordinada con weil"], "rows": [
                     ["Ich bleibe zu Hause,", "weil ich krank *bin*."],
                     ["Sie lernt Deutsch,", "weil sie in Berlin *arbeitet*."],
@@ -40,8 +41,7 @@ WEEK = {
                     ["Ich esse kein Fleisch, *weil* ich Vegetarier *bin*.", "No como carne porque soy vegetariano."],
                     ["Wir fahren mit dem Zug, *weil* er schneller *ist*.", "Vamos en tren porque es más rápido."],
                 ],
-                "warn": "El error típico es dejar el orden del castellano: «weil ich habe keine Zeit» está mal (aunque lo vas a escuchar en la calle). En el examen y por escrito: *weil ich keine Zeit **habe***.",
-                "tip": "Después de *weil* casi siempre viene el sujeto y al final el verbo: *weil + sujeto + … + verbo*.",
+                "warn": "*Weil ich **habe** keine Zeit* es el orden del castellano. Lo vas a oír en la calle, pero escrito está mal.",
                 "q": [
                     q("¿Cuál es correcta?", "Ich lerne, weil ich eine Prüfung habe.", ["Ich lerne, weil ich eine Prüfung habe.", "Ich lerne, weil ich habe eine Prüfung.", "Ich lerne, weil habe ich eine Prüfung."],
                       why="*weil* manda el verbo al final de todo: *weil ich eine Prüfung **habe***."),
@@ -51,7 +51,8 @@ WEEK = {
             },
             {
                 "h": "Al final, pero ¿cuál verbo?",
-                "r": "Lo que va al final es el **verbo conjugado**, y se pone **detrás** de lo que ya estaba al final: el infinitivo del modal o el participio del Perfekt. Los **separables se vuelven a juntar**.",
+                "r": "Si hay dos verbos, el que se va al final es el que cambia con la persona, y queda detrás del otro: *weil ich einkaufen **muss***, *weil du angerufen **hast***.",
+                "p": ["Los verbos que se parten vuelven a juntarse: *ich **stehe** früh **auf***, pero *weil ich früh **aufstehe***."],
                 "table": {"head": ["Oración principal", "En la subordinada"], "rows": [
                     ["Ich stehe früh auf.", "…, weil ich früh *aufstehe*."],
                     ["Ich muss arbeiten.", "…, weil ich arbeiten *muss*."],
@@ -64,8 +65,7 @@ WEEK = {
                     ["Sie kommt später, *weil* sie noch einkaufen *muss*.", "Viene más tarde porque todavía tiene que hacer las compras."],
                     ["Er ist sauer, *weil* du ihn nicht *angerufen hast*.", "Está enojado porque no lo llamaste."],
                 ],
-                "warn": "«weil ich stehe früh auf» y «weil ich früh auf stehe» están mal: el separable va **junto y al final**: *weil ich früh aufstehe*.",
-                "tip": "Pensalo así: armá la oración normal y después mandá el verbo conjugado a la cola, detrás de todo.",
+                "tip": "Armá la frase normal y después mandá ese verbo a la cola, detrás de todo.",
                 "q": [
                     q("…, weil ich morgen früh ___.", "anfange", ["anfange", "fange an", "anfangen"],
                       why="En la subordinada el separable se junta otra vez, al final: *anfange*. Y sigue siendo de *ich*."),
@@ -75,7 +75,8 @@ WEEK = {
             },
             {
                 "h": "denn: el «porque» que no mueve nada",
-                "r": "*denn* también significa «porque», pero es una **conjunción coordinante**: no cuenta como posición y la oración que sigue tiene el **orden normal** (verbo segundo). Va siempre en el medio, **nunca al principio** ni como respuesta a *Warum?*",
+                "r": "*Denn* también es «porque», y no mueve el verbo: *wir nehmen ein Taxi, **denn** es **ist** spät*. Con *weil* sería *weil es spät **ist***.",
+                "p": ["*Denn* va siempre en el medio, entre dos frases. Por eso, si te preguntan *Warum?*, contestás con *weil*: ***Weil** ich Hunger habe*."],
                 "table": {"head": ["Conector", "Orden", "Ejemplo"], "rows": [
                     ["weil", "verbo al final", "Ich bleibe hier, weil ich krank bin."],
                     ["denn", "verbo segundo", "Ich bleibe hier, denn ich bin krank."],
@@ -85,7 +86,6 @@ WEEK = {
                     ["Wir nehmen ein Taxi, *weil* es schon spät *ist*.", "Tomamos un taxi porque ya es tarde."],
                     ["Warum lernst du Deutsch? – *Weil* ich in Wien studieren *will*.", "¿Por qué estudiás alemán? – Porque quiero estudiar en Viena."],
                 ],
-                "warn": "A *Warum?* se contesta con *weil*, nunca con *denn*: «Denn ich habe Hunger» solo, como respuesta, está mal.",
                 "more": ["Las otras conjunciones que no mueven el verbo son *und, aber, oder, sondern*: con *denn* forman el grupo de las «posición cero»."],
                 "q": [
                     q("Completá: *Ich gehe schlafen, denn ich ___ müde.*", "bin", ["bin", "ist", "sein"],
@@ -96,15 +96,15 @@ WEEK = {
             },
             {
                 "h": "dass: que",
-                "r": "*dass* introduce lo que **pensás, decís, sabés o esperás**: es nuestro «que» de «creo que…». También manda el verbo **al final**. Aparece después de verbos como *glauben, denken, meinen, finden, wissen, hoffen, sagen* y de frases como *Es ist wichtig, dass…*",
+                "r": "*Dass* es nuestro «que» de «creo que», «espero que», «sé que». También manda el verbo al final: *ich glaube, **dass** er heute nicht **kommt***.",
+                "p": ["Nosotros decimos «espero que **vengas**», con otra forma del verbo. El alemán usa la de siempre: *ich hoffe, dass du **kommst***."],
                 "ex": [
                     ["Ich glaube, *dass* er heute nicht *kommt*.", "Creo que hoy no viene."],
                     ["Ich hoffe, *dass* es dir bald besser *geht*.", "Espero que te sientas mejor pronto."],
                     ["Weißt du, *dass* Paul nach Hamburg *umzieht*?", "¿Sabés que Paul se muda a Hamburgo?"],
                     ["Es ist wichtig, *dass* du jeden Tag ein bisschen *übst*.", "Es importante que practiques un poco todos los días."],
                 ],
-                "warn": "*dass* (conjunción, «que») se escribe con **ss**; *das* (artículo o «eso») con **una s**: *Ich weiß, dass das stimmt* = sé que eso es cierto. Y el «que» de «el libro que leo» no es *dass*: eso es otra cosa (semana 24).",
-                "tip": "Donde en castellano viene subjuntivo («espero que **vengas**»), en alemán va presente común: *Ich hoffe, dass du kommst*.",
+                "warn": "Se escribe con doble *s*. *Das*, con una sola, es «el» o «eso»: *ich weiß, **dass das** stimmt*, sé que eso es cierto. Y el «que» de «el libro que leo» es otra cosa, de la semana 24.",
                 "q": [
                     q("Completá: *Ich denke, ___ das eine gute Idee ist.*", "dass", ["dass", "das", "weil"],
                       why="Une dos oraciones: *dass*, con doble *s*. *das* es «el» o «eso», y *weil*, «porque»."),
@@ -114,7 +114,8 @@ WEEK = {
             },
             {
                 "h": "Meinung sagen: opinar",
-                "r": "Con los verbos de opinión podés usar *dass* (verbo al final) **o** una oración común después de la coma (verbo segundo). Las dos son correctas. *Meiner Meinung nach* ocupa la posición 1, así que el verbo va justo después.",
+                "r": "Para opinar podés usar *dass* o no. *Ich finde, **dass** Berlin zu laut **ist***, o más corto, *ich finde, Berlin **ist** zu laut*. Sin *dass*, el verbo queda en su lugar.",
+                "p": ["*Meiner Meinung nach* es «en mi opinión». Ocupa el primer lugar, y enseguida va el verbo: *meiner Meinung nach **ist** das zu teuer*."],
                 "table": {"head": ["Para…", "Alemán"], "rows": [
                     ["opinar", "Ich finde / glaube / denke / meine, dass … · Meiner Meinung nach ist …"],
                     ["estar de acuerdo", "Das stimmt. · Du hast recht. · Ich stimme dir zu."],
@@ -127,7 +128,7 @@ WEEK = {
                     ["*Meiner Meinung nach ist* das Fahrrad die beste Lösung.", "En mi opinión, la bici es la mejor solución."],
                     ["Du *hast* völlig *recht*.", "Tenés toda la razón."],
                 ],
-                "warn": "«Tenés razón» es *du hast recht*, con *haben*: «du bist recht» no existe. Y *Meiner Meinung nach ich finde…* está mal: después de *Meiner Meinung nach* va el verbo.",
+                "warn": "«Tenés razón» es *du **hast** recht*, con *haben*.",
                 "more": ["*Das ist mir egal* = me da igual. *Mir ist das egal* también."],
                 "q": [
                     q("«Tenés razón.»", "Du hast recht.", ["Du hast recht.", "Du bist recht.", "Du hast Grund."],
@@ -138,15 +139,15 @@ WEEK = {
             },
             {
                 "h": "wenn: si y cuando",
-                "r": "*wenn* abre una subordinada (verbo al final) y tiene dos usos: **condición** («si…») y **tiempo** en presente o futuro, o algo que se repite («cuando…»).",
+                "r": "*Wenn* es «si» y también «cuando», y manda el verbo al final: ***wenn** du Zeit **hast***, si tenés tiempo; ***wenn** ich zu Hause **bin***, cuando esté en casa.",
+                "p": ["«Cuando **llegue**» lleva en castellano otra forma del verbo. En alemán va el presente común: *wenn ich **ankomme***."],
                 "ex": [
                     ["*Wenn* du Zeit *hast*, komm doch vorbei!", "Si tenés tiempo, ¡pasá!"],
                     ["Ich rufe dich an, *wenn* ich zu Hause *bin*.", "Te llamo cuando esté en casa."],
                     ["*Wenn* das Wetter schön *ist*, fahren wir an den See.", "Si hace lindo, vamos al lago."],
                     ["Ich trinke immer Tee, *wenn* ich krank *bin*.", "Siempre tomo té cuando estoy enfermo."],
                 ],
-                "warn": "Donde en castellano usás subjuntivo («cuando **llegue**»), en alemán va el presente común: *wenn ich ankomme*. Y para contar **una sola vez en el pasado** («cuando era chico») no va *wenn*: eso lo ves en la semana 21.",
-                "tip": "*wenn* no sirve para el «si» de una pregunta indirecta («no sé si viene»): ese es *ob*, y lo ves en la semana 26.",
+                "warn": "Hay dos que no son *wenn*. «Cuando era chico», que pasó una vez, lo ves en la semana 21. Y el «si» de «no sé si viene», en la 26.",
                 "q": [
                     q("«Si llueve, me quedo en casa.» ¿Qué conector?", "wenn", ["wenn", "weil", "ob"],
                       why="«Si» de condición es *wenn*. *ob* es el «si» de «no sé si…», y *weil*, «porque»."),
@@ -156,7 +157,8 @@ WEEK = {
             },
             {
                 "h": "La subordinada primero: verbo, verbo",
-                "r": "La subordinada entera puede ir **primero**: entonces ocupa la posición 1, y el verbo de la principal va **inmediatamente después de la coma**. Quedan dos verbos pegados: *…regnet, bleibe…*",
+                "r": "Si empezás por la parte de *wenn* o *weil*, después de la coma viene el verbo: *wenn ich Urlaub **habe**, **fahre** ich nach Bariloche*. Quedan dos verbos pegados.",
+                "p": ["Es la regla de siempre: *am Montag **arbeite** ich*. Acá lo que va primero es largo, pero cuenta como una sola cosa, y el verbo sigue segundo."],
                 "table": {"head": ["Posición 1 (subordinada)", "Verbo", "Resto"], "rows": [
                     ["Wenn es regnet,", "bleibe", "ich zu Hause."],
                     ["Weil ich krank bin,", "kann", "ich nicht kommen."],
@@ -167,8 +169,7 @@ WEEK = {
                     ["*Wenn* ich Urlaub *habe*, *fahre* ich nach Bariloche.", "Cuando tengo vacaciones, me voy a Bariloche."],
                     ["*Weil* der Zug Verspätung *hat*, *kommen* wir zu spät.", "Como el tren está atrasado, llegamos tarde."],
                 ],
-                "warn": "«Wenn es regnet, ich bleibe zu Hause» está mal: la subordinada ya es la posición 1, así que el verbo de la principal va ya, antes del sujeto: *…, bleibe ich zu Hause*.",
-                "tip": "Es la misma regla de *Am Montag arbeite ich*: lo que sea que vaya primero, el verbo sigue segundo.",
+                "warn": "*Wenn es regnet, **ich** bleibe zu Hause* es el orden castellano. Es *…, **bleibe** ich zu Hause*.",
                 "q": [
                     q("¿Cuál es correcta?", "Wenn ich Zeit habe, lese ich.", ["Wenn ich Zeit habe, lese ich.", "Wenn ich Zeit habe, ich lese.", "Wenn ich habe Zeit, lese ich."],
                       why="Toda la primera parte ocupa el primer lugar: después de la coma viene el verbo, *lese ich*."),
@@ -178,7 +179,8 @@ WEEK = {
             },
             {
                 "h": "deshalb: por eso",
-                "r": "*weil* da la **causa**; *deshalb* (por eso) da la **consecuencia**. *deshalb* no es conjunción sino **adverbio**: ocupa la posición 1 (o va en el medio), así que el verbo va **enseguida**, en el segundo lugar. Igual que *dann* o *heute*.",
+                "r": "*Weil* dice la causa, y *deshalb*, lo que sale de ella: *es regnet, **deshalb nehmen** wir den Bus*, llueve, por eso tomamos el colectivo.",
+                "p": ["Después de *deshalb* va enseguida el verbo, como después de *heute* o *dann*. No lo manda al final."],
                 "table": {"head": ["Causa", "Consecuencia"], "rows": [
                     ["Ich bin krank,", "*deshalb* bleibe ich zu Hause."],
                     ["Ich bin krank.", "Ich bleibe *deshalb* zu Hause."],
@@ -188,8 +190,7 @@ WEEK = {
                     ["Es regnet, *deshalb* nehmen wir den Bus.", "Llueve, por eso tomamos el colectivo."],
                     ["Der Zug hatte Verspätung. *Deshalb* bin ich zu spät gekommen.", "El tren venía atrasado. Por eso llegué tarde."],
                 ],
-                "warn": "Calco del castellano: «deshalb ich bleibe zu Hause». Está mal: después de *deshalb* va el **verbo**: *deshalb bleibe ich*. Y no lo confundas con *weil*: «Ich bleibe zu Hause, deshalb ich krank bin» dice otra cosa (y está mal armado).",
-                "tip": "Pregunta para elegir: ¿lo que sigue es el motivo («porque…»)? → *weil/denn*. ¿Es el resultado («por eso…»)? → *deshalb*.",
+                "warn": "*Deshalb **ich** bleibe* es el orden castellano. Es *deshalb **bleibe** ich*.",
                 "q": [
                     q("¿Cuál es correcta?", "Ich habe Hunger, deshalb koche ich.", ["Ich habe Hunger, deshalb koche ich.", "Ich habe Hunger, deshalb ich koche.", "Ich habe Hunger, deshalb ich koche nicht."],
                       why="*deshalb* ocupa el primer lugar, así que sigue el verbo: *deshalb koche ich*."),
@@ -199,15 +200,14 @@ WEEK = {
             },
             {
                 "h": "aber o sondern",
-                "r": "Las dos son «pero/sino» y no mueven el verbo. *sondern* es el **«sino»**: va solo después de una **negación** (*nicht, kein*) y **reemplaza** lo negado por lo correcto. *aber* es «pero»: agrega algo que contrasta, con o sin negación antes.",
+                "r": "*Aber* es «pero», y *sondern*, «sino». *Sondern* va solo si antes dijiste que no, y corrige: *ich trinke **keinen** Kaffee, **sondern** Tee*.",
+                "p": ["Probalo en castellano. Si te sale «sino», es *sondern*. Si te sale «pero», *aber*. Ninguna de las dos mueve el verbo."],
                 "table": {"head": ["Castellano", "Alemán"], "rows": [
                     ["No es mi perro, sino el de Paul.", "Das ist nicht mein Hund, *sondern* Pauls Hund."],
                     ["No vivo en Berlín, sino en Hamburgo.", "Ich wohne nicht in Berlin, *sondern* in Hamburg."],
                     ["No tengo auto, pero tengo bici.", "Ich habe kein Auto, *aber* ich habe ein Fahrrad."],
                     ["Es caro, pero lindo.", "Es ist teuer, *aber* schön."],
                 ]},
-                "warn": "El error es usar *aber* para «sino»: «Das ist nicht mein Hund, aber Pauls Hund» está mal. Si corregís lo negado (no esto → esto otro), es *sondern*: *Ich trinke keinen Kaffee, sondern Tee*.",
-                "tip": "Prueba: si en castellano entra «sino», es *sondern*; si entra «pero», es *aber*.",
                 "q": [
                     q("Completá: *Er kommt nicht heute, ___ morgen.*", "sondern", ["sondern", "aber", "denn"],
                       why="Se corrige lo negado: no hoy, sino mañana. *aber* agregaría otra cosa, sin reemplazar nada."),
@@ -217,7 +217,8 @@ WEEK = {
             },
             {
                 "h": "denn, mal, doch: hacer amable el alemán",
-                "r": "Ojo: *denn* tiene **otro** uso que no es «porque». Dentro de una **pregunta**, sin acento, es una **partícula**: no cambia el significado, pero suena interesado y amable. Lo mismo hacen *mal* y *doch* en los pedidos. Van **en el medio**, después del verbo y de los pronombres, nunca al principio.",
+                "r": "Tres palabritas no significan nada y hacen que suenes amable. En una pregunta, *denn*: *was machst du **denn** hier?*, ¿y vos qué hacés acá? En un pedido, *mal* o *doch*: *gib mir **mal** das Salz*, pasame la sal.",
+                "p": ["Van en el medio, después del verbo. En castellano eso mismo lo hacemos con el tono, o con «che» y «dale»."],
                 "table": {"head": ["Partícula", "Dónde", "Ejemplo", "Suena como…"], "rows": [
                     ["denn", "preguntas", "Wie heißt du denn? · Was ist denn los?", "«¿y cómo te llamás?», «¿qué pasa, che?»"],
                     ["mal", "pedidos", "Komm mal her! · Kannst du mal helfen?", "«vení un toque», «¿me das una mano?»"],
@@ -229,8 +230,7 @@ WEEK = {
                     ["Gib mir *mal* das Salz, bitte.", "Pasame la sal, porfa."],
                     ["Ruf mich *doch* morgen an!", "¡Dale, llamame mañana!"],
                 ],
-                "warn": "No confundas: *…, denn ich bin krank* (= porque, une dos oraciones) y *Was ist denn los?* (partícula, adentro de una pregunta). Y sin *mal* o *doch* un imperativo como *Gib mir das Salz!* suena seco, casi una orden.",
-                "tip": "Estas partículas no se traducen palabra por palabra: en castellano el mismo efecto lo hacen el tono, «che», «dale», «un toque».",
+                "warn": "Es el mismo *denn* de «porque», con otro trabajo. Entre dos frases es «porque». Adentro de una pregunta, solo la suaviza.",
                 "more": ["La lista completa de partículas (*ja, eben, halt, wohl, schon…*) llega en la semana 46."],
                 "q": [
                     q("¿Qué hace *denn* en *Wie heißt du denn?*", "suaviza la pregunta", ["suaviza la pregunta", "significa «porque»", "significa «entonces»"],
@@ -324,7 +324,7 @@ WEEK = {
         tr(2, "Si tenés tiempo, vení.", "Wenn du Zeit hast, komm.", ["Wenn du Zeit hast, komm.", "Wenn du Zeit hast, komm!", "Komm, wenn du Zeit hast.", "Wenn du Zeit hast, komm vorbei.", "Komm vorbei, wenn du Zeit hast."], "*wenn* + verbo al final; imperativo después."),
         tr(2, "Te llamo cuando esté en casa.", "Ich rufe dich an, wenn ich zu Hause bin.", ["Ich rufe dich an, wenn ich zu Hause bin.", "Wenn ich zu Hause bin, rufe ich dich an.", "Ich rufe dich an, wenn ich daheim bin."], "Subjuntivo castellano → presente alemán: *wenn ich … bin*."),
         tr(2, "Si hace lindo, vamos al parque.", "Wenn das Wetter schön ist, gehen wir in den Park.", ["Wenn das Wetter schön ist, gehen wir in den Park.", "Wenn das Wetter gut ist, gehen wir in den Park.", "Wir gehen in den Park, wenn das Wetter schön ist.", "Wir gehen in den Park, wenn das Wetter gut ist.", "Wenn es schön ist, gehen wir in den Park.", "Bei schönem Wetter gehen wir in den Park."], "Subordinada primero → *…ist, gehen wir…*."),
-        ty(2, "Escribí la conjunción alemana.", "«si» (condición: si llueve…)", "wenn", note="*Wenn es regnet…*"),
+        ty(2, "Escribí en alemán la palabra que une.", "«si» (condición: si llueve…)", "wenn", note="*Wenn es regnet…*"),
         li(2, "weil", ["weil", "wenn", "will"], "*weil* = porque; *will* es de *wollen*."),
         # parte 0 — denn, mal, doch como partículas
         cz(0, "Escribí la partícula de cuatro letras que hace más amable la pregunta.", "Wie heißt du ___?", "denn", note="En preguntas, *denn* sin acento suaviza: «¿y cómo te llamás?». No es el *denn* = porque."),

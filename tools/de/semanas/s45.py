@@ -35,7 +35,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Tres registros",
-                "r": "El alemán marca mucho el **registro**. Lo que con amigos es normal, en una carta formal suena grosero o infantil; y al revés, un mensaje a un amigo con *erhalten* y *mitteilen* suena a oficina. La tabla muestra la misma idea en tres niveles.",
+                "r": "Lo mismo se dice de tres maneras. A un amigo, *ich hab das nicht **kapiert***. En general, *nicht **verstanden***. En una carta, *leider konnte ich Ihr Schreiben nicht **nachvollziehen***.",
                 "table": {"head": ["Coloquial", "Estándar", "Formal / escrito"], "rows": [
                     ["kriegen", "bekommen", "erhalten"],
                     ["gucken", "sehen, schauen", "betrachten"],
@@ -50,7 +50,7 @@ WEEK = {
                     ["Haben Sie meine E-Mail *bekommen*?", "¿Recibió mi mail? (estándar)"],
                     ["Wir bestätigen hiermit, Ihr Schreiben *erhalten* zu haben.", "Por la presente confirmamos haber recibido su carta. (formal)"],
                 ],
-                "warn": "El error más común no es olvidarse del *Sie*, sino **mezclar**: arrancar con *Sehr geehrte Frau Weber* y seguir con *Ich hab das nicht kapiert*. Elegí un registro y sostenelo.",
+                "warn": "Lo que queda mal es mezclar. Si empezás con *Sehr geehrte*, seguí así hasta el final.",
                 "q": [
                     q("¿Cuál es el equivalente formal de *kriegen*?", "erhalten", ["erhalten", "kapieren", "holen"],
                       why="En una carta se *erhält*. *kapieren* también es de la charla, pero es entender."),
@@ -60,7 +60,7 @@ WEEK = {
             },
             {
                 "h": "Saludo y despedida",
-                "r": "La carta formal tiene fórmulas fijas. Después del saludo va **coma**, y el texto sigue en la línea siguiente con **minúscula** (salvo que la primera palabra sea un sustantivo o *Sie*). La despedida **no** lleva coma.",
+                "r": "Se abre con *Sehr geehrt**er** Herr Müller,* o *Sehr geehrt**e** Frau Weber,* y una coma. Lo que sigue empieza con minúscula. Se cierra con *Mit freundlichen Grüßen*, sin coma.",
                 "table": {"head": ["Registro", "Saludo", "Despedida"], "rows": [
                     ["formal, destinatario desconocido", "Sehr geehrte Damen und Herren,", "Mit freundlichen Grüßen"],
                     ["formal, con nombre", "Sehr geehrte Frau Dr. Schmidt, / Sehr geehrter Herr Weber,", "Mit freundlichen Grüßen"],
@@ -72,8 +72,7 @@ WEEK = {
                     ["*Sehr geehrter* Herr Weber, …", "Estimado señor Weber: …"],
                     ["*Sehr geehrte* Frau Professorin Lang, …", "Estimada profesora Lang: …"],
                 ],
-                "warn": "*geehrt-* concuerda: *Sehr geehrt****er*** *Herr*, *Sehr geehrt****e*** *Frau*. En castellano ponemos dos puntos («Estimado señor:»); en alemán, **coma**. Nunca *Mit freundlichen Grüßen,* con coma, ni la abreviatura *MfG* en una carta seria.",
-                "tip": "Los títulos académicos se mantienen: *Sehr geehrte Frau Dr. Schmidt*.",
+                "warn": "Nosotros ponemos dos puntos después del saludo. Acá, una coma.",
                 "q": [
                     q("Completá: *Sehr ___ Herr Müller,*", "geehrter", ["geehrter", "geehrte", "geehrten"],
                       why="*Herr* es masculino y no hay artículo: el adjetivo lleva la *-r*, *geehrter*."),
@@ -83,7 +82,7 @@ WEEK = {
             },
             {
                 "h": "La estructura de la carta",
-                "r": "Una carta o mail formal alemán sigue un orden fijo. El **asunto** (*der Betreff*) va en negrita, hoy sin la palabra *Betreff*. La primera oración va **al grano**: el alemán formal no empieza con «Espero que se encuentre bien».",
+                "r": "Primero el tema en una línea, sin la palabra «asunto». Después el saludo, y enseguida para qué escribís. No va nuestro «espero que se encuentre bien».",
                 "table": {"head": ["Parte", "Ejemplo"], "rows": [
                     ["Betreff (asunto)", "Kündigung meines Mietvertrags zum 31. März"],
                     ["Bezug (referencia)", "Ihr Schreiben vom 3. Mai, Aktenzeichen 45/2026"],
@@ -98,8 +97,7 @@ WEEK = {
                     ["*Hiermit* kündige ich meinen Vertrag fristgerecht zum 31. März.", "Por la presente rescindo mi contrato, en término, al 31 de marzo."],
                     ["*Bezug nehmend auf* Ihr Schreiben vom 3. Mai teile ich Ihnen mit, dass …", "En referencia a su carta del 3 de mayo, le comunico que …"],
                 ],
-                "warn": "*Sie, Ihnen, Ihr* (usted) van **siempre** con mayúscula; *sie, ihnen, ihr* con minúscula son «ella / ellos». *Ich danke Ihnen für Ihr Schreiben* ≠ *Ich danke ihnen für ihr Schreiben* (a ellos, por la carta de ellos).",
-                "tip": "Las fechas: *am 3. Mai 2026* o *vom 03.05.2026*. El punto después del número indica ordinal: *der 3.* = *der dritte*.",
+                "warn": "*Sie*, *Ihnen* e *Ihr*, de «usted», van siempre con mayúscula. Con minúscula son «ella» o «ellos».",
                 "more": ["*Bezug nehmend auf* también se escribe junto: *bezugnehmend auf*. Las dos grafías están admitidas."],
                 "q": [
                     q("En *Ich danke Ihnen*, *Ihnen* es…", "usted (formal)", ["usted (formal)", "ellos", "ella"],
@@ -110,7 +108,7 @@ WEEK = {
             },
             {
                 "h": "Reclamar con firmeza",
-                "r": "Un reclamo (*die Beschwerde*, *die Reklamation*) en alemán es **firme pero cortés**: hechos, fechas y un pedido concreto con plazo. Las advertencias se formulan con frases hechas, nunca con insultos ni mayúsculas.",
+                "r": "Un reclamo lleva los hechos con fecha, qué pedís y para cuándo: *ich **bitte Sie, mir den Betrag** bis zum 15. Mai **zu erstatten***, le pido que me devuelva el importe. Firme, sin insultar.",
                 "table": {"head": ["Para…", "Redemittel"], "rows": [
                     ["presentar el problema", "Ich wende mich an Sie, weil … / Leider muss ich Ihnen mitteilen, dass …"],
                     ["describir", "Am 12. März habe ich … bestellt. Die Ware ist beschädigt angekommen."],
@@ -122,8 +120,7 @@ WEEK = {
                     ["*Ich wende mich an Sie*, weil meine Bestellung bis heute nicht angekommen ist.", "Me dirijo a usted porque mi pedido hasta hoy no llegó."],
                     ["*Ich fordere Sie hiermit auf*, den Mangel innerhalb von 14 Tagen zu beheben.", "Por la presente lo intimo a subsanar el defecto dentro de los 14 días."],
                 ],
-                "warn": "*sich wenden an* + acusativo es reflexivo: *Ich wende* ***mich*** *an Sie*, no *Ich wende an Sie*.",
-                "tip": "*Sollte ich … erhalten, …*: con *sollte* adelante no hace falta *wenn*. Es el condicional típico de las cartas (lo ves en el bloque siguiente).",
+                "warn": "Dirigirse a alguien es *sich wenden an*: *ich wende **mich an** Sie*.",
                 "q": [
                     q("Completá: *Ich wende ___ an Sie, weil …*", "mich", ["mich", "mir", "sich"],
                       why="*sich wenden an* lleva el reflexivo en acusativo: *ich wende mich*."),
@@ -133,7 +130,7 @@ WEEK = {
             },
             {
                 "h": "Solicitar con cortesía: Konjunktiv y sollte",
-                "r": "Para pedir, el registro formal usa el **Konjunktiv II** de cortesía (semana 25) y una construcción muy de carta: ***Sollten Sie …***, que reemplaza a *wenn* poniendo el verbo **primero**. Para solicitar algo oficialmente: *Hiermit beantrage ich …* («por la presente solicito …»).",
+                "r": "Para pedir, *ich **wäre** Ihnen dankbar, wenn Sie … **könnten***. Para cerrar, ***sollten Sie** Fragen haben, wenden Sie sich an mich*, si tuviera preguntas.",
                 "table": {"head": ["Con wenn", "Con sollte (formal)"], "rows": [
                     ["Wenn Sie Fragen haben, …", "Sollten Sie Fragen haben, …"],
                     ["Wenn die Zahlung nicht eingeht, …", "Sollte die Zahlung nicht eingehen, …"],
@@ -145,7 +142,7 @@ WEEK = {
                     ["Für Rückfragen *stehe ich Ihnen* gern *zur Verfügung*.", "Quedo a su disposición para cualquier consulta."],
                     ["Vielen Dank *im Voraus*.", "Muchas gracias de antemano."],
                 ],
-                "warn": "Después de *Sollten Sie Fragen haben*, la principal arranca con el **verbo**: *Sollten Sie Fragen haben, wenden Sie sich bitte an …*. Y este *sollte* no significa «deber»: es solo un «si».",
+                "warn": "*Sollten* adelante es un «si» muy cortés. No quiere decir «debería».",
                 "q": [
                     q("¿Cuál es la versión formal de *Wenn Sie Fragen haben*?", "Sollten Sie Fragen haben", ["Sollten Sie Fragen haben", "Sollen Sie Fragen haben", "Sie sollten Fragen haben"],
                       why="*Sollten Sie…* con el verbo adelante es un «si…» muy cortés. *Sie sollten* sería un consejo."),
@@ -155,7 +152,7 @@ WEEK = {
             },
             {
                 "h": "Behördendeutsch: el alemán de las oficinas",
-                "r": "Las *Behörden* (oficinas públicas) escriben en un alemán propio: muchos **sustantivos** (semana 38), **pasiva** y ***sein* + zu** (semana 40), **Nomen-Verb-Verbindungen** (semana 32) y compuestos larguísimos. No es otro idioma: es todo lo que ya viste, junto.",
+                "r": "Las oficinas escriben con todo lo que ya viste, junto: *die Unterlagen **sind beizufügen***, hay que adjuntar la documentación; *Widerspruch **einlegen***, presentar una impugnación.",
                 "table": {"head": ["Behördendeutsch", "Alemán llano"], "rows": [
                     ["einen Antrag stellen", "etwas beantragen"],
                     ["Widerspruch einlegen", "offiziell widersprechen"],
@@ -168,8 +165,7 @@ WEEK = {
                     ["Die *Aufenthaltserlaubnis* ist rechtzeitig vor Ablauf zu *verlängern*.", "El permiso de residencia debe renovarse a tiempo, antes de su vencimiento."],
                     ["Wir setzen Sie hiermit *in Kenntnis*, dass Ihr Antrag bewilligt wurde.", "Por la presente le informamos que su solicitud fue aprobada."],
                 ],
-                "warn": "*ist einzureichen* parece activa, pero es una **obligación** con sentido pasivo: «debe presentarse». No significa «está presentado».",
-                "tip": "Para entender un compuesto largo, leelo **de atrás para adelante**: *Aufenthalts·erlaubnis* = el permiso (*Erlaubnis*) de residencia (*Aufenthalt*).",
+                "tip": "Las palabras larguísimas se leen de atrás para adelante: *Aufenthalts-**erlaubnis***, permiso, de residencia.",
                 "q": [
                     q("*Die Unterlagen sind beizufügen* significa…", "hay que adjuntar la documentación", ["hay que adjuntar la documentación", "la documentación ya está adjunta", "no hace falta la documentación"],
                       why="*sind … beizufügen* es una obligación: hay que adjuntarla. Ya adjunta sería *sind beigefügt*."),
@@ -179,15 +175,14 @@ WEEK = {
             },
             {
                 "h": "Leer un Bescheid",
-                "r": "Un *Bescheid* es la resolución de una oficina: te aprueban o te rechazan algo. Al final trae la *Rechtsbehelfsbelehrung*: cómo y en qué **plazo** (*die Frist*) podés impugnarla. Fijate en los verbos al final de cada oración y en las fechas.",
+                "r": "*Der Bescheid* es la respuesta de una oficina. Buscá si dice *bewilligt*, aprobado, o *abgelehnt*, rechazado. Al final está el plazo para protestar, *die Frist*.",
                 "ex": [
                     ["Ihr Antrag vom 2. Februar wird hiermit *abgelehnt*.", "Por la presente se rechaza su solicitud del 2 de febrero."],
                     ["Gegen diesen Bescheid kann innerhalb eines Monats nach Bekanntgabe *Widerspruch eingelegt werden*.", "Contra esta resolución puede interponerse una impugnación dentro del mes de su notificación."],
                     ["Bitte geben Sie bei Rückfragen stets das *Aktenzeichen* an.", "En caso de consultas, indique siempre el número de expediente."],
                     ["Die Erstattung *erfolgt* innerhalb von vier Wochen.", "El reintegro se realiza dentro de las cuatro semanas."],
                 ],
-                "warn": "*innerhalb eines Monats* (genitivo, semana 41) o *innerhalb von vier Wochen*: la *Frist* en Alemania es estricta. Una impugnación que llega un día tarde no se tiene en cuenta.",
-                "tip": "*erfolgen* («realizarse, tener lugar») es el verbo comodín de las oficinas: *Die Zahlung erfolgt …*, *Die Zustellung erfolgt …*. En alemán llano: *Wir zahlen …*, *Wir schicken …*.",
+                "warn": "Los plazos son estrictos. Un día tarde ya no cuenta.",
                 "more": ["*bewilligt* = aprobado (una solicitud); *abgelehnt* = rechazado; *vorläufig* = provisorio; *unverzüglich* = sin demora."],
                 "q": [
                     q("¿Qué es *die Frist*?", "el plazo", ["el plazo", "la multa", "el formulario"],
@@ -198,7 +193,7 @@ WEEK = {
             },
             {
                 "h": "Abreviaturas de cartas",
-                "r": "Las cartas formales están llenas de abreviaturas. Llevan **punto**, y si abrevian varias palabras, un espacio entre ellas: *z. Hd.*, *i. A.*",
+                "r": "Las más comunes: *z. Hd.*, a la atención de; *z. B.*, por ejemplo; *i. A.*, por orden de; *bzgl.*, respecto de. Van en el encabezado y en las notas.",
                 "table": {"head": ["Abreviatura", "Completa", "Significado"], "rows": [
                     ["z. Hd.", "zu Händen", "a la atención de"],
                     ["i. A.", "im Auftrag", "por orden de (firma un empleado)"],
@@ -214,8 +209,7 @@ WEEK = {
                     ["Bitte senden Sie uns *ggf.* weitere Nachweise.", "De ser necesario, envíenos más comprobantes."],
                     ["*Gemäß* § 5 des Vertrags ist die Kündigung schriftlich einzureichen.", "Según el art. 5 del contrato, la rescisión debe presentarse por escrito."],
                 ],
-                "warn": "*gemäß* y *bezüglich* rigen distinto caso: *gemäß* va con **dativo** (*gemäß dem Vertrag*); *bezüglich*, con **genitivo** (*bezüglich Ihrer Anfrage*).",
-                "tip": "En el cuerpo del texto, mejor escribí las palabras enteras; las abreviaturas van en encabezados, referencias y notas.",
+                "warn": "En el texto escribí la palabra entera. *Gemäß* lleva dativo, *gemäß **dem** Vertrag*, y *bezüglich*, genitivo.",
                 "q": [
                     q("*z. Hd.* significa…", "a la atención de", ["a la atención de", "por ejemplo", "con referencia a"],
                       why="*zu Händen*, «a las manos de». «Por ejemplo» es *z. B.*"),
@@ -225,7 +219,7 @@ WEEK = {
             },
             {
                 "h": "Haber hecho: el infinitivo perfecto con zu",
-                "r": "Cuando lo que decís con *zu* **ya pasó**, el infinitivo va en pasado: **participio + *zu haben*** o ***zu sein*** (el mismo auxiliar del Perfekt). *Ich freue mich, Sie **kennengelernt zu haben*** = me alegra haberlo conocido. Es muy de cartas y mails formales: agradecer, lamentar, confirmar.",
+                "r": "«Me alegra haberlo conocido» es *ich freue mich, Sie **kennengelernt zu haben***. Primero el verbo en *ge-*, después *zu* y al final *haben* o *sein*.",
                 "table": {"head": ["Presente (ahora o después)", "Pasado (ya pasó)"], "rows": [
                     ["Ich freue mich, Sie kennenzulernen.", "Ich freue mich, Sie kennengelernt zu haben."],
                     ["Ich bedauere, Ihnen das mitzuteilen.", "Ich bedauere, Ihnen nicht früher geantwortet zu haben."],
@@ -236,7 +230,7 @@ WEEK = {
                     ["Wir bedauern, Sie nicht rechtzeitig *informiert zu haben*.", "Lamentamos no haberlo informado a tiempo."],
                     ["Ich bestätige hiermit, die Unterlagen *erhalten zu haben*.", "Por la presente confirmo haber recibido la documentación."],
                 ],
-                "warn": "El castellano dice «haber + participio» y el alemán lo da vuelta: **participio + zu + haben**, al final. Nada de «zu haben erhalten». Con verbos de movimiento o cambio, *zu sein*: *angekommen zu sein*.",
+                "warn": "Es el orden contrario al nuestro. «**Haber** llegado» es *angekommen **zu sein***.",
                 "q": [
                     q("«Me alegra haberlo conocido»:", "Ich freue mich, Sie kennengelernt zu haben.", ["Ich freue mich, Sie kennengelernt zu haben.", "Ich freue mich, Sie zu haben kennengelernt.", "Ich freue mich, Sie kennenzulernen haben."],
                       why="Ya pasó: participio + *zu* + *haben*, en ese orden. *kennenzulernen* sería «conocerlo ahora»."),

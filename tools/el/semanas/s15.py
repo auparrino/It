@@ -30,7 +30,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "«De María»: el genitivo",
-                "r": "Mirá: *το σπίτι **της Μαρίας***, «la casa de María»; *το αυτοκίνητο **του Νίκου***, «el auto de Nikos». No hay ninguna palabra para «de»: el dueño va detrás de la cosa, con su artículo en genitivo (**του** para masculino y neutro, **της** para femenino) y la terminación cambiada. El orden es el del castellano: primero la cosa, después el dueño.",
+                "r": "«La casa de María» es *το σπίτι **της Μαρίας***. No hay ninguna palabra para «de»: cambian el artículo y el final del nombre. Con un varón, *το αυτοκίνητο **του Νίκου***.",
+                "p": ["Esa forma se llama genitivo. El orden es el nuestro: primero la cosa y después el dueño."],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["Nominativo (quién)", "ο", "η", "το"],
                     ["Acusativo (a quién, qué)", "τον", "την", "το"],
@@ -43,8 +44,8 @@ WEEK = {
                     ["Η πόρτα *του δωματίου* είναι κλειστή.", "La puerta de la pieza está cerrada."],
                     ["Είναι το κινητό *ενός φίλου*.", "Es el celular de un amigo."],
                 ],
-                "warn": "El error del hispanohablante es buscar una palabra para «de» y poner *από*: *το σπίτι από τη Μαρία* no es «la casa de María». *από* es «desde», «de» de origen: *είμαι από την Αργεντινή*. La posesión va con el genitivo solo.",
-                "tip": "Ya usabas genitivos sin saberlo: *του, της* de *το σπίτι του*, *το σπίτι της* (su casa, de él, de ella) son el mismo artículo. *Το σπίτι της* → *το σπίτι της Μαρίας*: solo agregás el nombre.",
+                "warn": "*Από* es el «de» de dónde venís: *είμαι **από** την Αργεντινή*. Para el dueño no sirve.",
+                "tip": "Ya usabas *το σπίτι **της***, su casa. Ahora le agregás el nombre.",
                 "q": [
                     q("¿Cómo se dice «la casa de María»?", "το σπίτι της Μαρίας", ["το σπίτι της Μαρίας", "το σπίτι από τη Μαρία", "το σπίτι η Μαρία"],
                       why="El dueño va atrás y en genitivo, sin ninguna palabra para «de»: *της Μαρίας*."),
@@ -56,7 +57,8 @@ WEEK = {
             },
             {
                 "h": "Los masculinos: -ου, o sin la ς",
-                "r": "Los masculinos en **-ος** cambian a **-ου**: *ο φίλος* → *του φίλου*. Todos los demás (*-ας, -ης, -ές, -ούς*) simplemente **pierden la ς**: *ο πατέρας* → *του πατέρα*, *ο πολίτης* → *του πολίτη*, *ο καφές* → *του καφέ*, *ο παππούς* → *του παππού*. En las palabras en *-ος* con el acento en la antepenúltima, el acento **baja** una sílaba: *ο άνθρωπος* → *του ανθρώπου*.",
+                "r": "Los que terminan en *-ος* pasan a *-ου*: *ο φίλος*, *του φίλ**ου***. Los demás solo pierden la *ς*: *ο πατέρας*, *του πατέρα*; *ο καφές*, *του καφέ*.",
+                "p": ["Si la palabra es larga, la fuerza se corre un lugar: *ο **άν**θρωπος*, *του αν**θρώ**που*."],
                 "table": {"head": ["Nominativo", "Genitivo", "Castellano"], "rows": [
                     ["ο φίλος", "του φίλου", "del amigo"],
                     ["ο Νίκος", "του Νίκου", "de Nikos"],
@@ -76,8 +78,7 @@ WEEK = {
                     ["Το όνομα *του δρόμου* είναι μεγάλο.", "El nombre de la calle es largo."],
                     ["Η εξουσία *του δήμου*: αυτό είναι η δημοκρατία.", "El poder del pueblo: eso es la democracia."],
                 ],
-                "warn": "No dejes la ς del nominativo: *του Νίκος*, *του πατέρας* no existen. Y cuidado con el acento: en la lengua cuidada *του άνθρωπου* está mal; es *του ανθρώπου*.",
-                "tip": "*ο δήμος*, el pueblo de una ciudad, está en «democracia», «demografía» y «epidemia» (lo que cae sobre el pueblo). Y la pareja *άνθρωπος / ανθρώπου* la conocés de «antropología» y «filántropo».",
+                "warn": "La *ς* no se queda. *Του Νίκος* no existe.",
                 "more": [
                     "En los masculinos que no terminan en *-ος* el genitivo es igual al acusativo: *τον πατέρα* / *του πατέρα*. Los distingue el artículo.",
                     "En los nombres de persona y en muchas palabras de todos los días el acento suele quedarse donde estaba: *του Αλέξανδρου*, *του Θόδωρου*.",
@@ -93,7 +94,8 @@ WEEK = {
             },
             {
                 "h": "Los femeninos suman una ς; los neutros",
-                "r": "Los femeninos hacen lo contrario de los masculinos: **suman una ς**. *η Μαρία* → *της Μαρίας*, *η πόλη* → *της πόλης*. Los neutros tienen tres finales: **-ο → -ου** (*το βιβλίο* → *του βιβλίου*), **-ι → -ιού**, con el acento al final (*το σπίτι* → *του σπιτιού*), y **-μα → -ματος** (*το μάθημα* → *του μαθήματος*).",
+                "r": "Los femeninos hacen lo contrario y suman una *ς*: *η Μαρία*, *της Μαρία**ς***; *η πόλη*, *της πόλη**ς***.",
+                "p": ["Los de *το* tienen tres finales. *-ο* pasa a *-ου*: *του βιβλί**ου***. *-ι* pasa a *-ιού*, con la fuerza al final: *του σπιτ**ιού***. Y *-μα* pasa a *-ματος*: *του μαθή**ματος***."],
                 "table": {"head": ["Nominativo", "Genitivo", "Castellano"], "rows": [
                     ["η Μαρία", "της Μαρίας", "de María"],
                     ["η μητέρα", "της μητέρας", "de la madre"],
@@ -114,8 +116,7 @@ WEEK = {
                     ["Οι δρόμοι *της πόλης* είναι μικροί.", "Las calles de la ciudad son chicas."],
                     ["Η μητέρα *του παιδιού* είναι η Άννα.", "La madre del chico es Anna."],
                 ],
-                "warn": "En los neutros el artículo es *του*, el mismo que el masculino, y no *το*: *η πόρτα του σπιτιού*. Y los neutros en *-ι* llevan el acento al final: *σπιτιού, παιδιού, νησιού*, no *σπίτιου*.",
-                "tip": "La τ que aparece en *-ματος* la conocés: es la de «problemático» (*το πρόβλημα, του προβλήματος*), «dramático», «temático» y «matemática», que viene de *μάθημα*, «lo que se aprende». El castellano armó esas palabras sobre el genitivo.",
+                "tip": "Esa *τ* la conocés de «problemático»: *το πρόβλημα*, *του προβλήμα**τ**ος*.",
                 "more": [
                     "El adjetivo sigue al sustantivo también en genitivo, con las mismas terminaciones: *του μεγάλου σπιτιού*, *της μικρής πόλης*, *του καλού φίλου*.",
                     "En los neutros largos en *-ο* el acento también baja: *το αυτοκίνητο* → *του αυτοκινήτου*, *το δωμάτιο* → *του δωματίου*.",
@@ -132,7 +133,8 @@ WEEK = {
             },
             {
                 "h": "El plural: των … -ων",
-                "r": "El plural es un regalo: un solo artículo, **των**, y una sola terminación, **-ων**, para los tres géneros. *οι φίλοι* → *των φίλων*, *τα βιβλία* → *των βιβλίων*. Lo que hay que mirar es el acento. Muchos femeninos y los masculinos en *-ης* lo llevan al final: *των γυναικών, των πολιτών*. Los neutros en *-ι* hacen *-ιών*: *των παιδιών*. Y donde el acento estaba en la antepenúltima, baja: *των ανθρώπων, των μαθημάτων*.",
+                "r": "En plural es fácil: siempre *των*, y la palabra termina en *-ων*. *Των φίλ**ων***, *των βιβλί**ων***, *των παιδι**ών***.",
+                "p": ["Lo único que hay que mirar es la fuerza, que muchas veces se corre hacia el final: *των γυναικ**ών***, *των ανθρ**ώ**πων*. Aprendelos de oído, con la tabla a mano."],
                 "table": {"head": ["Nominativo plural", "Genitivo plural", "Castellano"], "rows": [
                     ["οι φίλοι", "των φίλων", "de los amigos"],
                     ["οι άνθρωποι", "των ανθρώπων", "de las personas"],
@@ -152,8 +154,8 @@ WEEK = {
                     ["Η πολιτική είναι δουλειά *των πολιτών*.", "La política es trabajo de los ciudadanos."],
                     ["Δεν ξέρω τα ονόματα *των δρόμων*.", "No sé los nombres de las calles."],
                 ],
-                "warn": "*των* sirve para «de los» y «de las»: no busques una forma femenina. Y no todos los femeninos llevan el acento al final: *των μητέρων*, *των εβδομάδων*. Cuando dudes, fijate en la tabla.",
-                "tip": "Ya tenías un genitivo plural aprendido de memoria: *Πόσων χρονών είσαι;* es, palabra por palabra, «¿de cuántos años sos?». Y *του χρόνου* (el año que viene) es el genitivo singular de *ο χρόνος*, el de «cronómetro».",
+                "warn": "*Των* sirve para «de los» y «de las». No hay otra para mujeres.",
+                "tip": "Ya sabías uno: *πόσων **χρονών** είσαι;*, ¿de cuántos años sos?",
                 "q": [
                     q("¿Cuál es el artículo del genitivo plural femenino?", "των", ["των", "τις", "της"],
                       why="*Των* es uno solo para los tres géneros. *Της* es el femenino singular, y *τις*, «las» de objeto."),
@@ -165,7 +167,7 @@ WEEK = {
             },
             {
                 "h": "Dos plurales que faltaban: -ματα y -εις",
-                "r": "Con el genitivo se entienden dos plurales que hasta ahora esquivamos. Los neutros en **-μα** sacan la misma τ en el plural: *το μάθημα* → *τα μαθήματα*. Y un grupo de femeninos en **-η** hace el plural en **-εις**: *η πόλη* → *οι πόλεις*, *η λέξη* → *οι λέξεις*. Son sobre todo los que terminan en *-ση, -ξη, -ψη*, y *η πόλη*.",
+                "r": "Dos grupos hacen el plural distinto. Los de *-μα* suman *-τα*: *το μάθη**μα***, *τα μαθή**ματα***. Y algunos femeninos en *-η* pasan a *-εις*: *η πόλη*, *οι πόλ**εις***; *η λέξη*, *οι λέξ**εις***.",
                 "table": {"head": ["", "το μάθημα", "η πόλη", "η λέξη"], "rows": [
                     ["Singular", "το μάθημα", "η πόλη", "η λέξη"],
                     ["Genitivo singular", "του μαθήματος", "της πόλης", "της λέξης"],
@@ -180,8 +182,8 @@ WEEK = {
                     ["Δεν καταλαβαίνω αυτές τις *λέξεις*.", "No entiendo estas palabras."],
                     ["Τα *ονόματα* των *πόλεων* είναι στον χάρτη.", "Los nombres de las ciudades están en el mapa."],
                 ],
-                "warn": "No todos los femeninos en *-η* hacen *-εις*. Los que ya conocías siguen con *-ες*: *η αδελφή* → *οι αδελφές*, *η φίλη* → *οι φίλες*, *η τσέπη* → *οι τσέπες*, *η αρχή* → *οι αρχές*. Y en *τα μαθήματα* el acento baja para no quedar más atrás que la antepenúltima.",
-                "tip": "*πόλη* está en «metrópolis», «acrópolis» y «política»: de *πόλη* sale *ο πολίτης*, el de la ciudad, el ciudadano. Y *λέξη* está en «léxico» y «dislexia».",
+                "warn": "No todos los de *-η* hacen eso. *Η αδελφή* y *η φίλη* siguen siendo *οι αδελφ**ές***, *οι φίλ**ες***.",
+                "tip": "Van con *-εις* casi todas las que terminan en *-ση*, *-ξη* y *-ψη*, más *η πόλη*.",
                 "more": ["Como *το μάθημα* van *το όνομα* (*τα ονόματα*), *το διαμέρισμα* (*τα διαμερίσματα*), *το μήνυμα* (*τα μηνύματα*), *το πράγμα* (*τα πράγματα*) y *το πρόβλημα* (*τα προβλήματα*). Como *η πόλη* va *η άνοιξη*."],
                 "q": [
                     q("¿Cuál es el plural de *το μήνυμα*?", "τα μηνύματα", ["τα μηνύματα", "τα μήνυμα", "του μηνύματος"],
@@ -194,7 +196,7 @@ WEEK = {
             },
             {
                 "h": "Τίνος είναι; ¿De quién es?",
-                "r": "Para preguntar de quién es algo: **Τίνος είναι;** En la calle se oye igual o más **Ποιανού είναι;** Se contesta con el genitivo solo: *Του Νίκου. Της Μαρίας. Των παιδιών.* Y si querés una oración entera: *Είναι του Νίκου.*",
+                "r": "«¿De quién es?» es ***Τίνος είναι;*** o, más de la calle, ***Ποιανού είναι;*** Se contesta con el dueño solo: *Του Νίκου*, de Nikos. *Της Μαρίας*.",
                 "table": {"head": ["Pregunta", "Respuesta", "Castellano"], "rows": [
                     ["Τίνος είναι το κινητό;", "Του Πέτρου.", "¿De quién es el celular? – De Petros."],
                     ["Τίνος είναι η τσάντα;", "Της Ελένης.", "¿De quién es la cartera? – De Eleni."],
@@ -207,8 +209,7 @@ WEEK = {
                     ["*Ποιανού* είναι το αυτοκίνητο μπροστά στην πόρτα;", "¿De quién es el auto que está delante de la puerta?"],
                     ["Δεν είναι *της Άννας*, είναι *της αδελφής* της.", "No es de Anna, es de su hermana."],
                 ],
-                "warn": "No todo «de» del castellano es genitivo. Las cantidades van sin nada: *ένα μπουκάλι νερό* (una botella de agua), *ένα κιλό ντομάτες*. El origen va con *από*: *είμαι από την Ουρουγουάη*. El genitivo es para el dueño y para «a qué pertenece»: *η πόρτα του σπιτιού*.",
-                "tip": "*Τίνος είναι;* no cambia con lo que señalás: sirve para una cosa y para varias, *Τίνος είναι τα κλειδιά;*",
+                "warn": "No todo «de» es de dueño. Una botella de agua va sin nada, *ένα μπουκάλι νερό*. Y de dónde sos, con *από*.",
                 "q": [
                     q("¿Cómo preguntás «¿de quién es?»?", "Τίνος είναι;", ["Τίνος είναι;", "Ποιος είναι;", "Τι είναι;"],
                       why="*Τίνος* es «de quién»; *Ποιος* es «quién» y *Τι*, «qué»."),
@@ -220,7 +221,8 @@ WEEK = {
             },
             {
                 "h": "La fecha: στις 25 Μαρτίου",
-                "r": "La fecha se dice con *στις* + el número + **el mes en genitivo**: *στις 25 Μαρτίου*, «el 25 de marzo». Otra vez, el «de» lo pone el genitivo. Todos los meses terminan en *-ος*, así que todos hacen *-ου*, y en todos el acento baja una sílaba: *ο Ιανουάριος* → *Ιανουαρίου*. Para el día 1 se dice *την πρώτη*: *την πρώτη Μαΐου*.",
+                "r": "«El 25 de marzo» es ***στις** 25 **Μαρτίου***. El número va con *στις*, como las horas, y el mes, con el «de» de esta semana: *ο Μάρτιος*, *Μαρτί**ου***.",
+                "p": ["El día 1 es especial, «la primera de»: ***την πρώτη** Μαΐου*."],
                 "table": {"head": ["Mes", "En la fecha", "Mes", "En la fecha"], "rows": [
                     ["ο Ιανουάριος", "Ιανουαρίου", "ο Ιούλιος", "Ιουλίου"],
                     ["ο Φεβρουάριος", "Φεβρουαρίου", "ο Αύγουστος", "Αυγούστου"],
@@ -235,8 +237,7 @@ WEEK = {
                     ["Θα μετακομίσουμε *την πρώτη Οκτωβρίου*.", "Nos vamos a mudar el primero de octubre."],
                     ["Πότε είναι τα γενέθλιά σου; – *Στις 3 Μαΐου*.", "¿Cuándo es tu cumpleaños? – El 3 de mayo."],
                 ],
-                "warn": "En castellano decimos «el 25»; en griego es *στις 25*, con el mismo *στις* de la hora (*στις πέντε*). No digas *το 25 Μάρτιος*: el mes va en genitivo, *Μαρτίου*.",
-                "tip": "*τα γενέθλια* es plural y neutro, aunque sea un solo cumpleaños: *τα γενέθλιά μου είναι…* Tiene la raíz de «génesis» y «genética»: el día en que naciste. Y *ημερομηνία* es *ημέρα* + *μήνας*: el día y el mes.",
+                "tip": "Tu cumpleaños va en plural: ***τα γενέθλιά** μου είναι στις…*",
                 "more": ["Una ocasión también lleva *σε*: *στα γενέθλιά μου* (en mi cumpleaños), *στη γιορτή του*, *στην αρχή του μήνα* (a principios de mes), *στο τέλος*. Los días, los meses y las estaciones van solos: *την Τρίτη, τον Μάιο, το καλοκαίρι*.", "*Μαΐου* lleva dos puntitos y acento sobre la ι (ΐ): indican que se lee «ma-í-u», en tres sílabas, y no «mé-u»."],
                 "q": [
                     q("¿Cómo se dice «el 10 de agosto»?", "στις 10 Αυγούστου", ["στις 10 Αυγούστου", "στις 10 Αύγουστος", "το 10 από Αύγουστο"],
@@ -249,7 +250,7 @@ WEEK = {
             },
             {
                 "h": "Dónde está: πάνω στο, κάτω από το",
-                "r": "Para decir dónde está algo en la casa, el griego usa un adverbio y después *σε* o *από* con el **acusativo**. Con *σε* (pegado al artículo: *στο, στην, στον*) van **πάνω** (encima), **μέσα** (adentro), **μπροστά** (delante) y **ανάμεσα** (entre). Con *από* van **κάτω** (debajo), **πίσω** (detrás) y **έξω** (afuera).",
+                "r": "Para decir dónde, una palabra y después *σε* o *από*. Con *σε* van *πάνω*, encima; *μέσα*, adentro; *μπροστά*, delante: ***πάνω στο** τραπέζι*. Con *από*, *κάτω*, debajo; *πίσω*, detrás; *έξω*, afuera: ***κάτω από το** τραπέζι*.",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["πάνω σε", "encima de, sobre", "πάνω στο τραπέζι"],
                     ["κάτω από", "debajo de", "κάτω από το κρεβάτι"],
@@ -266,8 +267,8 @@ WEEK = {
                     ["Ο κήπος είναι *πίσω από το* σπίτι.", "El jardín está detrás de la casa."],
                     ["Το μπάνιο είναι *ανάμεσα στο* υπνοδωμάτιο και *στην* κουζίνα.", "El baño está entre el dormitorio y la cocina."],
                 ],
-                "warn": "Acá el castellano te tiende una trampa: «encima **de** la mesa» tiene un «de», pero no es genitivo. *πάνω του τραπεζιού* está mal: es *πάνω στο τραπέζι*. Después de *σε* y de *από* va el acusativo, como en la semana 6.",
-                "tip": "Solos, sin nada detrás, son adverbios: *Τα παιδιά είναι πάνω* (los chicos están arriba), *Έξω κάνει κρύο* (afuera hace frío). *μέσα* tiene la raíz de «Mesopotamia», la tierra en medio de los ríos.",
+                "warn": "«Encima **de** la mesa» tiene un «de», pero no es de dueño. *Πάνω του τραπεζιού* está mal.",
+                "tip": "Solas también sirven: *έξω κάνει κρύο*, afuera hace frío.",
                 "more": [
                     "Con una persona se usa el pronombre corto, sin *σε* ni *από*: *δίπλα μου* (al lado mío), *μπροστά σου* (delante tuyo), *πίσω μας* (detrás nuestro). Igual que en el castellano rioplatense.",
                     "*πάνω από* es «por encima de», sin tocar: *πάνω από το τραπέζι υπάρχει ένα παράθυρο*. Y *μπροστά* se oye también con *από*: *μπροστά από το σπίτι*.",

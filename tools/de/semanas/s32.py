@@ -50,7 +50,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Un sustantivo y un verbo casi vacío",
-                "r": "Una **Nomen-Verb-Verbindung** es un sustantivo más un verbo que juntos dicen lo mismo que un solo verbo: *eine Entscheidung treffen* = *entscheiden*. El **significado lo pone el sustantivo**; el verbo (*treffen, stellen, nehmen, machen, geben, kommen, bringen*) aporta poco, por eso hay que aprender la pareja entera.",
+                "r": "«Tomar una decisión» es decidir, dicho más largo. El alemán formal lo hace todo el tiempo: *eine **Entscheidung treffen***, *eine **Frage stellen***. El sentido está en la primera palabra, y el verbo solo acompaña.",
+                "p": ["Se aprenden de a dos, porque el verbo no se adivina. En las consignas se llaman *Nomen-Verb-Verbindungen*."],
                 "table": {"head": ["Nomen-Verb-Verbindung", "Verbo simple", "Castellano"], "rows": [
                     ["eine Entscheidung treffen", "entscheiden", "tomar una decisión"],
                     ["eine Frage stellen", "fragen", "hacer una pregunta"],
@@ -65,8 +66,7 @@ WEEK = {
                     ["Meine Kollegin *macht einen Vorschlag*.", "Mi compañera hace una propuesta."],
                     ["Der Bericht *übt* scharfe *Kritik* an der Firma.", "El informe critica duramente a la empresa."],
                 ],
-                "warn": "No traduzcas el verbo del castellano: «tomar una decisión» no es *eine Entscheidung nehmen* sino ***treffen***; «hacer una pregunta» no es *eine Frage machen* sino ***stellen***.",
-                "tip": "Anotá siempre la pareja completa, con artículo y preposición: *die Entscheidung — treffen*, *die Frage — stellen*.",
+                "warn": "El nuestro no sirve. Una decisión no se «toma» con *nehmen*, y una pregunta no se «hace» con *machen*.",
                 "q": [
                     q("Completá: *Wir müssen eine Entscheidung ___.*", "treffen", ["treffen", "nehmen", "machen"],
                       why="La pareja es fija: *eine Entscheidung treffen*. El «tomar» castellano no se traduce con *nehmen*."),
@@ -76,7 +76,8 @@ WEEK = {
             },
             {
                 "h": "El verbo se conjuga, el sustantivo se queda",
-                "r": "El verbo funcional hace **todo el trabajo gramatical**: se conjuga, va en posición 2, se va al final con un modal, en Perfekt o en una subordinada. El sustantivo (o la frase con preposición) queda **al final del campo medio, pegado al verbo**, como un prefijo separable. Para negar: si el sustantivo lleva *ein*, va ***kein***; si es una frase fija con preposición, va ***nicht*** justo antes.",
+                "r": "El verbo se mueve como cualquier otro, y la otra palabra se queda al final: *wir **treffen** morgen eine **Entscheidung***; *wir **haben** eine Entscheidung **getroffen***.",
+                "p": ["Para decir que no, mirá si lleva *eine*. Si la lleva, *keine*: *wir haben **keine** Entscheidung getroffen*. Si es una frase fija con *in* o *zu*, *nicht* justo antes: *das kommt **nicht** in Frage*."],
                 "ex": [
                     ["Die Chefin *trifft* morgen *eine Entscheidung*.", "La jefa toma mañana una decisión."],
                     ["Sie *hat* noch *keine Entscheidung getroffen*.", "Todavía no tomó ninguna decisión."],
@@ -84,8 +85,6 @@ WEEK = {
                     ["Ich weiß nicht, ob er *einen Vorschlag macht*.", "No sé si va a hacer una propuesta."],
                     ["Das *kommt nicht in Frage*.", "Eso no es una opción. / Ni hablar."],
                 ],
-                "warn": "*Das kommt in Frage nicht* está mal: *nicht* va **antes** de la frase fija, nunca después. Y *Er hat nicht eine Entscheidung getroffen* suena raro: con *eine*, la negación normal es *keine*.",
-                "tip": "Pensá la Nomen-Verb-Verbindung como un verbo separable largo: *Bescheid … sagen* se comporta igual que *an … rufen*.",
                 "q": [
                     q("¿Cuál es correcta?", "Das kommt nicht in Frage.", ["Das kommt nicht in Frage.", "Das kommt in Frage nicht.", "Das nicht kommt in Frage."],
                       why="*in Frage* cierra la expresión, como un prefijo: el *nicht* va justo antes."),
@@ -95,7 +94,7 @@ WEEK = {
             },
             {
                 "h": "Con treffen, stellen y nehmen",
-                "r": "Tres verbos arman muchísimas Nomen-Verb-Verbindungen de la oficina. Fijate que varias llevan **preposición fija** con su caso.",
+                "r": "Tres verbos hacen casi todas: *eine Entscheidung **treffen***, decidir; *einen Antrag **stellen***, presentar una solicitud; *Rücksicht **nehmen** auf*, tener consideración con.",
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["eine Entscheidung treffen", "tomar una decisión"],
                     ["eine Vereinbarung treffen", "llegar a un acuerdo"],
@@ -113,7 +112,6 @@ WEEK = {
                     ["Das Projekt *nimmt* viel Zeit *in Anspruch*.", "El proyecto lleva mucho tiempo."],
                     ["Ich habe Ihre Mail *zur Kenntnis genommen*.", "Tomé nota de su mail."],
                 ],
-                "warn": "Aunque en castellano digas «tomar», no siempre es *nehmen*: «tomar una decisión» es *treffen*. Y al revés: *Rücksicht nehmen* no se traduce con «tomar» sino con «tener consideración».",
                 "q": [
                     q("Completá: *Bitte nehmen Sie Rücksicht ___ die Nachbarn.*", "auf", ["auf", "an", "für"],
                       why="*Rücksicht nehmen* va con *auf* y acusativo."),
@@ -123,7 +121,7 @@ WEEK = {
             },
             {
                 "h": "Con kommen, stehen, bringen: el par activo y el par sin agente",
-                "r": "Muchas Nomen-Verb-Verbindungen con preposición vienen **de a pares**. Con *stellen* o *bringen*, **alguien hace** algo (tiene objeto en acusativo). Con *stehen* o *kommen*, el asunto **está** o **llega** solo, sin que se diga quién: es casi una pasiva.",
+                "r": "Muchas vienen de a dos. Si alguien lo hace, *stellen* o *bringen*: *ich **stelle** dir das Auto **zur Verfügung***, te lo pongo a disposición. Si la cosa está o llega sola, *stehen* o *kommen*: *das Auto **steht zur Verfügung***, está disponible.",
                 "table": {"head": ["Alguien lo hace", "Pasa / está", "Castellano"], "rows": [
                     ["etwas zur Verfügung stellen", "zur Verfügung stehen", "poner / estar a disposición"],
                     ["etwas zur Sprache bringen", "zur Sprache kommen", "plantear un tema / salir el tema"],
@@ -138,8 +136,7 @@ WEEK = {
                     ["Auch das Budget *kam zur Sprache*.", "También salió el tema del presupuesto."],
                     ["Endlich *kommt* das Projekt *in Gang*.", "Por fin arranca el proyecto."],
                 ],
-                "warn": "*in Frage kommen* y *in Frage stellen* **no** son un par: *Das kommt in Frage* = «es una opción, es posible»; *Er stellt den Plan in Frage* = «pone en duda el plan». *Das kommt nicht in Frage!* es un «¡ni hablar!» muy usado.",
-                "tip": "Las contracciones son fijas: *zur* (zu der), *zum* (zu dem). Y *in Frage* también se escribe junto: *infrage*; las dos formas están bien.",
+                "warn": "Con *in Frage* no funciona así. *Das **kommt** nicht in Frage* es «ni hablar». *Den Plan in Frage **stellen*** es ponerlo en duda.",
                 "q": [
                     q("Completá: *Der Drucker ___ allen zur Verfügung.*", "steht", ["steht", "stellt", "liegt"],
                       why="*zur Verfügung stehen* es estar disponible. *stellen* sería ponerla a disposición de alguien."),
@@ -149,14 +146,14 @@ WEEK = {
             },
             {
                 "h": "Bescheid: avisar y estar al tanto",
-                "r": "*Bescheid* es una palabra de todos los días, en la oficina y en casa. ***Bescheid sagen*** o ***Bescheid geben*** = avisar; ***Bescheid wissen*** = estar al tanto, saber de qué se trata. Va **sin artículo**, y la persona a la que avisás va en **dativo**.",
+                "r": "Avisar es ***Bescheid sagen***: *sag **mir** Bescheid!*, ¡avisame! Estar al tanto es ***Bescheid wissen***: *ich **weiß Bescheid***, ya sé.",
                 "ex": [
                     ["Sag *mir* bitte *Bescheid*, wenn du fertig bist.", "Avisame cuando termines."],
                     ["Ich *gebe Ihnen* morgen *Bescheid*.", "Le aviso mañana."],
                     ["Kannst du *der Chefin Bescheid sagen*?", "¿Le podés avisar a la jefa?"],
                     ["*Weißt* du über das neue Projekt *Bescheid*?", "¿Estás al tanto del proyecto nuevo?"],
                 ],
-                "warn": "*Sag mich Bescheid* es un error típico: la persona va en dativo, *mir*. Y no lleva artículo: nada de «einen Bescheid sagen». Con artículo, *der Bescheid* es otra cosa: la **resolución oficial** que te manda una oficina pública (*Ich habe einen Bescheid vom Amt bekommen*).",
+                "warn": "Al que le avisás va con *mir*, y *Bescheid* va sin artículo. *Der Bescheid*, con artículo, es la carta que te manda una oficina pública.",
                 "more": ["Más formal que *Bescheid sagen*: *jemanden in Kenntnis setzen* (poner a alguien en conocimiento). En un mail: *Bitte setzen Sie mich in Kenntnis, sobald…*"],
                 "q": [
                     q("Completá: *Sag ___ bitte Bescheid!*", "mir", ["mir", "mich", "zu mir"],
@@ -167,7 +164,8 @@ WEEK = {
             },
             {
                 "h": "¿Para qué usarlas? Registro y matiz",
-                "r": "El verbo simple y la Nomen-Verb-Verbindung no siempre son intercambiables. La versión con sustantivo suena **más formal** (empresa, administración, prensa) y a veces agrega un matiz: el **comienzo** (*in Gang kommen*), el **resultado** (*zum Abschluss bringen*) o la falta de agente (*zur Sprache kommen*). Algunas **no tienen** verbo simple: *Rücksicht nehmen, eine Rolle spielen, in Kraft treten*.",
+                "r": "Suenan a oficina y a diario. *Wir **treffen** morgen eine **Entscheidung*** va en un mail de trabajo. A un amigo le decís *wir **entscheiden** morgen*.",
+                "p": ["Algunas no tienen reemplazo, y las usás siempre: *eine Rolle **spielen***, tener importancia; *in Kraft **treten***, entrar en vigor."],
                 "table": {"head": ["Más coloquial", "Más formal (Nomen-Verb-Verbindung)"], "rows": [
                     ["Wir entscheiden morgen.", "Wir treffen morgen eine Entscheidung."],
                     ["Ich möchte etwas fragen.", "Ich möchte eine Frage stellen."],
@@ -180,7 +178,6 @@ WEEK = {
                     ["Das neue Gesetz *tritt* am ersten Mai *in Kraft*.", "La nueva ley entra en vigor el primero de mayo."],
                     ["Geld *spielt* dabei keine *Rolle*.", "La plata ahí no importa."],
                 ],
-                "warn": "No las metas en una charla con amigos: *Ich treffe heute die Entscheidung, Pizza zu essen* suena a acta de directorio. En la oficina y por escrito, en cambio, son lo normal.",
                 "q": [
                     q("¿Cuál suena más formal?", "Wir treffen morgen eine Entscheidung.", ["Wir treffen morgen eine Entscheidung.", "Wir entscheiden morgen.", "Morgen entscheiden wir."],
                       why="Un sustantivo con un verbo vacío, *eine Entscheidung treffen*, suena a acta. *entscheiden* es de todos los días."),
@@ -190,7 +187,7 @@ WEEK = {
             },
             {
                 "h": "El vocabulario de la reunión",
-                "r": "Una reunión (*die Sitzung*, *die Besprechung*) tiene su orden del día (*die Tagesordnung*), alguien que levanta el acta (*das Protokoll*) y, al final, una votación (*die Abstimmung*) y una resolución (*der Beschluss*). Cada palabra viene con **su verbo fijo**.",
+                "r": "Una reunión, *die Sitzung*, tiene sus temas del día, *die Tagesordnung*. Alguien toma nota, *führt das **Protokoll***. Se vota, *die Abstimmung*, y se decide algo, *der Beschluss*.",
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["etwas auf die Tagesordnung setzen", "poner algo en el orden del día"],
                     ["das Protokoll führen", "levantar el acta"],
@@ -207,7 +204,7 @@ WEEK = {
                     ["Am Ende hat der Vorstand *einen Beschluss gefasst*.", "Al final, el directorio tomó una resolución."],
                     ["Die Idee hat breite *Zustimmung gefunden*.", "La idea obtuvo amplia aprobación."],
                 ],
-                "warn": "*einen Beschluss fassen*, no *machen*. *Einwand* va con *erheben* o *vorbringen* (*einen Einwand machen* existe, pero es más flojo y coloquial). Fijate también en el caso: *etwas **auf die** Tagesordnung setzen* (acusativo, movimiento) pero *Das steht **auf der** Tagesordnung* (dativo, lugar), como en la semana 14.",
+                "warn": "Cada una con su verbo: *einen Beschluss **fassen***, *das Protokoll **führen***, *eine Entscheidung **treffen***.",
                 "q": [
                     q("Completá: *Der Vorstand hat einen Beschluss ___.*", "gefasst", ["gefasst", "gemacht", "genommen"],
                       why="*einen Beschluss* se *fasst*; *eine Entscheidung* se *trifft*. Decir lo mismo con *machen* suena a traducción."),
@@ -217,7 +214,7 @@ WEEK = {
             },
             {
              "h": "Pensar y creer: glauben, denken an, überlegen",
-             "r": "«Pensar» se reparte. Si te **parece** algo: ***glauben***, ***denken*** o ***meinen*** (*Ich glaube, er kommt*). Si pensás **en** alguien: ***denken an*** + acusativo. Si lo estás **evaluando** antes de decidir: ***überlegen*** (*Ich überlege noch*).",
+             "r": "Si te parece algo, *glauben*: *ich **glaube**, er kommt*. Si pensás en alguien, *denken an*: *ich **denke an** dich*. Si lo estás decidiendo, *überlegen*: *ich **überlege** es mir*, lo voy a pensar.",
              "table": {
               "head": [
                "Verbo",
@@ -275,8 +272,6 @@ WEEK = {
                "Me parece un buen médico."
               ]
              ],
-             "warn": "«Lo voy a pensar» no es *ich denke es*: es *ich überlege es **mir***. Y «pensar **en**» no lleva *in*: *denken **an***.",
-             "tip": "*überlegen* es dar vueltas antes de decidir. Por eso va con *ob*: todavía hay un sí y un no.",
              "q": [
               {
                "prompt": "Te ofrecen un trabajo y no estás seguro.",
@@ -302,7 +297,8 @@ WEEK = {
             },
             {
              "h": "Hacer: machen, tun, lassen, es ist",
-             "r": "«Hacer» se reparte. Una actividad, o algo que preparás: ***machen*** (*Ich mache Kaffee*). Que lo haga otro: ***lassen*** (*Ich lasse mir die Haare schneiden*). El clima no «hace»: ***es ist*** *kalt*. Y ***tun*** quedó para lo que no dice qué (*viel zu tun*) y para frases hechas: *Es tut weh*, *Es tut mir leid*.",
+             "r": "Una cosa concreta se hace con *machen*: *ich **mache** Kaffee*. Si lo hace otro por vos, *lassen*: *ich **lasse** mir die Haare schneiden*. El clima no hace nada: ***es ist** kalt*.",
+             "p": ["*Tun* queda en frases que ya conocés: *es **tut** weh*, me duele; *es **tut** mir leid*, lo siento; *ich habe viel zu **tun***, tengo mucho que hacer."],
              "table": {
               "head": [
                "Castellano",
@@ -360,8 +356,7 @@ WEEK = {
                "Hoy tengo mucho que hacer."
               ]
              ],
-             "warn": "«**Hace** dos años» tampoco es *machen*: *Ich bin **vor** zwei Jahren gekommen* (llegué) o *Ich wohne **seit** zwei Jahren hier* (vivo acá).",
-             "tip": "Con *etwas, nichts, viel, was*, se puede *tun* o *machen*: *Was kann ich tun?*, *Was kann ich machen?* Con una cosa concreta, *machen*.",
+             "warn": "«**Hace** dos años» tampoco: ***vor** zwei Jahren* si pasó y ***seit** zwei Jahren* si sigue.",
              "q": [
               {
                "prompt": "«Hace frío.»",

@@ -27,7 +27,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "¿Dónde o adónde?",
-                "r": "Nueve preposiciones piden a veces **dativo** y a veces **acusativo**. Decide la pregunta: si algo **está** en un lugar (*Wo?*), dativo; si algo **va** o se pone en un lugar (*Wohin?*), acusativo.",
+                "r": "Preguntate si la cosa está en un lugar o si va hacia él. Si **está**, dativo: *die Katze ist in **der** Küche*. Si **va**, acusativo: *die Katze läuft in **die** Küche*.",
+                "p": ["Las dos preguntas tienen su palabra: *Wo?* es dónde, y *Wohin?*, adónde. Pasa solo con nueve palabras de lugar, las de la tabla que sigue.",
+                 "Moverse no alcanza para el acusativo. Si corrés adentro del parque, no vas a ningún lado: *wir laufen **im** Park*, dativo. Tiene que haber un destino."],
                 "table": {"head": ["Sustantivo", "Wo? (dativo)", "Wohin? (acusativo)"], "rows": [
                     ["der Tisch", "auf dem Tisch", "auf den Tisch"],
                     ["die Küche", "in der Küche", "in die Küche"],
@@ -40,8 +42,7 @@ WEEK = {
                     ["Wir sind *im* Park.", "Estamos en el parque."],
                     ["Wir gehen *in den* Park.", "Vamos al parque."],
                 ],
-                "warn": "En castellano «en» sirve para las dos cosas: «pongo el libro en la mesa», «el libro está en la mesa». En alemán cambia el caso: *auf den Tisch* (adónde) / *auf dem Tisch* (dónde).",
-                "tip": "¿Hay un destino? Acusativo. ¿Está quieto, o se mueve **dentro** del mismo lugar? Dativo: *Wir laufen im Park* (corremos por el parque).",
+                "warn": "Nuestro «en» tapa la diferencia: «lo pongo **en** la mesa» y «está **en** la mesa». En alemán, *auf **den** Tisch* y *auf **dem** Tisch*.",
                 "more": ["Ojo: la regla *wo/wohin* es solo para **lugares**. Cuando estas preposiciones hablan de **tiempo**, van **con dativo** (salvo *über*: *übers Wochenende*, con acusativo): *am Montag, im Mai, vor einer Woche, in einem Monat, zwischen 8 und 9 Uhr*. «In einen Monat» está mal aunque «vaya hacia el futuro»."],
                 "q": [
                     q("Completá: *Das Buch liegt auf ___ Tisch.*", "dem", ["dem", "den", "der"],
@@ -54,7 +55,7 @@ WEEK = {
             },
             {
                 "h": "Las nueve preposiciones",
-                "r": "*an* y *auf* son las dos «en», pero no se confunden: *auf* es **arriba de una superficie horizontal**; *an* es **pegado a algo vertical o a un borde**.",
+                "r": "La que más cuesta es nuestro «en», porque se reparte en tres. *In* es adentro. *Auf*, arriba de algo: *auf dem Tisch*. *An*, pegado a algo que está parado, como una pared: *an der Wand*.",
                 "table": {"head": ["Preposición", "Significado", "Ejemplo (Wo?)"], "rows": [
                     ["in", "en, dentro de", "Der Pass ist in der Tasche."],
                     ["an", "en, junto a (pared, borde)", "Das Bild hängt an der Wand."],
@@ -66,7 +67,7 @@ WEEK = {
                     ["neben", "al lado de", "Der Stuhl steht neben dem Schrank."],
                     ["zwischen", "entre", "Das Sofa steht zwischen dem Fenster und der Tür."],
                 ]},
-                "warn": "«El cuadro está en la pared» es *an der Wand*, nunca *auf der Wand*. «El vaso está en la mesa» es *auf dem Tisch*.",
+                "warn": "El cuadro no está *auf der Wand*, porque no está acostado arriba de la pared. Es *an der Wand*.",
                 "more": [
                     "*an* también es «junto a» un borde o un límite: *am Meer, am Fenster, an der Haltestelle*.",
                     "*über* además es «más de»: *über 100 Euro*.",
@@ -80,7 +81,7 @@ WEEK = {
             },
             {
                 "h": "Contracciones: im, ins, am, ans",
-                "r": "Con *dem* y *das*, las preposiciones *in* y *an* se fusionan casi siempre con el artículo.",
+                "r": "*In* y *an* se pegan al artículo. Con *dem*, donde algo está, quedan *im* y *am*. Con *das*, adonde algo va, *ins* y *ans*: *ich bin **im** Bett*, *ich gehe **ins** Bett*.",
                 "table": {"head": ["Forma larga", "Contracción", "Caso"], "rows": [
                     ["in dem", "im", "dativo (Wo?)"],
                     ["in das", "ins", "acusativo (Wohin?)"],
@@ -94,8 +95,8 @@ WEEK = {
                     ["Wir fahren *ans* Meer.", "Vamos al mar."],
                     ["Er sitzt *am* Fenster.", "Está sentado junto a la ventana."],
                 ],
-                "warn": "*im* y *am* son siempre dativo (*dem*); *ins* y *ans*, siempre acusativo (*das*). Ahora entendés el *am Meer / ans Meer* de la semana 12.",
-                "tip": "Con femenino no hay contracción: *in der Küche, in die Küche*.",
+                "warn": "La letra final te dice el caso. La *-m* es de *dem*, dativo. La *-s* es de *das*, acusativo.",
+                "tip": "Con las palabras femeninas no se pegan: *in der Küche*, *in die Küche*.",
                 "q": [
                     q("Completá: *Ich gehe ___ Kino.*", "ins", ["ins", "im", "in"],
                       why="Vas al cine: adónde, acusativo, *in das*, que se junta en *ins*. *im* es si ya estás ahí."),
@@ -105,15 +106,16 @@ WEEK = {
             },
             {
                 "h": "Poner y estar: cuatro parejas",
-                "r": "El alemán es más preciso que el castellano con «poner» y «estar». El verbo de **acción** (*stellen, legen, setzen, hängen*) lleva objeto en acusativo y la preposición con **acusativo** (*Wohin?*). El verbo de **estado** (*stehen, liegen, sitzen, hängen*) no tiene objeto y va con **dativo** (*Wo?*).",
+                "r": "Para «poner» y para «estar» el alemán usa verbos distintos según cómo queda la cosa. Vienen de a dos: *ich **stelle** die Flasche auf **den** Tisch*, la pongo; *die Flasche **steht** auf **dem** Tisch*, está.",
+                "p": ["El que pone hace algo y la cosa va hacia un lugar, así que sigue acusativo. La que está no va a ningún lado, así que sigue dativo.",
+                 "En dos parejas la vocal te avisa. Con *e* es poner, *legen*, *setzen*. Con *i* es estar, *liegen*, *sitzen*."],
                 "table": {"head": ["Acción (Wohin? + acusativo)", "Estado (Wo? + dativo)"], "rows": [
                     ["Ich stelle die Flasche auf den Tisch.", "Die Flasche steht auf dem Tisch."],
                     ["Ich lege das Handy auf den Tisch.", "Das Handy liegt auf dem Tisch."],
                     ["Ich setze das Kind auf den Stuhl.", "Das Kind sitzt auf dem Stuhl."],
                     ["Ich hänge das Bild an die Wand.", "Das Bild hängt an der Wand."],
                 ]},
-                "warn": "*Ich stelle die Flasche auf dem Tisch* está mal: con *stellen* siempre *auf den Tisch*. Acción → acusativo; estado → dativo.",
-                "tip": "En dos parejas la vocal te avisa: con *e* es la acción (*legen, setzen*); con *i*, el estado (*liegen, sitzen*). *stellen / stehen* se aprende aparte.",
+                "warn": "*Ich stelle die Flasche auf **dem** Tisch* mezcla las dos. Con *stellen*, siempre *auf **den** Tisch*.",
                 "q": [
                     q("Completá: *Ich lege das Handy auf ___ Tisch.*", "den", ["den", "dem", "der"],
                       why="*legen* es la acción de poner: adónde, acusativo, *auf den Tisch*. *dem* va con *liegen*."),
@@ -123,7 +125,8 @@ WEEK = {
             },
             {
                 "h": "¿Parado o acostado?",
-                "r": "*stellen / stehen* para lo que está **vertical** o apoyado sobre su base (una botella, un placard, un auto); *legen / liegen* para lo que está **horizontal** o acostado (un celular, una alfombra, una persona en la cama).",
+                "r": "Mirá cómo queda la cosa. Si queda parada, como una botella o un auto, *stellen* y *stehen*. Si queda acostada, como un celular o una alfombra, *legen* y *liegen*.",
+                "p": ["El mismo libro cambia de verbo. En la biblioteca está parado, *das Buch **steht** im Regal*. Tirado en la mesa, *das Buch **liegt** auf dem Tisch*."],
                 "ex": [
                     ["Die Flasche *steht* im Kühlschrank.", "La botella está (parada) en la heladera."],
                     ["Die Flasche *liegt* im Kühlschrank.", "La botella está (acostada) en la heladera."],
@@ -131,8 +134,7 @@ WEEK = {
                     ["Der Teppich *liegt* im Flur.", "La alfombra está en el pasillo."],
                     ["Das Auto *steht* vor dem Haus.", "El auto está (estacionado) delante de la casa."],
                 ],
-                "warn": "Un libro **parado** en el estante *steht im Regal*; el mismo libro **acostado** en la mesa *liegt auf dem Tisch*. Y un auto estacionado *steht*.",
-                "tip": "Las ciudades y los países también «yacen»: *Köln liegt am Rhein* (Colonia queda sobre el Rin).",
+                "tip": "Las ciudades siempre están acostadas: *Köln **liegt** am Rhein*, Colonia queda sobre el Rin.",
                 "q": [
                     q("Un libro tirado en la cama: *Das Buch ___ auf dem Bett.*", "liegt", ["liegt", "steht", "sitzt"],
                       why="Tirado es horizontal: *liegen*. *steht* sería un libro parado en el estante."),
@@ -142,14 +144,15 @@ WEEK = {
             },
             {
                 "h": "hängen, setzen y sitzen",
-                "r": "*hängen* sirve para las dos cosas: *Ich hänge das Bild an die Wand* (acción, acusativo) / *Das Bild hängt an der Wand* (estado, dativo). *setzen* es sentar a alguien o algo y *sitzen*, estar sentado.",
+                "r": "*Hängen*, colgar, sirve para las dos cosas. Si lo estás colgando, *ich hänge das Bild an **die** Wand*. Si ya está colgado, *das Bild hängt an **der** Wand*.",
+                "p": ["Con las personas, *setzen* es sentar a alguien y *sitzen*, estar sentado: *die Gäste **sitzen** am Tisch*."],
                 "ex": [
                     ["Wir *hängen* den Spiegel *über das* Sofa.", "Colgamos el espejo encima del sillón."],
                     ["Der Spiegel *hängt über dem* Sofa.", "El espejo está colgado encima del sillón."],
                     ["Die Gäste *sitzen am* Tisch.", "Los invitados están sentados a la mesa."],
                     ["Sie *setzt* das Baby *auf den* Boden.", "Sienta al bebé en el piso."],
                 ],
-                "warn": "*sitzen* es estar sentado, no «sentarse». «Me siento» es *ich setze mich*: un verbo reflexivo, como los de la semana 17.",
+                "warn": "*Ich sitze* es «estoy sentado», no «me siento». «Me siento» es *ich setze **mich***, y lo ves en la semana 17.",
                 "more": ["En el Perfekt se distinguen: *Ich habe das Bild an die Wand gehängt* (acción, regular) / *Das Bild hat an der Wand gehangen* (estado, irregular)."],
                 "q": [
                     q("Completá: *Die Uhr hängt an ___ Wand.*", "der", ["der", "die", "den"],
@@ -160,14 +163,15 @@ WEEK = {
             },
             {
                 "h": "Preguntar: Wo? y Wohin?",
-                "r": "*Wo ist…? Wo steht / liegt…?* espera respuesta en dativo; *Wohin stelle / lege ich…?*, en acusativo. En la charla, *wohin* se parte en dos: *Wo stellst du den Karton hin?*",
+                "r": "Si preguntás por algo que está, *Wo ist…?*, y te contestan con dativo: ***Im** Keller*. Si preguntás adónde ponerlo, *Wohin…?*, y te contestan con acusativo: ***In den** Keller*.",
+                "p": ["Al hablar, *wohin* se parte: ***wo** stellst du die Kartons **hin**?*"],
                 "ex": [
                     ["*Wohin* stellen wir den Schrank? – *In die* Ecke.", "¿Dónde ponemos el placard? – En el rincón."],
                     ["*Wo* ist meine Brille? – *Auf dem* Schreibtisch.", "¿Dónde están mis anteojos? – En el escritorio."],
                     ["*Wo* stellst du die Kartons *hin*? – *In den* Keller.", "¿Dónde ponés las cajas? – En el sótano."],
                     ["*Wo* sind die Kartons? – *Im* Keller.", "¿Dónde están las cajas? – En el sótano."],
                 ],
-                "warn": "En castellano «¿dónde lo pongo?» usa «dónde», pero hay destino: en alemán es *Wohin stelle ich das?* y la respuesta va en acusativo.",
+                "warn": "Nosotros decimos «¿**dónde** lo pongo?». En alemán hay destino, y es ***Wohin** stelle ich das?*",
                 "q": [
                     q("Completá: *___ legst du den Schlüssel? – Auf den Tisch.*", "Wohin", ["Wohin", "Wo", "Woher"],
                       why="La respuesta es *auf **den** Tisch*, acusativo: hacia dónde. Se pregunta *Wohin?*"),
@@ -177,7 +181,8 @@ WEEK = {
             },
             {
                 "h": "Contar la mudanza",
-                "r": "Para contar una mudanza juntás todo: Perfekt (semanas 11 y 12) y preposiciones. *umziehen* (mudarse) es separable y va con *sein*. Los verbos de acción son regulares; los de estado, irregulares.",
+                "r": "Para contar una mudanza juntás lo de esta semana con el pasado de las semanas 11 y 12: *ich **habe** die Bücher ins Regal **gestellt***, puse los libros en la biblioteca.",
+                "p": ["Mudarse es *umziehen*. Va con *sein*, porque pasás de un lugar a otro: *wir **sind umgezogen***. En presente se parte en dos: *wir **ziehen** am Samstag **um***."],
                 "table": {"head": ["Infinitivo", "Perfekt"], "rows": [
                     ["stellen", "hat gestellt"],
                     ["stehen", "hat gestanden"],
@@ -195,7 +200,6 @@ WEEK = {
                     ["Wir *haben* den Teppich *ins* Wohnzimmer *gelegt*.", "Pusimos la alfombra en el living."],
                     ["Die Kartons *haben* zwei Wochen *im* Flur *gestanden*.", "Las cajas estuvieron dos semanas en el pasillo."],
                 ],
-                "warn": "*umziehen* va con *sein* (te movés de casa): *Wir sind umgezogen*. En presente se separa: *Wir ziehen am Samstag um*.",
                 "more": ["En el sur de Alemania, en Austria y en Suiza: *ist gestanden, ist gelegen, ist gesessen*."],
                 "q": [
                     q("Completá: *Wir ___ nach Hamburg umgezogen.*", "sind", ["sind", "haben", "hat"],
@@ -206,7 +210,10 @@ WEEK = {
             },
             {
                 "h": "hin y her: desde dónde mirás",
-                "r": "El alemán marca hacia dónde va el movimiento **mirado desde quien habla**: ***her*** = hacia acá (hacia mí); ***hin*** = hacia allá (lejos de mí). En la charla se acortan: *herein/hinein → rein*, *heraus/hinaus → raus*, *herunter/hinunter → runter*, *herauf/hinauf → rauf*.",
+                "r": "El alemán dice si el movimiento viene hacia vos o se aleja. ***Her*** es para acá: *komm **her**!* ***Hin*** es para allá: *geh **hin**!*",
+                "tip": "Enteras son *herein* y *hinein*, *heraus* y *hinaus*, *herunter* y *hinunter*. Las vas a ver escritas, por ejemplo en *hinausgehen*, salir.",
+                "p": ["Al hablar, con *kommen* y *gehen* se usan cuatro cortas: *rein*, para adentro; *raus*, para afuera; *runter*, para abajo; *rauf*, para arriba.",
+                 "Nuestro «¡entrá!» cambia según dónde estás. Si estás adentro, *komm rein!* Si estás afuera con el otro, *geh rein!*"],
                 "table": {"head": ["Wo? (dónde estás)", "Wohin? (adónde vas)", "Woher? (de dónde)"], "rows": [
                     ["hier (acá)", "hierher, her (para acá)", "von hier (de acá)"],
                     ["dort, da (allá)", "dorthin, hin (para allá)", "von dort (de allá)"],
@@ -222,8 +229,7 @@ WEEK = {
                     ["*Komm runter*, ich warte *unten*.", "Bajá, te espero abajo."],
                     ["*Wo* gehst du *hin*? = *Wohin* gehst du? · *Wo* kommst du *her*? = *Woher* kommst du?", "¿Adónde vas? · ¿De dónde venís?"],
                 ],
-                "warn": "En castellano «entrá» sirve siempre; en alemán depende de dónde estás vos: si estás adentro, *Komm rein!*; si estás afuera con el otro, *Geh rein!* Y no mezcles dónde con adónde: *Ich bin draußen* (estoy afuera), pero *Ich gehe raus* (salgo); *Ich warte unten*, pero *Ich komme nach unten / runter*.",
-                "tip": "Con *kommen* casi siempre va *her-* (viene hacia vos); con *gehen*, casi siempre *hin-* (se aleja). Por eso *Komm her!* y *Geh hin!*",
+                "warn": "Estar afuera y salir son palabras distintas. *Ich bin **draußen***, estoy afuera. *Ich gehe **raus***, salgo. Lo mismo *unten*, abajo, y *runter*, para abajo.",
                 "q": [
                     q("Estás en el jardín y llamás a tu hijo, que está en la casa: *Komm ___!*", "raus", ["raus", "rein", "draußen"],
                       why="Tiene que salir de la casa hacia vos: *raus*. *rein* es hacia adentro."),
@@ -294,7 +300,7 @@ WEEK = {
         ch(2, "Elegí la pregunta.", "___ stellen wir den Schrank? – Ins Schlafzimmer.", "Wohin", ["Wohin", "Wo", "Woher"], "Hay destino: *Wohin?*"),
         ch(2, "Elegí la pregunta.", "___ ist der Spiegel? – Im Bad.", "Wo", ["Wo", "Wohin", "Wann"], "Lugar quieto: *Wo?*"),
         ch(2, "Elegí la respuesta.", "Wohin legst du den Teppich?", "In den Flur.", ["In den Flur.", "Im Flur.", "In dem Flur."], "*Wohin?* → acusativo."),
-        ch(2, "Elegí el auxiliar.", "Wir ___ letzten Monat umgezogen.", "sind", ["sind", "haben", "hatten"], "*umziehen* va con *sein*."),
+        ch(2, "Elegí el verbo que falta: *haben* o *sein*.", "Wir ___ letzten Monat umgezogen.", "sind", ["sind", "haben", "hatten"], "*umziehen* va con *sein*."),
         ch(2, "Elegí el participio.", "Ich habe die Bücher ins Regal ___.", "gestellt", ["gestellt", "gestanden", "gelegen"], "Acción: *stellen → gestellt*."),
         ch(2, "Elegí el participio.", "Die Kartons haben eine Woche im Flur ___.", "gestanden", ["gestanden", "gestellt", "gesteht"], "Estado: *stehen → gestanden*."),
         cz(2, "Escribí el participio de *legen*.", "Ich habe den Schlüssel auf den Tisch ___.", "gelegt", note="*legen* es regular: *gelegt*."),

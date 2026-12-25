@@ -32,7 +32,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Una vez o seguido",
-                "r": "Casi todos los verbos griegos tienen **dos temas**, y *θα* va con los dos. Lo que se hace **una vez**, con el que aprendiste con *να*: *Αύριο θα σου γράψω*. Lo que **se repite o dura**, con el del presente: *Θα σου γράφω κάθε εβδομάδα*. En castellano las dos son «voy a escribir»; en griego cambia el verbo.",
+                "r": "«Voy a escribir» tiene dos formas, según si es una vez o seguido: *αύριο **θα γράψω***, mañana voy a escribir; ***θα γράφω** κάθε εβδομάδα*, voy a escribir todas las semanas.",
+                "p": ["Es la misma elección del pasado. Si dirías «escribí», va *θα γράψω*. Si dirías «escribía», *θα γράφω*, que sale del presente."],
                 "table": {"head": ["Verbo", "Seguido: θα + presente", "Una vez: θα + el tema de να"], "rows": [
                     ["γράφω", "θα γράφω", "θα γράψω"],
                     ["διαβάζω", "θα διαβάζω", "θα διαβάσω"],
@@ -50,8 +51,7 @@ WEEK = {
                     ["Από Δευτέρα *θα τρώω* σαλάτα κάθε βράδυ.", "Desde el lunes voy a comer ensalada todas las noches."],
                     ["Αύριο *θα σηκωθώ* στις έξι.", "Mañana me voy a levantar a las seis."],
                 ],
-                "warn": "El error típico es usar el futuro que ya sabés (*θα γράψω*) para todo. *Θα γράψω κάθε μέρα* suena raro: con *κάθε μέρα* el griego espera *θα γράφω*. Y al revés: *αύριο θα γράφω στη Μαρία* no es «mañana le escribo», sino «mañana voy a estar escribiéndole».",
-                "tip": "Pensalo con el pasado de la semana 21: *έγραφα* y *θα γράφω* salen del mismo tema (lo que dura o se repite); *έγραψα* y *θα γράψω*, del otro (lo que se hace y se termina). Si en el pasado dirías «escribía», en el futuro va *θα γράφω*.",
+                "warn": "*Θα γράψω κάθε μέρα* suena raro. Con *κάθε μέρα* va *θα γράφω*.",
                 "more": ["*πάω* tiene una forma larga para lo que se repite: *πηγαίνω*. Por eso «voy a ir al gimnasio tres veces por semana» es *θα πηγαίνω στο γυμναστήριο τρεις φορές την εβδομάδα*, y «mañana voy a ir» es *αύριο θα πάω*. Ya la viste en el imperfecto: *πήγαινα*."],
                 "q": [
                     q("¿Cuál dice una costumbre?", "θα γράφω", ["θα γράφω", "θα γράψω", "έγραψα"],
@@ -64,7 +64,7 @@ WEEK = {
             },
             {
                 "h": "Las palabras que te avisan",
-                "r": "Casi siempre hay una palabra en la frase que te dice cuál elegir. Piden el presente (costumbre, duración): *κάθε μέρα*, *συχνά*, *πάντα*, *τακτικά* (regularmente), *στο εξής* (de ahora en más), *τρεις φορές την εβδομάδα*, *όλη μέρα*. Piden el tema de una vez: *αύριο*, *το βράδυ*, *μια φορά*, *σε λίγο* (dentro de un rato), *σύντομα* (pronto), *στις οκτώ*. Unos pocos verbos tienen un solo tema y no hay nada que elegir: *θα είμαι*, *θα έχω*, *θα ξέρω*, *θα κάνω*, *θα περιμένω*.",
+                "r": "Con *κάθε μέρα*, *συχνά*, *πάντα*, *τακτικά* (regularmente) o *στο εξής* (de ahora en más), la de siempre: *θα γράφω*. Con *αύριο*, *μια φορά*, *σε λίγο* (dentro de un rato) o *σύντομα* (pronto), la de una vez: *θα γράψω*.",
                 "table": {"head": ["Con estas palabras…", "…va", "Ejemplo"], "rows": [
                     ["κάθε μέρα, κάθε πρωί", "θα + presente", "Θα περπατάω κάθε πρωί."],
                     ["συχνά, πάντα, τακτικά", "θα + presente", "Θα γυμνάζομαι τακτικά."],
@@ -80,8 +80,7 @@ WEEK = {
                     ["Το Σάββατο *θα κολυμπήσουμε* στη θάλασσα.", "El sábado vamos a nadar en el mar."],
                     ["Αύριο *θα διαβάζω* όλη μέρα.", "Mañana voy a estar estudiando todo el día."],
                 ],
-                "warn": "Ojo con el último ejemplo: *αύριο* no obliga al tema de una vez. Si lo que querés decir es que algo va a durar (*όλη μέρα*, todo el día), va el presente: *αύριο θα διαβάζω όλη μέρα*. Lo que manda es cómo ves la acción, no la fecha.",
-                "tip": "*τακτικά* viene de *η τάξη* (el orden), la misma raíz de «táctica» y «sintaxis»: lo que se hace con orden, regularmente. Y *το λεπτό*, el minuto, es la palabra *λεπτός* («fino»): el minuto es la parte «fina» de la hora.",
+                "warn": "Manda lo que querés decir, no la fecha. Si mañana vas a estudiar todo el día, *αύριο **θα διαβάζω** όλη μέρα*.",
                 "q": [
                     q("¿Qué pide *κάθε μέρα*?", "θα + el presente", ["θα + el presente", "θα + el tema de una vez", "el aoristo"],
                       why="«Todos los días» es costumbre, y la costumbre lleva el tema del presente."),
@@ -93,7 +92,8 @@ WEEK = {
             },
             {
                 "h": "Να γράφω o να γράψω",
-                "r": "Con *να* pasa lo mismo que con *θα*. *Θέλω να γυμναστώ σήμερα* (quiero hacer ejercicio hoy: una vez) y *Θέλω να γυμνάζομαι κάθε μέρα* (quiero hacer ejercicio todos los días). Hasta ahora usaste *να* con el tema de una vez, que es lo más común; el presente va cuando hablás de una costumbre. Y hay tres verbos que piden el presente después de *να*, porque hablan de algo que está en marcha: *αρχίζω να* (empezar a), *συνεχίζω να* (seguir) y *σταματάω να* (dejar de).",
+                "r": "Con *να* es igual. *Θέλω να **γυμναστώ** σήμερα*, hacer ejercicio hoy. *Θέλω να **γυμνάζομαι** κάθε μέρα*, hacer ejercicio todos los días.",
+                "p": ["Tres verbos piden siempre la de seguido, porque hablan de algo que dura: *αρχίζω να*, empezar a; *συνεχίζω να*, seguir; *σταματάω να*, dejar de. *Άρχισα να **μαθαίνω***, empecé a aprender."],
                 "table": {"head": ["", "Una vez", "Seguido"], "rows": [
                     ["θέλω να", "Θέλω να φάω κάτι.", "Θέλω να τρώω υγιεινά."],
                     ["πρέπει να", "Πρέπει να πάω στον γιατρό.", "Πρέπει να πηγαίνω στον γιατρό κάθε μήνα."],
@@ -109,8 +109,6 @@ WEEK = {
                     ["Ο Πέτρος σταμάτησε *να πίνει* καφέ το βράδυ.", "Petros dejó de tomar café a la noche."],
                     ["Αποφάσισα *να ξεκινήσω* τη Δευτέρα.", "Decidí arrancar el lunes."],
                 ],
-                "warn": "En castellano decimos «empecé a aprender», «dejé de comer», con el infinitivo, que no distingue nada. En griego, después de *αρχίζω*, *συνεχίζω* y *σταματάω* no va el tema de una vez: no *άρχισα να μάθω*, sino *άρχισα να μαθαίνω*. Lo que empieza, sigue o se corta es algo que dura.",
-                "tip": "*η άσκηση* (el ejercicio) es la palabra de «asceta» y «ascesis»: el asceta era el que se ejercitaba. Y *το γυμναστήριο* y *γυμνάζομαι* salen de *γυμνός*, «desnudo»: en la Grecia antigua se entrenaba sin ropa. De ahí «gimnasio» y «gimnasia».",
                 "more": ["*υπόσχομαι να* (prometer) y *αποφασίζω να* (decidir) van con cualquiera de los dos, según lo que prometas o decidas: *υπόσχομαι να σου γράψω αύριο* (una vez), *υπόσχομαι να σου γράφω συχνά* (seguido)."],
                 "q": [
                     q("«Quiero comer sano» (como costumbre) es *Θέλω να … υγιεινά*.", "τρώω", ["τρώω", "φάω", "έφαγα"],
@@ -123,7 +121,7 @@ WEEK = {
             },
             {
                 "h": "Γράφε o γράψε",
-                "r": "En la semana 17 viste que el imperativo tiene dos formas. Ahora ya sabés por qué: es la misma elección. *Γράψε μου αύριο* (escribime mañana: una vez) y *Γράφε μου συχνά* (escribime seguido). Para prohibir, *μην* con las mismas dos posibilidades: *Μην φας το γλυκό* (no te comas el postre: ahora, este) y *Μην τρως γλυκά κάθε βράδυ* (no comas dulces todas las noches).",
+                "r": "Las órdenes de la semana 17 hacen la misma elección: ***γράψε** μου αύριο*, una vez; ***γράφε** μου συχνά*, seguido. Y para prohibir, *μην **φας** το γλυκό*, este; *μην **τρως** γλυκά*, nunca.",
                 "table": {"head": ["Verbo", "Seguido, en general", "Una vez, ahora"], "rows": [
                     ["γράφω", "γράφε", "γράψε"],
                     ["διαβάζω", "διάβαζε", "διάβασε"],
@@ -140,8 +138,7 @@ WEEK = {
                     ["*Πιες* ένα ποτήρι νερό.", "Tomate un vaso de agua."],
                     ["*Μην τρως* γλυκά κάθε βράδυ.", "No comas dulces todas las noches."],
                 ],
-                "warn": "En castellano «escribime» sirve para las dos cosas y el resto lo dice «seguido» o «mañana». En griego, un consejo general con la forma de una vez (*πιες πολύ νερό το καλοκαίρι*) suena a orden para este momento. Para un consejo o una regla, la forma del presente: *πίνε*.",
-                "tip": "Los médicos, las recetas y las madres hablan con la forma de la costumbre: *τρώγε αργά* (comé despacio), *περπάτα κάθε μέρα* (caminá todos los días), *πρόσεχε!* (¡tené cuidado!).",
+                "warn": "Un consejo para siempre va con la de seguido: ***πίνε** πολύ νερό*. Con *πιες* parece que hablás de ahora.",
                 "more": ["Los verbos en -μαι casi no usan un imperativo de costumbre: se dice con *να* y el presente. *Να γυμνάζεσαι τακτικά* (hacé ejercicio regularmente), *να σηκώνεσαι νωρίς* (levantate temprano, como costumbre)."],
                 "q": [
                     q("A un amigo que se muda lejos: «¡Escribime seguido!»", "Γράφε μου συχνά!", ["Γράφε μου συχνά!", "Γράψε μου συχνά!", "Γράφω μου συχνά!"],
@@ -154,7 +151,8 @@ WEEK = {
             },
             {
                 "h": "Όταν φτάσω: «cuando llegue»",
-                "r": "Mirá: *Όταν φτάσω, θα σου τηλεφωνήσω* (cuando llegue, te llamo). Después de *όταν*, para algo que todavía no pasó, lo normal es el verbo con el tema de una vez, **sin θα y sin να**. Acá el castellano sí ayuda: nosotros tampoco decimos «cuando llegaré», decimos «cuando llegue». Lo mismo con *μόλις* (apenas, en cuanto) y *αφού* (después de que). En la otra mitad de la frase va el futuro o el imperativo.",
+                "r": "«Cuando llegue, te llamo» es ***όταν φτάσω**, θα σου τηλεφωνήσω*. Detrás de *όταν* va el verbo solo, sin *θα* y sin *να*.",
+                "p": ["Igual con *μόλις*, apenas, y *αφού*, después de que: ***μόλις φτάσω***, apenas llegue. En la otra mitad va el futuro."],
                 "table": {"head": ["Palabra", "Ejemplo", "En castellano"], "rows": [
                     ["όταν", "Όταν φτάσω, θα σου τηλεφωνήσω.", "Cuando llegue, te llamo."],
                     ["όταν", "Όταν γυρίσεις, θα φάμε μαζί.", "Cuando vuelvas, comemos juntos."],
@@ -168,8 +166,7 @@ WEEK = {
                     ["Αφού *διαβάσω*, θα ξεκουραστώ.", "Después de estudiar, voy a descansar."],
                     ["Όταν *έρθει* ο Νίκος, θα ξεκινήσουμε.", "Cuando venga Nikos, arrancamos."],
                 ],
-                "warn": "Dos tentaciones. Una: poner *να* porque en castellano hay subjuntivo. No va: *όταν φτάσω*, no *όταν να φτάσω*. La otra: repetir *θα*. *Όταν θα γυρίσω* se oye y no está mal, pero lo más común, y lo que vas a usar acá, es sin *θα*: *όταν γυρίσω, θα φάμε*.",
-                "tip": "*όταν* ya lo usaste con el pasado (*όταν ήμουν παιδί*). Con el presente habla de una costumbre: *Όταν τελειώνω τη δουλειά, πηγαίνω στο γυμναστήριο* (cuando termino de trabajar, voy al gimnasio). Otra vez la misma elección: *τελειώνω* para lo de siempre, *τελειώσω* para esa vez que todavía no llegó.",
+                "tip": "Si hablás de una costumbre, el presente: *όταν **τελειώνω** τη δουλειά, πηγαίνω στο γυμναστήριο*.",
                 "more": ["*μόλις* con el aoristo es «recién»: *μόλις έφτασα* (recién llego, acabo de llegar). Y *αφού* también puede ser «ya que»: *αφού δεν θέλεις, δεν θα πάμε* (ya que no querés, no vamos)."],
                 "q": [
                     q("«Cuando llegue, te llamo» empieza con…", "Όταν φτάσω", ["Όταν φτάσω", "Όταν να φτάσω", "Όταν έφτασα"],
@@ -182,7 +179,8 @@ WEEK = {
             },
             {
                 "h": "Πριν y μέχρι να",
-                "r": "«Antes de irte» es *πριν φύγεις* o *πριν να φύγεις*: con *πριν* el *να* es optativo, y el verbo va con el tema de una vez y con su persona (el griego no tiene infinitivo: «antes de irte» es «antes de que te vayas»). «Hasta que vuelvas» es *μέχρι να γυρίσεις*: acá el *να* va. Delante de un sustantivo, en cambio: *πριν από τη δουλειά* (antes del trabajo) y *μέχρι το λιμάνι*, *μέχρι τις οκτώ* (hasta el puerto, hasta las ocho), sin *να*.",
+                "r": "«Antes de irte» es ***πριν φύγεις***, y «hasta que vuelvas», ***μέχρι να γυρίσεις***. El griego dice siempre quién: *πριν **φάω***, antes de comer yo; *πριν **φάμε***, antes de comer nosotros.",
+                "p": ["Con una cosa, *πριν **από***: *πριν **από** τη δουλειά*. *Μέχρι* va solo, para un lugar o una hora: *μέχρι τις πέντε*."],
                 "table": {"head": ["", "Con un verbo", "Con un sustantivo"], "rows": [
                     ["antes", "πριν (να) φύγεις", "πριν από τη δουλειά"],
                     ["hasta", "μέχρι να γυρίσεις", "μέχρι τις οκτώ, μέχρι το λιμάνι"],
@@ -195,9 +193,7 @@ WEEK = {
                     ["Θα μείνω εδώ *μέχρι να τελειώσει* το μάθημα.", "Me voy a quedar acá hasta que termine la clase."],
                     ["Θα περπατήσουμε *μέχρι* την πλατεία.", "Vamos a caminar hasta la plaza."],
                 ],
-                "warn": "«Antes de comer» no se puede armar con un infinitivo, porque no hay: hay que decir quién. *Πριν φάω* (antes de comer yo), *πριν φάμε* (antes de comer nosotros). Y no mezcles: *πριν από* va con sustantivo (*πριν από το μάθημα*); con verbo, *πριν* solo o *πριν να*.",
                 "more": ["«Sin» + verbo también lleva *να*: *Έφυγε χωρίς να πει τίποτα* (se fue sin decir nada)."],
-                "tip": "*μέχρι* sirve para el lugar, la hora y el día: *μέχρι το σπίτι*, *μέχρι τις πέντε*, *μέχρι την Παρασκευή*. Para avisar que llegás justo: *Περίμενέ με, έρχομαι σε πέντε λεπτά!* (esperame, llego en cinco minutos).",
                 "q": [
                     q("«Antes de irte» es…", "πριν φύγεις", ["πριν φύγεις", "πριν από φύγεις", "πριν έφυγες"],
                       why="Delante de un verbo, *πριν* va solo y con el tema de *να*: *φύγεις*. *Από* es para sustantivos."),
@@ -209,7 +205,8 @@ WEEK = {
             },
             {
                 "h": "Propósitos y promesas",
-                "r": "Las palabras de la semana, juntas. Un propósito empieza con una decisión: *αποφασίζω να* (decidir) y *η απόφαση*. Se promete con *υπόσχομαι να*. Después hay que arrancar (*ξεκινάω*), seguir (*συνεχίζω*) y no parar (*σταματάω*). *προλαβαίνω* es «llegar a tiempo» o «alcanzar a»: *δεν πρόλαβα το λεωφορείο* (perdí el colectivo), *δεν προλαβαίνω να γυμναστώ* (no llego a hacer ejercicio).",
+                "r": "Un propósito tiene pasos: *αποφασίζω να*, decidir; *υπόσχομαι να*, prometer; *ξεκινάω*, arrancar; *συνεχίζω*, seguir; *σταματάω*, parar.",
+                "p": ["*Προλαβαίνω* es llegar a tiempo: *δεν **πρόλαβα** το λεωφορείο*, perdí el colectivo."],
                 "table": {"head": ["Presente", "Aoristo", "Con να / θα", "Castellano"], "rows": [
                     ["αποφασίζω", "αποφάσισα", "να αποφασίσω", "decidir"],
                     ["υπόσχομαι", "υποσχέθηκα", "να υποσχεθώ", "prometer"],
@@ -228,8 +225,7 @@ WEEK = {
                     ["Δεν *πρόλαβα* το λεωφορείο.", "No llegué a tomar el colectivo."],
                     ["Πρέπει να *οργανώσω* το πρόγραμμα της εβδομάδας.", "Tengo que organizar el horario de la semana."],
                 ],
-                "warn": "*μόνος* es un adjetivo y concuerda: *γυμνάζομαι μόνος μου* dice un hombre, *μόνη μου* una mujer (solo, sola; por mi cuenta). No lo confundas con *μόνο*, que no cambia y es «solamente»: *μόνο δύο φορές*.",
-                "tip": "Casi todas tienen un pariente en castellano. *ο όρκος* (el juramento) está en «exorcismo»; *το όπλο* (el arma), en «hoplita» y «panoplia»; *η πατρίδα* viene de *πατέρας*, como «patria» de «padre»; *ο έφηβος* es «efebo»; *το πρόγραμμα*, «programa»; *υγιεινός*, «higiene»; *δυνατός*, «dinámico» y «dinamita»; *μόνος*, «monólogo»; y *ο στόχος* (el blanco al que se apunta) dio «estocástico».",
+                "warn": "«Yo solo» copia a la persona: *μόν**ος** μου*, *μόν**η** μου*. *Μόνο*, con *-ο*, es «solamente».",
                 "q": [
                     q("¿Qué significa *δεν πρόλαβα το λεωφορείο*?", "no llegué a tomar el colectivo", ["no llegué a tomar el colectivo", "no esperé el colectivo", "no me gustó el colectivo"],
                       why="*προλαβαίνω* es llegar a tiempo: el colectivo ya se había ido."),
@@ -241,7 +237,7 @@ WEEK = {
             },
             {
              "h": "Αφήνω, σταματάω, παρατάω: los tres «dejar»",
-             "r": "«Dejar» se reparte entre tres verbos. **αφήνω** es dejar algo en un lugar, o permitir: *Άφησα τα κλειδιά στο τραπέζι.* **σταματάω να** es dejar **de**, y lo que sigue va con el tema del presente: *Σταμάτησα να καπνίζω.* **παρατάω** es largar, abandonar: *Παράτησε τη δουλειά του.*",
+             "r": "Dejar algo en un lugar, o permitir, es *αφήνω*: ***άφησα** τα κλειδιά στο τραπέζι*. Dejar **de**, *σταματάω να*: ***σταμάτησα να** καπνίζω*. Largar todo, *παρατάω*: ***παράτησε** τη δουλειά του*.",
              "table": {
               "head": [
                "Griego",
@@ -284,8 +280,7 @@ WEEK = {
                "¡Dejame dormir!"
               ]
              ],
-             "warn": "Hablando, el imperativo *άφησε* se acorta a **άσε**: *Άσε με!* es «¡dejame!», y se oye todo el día. Y con *σταματάω να* no va el tema de *θα*: *σταμάτησα να καπνίζω*, no *να καπνίσω*.",
-             "tip": "El «de» del castellano te avisa: dejar **de** fumar, *σταματάω να καπνίζω*; dejar las llaves, *αφήνω τα κλειδιά*.",
+             "warn": "*Άφησε* se acorta al hablar: ***άσε με!***, ¡dejame!",
              "q": [
               {
                "prompt": "«Dejé de fumar» es…",

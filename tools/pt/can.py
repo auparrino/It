@@ -152,7 +152,7 @@ CAN = {
         ("Opinar con acho que + indicativo", ["s2-23-42"]),
     ],
     24: [
-        ("Decir para qué: para que você não se perca", ["s2-24-09", "col-24-1"]),
+        ("Decir para qué: para que você não se perca", ["col-24-1"]),
         ("Hacer una concesión: embora esteja cansada", ["s2-24-25"]),
         ("Poner una condición: a não ser que chova, desde que você cuide", ["gr1-24-01", "gr3-24-03"]),
         ("Hacer una pregunta que es una duda: será que vai chover?", ["prag-24-3"]),

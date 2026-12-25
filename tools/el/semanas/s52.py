@@ -27,7 +27,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Λόγω, υπέρ, ο οποίος, ο ισχύων: el registro culto",
-                "r": "Semanas 40 y 44. El castellano formal guarda latín («a posteriori»); el griego formal guarda griego antiguo. Las preposiciones cultas van con **genitivo**: *λόγω της κρίσης* (debido a la crisis), *μέσω της Επιτροπής* (por medio de la Comisión), *υπέρ / εναντίον της πρότασης* (a favor / en contra de la propuesta). *κατά* cambia con el caso: *κατά του νόμου* (contra la ley), *κατά τον νόμο* (según la ley). *προς* va con acusativo. *ο οποίος* concuerda con su palabra y lleva la preposición adelante: *η χώρα στην οποία ζω*; «cuyo» es *του οποίου / της οποίας*, que concuerda con el dueño. Y los participios cultos: *ο ισχύων νόμος* (la ley vigente), *οι εργαζόμενοι* (los trabajadores).",
+                "r": "Al escribir formal, *λόγω*, *μέσω*, *υπέρ* y *εναντίον* llevan la forma de «del»: *λόγω **της** κρίσης*. «El cual» es *ο οποίος*, y «cuyo», *του οποίου*, que copia al dueño.",
                 "table": {"head": ["Palabra", "Caso", "Ejemplo"], "rows": [
                     ["λόγω, μέσω, βάσει", "genitivo", "λόγω της γήρανσης"],
                     ["υπέρ, εναντίον", "genitivo", "υπέρ της ενσωμάτωσης"],
@@ -43,8 +43,7 @@ WEEK = {
                     ["Ο αγρότης, *του οποίου* τα χωράφια είναι δίπλα στη θάλασσα, πήρε επιδότηση.", "El agricultor, cuyos campos están junto al mar, recibió un subsidio."],
                     ["Σύμφωνα με *τον ισχύοντα* νόμο, η αίτηση υποβάλλεται μέσα σε τριάντα μέρες.", "Según la ley vigente, la solicitud se presenta dentro de los treinta días."],
                 ],
-                "warn": "Como en castellano «debido a la crisis» no cambia nada, el reflejo es poner acusativo, como con *σε* o *με*: *λόγω την κρίση*: va genitivo, *λόγω της κρίσης*. Y «cuyo» concuerda con lo poseído en castellano («cuyas tierras»), pero *του οποίου* concuerda con el dueño: *ο αγρότης, του οποίου τα χωράφια…*.",
-                "tip": "*η ελληνομάθεια* es *Έλληνας* + *μαθαίνω*: «saber griego». La misma raíz de *μάθημα* dio «matemática», que al principio era simplemente «lo que se aprende», y «polimatía», saber de muchas cosas.",
+                "warn": "*Κατά **του** νόμου*, contra. *Κατά **τον** νόμο*, según.",
                 "q": [
                     q("«Debido a la huelga» es…", "λόγω της απεργίας", ["λόγω της απεργίας", "λόγω την απεργία", "λόγω η απεργία"],
                       why="*λόγω* pide genitivo: *της απεργίας*."),
@@ -56,7 +55,7 @@ WEEK = {
             },
             {
                 "h": "Η μείωση, αναμένονται, χίλιες: la prensa y las cifras",
-                "r": "Semanas 42 y 43. La prensa prefiere el sustantivo al verbo: *οι γεννήσεις μειώθηκαν* → *η μείωση των γεννήσεων*, con el «de» en genitivo. El «se dice», «se espera», «se estima» es la pasiva, y concuerda: *αναμένεται μια αύξηση*, *αναμένονται βροχές*. El rumor («habría renunciado») es *φέρεται να* + pasado, sin *θα*. En las cifras, *χίλιοι / χίλιες / χίλια* concuerdan; desde dos mil, *δύο χιλιάδες*; *το εκατομμύριο* es neutro; el porcentaje es *τοις εκατό* con el número en neutro; y el cambio va con *κατά* (cuánto) o *από … σε …* (de dónde a dónde).",
+                "r": "El diario prefiere las cosas a los verbos, ***η μείωση των** γεννήσεων*. «Se esperan» sigue a la cosa, ***αναμένονται** βροχές*. Un rumor va con ***φέρεται να***. Y mil cambia: ***χίλιες** φορές*.",
                 "table": {"head": ["Cómo se cuenta", "Cómo lo dice la prensa"], "rows": [
                     ["Οι γεννήσεις μειώθηκαν.", "Μείωση των γεννήσεων"],
                     ["Πιστεύουν ότι ήρθαν δύο χιλιάδες άνθρωποι.", "Εκτιμάται ότι ήρθαν δύο χιλιάδες άνθρωποι."],
@@ -71,8 +70,7 @@ WEEK = {
                     ["*Χίλιοι* εργαζόμενοι και *χίλιες* επιχειρήσεις πήραν επιδότηση.", "Mil trabajadores y mil empresas recibieron un subsidio."],
                     ["Σε πέντε χρόνια, η φτώχεια στην περιοχή μειώθηκε *από* 30% *σε* 20%.", "En cinco años, la pobreza en la región bajó del 30 % al 20 %."],
                 ],
-                "warn": "La pasiva de la prensa concuerda como cualquier verbo: *αναμένονται βροχές*, no *αναμένεται βροχές*. Y el «habría renunciado» del castellano tienta con *θα*: el griego del diario dice *φέρεται να παραιτήθηκε*. Ojo también con *δισεκατομμύριο*: son mil millones, no un billón.",
-                "tip": "*η δημοσκόπηση* (la encuesta) es *δήμος* (el pueblo) + *σκοπώ* (mirar): «mirar al pueblo». *σκοπώ* está en «telescopio» y «microscopio»; *δήμος*, en «democracia» y «demografía».",
+                "warn": "*Δισεκατομμύριο* son mil millones.",
                 "q": [
                     q("*___ βροχές στην Κρήτη.*", "Αναμένονται", ["Αναμένονται", "Αναμένεται", "Θα αναμένεται"],
                       why="*Βροχές* es plural: *αναμένονται*. *Αναμένεται* pediría una sola."),
@@ -84,7 +82,7 @@ WEEK = {
             },
             {
                 "h": "Καταρχάς, ωστόσο, εν κατακλείδι: argumentar y escribir",
-                "r": "Semanas 41 y 51. Un ensayo (*η έκθεση*) o una carta formal (*η επιστολή*) tienen tres partes: *ο πρόλογος*, el cuerpo y *ο επίλογος*. Lo que los une son los conectores, cada uno con su trabajo: abrir, sumar, oponer, concluir, cerrar. Y la ortografía, que en el examen cuenta: los verbos activos terminan en *-ω* en la primera persona del presente y de *να* (*γράφω, να γράψω*); la tercera es *-ει* (*γράφει*); las dobles consonantes no se oyen pero se escriben (*η αλληλεγγύη, η συμμετοχή*); y muchos lugares terminan en *-είο* (*το γραφείο, το υπουργείο*), pero los en *-τήριο* y otros llevan *-ιο* (*το εργαστήριο, το συμβούλιο*).",
+                "r": "Un ensayo empieza con *καταρχάς*, suma con *επιπλέον*, opone con *ωστόσο*, concluye con *επομένως* y cierra con *εν κατακλείδι*. Con uno de cada alcanza.",
                 "table": {"head": ["Para…", "Conectores", "Castellano"], "rows": [
                     ["abrir", "καταρχάς", "en primer lugar"],
                     ["sumar", "επιπλέον, εξάλλου, άλλωστε", "además"],
@@ -100,8 +98,7 @@ WEEK = {
                     ["Οι γεννήσεις μειώνονται κάθε χρόνο· *επομένως*, η γήρανση θα συνεχιστεί.", "Los nacimientos bajan cada año; por lo tanto, el envejecimiento va a seguir."],
                     ["*Εν κατακλείδι*, η αλληλεγγύη δεν είναι μόνο ηθικό χρέος αλλά και ανάγκη.", "Para concluir, la solidaridad no es solo un deber moral sino también una necesidad."],
                 ],
-                "warn": "*παρ' όλα αυτά* va solo, entre dos oraciones; *παρόλο που* abre una oración y lleva verbo: *Παρόλο που βρέχει, θα βγω*. Y «dudo que venga» se dice, sobre todo, *αμφιβάλλω αν θα έρθει* (*αμφιβάλλω ότι* también se oye, pero suena flojo). En la ortografía, no escribas *γράψο*: la primera persona de *να γράψω* termina en *-ω*, como la de *γράφω*.",
-                "tip": "*ο πρόλογος* y *ο επίλογος* los tenés en castellano: «prólogo» y «epílogo», lo que se dice antes (*προ-*) y lo que se dice encima, al final (*επι-*). *η επιστολή* es la «epístola»: *επι-* + *στέλνω*, lo que se manda.",
+                "warn": "*Παρ' όλα αυτά* va solo. *Παρόλο που* lleva un verbo detrás.",
                 "q": [
                     q("Para cerrar un ensayo:", "Εν κατακλείδι", ["Εν κατακλείδι", "Καταρχάς", "Αφενός"],
                       why="*Εν κατακλείδι* cierra; *Καταρχάς* abre y *Αφενός* anuncia dos mitades."),
@@ -113,7 +110,7 @@ WEEK = {
             },
             {
                 "h": "Ακόμα κι αν, ό,τι κι αν, θα πρέπει να έφυγε: suponer y conceder",
-                "r": "Semana 47, sobre la base de la 31. El castellano separa «aunque llueve» (es un hecho) de «aunque llueva» (puede pasar) con el subjuntivo; el griego, con la conjunción: *αν και βρέχει* / *ακόμα κι αν βρέξει*. Igual que después del *αν* de condición, después de *ακόμα κι αν* no va *θα*. «Hagas lo que hagas» no repite el verbo: *ό,τι κι αν κάνεις*. «Vengas o no»: *είτε έρθεις είτε όχι*. Y para suponer sobre el pasado, el pasado detrás de *να*: *θα πρέπει να έφυγε* (debe de haberse ido), *μπορεί να το ξέχασε* (puede que se lo haya olvidado).",
+                "r": "Un hecho, *αν και βρέχει*, aunque llueve. Algo que puede pasar, ***ακόμα κι αν βρέξει***, aunque llueva. «Hagas lo que hagas», ***ό,τι κι αν κάνεις***. «Debe de haberse ido», ***θα πρέπει να έφυγε***.",
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["aunque llueve (es un hecho)", "αν και βρέχει"],
                     ["aunque llueva (puede pasar)", "ακόμα κι αν βρέξει"],
@@ -129,8 +126,7 @@ WEEK = {
                     ["Η Άννα δεν απαντάει. *Θα πρέπει να* μπήκε ήδη στο διαγώνισμα.", "Anna no contesta. Ya debe de haber entrado al examen."],
                     ["*Αν είχα διαβάσει* περισσότερο, *θα είχα πάρει* καλύτερο βαθμό.", "Si hubiera estudiado más, habría sacado mejor nota."],
                 ],
-                "warn": "No pongas *θα* después de *ακόμα κι αν*: *ακόμα κι αν βρέξει*, no *ακόμα κι αν θα βρέξει*. Y *ξέρω* no tiene perfecto ni pluscuamperfecto: «si lo hubiera sabido» es *αν το ήξερα* o *αν το είχα μάθει*.",
-                "tip": "*η υπόθεση* es la «hipótesis» del castellano, letra por letra: *υπό* (debajo) + *θέση* (lo puesto): lo que se pone debajo, para sostener lo demás. La misma *θέση* está en «tesis», «síntesis» y «prótesis».",
+                "warn": "Detrás de *ακόμα κι αν* no va *θα*.",
                 "q": [
                     q("«Aunque llueva mañana, salimos» es…", "Ακόμα κι αν βρέξει αύριο, θα βγούμε.", ["Ακόμα κι αν βρέξει αύριο, θα βγούμε.", "Αν και βρέχει αύριο, θα βγούμε.", "Ακόμα κι αν θα βρέξει αύριο, θα βγούμε."],
                       why="Puede pasar o no: *Ακόμα κι αν* y el tema de *θα*, sin el *θα*."),
@@ -140,7 +136,7 @@ WEEK = {
             },
             {
                 "h": "Τα έκανα θάλασσα, σιγά μην, καν: frases hechas y partículas",
-                "r": "Semanas 45 y 46. Una expresión se aprende entera y su verbo se conjuga como siempre: *έβαλα τα δυνατά μου, έβαλε τα δυνατά της*. El *τα* o el *τη* fijo no reemplaza a nada, como el «la embarré» del castellano: *τα βγάζω πέρα, μου τη δίνει*. Las partículas dan la actitud: *καν* (siquiera), *μάλιστα* (sí, señor; incluso), *άραγε* (me pregunto si), *μήπως* (¿no será que…?), *σιγά μην* (ni ahí), *ρε, βρε, μωρέ* (el «che», solo con confianza). En el examen cuenta el registro: en la charla oral suenan naturales; en una carta formal o un ensayo van mal.",
+                "r": "Las frases hechas se aprenden enteras, y solo cambia el verbo: *τα **έκανα** θάλασσα*, *τα **έκανε** θάλασσα*. Las palabritas dan el tono: *καν*, siquiera; *μάλιστα*, incluso; *άραγε*, me pregunto si.",
                 "table": {"head": ["Expresión", "Castellano", "Registro"], "rows": [
                     ["τα κάνω θάλασσα", "hacer un desastre", "charla"],
                     ["βάζω τα δυνατά μου", "dar lo mejor de uno", "neutro"],
@@ -157,8 +153,7 @@ WEEK = {
                     ["Θα περάσω *άραγε*;", "¿Aprobaré? Me pregunto…"],
                     ["— Θα διαβάσει ο Κώστας το Σαββατοκύριακο; — *Σιγά μην* διαβάσει!", "—¿Va a estudiar Kostas el fin de semana? —¡Ni ahí!"],
                 ],
-                "warn": "No traduzcas la expresión palabra por palabra: *βρέχει καρεκλοπόδαρα* es «llueve a cántaros», y *τα κάνω θάλασσα* no tiene nada que ver con el mar. Y *ρε* a un desconocido o a un examinador suena grosero: con él, *κύριε* y *εσείς*.",
-                "tip": "*η ειρωνεία* es la «ironía», y viene de Sócrates: *είρων* era el que se hacía el que no sabía, como él en los diálogos de Platón. Su «ironía socrática» es preguntar como un ignorante para que el otro descubra que no sabe.",
+                "warn": "En el examen, ni *ρε* ni *βρε*. De usted.",
                 "q": [
                     q("«Ni siquiera me llamó» es…", "Δεν μου τηλεφώνησε καν.", ["Δεν μου τηλεφώνησε καν.", "Δεν μου τηλεφώνησε μάλιστα.", "Δεν μου τηλεφώνησε άραγε."],
                       why="«Ni siquiera» es *δεν … καν*; *μάλιστα* es «encima» y *άραγε*, «me pregunto»."),
@@ -168,7 +163,7 @@ WEEK = {
             },
             {
                 "h": "Σα βγεις, λέγανε, δηλαδή: leer lo literario y escuchar lo largo",
-                "r": "Semanas 48 y 49. La lengua literaria trae formas viejas que se leen fácil si las devolvés a las de hoy: *σαν* (o *σα*) delante de un verbo es «cuando»; el plural largo (*γράφουνε, λέγανε*) dice lo mismo que el corto; *της πόλεως* es *της πόλης*. En la escucha larga, lo importante viene con carteles (*πρώτον, στη συνέχεια, συνοψίζοντας*) y lo que se pierde vuelve a venir: *δηλαδή, με άλλα λόγια* anuncian lo mismo dicho otra vez. Una persona *εννοεί* (quiere decir); una palabra *σημαίνει* (significa).",
+                "r": "Al leer literatura, volvé a la forma de hoy: *σα βγεις* es *όταν βγεις*; *λέγανε*, *έλεγαν*. Al escuchar algo largo, seguí los carteles, *πρώτον*, *συνοψίζοντας*, y esperá el *δηλαδή*, que lo repite más fácil.",
                 "table": {"head": ["Lo que leés u oís", "Lo de todos los días"], "rows": [
                     ["σα βγεις", "όταν βγεις"],
                     ["γράφουνε, λέγανε", "γράφουν, έλεγαν"],
@@ -184,8 +179,6 @@ WEEK = {
                     ["Τι *εννοείτε* με τη λέξη «αυτονομία»;", "¿Qué quiere decir con la palabra «autonomía»?"],
                     ["Οι *ασθενείς* περιμένουν πολλούς μήνες για μια εγχείρηση.", "Los pacientes esperan muchos meses una operación."],
                 ],
-                "warn": "*σαν* delante de un sustantivo sigue siendo «como» (*σαν παιδί*); delante de un verbo, en la lengua literaria, suele ser «cuando». Y no le preguntes a una persona *τι σημαίνετε*: a ella, *τι εννοείτε*; a la palabra, *τι σημαίνει*.",
-                "tip": "*η νοσταλγία* es griega aunque la inventó un estudiante de medicina suizo, Johannes Hofer, en 1688: *νόστος* (el regreso a casa, el de Ulises) + *άλγος* (dolor), el de «analgésico». El dolor de no poder volver.",
                 "q": [
                     q("En un poema, *Σα βγεις…* quiere decir…", "Όταν βγεις…", ["Όταν βγεις…", "Όπως βγεις…", "Επειδή βγαίνεις…"],
                       why="El *σαν* de los poemas, delante de un verbo, es «cuando»: *όταν*."),
@@ -195,7 +188,7 @@ WEEK = {
             },
             {
                 "h": "Με δυο λόγια: resumir y mediar",
-                "r": "Semana 50. Una *περίληψη* cuenta lo que dice otro: en tercera persona, en presente, sin citas textuales ni ejemplos, y con los verbos que presentan una idea (*ο συγγραφέας τονίζει, επισημαίνει, υποστηρίζει, καταλήγει στο συμπέρασμα ότι…*). Ahorra con el estilo nominal: *οι τιμές αυξήθηκαν* → *η αύξηση των τιμών*; *ενισχύουν τις επιδοτήσεις* → *η ενίσχυση των επιδοτήσεων*. Mediar es pasar a griego lo que dice un texto en castellano: se pasa la idea, no las palabras.",
+                "r": "Un resumen va en presente, sin opinar y sin ejemplos: *ο συγγραφέας **τονίζει**…*, ***καταλήγει στο συμπέρασμα ότι***, llega a la conclusión de que.",
                 "table": {"head": ["En el texto", "En la περίληψη"], "rows": [
                     ["«Yo creo que…», escribe el autor", "Ο συγγραφέας υποστηρίζει ότι…"],
                     ["una cita entre comillas", "Ο αρθρογράφος τονίζει ότι…"],
@@ -209,8 +202,7 @@ WEEK = {
                     ["Το κείμενο *καταλήγει στο συμπέρασμα ότι* χρειάζεται περισσότερη αλληλεγγύη.", "El texto llega a la conclusión de que hace falta más solidaridad."],
                     ["Η *ενίσχυση* της νεολαίας είναι, κατά τον συγγραφέα, η μόνη λύση.", "El apoyo a la juventud es, según el autor, la única solución."],
                 ],
-                "warn": "En la mediación, el castellano empuja al calco. «Tener lugar» no es *έχω τόπο*: es *γίνεται*. «Tener en cuenta» no es *έχω σε λογαριασμό*: es *λαμβάνω υπόψη*. Y en la *περίληψη* no metas tu opinión ni *εγώ*: es lo que dice el otro.",
-                "tip": "*η περίληψη* es *περί* (alrededor) + *λαμβάνω* (tomar): abarcar el texto entero con una mano. De *λαμβάνω* vienen la «sílaba» (*συλλαβή*, letras tomadas juntas) y la «epilepsia» (*επιληψία*, «ser agarrado»).",
+                "warn": "Al pasar algo al griego no calques. «Tener lugar» es ***γίνεται***, y «tener en cuenta», ***λαμβάνω υπόψη***.",
                 "q": [
                     q("¿Cuál va en una περίληψη?", "Ο συγγραφέας τονίζει ότι η γήρανση είναι πρόκληση.", ["Ο συγγραφέας τονίζει ότι η γήρανση είναι πρόκληση.", "«Η γήρανση είναι πρόκληση», μου είπε.", "Εγώ πιστεύω ότι η γήρανση είναι πρόκληση."],
                       why="El resumen cuenta lo que dice el autor, en tercera persona y sin citas."),
@@ -220,7 +212,7 @@ WEEK = {
             },
             {
                 "h": "Το διαγώνισμα: cómo es el examen Γ1",
-                "r": "Semana 52. El *Πιστοποιητικό Ελληνομάθειας* lo da el Κέντρο Ελληνικής Γλώσσας, en seis niveles (Α1 a Γ2). El examen tiene cuatro partes, una por habilidad: leer, escribir, escuchar y hablar. Las consignas (*οι εκφωνήσεις*) usan el imperativo de *εσείς*: *Διαβάστε, Γράψτε, Ακούστε, Απαντήστε*. Leé la consigna dos veces antes de empezar: dice qué tipo de texto tenés que escribir (*επιστολή, έκθεση, άρθρο*), para quién y con qué registro.",
+                "r": "El examen oficial tiene cuatro partes: leer, escuchar, escribir y hablar. Las consignas son órdenes de usted: ***Διαβάστε***, lea; ***Γράψτε***, escriba; ***Ακούστε***, escuche; ***Απαντήστε***, conteste. Leelas dos veces antes de empezar.",
                 "table": {"head": ["Parte", "Castellano", "Qué te piden"], "rows": [
                     ["Κατανόηση γραπτού λόγου", "comprensión escrita", "leer textos y contestar preguntas"],
                     ["Παραγωγή γραπτού λόγου", "producción escrita", "escribir una carta, un ensayo, un artículo"],
@@ -233,8 +225,6 @@ WEEK = {
                     ["Ο εξεταστής δίνει βαθμό για την ευχέρεια και την ακρίβεια.", "El examinador pone nota por la fluidez y la precisión."],
                     ["Οι υποψήφιοι πρέπει να δείξουν επάρκεια στα ελληνικά.", "Los candidatos tienen que mostrar dominio del griego."],
                 ],
-                "warn": "*η ακρίβεια* tiene dos sentidos: «precisión» (*μιλάει με ακρίβεια*) y «carestía» (*η ακρίβεια στα σούπερ μάρκετ*); el contexto decide. Y *ο βαθμός* es la nota de una prueba; *η βαθμολογία*, la calificación entera o el puntaje.",
-                "tip": "*το διαγώνισμα* viene de *ο αγώνας*, la competencia: de ahí «agonía» (la última lucha), «antagonista» y «protagonista», *πρώτος* + *αγωνιστής*, el que lucha primero. Esta semana, el protagonista sos vos.",
                 "q": [
                     q("*Κατανόηση προφορικού λόγου* es…", "la comprensión oral", ["la comprensión oral", "la expresión oral", "la comprensión escrita"],
                       why="*Προφορικός λόγος* es lo hablado, y *κατανόηση*, entenderlo. Lo escrito es *γραπτός*."),

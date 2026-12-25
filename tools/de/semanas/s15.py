@@ -27,14 +27,14 @@ WEEK = {
         "blocks": [
             {
                 "h": "Antes o después del sustantivo",
-                "r": "Después de *sein* (predicativo), el adjetivo **no cambia nunca**: *Die Jacke ist teuer*. Cuando va **delante** del sustantivo (atributivo), lleva **terminación**.",
+                "r": "El adjetivo va adelante de la cosa, al revés que en castellano, y ahí se le agrega una terminación: *der **blaue** Pullover*. Si va después de *ist*, queda pelado: *der Pullover ist **blau***.",
                 "ex": [
                     ["Der Pullover ist *blau*.", "El pulóver es azul."],
                     ["*Der blaue* Pullover ist teuer.", "El pulóver azul es caro."],
                     ["Die Hose ist *schwarz*.", "El pantalón es negro."],
                     ["Ich nehme *die schwarze* Hose.", "Me llevo el pantalón negro."],
                 ],
-                "warn": "En castellano el adjetivo suele ir **después**: «el pulóver azul». En alemán va siempre **antes** del sustantivo: *der blaue Pullover*, nunca «der Pullover blaue».",
+                "warn": "*Der Pullover blaue* es el orden nuestro. En alemán el color va primero.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich kaufe den blauen Pullover.", ["Ich kaufe den blauen Pullover.", "Ich kaufe den Pullover blauen.", "Ich kaufe den blau Pullover."],
                       why="Delante del sustantivo el adjetivo lleva terminación, y con *den* es *-en*: *den blauen Pullover*."),
@@ -44,7 +44,8 @@ WEEK = {
             },
             {
                 "h": "Nominativo y acusativo",
-                "r": "El artículo ya muestra género y caso, así que el adjetivo se relaja: **-e** en el nominativo singular y en el acusativo femenino y neutro. En acusativo cambia otra vez solo el **masculino**: *den blauen*.",
+                "r": "Detrás de *der*, *die* y *das*, el adjetivo lleva *-e*: *der rot**e** Rock*, *die grün**e** Jacke*, *das weiß**e** Hemd*. Si el artículo pasa a *den*, lleva *-en*: *ich nehme den rot**en** Rock*.",
+                "p": ["El único que cambia cuando es lo que comprás o mirás es el masculino, igual que siempre. *Die* y *das* quedan como estaban, y el adjetivo también."],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["Nominativ", "der blaue Pullover", "die blaue Jacke", "das blaue Hemd"],
                     ["Akkusativ", "den blauen Pullover", "die blaue Jacke", "das blaue Hemd"],
@@ -55,8 +56,7 @@ WEEK = {
                     ["*Das weiße* Hemd ist zu klein.", "La camisa blanca es demasiado chica."],
                     ["Ich probiere *die grüne* Jacke an.", "Me pruebo la campera verde."],
                 ],
-                "warn": "El masculino en acusativo lleva **dos** marcas: *den … -en*. *Ich kaufe den blaue Pullover* está mal.",
-                "tip": "Si el artículo cambió respecto del nominativo (*der → den*), el adjetivo también: *-en*.",
+                "warn": "El masculino marca dos veces: *d**en** blau**en** Pullover*. *Den blaue* está a mitad de camino.",
                 "q": [
                     q("Completá: *Ich kaufe den schwarz___ Mantel.*", "-en", ["-en", "-e", "-er"],
                       why="Masculino y objeto: *den … -en*, dos marcas. Con *-e* sería el sujeto, *der schwarze Mantel*."),
@@ -66,7 +66,8 @@ WEEK = {
             },
             {
                 "h": "Dativo y plural: siempre -en",
-                "r": "Detrás de *der, die, das* o de *dieser*, en **dativo** y en todo el **plural** la terminación es siempre **-en**. Las *-e* son solo cinco casilleros: los tres del nominativo singular y el acusativo femenino y neutro.",
+                "r": "En dativo y en plural no hay nada que pensar: siempre *-en*. *Mit der rot**en** Jacke*, *dem klein**en** Mädchen*, *die neu**en** Schuhe*.",
+                "p": ["Entonces alcanza con recordar dónde va la *-e*, que son los tres de la pantalla anterior, *der*, *die* y *das* cuando el artículo no cambió. En todo el resto, *-en*."],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativ", "der neue Rock", "die neue Bluse", "das neue Kleid", "die neuen Schuhe"],
                     ["Akkusativ", "den neuen Rock", "die neue Bluse", "das neue Kleid", "die neuen Schuhe"],
@@ -78,8 +79,8 @@ WEEK = {
                     ["Er hilft *der alten* Frau.", "Ayuda a la señora mayor."],
                     ["Das Kleid gehört *dem kleinen* Mädchen.", "El vestido es de la nena."],
                 ],
-                "warn": "En plural, aunque sea nominativo: *die neuen Schuhe*, no «die neue Schuhe». Sin artículo es otra cosa (*neue Schuhe*): lo ves en la semana 19.",
-                "tip": "Ante la duda, *-en* es la apuesta más segura: sale en once de los dieciséis casilleros.",
+                "warn": "Cuidado con *die*, que sirve para una y para muchas. Una campera, *die neu**e** Jacke*. Varios zapatos, *die neu**en** Schuhe*.",
+                "tip": "Si no te acordás, poné *-en*: es la que más veces acierta.",
                 "more": ["*teuer* y *dunkel* pierden la *e* al declinarse: *die teuren Schuhe, der dunkle Mantel*."],
                 "q": [
                     q("Completá: *mit dem schwarz___ Mantel*", "-en", ["-en", "-e", "-em"],
@@ -159,7 +160,8 @@ WEEK = {
             },
             {
                 "h": "En el negocio",
-                "r": "Las frases de siempre en un negocio de ropa. *anprobieren* (probarse) es separable; *passen* + dativo es que te quede de talle, y *stehen* + dativo, que te quede lindo.",
+                "r": "Probarse algo es *anprobieren*: *kann ich den Pullover anprobieren?* Para decir cómo te queda hay dos verbos, los dos con *mir*.",
+                "p": ["*Passen* es de talle: *die Hose **passt** mir nicht*, no me entra. *Stehen* es de verse lindo: *die Jacke **steht** dir gut*, te queda bien."],
                 "ex": [
                     ["Kann ich Ihnen helfen? – Ja, ich suche eine Jacke.", "¿La puedo ayudar? – Sí, busco una campera."],
                     ["Welche Größe haben Sie? – Größe 38.", "¿Qué talle tiene? – Talle 38."],
@@ -169,8 +171,7 @@ WEEK = {
                     ["Die Farbe *steht* dir gut!", "¡Ese color te queda bien!"],
                     ["Ich nehme die blaue Hose.", "Me llevo el pantalón azul."],
                 ],
-                "warn": "*zu* delante de un adjetivo es «demasiado»: *zu teuer, zu groß*. No lo confundas con *sehr* (muy): *sehr schön* es un elogio; *zu klein*, un problema.",
-                "tip": "*passen* = el talle; *stehen* = cómo te queda. Una campera puede *passen* y no *stehen*.",
+                "warn": "*Zu* delante de un adjetivo es «demasiado», y siempre es un problema: ***zu** klein*. «Muy» es *sehr*: ***sehr** schön*.",
                 "q": [
                     q("«Me queda chico»:", "Das ist mir zu klein.", ["Das ist mir zu klein.", "Das ist mir sehr klein.", "Das bleibt mir klein."],
                       why="«Me queda chico» es *zu klein*, demasiado chico para mí. *sehr* solo dice «muy», y *bleiben* es quedarse en un lugar."),
@@ -180,7 +181,9 @@ WEEK = {
             },
             {
                 "h": "Den finde ich gut: der, die, das sin sustantivo",
-                "r": "En la charla, *der, die, das* se usan **solos**, sin sustantivo, en lugar de *er, sie, es*: señalan algo o a alguien que ya nombraste, como nuestro «ese, esa». Toman las formas del artículo (*den, dem, der*), salvo el dativo plural, que es ***denen***. Casi siempre van **adelante**, y el verbo sigue segundo.",
+                "r": "Al hablar, *der*, *die* y *das* van solos, como nuestro «ese» y «esa»: *der Film? **Den** finde ich langweilig*, ¿la peli? Me parece aburrida.",
+                "p": ["Van adelante, y el verbo sigue segundo. Cambian igual que el artículo: *den* si es lo que mirás o comprás, *dem* después de *mit*.",
+                 "Hay una sola forma nueva. Con varios, después de *mit*, es *denen*: *die Nachbarn? Mit **denen** rede ich nicht*."],
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro", "Plural"], "rows": [
                     ["Nominativ", "der", "die", "das", "die"],
                     ["Akkusativ", "den", "die", "das", "die"],
@@ -193,8 +196,7 @@ WEEK = {
                     ["Mit *dem* rede ich nicht mehr.", "Con ese no hablo más."],
                     ["Die Nachbarn? Mit *denen* habe ich keinen Kontakt.", "¿Los vecinos? Con ellos no tengo contacto."],
                 ],
-                "warn": "No es un artículo: detrás no viene ningún sustantivo. *Den finde ich gut* = «ese me parece bien», con el pronombre adelante y el verbo segundo (no «Den ich finde gut»). Y en dativo plural es *denen*, no «den»: *mit denen*.",
-                "tip": "Con personas suena coloquial y a veces un poco despectivo (*Der da?* = ¿ese?). Para hablar con respeto de alguien, mejor *er / sie*.",
+                "warn": "De una persona suena un poco despectivo, como «ese». Con respeto, *er* o *sie*.",
                 "more": ["Estas mismas formas, con *denen* incluido, vuelven en la semana 24 como pronombres relativos: *der Film, den ich gesehen habe*."],
                 "q": [
                     q("*Wie findest du den Rock? – ___ finde ich zu kurz.*", "Den", ["Den", "Der", "Das"],
@@ -267,7 +269,7 @@ WEEK = {
         # parte 1 — der, die, das como pronombre
         cz(1, "Escribí el pronombre (der, den, dem…).", "Wie findest du den Rock? – ___ finde ich zu kurz.", "Den", note="*der Rock* es el objeto de *finden* → *den*, adelante y sin sustantivo."),
         cz(1, "Escribí el pronombre (der, die, das…).", "Die Schuhe? ___ sind super!", "Die", note="Plural sujeto: *die*. Reemplaza a *sie* en la charla."),
-        cz(1, "Escribí el pronombre demostrativo (der, die, das…, en dativo).", "Die Kollegen? Mit ___ arbeite ich gern.", "denen", note="Dativo plural del pronombre: *denen* (no *den*, que es el artículo)."),
+        cz(1, "Escribí la palabra corta que reemplaza al nombre (der, die, das…, en dativo).", "Die Kollegen? Mit ___ arbeite ich gern.", "denen", note="Dativo plural del pronombre: *denen* (no *den*, que es el artículo)."),
         ch(1, "Elegí el pronombre.", "Kennst du Lisa? – Ja, ___ kenne ich gut.", "die", ["die", "der", "den"], "Lisa es el objeto (acusativo femenino): *die*, igual que el artículo."),
         ch(1, "Encontrá el error.", "¿Qué oración tiene un error?", "Den ich kenne nicht.", ["Den ich kenne nicht.", "Den kenne ich nicht.", "Ich kenne den nicht."], "Con el pronombre adelante, el verbo sigue segundo: *Den kenne ich nicht*."),
         tr(1, "¿La campera? Me la llevo.", "Die Jacke? Die nehme ich.", ["Die Jacke? Die nehme ich.", "Die Jacke? Ich nehme sie.", "Die Jacke? Die kaufe ich.", "Die Jacke? Ich kaufe sie."], "En la charla, *die* adelante (= «esa»); *ich nehme sie* también vale. Sin «me»: *nehmen* no es reflexivo."),

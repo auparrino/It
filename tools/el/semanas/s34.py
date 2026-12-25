@@ -33,7 +33,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Το κράτος, του κράτους, τα κράτη",
-                "r": "Ya sabés que casi todos los sustantivos en -ος son masculinos: *ο δρόμος, ο φίλος*. Pero hay un grupo de **neutros en -ος**, casi todos palabras cultas: *το κράτος* (el Estado), *το έθνος* (la nación), *το μέγεθος* (el tamaño). Ya conocés dos: *το χρέος* (la deuda) y *το λάθος* (el error). Llevan *το* y su propio molde: genitivo en **-ους**, plural en **-η**, genitivo plural en **-ών**. Si la palabra tiene el acento en la antepenúltima (*το έδαφος, το μέγεθος*), en las otras formas baja una sílaba: *του εδάφους, τα εδάφη*.",
+                "r": "Algunas palabras en *-ος* no son masculinas: ***το** κράτος*, el Estado; ***το** έθνος*, la nación; ***το** μέγεθος*, el tamaño. Ya sabías ***το** λάθος*, el error.",
+                "p": ["Cambian a su manera. «Del Estado» es *του κράτ**ους***, y en plural, *τα κράτ**η***."],
                 "table": {"head": ["Caso", "Singular", "Plural", "Con el acento atrás"], "rows": [
                     ["Nominativo", "το κράτος", "τα κράτη", "το μέγεθος → τα μεγέθη"],
                     ["Acusativo", "το κράτος", "τα κράτη", "το μέγεθος → τα μεγέθη"],
@@ -46,8 +47,7 @@ WEEK = {
                     ["*Τι είδους* μουσική σου αρέσει;", "¿Qué tipo de música te gusta?"],
                     ["Στο *τέλος* της ταινίας όλοι έκλαιγαν.", "Al final de la película todos lloraban."],
                 ],
-                "warn": "El error típico: creer que todo -ος es masculino y decir *ο κράτος* o *οι κράτοι*. Y no le pongas al plural la -α de los neutros en -ο (*τα κράτα*): es *τα κράτη*, con -η. En castellano «el Estado», «el tamaño», «el bosque» son masculinos: no te guíes por eso.",
-                "tip": "*κράτος* es «poder»: está en «democracia» (el poder del δήμος), «aristocracia» y «burocracia». Y también en *η αυτοκρατορία* (el imperio): *αυτός* + *κράτος*, el que manda solo, de donde sale «autocracia». *έθνος* da «etnia» y «étnico».",
+                "warn": "No es *ο κράτος* ni *τα κράτα*. El artículo es lo que te avisa.",
                 "more": [
                     "*Τι είδους…;* (¿qué tipo de…?) es un genitivo fijo: *τι είδους βιβλία διαβάζεις;* Lo vas a oír todo el tiempo.",
                     "*το λάθος* y *το χρέος* van igual: *του λάθους, τα λάθη; του χρέους, τα χρέη*.",
@@ -63,7 +63,8 @@ WEEK = {
             },
             {
                 "h": "Του προβλήματος: el acento que se corre en -μα",
-                "r": "Los neutros en -μα ya los viste en la semana 15: en el genitivo y en el plural **suman una sílaba**, -ματ-: *το θέμα, του θέματος, τα θέματα*. Ahora fijate en el acento. En griego el acento no puede ir más atrás de la antepenúltima. Por eso *το πρόβλημα* lo corre: *του προβλήματος*. Y en el genitivo plural, *-άτων*, baja una vez más: *των προβλημάτων, των θεμάτων*.",
+                "r": "Los de *-μα* suman una sílaba, y la fuerza se corre para no quedar tan atrás: *το **πρό**βλημα*, *του προ**βλή**ματος*, *τα προ**βλή**ματα*. En griego la fuerza nunca cae más allá de la tercera desde el final.",
+                "p": ["En «de los problemas» se corre otra vez: *των προβλη**μά**των*."],
                 "table": {"head": ["Caso", "το θέμα", "το πρόβλημα"], "rows": [
                     ["Nominativo singular", "το θέμα", "το πρόβλημα"],
                     ["Genitivo singular", "του θέματος", "του προβλήματος"],
@@ -77,8 +78,6 @@ WEEK = {
                     ["Η λίστα των *ονομάτων* είναι στην πόρτα.", "La lista de los nombres está en la puerta."],
                     ["Στο τέλος του *μαθήματος* έχουμε εξέταση.", "Al final de la clase tenemos examen."],
                 ],
-                "warn": "*του πρόβληματος* deja el acento cuatro sílabas atrás: en griego eso no existe. Contá desde el final: *προ-βλή-μα-τος*. Lo mismo con *το όνομα → του ονόματος*, *το δικαίωμα → του δικαιώματος*.",
-                "tip": "«El problema», «el tema», «el drama», «el sistema»: el castellano tomó estas palabras del griego y por eso son masculinos raros que terminan en -a. En griego son todos neutros: *το πρόβλημα, το θέμα, το δράμα*.",
                 "q": [
                     q("«Del problema» es…", "του προβλήματος", ["του προβλήματος", "του πρόβλημα", "των προβλημάτων"],
                       why="Suma *-τος* y el acento baja una sílaba: *προβλήματος*."),
@@ -88,7 +87,7 @@ WEEK = {
             },
             {
                 "h": "Η λύση, των λύσεων",
-                "r": "Los femeninos en -η como *η λύση* (la solución) los conocés desde *η πόλη*: plural *οι λύσεις*, genitivo singular *της λύσης*. Lo nuevo es el **genitivo plural: -εων**, y el acento va siempre en la **antepenúltima**: *των λύσεων* (λύ-σε-ων), *των κυβερνήσεων* (κυ-βερ-νή-σε-ων), *των καταστάσεων*. Son muchísimos y casi todos abstractos: *η σχέση, η κατάσταση, η παράδοση, η διοίκηση*.",
+                "r": "Los femeninos como *η πόλη* hacen «de las» con *-εων*: *η λύση*, *οι λύσ**εις***, *των λύσ**εων***, de las soluciones. Son casi todas ideas: *η σχέση*, la relación; *η κυβέρνηση*, el gobierno.",
                 "table": {"head": ["Caso", "η λύση", "η κυβέρνηση"], "rows": [
                     ["Nominativo singular", "η λύση", "η κυβέρνηση"],
                     ["Genitivo singular", "της λύσης", "της κυβέρνησης"],
@@ -102,8 +101,7 @@ WEEK = {
                     ["Τα προβλήματα των μεγάλων *πόλεων* είναι ίδια παντού.", "Los problemas de las grandes ciudades son iguales en todos lados."],
                     ["Η *κατάσταση* είναι δύσκολη, αλλά θα βρούμε λύση.", "La situación es difícil, pero vamos a encontrar una solución."],
                 ],
-                "warn": "No armes el genitivo plural sacando la -η y poniendo -ων (*των λύσων*): es *των λύσεων*. Y no corras el acento al final por costumbre (*των λυσεών*): en -εων queda en la antepenúltima.",
-                "tip": "*η λύση* viene de *λύνω* (desatar, resolver), como «análisis»: desatar en partes. *η κυβέρνηση* viene de *κυβερνάω*, que era llevar el timón de un barco: de ahí el latín *gubernare*, «gobierno» y «cibernética».",
+                "warn": "La fuerza no va al final: *των **λύ**σεων*, *των κυβερ**νή**σεων*.",
                 "more": ["En textos formales vas a leer también *της λύσεως*, *της καταστάσεως*: es el genitivo culto, que se ve en la semana 40. Por ahora alcanza con reconocerlo."],
                 "q": [
                     q("«De las soluciones» es…", "των λύσεων", ["των λύσεων", "των λύσεις", "της λύσης"],
@@ -114,7 +112,7 @@ WEEK = {
             },
             {
                 "h": "Ο συγγραφέας, οι συγγραφείς",
-                "r": "Muchas profesiones y cargos cultos terminan en **-έας**: *ο συγγραφέας* (el escritor), *ο γραμματέας* (el secretario), *ο ιερέας* (el sacerdote), *ο διερμηνέας* (el intérprete), *ο εισαγγελέας* (el fiscal). En singular van como *ο ταμίας*: *τον συγγραφέα, του συγγραφέα*. El plural es culto: **-είς** en nominativo y acusativo (*οι συγγραφείς, τους συγγραφείς*) y **-έων** en genitivo (*των συγγραφέων*). Para una mujer se cambia el artículo: *η συγγραφέας, η γραμματέας*.",
+                "r": "Muchas profesiones terminan en *-έας* y hacen el plural en *-είς*: *ο συγγραφ**έας***, el escritor, *οι συγγραφ**είς***. Igual *ο γραμματέας*, el secretario, y *ο ιερέας*, el sacerdote.",
                 "table": {"head": ["Caso", "Singular", "Plural"], "rows": [
                     ["Nominativo", "ο συγγραφέας", "οι συγγραφείς"],
                     ["Acusativo", "τον συγγραφέα", "τους συγγραφείς"],
@@ -127,8 +125,7 @@ WEEK = {
                     ["Στο δικαστήριο υπήρχε και ένας *διερμηνέας*.", "En el tribunal había también un intérprete."],
                     ["Η *γραμματέας* του διευθυντή είναι στο γραφείο.", "La secretaria del director está en la oficina."],
                 ],
-                "warn": "El plural no se arma sumando -ες: *οι συγγραφέες* no existe. Es *οι συγγραφείς*, con ει acentuada, igual en nominativo y en acusativo: *είδα τους συγγραφείς*.",
-                "tip": "*γραμματέας* sale de *γράμμα* (la letra): el que escribe las cartas, como «gramática». *ιερέας* está en «jerarquía» (el gobierno de los sacerdotes) y en «jeroglífico» (la letra sagrada).",
+                "warn": "*Οι συγγραφέες* no existe. Y a los que ves, igual: *είδα τους συγγραφ**είς***.",
                 "q": [
                     q("«Los escritores» es…", "οι συγγραφείς", ["οι συγγραφείς", "οι συγγραφέας", "των συγγραφέων"],
                       why="Los masculinos en *-έας* hacen el plural en *-είς*: *οι συγγραφείς*."),
@@ -138,7 +135,7 @@ WEEK = {
             },
             {
                 "h": "Ο συγγενής y los femeninos en -ος",
-                "r": "*ο συγγενής* (el pariente) tiene el acento al final: *τον συγγενή, του συγγενή*, y el plural igual que los de -έας: **οι συγγενείς, τους συγγενείς**, genitivo *των συγγενών*. Para una mujer, *η συγγενής*. Y hay **femeninos en -ος**: *η είσοδος* (la entrada), *η έξοδος* (la salida), *η μέθοδος* (el método), *η ψήφος* (el voto), *η περίοδος* (el período). Se declinan como *ο άνθρωπος*, con el acento que baja (*της εισόδου, των εισόδων*), pero el artículo y el adjetivo van en femenino.",
+                "r": "*Ο συγγενής*, el pariente, hace *οι συγγεν**είς***. Y hay femeninos en *-ος*: ***η** είσοδος*, la entrada; ***η** έξοδος*, la salida; ***η** μέθοδος*, el método; ***η** ψήφος*, el voto.",
                 "table": {"head": ["Caso", "ο συγγενής", "η είσοδος"], "rows": [
                     ["Nominativo singular", "ο συγγενής", "η είσοδος"],
                     ["Acusativo singular", "τον συγγενή", "την είσοδο"],
@@ -154,8 +151,7 @@ WEEK = {
                     ["Δεν βρίσκω την *έξοδο*.", "No encuentro la salida."],
                     ["Αυτή η *μέθοδος* είναι πολύ καλή για τα ελληνικά.", "Este método es muy bueno para el griego."],
                 ],
-                "warn": "Con *η είσοδος* el castellano ayuda («la entrada»), pero la -ος tienta a poner masculino: *τον είσοδο*. El artículo es femenino y las terminaciones son las de *ο δρόμος*: *την είσοδο, τις εισόδους*. Ojo con *η μέθοδος*: en castellano «el método» es masculino; en griego, femenino: *αυτή η μέθοδος*.",
-                "tip": "*είσοδος, έξοδος, μέθοδος* y *περίοδος* son hijos de *η οδός* (el camino, la calle, en las direcciones: *οδός Ερμού*). *έξοδος* es «el camino hacia afuera», de ahí «éxodo»; *μέθοδος* es «el camino que se sigue», «método»; *περίοδος* es «el camino alrededor», «período».",
+                "warn": "Los finales son los de *ο δρόμος*, pero el artículo es femenino: ***την** είσοδ**ο***.",
                 "q": [
                     q("«La salida» es…", "η έξοδος", ["η έξοδος", "ο έξοδος", "το έξοδο"],
                       why="*Έξοδος*, como *οδός*, es femenina aunque acabe en *-ος*. Se ve en el artículo."),
@@ -167,7 +163,8 @@ WEEK = {
             },
             {
                 "h": "Ακριβής, ακριβές: adjetivos en -ής",
-                "r": "Algunos adjetivos cultos terminan en **-ής**, con el acento al final: *ακριβής* (exacto), *διεθνής* (internacional), *συνεχής* (continuo), *σαφής* (claro), *υγιής* (sano). El masculino y el femenino son **iguales**: lo que cambia es el artículo (*ο ακριβής, η ακριβής*). El neutro termina en **-ές**: *το ακριβές*. En el plural, el masculino y el femenino hacen *-είς* (como *οι συγγενείς*) y el neutro *-ή*.",
+                "r": "Algunos adjetivos terminan en *-ής* y son iguales para él y para ella: ***ο** ακριβής*, ***η** ακριβής*, exacto, exacta. Con *το*, *-ές*: *το ακριβ**ές***. En plural, *-είς*.",
+                "p": ["Van así *διεθνής*, internacional; *σαφής*, claro; *υγιής*, sano."],
                 "table": {"head": ["Caso", "Masculino y femenino", "Neutro"], "rows": [
                     ["Nominativo singular", "ακριβής", "ακριβές"],
                     ["Acusativo singular", "ακριβή", "ακριβές"],
@@ -182,8 +179,7 @@ WEEK = {
                     ["Το παιδί είναι *υγιές*.", "El chico está sano."],
                     ["Οι βροχές ήταν *συνεχείς* όλη την εβδομάδα.", "Las lluvias fueron continuas toda la semana."],
                 ],
-                "warn": "*ακριβής* no es *ακριβός*: «exacto» contra «caro» (semana 9). La -ής con acento te avisa. Y no le hagas un femenino en -η: es *η ακριβής ώρα*, no *η ακριβή ώρα* (*ακριβή* es el acusativo: *θέλω την ακριβή ώρα*).",
-                "tip": "*ακριβής* está en «acribia», el cuidado exacto. *υγιής* está en «higiene» (lo que te mantiene sano). Y *διεθνής* es *δια* + *έθνος*: lo que pasa «entre naciones».",
+                "warn": "*Ακριβ**ής*** es exacto, y *ακριβ**ός***, caro.",
                 "q": [
                     q("«Exacto» (el adjetivo: «la hora exacta») es…", "ακριβής", ["ακριβής", "ακριβός", "ακριβώς"],
                       why="El adjetivo es *ακριβής*; *ακριβός* es «caro» y *ακριβώς*, «exactamente»."),
@@ -195,7 +191,7 @@ WEEK = {
             },
             {
                 "h": "Βαθύς, βαθιά, βαθύ: adjetivos en -ύς",
-                "r": "Otro grupo chico pero muy usado: *βαθύς* (profundo), *βαρύς* (pesado), *μακρύς* (largo), *πλατύς* (ancho), *ελαφρύς* (liviano). La **-ύ** queda solo en el masculino y el neutro singular, en nominativo y acusativo (*βαθύς, βαθύ*). En todas las demás formas aparece una **-ι-** y después las terminaciones de *καλός*: *βαθιά, βαθιοί, βαθιές, βαθιών*.",
+                "r": "Un grupo chico y muy usado: *βαθύς*, profundo; *βαρύς*, pesado; *μακρύς*, largo; *ελαφρύς*, liviano. La *-ύ* está solo en *ο βαθ**ύς*** y *το βαθ**ύ***. En lo demás hay una *-ι-*: *η βαθ**ιά***, *οι βαθ**ιοί***.",
                 "table": {"head": ["Caso", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["Nominativo singular", "βαθύς", "βαθιά", "βαθύ"],
                     ["Acusativo singular", "βαθύ", "βαθιά", "βαθύ"],
@@ -211,8 +207,7 @@ WEEK = {
                     ["Οι δρόμοι της πόλης είναι *πλατιοί*.", "Las calles de la ciudad son anchas."],
                     ["Το βράδυ τρώω κάτι *ελαφρύ*.", "A la noche como algo liviano."],
                 ],
-                "warn": "*η βαθύ θάλασσα* es el error de arrastrar la -ύ: el femenino es siempre con -ιά, *η βαθιά θάλασσα*. Ojo también con *μακριά*: es el femenino de *μακρύς* (*μια μακριά μέρα*, un día largo) y es también el adverbio «lejos» (semana 6). Lo distingue la frase.",
-                "tip": "*βαθύς* está en «batiscafo»; *βαρύς*, en «barítono» (la voz pesada) y «barómetro»; *μακρύς*, en todo lo «macro»; *ταχύς* (veloz), en «taquicardia».",
+                "warn": "*Μακριά* es «larga» y también «lejos». Lo aclara la frase.",
                 "more": ["*ταχύς* (veloz) es culto y tiene otro femenino: *ο ταχύς, η ταχεία, το ταχύ*. Está adentro de *το ταχυδρομείο* (el correo): *ταχύ* + *δρόμος*, el camino rápido."],
                 "q": [
                     q("«El mar profundo» es…", "η βαθιά θάλασσα", ["η βαθιά θάλασσα", "η βαθύ θάλασσα", "η βαθύς θάλασσα"],
@@ -225,7 +220,7 @@ WEEK = {
             },
             {
              "h": "Τεμπέλης, φαγάς, καφετής: cómo es la gente y de qué color",
-             "r": "Tres familias que se oyen todos los días. **-ης, -α, -ικο**, cómo es alguien: *τεμπέλης, τεμπέλα, τεμπέλικο* (vago), *ζηλιάρης* (celoso). **-άς, -ού, -άδικο**, el que hace algo de más: *φαγάς, φαγού* (comilón), *υπναράς, υπναρού* (dormilón). Y colores, en **-ής, -ιά, -ί**: *καφετής, καφετιά, καφετί* (marrón).",
+             "r": "Para decir cómo es alguien: *τεμπέλ**ης***, *τεμπέλ**α***, vago, vaga; *φαγ**άς***, *φαγ**ού***, comilón, comilona. Y los colores que salen de una cosa: *καφετ**ής***, *καφετ**ιά***, *καφετ**ί***, marrón.",
              "table": {
               "head": [
                "Él",
@@ -284,7 +279,7 @@ WEEK = {
                "Lleva una pollera marrón."
               ]
              ],
-             "warn": "Este *-ης* no es el de *ακριβής*: aquel lleva el acento en la última y hace *ακριβείς*; este no lo lleva ahí y hace *οι τεμπέλη**δες***, con el **-δες** de *οι παππού**δες*** y *οι μπαμπά**δες***.",
+             "warn": "En plural suman *-δες*, como los abuelos: *οι τεμπέλη**δες***.",
              "q": [
               {
                "prompt": "«Mi hermana es una dormilona» es…",
@@ -310,7 +305,7 @@ WEEK = {
             },
             {
                 "h": "Palabras griegas que ya usás, y allá son otra cosa",
-                "r": "El castellano y el inglés están llenos de palabras griegas, y casi siempre ayudan: *η δημοκρατία, το πρόβλημα*. Pero algunas cambiaron de sentido en el viaje.",
+                "r": "Usamos muchas palabras griegas, y casi siempre ayudan: *η δημοκρατία*, *το πρόβλημα*. Las de esta lista cambiaron en el viaje, y allá quieren decir otra cosa.",
                 "table": {"head": ["Griego", "Es", "Te hace pensar en", "Eso se dice"], "rows": [
                     ["η εμπάθεια", "el rencor", "empatía", "η ενσυναίσθηση"],
                     ["ο ιδιώτης", "el particular", "idiota", "ο ηλίθιος"],

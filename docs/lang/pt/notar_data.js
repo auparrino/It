@@ -86,7 +86,7 @@
       }
     },
     16: {
-      "El pronombre va delante": {
+      "Me dá, te ligo: siempre adelante": {
         ex: [["*Me* empresta sua caneta?", "¿Me prestás tu lapicera?"],
              ["Vou *te* ligar amanhã.", "Te voy a llamar mañana."],
              ["Ele não *me* viu.", "Él no me vio."],
@@ -99,7 +99,7 @@
       }
     },
     20: {
-      "La doble negación": {
+      "Não vi ninguém: negar dos veces": {
         ex: [["*Não* vi *ninguém* na praia.", "No vi a nadie en la playa."],
              ["*Ninguém* sabe.", "Nadie sabe."],
              ["*Não* comi *nada*.", "No comí nada."],
@@ -112,7 +112,7 @@
       }
     },
     21: {
-      "tenho feito = vengo haciendo": {
+      "Tenho dormido mal: vengo durmiendo mal": {
         ex: [["*Tenho dormido* mal.", "Vengo durmiendo mal."],
              ["*Tem chovido* muito no Rio.", "Viene lloviendo mucho en Río."],
              ["Ultimamente *temos comido* em casa.", "Últimamente venimos comiendo en casa."],
@@ -125,7 +125,7 @@
       }
     },
     23: {
-      "Raíz del «eu» + vocal cambiada": {
+      "Faço, faça; falo, fale": {
         ex: [["faço → que eu *faça*", "hago → que yo haga"],
              ["tenho → que você *tenha*", "tengo → que vos tengas"],
              ["posso → que ele *possa*", "puedo → que él pueda"],
@@ -136,7 +136,7 @@
         pq: ["*Fazer* tiene *z* y *faça* tiene *ç*. La *ç* está en *faço*.", "De *fiz* saldría algo con *i*. *Faça* repite lo de *faço*."],
         no: "*fazer* no tiene la *ç*; *faço* sí. Por eso se parte del *eu*: *faço → faça*, *posso → possa* (no «poda», como saldría de *poder*)."
       },
-      "achar que: indicativo": {
+      "Acho que ele vem, não acho que venha": {
         ex: [["*Acho que* ela *está* em casa.", "Creo que está en casa."],
              ["*Acho que* *vai* chover.", "Creo que va a llover."],
              ["*Acredito que* vocês *vão* gostar.", "Creo que les va a gustar."],
@@ -149,7 +149,7 @@
       }
     },
     24: {
-      "embora: siempre subjuntivo": {
+      "Embora esteja chovendo: aunque": {
         ex: [["*Embora* *esteja* chovendo, vamos ao jogo.", "Aunque está lloviendo, vamos al partido."],
              ["*Embora* ele *seja* paulista, torce pelo Flamengo.", "Aunque es paulista, es hincha de Flamengo."],
              ["*Embora* *tenha* pouco tempo, ela sempre ajuda.", "Aunque tiene poco tiempo, siempre ayuda."],
@@ -162,7 +162,7 @@
       }
     },
     27: {
-      "Regulares: igual al infinitivo": {
+      "Voltar, voltarmos, voltarem": {
         ex: [["Quando você *voltar*, me avisa.", "Cuando vuelvas, avisame."],
              ["Se eu *falar* com ela, te conto.", "Si hablo con ella, te cuento."],
              ["Se nós *sairmos* cedo, pegamos o metrô vazio.", "Si salimos temprano, agarramos el metro vacío."],
@@ -173,7 +173,7 @@
         pq: ["El presente es *você volta*, *eu falo*. Acá dice *voltar* y *falar*, enteros.", "El subjuntivo presente es *volte*, *fale*. Es lo que pondría el castellano («cuando vuelvas»), pero el portugués tiene una forma propia para el futuro."],
         no: "Es el futuro do subjuntivo: en los regulares, *eu* y *ele* son iguales al infinitivo; *nós* suma *-mos* y *eles*, *-em*."
       },
-      "Irregulares: la 3.ª plural del perfeito": {
+      "Tiver, fizer, puder, quiser": {
         ex: [["fizeram → Se você *fizer* a feijoada…", "hicieron → Si hacés la feijoada…"],
              ["tiveram → Quando eu *tiver* tempo…", "tuvieron → Cuando tenga tiempo…"],
              ["puderam → Se você *puder*, me liga.", "pudieron → Si podés, llamame."],
@@ -186,7 +186,7 @@
       }
     },
     29: {
-      "Con un sujeto propio": {
+      "É bom vocês chegarem cedo": {
         ex: [["*É bom* vocês *chegarem* cedo.", "Es bueno que ustedes lleguen temprano."],
              ["*É importante* eles *saberem* os direitos.", "Es importante que ellos sepan sus derechos."],
              ["*Está na hora de* nós *irmos*.", "Es hora de que nos vayamos."],

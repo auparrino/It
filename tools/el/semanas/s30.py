@@ -30,7 +30,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Χαλασμένο: un adjetivo que sale del verbo",
-                "r": "Mirá: *Το πλυντήριο είναι χαλασμένο* (el lavarropas está descompuesto). *χαλασμένο* sale de *χαλάω* (romperse, arruinar), como «roto» sale de «romper» y «cerrado» de «cerrar». Es el **participio en -μένος**: se declina como *καλός* (-ος, -η, -ο) y concuerda con su sustantivo. Dos ya los conocés: *κουρασμένος* (de *κουράζομαι*) y *παντρεμένος* (de *παντρεύομαι*).",
+                "r": "De «romper» sale «roto». En griego, de *χαλάω* sale *χαλασ**μένος***: *το πλυντήριο είναι **χαλασμένο***, el lavarropas está descompuesto. Ya sabías *κουρασμένος* y *παντρεμένος*.",
+                "p": ["Cambia como *καλός* y copia a la cosa griega. La luz es *το φως*, y «está prendida», *είναι αναμμέν**ο***.",
+                 "En las consignas se llama *participio*."],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["Singular, nominativo", "κλεισμένος", "κλεισμένη", "κλεισμένο"],
                     ["Singular, acusativo", "κλεισμένο", "κλεισμένη", "κλεισμένο"],
@@ -44,8 +46,6 @@ WEEK = {
                     ["Τα παράθυρα είναι *κλεισμένα*.", "Las ventanas están cerradas."],
                     ["Βρήκα ένα γράμμα *γραμμένο* στα ελληνικά.", "Encontré una carta escrita en griego."],
                 ],
-                "warn": "El género es el del griego, no el del castellano: *το φως* es neutro, así que «la luz está prendida» es *το φως είναι αναμμένο*, no *αναμμένη*; *το πλυντήριο* es neutro aunque «el lavarropas» sea masculino: *χαλασμένο*. Y «estar» no existe aparte: va *είναι*.",
-                "tip": "La terminación *-μενος* es la de los participios del griego antiguo, y una llegó al castellano: «fenómeno» viene de *φαινόμενο*, «lo que se ve», participio de *φαίνομαι*.",
                 "more": ["*το φως* hace el plural *τα φώτα*: *Τα φώτα είναι σβησμένα.*"],
                 "q": [
                     q("«La puerta está cerrada» es *Η πόρτα είναι…*", "κλεισμένη", ["κλεισμένη", "κλεισμένο", "κλείνει"],
@@ -58,7 +58,8 @@ WEEK = {
             },
             {
                 "h": "Cómo se arma: desde el aoristo pasivo",
-                "r": "El participio sale del aoristo pasivo de la semana 29: cambiás la terminación. **-θηκε → -μένος** (*δέθηκε* → *δεμένος*); **-στηκε → -σμένος** (*κλείστηκε* → *κλεισμένος*); **-φτηκε → -μμένος** (*γράφτηκε* → *γραμμένος*); **-χτηκε → -γμένος** (*ανοίχτηκε* → *ανοιγμένος*). El acento va en la sílaba *-μέ-* en todas las formas.",
+                "r": "Sale del pasado de la semana 29, cambiando el final: *δέ**θηκε***, *δε**μένος***, atado; *κλεί**στηκε***, *κλει**σμένος***, cerrado; *γρά**φτηκε***, *γρα**μμένος***, escrito; *ανοί**χτηκε***, *ανοι**γμένος***, abierto.",
+                "p": ["La fuerza va siempre en *-μέ-*."],
                 "table": {"head": ["Verbo", "Aoristo pasivo", "Participio", "Castellano"], "rows": [
                     ["χαλάω", "χαλάστηκε", "χαλασμένος", "descompuesto, echado a perder"],
                     ["κλείνω", "κλείστηκε", "κλεισμένος", "cerrado"],
@@ -83,8 +84,7 @@ WEEK = {
                     ["Ο λογαριασμός είναι *πληρωμένος*.", "La cuenta está pagada."],
                     ["Η σαλάτα είναι *φτιαγμένη* με φρέσκες ντομάτες.", "La ensalada está hecha con tomates frescos."],
                 ],
-                "warn": "No lo armes desde el presente: *γραφμένος* o *ανοιχμένος* no existen. Mirá el aoristo pasivo. Y ojo con los verbos en -εύω: la υ se cae, *παντρεύτηκε* → *παντρεμένος*, *μαγειρεύτηκε* → *μαγειρεμένος*.",
-                "tip": "Muchos ya los tenías sin saberlo: *ο καλεσμένος* (el invitado, de *καλώ*) y *ο φυλακισμένος* (el preso, «el encarcelado», de *η φυλακή*). Y la doble μ de *γραμμένος* es la de *γράμμα*, la de «gramática», «programa» y «telegrama».",
+                "warn": "Los de *-εύτηκε* pierden la *υ*: *παντρεύτηκε*, *παντρ**εμένος***.",
                 "q": [
                     q("El participio de *ανάβω* (ανάφτηκε) es…", "αναμμένος", ["αναμμένος", "ανάψει", "ανάβει"],
                       why="Los verbos en *-βω* llevan doble *μ*: *αναμμένος*."),
@@ -96,7 +96,7 @@ WEEK = {
             },
             {
                 "h": "Είμαι + participio: el estado, no la acción",
-                "r": "Compará con la semana 29: *Η πόρτα κλείστηκε στις οκτώ* (la puerta fue cerrada a las ocho: una acción) y *Η πόρτα είναι κλεισμένη* (la puerta está cerrada: lo que quedó). Es el mismo contraste que «fue cerrada» y «está cerrada». Con *ήταν*, el estado es del pasado: *Η βρύση ήταν χαλασμένη*.",
+                "r": "*Η πόρτα **κλείστηκε*** es «la cerraron». *Η πόρτα **είναι κλεισμένη*** es «está cerrada», cómo quedó. Con *ήταν*, «estaba».",
                 "table": {"head": ["La acción", "El estado"], "rows": [
                     ["Το πλυντήριο χάλασε.", "Το πλυντήριο είναι χαλασμένο."],
                     ["Η βρύση επισκευάστηκε χθες.", "Η βρύση είναι επισκευασμένη."],
@@ -109,8 +109,7 @@ WEEK = {
                     ["Ο σκύλος *είναι δεμένος* στην αυλή.", "El perro está atado en el patio."],
                     ["Τώρα όλα *είναι φτιαγμένα*: το ρεύμα, η βρύση, το πλυντήριο.", "Ahora está todo arreglado: la luz, la canilla, el lavarropas."],
                 ],
-                "warn": "«La canilla está rota» no es *Η βρύση χαλάει*: eso es «se rompe» (o «se rompe seguido»). El estado es *Η βρύση είναι χαλασμένη*; lo que pasó, *Η βρύση χάλασε*. Y *χαλασμένος* sirve también para la comida: *το γάλα είναι χαλασμένο*, la leche está cortada.",
-                "tip": "«Se rompió» se dice con el aoristo activo, sin ningún «se»: *χάλασε*, *έσπασε*. El griego no necesita el pronombre.",
+                "warn": "«Se rompió» es *η βρύση **χάλασε***. «Está rota», *είναι **χαλασμένη***. Y *χαλάει* es «se rompe».",
                 "q": [
                     q("«El lavarropas está roto»: *Το πλυντήριο…*", "είναι χαλασμένο", ["είναι χαλασμένο", "χαλάει", "χαλασμένος"],
                       why="«Está» es *είναι*, y *πλυντήριο* es neutro: *χαλασμένο*."),
@@ -122,7 +121,7 @@ WEEK = {
             },
             {
                 "h": "Κλειστός, ανοιχτός, γεμάτος, άδειος",
-                "r": "Para algunos estados el griego prefiere un adjetivo corto: **ανοιχτός** (abierto), **κλειστός** (cerrado), **γεμάτος** (lleno), **άδειος** (vacío), **σβηστός** (apagado). Es lo que dicen los carteles de los negocios: *ανοιχτό, κλειστό*. El participio (*ανοιγμένος, κλεισμένος, γεμισμένος, αδειασμένος*) se usa cuando importa que alguien lo hizo: *ένα ανοιγμένο μπουκάλι* es una botella que ya se abrió. Y para las averías, dos que el castellano junta en «roto»: **χαλασμένος** (no anda) y **σπασμένος** (partido en pedazos).",
+                "r": "Para lo de todos los días hay palabras más cortas, las de los carteles: ***ανοιχτό***, abierto; ***κλειστό***, cerrado; ***γεμάτο***, lleno; ***άδειο***, vacío; ***σβηστό***, apagado.",
                 "table": {"head": ["Adjetivo", "Participio", "La diferencia"], "rows": [
                     ["ανοιχτός", "ανοιγμένος", "abierto / que alguien ya abrió"],
                     ["κλειστός", "κλεισμένος", "cerrado / que alguien cerró, encerrado"],
@@ -138,8 +137,8 @@ WEEK = {
                     ["Το ποτήρι είναι *σπασμένο* και το κινητό είναι *χαλασμένο*.", "El vaso está roto y el celular no anda."],
                     ["Το λεωφορείο ήταν *γεμάτο* κόσμο.", "El colectivo estaba lleno de gente."],
                 ],
-                "warn": "*σπασμένος* y *χαλασμένος* no son lo mismo, aunque en castellano los dos sean «roto»: un vaso que se cayó está *σπασμένο*; un lavarropas que no anda está *χαλασμένο*. Un *χαλασμένο ποτήρι* no se dice.",
-                "tip": "*γεμάτος* va casi siempre con lo que llena en acusativo y sin preposición: *γεμάτο κόσμο, γεμάτο νερό*. El «de» del castellano no se traduce (también se oye *γεμάτο με νερό*).",
+                "warn": "Nuestro «roto» son dos. Un vaso que se cayó está ***σπασμένο***. Un lavarropas que no anda, ***χαλασμένο***.",
+                "tip": "«Lleno **de**» va sin «de»: *γεμάτο κόσμο*, lleno de gente.",
                 "q": [
                     q("El cartel de un negocio que hoy no atiende dice…", "κλειστό", ["κλειστό", "κλεισμένος", "χαλασμένο"],
                       why="El negocio cerrado es *κλειστό*, un adjetivo; *κλεισμένος* dice que alguien lo cerró."),
@@ -151,7 +150,8 @@ WEEK = {
             },
             {
                 "h": "Έχω + participio: tenerlo hecho",
-                "r": "Como «tengo la cuenta pagada» o «tengo las valijas hechas»: **έχω + objeto + participio**, y el participio concuerda con el objeto: *Έχω τον λογαριασμό πληρωμένο*. Dice cómo está lo que tenés. No es el perfecto de la semana 27: *Έχω πληρώσει τον λογαριασμό* cuenta la acción, y ahí la forma *πληρώσει* no cambia nunca.",
+                "r": "«Tengo la cuenta pagada» se dice igual: ***έχω** τον λογαριασμό **πληρωμένο***. El final copia a la cosa, no a la persona.",
+                "p": ["Con las palabritas se usa mucho: ***το έχω γραμμένο***, lo tengo anotado."],
                 "table": {"head": ["Perfecto (semana 27)", "έχω + participio"], "rows": [
                     ["Έχω γράψει το γράμμα.", "Έχω το γράμμα γραμμένο."],
                     ["Έχει κλείσει την πόρτα.", "Έχει την πόρτα κλεισμένη."],
@@ -164,8 +164,7 @@ WEEK = {
                     ["Τα δώρα; *Τα έχω κρυμμένα* στην ντουλάπα.", "¿Los regalos? Los tengo escondidos en el placard."],
                     ["Γιατί *έχεις το φως αναμμένο*; Είναι μεσημέρι!", "¿Por qué tenés la luz prendida? ¡Es mediodía!"],
                 ],
-                "warn": "El participio va con el objeto, no con el que tiene: *Η Άννα έχει τον λογαριασμό πληρωμένο*: *πληρωμένο* concuerda con *τον λογαριασμό* (masculino, acusativo), no con Anna. Decir *πληρωμένη* porque Anna es mujer es el error típico.",
-                "tip": "Con los pronombres se usa muchísimo: *Το έχω γραμμένο* (lo tengo anotado), *Τα έχω έτοιμα* (los tengo listos). El participio también puede ir antes del objeto: *Έχω πληρωμένο τον λογαριασμό*.",
+                "warn": "*Έχω **πληρώσει** τον λογαριασμό* es otra cosa, «ya pagué la cuenta», y ahí *πληρώσει* no cambia nunca.",
                 "q": [
                     q("«Tengo la cuenta pagada»: *Έχω τον λογαριασμό…*", "πληρωμένο", ["πληρωμένο", "πληρωμένος", "πληρώσει"],
                       why="La cuenta es masculina y es lo que tenés, acusativo: *πληρωμένο*, sin *-ς*."),
@@ -177,7 +176,9 @@ WEEK = {
             },
             {
                 "h": "Περπατώντας: el gerundio",
-                "r": "«Caminando», «leyendo»: el **gerundio** griego sale del presente y no cambia nunca, ni de género ni de persona. En los verbos en -ω: tema + **-οντας**, con el acento donde estaba: *γράφω* → *γράφοντας*, *διαβάζω* → *διαβάζοντας*. En los en -άω y -ώ: **-ώντας**: *περπατάω* → *περπατώντας*, *μιλάω* → *μιλώντας*, *οδηγώ* → *οδηγώντας*. Unos pocos toman otro tema: *λέω* → *λέγοντας*, *τρώω* → *τρώγοντας*, *ακούω* → *ακούγοντας*, *πάω* → *πηγαίνοντας*. Los verbos en -μαι casi no tienen gerundio.",
+                "r": "«Caminando», «leyendo»: el griego agrega *-οντας* o *-ώντας* y no cambia nunca. *Γράφω*, *γράφ**οντας***; *διαβάζω*, *διαβάζ**οντας***; *περπατάω*, *περπατ**ώντας***.",
+                "p": ["*-ώντας* es para los que terminan en *-άω* y en *-ώ*. En los otros, la fuerza se queda donde estaba.",
+                 "En las consignas se llama *gerundio*, como el nuestro."],
                 "table": {"head": ["Verbo", "Gerundio", "Castellano"], "rows": [
                     ["γράφω", "γράφοντας", "escribiendo"],
                     ["διαβάζω", "διαβάζοντας", "leyendo"],
@@ -201,8 +202,6 @@ WEEK = {
                     ["*Φεύγοντας*, έσβησε το φως.", "Al irse, apagó la luz."],
                     ["Ο Νίκος τρώει *βλέποντας* τις ειδήσεις.", "Nikos come mirando las noticias."],
                 ],
-                "warn": "El acento: en los verbos en -ω queda donde estaba en el presente (*γράφοντας*, no *γραφόντας*; *τρέχοντας*, no *τρεχόντας*); en los en -άω y -ώ cae en la ώ (*μιλώντας*). Y termina en -ς: *περπατώντας*, no *περπατώντα*.",
-                "tip": "La -ντ- del gerundio griego es prima de la -nt- de «cantante» y «estudiante»: las dos vienen del mismo sufijo indoeuropeo, el del que está haciendo algo.",
                 "q": [
                     q("El gerundio de *διαβάζω* es…", "διαβάζοντας", ["διαβάζοντας", "διαβασμένος", "διαβάζουν"],
                       why="Es *-οντας*, con *ο*, y la fuerza queda donde estaba: *διαβάζοντας*."),
@@ -214,7 +213,7 @@ WEEK = {
             },
             {
                 "h": "El gerundio no es el «estoy -ando»",
-                "r": "El gerundio griego dice **cómo** se hace algo o **mientras** se hace, y su sujeto es el mismo que el del verbo principal: *Μπήκε στο σπίτι τρέχοντας* (entró corriendo). Lo que el castellano dice con «estar + gerundio» en griego va con el presente o el imperfecto: «estoy leyendo» es *διαβάζω*; «estaba comiendo», *έτρωγα*. Y si el que hace la acción es otro («lo vi saliendo»: salía él), tampoco va gerundio: *Τον είδα να βγαίνει*.",
+                "r": "Dice cómo se hace algo: *μπήκε στο σπίτι **τρέχοντας***, entró corriendo. Las dos cosas las hace el mismo.",
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["Estoy leyendo.", "Διαβάζω."],
                     ["Estaba comiendo cuando llamaste.", "Έτρωγα όταν τηλεφώνησες."],
@@ -229,9 +228,8 @@ WEEK = {
                     ["*Ψάχνοντας* τα κλειδιά, βρήκα το πορτοφόλι μου.", "Buscando las llaves, encontré mi billetera."],
                     ["Είδα τη Μαρία *να περπατάει* στην πλατεία.", "Vi a María caminando por la plaza."],
                 ],
-                "warn": "«Estoy escribiendo» no es *είμαι γράφοντας*: esa construcción no existe. Es *γράφω*. El gerundio griego no se arma con *είμαι*.",
+                "warn": "«Estoy leyendo» no lleva esta forma. Es el presente, ***διαβάζω***, y «estaba comiendo», ***έτρωγα***.",
                 "more": ["Donde el castellano pone gerundio detrás de «seguir», y también detrás de «empezar a», «dejar de» y «sin», el griego pone *να*: *Συνεχίζει να βρέχει*, *Άρχισε να βρέχει*, *Έφυγε χωρίς να πάρει τα κλειδιά*."],
-                "tip": "El gerundio suena un poco a texto escrito; al hablar muchas veces se prefiere *όταν* o *ενώ*: *Όταν οδηγώ, δεν μιλάω στο κινητό.*",
                 "q": [
                     q("«Estoy cocinando» es…", "Μαγειρεύω.", ["Μαγειρεύω.", "Είμαι μαγειρεύοντας.", "Μαγειρεύοντας."],
                       why="El gerundio griego nunca va con *είμαι*: el presente solo ya dice «estoy cocinando»."),
@@ -243,7 +241,7 @@ WEEK = {
             },
             {
              "h": "Ένα ποτήρι κρασί, ένα ποτήρι του κρασιού: lleno o para",
-             "r": "«Una copa de vino» dice dos cosas, y el griego las separa. Si importa **lo que hay adentro**, las dos palabras van juntas, sin nada en el medio: *ένα ποτήρι κρασί*. Si importa **para qué es**, aunque esté vacía, va el genitivo con artículo: *ένα ποτήρι **του κρασιού***.",
+             "r": "«Una copa de vino» llena es ***ένα ποτήρι κρασί***, sin nada en el medio. Una copa para vino, aunque esté vacía, es ***ένα ποτήρι του κρασιού***.",
              "table": {
               "head": [
                "Lo que hay adentro",
@@ -282,8 +280,7 @@ WEEK = {
                "Las tazas de café están en el armario."
               ]
              ],
-             "warn": "Lo de adentro va en el mismo caso que el recipiente: *Θέλω ένα φλιτζάνι **καφέ***, *Έπεσε ένα φλιτζάνι **καφές***. Y en el medio no va nada, ni *από* ni otra cosa que haga de nuestro «de».",
-             "tip": "Si podés decir «llena de», van juntas. Si podés decir «para», genitivo.",
+             "tip": "Si podés decir «llena de», van juntas. Si podés decir «para», con *του*.",
              "q": [
               {
                "prompt": "Tenés sed. Pedís…",

@@ -33,7 +33,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Έχω γράψει: cómo se arma",
-                "r": "Mirá: *Θα γράψει* (va a escribir) y *Έχω γράψει* (escribí, ya lo tengo escrito). El perfecto se arma con **έχω** en presente y una segunda palabra que ya conocés: la forma que va después de *θα* para «él», *γράψει*. *έχω* cambia con la persona, como siempre; *γράψει* queda igual para todos. Es como el castellano «he escrito, has escrito, ha escrito»: el auxiliar se conjuga y lo otro no se mueve.",
+                "r": "«Ya lo tengo escrito» es ***έχω γράψει***: *έχω* cambia con la persona y lo otro queda igual. *Έχω γράψει*, *έχεις γράψει*, *έχουμε γράψει*.",
+                "p": ["Lo que queda igual es la forma de *θα* para «él»: *θα **γράψει***, *έχω **γράψει***. Si dudás, decí primero esa frase.",
+                 "Este tiempo se llama *perfecto*, y vas a ver el nombre en las consignas."],
                 "table": {"head": ["", "γράφω", "διαβάζω", "μιλάω", "En castellano"], "rows": [
                     ["εγώ", "έχω γράψει", "έχω διαβάσει", "έχω μιλήσει", "escribí; he escrito"],
                     ["εσύ", "έχεις γράψει", "έχεις διαβάσει", "έχεις μιλήσει", "escribiste; has escrito"],
@@ -48,8 +50,6 @@ WEEK = {
                     ["*Έχουμε μιλήσει* πολλές φορές.", "Hablamos muchas veces."],
                     ["Ο Νίκος *έχει σπουδάσει* ιστορία.", "Nikos estudió historia."],
                 ],
-                "warn": "La segunda palabra termina en **-ει** para todas las personas: *έχω γράψει*, no *έχω γράψω*, y nunca el aoristo (*έχω έγραψα* no existe). Si dudás, decí la frase con *θα* y «él»: *θα γράψει* → *έχω γράψει*.",
-                "tip": "Las palabras de la semana tienen parientes en castellano: *η εμπειρία* está en «empírico» y «empirismo»; *το βιογραφικό*, en «biografía» (*βίος*, vida, y *γράφω*); *το πανεπιστήμιο*, «la ciencia de todo», en «epistemología».",
                 "q": [
                     q("¿Cuál es el perfecto de *γράφω* (yo)?", "έχω γράψει", ["έχω γράψει", "έχω γράψω", "έχω έγραψα"],
                       why="Va *έχω* y la forma de «él» en futuro, *(θα) γράψει*; ni *γράψω* ni *έγραψα*."),
@@ -61,7 +61,8 @@ WEEK = {
             },
             {
                 "h": "Los irregulares y los pronombres",
-                "r": "Como la segunda palabra sale de *θα*, los irregulares ya los sabés: *θα πάει* → *έχω πάει*, *θα δει* → *έχω δει*. No la armes desde el aoristo (*πήγα*, *είδα*): ahí está el error. Los verbos en -μαι hacen lo mismo con su tema de la semana 19: *θα σηκωθεί* → *έχω σηκωθεί*. Y el pronombre va **delante de έχω**: *Την έχω δει* (ya la vi), *Δεν το έχω διαβάσει* (no lo leí).",
+                "r": "Los raros ya los sabés, porque salen de *θα*: *θα **πάει***, *έχω **πάει***; *θα **δει***, *έχω **δει***; *θα **σηκωθεί***, *έχω **σηκωθεί***.",
+                "p": ["La palabrita va delante de *έχω*: ***την** έχω δει*, ya la vi; *δεν **το** έχω δει*."],
                 "table": {"head": ["Presente", "Con θα (él)", "Perfecto", "Castellano"], "rows": [
                     ["πάω", "θα πάει", "έχω πάει", "fui; he ido"],
                     ["βλέπω", "θα δει", "έχω δει", "vi; he visto"],
@@ -81,8 +82,7 @@ WEEK = {
                     ["Ο παππούς *έχει σηκωθεί* ήδη.", "El abuelo ya se levantó."],
                     ["*Έχετε φάει* ποτέ χταπόδι;", "¿Comieron alguna vez pulpo?"],
                 ],
-                "warn": "*έχω πήγει* y *έχω είδει* no existen: salen de mezclar el aoristo (*πήγα, είδα*) con la terminación. Lo correcto es *έχω πάει* y *έχω δει*. Y el pronombre no va en el medio: *την έχω δει*, no *έχω την δει*.",
-                "tip": "*είμαι* no tiene perfecto de uso diario. «¿Estuviste alguna vez en Creta?» se dice con *πάω*: *Έχεις πάει ποτέ στην Κρήτη;*, «¿fuiste alguna vez?», como en el Río de la Plata.",
+                "warn": "«¿Estuviste alguna vez en Creta?» se dice con «ir»: ***έχεις πάει** ποτέ στην Κρήτη;*",
                 "q": [
                     q("¿Cuál es el perfecto de *πάω* (yo)?", "έχω πάει", ["έχω πάει", "έχω πάω", "έχω πήγα"],
                       why="La segunda palabra sale de *θα πάει*, no de *πήγα*: *έχω πάει*."),
@@ -94,7 +94,7 @@ WEEK = {
             },
             {
                 "h": "Cuándo va el perfecto",
-                "r": "El perfecto mira el pasado **desde hoy**: lo que hiciste alguna vez en la vida, lo que ya está hecho, lo que todavía no. Lo avisan unas palabras: *ποτέ* (alguna vez; con *δεν*, nunca), *ήδη* (ya), *κιόλας* (ya, antes de lo que se esperaba), *ακόμα* con *δεν* (todavía no), *μέχρι τώρα* (hasta ahora), *πολλές φορές* (muchas veces). En el griego de todos los días se usa bastante menos que el «he hecho» de España, y más que en el Río de la Plata.",
+                "r": "Es para lo que miramos desde hoy: algo que hiciste alguna vez, *έχεις πάει **ποτέ**;*; lo que ya está, *έχω φάει **ήδη***; lo que falta, ***δεν** έχω φάει **ακόμα***.",
                 "table": {"head": ["Palabra", "Ejemplo", "En castellano"], "rows": [
                     ["ποτέ", "Έχεις πάει ποτέ στην Κρήτη;", "¿Fuiste alguna vez a Creta?"],
                     ["δεν … ποτέ", "Δεν έχω δει ποτέ χιόνι.", "Nunca vi la nieve."],
@@ -110,8 +110,8 @@ WEEK = {
                     ["*Μέχρι τώρα έχω μάθει* τρεις γλώσσες.", "Hasta ahora aprendí tres idiomas."],
                     ["*Πρόσφατα* έχω διαβάσει πολλά για την αρχαία Αθήνα.", "Hace poco leí mucho sobre la Atenas antigua."],
                 ],
-                "warn": "Lo que no cambia: con *ποτέ* la negación se queda, *δεν έχω πάει ποτέ*, «nunca fui». Y *κιόλας* va detrás del verbo, como un comentario: *ήρθες κιόλας;*. Con el aoristo también se dicen muchas de estas frases (*πήγες ποτέ;*); el perfecto es lo más cuidado.",
-                "tip": "*η εποχή* es «época»; *ο αιώνας*, el «eón»; *η τέχνη*, «técnica»; *το έργο* está en «energía» y «ergonomía»; *η γνώση*, en «diagnóstico» y «agnóstico»; *η γλώσσα*, en «glosario» y «políglota».",
+                "warn": "«Nunca fui» conserva el *δεν*: ***δεν** έχω πάει **ποτέ***.",
+                "tip": "Al hablar, muchas de estas también se dicen con el pasado común: *πήγες ποτέ;*",
                 "q": [
                     q("¿Qué significa *Δεν έχω τελειώσει ακόμα*?", "Todavía no terminé.", ["Todavía no terminé.", "Ya terminé.", "Nunca termino."],
                       why="*δεν … ακόμα* es «todavía no»; «ya terminé» es *έχω τελειώσει ήδη*."),
@@ -123,7 +123,8 @@ WEEK = {
             },
             {
                 "h": "Si decís cuándo, va el aoristo",
-                "r": "En España se dice «hoy he comido pescado»; en griego, no: si la frase dice **cuándo** pasó (*χθες, σήμερα το πρωί, πέρσι, το 2019, πριν από δύο χρόνια*), va el aoristo. El perfecto no se lleva con una fecha. Por eso una charla típica empieza con perfecto y sigue con aoristo: *Έχεις πάει ποτέ στην Κρήτη; – Ναι, πήγα πέρσι.* La pregunta es por la experiencia; la respuesta cuenta cuándo.",
+                "r": "Si decís cuándo pasó, va el pasado común: *πέρσι **πήγα** στην Κρήτη*, *σήμερα **έφαγα** ψάρι*. Es lo que hacemos en el Río de la Plata: «hoy comí».",
+                "p": ["Por eso una charla empieza con uno y sigue con otro: ***έχεις πάει** ποτέ; – Ναι, **πήγα** πέρσι*."],
                 "table": {"head": ["Perfecto (sin fecha)", "Aoristo (con fecha)"], "rows": [
                     ["Έχω πάει στην Κρήτη.", "Πέρσι πήγα στην Κρήτη."],
                     ["Έχω δει αυτή την ταινία.", "Χθες είδα αυτή την ταινία."],
@@ -136,8 +137,7 @@ WEEK = {
                     ["Το 2020 *πέτυχε* μια θέση σε μια μεγάλη εταιρεία.", "En 2020 consiguió un puesto en una empresa grande."],
                     ["Σήμερα το πρωί *ξύπνησα* στις έξι.", "Hoy a la mañana me desperté a las seis."],
                 ],
-                "warn": "El error del que aprendió castellano de España: *σήμερα έχω φάει ψάρι* o *πέρσι έχω πάει*. Con fecha, aoristo: *σήμερα έφαγα*, *πέρσι πήγα*. El rioplatense tiene acá ventaja: «hoy comí», «el año pasado fui».",
-                "tip": "*περνάω* es «pasar» y también «aprobar»: *πέρασα τις εξετάσεις*, «pasé (aprobé) los exámenes». Lo contrario es *αποτυγχάνω* (fracasar; *απέτυχα*) o, en la charla, *κόπηκα* («me bocharon»).",
+                "warn": "En España dicen «hoy **he comido**». En griego con una fecha eso no va.",
                 "q": [
                     q("«El año pasado fui a Creta» es…", "Πέρσι πήγα στην Κρήτη.", ["Πέρσι πήγα στην Κρήτη.", "Πέρσι έχω πάει στην Κρήτη.", "Πέρσι πάω στην Κρήτη."],
                       why="*Πέρσι* dice cuándo: va el aoristo, *πήγα*."),
@@ -149,7 +149,7 @@ WEEK = {
             },
             {
                 "h": "Είχα γράψει: lo que ya había pasado",
-                "r": "El castellano te lo regala: «cuando llegué, el barco **ya se había ido**». En griego es igual: *Όταν έφτασα, το πλοίο **είχε φύγει***. El pluscuamperfecto se arma con **είχα** (el pasado de *έχω*) y la misma segunda palabra: *είχα γράψει, είχες γράψει, είχε γράψει, είχαμε γράψει, είχατε γράψει, είχαν γράψει*. Sirve para lo que pasó **antes** de otro pasado.",
+                "r": "«Ya se había ido» es ***είχε φύγει***: *όταν έφτασα, το πλοίο **είχε φύγει***. Es lo mismo que *έχω*, con *είχα*, y se usa igual que nuestro «había».",
                 "table": {"head": ["", "φεύγω", "En castellano"], "rows": [
                     ["εγώ", "είχα φύγει", "me había ido"],
                     ["εσύ", "είχες φύγει", "te habías ido"],
@@ -164,8 +164,7 @@ WEEK = {
                     ["Δεν ήρθε στο πάρτι, γιατί *είχε φύγει* για το εξωτερικό.", "No vino a la fiesta porque se había ido al exterior."],
                     ["Ο Νίκος μου είπε ότι *δεν είχε δει* ποτέ τη θάλασσα.", "Nikos me dijo que nunca había visto el mar."],
                 ],
-                "warn": "No uses el perfecto adentro de un relato en pasado: *όταν φτάσαμε, η ταινία έχει αρχίσει* mezcla los tiempos. Si el otro hecho ya es pasado (*φτάσαμε*), va *είχε*. Y *είχα* solo, sin segunda palabra, sigue siendo «tenía»: *είχα δουλειά*.",
-                "tip": "Lo mismo que en castellano: «había» + participio. Si en castellano decís «había hecho», en griego casi siempre va *είχα κάνει*.",
+                "warn": "*Είχα* solo sigue siendo «tenía»: *είχα δουλειά*.",
                 "q": [
                     q("«Cuando llegué, se había ido» es *Όταν έφτασα, …*", "είχε φύγει", ["είχε φύγει", "έχει φύγει", "θα φύγει"],
                       why="Cuando llegaste ya había pasado: *είχε φύγει*; *έχει φύγει* es «se fue», visto desde hoy."),
@@ -175,7 +174,8 @@ WEEK = {
             },
             {
                 "h": "Αφού, μόλις, πριν, μέχρι να en el pasado",
-                "r": "En la semana 22 usaste estas palabras para el futuro. Contando el pasado: *αφού* (después de que) y *μόλις* (apenas) van con el aoristo, como en castellano: *Αφού φάγαμε, βγήκαμε* (después de comer, salimos). Con *αφού* también vale el pluscuamperfecto: *αφού είχαμε φάει*. En cambio *πριν (να)* y *μέχρι να* siguen con el tema de *να*, aunque la historia sea pasada: *Πριν φύγω, έκλεισα τα παράθυρα* (antes de irme, cerré las ventanas); *Περίμενα μέχρι να έρθει* (esperé hasta que vino).",
+                "r": "Al contar algo que pasó, *αφού*, después de que, y *μόλις*, apenas, van con el pasado: ***αφού φάγαμε**, βγήκαμε*, después de comer, salimos.",
+                "p": ["*Πριν* y *μέχρι να* siguen con la forma de *να*, aunque todo sea pasado: *περίμενα **μέχρι να έρθει***, esperé hasta que vino."],
                 "table": {"head": ["Palabra", "En el pasado", "En castellano"], "rows": [
                     ["αφού", "Αφού τελείωσα, έφυγα.", "Después de terminar, me fui."],
                     ["αφού (+ είχα)", "Αφού είχα τελειώσει, έφυγα.", "Después de haber terminado, me fui."],
@@ -189,8 +189,7 @@ WEEK = {
                     ["*Πριν να πάω* στη συνέντευξη, διάβασα για την εταιρεία.", "Antes de ir a la entrevista, leí sobre la empresa."],
                     ["Καθίσαμε στο καφενείο *μέχρι να σταματήσει* η βροχή.", "Nos quedamos en el café hasta que paró la lluvia."],
                 ],
-                "warn": "El castellano dice «hasta que **vino**», en pasado, y tienta *μέχρι να ήρθε*. No va: *μέχρι να έρθει*. Lo mismo con *πριν*: *πριν φύγω*, no *πριν έφυγα*. El tiempo lo marca el otro verbo de la frase (*περίμενα, έκλεισα*).",
-                "tip": "*αφού* tiene otro sentido que ya viste: «ya que». *Αφού δεν ήρθες, πήγα μόνος μου* (como no viniste, fui solo). El contexto los separa.",
+                "warn": "«Hasta que **vino**» tienta con *ήρθε*, y no va.",
                 "q": [
                     q("«Antes de irme, cerré la puerta» empieza con…", "Πριν φύγω", ["Πριν φύγω", "Πριν έφυγα", "Πριν είχα φύγει"],
                       why="Después de *πριν* va siempre el tema de *θα*, aunque hables del pasado: *φύγω*."),
@@ -202,7 +201,8 @@ WEEK = {
             },
             {
                 "h": "El currículum y los plazos: θα έχω τελειώσει",
-                "r": "Para los plazos hay un tiempo más, que alcanza con **reconocer**: *θα έχω* + la misma segunda palabra. *Μέχρι την Παρασκευή θα έχω τελειώσει* es «para el viernes ya voy a haber terminado». Y en el currículum se mezcla todo: el aoristo para lo que tiene fecha (*Το 2015 πήρα το πτυχίο μου*) y el perfecto para la experiencia en general (*Έχω δουλέψει σε δύο χώρες*).",
+                "r": "En un currículum, lo que tiene fecha va en el pasado común, *το 2015 **πήρα** το πτυχίο μου*, y la experiencia, con *έχω*, ***έχω δουλέψει** σε δύο χώρες*.",
+                "p": ["Para un plazo, *θα έχω*: *μέχρι την Παρασκευή **θα έχω τελειώσει***, para el viernes ya habré terminado. Alcanza con reconocerlo."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Σπούδασα στο πανεπιστήμιο της Αθήνας.", "Estudié en la universidad de Atenas."],
                     ["Το 2015 πήρα το πτυχίο μου.", "En 2015 me recibí (saqué el título)."],
@@ -217,8 +217,6 @@ WEEK = {
                     ["Ο *διευθυντής* διάβασε το βιογραφικό μου.", "El gerente leyó mi currículum."],
                     ["Μέχρι τις πέντε *θα έχω φύγει*.", "Para las cinco ya me voy a haber ido."],
                 ],
-                "warn": "*η θέση* es «el puesto» y también «el lugar, el asiento»: *μια θέση στο λεωφορείο*. Y *η εταιρεία* se escribe con αι y ει: «e-te-rí-a».",
-                "tip": "*κυβερνάω* (gobernar) es la palabra que el latín tomó como *gubernare*: de ahí «gobernar», y también «cibernética». *ο ρήτορας* da «retórica»; *ο λόγος*, «lógica» y «diálogo»; *η δόξα*, «ortodoxo» y «paradoja»; *σημαντικός*, «semántica»; y *ο ηγέτης* es pariente de «hegemonía».",
                 "more": ["*θα έχει* + la segunda palabra sirve también para suponer: *Θα έχει φύγει* es «ya se habrá ido»."],
                 "q": [
                     q("¿Qué significa *Μέχρι την Παρασκευή θα έχω τελειώσει*?", "Para el viernes voy a haber terminado.", ["Para el viernes voy a haber terminado.", "El viernes había terminado.", "Hasta el viernes termino todos los días."],

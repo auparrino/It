@@ -31,7 +31,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Γράφεται: el verbo con las terminaciones de -μαι",
-                "r": "Mirá: *Ο Νίκος γράφει το όνομα* (Nikos escribe el nombre) y *Πώς γράφεται το όνομα;* (¿cómo se escribe el nombre?). En la segunda no importa quién escribe: lo que era objeto pasa a ser sujeto y el verbo toma las terminaciones de *-μαι* que ya sabés desde la semana 10. Eso es la **pasiva**. El castellano dice «es escrito» o «se escribe»; el griego no necesita ni «ser» ni «se»: le alcanza la terminación. Y ya la usabas: *λέγομαι Νίκος* es, palabra por palabra, «soy llamado Nikos».",
+                "r": "«¿Cómo **se escribe**?» es *πώς **γράφεται**;* Nuestro «se» es en griego el final de los verbos en *-μαι*: *γράφει*, escribe; *γράφ**εται***, se escribe; *γράφ**ονται***, se escriben.",
+                "p": ["Se llama voz pasiva. Importa lo que se hace, y no quién lo hace."],
                 "table": {"head": ["", "εκλέγω → εκλέγομαι", "En castellano"], "rows": [
                     ["εγώ", "εκλέγομαι", "soy elegido, -a"],
                     ["εσύ", "εκλέγεσαι", "sos elegido, -a"],
@@ -46,8 +47,7 @@ WEEK = {
                     ["Οι βουλευτές *εκλέγονται* κάθε τέσσερα χρόνια.", "Los diputados se eligen cada cuatro años."],
                     ["Αυτό το βιβλίο *διαβάζεται* εύκολα.", "Este libro se lee fácil."],
                 ],
-                "warn": "«¿Cómo se dice?» no es *Πώς λέει;*: eso es «¿cómo dice (él)?». Va *Πώς λέγεται;*, o con el «ellos» de la gente: *Πώς το λένε;*. Y el «se» no se traduce con ningún pronombre: ya está en la terminación *-εται*.",
-                "tip": "*εκλέγω* tiene adentro *λέγω*, «elegir, juntar», la raíz de «léxico» y de «ecléctico», el que elige de acá y de allá.",
+                "warn": "«¿Cómo se dice?» es *πώς **λέγεται**;* *Πώς λέει;* sería «¿cómo dice él?».",
                 "more": ["Con una persona de sujeto, dos verbos de plata cambian de lado: *πληρώνω* es pagar y *πληρώνομαι*, que me paguen, cobrar; *δανείζω* es prestar y *δανείζομαι*, que me presten, pedir prestado: *Δανείζομαι λεφτά από έναν φίλο*."],
                 "q": [
                     q("«Se escribe» es…", "γράφεται", ["γράφεται", "γράφει", "γράφετε"],
@@ -60,7 +60,7 @@ WEEK = {
             },
             {
                 "h": "Πουλιούνται, θεωρείται: las otras dos familias",
-                "r": "Los verbos en -άω hacen la pasiva como *βαριέμαι* (semana 25): *πουλάω* → *πουλιέται* (se vende), *πουλιούνται* (se venden); *συζητάω* → *συζητιέται*. Los en -ώ, como *θεωρώ* → *θεωρείται*: *χρησιμοποιώ* → *χρησιμοποιείται*. En los carteles vas a ver *πωλείται*: es de *πωλώ*, la forma antigua y formal de *πουλάω*. Fijate en el número: si lo que se vende es plural, el verbo también.",
+                "r": "Los de *-άω* hacen como *βαριέμαι*: *πουλ**ιέται***, se vende; *πουλ**ιούνται***, se venden. Los de *-ώ*, como *ασχολούμαι*: *χρησιμοποι**είται***, se usa.",
                 "table": {"head": ["Activo", "Eso (singular)", "Ellos (plural)", "Castellano"], "rows": [
                     ["γράφω", "γράφεται", "γράφονται", "se escribe(n)"],
                     ["πληρώνω", "πληρώνεται", "πληρώνονται", "se paga(n)"],
@@ -77,8 +77,7 @@ WEEK = {
                     ["Το κινητό *χρησιμοποιείται* για όλα.", "El celular se usa para todo."],
                     ["Ο Θαλής *θεωρείται* ο πρώτος φιλόσοφος.", "Tales es considerado el primer filósofo."],
                 ],
-                "warn": "En la calle se oye «se vende departamentos», con el verbo en singular. En griego no: lo vendido es el sujeto y el verbo concuerda, *πουλιούνται εισιτήρια*. Y el sujeto va en nominativo: *πουλιούνται οι εφημερίδες*, no *τις εφημερίδες*.",
-                "tip": "*πωλώ* sobrevive en «monopolio» (*μονοπώλιο*: vender uno solo). Y *χρησιμοποιώ* está hecho de *χρήσιμος* (útil) y *ποιώ* (hacer), el de «poesía»: «hacer útil».",
+                "warn": "Si son varios, el verbo va en plural: ***πουλιούνται** εισιτήρια*. En los carteles vas a leer ***πωλείται***, que es lo mismo, más formal.",
                 "q": [
                     q("«Se venden diarios» es…", "πουλιούνται εφημερίδες", ["πουλιούνται εφημερίδες", "πουλιέται εφημερίδες", "πουλάει εφημερίδες"],
                       why="Los diarios son el sujeto y son varios: *πουλιούνται*."),
@@ -90,7 +89,7 @@ WEEK = {
             },
             {
                 "h": "Από: quién lo hace, y cuándo no hay pasiva",
-                "r": "Si querés decir quién hace la acción, va con **από** + acusativo: *Οι νόμοι ψηφίζονται από τη Βουλή* (las leyes son votadas por el parlamento). En la charla, con el que hace la acción a la vista, el griego prefiere el activo: *Τους νόμους τους ψηφίζει η Βουλή*. Y ojo: no todo «se» del castellano es pasiva. Lo que abre, cierra o funciona solo va en activo: *Το φαρμακείο ανοίγει στις εννιά*. Y el «se» de la gente en general se dice con el «vos» o el «ellos»: *Εδώ τρως καλά* (acá se come bien), *Λένε ότι…* (se dice que…).",
+                "r": "Si decís quién lo hace, va con *από*: *οι νόμοι ψηφίζονται **από** τη Βουλή*, las leyes las vota el Parlamento. Al hablar, en ese caso, es más natural decirlo al derecho.",
                 "table": {"head": ["Castellano", "Griego", "Por qué"], "rows": [
                     ["Las leyes son votadas por el parlamento.", "Οι νόμοι ψηφίζονται από τη Βουλή.", "pasiva + από"],
                     ["La farmacia abre a las nueve.", "Το φαρμακείο ανοίγει στις εννιά.", "activo: abre sola"],
@@ -104,8 +103,7 @@ WEEK = {
                     ["Το κατάστημα *ανοίγει* στις δέκα.", "El negocio abre a las diez."],
                     ["Το τηλέφωνο δεν *λειτουργεί*.", "El teléfono no funciona."],
                 ],
-                "warn": "El «por» del que hace la acción no es *για*: *από τον Νίκο*, *από τη Βουλή*. *για* es «para» o el «por» de un motivo. Y no digas *ανοίγεται* de un negocio: los negocios *ανοίγουν* y *κλείνουν*.",
-                "tip": "*λειτουργώ* viene de *λειτουργία*, de donde sale «liturgia»: en Atenas era un servicio público que pagaban los ricos, como armar un barco de guerra o un coro de teatro.",
+                "warn": "No todo «se» es así. Un negocio abre y cierra solo: *το φαρμακείο **ανοίγει** στις οκτώ*.",
                 "q": [
                     q("«Por el parlamento» (el que hace la acción) es…", "από τη Βουλή", ["από τη Βουλή", "για τη Βουλή", "με τη Βουλή"],
                       why="El que hace la acción va con *από*; *για* es «para» o «sobre»."),
@@ -115,7 +113,7 @@ WEEK = {
             },
             {
                 "h": "Γραφόταν, γράφονταν: el imperfecto pasivo",
-                "r": "El imperfecto de la pasiva es el de los verbos en -μαι de la semana 20 (*ερχόμουν, ερχόταν, έρχονταν*): **-όμουν, -όσουν, -όταν, -όμασταν, -όσασταν, -ονταν**. *γράφεται* (se escribe) → *γραφόταν* (se escribía); *γράφονται* → *γράφονταν*. Los en -ιέμαι hacen *-ιόταν, -ιόνταν* (*πουλιόταν*) y los en -ούμαι, *-ούνταν* (*θεωρούνταν*). Sirve para lo que se hacía seguido o duraba: «se escribían», «se elegían».",
+                "r": "«Se escribía» es *γραφ**όταν***, y «se escribían», *γράφ**ονταν***. Son los finales de *ερχόταν* y *έρχονταν*.",
                 "table": {"head": ["", "εκλέγομαι", "πουλιέμαι", "θεωρούμαι"], "rows": [
                     ["εγώ", "εκλεγόμουν", "πουλιόμουν", "θεωρούμουν"],
                     ["εσύ", "εκλεγόσουν", "πουλιόσουν", "θεωρούσουν"],
@@ -131,8 +129,7 @@ WEEK = {
                     ["Παλιά το ψωμί *πουλιόταν* μόνο στον φούρνο.", "Antes el pan se vendía solo en la panadería."],
                     ["Για πολλούς Αθηναίους ο Σωκράτης *θεωρούνταν* επικίνδυνος.", "Para muchos atenienses Sócrates era considerado peligroso."],
                 ],
-                "warn": "Presente e imperfecto de «ellos» se separan por la última letra: *γράφονται* (se escriben) y *γράφονταν* (se escribían). En «eso» la diferencia se ve más: *γράφεται* / *γραφόταν*, con el acento que se corre a la ό.",
-                "tip": "Como en la semana 20, en los verbos como *γράφω* el acento de «ellos» va atrás: *έρχονταν, γράφονταν, εκλέγονταν*. En las demás personas cae en la ό: *γραφόταν, εκλεγόταν*. En los -ιέμαι y -ούμαι no se corre: *πουλιόνταν, θεωρούνταν*.",
+                "warn": "Una letra separa hoy de ayer: *γράφοντα**ι***, se escriben; *γράφοντα**ν***, se escribían.",
                 "more": ["En la charla vas a oír también *γραφότανε* y, para «ellos», *γραφόντουσαν* o *πουλιούνταν*: son las mismas formas, más coloquiales. Y en los -ούμαι, a veces *θεωρείτο*, más formal."],
                 "q": [
                     q("«Se escribían» es…", "γράφονταν", ["γράφονταν", "γράφονται", "γραφόταν"],
@@ -145,7 +142,7 @@ WEEK = {
             },
             {
                 "h": "Cómo funcionaba: contar una institución",
-                "r": "Para explicar cómo funcionaba algo (una escuela de antes, la Atenas antigua) el castellano usa «se» + imperfecto: «los cargos se sorteaban». El griego, la pasiva en imperfecto: *τα αξιώματα κληρώνονταν*. Lo que pasó **una vez** («fue elegido en 443») es otra forma, el aoristo pasivo, que llega la semana que viene; por ahora, con *κάθε χρόνο, παλιά, τότε, συνήθως*, imperfecto. Un detalle: *κάνω* casi no tiene pasiva; «se hace» es *γίνεται*, y «se hacía», *γινόταν*.",
+                "r": "Para explicar cómo era algo antes, nuestro «se sorteaban» o «se votaba»: *τα αξιώματα **κληρώνονταν***, los cargos se sorteaban. Va con *παλιά*, *τότε* o *κάθε χρόνο*.",
                 "table": {"head": ["Activo", "Presente (eso)", "Imperfecto (eso)", "Imperfecto (ellos)"], "rows": [
                     ["εκλέγω", "εκλέγεται", "εκλεγόταν", "εκλέγονταν"],
                     ["κληρώνω", "κληρώνεται", "κληρωνόταν", "κληρώνονταν"],
@@ -163,8 +160,7 @@ WEEK = {
                     ["Πώς *γινόταν* η κλήρωση;", "¿Cómo se hacía el sorteo?"],
                     ["Τότε το σπίτι *χρησιμοποιούνταν* για σχολείο.", "En esa época la casa se usaba como escuela."],
                 ],
-                "warn": "No uses *κάνεται*: no se dice. «Se hace» es *γίνεται*. Y si en castellano decís «fue elegido» de una sola vez, todavía no tenés la forma: esperá a la semana 29.",
-                "tip": "*κληρώνω* sale de *κλήρος*, «la suerte, la parte que te toca»: de ahí «clero», el que es «la parte de Dios». Y *η Βουλή* es la misma palabra para el consejo de los quinientos de Atenas y para el parlamento griego de hoy.",
+                "warn": "«Se hace» es ***γίνεται***. *Κάνεται* no existe.",
                 "q": [
                     q("«Los magistrados se sorteaban» es *Οι άρχοντες…*", "κληρώνονταν", ["κληρώνονταν", "κληρώνονται", "κλήρωναν"],
                       why="A ellos los sorteaban, y era costumbre: *-ονταν*."),
@@ -174,7 +170,7 @@ WEEK = {
             },
             {
                 "h": "Απαγορεύεται το κάπνισμα: los carteles",
-                "r": "*απαγορεύεται* (está prohibido) y *επιτρέπεται* (está permitido) son pasivas de *απαγορεύω* y *επιτρέπω*. Llevan una de dos cosas: un sustantivo, que es el sujeto y va en **nominativo** (*απαγορεύεται η είσοδος*), o *να* + verbo (*απαγορεύεται να παρκάρετε*). Si lo prohibido es plural, el verbo también: *απαγορεύονται τα ποδήλατα*. Los carteles de alquiler y venta usan la misma pasiva: *ενοικιάζεται, ενοικιάζονται δωμάτια, πωλείται*.",
+                "r": "***Απαγορεύεται***, prohibido, y ***επιτρέπεται***, permitido. Detrás va una cosa, *απαγορεύεται **η είσοδος***, o *να* con un verbo, *απαγορεύεται **να** παρκάρετε*.",
                 "table": {"head": ["Cartel", "Castellano"], "rows": [
                     ["Απαγορεύεται το κάπνισμα", "Prohibido fumar"],
                     ["Απαγορεύεται η είσοδος", "Prohibida la entrada"],
@@ -192,8 +188,8 @@ WEEK = {
                     ["*Ενοικιάζονται* δωμάτια με θέα στη θάλασσα.", "Se alquilan habitaciones con vista al mar."],
                     ["*Επιτρέπεται* να μπω;", "¿Se puede pasar?"],
                 ],
-                "warn": "El error típico es poner lo prohibido en acusativo, como un objeto: *απαγορεύεται την είσοδο*. Es el sujeto: *απαγορεύεται η είσοδος*. Y *η είσοδος*, *η έξοδος* son femeninos aunque terminen en -ος: el castellano ayuda, «la entrada», «la salida».",
-                "tip": "*έξοδος* es literalmente «el Éxodo», la salida. Las dos están hechas de *οδός* (camino), como «método» (*μέθοδος*) y «período» (*περίοδος*), que también son femeninos en griego.",
+                "warn": "Lo prohibido es lo que manda, así que va con *η* y no con *την*. Y si son varios, *απαγορεύ**ονται** τα ποδήλατα*.",
+                "tip": "*Η είσοδος*, la entrada, y *η έξοδος*, la salida, son femeninas aunque terminen en *-ος*.",
                 "q": [
                     q("«Prohibida la entrada» es…", "Απαγορεύεται η είσοδος", ["Απαγορεύεται η είσοδος", "Απαγορεύεται την είσοδο", "Απαγορεύει η είσοδος"],
                       why="Lo prohibido es el sujeto: nominativo, *η είσοδος*."),
@@ -205,7 +201,7 @@ WEEK = {
             },
             {
                 "h": "Φαίνεται, πρόκειται, αξίζει: los impersonales",
-                "r": "Hay verbos que se usan casi solo en tercera persona del singular, como el «parece», «hace falta» o «vale la pena» del castellano. No cambian aunque hables de vos o de nosotros: la persona va en el verbo que sigue. Van con *ότι* (lo que se sabe o se ve) o con *να* (lo que hay que hacer o puede pasar).",
+                "r": "Algunos verbos no cambian nunca, hables de quien hables: *φαίνεται ότι*, parece que; *αξίζει να*, vale la pena; *πρόκειται να*, va a. Quién lo hace se ve en el verbo que sigue: *πρόκειται να **φύγουμε***, vamos a irnos.",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["φαίνεται ότι…", "parece que…", "Φαίνεται ότι θα βρέξει."],
                     ["πρόκειται να…", "va a… (está previsto)", "Το μουσείο πρόκειται να κλείσει."],
@@ -223,8 +219,7 @@ WEEK = {
                     ["*Αξίζει να* πας στο μουσείο.", "Vale la pena que vayas al museo."],
                     ["*Μπορεί να* βρέξει αύριο.", "Puede que llueva mañana."],
                 ],
-                "warn": "*μπορεί να* no cambia y es «puede que»: *Μπορεί να έρθω* es «puede que venga»; *Μπορώ να έρθω* es «puedo venir», soy capaz. Lo mismo *πρόκειται*: *πρόκειται να φύγουμε*, nunca con la terminación de «nosotros».",
-                "tip": "*αξίζει* es de la familia de *αξίωμα* (el cargo, lo que tiene valor), de «axioma» y de «axiología». Lo que *αξίζει* es lo que «tiene peso».",
+                "warn": "***Μπορεί** να έρθω* es «puede que vaya». ***Μπορώ** να έρθω*, «puedo ir».",
                 "more": ["En pasado: *φαινόταν, χρειαζόταν, απαγορευόταν, επιτρεπόταν, άξιζε, αρκούσε* y, con aumento adelante, *επρόκειτο*."],
                 "q": [
                     q("«Puede que llegue tarde» es…", "Μπορεί να αργήσω.", ["Μπορεί να αργήσω.", "Μπορώ να αργήσω.", "Πρέπει να αργήσω."],
@@ -237,7 +232,7 @@ WEEK = {
             },
             {
              "h": "Μένω, μου πάει, κανονίζω: los tres «quedar»",
-             "r": "Quedarse en un lugar es **μένω**, el mismo de «vivir»: *Έμεινα στο σπίτι.* La ropa que te queda lindo te **πάει**: *Σου πάει το μπλε!* Y quedar con alguien es **κανονίζω**, arreglar: *Κανονίσαμε να βρεθούμε στις οκτώ.*",
+             "r": "Quedarse en un lugar es *μένω*: ***έμεινα** στο σπίτι*. Que la ropa te quede linda, *μου πάει*: ***σου πάει** το μπλε!* Quedar con alguien, *κανονίζω*: ***κανονίσαμε** να βρεθούμε στις οκτώ*.",
              "table": {
               "head": [
                "Griego",
@@ -290,8 +285,7 @@ WEEK = {
                "Quedamos en encontrarnos el sábado."
               ]
              ],
-             "warn": "«Me quedé» no lleva «me»: *έμεινα*, y nada más. Y «me queda lindo» es el verbo de «ir», en singular: *μου πάει*, «me va», como cuando decimos «no me va».",
-             "tip": "*μένω* es quedarse, y por eso también es vivir: uno vive donde se queda.",
+             "warn": "«**Me** quedé» va sin «me»: *έμεινα*.",
              "q": [
               {
                "prompt": "«Ese vestido te queda lindo» es…",

@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Θα ήθελα: el «quisiera» griego",
-                "r": "Compará *Θέλω έναν καφέ* (quiero un café) con *Θα ήθελα έναν καφέ* (quisiera un café). La segunda es **θα + imperfecto**, el condicional que viste en la semana 31, ahora sin *αν*: el pedido queda «en el aire» y por eso suena amable. Es lo que hace el castellano con «querría» o «quisiera». Fijate en el aumento: *ήθελα* lo lleva, pero *θέλαμε, θέλατε* no, porque ya tienen tres sílabas.",
+                "r": "*Θέλω έναν καφέ* es «quiero un café». ***Θα ήθελα** έναν καφέ*, «quisiera». Es la forma de la semana 31, y suena amable por lo mismo que en castellano.",
                 "table": {"head": ["", "θα + ήθελα", "En castellano"], "rows": [
                     ["εγώ", "θα ήθελα", "quisiera, querría"],
                     ["εσύ", "θα ήθελες", "querrías"],
@@ -44,8 +44,8 @@ WEEK = {
                     ["*Θα θέλαμε* δύο εισιτήρια για το πλοίο.", "Querríamos dos pasajes para el barco."],
                     ["*Θα ήθελα* να σας ρωτήσω κάτι.", "Quisiera preguntarle algo."],
                 ],
-                "warn": "No lo cambies por *θα θέλω*: eso es futuro, «voy a querer». Y *ήθελα* solo, sin *θα*, es «quería»: en la calle también se oye para pedir (*ήθελα να σας ρωτήσω…*), pero lo más cortés y lo más seguro es *θα ήθελα*.",
-                "tip": "Ya lo decías desde la semana 9 como fórmula. Ahora sabés de dónde sale: *θα* + *ήθελα*, el imperfecto de *θέλω*.",
+                "warn": "*Θα **θέλω*** es otra cosa, «voy a querer».",
+                "tip": "Entre varios pierde la *ή-*: *θα **θέλαμε***.",
                 "q": [
                     q("¿Cómo se dice «quisiera»?", "θα ήθελα", ["θα ήθελα", "θα θέλω", "ήθελα"],
                       why="*θα* con imperfecto es «quisiera»; *θα θέλω* es «voy a querer»."),
@@ -57,7 +57,8 @@ WEEK = {
             },
             {
                 "h": "Θα μπορούσατε να…; Pedir sin mandar",
-                "r": "Para pedirle algo a alguien, el griego usa la misma receta: *Μπορείτε να…;* (¿puede…?) → *Θα μπορούσατε να…;* (¿podría…?). Los verbos en -ώ hacen el imperfecto en *-ούσα*, como *μπορούσα*: *ενοχλώ* → *θα σας ενοχλούσε;* (¿le molestaría?), *παρακαλώ* → *θα σας παρακαλούσα να…* (le rogaría que…). Después de *αν* va el imperfecto, como en la semana 31: *αν άνοιγα*.",
+                "r": "Para pedir algo de usted, ***θα μπορούσατε να** κλείσετε την πόρτα;*, ¿podría cerrar la puerta? Todavía más cortés, ***θα σας παρακαλούσα να**…*, le rogaría que.",
+                "p": ["Y para preguntar si molesta, ***θα σας ενοχλούσε αν**…;*, ¿le molestaría si…?"],
                 "table": {"head": ["Directo", "Con cortesía", "En castellano"], "rows": [
                     ["Μπορείτε να…;", "Θα μπορούσατε να…;", "¿podría…?"],
                     ["Σας ενοχλεί αν…;", "Θα σας ενοχλούσε αν…;", "¿le molestaría si…?"],
@@ -71,8 +72,7 @@ WEEK = {
                     ["*Θα ήταν* καλύτερα να έρθετε το πρωί.", "Sería mejor que viniera a la mañana."],
                     ["*Θα μπορούσες* να με βοηθήσεις λίγο;", "¿Podrías ayudarme un poco?"],
                 ],
-                "warn": "Después de *να* va el subjuntivo de siempre, no otro imperfecto: *θα μπορούσατε να κλείσετε*, no *να κλείνατε*. El castellano pone el condicional solo en el primer verbo («¿podría cerrar?»), y el griego también: lo único que cambia es *μπορείτε* → *θα μπορούσατε*.",
-                "tip": "*ενοχλώ* (molestar) viene de *όχλος*, «la multitud», de donde sale «oclocracia»: el gobierno de la muchedumbre. Lo que molesta es lo que te «amontona».",
+                "warn": "Cambia solo el primer verbo. Detrás de *να* va lo de siempre: *να **κλείσετε***.",
                 "q": [
                     q("¿Cómo se dice «¿podría…?»?", "Θα μπορούσατε να…;", ["Θα μπορούσατε να…;", "Θα μπορέσετε να…;", "Μπορούσατε να…;"],
                       why="Lo que hace amable el pedido es *θα* + imperfecto. *Θα μπορέσετε* es «¿va a poder?»."),
@@ -84,7 +84,8 @@ WEEK = {
             },
             {
                 "h": "El usted es εσείς",
-                "r": "Acá el castellano engaña. Nuestro «usted» va con el verbo en tercera persona (¿usted quiere?); el griego trata de usted con la **segunda del plural**: *εσείς*, *θέλετε*, *σας*. A un señor solo: *Κύριε Νίκο, θέλετε έναν καφέ;* La tercera persona (*θέλει*) habla de otro, nunca de vos. Lo que sí queda en singular es el **adjetivo**: si le hablás a una sola persona, el adjetivo va en su género y en singular, aunque el verbo esté en plural.",
+                "r": "Nuestro «usted» va con el verbo de «él». El griego usa el de «ustedes», aunque hables con uno solo: *κύριε Νίκο, **θέλετε** έναν καφέ;*",
+                "p": ["El adjetivo, en cambio, queda en singular: *είστε κουρασμέν**η**;*, a una señora."],
                 "table": {"head": ["De vos", "De usted", "En castellano"], "rows": [
                     ["Θέλεις;", "Θέλετε;", "¿querés? / ¿quiere?"],
                     ["Τι κάνεις;", "Τι κάνετε;", "¿cómo andás? / ¿cómo está?"],
@@ -99,8 +100,8 @@ WEEK = {
                     ["*Με συγχωρείτε*, πού είναι ο σταθμός;", "Disculpe, ¿dónde está la estación?"],
                     ["Πώς μπορώ να *σας* εξυπηρετήσω;", "¿En qué puedo atenderlo?"],
                 ],
-                "warn": "El error típico del hispanohablante: *Κύριε, θέλει καφέ;* Eso es «¿(él) quiere café?». Con usted, siempre la segunda del plural: *θέλετε*. Y no pongas el adjetivo en plural por arrastre: a una señora, *είστε κουρασμένη;*, no *κουρασμένες*.",
-                "tip": "*κύριος* hace *κύριε* cuando llamás a alguien, y los apellidos en -ος también: *κύριε Παπαδόπουλε*. Los femeninos no cambian: *κυρία Παπαδοπούλου*.",
+                "warn": "*Κύριε, **θέλει** καφέ;* pregunta si otro quiere café.",
+                "tip": "Para llamar a un señor, la *-ς* se vuelve *-ε*: *κύρι**ε** Παπαδόπουλ**ε***.",
                 "more": ["*συγχωρώ* es «perdonar»: *με συγχωρείτε* (disculpe) es la fórmula de usted; a un amigo, *συγγνώμη* o *με συγχωρείς*."],
                 "q": [
                     q("¿Cómo le preguntás a un señor «¿quiere un café?»?", "Θέλετε έναν καφέ;", ["Θέλετε έναν καφέ;", "Θέλει έναν καφέ;", "Θέλεις έναν καφέ;"],
@@ -113,7 +114,7 @@ WEEK = {
             },
             {
                 "h": "Θα είναι, θα ήταν: suponer",
-                "r": "El castellano tiene un truco que el griego comparte: el futuro y el condicional sirven para **suponer**. «No contesta: estará en la oficina» es *Δεν απαντάει: θα είναι στο γραφείο*. «Cuando se fue, serían las diez» es *Όταν έφυγε, θα ήταν δέκα η ώρα*. *θα* + presente supone sobre ahora; *θα* + imperfecto, sobre antes.",
+                "r": "Nuestro «estará en la oficina», cuando no sabés, se dice igual: ***θα είναι** στο γραφείο*. Y «serían las diez», ***θα ήταν** δέκα η ώρα*.",
                 "table": {"head": ["Suposición", "Sobre…", "En castellano"], "rows": [
                     ["θα είναι στο σπίτι", "ahora", "estará en casa"],
                     ["θα έχει πολλή δουλειά", "ahora", "tendrá mucho trabajo"],
@@ -126,8 +127,7 @@ WEEK = {
                     ["Όταν τον είδα, *θα ήταν* περίπου πενήντα χρονών.", "Cuando lo vi, tendría unos cincuenta años."],
                     ["Δεν μίλησε όλο το βράδυ. *Θα ήταν* στενοχωρημένη.", "No habló en toda la noche. Estaría mal."],
                 ],
-                "warn": "Sin contexto, *θα είναι εκεί* puede ser «va a estar ahí» (futuro) o «estará ahí» (supongo): lo decide la situación, igual que en castellano. «Debe de estar» también se dice *πρέπει να είναι*; el «estará» castellano es *θα είναι*.",
-                "tip": "Si en castellano podés decir «estará» o «serían» pensando «supongo», en griego va *θα*: el mismo molde en las dos lenguas.",
+                "warn": "*Θα είναι εκεί* también es «va a estar ahí». Lo aclara la situación.",
                 "more": ["Para algo ya hecho también vas a oír *θα έχει φύγει* (ya se habrá ido), con el futuro perfecto de la semana 27."],
                 "q": [
                     q("«Estará en casa» (supongo) es…", "θα είναι στο σπίτι", ["θα είναι στο σπίτι", "ήταν στο σπίτι", "είναι στο σπίτι"],
@@ -138,7 +138,7 @@ WEEK = {
             },
             {
                 "h": "Μακάρι: ojalá",
-                "r": "*μακάρι* es «ojalá», y como «ojalá» pide el verbo que sigue con *να*. El tiempo del verbo dice cuánto esperás: **subjuntivo** si puede pasar (*μακάρι να έρθει*, ojalá venga), **imperfecto** si hoy no es así (*μακάρι να ήμουν στην Κρήτη*, ojalá estuviera en Creta) y **pluscuamperfecto** si ya no tiene arreglo (*μακάρι να το είχα μάθει*, ojalá lo hubiera sabido). Solo, como respuesta, *Μακάρι!* es «¡ojalá!».",
+                "r": "*Μακάρι να* es «ojalá». Si puede pasar, ***μακάρι να έρθει***, ojalá venga. Si hoy no es así, ***μακάρι να ήμουν** στην Κρήτη*, ojalá estuviera. Si ya no fue, ***μακάρι να το είχα μάθει***, ojalá lo hubiera sabido.",
                 "table": {"head": ["Μακάρι να…", "Qué deseo", "En castellano"], "rows": [
                     ["μακάρι να έρθει", "que puede cumplirse", "ojalá venga"],
                     ["μακάρι να βρέξει", "que puede cumplirse", "ojalá llueva"],
@@ -152,8 +152,7 @@ WEEK = {
                     ["*Μακάρι να* το είχα μάθει πριν.", "Ojalá lo hubiera sabido antes."],
                     ["Θα κερδίσουμε; – *Μακάρι!*", "¿Vamos a ganar? – ¡Ojalá!"],
                 ],
-                "warn": "Después de *μακάρι* no va *θα*: *μακάρι να έρθει*, no *μακάρι θα έρθει*. Y para el pasado vas a oír también el imperfecto solo (*μακάρι να το ήξερα*): en la calle se usa para los dos, pero el pluscuamperfecto es el que no deja dudas.",
-                "tip": "*μακάρι* viene de *μακάριος*, «feliz, bienaventurado»: de ahí el nombre Macario. Y «ojalá» viene del árabe «si Dios quiere»: las dos lenguas desean mirando al cielo.",
+                "warn": "Va siempre con *να*, nunca con *θα*.",
                 "q": [
                     q("«Ojalá venga» es…", "μακάρι να έρθει", ["μακάρι να έρθει", "μακάρι θα έρθει", "ας έρθει"],
                       why="*μακάρι* va siempre con *να*; *ας έρθει* es «que venga»."),
@@ -165,7 +164,7 @@ WEEK = {
             },
             {
                 "h": "Ας: vayamos, que espere",
-                "r": "*ας* + subjuntivo sirve para dos cosas que el castellano dice con el subjuntivo solo. Con **nosotros**, propone: *ας πάμε* (vayamos), *ας το αφήσουμε* (dejémoslo). Con **él, ella, ellos**, deja hacer o acepta: *ας περιμένει* (que espere), *ας έρθει* (que venga, si quiere). La negación es *ας μην*: *ας μην το πούμε* (no lo digamos).",
+                "r": "*Ας* con «nosotros» propone: ***ας πάμε***, vayamos. Con otro, deja hacer: ***ας περιμένει***, que espere. Para decir que no, ***ας μην** το πούμε*, no lo digamos.",
                 "table": {"head": ["Con ας", "En castellano", "Para qué"], "rows": [
                     ["ας πάμε", "vayamos", "proponer"],
                     ["ας το αφήσουμε για αύριο", "dejémoslo para mañana", "proponer"],
@@ -181,8 +180,8 @@ WEEK = {
                     ["*Ας μην* μιλήσουμε τώρα για τη δουλειά.", "No hablemos ahora del trabajo."],
                     ["*Ας* ελπίσουμε ότι θα έχει καλό καιρό.", "Esperemos que haga buen tiempo."],
                 ],
-                "warn": "*ας* no es «ojalá»: *ας έρθει* es «que venga» (por mí, está bien); «ojalá venga» es *μακάρι να έρθει*. Y con *ας* no va *να*: *ας πάμε*, no *ας να πάμε*.",
-                "tip": "*Ας ελπίσουμε* (esperemos) cierra muy bien un mail: es cortés y no promete nada.",
+                "warn": "Va sin *να*: *ας πάμε*. Y no es «ojalá».",
+                "tip": "*Ας ελπίσουμε*, esperemos, cierra bien un mail.",
                 "q": [
                     q("«Vayamos» es…", "ας πάμε", ["ας πάμε", "μακάρι να πάμε", "πήγαμε"],
                       why="*Ας* + la forma de *να*: *ας πάμε*. *Μακάρι* es «ojalá», y *πήγαμε*, «fuimos»."),
@@ -194,7 +193,7 @@ WEEK = {
             },
             {
                 "h": "Pedir y quejarse sin pelear",
-                "r": "En un mail formal se usa todo lo de esta semana. Para pedir: *Θα ήθελα…*, *Θα μπορούσατε να…;*, *Θα σας παρακαλούσα να…*. Para quejarse sin pelear, se informa en lugar de acusar: *Θα ήθελα να σας ενημερώσω ότι…* (quisiera informarle que…). Y para disculparse: *Ζητώ συγγνώμη για…*",
+                "r": "Para quejarte sin acusar, informá: ***θα ήθελα να σας ενημερώσω ότι**…*, quisiera informarle que. Para disculparte, ***ζητώ συγγνώμη για**…*",
                 "table": {"head": ["Para…", "Griego", "En castellano"], "rows": [
                     ["pedir", "Θα ήθελα να κάνω μια κράτηση.", "Quisiera hacer una reserva."],
                     ["pedir", "Θα μπορούσατε να ακυρώσετε την κράτηση;", "¿Podría cancelar la reserva?"],
@@ -209,8 +208,7 @@ WEEK = {
                     ["Ο *πελάτης* ζήτησε την *ακύρωση* της κράτησης.", "El cliente pidió la cancelación de la reserva."],
                     ["Η υπάλληλος ήταν πολύ *ευγενική*.", "La empleada fue muy amable."],
                 ],
-                "warn": "«Pedir» es *ζητάω*: sirve para pedir algo (*ζήτησα τον λογαριασμό*) y para pedir disculpas (*ζητώ συγγνώμη*). «Preguntar» es otro verbo, *ρωτάω*: no los mezcles. Y *παρακαλώ* es rogar, más formal.",
-                "tip": "*ευγενικός* (amable) viene de *ευ* (bien) + *γένος* (linaje): el «bien nacido», como el nombre Eugenio.",
+                "warn": "*Ζητάω* es pedir algo, y *ρωτάω*, preguntar.",
                 "q": [
                     q("¿Cómo te quejás sin pelear?", "Θα ήθελα να σας ενημερώσω ότι…", ["Θα ήθελα να σας ενημερώσω ότι…", "Ντροπή σας!", "Δεν μου αρέσει τίποτα."],
                       why="*Θα ήθελα να σας ενημερώσω* dice lo mismo sin atacar. *Ντροπή σας* es «¡qué vergüenza!»."),
@@ -220,7 +218,7 @@ WEEK = {
             },
             {
                 "h": "Cómo se arma un mail formal",
-                "r": "Un mail formal tiene cinco piezas. Arriba, el **θέμα** (el asunto). Después el saludo, con *αγαπητός* (querido, estimado) en la forma de quien lo recibe: *Αγαπητέ κύριε…*, *Αγαπητή κυρία…*. El cuerpo, de usted. Si mandás algo, va en el **συνημμένο** (el adjunto): *Σας επισυνάπτω…*. Y el cierre: *Με εκτίμηση* (atentamente) o, si hay confianza, *Φιλικά* (saludos cordiales).",
+                "r": "Primero el tema, *θέμα*. Después el saludo, ***Αγαπητέ** κύριε* o ***Αγαπητή** κυρία*. En el cuerpo, de usted. Si mandás algo, ***σας επισυνάπτω**…*, le adjunto. Y para cerrar, ***Με εκτίμηση***, atentamente.",
                 "table": {"head": ["Pieza", "Griego", "En castellano"], "rows": [
                     ["el asunto", "Θέμα: Ακύρωση κράτησης", "Asunto: cancelación de reserva"],
                     ["el saludo (a un señor)", "Αγαπητέ κύριε Παπαδόπουλε,", "Estimado señor Papadópulos:"],
@@ -237,8 +235,7 @@ WEEK = {
                     ["Ο *παραλήπτης* δεν απάντησε ακόμα.", "El destinatario todavía no contestó."],
                     ["*Με εκτίμηση*, Μαρία Παπαδοπούλου", "Atentamente, María Papadopulu"],
                 ],
-                "warn": "El saludo concuerda con quien recibe: *Αγαπητέ* a un señor, *Αγαπητή* a una señora, *Αγαπητοί* a varios. Y no termines un mail formal con *Γεια σου* ni con *Τα λέμε*: eso es de amigos.",
-                "tip": "*η εκτίμηση* es «la estima»: *με εκτίμηση* es, palabra por palabra, «con estima». Y *επισυνάπτω* tiene adentro *συν* (con), como «sintaxis» y «síntesis»: lo que va «junto».",
+                "warn": "*Γεια σου* y *Τα λέμε* son de amigos.",
                 "more": [
                     "Las palabras de la lectura de Aristóteles también te suenan: *η φύση* (física), *η πολιτική* (política), *η φιλία* (bibliófilo, filosofía), *ο σκοπός* (telescopio: para «mirar» lejos; el *σκοπός* es adonde mirás), *κοινός* (cenobio: vida en común).",
                     "*η διεύθυνση* es la dirección de una casa y también la de un mail: *η ηλεκτρονική διεύθυνση*. Y es además «la dirección» de una empresa.",
@@ -254,7 +251,7 @@ WEEK = {
             },
             {
              "h": "Ζητάω, παραγγέλνω, παρακαλάω: los tres «pedir»",
-             "r": "«Pedir» en general es **ζητάω**, y la cosa va directo en acusativo: *Ζήτησα βοήθεια.* Si pedís que alguien haga algo, sigue **να**: *Του ζήτησα να έρθει.* En el bar o en un negocio, **παραγγέλνω**: *Παραγγείλαμε δύο καφέδες.* Y **παρακαλάω** es rogar, pedir de rodillas.",
+             "r": "Pedir algo es *ζητάω*: ***ζήτησα** βοήθεια*. En un bar, *παραγγέλνω*: ***παραγγείλαμε** δύο καφέδες*. Rogar, *παρακαλάω*. Que alguien haga algo va con *να*: *του **ζήτησα να** έρθει*.",
              "table": {
               "head": [
                "Griego",
@@ -298,8 +295,7 @@ WEEK = {
                "Pedimos pescado y ensalada."
               ]
              ],
-             "warn": "Al que le pedís va con **από**: *Ζήτησα λεφτά από τον πατέρα μου* es «le pedí plata **a** mi papá». Y si querés saber algo, no pedís, preguntás: *ρωτάω*.",
-             "tip": "*παρακαλώ*, «por favor», es este mismo *παρακαλάω*: estás diciendo «te ruego».",
+             "warn": "Pedirle plata **a** alguien es con *από*: *ζήτησα λεφτά **από** τον πατέρα μου*.",
              "q": [
               {
                "prompt": "En la taberna: «¿Ya quieren pedir?» es…",

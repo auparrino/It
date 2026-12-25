@@ -35,7 +35,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "während y wohingegen: contraste con verbo al final",
-                "r": "Ya conocés *während* como preposición con genitivo (*während des Spiels*) y como conector temporal (*während ich koche*). También sirve para **contraponer** dos hechos, como nuestro «mientras que». *wohingegen* significa lo mismo, pero **solo** es contraste y suena más formal. Los dos son **subordinantes**: el verbo conjugado va al **final**.",
+                "r": "*Während* también es «mientras que», para comparar dos cosas: ***während** er **spart**, gibt sie viel aus*, mientras que él ahorra, ella gasta mucho. El verbo va al final.",
+                "p": ["*Wohingegen* es lo mismo, más formal, y va casi siempre en la segunda parte: *er spricht gern, **wohingegen** sie lieber **zuhört***."],
                 "table": {"head": ["Conector", "Tipo", "Ejemplo"], "rows": [
                     ["während", "subordinante: verbo al final", "…, während die Löhne kaum steigen."],
                     ["wohingegen", "subordinante: verbo al final (solo contraste, formal)", "…, wohingegen die Löhne kaum steigen."],
@@ -47,8 +48,6 @@ WEEK = {
                     ["*Während* Stadtbewohner kaum ein Auto *brauchen*, *sind* Menschen auf dem Land darauf angewiesen.", "Mientras que en la ciudad casi no hace falta auto, en el campo la gente depende de él."],
                     ["Die Älteren lesen Zeitung, *wohingegen* sich die Jüngeren in sozialen Medien *informieren*.", "Los mayores leen el diario, mientras que los jóvenes se informan en las redes."],
                 ],
-                "warn": "*während* puede ser temporal o de contraste, y el contexto decide. Si no querés dejar dudas, usá *wohingegen*. Y si la subordinada va primero, la principal **arranca con el verbo**: *Während A teuer ist, ist B billig*.",
-                "tip": "*wohingegen* casi siempre va **después** de la principal; *während* puede ir antes o después.",
                 "q": [
                     q("Completá: *Er spricht gern, ___ sie lieber zuhört.*", "wohingegen", ["wohingegen", "hingegen", "außerdem"],
                       why="El verbo, *zuhört*, está al final: hace falta *wohingegen*. *hingegen* lo dejaría segundo."),
@@ -58,15 +57,14 @@ WEEK = {
             },
             {
                 "h": "hingegen, dagegen, im Gegensatz dazu",
-                "r": "*hingegen* y *dagegen* («en cambio») no subordinan: son **adverbios**. Pueden ir en la **posición 1** (y el verbo sigue segundo), en el **campo medio**, o justo **después del sujeto** que contrastás, que es la opción más elegante. *im Gegensatz dazu* («en contraste con eso») funciona igual, pero va en posición 1 o en el medio.",
+                "r": "Son «en cambio». Lo más natural es ponerlas detrás de la persona o la cosa que comparás: *ich **hingegen** sehe das anders*, yo, en cambio, lo veo distinto.",
                 "ex": [
                     ["Die Befürworter sind optimistisch. Die Gegner *hingegen* warnen vor hohen Kosten.", "Los partidarios son optimistas. Los opositores, en cambio, advierten sobre costos altos."],
                     ["*Hingegen* warnen die Gegner vor hohen Kosten.", "En cambio, los opositores advierten sobre costos altos."],
                     ["Die Gegner warnen *dagegen* vor hohen Kosten.", "Los opositores, en cambio, advierten sobre costos altos."],
                     ["Im Norden regnet es viel. *Im Gegensatz dazu* ist der Süden sehr trocken.", "En el norte llueve mucho. En contraste, el sur es muy seco."],
                 ],
-                "warn": "En castellano «en cambio» va casi en cualquier lugar, entre comas. En alemán, si *hingegen* va al principio, **ocupa la posición 1**: *Hingegen warnen die Gegner*, nunca *Hingegen die Gegner warnen*.",
-                "tip": "El patrón *sujeto + hingegen + verbo* (*Ich hingegen sehe das anders*) es el más usado en textos de opinión: subraya justo lo que contrastás.",
+                "warn": "Si van primero, enseguida va el verbo: ***hingegen warnen** die Gegner davor*.",
                 "q": [
                     q("¿Qué oración es correcta?", "Die Gegner hingegen warnen davor.", ["Die Gegner hingegen warnen davor.", "Hingegen die Gegner warnen davor.", "Die Gegner hingegen davor warnen."],
                       why="*hingegen* puede ir pegado al sujeto, sin contar: el verbo sigue segundo. Si abre él, viene el verbo."),
@@ -76,13 +74,12 @@ WEEK = {
             },
             {
                 "h": "Einerseits …, andererseits …",
-                "r": "Para presentar **las dos caras** de un tema: *einerseits* («por un lado») y *andererseits* («por el otro»). Son adverbios: si encabezan la oración, el verbo va **segundo**; también pueden ir en el campo medio. *andererseits* solo sirve para traer la mirada contraria: *Andererseits muss man bedenken, dass…*",
+                "r": "«Por un lado, por el otro»: ***einerseits ist** die Wohnung schön, **andererseits ist** sie laut*. Las dos traen el verbo enseguida.",
                 "ex": [
                     ["*Einerseits* ist das Auto bequem, *andererseits* verschmutzt es die Luft.", "Por un lado el auto es cómodo; por el otro, contamina el aire."],
                     ["Ich möchte *einerseits* Geld sparen, *andererseits* aber auch reisen.", "Por un lado quiero ahorrar plata, pero por el otro también viajar."],
                     ["Das Homeoffice spart Zeit. *Andererseits* fehlt vielen der Kontakt zu den Kollegen.", "El home office ahorra tiempo. Por otra parte, a muchos les falta el contacto con los compañeros."],
                 ],
-                "warn": "Después de *einerseits* en posición 1 viene el verbo, no el sujeto: *Einerseits ist das Auto bequem*, no *Einerseits das Auto ist bequem*.",
                 "more": ["En la redacción argumentativa alemana (*die Erörterung*) es clásico el esquema pro – contra – opinión propia: *Einerseits spricht für …, dass … Andererseits darf man nicht vergessen, dass … Insgesamt bin ich der Meinung, dass …*"],
                 "q": [
                     q("Completá: *Einerseits ist die Wohnung schön, ___ ist sie sehr laut.*", "andererseits", ["andererseits", "außerdem", "deshalb"],
@@ -93,15 +90,15 @@ WEEK = {
             },
             {
                 "h": "allerdings y jedoch: matizar",
-                "r": "*allerdings* introduce una **restricción**: concedés algo y le ponés un pero. Es como nuestro «eso sí» o «aunque». Es adverbio: posición 1 (con el verbo detrás) o campo medio. *jedoch* («sin embargo») es igual de formal y puede funcionar como adverbio o, como *aber*, ir delante de la oración sin cambiar el orden.",
+                "r": "*Allerdings* es nuestro «eso sí»: *das Hotel ist schön, **allerdings liegt** es weit vom Zentrum*. *Jedoch* es «sin embargo».",
+                "p": ["Con *allerdings* va el verbo enseguida. Con *jedoch* podés elegir, porque también se deja usar como *aber*, que no mueve nada."],
                 "ex": [
                     ["Das Angebot ist günstig, *allerdings* ist die Qualität schlecht.", "La oferta es barata; eso sí, la calidad es mala."],
                     ["Die Idee ist gut. Sie ist *allerdings* schwer umzusetzen.", "La idea es buena. Aunque es difícil de llevar a la práctica."],
                     ["Die Regierung hat Reformen versprochen, *jedoch* ist bisher wenig passiert.", "El gobierno prometió reformas; sin embargo, hasta ahora pasó poco."],
                     ["– War die Prüfung schwer? – *Allerdings!*", "– ¿Fue difícil el examen? – ¡Ya lo creo!"],
                 ],
-                "warn": "*aber* va en la posición 0 y no cambia el orden: *aber die Qualität ist schlecht*. *allerdings* ocupa la posición 1: *allerdings ist die Qualität schlecht*. Si los mezclás sale *allerdings die Qualität ist schlecht*, que está mal.",
-                "tip": "Sola, como respuesta, *Allerdings!* confirma con fuerza: «¡y sí, claro que sí!».",
+                "tip": "Solo, como respuesta, *Allerdings!* es «¡ya lo creo!».",
                 "q": [
                     q("Completá: *Das Hotel ist schön, allerdings ___ weit vom Zentrum.*", "liegt es", ["liegt es", "es liegt", "liegt"],
                       why="*allerdings* ocupa el primer lugar: sigue el verbo, *liegt*, y después *es*."),
@@ -111,7 +108,7 @@ WEEK = {
             },
             {
                 "h": "dennoch: el trotzdem del registro alto",
-                "r": "Ya viste *trotzdem* en la semana 34: «aun así». *dennoch* significa lo mismo y es más formal; *nichtsdestotrotz* dice lo mismo (nació como mezcla en broma y muchos lo sienten coloquial; en un texto muy formal va *nichtsdestoweniger*). Los tres son adverbios: **posición 1 + verbo**, o campo medio. Esta tabla ordena lo que viste hasta ahora según el orden de la oración.",
+                "r": "*Dennoch* es *trotzdem* en un texto formal: *es war teuer, **dennoch haben** wir es gekauft*. El verbo va enseguida.",
                 "table": {"head": ["Idea", "Subordinante (verbo al final)", "Adverbio (verbo en 2.º lugar)"], "rows": [
                     ["concesión: aunque / aun así", "obwohl", "trotzdem, dennoch, nichtsdestotrotz"],
                     ["contraste: mientras que / en cambio", "während, wohingegen", "hingegen, dagegen"],
@@ -123,7 +120,7 @@ WEEK = {
                     ["Die Studie hat Schwächen. Sie liefert *dennoch* wichtige Erkenntnisse.", "El estudio tiene debilidades. Aun así, aporta conclusiones importantes."],
                     ["*Nichtsdestotrotz* sollten wir die Risiken ernst nehmen.", "No obstante, deberíamos tomar en serio los riesgos."],
                 ],
-                "warn": "*obwohl* y *dennoch* dicen casi lo mismo pero ordenan distinto: *Obwohl die Kritik heftig war, …* (verbo al final), *Die Kritik war heftig, dennoch hielt …* (verbo segundo).",
+                "warn": "*Obwohl* dice casi lo mismo y manda el verbo al final: ***obwohl** es teuer **war***.",
                 "q": [
                     q("Completá: *Es war teuer, ___ haben wir es gekauft.*", "dennoch", ["dennoch", "obwohl", "trotz"],
                       why="El verbo le sigue enseguida, *haben wir*: es un adverbio, *dennoch*. *obwohl* lo mandaría al final."),
@@ -133,7 +130,7 @@ WEEK = {
             },
             {
                 "h": "außerdem, zudem, darüber hinaus: sumar argumentos",
-                "r": "Para **agregar** un argumento: *außerdem* (neutro), *zudem* y *überdies* (más formales), *darüber hinaus* («más allá de eso», muy escrito) y *ferner* (enumeraciones, informes). Todos son adverbios: si arrancan la oración, el **verbo va segundo**.",
+                "r": "Para sumar una razón, *außerdem*. En un texto formal, *zudem* o *darüber hinaus*. Con todas va el verbo enseguida: ***zudem kostet** das Projekt viel Geld*.",
                 "table": {"head": ["Conector", "Registro", "Equivale a"], "rows": [
                     ["außerdem", "neutro, oral y escrito", "además"],
                     ["zudem", "formal", "además, a eso se suma"],
@@ -146,8 +143,7 @@ WEEK = {
                     ["Das Verfahren ist teuer; *zudem* dauert es sehr lange.", "El procedimiento es caro; además, tarda mucho."],
                     ["*Darüber hinaus* muss man die sozialen Folgen berücksichtigen.", "Más allá de eso, hay que tener en cuenta las consecuencias sociales."],
                 ],
-                "warn": "«Además, pienso…» no es *Außerdem ich denke…*: el verbo va segundo, *Außerdem denke ich, dass…*. Y no confundas *zudem* (además) con *trotzdem* (aun así).",
-                "tip": "En un texto no repitas *außerdem* tres veces: alterná con *zudem*, *darüber hinaus* y *Hinzu kommt, dass…* («a esto se suma que…»).",
+                "warn": "*Zudem* es «además», y *trotzdem*, «igual». Se parecen y no tienen nada que ver.",
                 "q": [
                     q("¿Qué orden es correcto?", "Zudem kostet das Projekt viel Geld.", ["Zudem kostet das Projekt viel Geld.", "Zudem das Projekt kostet viel Geld.", "Zudem das Projekt viel Geld kostet."],
                       why="*Zudem* ocupa el primer lugar: segundo va el verbo, *kostet*."),
@@ -157,7 +153,7 @@ WEEK = {
             },
             {
                 "h": "Dar tu opinión con registro",
-                "r": "Para opinar hay fórmulas fijas. Algunas ocupan la posición 1 y dejan el verbo segundo (*Meiner Meinung nach ist…*); otras abren una subordinada con *dass*; y *halten für* lleva acusativo: *Ich halte das für einen Fehler*.",
+                "r": "Para opinar en serio, ***meiner Meinung nach** ist das falsch*, en mi opinión; ***ich bin der Ansicht, dass**…*; o *ich **halte** das **für** einen Fehler*, lo considero un error.",
                 "table": {"head": ["Fórmula", "Orden", "Ejemplo"], "rows": [
                     ["Meiner Meinung / Ansicht nach", "posición 1 + verbo", "Meiner Meinung nach ist das Gesetz zu streng."],
                     ["Meines Erachtens (formal)", "posición 1 + verbo", "Meines Erachtens fehlt eine klare Strategie."],
@@ -166,8 +162,7 @@ WEEK = {
                     ["etwas für + Akk. halten", "opinar que algo es…", "Ich halte den Vorschlag für unrealistisch."],
                     ["Was halten Sie von …? (+ Dat.)", "pregunta", "Was halten Sie von diesem Vorschlag?"],
                 ]},
-                "warn": "«Pienso que es un error» no es *Ich halte, dass…*: *halten* va con *für* (*Ich halte das für einen Fehler*) o con *von* en la pregunta (*Was hältst du davon?*). Y en *Meiner Meinung nach* el *nach* va **detrás**.",
-                "tip": "*Meines Erachtens* (abreviado *m. E.*) es típico de los textos académicos y los debates formales.",
+                "warn": "*Halten* va siempre con *für*, no con *als* ni con *dass*.",
                 "q": [
                     q("Completá: *Ich halte das ___ einen Fehler.*", "für", ["für", "von", "als"],
                       why="*halten* + acusativo + *für*: considerar. «Como» tienta a poner *als*, que va con otros verbos."),
@@ -177,7 +172,7 @@ WEEK = {
             },
             {
                 "h": "Reaccionar: conceder y contradecir",
-                "r": "En un debate se reacciona a lo que dijo el otro. Lo elegante es **conceder primero y contradecir después** (*zwar …, aber*, semana 29). *widersprechen* lleva **dativo**: *Ich widerspreche Ihnen*.",
+                "r": "Lo elegante es darle algo de razón al otro y después decir que no: ***das stimmt zwar, aber**…* Para no estar de acuerdo, ***ich bin anderer Meinung***, soy de otra opinión.",
                 "table": {"head": ["Para…", "Redemittel"], "rows": [
                     ["acordar", "Da stimme ich Ihnen zu. / Da haben Sie völlig recht. / Ich bin ganz Ihrer Meinung."],
                     ["conceder", "Da haben Sie zwar recht, aber … / Ich gebe zu, dass … / Das mag sein, aber …"],
@@ -190,7 +185,7 @@ WEEK = {
                     ["*Ich gebe zu*, dass das Argument nicht ganz falsch ist.", "Admito que el argumento no está del todo mal."],
                     ["Da muss ich *Ihnen* entschieden *widersprechen*.", "Ahí tengo que contradecirlo rotundamente."],
                 ],
-                "warn": "*Ich bin anderer Meinung* va **sin artículo** (es un genitivo fijo): no *Ich bin eine andere Meinung*. Y *Ich bin ganz Ihrer Meinung* = estoy totalmente de acuerdo con usted.",
+                "warn": "Contradecir a alguien lleva dativo: *da muss ich **Ihnen** widersprechen*.",
                 "more": ["*recht haben* (tener razón) se escribe con minúscula o con mayúscula: *Sie haben recht* / *Sie haben Recht*. Las dos formas son correctas."],
                 "q": [
                     q("Completá: *Da muss ich ___ widersprechen.*", "Ihnen", ["Ihnen", "Sie", "Ihrer"],
@@ -310,7 +305,7 @@ WEEK = {
         cz(1, "Escribí el pronombre (a mí).", "Das Argument gefällt ___ nicht, aber es überzeugt mich.", "mir", note="Repaso (semana 13): *gefallen* va con dativo (*mir*); *überzeugen*, con acusativo (*mich*). En castellano los dos son «me», por eso hay que aprender el caso con el verbo."),
         cz(1, "Escribí *worden* o *geworden*.", "Das Thema ist in den letzten Jahren immer wichtiger ___.", "geworden", note="Repaso (semana 31): *werden* solo (= volverse, ponerse) hace el Perfekt con *geworden*. *worden* va únicamente con otro participio, en la pasiva: *Das Thema ist viel diskutiert worden*."),
         tr(2, "Si lo hubiera sabido, no lo habría votado.", "Wenn ich das gewusst hätte, hätte ich ihn nicht gewählt.", [a + b for a in ("Wenn ich das gewusst hätte, ", "Wenn ich es gewusst hätte, ", "Hätte ich das gewusst, ", "Hätte ich es gewusst, ") for b in ("hätte ich ihn nicht gewählt.", "hätte ich nicht für ihn gestimmt.")], "Repaso (semana 30): irreal del pasado = *hätte/wäre* + participio en las dos partes. El «habría» castellano también es *hätte*, no *würde*."),
-        cz(2, "Escribí el auxiliar.", "Nachdem wir lange diskutiert ___, stimmten wir ab.", "hatten", note="Repaso (semana 28): con *nachdem*, lo anterior va en Plusquamperfekt: *diskutiert hatten*. En castellano decimos «después de que discutimos», pero en alemán el auxiliar va un paso más atrás."),
+        cz(2, "Escribí el verbo que falta: una forma de *haben* o de *sein*.", "Nachdem wir lange diskutiert ___, stimmten wir ab.", "hatten", note="Repaso (semana 28): con *nachdem*, lo anterior va en Plusquamperfekt: *diskutiert hatten*. En castellano decimos «después de que discutimos», pero en alemán el auxiliar va un paso más atrás."),
         # producción
         ty(0, "Con *einerseits … andererseits*, decí en dos partes que trabajar desde casa ahorra tiempo, pero que falta el contacto con los compañeros.", "(Homeoffice: pros y contras)", "Einerseits spart man Zeit, andererseits fehlt der Kontakt zu den Kollegen.",
            [a + s + b for a in ("Einerseits spart man Zeit", "Einerseits spart man viel Zeit", "Einerseits spart man im Homeoffice Zeit")

@@ -39,7 +39,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "La pasiva impersonal del texto",
-                "r": "Para presentar, afirmar o suponer sin nombrar a nadie, el texto académico usa la **pasiva**, muchas veces con *es* en el Vorfeld y una subordinada con *dass*. Si otro elemento ocupa el Vorfeld, el *es* **desaparece**.",
+                "r": "En un trabajo no aparece *ich*. Se dice ***es wird angenommen, dass**…*, se supone que. O *im Folgenden **werden** zwei Modelle **verglichen***, a continuación se comparan dos modelos.",
                 "table": {"head": ["Fórmula", "Para qué"], "rows": [
                     ["Es wird angenommen, dass …", "presentar una suposición general"],
                     ["Im Folgenden wird gezeigt, dass …", "anunciar lo que viene"],
@@ -52,8 +52,7 @@ WEEK = {
                     ["Häufig *wird behauptet*, dass Zweisprachigkeit Kinder überfordert.", "A menudo se afirma que el bilingüismo sobreexige a los chicos."],
                     ["Im Folgenden *werden* die wichtigsten Ergebnisse *dargestellt*.", "A continuación se presentan los resultados más importantes."],
                 ],
-                "warn": "Concuerda igual que «se presenta**n** los resultados»: si el sujeto está en plural, el verbo va en plural: *Im Folgenden **werden** die Ergebnisse dargestellt* (no *wird*).",
-                "tip": "*man* no está prohibido (*Man kann feststellen, dass …*), pero un texto lleno de *man* suena a redacción escolar. Alterná con la pasiva y con *sich lassen*.",
+                "warn": "Si algo va primero, el *es* desaparece, y el verbo sigue a la cosa: dos modelos, *werden*.",
                 "q": [
                     q("Completá: *___ wird angenommen, dass die Zahl steigt.*", "Es", ["Es", "Man", "Das"],
                       why="Con pasiva y sin sujeto, el primer lugar lo llena *es*. *man* pediría el verbo activo: *Man nimmt an*."),
@@ -63,15 +62,14 @@ WEEK = {
             },
             {
                 "h": "Es handelt sich um …, es zeigt sich …",
-                "r": "Hay verbos que en el texto académico van con un *es* fijo como sujeto: *es handelt sich um* (se trata de), *es zeigt sich, dass* (se ve que), *es ergibt sich (daraus), dass* (de ahí resulta que), *es lässt sich feststellen, dass* (se puede constatar que), *es kommt auf … an* (depende de).",
+                "r": "Tres con *es* fijo: ***es handelt sich um*** einen Essay, se trata de un ensayo; ***es zeigt sich, dass***, se ve que; ***es kommt auf … an***, depende de.",
+                "p": ["*Es handelt sich um* dice qué es el texto. Para decir de qué trata, *der Roman **handelt von** einer Familie*, o *in dem Text **geht es um**…*"],
                 "ex": [
                     ["*Bei* den Befragten *handelt es sich um* Studierende im ersten Semester.", "Los encuestados son estudiantes de primer año."],
                     ["*Es zeigt sich*, dass die Methode in kleinen Gruppen besser funktioniert.", "Se observa que el método funciona mejor en grupos chicos."],
                     ["*Daraus ergibt sich*, dass weitere Studien nötig sind.", "De ahí resulta que hacen falta más estudios."],
                     ["*Es lässt sich feststellen*, dass die Kosten gesunken sind.", "Se puede constatar que los costos bajaron."],
                 ],
-                "warn": "*Der Text handelt sich um …* está mal. O *Der Text **handelt von** …* (trata de, cuenta), o *Bei dem Text **handelt es sich um** einen Essay* (el texto es un ensayo). En *sich handeln um*, el sujeto es siempre *es*.",
-                "tip": "No las confundas: *In dem Text geht es um …* dice el **tema** (el texto trata de…); *Bei dem Text handelt es sich um …* dice **qué es** (el texto es un ensayo, una carta…). Las dos sirven en un trabajo escrito.",
                 "q": [
                     q("Completá: *Bei dem Artikel handelt ___ sich um eine Glosse.*", "es", ["es", "er", "man"],
                       why="*sich handeln um* tiene siempre el mismo sujeto, *es*. Con *er* o *man* no existe."),
@@ -81,7 +79,7 @@ WEEK = {
             },
             {
                 "h": "Es sei darauf hingewiesen: el Konjunktiv I del texto",
-                "r": "Además del discurso indirecto (semana 35), el **Konjunktiv I** aparece en fórmulas fijas del texto científico, con valor de «cabe…, téngase en cuenta…»: *Es sei darauf hingewiesen, dass …* (cabe señalar que), *Man beachte …* (obsérvese), *Hier sei nur erwähnt, dass …* (baste mencionar que), *Gegeben sei …* (sea dado…, en matemática).",
+                "r": "Son frases hechas de los libros: ***es sei darauf hingewiesen, dass**…*, cabe señalar que; ***man beachte** Tabelle 3*, obsérvese la tabla 3. Aprendelas enteras.",
                 "ex": [
                     ["*Es sei darauf hingewiesen*, dass die Stichprobe sehr klein war.", "Cabe señalar que la muestra era muy chica."],
                     ["*Man beachte* den Unterschied zwischen beiden Gruppen.", "Obsérvese la diferencia entre ambos grupos."],
@@ -90,7 +88,7 @@ WEEK = {
                 "more": [
                     "Otras fórmulas de remisión, con el participio solo: *wie bereits erwähnt* (como ya se dijo), *wie oben dargestellt* (como se expuso arriba), *wie im zweiten Kapitel gezeigt* (como se mostró en el capítulo 2).",
                 ],
-                "warn": "*Es sei* no es «es sea» ni un subjuntivo de duda: es una orden suave, impersonal, típica del registro escrito. En el habla nadie dice *Man beachte*.",
+                "warn": "Al hablar nadie las dice.",
                 "q": [
                     q("Completá: *Es ___ darauf hingewiesen, dass …*", "sei", ["sei", "wäre", "würde"],
                       why="*Es sei darauf hingewiesen* es una fórmula en Konjunktiv I: «señálese». *wäre* sería imaginado."),
@@ -100,7 +98,7 @@ WEEK = {
             },
             {
                 "h": "sein + zu: se puede, se debe",
-                "r": "*sein + zu + infinitivo* equivale a una **pasiva con modal**: según el contexto, **poder** (*kann … werden*) o **deber** (*muss … werden*). En la lengua académica está por todos lados. En los verbos separables, el *zu* va entre el prefijo y la raíz: *aus**zu**gehen*.",
+                "r": "*Ist … zu* es «se puede» o «se debe», como en la semana 40: *das Risiko **ist** nicht **zu unterschätzen***, no hay que subestimarlo. La más usada en un trabajo, ***es ist davon auszugehen, dass**…*, cabe suponer que.",
                 "table": {"head": ["sein + zu", "= pasiva con modal"], "rows": [
                     ["Es ist davon auszugehen, dass …", "Man muss davon ausgehen, dass …"],
                     ["Die Ergebnisse sind mit Vorsicht zu interpretieren.", "… müssen mit Vorsicht interpretiert werden."],
@@ -111,8 +109,7 @@ WEEK = {
                     ["*Es ist davon auszugehen*, dass die Preise weiter steigen.", "Hay que partir de la base de que los precios seguirán subiendo."],
                     ["Dieser Befund *ist* nicht leicht *zu erklären*.", "Este hallazgo no es fácil de explicar."],
                 ],
-                "warn": "Solo el contexto dice si es «se puede» o «se debe»: *Das ist nicht zu ändern* = no se puede cambiar; *Die Regeln sind zu beachten* = hay que respetarlas. Con *kaum, leicht, nicht* suele ser «poder».",
-                "tip": "*Es ist davon auszugehen, dass …* es la fórmula estrella para presentar una suposición fundada: más elegante que *Ich glaube, dass …*",
+                "warn": "Con *kaum*, *leicht* o *nicht* suele ser «se puede». En un reglamento, «se debe».",
                 "q": [
                     q("Completá: *Es ist davon ___, dass …*", "auszugehen", ["auszugehen", "zu ausgehen", "ausgegangen"],
                       why="*ausgehen* se separa: el *zu* va en el medio, *aus-zu-gehen*."),
@@ -122,7 +119,8 @@ WEEK = {
             },
             {
                 "h": "haben + zu y el participio con zu",
-                "r": "*haben + zu + infinitivo* es activo y significa **tener que** (a veces con tono de orden o de reglamento): *Sie haben die Arbeit bis Juni abzugeben.* Y el *sein + zu* se puede convertir en **adjetivo**: *zu* + participio I declinado (*Gerundiv*): *die Frage, die zu untersuchen ist* → *die **zu untersuchende** Frage*.",
+                "r": "Con *haben*, el que tiene que hacerlo es la persona: *Sie **haben** das Formular **auszufüllen***, tienen que completarlo.",
+                "p": ["También se puede meter adelante de la cosa: *die **zu lösende** Aufgabe*, la tarea que hay que resolver. Es *zu*, el verbo con *-d* y la terminación."],
                 "ex": [
                     ["Die Teilnehmenden *haben* den Fragebogen vollständig *auszufüllen*.", "Los participantes tienen que completar el cuestionario entero."],
                     ["Du *hast* hier nichts *zu sagen*.", "Vos acá no tenés nada que decir."],
@@ -130,7 +128,6 @@ WEEK = {
                     ["Wir besprechen *die noch zu klärenden Punkte* morgen.", "Los puntos que quedan por aclarar los vemos mañana."],
                     ["Das ist ein *nicht zu unterschätzendes* Problem.", "Es un problema que no hay que subestimar."],
                 ],
-                "warn": "*haben + zu* tiene sujeto (el que tiene que hacer algo); *sein + zu*, no: el sujeto es la cosa. *Die Studierenden haben die Arbeit abzugeben* vs. *Die Arbeit ist abzugeben*.",
                 "more": ["El participio con *zu* se declina como cualquier adjetivo: *eine zu lösende Aufgabe, der zu erwartende Gewinn, mit den zu erwartenden Kosten*."],
                 "q": [
                     q("*die Aufgabe, die gelöst werden muss* =", "die zu lösende Aufgabe", ["die zu lösende Aufgabe", "die lösende Aufgabe", "die zu gelöste Aufgabe"],
@@ -141,7 +138,7 @@ WEEK = {
             },
             {
                 "h": "FVG con stellen, ziehen y bringen",
-                "r": "Un **Funktionsverbgefüge** (FVG) es un sustantivo que lleva el significado + un verbo «vacío». Suena más formal que el verbo simple y a veces agrega un matiz (empezar, provocar). Con *stellen*, *ziehen* y *bringen* se forman los más académicos.",
+                "r": "Más parejas como las de la semana 32, de textos formales: *in Betracht **ziehen***, tener en cuenta; *zum Ausdruck **bringen***, expresar; *unter Beweis **stellen***, demostrar. A veces las vas a ver llamadas *Funktionsverbgefüge*, o *FVG*.",
                 "table": {"head": ["FVG", "≈ verbo simple", "Castellano"], "rows": [
                     ["zur Diskussion stellen", "diskutieren lassen", "poner en discusión"],
                     ["in Frage stellen (infrage stellen)", "bezweifeln", "poner en duda"],
@@ -158,7 +155,7 @@ WEEK = {
                     ["Man sollte auch andere Ursachen *in Betracht ziehen*.", "Habría que tomar en cuenta también otras causas."],
                     ["Er *brachte* seine Enttäuschung deutlich *zum Ausdruck*.", "Expresó claramente su decepción."],
                 ],
-                "warn": "El sustantivo del FVG no lleva el artículo que vos quieras: es fijo. *in Betracht ziehen* (sin artículo), *zur Sprache bringen* (con *zur*), *unter Beweis stellen*. Aprendelos como bloque.",
+                "warn": "Son bloques: ni el artículo ni el verbo se eligen.",
                 "q": [
                     q("Completá: *Wir sollten diese Möglichkeit in Betracht ___.*", "ziehen", ["ziehen", "stellen", "nehmen"],
                       why="*in Betracht ziehen*, tomar en cuenta. *nehmen* tienta por nuestro «tomar»."),
@@ -168,14 +165,14 @@ WEEK = {
             },
             {
                 "h": "FVG con nehmen, treten, üben y leisten",
-                "r": "Otro grupo frecuente en informes y discusiones: *Stellung nehmen zu* (opinar formalmente sobre), *Bezug nehmen auf* (hacer referencia a), *Einfluss nehmen auf* (influir en), *zur Kenntnis nehmen* (tomar nota), *in Kraft treten* (entrar en vigor), *in Erscheinung treten* (aparecer), *Kritik üben an* (criticar), *einen Beitrag leisten zu* (contribuir a), *Widerstand leisten* (resistir).",
+                "r": "*Stellung **nehmen** zu*, pronunciarse sobre; *in Kraft **treten***, entrar en vigor; *Kritik **üben** an*, criticar; *einen Beitrag **leisten** zu*, contribuir a.",
                 "ex": [
                     ["Die Ministerin hat zu den Vorwürfen *Stellung genommen*.", "La ministra se pronunció sobre las acusaciones."],
                     ["Das Gesetz *tritt* am 1. Januar *in Kraft*.", "La ley entra en vigor el 1.º de enero."],
                     ["Die Studie *leistet einen* wichtigen *Beitrag zur* Forschung.", "El estudio hace un aporte importante a la investigación."],
                     ["Ich nehme *Bezug auf* Ihr Schreiben vom 3. Mai.", "Me refiero a su escrito del 3 de mayo."],
                 ],
-                "warn": "«Tomar posición» no es *Position nehmen*: es *Stellung nehmen **zu*** + Dat. Y «hacer una crítica» en registro formal es *Kritik **üben** an*, no *Kritik machen*.",
+                "warn": "No se «toma posición» con *Position* ni se «hace» una crítica con *machen*.",
                 "q": [
                     q("Completá: *Die neue Regel tritt im Mai in ___.*", "Kraft", ["Kraft", "Gang", "Wirkung"],
                       why="*in Kraft treten*, entrar en vigor. *in Gang* se *kommt*."),
@@ -185,7 +182,8 @@ WEEK = {
             },
             {
                 "h": "FVG con sentido pasivo: finden, kommen, stehen",
-                "r": "Algunos FVG tienen **sentido pasivo** y sirven para evitar el *werden*: *Anwendung finden* = *angewendet werden*, *zum Einsatz kommen* = *eingesetzt werden*, *zur Sprache kommen* = *angesprochen werden*, *zur Diskussion stehen* = *diskutiert werden*. Muchos forman **pares**: activo con *bringen / stellen*, pasivo con *kommen / stehen*.",
+                "r": "Algunas reemplazan a *wird*: *das Verfahren **findet** oft **Anwendung***, el método se aplica mucho; *das Thema **kam zur Sprache***, el tema se trató.",
+                "p": ["Van de a pares, como en la semana 32. Si alguien lo hace, *zur Diskussion **stellen***. Si ya está, *zur Diskussion **stehen***."],
                 "table": {"head": ["Activo (alguien lo hace)", "Pasivo (le pasa a la cosa)"], "rows": [
                     ["etwas zur Sprache bringen", "zur Sprache kommen"],
                     ["etwas zur Diskussion stellen", "zur Diskussion stehen"],
@@ -198,7 +196,6 @@ WEEK = {
                     ["In der Sitzung *kam* auch das Budget *zur Sprache*.", "En la reunión también se habló del presupuesto."],
                     ["Zurzeit *steht* ein neues Modell *zur Diskussion*.", "Actualmente se discute un nuevo modelo."],
                 ],
-                "tip": "Con estos pares podés variar sin repetir *werden*: *Das Thema wurde angesprochen* → *Das Thema kam zur Sprache*.",
                 "q": [
                     q("*Das Verfahren wird oft angewendet* =", "Das Verfahren findet oft Anwendung.", ["Das Verfahren findet oft Anwendung.", "Das Verfahren bringt oft Anwendung.", "Das Verfahren stellt oft Anwendung."],
                       why="*Anwendung finden* equivale a la pasiva: es aplicado. Los otros verbos no van con *Anwendung*."),
@@ -235,7 +232,7 @@ WEEK = {
         ch(0, "¿Cuál es el registro académico?", "(A continuación muestro que…)", "Im Folgenden wird gezeigt, dass …", ["Im Folgenden wird gezeigt, dass …", "Im Folgenden zeige ich euch mal, dass …", "Jetzt wird mal gezeigt, dass …"], "Sin «yo», con pasiva y *im Folgenden*; *mal*, *jetzt* y *euch* son de la lengua oral."),
         ch(0, "¿Cuál es correcta?", "(La novela trata de una familia.)", "Der Roman handelt von einer Familie.", ["Der Roman handelt von einer Familie.", "Der Roman handelt sich um eine Familie.", "Der Roman handelt es um eine Familie."], "*handeln von* con sujeto; *sich handeln um* solo con *es*."),
         cz(0, "Escribí el auxiliar en Präteritum.", "In der Studie ___ untersucht, wie Kinder Sprachen lernen.", "wurde", note="Pasiva impersonal en Präteritum: *wurde untersucht*."),
-        cz(0, "Escribí el auxiliar.", "Es ___ sich gezeigt, dass die Methode funktioniert.", "hat", note="*sich zeigen* hace el Perfekt con *haben*."),
+        cz(0, "Escribí el verbo que falta: una forma de *haben* o de *sein*.", "Es ___ sich gezeigt, dass die Methode funktioniert.", "hat", note="*sich zeigen* hace el Perfekt con *haben*."),
         cz(0, "Escribí la palabra.", "Bei den Teilnehmern handelte ___ sich um Studierende.", "es", note="*sich handeln um*: el sujeto es siempre *es*."),
         cz(0, "Escribí el participio (erwähnen).", "Wie bereits ___, ist die Datenlage dünn.", "erwähnt", note="*wie bereits erwähnt* = como ya se dijo."),
         cz(0, "Escribí el Konjunktiv I de *beachten*.", "Man ___ den Unterschied zwischen beiden Gruppen.", "beachte", note="*Man beachte* = obsérvese (Konjunktiv I, tercera persona: *-e*)."),

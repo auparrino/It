@@ -35,7 +35,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Animales: Schwein, Bär, Katze, Hund",
-                "r": "Los alemanes sacan muchos modismos del mundo animal, y casi nunca coinciden con los nuestros. El significado no se deduce de las palabras: hay que **aprenderlos enteros**, como si fueran una sola palabra.",
+                "r": "*Schwein haben*, tener chancho, es tener suerte. *Da steppt der Bär*, ahí zapatea el oso, hay mucha fiesta. No se deducen: aprendé cada una entera, con su imagen.",
                 "table": {"head": ["Modismo", "Significado", "En castellano"], "rows": [
                     ["Schwein haben", "tener mucha suerte", "tener una suerte bárbara"],
                     ["Da steppt der Bär.", "hay mucha fiesta, mucho movimiento", "está que arde"],
@@ -49,8 +49,6 @@ WEEK = {
                     ["Am Samstag ist Stadtfest, da *steppt der Bär*!", "El sábado es la fiesta de la ciudad: ¡va a estar que arde!"],
                     ["Nach der Party hatte er einen ordentlichen *Kater*.", "Después de la fiesta tenía una resaca tremenda."],
                 ],
-                "warn": "*Schwein haben* no tiene nada de insulto: es positivo. En cambio, decirle *Schwein* a alguien sí es un insulto.",
-                "tip": "*der Kater* es también el gato macho: *mein Kater* puede ser tu gato o tu resaca. Decide el contexto.",
                 "q": [
                     q("*Schwein haben* significa…", "tener suerte", ["tener suerte", "ser un chancho", "pasarla bomba"],
                       why="En Alemania el chancho trae suerte. No tiene nada que ver con ser un chancho."),
@@ -60,7 +58,7 @@ WEEK = {
             },
             {
                 "h": "Comida: Tomaten, Wurst, Keks, Senf",
-                "r": "La cocina también da para hablar: tomates, salchichas, galletitas, mostaza. Estos modismos son **coloquiales**: perfectos con amigos, fuera de lugar en un mail formal.",
+                "r": "***Das ist mir Wurst***, me da igual. ***Du gehst mir auf den Keks***, me tenés harto. Son para amigos, no para un mail.",
                 "table": {"head": ["Modismo", "Significado", "En castellano"], "rows": [
                     ["Tomaten auf den Augen haben", "no ver lo evidente", "no ver lo que tenés adelante"],
                     ["Das ist mir Wurst.", "me da igual", "me da lo mismo"],
@@ -76,8 +74,7 @@ WEEK = {
                     ["Mein Kollege *geht mir* mit seinen Witzen *auf den Keks*.", "Mi compañero me tiene harto con sus chistes."],
                     ["Muss er immer *seinen Senf dazugeben*?", "¿Siempre tiene que meter la cuchara?"],
                 ],
-                "warn": "En *jemandem auf den Keks gehen* la persona va en **dativo**: *Du gehst* ***mir*** *auf den Keks*, no *mich*.",
-                "tip": "*Das ist mir Wurst* también se escribe con minúscula, *wurst*: las dos grafías son correctas.",
+                "warn": "Los dos llevan *mir*, como nuestro «me».",
                 "q": [
                     q("Completá: *Du gehst ___ auf den Keks!*", "mir", ["mir", "mich", "ich"],
                       why="*jemandem auf den Keks gehen*: al que molestan va en dativo, *mir*. Como nuestro «me tenés harto»."),
@@ -87,7 +84,7 @@ WEEK = {
             },
             {
                 "h": "El cuerpo: Daumen, Nase, Auge, Füße",
-                "r": "Con el cuerpo pasa lo mismo que en castellano («estar hasta la coronilla», «hacer la vista gorda»), pero las imágenes son otras: en Alemania no se cruzan los dedos, se **aprietan los pulgares**.",
+                "r": "Nosotros cruzamos los dedos; ellos aprietan los pulgares: *ich **drücke dir die Daumen***. *Die Nase voll haben* es estar harto, y *ein Auge zudrücken*, hacer la vista gorda.",
                 "table": {"head": ["Modismo", "Significado", "En castellano"], "rows": [
                     ["jemandem die Daumen drücken", "desearle suerte a alguien", "cruzar los dedos por alguien"],
                     ["die Nase voll haben (von)", "estar harto", "estar hasta la coronilla"],
@@ -103,8 +100,6 @@ WEEK = {
                     ["Kurz vor der Hochzeit *bekam* er *kalte Füße*.", "Poco antes del casamiento, arrugó."],
                     ["Können wir kurz *unter vier Augen* sprechen?", "¿Podemos hablar un momento a solas?"],
                 ],
-                "warn": "*die Daumen drücken* lleva dativo para la persona: *Ich drücke* ***dir*** *die Daumen*. Y *zudrücken* es separable: *Ich drücke ein Auge zu*.",
-                "tip": "*Ich kreuze die Finger* se entiende, pero suena a traducción del inglés. Lo natural es *die Daumen drücken* (y el gesto es el puño cerrado con el pulgar adentro).",
                 "q": [
                     q("Tu amiga tiene una entrevista mañana. Le decís…", "Ich drücke dir die Daumen!", ["Ich drücke dir die Daumen!", "Ich habe die Nase voll!", "Ich drücke ein Auge zu!"],
                       why="*die Daumen drücken*, apretar los pulgares, es «cruzar los dedos» por alguien."),
@@ -114,7 +109,7 @@ WEEK = {
             },
             {
                 "h": "No entender nada: Bahnhof, Schlauch y… España",
-                "r": "Para decir que no entendés, el alemán tiene imágenes curiosas, y una que nos toca de cerca. También tiene su versión de «me cayó la ficha».",
+                "r": "***Ich verstehe nur Bahnhof***, no entiendo nada. ***Ich stehe auf dem Schlauch***, no caigo. ***Das kommt mir spanisch vor***, me parece raro. Y cuando por fin caés, ***der Groschen ist gefallen***.",
                 "table": {"head": ["Modismo", "Significado", "En castellano"], "rows": [
                     ["Ich verstehe nur Bahnhof.", "no entiendo nada", "me suena a chino"],
                     ["auf dem Schlauch stehen", "no caer, estar bloqueado", "no caer"],
@@ -128,7 +123,6 @@ WEEK = {
                     ["Dass er plötzlich so freundlich ist, *kommt mir spanisch vor*.", "Que de repente sea tan amable me resulta sospechoso."],
                     ["Ach so! Jetzt *ist der Groschen gefallen*.", "¡Ah, ahora me cayó la ficha!"],
                 ],
-                "warn": "*Das kommt mir spanisch vor* no tiene nada que ver con el castellano: significa que algo es **raro**. *vorkommen* es separable: *kommt … vor*.",
                 "tip": "Su *Groschen* era la monedita de diez *Pfennig* de los viejos aparatos automáticos: misma imagen que nuestra ficha de teléfono, otra moneda.",
                 "q": [
                     q("*Ich verstehe nur Bahnhof* significa…", "no entiendo nada", ["no entiendo nada", "solo entiendo de trenes", "me parece raro"],
@@ -139,7 +133,7 @@ WEEK = {
             },
             {
                 "h": "Meter la pata, dar en el clavo",
-                "r": "Estas expresiones describen cómo habla y se comporta la gente: ideales para comentar una reunión, una cena o una discusión.",
+                "r": "***Ins Fettnäpfchen treten***, meter la pata. ***Den Nagel auf den Kopf treffen***, dar en el clavo. ***Um den heißen Brei herumreden***, andar con vueltas.",
                 "table": {"head": ["Modismo", "Significado", "En castellano"], "rows": [
                     ["ins Fettnäpfchen treten", "decir o hacer algo inoportuno", "meter la pata"],
                     ["um den heißen Brei herumreden", "no ir al grano", "andar con vueltas"],
@@ -154,7 +148,6 @@ WEEK = {
                     ["Mit dieser Bemerkung *hast* du *den Nagel auf den Kopf getroffen*.", "Con ese comentario diste en el clavo."],
                     ["Du *nimmst* mich doch *auf den Arm*!", "¡Me estás cargando!"],
                 ],
-                "warn": "*herumreden* es separable: *Er redet um den heißen Brei herum*. Y *ins Fettnäpfchen treten* hace el Perfekt con *sein*, porque hay movimiento: *Ich bin ins Fettnäpfchen getreten*.",
                 "q": [
                     q("Le preguntaste a una mujer para cuándo espera el bebé, y no está embarazada. ¿Qué hiciste?", "ins Fettnäpfchen getreten", ["ins Fettnäpfchen getreten", "auf dem Schlauch gestanden", "die Kirche im Dorf gelassen"],
                       why="Metiste la pata: *ins Fettnäpfchen treten*. *auf dem Schlauch stehen* es no caer, y *die Kirche im Dorf lassen*, no exagerar."),
@@ -164,7 +157,7 @@ WEEK = {
             },
             {
                 "h": "Fijos, pero vivos: los modismos en la oración",
-                "r": "Un modismo es un bloque fijo: no podés cambiar *Tomaten* por *Gurken*. Pero la gramática sigue funcionando: el **verbo se conjuga** y va a su lugar (segundo, al final o en el corchete), los **pronombres** cambian según la persona y los separables se separan.",
+                "r": "Las palabras de la frase no se cambian, pero el verbo sí se mueve: *ich **drücke** dir die Daumen*, *wir **haben** euch die Daumen **gedrückt***. Y *dir* cambia según a quién.",
                 "table": {"head": ["Forma de diccionario", "En la oración"], "rows": [
                     ["jemandem die Daumen drücken", "Wir drücken euch die Daumen."],
                     ["die Nase voll haben", "Ich hatte die Nase voll."],
@@ -172,8 +165,7 @@ WEEK = {
                     ["ins Fettnäpfchen treten", "…, weil ich ins Fettnäpfchen getreten bin."],
                     ["auf dem Schlauch stehen", "Sie stand total auf dem Schlauch."],
                 ]},
-                "warn": "No traduzcas los nuestros palabra por palabra. «Estar en la luna» no es *auf dem Mond sein*: se dice *mit den Gedanken woanders sein*. Y ojo: *hinter dem Mond leben* existe, pero significa «vivir desactualizado».",
-                "tip": "Anotá cada modismo con su caso: *jemandem* (dativo) o *jemanden* (acusativo). Así sabés si va *mir* o *mich*.",
+                "warn": "Los nuestros no se traducen. «Estoy en la luna» es *ich bin **mit den Gedanken woanders***.",
                 "q": [
                     q("Completá: *Wir ___ euch die Daumen.*", "drücken", ["drücken", "drückt", "drücke"],
                       why="El verbo del modismo se conjuga como siempre: *wir drücken*."),
@@ -183,7 +175,7 @@ WEEK = {
             },
             {
                 "h": "Refranes: Sprichwörter",
-                "r": "Los refranes (*Sprichwörter*) son oraciones completas con un consejo o una verdad popular. Muchos tienen gemelo en castellano; otros cambian la imagen.",
+                "r": "Muchos tienen su par en castellano con otra imagen: *Der Apfel fällt nicht weit vom Stamm*, de tal palo, tal astilla. *Übung macht den Meister*, la práctica hace al maestro.",
                 "table": {"head": ["Sprichwort", "En castellano"], "rows": [
                     ["Lügen haben kurze Beine.", "La mentira tiene patas cortas."],
                     ["Übung macht den Meister.", "La práctica hace al maestro."],
@@ -194,8 +186,7 @@ WEEK = {
                     ["Es ist noch kein Meister vom Himmel gefallen.", "Nadie nace sabiendo."],
                     ["Ende gut, alles gut.", "Bien está lo que bien acaba."],
                 ]},
-                "warn": "En *Morgenstund* falta la *-e* final (*Morgenstunde*) a propósito: los refranes conservan formas viejas. No las corrijas, pero tampoco las copies en otras frases.",
-                "tip": "En la conversación alcanza con la mitad: *Na ja, Übung macht …*, y el otro completa. Igual que nuestro «A caballo regalado…».",
+                "tip": "Muchas veces se dice solo la primera mitad, como hacemos nosotros.",
                 "more": ["En un texto argumentativo un refrán puede cerrar un párrafo, pero en C1 se espera que no abuses: uno por texto alcanza."],
                 "q": [
                     q("«De tal palo, tal astilla» es…", "Der Apfel fällt nicht weit vom Stamm.", ["Der Apfel fällt nicht weit vom Stamm.", "Übung macht den Meister.", "Aller Anfang ist schwer."],
@@ -206,7 +197,7 @@ WEEK = {
             },
             {
                 "h": "Humor y registro: cuándo sí y cuándo no",
-                "r": "Los modismos dan naturalidad, pero tienen **registro**. La mayoría son coloquiales: en un mail al jefe o en una carta a una oficina pública suenan fuera de lugar. Algunos son neutros y aparecen hasta en la prensa (*den Nagel auf den Kopf treffen*, *die Katze im Sack kaufen*).",
+                "r": "Casi todas son para hablar con amigos. En un mail, *das ist mir Wurst* pasa a *das ist mir **gleichgültig***. Si dudás, entendelas y no las uses.",
                 "table": {"head": ["Coloquial (amigos)", "Neutro o formal"], "rows": [
                     ["Das ist mir Wurst.", "Das ist mir gleichgültig."],
                     ["Ich habe die Nase voll.", "Ich bin mit der Situation sehr unzufrieden."],
@@ -218,8 +209,6 @@ WEEK = {
                     ["*Ich glaub, mein Schwein pfeift!* Du hast im Lotto gewonnen?", "¡No lo puedo creer! ¿Ganaste la lotería?"],
                     ["*Alles hat ein Ende, nur die Wurst hat zwei.*", "Todo tiene un final, solo la salchicha tiene dos (dicho en broma para cerrar algo)."],
                 ],
-                "warn": "Un modismo mal usado suena más raro que no usar ninguno. Primero aprendé a entenderlos; usalos cuando estés seguro del registro y de la forma exacta.",
-                "tip": "Para sonar natural sin riesgo: *Ich drücke dir die Daumen* y *Schwein gehabt!* sirven en casi cualquier contexto informal.",
                 "q": [
                     q("En un mail formal, en vez de *Das ist mir Wurst*, escribís…", "Das ist mir gleichgültig.", ["Das ist mir gleichgültig.", "Das ist mir Käse.", "Das ist nicht mein Bier."],
                       why="*gleichgültig* es «indiferente», de registro neutro. *Käse* y *Bier* son tan de la charla como *Wurst*."),
@@ -229,7 +218,8 @@ WEEK = {
             },
             {
                 "h": "Wer …, (der) …: el que…",
-                "r": "Muchos refranes (y avisos) empiezan con ***wer*** = «el que», «quien» (cualquiera que). Es una relativa **sin antecedente**: *wer* + verbo al final, coma, y la principal arranca con el verbo o con un pronombre que retoma (*der, dem, den*). El caso de *wer / wem / wen* depende de su propia oración; el del pronombre que retoma, de la principal.",
+                "r": "«El que ríe último» es ***wer** zuletzt **lacht***, con el verbo al final. Después sigue el otro verbo: ***wer** zuletzt lacht, **lacht** am besten*.",
+                "p": ["Si a esa persona le pasa algo con dativo, empieza con *wem*, y después se la retoma con *der*: ***wem** das nicht passt, **der** kann gehen*, al que no le guste, que se vaya."],
                 "table": {"head": ["Parte con wer", "Principal", "Castellano"], "rows": [
                     ["Wer zuletzt lacht,", "lacht am besten.", "El que ríe último ríe mejor."],
                     ["Wer rastet,", "*der* rostet.", "El que se detiene se oxida."],
@@ -240,8 +230,7 @@ WEEK = {
                     ["*Wer* Fragen *hat*, kann mich jederzeit anrufen.", "El que tenga preguntas puede llamarme cuando quiera."],
                     ["*Wer* A *sagt*, muss auch B sagen.", "Lo que se empieza, se termina."],
                 ],
-                "warn": "«El que…» al principio no es «Der, der…»: lo natural es *Wer zuletzt lacht, …*. El castellano pone subjuntivo («el que **tenga** preguntas»); el alemán, indicativo: *Wer Fragen **hat***. Y si los casos no coinciden, el pronombre que retoma es obligatorio: *Wem das nicht gefällt, **der** kann gehen* (*wem* es dativo, *der* nominativo).",
-                "tip": "Si *wer* y la principal piden el mismo caso (nominativo/nominativo), el *der* se puede omitir: *Wer zuletzt lacht, (der) lacht am besten.*",
+                "warn": "«El que **tenga** preguntas» cambia el verbo en castellano. En alemán, *wer Fragen **hat***.",
                 "q": [
                     q("«El que ríe último ríe mejor.»", "Wer zuletzt lacht, lacht am besten.", ["Wer zuletzt lacht, lacht am besten.", "Der zuletzt lacht, lacht am besten.", "Wer lacht zuletzt, lacht am besten."],
                       why="«El que», en general, es *wer*, y el verbo va al final: *wer zuletzt lacht*."),
@@ -251,7 +240,7 @@ WEEK = {
             },
             {
              "h": "Todmüde, eiskalt, steinreich: el «re» del alemán",
-             "r": "Nuestro «**re**cansado» o «cansad**ísimo**» se arma en alemán pegando una palabra adelante, y casi siempre se ve la imagen: ***tod**müde*, muerto de cansancio; ***eis**kalt*, frío como el hielo; ***blitz**schnell*, rápido como un rayo. Cada adjetivo tiene la suya: se aprenden de a pares.",
+             "r": "Nuestro «recansado» se arma pegando otra palabra adelante: ***tod**müde*, muerto de cansancio; ***eis**kalt*, helado; ***stein**reich*, forrado en plata. Cada una tiene la suya.",
              "table": {
               "head": [
                "Adjetivo",
@@ -319,7 +308,7 @@ WEEK = {
                "El examen fue facilísimo."
               ]
              ],
-             "warn": "Ya vienen reforzados: no llevan *sehr*. *Sehr todmüde* suena como «muy cansadísimo». Son de la charla: en un informe, *sehr müde*, *äußerst schnell*.",
+             "warn": "No llevan *sehr*, porque ya están reforzadas.",
              "q": [
               {
                "prompt": "«Está forrada en plata.»",

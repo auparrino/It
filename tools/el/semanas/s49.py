@@ -38,7 +38,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Πρώτον… Πάμε τώρα… Συνοψίζοντας: los carteles de una charla",
-                "r": "El que da una clase o contesta una entrevista larga va dejando carteles, como en castellano. **Anuncia**: *Θα σας μιλήσω για…* (les voy a hablar de…), *Σήμερα θα δούμε…* (hoy vamos a ver…). **Enumera**: *πρώτον, δεύτερον, τρίτον*, *πρώτα απ' όλα* (antes que nada), *στη συνέχεια* (a continuación), *έπειτα* (después), y para el último punto, **τέλος** (por último). **Cambia de tema**: *Πάμε τώρα σε…* (vamos ahora a…), *Περνάμε στο δεύτερο θέμα*. **Cierra**: *συνοψίζοντας* (resumiendo), *κλείνοντας* o *για να κλείσω* (para cerrar), *με λίγα λόγια* (en pocas palabras). Fijate en los gerundios de la semana 30: *συνοψίζοντας* viene de *συνοψίζω* (resumir), *κλείνοντας* de *κλείνω*. Cuando oís uno de estos carteles, anotá un número o una flecha: es el esqueleto de tus notas.",
+                "r": "El que habla largo va dejando carteles. Para empezar, ***θα σας μιλήσω για***. Para contar, ***πρώτον***, ***δεύτερον***. Para pasar a otra cosa, ***πάμε τώρα σε***. Para cerrar, ***συνοψίζοντας***, resumiendo.",
                 "table": {"head": ["Para qué", "Griego", "Castellano"], "rows": [
                     ["anunciar", "Θα σας μιλήσω για τον εγκέφαλο.", "Les voy a hablar del cerebro."],
                     ["enumerar", "Πρώτον… Δεύτερον… Στη συνέχεια… Τέλος…", "Primero… Segundo… A continuación… Por último…"],
@@ -53,8 +53,7 @@ WEEK = {
                     ["*Συνοψίζοντας*: η πρόληψη είναι η καλύτερη θεραπεία.", "Resumiendo: la prevención es el mejor tratamiento."],
                     ["*Κλείνοντας*, θα ήθελα να σας ευχαριστήσω.", "Para cerrar, quisiera agradecerles."],
                 ],
-                "warn": "«Finalmente» tiene tres caras en griego. Para el último punto de una lista va **τέλος**: *Τέλος, το άγχος.* **τελικά** es «al final, resultó que»: *Τελικά δεν ήρθε* (al final no vino), no numera nada. Y *τέλος πάντων* (semana 46) es «en fin», para cortar un tema. Si en una lista oís *τελικά*, no es el último punto: es una conclusión.",
-                "tip": "*συνοψίζω* viene de *η σύνοψη*, la «sinopsis» del castellano: *συν* (junto) + *όψη* (vista), «ver todo junto». Es la misma *όψη* de «óptica» y «miopía».",
+                "warn": "El último punto de una lista es ***τέλος***. ***Τελικά*** es «al final resultó que».",
                 "q": [
                     q("En una lista, «por último, el estrés» es…", "Τέλος, το άγχος.", ["Τέλος, το άγχος.", "Τελικά, το άγχος.", "Τέλος πάντων, το άγχος."],
                       why="*Τέλος*, al principio, cierra una lista. *Τελικά* es «al final resultó que»."),
@@ -66,7 +65,7 @@ WEEK = {
             },
             {
                 "h": "Δηλαδή, με άλλα λόγια: cuando lo dicen dos veces",
-                "r": "Lo oral se repite, y eso te salva. Cuando el que habla siente que fue difícil, lo vuelve a decir más simple, y lo avisa: **δηλαδή** (es decir, o sea), **με άλλα λόγια** (en otras palabras), **θέλω να πω** y **εννοώ** (quiero decir), **πιο απλά** (más simple), **για παράδειγμα** o *ας πούμε* (por ejemplo), **όπως είπα και πριν** (como dije antes), **το ξαναλέω** (lo repito). Si te perdiste la frase difícil, esperá la que viene después del *δηλαδή*: suele ser la misma idea en palabras de todos los días. Y lo que se repite dos o tres veces en una charla es casi siempre lo que hay que anotar. El verbo **εννοώ** (εννοείς, εννοεί; aoristo *εννόησα*) es «querer decir» y se conjuga como *μπορώ*: *Τι εννοείτε;* (¿qué quiere decir?).",
+                "r": "Cuando algo es difícil, lo dicen de nuevo más fácil, y te avisan: ***δηλαδή***, o sea; ***με άλλα λόγια***, en otras palabras; ***εννοώ***, quiero decir; ***για παράδειγμα***, por ejemplo. Si te perdiste, esperá esa segunda vez.",
                 "table": {"head": ["Griego", "Castellano", "Qué anuncia"], "rows": [
                     ["δηλαδή", "es decir, o sea", "lo mismo, más claro"],
                     ["με άλλα λόγια", "en otras palabras", "lo mismo, dicho de otro modo"],
@@ -82,8 +81,7 @@ WEEK = {
                     ["— Τι *εννοείτε* με αυτό; — *Εννοώ* ότι χρειαζόμαστε περισσότερα δεδομένα.", "— ¿Qué quiere decir con eso? — Quiero decir que necesitamos más datos."],
                     ["*Όπως είπα και πριν*, η πρόληψη είναι το πιο σημαντικό.", "Como dije antes, la prevención es lo más importante."],
                 ],
-                "warn": "*εννοώ* no es «entender» (eso es *καταλαβαίνω*): es «querer decir». Y lo dice **una persona**: *Τι εννοείτε;* Cuando preguntás por **una palabra**, el verbo es *σημαίνει*: *Τι σημαίνει «διάγνωση»;*, no *Τι εννοεί «διάγνωση»;*. El castellano usa «querer decir» para las dos cosas («¿qué quiere decir esta palabra?»); el griego no.",
-                "tip": "*εννοώ* y *η έννοια* (el concepto) vienen de *ο νους*, la mente: la misma raíz de *το νόημα* (el sentido, semana 48) y de la «paranoia» del castellano (*παρά* + *νους*: la mente que se va de costado).",
+                "warn": "«¿Qué quiere decir?» son dos. A una persona, *τι **εννοείτε**;* De una palabra, *τι **σημαίνει**;*",
                 "q": [
                     q("«¿Qué significa la palabra *σύμπτωμα*?» es…", "Τι σημαίνει η λέξη «σύμπτωμα»;", ["Τι σημαίνει η λέξη «σύμπτωμα»;", "Τι εννοεί η λέξη «σύμπτωμα»;", "Τι καταλαβαίνει η λέξη «σύμπτωμα»;"],
                       why="Las palabras *σημαίνουν*; las personas *εννοούν*, quieren decir."),
@@ -95,7 +93,7 @@ WEEK = {
             },
             {
                 "h": "Με ακούτε; Pedir que repitan y aclarar",
-                "r": "En una videollamada, en una clase o por teléfono vas a necesitar estas frases. Para saber si te oyen: **Με ακούτε;** (¿me escuchan?, ¿me oye?) o **Ακούγομαι;** (¿se me escucha?). Cuando no entendiste: **Με συγχωρείτε, δεν άκουσα καλά**; **Ορίστε;** con tono de pregunta (¿perdón?, ¿cómo?, semana 5); **Μπορείτε να το επαναλάβετε;** (¿puede repetirlo?), del verbo **επαναλαμβάνω** (repetir; *επανέλαβα, να επαναλάβω*); **Θα μπορούσατε να μιλήσετε λίγο πιο αργά / πιο δυνατά;** (más despacio, más fuerte; el *θα* de cortesía de la semana 32). Para comprobar lo que entendiste, la mejor frase de todas: **Αν κατάλαβα καλά, …** (si entendí bien, …). Y el que entrevista usa otras: **Πείτε μας…** (cuéntenos), **Να σας ρωτήσω κάτι;**, **Να σας διακόψω για λίγο;** (¿lo interrumpo un momento?), de **διακόπτω** (interrumpir; *διέκοψα, να διακόψω*).",
+                "r": "***Με ακούτε;*** es «¿me escuchan?». Si no entendiste, ***με συγχωρείτε, δεν άκουσα καλά***, o ***μπορείτε να το επαναλάβετε;***, ¿puede repetirlo?",
                 "table": {"head": ["Situación", "Griego", "Castellano"], "rows": [
                     ["¿me oyen?", "Με ακούτε; / Ακούγομαι;", "¿Me escuchan? / ¿Se me escucha?"],
                     ["no oí", "Με συγχωρείτε, δεν άκουσα καλά.", "Perdón, no escuché bien."],
@@ -111,8 +109,7 @@ WEEK = {
                     ["*Αν κατάλαβα καλά*, το πείραμα κράτησε δύο χρόνια.", "Si entendí bien, el experimento duró dos años."],
                     ["*Να σας διακόψω* για λίγο; Τι εννοείτε «μικρό δείγμα»;", "¿Lo interrumpo un momento? ¿Qué quiere decir «una muestra chica»?"],
                 ],
-                "warn": "«¿Se me escucha?» no es *Με ακούγεται;*: el griego dice *Ακούγομαι;* (en pasiva: «¿soy oído?») o *Με ακούτε;* El «se» castellano no se traduce. Y un *Επαναλάβετε!* seco suena a orden de profesor: pedilo con *Μπορείτε να…* o *Θα μπορούσατε να…*.",
-                "tip": "*επαναλαμβάνω* está hecho de *επί* + *ανά* + *λαμβάνω* (tomar): «volver a tomar». La retórica llama «epanalepsis» a repetir una palabra al principio y al final de una frase: el mismo verbo.",
+                "warn": "«¿**Se** me escucha?» es ***Ακούγομαι;***, sin traducir el «se».",
                 "q": [
                     q("«¿Se me escucha?» es…", "Ακούγομαι;", ["Ακούγομαι;", "Με ακούγεται;", "Ακούτε;"],
                       why="*-ομαι* es «se me»: *ακούγομαι*, me oyen; *Ακούτε;* es «¿oyen?»."),
@@ -122,7 +119,7 @@ WEEK = {
             },
             {
                 "h": "Ε…, λοιπόν, κοιτάξτε: las muletillas y la lengua que se come sílabas",
-                "r": "Nadie habla como escribe. En una entrevista vas a oír **muletillas**, palabras que llenan el silencio mientras se piensa y no traen información: **ε…** (eh…), **λοιπόν** (bueno, entonces; abre o retoma), **κοιτάξτε** / **κοίτα** (miren, mirá; anuncia una explicación), **ξέρετε** / **ξέρεις** (¿sabés?), **βασικά** (básicamente), **ουσιαστικά** (en el fondo), **κάπως έτσι** (algo así), **έτσι;** o **σωστά;** al final (¿no?, ¿cierto?), y las de la semana 46 (*ας πούμε, τέλος πάντων*). Al tomar notas, dejalas pasar. Lo oral además **se come sílabas**, con el apóstrofo de la semana 38: *μου 'πε* (μου είπε), *θα 'ρθει* (θα έρθει), *το 'χω* (το έχω), *πού 'ναι;* (πού είναι;). Y empieza frases que no termina: *Το εμβόλιο… δηλαδή, η μελέτη για το εμβόλιο…*. Para tus notas, el truco es el **estilo nominal** de la semana 42: no escribas *Το πείραμα κράτησε δύο χρόνια*, escribí *πείραμα: 2 χρόνια*.",
+                "r": "Al hablar todos rellenan: ***ε…***, eh; ***λοιπόν***, bueno; ***κοιτάξτε***, mire; ***βασικά***, básicamente. No dicen nada, así que dejalas pasar y prestá atención a lo que sigue.",
                 "table": {"head": ["Muletilla", "Para qué", "Castellano"], "rows": [
                     ["ε…", "pensar", "eh…"],
                     ["λοιπόν", "abrir, retomar", "bueno, entonces"],
@@ -138,8 +135,7 @@ WEEK = {
                     ["*Μου 'πε* ότι *θα 'ρθει* αύριο.", "Me dijo que viene mañana."],
                     ["*Το 'χω* ακούσει, αλλά δεν ξέρω *πού 'ναι*.", "Lo escuché nombrar, pero no sé dónde queda."],
                 ],
-                "warn": "*λοιπόν* no es el «luego» de un razonamiento escrito: en la charla es «bueno, entonces». Para una conclusión en un texto serio van *επομένως* o *συνεπώς* (semana 41). Y no copies las muletillas cuando escribís: en un mail formal, *βασικά* y *κοιτάξτε* sobran.",
-                "tip": "*λοιπόν* era en griego antiguo *το λοιπόν*, «lo que queda, lo restante»: «en lo que queda…», «entonces». Lo seguís viendo en *κ.λπ.*, *και λοιπά*, «y lo demás»: el «etcétera» griego.",
+                "warn": "Al escribir, ninguna.",
                 "q": [
                     q("¿Cuál de estas palabras no trae información y podés dejar fuera de tus notas?", "βασικά", ["βασικά", "εμβόλιο", "δύο χρόνια"],
                       why="*βασικά* es una muletilla, «básicamente»; las otras dos son datos."),
@@ -151,7 +147,7 @@ WEEK = {
             },
             {
                 "h": "Η διάγνωση, ο ασθενής: la ciencia habla griego, con trampas",
-                "r": "Las entrevistas largas suelen ser de salud y de ciencia, y ahí el castellano te regala medio diccionario: *η διάγνωση* (diagnóstico), *το σύμπτωμα* (síntoma), *η θεραπεία* (terapia), *ο εγκέφαλος* (encéfalo: el cerebro), *ο πνεύμονας* (el pulmón: neumonía), *ο καρκίνος* (carcinoma: el cáncer), *το μικρόβιο*, *η πανδημία*, *ο πλανήτης*. Pero ojo con cuatro trampas. **El género**: *η μέθοδος* es femenina, aunque termine en -ος, como *η οδός*. **La declinación culta**: *ο ασθενής* (el paciente) se declina como un adjetivo en -ής: *του ασθενούς, οι ασθενείς, των ασθενών*; *το σύμπτωμα* hace *του συμπτώματος, τα συμπτώματα* (semana 34). **El sentido**: *η θεραπεία* es cualquier «tratamiento», no solo la terapia; *το άτομο* es el átomo y también **la persona** (*δέκα ευρώ το άτομο*, diez euros por persona); *το εγκεφαλικό* es el ACV, y *η πίεση* es también la presión arterial (*μου μέτρησε την πίεση*, me tomó la presión). **La palabra que no esperás**: *η εγχείρηση* es la operación (en el quirófano), *το έμφραγμα* el infarto, *το άγχος* el estrés o la ansiedad.",
+                "r": "En las notas de salud el castellano te ayuda: *η διάγνωση*, el diagnóstico; *το σύμπτωμα*, el síntoma; *η θεραπεία*, la terapia. Otras hay que aprenderlas: *ο ασθενής*, el paciente; *η εγχείρηση*, la operación.",
                 "table": {"head": ["Griego", "Formas", "Castellano"], "rows": [
                     ["η μέθοδος", "της μεθόδου, οι μέθοδοι", "el método (¡femenino!)"],
                     ["ο ασθενής", "του ασθενούς, οι ασθενείς", "el paciente"],
@@ -168,8 +164,7 @@ WEEK = {
                     ["Το δείπνο κοστίζει τριάντα ευρώ *το άτομο*.", "La cena cuesta treinta euros por persona."],
                     ["Ο παππούς μου έπαθε *εγκεφαλικό* πέρσι.", "Mi abuelo tuvo un ACV el año pasado."],
                 ],
-                "warn": "*η μέθοδος* lleva artículo y adjetivo femeninos: *μια καινούργια μέθοδος*, no *ένας καινούργιος μέθοδος*. Y *ο ασθενής* no hace *οι ασθενής* en plural: el plural es *οι ασθενείς*, con -είς, como *οι συγγενείς*.",
-                "tip": "*η εγχείρηση* tiene adentro *η χείρ*, la mano: operar es «poner las manos». Es la misma mano de la «cirugía» (*χειρουργία*, trabajo con la mano) y del «quiropráctico». Y *ο πνεύμονας* viene de *πνέω*, soplar: el de «neumonía» y «neumático».",
+                "warn": "Los géneros engañan: ***η** διάγνωση*, ***η** μέθοδος*. Y «los pacientes» es *οι ασθεν**είς***.",
                 "q": [
                     q("«Un método nuevo» es…", "μια καινούργια μέθοδος", ["μια καινούργια μέθοδος", "ένας καινούργιος μέθοδος", "ένα καινούργιο μέθοδο"],
                       why="*μέθοδος* es femenina aunque termine en *-ος*: *μια καινούργια*."),
@@ -181,7 +176,9 @@ WEEK = {
             },
             {
                 "h": "Ίντα κάμνεις; El griego de Chipre (solo reconocer)",
-                "r": "En Chipre se escribe y se enseña el griego estándar (el de las noticias y de la escuela), pero en la calle se habla **το κυπριακό ιδίωμα**, el habla de Chipre, con su propia **προφορά**. Si escuchás una entrevista a un grecochipriota (*ο Ελληνοκύπριος*), vas a reconocer el griego, pero con estas diferencias. **ίντα** es *τι*: *Ίντα κάμνεις;* (Τι κάνεις;); y *κάμνω* es *κάνω*. **έν** es *είναι*: *Πού έν ο Γιώργος;* (Πού είναι ο Γιώργος;); y también se oye *εν* por *δεν*: *Εν ξέρω* (Δεν ξέρω). La κ delante de ε, ι suena como nuestra «ch», y se escribe **τζ**: *τζαι* es *και*. Las consonantes dobles se pronuncian dobles, como en italiano: *θάλασσα* con una σ larga. Y *λαλώ* es *λέω*: *Ίντα λαλείς;* (Τι λες;). No hace falta que lo hables; alcanza con no perderte.",
+                "r": "En Chipre se escribe el mismo griego, pero en la calle se habla otro, *το κυπριακό ιδίωμα*. No hace falta que lo hables. Alcanza con no perderte si escuchás a *ένας Ελληνοκύπριος*, un grecochipriota.",
+                "p": ["Cuatro palabras te salvan. ***Ίντα*** es *τι*: *ίντα κάμνεις;* es *τι κάνεις;*. ***Έν*** es *είναι*: *πού έν ο Γιώργος;*. ***Εν*** es también *δεν*: *εν ξέρω*. Y ***λαλώ*** es *λέω*.",
+                 "También cambia cómo suena, *η προφορά*. *Και* suena «che» y se escribe ***τζαι***, y las letras dobles se oyen largas, como en italiano."],
                 "table": {"head": ["Chipre", "Griego de Atenas", "Castellano"], "rows": [
                     ["Ίντα κάμνεις;", "Τι κάνεις;", "¿Qué hacés?, ¿cómo estás?"],
                     ["Πού έν ο Γιώργος;", "Πού είναι ο Γιώργος;", "¿Dónde está Yorgos?"],
@@ -195,13 +192,12 @@ WEEK = {
                     ["Εγώ *τζαι* η Άννα πάμε στη Λεμεσό.", "Ana y yo vamos a Limasol. (και)"],
                     ["*Εν ξέρω*, ρώτα τον Νίκο.", "No sé, preguntale a Nikos. (Δεν ξέρω)"],
                 ],
-                "warn": "Estas formas no son errores: son otra variedad del griego, con siglos de historia. Pero son **para reconocer**: en un examen o en un mail escribís *τι, είναι, και, δεν*. Y no confundas el *έν* chipriota (es) con el *εν* culto de la semana 40 (*εν τω μεταξύ*), que es «en».",
-                "tip": "El chipriota conserva cosas que el griego de Atenas perdió: las consonantes dobles pronunciadas, como en el griego antiguo, y muchas ν finales (*να φάμεν*). Por eso a un ateniense le suena antiguo y rural a la vez. *το ιδίωμα* viene de *ίδιος*, «propio»: el habla propia de un lugar, como el «idioma» y el «idiotismo» del castellano.",
+                "warn": "No son errores: es otra manera de hablar griego, con siglos de historia. En un mail o en un examen, *τι*, *είναι*, *και*.",
                 "leer": True,
             },
             {
                 "h": "Creta y el Greeklish: ίντα, κουζουλός y «8a ertheis?»",
-                "r": "**Creta** tiene un habla muy viva, y los cretenses la usan con orgullo. También ahí *ίντα* (o *ήντα*) es *τι*: *Ίντα θες;* (¿qué querés?). Como en Chipre, la κ delante de ε, ι suena a menudo como una «ch» (*τσαι* por *και*). Hay palabras propias, como **κουζουλός** (loco), y muchos apellidos terminan en **-άκης** (*Καζαντζάκης*, *Θεοδωράκης*). Se canta la **μαντινάδα**, dos versos de quince sílabas que riman, muchas veces improvisados, con la lira cretense. Si alguien tiene *κρητική προφορά* (acento cretense), lo reconocés por esa «ch» y por la melodía. El **Greeklish** (*Greek* + *English*) es otra cosa: el griego escrito con letras latinas, como se escribía en los celulares y en internet de los años noventa, cuando las pantallas no tenían letras griegas. Todavía se ve en mensajes: *Ti kaneis? 8a ertheis avrio?* Hay dos maneras de transcribir: por el **sonido** (*i* para η, ι, υ, ει, οι; *th* para θ; *ks* para ξ) y por la **forma** de la letra (*8* para θ, *3* para ξ, *w* para ω, *x* para χ). Para pasarlo a griego tenés que saber la palabra: elegir entre η, ι, υ, ει, οι, entre ο y ω, poner el acento y el «;».",
+                "r": "En Creta vas a oír *ίντα* por *τι*, y *κουζουλός* por «loco». Y en los chats vas a leer griego con letras nuestras, el *Greeklish*: *8a ertheis?* es *Θα έρθεις;*, con el 8 en lugar de la *Θ*.",
                 "table": {"head": ["Greeklish", "Letra", "Ejemplo", "Griego"], "rows": [
                     ["8 / th", "θ", "8a / tha", "θα"],
                     ["3 / ks", "ξ", "3erw / kserw", "ξέρω"],
@@ -216,8 +212,6 @@ WEEK = {
                     ["Μιλάει με *κρητική προφορά*.", "Habla con acento cretense."],
                     ["*Ti kaneis? 8a ertheis avrio?* → Τι κάνεις; Θα έρθεις αύριο;", "¿Cómo estás? ¿Venís mañana?"],
                 ],
-                "warn": "Pasar Greeklish a griego es justo lo difícil para un hispanohablante: *kaneis* puede ser *κάνεις* (hacés) o *κανείς* (nadie), según dónde va el acento, y la *i* puede ser cinco letras distintas. No adivines: pensá qué palabra es y cómo se escribe. Y una pregunta en griego termina en «;», aunque el Greeklish ponga «?».",
-                "tip": "El griego en letras latinas es más viejo que internet: en las islas del Egeo, los griegos católicos de Quíos, Siros o Naxos escribieron durante siglos su griego con el alfabeto latino. A esa escritura se la llamó *φραγκοχιώτικα*, «el griego de los francos de Quíos».",
                 "q": [
                     q("En Greeklish, *8a* es…", "θα", ["θα", "βα", "να"],
                       why="El 8 se parece a la *θ*: *8a* es *θα*."),

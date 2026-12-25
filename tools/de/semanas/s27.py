@@ -39,7 +39,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "werden + participio",
-                "r": "La pasiva pone adelante **lo que se hace**, no quién lo hace. Se arma con ***werden* conjugado** + **participio II** al final (el mismo del Perfekt). En castellano decimos «se separa la basura» o «la basura es separada»; en alemán: *Der Müll **wird** getrennt*.",
+                "r": "Cuando importa lo que se hace y no quién lo hace, va *werden* con el verbo en *ge-*: *der Müll **wird getrennt***, la basura se separa. Se llama voz pasiva.",
+                "p": ["*Werden* ya tenía otro trabajo, el futuro, y se distinguen por lo que cierra la frase. *Ich werde **fragen***, voy a preguntar. *Ich werde **gefragt***, me preguntan."],
                 "table": {"head": ["Persona", "werden", "Ejemplo"], "rows": [
                     ["ich", "werde", "Ich werde oft gefragt."],
                     ["du", "wirst", "Du wirst abgeholt."],
@@ -53,8 +54,6 @@ WEEK = {
                     ["Hier *wird* Papier *recycelt*.", "Acá se recicla papel."],
                     ["Die Flaschen *werden* zuerst *gewaschen*.", "Primero se lavan las botellas."],
                 ],
-                "warn": "*werden* ya lo conocés como futuro (*Ich werde lernen*) y como «ponerse, volverse» (*Es wird kalt*). Fijate qué lo acompaña: con **infinitivo** es futuro; con **participio**, pasiva. *Ich werde fragen* (voy a preguntar) ≠ *Ich werde gefragt* (me preguntan).",
-                "tip": "El participio va al final, como en el Perfekt: es el mismo corchete verbal de siempre.",
                 "more": ["También lo ves en el sujeto: *Wir werden die Fenster putzen* (limpiamos nosotros: futuro); *Die Fenster werden geputzt* (las ventanas no limpian nada, se limpian: pasiva)."],
                 "q": [
                     q("Completá: *Die Flaschen ___ gesammelt.*", "werden", ["werden", "wird", "wirst"],
@@ -65,14 +64,14 @@ WEEK = {
             },
             {
                 "h": "De la activa a la pasiva",
-                "r": "El **acusativo** de la oración activa pasa a ser el **sujeto** (nominativo) de la pasiva, y *werden* concuerda con él. El sujeto de la activa (*man, die Stadt*…) desaparece, o se nombra con *von* (lo ves en la parte 2).",
+                "r": "Lo que recibía la acción pasa a mandar: *man trennt **den** Müll*, ***der** Müll wird getrennt*. El artículo cambia, y *werden* lo sigue: uno, *wird*; varios, *werden*.",
                 "table": {"head": ["Activa", "Pasiva"], "rows": [
                     ["Man trennt *den* Müll.", "*Der* Müll wird getrennt."],
                     ["Man sammelt *die* Flaschen.", "*Die* Flaschen werden gesammelt."],
                     ["Die Stadt baut *einen* Park.", "*Ein* Park wird gebaut."],
                     ["Man verbraucht viel Energie.", "Viel Energie wird verbraucht."],
                 ]},
-                "warn": "*den Müll* pasa a ***der** Müll*: el artículo cambia porque ya no es objeto sino sujeto. *Den Müll wird getrennt* está mal.",
+                "warn": "***Den** Müll wird getrennt* deja la basura como estaba. Ahora es ella la que manda: ***der** Müll*.",
                 "more": [
                     "Solo el acusativo se vuelve sujeto. Un dativo sigue siendo dativo y *werden* queda en singular: *Man hilft mir* → *Mir wird geholfen* (me ayudan).",
                     "*man* + activa y la pasiva dicen casi lo mismo: *Man trennt den Müll* = *Der Müll wird getrennt*. La pasiva suena más a texto escrito.",
@@ -86,14 +85,12 @@ WEEK = {
             },
             {
                 "h": "La pasiva en la subordinada",
-                "r": "Con *dass, weil, wenn*… el verbo conjugado va al **final**: primero el participio y después *werden*: *…, weil der Müll getrennt **wird***.",
+                "r": "Detrás de *weil* o *dass*, *wird* se va al final de todo: *weil der Müll getrennt **wird***. Es la regla de la semana 18, sin nada nuevo.",
                 "ex": [
                     ["Ich weiß, dass hier Glas *recycelt wird*.", "Sé que acá se recicla vidrio."],
                     ["Das ist wichtig, weil zu viel Plastik *verbraucht wird*.", "Es importante porque se consume demasiado plástico."],
                     ["Weißt du, wann der Müll *abgeholt wird*?", "¿Sabés cuándo pasan a buscar la basura?"],
                 ],
-                "warn": "El orden es participio + *werden*, nunca al revés: *…, dass der Müll getrennt wird*, no *…, dass der Müll wird getrennt*.",
-                "tip": "Es la regla de la semana 18: en la subordinada, el verbo conjugado cierra la oración. La pasiva no cambia nada.",
                 "q": [
                     q("Completá: *Ich glaube, dass das Papier ___.*", "recycelt wird", ["recycelt wird", "wird recycelt", "recycelt werden"],
                       why="Con *dass* el conjugado, *wird*, cierra la oración; el participio va justo antes. *Papier* es uno solo: *wird*."),
@@ -103,7 +100,7 @@ WEEK = {
             },
             {
                 "h": "En pasado: wurde + participio",
-                "r": "Para contar qué **se hizo**, sobre todo por escrito, se usa el **Präteritum de *werden***: ***wurde*** + participio. *Die Fabrik wurde 1960 gebaut* = la fábrica se construyó (fue construida) en 1960.",
+                "r": "En pasado, *wurde*: *die Fabrik **wurde** 1960 **gebaut***, la fábrica se construyó en 1960. Es lo que más vas a leer en noticias y carteles.",
                 "table": {"head": ["Persona", "werden (Präteritum)"], "rows": [
                     ["ich", "wurde"],
                     ["du", "wurdest"],
@@ -117,8 +114,7 @@ WEEK = {
                     ["Früher *wurde* der Müll nicht *getrennt*.", "Antes no se separaba la basura."],
                     ["Die ersten Windräder *wurden* hier vor 30 Jahren *aufgestellt*.", "Los primeros molinos de viento se instalaron acá hace 30 años."],
                 ],
-                "warn": "*wurde* (se hizo, fue) y *würde* (haría, semana 25) se distinguen solo por la diéresis, y cambian todo: *Das Haus wurde verkauft* = la casa se vendió; *Ich würde das Haus verkaufen* = yo vendería la casa.",
-                "tip": "*ich wurde* y *er wurde* son iguales, sin -t, como *ich war / er war*.",
+                "warn": "*W**u**rde* es «se hizo», y *w**ü**rde*, «haría». Los puntitos otra vez.",
                 "q": [
                     q("Completá: *Die Flaschen ___ gestern abgeholt.*", "wurden", ["wurden", "wurde", "würden"],
                       why="*Flaschen* es plural y fue ayer: *wurden*. *würden*, con diéresis, es imaginado."),
@@ -128,14 +124,13 @@ WEEK = {
             },
             {
                 "h": "¿Por quién? von + dativo",
-                "r": "Si querés decir **quién** hace la acción —una persona, una institución—, usás ***von* + dativo**: *von der Stadt, vom (= von dem) Hausmeister, von den Nachbarn*. Es nuestro «por»: «fue organizado por los vecinos».",
+                "r": "Si querés decir quién lo hizo, va con *von*: *das Fest wird **von den** Nachbarn organisiert*, la fiesta la organizan los vecinos. Casi siempre no hace falta decirlo.",
                 "ex": [
                     ["Das Projekt wird *von der* Stadt finanziert.", "El proyecto es financiado por la ciudad."],
                     ["Die Tonnen werden *vom* Hausmeister an die Straße gestellt.", "El encargado saca los tachos a la calle."],
                     ["Der Park wurde *von den* Nachbarn gereinigt.", "El parque fue limpiado por los vecinos."],
                 ],
-                "warn": "El «por» de la pasiva no es *für*: *für* es «para». *Das Projekt wird für die Stadt finanziert* sería «para la ciudad».",
-                "tip": "Casi siempre el agente se calla: si no importa o es obvio, la pasiva va sin *von*. Por eso es tan común en noticias e instrucciones.",
+                "warn": "Nuestro «por» acá no es *für*, que es «para».",
                 "q": [
                     q("Completá: *Das Fest wird ___ den Schülern organisiert.*", "von", ["von", "für", "mit"],
                       why="El que lo hace, en la pasiva, va con *von* y dativo. *für* sería para quién se hace."),
@@ -145,7 +140,7 @@ WEEK = {
             },
             {
                 "h": "¿A través de qué? durch + acusativo",
-                "r": "Con ***durch* + acusativo** nombrás el **medio o la causa**: algo que no actúa por voluntad propia (un fenómeno, un proceso, un intermediario): *durch den Sturm, durch das Abwasser, durch den Verkehr*.",
+                "r": "Si lo que lo causó no decide nada, como una tormenta o el plástico, va *durch*: *das Meer wird **durch** Plastik verschmutzt*. *Von* es para el que lo hace, y *durch*, para lo que lo provoca.",
                 "table": {"head": ["von + dativo", "durch + acusativo"], "rows": [
                     ["quién actúa (persona, institución)", "medio, causa, intermediario"],
                     ["*von der Regierung* beschlossen", "*durch ein neues Gesetz* geregelt"],
@@ -156,7 +151,7 @@ WEEK = {
                     ["Viele Bäume wurden *durch den Sturm* zerstört.", "Muchos árboles fueron destruidos por la tormenta."],
                     ["Die Luft wird *durch den Verkehr* belastet.", "El aire se contamina por el tránsito."],
                 ],
-                "warn": "*durch* pide **acusativo**: *durch **den** Sturm*, no *durch dem Sturm*. Y *von* pide **dativo**: *von **dem** (vom) Hausmeister*.",
+                "warn": "Cada una con su caso: *durch **den** Sturm*, *von **dem** Nachbarn*.",
                 "more": ["Con fuerzas de la naturaleza también vas a oír *von*: *vom Sturm zerstört*. Con un medio o una causa, *durch* es la opción segura."],
                 "q": [
                     q("Completá: *Das Meer wird ___ Plastik verschmutzt.*", "durch", ["durch", "von", "für"],
@@ -167,16 +162,15 @@ WEEK = {
             },
             {
                 "h": "Pasiva sin sujeto: Hier wird geraucht",
-                "r": "Con verbos sin acusativo (*rauchen, tanzen, arbeiten, feiern, lachen*…) podés armar una pasiva **sin sujeto**: solo importa que la acción **ocurre**. El verbo va en **3.ª persona singular** (*wird, wurde*). Si nada ocupa el casillero 1, entra un ***es*** de relleno, que desaparece cuando otra cosa va adelante.",
+                "r": "Es nuestro «acá se fuma», «acá se trabaja»: *hier **wird geraucht***, *hier **wird gearbeitet***. No hay nadie que mande, así que va siempre *wird*, en singular.",
+                "p": ["Si no hay nada para poner adelante, se pone *es*: ***es** wird getanzt*. Si hay, el *es* desaparece: ***hier** wird getanzt*."],
                 "ex": [
                     ["Hier *wird* nicht *geraucht*.", "Acá no se fuma."],
                     ["Am Sonntag *wird* nicht *gearbeitet*.", "El domingo no se trabaja."],
                     ["*Es wird* getanzt und gelacht.", "Se baila y se ríe."],
                     ["Gestern *wurde* lange *gefeiert*.", "Ayer se festejó hasta tarde."],
                 ],
-                "warn": "El *es* de relleno solo vive en el casillero 1: *Es wird hier getanzt*, pero *Hier wird getanzt*. *Hier wird es getanzt* está mal.",
                 "more": ["Si hay un sujeto de verdad, el verbo concuerda con él aunque adelante esté el *es*: *Es **werden** zu viele Flaschen weggeworfen* (se tiran demasiadas botellas)."],
-                "tip": "Es nuestro «se» impersonal: se fuma, se trabaja, se baila. También podés decirlo con *man*: *Hier raucht man nicht*.",
                 "q": [
                     q("Completá: *Am Wochenende ___ nicht gearbeitet.*", "wird", ["wird", "werden", "wirst"],
                       why="Nadie es el sujeto: el verbo queda en singular, *wird*. El plural engañaría: *am Wochenende* solo dice cuándo."),
@@ -186,7 +180,7 @@ WEEK = {
             },
             {
                 "h": "Describir un proceso",
-                "r": "Para explicar **cómo se hace** algo (reciclar, fabricar, reparar), la fórmula de manual es pasiva + conectores de orden: *zuerst, dann, danach, anschließend, zum Schluss*. Después del conector, el verbo va **segundo**.",
+                "r": "Para explicar cómo se hace algo, poné los pasos en orden: ***zuerst** wird das Glas gesammelt, **dann** wird es geschmolzen*. Después de *zuerst*, *dann* o *danach* va el verbo.",
                 "table": {"head": ["Paso", "Cómo se recicla el vidrio"], "rows": [
                     ["1. zuerst", "Zuerst wird das Glas gesammelt."],
                     ["2. dann", "Dann wird es nach Farben sortiert."],
@@ -198,8 +192,6 @@ WEEK = {
                     ["*Zuerst werden* die Flaschen *gewaschen*.", "Primero se lavan las botellas."],
                     ["*Danach wird* das Papier *getrocknet*.", "Después se seca el papel."],
                 ],
-                "warn": "*Dann wird es sortiert*, no *Dann es wird sortiert*: el conector ocupa el casillero 1 y el verbo va segundo.",
-                "tip": "El *es* de *Dann wird es sortiert* no es de relleno: reemplaza a *das Glas*, es un sujeto de verdad.",
                 "q": [
                     q("Completá: *Zuerst ___ das Glas gesammelt.*", "wird", ["wird", "werden", "wirst"],
                       why="El vidrio es uno solo, *das Glas*: *wird*."),
@@ -209,7 +201,9 @@ WEEK = {
             },
             {
                 "h": "lassen: mandar a hacer y dejar",
-                "r": "*lassen* (*du lässt, er lässt*; Präteritum *ließ*) tiene dos usos frecuentes. Con **otro verbo en infinitivo** al final, como un modal: (1) **hacer que otro lo haga**: *Ich lasse das Auto reparieren* = llevo el auto a arreglar; (2) **dejar, permitir**: *Lass mich das machen!* = dejame hacerlo a mí. **Sin otro verbo**, es **dejar algo en un lugar**: *Ich lasse den Schirm im Auto*. En el Perfekt: con otro verbo, **doble infinitivo** (*habe … reparieren lassen*); sin otro verbo, **participio** (*habe … gelassen*).",
+                "r": "*Lassen* con otro verbo es hacer que lo haga otro: *ich **lasse** das Auto **reparieren***, llevo el auto a arreglar. También es dejar hacer: ***lass** mich das **machen**!*, dejame a mí.",
+                "p": ["Solo, es dejar algo en un lugar: *ich **lasse** den Schirm im Auto*.",
+                 "En pasado, si hay otro verbo, *lassen* queda sin cambiar: *ich habe das Auto reparieren **lassen***. Si está solo, *gelassen*: *ich habe den Schirm im Auto **gelassen***."],
                 "table": {"head": ["Alemán", "Castellano", "Uso"], "rows": [
                     ["Ich lasse das Auto reparieren.", "Llevo el auto a arreglar.", "mandar a hacer"],
                     ["Ich lasse mir die Haare schneiden.", "Me corto el pelo (en la peluquería).", "mandar a hacer (a mí)"],
@@ -223,8 +217,7 @@ WEEK = {
                     ["*Lass* mich in Ruhe!", "¡Dejame en paz!"],
                     ["Wo hast du den Schlüssel *gelassen*?", "¿Dónde dejaste la llave?"],
                 ],
-                "warn": "«Me corté el pelo» en castellano no dice si fuiste a la peluquería. En alemán sí: *Ich habe mir die Haare geschnitten* = me lo corté yo mismo (con tijera, en casa). Si te lo cortó otro: *Ich habe mir die Haare schneiden lassen*. Lo mismo con «me arreglé el auto», «me hice un tatuaje», etc.",
-                "tip": "Pensá en la pasiva: *Das Auto wird repariert* (alguien lo arregla). Con *lassen* decís, además, que **vos** lo encargaste: *Ich lasse das Auto reparieren*.",
+                "warn": "«Me corté el pelo» no dice quién lo cortó. En alemán sí. En la peluquería, *ich habe mir die Haare schneiden **lassen***. En casa con una tijera, *ich habe mir die Haare **geschnitten***.",
                 "q": [
                     q("*Ich lasse meinen Computer reparieren* significa…", "Llevo la computadora a arreglar.", ["Llevo la computadora a arreglar.", "Arreglo mi computadora yo mismo.", "Dejo de arreglar la computadora."],
                       why="*lassen* + infinitivo es que lo haga otro. Si lo arreglás vos, *Ich repariere meinen Computer*."),

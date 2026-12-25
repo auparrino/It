@@ -31,7 +31,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "Έγραφα: escribía",
-                "r": "Mirá estas dos: *Χθες έγραψα ένα γράμμα* (ayer escribí una carta) y *Τότε έγραφα γράμματα κάθε μέρα* (en ese entonces escribía cartas todos los días). La diferencia es una letra: el aoristo sale del tema de *θα* (*γράψ-*), y el **imperfecto**, del tema del **presente** (*γράφ-*). Lo demás ya lo sabés: las terminaciones **-α, -ες, -ε, -αμε, -ατε, -αν**, el acento en la antepenúltima y el aumento *έ-* cuando el verbo es corto.",
+                "r": "*Έγρα**ψ**α* es «escribí», y *έγρα**φ**α*, «escribía». Cambia una letra. «Escribía» sale del presente: *γρά**φ**ω*, *έγρα**φ**α*.",
+                "p": ["Los finales son los del pasado que ya sabés. Sacale la *-ω* al presente, poné *-α* y corré la fuerza hacia atrás: *διαβάζω*, *διάβαζα*; *μένω*, *έμενα*; *παίζω*, *έπαιζα*.",
+                 "Este pasado se llama *imperfecto*, y el otro, *aoristo*."],
                 "table": {"head": ["", "γράφω", "διαβάζω", "δουλεύω", "En castellano"], "rows": [
                     ["εγώ", "έγραφα", "διάβαζα", "δούλευα", "escribía, leía, trabajaba"],
                     ["εσύ", "έγραφες", "διάβαζες", "δούλευες", "escribías…"],
@@ -47,8 +49,7 @@ WEEK = {
                     ["Τα παιδιά *έτρεχαν* στον δρόμο.", "Los chicos corrían por la calle."],
                     ["Κάθε βράδυ *διάβαζες* ένα παραμύθι.", "Todas las noches leías un cuento."],
                 ],
-                "warn": "El error típico es quedarse con el tema del aoristo: *έγραψα* es «escribí»; «escribía» es *έγραφα*. Y el aumento se cae cuando ya hay tres sílabas: *γράφαμε*, no *έγραφαμε*. El acento, en la antepenúltima: *διάβαζα*, no *διαβάζα*.",
-                "tip": "Receta: agarrá el presente, sacale la *-ω*, poné *-α* y subí el acento. *παίζω* → *έπαιζα*, *μένω* → *έμενα*, *τρέχω* → *έτρεχα*, *χορεύω* → *χόρευα*, *αρχίζω* → *άρχιζα*. Y *το σχολείο* viene de *σχολή*, que para los antiguos era… el tiempo libre: de ahí «escuela».",
+                "warn": "La *έ-* se cae cuando la palabra ya es larga: *γράφαμε*, escribíamos.",
                 "more": [
                     "En *κάνω* y *περιμένω* el presente y el tema de *θα* son iguales, así que el imperfecto y el aoristo también: *έκανα* es «hacía» e «hice»; *περίμενα*, «esperaba» y «esperé». El contexto lo aclara.",
                     "Vas a oír también *γράφανε, παίζανε* por *έγραφαν, έπαιζαν*: es lo mismo, más coloquial.",
@@ -64,7 +65,8 @@ WEEK = {
             },
             {
                 "h": "Los que hay que saber: έλεγα, έτρωγα, πήγαινα, έβλεπα",
-                "r": "Los verbos más usados tienen alguna vuelta. *λέω, τρώω, ακούω* y *κλαίω* meten una **γ**: *έλεγα, έτρωγα, άκουγα, έκλαιγα*. *πάω* usa su forma larga, *πηγαίνω*: *πήγαινα*. *βλέπω* es regular: *έβλεπα* (el raro era el aoristo, *είδα*). Y *θέλω* y *ξέρω* llevan el aumento con **η**: *ήθελα, ήξερα*.",
+                "r": "Los más usados tienen alguna vuelta. A cuatro les aparece una *γ*: ***έλεγα***, decía; ***έτρωγα***, comía; ***άκουγα***, oía; ***έκλαιγα***, lloraba. «Iba» es ***πήγαινα***, y «veía», ***έβλεπα***.",
+                "p": ["*Θέλω* y *ξέρω* empiezan con *ή-*: ***ήθελα***, quería; ***ήξερα***, sabía. Sirven también para «quise» y «supe»."],
                 "table": {"head": ["Presente", "Imperfecto (yo)", "Nosotros", "Castellano", "Aoristo, para comparar"], "rows": [
                     ["λέω", "έλεγα", "λέγαμε", "decía", "είπα"],
                     ["τρώω", "έτρωγα", "τρώγαμε", "comía", "έφαγα"],
@@ -85,8 +87,7 @@ WEEK = {
                     ["Δεν *ήξερα* ελληνικά τότε.", "En ese entonces no sabía griego."],
                     ["Το μικρό κορίτσι *έκλαιγε* συχνά.", "La nena lloraba seguido."],
                 ],
-                "warn": "*πήγα* es «fui» y *πήγαινα* es «iba»: no los mezcles. Y *ήθελα, ήξερα, είχα, ήμουν* casi no usan otro pasado: sirven también para «quería» y «quise», «sabía» y «supe», «tenía» y «tuve».",
-                "tip": "*θα ήθελα* (quisiera), que usás desde la semana 9 para pedir, es este mismo *ήθελα* con *θα* delante. Ya lo tenías en la boca.",
+                "warn": "*Πήγα* es «fui», y *πήγαινα*, «iba».",
                 "q": [
                     q("¿Cómo se dice «iba»?", "πήγαινα", ["πήγαινα", "πήγα", "πάω"],
                       why="*Πήγαινα* es iba; *πήγα*, fui. *Πάω* es voy."),
@@ -98,7 +99,7 @@ WEEK = {
             },
             {
                 "h": "Μιλούσα: los verbos en -άω y en -ώ",
-                "r": "Los verbos del tipo B (*μιλάω, αγαπάω, ξυπνάω*) y los en *-ώ* (*μπορώ, ζω, οδηγώ*) hacen el imperfecto con **-ούσα**. El acento queda fijo en *-ού-* y no hay aumento: *μιλούσα, μιλούσες, μιλούσε, μιλούσαμε, μιλούσατε, μιλούσαν*.",
+                "r": "Los que terminan en *-άω* o en *-ώ* llevan *-ούσα*: *μιλ**ούσα***, hablaba; *αγαπ**ούσε***, amaba; *μπορ**ούσαμε***, podíamos. La fuerza no se mueve de *-ού-*.",
                 "table": {"head": ["", "μιλάω", "μπορώ", "ζω", "En castellano"], "rows": [
                     ["εγώ", "μιλούσα", "μπορούσα", "ζούσα", "hablaba, podía, vivía"],
                     ["εσύ", "μιλούσες", "μπορούσες", "ζούσες", "hablabas…"],
@@ -114,8 +115,7 @@ WEEK = {
                     ["Τότε *ζούσαμε* σε ένα μικρό χωριό.", "En ese entonces vivíamos en un pueblo chico."],
                     ["Δεν *μπορούσα* να κοιμηθώ.", "No podía dormirme."],
                 ],
-                "warn": "Acá no va *έ-* ni el acento sube: *μιλούσα*, no *έμιλα* ni *μίλουσα*. Y cuidado con el parecido: *μίλησα* es «hablé» (aoristo), *μιλούσα* es «hablaba».",
-                "tip": "*πολεμάω* → *πολεμούσα*: de *πόλεμος*, guerra, sale «polémica». Y *χορεύω* (bailar; *χόρευα*) viene de *χορός*: de ahí «coro» y «coreografía».",
+                "warn": "*Μίλ**ησα*** es «hablé», y *μιλ**ούσα***, «hablaba». Acá no va ninguna *έ-*.",
                 "more": ["Con los verbos en -άω vas a oír otra forma, sobre todo en el sur de Grecia: *μίλαγα, μίλαγες, μίλαγε, μιλάγαμε…* Vale lo mismo que *μιλούσα*. Reconocela; para escribir, quedate con *-ούσα*."],
                 "q": [
                     q("¿Cuál es el imperfecto de *αγαπάω* (yo)?", "αγαπούσα", ["αγαπούσα", "αγάπησα", "αγαπάω"],
@@ -128,7 +128,8 @@ WEEK = {
             },
             {
                 "h": "Ερχόμουν: los verbos en -μαι",
-                "r": "El pasado de *είμαι* ya lo sabés: *ήμουν, ήσουν, ήταν, ήμασταν, ήσασταν*. Los verbos en *-μαι* riman con él: **-όμουν, -όσουν, -όταν, -όμασταν, -όσασταν, -ονταν**. *έρχομαι* → *ερχόμουν* (venía). Los en *-άμαι* hacen lo mismo: *κοιμάμαι* → *κοιμόμουν* (dormía).",
+                "r": "Los que terminan en *-μαι* riman con *ήμουν*, era: ***ήμουν***, *ερχ**όμουν***, venía; ***ήσουν***, *ερχ**όσουν***; ***ήταν***, *ερχ**όταν***.",
+                "p": ["Los de *-άμαι*, igual: *κοιμ**όμουν***, dormía. Si sabés *ήμουν* entero, ya los sabés todos."],
                 "table": {"head": ["", "έρχομαι", "σηκώνομαι", "κοιμάμαι", "En castellano"], "rows": [
                     ["εγώ", "ερχόμουν", "σηκωνόμουν", "κοιμόμουν", "venía, me levantaba, dormía"],
                     ["εσύ", "ερχόσουν", "σηκωνόσουν", "κοιμόσουν", "venías…"],
@@ -144,8 +145,7 @@ WEEK = {
                     ["Οι φίλοι μου *έρχονταν* στο σπίτι κάθε Σάββατο.", "Mis amigos venían a casa todos los sábados."],
                     ["Δεν *θυμόσουν* ποτέ τα γενέθλιά μου!", "¡Nunca te acordabas de mi cumpleaños!"],
                 ],
-                "warn": "No confundas con el aoristo de la semana 19: *σηκώθηκα* es «me levanté» (una vez); *σηκωνόμουν* es «me levantaba». Y en «ellos», en los en -ομαι, el acento va más atrás: *έρχονταν, σηκώνονταν*.",
-                "tip": "Si dudás, pensá en *ήμουν*: *ήμουν* → *ερχόμουν*, *ήσουν* → *ερχόσουν*, *ήταν* → *ερχόταν*, *ήμασταν* → *ερχόμασταν*. Es la misma música.",
+                "warn": "*Σηκώθηκα* es «me levanté», una vez. *Σηκωνόμουν*, «me levantaba».",
                 "more": ["Coloquialmente se oyen formas más largas: *ερχόμουνα, ερχόσουνα, ερχότανε*, y en «ellos», *ερχόντουσαν*. Son las mismas."],
                 "q": [
                     q("«Me levantaba» es…", "σηκωνόμουν", ["σηκωνόμουν", "σηκώθηκα", "σηκώνομαι"],
@@ -158,15 +158,16 @@ WEEK = {
             },
             {
                 "h": "Cuándo va: lo que se hacía seguido y cómo eran las cosas",
-                "r": "Acá el castellano te lo regala: donde decís «jugaba, iba, vivía», va el imperfecto; donde decís «jugué, fui», va el aoristo. El imperfecto cuenta lo que se **repetía** (*κάθε καλοκαίρι πηγαίναμε στο νησί*) y **cómo eran** las cosas (*το σπίτι ήταν μικρό και είχε μια αυλή*). Suele venir con *κάθε μέρα, πάντα, συχνά, τότε* (en ese entonces) y *παλιά* (antes, en otra época).",
+                "r": "Acá el castellano ayuda. Donde decís «jugaba», «iba» o «vivía», va este pasado. Donde decís «jugué» o «fui», el otro.",
+                "p": ["Sirve para lo que se repetía, *κάθε καλοκαίρι **πηγαίναμε** στο νησί*, y para contar cómo eran las cosas, *το σπίτι **ήταν** μικρό*."],
                 "ex": [
                     ["Κάθε καλοκαίρι *πηγαίναμε* στο χωριό.", "Todos los veranos íbamos al pueblo."],
                     ["Πέρσι *πήγαμε* μία φορά στο χωριό.", "El año pasado fuimos una vez al pueblo."],
                     ["Παλιά οι άνθρωποι *έγραφαν* γράμματα.", "Antes la gente escribía cartas."],
                     ["Το σχολείο μου *ήταν* παλιό και *είχε* μια μεγάλη αυλή.", "Mi escuela era vieja y tenía un patio grande."],
                 ],
-                "warn": "Para «solía ir» no busques un verbo «soler»: el imperfecto solo ya lo dice, *πήγαινα*. Y no pongas imperfecto por costumbre si fue una sola vez: *χθες πήγα* (ayer fui), no *χθες πήγαινα*.",
-                "tip": "*παλιός* (viejo, de antes) es el «paleo-» de «paleolítico»; *αρχαίος* (antiguo, de la Antigüedad) es el de «arqueología». Una casa es *παλιό σπίτι*; el Partenón es *αρχαίος ναός*. Y *το ζώο* (animal) está en «zoológico».",
+                "warn": "«Solía ir» no tiene verbo propio. Alcanza con *πήγαινα*.",
+                "tip": "Hay dos «viejo». Una casa es *παλιό σπίτι*. Un templo de la Antigüedad, *αρχαίος ναός*.",
                 "more": ["La semana que viene se ven los dos pasados juntos en la misma oración («leía cuando sonó el teléfono»). Por ahora: lo de siempre, imperfecto; lo de una vez, aoristo."],
                 "q": [
                     q("«Todos los domingos comíamos en lo de mi abuela»: ¿qué pasado va?", "imperfecto: τρώγαμε", ["imperfecto: τρώγαμε", "aoristo: φάγαμε", "cualquiera de los dos"],
@@ -179,7 +180,7 @@ WEEK = {
             },
             {
                 "h": "Όταν ήμουν παιδί… y δεν … πια",
-                "r": "*όταν* es «cuando» (sin pregunta; el de preguntar es *πότε;*). *Όταν ήμουν παιδί* es la frase para abrir cualquier recuerdo: «cuando era chico». Y para cerrar, **δεν … πια**: «ya no». *πια* va después del verbo: *δεν παίζω πια*, ya no juego.",
+                "r": "Para abrir un recuerdo, ***όταν ήμουν παιδί***, cuando era chico. Para cerrarlo, ***δεν … πια***, ya no: ***δεν** παίζω **πια***, ya no juego.",
                 "ex": [
                     ["*Όταν* ήμουν παιδί, είχα ένα ποδήλατο.", "Cuando era chico, tenía una bicicleta."],
                     ["*Όταν* ήμασταν μικροί, μέναμε στο χωριό.", "Cuando éramos chicos, vivíamos en el pueblo."],
@@ -187,8 +188,7 @@ WEEK = {
                     ["Ο παππούς *δεν* δουλεύει *πια*.", "El abuelo ya no trabaja."],
                     ["*Πότε* ήρθες; – *Όταν* τελείωσε το μάθημα.", "¿Cuándo viniste? – Cuando terminó la clase."],
                 ],
-                "warn": "Dos trampas. «Cuando» sin pregunta no es *πότε*: es *όταν*. Y «ya no» no se arma con *ήδη* (ese es el «ya» de «ya llegué»): es *δεν … πια*. Sin *δεν*, la frase queda coja.",
-                "tip": "*το παιδί* viene del griego antiguo *παις, παιδός*: de ahí «pediatra» y «pedagogo». Y *το παιχνίδι* (juego, juguete) y *παίζω* son de la misma familia: jugar es cosa de chicos.",
+                "warn": "*Πότε* solo pregunta: *πότε ήρθες;* El «cuando» que cuenta es *όταν*. Y «ya no» necesita siempre su *δεν*.",
                 "q": [
                     q("«Cuando era chica» es…", "Όταν ήμουν παιδί", ["Όταν ήμουν παιδί", "Πότε ήμουν παιδί", "Τότε ήμουν παιδί"],
                       why="*Όταν* cuenta y *Πότε* pregunta; *Τότε* es «entonces»."),
@@ -200,7 +200,8 @@ WEEK = {
             },
             {
                 "h": "Οι παππούδες: plurales con una sílaba más",
-                "r": "Algunos sustantivos de todos los días hacen el plural sumando una sílaba: **-δες**. Son los masculinos en *-άς, -ές, -ούς* con el acento al final (*ο ψαράς, ο καφές, ο παππούς*), algunos en *-ης* (*ο μανάβης*) y los femeninos como *η γιαγιά* y *η μαμά*. El acusativo plural es igual al nominativo; solo cambia el artículo: *οι παππούδες, τους παππούδες*.",
+                "r": "Algunas palabras de todos los días suman *-δες* en plural: *ο παππούς*, *οι παππού**δες***; *η γιαγιά*, *οι γιαγιά**δες***; *ο καφές*, *οι καφέ**δες***.",
+                "p": ["Van así casi todos los masculinos con la fuerza al final, en *-άς*, *-ές* y *-ούς*, y también *η μαμά*."],
                 "table": {"head": ["Singular", "Plural", "Acusativo plural", "Castellano"], "rows": [
                     ["ο παππούς", "οι παππούδες", "τους παππούδες", "los abuelos"],
                     ["η γιαγιά", "οι γιαγιάδες", "τις γιαγιάδες", "las abuelas"],
@@ -218,8 +219,7 @@ WEEK = {
                     ["Οι *ψαράδες* έφευγαν πολύ νωρίς.", "Los pescadores salían muy temprano."],
                     ["Η μαμά έκανε *κεφτέδες* κάθε Κυριακή.", "Mamá hacía albóndigas todos los domingos."],
                 ],
-                "warn": "No armes estos plurales como los de *ο φίλος → οι φίλοι*: *οι παπποί* y *οι καφοί* no existen. Y *οι παππούδες* son «los abuelos» en general, el abuelo y la abuela juntos, como en castellano.",
-                "tip": "El genitivo plural es fácil: *των παππούδων, των γιαγιάδων, των ψαράδων*. Y fijate cuántos oficios terminan en *-άς*: *ο ψαράς* (de *ψάρι*) es el que pesca.",
+                "tip": "*Οι παππούδες* son los abuelos, el abuelo y la abuela juntos.",
                 "q": [
                     q("¿Cuál es el plural de *ο καφές*?", "οι καφέδες", ["οι καφέδες", "οι καφές", "τον καφέ"],
                       why="*καφές* agrega una sílaba, *-δες*: *οι καφέδες*."),

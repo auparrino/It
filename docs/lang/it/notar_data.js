@@ -101,7 +101,7 @@
       }
     },
     14: {
-      "El mecanismo": {
+      "Mi piace, mi piacciono": {
         ex: [["Mi *piace* il caffè.", "Me gusta el café."],
              ["Mi *piacciono* i film italiani.", "Me gustan las películas italianas."],
              ["Ti *piace* leggere?", "¿Te gusta leer?"],
@@ -114,7 +114,7 @@
       }
     },
     15: {
-      "La pregunta correcta": {
+      "Ho mangiato o mangiavo: qué pasó o cómo era": {
         ex: [["Da bambino *andavo* al mare ogni estate.", "De chico iba al mar todos los veranos."],
              ["Ieri *sono andato* al mare.", "Ayer fui al mar."],
              ["*Faceva* freddo e non *c'era* nessuno.", "Hacía frío y no había nadie."],
@@ -127,7 +127,7 @@
       }
     },
     19: {
-      "Después de quando, futuro": {
+      "Quando arriverai: cuando llegues": {
         ex: [["Quando *arriverai*, ti darò le chiavi.", "Cuando llegues, te voy a dar las llaves."],
              ["Appena *potrò*, ti chiamerò.", "Apenas pueda, te llamo."],
              ["Ti scriverò quando *sarò* a Roma.", "Te voy a escribir cuando esté en Roma."],
@@ -140,7 +140,7 @@
       }
     },
     21: {
-      "NE: una cantidad": {
+      "Ne ho tre: tengo tres": {
         ex: [["Quanti libri hai? — *Ne* ho tre.", "¿Cuántos libros tenés? — Tengo tres."],
              ["Vuoi del pane? — Sì, *ne* prendo un po'.", "¿Querés pan? — Sí, agarro un poco."],
              ["Hai fratelli? — Sì, *ne* ho due.", "¿Tenés hermanos? — Sí, tengo dos."],
@@ -153,7 +153,7 @@
       }
     },
     24: {
-      "Cómo se arma": {
+      "Vengo, venga: cómo se arma": {
         ex: [["vengo → che io *venga*", "vengo → que yo venga"],
              ["faccio → che tu *faccia*", "hago → que vos hagas"],
              ["finisco → che lui *finisca*", "termino → que él termine"],
@@ -166,7 +166,7 @@
       }
     },
     25: {
-      "«Creo que es»: congiuntivo": {
+      "Credo che sia: creo que es": {
         ex: [["Credo che *abbia* ragione.", "Creo que tiene razón."],
              ["Penso che *sia* una buona idea.", "Pienso que es una buena idea."],
              ["Mi sembra che *sia* in ritardo.", "Me parece que está atrasado."],
@@ -177,7 +177,7 @@
         pq: ["Es el instinto del castellano, «creo que tiene». Pero ninguno de los ejemplos dice *ha*: dicen *abbia*, *sia*, *parta*.", "*Penso che sia una buona idea* no duda nada, y va en congiuntivo igual. Alcanza con que sea una opinión."],
         no: "«Creo que es» → *credo che sia*. En italiano, opinar no es afirmar: pide congiuntivo."
       },
-      "Mismo sujeto: infinitivo": {
+      "Credo di avere ragione: el mismo que piensa": {
         ex: [["Credo *di avere* ragione.", "Creo que tengo razón."],
              ["Spero *di arrivare* in tempo.", "Espero llegar a tiempo."],
              ["Spero che tu *arrivi* in tempo.", "Espero que llegues a tiempo."],
@@ -190,7 +190,7 @@
       }
     },
     36: {
-      "Si passivante: concuerda": {
+      "Si vendono libri: se venden": {
         ex: [["Qui *si parla* italiano.", "Acá se habla italiano."],
              ["*Si vendono* libri usati.", "Se venden libros usados."],
              ["*Si affitta* una camera.", "Se alquila una habitación."],

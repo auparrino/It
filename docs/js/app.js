@@ -1472,9 +1472,9 @@
       var st = p.done && i !== ac ? "ya" : i === ac ? "ac" : "", nx = p.next, name = stepName(p.key);
       return { key: p.key, st: st, cls: p.req ? "" : "libre", title: esc(name) + (glosa(name) ? ' <small class="glosa">' + esc(glosa(name)) + "</small>" : ""),
         // the name of the step says what it is: «Lección 2/5: …» loses its first word
-        sub: st === "ya" ? "Hecho" + (p.items.length > p.n ? " · " + (p.items.length - p.n) + " más, si querés" : "") : nx.title.replace(p.key === "leccion" ? /^Lección:? / : /^(Lectura y comprensión|Lectura larga|Lectura|Cultura|Duelo|Frases|Escucha larga|Escucha corta|Dictogloss): /, "") + (p.req || st === "ac" ? "" : ' <i class="op">opcional</i>'),
+        sub: st === "ya" ? "Hecho" + (p.items.length > p.n ? " · " + (p.items.length - p.n) + " más, si querés" : "") : nx.title.replace(p.key === "leccion" ? /^Lección:? / : /^(Lectura y comprensión|Lectura larga|Lectura|Cultura|Duelo|Frases|Escucha larga|Escucha corta|Dictogloss): /, "") + (nx.cuanto ? " · " + nx.cuanto : "") + (p.req || st === "ac" ? "" : ' <i class="op">opcional</i>'),
         attr: 'data-paso="' + p.key + '"', btn: i === ac ? (started ? "Seguir" : "Empezar") : "",
-        go: 'id="heronext"', label: name + ": " + plainText(nx.title) + (st === "ya" ? ", hecho" : st === "ac" ? ", el que sigue" : "") };
+        go: 'id="heronext"', label: name + ": " + plainText(nx.title) + (st !== "ya" && nx.cuanto ? ", " + nx.cuanto : "") + (st === "ya" ? ", hecho" : st === "ac" ? ", el que sigue" : "") };
     });
     return '<div class="cam">' +
       '<div class="cam-main" id="weektop">' + Camino.hero({ title: w.title, kick: kick, night: night(), week: w.week }) +
@@ -1755,7 +1755,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v5.0";
+  var APP_VERSION = "v5.1";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -3340,6 +3340,7 @@
       var needV = w.week >= 27 ? Math.min(12, w.vocab.length) : w.vocab.length;
       var doneV = seenV >= w.vocab.length && prodV >= needV, tandas = Math.ceil(w.vocab.length / Drills.vocabNew(w.week)), tanda = Math.min(tandas, Math.floor(seenV / Math.ceil(w.vocab.length / tandas)) + 1);
       m({ kind: "vocab", done: doneV, half: seenV >= w.vocab.length && !doneV, ico: "📚", title: "Palabras de la semana",
+          cuanto: seenV < w.vocab.length ? seenV + " de " + w.vocab.length : needV > prodV ? "te falta escribir " + (needV - prodV) : "",
           sub: (doneV ? "" : seenV >= w.vocab.length ? "te falta escribir " + (needV - prodV) + " · " : "tanda " + tanda + " de " + tandas + " · ") +
             seenV + " de " + w.vocab.length + " vistas, " + prodV + " escritas" });
     }
@@ -3348,7 +3349,7 @@
        as an extra, so nobody finds an old week open again. */
     if (w.mas && w.mas.length) {
       var faltan = Drills.masLeft(w, state).length, vistas = w.mas.length - faltan;
-      m({ kind: "vocab2", done: !faltan, ico: "🧺", opt: w.week < (state.unlocked || 1) || undefined, title: "Más palabras",
+      m({ kind: "vocab2", done: !faltan, ico: "🧺", opt: w.week < (state.unlocked || 1) || undefined, title: "Más palabras", cuanto: faltan ? vistas + " de " + w.mas.length : "",
           sub: vistas + " de " + w.mas.length + " vistas · alcanza con reconocerlas" });
     }
     // the practice: three rounds, each with its job, its count and its end (rondas.js)
@@ -3370,7 +3371,7 @@
     if (window.Drills && window.Frasi) Drills.scenesOfWeek(w.week).forEach(function (sc) {
       // the scene: 60 % of its phrases firm (back three days apart or more), not only seen
       var p = Frasi.progress(sc.id, state.cards), firm = p.total ? p.strong >= Math.ceil(p.total * 0.6) : true;
-      m({ kind: "scene", arg: sc.id, done: p.seen >= p.total && firm, half: p.seen >= p.total && !firm, ico: sc.emoji, title: "Frases: " + sc.name,
+      m({ kind: "scene", arg: sc.id, done: p.seen >= p.total && firm, half: p.seen >= p.total && !firm, ico: sc.emoji, title: "Frases: " + sc.name, cuanto: p.seen < p.total ? p.seen + " de " + p.total : "",
           sub: p.seen + " / " + p.total + " frases · " + (p.seen >= p.total && !firm ? "Te falta: " + (Math.ceil(p.total * 0.6) - p.strong) +
             " frases firmes (vuelven con días de por medio: repasalas en días distintos) · " : p.seen >= p.total ? p.strong + " firmes · " : "") + sc.blurb });
     });
@@ -3961,6 +3962,9 @@
   function roundName() {
     var R = round.kind === "practica" ? Rondas.byId(round.arg) : null, name = KIND_NAME[round.kind];
     if (R) name = "Ronda " + (Rondas.LISTA.indexOf(R) + 1) + " de " + Rondas.LISTA.length + " · " + R.name + ": " + Rondas.paraQue(R, round.week);
+    // the words and the phrases: how many of them are new in this round
+    var nue = { vocab: "word", vocab2: "word", scene: "intro" }[round.kind], k = nue ? round.items.filter(function (x) { return x && x.type === nue; }).length : 0;
+    if (nue) name += " · " + (k ? k + (k === 1 ? " nueva" : " nuevas") + (round.kind === "vocab2" ? ", solo para reconocer" : " en esta ronda") : "repaso de las que ya viste");
     return name ? '<p class="round-name">' + esc(name) + "</p>" : "";
   }
 

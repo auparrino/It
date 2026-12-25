@@ -30,7 +30,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Βαριέμαι: el presente en -ιέμαι",
-                "r": "Mirá estas dos: *Συναντάω τον Νίκο* (me cruzo con Nikos) y *Συναντιέμαι με τον Νίκο* (me encuentro con Nikos). Muchos verbos en **-ιέμαι** son la otra cara de los verbos en -άω: *συναντάω* → *συναντιέμαι*, *κρατάω* → *κρατιέμαι*, *γεννάω* (parir) → *γεννιέμαι* (nacer). Las terminaciones: **-ιέμαι, -ιέσαι, -ιέται, -ιόμαστε, -ιέστε, -ιούνται**. Esa ι no hace sílaba: se pega a la vocal que sigue, que es la que lleva el acento.",
+                "r": "*Βαρ**ιέμαι*** es «me aburro»; *βαρ**ιέσαι***, «te aburrís»; *βαρ**ιέται***, «se aburre». El «me» ya está adentro del verbo.",
+                "p": ["Muchos son la otra cara de uno que ya sabés: *συναντάω τον Νίκο*, me cruzo con Nikos; *συναντ**ιέμαι** με τον Νίκο*, me encuentro con él."],
                 "table": {"head": ["", "βαριέμαι", "En castellano"], "rows": [
                     ["εγώ", "βαριέμαι", "me aburro"],
                     ["εσύ", "βαριέσαι", "te aburrís"],
@@ -46,8 +47,7 @@ WEEK = {
                     ["Δεν *βαριόμαστε* ποτέ μαζί σου.", "Con vos no nos aburrimos nunca."],
                     ["Τα παιδιά *βαριούνται* στο αυτοκίνητο.", "Los chicos se aburren en el auto."],
                 ],
-                "warn": "En «nosotros» y en «ellos» la ε se va: *βαριόμαστε*, *βαριούνται*. El error típico es seguir con la ε de las otras personas y decir *βαριέμαστε*, que está mal. Y el «me», «te», «se» del castellano no es una palabra aparte: ya está en la terminación.",
-                "tip": "*βαριέμαι* viene de *βαρύς*, «pesado», la raíz de «barítono» (voz grave, pesada) y de «barómetro». Lo que te aburre «se te hace pesado».",
+                "warn": "Con «nosotros» y «ellos» la *ε* desaparece: *βαρ**ιόμαστε***, *βαρ**ιούνται***.",
                 "more": ["En la calle vas a oír también *βαριόσαστε* por *βαριέστε*: es la misma persona, más coloquial."],
                 "q": [
                     q("«Ella se aburre» es *αυτή…*", "βαριέται", ["βαριέται", "βαριέσαι", "βαριέμαι"],
@@ -60,7 +60,7 @@ WEEK = {
             },
             {
                 "h": "Qué dice cada uno y con qué se arma",
-                "r": "Cada verbo de esta familia trae su construcción. *βαριέμαι* solo es «me aburro»; con *να* + verbo es «no tengo ganas de», «me da fiaca»; con un acusativo es «estoy harto de». *στενοχωριέμαι* (ponerse mal, amargarse) va con *με* o *για*; *παραπονιέμαι* (quejarse), con *για*; *αναρωτιέμαι* (preguntarse), con *αν*, *πού*, *γιατί*; *συναντιέμαι* (encontrarse), con *με*.",
+                "r": "*Βαριέμαι*, solo, es «me aburro». Con *να*, «me da fiaca»: ***βαριέμαι να** μαγειρέψω*. Quejarse de algo es *παραπονιέμαι **για***. Preguntarse, *αναρωτιέμαι **αν***. Ponerse mal, *στενοχωριέμαι*.",
                 "table": {"head": ["Verbo", "Cómo se arma", "Ejemplo"], "rows": [
                     ["βαριέμαι", "να + verbo", "Βαριέμαι να μαγειρέψω."],
                     ["βαριέμαι", "+ acusativo", "Βαριέμαι αυτή τη δουλειά."],
@@ -78,8 +78,7 @@ WEEK = {
                     ["*Αναρωτιέμαι πού* έβαλα τα κλειδιά μου.", "Me pregunto dónde puse las llaves."],
                     ["Κάθε Παρασκευή *συναντιόμαστε* στην πλατεία.", "Todos los viernes nos encontramos en la plaza."],
                 ],
-                "warn": "«Quejarse **de**» no es *από*: es *παραπονιέμαι για*. Y no confundas *συναντάω* con *συναντιέμαι*: *συναντάω τον Νίκο* lleva el acusativo directo (me lo cruzo); *συναντιέμαι με τον Νίκο* es que quedamos en vernos. «Preguntarse» tampoco es *ρωτάω* con un pronombre: es *αναρωτιέμαι*.",
-                "tip": "*στενοχωριέμαι* está hecho de *στενός* (angosto) y *χώρος* (espacio): quedarse sin lugar. En castellano pasa lo mismo: «angustia» viene de «angosto». Y adentro de *παραπονιέμαι* está *ο πόνος*, el dolor.",
+                "warn": "*Συναντάω* es cruzarse con alguien, y *συναντιέμαι **με***, encontrarse porque quedaron.",
                 "q": [
                     q("*Βαριέμαι να διαβάσω* quiere decir…", "no tengo ganas de leer", ["no tengo ganas de leer", "me aburro cuando leo", "tengo que leer"],
                       why="*Βαριέμαι να* es que te da fiaca. Aburrirse es *βαριέμαι*, solo."),
@@ -91,7 +90,7 @@ WEEK = {
             },
             {
                 "h": "El imperfecto: βαριόμουν",
-                "r": "Para lo que pasaba seguido o duraba, el imperfecto. Las terminaciones son las de *ερχόμουν* y *καθόμουν* (semana 20), con la ι adelante: **-ιόμουν, -ιόσουν, -ιόταν, -ιόμασταν, -ιόσασταν, -ιόνταν**. Acá no hay nada que elegir: todas las personas llevan ο.",
+                "r": "«Me aburría» es *βαρ**ιόμουν***. Rima con *ερχόμουν*, de la semana 20: *βαρ**ιόσουν***, *βαρ**ιόταν***.",
                 "table": {"head": ["", "βαριέμαι → βαριόμουν", "En castellano"], "rows": [
                     ["εγώ", "βαριόμουν", "me aburría"],
                     ["εσύ", "βαριόσουν", "te aburrías"],
@@ -106,8 +105,7 @@ WEEK = {
                     ["Κάθε Σάββατο *συναντιόμασταν* στην πλατεία.", "Todos los sábados nos encontrábamos en la plaza."],
                     ["Τότε τα παιδιά *γεννιόνταν* στο σπίτι.", "En esa época los chicos nacían en la casa."],
                 ],
-                "warn": "El presente tiene ε (*βαριέμαι*) y el imperfecto, ο (*βαριόμουν*). El error típico es arrastrar la ε y decir *βαριέμουν*. Fijate en la terminación: *-όμουν*, igual que en *ερχόμουν*.",
-                "tip": "Como en castellano, el imperfecto va con las palabras de la costumbre: *πάντα, συχνά, κάθε μέρα, όταν ήμουν παιδί*. «Me aburría» / «me aburrí» es el mismo contraste que *βαριόμουν* / *βαρέθηκα*.",
+                "warn": "Presente con *ε*, *βαρι**έ**μαι*. Pasado con *ο*, *βαρι**ό**μουν*.",
                 "more": ["Vas a oír también *βαριόμουνα, βαριόσουνα* y, para «ellos», *βαριούνταν* o *βαριόντουσαν*: son las mismas formas, más coloquiales. Para «nosotros» y «ustedes» también valen *βαριόμαστε* y *βαριόσαστε*, iguales que en el presente: el contexto dice cuándo."],
                 "q": [
                     q("«Me aburría» es…", "βαριόμουν", ["βαριόμουν", "βαριέμαι", "βαρέθηκα"],
@@ -118,7 +116,8 @@ WEEK = {
             },
             {
                 "h": "El aoristo: βαρέθηκα",
-                "r": "Para lo que pasó una vez y terminó, el aoristo, que se arma como *σηκώθηκα* y *κοιμήθηκα* (semana 19). Casi todos hacen **-ήθηκα**: *στενοχωρήθηκα, αναρωτήθηκα, συναντήθηκα, γεννήθηκα, κρατήθηκα*. Dos hacen **-έθηκα**: *βαρέθηκα* y *παραπονέθηκα*. Para *να* y *θα*, sacás *-ηκα* y ponés *-ώ*: *να βαρεθώ, να βαρεθείς, να βαρεθεί, να βαρεθούμε, να βαρεθείτε, να βαρεθούν*.",
+                "r": "«Me aburrí» es *βαρ**έθηκα***. Se arma como *σηκώθηκα*. Casi todos los demás llevan *-ήθηκα*: *στενοχωρ**ήθηκα***, *συναντ**ήθηκα***.",
+                "p": ["Con *θα* y *να*, el final corto de siempre: *θα βαρεθ**ώ***, me voy a aburrir."],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Nosotros", "Con να / θα", "Castellano"], "rows": [
                     ["βαριέμαι", "βαρέθηκα", "βαρεθήκαμε", "να βαρεθώ", "me aburrí; me harté"],
                     ["παραπονιέμαι", "παραπονέθηκα", "παραπονεθήκαμε", "να παραπονεθώ", "me quejé"],
@@ -135,8 +134,7 @@ WEEK = {
                     ["*Συναντηθήκαμε* στο λιμάνι στις οκτώ.", "Nos encontramos en el puerto a las ocho."],
                     ["Μην το πεις στη μαμά: θα *στενοχωρηθεί*.", "No se lo digas a mamá: se va a poner mal."],
                 ],
-                "warn": "El acento es el del aoristo de siempre, en la antepenúltima: *βαρέθηκα*, pero *βαρεθήκαμε*, *βαρεθήκατε*. Y con *να* y *θα* salta a la última: *θα βαρεθώ*. No pongas *-ηκα* después de *θα*: *θα βαρέθηκα* no existe.",
-                "tip": "*Βαρέθηκα!*, solo, es «¡me harté!», «¡basta!». Y *γεννιέμαι* tiene la raíz de «génesis», «genética» y «generación»: *γεννήθηκα το 1990*, nací en 1990.",
+                "tip": "Solo, ***Βαρέθηκα!*** es «¡me harté!».",
                 "more": ["De *στενοχωριέμαι* vas a ver también *στενοχωρέθηκα*: es muy común en el habla, aunque el diccionario (ΛΚΝ) da *στενοχωρήθηκα*, que es la que conviene escribir."],
                 "q": [
                     q("«Me harté» es…", "βαρέθηκα", ["βαρέθηκα", "βαριόμουν", "βαριέμαι"],
@@ -149,7 +147,8 @@ WEEK = {
             },
             {
                 "h": "Ασχολούμαι: los verbos en -ούμαι",
-                "r": "La última familia es la otra cara de los verbos en -ώ de la semana 18: *θεωρώ* (considero) → *θεωρούμαι* (soy considerado). Las terminaciones: **-ούμαι, -είσαι, -είται, -ούμαστε, -είστε, -ούνται**. Los de esta semana: *ασχολούμαι με* (ocuparse de, dedicarse a), *μιμούμαι* (imitar), *διηγούμαι* (contar, narrar), *θεωρούμαι* y *αποτελούμαι*. El aoristo, en *-ήθηκα*: *ασχολήθηκα, μιμήθηκα, διηγήθηκα, θεωρήθηκα*.",
+                "r": "El último grupo termina en *-ούμαι*: *ασχολ**ούμαι***, me ocupo; *ασχολ**είσαι***, te ocupás; *ασχολ**είται***, se ocupa. Son los finales de *μπορώ* con un *-μαι* pegado.",
+                "p": ["Van así *μιμούμαι*, imitar, y *διηγούμαι*, contar una historia."],
                 "table": {"head": ["", "ασχολούμαι", "En castellano"], "rows": [
                     ["εγώ", "ασχολούμαι", "me dedico, me ocupo"],
                     ["εσύ", "ασχολείσαι", "te dedicás"],
@@ -165,8 +164,7 @@ WEEK = {
                     ["Ο παππούς *διηγείται* ιστορίες από το χωριό.", "El abuelo cuenta historias del pueblo."],
                     ["Πέρσι *ασχολήθηκα* πολύ με τα ελληνικά.", "El año pasado me dediqué mucho al griego."],
                 ],
-                "warn": "«¿A qué te dedicás?» no es *Τι κάνεις;*, que es «¿cómo andás?». Se pregunta *Με τι ασχολείσαι;*, con *με*: «ocuparse **de**» es *ασχολούμαι με*, no *από*. Y las personas con ει (*-είσαι, -είται, -είστε*) no llevan ου: *ασχολούσαι* no existe.",
-                "tip": "*ασχολούμαι* es *α-* (sin) + *σχολή* (tiempo libre, de donde sale «escuela»): estar ocupado es «no tener ocio». El castellano hizo lo mismo con el latín: «negocio» es *nec* + *otium*, «no ocio». Y de *μιμούμαι* salen «mimo» y «mímica».",
+                "warn": "«¿A qué te dedicás?» es ***με τι ασχολείσαι;***, con *με*. *Τι κάνεις;* es «¿cómo andás?».",
                 "more": ["El imperfecto de esta familia se usa poco; para reconocerlo: *ασχολούμουν, ασχολούσουν, ασχολούνταν, ασχολούμασταν, ασχολούσασταν, ασχολούνταν*."],
                 "q": [
                     q("«Ella se dedica a la música» es *___ με τη μουσική.*", "Ασχολείται", ["Ασχολείται", "Ασχολείσαι", "Ασχολούμαι"],
@@ -179,7 +177,7 @@ WEEK = {
             },
             {
                 "h": "Θεωρώ, θεωρείται, αποτελείται, εξαρτάται",
-                "r": "Tres verbos para hablar de ideas y de política. **θεωρώ** es «considerar»: lleva dos acusativos (*Τον θεωρώ φίλο μου*) o *ότι*. **θεωρούμαι** es «ser considerado» y lo que sigue va en nominativo: *Ο Θαλής θεωρείται ο πρώτος φιλόσοφος.* **αποτελείται από** es «está compuesto de». Y **εξαρτάται από** es «depende de»; solo, *Εξαρτάται* es la respuesta «Depende».",
+                "r": "Para hablar de ideas: *θεωρώ*, considero; *θεωρείται*, se lo considera; *αποτελείται **από***, está hecho de; *εξαρτάται **από***, depende de. Solo, ***Εξαρτάται*** es «depende».",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["θεωρώ + acusativo", "considerar", "Τον θεωρώ καλό γιατρό."],
                     ["θεωρώ ότι", "considerar que", "Θεωρώ ότι έχεις δίκιο."],
@@ -194,8 +192,7 @@ WEEK = {
                     ["Θα ψηφίσεις; – *Εξαρτάται*.", "¿Vas a votar? – Depende."],
                     ["Η απόφαση *εξαρτάται από* την *ψήφο* της *πλειοψηφίας*.", "La decisión depende del voto de la mayoría."],
                 ],
-                "warn": "«Depende **de**» y «compuesto **de**» tientan con el genitivo: no. Van con *από* + acusativo: *εξαρτάται από τον καιρό*. Y cuidado con *η ψήφος*: termina en -ος pero es **femenina**: *η ψήφος, την ψήφο, μία ψήφος*. El castellano («el voto») empuja para el otro lado.",
-                "tip": "*εξαρτάται* es, por dentro, «cuelga de»: la misma imagen que «de-pender» (pender es colgar). *θεωρώ* es la raíz de «teoría»; *η δύναμη*, la de «dinámico» y «dinamita»; *το όστρακο*, la de «ostracismo» y «ostra». Y *η πλειοψηφία* es «más votos».",
+                "warn": "*Η ψήφος*, el voto, termina en *-ος* y es femenina.",
                 "more": ["*έχεις δίκιο* es «tenés razón» (de *δίκαιος*, justo). En plural, *εξαρτάται* hace *εξαρτώνται*: *Όλα εξαρτώνται από εσένα.*"],
                 "q": [
                     q("«Depende del tiempo» es *Εξαρτάται…*", "από τον καιρό", ["από τον καιρό", "του καιρού", "με τον καιρό"],
@@ -208,7 +205,8 @@ WEEK = {
             },
             {
                 "h": "El ánimo: λυπάμαι, κέφι, διάθεση",
-                "r": "Para decir cómo andás de ganas. **λυπάμαι** (lo siento, lo lamento) va como *κοιμάμαι*; su aoristo es *λυπήθηκα*. **έχω κέφι** es estar de buen humor, con ganas; **δεν έχω διάθεση να…**, no estar de ánimo para algo. *Τι βαρεμάρα!* es «¡qué fiaca!», «¡qué embole!». Y dos palabras para matizar: **μάλλον** (probablemente; más bien) y **τουλάχιστον** (por lo menos).",
+                "r": "***Έχω κέφι*** es estar con ganas, de buen humor. ***Δεν έχω διάθεση να**…*, no estoy de ánimo para. ***Τι βαρεμάρα!***, ¡qué fiaca!",
+                "p": ["Dos para matizar: *μάλλον*, probablemente, y *τουλάχιστον*, por lo menos."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Λυπάμαι.", "Lo siento."],
                     ["Λυπάμαι που άργησα.", "Siento haber llegado tarde."],
@@ -226,8 +224,7 @@ WEEK = {
                     ["*Μάλλον* θα μείνω στο σπίτι.", "Probablemente me quede en casa."],
                     ["*Τουλάχιστον* δεν βρέχει.", "Por lo menos no llueve."],
                 ],
-                "warn": "*συγγνώμη* y *λυπάμαι* no son lo mismo: con *συγγνώμη* pedís perdón o permiso (pisaste a alguien, querés pasar); con *λυπάμαι* lamentás algo, sea o no culpa tuya. Y con los verbos de sentimiento el «que» suele ser *που*: *λυπάμαι που…*, *χαίρομαι που ήρθες*.",
-                "tip": "*το κέφι* no viene del griego antiguo: llegó del turco (*keyif*), que lo tomó del árabe. Es la palabra de la fiesta griega: cuando hay *κέφι*, se canta y se baila.",
+                "warn": "Si pisaste a alguien, *συγγνώμη*. Si lamentás algo que le pasó, *λυπάμαι*. Y con lo que sentís, «que» es *που*: *χαίρομαι **που** ήρθες*.",
                 "q": [
                     q("¿Qué decís para lamentar que no podés ir?", "Λυπάμαι.", ["Λυπάμαι.", "Παρακαλώ.", "Ορίστε."],
                       why="*Λυπάμαι* es «lo siento»; *Παρακαλώ* es «por favor» y *Ορίστε*, «acá tiene»."),
@@ -239,7 +236,8 @@ WEEK = {
             },
             {
              "h": "Με νοιάζει, μου αρέσει: ¿με o μου?",
-             "r": "Hay verbos que van en tercera persona, como nuestro «me gusta». La cosa es el sujeto y la persona, una palabrita adelante. Con unos es **μου**: *μου αρέσει, μου λείπει, μου φαίνεται*. Con otros, **με**: *με νοιάζει* (me importa), *με ενδιαφέρει* (me interesa), *με πειράζει* (me molesta). Para vos y para él pasa lo mismo: *σου αρέσει* pero ***σε** ενδιαφέρει*; *του αρέσει* pero ***τον** ενδιαφέρει*.",
+             "r": "Nuestro «me» se reparte. Con *αρέσει*, *λείπει* y *φαίνεται* va *μου*: ***μου** αρέσει*, me gusta. Con *νοιάζει*, *ενδιαφέρει* y *πειράζει* va *με*: ***με** ενδιαφέρει*, me interesa.",
+             "p": ["Con «te» y «le» pasa lo mismo: ***σου** αρέσει*, ***σε** ενδιαφέρει*; ***του** αρέσει*, ***τον** ενδιαφέρει*."],
              "table": {
               "head": [
                "Griego",
@@ -307,8 +305,7 @@ WEEK = {
                "A ella le interesa mucho la historia."
               ]
              ],
-             "warn": "«Te extraño» es *μου λείπεις*: «me faltás». El que falta es el otro, y el verbo cambia con él: *μου λείπ**εις***, te extraño; *μου λείπ**ουν***, los extraño.",
-             "tip": "Probá con «a él»: si en griego dirías *τον*, es de los de *με*; si dirías *του*, de los de *μου*. *Τον νοιάζει*, *του αρέσει*.",
+             "warn": "«Te extraño» es ***μου λείπεις***, me faltás.",
              "q": [
               {
                "prompt": "«No me importa» es…",

@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Έγραφα o έγραψα: «escribía» o «escribí»",
-                "r": "Mirá estas dos: *Χθες έγραψα ένα γράμμα* (ayer escribí una carta) y *Τότε έγραφα γράμματα κάθε εβδομάδα* (en esa época escribía cartas todas las semanas). El **aoristo** cuenta un hecho entero, que pasó y terminó. El **imperfecto** muestra algo por dentro: duraba, se repetía o era el fondo de otra cosa. Es la diferencia entre «escribí» y «escribía»: casi siempre, donde el castellano pone uno, el griego pone el mismo.",
+                "r": "Es nuestra elección entre «escribía» y «escribí». Algo que pasó y terminó, ***έγραψα** ένα γράμμα*. Algo que duraba, se repetía o estaba de fondo, ***έγραφα** κάθε εβδομάδα*.",
                 "table": {"head": ["Presente", "Imperfecto", "Castellano", "Aoristo", "Castellano"], "rows": [
                     ["γράφω", "έγραφα", "escribía", "έγραψα", "escribí"],
                     ["διαβάζω", "διάβαζα", "leía", "διάβασα", "leí"],
@@ -53,8 +53,8 @@ WEEK = {
                     ["Πέρσι *πήγαμε* στη Νάξο.", "El año pasado fuimos a Naxos."],
                     ["Τότε *πηγαίναμε* στη Νάξο κάθε καλοκαίρι.", "En esa época íbamos a Naxos todos los veranos."],
                 ],
-                "warn": "El error típico es usar el aoristo para todo, porque fue el primer pasado que aprendiste: *Όταν ήμουν παιδί, έπαιξα κάθε μέρα* no va. Si en castellano dirías «jugaba», es *έπαιζα*.",
-                "tip": "La prueba es traducir: ¿«leía» o «leí»? El imperfecto sale del presente (*διαβάζ-ω* → *διάβαζ-α*); el aoristo, del tema de *θα* (*θα διαβάσ-ω* → *διάβασ-α*). A veces la diferencia es una sola letra: ζ o σ, φ o ψ.",
+                "warn": "No uses el primero que aprendiste para todo. «Cuando era chico **jugaba**» es *όταν ήμουν παιδί **έπαιζα***.",
+                "tip": "Traducilo. Si te sale «leía», *διάβαζα*. Si te sale «leí», *διάβασα*.",
                 "more": [
                     "«Estaba leyendo» también es el imperfecto: *διάβαζα*. El griego no arma el pasado con «estar» + gerundio.",
                     "Unos pocos verbos tienen una sola forma para los dos pasados: *περίμενα* (esperaba y esperé), *έκανα* (hacía e hice). Y otros tienen un solo pasado: *ήμουν* (era, estaba, fui), *είχα* (tenía, tuve), *ήξερα* (sabía, supe), *ήθελα* (quería, quise). Si «supe» es «me enteré», va *έμαθα*: *Το έμαθα χθες*.",
@@ -70,7 +70,8 @@ WEEK = {
             },
             {
                 "h": "Las señales: κάθε μέρα, χθες, δύο ώρες",
-                "r": "Algunas palabras avisan qué pasado viene. Con lo que se repetía (*κάθε μέρα, συχνά, πάντα, τότε, όταν ήμουν παιδί*) va el imperfecto. Con un momento o una vez (*χθες στις οκτώ, μια φορά, ξαφνικά, πέρσι τον Μάιο*) va el aoristo. ¿Y con un tiempo cerrado, como *δύο ώρες* o *όλη μέρα*? Igual que en castellano: si lo contás como un hecho entero, aoristo: *Χθες δούλεψα όλη μέρα* (ayer trabajé todo el día).",
+                "r": "Hay palabras que te avisan. Con *κάθε μέρα*, *συχνά*, *πάντα* o *τότε*, lo que se repetía: *έγραφα*. Con *χθες στις οκτώ*, *μια φορά* o *ξαφνικά*, lo que pasó una vez: *έγραψα*.",
+                "p": ["Que haya durado mucho no cambia nada. «Vivimos tres años en Salónica» ya terminó: ***μείναμε** τρία χρόνια*. «Vivíamos» sería *μέναμε*, el fondo de otra historia."],
                 "table": {"head": ["Señal", "Castellano", "Va con", "Ejemplo"], "rows": [
                     ["κάθε μέρα, κάθε καλοκαίρι", "todos los días, todos los veranos", "imperfecto", "Κάθε μέρα έπαιζα μπάλα."],
                     ["συχνά, πάντα, συνήθως", "seguido, siempre, por lo general", "imperfecto", "Πηγαίναμε συχνά στο χωριό."],
@@ -86,8 +87,6 @@ WEEK = {
                     ["Χθες *έβρεξε* όλη μέρα.", "Ayer llovió todo el día."],
                     ["*Έβρεχε* και δεν είχα ομπρέλα.", "Llovía y yo no tenía paraguas."],
                 ],
-                "warn": "Que algo haya durado mucho no pide imperfecto. «Vivimos tres años en Salónica» es un hecho cerrado: *μείναμε τρία χρόνια*, con aoristo, como en castellano. El imperfecto *μέναμε* sería «vivíamos», el fondo de otra historia.",
-                "tip": "*για δύο ώρες* y *δύο ώρες* dicen lo mismo: el *για* se puede sacar. Y «todo el día» es *όλη μέρα* u *όλη τη μέρα*.",
                 "q": [
                     q("¿Qué pasado va con *κάθε Κυριακή* (en esa época)?", "el imperfecto", ["el imperfecto", "el aoristo", "ninguno: va el presente"],
                       why="Todos los domingos es algo que se repetía: imperfecto. El aoristo es para una vez."),
@@ -99,7 +98,8 @@ WEEK = {
             },
             {
                 "h": "Διάβαζα όταν χτύπησε το τηλέφωνο",
-                "r": "Una anécdota tiene dos planos. El **fondo** es lo que estaba pasando, y va en imperfecto. El **hecho** es lo que pasó de golpe, y va en aoristo: *Διάβαζα όταν χτύπησε το τηλέφωνο* (leía cuando sonó el teléfono). *όταν* + aoristo trae el hecho que corta. Si los dos verbos van en aoristo, son dos hechos seguidos, uno después del otro.",
+                "r": "En una anécdota hay un fondo y algo que lo corta: ***διάβαζα** όταν **χτύπησε** το τηλέφωνο*, leía cuando sonó el teléfono.",
+                "p": ["Si los dos van como hechos, uno pasó después del otro: ***είδα** μια ταινία όταν **ήρθε** ο Νίκος*, la vi después de que llegó."],
                 "table": {"head": ["El fondo (imperfecto)", "El hecho (aoristo)", "Castellano"], "rows": [
                     ["Διάβαζα", "όταν χτύπησε το τηλέφωνο.", "Leía cuando sonó el teléfono."],
                     ["Κοιμόμουν", "όταν ήρθες.", "Dormía cuando viniste."],
@@ -113,8 +113,7 @@ WEEK = {
                     ["*Μιλούσα* στο τηλέφωνο και δεν *άκουσα* την πόρτα.", "Estaba hablando por teléfono y no oí la puerta."],
                     ["Τι *έκανες* όταν σου *τηλεφώνησα*; – *Μαγείρευα*.", "¿Qué estabas haciendo cuando te llamé? – Cocinaba."],
                 ],
-                "warn": "Cuidado con cambiar el plano sin querer: *Έβλεπα μια ταινία όταν ήρθε ο Νίκος* (la película ya estaba empezada) no es *Είδα μια ταινία όταν ήρθε ο Νίκος* (la vi después de que llegó). Es la misma diferencia que entre «veía» y «vi».",
-                "tip": "*χτυπάω* es golpear, y también lo que hacen el teléfono, el timbre y el despertador: *χτύπησε το τηλέφωνο*, sonó el teléfono. Y se golpea la puerta: *χτυπάω την πόρτα*.",
+                "tip": "*Χτυπάω* es golpear, y también lo que hacen el teléfono, el timbre y el despertador.",
                 "q": [
                     q("En *Κοιμόμουν όταν χτύπησε το τηλέφωνο*, ¿cuál es el fondo?", "κοιμόμουν", ["κοιμόμουν", "χτύπησε", "όταν"],
                       why="El fondo es lo que venía pasando, *κοιμόμουν*; lo que corta es *χτύπησε*."),
@@ -126,7 +125,7 @@ WEEK = {
             },
             {
                 "h": "Ενώ, καθώς, ξαφνικά, λοιπόν",
-                "r": "Cuatro palabras para armar el relato. *ενώ* y *καθώς* son «mientras»: abren el fondo y llevan imperfecto. *ξαφνικά* es «de repente»: trae el hecho, en aoristo. Y *λοιπόν* («bueno, entonces») sirve para arrancar o seguir: *Λοιπόν, άκου τι συνέβη.* Con *ενώ* también podés poner dos fondos a la vez: *Ενώ εγώ μαγείρευα, ο Νίκος διάβαζε.*",
+                "r": "*Ενώ* y *καθώς* son «mientras», y abren el fondo: ***ενώ** περπατούσα…* *Ξαφνικά*, de repente, trae lo que pasó. *Λοιπόν*, bueno, sirve para arrancar.",
                 "table": {"head": ["Palabra", "Castellano", "Ejemplo", "Traducción"], "rows": [
                     ["ενώ", "mientras", "Ενώ έτρωγα, χτύπησε η πόρτα.", "Mientras comía, golpearon la puerta."],
                     ["καθώς", "mientras, a medida que", "Καθώς έβγαινα, είδα τον γείτονα.", "Mientras salía, vi al vecino."],
@@ -140,8 +139,7 @@ WEEK = {
                     ["*Ενώ* εγώ δούλευα, εσύ κοιμόσουν.", "Mientras yo trabajaba, vos dormías."],
                     ["Καθόμουν στο μπαλκόνι και *ξαφνικά* άκουσα το όνομά μου.", "Estaba sentado en el balcón y de repente oí mi nombre."],
                 ],
-                "warn": "Cuando *ενώ* y *καθώς* son «mientras», no pongas el aoristo después: *Ενώ περπάτησα…* no va. «Mientras» mira la acción por dentro, y eso es el imperfecto: *Ενώ περπατούσα…*",
-                "tip": "*στιγμή* es «momento», y de la misma raíz (pinchar, marcar con una punta) viene «estigma». *μια στιγμή!* es «¡un momento!».",
+                "warn": "Detrás de «mientras» va lo que duraba: *ενώ **περπατούσα***, no *ενώ περπάτησα*.",
                 "more": ["*ενώ* también contrapone, como «mientras que»: *Εγώ πίνω καφέ, ενώ η Άννα πίνει τσάι.*"],
                 "q": [
                     q("¿Qué pasado va después de *ενώ* («mientras»)?", "el imperfecto", ["el imperfecto", "el aoristo", "el futuro"],
@@ -154,7 +152,7 @@ WEEK = {
             },
             {
                 "h": "Los verbos de la anécdota: έπεσα, έσπασα, πέθανε, συνέβη",
-                "r": "Los verbos nuevos de la semana, con sus dos pasados. *πέφτω* (caerse) hace *έπεσα*; *σπάω* (romper, romperse), *έσπασα*; *χτυπάω* (golpear, sonar), *χτύπησα*; *πεθαίνω* (morir), *πέθανα*; *κατηγορώ* (acusar), *κατηγόρησα*. Y uno que se usa en la persona de «eso»: *συμβαίνει* (pasa, ocurre), con el aoristo *συνέβη*: *Τι συνέβη;* es «¿qué pasó?».",
+                "r": "Para contar un accidente: ***έπεσα***, me caí; ***έσπασε***, se rompió; ***χτύπησα***, me golpeé; ***πέθανε***, murió. Y ***τι συνέβη;***, ¿qué ocurrió?",
                 "table": {"head": ["Presente", "Imperfecto", "Aoristo", "Con να / θα", "Castellano"], "rows": [
                     ["πέφτω", "έπεφτα", "έπεσα", "να πέσω", "caerse"],
                     ["σπάω", "έσπαγα", "έσπασα", "να σπάσω", "romper, romperse"],
@@ -170,8 +168,7 @@ WEEK = {
                     ["Ο παππούς της *πέθανε* πέρσι.", "Su abuelo murió el año pasado."],
                     ["Τον *κατηγόρησαν*, αλλά ήταν αθώος.", "Lo acusaron, pero era inocente."],
                 ],
-                "warn": "«Caerse» y «romperse» en castellano llevan «se»; en griego son verbos comunes, en -ω: *έπεσα* (me caí), *έσπασε* (se rompió). No busques un -μαι. Y *έπεσα* se escribe con σ, no con ψ, aunque venga de *πέφτω*.",
-                "tip": "Palabras que ya tenés en castellano: *κατηγορία* es «categoría» (para Aristóteles, lo que se «afirma» de algo; antes era la acusación); *ποινή* dio «pena»; de *δίκη* (juicio) sale «sindicato»; y de la familia de *πέφτω* viene «síntoma», lo que «cae junto» con la enfermedad.",
+                "warn": "«**Me** caí» y «**se** rompió» llevan en castellano una palabrita que en griego no está.",
                 "more": ["*Τι έγινε;* (de *γίνομαι*) es la forma de todos los días para «¿qué pasó?»; *Τι συνέβη;* es un poco más cuidada. Las dos valen."],
                 "q": [
                     q("¿Cuál es el aoristo de *πέφτω* (yo)?", "έπεσα", ["έπεσα", "έπεφτα", "πέσω"],
@@ -184,7 +181,8 @@ WEEK = {
             },
             {
                 "h": "Κάποιος y κανένας: alguien y nadie",
-                "r": "Las palabras con *κά-* son las de «algún»: *κάποιος* (alguien, alguno), *κάπου* (en algún lado), *κάποτε* (alguna vez; en otro tiempo), y ya conocés *κάτι* (algo). Sus negativos son *κανένας* (nadie, ninguno), *πουθενά* (en ningún lado), *ποτέ* (nunca) y *τίποτα* (nada). Los negativos van con *δεν*, como en castellano «no vino nadie»: *Δεν ήρθε κανένας.* La diferencia: en griego el *δεν* se queda aunque el negativo vaya adelante: *Κανένας δεν ήρθε*, palabra por palabra «nadie no vino».",
+                "r": "Las que empiezan con *κά-* son las de «algún»: *κάποιος*, alguien; *κάτι*, algo; *κάπου*, en algún lado; *κάποτε*, alguna vez.",
+                "p": ["Sus contrarios llevan *δεν*: ***δεν** ήρθε **κανένας***, no vino nadie; *πουθενά*, en ningún lado; *ποτέ*, nunca; *τίποτα*, nada."],
                 "table": {"head": ["Afirmativo", "Castellano", "Negativo (con δεν)", "Castellano"], "rows": [
                     ["κάποιος, κάποια, κάποιο", "alguien, alguno", "κανένας, καμία, κανένα", "nadie, ninguno"],
                     ["κάτι", "algo", "τίποτα", "nada"],
@@ -198,8 +196,8 @@ WEEK = {
                     ["*Κάποτε* έμενα σε ένα νησί.", "En otro tiempo vivía en una isla."],
                     ["*Κανένας* δεν ήξερε *τίποτα*.", "Nadie sabía nada."],
                 ],
-                "warn": "El castellano dice «nadie vino», sin «no». En griego eso no alcanza: *Κανένας ήρθε* está mal; va *Κανένας δεν ήρθε*. El *δεν* se queda al lado del verbo.",
-                "tip": "*κανένας* se declina como *ένας*: *κανένας, κανέναν* (masculino), *καμία* (femenino), *κανένα* (neutro). *Δεν έχω καμία ιδέα*: no tengo ni idea.",
+                "warn": "Nosotros podemos decir «nadie vino», sin «no». En griego el *δεν* queda siempre: *κανένας **δεν** ήρθε*.",
+                "tip": "Con una cosa femenina es *καμία*: *δεν έχω **καμία** ιδέα*, no tengo ni idea.",
                 "more": [
                     "*κανείς* es lo mismo que *κανένας*, un poco más cuidado: *Δεν ήρθε κανείς.*",
                     "*κάποιος* cambia como un adjetivo en -ος: *κάποιος κύριος*, *κάποια μέρα* (algún día), *κάποιο πρόβλημα*; en acusativo masculino, *κάποιον*.",
@@ -216,7 +214,8 @@ WEEK = {
             },
             {
                 "h": "Ούτε, όλος, άλλος, ο ίδιος, ο καθένας",
-                "r": "*ούτε* es «ni» y también «tampoco»: *Δεν ήρθε ούτε ο Νίκος ούτε η Μαρία*; *Ούτε εγώ* (yo tampoco). *όλος* es «todo» y lleva el artículo detrás, como en castellano: *όλος ο κόσμος* (todo el mundo), *όλη η μέρα*, *όλα τα παιδιά*. *άλλος* es «otro». *ο ίδιος* es «el mismo». Y *ο καθένας* es «cada uno».",
+                "r": "*Ούτε* es «ni», y también «tampoco»: *ούτε εγώ*, yo tampoco. *Άλλος* es «otro»; *ο ίδιος*, «el mismo»; *ο καθένας*, «cada uno».",
+                "p": ["*Όλος* es «todo», y lleva el artículo detrás, como en castellano: *όλη **η** μέρα*, *όλα **τα** παιδιά*."],
                 "table": {"head": ["Palabra", "Masculino", "Femenino", "Neutro", "Ejemplo"], "rows": [
                     ["todo", "όλος", "όλη", "όλο", "όλη η οικογένεια"],
                     ["todos", "όλοι", "όλες", "όλα", "όλοι οι φίλοι μου"],
@@ -231,8 +230,7 @@ WEEK = {
                     ["Μένουμε στην *ίδια* γειτονιά, αλλά σε *άλλον* δρόμο.", "Vivimos en el mismo barrio, pero en otra calle."],
                     ["Ο Σωκράτης δεν έγραψε τίποτα *ο ίδιος*.", "Sócrates no escribió nada él mismo."],
                 ],
-                "warn": "Con *όλος* no te comas el artículo: «todos los chicos» es *όλα τα παιδιά*, no *όλα παιδιά*. Y «todos» depende del género de lo que nombrás: *όλοι οι φίλοι*, *όλες οι φίλες*, *όλα τα παιδιά*.",
-                "tip": "Las tres viven en el castellano: *όλος* en «holograma» y en «católico» (lo que vale para todos); *άλλος* en «alergia» y «alegoría»; *ίδιος* (propio, el mismo) en «idioma», la lengua propia de un pueblo.",
+                "warn": "«Todos» copia a la cosa: ***όλοι** οι φίλοι*, ***όλες** οι φίλες*, ***όλα** τα παιδιά*.",
                 "more": [
                     "*όλα* solo, sin sustantivo, es «todo»: *Τα ξέρω όλα* (lo sé todo). *όλοι* solo es «todos»: *Ήρθαν όλοι.*",
                     "«Otro» en el sentido de «uno más» es *άλλον έναν* o *ακόμα έναν*: *Άλλον έναν καφέ, παρακαλώ.* *έναν άλλο καφέ* es un café distinto.",
@@ -249,7 +247,7 @@ WEEK = {
             },
             {
              "h": "Χρόνος, καιρός, ώρα, φορά: tiempo, rato, vez",
-             "r": "El tiempo que pasa es **ο χρόνος**, que también es «año»: *Ο χρόνος περνάει γρήγορα.* El del cielo, **ο καιρός**: *Τι ωραίος καιρός!* El del reloj, y también un rato, **η ώρα**: *Περίμενα πολλή ώρα.* Y si se puede contar, una, dos, tres, es **η φορά**, la vez: *Πήγα τρεις φορές.*",
+             "r": "El tiempo que pasa es *ο χρόνος*, que también es «año». El del cielo, *ο καιρός*. El del reloj, o un rato, *η ώρα*. Y si se puede contar, una vez, dos veces, *η φορά*.",
              "table": {
               "head": [
                "Griego",
@@ -297,8 +295,7 @@ WEEK = {
                "La primera vez tenía miedo."
               ]
              ],
-             "warn": "«No tengo tiempo» se dice de las dos maneras: *Δεν έχω χρόνο* y *Δεν έχω καιρό*. Y *Έχω καιρό να σε δω* es muy griego: «hace mucho que no te veo».",
-             "tip": "El *χρόνος* está en «**crono**grama» y en «**crónico**»: es el del calendario. El *καιρός* se mira por la ventana.",
+             "warn": "*Έχω **καιρό** να σε δω* no habla del clima: es «hace mucho que no te veo».",
              "q": [
               {
                "prompt": "«¡Qué lindo tiempo hace!» es…",

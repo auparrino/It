@@ -39,7 +39,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "La forma: hätte / wäre + participio",
-                "r": "El **Konjunktiv II del pasado** habla de cosas que **no pasaron**. Se arma con ***hätte*** o ***wäre*** + **participio II** al final. En castellano son «hubiera hecho» y «habría hecho».",
+                "r": "«Te hubiera ayudado» es *ich **hätte** dir **geholfen***. Es el pasado de siempre, cambiando *habe* por *hätte* y *bin* por *wäre*. Sirve para lo que no pasó.",
                 "table": {"head": ["Persona", "con haben", "con sein"], "rows": [
                     ["ich", "hätte gemacht", "wäre gegangen"],
                     ["du", "hättest gemacht", "wärst gegangen"],
@@ -53,8 +53,7 @@ WEEK = {
                     ["Wir *wären* gern *gekommen*.", "Nos habría gustado venir."],
                     ["Sie *wäre* fast *gefallen*.", "Casi se cae."],
                 ],
-                "warn": "En castellano tenemos dos formas («hubiera» y «habría»); en alemán hay **una sola** para las dos: *hätte gemacht*. Y acá no va *würde*: decí *Ich hätte das gemacht*, no *Ich würde das gemacht*.",
-                "tip": "Del Perfekt al Konjunktiv II pasado: *hat → hätte*, *ist → wäre*. El resto no cambia.",
+                "warn": "Nosotros tenemos «hubiera» y «habría». En alemán es una sola, y sin *würde*.",
                 "q": [
                     q("Completá: *Ich ___ dir geholfen.* (te habría ayudado)", "hätte", ["hätte", "wäre", "würde"],
                       why="*helfen* va con *haben*: *ich hätte geholfen*. Con *würde* iría un infinitivo, *helfen*."),
@@ -64,7 +63,7 @@ WEEK = {
             },
             {
                 "h": "¿hätte o wäre? Igual que en el Perfekt",
-                "r": "Movimiento de un lugar a otro y cambio de estado (*gehen, fahren, kommen, werden, aufwachen, sterben*), más *sein* y *bleiben* → ***wäre***. Casi todo lo demás → ***hätte***.",
+                "r": "Si en pasado decís *ich bin*, acá va *wäre*: *ich bin geblieben*, *ich **wäre** geblieben*. Si decís *ich habe*, *hätte*: *ich habe gewagt*, *ich **hätte** gewagt*.",
                 "table": {"head": ["Perfekt", "Konjunktiv II pasado", "Castellano"], "rows": [
                     ["Ich habe gelernt.", "Ich hätte gelernt.", "habría estudiado"],
                     ["Ich bin gefahren.", "Ich wäre gefahren.", "habría ido"],
@@ -72,7 +71,7 @@ WEEK = {
                     ["Sie ist gewesen.", "Sie wäre gewesen.", "habría sido / estado"],
                     ["Wir haben gewusst.", "Wir hätten gewusst.", "habríamos sabido"],
                 ]},
-                "warn": "Los reflexivos van siempre con *hätte*, aunque suenen a movimiento: *Ich hätte mich beeilt* (me habría apurado), *Er hätte sich verfahren* (se habría perdido con el auto).",
+                "warn": "Los que llevan *mich* o *sich* van siempre con *hätte*: *ich **hätte mich** beeilt*, me habría apurado.",
                 "q": [
                     q("Completá: *Ohne dich ___ ich zu Hause geblieben.*", "wäre", ["wäre", "hätte", "würde"],
                       why="*bleiben* va con *sein*: *ich wäre geblieben*."),
@@ -82,7 +81,9 @@ WEEK = {
             },
             {
                 "h": "Wenn …: el irreal del pasado",
-                "r": "Para imaginar **otro pasado** usás el Konjunktiv II pasado **en las dos partes**: en la condición (*wenn* … verbo al final) y en la consecuencia (que, si va segunda, arranca con el verbo).",
+                "r": "«Si hubiera sabido, habría venido» es *wenn ich das gewusst **hätte**, **wäre** ich gekommen*. Va en las dos partes, y cada verbo elige el suyo, *hätte* o *wäre*.",
+                "p": ["El orden es el de siempre: la primera parte cierra con su verbo y la segunda abre con el suyo.",
+                 "Comparalo con la semana 25. *Wenn ich Zeit **hätte*** es hoy, y todavía se puede. *Wenn ich Zeit **gehabt hätte*** fue ayer, y ya no."],
                 "table": {"head": ["Condición (wenn … al final)", "Consecuencia (verbo primero)"], "rows": [
                     ["Wenn ich das gewusst hätte,", "wäre ich gekommen."],
                     ["Wenn wir mehr gespart hätten,", "hätten wir das Haus gekauft."],
@@ -93,8 +94,6 @@ WEEK = {
                     ["*Wenn* du mich *gefragt hättest*, *hätte* ich dir *geholfen*.", "Si me hubieras preguntado, te habría ayudado."],
                     ["*Wenn* es nicht *geregnet hätte*, *wären* wir an den Strand *gefahren*.", "Si no hubiera llovido, habríamos ido a la playa."],
                 ],
-                "warn": "En la subordinada, el auxiliar va al **final**, después del participio: *wenn ich das gewusst **hätte***, no *wenn ich hätte das gewusst*.",
-                "tip": "Compará con la semana 25: *Wenn ich Zeit hätte, würde ich kommen* (hoy, todavía posible) ↔ *Wenn ich Zeit gehabt hätte, wäre ich gekommen* (ayer, ya no).",
                 "q": [
                     q("Completá: *Wenn ich das gewusst ___, wäre ich gekommen.*", "hätte", ["hätte", "wäre", "würde"],
                       why="*wissen* va con *haben*: *gewusst hätte*. *wäre* aparece en la otra mitad, porque *kommen* va con *sein*."),
@@ -104,13 +103,12 @@ WEEK = {
             },
             {
                 "h": "Sin wenn: el auxiliar adelante",
-                "r": "Como en castellano («de haberlo sabido…»), podés sacar *wenn* y poner el **auxiliar en el casillero 1**. La consecuencia puede llevar *dann* o *so*.",
+                "r": "Se puede sacar *wenn* y poner el verbo adelante: ***hätte** ich das gewusst, wäre ich gekommen*. Es como nuestro «de haberlo sabido».",
                 "ex": [
                     ["*Hätte* ich das *gewusst*, (dann) *wäre* ich nicht *gekommen*.", "De haberlo sabido, no habría venido."],
                     ["*Wäre* er vorsichtiger *gewesen*, *hätte* er keinen Unfall *gehabt*.", "Si hubiera sido más cuidadoso, no habría tenido un accidente."],
                 ],
-                "warn": "Sin *wenn* no hay verbo al final: *Hätte ich das gewusst, …*, no *Ich das gewusst hätte, …*.",
-                "tip": "*Hätte ich das bloß gewusst!*, sin segunda parte, ya es un lamento (bloque siguiente).",
+                "warn": "Parece una pregunta y no lo es. ***Hätte** ich Geld, …* es «si tuviera plata».",
                 "more": [
                     "Funciona igual en **presente** (semana 25): *Hätte ich Zeit, käme ich mit* = *Wenn ich Zeit hätte, würde ich mitkommen*. Y hasta con una condición **real**, en indicativo, sobre todo en el habla: *Kommt er, (dann) gehen wir* = *Wenn er kommt, gehen wir*. Lo que se lee es: verbo primero + coma + verbo → es un «si…».",
                 ],
@@ -123,14 +121,14 @@ WEEK = {
             },
             {
                 "h": "Lamentos: Hätte ich doch …!",
-                "r": "Para lamentar algo que hiciste o no hiciste: el auxiliar adelante con ***doch, nur* o *bloß*** (*Hätte ich doch…!*), o *Wenn* … *doch* … con el verbo al final. También ***Ich wünschte*, ich hätte / wäre…**",
+                "r": "Para lamentarte, el verbo adelante con *doch* o *nur*: ***hätte** ich das **nur** gewusst!*, ¡si lo hubiera sabido! También *ich wünschte, ich **wäre** mutiger **gewesen***.",
                 "ex": [
                     ["*Hätte* ich *doch* mehr *gelernt*!", "¡Si hubiera estudiado más!"],
                     ["*Wenn* ich *bloß* nicht so viel Geld *ausgegeben hätte*!", "¡Ojalá no hubiera gastado tanta plata!"],
                     ["*Wäre* ich *nur* zu Hause *geblieben*!", "¡Me hubiera quedado en casa!"],
                     ["*Ich wünschte*, ich *wäre* mutiger *gewesen*.", "Ojalá hubiera sido más valiente."],
                 ],
-                "warn": "El «ojalá» del pasado no es *hoffentlich*: *hoffentlich* mira a algo posible (*Hoffentlich kommt er* = ojalá venga). Para lo que ya no tiene arreglo: *Wenn er doch gekommen wäre!*",
+                "warn": "*Hoffentlich* no sirve acá. Es para lo que todavía puede pasar.",
                 "more": ["*bereuen* (arrepentirse) va con acusativo y sin *sich*: *Ich bereue nichts*. *Er bereut, dass er nicht studiert hat.*"],
                 "q": [
                     q("«¡Si hubiera sabido eso!»", "Hätte ich das nur gewusst!", ["Hätte ich das nur gewusst!", "Wäre ich das nur gewusst!", "Ich hatte das nur gewusst!"],
@@ -141,13 +139,13 @@ WEEK = {
             },
             {
                 "h": "Un pasado que pesa en el presente",
-                "r": "A veces la condición es pasada pero la consecuencia es **hoy**. Entonces mezclás: condición en Konjunktiv II **pasado**, consecuencia en Konjunktiv II **presente** (*würde* + infinitivo, *wäre, hätte*).",
+                "r": "A veces lo que no hiciste antes se nota hoy: *wenn ich gespart **hätte**, **hätte** ich **jetzt** ein Auto*, si hubiera ahorrado, ahora tendría un auto. Cada mitad lleva su tiempo.",
                 "ex": [
                     ["Wenn ich Deutsch *gelernt hätte*, *würde* ich jetzt in Berlin *arbeiten*.", "Si hubiera estudiado alemán, ahora trabajaría en Berlín."],
                     ["Wenn du nicht so spät ins Bett *gegangen wärst*, *wärst* du jetzt nicht so müde.", "Si no te hubieras acostado tan tarde, ahora no estarías tan cansado."],
                     ["Wenn wir damals *gespart hätten*, *hätten* wir heute mehr Geld.", "Si hubiéramos ahorrado en ese momento, hoy tendríamos más plata."],
                 ],
-                "warn": "La pista está en la consecuencia: *jetzt, heute, immer noch* piden el Konjunktiv II **presente**. *Wenn ich gespart hätte, hätte ich jetzt ein Auto*, no *hätte ich jetzt ein Auto gehabt*.",
+                "warn": "Buscá *jetzt* o *heute*. Si están, esa mitad va en presente, sin *gehabt*.",
                 "q": [
                     q("Completá: *Wenn ich gespart hätte, ___ ich jetzt ein Auto.*", "hätte", ["hätte", "hatte", "habe"],
                       why="El *jetzt* lo dice: es ahora, y no lo tengo, *hätte*. *hatte* sería «tenía»."),
@@ -155,14 +153,14 @@ WEEK = {
             },
             {
                 "h": "als ob + Konjunktiv II: como si",
-                "r": "*als ob* = «como si». Compara con algo **irreal** o dudoso, así que pide **Konjunktiv II presente** (*wäre, hätte, würde* + infinitivo, *könnte, wüsste*…), con el verbo al final. Va mucho con ***so tun*** (hacer como si), ***aussehen*** (parecer) y ***sich anhören*** (sonar).",
+                "r": "«Como si» es *als ob*, con el verbo al final: *er tut so, **als ob** er krank **wäre***, hace como si estuviera enfermo.",
+                "p": ["Va mucho con *so tun*, hacer como si, y con *aussehen*, parecer: *es sieht aus, **als ob** es regnen **würde***."],
                 "ex": [
                     ["Er tut so, *als ob* er alles *wüsste*.", "Hace como si supiera todo."],
                     ["Du siehst aus, *als ob* du müde *wärst*.", "Tenés cara de estar cansado."],
                     ["Sie redet, *als ob* sie die Chefin *wäre*.", "Habla como si fuera la jefa."],
                     ["Es hört sich an, *als ob* es *regnen würde*.", "Suena como si estuviera lloviendo."],
                 ],
-                "warn": "El castellano usa un subjuntivo de pasado («como si **supiera**») aunque hable de ahora; el alemán, el Konjunktiv II **presente**: *als ob er alles wüsste*. No hace falta ningún pasado.",
                 "more": ["*als ob* con Konjunktiv II pasado (*als ob nichts gewesen wäre*) lo ves en la semana 43."],
                 "q": [
                     q("Completá: *Er tut so, als ob er krank ___.*", "wäre", ["wäre", "hätte", "würde"],
@@ -173,7 +171,7 @@ WEEK = {
             },
             {
                 "h": "als + verbo: la versión corta",
-                "r": "En lugar de *als ob* podés usar solo ***als***, con el verbo **enseguida**: *als ob er müde wäre* = *als **wäre** er müde*. Suena un poco más escrito, pero se usa mucho.",
+                "r": "También se puede sacar *ob*, y entonces el verbo se pega a *als*: *er tut so, **als wäre** er krank*. Dice lo mismo.",
                 "table": {"head": ["als ob … verbo al final", "als + verbo + resto"], "rows": [
                     ["…, als ob er müde wäre.", "…, als wäre er müde."],
                     ["…, als ob sie alles wüsste.", "…, als wüsste sie alles."],
@@ -183,8 +181,7 @@ WEEK = {
                     ["Sie tut so, *als hätte* sie keine Zeit.", "Hace como si no tuviera tiempo."],
                     ["Er spricht Deutsch, *als wäre* es seine Muttersprache.", "Habla alemán como si fuera su lengua materna."],
                 ],
-                "warn": "Con *als* solo, el verbo va **inmediatamente después**: *als wäre er müde*. *als er müde wäre* está mal, y *als er müde war* es otra cosa: «cuando estaba cansado».",
-                "tip": "Es el mismo *als* de los recuerdos (*als ich klein war*), pero el orden y el Konjunktiv le cambian el sentido.",
+                "warn": "Si el verbo queda al final, cambia el sentido: ***als** er krank **war*** es «cuando estaba enfermo».",
                 "q": [
                     q("Transformá: *…, als ob er reich wäre.*", "…, als wäre er reich.", ["…, als wäre er reich.", "…, als er reich wäre.", "…, als er wäre reich."],
                       why="Sin el *ob*, el verbo se corre al lado de *als*: *als wäre er*. Si queda al final, hace falta *als ob*."),
@@ -192,7 +189,7 @@ WEEK = {
             },
             {
              "h": "Gastar: ausgeben, verbrauchen, verschwenden",
-             "r": "Depende de qué se gasta. ***ausgeben***: plata (*fünfzig Euro ausgeben*). ***verbrauchen***: lo que se acaba al usarlo, como la nafta, la luz o el agua (*viel Strom verbrauchen*). ***verschwenden***: gastar al divino botón, plata, comida o tiempo.",
+             "r": "Plata, *ausgeben*: *ich habe hundert Euro **ausgegeben***. Lo que se acaba al usarlo, como la nafta o la luz, *verbrauchen*. Gastar al divino botón, *verschwenden*.",
              "table": {
               "head": [
                "Verbo",
@@ -236,8 +233,7 @@ WEEK = {
                "Desperdiciamos demasiada comida."
               ]
              ],
-             "warn": "Gastar plata **en** algo va con *für*: *Er gibt viel Geld **für** Schuhe aus*. Y *ausgeben* se parte, el *aus* va al final.",
-             "tip": "*ausgeben* es «dar afuera»: la plata sale de tu mano a la de otro. Lo que se *verbraucht* no va a la mano de nadie: desaparece.",
+             "warn": "Gastar **en** algo es ***für***: *er gibt viel Geld **für** Schuhe aus*.",
              "q": [
               {
                "prompt": "«Gasté cien euros en zapatos.»",
@@ -282,11 +278,11 @@ WEEK = {
     ],
     "items": [
         # parte 0 — la forma
-        ch(0, "Elegí el auxiliar.", "Ich ___ dir geholfen.", "hätte", ["hätte", "wäre", "würde"], "*helfen* hace el Perfekt con *haben* → *hätte geholfen*."),
-        ch(0, "Elegí el auxiliar.", "Wir ___ gern gekommen.", "wären", ["wären", "hätten", "würden"], "*kommen* va con *sein* → *wären gekommen*."),
-        ch(0, "Elegí el auxiliar.", "An meiner Stelle ___ du das nicht gemacht.", "hättest", ["hättest", "wärst", "hattest"], "*hättest* (habrías), no *hattest* (habías)."),
+        ch(0, "Elegí el verbo que falta: *haben* o *sein*.", "Ich ___ dir geholfen.", "hätte", ["hätte", "wäre", "würde"], "*helfen* hace el Perfekt con *haben* → *hätte geholfen*."),
+        ch(0, "Elegí el verbo que falta: *haben* o *sein*.", "Wir ___ gern gekommen.", "wären", ["wären", "hätten", "würden"], "*kommen* va con *sein* → *wären gekommen*."),
+        ch(0, "Elegí el verbo que falta: *haben* o *sein*.", "An meiner Stelle ___ du das nicht gemacht.", "hättest", ["hättest", "wärst", "hattest"], "*hättest* (habrías), no *hattest* (habías)."),
         ch(0, "¿Qué significa?", "Ich wäre fast gefallen.", "Casi me caigo.", ["Casi me caigo.", "Me caí.", "Me voy a caer."], "*fast* + Konjunktiv II pasado: algo que casi pasa, pero no."),
-        ch(0, "Elegí el auxiliar.", "Er ___ länger geblieben.", "wäre", ["wäre", "hätte", "würde"], "*bleiben* va con *sein*."),
+        ch(0, "Elegí el verbo que falta: *haben* o *sein*.", "Er ___ länger geblieben.", "wäre", ["wäre", "hätte", "würde"], "*bleiben* va con *sein*."),
         ch(0, "Konjunktiv II pasado de *Sie ist gegangen*:", "Sie ist gegangen.", "Sie wäre gegangen.", ["Sie wäre gegangen.", "Sie hätte gegangen.", "Sie würde gegangen."], "*ist* → *wäre*."),
         cz(0, "Escribí *hätte* o *wäre*.", "Ohne Navi ___ ich mich verfahren.", "hätte", note="Reflexivo → *haben*: *hätte mich verfahren*."),
         cz(0, "Escribí *hätte* o *wäre*.", "Bei dem Wetter ___ ich zu Hause geblieben.", "wäre", note="*bleiben* → *wäre geblieben*."),
@@ -298,15 +294,15 @@ WEEK = {
         ty(0, "Pasá al Konjunktiv II pasado.", "Ich habe es gewusst.", "Ich hätte es gewusst.", note="*habe* → *hätte*."),
         li(0, "wäre", ["wäre", "war", "Ware"], "*wäre* (habría sido, estaría) con *ä*; *war* (era, estaba) sin diéresis."),
         # parte 1 — irreales y lamentos
-        ch(1, "Elegí el auxiliar.", "Wenn ich früher aufgestanden ___, hätte ich den Zug nicht verpasst.", "wäre", ["wäre", "hätte", "würde"], "*aufstehen* va con *sein*."),
-        ch(1, "Elegí el auxiliar.", "Wenn du mich gefragt hättest, ___ ich dir geholfen.", "hätte", ["hätte", "wäre", "habe"], "Consecuencia irreal: *hätte geholfen*."),
+        ch(1, "Elegí el verbo que falta: *haben* o *sein*.", "Wenn ich früher aufgestanden ___, hätte ich den Zug nicht verpasst.", "wäre", ["wäre", "hätte", "würde"], "*aufstehen* va con *sein*."),
+        ch(1, "Elegí el verbo que falta: *haben* o *sein*.", "Wenn du mich gefragt hättest, ___ ich dir geholfen.", "hätte", ["hätte", "wäre", "habe"], "Consecuencia irreal: *hätte geholfen*."),
         ch(1, "¿Qué oración es correcta?", "(Si lo hubiera sabido, habría venido.)", "Wenn ich das gewusst hätte, wäre ich gekommen.", ["Wenn ich das gewusst hätte, wäre ich gekommen.", "Wenn ich hätte das gewusst, wäre ich gekommen.", "Wenn ich das gewusst hätte, ich wäre gekommen."], "Auxiliar al final en la subordinada; verbo primero en la principal."),
         ch(1, "Elegí la forma.", "___ ich das nur gewusst!", "Hätte", ["Hätte", "Hatte", "Wäre"], "Lamento: *Hätte ich das nur gewusst!*"),
         ch(1, "¿Qué expresa?", "Wäre ich doch zu Hause geblieben!", "un arrepentimiento", ["un arrepentimiento", "un deseo para el futuro", "una pregunta"], "Auxiliar adelante + *doch* y signo de exclamación: lamento por el pasado, no pregunta."),
         ch(1, "Elegí la forma.", "Wenn ich gespart hätte, ___ ich jetzt mehr Geld.", "hätte", ["hätte", "hatte", "hätte gehabt"], "Consecuencia en el presente (*jetzt*): Konjunktiv II presente."),
-        cz(1, "Escribí el auxiliar.", "Wenn es nicht geregnet ___, wären wir an den Strand gefahren.", "hätte", note="*regnen* va con *haben*: *geregnet hätte*."),
-        cz(1, "Escribí el auxiliar.", "Wenn wir nicht so lange gezögert hätten, ___ wir die Wohnung bekommen.", "hätten", note="*bekommen* va con *haben*: *hätten bekommen*."),
-        cz(1, "Escribí el auxiliar.", "___ er vorsichtiger gewesen, hätte er keinen Unfall gehabt.", "Wäre", note="Sin *wenn*: el auxiliar adelante. *sein* → *wäre gewesen*."),
+        cz(1, "Escribí el verbo que falta: una forma de *haben* o de *sein*.", "Wenn es nicht geregnet ___, wären wir an den Strand gefahren.", "hätte", note="*regnen* va con *haben*: *geregnet hätte*."),
+        cz(1, "Escribí el verbo que falta: una forma de *haben* o de *sein*.", "Wenn wir nicht so lange gezögert hätten, ___ wir die Wohnung bekommen.", "hätten", note="*bekommen* va con *haben*: *hätten bekommen*."),
+        cz(1, "Escribí el verbo que falta: una forma de *haben* o de *sein*.", "___ er vorsichtiger gewesen, hätte er keinen Unfall gehabt.", "Wäre", note="Sin *wenn*: el auxiliar adelante. *sein* → *wäre gewesen*."),
         cz(1, "Escribí la palabra que falta.", "Ich ___, ich hätte mehr Zeit mit meinem Opa verbracht.", "wünschte", note="*Ich wünschte, …* + Konjunktiv II: ojalá."),
         cz(1, "Escribí el participio de *verpassen*.", "Wenn du pünktlich gewesen wärst, hätten wir den Film nicht ___.", "verpasst", note="Sin *ge-*: *verpassen* → *verpasst*."),
         tr(1, "Si lo hubiera sabido, habría venido.", "Wenn ich das gewusst hätte, wäre ich gekommen.", ["Wenn ich das gewusst hätte, wäre ich gekommen.", "Wenn ich es gewusst hätte, wäre ich gekommen.", "Wenn ich das gewusst hätte, dann wäre ich gekommen.", "Hätte ich das gewusst, wäre ich gekommen.", "Hätte ich es gewusst, wäre ich gekommen.", "Hätte ich das gewusst, dann wäre ich gekommen.", "Ich wäre gekommen, wenn ich das gewusst hätte.", "Ich wäre gekommen, wenn ich es gewusst hätte."], "Konjunktiv II pasado en las dos partes."),
@@ -351,7 +347,7 @@ WEEK = {
         cz(2, "Escribí el artículo definido (el, la, los).", "Ich habe den Schlüssel auf ___ Tisch gelegt. (der Tisch)", "den", note="Repaso de la semana 14: *legen* es poner, hay movimiento → *auf* + acusativo: *auf den Tisch*. Si ya está ahí, *liegen* + dativo: *auf dem Tisch*."),
         cz(2, "Escribí el adjetivo con su terminación.", "Wir haben mit einem ___ Mann gesprochen. (mutig)", "mutigen", note="Repaso de la semana 19: *mit* pide dativo; después de *einem*, el adjetivo va con *-en*: *mit einem mutigen Mann*."),
         tr(2, "Ahorro para poder viajar.", "Ich spare, um reisen zu können.", _mix(["Ich spare, um reisen zu können.", "Ich spare Geld, um reisen zu können.", "Ich spare, damit ich reisen kann.", "Ich spare Geld, damit ich reisen kann."]), "Repaso de la semana 23: «para» + infinitivo, con el mismo sujeto → *um … zu*, y el modal queda último: *reisen zu können*."),
-        cz(2, "Escribí el auxiliar.", "Als wir ankamen, ___ der Zug schon abgefahren.", "war", note="Repaso de la semana 28: lo que pasó antes va en Plusquamperfekt; *abfahren* es moverse → *sein*: *war … abgefahren*."),
+        cz(2, "Escribí el verbo que falta: una forma de *haben* o de *sein*.", "Als wir ankamen, ___ der Zug schon abgefahren.", "war", note="Repaso de la semana 28: lo que pasó antes va en Plusquamperfekt; *abfahren* es moverse → *sein*: *war … abgefahren*."),
         # lo que la lección explicaba y casi no se practicaba
         bl(8, ch(2, "Elegí la forma correcta.", "Wie viel hast du für die Schuhe ___?", "ausgegeben", ["ausgegeben", "verbraucht", "verschwendet"], "Es plata, y nadie se queja → *ausgeben*.")),
         bl(8, ch(2, "Elegí la forma correcta.", "Der alte Kühlschrank ___ zu viel Strom.", "verbraucht", ["verbraucht", "spart", "bezahlt"], "La luz se acaba al usarla → *verbrauchen*.")),

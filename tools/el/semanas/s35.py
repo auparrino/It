@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Αν και, παρόλο που: «aunque» con un hecho",
-                "r": "Para decir que algo pasa a pesar de otra cosa, el griego tiene dos conectores que significan lo mismo: *αν και* («aunque») y *παρόλο που* («a pesar de que», un poco más fuerte). Hablan de un hecho real, y el verbo va como en cualquier oración: presente, imperfecto o aoristo. *Αν και βρέχει, θα βγω*. Fijate que *αν και* empieza con *αν*, pero no es una condición: con *αν* solo, la frase cambia de sentido (*αν βρέχει, δεν θα βγω*, «si llueve, no salgo»). *παρόλο* se escribe junto y el *που* va sin acento, como el relativo.",
+                "r": "*Αν και* es «aunque», y *παρόλο που*, «a pesar de que»: ***αν και** βρέχει, θα βγω*, aunque llueve, voy a salir. El verbo va como siempre.",
                 "table": {"head": ["Conector", "Ejemplo", "Castellano"], "rows": [
                     ["αν και", "Αν και βρέχει, θα βγω.", "Aunque llueve, voy a salir."],
                     ["παρόλο που", "Παρόλο που βρέχει, θα βγω.", "A pesar de que llueve, voy a salir."],
@@ -41,8 +41,7 @@ WEEK = {
                     ["Το νησί, *αν και* είναι μικρό, έχει πολλούς επισκέπτες.", "La isla, aunque es chica, tiene muchos visitantes."],
                     ["Δεν αποδέχτηκε την πρόταση, *παρόλο που* ο μισθός ήταν καλός.", "No aceptó la propuesta, a pesar de que el sueldo era bueno."],
                 ],
-                "warn": "El castellano mete subjuntivo: «aunque **sea** caro». En griego no hay *να*: *αν και είναι ακριβό*, no *αν και να είναι ακριβό*. Y el orden da igual: *Το αγοράζω, αν και είναι ακριβό* dice lo mismo.",
-                "tip": "*παρόλο* es *παρά* + *όλο*: «a pesar de todo». En los libros vas a encontrar también *παρότι*, que es lo mismo que *παρόλο που*.",
+                "warn": "Nosotros decimos «aunque **sea** caro». En griego no cambia nada: *αν και **είναι** ακριβό*.",
                 "q": [
                     q("«Aunque es caro, lo compro» es…", "Αν και είναι ακριβό, το αγοράζω.",
                       ["Αν και είναι ακριβό, το αγοράζω.", "Αν είναι ακριβό, το αγοράζω.", "Αν και να είναι ακριβό, το αγοράζω."],
@@ -53,7 +52,8 @@ WEEK = {
             },
             {
                 "h": "Ενώ: «mientras» y «mientras que»",
-                "r": "En la semana 21 *ενώ* era «mientras»: dos cosas al mismo tiempo (*Ενώ διάβαζα, χτύπησε το τηλέφωνο*). Tiene otros dos usos que el castellano también conoce. Uno es el contraste, el «mientras que»: *Εγώ πίνω καφέ, ενώ η Μαρία πίνει τσάι*. El otro es lo que no se esperaba, casi un «aunque»: *Ενώ ήξερε την αλήθεια, δεν είπε τίποτα*, «sabía la verdad, y aun así no dijo nada».",
+                "r": "*Ενώ* ya lo usabas como «mientras». También es «mientras que», para comparar: *εγώ πίνω καφέ, **ενώ** η Μαρία πίνει τσάι*.",
+                "p": ["Y es casi un «aunque» cuando algo no encaja: ***ενώ** ήξερε την αλήθεια, δεν είπε τίποτα*, sabía la verdad y no dijo nada."],
                 "table": {"head": ["Uso", "Ejemplo", "Castellano"], "rows": [
                     ["tiempo (semana 21)", "Ενώ διάβαζα, χτύπησε το τηλέφωνο.", "Mientras leía, sonó el teléfono."],
                     ["contraste", "Εγώ πίνω καφέ, ενώ η Μαρία πίνει τσάι.", "Yo tomo café, mientras que María toma té."],
@@ -65,8 +65,7 @@ WEEK = {
                     ["Οι επισκέπτες σπαταλούν νερό, *ενώ* οι ντόπιοι το προσέχουν.", "Los visitantes derrochan agua, mientras que los lugareños la cuidan."],
                     ["*Ενώ* είχε χρήματα, ζούσε σαν φτωχός.", "Aunque tenía plata, vivía como un pobre."],
                 ],
-                "warn": "«Mientras que» es *ενώ* solo: no le agregues *που* (*ενώ που* no existe). Y no lo confundas con *αλλά*: *αλλά* es «pero» y corrige lo anterior; *ενώ* pone dos cosas una al lado de la otra.",
-                "tip": "*ενώ* lleva el acento en la última, como *εκεί*. Y el castellano hace el mismo juego: en «yo trabajo mientras vos dormís», «mientras» ya no es solo tiempo, es un reproche.",
+                "warn": "Va solo. *Ενώ που* no existe.",
                 "q": [
                     q("*Εγώ πίνω καφέ, ενώ η Μαρία πίνει τσάι.* Acá *ενώ* es…", "«mientras que»: contrasta dos cosas",
                       ["«mientras que»: contrasta dos cosas", "«para que»", "«salvo que»"],
@@ -78,7 +77,7 @@ WEEK = {
             },
             {
                 "h": "Όμως y αλλά: «pero» y «sin embargo»",
-                "r": "*αλλά* (semana 4) es «pero» y va al principio de lo que une: *Ήθελα να έρθω, αλλά δεν είχα χρόνο*. *όμως* es «pero, sin embargo», y se mueve: puede ir al principio, o **después de la primera palabra o del primer grupo**: *Ο καιρός όμως ήταν καλός*. Es lo que hace el castellano con «sin embargo» o «en cambio» («el tiempo, sin embargo, era bueno»), pero no con «pero».",
+                "r": "*Αλλά* es «pero», y va siempre al principio. *Όμως* es «sin embargo», y puede ir en el medio: *ο καιρός **όμως** ήταν καλός*, el tiempo, sin embargo, era bueno.",
                 "table": {"head": ["Dónde va", "Ejemplo"], "rows": [
                     ["αλλά: adelante", "Ήθελα να έρθω, αλλά δεν είχα χρόνο."],
                     ["όμως: adelante", "Ήθελα να έρθω. Όμως δεν είχα χρόνο."],
@@ -91,8 +90,7 @@ WEEK = {
                     ["Όλοι μιλούσαν για ηδονή. Ο Επίκουρος *όμως* ζούσε με ψωμί και νερό.", "Todos hablaban de placer. Epicuro, en cambio, vivía de pan y agua."],
                     ["Ο Νίκος, *όμως*, δεν συμφωνούσε.", "Nikos, sin embargo, no estaba de acuerdo."],
                 ],
-                "warn": "Solo *όμως* se mueve: *Ο καιρός αλλά ήταν καλός* está mal, porque *αλλά* va adelante. Y no los juntes: *αλλά όμως* dice dos veces lo mismo.",
-                "tip": "En lo escrito, el *όμως* del medio va muchas veces entre comas, como «sin embargo». En la semana 41 llegan sus primos cultos, *ωστόσο* y *εντούτοις*.",
+                "warn": "Uno o el otro. *Αλλά όμως* lo dice dos veces.",
                 "q": [
                     q("¿Cuál está bien?", "Εγώ όμως δεν συμφωνώ.", ["Εγώ όμως δεν συμφωνώ.", "Εγώ αλλά δεν συμφωνώ.", "Εγώ δεν όμως συμφωνώ."],
                       why="*Όμως* puede ir adentro, después de la primera palabra. *Αλλά* solo va al principio."),
@@ -103,7 +101,7 @@ WEEK = {
             },
             {
                 "h": "Εκτός αν: «salvo que», «a menos que»",
-                "r": "*εκτός* es «salvo, excepto, fuera de». Con un sustantivo va con *από*: *όλοι εκτός από τον Νίκο*. Con una oración, *εκτός αν* es «salvo que, a menos que», y funciona como el *αν* de la semana 31: presente para lo general, el tema del aoristo para lo que pasaría una vez, y *θα* en la otra mitad. *Θα πάμε στην παραλία, εκτός αν βρέξει* es lo mismo que *θα πάμε, αν δεν βρέξει*. Hablando se oye mucho *εκτός κι αν*: es lo mismo.",
+                "r": "*Εκτός αν* es «a menos que»: *θα πάμε στην παραλία, **εκτός αν βρέξει***, a menos que llueva. Detrás va lo mismo que detrás de *αν*. Con una cosa, *εκτός **από***: *όλοι εκτός **από** τον Νίκο*.",
                 "table": {"head": ["Con αν + δεν", "Con εκτός αν", "Castellano"], "rows": [
                     ["Θα έρθω, αν δεν βρέξει.", "Θα έρθω, εκτός αν βρέξει.", "Voy a ir, salvo que llueva."],
                     ["Θα σε περιμένω, αν δεν αργήσεις πολύ.", "Θα σε περιμένω, εκτός αν αργήσεις πολύ.", "Te voy a esperar, a menos que tardes mucho."],
@@ -115,8 +113,7 @@ WEEK = {
                     ["Δεν ανάβουμε το καλοριφέρ, *εκτός αν* η θερμοκρασία πέσει πολύ.", "No prendemos la calefacción, a menos que la temperatura baje mucho."],
                     ["Θα σε πάρω τηλέφωνο αύριο, *εκτός αν* με πάρεις εσύ πρώτος.", "Te llamo mañana, salvo que me llames vos primero."],
                 ],
-                "warn": "«A menos que» pide subjuntivo en castellano («llueva») y tienta el *να*: *εκτός να βρέξει* no existe. Va *εκτός αν βρέξει*, sin *να* y sin *θα*, como después del *αν* de condición.",
-                "tip": "*εκτός* es «afuera»: de ahí el *ecto-* de *ectoplasma* y de *ectópico* (lo que está fuera de su lugar).",
+                "warn": "«Que **llueva**» tienta con *να*, y no va.",
                 "q": [
                     q("«Vamos a salir, salvo que llueva» es…", "Θα βγούμε, εκτός αν βρέξει.",
                       ["Θα βγούμε, εκτός αν βρέξει.", "Θα βγούμε, εκτός να βρέξει.", "Θα βγούμε, αν και βρέχει."],
@@ -128,7 +125,8 @@ WEEK = {
             },
             {
                 "h": "Εφόσον, με την προϋπόθεση ότι: «siempre que», «con la condición de que»",
-                "r": "*εφόσον* tiene dos caras. Una es condición, «siempre que, con tal de que»: *Μπορείς να μπεις, εφόσον έχεις εισιτήριο*. La otra es una causa que ya se sabe, «dado que, ya que»: *Εφόσον δεν θέλεις, δεν θα πάμε*. Después va el verbo como después de *αν*. *Με την προϋπόθεση ότι* («con la condición de que») es más formal: contratos, bancos, avisos; lleva el verbo entero, muchas veces con *θα*: *Σου δίνουμε το δάνειο, με την προϋπόθεση ότι θα πληρώνεις κάθε μήνα*. *η προϋπόθεση* es «la condición».",
+                "r": "*Εφόσον* es «siempre que», como condición: *μπορείς να μπεις, **εφόσον** έχεις εισιτήριο*, podés entrar si tenés entrada. En un contrato, *με την προϋπόθεση ότι*, con la condición de que.",
+                "p": ["También es «ya que»: ***εφόσον** δεν θέλεις, δεν θα πάμε*."],
                 "table": {"head": ["Griego", "Castellano", "Qué dice"], "rows": [
                     ["εφόσον έχεις εισιτήριο", "siempre que tengas entrada", "condición"],
                     ["εφόσον δεν θέλεις", "dado que no querés", "causa ya sabida"],
@@ -141,8 +139,7 @@ WEEK = {
                     ["Θα σε βοηθήσω, *με την προϋπόθεση ότι* θα με βοηθήσεις κι εσύ.", "Te voy a ayudar, con la condición de que me ayudes vos también."],
                     ["*Κάθε φορά που* έρχεται, φέρνει κρασί.", "Siempre que viene, trae vino."],
                 ],
-                "warn": "El «siempre que» del castellano dice dos cosas. «Siempre que viene, trae vino» es repetición: *κάθε φορά που έρχεται*. «Te lo presto siempre que me lo devuelvas» es condición: *εφόσον*. Si podés decir «cada vez que», no es *εφόσον*.",
-                "tip": "*η προϋπόθεση* es *προ-* (antes) + *υπό* (debajo) + *θέση* (puesto): pieza por pieza, el latín *prae-sub-positio*, nuestra *presuposición*. Los dos puntitos de *ϋ* dicen que *ο* y *υ* se leen separadas: *προ-ι-πόθεση*.",
+                "warn": "«Siempre que viene trae vino» no es una condición. Ahí va *κάθε φορά που*.",
                 "q": [
                     q("«Siempre que viene, trae vino» (cada vez) es…", "Κάθε φορά που έρχεται, φέρνει κρασί.",
                       ["Κάθε φορά που έρχεται, φέρνει κρασί.", "Εφόσον έρχεται, φέρνει κρασί.", "Εκτός αν έρχεται, φέρνει κρασί."],
@@ -154,7 +151,8 @@ WEEK = {
             },
             {
                 "h": "Για να: «para» y «para que»",
-                "r": "El castellano tiene dos: «para» + infinitivo cuando el que hace las dos cosas es el mismo («vine para verte») y «para que» + subjuntivo cuando cambia («te lo digo para que lo sepas»). El griego no tiene infinitivo, así que usa una sola: *για να* + el verbo con su persona. *Ήρθα για να σε δω*; *Σου το λέω για να το ξέρεις*. Por dentro es un *να* como cualquiera: el tema del aoristo para una vez, el presente para lo que se repite (semana 22), y *για να μην* para lo negativo. Después de un verbo de movimiento alcanza con *να*: *Ήρθα να σε δω*.",
+                "r": "El griego tiene una sola para «para» y «para que»: *για να*. *Ήρθα **για να** σε **δω***, vine para verte. *Σου το λέω **για να** το **ξέρεις***, te lo digo para que lo sepas.",
+                "p": ["El final del verbo dice quién lo hace, y con eso alcanza."],
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["Vine para verte.", "Ήρθα για να σε δω."],
                     ["Te lo digo para que lo sepas.", "Σου το λέω για να το ξέρεις."],
@@ -167,8 +165,7 @@ WEEK = {
                     ["Μιλάω σιγά *για να μην* ξυπνήσει το μωρό.", "Hablo bajo para que no se despierte el bebé."],
                     ["Πρέπει να προστατέψουμε τα δάση *για να* έχουν τα παιδιά μας καθαρό αέρα.", "Tenemos que proteger los bosques para que nuestros hijos tengan aire limpio."],
                 ],
-                "warn": "El «para» + infinitivo tienta a poner *για* solo: *ήρθα για δω* no existe. El *να* no se cae: *ήρθα για να σε δω*. Y detrás de *για να* no va *θα*.",
-                "tip": "*για* sola, con un sustantivo, también es «para»: *ένα δώρο για τη Μαρία*. Con un verbo necesita el *να*.",
+                "warn": "Con un verbo, *για* no va sola. Solo con una cosa: *ένα δώρο **για** τη Μαρία*.",
                 "q": [
                     q("«Te lo digo para que lo sepas» es…", "Σου το λέω για να το ξέρεις.",
                       ["Σου το λέω για να το ξέρεις.", "Σου το λέω για το ξέρεις.", "Σου το λέω για να θα το ξέρεις."],
@@ -179,7 +176,8 @@ WEEK = {
             },
             {
                 "h": "Ώστε: «tan… que», «de modo que»",
-                "r": "Para el resultado, el griego tiene *ώστε*. *τόσο … ώστε* es «tan… que»: *Ήταν τόσο κουρασμένος ώστε κοιμήθηκε αμέσως*. En la charla de todos los días se dice también *τόσο … που*. Con *να*, *ώστε να* es «de modo que, así»: el resultado que se busca, casi un *για να*: *Μίλα δυνατά, ώστε να σε ακούσουν όλοι*. *τόσος* concuerda como un adjetivo (semana 23): *τόση ζέστη, τόσοι επισκέπτες, τόσο νερό*.",
+                "r": "«Tan cansado que se durmió» es ***τόσο** κουρασμένος **ώστε** κοιμήθηκε*. Al hablar, ***τόσο** … **που***.",
+                "p": ["*Ώστε να* es «así», para lo que buscás: *μίλα δυνατά, **ώστε να** σε ακούσουν όλοι*, hablá fuerte, así te oyen todos."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Ήταν τόσο κουρασμένος ώστε κοιμήθηκε αμέσως.", "Estaba tan cansado que se durmió enseguida."],
                     ["Έκανε τόση ζέστη που έκλεισαν τα σχολεία.", "Hacía tanto calor que cerraron las escuelas."],
@@ -191,8 +189,7 @@ WEEK = {
                     ["Κλείσαμε τα παράθυρα, *ώστε να μην* μπαίνει κρύο.", "Cerramos las ventanas, así no entra frío."],
                     ["Έβρεξε *τόσο* πολύ *που* είχαμε πλημμύρα στο χωριό.", "Llovió tanto que tuvimos una inundación en el pueblo."],
                 ],
-                "warn": "«Tan… que» tienta *τόσο… ότι*: no. *ότι* es el «que» de lo que se dice o se sabe (semana 24). El «que» del resultado es *ώστε* o *που*: *τόσο κουρασμένος ώστε (που) κοιμήθηκε*.",
-                "tip": "*ώστε* suena más cuidado; en una charla vas a oír más *τόσο… που*. Valen las dos. Y fijate en la concordancia: «tanto calor» es *τόση ζέστη*, porque *η ζέστη* es femenino.",
+                "warn": "«Tanto calor» copia a la cosa: *τόσ**η** ζέστη*.",
                 "q": [
                     q("«Estaba tan cansado que se durmió» es…", "Ήταν τόσο κουρασμένος ώστε κοιμήθηκε.",
                       ["Ήταν τόσο κουρασμένος ώστε κοιμήθηκε.", "Ήταν τόσο κουρασμένος ότι κοιμήθηκε.", "Ήταν τόσο κουρασμένος για κοιμήθηκε."],
@@ -203,7 +200,7 @@ WEEK = {
             },
             {
                 "h": "Άρα, δηλαδή, όσο… τόσο: concluir y explicar",
-                "r": "Para cerrar un razonamiento: *άρα* es «por lo tanto, entonces»: *Δεν έχει ρεύμα, άρα δεν λειτουργεί το ψυγείο*. *δηλαδή* es «es decir, o sea»: dice lo anterior con otras palabras (*Θα φύγω σε δύο μέρες, δηλαδή την Πέμπτη*); en una charla, sola y con «;», es el «¿o sea?» del que pide que le expliquen: *Δηλαδή;* Y *όσο … τόσο* con el comparativo de la semana 23 es «cuanto más…, más…»: *Όσο περισσότερο διαβάζεις, τόσο καλύτερα γράφεις*.",
+                "r": "*Άρα* es «por lo tanto»: *δεν έχει ρεύμα, **άρα** δεν λειτουργεί το ψυγείο*. *Δηλαδή* es «o sea». Y «cuanto más leés, mejor escribís», ***όσο** πιο πολύ διαβάζεις, **τόσο** καλύτερα γράφεις*.",
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Σκέφτομαι, άρα υπάρχω.", "Pienso, luego existo."],
                     ["Θα φύγω σε δύο μέρες, δηλαδή την Πέμπτη.", "Me voy en dos días, o sea el jueves."],
@@ -216,8 +213,8 @@ WEEK = {
                     ["*Όσο* περισσότερα καταναλώνουμε, *τόσο* περισσότερα σκουπίδια κάνουμε.", "Cuanto más consumimos, más basura hacemos."],
                     ["*Όσο πιο* πολλοί τουρίστες έρχονται, *τόσο πιο* δύσκολα βρίσκουν σπίτι οι ντόπιοι.", "Cuantos más turistas vienen, más les cuesta a los lugareños encontrar casa."],
                 ],
-                "warn": "En el Río de la Plata decimos «**mientras** más leés, mejor escribís». Ese «mientras» no es *ενώ*: en griego va *όσο … τόσο*, con el comparativo en las dos mitades.",
-                "tip": "*δηλαδή* es pariente de *δηλώνω* (semana 33): las dos salen de *δήλος*, «claro». *Δηλαδή* es «dicho claro». Y la frase de Descartes, que él escribió en francés y en latín, en griego quedó así: *Σκέφτομαι, άρα υπάρχω*.",
+                "warn": "Acá decimos «**mientras** más leés». Ese «mientras» no es *ενώ*.",
+                "tip": "*Δηλαδή;*, solo y preguntando, es «¿cómo sería eso?».",
                 "more": [
                     "Palabras de esta semana con hijos en castellano: *η ηδονή* → *hedonismo*; *η αταραξία* → *ataraxia*; *η στοά* → *estoico* (los de la Stoa); *η λογική* → *lógica*; *η ενέργεια* → *energía*; *το κλίμα* → *clima*; *η θερμοκρασία* → *termómetro* (*θερμός*, caliente).",
                     "Para hablar del medio ambiente: *προστατεύω το περιβάλλον*, *μολύνω τη θάλασσα*, *σπαταλάω νερό*, *καταναλώνω ενέργεια*, *μειώνω τα σκουπίδια*, *αυξάνω την ανακύκλωση*. Y con la pasiva de la semana 28: *η θάλασσα μολύνεται*, *οι τιμές αυξάνονται*, *τα σκουπίδια μειώνονται*.",
@@ -234,7 +231,7 @@ WEEK = {
             },
             {
              "h": "Αντί να, αντί για, προκειμένου να: en vez de, con el fin de",
-             "r": "«En vez de» son dos. Si sigue un verbo, **αντί να**, con el tema de *θα*: *Αντί να κοιμηθεί, βγήκε έξω.* Si sigue una cosa, **αντί για** + acusativo: *Πήρα τσάι αντί για καφέ.* Y en los diarios, **προκειμένου να** es un «para» de traje, «con el fin de»: *προκειμένου να μειωθούν οι τιμές.*",
+             "r": "«En vez de» con un verbo es ***αντί να***: ***αντί να** κοιμηθεί, βγήκε έξω*. Con una cosa, ***αντί για***: *τσάι **αντί για** καφέ*. En los diarios, ***προκειμένου να*** es «con el fin de».",
              "table": {
               "head": [
                "Griego",
@@ -273,8 +270,6 @@ WEEK = {
                "Se reunieron con el fin de encontrar una solución."
               ]
              ],
-             "warn": "El castellano dice «en vez **de**» para todo. En griego el *από* no entra: *αντί να* con un verbo, *αντί για* con una cosa.",
-             "tip": "*αντί* es el «anti-» de «antídoto»: algo que se pone enfrente de otra cosa, en su lugar.",
              "q": [
               {
                "prompt": "«En vez de llamar, vino» es…",

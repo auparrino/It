@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Πιο… από: más… que",
-                "r": "Para comparar, el griego pone **πιο** delante del adjetivo, igual que nuestro «más»: *πιο μεγάλος*, más grande. *πιο* no cambia; el adjetivo concuerda como de costumbre (*πιο μεγάλος, πιο μεγάλη, πιο μεγάλο*). El «que» de la comparación es **από**, y lo que sigue va en **acusativo**: *πιο ψηλός από τον Νίκο*.",
+                "r": "«Más alto que Nikos» es ***πιο** ψηλός **από** τον Νίκο*. *Πιο* es nuestro «más» y no cambia nunca. El «que» es *από*.",
                 "table": {"head": ["", "Griego", "Castellano"], "rows": [
                     ["masculino", "Ο Κώστας είναι πιο ψηλός από τον Νίκο.", "Kostas es más alto que Nikos."],
                     ["femenino", "Η Αθήνα είναι πιο μεγάλη από τη Θεσσαλονίκη.", "Atenas es más grande que Salónica."],
@@ -42,8 +42,8 @@ WEEK = {
                     ["Αυτό το διαμέρισμα είναι *πιο μικρό από* εκείνο.", "Este departamento es más chico que aquel."],
                     ["Σήμερα είμαι *πιο κουρασμένος από* χθες.", "Hoy estoy más cansado que ayer."],
                 ],
-                "warn": "El «que» de «más… que» no es *τι* ni *και*: es *από*. Y después de *από* va el acusativo, no el nominativo: *από τον Νίκο*, no *από ο Νίκος*. En castellano decimos «que yo»; en griego, *από μένα*.",
-                "tip": "*από* es el «de, desde» que ya conocés (*από πού είσαι;*). Pensalo así: «más alto a partir de Nikos». Y «menos caro» se arma igual, con *λιγότερο*: *λιγότερο ακριβό από…*",
+                "warn": "Detrás de *από* va la forma de *τον*, no la de *ο*: *από **τον** Νίκο*. Y «que yo» es *από **μένα***.",
+                "tip": "«Menos» es *λιγότερο*: ***λιγότερο** ακριβό από…*",
                 "more": [
                     "Después de *από* los pronombres van en su forma fuerte: *από μένα, από σένα, από αυτόν, από αυτήν, από μας, από σας, από αυτούς*.",
                     "Para decir cuánto más, la cantidad va adelante: *πολύ πιο μεγάλος* (mucho más grande), *λίγο πιο ακριβό* (un poco más caro), *δύο χρόνια πιο νέος* (dos años más joven).",
@@ -60,7 +60,7 @@ WEEK = {
             },
             {
                 "h": "En una palabra: -τερος",
-                "r": "Muchos adjetivos de todos los días tienen además un comparativo en **una sola palabra**: la *-ος* del final se cambia por **-ότερος** (*-ότερη, -ότερο*). *φτηνός* → *φτηνότερος*. Quiere decir exactamente lo mismo que *πιο φτηνός*, y se declina como cualquier adjetivo. El acento va en esa *ό*.",
+                "r": "También se puede decir en una sola palabra: *φτηνός*, *φτην**ότερος***, más barato. Es exactamente lo mismo que *πιο φτηνός*, y cambia como cualquier adjetivo.",
                 "table": {"head": ["Adjetivo", "Con πιο", "En una palabra", "Castellano"], "rows": [
                     ["φτηνός", "πιο φτηνός", "φτηνότερος", "más barato"],
                     ["ακριβός", "πιο ακριβός", "ακριβότερος", "más caro"],
@@ -79,8 +79,8 @@ WEEK = {
                     ["Τα ελληνικά είναι *δυσκολότερα* από τα ισπανικά;", "¿El griego es más difícil que el castellano?"],
                     ["Θέλω ένα *φτηνότερο* δωμάτιο.", "Quiero una habitación más barata."],
                 ],
-                "warn": "O *πιο* o *-τερος*: las dos cosas juntas, no. *πιο φτηνότερος* es como decir «más mejor». Y no todos los adjetivos tienen la forma corta: con los que terminan en *-μένος* (*κουρασμένος, παντρεμένος*) y con los que no se declinan (*μπλε*) va solo *πιο*.",
-                "tip": "Ante la duda, usá *πιο*: sirve con todos. La forma en *-τερος* tenés que reconocerla, porque aparece mucho en lo que se lee. Y tres raíces que ya tenés en castellano: *νέος* (neo-: neolítico), *παλιός* (paleo-: paleolítico), *μικρός* (micro-: microscopio).",
+                "warn": "Es una o la otra. *Πιο φτηνότερος* es «más más barato».",
+                "tip": "Para hablar te alcanza con *πιο*, que sirve con todos. La otra, reconocela al leer.",
                 "more": [
                     "*γρήγορος* (rápido) es el adjetivo de *γρήγορα*, que ya conocés.",
                     "Fijate en la letra: es *-ότερος*, con ο. Las formas con υ (*καλύτερος, μεγαλύτερος*) son irregulares y vienen ahora.",
@@ -96,7 +96,8 @@ WEEK = {
             },
             {
                 "h": "Los irregulares: καλύτερος, χειρότερος…",
-                "r": "El castellano tiene «mejor», «peor», «mayor» y «menor». El griego tiene los suyos, y son los más usados. *μεγαλύτερος* y *μικρότερος* sirven también para la edad: *είναι μεγαλύτερος από μένα*, «es mayor que yo». Para lo malo, el adjetivo es *κακός* (malo), y para la cantidad, *πολύς* (mucho) y *λίγος* (poco).",
+                "r": "Nuestros «mejor» y «peor» son ***καλύτερος*** y ***χειρότερος***. «Más grande» y «más chico», ***μεγαλύτερος*** y ***μικρότερος***, que sirven también para la edad.",
+                "p": ["Con cosas que contás, «más» es ***περισσότερος***, y «menos», ***λιγότερος***. Copian a la cosa: *περισσότερ**η** δουλειά*, *περισσότερ**α** λεφτά*."],
                 "table": {"head": ["Adjetivo", "Comparativo", "Castellano"], "rows": [
                     ["καλός", "καλύτερος, καλύτερη, καλύτερο", "mejor"],
                     ["κακός", "χειρότερος, χειρότερη, χειρότερο", "peor"],
@@ -111,8 +112,7 @@ WEEK = {
                     ["Θέλω *περισσότερο* χρόνο και *λιγότερη* δουλειά.", "Quiero más tiempo y menos trabajo."],
                     ["Η Αθήνα έχει *περισσότερους* κατοίκους από τη Θεσσαλονίκη.", "Atenas tiene más habitantes que Salónica."],
                 ],
-                "warn": "Nuestro «más» y «menos» no cambian («más tiempo, más plata»). *περισσότερος* y *λιγότερος* sí: concuerdan con el sustantivo. *περισσότερο χρόνο* (masculino), *περισσότερη δουλειά* (femenino), *περισσότερα λεφτά* (neutro plural). Y no existe *καλότερος*: es *καλύτερος*, con υ.",
-                "tip": "*κακός* está en «cacofonía» (lo que suena mal) y *καλός* en «caligrafía» (la letra linda). *λίγος* viene de *ολίγος*: una oligarquía es el gobierno de pocos. Y *μεγάλος* está en «megáfono».",
+                "warn": "Nuestro «más» no cambia: «más trabajo, más plata». En griego, sí.",
                 "more": [
                     "También vas a oír *πιο καλός*, *πιο μεγάλος*, *πιο πολύς* y *πιο λίγος*: valen lo mismo.",
                     "*ο κάτοικος* corre el acento en el acusativo plural, como *ο άνθρωπος*: *τους κατοίκους, τους ανθρώπους*.",
@@ -128,7 +128,7 @@ WEEK = {
             },
             {
                 "h": "El superlativo: ο πιο, ο καλύτερος",
-                "r": "«El más alto», «la mejor»: como en castellano, el superlativo es el comparativo **con el artículo adelante**. *πιο ψηλός* (más alto) → *ο πιο ψηλός* (el más alto); *καλύτερη* (mejor) → *η καλύτερη* (la mejor). El grupo va en genitivo (*της τάξης*, del grado), con *σε* (*στον κόσμο*) o con *από* (*από όλους*).",
+                "r": "Para «el más», poné el artículo adelante, como en castellano: *πιο ψηλός*, más alto; ***ο** πιο ψηλός*, el más alto; ***η** καλύτερη*, la mejor.",
                 "table": {"head": ["Comparativo", "Superlativo", "Castellano"], "rows": [
                     ["πιο ψηλός", "ο πιο ψηλός", "el más alto"],
                     ["πιο όμορφη", "η πιο όμορφη", "la más linda"],
@@ -144,8 +144,7 @@ WEEK = {
                     ["Αυτό είναι *το πιο φτηνό* ξενοδοχείο του νησιού.", "Este es el hotel más barato de la isla."],
                     ["Ο Γιώργος είναι *ο πιο ψηλός* από όλους.", "Yorgos es el más alto de todos."],
                 ],
-                "warn": "Cuidado con el orden. En castellano decimos «la ciudad más linda», con el sustantivo en el medio. En griego todo va delante del sustantivo: artículo + *πιο* + adjetivo + sustantivo, *η πιο όμορφη πόλη*. No *η πόλη πιο όμορφη*.",
-                "tip": "La diferencia entre «mejor» y «el mejor» es el artículo, nada más: *είναι καλύτερος* (es mejor) y *είναι ο καλύτερος* (es el mejor).",
+                "warn": "Nosotros decimos «la ciudad más linda». En griego la cosa va al final: *η πιο όμορφη **πόλη***.",
                 "more": [
                     "Leyendo vas a encontrar también formas en *-ότατος*: *ωραιότατος*, «lindísimo». Es nuestro «-ísimo»: no compara, dice «muy». Por ahora alcanza con reconocerlo.",
                 ],
@@ -160,7 +159,7 @@ WEEK = {
             },
             {
                 "h": "Los adverbios en -α: γρήγορα, καλύτερα",
-                "r": "Nuestro «-mente» es en griego una **-α**: el adjetivo cambia la *-ος* por *-α* y ya es adverbio. *γρήγορος* → *γρήγορα* (rápido, rápidamente), *ήσυχος* → *ήσυχα* (tranquilamente), *εύκολος* → *εύκολα* (fácilmente). Varios ya los conocías: *καλά, ωραία, τέλεια, αργά, σπάνια*. Se comparan igual: *πιο γρήγορα*; y los irregulares, *καλύτερα* (mejor) y *χειρότερα* (peor).",
+                "r": "Nuestro «-mente» es una *-α*: *γρήγορος*, *γρήγορ**α***, rápidamente; *εύκολος*, *εύκολ**α***, fácilmente. Para comparar, *πιο γρήγορα*, y «mejor», *καλύτερα*.",
                 "table": {"head": ["Adjetivo", "Adverbio", "Comparativo", "Castellano"], "rows": [
                     ["καλός", "καλά", "καλύτερα", "bien → mejor"],
                     ["κακός", "άσχημα", "χειρότερα", "mal → peor"],
@@ -177,8 +176,8 @@ WEEK = {
                     ["Στο χωριό ζούμε *πιο άνετα*.", "En el pueblo vivimos más cómodos."],
                     ["Πρέπει να κοιμάσαι *περισσότερο*.", "Tenés que dormir más."],
                 ],
-                "warn": "El adverbio no concuerda con nadie: *Η Μαρία οδηγεί γρήγορα*, no *γρήγορη*. Y ojo con «mejor»: si es adjetivo, concuerda (*ο καλύτερος γιατρός*); si dice cómo se hace algo, es *καλύτερα* y no cambia (*μιλάει καλύτερα*).",
-                "tip": "En los adjetivos en *-ος*, el adverbio es igual al neutro plural (*γρήγορα αυτοκίνητα*, autos rápidos), y guarda el acento del adjetivo: *ήσυχος* → *ήσυχα*, *εύκολος* → *εύκολα*. Para «mal» se usa sobre todo *άσχημα*, de *άσχημος*: *αισθάνομαι άσχημα*.",
+                "warn": "Si dice cómo se hace algo, no cambia con nadie: *η Μαρία οδηγεί γρήγορ**α***.",
+                "tip": "«Mal» es *άσχημα*: *αισθάνομαι **άσχημα***.",
                 "more": [
                     "Con *εύκολος* y *δύσκολος* tenés dos prefijos que el castellano heredó: *ευ-* (bien: eufonía, euforia) y *δυσ-* (mal: dislexia, disfunción).",
                     "También vas a oír *πιο πολύ* y *πιο λίγο*, que valen lo mismo que *περισσότερο* y *λιγότερο*.",
@@ -194,7 +193,8 @@ WEEK = {
             },
             {
                 "h": "Πολύς, πολλή, πολύ",
-                "r": "*πολύ* ya lo usás desde la primera semana (*ευχαριστώ πολύ*). Pero «mucho» también es adjetivo y concuerda: «mucha gente», «muchos amigos». Tiene dos raíces: con **una λ y υ** en el nominativo y el acusativo singular del masculino y el neutro (*πολύς, πολύ*), y con **dos λ** en todo lo demás (*πολλή, πολλοί, πολλές, πολλά*).",
+                "r": "«Muy», o «mucho» con un verbo, es siempre *πολύ*: *πολύ ωραία*, *δουλεύω πολύ*. Pero «mucha gente» o «muchos amigos» copian a la cosa: ***πολλή** ζάχαρη*, ***πολλοί** φίλοι*, ***πολλές** φορές*, ***πολλά** βιβλία*.",
+                "p": ["Se escribe con una *λ* en *πολύς* y *πολύ*, y con dos en todas las demás."],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["nominativo singular", "πολύς", "πολλή", "πολύ"],
                     ["acusativo singular", "πολύ", "πολλή", "πολύ"],
@@ -208,8 +208,7 @@ WEEK = {
                     ["Ήπια *πολλούς* καφέδες σήμερα.", "Tomé muchos cafés hoy."],
                     ["Το σπίτι είναι *πολύ* ωραίο.", "La casa es muy linda."],
                 ],
-                "warn": "*πολύ*, *πολλή* y *πολλοί* suenan exactamente igual, «polí»: la diferencia solo se escribe. Mirá el sustantivo: *πολύ κρασί* (neutro), *πολλή ζάχαρη* (femenino), *πολλοί φίλοι* (masculino plural). Y cuando es «muy» o «mucho» con un verbo, es adverbio y no cambia: *πολύ ωραία*, *δουλεύω πολύ*.",
-                "tip": "Es el «poli-» del castellano: un polígono tiene muchos ángulos, un políglota habla muchas lenguas y el politeísmo tiene muchos dioses (*πολλοί θεοί*).",
+                "warn": "Varias suenan igual, «polí». La diferencia está solo en cómo se escriben.",
                 "more": [
                     "*λίγος* (poco) es regular, como *καλός*: *λίγος, λίγη, λίγο*; *λίγοι, λίγες, λίγα*. *Έχω λίγο χρόνο και λίγα λεφτά.*",
                 ],
@@ -224,7 +223,8 @@ WEEK = {
             },
             {
                 "h": "Σαν y όπως: como",
-                "r": "Nuestro «como» se reparte en dos. **σαν** va delante de un sustantivo o un pronombre: *σαν παιδί* (como un chico), *σαν τον πατέρα του* (como su padre). **όπως** va delante de un verbo o de una frase: *όπως είπες* (como dijiste), *όπως πάντα* (como siempre). Y «parecerse a» es *μοιάζω με* + acusativo.",
+                "r": "Nuestro «como» son dos. Delante de una persona o una cosa, *σαν*: ***σαν** παιδί*, como un chico. Delante de un verbo, *όπως*: ***όπως** είπες*, como dijiste.",
+                "p": ["Parecerse a alguien es *μοιάζω με*: *μοιάζει **με τον** πατέρα του*."],
                 "table": {"head": ["", "Griego", "Castellano"], "rows": [
                     ["σαν + sustantivo sin artículo", "Κολυμπάει σαν ψάρι.", "Nada como un pez."],
                     ["σαν + artículo o pronombre (acusativo)", "Είναι σαν τον πατέρα του. Είναι σαν εμένα.", "Es como su padre. Es como yo."],
@@ -237,8 +237,8 @@ WEEK = {
                     ["Το σπίτι είναι *όπως* ήταν πριν από είκοσι χρόνια.", "La casa está como estaba hace veinte años."],
                     ["Η κόρη μου *μοιάζει με* τη γιαγιά της.", "Mi hija se parece a su abuela."],
                 ],
-                "warn": "Ninguno de los dos es *πώς*. *πώς*, con acento, es el «¿cómo?» de la pregunta (*πώς σε λένε;*). El «como» que compara es *σαν* u *όπως*. Y «como dijiste» no se dice con *σαν*: es *όπως είπες*.",
-                "tip": "Una regla que casi no falla: si en castellano podés decir «igual que un…», es *σαν*; si podés decir «tal como…», es *όπως*.",
+                "warn": "*Πώς*, con tilde, solo pregunta: *πώς σε λένε;*",
+                "tip": "Si podés decir «igual que un…», es *σαν*. Si podés decir «tal como», *όπως*. Y una hecha: *όπως πάντα*, como siempre.",
                 "more": [
                     "Con *μοιάζω* vas a oír también *σε*: *μοιάζει στον πατέρα του*. Y «se parecen» es *μοιάζουν*: *Τα δύο αδέλφια μοιάζουν πολύ.*",
                     "Si «como» quiere decir «en calidad de», el griego cuidado usa *ως*: *Μίλησε ως γιατρός* (habló como médico, porque lo es). Con *σαν* solo se parecería: *Μίλησε σαν γιατρός*.",
@@ -254,7 +254,8 @@ WEEK = {
             },
             {
                 "h": "Τόσο… όσο y τέτοιος",
-                "r": "«Tan… como» es **τόσο… όσο**: *τόσο ψηλός όσο ο Πέτρος*, tan alto como Petros. Con un sustantivo, las dos palabras concuerdan con él, como adjetivos: *τόσα βιβλία όσα εσύ*, tantos libros como vos. Solo, *τόσος* es «tanto»: *Τόσος κόσμος!* Y **τέτοιος** es «tal, así, semejante»: dice de qué clase es algo, y va delante del sustantivo: *τέτοια ώρα*, a una hora así.",
+                "r": "«Tan alto como Petros» es ***τόσο** ψηλός **όσο** ο Πέτρος*. Con una cosa cambian las dos: ***τόσα** βιβλία **όσα** εσύ*, tantos libros como vos.",
+                "p": ["*Τέτοιος* es «así, de esa clase», y va adelante: *μια **τέτοια** μέρα*, un día así. *Κάτι **τέτοιο*** es «algo así»."],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["singular", "τόσος", "τόση", "τόσο"],
                     ["plural", "τόσοι", "τόσες", "τόσα"],
@@ -270,8 +271,7 @@ WEEK = {
                     ["Φάε *όσο* θέλεις.", "Comé cuanto quieras."],
                     ["Πού πας *τέτοια* ώρα;", "¿A dónde vas a esta hora?"],
                 ],
-                "warn": "Después de *όσο* no va el acusativo de *από*: va el caso que pide la frase, y en «tan alto como Petros» Petros es sujeto («como es Petros»), así que va en nominativo. *πιο ψηλός από τον Πέτρο*, pero *τόσο ψηλός όσο ο Πέτρος*. Y no confundas *τόσο* (cantidad: «tanto») con *τέτοιο* (de qué clase: «así»): *τόσα προβλήματα* son tantos problemas; *τέτοια προβλήματα*, problemas como esos.",
-                "tip": "«Un día así», «una casa así»: en castellano el «así» va atrás; en griego *τέτοιος* va adelante, entre el artículo y el sustantivo: *μια τέτοια μέρα*, *ένα τέτοιο σπίτι*. Y para salir del paso, *κάτι τέτοιο*: «algo así».",
+                "warn": "Con *από* va *τον*, *πιο ψηλός από **τον** Πέτρο*. Con *όσο* va *ο*, *όσο **ο** Πέτρος*.",
                 "more": [
                     "*τόσο… όσο* se usa sobre todo con *δεν*: *δεν είναι τόσο δύσκολο όσο φαίνεται*, «no es tan difícil como parece».",
                 ],

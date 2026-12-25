@@ -30,7 +30,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Μου, σου, του: a quién",
-                "r": "Mirá estas dos: *το βιβλίο μου* (mi libro) y *μου δίνει το βιβλίο* (me da el libro). Es la misma palabrita. Detrás del sustantivo dice de quién es; **delante del verbo** dice **a quién**. Ya lo venís usando sin saberlo: *μου αρέσει* es, palabra por palabra, «me gusta».",
+                "r": "*Μου* detrás de una cosa es «mi»: *το βιβλίο **μου***. Delante del verbo es «me», a mí: ***μου** δίνει το βιβλίο*, me da el libro. Lo mismo con *σου*, *του*, *της*.",
+                "p": ["Con *δεν*, *θα* y *να* va pegado al verbo: *δεν **μου** λέει*, *θα **σου** γράψω*."],
                 "table": {"head": ["", "Pronombre", "Ejemplo", "En castellano"], "rows": [
                     ["εγώ", "μου", "μου δίνει", "me da"],
                     ["εσύ", "σου", "σου δίνει", "te da"],
@@ -47,8 +48,8 @@ WEEK = {
                     ["Δεν *τους* μιλάω.", "No les hablo."],
                     ["Θέλω να *του* πω κάτι.", "Quiero decirle algo (a él)."],
                 ],
-                "warn": "El «le» del castellano no dice si es él o ella. El griego sí: *του γράφω* (le escribo a él), *της γράφω* (le escribo a ella). Y no lo mezcles con los de la semana 14: *τον βλέπω* es «lo veo» (qué), *του μιλάω* es «le hablo» (a quién).",
-                "tip": "Con *δεν*, *θα* y *να* el pronombre queda pegado al verbo, como en la semana 14: *δεν μου λέει*, *θα σου γράψω*, *να του πω*.",
+                "warn": "Nuestro «le» no dice si es él o ella. En griego hay que elegir: ***του** γράφω* a él, ***της** γράφω* a ella.",
+                "tip": "Ya lo usabas en *μου αρέσει*, me gusta.",
                 "more": ["Para un neutro en singular (*το παιδί*) el pronombre es *του*, como en el masculino: *Το παιδί πεινάει. Του δίνω ένα μήλο.*"],
                 "q": [
                     q("¿Qué significa *σου γράφω*?", "te escribo", ["te escribo", "me escribís", "tu letra"],
@@ -61,7 +62,7 @@ WEEK = {
             },
             {
                 "h": "A María: σε + acusativo",
-                "r": "Cuando «a quién» es un nombre o un sustantivo, va con **σε + acusativo**, igual que el lugar: *Δίνω το βιβλίο στη Μαρία.* Es el *στον / στην / στο* de la semana 6: el castellano hace lo mismo con su «a».",
+                "r": "Si decís el nombre, «a» es *σε*, pegado al artículo: *δίνω το βιβλίο **στη** Μαρία*, *γράφω **στον** Νίκο*.",
                 "table": {"head": ["Con el nombre", "Con el pronombre"], "rows": [
                     ["Δίνω το δώρο στον Νίκο.", "Του δίνω το δώρο."],
                     ["Δίνω το δώρο στη Μαρία.", "Της δίνω το δώρο."],
@@ -76,8 +77,8 @@ WEEK = {
                     ["Η Ελένη μιλάει *στους καλεσμένους*.", "Eleni les habla a los invitados."],
                     ["Έγραψα *στην Άννα*, αλλά δεν *της* είπα τίποτα.", "Le escribí a Anna, pero no le dije nada."],
                 ],
-                "warn": "El castellano repite: «**le** di el libro **a María**». El griego elige uno: *Έδωσα το βιβλίο στη Μαρία* o *Της έδωσα το βιβλίο*. Lo normal es no armar *Της έδωσα το βιβλίο στη Μαρία*: a veces se oye, con una pausa antes de *στη Μαρία*, pero vos elegí uno.",
-                "tip": "En plural hay un solo pronombre para ellos, ellas y los neutros: *τους*. *Τους γράφω* puede ser a mis amigos, a mis amigas o a los chicos.",
+                "warn": "Nosotros lo decimos dos veces, «**le** di el libro **a María**». El griego elige una: *έδωσα το βιβλίο **στη Μαρία*** o ***της** έδωσα το βιβλίο*.",
+                "tip": "A varios, siempre *τους*, sean ellos o ellas.",
                 "more": ["También vas a oír el nombre en genitivo, sin *σε*: *Έδωσα της Μαρίας το βιβλίο.* Quiere decir lo mismo, pero es menos común. Vos usá *στη Μαρία*."],
                 "q": [
                     q("«Le escribo a Nikos» es *Γράφω…*", "στον Νίκο", ["στον Νίκο", "ο Νίκος", "τον Νίκο"],
@@ -90,7 +91,8 @@ WEEK = {
             },
             {
                 "h": "Los verbos de dar: έδωσα, έστειλα, έφερα, έδειξα",
-                "r": "Los cuatro verbos que más piden un «a quién» tienen el aoristo irregular: *δίνω → έδωσα*, *στέλνω → έστειλα*, *φέρνω → έφερα*, *δείχνω → έδειξα*. Las terminaciones son las de siempre y el aumento *έ-* se cae en «nosotros» y «ustedes»: *δώσαμε*. Con *να* y *θα*, el mismo tema: *να δώσω, να στείλω, να φέρω, να δείξω*.",
+                "r": "Cuatro verbos para aprender de memoria: *δίνω*, ***έδωσα***, di; *στέλνω*, ***έστειλα***, mandé; *φέρνω*, ***έφερα***, traje; *δείχνω*, ***έδειξα***, mostré.",
+                "p": ["La *έ-* del principio se cae con «nosotros» y «ustedes»: *δώσαμε*. También con *θα* y *να*: *θα **δώσω***, *να **στείλω***."],
                 "table": {"head": ["Presente", "Aoristo (yo)", "Nosotros", "Con να / θα", "Castellano"], "rows": [
                     ["δίνω", "έδωσα", "δώσαμε", "να δώσω", "dar"],
                     ["στέλνω", "έστειλα", "στείλαμε", "να στείλω", "mandar"],
@@ -107,8 +109,7 @@ WEEK = {
                     ["Θα σας *δείξω* το σπίτι.", "Les voy a mostrar la casa."],
                     ["Της *δάνεισα* το αυτοκίνητό μου και δεν το *επέστρεψε* ακόμα.", "Le presté mi auto y todavía no lo devolvió."],
                 ],
-                "warn": "*στέλνω* y *φέρνω* pierden la ν en el pasado: *έστειλα*, *έφερα*. Y *επιστρέφω* lleva el aumento **adentro**: *επέστρεψα*. Es *επι-* + *στρέφω*, y la *έ-* va pegada al verbo de verdad. En *επιστρέψαμε* se cae, como la *έ-* de *δώσαμε*.",
-                "tip": "Los cuatro viven en el castellano. De *δίνω* salen «dosis» y «antídoto». De *στέλνω*, «apóstol» (el enviado) y «epístola». De *φέρνω*, «semáforo» (el que lleva la señal). De *δείχνω*, «paradigma» (lo que se muestra al lado).",
+                "warn": "*Επιστρέφω*, devolver, la lleva en el medio: *επ**έ**στρεψα*.",
                 "more": ["*φέρνω* es traer y también llevar a donde está el otro: *Τι να φέρω στο πάρτι;* es «¿qué llevo a la fiesta?»."],
                 "q": [
                     q("¿Cuál es el aoristo de *δίνω* (yo)?", "έδωσα", ["έδωσα", "έδωσε", "δώσω"],
@@ -121,7 +122,8 @@ WEEK = {
             },
             {
                 "h": "Μου το έδωσε: los dos pronombres",
-                "r": "Cuando van los dos pronombres, primero **a quién** (*μου, σου, του, της…*) y después **qué** (*το, την, τον, τα…*), los dos delante del verbo: *Μου το έδωσε.* Es el orden de «me lo dio»: acá el castellano te lo regala.",
+                "r": "«Me lo dio» es ***μου το** έδωσε*, en el mismo orden que en castellano: primero a quién y después qué.",
+                "p": ["Con *δεν*, *θα* y *να* siguen los dos pegados al verbo: *θα **σου το** δώσω*, te lo voy a dar."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["μου το δίνει", "me lo da"],
                     ["σου το δίνω", "te lo doy"],
@@ -138,8 +140,7 @@ WEEK = {
                     ["Θα *σας τα* στείλω αύριο.", "Se los mando mañana (a ustedes)."],
                     ["Μπορείς να *μου το* δείξεις;", "¿Me lo podés mostrar?"],
                 ],
-                "warn": "En castellano «le» se vuelve «se» delante de «lo» y ya no sabés a quién: «se lo di». El griego no cambia nada: *του το έδωσα* (a él), *της το έδωσα* (a ella), *τους το έδωσα* (a ellos). Y con *να* y *θα* los pronombres no se cuelgan del verbo como en «quiero mostrártelo»: *θέλω να σου το δείξω*.",
-                "tip": "El orden completo: *δεν / θα / να* + a quién + qué + verbo. *Δεν μου το είπε. Θα σου το δώσω.* Entre los pronombres y el verbo no entra nada.",
+                "warn": "Nosotros decimos «**se** lo di» y no se sabe a quién. En griego se sabe: ***του** το έδωσα* a él, ***της** το έδωσα* a ella.",
                 "q": [
                     q("¿Qué significa *σου το έδωσα*?", "te lo di", ["te lo di", "me lo diste", "se lo di"],
                       why="Primero a quién, *σου*, y después qué, *το*; *έδωσα* es «yo di»."),
@@ -151,7 +152,7 @@ WEEK = {
             },
             {
                 "h": "¿Lo, la, los? El género de la cosa",
-                "r": "El segundo pronombre copia el género y el número de la **cosa**, con las formas de la semana 14: *το δώρο* → *μου το έδωσε*; *την κάρτα* → *μου την έδωσε*; *τα λουλούδια* → *μου τα έδωσε*. El género es el de la palabra griega, no el de la castellana.",
+                "r": "La segunda palabrita copia a la cosa, y manda la palabra griega: *το δώρο*, *μου **το** έδωσε*; *η κάρτα*, *μου **την** έδωσε*; *τα λουλούδια*, *μου **τα** έδωσε*.",
                 "table": {"head": ["La cosa", "«me lo, me la…»", "Ejemplo"], "rows": [
                     ["το δώρο", "μου το", "Μου το έφερε ο Πέτρος."],
                     ["την κάρτα", "μου την", "Μου την έστειλε η Ελένη."],
@@ -166,8 +167,7 @@ WEEK = {
                     ["Ο λογαριασμός; *Μας τον* έφερε ο σερβιτόρος.", "¿La cuenta? Nos la trajo el mozo."],
                     ["Το γράμμα; *Τους το* έστειλα προχθές.", "¿La carta? Se la mandé anteayer (a ellos)."],
                 ],
-                "warn": "Acá manda el griego: «la llave» es *το κλειδί*, entonces «me la dio» es *μου το έδωσε*, con *το*. Lo mismo con *το γράμμα* (la carta) y *το λουλούδι* (la flor). Al revés: «el mapa» es *ο χάρτης* → *μου τον έδωσε*; «la cuenta» es *ο λογαριασμός* → *μας τον έφερε*.",
-                "tip": "*τους* puede ser las dos cosas: «a ellos» (*τους το έδωσα*, se lo di) o «los» (*μου τους έδωσε*, me los dio). El lugar lo dice: el primero es a quién.",
+                "warn": "La carta es *το γράμμα*: «me **la** dio» es *μου **το** έδωσε*. La cuenta es *ο λογαριασμός*: *μας **τον** έφερε*.",
                 "more": ["Dos *μου* seguidos no son un error: *Ο φίλος μου μου το έδωσε.* El primero es «mi» (va con *ο φίλος*) y el segundo es «me» (va con el verbo)."],
                 "q": [
                     q("*Τα κλειδιά;* – «Te las di ayer.»", "Σου τα έδωσα χθες.", ["Σου τα έδωσα χθες.", "Σου τις έδωσα χθες.", "Σου το έδωσα χθες."],
@@ -180,7 +180,8 @@ WEEK = {
             },
             {
                 "h": "Δικός μου: mío, tuyo, suyo",
-                "r": "«Es mío» se dice con *δικός* + *μου, σου, του…*: *Το βιβλίο είναι δικό μου.* *δικός* es un adjetivo como *καλός* y concuerda con la **cosa**; el pronombre dice quién es el dueño. Si el dueño va con su nombre, alcanza el genitivo de la semana 15: *Είναι του Νίκου.*",
+                "r": "«Es mío» es *είναι **δικό μου***. La primera palabra copia a la cosa, y la segunda dice de quién es: *το βιβλίο είναι **δικό** του*, *η τσάντα είναι **δική** του*.",
+                "p": ["Con artículo es «el mío», «el tuyo»: *και **το δικό σου**;*, ¿y el tuyo?"],
                 "table": {"head": ["", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["Singular", "δικός μου", "δική μου", "δικό μου"],
                     ["Plural", "δικοί μου", "δικές μου", "δικά μου"],
@@ -192,8 +193,7 @@ WEEK = {
                     ["Το *δικό μου* σπίτι είναι μικρό. Το *δικό σας* είναι μεγάλο.", "Mi casa es chica. La de ustedes es grande."],
                     ["Ο Πέτρος έχει *δικό του* αυτοκίνητο.", "Petros tiene auto propio."],
                 ],
-                "warn": "*δικός* mira a la cosa y *μου / σου / του* al dueño: *η τσάντα είναι δική του* (la cartera es de él), no *δικός του*. Y donde el castellano dice «suyo» para todos, el griego separa: *δικό του* (de él), *δικό της* (de ella), *δικό τους* (de ellos).",
-                "tip": "Con artículo es «el mío, la tuya»: *Το σπίτι μου είναι μικρό. Και το δικό σου;* Y sirve para remarcar: *το δικό μου σπίτι*, «mi casa (la mía, no otra)».",
+                "warn": "Nuestro «suyo» sirve para todos. Acá se separa: *δικό **του***, de él; *δικό **της***, de ella; *δικό **τους***, de ellos.",
                 "q": [
                     q("«La cartera es mía» es *Η τσάντα είναι…*", "δική μου", ["δική μου", "δικό μου", "δικός μου"],
                       why="*δική* concuerda con la cartera, *η τσάντα*; el dueño lo dice *μου*."),
@@ -205,7 +205,8 @@ WEEK = {
             },
             {
                 "h": "Regalos, fiestas y deudas",
-                "r": "*η γιορτή* es la fiesta y también **el santo**: el día del santo del que llevás el nombre. En Grecia el santo se festeja tanto como el cumpleaños: ese día te dicen *Χρόνια πολλά!* («muchos años», sirve también para el cumpleaños), te llaman y te traen un regalo o algo dulce. Con *εύχομαι* deseás: *Σου εύχομαι χρόνια πολλά.* Con *χρωστάω* debés: *Σου χρωστάω δέκα ευρώ.* Y «para» alguien es *για* + acusativo: *ένα δώρο για τη Μαρία*.",
+                "r": "*Η γιορτή* es la fiesta, y también el día del santo del que llevás el nombre. En Grecia se festeja tanto como el cumpleaños. En los dos se dice ***Χρόνια πολλά!***, muchos años.",
+                "p": ["*Σου **εύχομαι*** es «te deseo», y *σου **χρωστάω***, «te debo»: *σου χρωστάω δέκα ευρώ*."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Χρόνια πολλά!", "¡Feliz cumpleaños! ¡Feliz santo!"],
                     ["Έχω γιορτή. / Έχω γενέθλια.", "Es mi santo. / Es mi cumpleaños."],
@@ -223,8 +224,7 @@ WEEK = {
                     ["Τα *λεφτά* είναι *δικά μου*.", "La plata es mía."],
                     ["Θα σου γράψω *ξανά* αύριο.", "Te escribo de nuevo mañana."],
                 ],
-                "warn": "«La plata» es singular en castellano y plural neutro en griego: *τα λεφτά*, *τα χρήματα*. Por eso «es mía» es *είναι δικά μου* y «te la devuelvo» es *θα σου τα επιστρέψω*, con *τα*. Y *το χρέος* (la deuda) es neutro aunque termine en *-ος*; su plural, *τα χρέη*, por ahora solo para reconocer.",
-                "tip": "*δώρο* está en Teodoro y Dorotea (*Θεόδωρος, Δωροθέα*): «regalo de dios». *χαρίζω* viene de *χάρη*, «gracia», como «carisma» y como *ευχαριστώ*. Y *νόμος* está en «autonomía» (darse la propia ley), «economía» y «astronomía».",
+                "warn": "La plata va en plural, *τα λεφτά*. «Te la devuelvo» es *θα σου **τα** επιστρέψω*.",
                 "more": [
                     "*τα λεφτά* es la palabra de todos los días, como «la plata»; *τα χρήματα* es más neutra, como «el dinero».",
                     "*χρωστάω* va como *μιλάω*: *χρωστάω, χρωστάς, χρωστάει, χρωστάμε, χρωστάτε, χρωστάνε*. *εύχομαι* va como *έρχομαι*: *εύχομαι, εύχεσαι, εύχεται…*",

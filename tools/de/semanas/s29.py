@@ -39,7 +39,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "entweder … oder: o … o",
-                "r": "*entweder … oder* = «o … o»: hay dos opciones y vale **una sola**. *oder* va siempre en el casillero 0 (no cambia el orden). *entweder* puede ir en el casillero 1 (con el verbo detrás), afuera de la oración o entre dos partes de la oración.",
+                "r": "«O… o…» es ***entweder** … **oder***: *ich studiere **entweder** Physik **oder** Chemie*. Es una de dos, no las dos.",
+                "p": ["*Oder* no mueve nada: detrás va el que lo hace y después el verbo, *…, **oder ich gehe** nach Berlin*. *Entweder*, si va primero, trae el verbo enseguida: ***entweder bleibe** ich hier*."],
                 "table": {"head": ["Dónde va *entweder*", "Ejemplo"], "rows": [
                     ["casillero 1 (verbo después)", "Entweder studiere ich Medizin, oder ich mache eine Ausbildung."],
                     ["afuera (casillero 0)", "Entweder ich studiere Medizin, oder ich mache eine Ausbildung."],
@@ -50,8 +51,6 @@ WEEK = {
                     ["Du kannst *entweder* in Wien *oder* in Graz studieren.", "Podés estudiar en Viena o en Graz."],
                     ["*Entweder* du lernst jetzt, *oder* du fällst durch.", "O estudiás ahora o desaprobás."],
                 ],
-                "warn": "*oder* no da vuelta el orden, igual que *und* y *aber*: *…, oder ich mache eine Ausbildung*, no *…, oder mache ich eine Ausbildung*.",
-                "tip": "*Entweder … oder* suena más tajante que un *oder* solo: es «una de dos, elegí».",
                 "q": [
                     q("Completá: *Ich studiere entweder Physik ___ Chemie.*", "oder", ["oder", "noch", "und"],
                       why="*entweder* se completa siempre con *oder*. *noch* es el compañero de *weder*."),
@@ -61,15 +60,14 @@ WEEK = {
             },
             {
                 "h": "weder … noch: ni … ni",
-                "r": "*weder … noch* = «ni … ni». Niega las dos cosas a la vez, así que **no lleva** *nicht* ni *kein*.",
+                "r": "«Ni… ni…» es ***weder** … **noch***: *ich habe **weder** Zeit **noch** Geld*, no tengo ni tiempo ni plata.",
                 "ex": [
                     ["Ich habe *weder* Zeit *noch* Geld.", "No tengo ni tiempo ni plata."],
                     ["Sie spricht *weder* Englisch *noch* Französisch.", "No habla ni inglés ni francés."],
                     ["*Weder* meine Mutter *noch* mein Vater hat studiert.", "Ni mi mamá ni mi papá fueron a la universidad."],
                 ],
-                "warn": "En castellano duplicamos la negación: «**no** tengo **ni** tiempo **ni** plata». En alemán, no: *Ich habe weder Zeit noch Geld*. *Ich habe nicht weder…* o *weder keine Zeit…* están mal.",
+                "warn": "Nosotros decimos además «**no** tengo». En alemán *weder* ya dice que no, y no se agrega ni *nicht* ni *kein*.",
                 "more": ["Con dos oraciones enteras, *weder* y *noch* ocupan el casillero 1 y el verbo va detrás: *Weder hat er gelernt, noch hat er geschlafen.*"],
-                "tip": "Es el opuesto de *sowohl … als auch*: *sowohl A als auch B* = A y B; *weder A noch B* = ni A ni B.",
                 "q": [
                     q("Completá: *Er hat weder ein Auto ___ ein Fahrrad.*", "noch", ["noch", "oder", "nicht"],
                       why="*weder* pide siempre *noch*: ni … ni. *oder* va con *entweder*."),
@@ -79,14 +77,13 @@ WEEK = {
             },
             {
                 "h": "sowohl … als auch: tanto … como",
-                "r": "*sowohl … als auch* = «tanto … como», «… y también …». Suma dos cosas con énfasis. Une **partes** de la oración (dos sustantivos, dos adjetivos, dos verbos), no dos oraciones enteras.",
+                "r": "«Tanto… como…» es ***sowohl** … **als auch***: *ich brauche **sowohl** ein Zeugnis **als auch** einen Lebenslauf*. Las dos cosas valen, y vale la pena decirlo.",
                 "ex": [
                     ["Sie spricht *sowohl* Deutsch *als auch* Englisch.", "Habla tanto alemán como inglés."],
                     ["Das Stipendium bezahlt *sowohl* die Miete *als auch* die Bücher.", "La beca paga tanto el alquiler como los libros."],
                     ["*Sowohl* Anna *als auch* Paul studieren in Köln.", "Tanto Anna como Paul estudian en Colonia."],
                 ],
-                "warn": "Es *als auch*, no *und auch*. Y ese *als* no compara nada: no lo confundas con el *als* de *größer als*.",
-                "tip": "Si las dos cosas son el sujeto, el verbo suele ir en plural: *Sowohl Anna als auch Paul studieren*.",
+                "warn": "Este *als* no compara. Es parte de la pareja, y va siempre con *auch*.",
                 "q": [
                     q("Completá: *Ich brauche sowohl ein Zeugnis ___ einen Lebenslauf.*", "als auch", ["als auch", "sondern auch", "und auch"],
                       why="*sowohl* se completa con *als auch*. *sondern auch* es el compañero de *nicht nur*."),
@@ -94,14 +91,13 @@ WEEK = {
             },
             {
                 "h": "nicht nur … sondern auch: no solo … sino también",
-                "r": "*nicht nur … sondern auch* suma algo y **subraya la segunda parte**. *sondern* aparece siempre después de una negación: completa o corrige lo negado.",
+                "r": "«No solo… sino también…» es ***nicht nur** … **sondern auch***: *die Uni ist **nicht nur** gut, **sondern auch** günstig*. Lo que más pesa va segundo.",
                 "ex": [
                     ["Das Studium ist *nicht nur* teuer, *sondern auch* lang.", "La carrera no solo es cara, sino también larga."],
                     ["Sie hat *nicht nur* das Abitur, *sondern auch* eine Ausbildung.", "No solo tiene el Abitur, sino también una formación profesional."],
                     ["Er studiert *nicht nur*, *sondern* er arbeitet *auch*.", "No solo estudia, sino que también trabaja."],
                 ],
-                "warn": "*sondern* no es *aber*. Para corregir algo negado va *sondern*: *nicht Medizin, sondern Jura*. *aber* es «pero» sin corrección: *klein, aber gut*. Es la misma diferencia que entre «sino» y «pero».",
-                "tip": "Con dos oraciones completas, *sondern* va en el casillero 0 y *auch* se mete adentro: *…, sondern er arbeitet auch*.",
+                "warn": "*Sondern* es «sino», como en la semana 18: necesita un «no» antes.",
                 "more": ["El lugar de *nicht* cambia todo: *Er arbeitet **nicht nur** montags* = no solo los lunes, también otros días; *Er arbeitet **nur** montags **nicht*** = trabaja todos los días menos el lunes."],
                 "q": [
                     q("Completá: *Er studiert nicht Medizin, ___ Jura.*", "sondern", ["sondern", "aber", "oder"],
@@ -112,14 +108,13 @@ WEEK = {
             },
             {
                 "h": "zwar … aber: sí …, pero",
-                "r": "*zwar … aber* = «es cierto que … pero», «sí … pero». Concedés algo y después ponés el contrapeso. *zwar* va en la primera oración (en el casillero 1 o en el medio); *aber*, en el casillero 0 de la segunda.",
+                "r": "Para dar algo de razón antes del «pero», *zwar … aber*: ***zwar** ist die Uni teuer, **aber** sie ist gut*, es cierto que es cara, pero es buena.",
                 "ex": [
                     ["Das Studium ist *zwar* teuer, *aber* es lohnt sich.", "La carrera es cara, sí, pero vale la pena."],
                     ["*Zwar* habe ich viel gelernt, *aber* ich bin durchgefallen.", "Es cierto que estudié mucho, pero desaprobé."],
                     ["Er hat die Prüfung *zwar* knapp, *aber* bestanden.", "Aprobó el examen por poco, pero aprobó."],
                 ],
-                "warn": "Si *zwar* abre la oración, el verbo va justo después: *Zwar **ist** die Uni teuer, aber…*, no *Zwar die Uni ist teuer*.",
-                "tip": "Es una forma elegante de discutir: primero le das un poco de razón al otro y después vas con tu argumento.",
+                "warn": "Si *zwar* va primero, enseguida va el verbo: ***zwar ist** die Uni teuer*. *Aber* no mueve nada.",
                 "q": [
                     q("¿Qué oración es correcta?", "Zwar ist die Uni teuer, aber sie ist gut.", ["Zwar ist die Uni teuer, aber sie ist gut.", "Zwar die Uni ist teuer, aber sie ist gut.", "Zwar ist die Uni teuer, aber ist sie gut."],
                       why="*zwar* ocupa el primer lugar y trae el verbo detrás; *aber* no cuenta, y sigue el orden normal, *sie ist*."),
@@ -127,7 +122,8 @@ WEEK = {
             },
             {
                 "h": "je … desto: cuanto más …, más …",
-                "r": "*je* + comparativo …, *desto* + comparativo … = «cuanto más …, más …». La parte con *je* es una **subordinada** (verbo al final); la parte con *desto* arranca con *desto* + comparativo y sigue con el **verbo** y el sujeto.",
+                "r": "«Cuanto más leo, más sé» es ***je mehr** ich lese, **desto mehr** weiß ich*. Las dos mitades llevan la palabra que compara: *mehr*, *besser*, *älter*.",
+                "p": ["El verbo va en lugares distintos. Con *je*, al final: *je älter man **wird***. Con *desto*, justo después de la palabra que compara: *desto weniger **schläft** man*."],
                 "table": {"head": ["je + comparativo … verbo al final", "desto + comparativo + verbo + sujeto"], "rows": [
                     ["Je mehr du lernst,", "desto besser verstehst du."],
                     ["Je älter man wird,", "desto weniger schläft man."],
@@ -137,7 +133,6 @@ WEEK = {
                     ["*Je* öfter du *übst*, *desto* sicherer *wirst* du.", "Cuanto más practicás, más seguro te sentís."],
                     ["*Je* früher wir *anfangen*, *desto* früher *sind* wir fertig.", "Cuanto antes empecemos, antes terminamos."],
                 ],
-                "warn": "Cada parte lleva su comparativo, igual que en castellano, pero ojo con el orden de la segunda: *desto mehr **weiß ich***, no *desto mehr ich weiß*.",
                 "q": [
                     q("Completá: *Je mehr ich lese, desto ___.*", "mehr weiß ich", ["mehr weiß ich", "mehr ich weiß", "weiß ich mehr"],
                       why="Después de *desto* + comparativo va enseguida el verbo, y recién ahí el sujeto: *desto mehr weiß ich*."),
@@ -147,7 +142,7 @@ WEEK = {
             },
             {
                 "h": "Los comparativos de je … desto",
-                "r": "En *je … desto* van **comparativos** (semana 16): *mehr, weniger, besser, lieber, öfter, früher, länger*… En lugar de *desto* podés decir ***umso***, igual de correcto.",
+                "r": "Son los de la semana 16: *gut*, *besser*; *viel*, *mehr*; *gern*, *lieber*. En lugar de *desto* podés decir *umso*, y es lo mismo.",
                 "table": {"head": ["Base", "Comparativo"], "rows": [
                     ["viel", "mehr"],
                     ["wenig", "weniger"],
@@ -160,8 +155,7 @@ WEEK = {
                     ["Je teurer die Uni ist, *umso* weniger Leute können dort studieren.", "Cuanto más cara es la universidad, menos gente puede estudiar ahí."],
                     ["*Je eher, desto besser.*", "Cuanto antes, mejor."],
                 ],
-                "warn": "*teuer* pierde una *e*: *teurer*, no *teuerer*. Y los irregulares de siempre: *gut → besser*, *viel → mehr*, *gern → lieber*.",
-                "tip": "*Je eher, desto besser* es una frase hecha que te va a servir en todos lados, sin verbo ni nada.",
+                "tip": "*Je eher, desto besser*, cuanto antes, mejor. Se usa así, sin verbo.",
                 "q": [
                     q("Completá: *Je ___ das Wetter ist, desto lieber gehe ich raus.* (gut)", "besser", ["besser", "guter", "am besten"],
                       why="*je* y *desto* piden comparativo, y el de *gut* es irregular: *besser*. *guter* es «bueno» con terminación."),
@@ -171,7 +165,7 @@ WEEK = {
             },
             {
                 "h": "Estudiar en Alemania: elegir el camino",
-                "r": "Después de la **Grundschule** (la primaria, en general cuatro años), los chicos pasan al **Gymnasium** o a otro tipo de secundaria. Con el **Abitur** podés entrar a la universidad; si no, muchos hacen una **Ausbildung**: formación profesional que combina escuela y trabajo en una empresa.",
+                "r": "Después de la primaria, *die Grundschule*, los chicos van a distintos secundarios. Con el del *Gymnasium* sacás el *Abitur*, que te abre la universidad. Otros hacen una *Ausbildung*: aprenden un oficio entre la escuela y una empresa.",
                 "table": {"head": ["Etapa", "Alemán", "Más o menos…"], "rows": [
                     ["6 a 10 años", "die Grundschule", "la primaria"],
                     ["10 a 18 años", "das Gymnasium, die Realschule…", "la secundaria"],
@@ -183,7 +177,7 @@ WEEK = {
                     ["Das Studium ist *zwar* meistens kostenlos, *aber* das Leben in den Unistädten ist teuer.", "La carrera es casi siempre gratuita, sí, pero vivir en las ciudades universitarias es caro."],
                     ["Eine Ausbildung bietet *sowohl* Theorie *als auch* Praxis.", "Una formación profesional ofrece tanto teoría como práctica."],
                 ],
-                "warn": "*das Gymnasium* es una escuela, **no** un gimnasio: el gimnasio es *das Fitnessstudio*, y el de la escuela, *die Turnhalle*.",
+                "warn": "*Das Gymnasium* es una escuela. El gimnasio es *das Fitnessstudio*.",
                 "tip": "Las universidades públicas alemanas casi nunca cobran *Studiengebühren*, pero sí una contribución por semestre (*der Semesterbeitrag*).",
                 "q": [
                     q("¿Qué es *das Gymnasium*?", "una escuela secundaria", ["una escuela secundaria", "un gimnasio", "una universidad"],
@@ -194,7 +188,7 @@ WEEK = {
             },
             {
              "h": "Pedir: bitten, bestellen, verlangen",
-             "r": "«Pedir» cambia según qué pedís. ***bitten um***: un favor, ayuda (*Ich bitte dich um Hilfe*); si pedís que alguien haga algo, *bitten … zu*. ***bestellen***: en el bar o por internet. ***verlangen***: exigir, o cobrar. Y si querés **saber** algo, no pedís, preguntás: ***fragen***.",
+             "r": "Un favor se pide con *bitten um*: *ich **bitte** dich **um** Hilfe*. Un café, con *bestellen*. Exigir es *verlangen*. Y si querés saber algo, no pedís: preguntás, *fragen*.",
              "table": {
               "head": [
                "Verbo",
@@ -247,8 +241,7 @@ WEEK = {
                "El cliente exige una disculpa."
               ]
              ],
-             "warn": "La persona va en acusativo: *Er hat **mich** gebeten*, aunque acá digamos «**me** pidió» como «me dio». Y «que viniera» se vuelve *zu* + infinitivo: *zu kommen*.",
-             "tip": "*bitte*, «por favor», sale de *bitten*: si a tu pedido le podés sumar un «por favor», va ése.",
+             "warn": "Al que le pedís va con *mich*, no con *mir*: *er hat **mich** gebeten*. Y «que viniera» se arma con *zu*: *er hat mich gebeten **zu kommen***.",
              "q": [
               {
                "prompt": "«Me pidió ayuda.»",

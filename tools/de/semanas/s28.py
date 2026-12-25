@@ -39,7 +39,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "hatte / war + participio",
-                "r": "El **Plusquamperfekt** es lo que **ya había pasado** antes de otro momento del pasado. Se arma como el Perfekt, pero con el **Präteritum del auxiliar**: *hatte* o *war* + participio al final. En castellano es igual: «había comido», «había llegado».",
+                "r": "«Había comido» es *ich **hatte gegessen***, y «había llegado», *ich **war angekommen***. Es el pasado de siempre, cambiando *habe* por *hatte* y *bin* por *war*.",
+                "p": ["En las consignas se llama *Plusquamperfekt*."],
                 "table": {"head": ["Persona", "con haben", "con sein"], "rows": [
                     ["ich", "hatte gegessen", "war gefahren"],
                     ["du", "hattest gegessen", "warst gefahren"],
@@ -53,8 +54,6 @@ WEEK = {
                     ["Sie *war* nach Berlin *gezogen*.", "Se había mudado a Berlín."],
                     ["Wir *hatten* die Karten schon *gekauft*.", "Ya habíamos comprado las entradas."],
                 ],
-                "warn": "*haben* o *sein*: la misma elección que en el Perfekt (semana 12). Movimiento o cambio de estado → *war*: *Er war nach Hause gefahren*, no *Er hatte nach Hause gefahren*.",
-                "tip": "Si sabés el Perfekt, ya sabés el Plusquamperfekt: *hat* pasa a *hatte*, *ist* pasa a *war*.",
                 "q": [
                     q("Completá: *Ich ___ den Film schon gesehen.* (Plusquamperfekt)", "hatte", ["hatte", "war", "wurde"],
                       why="*sehen* va con *haben*: en el pasado del pasado, *hatte gesehen*."),
@@ -64,7 +63,7 @@ WEEK = {
             },
             {
                 "h": "¿Para qué sirve?",
-                "r": "El Plusquamperfekt solo tiene sentido **en relación con otro pasado**: marca qué pasó **antes**. Lo típico: la historia avanza en Präteritum y, cuando querés volver atrás, saltás al Plusquamperfekt.",
+                "r": "Marca qué pasó antes de otra cosa que también pasó: *als ich kam, **war** Paul schon **gegangen***, cuando llegué, Paul ya se había ido. Igual que en castellano.",
                 "table": {"head": ["Antes (Plusquamperfekt)", "Después (el relato)"], "rows": [
                     ["Der Zug war abgefahren.", "Wir kamen an."],
                     ["Sie hatte schlecht geschlafen.", "Sie war müde."],
@@ -75,8 +74,7 @@ WEEK = {
                     ["Sie war müde, weil sie schlecht *geschlafen hatte*.", "Estaba cansada porque había dormido mal."],
                     ["Er erzählte, dass er in Italien *aufgewachsen war*.", "Contó que se había criado en Italia."],
                 ],
-                "warn": "No lo uses solo porque algo es «muy pasado»: *1990 habe ich in Rom gewohnt* va en Perfekt o Präteritum. El Plusquamperfekt necesita otro punto del pasado que venga después.",
-                "tip": "En la subordinada, el auxiliar cierra la oración: *…, weil sie schlecht geschlafen **hatte***.",
+                "warn": "Que algo haya sido hace mucho no alcanza. Si no hay otra cosa después, va el pasado común: *1990 habe ich in Rom gewohnt*.",
                 "q": [
                     q("Completá: *Als wir ankamen, ___ der Film schon angefangen.*", "hatte", ["hatte", "war", "wurde"],
                       why="*anfangen* va con *haben*, y empezó antes de que llegáramos: *hatte angefangen*."),
@@ -86,7 +84,7 @@ WEEK = {
             },
             {
                 "h": "nachdem: después de que",
-                "r": "*nachdem* (después de que) abre una subordinada: verbo al final. Lo que dice es **anterior** a la principal, así que va un tiempo «más atrás».",
+                "r": "*Nachdem* es «después de que», con el verbo al final. Lo que cuenta pasó antes, así que va con *hatte* o *war*: ***nachdem** er gegessen **hatte**, ging er spazieren*.",
                 "table": {"head": ["Subordinada con nachdem", "Principal"], "rows": [
                     ["Plusquamperfekt: *Nachdem er gegessen hatte,*", "Präteritum: *ging er spazieren.*"],
                     ["Perfekt: *Nachdem er gegessen hat,*", "Präsens: *geht er spazieren.*"],
@@ -96,8 +94,7 @@ WEEK = {
                     ["*Nachdem* wir *ausgewandert waren*, lernten wir Deutsch.", "Después de emigrar, aprendimos alemán."],
                     ["*Nachdem* ich *gefrühstückt habe*, fahre ich zur Arbeit.", "Después de desayunar, voy al trabajo."],
                 ],
-                "warn": "En castellano decimos «después de comer», con infinitivo. En alemán *nachdem* necesita una oración con sujeto: *Nachdem ich gegessen hatte*, nunca *Nachdem essen*. Si es solo un sustantivo, usás la preposición *nach*: *nach dem Essen*.",
-                "tip": "Con la subordinada adelante, la principal arranca con el verbo: *Nachdem er gegessen hatte, **ging** er…* (verbo, coma, verbo).",
+                "warn": "Nosotros decimos «después de **comer**». *Nachdem* necesita alguien que lo haga: *nachdem **ich** gegessen hatte*. Con una cosa sola va *nach*: ***nach** dem Essen*.",
                 "q": [
                     q("Completá: *Nachdem er die Firma ___ hatte, wurde er reich.*", "gegründet", ["gegründet", "gründete", "gründen"],
                       why="*hatte* pide un participio: *gegründet hatte*, «había fundado»."),
@@ -107,13 +104,13 @@ WEEK = {
             },
             {
                 "h": "bevor: antes de que",
-                "r": "*bevor* (antes de que, antes de) también manda el verbo al final. A diferencia de *nachdem*, no hace falta cambiar de tiempo: las dos partes suelen ir en el **mismo tiempo**.",
+                "r": "*Bevor* es «antes de que», también con el verbo al final: ***bevor** er **ging**, schloss er das Fenster*, antes de irse, cerró la ventana. Las dos partes van en el mismo tiempo.",
                 "ex": [
                     ["*Bevor* ich nach Deutschland *ging*, lernte ich ein bisschen Deutsch.", "Antes de irme a Alemania, aprendí un poco de alemán."],
                     ["Ruf mich an, *bevor* du *kommst*.", "Llamame antes de venir."],
                     ["*Bevor* er Schriftsteller *wurde*, arbeitete er als Lehrer.", "Antes de ser escritor, trabajó de profesor."],
                 ],
-                "warn": "«Antes de + infinitivo» no se arma con *zu*: *Bevor ich esse…*, no *Bevor zu essen*. Con un sustantivo va la preposición *vor*: *vor dem Essen*.",
+                "warn": "Con una cosa sola va *vor*: ***vor** dem Frühstück*.",
                 "more": ["*bevor* (conjunción) no es *vorher* (adverbio, «antes»): *Ich esse. Vorher wasche ich mir die Hände.*"],
                 "q": [
                     q("«Antes de irse, cerró la ventana.»", "Bevor er ging, schloss er das Fenster.", ["Bevor er ging, schloss er das Fenster.", "Bevor zu gehen, schloss er das Fenster.", "Bevor er ging, er schloss das Fenster."],
@@ -124,14 +121,12 @@ WEEK = {
             },
             {
                 "h": "sobald: en cuanto",
-                "r": "*sobald* = «en cuanto, apenas»: lo de la principal pasa **inmediatamente después**. Muy común para el futuro, con presente: *Sobald ich Zeit habe, rufe ich dich an*.",
+                "r": "*Sobald* es «apenas», con el verbo al final: ***sobald** ich **ankomme**, rufe ich dich an*, apenas llegue, te llamo. Nuestro «llegue» en alemán es el presente de siempre.",
                 "ex": [
                     ["*Sobald* ich *ankomme*, schreibe ich dir.", "Apenas llegue, te escribo."],
                     ["*Sobald* sie das Geld *gespart hatte*, kaufte sie ein Ticket.", "En cuanto juntó la plata, se compró un pasaje."],
                     ["Ich rufe dich an, *sobald* ich mehr *weiß*.", "Te llamo en cuanto sepa algo más."],
                 ],
-                "warn": "Para el futuro el castellano pide subjuntivo («en cuanto **llegue**»); el alemán usa el **presente** de siempre: *sobald ich ankomme*. No hay subjuntivo que buscar.",
-                "tip": "*sobald* y *wenn* se parecen; *sobald* subraya que es **enseguida**.",
                 "q": [
                     q("Completá: *Sobald der Film ___, gehen wir.*", "zu Ende ist", ["zu Ende ist", "ist zu Ende", "zu Ende war"],
                       why="*sobald* manda el verbo al final, y lo demás está en presente: *zu Ende ist*."),
@@ -141,7 +136,8 @@ WEEK = {
             },
             {
                 "h": "während: mientras",
-                "r": "*während* como conjunción = «mientras»: dos cosas **al mismo tiempo**, en el mismo tiempo verbal. En la semana 26 lo viste como preposición con genitivo (*während des Studiums*); acá abre una oración con el verbo al final.",
+                "r": "*Während* también es «mientras», si lo que sigue tiene un verbo: ***während** ich **kochte**, hörte ich Musik*. El verbo va al final.",
+                "p": ["Si lo que sigue es una cosa, es el «durante» de la semana 26: ***während** des Films*."],
                 "table": {"head": ["Preposición (+ genitivo)", "Conjunción (+ oración)"], "rows": [
                     ["während des Studiums", "während er studierte"],
                     ["während der Reise", "während wir reisten"],
@@ -150,7 +146,6 @@ WEEK = {
                     ["*Während* sie *studierte*, arbeitete sie in einem Café.", "Mientras estudiaba, trabajaba en un café."],
                     ["Ich koche, *während* du den Tisch *deckst*.", "Yo cocino mientras vos ponés la mesa."],
                 ],
-                "warn": "*Während er studierte, arbeitete er…*, no *Während er studierte, er arbeitete…*: después de la coma va el verbo.",
                 "q": [
                     q("Completá: *Während ich ___, hörte ich Musik.*", "kochte", ["kochte", "gekocht", "koche"],
                       why="*hörte* está en pasado, y las dos cosas pasaban juntas: *kochte*."),
@@ -160,14 +155,13 @@ WEEK = {
             },
             {
                 "h": "seitdem y bis: desde que, hasta que",
-                "r": "*seitdem* (o *seit*) = «desde que»: algo empezó y **sigue**. Como con la preposición *seit* (semana 20), si sigue hasta hoy va en **presente**. *bis* = «hasta que»: marca el final.",
+                "r": "*Seitdem* es «desde que»: ***seitdem** ich Deutsch **lerne**, verstehe ich viele Lieder*. *Bis* es «hasta que»: *warte hier, **bis** ich **zurückkomme***. Las dos con el verbo al final y en presente.",
                 "ex": [
                     ["*Seitdem* ich in Berlin *wohne*, fahre ich viel Fahrrad.", "Desde que vivo en Berlín, ando mucho en bici."],
                     ["*Seit* er *ausgewandert ist*, hat er Heimweh.", "Desde que emigró, extraña su tierra."],
                     ["Wir warten, *bis* der Regen *aufhört*.", "Esperamos hasta que pare la lluvia."],
                     ["Sie arbeitete dort, *bis* sie in den Ruhestand *ging*.", "Trabajó ahí hasta que se jubiló."],
                 ],
-                "warn": "En «hasta que **pare**» el castellano pide subjuntivo; el alemán, presente: *bis der Regen aufhört*. Y «hace dos años que vivo acá» es *Ich wohne seit zwei Jahren hier*: presente, no Perfekt.",
                 "more": ["*seitdem* también es adverbio («desde entonces»), con el verbo segundo: *2015 bin ich ausgewandert. Seitdem lebe ich in Hamburg.*"],
                 "q": [
                     q("Completá: *___ ich Deutsch lerne, verstehe ich viele Lieder.*", "Seitdem", ["Seitdem", "Bis", "Bevor"],
@@ -178,7 +172,7 @@ WEEK = {
             },
             {
                 "h": "Contar una biografía",
-                "r": "En una biografía escrita el relato va en **Präteritum**, y los conectores ordenan la vida. Si la subordinada va adelante, ocupa el casillero 1: la principal arranca con el **verbo**.",
+                "r": "Una biografía va en el pasado de los cuentos, *er gründete*, *sie zog*. Los años van solos: ***1990** zog er nach Hamburg*. Después del año, el verbo.",
                 "table": {"head": ["Conector", "Significado", "Tiempos"], "rows": [
                     ["nachdem", "después de que", "Plusquamperfekt → Präteritum"],
                     ["bevor", "antes de que", "el mismo tiempo"],
@@ -193,8 +187,7 @@ WEEK = {
                     ["1891 *zog* sie nach Paris, wo sie Physik *studierte*.", "En 1891 se mudó a París, donde estudió física."],
                     ["*Bevor* sie 1934 *starb*, *hatte* sie zwei Nobelpreise *gewonnen*.", "Antes de morir, en 1934, había ganado dos premios Nobel."],
                 ],
-                "warn": "*Nachdem sie die Schule abgeschlossen hatte, sie arbeitete…* está mal: después de la coma va directo el verbo: *…, arbeitete sie*.",
-                "tip": "Los años van solos, sin preposición: *1891 zog sie nach Paris*. Nada de «in 1891» (o, más largo, *im Jahr 1891*).",
+                "warn": "No es *in 1990*, que es del inglés. Más largo, *im Jahr 1990*.",
                 "q": [
                     q("¿Qué oración es correcta?", "Nachdem er ausgewandert war, gründete er eine Firma.", ["Nachdem er ausgewandert war, gründete er eine Firma.", "Nachdem er ausgewandert war, er gründete eine Firma.", "Nachdem er war ausgewandert, gründete er eine Firma."],
                       why="La primera parte cierra con *war*, y después de la coma viene el otro verbo: *gründete er*."),
@@ -204,7 +197,7 @@ WEEK = {
             },
             {
              "h": "Cambiar: ändern, wechseln, tauschen",
-             "r": "«Cambiar» son tres verbos. ***ändern***: la cosa sigue siendo la misma, pero queda distinta (*den Text ändern*). ***wechseln***: sacás una y ponés otra del mismo tipo (*den Arzt wechseln*). ***tauschen***: vos me das, yo te doy (*die Plätze tauschen*).",
+             "r": "Si la cosa es la misma pero queda distinta, *ändern*: *den Plan **ändern***. Si sacás una y ponés otra, *wechseln*: *den Arzt **wechseln***. Si te doy y me das, *tauschen*: *die Plätze **tauschen***.",
              "table": {
               "head": [
                "Verbo",
@@ -262,7 +255,7 @@ WEEK = {
                "Quisiera cambiar este pantalón."
               ]
              ],
-             "warn": "*umziehen* sin *sich* es **mudarse** de casa: *Wir ziehen um*, nos mudamos; *Ich ziehe mich um*, me cambio de ropa.",
+             "warn": "Cambiarse de ropa es ***sich** umziehen*. Sin *sich*, *umziehen* es mudarse.",
              "tip": "El «de» del castellano te avisa: cambiar **el** plan, *den Plan ändern*; cambiar **de** médico, *den Arzt wechseln*.",
              "q": [
               {
@@ -308,9 +301,9 @@ WEEK = {
     ],
     "items": [
         # parte 0 — Plusquamperfekt
-        ch(0, "Elegí el auxiliar (Plusquamperfekt).", "Ich ___ schon gegessen.", "hatte", ["hatte", "war", "wurde"], "*essen* va con *haben*: *ich hatte gegessen*."),
-        ch(0, "Elegí el auxiliar (Plusquamperfekt).", "Wir ___ schon nach Hause gegangen.", "waren", ["waren", "hatten", "wurden"], "Movimiento → *sein*: *wir waren gegangen*."),
-        ch(0, "Elegí el auxiliar (Plusquamperfekt).", "Der Zug ___ schon abgefahren.", "war", ["war", "hatte", "wurde"], "*abfahren* va con *sein*: *war abgefahren*."),
+        ch(0, "Elegí el verbo que falta (Plusquamperfekt).", "Ich ___ schon gegessen.", "hatte", ["hatte", "war", "wurde"], "*essen* va con *haben*: *ich hatte gegessen*."),
+        ch(0, "Elegí el verbo que falta (Plusquamperfekt).", "Wir ___ schon nach Hause gegangen.", "waren", ["waren", "hatten", "wurden"], "Movimiento → *sein*: *wir waren gegangen*."),
+        ch(0, "Elegí el verbo que falta (Plusquamperfekt).", "Der Zug ___ schon abgefahren.", "war", ["war", "hatte", "wurde"], "*abfahren* va con *sein*: *war abgefahren*."),
         ch(0, "¿Qué tiempo es?", "Sie hatte das Buch gelesen.", "Plusquamperfekt", ["Plusquamperfekt", "Perfekt", "Präteritum"], "*hatte* + participio = Plusquamperfekt («había leído»)."),
         ch(0, "Elegí el participio.", "Er war in Italien ___.", "aufgewachsen", ["aufgewachsen", "aufwachsen", "aufwuchs"], "*aufwachsen* → *aufgewachsen*, con *ge* en el medio."),
         ch(0, "¿Qué pasó primero?", "Als ich ankam, war Paul schon gegangen.", "Paul se fue.", ["Paul se fue.", "Yo llegué.", "Las dos cosas a la vez."], "El Plusquamperfekt (*war gegangen*) marca lo anterior."),
@@ -367,8 +360,8 @@ WEEK = {
         ch(2, "Elegí la oración correcta (Präteritum).", "(Lo pensó mucho y después cerró la empresa.)", "Er dachte lange nach und schloss dann die Firma.", ["Er dachte lange nach und schloss dann die Firma.", "Er denkt lange nach und schließt dann die Firma.", "Er dächte lange nach und schlösse dann die Firma."], "*denken* es mixto: *dachte* (no «denkte»). *schließen* es irregular: *schloss* (no «schließte»)."),
         ty(2, "Escribí en alemán, con artículo.", "«el escritor»", "der Schriftsteller", note="*die Schrift* (el escrito) + *stellen*: antes, «eine Schrift stellen» era redactar un escrito. " + MAY),
         # repaso (semana 23): um … zu / damit, zu / dass
-        ch(2, "Elegí la conjunción.", "Sie zog nach Paris, ___ Malerei zu studieren.", "um", ["um", "damit", "dass"], "Mismo sujeto (ella se muda, ella estudia) e infinitivo con *zu*: *um … zu*."),
-        ch(2, "Elegí la conjunción.", "Die Eltern arbeiteten hart, ___ die Kinder studieren konnten.", "damit", ["damit", "um"], "Otro sujeto (los padres trabajan, los hijos estudian) → *damit* + verbo al final, en indicativo (nuestro «para que pudieran» va en subjuntivo)."),
+        ch(2, "Elegí la palabra que une las dos partes.", "Sie zog nach Paris, ___ Malerei zu studieren.", "um", ["um", "damit", "dass"], "Mismo sujeto (ella se muda, ella estudia) e infinitivo con *zu*: *um … zu*."),
+        ch(2, "Elegí la palabra que une las dos partes.", "Die Eltern arbeiteten hart, ___ die Kinder studieren konnten.", "damit", ["damit", "um"], "Otro sujeto (los padres trabajan, los hijos estudian) → *damit* + verbo al final, en indicativo (nuestro «para que pudieran» va en subjuntivo)."),
         ty(2, "Uní con *damit* o *um … zu* (lo que corresponda).", "Er schrieb ihr jeden Tag. Sie sollte ihn nicht vergessen.", "Er schrieb ihr jeden Tag, damit sie ihn nicht vergaß.", ["Er schrieb ihr jeden Tag, damit sie ihn nicht vergaß.", "Er schrieb ihr jeden Tag, damit sie ihn nicht vergisst.", "Er schrieb ihr jeden Tag, damit sie ihn nicht vergessen würde."], "Sujetos distintos (él escribe, ella no olvida) → *damit*. El *sollte* desaparece: *damit* ya dice la finalidad."),
         tr(2, "Ella esperaba que él volviera.", "Sie hoffte, dass er zurückkam.", ["Sie hoffte, dass er zurückkam.", "Sie hoffte, dass er zurückkommt.", "Sie hoffte, dass er zurückkommen würde.", "Sie hoffte, er würde zurückkommen.", "Sie hoffte, dass er wiederkam.", "Sie hoffte, dass er wiederkommen würde.", "Sie hoffte, er käme zurück.", "Sie hoffte, dass er zurückkäme.", "Sie hoffte, dass er zurückkehrte.", "Sie hoffte, dass er zurückkehren würde."], "Otro sujeto → *dass*, sin subjuntivo como nuestro «volviera». *zurückzukommen* sería «esperaba volver» (ella misma)."),
         # parte 2 — repaso: als, wenn, wann en una biografía

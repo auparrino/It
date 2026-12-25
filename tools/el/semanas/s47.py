@@ -43,7 +43,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Ακόμα κι αν: «aunque llueva», no «aunque llueve»",
-                "r": "Compará: «aunque llueve, salimos» (está lloviendo, es un hecho) y «aunque llueva, salimos» (puede que llueva o no; da igual). En castellano los separa el modo del verbo. En griego, la conjunción. Para el hecho, ya tenés *αν και* y *παρόλο που* (semana 35). Para la hipótesis, **ακόμα κι αν** (también *ακόμη κι αν*, *ακόμα και αν*): «incluso si, aun si, aunque + subjuntivo». El verbo sigue las reglas de *αν* (semana 31): para algo que puede pasar, la forma de *να* (*ακόμα κι αν βρέξει, θα βγούμε*); para lo irreal del presente, imperfecto y *θα* + imperfecto (*ακόμα κι αν το ήξερα, δεν θα σου το έλεγα*); para lo irreal del pasado, pluscuamperfecto (*ακόμα κι αν το είχα μάθει…*). En la charla, **και να** + la forma de *να* hace lo mismo: *Και να μου το πεις, δεν θα σε πιστέψω.*",
+                "r": "«Aunque **llueve**» es un hecho, y va con *αν και*: *αν και βρέχει*. «Aunque **llueva**», que no se sabe, es ***ακόμα κι αν***: ***ακόμα κι αν βρέξει**, θα βγούμε*.",
                 "table": {"head": ["Castellano", "Griego", "Qué es"], "rows": [
                     ["Aunque llueve, salimos.", "Αν και βρέχει, βγαίνουμε.", "un hecho (semana 35)"],
                     ["Aunque llueva, salimos.", "Ακόμα κι αν βρέξει, θα βγούμε.", "hipótesis: puede pasar"],
@@ -58,8 +58,7 @@ WEEK = {
                     ["*Ακόμα κι αν* το είχαμε μάθει νωρίτερα, δεν θα μπορούσαμε να κάνουμε τίποτα.", "Aunque lo hubiéramos sabido antes, no habríamos podido hacer nada."],
                     ["*Και να* με παρακαλέσεις, δεν θα έρθω.", "Aunque me lo ruegues, no voy."],
                 ],
-                "warn": "El error típico es traducir «aunque llueva» con *αν και*: *αν και βρέξει* no se dice. *αν και* y *παρόλο που* van con lo que es cierto y con el indicativo de siempre (*αν και βρέχει*). Si en castellano dirías el verbo en subjuntivo («llueva», «tuviera», «hubiera sabido»), en griego va *ακόμα κι αν*.",
-                "tip": "*ακόμα* es «todavía» (semana 13) y acá es «incluso»: el mismo doble sentido que tiene el castellano con «aún» (todavía) y «aun» (incluso). «Aun si llueve» = *ακόμα κι αν βρέξει*.",
+                "warn": "Donde el castellano cambia el verbo, el griego cambia la palabra de adelante. *Αν και βρέξει* no se dice.",
                 "q": [
                     q("«Aunque llueva, vamos» es…", "Ακόμα κι αν βρέξει, θα πάμε.", ["Ακόμα κι αν βρέξει, θα πάμε.", "Αν και βρέξει, θα πάμε.", "Παρόλο που βρέξει, θα πάμε."],
                       why="Todavía no llovió: es una hipótesis, *Ακόμα κι αν*; *αν και* va con un hecho."),
@@ -71,7 +70,7 @@ WEEK = {
             },
             {
                 "h": "Έστω: «aunque sea» y «aun cuando»",
-                "r": "**έστω** es una forma antigua del verbo «ser»: «sea». Hoy se usa de tres maneras. **Sola**, para aceptar algo sin muchas ganas: *— Πάμε με το λεωφορείο; — Έστω.* (Bueno, dale.) **Con και + una palabra** (sin verbo), es «aunque sea, por lo menos»: *Φάε κάτι, έστω και λίγο* (comé algo, aunque sea un poco); *Η κυβέρνηση ζήτησε συγγνώμη, έστω και αργά* (aunque sea tarde). A veces va sin *και*: *Πες μου έστω ένα όνομα.* Y **έστω κι αν** + verbo es «aun cuando, aunque»: *Θα σου πω την αλήθεια, έστω κι αν δεν σου αρέσει.* Hace casi lo mismo que *ακόμα κι αν*, y sirve también cuando lo que se concede es bastante seguro.",
+                "r": "***Έστω***, solo, es «bueno, dale», sin muchas ganas. Con una palabra es «aunque sea»: *φάε κάτι, **έστω και** λίγο*, comé algo, aunque sea un poco.",
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Έστω.", "Bueno, sea; está bien (sin ganas)."],
                     ["έστω και λίγο", "aunque sea un poco"],
@@ -85,8 +84,7 @@ WEEK = {
                     ["Θα σου πω την αλήθεια, *έστω κι αν* δεν σου αρέσει.", "Te voy a decir la verdad, aunque no te guste."],
                     ["— Πάμε με τα πόδια; — *Έστω*.", "— ¿Vamos caminando? — Bueno, dale."],
                 ],
-                "warn": "*έστω* no es «esto» (*αυτό*): es «sea». Y el «aunque sea» de una cantidad no lleva *αν*: *έστω και λίγο*, no *έστω κι αν λίγο*. *έστω κι αν* necesita un verbo detrás: *έστω κι αν είναι λίγο*.",
-                "tip": "*έστω* es el «sea» con que empiezan las demostraciones de Euclides: *Έστω τρίγωνο ΑΒΓ*, «sea un triángulo ABC». El «sea x un número…» de tus clases de matemática es una traducción de esto.",
+                "warn": "Si sigue un verbo, ***έστω κι αν***: *έστω κι αν **είναι** λίγο*.",
                 "q": [
                     q("«Comé algo, aunque sea un poco» es…", "Φάε κάτι, έστω και λίγο.", ["Φάε κάτι, έστω και λίγο.", "Φάε κάτι, έστω κι αν λίγο.", "Φάε κάτι, αν και λίγο."],
                       why="*Έστω και* achica: «aunque sea». *Έστω κι αν* pide un verbo, y *αν και* es otro «aunque»."),
@@ -96,7 +94,7 @@ WEEK = {
             },
             {
                 "h": "Οποιοσδήποτε, οτιδήποτε: «cualquiera»",
-                "r": "El «cualquier» castellano tiene en griego un sufijo: **-δήποτε**, que se pega a las palabras de *όποιος, ό,τι, όπου, όποτε* (semana 24). Así salen **οποιοσδήποτε** (cualquiera, cualquier persona o cosa), **οτιδήποτε** (cualquier cosa), **οπουδήποτε** (en cualquier lado) y **οποτεδήποτε** (en cualquier momento). La palabra lleva **un solo acento, en -δή-**: la primera parte lo pierde. *οποιοσδήποτε* se declina por dentro, como *όποιος*: *οποιονδήποτε* (a cualquiera), *οποιαδήποτε* (cualquier, femenino), *οποιουδήποτε* (de cualquiera). *οτιδήποτε* no cambia y se escribe sin coma. Con negación funciona como en castellano: *δεν μιλάω με οποιονδήποτε* es «no hablo con cualquiera», no «no hablo con nadie» (eso es *δεν μιλάω με κανέναν*, semana 21).",
+                "r": "Nuestro «cualquier» es *-δήποτε*, pegado al final: ***οποιοσδήποτε***, cualquiera; ***οτιδήποτε***, cualquier cosa; ***οπουδήποτε***, en cualquier lado; ***οποτεδήποτε***, en cualquier momento.",
                 "table": {"head": ["Forma", "Castellano", "Ejemplo"], "rows": [
                     ["οποιοσδήποτε / οποιαδήποτε / οποιοδήποτε", "cualquiera", "Οποιοσδήποτε μπορεί να το κάνει."],
                     ["οποιονδήποτε (acusativo)", "a cualquiera", "Ρώτα οποιονδήποτε."],
@@ -112,8 +110,7 @@ WEEK = {
                     ["Έλα *οποτεδήποτε*· είμαι σπίτι όλη μέρα.", "Vení en cualquier momento: estoy en casa todo el día."],
                     ["Δεν δίνω το κλειδί μου σε *οποιονδήποτε*.", "No le doy mi llave a cualquiera."],
                 ],
-                "warn": "Cuidado con **οπωσδήποτε**: parece «de cualquier modo», pero quiere decir «sin falta, sí o sí». *Θα έρθω οπωσδήποτε* es «vengo seguro». Y no pongas dos acentos ni coma: *οτιδήποτε*, no *ό,τιδήποτε*; *οποιοσδήποτε*, no *όποιοσδήποτε*.",
-                "tip": "*ποτέ*, que vos usás para «nunca» (semana 10), en griego antiguo era «alguna vez», y *δή* reforzaba: *-δήποτε* es «… alguna vez que sea». Por eso *ποτέ* también es «alguna vez» en la pregunta: *Έχεις πάει ποτέ στην Κρήτη;* (semana 27).",
+                "warn": "***Οπωσδήποτε*** no es «de cualquier modo». Es «sí o sí»: *θα έρθω **οπωσδήποτε***.",
                 "q": [
                     q("«Cualquiera puede venir» es…", "Οποιοσδήποτε μπορεί να έρθει.", ["Οποιοσδήποτε μπορεί να έρθει.", "Κανένας μπορεί να έρθει.", "Οτιδήποτε μπορεί να έρθει."],
                       why="Es una persona: *Οποιοσδήποτε*; *οτιδήποτε* es «cualquier cosa»."),
@@ -125,7 +122,7 @@ WEEK = {
             },
             {
                 "h": "Ό,τι κι αν, όποιος κι αν, όσο κι αν: «hagas lo que hagas»",
-                "r": "El castellano repite el verbo en subjuntivo: «hagas lo que hagas», «sea quien sea», «vayas donde vayas». El griego no repite nada: pone la palabra de la semana 24 (*ό,τι, όποιος, όπου*) + **κι αν** y el verbo una sola vez: *ό,τι κι αν κάνεις*, *όποιος κι αν είναι*, *όπου κι αν πας*. Con *όσο* sale «por más que»: *όσο κι αν προσπαθώ*. En la charla, en lugar de *κι αν* se oye *και να*: *ό,τι και να πεις*. El verbo sigue las reglas de *αν*: para lo que va a pasar, la forma de *να* (*ό,τι κι αν γίνει*, pase lo que pase); para lo de siempre o de ahora, el presente (*ό,τι κι αν λένε*, digan lo que digan); para el pasado, el pasado (*όπου κι αν πήγαινε*, fuera adonde fuera). *όποιος* concuerda con lo que nombra: *όποια κι αν είναι η απάντηση*. Y **όποτε**, sin *κι αν*, es «cada vez que, cuando sea»: *Έλα όποτε θέλεις.*",
+                "r": "«Hagas lo que hagas» es ***ό,τι κι αν** κάνεις*; «sea quien sea», ***όποιος κι αν** είναι*; «por más que me esfuerce», ***όσο κι αν** προσπαθώ*.",
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["hagas lo que hagas", "ό,τι κι αν κάνεις"],
                     ["pase lo que pase", "ό,τι κι αν γίνει"],
@@ -142,8 +139,7 @@ WEEK = {
                     ["*Όσο κι αν* προσπαθώ, δεν τον καταλαβαίνω.", "Por más que lo intento, no lo entiendo."],
                     ["*Όποτε* έρχεται στην Αθήνα, μας φέρνει γλυκά.", "Cada vez que viene a Atenas, nos trae dulces."],
                 ],
-                "warn": "No copies la repetición castellana: *ό,τι κάνεις κι αν κάνεις* no existe; el verbo va una vez, después de *κι αν*. Y no te olvides de la coma de *ό,τι* («lo que»): sin coma, *ότι* es el «que» de *λέει ότι* (semana 24), y *ότι κι αν γίνει* está mal escrito.",
-                "tip": "*κι* es *και* delante de vocal, como en *κι εγώ*: por eso *κι αν*. Y *όποιος* concuerda con lo que nombra: *όποια κι αν είναι η αλήθεια*, *όποιοι κι αν έρθουν*.",
+                "warn": "Nosotros repetimos el verbo. En griego va una sola vez, al final.",
                 "q": [
                     q("«Pase lo que pase» es…", "ό,τι κι αν γίνει", ["ό,τι κι αν γίνει", "ότι κι αν γίνει", "ό,τι γίνει κι αν γίνει"],
                       why="«Lo que» es *ό,τι*, con coma, y *κι αν* va una sola vez."),
@@ -155,7 +151,7 @@ WEEK = {
             },
             {
                 "h": "Είτε … είτε, όπως και να 'χει: «vengas o no», «sea como sea»",
-                "r": "«Vengas o no», «te guste o no», «sea en tren, sea en avión»: para decir que el resultado es el mismo con una cosa o con la otra, el griego tiene **είτε … είτε**: *Είτε έρθεις είτε όχι, εμείς θα φύγουμε στις οκτώ.* No es lo mismo que *ή … ή* (o… o): *ή … ή* te pone a elegir una de dos (*Ή θα διαβάσεις ή θα βγεις*, o estudiás o salís), *είτε … είτε* dice que da lo mismo cuál. El verbo, otra vez, como después de *αν*. Para cerrar una discusión o pasar a otra cosa, **όπως και να 'χει**: «sea como sea, de todos modos». *'χει* es *έχει* con la elisión de la semana 38; la forma más formal es *όπως κι αν έχει*.",
+                "r": "«Vengas o no» es ***είτε** έρθεις **είτε** όχι*: da lo mismo una cosa que la otra. Y «sea como sea», ***όπως και να 'χει***.",
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Είτε έρθεις είτε όχι, θα φύγουμε.", "Vengas o no, nos vamos."],
                     ["Είτε σου αρέσει είτε όχι…", "Te guste o no…"],
@@ -169,8 +165,7 @@ WEEK = {
                     ["*Είτε* από φόβο *είτε* από κούραση, κανείς δεν μίλησε.", "Sea por miedo, sea por cansancio, nadie habló."],
                     ["Δεν ξέρω αν έχει δίκιο. *Όπως και να 'χει*, πρέπει να τον ακούσουμε.", "No sé si tiene razón. Sea como sea, tenemos que escucharlo."],
                 ],
-                "warn": "El «… o no» que da igual no se arma con *ή*: «vengas o no» es *είτε έρθεις είτε όχι*; *ή έρθεις ή όχι* no se dice. Y *όπως και να 'χει* lleva apóstrofo: no escribas *όπως και να χει*.",
-                "tip": "*είτε* viene del griego antiguo: es *ει* («si») + *τε* («y»): «si… y si…». Por eso sirve para «sea que… sea que…».",
+                "warn": "*Ή … ή* es otra cosa. Te hace elegir: ***ή** θα διαβάσεις **ή** θα βγεις*, o estudiás o salís.",
                 "q": [
                     q("«Te guste o no» es…", "Είτε σου αρέσει είτε όχι", ["Είτε σου αρέσει είτε όχι", "Ή σου αρέσει ή όχι", "Ό,τι σου αρέσει ή όχι"],
                       why="La pareja es *Είτε … είτε*, con el verbo adentro y sin «si»."),
@@ -180,7 +175,7 @@ WEEK = {
             },
             {
                 "h": "Θα πρέπει να έφυγε: «debe de haberse ido»",
-                "r": "Para deducir algo del pasado, el castellano usa un infinitivo compuesto («debe de haber salido») o el futuro compuesto («habrá salido»). El griego no tiene infinitivo: usa **πρέπει να** (o **θα πρέπει να**, un poco más suave) **+ el verbo en pasado**, con su aumento y todo: *Θα πρέπει να έφυγε.* Eso es lo nuevo. Detrás de *να* casi siempre va la forma de subjuntivo, que mira adelante: *Πρέπει να φύγει* es «tiene que irse» (obligación). Con un pasado detrás, *πρέπει να* deja de obligar y pasa a deducir: *Πρέπει να έφυγε* es «debe de haberse ido». El aoristo, para un hecho (*θα πρέπει να έφυγε*); el imperfecto, para algo que estaba pasando (*θα πρέπει να κοιμόταν*, debía de estar durmiendo); el perfecto, para un resultado que sigue (*πρέπει να έχει φύγει*, ya debe de haberse ido). Más corto todavía: **θα + aoristo**, como el *θα ήταν* de la semana 32: *Θα έφυγε* (se habrá ido).",
+                "r": "«Debe de haberse ido» es ***θα πρέπει να έφυγε***. Detrás de *να* va el verbo en pasado, y eso es lo nuevo.",
                 "table": {"head": ["Griego", "Qué dice", "Castellano"], "rows": [
                     ["Πρέπει να φύγει.", "obligación", "Tiene que irse."],
                     ["(Θα) πρέπει να έφυγε.", "deducción: un hecho", "Debe de haberse ido."],
@@ -195,8 +190,7 @@ WEEK = {
                     ["Η Μαρία τα ξέρει όλα. *Θα της τα είπε* ο Νίκος.", "María sabe todo. Se lo habrá contado Nikos."],
                     ["*Πρέπει να έχει φτάσει* στο Ηράκλειο.", "Ya debe de haber llegado a Heraclión."],
                 ],
-                "warn": "El error típico es dejar el subjuntivo por costumbre: *Θα πρέπει να φύγει* es «va a tener que irse» o «debería irse», no «debe de haberse ido». Si hablás del pasado, el verbo después de *να* va en pasado: *έφυγε*, con la έ- del aumento. Y no busques un «haber + participio»: en griego no hay infinitivo.",
-                "tip": "En castellano también se mezclan «debe» (obligación) y «debe de» (suposición), y en el habla casi nadie los distingue. El griego usa el mismo *πρέπει να* para las dos cosas: lo que decide es el tiempo del verbo que sigue.",
+                "warn": "*Θα πρέπει να **φύγει*** es «va a tener que irse». El final del verbo cambia todo.",
                 "q": [
                     q("«Debe de haberse ido» es…", "Θα πρέπει να έφυγε.", ["Θα πρέπει να έφυγε.", "Θα πρέπει να φύγει.", "Θα πρέπει να φεύγει."],
                       why="Ya se fue: detrás de *να* va el pasado, *έφυγε*; con *φύγει* sería «tiene que irse»."),
@@ -208,7 +202,8 @@ WEEK = {
             },
             {
                 "h": "Μπορεί να το είχε ξεχάσει: lo posible y lo imposible",
-                "r": "**μπορεί να** («puede que», semana 28) funciona igual. Con la forma de *να* mira adelante: *μπορεί να βρέξει* (puede que llueva). Con pasado, especula sobre lo que pasó: *μπορεί να το ξέχασε* (puede que se haya olvidado), *μπορεί να έβρεχε* (puede que estuviera lloviendo). Con pluscuamperfecto, sobre algo anterior a otro pasado: *Όταν τον πήρα, μπορεί να είχε φύγει ήδη* (puede que ya se hubiera ido). Donde el castellano necesita el subjuntivo compuesto («haya olvidado», «hubiera salido»), el griego pone el tiempo de siempre detrás de *να*. La negación sigue siendo **μην**, aunque el verbo esté en pasado: *μπορεί να μην το ήξερε* (puede que no lo supiera). Negado, **δεν μπορεί να** + pasado es «no puede ser que»: *Δεν μπορεί να το είπε αυτό!* Y **ίσως** (quizás) va con el verbo normal, no necesita *να*: *ίσως το ξέχασε*.",
+                "r": "Con «puede que» pasa lo mismo. Más adelante, *μπορεί να το **ξεχάσει***, puede que se olvide. Ya pasó, *μπορεί να το **ξέχασε***, puede que se haya olvidado.",
+                "p": ["Para lo imposible, *δεν μπορεί να*: ***δεν μπορεί να** το ξέχασε*, no puede haberse olvidado."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Μπορεί να βρέξει.", "Puede que llueva."],
                     ["Μπορεί να έβρεξε.", "Puede que haya llovido."],
@@ -225,8 +220,7 @@ WEEK = {
                     ["*Δεν μπορεί να* το έγραψε ο Νίκος· δεν ξέρει τόσο καλά ελληνικά.", "No puede ser que lo haya escrito Nikos: no sabe tan bien griego."],
                     ["*Ίσως* είχαν δίκιο.", "Quizás tenían razón."],
                 ],
-                "warn": "*μπορεί να το ξεχάσει* es «puede que se olvide» (más adelante), no «puede que se haya olvidado»: para el pasado, *ξέχασε*. Y después de *να* la negación es *μην* también con el pasado: *μπορεί να μην το ήξερε*, nunca *μπορεί να δεν το ήξερε*.",
-                "tip": "*μπορεί* sin persona, «puede», es un impersonal como el «puede que» castellano: no cambia aunque hables de vos o de ellos. *Μπορεί να είχαν δίκιο* = puede que tuvieran razón.",
+                "warn": "Detrás de *να*, «no» es *μην*: *μπορεί να **μην** το ήξερε*.",
                 "q": [
                     q("«Puede que se haya olvidado» es…", "Μπορεί να το ξέχασε.", ["Μπορεί να το ξέχασε.", "Μπορεί να το ξεχάσει.", "Μπορεί το ξεχάσει."],
                       why="Ya pasó: *να* + aoristo, *ξέχασε*. *Να ξεχάσει* mira para adelante: «puede que se olvide»."),
@@ -236,7 +230,7 @@ WEEK = {
             },
             {
                 "h": "Υποθέτω, φαντάζομαι, υποψιάζομαι: suponer en voz alta",
-                "r": "Para suponer con un verbo, como en castellano, van con *ότι / πως* (semana 24): **υποθέτω ότι** (supongo que), **φαντάζομαι ότι / πως** (me imagino que: igualito al castellano), **υποψιάζομαι ότι** (sospecho que). Los dos últimos son verbos en *-μαι* (*φαντάστηκα, υποψιάστηκα*). Con *ας* (semana 32), **ας υποθέσουμε ότι…** es «supongamos que…». Los sustantivos: **η υπόθεση** (la hipótesis; también «el asunto, el caso») y **η υποψία** (la sospecha). Y para graduar la seguridad, una escala: **σίγουρα** > **προφανώς** (evidentemente; el adjetivo es *προφανής*) > **θα πρέπει να** > **πιθανότατα** (muy probablemente) > **μάλλον** > **μπορεί να / ίσως** > **δεν μπορεί να**. Con ella matizás cualquier opinión.",
+                "r": "***Υποθέτω ότι***, supongo que; ***φαντάζομαι ότι***, me imagino que; ***υποψιάζομαι ότι***, sospecho que. Y para jugar con una idea, ***ας υποθέσουμε ότι***, supongamos que.",
                 "table": {"head": ["Griego", "Seguridad", "Castellano"], "rows": [
                     ["σίγουρα", "toda", "seguro"],
                     ["προφανώς / είναι προφανές ότι", "casi toda", "evidentemente"],
@@ -253,8 +247,7 @@ WEEK = {
                     ["*Πιθανότατα* θα έρθει αύριο.", "Muy probablemente venga mañana."],
                     ["*Ας υποθέσουμε ότι* έχεις δίκιο.", "Supongamos que tenés razón."],
                 ],
-                "warn": "*η υπόθεση* no es solo «hipótesis»: en el diario y en la charla es «el caso, el asunto». *Είναι δική μου υπόθεση* = es asunto mío. Y no confundas *προφανής* (adjetivo: *μια προφανής λύση*) con *προφανώς* (adverbio: *προφανώς το ξέχασε*).",
-                "tip": "*η υπόθεση* es *υπό* (debajo) + *θέση* (lugar, lo que se pone): lo que se pone debajo, como base. Es la «hipótesis» del castellano, letra por letra, y la «tesis» es *θέση*. *φαντάζομαι* es pariente de «fantasía» y «fantasma»: lo que se aparece en la cabeza.",
+                "warn": "*Η υπόθεση* es «la hipótesis» y también «el asunto»: *είναι δική μου **υπόθεση***.",
                 "q": [
                     q("«Supongamos que tenés razón» es…", "Ας υποθέσουμε ότι έχεις δίκιο.", ["Ας υποθέσουμε ότι έχεις δίκιο.", "Ας υποψιαστούμε ότι έχεις δίκιο.", "Ας φανταστούμε έχεις δίκιο."],
                       why="Suponer es *υποθέτω*; *υποψιάζομαι* es sospechar y *φαντάζομαι*, imaginar."),

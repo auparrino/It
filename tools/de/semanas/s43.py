@@ -35,15 +35,14 @@ WEEK = {
         "blocks": [
             {
                 "h": "als ob / als wenn: comparar con lo que no es",
-                "r": "En la semana 30 viste *als ob* con el Konjunktiv II presente. Repaso: *als ob* (o *als wenn*, igual de correcto) compara con algo **irreal o dudoso**: «como si». Es subordinante, el verbo va al **final** y va en **Konjunktiv II** cuando la comparación es **simultánea**. Lo típico: *so tun, als ob* («hacer como si») y *aussehen / klingen / sich anfühlen, als ob*.",
+                "r": "Un repaso de la semana 30. «Como si» es *als ob*, con el verbo al final y en la forma de lo imaginado: *er tut so, **als ob** er krank **wäre***.",
+                "p": ["*Als wenn* es lo mismo. Con los verbos comunes va *würde*: *als ob er arbeiten **würde***."],
                 "ex": [
                     ["Er tut so, *als ob* er alles *wüsste*.", "Hace como si supiera todo."],
                     ["Du redest, *als wenn* du der Chef *wärst*.", "Hablás como si fueras el jefe."],
                     ["Es fühlt sich an, *als ob* ich schon ewig hier *wohnen würde*.", "Se siente como si viviera acá desde siempre."],
                     ["Er gibt das Geld aus, *als ob* er Millionär *wäre*.", "Gasta la plata como si fuera millonario."],
                 ],
-                "warn": "En castellano «como si» va con subjuntivo imperfecto (*como si supiera*); en alemán, con Konjunktiv II: *als ob er wüsste*, no *als ob er weiß*. En el habla se oye el indicativo, y en la prensa a veces el Konjunktiv I (*als ob er alles wisse*), pero en un texto C1 lo seguro es el Konjunktiv II.",
-                "tip": "Con verbos regulares usá *würde* + infinitivo (*als ob er arbeiten würde*); con *sein, haben, wissen* y los modales, la forma propia: *wäre, hätte, wüsste, könnte*.",
                 "q": [
                     q("Completá: *Er tut so, als ob er krank ___.*", "wäre", ["wäre", "ist", "war"],
                       why="No está enfermo, lo hace creer: *wäre*. *ist* lo daría por cierto."),
@@ -53,7 +52,7 @@ WEEK = {
             },
             {
                 "h": "Como si hubiera pasado: als ob + Konjunktiv II pasado",
-                "r": "Si lo que imaginás es **anterior** a la acción principal, usás el **Konjunktiv II pasado**: *hätte* / *wäre* + participio. Es nuestro «como si hubiera…». La elección entre *hätte* y *wäre* es la misma que en el Perfekt.",
+                "r": "«Como si no hubiera pasado nada» es *als ob nichts passiert **wäre***. Al final van el verbo en *ge-* y *hätte* o *wäre*, el que le toque a ese verbo.",
                 "table": {"head": ["Comparación", "Forma", "Ejemplo"], "rows": [
                     ["simultánea", "wäre / hätte / würde + inf.", "Er tut, als ob er müde wäre."],
                     ["anterior (con haben)", "hätte + participio", "Er tut, als ob er nichts gehört hätte."],
@@ -64,7 +63,6 @@ WEEK = {
                     ["Er begrüßte mich, *als ob* wir uns erst gestern *gesehen hätten*.", "Me saludó como si nos hubiéramos visto recién ayer."],
                     ["Sie tat, *als ob* sie nie dort *gewesen wäre*.", "Hizo como si nunca hubiera estado ahí."],
                 ],
-                "warn": "*passieren, geschehen, gehen, kommen, sein* y los demás verbos que hacen el Perfekt con *sein* usan *wäre*: *als ob nichts passiert wäre*, no *passiert hätte*.",
                 "q": [
                     q("Completá: *Er tut so, als ob er den Brief nie ___ hätte.*", "bekommen", ["bekommen", "bekommt", "bekäme"],
                       why="*hätte* al final pide un participio: *bekommen hätte*, «hubiera recibido»."),
@@ -74,7 +72,7 @@ WEEK = {
             },
             {
                 "h": "als + verbo: la versión sin ob",
-                "r": "En el registro escrito (y en el título de esta semana) se suele omitir *ob*: entonces el **verbo conjugado** va **inmediatamente después de *als***, y el resto queda igual. El sentido no cambia.",
+                "r": "Sin *ob*, el verbo se pega a *als*: *sie lacht, **als wäre** nichts passiert*. Es lo que más vas a leer en las novelas.",
                 "table": {"head": ["Con ob / wenn", "Sin ob"], "rows": [
                     ["als ob nichts passiert wäre", "als wäre nichts passiert"],
                     ["als ob er alles wüsste", "als wüsste er alles"],
@@ -87,8 +85,7 @@ WEEK = {
                     ["Er sah mich an, *als hätte* er einen Geist gesehen.", "Me miró como si hubiera visto un fantasma."],
                     ["Es klingt, *als hätte* jemand an die Tür geklopft.", "Suena como si alguien hubiera golpeado la puerta."],
                 ],
-                "warn": "No mezcles las dos: *als ob wäre nichts* o *als nichts passiert wäre* están mal. Con *ob*, verbo al final; sin *ob*, verbo pegado a *als*.",
-                "tip": "*Als ob!*, solo y con ironía, es nuestro «¡Sí, seguro!»: *Er will pünktlich sein? Als ob!*",
+                "warn": "Es una o la otra. Con *ob*, el verbo al final. Sin *ob*, al lado.",
                 "q": [
                     q("Completá sin *ob*: *Er tut, als ___ er nichts gesehen.*", "hätte", ["hätte", "hatte", "hat"],
                       why="Sin *ob*, el verbo va enseguida y sigue imaginado: *als hätte er*. *hatte* sería un hecho."),
@@ -98,7 +95,8 @@ WEEK = {
             },
             {
                 "h": "hätte + doble infinitivo",
-                "r": "Para un **reproche** o un **arrepentimiento** con modal en pasado, el alemán no usa el participio del modal sino su **infinitivo**: *hätte* + infinitivo del verbo + infinitivo del modal. Es el «doble infinitivo»: *Du hättest anrufen sollen* = «tendrías que haber llamado».",
+                "r": "«Tendrías que haber llamado» es *du **hättest anrufen sollen***: *hättest* en su lugar y al final los dos verbos, sin cambiar ninguno.",
+                "p": ["Va siempre con *hätte*, aunque el verbo sea de moverse: *du **hättest** früher **kommen sollen***."],
                 "table": {"head": ["Modal", "Matiz", "Ejemplo"], "rows": [
                     ["sollen", "consejo o deber no cumplido", "Du hättest früher kommen sollen."],
                     ["müssen", "obligación clara (más fuerte)", "Ich hätte es wissen müssen."],
@@ -111,8 +109,7 @@ WEEK = {
                     ["Sie *hätten* mich vorher fragen *müssen*.", "Me tendrían que haber preguntado antes."],
                     ["Das *hättest* du mir früher sagen *sollen*!", "¡Eso me lo tendrías que haber dicho antes!"],
                 ],
-                "warn": "No digas *Du hättest anrufen gesollt*: con otro verbo al lado, el modal queda en infinitivo (*sollen*). Y siempre es *hätte*, aunque el verbo principal sea de movimiento: *Du hättest kommen sollen*, nunca *wärst kommen sollen*.",
-                "tip": "«¡Me podrías haber avisado!» con tono de queja = *Du hättest mir Bescheid sagen können!*: acá *können* es reproche, no una posibilidad neutra.",
+                "tip": "Con *können* es una queja: *du **hättest** mir Bescheid **sagen können**!*, ¡me podrías haber avisado!",
                 "q": [
                     q("Completá: *Du hättest früher kommen ___.*", "sollen", ["sollen", "gesollt", "sollst"],
                       why="*hätte* + dos infinitivos: *kommen sollen*. *gesollt* no aparece cuando hay otro verbo."),
@@ -122,7 +119,7 @@ WEEK = {
             },
             {
                 "h": "Reprochar y reprocharse",
-                "r": "Los reproches se refuerzan o se suavizan con palabras chicas: *wenigstens* («por lo menos»), *lieber* («mejor»), *auch* («también»). Y para contar el reproche de otro: *jemandem etwas vorwerfen* (reprocharle algo a alguien).",
+                "r": "Para suavizar o reforzar un reproche, una palabrita: *du hättest **wenigstens** anrufen können!*, ¡por lo menos podrías haber llamado!; *du hättest **lieber** gefragt*, mejor hubieras preguntado.",
                 "ex": [
                     ["Du *hättest* wenigstens anrufen *können*!", "¡Por lo menos podrías haber llamado!"],
                     ["Ich *hätte* lieber zu Hause bleiben *sollen*.", "Mejor me hubiera quedado en casa."],
@@ -130,8 +127,7 @@ WEEK = {
                     ["Man *hätte* die Bürger früher informieren *müssen*.", "Habría que haber informado antes a los ciudadanos."],
                     ["Sie *wirft* ihm *vor*, dass er nie zuhört.", "Le reprocha que nunca escucha."],
                 ],
-                "warn": "*vorwerfen* lleva **dativo** de persona y acusativo de cosa: *Sie wirft* ***ihm*** *Leichtsinn vor*. Es separable: el *vor* va al final.",
-                "tip": "*Das hättest du dir sparen können* es el clásico para cuando alguien hizo un comentario innecesario.",
+                "warn": "Reprocharle algo a alguien es *jemandem etwas vorwerfen*, con dativo: *sie wirft **ihm** das vor*.",
                 "q": [
                     q("¿Cómo decís «¡Por lo menos podrías haber llamado!»?", "Du hättest wenigstens anrufen können!", ["Du hättest wenigstens anrufen können!", "Du hättest wenigstens angerufen können!", "Du hättest wenigstens anrufen gekonnt!"],
                       why="Con el modal al final van dos infinitivos: *anrufen können*, no *angerufen* ni *gekonnt*."),
@@ -141,7 +137,7 @@ WEEK = {
             },
             {
                 "h": "En la subordinada: hätte va adelante",
-                "r": "Cuando esta construcción va en una **subordinada** (*dass, weil, obwohl…*), hay una excepción famosa a la regla del verbo al final: *hätte* **no** va último, sino **antes** de los dos infinitivos.",
+                "r": "Detrás de *dass* o *weil* el verbo va al final, salvo acá. *Hätte* se pone delante de los otros dos: *weil ich **hätte anrufen sollen***.",
                 "table": {"head": ["Principal", "Subordinada"], "rows": [
                     ["Ich hätte anrufen sollen.", "…, dass ich hätte anrufen sollen."],
                     ["Er hätte nicht fahren dürfen.", "…, weil er nicht hätte fahren dürfen."],
@@ -151,19 +147,17 @@ WEEK = {
                     ["Mir ist klar, dass ich früher *hätte* reagieren *sollen*.", "Tengo claro que tendría que haber reaccionado antes."],
                     ["Er ist sauer, weil wir ihn *hätten* einladen *müssen*.", "Está enojado porque lo tendríamos que haber invitado."],
                 ],
-                "warn": "*…, dass ich anrufen sollen hätte* está mal. El orden es: *hätte* + infinitivo + modal, todo junto al final.",
-                "tip": "Pensalo como un bloque fijo de tres piezas que nunca se desarma: *hätte – machen – sollen*.",
                 "more": ["Lo mismo pasa con el Perfekt de los modales en subordinada: *…, weil ich nicht habe kommen können*."],
                 "q": [
                     q("¿Qué orden es correcto?", "…, dass ich hätte anrufen sollen.", ["…, dass ich hätte anrufen sollen.", "…, dass ich anrufen sollen hätte.", "…, dass ich hätte angerufen sollen."],
                       why="Con dos infinitivos al final, *hätte* se pone delante de ellos: *hätte anrufen sollen*."),
                     q("Completá: *Er ärgert sich, weil er die Wohnung ___ kaufen können.*", "hätte", ["hätte", "wäre", "würde"],
-                      why="Terminan dos infinitivos, *kaufen können*: el auxiliar es *hätte*, delante de los dos."),
+                      why="Terminan dos infinitivos, *kaufen können*: va *hätte*, delante de los dos."),
                 ],
             },
             {
                 "h": "es sei denn: a menos que",
-                "r": "*es sei denn* («a menos que», «salvo que») introduce la **única excepción** a lo que acabás de decir. La fórmula está en Konjunktiv I, pero lo que sigue va en **indicativo**: con coma y orden de oración principal (verbo segundo), o con *dass* y verbo al final. Siempre va **después** de la principal.",
+                "r": "*Es sei denn* es «a menos que»: *ich gehe joggen, **es sei denn**, es **regnet***, salgo a correr, a menos que llueva. Detrás va una frase común.",
                 "table": {"head": ["Conector", "Significado", "Orden"], "rows": [
                     ["es sei denn, …", "a menos que", "coma + verbo 2.º (o *dass* + verbo al final)"],
                     ["außer wenn …", "excepto si", "verbo al final"],
@@ -174,8 +168,7 @@ WEEK = {
                     ["Ich komme gern, *es sei denn*, ich muss länger arbeiten.", "Voy con gusto, salvo que tenga que trabajar más."],
                     ["Das Gesetz tritt im Mai in Kraft, *es sei denn, dass* das Gericht es stoppt.", "La ley entra en vigor en mayo, a menos que el tribunal la frene."],
                 ],
-                "warn": "En castellano «a menos que» pide subjuntivo (*a menos que llueva*). En alemán, después de *es sei denn* va **indicativo**: *es sei denn, es regnet*, no *es regne* ni *es würde regnen*.",
-                "tip": "*es sei denn* no abre la oración: primero el plan, después la excepción.",
+                "warn": "Nosotros cambiamos el verbo, «que **llueva**». En alemán es *regnet*, sin más.",
                 "q": [
                     q("Completá: *Ich gehe joggen, es sei denn, es ___.*", "regnet", ["regnet", "regne", "würde regnen"],
                       why="Después de *es sei denn* sigue una oración común, en indicativo. El Konjunktiv ya está en *sei*."),
@@ -185,13 +178,13 @@ WEEK = {
             },
             {
                 "h": "zu …, als dass: demasiado como para",
-                "r": "Una estructura de C1: *zu* + adjetivo en la principal y *als dass* + **Konjunktiv II** en la subordinada. Dice que algo es **demasiado** como para que ocurra una consecuencia; como esa consecuencia no ocurre, va en Konjunktiv.",
+                "r": "«Demasiado cansado como para trabajar» es ***zu** müde, **als dass** er arbeiten **könnte***. Como no va a pasar, el verbo va en la forma de lo imaginado.",
                 "ex": [
                     ["Das Problem ist *zu* komplex, *als dass* man es schnell lösen *könnte*.", "El problema es demasiado complejo como para resolverlo rápido."],
                     ["Er ist *zu* stolz, *als dass* er sich entschuldigen *würde*.", "Es demasiado orgulloso como para pedir perdón."],
                     ["Die Zeit war *zu* knapp, *als dass* wir alles *hätten* besprechen *können*.", "El tiempo fue demasiado corto como para que pudiéramos hablar de todo."],
                 ],
-                "warn": "Si el sujeto es el mismo, también podés usar *um … zu* (semana 23): *Er ist zu stolz, um sich zu entschuldigen*. Con *als dass*, el verbo va en **Konjunktiv II**, no en indicativo.",
+                "warn": "Si lo hace el mismo, es más fácil con *um … zu*: *er ist **zu** müde, **um zu** arbeiten*.",
                 "q": [
                     q("Completá: *Der Text ist zu lang, als dass ich ihn heute lesen ___.*", "könnte", ["könnte", "kann", "konnte"],
                       why="Es algo que no va a pasar: después de *als dass* va *könnte*. *kann* lo daría por posible."),
@@ -201,7 +194,8 @@ WEEK = {
             },
             {
                 "h": "¿Reproche, obligación o suposición?",
-                "r": "Con el mismo modal y los mismos verbos salen tres cosas distintas. **Reproche** (no pasó): *Er **hätte** kommen **müssen*** = tendría que haber venido. **Obligación real en el pasado** (pasó): *Er **hat** kommen **müssen*** / *Er musste kommen* = tuvo que venir. **Suposición** (semana 37): *Er **muss** gekommen **sein*** = debe de haber venido. La pista: *hätte* = irreal; *hat* + doble infinitivo = obligación real; modal en presente + participio + *haben/sein* = suposición.",
+                "r": "Tres frases parecidas. *Er **hätte kommen müssen***, tendría que haber venido, y no vino. *Er **musste kommen***, tuvo que venir, y vino. *Er **muss gekommen sein***, debe de haber venido, no lo sé.",
+                "p": ["Mirá el primer verbo. *Hätte* es un reproche. *Musste* o *hat* cuenta lo que pasó. *Muss* es lo que vos suponés."],
                 "table": {"head": ["Alemán", "Castellano", "Qué dice"], "rows": [
                     ["Er hätte kommen müssen.", "Tendría que haber venido.", "no vino: reproche"],
                     ["Er hat kommen müssen.", "Tuvo que venir.", "vino, obligado"],
@@ -213,7 +207,6 @@ WEEK = {
                     ["Die Tür ist offen. Jemand *muss* hier *gewesen sein*.", "La puerta está abierta. Alguien debe de haber estado acá."],
                     ["Du *hättest* abschließen *müssen*!", "¡Tendrías que haber cerrado con llave!"],
                 ],
-                "warn": "En castellano «debe (de) haber venido» es suposición y «tendría que haber venido», reproche, pero se confunden fácil. En alemán el auxiliar decide: *muss gekommen sein* (suposición) no es *hätte kommen müssen* (reproche).",
                 "q": [
                     q("*Sie muss den Zug verpasst haben* significa…", "debe de haber perdido el tren", ["debe de haber perdido el tren", "tuvo que perder el tren", "tendría que haber perdido el tren"],
                       why="*muss* + *verpasst haben* deduce algo que ya pasó. El reproche sería *hätte … verpassen müssen*."),
@@ -223,7 +216,8 @@ WEEK = {
             },
             {
                 "h": "La pasiva en Konjunktiv",
-                "r": "Las piezas ya las tenés: la pasiva en pasado (*ist … worden*, semana 31) y los Konjunktiv. Juntas aparecen mucho en la prensa y en los textos formales. **Konjunktiv I** (cita): *Es **sei** niemand verletzt **worden*** = según dicen, nadie resultó herido. **Konjunktiv II pasado** (irreal): *Wenn der Fehler früher erkannt worden **wäre**, …* = si el error se hubiera detectado antes. **Con modal** (reproche): *Das **hätte** früher gemacht **werden müssen*** = habría que haberlo hecho antes.",
+                "r": "Son piezas que ya tenés, juntas. En un diario, *es **sei** niemand verletzt **worden***, según dicen, nadie resultó herido. Para lo que no pasó, *wenn der Fehler bemerkt **worden wäre***, si el error se hubiera notado.",
+                "p": ["Con «se podría haber», van cuatro verbos: *das **hätte verhindert werden können***, eso se podría haber evitado. Leelo de atrás para adelante: poder, ser, evitado."],
                 "table": {"head": ["Forma", "Ejemplo", "Castellano"], "rows": [
                     ["K I pasado", "Es sei niemand verletzt worden.", "(Según dicen) no hubo heridos."],
                     ["K II pasado", "Wenn das früher erkannt worden wäre, …", "Si eso se hubiera detectado antes, …"],
@@ -234,8 +228,6 @@ WEEK = {
                     ["Wenn die Brücke rechtzeitig repariert *worden wäre*, *wäre* der Unfall nicht passiert.", "Si se hubiera reparado el puente a tiempo, el accidente no habría pasado."],
                     ["Der Schaden *hätte* leicht *vermieden werden können*.", "El daño se podría haber evitado fácilmente."],
                 ],
-                "warn": "Como en el Perfekt pasivo: si ya hay un participio, va *worden* (sin *ge-*), y el auxiliar es *sein*: *wäre … erkannt worden*, nunca «hätte erkannt worden» ni «wäre erkannt geworden». Con modal, en cambio, va *hätte* + participio + *werden* + modal en infinitivo.",
-                "tip": "Leelo de atrás para adelante: *gemacht werden müssen* = «tener que ser hecho»; *hätte* adelante = «habría».",
                 "q": [
                     q("Completá: *Wenn das früher bemerkt ___ wäre, …*", "worden", ["worden", "geworden", "werden"],
                       why="Alguien lo hubiera notado: es pasiva, y su participio es *worden*, sin *ge-*."),
