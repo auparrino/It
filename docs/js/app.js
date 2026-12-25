@@ -2807,7 +2807,7 @@
       sayIndex[key + "-" + k] = Lezione.strip(pair[0]).replace(/\s*\u2192\s*/g, ", ");
       // marked by hand when the lesson says which form matters; else, guessed
       var itHtml = /\*[^*]+\*/.test(pair[0]) ? exHtml(pair[0]) : markForms(pair[0], fs);
-      return '<li><span class="it">' + itHtml + '</span><span class="es">' + esc(pair[1] || "") + "</span>" +
+      return '<li><span class="it">' + itHtml + '</span><span class="es">' + mk(pair[1] || "") + "</span>" +
         '<button class="say" data-say="' + key + "-" + k + '" aria-label="escuchar">🔊</button></li>';
     }).join("") + "</ul>";
   }
