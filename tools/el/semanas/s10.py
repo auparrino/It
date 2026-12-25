@@ -29,7 +29,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Verbos que terminan en -μαι",
-                "r": "Muchos verbos griegos no terminan en *-ω* sino en **-μαι**. Varios son los que en castellano llevan «me, te, se»: *σηκώνομαι* es «me levanto». El «me» **no se dice aparte**: va adentro de la terminación, que cambia con cada persona.",
+                "r": "Muchos verbos no terminan en *-ω* sino en *-μαι*. Varios son los que en castellano llevan «me»: *σηκώνομαι* es «me levanto», todo en una palabra.",
+                "p": ["El «me», el «te» y el «se» están adentro del final, que cambia con la persona: *σηκώνομαι, σηκώνεσαι, σηκώνεται*."],
                 "table": {"head": ["Persona", "σηκώνομαι", "Castellano"], "rows": [
                     ["εγώ", "σηκώνομαι", "me levanto"],
                     ["εσύ", "σηκώνεσαι", "te levantás"],
@@ -57,14 +58,14 @@ WEEK = {
             },
             {
                 "h": "El acento que se corre: -όμαστε",
-                "r": "En cinco personas el acento se queda donde está en *σηκώνομαι*. En **nosotros** baja una sílaba: *σηκωνόμαστε*, *πλενόμαστε*, *ντυνόμαστε*. La negación y la pregunta van como siempre: *δεν* delante del verbo, y la pregunta solo con el «;».",
+                "r": "Con «nosotros» la fuerza se mueve un lugar hacia el final: *σηκώνομαι*, pero *σηκωνόμαστε*, nos levantamos. Con las demás personas queda quieta.",
+                "p": ["En griego la fuerza no puede estar más atrás que la tercera sílaba desde el final. *-όμαστε* es largo, así que la fuerza tiene que correrse."],
                 "ex": [
                     ["Το Σάββατο *σηκωνόμαστε* αργά.", "El sábado nos levantamos tarde."],
                     ["*Δεν σηκώνομαι* νωρίς την Κυριακή.", "No me levanto temprano el domingo."],
                     ["*Πλένεσαι* το πρωί ή το βράδυ;", "¿Te lavás a la mañana o a la noche?"],
                     ["*Ερχόμαστε* αύριο.", "Venimos mañana."],
                 ],
-                "warn": "El error típico es dejar el acento quieto. En griego el acento no puede ir más atrás de la antepenúltima sílaba, y *-όμαστε* agrega una sílaba: por eso es *σηκωνόμαστε*.",
                 "tip": "«Nosotros» siempre suena igual al final: *-όμαστε*. Sirve para todos los verbos de esta semana.",
                 "more": ["Para «ustedes» vas a oír también una forma más larga, *σηκωνόσαστε*. Con *σηκώνεστε* te alcanza."],
                 "q": [
@@ -76,7 +77,8 @@ WEEK = {
             },
             {
                 "h": "Los de todos los días: πλένομαι, έρχομαι, χρειάζομαι…",
-                "r": "Con las mismas terminaciones van *πλένομαι* (me lavo), *ντύνομαι* (me visto) y *κάθομαι* (me siento, estoy sentado). Pero no todo verbo en *-μαι* es un «me…» en castellano: *έρχομαι* es «vengo» y *χρειάζομαι* es «necesito», con la cosa en **acusativo**. Y *λέγομαι* es otra manera de decir tu nombre.",
+                "r": "Con los mismos finales van *πλένομαι* (me lavo), *ντύνομαι* (me visto) y *κάθομαι* (me siento).",
+                "p": ["No todos son «me» en castellano. *Έρχομαι* es «vengo» y *χρειάζομαι*, «necesito»: *χρειάζομαι έναν καφέ*, necesito un café."],
                 "table": {"head": ["Verbo", "Significa", "Ejemplo"], "rows": [
                     ["πλένομαι", "me lavo", "Πλένομαι το πρωί."],
                     ["ντύνομαι", "me visto", "Το παιδί ντύνεται."],
@@ -194,14 +196,14 @@ WEEK = {
             },
             {
                 "h": "πριν y μετά: antes y después",
-                "r": "*Μετά* es «después» y *πριν* es «antes». Solos, ordenan lo que hacés: *Πλένομαι και μετά ντύνομαι*. Delante de un sustantivo: *μετά* + acusativo (*μετά τη δουλειά*) y *πριν από* + acusativo (*πριν από το πρωινό*).",
+                "r": "*Πριν* es «antes» y *μετά*, «después»: *πλένομαι και μετά ντύνομαι*, me lavo y después me visto.",
+                "p": ["«Antes de» lleva una palabra más, *από*: *πριν **από** το πρωινό*, antes del desayuno. «Después de» puede ir sin nada: *μετά τη δουλειά*, después del trabajo."],
                 "ex": [
                     ["Τρώω πρωινό και *μετά* πάω στη δουλειά.", "Desayuno y después voy al trabajo."],
                     ["*Μετά τη δουλειά* πάω στο σπίτι.", "Después del trabajo voy a casa."],
                     ["Κάνω μπάνιο *πριν από το πρωινό*.", "Me baño antes del desayuno."],
                     ["Σηκώνομαι *πριν από τις επτά*.", "Me levanto antes de las siete."],
                 ],
-                "warn": "«Antes **de**» y «después **de**» no se arman igual: *πριν* lleva *από*, y *μετά* va directo al acusativo. Ninguno de los dos lleva *σε*.",
                 "tip": "También vas a oír *μετά από τη δουλειά*, con *από*: las dos formas valen.",
                 "more": ["Para «antes de comer» o «después de comer», con un verbo, hace falta algo que todavía no viste. Por ahora usá sustantivos: *πριν από το πρωινό*, *μετά το μάθημα*."],
                 "q": [

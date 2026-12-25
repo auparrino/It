@@ -61,7 +61,9 @@ WEEKS.append({
         "blocks": [
             {
                 "h": "Vocales, diéresis y diptongos",
-                "r": "Las vocales suenan como las tuyas, pero pueden ser **largas** o **cortas**, y eso cambia palabras. En general es larga ante *h*, en vocal doble o ante una sola consonante (con excepciones cortas como *das, in, mit*), y corta ante consonante doble o un grupo de consonantes (*Kind, nicht*). Los diptongos **no** se leen letra por letra.",
+                "r": "Las vocales suenan como las tuyas, pero pueden durar más o menos, y eso cambia la palabra: *Beet*, con *e* larga, es un cantero; *Bett*, con *e* corta, una cama.",
+                "p": ["Mirá lo que viene después. Si hay dos consonantes, la vocal es corta: *Bett*, *Kind*. Si hay una *h* o la vocal está escrita dos veces, es larga: *Uhr*, *Tee*.",
+                 "Hay tres pares que no se leen letra por letra: *ei* suena «ai», *ie* es una «i» larga y *eu* suena «oi»."],
                 "table": {"head": ["Se escribe", "Suena", "Ejemplo"], "rows": [
                     ["a, e, i, o, u", "como en castellano, largas o cortas", "Name, Bett"],
                     ["vocal + h", "vocal larga; la h no suena", "Sohn, Uhr, fahren"],
@@ -81,7 +83,7 @@ WEEKS.append({
                     ["h*eu*te", "hoy: «hoite»"],
                     ["sch*ö*n / sch*o*n", "lindo / ya"],
                 ],
-                "warn": "*ei* no es «ei» sino «ai»: *mein* se dice «main». Y *ie* es una sola i larga: *Bier* es «bir», nunca «bier».",
+                "warn": "Los dos primeros se confunden todo el tiempo. *Wein* es «vain», vino. *Wien* es «vin», Viena.",
                 "tip": "Para la *ü*: decí «i» y, sin mover la lengua, poné los labios como para silbar. Para la *ö*, lo mismo con «e».",
                 "more": ["En el celular, mantené apretada la *a*, la *o* o la *u* para sacar *ä, ö, ü*; la *ß* sale manteniendo la *s*. En carteles a veces vas a ver *ae, oe, ue*: es un reemplazo; en textos normales va la diéresis (salvo nombres como *Goethe*)."],
                 "q": [
@@ -199,7 +201,9 @@ WEEKS.append({
             },
             {
                 "h": "¿Cómo andás? – Wie geht's?",
-                "r": "*Wie geht's?* (de *Wie geht es?*) es «¿cómo andás?». Se contesta y se devuelve la pregunta: *Und dir?* (¿y vos?). Para preguntarle a alguien en particular: *Wie geht's **dir**?* (a vos) o *Wie geht es **Ihnen**?* (a usted). *dir* e *Ihnen* son las formas de *du* y *Sie* que pide esta frase (es el dativo, que se ve en la semana 13): por ahora, aprendé las dos preguntas enteras, como fórmulas.",
+                "r": "*Wie geht's?* es «¿cómo andás?». Se contesta *Gut, danke*, y se devuelve la pregunta con *Und dir?*, ¿y vos?",
+                "p": ["Para preguntarle a alguien en particular hay dos maneras: *Wie geht's dir?* a un amigo y *Wie geht es Ihnen?* a alguien que tratás de usted.",
+                 "Por ahora aprendé las dos enteras. Por qué se dice *dir* e *Ihnen* lo vas a ver en la semana 13."],
                 "ex": [
                     ["*Wie geht's?* – *Gut*, danke. Und dir?", "¿Cómo andás? – Bien, gracias. ¿Y vos?"],
                     ["*Sehr gut!*", "¡Muy bien!"],
@@ -207,8 +211,7 @@ WEEKS.append({
                     ["*Nicht so gut.*", "No muy bien."],
                     ["Wie geht es *Ihnen*? – Danke, gut. Und *Ihnen*?", "¿Cómo está? – Bien, gracias. ¿Y usted?"],
                 ],
-                "warn": "*Wie geht's?* no es un saludo al pasar como «¿todo bien?»: es una pregunta de verdad y se espera respuesta. Con desconocidos no se usa.",
-                "tip": "La respuesta para salir del paso: *Gut, danke. Und dir?*",
+                "warn": "No es un saludo al pasar. El que pregunta espera una respuesta, y a un desconocido no se le dice.",
                 "q": [
                     q("¿Qué significa *Es geht*?", "más o menos", ["más o menos", "está yendo", "muy bien"],
                       why="*Es geht* es literalmente «va», pero de ánimo quiere decir «ahí ando, más o menos»."),
@@ -1048,8 +1051,10 @@ WEEKS.append({
                 ],
             },
             {
-                "h": "El acusativo: solo cambia el masculino",
-                "r": "El **objeto directo** (lo que tenés, necesitás, querés) va en acusativo. La buena noticia: solo cambia el masculino: *der → den*, *ein → einen*, *kein → keinen*. Femenino, neutro y plural quedan igual.",
+                "h": "Einen Hund: el acusativo",
+                "r": "En alemán el artículo dice quién hace la acción y a qué se la hace. Lo que tenés, buscás o querés lleva otra forma, el **acusativo**: *der Hund ist klein*, pero *ich habe **einen** Hund*.",
+                "p": ["Cambian solo los masculinos: *der* pasa a *den*, *ein* a *einen*, *kein* a *keinen*. Con femeninos, neutros y plurales no hay nada que hacer.",
+                 "Para saber si va, preguntate «¿qué tengo?», «¿qué busco?». Lo que contesta es lo que cambia."],
                 "table": {"head": ["", "Nominativo (sujeto)", "Acusativo (objeto)"], "rows": [
                     ["masculino", "der / ein / kein Hund", "den / einen / keinen Hund"],
                     ["femenino", "die / eine / keine Katze", "die / eine / keine Katze"],
@@ -1062,7 +1067,7 @@ WEEKS.append({
                     ["Ich brauche *den* Schlüssel.", "Necesito la llave."],
                     ["Ich habe *eine* Katze.", "Tengo una gata."],
                 ],
-                "warn": "Preguntate «¿qué tengo?, ¿qué necesito?»: eso es el objeto. *Ich habe ein Hund* es el error clásico: con masculino, *einen*.",
+                "warn": "*Ich habe ein Hund* es el error clásico. Si la palabra es de *der*, acordate de la *-en*.",
                 "more": ["Después de *sein* no hay acusativo: *Das ist ein Hund* (nunca «einen»). El acusativo aparece con verbos que tienen objeto, como *haben, brauchen, möchte*.", "El objeto también puede ir **primero**, y el sujeto pasa detrás del verbo: *Den Hund sucht der Mann* = al perro lo busca el hombre. Quién hace qué lo dicen *der* y *den*, no el orden."],
                 "q": [
                     q("Completá: *Ich brauche ___ Stuhl.* (una silla)", "einen", ["einen", "ein", "eine"],
@@ -1073,7 +1078,7 @@ WEEKS.append({
             },
             {
                 "h": "Tu familia",
-                "r": "Con *haben* + acusativo hablás de tu familia y tus mascotas. Ojo con el masculino: *einen Bruder*, *einen Sohn*, *einen Hund*.",
+                "r": "Con *haben* contás tu familia: *ich habe eine Schwester*, tengo una hermana; *ich habe zwei Kinder*, tengo dos hijos. Con los varones acordate de la *-en*: *einen Bruder*, *einen Sohn*.",
                 "table": {"head": ["Castellano", "Alemán"], "rows": [
                     ["el padre", "der Vater"],
                     ["la madre", "die Mutter"],
@@ -1090,7 +1095,7 @@ WEEKS.append({
                     ["*Hast* du Geschwister? – Nein, ich habe *keine* Geschwister.", "¿Tenés hermanos? – No, no tengo hermanos."],
                     ["Wir haben *einen* Hund und *eine* Katze.", "Tenemos un perro y una gata."],
                 ],
-                "warn": "«Hermanos» en general es *Geschwister* (casi siempre en plural); *Brüder* son solo varones. «Padres» es *Eltern*, no «Väter».",
+                "warn": "Hay una palabra para «hermanos» en general, *Geschwister*. *Brüder* son solo los varones. Y tus padres son *die Eltern*.",
                 "more": ["*mein/meine* (mi) y *dein/deine* (tu) van como *ein/eine*: *mein Vater, meine Mutter, meine Eltern*; en acusativo, *Ich habe meinen Schlüssel*."],
                 "q": [
                     q("¿Cómo decís «Tengo una hermana»?", "Ich habe eine Schwester.", ["Ich habe eine Schwester.", "Ich habe einen Schwester.", "Ich bin eine Schwester."],
@@ -1101,7 +1106,8 @@ WEEKS.append({
             },
             {
                 "h": "möchte: lo que querrías",
-                "r": "*möchte* es la forma amable de «querer»: «quisiera, me gustaría». Por ahora usala como fórmula fija con un sustantivo en acusativo. Ojo: *ich* y *er/sie/es* son iguales, sin *-t*.",
+                "r": "*Ich möchte* es «quisiera», la manera amable de pedir: *ich möchte einen Kaffee*, quisiera un café. Lo que pedís va en acusativo, por eso *einen*.",
+                "p": ["Con *er* y *sie* queda igual que con *ich*: *er möchte*. No lleva la *-t* que esperarías."],
                 "table": {"head": ["Persona", "möchte"], "rows": [
                     ["ich", "möchte"],
                     ["du", "möchtest"],
@@ -1124,7 +1130,8 @@ WEEKS.append({
             },
             {
                 "h": "nicht o kein",
-                "r": "*kein* niega un sustantivo que iría con *ein* o sin artículo. *nicht* niega todo lo demás: el verbo, un adjetivo, un lugar, un nombre propio (*Das ist nicht Anna*) o un sustantivo con *der/die/das*.",
+                "r": "Hay dos maneras de decir que no. *Kein* va con una cosa que llevaría *ein* o nada: *ich habe **kein** Auto*, no tengo auto. *Nicht* va con todo lo demás: *ich wohne **nicht** hier*, no vivo acá.",
+                "p": ["Armá primero la frase que afirma. Si aparece *ein*, o la cosa va sin artículo, negala con *kein*: *ich habe Zeit*, *ich habe keine Zeit*. Si aparece *der*, un nombre, un lugar o un adjetivo, va *nicht*: *das ist nicht Anna*."],
                 "table": {"head": ["Frase", "Se niega con"], "rows": [
                     ["Ich habe ___ Hund.", "keinen"],
                     ["Das ist ___ Katze.", "keine"],
@@ -1134,8 +1141,7 @@ WEEKS.append({
                     ["Er wohnt ___ in Berlin.", "nicht"],
                     ["Das ist ___ der Schlüssel.", "nicht"],
                 ]},
-                "warn": "*Ich habe nicht einen Hund* suena raro: se dice *Ich habe keinen Hund*. Y *kein* también va en acusativo: *keinen* con masculino.",
-                "tip": "Truco: si en la frase afirmativa hay *ein* o nada delante de un sustantivo común (*Zeit, Geschwister*) → *kein*. Si hay *der/die/das*, un nombre propio, un lugar, un verbo solo o un adjetivo → *nicht*.",
+                "warn": "*Ich habe nicht einen Hund* suena raro. Se dice *ich habe keinen Hund*, con la *-en* del masculino.",
                 "q": [
                     q("Completá: *Ich habe ___ Zeit.*", "keine", ["keine", "nicht", "kein"],
                       why="*Zeit* es un sustantivo sin artículo: se niega con *kein-*, y como es femenina, *keine Zeit*."),
@@ -1144,8 +1150,10 @@ WEEKS.append({
                 ],
             },
             {
-                "h": "mich, dich, ihn: los pronombres como objeto",
-                "r": "Los pronombres también tienen acusativo, el «me, te, lo, la» del objeto directo. Cambian *ich → mich*, *du → dich*, *er → ihn*, *wir → uns*, *ihr → euch*; *sie, es* y *Sie* quedan igual. Con **cosas** el pronombre copia el **género alemán** de la palabra: *der Schlüssel → ihn*, *die Jacke → sie*, *das Buch → es*.",
+                "h": "Mich, dich, ihn: me, te, lo",
+                "r": "«Me» es *mich*, «te» es *dich* y «lo» es *ihn*: *ich sehe dich*, te veo. «La» es *sie*, y «nos», *uns*.",
+                "p": ["Van detrás del verbo, al revés que en castellano: «te veo» es *ich sehe **dich***.",
+                 "Con las cosas mirá el artículo alemán, no el nuestro. La llave es *der Schlüssel*, así que «la tengo» es *ich habe **ihn***. *Die Jacke* sería *sie*, y *das Buch*, *es*."],
                 "table": {"head": ["Sujeto", "Objeto (acusativo)", "Castellano"], "rows": [
                     ["ich", "mich", "me"],
                     ["du", "dich", "te"],
@@ -1163,8 +1171,7 @@ WEEKS.append({
                     ["Ich liebe *dich*.", "Te quiero."],
                     ["Brauchst du *mich*?", "¿Me necesitás?"],
                 ],
-                "warn": "El pronombre sigue el género **alemán**, no el castellano: «la llave» es *der Schlüssel*, así que «la tengo» es *Ich habe ihn*, no «sie». Y el pronombre va **después** del verbo, no antes como el «lo» nuestro: *Ich sehe ihn*, nunca «Ich ihn sehe».",
-                "tip": "*ihn* termina en *-n* como *den* y *einen*: otra vez, solo cambia el masculino. Ojo más adelante con *ihm* (con m), que es «le» y llega en la semana 13: *ihn* = lo, *ihm* = le.",
+                "tip": "*Ihn* termina en *-n*, igual que *den* y *einen*. Otra vez, el que cambia es el masculino.",
                 "q": [
                     q("Completá: *Der Kaffee ist gut. Ich trinke ___ gern.*", "ihn", ["ihn", "er", "es"],
                       why="*der Kaffee* es masculino y acá es lo que tomo, el objeto: *ihn*. *er* sería el sujeto."),
@@ -1176,7 +1183,9 @@ WEEKS.append({
             },
             {
                 "h": "¿Dónde va nicht?",
-                "r": "En castellano el «no» va siempre pegado antes del verbo. En alemán *nicht* se mueve: va **después** del objeto con *der/die/das*, de un pronombre y de palabras de tiempo como *heute*; y va **antes** de un lugar, un adjetivo o algo con preposición.",
+                "r": "Nuestro «no» va siempre antes del verbo. *Nicht* va después, y casi al final de la frase: *ich kenne den Mann **nicht***, no conozco al hombre; *ich arbeite heute **nicht***, hoy no trabajo.",
+                "p": ["Hay cosas que se quedan detrás de *nicht*: un lugar, un adjetivo o algo que empieza con una preposición. *Ich wohne **nicht** in Berlin*; *das ist **nicht** gut*.",
+                 "Para armarla, decí la frase que afirma y poné *nicht* al final. Si lo último es una de esas tres cosas, metelo justo antes."],
                 "table": {"head": ["Afirmativa", "Negativa", "nicht va…"], "rows": [
                     ["Ich kenne den Mann.", "Ich kenne den Mann *nicht*.", "después del objeto"],
                     ["Ich kaufe es.", "Ich kaufe es *nicht*.", "después del pronombre"],
@@ -1189,8 +1198,7 @@ WEEKS.append({
                     ["Er kommt heute *nicht*.", "Hoy no viene."],
                     ["Sie wohnt *nicht* in Köln.", "Ella no vive en Colonia."],
                 ],
-                "warn": "«Ich nicht kenne den Mann» calca el castellano y está mal. *Ich kenne nicht den Mann* existe, pero solo para contrastar («no al hombre, sino a la mujer»). Lo normal: *Ich kenne den Mann **nicht***.",
-                "tip": "Truco: armá la oración afirmativa y poné *nicht* al final. Si al final hay un lugar, un adjetivo o algo con preposición, *nicht* se mete justo antes.",
+                "warn": "*Ich nicht kenne* es el orden del castellano. En alemán nada se mete entre *ich* y el verbo.",
                 "q": [
                     q("«No conozco al hombre.»", "Ich kenne den Mann nicht.", ["Ich kenne den Mann nicht.", "Ich nicht kenne den Mann.", "Ich kenne nicht den Mann."],
                       why="Si se niega toda la frase, *nicht* va al final, después del objeto: *Ich kenne den Mann nicht*."),
@@ -1200,7 +1208,8 @@ WEEKS.append({
             },
             {
                 "h": "ja, nein, doch",
-                "r": "A una pregunta **negativa** («¿No venís?», «¿No tenés tiempo?») el «sí» que contradice la negación es **doch**, no *ja*. *nein* confirma lo negativo: «no, no vengo».",
+                "r": "Si te preguntan con un «no», *kommst du nicht?*, y vos sí vas, no alcanza con *ja*. Se dice ***doch***: «sí que voy».",
+                "p": ["*Nein* confirma lo que dijo el otro: no, no voy. En castellano «sí» y «no» ahí se prestan a confusión, y siempre hay que aclarar. El alemán lo resolvió con una palabra."],
                 "table": {"head": ["Pregunta", "Respuesta", "Quiere decir"], "rows": [
                     ["Kommst du?", "Ja. / Nein.", "Sí, vengo. / No, no vengo."],
                     ["Kommst du nicht?", "*Doch!*", "Sí, sí vengo."],
@@ -1211,7 +1220,7 @@ WEEKS.append({
                     ["Bist du nicht müde? – *Doch*, sehr!", "¿No estás cansado? – Sí, ¡mucho!"],
                     ["Das ist nicht teuer. – *Doch*, das ist teuer!", "Eso no es caro. – ¡Sí que es caro!"],
                 ],
-                "warn": "En castellano contestamos «¿No venís? – Sí». Si en alemán decís *Ja* a *Kommst du nicht?*, el otro no sabe si venís o no. Después de *nicht* o *kein*, el «sí» es **doch**.",
+                "warn": "La señal es que la pregunta tenga *nicht* o *kein*. Si no los tiene, el sí es *ja*, como siempre.",
                 "q": [
                     q("*Bist du nicht müde?* – «Sí, estoy muy cansado.»", "Doch, ich bin sehr müde.", ["Doch, ich bin sehr müde.", "Ja, ich bin sehr müde.", "Nein, ich bin sehr müde."],
                       why="A una pregunta con *nicht*, el «sí» que la desmiente es *doch*. *Ja* no alcanza para dar vuelta el «no»."),
@@ -1362,7 +1371,7 @@ WEEKS.append({
         "*im Café* y *auf dem Markt*: por ahora, frases hechas.",
     ],
     "lesson": {
-        "intro": "Los números alemanes tienen una sola trampa grande: dicen la unidad antes que la decena. Con eso y dos fórmulas para pedir, ya podés comprar.",
+        "intro": "Los números alemanes tienen una sola trampa grande: dicen primero la unidad y después la decena. 21 es «uno y veinte». Con eso y dos frases para pedir, ya podés comprar.",
         "parts": [
             {"h": "Los números", "blocks": [0, 1, 2, 7]},
             {"h": "Precios, comida y bebida", "blocks": [3, 4]},
@@ -1371,7 +1380,7 @@ WEEKS.append({
         "blocks": [
             {
                 "h": "Del 0 al 12",
-                "r": "*null* es 0. Del 1 al 12 cada número tiene su palabra; *elf* (11) y *zwölf* (12) hay que memorizarlos.",
+                "r": "Los doce primeros se aprenden de memoria: *eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf*. El cero es *null*.",
                 "table": {"head": ["", "", ""], "rows": [
                     ["1 eins", "2 zwei", "3 drei"],
                     ["4 vier", "5 fünf", "6 sechs"],
@@ -1383,8 +1392,7 @@ WEEKS.append({
                     ["*zwei* oder *drei*", "dos o tres"],
                     ["*eins, zwei, drei*!", "¡uno, dos, tres!"],
                 ],
-                "warn": "*zwei* se dice «tsvai» y *vier*, «fir». Como *zwei* y *drei* se confunden de oído, al teléfono muchos dicen *zwo* para el 2.",
-                "tip": "*sechs*: la *chs* suena «ks» y la s inicial es sonora, como un zumbido de abeja (no como nuestra s; en el sur y en Austria, sorda).",
+                "warn": "*Zwei* se dice «tsvai» y se confunde con *drei*. Por eso por teléfono mucha gente dice *zwo*.",
                 "q": [
                     q("¿Qué número es *zwölf*?", "12", ["12", "11", "20"],
                       why="*zwölf* es 12 y *elf*, 11: son las dos que no siguen ninguna regla. 20 es *zwanzig*."),
@@ -1394,7 +1402,8 @@ WEEKS.append({
             },
             {
                 "h": "Del 13 al 19 y las decenas",
-                "r": "13-19: la unidad + *zehn*. Decenas: la unidad + *-zig*. Irregulares: *sechzehn* y *sechzig* pierden la *s*, *siebzehn* y *siebzig* pierden *-en*, *zwanzig* cambia la base y 30 es *dreißig*, con ß.",
+                "r": "Del 13 al 19, el número y *zehn*: *dreizehn*, trece. Las decenas, el número y *-zig*: *vierzig*, cuarenta.",
+                "p": ["Cuatro se acortan o cambian un poco: *sechzehn* y *sechzig* pierden la *s*, *siebzehn* y *siebzig* pierden *-en*. Y dos decenas tienen forma propia: *zwanzig* (20) y *dreißig* (30)."],
                 "table": {"head": ["Base", "13-19", "Decenas"], "rows": [
                     ["2 zwei", "— (12 es *zwölf*)", "20 zwanzig"],
                     ["3 drei", "13 dreizehn", "30 dreißig"],
@@ -1406,7 +1415,7 @@ WEEKS.append({
                     ["9 neun", "19 neunzehn", "90 neunzig"],
                     ["10 zehn", "—", "100 hundert"],
                 ]},
-                "warn": "*-zehn* (13-19) y *-zig* (decenas) suenan parecido: *vierzehn* es 14 y *vierzig*, 40. Escuchá bien el final.",
+                "warn": "*Vierzehn* es 14 y *vierzig*, 40. Lo único que los separa es el final, así que escuchá hasta el último sonido.",
                 "q": [
                     q("¿Cómo se dice 16?", "sechzehn", ["sechzehn", "siebzehn", "sechzig"],
                       why="16 es *sechzehn*, con *-zehn*, y pierde la *s* de *sechs*. *sechzig*, con *-zig*, es 60; *siebzehn*, 17."),
@@ -1416,7 +1425,8 @@ WEEKS.append({
             },
             {
                 "h": "21-99: la unidad primero",
-                "r": "**Unidad + und + decena**, todo junto en una palabra. *eins* pierde la *s*: *einundzwanzig*.",
+                "r": "Se dice primero la unidad, después «y», después la decena, todo pegado: 21 es *einundzwanzig*, «uno y veinte»; 35 es *fünfunddreißig*, «cinco y treinta».",
+                "p": ["Al anotar un número que te dictan, esperá a escucharlo entero. Lo primero que oís es lo último que se escribe."],
                 "ex": [
                     ["21 *einundzwanzig*", "«uno y veinte»"],
                     ["35 *fünfunddreißig*", "«cinco y treinta»"],
@@ -1483,15 +1493,14 @@ WEEKS.append({
             },
             {
                 "h": "En el café",
-                "r": "*im Café* (en el café) se pide con *Ich hätte gern…* (quisiera) o *Ich nehme…* (me pido). Lo que pedís va en **acusativo**: *einen Kaffee*.",
+                "r": "Para pedir, *ich hätte gern einen Kaffee*, quisiera un café, o *ich nehme einen Kaffee*, me pido un café. Lo que pedís va en acusativo: *einen Kaffee*, *eine Cola*, *ein Bier*.",
                 "ex": [
                     ["Was möchten Sie? – *Ich hätte gern* einen Kaffee.", "¿Qué desea? – Quisiera un café."],
                     ["*Ich nehme* ein Stück Kuchen.", "Me pido una porción de torta."],
                     ["Und zu trinken? – Ein Wasser, bitte.", "¿Y para tomar? – Un agua, por favor."],
                     ["*Zahlen, bitte!*", "¡La cuenta, por favor!"],
                 ],
-                "warn": "*Ich hätte gern* no se traduce palabra por palabra: es una fórmula fija para pedir. Aprendela entera. Y no olvides el acusativo: *einen Tee*, no «ein Tee».",
-                "tip": "*gern* o *gerne*: las dos sirven.",
+                "warn": "*Ich hätte gern* no se traduce palabra por palabra. Aprendela entera, como una sola pieza.",
                 "more": ["*Ich nehme…* está bien aunque *nehmen* sea irregular: con *ich* es regular. El resto de sus formas viene en la semana 6."],
                 "q": [
                     q("Completá: *Ich hätte gern ___ Tee.*", "einen", ["einen", "ein", "eine"],
@@ -1520,7 +1529,9 @@ WEEKS.append({
             },
             {
                 "h": "Cientos, miles y años",
-                "r": "Más de 100 se arma **de mayor a menor**, todo en una palabra: *hundert* (100), *tausend* (1000), y lo que sigue igual que del 1 al 99, con la unidad antes de la decena. Los **años** de 1100 a 1999 se dicen en **centenas**: 1985 = «diecinueve cientos ochenta y cinco»; desde 2000, con *tausend*. Para decir cuándo naciste hay una **fórmula fija**: *Ich bin* + año + *geboren* = «nací en…» (*geboren* = nacido, va al final).",
+                "r": "Los números grandes se arman de mayor a menor y en una sola palabra: *zweihundertfünfzig*, 250. Al final vuelve la regla de siempre, primero la unidad: 365 es *dreihundertfünfundsechzig*.",
+                "p": ["Los años hasta 1999 se dicen contando cientos: 1985 es *neunzehnhundertfünfundachtzig*, «diecinueve cientos cinco y ochenta». Desde el 2000 van con *tausend*: *zweitausendzehn*.",
+                 "Para decir cuándo naciste, *ich bin 1990 geboren*. Aprendela entera, con *geboren* al final."],
                 "table": {"head": ["Número", "Alemán"], "rows": [
                     ["101", "hunderteins"],
                     ["250", "zweihundertfünfzig"],
@@ -1536,8 +1547,7 @@ WEEKS.append({
                     ["Das Haus ist von *neunzehnhundertzwölf*.", "La casa es de 1912."],
                     ["Das kostet *zweihundertvierzig* Euro.", "Sale 240 euros."],
                 ],
-                "warn": "El año no se dice «mil novecientos…»: *tausendneunhundert…* está mal; es *neunzehnhundert…* (diecinueve cientos). Y «en 1990» va **sin preposición** (*Ich bin 1990 geboren*) o con *im Jahr*: *im Jahr 1990*. Nunca «in 1990», que es un calco del inglés.",
-                "tip": "En los números grandes el punto separa los miles (*1.000*) y la coma, los decimales (*2,5*), igual que en Argentina.",
+                "warn": "«En 1990» no lleva nada adelante, o lleva *im Jahr*: *im Jahr 1990*. *In 1990* es del inglés.",
                 "q": [
                     q("¿Cómo se dice el año 1985?", "neunzehnhundertfünfundachtzig", ["neunzehnhundertfünfundachtzig", "tausendneunhundertfünfundachtzig", "neunzehnhundertachtundfünfzig"],
                       why="Los años como éste se dicen por cientos, *neunzehnhundert*, y después 85 al revés: *fünfundachtzig*."),
@@ -1729,7 +1739,7 @@ WEEKS.append({
             },
             {
                 "h": "Los días de la semana",
-                "r": "Todos los días son masculinos (*der*). Para decir **cuándo** pasa algo, «el lunes» se dice *am Montag*. Igual con *das Wochenende*: *am Wochenende*.",
+                "r": "«El lunes», cuando decís cuándo pasa algo, es *am Montag*: *ich arbeite am Montag*, trabajo el lunes. Igual con todos los días y con *am Wochenende*, el fin de semana.",
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["der Montag", "lunes"],
                     ["der Dienstag", "martes"],
@@ -1745,8 +1755,7 @@ WEEKS.append({
                     ["Heute ist Freitag.", "Hoy es viernes."],
                     ["Wir spielen *am* Wochenende Fußball.", "El fin de semana jugamos al fútbol."],
                 ],
-                "warn": "Para decir cuándo, «el lunes» no es *der Montag* sino *am Montag*: *Ich arbeite am Montag*. *der Montag* es el día como cosa: *Der Montag ist lang*.",
-                "tip": "*Mittwoch* = «mitad de la semana»; *Donnerstag* = día del trueno (*Donner*). En el norte, al sábado también le dicen *Sonnabend*.",
+                "warn": "*Der Montag* existe, pero es el día como cosa: *der Montag ist lang*, el lunes es largo.",
                 "q": [
                     q("¿Cómo decís «Trabajo el viernes»?", "Ich arbeite am Freitag.", ["Ich arbeite am Freitag.", "Ich arbeite der Freitag.", "Ich arbeite im Freitag."],
                       why="Los días van con *am*: *am Freitag*. *im* es para los meses y las estaciones."),
@@ -1793,7 +1802,7 @@ WEEKS.append({
             },
             {
                 "h": "La trampa de halb",
-                "r": "*halb* + hora significa **media hora antes** de esa hora: *halb neun* es «media (hacia las) nueve», o sea, las 8:30.",
+                "r": "*Halb neun* no son las nueve y media: son las **ocho** y media. El alemán nombra la hora que viene, «media hora para las nueve».",
                 "table": {"head": ["Hora", "Alemán"], "rows": [
                     ["8:30", "halb neun"],
                     ["9:30", "halb zehn"],
@@ -1804,9 +1813,9 @@ WEEKS.append({
                     ["Es ist *halb neun*.", "Son las ocho y media."],
                     ["Ich esse um *halb eins*.", "Como a las doce y media."],
                 ],
-                "warn": "Es el error más caro para un hispanohablante: si te citan a *halb neun* y llegás a las 9:30, llegaste una hora tarde. *halb neun* = 8:30.",
+                "warn": "Si te citan a *halb neun* y llegás a las nueve y media, llegaste una hora tarde.",
                 "more": ["*Viertel nach acht* = 8:15; *Viertel vor neun* = 8:45. En horarios oficiales (trenes, radio) se dicen los minutos: *acht Uhr dreißig* = 8:30."],
-                "tip": "Pensá «media hora *para* las nueve»: la hora que se nombra es la que **viene**.",
+                "tip": "Cuando escuches *halb*, restá media hora a la hora que nombran.",
                 "q": [
                     q("*halb sieben* es…", "6:30", ["6:30", "7:30", "7:00"],
                       why="*halb sieben* es la mitad del camino hacia las siete: las 6:30, no las 7:30."),
@@ -1851,7 +1860,9 @@ WEEKS.append({
             },
             {
                 "h": "Ordinales, meses y fechas",
-                "r": "El ordinal se arma con el número + **-te** hasta el 19 (*zweite, vierte, zwölfte*) y + **-ste** desde el 20 (*zwanzigste, einunddreißigste*). Irregulares: *erste* (1.º), *dritte* (3.º), *siebte* (7.º), *achte* (8.º). La fecha se dice con el ordinal: *Heute ist der dritte Mai*. Para decir **cuándo**, *am* + ordinal en **-ten**: *am dritten Mai*. Por escrito, el número lleva un punto: *der 3. Mai, am 3. Mai*.",
+                "r": "La fecha se dice con «tercero», «cuarto», y no con «tres», «cuatro»: *heute ist der dritte Mai*, hoy es 3 de mayo. Para decir cuándo pasa algo, *am* y una *-n* al final: *am dritten Mai*.",
+                "p": ["Hasta el 19 se agrega *-te* al número: *vierte*, *zwölfte*. Desde el 20, *-ste*: *zwanzigste*. Cuatro son irregulares: *erste*, *dritte*, *siebte*, *achte*.",
+                 "Al escribir alcanza con un punto detrás del número: *der 3. Mai*. Ese punto se lee *dritte*."],
                 "table": {"head": ["Número", "Fecha (der…)", "Cuándo (am…)"], "rows": [
                     ["1.", "der erste", "am ersten"],
                     ["2.", "der zweite", "am zweiten"],
@@ -1867,7 +1878,6 @@ WEEKS.append({
                     ["Wann hast du Geburtstag? – *Am 3. März* (am dritten März).", "¿Cuándo es tu cumpleaños? – El 3 de marzo."],
                     ["Der Kurs ist *am 1. Oktober* (am ersten Oktober).", "El curso es el 1.º de octubre."],
                 ],
-                "warn": "En castellano la fecha va con el número común («el tres de mayo»); en alemán, con el **ordinal**: *der dritte Mai*, nunca «der drei Mai». El punto de *3.* te avisa: leelo *dritte* o *dritten*. Y en la fecha corta el día va primero, como acá: *3.5.* = 3 de mayo.",
                 "more": ["Los meses son todos masculinos: *Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember*. «En mayo» = *im Mai*. En Austria, enero es *Jänner*.", "*Geburtstag haben* = cumplir años: *Ich habe am 3. Mai Geburtstag*."],
                 "q": [
                     q("¿Cómo se lee *am 3. Mai*?", "am dritten Mai", ["am dritten Mai", "am drei Mai", "am dritte Mai"],

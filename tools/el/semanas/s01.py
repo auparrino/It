@@ -85,7 +85,8 @@ WEEK = {
             },
             {
                 "h": "Las letras nuevas",
-                "r": "Las que no se parecen a ninguna nuestra. Varias te suenan de matemática y física: *π, Δ, Σ, λ, θ, φ, Ω*. Tres tienen un sonido que el castellano **ya tiene**: *δ* es la d suave de «na**d**a», *γ* es la g suave de «la**g**o» y *θ* es la z de Madrid («**z**apato»).",
+                "r": "Estas letras no se parecen a ninguna nuestra, pero varias las viste en matemática: *π* es «p», *λ* es «l», *Σ* es «s», *φ* es «f».",
+                "p": ["Tres suenan de una manera que ya usás sin darte cuenta. *Δ* es la «d» suave de «nada»; *γ*, la «g» suave de «lago»; *θ*, la «z» como la dicen en Madrid."],
                 "table": {"head": ["Letra", "Nombre", "Suena", "Ejemplo"], "rows": [
                     ["Γ γ", "γάμα", "g suave; «y» delante de e, i", "γάλα «gála», leche"],
                     ["Δ δ", "δέλτα", "d suave, la de «nada»", "δέκα «déka», diez"],
@@ -118,7 +119,8 @@ WEEK = {
             },
             {
                 "h": "El acento escrito",
-                "r": "Toda palabra de **dos sílabas o más** lleva una rayita sobre la vocal fuerte: *καλημέρα*, *ευχαριστώ*. Hace lo mismo que nuestra tilde, pero se escribe **siempre**, sin reglas de agudas y graves. Las palabras de una sílaba no lo llevan: *και, το, με, ναι*.",
+                "r": "Toda palabra de dos sílabas o más lleva una rayita sobre la vocal con más fuerza: *καλημέρα*, *ευχαριστώ*. Funciona como nuestra tilde, pero se escribe siempre.",
+                "p": ["Al leer es una ayuda enorme, porque nunca vas a dudar de dónde va la fuerza. Las palabras de una sola sílaba no la llevan: *και*, *ναι*."],
                 "ex": [
                     ["καλημ*έ*ρα", "buen día: «kaliméra»"],
                     ["νερ*ό*", "agua: «neró»"],
@@ -182,7 +184,8 @@ WEEK = {
             },
             {
                 "h": "Hola y chau",
-                "r": "*Γεια* sirve para saludar **y** para despedirse, a cualquier hora. A una persona de confianza se le dice *Γεια σου*; a varias, o a alguien a quien tratás de usted, *Γεια σας*. Los otros saludos dependen de la hora.",
+                "r": "*Γεια* sirve para saludar y para despedirse. A un amigo se le dice *γεια σου*; a varios, o a alguien que tratás de usted, *γεια σας*.",
+                "p": ["Los otros saludos dependen de la hora: *καλημέρα* a la mañana, *καλησπέρα* a la tarde y a la noche, *καληνύχτα* para irse a dormir."],
                 "table": {"head": ["Griego", "Suena", "Cuándo"], "rows": [
                     ["Γεια! / Γεια σου!", "«ya» / «ya su»", "hola o chau, a una persona de confianza"],
                     ["Γεια σας!", "«ya sas»", "hola o chau, a varias personas o de usted"],
@@ -229,13 +232,14 @@ WEEK = {
             },
             {
                 "h": "¿Cómo andás? – Τι κάνεις;",
-                "r": "*Τι κάνεις;* es «¿cómo andás?» (palabra por palabra: «¿qué hacés?»). De usted o a varios: *Τι κάνετε;* Se contesta *Καλά* (bien) y se devuelve la pregunta: *Εσύ;* (¿y vos?) o *Εσείς;* (¿y usted?). El signo de pregunta griego es el **punto y coma**: *;*",
+                "r": "*Τι κάνεις;* es «¿cómo andás?». Palabra por palabra quiere decir «¿qué hacés?», como cuando nosotros saludamos así. Se contesta *καλά*, bien, y se devuelve con *εσύ;*, ¿y vos?",
+                "p": ["De usted, o a varios, es *τι κάνετε;*, y se devuelve con *εσείς;*"],
                 "ex": [
                     ["*Τι κάνεις;* – Καλά, ευχαριστώ. Εσύ;", "¿Cómo andás? – Bien, gracias. ¿Y vos?: «ti kánis»"],
                     ["*Τι κάνετε;* – Πολύ καλά. Εσείς;", "¿Cómo está? – Muy bien. ¿Y usted?: «ti kánete»"],
                     ["*Έτσι κι έτσι.*", "Más o menos.: «étsi ki étsi»"],
                 ],
-                "warn": "El *;* griego no es una pausa: es el signo de pregunta, y va solo al final (no hay «¿»). *Τι κάνεις;* ya es una pregunta completa.",
+                "warn": "El signo de pregunta griego es nuestro punto y coma: *;* Va solo al final.",
                 "tip": "La respuesta para salir del paso: *Καλά, ευχαριστώ. Εσύ;*",
                 "q": [
                     q("¿Qué signo cierra una pregunta en griego?", ";", [";", "?", "¿"],

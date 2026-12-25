@@ -36,7 +36,7 @@
       }
     },
     4: {
-      "El acusativo: solo cambia el masculino": {
+      "Einen Hund: el acusativo": {
         ex: [["*Der* Hund ist hier. → Ich habe *einen* Hund.", "El perro está acá. → Tengo un perro."],
              ["*Die* Katze ist hier. → Ich habe *eine* Katze.", "La gata está acá. → Tengo una gata."],
              ["*Das* Auto ist neu. → Ich brauche *ein* Auto.", "El auto es nuevo. → Necesito un auto."],
@@ -75,7 +75,7 @@
       }
     },
     11: {
-      "haben + participio: el corchete otra vez": {
+      "Ich habe gegessen: contar lo que pasó": {
         ex: [["Ich *habe* am Samstag Fußball *gespielt*.", "El sábado jugué al fútbol."],
              ["Wir *haben* gestern Pizza *gegessen*.", "Ayer comimos pizza."],
              ["Gestern *hat* Anna lange *gearbeitet*.", "Ayer Anna trabajó mucho."],
@@ -88,7 +88,7 @@
       }
     },
     12: {
-      "¿haben o sein?": {
+      "Ich bin gefahren: con sein": {
         ex: [["Ich *bin* nach Rom *gefahren*.", "Fui a Roma."],
              ["Ich *habe* Pizza *gegessen*.", "Comí pizza."],
              ["Er *ist* nach Hause *gegangen*.", "Se fue a casa."],
@@ -103,7 +103,7 @@
       }
     },
     13: {
-      "Los artículos en dativo": {
+      "Dem, der, den: los artículos del que recibe": {
         ex: [["Ich helfe *dem* Mann.", "Ayudo al hombre."],
              ["Ich helfe *der* Frau.", "Ayudo a la mujer."],
              ["Er spielt mit *dem* Kind.", "Juega con el nene."],
@@ -115,7 +115,7 @@
         pq: ["El *-n* es del acusativo masculino. Acá dice *dem Mann*, *dem Kind*, con *-m*.", "*Der Frau* parece el masculino de siempre, pero *Frau* es femenino: el artículo cambió de *die* a *der*."],
         no: "*dem Mann*, *dem Kind*, *einem Freund*: *-m*. *der Frau*, *meiner Schwester*: *-r*. El *den* es del plural."
       },
-      "El plural en dativo: -n": {
+      "Den Kindern: varios que reciben": {
         ex: [["die Kinder → mit *den Kindern*", "los chicos → con los chicos"],
              ["die Freunde → mit *den Freunden*", "los amigos → con los amigos"],
              ["die Eltern → mit *den Eltern*", "los padres → con los padres"],

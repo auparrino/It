@@ -21,7 +21,7 @@ WEEK = {
         "Después de *να*, «no» es *μην*: *να μην πας*. El primer verbo se niega con *δεν*: *δεν θέλω να πάω*.",
     ],
     "lesson": {
-        "intro": "Esta es la semana más griega de todas: aparece *να*, que reemplaza a nuestro infinitivo, y con él la idea de que cada verbo tiene dos temas. Parece mucho, pero las terminaciones son las que ya sabés.",
+        "intro": "Esta es la semana más griega de todas. No existe «ir» ni «comer» sueltos: para decir «quiero ir» se dice «quiero que voy», con una palabrita, *να*. Y con ella el verbo suele cambiar un poco por dentro. Los finales, en cambio, son los que ya sabés.",
         "parts": [
             {"h": "Sin infinitivo: να y los dos temas", "blocks": [0, 1, 2]},
             {"h": "Cómo se forma el tema del aoristo", "blocks": [3, 4, 5]},
@@ -29,8 +29,9 @@ WEEK = {
         ],
         "blocks": [
             {
-                "h": "No hay infinitivo: θέλω να…",
-                "r": "El griego moderno **no tiene infinitivo**. «Quiero ir» se dice «quiero que-vaya»: *θέλω να πάω*. Después de *να* el verbo va **conjugado**; si el que quiere es el mismo que hace, los dos verbos van en la misma persona.",
+                "h": "Θέλω να πάω: quiero ir",
+                "r": "En griego no existe una forma como «ir» o «comer». «Quiero ir» se dice *θέλω να πάω*, palabra por palabra «quiero que voy».",
+                "p": ["El segundo verbo dice quién, igual que el primero: *θέλ**εις** να π**ας***, querés ir; *θέλ**ουμε** να π**άμε***, queremos ir."],
                 "table": {"head": ["Persona", "θέλω να πάω", "Castellano"], "rows": [
                     ["εγώ", "θέλω να πάω", "quiero ir"],
                     ["εσύ", "θέλεις να πας", "querés ir"],
@@ -58,8 +59,10 @@ WEEK = {
                 ],
             },
             {
-                "h": "Los dos temas del verbo",
-                "r": "Acá viene lo más nuevo. Cada verbo griego tiene **dos temas**, dos raíces. El **tema del presente** muestra la acción como algo que dura o se repite: *αγοράζω*. El **tema del aoristo** la muestra entera, de una vez, como un hecho: *αγοράσω*. El castellano hace esa diferencia solo en el pasado («compraba» / «compré»); el griego la hace también después de *να*. Y como lo normal es querer hacer algo **una vez**, después de *να* va casi siempre el tema del aoristo.",
+                "h": "Αγοράζω, αγοράσω: las dos formas de cada verbo",
+                "r": "Cada verbo griego tiene dos formas. *Αγοράζω* es comprar como algo que dura o que se repite. *Αγοράσω* es comprar una vez, y listo. Después de *να* va casi siempre la segunda: *θέλω να αγοράσω ψωμί*, quiero comprar pan.",
+                "p": ["Nosotros hacemos esa diferencia solo en el pasado, con «compraba» y «compré». El griego la hace también cuando querés o tenés que hacer algo.",
+                 "Pensá si es una vez o una costumbre. Una vez, la forma nueva. Con «todos los días» o «siempre», la de antes."],
                 "table": {"head": ["", "Tema del presente", "Tema del aoristo"], "rows": [
                     ["cómo muestra la acción", "dura o se repite", "entera, una vez"],
                     ["comprar", "αγοράζω", "αγοράσω"],
@@ -74,7 +77,6 @@ WEEK = {
                     ["Θέλεις να *γράψεις* το όνομά σου εδώ;", "¿Querés escribir tu nombre acá?"],
                 ],
                 "warn": "*Αγοράσω* no es un tiempo: no es futuro ni pasado. Es la otra cara del mismo verbo, y sola no se usa: va detrás de *να*.",
-                "tip": "Ante la duda, después de *να* poné el tema del aoristo: acertás nueve de cada diez veces. El del presente queda para las costumbres, con *κάθε μέρα, πάντα, συχνά*.",
                 "more": ["Pensá en «compraba» y «compré»: el mismo verbo, visto por dentro o visto entero. *Αγοράζω* y *αγοράσω* son eso mismo, pero sin que importe el tiempo."],
                 "q": [
                     q("¿Cómo muestra la acción el tema del aoristo?", "entera, una vez", ["entera, una vez", "como algo que se repite", "siempre en el pasado"],
@@ -86,8 +88,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "Otro tema, las terminaciones de siempre: -σω",
-                "r": "La buena noticia: el tema del aoristo lleva **las terminaciones del presente** que ya sabés (*-ω, -εις, -ει, -ουμε, -ετε, -ουν*). Lo único nuevo es el tema, que casi siempre se hace con una **σ**. El caso más simple: muchos verbos en *-ζω* y en *-νω* (todos los en *-ώνω*) cambian esa consonante por *σ*. No todos: *μένω* y *παίρνω* van por otro lado, y los ves enseguida.",
+                "h": "Αγοράσω, πληρώσω: la forma con σ",
+                "r": "La forma nueva se hace casi siempre metiendo una *σ*: *αγοράζω*, *αγοράσω*; *πληρώνω*, *πληρώσω* (pagar). Los finales son los mismos de siempre: *-ω, -εις, -ει…*",
+                "p": ["Con estos verbos la *σ* ocupa el lugar de la *ζ* o de la *ν*, y lo demás no se toca, tampoco el acento."],
                 "table": {"head": ["Persona", "αγοράζω", "πληρώνω"], "rows": [
                     ["εγώ", "να αγοράσω", "να πληρώσω"],
                     ["εσύ", "να αγοράσεις", "να πληρώσεις"],
@@ -112,8 +115,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "Cuando la σ se funde: -ψω y -ξω",
-                "r": "Cuando la *σ* se junta con ciertas consonantes, las dos se escriben con una sola letra. Con *φ*, *β*, *π* y con los verbos en *-εύω* da **ψ**: *γράφω → γράψω*, *δουλεύω → δουλέψω*. Con *γ*, *κ*, *χ* da **ξ**: *ανοίγω → ανοίξω*. Y unos pocos verbos en *-ζω* también hacen *ξ*: *παίζω → παίξω*.",
+                "h": "Γράψω, ανοίξω: la σ escondida",
+                "r": "A veces la *σ* se junta con la letra anterior y las dos se escriben con una sola. *Γράφω* da *γράψω* (escribir), y *ανοίγω*, *ανοίξω* (abrir).",
+                "p": ["Decilas en voz alta y se entiende: *ψ* suena «ps» y *ξ*, «ks». Los que tienen *φ*, *β* o *-εύω* hacen *ψ*; los que tienen *γ*, *κ* o *χ*, *ξ*."],
                 "table": {"head": ["Presente", "Tema del aoristo", "Ejemplo"], "rows": [
                     ["γράφω", "γράψω", "Θέλω να γράψω κάτι."],
                     ["δουλεύω", "δουλέψω", "Δεν θέλει να δουλέψει αύριο."],
@@ -166,8 +170,9 @@ WEEK = {
                 ],
             },
             {
-                "h": "Los irregulares: φάω, πιω, δω, πω, έρθω, πάρω",
-                "r": "Los verbos más usados tienen un tema del aoristo que **no se parece** al presente. Son pocos y aparecen todo el tiempo: hay que saberlos de memoria. *Φάω* se conjuga como *πάω* (*φας, φάει, φάμε*); *πιω, δω* y *πω* son cortos y van por su cuenta (*δω, δεις, δει, δούμε, δείτε, δουν*: mirá la tabla); *έρθω* y *πάρω*, con las terminaciones de siempre.",
+                "h": "Φάω, πιω, δω, πω: los irregulares",
+                "r": "Los seis verbos más usados tienen una forma nueva que no se parece a la otra: *τρώω*, *φάω* (comer); *πίνω*, *πιω* (tomar); *βλέπω*, *δω* (ver); *λέω*, *πω* (decir); *έρχομαι*, *έρθω* (venir); *παίρνω*, *πάρω* (agarrar).",
+                "p": ["Aprendelos con *να* adelante, como una sola pieza: *να φάω*, *να πιω*, *να δω*. Así es como los vas a usar."],
                 "table": {"head": ["Presente", "εγώ", "εσύ", "αυτός", "εμείς", "εσείς", "αυτοί"], "rows": [
                     ["τρώω", "φάω", "φας", "φάει", "φάμε", "φάτε", "φάνε"],
                     ["πίνω", "πιω", "πιεις", "πιει", "πιούμε", "πιείτε", "πιουν"],

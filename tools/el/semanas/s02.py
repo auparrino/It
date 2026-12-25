@@ -30,7 +30,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "μπ, ντ, γκ: la b, la d y la g duras",
-                "r": "El griego no tiene letras para la **b** de «barco», la **d** de «dame» ni la **g** de «gato» (acordate: *β* es v, y *δ* y *γ* son las suaves). Las arma con dos letras: *μπ* = b, *ντ* = d, *γκ* = g. Adentro de la palabra suelen sonar con una nasal delante: «mb», «nd», «ng».",
+                "r": "El griego no tiene una letra para la «b» de «barco», la «d» de «dame» ni la «g» de «gato». Las escribe con dos letras: *μπ* es «b», *ντ* es «d», *γκ* es «g». *Μπίρα* se lee «bira».",
+                "p": ["Al principio de la palabra suenan así, limpias. En el medio, muchas veces se oye una «m» o una «n» adelante: «mb», «nd», «ng»."],
                 "table": {"head": ["Se escribe", "Al principio", "Adentro", "Ejemplos"], "rows": [
                     ["μπ", "«b»", "«mb» o «b»", "μπαμπάς «babás», papá · λάμπα «lámba», lámpara"],
                     ["ντ", "«d»", "«nd» o «d»", "ντομάτα «domáta», tomate · πέντε «pénde», cinco"],
@@ -76,7 +77,9 @@ WEEK = {
             },
             {
                 "h": "αυ y ευ: «av / ev» o «af / ef»",
-                "r": "Estos dos pares no suenan «au», «eu»: la *υ* se vuelve una consonante. Suenan **«av», «ev»** delante de una vocal o de una consonante sonora (*β, γ, δ, ζ, λ, μ, ν, ρ*) y **«af», «ef»** delante de una consonante sorda (*κ, π, τ, χ, φ, θ, σ, ξ, ψ*).",
+                "r": "En estos dos pares la *υ* no suena como vocal, suena como «v» o como «f»: *αυτός* se lee «aftós» y *Ευρώπη*, «evrópi».",
+                "p": ["No hace falta una lista, porque la boca elige sola. Apoyá los dedos en la garganta: con *ρ*, *ν* o una vocal vibra, y sale «v»; con *τ*, *κ* o *χ* no vibra, y sale «f».",
+                 "Si tratás de decir «avtós» rápido, vas a terminar diciendo «aftós»."],
                 "table": {"head": ["Se escribe", "Delante de…", "Suena", "Ejemplo"], "rows": [
                     ["αυ", "vocal o consonante sonora", "«av»", "αύριο «ávrio», mañana"],
                     ["αυ", "consonante sorda", "«af»", "αυτός «aftós», él"],
@@ -90,7 +93,6 @@ WEEK = {
                     ["*ευ*χαριστώ", "gracias: «efjaristó»"],
                 ],
                 "warn": "*αυτός* no es «autós» y *Ευρώπη* no es «európi». Leídas a la castellana, no se entienden.",
-                "tip": "No hace falta saber las listas de memoria: la boca elige sola. Probá decir «avtós» rápido: sale «aftós», porque la t es sorda.",
                 "more": ["El acento, si lo llevan, se escribe sobre la segunda letra, la *υ*: *αύριο* «ávrio»."],
                 "q": [
                     q("¿Cómo se lee *αυτή* (ella)?", "«aftí»", ["«aftí»", "«autí»", "«avtí»"],
@@ -103,7 +105,8 @@ WEEK = {
             },
             {
                 "h": "Las cinco «i» y las letras dobles",
-                "r": "El sonido «i» se escribe de cinco maneras: *ι, η, υ, ει, οι*. Para **leer** es fácil: todas suenan igual. Para **escribir**, cada palabra tiene la suya y se aprende de vista. Lo mismo, en chico, con «e» (*ε, αι*) y con «o» (*ο, ω*).",
+                "r": "El sonido «i» se escribe de cinco maneras: *ι, η, υ, ει, οι*. Al leer da lo mismo, porque todas suenan igual. Al escribir, cada palabra tiene la suya, y se aprende viéndola.",
+                "p": ["Es lo que nos pasa con «vaca» y «baca»: el oído no te dice cuál va. Con la «e» hay dos, *ε* y *αι*, y con la «o» también, *ο* y *ω*."],
                 "table": {"head": ["Se escribe", "Suena", "Ejemplo"], "rows": [
                     ["ι", "i", "φίλος «fílos», amigo"],
                     ["η", "i", "φίλη «fíli», amiga"],
@@ -131,7 +134,8 @@ WEEK = {
             },
             {
                 "h": "Los pronombres: εγώ, εσύ, αυτός…",
-                "r": "Son siete esta semana: *εγώ, εσύ, αυτός, αυτή, εμείς, εσείς, αυτοί*. Como en castellano, **casi nunca hacen falta**: el verbo ya dice quién es. Se usan para remarcar o para contrastar: *Εγώ είμαι από την Αργεντινή. Εσύ;*",
+                "r": "«Yo» es *εγώ*, «vos», *εσύ*, «él», *αυτός*, «ella», *αυτή*. En plural, *εμείς* (nosotros), *εσείς* (ustedes) y *αυτοί* (ellos).",
+                "p": ["Casi nunca hacen falta, igual que en castellano, porque el verbo ya dice quién es. Se ponen para comparar: *εγώ είμαι από την Αργεντινή. Εσύ;*"],
                 "table": {"head": ["Griego", "Suena", "Castellano"], "rows": [
                     ["εγώ", "«egó»", "yo"],
                     ["εσύ", "«esí»", "vos"],
@@ -191,7 +195,9 @@ WEEK = {
             },
             {
                 "h": "Negar y preguntar: δεν y el «;»",
-                "r": "Para negar, *δεν* **delante del verbo**: *Δεν είμαι από την Ισπανία*. *όχι* es el «no» suelto, el de la respuesta; *δεν* es el «no» pegado al verbo. La pregunta de sí o no no cambia nada: las mismas palabras, la voz que sube y el *;* al final. Con *πού* (dónde) y *πώς* (cómo), la palabra que pregunta va primero.",
+                "r": "Para decir que no, *δεν* delante del verbo: *δεν είμαι από την Ισπανία*, no soy de España. El «no» que contesta solo es otro, *όχι*.",
+                "p": ["Para preguntar sí o no, las palabras quedan igual y sube la voz. Al escribir se agrega el *;*",
+                 "*Πού* (dónde) y *πώς* (cómo) van al principio: *πού είναι ο Νίκος;*"],
                 "ex": [
                     ["*Δεν* είμαι από την Ισπανία.", "No soy de España.: «den íme»"],
                     ["Όχι, *δεν* είναι εδώ.", "No, no está acá."],
@@ -212,7 +218,9 @@ WEEK = {
             },
             {
                 "h": "Με λένε… — decir tu nombre",
-                "r": "Para el nombre el griego usa una fórmula: *Με λένε Μαρία*, palabra por palabra «me dicen María». Se pregunta *Πώς σε λένε;* (a vos) o *Πώς σας λένε;* (a usted o a varios). De otra persona: *Τον λένε…* (a él) y *Την λένε…* (a ella). Al conocer a alguien: *Χαίρω πολύ*, «mucho gusto».",
+                "r": "Para decir tu nombre, *με λένε Μαρία*. Palabra por palabra es «me dicen María».",
+                "p": ["Cambia solo la palabrita de adelante. *Πώς **σε** λένε;*, ¿cómo te llamás?; ***τον** λένε Νίκο*, él se llama Nikos; ***την** λένε Άννα*, ella se llama Ana. *Λένε* queda siempre igual.",
+                 "Cuando te presentan a alguien, *χαίρω πολύ*, mucho gusto."],
                 "table": {"head": ["Griego", "Suena", "Castellano"], "rows": [
                     ["Πώς σε λένε;", "«pos se léne»", "¿Cómo te llamás?"],
                     ["Πώς σας λένε;", "«pos sas léne»", "¿Cómo se llama usted? ¿Cómo se llaman?"],
@@ -227,7 +235,7 @@ WEEK = {
                     ["*Την λένε* Σοφία.", "Se llama Sofía."],
                     ["*Χαίρω πολύ*, Σοφία!", "¡Mucho gusto, Sofía!"],
                 ],
-                "warn": "*λένε* no cambia nunca: lo que cambia es la palabrita de adelante (*με, σε, τον, την, σας*). No mezcles las dos maneras: ni *είμαι λένε* ni *με λένε είναι*.",
+                "warn": "No mezcles las dos maneras. Es *με λένε Μαρία* o *είμαι η Μαρία*, nunca las dos juntas.",
                 "tip": "*το όνομα* «to ónoma» es «el nombre». En un hotel o en una oficina te lo piden así: *Το όνομα, παρακαλώ;*",
                 "more": ["Los nombres de varón que terminan en *-ς* la pierden después de *με λένε* y *τον λένε*: *Νίκος* → *Με λένε Νίκο*; *Γιώργος* → *Τον λένε Γιώργο*. Los de mujer y los extranjeros (*Μαρτίν*) no cambian. El porqué (el acusativo) llega en la semana 5; por ahora, sacale la *ς*."],
                 "q": [
@@ -241,7 +249,8 @@ WEEK = {
             },
             {
                 "h": "Από πού είσαι; — de dónde sos, y el usted",
-                "r": "*από* es «de» (origen) y *από πού;* es «¿de dónde?». Se contesta *Είμαι από* + el país **con su artículo**: *από την Αργεντινή*, *από το Μεξικό*. Aprendé cada país con el suyo, como una sola pieza. Para tratar de usted se usan las formas de «ustedes»: *εσείς, είστε, σας*.",
+                "r": "«¿De dónde sos?» es *από πού είσαι;* Se contesta con *είμαι από* y el país, que lleva artículo: *είμαι από την Αργεντινή*, como decir «soy de la Argentina».",
+                "p": ["Para tratar de usted se usan las formas de «ustedes»: *από πού είστε;* Sirven igual para una persona sola."],
                 "table": {"head": ["País", "Suena", "Soy de…"], "rows": [
                     ["η Αργεντινή", "«aryendiní»", "Είμαι από την Αργεντινή."],
                     ["η Ουρουγουάη", "«uruguái»", "Είμαι από την Ουρουγουάη."],
@@ -257,7 +266,7 @@ WEEK = {
                     ["Ο κύριος Παπαδόπουλος είναι *από την* Αθήνα.", "El señor Papadópulos es de Atenas."],
                     ["Είμαι *από το* Μπουένος Άιρες.", "Soy de Buenos Aires."],
                 ],
-                "warn": "En castellano decimos «de Argentina», sin artículo; en griego el artículo va siempre: *από την Αργεντινή*, nunca *από Αργεντινή*. Y con los países en *η* se dice *από την*, no *από η*.",
+                "warn": "El artículo del país no se puede sacar, aunque en castellano digamos «de Argentina» a secas.",
                 "tip": "*εσύ* para amigos, chicos y gente de tu edad; *εσείς* para desconocidos mayores, en un negocio o en una oficina. Si dudás, *εσείς*: nadie se ofende. Con *ο κύριος* «kírios» (el señor) y *η κυρία* «kiría» (la señora) va siempre *εσείς*.",
                 "more": [
                     "Delante de algunas consonantes (como la *χ* de *Χιλή*) el *την* pierde la *ν*: *από τη Χιλή*. Si escribís *από την Χιλή*, se entiende igual.",

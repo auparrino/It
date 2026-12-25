@@ -55,7 +55,8 @@ WEEK = {
             },
             {
                 "h": "La terminación avisa",
-                "r": "Casi siempre el final de la palabra te dice el género. **Masculino**: *-ος, -ας, -ης*. **Femenino**: *-α, -η*. **Neutro**: *-ο, -ι, -μα*. Antes de elegir el artículo, mirá cómo termina.",
+                "r": "El final de la palabra casi siempre te dice el género. Si termina en *-ς*, es masculina: *ο δρόμος*. En *-α* o *-η*, femenina: *η πόρτα*. En *-ο* o *-ι*, neutra: *το σπίτι*.",
+                "p": ["Hay un cuarto grupo que engaña: las que terminan en *-μα* parecen femeninas y son neutras, *το πρόβλημα*."],
                 "table": {"head": ["Género", "Termina en", "Ejemplos"], "rows": [
                     ["masculino (ο)", "-ος, -ας, -ης", "ο δρόμος, ο ήλιος · ο άντρας, ο ταμίας · ο χάρτης"],
                     ["femenino (η)", "-α, -η", "η πόρτα, η καρέκλα, η θάλασσα · η φίλη, η Αργεντινή"],
@@ -144,7 +145,9 @@ WEEK = {
             },
             {
                 "h": "El artículo con los nombres propios",
-                "r": "En griego los nombres de persona llevan artículo cuando **hablás de** alguien: *ο Νίκος*, *η Μαρία*. No suena familiar, como «la María» en castellano: es lo correcto. También lo llevan los países, las ciudades y las islas: *η Ελλάδα, η Αθήνα, η Κρήτη*. Va **sin** artículo cuando **llamás** a la persona y después de *με λένε*.",
+                "r": "Cuando hablás de alguien, el nombre lleva artículo: *ο Νίκος*, *η Μαρία*. En castellano «la María» suena familiar; en griego es lo correcto, también en un texto serio.",
+                "p": ["Los países y las ciudades lo llevan igual: *η Ελλάδα*, *η Αθήνα*.",
+                 "Se saca en dos casos: cuando llamás a la persona, *Μαρία!*, y después de *με λένε*."],
                 "ex": [
                     ["*Ο* Νίκος είναι εδώ.", "Nikos está acá."],
                     ["*Η* Μαρία είναι από την Ισπανία.", "María es de España."],
@@ -170,7 +173,8 @@ WEEK = {
             },
             {
                 "h": "αυτός, αυτή, αυτό: este, esta, esto",
-                "r": "Los pronombres *αυτός* y *αυτή* de la semana pasada también son «este» y «esta», y se suma el neutro *αυτό*. Para preguntar por algo que no conocés: *Τι είναι αυτό;* («¿qué es esto?»). Delante de un sustantivo el griego dice **las dos cosas**, el demostrativo y el artículo: *αυτός ο δρόμος*, palabra por palabra «este el camino».",
+                "r": "*Αυτός*, *αυτή* y *αυτό* son también «este», «esta» y «esto». Para preguntar por algo que no conocés, *τι είναι αυτό;*, ¿qué es esto?",
+                "p": ["Con una palabra detrás, el griego deja también el artículo: «este camino» es *αυτός **ο** δρόμος*, como decir «este el camino»."],
                 "table": {"head": ["Género", "Solo", "Con sustantivo"], "rows": [
                     ["masculino", "αυτός «aftós»", "αυτός ο δρόμος, esta calle"],
                     ["femenino", "αυτή «aftí»", "αυτή η πόρτα, esta puerta"],
@@ -196,7 +200,8 @@ WEEK = {
             },
             {
                 "h": "El adjetivo: -ος, -η, -ο",
-                "r": "El adjetivo copia el género del sustantivo. El modelo más común tiene tres terminaciones, las mismas que ya conocés: *-ος* (masculino), *-η* (femenino), *-ο* (neutro). En el diccionario, y en las palabras de la semana, aparece en masculino.",
+                "r": "El adjetivo cambia con la palabra y tiene tres finales, uno para cada género: *μεγάλος δρόμος*, *μεγάλη πόρτα*, *μεγάλο σπίτι*.",
+                "p": ["Mirá el género griego, no el nuestro: «la casa es grande» es *το σπίτι είναι μεγάλο*, en neutro."],
                 "table": {"head": ["Masculino", "Femenino", "Neutro", "Castellano"], "rows": [
                     ["μεγάλος «megálos»", "μεγάλη «megáli»", "μεγάλο «megálo»", "grande"],
                     ["μικρός «mikrós»", "μικρή «mikrí»", "μικρό «mikró»", "chico, pequeño"],
@@ -210,7 +215,7 @@ WEEK = {
                     ["Η θάλασσα είναι *ωραία*.", "El mar es lindo."],
                     ["Ο καφές είναι *καλός*.", "El café es bueno."],
                 ],
-                "warn": "Dos trampas. Una: el femenino normal termina en *-η*, no en *-α*: *μικρή, καλή, μεγάλη*. Dos: el adjetivo sigue el género **griego**: «la casa es grande» es *Το σπίτι είναι μεγάλο*, en neutro.",
+                "warn": "El femenino común termina en *-η*, no en *-α*: *μικρή*, *καλή*. El impulso del castellano es ponerle una «a».",
                 "tip": "*ωραίος* hace el femenino en *-α*, *ωραία*, porque antes de la terminación hay una vocal. Les pasa a todos los adjetivos así; por ahora alcanza con este.",
                 "more": [
                     "El acento no se mueve: *μικρός, μικρή, μικρό*; *μεγάλος, μεγάλη, μεγάλο*.",

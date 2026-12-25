@@ -27,7 +27,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "El prefijo se va al final",
-                "r": "Los **verbos separables** tienen un prefijo (*auf-, an-, ein-, mit-, fern-, ab-*…) que en presente **se separa y va al final de la oración**. El resto del verbo se conjuga normal y va en la posición 2. Es el mismo corchete que con los modales.",
+                "r": "Muchos verbos tienen adelante un pedacito que se despega: *aufstehen* (levantarse), *einkaufen* (hacer las compras). Al usarlos, ese pedacito se va al final de la frase: *ich stehe früh **auf***, me levanto temprano.",
+                "p": ["El resto del verbo se comporta como cualquier otro y va segundo. Queda el mismo corchete de la semana pasada.",
+                 "Vas a tener que esperar hasta el final para saber de qué verbo se trata: *ich rufe dich morgen **an***, mañana te llamo."],
                 "table": {"head": ["Infinitivo", "Ejemplo", "Castellano"], "rows": [
                     ["aufstehen", "Ich stehe um sieben Uhr auf.", "Me levanto a las siete."],
                     ["einkaufen", "Wir kaufen am Samstag ein.", "Hacemos las compras el sábado."],
@@ -40,7 +42,7 @@ WEEK = {
                     ["Am Montag *kaufe* ich *ein*.", "El lunes hago las compras."],
                     ["Wann *rufst* du Anna *an*?", "¿Cuándo llamás a Anna?"],
                 ],
-                "warn": "«Ich aufstehe» no existe. En una oración simple en presente el prefijo no queda pegado: *Ich stehe auf*. Y va realmente al **final**, después de todo lo demás: *Ich stehe am Montag um sechs Uhr auf*.",
+                "warn": "*Ich aufstehe* no existe. Pegado lo vas a ver solo en el diccionario y cuando va con otro verbo.",
                 "tip": "En el diccionario y en el infinitivo se ven juntos: *aufstehen*. El acento cae siempre en el prefijo: *AUFstehen, EINkaufen*.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich stehe um sieben Uhr auf.", ["Ich stehe um sieben Uhr auf.", "Ich aufstehe um sieben Uhr.", "Ich stehe auf um sieben Uhr."],
@@ -75,7 +77,8 @@ WEEK = {
             },
             {
                 "h": "Con modal, todo junto al final",
-                "r": "Si hay un modal, el modal va en la posición 2 y el separable va **entero, en infinitivo, al final**: *Ich muss früh aufstehen*. Ojo también con los prefijos que **no** se separan: *be-, ver-, er-, ge-, emp-, ent-, zer-* quedan siempre pegados.",
+                "r": "Si hay otro verbo adelante, como *müssen* o *können*, el pedacito no se despega: va todo junto al final. *Ich stehe früh auf*, pero *ich muss früh **aufstehen***.",
+                "p": ["Hay otros comienzos que no se despegan nunca: *be-*, *ver-*, *er-*, *ge-*. *Besuchen* (visitar) hace *ich besuche Paul*, sin separar nada."],
                 "ex": [
                     ["Ich *muss* morgen früh *aufstehen*.", "Mañana tengo que levantarme temprano."],
                     ["*Kannst* du heute *einkaufen*?", "¿Podés hacer las compras hoy?"],
@@ -83,8 +86,7 @@ WEEK = {
                     ["Ich *besuche* Paul. (no se separa)", "Visito a Paul."],
                     ["Ich *verstehe* das nicht. (no se separa)", "No entiendo eso."],
                 ],
-                "warn": "«Ich muss früh auf stehen» o «Ich muss früh stehe auf» están mal: con modal, el infinitivo va entero y en una palabra: *aufstehen*.",
-                "tip": "Pista: si el prefijo también existe como palabra suelta (*auf, an, mit, ab, ein* ~ *in*), casi siempre se separa. *be-* y *ver-* no son palabras solas: no se separan.",
+                "tip": "Si el pedacito existe solo, como *auf*, *an* o *mit*, se separa. *Be* y *ver* solos no quieren decir nada, y se quedan.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich will heute einkaufen.", ["Ich will heute einkaufen.", "Ich will heute kaufen ein.", "Ich will einkaufen heute."],
                       why="Con un modal, el separable no se separa: va entero y al final de todo. *kaufen ein* nunca aparece así."),
@@ -117,7 +119,9 @@ WEEK = {
             },
             {
                 "h": "Minutos y «kurz vor»",
-                "r": "Para los minutos: *fünf nach acht* (8:05), *zehn vor neun* (8:50). Entre las y veinte y las menos veinte se cuenta desde la media: *fünf vor halb neun* (8:25), *fünf nach halb neun* (8:35). *kurz vor / kurz nach* = un poquito antes o después.",
+                "r": "*Nach* es «y» y *vor* es «menos»: *fünf nach acht*, las ocho y cinco; *zehn vor neun*, las nueve menos diez.",
+                "p": ["Cerca de la media, el alemán cuenta desde la media: *fünf vor halb neun* es cinco antes de las ocho y media, 8:25. Alcanza con que lo entiendas; vos podés decir *acht Uhr fünfundzwanzig*.",
+                 "*Kurz vor* y *kurz nach* son «un poquito antes» y «un poquito después»."],
                 "table": {"head": ["Hora", "Alemán"], "rows": [
                     ["8:05", "fünf nach acht"],
                     ["8:10", "zehn nach acht"],
@@ -132,7 +136,6 @@ WEEK = {
                     ["Der Zug kommt um *zehn vor* vier.", "El tren llega a las cuatro menos diez."],
                     ["Es ist *fünf vor halb* drei.", "Son las dos y veinticinco."],
                 ],
-                "warn": "*fünf vor halb neun* parece un trabalenguas: pensá «cinco antes de la media hacia las nueve» = 8:25. Si te mareás, *zwanzig nach acht* y *fünfundzwanzig nach acht* también se entienden.",
                 "tip": "Para preguntar la hora: *Wie spät ist es?* Para preguntar a qué hora: *Um wie viel Uhr…?* o *Wann…?*",
                 "q": [
                     q("*zehn vor sieben* es…", "6:50", ["6:50", "7:10", "7:50"],
@@ -182,7 +185,9 @@ WEEK = {
             },
             {
                 "h": "Más verbos que cambian la vocal",
-                "r": "Ya viste *essen, sprechen, nehmen, lesen, fahren, schlafen*. Estos verbos muy comunes hacen lo mismo: cambian la vocal **solo con *du* y *er/sie/es***. *e → i*: *geben* (dar), *helfen* (ayudar), *treffen* (encontrarse con), *vergessen* (olvidar). *e → ie*: *sehen* (ver). *a → ä*: *laufen* (correr, caminar: *äu*), *tragen* (llevar puesto, cargar), *waschen* (lavar).",
+                "r": "Hay más verbos que cambian la vocal con *du* y con *er*, igual que *essen* y *fahren*. La *e* pasa a *i* o a *ie*: *er gibt* (da), *er hilft* (ayuda), *er sieht* (ve). La *a* pasa a *ä*: *er trägt* (lleva).",
+                "p": ["Con las demás personas no pasa nada: *ich gebe*, *wir geben*, *ihr gebt*.",
+                 "Los que más vas a usar son *geben* (dar), *helfen* (ayudar), *treffen* (encontrarse con), *vergessen* (olvidar), *sehen* (ver), *laufen* (correr), *tragen* (llevar) y *waschen* (lavar)."],
                 "table": {"head": ["Infinitivo", "du", "er, sie, es", "pero: ihr"], "rows": [
                     ["geben", "gibst", "gibt", "gebt"],
                     ["helfen", "hilfst", "hilft", "helft"],
@@ -201,7 +206,6 @@ WEEK = {
                     ["Du *vergisst* immer den Schlüssel.", "Siempre te olvidás la llave."],
                     ["Anna *trägt* eine Brille.", "Anna usa anteojos."],
                 ],
-                "warn": "El cambio no pasa con *ihr* ni con *wir*: *ihr gebt, ihr lauft*, nunca «ihr gibt» ni «ihr läuft». Y fijate en la doble consonante: *treffen → trifft* (con ff), *vergessen → vergisst* (con ss: *du vergisst* y *er vergisst* son iguales).",
                 "tip": "En el diccionario estos verbos aparecen con la forma de *er*: *geben (gibt)*, *laufen (läuft)*. Aprendelos de a pares.",
                 "q": [
                     q("Completá: *Er ___ mir das Buch.* (geben)", "gibt", ["gibt", "gebt", "gibst"],

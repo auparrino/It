@@ -54,7 +54,8 @@ WEEK = {
             },
             {
                 "h": "Las seis personas",
-                "r": "El plural: **-ουμε** (nosotros), **-ετε** (ustedes, o usted) y **-ουν** (ellos, ellas). El acento **no se mueve**: queda siempre en la misma sílaba que en el «yo». Todos los verbos de esta semana van así: *μένω, δουλεύω, μαθαίνω, καταλαβαίνω, ξέρω, θέλω, κάνω, διαβάζω, γράφω* y también *έχω*.",
+                "r": "Para varios, los finales son *-ουμε* (nosotros), *-ετε* (ustedes) y *-ουν* (ellos): *μένουμε, μένετε, μένουν*. Todos los verbos de esta semana se arman igual.",
+                "p": ["La fuerza no se mueve: queda en la misma sílaba que en *μένω*."],
                 "table": {"head": ["Persona", "μένω", "δουλεύω (trabajar)", "Suena"], "rows": [
                     ["εγώ", "μένω", "δουλεύω", "«dulévo»"],
                     ["εσύ", "μένεις", "δουλεύεις", "«dulévis»"],
@@ -82,7 +83,8 @@ WEEK = {
             },
             {
                 "h": "Sin pronombre, salvo para remarcar",
-                "r": "Como en castellano, la terminación ya dice quién: *Διαβάζω* = «leo», sin *εγώ*. El pronombre se agrega para **remarcar o contrastar**: *Εγώ μένω εδώ, εσύ πού μένεις;* Los verbos nuevos: *μαθαίνω* (aprendo), *καταλαβαίνω* (entiendo), *ξέρω* (sé), *θέλω* (quiero), *κάνω* (hago), *διαβάζω* (leo; también «estudio») y *γράφω* (escribo).",
+                "r": "El final ya dice quién, así que *διαβάζω* solo es «leo». *Εγώ* se agrega para comparar: *εγώ μένω εδώ, εσύ πού μένεις;*",
+                "p": ["Con lo que ya sabés podés usar siete verbos más: *μαθαίνω* (aprendo), *καταλαβαίνω* (entiendo), *ξέρω* (sé), *θέλω* (quiero), *κάνω* (hago), *διαβάζω* (leo) y *γράφω* (escribo)."],
                 "ex": [
                     ["*Διαβάζω* ένα βιβλίο.", "Leo un libro: «diavázo»"],
                     ["*Θέλουμε* νερό.", "Queremos agua: «thélume»"],
@@ -147,7 +149,7 @@ WEEK = {
             },
             {
                 "h": "Preguntar",
-                "r": "La pregunta de **sí o no** es la misma oración con entonación de pregunta y el signo «;»: *Έχεις δουλειά.* → *Έχεις δουλειά;* Para pedir un dato, la palabra de pregunta va **primero** y el verbo enseguida: *Πού μένεις;*, *Τι θέλεις;*, *Πώς σε λένε;*",
+                "r": "Para preguntar sí o no, la frase queda igual y sube la voz: *έχεις δουλειά;*, ¿tenés trabajo? Si querés un dato, la palabra que pregunta va primero y enseguida el verbo: *πού μένεις;*, ¿dónde vivís?",
                 "table": {"head": ["Pregunta", "Suena", "Quiere decir"], "rows": [
                     ["Πού μένεις;", "«pu ménis»", "¿Dónde vivís?"],
                     ["Πού δουλεύετε;", "«pu dulévete»", "¿Dónde trabaja (usted)? / ¿Dónde trabajan?"],
@@ -175,7 +177,8 @@ WEEK = {
             },
             {
                 "h": "En Atenas: στην, στο, στον",
-                "r": "«En» + un lugar se dice con una palabrita que cambia según el **género** del lugar: **στην** con los femeninos (*η Αθήνα* → *στην Αθήνα*), **στο** con los neutros (*το Μπουένος Άιρες* → *στο Μπουένος Άιρες*) y **στον** con los masculinos (*ο Πειραιάς* → *στον Πειραιά*). Esta semana se aprende como **fórmula**, con *μένω* y *δουλεύω*; el porqué llega en la semana 6.",
+                "r": "«En Atenas» es *στην Αθήνα*. Esa palabrita cambia con el género del lugar: ***στην*** con los femeninos, ***στο*** con los neutros, ***στον*** con los masculinos.",
+                "p": ["Se ve en el final. *Η Αθήνα* lleva *στην*; *το Μπουένος Άιρες*, *στο*; *ο Πειραιάς*, *στον*. Por ahora usala así, como una pieza. De dónde sale lo ves en la semana 6."],
                 "table": {"head": ["El lugar", "«en…»", "Suena"], "rows": [
                     ["η Αθήνα", "στην Αθήνα", "«stin athína»"],
                     ["η Ελλάδα", "στην Ελλάδα", "«stin eláda»"],
@@ -190,7 +193,7 @@ WEEK = {
                     ["Ο Κώστας μένει *στον* Πειραιά.", "Kostas vive en El Pireo."],
                     ["Η Σοφία δουλεύει *στην* Ελλάδα.", "Sofía trabaja en Grecia."],
                 ],
-                "warn": "Las ciudades y los países llevan artículo en griego (*η Αθήνα, η Ελλάδα*), y ese artículo queda adentro de la fórmula: «Μένω σε Αθήνα» no se dice. *Μένω Αθήνα*, sin nada, se oye mucho en la calle; vos escribí *στην Αθήνα*. Fijate también que *ο Πειραιάς* pierde la *ς*: *στον Πειραιά*.",
+                "warn": "*Ο Πειραιάς* pierde la *ς* cuando decís dónde: *στον Πειραιά*. A todos los masculinos les pasa.",
                 "tip": "Mirá el artículo del lugar y copiá su final: *η* → *στην*, *το* → *στο*, *ο* → *στον*.",
                 "more": [
                     "Con algunos femeninos vas a ver *στη* sin la *ν*: *στη Θεσσαλονίκη*, *στη Χιλή*, *στη Μαδρίτη*. La *ν* se mantiene delante de vocal y de *κ, π, τ* (*στην Αθήνα, στην Κρήτη*); la regla completa está en la semana 6.",
@@ -207,7 +210,8 @@ WEEK = {
             },
             {
                 "h": "Los idiomas: ελληνικά, ισπανικά, αγγλικά",
-                "r": "Los idiomas son neutros y van en **plural**: *τα ελληνικά* (el griego), *τα ισπανικά* (el español), *τα αγγλικά* (el inglés). Se escriben con **minúscula**. Detrás de *μαθαίνω, ξέρω, καταλαβαίνω* van sin artículo: *Μαθαίνω ελληνικά*. Para graduar: *λίγο* (un poco), *πολύ* (mucho), *καλά* (bien).",
+                "r": "Los idiomas van en plural y con minúscula: *ελληνικά* (griego), *ισπανικά* (español), *αγγλικά* (inglés). *Μαθαίνω ελληνικά*, aprendo griego.",
+                "p": ["Para decir cuánto sabés: *λίγο* (un poco), *καλά* (bien), *πολύ καλά* (muy bien)."],
                 "ex": [
                     ["Μαθαίνω *ελληνικά*.", "Aprendo griego: «mathéno eliniká»"],
                     ["Ξέρεις *αγγλικά*;", "¿Sabés inglés?: «xéris angliká»"],
@@ -215,7 +219,7 @@ WEEK = {
                     ["Η Μαρία ξέρει ισπανικά *πολύ καλά*.", "María sabe español muy bien."],
                     ["Δεν ξέρω ελληνικά, αλλά μαθαίνω *τώρα*.", "No sé griego, pero estoy aprendiendo ahora."],
                 ],
-                "warn": "El castellano dice «el griego», en singular; el griego dice *τα ελληνικά*, en plural, y **sin mayúscula**. *η Ελλάδα* es el país; *ελληνικά*, el idioma.",
+                "warn": "El país y el idioma se parecen: *η Ελλάδα* es Grecia y *τα ελληνικά*, el griego.",
                 "tip": "En *αγγλικά*, el par *γγ* suena «ng», como en *Αγγλία* (Inglaterra): «angliká». Y los tres idiomas llevan el acento en la última: «eliniká, ispaniká, angliká».",
                 "more": ["«Un poco de griego» se dice de dos maneras: *Ξέρω λίγο ελληνικά* o *Ξέρω λίγα ελληνικά* (con *λίγα*, que concuerda con el plural). Las dos se usan."],
                 "q": [

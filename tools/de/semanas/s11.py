@@ -26,8 +26,10 @@ WEEK = {
         ],
         "blocks": [
             {
-                "h": "haben + participio: el corchete otra vez",
-                "r": "El Perfekt tiene dos piezas: ***haben*** conjugado en la **posición 2** y el **participio** (*Partizip II*) **al final**. Es el mismo corchete que con los modales: *Ich **habe** gestern Pizza **gegessen***.",
+                "h": "Ich habe gegessen: contar lo que pasó",
+                "r": "El pasado se arma con dos piezas, como «he comido». *Haben* va segundo y la otra se va al final: *ich **habe** gestern Pizza **gegessen***, ayer comí pizza.",
+                "p": ["Se usa para todo lo que pasó, también ayer o hace años. Traducilo con nuestro pasado común: *ich habe gearbeitet* es «trabajé».",
+                 "Es el mismo corchete de *ich kann heute kommen*. En el medio queda todo lo demás."],
                 "table": {"head": ["Posición 1", "Posición 2 (haben)", "Medio", "Final (participio)"], "rows": [
                     ["Ich", "habe", "gestern Pizza", "gegessen."],
                     ["Gestern", "hat", "Anna lange", "gearbeitet."],
@@ -39,8 +41,6 @@ WEEK = {
                     ["Wir *haben* gestern Pizza *gegessen*.", "Ayer comimos pizza."],
                     ["*Hast* du schon *gefrühstückt*?", "¿Ya desayunaste?"],
                 ],
-                "warn": "En castellano el participio va pegado al auxiliar: «he comido». En alemán se va al final: *Ich habe gestern Abend mit Paul eine Pizza gegessen*, no «Ich habe gegessen gestern…».",
-                "tip": "Al hablar, los alemanes cuentan el pasado casi siempre en Perfekt (en el sur y en Austria, prácticamente solo así). Traducilo como nuestro pretérito simple: *Ich habe gearbeitet* = trabajé.",
                 "q": [
                     q("¿Qué oración es correcta?", "Ich habe gestern Tee getrunken.", ["Ich habe gestern Tee getrunken.", "Ich habe getrunken gestern Tee.", "Ich gestern habe Tee getrunken."],
                       why="*habe* va segundo y el participio cierra la oración; en el medio entra todo lo demás."),
@@ -50,7 +50,8 @@ WEEK = {
             },
             {
                 "h": "Participio regular: ge- … -t",
-                "r": "Los verbos regulares forman el participio con ***ge-*** + raíz + ***-t***. Si la raíz termina en *-t* o *-d*, se agrega la e de apoyo: ***-et*** (*gearbeitet*), igual que en *er arbeitet*.",
+                "r": "Al verbo se le pone *ge-* adelante y *-t* atrás: *machen*, ***ge**mach**t***; *kochen*, ***ge**koch**t*** (cocinado).",
+                "p": ["Si antes del final ya hay una *t* o una *d*, se agrega una *e* para poder decirlo: *arbeiten*, *gearbeitet*."],
                 "table": {"head": ["Infinitivo", "Raíz", "Participio"], "rows": [
                     ["machen", "mach-", "gemacht"],
                     ["spielen", "spiel-", "gespielt"],
@@ -65,7 +66,6 @@ WEEK = {
                     ["Er *hat* zwei Stunden *gewartet*.", "Esperó dos horas."],
                     ["*Habt* ihr die Küche *geputzt*?", "¿Limpiaron la cocina?"],
                 ],
-                "warn": "«gemachen» o «gespielen» no existen: los regulares terminan siempre en *-t*. Y *haben* también tiene participio regular: *Ich habe keine Zeit gehabt*.",
                 "tip": "Con este molde salen solos los de todos los días: *sagen → gesagt*, *fragen → gefragt*, *tanzen → getanzt*.",
                 "q": [
                     q("Participio de *kaufen*:", "gekauft", ["gekauft", "verkauft", "kaufte"],
@@ -76,7 +76,8 @@ WEEK = {
             },
             {
                 "h": "Participio irregular: ge- … -en",
-                "r": "Los verbos irregulares (o «fuertes») hacen el participio con ***ge-*** + raíz + ***-en***, y muchas veces **cambian la vocal**. Hay que aprenderlos, pero vienen en familias.",
+                "r": "Otros verbos terminan en *-en* en vez de *-t*, y a menudo cambian la vocal: *trinken*, *getrunken*; *schreiben*, *geschrieben*; *sehen*, *gesehen*.",
+                "p": ["Nada en el verbo te avisa cuál es, pero son los más usados y se fijan rápido. Aprendé los dos juntos, como una pareja: *finden, gefunden*."],
                 "table": {"head": ["Familia", "Infinitivo", "Participio"], "rows": [
                     ["misma vocal", "essen, lesen, sehen, schlafen, waschen", "gegessen, gelesen, gesehen, geschlafen, gewaschen"],
                     ["i → u", "trinken, finden, singen", "getrunken, gefunden, gesungen"],
@@ -102,7 +103,7 @@ WEEK = {
             },
             {
                 "h": "Los mixtos y los que más vas a usar",
-                "r": "Unos pocos verbos son **mixtos**: cambian la vocal como los irregulares, pero terminan en *-t* como los regulares. Son pocos y muy frecuentes.",
+                "r": "Unos pocos cambian la vocal y terminan en *-t*: *bringen*, *gebracht* (traído); *denken*, *gedacht* (pensado); *wissen*, *gewusst* (sabido).",
                 "table": {"head": ["Infinitivo", "Participio", "Castellano"], "rows": [
                     ["bringen", "gebracht", "traer, llevar"],
                     ["denken", "gedacht", "pensar"],
@@ -152,7 +153,8 @@ WEEK = {
             },
             {
                 "h": "Sin ge-: be-, ver-, er- y -ieren",
-                "r": "Dos grupos **no llevan *ge-***: los verbos con prefijo inseparable (*be-, ver-, er-, ent-, emp-, ge-, zer-*) y los verbos terminados en ***-ieren***. Los *-ieren* de origen extranjero (*telefonieren, studieren*: acento en *-IE-*) son todos regulares: terminan en *-t*. Ojo: *verlieren* (→ *verloren*) y *frieren* (→ *gefroren*) solo se parecen: son irregulares.",
+                "r": "Algunos verbos no llevan *ge-*. Los que empiezan con *be-, ver-, er-*, los que no se separan: *besuchen*, *besucht* (visitado). Y los que terminan en *-ieren*: *telefonieren*, *telefoniert*.",
+                "p": ["El oído ayuda. *Ge-* va cuando la fuerza cae en la primera sílaba: *MA-chen*, *gemacht*. En *be-SU-chen* o *te-le-fo-NIE-ren* cae más adelante, y no va."],
                 "table": {"head": ["Infinitivo", "Participio", "Castellano"], "rows": [
                     ["besuchen", "besucht", "visitar"],
                     ["bezahlen", "bezahlt", "pagar"],
@@ -168,7 +170,7 @@ WEEK = {
                     ["Ich *habe* das nicht *verstanden*.", "No entendí eso."],
                     ["Sie *hat* eine Stunde mit Lisa *telefoniert*.", "Habló una hora por teléfono con Lisa."],
                 ],
-                "warn": "«gebesucht» y «getelefoniert» no existen. Pista del oído: si el acento **no** cae en la primera sílaba (*be-SU-chen, te-le-fo-NIE-ren*), no hay *ge-*.",
+                "warn": "*Verlieren* (perder) termina en *-ieren* de casualidad: es irregular, *verloren*.",
                 "q": [
                     q("Participio de *besuchen*:", "besucht", ["besucht", "gesucht", "besuchen"],
                       why="Con *be-* no se suma *ge-*: *besucht*. *gesucht* es de *suchen*, buscar."),
@@ -197,7 +199,8 @@ WEEK = {
             },
             {
                 "h": "zuerst, dann, danach: contar en orden",
-                "r": "*zuerst* (primero), *dann* (después, luego), *danach* (después de eso) y *später* (más tarde) son **adverbios**: cuando van adelante **ocupan la posición 1**, así que el verbo va enseguida y el sujeto, detrás. No son como *und* o *aber*, que no cuentan.",
+                "r": "Para ordenar lo que contás: *zuerst* (primero), *dann* (después), *danach* (después de eso). Si empezás la frase con una de ellas, enseguida va el verbo: ***dann** habe ich gekocht*, después cociné.",
+                "p": ["Ocupan el primer lugar, igual que *heute* o *am Montag*. *Und*, en cambio, no ocupa nada: *und dann habe ich gekocht*."],
                 "table": {"head": ["Pos. 1", "Pos. 2", "Resto"], "rows": [
                     ["Zuerst", "habe", "ich gefrühstückt."],
                     ["Dann", "habe", "ich die Wohnung aufgeräumt."],
@@ -208,8 +211,7 @@ WEEK = {
                     ["Zuerst *habe* ich eingekauft, dann *habe* ich gekocht.", "Primero hice las compras, después cociné."],
                     ["Ich habe gegessen und *dann* ferngesehen.", "Comí y después miré tele."],
                 ],
-                "warn": "En castellano decimos «después yo cociné»; en alemán «Dann ich habe gekocht» está mal. Después de *dann/danach/zuerst* va el **verbo**: *Dann habe ich gekocht*. Ojo: *und dann* también: *…, und dann habe ich gekocht* (*und* no cuenta, *dann* sí).",
-                "tip": "*dann* (después) no es *denn* (porque), que vas a ver más adelante.",
+                "warn": "*Dann ich habe* es el orden del castellano, «después yo cociné».",
                 "q": [
                     q("¿Cuál es correcta?", "Danach habe ich ferngesehen.", ["Danach habe ich ferngesehen.", "Danach ich habe ferngesehen.", "Danach ich ferngesehen habe."],
                       why="*Danach* ocupa el primer lugar: segundo va *habe*, después *ich*, y el participio al final."),

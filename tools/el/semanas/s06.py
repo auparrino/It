@@ -31,7 +31,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "σε + artículo: στον, στην, στο",
-                "r": "La preposición *σε* (en, a) no va suelta delante del artículo: se pega a él y forman **una sola palabra**. Como toda preposición, pide **acusativo**, el caso de la semana 5: *σε + τον = στον*, *σε + την = στην*, *σε + το = στο*.",
+                "r": "«En» y «a» se dicen con una sola palabra, *σε*, que se pega al artículo: *σε* y *τον* dan *στον*; *σε* y *την*, *στην*; *σε* y *το*, *στο*. Es lo que hacemos nosotros con «al».",
+                "p": ["Detrás va la forma que ya conocés de los pedidos: el masculino pierde la *ς*. *Ο σταθμός*, *στον σταθμό*, en la estación."],
                 "table": {"head": ["Género", "Cómo se arma", "Ejemplo", "En castellano"], "rows": [
                     ["masculino", "σε + τον → στον", "στον σταθμό", "en la estación, a la estación"],
                     ["femenino", "σε + την → στην", "στην τράπεζα", "en el banco, al banco"],
@@ -43,7 +44,6 @@ WEEK = {
                     ["Το πλοίο είναι *στο* λιμάνι.", "El barco está en el puerto."],
                     ["Τρώμε *στην* ταβέρνα.", "Comemos en la taberna."],
                 ],
-                "warn": "Después de *στον* el sustantivo va en acusativo, sin la *ς*: *στον σταθμό*, no «στον σταθμός». Y nunca separado: «σε τον σταθμό» no se dice.",
                 "tip": "Ya lo usabas como fórmula desde la semana 4: *Μένω στην Αθήνα*. Ahora sabés de dónde sale: *σε + την Αθήνα*.",
                 "more": ["El masculino *στον* lleva siempre la *ν*. El femenino la pierde delante de algunas consonantes: *στη θάλασσα*, *στη δουλειά*, *στη Θεσσαλονίκη*. Se mantiene delante de vocal y de *κ, π, τ, ξ, ψ*: *στην Αθήνα, στην πλατεία, στην τράπεζα*. Si escribís siempre *στην*, se entiende igual."],
                 "q": [
@@ -57,7 +57,8 @@ WEEK = {
             },
             {
                 "h": "«En» y «a»: la misma palabra",
-                "r": "El castellano distingue «estoy **en** el hotel» de «voy **al** hotel». El griego no: las dos son *στο ξενοδοχείο*. El que manda es el verbo: con *είμαι, μένω, δουλεύω* es «en»; con *πάω* (voy) es «a». Con *ένας, μία, ένα* no hay contracción: *σε ένα ξενοδοχείο*.",
+                "r": "Nosotros separamos «estoy **en** el hotel» de «voy **al** hotel». El griego dice las dos igual, *στο ξενοδοχείο*. Si estás o si vas, lo dice el verbo: *είμαι στο ξενοδοχείο*, *πάω στο ξενοδοχείο*.",
+                "p": ["Con «un» y «una» no se pega: *σε ένα ξενοδοχείο*."],
                 "ex": [
                     ["*Είμαι στο* αεροδρόμιο.", "Estoy en el aeropuerto."],
                     ["*Πάω στο* αεροδρόμιο.", "Voy al aeropuerto."],
@@ -194,7 +195,8 @@ WEEK = {
             },
             {
                 "h": "Al lado de, enfrente de, cerca de, lejos de",
-                "r": "Para ubicar una cosa respecto de otra, el adverbio se une con una preposición: *δίπλα* (al lado) y *κοντά* van con **σε**; *απέναντι* (enfrente) y *μακριά*, con **από**. Después, el acusativo.",
+                "r": "Nosotros ponemos «de» en todas. El griego usa dos palabras: lo que está cerca va con *σε*, *κοντά **στο** λιμάνι*, *δίπλα **στην** τράπεζα*; lo que está separado, con *από*, *μακριά **από** το λιμάνι*, *απέναντι **από** την τράπεζα*.",
+                "p": ["*Από* es el mismo «de» de *είμαι από την Αργεντινή*: marca distancia."],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["δίπλα σε", "al lado de", "δίπλα στην τράπεζα"],
                     ["κοντά σε", "cerca de", "κοντά στο λιμάνι"],
@@ -208,7 +210,6 @@ WEEK = {
                     ["Το χωριό είναι *μακριά από τη* θάλασσα.", "El pueblo está lejos del mar."],
                 ],
                 "warn": "En castellano todo va con «de»: al lado **de**, cerca **de**. En griego «cerca de» y «al lado de» van con *σε*: *κοντά στο λιμάνι*, no «κοντά από το λιμάνι».",
-                "tip": "Truco: lo que está **pegado o cerca** va con *σε* (*δίπλα, κοντά*); lo que está **separado** va con *από* (*απέναντι, μακριά*). Es el *από* de *Είμαι από την Αργεντινή*.",
                 "more": [
                     "Dos de los cuatro aceptan las dos preposiciones: también se dice *δίπλα από την τράπεζα* y *απέναντι στον σταθμό*. *κοντά* va solo con *σε* y *μακριά*, solo con *από*. Usá las de la tabla y reconocé las otras.",
                     "*από εδώ* es «de acá»: *Είναι μακριά από εδώ;*, «¿queda lejos de acá?».",
@@ -222,14 +223,15 @@ WEEK = {
             },
             {
                 "h": "υπάρχει: hay",
-                "r": "*υπάρχει* es «hay» (palabra por palabra, «existe»). Sirve para preguntar si algo existe en un lugar: *Υπάρχει φαρμακείο εδώ κοντά;* Se niega con *δεν*: *Δεν υπάρχει*. Lo que hay es el sujeto: va en **nominativo**, con *ένας, μία, ένα* o sin nada.",
+                "r": "*Υπάρχει* es «hay»: *υπάρχει φαρμακείο εδώ κοντά;*, ¿hay una farmacia por acá? Para decir que no, *δεν υπάρχει*.",
+                "p": ["Palabra por palabra es «existe». Lo que hay es lo que existe, el que hace la acción, y por eso no cambia: *υπάρχει ένας σταθμός*."],
                 "ex": [
                     ["*Υπάρχει* φαρμακείο εδώ κοντά;", "¿Hay una farmacia acá cerca?"],
                     ["Ναι, *υπάρχει* ένα στην πλατεία.", "Sí, hay una en la plaza."],
                     ["*Δεν υπάρχει* τράπεζα στο χωριό.", "No hay banco en el pueblo."],
                     ["*Υπάρχει* ένας σταθμός κοντά στο λιμάνι.", "Hay una estación cerca del puerto."],
                 ],
-                "warn": "En castellano lo que «hay» es objeto; en griego es **sujeto**: *Υπάρχει ένας σταθμός*, no «Υπάρχει έναν σταθμό». Y no lo armes con *είναι*: para preguntar si existe algo, *Υπάρχει…;*",
+                "warn": "Es fácil decir *έναν σταθμό*, como con *θέλω*. Acá va *ένας*.",
                 "tip": "Suena «ipárji»: empieza con *υ* (i) y lleva *χ* (j). Cuando son varias cosas se usa *υπάρχουν*: lo vas a ver con el plural.",
                 "more": ["En la calle vas a oír también *έχει* por «hay»: *Έχει φαρμακείο εδώ;* Por ahora, usá *υπάρχει*."],
                 "q": [
@@ -243,7 +245,8 @@ WEEK = {
             },
             {
                 "h": "Preguntar el camino y entender la respuesta",
-                "r": "Para parar a alguien en la calle: *Συγγνώμη…* y la pregunta. Con dos te arreglás: *Πού είναι…;* (¿dónde queda…?), con el lugar en **nominativo**, y *Πώς πάω…;* (¿cómo voy…?), con *σε*. La respuesta viene con *πάτε* (o *πας*, si te tutean) y los adverbios.",
+                "r": "Pará a alguien con *συγγνώμη* y preguntá *πού είναι ο σταθμός;*, ¿dónde está la estación?, o *πώς πάω στον σταθμό;*, ¿cómo voy a la estación?",
+                "p": ["Te van a contestar con *πάτε*, vaya, y una dirección: *πάτε ευθεία*, siga derecho; *πάτε δεξιά*, vaya a la derecha."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Συγγνώμη, πού είναι ο σταθμός;", "Disculpe, ¿dónde queda la estación?"],
                     ["Πώς πάω στο λιμάνι;", "¿Cómo voy al puerto?"],
@@ -258,7 +261,7 @@ WEEK = {
                     ["*Πάτε ευθεία*. Το ξενοδοχείο είναι αριστερά.", "Vaya derecho. El hotel está a la izquierda."],
                     ["Ευχαριστώ πολύ! – *Παρακαλώ!*", "¡Muchas gracias! – ¡De nada!"],
                 ],
-                "warn": "En *Πού είναι ο σταθμός;* la estación es el sujeto: nominativo, *ο σταθμός*. En *Πώς πάω στον σταθμό;* va con *σε*: acusativo. No los cruces.",
+                "warn": "Mirá la estación en las dos preguntas. Con *είναι* es *ο σταθμός*; con *πάω* es *στον σταθμό*.",
                 "tip": "*πού* (¿dónde?) y *πώς* (¿cómo?) llevan acento escrito cuando preguntan, aunque tengan una sola sílaba. Y la pregunta termina en *;*",
                 "q": [
                     q("¿Cómo preguntás dónde queda el hotel?", "Πού είναι το ξενοδοχείο;", ["Πού είναι το ξενοδοχείο;", "Πώς είναι το ξενοδοχείο;", "Πού πάει το ξενοδοχείο;"],

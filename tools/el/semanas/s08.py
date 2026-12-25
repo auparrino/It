@@ -31,7 +31,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "El posesivo va después",
-                "r": "En griego el posesivo es una palabrita **sin acento** que va **después** del sustantivo, y el sustantivo **no pierde el artículo**: *ο πατέρας μου* es, palabra por palabra, «el padre mío». No cambia con el género ni con el número de lo que tenés: *ο φίλος μου, η φίλη μου, το σπίτι μου*.",
+                "r": "«Mi» va detrás de la palabra, y el artículo se queda: *ο πατέρας μου*, mi padre. Es como decir «el padre mío».",
+                "p": ["*Μου* no cambia nunca, ni por género ni por cantidad: *η φίλη μου*, *το σπίτι μου*. «Tu» es *σου* y «nuestro», *μας*."],
                 "table": {"head": ["De quién", "Posesivo", "Ejemplo", "En castellano"], "rows": [
                     ["εγώ", "μου", "ο πατέρας μου", "mi padre"],
                     ["εσύ", "σου", "η μητέρα σου", "tu madre"],
@@ -61,14 +62,15 @@ WEEK = {
             },
             {
                 "h": "«Su»: του, της o τους",
-                "r": "El castellano dice «su casa» para todo. El griego te obliga a decir **de quién**: *το σπίτι του* (de él), *το σπίτι της* (de ella), *το σπίτι τους* (de ellos o de ellas). Manda el **dueño**, no la cosa: aunque *σπίτι* sea neutro, si la casa es de María va *της*. De usted o de ustedes: *σας*.",
+                "r": "Nuestro «su» puede ser de él, de ella o de ellos. El griego lo aclara: *το σπίτι **του***, la casa de él; *το σπίτι **της***, la de ella; *το σπίτι **τους***, la de ellos.",
+                "p": ["Mirá al dueño, no a la cosa. La madre de Nikos es *η μητέρα του*, porque Nikos es varón, aunque *μητέρα* sea femenina.",
+                 "De usted, *σας*."],
                 "ex": [
                     ["Ο Νίκος και η μητέρα *του*.", "Nikos y su madre (la de él)."],
                     ["Η Μαρία και ο πατέρας *της*.", "María y su padre (el de ella)."],
                     ["Ο Νίκος και η Μαρία μένουν εδώ. Αυτό είναι το σπίτι *τους*.", "Nikos y María viven acá. Esta es su casa (la de ellos)."],
                     ["Το κλειδί *σας*, κυρία Παπαδοπούλου.", "Su llave, señora Papadopulu."],
                 ],
-                "warn": "«La madre de él» no es «η μητέρα της» porque *μητέρα* sea femenino. Mirá al dueño: Nikos es varón, entonces *η μητέρα του*.",
                 "tip": "Para elegir, hacete la pregunta en castellano: ¿de él, de ella o de ellos? *του*, *της*, *τους*.",
                 "more": ["*τους* vale igual para «de ellos» y «de ellas»: no hay una forma femenina aparte.", "Un dueño neutro lleva *του*, como el masculino: *το παιδί και η μητέρα του* (el chico y su madre)."],
                 "q": [
@@ -82,7 +84,8 @@ WEEK = {
             },
             {
                 "h": "El segundo acento: η οικογένειά μου",
-                "r": "Los posesivos no tienen acento propio: se apoyan en la palabra de adelante. Si esa palabra lleva el acento en la **antepenúltima** sílaba (*οικογένεια, όνομα, αυτοκίνητο*), al sumarle el posesivo gana un **segundo acento** en la última: *η οικογένειά μου*, *το όνομά μου*, *το αυτοκίνητό μας*. Se escribe y se pronuncia.",
+                "r": "*Μου* se dice pegada a la palabra de adelante, y a veces la palabra queda muy larga. Entonces aparece un segundo acento al final: *το όνομα*, pero *το όνομ**ά** μου*.",
+                "p": ["Pasa cuando la fuerza cae en la tercera sílaba contando desde atrás: *ό-νο-μα*, *οι-κο-γέ-νει-α*. Si cae más cerca del final, como en *πατέρας*, no se agrega nada."],
                 "table": {"head": ["Sola", "Con posesivo", "En castellano"], "rows": [
                     ["η οικογένεια", "η οικογένειά μου", "mi familia"],
                     ["το όνομα", "το όνομά σου", "tu nombre"],
@@ -97,8 +100,6 @@ WEEK = {
                     ["Πού είναι το αυτοκίνητ*ό* σας;", "¿Dónde está el auto de ustedes?"],
                     ["Ο πατέρας μου δουλεύει εδώ.", "Mi padre trabaja acá (acento en la penúltima: nada cambia)."],
                 ],
-                "warn": "Solo pasa con las palabras acentuadas en la antepenúltima. *ο πατέρας μου*, *η μητέρα μου*, *ο αδελφός μου* quedan como están: no les agregues nada.",
-                "tip": "Contá tres sílabas desde el final. Si el acento está ahí, como en *όνομα* o en *αυτοκίνητο*, poné otro en la última: así no quedan tres sílabas seguidas sin fuerza.",
                 "q": [
                     q("¿Cuál está bien escrita?", "το όνομά μου", ["το όνομά μου", "το όνομα μου", "το ονομά μου"],
                       why="*όνομα* tiene la fuerza en la antepenúltima: con *μου* gana otro acento y conserva el suyo."),
@@ -110,7 +111,8 @@ WEEK = {
             },
             {
                 "h": "Los artículos del plural: οι y τα",
-                "r": "En plural hay solo **dos** artículos: *οι* para el masculino **y** el femenino, y *τα* para el neutro. *οι* suena «i», igual que el femenino singular *η*: lo que te avisa que es plural es la terminación de la palabra. Los demostrativos también tienen plural: *αυτοί* (ellos, estos), *αυτές* (ellas, estas), *αυτά* (neutro).",
+                "r": "«Los» y «las» son una sola palabra, *οι*: *οι φίλοι* (los amigos), *οι φίλες* (las amigas). Los neutros llevan *τα*: *τα παιδιά* (los chicos).",
+                "p": ["*Οι* suena «i», igual que *η*. Por eso, para saber si son varios, hay que escuchar el final de la palabra."],
                 "table": {"head": ["Género", "Singular", "Plural"], "rows": [
                     ["masculino", "ο φίλος", "οι φίλοι"],
                     ["femenino", "η φίλη", "οι φίλες"],
@@ -163,7 +165,8 @@ WEEK = {
             },
             {
                 "h": "El plural de los femeninos y de los neutros",
-                "r": "Los femeninos, terminen en *-α* o en *-η*, hacen el plural en *-ες*: *η γάτα → οι γάτες*, *η αδελφή → οι αδελφές*. Los neutros en *-ο* pasan a *-α* (*το βιβλίο → τα βιβλία*), los en *-ι* a *-ια* (*το σπίτι → τα σπίτια*) y los en *-μα* a *-ματα* (*το όνομα → τα ονόματα*).",
+                "r": "Los femeninos hacen el plural en *-ες*: *η γάτα*, *οι γάτες*. Los neutros en *-ο* pasan a *-α*, *το βιβλίο*, *τα βιβλία*, y los que terminan en *-ι* agregan una *α*, *το σπίτι*, *τα σπίτια*.",
+                "p": ["Los que terminan en *-μα* se alargan un poco: *το όνομα*, *τα ονόματα*."],
                 "table": {"head": ["Singular", "Plural", "En castellano"], "rows": [
                     ["η γάτα", "οι γάτες", "las gatas, los gatos"],
                     ["η μητέρα", "οι μητέρες", "las madres"],
@@ -198,7 +201,8 @@ WEEK = {
             },
             {
                 "h": "El adjetivo y el verbo en plural",
-                "r": "El adjetivo acompaña al sustantivo también en plural, con las mismas terminaciones: *-οι* (masculino), *-ες* (femenino), *-α* (neutro). El verbo va en plural: *είναι* sirve igual para «es» y para «son»; los demás terminan en *-ουν* (*μένουν*) o en *-άνε* (*μιλάνε*).",
+                "r": "El adjetivo también va en plural, con los finales de la palabra: *οι μεγάλ**οι** δρόμ**οι***, *οι μεγάλ**ες** πόρτ**ες***, *τα μεγάλ**α** σπίτι**α***.",
+                "p": ["*Είναι* sirve para «es» y para «son», así que ahí no hay nada que cambiar."],
                 "table": {"head": ["Género", "Singular", "Plural"], "rows": [
                     ["masculino", "ο ψηλός αδελφός", "οι ψηλοί αδελφοί"],
                     ["femenino", "η ψηλή αδελφή", "οι ψηλές αδελφές"],
@@ -210,7 +214,6 @@ WEEK = {
                     ["Τα παιδιά της είναι μικρ*ά*.", "Sus hijos (los de ella) son chicos."],
                     ["Οι γονείς μου είναι νέ*οι*.", "Mis padres son jóvenes."],
                 ],
-                "warn": "«Joven» y «grande» no cambian con el género en castellano; en griego todo adjetivo en *-ος* cambia: *νέος, νέα, νέο* y, en plural, *νέοι, νέες, νέα*. Fijate que el femenino de *νέος* y de *ωραίος* termina en *-α*, no en *-η*.",
                 "tip": "Para la edad de las personas, *μεγάλος* es «mayor» y *μικρός*, «menor»: *ο μεγάλος αδελφός μου* es mi hermano mayor; *η μικρή αδελφή μου*, mi hermana menor.",
                 "q": [
                     q("Completá: *Οι αδελφές μου είναι ___.*", "ψηλές", ["ψηλές", "ψηλοί", "ψηλή"],

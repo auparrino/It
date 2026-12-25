@@ -58,7 +58,7 @@
       }
     },
     5: {
-      "El masculino cambia: ο καφές → τον καφέ": {
+      "Θέλω τον καφέ: lo que querés cambia": {
         ex: [["*Ο καφές* είναι καλός.", "El café es bueno."],
              ["Θέλω *τον καφέ*.", "Quiero el café."],
              ["*Ο χυμός* είναι εδώ.", "El jugo está acá."],
@@ -136,7 +136,7 @@
       }
     },
     11: {
-      "No hay infinitivo: θέλω να…": {
+      "Θέλω να πάω: quiero ir": {
         ex: [["Θέλω *να πάω* στο νησί.", "Quiero ir a la isla."],
              ["Θέλεις *να πας* στο νησί;", "¿Querés ir a la isla?"],
              ["Η Άννα θέλει *να πάει*.", "Anna quiere ir."],
@@ -162,7 +162,7 @@
       }
     },
     13: {
-      "El aumento έ-": {
+      "Έγραψα: la έ que se agrega": {
         ex: [["γράφω → *έγραψα*", "escribo → escribí"],
              ["παίζω → *έπαιξα*", "juego → jugué"],
              ["κάνω → *έκανα*", "hago → hice"],
