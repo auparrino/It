@@ -99,7 +99,7 @@
       }
     },
     20: {
-      "La doble negación": {
+      "Não vi ninguém: negar dos veces": {
         ex: [["*Não* vi *ninguém* na praia.", "No vi a nadie en la playa."],
              ["*Ninguém* sabe.", "Nadie sabe."],
              ["*Não* comi *nada*.", "No comí nada."],
@@ -112,7 +112,7 @@
       }
     },
     21: {
-      "tenho feito = vengo haciendo": {
+      "Tenho dormido mal: vengo durmiendo mal": {
         ex: [["*Tenho dormido* mal.", "Vengo durmiendo mal."],
              ["*Tem chovido* muito no Rio.", "Viene lloviendo mucho en Río."],
              ["Ultimamente *temos comido* em casa.", "Últimamente venimos comiendo en casa."],
@@ -125,7 +125,7 @@
       }
     },
     23: {
-      "Raíz del «eu» + vocal cambiada": {
+      "Faço, faça; falo, fale": {
         ex: [["faço → que eu *faça*", "hago → que yo haga"],
              ["tenho → que você *tenha*", "tengo → que vos tengas"],
              ["posso → que ele *possa*", "puedo → que él pueda"],
@@ -136,7 +136,7 @@
         pq: ["*Fazer* tiene *z* y *faça* tiene *ç*. La *ç* está en *faço*.", "De *fiz* saldría algo con *i*. *Faça* repite lo de *faço*."],
         no: "*fazer* no tiene la *ç*; *faço* sí. Por eso se parte del *eu*: *faço → faça*, *posso → possa* (no «poda», como saldría de *poder*)."
       },
-      "achar que: indicativo": {
+      "Acho que ele vem, não acho que venha": {
         ex: [["*Acho que* ela *está* em casa.", "Creo que está en casa."],
              ["*Acho que* *vai* chover.", "Creo que va a llover."],
              ["*Acredito que* vocês *vão* gostar.", "Creo que les va a gustar."],
@@ -149,7 +149,7 @@
       }
     },
     24: {
-      "embora: siempre subjuntivo": {
+      "Embora esteja chovendo: aunque": {
         ex: [["*Embora* *esteja* chovendo, vamos ao jogo.", "Aunque está lloviendo, vamos al partido."],
              ["*Embora* ele *seja* paulista, torce pelo Flamengo.", "Aunque es paulista, es hincha de Flamengo."],
              ["*Embora* *tenha* pouco tempo, ela sempre ajuda.", "Aunque tiene poco tiempo, siempre ayuda."],
