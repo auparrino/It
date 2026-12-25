@@ -825,7 +825,9 @@ def merge_extra_blocks(lessons: dict, folder=None) -> dict:
 
 # The lesson is read on a phone: short rule, then the table or the examples.
 # Longer explanations go in "more", folded under «Más detalle».
-LIMITS = {"intro": 35, "r": 30, "warn": 30, "tip": 30, "more": 70}
+# Until 5.0 the limit was 30 words, and to fit in it the theory was written as a
+# telegram.  Whole sentences now: the rule, and «p», the paragraphs that explain it.
+LIMITS = {"intro": 60, "r": 50, "warn": 50, "tip": 50, "more": 80, "p": 65}
 
 
 def _words(s: str) -> int:
@@ -843,7 +845,7 @@ def check_lesson(week: int, lesson: dict) -> list:
     blocks = lesson.get("blocks") or []
     if len(blocks) < 3:
         bad.append("settimana %s: solo %d blocchi" % (week, len(blocks)))
-    known = {"h", "r", "table", "ex", "warn", "tip", "more", "q", "qq"}
+    known = {"h", "r", "p", "table", "ex", "warn", "tip", "more", "q", "qq"}
     for i, b in enumerate(blocks, 1):
         extra = set(b) - known
         # «q»: checks written by hand, 3 options with the answer among them
@@ -860,6 +862,12 @@ def check_lesson(week: int, lesson: dict) -> list:
             if b.get(k) and _words(b[k]) > LIMITS[k]:
                 bad.append("settimana %s blocco %d: %s di %d parole (max %d)"
                            % (week, i, k, _words(b[k]), LIMITS[k]))
+        for par in b.get("p") or []:
+            if _words(par) > LIMITS["p"]:
+                bad.append("settimana %s blocco %d: paragrafo di «p» di %d parole (max %d)"
+                           % (week, i, _words(par), LIMITS["p"]))
+        if len(b.get("p") or []) > 3:
+            bad.append("settimana %s blocco %d: più di 3 paragrafi in «p»" % (week, i))
         for par in b.get("more") or []:
             if _words(par) > LIMITS["more"]:
                 bad.append("settimana %s blocco %d: paragrafo di «more» di %d parole (max %d)"

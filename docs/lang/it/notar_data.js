@@ -23,7 +23,7 @@
 
   root.NOTAR_DATA = {
     2: {
-      "El esquema básico": {
+      "El plural: cambia la última vocal": {
         ex: [["il libr*o* → i libr*i*", "el libro → los libros"],
              ["la cas*a* → le cas*e*", "la casa → las casas"],
              ["il fior*e* → i fior*i*", "la flor → las flores"],
@@ -36,7 +36,7 @@
       }
     },
     3: {
-      "lo: para los comienzos difíciles": {
+      "Lo studente: cuando il no alcanza": {
         ex: [["*lo* studente", "el estudiante"],
              ["*lo* zaino", "la mochila"],
              ["*lo* psicologo", "el psicólogo"],
@@ -49,7 +49,7 @@
       }
     },
     9: {
-      "Presente + da: lo que sigue pasando": {
+      "Studio da due anni: desde hace": {
         ex: [["*Abito* a Bologna *da* tre anni.", "Vivo en Bolonia hace tres años."],
              ["*Studio* italiano *da* due mesi.", "Estudio italiano hace dos meses."],
              ["Ti *aspetto da* un'ora!", "¡Te espero hace una hora!"],
@@ -62,7 +62,7 @@
       }
     },
     10: {
-      "Dónde se coloca el pronombre": {
+      "Ti chiamo, chiamarti: dónde va": {
         ex: [["*Ti* chiamo domani.", "Te llamo mañana."],
              ["Voglio chiamar*ti*.", "Quiero llamarte."],
              ["Non *lo* conosco.", "No lo conozco."],
@@ -75,7 +75,7 @@
       }
     },
     11: {
-      "Cuál auxiliar": {
+      "Ho o sono: cuál va": {
         ex: [["*Sono andata* al mare.", "Fui al mar."],
              ["*Ho mangiato* una pizza.", "Comí una pizza."],
              ["*Sono uscito* alle otto.", "Salí a las ocho."],
@@ -88,7 +88,7 @@
         pq: ["*Andare* y *mangiare* terminan los dos en *-are*, y uno dice *sono andata* y el otro *ho mangiato*. La terminación no decide.", "Es al revés. *Una pizza* y *il pane* son objetos directos, y van con *ho*. *Sono andata* no tiene ninguno."],
         no: "*andare* y *mangiare* son los dos en *-are* y llevan auxiliares distintos. Decide el sentido: moverse o cambiar de estado, *essere*; hacerle algo a algo (*il pane*, *una pizza*), *avere*."
       },
-      "Con essere, el participio concuerda": {
+      "Marco è andato, Anna è andata": {
         ex: [["Marco è partit*o*.", "Marco se fue."],
              ["Anna è partit*a*.", "Anna se fue."],
              ["Siamo arrivat*i* tardi.", "Llegamos tarde."],
