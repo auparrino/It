@@ -65,7 +65,7 @@
     { lang: "formule_data.js" }, { core: "formule.js" },
     { lang: "lab_data.js" }, { core: "lab.js" },
     { lang: "letture_settimana.js" }, { lang: "tramo_data.js" }, { lang: "letture_data.js" }, { lang: "idee_data.js" }, { lang: "puntate_data.js" }, { lang: "puntate2_data.js" }, { lang: "debate_data.js" }, { lang: "reale_data.js" }, { core: "letture.js" }, { core: "puntate.js" }, { core: "debate.js" }, { core: "reale.js" }, { lang: "expediente_data.js" }, { core: "expediente.js" }, { lang: "enigmas_data.js" }, { core: "enigmas.js" }, { lang: "antes_data.js" }, { shared: "hilos_data.js" }, { shared: "hilos_titulos.js" }, { core: "hilo.js" }, { core: "escuchar.js" },
-    { lang: "notar_data.js" }, { core: "lezione.js" },
+    { lang: "notar_data.js" }, { lang: "razones_data.js" }, { core: "lezione.js" },
     { lang: "mapas_data.js" }, { core: "mapas.js" },
     { lang: "diagnosi.js" }, { core: "corrector.js" }, { lang: "scrivi.js" },
     { core: "banca.js" }, { lang: "freq_data.js" }, { core: "frequenza.js" },

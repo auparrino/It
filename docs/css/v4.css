@@ -546,3 +546,5 @@ html[data-lang="it"] .text.lee::after { background: var(--cenefa) repeat-x 0 0 /
 .v2 h3 { margin: 0 0 6px; } .v2 p { margin: 0 0 4px; } .v2 s { color: var(--gri); }
 html[data-theme="dark"] .pliego .sello { filter: brightness(.86); }
 @media (min-width: 760px) { .portada .franja { height: 220px; } }
+.notice-pq { margin: 14px 0 6px; padding: 14px 16px; border-radius: 16px; background: color-mix(in srgb, var(--prim) 8%, transparent); } .notice-pq p { margin: 0 0 8px; line-height: 1.5; } .notice-pq p:last-child { margin: 0; }
+.call.razon { background: color-mix(in srgb, var(--prim) 7%, transparent); border-left-color: var(--prim); } .call.razon b:first-child { color: var(--prim); }

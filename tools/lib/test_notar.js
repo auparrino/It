@@ -48,9 +48,12 @@ pack.ALL.forEach(function (code) {
       var longest = Math.max.apply(null, (x.options || []).filter(function (o) { return o !== x.answer; }).map(function (o) { return o.length; }));
       ok(!x.answer || x.answer.length <= longest * 1.25, where + ": la respuesta no se delata por larga (" + (x.answer || "").length + " frente a " + longest + ")");
       ok(!!x.no && (String(x.no).match(/\*/g) || []).length % 2 === 0, where + ": la diferencia, con los *…* cerrados");
+      // why each wrong one is not: shown there, when you miss (never «no era esa» and nothing else)
+      ok(Array.isArray(x.pq) && x.pq.length === 2 && x.pq.every(function (t) { return t.length > 40 && (t.match(/\*/g) || []).length % 2 === 0; }), where + ": el porqué de cada opción mala (pq)");
       if (!hits.length) return;
       var b = hits[0], i = w.lesson.blocks.indexOf(b);
       var nt = L.notice(b, +wk);
+      ok(!!nt && nt.options.every(function (o) { return o === nt.answer || !!nt.pq[o]; }), where + ": cada opción mala llega con su porqué");
       ok(!!nt && nt.options.indexOf(nt.answer) >= 0 && nt.options.length === 3, where + ": Lezione.notice lo arma");
       // the lesson: notice instead of «Mirá», right before the rule
       var st = L.steps(w.lesson, seeded(7 + +wk), +wk, null, null);

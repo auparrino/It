@@ -286,7 +286,8 @@ class Supertonic:
         self.n = self.n + 1 if text == self.last else 0
         self.last = text
         from cifras import en_palabras
-        x, _ = Supertonic.model.synthesize(en_palabras(text, self.lang), voice_style=self.st, total_steps=8, speed=self.PACE[self.n % 4], lang=self.lang)
+        text = en_palabras(text, self.lang).translate(str.maketrans("„“”‚‘", '"""\'\''))
+        x, _ = Supertonic.model.synthesize(text, voice_style=self.st, total_steps=8, speed=self.PACE[self.n % 4], lang=self.lang)
         return np.asarray(x, dtype=np.float64).squeeze(), 44100
 
 

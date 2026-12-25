@@ -2709,6 +2709,14 @@
 
   var sayIndex = {};
 
+  /* «¿Por qué?» (5.0): the reason behind the rule, written by hand
+     (lang/<código>/razones_data.js: { "10|Directo o indirecto": "…" }); what
+     only adds facts is «Más detalle». */
+  function razonHtml(b, week) {
+    var t = b && b.h ? (window.RAZONES_DATA || {})[week + "|" + b.h] : "";
+    return t ? '<div class="call razon"><b>¿Por qué?</b><p>' + mk(t) + "</p></div>" : "";
+  }
+
   /* part: undefined = el bloque entero (teoría completa); "a" = título,
      regla y tabla; "b" = ejemplos, trampa, atajo y detalle (lección jugada). */
   function renderBlock(b, i, part) {
@@ -2758,8 +2766,9 @@
       "<p>" + mk(b.warn) + "</p></div>";
     if (b.tip) html += '<div class="call tip"><b>El atajo</b>' +
       "<p>" + mk(b.tip) + "</p></div>";
+    html += razonHtml(b, les && les.w ? les.w.week : view.week);
     if (b.more && b.more.length) {
-      html += '<details class="more"><summary>¿Por qué? Más detalle</summary>' +
+      html += '<details class="more"><summary>Más detalle</summary>' +
         b.more.map(function (par) { return "<p>" + mk(par) + "</p>"; }).join("") + "</details>";
     }
     if (window.Referencia) html += Referencia.blockLink(b);   // usos reales y estado (referencia.js)
@@ -2860,8 +2869,11 @@
         var cls = !done ? "" : o === n.answer ? " right" : o === st.pick ? " wrong" : "";
         return '<button class="opt' + cls + '" data-ln="' + k + '"' + (done ? " disabled" : "") + ">" + esc(o) + "</button>";
       }).join("") + "</div>" +
-      '<p class="muted small">' + (!done ? "Arriesgá antes de ver la regla: equivocarse acá no cuenta." :
-        st.got ? "¡Bien visto! La regla, en la pantalla siguiente." : "No era esa. En la regla, la diferencia.") + "</p></section>";
+      (!done ? '<p class="muted small">Arriesgá antes de ver la regla: equivocarse acá no cuenta.</p>' :
+        st.got ? '<p class="muted small">¡Bien visto! La regla, en la pantalla siguiente.</p>' :
+        // why the one picked is not, with the examples in sight, and it stays there
+        '<div class="notice-pq"><p>' + mk((n.pq || {})[st.pick] || n.no || "") + "</p></div>" +
+        iaDe({ id: "not:" + les.w.week + ":" + i, prompt: n.q, stem: n.ex.map(function (e) { return Lezione.strip(e[0]); }).join(" · "), given: st.pick, answer: n.answer, why: Lezione.strip(((n.pq || {})[st.pick] || "") + " " + (n.no || "")) })) + "</section>";
   }
   function noticeAnswer(btn) {
     var st = les && les.steps[les.i];
@@ -2877,7 +2889,7 @@
     var st = les ? les.steps.filter(function (x) { return x.kind === "notice" && x.i === i; })[0] : null;
     if (!st || st.pick == null) return "";
     return st.got ? '<p class="notice-res ok"><b>¡Eso!</b> ' + esc(st.n.answer) + ".</p>"
-      : '<p class="notice-res no">Elegiste «' + esc(st.pick) + "», pero es «<b>" + esc(st.n.answer) + "</b>». " + mk(st.n.no || "") + "</p>" + iaDe({ id: "not:" + les.w.week + ":" + i, prompt: st.n.q || st.n.stem || "¿Qué notás?", stem: ((les.w.lesson.blocks[i] || {}).ex || []).slice(0, 4).map(function (e) { return e[0] + " = " + e[1]; }).join(" · "), options: st.n.options, answer: st.n.answer, given: st.pick, note: st.n.no, block: les.w.lesson.blocks[i] });
+      : '<p class="notice-res no">Era: <b>' + esc(st.n.answer) + "</b>.</p>";
   }
   // 📐 The rule, alone (with its table when it is small).
   // The rule in pieces (Lezione.partes): the idea in its box, short paragraphs, the words as a list.
@@ -2903,6 +2915,7 @@
     var nst = les ? les.steps.filter(function (x) { return x.kind === "notice" && x.i === i; })[0] : null;
     if (nst && nst.n.own && b.ex && b.ex.length) html += '<details class="more"><summary>Los ejemplos de la lección</summary>' + lookList(b, b.ex, String(i)) + "</details>";
     // the «why» of a block without a trap or a shortcut of its own
+    if (!b.warn && !b.tip) html += razonHtml(b, les && les.w ? les.w.week : view.week);
     if (b.more && b.more.length && !b.warn && !b.tip) html += renderBlock({ more: b.more }, i).replace(/^<section class="blk">|<\/section>$/g, "");
     return html + "</section>";
   }
