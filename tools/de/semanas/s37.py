@@ -318,5 +318,10 @@ WEEK = {
         cz(2, "Escribí el adjetivo con su terminación.", "Die Polizei sucht einen ___ Mann. (groß)", "großen", note="Repaso de la semana 19: *einen*, acusativo masculino → adjetivo con *-en*: *einen großen Mann*."),
         tr(2, "Aunque tenía coartada, la policía sospechaba de él.", "Obwohl er ein Alibi hatte, verdächtigte ihn die Polizei.", _mix(["Obwohl er ein Alibi hatte, verdächtigte ihn die Polizei.", "Obwohl er ein Alibi hatte, verdächtigte die Polizei ihn.", "Obwohl er ein Alibi hatte, hat ihn die Polizei verdächtigt.", "Obwohl er ein Alibi hatte, hat die Polizei ihn verdächtigt.", "Die Polizei verdächtigte ihn, obwohl er ein Alibi hatte."]), "Repaso de la semana 34: *obwohl* manda el verbo al final; después de la coma, el verbo enseguida. Y *verdächtigen* + acusativo: *ihn*, sin «de»."),
         cz(2, "Escribí *um* o *damit*.", "Ich schließe die Tür ab, ___ niemand einbrechen kann.", "damit", note="Repaso de la semana 23: sujetos distintos (*ich* / *niemand*) → *damit*, con el verbo al final. *um … zu* va solo con el mismo sujeto."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(0, "¿Qué quiere decir?", "Er muss krank sein, er hustet die ganze Zeit.", "Debe de estar enfermo.", ["Debe de estar enfermo.", "Tiene que quedarse en la cama.", "Puede ser que se enferme."], "Nadie lo obliga a estar enfermo: el que habla lo supone."),
+        ch(0, "¿Qué quiere decir?", "Er muss heute bis acht arbeiten.", "Tiene que trabajar hasta las ocho.", ["Tiene que trabajar hasta las ocho.", "Debe de estar trabajando.", "Puede que trabaje hasta las ocho."], "Acá sí es obligación: trabajar es algo que se manda."),
+        ch(0, "¿Qué quiere decir?", "Das kann nicht stimmen!", "No puede ser cierto.", ["No puede ser cierto.", "No sabe si es cierto.", "No hace falta que sea cierto."], "*Kann nicht* + un hecho: estás seguro de que no."),
+        ch(0, "Elegí la forma (casi seguro).", "Sie ist nicht zu Hause. Sie ___ schon im Zug sitzen.", "muss", ["muss", "kann", "darf"], "Casi seguro: *muss*. *Kann* es solo «puede ser»."),
     ],
 }

@@ -424,7 +424,7 @@
       clave: "Se corrieron todos un lugar: el vaso es *copo*, la copa es *taça* y la taza es *xícara*, como «jícara». El *vaso*, sin trabajo en la mesa, quedó de maceta." },
     { id: "gorjeta", week: 45, b: { "45.7": "Falsos amigos finos: los" },
       clave: "*Gorjeta* viene de *gorja*, garganta: es para que el mozo se tome algo. *Propina* es la que se da por debajo de la mesa: la coima." },
-    { id: "brasil-con-vos", week: 46, b: { "46.0": "Gramática: tres" },
+    { id: "brasil-con-vos", week: 46, b: { "46.3": "Gramática: tres" },
       clave: "Salvo por el *você*, Brasil habla como vos: «estoy **comiendo**», *estou comendo*; «**me** decís», *me diz*. La que se aparta es Portugal: *estou **a comer**, diz-**me***." },
     { id: "alegar", week: 48, b: { "48.0": "Verbos de decir: más" }, d: ["alegar"], pide: "¿Lo que dice le conviene, o le juega en contra?",
       g: [["alegou", "se defiende: le conviene", "=dice que **no fue** él"], ["reconheceu", "lo admite: le juega en contra", "=admite que **fue** él"]],
@@ -579,6 +579,48 @@
     // ------------------------------------------------------------ los duelos nuevos (4.5)
     { id: "terminada-terminando", week: 42, b: {}, d: ["chegandoterminada"], pide: "¿Lo hace el de la frase, o ya quedó hecho?",
       g: [["chegando, lendo, saindo", "lo hace el de la frase", "=**llegando** a casa…"], ["terminada, feitas, assinado", "ya quedó hecho", "=**terminada** la cena…"]],
-      clave: "Fijate si copia a la palabra de al lado: *terminad**a a** reunião*, *feit**as as** malas*. El de *-ndo* no copia a nadie." }
+      clave: "Fijate si copia a la palabra de al lado: *terminad**a a** reunião*, *feit**as as** malas*. El de *-ndo* no copia a nadie." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "mau-mal", week: 46, b: { "46.0": "Suenan igual" }, d: ["maumal"], pide: "¿Lo contrario sería *bom*, o sería *bem*?",
+      g: [["um mau aluno, mau humor", "lo contrario es *bom*", "=un alumno **malo**"], ["dormi mal, mal escrito", "lo contrario es *bem*", "=duermo **mal**"]],
+      clave: "La trampa es nuestra: decimos «un **mal** alumno», y ahí va *mau*. Dalo vuelta: si queda «un alumno **malo**», con vocal al final, es *mau*. En femenino no hay duda: *má*." },
+    { id: "encontro-choque", week: 46, b: { "46.1": "Una letra" }, d: [], pide: "¿Va para el mismo lado, o choca?",
+      g: [["ao encontro de", "va hacia: coincide", "=**justo lo que** queríamos"], ["de encontro a", "va contra: choca", "=se fue **contra** la pared"]],
+      clave: "Mirá con qué arranca. *Ao* encontro: vas **al** encuentro de alguien, y es bueno. *De* encontro: se dan **de** frente." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "sin-tilde", week: 8, b: { "8.0": "Las palabras para preguntar" },
+      clave: "Son las tuyas, sin la tilde: «¿**qué**?», ***que**?*; «¿**quién**?», ***quem**?*. Y al «qué» le sale una *o* adelante: ***o** que você faz?*" },
+    { id: "comendo-abrindo", week: 8, b: { "8.5": "estar + gerúndio" },
+      clave: "Es «estoy com**iendo**» sin la **i**: *estou com**endo***. Cada verbo guarda su vocal: com**e**r, *com**e**ndo*; abr**i**r, *abr**i**ndo*." },
+    { id: "no-bueno-dale", week: 8, b: { "8.6": "Palavras que" },
+      clave: "*Né?* es nuestro «¿**no**?», *então* es «**bueno**, …» y *tá bom* es «**dale**». Van en el mismo lugar en que los pondrías vos." },
+    { id: "es-lo-que", week: 8, b: { "8.8": "Preguntar como" },
+      clave: "«¿Qué **es lo que** querés?»: ese «es lo que» es *é que*. En Brasil se dice todo el tiempo y no agrega nada: *o que **é que** você quer?*" },
+    { id: "hablaria", week: 18, b: { "18.0": "Infinitivo" },
+      clave: "Es «habla**ría**», «come**ría**», sin tilde: *falaria, comeria*. Se arma igual que acá: el verbo entero y la terminación." },
+    { id: "haria-diria", week: 18, b: { "18.1": "Los mismos tres" },
+      clave: "También acá se rompen: «**ha**ría», «**di**ría». En portugués pierden el *ze*: *fa**ze**r*, *faria*; *di**ze**r*, *diria*; *tra**ze**r*, *traria*." },
+    { id: "yo-que-vos", week: 18, b: { "18.4": "Sugerir" },
+      clave: "*Eu, no seu lugar* es nuestro «**yo que vos**»: *eu, no seu lugar, iria de metrô*, yo que vos iría en subte." },
+    { id: "te-aviso", week: 18, b: { "18.6": "Recusar" },
+      clave: "Es como nuestro «**te aviso**»: *vou ver e te falo* casi siempre quiere decir que no. Y *não vai dar* es «no voy a poder»." },
+    { id: "titulo-de-diario", week: 40, b: { "40.2": "La frase nominal" },
+      clave: "Es un título de diario: «Subieron los precios» pasa a «**Suba de** precios». La acción se vuelve cosa y se engancha con *de*: *o aumento **dos** preços*." },
+    { id: "uno-va", week: 49, b: { "49.0": "a gente" },
+      clave: "*A gente* es como «**uno**»: uno va, uno cree, con el verbo en singular. *Nós* es «nosotros». Elegí uno de los dos y seguí con ése." },
+    { id: "pa-mi", week: 49, b: { "49.4": "pra" },
+      clave: "Nosotros también nos comemos pedazos: «**pa'** mí», «**'tá** bien». *Pra mim*, *tá bom*. En un chat van así; en un mail formal, enteros." },
+    { id: "audio-de-whatsapp", week: 49, b: { "49.7": "El camino de vuelta" },
+      clave: "Decilo como en un audio de WhatsApp. *Haverá reunião* suena a «**habrá** reunión», y nadie habla así: *vai ter reunião*, **va a haber** reunión." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "queda-distinto-o-pones-otro", week: 22, b: { "22.7": "Cambiar" }, d: ["mudartrocar"], pide: "¿Queda distinto, o ponés otro en su lugar?",
+      g: [["mudar", "queda distinto", "=**cambió** el tiempo"], ["trocar", "ponés otro en su lugar", "=**cambié** la lamparita"]],
+      clave: "*Trocar* es nuestro «**trueque**»: una cosa por otra. *Mudar* es «**mudar**» de piel: la víbora es la misma, y se ve distinta." },
+    { id: "intento-o-que-tal", week: 25, b: { "25.8": "Probar" }, d: ["tentarexperimentar"], pide: "¿Hiciste el intento, o querías ver qué tal?",
+      g: [["tentar", "hiciste el intento", "=**traté de** abrir"], ["experimentar", "a ver qué tal", "=**probé** el dulce"]],
+      clave: "*Tentar* lleva un verbo pegado, *tentei **abrir***; *experimentar*, casi siempre una cosa, *experimentei **o bolo***. Y *provar que* es demostrar, como un abogado." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

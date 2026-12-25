@@ -306,5 +306,10 @@ WEEK = {
            [a + " " + b for a in ("Kann ich die schwarze Hose anprobieren?", "Darf ich die schwarze Hose anprobieren?", "Kann ich die schwarze Hose mal anprobieren?", "Darf ich die schwarze Hose mal anprobieren?", "Kann ich bitte die schwarze Hose anprobieren?", "Darf ich bitte die schwarze Hose anprobieren?")
             for b in ("Die blaue Jacke ist zu klein.", "Die blaue Jacke ist mir zu klein.", "Die blaue Jacke ist leider zu klein.")],
            "*die Hose* y *die Jacke* son femeninos: con *die*, en nominativo o acusativo, el adjetivo va en *-e* (*die schwarze Hose, die blaue Jacke*). Con *kann/darf*, *anprobieren* va al final."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(0, "Elegí la forma correcta.", "Der Pullover ist ___.", "blau", ["blau", "blaue", "blauen"], "Después de *ist*, sin terminación."),
+        ch(0, "Elegí la forma correcta.", "Der ___ Pullover ist teuer.", "blaue", ["blaue", "blau", "blauen"], "Pegado a la cosa, lleva terminación: *der blaue*."),
+        cz(0, "Completá.", "Die Schuhe sind ___, aber die Hose ist blau. (negros)", "schwarz", note="Después de *sind* no cambia, ni en plural."),
+        fx(0, "Die Jacke ist sehr teure.", "teure", "teuer", "adjetivo", "Suelto, después de *ist*, el adjetivo no lleva nada: *teuer*."),
     ],
 }

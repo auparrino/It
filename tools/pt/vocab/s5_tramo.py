@@ -276,12 +276,8 @@ VOCAB = {
     ["o preconceito", "el prejuicio (no «preconcepto»)", "Você já sentiu algum tipo de preconceito por causa da sua forma de falar?", "*Preconceito contra*; adjetivo *preconceituoso*. Ojo: *prejuízo* = pérdida, daño."],
     ["de mão única", "de una mano, unidireccional", "A influência entre o português e as línguas africanas nunca foi de mão única.", "Literal: *rua de mão única* = de una mano. Contrario: *mão dupla*. Figurado: relación en un solo sentido."],
     ["saltar aos olhos", "saltar a la vista", "Na pronúncia, a diferença entre Lisboa e São Paulo salta aos olhos.", "Ser evidente. El texto juega con *salta aos ouvidos* porque se trata de pronunciación."],
-    ["o frigorífico", "la heladera (en Portugal)", "O banheiro, em Portugal, é a casa de banho, e a geladeira é o frigorífico.", "En Brasil, *geladeira*; allá, *frigorífico* es el matadero industrial. Otros pares: *ônibus / autocarro*, *trem / comboio*."],
-    ["a rapariga", "la chica (en Portugal y Angola); ofensivo en partes de Brasil", "Um português pode chamar de rapariga a jovem que um brasileiro chamaria de moça.", "Palabra trampa: neutra en Portugal, insulto en el Nordeste. En Brasil, *moça* o *menina*."],
-    ["o quimbundo", "el kimbundu (lengua de Angola)", "Os meus avós falavam quimbundo, os meus pais ainda entendem.", "Lengua bantú de Luanda que dio muchas palabras al portugués de Brasil: *caçula*, *moleque*, *quitanda*."],
     ["a quitanda", "la verdulería del barrio", "Palavras do cotidiano brasileiro, como caçula, cafuné e quitanda, têm origem africana.", "Almacén chico de frutas y verduras. *Caçula* = el hijo menor; *cafuné* = caricia en la cabeza."],
     ["a turma", "el grupo, la clase, los compañeros", "Metade da turma diz bué também, de brincadeira.", "División de un curso y grupo de amigos: *a minha turma*. *Galera* es más informal."],
-    ["o candongueiro", "la combi colectiva (en Luanda)", "Em Luanda, a gente anda de candongueiro, aquelas vans azuis e brancas.", "El transporte popular de Luanda; en Brasil, *van* o *lotação*; en Mozambique, *chapa*."],
     ["engolir", "tragar", "O português europeu tende a engolir as vogais átonas.", "*Engolir* comida y palabras; *engolir sapo* = tragarse un sapo. *Eu engulo*."],
 ],
 47: [

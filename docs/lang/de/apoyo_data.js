@@ -78,6 +78,8 @@
     "duel:laesstsichistzu": [[40, "sich lassen + infinitivo"], [40, "sein + zu + infinitivo"]],
     "duel:werder": [44, "Wer …, (der) …: el que…"],
     "duel:esihmihmdas": [47, "Dos objetos: ¿quién va primero?"],
+    "duel:aendernwechseln": [28, "Cambiar: ändern, wechseln, tauschen"],
+    "duel:lassenverlassen": [36, "Dejar: lassen, verlassen, aufhören"],
 
     // La misma frase
     "sent:se-01": [4, "El acusativo: solo cambia el masculino"],

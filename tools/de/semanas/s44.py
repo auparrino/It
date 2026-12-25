@@ -353,5 +353,10 @@ WEEK = {
            [a + " " + b for a in ("Gestern bin ich beim Abendessen ins Fettnäpfchen getreten.", "Ich bin gestern beim Abendessen ins Fettnäpfchen getreten.", "Gestern beim Abendessen bin ich ins Fettnäpfchen getreten.")
             for b in ("Mein Freund hat nur Bahnhof verstanden.", "Meine Freundin hat nur Bahnhof verstanden.", "Und mein Freund hat nur Bahnhof verstanden.", "Mein Freund hat mal wieder nur Bahnhof verstanden.")],
            "*treten* (pisar) va con *sein*: *bin … getreten*; *verstehen* tiene objeto y va con *haben*. En el modismo solo se conjuga el verbo: *ins Fettnäpfchen* y *nur Bahnhof* no cambian."),
+        # lo que la lección explicaba y casi no se practicaba
+        cz(1, "Completá.", "Morgen habt ihr die Prüfung? Wir drücken ___ die Daumen! (a ustedes)", "euch", note="El pronombre cambia con la persona: *euch die Daumen drücken*."),
+        ch(1, "Elegí la forma correcta.", "Ich bin gestern leider ins Fettnäpfchen ___.", "getreten", ["getreten", "gegangen", "gefallen"], "El modismo es fijo: *ins Fettnäpfchen **treten***."),
+        ch(1, "Elegí la forma correcta.", "Nach drei Stunden Warten ___ ich die Nase voll.", "hatte", ["hatte", "war", "wurde"], "*Die Nase voll **haben***: el verbo se conjuga, lo demás no."),
+        cz(1, "Completá.", "Kannst du nicht ein Auge ___? Es war nur ein kleiner Fehler. (hacer la vista gorda)", "zudrücken", note="Con *kannst*, el verbo va entero al final: *zudrücken*."),
     ],
 }

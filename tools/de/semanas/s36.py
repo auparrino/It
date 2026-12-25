@@ -45,7 +45,7 @@ WEEK = {
         "parts": [
             {"h": "Reconocer el atributo extendido", "blocks": [0, 1]},
             {"h": "Del participio a la relativa", "blocks": [2, 3, 4]},
-            {"h": "De la relativa al participio", "blocks": [5, 6]},
+            {"h": "De la relativa al participio", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -183,6 +183,86 @@ WEEK = {
                       why="*zurückgehen* es bajar: *der Rückgang* es la baja. *verzeichnen* es registrar."),
                 ],
             },
+            {
+             "h": "Dejar: lassen, verlassen, aufhören",
+             "r": "«Dejar» se reparte entre tres. ***lassen***: permitir algo, o no tocarlo (*Lass mich schlafen!*). ***verlassen***: irse de un lugar o de una persona (*Sie verlässt das Haus*). ***aufhören***: dejar **de** hacer algo (*Er hört auf zu rauchen*).",
+             "table": {
+              "head": [
+               "Verbo",
+               "Cuándo",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "lassen",
+                "permitir, no tocar",
+                "Lass das Licht an!"
+               ],
+               [
+                "liegen lassen",
+                "olvidarse algo",
+                "Ich habe den Schirm im Bus liegen lassen."
+               ],
+               [
+                "verlassen",
+                "irse, abandonar",
+                "Er hat Berlin verlassen."
+               ],
+               [
+                "aufhören zu, mit",
+                "dejar de",
+                "Hör auf zu schreien!"
+               ],
+               [
+                "sich verlassen auf",
+                "contar con alguien",
+                "Du kannst dich auf mich verlassen."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Meine Eltern *lassen* mich allein reisen.",
+               "Mis papás me dejan viajar solo."
+              ],
+              [
+               "Sie hat das Büro um sechs *verlassen*.",
+               "Dejó la oficina a las seis."
+              ],
+              [
+               "Es hat *aufgehört* zu regnen.",
+               "Dejó de llover."
+              ],
+              [
+               "Auf Anna kann man sich *verlassen*.",
+               "Con Anna se puede contar."
+              ]
+             ],
+             "warn": "*sich verlassen auf* es casi lo contrario de *verlassen*: *Ich verlasse dich*, te dejo; *Ich verlasse mich auf dich*, cuento con vos.",
+             "tip": "Si en castellano hay un «dejar **de**», siempre es *aufhören*: *aufhören zu arbeiten*, *mit dem Rauchen aufhören*.",
+             "q": [
+              {
+               "prompt": "«Dejó la ciudad en 2010.»",
+               "answer": "Er hat die Stadt 2010 verlassen.",
+               "options": [
+                "Er hat die Stadt 2010 verlassen.",
+                "Er hat die Stadt 2010 gelassen.",
+                "Er hat 2010 mit der Stadt aufgehört."
+               ],
+               "why": "Se fue de un lugar: *verlassen*."
+              },
+              {
+               "prompt": "«¡Dejá de gritar!»",
+               "answer": "Hör auf zu schreien!",
+               "options": [
+                "Hör auf zu schreien!",
+                "Lass zu schreien!",
+                "Verlass zu schreien!"
+               ],
+               "why": "Es «dejar **de**»: *aufhören zu*, con el *auf* separado."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -273,5 +353,13 @@ WEEK = {
         cz(2, "Escribí *deshalb*, *weil* o *denn*.", "Die Stichprobe war sehr klein, ___ sind die Ergebnisse nicht sicher.", "deshalb", note="Repaso de la semana 34: el verbo (*sind*) viene enseguida → un adverbio en posición 1: *deshalb*. Con *weil* el verbo iría al final, y *denn* da la causa, no la consecuencia."),
         tr(2, "El estudio fue hecho por una universidad.", "Die Studie wurde von einer Universität durchgeführt.", ["Die Studie wurde von einer Universität durchgeführt.", "Die Studie wurde von einer Universität gemacht.", "Die Studie wurde von einer Uni durchgeführt.", "Die Studie wurde von einer Uni gemacht.", "Die Studie ist von einer Universität durchgeführt worden.", "Die Studie ist von einer Universität gemacht worden.", "Die Studie ist von einer Uni durchgeführt worden.", "Die Studie ist von einer Uni gemacht worden."], "Repaso de la semana 27: «por» + quien lo hace → *von* + dativo: *von einer Universität*. No *durch*, que es para la causa o el medio."),
         cz(2, "Escribí *hätte* o *wäre*.", "Ohne die Studie ___ niemand das Problem bemerkt.", "hätte", note="Repaso de la semana 30: *bemerken* hace el Perfekt con *haben* → *hätte … bemerkt*."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Er hat vor drei Jahren ___ zu rauchen.", "aufgehört", ["aufgehört", "gelassen", "verlassen"], "«Dejar **de** fumar» → *aufhören zu*."),
+        ch(2, "Elegí la forma correcta.", "Sie hat ihre Heimat mit zwanzig ___.", "verlassen", ["verlassen", "gelassen", "aufgehört"], "Se fue de un lugar → *verlassen*."),
+        ch(2, "Elegí la forma correcta.", "Meine Eltern haben mich nie allein reisen ___.", "lassen", ["lassen", "verlassen", "aufhören"], "Permitir → *lassen*. Con otro infinitivo queda *lassen*, no *gelassen*."),
+        cz(2, "Completá.", "Du kannst dich auf mich ___. (contar conmigo)", "verlassen", note="*Sich verlassen auf*: contar con alguien. Casi lo contrario de *verlassen*."),
+        cz(2, "Completá.", "___ bitte auf zu schreien! (dejar de, a un amigo)", "Hör", note="*Aufhören* se parte: *Hör … auf*."),
+        tr(2, "Dejó de llover.", "Es hat aufgehört zu regnen", note="«Dejar **de**» → *aufhören zu*."),
+        fx(2, "Er hat gestern seine Freundin gelassen.", "gelassen", "verlassen", "adjetivo", "A una pareja se la deja con *verlassen*: uno se va."),
     ],
 }

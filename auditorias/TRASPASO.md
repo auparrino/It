@@ -33,6 +33,14 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
   que decide marcada (`"=aunque **llueve**"`), se rehicieron los que son un lugar y se borraron unos 130. En la segunda pasaron 35 de 42, y los otros 7 se
   rehicieron o salieron. `check_claves.js` tiene la lista cerrada de los que se pueden usar y no deja mezclar dibujo y ejemplo.
 - **Seis duelos de intermedio y avanzado** (de 39, 40, 44 y 47; el 25 y 39) y pantallas que nadie había mirado: mapas con tarjetas vacías, mayúsculas griegas con tilde, asteriscos a la vista (`test_marcas.js`).
+- **Alemán y griego, también sin preguntas regionales** («sacá las regionales de alemán también»): la semana 51 de alemán pasó a ser «Falsche Freunde» (alemán
+  hablado y falsos amigos, con palabras nuevas) y la 46 de portugués, «Palavras gêmeas» (mau/mal, sessão/seção, ao encontro de/de encontro a). Austria, Suiza,
+  Portugal y África quedan para leer: un bloque con `leer` no pregunta, no es obligatorio y no lleva ejercicios. En las listas de `s51.py` y `s49.py` un `None`
+  guarda el lugar del ejercicio que se sacó.
+- **Lecciones que explicaban y no practicaban** (`tools/*/authored/lagunas.py` y al final de las semanas de alemán y griego): eran 43 con menos de dos ejercicios.
+- **Una palabra nuestra, varias allá** («profundizalas»): nueve lecciones nuevas al final de su semana, con clave, ejercicios y duelo si el contraste es de dos:
+  cambiar (de 28, pt 22), lugar (de 33), dejar (de 36, el 22), probar y tocar (it 23), probar (pt 25), en vez de (el 35), verbo + via/su/giù (it 42). Quedan sin
+  explicar: pedir y gastar (de, it, el), llevar y traer (de), bajo (de), tiempo (el).
 - **Portugués sin preguntas regionales** («es al pedo, que sean de aprender portugués»): `tools/pt/regional.py` saca 46 ejercicios de la semana 46 y
   deja «Sotaque da semana» y esa lección solo para leer. El alemán de Austria y Suiza (semana 51) sigue con sus preguntas: no lo dijo de ése.
 - Falta: que él la apruebe. Y sigue la prioridad 2 (cómo se ven y explican las lecciones).

@@ -2,8 +2,8 @@
 """Lo regional se lee, no se pregunta.
 
 El alumno: «que sean de aprender portugués, no de diferencias regionales».
-Los recuadros «Sotaque da semana» y la lección de la semana 46 (Brasil,
-Portugal, África) quedan para leer: el bloque lleva `leer` y no trae
+Los recuadros «Sotaque da semana» y, de la semana 46, los bloques de Brasil,
+Portugal y África quedan para leer: el bloque lleva `leer` y no trae
 chequeos (docs/js/lezione.js).  Los ejercicios que solo preguntan de dónde es
 una frase, cómo se dice en otro país o qué palabra usa una región no entran
 al curso.  Se sacan por id, después de numerar: los demás conservan el suyo.
@@ -12,6 +12,7 @@ import re
 
 LEER = re.compile(r"^Sotaque da semana")
 SEMANAS = {46}
+PREGUNTAN = {0, 1, 2}        # de la 46, la ortografía y las palabras mellizas se preguntan (mellizas.py)
 
 
 def _ids(pre, ns, ancho=2):
@@ -30,11 +31,14 @@ def aplicar(authored, lessons):
     if faltan:
         raise SystemExit("regional.py: no existen " + ", ".join(faltan))
     for w, l in lessons.items():
-        for b in l["blocks"]:
-            if w in SEMANAS or LEER.match(b.get("h", "")):
+        for k, b in enumerate(l["blocks"]):
+            if w in SEMANAS and k not in PREGUNTAN or LEER.match(b.get("h", "")):
                 b["leer"] = True
                 b.pop("q", None)
                 b.pop("qq", None)
+    for i in authored:           # las partes de la lección cambiaron: lo viejo va con la ortografía
+        if i["w"] in SEMANAS and not i["id"].startswith("mz-"):
+            i["part"] = 1
     print("regional: %d ejercicios afuera, %d bloques solo para leer" % (
         len(FUERA), sum(1 for l in lessons.values() for b in l["blocks"] if b.get("leer"))))
     return [i for i in authored if i["id"] not in FUERA]

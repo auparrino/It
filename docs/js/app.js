@@ -2613,7 +2613,9 @@
       });
       if (cur.length) mine.push(cur);
       mine.forEach(function (bl, k) {
-        out.push({ part: g.part, blocks: bl, k: k, of: mine.length, h: (w.lesson.blocks[bl[0]] || {}).h || "" });
+        // leer: only pages to read (`leer` in every block, tools/pt/regional.py): optional, and the week is read without them
+        out.push({ part: g.part, blocks: bl, k: k, of: mine.length, h: (w.lesson.blocks[bl[0]] || {}).h || "",
+                   leer: bl.every(function (i) { return !!(w.lesson.blocks[i] || {}).leer; }) });
       });
     });
     return (sessCache[w.week] = out);
@@ -2621,11 +2623,11 @@
   function sessRead(w, s) {
     var ss = sessionsOf(w)[s];
     if (!ss) return false;
-    return !!((state.readSess || {})[w.week] || {})[s] || lessonRead(w.week) || (ss.part != null && partRead(w.week, ss.part));
+    return !!((state.readSess || {})[w.week] || {})[s] || (lessonRead(w.week) && !ss.leer) || (ss.part != null && partRead(w.week, ss.part));
   }
   function nextSession(w) {
     var ss = sessionsOf(w);
-    for (var k = 0; k < ss.length; k++) if (!sessRead(w, k)) return k;
+    for (var k = 0; k < ss.length; k++) if (!ss[k].leer && !sessRead(w, k)) return k;
     return null;
   }
 
@@ -3135,7 +3137,7 @@
         var rp = state.readParts[w.week] || (state.readParts[w.week] = {});
         // the part is read when every session of it is
         if (ss.every(function (x, k) { return x.part !== les.part || !!rs[k] || !!rp[les.part]; })) rp[les.part] = rp[les.part] || Date.now();
-        var all = partsOf(w).every(function (p, k) { return !!rp[k]; });
+        var all = partsOf(w).every(function (p, k) { return !!rp[k] || p.blocks.every(function (i) { return !!w.lesson.blocks[i].leer; }); });
         if (all && !state.read[w.week]) state.read[w.week] = Date.now();
       } else if (ss.every(function (x, k) { return !!rs[k]; }) && !state.read[w.week]) state.read[w.week] = Date.now();
       // the lesson's xp shared among its sessions
@@ -3223,11 +3225,12 @@
     }
     // One mission per session: short lessons in order (a part's training
     // comes with its last session).
-    var psw = partsOf(w), ssw = sessionsOf(w);
+    var psw = partsOf(w), ssw = sessionsOf(w), nles = ssw.filter(function (x) { return !x.leer; }).length;
     if (w.lesson) ssw.forEach(function (x, k) {
+      if (x.leer) return m({ kind: "lez", arg: String(k), done: sessRead(w, k), ico: "📖", opt: true, title: "Para leer: " + x.h, sub: "sin preguntas ni ejercicios" });
       var last = x.k === x.of - 1, p = psw ? psw[x.part] : null;
       m({ kind: "lez", arg: String(k), done: sessRead(w, k), ico: "📘",
-          title: (ssw.length > 1 ? "Lección " + (k + 1) + "/" + ssw.length + ": " : "Lección: ") + x.h,
+          title: (nles > 1 ? "Lección " + (k + 1) + "/" + nles + ": " : "Lección: ") + x.h,
           sub: (sessRead(w, k) ? "Hecha · " : "") +
             (p && last ? p.items.length + " ejercicios de esta parte entran al entrenamiento" :
              !p && last && k === ssw.length - 1 ? "después, a entrenar la semana" : "teoría en pasos cortos, con chequeos") });

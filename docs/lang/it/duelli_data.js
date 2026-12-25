@@ -1089,6 +1089,29 @@
       { s: "Il sindaco aveva promesso che la scuola avrebbe aperto ___.", a: "il giorno dopo", b: "domani", cue: "aveva promesso", why: "La promesa ya es vieja: «al día siguiente» → *il giorno dopo*.", k: 1 },
       { s: "Mio zio urlava: «Venite ___!»", a: "qua", b: "là", cue: "Venite", why: "El tío llama hacia él → *qua*.", k: 0 },
       { s: "Mio zio urlava ai bambini di andare ___, lontano dalla strada.", a: "là", b: "qua", cue: "andare", why: "Contado desde afuera, y lejos → *là*.", k: 1 }
+    ] },
+
+    { id: "suonaretoccare", week: 23, title: "suonare o toccare", sub: "«tocar»: ¿suena (suonare) o hay una mano o un turno (toccare)?", items: [
+      { s: "Mia sorella ___ la chitarra in un gruppo.", a: "suona", b: "tocca", cue: "la chitarra", why: "Hay música → *suonare*.", k: 0 },
+      { s: "Attento: chi ___ quel filo prende la scossa!", a: "tocca", b: "suona", cue: "quel filo", why: "Con la mano → *toccare*.", k: 1 },
+      { s: "Senti? Il telefono ___ in cucina, rispondi tu!", a: "suona", b: "tocca", cue: "Il telefono", why: "Hace ruido → *suonare*.", k: 0 },
+      { s: "Hai finito? Allora adesso ___ a me.", a: "tocca", b: "suona", cue: "a me", why: "Es un turno: «me toca a mí» → *toccare*.", k: 1 },
+      { s: "Qualcuno ___ alla porta, vai a vedere.", a: "suona", b: "tocca", cue: "alla porta", why: "El timbre suena → *suonare*.", k: 0 },
+      { s: "Il bambino ___ tutto quello che vede.", a: "tocca", b: "suona", cue: "tutto", why: "Con la mano → *toccare*.", k: 1 },
+      { s: "Mio nonno ___ il pianoforte ogni sera.", a: "suona", b: "tocca", cue: "il pianoforte", why: "Hay música → *suonare*.", k: 0 },
+      { s: "A chi ___ lavare i piatti stasera?", a: "tocca", b: "suona", cue: "A chi", why: "Es un turno → *toccare*.", k: 1 },
+      { s: "La sveglia ___ alle sei e mezza.", a: "suona", b: "tocca", cue: "La sveglia", why: "Hace ruido → *suonare*.", k: 0 },
+      { s: "La gonna è troppo lunga: ___ terra.", a: "tocca", b: "suona", cue: "terra", why: "Hay contacto → *toccare*.", k: 1 },
+      { s: "Marco ___ la batteria da dieci anni.", a: "suona", b: "tocca", cue: "la batteria", why: "Hay música → *suonare*.", k: 0 },
+      { s: "Il medico ___ la pancia e chiede se fa male.", a: "tocca", b: "suona", cue: "la pancia", why: "Con la mano → *toccare*.", k: 1 },
+      { s: "La campana della chiesa ___ a mezzogiorno.", a: "suona", b: "tocca", cue: "La campana", why: "Hace ruido → *suonare*.", k: 0 },
+      { s: "Sabato ___ a noi pulire le scale.", a: "tocca", b: "suona", cue: "a noi", why: "Es un turno → *toccare*.", k: 1 },
+      { s: "L'orchestra ___ Verdi in piazza.", a: "suona", b: "tocca", cue: "L'orchestra", why: "Hay música → *suonare*.", k: 0 },
+      { s: "Nel museo nessuno ___ i quadri.", a: "tocca", b: "suona", cue: "i quadri", why: "Con la mano → *toccare*.", k: 1 },
+      { s: "Nel film lui ___ il violino per strada.", a: "suona", b: "tocca", cue: "il violino", why: "Hay música → *suonare*.", k: 0 },
+      { s: "L'albero è cresciuto e ormai ___ la finestra.", a: "tocca", b: "suona", cue: "la finestra", why: "Hay contacto → *toccare*.", k: 1 },
+      { s: "Quando ___ la campanella, i ragazzi escono.", a: "suona", b: "tocca", cue: "la campanella", why: "Hace ruido → *suonare*.", k: 0 },
+      { s: "Tiro io, poi ___ a te.", a: "tocca", b: "suona", cue: "a te", why: "Es un turno → *toccare*.", k: 1 }
     ] }
   ];
 

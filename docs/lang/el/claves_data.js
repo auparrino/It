@@ -669,6 +669,40 @@
     // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
     { id: "dijo-que-pregunto-si", week: 39, b: {}, d: ["otianplagios"], pide: "¿Contó algo, o preguntó algo?",
       g: [["είπε ότι, εξήγησε ότι", "contó algo: que", "=dijo **que** viene"], ["ρώτησε αν, δεν ξέρω αν", "preguntó, o no se sabe: si", "=preguntó **si** viene"]],
-      clave: "Volvé a la frase original. Si tenía signo de pregunta, *αν*: «¿Quieren desayuno?», *ρώτησε **αν** θέλουμε πρωινό*. Si no, *ότι*. Es el mismo «si» que en castellano." }
+      clave: "Volvé a la frase original. Si tenía signo de pregunta, *αν*: «¿Quieren desayuno?», *ρώτησε **αν** θέλουμε πρωινό*. Si no, *ότι*. Es el mismo «si» que en castellano." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "me-nacieron", week: 19, b: { "19.2": "Γεννήθηκα" },
+      clave: "«Nací» acá se dice como si fuera «**fui** nacido», y por eso lleva *-θηκα*: *γεννή**θηκα***. El año va con *το*, sin nada más: ***το** 1988*." },
+    { id: "que-paso", week: 19, b: { "19.3": "Κάθισα" },
+      clave: "En presente llevan *-μαι* y en pasado se lo sacan: *κάθομαι*, *κάθισα*; *γίνομαι*, *έγινα*. Quedate con *τι **έγινε**;*: «¿qué **pasó**?»." },
+    { id: "saca-ika", week: 19, b: { "19.5": "Να σηκωθώ" },
+      clave: "Sacá *-ηκα*, poné *-ώ* y el golpe de voz salta al final: *σηκώθ**ηκα***, me levanté; *να σηκωθ**ώ***, que me levante." },
+    { id: "la-fi-sigue", week: 20, b: { "20.0": "Έγραφα" },
+      clave: "La **φ** sigue, como en el presente *γρά**φ**ω*: *έγρα**φ**α*, escribía. La **ψ** corta: *έγρα**ψ**α*, escribí." },
+    { id: "la-larga-dura", week: 20, b: { "20.1": "Los que hay que saber" },
+      clave: "La más larga es la que dura: *πήγα*, fui; *πήγ**αιν**α*, iba. Y *έλε**γ**α*, decía, trae la **γ** de *λό**γ**ος*, la **g** de «diálo**g**o»." },
+    { id: "usa-aba", week: 20, b: { "20.2": "Μιλούσα" },
+      clave: "*-ούσα* hace de «-aba» y de «-ía»: *μιλ**ούσα***, habl**aba**; *μπορ**ούσα***, pod**ía**. El golpe de voz va siempre en *ού*." },
+    { id: "rima-con-imoun", week: 20, b: { "20.3": "Ερχόμουν" },
+      clave: "Riman con «yo era», *ήμ**ουν***: *ερχόμ**ουν***, yo venía; *κοιμόμ**ουν***, yo dormía. Si sabés el pasado de *είμαι*, ya sabés éste." },
+    { id: "aji-ajies", week: 20, b: { "20.6": "Οι παππούδες" },
+      clave: "Acá también crecen los que terminan con golpe de voz: «aj**í**», «aj**íes**». En griego suman *-δες*: *καφ**ές***, *καφέ**δες***." },
+    { id: "la-o-de-antes", week: 25, b: { "25.2": "El imperfecto" },
+      clave: "La **ο** es la de antes: *βαρι**έ**μαι*, me aburro; *βαρι**ό**μουν*, me aburría. Y otra vez rima con *ήμουν*, yo era." },
+    { id: "me-harte", week: 25, b: { "25.3": "El aoristo" },
+      clave: "*Βαρέθηκα* es más que «me aburrí»: es «**me harté**», y se oye todo el día. *Βαρέθηκα να περιμένω*, me harté de esperar." },
+    { id: "con-que-te-ocupas", week: 25, b: { "25.4": "Ασχολούμαι" },
+      clave: "«¿**A** qué te dedicás?» en griego es «¿**con** qué te ocupás?»: ***με** τι ασχολείσαι;* Y se contesta igual: ***με** τη μουσική*." },
+    { id: "depende-de", week: 25, b: { "25.5": "Θεωρώ" },
+      clave: "El «de» de «depende **de**» y de «compuesto **de**» es *από*, el de salir de un lugar: *εξαρτάται **από** τον καιρό*, depende del tiempo." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "dejar-de-dejar", week: 22, b: { "22.7": "Αφήνω" }, pide: "¿Lo dejás en un lugar, no lo hacés más, o lo largás?",
+      g: [["αφήνω", "lo dejo, o lo permito", "=**dejé** las llaves"], ["σταματάω να", "no lo hago más", "=**dejé de** fumar"], ["παρατάω", "lo abandono", "=**largué** el trabajo"]],
+      clave: "El «**de**» te avisa: dejar **de** es *σταματάω να*, y como es algo que hacías siempre, va con el tema del presente: *να καπνίζω*." },
+    { id: "en-vez-de-que", week: 35, b: { "35.8": "Αντί να" }, d: ["antina"], pide: "¿Reemplaza algo que hacés, o una cosa?",
+      g: [["αντί να πάρει ταξί", "algo que hacés: un verbo", "=en vez de **caminar**"], ["αντί για καφέ", "una cosa", "=en vez de **café**"]],
+      clave: "*Να* es la puerta de los verbos y *για*, la de las cosas: *αντί **να** φάω*, en vez de comer; *αντί **για** ψωμί*, en vez de pan." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

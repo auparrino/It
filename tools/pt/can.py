@@ -284,8 +284,8 @@ CAN = {
         ("Acertar el género distinto: o sal, a ponte", ["s4-45-30", "pc1-45-04"]),
     ],
     46: [
-        ("Contar lo que está pasando: está fazendo", ["s4-46-25"]),
-        ("Hablar del transporte y el celular: ônibus, trem, celular", ["pc1-46-01", "pc1-46-02"]),
+        ("Escribir bien mau y mal, conserto y concerto", ["mz-46-13", "mz-46-15"]),
+        ("Decir si algo coincide o choca: ao encontro de, de encontro a", ["mz-46-10", "mz-46-24"]),
         ("Presentar a un autor en una oración: Mia Couto, que nasceu na Beira", ["s4-46-45", "s4-46-46"]),
         ("Contar lo que escribió otro: escreveu que sua pátria era…", ["s4-46-32"]),
     ],

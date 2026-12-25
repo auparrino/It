@@ -315,10 +315,10 @@ CAN = {
         ("Referir lo que dice un autor: Der Autor schreibt, die Lage sei ernst", ["de50-044", "de50-046"]),
     ],
     51: [
-        ("Entender a un austríaco: heuer, Erdäpfel", ["de51-014", "de51-012"]),
-        ("Entender a un suizo: parkieren, grillieren", ["de51-029", "de51-027"]),
+        ("Pasar una charla a alemán de mail: Haste Zeit? → Hast du Zeit?", ["de51-043", "de51-062"]),
         ("Esquivar falsos amigos: Firma, Fitnessstudio, Nachricht", ["de51-044", "de51-045"]),
-        ("Entender el alemán hablado: Haste Zeit?", ["de51-043"]),
+        ("Pagar en cuotas y no regalar una estantería: Rate, Regal, Geschenk", ["de51-088", "de51-090"]),
+        ("Hablar de empresas: Konkurs, Konkurrenz", ["de51-089", "de51-081"]),
     ],
     52: [
         ("Imaginar el pasado: Wenn ich Zeit gehabt hätte…", ["de52-016"]),

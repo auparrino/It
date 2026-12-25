@@ -1741,6 +1741,52 @@
       B("Der Chef hat angerufen. Ich habe ___ gegeben.", "ihm deine Nummer", "deine Nummer ihm", "Der Chef", "*Deine Nummer* va con su nombre → adelante, a quién: *ihm deine Nummer*."),
       A("Mein Handy? Meine Schwester hat ___ geliehen.", "es mir", "mir es", "Mein Handy", "«Me **lo** prestó» → primero la cosa, *es mir*."),
       B("Meine Schwester ist sehr nett. Sie hat ___ geliehen.", "mir hundert Euro", "hundert Euro mir", "Meine Schwester", "*Hundert Euro* va con su nombre → adelante, a quién: *mir hundert Euro*.")
+    ] },
+
+    { id: "aendernwechseln", week: 28, title: "ändern o wechseln", sub: "«cambiar»: ¿la misma cosa queda distinta (ändern) o ponés otra (wechseln)?", items: [
+      A("Der letzte Satz klingt nicht gut. Ich muss ihn ___.", "ändern", "wechseln", "ihn", "El texto es el mismo, con otra oración adentro → *ändern*."),
+      B("Ihr Arzt ist nie da, deshalb will sie den Arzt ___.", "wechseln", "ändern", "den Arzt", "Cambiar **de** médico → *wechseln*."),
+      A("Das Rezept ist zu süß. Wir ___ es ein bisschen.", "ändern", "wechseln", "ein bisschen", "La receta queda distinta, no es otra → *ändern*."),
+      B("Dieses Gespräch macht mich traurig. Können wir das Thema ___?", "wechseln", "ändern", "das Thema", "Cambiar **de** tema → *wechseln*."),
+      A("Man kann die Vergangenheit nicht ___.", "ändern", "wechseln", "die Vergangenheit", "El pasado es uno solo: no hay otro para poner → *ändern*."),
+      B("Kannst du mir zwanzig Euro ___? Ich brauche Münzen.", "wechseln", "ändern", "Münzen", "Un billete por monedas → *wechseln*."),
+      A("Die Regierung will das Gesetz ___, denn es ist zu alt.", "ändern", "wechseln", "das Gesetz", "La ley sigue, con otro texto → *ändern*."),
+      B("Unser Sohn ist unglücklich und möchte die Schule ___.", "wechseln", "ändern", "die Schule", "Cambiar **de** escuela → *wechseln*."),
+      A("Der Schneider muss die Hose ___, sie ist zu lang.", "ändern", "wechseln", "zu lang", "Es el mismo pantalón, más corto → *ändern*."),
+      B("Im November müssen wir die Reifen ___.", "wechseln", "ändern", "die Reifen", "Se sacan unas gomas y se ponen otras → *wechseln*."),
+      A("Du musst dein Verhalten ___, sonst verlierst du alle Freunde.", "ändern", "wechseln", "dein Verhalten", "Seguís siendo vos, y te portás distinto → *ändern*."),
+      B("Auf der Autobahn darf man hier nicht die Spur ___.", "wechseln", "ändern", "die Spur", "Cambiar **de** carril → *wechseln*."),
+      A("Wegen des Regens mussten sie das Programm ___.", "ändern", "wechseln", "das Programm", "El programa es el mismo, con retoques → *ändern*."),
+      B("Die Batterie ist leer, du musst sie ___.", "wechseln", "ändern", "Batterie", "Sacás una y ponés otra → *wechseln*."),
+      A("Ich möchte den Titel meiner Arbeit ___.", "ändern", "wechseln", "den Titel", "El trabajo es el mismo y queda distinto → *ändern*."),
+      B("Nach zehn Jahren wollte er den Beruf ___.", "wechseln", "ändern", "den Beruf", "Cambiar **de** profesión → *wechseln*."),
+      A("Das ist entschieden, daran kann niemand etwas ___.", "ändern", "wechseln", "etwas", "Que algo quede distinto → *ändern*."),
+      B("Die Straße ist hier laut. Wollen wir die Seite ___?", "wechseln", "ändern", "die Seite", "Cambiar **de** vereda → *wechseln*."),
+      A("Sie wollen ihr Leben ___ und weniger arbeiten.", "ändern", "wechseln", "ihr Leben", "La vida es una: queda distinta → *ändern*."),
+      B("Mein Handyvertrag ist zu teuer, ich will den Anbieter ___.", "wechseln", "ändern", "den Anbieter", "Cambiar **de** compañía → *wechseln*.")
+    ] },
+
+    { id: "lassenverlassen", week: 36, title: "lassen o verlassen", sub: "«dejar»: ¿lo permitís o no lo tocás (lassen), o te vas (verlassen)?", items: [
+      A("Meine Eltern ___ mich nicht allein reisen.", "lassen", "verlassen", "reisen", "Permitir que alguien haga algo → *lassen*."),
+      B("Bitte ___ Sie sofort das Gebäude!", "verlassen", "lassen", "das Gebäude", "Irse de un lugar → *verlassen*."),
+      A("Du kannst deine Jacke hier ___.", "lassen", "verlassen", "hier", "No llevársela, dejarla donde está → *lassen*."),
+      B("Wegen des Krieges mussten sie ihr Land ___.", "verlassen", "lassen", "ihr Land", "Irse de un lugar → *verlassen*."),
+      A("Wir ___ die Kinder heute länger spielen.", "lassen", "verlassen", "spielen", "Permitir → *lassen*."),
+      B("Er will seine Frau nach zwanzig Jahren ___.", "verlassen", "lassen", "seine Frau", "Irse de al lado de una persona → *verlassen*."),
+      A("___ wir das Licht an, es ist noch dunkel.", "Lassen", "Verlassen", "das Licht", "No tocarlo, que siga prendido → *lassen*."),
+      B("Die Gäste ___ das Hotel meistens vor zehn Uhr.", "verlassen", "lassen", "das Hotel", "Irse de un lugar → *verlassen*."),
+      A("Kannst du mich bitte in Ruhe ___?", "lassen", "verlassen", "in Ruhe", "Dejar tranquilo, no tocar → *lassen*."),
+      B("Junge Leute ___ das Dorf, weil es keine Arbeit gibt.", "verlassen", "lassen", "das Dorf", "Irse de un lugar → *verlassen*."),
+      A("Wir ___ das Auto stehen und gehen zu Fuß.", "lassen", "verlassen", "stehen", "Que se quede donde está → *lassen*."),
+      B("Die Ratten ___ das sinkende Schiff.", "verlassen", "lassen", "das sinkende Schiff", "Se van del barco → *verlassen*."),
+      A("Heute Abend ___ wir den Hund im Haus schlafen.", "lassen", "verlassen", "schlafen", "Permitir → *lassen*."),
+      B("Um acht Uhr ___ die letzten Angestellten das Büro.", "verlassen", "lassen", "das Büro", "Irse de un lugar → *verlassen*."),
+      A("Du musst das Fleisch noch zehn Minuten ruhen ___.", "lassen", "verlassen", "ruhen", "No tocarla → *lassen*."),
+      B("Er durfte den Raum während der Prüfung nicht ___.", "verlassen", "lassen", "den Raum", "Irse de un lugar → *verlassen*."),
+      A("Warum ___ sie ihren Sohn nie allein kochen?", "lassen", "verlassen", "kochen", "Permitir → *lassen*."),
+      B("Viele Ärzte ___ das Krankenhaus und eröffnen eine Praxis.", "verlassen", "lassen", "das Krankenhaus", "Irse de un lugar → *verlassen*."),
+      A("___ Sie mich bitte ausreden!", "Lassen", "Verlassen", "ausreden", "Permitir que termine de hablar → *lassen*."),
+      B("Mit achtzehn wollte sie ihr Elternhaus ___.", "verlassen", "lassen", "ihr Elternhaus", "Irse de un lugar → *verlassen*.")
     ] }
   ];
 

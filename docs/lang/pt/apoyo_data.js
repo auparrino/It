@@ -63,6 +63,9 @@
     "duel:chegandoterminada": [[42, "Reducida de gerundio"], [42, "Reducida de participio"]],
     "duel:apesarembora": [47, "Contraargumentar"],
     "duel:amanhadiaseguinte": [31, "Pronombres, lugar y tiempo"],
+    "duel:maumal": [46, "Suenan igual y se escriben distinto: mau, mal"],
+    "duel:mudartrocar": [22, "Cambiar: mudar ou trocar"],
+    "duel:tentarexperimentar": [25, "Probar: experimentar, tentar, provar"],
     /* «La misma frase, otro sentido» */
     "sent:se-01": [4, "Describir a alguien: ser, estar, ter"],
     "sent:se-02": [7, "¿Cuándo? em, no, às, daqui a"],
@@ -117,7 +120,7 @@
     "capire:clitico": [[33, "Ênclise por defecto"], [16, "Directo e indirecto"]],
     "capire:assistir": [35, "assistir a / assistir"],
     "capire:maisqueperfeito": [[41, "La trampa: -ra no es subjuntivo"], [41, "Cómo se forma"]],
-    "capire:variante": [[46, "Gramática: tres diferencias"], [46, "Léxico: ônibus o autocarro"]],
+    "capire:encontro": [46, "Una letra y dice otra cosa: comprimento, cumprimento"],
     /* los calcos: «Suena bien, ¿pero se dice?» */
     "calco:ca-01": [[3, "El artículo definido: o, a, os, as"], [3, "em + artículo: no, na, nos, nas"]],
     "calco:ca-02": [5, "A gente = nosotros"],

@@ -75,5 +75,5 @@ Las semanas 1-6 están en `curso.py`; de la 7 a la 52, cada una en
 | 48 | Stolz auf, abhängig von | C1 | Régimen: adjetivos y sustantivos con preposición (stolz auf, abhängig von, Interesse an, Angst vor…), verbos con genitivo (gedenken, bedürfen) | Psicología, relaciones |
 | 49 | Es ist davon auszugehen | C1 | Lengua académica: construcciones impersonales, Funktionsverbgefüge avanzados (zur Diskussion stellen, in Betracht ziehen), *sein* / *haben* + zu | Trabajos académicos, exposiciones |
 | 50 | Kurz gesagt | C1 | Cohesión del texto: remisiones (dies, ersteres / letzteres, wobei, womit), conectores textuales, resumir y referir | Resumir textos, informes |
-| 51 | Grüezi und Servus | C1 | Variedades: Austria y Suiza, coloquial del norte y del sur, falsos amigos con el castellano | Viajar y entender acentos |
+| 51 | Falsche Freunde | C1 | El alemán hablado (haste, kannste, nich), falsos amigos con el castellano; Austria, Suiza, norte y sur, para leer |
 | 52 | Die Prüfung | C1 | Repaso final integrador estilo Goethe C1: casos, Konjunktiv, pasiva, conectores, registro | El examen |

@@ -69,13 +69,13 @@ course.weeks.forEach(function (w, k) {
   });
   var bl = w.lesson.blocks, seen = {};
   w.parts.forEach(function (p, pk) {
-    ok(p.items.length > 0, tag + ": la parte " + (pk + 1) + " tiene ejercicios");
+    ok(p.items.length > 0 || p.blocks.every(function (i) { return bl[i].leer; }), tag + ": la parte " + (pk + 1) + " tiene ejercicios");
     p.blocks.forEach(function (i) { ok(bl[i] && !seen[i], tag + ": bloque " + i + " en una sola parte"); seen[i] = 1; });
   });
   ok(Object.keys(seen).length === bl.length, tag + ": todos los bloques en alguna parte");
   bl.forEach(function (b, i) {
     ok(b.h && b.r, tag + " bloque " + i + ": título y regla");
-    ok((b.q || []).length >= 1, tag + " bloque " + i + ": chequeo a mano");
+    ok(b.leer ? !(b.q || []).length : (b.q || []).length >= 1, tag + " bloque " + i + ": chequeo a mano");
     (b.q || []).concat(b.qq || []).forEach(function (q) {
       ok(q.options.indexOf(q.answer) >= 0 && new Set(q.options).size === q.options.length, tag + " bloque " + i + ": chequeo «" + q.prompt + "»");
     });
@@ -84,7 +84,7 @@ course.weeks.forEach(function (w, k) {
   for (var r = 0; r < 5; r++) {
     var st = Lez.steps(w.lesson, Math.random, w.week, null, null);
     var quiz = st.filter(function (x) { return x.kind === "quiz"; });
-    ok(quiz.length >= bl.length, tag + ": la lección tiene un chequeo por bloque (" + quiz.length + ")");
+    ok(quiz.length >= bl.filter(function (b) { return !b.leer; }).length, tag + ": la lección tiene un chequeo por bloque (" + quiz.length + ")");
     quiz.forEach(function (x) {
       // exact text: in German the capital is the lesson (das Hotel / das hotel, Sie / sie)
       var o = x.q.options.map(String);

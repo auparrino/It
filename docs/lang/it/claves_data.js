@@ -645,6 +645,23 @@
       clave: "*Va* es nuestro «el formulario **va** firmado»: tiene que ser así. *Viene* solo cuenta: siempre se le puede agregar quién, *viene firmato **dal** direttore*." },
     { id: "benche-o-anche-se", week: 49, b: { "49.7": "Calcos del español" }, d: ["bencheanchese"], pide: "¿El verbo es de duda (sia, abbia), o es un dato (è, ha)?",
       g: [["benché sia, benché abbia", "de duda", "=aunque **sea** tarde"], ["anche se è, anche se ha", "un dato", "=aunque **es** tarde"]],
-      clave: "Los dos son «aunque». *Anche se* trae el *se* de «si» y va con el verbo de todos los días; *benché* suena a libro y pide el de «aunque **sea**»." }
+      clave: "Los dos son «aunque». *Anche se* trae el *se* de «si» y va con el verbo de todos los días; *benché* suena a libro y pide el de «aunque **sea**»." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "laguito", week: 46, b: { "46.4": "Interfijos" },
+      clave: "La **h** es la **u** de «lag**u**ito»: está para que la *g* no cambie de sonido. *Lago, la**gh**etto*; *albergo, alber**gh**etto*." },
+    { id: "rossetto", week: 46, b: { "46.5": "Contraste" },
+      clave: "En castellano achicás cualquier cosa; en italiano, desconfiá: *casetta* es casita, pero *rossetto* no es «rojito»: es el **lápiz de labios**." },
+    { id: "en-caso-de-que", week: 49, b: { "49.1": "Conectores" },
+      clave: "Donde vos decís «haya» o «vea», ellos también: «en caso de que **haya**», *qualora ci **siano***; «sin que me **vea**», *senza che mi **veda***." },
+    { id: "cabe-decir", week: 49, b: { "49.2": "Las fórmulas" },
+      clave: "Son «**cabe decir que**» y «**se trata de**»: *va detto che*, *si tratta di*. Nadie firma la opinión, y por eso suena a informe." },
+
+    // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
+    { id: "suena-o-toca", week: 23, b: { "23.6": "Probar y tocar" }, d: ["suonaretoccare"], pide: "¿Suena, o hay una mano o un turno?",
+      g: [["suonare", "suena: música, timbre", "=**toca** la guitarra"], ["toccare", "una mano, o un turno", "=no lo **toques**; te **toca**"]],
+      clave: "*Suonare* es «**sonar**»: si hace ruido, va ése. Y *assaggiare* es pariente de «ensayar»: un bocado de prueba. Todo lo demás se *prova*." },
+    { id: "la-palabrita-manda", week: 42, b: { "42.10": "Via, su" },
+      clave: "Decimos «salir **para afuera**» y el «para afuera» sobra. Acá la palabrita manda: *butto la palla*, tiro la pelota; *butto **via** la palla*, la tiro a la basura." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

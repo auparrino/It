@@ -23,8 +23,7 @@ s40 b0 «Cinco maneras de decir lo mismo» | Das Gerät muss repariert werden. |
 s44 b1 «Comida: Tomaten, Wurst, Keks, Senf» | me parece raro | es lo que significa «Das kommt mir spanisch vor», no «Das ist mir Wurst»
 s44 b6 «Refranes: Sprichwörter» | Übung macht den Meister. | es «la práctica hace al maestro», y se pide «de tal palo, tal astilla»
 s44 b6 «Refranes: Sprichwörter» | Aller Anfang ist schwer. | es «todo comienzo es difícil», y se pide «de tal palo, tal astilla»
-s51 b5 «Cómo suena el alemán hablado» | Hattest du Zeit? | haste es hast du, presente; hattest du es el pasado
-de51-033 | Ich hatte keine Zeit. | hab es presente (habe); hatte es el pasado
+s51 b0 «Cómo suena el alemán hablado» | Hattest du Zeit? | haste es hast du, presente; hattest du es el pasado
 de07-052 | Quiero aprender alemán. | Ich kann Deutsch es «sé alemán»; querer sería ich will
 de27-017 | Pasiva: «es ...-do». | la oración lleva infinitivo (kommen): es futuro
 de27-017 | Verbo solo: «llegar a ser». | la oración lleva infinitivo (kommen): es futuro

@@ -72,6 +72,7 @@
     "duel:akrivis": [34, "Ακριβής, ακριβές: adjetivos en -ής"],
     "duel:poiotita": [36, "Η ποιότητα: la «-dad» del castellano"],
     "duel:sygcharsyllyp": [38, "Συγχαρητήρια, περαστικά, συλλυπητήρια: la vida y la muerte"],
+    "duel:antina": [35, "Αντί να, αντί για, προκειμένου να: en vez de, con el fin de"],
     "sent:se-01": [5, "Con las personas también: Ξέρω τον Νίκο"],
     "sent:se-02": [10, "Los de todos los días: πλένομαι, έρχομαι, χρειάζομαι…"],
     "sent:se-03": [10, "πριν y μετά: antes y después"],
