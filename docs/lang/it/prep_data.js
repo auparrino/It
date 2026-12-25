@@ -453,7 +453,7 @@
         { s: "Qual è la differenza ___ un caffè e un cappuccino?", a: "tra", o: ["tra", "per", "con"], u: 4,
           why: "*la differenza tra* una cosa y otra." }
       ] },
-    { p: "senza", vin: "rg-sin", week: 9, es: "sin",
+    { p: "senza", vin: "sin", week: 9, es: "sin",
       idea: "Lo contrario de *con*: falta una cosa, una persona o una acción.",
       caso: "",
       junta: [],

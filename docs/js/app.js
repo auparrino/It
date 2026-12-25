@@ -2826,7 +2826,7 @@
   function renderRule(b, i, st) {
     var dos = st && st.chunks > 1, primera = !dos || !st.chunk, ultima = !dos || st.chunk === st.chunks - 1;
     var nh = primera ? noticeHead(i) : "";
-    var html = '<section class="blk">' + stepBadge("📐", dos ? "La regla · " + (st.chunk + 1) + " de " + st.chunks : "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") + (primera && b.clave && window.Claves ? Claves.tarjeta(b.clave) : "") +
+    var html = '<section class="blk">' + stepBadge(b.leer ? "📖" : "📐", b.leer ? "Para leer" : dos ? "La regla · " + (st.chunk + 1) + " de " + st.chunks : "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") + (primera && b.clave && window.Claves ? Claves.tarjeta(b.clave) : "") +
       reglaHtml(b.r, "solo", dos ? st.desde : 0, dos ? st.hasta : undefined);
     if (!ultima) return html + "</section>";
     (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });

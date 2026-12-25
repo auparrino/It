@@ -464,3 +464,7 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .ficha .rc-line .rc-k { flex: 0 1 auto; max-width: 62%; }
 .ficha .hueco { display: inline-block; min-width: 2.6em; padding: 1px 10px; text-align: center; border: 2px dashed var(--prim); border-radius: 8px; }
 .ficha .hueco.lleno { border-style: solid; border-color: var(--bien); color: var(--bien); }
+/* el ejemplo que va en lugar del dibujo cuando lo que decide es una palabra */
+.vin-ej { display: block; align-content: center; min-height: 58px; margin: 2px 0 6px; padding: 6px 10px; border-radius: 10px; background: color-mix(in srgb, var(--prim) 9%, transparent); font-size: 1rem; line-height: 1.25; font-weight: 400; color: var(--tin); text-align: left; }
+.vin-ej > b, .cl-g .vin-ej > b, .enr-par .no .vin-ej > b { display: inline; text-decoration: none; color: var(--ac); font-weight: 700; }
+.cl-g:has(.vin-ej) figure { display: grid; grid-row: span 2; grid-template-rows: subgrid; gap: 0; } .cl-g.n3 .vin-ej { padding: 6px 7px; font-size: .95rem; }

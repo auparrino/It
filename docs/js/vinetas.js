@@ -38,30 +38,30 @@
     dar: function () { return gente(15, 64) + gente(81, 64, "otro") + '<rect class="lm" x="35" y="24" width="18" height="15" rx="2"/><path class="leg" d="M44 24v15M35 31h18"/>' + flecha(27, 52, 66, 52); },
     decir: function () { return gente(18, 66) + '<path class="lm" d="M36 10h46a7 7 0 0 1 7 7v20a7 7 0 0 1-7 7H50L37 55V44h-1a7 7 0 0 1-7-7V17a7 7 0 0 1 7-7z"/><path class="leg" d="M40 22h38M40 32h24"/>'; },
     "tener que": function () { return '<rect class="lm" x="24" y="10" width="48" height="56" rx="6"/><path class="leg" d="M40 10h16"/><rect class="hueco" x="33" y="24" width="10" height="10" rx="2"/><path class="leg" d="M50 29h14"/><rect class="hueco" x="33" y="44" width="10" height="10" rx="2"/><path class="leg" d="M50 49h14"/><path class="mv" d="M34 28l4 4 8-10"/>'; },
-    conocer: function () { return gente(27, 64) + gente(69, 64, "otro") + '<path class="mv" d="M36 56q12 8 24 0"/><path class="tie" d="M36 26q12-14 24 0"/>'; },
+    conocer: function () { return gente(28, 66) + gente(68, 66, "otro") + '<path class="mv" d="M36 60h24"/><path class="lm" d="M36 8h24a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H46l-8 8v-8h-2a5 5 0 0 1-5-5V13a5 5 0 0 1 5-5z"/><path class="leg" d="M42 18v.01M54 18v.01M42 23q6 4 12 0"/>'; },
     saber: function () { return '<path class="lm" d="M48 8a18 18 0 0 0-10 33q3 3 3 8h14q0-5 3-8A18 18 0 0 0 48 8z"/><path class="leg" d="M42 55h12M44 61h8"/><path class="mv" d="M18 26h-9M78 26h9M26 7l-6-5M70 7l6-5"/>'; },
-    ser: function () { return '<rect class="lm" x="22" y="6" width="52" height="60" rx="4"/>' + gente(48, 55); },
+    ser: function () { return '<rect class="lm" x="8" y="12" width="80" height="48" rx="6"/>' + gente(28, 50) + '<path class="leg" d="M48 26h30M48 36h30M48 46h18"/>'; },
     volverse: function () { return '<circle class="tr" cx="18" cy="52" r="7"/>' + flecha(32, 44, 54, 44) + '<path class="leg" d="M74 66V34"/><path class="lm" d="M74 46q-17-1-16-17 16 1 16 17zM74 38q15-1 15-17-15 1-15 17z"/><path class="leg" d="M62 66h24"/>'; },
     querer: function () { return gente(20, 66) + '<circle class="lm" cx="36" cy="38" r="3"/><circle class="lm" cx="43" cy="31" r="4.500"/><ellipse class="lm" cx="68" cy="22" rx="24" ry="17"/><path class="tr" d="M68 32c-10-7-12-10-12-14 0-6 8-8 12-2 4-6 12-4 12 2 0 4-2 7-12 14z"/>'; },
     beber: function () { return '<path class="lm" d="M28 20h38l-5 46H33z"/><path class="tr" d="M31 38h32l-3 26H34z"/><path class="mv" d="M50 58L62 6h12"/>'; },
     entrar: function () { return suelo(66) + puerta(68, 66) + flecha(8, 44, 62, 44); },
     salir: function () { return suelo(66) + puerta(26, 66) + flecha(32, 44, 88, 44); },
     // los modos: la misma casa, según quién se hace cargo (contrastes.js)
-    hecho: function () { return suelo(64) + casa(66, 64) + gente(24, 64) + '<path class="mv" d="M56 24l7 7 14-16"/>'; },
-    ayer: function () { return '<rect class="lm marco" x="12" y="6" width="72" height="60" rx="3"/><path class="leg" d="M20 56H76"/>' + casa(48, 56) + '<path class="mv" d="M14 20L28 6M70 66l14-14"/>'; },
-    sueno: function () { return gente(17, 68) + '<circle class="lm" cx="28" cy="44" r="3"/><circle class="lm" cx="35" cy="37" r="4.500"/><ellipse class="lm" cx="65" cy="27" rx="29" ry="24"/><path class="mv pun" d="M52 28L65 16 78 28V42H52Z"/>'; },
-    cita: function () { return gente(17, 68, "otro") + '<path class="lm" d="M34 5h50a7 7 0 0 1 7 7v32a7 7 0 0 1-7 7H46L32 62V51a7 7 0 0 1-5-7V12a7 7 0 0 1 7-7z"/><path class="tr" d="M34 21q0-8 7-9v4q-3 1-3 4h3v7h-7zM76 28v7h7q0 8-7 9v-4q3-1 3-4h-3z"/>' + '<path class="pin" d="M46 32L59 20 72 32V43H46Z"/>'; },
+    hecho: function () { return gente(17, 68) + '<circle class="lm" cx="28" cy="44" r="3"/><circle class="lm" cx="35" cy="37" r="4.500"/><ellipse class="lm" cx="65" cy="27" rx="29" ry="24"/><path class="mv" d="M52 28l9 9 18-21"/>'; },
+    ayer: function () { return '<rect class="lm" x="32" y="14" width="52" height="50" rx="5"/><path class="leg" d="M32 28h52M44 8v11M72 8v11"/><path class="mv" d="M48 37l20 18M68 37L48 55"/>' + flecha(26, 46, 6, 46); },
+    sueno: function () { return gente(17, 68) + '<circle class="lm" cx="28" cy="44" r="3"/><circle class="lm" cx="35" cy="37" r="4.500"/><ellipse class="lm" cx="65" cy="27" rx="29" ry="24"/><path class="tr" d="M65 10l5 11 12 1.200-9 8 2.700 11.800L65 36l-10.700 6 2.700-11.800-9-8 12-1.200z"/>'; },
+    cita: function () { return gente(17, 68, "otro") + '<path class="lm" d="M34 5h50a7 7 0 0 1 7 7v32a7 7 0 0 1-7 7H46L32 62V51a7 7 0 0 1-5-7V12a7 7 0 0 1 7-7z"/><path class="tr" d="M38 30q0-13 10-15v5q-4 2-4 6h5v12H38zM52 30q0-13 10-15v5q-4 2-4 6h5v12H52z"/><path class="leg" d="M70 24h12M70 33h8"/>'; },
     duda: function () { return gente(17, 68) + '<circle class="lm" cx="28" cy="44" r="3"/><circle class="lm" cx="35" cy="37" r="4.500"/><ellipse class="lm" cx="65" cy="27" rx="29" ry="24"/><path class="mv" d="M57 21a8.500 8.500 0 1 1 12 8q-4 2-4 7"/><circle class="tr" cx="65" cy="43" r="3.500"/>'; },
-    espera: function () { return suelo(64) + gente(14, 64) + '<path class="tie" d="M28 52H52"/><path class="mv pun" d="M58 48L73 34 88 48V64H58Z"/><circle class="lm" cx="40" cy="18" r="12"/><path class="mv" d="M40 11v7l6 4"/>'; },
-    condicion: function () { return '<path class="leg" d="M4 58H34M66 58H92"/><path class="mv pun" d="M35 58H65"/>' + gente(18, 58) + casa(80, 58) + '<path class="mv" d="M45 20a6 6 0 1 1 8 6q-3 1.500-3 6"/><circle class="tr" cx="50" cy="41" r="3"/>'; },
+    espera: function () { return '<path class="lm" d="M30 8h36v8q0 10-14 20 14 10 14 20v8H30v-8q0-10 14-20-14-10-14-20z"/><path class="tr" d="M36 20h24q-2 7-12 14-10-7-12-14zM34 62q1-9 14-12 13 3 14 12z"/><path class="leg" d="M25 8h46M25 64h46"/>'; },
+    condicion: function () { return '<circle class="mv" cx="17" cy="36" r="10" style="fill:none"/><path class="mv" d="M27 36h25M44 36v8M52 36v8"/><rect class="lm" x="60" y="32" width="30" height="28" rx="5"/><path class="leg" d="M66 32v-8a9 9 0 0 1 18 0v8"/><circle class="pin" cx="75" cy="44" r="3.500"/><path class="leg" d="M75 46v6"/>'; },
     // lo que pide un verbo
     "p-nada": function () { return '<rect class="tr" x="14" y="22" width="34" height="28" rx="5"/><rect class="lm" x="48" y="22" width="34" height="28" rx="5"/>'; },
     "p-a": function () { return '<circle class="tr" cx="16" cy="36" r="8"/>' + flecha(30, 36, 58, 36) + '<circle class="lm" cx="76" cy="36" r="14"/><circle class="pin" cx="76" cy="36" r="4"/>'; },
     "p-de": function () { return '<circle class="tr" cx="18" cy="36" r="8"/><path class="mv" d="M27 36q10-14 20 0t18 0"/><rect class="lm" x="62" y="22" width="26" height="28" rx="5"/>'; },
-    "p-con": function () { return gente(36, 56) + gente(58, 56, "otro") + '<path class="mv" d="M40 48h14"/>'; },
+    "p-con": function () { return gente(34, 50) + gente(60, 50, "otro") + '<path class="mv" d="M42 45h10"/>' + flecha(22, 62, 76, 62); },
     "p-en": function () { return '<path class="lm" d="M26 18v44h44V18"/><circle class="tr" cx="48" cy="44" r="9"/>' + flecha(48, 4, 48, 28); },
     "p-sobre": function () { return '<rect class="lm" x="16" y="46" width="64" height="16" rx="4"/>' + gente(48, 45); },
-    "p-desde": function () { return '<rect class="lm" x="20" y="4" width="56" height="8" rx="3"/><path class="leg" d="M48 12v20"/><path class="tr" d="M34 50a14 14 0 0 1 28 0z"/><circle class="tr" cx="48" cy="55" r="4"/>'; },
+    "p-desde": function () { return '<circle class="lm" cx="24" cy="36" r="15"/><circle class="pin" cx="24" cy="36" r="4"/><circle class="tr" cx="82" cy="36" r="7"/>' + flecha(42, 36, 72, 36); },
     "p-por": function () { return '<rect class="lm" x="34" y="14" width="28" height="44" rx="6"/>' + flecha(8, 36, 88, 36); },
     "p-para": function () { return '<circle class="tr" cx="14" cy="50" r="7"/>' + flecha(26, 46, 60, 30) + '<path class="leg" d="M72 62V10"/><path class="lm" d="M72 10h18l-5 8 5 8H72z"/>'; },
     "p-alrededor": function () { return '<rect class="lm" x="36" y="24" width="24" height="24" rx="4"/><path class="mv" d="M48 8a28 28 0 1 1-25 15"/><path class="head" d="M28 12l-2 14-9-6z"/>'; },
@@ -86,7 +86,7 @@
     // it *verrò*: las dos r llegan sobre ruedas
     verro: { alt: "Las dos r de verrò sobre ruedas, llegando a una casa", d: function () { return '<path class="mv" d="M14 48V22M14 32q5-10 14-9M38 48V22M38 32q5-10 14-9"/><path class="leg" d="M8 52h46"/><circle class="lm" cx="16" cy="60" r="6"/><circle class="lm" cx="44" cy="60" r="6"/>' + flecha(60, 40, 80, 40) + casa(100, 66); } },
     // de *könnte*: los puntos de la ö son lo que se imagina
-    koennte: { alt: "La ö de könnte: los dos puntos son burbujas de pensamiento", d: function () { return '<circle class="lm" cx="38" cy="48" r="17"/><circle class="tr" cx="30" cy="22" r="4"/><circle class="tr" cx="46" cy="22" r="4"/><circle class="lm" cx="60" cy="18" r="3.500"/><ellipse class="lm" cx="90" cy="20" rx="25" ry="15"/><path class="tie" d="M78 20h24"/>'; } },
+    koennte: { alt: "Una ö: los dos puntos salen de un globo de pensamiento, donde hay una estrella", d: function () { return '<circle class="tinta" cx="26" cy="50" r="14"/><circle class="tr" cx="19" cy="24" r="4.500"/><circle class="tr" cx="33" cy="24" r="4.500"/><circle class="lm" cx="47" cy="30" r="3"/><circle class="lm" cx="56" cy="25" r="4.500"/><ellipse class="lm" cx="88" cy="26" rx="27" ry="21"/><path class="tr" d="M88 11l4.500 10 11 1-8 7.500 2.500 10.500L88 34.500 78 40l2.500-10.500-8-7.500 11-1z"/>'; } },
     // de *könne*: la e del final, en la boca de otro
     koenne: { alt: "La e final de könne, adentro de un globo de diálogo", d: function () { return gente(16, 68, "otro") + '<path class="lm" d="M40 6h64a8 8 0 0 1 8 8v30a8 8 0 0 1-8 8H52L36 62V50a8 8 0 0 1-4-6V14a8 8 0 0 1 8-8z"/><path class="mv" d="M60 30h22a11 11 0 1 0-4 9"/><path class="tinta" d="M44 30h6"/>'; } },
     // it *dipende da*: se cuelga; *conta su*: se apoya
@@ -109,7 +109,9 @@
   function svg(ancho, d, alt, clase) {
     return '<svg class="mapa-svg vin' + (clase ? " " + clase : "") + '" viewBox="0 0 ' + ancho + ' 72" ' + (alt ? 'role="img" aria-label="' + alt + '"' : 'aria-hidden="true"') + ">" + d + "</svg>";
   }
-  function verbo(es, clase) { return ESCENAS[es] ? svg(96, ESCENAS[es](), "", clase) : ""; }
+  // «=a pesar de **la lluvia**»: what no picture can say, an example in Spanish with the piece that decides marked
+  function ejemplo(t, clase) { return '<span class="vin-ej' + (clase ? " " + clase : "") + '">' + t.slice(1).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>") + "</span>"; }
+  function verbo(es, clase) { if (String(es).charAt(0) === "=") return ejemplo(es, clase); return ESCENAS[es] ? svg(96, ESCENAS[es](), "", clase) : ""; }
   function letra(id) { return LETRAS[id] ? svg(120, LETRAS[id].d(), LETRAS[id].alt, "letra") : ""; }
 
   // the dictionary of meanings (vinetas_dic.js) adds its own

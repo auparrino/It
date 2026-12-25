@@ -289,7 +289,7 @@
       ]
     },
     {
-      p: "χωρίς", vin: "rg-sin",
+      p: "χωρίς", vin: "sin",
       week: 5,
       es: "sin",
       idea: "Lo contrario de *με*: lo que falta, lo que no llevás, lo que no hacés.",

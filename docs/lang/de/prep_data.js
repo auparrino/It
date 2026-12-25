@@ -54,7 +54,7 @@
         { s: "Es ist 8:55 Uhr. Der Kurs fängt ___ fünf Minuten an.", a: "in", o: ["in", "vor", "seit"], u: 4, why: "Todavía falta: dentro de cinco minutos → *in*." }
       ] },
 
-    { p: "an", vin: "p-frente", week: 6, es: "en, junto a, a",
+    { p: "an", vin: "p-pegado", week: 6, es: "en, junto a, a",
       idea: "Pegado a algo: a un borde, a una pared, a un día.",
       caso: "Dos casos: dativo si estás ahí (wo?: *am Fenster*), acusativo si vas hasta ahí (wohin?: *ans Fenster*). Con tiempo, dativo; con un verbo, el caso se aprende con el verbo.",
       junta: [["dem", "am", 14], ["das", "ans", 14]],
@@ -671,7 +671,7 @@
         { s: "Viele Leute protestieren ___ die hohen Mieten.", a: "gegen", o: ["gegen", "ohne", "an"], u: 0, why: "*protestieren gegen* + acusativo: están en contra." }
       ] },
 
-    { p: "ohne", vin: "rg-sin", week: 20, es: "sin",
+    { p: "ohne", vin: "sin", week: 20, es: "sin",
       idea: "Lo que falta: una cosa, una persona o una acción.",
       caso: "Siempre acusativo: *ohne meinen Bruder, ohne dich*.",
       junta: [],

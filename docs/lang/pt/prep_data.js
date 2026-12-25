@@ -202,7 +202,7 @@
         { s: "Ontem eu sonhei ___ você.", a: "com", o: ["com", "de", "em"], u: 4, why: "*sonhar com*, como «soñar con»." }
       ] },
 
-    { p: "sem", vin: "rg-sin", week: 6, es: "sin",
+    { p: "sem", vin: "sin", week: 6, es: "sin",
       idea: "Lo que falta: es lo contrario de *com*.",
       caso: "",
       junta: [],

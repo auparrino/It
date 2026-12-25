@@ -561,6 +561,7 @@
 
   // Another check of the same block, not the one given (the review).
   function check(b, rnd, week, not) {
+    if (b.leer) return null;
     var av = {}, k = not && qkey(not);
     if (k) av[k] = 1;
     var qs = (b.q || []).concat(b.qq || []).filter(function (q) { return qkey(q) !== k; });
@@ -621,7 +622,7 @@
         for (var c = 0; c < n; c++) {
           var from = c * size, to = Math.min(rows.length, from + size);
           out.push({ kind: "table", i: i, from: from, to: to, chunk: c, chunks: n });
-          if (n > 1 && c < n - 1) {
+          if (n > 1 && c < n - 1 && !b.leer) {
             // one of the block's own checks, while there is another left for the end
             // whose answer has been on the screen: the rest of the table comes later
             var vistas = " " + llano(JSON.stringify([lesson.intro, lesson.blocks.slice(0, i), b.ex, b.r, b.h, b.table.head, rows.slice(0, to)])) + " ";
@@ -633,6 +634,7 @@
         }
       }
       if (b.warn || b.tip) out.push({ kind: "trap", i: i });
+      if (b.leer) return;                       // only to read (an accent, another country): nothing asked
       // The first generator with a check not asked yet in this lesson (the
       // whole table after its parts, a «q» already seen).
       // The form in its sentence before the table cell: every other block, so

@@ -23,7 +23,8 @@
 
   function baja(s) { return String(s == null ? "" : s).toLowerCase().trim(); }
   function mezcla(a, rnd) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor((rnd || Math.random)() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function vin(g, clase) { return root.Vinetas && g ? root.Vinetas.verbo(g.vin, clase) : ""; }
+  // a preposition says it better than a scheme of it
+  function vin(g, clase) { return root.Vinetas && g && !/^p-/.test(g.vin) ? root.Vinetas.verbo(g.vin, clase) : ""; }
   function fila(e, v) { return e.verbos.filter(function (r) { return r[0] === v; })[0] || null; }
   // What the Spanish puts there: one group may stand for two («a» and «en»).
   function es1(g, cast) { return !!g.cast && !!cast && g.cast.split("|").indexOf(cast.split(" ")[0]) >= 0; }
@@ -223,7 +224,7 @@
       '<div class="enr-t enr-m"><table><thead><tr><th></th>' + e.g.map(function (g) { return "<th>" + vin(g) + "</th>"; }).join("") + "</tr></thead><tbody>" + e.tabla.map(function (t) { return "<tr><td><small>" + H.lang(t[0]) + "</small></td>" + t.slice(1).map(function (c) { return "<td><b>" + H.lang(c) + "</b></td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>" + (e.nota ? '<p class="muted small">' + mk(e.nota) + "</p>" : "");
     return ["sin", "con", "otra", "igual"].map(function (s) {
       var l = e.verbos.filter(function (r) { return r[3] === s; }); if (!l.length) return "";
-      return '<details class="enr-d"' + (s === "igual" ? "" : " open") + '><summary>' + (root.Vinetas ? root.Vinetas.verbo("rg-" + s) : "") + "<span>" + SEC[s][0] + "</span></summary><ul class=\"enr-r\">" + l.map(function (r) {
+      return '<details class="enr-d"' + (s === "igual" ? "" : " open") + '><summary>' + "<span>" + SEC[s][0] + "</span></summary><ul class=\"enr-r\">" + l.map(function (r) {
         var g = e.g[r[2]]; return "<li><span>" + mk(r[1]) + "</span><span><i>" + H.lang(r[0]) + "</i>" + (g.p ? " <b>" + H.lang(g.p) + "</b>" : g.marca ? ' <b class="nada">' + esc(g.marca) + "</b>" : ' <b class="nada" aria-label="sin nada">∅</b>') + (r[5] && !e.frase ? " " + H.lang(r[5]) : "") + "</span></li>"; }).join("") + "</ul></details>";
     }).join("");
   }

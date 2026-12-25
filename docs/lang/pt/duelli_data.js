@@ -1416,29 +1416,6 @@
       B("Meu tio mandava as crianças irem para ___, longe da rua.", "lá", "cá", "longe da rua", "Contado desde afuera, y lejos → *lá*."),
       A("A professora disse: «Leiam ___ texto em casa».", "este", "aquele", "Leiam", "La profesora tiene el texto en la mano → *este*."),
       B("A professora pediu que lêssemos ___ texto em casa.", "aquele", "este", "pediu que lêssemos", "Lo contás vos, después → *aquele*.")
-    ] },
-
-    { id: "brasilportugal", week: 46, title: "Brasil o Portugal", sub: "¿quién habla: alguien de Brasil (ônibus, celular) o de Portugal (autocarro, telemóvel)?", items: [
-      A("Peguei o ___ para Copacabana e desci na praia.", "ônibus", "autocarro", "Copacabana", "Copacabana está en Río → *ônibus*."),
-      B("Apanhei o ___ no Porto e saí na Ribeira.", "autocarro", "ônibus", "no Porto", "Porto está en Portugal, y *apanhar* también lo dice → *autocarro*."),
-      A("Você viu meu ___? Estava na mesa.", "celular", "telemóvel", "Você viu", "*Você* para un amigo: Brasil → *celular*."),
-      B("Viste o meu ___, pá? Estava na mesa.", "telemóvel", "celular", "pá", "*Pá* y *viste*, con *tu*: Portugal → *telemóvel*."),
-      A("O ___ de São Paulo para o interior acabou há anos.", "trem", "comboio", "São Paulo", "São Paulo: Brasil → *trem*."),
-      B("O ___ de Lisboa para Sintra sai às dez.", "comboio", "trem", "Lisboa", "Lisboa: Portugal → *comboio*."),
-      A("A gente tomou ___ na padaria em Salvador.", "café da manhã", "pequeno-almoço", "A gente", "*A gente* y Salvador: Brasil → *café da manhã*."),
-      B("Tomámos o ___ num café de Coimbra.", "pequeno-almoço", "café da manhã", "Coimbra", "*Tomámos*, con tilde, y Coimbra: Portugal → *pequeno-almoço*."),
-      A("Com licença, onde fica o ___? Tô apertado, cara!", "banheiro", "casa de banho", "cara", "*Tô* y *cara*: Brasil → *banheiro*."),
-      B("Se faz favor, menina, onde é a ___ neste restaurante?", "casa de banho", "banheiro", "Se faz favor", "*Se faz favor*: Portugal → *casa de banho*."),
-      A("Tá calor demais, vou comprar um ___ na praia de Ipanema.", "sorvete", "gelado", "Ipanema", "*Tá* e Ipanema: Brasil → *sorvete*."),
-      B("Está imenso calor, vou comprar um ___ em Cascais.", "gelado", "sorvete", "Cascais", "*Imenso* y Cascais: Portugal → *gelado*."),
-      A("O que você está ___ aí, menino?", "fazendo", "a fazer", "você está", "*Estar* + *-ndo*: Brasil → *fazendo*."),
-      B("O que é que estás ___ aí, miúdo?", "a fazer", "fazendo", "miúdo", "*Miúdo* y *estás*: Portugal → *a fazer*."),
-      A("O ___ do Flamengo fez três gols no Maracanã.", "time", "equipa", "Maracanã", "El Maracaná está en Río → *time*."),
-      B("A ___ do Benfica marcou três golos na Luz.", "equipa", "time", "Benfica", "Benfica es de Lisboa, y *golos* también lo dice → *equipa*."),
-      A("Aquela ___ de Belo Horizonte canta muito bem, cara!", "garota", "rapariga", "Belo Horizonte", "Belo Horizonte: Brasil → *garota*. En Portugal *rapariga* es normal; en Brasil, ojo."),
-      B("Conheces aquela ___ de Braga, a irmã do Rui?", "rapariga", "garota", "Braga", "*Conheces* y Braga: Portugal. Allá *rapariga* es «chica», sin nada feo → *rapariga*."),
-      A("Ele vestiu um ___ azul para a entrevista em Brasília.", "terno", "fato", "Brasília", "Brasilia → *terno*. Un *fato*, en Brasil, es un hecho."),
-      B("Ele vestiu um ___ azul para o casamento em Faro.", "fato", "terno", "Faro", "Faro está en el Algarve: Portugal → *fato*, un traje.")
     ] }
   ];
   root.DUELLI_DATA = { DUELLI: DUELLI };
