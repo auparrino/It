@@ -50,7 +50,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Del participio simple al extendido",
-                "r": "Entre el artículo y el participio pueden ir **complementos**: tiempo, lugar, agente, objeto. *die Mail* → *die geschriebene Mail* → *die gestern geschriebene Mail* → *die gestern von ihm geschriebene Mail*. Lo que en castellano va **después** del sustantivo («escrito por él ayer»), en alemán va **antes**, en el orden de una subordinada: el participio, como el verbo, **al final**.",
+                "r": "Nosotros decimos «el mail escrito ayer por él». El alemán mete todo eso adelante, entre el artículo y la cosa: *die **gestern von ihm geschriebene** Mail*. Es típico de diarios e informes.",
+                "p": ["El verbo en *-t*, *-en* o *-nd* va último, pegado a la cosa, y es el que lleva la terminación: *die im Park spielend**en** Kinder*."],
                 "table": {"head": ["Artículo", "Complementos", "Participio + terminación", "Sustantivo"], "rows": [
                     ["die", "gestern von ihm", "geschriebene", "Mail"],
                     ["die", "im Park", "spielenden", "Kinder"],
@@ -63,7 +64,6 @@ WEEK = {
                     ["Die *im Park spielenden* Kinder sind laut.", "Los chicos que juegan en el parque hacen ruido."],
                     ["Ein *seit Jahren geschlossenes* Kino wird jetzt renoviert.", "Un cine cerrado desde hace años está siendo renovado."],
                 ],
-                "warn": "La terminación de adjetivo va **en el participio**, no en los complementos: *die im Park spielend**en** Kinder*. Y el participio va siempre **pegado al sustantivo**: «*die spielenden im Park Kinder*» está mal.",
                 "q": [
                     q("¿Cuál es correcta?", "die im Park spielenden Kinder", ["die im Park spielenden Kinder", "die spielenden im Park Kinder", "die im Park spielend Kinder"],
                       why="Lo que acompaña al participio va antes que él, entre el artículo y *-enden*. Y el participio lleva su terminación."),
@@ -73,14 +73,14 @@ WEEK = {
             },
             {
                 "h": "Cómo leerlo: el corchete",
-                "r": "Artículo y sustantivo forman un **corchete** que encierra todo el atributo. Para leer: **1)** si después del artículo viene algo que **no concuerda** con él (una preposición, un adverbio, otro artículo), alerta; **2)** buscá hacia adelante el **sustantivo** que concuerda con el artículo; **3)** justo antes está el **participio**; **4)** leé en castellano: sustantivo → participio → complementos.",
+                "r": "Si después del artículo viene algo que no pega, como *die im…* o *der um…*, frená. Buscá más adelante la cosa que le corresponde a ese artículo, y empezá a leer por ahí.",
+                "p": ["Por ejemplo, *die im letzten Jahr veröffentlichte Studie*. *Die* espera a *Studie*. Entonces: el estudio, publicado, el año pasado."],
                 "ex": [
                     ["*Die* im letzten Jahr veröffentlicht*e* *Studie* zeigt …", "El estudio publicado el año pasado muestra…"],
                     ["Mit *dem* von der Stadt geplant*en* *Projekt* sind nicht alle einverstanden.", "No todos están de acuerdo con el proyecto planificado por la ciudad."],
                     ["*Die* von den Befragten genannt*en* *Gründe* sind sehr unterschiedlich.", "Los motivos mencionados por los encuestados son muy diversos."],
                 ],
-                "warn": "Dentro del corchete puede haber **otros** artículos y sustantivos que te despistan: en *mit dem von der Stadt geplanten Projekt*, el *dem* no va con *Stadt* (eso es *von der Stadt*), sino con *Projekt*. Fijate en el género y el caso: *dem* → masculino o neutro en dativo → *Projekt*.",
-                "tip": "Si leés en voz alta, hacé una pausa mental después del artículo: «*die* … [im letzten Jahr veröffentlichte] … *Studie*».",
+                "warn": "En el medio puede haber otros artículos. En *mit **dem** von der Stadt geplanten **Projekt***, *der* es de *Stadt*, y *dem*, de *Projekt*.",
                 "q": [
                     q("En *mit dem von der Stadt geplanten Projekt*, *dem* va con…", "Projekt", ["Projekt", "Stadt", "von"],
                       why="*von der Stadt* tiene su propio artículo. *dem* quedó suelto y cierra recién con *Projekt*."),
@@ -90,7 +90,7 @@ WEEK = {
             },
             {
                 "h": "Partizip I → relativa activa",
-                "r": "Un atributo con **Partizip I** se desarma en una **relativa activa**, en el **mismo tiempo** que la oración principal: el sustantivo hace la acción mientras pasa lo otro.",
+                "r": "Si termina en *-nd*, la cosa lo está haciendo: *die im Büro **arbeitenden** Kollegen* son *die Kollegen, **die im Büro arbeiten***.",
                 "table": {"head": ["Atributo", "Relativa"], "rows": [
                     ["die im Park spielenden Kinder", "die Kinder, die im Park spielen"],
                     ["die seit Jahren steigenden Mieten", "die Mieten, die seit Jahren steigen"],
@@ -101,7 +101,7 @@ WEEK = {
                     ["Ich sah die *im Park spielenden* Kinder.", "Vi a los chicos que jugaban en el parque."],
                     ["= Ich sah die Kinder, die im Park *spielten*.", "(el tiempo de la relativa sigue al de la principal)"],
                 ],
-                "warn": "El Partizip I no tiene tiempo propio: lo toma de la oración principal. Si la principal está en pasado, la relativa también: *Ich sah die Kinder, die im Park spielten.*",
+                "warn": "Si el resto está en pasado, esto también: *ich sah die spielenden Kinder* es «los chicos que jugaban».",
                 "q": [
                     q("*die im Büro arbeitenden Kollegen* =", "die Kollegen, die im Büro arbeiten", ["die Kollegen, die im Büro arbeiten", "die Kollegen, die im Büro gearbeitet haben", "die Kollegen, die im Büro gearbeitet werden"],
                       why="El participio en *-d* es activo y al mismo tiempo: *die im Büro arbeiten*."),
@@ -109,7 +109,7 @@ WEEK = {
             },
             {
                 "h": "Partizip II con objeto → relativa pasiva",
-                "r": "Un **Partizip II** de un verbo con objeto se desarma en una **relativa en voz pasiva** (semanas 27 y 31). El agente con *von* se queda igual. Si el participio describe un **estado** (*seit Jahren geschlossen*), la relativa va en **Zustandspassiv** con *sein*.",
+                "r": "Si es el de *ge-*, a la cosa se lo hicieron: *das 2010 **gebaute** Stadion* es *das Stadion, das 2010 **gebaut wurde***, que se construyó en 2010.",
                 "table": {"head": ["Atributo", "Relativa"], "rows": [
                     ["die von ihm geschriebene Mail", "die Mail, die von ihm geschrieben wurde"],
                     ["das 2010 gebaute Stadion", "das Stadion, das 2010 gebaut wurde"],
@@ -120,7 +120,7 @@ WEEK = {
                     ["Das *von der Firma entwickelte* Programm ist kostenlos.", "El programa desarrollado por la empresa es gratuito."],
                     ["= Das Programm, das von der Firma entwickelt *wurde* (*worden ist*), ist kostenlos.", "(pasiva en Präteritum o en Perfekt: las dos sirven)"],
                 ],
-                "warn": "El sustantivo **recibe** la acción: la mail no escribe, *es escrita*. Por eso «*die Mail, die von ihm geschrieben hat*» está mal: hace falta *wurde* (o *worden ist*).",
+                "warn": "Si cuenta cómo está desde hace tiempo, va *ist*: *die seit Monaten gesperrte Straße*, *die Straße, die gesperrt **ist***.",
                 "q": [
                     q("*das 2010 gebaute Stadion* =", "das Stadion, das 2010 gebaut wurde", ["das Stadion, das 2010 gebaut wurde", "das Stadion, das 2010 gebaut hat", "das Stadion, das 2010 baut"],
                       why="El estadio no construyó nada, lo construyeron: la relativa va en pasiva, *gebaut wurde*."),
@@ -130,7 +130,7 @@ WEEK = {
             },
             {
                 "h": "Partizip II con sein → relativa activa en Perfekt",
-                "r": "Con los verbos que hacen el **Perfekt con *sein*** (semana 33: *ankommen, steigen, verschwinden*), el Partizip II es **activo**: la relativa va en **Perfekt** (o en Plusquamperfekt, si la principal está en pasado).",
+                "r": "Con los verbos que hacen el pasado con *sein*, la cosa lo hizo sola: *die gestern **gelandete** Maschine* es *die Maschine, die gestern **gelandet ist***, el avión que aterrizó ayer.",
                 "table": {"head": ["Atributo", "Relativa"], "rows": [
                     ["der gestern angekommene Zug", "der Zug, der gestern angekommen ist"],
                     ["die stark gestiegenen Preise", "die Preise, die stark gestiegen sind"],
@@ -141,7 +141,6 @@ WEEK = {
                     ["Die *stark gestiegenen* Preise belasten viele Familien.", "Los precios, que subieron mucho, pesan sobre muchas familias."],
                     ["Der *vor einer Woche verschwundene* Hund ist wieder da.", "El perro que había desaparecido hace una semana volvió."],
                 ],
-                "warn": "Acá no hay pasiva: «*der Zug, der angekommen wurde*» no existe. El tren llegó solo: *der angekommen **ist***.",
                 "q": [
                     q("*die gestern gelandete Maschine* =", "die Maschine, die gestern gelandet ist", ["die Maschine, die gestern gelandet ist", "die Maschine, die gestern gelandet wurde", "die Maschine, die gestern landet"],
                       why="*landen* va con *sein*: el avión aterrizó él mismo, *gelandet ist*. No es pasiva."),
@@ -149,15 +148,16 @@ WEEK = {
             },
             {
                 "h": "El camino inverso: de relativa a participio",
-                "r": "Para escribir con estilo de informe: **1)** sacá el pronombre relativo y el auxiliar (*wird, wurde, ist, sind*); **2)** elegí el participio: relativa activa en presente → **Partizip I**; pasiva o Perfekt con *sein* → **Partizip II**; **3)** poné todo entre artículo y sustantivo, con el participio al final y **terminación de adjetivo**.",
+                "r": "Para escribirlo vos, sacá la palabra que abre y el verbo chico, y meté lo demás adelante: *die Frau, die am Fenster sitzt* pasa a *die **am Fenster sitzende** Frau*.",
+                "p": ["Si lo hace ella, *-nd*. Si se lo hicieron, el de *ge-*.",
+                 "Funciona solo si la cosa manda en esa parte. *Der Mann, **dem** ich geholfen habe* no se puede pasar."],
                 "table": {"head": ["Relativa", "Atributo"], "rows": [
                     ["die Frau, die am Fenster sitzt", "die am Fenster sitzende Frau"],
                     ["das Auto, das letzte Woche repariert wurde", "das letzte Woche reparierte Auto"],
                     ["die Gäste, die gestern angekommen sind", "die gestern angekommenen Gäste"],
                     ["mit der Studie, die im Mai veröffentlicht wurde", "mit der im Mai veröffentlichten Studie"],
                 ]},
-                "warn": "Solo se puede si el pronombre relativo es el **sujeto** (nominativo) de la relativa. *der Mann, **dem** ich geholfen habe* o *das Buch, **das ich** lese* (relativo en acusativo con sujeto *ich*) **no** se convierten: «*der mir geholfene Mann*» no existe. Para *das Buch, das ich lese*, la versión pasiva sí sirve: *das von mir gelesene Buch*.",
-                "tip": "No exageres: más de cuatro o cinco palabras dentro del corchete se vuelve difícil de leer hasta para un alemán. En un mail, la relativa suele ser más clara.",
+                "tip": "Hasta cuatro palabras en el medio se lee bien. Con más, mejor la forma larga.",
                 "q": [
                     q("*die Frau, die am Fenster sitzt* →", "die am Fenster sitzende Frau", ["die am Fenster sitzende Frau", "die am Fenster gesessene Frau", "die sitzende am Fenster Frau"],
                       why="Ella está sentada ahora: Partizip I. Y *am Fenster* se mete antes del participio, no detrás."),
@@ -167,14 +167,15 @@ WEEK = {
             },
             {
                 "h": "En los informes y en la prensa",
-                "r": "Estudios, encuestas e informes están llenos de atributos extendidos, combinados con fórmulas fijas: *laut Angaben* + genitivo (según datos de), *im Vergleich zum Vorjahr* (en comparación con el año anterior), *einen Anstieg / Rückgang verzeichnen* (registrar un aumento / una baja). Los participios sustantivados también abundan: *die Befragten* (los encuestados).",
+                "r": "Los informes juntan esto con frases fijas: ***laut** Angaben*, según los datos; ***im Vergleich zum** Vorjahr*, comparado con el año anterior; ***die Befragten***, los encuestados.",
+                "p": ["Si algo sube, *einen Anstieg verzeichnen*. Si baja, *einen Rückgang verzeichnen*."],
                 "ex": [
                     ["Die *vom Ministerium veröffentlichte* Studie zeigt einen deutlichen Anstieg der Mieten.", "El estudio publicado por el ministerio muestra un aumento marcado de los alquileres."],
                     ["Laut Angaben der Polizei ist die Zahl der *im Straßenverkehr verletzten* Personen gesunken.", "Según datos de la policía, bajó la cantidad de personas heridas en el tránsito."],
                     ["Mehr als die Hälfte der *Befragten* ist mit der *vor zwei Jahren eingeführten* Reform unzufrieden.", "Más de la mitad de los encuestados está disconforme con la reforma introducida hace dos años."],
                     ["Die *im letzten Jahr erhobenen* Daten zeigen einen Rückgang der Arbeitslosigkeit.", "Los datos relevados el año pasado muestran una baja del desempleo."],
                 ],
-                "warn": "*laut* (según) no tiene nada que ver con *laut* (fuerte, ruidoso): *laut Angaben* = según datos. Va con dativo o genitivo (*laut dem Bericht* / *laut des Berichts*), y muchas veces sin artículo: *laut Bericht*.",
+                "warn": "*Laut* delante de una cosa es «según». No tiene que ver con *laut*, ruidoso.",
                 "more": ["En textos formales vas a ver también *zu* + Partizip I: *das zu lösende Problem* = el problema que hay que resolver (*das Problem, das gelöst werden muss*). Lo retomás en la semana 40."],
                 "q": [
                     q("*die Befragten* son…", "los encuestados", ["los encuestados", "las preguntas", "los que preguntan"],
@@ -185,7 +186,7 @@ WEEK = {
             },
             {
              "h": "Dejar: lassen, verlassen, aufhören",
-             "r": "«Dejar» se reparte entre tres. ***lassen***: permitir algo, o no tocarlo (*Lass mich schlafen!*). ***verlassen***: irse de un lugar o de una persona (*Sie verlässt das Haus*). ***aufhören***: dejar **de** hacer algo (*Er hört auf zu rauchen*).",
+             "r": "Permitir, o no tocar algo, es *lassen*: ***lass** mich schlafen!* Irse de un lugar o de alguien, *verlassen*: *er hat die Stadt **verlassen***. Dejar **de** hacer algo, *aufhören zu*: ***hör auf zu** schreien!*",
              "table": {
               "head": [
                "Verbo",
@@ -238,8 +239,7 @@ WEEK = {
                "Con Anna se puede contar."
               ]
              ],
-             "warn": "*sich verlassen auf* es casi lo contrario de *verlassen*: *Ich verlasse dich*, te dejo; *Ich verlasse mich auf dich*, cuento con vos.",
-             "tip": "Si en castellano hay un «dejar **de**», siempre es *aufhören*: *aufhören zu arbeiten*, *mit dem Rauchen aufhören*.",
+             "warn": "*Ich verlasse **dich*** es «te dejo». *Ich verlasse **mich auf** dich*, «cuento con vos». Casi lo contrario.",
              "q": [
               {
                "prompt": "«Dejó la ciudad en 2010.»",
@@ -265,7 +265,7 @@ WEEK = {
             },
             {
              "h": "Zu Hause angekommen, …: el participio que abre la oración",
-             "r": "Un participio con sus compañeros reemplaza a toda una subordinada, como en castellano: *Zu Hause angekommen, rief er an* («llegado a casa, llamó»). El participio va **al final** de su grupo y sin terminación. Como el grupo ocupa el primer lugar, después de la coma viene **el verbo**.",
+             "r": "Como nuestro «llegado a casa, la llamó»: ***zu Hause angekommen**, rief er sie an*. El verbo en *ge-* va al final de su parte, y después de la coma viene el otro.",
              "table": {
               "head": [
                "Qué dice",
@@ -323,8 +323,8 @@ WEEK = {
                "Aparte del tiempo, las vacaciones estuvieron lindas."
               ]
              ],
-             "warn": "El que hace las dos cosas es **el mismo**. *Zu Hause angekommen, klingelte das Telefon* dice que el que llegó a casa fue el teléfono. Si son dos, *Als ich zu Hause ankam, klingelte das Telefon*.",
-             "tip": "Al hablar casi no se usa, salvo las fórmulas: *ehrlich gesagt* y *kurz gesagt* se oyen todos los días.",
+             "warn": "Las dos cosas las hace el mismo. *Zu Hause angekommen, klingelte das Telefon* diría que el que llegó fue el teléfono.",
+             "tip": "Al hablar quedan dos frases hechas: *ehrlich gesagt*, la verdad, y *kurz gesagt*, en resumen.",
              "q": [
               {
                "prompt": "«Llegado a casa, la llamó.»",

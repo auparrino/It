@@ -31,7 +31,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Cómo suena el alemán hablado",
-                "r": "En la conversación rápida, en todo el país, el alemán se **come letras**: cae la *-e* final (*ich hab, ich geh*), se juntan verbo y pronombre (*haste* = *hast du*, *biste* = *bist du*), *ein / einen* se reducen a *'n / 'nen*, *ist* suena *is* y *nicht*, *nich*. No hace falta que lo hables así, pero sí que lo entiendas.",
+                "r": "Al hablar rápido se comen letras: *ich **hab***, ***haste** Zeit?* es *hast du*, ***'nen** Kaffee* es *einen*, *nicht* suena ***nich***. No hace falta que lo digas así, pero sí que lo entiendas.",
                 "table": {"head": ["Oís", "Estándar"], "rows": [
                     ["Hab ich nich gesehen.", "Das habe ich nicht gesehen."],
                     ["Haste mal 'nen Euro?", "Hast du mal einen Euro?"],
@@ -43,8 +43,7 @@ WEEK = {
                 "ex": [
                     ["*Weißte* was? Ich *hab* keine Lust mehr.", "¿Sabés qué? No tengo más ganas."],
                 ],
-                "warn": "En un mail formal o en el examen escrito, nada de esto: *haste, nich, 'n* son marcas de oralidad. En el chat entre amigos, en cambio, son normales.",
-                "tip": "Cuando falta el sujeto al principio (*Hab ich nich gesehen*), casi siempre se cayó un *das* o un *ich*: en la charla el Vorfeld puede quedar vacío.",
+                "warn": "En un mail o en un examen, las palabras enteras.",
                 "q": [
                     q("*Haste Zeit?* =", "Hast du Zeit?", ["Hast du Zeit?", "Hattest du Zeit?", "Habt ihr Zeit?"],
                       why="*hast* y *du* se funden en *haste*, en presente. *Hattest du* sería el pasado, con doble *t*."),
@@ -54,7 +53,7 @@ WEEK = {
             },
             {
                 "h": "Falsos amigos con el castellano",
-                "r": "Algunas palabras alemanas se parecen a palabras castellanas pero **significan otra cosa**. Son traicioneras justamente porque parecen fáciles.",
+                "r": "Parecen nuestras y no lo son. *Die Firma* es la empresa, y la firma, *die Unterschrift*. *Das Gymnasium* es un secundario. *Die Notiz* es un apunte, y la noticia, *die Nachricht*.",
                 "table": {"head": ["Alemán", "Significa", "«Lo que parece» en alemán"], "rows": [
                     ["die Firma", "la empresa", "firma = die Unterschrift"],
                     ["die Rente", "la jubilación", "renta = das Einkommen"],
@@ -72,8 +71,7 @@ WEEK = {
                     ["Gute Wohnungen sind in München *rar*.", "En Múnich escasean los buenos departamentos."],
                     ["Die Firma hat *Konkurs* angemeldet.", "La empresa se declaró en quiebra."],
                 ],
-                "warn": "*Ich habe eine interessante Notiz gelesen* no es «leí una noticia interesante» sino «leí un apunte»; la noticia es *die Nachricht* o *die Meldung*.",
-                "tip": "Un amigo verdadero que el inglés no tiene: *die Billion* = **billón** (un millón de millones), igual que en castellano. *die Milliarde* = mil millones.",
+                "tip": "Uno que sí es lo que parece: *die Billion* es nuestro billón.",
                 "q": [
                     q("*die Firma* es…", "la empresa", ["la empresa", "la firma (en un documento)", "la marca"],
                       why="Falso amigo: la firma de un papel es *die Unterschrift*, y la marca, *die Marke*."),
@@ -83,7 +81,7 @@ WEEK = {
             },
             {
                 "h": "Ocho falsos amigos más",
-                "r": "Éstos aparecen todo el tiempo, en la calle y en los diarios. Fijate en la tercera columna: es la palabra que ibas a buscar.",
+                "r": "*Das Regal* es la estantería, y un regalo, *ein **Geschenk***. *Die Rate* es la cuota, y la rata, *die **Ratte***. *Brav* es que se porta bien.",
                 "table": {"head": ["Alemán", "Significa", "«Lo que parece» en alemán"], "rows": [
                     ["das Regal", "la estantería", "regalo = das Geschenk"],
                     ["die Rate", "la cuota", "rata = die Ratte"],
@@ -100,8 +98,6 @@ WEEK = {
                     ["Am Samstag gibt es eine *Demonstration* gegen die hohen Mieten.", "El sábado hay una manifestación contra los alquileres altos."],
                     ["Sie hat ihr Studium in Berlin *absolviert*.", "Terminó la carrera en Berlín."],
                 ],
-                "warn": "*brav* se dice de chicos y de perros que se portan bien. Un perro que muerde es *bissig*, y alguien valiente, *mutig* o *tapfer*.",
-                "tip": "En la calle, *die Demonstration* se acorta a ***die Demo***, igual que acá se acorta «la mani».",
                 "q": [
                     q("*in sechs Raten* es…", "en seis cuotas", ["en seis cuotas", "con seis ratas", "en seis ratos"],
                       why="*die Rate* es la cuota. La rata lleva doble *t*: *die Ratte*."),

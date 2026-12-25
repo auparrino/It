@@ -39,7 +39,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Casos y declinación: el chequeo final",
-                "r": "Los errores de caso son los que más puntos cuestan en *Schreiben*. Revisá tres cosas: la **preposición** y su caso, la **terminación del adjetivo** y los sustantivos de la **n-Deklination** (*der Kollege, der Mensch, der Name*), que agregan *-n / -en* en todos los casos menos el nominativo singular.",
+                "r": "Al revisar lo que escribiste, buscá cada palabra como *mit*, *für* o *wegen* y fijate qué caso pide. Después, la terminación del adjetivo. Y al final, los masculinos que suman *-n*: *mit dem Kollege**n***.",
                 "table": {"head": ["Caso", "Preposiciones", "Ejemplo"], "rows": [
                     ["Akkusativ", "durch, für, gegen, ohne, um, bis", "ohne einen guten Grund"],
                     ["Dativ", "aus, bei, mit, nach, seit, von, zu, gegenüber", "seit dem letzten Jahr"],
@@ -51,8 +51,7 @@ WEEK = {
                     ["Wir haben mit *einem neuen* Kollegen gesprochen.", "Hablamos con un colega nuevo."],
                     ["Kennst du den Namen *des neuen Kollegen*?", "¿Sabés el nombre del colega nuevo?"],
                 ],
-                "warn": "La n-Deklination no lleva *-s* en el genitivo: *des Kollegen*, no *des Kollegens*. Excepción conocida: *der Name → des Namens* (también *der Gedanke, der Glaube*).",
-                "tip": "En el examen, guardá los últimos cinco minutos de *Schreiben* para una sola pasada: buscá cada preposición y cada adjetivo y preguntate qué caso es.",
+                "tip": "Guardá los últimos cinco minutos del examen solo para esto.",
                 "q": [
                     q("Completá: *Wegen ___ Streiks fielen alle Züge aus.*", "des", ["des", "dem", "den"],
                       why="*wegen* + genitivo, y la *-s* de *Streiks* lo confirma: *des Streiks*."),
@@ -62,7 +61,7 @@ WEEK = {
             },
             {
                 "h": "Konjunktiv I y II: citar e imaginar",
-                "r": "**Konjunktiv I** para el discurso indirecto (prensa, resúmenes): *er sei, er habe, sie komme*. Si el Konjunktiv I es igual al indicativo (sobre todo en plural), se reemplaza por el **Konjunktiv II**: *sie haben* → *sie hätten*. **Konjunktiv II** para lo irreal: presente (*wäre, hätte, würde* + inf.), pasado (*hätte / wäre* + participio) y con modales (*hätte machen sollen*).",
+                "r": "Para contar lo que dijo otro, *er **sei***, *er **habe***, y si no se nota, *sie **hätten***. Para imaginar, *ich **wäre***, *ich **würde***. Para lo que ya no fue, *du **hättest** mich **anrufen sollen***.",
                 "table": {"head": ["Para…", "Forma", "Ejemplo"], "rows": [
                     ["citar", "Konjunktiv I", "Der Minister sagte, er habe nichts gewusst."],
                     ["citar (plural)", "Konjunktiv II de reemplazo", "Sie sagten, sie hätten keine Zeit."],
@@ -77,7 +76,6 @@ WEEK = {
                     ["Die Sprecherin betonte, man *habe* alles getan.", "La vocera subrayó que se había hecho todo."],
                     ["*Hätte* ich das früher *gewusst*, *wäre* ich nicht *gefahren*.", "Si lo hubiera sabido antes, no habría viajado."],
                 ],
-                "warn": "*hätte … sollen*: con dos infinitivos, el auxiliar va **antes** en la subordinada: *…, dass du mich **hättest** anrufen sollen*. Y no mezcles los dos irreales: *Wenn ich Zeit gehabt hätte* (pasado) no es *Wenn ich Zeit hätte* (presente).",
                 "q": [
                     q("Completá como en un diario (Konjunktiv de reemplazo): *Die Politiker sagten, sie ___ keine Lösung gefunden.*", "hätten", ["hätten", "haben", "habe"],
                       why="*sie haben* no se distingue del indicativo, y por eso se usa el Konjunktiv II: *hätten*. *habe* es de uno solo."),
@@ -87,7 +85,7 @@ WEEK = {
             },
             {
                 "h": "La pasiva y sus alternativas",
-                "r": "La pasiva es el corazón del registro escrito. Repasá las formas y tené a mano las **alternativas** para no repetir *werden*: *sich lassen*, *sein + zu*, adjetivos en *-bar* y los FVG con sentido pasivo.",
+                "r": "Para no repetir *wird*, tenés tres más: *das **lässt sich** reparieren*, *das **ist zu** reparieren*, *das ist reparier**bar***.",
                 "table": {"head": ["Forma", "Ejemplo"], "rows": [
                     ["presente", "Die Brücke wird seit drei Jahren gebaut."],
                     ["Präteritum", "Das Gesetz wurde 2023 verabschiedet."],
@@ -102,7 +100,7 @@ WEEK = {
                     ["Die Ergebnisse *sind* noch nicht *veröffentlicht worden*.", "Los resultados todavía no fueron publicados."],
                     ["Diese Frage *lässt sich* nicht eindeutig *beantworten*.", "Esta pregunta no se puede responder de forma unívoca."],
                 ],
-                "warn": "En el Perfekt de la pasiva el participio de *werden* es *worden*, sin *ge-*: *ist gebaut **worden***. *ist gebaut geworden* es un error clásico.",
+                "warn": "En pasado, si ya hay un verbo en *ge-*, es *worden*: *ist gebaut **worden***.",
                 "q": [
                     q("Completá: *Das Rathaus ist 1890 gebaut ___.*", "worden", ["worden", "geworden", "gewesen"],
                       why="Ya hay un participio, *gebaut*: en la pasiva va *worden*, sin *ge-*. *geworden* es volverse algo."),
@@ -112,7 +110,7 @@ WEEK = {
             },
             {
                 "h": "Conectores y posición del verbo",
-                "r": "Cada conector decide dónde va el verbo. Es lo que más se nota en un texto C1: la variedad de conectores **y** el orden correcto.",
+                "r": "Tres grupos, los de la semana 34. *Denn* y *aber* no mueven el verbo. *Obwohl* y *weil* lo mandan al final. *Trotzdem* y *deshalb* lo traen enseguida.",
                 "table": {"head": ["Verbo…", "Conectores", "Ejemplo"], "rows": [
                     ["no cambia (posición 0)", "und, aber, oder, denn, sondern", "…, aber das Wetter war schlecht."],
                     ["segundo (el conector es la posición 1)", "deshalb, trotzdem, dennoch, folglich, außerdem, allerdings", "…; trotzdem gingen wir spazieren."],
@@ -124,7 +122,6 @@ WEEK = {
                     ["Es regnete. *Trotzdem gingen* wir spazieren.", "Llovía. Igual salimos a caminar."],
                     ["Sie spricht *sowohl* Englisch *als auch* Französisch.", "Habla tanto inglés como francés."],
                 ],
-                "warn": "*obwohl* y *trotzdem* dicen lo mismo, pero no van en el mismo lugar: *obwohl* abre una subordinada (verbo al final); *trotzdem* ocupa la posición 1 de una principal (verbo segundo).",
                 "q": [
                     q("Completá: *___ es regnete, gingen wir spazieren.*", "Obwohl", ["Obwohl", "Trotzdem", "Deshalb"],
                       why="El verbo, *regnete*, cierra la oración: la abre *obwohl*. *trotzdem* lo dejaría segundo."),
@@ -134,7 +131,7 @@ WEEK = {
             },
             {
                 "h": "Estilo nominal y participios",
-                "r": "El registro escrito alto condensa: una subordinada se vuelve **preposición + sustantivo** (semana 38) y una relativa, un **atributo de participio** (semana 36). En la comprensión lectora tenés que desarmarlos; en *Schreiben*, usar algunos te sube el nivel.",
+                "r": "Para leer, volvé siempre al verbo: *nach seiner Ankunft* es *nachdem er angekommen war*; *die im Text **genannten** Gründe*, *die Gründe, die im Text genannt werden*. Para escribir, usá alguna, no todas.",
                 "table": {"head": ["Estilo verbal", "Estilo nominal"], "rows": [
                     ["Weil die Preise steigen, …", "Wegen der steigenden Preise …"],
                     ["Nachdem er angekommen war, …", "Nach seiner Ankunft …"],
@@ -148,7 +145,6 @@ WEEK = {
                     ["*Nach* Abschluss *des Studiums* zog sie nach Hamburg.", "Después de terminar la carrera se mudó a Hamburgo."],
                     ["Die *von der Firma hergestellten* Produkte sind teuer.", "Los productos fabricados por la empresa son caros."],
                 ],
-                "warn": "No nominalices todo: un texto solo de sustantivos se vuelve ilegible. En C1 se espera **variedad**: algunas nominalizaciones, algunos participios y subordinadas bien armadas.",
                 "q": [
                     q("*Nachdem er angekommen war* =", "Nach seiner Ankunft", ["Nach seiner Ankunft", "Seit seiner Ankunft", "Bis zu seiner Ankunft"],
                       why="*Nachdem* + verbo es *nach* + sustantivo: después de su llegada. *Seit* sería desde entonces."),
@@ -158,7 +154,7 @@ WEEK = {
             },
             {
                 "h": "Cómo es el examen",
-                "r": "Un examen C1 como el Goethe-Zertifikat tiene **cuatro módulos**: **Lesen** (textos largos y exigentes: información, opiniones, detalles), **Hören** (entrevistas, conferencias, conversaciones), **Schreiben** (en general un texto argumentativo, por ejemplo un aporte a un foro, y un texto formal, como un mail o una carta) y **Sprechen** (una breve exposición y una discusión con otra persona). Los formatos cambian cada tanto: mirá siempre el modelo oficial actualizado.",
+                "r": "Tiene cuatro partes: *Lesen*, leer; *Hören*, escuchar; *Schreiben*, escribir un texto con tu opinión y otro formal; y *Sprechen*, hablar. Los formatos cambian, así que mirá la página del examen antes de ir.",
                 "table": {"head": ["Módulo", "Qué te piden", "Qué repasar"], "rows": [
                     ["Lesen", "entender tesis, matices y detalles", "conectores, remisiones (semana 50), estilo nominal"],
                     ["Hören", "seguir argumentos y opiniones", "partículas, discurso indirecto, variedades (semana 51)"],
@@ -169,7 +165,7 @@ WEEK = {
                     ["Lesen Sie zuerst die *Aufgabenstellung* genau.", "Leé primero la consigna con atención."],
                     ["Achten Sie auf die *Bearbeitungszeit*.", "Prestá atención al tiempo disponible."],
                 ],
-                "tip": "En *Schreiben*, la consigna suele traer varios puntos que tenés que tratar todos. Tachá cada punto cuando lo hayas desarrollado: un punto olvidado resta más que un error de caso.",
+                "tip": "En *Schreiben* te dan varios puntos. Tachalos a medida que los escribís: olvidarte de uno resta más que un error.",
                 "q": [
                     q("¿Cuántos módulos tiene un examen C1 como el Goethe?", "cuatro", ["cuatro", "dos", "seis"],
                       why="Leer, escuchar, escribir y hablar: *Lesen, Hören, Schreiben, Sprechen*."),
@@ -179,7 +175,7 @@ WEEK = {
             },
             {
                 "h": "Redemittel para escribir",
-                "r": "Un texto argumentativo C1 tiene una **introducción** que presenta el tema, **argumentos** a favor y en contra, tu **posición** y una **conclusión**. El mail formal, además, abre y cierra con fórmulas fijas.",
+                "r": "Presentá el tema, da razones a favor y en contra, decí qué pensás y cerrá. Para tu opinión, ***meines Erachtens*** o ***meiner Meinung nach***.",
                 "table": {"head": ["Para…", "Redemittel"], "rows": [
                     ["introducir", "In letzter Zeit wird zunehmend darüber diskutiert, ob …"],
                     ["presentar una postura", "Befürworter argumentieren, dass … / Kritiker wenden ein, dass …"],
@@ -193,7 +189,7 @@ WEEK = {
                     ["*Dem ist entgegenzuhalten, dass* nicht alle Zugang zum Internet haben.", "A eso hay que objetar que no todos tienen acceso a internet."],
                     ["*Über eine baldige Antwort würde ich mich freuen.*", "Quedo a la espera de una pronta respuesta."],
                 ],
-                "warn": "*Meines Erachtens* ya significa «en mi opinión»: no le sumes *nach* (*meines Erachtens nach* es un error frecuente). Lo que va con *nach* es *meiner Meinung nach*.",
+                "warn": "Es una o la otra. *Meines Erachtens **nach*** las mezcla.",
                 "q": [
                     q("Completá: *Meines ___ ist das keine gute Lösung.*", "Erachtens", ["Erachtens", "Erachtens nach", "Meinung"],
                       why="*Meines Erachtens*, en genitivo y sin *nach*. *Meinung* es femenino: *Meiner Meinung nach*."),
@@ -203,7 +199,7 @@ WEEK = {
             },
             {
                 "h": "Redemittel para hablar",
-                "r": "En la discusión oral se evalúa cómo **interactuás**: si reaccionás a lo que dice el otro, si discrepás con cortesía, si pedís aclaraciones y si ganás tiempo sin quedarte callado. Unas pocas fórmulas bien dichas valen más que muchas a medias.",
+                "r": "Importa que contestes a lo que dice el otro. Si no estás de acuerdo, ***das sehe ich etwas anders***. Si necesitás pensar, ***lassen Sie mich kurz überlegen***.",
                 "table": {"head": ["Para…", "Redemittel"], "rows": [
                     ["empezar una exposición", "Ich möchte heute über … sprechen. Zunächst …, danach …"],
                     ["acordar en parte", "Da haben Sie grundsätzlich recht, allerdings …"],
@@ -217,8 +213,8 @@ WEEK = {
                     ["*Das sehe ich etwas anders*: Gerade auf dem Land ist das Auto unverzichtbar.", "Yo lo veo algo distinto: justamente en el campo el auto es imprescindible."],
                     ["*Könnten Sie die Frage bitte wiederholen?*", "¿Podría repetir la pregunta, por favor?"],
                 ],
-                "warn": "*Das ist falsch* o *Sie haben keine Ahnung* suenan agresivos en una discusión de examen. Suavizá con *etwas, eigentlich, doch* (semana 46): *Das sehe ich eigentlich etwas anders.*",
-                "tip": "*Ich drücke dir die Daumen!* (semana 44): eso te decimos nosotros. *Viel Erfolg bei der Prüfung!*",
+                "warn": "*Das ist falsch* suena agresivo.",
+                "tip": "*Ich drücke dir die Daumen!* ¡Suerte!",
                 "q": [
                     q("¿Cómo discrepás con cortesía?", "Das sehe ich etwas anders.", ["Das sehe ich etwas anders.", "Das ist Quatsch.", "Sie haben keine Ahnung."],
                       why="Muestra el desacuerdo sin atacar: «lo veo algo distinto». Las otras discuten a la persona, no la idea."),

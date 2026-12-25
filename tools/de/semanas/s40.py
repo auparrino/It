@@ -27,7 +27,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Cinco maneras de decir lo mismo",
-                "r": "Ya sabés armar la pasiva con modal: *Das Gerät kann repariert werden*. Es correcta, pero larga. En la lengua escrita (y también en la hablada) hay **alternativas** con el mismo sentido. Las que expresan **posibilidad** son estas:",
+                "r": "«Se puede reparar» tiene varias maneras: *es **kann repariert werden***, *man **kann** es reparieren*, *es **lässt sich** reparieren*, *es ist reparier**bar***. Al hablar, las del medio.",
                 "table": {"head": ["Forma", "Ejemplo"], "rows": [
                     ["pasiva + können", "Das Gerät kann repariert werden."],
                     ["sich lassen + infinitivo", "Das Gerät lässt sich reparieren."],
@@ -39,8 +39,7 @@ WEEK = {
                     ["Der Akku *lässt sich* leicht *wechseln*.", "La batería se cambia fácilmente."],
                     ["Der Akku ist *austauschbar*.", "La batería es reemplazable."],
                 ],
-                "warn": "En castellano todo esto se resuelve con «se»: «se puede reparar», «se repara». El alemán no tiene **una** palabra que haga todo lo del «se»: según el caso va *man*, la pasiva o una de estas formas. Nunca traduzcas «se puede» como «sich kann».",
-                "tip": "Si una oración tuya tiene *kann … werden*, probá reemplazarla por *lässt sich*: suele sonar más natural.",
+                "warn": "Nuestro «se» no tiene traducción directa. *Es kann sich reparieren* diría que se arregla solo.",
                 "q": [
                     q("*Das Gerät ist reparierbar* =", "Das Gerät kann repariert werden.", ["Das Gerät kann repariert werden.", "Das Gerät muss repariert werden.", "Das Gerät wurde repariert."],
                       why="*-bar* es «se puede»: *kann repariert werden*. *muss* diría que hay que arreglarlo."),
@@ -50,7 +49,7 @@ WEEK = {
             },
             {
                 "h": "sich lassen + infinitivo",
-                "r": "*sich lassen* + infinitivo = **se puede** (= *können* + pasiva). El objeto de la acción es el sujeto de la oración, *lassen* se conjuga y el infinitivo va al final. En negación significa «no se puede»: *Das Fenster lässt sich nicht öffnen*.",
+                "r": "*Lässt sich* es «se puede»: *der Fehler **lässt sich** leicht beheben*, el error se puede arreglar fácil. Al final va el otro verbo, sin cambiar.",
                 "table": {"head": ["Tiempo", "Ejemplo"], "rows": [
                     ["Präsens", "Das Problem lässt sich lösen."],
                     ["Präteritum", "Das Problem ließ sich lösen."],
@@ -63,7 +62,7 @@ WEEK = {
                     ["Der Drucker *hat sich* nicht *reparieren lassen*.", "No se pudo reparar la impresora."],
                     ["Das *lässt sich machen*.", "Eso se puede hacer / dale, se puede."],
                 ],
-                "warn": "Sin *sich*, *lassen* es «hacer que otro haga»: *Ich lasse das Handy reparieren* = mando a arreglar el celular. Con *sich* y una cosa como sujeto, es posibilidad: *Das Handy lässt sich reparieren* = el celular se puede arreglar.",
+                "warn": "Sin *sich* es otra cosa: *ich **lasse** das Auto reparieren*, lo mando a arreglar.",
                 "more": ["En el Perfekt, *lassen* va en infinitivo, como los modales: *hat sich nicht öffnen lassen* (nunca «gelassen» con otro verbo)."],
                 "q": [
                     q("Completá: *Der Fehler ___ sich leicht beheben.*", "lässt", ["lässt", "lassen", "ist"],
@@ -74,7 +73,7 @@ WEEK = {
             },
             {
                 "h": "-bar (y a veces -lich)",
-                "r": "Ya viste el sufijo *-bar*: sobre la raíz de un verbo con objeto directo significa **«que se puede»**. Es la forma más corta y aparece en etiquetas, contratos y manuales. Con *un-* da la imposibilidad: *unbezahlbar* (impagable). Algunos verbos usan *-lich* con el mismo sentido: *erhältlich, verständlich, unvermeidlich*.",
+                "r": "La más corta es *-bar*, la de etiquetas y contratos: *die Jacke ist wasch**bar***, se puede lavar. Con *un-*, no se puede: *un**bezahlbar***, impagable.",
                 "table": {"head": ["Verbo", "Adjetivo", "Castellano"], "rows": [
                     ["waschen", "waschbar", "lavable"],
                     ["kündigen", "kündbar", "rescindible"],
@@ -88,7 +87,6 @@ WEEK = {
                     ["Der Kundenservice ist rund um die Uhr *erreichbar*.", "Atención al cliente está disponible las 24 horas."],
                     ["Das Produkt ist nur online *erhältlich*.", "El producto solo se consigue online."],
                 ],
-                "warn": "*-bar* solo funciona con verbos que tienen objeto directo: «schlafbar» o «gehbar» no existen (salvo *begehbar*, con *be-*: transitable).",
                 "q": [
                     q("«La campera se puede lavar»: *Die Jacke ist ___.*", "waschbar", ["waschbar", "gewaschen", "waschbare"],
                       why="*-bar* es «que se puede»: *waschbar*. *gewaschen* es «lavada». Y después de *ist* no lleva terminación."),
@@ -98,7 +96,9 @@ WEEK = {
             },
             {
                 "h": "sein + zu + infinitivo",
-                "r": "*sein* + *zu* + infinitivo equivale a una pasiva con **können** o con **müssen**: el contexto decide. En normas, avisos y contratos casi siempre es **obligación**; con *leicht, kaum, nicht* suele ser **posibilidad**.",
+                "r": "*Ist … zu* es nuestro «total **a pagar**»: *die Rechnung **ist** bis Freitag **zu bezahlen***, hay que pagarla. En avisos y contratos es una obligación.",
+                "p": ["Con *leicht*, *kaum* o *nicht* es «se puede»: *das **ist** leicht **zu** reparieren*, es fácil de reparar.",
+                 "Si el verbo se parte, *zu* va en el medio: *das Formular ist ab**zu**geben*."],
                 "table": {"head": ["sein + zu", "Equivale a"], "rows": [
                     ["Die Rechnung ist sofort zu bezahlen.", "… muss sofort bezahlt werden."],
                     ["Das Formular ist vollständig auszufüllen.", "… muss vollständig ausgefüllt werden."],
@@ -110,8 +110,6 @@ WEEK = {
                     ["Der Kassenbon *ist aufzubewahren*.", "Hay que conservar el ticket."],
                     ["Der Lärm *ist* kaum *zu ertragen*.", "El ruido es casi insoportable."],
                 ],
-                "warn": "Con verbos separables, *zu* va entre el prefijo y el verbo, todo junto: *zurückzuschicken, auszufüllen, einzureichen*. Nunca «zu zurückschicken».",
-                "tip": "Pensá en nuestro «a + infinitivo» de los papeles: «total a pagar», «asuntos a tratar». *Der zu zahlende Betrag* es exactamente eso.",
                 "q": [
                     q("*Die Rechnung ist bis Freitag zu bezahlen* =", "La factura debe pagarse hasta el viernes.", ["La factura debe pagarse hasta el viernes.", "La factura fue pagada el viernes.", "La factura se pagará el viernes."],
                       why="*ist … zu bezahlen* es una obligación que falta cumplir. Ya pagada sería *ist bezahlt*."),
@@ -121,14 +119,14 @@ WEEK = {
             },
             {
                 "h": "es gilt zu, es bleibt zu, haben + zu",
-                "r": "Otras construcciones con *zu* del registro escrito: **es gilt, … zu** = «hay que», «se trata de» (algo importante); **es bleibt abzuwarten** = «queda por ver». Y **haben + zu** + infinitivo = **tener que**, pero con sujeto activo y tono de orden formal: *Sie haben die Gebühr zu zahlen*.",
+                "r": "Tres más de textos escritos. *Es gilt, … zu* es «hay que»; *es bleibt **abzuwarten***, «queda por ver»; y *Sie **haben** die Gebühr **zu** zahlen*, «tiene que pagarla».",
                 "ex": [
                     ["*Es gilt*, die Rechte der Verbraucher *zu schützen*.", "Se trata de proteger los derechos de los consumidores."],
                     ["Jetzt *gilt es*, schnell eine Lösung *zu finden*.", "Ahora hay que encontrar rápido una solución."],
                     ["Ob das neue Gesetz hilft, *bleibt abzuwarten*.", "Queda por ver si la nueva ley ayuda."],
                     ["Mieter *haben* die Hausordnung *zu beachten*.", "Los inquilinos deben respetar el reglamento del edificio."],
                 ],
-                "warn": "*haben + zu* suena autoritario: *Sie haben pünktlich zu sein!* es una orden seca. En un mail amable, usá *müssen* o *bitte*.",
+                "warn": "La última suena a orden seca. En un mail amable, *müssen* o *bitte*.",
                 "more": ["*sein + zu* y *haben + zu* vuelven en la semana 49, en la lengua académica: *Es ist davon auszugehen, dass …*"],
                 "q": [
                     q("*Sie haben die Gebühr bis Montag zu zahlen* =", "Sie müssen die Gebühr bis Montag zahlen.", ["Sie müssen die Gebühr bis Montag zahlen.", "Sie haben die Gebühr bis Montag gezahlt.", "Sie können die Gebühr bis Montag zahlen."],
@@ -139,7 +137,8 @@ WEEK = {
             },
             {
                 "h": "man: la alternativa de todos los días",
-                "r": "*man* + verbo en activa es la forma más natural de la lengua hablada: *Man kann das Gerät reparieren*. *man* es siempre **3.ª persona singular** y se repite (no se reemplaza por *er*). En otros casos toma las formas de *ein*: acusativo **einen**, dativo **einem**; el posesivo es **sein**.",
+                "r": "Al hablar, lo más natural es *man*, nuestro «uno» o el «vos» que quiere decir cualquiera: ***man** kann das Gerät reparieren*. El verbo va como con *er*.",
+                "p": ["Se repite, no se cambia por *er*: *wenn **man** einen Fehler findet, sollte **man** ihn melden*. Si es a uno a quien le pasa, *einem*: *das Geschäft muss **einem** das Geld erstatten*."],
                 "table": {"head": ["Caso", "Forma", "Ejemplo"], "rows": [
                     ["nominativo", "man", "Hier darf man nicht rauchen."],
                     ["acusativo", "einen", "Das ärgert einen."],
@@ -150,7 +149,6 @@ WEEK = {
                     ["Wenn *man* etwas online kauft, hat *man* ein Widerrufsrecht.", "Si uno compra algo online, tiene derecho de arrepentimiento."],
                     ["Das sagt *einem* ja niemand.", "Eso no te lo dice nadie."],
                 ],
-                "warn": "*Wenn man einen Mangel findet, sollte er …* está mal: después de *man*, otra vez *man*. Y nuestro «uno» o el «vos» genérico («si comprás online, tenés derecho…») también se traducen con *man*.",
                 "q": [
                     q("Completá: *Das Geschäft muss ___ das Geld erstatten.*", "einem", ["einem", "man", "einen"],
                       why="Al que le devuelven va en dativo, y *man* no tiene: se usa *einem*. *einen* es el acusativo."),
@@ -160,7 +158,8 @@ WEEK = {
             },
             {
                 "h": "Qué forma elegir",
-                "r": "Las alternativas no son del todo intercambiables. **man** y **sich lassen** sirven en cualquier registro. **-bar** es típico de etiquetas y descripciones. **sein + zu** y **haben + zu** son de normas, contratos y textos oficiales. Y algunos verbos admiten un reflexivo con sentido pasivo, sin modal: *Das Buch verkauft sich gut* (se vende bien).",
+                "r": "*Man* y *lässt sich* sirven siempre. *-bar*, en etiquetas y descripciones. *Ist zu* y *haben zu*, en contratos y reglamentos.",
+                "p": ["Con algunos verbos alcanza con *sich*, como en castellano: *das Buch **verkauft sich** gut*, se vende bien."],
                 "table": {"head": ["Situación", "Forma típica"], "rows": [
                     ["charla", "Man kann das umtauschen. / Das lässt sich machen."],
                     ["etiqueta, catálogo", "waschbar, recycelbar, kündbar"],
@@ -172,7 +171,7 @@ WEEK = {
                     ["Das *versteht sich* von selbst.", "Eso se sobreentiende / es obvio."],
                     ["Der Ausweis *ist* am Eingang *vorzuzeigen*.", "El documento debe mostrarse en la entrada."],
                 ],
-                "warn": "*sein + zu* es ambiguo: *Das Gerät ist zu reparieren* puede ser «se puede reparar» o «hay que repararlo». Si querés ser claro, usá *lässt sich* (posibilidad) o *muss … werden* (obligación).",
+                "warn": "*Das Gerät ist zu reparieren* puede ser «se puede» o «hay que». Si querés que quede claro, *lässt sich* o *muss … werden*.",
                 "q": [
                     q("¿Cuál **no** equivale a *Das Gerät kann repariert werden*?", "Das Gerät muss repariert werden.", ["Das Gerät muss repariert werden.", "Das Gerät lässt sich reparieren.", "Das Gerät ist reparierbar."],
                       why="*muss* es que hay que arreglarlo. *lässt sich* y *-bar* dicen, como *kann*, que se puede."),
@@ -182,7 +181,7 @@ WEEK = {
             },
             {
              "h": "Etwas geschenkt bekommen: la pasiva del que recibe",
-             "r": "El que **recibe** también puede ser el protagonista: ***bekommen*** + Partizip II al final. *Man schenkt **mir** ein Rad* → ***Ich** bekomme ein Rad geschenkt* (me regalan una bici). El que en la oración activa estaba en **dativo** pasa a ser el sujeto. Hablando se oye también *kriegen*.",
+             "r": "«Me regalaron un libro» es *ich habe ein Buch **geschenkt bekommen***. El que recibe pasa a ser *ich*, y al final va el verbo en *ge-* con *bekommen*.",
              "table": {
               "head": [
                "Activa",
@@ -226,8 +225,7 @@ WEEK = {
                "Le explicaron todo con detalle."
               ]
              ],
-             "warn": "No es la pasiva de *werden*: ahí el protagonista es la cosa. ***Das Rad** wird mir geschenkt*, pero ***ich** bekomme das Rad geschenkt*. *Ich werde ein Rad geschenkt* no existe.",
-             "tip": "Pensalo desde nuestro «**me lo** regalaron»: el «me» pasa a ser *ich*, y el «lo» sigue en acusativo.",
+             "warn": "Con *werden*, la que manda es la cosa: ***das Buch** wird mir geschenkt*.",
              "q": [
               {
                "prompt": "«Me regalaron un libro.»",

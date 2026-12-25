@@ -38,7 +38,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Adjetivos con auf, über y an",
-                "r": "Muchos adjetivos de sentimientos van con **auf + acusativo** (hacia quién o qué se dirige el sentimiento) o **über + acusativo** (sobre qué hecho). Con *an* el caso cambia según el adjetivo: *interessiert an* + **dativo**, pero *gewöhnt an* + **acusativo**.",
+                "r": "Para «orgulloso de», «celoso de», «envidioso de», va *auf*: *stolz **auf** ihren Sohn*, *eifersüchtig **auf***, *neidisch **auf***. Con «acostumbrado a», *an*: *ich bin **an die** Kälte gewöhnt*.",
                 "table": {"head": ["Adjetivo", "Preposición + caso", "Ejemplo"], "rows": [
                     ["stolz", "auf + Akk.", "Sie ist stolz auf ihre Tochter."],
                     ["neidisch", "auf + Akk.", "Er ist neidisch auf den Erfolg seines Bruders."],
@@ -54,8 +54,8 @@ WEEK = {
                     ["Wir sind *gespannt auf* das Ergebnis.", "Estamos expectantes por el resultado."],
                     ["Nach zehn Jahren in Berlin ist sie *an* das Wetter *gewöhnt*.", "Después de diez años en Berlín, está acostumbrada al clima."],
                 ],
-                "warn": "En castellano casi todo es «de»: orgulloso **de**, celoso **de**, envidioso **de**. En alemán no hay ni un *von* en esta tabla: *stolz **auf***, *eifersüchtig **auf***, *neidisch **auf***.",
-                "tip": "*sich interessieren für* (verbo) pero *interessiert an* (adjetivo) e *Interesse an* (sustantivo). Aprendelos de a tres.",
+                "warn": "Nuestro «de» no aparece como *von* ni una vez en esta lista.",
+                "tip": "Un trío: *sich interessieren **für***, *interessiert **an***, *das Interesse **an***.",
                 "q": [
                     q("Completá: *Sie ist stolz ___ ihren Sohn.*", "auf", ["auf", "von", "über"],
                       why="«Orgulloso **de**», pero *stolz **auf*** + acusativo. *von* es la que tienta."),
@@ -65,7 +65,7 @@ WEEK = {
             },
             {
                 "h": "Adjetivos con von, mit, für, zu y um",
-                "r": "Otro grupo grande va con preposiciones que piden **dativo** (*von, mit, zu*) o **acusativo** (*für, um*). Algunos aparecen todo el tiempo en las relaciones: *abhängig von*, *verheiratet mit*, *verantwortlich für*.",
+                "r": "*Zufrieden **mit***, conforme con; *abhängig **von***, dependiente de; *verantwortlich **für***, responsable de; *besorgt **um***, preocupado por.",
                 "table": {"head": ["Adjetivo", "Preposición + caso", "Ejemplo"], "rows": [
                     ["abhängig", "von + Dat.", "Er ist finanziell abhängig von seinen Eltern."],
                     ["überzeugt", "von + Dat.", "Sie ist von ihrer Idee überzeugt."],
@@ -83,8 +83,7 @@ WEEK = {
                     ["Ich bin dir sehr *dankbar für* deine Hilfe.", "Te estoy muy agradecido por tu ayuda."],
                     ["Wir sind *auf* deine Unterstützung *angewiesen*.", "Dependemos de tu apoyo."],
                 ],
-                "warn": "«Depender de»: *abhängig **von*** (dependencia, a veces negativa) o *angewiesen **auf*** (necesitar algo para salir adelante). «Casado **con**» sí coincide: *verheiratet **mit***.",
-                "tip": "El adjetivo suele ir al final, después del complemento: *Ich bin **mit dem Ergebnis** zufrieden.* Es el orden más natural en el campo medio.",
+                "tip": "El adjetivo va al final: *ich bin mit dem Ergebnis **zufrieden***.",
                 "q": [
                     q("Completá: *Ich bin ___ dem Ergebnis zufrieden.*", "mit", ["mit", "von", "über"],
                       why="*zufrieden* va con *mit* y dativo. *von* sería el calco de otra preposición."),
@@ -96,7 +95,7 @@ WEEK = {
             },
             {
                 "h": "Con una oración: darauf, dass …",
-                "r": "Si lo que sigue a la preposición es una **oración** (con *dass*, con *zu* o una pregunta indirecta), la preposición se convierte en **da(r)- + preposición** y anuncia la oración: *stolz auf* → *stolz **darauf**, dass …*. Es lo mismo que viste con los verbos en la semana 22.",
+                "r": "«Orgulloso de que» se arma en dos pasos, como en la semana 22: *stolz **darauf, dass** du kommst*. *Da-* guarda el lugar de lo que viene después de la coma.",
                 "ex": [
                     ["Ich bin stolz *darauf*, dass ich es allein geschafft habe.", "Estoy orgulloso de haberlo logrado solo."],
                     ["Sie ist *davon* überzeugt, dass er lügt.", "Está convencida de que miente."],
@@ -104,7 +103,6 @@ WEEK = {
                     ["Er ist *daran* gewöhnt, früh aufzustehen.", "Está acostumbrado a levantarse temprano."],
                     ["Ich bin gespannt *darauf*, wie sie reagiert.", "Tengo curiosidad por ver cómo reacciona."],
                 ],
-                "warn": "*darauf, dass*: el castellano dice «orgulloso **de que**», con la preposición pegada al *que*. En alemán la preposición se queda en la oración principal, dentro del *da-*: *stolz darauf, **dass***.",
                 "more": ["Con algunos adjetivos el *da-* es opcional: *Ich bin (davon) überzeugt, dass …* Con otros es casi obligatorio: *Ich bin stolz darauf, dass …*"],
                 "q": [
                     q("Completá: *Er ist ___ angewiesen, dass du ihm hilfst.*", "darauf", ["darauf", "dafür", "davon"],
@@ -115,7 +113,7 @@ WEEK = {
             },
             {
                 "h": "Sustantivos con preposición",
-                "r": "Los sustantivos de sentimientos y relaciones también llevan su preposición fija. Muchos la heredan del verbo o del adjetivo (*stolz auf → der Stolz auf*), pero no todos.",
+                "r": "También estos traen su palabra: *Angst **vor***, miedo a; *Lust **auf***, ganas de; *Sehnsucht **nach***, nostalgia de.",
                 "table": {"head": ["Sustantivo", "Preposición + caso", "Ejemplo"], "rows": [
                     ["das Interesse", "an + Dat.", "Sie hat großes Interesse an Kunst."],
                     ["die Angst / der Respekt", "vor + Dat.", "Er hat Angst vor der Prüfung."],
@@ -132,8 +130,7 @@ WEEK = {
                     ["Die *Angst vor* dem Scheitern lähmt viele Menschen.", "El miedo al fracaso paraliza a mucha gente."],
                     ["Sie hat eine enge *Beziehung zu* ihrer Großmutter.", "Tiene una relación muy estrecha con su abuela."],
                 ],
-                "warn": "«Miedo **a**» → *Angst **vor***; «ganas **de**» → *Lust **auf***; «nostalgia **de**» → *Sehnsucht **nach***. Traducir la preposición del castellano casi nunca funciona.",
-                "tip": "*Lust auf* + sustantivo, pero con un verbo: *Ich habe Lust, ins Kino zu gehen* (infinitivo con *zu*, sin *auf*).",
+                "tip": "Si las ganas son de hacer algo, va *zu*: *ich habe Lust, ins Kino **zu gehen***.",
                 "q": [
                     q("Completá: *Hast du Lust ___ einen Kaffee?*", "auf", ["auf", "nach", "für"],
                       why="«Ganas de» es *Lust auf*, con acusativo."),
@@ -143,7 +140,7 @@ WEEK = {
             },
             {
                 "h": "Del verbo al sustantivo: ¿cambia la preposición?",
-                "r": "Al nominalizar (semana 38), a veces la preposición se mantiene y a veces cambia. Los cambios son pocos pero muy frecuentes, y los verbos sin preposición suelen ganar una.",
+                "r": "Al pasar del verbo a la cosa, a veces la palabra cambia: *sich interessieren **für***, *das Interesse **an***. Y si el verbo no tenía ninguna, aparece una: *lieben*, *die Liebe **zu***; *kritisieren*, *die Kritik **an***.",
                 "table": {"head": ["Verbo", "Sustantivo"], "rows": [
                     ["sich interessieren für", "das Interesse an + Dat."],
                     ["lieben + Akk.", "die Liebe zu + Dat."],
@@ -160,8 +157,7 @@ WEEK = {
                     ["Sie *liebt* die Natur. → Ihre *Liebe zur* Natur ist bekannt.", "Ama la naturaleza. → Su amor por la naturaleza es conocido."],
                     ["Ich *interessiere mich für* Geschichte. → Mein *Interesse an* Geschichte wächst.", "Me interesa la historia. → Mi interés por la historia crece."],
                 ],
-                "warn": "La trampa clásica es calcar el castellano: «interés **por**» no se traduce con *durch* ni con *von*. Lo normal es *Interesse **an** + Dat.*; *Interesse für* también se oye (*Interesse für etwas zeigen*), pero *an* es la opción segura en un texto formal.",
-                "tip": "Ojo con el genitivo: *die Kritik **des** Ministers* es la que hace él; *die Kritik **am** Minister*, la que le hacen a él. En castellano, «la crítica del ministro» puede ser las dos.",
+                "warn": "*Die Kritik **des** Ministers* es la que hace él. *Die Kritik **am** Minister*, la que le hacen.",
                 "q": [
                     q("*kritisieren* → *die Kritik ___*", "an", ["an", "über", "gegen"],
                       why="El verbo lleva acusativo directo, pero el sustantivo pide *an* + dativo: *Kritik an der Regierung*."),
@@ -171,7 +167,7 @@ WEEK = {
             },
             {
                 "h": "Verbos con genitivo",
-                "r": "Un grupo chico de verbos, casi todos del registro **formal o literario**, pide un objeto en **genitivo**. Los más importantes: *gedenken* (recordar con homenaje), *bedürfen* (requerir), *sich annehmen* (ocuparse de), *sich bedienen* (servirse de), *sich enthalten* (abstenerse de), *sich vergewissern* (asegurarse de). Y los verbos judiciales: *jemanden **einer Sache** anklagen / beschuldigen / verdächtigen*.",
+                "r": "Unos pocos verbos muy formales llevan el «del» directo: *wir **gedenken der Toten***, recordamos a los muertos; *das **bedarf einer** Klärung*, eso requiere una aclaración. Reconocelos al leer.",
                 "table": {"head": ["Verbo", "Ejemplo", "Equivalente corriente"], "rows": [
                     ["gedenken", "Wir gedenken der Opfer.", "Wir erinnern an die Opfer."],
                     ["bedürfen", "Das bedarf einer Erklärung.", "Das braucht eine Erklärung."],
@@ -186,8 +182,7 @@ WEEK = {
                     ["Dieser Vorschlag *bedarf einer* gründlichen Prüfung.", "Esta propuesta requiere un análisis a fondo."],
                     ["Der Manager wurde *des Betrugs* angeklagt.", "El gerente fue acusado de fraude."],
                 ],
-                "warn": "«Acusar **de**» no es *von*: *jemanden **des** Mordes anklagen*, con genitivo. Y *bedürfen* es irregular: *es bedarf, es bedurfte, es hat bedurft*.",
-                "tip": "*sich erinnern* también admite genitivo en lengua literaria: *Ich erinnere mich jenes Tages* = *Ich erinnere mich an jenen Tag*. Reconocelo; usalo solo si querés sonar solemne.",
+                "warn": "Acusar a alguien de algo también: *jemanden **des** Mordes anklagen*.",
                 "q": [
                     q("Completá: *Wir gedenken ___.*", "der Toten", ["der Toten", "den Toten", "an die Toten"],
                       why="*gedenken* pide genitivo, sin preposición: *der Toten*. *an die Toten* va con *denken*."),
@@ -197,7 +192,7 @@ WEEK = {
             },
             {
                 "h": "Adjetivos con genitivo",
-                "r": "Algunos adjetivos llevan un complemento en **genitivo**, casi siempre **delante** del adjetivo y a menudo con un dativo reflexivo: *sich **einer Sache** bewusst sein* (ser consciente), *sich **seiner Sache** sicher sein* (estar seguro de lo suyo). Otros: *wert, würdig, schuldig, müde, überdrüssig*.",
+                "r": "El que más vas a ver es «ser consciente de»: *ich bin **mir der Gefahr bewusst***. Lleva *mir*, y la cosa con «del» o «de la», sin otra palabra.",
                 "table": {"head": ["Adjetivo", "Ejemplo", "Significado"], "rows": [
                     ["bewusst", "Ich bin mir des Risikos bewusst.", "Soy consciente del riesgo."],
                     ["sicher", "Sie ist sich ihrer Sache sicher.", "Está segura de lo que hace."],
@@ -210,7 +205,6 @@ WEEK = {
                     ["Bist du dir *der Konsequenzen* bewusst?", "¿Sos consciente de las consecuencias?"],
                     ["Die Reise war *der Mühe* wert.", "El viaje valió la pena."],
                 ],
-                "warn": "*sich bewusst sein* lleva **dos** cosas: el reflexivo en dativo (*mir, dir, sich*) y la cosa en genitivo: *Ich bin **mir des** Problems bewusst.* Nada de *von* ni *über*.",
                 "more": ["Lo normal con *wert*, también por escrito, es el acusativo: *Das ist einen Versuch wert* (vale la pena intentarlo), *Es ist die Mühe wert*. En expresiones fijas como *nicht der Rede wert*, genitivo."],
                 "q": [
                     q("Completá: *Ich bin mir ___ bewusst.*", "der Gefahr", ["der Gefahr", "die Gefahr", "von der Gefahr"],

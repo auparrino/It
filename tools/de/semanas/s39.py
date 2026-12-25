@@ -39,7 +39,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "un-: lo contrario",
-                "r": "*un-* delante de un **adjetivo** (o de algunos sustantivos) da lo contrario, como nuestro *in-* o *des-*: *möglich → unmöglich*, *bekannt → unbekannt*. El acento suele caer sobre *un-* (*UNbekannt*); en *unmöglich* o *unglaublich* también se oye en la raíz.",
+                "r": "*Un-* da vuelta la palabra, como nuestro «in-» o «des-»: *möglich*, ***un**möglich*; *bekannt*, ***un**bekannt*; *die Ordnung*, *die **Un**ordnung*, el desorden.",
                 "table": {"head": ["Base", "Con un-", "Castellano"], "rows": [
                     ["ehrlich", "unehrlich", "deshonesto"],
                     ["zufrieden", "unzufrieden", "insatisfecho, disconforme"],
@@ -52,8 +52,7 @@ WEEK = {
                     ["Die Vorlesung war *unglaublich* langweilig.", "La clase teórica fue increíblemente aburrida."],
                     ["Viele Studierende sind mit den Prüfungen *unzufrieden*.", "Muchos estudiantes están disconformes con los exámenes."],
                 ],
-                "warn": "No todo adjetivo acepta *un-*: el contrario de *gut* es *schlecht* («ungut» casi no se usa) y el de *alt* es *jung* o *neu*. *un-* se usa sobre todo con adjetivos derivados (*-lich, -bar, -ig*) y participios.",
-                "tip": "*unfreundlich* es más fuerte que *nicht freundlich*: el primero es «antipático»; el segundo, «no del todo amable».",
+                "warn": "No sirve con todas. Lo contrario de *gut* es *schlecht*, y de *alt*, *jung* o *neu*.",
                 "q": [
                     q("Lo contrario de *möglich*:", "unmöglich", ["unmöglich", "womöglich", "möglichst"],
                       why="*un-* da vuelta el adjetivo: *unmöglich*. *womöglich* es «quizás», y *möglichst*, «lo más posible»."),
@@ -63,7 +62,7 @@ WEEK = {
             },
             {
                 "h": "miss-: mal, al revés",
-                "r": "*miss-* indica que algo sale **mal** o **al revés**, como nuestro «mal-» o «des-»: *verstehen → missverstehen* (malinterpretar), *trauen → misstrauen* (desconfiar). Es inseparable: *ich missverstehe*, *ich habe missverstanden*.",
+                "r": "*Miss-* es «mal»: *verstehen*, ***miss**verstehen*, entender mal; *trauen*, ***miss**trauen*, desconfiar. No se separa: *du hast mich **missverstanden***.",
                 "table": {"head": ["Palabra", "Castellano"], "rows": [
                     ["missverstehen / das Missverständnis", "malinterpretar / el malentendido"],
                     ["misslingen (ist misslungen)", "salir mal, fracasar"],
@@ -76,7 +75,7 @@ WEEK = {
                     ["Das Experiment ist leider *misslungen*.", "Lamentablemente, el experimento salió mal."],
                     ["Ich *misstraue* solchen Statistiken.", "Desconfío de ese tipo de estadísticas."],
                 ],
-                "warn": "*misslingen* es como *gefallen*: lo que sale mal es el sujeto y la persona va en dativo: *Der Versuch ist mir misslungen* = «el intento me salió mal».",
+                "warn": "Si algo te sale mal, va con *mir*: *der Versuch ist **mir misslungen***.",
                 "q": [
                     q("«Me malinterpretaste»:", "Du hast mich missverstanden.", ["Du hast mich missverstanden.", "Du hast mich verstanden.", "Du hast mich unverstanden."],
                       why="*miss-* es «mal»: *missverstanden*, entendido mal. Y no suma *ge-*."),
@@ -84,7 +83,9 @@ WEEK = {
             },
             {
                 "h": "ver-, zer-, be-",
-                "r": "**ver-** tiene varios sentidos: equivocarse (*sich verlaufen, sich verschreiben, verschlafen*), cambiar de estado a partir de un adjetivo (*besser → verbessern*, *länger → verlängern*) o dar el sentido opuesto (*kaufen → verkaufen*, *mieten → vermieten*). **zer-** = romper en pedazos, destruir. **be-** convierte un verbo con preposición en un verbo con **acusativo** directo.",
+                "r": "*Zer-* es «en pedazos»: ***zer**brechen*, romper del todo. *Ver-* muchas veces es equivocarse: *sich **ver**laufen*, perderse. También es volver algo de una manera: *besser*, ***ver**bessern*, mejorar.",
+                "p": ["*Be-* le saca la palabrita al verbo: *auf die Frage antworten* es lo mismo que *die Frage **be**antworten*.",
+                 "Ninguno de los tres se separa ni lleva *ge-*: *beantwortet*, *zerstört*, *verbessert*."],
                 "table": {"head": ["Prefijo", "Ejemplo", "Castellano"], "rows": [
                     ["ver- (error)", "sich verlaufen, sich verschreiben", "perderse (a pie), escribir mal"],
                     ["ver- (cambio)", "verbessern, vergrößern", "mejorar, agrandar"],
@@ -98,8 +99,6 @@ WEEK = {
                     ["Das Feuer hat die alte Bibliothek *zerstört*.", "El fuego destruyó la vieja biblioteca."],
                     ["Bitte *beantworten* Sie alle Fragen.", "Por favor, responda todas las preguntas."],
                 ],
-                "warn": "Con *be-* desaparece la preposición: *auf die Frage antworten* pero *die Frage beantworten* (nunca «auf die Frage beantworten»). Y los tres prefijos son inseparables: *beantwortet, zerstört, verbessert*, sin *ge-*.",
-                "tip": "*sich verlaufen* (a pie) y *sich verfahren* (en auto): «perderse» depende de cómo ibas.",
                 "q": [
                     q("Completá: *Bitte ___ Sie die E-Mail bis Freitag.*", "beantworten", ["beantworten", "antworten", "verantworten"],
                       why="*be-* le da un objeto directo a *antworten*: *die E-Mail beantworten*. Con *antworten* iría *auf*."),
@@ -109,7 +108,7 @@ WEEK = {
             },
             {
                 "h": "-ung: del verbo al sustantivo",
-                "r": "*-ung* forma sustantivos a partir de **verbos** y siempre son **femeninos**, con plural en *-en*. Ya lo viste en el estilo nominal; en la universidad está en todas partes.",
+                "r": "Del verbo sale el nombre con *-ung*: *prüfen*, *die Prüf**ung***; *anmelden*, *die Anmeld**ung***. Son todas femeninas, y en plural llevan *-en*.",
                 "table": {"head": ["Verbo", "Sustantivo", "Castellano"], "rows": [
                     ["vorlesen", "die Vorlesung", "la clase teórica (en un aula grande)"],
                     ["prüfen", "die Prüfung", "el examen"],
@@ -122,7 +121,7 @@ WEEK = {
                     ["Die *Anmeldung* für die Prüfung endet am Freitag.", "La inscripción al examen cierra el viernes."],
                     ["Die *Einführung* in die Statistik ist Pflicht.", "La introducción a la estadística es obligatoria."],
                 ],
-                "warn": "*die Vorlesung* no es «la lectura» sino la clase magistral del profesor. Y *die Übung* en la facultad es la clase práctica, no solo un ejercicio.",
+                "warn": "En la facultad, *die **Vorlesung*** es la clase del profesor, y *die **Übung***, la práctica.",
                 "q": [
                     q("Plural de *die Prüfung*:", "die Prüfungen", ["die Prüfungen", "die Prüfung", "die Prüfer"],
                       why="Las palabras en *-ung* son femeninas y hacen el plural en *-en*: *die Prüfungen*."),
@@ -132,7 +131,8 @@ WEEK = {
             },
             {
                 "h": "-heit, -keit, -schaft",
-                "r": "**-heit** y **-keit** forman sustantivos abstractos a partir de **adjetivos** (como nuestro *-dad*): *frei → die Freiheit*. *-keit* va después de **-ig, -lich, -bar, -sam** y, en general, de **-er/-el** (*Sauberkeit, Tapferkeit*; excepciones: *Sicherheit, Dunkelheit*); *-heit*, en casi todos los demás. **-schaft** forma colectivos o relaciones a partir de sustantivos: *der Freund → die Freundschaft*. Los tres son **femeninos**.",
+                "r": "*-heit* y *-keit* son nuestro «-dad»: *frei*, *die Frei**heit***, la libertad; *möglich*, *die Möglich**keit***, la posibilidad. *-schaft* junta personas o las une: *Freund*, *die Freund**schaft***, la amistad.",
+                "p": ["*-keit* va detrás de *-ig*, *-lich* y *-bar*. En casi todas las demás, *-heit*. Las tres son siempre femeninas."],
                 "table": {"head": ["Sufijo", "Ejemplos"], "rows": [
                     ["-heit", "frei → Freiheit, krank → Krankheit, gesund → Gesundheit, sicher → Sicherheit"],
                     ["-keit", "möglich → Möglichkeit, schwierig → Schwierigkeit, dankbar → Dankbarkeit, einsam → Einsamkeit"],
@@ -144,8 +144,6 @@ WEEK = {
                     ["Die *Freiheit* der *Wissenschaft* ist im Grundgesetz garantiert.", "La libertad de la ciencia está garantizada en la Ley Fundamental."],
                     ["In der *Gesellschaft* gibt es viele Meinungen.", "En la sociedad hay muchas opiniones."],
                 ],
-                "warn": "Aunque la base sea masculina o neutra, el resultado es femenino: *der Freund → die Freundschaft*, *das Kind → die Kindheit*.",
-                "tip": "Muchas palabras en *-dad / -tad* son *-heit / -keit*: libertad = *Freiheit*, seguridad = *Sicherheit*, posibilidad = *Möglichkeit*.",
                 "q": [
                     q("*schwierig* →", "die Schwierigkeit", ["die Schwierigkeit", "die Schwerkraft", "die Schwere"],
                       why="Los adjetivos en *-ig* toman *-keit*: *Schwierigkeit*. *die Schwere* es el peso o la gravedad."),
@@ -155,7 +153,7 @@ WEEK = {
             },
             {
                 "h": "-bar y -los",
-                "r": "**-bar** se agrega a la raíz de un verbo con objeto directo y significa **«que se puede»**, como nuestro *-ble*: *machen → machbar* (realizable), *lesen → lesbar* (legible). **-los** se agrega a un sustantivo y significa **«sin»**: *die Kosten → kostenlos* (gratis), *die Hoffnung → hoffnungslos*. Su contrario suele ser *-voll* o *-reich*.",
+                "r": "*-bar* es «que se puede», nuestro «-ble»: *lesen*, *les**bar***, legible. *-los* es «sin»: *die Arbeit*, *arbeits**los***, sin trabajo; *die Kosten*, *kosten**los***, gratis.",
                 "table": {"head": ["-bar", "-los", "contrario de -los"], "rows": [
                     ["machbar (realizable)", "kostenlos (gratis)", "kostenpflichtig (pago)"],
                     ["essbar (comestible)", "arbeitslos (desocupado)", "–"],
@@ -167,7 +165,6 @@ WEEK = {
                     ["Die Sprechstunde ist *kostenlos*.", "La consulta es gratuita."],
                     ["Seine Handschrift ist *unlesbar*.", "Su letra es ilegible."],
                 ],
-                "warn": "*-los* va pegado al sustantivo, a veces con una *-s-* o una *-n-* de unión: *arbeitslos, hoffnungslos, namenlos* (*Name* + *n*). No lo confundas con *los* (suelto) de *Was ist los?*",
                 "more": ["La semana que viene vas a usar *-bar* como alternativa a la pasiva: *Das Gerät ist reparierbar* = se puede reparar."],
                 "q": [
                     q("«Se puede hacer» →", "machbar", ["machbar", "mächtig", "gemacht"],
@@ -178,7 +175,8 @@ WEEK = {
             },
             {
                 "h": "-lich, -ig, -isch",
-                "r": "**-lich** forma adjetivos de sustantivos y verbos, muchas veces con diéresis: *der Tag → täglich*, *der Arzt → ärztlich*, *die Wissenschaft → wissenschaftlich*. **-ig** también: *die Sonne → sonnig*, *die Lust → lustig*; y de adverbios de tiempo y lugar: *heute → heutig*. **-isch** aparece en palabras extranjeras, nacionalidades y adjetivos con matiz negativo: *praktisch, politisch, argentinisch, kindisch*.",
+                "r": "Las tres hacen adjetivos: *der Tag*, *täg**lich***, de todos los días; *die Sonne*, *sonn**ig***, soleado; *Argentinien*, *argentin**isch***.",
+                "p": ["*-isch* a veces critica: *kind**lich*** es propio de un chico, y *kind**isch***, infantil, inmaduro."],
                 "table": {"head": ["Par", "Diferencia"], "rows": [
                     ["kindlich / kindisch", "infantil, de niño (neutro) / infantil, inmaduro (crítica)"],
                     ["zweiwöchig / zweiwöchentlich", "que dura dos semanas / cada dos semanas"],
@@ -190,7 +188,7 @@ WEEK = {
                     ["Sei nicht so *kindisch*!", "¡No seas tan infantil!"],
                     ["Wir machen einen *zweiwöchigen* Kurs.", "Hacemos un curso de dos semanas."],
                 ],
-                "warn": "Los adjetivos se escriben con minúscula aunque vengan de un sustantivo o de un país: *argentinisch, deutsch, wissenschaftlich*.",
+                "warn": "Se escriben con minúscula, aunque vengan de un país.",
                 "more": ["Las piezas se combinan: *un-ver-gess-lich* (inolvidable), *Un-abhängig-keit* (independencia), *Un-vergleich-bar-keit*."],
                 "q": [
                     q("«Se comporta de forma inmadura»: *Er ist sehr ___.*", "kindisch", ["kindisch", "kindlich", "kinderlos"],
@@ -201,7 +199,8 @@ WEEK = {
             },
             {
                 "h": "er- y ent-",
-                "r": "**er-** marca que se **llega al resultado** (a veces, con esfuerzo): *reichen → erreichen* (alcanzar, lograr), *kämpfen → erkämpfen* (conseguir peleando). Con verbos de muerte, morir **por** eso: *frieren → erfrieren* (morir congelado), *trinken → ertrinken* (ahogarse). **ent-** se parece a nuestro **«des-»**: quitar, alejarse, salir de: *decken → entdecken* (des-cubrir), *wickeln → entwickeln* (des-arrollar), *spannen → entspannen* (dis-tender, relajar), *kommen → entkommen* (escaparse).",
+                "r": "*Ent-* es muchas veces nuestro «des-»: ***ent**decken*, descubrir; ***ent**laden*, descargar. *Er-* dice que lo lograste: ***er**reichen*, alcanzar.",
+                "p": ["Con algunos verbos, *er-* es morir de eso: ***er**frieren*, morir congelado; ***er**trinken*, ahogarse. Ninguno de los dos se separa ni lleva *ge-*."],
                 "table": {"head": ["Base", "Con prefijo", "Castellano"], "rows": [
                     ["reichen (alcanzar, bastar)", "erreichen", "alcanzar, llegar a, lograr"],
                     ["frieren (tener frío)", "erfrieren", "morir congelado"],
@@ -216,8 +215,7 @@ WEEK = {
                     ["Die Firma *entwickelt* eine neue App.", "La empresa desarrolla una aplicación nueva."],
                     ["Am Wochenende will ich mich nur *entspannen*.", "El fin de semana solo quiero relajarme."],
                 ],
-                "warn": "Los dos son **inseparables** y sin *ge-*: *erreicht, entdeckt, entwickelt*. Y *erreichen* lleva acusativo directo, sin preposición: «llegar **al** tren / **a** la meta» = *den Zug / das Ziel erreichen* (nada de «an den Zug»).",
-                "tip": "Si ves *ent-*, probá traducir con «des-»: *entdecken, entwickeln, enttäuschen* (des-ilusionar, decepcionar), *entladen* (descargar).",
+                "warn": "Alcanzar algo va directo, sin palabra en el medio: *den Zug **erreichen***.",
                 "q": [
                     q("«Descubrir» →", "entdecken", ["entdecken", "erdecken", "verdecken"],
                       why="*ent-* saca: quitar lo que tapaba, *entdecken*. *verdecken* hace lo contrario, tapar."),
@@ -227,7 +225,8 @@ WEEK = {
             },
             {
                 "h": "Separable o no: el acento manda",
-                "r": "Algunos prefijos (*um-, über-, unter-, durch-, wieder-*) pueden ir de las dos maneras, y **cambia el significado**. Si el **acento** cae en el prefijo, es **separable** y tiene el sentido concreto (*-ge-* en el medio). Si el acento cae en el verbo, es **inseparable**, sin *ge-*, y casi siempre tiene un sentido figurado.",
+                "r": "Algunos verbos se escriben igual y son dos. Si la fuerza cae adelante, ***um**fahren*, se separa y es llevarse algo por delante. Si cae atrás, *um**fahr**en*, no se separa y es esquivarlo.",
+                "p": ["Los que más vas a usar no se separan: *übersetzen*, traducir, *ich habe **übersetzt***; *wiederholen*, repetir, *ich habe **wiederholt***."],
                 "table": {"head": ["Separable (acento en el prefijo)", "Inseparable (acento en el verbo)"], "rows": [
                     ["UMfahren: Er fährt den Baum um. (lo voltea con el auto) · hat umgefahren", "umFAHren: Er umfährt den Stau. (lo esquiva) · hat umfahren"],
                     ["ÜBERsetzen: Wir setzen mit der Fähre über. (cruzamos) · hat übergesetzt", "überSETzen: Ich übersetze den Text. (traduzco) · hat übersetzt"],
@@ -239,8 +238,6 @@ WEEK = {
                     ["Wir haben den Stau *umfahren*.", "Esquivamos el embotellamiento."],
                     ["Ein Lkw hat das Schild *umgefahren*.", "Un camión volteó el cartel."],
                 ],
-                "warn": "El error típico es «Ich habe den Text übergesetzt» o «Ich setze den Text über»: «traducir» es inseparable: *Ich übersetze, ich habe übersetzt*. Lo mismo «repetir»: *Ich wiederhole, ich habe wiederholt*.",
-                "tip": "El significado más usado en el día a día suele ser el **inseparable**: *übersetzen* (traducir), *wiederholen* (repetir), *sich unterhalten* (charlar).",
                 "q": [
                     q("Perfekt de «traducir»: *Ich habe den Brief ___.*", "übersetzt", ["übersetzt", "übergesetzt", "ersetzt"],
                       why="Traducir no se separa y no lleva *ge-*: *übersetzt*. *übergesetzt* es cruzar a la otra orilla."),
@@ -250,7 +247,8 @@ WEEK = {
             },
             {
                 "h": "Compuestos: la -s- y la -n- del medio",
-                "r": "Para armar un compuesto, a veces hace falta una letra de **unión** entre las partes. No es plural ni genitivo: es pegamento. Va **-s-** después de *-ung, -heit, -keit, -schaft, -ion, -tät* (y en algunos masculinos y neutros); va **-n-/-en-** después de muchos femeninos en *-e*. El **género y el plural** los pone siempre la **última** parte.",
+                "r": "Para juntar dos palabras a veces hace falta una letra que las pegue: *Arbeit**s**platz*, *Wohnung**s**suche*. Detrás de *-ung*, *-heit*, *-keit* y *-schaft* va siempre *-s-*. Detrás de muchas en *-e*, *-n-*.",
+                "p": ["El artículo lo pone siempre la última: ***der** Platz*, ***der** Arbeitsplatz*. Y se lee de atrás para adelante: el lugar, de trabajo."],
                 "table": {"head": ["Partes", "Compuesto", "Castellano"], "rows": [
                     ["die Wohnung + die Suche", "die Wohnung**s**suche", "la búsqueda de departamento"],
                     ["die Arbeit + der Platz", "der Arbeit**s**platz", "el puesto de trabajo"],
@@ -265,8 +263,6 @@ WEEK = {
                     ["Die *Wohnungssuche* in München ist ein Albtraum.", "Buscar departamento en Múnich es una pesadilla."],
                     ["Wir haben zwei neue *Arbeitsplätze*.", "Tenemos dos puestos de trabajo nuevos."],
                 ],
-                "warn": "La -s- **no** depende del género de la última parte: *der Arbeitsplatz, die Arbeitszeit, das Arbeitsamt*: la pone la **primera** (*Arbeit*). Y no hay «de» en el medio: «la búsqueda **de** departamento» es una sola palabra, leída de atrás para adelante.",
-                "tip": "Si el primer elemento es un verbo, va solo la raíz: *schreib-en → der Schreibtisch, wohn-en → das Wohnzimmer*. Si es un adjetivo, sin terminación: *die Großstadt*.",
                 "q": [
                     q("*die Wohnung* + *die Suche* = *die Wohnung___suche*: ¿qué va en el medio?", "una -s-", ["una -s-", "una -en-", "nada"],
                       why="Después de *-ung* siempre va una *-s-* de unión: *Wohnungssuche*."),

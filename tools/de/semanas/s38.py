@@ -39,7 +39,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Estilo verbal y estilo nominal",
-                "r": "En la conversación contamos con **verbos** y subordinadas: *Nachdem wir die Daten ausgewertet hatten, …* En textos científicos, técnicos y administrativos se prefiere el **estilo nominal**: la acción se vuelve un sustantivo y la subordinada, una frase con preposición: *Nach der Auswertung der Daten …* Dice lo mismo, en menos palabras y con un tono más impersonal.",
+                "r": "Al hablar contamos con verbos: ***nachdem** wir die Daten **ausgewertet hatten***. Un informe hace de eso una cosa: ***nach der Auswertung** der Daten*, tras el análisis de los datos. Dice lo mismo en menos palabras.",
+                "p": ["Para entenderlo, buscá el verbo escondido. En *Auswertung* está *auswerten*. Preguntate quién hace qué, y armá la frase con el verbo."],
                 "table": {"head": ["Estilo verbal", "Estilo nominal"], "rows": [
                     ["Man löst das Problem.", "die Lösung des Problems"],
                     ["Die Preise steigen stark.", "der starke Anstieg der Preise"],
@@ -50,8 +51,6 @@ WEEK = {
                     ["Nachdem die Forscher die Proben untersucht hatten, veröffentlichten sie die Ergebnisse.", "Después de que los investigadores analizaron las muestras, publicaron los resultados."],
                     ["*Nach der Untersuchung der Proben* veröffentlichten die Forscher die Ergebnisse.", "Tras el análisis de las muestras, los investigadores publicaron los resultados."],
                 ],
-                "warn": "El castellano formal también nominaliza («tras el análisis de las muestras»), pero el alemán lo lleva mucho más lejos. No es un error de estilo: en un informe, escribir todo con subordinadas suena a charla.",
-                "tip": "Para **entender** una frase nominal, preguntate: ¿qué verbo hay escondido en el sustantivo? ¿Quién hace qué? Y armá mentalmente la oración verbal.",
                 "q": [
                     q("¿Cuál está en estilo nominal?", "Nach der Auswertung der Daten …", ["Nach der Auswertung der Daten …", "Nachdem wir die Daten ausgewertet hatten, …", "Wir werten die Daten aus, dann …"],
                       why="La acción es un sustantivo, *die Auswertung*, y no hay ningún verbo conjugado."),
@@ -61,7 +60,8 @@ WEEK = {
             },
             {
                 "h": "Cómo se forma el sustantivo",
-                "r": "Hay cinco caminos frecuentes. El **infinitivo sustantivado** sirve con casi cualquier verbo y siempre es **neutro**. Los sustantivos en **-ung** son femeninos. Muchos verbos dan un sustantivo de **raíz**, masculino y a veces con cambio vocálico. Otros terminan en **-e** o en **-ion** (femeninos).",
+                "r": "De un verbo sale el nombre de la acción. El camino más común es *-ung*, siempre femenino: *lösen*, *die Lös**ung***. Otros son más cortos y masculinos: *ansteigen*, *der **Anstieg***.",
+                "p": ["Si no sabés cuál es, poné el verbo con mayúscula y *das*: ***das** Forschen*, el investigar. Sirve con casi todos."],
                 "table": {"head": ["Tipo", "Verbo", "Sustantivo"], "rows": [
                     ["infinitivo (das)", "lesen, messen, sinken", "das Lesen, das Messen, das Sinken"],
                     ["-ung (die)", "lösen, entwickeln, untersuchen", "die Lösung, die Entwicklung, die Untersuchung"],
@@ -74,7 +74,6 @@ WEEK = {
                     ["Die *Entwicklung* des Impfstoffs hat zwei Jahre gedauert.", "El desarrollo de la vacuna llevó dos años."],
                     ["Der *Verbrauch* von Strom ist gestiegen.", "Subió el consumo de electricidad."],
                 ],
-                "warn": "No todo verbo admite *-ung*: «die Verbrauchung» o «die Analysierung» no se usan. Si no conocés el sustantivo, el infinitivo sustantivado (*das Analysieren*) casi siempre funciona, aunque suena menos técnico.",
                 "more": [
                     "Algunos sustantivos son irregulares: *verlieren → der Verlust*, *schützen → der Schutz*, *fallen → der Fall*, *zurückgehen → der Rückgang*.",
                     "La semana que viene vas a ver en detalle los sufijos *-ung, -heit, -keit, -schaft*.",
@@ -88,7 +87,9 @@ WEEK = {
             },
             {
                 "h": "El objeto y el sujeto pasan a genitivo",
-                "r": "Al nominalizar, el **objeto directo** del verbo pasa a **genitivo**: *Man untersucht die Proben → die Untersuchung der Proben*. Si el verbo no tiene objeto, el que pasa a genitivo es el **sujeto**: *Die Temperatur steigt → der Anstieg der Temperatur*. Cuando hay los dos, el objeto se queda con el genitivo y el agente va con **durch** + acusativo.",
+                "r": "Lo que venía detrás del verbo pasa a «del» o «de la»: *man löst **das Problem***, *die Lösung **des Problems***. Si algo sube solo, también: *die Temperatur steigt*, *der Anstieg **der Temperatur***.",
+                "p": ["Si además decís quién lo hizo, va con *durch*: *die Entdeckung des Virus **durch** die Forscher*.",
+                 "Con varias cosas sin artículo no hay cómo mostrar el «de», y va *von*: *die Produktion **von** Autos*. Si hay un adjetivo, lo muestra él, con *-er*: *der Wert **alter** Briefe*, de *alte Briefe*."],
                 "table": {"head": ["Verbal", "Nominal"], "rows": [
                     ["Man untersucht die Proben.", "die Untersuchung der Proben"],
                     ["Die Temperatur steigt.", "der Anstieg der Temperatur"],
@@ -101,8 +102,6 @@ WEEK = {
                     ["die Erfindung *des* Telefon*s* durch Bell", "la invención del teléfono por parte de Bell"],
                     ["*Marie Curies* Entdeckung", "el descubrimiento de Marie Curie"],
                 ],
-                "warn": "En castellano todo va con «de»: «el descubrimiento del virus de los investigadores» es ambiguo. En alemán, el genitivo es para el objeto y el agente va con *durch*. Y un plural sin artículo no puede ir en genitivo solo: *die Produktion von Autos*, no «die Produktion Autos». Con un adjetivo sí, y es él quien lleva la marca, *-er*: *die Produktion **neuer** Autos*, *der Wert **alter** Briefe*.",
-                "tip": "Un pronombre sujeto se vuelve posesivo: *er forscht → seine Forschung*, *sie entscheiden → ihre Entscheidung*.",
                 "q": [
                     q("*Man löst das Problem* →", "die Lösung des Problems", ["die Lösung des Problems", "die Lösung das Problem", "die Lösung dem Problem"],
                       why="El objeto del verbo pasa a genitivo: *des Problems*, con *-s*."),
@@ -112,14 +111,14 @@ WEEK = {
             },
             {
                 "h": "El adverbio se vuelve adjetivo; la preposición se queda",
-                "r": "Lo que en la oración verbal es un **adverbio** pasa a ser un **adjetivo declinado** delante del sustantivo: *Die Preise steigen schnell → der schnelle Anstieg der Preise*. Los complementos con **preposición** se mantienen (a veces con otra preposición): *teilnehmen an → die Teilnahme an*, *sich interessieren für → das Interesse an*.",
+                "r": "El «cómo» pasa a ser un adjetivo, con su terminación: *die Preise steigen **schnell***, *der **schnelle** Anstieg der Preise*.",
+                "p": ["Si el verbo traía su palabra, en general la conserva: *teilnehmen **an***, *die Teilnahme **an***. Alguna cambia: *sich interessieren **für***, *das Interesse **an***."],
                 "ex": [
                     ["Die Technik entwickelt sich rasant. → die *rasante* Entwicklung der Technik", "La técnica avanza a toda velocidad. → el vertiginoso desarrollo de la técnica"],
                     ["Die Firma reagiert schnell auf die Kritik. → die *schnelle* Reaktion der Firma *auf* die Kritik", "la rápida reacción de la empresa a las críticas"],
                     ["Viele Studierende nehmen am Kurs teil. → die Teilnahme *vieler* Studierender *am* Kurs", "la participación de muchos estudiantes en el curso"],
                     ["Das Gerät ist zuverlässig. → die *Zuverlässigkeit* des Geräts", "la fiabilidad del aparato"],
                 ],
-                "warn": "El adjetivo se declina como siempre: *der schnelle Anstieg*, pero *ein schneller Anstieg* y *wegen des schnellen Anstiegs*. No lo dejes sin terminación como el adverbio.",
                 "more": ["Un adjetivo con *sein* también se nominaliza, con *-heit / -keit*: *Das Gerät ist sicher → die Sicherheit des Geräts*."],
                 "q": [
                     q("*Die Kosten steigen deutlich* →", "der deutliche Anstieg der Kosten", ["der deutliche Anstieg der Kosten", "der deutlich Anstieg der Kosten", "der Anstieg deutlich der Kosten"],
@@ -130,7 +129,7 @@ WEEK = {
             },
             {
                 "h": "Cuándo: bei, nach, vor, während, seit",
-                "r": "Las subordinadas temporales tienen su preposición nominal. El sustantivo va con artículo y en el caso que pide la preposición: *bei, nach, vor, seit* + dativo; *während* + genitivo.",
+                "r": "Cada palabra con verbo tiene su par para una cosa. *Nachdem* es *nach*; *bevor*, *vor*; *seitdem*, *seit*; *wenn*, *bei*: ***bei der** Benutzung des Geräts*, al usar el aparato.",
                 "table": {"head": ["Subordinada", "Preposición", "Ejemplo nominal"], "rows": [
                     ["wenn / als", "bei", "bei der Benutzung des Geräts"],
                     ["nachdem", "nach", "nach der Auswertung der Daten"],
@@ -143,8 +142,7 @@ WEEK = {
                     ["Bevor das Medikament zugelassen wird, wird es getestet. → *Vor der Zulassung* wird das Medikament getestet.", "Antes de su aprobación, el medicamento se prueba."],
                     ["Seit die Firma gegründet wurde, … → *Seit der Gründung* der Firma …", "Desde la fundación de la empresa …"],
                 ],
-                "warn": "*bei* no es solo «en lo de»: en estilo nominal es nuestro «al» + infinitivo: «al limpiar» = *bei der Reinigung*. Y *nach* + sustantivo es «después de / tras»: *nach dem Essen*.",
-                "tip": "Con *vor* y *nach*, a veces el artículo desaparece en el estilo técnico: *vor Beginn des Versuchs*, *nach Ende der Messung*.",
+                "warn": "*Während* es la misma en las dos, y con una cosa lleva genitivo. Las demás, dativo.",
                 "q": [
                     q("*Nachdem die Daten ausgewertet waren* → ___ der Auswertung der Daten", "Nach", ["Nach", "Vor", "Bei"],
                       why="*Nachdem* + verbo pasa a *nach* + sustantivo. *Bei* es para lo que pasa a la vez."),
@@ -154,7 +152,7 @@ WEEK = {
             },
             {
                 "h": "Por qué, para qué, cómo: wegen, trotz, zu, durch, ohne",
-                "r": "Causa, concesión, finalidad y modo también se condensan. *wegen* y *trotz* van con genitivo; *zu* (casi siempre contraído: *zum, zur*), *durch* y *ohne* conservan su caso de siempre.",
+                "r": "Lo mismo con las otras. *Weil* es *wegen*; *obwohl*, *trotz*; *indem*, *durch*; y *um … zu* es *zum* o *zur*: ***zur** Lösung des Problems*, para resolver el problema.",
                 "table": {"head": ["Subordinada", "Preposición", "Ejemplo nominal"], "rows": [
                     ["weil", "wegen (+ gen.)", "wegen der hohen Kosten"],
                     ["obwohl", "trotz (+ gen.)", "trotz der guten Ergebnisse"],
@@ -169,7 +167,7 @@ WEEK = {
                     ["Um Energie einzusparen, … → *Zur Einsparung* von Energie …", "Para ahorrar energía …"],
                     ["Indem man Abfall trennt, … → *Durch die Trennung* von Abfall …", "Separando la basura …"],
                 ],
-                "warn": "*zum* va con sustantivos masculinos y neutros (*zum Schutz, zum Testen*); *zur*, con femeninos (*zur Einsparung, zur Lösung*). Fijate en el género del sustantivo, no en el verbo.",
+                "warn": "*Zum* o *zur* depende de la palabra que sigue: *die Lösung*, ***zur***; *der Schutz*, ***zum***.",
                 "q": [
                     q("*Obwohl die Ergebnisse gut sind* → ___ der guten Ergebnisse", "Trotz", ["Trotz", "Wegen", "Während"],
                       why="*obwohl* + oración se vuelve *trotz* + sustantivo: a pesar de. *wegen* diría lo contrario, la causa."),
@@ -179,14 +177,13 @@ WEEK = {
             },
             {
                 "h": "Desarmar el estilo nominal",
-                "r": "Leer bien un texto técnico es, muchas veces, **volver al estilo verbal**: buscás el verbo escondido en el sustantivo, el genitivo te da el objeto (o el sujeto) y la preposición te dice qué conector usar. Al escribir, mezclá: una frase nominal por oración suele alcanzar.",
+                "r": "Para leer un texto así, volvé al verbo: *bei steigender Temperatur* es *wenn die Temperatur **steigt***; *durch die Analyse der Daten*, *indem man die Daten **analysiert***.",
                 "ex": [
                     ["*Trotz intensiver Forschung* gibt es noch kein Medikament.", "Obwohl man intensiv forscht, gibt es noch kein Medikament."],
                     ["*Bei steigender Temperatur* dehnt sich das Metall aus.", "Wenn die Temperatur steigt, dehnt sich das Metall aus."],
                     ["*Nach erfolgreicher Prüfung* erhalten Sie ein Zertifikat.", "Nachdem Sie die Prüfung erfolgreich bestanden haben, erhalten Sie ein Zertifikat."],
                 ],
-                "warn": "Una cadena de genitivos (*die Ergebnisse der Untersuchung der Proben des Labors*) es correcta, pero difícil de leer. En tu propio texto, cortala con una subordinada.",
-                "tip": "Los *Nomen-Verb-Verbindungen* de la semana 32 son primos del estilo nominal: *zur Verfügung stellen* en vez de *geben*, *eine Entscheidung treffen* en vez de *entscheiden*.",
+                "warn": "Al escribir, no encadenes tres «del» seguidos. Con uno por frase alcanza.",
                 "q": [
                     q("*Bei steigender Temperatur* = …", "Wenn die Temperatur steigt", ["Wenn die Temperatur steigt", "Obwohl die Temperatur steigt", "Bevor die Temperatur steigt"],
                       why="*bei* + sustantivo es «cuando» o «si»: la condición. «Aunque suba» sería *trotz*."),

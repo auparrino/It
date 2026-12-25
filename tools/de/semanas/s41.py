@@ -74,7 +74,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Repaso: las formas del genitivo",
-                "r": "Ya usaste *wegen, trotz* y *während*. Las preposiciones de esta semana piden el mismo caso: **genitivo**. Masculino y neutro llevan *des / eines* y el sustantivo suma **-s** (**-es** si termina en *-s, -ß, -z, -sch*; si tiene una sílaba, muchas veces valen las dos, *des Tages / des Tags*, pero *des Streiks, des Films*). Femenino y plural, *der*. El adjetivo, casi siempre **-en**; sin artículo, el femenino y el plural toman **-er**.",
+                "r": "Todas las palabras de esta semana piden el «del» de la semana 26: *aufgrund **des** Streik**s***, *aufgrund **der** Krise*. El adjetivo, con *-en*.",
+                "p": ["Si la palabra va sola, sin artículo ni nada, no hay dónde mostrarlo, y se pone *von*: *aufgrund **von** Problemen*. Si hay un adjetivo, lo muestra él, con *-er*: *aufgrund technisch**er** Probleme*."],
                 "table": {"head": ["Género", "Con artículo", "Sin artículo"], "rows": [
                     ["masculino", "des starken Wettbewerbs / eines Fehlers", "starken Wettbewerbs"],
                     ["femenino", "der hohen Inflation / einer Krise", "hoher Inflation"],
@@ -86,7 +87,6 @@ WEEK = {
                     ["angesichts *der* steigend*en* Kosten", "ante el aumento de los costos"],
                     ["infolge *des* Streik*s*", "como consecuencia de la huelga"],
                 ],
-                "warn": "Si el plural no tiene ni artículo ni adjetivo, el genitivo no se nota y se usa **von** + dativo: *aufgrund von Lieferproblemen*, no «aufgrund Lieferprobleme». Lo mismo con *innerhalb von drei Monaten*.",
                 "more": [
                     "Los masculinos débiles hacen el genitivo en *-n / -en*, sin *-s*: *des Kunden, des Konsumenten, des Kollegen*.",
                     "Sin artículo, el adjetivo masculino y neutro termina en *-en* (el *-s* ya está en el sustantivo): *angesichts starken Wettbewerbs*.",
@@ -100,7 +100,7 @@ WEEK = {
             },
             {
                 "h": "Causa: aufgrund, infolge, angesichts",
-                "r": "Las tres expresan una causa, con matices. **aufgrund** (también *auf Grund*) es la causa neutra, «debido a», el *wegen* formal. **infolge** presenta un hecho como **consecuencia** de un acontecimiento: «a raíz de». **angesichts** es «ante», «en vista de»: una situación que hay que tener en cuenta, muchas veces antes de una decisión.",
+                "r": "*Aufgrund* es un *wegen* de texto escrito, «debido a». *Infolge* es «a raíz de», para algo que salió de un hecho: ***infolge** des Brandes*, a raíz del incendio. *Angesichts* es «ante»: ***angesichts** der Krise*.",
                 "table": {"head": ["Preposición", "Matiz", "Ejemplo"], "rows": [
                     ["aufgrund", "debido a (causa)", "Aufgrund der Krise wurden 200 Stellen gestrichen."],
                     ["infolge", "a raíz de (consecuencia de un hecho)", "Infolge des Brandes musste die Fabrik schließen."],
@@ -111,7 +111,6 @@ WEEK = {
                     ["*Infolge* der Pandemie sind viele Firmen in die Insolvenz gegangen.", "A raíz de la pandemia, muchas empresas quebraron."],
                     ["*Angesichts* des starken Wettbewerbs müssen wir die Preise senken.", "Ante la fuerte competencia, tenemos que bajar los precios."],
                 ],
-                "warn": "Después de estas preposiciones va el **genitivo**, no el dativo: *aufgrund des Wetters*, nunca «aufgrund dem Wetter».",
                 "more": [
                     "*dank* (gracias a) va con genitivo o dativo: *dank des neuen Produkts / dank dem neuen Produkt*.",
                     "El adverbio *infolgedessen* = «como consecuencia (de eso)», al principio de la oración: *Infolgedessen sank der Gewinn.*",
@@ -125,15 +124,15 @@ WEEK = {
             },
             {
                 "h": "Tema: hinsichtlich, bezüglich",
-                "r": "**hinsichtlich** y **bezüglich** significan «en cuanto a», «respecto de». *bezüglich* es el clásico de los mails y cartas comerciales (abreviado **bzgl.**); *hinsichtlich* suena más abstracto, de informe. En registro más neutro: *in Bezug auf* + acusativo.",
+                "r": "Las dos son «en cuanto a». *Bezüglich* es la de los mails: ***bezüglich** Ihrer Anfrage*, respecto de su consulta. *Hinsichtlich* es más de informe.",
                 "ex": [
                     ["*Bezüglich* Ihrer Anfrage vom 3. Mai teilen wir Ihnen mit, dass …", "Respecto de su consulta del 3 de mayo, le informamos que …"],
                     ["*Hinsichtlich* der Kosten gibt es noch offene Fragen.", "En cuanto a los costos, todavía hay preguntas abiertas."],
                     ["Die Produkte unterscheiden sich *hinsichtlich* ihrer Qualität.", "Los productos se diferencian en (cuanto a) su calidad."],
                     ["*In Bezug auf* den Preis sind wir flexibel.", "En cuanto al precio, somos flexibles."],
                 ],
-                "warn": "*bzgl.* (bezüglich) no es lo mismo que *bzw.* (*beziehungsweise* = o bien, respectivamente). Las dos abreviaturas aparecen en los mismos mails.",
-                "tip": "En un mail, *Bezüglich Ihrer Anfrage …* abre con elegancia. En la charla decís simplemente *Wegen deiner Frage …* o *Zu deiner Frage …*",
+                "warn": "En un mail vas a ver *bzgl.*, que es *bezüglich*, y *bzw.*, que es otra: «o bien».",
+                "tip": "A un amigo le decís *wegen deiner Frage*.",
                 "q": [
                     q("*bzgl.* es la abreviatura de…", "bezüglich", ["bezüglich", "beziehungsweise", "beispielsweise"],
                       why="*bzgl.* es *bezüglich*, «respecto de». La que se le parece, *bzw.*, es *beziehungsweise*."),
@@ -143,7 +142,8 @@ WEEK = {
             },
             {
                 "h": "Medio y alternativa: mittels, anstatt",
-                "r": "**mittels** = «por medio de», «mediante»; es técnico y formal (más neutro: *mithilfe* + genitivo o *mit*). **anstatt** o **statt** = «en lugar de», con genitivo. Para un verbo, **(an)statt … zu** + infinitivo; y con otro sujeto, **(an)statt dass**.",
+                "r": "*Mittels* es «mediante»: ***mittels** einer App*. *Anstatt*, o *statt*, es «en lugar de»: ***statt** des Autos*.",
+                "p": ["Con un verbo lleva *zu*: ***anstatt** die Preise **zu** senken*, en lugar de bajar los precios."],
                 "ex": [
                     ["Die Zahlung erfolgt *mittels* Überweisung.", "El pago se realiza mediante transferencia."],
                     ["Die Daten werden *mittels* einer Software ausgewertet.", "Los datos se evalúan por medio de un software."],
@@ -151,7 +151,6 @@ WEEK = {
                     ["*Anstatt* zu investieren, hat die Firma nur gespart.", "En lugar de invertir, la empresa solo ahorró."],
                     ["*Anstatt dass* die Chefs sparen, müssen die Angestellten verzichten.", "En vez de que ahorren los jefes, tienen que renunciar los empleados."],
                 ],
-                "warn": "Con *anstatt … zu*, el infinitivo con *zu* va al final, como con *um … zu*: *Anstatt das Problem zu lösen, …* Y con separables, *zu* en el medio: *anstatt anzurufen*.",
                 "more": ["*stattdessen* (adverbio) = «en cambio», «en su lugar»: *Die Firma hat nicht investiert. Stattdessen hat sie Schulden abbezahlt.*"],
                 "q": [
                     q("«Mediante una aplicación»: ___ einer App", "mittels", ["mittels", "infolge", "hinsichtlich"],
@@ -162,7 +161,7 @@ WEEK = {
             },
             {
                 "h": "Tiempo y lugar: innerhalb, außerhalb",
-                "r": "**innerhalb** = «dentro de» y **außerhalb** = «fuera de», tanto en el **espacio** como en el **tiempo**. Con genitivo; si el sustantivo no tiene artículo (típico con números), se usa **von** + dativo.",
+                "r": "*Innerhalb* es «dentro de», y *außerhalb*, «fuera de»: ***außerhalb** der EU*. Sirven para un lugar y para un plazo. Con un número va *von*: ***innerhalb von** drei Monaten*.",
                 "table": {"head": ["Uso", "Ejemplo"], "rows": [
                     ["tiempo", "innerhalb eines Jahres / innerhalb von zwei Wochen"],
                     ["tiempo", "außerhalb der Geschäftszeiten"],
@@ -174,7 +173,7 @@ WEEK = {
                     ["*Außerhalb* der Geschäftszeiten ist niemand erreichbar.", "Fuera del horario comercial no hay nadie disponible."],
                     ["Der neue Standort liegt *außerhalb* der Stadt.", "La nueva sede está fuera de la ciudad."],
                 ],
-                "warn": "«Dentro de tres días» como plazo **máximo** es *innerhalb von drei Tagen*; si querés decir «dentro de tres días» como momento futuro («de acá a tres días»), es *in drei Tagen*.",
+                "warn": "*Innerhalb von drei Tagen* es «en tres días como máximo». *In drei Tagen*, «de acá a tres días».",
                 "q": [
                     q("Completá: *innerhalb ___ drei Monaten*", "von", ["von", "der", "des"],
                       why="Sin artículo no se ve el genitivo: entonces *innerhalb von*, con dativo."),
@@ -184,15 +183,13 @@ WEEK = {
             },
             {
                 "h": "Fuentes: zufolge, laut",
-                "r": "**zufolge** = «según» y es especial: va **detrás** del sustantivo y pide **dativo**: *dem Bericht zufolge*. **laut** (según) va delante, con dativo o genitivo, y muchas veces sin artículo: *laut Statistik, laut Angaben der Firma*. Las dos citan una fuente: el que habla no se hace responsable, como con *soll*. Por eso alcanza con el indicativo (*Laut Polizei ist niemand verletzt*); en la prensa vas a ver también el Konjunktiv I (*Laut Polizei sei niemand verletzt*), que lo marca dos veces.",
+                "r": "Las dos son «según». *Laut* va adelante: ***laut** Bericht*. *Zufolge* va atrás, y es la rara de la semana, porque lleva dativo: ***dem** Bericht **zufolge***.",
                 "ex": [
                     ["*Dem Bericht zufolge* ist der Gewinn um 5 % gestiegen.", "Según el informe, la ganancia subió un 5 %."],
                     ["*Experten zufolge* droht eine Rezession.", "Según los expertos, amenaza una recesión."],
                     ["*Laut* Statistik ist die Arbeitslosigkeit gesunken.", "Según las estadísticas, el desempleo bajó."],
                     ["*Laut* Angaben der Geschäftsführung soll der Standort erhalten bleiben.", "Según la gerencia, la sede se mantendría."],
                 ],
-                "warn": "«Según el informe» no es «zufolge des Berichts» sino *dem Bericht zufolge*: es la gran excepción de la semana, la preposición del registro escrito que **no** lleva genitivo (salvo cuando va delante, algo raro y muy formal).",
-                "tip": "*laut* también es «fuerte» (de volumen): *Die Musik ist laut*. Delante de un sustantivo y sin verbo cerca, es «según».",
                 "q": [
                     q("Completá: *___ Bericht zufolge …*", "Dem", ["Dem", "Des", "Den"],
                       why="*zufolge* va detrás y pide dativo: *dem Bericht zufolge*. Casi todas las demás de esta semana piden genitivo."),
@@ -202,7 +199,7 @@ WEEK = {
             },
             {
                 "h": "Registro: lo escrito y lo hablado",
-                "r": "Estas preposiciones son del **registro escrito**: en una charla suenan acartonadas. En la lengua hablada, incluso *wegen, trotz, statt* aparecen con **dativo** (*wegen dem Streik*), algo aceptado en lo oral pero no en un texto formal. Para escribir bien, combiná: preposición + genitivo + sustantivo (el estilo nominal de la semana 38).",
+                "r": "Todas estas son de textos escritos. En un asado, *angesichts* suena a noticiero. Al hablar alcanza con *wegen*, y mucha gente dice *wegen **dem** Streik*.",
                 "table": {"head": ["Hablado", "Escrito"], "rows": [
                     ["Weil die Krise da ist, …", "Aufgrund der Krise …"],
                     ["wegen dem Streik", "wegen des Streiks / infolge des Streiks"],
@@ -214,7 +211,7 @@ WEEK = {
                     ["Weil die Zinsen gestiegen sind, investieren die Firmen weniger.", "Como subieron las tasas, las empresas invierten menos. (verbal)"],
                     ["*Aufgrund der gestiegenen Zinsen* investieren die Firmen weniger.", "Debido a la suba de las tasas, las empresas invierten menos. (nominal)"],
                 ],
-                "warn": "*wegen dem* en un examen escrito o un mail formal es un error de registro. Y no exageres en la charla: decir *angesichts* en un asado suena a noticiero.",
+                "warn": "Eso último es solo para hablar. En un examen o en un mail, *wegen **des** Streiks*.",
                 "q": [
                     q("¿Cuál es la forma del registro escrito?", "wegen des Streiks", ["wegen des Streiks", "wegen dem Streik", "wegen der Streik"],
                       why="Por escrito, genitivo. *wegen dem Streik* se oye hablando; *wegen der Streik* no existe."),
@@ -224,7 +221,8 @@ WEEK = {
             },
             {
                 "h": "Sin hacer, sin que: ohne … zu y ohne dass",
-                "r": "*ohne* no es solo preposición (*ohne Geld*). Con un verbo funciona como *um … zu* y *anstatt … zu*: si el sujeto es **el mismo**, **ohne … zu** + infinitivo al final; si es **otro**, **ohne dass** + verbo conjugado al final.",
+                "r": "«Sin saludar» es ***ohne zu** grüßen*. Si el que no hace la segunda cosa es otro, «sin que», ***ohne dass***: *er kam herein, **ohne dass** wir ihn **sahen***.",
+                "p": ["«Sin que lo **viéramos**» cambia el verbo en castellano. En alemán queda como siempre, y al final."],
                 "table": {"head": ["Mismo sujeto", "Otro sujeto"], "rows": [
                     ["um … zu (para)", "damit (para que)"],
                     ["ohne … zu (sin)", "ohne dass (sin que)"],
@@ -236,8 +234,7 @@ WEEK = {
                     ["Die Firma hat die Preise erhöht, *ohne* die Kunden *zu informieren*.", "La empresa subió los precios sin informar a los clientes."],
                     ["Die Preise wurden erhöht, *ohne dass* die Kunden informiert wurden.", "Se subieron los precios sin que se informara a los clientes."],
                 ],
-                "warn": "«Sin decir» no es «ohne sagen»: falta el *zu*, *ohne etwas zu sagen*. Y «sin que nadie lo **notara**» va en **indicativo**: *ohne dass es jemand merkte*, nada de subjuntivo. Con separables, *zu* en el medio: *ohne anzurufen*.",
-                "tip": "*ohne dass* ya es negativo: no agregues *nicht*. *ohne dass er es merkte* = sin que lo notara.",
+                "warn": "No agregues *nicht*. *Ohne* ya dice que no.",
                 "q": [
                     q("«Se fue sin saludar»:", "Er ging, ohne zu grüßen.", ["Er ging, ohne zu grüßen.", "Er ging, ohne grüßen.", "Er ging, ohne dass grüßen."],
                       why="*ohne* + *zu* + infinitivo, con el mismo sujeto. *ohne dass* pide un sujeto y un verbo conjugado."),
