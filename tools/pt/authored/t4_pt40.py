@@ -212,7 +212,7 @@ tr(W, 2, T_CO, "La autora plantea una cuestión importante sobre el censo.",
    "*Questão* (cuestión, asunto) no es *pergunta* (pregunta).", prompt=TRF)
 cl(W, 0, T_LE, "Promulgada em 5 de outubro de 1988, a atual Constituição brasileira marcou o ___ (cierre: de encerrar) formal do período autoritário.",
    "encerramento",
-   "Nominalización de *encerrar* (cerrar, terminar): *o encerramento*, masculino en -mento. "
+   "El verbo se vuelve nombre: *encerrar* (cerrar, terminar) → *o encerramento*, masculino como todos los en *-mento*. "
    "Es la primera frase de «A Constituição Cidadã».", prompt=LC, alt=["fim"])
 
 # ===========================================================================
@@ -472,11 +472,11 @@ cl(W, 2, T_HS, "___ a crise, o setor cresceu 3% no ano passado. (formal: «a pes
    "*apesar da crise*.")
 ac(W, 2, "Falta a rubrica do diretor em cada página.", "rubrica",
    ["ru-BRI-ca", "RU-bri-ca"], "ru-BRI-ca",
-   "La norma dice ru-BRI-ca, llana y sin tilde (la firma abreviada). «RÚ-bri-ca» se oye mucho, "
+   "La norma dice ru-BRI-ca, con la fuerza en el medio y sin tilde (la firma abreviada). «RÚ-bri-ca» se oye mucho, "
    "también entre brasileños, pero en un examen oral cuenta.")
 ac(W, 2, "O atleta bateu o recorde mundial.", "recorde",
    ["re-COR-de", "RE-cor-de"], "re-COR-de",
-   "*Recorde*, llana: re-CÓR-di. Sin tilde, porque termina en vocal. El castellano «récord» carga el "
+   "*Recorde* lleva la fuerza en el medio: suena «re-CÓR-di». Se escribe sin tilde. El castellano «récord» carga el "
    "acento en la primera sílaba; el portugués, en la segunda.")
 ac(W, 2, "A entrada no museu é gratuita às terças.", "gratuita",
    ["gra-TUI-ta", "gra-tu-I-ta"], "gra-TUI-ta",

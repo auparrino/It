@@ -264,7 +264,7 @@ WEEK = {
         ty(1, "Respondé: la roja.", "Welchen Rock kaufst du?", "Den roten.", ["Den roten.", "Den roten Rock.", "Ich kaufe den roten.", "Ich kaufe den roten Rock."], "*der Rock* en acusativo: *den roten*."),
         # parte 1 — welcher o was für ein
         ch(1, "Elegí la pregunta.", "Hier sind zwei Hemden. ___ gefällt dir besser?", "Welches", ["Welches", "Was für eins", "Welcher"], "Elegís entre dos concretos → *welcher*; *das Hemd* → *welches*."),
-        cz(1, "Escribí la forma de *ein*.", "Was für ___ Mantel suchen Sie? – Einen Wintermantel.", "einen", note="*Was für ein…?* = ¿qué tipo de…? *ein* toma el caso del verbo (*suchen* + acusativo → *einen*); *für* acá no rige nada."),
+        cz(1, "Escribí la forma de *ein*.", "Was für ___ Mantel suchen Sie? – Einen Wintermantel.", "einen", note="*Was für ein…?* = ¿qué tipo de…? *ein* toma el caso del verbo (*suchen* + acusativo → *einen*); el *für* de esta pregunta no cambia nada."),
         tr(1, "¿Qué tipo de campera buscás?", "Was für eine Jacke suchst du?", ["Was für eine Jacke suchst du?", "Was für eine Jacke suchen Sie?"], "«qué tipo de» = *Was für ein…?*; *welche Jacke* sería «cuál de estas»."),
         # parte 1 — der, die, das como pronombre
         cz(1, "Escribí el pronombre (der, den, dem…).", "Wie findest du den Rock? – ___ finde ich zu kurz.", "Den", note="*der Rock* es el objeto de *finden* → *den*, adelante y sin sustantivo."),

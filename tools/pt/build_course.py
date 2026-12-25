@@ -467,6 +467,8 @@ def main():
 
     import alternativas
     alternativas.sumar(course, "pt")
+    import propio_primero
+    print("notas con lo propio primero: %d" % propio_primero.ordenar(course["items"]))
 
     out = os.path.join(DATA, "course.json")
     with open(out, "w", encoding="utf-8") as fh:

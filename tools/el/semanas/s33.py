@@ -396,7 +396,7 @@ WEEK = {
         cz(2, "Se lo dijo a Nikos: «Φέρε τα κλειδιά!». " + ORDEN, "Είπε στον Νίκο να ___ τα κλειδιά.", "φέρει",
            note="*φέρε* → *να φέρει*: la orden es para Nikos, «él». Una vez: el tema del aoristo."),
         cz(2, "Les dijo a ustedes (a nosotros): «Μη φωνάζετε!». " + ORDEN, "Μας είπε να μη ___.", "φωνάζουμε",
-           note="*μη φωνάζετε* (ustedes) → *να μη φωνάζουμε* (nosotros). El aspecto se queda: presente, porque es «no griten» en general."),
+           note="*μη φωνάζετε* (ustedes) → *να μη φωνάζουμε* (nosotros). La forma del verbo sigue siendo la del presente, porque es «no griten» en general."),
         cz(2, "Completá con el aoristo de *ζητάω* (él).", "Ο διευθυντής ___ από όλους να έρθουν στη συνάντηση.", "ζήτησε",
            note="*ζητάω* → *ζήτησα*, como *ρωτάω* → *ρώτησα*. «Pedir a alguien» puede ir con *από*: *ζήτησε από όλους*."),
         tr(2, "Mamá me dijo que no me olvidara las llaves.", "Η μαμά μού είπε να μην ξεχάσω τα κλειδιά.",

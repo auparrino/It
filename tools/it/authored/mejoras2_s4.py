@@ -49,7 +49,7 @@ ITEMS = [
          answer="dal",
          note="Con farsi + infinitivo, quien hace la acción va siempre con da: dal parrucchiere."),
     _tr("mj-40-07", "causativo", "C1", 40, "No lo dejaron entrar.", "Non l'hanno lasciato entrare.",
-        "Lasciare + infinitivo intransitivo: lo, la, li, le delante del verbo conjugado. También se dice *non l'hanno fatto entrare*.",
+        "A quien dejan entrar es *lo, la, li, le*, delante de *hanno*, porque «entrar» no lleva ninguna cosa detrás. También se dice *non l'hanno fatto entrare*.",
         alt=["Non lo hanno lasciato entrare.", "Non l'hanno lasciato entrare",
              "Non l'hanno fatto entrare.", "Non lo hanno fatto entrare."]),
     _tr("mj-40-08", "causativo", "C1", 40, "Avisame apenas sepas algo.", "Fammi sapere appena sai qualcosa.",

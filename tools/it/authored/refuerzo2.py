@@ -60,7 +60,7 @@ ITEMS = [
          alt=["vi siete vestite"],
          note="vestirsi → vi siete vestiti (o vestite, si son todas mujeres)."),
     dict(id="rf2-16-11", type="choice", topic="riflessivi passato", level="A2",
-         prompt="Elegí el verbo que falta: *haben* o *sein*.",
+         prompt="Elegí el verbo que falta: *avere* o *essere*.",
          stem="Mi ___ dovuto alzare presto.", options=["sono", "ho", "è"], answer="sono",
          note="Con el pronombre delante del modal, auxiliar essere: mi sono dovuto alzare. "
               "Con el pronombre pegado, avere: ho dovuto alzarmi."),

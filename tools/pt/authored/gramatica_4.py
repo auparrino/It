@@ -464,7 +464,7 @@ li(1, 1, "polícia", ["po-LÍ-cia", "po-li-CÍ-a"], "po-LÍ-cia",
 li(1, 1, "nível", ["NÍ-vel", "ni-VEL"], "NÍ-vel",
    "*nível* es grave: NÍ-vel (la tilde lo dice). En español «nivel» es aguda.")
 li(1, 1, "cérebro", ["CÉ-re-bro", "ce-RE-bro"], "CÉ-re-bro",
-   "*cérebro* es esdrújula: CÉ-re-bro, con *é* abierta. En español, ce-RE-bro.")
+   "La fuerza va en la primera sílaba: CÉ-re-bro, con la *é* abierta. En castellano va en el medio: ce-RE-bro.")
 fx(1, 1, T_HET, "Estou aquí.", "aquí", "aqui", "ortografia",
    "*aqui* no lleva tilde: las agudas en *-i* ya cargan el acento al final. «Aquí» es español.")
 fx(2, None, T_HET, "O Lucas está alí, perto da porta.", "alí", "ali", "ortografia",
@@ -474,7 +474,7 @@ fx(2, None, T_HET, "A Ana é do Perú.", "Perú", "Peru", "ortografia",
 ch(2, None, T_HET, "A ___ está na rua.", ["polícia", "policía", "polícias"], "polícia",
    "*polícia* carga en la *í* (po-LÍ-cia), no en la *a* como en español. Una sola tilde.")
 li(13, 0, "alergia", ["a-ler-GI-a", "a-LER-gia"], "a-ler-GI-a",
-   "*alergia*: a-ler-GI-a, la *i* fuerte y en hiato, como *academia*. En español, a-LER-gia.")
+   "*alergia*: a-ler-GI-a, con la fuerza en la *i*. En español, a-LER-gia.")
 li(13, 0, "oxigênio", ["o-xi-GÊ-nio", "o-XÍ-ge-no"], "o-xi-GÊ-nio",
    "*oxigênio* carga en *gê*: o-xi-GÊ-nio. El español dice o-XÍ-ge-no.")
 fx(13, 0, T_HET, "Tenho alergía a camarão.", "alergía", "alergia", "ortografia",
@@ -483,7 +483,7 @@ fx(13, 0, T_HET, "Tenho alergía a camarão.", "alergía", "alergia", "ortografi
 li(26, None, "anemia", ["a-ne-MI-a", "a-NE-mia"], "a-ne-MI-a",
    "*anemia*: a-ne-MI-a, como *academia* y *alergia*. En español, a-NE-mia.")
 li(26, None, "limite", ["li-MI-te", "LÍ-mi-te"], "li-MI-te",
-   "*limite* es grave y sin tilde: li-MI-te. En español es esdrújula: LÍ-mi-te.")
+   "La fuerza va en el medio y no lleva tilde: li-MI-te. En castellano va al principio: LÍ-mi-te.")
 
 # ===========================================================================
 # 11. ficar com (lección 22) y colocaciones de alta frecuencia

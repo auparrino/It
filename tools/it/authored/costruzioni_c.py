@@ -170,7 +170,7 @@ ty(8, T_SEG, "Tu amigo busca las llaves y vos las encontrás. Dáselas y decí: 
 # --- 10: ecco + pronombre -------------------------------------------------
 ty(10, T_SEG, "Te llaman desde la cocina y llegás corriendo. Decí: ¡Acá estoy!",
    ["Eccomi!", "Eccomi qui!", "Eccomi qua!"],
-   "*ecco* se pega al pronombre átono, como un imperativo: *ecco* + *mi* = *eccomi* (¡acá estoy!, ¡ya llegué!). "
+   "A *ecco* se le pega la palabrita, como a una orden: *ecco* + *mi* = *eccomi* (¡acá estoy!, ¡ya llegué!). "
    "✗ «ecco io» no se dice.")
 
 # --- 12: pure ---------------------------------------------------------------

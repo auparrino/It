@@ -350,7 +350,7 @@ WEEK = {
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error
         fx(0, "Aufgrund dem Streik fallen heute viele Züge aus.", "dem Streik", "des Streiks", "caso", "*aufgrund* pide genitivo: *aufgrund des Streiks*, con *-s* también en el sustantivo. El dativo (*wegen dem Streik*) se oye en la charla, pero en un texto escrito es un error."),
-        fx(1, "Anstatt zu arbeiten, er hat den ganzen Tag im Internet gesurft.", "er hat", "hat er", "orden", "La construcción con *anstatt … zu* ocupa la posición 1 entera, así que el verbo conjugado va enseguida: *…, hat er den ganzen Tag gesurft*. En castellano el sujeto puede ir primero; en alemán manda el V2."),
+        fx(1, "Anstatt zu arbeiten, er hat den ganzen Tag im Internet gesurft.", "er hat", "hat er", "orden", "La construcción con *anstatt … zu* ocupa la posición 1 entera, así que el verbo conjugado va enseguida: *…, hat er den ganzen Tag gesurft*. En castellano el sujeto puede ir primero; en alemán el verbo no se mueve del segundo lugar."),
         fx(2, "Innerhalb zwei Wochen müssen Sie die Rechnung bezahlen.", "Innerhalb zwei Wochen", "Innerhalb von zwei Wochen", "preposición", "Con un número y sin artículo, el genitivo no se nota, así que se usa *von* + dativo: *innerhalb von zwei Wochen*. Con artículo sí va el genitivo: *innerhalb der nächsten zwei Wochen*."),
         # dictado
         di(0, "Angesichts der hohen Inflation investieren viele Firmen weniger.", note="*angesichts der hohen Inflation*: genitivo femenino, *der* y el adjetivo en *-en*. No es *die hohe*: la preposición cambia las dos terminaciones."),

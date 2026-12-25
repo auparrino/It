@@ -128,7 +128,9 @@ WEEK = {
             },
             {
                 "h": "Separables: el ge- en el medio",
-                "r": "En los separables, el ***ge-*** se mete **entre el prefijo y el verbo**, y todo queda en una sola palabra: *einkaufen → ein**ge**kauft*, *anrufen → an**ge**rufen*. El verbo de base decide si termina en *-t* o en *-en*.",
+                "r": "En los verbos que se separan, el *ge-* se mete en el medio, y queda todo pegado: *einkaufen*, *ein**ge**kauft*; *anrufen*, *an**ge**rufen*.",
+                "p": ["Armalo en dos pasos. Primero el verbo de adentro solo: *kaufen*, *gekauft*. Después pegale adelante el pedacito: *ein* y *gekauft*, *eingekauft*.",
+                 "Por eso el final es el del verbo de adentro: *-t* en *aufgeräumt* (ordenado), *-en* en *ferngesehen* (mirado tele)."],
                 "table": {"head": ["Infinitivo", "Participio"], "rows": [
                     ["einkaufen", "eingekauft"],
                     ["aufräumen", "aufgeräumt"],
@@ -143,7 +145,7 @@ WEEK = {
                     ["*Hast* du deine Mutter *angerufen*?", "¿Llamaste a tu mamá?"],
                     ["Wir *haben* am Abend *ferngesehen*.", "A la noche miramos tele."],
                 ],
-                "warn": "«geeinkauft» o «eingekaufen» están mal: el *ge-* va adentro (*eingekauft*) y *kaufen* es regular, así que termina en *-t*.",
+                "warn": "*Geeinkauft* no existe: el *ge-* nunca va adelante de todo.",
                 "q": [
                     q("Participio de *anrufen*:", "angerufen", ["angerufen", "gerufen", "anrufen"],
                       why="En los separables el *ge-* va en el medio: *an-ge-rufen*. *gerufen* es de *rufen*, llamar a los gritos."),
@@ -180,7 +182,8 @@ WEEK = {
             },
             {
                 "h": "Contar el fin de semana",
-                "r": "Para contar, poné adelante **cuándo** (*Gestern, Am Samstag, Letzte Woche*) y seguí con *haben* en la posición 2. Para preguntar: *Was hast du … gemacht?* *nicht* va antes del participio cuando niega toda la acción.",
+                "r": "Para contar, empezá por cuándo y seguí con *haben*: ***am Samstag habe** ich lange geschlafen*, el sábado dormí hasta tarde. La pregunta es *was hast du am Wochenende gemacht?*",
+                "p": ["Lo que no hiciste se dice con *nicht* justo antes de la palabra del final: *gestern habe ich **nicht gearbeitet***, ayer no trabajé."],
                 "ex": [
                     ["Was *hast* du am Wochenende *gemacht*?", "¿Qué hiciste el fin de semana?"],
                     ["Am Samstag *habe* ich lange *geschlafen* und dann mit Freunden *gegrillt*.", "El sábado dormí hasta tarde y después hice un asado con amigos."],
@@ -188,8 +191,8 @@ WEEK = {
                     ["Letzte Woche *haben* wir einen Ausflug *gemacht*.", "La semana pasada hicimos una excursión."],
                     ["*Hast* du das Konzert *gesehen*? – Nein, leider nicht.", "¿Viste el recital? – No, lamentablemente no."],
                 ],
-                "warn": "*grillen* no es exactamente nuestro asado, pero es lo más parecido: carne o salchichas a la parrilla, al aire libre. *Wir haben gegrillt* = hicimos un asado.",
-                "tip": "Para encadenar: *zuerst* (primero), *dann* (después), *danach* (después de eso). Después de *dann*, el verbo sigue segundo: *Dann habe ich gekocht*.",
+                "warn": "*Gestern ich habe* es el orden del castellano, «ayer yo trabajé». Detrás de *gestern* va el verbo.",
+                "tip": "*Grillen* es lo más parecido a nuestro asado: *wir haben gegrillt*, hicimos algo a la parrilla.",
                 "q": [
                     q("¿Qué oración es correcta?", "Am Sonntag habe ich gekocht.", ["Am Sonntag habe ich gekocht.", "Am Sonntag ich habe gekocht.", "Am Sonntag habe ich kocht."],
                       why="*Am Sonntag* va primero, así que sigue el verbo: *habe ich*. Y el participio va con *ge-*: *gekocht*."),

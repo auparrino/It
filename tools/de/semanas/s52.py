@@ -245,7 +245,7 @@ WEEK = {
         # parte 0 — formas
         ch(0, "Elegí la forma.", "Trotz ___ fand das Konzert statt.", "des schlechten Wetters", ["des schlechten Wetters", "des schlechte Wetter", "dem schlechtem Wetter"], "*trotz* + genitivo; adjetivo débil tras *des*: *-en*."),
         ch(0, "Elegí la forma.", "Wir haben mit einem ___ Kollegen gesprochen.", "neuen", ["neuen", "neue", "neuem"], "Dativo tras *einem*: adjetivo en *-en*."),
-        ch(0, "Elegí la forma.", "Kennst du den Namen ___?", "des neuen Kollegen", ["des neuen Kollegen", "dem neuen Kollegen", "der neue Kollege"], "n-Deklination: *des Kollegen*, sin *-s*."),
+        ch(0, "Elegí la forma.", "Kennst du den Namen ___?", "des neuen Kollegen", ["des neuen Kollegen", "dem neuen Kollegen", "der neue Kollege"], "*Kollege* suma *-n* en todo lo que no sea *der Kollege*, también acá: *des Kollegen*, sin *-s*."),
         ch(0, "Elegí la forma.", "Der Minister sagte, er ___ nichts von dem Skandal gewusst.", "habe", ["habe", "hat gehabt", "hätte gewesen"], "Discurso indirecto: Konjunktiv I (*er habe*)."),
         ch(0, "Elegí la forma.", "Die Journalisten berichteten, die Politiker ___ keine Lösung gefunden.", "hätten", ["hätten", "haben", "habe"], "*sie haben* (Konj. I) = indicativo → se reemplaza por *hätten*."),
         ch(0, "Elegí la forma.", "Wenn ich früher davon gewusst ___, hätte ich dir geholfen.", "hätte", ["hätte", "wäre", "würde"], "Irreal pasado: *gewusst hätte*."),
@@ -321,7 +321,7 @@ WEEK = {
         ch(2, "Elegí la partícula.", "(En la parte oral, al compañero) Wie siehst du das ___?", "denn", ["denn", "mal", "doch"], "En preguntas, *denn* suena interesado y natural en una charla."),
         # encontrá el error, dictado, repaso intercalado y producción
         # encontrá el error
-        fx(0, "Ich habe gestern mit einem Kollege gesprochen.", "Kollege", "Kollegen", "caso", "*der Kollege* es de la n-Deklination: suma *-n* en todos los casos menos el nominativo singular. *mit einem Kollegen*, *den Kollegen*, *des Kollegen*."),
+        fx(0, "Ich habe gestern mit einem Kollege gesprochen.", "Kollege", "Kollegen", "caso", "*Kollege* suma *-n* en todo lo que no sea *der Kollege*: *mit einem Kollegen*, *den Kollegen*, *des Kollegen*."),
         fx(1, "Obwohl das Thema ist wichtig, wird es kaum diskutiert.", "das Thema ist wichtig", "das Thema wichtig ist", "orden", "*obwohl* es subordinante: el verbo conjugado va al final, *obwohl das Thema wichtig ist*. Es de los errores que más cuestan en un C1, porque el castellano no cambia el orden."),
         fx(0, "Die Maßnahme ist letztes Jahr eingeführt geworden.", "geworden", "worden", "pasiva", "En la pasiva en Perfekt, *werden* va como *worden*, sin *ge-*: *ist eingeführt worden*. *geworden* es «se volvió»: *Es ist teurer geworden*."),
         # dictado

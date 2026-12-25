@@ -64,7 +64,7 @@ ITEMS = [
     tr("mj-21-10", 21, T21, "B1", "No creo en eso.", "Non ci credo.",
        "credere A algo: ci. Non ci credo.", alt=["Non ci credo", "Io non ci credo."], typed=True),
     tr("mj-21-11", 21, T21, "B1", "Hablo de eso con Marco.", "Ne parlo con Marco.",
-       "parlare DI algo: ne. El clítico va antes del verbo.",
+       "parlare DI algo: *ne*, y va antes del verbo.",
        alt=["Ne parlo con Marco", "Io ne parlo con Marco."], typed=True),
     tr("mj-21-12", 21, T21, "B1", "¡No lo logro!", "Non ce la faccio!",
        "farcela: ci + la, y ci pasa a ce: non ce la faccio.",

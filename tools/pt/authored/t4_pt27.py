@@ -824,7 +824,7 @@ fx(W, 0, T_JE,
    "de alguma informação antes, é só me escrever. Um abraço, Martín.",
    "futuro_subj",
    "*Quando* + algo futuro pide futuro do subjuntivo, y el de *ver* es *vir* (de *viram*): *quando eu "
-   "vir a ata*. «Quando eu ver» es el error más común de la estación.")
+   "vir a ata*. «Quando eu ver» es un error muy común, también entre brasileños.")
 fx(W, 0, T_JE,
    "Prezados editores, li com interesse a reportagem sobre o transporte público. Se a prefeitura "
    "investisse mais nos ônibus, a cidade respiraria melhor. No entanto, se eu poderia sugerir algo, seria "

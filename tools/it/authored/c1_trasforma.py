@@ -30,6 +30,9 @@ import re
 P_TR ="Reescribí la frase manteniendo el sentido: escribí solo lo que falta en el hueco."
 P_SOG = "Ahora el segundo verbo lo hace otro: va con *che*. Escribí solo lo que falta."
 P_IMP = "Las dos cosas las hace el mismo: va con *di*. Escribí solo lo que falta."
+P_DOPO = "Las dos cosas las hace el mismo: después de *dopo* no va *che*, va el infinitivo. Escribí solo lo que falta."
+P_GER = "Las dos cosas las hace el mismo: decilo más corto, con el gerundio (*-ando*, *-endo*). Escribí solo lo que falta."
+P_PART = "Las dos cosas las hace el mismo: decilo más corto, con el participio solo (como *letta la lettera*). Escribí solo lo que falta."
 P_PASS = "Pasá de activa a pasiva (o al revés) sin cambiar el tiempo: escribí solo lo que falta."
 P_REM = "Pasá al passato remoto, el tiempo de la narración escrita: escribí solo lo que falta."
 P_IND = "Pasá del discurso directo al indirecto (o al revés): escribí solo lo que falta."
@@ -89,7 +92,7 @@ tf(29, 5, "È arrivato ieri, credo. → Credo che ___ ieri.", "sia arrivato",
 tf(29, 6, "Forse Giulia ha perso il treno. → È possibile che Giulia ___ il treno.", "abbia perso",
    "*È possibile che* + congiuntivo. Hecho pasado → congiuntivo passato: *abbia perso*.")
 tf(29, 7, "Probabilmente hanno chiuso il negozio. → Può darsi che ___ il negozio.", "abbiano chiuso",
-   "*Può darsi che* («puede ser que») rige congiuntivo: *abbiano chiuso*.")
+   "*Può darsi che* («puede ser que») pide congiuntivo: *abbiano chiuso*.")
 tf(29, 8, "Non ho finito in tempo e mi dispiace. → Mi dispiace di non ___ in tempo.", "aver finito",
    "Mismo sujeto: *di* + infinitivo compuesto (*aver finito*), que marca que el hecho es anterior.",
    alt=["avere finito"], prompt=P_IMP)
@@ -97,7 +100,7 @@ tf(29, 9, "Nessuno ha capito la domanda: è strano. → È strano che nessuno __
    "*È strano che* + congiuntivo; con *nessuno* el verbo va en singular: *nessuno abbia capito*.")
 tf(29, 10, "Dopo che abbiamo mangiato, siamo usciti. → Dopo ___ mangiato, siamo usciti.", "aver",
    "Mismo sujeto: *dopo* + infinitivo compuesto (*dopo aver mangiato*). En castellano «después de comer» usa el simple; en italiano el compuesto es obligatorio.",
-   alt=["avere"], prompt=P_IMP)
+   alt=["avere"], prompt=P_DOPO)
 
 # --------------------------------------------------------------------------
 # 30 · congiuntivo imperfetto e trapassato: esplicita ↔ implicita
@@ -293,7 +296,7 @@ tf(38, 1, "Luca, ieri: «Sono stanco». → Ieri Luca ha detto che ___ stanco.",
 tf(38, 2, "Anna: «Ho perso il treno». → Anna ha detto che ___ il treno.", "aveva perso",
    "Passato prossimo → trapassato prossimo: *aveva perso*.", prompt=P_IND)
 tf(38, 3, "Il capo: «Domani non verrò». → Il capo ha detto che ___ non sarebbe venuto.", "il giorno dopo",
-   "Los deícticos cambian: *domani* → *il giorno dopo* (o *l'indomani*); el futuro → *sarebbe venuto*.",
+   "El «mañana» de él ya no es el tuyo, así que cambia: *domani* → *il giorno dopo* (o *l'indomani*); el futuro → *sarebbe venuto*.",
    alt=["l'indomani", "il giorno seguente", "il giorno successivo"], prompt=P_IND)
 tf(38, 4, "Mia madre: «Chiudi la finestra!» → Mia madre mi ha detto ___ la finestra.", "di chiudere",
    "Imperativo del directo → *di* + infinitivo.", prompt=P_IND)
@@ -351,7 +354,7 @@ tf(41, 4, "Sentivo che il cuore batteva forte. → Sentivo il cuore ___ forte.",
 tf(41, 5, "Abbiamo guardato i bambini che giocavano. → Abbiamo guardato ___ i bambini.", "giocare",
    "*Guardare* + infinitivo: *abbiamo guardato giocare i bambini*.", prompt=_P41)
 tf(41, 6, "Ho visto che qualcuno entrava in cortile. → Ho visto ___ qualcuno in cortile.", "entrare",
-   "*Ho visto entrare qualcuno*: con percepción directa, el infinitivo reemplaza la completiva.", prompt=_P41)
+   "*Ho visto entrare qualcuno*: lo viste con tus ojos, así que en vez de «que entraba» va el infinitivo.", prompt=_P41)
 tf(41, 7, "Li ho sentiti cantare. → Ho sentito che ___.", "cantavano",
    "Al revés: el infinitivo vuelve a ser un verbo conjugado, en imperfetto (acción en curso).", alt=["stavano cantando"], prompt=_P41)
 tf(41, 8, "Ascoltavo la pioggia che cadeva sul tetto. → Ascoltavo la pioggia ___ sul tetto.", "cadere",
@@ -366,7 +369,7 @@ tf(42, 2, "Non voleva, ma alla fine ha accettato. → Non voleva, ma ha finito _
    "*Finire per* + infinitivo = «terminar por, acabar…»: cambia de sentido respecto de *finire di* («terminar de»).",
    alt=["con l'"])
 tf(42, 3, "Ho intenzione di cambiare lavoro. → Penso ___ cambiare lavoro.", "di",
-   "El régimen cambia el sentido: *pensare di* + infinitivo es tener intención; *pensare a* es pensar en algo o alguien.")
+   "La preposición cambia el sentido: *pensare di* + infinitivo es tener intención; *pensare a* es pensar en algo o alguien.")
 tf(42, 4, "Non si ricorda mai di chiudere a chiave. → Si dimentica sempre ___ chiudere a chiave.", "di",
    "*Dimenticarsi di* + infinitivo, como *ricordarsi di*.")
 tf(42, 5, "Ha provato più volte a chiamarti. → Ha cercato più volte ___ chiamarti.", "di",
@@ -382,16 +385,16 @@ tf(42, 7, "Alla fine è riuscito: ha trovato casa. → Alla fine è riuscito ___
 tf(43, 1, "Mi sembra che io abbia sbagliato. → Mi sembra ___ sbagliato.", "di aver",
    "Mismo sujeto: *di* + infinitivo compuesto. «Mi sembra che io abbia» es correcto pero pesado.", alt=["di avere"], prompt=P_IMP)
 tf(43, 2, "Dopo che ha finito il lavoro, è andato a casa. → Dopo ___ il lavoro, è andato a casa.", "aver finito",
-   "*Dopo* + infinitivo compuesto: *dopo aver finito*.", alt=["avere finito"], prompt=P_IMP)
+   "*Dopo* + infinitivo compuesto: *dopo aver finito*.", alt=["avere finito"], prompt=P_DOPO)
 tf(43, 3, "È importante che si mangi bene. → ___ bene è importante.", "Mangiare",
    "El infinitivo como sujeto: *mangiare bene è importante* (sin artículo, o con *il*, más literario).",
    alt=["Il mangiare"])
 tf(43, 4, "Prima che tu esca, chiudi la finestra. → Prima ___, chiudi la finestra.", "di uscire",
-   "Mismo sujeto (tú): *prima di* + infinitivo.", prompt=P_IMP)
+   "Mismo sujeto (vos): *prima di* + infinitivo.", prompt=P_IMP)
 tf(43, 5, "È uscito e non ha detto niente. → È uscito senza ___ niente.", "dire",
    "*Senza* + infinitivo, como «sin decir»: con *senza* ya no hace falta *non*.", alt=["aver detto", "avere detto"])
 tf(43, 6, "L'hanno punito perché era arrivato tardi. → L'hanno punito per ___ arrivato tardi.", "essere",
-   "Causal implícita: *per* + infinitivo compuesto (*per essere arrivato*).")
+   "La causa sin «porque», como nuestro «por haber llegado»: *per essere arrivato*.")
 tf(43, 7, "Si prega di non toccare le opere. → Non ___ le opere.", "toccare",
    "En carteles e instrucciones, el infinitivo hace de imperativo: *non toccare*, *spingere*, *non fumare*.")
 tf(43, 8, "Ricordo che ho visto quel film da bambino. → Ricordo ___ quel film da bambino.", "di aver visto",
@@ -401,22 +404,22 @@ tf(43, 8, "Ricordo che ho visto quel film da bambino. → Ricordo ___ quel film 
 # 44 · gerundio e participio: esplicita ↔ implicita
 # --------------------------------------------------------------------------
 tf(44, 1, "Siccome era stanco, è andato a letto presto. → ___ stanco, è andato a letto presto.", "Essendo",
-   "Causal implícita con gerundio: *essendo stanco*.", prompt=P_IMP)
+   "El gerundio dice la causa sin «porque»: *essendo stanco*, «como estaba cansado».", prompt=P_GER)
 tf(44, 2, "Dopo che ebbe finito i compiti, uscì. → ___ i compiti, uscì.", "Finiti",
    "Participio absoluto: concuerda con el objeto (*i compiti* → *finiti*). También *avendo finito*.",
-   alt=["Avendo finito", "Dopo aver finito", "Dopo avere finito", "Una volta finiti"], prompt=P_IMP)
+   alt=["Avendo finito", "Dopo aver finito", "Dopo avere finito", "Una volta finiti"], prompt=P_PART)
 tf(44, 3, "Mentre tornavo a casa, ho visto un incidente. → ___ a casa, ho visto un incidente.", "Tornando",
-   "Simultaneidad con el mismo sujeto: gerundio simple.", prompt=P_IMP)
+   "Simultaneidad con el mismo sujeto: gerundio simple.", prompt=P_GER)
 tf(44, 4, "Anche se sa la verità, non dice niente. → Pur ___ la verità, non dice niente.", "sapendo",
-   "Concesiva implícita: *pur* + gerundio.", prompt=P_IMP)
+   "*Pur* + gerundio dice «aunque»: *pur sapendo*, «aunque sabe».", prompt=P_GER)
 tf(44, 5, "Quando la riunione è finita, tutti sono usciti. → ___ la riunione, tutti sono usciti. (con un participio)", "Finita",
    "Participio absoluto con su propio sujeto: *finita la riunione*.", alt=["Terminata", "Conclusa"])
 tf(44, 6, "Se studi un po' ogni giorno, impari presto. → ___ un po' ogni giorno, impari presto.", "Studiando",
-   "Condición implícita con gerundio: *studiando un po' ogni giorno*.", prompt=P_IMP)
+   "El gerundio dice la condición sin «si»: *studiando un po' ogni giorno*, «estudiando un poco por día».", prompt=P_GER)
 tf(44, 7, "Poiché aveva perso le chiavi, ha dormito da un'amica. → ___ le chiavi, ha dormito da un'amica.", "Avendo perso",
-   "Anterioridad + causa: gerundio compuesto, *avendo perso*.", prompt=P_IMP)
+   "Anterioridad + causa: gerundio compuesto, *avendo perso*.", prompt=P_GER)
 tf(44, 8, "Uscito dall'ufficio, ha chiamato la moglie. → Dopo che ___ dall'ufficio, ha chiamato la moglie.", "era uscito",
-   "Al revés: el participio absoluto vuelve a ser una temporal explícita. *Dopo che* + passato prossimo "
+   "Al revés: el participio solo (*uscito*) vuelve a ser una frase con «después de que». *Dopo che* + passato prossimo "
    "o trapassato prossimo: *è uscito* o *era uscito*; en la narración literaria, *dopo che fu uscito*.",
    alt=["è uscito"])
 tf(44, 9, "Pur essendo ricco, vive modestamente. → Benché ___ ricco, vive modestamente.", "sia",
@@ -466,7 +469,7 @@ tf(47, 4, "il cinquanta per cento degli studenti → la ___ degli studenti", "me
 tf(47, 5, "Oggi costa mille euro; cinque anni fa ne costava cinquecento. → Oggi costa il ___ di cinque anni fa.", "doppio",
    "*Il doppio* (el doble), *il triplo*.", prompt=_P47)
 tf(47, 6, "Il prezzo è passato da cento a trecento euro. → Il prezzo è ___.", "triplicato",
-   "*Raddoppiare, triplicare*: *è triplicato* (con *essere* cuando es intransitivo).", prompt=_P47)
+   "*Raddoppiare, triplicare*: *è triplicato* (con *essere*, porque el precio subió solo).", prompt=_P47)
 tf(47, 7, "gli anni dal 1900 al 1999 → il ___", "Novecento",
    "Los siglos del 1200 en adelante se nombran por la centena: *il Novecento* = el siglo XX.", alt=["novecento"], prompt=_P47)
 
@@ -535,7 +538,7 @@ tf(50, 7, "Il sindaco ha tirato fuori una proposta nuova. → Il sindaco ha ___ 
 # 51 · ripasso: una trasformazione di ogni tipo
 # --------------------------------------------------------------------------
 tf(51, 1, "Sebbene fosse malato, è venuto al lavoro. → Pur ___ malato, è venuto al lavoro.", "essendo",
-   "*Sebbene* + congiuntivo → *pur* + gerundio (mismo sujeto).", prompt=P_IMP)
+   "*Sebbene* + congiuntivo → *pur* + gerundio (mismo sujeto).", prompt=P_GER)
 tf(51, 2, "La commissione ha respinto la domanda. → La domanda ___ dalla commissione.", "è stata respinta",
    "Pasiva en passato prossimo; *respingere* → *respinto*.", prompt=P_PASS)
 tf(51, 3, "La direttrice: «Firmerò il contratto domani». → La direttrice disse che ___ il contratto il giorno dopo.", "avrebbe firmato",
@@ -649,9 +652,9 @@ er(19, 48, "pronome", "È qui dove abito da dieci anni.", "dove", "che",
 er(20, 48, "persona_verbale", "Sono stata io che ha rotto il vaso.", "ha", "ho",
    "En la escindida con *che*, el verbo concuerda con el foco: *sono stata io che ho rotto* (o *io a rompere*).")
 er(21, 49, "congiuntivo", "Ti lascio le chiavi affinché tu puoi entrare quando vuoi.", "puoi", "possa",
-   "*Affinché* (= *perché* final) rige congiuntivo: *affinché tu possa entrare*.")
+   "*Affinché* («para que») pide congiuntivo: *affinché tu possa entrare*.")
 er(22, 49, "congiuntivo", "Qualora avete bisogno di aiuto, chiamate questo numero.", "avete", "abbiate",
-   "*Qualora* («en caso de que») rige congiuntivo: *qualora abbiate bisogno* (o *aveste*).", goodAlt=["aveste"])
+   "*Qualora* («en caso de que») pide congiuntivo: *qualora abbiate bisogno* (o *aveste*).", goodAlt=["aveste"])
 er(23, 50, "falso_amico", "Sono imbarazzata: aspetto un bambino!", "imbarazzata", "incinta",
    "Falso amigo: *imbarazzata* es «avergonzada, incómoda»; «embarazada» se dice *incinta*.")
 er(24, 50, "falso_amico", "Il suo discorso è stato troppo largo e noioso.", "largo", "lungo",

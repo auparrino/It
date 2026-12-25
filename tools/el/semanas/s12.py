@@ -29,7 +29,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Θα + el tema que ya conocés",
-                "r": "El futuro se arma con la palabrita **θα** y el verbo con el **mismo tema** que aprendiste con *να* en la semana 11: *θέλω να αγοράσω* → *θα αγοράσω* (voy a comprar, compraré). *θα* no cambia nunca; las terminaciones son las del presente.",
+                "r": "Para lo que vas a hacer, poné *θα* y la forma que ya usás con *να*: *θέλω **να αγοράσω***, quiero comprar; ***θα αγοράσω***, voy a comprar.",
+                "p": ["*Θα* no cambia nunca. Quién lo va a hacer lo dice el final del verbo, igual que siempre: *θα γράψ**ω***, *θα γράψ**ουμε***."],
                 "table": {"head": ["", "αγοράζω → θα αγοράσω", "En castellano"], "rows": [
                     ["εγώ", "θα αγοράσω", "voy a comprar"],
                     ["εσύ", "θα αγοράσεις", "vas a comprar"],
@@ -44,8 +45,8 @@ WEEK = {
                     ["Η Ελένη *θα μιλήσει* με τη μητέρα της.", "Eleni va a hablar con su madre."],
                     ["Τα παιδιά *θα παίξουν* στην πλατεία.", "Los chicos van a jugar en la plaza."],
                 ],
-                "warn": "No hace falta «ir a»: *θα αγοράσω* ya es «voy a comprar»; no se arma con *πάω*. Y para un plan de una sola vez va el tema nuevo (*αγοράσω*), no el del presente: *θα αγοράζω* existe, pero dice otra cosa («voy a estar comprando») y se ve más adelante.",
-                "tip": "Si sabés decir *θέλω να…*, ya sabés el futuro: sacá *θέλω να* y poné *θα*. *Θέλω να γράψω* → *θα γράψω*.",
+                "warn": "Nosotros decimos «**voy a** comprar», y tienta usar *πάω*. En griego *θα* alcanza solo.",
+                "tip": "Sacá *θέλω να*, poné *θα*, y ya tenés el futuro.",
                 "q": [
                     q("¿Cómo se dice «voy a comprar»?", "θα αγοράσω", ["θα αγοράσω", "πάω αγοράσω", "να αγοράσω"],
                       why="El futuro es *θα* y el mismo tema que después de *να*; ni *πάω* ni *να*."),
@@ -57,7 +58,9 @@ WEEK = {
             },
             {
                 "h": "Los verbos de todos los días",
-                "r": "Los verbos más usados tienen un tema corto e irregular, el mismo que va con *να*: *πάω, φάω, πιω, δω, πω, έρθω, πάρω, μείνω*. Los de una sílaba se conjugan así: *δω, δεις, δει, δούμε, δείτε, δουν*.",
+                "r": "Los verbos que cambiaban del todo con *να* son los mismos acá: *τρώω*, *θα **φάω***; *βλέπω*, *θα **δω***; *έρχομαι*, *θα **έρθω***.",
+                "p": ["No hay nada nuevo que aprender, pero sí que repasar, porque son los que más se usan. *Πίνω* da *θα πιω*, *λέω* da *θα πω* y *παίρνω*, *θα πάρω*.",
+                 "Los más cortitos crecen en plural y ganan una rayita: *θα δω*, *θα δούμε*."],
                 "table": {"head": ["Presente", "Futuro (yo)", "Él / ella", "Nosotros", "Castellano"], "rows": [
                     ["πάω", "θα πάω", "θα πάει", "θα πάμε", "ir"],
                     ["τρώω", "θα φάω", "θα φάει", "θα φάμε", "comer"],
@@ -75,8 +78,7 @@ WEEK = {
                     ["*Θα πάρω* το λεωφορείο.", "Voy a tomar el colectivo."],
                     ["Πού *θα μείνετε*; – Σε ένα ξενοδοχείο.", "¿Dónde se van a quedar? – En un hotel."],
                 ],
-                "warn": "*θα πάω* se parece al presente porque *πάω* no cambia de tema. Pero *τρώω* → *θα φάω* y *βλέπω* → *θα δω* no se parecen en nada: hay que saberlos de memoria. Y *έρχομαι* pierde el -μαι: *θα έρθω*.",
-                "tip": "*πιω, δω, πω* tienen una sola sílaba y van sin acento; cuando crecen, lo llevan: *πιούμε, δούμε, πούμε*.",
+                "warn": "*Θα τρώω* no es «voy a comer» esta noche. Para una vez va siempre la otra forma, *θα φάω*.",
                 "q": [
                     q("«Vamos a ver» es…", "θα δούμε", ["θα δούμε", "θα πούμε", "θα πιούμε"],
                       why="«Ver» es *δω*: *θα δούμε*; *θα πούμε* es «vamos a decir»."),
@@ -88,7 +90,8 @@ WEEK = {
             },
             {
                 "h": "Θα είμαι, θα έχω y cómo se niega",
-                "r": "*είμαι* y *έχω* no tienen otro tema: el futuro es *θα* + el presente. Lo mismo pasa con *κάνω*, *ξέρω* y *περιμένω*. Para negar, *δεν* va **delante** de *θα*: *δεν θα έρθω*. La pregunta, como siempre, solo con el «;».",
+                "r": "*Είμαι* y *έχω* no cambian: *θα είμαι στο σπίτι*, voy a estar en casa; *θα έχω χρόνο*, voy a tener tiempo. Con *κάνω*, *ξέρω* y *περιμένω* pasa lo mismo.",
+                "p": ["Para decir que no, *δεν* va adelante de todo: ***δεν θα** έρθω*, no voy a venir."],
                 "table": {"head": ["", "θα είμαι", "θα έχω"], "rows": [
                     ["εγώ", "θα είμαι", "θα έχω"],
                     ["εσύ", "θα είσαι", "θα έχεις"],
@@ -103,8 +106,8 @@ WEEK = {
                     ["*Δεν θα είμαστε* στο σπίτι το βράδυ.", "No vamos a estar en casa a la noche."],
                     ["Τι *θα κάνεις* την Κυριακή;", "¿Qué vas a hacer el domingo?"],
                 ],
-                "warn": "El orden es fijo: *δεν* + *θα* + verbo. No *θα δεν πάω*. Y con *θα* se niega con *δεν*, no con *μην*: ese es el de *να* (*να μην πάω*).",
-                "tip": "La frase para quedar con alguien: *Θα είμαι εκεί στις οκτώ* (voy a estar ahí a las ocho).",
+                "warn": "Con *να* aprendiste *μην*, y ahora se mezclan. *Θα* va con *δεν*, y *να*, con *μην*.",
+                "tip": "Para quedar con alguien: *θα είμαι εκεί στις οκτώ*, voy a estar ahí a las ocho.",
                 "more": ["Acá *ο χρόνος* es el tiempo del reloj (*δεν έχω χρόνο*, no tengo tiempo); en la semana 8 lo viste como «año». Es la misma palabra."],
                 "q": [
                     q("¿Cómo se dice «no voy a venir»?", "δεν θα έρθω", ["δεν θα έρθω", "θα δεν έρθω", "μην θα έρθω"],
@@ -117,7 +120,9 @@ WEEK = {
             },
             {
                 "h": "Los doce meses",
-                "r": "Los meses se parecen a los nuestros y son todos **masculinos**: *ο Ιανουάριος*. Se escriben con mayúscula. Para decir «en julio» no hay preposición: va el acusativo solo, *τον Ιούλιο*.",
+                "r": "Los meses son casi los nuestros, terminados en *-ιος*: *Μάρτιος*, *Απρίλιος*, *Ιούλιος*. «En julio» es ***τον Ιούλιο***, sin nada adelante.",
+                "p": ["Son todos masculinos, y por eso pasa lo de siempre: *ο* se vuelve *τον* y se cae la *-ς*.",
+                 "Van con mayúscula, como los días."],
                 "table": {"head": ["Mes", "«en…»", "Castellano"], "rows": [
                     ["ο Ιανουάριος", "τον Ιανουάριο", "enero"],
                     ["ο Φεβρουάριος", "τον Φεβρουάριο", "febrero"],
@@ -138,8 +143,8 @@ WEEK = {
                     ["Τι μήνα έχουμε; – *Δεκέμβριο*.", "¿En qué mes estamos? – En diciembre."],
                     ["Ο χρόνος έχει δώδεκα *μήνες*.", "El año tiene doce meses."],
                 ],
-                "warn": "*Ιούνιος* (junio) e *Ιούλιος* (julio) se distinguen por una sola letra, igual que en castellano: la ν de junio y la λ de julio. Y «en julio» no es *στον Ιούλιο*: es *τον Ιούλιο*, sin preposición.",
-                "tip": "Casi todos son los nuestros terminados en *-ιος*: marzo → *Μάρτιος*, abril → *Απρίλιος*. Fijate en la β donde nosotros ponemos b: *Σεπτέμβριος* suena «septémvrios».",
+                "warn": "«En» tienta con *στον Ιούλιο*. Es como con los días: decís *τη Δευτέρα*, y decís *τον Ιούλιο*.",
+                "tip": "*Ιού**ν**ιος* es ju**n**io e *Ιού**λ**ιος*, ju**l**io: la misma letra que en castellano.",
                 "more": ["En la calle vas a oír también formas cortas: *Γενάρης, Φλεβάρης, Μάρτης*… Con las de la tabla te entienden siempre."],
                 "q": [
                     q("¿Cuál es julio?", "Ιούλιος", ["Ιούλιος", "Ιούνιος", "Ιανουάριος"],
@@ -152,7 +157,8 @@ WEEK = {
             },
             {
                 "h": "Las cuatro estaciones",
-                "r": "Cada estación tiene su género: *η άνοιξη*, *το καλοκαίρι*, *το φθινόπωρο*, *ο χειμώνας*. Igual que con los meses, «en verano» va en acusativo y sin preposición: *το καλοκαίρι*.",
+                "r": "La primavera es *η άνοιξη*, el verano, *το καλοκαίρι*, el otoño, *το φθινόπωρο*, y el invierno, *ο χειμώνας*. «En verano» es *το καλοκαίρι*, sin nada adelante, como con los meses.",
+                "p": ["El único que cambia de forma es el invierno, porque es masculino: *τον χειμώνα*, en invierno. La primavera cambia el artículo: *την άνοιξη*."],
                 "table": {"head": ["Estación", "«en…»", "Castellano"], "rows": [
                     ["η άνοιξη", "την άνοιξη", "primavera"],
                     ["το καλοκαίρι", "το καλοκαίρι", "verano"],
@@ -165,8 +171,8 @@ WEEK = {
                     ["*Την άνοιξη* θα πάμε στην Ισπανία.", "En primavera vamos a ir a España."],
                     ["Μου αρέσει *το φθινόπωρο*.", "Me gusta el otoño."],
                 ],
-                "warn": "Dos trampas de género: «el verano» y «el otoño» son **neutros** en griego (*το καλοκαίρι, το φθινόπωρο*). Solo el invierno es masculino (*ο χειμώνας*), y pierde la ς en acusativo: *τον χειμώνα*.",
-                "tip": "*καλοκαίρι* es *καλός* + *καιρός*: «buen tiempo». Y acordate de que en Grecia las estaciones van al revés que en el Río de la Plata: el verano es en julio y agosto.",
+                "warn": "El verano y el otoño son de *το*, aunque para nosotros sean «el».",
+                "tip": "*Καλοκαίρι* tiene adentro *καλός*, bueno, y *καιρός*, el tiempo que hace: el buen tiempo. Y en Grecia cae en julio y agosto.",
                 "q": [
                     q("¿Cuál de estas estaciones es neutra?", "το καλοκαίρι", ["το καλοκαίρι", "ο χειμώνας", "η άνοιξη"],
                       why="Lleva *το*: es neutra; *ο* es masculino y *η*, femenino."),
@@ -176,7 +182,8 @@ WEEK = {
             },
             {
                 "h": "Τι καιρό κάνει; – El clima",
-                "r": "Para el tiempo, el griego usa *κάνει* (hace) y *έχει* (hay): *κάνει ζέστη* (hace calor), *κάνει κρύο* (hace frío), *έχει ήλιο* (hay sol). «Llueve» es un verbo solo: *βρέχει*. Se pregunta *Τι καιρό κάνει;*",
+                "r": "El tiempo se dice casi como en castellano: ***κάνει** ζέστη*, hace calor; ***κάνει** κρύο*, hace frío; ***έχει** ήλιο*, hay sol. Se pregunta *τι καιρό κάνει;*",
+                "p": ["«Llueve» es una sola palabra, *βρέχει*. Con *θα* cambia, *θα **βρέξει***, va a llover, igual que *παίζω* y *θα παίξω*."],
                 "table": {"head": ["Hoy", "Mañana", "Castellano"], "rows": [
                     ["κάνει ζέστη", "θα κάνει ζέστη", "hace calor"],
                     ["κάνει κρύο", "θα κάνει κρύο", "hace frío"],
@@ -190,8 +197,7 @@ WEEK = {
                     ["Στην Κρήτη *έχει ήλιο* κάθε μέρα.", "En Creta hay sol todos los días."],
                     ["Τον Ιανουάριο *κάνει* πολύ *κρύο* στη Θεσσαλονίκη.", "En enero hace mucho frío en Salónica."],
                 ],
-                "warn": "*ο καιρός* es el tiempo del cielo; el del reloj es *η ώρα* o *ο χρόνος*. Y *βρέχει* cambia de tema en el futuro: *θα βρέξει*, con ξ, como *παίζω* → *θα παίξω*.",
-                "tip": "En *έχει ήλιο*, la palabra *ήλιο* va en acusativo (sin la ς de *ο ήλιος*), porque es lo que «hay».",
+                "warn": "Nuestro «tiempo» es tres cosas. El del cielo es *ο καιρός*. La hora es *η ώρα*. El que tenés o te falta, *ο χρόνος*.",
                 "more": ["También vas a oír *έχει κρύο* y *έχει ζέστη*, con *έχει*: valen igual. Y *θα βρέχει* (con el tema del presente) es «va a estar lloviendo»."],
                 "q": [
                     q("¿Cómo se dice «hace frío»?", "κάνει κρύο", ["κάνει κρύο", "κάνει ζέστη", "έχει ήλιο"],
@@ -204,7 +210,9 @@ WEEK = {
             },
             {
                 "h": "Salir, viajar, nadar y volver",
-                "r": "Cuatro verbos para las vacaciones, con su tema para *να* y *θα*: *ταξιδεύω* → *θα ταξιδέψω* (como *δουλεύω* → *δουλέψω*), *γυρίζω* → *θα γυρίσω* (como *αγοράζω* → *αγοράσω*), *κολυμπάω* → *θα κολυμπήσω* (como *μιλάω* → *μιλήσω*) y el irregular *φεύγω* → *θα φύγω*. «Salir para» un lugar es *φεύγω για*: *φεύγω για την Κρήτη*.",
+                "r": "Para las vacaciones, cuatro verbos: *θα ταξιδέψω*, voy a viajar; *θα φύγω*, me voy a ir; *θα κολυμπήσω*, voy a nadar; *θα γυρίσω*, voy a volver.",
+                "p": ["Tres siguen modelos que ya sabés. *Ταξιδεύω* va como *δουλεύω* y *δουλέψω*; *γυρίζω*, como *αγοράζω*; *κολυμπάω*, como *μιλάω*. *Φεύγω* es el irregular: *θα φύγω*.",
+                 "«Salir para» un lugar es *φεύγω **για***: *φεύγω για τη Νάξο*."],
                 "table": {"head": ["Presente", "Futuro (yo)", "Nosotros", "Castellano"], "rows": [
                     ["ταξιδεύω", "θα ταξιδέψω", "θα ταξιδέψουμε", "viajar"],
                     ["φεύγω", "θα φύγω", "θα φύγουμε", "irse, salir"],
@@ -218,8 +226,8 @@ WEEK = {
                     ["Αύριο *θα κολυμπήσουμε* στη θάλασσα.", "Mañana vamos a nadar en el mar."],
                     ["Είσαι *έτοιμος*; Το ταξί είναι εδώ.", "¿Estás listo? El taxi está acá."],
                 ],
-                "warn": "*φεύγω* es irse **de** un lugar; *πάω* es ir **hacia** otro: *φεύγω από το σπίτι*, *πάω στο λιμάνι*. Y en el futuro el tema es otro: *θα φύγω*, con υ sola, no *θα φεύγω*.",
-                "tip": "Dos deseos para despedir a un viajero: *Καλό ταξίδι!* (¡buen viaje!) y *Καλές διακοπές!* (¡felices vacaciones!). *οι διακοπές* va siempre en plural, como en castellano.",
+                "warn": "*Φεύγω **από** το σπίτι* es irte de donde estás. *Πάω στο λιμάνι* es ir hacia otro lado.",
+                "tip": "Para despedir a alguien, *καλό ταξίδι!*, buen viaje, y *καλές διακοπές!*, felices vacaciones.",
                 "q": [
                     q("«Vamos a volver» es…", "θα γυρίσουμε", ["θα γυρίσουμε", "θα φύγουμε", "θα γυρίσουν"],
                       why="*γυρίζω* es volver y *-ουμε*, «nosotros»; *θα φύγουμε* es «nos vamos a ir»."),
@@ -231,7 +239,9 @@ WEEK = {
             },
             {
                 "h": "Cuándo y por cuánto tiempo",
-                "r": "Las palabras que acompañan al futuro: *αύριο* (mañana), *μεθαύριο* (pasado mañana), *την άλλη εβδομάδα* (la semana que viene), *τον άλλο μήνα* (el mes que viene), *του χρόνου* (el año que viene) y *σε δύο μέρες* (dentro de dos días). Para decir cuánto dura: *για δύο εβδομάδες* (por dos semanas).",
+                "r": "«Dentro de dos días» es ***σε** δύο μέρες*. «Por dos semanas», lo que va a durar, es ***για** δύο εβδομάδες*.",
+                "p": ["«La semana que viene» es *την άλλη εβδομάδα*, «la otra semana», y «el mes que viene», *τον άλλο μήνα*. «El año que viene» es una frase hecha, *του χρόνου*.",
+                 "Pasado mañana es *μεθαύριο*: *μετά*, después, y *αύριο*, mañana, pegados."],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["αύριο", "mañana"],
                     ["μεθαύριο", "pasado mañana"],
@@ -248,8 +258,7 @@ WEEK = {
                     ["Θα μείνουμε εκεί *για* δέκα μέρες.", "Nos vamos a quedar ahí por diez días."],
                     ["Το πλοίο θα φύγει *σε* μία ώρα.", "El barco va a salir dentro de una hora."],
                 ],
-                "warn": "*την άλλη εβδομάδα* es, palabra por palabra, «la otra semana», y quiere decir la que viene, no la que pasó. *του χρόνου* es una fórmula fija: no lleva nada delante y no cambia.",
-                "tip": "Con los días, igual que en la semana 7: *τη Δευτέρα θα…*, *το Σάββατο θα…*",
+                "warn": "Para nosotros «la otra semana» puede ser la que pasó. *Την άλλη εβδομάδα* es siempre la que viene.",
                 "q": [
                     q("¿Qué significa *μεθαύριο*?", "pasado mañana", ["pasado mañana", "mañana a la mañana", "la semana que viene"],
                       why="*μετά* más *αύριο*: lo que viene después de mañana."),

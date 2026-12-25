@@ -146,7 +146,9 @@ WEEK = {
             },
             {
                 "h": "Ambientes y muebles",
-                "r": "Muchos ambientes son compuestos con *das Zimmer*, así que son **neutros**: *das Schlafzimmer* (*schlafen* + *Zimmer*), *das Wohnzimmer* (*wohnen* + *Zimmer*). Los demás hay que aprenderlos con su artículo.",
+                "r": "Varios ambientes se arman con *das Zimmer*, la habitación, y por eso llevan *das*: *das Schlafzimmer*, el dormitorio, de *schlafen* (dormir); *das Wohnzimmer*, el living, de *wohnen* (vivir).",
+                "p": ["Los que no terminan en *Zimmer* se aprenden con su artículo: *die Küche*, la cocina; *das Bad*, el baño; *der Flur*, el pasillo.",
+                 "Con los muebles pasa lo mismo. *Der Schrank* es el ropero, y si le ponés *kühl* (fresco) adelante, *der Kühlschrank*, la heladera."],
                 "table": {"head": ["Ambiente", "Mueble típico"], "rows": [
                     ["die Küche (la cocina)", "der Kühlschrank (la heladera)"],
                     ["das Bad (el baño)", "die Dusche (la ducha)"],
@@ -160,8 +162,7 @@ WEEK = {
                     ["Im Flur gibt es einen Schrank.", "En el pasillo hay un ropero."],
                     ["Das Bett ist neu, das Sofa ist alt.", "La cama es nueva, el sillón es viejo."],
                 ],
-                "warn": "*das Bad* (el baño, la habitación) no es *die Toilette* (el inodoro o el baño de un bar). En una casa preguntá *Wo ist das Bad?* o *Wo ist die Toilette?*: las dos se usan.",
-                "tip": "*der Kühlschrank* = *kühl* (fresco) + *der Schrank* (armario): un «armario frío». Los compuestos te regalan el género.",
+                "warn": "*Das Bad* es el cuarto de baño, con ducha. En un bar no hay *Bad*: preguntá *wo ist die Toilette?*",
                 "q": [
                     q("¿Qué artículo lleva *Wohnzimmer*?", "das", ["das", "der", "die"],
                       why="El género lo pone la última palabra: *das Zimmer*, así que *das Wohnzimmer*."),
@@ -171,7 +172,9 @@ WEEK = {
             },
             {
                 "h": "El aviso y las preguntas al dueño",
-                "r": "En los avisos alemanes, *Zimmer* cuenta los ambientes **sin** cocina ni baño, como nuestros «ambientes»: una *Zweizimmerwohnung* es un dos ambientes. La *Kaltmiete* es el alquiler solo; la *Warmmiete* incluye calefacción y gastos (*Nebenkosten*), como nuestras expensas.",
+                "r": "En los avisos cuentan los ambientes como nosotros, sin cocina ni baño: *eine **Zweizimmerwohnung*** es un dos ambientes.",
+                "p": ["Hay dos precios, y la diferencia es grande. *Kalt* es el alquiler solo; *warm*, el alquiler con la calefacción y los gastos, que se llaman *Nebenkosten*. Preguntá siempre cuál te están diciendo.",
+                 "Tres preguntas para llamar: *ist die Wohnung noch frei?*, ¿sigue disponible?; *wie hoch ist die Miete?*, ¿cuánto es el alquiler?; *wann kann ich die Wohnung sehen?*, ¿cuándo la puedo ver?"],
                 "ex": [
                     ["*3-Zimmer-Wohnung, 70 m², Balkon, 950 Euro warm.*", "Tres ambientes, 70 m², balcón, 950 euros con gastos."],
                     ["Ist die Wohnung noch frei?", "¿El departamento sigue disponible?"],
@@ -179,7 +182,7 @@ WEEK = {
                     ["Ist die Wohnung möbliert?", "¿El departamento está amueblado?"],
                     ["Wann kann ich die Wohnung sehen?", "¿Cuándo puedo ver el departamento?"],
                 ],
-                "warn": "*Wie viel kostet die Miete?* se entiende, pero lo habitual es *Wie hoch ist die Miete?* (literalmente, «qué tan alto es el alquiler»).",
+                "warn": "El alquiler en alemán es «alto» o «bajo»: *wie **hoch** ist die Miete?*, «¿qué tan alto es?».",
                 "more": ["*die WG* (*Wohngemeinschaft*) es un departamento compartido: muy común entre estudiantes. *Zimmer in WG frei* = se alquila pieza en departamento compartido.", "*der Vermieter / die Vermieterin* es quien te alquila; vos sos *der Mieter / die Mieterin*."],
                 "q": [
                     q("*eine Zweizimmerwohnung* es…", "un dos ambientes", ["un dos ambientes", "un monoambiente", "una casa de dos pisos"],

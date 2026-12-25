@@ -29,7 +29,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Las letras que ya leés",
-                "r": "Siete letras se escriben y suenan como las nuestras: **Α α, Ε ε, Ι ι, Ο ο, Κ κ, Μ μ, Τ τ**. Las vocales suenan siempre igual, claras como en castellano: no hay vocales abiertas, cerradas ni mudas.",
+                "r": "Siete letras griegas ya las sabés, porque se escriben y suenan como las nuestras: **Α α, Ε ε, Ι ι, Ο ο, Κ κ, Μ μ, Τ τ**. Con esas solas ya leés *μαμά*, *κακό* y *μετά*.",
+                "p": ["Las vocales suenan siempre igual, claras como en castellano. No hay vocales mudas ni dudosas como en inglés."],
                 "table": {"head": ["Mayúscula", "Minúscula", "Suena", "Ejemplo"], "rows": [
                     ["Α", "α", "a", "μαμά «mamá»"],
                     ["Ε", "ε", "e", "με «me»"],
@@ -45,8 +46,8 @@ WEEK = {
                     ["*μετά*", "después: «metá»"],
                     ["*κάτι*", "algo: «káti»"],
                 ],
-                "warn": "La *κ* es siempre k: no existe la c ni la q. Y la *τ* minúscula no lleva el palito hacia arriba de nuestra t.",
-                "tip": "Fijate en la rayita sobre la vocal (*ά, έ, ί, ό*): es el acento, y te dice dónde va la fuerza. Lo vemos enseguida.",
+                "warn": "La *μ* minúscula parece una u, y es una m. Y nuestro sonido «c» de «casa» se escribe siempre con *κ*.",
+                "tip": "La rayita sobre una vocal (*ά, έ, ί, ό*) te dice dónde va la fuerza: *μετά* es «metá».",
                 "q": [
                     q("¿Cómo se lee *μετά* (después)?", "«metá»", ["«metá»", "«méta»", "«uetá»"],
                       why="*μ* es m, aunque parezca una u, y el acento escrito marca la fuerza al final: «metá»."),
@@ -56,7 +57,9 @@ WEEK = {
             },
             {
                 "h": "Las falsas amigas",
-                "r": "Estas letras se parecen a una nuestra, pero suenan a **otra**. Son pocas y hay que mirarlas dos veces: *Ρ ρ* es **r**, *Ν ν* es **n**, *Η η* es **i**, *Χ χ* es **j**, *Β β* es **v**, *Υ υ* es **i** y *ω* es **o**.",
+                "r": "Estas letras se parecen a una nuestra y suenan a otra. La que más engaña es *ρ*: parece una p y es una **r**. *Νερό*, agua, se lee «neró».",
+                "p": ["Con *ν* pasa lo mismo, porque parece una v y es una **n**. La *χ* parece una x y es nuestra **j**: *χαρά*, «jará». La *β* es una **v**.",
+                 "Hay dos que parecen consonantes y son vocales. La *η* suena **i** y la *ω* suena **o**. La *υ* también suena **i**."],
                 "table": {"head": ["Letra", "Parece", "Suena", "Ejemplo"], "rows": [
                     ["Ρ ρ", "una p", "r suave, la de «pero»", "νερό «neró», agua"],
                     ["Ν ν", "la minúscula, una v", "n", "ένα «éna», uno"],
@@ -72,8 +75,8 @@ WEEK = {
                     ["*μητέρα*", "madre: «mitéra»"],
                     ["*χαρά*", "alegría: «jará»"],
                 ],
-                "warn": "El error número uno: leer *ρ* como p y *ν* como v. *νερό* es «neró». La p griega es *π*, la que conocés de matemática.",
-                "tip": "Hay tres letras que suenan «i» (*η, ι, υ*) y dos que suenan «o» (*ο, ω*). Para leer no importa cuál es; para escribir, cada palabra se aprende con la suya.",
+                "warn": "Leer *νερό* como «vepó» es el error de todos al principio. Cada vez que veas *ρ*, pensá en una r.",
+                "tip": "Hay tres letras para «i» (*η, ι, υ*) y dos para «o» (*ο, ω*). Al leer da lo mismo cuál es.",
                 "q": [
                     q("¿Cómo se lee *νερό* (agua)?", "«neró»", ["«neró»", "«vepó»", "«nepó»"],
                       why="*ν* es n y *ρ* es r: ninguna de las dos es la letra que parece."),
@@ -138,7 +141,9 @@ WEEK = {
             },
             {
                 "h": "Dos letras, un sonido",
-                "r": "Cuatro pares de vocales se leen como **una sola**: *ου* = u, *αι* = e, *ει* = i y *οι* = i. El acento, si lo llevan, se escribe sobre la **segunda** letra: *ού, αί, εί, οί*.",
+                "r": "Hay cuatro pares de vocales que se leen como una sola: *ου* suena **u**, *αι* suena **e**, y *ει* y *οι* suenan **i**. Por eso *και*, que es «y», se lee «ke».",
+                "p": ["Cuando veas una de esas parejas, no leas letra por letra: *μουσική*, música, es «musikí».",
+                 "Si el par lleva la rayita, se escribe sobre la segunda letra: *ούζο* se lee «úzo»."],
                 "table": {"head": ["Se escribe", "Suena", "Ejemplo"], "rows": [
                     ["ου", "u", "ούζο «úzo», ouzo"],
                     ["αι", "e", "ναι «ne», sí · και «ke», y"],
@@ -151,8 +156,7 @@ WEEK = {
                     ["π*αι*δί", "chico, niño: «pedí»"],
                     ["γ*ει*α", "hola: «ya»"],
                 ],
-                "warn": "No leas letra por letra: *και* no es «kai» sino «ke», y *ούζο* no es «oúzo» sino «úzo». La letra *υ* sola es «i»; solo con la *ο* delante hace «u».",
-                "tip": "Con esto hay **cinco** maneras de escribir el sonido «i» (*η, ι, υ, ει, οι*) y dos de escribir «e» (*ε, αι*). Por eso el griego es fácil de leer y más trabajoso de escribir.",
+                "warn": "La *υ* sola es «i». Solo hace «u» cuando tiene una *ο* adelante.",
                 "more": ["Si el acento está sobre la primera letra, o la segunda lleva dos puntitos, se leen separadas: *τσάι* «tsái» (té), *Μάιος* «máios» (mayo), *μαϊμού* «maimú» (mono)."],
                 "q": [
                     q("¿Cómo se lee *και* (y)?", "«ke»", ["«ke»", "«kai»", "«ki»"],
@@ -165,15 +169,17 @@ WEEK = {
             },
             {
                 "h": "La sigma final y cómo escribir en griego",
-                "r": "La s tiene dos minúsculas: **σ** al principio y adentro de la palabra, **ς** al final. La mayúscula es una sola: *Σ*. Para escribir, la app te da un **teclado griego** en pantalla, con las vocales acentuadas en la fila de arriba (*ά έ ή ί ό ύ ώ*).",
+                "r": "La s minúscula se dibuja de dos maneras, según dónde está. Al final de la palabra es **ς**, y en cualquier otro lugar, **σ**: *φίλο**ς***, amigo; ***σ**αλάτα*, ensalada.",
+                "p": ["Suenan igual y son la misma letra. La mayúscula es una sola, *Σ*.",
+                 "Para escribir, la app te muestra un **teclado griego**, con las vocales acentuadas en la fila de arriba."],
                 "ex": [
                     ["*σ*αλάτα", "ensalada: sigma al principio"],
                     ["φίλο*ς*", "amigo: sigma al final"],
                     ["*Σ*οφία", "Sofía: la mayúscula"],
                     ["*σ*εισμό*ς*", "terremoto: las dos en una palabra"],
                 ],
-                "warn": "La *ς* final se parece a una s nuestra, pero es otra tecla. La app te perdona si ponés *σ* al final; en un texto de verdad, no va.",
-                "tip": "En la computadora podés escribir con tu teclado de siempre: cada tecla pone la letra griega de ese lugar (a → α, s → σ, d → δ, w → ς) y, para el acento, tocás *;* o la tecla de la tilde y después la vocal. El teclado en pantalla te muestra dónde está cada letra.",
+                "warn": "La *ς* se parece a nuestra s, y dan ganas de usarla en todos lados. Va solo al final.",
+                "tip": "En la computadora podés usar tu teclado de siempre: la a da α, la d da δ, la w da ς. Para el acento, tocá *;* o la tilde, y después la vocal.",
                 "more": ["Las mayúsculas van como en castellano: al empezar la oración y en los nombres propios (*Ελλάδα, Μαρία*). Una palabra escrita toda en mayúsculas no lleva acento: *ΕΛΛΑΔΑ*."],
                 "q": [
                     q("¿Cuál está bien escrita?", "φίλος", ["φίλος", "φίλοσ", "ςίλοσ"],
@@ -212,7 +218,9 @@ WEEK = {
             },
             {
                 "h": "Gracias, por favor, sí y no",
-                "r": "*Ευχαριστώ* es «gracias» y *παρακαλώ* sirve para dos cosas: «por favor» y «de nada». *Ναι* es «sí» y *όχι* es «no». Para disculparte o llamar la atención: *συγγνώμη*.",
+                "r": "«Gracias» es *ευχαριστώ*, «efjaristó». *Παρακαλώ*, «parakaló», es «por favor» y también «de nada».",
+                "p": ["«Sí» es *ναι*, y se lee «ne». «No» es *όχι*, y se lee «óji».",
+                 "Para pedir disculpas o llamar a alguien, *συγγνώμη*, «signómi»."],
                 "ex": [
                     ["*Ευχαριστώ!* – *Παρακαλώ!*", "¡Gracias! – ¡De nada!: «efjaristó» – «parakaló»"],
                     ["*Ευχαριστώ πολύ!*", "¡Muchas gracias!: «efjaristó polí»"],
@@ -220,8 +228,8 @@ WEEK = {
                     ["*Ναι*, ευχαριστώ. / *Όχι*, ευχαριστώ.", "Sí, gracias. / No, gracias.: «ne» / «óji»"],
                     ["*Συγγνώμη!*", "¡Perdón! ¡Disculpe!: «signómi»"],
                 ],
-                "warn": "*Ναι* suena «ne», casi como nuestro «no», y quiere decir **sí**. Es la trampa más famosa del griego: «no» es *όχι*.",
-                "tip": "En *ευχαριστώ*, el par *ευ* suena «ef». Por ahora aprendé la palabra entera, «efjaristó»; la regla de *ευ* y *αυ* llega la semana que viene.",
+                "warn": "*Ναι* suena parecido a nuestro «no», y quiere decir **sí**. Es la trampa más famosa del griego.",
+                "tip": "En *ευχαριστώ* las letras *ευ* suenan «ef». Por ahora aprendé la palabra entera; la regla está en la semana 2.",
                 "more": ["Muchos griegos dicen que no sin hablar: levantan un poco la cabeza y las cejas, a veces con un chasquido. No es que sí: es *όχι*."],
                 "q": [
                     q("Te ofrecen más café y querés. ¿Qué decís?", "Ναι, ευχαριστώ.", ["Ναι, ευχαριστώ.", "Όχι, ευχαριστώ.", "Συγγνώμη."],

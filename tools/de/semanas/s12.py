@@ -55,7 +55,9 @@ WEEK = {
             },
             {
                 "h": "Los participios del viaje",
-                "r": "Casi todos los verbos de movimiento son **irregulares**: participio en *-en*, a veces con otra vocal. Los separables meten el *ge-* en el medio: *an-ge-kommen*.",
+                "r": "Los verbos de viajar van casi todos con *sein*, y casi todos cambian la vocal: *fliegen* (volar), *ich bin **geflogen***; *gehen* (ir caminando), *ich bin **gegangen***.",
+                "p": ["Con los que se separan, el *ge-* va en el medio: *der Zug ist **angekommen***, el tren llegó; *ich bin **aufgestanden***, me levanté.",
+                 "Dos son de los fáciles, con *-t*: *reisen* (viajar), *gereist*, y *wandern* (caminar por la montaña), *gewandert*."],
                 "table": {"head": ["Infinitivo", "Perfekt", "Castellano"], "rows": [
                     ["fahren", "ist gefahren", "ir (en vehículo)"],
                     ["fliegen", "ist geflogen", "volar"],
@@ -76,7 +78,7 @@ WEEK = {
                     ["Wir *sind* im Meer *geschwommen*.", "Nadamos en el mar."],
                     ["Sie *ist* nach Lissabon *gereist*.", "Ella viajó a Lisboa."],
                 ],
-                "warn": "*schwimmen* y *wandern* van con *sein* aunque no vayas «a ningún lado»: el cuerpo se desplaza. Y *reisen* y *wandern* son regulares: *gereist, gewandert*.",
+                "warn": "Nadar o caminar una hora puede terminar donde empezaste, pero el cuerpo se movió, y va *sein* igual: *ich **bin** geschwommen*.",
                 "more": [
                     "*fahren* con objeto directo (llevar algo o a alguien a un lugar) va con *haben*: *Ich habe das Auto in die Garage gefahren*. Sin objeto, *sein*: *Ich bin nach Köln gefahren*.",
                     "En el sur de Alemania, en Austria y en Suiza también se dice *ich bin gestanden, ich bin gesessen*. En el norte: *ich habe gestanden*.",
@@ -90,14 +92,15 @@ WEEK = {
             },
             {
                 "h": "sein, bleiben, passieren",
-                "r": "Tres verbos que no son de movimiento también van con *sein*: *sein → ist gewesen*, *bleiben → ist geblieben*, *passieren → ist passiert*.",
+                "r": "Tres verbos van con *sein* aunque nadie se mueva: *bleiben* (quedarse), *ich bin zu Hause **geblieben***; *passieren* (pasar), *was ist **passiert**?*; y el propio *sein*, *ich bin in Wien **gewesen***.",
+                "p": ["La prueba de si terminaste en otro lugar no sirve para estos, y son pocos: aprendelos con su frase."],
                 "ex": [
                     ["Ich *bin* zu Hause *geblieben*.", "Me quedé en casa."],
                     ["Was *ist passiert*?", "¿Qué pasó?"],
                     ["*Bist* du schon mal in Wien *gewesen*?", "¿Alguna vez estuviste en Viena?"],
                 ],
-                "warn": "*passieren* termina en *-ieren*, así que no lleva *ge-*: *ist passiert*, nunca «gepassiert».",
-                "tip": "*bleiben* (quedarse) es lo contrario del movimiento, pero igual va con *sein*. Memorizalo en bloque: *ich bin geblieben*.",
+                "warn": "«Quedarse» es lo contrario de irse, así que tienta con *haben*. Es *ich **bin** geblieben*.",
+                "tip": "*Passieren* termina en *-ieren*, y esos no llevan *ge-*: *passiert*.",
                 "more": ["*werden* (volverse, llegar a ser) también: *Er ist Lehrer geworden*."],
                 "q": [
                     q("Completá: *Was ___ passiert?*", "ist", ["ist", "hat", "sind"],
@@ -159,7 +162,9 @@ WEEK = {
             },
             {
                 "h": "Adónde y dónde",
-                "r": "Para viajar, el alemán separa **adónde vas** de **dónde estás**. Por ahora aprendelo como fórmulas: la regla completa llega en la semana 14.",
+                "r": "El alemán separa ir de estar. «A casa» es ***nach** Hause* y «en casa», ***zu** Hause*. «A Berlín» es ***nach** Berlin* y «en Berlín», ***in** Berlin*.",
+                "p": ["Con los países es igual: *nach Italien*, voy; *in Italien*, estoy. Los que llevan artículo van con *in* las dos veces, y lo que cambia es el artículo: *in **die** Schweiz*, voy; *in **der** Schweiz*, estoy.",
+                 "Con el mar, *ans Meer* si vas y *am Meer* si estás. Aprendelos de a pares, que la regla viene en la semana 14."],
                 "table": {"head": ["Wohin? (adónde)", "Wo? (dónde)"], "rows": [
                     ["nach Spanien", "in Spanien"],
                     ["nach Berlin", "in Berlin"],
@@ -174,8 +179,7 @@ WEEK = {
                     ["Sie ist *in die Schweiz* geflogen.", "Voló a Suiza."],
                     ["Ich bin *zu Hause* geblieben.", "Me quedé en casa."],
                 ],
-                "warn": "*nach* va con ciudades y con países **sin artículo** (casi todos). Los países con artículo, como *die Schweiz* o *die USA*, van con *in die*: *Ich fliege in die USA*.",
-                "tip": "*nach Hause* = a casa (te movés); *zu Hause* = en casa (estás).",
+                "warn": "Nosotros también cambiamos, «a» y «en», así que preguntate cuál dirías. El problema es que cada lugar pide su propia palabra.",
                 "q": [
                     q("Completá: *Wir sind ___ Italien geflogen.*", "nach", ["nach", "in", "zu"],
                       why="Ir a un país sin artículo es con *nach*. *in Italien* es estar ahí, y *zu* va con personas y lugares de la ciudad."),
@@ -212,7 +216,9 @@ WEEK = {
             },
             {
                 "h": "Wie war's? Preguntar por el viaje",
-                "r": "En una charla sobre un viaje se mezclan *war / hatte* y el Perfekt. Este es un diálogo típico.",
+                "r": "Cuando alguien vuelve de viaje se pregunta *wie war's?*, ¿qué tal?, o *wie war dein Urlaub?*, ¿qué tal tus vacaciones?",
+                "p": ["En la charla se mezclan los dos pasados. Para ser, estar y tener, la forma corta: *ich **war** in Portugal*, *ich **hatte** viel Zeit*. Para todo lo demás, las dos piezas: *ich **bin** viel **gewandert***.",
+                 "«¿Cuánto te quedaste?» es *wie lange bist du geblieben?*"],
                 "ex": [
                     ["Wie *war* dein Urlaub? – Super!", "¿Qué tal tus vacaciones? – ¡Bárbaras!"],
                     ["Wo *warst* du? – Ich *war* in Portugal.", "¿Dónde estuviste? – Estuve en Portugal."],
@@ -221,8 +227,7 @@ WEEK = {
                     ["Was *hast* du *gemacht*? – Ich *bin* viel *gewandert*.", "¿Qué hiciste? – Hice mucho senderismo."],
                     ["*Hattet* ihr gutes Wetter? – Nein, es hat viel geregnet.", "¿Tuvieron buen tiempo? – No, llovió mucho."],
                 ],
-                "warn": "*der Urlaub* es singular: «las vacaciones» = *der Urlaub*. Por eso *Wie war der Urlaub?*, con *war*.",
-                "tip": "*Wie war's?* (contracción de *war es*) es el «¿qué tal estuvo?» de todos los días.",
+                "warn": "«Las vacaciones» son una sola cosa en alemán, *der Urlaub*. Por eso es *wie **war** der Urlaub?*, y no *waren*.",
                 "q": [
                     q("Completá: *Wie ___ die Reise?*", "war", ["war", "hatte", "warst"],
                       why="El viaje es el sujeto y *war* es de *er/sie/es*: *Wie war die Reise?* *warst* es de *du*."),
@@ -269,7 +274,7 @@ WEEK = {
                     ["*Eines Tages* fahre ich nach Patagonien.", "Algún día voy a ir a la Patagonia."],
                 ],
                 "warn": "*In letztem Jahr* sale por «en el último año». Es *letztes Jahr*, sin nada.",
-                "more": ["*eines Tages* (un día, algún día) es genitivo: queda como fórmula para contar o soñar. Igual *eines Abends* (una noche)."],
+                "more": ["*eines Tages* (un día, algún día) es una frase hecha, para contar o para soñar: aprendela entera. Igual *eines Abends* (una noche)."],
                 "q": [
                     q("Completá: *___ Tag gehe ich joggen.* (todos los días)", "Jeden", ["Jeden", "Jede", "Jedes"],
                       why="El tiempo sin preposición va en acusativo, y *der Tag* es masculino: *jeden Tag*."),
@@ -336,13 +341,13 @@ WEEK = {
         ch(2, "Elegí la preposición.", "Wir sind ___ Portugal geflogen.", "nach", ["nach", "in", "zu"], "País sin artículo: *nach*."),
         ch(2, "Elegí la preposición.", "Sie ist ___ die Schweiz gefahren.", "in", ["in", "nach", "zu"], "País con artículo: *in die Schweiz*."),
         ch(2, "Elegí.", "Wir waren eine Woche ___.", "am Meer", ["am Meer", "ans Meer", "nach Meer"], "*waren* = dónde estuvimos: *am Meer*."),
-        ch(2, "Elegí el orden correcto.", "(El año pasado volamos a Perú.)", "Letztes Jahr sind wir nach Peru geflogen.", ["Letztes Jahr sind wir nach Peru geflogen.", "Letztes Jahr wir sind nach Peru geflogen.", "Letztes Jahr sind wir geflogen nach Peru."], "Auxiliar en la posición 2, participio al final."),
+        ch(2, "Elegí el orden correcto.", "(El año pasado volamos a Perú.)", "Letztes Jahr sind wir nach Peru geflogen.", ["Letztes Jahr sind wir nach Peru geflogen.", "Letztes Jahr wir sind nach Peru geflogen.", "Letztes Jahr sind wir geflogen nach Peru."], "El verbo (*sind*) va segundo y el participio, al final."),
         ch(2, "¿Cómo se dice?", "«hace dos semanas»", "vor zwei Wochen", ["vor zwei Wochen", "zwei Wochen vor", "macht zwei Wochen"], "*vor* + tiempo, adelante."),
         ch(2, "Elegí la forma.", "___ Jahr war ich in Chile.", "Letztes", ["Letztes", "Letzte", "Letzten"], "*das Jahr* → *letztes Jahr*."),
         cz(2, "Escribí la palabra que falta.", "Ich bin ___ Hause geblieben.", "zu", note="Dónde: *zu Hause*."),
         cz(2, "Escribí la palabra que falta.", "Um zehn Uhr bin ich nach ___ gegangen.", "Hause", note="Adónde: *nach Hause*."),
         cz(2, "Escribí la palabra que falta.", "Im Urlaub sind wir ___ die Berge gefahren.", "in", note="Adónde: *in die Berge*."),
-        cz(2, "Escribí la forma de *sein* que falta.", "Gestern ___ ich spät angekommen.", "bin", note="*ankommen* va con *sein*; el sujeto, detrás del auxiliar."),
+        cz(2, "Escribí la forma de *sein* que falta.", "Gestern ___ ich spät angekommen.", "bin", note="*ankommen* va con *sein*; y como la frase empieza con *Gestern*, enseguida va el verbo, *bin*, y después *ich*."),
         cz(2, "Escribí el participio de *wandern*.", "Im Urlaub sind wir viel ___.", "gewandert", note="*wandern* es regular y va con *sein*."),
         cz(2, "Escribí la forma de *sein* que falta.", "Wie lange ___ ihr geblieben?", "seid", note="*ihr seid … geblieben*."),
         tr(2, "El año pasado viajé a México.", "Letztes Jahr bin ich nach Mexiko gereist.", ["Letztes Jahr bin ich nach Mexiko gereist.", "Ich bin letztes Jahr nach Mexiko gereist.", "Letztes Jahr bin ich nach Mexiko gefahren.", "Ich bin letztes Jahr nach Mexiko gefahren.", "Letztes Jahr bin ich nach Mexiko geflogen.", "Ich bin letztes Jahr nach Mexiko geflogen."], "*reisen* va con *sein*: *bin … gereist*."),
@@ -368,7 +373,7 @@ WEEK = {
         ch(2, "Elegí.", "Wir waren ___ am Strand. (todo el día)", "den ganzen Tag", ["den ganzen Tag", "der ganze Tag", "am ganzen Tag"], "Cuánto tiempo, sin preposición: acusativo masculino, *den ganzen Tag*."),
         ch(2, "¿Qué significa?", "Samstags gehe ich auf den Markt.", "Los sábados voy a la feria.", ["Los sábados voy a la feria.", "Este sábado voy a la feria.", "El sábado pasado fui a la feria."], "*samstags* (con *-s*) = todos los sábados, costumbre. Un sábado concreto sería *am Samstag*."),
         tr(2, "Los lunes no trabajo.", "Montags arbeite ich nicht.", ["Montags arbeite ich nicht.", "Ich arbeite montags nicht.", "Montags arbeite ich nie.", "Ich arbeite montags nie."], "Costumbre: *montags*. *Am Montag arbeite ich nicht* se entiende como «este lunes»."),
-        tr(2, "Algún día voy a vivir en Alemania.", "Eines Tages wohne ich in Deutschland.", ["Eines Tages wohne ich in Deutschland.", "Eines Tages lebe ich in Deutschland.", "Ich wohne eines Tages in Deutschland.", "Ich lebe eines Tages in Deutschland.", "Eines Tages werde ich in Deutschland wohnen.", "Eines Tages werde ich in Deutschland leben.", "Irgendwann wohne ich in Deutschland.", "Irgendwann lebe ich in Deutschland.", "Irgendwann werde ich in Deutschland wohnen.", "Irgendwann werde ich in Deutschland leben."], "«Algún día» = *eines Tages*, fórmula en genitivo. El presente alcanza para el futuro."),
+        tr(2, "Algún día voy a vivir en Alemania.", "Eines Tages wohne ich in Deutschland.", ["Eines Tages wohne ich in Deutschland.", "Eines Tages lebe ich in Deutschland.", "Ich wohne eines Tages in Deutschland.", "Ich lebe eines Tages in Deutschland.", "Eines Tages werde ich in Deutschland wohnen.", "Eines Tages werde ich in Deutschland leben.", "Irgendwann wohne ich in Deutschland.", "Irgendwann lebe ich in Deutschland.", "Irgendwann werde ich in Deutschland wohnen.", "Irgendwann werde ich in Deutschland leben."], "«Algún día» = *eines Tages*, frase hecha: va siempre así. El presente alcanza para el futuro."),
         # encontrá el error y dictado
         fx(0, "Letztes Jahr habe ich nach Rom geflogen.", "habe", "bin", "auxiliar", "*fliegen* es ir de un lugar a otro: Perfekt con *sein*: *Letztes Jahr bin ich nach Rom geflogen*. En castellano todo va con «haber»; por eso se cuela *habe*."),
         fx(0, "Am Sonntag hat er zu Hause geblieben.", "hat", "ist", "auxiliar", "*bleiben* no es movimiento, pero va con *sein*: *er ist geblieben*. Lo mismo *sein* (*ist gewesen*) y *passieren* (*ist passiert*)."),

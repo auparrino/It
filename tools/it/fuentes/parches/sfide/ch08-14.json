@@ -317,7 +317,7 @@
   ]
  },
  "r08-01b": {
-  "consigna": "Traducí al italiano (en italiano no existe el genitivo sajón: se usa di).",
+  "consigna": "Traducí al italiano (de quién es se dice con *di*, como nuestro «de»).",
   "interactive": true,
   "items": [
    {
@@ -348,7 +348,7 @@
     "stem": "El gato de los vecinos es negro.",
     "answer": "Il gatto dei vicini è nero.",
     "alt": [],
-    "note": "No hay genitivo sajón: el poseedor va con *di*, unido al artículo: *di* + *i* = *dei vicini*."
+    "note": "De quién es se dice con *di*, unido al artículo: *di* + *i* = *dei vicini*."
    },
    {
     "label": "d",
@@ -1166,7 +1166,7 @@
     "alt": [
      "Quando ve ne andate?"
     ],
-    "note": "Con pronombre sujeto implícito: interrogativo + verbo."
+    "note": "La palabra de pregunta y enseguida el verbo: *voi* no hace falta, ya lo dice *partite*."
    },
    {
     "label": "b",
@@ -1822,7 +1822,7 @@
     ],
     "answer": "che",
     "alt": [],
-    "note": "Relativo con antecedente (gli ospiti): che."
+    "note": "Hay un nombre delante, *gli ospiti*: va *che*."
    },
    {
     "label": "e",
@@ -1939,7 +1939,7 @@
     "alt": [
      "bello quel giardino"
     ],
-    "note": "Bello delante del sustantivo se trunca como el artículo: bel giardino."
+    "note": "Delante del sustantivo, *bello* se corta como el artículo: *il giardino*, *bel giardino*."
    },
    {
     "label": "b",
@@ -2821,7 +2821,7 @@
     "stem": "Non c'è ___ problema.",
     "answer": "nessun",
     "alt": [],
-    "note": "Nessuno se trunca como uno: nessun problema."
+    "note": "*Nessuno* se corta igual que *uno*: *un problema*, *nessun problema*."
    },
    {
     "label": "b",

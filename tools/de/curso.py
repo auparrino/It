@@ -97,7 +97,9 @@ WEEKS.append({
             },
             {
                 "h": "Consonantes que engañan",
-                "r": "Casi todas suenan como en castellano. Estas no: la *w* es v (dientes sobre el labio), la *v* casi siempre es f y la *z* es ts. Al final de palabra, *b, d, g* se endurecen: p, t, k.",
+                "r": "Casi todas las consonantes suenan como en castellano, menos tres. La *w* es una v con los dientes sobre el labio: *Wasser*, agua. La *v* suena f: *Vater*, padre. La *z* suena ts: *Zeit*, tiempo.",
+                "p": ["Al final de una palabra, *b*, *d* y *g* se endurecen y suenan p, t y k. *Tag* (día) se dice «tak».",
+                 "Las letras *sch* juntas son un solo sonido, el de «show»: *Schule* (escuela) es «shúle»."],
                 "table": {"head": ["Se escribe", "Suena", "Ejemplo"], "rows": [
                     ["w", "v (dientes sobre el labio)", "Wasser, wie, Wein"],
                     ["v", "f (casi siempre)", "Vater, vier, viel"],
@@ -118,15 +120,15 @@ WEEKS.append({
                     ["*Z*eit", "tiempo: «tsait»"],
                     ["Ta*g*", "día: «tak»"],
                 ],
-                "warn": "La *j* alemana es una i: *ja* se dice «ia», nunca «sha» como la *y* porteña ni con la *j* de «jamón».",
-                "tip": "Si la *ch* de *ich* no te sale, decí una «i» larga y soplá fuerte sin mover la lengua: es mejor que «ik» o «ich» con ch de «chico».",
+                "warn": "La *j* alemana es una i: *ja* se dice «ia». Nunca como la *y* porteña ni como la *j* de «jamón».",
+                "tip": "Si la *ch* de *ich* no te sale, decí una «i» larga y soplá fuerte sin mover la lengua. Te va a salir algo mucho mejor que «ik».",
                 "more": [
                     "La *r* alemana se hace atrás, en la garganta, parecida a la francesa; al final de sílaba casi se vuelve una a suave (*der* ≈ «dea»). Si te sale la r castellana, igual te entienden.",
                     "*qu* suena «kv» (*Qualität*) y la terminación *-ig* se dice, en el estándar, como *ich*: *richtig* ≈ «rijtij» (en el sur y en Austria vas a oír «-ik»).",
                 ],
                 "q": [
                     q("¿Cómo suena la *w* de *Wasser*?", "como una v (dientes sobre el labio)", ["como una v (dientes sobre el labio)", "como la u de «huevo»", "como una b"],
-                      why="La *w* alemana es nuestra v bien marcada, con los dientes sobre el labio: *Wasser*, «vásser». Nunca la u de «huevo»."),
+                      why="La *w* alemana es nuestra v bien marcada, con los dientes sobre el labio: *Wasser*, «vasa». Nunca la u de «huevo»."),
                     q("¿Cómo se lee *Tag* (día)?", "«tak»", ["«tak»", "«tag»", "«taj»"],
                       why="Al final de palabra la *g* se endurece y suena k: *Tag*, «tak». También *d* suena t y *b*, p."),
                     q("¿Cómo suena *sch* en *Schule*?", "sh, como en «show»", ["sh, como en «show»", "sk, como en «escuela»", "s + ch, letra por letra"],
@@ -135,14 +137,15 @@ WEEKS.append({
             },
             {
                 "h": "Mayúsculas y palabras que ya conocés",
-                "r": "En alemán **todos los sustantivos** van con mayúscula, en cualquier lugar de la oración. Muchos se parecen al castellano: aprovechalos.",
+                "r": "Los nombres de las cosas, las personas y las ideas van **siempre con mayúscula**, también en el medio de la frase: *das **H**otel*, *das **P**roblem*, *die **M**usik*.",
+                "p": ["Es una ayuda para leer: si ves una mayúscula en el medio de una frase, eso es el nombre de algo. Y muchos de esos nombres ya los conocés, porque se parecen a los nuestros.",
+                 "Lo que cambia es la fuerza de la voz: *Problem* se dice pro-BLEM, e *Information*, in-for-ma-TSIÓN. El final *-tion* suena siempre «tsion»."],
                 "ex": [
                     ["das *H*otel, das *P*roblem", "el hotel, el problema"],
                     ["die *I*nformation, die *M*usik", "la información, la música"],
                     ["das *T*axi, der *T*ee", "el taxi, el té"],
                 ],
-                "warn": "Falsos amigos: *das Gift* es veneno (no regalo), *also* es «entonces», *der Rat* es «consejo» y *bekommen* es «recibir», aunque suene a «become» del inglés.",
-                "tip": "Fijate en el acento: *Problem* se dice pro-BLEM e *Information*, in-for-ma-TSIÓN. La *-tion* alemana siempre suena «tsion».",
+                "warn": "Algunas engañan. *Das Gift* es el veneno, no el regalo. *Also* es «entonces», no el «also» del inglés. *Bekommen* es recibir, y *der Rat*, el consejo.",
                 "q": [
                     q("¿Cuál está bien escrita en alemán?", "das Hotel", ["das Hotel", "das hotel", "Das hotel"],
                       why="El sustantivo va siempre con mayúscula (*Hotel*); el artículo, con minúscula si no abre la oración: *das Hotel*."),
@@ -154,7 +157,8 @@ WEEKS.append({
             },
             {
                 "h": "Saludar y despedirte",
-                "r": "El saludo cambia según la hora y la confianza. *Hallo* y *Tschüss* son informales; *Guten Tag* y *Auf Wiedersehen*, neutros o formales.",
+                "r": "Con amigos, *Hallo!* al llegar y *Tschüss!* al irte, a cualquier hora. Con un desconocido o en una oficina, *Guten Tag!* y *Auf Wiedersehen!*",
+                "p": ["También se saluda según la hora: *Guten Morgen* hasta media mañana, *Guten Tag* durante el día y *Guten Abend* desde las seis de la tarde, más o menos."],
                 "table": {"head": ["Alemán", "Cuándo", "Castellano"], "rows": [
                     ["Hallo!", "a cualquier hora, informal", "¡Hola!"],
                     ["Guten Morgen!", "a la mañana, hasta las 10 u 11", "¡Buen día!"],
@@ -170,8 +174,8 @@ WEEKS.append({
                     ["*Hallo*, Lukas!", "¡Hola, Lukas!"],
                     ["*Tschüss*, bis morgen!", "¡Chau, hasta mañana!"],
                 ],
-                "warn": "*Gute Nacht* no sirve para saludar al llegar de noche: eso es *Guten Abend*. *Gute Nacht* es una despedida, tarde a la noche o antes de dormir.",
-                "tip": "*Guten Morgen, Guten Tag, Guten Abend* llevan *-n*; *Gute Nacht*, no. Aprendelos así, de memoria: la razón gramatical viene más adelante.",
+                "warn": "Nuestro «buenas noches» sirve para llegar y para irse a dormir. En alemán son dos: *Guten Abend* al llegar, y *Gute Nacht* solo cuando alguien se va a dormir.",
+                "tip": "*Guten Morgen*, *Guten Tag* y *Guten Abend* llevan *-n*, y *Gute Nacht*, no. Por ahora aprendelos así, enteros.",
                 "more": ["En el sur de Alemania y en Austria vas a oír *Grüß Gott* (hola) y *Servus* (hola o chau); en el norte, *Moin*."],
                 "q": [
                     q("Llegás a una cena a las 20 h. ¿Qué decís?", "Guten Abend!", ["Guten Abend!", "Gute Nacht!", "Guten Morgen!"],
@@ -182,7 +186,9 @@ WEEKS.append({
             },
             {
                 "h": "Danke, bitte, ja, nein",
-                "r": "*Danke* es «gracias». *Bitte* sirve para tres cosas: «por favor», «de nada» y «¿perdón?, ¿cómo?». *Entschuldigung* es «disculpe» o «perdón».",
+                "r": "«Gracias» es *Danke*. *Bitte* es «por favor», y también la respuesta a *Danke*: «de nada». Para disculparte o llamar a alguien, *Entschuldigung*.",
+                "p": ["*Bitte?*, con tono de pregunta, es «¿cómo dijo?»: sirve cuando no entendiste. *Wie bitte?* es lo mismo, un poco más cortés.",
+                 "«Sí» es *ja*, que se lee «ia», y «no» es *nein*, que se lee «nain»."],
                 "ex": [
                     ["*Danke!* – *Bitte!*", "¡Gracias! – ¡De nada!"],
                     ["*Danke schön!* – *Bitte schön!*", "¡Muchas gracias! – ¡De nada!"],
@@ -190,8 +196,7 @@ WEEKS.append({
                     ["*Entschuldigung!*", "¡Disculpe! / ¡Perdón!"],
                     ["*Ja*, gern! / *Nein*, danke.", "¡Sí, con gusto! / No, gracias."],
                 ],
-                "warn": "Cuando te ofrecen algo, *Danke* solo muchas veces se entiende como «no, gracias». Si querés aceptar, decí *Ja, bitte!* o *Ja, gern!*",
-                "tip": "*ja* se lee «ia» y *nein*, «nain».",
+                "warn": "Si te ofrecen algo y contestás solo *Danke*, muchas veces entienden «no, gracias». Si lo querés, decí *Ja, bitte!* o *Ja, gern!*",
                 "q": [
                     q("Alguien te dice *Danke!* ¿Qué respondés?", "Bitte!", ["Bitte!", "Danke!", "Tschüss!"],
                       why="*Bitte!* contesta a *Danke!*: ahí quiere decir «de nada». La misma palabra también es «por favor»."),
@@ -221,7 +226,9 @@ WEEKS.append({
             },
             {
                 "h": "El alfabeto y cómo deletrear",
-                "r": "Las vocales se nombran como en castellano (*a, e, i, o, u*) y casi todas las consonantes con *e*: *be, de, ef, el, em*… Estas son las que confunden:",
+                "r": "Tu apellido se lo vas a tener que deletrear a todo el mundo. La pregunta es *Wie schreibt man das?*, ¿cómo se escribe?",
+                "p": ["Las vocales se nombran como en castellano: *a, e, i, o, u*. Casi todas las consonantes también: *be, de, ef, el, em*. En la tabla están las que cambian.",
+                 "Para presentarte antes de deletrear, *Mein Name ist Paz*, mi nombre es Paz. Aprendela entera."],
                 "table": {"head": ["Letra", "Nombre", "Suena"], "rows": [
                     ["C", "Ce", "«tse»"],
                     ["G", "Ge", "«gue»"],
@@ -241,8 +248,8 @@ WEEKS.append({
                     ["Mein Name ist Paz: P – A – Z.", "Me llamo Paz: pe – a – tset."],
                     ["Anna: A – *Doppel-N* – A.", "Anna: a – doble ene – a."],
                 ],
-                "warn": "La *e* alemana se nombra «e» y la *i*, «i»: no las cambies como en inglés. La *j* se llama «iot», no «jota», y la *w* es «ve», no «doble ve».",
-                "tip": "*Mein Name ist…* (mi nombre es…) es una fórmula fija para presentarte y deletrear.",
+                "warn": "Dos se cruzan. La *w* se llama «ve», y la *v* se llama «fau». Las dos se nombran como suenan: *w* suena v y *v* suena f. Y la *e* se llama «e», no «i» como en inglés.",
+                "tip": "Para una letra repetida se dice *Doppel* adelante: *Anna* es A, *Doppel-N*, A.",
                 "q": [
                     q("¿Cómo se nombra la letra *W*?", "«ve»", ["«ve»", "«doble ve»", "«fau»"],
                       why="La letra *w* se llama como suena: «ve». La que se llama «fau» es la *v*."),
@@ -254,15 +261,16 @@ WEEKS.append({
             },
             {
                 "h": "du o Sie",
-                "r": "*du* es «vos»: para amigos, familia, chicos y, entre jóvenes, casi siempre. *Sie* es «usted»: para desconocidos, en el trabajo, en negocios y oficinas. El *Sie* formal se escribe **siempre con mayúscula**.",
+                "r": "*Du* es «vos»: para amigos, familia, chicos y casi siempre entre jóvenes. *Sie*, con mayúscula, es «usted»: para un adulto que no conocés, en un negocio, en una oficina o en el trabajo.",
+                "p": ["Por eso hay dos maneras de preguntar cómo andás: *Wie geht's **dir**?* a un amigo y *Wie geht es **Ihnen**?* a alguien que tratás de usted.",
+                 "Con *Sie* la persona se nombra por el apellido: *Herr Müller* es el señor Müller y *Frau Weber*, la señora Weber."],
                 "ex": [
                     ["Wie geht's *dir*?", "¿Cómo andás? (a vos)"],
                     ["Wie geht es *Ihnen*?", "¿Cómo está usted?"],
                     ["Hallo, Anna! … Tschüss, Anna!", "con *du*"],
                     ["Guten Tag, Herr Müller! … Auf Wiedersehen!", "con *Sie*"],
                 ],
-                "warn": "Los alemanes usan *Sie* mucho más que nosotros el «usted»: con un adulto que no conocés, empezá siempre con *Sie*. El paso a *du* lo suele proponer la persona mayor o de mayor rango.",
-                "tip": "*Herr* + apellido es «señor» y *Frau* + apellido, «señora»: *Herr Müller, Frau Weber*. No con el nombre de pila solo (*Frau Anna* no).",
+                "warn": "Nosotros pasamos al «vos» enseguida. Ellos no: con un adulto que no conocés, empezá con *Sie*. El que propone pasar a *du* es la persona mayor o el jefe.",
                 "q": [
                     q("Hablás con un empleado del banco que no conocés. ¿Qué usás?", "Sie", ["Sie", "du", "sie"],
                       why="A un adulto que no conocés, *Sie*, con mayúscula: es nuestro «usted». Con minúscula, *sie* es «ella» o «ellos»."),
@@ -385,7 +393,9 @@ WEEKS.append({
         "blocks": [
             {
                 "h": "Los pronombres personales",
-                "r": "Hay un pronombre por persona, como en castellano, pero en alemán **no se omite**: el verbo va con su sujeto.",
+                "r": "En alemán siempre hay que decir quién hace la acción. «Soy Ana» es *ich bin Ana*: si sacás *ich*, la frase queda rota.",
+                "p": ["Para nuestro «ustedes» hay dos palabras. Con amigos es *ihr*; con gente que tratás de usted, *Sie*.",
+                 "La palabra *sie* vale por tres: «ella», «ellos» y, con mayúscula, «usted». Mirá el verbo que sigue. *Sie **ist*** es ella, una sola. *Sie **sind*** son ellos, y *Sie sind*, usted."],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["ich", "yo"],
                     ["du", "vos"],
@@ -402,7 +412,7 @@ WEEKS.append({
                     ["*Wir* sind hier.", "Estamos acá."],
                     ["*Ihr* seid Freunde.", "Ustedes son amigos."],
                 ],
-                "warn": "*sie* tiene tres caras: *sie ist* = ella es; *sie sind* = ellos son; *Sie sind* = usted es o ustedes son. El verbo y la mayúscula te dicen cuál es (al principio de la oración la mayúscula no sirve: entre «ellos» y «usted» decide el contexto).",
+                "warn": "En castellano decimos «soy», «estamos», y alcanza. Ese hábito es el que hace olvidar *ich* y *wir*.",
                 "more": [
                     "*ihr* es el plural de *du*: lo que en España es «vosotros». Para nosotros: «ustedes» con amigos es *ihr*; con desconocidos, *Sie*.",
                     "*ich* va con minúscula (salvo al principio de la oración), no como el *I* del inglés.",
@@ -416,7 +426,9 @@ WEEKS.append({
             },
             {
                 "h": "sein: ser y estar",
-                "r": "*sein* es irregular, como «ser». Y sirve para **ser y estar**: un solo verbo para las dos cosas.",
+                "r": "«Ser» y «estar» son un solo verbo, *sein*: *ich **bin** Lehrerin*, soy profesora; *er **ist** müde*, está cansado.",
+                "p": ["Sus formas no se parecen entre sí, como nos pasa con «soy», «sos», «es». Hay que aprenderlas de memoria, y son las que más vas a usar.",
+                 "Una mujer suele sumar *-in* a su profesión: *Lehrer* es profesor y *Lehrerin*, profesora; *Student* y *Studentin*. Como en castellano, no se pone «un»: *ich bin Lehrer*."],
                 "table": {"head": ["Persona", "sein", "Castellano"], "rows": [
                     ["ich", "bin", "soy, estoy"],
                     ["du", "bist", "sos, estás"],
@@ -431,8 +443,7 @@ WEEKS.append({
                     ["Wir *sind* in Berlin.", "Estamos en Berlín."],
                     ["Ihr *seid* Studenten.", "Ustedes son estudiantes."],
                 ],
-                "warn": "Con profesiones no va artículo, igual que en castellano: *Ich bin Lehrer* (soy profesor). Y ojo: *seid* (ustedes son) se escribe con d.",
-                "tip": "Para la mujer, la profesión en general suma *-in*: *Lehrer → Lehrerin*, *Student → Studentin* (a veces con diéresis: *Arzt → Ärztin*).",
+                "warn": "*Seid*, de *ihr seid* (ustedes son), se escribe con *d*. Hay otra palabra que suena igual y va con *t*, y quiere decir otra cosa.",
                 "q": [
                     q("Completá: *Wir ___ Freunde.*", "sind", ["sind", "seid", "ist"],
                       why="Con *wir* va *sind*: *wir sind*. *seid* es de *ihr*, e *ist*, de *er* o *sie* (ella)."),
@@ -444,7 +455,9 @@ WEEKS.append({
             },
             {
                 "h": "heißen, kommen, wohnen",
-                "r": "Estos tres verbos son **regulares**: se saca *-en* del infinitivo y se agrega la terminación de cada persona. *heißen* no suma otra s con *du*: *du heißt*.",
+                "r": "Con tres verbos ya te presentás: *ich heiße Martín*, me llamo Martín; *ich komme aus Rosario*, soy de Rosario; *ich wohne in Berlin*, vivo en Berlín.",
+                "p": ["En el diccionario terminan en *-en*: *wohnen*. Sacale ese final y poné el de cada persona: *ich wohn**e***, *du wohn**st***, *er wohn**t***. Con *wir* vuelve a ser igual al diccionario, *wir wohnen*.",
+                 "*Heißen* tiene una sola rareza. Con *du* lleva *-t* y no *-st*, porque ya termina en ese sonido: *du heißt*."],
                 "table": {"head": ["Persona", "heißen", "kommen", "wohnen"], "rows": [
                     ["ich", "heiße", "komme", "wohne"],
                     ["du", "heißt", "kommst", "wohnst"],
@@ -458,8 +471,7 @@ WEEKS.append({
                     ["Er *kommt* aus Italien.", "Es de Italia."],
                     ["Wir *wohnen* in Rosario.", "Vivimos en Rosario."],
                 ],
-                "warn": "*heißen* no es reflexivo: «me llamo» es *ich heiße*, sin ningún «me».",
-                "tip": "*kommen aus* = venir de, ser de. *wohnen in* = vivir en (residir).",
+                "warn": "En «me llamo» hay un «me» que el alemán no tiene. Es *ich heiße*, y nada más.",
                 "q": [
                     q("Completá: *Du ___ Paula.*", "heißt", ["heißt", "heißen", "heiße"],
                       why="La raíz *heiß-* ya termina en ese sonido: con *du* alcanza una *-t*, *du heißt*. *heiße* es de *ich*."),
@@ -469,7 +481,9 @@ WEEKS.append({
             },
             {
                 "h": "Presentarte",
-                "r": "Con tres frases te presentás: nombre, origen y dónde vivís. *aus* es «de» (origen) e *in* es «en».",
+                "r": "De dónde sos se dice con *aus*, y dónde vivís, con *in*: *ich komme **aus** Argentinien, ich wohne **in** Buenos Aires*.",
+                "p": ["El nombre tiene dos maneras, *ich heiße Sofía* o *mein Name ist Sofía*. Cuando te presentan a alguien se contesta *Freut mich!*, encantado o encantada.",
+                 "Casi todos los países van solos: *aus Spanien*. Suiza y Estados Unidos llevan artículo, y con *aus* quedan así: ***aus der Schweiz***, ***aus den USA***. Aprendé esas dos enteras."],
                 "ex": [
                     ["*Ich heiße* Sofía. / *Mein Name ist* Sofía.", "Me llamo Sofía."],
                     ["*Ich komme aus* Argentinien.", "Soy de Argentina."],
@@ -490,8 +504,7 @@ WEEKS.append({
                     ["México", "Mexiko"],
                     ["Estados Unidos", "die USA → aus den USA"],
                 ]},
-                "warn": "Casi todos los países van sin artículo: *aus Spanien*. Unos pocos lo llevan, y entonces cambia: *die Schweiz → aus der Schweiz*, *die USA → aus den USA*. Aprendelos como frase hecha.",
-                "tip": "*Ich bin aus Argentinien* también se dice, pero lo más común es *Ich komme aus…*",
+                "warn": "«Soy de» tienta con *ich bin von*. El origen va siempre con *aus*.",
                 "q": [
                     q("¿Cómo decís «Soy de Argentina»?", "Ich komme aus Argentinien.", ["Ich komme aus Argentinien.", "Ich komme in Argentinien.", "Ich bin von Argentinien."],
                       why="El origen va con *kommen aus*: *Ich komme aus Argentinien*. *in* dice dónde estás, y *von* no sirve para un país."),
@@ -501,7 +514,9 @@ WEEKS.append({
             },
             {
                 "h": "Preguntar de du o de Sie",
-                "r": "Con *Sie* el verbo lleva la misma forma que con *wir* y *sie* (ellos), que casi siempre es el infinitivo: *Sie heißen, Sie kommen, Sie wohnen* (pero *Sie sind*). Con *du*, la terminación es *-st* (o *-t* en *heißt*).",
+                "r": "Al preguntar, el verbo cambia según trates de vos o de usted: *wie heißt **du**?*, ¿cómo te llamás?; *wie heißen **Sie**?*, ¿cómo se llama?",
+                "p": ["Con *du* el verbo termina en *-st*: *woher kommst du?* Con *Sie* termina en *-en*, igual que en el diccionario: *woher kommen Sie?*",
+                 "Para devolver la pregunta, *und du?* o *und Sie?* La excepción es *wie geht's?*, que ya conocés: ahí se devuelve con *und dir?* o *und Ihnen?*"],
                 "table": {"head": ["", "du (vos)", "Sie (usted)"], "rows": [
                     ["nombre", "Wie heißt du?", "Wie heißen Sie?"],
                     ["origen", "Woher kommst du?", "Woher kommen Sie?"],
@@ -512,7 +527,7 @@ WEEKS.append({
                     ["Wie heißen Sie? – Ich heiße Weber, Anna Weber.", "¿Cómo se llama? – Me llamo Weber, Anna Weber."],
                     ["Woher kommst du? – Aus Uruguay. Und du?", "¿De dónde sos? – De Uruguay. ¿Y vos?"],
                 ],
-                "warn": "«¿Cómo te llamás?» es *Wie heißt du?*, con *wie* (cómo), no con *was* (qué). Y para devolver la pregunta: después de *Wie geht's?* va *Und dir? / Und Ihnen?*; después de *Woher kommst du?* o *Wie heißt du?*, *Und du? / Und Sie?*",
+                "warn": "«¿Cómo te llamás?» es con *wie*, cómo. *Was heißt du?* no se dice.",
                 "q": [
                     q("Le preguntás el nombre a un señor que no conocés:", "Wie heißen Sie?", ["Wie heißen Sie?", "Wie heißt Sie?", "Wie heißt du?"],
                       why="A un desconocido, *Sie*, y con *Sie* el verbo termina en *-en*: *heißen Sie*. *heißt* es de *du*."),
@@ -522,7 +537,8 @@ WEEKS.append({
             },
             {
                 "h": "Las W-Fragen",
-                "r": "Las preguntas abiertas empiezan con una palabra con **W**. Después va el verbo (en posición 2) y, si hay otro sujeto, va detrás del verbo.",
+                "r": "Las palabras para preguntar empiezan todas con *W*: *wer?*, quién; *was?*, qué; *wie?*, cómo; *wo?*, dónde; *woher?*, de dónde.",
+                "p": ["Enseguida va el verbo, y después la persona: *wo wohnst du?*, ¿dónde vivís? Es el mismo orden que en castellano."],
                 "table": {"head": ["Alemán", "Castellano", "Ejemplo"], "rows": [
                     ["Wer?", "¿quién?", "Wer ist das?"],
                     ["Was?", "¿qué?", "Was ist das?"],
@@ -530,8 +546,8 @@ WEEKS.append({
                     ["Wo?", "¿dónde?", "Wo wohnst du?"],
                     ["Woher?", "¿de dónde?", "Woher kommen Sie?"],
                 ]},
-                "warn": "Trampa doble: *wer* es «quién» (aunque suene a «where») y *wo* es «dónde».",
-                "tip": "*Woher* = *wo* + *her* («hacia acá»): «¿de dónde?».",
+                "warn": "Si sabés inglés, dos se cruzan. *Wer* suena parecido a «where» y es «quién». *Wo* suena parecido a «who» y es «dónde».",
+                "tip": "*Woher* es *wo* más *her*, «hacia acá». Por eso pregunta de dónde venís, y se contesta con *aus*.",
                 "q": [
                     q("¿Qué significa *Wer?*", "¿quién?", ["¿quién?", "¿dónde?", "¿qué?"],
                       why="*Wer?* pregunta por una persona: ¿quién? Suena al «where» del inglés, pero «¿dónde?» es *wo*."),
@@ -541,7 +557,9 @@ WEEKS.append({
             },
             {
                 "h": "El verbo, en segundo lugar",
-                "r": "En la oración afirmativa y en las preguntas con W, el verbo conjugado va **siempre en la posición 2**. Si empezás con otra cosa (un lugar, una palabra W), el sujeto pasa detrás del verbo.",
+                "r": "En alemán el verbo va **siempre segundo**. Si empezás por el lugar, la persona pasa atrás: *ich wohne in Berlin*, pero *in Berlin **wohne ich***.",
+                "p": ["Segundo no quiere decir «la segunda palabra», sino la segunda cosa que decís. *In Berlin* son dos palabras, pero contestan una sola pregunta, dónde, y cuentan como una.",
+                 "Para armar cualquier frase, poné primero una cosa, la que quieras. Después el verbo. Después, todo lo demás."],
                 "ex": [
                     ["Ich *wohne* in Berlin.", "Vivo en Berlín."],
                     ["In Berlin *wohne* ich.", "En Berlín vivo yo."],
@@ -549,8 +567,7 @@ WEEKS.append({
                     ["Ich *komme* aus Chile.", "Soy de Chile."],
                     ["In Köln *wohnt* Paul.", "En Colonia vive Paul."],
                 ],
-                "warn": "*In Berlin ich wohne* está mal: si el primer lugar ya está ocupado, el verbo va segundo y el sujeto, después.",
-                "tip": "Pensá el verbo como un ancla fija en el casillero 2: lo demás se acomoda alrededor. *In Berlin* cuenta como un solo casillero.",
+                "warn": "En castellano podemos decir «en Berlín yo vivo». *In Berlin ich wohne* deja el verbo tercero, y es el error que más se nota.",
                 "q": [
                     q("¿Qué oración es correcta?", "In Rosario wohne ich.", ["In Rosario wohne ich.", "In Rosario ich wohne.", "In Rosario wohnt ich."],
                       why="*In Rosario* ocupa el primer lugar; segundo va el verbo, y recién después *ich*. Con *ich* es *wohne*."),
@@ -558,14 +575,15 @@ WEEKS.append({
             },
             {
                 "h": "Preguntas de sí o no",
-                "r": "Para preguntar algo que se contesta con *ja* o *nein*, el verbo va **primero** y el sujeto, después.",
+                "r": "Si la respuesta va a ser sí o no, la pregunta empieza por el verbo y la persona va atrás: ***kommst du** aus Spanien?*, ¿sos de España?",
+                "p": ["La respuesta empieza con *ja* o *nein* y sigue en el orden de siempre: *ja, ich komme aus Spanien*."],
                 "ex": [
                     ["*Kommst* du aus Spanien? – Nein, aus Mexiko.", "¿Sos de España? – No, de México."],
                     ["*Wohnen* Sie hier? – Ja.", "¿Usted vive acá? – Sí."],
                     ["*Bist* du Lukas? – Ja, ich bin Lukas.", "¿Sos Lukas? – Sí, soy Lukas."],
                     ["*Ist* das Frau Weber?", "¿Esa es la señora Weber?"],
                 ],
-                "warn": "En castellano alcanza con la entonación (*¿Vivís acá?*). En alemán, además, cambia el orden: *Wohnst du hier?*",
+                "warn": "A nosotros nos alcanza con el tono, «¿vivís acá?». En alemán hay que dar vuelta las palabras: *du wohnst hier* afirma y *wohnst du hier?* pregunta.",
                 "q": [
                     q("¿Cómo preguntás «¿Vivís en Córdoba?»?", "Wohnst du in Córdoba?", ["Wohnst du in Córdoba?", "Wohnst in Córdoba du?", "Wo wohnst du in Córdoba?"],
                       why="En la pregunta de sí o no el verbo va primero y el sujeto, pegado atrás: *Wohnst du…?* No lleva *wo*."),
@@ -695,7 +713,9 @@ WEEKS.append({
         "blocks": [
             {
                 "h": "Masculino, femenino y neutro",
-                "r": "Cada sustantivo es **masculino** (*der*), **femenino** (*die*) o **neutro** (*das*). El artículo es parte de la palabra: aprendela siempre con él.",
+                "r": "Nosotros tenemos «el» y «la». El alemán tiene tres: *der* (masculino), *die* (femenino) y *das* (neutro, ni uno ni otro). *Der Mond*, *die Sonne*, *das Buch*.",
+                "p": ["No hay manera de adivinarlo por lo que la cosa es. Por eso la palabra se aprende junto con su artículo, de un tirón: *der Tisch*, *die Lampe*.",
+                 "Hasta la chica es neutra, *das Mädchen*. Lo decide el final *-chen*, el de los diminutivos: todo lo que termina así lleva *das*."],
                 "table": {"head": ["Palabra", "Artículo", "Castellano"], "rows": [
                     ["Tisch", "der", "la mesa"],
                     ["Schlüssel", "der", "la llave"],
@@ -712,7 +732,7 @@ WEEKS.append({
                     ["*die* Sonne", "el sol"],
                     ["*das* Mädchen", "la chica"],
                 ],
-                "warn": "No traduzcas el género: *der Tisch* (la mesa) es masculino, *die Sonne* (el sol) es femenino, y *das Mädchen* (la chica) es neutro, aunque sea una chica.",
+                "warn": "Traducir el nuestro casi nunca sale bien. La luna es *der Mond*, el sol es *die Sonne* y la mesa es *der Tisch*.",
                 "more": ["*das Mädchen* es neutro por el diminutivo *-chen*, que vuelve neutra cualquier palabra. Por eso también *das Brötchen* (el pancito). Ojo: *der Kuchen* (la torta) termina igual pero no es diminutivo, y es masculino."],
                 "q": [
                     q("¿Qué artículo lleva *Sonne* (sol)?", "die", ["die", "der", "das"],
@@ -723,7 +743,9 @@ WEEKS.append({
             },
             {
                 "h": "Pistas para adivinar el género",
-                "r": "No hay una regla para todo, pero muchas terminaciones ayudan:",
+                "r": "Muchas veces el final de la palabra te dice el artículo. Lo que termina en *-ung* lleva *die*: *die Wohnung*, el departamento; *die Zeitung*, el diario.",
+                "p": ["Las más seguras son *-ung*, *-heit* y *-ion*, siempre con *die*, y *-chen*, siempre con *das*. Las personas que hacen algo y terminan en *-er* llevan *der*: *der Lehrer*.",
+                 "La *-e* final es una pista más floja. Casi siempre es *die*, *die Lampe*, pero *der Name* y *der Junge* (el chico) no."],
                 "table": {"head": ["Pista", "Género", "Ejemplos"], "rows": [
                     ["-chen, -lein", "das", "das Mädchen, das Brötchen"],
                     ["-ung, -heit, -keit", "die", "die Wohnung, die Freiheit"],
@@ -734,8 +756,7 @@ WEEKS.append({
                     ["-er (personas que hacen algo)", "der", "der Lehrer, der Bäcker"],
                     ["días, meses, estaciones", "der", "der Montag, der Sommer"],
                 ]},
-                "warn": "*-e* es una pista, no una regla: *der Junge* (el chico) y *der Name* son masculinos.",
-                "tip": "Truco de colores: anotá los *der* en azul, los *die* en rojo y los *das* en verde. La memoria visual ayuda mucho.",
+                "tip": "Anotá los *der* en azul, los *die* en rojo y los *das* en verde. Cuando dudes, te vas a acordar del color.",
                 "q": [
                     q("¿Qué artículo lleva *Zeitung* (diario)?", "die", ["die", "der", "das"],
                       why="Las palabras en *-ung* son siempre femeninas: *die Zeitung*, *die Wohnung*."),
@@ -745,13 +766,14 @@ WEEKS.append({
             },
             {
                 "h": "er, sie, es también para cosas",
-                "r": "El pronombre sigue al **artículo**, no al sexo ni al castellano: *der* → *er*, *die* → *sie*, *das* → *es*. Vale para personas y para cosas.",
+                "r": "Para no repetir la cosa se usan las mismas palabras que para las personas, según su artículo. *Der Schlüssel* es *er*, *die Tasche* es *sie* y *das Handy* es *es*.",
+                "p": ["El final te ayuda a unirlos: *de**r***, *e**r***; *di**e***, *si**e***; *da**s***, *e**s***."],
                 "ex": [
                     ["Wo ist *der* Schlüssel? – *Er* ist hier.", "¿Dónde está la llave? – Está acá."],
                     ["Wo ist *die* Tasche? – *Sie* ist hier.", "¿Dónde está la cartera? – Está acá."],
                     ["Wo ist *das* Handy? – *Es* ist hier.", "¿Dónde está el celular? – Está acá."],
                 ],
-                "warn": "*der Schlüssel* (la llave) se retoma con *er*: decir *sie* porque en castellano es femenino es el error típico.",
+                "warn": "«La llave» es femenina para nosotros, y sale *sie*. En alemán es *der Schlüssel*, así que «está acá» es ***er** ist hier*.",
                 "q": [
                     q("*Die Lampe ist neu.* ¿Cómo seguís?", "Sie", ["Sie", "Er", "Es"], stem="___ ist schön.",
                       why="El pronombre copia el género de la palabra: *die Lampe* se retoma con *sie*, aunque sea una cosa."),
@@ -759,7 +781,9 @@ WEEKS.append({
             },
             {
                 "h": "Un, una: ein, eine",
-                "r": "El artículo indefinido tiene dos formas: *ein* para masculino y neutro, *eine* para femenino. A *Was ist das?* (¿qué es esto?) se contesta *Das ist ein…*",
+                "r": "«Un» es *ein* con las palabras de *der* y de *das*: *ein Stuhl*, *ein Handy*. «Una» es *eine*, con las de *die*: *eine Tasche*.",
+                "p": ["Se usa enseguida para contestar *Was ist das?*, ¿qué es esto?: *das ist ein Stuhl*, es una silla.",
+                 "Ese *das* del principio es «esto», y no cambia nunca: *das ist **eine** Lampe*."],
                 "table": {"head": ["", "definido", "indefinido"], "rows": [
                     ["masculino", "der Tisch", "ein Tisch"],
                     ["femenino", "die Lampe", "eine Lampe"],
@@ -770,8 +794,7 @@ WEEKS.append({
                     ["Das ist *eine* Tasche.", "Es una cartera."],
                     ["Das ist *ein* Handy.", "Es un celular."],
                 ],
-                "warn": "*ein* no te dice si es masculino o neutro: *ein Tisch* y *ein Buch* se ven iguales. Por eso hay que saber el *der* o el *das*.",
-                "tip": "En *Das ist…*, *das* significa «esto, eso» y sirve para cualquier género: *Das ist eine Lampe*.",
+                "warn": "*Ein* no te dice si la palabra es de *der* o de *das*: *ein Tisch* y *ein Buch* se ven iguales. Por eso hay que aprenderlas con *der* o *das*, y no con *ein*.",
                 "q": [
                     q("Completá: *Das ist ___ Wohnung.*", "eine", ["eine", "ein", "der"],
                       why="*Wohnung* es femenina (*-ung*), y «una» femenina es *eine*. *ein* es para masculino y neutro."),
@@ -781,14 +804,14 @@ WEEKS.append({
             },
             {
                 "h": "Negar con kein, keine",
-                "r": "Para negar un sustantivo que iría con *ein* se usa *kein*, «ningún, no es un». Sigue el mismo patrón: *kein* (der, das), *keine* (die).",
+                "r": "«No es una silla» es *das ist **kein** Stuhl*. En vez de «no» y «una» se usa una sola palabra, *kein*, que es *ein* con una *k* adelante.",
+                "p": ["Termina igual que *ein*: *kein Stuhl*, *kein Buch*, *keine Lampe*. Si sabés cuál de los dos va, ya sabés negarlo."],
                 "ex": [
                     ["Ist das ein Stuhl? – Nein, das ist *kein* Stuhl.", "¿Es una silla? – No, no es una silla."],
                     ["Das ist *keine* Lampe.", "No es una lámpara."],
                     ["Das ist *kein* Buch. Das ist ein Handy.", "No es un libro. Es un celular."],
                 ],
-                "warn": "No digas «nicht ein»: *Das ist nicht ein Tisch* está mal; se dice *Das ist kein Tisch*.",
-                "tip": "*kein* = *k* + *ein*: si sabés *ein/eine*, ya sabés *kein/keine*.",
+                "warn": "Sale *das ist nicht ein Tisch*, porque nosotros ponemos «no» y dejamos «una». Se dice *das ist kein Tisch*.",
                 "q": [
                     q("Completá (no es una cartera):", "keine", ["keine", "kein", "nicht"], stem="Das ist ___ Tasche.",
                       why="Un sustantivo con *ein/eine* se niega con *kein/keine*. *Tasche* es femenina: *keine Tasche*."),
@@ -796,14 +819,16 @@ WEEKS.append({
             },
             {
                 "h": "El plural siempre es die",
-                "r": "En plural, los tres géneros usan **el mismo artículo**: *die*. No hay plural de *ein* (los «unos» no se dicen), pero sí de *kein*: *keine*.",
+                "r": "Cuando son varios hay un solo artículo para todos, *die*: *der Tisch, **die** Tische*; *das Kind, **die** Kinder*. Es la parte fácil.",
+                "p": ["«Unos» no existe: *das sind Bücher*, son libros, o son unos libros. Para negar sí hay una forma, *keine*: *das sind keine Stühle*, no son sillas.",
+                 "El verbo también pasa a plural: *das **ist** ein Buch*, *das **sind** Bücher*."],
                 "ex": [
                     ["*der* Tisch → *die* Tische", "la mesa → las mesas"],
                     ["*das* Kind → *die* Kinder", "el nene → los nenes"],
                     ["Das sind Bücher.", "Son libros."],
                     ["Das sind *keine* Stühle.", "No son sillas."],
                 ],
-                "warn": "*die* en plural no vuelve femenina la palabra: *die Kinder* sigue siendo *das Kind* en singular. Y en plural se dice *Das sind…*, no *Das ist…*",
+                "warn": "Ese *die* no vuelve femenina la palabra. *Kinder* lleva *die* porque son varios, y uno solo sigue siendo *das Kind*.",
                 "q": [
                     q("¿Qué artículo lleva el plural *Häuser* (casas)?", "die", ["die", "das", "der"],
                       why="En plural el artículo es siempre *die*: *das Haus*, pero *die Häuser*."),
@@ -813,7 +838,9 @@ WEEKS.append({
             },
             {
                 "h": "Cómo se forma el plural",
-                "r": "Hay varios modelos y conviene aprender el plural junto con la palabra. Estos son los principales:",
+                "r": "El plural alemán casi nunca es con *-s*. Hay varios finales, *der Tisch, die Tisch**e***; *das Kind, die Kind**er***, y algunas palabras cambian también la vocal: *der Stuhl, die St**ü**hle*.",
+                "p": ["No hace falta aprender la tabla de memoria. Aprendé cada palabra con su plural, igual que con su artículo: *das Buch, die Bücher*.",
+                 "Hay dos ayudas buenas. Las que terminan en *-e* o en *-ung* suman *-n* o *-en*: *die Lampen*, *die Wohnungen*. Y las mujeres en *-in* duplican la *n*: *die Lehrerinnen*."],
                 "table": {"head": ["Modelo", "Singular", "Plural"], "rows": [
                     ["-e", "der Tisch", "die Tische"],
                     ["diéresis + -e", "der Stuhl", "die Stühle"],
@@ -824,8 +851,7 @@ WEEKS.append({
                     ["sin cambio", "das Zimmer, der Lehrer", "die Zimmer, die Lehrer"],
                     ["solo diéresis", "der Apfel", "die Äpfel"],
                 ]},
-                "warn": "La *-s* del castellano casi nunca sirve: sobre todo con palabras extranjeras o terminadas en vocal (no *-e*): *Hotels, Autos, Handys, Omas*.",
-                "tip": "Los femeninos en *-e* y *-ung* casi siempre hacen *-n/-en*: *die Wohnungen*. Y *-in* duplica la n: *die Lehrerinnen*.",
+                "warn": "La *-s* sale sola. Guardala para las palabras que vienen de afuera o terminan en una vocal que no sea *-e*: *die Hotels*, *die Autos*, *die Handys*.",
                 "more": ["En el diccionario el plural viene abreviado detrás de la palabra: *der Tisch, -e* (= *die Tische*), *das Buch, ¨-er* (= *die Bücher*: la ¨ avisa que hay diéresis), *die Lampe, -n* (= *die Lampen*), *das Zimmer, –* (= *die Zimmer*, sin cambio), *das Auto, -s*. Anotá cada sustantivo nuevo así: artículo + palabra + plural."],
                 "q": [
                     q("Plural de *das Kind*:", "die Kinder", ["die Kinder", "die Kinds", "die Kindern"],
@@ -838,15 +864,17 @@ WEEKS.append({
             },
             {
                 "h": "Palabras compuestas",
-                "r": "El alemán junta sustantivos en una sola palabra. La **última parte** dice qué es la cosa y decide el **género**; lo de adelante la describe.",
+                "r": "El alemán pega dos nombres en una sola palabra. La cosa está al final, y lo de adelante dice de qué tipo es: *die Tischlampe* es una lámpara, de mesa.",
+                "p": ["Leelas de atrás para adelante. *Handschuh* es un zapato, *Schuh*, de mano, *Hand*: el guante.",
+                 "El artículo también lo pone la última: *das Haus* y *die Tür* dan ***die** Haustür*, la puerta de calle."],
                 "ex": [
                     ["die Hand + *der* Schuh = *der* Handschuh", "mano + zapato = el guante"],
                     ["das Haus + *die* Tür = *die* Haustür", "casa + puerta = la puerta de calle"],
                     ["der Tisch + *die* Lampe = *die* Tischlampe", "la lámpara de mesa"],
                     ["das Haus + *der* Schlüssel = *der* Hausschlüssel", "la llave de la casa"],
                 ],
-                "warn": "El orden es el inverso del castellano: *Tischlampe* es «lámpara de mesa». Leela de atrás para adelante.",
-                "tip": "Solo la primera letra va con mayúscula: *Haustür*, no «HausTür».",
+                "warn": "El orden es el revés del nuestro. *Hausschlüssel* no es la casa de la llave, sino la llave de la casa.",
+                "tip": "Va una sola mayúscula, la del principio: *Haustür*.",
                 "q": [
                     q("*die Stadt* + *der Plan*:", "der", ["der", "die", "das"], stem="___ Stadtplan",
                       why="El género lo pone la última palabra, y acá es *der Plan*: *der Stadtplan*. *die Stadt* no cuenta."),
@@ -979,7 +1007,9 @@ WEEKS.append({
         "blocks": [
             {
                 "h": "El presente regular",
-                "r": "Sacá *-en* del infinitivo y agregá la terminación de cada persona. Es lo que ya hiciste con *wohnen* y *kommen*.",
+                "r": "Casi todos los verbos se arman como *wohnen*. Sacás el *-en* del diccionario y ponés el final de cada persona: *ich lern**e***, *du lern**st***, *er lern**t***.",
+                "p": ["Con *ihr* también va *-t*, *ihr lernt*, y con *wir* queda como en el diccionario, *wir lernen*.",
+                 "Para decir que algo te gusta hacer, sumá *gern* detrás del verbo: *ich spiele **gern** Fußball*, me gusta jugar al fútbol."],
                 "table": {"head": ["Persona", "lernen", "spielen", "Terminación"], "rows": [
                     ["ich", "lerne", "spiele", "-e"],
                     ["du", "lernst", "spielst", "-st"],
@@ -994,8 +1024,7 @@ WEEKS.append({
                     ["Wir *machen* Sport.", "Hacemos deporte."],
                     ["Ich spiele *gern* Fußball.", "Me gusta jugar al fútbol."],
                 ],
-                "warn": "*spielen* es «jugar» y también «tocar» un instrumento. Y el presente alemán vale para «estudio» y para «estoy estudiando»: no hay otra forma.",
-                "tip": "*gern* después del verbo = «gustar»: *Ich lerne gern Deutsch* (me gusta estudiar alemán), *Du spielst gern Tennis* (te gusta jugar al tenis).",
+                "warn": "«Estoy estudiando» no tiene una forma aparte. *Ich lerne* es «estudio» y también «estoy estudiando». Y *spielen* es jugar y también tocar un instrumento: *du spielst Gitarre*.",
                 "q": [
                     q("Completá: *Er ___ Deutsch.* (lernen)", "lernt", ["lernt", "lernst", "lerne"],
                       why="Con *er* el verbo termina en *-t*: *er lernt*. *lernst* es de *du*, y *lerne*, de *ich*."),
@@ -1005,7 +1034,8 @@ WEEKS.append({
             },
             {
                 "h": "Raíz en -t o -d: una e de apoyo",
-                "r": "Si la raíz termina en *-t* o *-d* (*arbeit-*), se agrega una **e** antes de *-st* y *-t* para poder pronunciarlo.",
+                "r": "*Du arbeitst* no se puede pronunciar. Por eso, si lo que queda al sacar *-en* termina en *-t* o en *-d*, se mete una *e* antes del final: *du arbeit**e**st*, *er arbeit**e**t*.",
+                "p": ["Le pasa a *arbeiten* (trabajar) y a *finden* (encontrar): *er findet den Schlüssel*, encuentra la llave. Con *ich* y con *wir* no hace falta nada, porque ya hay una *e*."],
                 "table": {"head": ["Persona", "arbeiten"], "rows": [
                     ["ich", "arbeite"],
                     ["du", "arbeitest"],
@@ -1019,7 +1049,6 @@ WEEKS.append({
                     ["Sie *arbeitet* in Köln.", "Ella trabaja en Colonia."],
                     ["Er *findet* den Schlüssel.", "Él encuentra la llave."],
                 ],
-                "warn": "*er arbeit* no existe: siempre *er arbeitet*.",
                 "more": ["Si la raíz termina en *-s, -ß, -z*, con *du* solo se agrega *-t*: *du heißt*, *du tanzt* (bailás)."],
                 "q": [
                     q("Completá: *Du ___ in Mendoza.* (arbeiten)", "arbeitest", ["arbeitest", "arbeiten", "arbeitet"],
@@ -1028,7 +1057,8 @@ WEEKS.append({
             },
             {
                 "h": "haben: tener",
-                "r": "*haben* es casi regular, pero con *du* y *er/sie/es* pierde la *b*: *du hast, er hat*.",
+                "r": "«Tener» es *haben*. Es como los demás, salvo que con *du* y con *er* pierde la *b*: *ich habe*, pero *du **hast***, *er **hat***.",
+                "p": ["Como en castellano, el hambre y la sed se tienen: *ich habe Hunger*, *er hat Durst*. Y también el tiempo: *ich habe Zeit*."],
                 "table": {"head": ["Persona", "haben"], "rows": [
                     ["ich", "habe"],
                     ["du", "hast"],
@@ -1042,7 +1072,7 @@ WEEKS.append({
                     ["*Hast* du Hunger?", "¿Tenés hambre?"],
                     ["Er *hat* Durst.", "Tiene sed."],
                 ],
-                "warn": "Como en castellano, el hambre y la sed se «tienen»: *Ich habe Hunger*. Pero la edad no: «tengo 30 años» se dice con *sein* (*Ich bin 30*).",
+                "warn": "La edad no se tiene, se es: «tengo treinta años» es *ich **bin** dreißig*.",
                 "q": [
                     q("Completá: *Sie (ella) ___ Zeit.*", "hat", ["hat", "habt", "hast"],
                       why="Con *sie* (ella) la *b* de *haben* se va: *sie hat*. *hast* es de *du*, y *habt*, de *ihr*."),
@@ -1444,7 +1474,9 @@ WEEKS.append({
             },
             {
                 "h": "¿Cuánto cuesta?",
-                "r": "Se pregunta *Was kostet…?* (singular) o *Was kosten…?* (plural). En los precios, la coma separa euros y centavos, y se lee **euros + centavos**.",
+                "r": "Para una cosa, *was **kostet** der Kaffee?*, ¿cuánto sale el café? Para varias, *was **kosten** die Äpfel?*",
+                "p": ["En el precio, la palabra *Euro* va en el medio, donde está la coma: 2,80 € se dice *zwei **Euro** achtzig*.",
+                 "En la caja te dicen el total con *das macht*: *das macht 7,50 Euro*, son 7,50. Y para opinar, *teuer* es caro y *billig*, barato."],
                 "ex": [
                     ["*Was kostet* der Kaffee? – Er kostet 2,80 Euro.", "¿Cuánto sale el café? – Sale 2,80 euros."],
                     ["2,80 € = *zwei Euro achtzig*", "dos euros ochenta"],
@@ -1452,7 +1484,7 @@ WEEKS.append({
                     ["Das *macht* 7,50 Euro.", "Son 7,50 euros (en la caja)."],
                     ["Das ist teuer! / Das ist billig.", "¡Es caro! / Es barato."],
                 ],
-                "warn": "*Was kostet…?* usa *was* (qué), no *wie* (cómo); también se dice *Wie viel kostet…?* Y en los precios *Euro* no lleva plural: *drei Euro*.",
+                "warn": "*Euro* no lleva plural detrás de un número: *drei Euro*. Y se pregunta con *was*, qué, aunque digamos «cuánto». También vas a oír *wie viel kostet…?*",
                 "more": ["0,99 € se dice *neunundneunzig Cent*. *Euro* se pronuncia «óiro»."],
                 "q": [
                     q("¿Cómo se lee *4,50 €*?", "vier Euro fünfzig", ["vier Euro fünfzig", "fünfzig Euro vier", "vier Euros fünfzig"],
@@ -1463,7 +1495,8 @@ WEEKS.append({
             },
             {
                 "h": "Comer y beber",
-                "r": "Para el café y el mercado, aprendé estas palabras con su artículo. *trinken* (tomar, beber) es regular: *ich trinke, du trinkst, er trinkt*.",
+                "r": "«Tomar» algo es *trinken*: *ich trinke Kaffee mit Milch*, tomo café con leche. Es un verbo de los fáciles: *ich trinke, du trinkst, er trinkt*.",
+                "p": ["Si hablás en general, la bebida o la comida va sola, como en castellano: *ich trinke Tee*, tomo té."],
                 "table": {"head": ["Castellano", "Alemán"], "rows": [
                     ["el café", "der Kaffee"],
                     ["el té", "der Tee"],
@@ -1482,8 +1515,7 @@ WEEKS.append({
                     ["Ich *trinke* Kaffee mit Milch.", "Tomo café con leche."],
                     ["Wir *trinken* Wasser.", "Tomamos agua."],
                 ],
-                "warn": "«Tomar» una bebida es *trinken*. *nehmen* es «tomar» en el sentido de elegir o pedirse algo: *Ich nehme einen Tee* (me pido un té).",
-                "tip": "Sin artículo, como en castellano, para hablar en general: *Ich trinke Tee* (tomo té).",
+                "warn": "Nuestro «tomar» es dos cosas. Beber es *trinken*. Elegir algo, pedírtelo, es *nehmen*: *ich nehme einen Tee*, me pido un té.",
                 "q": [
                     q("¿Qué artículo lleva *Käse*?", "der", ["der", "die", "das"],
                       why="*der Käse* es masculino, como «el queso». La *-e* final engaña: casi siempre es femenino, pero acá no."),
@@ -1511,15 +1543,16 @@ WEEKS.append({
             },
             {
                 "h": "En el mercado",
-                "r": "*auf dem Markt* (en la feria, el mercado) comprás por peso o por unidad. Peso y cantidad van **sin «de»**: *ein Kilo Tomaten*.",
+                "r": "Las cantidades van pegadas a la cosa, sin «de»: *ein Kilo Tomaten*, un kilo de tomates; *ein Stück Käse*, un pedazo de queso.",
+                "p": ["El que atiende te va a preguntar *Sonst noch etwas?*, ¿algo más? Si terminaste, contestás *Nein, danke. Das ist alles*, eso es todo.",
+                 "«En la feria» es *auf dem Markt*, y comprar es *kaufen*: *ich kaufe Brot*."],
                 "ex": [
                     ["*Ich hätte gern* ein Kilo Tomaten.", "Quisiera un kilo de tomates."],
                     ["Zwei Brötchen und *ein Stück* Käse, bitte.", "Dos pancitos y un pedazo de queso, por favor."],
                     ["Was kostet ein Kilo Äpfel? – 2,99 Euro.", "¿Cuánto sale el kilo de manzanas? – 2,99 euros."],
                     ["*Sonst noch etwas?* – Nein, danke. *Das ist alles.*", "¿Algo más? – No, gracias. Eso es todo."],
                 ],
-                "warn": "No traduzcas el «de»: es *ein Kilo Tomaten*, nunca «ein Kilo von Tomaten».",
-                "tip": "*kaufen* es «comprar»: *Ich kaufe Brot*.",
+                "warn": "El «de» de «un kilo de» no se traduce. *Ein Kilo von Tomaten* no se dice.",
                 "q": [
                     q("¿Cómo decís «un kilo de manzanas»?", "ein Kilo Äpfel", ["ein Kilo Äpfel", "ein Kilo von Äpfel", "einen Kilo Äpfel"],
                       why="No hay «de»: la medida va pegada a la cosa, *ein Kilo Äpfel*. Y *das Kilo* es neutro: *ein*, no *einen*."),
@@ -1689,7 +1722,10 @@ WEEKS.append({
         "blocks": [
             {
                 "h": "e → i / ie",
-                "r": "Algunos verbos cambian la vocal de la raíz, **solo con *du* y con *er/sie/es***. Las terminaciones son las de siempre; si la raíz termina en *s* o *ß*, con *du* no se suma otra s, como en *du heißt*: *du isst, du liest*.",
+                "r": "Algunos verbos cambian una vocal, y solo con *du* y con *er*, *sie*, *es*: *ich spreche*, pero *du **sprichst***, *er **spricht***.",
+                "p": ["Nos pasa lo mismo con «quiero» y «queremos»: cambia en unas personas y en otras no. Acá son siempre esas dos filas, y *ihr* se queda como estaba: *ihr sprecht*.",
+                 "La *e* pasa a *i* en *essen* (*er isst*) y *sprechen* (*er spricht*), y a *ie* en *lesen* (*er liest*). *Nehmen* cambia un poco más: *du nimmst, er nimmt*.",
+                 "Si el verbo ya termina en *s*, con *du* no se suma otra, como en *du heißt*: *du isst*, *du liest*."],
                 "table": {"head": ["Persona", "essen", "sprechen", "nehmen", "lesen"], "rows": [
                     ["ich", "esse", "spreche", "nehme", "lese"],
                     ["du", "isst", "sprichst", "nimmst", "liest"],
@@ -1704,8 +1740,7 @@ WEEKS.append({
                     ["Sie *liest* ein Buch.", "Ella lee un libro."],
                     ["*Nimmst* du einen Kaffee?", "¿Te pedís un café?"],
                 ],
-                "warn": "*nehmen* cambia más: *du nimmst, er nimmt* (doble m y sin h). Y *er isst* (come) suena igual que *er ist* (es): solo la escritura los distingue.",
-                "tip": "*ich, wir, ihr* y *sie/Sie* nunca cambian: el cambio está solo en las filas de *du* y *er/sie/es*.",
+                "warn": "*Er isst* (come) y *er ist* (es) suenan igual. Te lo dice lo que sigue: *er isst einen Apfel*.",
                 "q": [
                     q("Completá: *Er ___ Deutsch.* (sprechen)", "spricht", ["spricht", "sprecht", "sprichst"],
                       why="Con *er* la *e* pasa a *i*: *er spricht*. *sprichst* es de *du*, y *sprecht*, de *ihr*."),
@@ -1715,7 +1750,8 @@ WEEKS.append({
             },
             {
                 "h": "a → ä",
-                "r": "Otros verbos cambian *a* por *ä*, también solo con *du* y *er/sie/es*.",
+                "r": "Otros verbos le ponen los dos puntitos a la *a*, también solo con *du* y con *er*, *sie*, *es*: *ich fahre*, pero *er **fährt***; *ich schlafe*, pero *du **schläfst***.",
+                "p": ["*Schlafen* es dormir. *Fahren* es ir en algo con ruedas, auto, tren o bici, y también manejar: *ich fahre Auto*."],
                 "table": {"head": ["Persona", "fahren", "schlafen"], "rows": [
                     ["ich", "fahre", "schlafe"],
                     ["du", "fährst", "schläfst"],
@@ -1729,7 +1765,7 @@ WEEKS.append({
                     ["Du *schläfst* lange.", "Dormís hasta tarde."],
                     ["Wir *fahren* Fahrrad.", "Andamos en bici."],
                 ],
-                "warn": "*fahren* es ir **en un vehículo** (auto, tren, bici) o manejar: *Ich fahre Auto*. Y *ihr fahrt* no lleva diéresis.",
+                "warn": "*Ihr* no entra en el cambio: *ihr fahrt*, *ihr schlaft*, sin puntitos.",
                 "q": [
                     q("Completá: *Sie (ella) ___ Auto.*", "fährt", ["fährt", "fahrt", "fährst"],
                       why="Con *sie* (ella) la *a* lleva diéresis: *sie fährt*. *fahrt*, sin diéresis, es de *ihr*; *fährst*, de *du*."),
@@ -1766,7 +1802,8 @@ WEEKS.append({
             },
             {
                 "h": "Momentos del día",
-                "r": "Las partes del día también van con *am*… salvo la noche: *in der Nacht*.",
+                "r": "«A la mañana», «a la tarde» y «a la noche» van con *am*: *am Morgen*, *am Nachmittag*, *am Abend*. La única distinta es *in der Nacht*, de madrugada.",
+                "p": ["Nuestra «noche» se parte en dos. Cenar o mirar una serie es *am Abend*. *In der Nacht* es cuando la gente duerme."],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["am Morgen", "a la mañana (temprano)"],
                     ["am Vormittag", "a la mañana (antes del mediodía)"],
@@ -1777,7 +1814,7 @@ WEEKS.append({
                     ["heute", "hoy"],
                     ["morgen", "mañana (el día siguiente)"],
                 ]},
-                "warn": "*der Morgen* (con mayúscula) es «la mañana»; *morgen* (con minúscula) es «mañana», el día siguiente.",
+                "warn": "*Morgen* con minúscula es «mañana», el día que viene. *Der Morgen*, con mayúscula, es «la mañana». Nos pasa lo mismo con nuestra «mañana».",
                 "more": ["Nuestro «a la noche» casi siempre es *am Abend*: cenar, ir al cine, estudiar después del trabajo. *in der Nacht* es la noche cerrada, cuando dormís."],
                 "q": [
                     q("Cenás a las 21 h. ¿Cuándo cenás?", "am Abend", ["am Abend", "in der Nacht", "am Nacht"],
@@ -1788,14 +1825,14 @@ WEEKS.append({
             },
             {
                 "h": "¿Qué hora es?",
-                "r": "*Wie spät ist es?* o *Wie viel Uhr ist es?* (¿qué hora es?) – *Es ist acht Uhr.* Para decir **a qué hora** pasa algo: *um* + hora.",
+                "r": "Se pregunta *wie spät ist es?* y se contesta *es ist acht Uhr*, son las ocho. Para decir a qué hora pasa algo se usa *um*: ***um** acht Uhr*, a las ocho.",
+                "p": ["Hay otra pregunta que dice lo mismo, *wie viel Uhr ist es?* En trenes, cines y televisión se usan las 24 horas: *um zwanzig Uhr*, a las 20."],
                 "ex": [
                     ["Wie spät ist es? – Es ist zehn Uhr.", "¿Qué hora es? – Son las diez."],
                     ["Der Kurs ist *um* sieben Uhr.", "El curso es a las siete."],
                     ["Wann? – *Um* zwölf Uhr.", "¿Cuándo? – A las doce."],
                 ],
-                "warn": "En alemán siempre *Es ist* (singular), aunque en castellano digas «son las ocho»: *Es ist acht Uhr*, nunca «Es sind».",
-                "tip": "Para horarios oficiales (trenes, TV) se usa el reloj de 24 horas: *um zwanzig Uhr* = a las 20.",
+                "warn": "Decimos «**son** las ocho», y sale *es sind*. En alemán la hora es siempre una: *es **ist** acht Uhr*.",
                 "q": [
                     q("¿Cómo decís «a las nueve»?", "um neun Uhr", ["um neun Uhr", "am neun Uhr", "in neun Uhr"],
                       why="La hora va con *um*: *um neun Uhr*. *am* es para los días y las partes del día."),
@@ -1826,7 +1863,9 @@ WEEKS.append({
             },
             {
                 "h": "Tu día: el tiempo adelante",
-                "r": "Podés empezar la oración con **cuándo**: *Am Montag…*, *Um acht Uhr…*, *Heute…*. El verbo sigue en la **posición 2** y el sujeto pasa detrás, como en *In Berlin wohne ich*.",
+                "r": "Podés empezar por cuándo, y entonces enseguida va el verbo: *am Montag **arbeite ich***, el lunes trabajo; *um sieben Uhr **esse ich** ein Brötchen*.",
+                "p": ["Es lo mismo que *in Berlin wohne ich*. El verbo va segundo, y *am Montag* o *um sieben Uhr* cuentan como una sola cosa.",
+                 "Empezar siempre con *ich* suena a lista. Si alternás con *heute*, *am Montag* o *am Abend*, suena a alguien que cuenta."],
                 "ex": [
                     ["Ich *arbeite* am Montag.", "Trabajo el lunes."],
                     ["Am Montag *arbeite ich*.", "El lunes trabajo."],
@@ -1835,8 +1874,7 @@ WEEKS.append({
                     ["Am Abend *sprechen wir* Deutsch.", "A la noche hablamos alemán."],
                     ["Heute *arbeite ich* nicht.", "Hoy no trabajo."],
                 ],
-                "warn": "*Am Montag ich arbeite* está mal: el verbo nunca va tercero. Primero el tiempo, después el verbo, después el sujeto.",
-                "tip": "Contar tu semana es un juego de casilleros: en el 1 el tiempo, en el 2 el verbo, en el 3 quién lo hace.",
+                "warn": "«El lunes yo trabajo» sale como *am Montag ich arbeite*, y el verbo queda tercero.",
                 "q": [
                     q("¿Qué oración es correcta?", "Am Sonntag schlafe ich lange.", ["Am Sonntag schlafe ich lange.", "Am Sonntag ich schlafe lange.", "Am Sonntag schläft ich lange."],
                       why="*Am Sonntag* ocupa el primer lugar: segundo va el verbo, y después *ich*. Y con *ich* es *schlafe*."),
@@ -1844,14 +1882,15 @@ WEEKS.append({
             },
             {
                 "h": "Preguntar por la rutina: Wann…?",
-                "r": "*Wann?* es «¿cuándo?» y *Was machst du…?*, «¿qué hacés…?». Son W-Fragen: el verbo va segundo.",
+                "r": "«¿Cuándo?» es *wann?*: *wann isst du?*, ¿cuándo comés? Y «¿qué hacés?», *was machst du?*: *was machst du am Wochenende?*",
+                "p": ["Para contestar usá lo que ya sabés: *am Montag* para los días y *um eins* para la hora."],
                 "ex": [
                     ["*Wann* isst du? – Um eins.", "¿Cuándo comés? – A la una."],
                     ["*Was machst du* am Wochenende? – Am Samstag lese ich.", "¿Qué hacés el fin de semana? – El sábado leo."],
                     ["*Wann* arbeitet sie? – Am Montag und am Dienstag.", "¿Cuándo trabaja? – El lunes y el martes."],
                 ],
-                "warn": "*wann* (cuándo), *wer* (quién) y *wo* (dónde) se confunden fácil. Ojo: *wer* es «quién», aunque suene a *where*; «dónde» es *wo*.",
-                "tip": "«A la una»: *um eins* sin *Uhr*, pero *um ein Uhr* con *Uhr* (sin la s).",
+                "warn": "Tres se parecen mucho: *wann* es cuándo, *wer*, quién, y *wo*, dónde.",
+                "tip": "«A la una» es *um eins*, pero si agregás *Uhr*, el uno pierde la *s*: *um ein Uhr*.",
                 "q": [
                     q("Completá: *___ arbeitest du? – Am Montag.*", "Wann", ["Wann", "Wo", "Wer"],
                       why="La respuesta es un día: se pregunta *Wann?*, cuándo. *Wo?* pide un lugar, y *Wer?*, una persona."),

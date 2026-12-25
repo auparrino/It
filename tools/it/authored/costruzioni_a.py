@@ -209,7 +209,7 @@ tr(32, T, "Dijo que vendría a las ocho.",
    FUT)
 tr(32, T, "Pensaba que llovería.",
    _combo(["Pensavo", "Credevo"], " che ", ["sarebbe piovuto", "avrebbe piovuto"]),
-   FUT + " *Piovere* admite los dos auxiliares: *sarebbe piovuto* y *avrebbe piovuto*.")
+   "Lo pensabas antes de que lloviera: es un futuro visto desde el pasado. El castellano pone «llovería»; el italiano, la forma compuesta: *sarebbe piovuto*. También vale *avrebbe piovuto*, porque *piovere* va con los dos.")
 
 tr(38, T, "Me prometió que me llamaría al día siguiente.",
    _combo("Mi ha promesso che mi ", ["avrebbe chiamato", "avrebbe chiamata", "avrebbe telefonato"],
@@ -351,7 +351,7 @@ tr(18, ACC, "No vi a nadie.",
    ["Non ho visto nessuno"],
    ACCN + " Y la doble negación es obligatoria: *non ho visto nessuno*.")
 fx(18, ACC, "a_personale", "Aspetto a mia sorella alla stazione.", "a mia sorella", "mia sorella",
-   ACCN + " *Aspettare* es transitivo: *aspetto mia sorella*.")
+   ACCN + " *Aspettare* va directo, sin «a»: *aspetto mia sorella*.")
 
 tr(27, ACC, "Saludé a sus padres.",
    ["Ho salutato i suoi genitori", "Ho salutato i loro genitori"],

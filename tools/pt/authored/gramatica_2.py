@@ -240,7 +240,7 @@ ch(19, 1, AP, "Ele tem dois metros de altura: é um ___.", ["homem grande", "gra
 ch(19, 1, AP, "Tiradentes é um herói nacional: foi um ___.", ["grande homem", "homem grande"],
    "grande homem",
    "Delante, *grande* = gran, importante: *um grande homem*. Detrás sería «un hombre alto». Y en "
-   "portugués no se apocopa: nunca «gran».")
+   "portugués queda entero: nunca «gran».")
 ch(19, 1, AP, "Ele não tem dinheiro nenhum: é um ___.", ["homem pobre", "pobre homem", "pobre de homem"],
    "homem pobre",
    "Detrás, *pobre* = sin plata: *um homem pobre*. Delante, *um pobre homem* es «un pobre hombre», "
@@ -364,7 +364,7 @@ fx(17, None, PR, "Te vou mandar a foto amanhã.", "Te vou mandar", "Vou te manda
    "Con *vou* + infinitivo, en Brasil el pronombre va entre los dos: *vou te mandar*. «Te vou» no se "
    "oye en Brasil. *vou mandar-te* es de Portugal.", goodAlt=["Vou mandar-te"])
 ch(17, None, PR, "___ esperando na portaria.", ["Estou te", "Te estou", "Estou-te"], "Estou te",
-   "*estou te esperando*: el pronombre, entre el auxiliar y el gerundio, sin guion. «Estou-te» es de "
+   "*estou te esperando*: el pronombre va entre *estou* y *esperando*, sin guion. «Estou-te» es de "
    "Portugal.", prompt=HB)
 tr(21, None, PR, "Ya te había dicho que iba a llover.",
    _x(["Eu já ", "Já "], ["tinha te dito", "tinha te falado", "te tinha dito", "te tinha falado"],
@@ -425,8 +425,8 @@ fx(12, None, IQ, "Qué bom que você veio!", "Qué", "Que", "ortografia",
 # Ordinales y fracciones
 # ===========================================================================
 ch(7, 0, NU, "Moro no ___ andar.", ["terceiro", "três", "terço"], "terceiro",
-   "Ordinal entero: *terceiro* (y *primeiro*). «Tercer» y «primer» son apócopes del español que el "
-   "portugués no tiene.")
+   "Ordinal entero: *terceiro* (y *primeiro*). «Tercer» y «primer», cortados, son del castellano: el "
+   "portugués los dice enteros.")
 cl(7, 0, NU, "É a ___ (1.ª) vez que estou no Brasil.", "primeira",
    "El ordinal concuerda: *a primeira vez*, *o primeiro dia*.")
 tr(7, 0, NU, "La mitad de la pizza es mía.",
@@ -446,4 +446,4 @@ tr(9, None, NU, "Es la tercera calle a la derecha.",
 cl(13, 2, NU, "A ___ dos alunos é argentina.", "metade",
    "«La mitad» = *a metade*: con *e* (no «mitade»). *meio* es «medio» (*meio quilo*).")
 fx(13, 2, NU, "Moro no tercer andar, perto do metrô.", "tercer", "terceiro", "espanol",
-   "En portugués no hay apócope: *terceiro andar*, *primeiro dia*. «Tercer» es del español.")
+   "En portugués va entero: *terceiro andar*, *primeiro dia*. «Tercer», cortado, es del castellano.")

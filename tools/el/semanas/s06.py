@@ -78,7 +78,8 @@ WEEK = {
             },
             {
                 "h": "Los lugares de la ciudad: ojo con el género",
-                "r": "Para elegir entre *στον, στην, στο* necesitás el género de la palabra **griega**, que muchas veces no es el del castellano. La terminación te avisa: *-ος* es masculino, *-α* y *-η* son femeninos, *-ο* y *-ι* son neutros.",
+                "r": "Para elegir entre *στον*, *στην* y *στο* mirá el final de la palabra griega. *Σταθμός* termina en *-ος*: *στον σταθμό*. *Τράπεζα*, en *-α*: *στην τράπεζα*. *Φαρμακείο*, en *-ο*: *στο φαρμακείο*.",
+                "p": ["Muchos lugares terminan en *-είο*, y todos esos llevan *στο*: *στο ξενοδοχείο*, en el hotel; *στο γραφείο*, en la oficina."],
                 "table": {"head": ["Griego", "Género", "Con σε", "Castellano"], "rows": [
                     ["ο σταθμός", "masculino", "στον σταθμό", "la estación"],
                     ["η τράπεζα", "femenino", "στην τράπεζα", "el banco"],
@@ -97,8 +98,7 @@ WEEK = {
                     ["Είμαστε *στον* σταθμό.", "Estamos en la estación."],
                     ["Η Άννα είναι *στο* σούπερ μάρκετ.", "Anna está en el supermercado."],
                 ],
-                "warn": "«La estación» es masculino (*ο σταθμός*), «el banco» es femenino (*η τράπεζα*) y «la farmacia» es neutro (*το φαρμακείο*). No traduzcas el artículo: aprendé cada lugar con el suyo.",
-                "tip": "Los lugares en *-είο* son siempre neutros y llevan el acento ahí: *φαρμακείο, ξενοδοχείο, γραφείο*. *Το σούπερ μάρκετ* es una palabra prestada: neutro, y no cambia nunca.",
+                "warn": "En castellano son «la estación», «el banco» y «la farmacia», y en griego ninguno coincide. Aprendé cada lugar con su artículo.",
                 "q": [
                     q("¿Cómo se dice «en la farmacia»?", "στο φαρμακείο", ["στο φαρμακείο", "στην φαρμακείο", "στον φαρμακείο"],
                       why="*φαρμακείο* termina en *-ο*: es neutro, *στο*, aunque digamos «la farmacia»."),
@@ -110,7 +110,9 @@ WEEK = {
             },
             {
                 "h": "πάω: ir",
-                "r": "*πάω* (ir) es irregular: corto y con terminaciones propias. Aprendelo de memoria, que lo vas a usar todo el día. El lugar adonde vas va con *σε*: *Πάω στο λιμάνι*.",
+                "r": "«Voy» es *πάω*, y es un verbo corto, con finales propios: *πάω, πας, πάει, πάμε, πάτε, πάνε*. Adónde vas se dice con *στον*, *στην* o *στο*: *πάω **στο** λιμάνι*.",
+                "p": ["Son los mismos finales de *τρώω*: *τρως* y *πας*, *τρώμε* y *πάμε*.",
+                 "*Πάμε!* es «¡vamos!», y con voz de pregunta, *πάμε;*, invita: «¿vamos?»."],
                 "table": {"head": ["Persona", "πάω", "Ejemplo"], "rows": [
                     ["εγώ", "πάω", "Πάω στη δουλειά."],
                     ["εσύ", "πας", "Πού πας;"],
@@ -125,8 +127,7 @@ WEEK = {
                     ["*Πάμε* στην ταβέρνα;", "¿Vamos a la taberna?"],
                     ["Δεν *πάνε* στο γραφείο τώρα.", "No van a la oficina ahora."],
                 ],
-                "warn": "*πας* tiene una sola sílaba y va sin acento escrito; las otras cinco tienen dos y lo llevan: *πάω, πάει, πάμε, πάτε, πάνε*. No lo conjugues como *μένω*: «πάεις» y «πάουμε» no existen.",
-                "tip": "*Πάμε!* solo es «¡vamos!», y *Πάμε;* es la invitación: «¿vamos?». *Πού πας;* es «¿adónde vas?»: el mismo *πού* de «¿dónde?».",
+                "warn": "«¿Adónde vas?» se pregunta con la misma palabra que «¿dónde?»: ***πού** πας;* Y *πας* va sin rayita, porque tiene una sola sílaba.",
                 "more": [
                     "Vas a ver también *πηγαίνω*, que significa lo mismo y se conjuga como *μένω*. En la calle manda *πάω*.",
                     "«A casa» y «en casa» se dicen muchas veces sin nada: *Πάω σπίτι*, *Είμαι σπίτι*. Con *στο σπίτι* también está bien.",
@@ -142,7 +143,8 @@ WEEK = {
             },
             {
                 "h": "με + transporte",
-                "r": "Para decir **en qué** vas se usa *με* (con) + el artículo: *με το λεωφορείο*, palabra por palabra «con el colectivo». A pie es una expresión fija: *με τα πόδια* («con los pies»). La pregunta es *Πώς πας;* (¿cómo vas?).",
+                "r": "En qué viajás se dice con *με*, «con», y el artículo: ***με το** λεωφορείο*, «con el colectivo». A pie es *με τα πόδια*, «con los pies».",
+                "p": ["Todos los transportes de esta semana son de *το*, así que va siempre *με το*. Para preguntar, *πώς πας;*, ¿cómo vas?"],
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["με το λεωφορείο", "en colectivo"],
                     ["με το αυτοκίνητο", "en auto"],
@@ -157,8 +159,7 @@ WEEK = {
                     ["Πώς πας στο γραφείο; – *Με τα πόδια*.", "¿Cómo vas a la oficina? – A pie."],
                     ["Πάνε στο αεροδρόμιο *με το ταξί*.", "Van al aeropuerto en taxi."],
                 ],
-                "warn": "En castellano decimos «en colectivo», sin artículo. En griego no es *σε* sino *με*, y con artículo: *με το λεωφορείο*. *Στο λεωφορείο* quiere decir que estás adentro del colectivo.",
-                "tip": "Es el mismo *με* de *καφέ με γάλα*, de la semana 5: «con». Los transportes de esta semana son todos neutros: siempre *με το*.",
+                "warn": "Nuestro «en colectivo» tienta con *στο λεωφορείο*, y eso es estar adentro del colectivo.",
                 "q": [
                     q("¿Cómo se dice «en barco»?", "με το πλοίο", ["με το πλοίο", "στο πλοίο", "από το πλοίο"],
                       why="El transporte va con *με*, «con el barco»; *στο πλοίο* es estar adentro del barco."),
@@ -168,7 +169,8 @@ WEEK = {
             },
             {
                 "h": "Acá, allá, cerca, lejos",
-                "r": "Los adverbios de lugar no cambian nunca: no tienen género ni caso. *εδώ* (acá), *εκεί* (allá), *κοντά* (cerca), *μακριά* (lejos), *δεξιά* (a la derecha), *αριστερά* (a la izquierda), *ευθεία* (derecho).",
+                "r": "Estas palabras dicen dónde está algo y no cambian nunca: *εδώ*, acá; *εκεί*, allá; *κοντά*, cerca; *μακριά*, lejos.",
+                "p": ["Para dar una dirección hay tres más: *δεξιά*, a la derecha; *αριστερά*, a la izquierda; *ευθεία*, derecho. *Πάτε ευθεία και δεξιά*, vaya derecho y a la derecha."],
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["εδώ", "acá", "Το ξενοδοχείο είναι εδώ."],
                     ["εκεί", "allá, ahí", "Η παραλία είναι εκεί."],
@@ -184,8 +186,8 @@ WEEK = {
                     ["Πάτε *ευθεία* και *δεξιά*.", "Vaya derecho y a la derecha."],
                     ["Το σούπερ μάρκετ είναι *εδώ κοντά*.", "El supermercado está acá cerca."],
                 ],
-                "warn": "*δεξιά* y *αριστερά* ya quieren decir «a la derecha» y «a la izquierda» enteros: no hace falta agregarles nada. *Πάτε δεξιά*, y listo.",
-                "tip": "Seis de los siete llevan el acento en la última: *εδώ, εκεί, κοντά, μακριά, δεξιά, αριστερά*. El otro, *ευθεία*, suena «efthía»: el par *ευ* es «ef», como en *ευχαριστώ*.",
+                "warn": "El «a la» ya está adentro: *πάτε δεξιά* alcanza, sin *στην* ni nada.",
+                "tip": "*Ευθεία* se lee «efthía», con el *ευ* de *ευχαριστώ*.",
                 "q": [
                     q("¿Qué significa *αριστερά*?", "a la izquierda", ["a la izquierda", "a la derecha", "derecho"],
                       why="*αριστερά* es a la izquierda; a la derecha es *δεξιά* y derecho, *ευθεία*."),

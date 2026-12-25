@@ -118,7 +118,7 @@ ITEMS = [
         "Dopo che ebbe salutato gli ospiti, il presidente lasciò la sala. → "
         "___ gli ospiti, il presidente lasciò la sala.",
         "Salutati",
-        "Participio absoluto de un verbo transitivo: concuerda con el objeto, *salutati gli ospiti*. "
+        "El participio solo, sin *avere*, concuerda con los saludados: *salutati gli ospiti*. "
         "El gerundio compuesto *avendo salutato* también vale.",
         alt=["Avendo salutato"]),
     _ty("m3-44-09", 44, G44, P44,
@@ -141,7 +141,7 @@ ITEMS = [
     _fx("m3-44-12", 44, G44, "participio_accordo",
         "Spento la luce, si è addormentata subito.",
         "Spento", "Spenta",
-        "En el participio absoluto de un verbo transitivo, el participio concuerda con el objeto: "
+        "El participio solo, sin *avere*, concuerda con la cosa: "
         "*spenta la luce*, *spenti i computer*."),
 
     # ================= Settimana 46: suffissi e alterazione =================
@@ -295,7 +295,7 @@ ITEMS = [
          "disponibili sono {insufficienti|limitate|scarse}.",
          "Il progetto è ambizioso. {Tuttavia|Ciononostante|Ciò nonostante|Nondimeno}{,|} le risorse "
          "disponibili sono {insufficienti|limitate|scarse}."],
-        "*Tuttavia* (sin embargo) es el conector adversativo del texto escrito; un *ma* bajaría el tono.",
+        "*Tuttavia* (sin embargo) es el «pero» del texto escrito; un *ma* bajaría el tono.",
         prompt=TRF),
     _tr("m3-49-04", 49, R49,
         "En caso de que surgieran problemas, le rogamos que se comunique con nosotros.",

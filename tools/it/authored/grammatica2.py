@@ -109,8 +109,7 @@ ITEMS += [
               "Y va con essere: sono venuto ieri."),
     dict(id="g2-gd-22", type="garden", topic="garden", level="A2", w=11, prompt=_GP,
          lead=_LEAD_ERE, stem="conoscere → ___", answer="conosciuto", alt=[], trap="conoscuto",
-         note="Conoscere → conosciuto: la -i- se conserva para que la sc siga sonando [ʃ] delante de u "
-              "(lo mismo en piacere/piaciuto). «Conoscuto» sonaría [sk]."),
+         note="Conoscere → conosciuto. La *i* no se dice: está para que *sc* siga sonando «sh» delante de la *u*. Lo mismo en piacere → piaciuto: la *i* hace que la *c* suene como nuestra «ch»."),
 
     # --- auxiliar essere después de ejemplos con avere (semana 11) ---
     dict(id="g2-gd-23", type="garden", topic="garden", level="A2", w=11, prompt=_GP,
@@ -126,7 +125,7 @@ ITEMS += [
     dict(id="g2-gd-25", type="garden", topic="garden", level="A2", w=11, prompt=_GP,
          lead=[["(nací)", "sono nato"], ["(fui)", "sono andato"], ["(llegué)", "sono arrivato"]],
          stem="(comí) → ___ mangiato", answer="ho", alt=[], trap="sono",
-         note="Camino inverso: después de tres verbos con essere, el transitivo mangiare vuelve a avere: ho mangiato. "
+         note="Después de tres verbos con essere, este va con avere, porque comés algo: ho mangiato. "
               "Essere es para movimiento, cambio de estado, reflexivos y unos pocos más; el resto va con avere."),
     dict(id="g2-gd-26", type="garden", topic="garden", level="A2", w=11, prompt=_GP,
          lead=[["Marco", "è arrivato"], ["Luca", "è partito"], ["Paolo", "è uscito"]],
@@ -163,7 +162,7 @@ ITEMS += [
     dict(id="g2-gd-32", type="garden", topic="garden", level="A1", w=2, prompt=_GP,
          lead=[["banco", "banchi"], ["fuoco", "fuochi"], ["parco", "parchi"]],
          stem="amico → ___", answer="amici", alt=[], trap="amichi",
-         note="Regla general: -co → -chi para conservar el sonido [k]. Excepciones que hay que memorizar: amico/amici, nemico/nemici, greco/greci, porco/porci."),
+         note="Regla general: -co → -chi, para que siga sonando como la c de «casa». Excepciones que hay que memorizar: amico/amici, nemico/nemici, greco/greci, porco/porci."),
     dict(id="g2-gd-33", type="garden", topic="garden", level="A1", w=2, prompt=_GP,
          lead=[["albergo", "alberghi"], ["lago", "laghi"], ["fungo", "funghi"]],
          stem="psicologo → ___", answer="psicologi", alt=[], trap="psicologhi",
@@ -200,7 +199,7 @@ ITEMS += [
          lead=[["(le escribo a Marco)", "scrivo a Marco"], ["(le respondo a Marco)", "rispondo a Marco"], ["(le telefoneo a Marco)", "telefono a Marco"]],
          stem="(veo a Marco) → ___", answer="vedo Marco", alt=[], trap="vedo a Marco",
          note="En italiano no existe la «a» personal: el objeto directo va sin preposición, aunque sea una persona: vedo Marco, conosco Anna, aspetto Luca. "
-              "La «a» aparece solo con verbos que rigen objeto indirecto (scrivere a, telefonare a)."),
+              "La «a» aparece solo cuando podés decir «le» (*scrivere a, telefonare a*)."),
     dict(id="g2-gd-40", type="garden", topic="garden", level="A2", w=10, prompt=_GP,
          lead=[["(pienso en Anna)", "penso a Anna"], ["(le pregunto a Anna)", "chiedo a Anna"], ["(le hablo a Anna)", "parlo a Anna"]],
          stem="(conozco a Anna) → ___", answer="conosco Anna", alt=[], trap="conosco a Anna",
@@ -209,7 +208,7 @@ ITEMS += [
     dict(id="g2-gd-41", type="garden", topic="garden", level="A2", w=10, prompt=_GP,
          lead=[["(le escribo a Luca)", "scrivo a Luca"], ["(le pregunto a Luca)", "chiedo a Luca"], ["(le telefoneo a Luca)", "telefono a Luca"]],
          stem="(espero a Luca) → ___", answer="aspetto Luca", alt=[], trap="aspetto a Luca",
-         note="Aspettare es transitivo: aspetto Luca, aspetto l'autobus. Igual que en castellano «espero el colectivo», sin «a»."),
+         note="Aspettare va directo: aspetto Luca, aspetto l'autobus. Igual que en castellano «espero el colectivo», sin «a»."),
 
     # --- ciudades y países (semana 9) ---
     dict(id="g2-gd-42", type="garden", topic="garden", level="A1", w=9, prompt=_GP,
@@ -623,7 +622,7 @@ ITEMS += [
                   "Una acción que va a pasar más tarde: «van a ser las ocho», «va a estar en la oficina».",
                   "Una orden cortés."],
          answer="Una suposición sobre el presente: «serán las ocho», «estará en la oficina».",
-         note="Regla: el futuro también sirve para suponer o calcular en el presente (futuro epistémico), igual que en castellano: Sarà in ufficio = estará en la oficina. "
+         note="Regla: el futuro también sirve para suponer o calcular algo de ahora, igual que en castellano: Sarà in ufficio = estará en la oficina. "
               "El futuro anterior hace lo mismo con el pasado: sarà uscito = habrá salido."),
     dict(id="g2-sc-15-a", type="choice", topic="scopri-app", level="B1", w=19, set="g2-sc-15",
          prompt="Aplicá la regla.", stem="Dov'è Anna? — Non lo so, ___ a casa.", options=["sarà", "è", "era"], answer="sarà",
@@ -717,7 +716,7 @@ ITEMS += [
          note="Objeto directo, sin preposición: che."),
     dict(id="g2-sc-19-c", type="cloze", topic="scopri-app", level="B2", w=34, set="g2-sc-19",
          prompt="Aplicá la regla.", stem="La persona ___ ho telefonato non ha risposto.", answer="a cui", alt=["cui"],
-         note="Telefonare a → a cui (también «cui» solo, en el dativo)."),
+         note="Telefonare a → a cui. También se dice «cui» solo, sin la *a*."),
 
     # --- 20 si impersonale / passivante (semana 36) ---
     dict(id="g2-sc-20", type="scopri", topic="scopri", level="B2", w=36, prompt=_SP,
@@ -833,7 +832,7 @@ ITEMS += [
                   "El verbo pasa al final de la frase, como en alemán, y no se agrega nada.",
                   "Nada: solo cambia el orden, y agregar un pronombre sería un error."],
          answer="Se repite delante del verbo con un pronombre: lo, la, li, le, ne, ci o gli.",
-         note="Regla: cuando el objeto va al inicio para darle tema, se retoma con el clítico: la pizza LA mangio, le chiavi LE ho lasciatE, di soldi NE ho pochi, a Roma CI vado. "
+         note="Regla: cuando el objeto va al inicio para darle tema, se repite con un pronombre delante del verbo: la pizza LA mangio, le chiavi LE ho lasciatE, di soldi NE ho pochi, a Roma CI vado. "
               "Funciona como «la pizza la como» en castellano, pero incluye ne y ci, y el participio concuerda con lo/la/li/le."),
     dict(id="g2-sc-25-a", type="choice", topic="scopri-app", level="C1", w=48, set="g2-sc-25",
          prompt="Aplicá la regla.", stem="Il giornale ___ compro ogni mattina.", options=["lo", "ne", "ci"], answer="lo",
@@ -926,7 +925,7 @@ ITEMS += [
          note="A ella → le. A él sería gli scrivo."),
     dict(id="g2-out-pro-12", type="translate", topic="output", level="A2", w=11, capire="pronomi",
          prompt="Traducí al italiano.", stem="Las conozco bien (a ellas).", answer="Le conosco bene", alt=["Io le conosco bene"],
-         note="A ellas → le (directo femenino plural). «Las» no es «las» en italiano."),
+         note="A ellas → le (directo femenino plural). Ojo con *la*: es una sola."),
 
     # --- accordo (Capire semana 11 → output semana 12) ---
     dict(id="g2-out-acc-01", type="cloze", topic="output", level="A2", w=12, capire="accordo",
@@ -1109,7 +1108,7 @@ ITEMS += [
     dict(id="g2-ct-03", type="translate", topic="contrasto", level="A2", w=10, prompt=_TR,
          stem="Conozco a Marco: lo veo todos los días.", contrasts=["sin «a» personal", "lo delante del verbo", "tutti i giorni"],
          answer="Conosco Marco: lo vedo tutti i giorni", alt=["Conosco Marco, lo vedo tutti i giorni", "Conosco Marco: lo vedo ogni giorno", "Conosco Marco, lo vedo ogni giorno"],
-         note="Conosco Marco sin «a». Lo vedo: el clítico va delante. Todos los días = tutti i giorni u ogni giorno."),
+         note="Conosco Marco sin «a». Lo vedo: el pronombre va delante del verbo, como en castellano. Todos los días = tutti i giorni u ogni giorno."),
     dict(id="g2-ct-04", type="translate", topic="contrasto", level="A2", w=10, prompt=_TR,
          stem="¿Le escribís a María? — Sí, le escribo mañana.", contrasts=["sin duplicación del clítico", "le = a ella"],
          answer="Scrivi a Maria? — Sì, le scrivo domani", alt=["Scrivi a Maria? Sì, le scrivo domani", "Scrivi a Maria? — Sì, domani le scrivo"],
@@ -1229,7 +1228,7 @@ ITEMS += [
     dict(id="g2-ct-31", type="translate", topic="contrasto", level="B1", w=23, prompt=_TR,
          stem="Es el mejor restaurante de la ciudad.", contrasts=["superlativo relativo con di", "miglior / migliore"],
          answer="È il miglior ristorante della città", alt=["È il ristorante migliore della città", "È il migliore ristorante della città"],
-         note="El mejor de → il migliore di (della città). Delante del sustantivo se apocopa: il miglior ristorante."),
+         note="El mejor de → il migliore di (della città). Delante de la cosa pierde la última vocal: il miglior ristorante."),
     dict(id="g2-ct-32", type="translate", topic="contrasto", level="B1", w=25, prompt=_TR,
          stem="Creo que Marco está enfermo.", contrasts=["congiuntivo tras credere", "malato / stare male"],
          answer="Credo che Marco sia malato", alt=["Penso che Marco sia malato", "Credo che Marco stia male", "Penso che Marco stia male"],
@@ -1366,11 +1365,11 @@ ITEMS += [
     dict(id="g2-ct-64", type="translate", topic="contrasto", level="C1", w=48, prompt=_TR,
          stem="A Marco lo conozco bien.", contrasts=["dislocación sin «a»", "lo de retoma"],
          answer="Marco lo conosco bene", alt=["Marco, lo conosco bene"],
-         note="En la dislocación tampoco va «a»: Marco lo conosco bene. El clítico lo retoma."),
+         note="En la dislocación tampoco va «a»: Marco lo conosco bene. El *lo* de adelante del verbo lo repite, como en castellano."),
     dict(id="g2-ct-65", type="translate", topic="contrasto", level="C1", w=48, prompt=_TR,
          stem="Ese libro ya lo leí.", contrasts=["l'ho + concordancia", "già entre auxiliar y participio", "quel"],
          answer="Quel libro l'ho già letto", alt=["Quel libro lo ho già letto", "Quel libro, l'ho già letto"],
-         note="Quel libro (quello apocopado). Lo + ho → l'ho; già va entre auxiliar y participio; el participio concuerda con lo (letto)."),
+         note="Quel libro: delante de consonante, *quello* se acorta a *quel*. Lo + ho → l'ho; già va entre auxiliar y participio; el participio concuerda con lo (letto)."),
 
     # --- italiano → español: colocaciones opacas ---
     dict(id="g2-ct-66", type="translate", topic="contrasto", level="A2", w=11, dir="it-es", prompt="Traducí al castellano.",
@@ -1487,7 +1486,7 @@ ITEMS += [
     dict(id="g2-cb-17", type="combina", topic="combina", level="B2", w=33, prompt=_CB,
          stem="Andiamo al mare. Piove. (a meno che)", answer="Andiamo al mare, a meno che non piova.",
          alt=["Andiamo al mare a meno che non piova.", "A meno che non piova, andiamo al mare."],
-         note="A meno che = a menos que; lleva un «non» expletivo y congiuntivo: a meno che non piova."),
+         note="A meno che = a menos que; lleva un «non» que no niega, y congiuntivo: a meno che non piova."),
     dict(id="g2-cb-18", type="combina", topic="combina", level="B2", w=33, prompt=_CB,
          stem="Parla. Sa tutto. (come se)", answer="Parla come se sapesse tutto.",
          alt=["Lui parla come se sapesse tutto.", "Parla come se sapesse tutto lui."],
@@ -1521,7 +1520,7 @@ ITEMS += [
     dict(id="g2-cb-25", type="combina", topic="combina", level="B2", w=34, prompt=_CB,
          stem="Alcune persone arrivano tardi. Queste persone non entrano. (chi)", answer="Chi arriva tardi non entra.",
          alt=["Chi arriva in ritardo non entra.", "Non entra chi arriva tardi."],
-         note="Chi = quien, el que: relativo sin antecedente, siempre singular: chi arriva."),
+         note="*Chi* es «el que, quien», sin un nombre delante, y va siempre en singular: *chi arriva*."),
     dict(id="g2-cb-26", type="combina", topic="combina", level="B2", w=36, prompt=_CB,
          stem="Ha finito il lavoro. È uscito. (dopo che)", answer="Dopo che aveva finito il lavoro, è uscito.",
          alt=["Dopo che ha finito il lavoro, è uscito.", "È uscito dopo che aveva finito il lavoro.", "Dopo che aveva finito il lavoro è uscito."],
@@ -1589,7 +1588,7 @@ ITEMS += [
     dict(id="g2-cb-42", type="combina", topic="combina", level="C1", w=49, prompt=_CB,
          stem="Il film è lungo. Vale la pena vederlo. (tuttavia)", answer="Il film è lungo; tuttavia vale la pena vederlo.",
          alt=["Il film è lungo, tuttavia vale la pena vederlo.", "Il film è lungo. Tuttavia vale la pena vederlo."],
-         note="Tuttavia = sin embargo: adversativo de registro escrito, tras punto y coma o punto."),
+         note="Tuttavia = sin embargo, para escribir: tras punto y coma o punto."),
     dict(id="g2-cb-43", type="combina", topic="combina", level="C1", w=50, prompt=_CB,
          stem="Parla inglese. Parla francese. (sia ... sia)", answer="Parla sia inglese sia francese.",
          alt=["Parla sia l'inglese sia il francese.", "Parla sia inglese che francese.", "Parla sia l'inglese che il francese.", "Lui parla sia inglese sia francese."],
@@ -1656,7 +1655,7 @@ ITEMS += [
     dict(id="g2-va-13", type="fixerr", topic="valico", level="A1", w=2, prompt=_VA, cat="doppie",
          stem="Il gato dorme sul divano.", bad="gato", good="gatto",
          answer="Il gatto dorme sul divano.",
-         note="Gatto con doble t. Las dobles son fonemas: hay que escribirlas y pronunciarlas."),
+         note="*Gatto* va con doble t. Las dobles se escriben y también se pronuncian, más largas."),
     dict(id="g2-va-14", type="fixerr", topic="valico", level="A1", w=2, prompt=_VA, cat="doppie",
          stem="Mama, dove sei?", bad="Mama", good="Mamma",
          answer="Mamma, dove sei?",
@@ -1776,7 +1775,7 @@ ITEMS += [
     dict(id="g2-va-43", type="fixerr", topic="valico", level="A1", w=4, prompt=_VA, cat="plurale",
          stem="Le ragazze sono simpaticas.", bad="simpaticas", good="simpatiche",
          answer="Le ragazze sono simpatiche.",
-         note="-ca → -che para conservar el sonido [k]: simpatica → simpatiche, amica → amiche."),
+         note="-ca → -che, para que siga sonando como la c de «casa»: simpatica → simpatiche, amica → amiche."),
     dict(id="g2-va-44", type="fixerr", topic="valico", level="A1", w=3, prompt=_VA, cat="articolo",
          stem="Il studente è in classe.", bad="Il", good="Lo",
          answer="Lo studente è in classe.",
@@ -1885,19 +1884,19 @@ ITEMS += [
     dict(id="g2-va-70", type="fixerr", topic="valico", level="A1", w=9, prompt=_VA, cat="doppie",
          stem="Ho una machina nuova.", bad="machina", good="macchina",
          answer="Ho una macchina nuova.",
-         note="Macchina con doble c. «Machina» además se leería [makina] igual, pero está mal escrito."),
+         note="Macchina con doble c. Con una sola c está mal escrito."),
     dict(id="g2-va-71", type="fixerr", topic="valico", level="A1", w=2, prompt=_VA, cat="accento",
          stem="Vado in citta.", bad="citta", good="città",
          answer="Vado in città.",
-         note="Città lleva acento grave: è tronca. Igual università, caffè, perché (agudo)."),
+         note="*Città* lleva acento porque la fuerza cae en la última vocal. Igual *università*, *caffè* y *perché*."),
     dict(id="g2-va-72", type="fixerr", topic="valico", level="A1", w=8, prompt=_VA, cat="ortografia",
          stem="Qual'è il tuo nome?", bad="Qual'è", good="Qual è",
          answer="Qual è il tuo nome?",
-         note="Qual è va sin apóstrofo: qual es apócope, no elisión."),
+         note="Qual è va sin apóstrofo, porque *qual* existe sola: *qual buon vento!* No se le cayó nada por la *è*."),
     dict(id="g2-va-73", type="fixerr", topic="valico", level="A1", w=4, prompt=_VA, cat="parola_spagnola",
          stem="Ho comprato una casa nueva.", bad="nueva", good="nuova",
          answer="Ho comprato una casa nuova.",
-         note="Nuevo = nuovo: el diptongo cambia de ue a uo (nuovo, buono, fuoco)."),
+         note="Nuevo = *nuovo*: nuestro «ue» en italiano suele ser *uo* (*nuovo*, *buono*, *fuoco*)."),
     dict(id="g2-va-74", type="fixerr", topic="valico", level="A2", w=17, prompt=_VA, cat="parola_spagnola",
          stem="Vivo con mi madre.", bad="mi madre", good="mia madre",
          answer="Vivo con mia madre.",

@@ -21,6 +21,14 @@ ok(/id="elsig">Seguir/.test(EL) && /S\.stop = x\.pick === x\.bien \? null/.test(
   ok(z[1].test(fs.readFileSync(path.join(__dirname, "..", "..", "docs", "js", z[0] + ".js"), "utf8")), z[0] + ".js: la corrección no ofrece «Explicame este error»");
 });
 
+// «encontrá el error»: sending the error back untouched is never right (from 4.x to 5.1 Portuguese took «Passa-me» for «Me passa»)
+ok(/var right = sinTocar \? false :/.test(APP), "encontrá el error: mandar el error sin tocar no puede estar bien");
+// and what is given as right does not keep the error, nor leaves another one (Greek el29-017: «από τους Αθηναίοι»)
+var GR = /(?<![\p{L}])(τους|στους|τον|στον)\s+[\p{L}]+(οι|ος)(?![\p{L}])/u;
+pack.data("el", "course.json").items.forEach(function (i) {
+  [i.answer].concat(i.accept || []).forEach(function (s) { ok(!GR.test(String(s)), "el " + i.id + ": artículo en acusativo y nombre en nominativo: " + s); });
+});
+
 pack.ALL.forEach(function (l) {
   if (solo && pack.ALL.indexOf(solo) >= 0 && l !== solo) return;
   var x = pack(l), co = pack.data(l, "course.json"), D = x.Drills;

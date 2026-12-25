@@ -10,7 +10,7 @@ ITEMS = [
     dict(id="a2-ort-01", type="choice", topic="ortografia", level="A1",
          prompt="¿Cuál se pronuncia con sonido duro, de «queso»?",
          stem="___", options=["chi", "ci", "ce"], answer="chi",
-         note="La h endurece: chi = [ki]. Sin h, c ante i/e suena [tʃ]."),
+         note="La h endurece: *chi* suena «qui». Sin h, *ci* suena como nuestra «chi»."),
     dict(id="a2-ort-02", type="choice", topic="ortografia", level="A1",
          prompt="¿Cómo se escribe el plural de «amico»?",
          stem="amico → ___", options=["amici", "amichi", "amicos"], answer="amici",
@@ -19,18 +19,18 @@ ITEMS = [
     dict(id="a2-ort-03", type="choice", topic="ortografia", level="A1",
          prompt="Elegí la palabra que significa «abuelo».",
          stem="___", options=["nonno", "nono", "nonna"], answer="nonno",
-         note="La consonante doble es fonema pleno: «nono» = noveno. "
-              "Pronunciala larga o cambiás de palabra."),
+         note="La doble *n* cambia la palabra: *nonno* es «abuelo» y *nono*, «noveno». "
+              "Sostenela un poco, o decís otra cosa."),
     dict(id="a2-ort-04", type="choice", topic="ortografia", level="A1",
          prompt="¿Dónde lleva acento gráfico?",
          stem="___", options=["città", "cittá", "cìtta"], answer="città",
-         note="El italiano usa acento grave en la mayoría de las oxítonas; "
-              "agudo en la é cerrada: perché, né, sé, affinché, ventitré."),
+         note="El acento se escribe cuando la fuerza cae en la última vocal, y casi siempre va para el otro "
+              "lado que el nuestro: *città*, *caffè*, *più*. En *perché* y *ventitré* va como en castellano."),
     dict(id="a2-ort-05", type="choice", topic="interrogativi", level="A1",
          prompt="¿Cuál es la forma correcta?",
          stem="___ è il tuo indirizzo?", options=["Qual", "Qual'", "Quale'"],
          answer="Qual",
-         note="«Qual è» se escribe sin apóstrofo: es apócope, no elisión."),
+         note="«Qual è» va sin apóstrofo, porque *qual* existe sola: *qual buon vento!* El apóstrofo marca una vocal que se cayó por la que sigue, como en *l'amico*."),
     dict(id="a2-ort-06", type="choice", topic="ortografia", level="A1",
          prompt="¿Cómo suena «gli» en «figli»?",
          stem="figli", options=["la «ll» tradicional (no la rioplatense)",

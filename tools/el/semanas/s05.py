@@ -191,7 +191,9 @@ WEEK = {
             },
             {
                 "h": "Los números del 0 al 10",
-                "r": "Son estos, y varios te suenan: *δύο* (dúo), *τρία* (trío), *πέντε* (pentágono), *έξι* (hexágono), *οκτώ* (octógono), *δέκα* (década). Así, tal cual, sirven para contar, para los teléfonos y para los precios.",
+                "r": "Varios números ya los conocés por palabras nuestras: *τρία*, de trío; *πέντε*, de pentágono; *έξι*, de hexágono; *οκτώ*, de octógono; *δέκα*, de década.",
+                "p": ["Así, tal como están en la tabla, sirven para contar, para un teléfono y para los precios.",
+                 "Tres tienen una forma más de todos los días: *εφτά*, *οχτώ* y *εννιά*. Las dos valen."],
                 "table": {"head": ["Número", "Griego", "Fijate"], "rows": [
                     ["0", "μηδέν", "con η"],
                     ["1", "ένα", "con una cosa masculina o femenina: ένας, μία"],
@@ -211,8 +213,7 @@ WEEK = {
                     ["Δύο και τρία κάνουν *πέντε*.", "Dos y tres son cinco."],
                     ["*έξι, επτά, οκτώ, εννέα, δέκα*", "seis, siete, ocho, nueve, diez"],
                 ],
-                "warn": "*επτά* se parece más a «séptimo» que a «siete». No leas *δέκα* con d dura: es la *δ* suave de «nada».",
-                "tip": "*εφτά, οχτώ* y *εννιά* son las formas de todos los días; *επτά, οκτώ* y *εννέα*, las más cuidadas. Podés usar cualquiera.",
+                "warn": "*Επτά* es siete, y a veces se escucha como un seis, que es *έξι*. Pensá en «heptágono».",
                 "more": ["Delante de una palabra masculina o femenina, el 3 y el 4 tienen otra forma (*τρεις, τέσσερις*): la vas a necesitar cuando aprendas el plural. Con *ευρώ*, que es neutro, van *τρία* y *τέσσερα*."],
                 "q": [
                     q("¿Qué número es *επτά*?", "7", ["7", "6", "8"],
@@ -225,15 +226,16 @@ WEEK = {
             },
             {
                 "h": "Pedir: Έναν καφέ, παρακαλώ",
-                "r": "El mozo (*ο σερβιτόρος*) pregunta *Τι θέλετε;* o simplemente *Παρακαλώ;* Vos contestás con lo que querés **en acusativo** y *παρακαλώ*; podés decir *Θέλω…* delante o no. Cuando te lo trae, dice *Ορίστε!* («aquí tiene»).",
+                "r": "El mozo pregunta *τι θέλετε;*, ¿qué desea? Vos decís lo que querés y *παρακαλώ*: ***έναν καφέ**, παρακαλώ*. El *θέλω* podés ponerlo o no.",
+                "p": ["Aunque no lo digas, el café es lo que querés, y por eso va la forma que cambia: *έναν καφέ*, y no *ένας καφές*.",
+                 "Cuando te lo trae dice *ορίστε!*, «acá tiene»."],
                 "ex": [
                     ["– Τι θέλετε; – *Έναν καφέ* με γάλα, παρακαλώ.", "– ¿Qué desea? – Un café con leche, por favor."],
                     ["Θέλω *μία σαλάτα* και *ένα νερό*.", "Quiero una ensalada y un agua."],
                     ["– *Ορίστε!* – Ευχαριστώ πολύ.", "– ¡Aquí tiene! – Muchas gracias."],
                     ["*Έναν χυμό* και *μία μπίρα*, παρακαλώ.", "Un jugo y una cerveza, por favor."],
                 ],
-                "warn": "*Ορίστε* no es «oiga»: es lo que dice quien te **da** algo. Para llamar al mozo se dice *Συγγνώμη!* o *Παρακαλώ!*",
-                "tip": "*ένα νερό* es, en la práctica, «una botella de agua»; con *νερό, παρακαλώ* también te entienden.",
+                "warn": "*Ορίστε* lo dice el que te da algo. Para llamar al mozo, *συγγνώμη!*",
                 "more": [
                     "*Ορίστε;* con entonación de pregunta es «¿cómo?, ¿perdón?», cuando no entendiste; y es también lo que se dice al atender el teléfono.",
                     "El café griego se pide por el azúcar: *σκέτος* (solo, sin azúcar), *μέτριος* (con un poco) o *γλυκός* (dulce). En acusativo: *έναν καφέ μέτριο*.",

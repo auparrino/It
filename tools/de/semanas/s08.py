@@ -53,7 +53,8 @@ WEEK = {
             },
             {
                 "h": "Separables con cambio vocálico",
-                "r": "La parte que se conjuga se comporta como el verbo simple: si *sehen* cambia (*er sieht*), *fernsehen* también: *er sieht fern*. Lo mismo con *anfangen* (*fängt an*) y *einladen* (*lädt ein*).",
+                "r": "Si el verbo de adentro cambia la vocal, la sigue cambiando cuando se separa. *Sehen* da *er sieht*, así que *fernsehen* (mirar tele) da *er **sieht fern***.",
+                "p": ["Igual con los que cambian la *a*: *anfangen* (empezar), *der Film **fängt** um acht **an***; *einladen* (invitar), *sie **lädt** uns **ein***."],
                 "table": {"head": ["Persona", "fernsehen", "anfangen", "einladen"], "rows": [
                     ["ich", "sehe fern", "fange an", "lade ein"],
                     ["du", "siehst fern", "fängst an", "lädst ein"],
@@ -67,7 +68,7 @@ WEEK = {
                     ["Der Film *fängt* um acht Uhr *an*.", "La película empieza a las ocho."],
                     ["Sie *lädt* uns zum Essen *ein*.", "Nos invita a comer."],
                 ],
-                "warn": "*ihr ladet ein* lleva una e de apoyo (raíz en *-d*), como *ihr arbeitet*. Y *er lädt* lleva diéresis, como *er fährt*.",
+                "warn": "Es solo con *du* y con *er*. Con *ihr* no cambia, *ihr fangt an*, y *einladen* mete la *e* de *arbeitet*: *ihr ladet ein*.",
                 "q": [
                     q("Completá: *Der Kurs ___ um neun Uhr an.*", "fängt", ["fängt", "fangt", "fängst"],
                       why="Es *anfangen*, y con *er* la *a* lleva diéresis: *fängt … an*. *fängst* es de *du*."),
@@ -96,7 +97,9 @@ WEEK = {
             },
             {
                 "h": "Viertel: el cuarto",
-                "r": "En la calle la hora se dice con el reloj de 12 horas y con *nach* (y… / pasadas) y *vor* (menos). *Viertel* es el cuarto de hora. *halb* ya lo conocés: media hora **antes** de la hora que nombrás.",
+                "r": "*Viertel* es el cuarto de hora. «Y cuarto» es *Viertel **nach***, y «menos cuarto», *Viertel **vor***: *Viertel nach drei*, las tres y cuarto; *Viertel vor sieben*, las siete menos cuarto.",
+                "p": ["*Nach* es «después de» y *vor*, «antes de». Pensalo así y no hay que memorizar nada: *Viertel vor zehn*, un cuarto antes de las diez, 9:45.",
+                 "Con *halb* no hay *nach* ni *vor*, y nombra la hora que viene: *halb acht* son las siete y media."],
                 "table": {"head": ["Hora", "En la calle", "Oficial"], "rows": [
                     ["8:15", "Viertel nach acht", "acht Uhr fünfzehn"],
                     ["8:30", "halb neun", "acht Uhr dreißig"],
@@ -108,7 +111,7 @@ WEEK = {
                     ["Der Bus kommt um *Viertel vor* sieben.", "El colectivo viene a las siete menos cuarto."],
                     ["Wir treffen uns um *halb* acht.", "Nos encontramos a las siete y media."],
                 ],
-                "warn": "*Viertel vor neun* es 8:45 (nueve menos cuarto), no 9:45. La hora que se nombra es la **siguiente**, como en «nueve menos cuarto».",
+                "warn": "En castellano la hora va adelante, «las tres y cuarto». En alemán va al final, y primero escuchás los minutos.",
                 "more": ["En el este y el sur de Alemania y en Austria vas a escuchar *viertel neun* (= 8:15) y *dreiviertel neun* (= 8:45). Si no estás seguro, preguntá: *Also um acht Uhr fünfzehn?*"],
                 "q": [
                     q("*Viertel vor zehn* es…", "9:45", ["9:45", "10:15", "10:45"],
@@ -146,7 +149,9 @@ WEEK = {
             },
             {
                 "h": "Arreglar una cita",
-                "r": "*der Termin* es una cita formal o de agenda (médico, oficina, reunión). Para proponer: *Hast du am Freitag Zeit?* Para fijar la hora: *Um wie viel Uhr?* – *Um Viertel nach sieben.* Para un intervalo: *von … bis …*.",
+                "r": "Para proponer un encuentro, *hast du am Freitag Zeit?*, ¿tenés tiempo el viernes? Si te viene bien, *das **passt***. Para la hora, *um wie viel Uhr?*, ¿a qué hora?",
+                "p": ["«De nueve a cinco» es ***von** neun **bis** fünf*.",
+                 "*Der Termin* es una cita con el médico, el banco o la oficina, lo que llamamos «turno»: *ich habe am Montag einen Termin*. Con amigos se dice *wir treffen uns um acht*, nos encontramos a las ocho."],
                 "ex": [
                     ["*Hast du* am Freitag *Zeit*?", "¿Tenés tiempo el viernes?"],
                     ["Ich habe am Montag einen *Termin* beim Arzt.", "El lunes tengo turno con el médico."],
@@ -154,8 +159,8 @@ WEEK = {
                     ["Ich arbeite *von* neun *bis* fünf.", "Trabajo de nueve a cinco."],
                     ["Geht es am Dienstag? – Ja, das *passt*.", "¿Puede ser el martes? – Sí, me viene bien."],
                 ],
-                "warn": "*Termin* no es «término»: es «turno» o «cita». Y para un encuentro con amigos se dice más *Wir treffen uns…* (nos encontramos) o *Wir sind verabredet*.",
-                "tip": "En Alemania la puntualidad se toma en serio: *pünktlich* es llegar a la hora, no quince minutos después.",
+                "warn": "*Der Termin* no es el «término»: es un turno, y también una cita de trabajo.",
+                "tip": "Llegar a horario es *pünktlich*, y va en serio: si es a las ocho, es a las ocho.",
                 "q": [
                     q("«¿Tenés tiempo el viernes?»", "Hast du am Freitag Zeit?", ["Hast du am Freitag Zeit?", "Bist du am Freitag Zeit?", "Hast du im Freitag Zeit?"],
                       why="«Tener tiempo» es con *haben*, y los días van con *am*: *Hast du am Freitag Zeit?*"),
@@ -165,7 +170,9 @@ WEEK = {
             },
             {
                 "h": "Invitar, aceptar y rechazar",
-                "r": "Para invitar: *Kommst du mit?* o *Ich lade dich ein*. Para aceptar: *Ja, gern!*, *Gute Idee!*, *Das passt.* Para rechazar con amabilidad: *Leider kann ich nicht* y una razón.",
+                "r": "Para invitar, *kommst du mit?*, ¿venís?, o *ich lade dich ein*, te invito. Para aceptar, *ja, gern!* o *gute Idee!*",
+                "p": ["Para decir que no sin quedar mal hacen falta dos cosas, la palabra *leider* y un motivo: ***leider** kann ich nicht, ich muss arbeiten*, lamentablemente no puedo, tengo que trabajar.",
+                 "«Te» es *dich* y «me» es *mich*, y van detrás del verbo: *ich hole **dich** ab*, te paso a buscar; *ruf **mich** an*, llamame."],
                 "ex": [
                     ["Wir gehen ins Kino. *Kommst du mit?*", "Vamos al cine. ¿Venís?"],
                     ["*Ja, gern!* Wann fängt der Film an?", "¡Sí, dale! ¿A qué hora empieza la peli?"],
@@ -173,8 +180,7 @@ WEEK = {
                     ["Am Samstag mache ich eine Party. *Ich lade dich ein.*", "El sábado hago una fiesta. Te invito."],
                     ["Ich hole dich um halb acht ab.", "Te paso a buscar a las siete y media."],
                 ],
-                "warn": "*leider* (lamentablemente) es la palabra mágica para decir que no sin sonar seco. *Nein* a secas suena muy brusco.",
-                "tip": "Aprendé *dich* y *mich* como fórmula: son «te» y «me» como objeto (*Ich hole dich ab* = te paso a buscar; *Ruf mich an* = llamame), los pronombres en acusativo de la semana 4. Van después del verbo, no antes como en castellano.",
+                "warn": "Un *nein* solo suena mucho más seco que nuestro «no».",
                 "more": ["*Ich lade dich ein* también quiere decir «yo invito» (pago yo) en un bar.", "*ins Kino* = al cine: por ahora, frase hecha."],
                 "q": [
                     q("¿Cómo rechazás con amabilidad?", "Leider kann ich nicht.", ["Leider kann ich nicht.", "Nein.", "Ich will nicht."],

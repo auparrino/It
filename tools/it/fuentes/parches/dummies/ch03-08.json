@@ -222,7 +222,7 @@
    "answer": "medici",
    "alt": [],
    "drop": false,
-   "note": "*medico* es esdrújula: pierde el sonido duro y hace *medici* (como *amico → amici*); las graves suelen conservarlo (*fuoco → fuochi*)."
+   "note": "Mirá dónde va la fuerza. En *mèdico* cae lejos del final, y la c cambia de sonido: *medici*, como en *amico → amici*. En *fuoco* cae justo antes de la última sílaba, y la c se queda como está: *fuochi*."
   },
   "d03-019": {
    "consigna": "Escribí el plural del sustantivo.",
@@ -231,7 +231,7 @@
    "answer": "baci",
    "alt": [],
    "drop": false,
-   "note": "En -cio con i átona la i desaparece en plural: *bacio → baci* (no «bacii»)."
+   "note": "La i de *bacio* no se pronuncia fuerte, así que en plural queda una sola: *baci*, no «bacii»."
   },
   "d03-020": {
    "consigna": "Escribí el plural del sustantivo.",
@@ -240,7 +240,7 @@
    "answer": "vecchi",
    "alt": [],
    "drop": false,
-   "note": "En -io con i átona queda una sola i: *vecchio → vecchi*; se escriben dos solo si la i es tónica (*zio → zii*)."
+   "note": "Queda una sola i: *vecchio → vecchi*. Se escriben dos solo cuando la fuerza cae en esa i, como en *zìo → zii*."
   },
   "d03-021": {
    "consigna": "Escribí el plural. Ojo: algunos sustantivos no cambian y otros tienen plural masculino y femenino.",
@@ -1089,7 +1089,7 @@
    "answer": "grandi",
    "alt": [],
    "drop": false,
-   "note": "Los adjetivos en -e tienen una sola forma para M y F: plural en -i."
+   "note": "Los adjetivos en -e son iguales para masculino y femenino, y hacen el plural en -i."
   },
   "d05-005": {
    "consigna": "Concordá el adjetivo entre paréntesis con el sustantivo (género y número).",
@@ -1334,7 +1334,7 @@
    "answer": "film preferito",
    "alt": [],
    "drop": false,
-   "note": "*preferito* es un participio usado como adjetivo: va detrás del sustantivo, como en castellano."
+   "note": "*preferito* va detrás del sustantivo, como en castellano «película preferida»."
   },
   "d06-001": {
    "consigna": "Conjugá el verbo entre paréntesis en presente.",
@@ -1712,7 +1712,7 @@
    "answer": "dorme",
    "alt": [],
    "drop": false,
-   "note": "*dormire* no lleva -isc- y no diptonga como en castellano: *dorme* (no «duerme»)."
+   "note": "*dormire* no lleva -isc-, y la o no se vuelve «ue» como en castellano: *dorme*, no «duerme»."
   },
   "d06-043": {
    "consigna": "Conjugá el verbo entre paréntesis en presente (algunos -ire llevan -isc-).",
@@ -1766,7 +1766,7 @@
    "answer": "preferisco",
    "alt": [],
    "drop": false,
-   "note": "*preferire* lleva -isc-: *preferisco* (no «prefiero» con diptongo)."
+   "note": "*preferire* lleva -isc-: *preferisco*. La e no se vuelve «ie» como en «prefiero»."
   },
   "d06-049": {
    "consigna": "Conjugá el verbo entre paréntesis en presente (algunos -ire llevan -isc-).",
@@ -1954,7 +1954,7 @@
     "Cerchi Beatrice e Beatrice cerca Davide."
    ],
    "drop": false,
-   "note": "cercare lleva objeto directo sin a: cerco Beatrice."
+   "note": "*cercare* va sin *a*, aunque sea una persona: *cerco Beatrice*."
   },
   "d06-065": {
    "consigna": "Traducí al italiano usando e, ma, o, perché.",
@@ -2029,7 +2029,7 @@
     "Scii o fai sport?"
    ],
    "drop": false,
-   "note": "*sciare* conserva las dos i en *tu scii* porque la i es tónica; «hacer un deporte» = *fare uno sport* (con *uno* ante s + consonante)."
+   "note": "*sciare* conserva las dos i en *tu scii* porque la fuerza cae en la primera; «hacer un deporte» = *fare uno sport* (con *uno* ante s + consonante)."
   },
   "d06-071": {
    "consigna": "Traducí al italiano.",
@@ -2901,7 +2901,7 @@
    "note": "Femenino singular como objeto directo: *la*, como en castellano."
   },
   "d08-021": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "a ellos → ___",
    "answer": "gli",
@@ -2912,7 +2912,7 @@
    "note": "En el italiano de hoy gli también vale para 'a ellos'; loro es más formal y va después del verbo."
   },
   "d08-022": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "para mí → ___",
    "answer": "mi",
@@ -2921,7 +2921,7 @@
    "note": "Indirecto de *io*: *mi*, igual que en castellano."
   },
   "d08-023": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "a ella → ___",
    "answer": "le",
@@ -2930,7 +2930,7 @@
    "note": "Indirecto femenino: *le* («a ella»). Ojo: *le* no sirve para «a él», que es *gli*."
   },
   "d08-024": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "a nosotros → ___",
    "answer": "ci",
@@ -2939,7 +2939,7 @@
    "note": "El indirecto de *noi* es *ci*: la misma forma que el directo, como nuestro «nos»."
   },
   "d08-025": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "para ellos → ___",
    "answer": "gli",
@@ -2950,7 +2950,7 @@
    "note": "En el italiano de hoy gli también vale para 'para ellos'; loro es más formal."
   },
   "d08-026": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "a ustedes → ___",
    "answer": "vi",
@@ -2959,7 +2959,7 @@
    "note": "Indirecto de *voi*: *vi* («les» a ustedes)."
   },
   "d08-027": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "para vos y para mí → ___",
    "answer": "ci",
@@ -2968,7 +2968,7 @@
    "note": "«Para vos y para mí» suma *noi*, y su indirecto es *ci* («nos»)."
   },
   "d08-028": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "a él → ___",
    "answer": "gli",
@@ -2977,7 +2977,7 @@
    "note": "«A él» es *gli*, no *le*: el italiano distingue el género en el indirecto singular."
   },
   "d08-029": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "a vos → ___",
    "answer": "ti",
@@ -2986,7 +2986,7 @@
    "note": "El indirecto de *tu* es *ti*, igual que en castellano."
   },
   "d08-030": {
-   "consigna": "Escribí en italiano el pronombre de objeto indirecto (una sola palabra).",
+   "consigna": "Escribí en italiano el pronombre: el «me, te, le, les» de «me da», «le dice» (una sola palabra).",
    "type": "cloze",
    "stem": "para él y para ella → ___",
    "answer": "gli",

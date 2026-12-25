@@ -416,7 +416,7 @@ ch(43, T_INF, "«Mi dà fastidio il suo continuo lamentarsi.»",
     "Le molesta que me queje todo el tiempo."],
    "Me molestan sus quejas constantes.",
    INF + " *Il suo lamentarsi* = sus quejas (de él o de ella).", prompt=QQ)
-cz(45, T_INF, "Completá con el infinitivo sustantivado (con su artículo).",
+cz(45, T_INF, "Completá con el infinitivo usado como nombre (con su artículo).",
    "___ (fumare) fa male alla salute, e anche il bere.", "Il fumare",
    INF + " *Fumare fa male*, sin artículo, también vale.", alt=["Fumare", "il fumare"])
 cz(47, T_INF, "Completá con el infinitivo (forma corta).",

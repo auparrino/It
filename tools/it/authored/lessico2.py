@@ -46,7 +46,7 @@ ITEMS = [
     dict(id="l2-c-08", type="choice", topic="collocazioni", level="A1", w=5,
          prompt=CE, stem="Per il viaggio ___ un passaporto.",
          options=["ho bisogno di", "bisogno", "necessito"], answer="ho bisogno di",
-         note="Necesitar → avere bisogno di. «Bisogno» es sustantivo, no verbo; «necessitare» existe pero es formal y rige «di»."),
+         note="Necesitar → avere bisogno di. «Bisogno» es sustantivo, no verbo; «necessitare» existe pero es formal, y va con «di»."),
     dict(id="l2-c-09", type="cloze", topic="collocazioni", level="A1", w=5,
          prompt=CV, stem="Stasera noi ___ voglia di mangiare una pizza.", answer="abbiamo",
          note="Tener ganas de → avere voglia di + infinitivo. «Voglia» va en singular: ho voglia, no ✗ho voglie."),

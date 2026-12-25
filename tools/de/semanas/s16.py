@@ -344,7 +344,7 @@ WEEK = {
         fx(1, "Im Sommer ist es am wärmste.", "wärmste", "wärmsten", "terminación", "Con *am* el superlativo termina siempre en *-sten*: *am wärmsten*. *der wärmste* va con un sustantivo, dicho o sobreentendido: *der wärmste Monat*."),
         # dictado
         di(0, "Im Winter ist es kälter als im Herbst.", note="*kälter* (con *ä*) y *als*. Con las estaciones va *im*: *im Winter, im Herbst*."),
-        di(1, "Der Juli ist der wärmste Monat.", note="Delante del sustantivo el superlativo se declina como cualquier adjetivo: *der wärmste Monat* (*-e* después de *der*). Sin sustantivo sería *am wärmsten*."),
+        di(1, "Der Juli ist der wärmste Monat.", note="Delante del sustantivo el superlativo lleva terminación, como cualquier adjetivo: *der wärmste Monat* (*-e* después de *der*). Sin sustantivo sería *am wärmsten*."),
         # repaso intercalado
         cz(2, "Escribí el adjetivo.", "Im Winter trage ich den ___ Mantel. (dick)", "dicken", note="Repaso (semana 15): acusativo masculino con *den*: el adjetivo va en *-en*, *den dicken Mantel*."),
         tr(2, "En invierno vamos a la montaña.", "Im Winter fahren wir in die Berge.", ["Wir fahren im Winter in die Berge.", "Im Winter gehen wir in die Berge.", "Wir gehen im Winter in die Berge.", "Im Winter fahren wir ins Gebirge.", "Wir fahren im Winter ins Gebirge."], "Repaso (semana 14): adónde → acusativo: *in die Berge*. En alemán, «a la montaña» se dice casi siempre en plural."),

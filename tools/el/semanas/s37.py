@@ -270,11 +270,11 @@ WEEK = {
     ],
     "items": [
         # parte 0 — el objeto adelante con su pronombre (1-16)
-        ch(0, "Elegí el pronombre.", "Τη Μαρία ___ ξέρω από το σχολείο.", "την", ["την", "τον", "της"], "*Τη Μαρία* es objeto directo y va adelante: se repite con *την*, como «A María la conozco». *της* sería el indirecto («le»)."),
+        ch(0, "Elegí el pronombre.", "Τη Μαρία ___ ξέρω από το σχολείο.", "την", ["την", "τον", "της"], "Como en «A María **la** conozco»: el nombre va adelante y se repite con *την*, «la». *της* sería «le»."),
         ch(0, "Elegí el pronombre.", "Το βιβλίο ___ διάβασα σε δύο μέρες.", "το", ["το", "τον", "την"], "*το βιβλίο* es neutro: el pronombre que lo repite es *το*. En castellano «el libro lo leí» lleva «lo» masculino; en griego manda el género griego."),
         ch(0, "Elegí el pronombre.", "Τους φίλους μου ___ βλέπω κάθε Σάββατο.", "τους", ["τους", "τις", "τα"], "*τους φίλους* es masculino plural: *τους*. *τις* es para femeninos (*τις φίλες*) y *τα*, para neutros."),
-        ch(0, "Elegí la traducción.", "A Eleni la conozco bien.", "Την Ελένη την ξέρω καλά.", ["Την Ελένη την ξέρω καλά.", "Στην Ελένη την ξέρω καλά.", "Την Ελένη της ξέρω καλά."], "Objeto directo: sin la «a» del castellano (*σε*) y con el pronombre *την*. *της* es el pronombre del indirecto («le»)."),
-        ch(0, "Elegí el pronombre.", "Στον Νίκο ___ αρέσει πολύ το θέατρο.", "του", ["του", "τον", "το"], "Con *αρέσει*, Nikos es objeto indirecto, como «A Nikos le gusta»: *σε* adelante y el genitivo *του*."),
+        ch(0, "Elegí la traducción.", "A Eleni la conozco bien.", "Την Ελένη την ξέρω καλά.", ["Την Ελένη την ξέρω καλά.", "Στην Ελένη την ξέρω καλά.", "Την Ελένη της ξέρω καλά."], "Al que uno conoce, el griego no le pone la «a» del castellano (*σε*). Y «la» es *την*; *της* sería «le»."),
+        ch(0, "Elegí el pronombre.", "Στον Νίκο ___ αρέσει πολύ το θέατρο.", "του", ["του", "τον", "το"], "Es como «A Nikos **le** gusta»: *σε* delante del nombre y después *του*, el «le» de él."),
         ch(0, "¿Qué significa?", "Τον είδα χθες τον Πέτρο.", "Lo vi ayer a Petros.", ["Lo vi ayer a Petros.", "Petros me vio ayer.", "Ayer Petros lo vio a él."], "*είδα* es «vi» (yo) y *τον Πέτρο* está en acusativo: es el objeto, repetido atrás como en «lo vi a Petros». «Petros lo vio» sería *Τον είδε ο Πέτρος*."),
         li(0, "Τη Μαρία την ξέρω.", ["Τη Μαρία την ξέρω.", "Η Μαρία με ξέρει.", "Τη Μαρία δεν την ξέρω."], "*Τη Μαρία την ξέρω*: «A María la conozco». *Η Μαρία με ξέρει* es «María me conoce» (ella es el sujeto)."),
         cz(0, PD, "Το κρασί ___ έφερε ο Κώστας.", "το", note="*το κρασί* es neutro y va adelante: se repite con *το*. El que trajo el vino es *ο Κώστας*, el sujeto, que va al final."),
@@ -284,7 +284,7 @@ WEEK = {
         tr(0, "A Nikos lo conozco desde chico.", "Τον Νίκο τον ξέρω από παιδί.", ["Τον Νίκο τον ξέρω από μικρός.", "Τον Νίκο τον ξέρω από μικρό.", "Τον Νίκο τον ξέρω από μικρό παιδί.", "Τον Νίκο τον γνωρίζω από παιδί."], "Objeto adelante sin preposición (*Τον Νίκο*) y repetido con *τον*, como «A Nikos lo conozco». «Desde chico»: *από παιδί*."),
         tr(0, "El libro lo leí, pero no me gustó.", "Το βιβλίο το διάβασα, αλλά δεν μου άρεσε.", ["Το βιβλίο το διάβασα, όμως δεν μου άρεσε."], "*Το βιβλίο το διάβασα*: el mismo orden que el castellano, con *το* porque *βιβλίο* es neutro. «No me gustó»: aoristo, *δεν μου άρεσε*."),
         ty(0, "Poné el objeto adelante y repetilo con el pronombre.", "Ξέρω τη Μαρία.", "Τη Μαρία την ξέρω.", note="El objeto pasa adelante tal cual, en acusativo (*Τη Μαρία*), y al lado del verbo va el pronombre que concuerda: *την*."),
-        fx(0, "Στη Μαρία την ξέρω από το σχολείο.", "Στη", "Τη", "preposicion", "Con *ξέρω* María es objeto directo: va sin *σε*, aunque el castellano diga «a María». *σε* es solo para el indirecto (*Στη Μαρία της είπα*)."),
+        fx(0, "Στη Μαρία την ξέρω από το σχολείο.", "Στη", "Τη", "preposicion", "Con *ξέρω* va sin *σε*, aunque el castellano diga «a María». *σε* va cuando podés poner «le»: *Στη Μαρία της είπα*, «a María le dije»."),
         di(0, "Τα λεφτά τα έδωσα στον Νίκο.", note="*Τα λεφτά τα*: el objeto adelante y su pronombre, iguales. *έδωσα* con ω; *Νίκο* con ί."),
         # parte 1 — pronombres fuertes, μου λείπεις, los verbos de las emociones (17-34)
         ch(1, "Elegí la forma que se puede decir sola.", "— Ποιον περιμένεις; — ___!", "Εσένα", ["Εσένα", "Σε", "Εσύ"], "Para contestar con una sola palabra va la forma fuerte, *εσένα*. *σε* es débil y no se dice sola; *εσύ* es sujeto («vos»), y acá se pregunta por el objeto («¿a quién?»)."),

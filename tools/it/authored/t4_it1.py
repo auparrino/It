@@ -217,7 +217,7 @@ li(6, "e", OIDO, "Oggi sono stanco.", ["Oggi sono stanco.", "Oggi sto stanco."],
 li(6, "e", OIDO, "Sto bene, grazie.", ["Sto bene, grazie.", "Sono bene, grazie."],
    "La salud va con *stare*: *sto bene*, *sto male*. «Sono bene» es el calco de «soy bien»: en italiano, *sto bene*.")
 di(6, "d", "Non posso venire, devo lavorare.",
-   "*posso* y *devo*, sin diptongo; el infinitivo va directo, sin preposición: *devo lavorare*.")
+   "*Posso* y *devo* van seguidos del otro verbo; el infinitivo va directo, sin preposición: *devo lavorare*.")
 di(6, "d", "Sai dov'è la fermata?",
    "*sai* es *sapere* para *tu*, irregular como *hai* y *fai*. Y *dove* + *è* se pegan con apóstrofo: *dov'è*.")
 
@@ -270,11 +270,11 @@ li(8, "q", INTERR, "Che cosa fai domani?", ["che cosa", "chi", "come"],
 li(8, "q", OIDO, "Di dove sei?", ["Di dove sei?", "Dove sei?", "Da dove sei?"],
    "*Di dove sei?* pregunta el origen (¿de dónde sos?); *Dove sei?*, dónde estás ahora. La respuesta: *sono di Rosario*.")
 li(8, "q", IGUAL, "Qual è il tuo numero?", ["Qual è il tuo numero?", "Qual'è il tuo numero?"],
-   "*qual è* se oye como una sola palabra, pero se escribe sin apóstrofo: es un truncamiento (*qual* existe solo, "
-   "como en *qual buon vento*), no una elisión.")
+   "*qual è* se oye como una sola palabra, pero se escribe sin apóstrofo: *qual* ya es una palabra "
+   "entera (*qual buon vento*), y no se cayó ninguna letra.")
 li(8, "q", "Escuchá: ¿pregunta o afirmación? Elegí la frase.", "Marco è a casa?",
    ["Marco è a casa?", "Marco è a casa."],
-   "Sin inversión ni auxiliar: solo la entonación que sube al final (y el *?* escrito) dice que es una pregunta.")
+   "Las palabras no cambian de lugar: solo la entonación que sube al final (y el *?* escrito) dice que es una pregunta.")
 di(8, "d", "Scusi, dov'è la stazione?",
    "*scusi* (usted) para hablarle a un desconocido; *dov'è* con apóstrofo.")
 di(8, "d", "A che ora comincia il film?",
@@ -350,7 +350,7 @@ li(12, "r", "Escuchá: ¿orden o pregunta? Elegí la frase.", "Ti alzi?", ["Alza
 li(12, "r", "Escuchá: ¿orden o descripción? Elegí la frase.", "Non parlare!", ["Non parlare!", "Non parla."],
    "El imperativo negativo de *tu* es *non* + infinitivo: *non parlare!* *Non parla* describe: él no habla.")
 di(12, "d", "Siediti, per favore.",
-   "*siediti* = *siedi* + *ti*, pegado: sentate. Ojo: *sedersi* tiene diptongo en las formas fuertes.")
+   "*siediti* = *siedi* + *ti*, pegado: sentate. Ojo: *sedersi* mete una i en *siediti* y *mi siedo*, pero no en *sedetevi*.")
 di(12, "d", "Non ti preoccupare.",
    "Con el imperativo negativo, el pronombre puede ir delante o pegado: *non ti preoccupare* = *non preoccuparti*.")
 
@@ -479,7 +479,7 @@ fx(13, "t", T_TR, "irregolare", "Ho prenduto il treno delle otto.", "prenduto", 
 fx(13, "t", T_TR, "essere_stare", "Oggi sto molto stanco.", "sto", "sono",
    "Cansado va con *essere*: *sono stanco*. *stare* es la salud (*sto bene*) y quedarse (*sto a casa*).")
 fx(13, "t", T_TR, "irregolare", "Io vuolo un caffè, per favore.", "vuolo", "voglio",
-   "*volere* es irregular: *voglio, vuoi, vuole*. La forma de *io* no tiene diptongo. Más cortés: *vorrei*.")
+   "*volere* es irregular: *voglio, vuoi, vuole*. En *io* no hay «ue» ni «uo»: *voglio*. Más cortés: *vorrei*.")
 fx(13, "t", T_TR, "persona_verbale", "Signora, Lei sei molto gentile.", "sei", "è",
    "Con *Lei* (usted), tercera persona: *Lei è*. *sei* es de *tu*.")
 fx(13, "t", T_TR, "a_personale", "Aspetto a Giulia alla fermata.", "a", "",

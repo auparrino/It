@@ -343,7 +343,7 @@ CI = "relativi chi quale"
 tr(34, "ch", CI, "Los que no estudian no aprueban.",
    _combo(["Chi non studia non passa", "Chi non studia non è promosso",
            "Quelli che non studiano non passano", "Coloro che non studiano non passano"], ["", "."]),
-   "«Los que» sin antecedente = *chi*, con el verbo en SINGULAR: *chi non studia*. Con *quelli che*, plural.")
+   "«Los que», sin un nombre delante, es *chi*, con el verbo en singular: *chi non studia*. Con *quelli che*, plural.")
 fx(34, "ch", CI, "concordanza", "Chi vogliono venire alla gita deve dirmelo entro stasera.", "vogliono", "vuole",
    "*chi* = «el que, los que» pero siempre con verbo en singular: *chi vuole venire*. Aunque pienses en varios.")
 tr(34, "ch", CI, "Ayudo a los que lo necesitan.",
@@ -352,10 +352,10 @@ tr(34, "ch", CI, "Ayudo a los que lo necesitan.",
    "*chi* también es objeto: *aiuto chi ne ha bisogno*. Sin la «a» del castellano (*aiutare qualcuno*) "
    "y con el verbo en singular.")
 cz(34, "ch", CI, "Completá con chi, che o cui.", "Ringrazio ___ mi ha aiutato.", "chi",
-   "No hay antecedente (*ringrazio* a alguien que no nombraste): *chi* = la persona que. "
+   "No nombraste a la persona: *chi* es «al que», «a quien». "
    "*che* necesita un sustantivo antes: *la persona che mi ha aiutato*.")
 fx(34, "ch", CI, "pronome", "Che ha finito l'esame può uscire.", "Che", "Chi",
-   "Sin antecedente, «el que» es *chi*: *chi ha finito può uscire*. *Che* necesita un sustantivo "
+   "«El que», sin un nombre delante, es *chi*: *chi ha finito può uscire*. *Che* necesita un sustantivo "
    "delante (*lo studente che ha finito*).")
 ch(34, "ch", CI, "«Farò quanto posso per aiutarti.»",
    ["Voy a hacer todo lo que pueda para ayudarte.", "No sé cuánto voy a poder ayudarte con esto.",
@@ -375,5 +375,5 @@ cz(49, "ch", CI, "Completá con el relativo (registro formal).",
    ["cui"])
 fx(49, "ch", CI, "concordanza", "Sono queste le ragioni per i quali ho rinunciato all'incarico.",
    "i quali", "le quali",
-   "*il quale* concuerda con el antecedente: *le ragioni* (f. pl.) → *per le quali*. Si dudás, "
+   "*il quale* se pone como la palabra de la que hablás: *le ragioni*, femenino plural, *per le quali*. Si dudás, "
    "*per cui* no cambia nunca.", ["cui"])

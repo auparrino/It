@@ -190,7 +190,7 @@ cl(25, 3, "Quero alugar um apê que ___ (ter) varanda e seja perto da praia.", "
    "Un apê que todavía no encontré: subjuntivo, *tenha* (tenho → tenha). Si ya existe (*moro "
    "num apê que tem varanda*), indicativo.", T3)
 cl(25, 3, "Não há ninguém aqui que ___ (saber) a senha do wi-fi.", "saiba",
-   "Antecedente negado (*ninguém, nada, nenhum*): subjuntivo, *saiba*. Ojo, que el castellano "
+   "Hablás de alguien que no existe (*ninguém, nada, nenhum*): va subjuntivo, *saiba*. Ojo, que el castellano "
    "dice «sepa» y el portugués *saiba*.", T3)
 fx(25, 3, "Procuro um professor que sabe alemão para dar aulas ao meu filho.", "sabe", "saiba",
    "subjuntivo",
@@ -207,7 +207,7 @@ cl(27, 2, "Quero um apê que ___ (ter) varanda. / Fico com o apê que você ___ 
    "decidir después: futuro do subjuntivo (*que você escolher*), como *quem quiser*.", T3)
 tr(31, None, "No conozco a nadie que hable ruso.",
    _x(["Não conheço ninguém", "Eu não conheço ninguém"], " que fale russo."),
-   "Antecedente negado → subjuntivo: *ninguém que fale*. Sin «a» personal: *não conheço "
+   "Hablás de alguien que no existe: va subjuntivo, *ninguém que fale*. Sin «a» personal: *não conheço "
    "ninguém*.", T3)
 cl(34, None, "Tenho um colega que ___ (falar) japonês. / Preciso de um colega que ___ (falar) japonês.",
    "fala | fale",
@@ -273,7 +273,7 @@ cl(39, 0, "Se eu tiver dinheiro, ___ (viajar). / Se eu tivesse dinheiro, ___ (vi
 cl(44, None, "Se a gente ___ (sair) cedo amanhã, chega a tempo. / Se a gente ___ (sair) cedo "
              "agora, chegaria a tempo. / Se a gente ___ (sair) cedo ontem, teria chegado a tempo.",
    "sair | saísse | tivesse saído",
-   "*Sair* (igual al infinitivo), *saísse* y *saído*, con tilde por el hiato. *A gente* va con "
+   "*Sair* (igual al infinitivo), *saísse* y *saído*, con tilde porque la *i* se dice aparte de la *a*. *A gente* va con "
    "el verbo en tercera del singular." + TRES, T5)
 cl(51, 0, "Se o país ___ (investir) em ciência, crescerá. / Se o país ___ (investir) em ciência, "
           "cresceria. / Se o país ___ (investir) em ciência, teria crescido.",
@@ -290,7 +290,7 @@ TIVER = (" *Tiver* + participio = «cuando / si haya hecho»: algo futuro ya ter
          "«Quando eu tenha feito» es el calco del castellano.")
 
 cl(33, None, "Quando eu ___ (terminar: ter + particípio) o relatório, te mando.", "tiver terminado",
-   "Con *quando* y algo futuro, el auxiliar *ter* va en futuro do subjuntivo: *tiver terminado*."
+   "Con *quando* y algo futuro, *ter* va en futuro do subjuntivo: *tiver terminado*."
    + TIVER, T6)
 fx(36, None, "Quando eu tenha terminado a mudança, aviso todo mundo.", "tenha", "tiver",
    "futuro_subj",
@@ -340,8 +340,8 @@ cl(32, None, "O professor deixou os alunos ___ (usar) o dicionário na prova.", 
    "Con *deixar* + sujeto en el medio, flexionar es lo más claro (*os alunos usarem*); sin "
    "flexión (*usar*) también es correcto.", T7, alt=["usar"])
 fx(39, 0, "Nós precisamos sairmos agora, senão perdemos o ônibus.", "sairmos", "sair", "inf_pessoal",
-   "Mismo sujeto y verbo auxiliar o modal (*precisar, querer, poder, dever, ir*) + infinitivo: "
-   "sin flexión, *precisamos sair*. «Sairmos» es hipercorrección.", T7)
+   "Con *precisar, querer, poder, dever* o *ir* delante, la persona ya está en ese verbo y el "
+   "infinitivo queda como está: *precisamos sair*. La persona no se marca dos veces.", T7)
 
 
 # ===========================================================================

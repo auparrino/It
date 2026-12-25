@@ -78,7 +78,7 @@ ITEMS = [
     dict(id="b2-prep-05", type="choice", topic="articoli",
          prompt="Elegí el artículo correcto.",
          stem="___ zio di Marco.", options=["Lo", "Il", "L'"], answer="Lo",
-         note="«Lo» ante z, s+consonante, gn, ps, x, y semiconsonántica."),
+         note="*Lo* va delante de z, de s + consonante, de *gn*, *ps*, *x* e *y*: *lo zio*, *lo studente*, *lo yogurt*."),
     dict(id="b2-prep-06", type="choice", topic="articoli",
          prompt="Elegí el artículo correcto.",
          stem="___ studenti sono in classe.", options=["Gli", "I", "Li"], answer="Gli",
@@ -117,7 +117,7 @@ ITEMS = [
          stem="Loro ___ (dovere) partire presto.",
          answer="hanno dovuto",
          alt=["sono dovuti", "sono dovute"],
-         note="Los modales toman el auxiliar del verbo que rigen; con «partire» "
+         note="*Dovere* solo va con *avere*. Seguido de *partire*, que va con *essere*, "
               "también es correcto «sono dovuti partire»."),
     dict(id="b2-pass-05", type="translate", topic="passato",
          prompt="Traducí al italiano.",
@@ -182,5 +182,5 @@ ITEMS = [
          stem="Che tempaccio!",
          options=["desprecio", "cariño", "tamaño grande"], answer="desprecio",
          note="Sufijos: -ino/-etto (cariño), -one (aumentativo), -accio "
-              "(peyorativo). Cap. 6 del Soluzioni."),
+              "(peyorativo)."),
 ]

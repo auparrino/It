@@ -711,7 +711,7 @@
     "stem": "tenere la destra → tu: ___ la destra · Lei: ___ la destra",
     "answer": "tieni | tenga",
     "alt": [],
-    "note": "Tenere diptonga en tu (tieni) y lleva -g- en Lei (tenga)."
+    "note": "Con *tu*, la e se vuelve «ie», como en «tienes»: *tieni*. Con *Lei* aparece una g: *tenga*."
    },
    {
     "label": "d",
@@ -794,7 +794,7 @@
     "stem": "Sentate. / Siéntense. (sedersi) → tu: ___ · voi: ___",
     "answer": "siediti | sedetevi",
     "alt": [],
-    "note": "Sedersi diptonga en tu (sièditi) pero no en voi (sedètevi)."
+    "note": "Con *tu* la e se vuelve «ie», *siediti*; con *voi* no, *sedetevi*."
    },
    {
     "label": "d",
@@ -822,7 +822,7 @@
     "stem": "¡Divertite! / ¡Diviértanse! (divertirsi) → tu: ___ · voi: ___",
     "answer": "divertiti | divertitevi",
     "alt": [],
-    "note": "Reflexivo con pronombre enclítico: divèrtiti, divertìtevi."
+    "note": "El pronombre va pegado al final y la fuerza no se mueve: divèrtiti, divertìtevi."
    }
   ]
  },
@@ -1914,7 +1914,7 @@
     "stem": "Tu stai meglio. → Mi fa piacere che tu ___ meglio.",
     "answer": "stia",
     "alt": [],
-    "note": "Las emociones (mi fa piacere che) rigen congiuntivo: stia."
+    "note": "Lo que sentís (*mi fa piacere che*) pide congiuntivo, como «me alegra que **estés**»: *stia*."
    },
    {
     "label": "b",
@@ -2393,7 +2393,7 @@
     "stem": "È stanco, ma non ha fatto niente oggi. → Sebbene non ___ niente oggi, è stanco.",
     "answer": "abbia fatto",
     "alt": [],
-    "note": "Sebbene (aunque) rige congiuntivo."
+    "note": "*Sebbene* es «aunque», pero siempre pide congiuntivo, también para un hecho."
    },
    {
     "label": "b",
@@ -2401,7 +2401,7 @@
     "stem": "Andremo in piscina se non fa freddo. → Andremo in piscina a condizione che non ___ freddo.",
     "answer": "faccia",
     "alt": [],
-    "note": "A condizione che rige congiuntivo."
+    "note": "*A condizione che* pide congiuntivo, como «a condición de que no **haga**»."
    },
    {
     "label": "c",
@@ -2409,7 +2409,7 @@
     "stem": "Possiamo stare a casa se tu non vuoi uscire. → Possiamo stare a casa a meno che tu non ___ uscire.",
     "answer": "voglia",
     "alt": [],
-    "note": "A meno che (non) rige congiuntivo; el non es expletivo."
+    "note": "A meno che (non) pide congiuntivo; el *non* no niega nada."
    },
    {
     "label": "d",
@@ -2417,7 +2417,7 @@
     "stem": "Lo farò ma nessuno lo saprà. → Lo farò senza che nessuno lo ___.",
     "answer": "sappia",
     "alt": [],
-    "note": "Senza che rige congiuntivo."
+    "note": "*Senza che* pide congiuntivo, como «sin que nadie lo **sepa**»."
    },
    {
     "label": "e",
@@ -2425,7 +2425,7 @@
     "stem": "Ti lascio la chiave se ne hai bisogno. → Ti lascio la chiave nel caso che tu ne ___ bisogno.",
     "answer": "abbia",
     "alt": [],
-    "note": "Nel caso che rige congiuntivo."
+    "note": "*Nel caso che* pide congiuntivo, como «en caso de que **necesites**»."
    },
    {
     "label": "f",
@@ -2433,7 +2433,7 @@
     "stem": "Anche se è antipatico hai fatto male a parlargli in quel modo. → Nonostante ___ antipatico, hai fatto male a parlargli in quel modo.",
     "answer": "sia",
     "alt": [],
-    "note": "Nonostante rige congiuntivo."
+    "note": "*Nonostante* es «a pesar de que», pero siempre pide congiuntivo, también para un hecho."
    },
    {
     "label": "g",
@@ -2443,7 +2443,7 @@
     "alt": [
      "piovesse"
     ],
-    "note": "*Caso mai* (por si acaso) rige congiuntivo: *piova* o, más usado, *piovesse*."
+    "note": "*Caso mai* (por si acaso) pide congiuntivo: *piova* o, más usado, *piovesse*."
    },
    {
     "label": "h",
@@ -2451,7 +2451,7 @@
     "stem": "Se tuo marito chiede il divorzio, tu cosa farai? → Mettiamo il caso che tuo marito ___ il divorzio: tu cosa farai?",
     "answer": "chieda",
     "alt": [],
-    "note": "Mettiamo il caso che (supongamos que) rige congiuntivo."
+    "note": "*Mettiamo il caso che* pide congiuntivo, como «supongamos que **pida**»."
    },
    {
     "label": "i",
@@ -2459,7 +2459,7 @@
     "stem": "Se la Commissione è d'accordo, si potrà discutere la crisi. → Ammesso che la Commissione ___ d'accordo, si potrà discutere la crisi.",
     "answer": "sia",
     "alt": [],
-    "note": "Ammesso che (suponiendo que) rige congiuntivo."
+    "note": "*Ammesso che* pide congiuntivo, como «suponiendo que **esté**»."
    }
   ]
  },
@@ -2475,7 +2475,7 @@
     "alt": [
      "Il fatto che il figlio non studiasse"
     ],
-    "note": "Il fatto che como sujeto rige congiuntivo."
+    "note": "*Il fatto che* al principio de la frase pide congiuntivo, como «el hecho de que no **estudiara**»."
    },
    {
     "label": "b",
@@ -2573,7 +2573,7 @@
     ],
     "answer": "sappia",
     "alt": [],
-    "note": "Antecedente negativo o inexistente: congiuntivo."
+    "note": "Hablás de alguien que no existe (*nessuno*): congiuntivo, como «nadie que **sepa**»."
    },
    {
     "label": "b",
@@ -2585,7 +2585,7 @@
     ],
     "answer": "sa",
     "alt": [],
-    "note": "Antecedente real y conocido: indicativo."
+    "note": "Hablás de alguien que existe y conocés: indicativo, como «alguien que **sabe**»."
    },
    {
     "label": "c",
@@ -3402,7 +3402,7 @@
     "stem": "Il tetto ___ riparato. (tiene que ser)",
     "answer": "va",
     "alt": [],
-    "note": "*andare* + participio = «tiene que ser»: *va riparato*. Solo con verbos transitivos."
+    "note": "*andare* + participio = «tiene que ser»: *va riparato*. Solo con verbos que llevan una cosa detrás, como *riparare qualcosa*."
    },
    {
     "label": "b",
@@ -3718,7 +3718,7 @@
     ],
     "answer": "lo",
     "alt": [],
-    "note": "Dormire es intransitivo: pronombre directo."
+    "note": "«Dormir» no lleva ninguna cosa detrás, así que Andrea va directo: *lo*."
    },
    {
     "label": "e",
@@ -4088,7 +4088,7 @@
     "stem": "___ tornare presto la sera. (Hacelos…)",
     "answer": "Falli",
     "alt": [],
-    "note": "Tornare es intransitivo: pronombre directo li."
+    "note": "«Volver» no lleva ninguna cosa detrás, así que a quienes hacés volver va directo: *li*."
    },
    {
     "label": "d",
@@ -4108,7 +4108,7 @@
     "alt": [
      "Falla"
     ],
-    "note": "Lasciare + intransitivo: pronombre directo la."
+    "note": "«Salir» no lleva ninguna cosa detrás, así que a quien dejás va directo: *la*."
    },
    {
     "label": "f",
@@ -4150,7 +4150,7 @@
      "la polizia non l'ha lasciato passare",
      "la polizia non lo ha lasciato passare"
     ],
-    "note": "Fare/lasciare + infinitivo con pronombre directo (passare es intransitivo)."
+    "note": "«Pasar» no lleva ninguna cosa detrás, así que a quien no dejan va directo: *l'* (*lo*)."
    },
    {
     "label": "c",

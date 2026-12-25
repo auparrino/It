@@ -19,7 +19,9 @@ LESSONS = {
  {"h": "Faccio riparare la macchina: hacer que otro lo haga",
   "r": ("*Fare* y otro verbo pegado sirven para dos cosas. Provocar algo, *mi fai ridere*, me "
    "hacés reír. Y encargarlo, *ho fatto riparare la macchina*, mandé a arreglar el auto."),
-  "p": ["Los dos verbos van juntos, y la cosa, después."],
+  "p": ["Los dos verbos van juntos, y la cosa, después.",
+   ("En los libros y en algunos ejercicios vas a ver que a esto le dicen *causativo*: es solo"
+    " el nombre de «hacer que otro haga».")],
   "ex": [["*Ho fatto riparare* la macchina.", "Mandé a arreglar el auto."],
    ["Mi *fai ridere*.", "Me hacés reír."],
    ["Il professore ci *fa studiare* molto.", "El profesor nos hace estudiar mucho."],
@@ -892,6 +894,8 @@ LESSONS = {
  {"h": "Il pane lo compro io",
   "r": ("Podés poner adelante eso de lo que hablás y retomarlo con *lo*, *la* o *ne*: *il pane "
    "**lo** compro io*. Es exactamente «el pan lo compro yo», y se usa igual de seguido."),
+  "p": [("En los libros y en algunos ejercicios esto se llama *dislocación*: una parte de la frase"
+    " cambia de lugar y una palabrita queda guardando el sitio.")],
   "ex": [["*Il pane lo* compro io.", "El pan lo compro yo."],
    ["*A Marco* non *gli* ho detto niente.", "A Marco no le dije nada."],
    ["*Di soldi* non *ne* ho.", "Plata no tengo."],
@@ -913,6 +917,8 @@ LESSONS = {
  {"h": "È Marco che ha telefonato",
   "r": ("Para señalar a uno y no a otro: ***è** Marco **che** ha telefonato*, el que llamó es "
    "Marco. *È domani **che** parto*, es mañana cuando me voy."),
+  "p": [("En los libros se llama *frase escindida*, que es «partida en dos»: *è Marco*, por un "
+    "lado, y *che ha telefonato*, por el otro.")],
   "ex": [["*È* Marco *che* ha telefonato.", "Fue Marco el que llamó."],
    ["*È* per questo *che* sono venuto.", "Es por esto que vine."],
    ["*Sono* io *che* ho sbagliato.", "Soy yo el que se equivocó."],
@@ -1168,6 +1174,8 @@ LESSONS = {
   "r": ("Al escribir, el italiano convierte la acción en una cosa: *i prezzi sono aumentati* se "
    "vuelve ***l'aumento** dei prezzi*, el aumento de los precios. La frase queda más corta y"
    " más formal."),
+  "p": [("En los libros se llama *nominalizar*: cambiar el verbo por su sustantivo, *aumentare* "
+    "por *l'aumento*.")],
   "table": {"head": ["Verbo", "Sustantivo", "Cómo se forma"],
    "rows": [["ridurre, introdurre", "la riduzione, l'introduzione", "-zione"],
     ["decidere", "la decisione", "-sione"],

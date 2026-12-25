@@ -338,7 +338,7 @@ WEEK = {
         ty(2, "Pasá a la forma corta con *als* + verbo.", "Er lacht, als ob er glücklich wäre.", "Er lacht, als wäre er glücklich.", note="*als ob … wäre* → *als wäre …*"),
         ty(2, "Escribí en alemán, con artículo.", "«la oportunidad»", "die Gelegenheit", ["die Gelegenheit", "die Chance"], "*die Gelegenheit* (también *die Chance*). " + MAY),
         # encontrá el error, dictado y repaso (semanas 14 a 28)
-        fx(0, "Ich hätte früher gekommen.", "hätte", "wäre", "auxiliar", "*kommen* hace el Perfekt con *sein* (*ich bin gekommen*), así que el irreal también: *ich wäre gekommen*. El castellano dice «habría» para todo; el alemán copia el auxiliar del Perfekt."),
+        fx(0, "Ich hätte früher gekommen.", "hätte", "wäre", "auxiliar", "*kommen* hace el Perfekt con *sein* (*ich bin gekommen*), así que el irreal también: *ich wäre gekommen*. El castellano dice «habría» para todo; el alemán usa *hatte* o *war* según el verbo vaya con *haben* o con *sein*."),
         fx(1, "Wenn ich mehr gelernt hätte, ich hätte die Prüfung bestanden.", "ich hätte die", "hätte ich die", "orden", "La subordinada con *wenn* ocupa la posición 1: después de la coma va el verbo y después el sujeto: *hätte ich die Prüfung bestanden*."),
         fx(1, "Wenn ich das gewusst hatte, wäre ich nicht gegangen.", "hatte", "hätte", "Konjunktiv", "Para el irreal hace falta *hätte*, con ä. *hatte* es el indicativo («lo había sabido»): la oración pasaría a decir que sí lo sabías."),
         di(1, "Ich hätte dir gern bei der Arbeit geholfen.", note="*dir*: dativo, porque *helfen* pide dativo. *bei der Arbeit*: dativo femenino. Y *hätte*, con ä."),

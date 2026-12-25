@@ -58,8 +58,7 @@ ITEMS = [
          prompt="Elegí la forma correcta: si buscás algo que no sabés si existe, la relativa va en congiuntivo, como «que sepa».",
          stem="Cerco una segretaria che ___ il cinese.",
          options=["sappia", "sa", "saprebbe"], answer="sappia",
-         note="Relativa de antecedente no identificado (busco una, cualquiera) → "
-              "congiuntivo. «Ho una segretaria che sa il cinese» → indicativo."),
+         note="Busco una cualquiera, todavía no sé quién: congiuntivo, como nuestro «que **sepa**». «Ho una segretaria che sa il cinese» → indicativo."),
     dict(id="c1-cong-10", type="choice", topic="congiuntivo",
          prompt="Elegí la forma correcta.",
          stem="È il libro più bello che io ___ mai letto.",
@@ -197,5 +196,5 @@ ITEMS = [
          prompt="Elegí la forma correcta.",
          stem="Verrò, a meno che non ___ troppo tardi.",
          options=["sia", "è", "sarà"], answer="sia",
-         note="El «non» de «a meno che non» es expletivo: no niega nada."),
+         note="El «non» de «a meno che non» no niega nada: va por costumbre."),
 ]

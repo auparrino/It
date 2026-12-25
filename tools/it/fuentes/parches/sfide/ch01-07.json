@@ -1312,7 +1312,7 @@
   ]
  },
  "r07-01b": {
-  "consigna": "Decidí si la parte indicada es objeto directo (OD) u objeto indirecto (OI).",
+  "consigna": "Decidí si la parte indicada es objeto directo (qué) o indirecto (a quién se le da, se le dice, se le pide).",
   "interactive": true,
   "items": [
    {
@@ -1337,7 +1337,7 @@
     ],
     "answer": "objeto directo",
     "alt": [],
-    "note": "«Delle rose» es lo que compró (OD); «Le» (a ella) es el OI."
+    "note": "«Delle rose» es lo que compró: el objeto directo. «Le», a ella, es el indirecto."
    },
    {
     "label": "c",
@@ -1361,7 +1361,7 @@
     ],
     "answer": "objeto indirecto",
     "alt": [],
-    "note": "Con «chiedere» la persona es OI, por eso se usa «le» y no «la»."
+    "note": "Con «chiedere» se le pide algo **a** alguien: la persona es el objeto indirecto, y por eso va «le» y no «la»."
    }
   ]
  },
@@ -1471,7 +1471,7 @@
     "stem": "Tu dici che sono tutti disonesti? – Certo, è ovvio che ___ sono!",
     "answer": "lo",
     "alt": [],
-    "note": "«Lo» reemplaza un adjetivo predicativo con «essere» y es invariable."
+    "note": "«Lo» reemplaza «disonesti», como nuestro «lo son», y no cambia nunca."
    },
    {
     "label": "d",
@@ -1511,7 +1511,7 @@
     "stem": "Hai chiesto il conto? – (Sí, lo pedí.)",
     "answer": "Sì, l'ho chiesto.",
     "alt": [],
-    "note": "«Chiedere» rige objeto directo: l'ho chiesto."
+    "note": "*Chiedere* una cosa: «lo pedí», *l'ho chiesto*."
    },
    {
     "label": "c",
@@ -1522,7 +1522,7 @@
      "L'aspetto da un'ora.",
      "È un'ora che lo aspetto."
     ],
-    "note": "«Aspettare» rige objeto directo, sin preposición; «da» + presente para algo que sigue."
+    "note": "*Aspettare* va sin preposición, «lo espero»; «da» + presente para algo que sigue."
    },
    {
     "label": "d",
@@ -1535,7 +1535,7 @@
   ]
  },
  "r07-06": {
-  "consigna": "Reemplazá la persona por el pronombre de objeto indirecto correcto.",
+  "consigna": "Reemplazá la persona por el pronombre que va: el «le» o «les» del castellano.",
   "interactive": true,
   "items": [
    {
@@ -1544,7 +1544,7 @@
     "stem": "Ho prestato 50 euro a Riccardo. Ieri ___ ho prestato 50 euro.",
     "answer": "gli",
     "alt": [],
-    "note": "Indirecto masculino singular = *gli* («le» a él). El italiano distingue *gli* (él) de *le* (ella), el castellano no."
+    "note": "Indirecto masculino singular = *gli* («le» a él). El italiano distingue *gli* (él) de *le* (ella); el castellano, no."
    },
    {
     "label": "b",
@@ -1688,7 +1688,7 @@
     "stem": "Le pedí (a él) que comprara el pan.",
     "answer": "Gli ho chiesto di comprare il pane.",
     "alt": [],
-    "note": "«Chiedere a qualcuno di» + infinitivo: la persona es OI (gli)."
+    "note": "Se le pide algo **a** alguien, *chiedere a qualcuno di*: por eso *gli*."
    },
    {
     "label": "b",
@@ -1717,7 +1717,7 @@
   ]
  },
  "r07-12": {
-  "consigna": "Elegí el pronombre (OD u OI) que reemplaza la parte indicada.",
+  "consigna": "Elegí el pronombre que reemplaza la parte indicada.",
   "interactive": true,
   "items": [
    {
@@ -1801,7 +1801,7 @@
   ]
  },
  "r07-13": {
-  "consigna": "Poné el pronombre formal o plural correcto, eligiendo entre objeto directo e indirecto.",
+  "consigna": "Poné el pronombre formal o plural que va: ¿el de «lo, la» o el de «le»?",
   "interactive": true,
   "items": [
    {
@@ -1810,7 +1810,7 @@
     "stem": "___ ringrazio tanto, signore. (ringraziare qualcuno)",
     "answer": "La",
     "alt": [],
-    "note": "«Ringraziare qualcuno» rige objeto directo: La."
+    "note": "*Ringraziare qualcuno* va sin *a*: por eso *La* y no *Le*."
    },
    {
     "label": "b",
@@ -1826,7 +1826,7 @@
     "stem": "Signora Rodolfi, ___ disturbo?",
     "answer": "La",
     "alt": [],
-    "note": "«Disturbare qualcuno» rige objeto directo: La."
+    "note": "*Disturbare qualcuno* va sin *a*: por eso *La* y no *Le*."
    },
    {
     "label": "d",
@@ -1850,7 +1850,7 @@
     "stem": "Signore, ___ prego di tornare domani. (pregare qualcuno di)",
     "answer": "La",
     "alt": [],
-    "note": "«Pregare qualcuno di» rige objeto directo: La."
+    "note": "*Pregare qualcuno di* va sin *a*: por eso *La* y no *Le*."
    }
   ]
  },
@@ -1910,7 +1910,7 @@
     "stem": "Non ti preoccupare, ___ dirò di pagare. (a él)",
     "answer": "gli",
     "alt": [],
-    "note": "«Dire a qualcuno di»: OI, gli."
+    "note": "Se le dice **a** alguien, *dire a qualcuno*: por eso *gli*."
    },
    {
     "label": "b",
@@ -1918,7 +1918,7 @@
     "stem": "Non c'è problema, ___ convincerò a pagare. (a él)",
     "answer": "lo",
     "alt": [],
-    "note": "«Convincere qualcuno a»: OD, lo."
+    "note": "*Convincere* va directo, sin *a* delante de la persona, *convincere qualcuno*: por eso *lo*."
    },
    {
     "label": "c",
@@ -1926,7 +1926,7 @@
     "stem": "___ dovresti incoraggiare a studiare di più. (a ella)",
     "answer": "La",
     "alt": [],
-    "note": "«Incoraggiare qualcuno a»: OD, la."
+    "note": "*Incoraggiare* (animar) va directo, *incoraggiare qualcuno*: por eso *la*."
    },
    {
     "label": "d",
@@ -1934,7 +1934,7 @@
     "stem": "___ dovresti consigliare di studiare di più. (a ella)",
     "answer": "Le",
     "alt": [],
-    "note": "«Consigliare a qualcuno di»: OI, le."
+    "note": "Se le aconseja **a** alguien, *consigliare a qualcuno*: por eso *le*."
    },
    {
     "label": "e",
@@ -1942,7 +1942,7 @@
     "stem": "Ieri ___ ho invitati a cena. (a ellos)",
     "answer": "li",
     "alt": [],
-    "note": "«Invitare qualcuno»: OD, li (por eso «invitati»)."
+    "note": "*Invitare* va directo, *invitare qualcuno*: por eso *li*, y el participio concuerda, *invitati*."
    },
    {
     "label": "f",
@@ -1950,7 +1950,7 @@
     "stem": "Ieri ___ ho offerto la cena. (a ellos)",
     "answer": "gli",
     "alt": [],
-    "note": "«Offrire a qualcuno»: OI, gli."
+    "note": "Se le ofrece algo **a** alguien, *offrire a qualcuno*: por eso *gli*."
    }
   ]
  },
@@ -2437,7 +2437,7 @@
     "stem": "Luigi ha scritto pregando mia sorella di rispondere. → Luigi ha scritto ___ di rispondere.",
     "answer": "pregandola",
     "alt": [],
-    "note": "«Pregare qualcuno»: OD, pegado al gerundio."
+    "note": "*Pregare* (rogar) va directo, *pregare qualcuno*: por eso *la*, pegado al gerundio."
    },
    {
     "label": "c",

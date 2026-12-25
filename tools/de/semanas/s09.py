@@ -27,15 +27,17 @@ WEEK = {
         "blocks": [
             {
                 "h": "Imperativo con Sie",
-                "r": "Para darle una instrucción a alguien que tratás de *Sie*, se usa el **infinitivo + Sie**, con el verbo **primero**: *Gehen Sie!* Suena como una pregunta, pero con entonación que baja y signo de exclamación (o punto).",
+                "r": "Para darle una indicación a alguien que tratás de usted, el verbo va primero, como está en el diccionario, y después *Sie*: ***gehen Sie** geradeaus!*, ¡siga derecho!",
+                "p": ["Tiene las mismas palabras que la pregunta *gehen Sie…?* Lo que cambia es la voz, que en el pedido baja.",
+                 "Agregá *bitte* detrás y deja de sonar a orden: *warten Sie **bitte** hier*, espere acá, por favor.",
+                 "Hay uno solo irregular, el de *sein*: ***seien** Sie bitte pünktlich!*, sea puntual."],
                 "ex": [
                     ["*Gehen Sie* geradeaus!", "¡Siga derecho!"],
                     ["*Nehmen Sie* die U-Bahn!", "¡Tome el subte!"],
                     ["*Warten Sie* bitte hier.", "Espere acá, por favor."],
                     ["*Seien Sie* bitte pünktlich!", "¡Sea puntual, por favor!"],
                 ],
-                "warn": "*Gehen Sie…?* con entonación que sube es una pregunta («¿Va usted…?»). Para que sea un pedido, la entonación baja. Y *sein* es irregular: *Seien Sie…!*",
-                "tip": "*bitte* suaviza cualquier imperativo: *Kommen Sie bitte mit!* Puede ir casi en cualquier lugar después del verbo.",
+                "warn": "Nosotros decimos «siga», sin «usted». En alemán *Sie* no se puede sacar.",
                 "q": [
                     q("«¡Tome el colectivo!» (usted)", "Nehmen Sie den Bus!", ["Nehmen Sie den Bus!", "Sie nehmen den Bus!", "Nimm Sie den Bus!"],
                       why="En la orden el verbo va primero y *Sie* se queda detrás: *Nehmen Sie…!* *Nimm* es para *du*, sin pronombre."),
@@ -74,7 +76,9 @@ WEEK = {
             },
             {
                 "h": "Imperativo con ihr, separables y bitte",
-                "r": "Con *ihr*, el imperativo es la forma de *ihr* **sin el pronombre**: *ihr geht → Geht!* Con los verbos separables, el prefijo se va al final, como siempre: *Steig hier aus!*",
+                "r": "A varios amigos les decís lo mismo que con *ihr*, pero sin *ihr*: *ihr kommt*, ***kommt!***, ¡vengan!; *ihr nehmt*, ***nehmt!***",
+                "p": ["Si el verbo se separa, el pedacito se va al final también acá: ***steig** hier **aus**!*, ¡bajate acá!; ***ruf** mich **an**!*, ¡llamame!",
+                 "Para que suene a propuesta y no a orden se agrega *doch* o *mal*: *komm **doch** mit!*, ¡dale, vení!"],
                 "table": {"head": ["Infinitivo", "Sie", "du", "ihr"], "rows": [
                     ["gehen", "Gehen Sie!", "Geh!", "Geht!"],
                     ["nehmen", "Nehmen Sie!", "Nimm!", "Nehmt!"],
@@ -88,8 +92,7 @@ WEEK = {
                     ["*Ruf* mich bitte *an*!", "¡Llamame, por favor!"],
                     ["*Komm* doch *mit*!", "¡Dale, vení con nosotros!"],
                 ],
-                "warn": "*Seid!* (imperativo de *sein* con *ihr*) se escribe con *d*; *seit* con *t* es «desde». Suenan igual.",
-                "tip": "*mal* y *doch* hacen el pedido más amable y natural: *Komm mal her!* (vení un toque), *Komm doch mit!* (dale, vení).",
+                "warn": "*Komm* es para uno, *kommt*, para varios. Se escapa porque la diferencia es una sola letra. El de *sein* para varios es *seid*, con *d*: *seid leise!*",
                 "q": [
                     q("Imperativo con *ihr* de *nehmen*:", "Nehmt!", ["Nehmt!", "Nimmt!", "Nehmen!"],
                       why="Con *ihr* es la forma de siempre, sin el pronombre: *ihr nehmt*, *Nehmt!* La *i* es solo de *du*."),
@@ -128,7 +131,9 @@ WEEK = {
             },
             {
                 "h": "Subir, bajar, combinar",
-                "r": "En el transporte público vas a necesitar tres verbos separables: *einsteigen* (subir), *aussteigen* (bajar) y *umsteigen* (combinar, hacer transbordo). La parada del colectivo o del tranvía es *die Haltestelle*; la estación de tren, *der Bahnhof*.",
+                "r": "Subir a un tren o a un colectivo es *einsteigen*; bajar, *aussteigen*; combinar, *umsteigen*. Los tres se separan: *wo **steige** ich **aus**?*, ¿dónde me bajo?",
+                "p": ["El pedacito dice para dónde vas: *ein*, adentro; *aus*, afuera; *um*, de uno a otro.",
+                 "El colectivo y el tranvía paran en *die Haltestelle*. El tren, en *der Bahnhof*."],
                 "ex": [
                     ["Wo *steige* ich *aus*?", "¿Dónde me bajo?"],
                     ["*Steigen Sie* am Bahnhof *um*!", "¡Combine en la estación!"],
@@ -136,7 +141,7 @@ WEEK = {
                     ["Die Haltestelle ist hier an der Ecke.", "La parada está acá en la esquina."],
                     ["Der Zug fährt um Viertel nach neun.", "El tren sale a las nueve y cuarto."],
                 ],
-                "warn": "«Subir al colectivo» no es *aufsteigen* (eso es subir a un caballo o ascender): es *einsteigen*. Y «bajar» es *aussteigen*, no *absteigen*.",
+                "warn": "*Aufsteigen* parece «subir», pero es subir a un caballo o ascender de puesto. Al colectivo, *einsteigen*.",
                 "more": ["*fahren* también es «salir» un tren o un colectivo: *Der Bus fährt um acht*.", "La *S-Bahn* es el tren urbano y suburbano; la *U-Bahn* (*Untergrundbahn*), el subte."],
                 "q": [
                     q("«Combinar» (cambiar de línea) es…", "umsteigen", ["umsteigen", "einsteigen", "aussteigen"],
@@ -171,7 +176,9 @@ WEEK = {
             },
             {
                 "h": "Dar indicaciones",
-                "r": "Las indicaciones se dan en imperativo con *Sie* (o con *du*) y unas pocas palabras: *geradeaus* (derecho), *links* (a la izquierda), *rechts* (a la derecha). Para el semáforo, la esquina y el cruce hay fórmulas fijas: *an der Ampel, an der Ecke, an der Kreuzung*.",
+                "r": "Con tres palabras mandás a cualquiera a cualquier lado: *geradeaus*, derecho; *links*, a la izquierda; *rechts*, a la derecha. *Gehen Sie geradeaus und dann links*.",
+                "p": ["Para decir dónde doblar: ***an der Ampel***, en el semáforo; ***an der Ecke***, en la esquina; ***an der Kreuzung***, en el cruce. Y «hasta el semáforo», ***bis zur Ampel***.",
+                 "No se cuentan cuadras, se cuentan calles: *die zweite Straße rechts*, la segunda a la derecha."],
                 "ex": [
                     ["*Gehen Sie geradeaus* bis zur Ampel.", "Siga derecho hasta el semáforo."],
                     ["*An der Ampel* gehen Sie *links*.", "En el semáforo doble a la izquierda."],
@@ -179,7 +186,7 @@ WEEK = {
                     ["*An der Kreuzung* gehen Sie über die Straße.", "En el cruce, cruce la calle."],
                     ["Der Bahnhof ist dann *auf der rechten Seite*.", "La estación queda entonces a la derecha."],
                 ],
-                "warn": "En alemán no se cuentan «cuadras»: se cuentan las calles (*die erste / zweite / dritte Straße links*) o se usa un punto de referencia (*bis zur Ampel*). Y *rechts* (derecha) y *links* (izquierda) son fáciles de cruzar: practicá.",
+                "warn": "*Rechts* se parece a «recto», y es a la derecha. Seguir recto es *geradeaus*.",
                 "more": ["*die erste* (primera), *die zweite* (segunda), *die dritte* (tercera) Straße.", "*über die Straße gehen* = cruzar la calle."],
                 "q": [
                     q("*geradeaus* es…", "derecho, todo recto", ["derecho, todo recto", "a la derecha", "a la izquierda"],

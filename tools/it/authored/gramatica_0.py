@@ -152,11 +152,11 @@ AUX_N = ("*cominciare*, *finire*, *correre* tienen dos auxiliares: con objeto (o
 ch(13, AUX, "Il concerto ___ alle nove.", ["è cominciato", "ha cominciato", "è cominciata"],
    "è cominciato",
    "El concierto empieza solo, sin objeto: *essere*, y el participio concuerda con *il "
-   "concerto*. " + AUX_N, prompt="Elegí el verbo que falta: *haben* o *sein*.")
+   "concerto*. " + AUX_N, prompt="Elegí el verbo que falta: *avere* o *essere*.")
 ch(13, AUX, "Ieri ___ un libro nuovo.", ["ho cominciato", "sono cominciato", "ho cominciata"],
    "ho cominciato",
    "Empezás algo (un libro): objeto directo, *avere*, y el participio no concuerda. " + AUX_N,
-   prompt="Elegí el verbo que falta: *haben* o *sein*.")
+   prompt="Elegí el verbo que falta: *avere* o *essere*.")
 fx(16, AUX, "ausiliare", "Quando ha cominciato a piovere, ho corso a casa.", "ho corso", "sono corso",
    "Corrés hacia un lugar (*a casa*): *essere*. *Ho corso* va con la actividad: *ho corso "
    "dieci chilometri*.", good_alt=["sono corsa"])
