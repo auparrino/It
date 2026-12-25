@@ -13,7 +13,7 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
   escrito alcanza para seguir de a poco.
 
-## La 4.6, en la rama `claude/coherencia-reglas`, sin publicar
+## La 4.6, publicada (PR 110)
 
 - **«¿Cuál va?»** (`docs/js/cual.js`, en Consultar): el índice por la palabra castellana de las claves que reparten un sentido (`es: ["quedar", "quedarse"]` en
   `claves_data.js`); se busca, se practica una o todas mezcladas. Una clave nueva que reparta una palabra nuestra lleva su `es`. Control: `tools/lib/test_cual.js`.
