@@ -40,7 +40,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Το άρθρο αναφέρεται σε…: cómo se abre una περίληψη",
-                "r": "Una **περίληψη** (resumen) cuenta en pocas líneas lo esencial de un texto. Tiene reglas claras, y el castellano te las regala casi todas: va en **tercera persona** y en **presente** («el autor sostiene»), con **tus palabras** y **sin tu opinión**. Se abre presentando el texto y el tema: *Το άρθρο / Το κείμενο **αναφέρεται σε*** + acusativo (trata de). Después vienen los verbos que cuentan qué hace el autor: **υποστηρίζει ότι** (sostiene que), **εξηγεί** (explica), **τονίζει ότι** (subraya que), **συγκρίνει** (compara) y, para el final, **καταλήγει ότι** (concluye que). Quien escribe puede ser *ο συγγραφέας* (el autor) o, en un diario, *ο αρθρογράφος* (el columnista). Lo que **no** va: los ejemplos, los detalles, las citas largas y tu *πιστεύω ότι*.",
+                "r": "Un resumen, *η περίληψη*, cuenta en presente lo que dice otro, con tus palabras y sin opinar. Empieza con ***το άρθρο αναφέρεται σε***, el artículo trata de, y sigue con ***ο συγγραφέας υποστηρίζει ότι***, el autor sostiene que.",
                 "table": {"head": ["Para qué", "Griego", "Castellano"], "rows": [
                     ["el tema", "Το άρθρο αναφέρεται στην κρίση.", "El artículo trata de la crisis."],
                     ["la tesis", "Ο συγγραφέας υποστηρίζει ότι…", "El autor sostiene que…"],
@@ -56,8 +56,7 @@ WEEK = {
                     ["*Τονίζει ότι* το κόστος ήταν μεγάλο και στις δύο χώρες.", "Subraya que el costo fue grande en los dos países."],
                     ["Στο τέλος *καταλήγει ότι* δεν υπάρχει εύκολος δρόμος.", "Al final concluye que no hay un camino fácil."],
                 ],
-                "warn": "«Trata de» no es *προσπαθεί* (eso es «intenta»): un texto *αναφέρεται σε* algo. Y la preposición es *σε*, no *για*: *Το άρθρο αναφέρεται **στην** κρίση*, no *αναφέρεται για την κρίση* (con *μιλάει* sí va *για*: *μιλάει για την κρίση*). Tampoco metas tu opinión: *κατά τη γνώμη μου* o *πιστεύω ότι* no van en una περίληψη.",
-                "tip": "*η περίληψη* viene de *περι-λαμβάνω*, «tomar alrededor, abarcar»: resumir es abarcar todo el texto de una vez. Es la misma raíz de la «epilepsia» del castellano (*επι-λαμβάνω*, «agarrar de golpe»): la enfermedad que te agarra.",
+                "warn": "Va con *σε*: *αναφέρεται **στην** κρίση*. Con *μιλάει*, en cambio, *για*.",
                 "q": [
                     q("«El artículo trata de la crisis» es…", "Το άρθρο αναφέρεται στην κρίση.", ["Το άρθρο αναφέρεται στην κρίση.", "Το άρθρο προσπαθεί την κρίση.", "Το άρθρο αναφέρεται για την κρίση."],
                       why="*αναφέρεται* va con *σε*: *στην κρίση*."),
@@ -69,7 +68,7 @@ WEEK = {
             },
             {
                 "h": "Συνοψίζω, παραφράζω, παραλείπω: achicar un texto",
-                "r": "Para achicar un texto hacés tres cosas. **Παραλείπεις** (omitís) lo que sobra: ejemplos, cifras secundarias, repeticiones. **Παραφράζεις** (parafraseás): lo decís con tus palabras, no copiás frases enteras. Y **συνοψίζεις** (resumís): juntás varias ideas en una, a veces con una palabra general (*μήλα, πορτοκάλια και σταφύλια* → *φρούτα*). Para avisar que vas a ser breve: **εν συντομία** (en resumen; es del registro culto de la semana 40) o **συνοπτικά** (resumidamente); lo contrario es **αναλυτικά** (en detalle). Ojo con el aoristo de varios de estos verbos cultos: el prefijo (*παρα-, ανα-, απο-*) se queda adelante y **el aumento entra adentro**, como en *περιέγραψα* (semana 48): *παραλείπω → παρέλειψα*. En general, ese aumento aparece cuando lleva el acento; si el acento se corre, se va: *παρέλειψα* pero *παραλείψαμε*.",
+                "r": "Para achicar un texto hacés tres cosas. *Παραλείπεις*, sacás ejemplos y repeticiones. *Παραφράζεις*, lo decís con tus palabras. *Συνοψίζεις*, juntás varias cosas en una: manzanas y naranjas son *φρούτα*.",
                 "table": {"head": ["Presente", "Aoristo", "Con να", "Castellano"], "rows": [
                     ["συνοψίζω", "συνόψισα", "να συνοψίσω", "resumir"],
                     ["παραφράζω", "παρέφρασα", "να παραφράσω", "parafrasear"],
@@ -86,8 +85,7 @@ WEEK = {
                     ["*Εν συντομία*, το σχέδιο δεν έχει χρήματα.", "En resumen, el proyecto no tiene plata."],
                     ["Η αναφορά τα εξηγεί *αναλυτικά*· εγώ θα σας τα πω *συνοπτικά*.", "El informe lo explica en detalle; yo se lo voy a contar resumido."],
                 ],
-                "warn": "El castellano no tiene aumento, y el error típico es ponerlo adelante o no ponerlo: *επαράλειψα* o *παράλειψα*. Es **παρέλειψα**: prefijo + ε + verbo. Lo mismo *ανέλυσα* (no *ανάλυσα*) y *απέδωσα*. Y *αναλυτικά* no es «analíticamente» en general: es «en detalle», lo contrario de *συνοπτικά*.",
-                "tip": "*παραλείπω* tiene adentro *λείπω* (faltar): «dejar que falte». La «elipsis» del castellano es *η έλλειψη*, de la misma raíz: la palabra que falta en la frase. Y *παραφράζω* es, sin vueltas, «parafrasear»: *παρά* (al lado) + *φράση* (la frase).",
+                "warn": "En pasado la *έ-* va adentro: *παρ**έ**λειψα*.",
                 "q": [
                     q("«Omití los ejemplos» es…", "Παρέλειψα τα παραδείγματα.", ["Παρέλειψα τα παραδείγματα.", "Παραλείπω τα παραδείγματα.", "Παραλείφθηκαν τα παραδείγματα."],
                       why="El aumento va adentro, *παρ-έ-λειψα*: *παραλείπω* es *παρά* más *λείπω*."),
@@ -97,7 +95,7 @@ WEEK = {
             },
             {
                 "h": "Η αύξηση των τιμών: estilo nominal contra estilo verbal",
-                "r": "La misma información se puede decir con un verbo o con un sustantivo. **Estilo verbal**: *Η κυβέρνηση αύξησε τους φόρους.* **Estilo nominal**: *η αύξηση των φόρων από την κυβέρνηση.* El castellano hace exactamente lo mismo («el gobierno subió los impuestos» → «la suba de los impuestos»), así que el mecanismo ya lo tenés; lo nuevo son las formas. El verbo se vuelve sustantivo (con los sufijos de la semana 36: *-ση, -μός, -ία*), **el objeto pasa al genitivo** (*τους φόρους → των φόρων*) y el que hace la acción, si hace falta, va con *από* (semana 42). El estilo nominal es el de los **títulos, las diapositivas, las notas y las actas**: corto y sin sujeto. Para **explicar en voz alta**, en cambio, el verbal es más claro: en una charla, *πραγματοποιήθηκε η ανάλυση των δεδομένων* suena pesado; mejor *αναλύσαμε τα δεδομένα*.",
+                "r": "Lo mismo, con un verbo o con una cosa: *η κυβέρνηση **αύξησε** τους φόρους*, o ***η αύξηση των** φόρων*. La segunda es más corta y sirve para resumir y para informes.",
                 "table": {"head": ["Verbo", "Sustantivo", "Ejemplo nominal"], "rows": [
                     ["αυξάνω", "η αύξηση", "η αύξηση των φόρων"],
                     ["μειώνω", "η μείωση", "η μείωση των μισθών"],
@@ -114,8 +112,7 @@ WEEK = {
                     ["*Ο ορισμός της αυτονομίας* στον Καστοριάδη.", "La definición de autonomía en Castoriadis."],
                     ["*Η μείωση των μισθών* προκάλεσε διαμαρτυρίες.", "La reducción de los salarios provocó protestas."],
                 ],
-                "warn": "Cuando el verbo se vuelve sustantivo, su objeto ya no puede quedar en acusativo: *η αύξηση **των φόρων***, no *η αύξηση τους φόρους*. Es el «de» del castellano («la suba **de** los impuestos»), que en griego es genitivo. Y no abuses del nominal cuando hablás: tres genitivos seguidos (*η ανάλυση των αιτιών της μείωσης των μισθών*) se leen, pero no se entienden de oído.",
-                "tip": "*η ανάλυση* es *ανά* + *λύω* (desatar): analizar es desatar algo en sus partes. El mismo *λύω* está en la «parálisis» (*παράλυση*, «desatado de costado») y en la «electrólisis». Y *η λύση*, la solución, es lo que desata un problema.",
+                "warn": "Al hablar, el verbo. Y nunca tres «de» seguidos.",
                 "q": [
                     q("*Η κυβέρνηση μείωσε τους μισθούς*, en estilo nominal, es…", "η μείωση των μισθών", ["η μείωση των μισθών", "η μείωση τους μισθούς", "η μείωση οι μισθοί"],
                       why="El «de» del estilo nominal es genitivo: *των μισθών*."),
@@ -125,7 +122,7 @@ WEEK = {
             },
             {
                 "h": "Σύμφωνα με το άρθρο: pasar al griego un texto en castellano",
-                "r": "**Mediar** (*η διαμεσολάβηση*) es contarle en griego a alguien que no lee castellano lo que dice un texto en castellano. No es traducir palabra por palabra: es dar el sentido, más corto, en griego natural. Tres herramientas. **Citar la fuente**: *Σύμφωνα με το άρθρο, …* (según el artículo) u *Όπως γράφει ο αρθρογράφος, …* (como escribe el columnista). **Cortar las frases largas**: el castellano encadena con «lo cual»; el griego, cuando «lo cual» se refiere a toda la frase anterior, prefiere **κάτι που** o **πράγμα που**: *Οι τιμές ανέβηκαν, κάτι που φόβισε τον κόσμο.* **La palabra sin equivalente**: no la inventes; dejala entre comillas y explicala: *Η λέξη «corralito» δεν έχει αντίστοιχη στα ελληνικά· σημαίνει ότι…* El verbo de todo esto es **αποδίδω** (verter): *Πώς αποδίδεται αυτή η λέξη στα ελληνικά;* (¿cómo se vierte al griego?).",
+                "r": "Contarle a alguien en griego lo que dice un texto nuestro no es traducir. Decí de dónde sale, ***σύμφωνα με το άρθρο***, cortá las frases largas y explicá lo que allá no se conoce.",
                 "table": {"head": ["Castellano", "Griego"], "rows": [
                     ["Según el artículo, …", "Σύμφωνα με το άρθρο, …"],
                     ["Como escribe el columnista, …", "Όπως γράφει ο αρθρογράφος, …"],
@@ -141,8 +138,7 @@ WEEK = {
                     ["*Το 2002 στην Αργεντινή* η ανεργία ξεπέρασε το 20%.", "En 2002, en la Argentina, el desempleo pasó el 20 %."],
                     ["Πώς *αποδίδεται* στα ελληνικά η λέξη «cacerolazo»;", "¿Cómo se vierte al griego la palabra «cacerolazo»?"],
                 ],
-                "warn": "Lo que más delata al hispanohablante al mediar son dos artículos. Un año va con *το*: «en 2001» es **το 2001**, no *σε 2001* ni *στο 2001*. Y un país va con artículo: «en Argentina» es **στην Αργεντινή**, no *σε Αργεντινή*. Además, *σύμφωνα* va con *με*: *σύμφωνα με το άρθρο*, no *σύμφωνα στο άρθρο*.",
-                "tip": "*η διαμεσολάβηση* es *διά* + *μέσος* (el del medio) + *λαμβάνω*: «tomar desde el medio». El mismo *μέσος* está en la «Mesopotamia» (la tierra en medio de los ríos) y en el «mesozoico». El que media se pone en el medio, entre dos lenguas.",
+                "warn": "Dos artículos te delatan. «En 2001» es ***το** 2001*, y «en Argentina», ***στην** Αργεντινή*.",
                 "q": [
                     q("«Según el artículo» es…", "Σύμφωνα με το άρθρο", ["Σύμφωνα με το άρθρο", "Σύμφωνα στο άρθρο", "Σύμφωνο με το άρθρο"],
                       why="*Σύμφωνα* va siempre con *με* más acusativo."),
@@ -154,7 +150,7 @@ WEEK = {
             },
             {
                 "h": "Με τον όρο… εννοούμε: definir un concepto",
-                "r": "En un resumen o en una charla hay que **definir** los conceptos difíciles antes de usarlos. Las fórmulas: **Με τον όρο «…» εννοούμε…** (con el término «…» entendemos…), **ορίζουμε την … ως …** (definimos … como …), **ο ορισμός της …** (la definición de …), **η έννοια της …** (el concepto de …) y, para evitar un malentendido, **Θα ήθελα να διευκρινίσω ότι…** (quisiera aclarar que…). *ως* es «como», en calidad de: *δουλεύει ως οικονομολόγος* (trabaja como economista). Las practicamos con el pensador de esta semana, **Κορνήλιος Καστοριάδης** (Cornelius Castoriadis): para él, una sociedad es **αυτόνομη** cuando sabe que sus leyes las hizo ella misma y que puede **αμφισβητήσει** (cuestionarlas) y cambiarlas; es **ετερόνομη** cuando cree que vienen «de afuera»: de Dios, de los antepasados o de la historia. Cada sociedad **δημιουργεί** sus instituciones (*η θέσμιση*) y su mundo de ideas y de valores (*το φαντασιακό*, lo imaginario).",
+                "r": "Para explicar una palabra difícil: ***με τον όρο** «αυτονομία» **εννοούμε**…*, con el término «autonomía» entendemos. *Η έννοια* es el concepto, y *ο ορισμός*, la definición.",
                 "table": {"head": ["Griego", "Castellano"], "rows": [
                     ["Με τον όρο «αυτονομία» εννοούμε…", "Con el término «autonomía» entendemos…"],
                     ["Ορίζουμε την αυτονομία ως…", "Definimos la autonomía como…"],
@@ -169,8 +165,7 @@ WEEK = {
                     ["Ο Καστοριάδης δούλεψε *ως* οικονομολόγος και *ως* ψυχαναλυτής.", "Castoriadis trabajó como economista y como psicoanalista."],
                     ["*Θα ήθελα να διευκρινίσω* ότι ο *όρος* «θέσμιση» δεν σημαίνει μόνο τους νόμους.", "Quisiera aclarar que el término «institución» no significa solo las leyes."],
                 ],
-                "warn": "«El término» es *ο όρος*; «la definición», *ο ορισμός*: *με τον όρο «αυτονομία»*, no *με τον ορισμό «αυτονομία»*. Y *ο όρος* es masculino: *με **τον** όρο*, no *με το όρο*. Ojo también con el acento del aoristo de *ορίζω*: *όρισα, όρισε*, en la primera sílaba. (En plural, *οι όροι* son también «las condiciones»: *οι όροι της συμφωνίας*.)",
-                "tip": "*αυτονομία* es *αυτός* (uno mismo) + *νόμος* (ley): «darse la ley a uno mismo». *ετερονομία* lleva *έτερος* (otro), el de «heterogéneo». Y *ορίζω* viene de *όρος*, que primero fue «el mojón, el límite»: *ο ορίζοντας*, el «horizonte», es la línea que limita lo que ves; definir es ponerle límites a una palabra.",
+                "warn": "*Ο όρος* es «el término». En plural, *οι όροι*, son también las condiciones.",
                 "q": [
                     q("«Con el término ‹autonomía› entendemos…» es…", "Με τον όρο «αυτονομία» εννοούμε…", ["Με τον όρο «αυτονομία» εννοούμε…", "Με τον ορισμό «αυτονομία» εννοούμε…", "Με το όρο «αυτονομία» εννοούμε…"],
                       why="*όρος* es «término» y es masculino, *τον όρο*; *ορισμός* es la definición."),
@@ -180,7 +175,7 @@ WEEK = {
             },
             {
                 "h": "Καλησπέρα σας: presentar en público",
-                "r": "Una presentación (*η παρουσίαση*), una charla (*η ομιλία*), una conferencia (*η διάλεξη*) o una ponencia en un congreso (*η εισήγηση* en *το συνέδριο*) tienen la misma **δομή** (estructura), y son los carteles de la semana 49 vistos desde el otro lado: ahora los ponés vos. **Abrir**: *Καλησπέρα σας. Ονομάζομαι… και θα σας μιλήσω για…* **Dar el plan**: *Η ομιλία μου χωρίζεται σε τρεις ενότητες* (se divide en tres secciones). **Mostrar**: *Όπως βλέπετε στη διαφάνεια…* (como ven en la diapositiva), *Στην επόμενη διαφάνεια…* **Pasar de punto**: *Περνάω τώρα στο δεύτερο σημείο.* **Cerrar**: *Συνοψίζοντας, …*, *Σας ευχαριστώ για την προσοχή σας* y *Είμαι στη διάθεσή σας για ερωτήσεις* (quedo a disposición para preguntas). A todo el público (*το ακροατήριο*) le hablás de *εσείς*. Y una advertencia: para presentar a una persona en una reunión, lo normal es **συστήνω**: *Σας συστήνω την Ελένη*; *παρουσιάζω* es para un trabajo, un tema o un proyecto.",
+                "r": "Para presentar algo: ***Καλησπέρα σας. Ονομάζομαι**…* Decí el tema, ***θα σας μιλήσω για***. Decí las partes, ***η ομιλία μου χωρίζεται σε** τρεις ενότητες*. Y cerrá con ***σας ευχαριστώ για την προσοχή σας***.",
                 "table": {"head": ["Momento", "Griego", "Castellano"], "rows": [
                     ["abrir", "Καλησπέρα σας. Θα σας μιλήσω για…", "Buenas tardes. Les voy a hablar de…"],
                     ["el plan", "Η ομιλία μου χωρίζεται σε τρεις ενότητες.", "Mi charla se divide en tres secciones."],
@@ -196,8 +191,7 @@ WEEK = {
                     ["*Περνάω τώρα στο δεύτερο σημείο*: την ανάλυση.", "Paso ahora al segundo punto: el análisis."],
                     ["*Σας ευχαριστώ για την προσοχή σας.* Είμαι στη διάθεσή σας για ερωτήσεις.", "Gracias por su atención. Quedo a su disposición para preguntas."],
                 ],
-                "warn": "«Se divide» es *χωρίζεται*, en pasiva: *Η ομιλία μου χωρίζεται σε τρεις ενότητες*, no *χωρίζει* (eso es «divide» algo). El «se» castellano no se traduce: se vuelve la terminación -εται (semana 28). Y al público, *σας*: *Σας ευχαριστώ για την προσοχή **σας***; *σου* es para una sola persona de confianza.",
-                "tip": "*η διαφάνεια* es *διά* (a través) + *φαίνομαι* (verse): lo que deja ver a través. Es lo «diáfano» del castellano, y por eso la misma palabra es la transparencia de un gobierno y la diapositiva, que antes era una transparencia de verdad, sobre un proyector. *φαίνομαι* es también el del «fenómeno»: lo que se ve.",
+                "warn": "«**Se** divide» es *χωρίζ**εται***, sin traducir el «se».",
                 "q": [
                     q("«Mi charla se divide en tres secciones» es…", "Η ομιλία μου χωρίζεται σε τρεις ενότητες.", ["Η ομιλία μου χωρίζεται σε τρεις ενότητες.", "Η ομιλία μου χωρίζει σε τρεις ενότητες.", "Η ομιλία μου χωρίζεται από τρεις ενότητες."],
                       why="«Se divide» es *-εται*, *χωρίζεται*, y va con *σε*."),
@@ -209,7 +203,7 @@ WEEK = {
             },
             {
                 "h": "Η σύσκεψη και τα πρακτικά: la reunión y las actas",
-                "r": "En una reunión de trabajo (*η σύσκεψη*) se habla en estilo verbal, con *εμείς*: *Συζητήσαμε…, Αποφασίσαμε να…* Pero alguien **κρατάει τα πρακτικά** (toma las actas), y las actas o el informe (*η αναφορά*) se escriben de otra manera: en **pasiva impersonal** (semanas 29 y 42) y en **estilo nominal**. *Συζητήσαμε τον προϋπολογισμό* → *Συζητήθηκε ο προϋπολογισμός* (se discutió el presupuesto). *Αποφασίσαμε να αλλάξουμε τη δομή* → *Αποφασίστηκε η αλλαγή της δομής*. Así las actas no dicen quién habló, sino **qué** se habló y **qué** se decidió. *τα πρακτικά*, en este sentido, va en plural, como «las actas» del castellano. Y *η αναφορά* es el informe, pero también la referencia: *κάνω αναφορά σε* es «hacer referencia a».",
+                "r": "En la reunión decís *συζητήσαμε*, discutimos, y *αποφασίσαμε*, decidimos. En el acta, *τα πρακτικά*, nadie aparece: ***συζητήθηκε** ο προϋπολογισμός*, se discutió el presupuesto; ***αποφασίστηκε** να…*, se decidió.",
                 "table": {"head": ["En la reunión (verbal)", "En las actas (pasiva, nominal)", "Castellano"], "rows": [
                     ["Συζητήσαμε τον προϋπολογισμό.", "Συζητήθηκε ο προϋπολογισμός.", "Se discutió el presupuesto."],
                     ["Αποφασίσαμε να αλλάξουμε τη δομή.", "Αποφασίστηκε η αλλαγή της δομής.", "Se decidió el cambio de la estructura."],
@@ -223,8 +217,7 @@ WEEK = {
                     ["Η *αναφορά* εξηγεί αναλυτικά τα δεδομένα.", "El informe explica los datos en detalle."],
                     ["*Συνοπτικά*: αποφασίσαμε τρία πράγματα.", "Resumiendo: decidimos tres cosas."],
                 ],
-                "warn": "«Tomar actas» no es *παίρνω πρακτικά*: es **κρατάω πρακτικά** (como «llevar» las actas). El «tomar» del castellano se traduce según la frase: *παίρνω απόφαση* (tomar una decisión), pero *κρατάω σημειώσεις / πρακτικά*. Y en las actas no mezcles: si empezaste con *Συζητήθηκε…*, no sigas con *και εμείς αποφασίσαμε*.",
-                "tip": "*τα πρακτικά* vienen de *πράττω* (hacer): «lo hecho, lo actuado», como las «actas» castellanas, que vienen del latín *acta*, «las cosas hechas». Es la misma raíz de *η πράξη*, la «praxis» y la «práctica». Y *η σύσκεψη* es *συν* + *σκέψη* (el pensamiento): «pensar juntos», con la misma raíz del «escéptico», el que examina antes de creer.",
+                "warn": "Tomar una decisión es ***παίρνω** απόφαση*. Tomar notas, ***κρατάω** σημειώσεις*.",
                 "q": [
                     q("«¿Quién toma las actas?» es…", "Ποιος κρατάει τα πρακτικά;", ["Ποιος κρατάει τα πρακτικά;", "Ποιος παίρνει τα πρακτικά;", "Ποιος κρατάει το πρακτικά;"],
                       why="Las actas son neutro plural, *τα πρακτικά*, y se «llevan», *κρατάω*."),

@@ -38,7 +38,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Πρόλογος, κύριο μέρος, επίλογος: el esqueleto de una έκθεση",
-                "r": "En Grecia, la **έκθεση** (la redacción, el ensayo escolar) es la prueba de lengua de los exámenes de ingreso a la universidad y del certificado oficial. Tiene tres partes, como el texto argumentativo que se enseña en la escuela argentina. **Ο πρόλογος** (la introducción): presenta el tema y anuncia tu postura, en cuatro o cinco líneas. **Το κύριο μέρος** (el desarrollo): dos o tres **παράγραφοι** (párrafos), uno por argumento. **Ο επίλογος** (el cierre): resume y concluye; no trae argumentos nuevos. Cada párrafo empieza por **η θεματική περίοδος** (la oración temática: la idea del párrafo en una frase), sigue con **οι λεπτομέρειες** (el desarrollo: ejemplos, datos, explicaciones) y puede cerrar con una frase de remate. Antes del texto final escribís **το προσχέδιο** (el borrador), y después lo **διορθώνεις**. **Το δοκίμιο** es otra cosa: el ensayo literario o filosófico, más libre y más personal, el de Montaigne (*ο Μονταίνιος*).",
+                "r": "Una redacción, *η έκθεση*, tiene tres partes. *Ο πρόλογος* presenta el tema y qué pensás. *Το κύριο μέρος* da dos o tres razones, cada una en su párrafo. *Ο επίλογος* cierra.",
                 "table": {"head": ["Parte", "Griego", "Qué hace"], "rows": [
                     ["introducción", "ο πρόλογος", "presenta el tema y la postura"],
                     ["desarrollo", "το κύριο μέρος", "un párrafo por argumento"],
@@ -53,8 +53,7 @@ WEEK = {
                     ["Στον *επίλογο* δεν φέρνουμε καινούργια επιχειρήματα.", "En el cierre no traemos argumentos nuevos."],
                     ["Ο Μονταίνιος έγραψε τα πρώτα *δοκίμια* στα γαλλικά.", "Montaigne escribió los primeros ensayos en francés."],
                 ],
-                "warn": "*ο πρόλογος* y *ο επίλογος* son falsos amigos a medias. En castellano el «prólogo» lo escribe muchas veces otro y el «epílogo» viene después del final de una novela; en una *έκθεση* son, simplemente, **la introducción y la conclusión**, y los escribís vos. Y *η έκθεση* es femenina («la» redacción) y tiene otros sentidos: *μια έκθεση ζωγραφικής* es una exposición de pintura.",
-                "tip": "*η έκθεση* viene de *εκ* + *θέτω* (poner): «poner afuera», exponer. Es el mismo *θέτω* de «tesis», «síntesis» y «paréntesis». Y *το δοκίμιο* viene de *δοκιμάζω* (probar): igual que el francés *essai* y nuestro «ensayo», un ensayo es un intento.",
+                "warn": "No son nuestros «prólogo» y «epílogo» de los libros. Son la introducción y la conclusión, y las escribís vos.",
                 "q": [
                     q("Un argumento nuevo, ¿va en el *επίλογος*?", "No: el επίλογος resume y concluye, sin nada nuevo.", ["No: el επίλογος resume y concluye, sin nada nuevo.", "Sí: el επίλογος es para los argumentos más fuertes.", "Sí, pero entre paréntesis."],
                       why="El *επίλογος* cierra. Si aparece algo nuevo, ya no hay lugar para defenderlo."),
@@ -66,7 +65,7 @@ WEEK = {
             },
             {
                 "h": "Καταρχάς… εν κατακλείδι: los conectores que cosen el texto",
-                "r": "Un buen texto tiene **συνοχή** (cohesión: las frases están enlazadas, se ve cómo pasa una a la otra) y **συνεκτικότητα** (coherencia: las ideas siguen un orden lógico). La cohesión la dan los **σύνδεσμοι** (conectores). Ya conocés los de la semana 41 (*επιπλέον, ωστόσο, συνεπώς, αφενός… αφετέρου*). Ahora sumá los del texto escrito: **καταρχάς** (en primer lugar, ante todo) para abrir; **ενδεικτικά** (a modo de ejemplo) para dar ejemplos; **αναμφίβολα** (sin duda) para remarcar; **εν ολίγοις** (en pocas palabras) para resumir; **συμπερασματικά** (en conclusión) y **εν κατακλείδι** (para concluir) para cerrar. Y **σχετικά με** + acusativo es «con respecto a»: *σχετικά με την αποχή*; solo, *σχετικά* es «relativamente»: *σχετικά εύκολο*. Un consejo de estilo: no repitas el mismo conector en cada párrafo; para eso están los **συνώνυμα** (sinónimos).",
+                "r": "Para empezar, ***καταρχάς***, en primer lugar. Para seguir, *επιπλέον* y *ωστόσο*. Para achicar, ***εν ολίγοις***, en pocas palabras. Para cerrar, ***εν κατακλείδι***, para concluir.",
                 "table": {"head": ["Para qué", "Griego", "Castellano"], "rows": [
                     ["abrir", "καταρχάς", "en primer lugar, ante todo"],
                     ["sumar", "επιπλέον, επίσης, εξάλλου", "además, también, por otra parte"],
@@ -83,8 +82,7 @@ WEEK = {
                     ["*Εν ολίγοις*: η ψήφος είναι δικαίωμα και ευθύνη.", "En pocas palabras: el voto es un derecho y una responsabilidad."],
                     ["*Εν κατακλείδι*, η αποχή δεν λύνει κανένα πρόβλημα.", "Para concluir, la abstención no resuelve ningún problema."],
                 ],
-                "warn": "*εν κατακλείδι* y *συμπερασματικά* van **al final**, nunca para abrir un texto: el que empieza con ellos dice que ya terminó. Y el «finalmente» castellano no es *τελικά* (al final, resultó que), sino *τέλος* en una lista o *εν κατακλείδι* para cerrar. *εν ολίγοις* es una fórmula culta fija, como *εν τω μεταξύ* (semana 40): no la cambies a *σε λίγους*.",
-                "tip": "*κατακλείδι* tiene adentro *το κλειδί*, la llave: *εν κατακλείδι* es «cerrando con llave». Y *ολίγοι* es «pocos»: la misma raíz de *η ολιγαρχία* (el gobierno de pocos) y del «oligopolio».",
+                "warn": "*Εν κατακλείδι* y ***συμπερασματικά*** van solo al final.",
                 "q": [
                     q("¿Cuál abre el primer argumento?", "Καταρχάς", ["Καταρχάς", "Εν κατακλείδι", "Συμπερασματικά"],
                       why="*Καταρχάς* lleva adentro *αρχή*, comienzo; las otras dos cierran."),
@@ -96,7 +94,7 @@ WEEK = {
             },
             {
                 "h": "Κύριε Διευθυντά: la carta al director y la reseña",
-                "r": "**Η επιστολή** es la carta formal (la personal es *το γράμμα*). La **επιστολή προς τον διευθυντή** de un diario tiene sus fórmulas fijas. Empieza **Κύριε Διευθυντά,** (con el vocativo culto *Διευθυντά*, que hoy casi solo se ve en esta fórmula; también se ve *Κύριε Διευθυντή*). La primera frase dice por qué escribís: **Με αφορμή το άρθρο σας…** (a propósito de su artículo…), **Θα ήθελα να σχολιάσω…** (quisiera comentar…). Después, tu argumento en dos o tres párrafos, y al final **Με εκτίμηση,** (atentamente), tu nombre y tu ciudad. **Η βιβλιοκριτική** (la reseña de un libro) también tiene su orden: los datos (autor, título, editorial, año), un resumen breve **sin contar el final**, la valoración (lo bueno y lo flojo) y una recomendación: *Αξίζει να το διαβάσετε* (vale la pena leerlo).",
+                "r": "Una carta a un diario empieza con ***Κύριε Διευθυντά,*** y dice por qué escribís: ***με αφορμή το άρθρο**…*, a raíz del artículo. Una reseña cuenta de qué trata el libro y termina recomendándolo o no.",
                 "table": {"head": ["Texto", "Empieza", "Termina"], "rows": [
                     ["επιστολή στην εφημερίδα", "Κύριε Διευθυντά, με αφορμή το άρθρο σας…", "Με εκτίμηση, + nombre, ciudad"],
                     ["έκθεση", "Καταρχάς… / Τα τελευταία χρόνια…", "Εν κατακλείδι… / Συμπερασματικά…"],
@@ -109,8 +107,7 @@ WEEK = {
                     ["Ο συγγραφέας γράφει απλά, αλλά ο *επίλογος* είναι λίγο βιαστικός.", "El autor escribe con sencillez, pero el cierre es un poco apurado."],
                     ["*Αξίζει να το διαβάσετε*, ειδικά αν σας ενδιαφέρει η ιστορία.", "Vale la pena leerlo, sobre todo si les interesa la historia."],
                 ],
-                "warn": "A un diario no se le escribe *Αγαπητέ Διευθυντά* («Querido director»): *αγαπητέ* es para alguien que conocés. La fórmula es *Κύριε Διευθυντά,* con coma. Y *επιστολή* no es una carta cualquiera: a tu abuela le mandás *ένα γράμμα*.",
-                "tip": "*η επιστολή* viene de *επιστέλλω*, «enviar»: es nuestra «epístola». Y el mismo *στέλνω* está en *ο απόστολος*, el «apóstol»: el enviado.",
+                "warn": "*Αγαπητέ* es para alguien que conocés. Y *η επιστολή* es la carta formal: a tu abuela le mandás *ένα γράμμα*.",
                 "q": [
                     q("Una carta a un diario empieza…", "Κύριε Διευθυντά,", ["Κύριε Διευθυντά,", "Αγαπητέ μου φίλε,", "Εν κατακλείδι,"],
                       why="*Κύριε Διευθυντά* es la fórmula, con el vocativo antiguo en *-ά*. *Εν κατακλείδι* es para el final."),
@@ -120,7 +117,7 @@ WEEK = {
             },
             {
                 "h": "Τεκμηριώνω, παραθέτω: fundamentar y citar",
-                "r": "En un texto C1 no alcanza con opinar: cada afirmación se **τεκμηριώνει** (se fundamenta) con **τεκμήρια** (pruebas: datos, hechos, ejemplos). **Αιτιολογώ** es justificar: dar el porqué (*αιτιολόγησε την απάντησή σου*: justificá tu respuesta). **Αναπτύσσω** ένα επιχείρημα es desarrollarlo. Y para citar, **παραθέτω** ένα **παράθεμα** (cito una cita), **σε εισαγωγικά** y con su **παραπομπή** (la referencia: autor, obra, página). Fórmulas útiles: *Όπως γράφει ο…*, *Σύμφωνα με…* (semana 42), *Ενδεικτικά αναφέρω…*. Ojo con el aoristo: estos verbos son **compuestos** (preposición + verbo), y el aumento va **entre la preposición y el verbo**: *ανα-πτύσσω → αν-έ-πτυξα*, *παρα-θέτω → παρ-έ-θεσα*. *Συμμετέχω* (participar) hace el pasado con *είχα* adentro: **συμμετείχα**, y en registro culto el subjuntivo *να συμμετάσχω* (en la charla también *να συμμετέχω*).",
+                "r": "Cada cosa que afirmás necesita una prueba: *τεκμηριώνω*, fundamentar; *αιτιολογώ*, dar el porqué; *παραθέτω*, citar las palabras de otro.",
                 "table": {"head": ["Presente", "Aoristo", "να…", "Castellano"], "rows": [
                     ["αναπτύσσω", "ανέπτυξα", "να αναπτύξω", "desarrollar"],
                     ["παραθέτω", "παρέθεσα", "να παραθέσω", "citar"],
@@ -135,8 +132,7 @@ WEEK = {
                     ["Στις εκλογές *συμμετείχε* λίγο παραπάνω από το μισό των ψηφοφόρων.", "En las elecciones participó un poco más de la mitad de los votantes."],
                     ["Κάθε *παράθεμα* μπαίνει σε *εισαγωγικά* και έχει την *παραπομπή* του.", "Cada cita va entre comillas y tiene su referencia."],
                 ],
-                "warn": "El hispanohablante pone el aumento adelante, como en *έγραψα*: *έπαραθεσα*, *έαναπτυξα*. No: en los compuestos va adentro, **pegado al verbo**: *παρέθεσα, ανέπτυξα*. Y *συμμετέχω* no hace *συμμέτεχα*: el pasado es *συμμετείχα*, como *είχα*.",
-                "tip": "*το τεκμήριο* (la prueba) viene de la retórica: para Aristóteles, el *τεκμήριον* es la señal que prueba sin dejar dudas, más fuerte que un simple indicio. Y *παραθέτω* es «poner al lado» (*παρά* + *θέτω*): una cita es la palabra de otro puesta al lado de la tuya.",
+                "warn": "En pasado la *έ-* va adentro: *παρ**έ**θεσα*, *αν**έ**πτυξα*.",
                 "q": [
                     q("El aoristo de *αναπτύσσω* es…", "ανέπτυξα", ["ανέπτυξα", "αναπτύξω", "ανάπτυξη"],
                       why="El aumento va adentro, *αν-έ-πτυξα*, y *-σσω* da *-ξα*."),
@@ -148,7 +144,7 @@ WEEK = {
             },
             {
                 "h": "Άμεση ή αντιπροσωπευτική: las palabras del ensayo político",
-                "r": "El tema clásico de un ensayo C1 es la democracia, y el castellano te regala buena parte del vocabulario, porque es griego: *η ολιγαρχία* (oligarquía), *ο δημαγωγός* (demagogo); otras no se parecen y hay que aprenderlas: *ο λαϊκισμός* (populismo), *η διαφθορά* (corrupción). **Άμεσος** es «directo» y también «inmediato» (*άμεση δημοκρατία*, democracia directa; *άμεση βοήθεια*, ayuda inmediata); su contrario es **έμμεσος** (indirecto). **Ο αντιπρόσωπος** es el representante, y **αντιπροσωπευτικός** «representativo». **Ο ψηφοφόρος** es el votante; **η συμμετοχή** la participación; **η αποχή** la abstención. **Η λογοδοσία** es la rendición de cuentas. Y dos palabras que el castellano casi no usa: **η ισηγορία**, el derecho de todos a hablar en la asamblea, y **η παρρησία**, el valor de decir todo lo que uno piensa, aunque moleste.",
+                "r": "El tema clásico es la democracia: *άμεση*, directa, o *αντιπροσωπευτική*, representativa. Dos que no se parecen a las nuestras: *ο λαϊκισμός*, el populismo, y *η διαφθορά*, la corrupción.",
                 "table": {"head": ["Griego", "Castellano", "De dónde viene"], "rows": [
                     ["η λογοδοσία", "la rendición de cuentas", "λόγος + δίνω: dar razón"],
                     ["ο ψηφοφόρος", "el votante", "ψήφος + φέρω: el que lleva la piedrita"],
@@ -164,8 +160,7 @@ WEEK = {
                     ["Ο *δημαγωγός* λέει στους *ψηφοφόρους* ό,τι θέλουν να ακούσουν.", "El demagogo les dice a los votantes lo que quieren oír."],
                     ["Η *παρρησία* του Σωκράτη δεν άρεσε σε όλους.", "La franqueza de Sócrates no les gustó a todos."],
                 ],
-                "warn": "En castellano el adjetivo va después: «la democracia directa». En griego va **antes**, entre el artículo y el sustantivo: *η άμεση δημοκρατία*, no *η δημοκρατία άμεση*. Y *άμεσα*, el adverbio, muchas veces es «enseguida»: *Απαντήστε άμεσα* (contesten enseguida).",
-                "tip": "*ο δημαγωγός* (δήμος + άγω, conducir) al principio no era un insulto: era el que guiaba al pueblo, como Pericles. Se volvió insulto con los que vinieron después. Y la *ψήφος* era una piedrita: los atenienses votaban con piedras, y de ahí también *ψηφίζω*.",
+                "warn": "El adjetivo va en el medio: *η **άμεση** δημοκρατία*. Y *άμεσα* es también «enseguida».",
                 "q": [
                     q("«La democracia directa» es…", "η άμεση δημοκρατία", ["η άμεση δημοκρατία", "η δημοκρατία άμεση", "η έμμεση δημοκρατία"],
                       why="El adjetivo va adelante, y *άμεση* es «directa»; *έμμεση*, «indirecta»."),
@@ -177,7 +172,7 @@ WEEK = {
             },
             {
                 "h": "Τελεία, άνω τελεία, ερωτηματικό: la puntuación griega",
-                "r": "**Η στίξη** (la puntuación) griega se parece a la nuestra, con tres diferencias que importan. Uno: **το ερωτηματικό** (el signo de pregunta) es **;** — el mismo dibujo que nuestro punto y coma. Dos: nuestro punto y coma se escribe con **η άνω τελεία** (el punto alto, **·**), que separa dos frases muy unidas. Tres: **no hay signos de apertura**: ni «¿» ni «¡»; la pregunta y la exclamación se marcan solo al final. Lo demás: **η τελεία** (.), **το κόμμα** (,), **το θαυμαστικό** (!), **τα εισαγωγικά** (« »: las comillas, las mismas angulares que usamos en libros), **η παρένθεση** ( ) y **η παύλα** (—), que en el diálogo marca quién habla, como en nuestras novelas.",
+                "r": "Tres diferencias con la nuestra. La pregunta se marca con ***;*** y solo al final. Nuestro punto y coma es un punto alto, ***·***. Y no hay signos para abrir, ni «¿» ni «¡».",
                 "table": {"head": ["Signo", "Griego", "Castellano"], "rows": [
                     [".", "η τελεία", "el punto"],
                     [",", "το κόμμα", "la coma"],
@@ -194,8 +189,7 @@ WEEK = {
                     ["Ο Αριστοτέλης λέει ότι ο άνθρωπος είναι *«πολιτικό ζώο»*.", "Aristóteles dice que el hombre es un «animal político»."],
                     ["Τι ωραία ιδέα*!*", "¡Qué linda idea!"],
                 ],
-                "warn": "Si escribís el punto y coma castellano en un texto griego (*Η ψήφος είναι δικαίωμα; είναι…*), el lector ve **una pregunta**. Para separar dos frases unidas, usá la *άνω τελεία* (·) o, más simple, un punto. Y no abras con «¿»: en griego la pregunta solo lleva el *;* final.",
-                "tip": "*το ερωτηματικό* viene de *η ερώτηση* (la pregunta), y *η παρένθεση* es *παρά* + *εν* + *θέση*: «lo puesto adentro, al costado», exactamente nuestro «paréntesis». *η στίξη* viene de *στίζω*, «pinchar, marcar con puntos»: la del «estigma».",
+                "warn": "Si escribís nuestro punto y coma, el que lee ve una pregunta.",
                 "q": [
                     q("En griego, «;» es…", "el signo de pregunta", ["el signo de pregunta", "el punto y coma", "los dos puntos"],
                       why="El «;» griego pregunta. Nuestro punto y coma es un punto alto: *·*."),
@@ -207,7 +201,8 @@ WEEK = {
             },
             {
                 "h": "Διορθώνει, η διόρθωση, το προσχέδιο: la «i» y la «o» que suenan igual",
-                "r": "En griego hay cinco maneras de escribir el sonido «i» (ι, η, υ, ει, οι) y dos de escribir «o» (ο, ω), y el oído no te ayuda: tenés que saber **qué palabra es**. Unas reglas resuelven la mayoría de los casos. **El verbo**: en la persona de *αυτός* (y en la de *εσύ*, -εις) la «i» final es **-ει**: *γράφει, διορθώνει, θα αναπτύξει, να τεκμηριώσει*. **El sustantivo**: los femeninos en -ση, -ξη, -ψη van con **-η** (*η διόρθωση, η έκθεση, η στίξη*), y los neutros como *το κλειδί* con **-ι**. Así, *διορθώνει* (él corrige) y *η διόρθωση* (la corrección) suenan casi igual y se escriben distinto. **Los verbos en -ίζω** llevan casi todos ι: *αρχίζω, γυρίζω, συνοψίζω* (unos pocos van con ει, como *δανείζω*, prestar). **Los verbos en -ώνω** van con ω: *διορθώνω, τεκμηριώνω, τελειώνω*. **La «o» final**: la persona *εγώ* del verbo termina en **-ω** (*γράφω, μπορώ, αιτιολογώ*); el neutro termina en **-ο** (*το προσχέδιο, το τεκμήριο, το συνώνυμο*).",
+                "r": "La «i» se escribe de cinco maneras y suenan igual. Mirá qué palabra es. Si es un verbo con «él», *-ει*: *διορθών**ει***. Si es una cosa con *η*, *-η*: *η διόρθωσ**η***. Si es una cosa con *το*, *-ι*: *το σπίτ**ι***.",
+                "p": ["Con la «o», igual. El verbo con «yo» lleva *-ω*, *γράφ**ω***, y la cosa con *το*, *-ο*, *το βιβλί**ο***."],
                 "table": {"head": ["Qué es", "Se escribe", "Ejemplos"], "rows": [
                     ["verbo, persona αυτός", "-ει", "διορθώνει, γράφει, να αναπτύξει"],
                     ["verbo, persona εσύ", "-εις", "διορθώνεις, θα γράψεις"],
@@ -223,9 +218,7 @@ WEEK = {
                     ["*Αιτιολογώ* την άποψή μου με ένα *τεκμήριο*.", "Justifico mi punto de vista con una prueba."],
                     ["Η *έκθεση* είχε καλή *στίξη*, αλλά δύο λάθη *ορθογραφίας*.", "La redacción tenía buena puntuación, pero dos errores de ortografía."],
                 ],
-                "warn": "El error típico es mezclar: *διορθώνη* (con la η del sustantivo) o *η διόρθωσει* (con la ει del verbo). Preguntate qué palabra es: si le podés poner *αυτός* delante, es verbo y va -ει; si le ponés *η*, es sustantivo y va -η. Y *το προσχέδιο* no lleva ω: la ω final es de verbo.",
                 "more": ["Hay pares que suenan casi igual: *θα απαντήσει* (va a contestar) y *η απάντηση* (la respuesta), *να λύσει* y *η λύση*. Detrás de *θα, να, έχει, πριν, όταν* o *αν* va el verbo, *-ει*; con un artículo o un adjetivo, el sustantivo, *-η*."],
-                "tip": "*η ορθογραφία* es *ορθός* (recto, correcto) + *γράφω*: «escribir derecho», nuestra «ortografía». El mismo *ορθός* está en «ortodoxo» (la opinión recta) y en «ortopedia» (enderezar al chico, *παις*).",
                 "q": [
                     q("«Él corrige» es…", "διορθώνει", ["διορθώνει", "διορθώνη", "διορθώνι"],
                       why="La terminación de «él» es siempre *-ει*."),
@@ -237,7 +230,8 @@ WEEK = {
             },
             {
                 "h": "Συμμετοχή, πρόγραμμα, σχολείο: las dobles y el -είο",
-                "r": "**Las consonantes dobles.** El griego escribe dobles que se pronuncian simples: *η θάλασσα, το γράμμα, αλλά*. El castellano las perdió casi todas, y ahí está la trampa: «programa» tiene una m, pero *το πρόγραμμα* tiene dos; «coma» y «sílaba», una, pero *το κόμμα* y *η συλλαβή*, dos. Dos pistas. Una: **συν-** delante de μ se vuelve **συμ-μ** y delante de λ, **συλ-λ**: *η συμμετοχή, συμμετέχω* (συν + μετέχω), *η συλλογή* (συν + λέγω). Dos: muchos sustantivos en **-μμα** vienen de un verbo con φ, β o π: *γράφω → το γράμμα, το πρόγραμμα*; *κόβω → το κόμμα* (lo cortado). Pero *το θέμα, το σύστημα* tienen una sola μ. Y otras dobles que tenés que saber: *αναπτύσσω*, *η παρρησία*, *η Ελλάδα*. **-είο / -ιο.** Los neutros con el acento en esa «i», que casi siempre nombran un lugar, van con **-είο**: *το σχολείο, το γραφείο, το μουσείο, το υπουργείο, το φαρμακείο*. Cuando la «i» no lleva acento, casi siempre es **-ιο**: *το προσχέδιο, το τεκμήριο, το δοκίμιο, το εργαστήριο*. La excepción que más vas a usar: *το βιβλίο*, con ι y acento.",
+                "r": "El griego conserva letras dobles que nosotros perdimos: *το πρόγρα**μμ**α*, *το κό**μμ**α*, *η συ**λλ**αβή*, *η συ**μμ**ετοχή*. Suenan simples, así que hay que saberlas.",
+                "p": ["Los lugares terminan en *-είο*, con la fuerza en la *ί*: *το σχολ**είο***, *το νοσοκομ**είο***. Si la fuerza está antes, es *-ιο*: *το προσχέδ**ιο***."],
                 "table": {"head": ["Regla", "Ejemplos", "Castellano"], "rows": [
                     ["συν + μ → συμμ", "η συμμετοχή, συμμετέχω", "participación (una m)"],
                     ["συν + λ → συλλ", "η συλλογή, η συλλαβή", "colección, sílaba"],
@@ -253,8 +247,7 @@ WEEK = {
                     ["Το *προσχέδιο* είναι στο *γραφείο*, δίπλα στο *βιβλίο*.", "El borrador está en la oficina, al lado del libro."],
                     ["Στο *εργαστήριο* γράφουμε ένα *δοκίμιο* κάθε εβδομάδα.", "En el taller escribimos un ensayo por semana."],
                 ],
-                "warn": "El castellano te tira para la simple: *συμετοχή*, *πρόγραμα*, *κόμα*. En griego son **συμμετοχή, πρόγραμμα, κόμμα**. Y no generalices la doble: *το θέμα, το σύστημα, το πρόβλημα* tienen una sola μ. Con -είο / -ιο, mirá el acento: *σχολείο* (acento en la «i») con ει; *προσχέδιο* (acento antes) con ι.",
-                "tip": "*η συλλαβή* (συν + λαμβάνω, «tomar juntas» las letras) es nuestra «sílaba»: el latín la tomó con dos l y el castellano se quedó con una. Lo mismo *το πρόγραμμα* (lo escrito antes, *προ* + *γράφω*): el castellano simplificó, el griego no.",
+                "warn": "No todas llevan dos. *Το θέ**μ**α* y *το πρόβλη**μ**α* tienen una.",
                 "q": [
                     q("«La participación» es…", "η συμμετοχή", ["η συμμετοχή", "η συμετοχή", "η σημμετοχή"],
                       why="Una *μ* es del *συμ-* y la otra, de *μετοχή*: van las dos."),

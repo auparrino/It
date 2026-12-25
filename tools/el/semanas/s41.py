@@ -33,7 +33,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Επιπλέον, εξάλλου, άλλωστε: sumar un argumento",
-                "r": "Mirá: *Το σπίτι είναι μεγάλο. Επιπλέον, είναι κοντά στη θάλασσα.* El castellano diría «además». El griego tiene tres palabras para eso. **επιπλέον** suma un argumento nuevo, del mismo peso que el anterior; es la más común en lo escrito y va al principio de la oración, con coma. **εξάλλου** suma un argumento que remata, «por otra parte», «además». **άλλωστε** agrega una razón que cierra la discusión, como el rioplatense «total» o «al fin y al cabo»: *Μη στενοχωριέσαι, άλλωστε δεν ήταν δικό σου λάθος.* Entre *εξάλλου* y *άλλωστε* la diferencia es mínima y muchas veces sirven las dos. Para precisar, dos más: **ειδικά** (especialmente) y **κυρίως** (principalmente, sobre todo).",
+                "r": "*Επιπλέον* es «además», para sumar una razón nueva: *το σπίτι είναι μεγάλο. **Επιπλέον**, είναι κοντά στη θάλασσα*. *Εξάλλου* remata, «por otra parte». *Άλλωστε* recuerda algo que ya se sabe, «al fin y al cabo».",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["επιπλέον", "además (otro argumento)", "Επιπλέον, το σχέδιο είναι φτηνό."],
                     ["εξάλλου", "por otra parte, además", "Δεν θέλω να βγω. Εξάλλου, είναι αργά."],
@@ -48,8 +48,7 @@ WEEK = {
                     ["Μου αρέσει η Ελλάδα, *ειδικά* τα νησιά.", "Me gusta Grecia, especialmente las islas."],
                     ["Στο νησί ζουν *κυρίως* ψαράδες.", "En la isla viven sobre todo pescadores."],
                 ],
-                "warn": "El castellano tiene un solo «además» para todo y empuja a usar siempre *και*: en un texto de opinión, una cadena de *και… και… και* suena a chico contando un cuento. Para sumar un argumento, empezá la oración con *Επιπλέον,* o *Εξάλλου,*. Y no confundas *επιπλέον* con *επίσης* (también): *επίσης* suma un dato; *επιπλέον* suma un argumento.",
-                "tip": "*επιπλέον* tiene adentro *πλέον*, «más», el mismo de *πλεονέκτημα* (ventaja: «tener más») y de «pleonasmo», decir de más («subir para arriba»).",
+                "warn": "Un texto con *και… και… και* suena a chico contando un cuento.",
                 "more": ["*επιπλέον* también funciona como adjetivo que no cambia, «extra, adicional»: *επιπλέον χρήματα, μια επιπλέον μέρα*."],
                 "q": [
                     q("«Además, es barato» (otro argumento):", "Επιπλέον, είναι φτηνό.", ["Επιπλέον, είναι φτηνό.", "Ωστόσο, είναι φτηνό.", "Επομένως, είναι φτηνό."],
@@ -60,7 +59,7 @@ WEEK = {
             },
             {
                 "h": "Όχι μόνο… αλλά και: «no solo… sino también»",
-                "r": "Fijate en estas dos: *Δεν μιλάει μόνο αγγλικά αλλά και ισπανικά* y *Όχι μόνο οι νέοι αλλά και οι μεγάλοι*. Es el «no solo… sino también» del castellano, armado igual: **όχι μόνο** (o **δεν** + verbo + **μόνο**) en la primera mitad, **αλλά και** en la segunda. La sorpresa: el castellano tiene «pero» y «sino», y el griego tiene una sola palabra para las dos, **αλλά**. «No es tonto sino vago» es *Δεν είναι χαζός αλλά τεμπέλης*; «es caro pero lindo» es *Είναι ακριβό αλλά ωραίο*. Lo que le da el sentido de «también» es el **και**.",
+                "r": "«No solo… sino también» es ***όχι μόνο** … **αλλά και***: ***όχι μόνο** οι νέοι **αλλά και** οι μεγάλοι*. Con un verbo, ***δεν** μιλάει **μόνο** αγγλικά **αλλά και** ισπανικά*.",
                 "table": {"head": ["Castellano", "Griego", "Ejemplo"], "rows": [
                     ["no solo X sino también Y", "όχι μόνο X αλλά και Y", "Όχι μόνο οι νέοι αλλά και οι μεγάλοι."],
                     ["no + verbo + solo… sino también", "δεν + verbo + μόνο… αλλά και", "Δεν μιλάει μόνο αγγλικά αλλά και ισπανικά."],
@@ -73,8 +72,7 @@ WEEK = {
                     ["Ο Βενιζέλος *δεν* ήταν *μόνο* πολιτικός *αλλά και* δικηγόρος.", "Venizelos no solo era político sino también abogado."],
                     ["Το σχέδιο *όχι μόνο* είναι ακριβό *αλλά και* δεν θα λύσει το πρόβλημα.", "El plan no solo es caro sino que además no va a resolver el problema."],
                 ],
-                "warn": "Dos tropiezos. Uno: olvidarte el *και*: *όχι μόνο οι νέοι αλλά οι μεγάλοι* quiere decir otra cosa («no solo los jóvenes: los grandes»). Dos: traducir «sino también» palabra por palabra con *επίσης*; lo natural es *αλλά και*.",
-                "tip": "*μόνο* es «solo»: de la misma familia salen «monólogo» (habla uno solo), «monopolio» (vende uno solo) y «monarquía», *η μοναρχία*, el poder (*αρχή*) de uno solo.",
+                "warn": "No te olvides del *και*. Sin él dice otra cosa: «no los jóvenes, sino los grandes».",
                 "q": [
                     q("«No solo él sino también ella» es…", "Όχι μόνο αυτός αλλά και αυτή.", ["Όχι μόνο αυτός αλλά και αυτή.", "Όχι μόνο αυτός αλλά αυτή.", "Όχι μόνο αυτός και αυτή."],
                       why="La segunda mitad lleva las dos palabras, *αλλά και*: «sino también»."),
@@ -84,7 +82,7 @@ WEEK = {
             },
             {
                 "h": "Ωστόσο, εντούτοις, παρ' όλα αυτά, αντίθετα: oponer",
-                "r": "*αλλά* y *όμως* ya los conocés. Para escribir con más peso, al principio de la oración: **ωστόσο** (sin embargo), la más común; **εντούτοις** (no obstante), más formal; **παρ' όλα αυτά** (a pesar de todo, aun así), cuando algo pasa *pese a* lo anterior. Y **αντίθετα** (por el contrario) para poner dos cosas una frente a la otra: *Ο Νίκος μιλάει πολύ· αντίθετα, ο αδερφός του δεν λέει τίποτα.* Ojo con la diferencia entre *παρ' όλα αυτά* y *παρόλο που* (semana 35): *παρόλο που* es «aunque» y abre una oración (*Παρόλο που έβρεχε, βγήκαμε*); *παρ' όλα αυτά* es «aun así» y va solo, después de un punto o de una coma (*Έβρεχε. Παρ' όλα αυτά, βγήκαμε*).",
+                "r": "Al escribir, «sin embargo» es *ωστόσο*, y más formal, *εντούτοις*. «Aun así», *παρ' όλα αυτά*: *βρέχει. **Παρ' όλα αυτά**, θα βγω*. Y «en cambio», para comparar dos, *αντίθετα*.",
                 "table": {"head": ["Griego", "Castellano", "Cómo va"], "rows": [
                     ["ωστόσο", "sin embargo", "Έβρεχε. Ωστόσο, βγήκαμε."],
                     ["εντούτοις", "no obstante (formal)", "Η κυβέρνηση υποσχέθηκε αλλαγές. Εντούτοις, τίποτα δεν άλλαξε."],
@@ -98,8 +96,7 @@ WEEK = {
                     ["Ήταν άρρωστος. *Παρ' όλα αυτά*, πήγε στη δουλειά.", "Estaba enfermo. Aun así, fue al trabajo."],
                     ["Ο Νίκος είναι συντηρητικός· *αντίθετα*, η αδερφή του είναι φιλελεύθερη.", "Nikos es conservador; por el contrario, su hermana es liberal."],
                 ],
-                "warn": "El error típico es cruzar «aunque» y «aun así»: *Παρ' όλα αυτά βρέχει, θα βγω* está mal; es *Παρόλο που βρέχει, θα βγω* o *Βρέχει. Παρ' όλα αυτά, θα βγω*. Y *αντίθετα* no es «sin embargo»: no sirve para «estaba cansado; sin embargo, fue», porque ahí no hay dos cosas opuestas sino una que pasa pese a la otra: va *ωστόσο*.",
-                "tip": "*παρ' όλα αυτά* es *παρά* + *όλα αυτά*, «contra todo eso». Es el mismo *παρά* de «paradoja»: lo que va contra la opinión (*δόξα*) de todos. Se escribe también *παρόλα αυτά*, todo junto.",
+                "warn": "*Παρ' όλα αυτά* va solo, con una coma. «Aunque llueve», con el verbo detrás, es *παρόλο που*.",
                 "q": [
                     q("«Estaba cansada. Aun así, salió.» *Ήταν κουρασμένη. ___, βγήκε.*", "Παρ' όλα αυτά", ["Παρ' όλα αυτά", "Παρόλο που", "Επιπλέον"],
                       why="*Παρ' όλα αυτά* va solo, después del punto. *Παρόλο που* necesita su verbo: «aunque»."),
@@ -111,7 +108,8 @@ WEEK = {
             },
             {
                 "h": "Αφενός… αφετέρου: «por un lado… por el otro»",
-                "r": "*Αφενός είναι φτηνό, αφετέρου είναι κοντά στο κέντρο.* Es el «por un lado… por el otro» del castellano, pero con una diferencia: en castellano casi siempre opone dos cosas; en griego **αφενός… αφετέρου** muchas veces suma dos aspectos o dos razones que empujan para el mismo lado. Si querés oponer, agregá *όμως* en la segunda mitad: *Αφενός είναι φτηνό, αφετέρου όμως είναι μακριά.* Las dos piezas van juntas: si abrís con *αφενός*, cerrá con *αφετέρου*. En la conversación se dice más *από τη μία… από την άλλη*; *αφενός… αφετέρου* es de lo escrito y de los discursos.",
+                "r": "«Por un lado, por el otro»: ***αφενός** είναι φτηνό, **αφετέρου** είναι κοντά στο κέντρο*. En griego suma dos razones para el mismo lado.",
+                "p": ["Si una va en contra de la otra, agregá *όμως*: ***αφετέρου όμως** είναι μακριά*."],
                 "table": {"head": ["Para qué", "Griego", "Ejemplo"], "rows": [
                     ["dos razones que se suman", "αφενός… αφετέρου", "Το μέτρο αφενός είναι φτηνό, αφετέρου είναι γρήγορο."],
                     ["dos lados opuestos", "αφενός… αφετέρου όμως", "Αφενός θέλω να μείνω, αφετέρου όμως μου λείπει η οικογένειά μου."],
@@ -123,8 +121,7 @@ WEEK = {
                     ["*Αφενός* συμφωνώ μαζί σου, *αφετέρου* έχω μια αντίρρηση.", "Por un lado estoy de acuerdo con vos, por el otro tengo una objeción."],
                     ["*Από τη μία* θέλω να πάω, *από την άλλη* δεν έχω χρόνο.", "Por un lado quiero ir, por el otro no tengo tiempo."],
                 ],
-                "warn": "No dejes *αφενός* solo, ni lo cierres con otro conector: *Αφενός είναι όμορφη, επιπλέον είναι ακριβή* está mal; la segunda mitad es *αφετέρου*. Y no lo armes palabra por palabra desde el castellano («por un lado» no es *από μια πλευρά*): en lo escrito, *αφενός*; en la charla, *από τη μία*.",
-                "tip": "*αφετέρου* viene de un griego antiguo que quería decir «desde el otro»: *έτερος* es «el otro», el de «heterogéneo» (de otro género), «heterodoxo» (de otra opinión) y «heterosexual».",
+                "warn": "Van siempre los dos. Al hablar se dice *από τη μία… από την άλλη*.",
                 "q": [
                     q("*Αφενός είναι φτηνό, ___ είναι κοντά.*", "αφετέρου", ["αφετέρου", "επιπλέον", "επομένως"],
                       why="*Αφενός* anuncia dos mitades, y la segunda se abre siempre con *αφετέρου*."),
@@ -134,7 +131,7 @@ WEEK = {
             },
             {
                 "h": "Επομένως, συνεπώς: sacar la conclusión",
-                "r": "Para «por lo tanto» ya conocés *άρα* y *γι' αυτό*. En lo escrito y en un debate se usan además **επομένως** y **συνεπώς** (por consiguiente), al principio de la oración y con coma: *Δεν υπάρχει πλειοψηφία. Επομένως, θα γίνουν νέες εκλογές.* Lo importante es no cruzar la **causa** y la **consecuencia**: *γιατί* y *επειδή* traen la causa (el porqué); *επομένως, συνεπώς, άρα* traen la consecuencia (lo que sale de ahí). Y para cerrar un razonamiento: **καταλήγω σε** (llegar a, terminar en) y **το συμπέρασμα** (la conclusión): *Καταλήξαμε στο συμπέρασμα ότι…*",
+                "r": "Para «por lo tanto», al escribir, ***επομένως*** o ***συνεπώς***: *δεν υπάρχει πλειοψηφία. **Επομένως**, θα γίνουν νέες εκλογές*.",
                 "table": {"head": ["Griego", "Registro", "Ejemplo"], "rows": [
                     ["γι' αυτό", "de todos los días", "Ήμουν άρρωστος, γι' αυτό δεν ήρθα."],
                     ["άρα", "común, oral y escrito", "Δεν έχει λεφτά, άρα δεν θα έρθει."],
@@ -149,8 +146,7 @@ WEEK = {
                     ["Μετά από πολλές ώρες *καταλήξαμε* σε μια συμφωνία.", "Después de muchas horas llegamos a un acuerdo."],
                     ["*Κατέληξα* στο *συμπέρασμα* ότι δεν αξίζει.", "Llegué a la conclusión de que no vale la pena."],
                 ],
-                "warn": "«Por lo tanto» no se traduce palabra por palabra: va *επομένως* o *συνεπώς*. Y no pongas *γιατί* donde va la consecuencia: *Βρέχει, γιατί θα μείνουμε σπίτι* dice que llueve *porque* nos quedamos en casa; lo que querés es *Βρέχει, επομένως θα μείνουμε σπίτι*. En el aoristo de *καταλήγω* el aumento va adentro: *κατέληξα*, como *ανέβαλα* y *μετέφρασα* (semana 39).",
-                "tip": "*επομένως* sale de un verbo antiguo, *έπομαι*, «seguir»: es «lo que sigue». Y *συνεπώς* es de la misma familia (*η συνέπεια*, la consecuencia). La raíz griega de *έπομαι* y la latina de *sequor* («seguir», «consecuencia», «secuela») son primas: vienen de la misma palabra indoeuropea.",
+                "warn": "Traen lo que sale de algo. La causa va con *γιατί* o *επειδή*. Si las cruzás, decís que llueve porque te quedaste en casa.",
                 "q": [
                     q("La causa va con…", "γιατί", ["γιατί", "επομένως", "συνεπώς"],
                       why="*γιατί* trae la causa; *επομένως* y *συνεπώς* traen la consecuencia."),
@@ -160,7 +156,7 @@ WEEK = {
             },
             {
                 "h": "Το επιχείρημα, η άποψη: las palabras del debate",
-                "r": "Un debate tiene sus palabras, y muchas son primas del castellano. **η άποψη** es el punto de vista (*κατά την άποψή μου*, «en mi opinión»); **το επιχείρημα**, el argumento; **η αντίρρηση**, la objeción (*Δεν έχω καμία αντίρρηση*, «no tengo ningún problema»); **το πλεονέκτημα** y **το μειονέκτημα**, la ventaja y la desventaja; **η αιτία**, la causa; **το παράδειγμα**, el ejemplo (*για παράδειγμα*). Y los verbos para contar lo que dice cada uno, casi todos con *ότι*: **τονίζω ότι** (recalcar), **επισημαίνω ότι** (señalar), **αποδεικνύω ότι** (demostrar); **απορρίπτω** + acusativo (rechazar). Varios llevan el aumento adentro, como los de la semana 39: *απέδειξα, απέρριψα, κατέληξα*; pero solo cuando el acento cae ahí: *αποδείξαμε, απορρίψαμε, καταλήξαμε*.",
+                "r": "*Η άποψη*, el punto de vista; *το επιχείρημα*, el argumento; *η αντίρρηση*, la objeción; *το πλεονέκτημα* y *το μειονέκτημα*, la ventaja y la desventaja. Para opinar, ***κατά την άποψή μου***.",
                 "table": {"head": ["Verbo", "Aoristo", "Ejemplo"], "rows": [
                     ["τονίζω (recalcar)", "τόνισα", "Ο υπουργός τόνισε ότι η κατάσταση είναι δύσκολη."],
                     ["επισημαίνω (señalar)", "επισήμανα", "Η δασκάλα επισήμανε τα λάθη μας."],
@@ -176,8 +172,7 @@ WEEK = {
                     ["Η Βουλή *απέρριψε* την πρόταση της αντιπολίτευσης.", "El parlamento rechazó la propuesta de la oposición."],
                     ["Αν δεν έχετε *αντίρρηση*, ξεκινάμε.", "Si no tienen objeción, empezamos."],
                 ],
-                "warn": "Cuidado con un falso par: *το επιχείρημα* es «el argumento», pero *η επιχείρηση* es «la empresa». Y *η άποψη* no es *η όψη* (el aspecto, la cara). Los neutros en -μα hacen el plural como *το μάθημα*: *τα επιχειρήματα, τα πλεονεκτήματα, των μειονεκτημάτων*.",
-                "tip": "*τονίζω* sale de *ο τόνος*, el acento que escribís en cada palabra: recalcar es «ponerle el acento» a una idea. Y *μειονέκτημα* tiene adentro *μείον*, «menos», el signo de la resta en griego: *πέντε μείον δύο*.",
+                "warn": "*Το επιχείρημα* es el argumento, y *η επιχείρηση*, la empresa.",
                 "q": [
                     q("«el argumento» es…", "το επιχείρημα", ["το επιχείρημα", "η επιχείρηση", "η αντίρρηση"],
                       why="*Το επιχείρημα* es la razón que das. *Η επιχείρηση* es la empresa, y *η αντίρρηση*, la objeción."),
@@ -187,7 +182,7 @@ WEEK = {
             },
             {
                 "h": "Ενδέχεται να, είναι πιθανό να: lo posible y lo probable",
-                "r": "«Es probable que llueva», «puede que llegue tarde»: el castellano pone «que» + subjuntivo. El griego pone **να**: *Είναι πιθανό να βρέξει. Μπορεί να αργήσω.* La forma formal de «puede que» es **ενδέχεται να**: se ve en los diarios, en los avisos y en los discursos (*Ενδέχεται να γίνουν πρόωρες εκλογές*). Es impersonal: no cambia con la persona, igual que *πρέπει*: *ενδέχεται να αργήσω, ενδέχεται να αργήσουμε*. Para lo que parece, **φαίνεται ότι** (semana 28). Y entre todas, una escala, de lo seguro a lo dudoso.",
+                "r": "«Es probable que llueva» es ***είναι πιθανό να** βρέξει*. «Puede que», ***μπορεί να***, y en los diarios, ***ενδέχεται να***. Las tres con *να*.",
                 "table": {"head": ["Qué tan seguro", "Griego", "Ejemplo"], "rows": [
                     ["seguro", "σίγουρα, προφανώς", "Προφανώς θα έρθει."],
                     ["muy probable", "πιθανότατα, μάλλον", "Μάλλον θα έρθει."],
@@ -203,8 +198,7 @@ WEEK = {
                     ["*Φαίνεται ότι* η αντιπολίτευση δεν έχει σχέδιο.", "Parece que la oposición no tiene plan."],
                     ["*Μάλλον* θα μείνω σπίτι απόψε.", "Probablemente me quede en casa esta noche."],
                 ],
-                "warn": "El «que» del castellano empuja a *ότι*: *ενδέχεται ότι* está mal, y *είναι πιθανό ότι θα βρέξει*, aunque se oye, es mucho menos común; lo natural es *να*: *ενδέχεται να βρέξει, είναι πιθανό να βρέξει*. Y *ενδέχεται* no se conjuga: «puede que yo venga» es *ενδέχεται να έρθω*, no *ενδέχομαι*.",
-                "tip": "*πιθανός* viene de *πείθω*, «convencer»: lo probable es lo que convence. Del mismo verbo sale *η πίστη*, la fe.",
+                "warn": "*Ενδέχεται* no cambia nunca: *ενδέχεται να **έρθω***, puede que yo vaya.",
                 "q": [
                     q("«Es probable que llueva» es…", "Είναι πιθανό να βρέξει.", ["Είναι πιθανό να βρέξει.", "Είναι πιθανό ότι βρέξει.", "Είναι πιθανό αν βρέξει."],
                       why="Lo posible va con *να*; *ότι* es para lo que se afirma."),
@@ -214,7 +208,7 @@ WEEK = {
             },
             {
                 "h": "Προφανώς, αμφιβάλλω αν: lo evidente y lo dudoso",
-                "r": "En las dos puntas de la escala: **προφανώς** (evidentemente), y también *σίγουρα* (seguro), *χωρίς αμφιβολία* (sin duda); y **αμφιβάλλω** (dudar), con su sustantivo **η αμφιβολία** (la duda). Acá el castellano hace tropezar: «dudo que venga» lleva subjuntivo, pero en griego *αμφιβάλλω* va con **αν**, como una pregunta indirecta: *Αμφιβάλλω αν θα έρθει* («dudo si va a venir»). Al revés, «no dudo que» es una certeza y va con **ότι**: *Δεν αμφιβάλλω ότι θα τα καταφέρεις.* Igual *δεν υπάρχει αμφιβολία ότι…* Y *προφανώς*, como «evidentemente», puede ser irónico: *Προφανώς δεν διάβασες το μήνυμά μου.*",
+                "r": "***Προφανώς*** es «evidentemente», y ***χωρίς αμφιβολία***, «sin duda». Dudar es ***αμφιβάλλω αν***: ***αμφιβάλλω αν** θα έρθει*, dudo que venga.",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["προφανώς", "evidentemente", "Προφανώς έχεις δίκιο."],
                     ["χωρίς αμφιβολία", "sin duda", "Χωρίς αμφιβολία, είναι το καλύτερο επιχείρημα."],
@@ -228,8 +222,7 @@ WEEK = {
                     ["*Χωρίς αμφιβολία*, αυτό είναι το καλύτερο επιχείρημα.", "Sin duda, ese es el mejor argumento."],
                     ["*Προφανώς* δεν διάβασες το μήνυμά μου.", "Evidentemente no leíste mi mensaje."],
                 ],
-                "warn": "«Dudo que venga» no es *Αμφιβάλλω να έρθει*: el castellano pone subjuntivo, el griego pone *αν*: *Αμφιβάλλω αν θα έρθει*. Y fijate en el aoristo, con el aumento adentro: *αμφέβαλα*, no *αμφίβαλα*.",
-                "tip": "*αμφιβάλλω* es *αμφί* («a los dos lados», el de «anfiteatro» y «anfibio», que vive en el agua y en la tierra) + *βάλλω* («tirar»): dudar es que la cabeza tire para los dos lados. Y *προφανώς* es de la familia de *φαίνομαι* («aparecer»), como «fenómeno», lo que se muestra: lo evidente es lo que está a la vista.",
+                "warn": "Nuestro «que venga» tienta con *να*. Acá va *αν*, como una pregunta.",
                 "q": [
                     q("«Dudo que venga» es…", "Αμφιβάλλω αν θα έρθει.", ["Αμφιβάλλω αν θα έρθει.", "Αμφιβάλλω να έρθει.", "Αμφιβάλλω γιατί θα έρθει."],
                       why="*Αμφιβάλλω αν* + *θα*: la duda es una pregunta de sí o no. En castellano va un subjuntivo."),
@@ -239,7 +232,7 @@ WEEK = {
             },
             {
              "h": "Το να ζεις, το ότι ήρθες: una oración hecha sustantivo",
-             "r": "Con **το** adelante, una oración entera pasa a ser el tema, como nuestro «**el** vivir solo» o «**el hecho de que** viniste». **Το να** + verbo es una **idea**, algo que se podría hacer: *Το να ζεις μόνος δεν είναι εύκολο.* **Το ότι** (o *το γεγονός ότι*) es un **hecho**, algo que pasó: *Το ότι ήρθες σημαίνει πολλά.*",
+             "r": "Con *το* adelante, una frase entera pasa a ser el tema. Una idea, ***το να ζεις** μόνος δεν είναι εύκολο*, vivir solo no es fácil. Un hecho, ***το ότι ήρθες** σημαίνει πολλά*, que hayas venido significa mucho.",
              "table": {
               "head": [
                "Griego",
@@ -287,7 +280,7 @@ WEEK = {
                "El hecho de que no contestó dice mucho."
               ]
              ],
-             "warn": "El griego no tiene infinitivo: «encontrar trabajo», como tema, es *το να βρ**εις** δουλειά*, con el verbo en «vos», que ahí vale por «uno».",
+             "warn": "«Vivir» no existe sin persona. Va con el final de «vos», que ahí quiere decir cualquiera: *ζ**εις***.",
              "q": [
               {
                "prompt": "«Encontrar casa es difícil» es…",

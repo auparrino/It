@@ -32,7 +32,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Κυριολεκτικά και μεταφορικά: lo que dice y lo que quiere decir",
-                "r": "En castellano decís «llueve a cántaros» y nadie piensa en cántaros; decís «me caí de espaldas» y no te caíste. Eso es una expresión idiomática (*η έκφραση*): un grupo de palabras que juntas quieren decir otra cosa. El griego tiene las suyas, y casi nunca coinciden palabra por palabra con las nuestras: *βρέχει καρεκλοπόδαρα* es «llueven patas de silla», *πέφτω από τα σύννεφα* es «me caigo de las nubes», *τρώω πόρτα* es «como puerta». Lo que dicen las palabras es el sentido literal (*κυριολεκτικά*); lo que quiere decir la frase, el figurado (*μεταφορικά*, de *η μεταφορά*, la metáfora). La regla de oro: **una expresión se aprende entera**, con su imagen, y no se traduce palabra por palabra en ninguna de las dos direcciones.",
+                "r": "***Βρέχει καρεκλοπόδαρα***, llueven patas de silla, es «llueve a cántaros». ***Έπεσα από τα σύννεφα***, me caí de las nubes, es «no lo podía creer». Se aprenden enteras.",
                 "table": {"head": ["Expresión", "Literal", "Quiere decir"], "rows": [
                     ["τα κάνω θάλασσα", "«las hago mar»", "arruinarlo todo, embarrarla"],
                     ["πέφτω από τα σύννεφα", "«me caigo de las nubes»", "no poder creerlo"],
@@ -46,8 +46,7 @@ WEEK = {
                     ["Πήγα να μιλήσω με τον διευθυντή, αλλά *έφαγα πόρτα*.", "Fui a hablar con el director, pero no me recibió."],
                     ["Ο καθηγητής είδε το λάθος, αλλά *έκανε τα στραβά μάτια*.", "El profesor vio el error, pero hizo la vista gorda."],
                 ],
-                "warn": "El error típico es traducir la expresión castellana palabra por palabra: «llueve a cántaros» no es *βρέχει κανάτες*, y «me caí de espaldas» dicho así no lo entiende nadie como sorpresa. Y al revés: si un griego te dice *έφαγα πόρτα*, no comió nada. Ante una frase que no tiene sentido literal, sospechá una expresión.",
-                "tip": "*η μεταφορά* es la «metáfora» del castellano: *μετά* (más allá) + *φέρω* (llevar), «llevar el sentido a otro lado». En griego es también el transporte: en Atenas vas a ver camiones que dicen *ΜΕΤΑΦΟΡΕΣ*, y son de mudanzas, no de metáforas. *κυριολεκτικά* es «con la palabra propia»: *κύριος* + *η λέξη*, la de «léxico».",
+                "warn": "Las nuestras no se traducen. Y si una frase griega no tiene sentido, sospechá que es una de estas.",
                 "q": [
                     q("*Βρέχει καρεκλοπόδαρα* quiere decir…", "llueve a cántaros", ["llueve a cántaros", "llueve un poco", "se rompieron las sillas"],
                       why="Palabra por palabra, «llueven patas de silla»: llueve a cántaros."),
@@ -57,7 +56,7 @@ WEEK = {
             },
             {
                 "h": "Έβαλα τα δυνατά μου: la expresión se conjuga",
-                "r": "Una expresión con verbo no es un bloque muerto: el verbo se conjuga como siempre, en todas las personas y todos los tiempos, y lo demás queda fijo: *τα κάνω θάλασσα, τα έκανες θάλασσα, θα τα κάνουν θάλασσα*. Fijate en los aoristos irregulares que ya conocés: *τρώω → έφαγα πόρτα*, *πέφτω → έπεσα από τα σύννεφα*, *βάζω → έβαλα τα δυνατά μου*; y uno regular, *κόβω → έκοψα κίνηση* (relojeé). Cuando la expresión lleva posesivo, **el posesivo cambia con el sujeto**, como en castellano «di lo mejor de mí / de sí»: *βάζω τα δυνατά μου, βάζεις τα δυνατά σου, βάζει τα δυνατά του / της*. Y el aspecto funciona igual que en cualquier verbo: *θα βάλω τα δυνατά μου* (esta vez), *πάντα βάζω τα δυνατά μου* (siempre).",
+                "r": "El verbo de adentro cambia como siempre, y lo demás queda fijo: ***τα κάνω** θάλασσα*, lo arruino todo; ***τα έκανες** θάλασσα*; ***θα τα κάνουν** θάλασσα*.",
                 "table": {"head": ["Persona", "Presente", "Aoristo", "Futuro"], "rows": [
                     ["εγώ", "βάζω τα δυνατά μου", "έβαλα τα δυνατά μου", "θα βάλω τα δυνατά μου"],
                     ["εσύ", "βάζεις τα δυνατά σου", "έβαλες τα δυνατά σου", "θα βάλεις τα δυνατά σου"],
@@ -72,8 +71,7 @@ WEEK = {
                     ["Πριν μπω στο μαγαζί, *έκοψα κίνηση* από το παράθυρο.", "Antes de entrar al negocio, relojeé por la ventana."],
                     ["Χτες *τα έκανα θάλασσα* στη συνέντευξη.", "Ayer arruiné todo en la entrevista."],
                 ],
-                "warn": "El posesivo sigue al sujeto, no queda congelado en *μου*: *ο Νίκος έβαλε τα δυνατά του*, no *τα δυνατά μου*; *τα παιδιά έβαλαν τα δυνατά τους*. El castellano «dar lo mejor de sí» ayuda; «dar todo» no, porque no tiene posesivo.",
-                "tip": "*δυνατός* (fuerte; posible) es pariente de «dinámico» y «dinamita», de *η δύναμη*, la fuerza. *τα δυνατά μου* son, literalmente, «mis posibles»: todo lo que puedo.",
+                "warn": "«Mi» y «tu» también cambian: *έβαλα τα δυνατά **μου***, *έβαλε τα δυνατά **του***.",
                 "more": ["*κόβω κίνηση* viene de *κόβω* (cortar) y *η κίνηση* (el movimiento, también el tránsito): mirar qué se mueve antes de actuar. Es de la charla: no lo uses en un informe."],
                 "q": [
                     q("«Ella dio lo mejor de sí» es…", "Έβαλε τα δυνατά της.", ["Έβαλε τα δυνατά της.", "Έβαλε τα δυνατά μου.", "Έβαλε το δυνατό της."],
@@ -84,7 +82,7 @@ WEEK = {
             },
             {
                 "h": "Τα βγάζω πέρα: el τα que no se refiere a nada",
-                "r": "En el rioplatense hay pronombres que no reemplazan a nada: «me las arreglo», «la pasé bien», «me la agarré con él», «se las tomó». El griego hace lo mismo, sobre todo con **τα** (neutro plural: «las cosas», todo en general): *τα βγάζω πέρα* (me las arreglo), *τα καταφέρνω* (lo logro), *τα κάνω θάλασσα* (lo arruino todo), *τα πάω καλά* (me va bien), *τα φορτώνω στον κόκορα* (me desentiendo de todo, dejo todo sin hacer). Ese *τα* es parte de la expresión: sin él, la frase se rompe. Y se porta como cualquier pronombre de objeto: va **delante del verbo conjugado**, después de *δεν, θα, να, μην*: *δεν τα βγάζω πέρα, θα τα βγάλω πέρα, μην τα κάνεις θάλασσα*. El verbo *βγάζω* (sacar) tiene aoristo *έβγαλα* y subjuntivo *να βγάλω*; *καταφέρνω*, *κατάφερα* y *να καταφέρω*.",
+                "r": "En «me **las** arreglo», ese «las» no es nada. El griego hace lo mismo con *τα*: ***τα** βγάζω πέρα*, me las arreglo; ***τα** καταφέρνω*, lo logro; ***τα** πάω καλά*, me va bien.",
                 "table": {"head": ["Expresión", "Quiere decir", "Con δεν, θα, μην"], "rows": [
                     ["τα βγάζω πέρα", "me las arreglo", "δεν τα βγάζω πέρα"],
                     ["τα καταφέρνω", "lo logro, puedo", "θα τα καταφέρω"],
@@ -99,8 +97,7 @@ WEEK = {
                     ["Μετά τη σύνταξη *τα φόρτωσε στον κόκορα*.", "Después de jubilarse, se desentendió de todo."],
                     ["Ο γιος μου *τα πάει καλά* στο σχολείο.", "A mi hijo le va bien en la escuela."],
                 ],
-                "warn": "El castellano no siempre pone pronombre donde lo pone el griego: «lo logro» es *τα καταφέρνω*, «me va bien» es *τα πάω καλά*. Si lo sacás (*βγάζω πέρα*, *κάνω θάλασσα*), la expresión se rompe. Y el pronombre no va después del verbo conjugado: *δεν τα βγάζω*, no *δεν βγάζω τα*; *θα τα καταφέρω*, no *θα καταφέρω τα*.",
-                "tip": "Es el mismo truco que el «me las arreglo» o el «la pasé bárbaro» del castellano: un pronombre que no apunta a nada y que está ahí porque la expresión es así. Si te sale natural «la pasamos bárbaro», te va a salir natural *τα πήγαμε μια χαρά*.",
+                "warn": "Si sacás el *τα*, la frase se rompe. Y va siempre delante del verbo: *δεν **τα** βγάζω πέρα*.",
                 "q": [
                     q("«No me las arreglo» es…", "Δεν τα βγάζω πέρα.", ["Δεν τα βγάζω πέρα.", "Δεν βγάζω πέρα.", "Δεν βγάζω τα πέρα."],
                       why="El *τα* no se refiere a nada, pero no se puede sacar, y va delante del verbo."),
@@ -110,7 +107,7 @@ WEEK = {
             },
             {
                 "h": "Μου τη δίνει, την πάτησα: el τη fijo",
-                "r": "El otro pronombre fijo es el femenino **τη(ν)**, como el «la» de «me la agarré» o «la embarré». Las tres más frecuentes: *μου τη δίνει* (me saca, me pone de mal humor), *την πάτησα* (me embocaron, caí en la trampa, me metí en un lío) y *την κάνω* (me las tomo, me voy sin que se note). En *μου τη δίνει* hay dos pronombres: el *μου* dice **a quién** le molesta y cambia (*μου, σου, του, της, μας, σας, τους*); el *τη* queda fijo. Lo que molesta es el sujeto: *μου τη δίνει ο θόρυβος* (me saca el ruido), *μου τη δίνουν τα ψέματα*. El orden es el de siempre: primero el genitivo, después el acusativo, los dos delante del verbo. Delante de vocal, *την* conserva la ν: *μου την έδωσε, την έκανα*.",
+                "r": "Otras llevan *την*, como nuestro «la» de «**la** embarré»: ***μου τη δίνει***, me saca; ***την πάτησα***, caí como un gil; ***την κάνω***, me las tomo.",
                 "table": {"head": ["Expresión", "Quiere decir", "Ejemplo"], "rows": [
                     ["μου τη δίνει", "me saca", "Μου τη δίνει όταν αργείς."],
                     ["σου τη δίνει", "te saca", "Σου τη δίνει η κίνηση;"],
@@ -125,8 +122,7 @@ WEEK = {
                     ["Βαρέθηκα και *την έκανα* νωρίς από το πάρτι.", "Me aburrí y me las tomé temprano de la fiesta."],
                     ["Χτες *μου την έδωσε* που δεν μου τηλεφώνησε.", "Ayer me sacó que no me llamara."],
                 ],
-                "warn": "No pongas *το*: «me saca» no tiene pronombre en castellano y uno tiende a improvisar *μου το δίνει*, que es «me lo da». Y *μου τη δίνει* no es «me la da»: no hay ninguna «ella»; es una expresión.",
-                "tip": "El «la» del castellano hace lo mismo: «me la agarré con él», «la embarré», «se la pegó». Pensá en *τη* como ese «la» sin dueño.",
+                "warn": "*Μου **τη** δίνει* no es «me la da». Y *μου **το** δίνει* sí es «me lo da».",
                 "q": [
                     q("«Me saca» es…", "μου τη δίνει", ["μου τη δίνει", "μου το δίνει", "μου δίνει"],
                       why="La expresión lleva siempre *τη*, aunque no se refiera a nada femenino."),
@@ -136,7 +132,7 @@ WEEK = {
             },
             {
                 "h": "Του κουτιού, στο πι και φι: las expresiones que no cambian",
-                "r": "Otras expresiones no tienen verbo y funcionan como un adjetivo o un adverbio: no cambian. *του κουτιού* (literalmente «de la caja»: flamante, impecable, como recién sacado de la caja), *στο πι και φι* (en un santiamén: en lo que tardás en decir dos letras), *μια χαρά* (bárbaro, muy bien), *άνω κάτω* (patas para arriba; y de una persona, muy alterada) y *δεν βαριέσαι* (qué importa, dejá). Se ponen donde iría un adjetivo o un adverbio: *ντυμένος του κουτιού, το έφτιαξε στο πι και φι, είμαι μια χαρά, το σπίτι είναι άνω κάτω*. *δεν βαριέσαι* va sola, como una respuesta, delante de lo que sigue.",
+                "r": "Las que no tienen verbo no cambian nunca: ***του κουτιού***, flamante; ***στο πι και φι***, en un santiamén; ***μια χαρά***, bárbaro; ***άνω κάτω***, patas para arriba; ***δεν βαριέσαι***, qué importa.",
                 "table": {"head": ["Expresión", "Literal", "Quiere decir", "Ejemplo"], "rows": [
                     ["του κουτιού", "de la caja", "flamante, impecable", "Ήταν ντυμένος του κουτιού."],
                     ["στο πι και φι", "en la pi y la fi", "en un santiamén", "Το έφτιαξε στο πι και φι."],
@@ -151,8 +147,7 @@ WEEK = {
                     ["Μετά το πάρτι το σπίτι ήταν *άνω κάτω*.", "Después de la fiesta la casa estaba patas para arriba."],
                     ["Έχασες το λεωφορείο; *Δεν βαριέσαι*, θα πάρεις το επόμενο.", "¿Perdiste el colectivo? Qué importa, tomás el próximo."],
                 ],
-                "warn": "*δεν βαριέσαι* no es «no te aburras» ni una pregunta: es una fórmula para sacarle peso a algo. Y no confundas *άνω κάτω* (patas para arriba) con *πάνω κάτω*, que es «más o menos»: *πάνω κάτω δέκα ευρώ* son unos diez euros.",
-                "tip": "*άνω* es el «arriba» del griego antiguo (hoy *πάνω*), pariente de *ανά* («hacia arriba»), la de «ánodo». Y *κάτω* es pariente de *κατά* («hacia abajo»), la de «cátodo» y «catástrofe», una vuelta (*στροφή*) hacia abajo.",
+                "warn": "***Πάνω κάτω*** es otra: «más o menos».",
                 "q": [
                     q("«Patas para arriba» es…", "άνω κάτω", ["άνω κάτω", "πάνω κάτω", "του κουτιού"],
                       why="*Άνω κάτω* es todo dado vuelta. *Πάνω κάτω* es «más o menos»."),
@@ -162,7 +157,7 @@ WEEK = {
             },
             {
                 "h": "Ποιο ύφος; el registro de cada expresión",
-                "r": "El registro es *το ύφος*. Casi todas estas expresiones son de la lengua hablada (*η καθομιλουμένη*): van en la charla, en un mensaje, en una columna de diario con tono personal. En un mail al banco, una solicitud (semana 44) o un ensayo quedan fuera de lugar, igual que «la embarré» en una carta a un juez; para esos textos hay un equivalente neutro. Hay grados: *βάζω τα δυνατά μου* y *μια χαρά* se oyen en cualquier conversación, también con desconocidos; *μου τη δίνει, την πάτησα, τα φορτώνω στον κόκορα* son de confianza. Una pista, no una regla: si la expresión tiene una imagen exagerada (*καρεκλοπόδαρα*) o un *τη* fijo, casi seguro es coloquial. Para «me irrita» en registro neutro tenés *με εκνευρίζει* (de *εκνευρίζω*) o *με ενοχλεί*; para «fracasé», *απέτυχα* (de *αποτυγχάνω*).",
+                "r": "Casi todas son para hablar con gente de confianza. En un mail al banco, en lugar de *μου τη δίνει* va *με ενοχλεί*, y en lugar de *τα έκανα θάλασσα*, *έκανα πολλά λάθη*.",
                 "table": {"head": ["Coloquial", "Neutro o formal", "Quiere decir"], "rows": [
                     ["τα κάνω θάλασσα", "αποτυγχάνω, κάνω λάθη", "fracasar, equivocarse"],
                     ["μου τη δίνει", "με εκνευρίζει, με ενοχλεί", "me irrita, me molesta"],
@@ -177,8 +172,6 @@ WEEK = {
                     ["Μας *ενοχλεί* ο θόρυβος από την πλατεία τη νύχτα.", "Nos molesta el ruido de la plaza de noche (en una queja escrita)."],
                     ["Με τον μισθό μου *τα καταφέρνω*, αλλά δύσκολα.", "Con mi sueldo me las arreglo, pero con lo justo."],
                 ],
-                "warn": "El que aprende una expresión la quiere usar en todos lados. En la semana 44 viste las cartas formales: ahí *μου τη δίνει* o *τα έκανα θάλασσα* suenan tan fuera de lugar como «me re saca» en una nota al consorcio. Escribí *με ενοχλεί, απέτυχα, έκανα πολλά λάθη*.",
-                "tip": "*εκνευρίζω* es «ponerle los nervios de punta» a alguien: adentro está *το νεύρο*, el nervio, el mismo de «neurona» y «neurólogo».",
                 "q": [
                     q("En una queja escrita al municipio, ¿cuál va?", "Μας ενοχλεί ο θόρυβος.", ["Μας ενοχλεί ο θόρυβος.", "Μας τη δίνει ο θόρυβος.", "Ο θόρυβος είναι του κουτιού."],
                       why="A una oficina se le escribe en neutro: *ενοχλεί*; *μου τη δίνει* es de amigos."),
@@ -188,7 +181,7 @@ WEEK = {
             },
             {
                 "h": "Παροιμίες: los refranes",
-                "r": "*Η παροιμία* es el refrán: una frase entera, con su verbo, que da un consejo o saca una enseñanza. A diferencia de la expresión, el refrán no se conjuga: se cita tal cual, muchas veces con formas viejas (*κάλλιο*, «mejor», que hoy sería *καλύτερα*). Muchos tienen un primo en castellano, a veces con otra imagen. Se usan para cerrar una idea, a menudo con *όπως λέει η παροιμία* (como dice el refrán) adelante.",
+                "r": "Un refrán se dice tal cual, sin cambiar nada: ***Ένα χελιδόνι δεν φέρνει την άνοιξη***, una golondrina no hace verano. Para presentarlo, ***όπως λέει η παροιμία***.",
                 "table": {"head": ["Παροιμία", "Literal", "Quiere decir"], "rows": [
                     ["Κάλλιο αργά παρά ποτέ.", "Mejor tarde que nunca.", "Más vale tarde que nunca."],
                     ["Ένα χελιδόνι δεν φέρνει την άνοιξη.", "Una golondrina no trae la primavera.", "Una golondrina no hace verano: un solo caso no alcanza."],
@@ -202,8 +195,7 @@ WEEK = {
                     ["Πρόσεχε τι λες: *η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει*.", "Cuidá lo que decís: las palabras lastiman."],
                     ["*Όπως λέει η παροιμία*, όποιος βιάζεται σκοντάφτει.", "Como dice el refrán, el que se apura tropieza."],
                 ],
-                "warn": "No traduzcas el refrán castellano: *ένα χελιδόνι δεν κάνει καλοκαίρι* es un calco; el refrán griego dice *φέρνει την άνοιξη*. Y no lo conjugues ni le cambies palabras: el refrán se cita igual, lo diga quien lo diga.",
-                "tip": "*η παροιμία* es la «paremia» del castellano culto (la paremiología estudia los refranes). Y el de la golondrina ya lo cita Aristóteles como refrán.",
+                "warn": "Se parecen a los nuestros con un detalle distinto. Acá la golondrina no «hace» el verano: no «trae» la primavera.",
                 "q": [
                     q("«Más vale tarde que nunca» es…", "Κάλλιο αργά παρά ποτέ.", ["Κάλλιο αργά παρά ποτέ.", "Καλύτερα ποτέ παρά αργά.", "Αργά ή γρήγορα."],
                       why="*Κάλλιο* es «mejor», *αργά*, «tarde» y *παρά ποτέ*, «que nunca»."),

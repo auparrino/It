@@ -29,7 +29,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Ξανα- y ξε-: hacer otra vez, deshacer",
-                "r": "El castellano tiene «re-» (releer, reescribir) y «des-» (desatar, desvestirse). El griego tiene **ξανα-**, que se pega adelante de casi cualquier verbo y quiere decir «otra vez»: *βλέπω → ξαναβλέπω* (volver a ver), *διαβάζω → ξαναδιαβάζω*, *γράφω → ξαναγράφω*. Se conjuga igual que el verbo simple: *να ξαναδώ, ξαναείδα*. En el aoristo de los regulares el acento sube, como siempre, a la antepenúltima, y el aumento desaparece: *έγραψα → ξανάγραψα*. **ξε-** hace lo contrario de lo que dice el verbo: *κλειδώνω* (cerrar con llave) → *ξεκλειδώνω* (abrir con llave); *ντύνομαι* → *ξεντύνομαι* (desvestirse). Y a veces quiere decir «separar, sacar afuera»: *χωρίζω* (separar) → *ξεχωρίζω* (distinguir; destacarse).",
+                "r": "*Ξανα-* es «otra vez»: *βλέπω*, ***ξανα**βλέπω*, volver a ver; *γράφω*, ***ξανα**γράφω*. *Ξε-* deshace: *κλειδώνω*, cerrar con llave; ***ξε**κλειδώνω*, abrir.",
+                "p": ["Si dudás con el pasado, poné *ξανά* detrás del verbo: *έγραψα **ξανά***. Dice lo mismo."],
                 "table": {"head": ["Verbo", "Con el prefijo", "Aoristo", "Qué agrega"], "rows": [
                     ["βλέπω", "ξαναβλέπω", "ξαναείδα (να ξαναδώ)", "otra vez"],
                     ["διαβάζω", "ξαναδιαβάζω", "ξαναδιάβασα", "otra vez"],
@@ -45,8 +46,7 @@ WEEK = {
                     ["Τα δύο κρασιά μοιάζουν πολύ: δεν μπορώ να τα *ξεχωρίσω*.", "Los dos vinos se parecen mucho: no los puedo distinguir."],
                     ["Το παιδί *ξεντύθηκε* και μπήκε στο μπάνιο.", "El chico se desvistió y se metió en el baño."],
                 ],
-                "warn": "No todo «re-» es *ξανα-*: «recordar» es *θυμάμαι*, «resolver» es *λύνω*, «reaccionar» es *αντιδράω*. *ξανα-* es solo «otra vez». Y en el aoristo no le dejes el aumento adentro: es *ξανάγραψα*, con el acento en la α de ξανα-. Si dudás, tenés la salida fácil: el adverbio *ξανά* después del verbo (*έγραψα ξανά*) dice lo mismo.",
-                "tip": "*ξανα-* es el mismo *ξανά* (otra vez) que ya conocés, pegado al verbo. Y *κλειδώνω* sale de *το κλειδί*: el verbo que «pone la llave»; con *ξε-* se la sacás.",
+                "warn": "No todo nuestro «re-» es esto. «Recordar» es *θυμάμαι* y «resolver», *λύνω*.",
                 "q": [
                     q("«Volver a leer» es…", "ξαναδιαβάζω", ["ξαναδιαβάζω", "διαβάζω", "συνεχίζω να διαβάζω"],
                       why="*ξανα-* es «otra vez», pegado al verbo; *συνεχίζω να διαβάζω* es seguir leyendo."),
@@ -58,7 +58,7 @@ WEEK = {
             },
             {
                 "h": "Συν-, προ-, υπερ-, αντι-: los que el castellano ya conoce",
-                "r": "Estos cuatro los conocés del castellano, porque son los mismos. **συν-** es «con-, co-»: *συνεργάζομαι* (colaborar, trabajar con otros), *η συνεργασία, ο συνεργάτης*. **προ-** es «pre-, pro-»: *προβλέπω* (prever). **υπερ-** es «hiper-, super-»: *υπερβάλλω* (exagerar: tirar más allá), *η υπερβολή*. **αντι-** es «anti-, contra-»: *αντιδράω* (reaccionar: actuar en contra), *η αντίδραση*. Dos detalles. *συν-* cambia según la letra que sigue, como «con-» en «componer» y «colaborar»: *συμ-* delante de π, β, φ, μ (*συμφωνώ*), *συγ-* delante de κ, γ, χ (*ο συγγραφέας*), *συλ-* delante de λ. Y en el aoristo, **el aumento va en el medio**, entre el prefijo y el verbo: *προ-έ-βλεψα, υπερ-έ-βαλα*; la ι de *αντι-* se cae delante de esa ε: *αντέδρασα*.",
+                "r": "Cuatro que ya usás en castellano. *Συν-* es «co-»: ***συν**εργάζομαι*, colaborar. *Προ-* es «pre-»: ***προ**βλέπω*, prever. *Υπερ-* es «hiper-»: ***υπερ**βάλλω*, exagerar. *Αντι-* es «contra»: ***αντι**δράω*, reaccionar.",
                 "table": {"head": ["Prefijo", "Castellano", "Presente", "Aoristo"], "rows": [
                     ["συν-", "con-, co-", "συνεργάζομαι", "συνεργάστηκα (να συνεργαστώ)"],
                     ["προ-", "pre-, pro-", "προβλέπω", "προέβλεψα (να προβλέψω)"],
@@ -72,8 +72,7 @@ WEEK = {
                     ["Πώς *αντέδρασε* ο διευθυντής;", "¿Cómo reaccionó el director?"],
                     ["Η *συνεργασία* μας ήταν πολύ καλή.", "Nuestra colaboración fue muy buena."],
                 ],
-                "warn": "El aumento no va adelante de todo: *προέβλεψα*, no *έπροβλεψα*. Y *υπερβάλλω* lleva λλ en el presente, pero una sola λ en el aoristo y en el subjuntivo: *υπερέβαλα, να υπερβάλω*. Con *μην* valen las dos: *μην υπερβάλλεις* (no te pases de exagerado, en general) y *μην υπερβάλεις* (esta vez).",
-                "tip": "*η υπερβολή* es la «hipérbole» de las clases de lengua: decir más de lo que es. *βάλλω* es «tirar»: está en «balística» y en *το πρόβλημα*, lo que te tiran adelante. Y en *η αντίδραση* está *η δράση* (la acción), la misma raíz de «drama»: la acción en el teatro.",
+                "warn": "En pasado la *έ-* va en el medio, pegada al verbo: *προ**έ**βλεψα*.",
                 "q": [
                     q("«Previó» es…", "προέβλεψε", ["προέβλεψε", "προβλέπει", "προβλέψει"],
                       why="El aumento va adentro, después de *προ-*: *προ-έ-βλεψε*."),
@@ -85,7 +84,7 @@ WEEK = {
             },
             {
                 "h": "Ο πωλητής, η πωλήτρια: el que hace",
-                "r": "El castellano arma «el que hace» con «-dor, -tor»: vender → vendedor, programar → programador. El griego usa **-τής** o **-της**: *πουλάω / πωλώ → ο πωλητής* (el vendedor), *προγραμματίζω → ο προγραμματιστής*, *νοσηλεύω* (cuidar enfermos) *→ ο νοσηλευτής*, *εργάζομαι → ο εργάτης* (el obrero), *ο συνεργάτης*. Para una mujer, la terminación casi siempre es **-τρια**, como la «-triz» de «actriz»: *η πωλήτρια, η προγραμματίστρια, η νοσηλεύτρια, η εργάτρια*. Se declinan como *ο μαθητής* y *η μαθήτρια*: *οι πωλητές, των πωλητών; οι πωλήτριες*. El acento no se adivina: unos lo llevan al final (*πωλητής, νοσηλευτής*) y otros no (*εργάτης, συνεργάτης*). En el femenino va siempre antes de -τρια: *πωλήτρια, εργάτρια*.",
+                "r": "Nuestro «-dor» es *-τής* o *-της*, y «-dora», *-τρια*: *ο πωλη**τής***, *η πωλή**τρια***, vendedor, vendedora; *ο προγραμματισ**τής***, *η προγραμματίσ**τρια***.",
                 "table": {"head": ["Masculino", "Femenino", "Plural masculino", "Plural femenino"], "rows": [
                     ["ο πωλητής", "η πωλήτρια", "οι πωλητές", "οι πωλήτριες"],
                     ["ο προγραμματιστής", "η προγραμματίστρια", "οι προγραμματιστές", "οι προγραμματίστριες"],
@@ -100,8 +99,7 @@ WEEK = {
                     ["Οι *εργάτες* του λιμανιού σταμάτησαν τη δουλειά.", "Los obreros del puerto pararon el trabajo."],
                     ["Η *δικηγόρος* μου είναι πολύ καλή.", "Mi abogada es muy buena."],
                 ],
-                "warn": "El femenino de los -τής no es *-τή*: *η πωλητή* no existe; es *η πωλήτρια*. Y al revés: las profesiones en -ος no cambian para una mujer, cambia solo el artículo: *η δικηγόρος, η μηχανικός* (la ingeniera), *η γιατρός*. *η μηχανική* es otra cosa: la ingeniería, la disciplina.",
-                "tip": "*ο εργάτης, η εργασία, συνεργάζομαι*: todo sale de *το έργο* (la obra), que está en «energía» (la fuerza que trabaja adentro), «ergonomía» y «alergia» (*άλλο* + *έργο*: una reacción distinta de la normal).",
+                "warn": "Las profesiones en *-ος* no cambian: *ο γιατρός*, *η γιατρός*.",
                 "more": ["*ο μηχανικός* es el ingeniero y también el mecánico: lo distingue la frase (*μηχανικός αυτοκινήτων*, mecánico de autos). Las profesiones van sin artículo después de *είμαι*, como en castellano: *είναι δικηγόρος*."],
                 "q": [
                     q("«La vendedora» es…", "η πωλήτρια", ["η πωλήτρια", "η πώληση", "η πωλητής"],
@@ -114,7 +112,8 @@ WEEK = {
             },
             {
                 "h": "Η πώληση, ο λογαριασμός: la acción hecha sustantivo",
-                "r": "Del verbo sale el nombre de la acción. El castellano usa «-ción» o «-sis» (reaccionar → reacción; crisis, análisis). El griego usa sobre todo **-ση**, femenino como *η λύση*, y **-μός**, masculino. El truco: se arman con el tema del aoristo, el de *να*. *να πωλήσω → η πώληση* (la venta), *να αντιδράσω → η αντίδραση*, *να δηλώσω → η δήλωση*, *να συζητήσω → η συζήτηση*. Con los verbos en -ίζω y -άζω sale muchas veces -μός: *να λογαριάσω → ο λογαριασμός*, *να ορίσω → ο ορισμός* (la definición). Y **-ισμός** es el «-ismo» del castellano: *ο τουρισμός, ο ρατσισμός*. Los -ση de tres sílabas o más llevan el acento en la antepenúltima, y todos se declinan como *η λύση*: *της πώλησης, οι πωλήσεις, των πωλήσεων*.",
+                "r": "Nuestro «-ción» es *-ση*, siempre femenino: *η πώλη**ση***, la venta; *η αντίδρα**ση***, la reacción. Otras terminan en *-μός*, masculinas: *ο λογαριασ**μός***, la cuenta.",
+                "p": ["Salen de la forma de *να*: *να πωλ**ήσω***, *η πώλη**ση***."],
                 "table": {"head": ["Verbo (να…)", "Sustantivo", "Castellano"], "rows": [
                     ["να πωλήσω", "η πώληση", "la venta"],
                     ["να αντιδράσω", "η αντίδραση", "la reacción"],
@@ -130,8 +129,7 @@ WEEK = {
                     ["Ποιος είναι ο *ορισμός* της δημοκρατίας;", "¿Cuál es la definición de democracia?"],
                     ["Η *κρίση* του 2010 άλλαξε τη ζωή πολλών Ελλήνων.", "La crisis de 2010 cambió la vida de muchos griegos."],
                 ],
-                "warn": "Ojo con el género, que el castellano no ayuda: «el análisis», «el énfasis» son masculinos, pero en griego todos los -ση son femeninos: *η ανάλυση, η κρίση*. Al revés, «la cuenta», «la definición» son femeninos, y *ο λογαριασμός, ο ορισμός* son masculinos. Y el acento: *η πώληση* (πώ-), no *πωλήση*.",
-                "tip": "*η κρίση* viene de *κρίνω*, «juzgar, separar»: la misma raíz de «criterio» y «crítica». Por eso *κρίση* es también «el juicio, el criterio»: *έχει καλή κρίση*, tiene buen criterio.",
+                "warn": "«El análisis» es ***η** ανάλυση*. Y «la cuenta», ***ο** λογαριασμός*. El castellano acá no ayuda.",
                 "q": [
                     q("«La venta» es…", "η πώληση", ["η πώληση", "ο πωλητής", "η πωλήτρια"],
                       why="De *πωλώ* sale *πώληση*, con *-ση*, y es femenina."),
@@ -143,7 +141,7 @@ WEEK = {
             },
             {
                 "h": "Η ποιότητα: la «-dad» del castellano",
-                "r": "Acá el castellano te da casi todo: **-τητα** es «-dad». *ποιος* (cuál, de qué clase) → *η ποιότητα*, «la calidad»; *πόσος* → *η ποσότητα*, «la cantidad»; *δυνατός* (posible) → *η δυνατότητα*, «la posibilidad»; *ταχύς* (veloz) → *η ταχύτητα*, «la velocidad». Se arma sobre el adjetivo: se saca la terminación y se pone *-ότητα* (o *-ύτητα* en los de -ύς). Todas son **femeninas** y llevan el acento en la antepenúltima: *η ποιότητα, της ποιότητας, οι ποιότητες*. En el genitivo plural el acento baja una sílaba: *των ποιοτήτων*.",
+                "r": "Nuestro «-dad» es *-τητα*, siempre femenino: *δυνατός*, *η δυνατό**τητα***, la posibilidad; *η ποιό**τητα***, la calidad; *η ποσό**τητα***, la cantidad; *η ταχύ**τητα***, la velocidad.",
                 "table": {"head": ["Adjetivo", "Sustantivo", "Castellano"], "rows": [
                     ["ποιος", "η ποιότητα", "la calidad"],
                     ["πόσος", "η ποσότητα", "la cantidad"],
@@ -159,8 +157,7 @@ WEEK = {
                     ["Το όνειρο είναι ωραίο, αλλά η *πραγματικότητα* είναι άλλη.", "El sueño es lindo, pero la realidad es otra."],
                     ["Μια μικρή *ποσότητα* ζάχαρης φτάνει.", "Alcanza con una cantidad chica de azúcar."],
                 ],
-                "warn": "*ποιότητα* y *ποσότητα* se diferencian en una letra: *ποι-* viene de «cuál» (calidad) y *ποσ-* de «cuánto» (cantidad). Y la terminación se escribe con η: *-τητα*, no *-τιτα*.",
-                "tip": "No es casualidad: en un diálogo de Cicerón, la palabra latina *qualitas* (de *qualis*, «cuál») aparece como invento nuevo para traducir el *ποιότης* de los filósofos griegos. De ahí sale «calidad», que es, pieza por pieza, *ποιότητα*.",
+                "warn": "*Ποι-* sale de «cuál» y es la calidad. *Ποσ-* sale de «cuánto» y es la cantidad.",
                 "q": [
                     q("«La cantidad» es…", "η ποσότητα", ["η ποσότητα", "η ποιότητα", "η ισότητα"],
                       why="*ποσότητα* sale de *πόσο*, «cuánto»; *ποιότητα*, de *ποιος*, es la calidad."),
@@ -170,7 +167,7 @@ WEEK = {
             },
             {
                 "h": "-ικός, -σιμος y la α- que niega",
-                "r": "Tres piezas para armar adjetivos. **-ικός** es el «-ico» del castellano: *η ιστορία → ιστορικός*, *η οικονομία → οικονομικός*, *η πολιτική → πολιτικός*. **-σιμος** es «-ble», lo que se puede hacer: *χρήσιμος* (útil, de *η χρήση*, el uso), *πόσιμος* (potable: *πόσιμο νερό*), *διαθέσιμος* (disponible). Y **α-** (*αν-* delante de vocal) niega, como la «a-» de «ateo» o «anónimo»: *άχρηστος* (inútil), *άνεργος* (sin trabajo, de *το έργο*), *άγνωστος* (desconocido). Con α- el acento suele subir a la antepenúltima: *άχρηστος, άνεργος, άγνωστος*.",
+                "r": "*-ικός* es nuestro «-ico»: *ιστορ**ικός***, *οικονομ**ικός***. *-σιμος* es «que se puede»: *πό**σιμο** νερό*, agua potable; *χρή**σιμος***, útil. Y una *α-* adelante dice que no: ***ά**δικος*, injusto.",
                 "table": {"head": ["Base", "Palabra nueva", "Castellano"], "rows": [
                     ["η ιστορία", "ιστορικός", "histórico"],
                     ["η οικονομία", "οικονομικός", "económico"],
@@ -187,8 +184,8 @@ WEEK = {
                     ["Το παλιό μου κινητό είναι *άχρηστο*: δεν ανοίγει.", "Mi celular viejo es inútil: no prende."],
                     ["Η Ακρόπολη είναι το πιο γνωστό *ιστορικό* μνημείο της Αθήνας.", "La Acrópolis es el monumento histórico más conocido de Atenas."],
                 ],
-                "warn": "«Inútil» no es *αχρήσιμος*: la α- se pega a otra forma, *άχρηστος*. Aprendelo como palabra entera. Y *οικονομικός* es «económico» en los dos sentidos: de la economía y barato (*ένα οικονομικό ξενοδοχείο*).",
-                "tip": "La α- negativa es la de «ateo» (*άθεος*, sin dios), «anarquía» (*η αναρχία*, sin jefe) y «anónimo» (*ανώνυμος*, sin nombre). Y hay otra negación antigua, *ου*, que vive en *η ουτοπία*: *ου* (no) + *ο τόπος* (el lugar), «el lugar que no existe».",
+                "warn": "«Inútil» se aprende aparte: ***άχρηστος***.",
+                "tip": "Delante de vocal es *αν-*, como en «anónimo», sin nombre.",
                 "q": [
                     q("«Útil» es…", "χρήσιμος", ["χρήσιμος", "άχρηστος", "χρήστης"],
                       why="*-σιμος* es «que sirve para»: *χρήσιμος*; *άχρηστος*, con *α-*, es «inútil»."),
@@ -200,7 +197,7 @@ WEEK = {
             },
             {
                 "h": "Diminutivos: -άκι, -ούλα, -ίτσα",
-                "r": "En castellano el diminutivo conserva el género: «el perro → el perrito». En griego, **-άκι** sirve para casi cualquier palabra y la vuelve **neutra**: *ο σκύλος → το σκυλάκι*, *ο καφές → το καφεδάκι*, *το σπίτι → το σπιτάκι*, *το παιδί → το παιδάκι*. Los femeninos tienen además **-ούλα** e **-ίτσα**, que siguen siendo femeninos: *η γάτα → η γατούλα*, *η μπλούζα → η μπλουζίτσα*, *η βόλτα → η βολτίτσα*. Y como en castellano, el diminutivo no siempre achica: también es cariño (*η μανούλα μου*) o le baja el tono a una invitación (*ένα καφεδάκι;*). El plural: *τα σπιτάκια, οι γατούλες, οι μπλουζίτσες*.",
+                "r": "Nuestro «-ito» es *-άκι*, y todo pasa a ser de *το*: *ο σκύλος*, ***το** σκυλ**άκι***; *ο καφές*, ***το** καφεδ**άκι***. Los femeninos también pueden llevar *-ούλα* o *-ίτσα*, y siguen siendo femeninos: *η γατ**ούλα***.",
                 "table": {"head": ["Palabra", "Diminutivo", "Plural"], "rows": [
                     ["ο σκύλος", "το σκυλάκι", "τα σκυλάκια"],
                     ["ο καφές", "το καφεδάκι", "τα καφεδάκια"],
@@ -215,8 +212,7 @@ WEEK = {
                     ["Η *γατούλα* κοιμάται στον καναπέ.", "La gatita duerme en el sillón."],
                     ["Πάμε μια *βολτίτσα* στην παραλία;", "¿Vamos a dar una vueltita por la playa?"],
                 ],
-                "warn": "*ο σκυλάκι* es el error de llevarse el género de «el perrito»: con -άκι todo es neutro, *το σκυλάκι*, y el adjetivo también: *ένα μικρό σκυλάκι*. El acento de -άκι va en la α: *σπιτάκι*, no *σπίτακι*.",
-                "tip": "Muchos apellidos griegos son diminutivos: los cretenses en *-άκης* (*Καζαντζάκης*) y los que terminan en *-πουλος*, «el hijo de»: *Παπαδόπουλος* es el hijo del cura (*ο παπάς*).",
+                "warn": "«El perrito» no es *ο σκυλάκι*. Y el adjetivo también cambia: *ένα μικρ**ό** σκυλάκι*.",
                 "q": [
                     q("«El perrito» es…", "το σκυλάκι", ["το σκυλάκι", "ο σκυλάκι", "ο σκύλος"],
                       why="*-άκι* vuelve neutra la palabra: *το σκυλάκι*, aunque venga de *ο σκύλος*."),
@@ -226,7 +222,7 @@ WEEK = {
             },
             {
                 "h": "Palabras compuestas: ασπρόμαυρος, μακρυμάλλης",
-                "r": "Una palabra compuesta (*μια σύνθετη λέξη*) pega dos raíces con una **-ο-** en el medio (el castellano hace lo mismo con una -i-: «pelirrojo», «agridulce»): *άσπρος + μαύρος → ασπρόμαυρος* (blanco y negro), *το αλάτι + το πιπέρι → το αλατοπίπερο*, *ο αέρας + ο δρόμος → το αεροδρόμιο*. A veces la -ο- no aparece: *μακρύς + τα μαλλιά → μακρυμάλλης* (de pelo largo; para reconocer). Algunas piezas se repiten mucho en internet: *τηλε-* (lejos: *η τηλεργασία*, el teletrabajo) e *ιστο-* (*ο ιστός*, la red, la telaraña: *η ιστοσελίδα*, la página web). El compuesto lleva **un solo acento**, y muchas veces en otro lugar que las piezas sueltas: *ασπρόμαυρος, αλατοπίπερο*.",
+                "r": "Dos palabras se pegan con una *-ο-* en el medio: *άσπρος* y *μαύρος* hacen *ασπρ**ό**μαυρος*, blanco y negro; *αλάτι* y *πιπέρι*, *αλατ**ο**πίπερο*. Nosotros usamos una «i»: «pelirrojo».",
                 "table": {"head": ["Piezas", "Compuesto", "Castellano"], "rows": [
                     ["άσπρος + μαύρος", "ασπρόμαυρος", "blanco y negro"],
                     ["το αλάτι + το πιπέρι", "το αλατοπίπερο", "la sal y la pimienta"],
@@ -242,8 +238,7 @@ WEEK = {
                     ["Η *τηλεργασία* έγινε πολύ συνηθισμένη μετά το 2020.", "El teletrabajo se volvió muy común después de 2020."],
                     ["Η *ιστοσελίδα* του μουσείου έχει όλα τα ωράρια.", "La página web del museo tiene todos los horarios."],
                 ],
-                "warn": "No copies los acentos de las piezas: *άσπρος* y *μαύρος* tienen cada uno el suyo, pero el compuesto tiene uno solo, *ασπρόμαυρος*. Y se escribe todo junto.",
-                "tip": "*τηλε-* es «lejos»: el de «teléfono» (la voz de lejos), «televisión» y «telescopio». *ο ιστός* está en «histología», el estudio de los tejidos. Y *το αεροδρόμιο* es, letra por letra, «aeródromo»: el camino del aire.",
+                "warn": "Queda una sola tilde.",
                 "q": [
                     q("«Blanco y negro» es…", "ασπρόμαυρος", ["ασπρόμαυρος", "άσπρος ή μαύρος", "ούτε άσπρος ούτε μαύρος"],
                       why="Los dos colores a la vez van en una sola palabra, unidos por una *ό*; *ή* es «o»."),
@@ -253,7 +248,7 @@ WEEK = {
             },
             {
              "h": "Ξοδεύω, καταναλώνω, σπαταλάω: los tres «gastar»",
-             "r": "La plata va con **ξοδεύω**: *Ξόδεψα πενήντα ευρώ.* Lo que se acaba al usarlo, luz, agua o nafta, con **καταναλώνω**: *Το ψυγείο καταναλώνει πολύ ρεύμα.* Y si es al divino botón, plata o tiempo, **σπαταλάω**: *Μη σπαταλάς τον χρόνο σου!*",
+             "r": "Plata, *ξοδεύω*: ***ξόδεψα** πενήντα ευρώ*. Lo que se acaba al usarlo, luz o nafta, *καταναλώνω*. Y al divino botón, *σπαταλάω*: *μη **σπαταλάς** τον χρόνο σου!*",
              "table": {
               "head": [
                "Griego",
@@ -292,8 +287,7 @@ WEEK = {
                "¡No desperdicies el agua!"
               ]
              ],
-             "warn": "Gastar plata **en** algo va con *σε* o con *για*: *Ξόδεψα εκατό ευρώ σε βιβλία*. Hablando, de un auto también se dice *καίει*, «quema»: *Καίει πολλή βενζίνη.*",
-             "tip": "*καταναλώνω* es «consumir», y *ο καταναλωτής*, el consumidor de las publicidades.",
+             "warn": "Gastar **en** algo va con *σε*: *ξόδεψα εκατό ευρώ **σε** βιβλία*.",
              "q": [
               {
                "prompt": "«Gasté cien euros» es…",

@@ -206,6 +206,7 @@ WEEK = {
             {
                 "h": "Ζήτησε, προειδοποίησε, υπενθύμισε: pedir, avisar, mandar",
                 "r": "Otros verbos que llevan *να*: *μου **ζήτησε** να*, me pidió que; *μου **υπενθύμισε** να*, me hizo acordar de; *με **προειδοποίησε** να*, me advirtió que; *με **διέταξε** να*, me ordenó.",
+                "tip": "*Ο τηλεφωνητής*, el contestador, lleva adentro *φωνή*, la voz: es la voz de lejos.",
                 "table": {"head": ["Verbo", "Aoristo", "A quién", "Ejemplo"], "rows": [
                     ["ζητάω", "ζήτησα", "μου, σου, του…", "Μου ζήτησε να τον βοηθήσω."],
                     ["υπενθυμίζω", "υπενθύμισα", "μου, σου, του…", "Μου υπενθύμισε να πάρω τα κλειδιά."],

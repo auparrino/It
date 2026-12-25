@@ -31,7 +31,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Σα βγεις: el σαν que es «cuando»",
-                "r": "En la semana 23 *σαν* era «como»: *σαν παιδί*, *σαν να μη με είδε*. En la lengua literaria, en las canciones y en la boca de los abuelos, *σαν* (o *σα* delante de consonante) también es **«cuando»**. El poema más famoso de Kavafis empieza así: *Σα βγεις στον πηγαιμό για την Ιθάκη* = *Όταν βγεις…* («Cuando salgas en viaje hacia Ítaca»). ¿Cómo se distinguen? El *σαν* de «cuando» va **delante de un verbo** y arma una oración: con la forma de *να* para el futuro (*σαν έρθει*, cuando venga) o con un pasado (*σαν έφυγε*, cuando se fue). El *σαν* de «como» va delante de un sustantivo (*σαν δάσκαλος*) o de *να* (*σαν να*, como si). El castellano viejo tenía algo parecido: «como llegó» era «cuando llegó». Hoy, al hablar o escribir, «cuando» es *όταν*; el *σαν* temporal lo vas a leer, no a usar.",
+                "r": "En los poemas y en las canciones, *σαν* o *σα* delante de un verbo es «cuando»: ***Σα βγεις** στον πηγαιμό για την Ιθάκη*, cuando salgas en viaje hacia Ítaca. Así empieza el poema más famoso de Kavafis.",
                 "table": {"head": ["Literario", "Corriente", "Castellano"], "rows": [
                     ["Σα βγεις στον δρόμο…", "Όταν βγεις στον δρόμο…", "Cuando salgas al camino…"],
                     ["Σαν έρθει το καλοκαίρι…", "Όταν έρθει το καλοκαίρι…", "Cuando llegue el verano…"],
@@ -45,8 +45,7 @@ WEEK = {
                     ["*Σαν* τελείωσε ο πόλεμος, γύρισε από την ξενιτιά.", "Cuando terminó la guerra, volvió de tierras extrañas."],
                     ["Μιλάει *σαν* δάσκαλος.", "Habla como un maestro."],
                 ],
-                "warn": "*Σαν έρθει* no es «como venga» ni «como si viniera»: es «cuando venga». Y el *σαν* de «cuando» no lleva *να*: *σαν να έρθει* sería «como si viniera». En lo que escribís vos, usá *όταν*: *σαν* temporal en un mail suena a poema.",
-                "tip": "*ο πηγαιμός* es «la ida», de *πηγαίνω*; su contrario es *ο γυρισμός*, el regreso, de *γυρίζω*. Y la Ítaca del poema es la de Ulises, *ο Οδυσσέας*: de su viaje, la *Οδύσσεια*, sale la «odisea» del castellano.",
+                "warn": "Con *να* sigue siendo «como si». Y al escribir vos, *όταν*.",
                 "q": [
                     q("*Σαν έρθει ο Νίκος, θα φάμε* quiere decir…", "Cuando venga Nikos, vamos a comer.", ["Cuando venga Nikos, vamos a comer.", "Como si viniera Nikos, vamos a comer.", "Como Nikos, vamos a comer."],
                       why="En la lengua literaria, *σαν* + verbo es «cuando». Con un sustantivo es «como»."),
@@ -56,7 +55,7 @@ WEEK = {
             },
             {
                 "h": "Νάναι, θάβγαινες, σ' έδωσε: las vocales que se comen",
-                "r": "Cuando una palabra termina en vocal y la que sigue empieza con vocal, el verso (y la charla) muchas veces se come una de las dos y deja un apóstrofo: *να 'ναι* (= να είναι), *θα 'βγαινες* (= θα έβγαινες), *σ' έδωσε* (= σε έδωσε; Kavafis usa *σε* donde hoy va *σου*: *σου έδωσε*), *τ' ωραίο* (= το ωραίο), *απ' τους* (= από τους), *είν' ο* (= είναι ο), *κ' έβενους* (= και έβενους). Kavafis a veces lo escribe todo pegado: *νάναι, νάχεις, θάβγαινες*; la norma de hoy escribe *να 'ναι, να 'χεις, θα 'βγαινες*. Ya conocés casos: *όπως και να 'χει* (semana 47), *σ' αγαπώ*, *μ' αρέσει*. Para leer, devolvé la vocal que falta y la palabra aparece sola.",
+                "r": "El verso junta palabras y se come una letra: ***νάναι*** es *να είναι*; ***θάβγαινες***, *θα έβγαινες*; ***απ' τους***, *από τους*. Leelo en voz alta y separalo.",
                 "table": {"head": ["Se lee", "Completo", "Castellano"], "rows": [
                     ["νάναι", "να είναι", "que sea"],
                     ["νάχεις", "να έχεις", "que tengas"],
@@ -72,8 +71,7 @@ WEEK = {
                     ["Χωρίς αυτήν δεν *θάβγαινες* στον δρόμο.", "Sin ella no habrías salido al camino."],
                     ["Όπως και να *'χει*, θα έρθω.", "Sea como sea, voy a venir."],
                 ],
-                "warn": "No busques *νάναι* o *θάβγαινες* en el diccionario: no son palabras nuevas, son dos pegadas. Y no las copies en lo que escribís: en un texto común va *να είναι*, *θα έβγαινες*. Fijate también en la ortografía vieja de Kavafis: *ταξείδι* es nuestro *ταξίδι*.",
-                "tip": "El castellano hace lo mismo sin apóstrofo: «del» es «de + el» y «al» es «a + el»; y la poesía vieja escribía «d'aquel», «qu'el». En griego, *σ' αγαπώ* de las canciones es el mismo fenómeno.",
+                "warn": "En el diccionario no están. Buscá las dos palabras por separado, y no las copies al escribir.",
                 "q": [
                     q("*νάχεις* es…", "να έχεις", ["να έχεις", "να έχει", "ναι, έχεις"],
                       why="Son *να* y *έχεις* pegadas: se comió la *έ* y el acento pasó a la *ά*."),
@@ -85,7 +83,7 @@ WEEK = {
             },
             {
                 "h": "Λέγανε, γράφουνε, ήσαν: el plural largo",
-                "r": "En la tercera persona del plural, el habla y la poesía muchas veces suman una sílaba: *γράφουν* → *γράφουνε*, *κάνουν* → *κάνουνε*; en el pasado, *-αν* → *-ανε*: *έλεγαν* → *λέγανε*, *έγραψαν* → *γράψανε*, *ήρθαν* → *ήρθανε*, *ήταν* → *ήτανε*, *μιλούσαν* → *μιλούσανε*. Significa exactamente lo mismo: «ellos». Fijate en el aumento: como la palabra se alarga, el acento ya cae en la antepenúltima sin la *ε-* del principio, igual que en *γράψαμε* (semana 13): *έ-γραψαν* pero *γράψανε*. Y Kavafis usa además el viejo **ήσαν** por *ήταν*: *Οι άνθρωποι αυτοί ήσαν μια κάποια λύσις.*",
+                "r": "Con «ellos», a veces se agrega una *-ε*: *έλεγαν*, ***λέγανε***; *γράφουν*, ***γράφουνε***; *ήταν*, ***ήτανε***. Dicen exactamente lo mismo.",
                 "table": {"head": ["Corriente", "Larga (hablada, poética)", "Castellano"], "rows": [
                     ["γράφουν", "γράφουνε", "escriben"],
                     ["έγραψαν", "γράψανε", "escribieron"],
@@ -101,8 +99,7 @@ WEEK = {
                     ["Οι άνθρωποι αυτοί *ήσαν* μια κάποια λύσις.", "Esa gente era una especie de solución. (Kavafis, 1904)"],
                     ["Όλο το βράδυ *μιλούσανε* για ποίηση.", "Toda la noche estuvieron hablando de poesía."],
                 ],
-                "warn": "Ojo con *γράψανε* (escribieron) y *γράψαμε* (escribimos): cambia una sola letra, ν o μ. La -ε del final no cambia la persona. Y en un texto formal (una solicitud, una carta) va la forma corta: *έγραψαν*, *ήταν*.",
-                "tip": "Los romances viejos del castellano hacían lo mismo: a veces le agregaban una -e al final del verso para que sonara (*mar* → *mare*, *verdad* → *verdade*). Es la «e paragógica»: un adorno de la voz, no de la gramática.",
+                "warn": "*Γράψα**ν**ε* es «escribieron», y *γράψα**μ**ε*, «escribimos».",
                 "q": [
                     q("*γράψανε* es…", "escribieron", ["escribieron", "escribimos", "escriban"],
                       why="*-ανε* es el «ellos» largo de *έγραψαν*. «Escribimos» es *γράψαμε*, con μ."),
@@ -112,7 +109,7 @@ WEEK = {
             },
             {
                 "h": "Η σκέψις, της πόλεως, η Ιθάκες: las formas cultas",
-                "r": "En la semana 40 viste el genitivo culto *της πόλεως*. La literatura tiene más piezas así. Los femeninos en *-ση* aparecen con su vieja terminación **-ις** (o *-ι*): *η σκέψις* (= η σκέψη), *η λύσις* (= η λύση), *η συγκίνησις* (= η συγκίνηση), *με τι ευχαρίστησι* (= ευχαρίστηση). El genitivo de los masculinos en *-ής* puede ser **-ού**: *του ποιητού* (= του ποιητή). El de algunos femeninos, **-ος**: *της Ελλάδος* (= της Ελλάδας), *της μητρός* (= της μητέρας). Y en Kavafis el artículo del plural femenino es **η**: *η Ιθάκες* (= οι Ιθάκες); *τες* es *τις*. Ninguna es un error: es el griego que se escribía antes de que la demótica se impusiera del todo.",
+                "r": "En textos viejos hay finales antiguos. Volvelos a los de hoy: *η σκέψ**ις*** es *η σκέψη*; *της πόλ**εως***, *της πόλης*; ***η** Ιθάκες*, en Kavafis, *οι Ιθάκες*.",
                 "table": {"head": ["Culto o viejo", "Hoy", "Castellano"], "rows": [
                     ["η σκέψις", "η σκέψη", "el pensamiento"],
                     ["η λύσις", "η λύση", "la solución"],
@@ -129,8 +126,7 @@ WEEK = {
                     ["Ο τάφος *του ποιητού* είναι στην Αλεξάνδρεια.", "La tumba del poeta está en Alejandría."],
                     ["Το αμάρτημα *της μητρός* μου.", "El pecado de mi madre. (Vizyinós, 1883)"],
                 ],
-                "warn": "En *η Ιθάκες* el *η* no es singular: es el viejo plural, nuestro *οι*; el verbo va en plural (*τι σημαίνουν*). Y la *-ις* de *σκέψις* no es la *-εις* del verbo (*θέλεις*) ni la del plural (*οι σκέψεις*): es un singular. En lo que escribís, la forma de hoy: *η σκέψη*.",
-                "tip": "El castellano se quedó con la forma vieja: «crisis» (*κρίσις*), «tesis» (*θέσις*), «análisis», «síntesis», «énfasis», «metamorfosis». El griego de hoy dice *η κρίση, η θέση, η ανάλυση, η σύνθεση*: vos ya hablás «griego culto» sin saberlo.",
+                "tip": "El castellano guardó el final viejo en «crisis», «tesis» y «análisis».",
                 "q": [
                     q("*η λύσις* hoy es…", "η λύση", ["η λύση", "οι λύσεις", "η λύσεις"],
                       why="El *-ις* culto hoy es *-η*, y con *η* adelante es una sola: *η λύση*."),
@@ -142,7 +138,7 @@ WEEK = {
             },
             {
                 "h": "Αφηγούμαι, περιγράφω, απαγγέλλω: hablar de un libro",
-                "r": "Para hablar de literatura: *η ποίηση* (la poesía), *ο στίχος* (el verso), *η στροφή* (la estrofa), *η ομοιοκαταληξία* (la rima), *το διήγημα* (el cuento), *το μυθιστόρημα* (la novela), *ο αφηγητής* (el narrador), *ο πρωταγωνιστής*, *η πλοκή* (la trama), *η παρομοίωση* (la comparación con *σαν*), *το σύμβολο*. Y tres verbos. **αφηγούμαι** (narrar) tiene forma de *-μαι* y significado activo, como *έρχομαι*; se conjuga como *ασχολούμαι*: *αφηγούμαι, αφηγείσαι, αφηγείται, αφηγούμαστε, αφηγείστε, αφηγούνται*; aoristo *αφηγήθηκα*. **περιγράφω** (describir) mete el aumento después del prefijo: *περι-έ-γραψα* → **περιέγραψα**, como *υπέγραψα* (semana 44). **απαγγέλλω** (recitar): aoristo **απήγγειλα**, *να απαγγείλω*; el presente con λλ, el aoristo con una λ.",
+                "r": "Para hablar de un libro: *το μυθιστόρημα*, la novela; *το διήγημα*, el cuento; *ο στίχος*, el verso; *η πλοκή*, la trama; *ο αφηγητής*, el narrador. Y tres verbos: *αφηγούμαι*, narrar; *περιγράφω*, describir; *απαγγέλλω*, recitar.",
                 "table": {"head": ["Presente", "Aoristo", "Con να"], "rows": [
                     ["αφηγούμαι", "αφηγήθηκα", "να αφηγηθώ"],
                     ["αφηγείται", "αφηγήθηκε", "να αφηγηθεί"],
@@ -157,8 +153,7 @@ WEEK = {
                     ["Το μυθιστόρημα έχει απλή *πλοκή* και έναν περήφανο πρωταγωνιστή.", "La novela tiene una trama simple y un protagonista orgulloso."],
                     ["Σε αυτή την *παρομοίωση* η ζωή είναι σαν ταξίδι.", "En esta comparación la vida es como un viaje."],
                 ],
-                "warn": "No existe *αφηγώ*: «narro» es *αφηγούμαι*, «narra» *αφηγείται*. El aoristo de *περιγράφω* es *περιέγραψα*, con el aumento adentro; sin él, *περίγραψε* es el imperativo («describí»). Y *απήγγειλα* lleva η después del prefijo, no *απάγγειλα*.",
-                "tip": "Casi todo este vocabulario pasó al castellano: *η ποίηση* viene de *ποιώ*, «hacer» (el poeta es «el que hace»); *η στροφή* era el «giro» del coro en el teatro (estrofa); *περιγράφω* tiene el *γράφω* de «grafía»; *το σύμβολο* era una tablita partida en dos que se juntaba (*συμ-βάλλω*) para reconocerse; *το μυθιστόρημα* junta *μύθος* e *ιστορία*.",
+                "warn": "En pasado la *έ-* va adentro: *περι**έ**γραψε*, describió.",
                 "q": [
                     q("«Describió» es…", "περιέγραψε", ["περιέγραψε", "περιγράψει", "περιγράφει"],
                       why="El aumento va adentro, *περι-έ-γραψε*, y el *περι-* no cambia."),
@@ -170,7 +165,7 @@ WEEK = {
             },
             {
                 "h": "Ξενιτιά, νοσταλγία, παρακμή: cuatro clásicos y sus temas",
-                "r": "Cuatro autores de dominio público para empezar. **Διονύσιος Σολωμός** (Zante 1798 – Corfú 1857), el poeta nacional: su «Ύμνος εις την Ελευθερίαν» (1823) es el himno; fijate en el título culto: *εις* = *σε*, *την Ελευθερίαν* = *την ελευθερία*. **Γεώργιος Βιζυηνός** (Tracia 1849 – Atenas 1896): cuentos (*διηγήματα*) como «Το αμάρτημα της μητρός μου» (1883). **Αλέξανδρος Παπαδιαμάντης** (Skíathos 1851-1911): los pescadores y las viejas de su isla, *ταπεινοί* άνθρωποι, en «Η φόνισσα» (1903) y en cientos de páginas. **Κωνσταντίνος Καβάφης** (Alejandría 1863-1933): la historia, la *παρακμή* (la decadencia) de los reinos griegos, los *γηρατειά* que recuerdan los *νιάτα*. Los grandes temas: **η ξενιτιά** (vivir lejos de la tierra de uno, la gran experiencia del griego emigrante), **η νοσταλγία**, **ο γυρισμός**, **το πεπρωμένο** (el destino), **το μεγαλείο** y lo **μάταιο**, lo **θνητό** y lo **αιώνιο**.",
+                "r": "Tres temas que vuelven siempre: *η ξενιτιά*, vivir lejos de casa; *η νοσταλγία*, la nostalgia; *η παρακμή*, la decadencia. Los vas a ver en cuatro autores, *Σολωμός*, *Βιζυηνός*, *Παπαδιαμάντης* y *Καβάφης*.",
                 "table": {"head": ["Autor", "Vida", "Una obra"], "rows": [
                     ["Σολωμός", "Zante 1798 – Corfú 1857", "Ύμνος εις την Ελευθερίαν (1823)"],
                     ["Βιζυηνός", "Tracia 1849 – Atenas 1896", "Το αμάρτημα της μητρός μου (1883)"],
@@ -184,8 +179,7 @@ WEEK = {
                     ["Τα *νιάτα* περνούν γρήγορα.", "La juventud pasa rápido."],
                     ["Ο άνθρωπος είναι *θνητός*, αλλά ο στίχος μένει.", "El hombre es mortal, pero el verso queda."],
                 ],
-                "warn": "*τα νιάτα* y *τα γηρατειά* son plurales neutros, aunque en castellano «la juventud» y «la vejez» sean singulares: el verbo va en plural, *τα νιάτα περνούν*, no *περνάει*. Y *η ξενιτιά* no es «el extranjero» como lugar del mapa: es estar lejos de casa, con todo lo que duele.",
-                "tip": "*η νοσταλγία* parece griega antigua, pero la inventó en 1688 un médico suizo, Johannes Hofer, con dos palabras de Homero: *ο νόστος* (el regreso a casa) y *το άλγος* (el dolor), el de «analgésico» y «neuralgia». Es, literalmente, el dolor de Ulises por volver a Ítaca.",
+                "warn": "La juventud y la vejez van en plural: ***τα** νιάτα*, ***τα** γηρατειά*.",
                 "q": [
                     q("Τα νιάτα ___ γρήγορα.", "περνούν", ["περνούν", "περνάει", "περνάω"],
                       why="*Τα νιάτα* es plural, aunque «la juventud» sea una: *περνούν*."),
@@ -195,7 +189,7 @@ WEEK = {
             },
             {
                 "h": "Recuadro, solo para reconocer: el politónico",
-                "r": "Hasta 1982 el griego se escribía en **πολυτονικό**: tres acentos y dos espíritus (*πνεύματα*). En una edición vieja de Solomós o de Papadiamantis los vas a ver; la app y este curso no los usan. Cada palabra que empezaba con vocal llevaba un espíritu sobre esa vocal: **η ψιλή**, una comita como un apóstrofo de cierre (’), que no sonaba; o **η δασεία**, una comita al revés (‘), que en el griego antiguo era una h aspirada. Los acentos eran **η οξεία** (´, el agudo, igual al tonos de hoy), **η βαρεία** (`, el grave, en la última sílaba delante de otra palabra) y **η περισπωμένη** (~, el circunflejo, sobre vocales largas). En 1982 una ley dejó un solo acento: el **μονοτονικό**. Para leer el politónico alcanza una regla: ignorá los espíritus y leé el acento donde esté, sea cual sea su forma.",
+                "r": "Hasta 1982 el griego se escribía con más signos arriba de las letras. En un libro viejo vas a ver tildes de varias formas y comitas. No cambian cómo suena: leelo como si tuviera una sola tilde.",
                 "table": {"head": ["Signo", "Forma", "Qué era", "Hoy"], "rows": [
                     ["ψιλή", "’ sobre la vocal inicial", "sin sonido", "desapareció"],
                     ["δασεία", "‘ sobre la vocal inicial", "una h aspirada", "desapareció"],
@@ -209,8 +203,6 @@ WEEK = {
                     ["Η *δασεία* ακουγόταν στα αρχαία ελληνικά.", "El espíritu áspero se oía en griego antiguo."],
                     ["Η *περισπωμένη* μπαίνει μόνο σε μακριά φωνήεντα.", "El circunflejo va solo sobre vocales largas."],
                 ],
-                "warn": "Los signos del politónico no cambian cómo se pronuncia hoy: una palabra con *περισπωμένη* o con *δασεία* suena igual que en monotónico. No los escribas en la app: el acento es uno solo.",
-                "tip": "La *δασεία* dejó su huella en el castellano: es la h de las palabras griegas que empiezan con vocal aspirada. *ιππόδρομος* → «hipódromo», *ήρωας* → «héroe», *ιστορία* → «historia», *ήλιος* → «helio», *ώρα* → «hora». Cada vez que escribís una h en una palabra griega del castellano, estás escribiendo una δασεία.",
                 "q": [
                     q("¿Qué huella dejó la *δασεία* en el castellano?", "la h de «hipódromo» o «héroe»", ["la h de «hipódromo» o «héroe»", "la tilde de «héroe»", "la doble r de «arrimar»"],
                       why="La *δασεία* era una aspiración, y el latín la escribió con h: *ήρωας*, «héroe»."),

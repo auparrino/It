@@ -33,7 +33,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Χίλιοι, χίλιες, χίλια: el mil que concuerda",
-                "r": "En castellano «mil» no cambia: mil hombres, mil mujeres, mil euros. En la semana 18 viste que en griego los cientos concuerdan (*διακόσιοι άνθρωποι, διακόσιες φορές, διακόσια ευρώ*); **el mil también**: *χίλιοι* con masculino, *χίλιες* con femenino, *χίλια* con neutro (en genitivo, *χιλίων* para los tres). Desde dos mil, el mil se vuelve un sustantivo **femenino**, *η χιλιάδα*, y se cuenta como cualquier femenino: *δύο χιλιάδες, τρεις χιλιάδες, τέσσερις χιλιάδες, είκοσι μία χιλιάδες, διακόσιες χιλιάδες*. Fijate en las dos concordancias: lo que va **delante** de *χιλιάδες* concuerda con *χιλιάδες* (femenino), aunque cuentes euros; lo que va **después** concuerda con lo que contás: *δύο χιλιάδες τριακόσιοι εργαζόμενοι, δύο χιλιάδες τριακόσια ευρώ*. Lo contado va al lado, sin «de», en el caso que pide la frase.",
+                "r": "Nuestro «mil» no cambia. El griego sí: ***χίλιοι** άνθρωποι*, ***χίλιες** φορές*, ***χίλια** ευρώ*. Desde dos mil es otra palabra, *χιλιάδες*: ***δύο χιλιάδες***.",
                 "table": {"head": ["Cifra", "Masculino", "Femenino", "Neutro"], "rows": [
                     ["1.000", "χίλιοι εργαζόμενοι", "χίλιες επιχειρήσεις", "χίλια ευρώ"],
                     ["3.000", "τρεις χιλιάδες εργαζόμενοι", "τρεις χιλιάδες επιχειρήσεις", "τρεις χιλιάδες ευρώ"],
@@ -48,8 +48,7 @@ WEEK = {
                     ["Η εταιρεία έχασε *είκοσι μία χιλιάδες* ευρώ.", "La compañía perdió veintiún mil euros."],
                     ["Το συνδικάτο έχει *δύο χιλιάδες πεντακόσια* μέλη.", "El sindicato tiene dos mil quinientos afiliados."],
                 ],
-                "warn": "El castellano te hace decir «tres mil» sin pensar en el género. En griego *η χιλιάδα* es femenino, así que es *τρεις χιλιάδες*, no *τρία χιλιάδες*, aunque hables de euros, que son neutros. Y mil solo es *χίλια* (o *χίλιοι, χίλιες*), sin «uno» delante: *ένα χιλιάδα* no existe.",
-                "tip": "*χίλια* está en «kilo» y «kilómetro» (semana 18). Y *η χιλιάδα* es el «millar» del castellano: un sustantivo para contar de a mil. Por eso *χιλιάδες άνθρωποι* son «miles de personas», igual que en castellano.",
+                "warn": "*Χιλιάδες* es femenina, y el número de adelante la sigue: ***τρεις** χιλιάδες ευρώ*, aunque *ευρώ* no lo sea.",
                 "q": [
                     q("«Mil mujeres» es…", "χίλιες γυναίκες", ["χίλιες γυναίκες", "χίλια γυναίκες", "χίλιοι γυναίκες"],
                       why="*χίλιοι* concuerda, y *γυναίκες* es femenino: *χίλιες*."),
@@ -59,7 +58,7 @@ WEEK = {
             },
             {
                 "h": "Εκατομμύρια και δισεκατομμύρια: millones y mil millones",
-                "r": "Millón y mil millones son sustantivos **neutros**: *το εκατομμύριο, τα εκατομμύρια; το δισεκατομμύριο, τα δισεκατομμύρια*. Por eso el número de adelante va en neutro: *ένα εκατομμύριο, τρία εκατομμύρια, τέσσερα δισεκατομμύρια, διακόσια εκατομμύρια*. Lo que contás va al lado, como con *χιλιάδες*: *ένα εκατομμύριο ευρώ, δύο εκατομμύρια επισκέπτες*. Ojo con el «billón»: *το δισεκατομμύριο* son **mil millones** (el *billion* del inglés); el billón del castellano, un millón de millones, es *το τρισεκατομμύριο*. Una cifra larga se lee de mayor a menor y sin «και», y cada parte concuerda con su sustantivo: 1.300.000 es *ένα εκατομμύριο τριακόσιες χιλιάδες*. El genitivo plural, que vas a ver mucho en los diarios, es *εκατομμυρίων, δισεκατομμυρίων*: *ένα δάνειο δέκα δισεκατομμυρίων ευρώ* (un préstamo de diez mil millones).",
+                "r": "Un millón es ***ένα εκατομμύριο***, y mil millones, ***ένα δισεκατομμύριο***. Son de *το*, así que van con ***τρία*** y ***τέσσερα***: *τρία εκατομμύρια*. Lo que contás va al lado, sin «de».",
                 "table": {"head": ["Cifra", "Griego", "Ojo"], "rows": [
                     ["1.000.000", "ένα εκατομμύριο", "neutro: ένα"],
                     ["3.000.000", "τρία εκατομμύρια", "neutro: τρία, no τρεις"],
@@ -75,8 +74,7 @@ WEEK = {
                     ["Το χρέος ανέρχεται σε *τριακόσια πενήντα δισεκατομμύρια* ευρώ.", "La deuda asciende a trescientos cincuenta mil millones de euros."],
                     ["Η χώρα πήρε ένα δάνειο *δέκα δισεκατομμυρίων* ευρώ.", "El país recibió un préstamo de diez mil millones de euros."],
                 ],
-                "warn": "*δισεκατομμύριο* no es «billón»: son mil millones. Si traducís «una deuda de 300 mil millones» con *τρισεκατομμύρια*, multiplicaste por mil. Y el número de adelante va en neutro: *τρία εκατομμύρια*, no *τρεις εκατομμύρια* (*τρεις* va con *χιλιάδες*, que es femenino).",
-                "tip": "En griego antiguo *μύριοι* era «diez mil» (de ahí la «miríada» del castellano): cien veces diez mil, *εκατό* × *μύριοι*, es un millón, *εκατομμύριο*. Y *δισ-* es «dos veces», el mismo «di-» de «dilema» (dos premisas) y «díptico» (dos tablas).",
+                "warn": "*Δισεκατομμύριο* no es nuestro billón. Son mil millones.",
                 "more": ["Sin número delante, «millones de personas» va con genitivo: *εκατομμύρια ανθρώπων*, como *χιλιάδες ανθρώπων* (también se oye *χιλιάδες άνθρωποι*)."],
                 "q": [
                     q("«Tres millones» es…", "τρία εκατομμύρια", ["τρία εκατομμύρια", "τρεις εκατομμύρια", "τρία εκατομμύριο"],
@@ -89,7 +87,7 @@ WEEK = {
             },
             {
                 "h": "Κόμμα και τοις εκατό: decimales y porcentajes",
-                "r": "Buena noticia: el griego escribe las cifras como la Argentina, con **punto para los miles y coma para los decimales**: 1.500 y 2,5. La coma se lee **κόμμα**: 2,5 es *δύο κόμμα πέντε*, 0,3 es *μηδέν κόμμα τρία*. El «por ciento» es **τοις εκατό**, que no cambia nunca (es un dativo antiguo, «sobre cien», como *εν τω μεταξύ* en la semana 40): 3 % es *τρία τοις εκατό*. El número de delante va en **neutro**: *ένα, τρία, τέσσερα τοις εκατό*. Si el porcentaje lleva artículo, el artículo también es neutro: *το 3%, στο 27%*; y con *το*, el verbo va en singular: *Το 61% ψήφισε «Όχι»*. La palabra «porcentaje» es *το ποσοστό*: *το ποσοστό της ανεργίας*. Para la mitad ya tenés *μισός, μισή, μισό* (*μισό κιλό*, semana 9), y 2½ se dice *δυόμισι*: *δυόμισι εκατομμύρια*.",
+                "r": "Los números se escriben como acá: punto para los miles y coma para los decimales. 2,5 se lee *δύο **κόμμα** πέντε*. Y «por ciento» es ***τοις εκατό***: *τρία **τοις εκατό***.",
                 "table": {"head": ["Se escribe", "Se lee"], "rows": [
                     ["2,5", "δύο κόμμα πέντε"],
                     ["0,3", "μηδέν κόμμα τρία"],
@@ -106,8 +104,7 @@ WEEK = {
                     ["Το επιτόκιο είναι *μηδέν κόμμα πέντε* τοις εκατό.", "La tasa de interés es del 0,5 %."],
                     ["*Το 61%* ψήφισε «Όχι».", "El 61 % votó «No»."],
                 ],
-                "warn": "No traduzcas «por ciento» palabra por palabra: no es *για εκατό* ni *σε εκατό*, es *τοις εκατό*, fijo. Y el número va en neutro: *τρία τοις εκατό, τέσσερα τοις εκατό*, no *τρεις* ni *τέσσερις*. Al escribir, la coma decimal es una coma, como en la Argentina: 2,5, no 2.5.",
-                "tip": "*κόμμα* es la «coma» del castellano: las dos vienen de la misma palabra griega, «pedazo cortado». En griego es además el partido político (semana 41): *το κόμμα* y *τα κόμματα*. Y *τοις εκατό* lo tiene el castellano escondido en «por ciento»: «sobre cada cien».",
+                "warn": "*Τοις εκατό* no cambia ni se traduce palabra por palabra.",
                 "q": [
                     q("«3 %» se lee…", "τρία τοις εκατό", ["τρία τοις εκατό", "τρεις τοις εκατό", "τρία για εκατό"],
                       why="Los porcentajes van en neutro: *τρία*; y «por ciento» es fijo, *τοις εκατό*."),
@@ -117,7 +114,7 @@ WEEK = {
             },
             {
                 "h": "Το ένα τρίτο: las fracciones",
-                "r": "Las fracciones se arman casi como en castellano: arriba un número, abajo un ordinal (semana 18) en **neutro**: *ένα τρίτο* (1/3), *δύο τρίτα* (2/3), *ένα τέταρτο* (1/4, el mismo de *και τέταρτο*), *τρία τέταρτα* (3/4), *ένα πέμπτο* (1/5), *ένα δέκατο* (1/10). La diferencia con el castellano: la fracción **lleva artículo**, y lo que se divide va en **genitivo**, sin preposición. «Un tercio de los trabajadores» es *το ένα τρίτο των εργαζομένων*, literalmente «el un tercio de los trabajadores»; «dos tercios del presupuesto», *τα δύο τρίτα του προϋπολογισμού*. Con *το ένα τρίτο* el verbo va normalmente en singular (*το ένα τρίτο των νέων δεν έχει δουλειά*; en la charla también se oye el plural); con *τα δύο τρίτα*, en plural. La mitad es *το μισό*: *το μισό του μισθού μου*.",
+                "r": "Un tercio es ***ένα τρίτο***; dos tercios, ***δύο τρίτα***; un cuarto, ***ένα τέταρτο***. Va con artículo, y lo que se divide, con «de»: ***το ένα τρίτο των** εργαζομένων*, un tercio de los trabajadores.",
                 "table": {"head": ["Fracción", "Griego", "Ejemplo"], "rows": [
                     ["1/2", "το μισό", "το μισό του μισθού"],
                     ["1/3", "το ένα τρίτο", "το ένα τρίτο των κατοίκων"],
@@ -133,8 +130,7 @@ WEEK = {
                     ["Δίνω *το μισό* του μισθού μου για το νοίκι.", "Doy la mitad de mi sueldo para el alquiler."],
                     ["*Το ένα δέκατο* του προϋπολογισμού πάει στην εκπαίδευση.", "Un décimo del presupuesto va a la educación."],
                 ],
-                "warn": "El castellano dice «un tercio de» sin artículo y con «de»; el griego lo dice con artículo y genitivo: *το ένα τρίτο των εργαζομένων*. Y el ordinal va en **neutro**, aunque lo dividido sea masculino o femenino: *τα δύο τρίτα της παραγωγής*, no *οι δύο τρίτες*.",
-                "tip": "*τέταρτο* ya lo conocías de la hora: *και τέταρτο* es «y cuarto», un cuarto de hora. Y *τέταρτος* es pariente del «tetra-» de «tetraedro» y «tetralogía».",
+                "warn": "La fracción es siempre de *το*, aunque lo que dividas no lo sea.",
                 "q": [
                     q("«Un tercio de los trabajadores» es…", "το ένα τρίτο των εργαζομένων", ["το ένα τρίτο των εργαζομένων", "ο ένας τρίτος των εργαζομένων", "το ένα τρίτο στους εργαζόμενους"],
                       why="La fracción es neutra, *το τρίτο*, y el todo va en genitivo: *των εργαζομένων*."),
@@ -144,7 +140,7 @@ WEEK = {
             },
             {
                 "h": "Διπλάσιος, τριπλάσιος: el doble y el triple",
-                "r": "«El doble», «el triple»: en griego son adjetivos en **-πλάσιος, -πλάσια, -πλάσιο** que concuerdan con lo que comparás: *διπλάσιος* (doble), *τριπλάσιος* (triple), *τετραπλάσιος* (cuádruple), *πενταπλάσιος* (quíntuple), *δεκαπλάσιος* (diez veces más). Se usan como el comparativo (semana 23), con **από** + acusativo: *Το κόστος είναι διπλάσιο από πέρσι* (el costo es el doble que el año pasado), *Ο μισθός της είναι διπλάσιος από τον δικό μου*. Con el artículo neutro funcionan como sustantivo: *πληρώνουμε το διπλάσιο* (pagamos el doble), *κερδίζει το τριπλάσιο* (gana el triple). Y si querés, lo mismo se dice con *φορές*: *τρεις φορές μεγαλύτερο*.",
+                "r": "«El doble» y «el triple» copian a la cosa: *η τιμή είναι **διπλάσια***, *ο μισθός είναι **τριπλάσιος***. Para comparar, *από*: *διπλάσιο **από** πέρσι*, el doble que el año pasado.",
                 "table": {"head": ["Cuántas veces", "Adjetivo", "Ejemplo"], "rows": [
                     ["×2", "διπλάσιος, -α, -ο", "Ο μισθός της είναι διπλάσιος από τον δικό μου."],
                     ["×3", "τριπλάσιος, -α, -ο", "Η ζήτηση είναι τριπλάσια από την προσφορά."],
@@ -159,8 +155,7 @@ WEEK = {
                     ["Στο κέντρο πληρώνεις *το διπλάσιο*.", "En el centro pagás el doble."],
                     ["Μέσα σε δέκα χρόνια οι εξαγωγές έγιναν *τετραπλάσιες*.", "En diez años las exportaciones se cuadruplicaron."],
                 ],
-                "warn": "En castellano «el doble» no cambia; en griego *διπλάσιος* concuerda como cualquier adjetivo: *ο μισθός είναι διπλάσιος, η τιμή είναι διπλάσια, το κόστος είναι διπλάσιο*. Mirá el sustantivo, no la frase castellana.",
-                "tip": "*-πλάσιος* se parece al «-plo» de «duplo, triple, múltiplo»: la misma idea de «tantas veces». Y *διπλός* (doble, de dos capas) está en «diploma», un papel doblado en dos, y en *ο διπλωμάτης* (semana 40), el que llevaba esos papeles.",
+                "warn": "Nuestro «el doble» no cambia nunca. Acá mirá la palabra griega.",
                 "q": [
                     q("«El costo es el doble» es *Το κόστος είναι ___*.", "διπλάσιο", ["διπλάσιο", "διπλάσιος", "διπλάσια"],
                       why="*κόστος* es neutro aunque termine en *-ος*: *διπλάσιο*."),
@@ -170,7 +165,7 @@ WEEK = {
             },
             {
                 "h": "Αυξήθηκε κατά 3%: cuánto cambió y hasta dónde",
-                "r": "Un informe cuenta cambios: algo sube (*αυξάνεται, αυξήθηκε*), baja (*μειώνεται, μειώθηκε*), llega a un número (*φτάνει, έφτασε*). Para decir **cuánto** cambió, el griego usa **κατά** + acusativo (*κατά* con acusativo ya lo viste en la semana 40): *Οι τιμές αυξήθηκαν κατά 3%* (los precios subieron un 3 %), *Οι συντάξεις μειώθηκαν κατά ένα τρίτο*. Para decir **de dónde a dónde**, **από … σε …**: *Η ανεργία μειώθηκε από 27% σε 18%* (bajó del 27 % al 18 %). Y para decir solo **hasta dónde**, *σε* + artículo: *Ο πληθωρισμός αυξήθηκε στο 5%* (subió al 5 %). Es la diferencia del castellano entre «subió **un** 3 %» y «subió **al** 3 %»: *κατά* contra *στο*. Para el total, los diarios usan **ανέρχεται σε** («asciende a»): *Το χρέος ανέρχεται σε 350 δισεκατομμύρια ευρώ*.",
+                "r": "Cuánto subió o bajó va con *κατά*: *οι τιμές αυξήθηκαν **κατά** 3%*, subieron un 3 %. Hasta dónde llegó, con *σε*: *έφτασε **στο** 10%*, llegó al 10 %.",
                 "table": {"head": ["Lo que decís", "Griego", "Castellano"], "rows": [
                     ["cuánto cambió", "αυξήθηκε κατά 3%", "subió un 3 %"],
                     ["hasta dónde llegó", "αυξήθηκε στο 3%", "subió al 3 %"],
@@ -184,8 +179,7 @@ WEEK = {
                     ["Οι συντάξεις *μειώθηκαν κατά* 20%.", "Las jubilaciones bajaron un 20 %."],
                     ["Το έλλειμμα *ανέρχεται σε* δύο δισεκατομμύρια ευρώ.", "El déficit asciende a dos mil millones de euros."],
                 ],
-                "warn": "Con el castellano «subió un 3 %», la tentación es *αυξήθηκε ένα 3%* o *αυξήθηκε σε 3%*. Lo primero no se dice; lo segundo dice otra cosa: que llegó **al** 3 %. Cuánto cambió: *κατά*. Hasta dónde llegó: *σε / στο*.",
-                "tip": "*η αύξηση* y *η μείωση* (semana 42) son los sustantivos de estos verbos: *μια αύξηση κατά 3%*. Y *μειώνω* está en la «meiosis» de la biología, la división de la célula que reduce a la mitad los cromosomas.",
+                "warn": "*Αυξήθηκε **στο** 3%* diría que ahora está en 3 %.",
                 "more": [
                     "Con artículo también se dice: *από το 27% στο 18%*. Las dos formas son correctas.",
                     "Los puntos de un porcentaje son *μονάδες* (de *η μονάδα*, la unidad): *η ανεργία μειώθηκε κατά δύο μονάδες* es que bajó, por ejemplo, del 12 % al 10 %.",
@@ -199,7 +193,7 @@ WEEK = {
             },
             {
              "h": "Καμιά δεκαριά, γύρω στα εκατό: calcular a ojo",
-             "r": "Cuando no querés dar la cifra justa. **Περίπου** (más o menos) + número: *περίπου σαράντα*. **Γύρω σε** + número: *γύρω στα τριάντα ευρώ*. Y **καμιά** + un número en **-αριά**, que es nuestro «una dec**ena**», «una veint**ena**»: *καμιά δεκαριά* (unos diez), *καμιά εικοσαριά* (unos veinte).",
+             "r": "«Más o menos cuarenta» es ***περίπου** σαράντα*. «Unos treinta euros», ***γύρω στα** τριάντα ευρώ*. Y «una decena», «una veintena», ***καμιά δεκαριά***, ***καμιά εικοσαριά***.",
              "table": {
               "head": [
                "Número",
@@ -257,7 +251,7 @@ WEEK = {
                "Mandé unos veinte mensajes."
               ]
              ],
-             "warn": "Acá *καμιά* no es «ninguna»: *καμιά δεκαριά* son **unos** diez. Y elegí uno solo: *περίπου δέκα* o *καμιά δεκαριά*, los dos juntos sobran. Cien es el raro: *καμιά **εκατοστή***.",
+             "warn": "Acá *καμιά* no es «ninguna», es «unas». Y cien es raro: *καμιά **εκατοστή***.",
              "q": [
               {
                "prompt": "«Vinieron unos veinte» es…",

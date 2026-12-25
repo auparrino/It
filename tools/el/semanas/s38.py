@@ -37,7 +37,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Να + verbo: «¡que te mejores!»",
-                "r": "El castellano desea con «que» + subjuntivo: «¡que te mejores!», «¡que la pases bien!», «¡que estés bien!». El griego hace exactamente lo mismo con *να* + el verbo, el de la semana 11: *Να γίνεις καλά! Να περάσεις καλά! Να είσαι καλά!* No hace falta *μακάρι* (semana 32): *μακάρι* es «ojalá», para lo que no sabés si va a pasar; el *να* solo es el deseo que le regalás a alguien. El aspecto funciona como siempre (semana 22): el **tema del aoristo** para algo que pasa una vez (*να περάσεις καλά* esta noche, *να γίνεις καλά* de esta gripe) y el **presente** para algo que dura (*να είσαι καλά*, *να προσέχεις*). Para desear que algo no pase, *να μη(ν)*: *Να μη χαθούμε!*, «¡no nos perdamos (de vista)!».",
+                "r": "Nuestro «¡que…!» para desear es *να*: ***να** γίνεις καλά!*, ¡que te mejores!; ***να** περάσεις καλά!*, ¡que la pases bien!; ***να** είσαι καλά!*, ¡que estés bien!",
                 "table": {"head": ["Deseo", "Aspecto", "Castellano"], "rows": [
                     ["Να περάσεις καλά!", "una vez", "¡Que la pases bien!"],
                     ["Να γίνεις γρήγορα καλά!", "una vez", "¡Que te mejores pronto!"],
@@ -52,8 +52,7 @@ WEEK = {
                     ["Καλό ταξίδι, και *να προσέχεις*!", "¡Buen viaje, y cuidate!"],
                     ["*Να πάνε* όλα καλά στην εξέταση!", "¡Que te vaya todo bien en el examen!"],
                 ],
-                "warn": "El castellano pone «que» y tienta el *ότι*: *ότι περάσεις καλά* no existe. El «que» del deseo es *να*. Y no le agregues *θα*: *να θα περάσεις* tampoco existe, como en cualquier *να*.",
-                "tip": "*Να είσαι καλά!* sirve también para agradecer, como un «¡gracias, sos un sol!»: te ayudan, decís *Να 'σαι καλά!* (en la parte 2 vas a ver por qué se acorta).",
+                "tip": "*Να είσαι καλά!* también es un «gracias» muy cariñoso.",
                 "q": [
                     q("«¡Que la pases bien!» es…", "Να περάσεις καλά!",
                       ["Να περάσεις καλά!", "Ότι περάσεις καλά!", "Να θα περάσεις καλά!"],
@@ -67,7 +66,7 @@ WEEK = {
             },
             {
                 "h": "Να ζήσεις, να σας ζήσει: las bendiciones de la vida",
-                "r": "Hay deseos con *να* que son fórmulas fijas, y cada uno va a una persona distinta. Al que cumple años o festeja su santo, después de *Χρόνια πολλά!* («¡muchos años!»), se le dice *Να ζήσεις!*, «¡que vivas!», o *Να τα εκατοστήσεις!*, «¡que los llegues a cien!» (*τα* son *τα χρόνια*, y *εκατό* es «cien»). A los novios en el casamiento, en plural: *Να ζήσετε!* A los **padres** del bebé en el bautismo, o de los novios en el casamiento: *Να σας ζήσει!*, «¡que viva (para ustedes)!»: el que vive es el hijo, por eso el verbo va en tercera persona, y *σας* son los padres. A los solteros, en un casamiento, se les dice *Και στα δικά σου!*, «¡y a lo tuyo!», es decir, «¡que pronto sea tu casamiento!».",
+                "r": "Al que cumple años, ***Να ζήσεις!***, ¡que vivas!, o ***Να τα εκατοστήσεις!***, ¡que llegues a los cien! A los novios, ***Να ζήσετε!*** Y a los padres de un bebé, ***Να σας ζήσει!***, que les viva.",
                 "table": {"head": ["A quién", "Qué le decís", "Qué quiere decir"], "rows": [
                     ["al que cumple años o tiene su santo", "Να ζήσεις! Να τα εκατοστήσεις!", "¡Que vivas! ¡Que llegues a los cien!"],
                     ["al que cumple, entre amigos", "Να μας ζήσεις!", "¡Que vivas (para nosotros)!"],
@@ -81,8 +80,7 @@ WEEK = {
                     ["Κυρία Μαρία, *να σας ζήσει* το μωρό!", "Señora María, ¡que les viva el bebé!"],
                     ["Η νύφη στην Άννα: «Ευχαριστώ! *Και στα δικά σου!*»", "La novia, a Ana: «¡Gracias! ¡Que pronto sea el tuyo!»"],
                 ],
-                "warn": "*Να ζήσεις* va a una persona; a los novios, *Να ζήσετε*. Y a los padres no les digas *Να ζήσετε*: la vida que se les desea es la del hijo, *Να σας ζήσει*. El castellano no tiene nada así y es fácil mezclarlos.",
-                "tip": "*εκατό* está en *hectárea* y en *hectolitro*: cien áreas, cien litros. *Να τα εκατοστήσεις* es, letra por letra, «que los hagas cien».",
+                "warn": "En la última, el que vive es el hijo. Por eso es *ζήσει*, «que viva él».",
                 "q": [
                     q("En el bautismo, a los padres:", "Να σας ζήσει!", ["Να σας ζήσει!", "Να ζήσετε!", "Να ζήσεις!"],
                       why="El que vive es el hijo, *ζήσει*, y los padres son *σας*: «que les viva»."),
@@ -94,7 +92,7 @@ WEEK = {
             },
             {
                 "h": "Να para exclamar: «¡si supieras!», «¿qué sé yo?»",
-                "r": "*να* también sirve para exclamar y para preguntarse cosas sin esperar respuesta. Con el **imperfecto**, como *μακάρι να* + imperfecto (semana 32), es lo que no es así: *Να ήξερες πόσο κουράστηκα!*, «¡si supieras cuánto me cansé!»; *Να έβλεπες τη θάλασσα!*, «¡si vieras el mar!». Con el subjuntivo, *να δεις* anuncia algo: *Να δεις που θα έρθει!*, «¡vas a ver que viene!». Y en pregunta, *να* es la duda o la resignación: *Πού να ξέρω;* es nuestro «¿qué sé yo?», y *Τι να κάνουμε;*, «¿qué le vamos a hacer?». Hablando vas a oír *Να 'ξερες!* y *Να 'βλεπες!*, con la vocal comida (parte 2).",
+                "r": "*Να* también exclama: ***να ήξερες** πόσο κουράστηκα!*, ¡si supieras cuánto me cansé! ***Να δεις που** θα έρθει!*, ¡vas a ver que viene! Y ***πού να ξέρω;***, ¿qué sé yo?",
                 "table": {"head": ["Griego", "Castellano", "Qué hace"], "rows": [
                     ["Να ήξερες…!", "¡Si supieras…!", "exclama lo que el otro no sabe"],
                     ["Να έβλεπες…!", "¡Si vieras…!", "exclama lo que el otro no ve"],
@@ -109,8 +107,7 @@ WEEK = {
                     ["— Πού είναι ο Πέτρος; — *Πού να ξέρω;*", "— ¿Dónde está Petros? — ¿Qué sé yo?"],
                     ["Χάσαμε το πλοίο. *Τι να κάνουμε;*", "Perdimos el barco. ¿Qué le vamos a hacer?"],
                 ],
-                "warn": "«¿Qué sé yo?» de quien no tiene idea va con *να*: *Πού να ξέρω;*, «¿de dónde voy a saber?». Con *θα* (*πού θα ξέρω*) no se dice. Y *να ήξερες* lleva el imperfecto, no el subjuntivo: *να ξέρεις* es otra cosa, «tenés que saber», «que sepas».",
-                "tip": "Es el mismo juego del castellano: «¡si supieras!» usa el imperfecto de subjuntivo para lo que no es real; el griego usa su imperfecto, igual que en el condicional de la semana 31.",
+                "warn": "*Να **ήξερες*** es «si supieras». *Να **ξέρεις***, «que sepas».",
                 "q": [
                     q("«¡Si supieras cuánto me cansé!» es…", "Να ήξερες πόσο κουράστηκα!",
                       ["Να ήξερες πόσο κουράστηκα!", "Να ξέρεις πόσο κουράστηκα!", "Αν ξέρεις πόσο κουράστηκα!"],
@@ -121,7 +118,7 @@ WEEK = {
             },
             {
                 "h": "Να 'σαι, να 'ρθεις: el verbo pierde su vocal",
-                "r": "Hablando rápido, dos vocales que se tocan no se quedan las dos. Lo más común es que el verbo pierda su **primera vocal** después de *να*, *θα* o un pronombre, y en lo escrito un **apóstrofo** (') ocupa su lugar: *να είσαι → να 'σαι*, *να έρθεις → να 'ρθεις*, *θα έρθω → θα 'ρθω*, *να έχεις → να 'χεις*, *θα είναι → θα 'ναι*. Se escribe así en los mensajes, los diálogos, las canciones y la literatura; en un mail formal, una solicitud o un examen escrito, va la forma entera. La forma corta de una sílaba no lleva tilde: *'σαι, 'ρθεις, 'ναι*.",
+                "r": "Al hablar rápido, el verbo pierde su primera letra y se escribe un apóstrofo: *να είσαι*, ***να 'σαι***; *να έρθεις*, ***να 'ρθεις***; *θα είναι*, ***θα 'ναι***.",
                 "table": {"head": ["Entero", "Hablado", "Castellano"], "rows": [
                     ["να είσαι", "να 'σαι", "que estés / que seas"],
                     ["να είναι", "να 'ναι", "que esté / que sea"],
@@ -137,8 +134,7 @@ WEEK = {
                     ["Πότε *θα 'ρθεις*;", "¿Cuándo venís?"],
                     ["*Να 'ναι* καλά η γιαγιά σου που μας μαγείρεψε!", "¡Bendita tu abuela, que nos cocinó!"],
                 ],
-                "warn": "El apóstrofo va pegado al verbo, donde estaba la vocal: *να 'ρθεις*, no *να' ρθεις* ni *ναρθεις*. Y la forma corta es de la lengua hablada: en un mail formal (semana 32) escribí *να έρθετε*, entero.",
-                "tip": "El castellano rioplatense hace lo mismo y nadie lo escribe: «¿pa' qué?», «m'hijo», «'tá bien». La diferencia es que el griego sí lo escribe, con su apóstrofo, cada vez que copia cómo se habla.",
+                "warn": "Es para hablar y para los mensajes. En un mail formal, la palabra entera.",
                 "q": [
                     q("*να 'ρθεις* es…", "να έρθεις", ["να έρθεις", "να έρθει", "να ήρθες"],
                       why="Cae la *έ-* y la persona queda: *-εις* es «vos»; *έρθει* es «él»."),
@@ -151,7 +147,7 @@ WEEK = {
             },
             {
                 "h": "Μου 'πε, το 'χω, σ' αγαπώ: con los pronombres",
-                "r": "Lo mismo pasa después de un pronombre o de *που*: *μου είπε → μου 'πε*, *σου είπα → σου 'πα*, *το έχω → το 'χω*, *πού είναι → πού 'ναι*. Si la vocal que se cae era la acentuada, el acento pasa a la palabrita de adelante: *μου 'πε* suena «múpe», y *θα 'θελα* (de *θα ήθελα*) suena «tháthela» y se escribe sin tilde en *'θελα*. A veces es al revés y la que pierde la vocal es la palabrita: *σε αγαπώ → σ' αγαπώ*, *μου αρέσει → μ' αρέσει*, *από το → απ' το*. Entonces el apóstrofo va al final de la palabrita, pegado a ella.",
+                "r": "Pasa también con las palabritas: *μου είπε*, ***μου 'πε***; *το έχω*, ***το 'χω***; *πού είναι*, ***πού 'ναι***. A veces la que se achica es la palabrita: ***σ' αγαπώ***, te quiero; ***μ' αρέσει***, me gusta.",
                 "table": {"head": ["Entero", "Hablado", "Qué se cae"], "rows": [
                     ["μου είπε", "μου 'πε", "la ει del verbo"],
                     ["το έχω", "το 'χω", "la ε del verbo"],
@@ -167,8 +163,7 @@ WEEK = {
                     ["*Σ' αγαπώ* πολύ.", "Te quiero mucho."],
                     ["*Μ' αρέσει* αυτό το τραγούδι.", "Me gusta esta canción."],
                 ],
-                "warn": "En *σ' αγαπώ*, *σ'* es *σε* (a vos, objeto directo): *σου αγαπώ* no se dice. En cambio *σ' αρέσει* es *σου αρέσει*, como *μ' αρέσει*: fijate en el verbo. *σας* no se acorta: termina en consonante.",
-                "tip": "Las canciones griegas están llenas de apóstrofos: *σ' αγαπώ*, *να 'ρθεις*, *θα 'ρθω*. Si buscás la letra de una canción, ahora la vas a poder leer; nuestro tango hace lo mismo con «pa'l» y «'ta».",
+                "tip": "Las canciones griegas están llenas de esto.",
                 "q": [
                     q("*μου 'πε* es…", "μου είπε", ["μου είπε", "μου έπεσε", "μου λέει"],
                       why="Falta la *εί-* de *είπε*, «dijo»; *λέει* es «dice»."),
@@ -181,7 +176,7 @@ WEEK = {
             },
             {
                 "h": "Καλή όρεξη, καλό μήνα: καλός + lo que deseás",
-                "r": "La mayoría de los deseos griegos son *καλός* + un sustantivo, y por dentro dicen «te deseo»: *(σου εύχομαι) καλό ταξίδι*. Por eso van en **acusativo**. En el femenino y el neutro no se nota (*καλή όρεξη, καλό ταξίδι*), pero en el masculino sí: el primero de cada mes se dice *Καλό μήνα!*, no *καλός μήνας*, y en otoño, *Καλό χειμώνα!*. En plural: *Καλές γιορτές!*, *Καλά Χριστούγεννα!*. El castellano dice «¡buen viaje!», «¡feliz año!», así que la idea ya la tenés; lo que hay que cuidar es la terminación.",
+                "r": "Muchos deseos son «buen» y la cosa: ***καλή όρεξη***, buen provecho; ***καλό ταξίδι***, buen viaje. El primer día de cada mes se dice ***καλό μήνα!***",
                 "table": {"head": ["Deseo", "Cuándo", "Castellano"], "rows": [
                     ["Καλή όρεξη!", "al empezar a comer", "¡Buen provecho!"],
                     ["Καλό ταξίδι!", "al que se va", "¡Buen viaje!"],
@@ -197,8 +192,7 @@ WEEK = {
                     ["Αύριο έχεις εξέταση; *Καλή επιτυχία!*", "¿Mañana tenés examen? ¡Suerte!"],
                     ["Ξεκινάς σε καινούρια δουλειά; *Καλή αρχή!*", "¿Arrancás en un trabajo nuevo? ¡Buen comienzo!"],
                 ],
-                "warn": "*Καλός μήνας!* suena raro: el deseo va en acusativo, *Καλό μήνα!*. Es el mismo acusativo de *Θέλω έναν καφέ* (semana 5): lo que se desea es el objeto de un «te deseo» que no se dice.",
-                "tip": "*όρεξη* es «apetito, ganas», y viene de *ορέγομαι*, «estirarse hacia algo»: la misma raíz que la *anorexia* del castellano, «sin apetito». Y al que estornuda se le dice *Γείτσες!*, de *υγεία*: «¡salud!», igual que nosotros.",
+                "warn": "Es *καλ**ό** μήνα*, y no *καλός μήνας*. Por dentro dice «te deseo un buen mes».",
                 "q": [
                     q("El primero de mes:", "Καλό μήνα!", ["Καλό μήνα!", "Καλός μήνας!", "Καλή μήνα!"],
                       why="Es lo que deseás: acusativo, *καλό μήνα*. *Μήνας* es masculino, no *καλή*."),
@@ -208,7 +202,8 @@ WEEK = {
             },
             {
                 "h": "Χρόνια πολλά, Χριστός ανέστη: las fiestas del año",
-                "r": "*Χρόνια πολλά!* sirve para casi todas las fiestas: el cumpleaños, el santo, Navidad, Año Nuevo y Pascua; se contesta *Ευχαριστώ!* o, si la fiesta es de los dos, *Επίσης!*. Cada fiesta tiene además la suya: *Καλά Χριστούγεννα!*, *Καλή χρονιά!* para la *Πρωτοχρονιά*, *Καλή Σαρακοστή!* al empezar la Cuaresma, *Καλό Πάσχα!*. La Pascua ortodoxa es la fiesta más grande del año. Durante la Semana Santa se desea *Καλή Ανάσταση!*; a la medianoche del sábado, cuando se encienden las velas, se dice *Χριστός ανέστη!* («¡Cristo resucitó!») y se contesta *Αληθώς ανέστη!* («¡en verdad resucitó!»). Son formas antiguas, fijas: no se cambian. El domingo se asa el cordero (*το αρνί*) en *σούβλα* y se chocan los huevos rojos (*τσουγκρίζουμε τα αυγά*).",
+                "r": "***Χρόνια πολλά!*** sirve para casi todas las fiestas. Además, ***Καλά Χριστούγεννα!*** en Navidad, ***Καλή χρονιά!*** en Año Nuevo y ***Καλό Πάσχα!*** antes de Pascua.",
+                "p": ["En la noche de Pascua, la fiesta más grande, se dice ***Χριστός ανέστη!***, Cristo resucitó, y se contesta ***Αληθώς ανέστη!***, de verdad resucitó."],
                 "table": {"head": ["Fiesta", "Deseo", "Respuesta"], "rows": [
                     ["cumpleaños, santo", "Χρόνια πολλά!", "Ευχαριστώ!"],
                     ["Navidad", "Καλά Χριστούγεννα!", "Επίσης!"],
@@ -222,8 +217,7 @@ WEEK = {
                     ["— *Χριστός ανέστη!* — *Αληθώς ανέστη!*", "— ¡Cristo resucitó! — ¡En verdad resucitó!"],
                     ["Την Κυριακή του Πάσχα *τσουγκρίζουμε* τα κόκκινα αυγά.", "El domingo de Pascua chocamos los huevos rojos."],
                 ],
-                "warn": "*Τα Χριστούγεννα* es plural neutro, aunque el castellano diga «la Navidad»: *Καλά Χριστούγεννα!*, no *καλή Χριστούγεννα*. Y *το Πάσχα* es neutro: *Καλό Πάσχα!*",
-                "tip": "Casi todos los nombres te los da el castellano: *Πάσχα* es «Pascua»; *Ανάσταση* («resurrección») es lo que dice el nombre «Anastasia»; *Σαρακοστή* es «cuarenta» (*σαράντα*), igual que «cuaresma»; *Χριστούγεννα* es Cristo + *γέννα*, «nacimiento», como *génesis*; y *Αποκριά* es *από* + *κρέας*, «dejar la carne», lo mismo que «carnaval».",
+                "warn": "La Navidad va en plural, *τα Χριστούγεννα*.",
                 "q": [
                     q("— Χριστός ανέστη! — …", "Αληθώς ανέστη!", ["Αληθώς ανέστη!", "Χρόνια πολλά!", "Καλή όρεξη!"],
                       why="Es un saludo de Pascua con respuesta fija: «en verdad resucitó»."),
@@ -233,7 +227,7 @@ WEEK = {
             },
             {
                 "h": "Συγχαρητήρια, περαστικά, συλλυπητήρια: la vida y la muerte",
-                "r": "Tres palabras para tres momentos, y no se pueden confundir. *Συγχαρητήρια!* son las felicitaciones: un título, un casamiento, un trabajo nuevo. *Περαστικά!* («¡que pase!») se le dice al que está enfermo o lastimado, y a su familia. *Συλλυπητήρια* es el pésame, en un entierro (*η κηδεία*); ahí se dice también *Ζωή σε σας*, «vida para ustedes», y del muerto, *Θεός σχωρέσ' τον*, «que Dios lo perdone». A una embarazada se le desea *Καλή λευτεριά!* (un buen parto) o *Με το καλό!*, que sirve para todo lo que se espera: *με το καλό να γυρίσεις*, «que vuelvas bien».",
+                "r": "***Συγχαρητήρια!***, felicitaciones. ***Περαστικά!***, que te mejores, a un enfermo. ***Συλλυπητήρια***, mi pésame, en un entierro.",
                 "table": {"head": ["Momento", "Qué decís", "Castellano"], "rows": [
                     ["un título, un casamiento", "Συγχαρητήρια!", "¡Felicitaciones!"],
                     ["alguien enfermo", "Περαστικά!", "¡Que te mejores!"],
@@ -246,8 +240,7 @@ WEEK = {
                     ["*Συλλυπητήρια* για τον πατέρα σας.", "Mis condolencias por su padre."],
                     ["Στην κηδεία ήρθε όλο το χωριό.", "Al entierro vino todo el pueblo."],
                 ],
-                "warn": "*Συγχαρητήρια* y *συλλυπητήρια* se parecen mucho: una es alegría (*χαρά*) y la otra pena (*λύπη*). Mirá la mitad de la palabra antes de decirla. Y *περαστικά* no es para un entierro: es para alguien que se va a curar.",
-                "tip": "Las dos se arman como en castellano: *συγ-χαρ-ητήρια* es «con-alegría», como «con-gratulaciones», y *συλ-λυπ-ητήρια* es «con-pena», como «con-dolencias». *περαστικά* viene de *περνάω*: «que pase».",
+                "warn": "La primera y la última se parecen mucho. Buscá adentro *χαρ-*, de alegría, o *λυπ-*, de pena.",
                 "q": [
                     q("En un entierro:", "Συλλυπητήρια.", ["Συλλυπητήρια.", "Συγχαρητήρια!", "Περαστικά!"],
                       why="*Συλλυπητήρια* son las condolencias; *Συγχαρητήρια* son las felicitaciones."),

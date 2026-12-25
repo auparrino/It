@@ -32,7 +32,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Παραιτήθηκε ο υπουργός: cómo se arma un titular",
-                "r": "Un titular griego, como uno de Buenos Aires, ahorra palabras. Estos son los moldes más comunes. **Un sustantivo, sin verbo y sin artículo al principio**: *Νέα αύξηση στην τιμή του ψωμιού*, *Σεισμός στην Κρήτη*. **El verbo adelante y el sujeto atrás**: *Παραιτήθηκε ο υπουργός Υγείας*. **El presente para lo que va a pasar**, como en castellano: *Κλείνει το λιμάνι λόγω απεργίας* (la huelga: *η απεργία*). **Un adjetivo o un lugar sin *είναι***: *Κλειστά τα σχολεία λόγω χιονιού*, *Στους δρόμους οι αγρότες* (el agricultor: *ο αγρότης*). Y el de la cita: **quién habla, dos puntos y la frase entre comillas**: *Υπουργός: «Δεν θα παραιτηθώ»*. Al leer, devolvele al titular lo que le falta: el artículo y el verbo.",
+                "r": "Un título ahorra palabras. A veces no hay verbo, *Σεισμός στην Κρήτη*. A veces el verbo va primero, *Παραιτήθηκε ο υπουργός*, renunció el ministro.",
+                "p": ["El presente puede ser lo que va a pasar: ***Κλείνει** το λιμάνι*, el puerto va a cerrar. Lo que ya pasó va en pasado, ***έκλεισε***."],
                 "table": {"head": ["Molde", "Titular", "En castellano"], "rows": [
                     ["sustantivo, sin verbo", "Νέα αύξηση στην τιμή του ψωμιού", "Nuevo aumento del precio del pan"],
                     ["verbo adelante, sujeto atrás", "Παραιτήθηκε ο υπουργός Υγείας", "Renunció el ministro de Salud"],
@@ -47,8 +48,6 @@ WEEK = {
                     ["*Μείωση* στις τιμές των φαρμάκων", "Baja en los precios de los remedios"],
                     ["Πρωθυπουργός: *«Οι εκλογές θα γίνουν το φθινόπωρο»*", "Primer ministro: «Las elecciones van a ser en otoño»"],
                 ],
-                "warn": "Dos errores típicos. Uno: el adjetivo sin verbo concuerda con el sustantivo griego, no con el castellano: «Cerradas las escuelas» es *Κλειστά τα σχολεία*, neutro plural, porque *σχολείο* es neutro; no *Κλειστές*. Dos: leer el presente del titular como algo que ya pasa: *Κλείνει το λιμάνι* puede ser «el puerto va a cerrar»; lo que ya pasó, el diario lo pone en aoristo: *Έκλεισε το λιμάνι*.",
-                "tip": "*Το άρθρο* es el artículo del diario y también el de la gramática (*ο, η, το*). Quería decir «articulación», como la de los huesos: de ahí la «artritis» y la «artrosis». Y *το πρωτοσέλιδο* es la tapa: la *πρώτη σελίδα*.",
                 "q": [
                     q("«Renunció el ministro» como titular es…", "Παραιτήθηκε ο υπουργός", ["Παραιτήθηκε ο υπουργός", "Θα παραιτηθεί ο υπουργός", "Ο υπουργός παραιτείται αύριο"],
                       why="El titular pone el verbo adelante y en pasado; con *θα* todavía no renunció."),
@@ -60,7 +59,7 @@ WEEK = {
             },
             {
                 "h": "Η αύξηση των τιμών: el sustantivo en lugar del verbo",
-                "r": "El diario prefiere el sustantivo al verbo. En vez de *Οι τιμές αυξήθηκαν* («los precios aumentaron») escribe *η αύξηση των τιμών* («el aumento de los precios»). El castellano hace lo mismo, así que el molde ya lo conocés: el verbo se vuelve sustantivo, y lo que era su sujeto o su objeto pasa al **genitivo**, que es el «de» castellano: *η κυβέρνηση μείωσε τους φόρους* (el impuesto: *ο φόρος*) → *η μείωση των φόρων*. Los sufijos son los de la semana 36: **-ση** (y **-ξη, -ψη** según la consonante) para la acción, siempre femeninos; **-μός**, masculinos; y unos cuantos en **-ή**. Los de -ση hacen *της αύξησης*, *οι αυξήσεις*, *των αυξήσεων* (semana 34). Verbos de la tabla: *αυξάνω* (aumentar; *αυξάνομαι, αυξήθηκε*: aumentar solo), *μειώνω* (bajar, reducir; *μειώθηκε*), *εξελίσσομαι* (desarrollarse), *ανακοινώνω* (anunciar; *ανακοινώθηκε*), *υποχωρώ* (retroceder), *ξεριζώνω* (arrancar de raíz; la raíz: *η ρίζα*), *ανταλλάσσω* (intercambiar), *καταστρέφω* (destruir).",
+                "r": "El diario convierte el verbo en una cosa: *οι τιμές **αυξήθηκαν*** pasa a ***η αύξηση των τιμών***, el aumento de los precios. Lo mismo que hacemos nosotros.",
                 "table": {"head": ["Verbo", "Sustantivo", "En el diario"], "rows": [
                     ["αυξάνω", "η αύξηση", "η αύξηση των τιμών"],
                     ["μειώνω", "η μείωση", "η μείωση των φόρων"],
@@ -80,9 +79,8 @@ WEEK = {
                     ["Περιμένουμε *τις εξελίξεις*.", "Esperamos las novedades (cómo sigue la cosa)."],
                     ["*Ο ξεριζωμός των προσφύγων* άλλαξε την Ελλάδα.", "El desarraigo de los refugiados cambió Grecia."],
                 ],
-                "warn": "Dos trampas del castellano. El «de» no es *από*: «el aumento de los precios» es *η αύξηση των τιμών*, con genitivo, no *η αύξηση από τις τιμές*. Y el género: los sustantivos en -ση son femeninos aunque el castellano diga «el aumento», «el comunicado»: *μια μεγάλη αύξηση*, *η ανακοίνωση*.",
+                "warn": "Ese «de» no es *από*. Y los que terminan en *-ση* son femeninos: ***μια μεγάλη** αύξηση*.",
                 "more": ["Los aoristos de las palabras de la semana: *εγκαταλείπω → εγκατέλειψα* (con el aumento adentro), *καίω → έκαψα* (y *κάηκε*: se quemó), *εγκαθίσταμαι → εγκαταστάθηκα*, *μεταδίδω → μετέδωσα*, *δημοσιεύω → δημοσίευσα*, *σχολιάζω → σχολίασα*."],
-                "tip": "*Η καταστροφή* es nuestra «catástrofe»: *κατά* («hacia abajo») y *στροφή* («vuelta»), una vuelta que lo tira todo abajo. De *στροφή* sale también la «estrofa», el giro del coro en el teatro.",
                 "q": [
                     q("«El aumento de los precios» es…", "η αύξηση των τιμών", ["η αύξηση των τιμών", "η αύξηση από τις τιμές", "ο αύξηση των τιμών"],
                       why="Lo que sube va en genitivo, *των τιμών*. Y *αύξηση* es femenina: *η*."),
@@ -94,7 +92,7 @@ WEEK = {
             },
             {
                 "h": "Λέγεται ότι, αναμένεται να: el «se dice» de la prensa",
-                "r": "El castellano tiene el «se» impersonal: «se dice que», «se cree que», «se estima que», «se espera que». La prensa griega usa para eso la **pasiva** en tercera persona (semana 28): *λέγεται ότι* (se dice que), *πιστεύεται ότι* (se cree que), *εκτιμάται ότι* (se estima que), *αναμένεται να* (se espera que), *θεωρείται* (se considera). Con *ότι* va lo que se dice o se calcula; con *να* + subjuntivo, lo que se espera que pase: *Αναμένεται να ανακοινωθεί αύριο* (se espera que se anuncie mañana). Si hay un sustantivo sujeto, el verbo concuerda con él, como en «se esperan lluvias»: *Αναμένονται βροχές*, *Εκτιμώνται ζημιές* (el daño: *η ζημιά*). Para el pasado: *ανακοινώθηκε ότι* (se anunció que) y *όπως αναμενόταν* (como se esperaba).",
+                "r": "***Λέγεται ότι***, se dice que; ***εκτιμάται ότι***, se estima que; ***αναμένεται να***, se espera que. Con un dato va *ότι*, y con algo que todavía no pasó, *να*.",
                 "table": {"head": ["Griego", "Castellano", "Ejemplo"], "rows": [
                     ["λέγεται ότι", "se dice que", "Λέγεται ότι ο υπουργός θα παραιτηθεί."],
                     ["πιστεύεται ότι", "se cree que", "Πιστεύεται ότι η φωτιά ξεκίνησε από ένα σπίτι."],
@@ -111,8 +109,7 @@ WEEK = {
                     ["*Εκτιμάται ότι* χάθηκαν χιλιάδες σπίτια.", "Se estima que se perdieron miles de casas."],
                     ["*Όπως αναμενόταν*, το υπουργείο διέψευσε τη φήμη.", "Como se esperaba, el ministerio desmintió el rumor."],
                 ],
-                "warn": "«Se esperan lluvias» va en plural en castellano y en griego también: *Αναμένονται βροχές*, no *Αναμένεται βροχές*. Pero con *ότι* o con *να* el verbo queda en singular: *Αναμένεται να βρέξει*, *Λέγεται ότι…*. Y el «se» no se traduce con ninguna palabra: la pasiva ya es el «se».",
-                "tip": "*αναμένω* tiene adentro a *μένω*, «quedarse»: esperar es quedarse hasta que algo llegue, como en *περιμένω*. Y *εκτιμάω* es de la familia de *η τιμή* (el precio, el honor): estimar es ponerle precio a algo.",
+                "warn": "Con una cosa detrás, el verbo la sigue: ***αναμένονται** βροχές*, se esperan lluvias.",
                 "q": [
                     q("«Se esperan lluvias» es…", "Αναμένονται βροχές.", ["Αναμένονται βροχές.", "Αναμένεται βροχές.", "Αναμένει βροχές."],
                       why="*Βροχές* es plural y es el sujeto: *αναμένονται*. En castellano también: «se esperan»."),
@@ -124,7 +121,7 @@ WEEK = {
             },
             {
                 "h": "Φέρεται να: el «habría renunciado» del rumor",
-                "r": "Para el rumor, el periodismo en castellano usa el condicional: «el ministro **habría renunciado**», «el acusado **estaría** en el exterior». El griego no usa *θα* para eso: usa **φέρεται να**, «según se dice». *φέρεται* concuerda con el sujeto (*φέρεται*, *φέρονται*) y después va *να* con el verbo de lo que se dice: si se dice que **pasó**, aoristo de indicativo o perfecto (*Ο υπουργός φέρεται να παραιτήθηκε* o *φέρεται να έχει παραιτηθεί*); si se dice que **está pasando**, presente (*Ο κατηγορούμενος φέρεται να βρίσκεται στο εξωτερικό*; el exterior: *το εξωτερικό*). Es un *να* especial: casi siempre *να* lleva subjuntivo, pero después de *φέρεται* puede ir un pasado como *παραιτήθηκε* o *είπε*. *ο κατηγορούμενος* es el acusado: el participio de *κατηγορώ* (semanas 21 y 40).",
+                "r": "Nuestros diarios dicen «**habría** renunciado» cuando no está confirmado. El griego dice ***φέρεται να***: *ο υπουργός **φέρεται να** παραιτήθηκε*. Si son varios, ***φέρονται***.",
                 "table": {"head": ["Periodismo en castellano", "Griego"], "rows": [
                     ["El ministro habría renunciado.", "Ο υπουργός φέρεται να παραιτήθηκε. / Φέρεται να έχει παραιτηθεί."],
                     ["El acusado estaría en el exterior.", "Ο κατηγορούμενος φέρεται να βρίσκεται στο εξωτερικό."],
@@ -138,8 +135,7 @@ WEEK = {
                     ["Ο δήμαρχος *φέρεται να ήξερε* τα πάντα από την αρχή.", "El intendente lo habría sabido todo desde el principio."],
                     ["Η ηθοποιός *φέρεται να είπε* ότι θα σταματήσει το θέατρο.", "La actriz habría dicho que va a dejar el teatro."],
                 ],
-                "warn": "No traduzcas el «habría» del rumor con *θα*: *Ο υπουργός θα είχε παραιτηθεί* es «el ministro habría renunciado (si…)», una condición (semana 31), no un rumor. Y *φέρεται* concuerda con el sujeto: *Οι δύο άντρες φέρονται να…*, no *φέρεται*.",
-                "tip": "*φέρομαι* es la pasiva de *φέρω*, «llevar»: el rumor «lleva» a alguien hacia lo que se dice de él. De *φέρω* sale el «semáforo» (el que lleva una señal, *σήμα*), la «metáfora» (llevar una palabra a otro lugar) y el «ánfora» (la que se lleva de los dos lados).",
+                "warn": "*Θα είχε παραιτηθεί* no es un rumor: es «habría renunciado si…».",
                 "q": [
                     q("«El ministro habría renunciado» (un rumor) es…", "Ο υπουργός φέρεται να παραιτήθηκε.", ["Ο υπουργός φέρεται να παραιτήθηκε.", "Ο υπουργός θα είχε παραιτηθεί.", "Ο υπουργός παραιτήθηκε."],
                       why="*Φέρεται να* es el rumor de los diarios. *Θα είχε παραιτηθεί* es «si…, habría renunciado»."),
@@ -149,7 +145,7 @@ WEEK = {
             },
             {
                 "h": "Σύμφωνα με την ανακοίνωση: las fuentes y las citas",
-                "r": "Una noticia seria dice de dónde saca cada cosa. Las fórmulas: **σύμφωνα με** + acusativo, «según»: *σύμφωνα με την ανακοίνωση, σύμφωνα με τον υπουργό*; sin artículo, *σύμφωνα με πληροφορίες* es «según información», o sea, de alguien que no se nombra. **κατά** + acusativo (semana 40) dice lo mismo, más corto y más culto: *κατά την αστυνομία*. **όπως** + verbo dice quién lo dijo: *όπως δήλωσε ο υπουργός, όπως μετέδωσε το κανάλι*. Y **πηγές** + genitivo: *πηγές του υπουργείου* (fuentes del ministerio). La cita textual va entre comillas «…», las mismas que usamos, y el verbo que la presenta va **después**, con el sujeto atrás, como en castellano: *«Δεν θα παραιτηθώ», δήλωσε ο υπουργός.* Los verbos de cita: *δήλωσε* (declaró), *τόνισε* (subrayó), *πρόσθεσε* (agregó; de *προσθέτω*), *σημείωσε* (señaló), *υποστήριξε* (sostuvo), *ανέφερε* (informó).",
+                "r": "«Según» es ***σύμφωνα με***: ***σύμφωνα με** την ανακοίνωση*. ***Σύμφωνα με πληροφορίες*** es «según trascendió», sin decir quién. Más corto, ***κατά** την αστυνομία*.",
                 "table": {"head": ["Fórmula", "Qué dice de la fuente", "Ejemplo"], "rows": [
                     ["σύμφωνα με + acusativo", "la fuente tiene nombre", "Σύμφωνα με την ανακοίνωση του υπουργείου…"],
                     ["σύμφωνα με πληροφορίες", "la fuente no se nombra", "Σύμφωνα με πληροφορίες, η κυβέρνηση ετοιμάζει νέο νόμο."],
@@ -164,8 +160,7 @@ WEEK = {
                     ["«Δεν ήξερα τίποτα», *δήλωσε* ο δήμαρχος.", "«No sabía nada», declaró el intendente."],
                     ["«Η απόφαση δεν θα αλλάξει», *τόνισε* η υπουργός.", "«La decisión no va a cambiar», subrayó la ministra."],
                 ],
-                "warn": "A «según» no le saques el *με*: es *σύμφωνα με την ανακοίνωση*, no *σύμφωνα την ανακοίνωση*. Y después va acusativo: *σύμφωνα με τον υπουργό*, no *σύμφωνα με του υπουργού*. Con *κατά* pasa lo mismo: «según» es *κατά* + acusativo (*κατά τον υπουργό*); con genitivo, *κατά* es «contra» (semana 40).",
-                "tip": "*σύμφωνα* es de la familia de *η συμφωνία* (el acuerdo) y de la «sinfonía»: *συν* («con») y *φωνή* («voz»), voces que suenan juntas. Decir *σύμφωνα με την πηγή* es sonar de acuerdo con la fuente.",
+                "warn": "*Σύμφωνα* necesita siempre su *με*. Y *κατά **τον*** es «según», pero *κατά **του***, «contra».",
                 "q": [
                     q("«Según la policía» es…", "σύμφωνα με την αστυνομία", ["σύμφωνα με την αστυνομία", "σύμφωνα την αστυνομία", "σύμφωνα με της αστυνομίας"],
                       why="*Σύμφωνα* lleva *με* + acusativo: *με την αστυνομία*, no el genitivo."),
@@ -177,7 +172,7 @@ WEEK = {
             },
             {
                 "h": "Γεγονός, δήλωση ή φήμη: dato, declaración o rumor",
-                "r": "Leer bien el diario es saber qué clase de cosa te cuentan. **El dato** (*το γεγονός*): lo que informa una fuente oficial o lo que el diario da por cierto, con el verbo en indicativo y nada alrededor: *Το υπουργείο ανακοίνωσε ότι…*, *Η αστυνομία επιβεβαίωσε ότι…*. **La declaración** (*η δήλωση*): lo que alguien dijo: *Ο υπουργός δήλωσε ότι…*, *«…», τόνισε*. Es seguro que lo dijo, no que sea verdad. **El rumor** (*η φήμη*): *λέγεται ότι, φέρεται να, κυκλοφορούν φήμες* (corren rumores; *κυκλοφορώ*: circular), *σύμφωνα με ανεπιβεβαίωτες πληροφορίες* (según información sin confirmar; *ανεπιβεβαίωτος* es *επιβεβαιώνω* con la *α-* que niega, semana 36). Dos verbos mueven un rumor: **επιβεβαιώνω** (confirmar) lo vuelve dato; **διαψεύδω** (desmentir) lo tira abajo: *Το υπουργείο διέψευσε τις φήμες.* El sustantivo: *η διάψευση* (el desmentido).",
+                "r": "Al leer una noticia, fijate qué te están contando. Un hecho: *επιβεβαίωσε ότι*, confirmó que. Lo que alguien dice: *δήλωσε ότι*, declaró que. Un rumor: *φέρεται να*, *λέγεται ότι*.",
                 "table": {"head": ["Qué es", "Marcas", "Ejemplo"], "rows": [
                     ["dato", "ανακοίνωσε, επιβεβαίωσε, indicativo solo", "Η αστυνομία επιβεβαίωσε ότι δεν υπάρχουν τραυματίες."],
                     ["declaración", "δήλωσε, τόνισε, «…»", "«Δεν ήξερα τίποτα», δήλωσε ο δήμαρχος."],
@@ -191,8 +186,7 @@ WEEK = {
                     ["Το υπουργείο *διέψευσε* τις φήμες για νέους φόρους.", "El ministerio desmintió los rumores de nuevos impuestos."],
                     ["*Σύμφωνα με ανεπιβεβαίωτες πληροφορίες*, η εκπομπή δεν θα συνεχιστεί.", "Según información sin confirmar, el programa no va a seguir."],
                 ],
-                "warn": "*διαψεύδω* no es «mentir»: es «desmentir», decir que algo **no** es cierto. «Mentir» es *λέω ψέματα*. Y fijate en el aoristo: *διέψευσα, διέψευσε*, con el aumento adentro (*δια-* → *διέ-*), como *επέτρεψε* (semana 28) y *απέρριψε* (semana 41); *επιβεβαίωσα* no lleva aumento adentro.",
-                "tip": "*Η φήμη* y la «fama» del latín son primas: las dos vienen de una raíz que quería decir «hablar», la misma de «afasia» (no poder hablar) y «profeta» (el que habla antes). Por eso *φήμη* es el rumor y también la fama: lo que dice la gente.",
+                "warn": "*Διαψεύδω* no es mentir, es desmentir. «Mentir» es *λέω ψέματα*.",
                 "q": [
                     q("*Το υπουργείο διέψευσε τη φήμη* quiere decir que el ministerio…", "dijo que el rumor no es cierto", ["dijo que el rumor no es cierto", "confirmó el rumor", "inventó el rumor"],
                       why="*Διαψεύδω* tiene adentro *ψεύδος*, mentira: decir que es falso. Confirmar es *επιβεβαιώνω*."),
@@ -202,7 +196,7 @@ WEEK = {
             },
             {
              "h": "Οι λόγοι, τα λόγια: dos plurales, dos sentidos",
-             "r": "Algunos masculinos en *-ος* tienen dos plurales, y cada uno dice otra cosa. De *ο λόγος*: **οι λόγοι** son las razones, o los discursos; **τα λόγια**, las palabras, lo que uno dice. De *ο χρόνος*: **τα χρόνια** son los años; **οι χρόνοι**, los tiempos del verbo.",
+             "r": "Dos palabras tienen dos plurales. ***Οι λόγοι*** son las razones, y ***τα λόγια***, las palabras que uno dice. ***Τα χρόνια*** son los años, y ***οι χρόνοι***, los tiempos del verbo.",
              "table": {
               "head": [
                "Singular",
@@ -245,7 +239,7 @@ WEEK = {
                "En pocas palabras, no cambió nada."
               ]
              ],
-             "warn": "Lo que acompaña sigue el género del plural: *πολλ**οί** λόγοι*, pero *πολλ**ά** λόγια*; *για προσωπικ**ούς** λόγους*, por motivos personales.",
+             "warn": "Lo que va al lado cambia también: *πολλ**οί** λόγοι*, *πολλ**ά** λόγια*.",
              "q": [
               {
                "prompt": "«Por motivos personales» es…",
