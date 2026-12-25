@@ -162,7 +162,7 @@
       }
     },
     27: {
-      "Regulares: igual al infinitivo": {
+      "Voltar, voltarmos, voltarem": {
         ex: [["Quando você *voltar*, me avisa.", "Cuando vuelvas, avisame."],
              ["Se eu *falar* com ela, te conto.", "Si hablo con ella, te cuento."],
              ["Se nós *sairmos* cedo, pegamos o metrô vazio.", "Si salimos temprano, agarramos el metro vacío."],
@@ -173,7 +173,7 @@
         pq: ["El presente es *você volta*, *eu falo*. Acá dice *voltar* y *falar*, enteros.", "El subjuntivo presente es *volte*, *fale*. Es lo que pondría el castellano («cuando vuelvas»), pero el portugués tiene una forma propia para el futuro."],
         no: "Es el futuro do subjuntivo: en los regulares, *eu* y *ele* son iguales al infinitivo; *nós* suma *-mos* y *eles*, *-em*."
       },
-      "Irregulares: la 3.ª plural del perfeito": {
+      "Tiver, fizer, puder, quiser": {
         ex: [["fizeram → Se você *fizer* a feijoada…", "hicieron → Si hacés la feijoada…"],
              ["tiveram → Quando eu *tiver* tempo…", "tuvieron → Cuando tenga tiempo…"],
              ["puderam → Se você *puder*, me liga.", "pudieron → Si podés, llamame."],
@@ -186,7 +186,7 @@
       }
     },
     29: {
-      "Con un sujeto propio": {
+      "É bom vocês chegarem cedo": {
         ex: [["*É bom* vocês *chegarem* cedo.", "Es bueno que ustedes lleguen temprano."],
              ["*É importante* eles *saberem* os direitos.", "Es importante que ellos sepan sus derechos."],
              ["*Está na hora de* nós *irmos*.", "Es hora de que nos vayamos."],

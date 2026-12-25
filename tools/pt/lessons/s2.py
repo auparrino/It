@@ -1739,94 +1739,114 @@ LESSONS = {
 ]},
 
 26: {
-"intro": "CHEFÃO de la segunda estación: el relato en pasado, los "
-         "pronombres, el futuro y la cortesía, el composto y el subjuntivo. "
-         "Un repaso compacto antes del combate.",
+"intro": ("Cierre de la segunda estación, sin teoría nueva. Repasás lo que más pesa en el examen: "
+   "*era* o *foi*, *me*, *te* y *comigo*, *tenho feito*, y las formas como *seja* y *venha*."
+   " Si algo no te suena, volvé a su semana."),
 "parts": [
  {"h": "Pasado, pronombres, futuro", "blocks": [0, 1, 2]},
  {"h": "Composto, subjuntivo y lo demás", "blocks": [3, 4, 5, 6]},
 ],
 "blocks": [
- {"h": "Imperfeito o perfeito",
-  "r": "Decorado (costumbre, descripción, edad, hora, clima) en imperfeito; "
-       "los hechos que hacen avanzar el relato, en perfeito.",
-  "ex": [["*Era* domingo e *fazia* sol; de repente, *começou* a chover.", "Era domingo y hacía sol; de golpe empezó a llover."],
-         ["Quando eu *tinha* dez anos, *morava* em Olinda.", "Cuando tenía diez años, vivía en Olinda."],
-         ["*Estava* dormindo quando você *ligou*.", "Estaba durmiendo cuando llamaste."]],
+ {"h": "Era domingo, começou a chover",
   "q": [{"prompt": "«Cuando era chico, iba a la playa todos los días.»",
-         "stem": "Quando eu era criança, ___ à praia todo dia.",
-         "answer": "ia", "options": ["ia", "fui", "vou"], "why": "La costumbre va en imperfeito, *ia à praia*; *fui* sería una sola vez."}]},
+    "stem": "Quando eu era criança, ___ à praia todo dia.",
+    "answer": "ia",
+    "options": ["ia", "fui", "vou"],
+    "why": "La costumbre va en imperfeito, *ia à praia*; *fui* sería una sola vez."}],
+  "r": ("El fondo de la historia va con *era*, *tinha*, *morava*. Lo que pasa y la hace avanzar, "
+   "con *foi*, *começou*, *ligou*. Es la misma elección que entre «era» y «fue»."),
+  "ex": [["*Era* domingo e *fazia* sol; de repente, *começou* a chover.", "Era domingo y hacía sol; de golpe empezó a llover."],
+   ["Quando eu *tinha* dez anos, *morava* em Olinda.", "Cuando tenía diez años, vivía en Olinda."],
+   ["*Estava* dormindo quando você *ligou*.", "Estaba durmiendo cuando llamaste."]]},
 
- {"h": "Pronombres y posesivos",
-  "r": "Pronombre delante al hablar (*me dá*); *o / a* y *-lo / -la* al "
-       "escribir; *dele / dela* para «de él / de ella»; *comigo*, *para mim*.",
+ {"h": "Vi ele, vou comprá-la, o carro dele",
+  "q": [{"prompt": "«Vení con nosotros.»",
+    "stem": "Vem ___!",
+    "answer": "conosco",
+    "options": ["conosco", "com nós", "consigo"],
+    "why": "*Com + nós* tiene forma propia, *conosco*, como *comigo*."}],
+  "r": ("Al hablar, *me dá*, *vi ele*. Al escribir, *eu o vi*, *comprá-la*. «De él» es *dele*, "
+   "detrás de la cosa, y «conmigo», *comigo*."),
   "ex": [["O carro *dele* é azul.", "El auto de él es azul."],
-         ["Eu *o* vi ontem. / Eu vi *ele* ontem. (habla)", "Lo vi ayer."],
-         ["Vou *comprá-la* amanhã.", "La voy a comprar mañana. (escrito)"],
-         ["Isso é *para mim*?", "¿Esto es para mí?"]],
-  "warn": "*seu* en Brasil es «tuyo» (de *você*). Para «su» de un tercero, "
-          "*dele / dela*: *a casa dela*.",
-  "q": [{"prompt": "«Vení con nosotros.»", "stem": "Vem ___!",
-         "answer": "conosco", "options": ["conosco", "com nós", "consigo"], "why": "*Com + nós* tiene forma propia, *conosco*, como *comigo*."}]},
+   ["Eu *o* vi ontem. / Eu vi *ele* ontem. (habla)", "Lo vi ayer."],
+   ["Vou *comprá-la* amanhã.", "La voy a comprar mañana. (escrito)"],
+   ["Isso é *para mim*?", "¿Esto es para mí?"]],
+  "warn": "*Seu* es «tu». Para «su» de ella, *a casa **dela***."},
 
- {"h": "Futuro, condicional y cortesía",
-  "r": "*farei, direi, trarei* / *faria, diria, traria*; lo demás, regular. "
-       "Para pedir: *gostaria*, *poderia*, o el hablado *queria*.",
+ {"h": "Farei, faria, gostaria, queria",
+  "q": [{"prompt": "«Diría que sí.»",
+    "stem": "Eu ___ que sim.",
+    "answer": "diria",
+    "options": ["diria", "direi", "disse"],
+    "why": "*Dizer* pierde *-ze-* en el condicional: *diria*; *direi* es «diré»."}],
+  "r": ("Tres verbos se acortan, *farei*, *direi*, *trarei*, y también en *faria*, *diria*, "
+   "*traria*. Para pedir, *gostaria* o *poderia* si es formal, y *queria* en una charla."),
   "ex": [["Eu *farei* tudo amanhã.", "Haré todo mañana."],
-         ["*Teremos* sol no fim de semana.", "Tendremos sol el fin de semana."],
-         ["*Poderia* me trazer a conta?", "¿Me podría traer la cuenta?"],
-         ["Eu *queria* uma água de coco.", "Quería un agua de coco."]],
-  "q": [{"prompt": "«Diría que sí.»", "stem": "Eu ___ que sim.",
-         "answer": "diria", "options": ["diria", "direi", "disse"], "why": "*Dizer* pierde *-ze-* en el condicional: *diria*; *direi* es «diré»."}]},
+   ["*Teremos* sol no fim de semana.", "Tendremos sol el fin de semana."],
+   ["*Poderia* me trazer a conta?", "¿Me podría traer la cuenta?"],
+   ["Eu *queria* uma água de coco.", "Quería un agua de coco."]]},
 
- {"h": "Composto frente al pretérito",
-  "r": "*tenho feito* = vengo haciendo (repetido hasta hoy); «he hecho» es "
-       "*fiz*. El pasado del pasado: *tinha feito*.",
+ {"h": "Fui, tenho ido, tinha ido",
+  "q": [{"prompt": "«¿Ya has estado en Bahía?»",
+    "stem": "Você já ___ na Bahia?",
+    "answer": "esteve",
+    "options": ["esteve", "tem estado", "há estado"],
+    "why": "«¿Alguna vez estuviste?» va en una palabra, *já esteve*; *tem estado* es «viene estando»."}],
+  "r": ("Lo que pasó, una palabra, *hoje **fui***. Lo que se viene repitiendo, *tenho ido*. Lo "
+   "que ya había pasado, *tinha ido*."),
   "ex": [["*Tenho ido* muito à academia.", "Vengo yendo mucho al gimnasio."],
-         ["Hoje *fui* à academia.", "Hoy he ido al gimnasio."],
-         ["Quando cheguei, eles já *tinham saído*.", "Cuando llegué, ya se habían ido."]],
-  "q": [{"prompt": "«¿Ya has estado en Bahía?»", "stem": "Você já ___ na Bahia?",
-         "answer": "esteve", "options": ["esteve", "tem estado", "há estado"], "why": "«¿Alguna vez estuviste?» va en una palabra, *já esteve*; *tem estado* es «viene estando»."}]},
+   ["Hoje *fui* à academia.", "Hoy he ido al gimnasio."],
+   ["Quando cheguei, eles já *tinham saído*.", "Cuando llegué, ya se habían ido."]]},
 
- {"h": "Subjuntivo y conectores",
-  "r": "*espero que*, *tomara que*, *talvez*, *embora*, *para que*, *caso* + "
-       "subjuntivo; *acho que*, *porque*, *já que* + indicativo.",
+ {"h": "Tomara que faça sol, acho que vem",
+  "q": [{"prompt": "«Espero que te guste.»",
+    "stem": "Espero que você ___.",
+    "answer": "goste",
+    "options": ["goste", "gosta", "gostar"],
+    "why": "*Espero que* pide subjuntivo, y el que siente es *você*: *que você goste*."}],
+  "r": ("El verbo cambia después de *espero que*, *tomara que*, *talvez*, *embora*, *para que* y "
+   "*caso*. Queda como siempre después de *acho que*, *porque* y *já que*."),
   "ex": [["Tomara que *faça* sol amanhã.", "Ojalá haga sol mañana."],
-         ["*Embora* *esteja* cansada, ela vai sair.", "Aunque está cansada, va a salir."],
-         ["Acho que ele *vem*.", "Creo que viene."],
-         ["Não *faça* barulho!", "¡No haga ruido!"]],
-  "q": [{"prompt": "«Espero que te guste.»", "stem": "Espero que você ___.",
-         "answer": "goste", "options": ["goste", "gosta", "gostar"], "why": "*Espero que* pide subjuntivo, y el que siente es *você*: *que você goste*."}]},
+   ["*Embora* *esteja* cansada, ela vai sair.", "Aunque está cansada, va a salir."],
+   ["Acho que ele *vem*.", "Creo que viene."],
+   ["Não *faça* barulho!", "¡No haga ruido!"]]},
 
- {"h": "Gostar, comparativos y relativos",
-  "r": "*gosto do*, *penso nela*, *preciso de*; *maior, melhor, pior*; "
-       "*tudo / todo*; *de que*, *com quem*, *cujo* sin artículo.",
+ {"h": "Gosto do samba, maior, tudo, de que",
+  "r": ("Cuatro cosas para revisar: *gosto **de***, siempre con su *de*; *maior*, y no «más "
+   "grande»; *tudo*, si va solo; y *o bar **de que** te falei*, con la palabra del verbo "
+   "adelante."),
   "ex": [["Gosto *do* samba e *da* bossa nova.", "Me gustan el samba y la bossa nova."],
-         ["O Rio é *maior* do que Niterói.", "Río es más grande que Niterói."],
-         ["O bar *de que* te falei fica na Lapa.", "El bar del que te hablé queda en Lapa."],
-         ["Comi *tudo*.", "Me comí todo."]],
-  "warn": "Los errores que más se repiten: «me gosta», «mais grande», "
-          "«todo» por *tudo* y «lo que» por *o que*."},
+   ["O Rio é *maior* do que Niterói.", "Río es más grande que Niterói."],
+   ["O bar *de que* te falei fica na Lapa.", "El bar del que te hablé queda en Lapa."],
+   ["Comi *tudo*.", "Me comí todo."]],
+  "warn": ("Los errores que más se repiten: «me gosta», «mais grande», «todo» por *tudo* y «lo que» "
+   "por *o que*.")},
 
- {"h": "Formar palabras: -vel, -ista, -eiro, -mente",
-  "q": [{"prompt": "«Confiable»", "answer": "confiável", "options": ["confiável", "confiante", "confiança"], "why": "«-ble» es *-vel*, *confiável*; *confiante* es el que confía, y *confiança*, la confianza."},
-        {"prompt": "«El panadero»", "answer": "o padeiro", "options": ["o padeiro", "a padaria", "o pandeiro"], "why": "El oficio va con *-eiro*, *padeiro*; *padaria* es el negocio, y *pandeiro*, el instrumento."},
-        {"prompt": "«Fácilmente»", "answer": "facilmente", "options": ["facilmente", "facilidade", "fácil"], "why": "El adverbio suma *-mente* y pierde la tilde, *facilmente*; *facilidade* es el sustantivo."}],
-  "r": "Cuatro sufijos para escribir: *-vel* (que se puede: *lavável*), "
-       "*-ista* (oficio, postura: *taxista*), *-eiro / -eira* (oficio: "
-       "*padeiro*) y *-mente* (adverbio: *facilmente*).",
+ {"h": "Lavável, taxista, padeiro, facilmente",
+  "q": [{"prompt": "«Confiable»",
+    "answer": "confiável",
+    "options": ["confiável", "confiante", "confiança"],
+    "why": "«-ble» es *-vel*, *confiável*; *confiante* es el que confía, y *confiança*, la confianza."},
+   {"prompt": "«El panadero»",
+    "answer": "o padeiro",
+    "options": ["o padeiro", "a padaria", "o pandeiro"],
+    "why": "El oficio va con *-eiro*, *padeiro*; *padaria* es el negocio, y *pandeiro*, el instrumento."},
+   {"prompt": "«Fácilmente»",
+    "answer": "facilmente",
+    "options": ["facilmente", "facilidade", "fácil"],
+    "why": "El adverbio suma *-mente* y pierde la tilde, *facilmente*; *facilidade* es el sustantivo."}],
+  "r": ("Cuatro finales para reconocer y armar palabras. *-vel* es «-ble», *lavável*. *-ista* y "
+   "*-eiro* son oficios, *taxista*, *padeiro*. *-mente* es igual, pero sin la tilde: "
+   "*fácil*, *facilmente*."),
   "table": {"head": ["Español", "Portugués", "Ojo"],
-            "rows": [["-ble: posible, confiable", "-vel: possível, confiável", "tilde antes de -vel; plural -veis"],
-                     ["-ista: taxista, dentista", "-ista: taxista, dentista", "igual en femenino: a taxista"],
-                     ["-ero / -era: panadero, cocinera", "-eiro / -eira: padeiro, cozinheira", "con i: -eiro"],
-                     ["-mente: rápidamente", "-mente: rapidamente", "sin la tilde de la base"]]},
+   "rows": [["-ble: posible, confiable", "-vel: possível, confiável", "tilde antes de -vel; plural -veis"],
+    ["-ista: taxista, dentista", "-ista: taxista, dentista", "igual en femenino: a taxista"],
+    ["-ero / -era: panadero, cocinera", "-eiro / -eira: padeiro, cozinheira", "con i: -eiro"],
+    ["-mente: rápidamente", "-mente: rapidamente", "sin la tilde de la base"]]},
   "ex": [["Esse tecido é *lavável*.", "Esta tela es lavable."],
-         ["O *taxista* conhecia um atalho.", "El taxista conocía un atajo."],
-         ["A *cozinheira* fez uma moqueca.", "La cocinera hizo una moqueca."],
-         ["Ele resolveu tudo *facilmente*.", "Resolvió todo fácilmente."]],
-  "warn": "«-ble» → *-vel*, nunca «-ble»: *possível*, *incrível*. Y «-ero» "
-          "→ *-eiro*: *padeiro*, *pedreiro*, *carteiro*. En *-mente* la "
-          "tilde se va: *rapidamente*."},
+   ["O *taxista* conhecia um atalho.", "El taxista conocía un atajo."],
+   ["A *cozinheira* fez uma moqueca.", "La cocinera hizo una moqueca."],
+   ["Ele resolveu tudo *facilmente*.", "Resolvió todo fácilmente."]]},
 ]},
 
 }
