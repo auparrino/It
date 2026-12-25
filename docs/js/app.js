@@ -4033,7 +4033,7 @@
     }
     if (it.type === "scopri" || it.type === "guess" || (it.type === "choice" && it.options)) {
       body = '<div class="options' + (it.type === "scopri" ? " rules" : "") + '">' + it.options.map(function (o, k) {
-        return '<button class="opt" data-opt="' + k + '">' + (it.vin && window.Vinetas ? Vinetas.verbo(it.vin[o], "enop") : "") + esc(o) + "</button>";      // vin: its picture (enredos.js)
+        return '<button class="opt" data-opt="' + k + '">' + (it.vin && window.Vinetas && String(it.vin[o] || "").charAt(0) !== "=" ? Vinetas.verbo(it.vin[o], "enop") : "") + esc(o) + "</button>";      // vin: its picture (enredos.js)
       }).join("") + "</div>";
       // a duel: its pictures and its key at hand, folded (claves.js)
       if (it.src === "duello" && !it.cue && window.Claves) body += Claves.tarjeta(Claves.porDuelo(it.duel), true);

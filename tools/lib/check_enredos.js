@@ -78,7 +78,7 @@ pack.ALL.forEach(function (l) {
     ok(!ids[e.id] && /^[a-z]+$/.test(e.id), id + "id repetido o mal puesto"); ids[e.id] = 1;
     (e.claves || []).forEach(function (k) { ok(!k[2] || x.Vinetas.letra(k[2]), id + "la letra dibujada «" + k[2] + "» no existe"); });
     if (e.c) { contraste(l, x, e, id); return; }
-    e.es.forEach(function (v) { ok(x.Vinetas.verbo(v), id + "«" + v + "» no tiene su dibujo"); });
+    e.es.forEach(function (v) { ok(x.Enredos.DICHO[v], id + "«" + v + "» no tiene su frase (DICHO, enredos.js)"); });
     ok(e.v.length === e.es.length && e.v.length >= 2 && e.v.length <= 4 && e.por, id + "los verbos, su castellano y por qué se enredan");
     e.items.forEach(function (i, k) {
       var c = E.cual(e, i), q = id + "«" + i[1].replace("___", i[2]) + "»";

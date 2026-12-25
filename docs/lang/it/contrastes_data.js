@@ -127,10 +127,10 @@
       por: "«Creo que **está** en casa», pero *credo che **sia** a casa*. El italiano separa lo que **es** de lo que alguien **piensa, quiere o imagina**. Preguntate cuál de los cuatro dibujos es.",
       pide: "¿Qué hace el que habla?",
       g: [
-        { n: "indicativo", op: "Dice que es así", es: "es así, lo digo yo", corto: "es así", aca: "se dice que es así", vin: "hecho", week: 5 },
-        { n: "condizionale", op: "Dice qué pasaría", es: "qué pasaría, o lo pido con cuidado", corto: "lo que pasaría", aca: "se dice qué pasaría, o se pide con cuidado", vin: "sueno", week: 20 },
-        { n: "congiuntivo", op: "Es lo que alguien piensa o quiere", es: "es lo que alguien piensa, quiere o duda", corto: "lo piensa o lo quiere", aca: "es lo que alguien piensa, quiere o duda", vin: "duda", week: 24, disp: true },
-        { n: "congiuntivo imperfetto", op: "Pone una condición que no se da", es: "la condición que no se da: «si fuera»", corto: "si fuera", aca: "va la condición que no se da", vin: "condicion", week: 30, disp: true }
+        { n: "indicativo", op: "Dice que es así", es: "es así, lo digo yo", corto: "es así", aca: "se dice que es así", vin: "=**está** en casa", week: 5 },
+        { n: "condizionale", op: "Dice qué pasaría", es: "qué pasaría, o lo pido con cuidado", corto: "lo que pasaría", aca: "se dice qué pasaría, o se pide con cuidado", vin: "=**vendría**, pero no puedo", week: 20 },
+        { n: "congiuntivo", op: "Es lo que alguien piensa o quiere", es: "es lo que alguien piensa, quiere o duda", corto: "lo piensa o lo quiere", aca: "es lo que alguien piensa, quiere o duda", vin: "=quiero que **venga**", week: 24, disp: true },
+        { n: "congiuntivo imperfetto", op: "Pone una condición que no se da", es: "la condición que no se da: «si fuera»", corto: "si fuera", aca: "va la condición que no se da", vin: "=si **fuera** rico…", week: 30, disp: true }
       ],
       // lo pide la palabra, aunque se hable de un hecho
       disp: [

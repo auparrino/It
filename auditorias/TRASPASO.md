@@ -28,9 +28,10 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - **Las preguntas de tabla** son una pregunta («¿Qué quiere decir?», «¿Cómo suena?») o la ficha de la fila con un hueco (`q.par`), y al fallar
   la fila sale con el nombre de cada columna; `test_tablas.js` lo controla.
 - **Las reglas largas** (sobre todo del griego) van en dos pantallas, cortadas donde termina una idea (`Lezione.pantallas`; `test_partes.js`).
-- **Los dibujos, revisados todos** («revisá todas a ver si se entiende»; «no entiendo algunos, tipo sigue una cosa»): los esquemas pasaron a ser un
-  ejemplo en castellano con la palabra que decide marcada (`"=aunque **llueve**"`, 183 claves) y 40 dibujos se rehicieron con cosas que se reconocen.
-  `check_claves.js` no deja volver a los esquemas. Para mirarlos juntos: una lámina con `Vinetas.verbo` de cada uno.
+- **Los dibujos, revisados todos** («revisá todas a ver si se entiende»; «no entiendo algunos, tipo sigue una cosa»; «usá un agente especializado en
+  símbolos para evaluar»): dos evaluadores los miraron a ciegas. En la primera pasaron 41 de 100; lo abstracto pasó a un ejemplo en castellano con la palabra
+  que decide marcada (`"=aunque **llueve**"`), se rehicieron los que son un lugar y se borraron unos 130. En la segunda pasaron 35 de 42, y los otros 7 se
+  rehicieron o salieron. `check_claves.js` tiene la lista cerrada de los que se pueden usar y no deja mezclar dibujo y ejemplo.
 - **Portugués sin preguntas regionales** («es al pedo, que sean de aprender portugués»): `tools/pt/regional.py` saca 46 ejercicios de la semana 46 y
   deja «Sotaque da semana» y esa lección solo para leer. El alemán de Austria y Suiza (semana 51) sigue con sus preguntas: no lo dijo de ése.
 - Falta: que él la apruebe. Y sigue la prioridad 2 (cómo se ven y explican las lecciones).

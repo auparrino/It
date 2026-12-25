@@ -339,7 +339,7 @@
         { s: "___ Regen spielen die Kinder im Wohnzimmer.", a: "Bei", o: ["Bei", "Zu", "Für"], u: 4, why: "En ese caso, cuando llueve: *bei Regen*, sin artículo." }
       ] },
 
-    { p: "seit", vin: "hasta-hoy", week: 20, es: "desde, desde hace, hace… que",
+    { p: "seit", week: 20, es: "desde, desde hace, hace… que",
       idea: "Empezó antes y todavía sigue.",
       caso: "Siempre dativo: *seit einem Jahr, seit drei Monaten* (con *-n* en el plural).",
       junta: [],
@@ -364,7 +364,7 @@
       ] },
 
     /* ------------------------------------------ siempre con acusativo */
-    { p: "für", vin: "dar", week: 8, es: "para, por",
+    { p: "für", week: 8, es: "para, por",
       idea: "A favor de alguien o a cambio de algo.",
       caso: "Siempre acusativo: *für meinen Bruder, für mich*.",
       junta: [],
@@ -639,7 +639,7 @@
       ] },
 
     /* -------------------------------------- más con acusativo */
-    { p: "gegen", vin: "pero", week: 20, es: "contra, en contra de; a eso de (hora)",
+    { p: "gegen", week: 20, es: "contra, en contra de; a eso de (hora)",
       idea: "De frente contra algo: una pared, un plan, un dolor… o una hora a la que te vas acercando.",
       caso: "Siempre acusativo.",
       junta: [],
@@ -671,7 +671,7 @@
         { s: "Viele Leute protestieren ___ die hohen Mieten.", a: "gegen", o: ["gegen", "ohne", "an"], u: 0, why: "*protestieren gegen* + acusativo: están en contra." }
       ] },
 
-    { p: "ohne", vin: "sin", week: 20, es: "sin",
+    { p: "ohne", week: 20, es: "sin",
       idea: "Lo que falta: una cosa, una persona o una acción.",
       caso: "Siempre acusativo: *ohne meinen Bruder, ohne dich*.",
       junta: [],
@@ -724,7 +724,7 @@
       ] },
 
     /* ------------------------------------------ más con dativo */
-    { p: "ab", vin: "p-desde-ahora", week: 20, es: "a partir de, desde",
+    { p: "ab", week: 20, es: "a partir de, desde",
       idea: "Un punto de arranque: de ahí en adelante.",
       caso: "Dativo: *ab dem 1. Mai*. Casi siempre va sin artículo, y entonces el caso no se ve. Con tiempo también se usa el acusativo: *ab nächste Woche*.",
       junta: [],
@@ -775,7 +775,7 @@
       ] },
 
     /* ------------------------------------------------ con genitivo */
-    { p: "wegen", vin: "porque", week: 26, es: "por, a causa de, por lo de",
+    { p: "wegen", week: 26, es: "por, a causa de, por lo de",
       idea: "La causa: algo pasó, y por eso pasa otra cosa.",
       caso: "Genitivo, sobre todo por escrito: *wegen des Regens*. Hablando también se oye el dativo: *wegen dem Regen*.",
       junta: [],
@@ -802,7 +802,7 @@
         { s: "Entschuldigt bitte! Ich habe zu lange geschlafen. ___ sind wir jetzt zu spät.", a: "Meinetwegen", o: ["Meinetwegen", "Deinetwegen", "Seinetwegen"], u: 2, why: "La culpa es de quien habla (*ich*): *meinetwegen*." }
       ] },
 
-    { p: "trotz", vin: "aunque", week: 26, es: "a pesar de",
+    { p: "trotz", week: 26, es: "a pesar de",
       idea: "Había un obstáculo y no alcanzó: pasó igual.",
       caso: "Genitivo, sobre todo por escrito: *trotz des Regens*. Hablando también se oye el dativo: *trotz dem Regen*.",
       junta: [],
@@ -826,7 +826,7 @@
         { s: "Das Kind hat ___ Verbot Fußball in der Wohnung gespielt.", a: "trotz", o: ["trotz", "wegen", "statt"], u: 2, why: "Estaba prohibido y lo hizo igual: *trotz Verbot*." }
       ] },
 
-    { p: "während", vin: "a-la-vez", week: 26, es: "durante; mientras",
+    { p: "während", week: 26, es: "durante; mientras",
       idea: "Al mismo tiempo: una cosa pasa adentro del tiempo de otra.",
       caso: "Genitivo, sobre todo por escrito: *während des Fluges*. Hablando también se oye el dativo: *während dem Flug*. Con una oración no hay caso: el verbo va al final.",
       junta: [],
@@ -852,7 +852,7 @@
         { s: "Eva verdient sehr gut, ___ ihr Bruder kaum Geld hat.", a: "während", o: ["während", "trotz", "wegen"], u: 3, why: "Contrasta a los dos hermanos, con el verbo al final: *während*, mientras que." }
       ] },
 
-    { p: "statt", vin: "p-en-vez", week: 34, es: "en lugar de, en vez de",
+    { p: "statt", week: 34, es: "en lugar de, en vez de",
       idea: "Una cosa ocupa el lugar de otra. *anstatt* es lo mismo, un poco más formal.",
       caso: "Genitivo, sobre todo por escrito: *statt des Autos*. Hablando también se oye el dativo: *statt dem Auto*. Sin artículo no se nota.",
       junta: [],

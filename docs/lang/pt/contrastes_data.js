@@ -96,10 +96,10 @@
       por: "El castellano dice «cuando **venga**» y «si **viene**»; el portugués, *quando **vier*** y *se **vier***. Preguntate: **¿es así, lo quiero o lo dudo, puede pasar, o me lo imagino?**",
       pide: "¿Qué hace el que habla?",
       g: [
-        { n: "indicativo", op: "Dice que es así", es: "es así, o es siempre así", corto: "es así", aca: "se dice que es así", vin: "hecho", week: 5 },
-        { n: "presente do subjuntivo", op: "Lo quiere o lo duda", es: "lo quiero, lo dudo o lo niego", corto: "lo quiero o lo dudo", aca: "se quiere algo, o se duda", vin: "duda", week: 23, disp: true },
-        { n: "futuro do subjuntivo", op: "Todavía no pasó, y puede pasar", es: "todavía no pasó, y puede pasar", corto: "puede pasar", aca: "se habla de algo que puede pasar", vin: "espera", week: 27 },
-        { n: "imperfeito do subjuntivo", op: "Se lo imagina", es: "no es así: me lo imagino", corto: "lo imagino", aca: "es algo imaginado", vin: "sueno", week: 28 }
+        { n: "indicativo", op: "Dice que es así", es: "es así, o es siempre así", corto: "es así", aca: "se dice que es así", vin: "=Ana **viene** hoy", week: 5 },
+        { n: "presente do subjuntivo", op: "Lo quiere o lo duda", es: "lo quiero, lo dudo o lo niego", corto: "lo quiero o lo dudo", aca: "se quiere algo, o se duda", vin: "=quiero que **venga**", week: 23, disp: true },
+        { n: "futuro do subjuntivo", op: "Todavía no pasó, y puede pasar", es: "todavía no pasó, y puede pasar", corto: "puede pasar", aca: "se habla de algo que puede pasar", vin: "=cuando **llegue**, te aviso", week: 27 },
+        { n: "imperfeito do subjuntivo", op: "Se lo imagina", es: "no es así: me lo imagino", corto: "lo imagino", aca: "es algo imaginado", vin: "=si **viniera**…", week: 28 }
       ],
       // lo pide la palabra, aunque se hable de un hecho
       disp: [

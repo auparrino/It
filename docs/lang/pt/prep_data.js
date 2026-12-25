@@ -23,7 +23,7 @@
   root.PREP_DATA = {
     // «nos vemos»: también es otra palabra; en un texto no se abre sola
     dudosas: ["nos"], preps: [
-    { p: "de", vin: "p-de", week: 3, es: "de, desde (un lugar)",
+    { p: "de", week: 3, es: "de, desde (un lugar)",
       idea: "De dónde sale algo: su dueño, su origen, su materia, su comienzo.",
       caso: "",
       junta: [["o", "do"], ["a", "da"], ["os", "dos"], ["as", "das"], ["ele", "dele"], ["ela", "dela"], ["este", "deste", 10], ["esse", "desse", 10], ["aquele", "daquele", 10]],
@@ -202,7 +202,7 @@
         { s: "Ontem eu sonhei ___ você.", a: "com", o: ["com", "de", "em"], u: 4, why: "*sonhar com*, como «soñar con»." }
       ] },
 
-    { p: "sem", vin: "sin", week: 6, es: "sin",
+    { p: "sem", week: 6, es: "sin",
       idea: "Lo que falta: es lo contrario de *com*.",
       caso: "",
       junta: [],
@@ -298,7 +298,7 @@
         { s: "___ as praias do Rio, qual você prefere?", a: "Entre", o: ["Entre", "Com", "A"], u: 2, why: "Una dentro de un conjunto: *entre as praias*." }
       ] },
 
-    { p: "desde", vin: "hasta-hoy", week: 9, es: "desde (un momento)",
+    { p: "desde", week: 9, es: "desde (un momento)",
       idea: "El punto de arranque de algo que sigue.",
       caso: "",
       junta: [],
@@ -322,7 +322,7 @@
         { s: "Eu faço o jantar, ___ que você lave a louça.", a: "desde", o: ["desde", "entre", "sobre"], u: 2, why: "Con tal de que laves: *desde que você lave*." }
       ] },
 
-    { p: "depois de", vin: "despues", week: 9, es: "después de, tras",
+    { p: "depois de", week: 9, es: "después de, tras",
       idea: "Lo que viene más tarde que otra cosa. En lo escrito, también *após*.",
       caso: "",
       junta: [["o", "depois do"], ["a", "depois da"], ["os", "depois dos"], ["as", "depois das"]],
@@ -346,7 +346,7 @@
         { s: "O hospital reabriu ___ dois anos de obras.", a: "após", o: ["após", "após de", "depois"], u: 2, why: "*Após* + sustantivo, sin *de*." }
       ] },
 
-    { p: "antes de", vin: "ya-antes", week: 9, es: "antes de",
+    { p: "antes de", week: 9, es: "antes de",
       idea: "Lo que viene más temprano que otra cosa.",
       caso: "",
       junta: [["o", "antes do"], ["a", "antes da"], ["os", "antes dos"], ["as", "antes das"]],
@@ -370,7 +370,7 @@
         { s: "Fale com o seu pai ___ seja tarde.", a: "antes que", o: ["antes que", "antes", "antes de"], u: 2, why: "«Antes de que sea» = *antes que seja*." }
       ] },
 
-    { p: "apesar de", vin: "aunque", week: 24, es: "a pesar de",
+    { p: "apesar de", week: 24, es: "a pesar de",
       idea: "Algo en contra que no alcanza para frenar lo otro.",
       caso: "",
       junta: [["o", "apesar do"], ["a", "apesar da"], ["os", "apesar dos"], ["as", "apesar das"], ["isso", "apesar disso"]],
@@ -418,7 +418,7 @@
         { s: "___ vários aspectos, a vida no bairro melhorou.", a: "Sob", o: ["Sob", "Sobre", "Contra"], u: 2, why: "«En varios aspectos» = *sob vários aspectos*." }
       ] },
 
-    { p: "segundo, conforme", vin: "cita", week: 43, es: "según",
+    { p: "segundo, conforme", week: 43, es: "según",
       idea: "Lo que se dice o se hace siguiendo a otro: una fuente, un acuerdo, una regla.",
       caso: "",
       junta: [],

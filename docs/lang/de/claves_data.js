@@ -11,9 +11,9 @@
     { id: "volkswagen", week: 1, b: { "1.1": "Consonantes" }, d: [],
       clave: "*Volkswagen* trae las dos: la **V** es «f» y la **w** es «v», «folksvaguen». Y la **z** de *Mo**z**art* es «ts», «mótsart»: así empieza *zwei*, «tsvai»." },
     { id: "llegasotevas", week: 1, b: { "1.3": "Saludar" }, d: [], pide: "¿Llegás, o te vas a dormir?",
-      g: [["Guten Abend", "buenas noches, al llegar", "entrar"], ["Gute Nacht", "buenas noches, hasta mañana", "salir"]] },
+      g: [["Guten Abend", "buenas noches, al llegar", "=buenas noches, **¡pasen!**"], ["Gute Nacht", "buenas noches, hasta mañana", "=buenas noches, **me acuesto**"]] },
     { id: "vosousted", week: 1, b: { "1.5": "¿Cómo andás?" }, d: ["dirihnen"], pide: "¿Le hablás de vos o de usted?",
-      g: [["dir", "a alguien de vos", "de-vos"], ["Ihnen", "a alguien de usted", "de-usted"]],
+      g: [["dir", "a alguien de vos", "=¿cómo **andás**?"], ["Ihnen", "a alguien de usted", "=¿cómo **anda** usted?"]],
       clave: "El trato está en el nombre. *Herr* o *Frau* con apellido: usted, aunque antes haya un *Hallo*. El nombre solo: vos. Y el usted se escribe con mayúscula, *Ihnen*." },
 
     // ------------------------------------------------------------ semana 2
@@ -89,13 +89,13 @@
 
     // ------------------------------------------------------------ semana 7
     { id: "nohacefalta", week: 7, b: { "7.2": "müssen" }, d: ["muessenduerfen"], pide: "¿Podés si querés, o está prohibido?",
-      g: [["nicht müssen", "no hace falta: podés si querés", "no-hace-falta"], ["nicht dürfen", "está prohibido", "prohibido"]],
+      g: [["nicht müssen", "no hace falta: podés si querés", "=**no hace falta** que vengas"], ["nicht dürfen", "está prohibido", "=**no se puede** entrar"]],
       clave: "«No **tenés que** venir» en castellano puede sonar a prohibición; *du musst nicht kommen*, nunca: saca la obligación y nada más. Para prohibir se saca el permiso: *du darfst nicht*." },
     { id: "cuatromodales", week: 7, b: { "7.4": "dürfen y sollen" }, d: [], pide: "¿Puedo, me dejan, me hace falta o me lo pidió otro?",
-      g: [["können, kann", "puedo, o sé hacerlo", "poder"], ["dürfen, darf", "me dejan: hay permiso", "con-permiso"], ["müssen, muss", "me hace falta, tengo que", "tener que"], ["sollen, soll", "otro quiere que lo haga", "una-orden"]],
+      g: [["können, kann", "puedo, o sé hacerlo", "=**sé** nadar"], ["dürfen, darf", "me dejan: hay permiso", "=**me dejan** salir"], ["müssen, muss", "me hace falta, tengo que", "=**tengo que** ir"], ["sollen, soll", "otro quiere que lo haga", "=mamá **quiere que** vaya"]],
       clave: "Si podés cambiarlo por «me dejan», es *dürfen*. Si podés agregar «me dijeron», *sollen*. El «poder» y el «tener que» castellanos no avisan de quién sale la cosa." },
     { id: "saberconocer", week: 7, b: { "7.7": "Saber y conocer" }, d: [], pide: "¿Sé un dato, sé hacerlo, o conozco a alguien?",
-      g: [["wissen, weiß", "sé un dato", "saber"], ["können, kann", "sé hacerlo", "poder"], ["kennen, kenne", "conozco a alguien o un lugar", "conocer"]],
+      g: [["wissen, weiß", "sé un dato", "=**sé** dónde vive"], ["können, kann", "sé hacerlo", "=**sé** nadar"], ["kennen, kenne", "conozco a alguien o un lugar", "=**conozco** a Ana"]],
       clave: "*Kenn-* suena casi a «quién»: *ich **kenne** Anna*, y también un lugar, *ich **kenne** Berlin*. La **e** es de *kennen*; con **a**, *ich kann*, ya es «puedo»." },
     { id: "primerasiento", week: 7, b: { "7.8": "und, aber, oder", "11.7": "zuerst, dann, danach" }, d: ["ichhabe"], pide: "¿Arranca la persona, o ya arrancó otra cosa?",
       g: [["ich habe", "arranca la persona", "=**yo** tengo tiempo"], ["habe ich", "ya arrancó otra cosa: va el verbo", "=hoy **tengo yo** tiempo"]],
@@ -111,10 +111,10 @@
       g: [["komm!, nimm!, fahr!", "a uno solo", "=¡**vení**!"], ["kommt!, nehmt!, fahrt!", "a varios", "=¡**vengan**!"]],
       clave: "La **-t** es la de *ihr* y se queda: *ihr komm**t*** → *komm**t**!* A uno solo se le cae el final entero: *du komm**st*** → *komm!* Como en «vengan» y «vení», no se nombra a nadie." },
     { id: "conelbus", week: 9, b: { "9.3": "mit dem Bus" }, d: [], pide: "¿Vas en algo, o con tus pies?",
-      g: [["mit dem Bus fahren", "en algo que te lleva", "bus"], ["zu Fuß gehen", "con tus pies", "como-lo-hace"]],
+      g: [["mit dem Bus fahren", "en algo que te lleva", "=voy **en colectivo**"], ["zu Fuß gehen", "con tus pies", "=voy **a pie**"]],
       clave: "El alemán viaja **con** el colectivo, como se corta **con** un cuchillo: es la herramienta. Y *fahren* pide algo que te lleve; con los pies es *gehen*." },
     { id: "entrarsalir", week: 9, b: { "9.4": "Subir, bajar, combinar" }, d: [], pide: "¿Subís, bajás o cambiás de línea?",
-      g: [["einsteigen", "subir", "subir"], ["aussteigen", "bajar", "bajar"], ["umsteigen", "combinar", "combinar"]],
+      g: [["einsteigen", "subir", "=**subo** al colectivo"], ["aussteigen", "bajar", "=**bajo** del colectivo"], ["umsteigen", "combinar", "=**cambio** de colectivo"]],
       clave: "En alemán al colectivo no se sube: se **entra**, *ein-*. Y no se baja: se **sale**, *aus-*, el mismo *aus* de *ich komme **aus** Rosario*." },
     { id: "zumzurviaje", week: 9, b: { "9.5": "Preguntar el camino" }, d: [], pide: "¿La palabra es *der* o *das*, o es *die*?",
       g: [["zum", "es un *der* o un *das*", "masculino"], ["zur", "es un *die*", "femenino"]],
@@ -192,7 +192,7 @@
       g: [["auf", "encima, apoyado", "p-sobre"], ["an", "contra la pared, en el borde", "p-pegado"], ["in", "adentro", "p-en"]],
       clave: "*An* es «arrimado»: *an der Wand*, contra la pared; *am Fenster*, junto a la ventana; *am Meer*, en el borde del mar. *Auf* tiene algo abajo que lo sostiene." },
     { id: "ponerestar", week: 14, b: { "14.3": "Poner y estar" }, d: ["legenliegen"], pide: "¿Alguien lo pone, o ya está ahí?",
-      g: [["legen, legt, stellen, stellt", "alguien lo pone", "ponerlo"], ["liegen, liegt, stehen, steht", "ya está ahí", "ya-esta-ahi"]],
+      g: [["legen, legt, stellen, stellt", "alguien lo pone", "=**pongo** el libro ahí"], ["liegen, liegt, stehen, steht", "ya está ahí", "=el libro **está** ahí"]],
       clave: "*L**i**egen* y *s**i**tzen* llevan la **i** de «qu**i**eto»; *l**e**gen* y *s**e**tzen*, la **e** de «pon**e**r». Y *st**ehen*** es pariente de «e**st**ar»." },
     { id: "paradoacostado", week: 14, b: { "14.4": "¿Parado o acostado?" }, d: [], pide: "¿Está parado, o acostado?",
       g: [["stehen, stellen", "parado, sobre su base", "parado"], ["liegen, legen", "acostado", "acostado"]],
@@ -206,12 +206,12 @@
       g: [["neue, blaue", "artículo del diccionario, y una sola", "=**das** Kleid"], ["neuen, blauen", "el artículo cambió, o son varias", "=**dem** Kleid"]],
       clave: "Una sola cosa y su *der, die, das* de siempre: **-e**. Si cambió (*de**n** Rock*, *de**m** Hemd*) o son varias, **-en**. La trampa es *mit **der** Jacke*: también cambió, porque la campera es *die*." },
     { id: "talleofavorece", week: 15, b: { "15.6": "En el negocio" }, d: [], pide: "¿Es mi talle, me queda lindo, o me gusta?",
-      g: [["passt", "es mi talle, me entra", "talle"], ["steht", "me queda lindo", "queda-lindo"], ["gefällt", "me gusta", "querer"]],
+      g: [["passt", "es mi talle, me entra", "=me **entra**"], ["steht", "me queda lindo", "=me **queda lindo**"], ["gefällt", "me gusta", "=me **gusta**"]],
       clave: "«Me queda bien» son dos cosas: que te entra, *passt mir*, y que te favorece, *steht mir*. Las tres llevan *mir*, igual que nuestro «me»." },
 
     // ------------------------------------------------------------ semana 16
     { id: "ganaoempata", week: 16, b: { "16.2": "Tan … como" }, d: ["alswie"], pide: "¿Uno gana, o digo si empatan?",
-      g: [["als", "uno gana: más, menos, mejor", "mas-que"], ["wie", "tan… como, empaten o no", "igual-que"]],
+      g: [["als", "uno gana: más, menos, mejor", "=**más** alto **que** Luca"], ["wie", "tan… como, empaten o no", "=**tan** alto **como** Luca"]],
       clave: "*Wie* ya lo conocés: es «cómo» (*Wie heißt du?*), y acá, «como»: *so groß **wie***. *Als* es el «que» de «más… **que**», y viene detrás de un *größer*, un *besser*, un *lieber*." },
     { id: "solooconlacosa", week: 16, b: { "16.5": "Delante del sustantivo" }, d: [], pide: "¿«El más…» va solo, o con la cosa al lado?",
       g: [["am größten", "solo, detrás del verbo", "=Berlín es **la más grande**"], ["die größte Stadt", "con la cosa al lado", "=es **la ciudad más grande**"]],
@@ -230,7 +230,7 @@
       g: [["ich wasche mich", "cae sobre mí, nada más", "=**me** lavo"], ["ich wasche mir die Hände", "cae sobre otra cosa, y es para mí", "=me lavo **las manos**"]],
       clave: "«**Me** lavo» y «**me** lavo las manos» usan el mismo «me». En la segunda, lo lavado son las manos, y a mí me llega: *mi**r***. Con *er* y *sie* no hay que elegir: siempre *sich*." },
     { id: "diceelmedico", week: 17, b: { "17.5": "sollen" }, d: [], pide: "¿Te hace falta, o te lo dijo otro?",
-      g: [["muss, musst", "hace falta, hay que", "tener que"], ["soll, sollst", "otro dice que lo haga", "una-orden"]],
+      g: [["muss, musst", "hace falta, hay que", "=**tengo que** dormir"], ["soll, sollst", "otro dice que lo haga", "=el médico **dice que** duerma"]],
       clave: "Poné «dice el médico» adelante. Si va bien, es *soll*: *ich **soll** viel trinken*, que tome mucha agua. Si sale de vos, es *muss*." },
 
     // ------------------------------------------------------------ semana 18
@@ -276,7 +276,7 @@
 
     // ------------------------------------------------------------ semana 21
     { id: "konntekannte", week: 21, b: { "21.0": "konnte" }, d: [], pide: "¿Podía, conocía, o sabía?",
-      g: [["konnte", "podía, me salía", "poder"], ["kannte", "conocía", "conocer"], ["wusste", "sabía un dato", "saber"]],
+      g: [["konnte", "podía, me salía", "=**podía** ir"], ["kannte", "conocía", "=**conocía** a Ana"], ["wusste", "sabía un dato", "=**sabía** la respuesta"]],
       clave: "*K**o**nnte* tiene la **o** de *k**ö**nnen*, sin los puntos. *K**a**nnte*, con **a**, es de *kennen*: conocía." },
     { id: "dossies", week: 21, b: { "21.5": "als", "21.6": "wenn" }, d: ["alswenn"], pide: "¿Ya pasó, y fue una sola vez?",
       g: [["als", "ya pasó, y una sola vez", "=**cuando** nací"], ["wenn", "cada vez, o todavía no pasó", "=**cada vez que** voy"]],
@@ -287,7 +287,7 @@
 
     // ------------------------------------------------------------ semana 22
     { id: "cabezaojos", week: 22, b: { "22.0": "Verbo + preposición + acusativo" }, d: ["anauf"], pide: "¿Me viene a la cabeza, o tengo los ojos puestos ahí?",
-      g: [["denken an, sich erinnern an", "me viene a la cabeza", "saber"], ["warten auf, stolz auf", "tengo los ojos puestos ahí", "ver"]],
+      g: [["denken an, sich erinnern an", "me viene a la cabeza", "=**me acuerdo** de vos"], ["warten auf, stolz auf", "tengo los ojos puestos ahí", "=**espero** el tren"]],
       clave: "Con *an* van los de la cabeza: *denken* y *sich erinnern*. Con *auf*, lo que mirás: lo que va a llegar (*warten*, *sich freuen*) y a quien mirás con orgullo o con bronca (*stolz*, *sauer*)." },
     { id: "loqueviene", week: 22, b: { "22.2": "Sentimientos" }, d: [], pide: "¿Todavía no llegó, o ya lo tengo?",
       g: [["sich freuen auf", "lo espero con ganas", "=espero **lo que viene**"], ["sich freuen über", "ya pasó, o ya lo tengo", "=festejo **lo que ya pasó**"]],
@@ -497,7 +497,7 @@
       g: [["er ist wohl krank", "debe de estar: lo supongo", "=**estará** enfermo"], ["das wird schon klappen", "ya va a salir: tranquilo", "=**ya va a** salir bien"]],
       clave: "Nuestro «ya» hace lo mismo: en «**ya** va a salir» no habla del reloj, habla de no preocuparse. *Das wird **schon** klappen*, tampoco." },
     { id: "nomas", week: 46, b: { "46.6": "bloß, nur" }, d: [], pide: "¿Le das permiso, o le advertís?",
-      g: [["Iss ruhig!", "comé nomás", "con-permiso"], ["Iss das bloß nicht!", "ni se te ocurra comerlo", "prohibido"]] },
+      g: [["Iss ruhig!", "comé nomás", "=**comé** nomás"], ["Iss das bloß nicht!", "ni se te ocurra comerlo", "=¡**ni se te ocurra**!"]] },
 
     // ------------------------------------------------------------ semana 47
     { id: "todoounaparte", week: 47, b: { "47.4": "Negar una sola parte" }, d: [], pide: "¿Decís que no a todo, o a una sola parte?",
@@ -532,7 +532,7 @@
 
     // ------------------------------------------------------------ más bloques donde el castellano hace otra cosa (4.5)
     { id: "vosustedtrato", week: 1, b: { "1.7": "du o Sie" }, pide: "¿Le dirías «vos» o le dirías «usted»?",
-      g: [["du", "vos", "de-vos"], ["Sie", "usted", "de-usted"]],
+      g: [["du", "vos", "=vos **hablás**"], ["Sie", "usted", "=usted **habla**"]],
       clave: "Como acá, pero con más «usted»: en un negocio, en una oficina o con alguien que no conocés, *Sie*, siempre con mayúscula." },
     { id: "unosolo", week: 2, b: { "2.1": "sein: ser y estar" },
       clave: "*Ich bin Ana, ich bin müde, ich bin hier*: soy, estoy y estoy. Un solo verbo para «ser» y «estar»: acá no hay nada que elegir." },
@@ -561,7 +561,7 @@
     { id: "siycuando", week: 18, b: { "18.5": "wenn: si y cuando" },
       clave: "*Wenn du kommst* es «si venís» y también «cuando vengas». Una sola palabra para las dos: cuál es, lo dice el resto." },
     { id: "causaoefecto", week: 18, b: { "18.7": "deshalb: por eso", "34.3": "weil y deshalb" }, pide: "¿Decís la causa, o lo que pasó por eso?",
-      g: [["weil", "la causa: porque", "porque"], ["deshalb", "lo que pasó: por eso", "entonces"]],
+      g: [["weil", "la causa: porque", "=me quedo **porque** llueve"], ["deshalb", "lo que pasó: por eso", "=llueve, **por eso** me quedo"]],
       clave: "***Des**halb* es «por **eso**»: el verbo lo sigue enseguida, *deshalb **bleibe** ich hier*. *Weil* lo manda al fondo: *weil ich krank **bin***." },
     { id: "letramudada", week: 19, b: { "19.5": "Sin artículo" },
       clave: "Sin artículo, su última letra se muda al adjetivo: *de**r** Kaffee*, *gute**r** Kaffee*; *da**s** Bier*, *kalte**s** Bier*; *di**e** Kollegen*, *nett**e** Kollegen*." },
@@ -708,7 +708,7 @@
     { id: "tienequeser", week: 31, b: { "31.0": "modal + participio" },
       clave: "Es «**tiene que ser** reparada», con el «ser» al final: *sie **muss** repariert **werden***." },
     { id: "prohibidoonohacefalta", week: 31, b: { "31.2": "Instrucciones, carteles" }, d: ["darfmuss"], pide: "¿Está prohibido, o no hace falta?",
-      g: [["darf nicht geöffnet werden", "está prohibido", "prohibido"], ["muss nicht geöffnet werden", "no hace falta", "no-hace-falta"]],
+      g: [["darf nicht geöffnet werden", "está prohibido", "=**no se puede** abrir"], ["muss nicht geöffnet werden", "no hace falta", "=**no hace falta** abrirla"]],
       clave: "*Muss nicht* engaña: parece «no debe» y es «**no hace falta**». El que prohíbe es *darf nicht*." },
     { id: "avisame", week: 32, b: { "32.4": "Bescheid" },
       clave: "*Bescheid sagen* es «**avisar**», y uno le avisa **a** alguien: *sag **mir** Bescheid!*, avisa**me**. *Ich weiß Bescheid*, ya estoy avisado." },
@@ -749,7 +749,7 @@
       g: [["konnte, war, hatte", "pasó de verdad", "=ayer **pudo**"], ["könnte, wäre, hätte", "imaginado, o amable", "=**podría**, si quisiera"]],
       clave: "Los puntos son globitos: lo que está en el aire. *Konnte*, pudo; *k**ö**nnte*, podría. Un *gestern* los pincha; un *vielleicht* o un *gern* los infla." },
     { id: "preguntaopedido", week: 46, b: {}, d: ["dennmal"], pide: "¿Es una pregunta, o es un pedido?",
-      g: [["Was machst du denn?", "una pregunta", "una-pregunta"], ["Komm mal her!", "un pedido", "una-orden"]],
+      g: [["Was machst du denn?", "una pregunta", "=¿**y** qué hacés?"], ["Komm mal her!", "un pedido", "=vení **un cachito**"]],
       clave: "*Denn* es la «**y**» de «¿**y** qué hacés?»; *mal*, el «un cachito» de «vení **un cachito**». Una vive en las preguntas; la otra, en los pedidos." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

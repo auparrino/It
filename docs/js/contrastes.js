@@ -221,7 +221,7 @@
   function mapa(e, wk) {
     var esc = H.esc, mk = H.mk;
     if (e.tipo === "modo") return '<div class="enr-g">' + e.g.map(function (g) { return "<div>" + vin(g) + "<b>" + H.lang(g.n) + "</b><small>" + esc(g.es) + ((g.week || 1) > wk ? " · se practica desde la semana " + g.week : "") + "</small></div>"; }).join("") + "</div>" +
-      '<div class="enr-t enr-m"><table><thead><tr><th></th>' + e.g.map(function (g) { return "<th>" + vin(g) + "</th>"; }).join("") + "</tr></thead><tbody>" + e.tabla.map(function (t) { return "<tr><td><small>" + H.lang(t[0]) + "</small></td>" + t.slice(1).map(function (c) { return "<td><b>" + H.lang(c) + "</b></td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>" + (e.nota ? '<p class="muted small">' + mk(e.nota) + "</p>" : "");
+      '<div class="enr-t enr-m"><table><thead><tr><th></th>' + e.g.map(function (g) { return "<th><small>" + esc(g.corto || g.n) + "</small></th>"; }).join("") + "</tr></thead><tbody>" + e.tabla.map(function (t) { return "<tr><td><small>" + H.lang(t[0]) + "</small></td>" + t.slice(1).map(function (c) { return "<td><b>" + H.lang(c) + "</b></td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>" + (e.nota ? '<p class="muted small">' + mk(e.nota) + "</p>" : "");
     return ["sin", "con", "otra", "igual"].map(function (s) {
       var l = e.verbos.filter(function (r) { return r[3] === s; }); if (!l.length) return "";
       return '<details class="enr-d"' + (s === "igual" ? "" : " open") + '><summary>' + "<span>" + SEC[s][0] + "</span></summary><ul class=\"enr-r\">" + l.map(function (r) {
