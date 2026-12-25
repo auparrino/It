@@ -27,7 +27,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "werden: ponerse, llegar a ser",
-                "r": "*werden* solo, sin otro verbo, significa **ponerse, volverse, llegar a ser**. Es irregular con *du* y *er/sie/es*. Con una profesión va sin artículo, como con *sein*: *Sie wird Ärztin*.",
+                "r": "*Werden* solo quiere decir ponerse, volverse, llegar a ser: *es **wird** dunkel*, se pone oscuro; *sie **wird** Ärztin*, va a ser médica.",
                 "table": {"head": ["Persona", "werden"], "rows": [
                     ["ich", "werde"],
                     ["du", "wirst"],
@@ -42,8 +42,8 @@ WEEK = {
                     ["Ich *werde* nervös.", "Me pongo nervioso."],
                     ["Er *wird* im Mai dreißig.", "Cumple treinta en mayo."],
                 ],
-                "warn": "*du wirst* y *er wird*: sin la *e* de la raíz y, en *wird*, con una sola *d*. En cambio *ihr werdet*, con *e* en el medio.",
-                "tip": "Su Präteritum es *wurde*: *Es wurde dunkel* = oscureció. Más adelante *werden* también arma la voz pasiva: vale la pena tenerlo firme.",
+                "warn": "Cambia con *du* y con *er*: *du **wirst***, *er **wird***.",
+                "tip": "En pasado es *wurde*: *es **wurde** dunkel*, oscureció.",
                 "q": [
                     q("Completá: *Du ___ bestimmt eine gute Ärztin.*", "wirst", ["wirst", "wird", "werdet"],
                       why="*werden* cambia con *du*: *du wirst*. *wird* es de *er*, y *werdet*, de *ihr*."),
@@ -53,7 +53,7 @@ WEEK = {
             },
             {
                 "h": "El Futur I: werden + infinitivo",
-                "r": "El futuro se arma con **werden** conjugado en la **posición 2** y el **infinitivo al final**, como con los modales (el corchete verbal de la semana 7). En una subordinada, *werden* va último, después del infinitivo.",
+                "r": "*Werden* con otro verbo es el futuro: *ich **werde** nächstes Jahr **studieren***, el año que viene voy a estudiar. *Werden* va segundo y el otro verbo, al final.",
                 "table": {"head": ["Tipo de oración", "Ejemplo"], "rows": [
                     ["Afirmación", "Ich werde dich morgen anrufen."],
                     ["Con tiempo adelante", "Nächstes Jahr werde ich in Wien studieren."],
@@ -65,7 +65,7 @@ WEEK = {
                     ["Nächstes Jahr *werde* ich in Wien *studieren*.", "El año que viene voy a estudiar en Viena."],
                     ["Sie sagt, dass sie bald *anrufen wird*.", "Dice que va a llamar pronto."],
                 ],
-                "warn": "En castellano el futuro es una palabra («estudiaré») o «voy a + infinitivo». En alemán son dos piezas separadas: *Ich werde nächstes Jahr studieren*, nunca *Ich werde studieren nächstes Jahr*. Y cuidado con el inglés: *Ich will* es «quiero», no «voy a».",
+                "warn": "Si sabés inglés, cuidado. *Ich **will** studieren* es «quiero estudiar», no «voy a estudiar».",
                 "q": [
                     q("¿Qué orden es correcto?", "Ich werde dich morgen anrufen.", ["Ich werde dich morgen anrufen.", "Ich werde anrufen dich morgen.", "Ich werde dich morgen rufen an."],
                       why="*werde* va segundo y el infinitivo cierra, entero: *anrufen* no se separa."),
@@ -75,7 +75,8 @@ WEEK = {
             },
             {
                 "h": "¿Presente o futuro?",
-                "r": "En alemán **el presente alcanza** para el futuro cuando hay una palabra de tiempo: *Morgen fahre ich nach Hamburg*. El Futur I se usa sobre todo para **propósitos y promesas**, **predicciones** y **suposiciones** sobre el presente (con *wohl, sicher, bestimmt*).",
+                "r": "Si ya dijiste cuándo, alcanza el presente: *morgen **fahre** ich nach Hamburg*. *Werden* queda para promesas, *ich **werde** mehr Sport **machen***, y para anunciar lo que va a pasar.",
+                "p": ["Con *wohl* no habla del futuro: *er **wird wohl** zu Hause **sein*** es «estará en casa», una suposición sobre ahora. Hacemos lo mismo en castellano."],
                 "table": {"head": ["Uso", "Ejemplo", "Castellano"], "rows": [
                     ["Plan con fecha", "Am Freitag gehe ich ins Kino.", "El viernes voy al cine."],
                     ["Promesa", "Ich werde dich nie vergessen.", "Nunca te voy a olvidar."],
@@ -83,8 +84,6 @@ WEEK = {
                     ["Predicción", "Morgen wird es regnen.", "Mañana va a llover."],
                     ["Suposición", "Er wird wohl krank sein.", "Debe de estar enfermo."],
                 ]},
-                "warn": "*Er wird wohl zu Hause sein* no habla del futuro: es una suposición sobre **ahora**, como nuestro «estará en casa» en *¿dónde estará Juan?*.",
-                "tip": "Para los propósitos de Año Nuevo (*Vorsätze*), el Futur I suena firme: *Nächstes Jahr werde ich mehr Sport machen.*",
                 "q": [
                     q("*Sie wird wohl müde sein.* significa…", "Debe de estar cansada.", ["Debe de estar cansada.", "Mañana va a estar cansada.", "Quiere estar cansada."],
                       why="*wohl* le cambia el sentido a *wird*: no es el futuro, es una suposición sobre ahora."),
@@ -94,7 +93,9 @@ WEEK = {
             },
             {
                 "h": "Infinitivo con zu",
-                "r": "Después de muchos verbos y expresiones, el segundo verbo va **al final con *zu* delante**: *Ich versuche, mehr **zu** lesen.* En castellano no hay nada en ese lugar: «trato de leer más». Antes del grupo con *zu*, poné coma: con los verbos y expresiones de esta tabla siempre podés ponerla, y a veces es obligatoria (no va en *Ich habe viel zu tun* ni en *Du brauchst nicht zu kommen*).",
+                "r": "Cuando un verbo sigue a otro, el segundo va al final con *zu* delante: *ich versuche, mehr **zu lesen***, trato de leer más. En castellano ahí va «de», o nada.",
+                "p": ["No llevan *zu* los verbos como *müssen*, *können* y *wollen*, ni *werden*: *ich muss **lernen***. Tampoco *gehen*, *bleiben*, *sehen*, *hören* ni *lassen*: *ich gehe **schwimmen***, voy a nadar.",
+                 "Si el que hace la segunda cosa es otro, va *dass*: *ich hoffe, **dass du** kommst*, espero que vengas."],
                 "table": {"head": ["Verbo o expresión", "Ejemplo"], "rows": [
                     ["versuchen", "Ich versuche, jeden Tag Deutsch zu sprechen."],
                     ["vergessen", "Vergiss nicht, Brot zu kaufen!"],
@@ -104,8 +105,7 @@ WEEK = {
                     ["Zeit haben", "Ich habe keine Zeit, die Zeitung zu lesen."],
                     ["es ist wichtig / schwer", "Es ist wichtig, regelmäßig zu üben."],
                 ]},
-                "warn": "Con los **modales** no va *zu*: *Ich muss lernen*, nunca *Ich muss zu lernen*. Tampoco después de *werden*, ni de *lassen*, *gehen*, *bleiben*, *sehen* y *hören*: *Ich gehe schwimmen* (voy a nadar), *Er bleibt sitzen*, *Ich höre ihn singen*, nunca «Ich gehe zu schwimmen».",
-                "tip": "Pensá en *zu* como en el «to» del inglés (*I try to read*), pero **pegado al infinitivo, al final**.",
+                "tip": "Si sabés inglés, es el *to* de *I try to read*, pero al final.",
                 "more": [
                     "**¿zu o dass?** Lo decide el sujeto, igual que *um … zu / damit*. Si el que hace la segunda acción es el mismo, va *zu*: *Ich hoffe, dich bald **zu** sehen* (espero verte pronto). Si es **otro**, va *dass* con el verbo al final: *Ich hoffe, **dass** du bald kommst* (espero que vengas pronto). Ojo: nuestro «que vengas» va en subjuntivo; el alemán usa el indicativo normal.",
                     "Con *bitten* (pedir), el que hace la acción es el otro, pero ya está nombrado como objeto: *Ich bitte dich, pünktlich **zu** kommen* (te pido que llegues puntual). Es muy común y más natural que *dass*.",
@@ -123,7 +123,7 @@ WEEK = {
             },
             {
                 "h": "zu en los separables",
-                "r": "En los verbos separables (semana 8) el *zu* se mete **entre el prefijo y el verbo**, todo en una palabra: *an**zu**fangen, auf**zu**hören, ein**zu**kaufen*. Los inseparables (*be-, ver-, er-, ent-…*) llevan el *zu* adelante, separado: *zu besuchen, zu verstehen*.",
+                "r": "En los verbos que se parten, *zu* se mete en el medio y queda todo junto: *an**zu**fangen*, *ein**zu**kaufen*. En los que no se parten va adelante y separado: ***zu** besuchen*, ***zu** verstehen*.",
                 "table": {"head": ["Infinitivo", "Con zu"], "rows": [
                     ["anfangen", "anzufangen"],
                     ["aufhören", "aufzuhören"],
@@ -139,7 +139,6 @@ WEEK = {
                     ["Vergiss nicht, Oma *anzurufen*!", "¡No te olvides de llamar a la abuela!"],
                     ["Es ist nicht leicht, alles *zu verstehen*.", "No es fácil entender todo."],
                 ],
-                "warn": "Los inseparables no se abren: *zu besuchen*, nunca *bezusuchen*; *zu verstehen*, nunca *verzustehen*.",
                 "q": [
                     q("*aufhören* con *zu*:", "aufzuhören", ["aufzuhören", "zu aufhören", "auf zu hören"],
                       why="En los separables *zu* se mete en el medio y todo queda junto: *auf-zu-hören*."),
@@ -149,7 +148,8 @@ WEEK = {
             },
             {
                 "h": "um … zu: para (el mismo sujeto)",
-                "r": "Para decir **para qué** hacés algo, si el sujeto de las dos partes es **el mismo**, usá **um** al principio del grupo y **zu + infinitivo** al final. Es nuestro «para + infinitivo».",
+                "r": "«Para» con un verbo es *um … zu*: *ich spare, **um** ein Fahrrad **zu kaufen***, ahorro para comprar una bici. *Um* abre, *zu* y el verbo cierran, y lo demás va en el medio.",
+                "p": ["Sirve cuando las dos cosas las hace la misma persona: ahorro yo y compro yo."],
                 "ex": [
                     ["Ich lerne Deutsch, *um* in Wien *zu* studieren.", "Estudio alemán para estudiar en Viena."],
                     ["Sie spart Geld, *um* ein Auto *zu* kaufen.", "Ahorra plata para comprarse un auto."],
@@ -157,8 +157,7 @@ WEEK = {
                     ["Wir gehen in die Bibliothek, *um* in Ruhe *zu* lernen.", "Vamos a la biblioteca para estudiar tranquilos."],
                     ["*Um* fit *zu* bleiben, gehe ich jeden Tag joggen.", "Para mantenerme en forma, salgo a correr todos los días."],
                 ],
-                "warn": "*um* adelante, *zu* + infinitivo al final, y todo lo demás en el medio: *um Deutsch zu lernen*, nunca *um zu lernen Deutsch*. Y «para estudiar» jamás es *für studieren*: *für* va con sustantivos (*für die Prüfung*).",
-                "tip": "Si la oración empieza con el grupo *Um … zu…*, la principal arranca con el verbo: *Um fit zu bleiben, **gehe** ich joggen.*",
+                "warn": "*Für* no va con verbos. Va con cosas: ***für** die Prüfung*.",
                 "q": [
                     q("Completá: *Ich spare, ___ ein Fahrrad zu kaufen.*", "um", ["um", "für", "damit"],
                       why="«Para» + un verbo es *um … zu*, con el mismo sujeto. *für* va con un sustantivo, y *damit*, sin *zu*."),
@@ -168,7 +167,8 @@ WEEK = {
             },
             {
                 "h": "damit: para que (otro sujeto)",
-                "r": "Si el sujeto **cambia**, no podés usar *um … zu*: va **damit** + oración con el verbo al final. Es nuestro «para que». En castellano el verbo pasa a subjuntivo («para que **entiendas**»); en alemán queda en indicativo: *damit du es verstehst*.",
+                "r": "Si la segunda cosa la hace otro, «para que» es *damit*, con el verbo al final: *ich erkläre es, **damit du** es **verstehst***, lo explico para que lo entiendas.",
+                "p": ["En castellano el verbo cambia, «para que **entiendas**». En alemán queda en presente."],
                 "table": {"head": ["Mismo sujeto: um … zu", "Otro sujeto: damit"], "rows": [
                     ["Ich lerne, um die Prüfung zu bestehen.", "Ich helfe dir, damit du die Prüfung bestehst."],
                     ["Er spart, um ein Auto zu kaufen.", "Er spart, damit seine Tochter studieren kann."],
@@ -178,7 +178,7 @@ WEEK = {
                     ["Die Eltern arbeiten viel, *damit* ihre Kinder studieren *können*.", "Los padres trabajan mucho para que sus hijos puedan estudiar."],
                     ["Sprich lauter, *damit* alle dich *hören*!", "¡Hablá más fuerte para que todos te escuchen!"],
                 ],
-                "warn": "*damit* tiene dos vidas: conjunción («para que», verbo al final) y compuesto con *da-* de la semana 22 («con eso»: *Was machst du damit?*). Mirá dónde está el verbo.",
+                "warn": "Hay otro *damit*, el de la semana 22, que es «con eso»: *was machst du **damit**?*",
                 "more": ["Con el mismo sujeto también se puede usar *damit* (*Ich schreibe es auf, damit ich es nicht vergesse*), pero *um … zu* suena más natural."],
                 "q": [
                     q("Completá: *Ich rufe dich an, ___ du nicht allein bist.*", "damit", ["damit", "um", "für"],
@@ -189,7 +189,8 @@ WEEK = {
             },
             {
                 "h": "Wozu? Planes y metas",
-                "r": "*Wozu?* (¿para qué?) pregunta por la **finalidad** y se contesta con *um … zu* o *damit*. *Warum?* pregunta por la **causa** y se contesta con *weil*. Para hablar de planes y formación te sirven *vorhaben*, *sich vornehmen* y *das Ziel*, siempre con *zu*.",
+                "r": "*Wozu?* es «¿para qué?», y se contesta con *um … zu* o *damit*. *Warum?* es «¿por qué?», y se contesta con *weil*.",
+                "p": ["Para hablar de planes, *ich habe vor, … zu*, tengo pensado, y *ich nehme mir vor, … zu*, me propongo."],
                 "ex": [
                     ["*Wozu* lernst du Deutsch? – *Um* in Deutschland *zu* arbeiten.", "¿Para qué estudiás alemán? – Para trabajar en Alemania."],
                     ["*Warum* lernst du Deutsch? – *Weil* meine Freundin aus Berlin *kommt*.", "¿Por qué estudiás alemán? – Porque mi novia es de Berlín."],
@@ -197,8 +198,7 @@ WEEK = {
                     ["Ich *habe mir vorgenommen*, jeden Tag zwanzig Minuten *zu* lesen.", "Me propuse leer veinte minutos por día."],
                     ["Mein *Ziel* ist es, im Juni das B1-Zertifikat *zu* machen.", "Mi meta es sacar el certificado B1 en junio."],
                 ],
-                "warn": "*sich vornehmen* lleva el reflexivo en **dativo**: *Ich nehme **mir** vor…*, *Du nimmst **dir** vor…*; en Perfekt, *Ich habe mir vorgenommen…*.",
-                "tip": "En Alemania la *Ausbildung* (formación profesional en una empresa y una escuela) está muy bien vista y es una alternativa real a la universidad: muchos oficios se aprenden así.",
+                "warn": "En *sich vornehmen* va *mir*, no *mich*: *ich nehme **mir** vor*.",
                 "q": [
                     q("Completá: *___ gehst du in die Bibliothek? – Um in Ruhe zu lernen.*", "Wozu", ["Wozu", "Wohin", "Wann"],
                       why="La respuesta es *Um … zu*, una finalidad: ¿para qué?, *Wozu*. *Wohin* pide un lugar."),
@@ -208,7 +208,9 @@ WEEK = {
             },
             {
                 "h": "mir o mich: más reflexivos en dativo",
-                "r": "Como *sich vornehmen*, hay verbos muy usados que llevan el reflexivo en **dativo** porque ya tienen **otro objeto** (una cosa, una idea, una oración): *sich etwas vorstellen* (imaginarse), *sich etwas merken* (acordarse, retener), *sich etwas ansehen* (mirar algo con atención), *sich etwas wünschen* (desear, pedir de regalo), *sich etwas leisten* (darse el gusto, poder pagar). Es el mismo truco de la semana 17: ¿hay otro objeto? → *mir / dir*.",
+                "r": "Es la cuenta de la semana 17. Si además de vos hay otra cosa, va *mir*: *ich wünsche **mir** ein Handy*, me pido un celular; *ich sehe **mir** den Film an*, me miro la película.",
+                "p": ["Van así *sich vorstellen*, imaginarse; *sich merken*, retener algo; *sich leisten*, darse el gusto. En los tres hay otra cosa: lo que imaginás, lo que retenés, lo que pagás.",
+                 "*Vorstellen* cambia según eso. *Ich stelle **mich** vor* es «me presento», estoy yo solo. *Ich stelle **mir** das vor* es «me lo imagino»."],
                 "table": {"head": ["Acusativo (solo yo)", "Dativo (yo + otra cosa)"], "rows": [
                     ["Ich stelle **mich** vor. (me presento)", "Ich stelle **mir** das schwierig vor. (me lo imagino difícil)"],
                     ["Ich freue **mich**.", "Ich wünsche **mir** ein Fahrrad."],
@@ -222,8 +224,7 @@ WEEK = {
                     ["Was *wünschst du dir* zum Geburtstag?", "¿Qué querés que te regalen para tu cumple?"],
                     ["Das kann ich *mir* nicht *leisten*.", "No me lo puedo permitir."],
                 ],
-                "warn": "*sich vorstellen* tiene dos caras: *Ich stelle **mich** vor* = me presento (a mí mismo); *Ich stelle **mir** das vor* = me lo imagino (una idea). Y «retener, que no se te olvide» es *sich etwas merken*, sin preposición: *Ich kann mir seinen Namen nicht merken* (no «mir von»). Para recordar algo pasado sigue siendo *sich erinnern an* (semana 22).",
-                "tip": "Con *er, sie, wir, ihr* no tenés que pensar: *sich, uns, euch* son iguales en acusativo y dativo. El problema es solo *mich/mir* y *dich/dir*.",
+                "tip": "El problema es solo con *ich* y *du*. *Sich*, *uns* y *euch* no cambian.",
                 "q": [
                     q("«¡Imaginate!» (a un amigo)", "Stell dir vor!", ["Stell dir vor!", "Stell dich vor!", "Stell vor dir!"],
                       why="«Imaginarse» algo es con dativo: *stell dir vor*. *stell dich vor* es «presentate»."),

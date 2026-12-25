@@ -50,7 +50,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "Formar el Partizip I",
-                "r": "El **Partizip I** se forma con el **infinitivo + *d***: *lachen → lachend*, *schlafen → schlafend*, *lächeln → lächelnd*. No tiene excepciones que importen (*sein → seiend* y *tun → tuend* casi no se usan). Expresa una acción **activa** que pasa **al mismo tiempo**: el que ríe, mientras ríe. Se parece a nuestros adjetivos en *-nte* (durmiente, sonriente, creciente).",
+                "r": "Al verbo se le agrega una *-d* y queda «que lo está haciendo»: *lachen*, *lachen**d***, que ríe; *schlafen*, *schlafen**d***, que duerme. Se parece a nuestro «sonriente» o «creciente».",
+                "p": ["En las consignas se llama *Partizip I*. El otro, el de *gemacht* y *gekauft*, es el *Partizip II*."],
                 "table": {"head": ["Infinitiv", "Partizip I", "Castellano"], "rows": [
                     ["lachen", "lachend", "que ríe, riendo"],
                     ["schlafen", "schlafend", "que duerme, durmiente"],
@@ -65,7 +66,7 @@ WEEK = {
                     ["im *kommenden* Jahr", "el año que viene"],
                     ["der *folgende* Text", "el texto siguiente"],
                 ],
-                "warn": "El Partizip I **no arma tiempos verbales**: «estoy leyendo» no es *ich bin lesend*, sino *ich lese* o *ich lese gerade*. Solo se usa como adjetivo o como adverbio.",
+                "warn": "No sirve para «estoy leyendo». Eso es *ich lese gerade*.",
                 "q": [
                     q("¿Cuál es el Partizip I de *singen*?", "singend", ["singend", "gesungen", "singen"],
                       why="El Partizip I es el infinitivo + *-d*: *singen → singend*. *gesungen* es el II, lo ya cantado."),
@@ -75,7 +76,7 @@ WEEK = {
             },
             {
                 "h": "Delante del sustantivo, con terminación",
-                "r": "Delante del sustantivo, el participio se declina **como cualquier adjetivo** (semanas 15 y 19): después de *der/die/das* va *-e* o *-en*; después de *ein* o sin artículo, la terminación muestra el género y el caso.",
+                "r": "Va delante de la cosa, como un adjetivo, y lleva las mismas terminaciones: *der lachend**e** Mann*, el hombre que ríe; *ein weinend**es** Kind*, un chico que llora.",
                 "table": {"head": ["", "Con artículo definido", "Con ein / sin artículo"], "rows": [
                     ["Nom. masc.", "der lachende Mann", "ein lachender Mann"],
                     ["Akk. masc.", "den lachenden Mann", "einen lachenden Mann"],
@@ -90,8 +91,7 @@ WEEK = {
                     ["Im *kommenden* Jahr ziehe ich nach Wien.", "El año que viene me mudo a Viena."],
                     ["Spring nie auf einen *fahrenden* Zug!", "Nunca te subas a un tren en marcha."],
                 ],
-                "warn": "No te olvides la *d*: *das weinende Kind*, no *das weinene Kind*. La *d* es del participio; la terminación (*-e, -en, -es*) viene después.",
-                "tip": "Siempre lo podés desarmar en una relativa: *der lachende Mann* = *der Mann, der lacht*. Si la relativa funciona en presente activo, el Partizip I también.",
+                "warn": "La *-d* no se pierde: *das weinen**d**e Kind*.",
                 "q": [
                     q("Completá: *Ein ___ Kind saß auf der Treppe.*", "weinendes", ["weinendes", "weinende", "weinenden"],
                       why="Con *ein* y *das Kind*, el participio muestra el género como cualquier adjetivo: *-es*."),
@@ -101,7 +101,8 @@ WEEK = {
             },
             {
                 "h": "Partizip II con objeto: pasivo y terminado",
-                "r": "El **Partizip II** de un verbo **transitivo** (con acusativo) delante del sustantivo tiene sentido **pasivo** y, en general, **terminado**: *das gekaufte Auto* = el auto que fue comprado. Con verbos de estado como *lieben* o *suchen* es solo pasivo: *die geliebte Mutter* = la madre que es amada. Es como nuestro «el auto comprado», pero en alemán va **antes** del sustantivo y se declina.",
+                "r": "El de *ge-* también va adelante, y dice lo que le hicieron: *das **gekaufte** Auto*, el auto comprado; *die **geschlossene** Tür*, la puerta cerrada. Ya está hecho.",
+                "p": ["Es igual que en castellano, con dos cambios: va antes de la cosa y lleva terminación."],
                 "table": {"head": ["Infinitiv", "Partizip II", "Como adjetivo"], "rows": [
                     ["kaufen", "gekauft", "das gekaufte Auto"],
                     ["schließen", "geschlossen", "die geschlossene Tür"],
@@ -116,8 +117,7 @@ WEEK = {
                     ["Ich habe die *bestellten* Bücher abgeholt.", "Retiré los libros encargados."],
                     ["Er stand vor der *geschlossenen* Tür.", "Estaba parado frente a la puerta cerrada."],
                 ],
-                "warn": "El orden es al revés que en castellano: «el auto comprado» → *das **gekaufte** Auto*. Y lleva terminación: *das gekauft Auto* está mal.",
-                "tip": "Los verbos en *-ieren* no llevan *ge-*: *der reparierte Fernseher*, *das renovierte Haus*.",
+                "tip": "Los verbos en *-ieren* no llevan *ge-*: *das renovierte Haus*.",
                 "q": [
                     q("¿Cómo decís «la puerta cerrada»?", "die geschlossene Tür", ["die geschlossene Tür", "die Tür geschlossene", "die schließende Tür"],
                       why="El adjetivo va delante, y lo que ya se cerró es *geschlossen*. *schließend* es la que está cerrando."),
@@ -127,7 +127,7 @@ WEEK = {
             },
             {
                 "h": "Partizip II con verbos de sein: activo y terminado",
-                "r": "Con los verbos **intransitivos que hacen el Perfekt con *sein*** (cambio de estado, movimiento), el Partizip II tiene sentido **activo y terminado**: *der angekommene Zug* = el tren que llegó; *die gestiegenen Preise* = los precios que subieron.",
+                "r": "Con los verbos que hacen el pasado con *sein*, dice lo que la cosa ya hizo: *der **angekommene** Zug*, el tren que llegó; *die **gefallenen** Blätter*, las hojas que cayeron.",
                 "table": {"head": ["Infinitiv", "Perfekt", "Como adjetivo"], "rows": [
                     ["ankommen", "ist angekommen", "der angekommene Zug"],
                     ["einschlafen", "ist eingeschlafen", "das eingeschlafene Baby"],
@@ -140,7 +140,7 @@ WEEK = {
                     ["Die *gestiegenen* Mieten sind ein großes Problem.", "Los alquileres, que subieron, son un gran problema."],
                     ["Ich habe den *verschwundenen* Schlüssel gefunden.", "Encontré la llave que había desaparecido."],
                 ],
-                "warn": "Con verbos de *haben* **sin objeto** no funciona: «*der geschlafene Mann*» o «*die gearbeitete Frau*» no existen (*hat geschlafen*, *hat gearbeitet*). Ahí usás el Partizip I (*der schlafende Mann*) o una relativa.",
+                "warn": "Con *schlafen* o *arbeiten* no se puede. *Der geschlafene Mann* no existe: es *der **schlafende** Mann*.",
                 "q": [
                     q("¿Cuál existe?", "das eingeschlafene Baby", ["das eingeschlafene Baby", "das geschlafene Baby", "das gearbeitete Baby"],
                       why="*einschlafen* es un cambio y va con *sein*: puede ir delante del sustantivo. *schlafen* y *arbeiten*, no."),
@@ -150,7 +150,7 @@ WEEK = {
             },
             {
                 "h": "¿I o II? Mientras o después",
-                "r": "La pregunta clave: ¿el sustantivo **hace** la acción y está pasando ahora? → **Partizip I**. ¿Le **hicieron** algo y ya está hecho (o, con verbos de *sein*, ya le pasó)? → **Partizip II**.",
+                "r": "Preguntate si la cosa lo está haciendo o si ya pasó. Está hirviendo, *koche**nd**es Wasser*. Ya hirvió, ***ge**kochtes Wasser*.",
                 "table": {"head": ["Partizip I (en curso, activo)", "Partizip II (terminado)"], "rows": [
                     ["die kochende Suppe (está hirviendo)", "die gekochte Suppe (ya está cocida)"],
                     ["die steigenden Preise (siguen subiendo)", "die gestiegenen Preise (ya subieron)"],
@@ -161,7 +161,7 @@ WEEK = {
                     ["Vorsicht, *kochendes* Wasser!", "¡Cuidado, agua hirviendo!"],
                     ["Zum Frühstück esse ich ein *gekochtes* Ei.", "En el desayuno como un huevo duro (cocido)."],
                 ],
-                "warn": "«El libro leído» no puede ser *das lesende Buch*: el libro no lee. Preguntate siempre quién hace la acción.",
+                "warn": "Mirá también quién lo hace. El libro no lee, así que no es *das lesende Buch*: es *das **gelesene** Buch*.",
                 "q": [
                     q("Completá: *Vorsicht, ___ Wasser!* (está hirviendo)", "kochendes", ["kochendes", "gekochtes", "kochende"],
                       why="Está hirviendo ahora: *kochend*. *gekochtes* es agua ya hervida. Y sin artículo, el neutro lleva *-es*."),
@@ -171,7 +171,8 @@ WEEK = {
             },
             {
                 "h": "Participios sustantivados",
-                "r": "Como cualquier adjetivo, el participio puede funcionar como **sustantivo**: lleva mayúscula, pero se declina **como adjetivo**. Por eso cambia según el artículo: *der Reisende*, pero *ein Reisender*. Muchos son palabras de todos los días.",
+                "r": "Un viajero es *ein **Reisender***, y un empleado, *ein **Angestellter***. Son adjetivos que se usan solos, con mayúscula, como *der Deutsche* en la semana 19.",
+                "p": ["La terminación sigue al artículo: ***der** Reisende*, ***ein** Reisende**r***, ***alle** Reisende**n***."],
                 "table": {"head": ["Con der / die", "Con ein / eine", "Plural", "Castellano"], "rows": [
                     ["der Reisende", "ein Reisender", "die Reisenden", "el viajero, el pasajero"],
                     ["der Vorsitzende", "ein Vorsitzender", "die Vorsitzenden", "el presidente (de una comisión)"],
@@ -186,8 +187,6 @@ WEEK = {
                     ["Der *Vorsitzende* eröffnet die Sitzung.", "El presidente abre la sesión."],
                     ["*Das Gesagte* bleibt unter uns.", "Lo dicho queda entre nosotros."],
                 ],
-                "warn": "*ein Angestellter*, pero *der Angestellte*: la terminación depende del artículo, igual que en *ein guter / der gute*. Y en plural sin artículo: *zwei Verletzte*, no «Verletzten». Pero *alle* funciona como *die*: *alle Reisenden*.",
-                "tip": "*die Studierenden* (de *studieren*) se usa mucho en las universidades porque incluye a hombres y mujeres sin decir *Studentinnen und Studenten*.",
                 "more": ["Es lo mismo que *der Deutsche / ein Deutscher* y *etwas Neues* de la semana 19: también *das Gesagte* (lo dicho), *etwas Unerwartetes* (algo inesperado)."],
                 "q": [
                     q("Completá: *Er ist ein ___.* (viajero)", "Reisender", ["Reisender", "Reisende", "Reisenden"],
@@ -198,7 +197,8 @@ WEEK = {
             },
             {
                 "h": "El participio que dice cómo",
-                "r": "Sin terminación y después del verbo, el participio funciona como **adverbio** y dice **cómo** se hace algo: *Sie kam lachend ins Zimmer*. Además, muchos participios ya son **adjetivos comunes**: *spannend, überraschend, überzeugend, auffallend, entscheidend*; *begeistert, verheiratet, interessiert, gespannt*.",
+                "r": "Suelto y sin terminación, dice cómo se hace algo: *sie kam **lachend** herein*, entró riéndose.",
+                "p": ["Muchos ya son adjetivos comunes: *spannend*, atrapante; *überraschend*, sorprendente; *überzeugend*, convincente."],
                 "ex": [
                     ["Das Kind lief *weinend* zu seiner Mutter.", "El chico corrió llorando hacia su mamá."],
                     ["*Lachend* sagte er: „Natürlich!“", "Riéndose, dijo: «¡Claro!»."],
@@ -206,7 +206,7 @@ WEEK = {
                     ["Der Film war *spannend*.", "La película fue atrapante."],
                     ["Ich bin *gespannt*, wie der Film endet.", "Tengo intriga por saber cómo termina la película."],
                 ],
-                "warn": "*spannend* (Partizip I: la película **genera** tensión) ≠ *gespannt* (Partizip II: **yo** estoy expectante). Es la misma lógica que *interessant* / *interessiert*: *Der Film ist spannend; ich bin gespannt*.",
+                "warn": "*Der Film ist **spannend***, la película atrapa. *Ich bin **gespannt***, estoy intrigado. El que lo causa y el que lo siente.",
                 "q": [
                     q("Completá: *Ich bin ___, wer gewinnt.*", "gespannt", ["gespannt", "spannend", "spannende"],
                       why="El que siente la intriga está *gespannt*. *spannend* es lo que la causa: una película, un partido."),
@@ -216,7 +216,7 @@ WEEK = {
             },
             {
                 "h": "Describir un cuadro o un barrio",
-                "r": "En la descripción de imágenes y de lugares, los participios te ahorran relativas. Combinalos con las palabras para ubicar: *im Vordergrund* (adelante), *im Hintergrund* (al fondo), *in der Mitte*, *links*, *rechts*, *oben*, *unten*.",
+                "r": "Para describir una imagen, decí dónde está cada cosa y qué hace: ***im Vordergrund** sieht man eine **sitzende** Frau*, adelante se ve una mujer sentada. Al fondo es *im Hintergrund*.",
                 "ex": [
                     ["*Im Vordergrund* sieht man eine *sitzende* Frau.", "Adelante se ve a una mujer sentada."],
                     ["Das Gemälde zeigt die *untergehende* Sonne.", "El cuadro muestra el sol poniéndose."],
@@ -224,7 +224,7 @@ WEEK = {
                     ["Auf dem Platz steht ein *restaurierter* Brunnen.", "En la plaza hay una fuente restaurada."],
                     ["Die *renovierte* Fassade fällt sofort auf.", "La fachada renovada llama la atención enseguida."],
                 ],
-                "warn": "«Sentada» describe una posición actual, no algo que alguien le hizo: es *eine sitzende Frau* (Partizip I). «*eine gesessene Frau*» no existe: *sitzen* no tiene objeto ni es un cambio de estado.",
+                "warn": "Nosotros decimos «sentada», como si le hubieran hecho algo. En alemán lo está haciendo ella: *sitze**nd***.",
                 "more": ["En la semana 36 el participio se estira con complementos: *die im Park spielenden Kinder* (los chicos que juegan en el parque). Todo va entre el artículo y el sustantivo."],
                 "q": [
                     q("Completá: *Im Vordergrund sieht man eine ___ Frau.*", "sitzende", ["sitzende", "gesessene", "sitzender"],
@@ -235,7 +235,7 @@ WEEK = {
             },
             {
              "h": "Lugar: Ort, Platz, Stelle",
-             "r": "«Lugar» son tres palabras. ***der Ort*** es un punto del mapa: un pueblo, una ciudad. ***der Platz*** es espacio para alguien o algo: un asiento, lugar en la valija, y también la plaza. ***die Stelle*** es un punto exacto, que se señala con el dedo; y también un puesto de trabajo.",
+             "r": "*Ort* es un lugar del mapa, un pueblo. *Platz* es espacio para sentarse o meter algo, y también la plaza. *Stelle* es un punto que se señala, como en un texto, y también un puesto de trabajo.",
              "table": {
               "head": [
                "Palabra",
@@ -283,8 +283,7 @@ WEEK = {
                "Consiguió un trabajo nuevo."
               ]
              ],
-             "warn": "«Yo, en tu lugar» va con *Stelle*: *An deiner Stelle würde ich warten*. *An deinem Platz* sería sentado en tu silla.",
-             "tip": "Preguntate qué hacés con el lugar: lo buscás en el mapa (*Ort*), lo ocupás (*Platz*) o lo señalás (*Stelle*).",
+             "warn": "«Yo en tu lugar» es *an deiner **Stelle***.",
              "q": [
               {
                "prompt": "«¿Hay lugar para uno más?»",

@@ -27,7 +27,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "durch, für, gegen, ohne, um",
-                "r": "Estas cinco preposiciones van **siempre con acusativo**. Como en todo acusativo, el cambio se ve sobre todo en el masculino: *der → den, ein → einen, mein → meinen*.",
+                "r": "Estas cinco llevan siempre acusativo, haya movimiento o no: *für **meinen** Bruder*, *durch **den** Park*, *ohne **einen** Schirm*. Como siempre, se nota solo en el masculino.",
+                "p": ["Nuestro «por» se reparte. «Paso por el parque» es ***durch** den Park*. «Gracias por la carta» es *danke **für** den Brief*. «Diez euros por persona» es *zehn Euro **pro** Person*."],
                 "table": {"head": ["Preposición", "Significado", "Ejemplo"], "rows": [
                     ["durch", "por, a través de", "Wir gehen durch den Park."],
                     ["für", "para, por", "Das Paket ist für meinen Vater."],
@@ -41,8 +42,7 @@ WEEK = {
                     ["Kaffee *ohne* Zucker, bitte.", "Café sin azúcar, por favor."],
                     ["Die Post ist gleich *um die* Ecke.", "El correo está a la vuelta de la esquina."],
                 ],
-                "tip": "Memotecnia: **DOGFU** (*durch, ohne, gegen, für, um*).",
-                "warn": "*ohne* casi nunca lleva artículo con cosas generales: *ohne Zucker, ohne Geld*. Y «por» no siempre es *für*: «paso **por** el parque» es *durch den Park*; «diez euros **por** persona» es *zehn Euro **pro** Person*; *für* es «por» solo en el sentido de «a cambio de» o «en favor de»: *Danke für den Brief*.",
+                "tip": "Para acordarte de las cinco, armá una palabra con las iniciales: **DOGFU**.",
                 "more": [
                     "*bis* (hasta) también va con acusativo, pero casi siempre **sin artículo**: *bis Freitag, bis 2030, bis Berlin, bis morgen*. Si hace falta artículo, se le suma *zu* y manda el dativo: *bis **zum** Bahnhof, bis **zur** Ampel, bis **zum** 1. Mai*.",
                 ],
@@ -57,7 +57,7 @@ WEEK = {
             },
             {
                 "h": "Con pronombres: für mich, ohne dich",
-                "r": "Con pronombres también va **acusativo**: *mich, dich, ihn, sie, es, uns, euch, sie, Sie*. Es la misma serie que usás como objeto directo.",
+                "r": "«Para mí» es *für **mich***, y «sin vos», *ohne **dich***. Son las mismas palabras de «me ve» y «te ve»: *er sieht mich*, *für mich*.",
                 "table": {"head": ["Nominativo", "Acusativo", "Ejemplo"], "rows": [
                     ["ich", "mich", "Ist der Brief für mich?"],
                     ["du", "dich", "Ich gehe nicht ohne dich."],
@@ -71,7 +71,7 @@ WEEK = {
                     ["Ist das Paket *für mich*? – Ja, *für dich*!", "¿El paquete es para mí? – ¡Sí, para vos!"],
                     ["Ohne *ihn* geht es nicht.", "Sin él no se puede."],
                 ],
-                "warn": "«Para mí» no es «für mir»: *für* es acusativo, siempre *für mich*. Y en castellano «conmigo» es una sola palabra; en alemán es *mit mir* (dativo, parte 2).",
+                "warn": "*Für mir* suena parecido a «para mí» y está mal.",
                 "q": [
                     q("Completá: *Ich mache das für ___.* (vos)", "dich", ["dich", "dir", "du"],
                       why="*für* pide acusativo: *dich*. *dir* es dativo."),
@@ -81,7 +81,8 @@ WEEK = {
             },
             {
                 "h": "aus, bei, mit, nach, seit, von, zu",
-                "r": "Estas siete van **siempre con dativo**, haya movimiento o no: *der/das → dem, die → der, plural → den (+ -n)*.",
+                "r": "Estas siete llevan siempre dativo, aunque te estés moviendo: *mit **dem** Zug*, *von **meiner** Oma*, *bei **meinen** Eltern*.",
+                "p": ["Hay una más, *gegenüber*, enfrente de: *gegenüber **dem** Bahnhof*. Con *mir* o *dir* va detrás: *sie sitzt **mir gegenüber***."],
                 "table": {"head": ["Preposición", "Significado", "Ejemplo"], "rows": [
                     ["aus", "de (origen), salir de", "Sie kommt aus der Schweiz. · Er geht aus dem Haus."],
                     ["bei", "en lo de, en (empresa), cerca de", "Ich bin beim Arzt. · Er arbeitet bei der Bank."],
@@ -96,7 +97,7 @@ WEEK = {
                     ["*Nach der* Arbeit gehe ich *zur* Bank.", "Después del trabajo voy al banco."],
                     ["Kann ich *mit der* Karte bezahlen?", "¿Puedo pagar con tarjeta?"],
                 ],
-                "tip": "Se canta con la melodía de «El Danubio azul»: *aus-bei-mit, nach-seit-von-zu*. Y *gegenüber* (enfrente de) también va con dativo: *Die Post ist gegenüber **dem** Bahnhof*. Con pronombre va **detrás**: *Sie sitzt **mir gegenüber*** (está sentada enfrente mío), nunca «gegenüber mir».",
+                "tip": "Se cantan con la melodía de «El Danubio azul»: *aus-bei-mit, nach-seit-von-zu*.",
                 "warn": "«Vivo con mis padres» (en su casa) es *bei meinen Eltern*, no «mit»: *mit* es compañía, *bei* es «en lo de».",
                 "q": [
                     q("Completá: *Ich fahre mit ___ Zug.*", "dem", ["dem", "den", "der"],
@@ -109,7 +110,8 @@ WEEK = {
             },
             {
                 "h": "zum, zur, beim, vom · zu o nach",
-                "r": "Algunas se pegan al artículo: ***zu dem → zum***, ***zu der → zur***, ***bei dem → beim***, ***von dem → vom***. Para «ir a», *zu* va con **personas y lugares** (el banco, el médico, la estación) y *nach* con **ciudades, países sin artículo** y la expresión ***nach Hause***.",
+                "r": "Cuatro se pegan al artículo: *zu dem*, ***zum***; *zu der*, ***zur***; *bei dem*, ***beim***; *von dem*, ***vom***.",
+                "p": ["«Ir a» tiene dos. *Nach* va con ciudades y países: ***nach** Madrid*. *Zu* va con personas y lugares de la ciudad: ***zum** Arzt*, ***zur** Post*."],
                 "table": {"head": ["¿Adónde?", "Alemán"], "rows": [
                     ["al médico", "zum Arzt"],
                     ["al correo", "zur Post"],
@@ -124,7 +126,7 @@ WEEK = {
                     ["Wir sind *beim* Bäcker.", "Estamos en la panadería."],
                     ["Um sechs gehe ich *nach Hause*; um sieben bin ich *zu Hause*.", "A las seis me voy a casa; a las siete estoy en casa."],
                 ],
-                "warn": "*nach Hause* (adónde: a casa) y *zu Hause* (dónde: en casa) son fijas y van sin artículo. «Ich gehe zu Hause» está mal: es *nach Hause*.",
+                "warn": "«Voy a casa» es ***nach** Hause*. «Estoy en casa», ***zu** Hause*.",
                 "more": ["Países con artículo usan *in*: *in die Schweiz, in die USA* (semana 12)."],
                 "q": [
                     q("Completá: *Ich gehe ___ Post.*", "zur", ["zur", "zum", "nach"],
@@ -137,7 +139,7 @@ WEEK = {
             },
             {
                 "h": "aus o von",
-                "r": "Las dos son «de». ***aus*** = el **origen** (de qué país o ciudad sos) o salir **de adentro** de algo. ***von*** = **de parte de quién**, o venir de una persona o un lugar puntual.",
+                "r": "Las dos son «de». *Aus* es de dónde sos, o salir de adentro de algo: *ich komme **aus** Uruguay*. *Von* es de parte de quién, o desde qué punto: *ein Brief **von** meiner Schwester*.",
                 "ex": [
                     ["Ich komme *aus* Argentinien, *aus* Rosario.", "Soy de Argentina, de Rosario."],
                     ["Er nimmt das Geld *aus der* Tasche.", "Saca la plata del bolso."],
@@ -145,8 +147,7 @@ WEEK = {
                     ["Das ist eine Mail *von meinem* Chef.", "Es un mail de mi jefe."],
                     ["Der Zug fährt *von* Hamburg *nach* München.", "El tren va de Hamburgo a Múnich."],
                 ],
-                "warn": "En castellano todo es «de», y además «de» marca el dueño («el auto de mi papá»). En alemán coloquial se dice *das Auto von meinem Vater*, pero nunca «aus»: *aus* es solo origen o salida.",
-                "tip": "Pares útiles: *aus … nach* (de un país a otro) y *von … zu* (de una persona o lugar a otro): *von der Arbeit zum Supermarkt*.",
+                "warn": "Para decir de quién es algo, *von*, nunca *aus*: *das Auto **von** meinem Vater*.",
                 "q": [
                     q("«Soy de Uruguay.»", "Ich komme aus Uruguay.", ["Ich komme aus Uruguay.", "Ich komme von Uruguay.", "Ich komme nach Uruguay."],
                       why="De dónde sos es *aus*. *von* dice quién manda algo o de qué punto salís."),
@@ -156,7 +157,9 @@ WEEK = {
             },
             {
                 "h": "seit + presente",
-                "r": "*seit* (dativo) dice **desde cuándo** pasa algo que **todavía sigue**. Va con **presente**, igual que nuestro «hace»: «vivo acá **hace** tres años» = *Ich wohne **seit** drei Jahren hier*. En dativo plural, el sustantivo suma **-n**: *seit drei Tag**en***, *seit zwei Monat**en***.",
+                "r": "*Seit* es «hace» o «desde hace», para algo que todavía sigue. Va con presente, igual que en castellano: *ich **wohne seit** drei Jahren hier*, vivo acá hace tres años.",
+                "p": ["Si algo pasó y terminó, «hace» es *vor*: ***vor** drei Jahren bin ich gekommen*, llegué hace tres años.",
+                 "Las dos llevan dativo, y en plural la palabra suma una *-n*: *seit drei Tage**n***."],
                 "table": {"head": ["Castellano", "Alemán"], "rows": [
                     ["desde hace un año", "seit einem Jahr"],
                     ["desde hace una semana", "seit einer Woche"],
@@ -170,8 +173,7 @@ WEEK = {
                     ["Ich *habe* *seit* zwei Monaten ein Konto bei der Sparkasse.", "Tengo cuenta en la Sparkasse desde hace dos meses."],
                     ["Sie *wartet* schon *seit* einer Stunde am Schalter.", "Hace una hora que espera en la ventanilla."],
                 ],
-                "warn": "No uses Perfekt: «Ich habe seit drei Jahren hier gewohnt» está mal si todavía vivís ahí: es *Ich wohne seit drei Jahren hier*. Y no confundas *seit* (algo que sigue) con *vor* (algo terminado): *vor drei Jahren bin ich gekommen* = **llegué** hace tres años.",
-                "tip": "*seit* (desde) y *seid* (ihr seid) suenan igual: *seit* con t es tiempo.",
+                "tip": "*Seit*, con *t*, es de tiempo. *Seid*, con *d*, es «ustedes son».",
                 "q": [
                     q("«Vivo en Graz hace dos años.»", "Ich wohne seit zwei Jahren in Graz.", ["Ich wohne seit zwei Jahren in Graz.", "Ich wohne vor zwei Jahren in Graz.", "Ich habe seit zwei Jahren in Graz gewohnt."],
                       why="Todavía vivís ahí: *seit*, y el verbo en presente. *vor zwei Jahren* es algo que pasó y terminó."),
@@ -181,7 +183,7 @@ WEEK = {
             },
             {
                 "h": "Bank, Post, Amt: los trámites",
-                "r": "En el banco abrís una cuenta (*ein Konto eröffnen*), sacás plata del cajero (*Geld am Geldautomaten abheben*) y transferís (*Geld überweisen*). En el correo mandás cartas y paquetes. En la oficina pública (*das Amt, das Bürgeramt*) llenás formularios y firmás.",
+                "r": "En el banco abrís una cuenta, *ein Konto eröffnen*; sacás plata, *Geld abheben*; y transferís, *Geld überweisen*. En la oficina pública, *das Amt*, llenás un formulario, *ein Formular ausfüllen*, y firmás, *unterschreiben*.",
                 "ex": [
                     ["Ich möchte *ein Konto eröffnen*. Was brauche ich dafür?", "Quiero abrir una cuenta. ¿Qué necesito?"],
                     ["Ich muss die Miete *überweisen*.", "Tengo que transferir el alquiler."],
@@ -189,7 +191,7 @@ WEEK = {
                     ["Bitte *füllen* Sie das Formular *aus* und *unterschreiben* Sie hier.", "Por favor, llene el formulario y firme acá."],
                     ["Ohne *Ausweis* geht es leider nicht.", "Sin documento, lamentablemente, no se puede."],
                 ],
-                "warn": "*ausfüllen* (llenar un formulario) es separable: *Ich fülle das Formular aus*. *unterschreiben* (firmar) **no** se separa: *Ich unterschreibe hier*, Perfekt *Ich habe unterschrieben*.",
+                "warn": "*Ausfüllen* se parte: *ich **fülle** das Formular **aus***. *Unterschreiben* no: *ich **unterschreibe** hier*.",
                 "more": [
                     "*der Schalter* = la ventanilla; *die Gebühr* = el arancel; *die Briefmarke* = la estampilla.",
                     "Al mudarte a Alemania tenés que registrar tu domicilio en el *Bürgeramt*: *sich anmelden*.",
@@ -203,7 +205,7 @@ WEEK = {
             },
             {
                 "h": "Wohin? Wo? Woher? La tabla de tres columnas",
-                "r": "Para lugares, el alemán hace **tres preguntas** y cada una tiene su preposición: **adónde** vas, **dónde** estás y **de dónde** venís. Elegís la fila según el tipo de lugar.",
+                "r": "Cada lugar tiene su trío: adónde vas, dónde estás y de dónde venís. Con una persona es ***zu** Ana*, ***bei** Ana*, ***von** Ana*. Con una ciudad, ***nach** Berlin*, ***in** Berlin*, ***aus** Berlin*.",
                 "table": {"head": ["Tipo de lugar", "Wohin? (adónde)", "Wo? (dónde)", "Woher? (de dónde)"], "rows": [
                     ["ciudad, país sin artículo", "nach Spanien", "in Spanien", "aus Spanien"],
                     ["persona, médico, negocio", "zum Arzt, zu Ana", "beim Arzt, bei Ana", "vom Arzt, von Ana"],
@@ -217,8 +219,7 @@ WEEK = {
                     ["Meine Großeltern wohnen *auf dem* Land.", "Mis abuelos viven en el campo."],
                     ["Am Samstag gehen wir *auf eine* Party.", "El sábado vamos a una fiesta."],
                 ],
-                "warn": "En castellano decís «voy **a** lo de Ana», «estoy **en** lo de Ana», «vengo **de** lo de Ana»: tres preposiciones. En alemán también son tres, pero no se traducen una por una: *zu Ana, bei Ana, von Ana*. «Ich bin zu Ana» o «Ich gehe bei Ana» están mal.",
-                "tip": "*auf* va con eventos y con lugares abiertos o «de superficie»: *auf eine Party, auf den Markt, auf dem Land, auf der Straße, auf die Bank* (al banco, coloquial). *aufs Amt* también es muy común.",
+                "tip": "*Auf* va con fiestas, con el mercado y con el campo: *auf eine Party*, *auf den Markt*, *auf dem Land*.",
                 "q": [
                     q("Completá: *Ich komme gerade ___ Arzt.* (de dónde)", "vom", ["vom", "beim", "zum"],
                       why="Venir de una persona es *von*: *von dem Arzt*, *vom Arzt*. *beim* es estar ahí, y *zum*, ir."),
@@ -230,7 +231,7 @@ WEEK = {
             },
             {
                 "h": "¿Cuándo? ¿Desde cuándo? ¿Por cuánto tiempo?",
-                "r": "Las preposiciones de tiempo se reparten así. Las de esta semana (*seit, ab, vor, in*) van con **dativo**; *für* y *bis*, con acusativo.",
+                "r": "Pensalas en una línea. *Vor* es hace, para atrás. *Seit*, desde entonces hasta hoy. *Ab*, a partir de. *In*, dentro de. *Bis*, hasta. Y cuánto pensás quedarte, *für*.",
                 "table": {"head": ["Pregunta", "Alemán", "Ejemplo", "Castellano"], "rows": [
                     ["¿cuándo? (día, parte del día)", "am", "am Montag, am Abend", "el lunes, a la noche"],
                     ["¿a qué hora?", "um", "um acht Uhr", "a las ocho"],
@@ -249,8 +250,7 @@ WEEK = {
                     ["*Ab* Montag arbeite ich hier.", "A partir del lunes trabajo acá."],
                     ["Das Büro ist *bis* Freitag geschlossen.", "La oficina está cerrada hasta el viernes."],
                 ],
-                "warn": "«Dentro de tres días» es *in drei Tagen*, no «nach drei Tagen» (eso es «a los tres días», contando algo pasado). Y para «por dos semanas» con algo **planeado** va *für*; con algo que ya duró, *zwei Wochen lang* o directamente *zwei Wochen*: *Ich war zwei Wochen in Chile*.",
-                "tip": "Pensalo como una línea: *vor* (atrás) – *seit* (de atrás hasta ahora) – *ab* (de ahora o de un punto en adelante) – *in* (adelante) – *bis* (hasta ahí).",
+                "warn": "«Dentro de tres días» es ***in** drei Tagen*. *Nach drei Tagen* es «a los tres días», contando algo que ya pasó.",
                 "q": [
                     q("«Vuelvo dentro de una semana.»", "Ich komme in einer Woche zurück.", ["Ich komme in einer Woche zurück.", "Ich komme nach einer Woche zurück.", "Ich komme vor einer Woche zurück."],
                       why="«Dentro de», hacia adelante, es *in*. *vor einer Woche* es hace una semana."),
@@ -262,7 +262,7 @@ WEEK = {
             },
             {
                 "h": "¿Lista de acusativo o de dativo?",
-                "r": "Ahora mezclá las dos listas. Primero elegís la **preposición** por el significado; después, el **caso** lo decide la preposición. *für* y *mit* parecen parecidas, pero una es acusativo y la otra dativo.",
+                "r": "Primero elegí la palabra por lo que querés decir. Después fijate en qué lista está, y esa lista decide: *für **meine** Freundin*, *mit **meiner** Freundin*.",
                 "table": {"head": ["Acusativo", "Dativo"], "rows": [
                     ["für meinen Bruder (para)", "mit meinem Bruder (con)"],
                     ["ohne meine Freundin (sin)", "mit meiner Freundin (con)"],
@@ -273,7 +273,7 @@ WEEK = {
                     ["Ich kaufe Blumen *für meine* Freundin und gehe *mit meiner* Freundin essen.", "Compro flores para mi novia y salgo a comer con mi novia."],
                     ["Ich fahre nie *ohne meinen* Hund, immer *mit meinem* Hund.", "Nunca viajo sin mi perro, siempre con mi perro."],
                 ],
-                "warn": "«Para mí» y «conmigo» parecen de la misma familia, pero no: *für mich* (acusativo) y *mit mir* (dativo).",
+                "warn": "Las que más se cruzan son «para mí», *für **mich***, y «conmigo», *mit **mir***.",
                 "q": [
                     q("Completá: *Ich gehe mit ___ Bruder ins Kino.*", "meinem", ["meinem", "meinen", "mein"],
                       why="*mit* está en la lista del dativo: *meinem Bruder*."),

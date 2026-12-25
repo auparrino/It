@@ -28,7 +28,8 @@ WEEK = {
         "blocks": [
             {
                 "h": "konnte, musste, durfte",
-                "r": "Los modales forman el Präteritum con **-te** y **pierden la diéresis**: *können → konnte*, *müssen → musste*, *dürfen → durfte*, *mögen → mochte*. Como todos los verbos en Präteritum, ***ich* y *er/sie/es* son iguales** y no llevan terminación propia.",
+                "r": "«Podía» es *ich **konnte***, y «tenía que», *ich **musste***. Los verbos como *können* hacen el pasado con *-te* y pierden los dos puntitos.",
+                "p": ["Este pasado se llama *Präteritum*. *Ich* y *er* son siempre iguales: *ich konnte*, *er konnte*."],
                 "table": {"head": ["Persona", "können", "müssen", "dürfen", "wollen", "sollen", "mögen"], "rows": [
                     ["ich", "konnte", "musste", "durfte", "wollte", "sollte", "mochte"],
                     ["du", "konntest", "musstest", "durftest", "wolltest", "solltest", "mochtest"],
@@ -43,8 +44,8 @@ WEEK = {
                     ["Ich *durfte* abends nie fernsehen.", "A la noche nunca me dejaban mirar tele."],
                     ["Mein Bruder *wollte* immer Fußballspieler werden.", "Mi hermano siempre quería ser futbolista."],
                 ],
-                "warn": "Nada de diéresis: «könnte» y «müsste» existen, pero son otra cosa (el condicional, «podría», «tendría que», semana 25). El pasado es *konnte*, *musste*.",
-                "tip": "*möchte* no tiene pasado propio: «quería» se dice con *wollen*: *Ich wollte ein Eis* (quería un helado).",
+                "warn": "Con los puntitos es otra cosa: *ich k**ö**nnte* es «podría», y lo ves en la semana 25.",
+                "tip": "«Quería» es *ich **wollte***: *ich wollte ein Eis*.",
                 "q": [
                     q("Pasado de *ich kann*:", "ich konnte", ["ich konnte", "ich könnte", "ich kannte"],
                       why="En pasado el modal pierde la diéresis: *konnte*. *könnte* es «podría», y *kannte*, «conocía»."),
@@ -56,7 +57,7 @@ WEEK = {
             },
             {
                 "h": "El modal en pasado, en la oración",
-                "r": "El modal va en **posición 2** y el infinitivo **al final**, como en presente. Con los modales, el alemán usa el **Präteritum también hablando**: el Perfekt (*Ich habe arbeiten müssen*) existe pero casi no se oye.",
+                "r": "Va en su lugar de siempre, segundo, y el otro verbo al final: *ich **musste** gestern **arbeiten***, ayer tuve que trabajar. Con estos verbos se usa este pasado también al hablar.",
                 "ex": [
                     ["Gestern *musste* ich lange *arbeiten*.", "Ayer tuve que trabajar hasta tarde."],
                     ["Warum *konntest* du nicht *kommen*? – Ich *war* krank.", "¿Por qué no pudiste venir? – Estaba enfermo."],
@@ -64,8 +65,8 @@ WEEK = {
                     ["Ich *wollte* dich *anrufen*, aber ich *hatte* keine Zeit.", "Te quería llamar, pero no tuve tiempo."],
                     ["Als Kind *mochte* ich keinen Spinat.", "De chico no me gustaba la espinaca."],
                 ],
-                "warn": "En la subordinada el modal se va al final como siempre: *…, weil ich lernen **musste***. Y *sollte* puede ser pasado («tenía que») o consejo («debería»); el contexto lo aclara.",
-                "tip": "*mochte* casi siempre va con sustantivo, no con infinitivo: *Ich mochte die Schule* (me gustaba la escuela).",
+                "warn": "Detrás de *weil* o *dass*, al final de todo: *weil ich lernen **musste***.",
+                "tip": "*Mochte* va casi siempre con una cosa: *ich **mochte** die Schule*, me gustaba la escuela.",
                 "q": [
                     q("¿Cuál es la más natural hablando?", "Ich musste gestern arbeiten.", ["Ich musste gestern arbeiten.", "Ich habe gestern arbeiten gemusst.", "Ich musste gestern gearbeitet."],
                       why="Los modales cuentan el pasado con *musste, konnte*, y el otro verbo sigue en infinitivo, *arbeiten*."),
@@ -75,7 +76,8 @@ WEEK = {
             },
             {
                 "h": "Verbos regulares: -te",
-                "r": "Los verbos regulares agregan **-te** a la raíz, igual que los modales. Si la raíz termina en *-t* o *-d* (o en *-n* tras otra consonante que no sea *l*, *r* o *h*, como *öffnen*; pero *lernen → lernte*), va una **e de apoyo**: *arbeiten → arbeitete*, *öffnen → öffnete*. No cambia nada más.",
+                "r": "Los verbos regulares también suman *-te*: *ich spiel**te***, *er lern**te***, *wir wohn**ten***.",
+                "p": ["Si el verbo ya termina en *t* o *d*, se mete una *e* para poder decirlo: *arbeit**e**te*. Con *öffnen* también: *öffn**e**te*."],
                 "table": {"head": ["Persona", "spielen", "wohnen", "arbeiten"], "rows": [
                     ["ich", "spielte", "wohnte", "arbeitete"],
                     ["du", "spieltest", "wohntest", "arbeitetest"],
@@ -90,7 +92,7 @@ WEEK = {
                     ["Mein Vater *arbeitete* in einer Fabrik.", "Mi papá trabajaba en una fábrica."],
                     ["Wir *kletterten* auf jeden Baum.", "Nos subíamos a todos los árboles."],
                 ],
-                "warn": "*-te* es solo para regulares: «gehte» o «kommte» no existen. Si el participio termina en *-t* (*gespielt*), el Präteritum lleva *-te*; si termina en *-en* (*gegangen*), es irregular.",
+                "warn": "Es solo para los regulares. *Gehen* no hace *gehte*. Acordate del pasado con *haben*: si era *gespiel**t***, va *-te*; si era *gegang**en***, es de los otros.",
                 "q": [
                     q("Pasado de *er lernt*:", "er lernte", ["er lernte", "er lernt", "er lernten"],
                       why="El pasado regular lleva *-te*, y con *er* nada más: *er lernte*. *lernten* es de *wir* o *sie*."),
@@ -100,7 +102,9 @@ WEEK = {
             },
             {
                 "h": "Verbos irregulares frecuentes",
-                "r": "Los irregulares **cambian la vocal** y no llevan *-te*. Con *ich* y *er* no tienen terminación (*ich ging, er ging*); el resto, las de siempre (*du gingst, wir gingen*). Hay que aprenderlos de memoria, pero son pocos los que se usan todo el tiempo. Unos pocos, los «mixtos», cambian la vocal **y** llevan *-te*.",
+                "r": "Los irregulares cambian la vocal y no llevan *-te*: *gehen*, *ich **ging***; *kommen*, *ich **kam***; *schreiben*, *ich **schrieb***. Con *ich* y *er* no se agrega nada.",
+                "p": ["Hay que aprenderlos, pero los que se usan son pocos. Decilos de a tres, como una cantinela: *gehen, ging, gegangen*.",
+                 "Unos pocos hacen las dos cosas, cambian la vocal y suman *-te*: *wissen*, *ich **wusste***; *bringen*, *ich **brachte***."],
                 "table": {"head": ["Infinitivo", "Präteritum", "Perfekt"], "rows": [
                     ["gehen", "ging", "ist gegangen"],
                     ["kommen", "kam", "ist gekommen"],
@@ -142,8 +146,7 @@ WEEK = {
                     ["Meine Oma *las* uns jeden Abend ein Märchen vor.", "Mi abuela nos leía un cuento todas las noches."],
                     ["Ich *wusste* nicht, dass du hier wohnst.", "No sabía que vivías acá."],
                 ],
-                "warn": "*es gab* es «había» o «hubo» (el pasado de *es gibt*), no «dio»: *Früher gab es hier keinen Supermarkt* = antes acá no había supermercado. Y *gehte*, *kommte* no existen: *ich ging, er kam* (verbos irregulares).",
-                "tip": "A veces el Präteritum comparte la vocal con el participio (*bleiben – blieb – geblieben*) y a veces no (*finden – fand – gefunden*): aprendelos siempre de a tres.",
+                "warn": "*Es **gab*** es «había» o «hubo», aunque *geben* sea «dar».",
                 "more": [
                     "Hay familias que ayudan a memorizar: ***ei → ie*** (*bleiben – blieb, schreiben – schrieb*); ***i → a*** (*finden – fand, trinken – trank, beginnen – begann*); ***e → a*** (*sprechen – sprach, nehmen – nahm, treffen – traf*); ***a / au / u → ie*** (*schlafen – schlief, laufen – lief, rufen – rief*); ***ie → o*** (*fliegen – flog, verlieren – verlor, schließen – schloss*).",
                     "*ziehen* con *sein* es mudarse (*Er ist nach Paris gezogen*); con *haben*, tirar de algo. En el Präteritum los dos son *zog*.",
@@ -161,7 +164,8 @@ WEEK = {
             },
             {
                 "h": "¿Perfekt o Präteritum?",
-                "r": "Los dos son «pasado» y casi siempre significan lo mismo. La diferencia es de **estilo**: hablando se usa el **Perfekt** (*Ich bin gegangen*); escribiendo un relato, una biografía o una noticia, el **Präteritum** (*Ich ging*). Excepción: ***sein, haben*, los modales y *es gab*** van en Präteritum también al hablar.",
+                "r": "Los dos cuentan lo mismo. Al hablar, el de *haben* y *sein*, el Perfekt: *ich **bin gegangen***. Al escribir un cuento o una noticia, el Präteritum: *ich **ging***.",
+                "p": ["Hay excepciones que van en Präteritum también al hablar: *ich war*, *ich hatte*, *ich konnte*, *es gab*."],
                 "table": {"head": ["Hablando (un mail, una charla)", "Escribiendo (un cuento, una biografía)"], "rows": [
                     ["Ich bin nach Hause gegangen.", "Ich ging nach Hause."],
                     ["Wir haben Fußball gespielt.", "Wir spielten Fußball."],
@@ -172,7 +176,7 @@ WEEK = {
                     ["Es *war* einmal ein König, der *hatte* drei Töchter.", "Había una vez un rey que tenía tres hijas."],
                     ["Gestern *bin* ich ins Kino *gegangen*, aber der Film *war* langweilig.", "Ayer fui al cine, pero la película era aburrida."],
                 ],
-                "warn": "En castellano elegís entre «jugaba» (costumbre) y «jugué» (una vez). El alemán **no** hace esa diferencia: *Wir spielten* (o *haben gespielt*) sirve para las dos. La costumbre se marca con palabras: *immer, oft, jeden Tag, früher*.",
+                "warn": "Nosotros elegimos entre «jugaba» y «jugué». El alemán no: *ich spielte* es las dos cosas. Si era costumbre, lo aclara otra palabra, *immer* o *jeden Tag*.",
                 "more": ["En el sur de Alemania, Austria y Suiza el Präteritum casi no se usa al hablar; en el norte se oye un poco más."],
                 "q": [
                     q("Escribís un cuento. ¿Qué forma usás?", "Er öffnete die Tür.", ["Er öffnete die Tür.", "Er hat die Tür geöffnet.", "Er hatte die Tür geöffnet."],
@@ -183,15 +187,15 @@ WEEK = {
             },
             {
                 "h": "als: una vez en el pasado",
-                "r": "***als*** (cuando) es para algo que pasó **una sola vez** en el pasado o para **un período** que no se repite (la infancia, el año en que viviste en Bonn). Es subordinada: **verbo al final**.",
+                "r": "«Cuando», para algo que pasó una sola vez o en una sola época, es *als*: ***als** ich klein **war***, cuando era chico. El verbo va al final.",
+                "p": ["Probá con «en la época en que» o «el día que». Si entra, es *als*."],
                 "ex": [
                     ["*Als* ich klein *war*, wohnten wir in Mar del Plata.", "Cuando era chico, vivíamos en Mar del Plata."],
                     ["*Als* ich sechs Jahre alt *war*, kam ich in die Schule.", "Cuando tenía seis años, empecé la escuela."],
                     ["Ich war sehr froh, *als* du *angerufen hast*.", "Me puse muy contento cuando me llamaste."],
                     ["*Als* wir in Berlin *ankamen*, regnete es.", "Cuando llegamos a Berlín, llovía."],
                 ],
-                "warn": "*als* ya lo conocés de *größer als* (más grande que). Acá es otra palabra: «cuando», con el verbo al final. Si la oración de *als* va primero, el verbo de la principal va enseguida: *Als ich klein war, **wohnten** wir…*",
-                "tip": "Prueba: si podés decir «en la época en que» o «el día que», es *als*.",
+                "warn": "Es la misma palabra de *größer als*, con otro trabajo.",
                 "q": [
                     q("Completá: *___ ich zehn war, bekam ich ein Fahrrad.*", "Als", ["Als", "Wenn", "Wann"],
                       why="Fue una sola época, tenías diez años: *als*. *wenn* sería cada vez, y *wann* solo pregunta."),
@@ -201,7 +205,8 @@ WEEK = {
             },
             {
                 "h": "wenn: cada vez que",
-                "r": "***wenn*** en el pasado es para algo que se **repetía**: «cada vez que», «siempre que». Muchas veces va con *immer* o *jedes Mal*. Y en **presente y futuro**, «cuando» es siempre *wenn* (semana 18), se repita o no.",
+                "r": "Si algo del pasado se repetía, «cuando» es *wenn*: *immer **wenn** ich Angst **hatte***, cada vez que tenía miedo.",
+                "p": ["Para lo que pasa ahora o va a pasar, es siempre *wenn*, se repita o no. La elección entre *als* y *wenn* es solo para el pasado."],
                 "table": {"head": ["Situación", "Conector", "Ejemplo"], "rows": [
                     ["pasado, una vez", "als", "Als ich nach Wien kam, kannte ich niemanden."],
                     ["pasado, un período", "als", "Als ich Student war, hatte ich wenig Geld."],
@@ -213,8 +218,8 @@ WEEK = {
                     ["*Jedes Mal, wenn* es *regnete*, spielten wir drinnen.", "Cada vez que llovía, jugábamos adentro."],
                     ["*Wenn* ich frech *war*, durfte ich nicht fernsehen.", "Cuando me portaba mal, no podía mirar tele."],
                 ],
-                "warn": "En castellano todo es «cuando». En alemán, si es **una vez en el pasado** y ponés *wenn*, suena a «cada vez que»: «Wenn ich dich kennengelernt habe» está mal; es *Als ich dich kennengelernt habe*. Y *wann* solo pregunta: *Wann bist du gekommen?*",
-                "tip": "Prueba: si podés poner «cada vez que», es *wenn*.",
+                "warn": "*Wann* solo pregunta: ***wann** bist du gekommen?*",
+                "tip": "Probá con «cada vez que». Si entra, es *wenn*.",
                 "q": [
                     q("Completá: *Immer ___ ich Angst hatte, schlief ich bei meinen Eltern.*", "wenn", ["wenn", "als", "wann"],
                       why="*Immer* lo dice: pasaba cada vez, así que *wenn*. *als* es para una sola vez."),
@@ -226,14 +231,14 @@ WEEK = {
             },
             {
                 "h": "Erinnerungen erzählen: contar la infancia",
-                "r": "Para ordenar el relato, usá marcadores de tiempo: ***früher*** (antes, en general), ***damals*** (en aquel momento, entonces), ***als Kind*** (de chico), ***mit zehn Jahren*** (a los diez años). Van en la posición 1 y empujan el verbo detrás: *Damals **gab** es…*",
+                "r": "Cuatro palabras para empezar: *früher*, antes; *damals*, en ese entonces; *als Kind*, de chico; *mit zehn Jahren*, a los diez. Van primero, y enseguida el verbo: ***damals gab** es kein Internet*.",
                 "ex": [
                     ["*Früher* war alles anders: Wir hatten kein Handy und spielten den ganzen Tag draußen.", "Antes todo era distinto: no teníamos celular y jugábamos todo el día afuera."],
                     ["*Damals* wohnten wir noch auf dem Land, weit weg von der nächsten Stadt.", "En aquel momento todavía vivíamos en el campo, lejos de la ciudad más cercana."],
                     ["*Mit zehn Jahren* durfte ich zum ersten Mal allein mit dem Bus fahren.", "A los diez años me dejaron viajar solo en colectivo por primera vez."],
                     ["Ich bin in Córdoba *aufgewachsen*, aber meine Eltern kamen aus Italien.", "Me crié en Córdoba, pero mis padres venían de Italia."],
                 ],
-                "warn": "*früher* = «antes» en general (comparado con ahora); *damals* = «en ese momento» del que estás hablando. «Antes de comer» no es *früher*: es *vor dem Essen*.",
+                "warn": "*Früher* es «antes, no como ahora». «Antes de comer» es ***vor** dem Essen*.",
                 "more": ["*aufwachsen* (criarse) es separable e irregular: *ich wuchs auf, ich bin aufgewachsen*."],
                 "q": [
                     q("«Me crié en Salta.»", "Ich bin in Salta aufgewachsen.", ["Ich bin in Salta aufgewachsen.", "Ich habe in Salta aufgewachsen.", "Ich bin in Salta aufgewachst."],
@@ -244,7 +249,8 @@ WEEK = {
             },
             {
                 "h": "trotzdem: igual, aun así",
-                "r": "*trotzdem* es el «igual» o «aun así» rioplatense: algo pasa **a pesar** de lo anterior. Funciona como *deshalb*: es **adverbio**, ocupa la posición 1 (o va en el medio) y el verbo va **enseguida**.",
+                "r": "*Trotzdem* es nuestro «igual»: *es war spät, **trotzdem spielten** wir weiter*, era tarde, igual seguimos jugando. Enseguida va el verbo, como con *deshalb*.",
+                "p": ["*Deshalb* es lo que se espera: llueve, **por eso** me quedo. *Trotzdem*, lo que no: llueve, y salgo **igual**."],
                 "table": {"head": ["Lo anterior", "Consecuencia esperable", "Lo contrario"], "rows": [
                     ["Ich war krank.", "*Deshalb* blieb ich zu Hause.", "*Trotzdem* ging ich zur Schule."],
                     ["Es regnete.", "*Deshalb* spielten wir drinnen.", "Wir spielten *trotzdem* draußen."],
@@ -253,8 +259,7 @@ WEEK = {
                     ["Das Wasser war kalt, *trotzdem* sind wir geschwommen.", "El agua estaba fría; igual nos metimos."],
                     ["Ich durfte nicht fernsehen. Ich habe es *trotzdem* gemacht.", "No me dejaban ver tele. Igual lo hice."],
                 ],
-                "warn": "«trotzdem ich bin gegangen» está mal: después de *trotzdem* va el verbo: *trotzdem bin ich gegangen*. Y *trotzdem* no reemplaza a «aunque» (*obwohl*, con verbo al final, lo vas a ver en la semana 34).",
-                "tip": "*deshalb* = por eso (lo esperable); *trotzdem* = igual (lo inesperado). Las dos, verbo enseguida.",
+                "warn": "*Trotzdem **ich** bin gegangen* es el orden castellano. Es *trotzdem **bin** ich gegangen*.",
                 "q": [
                     q("¿Cuál es correcta?", "Es war spät, trotzdem spielten wir weiter.", ["Es war spät, trotzdem spielten wir weiter.", "Es war spät, trotzdem wir spielten weiter.", "Es war spät, trotzdem wir weiter spielten."],
                       why="*trotzdem* ocupa el primer lugar: sigue el verbo, *spielten*, y después *wir*."),
@@ -264,7 +269,8 @@ WEEK = {
             },
             {
                 "h": "schon, noch, erst, nur, sogar",
-                "r": "Estas palabritas cambian todo el sentido y van de a **pares opuestos**. La trampa más grande: «recién» o «apenas» con tiempo o edad es ***erst*** (más tarde de lo esperado, o «todavía no más que»), no *nur* (solo, poca cantidad).",
+                "r": "Estas palabritas van de a pares. *Schon* es «ya», y *noch nicht*, «todavía no». *Noch* es «todavía», y *nicht mehr*, «ya no».",
+                "p": ["«Recién» es *erst*: *er kommt **erst** am Montag*, recién viene el lunes. *Nur* es «solamente»: *ich habe **nur** fünf Minuten*."],
                 "table": {"head": ["Sí", "No", "Castellano"], "rows": [
                     ["schon", "noch nicht", "ya / todavía no"],
                     ["noch", "nicht mehr", "todavía / ya no"],
@@ -280,8 +286,8 @@ WEEK = {
                     ["Sie ist *erst* 16. · Ich habe *nur* 5 Euro.", "Tiene apenas 16. · Tengo solo 5 euros."],
                     ["*Sogar* mein Opa hat ein Handy.", "Hasta mi abuelo tiene celular."],
                 ],
-                "warn": "«Ya no tengo plata» no es «Ich habe nicht mehr Geld» (eso es «no tengo **más** plata que…»): con sustantivo sin artículo va *kein … mehr*. Y «llegué recién a las 10» es *Ich bin **erst** um 10 angekommen*; con *nur* suena a «solamente a las 10», que no tiene sentido.",
-                "tip": "*erst* = más tarde, más poco o más chico de lo que esperabas, **pero va a seguir**: *Er ist erst 5* (todavía es chiquito). *nur* = solo eso y punto: *Ich habe nur 5 Minuten*.",
+                "warn": "«Ya no tengo tiempo» es *ich habe **keine** Zeit **mehr***. Si la cosa va sin artículo, *kein* en vez de *nicht*.",
+                "tip": "*Er ist **erst** fünf* dice que es chiquito y va a crecer. *Nur* dice que es eso y nada más.",
                 "q": [
                     q("«Todavía no comí.»", "Ich habe noch nicht gegessen.", ["Ich habe noch nicht gegessen.", "Ich habe schon nicht gegessen.", "Ich habe nicht mehr gegessen."],
                       why="«Todavía no» es *noch nicht*. *nicht mehr* es «ya no»."),

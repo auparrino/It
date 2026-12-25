@@ -28,7 +28,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Der Körper: el cuerpo",
-                "r": "Aprendé cada parte **con su artículo y su plural**: los vas a necesitar para decir qué te duele. Muchos plurales llevan diéresis: *der Fuß → die Füße*.",
+                "r": "Aprendé cada parte con su artículo, porque lo vas a necesitar para decir qué te duele. Y fijate en el plural, que muchas veces suma los dos puntitos: *der Fuß*, *die F**ü**ße*.",
                 "table": {"head": ["Singular", "Plural", "Castellano"], "rows": [
                     ["der Kopf", "die Köpfe", "la cabeza"],
                     ["der Hals", "die Hälse", "el cuello, la garganta"],
@@ -47,8 +47,7 @@ WEEK = {
                     ["Das Baby hat blaue *Augen*.", "El bebé tiene ojos celestes."],
                     ["Ich habe kalte *Füße*.", "Tengo los pies fríos."],
                 ],
-                "warn": "*der Hals* es el cuello por fuera **y** la garganta por dentro: *Halsschmerzen* es dolor de garganta. Y *die Hand* es femenino, como en castellano, pero *der Arm* y *der Fuß* son masculinos.",
-                "tip": "*der Rücken* no cambia en plural (*die Rücken*): pasa con muchos sustantivos en *-en*, *-er*, *-el*.",
+                "warn": "*Der Hals* es el cuello y también la garganta. *Halsschmerzen* es dolor de garganta.",
                 "q": [
                     q("¿Cuál es el plural de *der Fuß*?", "die Füße", ["die Füße", "die Fuße", "die Füßen"],
                       why="*Fuß* lleva diéresis y *-e*: *die Füße*. *Füßen* existe, pero en dativo: *mit den Füßen*."),
@@ -58,7 +57,8 @@ WEEK = {
             },
             {
                 "h": "Was fehlt Ihnen? Qué te duele",
-                "r": "El médico pregunta *Was fehlt Ihnen?* o *Was haben Sie?* (¿qué le pasa?). Hay dos formas de contestar: **sustantivo compuesto con *-schmerzen*** (*Ich habe Kopfschmerzen*) o ***wehtun* con dativo**, igual que nuestro «me duele»: *Mir tut der Kopf weh*.",
+                "r": "El médico pregunta *Was fehlt Ihnen?*, ¿qué le pasa? Se contesta de dos maneras: *ich habe **Kopfschmerzen***, tengo dolor de cabeza, o *mir tut der Kopf **weh***, me duele la cabeza.",
+                "p": ["La segunda se arma como la nuestra. A quién le duele va con *mir*, *dir*, *ihm*, y el verbo sigue a lo que duele: *mir **tut** der Kopf weh*, *mir **tun** die Füße weh*."],
                 "table": {"head": ["Con -schmerzen", "Con wehtun", "Castellano"], "rows": [
                     ["Ich habe Kopfschmerzen.", "Mir tut der Kopf weh.", "Me duele la cabeza."],
                     ["Ich habe Bauchschmerzen.", "Mir tut der Bauch weh.", "Me duele la panza."],
@@ -72,8 +72,8 @@ WEEK = {
                     ["Ich habe *Fieber* und *Husten*.", "Tengo fiebre y tos."],
                     ["Seit gestern habe ich *Schnupfen*.", "Desde ayer estoy resfriado (con mocos)."],
                 ],
-                "warn": "*wehtun* es separable: *tut … weh*. Y concuerda con lo que duele: un pie → *tut*, los pies → *tun*. El que sufre va en dativo: *mir, dir, ihm, ihr*, nunca *ich*: «Ich tue der Kopf weh» no existe.",
-                "tip": "*Schmerzen* casi siempre va en plural: *Ich habe Kopfschmerzen* (no «einen Kopfschmerz»). *Fieber*, *Husten* y *Schnupfen* van sin artículo.",
+                "warn": "No empieces con *ich*. «Me duele» es *mir tut … weh*.",
+                "tip": "*Fieber*, *Husten* y *Schnupfen* van sin artículo: *ich habe Fieber*.",
                 "q": [
                     q("¿Cómo decís «me duele la espalda»?", "Mir tut der Rücken weh.", ["Mir tut der Rücken weh.", "Ich tue der Rücken weh.", "Mich tut der Rücken weh."],
                       why="Es como «me duele»: a mí, dativo, *mir*, y la espalda es el sujeto. *mich* es acusativo."),
@@ -83,7 +83,8 @@ WEEK = {
             },
             {
                 "h": "Reflexivos en acusativo: sich fühlen",
-                "r": "Como en castellano (*me siento, te sentís, se siente*), algunos verbos llevan un **pronombre reflexivo** que se refiere al sujeto. En alemán el infinitivo se aprende con *sich*: *sich fühlen*. El pronombre va **después del verbo conjugado**.",
+                "r": "«Me siento bien» es *ich fühle **mich** gut*. El «me» va detrás del verbo y cambia con la persona: *du fühlst **dich***, *er fühlt **sich***, *wir fühlen **uns***.",
+                "p": ["En el diccionario estos verbos aparecen con *sich* adelante, *sich fühlen*, y se llaman reflexivos. Es nuestro «sentir**se**»."],
                 "table": {"head": ["Persona", "Reflexivo", "sich fühlen"], "rows": [
                     ["ich", "mich", "ich fühle mich"],
                     ["du", "dich", "du fühlst dich"],
@@ -99,7 +100,7 @@ WEEK = {
                     ["Du musst *dich ausruhen*.", "Tenés que descansar."],
                     ["*Ruh dich aus!* / *Ruhen Sie sich aus!*", "¡Descansá! / ¡Descanse!"],
                 ],
-                "warn": "En el Perfekt los reflexivos van siempre con *haben*: *Ich habe mich erkältet*, nunca «Ich bin mich erkältet». Y *Sie* (usted) lleva *sich* en minúscula: *Setzen Sie sich!*",
+                "warn": "En pasado van con *haben*: *ich **habe** mich erkältet*, me resfrié.",
                 "more": [
                     "Otros reflexivos frecuentes: *sich setzen* (sentarse), *sich hinlegen* (acostarse un rato), *sich beeilen* (apurarse), *sich bewegen* (moverse), *sich waschen* (lavarse).",
                     "Con modal, el reflexivo va detrás del modal y el infinitivo al final: *Du sollst dich hinlegen*.",
@@ -116,7 +117,8 @@ WEEK = {
             },
             {
                 "h": "¿Reflexivo en castellano, reflexivo en alemán?",
-                "r": "Muchos coinciden (*sich setzen* = sentarse, *sich waschen* = lavarse), pero **no siempre**. Hay verbos que en castellano llevan «se» y en alemán no, y al revés.",
+                "r": "Muchos coinciden: *sich setzen*, sentarse; *sich waschen*, lavarse. Otros no, y hay que aprenderlos uno por uno.",
+                "p": ["Nosotros decimos «me quedo» y «se duerme»; el alemán, *ich bleibe* y *er schläft ein*, sin nada. Al revés, «descansar» es *sich ausruhen*, con *sich*."],
                 "table": {"head": ["Castellano", "Alemán", "¿Reflexivo en alemán?"], "rows": [
                     ["quedarse", "bleiben", "no"],
                     ["irse", "gehen, weggehen", "no"],
@@ -132,8 +134,6 @@ WEEK = {
                     ["Sie *erholt sich* langsam.", "Se está recuperando de a poco."],
                     ["*Beeil dich*, der Arzt wartet!", "¡Apurate, el médico espera!"],
                 ],
-                "warn": "«Me quedo en casa» no es «Ich bleibe mich zu Hause»: *bleiben* nunca lleva reflexivo. Y «descansá» no es «Ruh aus!»: falta *dich*: *Ruh dich aus!*",
-                "tip": "Aprendé cada verbo con o sin *sich* desde el principio, como aprendés el artículo con el sustantivo.",
                 "q": [
                     q("«Me quedo en la cama.»", "Ich bleibe im Bett.", ["Ich bleibe im Bett.", "Ich bleibe mich im Bett.", "Ich bleibe mir im Bett."],
                       why="*bleiben* no lleva reflexivo, aunque digamos «me quedo»: *Ich bleibe im Bett*."),
@@ -143,7 +143,8 @@ WEEK = {
             },
             {
                 "h": "Reflexivos en dativo: Ich wasche mir die Hände",
-                "r": "Si en la oración ya hay **otro objeto en acusativo** (las manos, los dientes, la pierna), el reflexivo pasa al **dativo**. Solo cambian *ich* y *du*: **mich → mir, dich → dir**. Los demás quedan igual.",
+                "r": "Si además del «me» decís qué te lavás, el «me» pasa a *mir*: *ich wasche **mich***, me lavo; *ich wasche **mir** die Hände*, me lavo las manos.",
+                "p": ["Contá las cosas. Si solo estás vos, *mich*. Si hay otra, las manos, los dientes, la pierna, *mir*. Con *du* pasa lo mismo: *dich*, *dir*. Los demás no cambian."],
                 "table": {"head": ["Persona", "Acusativo", "Dativo"], "rows": [
                     ["ich", "Ich wasche mich.", "Ich wasche mir die Hände."],
                     ["du", "Du wäschst dich.", "Du wäschst dir die Hände."],
@@ -158,8 +159,6 @@ WEEK = {
                     ["Hast du *dir* den Arm gebrochen?", "¿Te rompiste el brazo?"],
                     ["Ich *mache mir* Sorgen.", "Me preocupo."],
                 ],
-                "warn": "Como en castellano, con las partes del cuerpo va el **artículo**, no el posesivo: «me lavo **las** manos» = *Ich wasche mir **die** Hände*, no «meine Hände».",
-                "tip": "Truco: contá los objetos. ¿Hay uno solo (yo mismo)? → *mich*. ¿Hay otro más (los dientes)? → *mir*.",
                 "q": [
                     q("Completá: *Ich putze ___ die Zähne.*", "mir", ["mir", "mich", "sich"],
                       why="Ya hay un objeto, *die Zähne*: el reflexivo pasa a dativo, *mir*."),
@@ -171,7 +170,7 @@ WEEK = {
             },
             {
                 "h": "sollen: el consejo de otro",
-                "r": "*sollen* (ya lo viste con los modales) sirve para **transmitir lo que otra persona dice que hagas**: una indicación, un consejo, una orden. En castellano lo decimos con «me dijo que…» + subjuntivo: «el médico me dijo que me quede en cama».",
+                "r": "*Sollen* pasa el mensaje de otro: *ich **soll** im Bett bleiben*, me dijeron que me quede en cama. Detrás hay alguien que lo dijo: el médico, tu mamá, tu jefe.",
                 "table": {"head": ["Persona", "sollen"], "rows": [
                     ["ich", "soll"],
                     ["du", "sollst"],
@@ -186,7 +185,7 @@ WEEK = {
                     ["Wir *sollen* die Tabletten nach dem Essen *nehmen*.", "Tenemos que tomar las pastillas después de comer."],
                     ["Meine Mutter sagt, ich *soll mich* warm *anziehen*.", "Mi mamá dice que me abrigue."],
                 ],
-                "warn": "*müssen* es una necesidad (*Ich muss zum Arzt* = tengo que ir al médico); *sollen* es la voz de otro (*Ich soll zum Arzt* = me dijeron que vaya al médico). Y *ich soll / er soll* van sin -t, como todos los modales.",
+                "warn": "*Müssen* es una necesidad tuya: *ich **muss** zum Arzt*, tengo que ir. *Ich **soll** zum Arzt* es «me dijeron que vaya».",
                 "more": ["*Du solltest…* («deberías») es otra forma, el Konjunktiv II: la vas a ver en la semana 25."],
                 "q": [
                     q("Completá: *Der Arzt sagt, du ___ nicht rauchen.*", "sollst", ["sollst", "soll", "sollt"],
@@ -197,7 +196,8 @@ WEEK = {
             },
             {
                 "h": "Soll ich…? Pedir y dar consejos",
-                "r": "*Soll ich…?* pregunta qué te conviene hacer o **ofrece ayuda**: «¿querés que…?». Para dar consejos directos usás el **imperativo** (semana 9), muchas veces con *doch* o *mal* para suavizar.",
+                "r": "*Soll ich…?* sirve para ofrecer algo: ***soll ich** dir einen Tee machen?*, ¿querés que te haga un té? También para pedir consejo: *was soll ich machen?*, ¿qué hago?",
+                "p": ["Para aconsejar a alguien usás la orden de la semana 9, con *doch* para que suene amable: *leg dich **doch** hin!*, ¡acostate un rato!"],
                 "ex": [
                     ["*Soll ich* zum Arzt gehen?", "¿Tendría que ir al médico?"],
                     ["*Soll ich* dir einen Tee machen?", "¿Querés que te haga un té?"],
@@ -205,8 +205,7 @@ WEEK = {
                     ["*Leg dich* doch ein bisschen *hin*!", "¡Acostate un rato!"],
                     ["*Trink* viel Tee und *ruh dich aus*!", "¡Tomá mucho té y descansá!"],
                 ],
-                "warn": "En el imperativo con *du* el reflexivo sigue estando: *Setz dich!*, *Beeil dich!*, *Leg dich hin!* Sin *dich* la oración queda incompleta.",
-                "tip": "*Soll ich das Fenster aufmachen?* = ¿abro la ventana? Es la forma más natural de ofrecer algo.",
+                "warn": "El «te» no se pierde en la orden: *setz **dich**!*, *beeil **dich**!*",
                 "more": ["Para calmar o retar a alguien vas a necesitar *haben* y *sein* en imperativo: *Hab keine Angst!* (¡no tengas miedo!; la raíz de *haben*, sin *-en*: *hab*), *Sei leise!* / *Seid leise!* (¡no hagas ruido! / ¡no hagan ruido!), *Seien Sie vorsichtig!* (¡tenga cuidado!). Ojo: *Sei ruhig!* suele ser «¡callate!»; para «quedate tranquilo» se dice *Bleib ruhig!*. «Habe keine Angst» es correcto pero suena a libro."],
                 "q": [
                     q("«¡No tengas miedo!» (a un amigo)", "Hab keine Angst!", ["Hab keine Angst!", "Hast keine Angst!", "Habt keine Angst!"],
@@ -219,7 +218,7 @@ WEEK = {
             },
             {
                 "h": "Beim Arzt und in der Apotheke",
-                "r": "En Alemania primero pedís un **turno** (*einen Termin*) en el **consultorio** (*die Praxis*), mostrás la tarjeta del seguro (*die Versichertenkarte*) y esperás en *das Wartezimmer*. El médico te da una **receta** (*ein Rezept*) que llevás a la **farmacia** (*die Apotheke*).",
+                "r": "Para ir al médico pedís un turno, *einen Termin*, en el consultorio, *die Praxis*. Te atienden y salís con una receta, *ein Rezept*, que llevás a la farmacia, *die Apotheke*.",
                 "ex": [
                     ["Ich möchte einen *Termin* machen. Ich habe hohes *Fieber*.", "Quiero sacar un turno. Tengo fiebre alta."],
                     ["Seit wann haben Sie die *Schmerzen*?", "¿Desde cuándo tiene los dolores?"],
@@ -227,7 +226,7 @@ WEEK = {
                     ["Ich schreibe Sie drei Tage krank.", "Le doy tres días de licencia médica."],
                     ["*Gute Besserung!*", "¡Que se mejore! / ¡Que te mejores!"],
                 ],
-                "warn": "*die Praxis* es el consultorio (no «la práctica» en este contexto), y *das Rezept* es la receta del médico **y** también la de cocina. Ojo: *die Apotheke* vende remedios; *die Drogerie* vende jabón, champú y cosméticos.",
+                "warn": "En *die Apotheke* venden remedios. El champú y el jabón están en *die Drogerie*.",
                 "more": [
                     "*krankgeschrieben sein* = estar con licencia médica. Al trabajo le mandás *die Krankmeldung* (el certificado).",
                     "Un turno urgente: *Ist es dringend?* – *Ja, sehr.*",
@@ -241,7 +240,8 @@ WEEK = {
             },
             {
                 "h": "Mir ist kalt, das ist mir egal: el dativo de quien lo siente",
-                "r": "Igual que *Mir tut der Kopf weh*, muchos adjetivos con *sein* ponen a la persona que **siente** o **a quien le importa** en **dativo**. El sujeto es *es* o la cosa; la persona va en *mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen*.",
+                "r": "Lo que sentís va con *mir*, no con *ich*: ***mir** ist kalt*, tengo frío; *das ist **mir** egal*, me da igual; *das ist **mir** peinlich*, me da vergüenza.",
+                "p": ["Si en castellano aparece un «me», casi seguro va *mir*. Falla en «tengo frío» y «estoy aburrido», que no tienen «me» y en alemán igual llevan *mir*."],
                 "table": {"head": ["Alemán", "Castellano"], "rows": [
                     ["Mir ist kalt / warm.", "Tengo frío / calor."],
                     ["Mir ist schlecht / schwindlig.", "Estoy descompuesto/a / mareado/a."],
@@ -258,8 +258,7 @@ WEEK = {
                     ["Das ist *ihr* total *peinlich*.", "A ella le da muchísima vergüenza."],
                     ["Sie ist *ihrer Mutter* sehr *ähnlich*.", "Se parece mucho a la mamá."],
                 ],
-                "warn": "Con persona, «estoy aburrido» o «tengo frío» **no** es *Ich bin …*: *Ich bin kalt* significa «soy frío» (de carácter) y *Ich bin langweilig*, «soy aburrido» (un plomo). Lo que sentís va con dativo: *Mir ist kalt, mir ist langweilig*.",
-                "tip": "Pista: si en castellano lo decís con «me» (*me* da igual, *me* da vergüenza, *me* queda chico), casi seguro en alemán va *mir*.",
+                "warn": "*Ich bin kalt* es «soy una persona fría», e *ich bin langweilig*, «soy un plomo».",
                 "q": [
                     q("«Tengo frío.»", "Mir ist kalt.", ["Mir ist kalt.", "Ich bin kalt.", "Ich habe kalt."],
                       why="El frío lo siente alguien, y va en dativo: *Mir ist kalt*. *Ich bin kalt* es ser frío con la gente."),

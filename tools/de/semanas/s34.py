@@ -50,14 +50,13 @@ WEEK = {
         "blocks": [
             {
                 "h": "obwohl: aunque, con verbo al final",
-                "r": "*obwohl* introduce una **subordinada concesiva**: un hecho que **debería impedir** lo otro, pero no lo impide. Como *weil*, manda el **verbo conjugado al final**. Si la subordinada va primero, la principal **arranca con el verbo**: verbo, coma, verbo.",
+                "r": "*Obwohl* es «aunque», con el verbo al final: ***obwohl** es **regnet**, gehen wir spazieren*, aunque llueve, salimos a caminar.",
                 "ex": [
                     ["Er arbeitet weiter, *obwohl* er müde *ist*.", "Sigue trabajando, aunque está cansado."],
                     ["*Obwohl* sie seit zehn Jahren in Berlin *lebt*, *fühlt* sie sich manchmal fremd.", "Aunque vive hace diez años en Berlín, a veces se siente extranjera."],
                     ["*Obwohl* ich Deutsch gelernt *habe*, *verstehe* ich den Dialekt nicht.", "Aunque estudié alemán, no entiendo el dialecto."],
                 ],
-                "warn": "*obwohl* es para **hechos**. Si el «aunque» castellano es hipotético («aunque llueva mañana, vamos»), en alemán es ***auch wenn*** o ***selbst wenn***: *Auch wenn es morgen regnet, gehen wir.*",
-                "tip": "Pista: si en castellano usás subjuntivo después de «aunque» porque **no sabés** si pasa, no es *obwohl*.",
+                "warn": "Es para lo que pasa de verdad. Si no sabés, «aunque **llueva**», va *auch wenn*: ***auch wenn** es morgen regnet, gehen wir*.",
                 "q": [
                     q("Completá: *Er kommt, obwohl er keine Zeit ___.*", "hat", ["hat", "haben", "hätte"],
                       why="*obwohl* manda el verbo al final, pero sigue siendo de *er*: *hat*. Es un hecho, no algo imaginado."),
@@ -67,15 +66,13 @@ WEEK = {
             },
             {
                 "h": "trotzdem: igual, sin embargo",
-                "r": "*trotzdem* dice lo mismo desde el otro lado: primero el obstáculo, después lo que pasa **igual**. No es una conjunción sino un **adverbio**: ocupa un lugar en la oración. Si va en la **posición 1**, el verbo va **inmediatamente detrás** y el sujeto después. También puede ir en el **campo medio**: *Er arbeitet trotzdem weiter.*",
+                "r": "*Trotzdem* es nuestro «igual»: *es ist kalt, **trotzdem gehen** wir schwimmen*, hace frío, igual vamos a nadar. Enseguida va el verbo. También puede ir en el medio: *wir gehen **trotzdem** schwimmen*.",
                 "ex": [
                     ["Er ist müde. *Trotzdem arbeitet er* weiter.", "Está cansado. Igual sigue trabajando."],
                     ["Er ist müde, *trotzdem arbeitet er* weiter.", "Está cansado; sin embargo, sigue trabajando."],
                     ["Er ist müde, aber er arbeitet *trotzdem* weiter.", "Está cansado, pero igual sigue trabajando."],
                     ["Die Wohnung ist teuer. Wir nehmen sie *trotzdem*.", "El departamento es caro. Igual lo tomamos."],
                 ],
-                "warn": "*Trotzdem er arbeitet* está mal: después de *trotzdem* en posición 1 viene **el verbo**. Es la misma regla que *Heute arbeite ich* (semana 6).",
-                "tip": "Nuestro «igual» rioplatense («está lloviendo, pero voy igual») es casi siempre *trotzdem*.",
                 "q": [
                     q("¿Cuál es correcta?", "Trotzdem kommt sie mit.", ["Trotzdem kommt sie mit.", "Trotzdem sie kommt mit.", "Trotzdem sie mitkommt."],
                       why="*Trotzdem* ocupa el primer lugar: segundo va el verbo, y *mit*, al final."),
@@ -85,14 +82,14 @@ WEEK = {
             },
             {
                 "h": "Una idea, tres construcciones",
-                "r": "La misma relación «a pesar de» se arma con una **conjunción subordinante** (*obwohl*), con un **adverbio** (*trotzdem*) o con una **preposición + genitivo** (*trotz*, semana 26). Elegir bien te da variedad al escribir.",
+                "r": "Lo mismo se dice de tres maneras. Con un verbo, ***obwohl** es regnet*. Con una cosa, ***trotz** des Regens*. En una frase aparte, *es regnet. **Trotzdem** gehen wir*.",
                 "table": {"head": ["Conector", "Qué es", "Ejemplo"], "rows": [
                     ["obwohl", "subordinante: verbo al final", "Obwohl es regnet, gehen wir spazieren."],
                     ["trotzdem", "adverbio: verbo en 2.º lugar", "Es regnet. Trotzdem gehen wir spazieren."],
                     ["trotz", "preposición + genitivo", "Trotz des Regens gehen wir spazieren."],
                     ["zwar … aber", "conector doble (semana 29)", "Es regnet zwar, aber wir gehen spazieren."],
                 ]},
-                "warn": "*trotz* va con **sustantivo**, nunca con una oración: «*trotz es regnet*» está mal. Y *obwohl* necesita verbo: «*obwohl des Regens*» tampoco existe.",
+                "warn": "Mirá qué viene después. Si es una cosa sola, *trotz*. Si hay un verbo al final, *obwohl*.",
                 "more": ["En el habla vas a oír *trotz dem Regen* (con dativo). Por escrito, usá el genitivo: *trotz des Regens*."],
                 "q": [
                     q("Completá: *___ der Kritik hält die Regierung an dem Plan fest.*", "Trotz", ["Trotz", "Trotzdem", "Obwohl"],
@@ -103,13 +100,13 @@ WEEK = {
             },
             {
                 "h": "weil y deshalb: la causa y la consecuencia",
-                "r": "*weil* (semana 18) y *da* introducen la **causa**, con verbo al final. *deshalb* (y sus hermanos *deswegen, darum, daher*) presenta la **consecuencia** y es un **adverbio**: verbo justo detrás. Es la misma información contada desde el otro extremo. *da* se usa sobre todo **al comienzo** y en registro más formal, cuando la causa ya es conocida.",
+                "r": "Detrás de *weil* va la causa, con el verbo al final. Detrás de *deshalb*, lo que sale de ella, con el verbo enseguida: *er bleibt zu Hause, **weil** er krank **ist***; *er ist krank, **deshalb bleibt** er zu Hause*.",
+                "p": ["*Deswegen*, *darum* y *daher* son iguales que *deshalb*. *Da* es un *weil* más formal, y va al principio, como nuestro «como»: ***da** er krank **ist**, bleibt er zu Hause*."],
                 "table": {"head": ["Causa (verbo al final)", "Consecuencia (verbo en 2.º lugar)"], "rows": [
                     ["Er bleibt zu Hause, weil er krank ist.", "Er ist krank, deshalb bleibt er zu Hause."],
                     ["Da der Zug Verspätung hatte, kamen wir zu spät.", "Der Zug hatte Verspätung, deswegen kamen wir zu spät."],
                     ["Viele ziehen weg, weil die Mieten steigen.", "Die Mieten steigen, daher ziehen viele weg."],
                 ]},
-                "warn": "Mirá hacia dónde apunta: después de *weil* va **la causa**; después de *deshalb*, **el efecto**. «*Ich lerne Deutsch, deshalb ich will in Wien arbeiten*» tiene dos errores: la lógica al revés y el orden. Bien: *Ich will in Wien arbeiten, deshalb lerne ich Deutsch.*",
                 "q": [
                     q("Completá: *Er ist krank, ___ bleibt er zu Hause.*", "deshalb", ["deshalb", "weil", "obwohl"],
                       why="Estar enfermo es la causa; detrás viene la consecuencia, con el verbo enseguida: *deshalb*."),
@@ -119,14 +116,14 @@ WEEK = {
             },
             {
                 "h": "sodass y so … dass: de modo que, tan … que",
-                "r": "*sodass* (también *so dass*) introduce una **consecuencia** como subordinada: verbo al final. Si querés subrayar la **intensidad** («tan … que»), separás: ***so*** + adjetivo o adverbio en la principal, ***dass*** en la subordinada.",
+                "r": "«Tan lleno que» es ***so** voll, **dass***: *der Kurs war **so** voll, **dass** viele warten mussten*. Todo junto, *sodass* es «así que»: *es regnete, **sodass** das Fest ausfiel*. Las dos mandan el verbo al final.",
                 "ex": [
                     ["Es hat stark geschneit, *sodass* die Schule geschlossen *blieb*.", "Nevó mucho, de modo que la escuela quedó cerrada."],
                     ["Er war *so* müde, *dass* er sofort *einschlief*.", "Estaba tan cansado que se durmió enseguida."],
                     ["Sie spricht *so* schnell, *dass* ich sie nicht verstehen *kann*.", "Habla tan rápido que no la puedo entender."],
                     ["Die Kurse waren *so* voll, *dass* viele warten *mussten*.", "Los cursos estaban tan llenos que muchos tuvieron que esperar."],
                 ],
-                "warn": "«Tan … que» es *so … dass*, no «*zu … dass*» ni «*sehr … dass*». *zu* significa «demasiado» y va con *um … zu*: *Er ist zu müde, um zu arbeiten.*",
+                "warn": "*Zu voll* es «demasiado lleno», otra cosa.",
                 "q": [
                     q("Completá: *Der Kurs war ___ voll, dass viele warten mussten.*", "so", ["so", "zu", "sehr"],
                       why="*so* + adjetivo + *dass*: tan lleno que. *zu voll* pediría *um … zu* o *als dass*."),
@@ -136,7 +133,7 @@ WEEK = {
             },
             {
                 "h": "folglich, also, daher: el registro",
-                "r": "Hay más adverbios consecutivos, todos con **verbo en 2.º lugar**. Lo que cambia es el **registro**: *also* es el de todos los días; *deshalb, deswegen, darum, daher* son neutros; *folglich* (por consiguiente) e *infolgedessen* son de texto escrito o formal.",
+                "r": "Para «así que», al hablar *also*: *es ist spät, **also gehen** wir*. En una carta o en un trabajo, *daher* o *folglich*. Después de todas va el verbo.",
                 "table": {"head": ["Conector", "Registro", "Ejemplo"], "rows": [
                     ["also", "coloquial, neutro", "Es ist spät, also gehen wir."],
                     ["darum / deswegen", "neutro, oral", "Ich hatte Hunger, darum habe ich gekocht."],
@@ -144,7 +141,7 @@ WEEK = {
                     ["daher", "algo más formal, escrito", "Die Mieten steigen, daher ziehen viele an den Stadtrand."],
                     ["folglich", "formal, escrito", "Die Kurse sind kostenlos; folglich nehmen viele daran teil."],
                 ]},
-                "warn": "*also* es un falso amigo del inglés: en alemán **no** significa «también» (eso es *auch*), sino «entonces, así que, o sea».",
+                "warn": "*Also* no es el *also* del inglés. «También» es *auch*.",
                 "q": [
                     q("*Es ist spät, also gehen wir* significa…", "Es tarde, así que nos vamos.", ["Es tarde, así que nos vamos.", "Es tarde y también nos vamos.", "Aunque es tarde, nos vamos."],
                       why="*also* se parece a «also» del inglés, pero saca una consecuencia: así que. «También» es *auch*."),
@@ -154,7 +151,8 @@ WEEK = {
             },
             {
                 "h": "Tres casilleros para el verbo",
-                "r": "Todo se reduce a **tres tipos** de conector. Los de **posición 0** unen dos oraciones sin ocupar lugar: el orden sigue normal. Los **subordinantes** mandan el verbo **al final**. Los **adverbios** ocupan la posición 1, y el verbo va **detrás**; también pueden ir en el campo medio.",
+                "r": "Cada palabra que une hace una de tres cosas con el verbo. *Und*, *aber*, *oder* y *denn* no lo mueven: *denn er **ist** krank*. *Weil*, *obwohl* y *dass* lo mandan al final: *weil er krank **ist***. *Deshalb* y *trotzdem* lo traen al lado: *deshalb **bleibt** er*.",
+                "p": ["Aprendé cada una con su grupo. Es el error que más se nota cuando escribís."],
                 "table": {"head": ["Tipo", "Conectores", "El verbo", "Ejemplo"], "rows": [
                     ["Posición 0", "und, aber, oder, denn, sondern", "en 2.º lugar, normal", "…, denn er ist krank."],
                     ["Subordinante", "weil, da, obwohl, sodass, dass, wenn", "al final", "…, weil er krank ist."],
@@ -166,8 +164,7 @@ WEEK = {
                     ["Sie will in Wien studieren, *deshalb lernt* sie Deutsch.", "Quiere estudiar en Viena; por eso estudia alemán."],
                     ["Sie will in Wien studieren, sie lernt *deshalb* Deutsch.", "Quiere estudiar en Viena, así que estudia alemán."],
                 ],
-                "warn": "*denn* y *weil* significan casi lo mismo, pero el orden no: *denn er ist krank* / *weil er krank ist*. Y *aber* no cuenta, *trotzdem* sí: *…, aber er kommt trotzdem* / *…, trotzdem kommt er*.",
-                "tip": "Prueba rápida: ¿podés mover la palabra al medio de la oración (*Er bleibt deshalb zu Hause*)? Entonces es un adverbio y el verbo va detrás de ella cuando la ponés primero. La única que se escapa es *aber*: también va al medio (*Er kommt aber nicht*), y adelante no mueve nada (*aber er kommt nicht*).",
+                "tip": "Las del último grupo se pueden correr al medio de la frase: *er bleibt **deshalb** zu Hause*. Las otras dos, no.",
                 "q": [
                     q("¿Cuál es correcta?", "…, denn er ist krank.", ["…, denn er ist krank.", "…, denn ist er krank.", "…, denn er krank ist."],
                       why="*denn* no ocupa lugar: sigue una oración común, *er ist krank*. Con *weil*, sí, *ist* al final."),
@@ -177,7 +174,7 @@ WEEK = {
             },
             {
                 "h": "Argumentar sobre la convivencia",
-                "r": "Con estos conectores armás argumentos sobre **sociedad y migración**: oponés un dato a otro (*obwohl, trotzdem*), explicás causas (*weil, da*) y sacás consecuencias (*deshalb, folglich, sodass*). Variar el conector hace que el texto suene de nivel B2.",
+                "r": "Para sostener una idea, poné un dato y lo que no encaja, *viele sprechen gut Deutsch. **Trotzdem** finden sie keine Arbeit*; y después lo que sale de eso, ***deshalb** brauchen wir…*",
                 "ex": [
                     ["Viele Zuwanderer sprechen gut Deutsch. *Trotzdem* finden sie oft keine Wohnung.", "Muchos inmigrantes hablan bien alemán. Igual muchas veces no consiguen departamento."],
                     ["*Obwohl* er seit Jahren hier lebt, hat er die Staatsangehörigkeit noch nicht beantragt.", "Aunque vive acá hace años, todavía no pidió la ciudadanía."],
@@ -185,7 +182,6 @@ WEEK = {
                     ["Viele haben Vorurteile, *weil* sie keine Migranten kennen.", "Muchos tienen prejuicios porque no conocen a ningún migrante."],
                     ["Die Integrationskurse sind kostenlos; *folglich* nehmen viele daran teil.", "Los cursos de integración son gratuitos; por consiguiente, muchos participan."],
                 ],
-                "warn": "En un texto argumentativo no repitas *aber* y *weil* en cada frase: alternalos con *trotzdem, obwohl, deshalb, folglich*. Pero ojo con el verbo cada vez que cambiás de tipo de conector.",
                 "q": [
                     q("Completá: *Viele sprechen gut Deutsch. ___ finden sie keine Arbeit.*", "Trotzdem", ["Trotzdem", "Deshalb", "Obwohl"],
                       why="Hablar bien y no encontrar trabajo se contradicen: *trotzdem*. *obwohl* mandaría el verbo al final."),
@@ -195,7 +191,9 @@ WEEK = {
             },
             {
                 "h": "indem, ohne … zu, statt … zu: el gerundio castellano",
-                "r": "El castellano usa el gerundio («se aprende **leyendo**») y «sin / en vez de + infinitivo». El alemán no tiene gerundio para eso: ***indem*** + verbo al final dice **cómo** se logra algo; ***ohne … zu*** / ***ohne dass*** dicen «sin…»; ***(an)statt … zu*** / ***(an)statt dass*** dicen «en vez de…». Igual que *um … zu* / *damit*: **mismo sujeto → zu + infinitivo**; **otro sujeto → dass**. *indem* siempre lleva sujeto y verbo conjugado.",
+                "r": "«Se aprende **practicando**» es *man lernt, **indem** man **übt***. *Indem* dice cómo, y manda el verbo al final.",
+                "p": ["«Sin pagar» es ***ohne zu** bezahlen*, y «en vez de llamar», ***statt** an**zu**rufen*. No te olvides del *zu*, que en castellano no está.",
+                 "Si lo hace otro, va *dass*: ***ohne dass** ich es wusste*, sin que yo lo supiera."],
                 "table": {"head": ["Castellano", "Alemán", "Regla"], "rows": [
                     ["Se aprende leyendo.", "Man lernt, *indem* man liest.", "indem + verbo al final"],
                     ["Se fue sin saludar.", "Er ging, *ohne* zu grüßen.", "mismo sujeto: ohne … zu"],
@@ -208,8 +206,7 @@ WEEK = {
                     ["Er ist nach Deutschland gekommen, *ohne* ein Wort Deutsch *zu sprechen*.", "Llegó a Alemania sin hablar una palabra de alemán."],
                     ["*Anstatt* zu klagen, sollten wir etwas tun.", "En vez de quejarnos, deberíamos hacer algo."],
                 ],
-                "warn": "El gerundio no se traduce con un participio: «Ich lerne hörend» no se dice; es *Ich lerne, **indem** ich zuhöre* (o *durch Zuhören*). Con «sin» o «en vez de» + infinitivo, no te olvides el *zu*: *ohne **zu** fragen*, nunca «ohne fragen». Y el subjuntivo castellano («sin que nadie lo viera») va en indicativo: *ohne dass ihn jemand **sah***.",
-                "tip": "¿El gerundio responde a *Wie?* (¿cómo?, ¿de qué manera?) → *indem*. Si es «mientras» («Caminando por la calle, vi a Ana»), no es *indem*: *Als ich durch die Straße ging, …*",
+                "warn": "«Caminando por la calle, vi a Ana» no dice cómo sino cuándo. Va ***als** ich durch die Straße ging*.",
                 "q": [
                     q("«Se aprende practicando.»", "Man lernt, indem man übt.", ["Man lernt, indem man übt.", "Man lernt übend.", "Man lernt, indem übt man."],
                       why="*indem* dice cómo, y manda el verbo al final. El participio en *-d* no traduce este gerundio."),
@@ -221,7 +218,7 @@ WEEK = {
             },
             {
              "h": "«Depende»: es kommt darauf an, abhängen von, je nachdem",
-             "r": "«Depende», solo, como respuesta: ***Es kommt darauf an.*** Si decís **de qué** depende: ***abhängen von*** + Dativ (*Das hängt vom Wetter ab*). Y para unir dos cosas, «según cómo…»: ***je nachdem***, con una pregunta detrás (*wie, wann, ob*) y el verbo al final.",
+             "r": "«Depende», solo, es ***es kommt darauf an***. Si decís de qué, *das **hängt vom** Wetter **ab***. Y «según cómo», ***je nachdem, wie** das Wetter ist*, con el verbo al final.",
              "table": {
               "head": [
                "Castellano",
@@ -269,8 +266,7 @@ WEEK = {
                "Eso depende solo de vos."
               ]
              ],
-             "warn": "Cada verbo con la suya, y ninguna es el «de» que uno espera: *abhängen **von***, *ankommen **auf***. «Depende de vos» es *Das hängt **von dir** ab* o *Es kommt **auf dich** an*.",
-             "tip": "*je nachdem* no va nunca solo con un sustantivo: siempre lo sigue una pregunta, *je nachdem, **wie** …*, *je nachdem, **ob** …*",
+             "warn": "Cada una con su palabra. «Depende de vos»: *das hängt **von** dir ab*, o *es kommt **auf** dich an*.",
              "q": [
               {
                "prompt": "Te invitan y todavía no sabés. «Depende.»",
