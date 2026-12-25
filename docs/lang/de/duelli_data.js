@@ -1698,7 +1698,7 @@
     ] },
 
     { id: "werder", week: 44, title: "wer o der", sub: "«el que»: ¿cualquiera (wer) o uno que ya nombraste (der)?", items: [
-      A("___ zuletzt lacht, lacht am besten.", "Wer", "Der", "zuletzt lacht", "Nadie adelante: «**quien** ríe último» → *wer*."),
+      A("___ zuletzt lacht, lacht am besten.", "Wer", "Der", "zuletzt", "Nadie adelante: «**quien** ríe último» → *wer*."),
       B("Der Mann, ___ dort so laut lacht, ist mein Onkel.", "der", "wer", "Der Mann", "Viene detrás de *der Mann* → *der*."),
       A("___ Fragen hat, kann mich jederzeit anrufen.", "Wer", "Der", "Fragen hat", "Cualquiera que tenga preguntas → *wer*."),
       B("Ich habe einen Kollegen, ___ auf alles eine Antwort hat.", "der", "wer", "einen Kollegen", "Viene detrás de *einen Kollegen* → *der*."),
