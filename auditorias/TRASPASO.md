@@ -13,6 +13,19 @@ Para la sesión que sigue, que arranca sin haber visto nada de lo anterior. Leé
 - Escribe desde el celular. Le gustaron los enigmas y las claves. Cuidado con el gasto: esta sesión usó muchos ayudantes; con lo que hay
   escrito alcanza para seguir de a poco.
 
+## La 4.8, en la rama (sin publicar)
+
+Los cuatro idiomas jugados como un alumno que sabe castellano e inglés y quiere llegar a avanzado (no «idioma de oficina»: eso aclaró el dueño).
+Los cuadernos: `2026-12-alumno-{italiano,portugues,aleman,griego}.md`.
+
+- **Lo grave era el vocabulario.** «Más palabras»: un segundo juego por semana que solo se reconoce (`week.mas`; `tools/it/bank/parole_piu.py`,
+  `tools/pt/vocab/mais.py`, `tools/de/mehr.py`, `tools/el/parapano.py`): 703, 702, 746 y 227. Es misión obligatoria de la semana en curso y optativa en las
+  que ya pasaron. Lo controla `tools/lib/test_mas.js`; `node tools/audit/vocabulario.js it|pt` mide cuántas de las más usadas enseña el camino.
+- **Una palabra con artículo se preguntaba sin su ficha** si iba dentro del ejemplo (`withWordIntros`): arreglado en los cuatro.
+- **El inglés**: lecciones it 33.8, pt 35.7, de 16.8 y 16.9, el 34.8 (contando desde 0), y falsos amigos en el Lab, ahora también en alemán y griego.
+- Catorce respuestas buenas que se rechazaban.
+- Queda: leer y escuchar a gente de verdad (la 5.0), y repartir mejor las palabras del griego (50 por semana desde la 40).
+
 ## La 4.7, publicada (PR 111)
 
 Las 208 semanas jugadas por un jugador automático que toca la pantalla (lecciones, palabras, rondas, duelo, lectura, Dominala), se equivoca una de cada tres

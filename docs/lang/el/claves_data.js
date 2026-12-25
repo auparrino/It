@@ -747,6 +747,9 @@
     { id: "uno-y-el-otro", es: ["los dos", "ambos", "ninguno de los dos", "nosotros tres"], week: 24, b: { "24.7": "Και οι δύο" }, pide: "¿Uno y el otro, nosotros, o ninguno?",
       g: [["και οι δύο", "uno y el otro", "=vinieron **los dos**"], ["οι τρεις μας", "nosotros", "=vamos **nosotros tres**"], ["κανένας από τους δύο", "ninguno", "=**ninguno** de los dos"]],
       clave: "El *και* es el «**y**» de «uno **y** el otro»: *και οι δύο*. Sin él, *οι δύο φίλοι* son dos amigos de los que ya hablabas, nada más." },
+    { id: "griegas-que-ya-usas", es: ["revista", "diario", "gimnasio", "secundaria"], week: 34, b: { "34.8": "Palabras griegas" }, d: [], pide: "¿Sale todos los días, o cada tanto?",
+      g: [["η εφημερίδα", "todos los días", "=leo el **diario**"], ["το περιοδικό", "cada tanto", "=compré una **revista**"]],
+      clave: "La mejor pista está adentro de la palabra: *εφ-**ημερ**-ίδα* lleva *ημέρα*, «día»; *περι-**οδ**-ικό* lleva *οδός*, «camino»: lo que da la vuelta y vuelve." },
     { id: "razones-o-palabras", es: ["motivo", "razón", "palabras", "años"], week: 42, b: { "42.6": "Οι λόγοι" }, pide: "¿Son los motivos, o lo que alguien dijo?",
       g: [["οι λόγοι", "los motivos", "=por **motivos** personales"], ["τα λόγια", "lo que dijo", "=las **palabras** del ministro"]],
       clave: "*Τα λόγια* salen de la boca: *με λίγα λόγια*, en pocas palabras. Y *τα χρόνια* son los de *χρόνια πολλά*: que cumplas muchos **años**." }

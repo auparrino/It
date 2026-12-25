@@ -23,6 +23,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools", "lib"))
 import puedo  # noqa: E402
 import alternativas  # noqa: E402
 import vocab_norma  # noqa: E402
+from parapano import PIO  # noqa: E402
 
 OUT = os.path.join(ROOT, "docs", "lang", "el", "data", "course.json")
 TYPES = {"choice", "cloze", "translate", "listen", "typed", "fixerr", "dictation"}
@@ -142,6 +143,17 @@ def build():
             "parts": parts,
             "vocab": [list(v) for v in w.get("vocab", [])],
         })
+    # «Más palabras»: el segundo juego, para reconocer (parapano.py)
+    given = {v[0].lower() for w in weeks for v in w["vocab"]}
+    for w in weeks:
+        for v in PIO.get(w["week"], []):
+            if v[0].lower() in given:
+                raise SystemExit("parapano.py repite una palabra de la semana: %s" % v[0])
+            late = sillabo.min_week({"type": "cloze", "stem": "", "answer": v[2]}, w["week"])[0]
+            if late > w["week"]:
+                raise SystemExit("semana %d: el ejemplo de «%s» (parapano.py) usa gramática de la semana %d: %s" % (w["week"], v[0], late, v[2]))
+        if w["week"] in PIO:
+            w["mas"] = [list(v) for v in PIO[w["week"]]]
     early(weeks, items)
     course = {"title": "Δρόμος — griego moderno", "lang": "el", "seasons": [s for s in curso.SEASONS if any(s["weeks"][0] <= w["week"] <= s["weeks"][1] for w in curso.WEEKS)],
               "weeks": weeks, "items": items, "challenges": [], "sources": []}
