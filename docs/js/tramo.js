@@ -73,6 +73,7 @@
   }
   function weeks() { return (D().SETTIMANE || []).map(function (s) { return s.week; }); }
 
+  function mk(s) { return H && H.mk ? H.mk(s) : esc(s); }   // *esto* en negrita o cursiva
   function store(state) {
     var s = state || (H && H.state());
     if (!s.tramo || typeof s.tramo !== "object" || Array.isArray(s.tramo)) s.tramo = {};
@@ -689,12 +690,12 @@
     if (!f) return "";
     i = Math.max(0, Math.min(f.length - 1, i || 0));
     var x = f[i], html = '<div class="card ficha"><p class="muted small">📐 Ficha del género · ' + (i + 1) + " de " + f.length + "</p>" +
-      "<h2" + langAttr() + ">" + esc(x.h) + "</h2>" + (x.p ? "<p>" + H.mk(x.p) + "</p>" : "");
+      "<h2" + langAttr() + ">" + esc(x.h) + "</h2>" + (x.p ? "<p>" + mk(x.p) + "</p>" : "");
     if (x.list && x.list.length) html += '<table class="res">' + x.list.map(function (r) {
-      return "<tr><td" + langAttr() + "><b>" + esc(r[0]) + "</b></td><td>" + H.mk(r[1] || "") + "</td></tr>";
+      return "<tr><td" + langAttr() + "><b>" + esc(r[0]) + "</b></td><td>" + mk(r[1] || "") + "</td></tr>";
     }).join("") + "</table>";
     if (x.model && x.model.length) html += x.model.map(function (r) {
-      return '<p class="model"' + langAttr() + ">" + esc(r[0]) + '</p><p class="muted small">↑ ' + H.mk(r[1] || "") + "</p>";
+      return '<p class="model"' + langAttr() + ">" + esc(r[0]) + '</p><p class="muted small">↑ ' + mk(r[1] || "") + "</p>";
     }).join("");
     return html + "</div>";
   }
@@ -727,11 +728,11 @@
       "<h1>🖋️ <span" + langAttr() + ">" + esc(c.title) + "</span></h1>" +
       '<p class="lead">Tarea · ' + esc(g.name || c.genre) + " · " + esc(s.level) + " · semana " + cur.week + "</p>" +
       '<div class="card"><p' + langAttr() + ">" + esc(c.t) + "</p>" +
-      '<p class="muted small">' + H.mk(c.es) + "</p>" +
+      '<p class="muted small">' + mk(c.es) + "</p>" +
       '<div class="row"><button class="tab" id="trsrc" data-src="' + fonte[0] + '">' + fonte[1] + "</button>" +
       (c.fonte === "entrambi" ? '<button class="tab" id="trsrc2">🎧 Volver a escuchar</button>' : "") +
       (fichaOf(g) ? '<button class="tab" id="trficha">📐 Ficha del género</button>' : "") + "</div>" +
-      (g.hint ? '<p class="muted small">📐 ' + H.mk(g.hint) + "</p>" : "") + structsLine(cur.week) + "</div>" +
+      (g.hint ? '<p class="muted small">📐 ' + mk(g.hint) + "</p>" : "") + structsLine(cur.week) + "</div>" +
       (H.pliego || function (w, a) { return a; })(cur.week, '<textarea id="trtext" class="grow scrivi" rows="12" spellcheck="false" autocapitalize="sentences"' + langAttr() + ">" + esc(draft) + "</textarea>") +
       '<p class="muted small" id="trcount">' + countLine(draft) + "</p>" +
       '<div class="row" style="margin-top:10px"><button class="btn" id="trcheck">🔎 Revisar y entregar</button>' +

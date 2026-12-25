@@ -30,7 +30,8 @@ S.weeks().forEach(function (w) {
 // palabras; desde la 14 la consigna va en italiano.
 S.weeks().filter(function (w) { return w >= 8 && w <= 25; }).forEach(function (w) {
   var t = S.TASKS[w], n = S.check(t.model, w).reqs[0].n;
-  ok(t.min >= 40 && t.min <= 55 && n >= t.min && n <= 80, "semana " + w + ": tarea de 40-80 palabras (mínimo " + t.min + ", modelo " + n + ")");
+  // (5.0) desde la 15 suben de a poco hasta 90, para que la 27 (120) no sea un escalón
+  ok(t.min >= 40 && t.min <= (w < 15 ? 55 : 90) && n >= t.min && n <= (w < 15 ? 80 : 110) && (w < 16 || t.min >= S.TASKS[w - 1].min), "semana " + w + ": tarea situada, sin escalones (mínimo " + t.min + ", modelo " + n + ")");
   if (w >= 14) ok(/\b(scrivi|rispondi|racconta|chiedi)\w*/i.test(t.t) && !/[¿¡]|\b(contá|escribí|decile)\b/i.test(t.t), "semana " + w + ": la consigna va en italiano");
 });
 

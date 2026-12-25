@@ -5,7 +5,7 @@ escuchar y de dictado del curso, para que no dependan de la voz del teléfono.
 En alemán y en griego (TODO_EL_CURSO), además, todo lo que la app lee del curso: las
 respuestas, los ejemplos de la lección y las palabras (tools/audio/textos.js).
 
-    python3 -m venv /tmp/piper && /tmp/piper/bin/pip install piper-tts kokoro-onnx numpy pyworld "setuptools<80"
+    python3 -m venv /tmp/piper && /tmp/piper/bin/pip install piper-tts kokoro-onnx supertonic num2words numpy pyworld "setuptools<80"
     /tmp/piper/bin/python tools/audio/grabar.py [it pt de el] [--solo-listar] [--manifiesto] [--preguntas] [--voz=kokoro/im_nicola]
 
 Las preguntas suenan a pregunta por tools/audio/melodia.py (--preguntas:
@@ -49,7 +49,11 @@ KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-fi
 CACHE = os.environ.get("PIPER_VOICES", os.path.expanduser("~/.cache/piper-voices"))
 
 # Las voces por idioma y lugar: (modelo, altura).  «kokoro/…» es Kokoro-82M:
-# las de hombre en italiano y todas en portugués de Brasil, donde Piper tenía
+# «supertonic/…» es Supertonic 3 (5.0): cinco hombres y cinco mujeres que hablan
+# los cuatro idiomas; es lo más parecido a gente distinta sin grabar a nadie.
+# Medido con un reconocedor de voz sobre párrafos enteros: de 4 a 6 % de palabras
+# mal en alemán, contando los errores del propio reconocedor.
+# Kokoro: las de hombre en italiano y todas en portugués de Brasil, donde Piper tenía
 # una muy pobre o ninguna.  Medido con un reconocedor de voz sobre las
 # mismas frases: Riccardo 37 de 43 palabras y Nicola 43; una voz de hombre
 # aguda 37 de 44 y Dora 44.  Y las preguntas en portugués oídas como pregunta:
@@ -57,17 +61,19 @@ CACHE = os.environ.get("PIPER_VOICES", os.path.expanduser("~/.cache/piper-voices
 VOICES = {
     "it": {"": ("it_IT-paola-medium", 1.0), "lec": ("kokoro/if_sara", 1.0),
            "f1": ("it_IT-paola-medium", 1.0), "f2": ("it_IT-serena-medium", 1.0), "f3": ("it_IT-paola-medium", 1.1),
-           "m1": ("kokoro/im_nicola", 1.0), "m2": ("kokoro/im_nicola", 0.93), "m3": ("kokoro/im_nicola", 1.07)},
+           "m1": ("kokoro/im_nicola", 1.0), "m2": ("supertonic/M3", 1.0), "m3": ("supertonic/M4", 1.0)},
     "pt": {"": ("kokoro/pm_alex", 1.0), "lec": ("kokoro/pm_alex", 1.0),
-           "m1": ("kokoro/pm_alex", 1.0), "m2": ("kokoro/pm_alex", 0.93), "m3": ("kokoro/pm_alex", 1.07),
-           "f1": ("kokoro/pf_dora", 1.0), "f2": ("kokoro/pf_dora", 0.94), "f3": ("kokoro/pf_dora", 1.06)},
+           "m1": ("kokoro/pm_alex", 1.0), "m2": ("supertonic/M3", 1.0), "m3": ("supertonic/M4", 1.0),
+           "f1": ("kokoro/pf_dora", 1.0), "f2": ("supertonic/F1", 1.0), "f3": ("supertonic/F3", 1.0)},
     "de": {"": ("de_DE-thorsten-medium", 1.0),
-           "m1": ("de_DE-thorsten-medium", 1.0), "m2": ("de_DE-thorsten-medium", 0.92), "m3": ("de_DE-thorsten-medium", 1.08),
-           "f1": ("de_DE-kerstin-low", 1.0), "f2": ("de_DE-kerstin-low", 1.1), "f3": ("de_DE-kerstin-low", 0.94)},
-    # Piper tiene una sola voz griega (de mujer): los hombres, la misma más grave.
+           "leca": ("supertonic/F1", 1.0), "lecb": ("supertonic/M1", 1.0),
+           "m1": ("de_DE-thorsten-medium", 1.0), "m2": ("supertonic/M1", 1.0), "m3": ("supertonic/M3", 1.0),
+           "f1": ("supertonic/F1", 1.0), "f2": ("supertonic/F3", 1.0), "f3": ("supertonic/F2", 1.0)},
+    # Piper tiene una sola voz griega (de mujer): hasta la 5.0 los hombres eran ella, más grave.
     "el": {"": ("el_GR-rapunzelina-medium", 1.0),
-           "f1": ("el_GR-rapunzelina-medium", 1.0), "f2": ("el_GR-rapunzelina-medium", 1.08), "f3": ("el_GR-rapunzelina-medium", 0.95),
-           "m1": ("el_GR-rapunzelina-medium", 0.84), "m2": ("el_GR-rapunzelina-medium", 0.8), "m3": ("el_GR-rapunzelina-medium", 0.88)},
+           "leca": ("supertonic/F1", 1.0), "lecb": ("supertonic/M1", 1.0),
+           "f1": ("el_GR-rapunzelina-medium", 1.0), "f2": ("supertonic/F3", 1.0), "f3": ("supertonic/F2", 1.0),
+           "m1": ("supertonic/M1", 1.0), "m2": ("supertonic/M3", 1.0), "m3": ("supertonic/M4", 1.0)},
 }
 # Los idiomas en los que se graba todo lo que la app lee del curso, no solo
 # la escucha: los que el teléfono no suele tener instalados.
@@ -86,6 +92,7 @@ CREDITS = {
     "de_DE-thorsten-medium": "Thorsten (Piper, Thorsten-Voice, CC0)",
     "de_DE-kerstin-low": "Kerstin (Piper, CC0)",
     "el_GR-rapunzelina-medium": "Rapunzelina (Piper, datos CC0)",
+    **{"supertonic/" + v: v + " (Supertonic 3, Supertone, OpenRAIL-M)" for v in ("F1", "F2", "F3", "M1", "M3", "M4")},
 }
 
 
@@ -202,8 +209,8 @@ def collect(lang):
     # solo quién las lee: en la app son una frase suelta (clave sin lugar)
     out = subprocess.run(["node", os.path.join(ROOT, "tools", "audio", "textos.js"), lang, "--lecturas"],
                          capture_output=True, text=True, check=True).stdout
-    for t in json.loads(out):
-        jobs.append(("lec", t))
+    for t, quien in json.loads(out):         # quien: «a» o «b», un lector por texto
+        jobs.append(("lec" + quien if "lec" + quien in VOICES[lang] else "lec", t))
     # El alemán: el teléfono casi nunca trae voz alemana, así que se graba
     # todo lo que la app lee del curso (tools/audio/textos.js).
     if lang in TODO_EL_CURSO:
@@ -220,7 +227,7 @@ def collect(lang):
     out, seen = [], set()
     for slot, text in jobs:
         t = norm(text)
-        k = key(t, "" if slot == "lec" else slot)
+        k = key(t, "" if slot.startswith("lec") else slot)
         if t and k not in seen:
             seen.add(k)
             out.append((k, slot, t))
@@ -259,6 +266,30 @@ class Kokoro:
         return np.asarray(x, dtype=np.float64), sr
 
 
+class Supertonic:
+    """Supertonic 3 (ONNX, corre local): diez voces en los cuatro idiomas."""
+    tries = 4
+    PACE = (1.0, 0.97, 1.03, 0.95)
+    model = None
+
+    def __init__(self, name):
+        from supertonic import TTS
+        if Supertonic.model is None:
+            Supertonic.model = TTS(intra_op_num_threads=1)
+        self.st, self.n, self.last, self.lang = Supertonic.model.get_voice_style(name), 0, None, "it"
+
+    def phonemize(self, text):
+        return [[c for c in text if c.isalpha()]]
+
+    def samples(self, text):
+        import numpy as np
+        self.n = self.n + 1 if text == self.last else 0
+        self.last = text
+        from cifras import en_palabras
+        x, _ = Supertonic.model.synthesize(en_palabras(text, self.lang), voice_style=self.st, total_steps=8, speed=self.PACE[self.n % 4], lang=self.lang)
+        return np.asarray(x, dtype=np.float64).squeeze(), 44100
+
+
 def fetch(url, name):
     p = os.path.join(CACHE, name)
     if not os.path.exists(p):
@@ -272,6 +303,8 @@ def fetch(url, name):
 def voice(name):
     if name not in _loaded and name.startswith("kokoro/"):
         _loaded[name] = Kokoro(name.split("/")[1])
+    if name not in _loaded and name.startswith("supertonic/"):
+        _loaded[name] = Supertonic(name.split("/")[1])
     if name not in _loaded:
         from piper import PiperVoice
         os.makedirs(CACHE, exist_ok=True)
@@ -290,6 +323,8 @@ def voice(name):
 def render(slot_voice, text, out, lang="it", rate="32k"):
     name, pitch = slot_voice
     v = voice(name)
+    if isinstance(v, Supertonic):
+        v.lang = lang
     import numpy as np
     import melodia
     x, sr, did = melodia.say(v, text, lang)
@@ -373,7 +408,7 @@ def main(args):
         if "--manifiesto" in args_:            # only the manifest, from the files there are
             manifest(lang, have & {j[0] for j in jobs}, {VOICES[lang][s if s in VOICES[lang] else ""][0] for _, s, _ in jobs})
             continue
-        args = [(VOICES[lang][slot if slot in VOICES[lang] else ""], text, os.path.join(d, k + ".mp3"), lang, "24k" if slot == "lec" else "32k") for k, slot, text in todo]
+        args = [(VOICES[lang][slot if slot in VOICES[lang] else ""], text, os.path.join(d, k + ".mp3"), lang, "24k" if slot.startswith("lec") else "32k") for k, slot, text in todo]
         for n in {a[0][0] for a in args}:
             voice(n)                             # downloaded once, before the workers start
         _loaded.clear()
