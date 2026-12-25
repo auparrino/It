@@ -201,8 +201,8 @@
       g: [["sapevo, conoscevo", "ya lo sabía, lo conocía", "de-fondo"], ["ho saputo, ho conosciuto", "me enteré, lo conocí", "un-hecho"]],
       clave: "Es nuestro «lo **supe** ayer», que quiere decir «me enteré», y «la **conocí** en Roma», que es la primera vez. *L'**ho saputo** ieri, l'**ho conosciuta** a Roma*." },
 
-    { id: "mi-sono-lavato", week: 16, b: { "16.0": "Todos con essere" }, d: [], pide: "¿Me lo hago a mí, o se lo hago a otro?",
-      g: [["mi sono lavato", "a mí: con sono", "a-si-mismo"], ["ho lavato la macchina", "a otra cosa: con ho", "el-que-hace"]],
+    { id: "mi-sono-lavato", week: 16, b: { "16.0": "Todos con essere" }, d: ["homisono"], pide: "¿Me lo hago a mí, o se lo hago a otro?",
+      g: [["ho lavato la macchina", "a otra cosa: con ho", "el-que-hace"], ["mi sono lavato", "a mí: con sono", "a-si-mismo"]],
       clave: "No alcanza con que haya un *ti*. *Ti **sei** lavato*: vos a vos, y ahí va *essere*. *Ti **ho** visto*: yo a vos, y sigue *ho*." },
     { id: "mi-adelante", week: 16, b: { "16.3": "Con modales" }, d: [], pide: "¿El «mi» está adelante, o pegado atrás?",
       clave: "El *mi* contagia al que tiene al lado. Si está adelante, sale *sono*: ***mi sono*** *dovuto alzare*. Si se fue al final, no lo toca y queda *ho*: ***ho*** *dovuto alzar**mi***." },
@@ -490,7 +490,7 @@
 
     { id: "burro", week: 50, b: { "50.0": "Los clásicos" }, d: [],
       clave: "Aprendelos en cadena, que cada uno empuja al otro: *burro* es manteca, y el burro es *asino*; *aceto* es vinagre, y el aceite es *olio*; *salire* es subir, y salir es *uscire*; *largo* es ancho, y largo es *lungo*." },
-    { id: "bravo", week: 50, b: { "50.2": "Palabras que" }, d: [], pide: "¿Es rico o buena persona, o le sale bien lo que hace?",
+    { id: "bravo", week: 50, b: { "50.2": "Palabras que" }, d: ["buonobravo"], pide: "¿Es rico o buena persona, o le sale bien lo que hace?",
       g: [["buono, buona, buoni", "rico, o buena persona", "querer"], ["bravo, brava, bravi", "le sale bien lo que hace", "poder"]],
       clave: "«¡Bravo!» se le grita al que lo hizo bien. Un buen cocinero es *un **bravo** cuoco*; el guiso es ***buono***. Y *un uomo **buono*** tiene buen corazón, aunque cocine mal." },
     { id: "taza-de-te", week: 50, b: { "50.4": "Preposiciones de nivel" }, d: [], pide: "¿Digo para qué sirve, o qué tiene adentro?",
@@ -619,7 +619,7 @@
       clave: "Se mueve solo el primero, como en «**me** las arreglo, **te** las arreglás»: ***me** la cavo, **te** la cavi, **se** la cava*. El *la* queda quieto." },
     { id: "estara-en-reunion", week: 45, b: { "45.9": "Suponer con el futuro" },
       clave: "Es nuestro «**estará** en una reunión»: ***sarà** in riunione*. Y si ya pasó, «se **habrá** perdido»: *si **sarà** perso*." },
-    { id: "media-o-la-mitad", week: 47, b: { "47.1": "Fracciones" }, pide: "¿Decís «la mitad de», o «medio, media»?",
+    { id: "media-o-la-mitad", week: 47, b: { "47.1": "Fracciones" }, d: ["metamezzo"], pide: "¿Decís «la mitad de», o «medio, media»?",
       g: [["la metà della bottiglia", "la mitad de la botella", "una-parte"], ["mezza bottiglia", "media botella", "poco"]],
       clave: "El corte es el mismo que en castellano: con «de», *la **metà di***; pegado a la cosa, ***mezzo**, **mezza***." },
     { id: "el-veinte-por-ciento", week: 47, b: { "47.2": "Porcentajes" },
@@ -635,6 +635,14 @@
     { id: "a-la-llegada", week: 49, b: { "49.5": "Nominalización" },
       clave: "Cambiá el verbo por la cosa: «cuando **llegó** el tren», «a la **llegada** del tren», *all'**arrivo** del treno*. Lo que hacía la acción queda con *di*." },
     { id: "de-saberlo", week: 51, b: { "51.10": "Por propósito: la condición" },
-      clave: "Nuestro «**de** saberlo» cambia de letra: ***a** saperlo*. «**De** haberlo sabido», ***ad** averlo saputo*." }
+      clave: "Nuestro «**de** saberlo» cambia de letra: ***a** saperlo*. «**De** haberlo sabido», ***ad** averlo saputo*." },
+
+    // ------------------------------------------------------------ los duelos nuevos (4.5)
+    { id: "se-hace-hay-que", week: 35, b: {}, d: ["vieneva"], pide: "¿Contás lo que se hace, o decís que hay que hacerlo?",
+      g: [["viene firmato, viene cucinato", "lo que se hace", "se-lo-hacen"], ["va firmato, va cucinato", "hay que hacerlo", "una-orden"]],
+      clave: "*Va* es nuestro «el formulario **va** firmado»: tiene que ser así. *Viene* solo cuenta: siempre se le puede agregar quién, *viene firmato **dal** direttore*." },
+    { id: "benche-o-anche-se", week: 49, b: { "49.7": "Calcos del español" }, d: ["bencheanchese"], pide: "¿El verbo es de duda (sia, abbia), o es un dato (è, ha)?",
+      g: [["benché sia, benché abbia", "de duda", "duda"], ["anche se è, anche se ha", "un dato", "hecho"]],
+      clave: "Los dos son «aunque». *Anche se* trae el *se* de «si» y va con el verbo de todos los días; *benché* suena a libro y pide el de «aunque **sea**»." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

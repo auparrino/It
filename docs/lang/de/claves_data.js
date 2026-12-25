@@ -242,7 +242,7 @@
       clave: "Dos oraciones, dos eses: *ich glaube, da**ss** er kommt*. Una cosa, una ese: *da**s** Buch*. Si en su lugar entra *diese**s*** o *welche**s***, va con una sola, como ellas." },
     { id: "unpedazolargo", week: 18, b: { "18.6": "La subordinada primero" }, d: [],
       clave: "Toda la parte de *wenn*, por larga que sea, es un solo pedazo: el primero. Y el verbo va en el segundo: *Wenn es regnet, | **bleibe** | ich zu Hause*." },
-    { id: "perosino", week: 18, b: { "18.8": "aber o sondern" }, d: [], pide: "¿Es «pero», o es «sino»?",
+    { id: "perosino", week: 18, b: { "18.8": "aber o sondern" }, d: ["abersondern"], pide: "¿Es «pero», o es «sino»?",
       g: [["aber", "pero: valen las dos cosas", "pero"], ["sondern", "sino: no esto, lo otro", "lo-corrige"]],
       clave: "El castellano ya los separa: «no es lindo, **pero** es barato», valen las dos; «no es caro, **sino** barato», una tacha a la otra. Antes de *sondern* siempre hay un «no»." },
 
@@ -390,12 +390,12 @@
     // ------------------------------------------------------------ semana 32
     { id: "verbodeadorno", week: 32, b: { "32.0": "Un sustantivo" }, d: [],
       clave: "En «**tomar** una decisión» tampoco tomás nada: el verbo está de adorno. El alemán eligió otros: la decisión se **encuentra**, *treffen*, como a un amigo; la pregunta se **pone**, *stellen*, como una botella." },
-    { id: "loponenovienesolo", week: 32, b: { "32.3": "Con kommen" }, d: [], pide: "¿Alguien lo hace, o pasa sin que se diga quién?",
+    { id: "loponenovienesolo", week: 32, b: { "32.3": "Con kommen" }, d: ["bringenkommen"], pide: "¿Alguien lo hace, o pasa sin que se diga quién?",
       g: [["bringen, stellen", "alguien lo hace", "el-que-hace"], ["kommen, stehen", "pasa, o está, y no se dice quién", "se-lo-hacen"]],
       clave: "Son los de siempre: alguien **trae** el tema, *zur Sprache bringen*, o el tema **viene** solo, *zur Sprache kommen*. Y *stellen* y *stehen* siguen siendo poner y estar." },
 
     // ------------------------------------------------------------ semana 33
-    { id: "hirviendococido", week: 33, b: { "33.4": "¿I o II?" }, d: [], pide: "¿Lo está haciendo, o ya está hecho?",
+    { id: "hirviendococido", week: 33, b: { "33.4": "¿I o II?" }, d: ["partizipeins"], pide: "¿Lo está haciendo, o ya está hecho?",
       g: [["kochend, lachend", "lo está haciendo", "ahora-mismo"], ["gekocht, gekauft", "ya está hecho", "quedo-asi"]],
       clave: "*-**End*** suena a «-i**end**o» y, pegado a una cosa, dice lo mismo: *koch**end**es Wasser*, agua hirvi**end**o. El *ge-* es nuestro «-ado, -ido»: *ein **ge**kochtes Ei*, un huevo coc**ido**." },
     { id: "atrapante", week: 33, b: { "33.6": "El participio que dice cómo" }, d: [], pide: "¿La cosa lo provoca, o lo siento yo?",
@@ -578,7 +578,7 @@
       clave: "Son los artículos de siempre, *dem, der, dem*. Solo el plural crece: *den* + *en*. *Die Leute, **denen** ich helfe*, la gente **a la que** ayudo." },
     { id: "seriatendria", week: 25, b: { "25.1": "hätte y wäre" },
       clave: "Los puntos lo vuelven imaginado: *war*, era → *w**ä**re*, **sería**; *hatte*, tenía → *h**ä**tte*, **tendría**. A estos dos no les hace falta *würde*." },
-    { id: "porapesar", week: 26, b: { "26.3": "wegen y trotz" }, pide: "¿Pasó por eso, o pasó igual?",
+    { id: "porapesar", week: 26, b: { "26.3": "wegen y trotz" }, d: ["wegentrotz"], pide: "¿Pasó por eso, o pasó igual?",
       g: [["wegen", "pasó por eso", "porque"], ["trotz", "pasó igual", "aunque"]],
       clave: "*Trotz* está adentro de *trotzdem*, «igual». Los dos van con una cosa sola: *wegen des Regens*, por la lluvia; *trotz des Regens*, a pesar de la lluvia." },
     { id: "numeroohecho", week: 26, b: { "26.4": "während" },
@@ -731,6 +731,17 @@
     { id: "tengaseencuenta", week: 49, b: { "49.2": "Es sei darauf" },
       clave: "Es nuestro «**téngase** en cuenta», «**sea** dicho»: *es **sei** darauf hingewiesen*. Con *ist* contaría algo; con *sei* se lo pide al que lee." },
     { id: "primeroyultimo", week: 50, b: { "50.1": "Ersterer" },
-      clave: "*Erst*, primero; *letzt*, último: ***Letzt**erer* es lo **último** que nombraste, o sea, lo que quedó más cerca. Solo sirven si son dos." }
+      clave: "*Erst*, primero; *letzt*, último: ***Letzt**erer* es lo **último** que nombraste, o sea, lo que quedó más cerca. Solo sirven si son dos." },
+
+    // ------------------------------------------------------------ los duelos nuevos (4.5)
+    { id: "hatteowar", week: 28, b: {}, d: ["hattewar"], pide: "¿Se movió o cambió, o hizo otra cosa?",
+      g: [["hatte gegessen, hatte gelesen", "hizo otra cosa", "el-que-hace"], ["war gegangen, war eingeschlafen", "se movió o cambió", "ir"]],
+      clave: "Decilo en el pasado de siempre y dale un paso atrás al auxiliar: *sie **hat** gegessen*, *sie **hatte** gegessen*; *sie **ist** gegangen*, *sie **war** gegangen*." },
+    { id: "yafueotodavia", week: 43, b: {}, d: ["haettewuerde"], pide: "¿Ya fue, o todavía puede pasar?",
+      g: [["hätte … gemacht", "ya fue: lo habría hecho", "ya-antes"], ["würde … machen", "todavía puede: lo haría", "mas-adelante"]],
+      clave: "Mirá el fondo de la frase. Si hay un *ge-*, ya fue: *ich **hätte** es **ge**sagt*. Si está el verbo entero, todavía puede ser: *ich **würde** es **sagen***." },
+    { id: "sudeustedodeella", week: 45, b: {}, d: ["ihregross"], pide: "¿Es de quien la lee, o de otra persona?",
+      g: [["Ihre Nachricht", "de quien la lee: de usted", "de-usted"], ["ihre Nachricht", "de otra persona: de ella, de ellos", "otra-persona"]],
+      clave: "La mayúscula es un saludo con el sombrero: *Sie, **I**hnen, **I**hr* solo se la sacan a quien tienen enfrente. De los que no están, se habla con minúscula." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

@@ -56,6 +56,12 @@
     "duel:normahabla": [[49, "vi ele → vi-o"], [33, "Habla y escritura"]],
     "duel:proclise": [[33, "Los que atraen el pronombre"], [33, "Ênclise por defecto"]],
     "duel:darfazer": [[50, "Verbos soporte: dar certo, fazer questão, tomar banho"], [50, "Cuando el español usa otro verbo"]],
+    "duel:maismas": [19, "mais / menos ... (do) que"],
+    "duel:ondeaonde": [25, "onde y aonde"],
+    "duel:taotanto": [[19, "tão ... quanto: la igualdad"], [34, "Consecuencia: tão… que, tanto… que, de modo que"]],
+    "duel:acaomento": [40, "-ção y -mento: el verbo hecho sustantivo"],
+    "duel:chegandoterminada": [[42, "Reducida de gerundio"], [42, "Reducida de participio"]],
+    "duel:apesarembora": [47, "Contraargumentar"],
     /* «La misma frase, otro sentido» */
     "sent:se-01": [4, "Describir a alguien: ser, estar, ter"],
     "sent:se-02": [7, "¿Cuándo? em, no, às, daqui a"],

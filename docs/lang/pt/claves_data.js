@@ -218,10 +218,10 @@
     { id: "queria", week: 18, b: { "18.3": "Al hablar: queria, podia" }, pide: "¿Un mail al hotel, o el kiosco de la playa?",
       g: [["gostaria, poderia", "con más protocolo", "de-usted"], ["queria, podia", "de todos los días", "de-vos"]],
       clave: "*Queria um mate* es tu «quería un mate», igual de amable. «Quisiera», en cambio, no tiene mellizo: es *gostaria*, que sigue pidiendo su *de*: *gostaria **de** um café*." },
-    { id: "mais-mas", week: 19, b: { "19.0": "mais / menos ... (do) que" }, pide: "¿Sumás, o ponés un pero?",
+    { id: "mais-mas", week: 19, b: { "19.0": "mais / menos ... (do) que" }, d: ["maismas"], pide: "¿Sumás, o ponés un pero?",
       g: [["mais", "más", "mas-que"], ["mas", "pero", "pero"]],
       clave: "*Mas* es «pero», como el «mas» sin tilde de los libros: «quiso hablar, mas no pudo». El que suma lleva una letra de más: *ma**i**s*." },
-    { id: "tao-tanto", week: 19, b: { "19.1": "tão ... quanto: la", "34.7": "Consecuencia: tão… que" }, pide: "¿Decís «tan», o decís «tanto»?",
+    { id: "tao-tanto", week: 19, b: { "19.1": "tão ... quanto: la", "34.7": "Consecuencia: tão… que" }, d: ["taotanto"], pide: "¿Decís «tan», o decís «tanto»?",
       g: [["tão", "tan: tão caro", "como-es"], ["tanto, tanta, tantos, tantas", "tanto, tanta: tanta gente", "mucho"]],
       clave: "La **n** de «ta**n**» se subió a la vocal: *t**ã**o*. Y «cuanto» es *quanto*: «tan… cuanto», *tão quente **quanto** o Rio*." },
     { id: "tudo-todo", week: 20, b: { "20.0": "tudo ≠ todo" }, d: ["tudotodo"], pide: "¿Va solo, o acompaña a otra palabra?",
@@ -278,7 +278,7 @@
       clave: "*Vai que chov**e*** es tu «mirá si llueve»: lo ves venir y el verbo queda como está. *Tomara que chov**a*** es «ojalá llueva», con la vocal cambiada, igual que acá." },
     { id: "com-quem", week: 25, b: { "25.1": "quem, tras preposición" },
       clave: "«La persona **con la que** hablé» suelta el «la»: *a pessoa **com quem** falei*. Y si el verbo no pide nada, nada: «la chica **a la que** conocí», *a moça **que** conheci*." },
-    { id: "onde-aonde", week: 25, b: { "25.2": "onde y aonde" }, pide: "¿Estás ahí, o vas para allá?",
+    { id: "onde-aonde", week: 25, b: { "25.2": "onde y aonde" }, d: ["ondeaonde"], pide: "¿Estás ahí, o vas para allá?",
       g: [["onde", "donde estoy", "donde-queda"], ["aonde", "adonde voy", "ir"]],
       clave: "La **a** de *aonde* es la de «**a**dónde»: aparece solo si el verbo va a un lugar. *Aonde você **vai**?*, pero *onde você **mora**?* Hablando, *onde* se usa para todo." },
     { id: "o-que", week: 25, b: { "25.3": "o que = lo que" },
@@ -537,7 +537,8 @@
       clave: "Un paso para atrás, como acá: «**voy**», «dijo que **iba**», *disse que **ia***; «**estoy**», «dijo que **estaba**», *disse que **estava***." },
     { id: "aca-alla-pt", week: 31, b: { "31.3": "Pronombres, lugar y tiempo" },
       clave: "Todo lo que estaba cerca se aleja, como en castellano: *aqui, **lá***; *hoje, **naquele dia***; *amanhã, **no dia seguinte***." },
-    { id: "tratamiento-mento", week: 40, b: { "40.0": "-ção y -mento", "44.1": "-ção, -mento" },
+    { id: "tratamiento-mento", week: 40, b: { "40.0": "-ção y -mento", "44.1": "-ção, -mento" }, d: ["acaomento"], pide: "¿Cómo termina la palabra?",
+      g: [["-ção, -são, -agem", "va con a", "femenino"], ["-mento", "va con o", "masculino"]],
       clave: "«-Ción» es ***-ção***, y sigue siendo **la**: *a informa**ção***. «-Miento» es ***-mento***, y sigue siendo **el**: *o trata**mento***." },
     { id: "hiciera-habia-hecho", week: 41, b: { "41.0": "Cómo se forma" },
       clave: "Engaña: *fize**ra*** parece «hicie**ra**», pero es «**había** hecho». Cuando la veas en una novela, leé «había»." },
@@ -564,7 +565,7 @@
     { id: "parece-que-viene", week: 47, b: { "47.0": "Modalizadores" }, pide: "¿Solo puede ser, o todo apunta a que sí?",
       g: [["pode ser que venha", "solo puede ser", "duda"], ["parece que vem", "todo apunta a que sí", "lo-confirma"]],
       clave: "Cambia donde cambia en castellano: «puede ser que **venga**», *que **venha***; «parece que **viene**», *que **vem***." },
-    { id: "apesar-o-embora", week: 47, b: { "47.3": "Contraargumentar" }, pide: "¿Sigue el verbo entero, o un «sea, tenga»?",
+    { id: "apesar-o-embora", week: 47, b: { "47.3": "Contraargumentar" }, d: ["apesarembora"], pide: "¿Sigue el verbo entero, o un «sea, tenga»?",
       g: [["apesar de ser bom", "el verbo entero: ser", "sigue-un-verbo"], ["embora seja bom", "un «sea»: seja", "sigue-una-oracion"]],
       clave: "*Apesar **de*** es «a pesar de **ser**»; *embora* es «aunque **sea**». No se mezclan." },
     { id: "segun-ele", week: 48, b: { "48.2": "Atribuir la fuente" },
@@ -572,6 +573,11 @@
     { id: "sacar-tirar", week: 50, b: { "50.1": "Cuando el español usa otro verbo" },
       clave: "*Tirar* es **sacar**: ***tirar** uma foto*, ***tirar** o casaco*, ***tirar** nota boa*. Tirar a la basura es *jogar fora*." },
     { id: "sin-la-a-de-persona", week: 51, b: { "51.4": "Regencia: cada verbo" },
-      clave: "La «a» de las personas no existe: «amo **a** mi madre», *amo minha mãe*; «ayudo **a** mi hermano», *ajudo meu irmão*." }
+      clave: "La «a» de las personas no existe: «amo **a** mi madre», *amo minha mãe*; «ayudo **a** mi hermano», *ajudo meu irmão*." },
+
+    // ------------------------------------------------------------ los duelos nuevos (4.5)
+    { id: "terminada-terminando", week: 42, b: {}, d: ["chegandoterminada"], pide: "¿Lo hace el de la frase, o ya quedó hecho?",
+      g: [["chegando, lendo, saindo", "lo hace el de la frase", "el-que-hace"], ["terminada, feitas, assinado", "ya quedó hecho", "quedo-asi"]],
+      clave: "Fijate si copia a la palabra de al lado: *terminad**a a** reunião*, *feit**as as** malas*. El de *-ndo* no copia a nadie." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

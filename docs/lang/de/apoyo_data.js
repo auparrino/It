@@ -63,6 +63,13 @@
     "duel:wasdas": [[50, "Lo cual: was, womit, wodurch, wobei"], [24, "was: alles, was…"]],
     "duel:firmaunterschrift": [51, "Falsos amigos con el castellano"],
     "duel:kollegekollegen": [52, "Casos y declinación: el chequeo final"],
+    "duel:hattewar": [28, "hatte / war + participio"],
+    "duel:abersondern": [[18, "aber o sondern"], [29, "nicht nur … sondern auch: no solo … sino también"]],
+    "duel:bringenkommen": [32, "Con kommen, stehen, bringen: el par activo y el par sin agente"],
+    "duel:partizipeins": [33, "¿I o II? Mientras o después"],
+    "duel:wegentrotz": [26, "wegen y trotz"],
+    "duel:haettewuerde": [[30, "Un pasado que pesa en el presente"], [43, "hätte + doble infinitivo"]],
+    "duel:ihregross": [45, "La estructura de la carta"],
 
     // La misma frase
     "sent:se-01": [4, "El acusativo: solo cambia el masculino"],

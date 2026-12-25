@@ -567,7 +567,7 @@
     { id: "quisiera", week: 32, b: { "32.0": "Θα ήθελα" }, pide: "¿Vas a querer, querías, o quisieras?",
       g: [["θα θέλω", "voy a querer", "mas-adelante"], ["ήθελα", "quería", "de-fondo"], ["θα ήθελα", "quisiera", "sueno"]],
       clave: "*Θα* mira para adelante y *ήθελα*, para atrás. Juntos no son ni una cosa ni la otra: por eso el pedido suena amable." },
-    { id: "estara-serian", week: 32, b: { "32.3": "Θα είναι" }, pide: "¿Lo suponés de ahora, o de antes?",
+    { id: "estara-serian", week: 32, b: { "32.3": "Θα είναι" }, d: ["einaiitan"], pide: "¿Lo suponés de ahora, o de antes?",
       g: [["θα είναι στο γραφείο", "de ahora: estará", "ahora-mismo"], ["θα ήταν δέκα η ώρα", "de antes: serían", "ya-antes"]],
       clave: "El mismo truco que en castellano: «**estará** en la oficina», *θα **είναι***; «**serían** las diez», *θα **ήταν***." },
     { id: "te-espero-me-espera", week: 33, b: { "33.1": "Yo, vos, él" },
@@ -613,7 +613,7 @@
       clave: "El griego no tiene «sino»: usa «pero **también**», *αλλά **και***. Si te olvidás el *και*, dijiste otra cosa." },
     { id: "hetero", week: 41, b: { "41.3": "Αφενός" },
       clave: "Está el «otro» de «**hetero**»: *αφ**ενός***, por **un** lado; *αφ**ετέρου***, por el **otro**. Si empezaste con uno, hay que cerrar con el otro." },
-    { id: "lo-que-sigue", week: 41, b: { "41.4": "Επομένως" }, pide: "¿Trae la causa, o lo que salió de ahí?",
+    { id: "lo-que-sigue", week: 41, b: { "41.4": "Επομένως" }, d: ["giatiepomenos"], pide: "¿Trae la causa, o lo que salió de ahí?",
       g: [["γιατί, επειδή", "la causa", "porque"], ["επομένως, συνεπώς", "lo que salió de ahí", "entonces"]],
       clave: "*Επομένως* tiene adentro *επόμενος*, «el que sigue»: es lo que **sigue** de lo anterior." },
     { id: "puede-que-llueva", week: 41, b: { "41.6": "Ενδέχεται να" },
@@ -623,12 +623,12 @@
     { id: "paso-dijo-se-comenta", week: 42, b: { "42.5": "Γεγονός" }, pide: "¿Pasó, lo dijo alguien, o se comenta?",
       g: [["ανακοίνωσε, επιβεβαίωσε", "pasó: lo confirman", "hecho"], ["δήλωσε, τόνισε", "lo dijo alguien", "cita"], ["λέγεται, φέρεται", "se comenta", "la-gente"]],
       clave: "*Η φήμη*, el rumor, es prima de la «**fama**»: lo que anda diciendo la gente." },
-    { id: "miles-y-millones", week: 43, b: { "43.1": "Εκατομμύρια" }, pide: "¿Son miles, o son millones?",
+    { id: "miles-y-millones", week: 43, b: { "43.1": "Εκατομμύρια" }, d: ["treistria"], pide: "¿Son miles, o son millones?",
       g: [["τρεις χιλιάδες", "miles: van como «ellas»", "femenino"], ["τρία εκατομμύρια", "millones: van con το", "neutro"]],
       clave: "Ojo con el que parece «billón»: *το **δισ**εκατομμύριο* son **mil** millones." },
     { id: "el-un-tercio", week: 43, b: { "43.3": "Το ένα τρίτο" },
       clave: "El griego dice «**el** un tercio»: ***το** ένα τρίτο*. Y el «de los» lo pone *των*: ***των** εργαζομένων*. No hace falta nada más." },
-    { id: "deber-y-derecho", week: 44, b: { "44.5": "Οφείλει να" }, pide: "¿Está obligado, o tiene derecho?",
+    { id: "deber-y-derecho", week: 44, b: { "44.5": "Οφείλει να" }, d: ["ofeileidik"], pide: "¿Está obligado, o tiene derecho?",
       g: [["οφείλει να", "está obligado", "una-orden"], ["δικαιούται να", "tiene derecho", "con-permiso"]],
       clave: "*Οφείλω* también es deber plata: el que **debe**, paga. Y *δικαιούμαι* tiene adentro *το δίκαιο*, el **derecho**." },
     { id: "lo-mejor-de-si", week: 45, b: { "45.1": "Έβαλα τα δυνατά μου" },
@@ -651,6 +651,17 @@
       g: [["μπορεί να ξεχάσει", "más adelante: que se olvide", "mas-adelante"], ["μπορεί να ξέχασε", "ya pasó: que se haya olvidado", "ya-antes"]],
       clave: "Mirá el final: *ξεχάσ**ει*** mira para adelante; *ξέχασ**ε*** ya pasó. El *μπορεί να* es el mismo." },
     { id: "la-e-de-mas", week: 48, b: { "48.2": "Λέγανε" },
-      clave: "La **-ε** del final no agrega nada: *γράφουν**ε*** es *γράφουν*. Lo que importa es la letra de antes: *γράψα**ν**ε*, escribieron; *γράψα**μ**ε*, escribimos." }
+      clave: "La **-ε** del final no agrega nada: *γράφουν**ε*** es *γράφουν*. Lo que importa es la letra de antes: *γράψα**ν**ε*, escribieron; *γράψα**μ**ε*, escribimos." },
+
+    // ------------------------------------------------------------ los duelos nuevos (4.5)
+    { id: "ya-esta-ya-estaba", week: 27, b: {}, d: ["echoicha"], pide: "¿Lo mirás desde hoy, o desde otro momento que ya pasó?",
+      g: [["έχει φύγει", "desde hoy: ya se fue", "hasta-hoy"], ["είχε φύγει", "desde antes: ya se había ido", "ya-antes"]],
+      clave: "Si podés decir «ya se **había** ido cuando…», va *είχε*. Si es «ya se fue, y ahora…», *έχει*." },
+    { id: "pregunto-o-pidio", week: 33, b: {}, d: ["rotisezitise"], pide: "¿Quiere saber algo, o quiere que le den algo?",
+      g: [["ρώτησε", "quiere saber: preguntó", "una-pregunta"], ["ζήτησε", "quiere que le den: pidió", "lo-que-recibe"]],
+      clave: "Mirá lo que sigue. Detrás de *ρώτησε* hay una pregunta: *αν, πού, τι*. Detrás de *ζήτησε*, una cosa o un *να*." },
+    { id: "cuentan-o-esperan", week: 42, b: {}, d: ["legetaianam"], pide: "¿Cuentan cómo es, o esperan que pase?",
+      g: [["λέγεται ότι", "cuentan cómo es", "hecho"], ["αναμένεται να", "esperan que pase", "espera"]],
+      clave: "*Ότι* trae lo que alguien da por cierto, aunque sea un rumor. *Να* trae lo que todavía no pasó: se espera, se pide, se quiere." }
   ];
 })(typeof window !== "undefined" ? window : globalThis);

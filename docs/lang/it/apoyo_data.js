@@ -56,6 +56,11 @@
     "duel:dopoprima": [43, "El infinitivo compuesto"],
     "duel:gerpart": [[44, "El gerundio simple"], [44, "El participio pasado absoluto"]],
     "duel:cela": [45, "Cómo se conjugan"],
+    "duel:homisono": [[16, "Todos con essere. Todos."], [16, "El mismo verbo con y sin pronombre"]],
+    "duel:vieneva": [[35, "venire: la pasiva de acción"], [35, "andare: la pasiva de obligación"]],
+    "duel:metamezzo": [47, "Fracciones"],
+    "duel:bencheanchese": [[28, "Los que piden congiuntivo"], [49, "Calcos del español que bajan el registro"]],
+    "duel:buonobravo": [50, "Palabras que el castellano no distingue"],
     // La misma frase
     "sent:se-01": [3, "Otras maneras: un po' di, qualche, alcuni"],
     "sent:se-02": [4, "Delante o detrás: cambia el sentido"],
