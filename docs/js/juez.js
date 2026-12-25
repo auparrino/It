@@ -38,6 +38,9 @@
   }
   // More than half of it is in the Spanish of the exercise (names, and words that are the same in both, aside).
   function copia(given, es, accept) {
+    // the whole prompt sent back is Spanish, however few words change («No te preocupes» / «Não te preocupes»)
+    var M = root.Engine.normalise, sola = M(String(es).replace(/\([^)]*\)/g, " ")), toda = M(given);
+    if (toda && (toda === sola || toda === M(es)) && !accept.some(function (a) { return M(a) === toda; })) return true;
     var N = root.Engine.normalise, esW = N(es).split(/\s+/), gW = N(given).split(/\s+/), suyas = {};
     accept.forEach(function (a) { N(a).split(/\s+/).forEach(function (w) { suyas[w] = 1; }); });
     return gW.length >= 2 && gW.filter(function (w) { return w.length > 1 && !suyas[w] && esW.indexOf(w) >= 0; }).length * 2 >= gW.length;
