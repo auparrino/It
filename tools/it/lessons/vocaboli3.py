@@ -3,80 +3,29 @@
 
 EXTRA_BLOCKS = {
     19: [
-        {
-         "h": "Volver: tornare, diventare, di nuovo",
-         "r": "Volver a un lugar: *tornare*. Volver **a** hacer algo: *di nuovo*, o *ri-* pegado al verbo. Volver**se** algo: *diventare*. Devolver: *restituire* o *ridare*.",
-         "table": {
-          "head": [
-           "Castellano",
-           "Italiano",
-           "Ejemplo"
-          ],
-          "rows": [
-           [
-            "volver a casa",
-            "tornare",
-            "Torno alle otto."
-           ],
-           [
-            "volver a leer",
-            "rileggere, leggere di nuovo",
-            "Rileggo la mail."
-           ],
-           [
-            "volverse, hacerse",
-            "diventare",
-            "È diventato famoso."
-           ],
-           [
-            "devolver",
-            "restituire, ridare",
-            "Ti ridò il libro domani."
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "Quando *torni* a casa?",
-           "¿Cuándo volvés a casa?"
-          ],
-          [
-           "Devo *rifare* tutto.",
-           "Tengo que volver a hacer todo."
-          ],
-          [
-           "Mio nonno *diventa* sordo.",
-           "Mi abuelo se está volviendo sordo."
-          ],
-          [
-           "Domani *restituisco* il libro.",
-           "Mañana devuelvo el libro."
-          ]
-         ],
-         "warn": "«Volvió a llover» no lleva *a*: *piove **di nuovo***, *ha **ri**cominciato a piovere*. Y *è tornato famoso* es que ya lo había sido.",
-         "q": [
-          {
-           "prompt": "«Se volvió famosa.»",
-           "answer": "È diventata famosa.",
-           "options": [
-            "È diventata famosa.",
-            "È andata famosa.",
-            "Si è girata famosa."
-           ],
-           "why": "Pasó a ser algo que no era: *diventare*."
-          },
-          {
-           "prompt": "«Lo vuelvo a leer.»",
-           "answer": "Lo rileggo.",
-           "options": [
-            "Lo rileggo.",
-            "Torno e leggo.",
-            "Divento a leggere."
-           ],
-           "why": "Volver **a** + verbo: *ri-* pegado adelante, o *di nuovo*."
-          }
-         ]
-        },
+        {"h": "Tornare, diventare, di nuovo: volver",
+  "q": [{"prompt": "«Se volvió famosa.»",
+    "answer": "È diventata famosa.",
+    "options": ["È diventata famosa.", "È andata famosa.", "Si è girata famosa."],
+    "why": "Pasó a ser algo que no era: *diventare*."},
+   {"prompt": "«Lo vuelvo a leer.»",
+    "answer": "Lo rileggo.",
+    "options": ["Lo rileggo.", "Torno e leggo.", "Divento a leggere."],
+    "why": "Volver **a** + verbo: *ri-* pegado adelante, o *di nuovo*."}],
+  "r": ("Nuestro «volver» se reparte. A un lugar, *tornare*: *torno a casa*. A hacer algo, *di "
+   "nuovo* o *ri-* pegado al verbo: *rileggo la mail*, vuelvo a leer el mail."),
+  "p": [("«Volverse» algo es *diventare*: *è diventato famoso*, se volvió famoso. Y «devolver», "
+    "*restituire*.")],
+  "table": {"head": ["Castellano", "Italiano", "Ejemplo"],
+   "rows": [["volver a casa", "tornare", "Torno alle otto."],
+    ["volver a leer", "rileggere, leggere di nuovo", "Rileggo la mail."],
+    ["volverse, hacerse", "diventare", "È diventato famoso."],
+    ["devolver", "restituire, ridare", "Ti ridò il libro domani."]]},
+  "ex": [["Quando *torni* a casa?", "¿Cuándo volvés a casa?"],
+   ["Devo *rifare* tutto.", "Tengo que volver a hacer todo."],
+   ["Mio nonno *diventa* sordo.", "Mi abuelo se está volviendo sordo."],
+   ["Domani *restituisco* il libro.", "Mañana devuelvo el libro."]],
+  "warn": "«Volvió a llover» no se arma con *tornare*: es *piove di nuovo*."},
     ],
     29: [
         {

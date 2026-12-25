@@ -2107,7 +2107,8 @@ LESSONS = {
    "años."),
   "p": [("El final depende del verbo: *-are* hace *-ato*, *parlato*; *-ere* hace *-uto*, "
     "*venduto*; *-ire* hace *-ito*, *dormito*."),
-   "Se parece a nuestro «he comido», pero no lo guardes para eso. «Ayer comí» es *ieri ho mangiato*."],
+   ("Se parece a nuestro «he comido», pero no lo guardes para eso. «Ayer comí» es *ieri ho "
+    "mangiato*. En los libros y en las consignas se llama *passato prossimo*.")],
   "ex": [["Ieri *ho mangiato* la pizza.", "Ayer comí pizza."],
    ["*Ho venduto* la macchina.", "Vendí el auto."],
    ["*Abbiamo dormito* bene.", "Dormimos bien."]]},

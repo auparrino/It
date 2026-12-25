@@ -6,90 +6,29 @@ PIN_PREFIXES = ["lx-%d-"]
 
 EXTRA_BLOCKS = {
     23: [
-        {
-         "h": "Probar y tocar: assaggiare, provare, toccare, suonare",
-         "r": "«Probar» la comida es *assaggiare*; la ropa y lo demás, *provare*. «Tocar» con la mano es *toccare*; un instrumento o el timbre, *suonare*.",
-         "table": {
-          "head": [
-           "Italiano",
-           "Castellano",
-           "Ejemplo"
-          ],
-          "rows": [
-           [
-            "assaggiare",
-            "probar comida",
-            "Assaggia il sugo!"
-           ],
-           [
-            "provare",
-            "probar ropa, una cosa",
-            "Posso provare questa giacca?"
-           ],
-           [
-            "provare a + infinito",
-            "intentar",
-            "Prova a chiamarlo."
-           ],
-           [
-            "toccare",
-            "tocar con la mano",
-            "Non toccare il quadro!"
-           ],
-           [
-            "tocca a me",
-            "me toca a mí",
-            "A chi tocca?"
-           ],
-           [
-            "suonare",
-            "tocar música, el timbre; sonar",
-            "Suona il pianoforte."
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "Vuoi *assaggiare* il mio gelato?",
-           "¿Querés probar mi helado?"
-          ],
-          [
-           "Posso *provare* queste scarpe?",
-           "¿Me puedo probar estos zapatos?"
-          ],
-          [
-           "Mia sorella *suona* la chitarra.",
-           "Mi hermana toca la guitarra."
-          ],
-          [
-           "Adesso *tocca* a te!",
-           "¡Ahora te toca a vos!"
-          ]
-         ],
-         "warn": "*Toccare la chitarra* es apoyarle la mano. Para que haya música, *suonare la chitarra*.",
-         "q": [
-          {
-           "prompt": "«Toco el piano.»",
-           "answer": "Suono il pianoforte.",
-           "options": [
-            "Suono il pianoforte.",
-            "Tocco il pianoforte.",
-            "Gioco il pianoforte."
-           ],
-           "why": "Hay música: *suonare*. *Toccare* es ponerle la mano encima."
-          },
-          {
-           "prompt": "«¿Me puedo probar esta campera?»",
-           "answer": "Posso provare questa giacca?",
-           "options": [
-            "Posso provare questa giacca?",
-            "Posso assaggiare questa giacca?",
-            "Posso toccare questa giacca?"
-           ],
-           "why": "La ropa se *prova*. *Assaggiare* es ponérsela en la boca."
-          }
-         ]
-        },
+        {"h": "Assaggiare, provare, toccare, suonare",
+  "q": [{"prompt": "«Toco el piano.»",
+    "answer": "Suono il pianoforte.",
+    "options": ["Suono il pianoforte.", "Tocco il pianoforte.", "Gioco il pianoforte."],
+    "why": "Hay música: *suonare*. *Toccare* es ponerle la mano encima."},
+   {"prompt": "«¿Me puedo probar esta campera?»",
+    "answer": "Posso provare questa giacca?",
+    "options": ["Posso provare questa giacca?", "Posso assaggiare questa giacca?", "Posso toccare questa giacca?"],
+    "why": "La ropa se *prova*. *Assaggiare* es ponérsela en la boca."}],
+  "r": ("«Probar» una comida es *assaggiare*; probarse ropa, o intentar algo, *provare*. «Tocar» "
+   "con la mano es *toccare*; un instrumento, *suonare*."),
+  "p": ["*Toccare* sirve también para el turno, igual que en castellano: *tocca a te*, te toca a vos."],
+  "table": {"head": ["Italiano", "Castellano", "Ejemplo"],
+   "rows": [["assaggiare", "probar comida", "Assaggia il sugo!"],
+    ["provare", "probar ropa, una cosa", "Posso provare questa giacca?"],
+    ["provare a + infinito", "intentar", "Prova a chiamarlo."],
+    ["toccare", "tocar con la mano", "Non toccare il quadro!"],
+    ["tocca a me", "me toca a mí", "A chi tocca?"],
+    ["suonare", "tocar música, el timbre; sonar", "Suona il pianoforte."]]},
+  "ex": [["Vuoi *assaggiare* il mio gelato?", "¿Querés probar mi helado?"],
+   ["Posso *provare* queste scarpe?", "¿Me puedo probar estos zapatos?"],
+   ["Mia sorella *suona* la chitarra.", "Mi hermana toca la guitarra."],
+   ["Adesso *tocca* a te!", "¡Ahora te toca a vos!"]]},
     ],
     42: [
         {

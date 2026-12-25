@@ -3,7 +3,7 @@
 s8 b5 «Pedir bien: mi scusi, scusa, per favore» | Dov'è la stazione? | la consigna es la calle y una desconocida: ahí hace falta el trato de usted
 s11 b2 «Marco è andato, Anna è andata» | Sono andato a Roma. | habla Ana, una mujer: andata; «Sono andato» lo dice un hombre
 s12 b4 «Adelanto: scusi, senta, prenda, para un desconocido» | Parla più piano, per favore! | la consigna pide el imperativo de Lei; parla es la orden a un amigo
-s20 b2 «Raíces irregulares» | Andremo al mare. | la consigna dice «iríamos», condizionale; andremo es «vamos a ir»
+s20 b2 «Andrei, dovrei, potrei» | Andremo al mare. | la consigna dice «iríamos», condizionale; andremo es «vamos a ir»
 a2-pr-01 | Dante ha scritto la Divina Commedia. | la consigna pide el passato remoto; en la semana 11 el remoto no se vio y el passato prossimo está bien dicho
 c1-ipot-04 | Se fossi ricco, comprerei una casa al mare. | la consigna pide cuál es la INCORRECTA: la buena y la mala están dadas vuelta a propósito
 cx-b-21-01 | un lugar ya nombrado | son los nombres de lo que reemplaza ne o ci, no oraciones: cada ejemplo tiene el suyo

@@ -4,90 +4,31 @@ plural de los compuestos.  Se suman al final de su semana; sus ejercicios son lo
 
 EXTRA_BLOCKS = {
     21: [
-        {
-         "h": "Mi piaci, ti manco: cuando gusta o falta una persona",
-         "r": "El verbo mira a **quien gusta** o **quien falta**. Si sos vos, *mi piac**i***, me gustás; *mi manc**hi***, te extraño. Si soy yo, *ti piacc**io**?*, *ti manc**o**?*",
-         "table": {
-          "head": [
-           "Italiano",
-           "Quién gusta o falta",
-           "Castellano"
-          ],
-          "rows": [
-           [
-            "mi piaci",
-            "vos",
-            "me gustás"
-           ],
-           [
-            "ti piaccio?",
-            "yo",
-            "¿te gusto?"
-           ],
-           [
-            "mi manchi",
-            "vos",
-            "te extraño"
-           ],
-           [
-            "ti manco?",
-            "yo",
-            "¿me extrañás?"
-           ],
-           [
-            "ci mancate",
-            "ustedes",
-            "los extrañamos"
-           ],
-           [
-            "mi mancano gli amici",
-            "ellos",
-            "extraño a mis amigos"
-           ]
-          ]
-         },
-         "ex": [
-          [
-           "*Mi piaci* da morire, lo sai?",
-           "Me gustás con locura, ¿sabés?"
-          ],
-          [
-           "Torna presto: *mi manchi*!",
-           "Volvé pronto: ¡te extraño!"
-          ],
-          [
-           "Secondo te gli *piaccio*?",
-           "¿Vos decís que le gusto?"
-          ],
-          [
-           "Ragazzi, *ci mancate* tanto!",
-           "Chicos, ¡los extrañamos mucho!"
-          ]
-         ],
-         "warn": "«**Te** extraño» no empieza con *ti*: el que falta sos vos y el que lo siente soy yo. *Mi manchi*, «me faltás».",
-         "q": [
-          {
-           "prompt": "«Te extraño.»",
-           "answer": "Mi manchi.",
-           "options": [
-            "Mi manchi.",
-            "Ti manco.",
-            "Ti manca."
-           ],
-           "why": "El que falta es el otro: *manchi*, vos. *Ti manco* es «me extrañás»."
-          },
-          {
-           "prompt": "«¿Te gusto?»",
-           "answer": "Ti piaccio?",
-           "options": [
-            "Ti piaccio?",
-            "Mi piaci?",
-            "Ti piace?"
-           ],
-           "why": "El que gusta soy yo: *piaccio*."
-          }
-         ]
-        },
+        {"h": "Mi piaci, ti manco: cuando gusta o falta una persona",
+  "q": [{"prompt": "«Te extraño.»",
+    "answer": "Mi manchi.",
+    "options": ["Mi manchi.", "Ti manco.", "Ti manca."],
+    "why": "El que falta es el otro: *manchi*, vos. *Ti manco* es «me extrañás»."},
+   {"prompt": "«¿Te gusto?»",
+    "answer": "Ti piaccio?",
+    "options": ["Ti piaccio?", "Mi piaci?", "Ti piace?"],
+    "why": "El que gusta soy yo: *piaccio*."}],
+  "r": ("«Me gustás» es *mi piaci*, igual que en castellano: el verbo va con el que gusta, que "
+   "sos vos. «¿Te gusto?» es *ti piaccio?*"),
+  "p": [("«Te extraño» se arma de la misma manera, como «me faltás»: *mi manchi*. Y «¿me "
+    "extrañás?», *ti manco?*, «¿te falto?».")],
+  "table": {"head": ["Italiano", "Quién gusta o falta", "Castellano"],
+   "rows": [["mi piaci", "vos", "me gustás"],
+    ["ti piaccio?", "yo", "¿te gusto?"],
+    ["mi manchi", "vos", "te extraño"],
+    ["ti manco?", "yo", "¿me extrañás?"],
+    ["ci mancate", "ustedes", "los extrañamos"],
+    ["mi mancano gli amici", "ellos", "extraño a mis amigos"]]},
+  "ex": [["*Mi piaci* da morire, lo sai?", "Me gustás con locura, ¿sabés?"],
+   ["Torna presto: *mi manchi*!", "Volvé pronto: ¡te extraño!"],
+   ["Secondo te gli *piaccio*?", "¿Vos decís que le gusto?"],
+   ["Ragazzi, *ci mancate* tanto!", "Chicos, ¡los extrañamos mucho!"]],
+  "warn": "«**Te** extraño» no empieza con *ti*. El que lo siente soy yo: *mi manchi*."},
     ],
     38: [
         {

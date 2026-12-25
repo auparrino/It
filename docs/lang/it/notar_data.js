@@ -101,7 +101,7 @@
       }
     },
     14: {
-      "El mecanismo": {
+      "Mi piace, mi piacciono": {
         ex: [["Mi *piace* il caffè.", "Me gusta el café."],
              ["Mi *piacciono* i film italiani.", "Me gustan las películas italianas."],
              ["Ti *piace* leggere?", "¿Te gusta leer?"],
@@ -114,7 +114,7 @@
       }
     },
     15: {
-      "La pregunta correcta": {
+      "Ho mangiato o mangiavo: qué pasó o cómo era": {
         ex: [["Da bambino *andavo* al mare ogni estate.", "De chico iba al mar todos los veranos."],
              ["Ieri *sono andato* al mare.", "Ayer fui al mar."],
              ["*Faceva* freddo e non *c'era* nessuno.", "Hacía frío y no había nadie."],
@@ -127,7 +127,7 @@
       }
     },
     19: {
-      "Después de quando, futuro": {
+      "Quando arriverai: cuando llegues": {
         ex: [["Quando *arriverai*, ti darò le chiavi.", "Cuando llegues, te voy a dar las llaves."],
              ["Appena *potrò*, ti chiamerò.", "Apenas pueda, te llamo."],
              ["Ti scriverò quando *sarò* a Roma.", "Te voy a escribir cuando esté en Roma."],
@@ -140,7 +140,7 @@
       }
     },
     21: {
-      "NE: una cantidad": {
+      "Ne ho tre: tengo tres": {
         ex: [["Quanti libri hai? — *Ne* ho tre.", "¿Cuántos libros tenés? — Tengo tres."],
              ["Vuoi del pane? — Sì, *ne* prendo un po'.", "¿Querés pan? — Sí, agarro un poco."],
              ["Hai fratelli? — Sì, *ne* ho due.", "¿Tenés hermanos? — Sí, tengo dos."],
