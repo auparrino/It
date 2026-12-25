@@ -35,7 +35,8 @@ const GENRES = {
 const GENERIC = { pt: ["quando", "semana", "hoje", "morava", "cheguei", "comigo", "aconteceu", "experiência", "no meu caso",
                        "portanto", "por isso", "assim", "enfim", "em suma", "oi", "querida", "olá", "beijo", "abraço",
                        "prezad", "atenciosamente", "cordialmente", "respeitosamente", "tecnologia", "leitura", "porém"] };
-const VF = { it: ["vero", "falso", "non si dice"], pt: ["verdadeiro", "falso", "não se diz"] };
+const VF = { it: ["vero", "falso", "non si dice"], pt: ["verdadeiro", "falso", "não se diz"],
+             de: ["richtig", "falsch", "steht nicht im Text"], el: ["σωστό", "λάθος", "δεν αναφέρεται"] };
 function words(s) { return String(s).split(/\s+/).filter((x) => /[A-Za-zÀ-ÿ]/.test(x)).length; }
 function bare(t) { return t.toLowerCase().replace(/^[^a-zà-öø-ÿ]+/, "").replace(/[^a-zà-öø-ÿ']+$/, "").replace(/'$/, ""); }
 function low0(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
@@ -258,6 +259,46 @@ function validate(f, d) {
     ok(T.cellOk("às 18h", cell) && T.cellOk("18 horas", cell) && T.cellOk("R$ 18", cell) && !T.cellOk("8h", cell), "cellOk (pt): às 18h, 18 horas, R$ 18");
     ok(T.cellOk("9h15", ["Hora", "9:15", []]) && T.cellOk("às 9h15", ["Hora", "9 e 15", []]) && !T.cellOk("9h", ["Hora", "9:15", []]), "cellOk (pt): 9h15");
   }
+});
+
+/* El alemán y el griego (5.0): lectura y escritura, sin escucha larga.  Doce
+   semanas traen su texto largo y las otras doce escriben sobre la lectura de
+   la semana («fuente»); las veinticuatro, su tarea. */
+["de", "el"].forEach(function (code) {
+  LANG = code;
+  const x = pack(code), T = x.Tramo, D = x.TRAMO_DATA, c = pack.data(code, "course.json"), G = D.GENRES;
+  const T_VF = VF[code];
+  const W = (s) => String(s).split(/\s+/).filter((t) => /\p{L}/u.test(t)).length;
+  const fresh = JSON.stringify(D), dir = path.join(__dirname, "..", code, "tramo");
+  x.Scrivi.learnCourse({ items: c.items, readings: x.Letture.EPISODI, weeks: c.weeks, genders: c.genders, extra: T.lexTexts() });
+  ok(D.SETTIMANE.map((s) => s.week).join() === WEEKS.join(), "las 24 semanas del tramo");
+  let largas = 0, antes = 0;
+  WEEKS.forEach((w) => {
+    const s = T.week(w); if (!s) return;
+    const src = JSON.parse(fs.readFileSync(path.join(dir, "w" + w + ".json"), "utf8"));
+    ok(fresh.indexOf(JSON.stringify(src.compito.model)) >= 0, "semana " + w + ": tramo_data.js viejo (node tools/lib/build_tramo.js)");
+    const k = s.compito, g = G[k.genre];
+    ok(!!g && Array.isArray(g.ficha) && g.ficha.length >= 4, "semana " + w + ": el género «" + k.genre + "» sin ficha");
+    ok(k.min >= antes, "semana " + w + ": la tarea no puede pedir menos que la anterior"); antes = k.min;
+    ok(k.punti.length >= 4 && !!k.t && !!k.es, "semana " + w + ": consigna completa");
+    const r = T.evaluate(k, k.model, w, s);
+    ok(r.ok && r.crit.every((z) => z.ok), "semana " + w + ": el modelo cumple todo: " + r.crit.filter((z) => !z.ok).map((z) => z.label).join(" · "));
+    ok(!r.check.findings.length, "semana " + w + ": el corrector marca el modelo: " + r.check.findings.map((f) => f.msg).join(" · "));
+    ok(!T.evaluate(k, k.model.split(/\s+/).slice(0, 40).join(" "), w, s, { noCheck: true }).ok, "semana " + w + ": un texto corto no pasa");
+    const fuente = s.lettura ? s.lettura.text : (x.Letture.byId(s.fuente) || {}).text;
+    if (!fuente) return ok(false, "semana " + w + ": sin texto de partida");
+    ok(!T.evaluate(k, fuente, w, s, { noCheck: true }).ok, "semana " + w + ": copiar el texto no pasa");
+    if (!s.lettura) return ok(x.Letture.byId(s.fuente).week <= w, "semana " + w + ": la lectura de partida ya está abierta");
+    largas++;
+    const l = s.lettura;
+    ok(W(l.text) >= 330, "semana " + w + ": texto largo de " + W(l.text) + " palabras");
+    checkQs(code, "semana " + w, l.questions, 5, l.vf, 5);
+    ok(l.vf.every((v) => T_VF.indexOf(v[1]) >= 0) && T_VF.every((v) => l.vf.some((z) => z[1] === v)), "semana " + w + ": las afirmaciones, de las tres clases");
+    const low = " " + l.text.toLowerCase().replace(/[^\p{L}]+/gu, " ") + " ";
+    ok(Object.keys(l.gloss).length >= 15, "semana " + w + ": glosas");
+    Object.keys(l.gloss).concat(l.hunt.targets).forEach((q) => ok(low.indexOf(" " + q.toLowerCase() + " ") >= 0, "semana " + w + ": «" + q + "» no está en el texto"));
+  });
+  ok(largas === 12, "doce textos largos: " + largas);
 });
 console.log(bad ? "✗ test_tramo: " + bad + " problemas" : "✓ test_tramo: " + checks + " controles");
 process.exit(bad ? 1 : 0);

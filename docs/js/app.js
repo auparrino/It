@@ -3231,9 +3231,10 @@
     if (!window.Letture) return "";
     // from the 27th on, the long one: it is what takes the reading to a C1 (5.0)
     var larga = Letture.EPISODI.filter(function (e) { return e.series === "lunga" && readingWeek(e) === week; })[0];
-    if (larga) return larga.id;
     var l = Letture.EPISODI.filter(function (e) { return (e.series === "idee" || e.series === "cultura" || e.series === "settimana") && readingWeek(e) === week; });
     var hecha = l.filter(function (e) { var d = (state.letture || {})[e.id]; return d && Engine.passed(d, 70, d.n || 1); })[0];
+    // a week already behind that was closed with another text stays closed
+    if (larga && !(hecha && week < (state.unlocked || 1) && !(state.letture || {})[larga.id])) return larga.id;
     var peso = function (e) { return e.series === "idee" ? 4 : e.series === "cultura" ? 3 : IDEAS.test(e.tema || "") ? 2 : 1; };
     var e = hecha || l.slice().sort(function (a, b) { return peso(b) - peso(a) || l.indexOf(a) - l.indexOf(b); })[0];
     return e ? e.id : "";

@@ -24,6 +24,7 @@ import puedo  # noqa: E402
 import alternativas  # noqa: E402
 import vocab_norma  # noqa: E402
 from parapano import PIO  # noqa: E402
+from reconocer import RECONOCER  # noqa: E402
 
 OUT = os.path.join(ROOT, "docs", "lang", "el", "data", "course.json")
 TYPES = {"choice", "cloze", "translate", "listen", "typed", "fixerr", "dictation"}
@@ -155,6 +156,15 @@ def build():
         if w["week"] in PIO:
             w["mas"] = [list(v) for v in PIO[w["week"]]]
     early(weeks, items)
+    # las menos usadas de las semanas cargadas pasan a «Más palabras» (reconocer.py)
+    for w in weeks:
+        fuera = RECONOCER.get(w["week"], [])
+        falta = [x for x in fuera if x not in [v[0] for v in w["vocab"]]]
+        if falta:
+            raise SystemExit("reconocer.py, semana %d: no son palabras de la semana: %s" % (w["week"], ", ".join(falta)))
+        if fuera:
+            w["mas"] = w.get("mas", []) + [v + [""] * (4 - len(v)) for v in w["vocab"] if v[0] in fuera]
+            w["vocab"] = [v for v in w["vocab"] if v[0] not in fuera]
     course = {"title": "Δρόμος — griego moderno", "lang": "el", "seasons": [s for s in curso.SEASONS if any(s["weeks"][0] <= w["week"] <= s["weeks"][1] for w in curso.WEEKS)],
               "weeks": weeks, "items": items, "challenges": [], "sources": []}
     # los nombres que se escriben sin haberse enseñado (tools/lib/test_vocab_norma.py los lee de acá)

@@ -1,0 +1,119 @@
+{
+ "series": {
+  "id": "lunga",
+  "name": "Μεγάλα κείμενα",
+  "emoji": "📰",
+  "blurb": "De la semana 27 en adelante, textos largos de géneros reales (reportaje, crónica, cuento, ensayo, artículo), con las preguntas en griego como en el examen de C1."
+ },
+ "names": {
+  "ascolto": "Μεγάλα ακούσματα",
+  "breve": "Σύντομα ακούσματα"
+ },
+ "GENRES": {
+  "arthro": {
+   "name": "Άρθρο",
+   "paragraphs": 3,
+   "title": true,
+   "hint": "Título en la primera línea; lo principal en el primer párrafo, después el detalle y un cierre."
+  },
+  "kritiki": {
+   "name": "Κριτική",
+   "paragraphs": 3,
+   "title": true,
+   "hint": "Título; de qué trata (sin el final), qué vale y qué no, y a quién se lo recomendás."
+  },
+  "filiko": {
+   "name": "Φιλικό γράμμα",
+   "paragraphs": 3,
+   "registro": "informal",
+   "open": [
+    "(^|\\n)(αγαπητ|γεια|\\S+ μου,)"
+   ],
+   "close": [
+    "(σε φιλώ|φιλιά|φιλικά|με αγάπη|αγάπη,|σε περιμένω|να 'σαι)"
+   ],
+   "openHint": "Αγαπητέ …, Αγαπητή …, Γεια σου, …",
+   "closeHint": "Σε φιλώ, Φιλιά, Με αγάπη + tu nombre",
+   "hint": "Con *εσύ*, cercano pero en párrafos: saludo, motivo, desarrollo, una pregunta y despedida."
+  },
+  "epistoli": {
+   "name": "Επίσημη επιστολή",
+   "paragraphs": 3,
+   "registro": "formal",
+   "open": [
+    "(αγαπητ|αξιότιμ)\\S+ (κυρί|κύρι)"
+   ],
+   "close": [
+    "(με εκτίμηση|με τιμή)"
+   ],
+   "openHint": "Αγαπητέ κύριε …, Αξιότιμη κυρία …,",
+   "closeHint": "Με εκτίμηση, Με τιμή + firma",
+   "hint": "Siempre con *εσείς*: el motivo, los hechos con fecha, qué pedís y para cuándo, cierre y firma."
+  },
+  "perilipsi": {
+   "name": "Περίληψη",
+   "paragraphs": 3,
+   "hint": "En presente, sin opinar y con tus palabras: tema, idea central, desarrollo y cierre."
+  },
+  "dokimio": {
+   "name": "Κείμενο γνώμης",
+   "paragraphs": 3,
+   "hint": "Posición clara, argumentos con ejemplos, una objeción contestada y una conclusión."
+  },
+  "anafora": {
+   "name": "Αναφορά",
+   "paragraphs": 3,
+   "registro": "formal",
+   "hint": "Para qué se escribe, a quién se preguntó, qué salió, qué no se puede concluir y qué se propone."
+  }
+ },
+ "CONNETTIVI": [
+  "καταρχάς",
+  "πρώτον",
+  "αρχικά",
+  "επιπλέον",
+  "επίσης",
+  "εξάλλου",
+  "ακόμα",
+  "αφενός",
+  "αφετέρου",
+  "ωστόσο",
+  "όμως",
+  "αλλά",
+  "αντίθετα",
+  "παρόλο που",
+  "αν και",
+  "ενώ",
+  "εφόσον",
+  "επειδή",
+  "γιατί",
+  "αφού",
+  "άρα",
+  "συνεπώς",
+  "επομένως",
+  "λοιπόν",
+  "δηλαδή",
+  "με άλλα λόγια",
+  "για παράδειγμα",
+  "για αυτό",
+  "γι' αυτό",
+  "έτσι",
+  "ώστε",
+  "τελικά",
+  "τέλος",
+  "στη συνέχεια",
+  "ύστερα",
+  "μετά",
+  "όταν",
+  "πριν",
+  "παράλληλα",
+  "κατά τη γνώμη μου",
+  "σύμφωνα με",
+  "εν κατακλείδι",
+  "ίσως",
+  "από τότε",
+  "εκτός",
+  "ώσπου",
+  "αν"
+ ]
+}

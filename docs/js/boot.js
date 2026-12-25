@@ -48,7 +48,7 @@
           themeColor: { light: "#a9d8ee", dark: "#0c2238" }, bg: "#fbfcfd",
           fonts: ["fonts/gfs-didot-greek.woff2", "fonts/gfs-didot-latin.woff2", "fonts/noto-greek-400.woff2", "fonts/noto-greek-700.woff2", "fonts/noto-greek-400-italic.woff2"],
           missing: ["conjugator.js", "frasi_data.js", "trabajo_data.js", "formule_data.js",
-                    "tramo_data.js", "idee_data.js", "diagnosi.js",
+                    "idee_data.js", "diagnosi.js",
                     "freq_data.js", "ascolto_data.js", "esame_data.js",
                     "voci_cv_data.js", "devolucion_data.js", "porque_data.js", "escritura_plus_data.js",
                     "variaciones_data.js", "escritos_data.js", "desglose_data.js", "mediacion_data.js",
