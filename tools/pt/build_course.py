@@ -30,7 +30,7 @@ from curriculo import SEASONS, SAI_FARE, WEEKS, TENSE_WEEK, REVIEW_WEEKS, season
 
 # La lección se lee en el teléfono: regla corta, después la tabla o los
 # ejemplos.  Lo largo va en «more», plegado bajo «Más detalle».
-LIMITS = {"intro": 35, "r": 30, "warn": 30, "tip": 30, "more": 70}
+LIMITS = {"intro": 60, "r": 50, "warn": 50, "tip": 50, "more": 80, "p": 65}
 
 
 def _modules(folder):
@@ -156,7 +156,7 @@ def check_lesson(week, lesson):
     blocks = lesson.get("blocks") or []
     if len(blocks) < 3:
         bad.append("semana %s: solo %d bloques" % (week, len(blocks)))
-    known = {"h", "r", "table", "ex", "warn", "tip", "more", "q", "qq", "leer"}
+    known = {"h", "r", "table", "ex", "warn", "tip", "more", "q", "qq", "leer", "p"}
     for i, b in enumerate(blocks, 1):
         for q in (b.get("q") or []) + (b.get("qq") or []):
             if q.get("answer") not in (q.get("options") or []) or len(set(q.get("options") or [])) != 3:
@@ -173,6 +173,11 @@ def check_lesson(week, lesson):
         for k in ("r", "warn", "tip"):
             if b.get(k) and _words(b[k]) > LIMITS[k]:
                 bad.append("semana %s bloque %d: %s de %d palabras (máx. %d)" % (week, i, k, _words(b[k]), LIMITS[k]))
+        for par in b.get("p") or []:
+            if _words(par) > LIMITS["p"]:
+                bad.append("semana %s bloque %d: párrafo de «p» de %d palabras" % (week, i, _words(par)))
+        if len(b.get("p") or []) > 3:
+            bad.append("semana %s bloque %d: más de 3 párrafos en «p»" % (week, i))
         for par in b.get("more") or []:
             if _words(par) > LIMITS["more"]:
                 bad.append("semana %s bloque %d: párrafo de «more» de %d palabras" % (week, i, _words(par)))

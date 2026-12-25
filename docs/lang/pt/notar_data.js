@@ -23,7 +23,7 @@
 
   root.NOTAR_DATA = {
     3: {
-      "em + artículo: no, na, nos, nas": {
+      "No, na: en el, en la": {
         ex: [["Estou *no* hotel.", "Estoy en el hotel."],
              ["Ela está *na* praia.", "Ella está en la playa."],
              ["Moro *no* Rio.", "Vivo en Río."],
@@ -36,7 +36,7 @@
       }
     },
     5: {
-      "A gente = nosotros": {
+      "A gente: «nosotros» al hablar": {
         ex: [["*A gente mora* perto da praia.", "Vivimos cerca de la playa."],
              ["*Nós moramos* em Niterói.", "Vivimos en Niterói."],
              ["*A gente come* muito açaí.", "Comemos mucho açaí."],
@@ -49,7 +49,7 @@
       }
     },
     8: {
-      "ir + infinitivo: el futuro del habla": {
+      "Vou viajar: lo que vas a hacer": {
         ex: [["*Vou viajar* amanhã.", "Voy a viajar mañana."],
              ["A gente *vai comer* na feira.", "Vamos a comer en la feria."],
              ["Você *vai sair* hoje?", "¿Vas a salir hoy?"],
@@ -62,7 +62,7 @@
       }
     },
     11: {
-      "Perfeito regular": {
+      "Falei, comi, abri: lo que pasó": {
         ex: [["Ontem eu *falei* com a Ana.", "Ayer hablé con Ana."],
              ["Ela *falou* comigo.", "Ella habló conmigo."],
              ["Eu *trabalhei* muito.", "Trabajé mucho."],
@@ -73,7 +73,7 @@
         pq: ["Mirá quién habla: *eu falei*, *ela falou*. *-ou* es de él o de ella.", "Es la forma del castellano, «hablé». En portugués la terminación tiene dos vocales: *falei*, *trabalhei*."],
         no: "*-ei* es *eu*; *-ou* es *ele / você*: *eu falei*, *ela falou*. «Falé» no existe."
       },
-      "comi = comí y he comido": {
+      "Comi: «comí» y también «he comido»": {
         ex: [["Hoje eu *acordei* cedo.", "Hoy me desperté temprano."],
              ["Ainda não *almocei*.", "Todavía no almorcé."],
              ["Você já *foi* a Paraty?", "¿Ya fuiste a Paraty?"],
