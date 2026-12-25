@@ -30,7 +30,7 @@ LESSONS = {
        "endurece; una *i* muda las ablanda.",
   "table": {"head": ["Se escribe", "Suena", "Ejemplo"],
             "rows": [["ca, co, cu", "ka, ko, ku", "casa, cosa (cosa), cubo"],
-                     ["ce, ci", "ch de chico (tʃe, tʃi)", "cena, cinema (cine)"],
+                     ["ce, ci", "ch de «chico»", "cena, cinema (cine)"],
                      ["che, chi", "k de queso (ke, ki)", "perché (porque), chiave (llave)"],
                      ["cia, cio, ciu", "cha, cho, chu", "ciao (chau), cioccolata"],
                      ["ga, go, gu", "ga, go, gu", "gatto (gato), gonna (pollera)"],
@@ -117,13 +117,12 @@ LESSONS = {
   "warn": "*è* (es) lleva tilde; *e* (y), no. Y *ho, hai, ha, hanno* se leen "
           "«o, ai, a, anno». Para negar, *non* delante del verbo: *non sono*, "
           "*non ho*.",
-  "tip": "Edad y sensaciones van con *avere*: *ho fame, ho sete, ho sonno, "
-         "ho fretta* (estoy apurado). «Hay» = *c'è* + singular, *ci sono* + "
-         "plural.",
-  "more": ["Con *avere* también: *ho freddo / ho caldo* (frío / calor), *ho "
-           "paura* (miedo), *ho vergogna* (vergüenza), *ho voglia di* (tengo "
-           "ganas de), *ho bisogno di* (necesito), *ho ragione / ho torto* "
-           "(tengo razón / estoy equivocado). Con *essere*: *sono d'accordo* "
+  "tip": "Van con *avere*: *ho fame, ho "
+         "sete, ho sonno, ho freddo, ho caldo*; *ho paura* (miedo), *ho "
+         "vergogna* (vergüenza), *ho fretta* (estoy apurado), *ho torto* "
+         "(estoy equivocado).",
+  "more": ["Con *avere* también: *ho voglia di* (tengo ganas de), *ho bisogno di* "
+           "(necesito), *ho ragione* (tengo razón). Con *essere*: *sono d'accordo* "
            "(estoy de acuerdo), *sono in ritardo* (llego tarde).",
            "*sono* sirve para «yo soy» y para «ellos son»: el contexto decide. "
            "*voi* es «ustedes» en confianza; el trato de usted, *Lei*, viene en el "

@@ -497,3 +497,5 @@ table.gram .say { border: 0; background: none; padding: 6px 4px; color: var(--gr
 .chica table.gram td:has(> .say) { white-space: nowrap; } .chica table.gram :is(th, td) { padding-left: 3px; padding-right: 3px; vertical-align: middle; } .chica table.gram th { font-size: .74rem; } .chica table.gram .say { padding: 6px 0 6px 2px; }
 /* las otras rondas de la práctica, desde la lista del resultado: toda la fila se toca */
 ol.rondas li:has(> .ronda-ir) { position: relative; } .ronda-ir { font: inherit; color: var(--prim); background: none; border: 0; padding: 0; cursor: pointer; } .ronda-ir::after { content: ""; position: absolute; inset: 0; }
+/* encontrá el error: cada palabra se ve como algo que se toca */
+.text.hunt.fixerr { line-height: 2.5; } .text.hunt.fixerr .w { padding: 6px 9px; margin: 0 1px; border-radius: 10px; box-shadow: inset 0 0 0 1.5px var(--fil); background: color-mix(in srgb, var(--prim) 5%, transparent); }

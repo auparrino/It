@@ -36,7 +36,9 @@ function build(code) {
     "(function (root) {\n  \"use strict\";\n  root.TRAMO_DATA = " + JSON.stringify(data, null, 1) + ";\n" +
     "  if (typeof module === \"object\" && module.exports) module.exports = root.TRAMO_DATA;\n" +
     "})(typeof window !== \"undefined\" ? window : globalThis);\n";
-  fs.writeFileSync(path.join(ROOT, "docs", "lang", code, "tramo_data.js"), out);
+  // in one go: the tests run several at once, and another one may be reading it
+  var a = path.join(ROOT, "docs", "lang", code, "tramo_data.js");
+  fs.writeFileSync(a + ".tmp", out); fs.renameSync(a + ".tmp", a);
   return weeks.length;
 }
 

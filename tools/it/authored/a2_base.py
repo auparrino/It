@@ -8,7 +8,7 @@ Cubre las cuatro semanas cuyo tema no tiene ejercicios auto-corregibles en
 ITEMS = [
     # --- ortografia e pronuncia (settimana 1) ---
     dict(id="a2-ort-01", type="choice", topic="ortografia", level="A1",
-         prompt="¿Cuál se pronuncia con sonido duro [k]?",
+         prompt="¿Cuál se pronuncia con sonido duro, de «queso»?",
          stem="___", options=["chi", "ci", "ce"], answer="chi",
          note="La h endurece: chi = [ki]. Sin h, c ante i/e suena [tʃ]."),
     dict(id="a2-ort-02", type="choice", topic="ortografia", level="A1",
@@ -33,11 +33,11 @@ ITEMS = [
          note="«Qual è» se escribe sin apóstrofo: es apócope, no elisión."),
     dict(id="a2-ort-06", type="choice", topic="ortografia", level="A1",
          prompt="¿Cómo suena «gli» en «figli»?",
-         stem="figli", options=["[ʎ], como la «ll» tradicional (no la rioplatense)",
-                                "[gli], con la g y la l separadas, como en «glicerina»",
-                                "[x], como la j de «hijo» en castellano"],
-         answer="[ʎ], como la «ll» tradicional (no la rioplatense)",
-         note="Sonido palatal lateral. Excepciones donde sí se lee [gl]: "
+         stem="figli", options=["la «ll» tradicional (no la rioplatense)",
+                                "«gli», con la g y la l separadas, como en «glicerina»",
+                                "como la j de «hijo» en castellano"],
+         answer="la «ll» tradicional (no la rioplatense)",
+         note="Es un solo sonido, con la lengua en el paladar. Se leen g + l: "
               "glicerina, negligente, anglicano."),
 
     # --- negazioni ed esclamazioni (settimana 18) ---
