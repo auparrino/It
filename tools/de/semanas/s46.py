@@ -114,8 +114,6 @@ WEEK = {
                 "q": [
                     q("«Y bueno, es así.»", "Das ist halt so.", ["Das ist halt so.", "Das ist mal so.", "Das ist denn so."],
                       why="*halt* es resignación: es lo que hay. *mal* y *denn* van en pedidos y en preguntas."),
-                    q("*halt* suena sobre todo…", "coloquial y del sur", ["coloquial y del sur", "formal y escrito", "antiguo"],
-                      why="En el sur se oye *halt*; en el norte, más *eben*. En un informe no va ninguna."),
                 ],
             },
             {

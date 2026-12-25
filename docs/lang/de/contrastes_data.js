@@ -16,10 +16,10 @@
       por: "Se parecen en la forma, pero no en lo que hace el que habla. Preguntate una sola cosa: **¿quién se hace cargo?**",
       pide: "¿Qué hace el que habla?",
       g: [
-        { n: "Indikativ", op: "Dice que es así", es: "es así, lo digo yo", corto: "es así", aca: "se dice que es así, sin vueltas", vin: "hecho", week: 1, tiempo: 1 },
-        { n: "Präteritum", op: "Cuenta que era así", es: "era así, y ya pasó", corto: "era así", aca: "se cuenta algo que ya pasó de verdad", vin: "ayer", week: 21, tiempo: 2 },
-        { n: "Konjunktiv II", op: "Se lo imagina", es: "no es así: lo imagino, lo deseo o lo pido con cuidado", corto: "lo imagino", aca: "es algo imaginado, no real", vin: "sueno", week: 25 },
-        { n: "Konjunktiv I", op: "Lo dijo otro", es: "lo dijo otro, y no me hago cargo", corto: "lo dijo otro", aca: "se repite lo que dijo otro", vin: "cita", week: 35 }
+        { n: "Indikativ", op: "Dice que es así", es: "es así, lo digo yo", corto: "es así", aca: "se dice que es así, sin vueltas", vin: "=**puede** venir", week: 1, tiempo: 1 },
+        { n: "Präteritum", op: "Cuenta que era así", es: "era así, y ya pasó", corto: "era así", aca: "se cuenta algo que ya pasó de verdad", vin: "=ayer **pudo** venir", week: 21, tiempo: 2 },
+        { n: "Konjunktiv II", op: "Se lo imagina", es: "no es así: lo imagino, lo deseo o lo pido con cuidado", corto: "lo imagino", aca: "es algo imaginado, no real", vin: "=**podría** venir", week: 25 },
+        { n: "Konjunktiv I", op: "Lo dijo otro", es: "lo dijo otro, y no me hago cargo", corto: "lo dijo otro", aca: "se repite lo que dijo otro", vin: "=**dice que puede** venir", week: 35 }
       ],
       tabla: [
         ["sein", "ist", "war", "wäre", "sei"], ["haben", "hat", "hatte", "hätte", "habe"], ["können", "kann", "konnte", "könnte", "könne"],

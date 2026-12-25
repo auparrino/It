@@ -30,7 +30,7 @@ WEEK = {
         "parts": [
             {"h": "Animales, comida y cuerpo", "blocks": [0, 1, 2]},
             {"h": "Entender, meter la pata, dar en el clavo", "blocks": [3, 4, 5]},
-            {"h": "Refranes y registro", "blocks": [6, 7, 8]},
+            {"h": "Refranes y registro", "blocks": [6, 7, 8, 9]},
         ],
         "blocks": [
             {
@@ -249,6 +249,100 @@ WEEK = {
                       why="*passen* pide dativo: «a quien no le guste», *wem*. Después *der*, porque ahí es el sujeto."),
                 ],
             },
+            {
+             "h": "Todmüde, eiskalt, steinreich: el «re» del alemán",
+             "r": "Nuestro «**re**cansado» o «cansad**ísimo**» se arma en alemán pegando una palabra adelante, y casi siempre se ve la imagen: ***tod**müde*, muerto de cansancio; ***eis**kalt*, frío como el hielo; ***blitz**schnell*, rápido como un rayo. Cada adjetivo tiene la suya: se aprenden de a pares.",
+             "table": {
+              "head": [
+               "Adjetivo",
+               "Reforzado",
+               "La imagen"
+              ],
+              "rows": [
+               [
+                "müde",
+                "todmüde",
+                "muerto de cansancio"
+               ],
+               [
+                "kalt",
+                "eiskalt",
+                "como el hielo"
+               ],
+               [
+                "schnell",
+                "blitzschnell",
+                "como un rayo"
+               ],
+               [
+                "dunkel",
+                "stockdunkel",
+                "una boca de lobo"
+               ],
+               [
+                "leicht",
+                "kinderleicht",
+                "un juego de chicos"
+               ],
+               [
+                "reich",
+                "steinreich",
+                "forrado en plata"
+               ],
+               [
+                "neu",
+                "nagelneu",
+                "cero kilómetro"
+               ],
+               [
+                "groß",
+                "riesengroß",
+                "un gigante"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Nach der Reise war ich *todmüde*.",
+               "Después del viaje estaba muerto de cansancio."
+              ],
+              [
+               "Das Wasser ist *eiskalt*!",
+               "¡El agua está helada!"
+              ],
+              [
+               "Im Keller war es *stockdunkel*.",
+               "En el sótano no se veía nada."
+              ],
+              [
+               "Die Prüfung war *kinderleicht*.",
+               "El examen fue facilísimo."
+              ]
+             ],
+             "warn": "Ya vienen reforzados: no llevan *sehr*. *Sehr todmüde* suena como «muy cansadísimo». Son de la charla: en un informe, *sehr müde*, *äußerst schnell*.",
+             "q": [
+              {
+               "prompt": "«Está forrada en plata.»",
+               "answer": "Sie ist steinreich.",
+               "options": [
+                "Sie ist steinreich.",
+                "Sie ist nagelneu.",
+                "Sie ist sehr steinreich."
+               ],
+               "why": "*Steinreich*, y sin *sehr*: ya está reforzado."
+              },
+              {
+               "prompt": "El auto salió hoy de la concesionaria. Está…",
+               "answer": "nagelneu",
+               "options": [
+                "nagelneu",
+                "kinderleicht",
+                "stockdunkel"
+               ],
+               "why": "Nuevo, como un clavo sin usar: *nagelneu*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -353,5 +447,18 @@ WEEK = {
            [a + " " + b for a in ("Gestern bin ich beim Abendessen ins Fettnäpfchen getreten.", "Ich bin gestern beim Abendessen ins Fettnäpfchen getreten.", "Gestern beim Abendessen bin ich ins Fettnäpfchen getreten.")
             for b in ("Mein Freund hat nur Bahnhof verstanden.", "Meine Freundin hat nur Bahnhof verstanden.", "Und mein Freund hat nur Bahnhof verstanden.", "Mein Freund hat mal wieder nur Bahnhof verstanden.")],
            "*treten* (pisar) va con *sein*: *bin … getreten*; *verstehen* tiene objeto y va con *haben*. En el modismo solo se conjuga el verbo: *ins Fettnäpfchen* y *nur Bahnhof* no cambian."),
+        # lo que la lección explicaba y casi no se practicaba
+        cz(1, "Completá.", "Morgen habt ihr die Prüfung? Wir drücken ___ die Daumen! (a ustedes)", "euch", note="El pronombre cambia con la persona: *euch die Daumen drücken*."),
+        ch(1, "Elegí la forma correcta.", "Ich bin gestern leider ins Fettnäpfchen ___.", "getreten", ["getreten", "gegangen", "gefallen"], "El modismo es fijo: *ins Fettnäpfchen **treten***."),
+        ch(1, "Elegí la forma correcta.", "Nach drei Stunden Warten ___ ich die Nase voll.", "hatte", ["hatte", "war", "wurde"], "*Die Nase voll **haben***: el verbo se conjuga, lo demás no."),
+        cz(1, "Completá.", "Kannst du nicht ein Auge ___? Es war nur ein kleiner Fehler. (hacer la vista gorda)", "zudrücken", note="Con *kannst*, el verbo va entero al final: *zudrücken*."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Nach zwölf Stunden Arbeit war ich ___.", "todmüde", ["todmüde", "steinreich", "kinderleicht"], "Muerto de cansancio → *todmüde*."),
+        ch(2, "Elegí la forma correcta.", "Mach das Licht an, hier ist es ___!", "stockdunkel", ["stockdunkel", "blitzschnell", "nagelneu"], "Una boca de lobo → *stockdunkel*."),
+        ch(2, "Elegí la forma correcta.", "Er hat drei Häuser und ein Schloss: Er ist ___.", "steinreich", ["steinreich", "eiskalt", "todmüde"], "Forrado en plata → *steinreich*."),
+        cz(2, "Completá.", "Ich habe das Auto gestern gekauft, es ist ___. (cero kilómetro)", "nagelneu", note="Nuevo como un clavo sin usar."),
+        cz(2, "Completá.", "Die Prüfung war ___: Alle haben bestanden. (un juego de chicos)", "kinderleicht", note="*Leicht* con chicos adelante."),
+        cz(2, "Completá.", "Das Wasser war ___, keiner wollte rein. (como el hielo)", "eiskalt", note="*Kalt* con hielo adelante."),
+        fx(2, "Ich war gestern Abend sehr todmüde.", "sehr todmüde", "todmüde", "lexico", "Ya está reforzado: no lleva *sehr*."),
     ],
 }

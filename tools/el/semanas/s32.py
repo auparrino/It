@@ -24,7 +24,7 @@ WEEK = {
         "parts": [
             {"h": "Pedir con cortesía y tratar de usted", "blocks": [0, 1, 2]},
             {"h": "Suponer, desear y proponer", "blocks": [3, 4, 5]},
-            {"h": "El mail formal", "blocks": [6, 7]},
+            {"h": "El mail formal", "blocks": [6, 7, 8]},
         ],
         "blocks": [
             {
@@ -252,6 +252,77 @@ WEEK = {
                       why="*συνημμένο* es «lo adjuntado»; el asunto es *το θέμα*."),
                 ],
             },
+            {
+             "h": "Ζητάω, παραγγέλνω, παρακαλάω: los tres «pedir»",
+             "r": "«Pedir» en general es **ζητάω**, y la cosa va directo en acusativo: *Ζήτησα βοήθεια.* Si pedís que alguien haga algo, sigue **να**: *Του ζήτησα να έρθει.* En el bar o en un negocio, **παραγγέλνω**: *Παραγγείλαμε δύο καφέδες.* Y **παρακαλάω** es rogar, pedir de rodillas.",
+             "table": {
+              "head": [
+               "Griego",
+               "Cuándo",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "ζητάω + cosa",
+                "un favor, ayuda, plata",
+                "Ζήτησε συγγνώμη."
+               ],
+               [
+                "ζητάω να",
+                "que alguien haga algo",
+                "Μου ζήτησε να περιμένω."
+               ],
+               [
+                "παραγγέλνω",
+                "en el bar, por internet",
+                "Θέλετε να παραγγείλετε;"
+               ],
+               [
+                "παρακαλάω",
+                "rogar",
+                "Σε παρακαλάω, μη φύγεις!"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "*Ζήτησα* βοήθεια από τον γείτονα.",
+               "Le pedí ayuda al vecino."
+              ],
+              [
+               "Μου *ζήτησε* να κλείσω την πόρτα.",
+               "Me pidió que cerrara la puerta."
+              ],
+              [
+               "*Παραγγείλαμε* ψάρι και σαλάτα.",
+               "Pedimos pescado y ensalada."
+              ]
+             ],
+             "warn": "Al que le pedís va con **από**: *Ζήτησα λεφτά από τον πατέρα μου* es «le pedí plata **a** mi papá». Y si querés saber algo, no pedís, preguntás: *ρωτάω*.",
+             "tip": "*παρακαλώ*, «por favor», es este mismo *παρακαλάω*: estás diciendo «te ruego».",
+             "q": [
+              {
+               "prompt": "En la taberna: «¿Ya quieren pedir?» es…",
+               "answer": "Θέλετε να παραγγείλετε;",
+               "options": [
+                "Θέλετε να παραγγείλετε;",
+                "Θέλετε να ρωτήσετε;",
+                "Θέλετε να παρακαλέσετε;"
+               ],
+               "why": "Al mozo se le *παραγγέλνει*. *Ρωτάω* es preguntar."
+              },
+              {
+               "prompt": "«Me pidió que esperara» es…",
+               "answer": "Μου ζήτησε να περιμένω.",
+               "options": [
+                "Μου ζήτησε να περιμένω.",
+                "Μου ζήτησε ότι περιμένω.",
+                "Μου ζήτησε αν περιμένω."
+               ],
+               "why": "Pedir que alguien haga algo: *ζητάω **να***."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -351,6 +422,12 @@ WEEK = {
         ty(2, "Escribí el pedido con cortesía: empezá con Θα μπορούσατε.", "Στείλτε μου την απόδειξη.", "Θα μπορούσατε να μου στείλετε την απόδειξη;", ["Θα μπορούσατε να μου στείλετε την απόδειξη, παρακαλώ;"], "La orden *στείλτε* pasa a *θα μπορούσατε να* + subjuntivo: *να μου στείλετε*. Y se cierra con «;»."),
         fx(2, "Αγαπητέ κυρία Παπαδοπούλου,", "Αγαπητέ", "Αγαπητή", "genero", "A una señora: *Αγαπητή*. *Αγαπητέ* es la forma para llamar a un señor."),
         di(2, "Σας ευχαριστώ για την εξυπηρέτηση.", note="*ευχαριστώ* con ευ, que suena «ef»; *εξυπηρέτηση* con υ, η, έ y η al final."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Μου ___ να κλείσω την πόρτα.", "ζήτησε", ["ζήτησε", "ρώτησε", "παρήγγειλε"], "Quería que lo hicieras → *ζητάω να*."),
+        ch(2, "Elegí la forma correcta.", "Στην ταβέρνα ___ ψάρι και σαλάτα.", "παραγγείλαμε", ["παραγγείλαμε", "ρωτήσαμε", "παρακαλέσαμε"], "Al mozo → *παραγγέλνω*."),
+        ch(2, "Elegí la forma correcta.", "Ζήτησα βοήθεια ___ τον γείτονα.", "από", ["από", "σε", "με"], "Al que le pedís va con *από*."),
+        cz(2, "Completá.", "Του ζήτησα ___ έρθει νωρίς. (que)", "να", note="«Pedir **que**» es *ζητάω **να***."),
+        cz(2, "Completá.", "Σε ___, μη φύγεις! (te ruego)", "παρακαλώ", ["παρακαλώ", "παρακαλάω"], note="Rogar → *παρακαλώ*, el mismo de «por favor»."),
     ],
     "lecturas": [
         {

@@ -103,7 +103,7 @@ html .hero h1.xs { font-size: 1.32rem; max-width: 22rem; }
 html[data-theme="dark"] .paso.locked .dot svg { filter: saturate(.4) brightness(.62); }
 .paso.locked .eti { opacity: .72; }
 .season { margin: 34px 0 0; }
-.season .banner { border-radius: 18px; }
+.season .banner { border-radius: 18px; position: relative; z-index: 2; }   /* the road comes out from under the card, never over its text */
 .season .sendero { margin-top: 14px; }
 
 /* ------------------------------------------------ todo lo de esta semana */
@@ -120,6 +120,9 @@ details.capa > summary::after, details.mas > summary::after { content: ""; posit
 details.capa[open] > summary::after, details.mas[open] > summary::after { transform: rotate(225deg); margin-top: -2px; }
 .capa-t, .mas-t { font-size: 1.1rem; font-weight: 700; }
 .capa-m { margin-left: auto; color: var(--gri); font-size: .92rem; text-align: right; }
+details.capa > summary { flex-wrap: nowrap; }
+.capa-t { flex: 1 1 auto; min-width: 0; }
+details.capa .capa-m { flex: none; white-space: nowrap; }
 .capa-b { padding: 0 0 16px; }
 .todo .capa-b > .card { box-shadow: none; background: none; padding: 0; margin: 0 0 14px; border-radius: 0; }
 .todo .mis > h2, .todo .wwords > h2, .todo .wextras > h2 { display: none; }
@@ -430,7 +433,7 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 /* Claves (claves.js): la pregunta que decide, sus dibujos y con qué recordarla */
 .cl { margin: 12px 0 16px; padding: 14px 14px 12px; border-radius: 16px; background: var(--mapa-bg, var(--hoja)); box-shadow: 0 0 0 1.5px var(--fil); }
 .cl-q { margin: 0 0 10px; font-size: 1.12rem; font-weight: 700; line-height: 1.3; }
-.cl-g { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 10px; } .cl-g.n3 { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); }
+.cl-g { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 10px; } .cl-g.n3 { grid-template-columns: repeat(auto-fit, minmax(86px, 1fr)); overflow-wrap: anywhere; }
 .cl-g figure { margin: 0; } .cl-g .vin { width: 92px; margin: 0 0 2px; } .cl-g.n3 .vin { width: 78px; }
 .cl-g b { display: block; line-height: 1.3; } .cl-g span + span, .cl-g b + span { display: block; color: var(--gri); font-size: .95rem; line-height: 1.3; }
 .cl-t { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--fil); line-height: 1.45; } .cl-t p { margin: 0; } .cl-t.con { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 12px; align-items: center; }
@@ -440,3 +443,44 @@ body.ingame .feedback:not(.prompt):not(.brief) .row .tab, body.ingame .feedback:
 .cl-t.sola { margin-top: 0; padding-top: 0; border-top: 0; }
 .prs .prp .prv { display: block; width: 58px; margin: 2px 0 0; } .prh .prv { width: 110px; margin: 0 0 6px; }
 .prs .prp.larga { font-size: 1.12rem; }
+
+/* una terminación (-am, -st) no se corta después del guion */
+.nw { white-space: nowrap; }
+
+/* una regla larga, en trozos: la idea en su recuadro, párrafos cortos, las palabras en lista */
+.rule-p { margin: 12px 0 0; line-height: 1.55; }
+.rule-c { margin: 16px 0 6px; font-weight: 600; }
+.rule-l { margin: 0; }
+.rule-l > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 10px; padding: 7px 0; border-top: 1px dashed color-mix(in srgb, var(--tin) 18%, transparent); }
+.rule-l dt, .rule-l dd { margin: 0; line-height: 1.4; overflow-wrap: anywhere; }
+.rule-u { margin: 12px 0 0; padding: 0; list-style: none; }
+.rule-u li { padding: 9px 0 9px 12px; border-left: 3px solid color-mix(in srgb, var(--prim) 35%, transparent); margin: 0 0 6px; line-height: 1.5; }
+.rule-u + .rule-p, .rule-l + .rule-p { margin-top: 16px; }
+/* en una clave, la letra o la palabra marcada adentro de una en el idioma (que ya va en negrita): con resaltador */
+.cl .it b { color: var(--tin); background: color-mix(in srgb, #f2b63c 42%, transparent); border-radius: 3px; padding: 0 1px; }
+/* neunzehnhundertfünfundachtzig: una palabra más ancha que el botón se parte, no se sale */
+.opt { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.opt > span, .rc-h, .rc-v, .rowcard span, .lescard h2, .lescard .stem { overflow-wrap: anywhere; min-width: 0; }
+/* la ficha de una fila de la tabla, con el hueco que se pregunta */
+.stem.ficha { font-size: 1rem; font-weight: 400; text-wrap: wrap; margin: 10px 0 16px; }
+.ficha .rc-line { align-items: center; }
+.ficha .rc-line .rc-k { flex: 0 1 auto; max-width: 62%; }
+.ficha .hueco { display: inline-block; min-width: 2.6em; padding: 1px 10px; text-align: center; border: 2px dashed var(--prim); border-radius: 8px; }
+.ficha .hueco.lleno { border-style: solid; border-color: var(--bien); color: var(--bien); }
+/* el ejemplo que va en lugar del dibujo cuando lo que decide es una palabra */
+.vin-ej { display: block; align-content: center; min-height: 58px; margin: 2px 0 6px; padding: 6px 10px; border-radius: 10px; background: color-mix(in srgb, var(--prim) 9%, transparent); font-size: 1rem; line-height: 1.25; font-weight: 400; color: var(--tin); text-align: left; }
+.vin-ej > b, .cl-g .vin-ej > b, .enr-par .no .vin-ej > b { display: inline; text-decoration: none; color: var(--ac); font-weight: 700; }
+.cl-g:has(.vin-ej) figure { display: grid; grid-row: span 2; grid-template-rows: subgrid; gap: 0; } .cl-g.n3 .vin-ej { padding: 6px 7px; font-size: .95rem; }
+/* three answers with a long word: a row each, the example on the left */
+.cl-g.n3.fila { grid-template-columns: 1fr; gap: 8px; }
+.cl-g.n3.fila figure { display: grid; grid-row: auto; grid-template-columns: 44% minmax(0, 1fr); grid-template-rows: auto; gap: 10px; align-items: center; }
+.cl-g.n3.fila .vin-ej { margin: 0; height: 100%; }
+/* «Mi gramática»: el mapa, una barra por nivel */
+.ref-lv { display: grid; grid-template-columns: 2.4em minmax(0, 1fr); gap: 4px 10px; align-items: center; width: 100%; min-height: 48px; padding: 8px 10px; margin: 0 0 6px; border: 1px solid transparent; border-radius: 12px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.ref-lv.on { border-color: var(--prim); background: color-mix(in srgb, var(--prim) 8%, transparent); }
+.ref-bar { display: flex; gap: 2px; height: 14px; border-radius: 7px; overflow: hidden; }
+.ref-bar i { min-width: 5px; background: color-mix(in srgb, var(--gri) 32%, transparent); }
+.ref-bar i.dominada { background: var(--bien); } .ref-bar i.practicada { background: var(--prim); } .ref-bar i.floja { background: var(--mal); }
+.ref-say { grid-column: 2; font-size: .82rem; color: var(--gri); }
+.ref-map .row { margin-top: 8px; }
+.ref-st.floja { background: color-mix(in srgb, var(--mal) 20%, transparent); }

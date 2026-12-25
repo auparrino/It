@@ -28,7 +28,7 @@ WEEK = {
         "parts": [
             {"h": "Χίλιοι, χιλιάδες, εκατομμύρια: los números grandes", "blocks": [0, 1]},
             {"h": "Κόμμα, τοις εκατό, ένα τρίτο: decimales, porcentajes y fracciones", "blocks": [2, 3]},
-            {"h": "Διπλάσιος, αυξήθηκε κατά: el doble y los cambios", "blocks": [4, 5]},
+            {"h": "Διπλάσιος, αυξήθηκε κατά: el doble y los cambios", "blocks": [4, 5, 6]},
         ],
         "blocks": [
             {
@@ -197,6 +197,90 @@ WEEK = {
                       why="*Από… σε* da el punto de partida y el de llegada. Cuánto cambió se dice con *κατά*."),
                 ],
             },
+            {
+             "h": "Καμιά δεκαριά, γύρω στα εκατό: calcular a ojo",
+             "r": "Cuando no querés dar la cifra justa. **Περίπου** (más o menos) + número: *περίπου σαράντα*. **Γύρω σε** + número: *γύρω στα τριάντα ευρώ*. Y **καμιά** + un número en **-αριά**, que es nuestro «una dec**ena**», «una veint**ena**»: *καμιά δεκαριά* (unos diez), *καμιά εικοσαριά* (unos veinte).",
+             "table": {
+              "head": [
+               "Número",
+               "A ojo",
+               "Castellano"
+              ],
+              "rows": [
+               [
+                "δέκα",
+                "καμιά δεκαριά",
+                "unos diez, una decena"
+               ],
+               [
+                "δεκαπέντε",
+                "καμιά δεκαπενταριά",
+                "unos quince"
+               ],
+               [
+                "είκοσι",
+                "καμιά εικοσαριά",
+                "unos veinte, una veintena"
+               ],
+               [
+                "τριάντα",
+                "καμιά τριανταριά",
+                "unos treinta"
+               ],
+               [
+                "πενήντα",
+                "καμιά πενηνταριά",
+                "unos cincuenta"
+               ],
+               [
+                "εκατό",
+                "καμιά εκατοστή",
+                "unos cien"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Ήρθαν *καμιά δεκαριά* φίλοι.",
+               "Vinieron unos diez amigos."
+              ],
+              [
+               "Κοστίζει *γύρω στα τριάντα* ευρώ.",
+               "Cuesta alrededor de treinta euros."
+              ],
+              [
+               "Είναι *περίπου* σαράντα χρονών.",
+               "Tiene más o menos cuarenta años."
+              ],
+              [
+               "Έστειλα *καμιά εικοσαριά* μηνύματα.",
+               "Mandé unos veinte mensajes."
+              ]
+             ],
+             "warn": "Acá *καμιά* no es «ninguna»: *καμιά δεκαριά* son **unos** diez. Y elegí uno solo: *περίπου δέκα* o *καμιά δεκαριά*, los dos juntos sobran. Cien es el raro: *καμιά **εκατοστή***.",
+             "q": [
+              {
+               "prompt": "«Vinieron unos veinte» es…",
+               "answer": "Ήρθαν καμιά εικοσαριά.",
+               "options": [
+                "Ήρθαν καμιά εικοσαριά.",
+                "Ήρθαν κανένας είκοσι.",
+                "Ήρθαν καμιά εικοστή."
+               ],
+               "why": "A ojo: *καμιά* + número en *-αριά*. *Εικοστή* es «vigésima»."
+              },
+              {
+               "prompt": "«Cuesta alrededor de cien euros» es…",
+               "answer": "Κοστίζει γύρω στα εκατό ευρώ.",
+               "options": [
+                "Κοστίζει γύρω στα εκατό ευρώ.",
+                "Κοστίζει γύρω εκατό ευρώ.",
+                "Κοστίζει γύρω από εκατό ευρώ."
+               ],
+               "why": "*Γύρω σε* + *τα*: *γύρω στα*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -305,6 +389,13 @@ WEEK = {
         ty(2, "Escribí la frase con el múltiplo: «tres veces más grande» → τριπλάσιος.", "Η τιμή είναι τρεις φορές μεγαλύτερη από πέρσι.", "Η τιμή είναι τριπλάσια από πέρσι.", ["Η τιμή είναι τριπλάσια από ό,τι πέρσι."], note="*η τιμή* es femenino: *τριπλάσια*. El término de comparación sigue con *από*."),
         fx(2, "Η τιμή του ψωμιού είναι διπλάσιος από πέρσι.", "διπλάσιος", "διπλάσια", "concordancia", "Lo que se compara es *η τιμή*, femenino: *διπλάσια*. *του ψωμιού* es solo el genitivo que la acompaña."),
         di(2, "Ο πληθωρισμός αυξήθηκε κατά τρία τοις εκατό.", note="*πληθωρισμός* con η y ω; *αυξήθηκε* con αυ, ξ y η; *τοις* con οι."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Στο πάρτι ήρθαν καμιά ___ άτομα.", "δεκαριά", ["δεκαριά", "δέκατη", "δεκαετία"], "Unos diez, a ojo → *καμιά δεκ**αριά***."),
+        ch(2, "Elegí la forma correcta.", "Το εισιτήριο κοστίζει γύρω ___ είκοσι ευρώ.", "στα", ["στα", "στις", "στους"], "*Τα είκοσι ευρώ*, neutro → *γύρω **στα***."),
+        cz(2, "Completá.", "Ο γιατρός είναι ___ σαράντα χρονών. (más o menos)", "περίπου", note="Con el número de siempre → *περίπου*."),
+        cz(2, "Completá.", "Περίμεναν ___ εικοσαριά άνθρωποι. (unos)", "καμιά", note="Acá *καμιά* no es «ninguna»: es «unos»."),
+        cz(2, "Completá.", "Έστειλα καμιά ___ μηνύματα. (unos treinta)", "τριανταριά", note="Treinta a ojo → *τριαντ**αριά***."),
+        tr(2, "Vinieron unos diez amigos.", "Ήρθαν καμιά δεκαριά φίλοι", accept=["Ήρθαν καμιά δεκαριά φίλοι", "Ήρθαν περίπου δέκα φίλοι", "Ήρθαν γύρω στους δέκα φίλους"], note="*Καμιά δεκαριά*, o *περίπου δέκα*."),
     ],
     "lecturas": [
         {

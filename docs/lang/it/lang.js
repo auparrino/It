@@ -72,7 +72,7 @@
     interlang: {
       title: "📓 Cuaderno itañol",
       blurb: "Las interferencias del español que se fosilizan (Della Putta). Verde: catorce días sin ese error.",
-      list: [["a_personale", "«a» personal: conosco Jorge, no *a Jorge*"], ["doppie", "dobles: nonno / nono"],
+      list: [["a_personale", "«a» personal: conosco Jorge, no «a Jorge»"], ["doppie", "dobles: nonno / nono"],
              ["accento", "è / e, vocales abiertas y cerradas"], ["ausiliare", "essere / avere"],
              ["participio_accordo", "sono andata: el participio concuerda"], ["ci_ne", "ci y ne"],
              ["articolo", "il / lo, artículo donde el español no lo pone"], ["preposizione_articolata", "nel, sul, dalla"],

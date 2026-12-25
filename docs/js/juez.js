@@ -43,13 +43,22 @@
     return gW.length >= 2 && gW.filter(function (w) { return w.length > 1 && !suyas[w] && esW.indexOf(w) >= 0; }).length * 2 >= gW.length;
   }
 
+  /* Una palabra del castellano que en italiano o portugués se dice de otra manera (*lleva*, *pasado*, *boca*).  Está en alguna lista
+     porque aparece citada; no por eso existe.  Con `otra`, también las que existen y son otra cosa (*dia*, de *dare*). */
+  function castellana(w, otra) {
+    var D = root.Diagnosi, t = D && D.DATA && (D.DATA.esIt || D.DATA.esPt), llana = t && root.Engine.deaccent(w), x = t && w === llana && t[w];
+    if (!x || String(x[0]).toLowerCase().split(/[\s\/,]+/).indexOf(w) >= 0) return false;
+    if (otra) return true;
+    return !(D.verbForms(w).length || D.participleOf(w) || (D.DATA.lex || {})[w] || (D.DATA.nouns || {})[w] || (D.DATA.nounsByPlural || {})[w] || (D.DATA.falsi || {})[w] || (root.Juez.dic || {})[w]);
+  }
   /* ¿Existe? Una palabra que está en el curso, o que el diagnóstico o la lista de frecuencia conocen.
      Sin el curso leído, no se sabe: nada existe. */
   function existe(w) {
     var R = root.Rivales, D = root.Diagnosi;
+    w = w && String(w).replace(/σ$/, "ς");                              // (normalised, the final sigma is lost)
     if (w && R && R.leido && !R.leido() && root.Juez.curso) R.learn(root.Juez.curso);
     if (!w || w.length < 2 || !R || !R.leido || !R.leido()) return false;
-    return R.real(w) || !!(D && D.knownWord && D.knownWord(w));
+    return !castellana(w) && (R.real(w) || !!(D && D.knownWord && D.knownWord(w)));
   }
   /* «Casi» es un dedo que se fue, no otra palabra.  Palabra por palabra contra la
      respuesta más parecida: null si es un descuido; si no, por qué no lo es:
@@ -62,7 +71,7 @@
     if (pega(a) === pega(b)) return null;                                     // «dell' acqua»
     if (a.length !== b.length) return a.length === b.length + 1 && a.some(function (w, i) { return i && w === a[i - 1]; }) ? null : { que: "falta" };
     for (var i = 0; i < a.length; i++) {
-      var g = a[i], w = b[i], llana = E.deaccent(g) === E.deaccent(w);
+      var g = a[i], w = b[i], ss = function (x) { return E.deaccent(x).replace(/ß/g, "ss"); }, llana = ss(g) === ss(w);
       if (g === w || llana || E.mismaGrafia(g, w)) continue;
       if (existe(g)) return { que: "otra", mal: g, bien: w };
       if (g.length === w.length && w.length > 3 && g.slice(0, -1) === w.slice(0, -1) && !E.vecinas(g.slice(-1), w.slice(-1))) return { que: "termina", mal: g, bien: w };
@@ -111,7 +120,7 @@
     return true;
   }
   function E() { return root.Engine; }
-  function lev(x, y) { return E().editDistance(x, y); }
+  function lev(x, y) { return E().editDistance(E().deaccent(x).replace(/ß/g, "ss"), E().deaccent(y).replace(/ß/g, "ss")); }
   // Is that verb about who speaks or who listens?  «sono» is io or loro; «era», eu or ele.
   function persona(D, v, adj, todo) {
     var ps = D.verbForms(v).filter(function (x) { return COPULA.test(x.lemma); }).map(function (x) { return x.p; });
@@ -141,6 +150,11 @@
     var ctx = { stem: it.stem, prompt: it.prompt, nominal: it.type === "plural" || /plural/i.test(it.prompt || ""), week: o.semana, tags: it.tags }, reg = registro(it);
     if (reg) ctx.registro = reg;
     var d = r.d = D ? D.diagnose(given, accept, ctx) : { verdict: V.WRONG };
+    // the answer that is shown is the one that is explained: not «era *appuntamenti*… acá va *impegni*»
+    if (D && dv && d.verdict !== V.RIGHT && d.cat !== "vuoto" && accept.length > 1) {
+      var t0 = dv.target(given, accept);
+      if (t0 && d.target && E.normalise(t0) !== E.normalise(d.target)) { var d2 = D.diagnose(given, [t0], ctx); if (d2.verdict !== V.RIGHT && d2.cat) d = r.d = d2; }
+    }
     if (dv) dv.tidy(d);
     como(d.given, given); como(d.fixed, d.target);
     // Garden path (Tomasello & Herron 1988): led into the transfer error on purpose
@@ -194,6 +208,11 @@
       if (!en && root.Contrastes) { en = root.Contrastes.entre(given, tg, o.semana || 52); if (en) en.id = en.e.id; }
       if (en) { var tk = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: en.hint, explain: en.exp, nuevo: true, label: en.e ? (en.e.tipo === "modo" ? "Es otro modo" : "La preposición") : "Es otro verbo", enredo: en.id, given: d.given || (tk && tk.given) || [], fixed: d.fixed || (tk && tk.fixed) || [], target: tg, all: [] }); r.enredo = en.id; }
     }
+    // German and Greek: a little word for another, or the wrong article: the rule, not only what each one is (tropiezos.js)
+    if (v === V.WRONG && !D && !r.enredo && !r.modo && root.Tropiezos && it.src !== "enredo") {
+      var tz = root.Tropiezos.entre(given, tg, o.semana);
+      if (tz) { var tp = dv ? dv.pista(given, [tg], articulos()) : null; r.d = d = Object.assign({}, d, { hint: tz.hint, explain: tz.exp, nuevo: true, label: tz.label, given: (tp && tp.given) || d.given || [], fixed: (tp && tp.fixed) || d.fixed || [], target: tg, all: [] }); r.tropiezo = tz; r.no = null; }
+    }
     if (v === V.WRONG && d.cat !== "vuoto") {
       if (d.hint) r.pista = d;
       // a language without a diagnosis: only the hint that is sure
@@ -207,8 +226,8 @@
           if (fr && fr.length < 150 && fr.split("*").length % 2) r.pista.hint = fr.replace(/^(Y|Pero)\s+([«¿¡(]*)(\p{L})/u, function (m, y, a, b) { return a + b.toUpperCase(); });
         }
       }
-      if (r.enredo && !D) r.pista = d;
-      if ((!r.no || r.no.que === "otra") && !r.enredo) r.duda = puedeValer(it, given, tg, r);
+      if ((r.enredo || r.tropiezo) && !D) r.pista = d;
+      if ((!r.no || r.no.que === "otra") && !r.enredo && !r.tropiezo) r.duda = puedeValer(it, given, tg, r);
     }
     return r;
   }
@@ -262,7 +281,8 @@
      otra forma del mismo verbo, algo que falta).  No es un «mal»: la app no sabe, y lo dice. */
   function cerrada(w) {
     var D = root.Diagnosi, U = D && D.util, G = (LG.rules || {}).grade || {};
-    if (U) return !!(U.ARTICLES[w] || U.prepInfo && U.prepInfo(w) || U.CLITICS.indexOf(w) >= 0 || (U.AVERE || U.TER || []).indexOf(w) >= 0 || (U.ESSERE || []).indexOf(w) >= 0 || (U.PREP_BASE || {})[w] || (U.CONTR || {})[w] || (U.SER || []).indexOf && (U.SER || []).indexOf(w) >= 0);
+    if (root.Tropiezos && root.Tropiezos.chica(w)) return true;
+    if (U) return !!(U.ARTICLES[w] || U.prepInfo && U.prepInfo(w) || U.CLITICS.indexOf(w) >= 0 || (U.POSSESSIVE || []).indexOf(w) >= 0 || (U.SUBJECTS || []).indexOf(w) >= 0 || (U.AVERE || U.TER || []).indexOf(w) >= 0 || (U.ESSERE || []).indexOf(w) >= 0 || (U.PREP_BASE || {})[w] || (U.CONTR || {})[w] || (U.SER || []).indexOf && (U.SER || []).indexOf(w) >= 0);
     return !!(G.typoIsGrammar && G.typoIsGrammar(w, "-"));
   }
   function puedeValer(it, given, tg, r) {
@@ -276,7 +296,7 @@
     if (root.Diagnosi && root.Diagnosi.confunde && mal.some(function (w) { return bien.some(function (b) { return root.Diagnosi.confunde(w, b); }); })) return false;
     if (!mal.length || mal.length > 4 || bien.length > 4 || bien.length > mal.length + 1) return false;
     if (mal.slice().sort().join(" ") === bien.slice().sort().join(" ")) return false;         // the order
-    if (mal.concat(bien).some(cerrada)) return false;
+    if (mal.concat(bien).some(cerrada) || mal.some(function (w) { return castellana(w, true); })) return false;
     return mal.every(function (w) {
       if (!existe(w) && !/^\d+$/.test(w)) return false;
       var v = dv.verbo(w), lem = v && v.length ? v[0].v : "", part = root.Diagnosi && root.Diagnosi.participleOf ? root.Diagnosi.participleOf(w) : "";

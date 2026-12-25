@@ -35,7 +35,9 @@
   }
   function dibujo(x) { return root.Vinetas ? root.Vinetas.verbo(x[2]) : ""; }
   function grupos(c) {
-    return '<div class="cl-g n' + c.g.length + '">' + c.g.map(function (x) { return "<figure>" + dibujo(x) + "<figcaption><b>" + lang(x[0]) + "</b><span>" + mk(x[1]) + "</span></figcaption></figure>"; }).join("") + "</div>";
+    // three in a row leave some 85 px each: with a long word (παραγγέλνω, verschwenden) they go one under the other, never cut
+    var largo = c.g.length === 3 && c.g.some(function (x) { return (x[0] + " " + String(x[2]).replace(/[=*,.]/g, "")).split(/[\s/]+/).some(function (w) { return w.length > 9; }); });
+    return '<div class="cl-g n' + c.g.length + (largo ? " fila" : "") + '">' + c.g.map(function (x) { return "<figure>" + dibujo(x) + "<figcaption><b>" + lang(x[0]) + "</b><span>" + mk(x[1]) + "</span></figcaption></figure>"; }).join("") + "</div>";
   }
   // The card: in the lesson, over the explanation; in a duel, folded.
   function tarjeta(c, plegada) {
@@ -69,7 +71,12 @@
       if (!c.g || !wk || wk < c.week || wk > c.week + 2) return false;
       var f = c.g.map(formas); return f.some(function (x, i) { return x.indexOf(a) >= 0 && f.some(function (y, j) { return j !== i && y.indexOf(b) >= 0 && x.indexOf(b) < 0 && y.indexOf(a) < 0; }); });
     });
-    if (l.length !== 1) return null;
+    if (l.length !== 1) {
+      // the pair of a duel, any week (tropiezos.js knows that it is that question)
+      var tz = root.Tropiezos && root.Tropiezos.entre(given, it.answer, wk || 52), cd = tz && tz.d ? DUELO[tz.d] : null, du = cd && cd.g && cd.g.length === 2 && root.Duelli ? root.Duelli.byId(tz.d) : null;
+      var de = du && du.items.filter(function (y) { return String(y.a).toLowerCase() === b && String(y.b).toLowerCase() === a; })[0]; if (!de) return null;
+      return { c: cd, par: par(cd, de.k ? 0 : 1, de.k ? 1 : 0, pela(h.mal[0]), pela(h.bien[0])) };
+    }
     var c = l[0], i = -1, j = -1; c.g.forEach(function (x, k) { var f = formas(x); if (i < 0 && f.indexOf(a) >= 0) i = k; if (j < 0 && f.indexOf(b) >= 0) j = k; });
     return { c: c, par: par(c, i, j, pela(h.mal[0]), pela(h.bien[0])) };
   }

@@ -45,7 +45,7 @@ WEEK = {
         "parts": [
             {"h": "El participio I: lo que está pasando", "blocks": [0, 1]},
             {"h": "El participio II: lo que ya pasó", "blocks": [2, 3, 4]},
-            {"h": "Participios para describir", "blocks": [5, 6, 7]},
+            {"h": "Participios para describir", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -233,6 +233,81 @@ WEEK = {
                       why="*hinter* es detrás: *der Hintergrund*, el fondo. Lo de adelante es *der Vordergrund*."),
                 ],
             },
+            {
+             "h": "Lugar: Ort, Platz, Stelle",
+             "r": "«Lugar» son tres palabras. ***der Ort*** es un punto del mapa: un pueblo, una ciudad. ***der Platz*** es espacio para alguien o algo: un asiento, lugar en la valija, y también la plaza. ***die Stelle*** es un punto exacto, que se señala con el dedo; y también un puesto de trabajo.",
+             "table": {
+              "head": [
+               "Palabra",
+               "Qué es",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "der Ort",
+                "un punto del mapa",
+                "ein ruhiger Ort am Meer"
+               ],
+               [
+                "der Platz",
+                "un hueco, un asiento, la plaza",
+                "Ist dieser Platz frei?"
+               ],
+               [
+                "die Stelle",
+                "un punto exacto",
+                "eine feuchte Stelle an der Wand"
+               ],
+               [
+                "die Stelle",
+                "un puesto de trabajo",
+                "eine neue Stelle suchen"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Wir suchen einen ruhigen *Ort* am Meer.",
+               "Buscamos un lugar tranquilo en la costa."
+              ],
+              [
+               "Im Auto ist noch *Platz*.",
+               "En el auto hay lugar todavía."
+              ],
+              [
+               "An dieser *Stelle* tut es weh.",
+               "Me duele en este lugar, acá."
+              ],
+              [
+               "Sie hat eine neue *Stelle* gefunden.",
+               "Consiguió un trabajo nuevo."
+              ]
+             ],
+             "warn": "«Yo, en tu lugar» va con *Stelle*: *An deiner Stelle würde ich warten*. *An deinem Platz* sería sentado en tu silla.",
+             "tip": "Preguntate qué hacés con el lugar: lo buscás en el mapa (*Ort*), lo ocupás (*Platz*) o lo señalás (*Stelle*).",
+             "q": [
+              {
+               "prompt": "«¿Hay lugar para uno más?»",
+               "answer": "Ist noch Platz für einen?",
+               "options": [
+                "Ist noch Platz für einen?",
+                "Ist noch ein Ort für einen?",
+                "Ist noch eine Stelle für einen?"
+               ],
+               "why": "Es un hueco para sentarse: *Platz*, y va sin artículo."
+              },
+              {
+               "prompt": "«Leé de nuevo este lugar del texto.»",
+               "answer": "Lies diese Stelle noch einmal.",
+               "options": [
+                "Lies diese Stelle noch einmal.",
+                "Lies diesen Ort noch einmal.",
+                "Lies diesen Platz noch einmal."
+               ],
+               "why": "Lo señalás con el dedo en la hoja: *Stelle*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -326,5 +401,13 @@ WEEK = {
         cz(2, "Escribí el relativo.", "Der Künstler, mit ___ ich gesprochen habe, kommt aus Wien.", "dem", note="Repaso de la semana 24: *mit* pide dativo → *dem* (masculino). El relativo toma el caso de su preposición, no el de *der Künstler*."),
         tr(2, "Fui al museo para ver el cuadro.", "Ich bin ins Museum gegangen, um das Gemälde zu sehen.", _mix(["Ich bin ins Museum gegangen, um das Gemälde zu sehen.", "Ich ging ins Museum, um das Gemälde zu sehen.", "Ich bin ins Museum gegangen, um das Bild zu sehen.", "Ich ging ins Museum, um das Bild zu sehen."]) + ["Ich bin ins Museum gegangen, um mir das Gemälde anzusehen.", "Ich bin ins Museum gegangen, um mir das Bild anzusehen."], "Repaso de las semanas 12 y 23: *gehen* → Perfekt con *sein*. «Para» + infinitivo → *um … zu*, con el infinitivo al final."),
         cz(2, "Escribí *hätte* o *wäre*.", "Wenn ich Zeit gehabt hätte, ___ ich auch ins Museum gegangen.", "wäre", note="Repaso de la semana 30: *gehen* hace el Perfekt con *sein* → el irreal también: *wäre … gegangen*."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la palabra.", "Im Zug war kein ___ mehr frei.", "Platz", ["Platz", "Ort", "Stelle"], "Un asiento: lo ocupás → *Platz*."),
+        ch(2, "Elegí la palabra.", "Wir suchen einen ruhigen ___ in den Bergen.", "Ort", ["Ort", "Platz", "Stelle"], "Está en el mapa → *Ort*."),
+        ch(2, "Elegí la palabra.", "An dieser ___ ist die Wand feucht.", "Stelle", ["Stelle", "Ort", "Platz"], "Lo señalás con el dedo → *Stelle*."),
+        ch(2, "Elegí la palabra.", "Nach dem Studium hat sie sofort eine ___ gefunden.", "Stelle", ["Stelle", "Ort", "Platz"], "Un puesto de trabajo → *Stelle*."),
+        cz(2, "Completá.", "An deiner ___ würde ich noch warten. (lugar)", "Stelle", note="«Yo en tu lugar» va con *Stelle*."),
+        cz(2, "Completá.", "Im Koffer ist kein ___ mehr für die Schuhe. (lugar)", "Platz", note="Espacio para poner algo → *Platz*, sin artículo."),
+        fx(2, "Ist dieser Ort noch frei, oder sitzt hier jemand?", "Ort", "Platz", "adjetivo", "Es un asiento: *Platz*. *Ort* es un pueblo o una ciudad."),
     ],
 }

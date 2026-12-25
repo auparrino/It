@@ -23,7 +23,8 @@
 
   function baja(s) { return String(s == null ? "" : s).toLowerCase().trim(); }
   function mezcla(a, rnd) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor((rnd || Math.random)() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function vin(g, clase) { return root.Vinetas && g ? root.Vinetas.verbo(g.vin, clase) : ""; }
+  // a preposition says it better than a scheme of it
+  function vin(g, clase) { return root.Vinetas && g && !/^p-/.test(g.vin) ? root.Vinetas.verbo(g.vin, clase) : ""; }
   function fila(e, v) { return e.verbos.filter(function (r) { return r[0] === v; })[0] || null; }
   // What the Spanish puts there: one group may stand for two («a» and «en»).
   function es1(g, cast) { return !!g.cast && !!cast && g.cast.split("|").indexOf(cast.split(" ")[0]) >= 0; }
@@ -166,6 +167,9 @@
         if (l.lastIndexOf(baja(m)) !== x || l.lastIndexOf(baja(b)) !== y || x < 2 && y < 2 && e.g[x].tiempo !== e.g[y].tiempo || (e.g[y].week || 1) > (week || 52)) return;
         out = { e: e, k: baja(m) + ">" + baja(b), a: x, b: y, hint: "*" + baja(m) + "* es " + e.g[x].n + ": " + e.g[x].es + ". Acá " + e.g[y].aca + ".",
           exp: "*" + baja(m) + "* es " + e.g[x].n + ", " + e.g[x].es + "; *" + baja(b) + "*, " + e.g[y].n + ": " + e.g[y].es + ".", par: '<div class="enr-par">' + figura(e, x, baja(m), "no") + figura(e, y, baja(b), "si") + "</div>" };
+        // *benché*, *embora*: the word asks for it, whatever is thought; and «the most… that»
+        var dp = y >= 1 && e.g[y].disp ? e.disp.filter(function (z) { return z[0].test(String(answer)); })[0] : null, pa = dp && (dp[0].exec(String(answer))[1] || "").toLowerCase();
+        if (dp) { out.hint = "*" + baja(m) + "* es " + e.g[x].n + ". " + dp[1].replace("{p}", pa); out.exp = dp[2].replace("{p}", pa) + ": *" + baja(b) + "*, no *" + baja(m) + "*."; }
         return;
       }
       var pm = prep(e, m), pb = prep(e, b); if (pm === pb || !pm && m && !art(m) || !pb && b && !art(b)) return;
@@ -184,10 +188,17 @@
   /* German: the preposition and the case of what follows (den Arzt / dem Arzt, mit meiner Freundin
      / meine Freundin), with the verb anywhere in the sentence. */
   var DET = /^(d(er|ie|as|en|em|es)|(k|m|d|s)?ein(e|en|em|er|es)?|(ihr|unser|eur|euer|dies|jed)(e|en|em|er|es)?|mich|mir|dich|dir|ihn|ihm|sie|ihnen|uns|euch|vom|zum|zur|im|am|ins|ans|beim)$/;
+  var DATIVO = /^(dem|(k|m|d|s)?einem|(ihr|unser|eur|dies|jed)em|mir|dir|ihm|ihr|ihnen|den|der|(k|m|d|s)?einer|(ihr|unser|eur|dies|jed)er)$/;
   function conCaso(e, mal, bien, answer, week) {
     var P = function (l) { return l.map(function (w) { return prep(e, w); }).filter(Boolean)[0] || ""; }, pm = P(mal), pb = P(bien);
     if (!mal.concat(bien).every(function (w) { return prep(e, w) || DET.test(baja(w)); })) return null;
     var ws = String(answer).split(/\s+/).map(function (w) { return w.replace(/^[«"(¿¡]+|[.,;:!?»")…]+$/g, ""); });
+    // only the clause of the change, and never a noun (*die Frage* is not *fragen*)
+    var N = root.Engine.normalise, at = ws.findIndex(function (w) { return bien.some(function (b) { return N(b) === N(w); }); }), raw = String(answer).split(/\s+/), de = 0, a = ws.length;
+    if (at >= 0) { for (var q = at - 1; q >= 0; q--) if (/[,;:.!?]$/.test(raw[q])) { de = q + 1; break; } for (q = at; q < raw.length; q++) if (/[,;:.!?]$/.test(raw[q])) { a = q + 1; break; } }
+    ws = ws.slice(de, a).filter(function (w, i) { return !/^[A-ZÄÖÜ]/.test(w) || de + i === 0; });
+    // with no preposition in either, «a alguien» is a dative for an accusative (or the other way), not a nominative
+    if (!pm && !pb && !(DATIVO.test(baja(mal[0] || "")) || DATIVO.test(baja(bien[0] || "")))) return null;
     var r = e.verbos.filter(function (z) { var g = e.g[z[2]]; return z[4] <= (week || 52) && baja(g.p || "") === pb && ws.some(function (w) { return z[6] ? new RegExp("^(" + z[6] + ")$", "i").test(w) : esDe(w, z[0]); }); })[0];
     if (!r || pm === pb && (pb || r[2] > 1)) return null;
     var g = -1; if (pm) e.g.forEach(function (y, k) { if (g < 0 && baja(y.p || "") === pm) g = k; }); else g = pb ? -1 : 1 - r[2];
@@ -201,6 +212,7 @@
   function esDe(w, v) {
     var l = root.Devolucion && root.Devolucion.verbo ? root.Devolucion.verbo(w) || [] : [];
     if (l.some(function (y) { return y.v === v || y.v + "si" === v; })) return true;
+    if (l.length) return false;                                          // *parece* is of *parecer*, not of *parar*
     var s = baja(v).split(" ")[0].replace(/(ar|er|ir|r)si$/, "$1e").replace(/(are|ere|ire|ar|er|ir|en|ομαι|άμαι|ούμαι|ώ|ω|άω)$/, ""); return s.length > 2 && baja(w).indexOf(s) === 0;
   }
 
@@ -209,10 +221,10 @@
   function mapa(e, wk) {
     var esc = H.esc, mk = H.mk;
     if (e.tipo === "modo") return '<div class="enr-g">' + e.g.map(function (g) { return "<div>" + vin(g) + "<b>" + H.lang(g.n) + "</b><small>" + esc(g.es) + ((g.week || 1) > wk ? " · se practica desde la semana " + g.week : "") + "</small></div>"; }).join("") + "</div>" +
-      '<div class="enr-t enr-m"><table><thead><tr><th></th>' + e.g.map(function (g) { return "<th>" + vin(g) + "</th>"; }).join("") + "</tr></thead><tbody>" + e.tabla.map(function (t) { return "<tr><td><small>" + H.lang(t[0]) + "</small></td>" + t.slice(1).map(function (c) { return "<td><b>" + H.lang(c) + "</b></td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>" + (e.nota ? '<p class="muted small">' + mk(e.nota) + "</p>" : "");
+      '<div class="enr-t enr-m"><table><thead><tr><th></th>' + e.g.map(function (g) { return "<th><small>" + esc(g.corto || g.n) + "</small></th>"; }).join("") + "</tr></thead><tbody>" + e.tabla.map(function (t) { return "<tr><td><small>" + H.lang(t[0]) + "</small></td>" + t.slice(1).map(function (c) { return "<td><b>" + H.lang(c) + "</b></td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>" + (e.nota ? '<p class="muted small">' + mk(e.nota) + "</p>" : "");
     return ["sin", "con", "otra", "igual"].map(function (s) {
       var l = e.verbos.filter(function (r) { return r[3] === s; }); if (!l.length) return "";
-      return '<details class="enr-d"' + (s === "igual" ? "" : " open") + '><summary>' + (root.Vinetas ? root.Vinetas.verbo("rg-" + s) : "") + "<span>" + SEC[s][0] + "</span></summary><ul class=\"enr-r\">" + l.map(function (r) {
+      return '<details class="enr-d"' + (s === "igual" ? "" : " open") + '><summary>' + "<span>" + SEC[s][0] + "</span></summary><ul class=\"enr-r\">" + l.map(function (r) {
         var g = e.g[r[2]]; return "<li><span>" + mk(r[1]) + "</span><span><i>" + H.lang(r[0]) + "</i>" + (g.p ? " <b>" + H.lang(g.p) + "</b>" : g.marca ? ' <b class="nada">' + esc(g.marca) + "</b>" : ' <b class="nada" aria-label="sin nada">∅</b>') + (r[5] && !e.frase ? " " + H.lang(r[5]) : "") + "</span></li>"; }).join("") + "</ul></details>";
     }).join("");
   }

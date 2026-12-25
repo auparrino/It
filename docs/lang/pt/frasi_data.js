@@ -457,7 +457,7 @@
       ] },
 
     { id: "consulta", week: 22, emoji: "🏥", name: "No médico e no cartório",
-      blurb: "Hablar con el médico o con un funcionario, de *o senhor* y *a senhora*.",
+      blurb: "Hablar con el médico o con un funcionario, de «o senhor» y «a senhora».",
       phrases: [
         ["Bom dia, doutor. Marquei uma consulta para as dez.", "Buen día, doctor. Tengo turno a las diez.", "Al médico se le dice *doutor* (y a menudo al abogado). *Marcar uma consulta* = sacar turno; *para as dez*, con artículo delante de la hora. Molde: *marquei horário com a doutora Ana*."],
         ["O senhor pode me explicar de novo?", "¿Me lo puede explicar otra vez?", "*O senhor* / *a senhora* = usted: verbo en 3.ª persona (*pode*). Es el trato para el médico, el funcionario o una persona mayor. *De novo* = otra vez. Molde: *a senhora pode repetir?*"],

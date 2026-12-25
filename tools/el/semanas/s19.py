@@ -361,6 +361,12 @@ WEEK = {
         ty(2, "Armá el relato: poné los dos verbos en aoristo.", "Χθες (κουράζομαι, εγώ) πολύ και (κοιμάμαι, εγώ) νωρίς.", "Χθες κουράστηκα πολύ και κοιμήθηκα νωρίς.", note="*κουράζομαι* → *κουράστηκα*, con στ; *κοιμάμαι* → *κοιμήθηκα*, con θ."),
         fx(2, "Αύριο θα σηκώθηκα νωρίς.", "σηκώθηκα", "σηκωθώ", "conjugacion", "Para el futuro (*αύριο*), con *θα* no va el aoristo: va el tema que sale de él, *σηκωθώ*."),
         di(2, "Δυστυχώς, η ουρά ήταν πολύ μεγάλη.", note="*δυστυχώς* tiene dos υ y termina en -ώς, con ω; *ουρά* se acentúa al final."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Θέλεις να ___; (sentarte)", "καθίσεις", ["καθίσεις", "κάθισες", "κάθεσαι"], "*Κάθισα* da *να καθίσω, να καθίσεις*."),
+        cz(2, "Completá.", "Η κόρη μου θέλει να ___ γιατρός. (ser)", "γίνει", note="«Quiere ser» es «quiere hacerse»: *να γίνει*."),
+        ch(2, "Elegí la forma correcta.", "Πού θα ___ αύριο; (nosotros)", "βρεθούμε", ["βρεθούμε", "βρεθήκαμε", "βρισκόμαστε"], "*Βρέθηκα* da *θα βρεθώ, θα βρεθούμε*."),
+        cz(2, "Completá.", "Τι θα ___ τώρα; (pasar)", "γίνει", note="*Τι έγινε;* es «¿qué pasó?»; *τι θα γίνει;*, «¿qué va a pasar?»."),
+        ch(2, "Elegí la forma correcta.", "Θα ___ πολύ να σε δω.", "χαρώ", ["χαρώ", "χάρηκα", "χαίρομαι"], "*Χάρηκα* da *θα χαρώ*: me va a alegrar."),
     ],
     "lecturas": [
         {

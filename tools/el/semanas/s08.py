@@ -356,5 +356,9 @@ WEEK = {
         tr(2, "Voy a la farmacia.", "Πάω στο φαρμακείο.", ["Εγώ πάω στο φαρμακείο."], "Repaso de la semana 6: *σε* + *το* = *στο*, porque *φαρμακείο* es neutro."),
         tr(2, "Un jugo y una ensalada, por favor.", "Έναν χυμό και μία σαλάτα, παρακαλώ.", ["Έναν χυμό και μια σαλάτα, παρακαλώ."], "Repaso de la semana 5: lo que pedís va en acusativo: *έναν χυμό* (masculino) y *μία σαλάτα* (el femenino no cambia)."),
         fx(2, "Η μητέρα μου πίνει ένας καφέ.", "ένας", "έναν", "caso", "Repaso de la semana 5: lo que se toma va en acusativo, *έναν καφέ*."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(1, "Elegí la forma correcta.", "Οι ___ μου μένουν στην Αθήνα. (hermanos)", "αδελφοί", ["αδελφοί", "αδελφός", "αδελφό"], "*Οι* pide plural: *-ος* pasa a *-οι*."),
+        cz(1, "Completá.", "Οι ___ είναι στον δρόμο. (perros)", "σκύλοι", note="*Ο σκύλος*, *οι σκύλοι*."),
+        cz(1, "Completá.", "Οι ___ δουλεύουν στο λιμάνι. (hombres)", "άντρες", note="*Ο άντρας*, *οι άντρες*: los en *-ας* hacen *-ες*."),
     ],
 }

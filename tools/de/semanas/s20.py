@@ -408,5 +408,11 @@ WEEK = {
            [a + " " + b for a in ("Ich wohne seit fünf Jahren in Rosario.", "Ich lebe seit fünf Jahren in Rosario.", "Seit fünf Jahren wohne ich in Rosario.", "Seit fünf Jahren lebe ich in Rosario.")
             for b in ("Ich fahre mit meinem Bruder zur Arbeit.", "Ich gehe mit meinem Bruder zur Arbeit.", "Mit meinem Bruder fahre ich zur Arbeit.", "Ich fahre mit meinem Bruder zusammen zur Arbeit.", "Ich fahre mit meinem Bruder mit dem Bus zur Arbeit.")],
            "*seit* + dativo (*fünf Jahren*, con *-n*) y verbo en presente. *mit meinem Bruder* (dativo) y *zur Arbeit* (*zu der*, dativo)."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(1, "Elegí aus o von.", "Ich komme ___ Argentinien.", "aus", ["aus", "von", "nach"], "De qué país sos: *aus*."),
+        ch(1, "Elegí aus o von.", "Das ist ein Brief ___ meinem Vater.", "von", ["von", "aus", "zu"], "De parte de quién: *von*."),
+        ch(1, "Elegí aus o von.", "Er nimmt das Buch ___ der Tasche.", "aus", ["aus", "von", "bei"], "Sale de adentro: *aus*."),
+        cz(1, "Escribí aus o von.", "Der Zug fährt ___ Köln nach Bonn.", "von", note="*Von … nach …*: de un punto a otro."),
+        cz(1, "Escribí aus o von.", "Ich komme gerade ___ der Arbeit.", "von", note="Venís de un lugar puntual: *von der Arbeit*."),
     ],
 }

@@ -220,7 +220,7 @@
           gloss: { "cédulas": "boletas", "moedas": "monedas", "notas": "billetes", "tudo": "todo", "recibo": "recibo", "partido": "partido", "resposta": "respuesta", "mania": "manía", "Pedido": "pedido", "contou": "contó", "Perguntei": "pregunté", "política": "política" },
           q: "¿A quién no le gusta la política?",
           o: ["A Cacareco", "A la mujer del cliente"], a: 0,
-          nota: ["El que pagó dice de Cacareco *ela*", "El que pagó tiene una mujer a la que no le gusta la política"],
+          nota: ["El que pagó dice de Cacareco «ela»", "El que pagó tiene una mujer a la que no le gusta la política"],
           frag: "Ponha só o nome dela",
           why: "*O nome dela* es «el nombre de ella», y en la boleta hay un solo nombre. Cacareco es hembra. ¿Quién más, en estos papeles, lo sabe?" },
         { tipo: "Cuaderno de trabajo de Zeca, el cuidador",
@@ -228,7 +228,7 @@
           gloss: { "respondeu": "respondió", "parede": "pared", "cheirou": "olió", "bolo": "torta", "diretor": "director", "outra vez": "otra vez", "dormiu": "se durmió" },
           q: "¿Quién está cansada?",
           o: ["La mujer de Zeca", "Cacareco"], a: 1,
-          nota: ["La mujer de Zeca estaba cansada y se durmió temprano", "Zeca escribe *cansada* cuando habla de Cacareco"],
+          nota: ["La mujer de Zeca estaba cansada y se durmió temprano", "Zeca escribe «cansada» cuando habla de Cacareco"],
           frag: "está cansada e dormiu cedo",
           why: "La cansada es la misma que se comió la torta y el plato. *Cansada*, con *-a*: el que la baña sabe que es ella. ¿Y qué papel cuesta lo que un almuerzo caro?" }
       ],

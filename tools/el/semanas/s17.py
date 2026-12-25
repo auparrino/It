@@ -26,7 +26,7 @@ WEEK = {
         "parts": [
             {"h": "Γράψε, γράψτε y los irregulares", "blocks": [0, 1, 2]},
             {"h": "El pronombre detrás y la prohibición", "blocks": [3, 4]},
-            {"h": "Γράφε: lo de siempre, las recetas y los consejos", "blocks": [5, 6]},
+            {"h": "Γράφε: lo de siempre, las recetas y los consejos", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -268,6 +268,81 @@ WEEK = {
                       why="*Ο φούρνος* es el horno y también la panadería, donde está el horno. La heladera es *το ψυγείο*."),
                 ],
             },
+            {
+             "h": "Φέρνω, παίρνω, πηγαίνω: traer, llevarse, llevar",
+             "r": "**φέρνω** es traer: alguien viene con la cosa. *Φέρε μου το βιβλίο!* **παίρνω** es agarrarla y llevársela: alguien se va con ella. *Πάρε το παλτό σου!* Y **πηγαίνω**, con una persona o una cosa detrás, es llevarla a un lugar: *Πηγαίνω τα παιδιά στο σχολείο.*",
+             "table": {
+              "head": [
+               "Griego",
+               "Castellano",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "φέρνω",
+                "traer",
+                "Φέρε μου ένα ποτήρι."
+               ],
+               [
+                "παίρνω",
+                "llevarse",
+                "Πάρε τα κλειδιά σου."
+               ],
+               [
+                "πηγαίνω",
+                "llevar a un lugar",
+                "Πηγαίνω τον Νίκο στο λιμάνι."
+               ],
+               [
+                "φοράω",
+                "llevar puesto",
+                "Φοράει γυαλιά."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "*Φέρε* μου λίγο νερό, σε παρακαλώ.",
+               "Traeme un poco de agua, por favor."
+              ],
+              [
+               "Κάνει κρύο: *πάρε* το παλτό σου!",
+               "Hace frío: ¡llevate el saco!"
+              ],
+              [
+               "*Πηγαίνω* τα παιδιά στο σχολείο.",
+               "Llevo a los chicos a la escuela."
+              ],
+              [
+               "Η Άννα *φοράει* μια κόκκινη φούστα.",
+               "Anna lleva una pollera roja."
+              ]
+             ],
+             "warn": "**παίρνω** hace muchas cosas más: tomar un colectivo, comprar, llamar por teléfono. Con **μαζί μου**, «conmigo», es llevarse: *Παίρνω τον σκύλο μαζί μου.*",
+             "tip": "Mirá hacia dónde camina: si viene, *φέρνω*; si se va, *παίρνω*.",
+             "q": [
+              {
+               "prompt": "«¡Traeme el libro!» es…",
+               "answer": "Φέρε μου το βιβλίο!",
+               "options": [
+                "Φέρε μου το βιβλίο!",
+                "Πήγαινε μου το βιβλίο!",
+                "Φόρα μου το βιβλίο!"
+               ],
+               "why": "Alguien viene con la cosa: *φέρνω*, y su imperativo es *φέρε*."
+              },
+              {
+               "prompt": "Tu amiga sale y hace frío. ¿Qué le decís?",
+               "answer": "Πάρε το παλτό σου!",
+               "options": [
+                "Πάρε το παλτό σου!",
+                "Φέρε το παλτό σου!",
+                "Πήγαινε το παλτό σου!"
+               ],
+               "why": "Se va con el saco: *παίρνω*, imperativo *πάρε*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -362,6 +437,12 @@ WEEK = {
         ty(2, "Pasá el consejo de *εσείς* a *εσύ*.", "Μιλάτε ελληνικά κάθε μέρα.", "Μίλα ελληνικά κάθε μέρα.", ["Μίλα ελληνικά κάθε μέρα!"], "Es un consejo para todos los días: imperativo de presente. *μιλάτε* → *μίλα*."),
         fx(2, "Παιδιά, κόψε τις ντομάτες.", "κόψε", "κόψτε", "conjugacion", "*παιδιά* son varios: *κόψτε*, con -τε."),
         di(2, "Κόψε το κρεμμύδι και πρόσθεσε αλάτι.", note="*κρεμμύδι* con dos μ y con υ; *πρόσθεσε* con el acento en la primera sílaba."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "___ μου ένα ποτήρι νερό από την κουζίνα!", "Φέρε", ["Φέρε", "Πήγαινε", "Φόρα"], "Viene con el vaso → *φέρνω*, imperativo *φέρε*."),
+        ch(2, "Elegí la forma correcta.", "Βρέχει και φεύγεις. ___ ομπρέλα μαζί σου!", "Πάρε", ["Πάρε", "Φέρε", "Πήγαινε"], "Se va con el paraguas → *παίρνω*, imperativo *πάρε*."),
+        ch(2, "Elegí la forma correcta.", "Κάθε πρωί ___ τα παιδιά στο σχολείο.", "πηγαίνω", ["πηγαίνω", "φοράω", "πηγαίνει"], "Los llevás a un lugar → *πηγαίνω*, y sos vos: *-ω*."),
+        cz(2, "Completá.", "Η Άννα ___ μια κόκκινη φούστα σήμερα. (lleva puesta)", "φοράει", ["φοράει", "φορά"], note="Llevar puesto → *φοράω*."),
+        tr(2, "¡Traeme el libro!", "Φέρε μου το βιβλίο!", note="Viene con la cosa → *φέρε*."),
     ],
     "lecturas": [
         {

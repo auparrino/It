@@ -15,7 +15,9 @@
  * cada una con ejemplos de las lecturas, cuántas veces se acertó y se falló
  * (tarjetas de los ejercicios de esa semana que usan sus formas, el registro
  * de errores, el banco y los mini ejercicios de acá) y un estado: vista,
- * practicada o dominada.  Se puede buscar.
+ * floja (falla más de lo que acierta), practicada o dominada.  Arriba, el
+ * mapa: una barra por nivel con cuánto hay de cada estado, y una ronda de lo
+ * más flojo (weakItems, startRound("flojo")).  Se puede buscar.
  *
  * Todo sale de lo que ya trae el paquete del idioma (course.json,
  * bank.json, glosario, Letture, Frasi, el conjugador, Lezione.traps): el
@@ -29,6 +31,8 @@
  *   Referencia.grammar(12)  → [{ id, week, h, r, table, forms, … }]
  *   Referencia.exercises(q, 12, rnd) → hasta tres [{ stem, answer, options, es, right }]
  *   Referencia.blockStats(block, state) → { ok, ko, status }
+ *   Referencia.weakItems(state, 8)      → la ronda de lo flojo, una oración por regla
+ *   Referencia.roundDone(state, log)    → lo contestado en esa ronda cuenta en su regla
  */
 (function (root) {
   "use strict";
@@ -429,6 +433,7 @@
       ok += c.ok || 0;
       ko += c.lapses || 0;
     };
+    var mine = ((state.ref || {}).b || {})[b.id], direct = [0, 0];
     if (forms.length) {
       itemsOfWeek(b.week).forEach(function (it) {
         if (cards[it.id] && textHas([it.stem, it.answer].join(" "), forms)) count(it.id);
@@ -442,11 +447,12 @@
       ((B && B.errors) || []).forEach(function (e, i) {
         if (e.w === b.week && cards["b:err:" + i] && textHas(e.right, forms)) count("b:err:" + i);
       });
+      direct = [ok, ko];
       // the error log: only forms long enough not to be everywhere
       var long = forms.filter(function (f) { return f.length >= 4 || / /.test(f); });
       if (long.length) (state.errLog || []).forEach(function (l) { if (l.e && textHas(l.e, long)) ko++; });
     }
-    var mine = ((state.ref || {}).b || {})[b.id];
+    if (mine) { direct[0] += mine[0] || 0; direct[1] += (mine[1] || 0) - (mine[0] || 0); }
     if (mine) { ok += mine[0] || 0; ko += (mine[1] || 0) - (mine[0] || 0); }
     var n = ok + ko;
     var ws = (state.weekStats || {})[b.week] || {};
@@ -454,7 +460,46 @@
     var status = "vista";
     if (n >= 3 || (mine && mine[1])) status = "practicada";
     if (n >= 6 && ok / n >= 0.85 && (consolidated || n >= 12)) status = "dominada";
-    return { ok: ok, ko: ko, cards: seen, status: status };
+    // what goes wrong more often than not is not «practicada» (answers of its own
+    // only: the log's errors may be about something else in the same sentence)
+    var dn = direct[0] + direct[1], share = dn ? direct[0] / dn : null;
+    if (dn >= 3 && share < 0.6) status = "floja";
+    return { ok: ok, ko: ko, cards: seen, status: status, share: share };
+  }
+
+  /* The round of what is weak: one new sentence per rule (reglas.js), the
+     worst first; when there are not enough, rules seen and never tried, the
+     latest first (not of the week under way: its lesson may be half read). */
+  function weakList(state, week) {
+    var list = grammar(week).map(function (b) { return { b: b, x: blockStats(b, state) }; });
+    var weak = list.filter(function (o) { return o.x.status === "floja"; }).sort(function (a, b) { return a.x.share - b.x.share || b.x.ko - a.x.ko; });
+    var never = list.filter(function (o) { return o.x.status === "vista" && o.b.week < week; }).reverse();
+    return { weak: weak, never: never };
+  }
+  function weakItems(state, n) {
+    var Rg = root.Reglas, seen = {}, out = [];
+    if (!Rg) return out;
+    n = n || 8;
+    var L = weakList(state, Math.min(52, (state && state.unlocked) || 1));
+    var pass = function (list) {
+      list.forEach(function (o) {
+        if (out.length >= n) return;
+        var it = Rg.reviewItem("r:" + o.b.week + ":" + o.b.i, state);
+        if (it && !seen[it.id]) { seen[it.id] = 1; out.push(it); }
+      });
+    };
+    pass(L.weak);
+    if (L.weak.length) pass(L.weak);         // few weak rules: a second sentence of each
+    pass(L.never);
+    return out;
+  }
+  function roundDone(state, log) {
+    var V = root.Engine && root.Engine.VERDICT || { RIGHT: "giusto", CLOSE: "quasi" };
+    (log || []).forEach(function (l) {
+      var p = String(l.rule || "").split(":");
+      if (l.retry || p[0] !== "r" || p.length !== 3) return;
+      record(state, "b", blockId(+p[1], +p[2]), l.verdict === V.RIGHT || l.verdict === V.CLOSE);
+    });
   }
 
   /* -------------------------------------------------------- el ejercicio */
@@ -652,7 +697,7 @@
 
   var H = null;               // hooks from app.js
   var sheetQ = null;          // what the sheet shows
-  var gramState = { q: "", filter: "", focus: null };
+  var gramState = { q: "", filter: "", focus: null, level: "" };
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -853,20 +898,20 @@
 
   /* ------------------------------------------------------ Mi gramática */
 
-  var STATUS = { vista: ["👁️", "vista"], practicada: ["✍️", "practicada"], dominada: ["⭐", "dominada"] };
+  var STATUS = { floja: ["🩹", "floja"], vista: ["👁️", "vista"], practicada: ["✍️", "practicada"], dominada: ["⭐", "dominada"] };
 
   // The entry (Consultar, Io): a card with the counts.
   function entry() {
     refresh();
     if (!D.course) return "";
-    var week = curWeek(), list = grammar(week), s = st(), n = { vista: 0, practicada: 0, dominada: 0 };
+    var week = curWeek(), list = grammar(week), s = st(), n = { floja: 0, vista: 0, practicada: 0, dominada: 0 };
     list.forEach(function (b) { n[blockStats(b, s).status]++; });
     var ahead = blocks().length - list.length;
     return '<div class="card ref-entry"><h2>🧩 Mi gramática</h2>' +
       '<p class="muted">Las ' + list.length + " construcciones que viste hasta la semana " + week +
       ", con ejemplos de tus lecturas y cómo te va con cada una" + (ahead ? "; y las " + ahead + " que vienen, para consultar antes de tiempo" : "") + ".</p>" +
-      '<p class="ref-counts">' + ["vista", "practicada", "dominada"].map(function (k) {
-        return '<span class="ref-st ' + k + '">' + STATUS[k][0] + " " + n[k] + " " + STATUS[k][1] + (n[k] === 1 ? "" : "s") + "</span>";
+      '<p class="ref-counts">' + ["floja", "vista", "practicada", "dominada"].map(function (k) {
+        return !n[k] && k === "floja" ? "" : '<span class="ref-st ' + k + '">' + STATUS[k][0] + " " + n[k] + " " + STATUS[k][1] + (n[k] === 1 ? "" : "s") + "</span>";
       }).join(" ") + "</p>" +
       '<div class="row"><button class="btn" data-ref-gram="1">Abrir mi gramática</button></div></div>';
   }
@@ -916,7 +961,7 @@
     list.slice().sort(function (a, b) { return (desc ? b.week - a.week : a.week - b.week) || a.i - b.i; }).forEach(function (b) {
       if (b.week !== last) {
         if (last) out += "</div>";
-        out += '<h3 class="ref-wk">Semana ' + b.week + " · " + esc(b.weekTitle) + '</h3><div class="ref-group">';
+        out += '<h3 class="ref-wk">Semana ' + b.week + ' · <span lang="' + esc((root.LANG || {}).tts || "") + '">' + esc(b.weekTitle) + '</span></h3><div class="ref-group">';
         last = b.week;
       }
       out += itemHtml(b, s, gramState.focus === b.id);
@@ -933,12 +978,40 @@
     var seen = all.filter(function (b) { return b.week <= week; });
     var ahead = all.filter(function (b) { return b.week > week; });
     if (gramState.filter) { seen = seen.filter(function (b) { return blockStats(b, s).status === gramState.filter; }); ahead = []; }
+    if (gramState.level) { seen = seen.filter(function (b) { return b.level === gramState.level; }); ahead = []; }
+    if (!seen.length && !ahead.length && gramState.filter === "floja" && !gramState.q) return '<p class="muted">Ninguna floja' + (gramState.level ? " en " + esc(gramState.level) : "") + ". Acá cae lo que fallás más de lo que acertás.</p>";
     if (!seen.length && !ahead.length) return '<p class="muted">Nada con eso. Probá con otra palabra (una forma, un tiempo, «artículo»…).</p>';
     var focusAhead = ahead.some(function (b) { return b.id === gramState.focus; });
     return groupHtml(seen, s, true) +
       (ahead.length ? '<details class="ref-ahead"' + (gramState.q || focusAhead || !seen.length ? " open" : "") + '><summary>🔒 Lo que viene: ' + ahead.length +
         (ahead.length === 1 ? " construcción" : " construcciones") + " de las semanas " + ahead[0].week + "–" + ahead[ahead.length - 1].week + "</summary>" +
         '<p class="muted small">Para consultar antes de tiempo. Se practica cuando llega su semana.</p>' + groupHtml(ahead, s, false) + "</details>" : "");
+  }
+
+  /* The map: how much of each level is mastered, practised, weak or only
+     seen.  A bar per level (the colour is said in the text too); the level
+     filters the list. */
+  var ORDEN = ["dominada", "practicada", "floja", "vista"];
+  function mapHtml() {
+    var week = curWeek(), s = st(), L = {}, names = [], tot = { floja: 0, vista: 0, practicada: 0, dominada: 0 };
+    grammar(week).forEach(function (b) {
+      var l = b.level || "";
+      if (!L[l]) { L[l] = { n: 0, floja: 0, vista: 0, practicada: 0, dominada: 0 }; names.push(l); }
+      var k = blockStats(b, s).status; L[l][k]++; L[l].n++; tot[k]++;
+    });
+    if (!names.length) return "";
+    var pl = function (n, k) { return n + " " + (k === "vista" ? "sin practicar" : STATUS[k][1] + (n === 1 ? "" : "s")); };
+    return '<div class="card ref-map"><h2>Cómo venís</h2>' +
+      names.map(function (l) {
+        var x = L[l], say = ORDEN.filter(function (k) { return x[k]; }).map(function (k) { return pl(x[k], k); }).join(", ");
+        return '<button class="ref-lv' + (gramState.level === l ? " on" : "") + '" data-reflv="' + esc(l) + '" aria-pressed="' + (gramState.level === l) + '"><b>' + esc(l) + "</b>" +
+          '<span class="ref-bar" aria-hidden="true">' + ORDEN.filter(function (k) { return x[k]; }).map(function (k) {
+            return '<i class="' + k + '" style="flex:' + x[k] + '"></i>';
+          }).join("") + '</span><span class="ref-say">' + say + "</span></button>";
+      }).join("") +
+      (H && H.start && (tot.floja || tot.vista) ? '<div class="row"><button class="btn" data-refflojo="1">' +
+        (tot.floja ? "Practicar lo más flojo" : "Probar lo que nunca practicaste") + '</button></div><p class="muted small">Ocho preguntas, cada una con una oración nueva. ' +
+        (tot.floja ? "Primero, las reglas que más fallás" + (tot.floja < 4 ? "; después, las que viste y no probaste." : ".") : "Una por regla, empezando por las últimas.") + "</p>" : "") + "</div>";
   }
 
   function page() {
@@ -948,8 +1021,9 @@
       "<h1>🧩 Mi gramática</h1>" +
       '<p class="lead">Todo lo que viste hasta la semana ' + week + ": la regla corta, la tabla y cómo aparece en " +
       "lo que ya leíste. Lo que viene también está, con aviso. Tocá una construcción para abrirla.</p>" +
+      '<div id="refmap">' + mapHtml() + "</div>" +
       '<input type="search" id="refq" class="ref-q" placeholder="Buscar: una forma, un tiempo, «artículo»…" value="' + esc(gramState.q) + '" autocomplete="off">' +
-      '<div class="chips ref-filters">' + [["", "Todas"], ["vista", "👁️ Vistas"], ["practicada", "✍️ Practicadas"], ["dominada", "⭐ Dominadas"]].map(function (f) {
+      '<div class="chips ref-filters">' + [["", "Todas"], ["floja", "🩹 Flojas"], ["vista", "👁️ Vistas"], ["practicada", "✍️ Practicadas"], ["dominada", "⭐ Dominadas"]].map(function (f) {
         return '<button class="tab' + (gramState.filter === f[0] ? " on" : "") + '" data-reff="' + f[0] + '">' + f[1] + "</button>";
       }).join("") + "</div>" +
       '<div id="reflist">' + listHtml() + "</div>" +
@@ -977,7 +1051,7 @@
   // Open «Mi gramática» at a block (or at the top).
   function openGram(id) {
     gramState.focus = id && id !== "1" ? id : null;
-    if (gramState.focus) { gramState.q = ""; gramState.filter = ""; }
+    if (gramState.focus) { gramState.q = ""; gramState.filter = ""; gramState.level = ""; }
     closeSheet();
     if (H && H.open) H.open();
     if (gramState.focus && typeof document !== "undefined") setTimeout(function () {
@@ -1024,6 +1098,16 @@
       gramState.filter = el.getAttribute("data-reff");
       document.querySelectorAll("[data-reff]").forEach(function (b) { b.classList.toggle("on", b === el); });
       relist();
+    } else if ((el = t.closest("[data-reflv]"))) {
+      var lv = el.getAttribute("data-reflv");
+      gramState.level = gramState.level === lv ? "" : lv;
+      document.querySelectorAll("[data-reflv]").forEach(function (b) {
+        var on = b.getAttribute("data-reflv") === gramState.level; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
+      });
+      relist();
+    } else if (t.closest("[data-refflojo]")) {
+      e.preventDefault(); e.stopPropagation();
+      if (H && H.start) H.start();
     } else {
       var box = document.getElementById("refsheet");
       if (box && box.classList.contains("on") && !box.contains(t)) closeSheet();
@@ -1053,7 +1137,7 @@
   var api = {
     setData: setData, corpus: corpus, tokenize: tokenize, formsOf: formsOf, concordance: concordance,
     blocks: blocks, grammar: grammar, blockById: blockById, blockForms: blockForms, blockConcordance: blockConcordance,
-    search: search, blockStats: blockStats, exercises: exercises, record: record,
+    search: search, blockStats: blockStats, weakItems: weakItems, weakList: weakList, roundDone: roundDone, exercises: exercises, record: record,
     blockIdOf: blockIdOf, lookup: lookup, suggest: suggest, collocations: collocations, bankEntry: bankEntry,
     // pantalla
     attach: attach, onGloss: onGloss, button: button, entry: entry, page: page,

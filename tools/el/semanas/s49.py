@@ -197,12 +197,7 @@ WEEK = {
                 ],
                 "warn": "Estas formas no son errores: son otra variedad del griego, con siglos de historia. Pero son **para reconocer**: en un examen o en un mail escribís *τι, είναι, και, δεν*. Y no confundas el *έν* chipriota (es) con el *εν* culto de la semana 40 (*εν τω μεταξύ*), que es «en».",
                 "tip": "El chipriota conserva cosas que el griego de Atenas perdió: las consonantes dobles pronunciadas, como en el griego antiguo, y muchas ν finales (*να φάμεν*). Por eso a un ateniense le suena antiguo y rural a la vez. *το ιδίωμα* viene de *ίδιος*, «propio»: el habla propia de un lugar, como el «idioma» y el «idiotismo» del castellano.",
-                "q": [
-                    q("*Ίντα κάμνεις;* es, en griego de Atenas…", "Τι κάνεις;", ["Τι κάνεις;", "Πού είσαι;", "Πότε έρχεσαι;"],
-                      why="*Ίντα* es *τι* y *κάμνεις*, *κάνεις*: ¿cómo andás?"),
-                    q("*τζαι* es…", "και", ["και", "τι", "δεν"],
-                      why="En Chipre, la κ delante de «e» se ablanda: *και* se vuelve *τζαι*."),
-                ],
+                "leer": True,
             },
             {
                 "h": "Creta y el Greeklish: ίντα, κουζουλός y «8a ertheis?»",
@@ -226,8 +221,8 @@ WEEK = {
                 "q": [
                     q("En Greeklish, *8a* es…", "θα", ["θα", "βα", "να"],
                       why="El 8 se parece a la *θ*: *8a* es *θα*."),
-                    q("*κουζουλός* es…", "loco", ["loco", "triste", "rico"],
-                      why="*Κουζουλός* es loco, en Creta. Se oye, no hace falta decirlo."),
+                    q("En Greeklish, *3erw* es…", "ξέρω", ["ξέρω", "έχω", "θέλω"],
+                      why="El 3 se parece a la *ξ* dada vuelta: *3erw* es *ξέρω*."),
                 ],
             },
         ],
@@ -360,16 +355,12 @@ WEEK = {
         di(1, "Ο ασθενής έχει άγχος και πρόβλημα με την αναπνοή.",
            note="*ασθενής* con θ y ή; *άγχος* con γχ; *αναπνοή* con πν y ή final."),
         # parte 2 — Chipre, Creta, Greeklish (35-50)
-        ch(2, "En Chipre oís esto. ¿Qué es en griego de Atenas?", "Ίντα κάμνεις;", "Τι κάνεις;", ["Τι κάνεις;", "Πού είσαι;", "Πότε έρχεσαι;"],
-           "En chipriota *ίντα* es *τι* y *κάμνω* es *κάνω*. Solo para reconocer."),
-        ch(2, "En Chipre oís esto. ¿Qué es en griego de Atenas?", "Πού έν ο Γιώργος;", "Πού είναι ο Γιώργος;", ["Πού είναι ο Γιώργος;", "Πού πάει ο Γιώργος;", "Πού ήταν ο Γιώργος;"],
-           "El *έν* chipriota es *είναι*, en presente. No es el *εν* culto («en») de *εν τω μεταξύ*."),
-        ch(2, "En Chipre oís esto. ¿Qué es en griego de Atenas?", "Εγώ τζαι η Μαρία", "Εγώ και η Μαρία", ["Εγώ και η Μαρία", "Εγώ χωρίς τη Μαρία", "Εγώ ή η Μαρία"],
-           "La κ delante de ε, ι suena «ch» en Chipre y se escribe τζ: *τζαι* es *και*."),
+        None,        # una pregunta regional que se sacó
+        None,        # una pregunta regional que se sacó
+        None,        # una pregunta regional que se sacó
         li(2, "ιδίωμα", ["ιδίωμα", "ίδιο", "ιδέα"],
            "*το ιδίωμα*: el habla de un lugar. Viene de *ίδιος*, «propio»: el acento va en -δί-, y sigue -ωμα."),
-        ch(2, "En Creta oís esto. ¿Qué quiere decir *κουζουλός*?", "Αυτός είναι κουζουλός!", "loco", ["loco", "triste", "rico"],
-           "*κουζουλός* es una palabra cretense: «loco». No la vas a necesitar escribir, pero en Creta la vas a oír."),
+        None,        # una pregunta regional que se sacó
         ch(2, "En Greeklish, ¿qué letra es el 8?", "8a ertheis avrio?", "θ", ["θ", "β", "ο"],
            "El Greeklish copia la forma: el 8 se parece a la θ. Lo mismo el 3 por ξ y la w por ω."),
         ty(2, "Pasá el Greeklish a griego, con acentos y «;».", "Ti kaneis?", "Τι κάνεις;",
@@ -378,8 +369,7 @@ WEEK = {
            note="*8* es θ; *ertheis* es *έρθεις* (ει, no ι); *avrio* es *αύριο*, con αυ y ύ."),
         ty(2, "Pasá el Greeklish a griego, con acentos.", "Den 3erw ti na pw.", "Δεν ξέρω τι να πω.",
            note="*3* es ξ y *w* es ω: *ξέρω*, *πω*. *τι* y *πω* son de una sílaba: sin acento."),
-        ty(2, "Pasá la frase chipriota al griego de Atenas.", "Ίντα κάμνει ο Γιώργος;", "Τι κάνει ο Γιώργος;",
-           note="*ίντα* → *τι*, *κάμνει* → *κάνει*. El resto es igual."),
+        None,        # una pregunta regional que se sacó
         cz(2, "Completá: «Mehmet es turcochipriota».", "Ο Μεχμέτ είναι ___ και μιλάει τουρκικά και ελληνικά.", "Τουρκοκύπριος",
            note="*ο Τουρκοκύπριος* va con mayúscula, como los gentilicios: *Τούρκος* + *Κύπριος*, con el acento en -κύ-."),
         cz(2, "Completá: «Mucha gente espera todavía la reunificación de la isla».", "Πολλοί περιμένουν ακόμα την ___ του νησιού.", "επανένωση",
@@ -537,5 +527,5 @@ WEEK["can"] = [
     ("Seguir el orden de una charla larga: anunciar, enumerar, cambiar de tema y cerrar", [1, 2, 3, 8, 15]),
     ("Pedir que me repitan o me aclaren, y entender una reformulación", [4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17]),
     ("Dejar pasar las muletillas, entender lo oral y hablar de salud y de ciencia", [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]),
-    ("Reconocer el griego de Chipre y de Creta, y pasar Greeklish a griego", [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]),
+    ("Pasar Greeklish a griego: Ti kaneis? → Τι κάνεις;", [41, 42]),
 ]

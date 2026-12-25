@@ -22,7 +22,7 @@ WEEK = {
         "parts": [
             {"h": "der, den, das: nominativo y acusativo", "blocks": [0, 1, 2]},
             {"h": "Dativo y relativas con preposición", "blocks": [3, 4]},
-            {"h": "wo, was y definir", "blocks": [5, 6, 7]},
+            {"h": "wo, was y definir", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -187,6 +187,86 @@ WEEK = {
                       why="*mit* pide dativo, y *der Gegenstand* es masculino: *mit dem*."),
                 ],
             },
+            {
+             "h": "Quedar: bleiben, übrig bleiben, sich verabreden",
+             "r": "«Quedar» se reparte. Seguir en un lugar: ***bleiben*** (*Ich bleibe zu Hause*). Que algo sobre: ***übrig bleiben*** (*Es ist Kuchen übrig geblieben*). Arreglar un encuentro: ***sich verabreden***. La ropa que te queda lindo, ***steht dir***. Y dónde queda un lugar, ***liegt***.",
+             "table": {
+              "head": [
+               "Castellano",
+               "Alemán",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "quedarse",
+                "bleiben",
+                "Bleib hier!"
+               ],
+               [
+                "quedar, sobrar",
+                "übrig bleiben",
+                "Ist noch Suppe übrig geblieben?"
+               ],
+               [
+                "quedar con alguien",
+                "sich verabreden mit",
+                "Ich bin mit Anna verabredet."
+               ],
+               [
+                "quedar lindo",
+                "jemandem stehen",
+                "Das Kleid steht dir."
+               ],
+               [
+                "quedar en un lugar",
+                "liegen",
+                "Bonn liegt am Rhein."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Gestern bin ich zu Hause *geblieben*.",
+               "Ayer me quedé en casa."
+              ],
+              [
+               "Vom Essen ist nichts *übrig geblieben*.",
+               "De la comida no quedó nada."
+              ],
+              [
+               "Wir haben uns für acht Uhr *verabredet*.",
+               "Quedamos a las ocho."
+              ],
+              [
+               "Wo *liegt* das Hotel?",
+               "¿Dónde queda el hotel?"
+              ]
+             ],
+             "warn": "*bleiben* no lleva «se»: *Ich bleibe hier*, nunca *Ich bleibe **mich***. Y en pasado va con *sein*: *ich **bin** geblieben*.",
+             "tip": "*übrig* es «lo que sobra»: *übrig bleiben* es, letra por letra, «quedar de sobra».",
+             "q": [
+              {
+               "prompt": "«Quedó torta de ayer.»",
+               "answer": "Es ist Kuchen übrig geblieben.",
+               "options": [
+                "Es ist Kuchen übrig geblieben.",
+                "Der Kuchen steht uns.",
+                "Wir haben uns mit dem Kuchen verabredet."
+               ],
+               "why": "Sobró: *übrig bleiben*."
+              },
+              {
+               "prompt": "«Quedé con Paul a las seis.»",
+               "answer": "Ich bin um sechs mit Paul verabredet.",
+               "options": [
+                "Ich bin um sechs mit Paul verabredet.",
+                "Ich bin um sechs mit Paul übrig.",
+                "Ich liege um sechs mit Paul."
+               ],
+               "why": "Arreglaron un encuentro: *verabredet sein*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -289,5 +369,12 @@ WEEK = {
            [a + " " + b for a in ("Meine Nachbarin ist eine Frau, die immer hilft.", "Meine Nachbarin ist eine Frau, die immer hilfsbereit ist.", "Meine Nachbarin ist eine Frau, die allen hilft.", "Meine Nachbarin ist eine Frau, die immer allen hilft.", "Meine Nachbarin ist eine Frau, die uns immer hilft.")
             for b in ("Mein Chef ist ein Mann, den niemand versteht.", "Mein Chef ist ein Mann, den keiner versteht.")],
            "La vecina es quien ayuda (sujeto) → *die*; al jefe nadie lo entiende (objeto) → *den*. En las dos relativas, el verbo al final."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Ist noch Suppe ___? Ich habe Hunger.", "übrig", ["übrig", "verabredet", "gelegen"], "Lo que sobra → *übrig*."),
+        ch(2, "Elegí la forma correcta.", "Ich kann nicht, ich bin schon mit Paul ___.", "verabredet", ["verabredet", "übrig", "geblieben"], "Arreglaste un encuentro → *verabredet*."),
+        ch(2, "Elegí la forma correcta.", "Das blaue Hemd ___ dir sehr gut!", "steht", ["steht", "bleibt", "liegt"], "La ropa que te queda lindo *steht dir*."),
+        cz(2, "Completá.", "Gestern bin ich zu Hause ___. (quedarse)", "geblieben", note="*Bleiben* va con *sein* y sin «se»: *bin … geblieben*."),
+        cz(2, "Completá.", "Wo ___ das Hotel? – Direkt am Bahnhof. (quedar)", "liegt", note="Dónde queda un lugar → *liegen*."),
+        fx(2, "Ich bleibe mich heute zu Hause.", "bleibe mich", "bleibe", "adjetivo", "«**Me** quedo» no lleva nada en alemán: *ich bleibe*."),
     ],
 }

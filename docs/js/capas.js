@@ -252,7 +252,8 @@
     }
     if (cq.sub === "mapas") {
       var M = root.Mapas, D = M && M.data ? M.data() : null;
-      var ids = D && D.scenes ? Object.keys(D.scenes) : [];
+      // only the ones with their preposition: the pictures of the exercises (q-…) have none
+      var ids = D && D.scenes ? Object.keys(D.scenes).filter(function (k) { return D.scenes[k].prep; }) : [];
       return back + "<h1>🗺️ Mapas de preposiciones</h1>" +
         (D && D.week > week ? '<p class="note">🔒 Esto llega en la semana ' + D.week + ": te lo adelanto para consultar.</p>"
           : '<p class="lead">Los dibujos de la lección de la semana ' + ((D && D.week) || "") + ": la forma del lugar y el movimiento deciden la preposición.</p>") +

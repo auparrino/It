@@ -55,7 +55,7 @@
   }
   function words(s) {
     var n = root.Engine && root.Engine.normalise ? root.Engine.normalise(s) : String(s == null ? "" : s).toLowerCase();
-    return deaccent(n).toLowerCase().replace(/[’`´]/g, "'").replace(/[^a-z\u0370-\u03ff0-9'\s-]/g, " ").replace(/ς(?=\s|$)/g, "σ")
+    return deaccent(n).toLowerCase().replace(/ß/g, "ss").replace(/[’`´]/g, "'").replace(/[^a-z\u0370-\u03ff0-9'\s-]/g, " ").replace(/ς(?=\s|$)/g, "σ")
       .split(/\s+/).filter(function (w) { return w && w !== "-" && w !== "'"; });
   }
   function lev(a, b) {
@@ -85,16 +85,29 @@
   function target(given, accept) {
     // the fewest words to put, take out or change; of two as near, the one that shares more
     var g = words(given), best = null, bestS = -1, bestD = 1e4, bolsa = g.slice().sort().join(" ");
+    // one gap, and nothing accepted is a finger away: the first one, which is the one the note explains («teria tocado»: *tocaria*, not *tocava*)
+    var l1 = list(accept);
+    if (l1.length > 1 && l1.every(function (x) { return words(x).length === 1; }) && !l1.some(function (x) { return lev(g.join(" "), words(x)[0]) <= 1; })) return l1[0];
     // the same words in another order: that one («…, dass du hast recht»: «…, dass du recht hast», not the one without *dass*)
     var iguales = list(accept).filter(function (x) { return words(x).sort().join(" ") === bolsa; });
+    // («Einen Stuhl? Ich habe ein»: one word in another form, not «Ein Stuhl? Ich habe einen»)
+    if (iguales.length && list(accept).some(function (x) { var t = words(x), n = 0; return t.length === g.length && t.every(function (w, i) { return w === g[i] || ++n < 2 && w.slice(0, 3) === g[i].slice(0, 3); }) && n === 1; })) iguales = [];
     (iguales.length ? iguales : list(accept)).forEach(function (x) {
       var t = words(x);
       var s = t.filter(function (tw) { return g.some(function (gw) { return similar(gw, tw); }); }).length / (t.length || 1);
       // with the same words, the one in the same order («Man darf hier nicht parkt» → «Man darf hier nicht parken», not «Hier darf man…»)
-      var d = pasos(g, t) + (t[0] === g[0] ? 0 : 0.1);
+      var d = pasos(g, t) + (t[0] === g[0] ? 0 : 0.1) - (hermana(g, t) ? 0.05 : 0);
       if (d < bestD - 0.001 || d < bestD + 0.001 && s > bestS) { bestS = s; bestD = d; best = x; }
     });
+    // the same word, written with ss: the one of the course (*größer*, not *grösser*)
+    if (l1.length && /ß/.test(l1[0]) && best && best.replace(/ß/g, "ss") === l1[0].replace(/ß/g, "ss")) return l1[0];
     return best;
+  }
+  // One little word for its sister, in the same place (*mich* / *mir*): that answer, not the one without it.
+  function hermana(g, t) {
+    if (!root.Tropiezos || !root.Tropiezos.DATA || g.length !== t.length) return false;
+    var k = -1, n = 0; t.forEach(function (w, i) { if (w !== g[i]) { n++; k = i; } });
+    return n === 1 && g[k].charAt(0) === t[k].charAt(0) && root.Tropiezos.chica(g[k]) && root.Tropiezos.chica(t[k]);
   }
   // How many words to put, take out or change to go from one sentence to the other (a similar word, a third).
   function pasos(a, b) {
@@ -123,11 +136,20 @@
 
   /* The hint before the answer, for a language without a diagnosis: only when
      it is sure.  → { hint, given, fixed } as the diagnosis gives them, or null */
+  // The same letters, and only the marks change: *mochte* / *möchte*, *που* / *πού*.  It is another word, and it is said.
+  function marcas(given, tg) {
+    var H = root.Hoja, N = root.Engine && root.Engine.normalise, c = H && N ? H.compara(given, tg) : null;
+    if (!c || c.mal.length !== c.bien.length || !c.mal.length) return null;
+    var w = c.mal[0].replace(/^[«"“(¿¡]+|[»"”).,;:!?…]+$/g, ""), b = N(c.bien[0]), dos = /[äöüß]/.test(b + N(w));
+    if (deaccent(N(w)).replace(/ß/g, "ss") !== deaccent(b).replace(/ß/g, "ss")) return null;
+    return { hint: dos ? "Mirá los puntitos de *" + w + "*: *a*, *o*, *u* no suenan ni dicen lo mismo que *ä*, *ö*, *ü*." : "Mirá la tilde de *" + w + "*: con o sin ella, o en otro lugar, es otra palabra.", cat: "",
+      given: c.a.map(function (x) { return { w: x.w, bad: x.x || undefined }; }), fixed: c.b.map(function (x) { return { w: x.w, fix: x.x || undefined }; }), target: tg };
+  }
   function pista(given, accept, articles) {
     var tg = target(given, accept);
     if (!tg || far(given, accept, null)) return null;
     var d = difiere(given, tg, articles), h = "";
-    if (!d) return null;
+    if (!d) return marcas(given, tg);
     if (d.art) h = "La palabra está bien. " + (d.art.mal ? "Revisá el artículo." : "Falta el artículo.");
     else if (d.orden) h = "Están todas las palabras. Mirá el orden.";
     else if (d.forma) {

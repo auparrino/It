@@ -296,6 +296,7 @@ LESSONS = {
  {"h": "Gerundio e infinitivo", "blocks": [0, 1, 2]},
  {"h": "El participio que abre la frase", "blocks": [3, 4, 5]},
  {"h": "Desarmar y armar", "blocks": [6, 7]},
+ {"h": "Vem crescendo, vai melhorando", "blocks": [8]},
 ],
 "blocks": [
  {"h": "Reducida de gerundio",
@@ -404,6 +405,81 @@ LESSONS = {
   "warn": "Dos calcos de la noticia: «hacer la denuncia» es *registrar um "
           "boletim de ocorrência* (*o BO*), no «denunciar»; y el penal se "
           "*bate*, no se «tira»."},
+
+ {
+  "h": "Vem crescendo, vai melhorando: vir e ir con gerúndio",
+  "r": "*Vir* + gerúndio cuenta lo que **viene de antes** y sigue: *vem crescendo desde março*. *Ir* + gerúndio, lo que avanza **de a poco**: *vai melhorando*. Como en castellano.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Castellano",
+    "Pista"
+   ],
+   "rows": [
+    [
+     "vem crescendo",
+     "viene creciendo",
+     "desde março, nos últimos anos"
+    ],
+    [
+     "vai melhorando",
+     "va mejorando",
+     "aos poucos, com o tempo"
+    ],
+    [
+     "foi ficando",
+     "se fue quedando",
+     "de a poco, en pasado"
+    ],
+    [
+     "Vai entrando!",
+     "¡Andá entrando!",
+     "una invitación"
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "As vendas *vêm crescendo* desde março.",
+    "Las ventas vienen creciendo desde marzo."
+   ],
+   [
+    "Com o tempo você *vai aprendendo*.",
+    "Con el tiempo vas aprendiendo."
+   ],
+   [
+    "A festa estava boa e a gente *foi ficando*.",
+    "La fiesta estaba linda y nos fuimos quedando."
+   ],
+   [
+    "*Vai entrando*, já desço!",
+    "¡Andá entrando, ya bajo!"
+   ]
+  ],
+  "warn": "*Vem* y *vêm* suenan casi igual, pero el sombrerito es el plural: *o preço **vem** subindo*, *os preços **vêm** subindo*.",
+  "q": [
+   {
+    "prompt": "«Viene lloviendo desde el lunes.»",
+    "answer": "Vem chovendo desde segunda.",
+    "options": [
+     "Vem chovendo desde segunda.",
+     "Vai chovendo desde segunda.",
+     "Vêm chovendo desde segunda."
+    ],
+    "why": "Empezó antes y sigue: *vem*, en singular."
+   },
+   {
+    "prompt": "«De a poco vas aprendiendo.»",
+    "answer": "Aos poucos você vai aprendendo.",
+    "options": [
+     "Aos poucos você vai aprendendo.",
+     "Aos poucos você vão aprendendo.",
+     "Aos poucos você vêm aprendendo."
+    ],
+    "why": "Avanza de a poco: *vai* + gerúndio."
+   }
+  ]
+ },
 ]},
 
 43: {
@@ -933,15 +1009,80 @@ LESSONS = {
 ]},
 
 46: {
-"intro": "Vas a reconocer el portugués de Portugal, de África y de las "
-         "regiones de Brasil. No para imitarlo: para entenderlo sin "
-         "confundirte.",
+"intro": "Dos lecciones para escribir sin tropiezos: palabras que suenan "
+         "igual y se escriben distinto, y palabras a una letra de decir otra "
+         "cosa. Lo de Portugal, África y las regiones está al final, para leer.",
 "parts": [
- {"h": "Brasil y Portugal", "blocks": [0, 1]},
- {"h": "Sonidos y regiones de Brasil", "blocks": [2, 3]},
- {"h": "África y ortografía", "blocks": [4, 5]},
+ {"h": "Palabras mellizas", "blocks": [0, 1]},
+ {"h": "Ortografía", "blocks": [2]},
+ {"h": "Para leer: Portugal, África y las regiones", "blocks": [3, 4, 5, 6, 7]},
 ],
 "blocks": [
+ {"h": "Suenan igual y se escriben distinto: mau, mal",
+  "q": [{"prompt": "Completá.", "stem": "Dormi ___ e acordei cansado.", "answer": "mal", "options": ["mal", "mau", "má"], "why": "Lo contrario sería *dormi bem*: con *bem* va *mal*. *Mau* es lo contrario de *bom*."},
+        {"prompt": "Completá.", "stem": "Boa ___! Mandem fotos.", "answer": "viagem", "options": ["viagem", "viajem", "viajam"], "why": "*A viagem* es el viaje, con *g*. *Viajem* es el verbo: «viajen»."}],
+  "r": "En Brasil **suenan igual**: el oído no ayuda. Para *mau* y *mal*, "
+       "poné el contrario: *bom* → *mau*; *bem* → *mal*.",
+  "table": {"head": ["Uno", "El otro", "Cómo no errarle"],
+            "rows": [["mau: malo", "mal: mal", "bom / bem"],
+                     ["traz: trae", "trás: atrás", "trazer lleva z"],
+                     ["a viagem: el viaje", "viajem: viajen", "el verbo, con j, como viajar"],
+                     ["o conserto: el arreglo", "o concerto: el concierto", "concierto, con c en los dos"],
+                     ["a sessão: la función, la sesión", "a seção: la sección", "sección ya trae la c"],
+                     ["o assento: el asiento", "o acento: el acento", "acento, igual que acá"]]},
+  "ex": [["O filme é *mau* e os atores trabalham *mal*.", "La película es mala y los actores trabajan mal."],
+         ["O garçom *traz* a conta. Não olhe para *trás*.", "El mozo trae la cuenta. No mires para atrás."],
+         ["Espero que vocês *viajem* bem. Boa *viagem*!", "Espero que viajen bien. ¡Buen viaje!"],
+         ["O *conserto* do carro custou mais que o *concerto*.", "El arreglo del auto costó más que el concierto."],
+         ["A última *sessão* começa às dez.", "La última función empieza a las diez."]],
+  "warn": "*Mal* tiene otro trabajo más: delante de un verbo puede ser «apenas». "
+          "*Mal cheguei, o telefone tocou*: apenas llegué, sonó el teléfono."},
+
+ {"h": "Una letra y dice otra cosa: comprimento, cumprimento",
+  "q": [{"prompt": "Completá.", "stem": "A ponte tem dois quilômetros de ___.", "answer": "comprimento", "options": ["comprimento", "cumprimento", "cumpridor"], "why": "Lo que se mide es *comprimento*, de *comprido*, largo. *O cumprimento* es el saludo."},
+        {"prompt": "«La propuesta choca con lo que queremos» es…", "answer": "A proposta vai de encontro ao que queremos.", "options": ["A proposta vai de encontro ao que queremos.", "A proposta vai ao encontro do que queremos.", "A proposta vai ao encontro de nós."], "why": "*De encontro a* es contra. *Ao encontro de* es lo opuesto: va hacia, coincide."}],
+  "r": "Se parecen tanto que hasta los brasileños las cruzan. Las peores son "
+       "*ao encontro de*, que es **a favor**, y *de encontro a*, que es **en contra**.",
+  "table": {"head": ["Portugués", "Castellano"],
+            "rows": [["o comprimento", "el largo"],
+                     ["o cumprimento", "el saludo"],
+                     ["a descrição", "la descripción"],
+                     ["a discrição", "la discreción"],
+                     ["o tráfego", "el tránsito"],
+                     ["o tráfico", "el tráfico (ilegal)"],
+                     ["ao encontro de", "hacia, a favor de"],
+                     ["de encontro a", "contra"],
+                     ["a princípio", "al principio"],
+                     ["em princípio", "en principio"],
+                     ["senão", "si no, de lo contrario"],
+                     ["se não + verbo", "si no + verbo"]]},
+  "ex": [["O *tráfego* na ponte está parado.", "El tránsito en el puente está parado."],
+         ["O carro foi *de encontro ao* muro.", "El auto se fue contra la pared."],
+         ["Ela correu *ao encontro do* filho.", "Corrió hacia el hijo."],
+         ["Corre, *senão* a gente perde o ônibus!", "¡Corré, si no perdemos el colectivo!"],
+         ["*Se não* chover, vamos à praia.", "Si no llueve, vamos a la playa."]],
+  "warn": "En el trabajo se nota mucho: *a sua ideia vem de encontro à nossa* "
+          "le dice al otro que su idea choca con la tuya."},
+
+ {"h": "Ortografía: el Acuerdo de 1990",
+  "q": [{"prompt": "¿Cuál es la grafía brasileña actual?", "answer": "ideia", "options": ["ideia", "idéia", "idea"], "why": "Desde el Acuerdo, *ideia* se escribe sin tilde, y la *i* de *-eia* no se cae."}],
+  "r": "Desde el Acuerdo Ortográfico casi todo se escribe igual. Quedan "
+       "tildes distintas (*econômico / económico*) y algunas consonantes "
+       "(*fato / facto*).",
+  "table": {"head": ["Brasil", "Portugal", "Español"],
+            "rows": [["econômico", "económico", "económico"],
+                     ["gênero", "género", "género"],
+                     ["Antônio", "António", "Antonio"],
+                     ["fato", "facto", "hecho"],
+                     ["contato", "contacto", "contacto"],
+                     ["registro", "registo", "registro"],
+                     ["ideia, voo, leem", "ideia, voo, leem", "idea, vuelo, leen"]]},
+  "ex": [["O *fato* é que ninguém sabia.", "El hecho es que nadie sabía (en PT: facto)."],
+         ["Uma *ideia* ótima.", "Una idea excelente (sin tilde desde el Acuerdo)."],
+         ["Meu *voo* sai às dez.", "Mi vuelo sale a las diez (sin tilde)."]],
+  "warn": "En Portugal *fato* es «traje»; en Brasil, «hecho». Y desde el Acuerdo (en Brasil, vigente desde 2009 y obligatorio desde 2016): "
+          "*ideia*, *voo*, *linguiça*, sin tilde ni diéresis."},
+
  {"h": "Gramática: tres diferencias",
   "q": [{"prompt": "¿Cuál es típicamente europea?", "answer": "Estou a ler um livro.", "options": ["Estou a ler um livro.", "Estou lendo um livro.", "Me empresta o livro."], "why": "*Estar a* + infinitivo es de Portugal; el gerundio y *me empresta* son de Brasil."}],
   "r": "Brasil: *você*, gerundio y pronombre antes del verbo. Portugal: "
@@ -1030,25 +1171,6 @@ LESSONS = {
   "tip": "«Minha pátria é a língua portuguesa», escribió Pessoa como "
          "Bernardo Soares en el *Livro do Desassossego*: la frase más citada "
          "sobre la lusofonía."},
-
- {"h": "Ortografía: el Acuerdo de 1990",
-  "q": [{"prompt": "¿Cuál es la grafía brasileña actual?", "answer": "ideia", "options": ["ideia", "idéia", "idea"], "why": "Desde el Acuerdo, *ideia* se escribe sin tilde, y la *i* de *-eia* no se cae."}],
-  "r": "Desde el Acuerdo Ortográfico casi todo se escribe igual. Quedan "
-       "tildes distintas (*econômico / económico*) y algunas consonantes "
-       "(*fato / facto*).",
-  "table": {"head": ["Brasil", "Portugal", "Español"],
-            "rows": [["econômico", "económico", "económico"],
-                     ["gênero", "género", "género"],
-                     ["Antônio", "António", "Antonio"],
-                     ["fato", "facto", "hecho"],
-                     ["contato", "contacto", "contacto"],
-                     ["registro", "registo", "registro"],
-                     ["ideia, voo, leem", "ideia, voo, leem", "idea, vuelo, leen"]]},
-  "ex": [["O *fato* é que ninguém sabia.", "El hecho es que nadie sabía (en PT: facto)."],
-         ["Uma *ideia* ótima.", "Una idea excelente (sin tilde desde el Acuerdo)."],
-         ["Meu *voo* sai às dez.", "Mi vuelo sale a las diez (sin tilde)."]],
-  "warn": "En Portugal *fato* es «traje»; en Brasil, «hecho». Y desde el Acuerdo (en Brasil, vigente desde 2009 y obligatorio desde 2016): "
-          "*ideia*, *voo*, *linguiça*, sin tilde ni diéresis."},
 ]},
 
 47: {
@@ -1059,6 +1181,7 @@ LESSONS = {
  {"h": "Afirmar con matices", "blocks": [0, 1, 6, 7]},
  {"h": "Conceder y contraargumentar", "blocks": [2, 3]},
  {"h": "Ordenar y concluir", "blocks": [4, 5]},
+ {"h": "Há de, não há como, haja vista", "blocks": [8]},
 ],
 "blocks": [
  {"h": "Modalizadores: sin afirmarlo todo",
@@ -1186,6 +1309,86 @@ LESSONS = {
           "el punto justo es cordial e indirecto.",
   "tip": "Para criticar un trabajo: primero lo bueno (*ficou bom!*), después "
          "la sugerencia (*só acho que…*)."},
+
+ {
+  "h": "Há de, não há como, haja vista: fórmulas con haver",
+  "r": "*Haver* sigue vivo en fórmulas. *Há de* + infinitivo: un deseo firme, «ya va a…». *Não há como*: no hay manera. *Haja vista*: prueba de ello.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Castellano",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "há de + infinitivo",
+     "ya va a, tiene que",
+     "Tudo há de dar certo."
+    ],
+    [
+     "não há como + infinitivo",
+     "no hay manera de",
+     "Não há como negar."
+    ],
+    [
+     "não há por que + infinitivo",
+     "no hay por qué",
+     "Não há por que se preocupar."
+    ],
+    [
+     "haja vista + sustantivo",
+     "como lo muestra",
+     "Deu certo, haja vista os resultados."
+    ],
+    [
+     "haja o que houver",
+     "pase lo que pase",
+     "Haja o que houver, eu vou."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "Um dia você *há de* conseguir!",
+    "¡Algún día lo vas a lograr!"
+   ],
+   [
+    "*Não há como* negar: o texto é bom.",
+    "No hay manera de negarlo: el texto es bueno."
+   ],
+   [
+    "*Não há por que* se preocupar.",
+    "No hay por qué preocuparse."
+   ],
+   [
+    "O plano funcionou, *haja vista* os resultados.",
+    "El plan funcionó, como lo muestran los resultados."
+   ]
+  ],
+  "warn": "*Haja vista* es fijo: *haja vista **os resultados***, sin concordar, y nunca *haja visto*, que es de otro verbo (*espero que ele **haja visto***).",
+  "q": [
+   {
+    "prompt": "«Todo va a salir bien (vas a ver).»",
+    "answer": "Tudo há de dar certo.",
+    "options": [
+     "Tudo há de dar certo.",
+     "Tudo haja vista dar certo.",
+     "Tudo há como dar certo."
+    ],
+    "why": "Un deseo firme: *há de* + infinitivo."
+   },
+   {
+    "prompt": "«No hay manera de negarlo.»",
+    "answer": "Não há como negar.",
+    "options": [
+     "Não há como negar.",
+     "Não há de como negar.",
+     "Não haja vista negar."
+    ],
+    "why": "No hay manera: *não há como* + infinitivo."
+   }
+  ]
+ },
 ]},
 
 48: {

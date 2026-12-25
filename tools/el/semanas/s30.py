@@ -25,7 +25,7 @@ WEEK = {
         "parts": [
             {"h": "El participio en -μένος", "blocks": [0, 1]},
             {"h": "Con είμαι y con έχω: cómo están las cosas", "blocks": [2, 3, 4]},
-            {"h": "El gerundio: περπατώντας", "blocks": [5, 6]},
+            {"h": "El gerundio: περπατώντας", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -241,6 +241,72 @@ WEEK = {
                       why="Cruza el otro: *να περνάει*. *Περνώντας* sería yo, cruzando, cuando lo vi."),
                 ],
             },
+            {
+             "h": "Ένα ποτήρι κρασί, ένα ποτήρι του κρασιού: lleno o para",
+             "r": "«Una copa de vino» dice dos cosas, y el griego las separa. Si importa **lo que hay adentro**, las dos palabras van juntas, sin nada en el medio: *ένα ποτήρι κρασί*. Si importa **para qué es**, aunque esté vacía, va el genitivo con artículo: *ένα ποτήρι **του κρασιού***.",
+             "table": {
+              "head": [
+               "Lo que hay adentro",
+               "Para qué es"
+              ],
+              "rows": [
+               [
+                "ένα ποτήρι κρασί — una copa llena de vino",
+                "ένα ποτήρι του κρασιού — una copa para vino"
+               ],
+               [
+                "ένα φλιτζάνι καφέ — una taza con café",
+                "ένα φλιτζάνι του καφέ — una taza para café"
+               ],
+               [
+                "ένα ποτήρι νερό — un vaso con agua",
+                "ένα ποτήρι του νερού — un vaso para agua"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Θα ήθελα *ένα ποτήρι κρασί*, παρακαλώ.",
+               "Quisiera una copa de vino, por favor."
+              ],
+              [
+               "Έσπασε *ένα ποτήρι του κρασιού*.",
+               "Se rompió una copa de vino."
+              ],
+              [
+               "Πίνω *ένα φλιτζάνι καφέ* κάθε πρωί.",
+               "Tomo una taza de café todas las mañanas."
+              ],
+              [
+               "Τα *φλιτζάνια του καφέ* είναι στο ντουλάπι.",
+               "Las tazas de café están en el armario."
+              ]
+             ],
+             "warn": "Lo de adentro va en el mismo caso que el recipiente: *Θέλω ένα φλιτζάνι **καφέ***, *Έπεσε ένα φλιτζάνι **καφές***. Y en el medio no va nada, ni *από* ni otra cosa que haga de nuestro «de».",
+             "tip": "Si podés decir «llena de», van juntas. Si podés decir «para», genitivo.",
+             "q": [
+              {
+               "prompt": "Tenés sed. Pedís…",
+               "answer": "ένα ποτήρι νερό",
+               "options": [
+                "ένα ποτήρι νερό",
+                "ένα ποτήρι του νερού",
+                "ένα ποτήρι από νερό"
+               ],
+               "why": "Querés lo que hay adentro: las dos palabras juntas."
+              },
+              {
+               "prompt": "Comprás seis copas vacías, para vino. Son…",
+               "answer": "έξι ποτήρια του κρασιού",
+               "options": [
+                "έξι ποτήρια του κρασιού",
+                "έξι ποτήρια κρασί",
+                "έξι κρασιά"
+               ],
+               "why": "Importa para qué son: genitivo."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -345,6 +411,13 @@ WEEK = {
         fx(2, "Τώρα είμαι γράφοντας ένα γράμμα.", "είμαι γράφοντας", "γράφω", "conjugacion", "«Estoy escribiendo» es el presente, *γράφω*. *είμαι* + gerundio es un calco del castellano."),
         fx(2, "Μπήκε στο σπίτι τρεχόντας.", "τρεχόντας", "τρέχοντας", "tilde", "En los verbos en -ω el acento queda donde estaba en el presente: *τρέχω* → *τρέχοντας*."),
         di(2, "Φεύγοντας, έσβησε το φως και έκλεισε την πόρτα.", note="*φεύγοντας* con ευ y ο; *έσβησε* con η; *την πόρτα*, con ν delante de π."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Διψάω πολύ! Θέλω ένα ποτήρι ___.", "νερό", ["νερό", "του νερού", "νερά"], "Querés lo que hay adentro → las dos palabras juntas."),
+        ch(2, "Elegí la forma correcta.", "Αγόρασα έξι ποτήρια ___, αλλά δεν πίνω!", "του κρασιού", ["του κρασιού", "κρασί", "κρασιά"], "Están vacías, y son **para** vino → genitivo."),
+        cz(2, "Completá.", "Θα ήθελα ένα φλιτζάνι ___, παρακαλώ. (café)", "καφέ", note="Lo de adentro va solo, en acusativo."),
+        cz(2, "Completá.", "Τα φλιτζάνια ___ είναι άδεια στο ντουλάπι. (para café)", "του καφέ", note="Para qué son → genitivo con artículo."),
+        tr(2, "Quiero un vaso de agua.", "Θέλω ένα ποτήρι νερό", note="Lo que hay adentro, sin nada en el medio."),
+        fx(2, "Διψάω, φέρε μου ένα ποτήρι του νερού!", "του νερού", "νερό", "caso", "Querés el agua, no el vaso: *ένα ποτήρι νερό*."),
     ],
     "lecturas": [
         {

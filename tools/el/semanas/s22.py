@@ -27,12 +27,12 @@ WEEK = {
         "parts": [
             {"h": "Dos futuros: θα γράφω y θα γράψω", "blocks": [0, 1]},
             {"h": "Lo mismo con να y en el imperativo", "blocks": [2, 3]},
-            {"h": "Cuando llegue, apenas termines, antes de irte", "blocks": [4, 5, 6]},
+            {"h": "Cuando llegue, apenas termines, antes de irte", "blocks": [4, 5, 6, 7]},
         ],
         "blocks": [
             {
                 "h": "Una vez o seguido",
-                "r": "Mirá estas dos frases: *Αύριο θα σου γράψω* (mañana te escribo: una vez) y *Θα σου γράφω κάθε εβδομάδα* (te voy a escribir todas las semanas: muchas veces). Casi todos los verbos griegos tienen **dos temas**, y *θα* va con los dos. Con el tema que aprendiste con *να* (*γράψω*) decís una acción entera, de una vez. Con el tema del presente (*γράφω*) decís una costumbre o algo que dura. En castellano las dos son «voy a escribir»: la diferencia la ponés con «todos los días» o «mañana». En griego, además, cambia el verbo.",
+                "r": "Casi todos los verbos griegos tienen **dos temas**, y *θα* va con los dos. Lo que se hace **una vez**, con el que aprendiste con *να*: *Αύριο θα σου γράψω*. Lo que **se repite o dura**, con el del presente: *Θα σου γράφω κάθε εβδομάδα*. En castellano las dos son «voy a escribir»; en griego cambia el verbo.",
                 "table": {"head": ["Verbo", "Seguido: θα + presente", "Una vez: θα + el tema de να"], "rows": [
                     ["γράφω", "θα γράφω", "θα γράψω"],
                     ["διαβάζω", "θα διαβάζω", "θα διαβάσω"],
@@ -239,6 +239,76 @@ WEEK = {
                       why="*υποσχέθηκα* es «prometí»; *υποσχόμουν* es «prometía»."),
                 ],
             },
+            {
+             "h": "Αφήνω, σταματάω, παρατάω: los tres «dejar»",
+             "r": "«Dejar» se reparte entre tres verbos. **αφήνω** es dejar algo en un lugar, o permitir: *Άφησα τα κλειδιά στο τραπέζι.* **σταματάω να** es dejar **de**, y lo que sigue va con el tema del presente: *Σταμάτησα να καπνίζω.* **παρατάω** es largar, abandonar: *Παράτησε τη δουλειά του.*",
+             "table": {
+              "head": [
+               "Griego",
+               "Castellano",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "αφήνω",
+                "dejar en un lugar; permitir",
+                "Άφησα την τσάντα στο αυτοκίνητο."
+               ],
+               [
+                "σταματάω να",
+                "dejar de",
+                "Σταμάτησε να βρέχει."
+               ],
+               [
+                "παρατάω",
+                "largar, abandonar",
+                "Παράτησε το σχολείο."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "*Άφησα* τα κλειδιά στο σπίτι.",
+               "Dejé las llaves en casa."
+              ],
+              [
+               "*Σταμάτησα* να καπνίζω πέρσι.",
+               "Dejé de fumar el año pasado."
+              ],
+              [
+               "*Παράτησε* τη δουλειά του και πήγε σε ένα νησί.",
+               "Largó el trabajo y se fue a una isla."
+              ],
+              [
+               "*Άσε* με να κοιμηθώ!",
+               "¡Dejame dormir!"
+              ]
+             ],
+             "warn": "Hablando, el imperativo *άφησε* se acorta a **άσε**: *Άσε με!* es «¡dejame!», y se oye todo el día. Y con *σταματάω να* no va el tema de *θα*: *σταμάτησα να καπνίζω*, no *να καπνίσω*.",
+             "tip": "El «de» del castellano te avisa: dejar **de** fumar, *σταματάω να καπνίζω*; dejar las llaves, *αφήνω τα κλειδιά*.",
+             "q": [
+              {
+               "prompt": "«Dejé de fumar» es…",
+               "answer": "Σταμάτησα να καπνίζω.",
+               "options": [
+                "Σταμάτησα να καπνίζω.",
+                "Άφησα να καπνίζω.",
+                "Παράτησα να καπνίζω."
+               ],
+               "why": "Es «dejar **de**»: *σταματάω να*, con el tema del presente."
+              },
+              {
+               "prompt": "«Dejé la valija en el hotel» es…",
+               "answer": "Άφησα τη βαλίτσα στο ξενοδοχείο.",
+               "options": [
+                "Άφησα τη βαλίτσα στο ξενοδοχείο.",
+                "Σταμάτησα τη βαλίτσα στο ξενοδοχείο.",
+                "Έμεινα τη βαλίτσα στο ξενοδοχείο."
+               ],
+               "why": "La pusiste en un lugar y te fuiste: *αφήνω*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -333,6 +403,12 @@ WEEK = {
         ty(2, "Uní las dos oraciones con «όταν».", "Θα τελειώσω τη δουλειά. Μετά θα πάω στο γυμναστήριο.", "Όταν τελειώσω τη δουλειά, θα πάω στο γυμναστήριο.", ["Θα πάω στο γυμναστήριο όταν τελειώσω τη δουλειά.", "Όταν τελειώσω τη δουλειά, μετά θα πάω στο γυμναστήριο."], "Detrás de *όταν* se cae el *θα*: *όταν τελειώσω*. El futuro queda solo en la otra mitad."),
         fx(2, "Όταν να γυρίσω, θα φάμε μαζί.", "να γυρίσω", "γυρίσω", "subordinada", "Detrás de *όταν* no va *να*: *όταν γυρίσω*. El subjuntivo del castellano («cuando vuelva») tienta a poner *να*, pero el griego usa el verbo solo."),
         di(2, "Μόλις φτάσω, θα σου γράψω.", note="*μόλις* con ο e ι; *φτάσω* y *γράψω* terminan en ω, la de «yo»."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "___ να καπνίζω πριν από έναν χρόνο. (dejé de)", "Σταμάτησα", ["Σταμάτησα", "Άφησα", "Παράτησα"], "«Dejar **de**» → *σταματάω να*."),
+        ch(2, "Elegí la forma correcta.", "___ την τσάντα μου στο λεωφορείο! (dejé)", "Άφησα", ["Άφησα", "Σταμάτησα", "Έμεινα"], "Quedó en un lugar → *αφήνω*."),
+        cz(2, "Completá.", "___ με να κοιμηθώ! (dejame)", "Άσε", ["Άσε", "Άφησε"], note="Hablando, *άφησε* se acorta a *άσε*."),
+        cz(2, "Completá.", "Επιτέλους ___ να βρέχει. (dejó de)", "σταμάτησε", note="«Dejó **de** llover» → *σταμάτησε να*, con el tema del presente."),
+        tr(2, "Dejé las llaves en casa.", "Άφησα τα κλειδιά στο σπίτι", note="Las pusiste en un lugar y te fuiste → *αφήνω*."),
     ],
     "lecturas": [
         {

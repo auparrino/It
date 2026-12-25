@@ -924,6 +924,7 @@ LESSONS = {
  {"h": "La forma y los participios", "blocks": [0, 1]},
  {"h": "tenho feito ≠ he hecho", "blocks": [2, 3, 4, 6]},
  {"h": "tinha feito: el pasado del pasado", "blocks": [5]},
+ {"h": "Llevar, traer, buscar: los verbos", "blocks": [7]},
 ],
 "blocks": [
  {"h": "ter + participio",
@@ -1029,6 +1030,91 @@ LESSONS = {
   "tip": "«Desde hace» es solo *há* o *faz*: *não vejo a Bia há um mês*.",
   "q": [{"prompt": "«Recién llegué.»", "stem": "___ de chegar.",
          "answer": "Acabei", "options": ["Acabei", "Terminei", "Recém"], "why": "«Recién llegué» es *acabei de chegar*; *terminei de* es terminar algo que llevó su tiempo."}]},
+
+ {
+  "h": "Llevar, traer, buscar: levar, trazer, buscar, procurar",
+  "r": "*Levar* y *trazer* son los nuestros. La trampa es *buscar*: ir, agarrarlo y volver. Si algo no aparece, se *procura*.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Castellano",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "levar",
+     "llevar",
+     "Vou levar o guarda-chuva."
+    ],
+    [
+     "trazer",
+     "traer",
+     "Ele trouxe um bolo."
+    ],
+    [
+     "buscar",
+     "ir o pasar a buscar",
+     "Vou buscar a Bia às seis."
+    ],
+    [
+     "procurar",
+     "buscar lo que no aparece",
+     "Estou procurando as chaves."
+    ],
+    [
+     "levar + tempo",
+     "llevar tiempo, tardar",
+     "Levei uma hora."
+    ],
+    [
+     "há, faz … que",
+     "llevar tiempo haciendo",
+     "Faz um ano que estudo."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "Você pode me *buscar* na rodoviária?",
+    "¿Me podés ir a buscar a la terminal?"
+   ],
+   [
+    "Estou *procurando* os meus óculos.",
+    "Estoy buscando mis anteojos."
+   ],
+   [
+    "A viagem *levou* três horas.",
+    "El viaje llevó tres horas."
+   ],
+   [
+    "*Faz* dois anos *que* moro aqui.",
+    "Llevo dos años viviendo acá."
+   ]
+  ],
+  "warn": "«Llevo dos años viviendo acá» no va con *levar*: *moro aqui **há** dois anos*, o ***faz** dois anos que moro aqui*.",
+  "q": [
+   {
+    "prompt": "«Busco mis llaves, ¿las viste?»",
+    "answer": "Estou procurando as chaves.",
+    "options": [
+     "Estou procurando as chaves.",
+     "Vou buscar as chaves.",
+     "Estou levando as chaves."
+    ],
+    "why": "No aparecen: *procurar*. *Vou buscar* es que ya sabés dónde están."
+   },
+   {
+    "prompt": "«Te paso a buscar a las ocho.»",
+    "answer": "Vou te buscar às oito.",
+    "options": [
+     "Vou te buscar às oito.",
+     "Vou te procurar às oito.",
+     "Vou te trazer às oito."
+    ],
+    "why": "Sabés dónde está: vas, y volvés con esa persona → *buscar*."
+   }
+  ]
+ },
 ]},
 
 22: {
@@ -1038,6 +1124,7 @@ LESSONS = {
  {"h": "Participios irregulares y dobles", "blocks": [0, 1, 2]},
  {"h": "La voz pasiva con ser y estar", "blocks": [3, 4, 5]},
  {"h": "Ponerse, volverse, hacerse", "blocks": [6]},
+ {"h": "Cambiar: los verbos", "blocks": [7]},
 ],
 "blocks": [
  {"h": "Los irregulares de siempre",
@@ -1148,6 +1235,90 @@ LESSONS = {
   "q": [{"prompt": "«Me puse muy contento.»", "stem": "___ muito contente.",
          "answer": "Fiquei", "options": ["Fiquei", "Me pus", "Virei"], "why": "El cambio de ánimo es *ficar*; *virar* es convertirse en otra cosa: *virou médico*."}]},
 
+ {
+  "h": "Cambiar: mudar ou trocar",
+  "r": "*Mudar*: algo queda distinto, o vos cambiás de idea o de casa. *Trocar*: sacás uno y ponés otro, o cambiás una cosa por otra.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Cuándo",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "mudar",
+     "queda distinto",
+     "O tempo mudou."
+    ],
+    [
+     "mudar de",
+     "de idea, de casa, de tema",
+     "Mudei de ideia."
+    ],
+    [
+     "trocar",
+     "ponés otro en su lugar",
+     "Preciso trocar a lâmpada."
+    ],
+    [
+     "trocar por",
+     "una cosa por otra",
+     "Troquei a camisa por uma maior."
+    ],
+    [
+     "trocar dinheiro",
+     "cambiar plata",
+     "Onde posso trocar dinheiro?"
+    ],
+    [
+     "trocar de roupa",
+     "cambiarse",
+     "Vou trocar de roupa."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "A cidade *mudou* muito.",
+    "La ciudad cambió mucho."
+   ],
+   [
+    "Eles *mudaram* de casa em maio.",
+    "Se mudaron en mayo."
+   ],
+   [
+    "*Troquei* o pneu na estrada.",
+    "Cambié la goma en la ruta."
+   ],
+   [
+    "Posso *trocar* este casaco por outro?",
+    "¿Puedo cambiar este saco por otro?"
+   ]
+  ],
+  "warn": "Con *emprego* o *carro* vas a oír los dos, *mudar de* y *trocar de*. Con una lamparita o una goma, solo *trocar*.",
+  "q": [
+   {
+    "prompt": "«Cambié de idea.»",
+    "answer": "Mudei de ideia.",
+    "options": [
+     "Mudei de ideia.",
+     "Troquei a ideia.",
+     "Mudei a lâmpada."
+    ],
+    "why": "La cabeza es la misma y ahora piensa distinto: *mudar de*."
+   },
+   {
+    "prompt": "Se quemó la lamparita.",
+    "answer": "Preciso trocar a lâmpada.",
+    "options": [
+     "Preciso trocar a lâmpada.",
+     "Preciso mudar a lâmpada.",
+     "Preciso mudar de lâmpada."
+    ],
+    "why": "Sacás una y ponés otra: *trocar*."
+   }
+  ]
+ },
 ]},
 
 23: {
@@ -1391,6 +1562,7 @@ LESSONS = {
  {"h": "o que y la preposición delante", "blocks": [3, 4]},
  {"h": "o qual y cujo", "blocks": [5, 6]},
  {"h": "Procuro alguém que fale", "blocks": [7]},
+ {"h": "Probar: los verbos", "blocks": [8]},
 ],
 "blocks": [
  {"h": "que: el comodín",
@@ -1498,6 +1670,81 @@ LESSONS = {
          "answer": "fale", "options": ["fale", "fala", "falar"], "why": "No sabés si esa persona existe, y entonces va subjuntivo: *alguém que fale*."},
         {"prompt": "«Tengo un amigo que vive en Recife.»", "stem": "Tenho um amigo que ___ em Recife.",
          "answer": "mora", "options": ["mora", "more", "viva"], "why": "Ese amigo existe y lo conocés, así que va indicativo: *mora*."}]},
+
+ {
+  "h": "Probar: experimentar, tentar, provar",
+  "r": "Comida, ropa o algo nuevo: *experimentar*. Hacer el intento: *tentar* + verbo, sin nada en el medio. Demostrar: *provar*.",
+  "table": {
+   "head": [
+    "Portugués",
+    "Cuándo",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "experimentar",
+     "ver qué tal",
+     "Experimente o bolo!"
+    ],
+    [
+     "provar",
+     "también para comida y ropa",
+     "Posso provar esta saia?"
+    ],
+    [
+     "tentar + verbo",
+     "intentar",
+     "Tentei ligar para você."
+    ],
+    [
+     "provar que",
+     "demostrar",
+     "Ele provou que estava certo."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "Você já *experimentou* açaí?",
+    "¿Ya probaste el açaí?"
+   ],
+   [
+    "*Tentei* abrir a porta, mas não consegui.",
+    "Intenté abrir la puerta, pero no pude."
+   ],
+   [
+    "Posso *experimentar* este vestido?",
+    "¿Me puedo probar este vestido?"
+   ],
+   [
+    "Ninguém *provou* nada.",
+    "Nadie demostró nada."
+   ]
+  ],
+  "warn": "«Probá **a** llamarlo», «tratá **de** llamarlo»: en portugués no hay nada en el medio, *tente ligar para ele*.",
+  "q": [
+   {
+    "prompt": "«Intenté dormir.»",
+    "answer": "Tentei dormir.",
+    "options": [
+     "Tentei dormir.",
+     "Tentei de dormir.",
+     "Experimentei a dormir."
+    ],
+    "why": "*Tentar* va pegado al verbo, sin «de» ni «a»."
+   },
+   {
+    "prompt": "«¿Ya probaste el dulce?»",
+    "answer": "Você já experimentou o doce?",
+    "options": [
+     "Você já experimentou o doce?",
+     "Você já tentou o doce?",
+     "Você já testou o doce?"
+    ],
+    "why": "Querés ver qué tal es: *experimentar*. *Tentar* es hacer un intento."
+   }
+  ]
+ },
 ]},
 
 26: {

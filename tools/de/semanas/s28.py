@@ -34,7 +34,7 @@ WEEK = {
         "parts": [
             {"h": "El pasado del pasado", "blocks": [0, 1]},
             {"h": "Antes y después: nachdem, bevor, sobald", "blocks": [2, 3, 4]},
-            {"h": "Mientras, desde, hasta: contar una vida", "blocks": [5, 6, 7]},
+            {"h": "Mientras, desde, hasta: contar una vida", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -202,6 +202,91 @@ WEEK = {
                       why="El año va solo o con *im Jahr*, nunca con *in*. Y ocupa el primer lugar: sigue *zog*."),
                 ],
             },
+            {
+             "h": "Cambiar: ändern, wechseln, tauschen",
+             "r": "«Cambiar» son tres verbos. ***ändern***: la cosa sigue siendo la misma, pero queda distinta (*den Text ändern*). ***wechseln***: sacás una y ponés otra del mismo tipo (*den Arzt wechseln*). ***tauschen***: vos me das, yo te doy (*die Plätze tauschen*).",
+             "table": {
+              "head": [
+               "Verbo",
+               "Cuándo",
+               "Con qué"
+              ],
+              "rows": [
+               [
+                "ändern",
+                "queda distinta",
+                "den Plan, den Text, das Rezept"
+               ],
+               [
+                "sich ändern",
+                "cambia sola",
+                "Die Zeiten ändern sich."
+               ],
+               [
+                "wechseln",
+                "una por otra",
+                "den Arzt, die Schule, das Thema, Geld"
+               ],
+               [
+                "tauschen",
+                "vos me das, yo te doy",
+                "die Plätze, Bücher"
+               ],
+               [
+                "umtauschen",
+                "devolver y llevarse otra",
+                "die Hose im Geschäft"
+               ],
+               [
+                "sich umziehen",
+                "cambiarse de ropa",
+                "Ich ziehe mich um."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Ich habe den letzten Satz *geändert*.",
+               "Cambié la última oración."
+              ],
+              [
+               "Wir *wechseln* jetzt das Thema.",
+               "Ahora cambiamos de tema."
+              ],
+              [
+               "Wollen wir die Plätze *tauschen*?",
+               "¿Cambiamos los asientos?"
+              ],
+              [
+               "Ich möchte diese Hose *umtauschen*.",
+               "Quisiera cambiar este pantalón."
+              ]
+             ],
+             "warn": "*umziehen* sin *sich* es **mudarse** de casa: *Wir ziehen um*, nos mudamos; *Ich ziehe mich um*, me cambio de ropa.",
+             "tip": "El «de» del castellano te avisa: cambiar **el** plan, *den Plan ändern*; cambiar **de** médico, *den Arzt wechseln*.",
+             "q": [
+              {
+               "prompt": "Dejaste a tu médico y ahora vas a otro.",
+               "answer": "Ich habe den Arzt gewechselt.",
+               "options": [
+                "Ich habe den Arzt gewechselt.",
+                "Ich habe den Arzt geändert.",
+                "Ich habe den Arzt getauscht."
+               ],
+               "why": "Sacaste uno y pusiste otro: *wechseln*. *Geändert* sería que el mismo médico quedó distinto."
+              },
+              {
+               "prompt": "Corregís el final de tu mail.",
+               "answer": "Ich ändere den Schluss.",
+               "options": [
+                "Ich ändere den Schluss.",
+                "Ich wechsle den Schluss.",
+                "Ich tausche den Schluss."
+               ],
+               "why": "El mail es el mismo, con otro final: *ändern*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -311,5 +396,14 @@ WEEK = {
         cz(2, "Escribí *als* o *wenn*.", "___ ich ein Kind war, wollte ich Pilot werden.", "Als", note="Repaso de la semana 21: una etapa única del pasado (la infancia) → *als*. *wenn* es para lo que se repetía o para el presente y el futuro."),
         cz(2, "Escribí el adjetivo con su terminación.", "Sie war eine ___ Schriftstellerin. (berühmt)", "berühmte", note="Repaso de la semana 19: después de *eine*, femenino en nominativo → *-e*: *eine berühmte Schriftstellerin*."),
         tr(2, "El libro fue escrito en 1950.", "Das Buch wurde 1950 geschrieben.", ["Das Buch wurde 1950 geschrieben.", "1950 wurde das Buch geschrieben.", "Das Buch wurde im Jahr 1950 geschrieben.", "Im Jahr 1950 wurde das Buch geschrieben.", "Das Buch ist 1950 geschrieben worden."], "Repaso de la semana 27: «fue + participio» cuenta un hecho → *wurde* + participio. «war geschrieben» diría otra cosa (que ya estaba escrito)."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Mein Zahnarzt ist umgezogen, also muss ich den Zahnarzt ___.", "wechseln", ["wechseln", "ändern", "tauschen"], "Cambiar **de** dentista: sacás uno y ponés otro → *wechseln*."),
+        ch(2, "Elegí la forma correcta.", "Der Plan gefällt mir nicht. Können wir ihn ___?", "ändern", ["ändern", "wechseln", "umziehen"], "El plan sigue, y queda distinto → *ändern*."),
+        ch(2, "Elegí la forma correcta.", "Du sitzt am Fenster und ich am Gang. Wollen wir ___?", "tauschen", ["tauschen", "ändern", "umziehen"], "Vos me das tu asiento y yo te doy el mío → *tauschen*."),
+        ch(2, "Elegí la forma correcta.", "Die Hose ist zu klein. Ich möchte sie ___.", "umtauschen", ["umtauschen", "wechseln", "umziehen"], "La devolvés en el negocio y te llevás otra → *umtauschen*."),
+        cz(2, "Completá.", "Entschuldigung, können Sie mir fünfzig Euro ___? (cambiar)", "wechseln", note="Un billete por otros más chicos → *wechseln*."),
+        cz(2, "Completá.", "Ich habe den letzten Satz ___. (cambiar)", "geändert", note="El texto es el mismo, con otro final → *geändert*."),
+        tr(2, "Cambiemos de tema.", "Wechseln wir das Thema", note="Cambiar **de** tema → *wechseln*."),
+        fx(2, "Sie will den Beruf ändern und Lehrerin werden.", "ändern", "wechseln", "adjetivo", "Cambiar **de** profesión: deja una y toma otra → *wechseln*."),
     ],
 }

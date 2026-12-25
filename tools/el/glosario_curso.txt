@@ -185,3 +185,5 @@
 τις = τις | las, a las (femenino, acusativo)
 το = το | el, la (neutro); lo
 τα = τα | los, las (neutro)
+οπότε = οπότε | así que, por eso
+όποτε = όποτε | cada vez que; cuando sea

@@ -885,3 +885,15 @@ La lección es la regla; todo lo demás apunta a ella y no la contradice.
   `tools/lib/coherencia_vistos/` y `tools/lib/evidentes/`.
 - `npm run test:rapido` (`tools/lib/correr.js`) corre todo en paralelo;
   `npm run test:rapido -- de` corre lo que nombra al alemán.
+
+## 4.5 · Qué contesta a un error (diciembre de 2026, sin publicar todavía)
+
+- **Tropiezos** (`docs/js/tropiezos.js`, `docs/lang/{de,el}/tropiezos_data.js`,
+  `auditorias/2026-12-tropiezos.md`): alemán y griego no tienen diagnóstico; cuando lo que cambia es una
+  palabra, el orden, una terminación o algo que falta, dice la regla. El juez lo consulta después de los enredos
+  y los contrastes; `Claves.entre` pone los dibujos del duelo de esa pareja.
+- **Lo que se explica es lo que se muestra**: el diagnóstico se rehace contra `Devolucion.target`.
+- **`Juez.castellana`**: una palabra del castellano que en el otro idioma se dice distinto no «existe» por
+  estar citada en una lista, ni «puede que valga».
+- **`disp`** en `contrastes_data.js`: los modos que pide una palabra (*benché*, *embora*), aunque se hable de un hecho.
+- Controles: `test_tropiezos.js`; casos nuevos en `test_corrige.js`.

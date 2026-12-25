@@ -5098,7 +5098,7 @@
    {
     "label": "a",
     "type": "translate",
-    "stem": "Tomar hace mal al hígado.",
+    "stem": "Tomar hace mal al hígado. (fare male)",
     "answer": "Bere fa male al fegato.",
     "alt": [],
     "note": "Fare male a + algo o alguien."
@@ -5118,7 +5118,7 @@
    {
     "label": "c",
     "type": "translate",
-    "stem": "Participé en un congreso interesante.",
+    "stem": "Participé en un congreso interesante. (partecipare)",
     "answer": "Ho partecipato a un convegno interessante.",
     "alt": [
      "Ho partecipato ad un convegno interessante.",

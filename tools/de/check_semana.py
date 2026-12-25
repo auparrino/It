@@ -57,7 +57,7 @@ def check(w, errs):
     for i, b in enumerate(bl):
         if not (b.get("h") and b.get("r")):
             bad("bloque %d sin título o regla" % i)
-        if len(b.get("q", [])) < 1:
+        if len(b.get("q", [])) < 1 and not b.get("leer"):
             bad("bloque %d sin chequeo (q)" % i)
         for qq in b.get("q", []) + b.get("qq", []):
             o = qq["options"]
@@ -76,6 +76,8 @@ def check(w, errs):
         bad("ejercicios: %d (mínimo 30)" % len(items))
     per = {}
     for k, it in enumerate(items, 1):
+        if it is None:        # uno que se sacó (tools/de/build_course.py)
+            continue
         t = "ejercicio %d" % k
         per[it.get("part", 0)] = per.get(it.get("part", 0), 0) + 1
         if it["type"] not in TYPES:
@@ -107,7 +109,7 @@ def check(w, errs):
             if not nfc(s):
                 bad("%s: no está en NFC %r" % (t, s))
     for pk in range(len(parts)):
-        if not per.get(pk):
+        if not per.get(pk) and not all(bl[x].get("leer") for x in parts[pk]["blocks"]):
             bad("la parte %d no tiene ejercicios" % pk)
     voc = w.get("vocab", [])
     if len(voc) < 8:

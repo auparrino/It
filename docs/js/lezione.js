@@ -38,7 +38,7 @@
   var ACCENT_BLOCK = R.accentBlock || /tilde|acento|acentu|circunflej|diacr|cedilla/i;
   // Table columns that hold a comment on the row, not the form it teaches.
   var COMMENT_COL = R.commentCols || /^(ejemplos?|notas?|ojo( con)?|qué pasa|pista del español|dónde|no es|no significa|calco a evitar|diferencia)$/i;
-  var BESIDE_COL = /^(en )?(castellano|español|significado|significa|matiz|equivale a|qué quiere decir)$/i;
+  var BESIDE_COL = /^(en )?(castellano|español|significado|significa|matiz|equivale a|qué quiere decir|traducción|suena)$/i;
   var EXAMPLE_COL = /^ejemplos?(\s.*)?$/i,   // «Ejemplo», «Ejemplo en plural»…
       SPANISH_COL = R.spanishCols || /^(en )?(castellano|español)$/i;
 
@@ -391,6 +391,20 @@
     return pre(cell).some(function (w) { return a.indexOf(w) >= 0; });
   }
   function words5(s) { return (fold(s).match(/[a-zß\u0370-\u03ff]{4,}/g) || []).map(function (w) { return w.slice(0, 5); }); }
+  // The question a cell answers, said as a question when there is one
+  // («¿Qué quiere decir?»); the rest goes as the card of the table with a
+  // hole in it (q.par: [column, cell, column asked]).
+  var DECIR_COL = /^((en )?(castellano|español)|significa(do)?|sentido|(qué )?quiere decir)$/i,
+      LENGUA_COL = /^(italiano|portugués|alemán|griego)$/i,
+      NUM_COL = /^(número|hora|fecha|año)$/i;
+  function enPregunta(q, name0, cell, asked, rev) {
+    var es = SPANISH_COL.test(name0) || DECIR_COL.test(name0);
+    if (!rev && DECIR_COL.test(asked) && !es) { q.prompt = "¿Qué quiere decir?"; q.stem = cell; }
+    else if (!rev && LENGUA_COL.test(asked) && (es || NUM_COL.test(name0))) { q.prompt = TX.howSay || "¿Cómo se dice?"; q.stem = cell; }
+    else if (!rev && /^suena$/i.test(asked)) { q.prompt = "¿Cómo suena?"; q.stem = cell; }
+    else if (asked) q.par = [name0, cell, asked];
+    return q;
+  }
   function tableQuestion(b, rnd, avoid, week) {
     var t = b.table;
     if (!t || !t.rows || !t.rows.length) return null;
@@ -447,9 +461,10 @@
       // The Spanish of a table (or its nuance) is the one of the form beside
       // it («das Unglück → la desgracia»), not always of the first column:
       // asked only when they are neighbours.
-      if (!p.rev && p.c > 1 && BESIDE_COL.test(colLabel)) continue;
-      // Two lists side by side, or the pieces of a sentence: nothing to know.
-      if (/^(posici[oó]n|pos\.|orden)/i.test(name0) || /^(medio|resto|final|complementos)$/i.test(colLabel)) continue;
+      if (!p.rev && p.c > 1 && BESIDE_COL.test(colLabel) && !(/^suena$/i.test(colLabel) && rowLabel.length < 3)) continue;
+      // Two lists side by side, the pieces of a sentence, or a day or a story
+      // told in the table: nothing to know, only to remember.
+      if (/^(posici[oó]n|pos\.|orden|con artículo$|cuándo$|antes \()/i.test(name0) || /^fijate$/i.test(colLabel) || /^(medio|resto|final|complementos)$/i.test(colLabel)) continue;
       if (p.rev) {
         // «Ejemplo: casa, cosa, cubo → Se escribe»: only if the example
         // does not spell its row out (ca, co, cu).
@@ -486,6 +501,7 @@
         : { kind: "table", prompt: "Completá la tabla",
             stem: (name0 ? name0 + ": " : "") + rowLabel + (colLabel ? " → " + colLabel : ""),
             answer: p.cell, options: shuffle([p.cell].concat(col.slice(0, 2)), rnd) };
+      enPregunta(q, p.rev ? colLabel : name0, p.rev ? p.cell : rowLabel, p.rev ? name0 : colLabel, p.rev);
       // «scrivere → lui»: scrisse, scrive, scriveva are all right; the table is of one tense, so say which
       if (!p.rev && root.Rivales && !/\s/.test(p.cell)) {
         var tt = root.Rivales.tenseOf([].concat.apply([], (t.all || t.rows).map(function (x) { return x.slice(1); })).map(strip).filter(function (x) { return /^[a-zß-ÿ']{3,}$/i.test(x); }));
@@ -495,7 +511,11 @@
       // the only option that begins like what is asked is found by its looks («il dito → le dita»)
       var pide = p.rev ? p.cell : rowLabel;
       if (kin(pide, q.answer, 3) && !q.options.some(function (o) { return o !== q.answer && kin(pide, o, 3); })) continue;
-      var fila = t.rows[p.ri].map(function (x) { return String(x || "").trim(); }).filter(function (x) { return x && x !== "—"; }).join(" · ");
+      // the whole row, each cell with the name of its column («io: essere sono · andare vado»)
+      var fila = String(t.rows[p.ri][0] || "").trim().replace(/\.$/, "") + ": " + t.rows[p.ri].slice(1).map(function (x, j) {
+        x = String(x || "").trim(); var h = strip(head[j + 1] || "");
+        return !x || x === "—" ? "" : !h || DECIR_COL.test(h) || LENGUA_COL.test(h) ? x : (/^ejemplo/i.test(h) ? h.toLowerCase() : h) + (/\s/.test(h) || /\*/.test(x) ? ": " : " ") + (/\*/.test(x) ? x : "*" + x + "*");
+      }).filter(Boolean).join(" · ");
       if (fila.length <= 160) q.why = fila;
       if (avoid && avoid[key(q)]) continue;
       return q;
@@ -541,6 +561,7 @@
 
   // Another check of the same block, not the one given (the review).
   function check(b, rnd, week, not) {
+    if (b.leer) return null;
     var av = {}, k = not && qkey(not);
     if (k) av[k] = 1;
     var qs = (b.q || []).concat(b.qq || []).filter(function (q) { return qkey(q) !== k; });
@@ -591,7 +612,9 @@
       var nt = notice(b, week);
       if (nt) out.push({ kind: "notice", i: i, n: nt });
       else if (b.ex && b.ex.length) out.push({ kind: "look", i: i });
-      out.push({ kind: "rule", i: i });
+      // a long rule in two screens, cut where an idea ends
+      var pt = pantallas(b);
+      pt.forEach(function (x, k) { out.push(pt.length > 1 ? { kind: "rule", i: i, desde: x[0], hasta: x[1], chunk: k, chunks: pt.length } : { kind: "rule", i: i }); });
       // A long table in screens of three or four rows, one under the other,
       // with a quick check on each group before the next one.
       if (b.table && !smallTable(b.table)) {
@@ -599,7 +622,7 @@
         for (var c = 0; c < n; c++) {
           var from = c * size, to = Math.min(rows.length, from + size);
           out.push({ kind: "table", i: i, from: from, to: to, chunk: c, chunks: n });
-          if (n > 1 && c < n - 1) {
+          if (n > 1 && c < n - 1 && !b.leer) {
             // one of the block's own checks, while there is another left for the end
             // whose answer has been on the screen: the rest of the table comes later
             var vistas = " " + llano(JSON.stringify([lesson.intro, lesson.blocks.slice(0, i), b.ex, b.r, b.h, b.table.head, rows.slice(0, to)])) + " ";
@@ -611,6 +634,7 @@
         }
       }
       if (b.warn || b.tip) out.push({ kind: "trap", i: i });
+      if (b.leer) return;                       // only to read (an accent, another country): nothing asked
       // The first generator with a check not asked yet in this lesson (the
       // whole table after its parts, a «q» already seen).
       // The form in its sentence before the table cell: every other block, so
@@ -682,7 +706,75 @@
     return (r.split("*").length - 1) % 2 === 0 ? r : "";
   }
 
-  var api = { reason: reason, steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
+  /* A long rule, in pieces to be read on a phone: the idea first, the rest in short
+     paragraphs, and a run of «*palabra* (qué es), *palabra* (qué es)…» as a list.
+     Nothing is left out: only laid out.  → [{ k: "idea" | "p" | "lista", t, items: [[palabra, qué es], …] }] */
+  function trozos(t, sep) {                                 // cut at sep, outside parentheses, quotations and marks
+    var out = [], n = 0, q = 0, de = 0, ast = 0;
+    for (var i = 0; i < t.length; i++) {
+      var c = t[i];
+      if (c === "(") n++; else if (c === ")") n--; else if (c === "«") q++; else if (c === "»") q--; else if (c === "*") ast ^= 1;
+      else if (!n && !q && !ast && sep.test(c) && t[i + 1] === " ") { out.push(t.slice(de, i)); de = i + 2; }
+    }
+    out.push(t.slice(de)); return out;
+  }
+  function lista(s) {
+    var i = -1, n = 0; for (var k = 0; k < s.length; k++) { if (s[k] === "(") n++; else if (s[k] === ")") n--; else if (s[k] === ":" && !n && s[k + 1] === " ") { i = k; break; } }
+    var cab = i > 0 && i < 90 ? s.slice(0, i + 1) : "", l = trozos((cab ? s.slice(i + 2) : s).replace(/\.$/, ""), /[,;]/), items = [];
+    if (l.length < 4 || (cab.split("*").length - 1) % 2) return null;
+    for (k = 0; k < l.length; k++) { var m = /^(?:y |e )?(\*[^*]+\*)\s+\((.+)\)$/.exec(l[k].trim()); if (!m) return null; items.push([m[1], m[2]]); }
+    return { k: "lista", t: cab, items: items };
+  }
+  // «A da a; B da b; C da c»: one line each.  With its heading, if there is one («Las fórmulas: …»).
+  function puntos(s) {
+    var l = trozos(s, /;/), cab = ""; if (l.length < 3) return null;
+    var m = /^(.{3,110}?):\s+(?=\*)/.exec(l[0]); if (m && !((m[1].split("*").length - 1) % 2) && m[1].split("(").length === m[1].split(")").length) { cab = m[1] + ":"; l[0] = l[0].slice(m[0].length); }
+    l = l.map(function (x) { return x.trim().replace(/^(?:y|e|o) (?=\*)/, ""); });
+    if (!l.every(function (x) { return /^\*/.test(x) && !((x.split("*").length - 1) % 2); })) return null;
+    return { k: "puntos", t: cab, items: l };
+  }
+  function partes(r) {
+    r = String(r || "").trim();
+    var H = root.Hoja; if (r.length <= 260 || !H) return [{ k: "idea", t: r }];
+    var fr = [], pend = ""; H.frases(r).forEach(function (f) { var s = (pend ? pend + " " : "") + r.slice(f[0], f[1]); if ((s.split("*").length - 1) % 2) pend = s; else { fr.push(s); pend = ""; } });
+    if (pend) { if (fr.length) fr[fr.length - 1] += " " + pend; else fr.push(pend); }
+    // «… termina. **-ησα** da…»: a sentence that begins by its word in bold, in small letters
+    fr = [].concat.apply([], fr.map(function (s) { return s.split(/(?<=[^\s.]\.)\s+(?=\*\*[^*]+\*\* )/).reduce(function (o, x) { var u = o.length - 1; if (u >= 0 && ((o[u].split("*").length - 1) % 2 || o[u].split("(").length > o[u].split(")").length)) o[u] += " " + x; else o.push(x); return o; }, []); }));
+    var out = [], neg = fr.map(function (s) { return /^(?:Y |Pero )?\*\*/.test(s); });
+    fr.forEach(function (s, i) {
+      var l = lista(s) || i && puntos(s), u = out[out.length - 1];
+      // «**υπέρ** es… **εναντίον** es…»: each one, its line
+      if (!l && i && neg[i] && (neg[i - 1] && i > 1 || neg[i + 1])) { if (u && u.k === "puntos" && u.fila) return void u.items.push(s); l = { k: "puntos", t: "", items: [s], fila: true }; }
+      if (l && !u && !l.t) l = null;
+      if (l && !u) { out.push({ k: "idea", t: l.t }); l.t = ""; }                       // the heading of the first list is the idea
+      if (l) out.push(l);
+      else if (!u) out.push({ k: "idea", t: s });
+      else if (!u.items && u.t.length + s.length < (u.k === "idea" ? 170 : 200)) u.t += " " + s;
+      else out.push({ k: "p", t: s });
+    });
+    return out;
+  }
+
+  // The screens of a rule: [from, to) over its partes().  One while it fits
+  // on a phone; two when it does not (its clave, with drawings, counts too).
+  var ENTRA = 720;
+  function pantallas(b) {
+    var ps = partes(b.r), c = b.clave;
+    var largo = ps.map(function (x) { return strip((x.t || "") + (x.items || []).map(function (y) { return [].concat(y).join(" ") + "    "; }).join("")).length + 30; });
+    var base = c ? (c.g ? 330 : 40) + strip(c.clave || "").length : 0, total = base + largo.reduce(function (a, n) { return a + n; }, 0);
+    if (ps.length < 3 || total <= ENTRA) return [[0, ps.length]];
+    var mejor = null, izq = base;
+    for (var k = 1; k < ps.length; k++) {
+      izq += largo[k - 1];
+      // «Pero ojo con cuatro trampas.» stays with its list
+      var suelta = /:\s*\**$/.test(ps[k - 1].t || "") && !ps[k - 1].items || !!ps[k].items && ps[k - 1].k === "p" && largo[k - 1] < 90;
+      if (total - izq < 150 || suelta) continue;
+      var d = Math.abs(total - 2 * izq); if (!mejor || d < mejor.d) mejor = { k: k, d: d };
+    }
+    return mejor ? [[0, mejor.k], [mejor.k, ps.length]] : [[0, ps.length]];
+  }
+
+  var api = { partes: partes, pantallas: pantallas, reason: reason, steps: steps, check: check, notice: notice, traps: traps, strip: strip, exQuestion: exQuestion, tableQuestion: tableQuestion, forms: forms, smallTable: smallTable };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Lezione = api;
 })(this);

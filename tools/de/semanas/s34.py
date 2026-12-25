@@ -45,7 +45,7 @@ WEEK = {
         "parts": [
             {"h": "Aunque: obwohl, trotzdem, trotz", "blocks": [0, 1, 2]},
             {"h": "Causa y consecuencia", "blocks": [3, 4, 5]},
-            {"h": "El verbo según el conector", "blocks": [6, 7, 8]},
+            {"h": "El verbo según el conector", "blocks": [6, 7, 8, 9]},
         ],
         "blocks": [
             {
@@ -219,6 +219,81 @@ WEEK = {
                       why="Lo hizo él y no lo sabía yo: con dos sujetos va *ohne dass*. *ohne es zu wissen* sería «sin saberlo él»."),
                 ],
             },
+            {
+             "h": "«Depende»: es kommt darauf an, abhängen von, je nachdem",
+             "r": "«Depende», solo, como respuesta: ***Es kommt darauf an.*** Si decís **de qué** depende: ***abhängen von*** + Dativ (*Das hängt vom Wetter ab*). Y para unir dos cosas, «según cómo…»: ***je nachdem***, con una pregunta detrás (*wie, wann, ob*) y el verbo al final.",
+             "table": {
+              "head": [
+               "Castellano",
+               "Alemán",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "Depende.",
+                "Es kommt darauf an.",
+                "Kommst du mit? – Es kommt darauf an."
+               ],
+               [
+                "depende de algo",
+                "abhängen von + Dat.",
+                "Der Preis hängt von der Größe ab."
+               ],
+               [
+                "depende de si…",
+                "es hängt davon ab, ob …",
+                "Es hängt davon ab, ob ich Zeit habe."
+               ],
+               [
+                "según cómo, según cuándo",
+                "je nachdem, wie / wann / ob …",
+                "Wir gehen, je nachdem, wie das Wetter ist."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "*Es kommt darauf an*, wann ihr fahrt.",
+               "Depende de cuándo salgan ustedes."
+              ],
+              [
+               "Der Preis *hängt von* der Größe *ab*.",
+               "El precio depende del tamaño."
+              ],
+              [
+               "Ich nehme das Rad oder den Bus, *je nachdem*, wie das Wetter ist.",
+               "Voy en bici o en colectivo, según cómo esté el tiempo."
+              ],
+              [
+               "Das *hängt* nur *von dir ab*.",
+               "Eso depende solo de vos."
+              ]
+             ],
+             "warn": "Cada verbo con la suya, y ninguna es el «de» que uno espera: *abhängen **von***, *ankommen **auf***. «Depende de vos» es *Das hängt **von dir** ab* o *Es kommt **auf dich** an*.",
+             "tip": "*je nachdem* no va nunca solo con un sustantivo: siempre lo sigue una pregunta, *je nachdem, **wie** …*, *je nachdem, **ob** …*",
+             "q": [
+              {
+               "prompt": "Te invitan y todavía no sabés. «Depende.»",
+               "answer": "Es kommt darauf an.",
+               "options": [
+                "Es kommt darauf an.",
+                "Es hängt ab.",
+                "Es hängt von."
+               ],
+               "why": "Como respuesta sola: *Es kommt darauf an*. *Abhängen* necesita decir de qué."
+              },
+              {
+               "prompt": "«Según cómo esté el tiempo…»",
+               "answer": "je nachdem, wie das Wetter ist",
+               "options": [
+                "je nachdem, wie das Wetter ist",
+                "je nachdem das Wetter",
+                "es kommt an das Wetter"
+               ],
+               "why": "*Je nachdem* va con una pregunta detrás: *wie, wann, ob*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -341,5 +416,13 @@ WEEK = {
         cz(2, "Escribí el adjetivo con su terminación.", "Viele Menschen haben ___ Vorurteile. (alt)", "alte", note="Repaso de la semana 19: sin artículo, el adjetivo lleva la terminación que tendría el artículo: plural en acusativo (*die*) → *alte Vorurteile*."),
         tr(2, "En Alemania se habla mucho de la inmigración.", "In Deutschland wird viel über Einwanderung gesprochen.", ["In Deutschland wird viel über Einwanderung gesprochen.", "In Deutschland wird viel über die Einwanderung gesprochen.", "Es wird in Deutschland viel über Einwanderung gesprochen.", "Es wird in Deutschland viel über die Einwanderung gesprochen.", "In Deutschland spricht man viel über Einwanderung.", "In Deutschland spricht man viel über die Einwanderung."], "Repaso de las semanas 22 y 27: «se habla» → pasiva sin sujeto, siempre en singular: *wird … gesprochen*. Y «hablar de» = *sprechen über* + acusativo."),
         cz(2, "Escribí el artículo definido (el, la, los).", "Wegen ___ Krieges mussten viele Menschen ihre Heimat verlassen.", "des", note="Repaso de la semana 26: *wegen* + genitivo; *der Krieg* → *des Krieges*, con -es."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Kommst du morgen mit? – Es kommt darauf ___, wie lange ich arbeite.", "an", ["an", "ab", "auf"], "«Depende» → *es kommt darauf **an***."),
+        ch(2, "Elegí la forma correcta.", "Der Preis hängt ___ der Größe ab.", "von", ["von", "auf", "an"], "*Abhängen* va con ***von***."),
+        ch(2, "Elegí la forma correcta.", "Ich nehme das Rad oder den Bus, je ___, wie das Wetter ist.", "nachdem", ["nachdem", "desto", "mehr"], "«Según cómo» → *je nachdem, wie*."),
+        cz(2, "Completá.", "Das hängt vom Wetter ___. (depende)", "ab", note="*abhängen*: el *ab* se va al final."),
+        cz(2, "Completá.", "Es kommt ___ an, ob er Zeit hat. (depende)", "darauf", note="*Ankommen **auf*** → *darauf*."),
+        tr(2, "Depende de vos.", "Das hängt von dir ab", accept=["Das hängt von dir ab", "Es hängt von dir ab", "Das kommt auf dich an", "Es kommt auf dich an"], note="*Abhängen **von** dir*, o *ankommen **auf** dich*."),
+        fx(2, "Das hängt auf dem Wetter ab.", "auf dem", "vom", "preposicion", "*Abhängen* va con *von*: *vom Wetter*."),
     ],
 }

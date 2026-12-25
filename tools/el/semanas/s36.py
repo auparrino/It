@@ -24,7 +24,7 @@ WEEK = {
         "parts": [
             {"h": "Prefijos: ξανα-, ξε-, συν-, προ-, υπερ-, αντι-", "blocks": [0, 1]},
             {"h": "Sufijos de sustantivos: -τής / -τρια, -ση, -μός, -τητα", "blocks": [2, 3, 4]},
-            {"h": "Adjetivos, diminutivos y compuestos", "blocks": [5, 6, 7]},
+            {"h": "Adjetivos, diminutivos y compuestos", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -251,6 +251,72 @@ WEEK = {
                       why="*ιστός* es la red y *σελίδα*, la página: la red va adelante."),
                 ],
             },
+            {
+             "h": "Ξοδεύω, καταναλώνω, σπαταλάω: los tres «gastar»",
+             "r": "La plata va con **ξοδεύω**: *Ξόδεψα πενήντα ευρώ.* Lo que se acaba al usarlo, luz, agua o nafta, con **καταναλώνω**: *Το ψυγείο καταναλώνει πολύ ρεύμα.* Y si es al divino botón, plata o tiempo, **σπαταλάω**: *Μη σπαταλάς τον χρόνο σου!*",
+             "table": {
+              "head": [
+               "Griego",
+               "Qué se gasta",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "ξοδεύω",
+                "plata",
+                "Ξοδεύει πολλά σε ρούχα."
+               ],
+               [
+                "καταναλώνω",
+                "luz, agua, nafta",
+                "Καταναλώνουμε πολύ νερό."
+               ],
+               [
+                "σπαταλάω",
+                "algo, y al divino botón",
+                "Σπατάλησε όλα τα λεφτά του."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Πόσα *ξόδεψες* στο ταξίδι;",
+               "¿Cuánto gastaste en el viaje?"
+              ],
+              [
+               "Το παλιό αυτοκίνητο *καταναλώνει* πολλή βενζίνη.",
+               "El auto viejo gasta mucha nafta."
+              ],
+              [
+               "Μη *σπαταλάς* το νερό!",
+               "¡No desperdicies el agua!"
+              ]
+             ],
+             "warn": "Gastar plata **en** algo va con *σε* o con *για*: *Ξόδεψα εκατό ευρώ σε βιβλία*. Hablando, de un auto también se dice *καίει*, «quema»: *Καίει πολλή βενζίνη.*",
+             "tip": "*καταναλώνω* es «consumir», y *ο καταναλωτής*, el consumidor de las publicidades.",
+             "q": [
+              {
+               "prompt": "«Gasté cien euros» es…",
+               "answer": "Ξόδεψα εκατό ευρώ.",
+               "options": [
+                "Ξόδεψα εκατό ευρώ.",
+                "Κατανάλωσα εκατό ευρώ.",
+                "Κέρδισα εκατό ευρώ."
+               ],
+               "why": "Es plata: *ξοδεύω*. *Κέρδισα* es «gané»."
+              },
+              {
+               "prompt": "«¡No pierdas el tiempo!» es…",
+               "answer": "Μη σπαταλάς τον χρόνο σου!",
+               "options": [
+                "Μη σπαταλάς τον χρόνο σου!",
+                "Μην καταναλώνεις τον χρόνο σου!",
+                "Μην παραγγέλνεις τον χρόνο σου!"
+               ],
+               "why": "Gastarlo al divino botón: *σπαταλάω*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -350,6 +416,11 @@ WEEK = {
         tr(2, "Necesito tu contraseña para descargar el archivo.", "Χρειάζομαι τον κωδικό σου για να κατεβάσω το αρχείο.", ["Χρειάζομαι τον κωδικό σου, για να κατεβάσω το αρχείο.", "Μου χρειάζεται ο κωδικός σου για να κατεβάσω το αρχείο."], "«La contraseña» es masculina en griego: *ο κωδικός*, y como objeto, *τον κωδικό*. «Descargar» es *κατεβάζω* (bajar), y después de *για να*, *κατεβάσω*."),
         ty(2, "Pasá los animales al diminutivo (fijate en el artículo).", "Ο σκύλος και η γάτα παίζουν στον κήπο.", "Το σκυλάκι και η γατούλα παίζουν στον κήπο.", ["το σκυλάκι και η γατούλα παίζουν στον κήπο", "Το σκυλάκι και η γατούλα παίζουν στον κήπο"], "Con -άκι, *ο σκύλος* se vuelve neutro: *το σκυλάκι*. *η γάτα* con -ούλα sigue femenina: *η γατούλα*."),
         fx(2, "Ο σκυλάκι του γείτονα είναι πολύ γλυκό.", "Ο", "Το", "genero", "Con -άκι, todo es neutro: *το σκυλάκι*, aunque *ο σκύλος* sea masculino. Fijate que *γλυκό* ya está en neutro."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Χθες ___ εκατό ευρώ στην αγορά.", "ξόδεψα", ["ξόδεψα", "κατανάλωσα", "έκλεισα"], "Es plata → *ξοδεύω*."),
+        ch(2, "Elegí la forma correcta.", "Το εργοστάσιο ___ τεράστιες ποσότητες ενέργειας.", "καταναλώνει", ["καταναλώνει", "πληρώνει", "κερδίζει"], "La energía se acaba al usarla → *καταναλώνω*."),
+        ch(2, "Elegí la forma correcta.", "Μη ___ τον χρόνο σου με αυτό το παιχνίδι!", "σπαταλάς", ["σπαταλάς", "κερδίζεις", "πληρώνεις"], "Al divino botón → *σπαταλάω*."),
+        cz(2, "Completá.", "Πόσα λεφτά ___ στο ταξίδι; (gastaste)", "ξόδεψες", note="Es plata → *ξοδεύω*, aoristo *ξόδεψες*."),
     ],
     "lecturas": [
         {

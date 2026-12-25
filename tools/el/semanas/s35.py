@@ -24,7 +24,7 @@ WEEK = {
         "parts": [
             {"h": "Aunque, mientras que, sin embargo: la concesión", "blocks": [0, 1, 2]},
             {"h": "Salvo que, siempre que: la condición", "blocks": [3, 4]},
-            {"h": "Para que, tan… que, por lo tanto: finalidad y consecuencia", "blocks": [5, 6, 7]},
+            {"h": "Para que, tan… que, por lo tanto: finalidad y consecuencia", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -232,6 +232,72 @@ WEEK = {
                       why="La pareja es *Όσο… τόσο…*, como «cuanto más… más…»."),
                 ],
             },
+            {
+             "h": "Αντί να, αντί για, προκειμένου να: en vez de, con el fin de",
+             "r": "«En vez de» son dos. Si sigue un verbo, **αντί να**, con el tema de *θα*: *Αντί να κοιμηθεί, βγήκε έξω.* Si sigue una cosa, **αντί για** + acusativo: *Πήρα τσάι αντί για καφέ.* Y en los diarios, **προκειμένου να** es un «para» de traje, «con el fin de»: *προκειμένου να μειωθούν οι τιμές.*",
+             "table": {
+              "head": [
+               "Griego",
+               "Castellano",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "αντί να + verbo",
+                "en vez de hacer",
+                "Αντί να πάρει ταξί, πήγε με τα πόδια."
+               ],
+               [
+                "αντί για + cosa",
+                "en lugar de una cosa",
+                "Ήπια νερό αντί για κρασί."
+               ],
+               [
+                "προκειμένου να",
+                "con el fin de",
+                "Έκλεισαν τον δρόμο προκειμένου να γίνουν έργα."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "*Αντί να* διαβάζει, κοιτάει το κινητό.",
+               "En vez de estudiar, mira el celular."
+              ],
+              [
+               "Θέλω ψάρι *αντί για* κρέας.",
+               "Quiero pescado en vez de carne."
+              ],
+              [
+               "Συναντήθηκαν *προκειμένου να* βρουν λύση.",
+               "Se reunieron con el fin de encontrar una solución."
+              ]
+             ],
+             "warn": "El castellano dice «en vez **de**» para todo. En griego el *από* no entra: *αντί να* con un verbo, *αντί για* con una cosa.",
+             "tip": "*αντί* es el «anti-» de «antídoto»: algo que se pone enfrente de otra cosa, en su lugar.",
+             "q": [
+              {
+               "prompt": "«En vez de llamar, vino» es…",
+               "answer": "Αντί να τηλεφωνήσει, ήρθε.",
+               "options": [
+                "Αντί να τηλεφωνήσει, ήρθε.",
+                "Αντί για τηλεφωνήσει, ήρθε.",
+                "Αντί από τηλεφωνήσει, ήρθε."
+               ],
+               "why": "Sigue un verbo: *αντί να*."
+              },
+              {
+               "prompt": "«Tomé té en vez de café» es…",
+               "answer": "Ήπια τσάι αντί για καφέ.",
+               "options": [
+                "Ήπια τσάι αντί για καφέ.",
+                "Ήπια τσάι αντί να καφέ.",
+                "Ήπια τσάι προκειμένου καφέ."
+               ],
+               "why": "Sigue una cosa: *αντί για*, y va en acusativo, *καφέ*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -430,6 +496,12 @@ WEEK = {
            ["Ήταν τόσο κουρασμένη που δεν μπορούσε να περπατήσει."]),
         di(2, "Πρέπει να μειώσουμε τα σκουπίδια για να προστατέψουμε το περιβάλλον.",
            note="*μειώσουμε* con ει y ω; *σκουπίδια* con ου; *προστατέψουμε* con ψ; *περιβάλλον* con dos λ."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "___ πάρει ταξί, πήγε με τα πόδια.", "Αντί να", ["Αντί να", "Αντί για", "Εκτός από"], "Sigue un verbo, *πάρει* → *αντί να*."),
+        ch(2, "Elegí la forma correcta.", "Ήπια νερό ___ κρασί.", "αντί για", ["αντί για", "αντί να", "προκειμένου να"], "Sigue una cosa → *αντί για*."),
+        cz(2, "Completá.", "Έμεινε στο σπίτι ___ να έρθει μαζί μας. (en vez de)", "αντί", note="*Αντί να* + verbo: en vez de venir."),
+        ch(2, "Elegí la forma correcta.", "Έκλεισαν τον δρόμο ___ γίνουν έργα.", "προκειμένου να", ["προκειμένου να", "αντί για", "παρόλο που"], "Es la finalidad, en lengua de diario → *προκειμένου να*."),
+        cz(2, "Completá.", "Θέλω ψάρι αντί ___ κρέας.", "για", note="Una cosa en lugar de otra → *αντί για*."),
     ],
     "lecturas": [
         {

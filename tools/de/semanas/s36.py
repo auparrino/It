@@ -45,7 +45,7 @@ WEEK = {
         "parts": [
             {"h": "Reconocer el atributo extendido", "blocks": [0, 1]},
             {"h": "Del participio a la relativa", "blocks": [2, 3, 4]},
-            {"h": "De la relativa al participio", "blocks": [5, 6]},
+            {"h": "De la relativa al participio", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -183,6 +183,171 @@ WEEK = {
                       why="*zurückgehen* es bajar: *der Rückgang* es la baja. *verzeichnen* es registrar."),
                 ],
             },
+            {
+             "h": "Dejar: lassen, verlassen, aufhören",
+             "r": "«Dejar» se reparte entre tres. ***lassen***: permitir algo, o no tocarlo (*Lass mich schlafen!*). ***verlassen***: irse de un lugar o de una persona (*Sie verlässt das Haus*). ***aufhören***: dejar **de** hacer algo (*Er hört auf zu rauchen*).",
+             "table": {
+              "head": [
+               "Verbo",
+               "Cuándo",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "lassen",
+                "permitir, no tocar",
+                "Lass das Licht an!"
+               ],
+               [
+                "liegen lassen",
+                "olvidarse algo",
+                "Ich habe den Schirm im Bus liegen lassen."
+               ],
+               [
+                "verlassen",
+                "irse, abandonar",
+                "Er hat Berlin verlassen."
+               ],
+               [
+                "aufhören zu, mit",
+                "dejar de",
+                "Hör auf zu schreien!"
+               ],
+               [
+                "sich verlassen auf",
+                "contar con alguien",
+                "Du kannst dich auf mich verlassen."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Meine Eltern *lassen* mich allein reisen.",
+               "Mis papás me dejan viajar solo."
+              ],
+              [
+               "Sie hat das Büro um sechs *verlassen*.",
+               "Dejó la oficina a las seis."
+              ],
+              [
+               "Es hat *aufgehört* zu regnen.",
+               "Dejó de llover."
+              ],
+              [
+               "Auf Anna kann man sich *verlassen*.",
+               "Con Anna se puede contar."
+              ]
+             ],
+             "warn": "*sich verlassen auf* es casi lo contrario de *verlassen*: *Ich verlasse dich*, te dejo; *Ich verlasse mich auf dich*, cuento con vos.",
+             "tip": "Si en castellano hay un «dejar **de**», siempre es *aufhören*: *aufhören zu arbeiten*, *mit dem Rauchen aufhören*.",
+             "q": [
+              {
+               "prompt": "«Dejó la ciudad en 2010.»",
+               "answer": "Er hat die Stadt 2010 verlassen.",
+               "options": [
+                "Er hat die Stadt 2010 verlassen.",
+                "Er hat die Stadt 2010 gelassen.",
+                "Er hat 2010 mit der Stadt aufgehört."
+               ],
+               "why": "Se fue de un lugar: *verlassen*."
+              },
+              {
+               "prompt": "«¡Dejá de gritar!»",
+               "answer": "Hör auf zu schreien!",
+               "options": [
+                "Hör auf zu schreien!",
+                "Lass zu schreien!",
+                "Verlass zu schreien!"
+               ],
+               "why": "Es «dejar **de**»: *aufhören zu*, con el *auf* separado."
+              }
+             ]
+            },
+            {
+             "h": "Zu Hause angekommen, …: el participio que abre la oración",
+             "r": "Un participio con sus compañeros reemplaza a toda una subordinada, como en castellano: *Zu Hause angekommen, rief er an* («llegado a casa, llamó»). El participio va **al final** de su grupo y sin terminación. Como el grupo ocupa el primer lugar, después de la coma viene **el verbo**.",
+             "table": {
+              "head": [
+               "Qué dice",
+               "Alemán",
+               "Castellano"
+              ],
+              "rows": [
+               [
+                "eso ya pasó: Partizip II",
+                "In Köln angekommen, …",
+                "una vez llegado a Colonia…"
+               ],
+               [
+                "al mismo tiempo: Partizip I",
+                "Laut lachend, …",
+                "riéndose fuerte…"
+               ],
+               [
+                "fórmula",
+                "ehrlich gesagt",
+                "la verdad, sinceramente"
+               ],
+               [
+                "fórmula",
+                "kurz gesagt",
+                "en pocas palabras"
+               ],
+               [
+                "fórmula",
+                "genau genommen",
+                "en rigor"
+               ],
+               [
+                "fórmula",
+                "abgesehen von + Dat.",
+                "aparte de"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "*In Köln angekommen*, suchte sie sofort ein Hotel.",
+               "Una vez llegada a Colonia, buscó enseguida un hotel."
+              ],
+              [
+               "*Vom Lärm geweckt*, stand er auf.",
+               "Despertado por el ruido, se levantó."
+              ],
+              [
+               "*Ehrlich gesagt* gefällt mir das Bild nicht.",
+               "La verdad, el cuadro no me gusta."
+              ],
+              [
+               "*Abgesehen vom Wetter* war der Urlaub schön.",
+               "Aparte del tiempo, las vacaciones estuvieron lindas."
+              ]
+             ],
+             "warn": "El que hace las dos cosas es **el mismo**. *Zu Hause angekommen, klingelte das Telefon* dice que el que llegó a casa fue el teléfono. Si son dos, *Als ich zu Hause ankam, klingelte das Telefon*.",
+             "tip": "Al hablar casi no se usa, salvo las fórmulas: *ehrlich gesagt* y *kurz gesagt* se oyen todos los días.",
+             "q": [
+              {
+               "prompt": "«Llegado a casa, la llamó.»",
+               "answer": "Zu Hause angekommen, rief er sie an.",
+               "options": [
+                "Zu Hause angekommen, rief er sie an.",
+                "Zu Hause angekommen, er rief sie an.",
+                "Angekommen zu Hause, er sie anrief."
+               ],
+               "why": "El grupo ocupa el primer lugar: después de la coma, el verbo."
+              },
+              {
+               "prompt": "«La verdad, estoy cansado.»",
+               "answer": "Ehrlich gesagt bin ich müde.",
+               "options": [
+                "Ehrlich gesagt bin ich müde.",
+                "Ehrlich sagend bin ich müde.",
+                "Ehrlich sagen bin ich müde."
+               ],
+               "why": "Ya está dicho: Partizip II, *gesagt*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -273,5 +438,21 @@ WEEK = {
         cz(2, "Escribí *deshalb*, *weil* o *denn*.", "Die Stichprobe war sehr klein, ___ sind die Ergebnisse nicht sicher.", "deshalb", note="Repaso de la semana 34: el verbo (*sind*) viene enseguida → un adverbio en posición 1: *deshalb*. Con *weil* el verbo iría al final, y *denn* da la causa, no la consecuencia."),
         tr(2, "El estudio fue hecho por una universidad.", "Die Studie wurde von einer Universität durchgeführt.", ["Die Studie wurde von einer Universität durchgeführt.", "Die Studie wurde von einer Universität gemacht.", "Die Studie wurde von einer Uni durchgeführt.", "Die Studie wurde von einer Uni gemacht.", "Die Studie ist von einer Universität durchgeführt worden.", "Die Studie ist von einer Universität gemacht worden.", "Die Studie ist von einer Uni durchgeführt worden.", "Die Studie ist von einer Uni gemacht worden."], "Repaso de la semana 27: «por» + quien lo hace → *von* + dativo: *von einer Universität*. No *durch*, que es para la causa o el medio."),
         cz(2, "Escribí *hätte* o *wäre*.", "Ohne die Studie ___ niemand das Problem bemerkt.", "hätte", note="Repaso de la semana 30: *bemerken* hace el Perfekt con *haben* → *hätte … bemerkt*."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Er hat vor drei Jahren ___ zu rauchen.", "aufgehört", ["aufgehört", "gelassen", "verlassen"], "«Dejar **de** fumar» → *aufhören zu*."),
+        ch(2, "Elegí la forma correcta.", "Sie hat ihre Heimat mit zwanzig ___.", "verlassen", ["verlassen", "gelassen", "aufgehört"], "Se fue de un lugar → *verlassen*."),
+        ch(2, "Elegí la forma correcta.", "Meine Eltern haben mich nie allein reisen ___.", "lassen", ["lassen", "verlassen", "aufhören"], "Permitir → *lassen*. Con otro infinitivo queda *lassen*, no *gelassen*."),
+        cz(2, "Completá.", "Du kannst dich auf mich ___. (contar conmigo)", "verlassen", note="*Sich verlassen auf*: contar con alguien. Casi lo contrario de *verlassen*."),
+        cz(2, "Completá.", "___ bitte auf zu schreien! (dejar de, a un amigo)", "Hör", note="*Aufhören* se parte: *Hör … auf*."),
+        tr(2, "Dejó de llover.", "Es hat aufgehört zu regnen", note="«Dejar **de**» → *aufhören zu*."),
+        fx(2, "Er hat gestern seine Freundin gelassen.", "gelassen", "verlassen", "adjetivo", "A una pareja se la deja con *verlassen*: uno se va."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "In Berlin ___, suchte er sofort ein Hotel.", "angekommen", ["angekommen", "ankommend", "ankommen"], "Primero llegó, después buscó → Partizip II."),
+        ch(2, "Elegí la forma correcta.", "Zu Hause angekommen, ___ ihre Mutter an.", "rief sie", ["rief sie", "sie rief", "sie anrief"], "El grupo ocupa el primer lugar → después, el verbo."),
+        ch(2, "Elegí la forma correcta.", "Ehrlich ___ gefällt mir der Film nicht.", "gesagt", ["gesagt", "sagend", "sagen"], "Ya está dicho → *gesagt*."),
+        cz(2, "Completá.", "Abgesehen ___ Wetter war der Urlaub schön. (aparte del)", "vom", note="*Abgesehen **von*** + dativo: *vom*."),
+        cz(2, "Completá.", "Kurz ___: Es war ein Erfolg! (en pocas palabras)", "gesagt", note="*Kurz gesagt*, como *ehrlich gesagt*."),
+        tr(2, "La verdad, no tengo ganas.", "Ehrlich gesagt habe ich keine Lust", accept=["Ehrlich gesagt habe ich keine Lust", "Ehrlich gesagt, habe ich keine Lust", "Ehrlich gesagt, ich habe keine Lust"], note="*Ehrlich gesagt* ocupa el primer lugar, y sigue el verbo."),
+        fx(2, "In Wien angekommen, sie rief sofort an.", "sie rief", "rief sie", "orden", "Después del grupo, el verbo: *rief sie*."),
     ],
 }

@@ -91,6 +91,8 @@ def build():
         parts = [{"h": p["h"], "blocks": list(p["blocks"]), "items": []} for p in lesson["parts"]]
         ids = []
         for k, it in enumerate(w["items"], 1):
+            if it is None:        # uno que se sacó: los demás conservan su número
+                continue
             if it["type"] not in TYPES:
                 raise SystemExit("semana %d, ejercicio %d: tipo %r" % (n, k, it["type"]))
             iid = "de%02d-%03d" % (n, k)

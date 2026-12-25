@@ -301,7 +301,10 @@
   function mk(s) { return H ? H.mk(s) : String(s == null ? "" : s); }
   function lang(s) { return '<span lang="' + esc(H && H.tts ? H.tts() : "") + '">' + mk(s) + "</span>"; }
   function semana() { return Math.min(H.state().unlocked || 1, 52); }
-  function dibujo(e, k, clase) { return root.Vinetas ? root.Vinetas.verbo(e.es[k], clase) : ""; }
+  // each verb in a sentence of every day, never a picture of it («saber», «querer» have none that is honest)
+  var DICHO = { ir: "**voy** al cine", venir: "**vengo** para acá", ver: "**veo** el mar", poder: "**puedo** ir", poner: "**pongo** la mesa", dar: "**doy** las gracias", decir: "**digo** la verdad", "tener que": "**tengo que** ir",
+    conocer: "**conozco** a Ana", saber: "**sé** dónde vive", ser: "**soy** de acá", volverse: "**se puso** nervioso", querer: "**quiero** un café", beber: "**tomo** agua", entrar: "**entro** a casa", salir: "**salgo** de casa", encontrar: "**encontré** la llave" };
+  function dibujo(e, k, clase) { return root.Vinetas && DICHO[e.es[k]] ? root.Vinetas.verbo("=" + DICHO[e.es[k]], clase) : ""; }
   /* In the correction, the two verbs side by side: the one put and the one that goes,
      each with its picture, its form and its Spanish. */
   function pares(it, given) {
@@ -382,11 +385,11 @@
       var r = st[e.id] || {}, ok = e.week <= wk;
       return '<button class="ep' + (r.pct >= 80 && r.n > 1 ? " done" : "") + '" data-enr="' + e.id + '"><span class="e">' + (ok ? "🧶" : "📖") + "</span><span><b>" + lang(titulo(e)) + '</b><span class="muted">' + esc(e.sub || e.es.join(" · ")) + (r.n ? " · mejor: " + r.pct + " %" : "") + (ok ? "" : " · para leer ya; se practica desde la semana " + e.week) + "</span></span></button>";
     }, con = D.filter(function (e) { return e.c; });
-    return (con.length ? '<h3>Distinto del castellano</h3><p class="muted">Lo que acá se dice de otra manera: una pregunta para decidir, un dibujo por respuesta y una ronda.</p><div class="eps">' + con.map(fila).join("") + "</div>" : "") +
+    return (con.length ? '<h3>Distinto del castellano</h3><p class="muted">Lo que acá se dice de otra manera: una pregunta para decidir, un ejemplo por respuesta y una ronda.</p><div class="eps">' + con.map(fila).join("") + "</div>" : "") +
       '<h3>Verbos que se parecen</h3><p class="muted">Juntos, con el castellano debajo y dos o tres claves. Si la app nota que confundís otros dos, te arma el suyo.</p><div class="eps">' + D.filter(function (e) { return !e.c; }).map(fila).join("") + "</div>";
   }
 
-  var api = { DATA: D, byId: byId, formas: formas, cual: cual, rivales: rivales, rotulo: rotulo, porque: porque, pista: pista, entre: entre, pares: pares, vineta: vineta, castellano: castellano, semanaT: semanaT, sesion: sesion, reviewItem: reviewItem, nota: nota, aviso: aviso, auto: auto, hecha: hecha, de: de,
+  var api = { DATA: D, DICHO: DICHO, byId: byId, formas: formas, cual: cual, rivales: rivales, rotulo: rotulo, porque: porque, pista: pista, entre: entre, pares: pares, vineta: vineta, castellano: castellano, semanaT: semanaT, sesion: sesion, reviewItem: reviewItem, nota: nota, aviso: aviso, auto: auto, hecha: hecha, de: de,
     titulo: titulo, render: render, wire: wire, card: card, list: list, init: function (h) { H = h; if (X) X.init({ esc: esc, mk: mk, lang: lang }); } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Enredos = api;

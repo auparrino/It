@@ -156,7 +156,7 @@ def check_lesson(week, lesson):
     blocks = lesson.get("blocks") or []
     if len(blocks) < 3:
         bad.append("semana %s: solo %d bloques" % (week, len(blocks)))
-    known = {"h", "r", "table", "ex", "warn", "tip", "more", "q", "qq"}
+    known = {"h", "r", "table", "ex", "warn", "tip", "more", "q", "qq", "leer"}
     for i, b in enumerate(blocks, 1):
         for q in (b.get("q") or []) + (b.get("qq") or []):
             if q.get("answer") not in (q.get("options") or []) or len(set(q.get("options") or [])) != 3:
@@ -216,7 +216,8 @@ def check_item(it):
 def main():
     lessons = load_lessons()
     vocab = load_vocab()
-    authored = load_authored()
+    import regional
+    authored = regional.aplicar(load_authored(), lessons)
     problems = []
     for it in authored:
         problems += check_item(it)

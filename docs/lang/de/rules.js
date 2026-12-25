@@ -656,7 +656,7 @@
         "de29-057": null, "de30-061": null, "de31-056": null, "de32-056": null, "de33-062": null, "de34-060": null, "de34-087": null,
         "de35-067": null, "de36-060": null, "de37-071": null, "de38-060": null, "de39-068": null, "de40-062": null, "de41-086": null,
         "de43-064": null, "de44-060": null, "de45-066": null, "de46-055": null, "de47-062": null, "de48-062": null, "de49-060": null,
-        "de50-061": null, "de51-056": null, "de52-055": null, "de52-079": null
+        "de50-061": null, "de52-055": null, "de52-079": null
       },
       // el auxiliar y el modal van con lo que cierra la oración, no con el posesivo
       place: function (w, s, o) {

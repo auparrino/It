@@ -34,7 +34,7 @@ WEEK = {
         "parts": [
             {"h": "Elegir y descartar", "blocks": [0, 1]},
             {"h": "Sumar y conceder", "blocks": [2, 3, 4]},
-            {"h": "Je mehr, desto besser", "blocks": [5, 6, 7]},
+            {"h": "Je mehr, desto besser", "blocks": [5, 6, 7, 8]},
         ],
         "blocks": [
             {
@@ -192,6 +192,86 @@ WEEK = {
                       why="*entweder* anuncia dos opciones, y la segunda viene con *oder*. *noch* es la pareja de *weder*."),
                 ],
             },
+            {
+             "h": "Pedir: bitten, bestellen, verlangen",
+             "r": "«Pedir» cambia según qué pedís. ***bitten um***: un favor, ayuda (*Ich bitte dich um Hilfe*); si pedís que alguien haga algo, *bitten … zu*. ***bestellen***: en el bar o por internet. ***verlangen***: exigir, o cobrar. Y si querés **saber** algo, no pedís, preguntás: ***fragen***.",
+             "table": {
+              "head": [
+               "Verbo",
+               "Cuándo",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "bitten um",
+                "un favor, ayuda",
+                "Sie bittet ihn um Hilfe."
+               ],
+               [
+                "bitten … zu",
+                "que alguien haga algo",
+                "Ich bitte Sie, leise zu sein."
+               ],
+               [
+                "bestellen",
+                "en el bar, por internet",
+                "Wir haben zwei Bier bestellt."
+               ],
+               [
+                "verlangen",
+                "exigir; cobrar",
+                "Er verlangt sein Geld zurück."
+               ],
+               [
+                "fragen",
+                "querer saber",
+                "Er fragt, wie spät es ist."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Darf ich Sie um einen Gefallen *bitten*?",
+               "¿Le puedo pedir un favor?"
+              ],
+              [
+               "Er hat mich *gebeten*, früher zu kommen.",
+               "Me pidió que viniera más temprano."
+              ],
+              [
+               "Möchten Sie schon *bestellen*?",
+               "¿Ya quieren pedir?"
+              ],
+              [
+               "Der Kunde *verlangt* eine Entschuldigung.",
+               "El cliente exige una disculpa."
+              ]
+             ],
+             "warn": "La persona va en acusativo: *Er hat **mich** gebeten*, aunque acá digamos «**me** pidió» como «me dio». Y «que viniera» se vuelve *zu* + infinitivo: *zu kommen*.",
+             "tip": "*bitte*, «por favor», sale de *bitten*: si a tu pedido le podés sumar un «por favor», va ése.",
+             "q": [
+              {
+               "prompt": "«Me pidió ayuda.»",
+               "answer": "Er hat mich um Hilfe gebeten.",
+               "options": [
+                "Er hat mich um Hilfe gebeten.",
+                "Er hat mich um Hilfe bestellt.",
+                "Er hat mich nach Hilfe gefragt."
+               ],
+               "why": "Un favor, con su «por favor»: *bitten um*."
+              },
+              {
+               "prompt": "«Pedimos dos cafés.» (en el bar)",
+               "answer": "Wir haben zwei Kaffee bestellt.",
+               "options": [
+                "Wir haben zwei Kaffee bestellt.",
+                "Wir haben zwei Kaffee gebeten.",
+                "Wir haben zwei Kaffee verlangt."
+               ],
+               "why": "Al mozo: *bestellen*. *Verlangt* sería golpeando la mesa."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -279,5 +359,13 @@ WEEK = {
         cz(2, "Escribí el relativo.", "Das ist der Studiengang, ___ ich gewählt habe.", "den", note="Repaso de la semana 24: en la relativa *der Studiengang* es lo que elegí, el objeto → acusativo masculino: *den*."),
         tr(2, "No pudo venir por la lluvia. (él)", "Wegen des Regens konnte er nicht kommen.", ["Wegen des Regens konnte er nicht kommen.", "Er konnte wegen des Regens nicht kommen.", "Er hat wegen des Regens nicht kommen können."], "Repaso de la semana 26: «por» + causa = *wegen* + genitivo: *des Regens*, con -s. Y el modal en pasado: *konnte*."),
         cz(2, "Escribí la preposición.", "Ich warte noch ___ eine Antwort der Universität.", "auf", note="Repaso de la semana 22: *warten auf* + acusativo. En castellano «espero una respuesta» va sin preposición; en alemán no se puede sacar."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Er hat mich um Hilfe ___.", "gebeten", ["gebeten", "gefragt", "bestellt"], "Un favor, con *um* → *bitten*, *gebeten*."),
+        ch(2, "Elegí la forma correcta.", "Guten Abend! Möchten Sie schon ___?", "bestellen", ["bestellen", "bitten", "verlangen"], "Lo dice el mozo → *bestellen*."),
+        ch(2, "Elegí la forma correcta.", "Der Kunde war wütend und ___ sein Geld zurück.", "verlangte", ["verlangte", "bestellte", "fragte"], "Lo exige → *verlangen*."),
+        cz(2, "Completá.", "Darf ich Sie ___ einen Gefallen bitten?", "um", note="*Bitten **um*** + acusativo."),
+        cz(2, "Completá.", "Sie hat ___ gebeten, leise zu sein. (a mí)", "mich", note="La persona va en acusativo: *mich*, nunca *mir*."),
+        tr(2, "Pedimos dos cafés. (en el bar)", "Wir haben zwei Kaffee bestellt", note="Al mozo → *bestellen*."),
+        fx(2, "Er hat mir gebeten, früher zu kommen.", "mir", "mich", "adjetivo", "*Bitten* lleva a la persona en acusativo: *mich*."),
     ],
 }

@@ -160,6 +160,18 @@ pack.LANGS.forEach(function (code) {
     var s4 = R.blockStats(b, { cards: {}, weekStats: {}, errLog: errLog });
     ok(s4.ko === 1, code + ": un error del registro con la forma «" + long + "» cuenta como fallo");
   }
+  // «floja»: what fails more often than not is not «practicada»; and its round
+  var sf = { cards: {}, weekStats: {}, unlocked: 20 };
+  R.record(sf, "b", b.id, true); R.record(sf, "b", b.id, false); R.record(sf, "b", b.id, false);
+  ok(R.blockStats(b, sf).status === "floja", code + ": 1 ✔ y 2 ✘ → floja, no practicada");
+  var solo = [1, 2, 3].map(function () { return { cat: "x", g: "", e: (long || "zz") + " bien" }; });
+  ok(R.blockStats(b, { cards: {}, weekStats: {}, errLog: solo }).status !== "floja", code + ": los errores del registro solos no la vuelven floja");
+  var WL = R.weakList(sf, 20);
+  ok(WL.weak.length === 1 && WL.weak[0].b.id === b.id && WL.never.every(function (o) { return o.b.week < 20; }),
+     code + ": la lista de lo flojo, y lo nunca probado sin la semana en curso");
+  var rid = "r:" + b.week + ":" + b.i;
+  R.roundDone(sf, [{ rule: rid, verdict: "giusto" }, { rule: rid, verdict: "quasi" }, { rule: rid, verdict: "sbagliato" }, { rule: rid, verdict: "giusto", retry: true }, { rule: "", verdict: "giusto" }]);
+  ok(sf.ref.b[b.id][0] === 3 && sf.ref.b[b.id][1] === 6, code + ": la ronda de lo flojo cuenta en su regla, y el reintento no");
   ok(state.ref && state.ref.b && state.ref.b[b.id][1] === 13, code + ": state.ref guarda los mini ejercicios");
 });
 

@@ -13,7 +13,7 @@
 (function (root) {
   "use strict";
   root.PREP_DATA = { dudosas: ["dai"], preps: [
-    { p: "di", vin: "p-de", week: 3, es: "de",
+    { p: "di", week: 3, es: "de",
       idea: "Une dos cosas: de quién es algo, de qué está hecho, de qué se habla, de qué ciudad sos.",
       caso: "",
       junta: [["il", "del"], ["lo", "dello"], ["l'", "dell'"], ["i", "dei"], ["gli", "degli"], ["la", "della"], ["le", "delle"]],
@@ -407,7 +407,7 @@
         { s: "Presto, il treno sta ___ partire!", a: "per", o: ["per", "a", "da"], u: 5,
           why: "A punto de salir: *stare per* + infinitivo." }
       ] },
-    { p: "tra / fra", vin: "p-entre", week: 9, es: "entre; dentro de",
+    { p: "tra / fra", week: 9, es: "entre; dentro de",
       idea: "En el medio: de dos cosas, de un grupo o del tiempo que falta. *tra* y *fra* son lo mismo.",
       caso: "",
       junta: [],
@@ -453,7 +453,7 @@
         { s: "Qual è la differenza ___ un caffè e un cappuccino?", a: "tra", o: ["tra", "per", "con"], u: 4,
           why: "*la differenza tra* una cosa y otra." }
       ] },
-    { p: "senza", vin: "rg-sin", week: 9, es: "sin",
+    { p: "senza", week: 9, es: "sin",
       idea: "Lo contrario de *con*: falta una cosa, una persona o una acción.",
       caso: "",
       junta: [],
@@ -535,7 +535,7 @@
         { s: "Mia figlia ha due anni e conta ___ cinque.", a: "fino a", o: ["fino a", "fino da", "fino in"], u: 3,
           why: "El número donde se detiene: *contare fino a*." }
       ] },
-    { p: "prima di / dopo", vin: "ya-antes", week: 9, es: "antes de / después de",
+    { p: "prima di / dopo", week: 9, es: "antes de / después de",
       idea: "El orden en el tiempo o en el camino. *prima* pide *di*; *dopo* va solo.",
       caso: "",
       junta: [],
@@ -587,7 +587,7 @@
         { s: "Torniamo a casa ___ cominci a piovere.", a: "prima che", o: ["prima che", "prima di", "dopo che"], u: 5,
           why: "La lluvia no somos nosotros: *prima che* + congiuntivo." }
       ] },
-    { p: "entro", vin: "ya-termino", week: 9, es: "a más tardar, antes de que termine",
+    { p: "entro", week: 9, es: "a más tardar, antes de que termine",
       idea: "El plazo: ese es el último momento, y antes también vale.",
       caso: "",
       junta: [],
@@ -626,7 +626,7 @@
         { s: "Non abbiamo molti soldi: dobbiamo restare ___ i cento euro.", a: "entro", o: ["entro", "da", "per"], u: 3,
           why: "Sin pasarse de esa cifra: *entro*." }
       ] },
-    { p: "verso", vin: "espera", week: 9, es: "hacia; a eso de",
+    { p: "verso", week: 9, es: "hacia; a eso de",
       idea: "Apunta a un lugar, a una hora o a una persona, sin decir que llega justo.",
       caso: "",
       junta: [],
@@ -665,7 +665,7 @@
         { s: "Lui guarda ___ me e sorride.", a: "verso di", o: ["verso di", "verso a", "verso da"], u: 3,
           why: "Con pronombre se suma *di*: *verso di me*." }
       ] },
-    { p: "sotto / sopra", vin: "p-debajo", week: 17, es: "abajo de / arriba de",
+    { p: "sotto / sopra", week: 17, es: "abajo de / arriba de",
       idea: "Más abajo o más arriba: de una cosa, de un número o de alguien que manda.",
       caso: "",
       junta: [],
@@ -709,7 +709,7 @@
         { s: "___ la dittatura i giornali non erano liberi.", a: "Sotto", o: ["Sotto", "Sopra", "Verso"], u: 4,
           why: "Quién mandaba: *sotto la dittatura*." }
       ] },
-    { p: "davanti a / dietro", vin: "p-delante", week: 17, es: "adelante de, frente a / detrás de",
+    { p: "davanti a / dietro", week: 17, es: "adelante de, frente a / detrás de",
       idea: "Adelante o atrás de algo. *davanti* pide *a*; *dietro* va solo.",
       caso: "",
       junta: [],
@@ -749,7 +749,7 @@
         { s: "___ pericolo il capitano resta calmo.", a: "Davanti al", o: ["Davanti al", "Davanti del", "Dietro del"], u: 3,
           why: "Cómo reacciona ante algo: *davanti a* + *il* = *davanti al*." }
       ] },
-    { p: "vicino a / lontano da", vin: "p-cerca", week: 17, es: "cerca de / lejos de",
+    { p: "vicino a / lontano da", week: 17, es: "cerca de / lejos de",
       idea: "La distancia. Cerca pide *a*, porque se acerca; lejos pide *da*, porque se aparta.",
       caso: "",
       junta: [],

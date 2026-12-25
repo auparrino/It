@@ -152,6 +152,8 @@ function measure(code) {
           });
         }
         (only || bl.map(function (_, i) { return i; })).forEach(function (i) {
+          // only to read (`leer`): asks nothing
+          if (bl[i].leer) { if (got[i]) note("bloquesSin", code + " s" + w.week + " b" + i + ": es para leer y pregunta"); return; }
           if (!got[i]) noQuiz[code + " s" + w.week + " b" + i + " «" + bl[i].h + "»"] = 1;
         });
       });

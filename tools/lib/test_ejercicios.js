@@ -150,7 +150,7 @@ pack.LANGS.forEach(function (code) {
   });
   ok(E.pausaItem(read, 5, function () { return 0.2; }) === null, code + ": la pausa la mitad de las veces no trae nada");
   var got = 0;
-  for (var i = 0; i < 40; i++) {
+  for (var i = 0; i < 160; i++) {   // with 40 it failed now and then by chance
     var it = E.pausaItem(read, 5);
     if (!it) continue;
     got++;
@@ -159,7 +159,7 @@ pack.LANGS.forEach(function (code) {
     if (it.type === "tiles") ok(it.tiles.join(" ") !== it.answer && it.tiles.slice().sort().join("|") === it.answer.split(/(?<=[.!?…])\s+/).sort().join("|") || it.tiles.length === 3,
       code + ": tres oraciones desordenadas");
   }
-  ok(got > 5, code + ": la pausa trae a veces un ítem de escritura (" + got + "/40)");
+  ok(got > 20, code + ": la pausa trae a veces un ítem de escritura (" + got + "/160)");
   ok(/Escritura guiada/.test(E.treinoHtml(read)), code + ": sección en Treino/Allena");
 });
 

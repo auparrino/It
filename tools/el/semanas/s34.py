@@ -27,7 +27,7 @@ WEEK = {
         "parts": [
             {"h": "Neutros en -ος y en -μα, femeninos en -η: el acento que se mueve", "blocks": [0, 1, 2]},
             {"h": "Masculinos en -έας y en -ής, femeninos en -ος", "blocks": [3, 4]},
-            {"h": "Adjetivos cultos: ακριβής y βαθύς", "blocks": [5, 6]},
+            {"h": "Adjetivos cultos: ακριβής y βαθύς", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -222,6 +222,91 @@ WEEK = {
                       why="Son dos palabras que se escriben igual: el femenino de *μακρύς* y el adverbio."),
                 ],
             },
+            {
+             "h": "Τεμπέλης, φαγάς, καφετής: cómo es la gente y de qué color",
+             "r": "Tres familias que se oyen todos los días. **-ης, -α, -ικο**, cómo es alguien: *τεμπέλης, τεμπέλα, τεμπέλικο* (vago), *ζηλιάρης* (celoso). **-άς, -ού, -άδικο**, el que hace algo de más: *φαγάς, φαγού* (comilón), *υπναράς, υπναρού* (dormilón). Y colores, en **-ής, -ιά, -ί**: *καφετής, καφετιά, καφετί* (marrón).",
+             "table": {
+              "head": [
+               "Él",
+               "Ella",
+               "Neutro",
+               "Ellos"
+              ],
+              "rows": [
+               [
+                "τεμπέλης",
+                "τεμπέλα",
+                "τεμπέλικο",
+                "τεμπέληδες"
+               ],
+               [
+                "ζηλιάρης",
+                "ζηλιάρα",
+                "ζηλιάρικο",
+                "ζηλιάρηδες"
+               ],
+               [
+                "φαγάς",
+                "φαγού",
+                "φαγάδικο",
+                "φαγάδες"
+               ],
+               [
+                "υπναράς",
+                "υπναρού",
+                "υπναράδικο",
+                "υπναράδες"
+               ],
+               [
+                "καφετής",
+                "καφετιά",
+                "καφετί",
+                "καφετιοί"
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Ο αδελφός μου είναι *υπναράς*.",
+               "Mi hermano es un dormilón."
+              ],
+              [
+               "Η γάτα μας είναι μεγάλη *φαγού*.",
+               "Nuestra gata es muy comilona."
+              ],
+              [
+               "Δεν είναι *τεμπέληδες*, είναι κουρασμένοι.",
+               "No son vagos, están cansados."
+              ],
+              [
+               "Φοράει μια *καφετιά* φούστα.",
+               "Lleva una pollera marrón."
+              ]
+             ],
+             "warn": "Este *-ης* no es el de *ακριβής*: aquel lleva el acento en la última y hace *ακριβείς*; este no lo lleva ahí y hace *οι τεμπέλη**δες***, con el **-δες** de *οι παππού**δες*** y *οι μπαμπά**δες***.",
+             "q": [
+              {
+               "prompt": "«Mi hermana es una dormilona» es…",
+               "answer": "Η αδελφή μου είναι υπναρού.",
+               "options": [
+                "Η αδελφή μου είναι υπναρού.",
+                "Η αδελφή μου είναι υπναράς.",
+                "Η αδελφή μου είναι υπναράδες."
+               ],
+               "why": "*-άς* es él, *-ού* es ella."
+              },
+              {
+               "prompt": "El plural de *ο τεμπέλης* es…",
+               "answer": "οι τεμπέληδες",
+               "options": [
+                "οι τεμπέληδες",
+                "οι τεμπέλες",
+                "τα τεμπέλικα"
+               ],
+               "why": "Los hombres en *-ης* hacen *-ηδες*. *Οι τεμπέλες* son ellas."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -321,6 +406,13 @@ WEEK = {
         ty(2, "Pasá todo al plural.", "Ο συγγενής μου είναι υγιής.", "Οι συγγενείς μου είναι υγιείς.", ["Οι συγγενείς μου είναι υγιείς"], note="Los dos hacen -είς: el sustantivo *συγγενείς* y el adjetivo *υγιείς*. Mismo molde."),
         fx(2, "Η θάλασσα είναι βαθύ εδώ.", "βαθύ", "βαθιά", "concordancia", "*η θάλασσα* es femenina: *βαθιά*. *βαθύ* es neutro."),
         di(2, "Ο δρόμος είναι μακρύς και η βαλίτσα βαριά.", note="*μακρύς* con υ y acento al final; *βαριά* con ι: la -ύ queda solo en el masculino y neutro singular."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Ο αδελφός μου είναι ___: κοιμάται ως το μεσημέρι!", "υπναράς", ["υπναράς", "υπναρού", "υπναράδες"], "Es él → *-άς*."),
+        ch(2, "Elegí la forma correcta.", "Η γάτα μας είναι πολύ ___: τρώει όλη μέρα!", "φαγού", ["φαγού", "φαγάς", "φαγάδες"], "Es ella → *-ού*."),
+        ch(2, "Elegí la forma correcta.", "Η Άννα δεν είναι ___, είναι κουρασμένη.", "τεμπέλα", ["τεμπέλα", "τεμπέλης", "τεμπέλικο"], "Es ella → *τεμπέλ**α***."),
+        cz(2, "Completá.", "Οι μαθητές δεν είναι ___, διαβάζουν πολύ. (τεμπέλης)", "τεμπέληδες", note="Ellos → *τεμπέλ**ηδες***."),
+        cz(2, "Completá.", "Φοράει μια ___ φούστα. (καφετής)", "καφετιά", note="*Η φούστα* es femenina → *-ιά*."),
+        fx(2, "Η Μαρία είναι λίγο τεμπέλης.", "τεμπέλης", "τεμπέλα", "genero", "Es ella: *τεμπέλα*."),
     ],
     "lecturas": [
         {

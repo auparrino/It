@@ -22,7 +22,7 @@ WEEK = {
         "parts": [
             {"h": "Se puede: sich lassen y -bar", "blocks": [0, 1, 2]},
             {"h": "Se puede o se debe: sein + zu, es gilt zu", "blocks": [3, 4]},
-            {"h": "man y cómo elegir", "blocks": [5, 6]},
+            {"h": "man y cómo elegir", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -180,6 +180,77 @@ WEEK = {
                       why="El sujeto es el libro y hay *sich*: es nuestro «se vende». No dice que haya que venderlo."),
                 ],
             },
+            {
+             "h": "Etwas geschenkt bekommen: la pasiva del que recibe",
+             "r": "El que **recibe** también puede ser el protagonista: ***bekommen*** + Partizip II al final. *Man schenkt **mir** ein Rad* → ***Ich** bekomme ein Rad geschenkt* (me regalan una bici). El que en la oración activa estaba en **dativo** pasa a ser el sujeto. Hablando se oye también *kriegen*.",
+             "table": {
+              "head": [
+               "Activa",
+               "Con bekommen",
+               "Castellano"
+              ],
+              "rows": [
+               [
+                "Man schenkt mir ein Rad.",
+                "Ich bekomme ein Rad geschenkt.",
+                "Me regalan una bici."
+               ],
+               [
+                "Man hat ihm den Weg erklärt.",
+                "Er hat den Weg erklärt bekommen.",
+                "Le explicaron el camino."
+               ],
+               [
+                "Man schickt uns die Tickets.",
+                "Wir bekommen die Tickets geschickt.",
+                "Nos mandan las entradas."
+               ],
+               [
+                "Man bezahlt ihr die Miete.",
+                "Sie bekommt die Miete bezahlt.",
+                "Le pagan el alquiler."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Zum Geburtstag habe ich eine Uhr *geschenkt bekommen*.",
+               "Para mi cumpleaños me regalaron un reloj."
+              ],
+              [
+               "Sie *bekommt* die Miete vom Amt *bezahlt*.",
+               "El alquiler se lo paga la oficina."
+              ],
+              [
+               "Er hat alles genau *erklärt bekommen*.",
+               "Le explicaron todo con detalle."
+              ]
+             ],
+             "warn": "No es la pasiva de *werden*: ahí el protagonista es la cosa. ***Das Rad** wird mir geschenkt*, pero ***ich** bekomme das Rad geschenkt*. *Ich werde ein Rad geschenkt* no existe.",
+             "tip": "Pensalo desde nuestro «**me lo** regalaron»: el «me» pasa a ser *ich*, y el «lo» sigue en acusativo.",
+             "q": [
+              {
+               "prompt": "«Me regalaron un libro.»",
+               "answer": "Ich habe ein Buch geschenkt bekommen.",
+               "options": [
+                "Ich habe ein Buch geschenkt bekommen.",
+                "Ich bin ein Buch geschenkt worden.",
+                "Ich habe ein Buch geschenkt."
+               ],
+               "why": "Recibís vos: *geschenkt bekommen*. La última dice que lo regalaste vos."
+              },
+              {
+               "prompt": "«Al paciente le explican todo.»",
+               "answer": "Der Patient bekommt alles erklärt.",
+               "options": [
+                "Der Patient bekommt alles erklärt.",
+                "Der Patient wird alles erklärt.",
+                "Dem Patienten bekommt alles erklärt."
+               ],
+               "why": "El que recibe es el sujeto, en nominativo: *der Patient bekommt*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -275,5 +346,13 @@ WEEK = {
            [a + " " + b for a in ("Das Fenster in meinem Zimmer lässt sich nicht öffnen.", "Das Fenster in meinem Zimmer lässt sich nicht mehr öffnen.", "Das Fenster meines Zimmers lässt sich nicht öffnen.", "Das Fenster in meinem Zimmer lässt sich nicht aufmachen.")
             for b in ("Die Heizung ist nicht reparierbar.", "Die Heizung ist nicht mehr reparierbar.", "Und die Heizung ist nicht reparierbar.", "Außerdem ist die Heizung nicht reparierbar.")],
            "*lässt sich nicht* + infinitivo al final = no se puede. *-bar* sobre la raíz del verbo: *reparieren → reparierbar*, y con *nicht* adelante (o *unreparierbar*, que casi no se usa)."),
+        # lo que piden los programas oficiales y no estaba
+        ch(2, "Elegí la forma correcta.", "Ich habe zum Geburtstag eine Uhr geschenkt ___.", "bekommen", ["bekommen", "geworden", "gewesen"], "El que recibe es *ich* → *bekommen*."),
+        ch(2, "Elegí la forma correcta.", "___ bekommt die Miete vom Amt bezahlt.", "Er", ["Er", "Ihm", "Ihn"], "El que recibe pasa a ser el sujeto → nominativo."),
+        ch(2, "Elegí la forma correcta.", "Er hat den Weg genau ___ bekommen.", "erklärt", ["erklärt", "erklären", "erklärend"], "*Bekommen* + Partizip II → *erklärt*."),
+        cz(2, "Completá.", "Wir bekommen die Tickets per Post ___. (schicken)", "geschickt", note="*Bekommen* + Partizip II al final."),
+        cz(2, "Completá.", "Der Patient ___ jeden Tag alles erklärt. (le explican)", "bekommt", note="El que recibe la explicación es el sujeto → *bekommt*."),
+        tr(2, "Me regalaron una bici. (con *bekommen*)", "Ich habe ein Fahrrad geschenkt bekommen", accept=["Ich habe ein Fahrrad geschenkt bekommen", "Ich habe ein Rad geschenkt bekommen", "Ich bekam ein Fahrrad geschenkt", "Ich bekam ein Rad geschenkt"], note="El «me» pasa a ser *ich*."),
+        fx(2, "Ich habe ein Buch geschenkt geworden.", "geworden", "bekommen", "auxiliar", "El que recibe va con *bekommen*, no con *werden*."),
     ],
 }

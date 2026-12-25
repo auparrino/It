@@ -380,5 +380,10 @@ WEEK = {
         cz(2, "Escribí el participio de *anrufen*.", "Ich habe dich gestern ___.", "angerufen", note="Repaso de la semana 11: separable → *ge-* en el medio; *rufen* es irregular → *-en*: *angerufen*."),
         tr(2, "Anna y su hermano viven en Bremen.", "Anna und ihr Bruder wohnen in Bremen.", ["Anna und ihr Bruder wohnen in Bremen.", "Anna und ihr Bruder leben in Bremen."], "Repaso de la semana 10: «su» de ella → *ihr Bruder*. *sein* sería de él."),
         cz(2, "Escribí el imperativo de *aussteigen* (de usted).", "___ Sie bitte am Bahnhof aus!", "Steigen", note="Repaso de la semana 9: imperativo de *Sie* = infinitivo + *Sie*, con el verbo primero; el prefijo *aus* va al final."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Wie ___ dein Urlaub? – Super, aber viel zu kurz!", "war", ["war", "hatte", "hat"], "*Wie war…?* = ¿qué tal estuvo…? *Der Urlaub* es singular."),
+        cz(2, "Completá.", "Wo ___ du im Sommer? – In Portugal. (sein, pasado)", "warst", note="*Du warst* = estuviste."),
+        ch(2, "Elegí la forma correcta.", "___ du geflogen? – Nein, ich bin mit dem Zug gefahren.", "Bist", ["Bist", "Hast", "Warst"], "*Fliegen* es moverse: Perfekt con *sein*."),
+        tr(2, "¿Cuánto te quedaste?", "Wie lange bist du geblieben?", note="*Bleiben* también va con *sein*: *bist … geblieben*."),
     ],
 }

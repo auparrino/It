@@ -158,9 +158,9 @@
     45: { t: "Conte a um amigo o seu primeiro mês no Rio, usando bem os falsos amigos (vaso, copo, esquisito, embaraçada, borracha, escritório…).", min: 50,
           use: [["falsos", 3, "3 falsos amigos bien usados"]],
           model: "No meu primeiro mês no Rio, uma vizinha me deu um vaso com uma orquídea, e eu servi suco de caju num copo de vidro. Achei a comida do bar da esquina meio esquisita, mas depois me acostumei. Na praia, fiquei embaraçada quando não entendi uma piada. No escritório, uma colega me emprestou uma borracha para apagar o rascunho." },
-    46: { t: "Conte, num post de viagem, uma visita a Lisboa e a Maputo: que palavras mudam, o que chamou a sua atenção, que autor você leu.", min: 60,
-          use: [["variantes", 3, "3 palabras del portugués europeo o africano (autocarro, comboio, pequeno-almoço…)"]],
-          model: "Em Lisboa, em vez de ônibus, peguei o autocarro, e para ir a Sintra tomei o comboio. No pequeno-almoço, que é o nosso café da manhã, pedi uma bica, o cafezinho deles. Fernando Pessoa, pela voz de Bernardo Soares, escreveu que a sua pátria era a língua portuguesa. Em Maputo li contos de Mia Couto, que inventa palavras novas com o português de Moçambique." },
+    46: { t: "Conte a um amigo um dia em que tudo deu errado: o trânsito, um conserto, um concerto ou uma sessão de cinema que você perdeu…", min: 60,
+          use: [["mellizas", 4, "4 palabras mellizas bien escritas (mau, mal, traz, trás, viagem, conserto, concerto, sessão, tráfego, senão…)"]],
+          model: "Ontem acordei de mau humor porque tinha dormido mal. O carro estava no conserto, então peguei um ônibus, mas o tráfego na avenida estava parado. Cheguei ao teatro às nove e o concerto já tinha começado. Tentei o cinema, e a última sessão estava lotada. Na volta, choveu tanto que precisei correr, senão perdia o último metrô. Mal cheguei em casa, acabou a luz." },
     47: { t: "O jeitinho brasileiro é uma virtude ou um problema? Defenda uma tese matizada num texto para o debate da turma.", min: 60,
           use: [["modalizadores", 4, "4 modalizadores y organizadores (é possível que, ainda que, além disso, em suma…)"]],
           model: "Em primeiro lugar, é possível que o jeitinho seja, como sugere Roberto DaMatta, uma forma de conciliar a lei impessoal com as relações pessoais. Além disso, ao que parece, ele nasce da desconfiança diante de instituições distantes. Por outro lado, ainda que pareça simpático, o jeitinho pode abrir caminho para a corrupção. Em suma, mais do que condená-lo, convém entender de onde ele vem." },
@@ -431,7 +431,7 @@
                 "solicitar", "gostaria de", "segue em anexo", "seguem em anexo", "fico no aguardo", "desde já agradeço", "vossa senhoria",
                 "o senhor", "a senhora", "agradeceria", "respeitosamente", "venho solicitar"];
   var EXPR = /\b(pis\w+ na bola|d\w+ (um )?jeito|f\w+ questão|lev\w+ a sério|lev\w+ (tudo )?na brincadeira|tom\w+ uma decisão|ench\w+ o saco|fic\w+ de boa|d\w+ (tudo )?certo|quem não tem cão caça com gato|de grão em grão|mat\w+ a saudade|bat\w+ (um )?papo|caiu a ficha|cai a ficha|chov\w+ no molhado|custa os olhos da cara|dar uma volta|dei uma volta|fazer falta|faz falta|tirar de letra|tirou de letra|pagar o pato|pagou o pato|dar bola|deu bola|fic\w+ na mão|pôr a mão na massa|meter o bedelho|puxar o saco|segurar vela|chutar o balde|chutou o balde|enfiar o pé na jaca|abrir o jogo|abriu o jogo|ficar a ver navios|arregaçar as mangas|levar em conta|tomar providências)\b/g;
-  var VARIANT = /^(autocarro|autocarros|comboio|comboios|telemóvel|telemóveis|pequeno-almoço|bica|bicas|casa-de-banho|frigorífico|ecrã|sumo|sumos|fixe|miúdo|miúdos|miúda|rapariga|raparigas|talho|montra|passadeira|paragem|portagem|apelido|propinas|machimbombo|machimbombos|chapa|kota|bué|candongueiro|matabicho|puto|putos)$/;
+  var MELLIZAS = /^(mau|maus|má|más|mal|traz|trazem|trás|viagem|viagens|viajem|conserto|consertos|concerto|concertos|sessão|sessões|seção|seções|assento|assentos|comprimento|cumprimento|cumprimentos|descrição|discrição|tráfego|tráfico|senão)$/;
   var COLLOQ = /^(tá|tô|tava|tavam|tamo|tamos|pra|pro|pros|pras|né|cadê|cê|ocê|vamo|tipo|beleza|valeu|mó|ó|aí|bora|galera|cara|parada|tranquilo|firmeza)$/;
   // The register table is Diagnosi's: the same forms and the same note in the three checkers.
   var REG = D && D.REGISTRO ? D.REGISTRO : null;
@@ -548,7 +548,7 @@
       if (w === "ao" && isInf(n)) add("aoInf");
       if (suffixed(w)) add("sufixos");
       if ((U.FALSOS && U.FALSOS[w] && U.FALSOS[w][0]) || (DATA.falsi && DATA.falsi[w]) || /^(copo|copos|escritório|escritórios|gorjeta|namorado|namorada)$/.test(w)) add("falsos");
-      if (VARIANT.test(w)) add("variantes");
+      if (MELLIZAS.test(w)) add("mellizas");
       if (w === "há" && !PP(n)) add("culto");
       if (sp || (w.split("-").length === 3)) add("culto");
       if (w === "nós" && (finite(n) || CLIT.test(n) || n === "," )) add("culto");

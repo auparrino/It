@@ -68,6 +68,9 @@
     frasco: '<path d="M9.5 3h5M10.5 3v6L5 18.5A1.5 1.5 0 0 0 6.3 21h11.4a1.5 1.5 0 0 0 1.3-2.5L13.5 9V3M7.5 15h9"/>',
     banco: '<path d="M4 9l8-5 8 5zM6 9v8M10 9v8M14 9v8M18 9v8M3.5 20h17"/>',
     ajustes: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9M4 12h5M13 12h7"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><circle cx="11" cy="12" r="2"/>',
+    ojo: '<path d="M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/>',
+    nube: '<path d="M7 18.500h10a4 4 0 0 0 .6-7.950A5.500 5.500 0 0 0 7 9.600 4.500 4.500 0 0 0 7 18.500z"/>',
+    bajar: '<path d="M12 4v11M7.500 10.500L12 15l4.500-4.500M5 19.500h14"/>',
     ficha: '<path d="M5 4h14v16H5zM8.5 9h7M8.5 13h7M8.5 17h4"/>'
   };
   var E = {
@@ -76,7 +79,8 @@
     "🔁": "repaso", "🔒": "cerrado", "🔓": "abierto", "☕": "pausa", "⚡": "rayo", "⌨️": "pc", "🧠": "idea", "💡": "idea", "⏱️": "reloj", "📅": "calendario",
     "🧩": "piezas", "🔧": "llave", "🌉": "puente", "🪤": "cambio", "🔍": "buscar", "🔎": "buscar", "💼": "maletin", "🗣️": "charla", "🗺️": "mapa", "🧭": "camino",
     "💾": "guardar", "📂": "carpeta", "📬": "carta", "📻": "radio", "📰": "diario", "📦": "caja", "🔀": "cambio", "🧰": "caja", "▶︎": "seguir", "▶": "seguir",
-    "💻": "pc", "📱": "celu", "📲": "celu", "📄": "ficha", "🏋️": "practica", "⏸️": "pausa", "🎬": "historia", "📤": "carta", "👤": "yo", "🃏": "ficha", "🎻": "meta", "📈": "progreso", "📊": "progreso", "🧪": "frasco", "🏦": "banco", "💬": "charla", "⚙️": "ajustes", "🏅": "copa", "🧬": "piezas", "🤖": "idea", "✨": "estrella", "⭐": "estrella"
+    "💻": "pc", "📱": "celu", "📲": "celu", "📄": "ficha", "🏋️": "practica", "⏸️": "pausa", "🎬": "historia", "📤": "carta", "👤": "yo", "🃏": "ficha", "🎻": "meta", "📈": "progreso", "📊": "progreso", "🧪": "frasco", "🏦": "banco", "💬": "charla", "⚙️": "ajustes", "🏅": "copa", "🧬": "piezas", "🤖": "idea", "✨": "estrella", "⭐": "estrella",
+    "🗂️": "carpeta", "🗞️": "diario", "📕": "leccion", "📓": "ficha", "📥": "carpeta", "☁️": "nube", "⬇️": "bajar", "👁️": "ojo", "🧶": "enredo"
   };
 
   function svg(k, size, cls) {

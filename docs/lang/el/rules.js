@@ -175,6 +175,8 @@
   var B1V = {}; "ξυπν μιλ αγαπ ρωτ απαντ συναντ περπατ κρατ ξεκιν σταματ τηλεφων πειν διψ βοηθ χτυπ πετ πουλ κολυμπ τραγουδ γελ ξεχν περν κοιτ ακουμπ γυρν σπουδ".split(" ").forEach(function (w) { B1V[w] = 1; });
   // Una palabra, dos escrituras (sin tildes y con σ por ς: orden.js)
   var DOBLES = [["χθεσ", "χτεσ", "εχθεσ", "εχτεσ"], ["αν", "εαν"], ["επτα", "εφτα"], ["οκτω", "οχτω"], ["ντοματα", "τοματα"], ["ντοματεσ", "τοματεσ"], ["εννια", "εννεα"], ["συγγνωμη", "συγνωμη"], ["καμια", "καμμια"], ["αυγο", "αβγο"], ["αυγα", "αβγα"], ["πηγαινω", "παω"], ["πηγαινεισ", "πασ"], ["πηγαινει", "παει"], ["πηγαινουμε", "παμε"], ["πηγαινετε", "πατε"], ["πηγαινουν", "πανε", "παν"]];
+  var OTRA_TILDE = {};
+  "άλλα αλλά έμενα εμένα γέρος γερός δίκη δική δουλεία δουλειά θέα θεά κάνεις κανείς μέτρο μετρό ποσό πόσο ποτέ πότε οποία όποια οποίος όποιος οπότε όποτε πάρα παρά φιλία φιλιά φορά φόρα χρονιά χρόνια τζάμι τζαμί τέλεια τελεία νόμος νομός".split(" ").forEach(function (w) { OTRA_TILDE[w.replace(/ς/g, "σ")] = 1; });
   var CLOSED = {};
   ("ο η το οι τα τον την του της των τους τις ένας μία μια ένα έναν ενός μιας " +
    "εγώ εσύ αυτός αυτή αυτό εμείς εσείς αυτοί αυτές αυτά με σε μου σου μας σας " +
@@ -369,6 +371,8 @@
     grade: {
       strictMarks: true, graveIsGrammar: false, hyphen: false,
       norm: function (s) { return s.replace(/(^|\s)'\s+(?=\S)/g, "$1'").replace(/ς/g, "σ").replace(/\u037e/g, ";").replace(/\?/g, ";").replace(/\u00b5/g, "μ"); },
+      // The accent in another place is another word (*πότε* cuándo, *ποτέ* nunca).  The accent left out is only a slip.
+      markIsGrammar: function (given) { return !!OTRA_TILDE[String(given).replace(/ς/g, "σ")]; },
       typoIsGrammar: function (given, want) {
         given = sola(given); want = sola(want);
         if (CLOSED[given] || CLOSED[want]) return true;

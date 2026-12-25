@@ -11,6 +11,7 @@ LESSONS = {
  {"h": "La forma: regulares e irregulares", "blocks": [0, 1, 2]},
  {"h": "ver / vir y los momentos futuros", "blocks": [3, 4]},
  {"h": "Condiciones abiertas y la principal", "blocks": [5, 6]},
+ {"h": "Quanto mais, melhor", "blocks": [7]},
 ],
 "blocks": [
  {"h": "La forma que el español perdió",
@@ -127,6 +128,81 @@ LESSONS = {
            "*se houver…*), y el español jurídico todavía tiene su gemelo: "
            "«el que infringiere». En portugués está vivo en la calle: *se "
            "Deus quiser*, *quando der*, *seja o que for*."]},
+
+ {
+  "h": "Quanto mais, melhor: «cuanto más…»",
+  "r": "«Cuanto más, más» es *quanto mais…, mais*. Si pasa siempre, los dos en presente. Si todavía no pasó, el primero va en **futuro do subjuntivo**: *quanto mais você praticar…*",
+  "table": {
+   "head": [
+    "Cuándo",
+    "Portugués",
+    "Castellano"
+   ],
+   "rows": [
+    [
+     "siempre",
+     "Quanto mais leio, mais aprendo.",
+     "Cuanto más leo, más aprendo."
+    ],
+    [
+     "lo que viene",
+     "Quanto mais você praticar, mais fácil vai ficar.",
+     "Cuanto más practiques, más fácil va a ser."
+    ],
+    [
+     "con menos",
+     "Quanto menos gente, melhor.",
+     "Cuanta menos gente, mejor."
+    ],
+    [
+     "sin verbo",
+     "Quanto antes, melhor.",
+     "Cuanto antes, mejor."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "*Quanto mais* leio, *mais* aprendo.",
+    "Cuanto más leo, más aprendo."
+   ],
+   [
+    "*Quanto mais* você *praticar*, melhor vai falar.",
+    "Cuanto más practiques, mejor vas a hablar."
+   ],
+   [
+    "*Quanto menos* gente, melhor.",
+    "Cuanta menos gente, mejor."
+   ],
+   [
+    "Me liga *quanto antes*!",
+    "¡Llamame cuanto antes!"
+   ]
+  ],
+  "warn": "*Quanto* no concuerda con *gente*: *quanto menos gente*, no «cuanta». Y *melhor* ya es «mejor»: *quanto mais cedo, melhor*, nunca *mais melhor*.",
+  "q": [
+   {
+    "prompt": "«Cuanto más practiques, mejor vas a hablar.»",
+    "answer": "Quanto mais você praticar, melhor vai falar.",
+    "options": [
+     "Quanto mais você praticar, melhor vai falar.",
+     "Quanto mais você praticasse, melhor vai falar.",
+     "Quanto mais você praticou, melhor vai falar."
+    ],
+    "why": "Todavía no pasó: futuro do subjuntivo, *praticar*."
+   },
+   {
+    "prompt": "«Cuanto antes, mejor.»",
+    "answer": "Quanto antes, melhor.",
+    "options": [
+     "Quanto antes, melhor.",
+     "Quanto antes, mais melhor.",
+     "Quando antes, melhor."
+    ],
+    "why": "*Melhor* ya es «mejor», y *quanto* no es *quando*."
+   }
+  ]
+ },
 ]},
 
 28: {
@@ -265,6 +341,7 @@ LESSONS = {
  {"h": "Sujeto propio y preposiciones", "blocks": [2, 3]},
  {"h": "Cuándo no flexionar; el habla", "blocks": [4, 5]},
  {"h": "La carta formal: abrir y cerrar", "blocks": [6]},
+ {"h": "Mandar, deixar, fazer", "blocks": [7]},
 ],
 "blocks": [
  {"h": "Infinitivo + persona",
@@ -376,6 +453,80 @@ LESSONS = {
   "warn": "En una carta formal, nada de *você*: *o senhor*, *a senhora*, con el verbo en 3.ª persona. Mezclar los dos es el error más común.",
   "tip": "La correspondencia formal completa (V. Sa., fórmulas del cuerpo), en la semana 43."},
 
+ {
+  "h": "Mandar, deixar, fazer: que lo haga otro",
+  "r": "Encargarlo es *mandar* + infinitivo; permitirlo, *deixar*. Si algo lo provoca, *fazer* + infinitivo (*me fez rir*) o *fazer com que* + subjuntivo: *fez com que a gente voltasse*.",
+  "table": {
+   "head": [
+    "Qué hacés",
+    "Portugués",
+    "Castellano"
+   ],
+   "rows": [
+    [
+     "lo encargás",
+     "Mandei consertar o carro.",
+     "Mandé a arreglar el auto."
+    ],
+    [
+     "lo permitís",
+     "Deixa eu ver!",
+     "¡Dejame ver!"
+    ],
+    [
+     "lo provocás",
+     "O filme me fez chorar.",
+     "La película me hizo llorar."
+    ],
+    [
+     "lo provocás, con otra oración",
+     "A chuva fez com que a gente voltasse.",
+     "La lluvia hizo que volviéramos."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "*Mandei consertar* o celular.",
+    "Mandé a arreglar el celular."
+   ],
+   [
+    "*Deixa eu* pagar desta vez.",
+    "Dejame pagar a mí esta vez."
+   ],
+   [
+    "Você me *fez rir*!",
+    "¡Me hiciste reír!"
+   ],
+   [
+    "O trânsito *fez com que* eu chegasse tarde.",
+    "El tránsito hizo que llegara tarde."
+   ]
+  ],
+  "warn": "«Mandar **a** arreglar» pierde la *a*: *mandar consertar*. Y «hizo **que**» gana un *com*: *fez **com** que*.",
+  "q": [
+   {
+    "prompt": "«Mandé a arreglar la compu.»",
+    "answer": "Mandei consertar o computador.",
+    "options": [
+     "Mandei consertar o computador.",
+     "Mandei a consertar o computador.",
+     "Mandei que consertar o computador."
+    ],
+    "why": "*Mandar* + infinitivo, sin *a*."
+   },
+   {
+    "prompt": "«La lluvia hizo que volviéramos.»",
+    "answer": "A chuva fez com que a gente voltasse.",
+    "options": [
+     "A chuva fez com que a gente voltasse.",
+     "A chuva fez com que a gente voltou.",
+     "A chuva deixou que a gente voltar."
+    ],
+    "why": "*Fazer com que* + subjuntivo: *voltasse*."
+   }
+  ]
+ },
 ]},
 
 30: {
@@ -488,6 +639,7 @@ LESSONS = {
  {"h": "Pedidos, pronombres y adverbios", "blocks": [2, 3]},
  {"h": "Preguntas y verbos de decir", "blocks": [4, 5]},
  {"h": "Atribuir y resumir", "blocks": [6]},
+ {"h": "Quedar: los verbos", "blocks": [7]},
 ],
 "blocks": [
  {"h": "Ele disse que ia",
@@ -591,6 +743,85 @@ LESSONS = {
   "warn": "«según» es *segundo* (nunca «según»). Con pronombre: *segundo ele*, *segundo ela*.",
   "tip": "En un resumo no opinás: nada de *eu acho*. Presente y tercera persona. Más verbos para citar, en la semana 48."},
 
+ {
+  "h": "Quedar: ficar, sobrar, combinar",
+  "r": "*Ficar* hace casi todo: quedarse, quedar lindo, quedar lejos. Lo que sobra, *sobra*. Y quedar con alguien es *combinar*.",
+  "table": {
+   "head": [
+    "Castellano",
+    "Portugués",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "quedarse",
+     "ficar",
+     "Fiquei em casa."
+    ],
+    [
+     "quedar lindo",
+     "ficar bem",
+     "Azul fica bem em você."
+    ],
+    [
+     "quedar en un lugar",
+     "ficar",
+     "O hotel fica no centro."
+    ],
+    [
+     "quedar, sobrar",
+     "sobrar",
+     "Sobrou bolo de ontem."
+    ],
+    [
+     "quedar con alguien",
+     "combinar",
+     "Combinamos às oito."
+    ]
+   ]
+  },
+  "ex": [
+   [
+    "*Fiquei* em casa no domingo.",
+    "Me quedé en casa el domingo."
+   ],
+   [
+    "Onde *fica* o museu?",
+    "¿Dónde queda el museo?"
+   ],
+   [
+    "Não *sobrou* nada!",
+    "¡No quedó nada!"
+   ],
+   [
+    "*Combinamos* de jantar na sexta.",
+    "Quedamos en cenar el viernes."
+   ]
+  ],
+  "warn": "«Acordamos vernos» es una trampa: hablando, *acordar* es **despertarse**. *Acordei às seis*, me desperté a las seis. Para un plan, *combinar*.",
+  "q": [
+   {
+    "prompt": "«Quedamos a las ocho.»",
+    "answer": "Combinamos às oito.",
+    "options": [
+     "Combinamos às oito.",
+     "Ficamos às oito.",
+     "Sobramos às oito."
+    ],
+    "why": "Arreglaron un encuentro: *combinar*. *Ficar* es quedarse en un lugar."
+   },
+   {
+    "prompt": "«Quedó torta de ayer.»",
+    "answer": "Sobrou bolo de ontem.",
+    "options": [
+     "Sobrou bolo de ontem.",
+     "Combinou bolo de ontem.",
+     "Marcou bolo de ontem."
+    ],
+    "why": "Es lo que sobra: *sobrar*."
+   }
+  ]
+ },
 ]},
 
 32: {

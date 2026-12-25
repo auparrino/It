@@ -5,6 +5,7 @@
  * adentro de una; el bloque citado existe y es el que dice; los textos son cortos y sin
  * nombres de gramática en la pregunta; cada semana del curso tiene alguna. */
 "use strict";
+var LITERAL = "acostado|alegria|beber|da-pena|decir|escrito|femenino|hablado|m-o-f|masculino|neutro|p-al-lado|p-en|p-lejos|p-pegado|p-sobre|parado|ver".split("|");
 var pack = require("./pack.js"), solo = process.argv[2], ver = process.argv.indexOf("--ver") > 0, n = 0, mal = 0;
 function ok(c, m) { n++; if (!c) { mal++; if (mal <= 40 || ver) console.log("  ✗ " + m); } }
 var JERGA = /\b(acusativo|dativo|genitivo|nominativo|subjuntivo|indicativo|congiuntivo|condizionale|imperfetto|imperfecto|aoristo|participio|gerundio|infinitivo|pronombre|preposici[oó]n|adverbio|adjetivo|sustantivo|transitivo|subordinada|objeto directo|sujeto)\b/i;
@@ -22,6 +23,10 @@ pack.ALL.forEach(function (l) {
     if (c.g) {
       ok(c.g.length >= 2 && c.g.length <= 4, id + c.g.length + " opciones");
       ok(new Set(c.g.map(function (g) { return g[2]; })).size === c.g.length && new Set(c.g.map(function (g) { return g[1]; })).size === c.g.length, id + "dos opciones con el mismo dibujo o el mismo sentido");
+      // «no entiendo algunos, tipo sigue una cosa»: what is a scheme and not a thing goes as an example («=a pesar de **la lluvia**»)
+      // A drawing only if it shows the thing itself; anything else, an example.  A new one enters this list after looking at it on a phone.
+      ok(new Set(c.g.map(function (g) { return g[2].charAt(0) === "="; })).size === 1, id + "mezcla dibujo y ejemplo en la misma pregunta");
+      c.g.forEach(function (g) { ok(g[2].charAt(0) === "=" || LITERAL.indexOf(g[2]) >= 0, id + "«" + g[2] + "» no se reconoce solo: poné un ejemplo, «=… **…**»"); ok(g[2].charAt(0) !== "=" || /^=[^*]*\*\*[^*]+\*\*/.test(g[2]) && g[2].length <= 52, id + "el ejemplo: " + g[2]); });
       c.g.forEach(function (g) { ok(g.length === 3 && V.verbo(g[2]), id + "no existe el dibujo «" + g[2] + "»"); ok(g[0].length <= 34 && g[1].length <= 40, id + "largo: " + g[0] + " / " + g[1]); });
     }
     Object.keys(c.b || {}).forEach(function (k) {

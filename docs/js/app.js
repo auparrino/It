@@ -1725,7 +1725,7 @@
   /* The version, so a glance says whether the phone already loaded the
      latest one (it must match VERSION = "c1-vN" in sw.js: test_game
      and the CI check it).  One version for the app and both languages. */
-  var APP_VERSION = "v4.4";
+  var APP_VERSION = "v4.5";
   // Settimana XVII: Roman numerals on the street signs (LANG.ui.romanWeeks).
   function romano(n) {
     var out = "", v = [[50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
@@ -2557,7 +2557,8 @@
       else if (m === 3) { if (dos) { saca("b"); saca("i"); } else if (!ab.length) { pon("i"); pon("b"); } else { var k = ab[0]; saca(k); pon(k === "i" ? "b" : "i"); } }
       else if (m === 4 && dos) { saca("b"); saca("i"); pon("i"); } else out += x;
     });
-    if (!ab.length) return out;
+    // an ending is one piece: «-am» never broken after its hyphen
+    if (!ab.length) return out.replace(/(^|[\s>(«,\/])(-\p{L}{1,6})(?![\p{L}\-])/gu, '$1<span class="nw">$2</span>');
     // one left alone («5 * 3»): as before
     return t
       .replace(/\*\*((?:[^*]|\*[^*]+\*)+)\*\*/g, "<b>$1</b>")       // an italic may sit inside
@@ -2612,7 +2613,9 @@
       });
       if (cur.length) mine.push(cur);
       mine.forEach(function (bl, k) {
-        out.push({ part: g.part, blocks: bl, k: k, of: mine.length, h: (w.lesson.blocks[bl[0]] || {}).h || "" });
+        // leer: only pages to read (`leer` in every block, tools/pt/regional.py): optional, and the week is read without them
+        out.push({ part: g.part, blocks: bl, k: k, of: mine.length, h: (w.lesson.blocks[bl[0]] || {}).h || "",
+                   leer: bl.every(function (i) { return !!(w.lesson.blocks[i] || {}).leer; }) });
       });
     });
     return (sessCache[w.week] = out);
@@ -2620,11 +2623,11 @@
   function sessRead(w, s) {
     var ss = sessionsOf(w)[s];
     if (!ss) return false;
-    return !!((state.readSess || {})[w.week] || {})[s] || lessonRead(w.week) || (ss.part != null && partRead(w.week, ss.part));
+    return !!((state.readSess || {})[w.week] || {})[s] || (lessonRead(w.week) && !ss.leer) || (ss.part != null && partRead(w.week, ss.part));
   }
   function nextSession(w) {
     var ss = sessionsOf(w);
-    for (var k = 0; k < ss.length; k++) if (!sessRead(w, k)) return k;
+    for (var k = 0; k < ss.length; k++) if (!ss[k].leer && !sessRead(w, k)) return k;
     return null;
   }
 
@@ -2652,7 +2655,7 @@
     // The key first: the question that decides, its pictures and what to remember it by (claves.js)
     if (b.clave && A && window.Claves) html += Claves.tarjeta(b.clave);
     // La regla corta primero; el detalle, plegado.
-    if (b.r && A) html += '<p class="rule">' + mk(b.r) + "</p>";
+    if (b.r && A) html += reglaHtml(b.r, "");
     if (A) (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });
     if (A && b.fig && window.Mapas) html += Mapas.figure(b.fig);
 
@@ -2813,13 +2816,25 @@
       : '<p class="notice-res no">Elegiste «' + esc(st.pick) + "», pero es «<b>" + esc(st.n.answer) + "</b>». " + mk(st.n.no || "") + "</p>";
   }
   // 📐 The rule, alone (with its table when it is small).
-  function renderRule(b, i) {
-    var nh = noticeHead(i);
-    var html = '<section class="blk">' + stepBadge("📐", "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") + (b.clave && window.Claves ? Claves.tarjeta(b.clave) : "") +
-      (b.r ? '<p class="rule solo">' + mk(b.r) + "</p>" : "");
+  // The rule in pieces (Lezione.partes): the idea in its box, short paragraphs, the words as a list.
+  function reglaHtml(r, cls, desde, hasta) {
+    if (!r) return "";
+    return Lezione.partes(r).slice(desde || 0, hasta).map(function (x) {
+      return x.k === "idea" ? '<p class="rule' + (cls ? " " + cls : "") + '">' + mk(x.t) + "</p>"
+        : x.k === "p" ? '<p class="rule-p">' + mk(x.t) + "</p>"
+        : (x.t ? '<p class="rule-c">' + mk(x.t) + "</p>" : "") + (x.k === "puntos" ? '<ul class="rule-u">' + x.items.map(function (y) { return "<li>" + mk(y) + "</li>"; }).join("") + "</ul>" : '<dl class="rule-l">' + x.items.map(function (y) { return "<div><dt>" + mk(y[0]) + "</dt><dd>" + mk(y[1]) + "</dd></div>"; }).join("") + "</dl>");
+    }).join("");
+  }
+  function renderRule(b, i, st) {
+    var dos = st && st.chunks > 1, primera = !dos || !st.chunk, ultima = !dos || st.chunk === st.chunks - 1;
+    var nh = primera ? noticeHead(i) : "";
+    var html = '<section class="blk">' + stepBadge(b.leer ? "📖" : "📐", b.leer ? "Para leer" : dos ? "La regla · " + (st.chunk + 1) + " de " + st.chunks : "La regla") + nh + (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") + (primera && b.clave && window.Claves ? Claves.tarjeta(b.clave) : "") +
+      reglaHtml(b.r, "solo", dos ? st.desde : 0, dos ? st.hasta : undefined);
+    if (!ultima) return html + "</section>";
     (b.p || []).forEach(function (par) { html += "<p>" + mk(par) + "</p>"; });
     if (b.fig && window.Mapas) html += Mapas.figure(b.fig);
-    if (b.table && Lezione.smallTable(b.table)) html += renderBlock({ table: b.table }, i, "a").replace(/^<section class="blk">|<\/section>$/g, "");
+    if (b.table && Lezione.smallTable(b.table) && noEntra(b.table)) html += tarjetasDe(b, i, 0, b.table.rows.length);
+    else if (b.table && Lezione.smallTable(b.table)) html += renderBlock({ table: b.table }, i, "a").replace(/^<section class="blk">|<\/section>$/g, "");
     // «¿Qué notás?» with its own examples took the place of «Mirá»: the block's, here
     var nst = les ? les.steps.filter(function (x) { return x.kind === "notice" && x.i === i; })[0] : null;
     if (nst && nst.n.own && b.ex && b.ex.length) html += '<details class="more"><summary>Los ejemplos de la lección</summary>' + lookList(b, b.ex, String(i)) + "</details>";
@@ -2827,13 +2842,9 @@
     if (b.more && b.more.length && !b.warn && !b.tip) html += renderBlock({ more: b.more }, i).replace(/^<section class="blk">|<\/section>$/g, "");
     return html + "</section>";
   }
-  // 🗂️ A big table as cards, one row each, to swipe.
-  // 🗂️ A long table, three or four rows per screen, one under the other.
-  function renderTableCards(b, i, st) {
-    var t = b.table, head = t.head || [], rows = t.rows || [];
-    var from = st && st.from != null ? st.from : 0, to = st && st.to != null ? st.to : rows.length;
-    var chunks = (st && st.chunks) || 1, chunk = (st && st.chunk) || 0;
-    var cards = rows.slice(from, to).map(function (r, k) {
+  function tarjetasDe(b, i, from, to) {
+    var head = b.table.head || [], rows = b.table.rows || [];
+    return rows.slice(from, to).map(function (r, k) {
       var ri = from + k;
       var lines = r.slice(1).map(function (c, j) {
         var label = strip(head[j + 1] || ""), isEx = /ejemplo/i.test(label);
@@ -2845,6 +2856,19 @@
       return '<div class="rowcard">' + (strip(head[0] || "") ? '<span class="rc-k">' + mk(head[0]) + "</span>" : "") +
         '<div class="rc-h">' + mk(r[0]) + "</div>" + lines + "</div>";
     }).join("");
+  }
+  // A table of three rows whose cells do not fit side by side on a phone.
+  function noEntra(t) {
+    var c = []; [t.head || []].concat(t.rows || []).forEach(function (f) { f.forEach(function (x, j) { c[j] = Math.max(c[j] || 0, strip(x || "").length); }); });
+    return c.reduce(function (a, x) { return a + x + 2; }, 0) > 42;
+  }
+  // 🗂️ A big table as cards, one row each, to swipe.
+  // 🗂️ A long table, three or four rows per screen, one under the other.
+  function renderTableCards(b, i, st) {
+    var t = b.table, head = t.head || [], rows = t.rows || [];
+    var from = st && st.from != null ? st.from : 0, to = st && st.to != null ? st.to : rows.length;
+    var chunks = (st && st.chunks) || 1, chunk = (st && st.chunk) || 0;
+    var cards = tarjetasDe(b, i, from, to);
     return '<section class="blk">' + stepBadge("🗂️", chunks > 1 ? "La tabla · " + (chunk + 1) + " de " + chunks : "La tabla") +
       (b.h ? "<h2>" + mk(b.h) + "</h2>" : "") +
       '<div class="rowcards">' + cards + "</div>" +
@@ -2853,6 +2877,11 @@
       "</section>";
   }
   function strip(x) { return Lezione.strip(x); }
+  // A cell asked: the card of its row, with a hole (Lezione: q.par).
+  function fichaHtml(p) {
+    return '<div class="stem ficha"><div class="rowcard">' + (p[0] ? '<span class="rc-k">' + esc(p[0]) + "</span>" : "") +
+      '<div class="rc-h">' + esc(p[1]) + '</div><div class="rc-line"><span class="rc-k">' + esc(p[2]) + '</span><span class="rc-v"><b class="hueco">?</b></span></div></div></div>';
+  }
   // ⚠️ The trap and the shortcut, on their own screen.
   function renderTrap(b, i) {
     return renderBlock({ h: b.h, warn: b.warn, tip: b.tip, more: b.more }, i).replace('<section class="blk">',
@@ -2953,6 +2982,8 @@
     }
     var partLabel = les.sess != null && sessionsOf(w).length > 1 ? " · lección " + (les.sess + 1) + " de " + sessionsOf(w).length
                   : les.part != null ? " · parte " + (les.part + 1) + " de " + partsOf(w).length : "";
+    // where we are, on the first screen: inside the card (over the landscape it could not be read)
+    var donde = (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "");
     if (st.kind === "intro") {
       return hudH + '<div class="card lescard"><div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" +
         "<h1>" + esc(w.title) + "</h1><p class=\"intro\">" + mk(w.lesson.intro) + "</p>" +
@@ -2963,28 +2994,28 @@
         '<button class="btn wide" id="lesnext">Seguir →</button></div>';
     }
     if (st.kind === "notice") {
-      return hudH + (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "") +
-        '<div class="card lescard lesson step-notice">' + renderNotice(w.lesson.blocks[st.i], st.i, st) +
+      return hudH +
+        '<div class="card lescard lesson step-notice">' + donde + renderNotice(w.lesson.blocks[st.i], st.i, st) +
         (st.pick != null ? '<button class="btn wide" id="lesnext">Ver la regla →</button>' : "") + "</div>";
     }
     if (st.kind === "look" || st.kind === "rule" || st.kind === "table" || st.kind === "trap") {
       var bk = w.lesson.blocks[st.i];
-      var body = st.kind === "look" ? renderLook(bk, st.i) : st.kind === "rule" ? renderRule(bk, st.i)
+      var body = st.kind === "look" ? renderLook(bk, st.i) : st.kind === "rule" ? renderRule(bk, st.i, st)
                : st.kind === "table" ? renderTableCards(bk, st.i, st) : renderTrap(bk, st.i);
-      return hudH + (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "") +
-        '<div class="card lescard lesson step-' + st.kind + '">' + body +
+      return hudH +
+        '<div class="card lescard lesson step-' + st.kind + '">' + donde + body +
         '<button class="btn wide" id="lesnext">Seguir →</button></div>';
     }
     if (st.kind === "block") {
-      return hudH + (partLabel && les.i === 0 ? '<div class="badge-new">📘 Lección · semana ' + w.week + partLabel + "</div>" : "") +
-        '<div class="card lescard lesson">' + renderBlock(w.lesson.blocks[st.i], st.i, st.part) +
+      return hudH +
+        '<div class="card lescard lesson">' + donde + renderBlock(w.lesson.blocks[st.i], st.i, st.part) +
         '<button class="btn wide" id="lesnext">Seguir →</button></div>';
     }
     var q = st.q;
     return hudH + '<div class="card lescard quiz"><div class="badge-new">⚡ Chequeo rápido</div>' +
-      '<div class="prompt">' + mk(q.prompt) + "</div>" +
+      '<div class="prompt"><span>' + mk(q.prompt) + "</span></div>" +
       (q.fig && window.Mapas ? Mapas.figure(q.fig, { bare: true }) : "") +
-      (q.stem ? '<div class="stem">' + mk(q.stem) + "</div>" : "") +
+      (q.par ? fichaHtml(q.par) : q.stem ? '<div class="stem">' + mk(q.stem) + "</div>" : "") +
       '<div class="options">' + q.options.map(function (o, k) {
         return '<button class="opt" data-lq="' + k + '">' + esc(o) + "</button>";
       }).join("") + '</div><div id="lesfb"></div></div>';
@@ -3014,6 +3045,7 @@
       '<div class="row" style="margin-top:10px"><button class="btn" id="lesnext2">' + UI.next + "</button></div></div>";
     genderPaint($("#lesfb"), ".sol, .note");
     genderPaint(document, ".blk .stem");   // answered: the sentence of the check too
+    var hueco = document.querySelector(".ficha .hueco"); if (hueco) { hueco.textContent = q.answer; hueco.classList.add("lleno"); }
     if (dif && !llano && dif.b.length > 1) marcaSol($("#lesfb .sol"), dif.bien);
     on("#lesnext2", lesNext);
     aLaVista("#lesfb .feedback");
@@ -3105,7 +3137,7 @@
         var rp = state.readParts[w.week] || (state.readParts[w.week] = {});
         // the part is read when every session of it is
         if (ss.every(function (x, k) { return x.part !== les.part || !!rs[k] || !!rp[les.part]; })) rp[les.part] = rp[les.part] || Date.now();
-        var all = partsOf(w).every(function (p, k) { return !!rp[k]; });
+        var all = partsOf(w).every(function (p, k) { return !!rp[k] || p.blocks.every(function (i) { return !!w.lesson.blocks[i].leer; }); });
         if (all && !state.read[w.week]) state.read[w.week] = Date.now();
       } else if (ss.every(function (x, k) { return !!rs[k]; }) && !state.read[w.week]) state.read[w.week] = Date.now();
       // the lesson's xp shared among its sessions
@@ -3193,11 +3225,12 @@
     }
     // One mission per session: short lessons in order (a part's training
     // comes with its last session).
-    var psw = partsOf(w), ssw = sessionsOf(w);
+    var psw = partsOf(w), ssw = sessionsOf(w), nles = ssw.filter(function (x) { return !x.leer; }).length;
     if (w.lesson) ssw.forEach(function (x, k) {
+      if (x.leer) return m({ kind: "lez", arg: String(k), done: sessRead(w, k), ico: "📖", opt: true, title: "Para leer: " + x.h, sub: "sin preguntas ni ejercicios" });
       var last = x.k === x.of - 1, p = psw ? psw[x.part] : null;
       m({ kind: "lez", arg: String(k), done: sessRead(w, k), ico: "📘",
-          title: (ssw.length > 1 ? "Lección " + (k + 1) + "/" + ssw.length + ": " : "Lección: ") + x.h,
+          title: (nles > 1 ? "Lección " + (k + 1) + "/" + nles + ": " : "Lección: ") + x.h,
           sub: (sessRead(w, k) ? "Hecha · " : "") +
             (p && last ? p.items.length + " ejercicios de esta parte entran al entrenamiento" :
              !p && last && k === ssw.length - 1 ? "después, a entrenar la semana" : "teoría en pasos cortos, con chequeos") });
@@ -3731,6 +3764,8 @@
     else if (kind === "b-ident") items = Banca.weakSession(state, 12);
     else if (kind === "clinica") items = Banca.clinicaSession(state, 12);
     // after the placement test: where Spanish gets in the way (ubicacion.js)
+    // «Mi gramática»: a sentence for each of the weakest rules (referencia.js)
+    else if (kind === "flojo") items = window.Referencia ? Referencia.weakItems(state, 8) : [];
     else if (kind === "diag") items = window.Ubicacion && Ubicacion.diagnosis ? Ubicacion.diagnosis(state) : [];
     else if (kind === "sfida") {
       var ch = course.challenges.filter(function (c) { return c.id === arg; })[0];
@@ -4003,7 +4038,7 @@
     }
     if (it.type === "scopri" || it.type === "guess" || (it.type === "choice" && it.options)) {
       body = '<div class="options' + (it.type === "scopri" ? " rules" : "") + '">' + it.options.map(function (o, k) {
-        return '<button class="opt" data-opt="' + k + '">' + (it.vin && window.Vinetas ? Vinetas.verbo(it.vin[o], "enop") : "") + esc(o) + "</button>";      // vin: its picture (enredos.js)
+        return '<button class="opt" data-opt="' + k + '">' + (it.vin && window.Vinetas && String(it.vin[o] || "").charAt(0) !== "=" ? Vinetas.verbo(it.vin[o], "enop") : "") + esc(o) + "</button>";      // vin: its picture (enredos.js)
       }).join("") + "</div>";
       // a duel: its pictures and its key at hand, folded (claves.js)
       if (it.src === "duello" && !it.cue && window.Claves) body += Claves.tarjeta(Claves.porDuelo(it.duel), true);
@@ -4087,7 +4122,7 @@
       '<div class="card">' +
         prompt.replace("</div>", sayBtn + "</div>") +
         lead +
-        (stem ? '<div class="stem' + (it.src === "caso" ? " papel" : "") + '"' + (it.type === "translate" || (it.src === "vocab" && it.type !== "choice") || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
+        (it.par ? fichaHtml(it.par) : stem ? '<div class="stem' + (it.src === "caso" ? " papel" : "") + '"' + (it.type === "translate" || (it.src === "vocab" && it.type !== "choice") || it.stemEs ? "" : ' lang="' + LG.tts + '"') + ">" + stem + "</div>" : "") +
         body +
         // read aloud when it changes: the verdict and the correction
         '<div id="fb" aria-live="polite"></div>' +
@@ -4592,7 +4627,7 @@
     else {
       if (w2) por.push(w2); else if (quees) por.push({ el: trozo(quees, 0, quees.textContent.length) });
       // a translation turned into one gap keeps the note of the whole sentence: if it speaks of something else, not here
-      if (w1 && (w1.nivel === 2 || w1.nivel === 3 && !w2 || w1.nivel === 1 && !(it && it.recog && it.orig === "translate")) && !(w2 && w2.el.textContent.length > 120)) por.push(w1);
+      if (w1 && (w1.nivel === 2 || w1.nivel === 3 && !w2 || w1.nivel === 1 && !w2 && !(it && it.recog && it.orig === "translate")) && !(w2 && w2.el.textContent.length > 120)) por.push(w1);
     }
     por = por.filter(function (x) { return x && x.el; });
     [].slice.call(box.children).forEach(function (el) {
@@ -5541,7 +5576,7 @@
     } catch (e) { return null; }
   }
   var KIND_NAME = { debil: "Puntos débiles", domina: "Dominala", practica: "Práctica de la semana", round: "Entrenamiento", giorno: UI.daily, boss: UI.Boss, gym: "Gimnasio de verbos", pausa: UI.pausa, review: UI.review,
-                    scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
+                    scene: "Frases", vocab: "Palabras de la semana", trampas: "Trampas del castellano", flojo: "Mi gramática", lettura: "Lectura", sfida: UI.sfida, ponte: "Ponte",
                     falsi: UI.falsi, capire: UI.capire, "b-voc": UI.words, "b-tr": UI.tr, "b-gap": UI.gap,
                     "b-forme": UI.forme, "b-err": UI.err, "b-ident": "Lo que más te cuesta", clinica: "Clínica", suoni: UI.suoni, "b-freq": UI.wordsFreq,
                     ritorno: "Cinco minutos para retomar", micro: UI.micro, esame: UI.examC1, duello: "Duelo", enredo: "Enredo", sentido: "La misma frase, otro sentido", prep: "Preposiciones", verbos: "Elegir la forma del verbo", oido: "El oído: ¿qué dijo?", calcos: "Suena bien, ¿pero se dice?", fusion: "Juntar las piezas", estacion: "Estación", puedo: "¿Ya podés…?",
@@ -5751,6 +5786,7 @@
     if (round.kind === "estacion" && window.Estacion) pct = Estacion.roundDone(state, round.arg, round.log, course).pct;
     // «¿Ya podés…?»: whether the test came out, kept for the balance (puedo.js)
     if (round.kind === "puedo" && window.Puedo) Puedo.roundDone(state, round.arg, round.log, course);
+    if (round.kind === "flojo" && window.Referencia) Referencia.roundDone(state, round.log);
 
     if (round.kind === "sfida") {
       var prevS = state.challengeLog[round.arg];
@@ -5991,6 +6027,7 @@
       }).join("") : "") +
       (round.kind === "practica" && !Rondas.plan(state, round.week).all ? "" : '<button class="btn' + (round.from === "briefing" ? " ghost" : "") + '" id="again">Otra ronda</button>') +
       (round.kind === "trampas" ? '<button class="btn ghost" id="totrampas">← Trampas</button>' : "") +
+      (round.kind === "flojo" ? '<button class="btn ghost" data-ref-gram="1">← Mi gramática</button>' : "") +
       '<button class="btn ghost" id="toggi">Inicio</button>' +
       "</div></div>";
     // the plan goes on: its next round is the button, not the reading
@@ -7360,6 +7397,7 @@
       else clearPending();
       if (round.kind === "trabajo" && window.Trabajo && Trabajo.reopen(round.arg)) return;   // back to the scene (trabajo.js)
       if (round.kind === "trampas" && window.Capas) { Capas.openSub("trampas"); return; }   // back to the lists (trampas.js)
+      if (round.kind === "flojo" && window.Referencia) { Referencia.openGram(); return; }     // back to the map (referencia.js)
       if (round.from === "briefing") { view.tab = "percorso"; view.screen = "briefing"; render(); window.scrollTo(0, 0); }
       else if (round.from === "hoy") go("oggi");
       else if (round.kind === "lettura") go("leggi");
@@ -9862,6 +9900,7 @@
     course: function () { return course; }, glossary: function () { return glossario; },
     fx: function (ok) { if (ok) fx.right(); else fx.wrong(); gain(ok ? 3 : 1); },
     open: function () { if (view.screen !== "gramatica") view.gramFrom = view.screen; view.screen = "gramatica"; render(); window.scrollTo(0, 0); },
+    start: function () { startRound("flojo"); },
     back: function () {
       if (view.gramFrom === "consultar") { view.gramFrom = null; view.screen = "consultar"; render(); window.scrollTo(0, 0); }
       else go(view.tab || "io");

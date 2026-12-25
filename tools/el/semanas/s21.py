@@ -25,7 +25,7 @@ WEEK = {
         "parts": [
             {"h": "Lo que duraba y lo que pasó", "blocks": [0, 1]},
             {"h": "Los dos juntos: contar una anécdota", "blocks": [2, 3, 4]},
-            {"h": "Alguien, nadie, ni, todos", "blocks": [5, 6]},
+            {"h": "Alguien, nadie, ni, todos", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -247,6 +247,81 @@ WEEK = {
                       why="*ίδια* es «misma»: el mismo día; «otro día» es *άλλη μέρα*."),
                 ],
             },
+            {
+             "h": "Χρόνος, καιρός, ώρα, φορά: tiempo, rato, vez",
+             "r": "El tiempo que pasa es **ο χρόνος**, que también es «año»: *Ο χρόνος περνάει γρήγορα.* El del cielo, **ο καιρός**: *Τι ωραίος καιρός!* El del reloj, y también un rato, **η ώρα**: *Περίμενα πολλή ώρα.* Y si se puede contar, una, dos, tres, es **η φορά**, la vez: *Πήγα τρεις φορές.*",
+             "table": {
+              "head": [
+               "Griego",
+               "Castellano",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "ο χρόνος",
+                "el tiempo que pasa; el año",
+                "Πόσο χρόνο έχουμε;"
+               ],
+               [
+                "ο καιρός",
+                "el clima",
+                "Ο καιρός είναι καλός."
+               ],
+               [
+                "η ώρα",
+                "la hora; el rato",
+                "Τι ώρα είναι;"
+               ],
+               [
+                "η φορά",
+                "la vez",
+                "Αυτή τη φορά θα κερδίσω."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Ο *χρόνος* περνάει γρήγορα.",
+               "El tiempo pasa rápido."
+              ],
+              [
+               "Αύριο θα χαλάσει ο *καιρός*.",
+               "Mañana se va a poner feo el tiempo."
+              ],
+              [
+               "Μιλούσαμε πολλή *ώρα*.",
+               "Charlamos un buen rato."
+              ],
+              [
+               "Την πρώτη *φορά* φοβόμουν.",
+               "La primera vez tenía miedo."
+              ]
+             ],
+             "warn": "«No tengo tiempo» se dice de las dos maneras: *Δεν έχω χρόνο* y *Δεν έχω καιρό*. Y *Έχω καιρό να σε δω* es muy griego: «hace mucho que no te veo».",
+             "tip": "El *χρόνος* está en «**crono**grama» y en «**crónico**»: es el del calendario. El *καιρός* se mira por la ventana.",
+             "q": [
+              {
+               "prompt": "«¡Qué lindo tiempo hace!» es…",
+               "answer": "Τι ωραίος καιρός!",
+               "options": [
+                "Τι ωραίος καιρός!",
+                "Τι ωραίος χρόνος!",
+                "Τι ωραία φορά!"
+               ],
+               "why": "Es el del cielo: *καιρός*. *Χρόνος* es el que pasa."
+              },
+              {
+               "prompt": "«La primera vez» es…",
+               "answer": "η πρώτη φορά",
+               "options": [
+                "η πρώτη φορά",
+                "η πρώτη ώρα",
+                "ο πρώτος καιρός"
+               ],
+               "why": "Se puede contar, primera, segunda, tercera: *φορά*."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -341,6 +416,12 @@ WEEK = {
         ty(2, "Decí lo contrario, con *κανένας*.", "Ήρθαν όλοι.", "Δεν ήρθε κανένας.", ["Δεν ήρθε κανείς.", "Κανένας δεν ήρθε.", "Κανείς δεν ήρθε."], "Lo contrario de *όλοι* (todos) es *κανένας* (nadie), con el verbo en singular y con *δεν*."),
         fx(2, "Χθες είδα κανέναν στην πλατεία.", "είδα", "δεν είδα", "negacion", "*κανέναν* pide *δεν* delante del verbo: *δεν είδα κανέναν*, «no vi a nadie»."),
         di(2, "Όλος ο κόσμος ήταν στην πλατεία, αλλά εγώ δεν ήξερα κανέναν.", note="*όλος ο κόσμος*, con el artículo detrás de *όλος*; *κανέναν* termina en ν porque es acusativo masculino."),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Τι ωραίος ___ σήμερα! Πάμε στη θάλασσα;", "καιρός", ["καιρός", "χρόνος", "τόπος"], "Es el del cielo → *καιρός*."),
+        ch(2, "Elegí la forma correcta.", "Έχω πάει στην Κρήτη τρεις ___.", "φορές", ["φορές", "ώρες", "χρόνοι"], "Se cuentan: una, dos, tres → *φορά*."),
+        ch(2, "Elegí la forma correcta.", "Ο ___ περνάει γρήγορα όταν είμαστε μαζί.", "χρόνος", ["χρόνος", "καιρός", "δρόμος"], "El que pasa → *χρόνος*."),
+        cz(2, "Completá.", "Σε περίμενα πολλή ___ στη στάση. (un buen rato)", "ώρα", note="*Πολλή ώρα* es «un buen rato»."),
+        cz(2, "Completá.", "Την πρώτη ___ δεν κατάλαβα τίποτα. (vez)", "φορά", note="Primera, segunda, tercera → *φορά*."),
     ],
     "lecturas": [
         {

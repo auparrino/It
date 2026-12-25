@@ -45,7 +45,7 @@ WEEK = {
         "parts": [
             {"h": "Qué son y cómo funcionan", "blocks": [0, 1]},
             {"h": "Las más usadas en el trabajo", "blocks": [2, 3, 4]},
-            {"h": "En la reunión", "blocks": [5, 6]},
+            {"h": "En la reunión", "blocks": [5, 6, 7]},
         ],
         "blocks": [
             {
@@ -215,6 +215,91 @@ WEEK = {
                       why="*das Protokoll führen* es levantar el acta. *der Beschluss* es la resolución, y no va con *das*."),
                 ],
             },
+            {
+             "h": "Pensar y creer: glauben, denken an, überlegen",
+             "r": "«Pensar» se reparte. Si te **parece** algo: ***glauben***, ***denken*** o ***meinen*** (*Ich glaube, er kommt*). Si pensás **en** alguien: ***denken an*** + acusativo. Si lo estás **evaluando** antes de decidir: ***überlegen*** (*Ich überlege noch*).",
+             "table": {
+              "head": [
+               "Verbo",
+               "Cuándo",
+               "Ejemplo"
+              ],
+              "rows": [
+               [
+                "glauben, denken",
+                "te parece",
+                "Ich glaube, es regnet."
+               ],
+               [
+                "denken an + Akk.",
+                "pensar en alguien o en algo",
+                "Ich denke oft an dich."
+               ],
+               [
+                "überlegen, ob",
+                "evaluar, decidir",
+                "Ich überlege, ob ich gehe."
+               ],
+               [
+                "sich etwas überlegen",
+                "pensarlo bien",
+                "Ich überlege es mir."
+               ],
+               [
+                "halten für",
+                "considerar",
+                "Ich halte das für falsch."
+               ],
+               [
+                "glauben an + Akk.",
+                "tener fe en",
+                "Sie glaubt an Gott."
+               ]
+              ]
+             },
+             "ex": [
+              [
+               "Ich *glaube*, du hast recht.",
+               "Creo que tenés razón."
+              ],
+              [
+               "*Denkst* du noch *an* mich?",
+               "¿Todavía pensás en mí?"
+              ],
+              [
+               "Lass mich kurz *überlegen*.",
+               "Dejame pensar un segundo."
+              ],
+              [
+               "Ich *halte* ihn *für* einen guten Arzt.",
+               "Me parece un buen médico."
+              ]
+             ],
+             "warn": "«Lo voy a pensar» no es *ich denke es*: es *ich überlege es **mir***. Y «pensar **en**» no lleva *in*: *denken **an***.",
+             "tip": "*überlegen* es dar vueltas antes de decidir. Por eso va con *ob*: todavía hay un sí y un no.",
+             "q": [
+              {
+               "prompt": "Te ofrecen un trabajo y no estás seguro.",
+               "answer": "Ich überlege es mir.",
+               "options": [
+                "Ich überlege es mir.",
+                "Ich glaube es.",
+                "Ich denke daran."
+               ],
+               "why": "Lo estás evaluando: *überlegen*. *Ich glaube es* es «lo creo»."
+              },
+              {
+               "prompt": "«Pienso en vos.»",
+               "answer": "Ich denke an dich.",
+               "options": [
+                "Ich denke an dich.",
+                "Ich denke in dich.",
+                "Ich überlege dich."
+               ],
+               "why": "Pensar **en** alguien: *denken **an*** + acusativo."
+              }
+             ]
+            },
         ],
     },
     "vocab": [
@@ -299,5 +384,13 @@ WEEK = {
         cz(2, "Escribí la palabra que falta.", "Der Vertrag ist gestern unterschrieben ___.", "worden", note="Repaso de la semana 31: Perfekt de la pasiva = *ist* + participio + *worden*, sin *ge-*."),
         tr(2, "Después de escribir el acta, se la mandé al jefe.", "Nachdem ich das Protokoll geschrieben hatte, schickte ich es dem Chef.", _mix(["Nachdem ich das Protokoll geschrieben hatte, schickte ich es dem Chef.", "Nachdem ich das Protokoll geschrieben hatte, schickte ich es an den Chef.", "Nachdem ich das Protokoll geschrieben hatte, habe ich es dem Chef geschickt.", "Nachdem ich das Protokoll geschrieben hatte, habe ich es an den Chef geschickt."]), "Repaso de la semana 28: *nachdem* + Plusquamperfekt (*geschrieben hatte*) para lo anterior. Después de la coma, el verbo enseguida: *schickte ich*."),
         cz(2, "Escribí la pregunta (wo- + preposición).", "___ denkst du? – An die Sitzung morgen.", "Woran", note="Repaso de la semana 22: *denken an* + cosa → se pregunta con *wo(r)-* + preposición: *Woran?* Para una persona: *An wen?*"),
+        # lo que la lección explicaba y casi no se practicaba
+        ch(2, "Elegí la forma correcta.", "Das ist ein gutes Angebot. Ich muss es mir ___.", "überlegen", ["überlegen", "glauben", "denken"], "«Lo voy a pensar» → *sich überlegen*."),
+        ch(2, "Elegí la forma correcta.", "Ich denke oft ___ meine Großmutter.", "an", ["an", "in", "über"], "Pensar **en** alguien: *denken **an***."),
+        ch(2, "Elegí la forma correcta.", "Ich ___, es regnet gleich.", "glaube", ["glaube", "überlege", "halte"], "Te parece → *glauben*."),
+        cz(2, "Completá.", "Wir überlegen noch, ___ wir das Haus kaufen.", "ob", note="Todavía hay un sí y un no → *überlegen, ob*."),
+        cz(2, "Completá.", "Ich halte ihn ___ einen guten Arzt. (me parece)", "für", note="*Halten **für***: considerar."),
+        tr(2, "Pienso en vos.", "Ich denke an dich", note="*Denken **an*** + acusativo."),
+        fx(2, "Ich denke immer in dich.", "in", "an", "adjetivo", "«Pensar **en**» es *denken **an***."),
     ],
 }

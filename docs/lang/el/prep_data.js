@@ -211,7 +211,7 @@
       ]
     },
     {
-      p: "πάνω σε, μέσα σε, δίπλα σε…", vin: "p-sobre",
+      p: "πάνω σε, μέσα σε, δίπλα σε…",
       week: 6,
       es: "encima de, adentro de, al lado de, cerca de, delante de, entre",
       idea: "El adverbio dice la posición exacta y *σε* la ata al lugar: van con *σε* las cosas que se tocan o están cerca.",
@@ -250,7 +250,7 @@
       ]
     },
     {
-      p: "κάτω από, πίσω από, έξω από…", vin: "p-debajo",
+      p: "κάτω από, πίσω από, έξω από…",
       week: 6,
       es: "debajo de, detrás de, afuera de, lejos de, enfrente de, por encima de",
       idea: "El adverbio dice la posición y *από* marca que una cosa queda aparte de la otra: abajo, atrás, afuera, lejos.",
@@ -289,7 +289,7 @@
       ]
     },
     {
-      p: "χωρίς", vin: "rg-sin",
+      p: "χωρίς",
       week: 5,
       es: "sin",
       idea: "Lo contrario de *με*: lo que falta, lo que no llevás, lo que no hacés.",
@@ -323,7 +323,7 @@
       ]
     },
     {
-      p: "πριν από, μετά", vin: "ya-antes",
+      p: "πριν από, μετά",
       week: 10,
       es: "antes de, después de, hace (dos días)",
       idea: "Lo que viene antes y lo que viene después de un momento: con un sustantivo, *πριν* lleva *από* y *μετά* va directo.",
@@ -396,7 +396,7 @@
       ]
     },
     {
-      p: "προς", vin: "espera",
+      p: "προς",
       week: 40,
       es: "hacia, para (el lado de), a (en una carta)",
       idea: "La dirección: vas o mirás para ese lado, sin decir si llegás.",
@@ -431,7 +431,7 @@
       ]
     },
     {
-      p: "κατά, υπέρ, εναντίον", vin: "pero",
+      p: "κατά, υπέρ, εναντίον",
       week: 40,
       es: "según, durante, contra; a favor de; en contra de",
       idea: "*κατά* con acusativo acompaña algo (según, durante, a eso de); con genitivo va en contra. *υπέρ* y *εναντίον* son los dos bandos.",
@@ -474,7 +474,7 @@
       ]
     },
     {
-      p: "λόγω, μέσω, βάσει", vin: "porque",
+      p: "λόγω, μέσω, βάσει",
       week: 40,
       es: "debido a, por medio de (vía), según",
       idea: "Palabras cultas que quedaron congeladas: el motivo, el medio y la base de algo.",
@@ -541,7 +541,7 @@
       ]
     },
     {
-      p: "παρά", vin: "aunque",
+      p: "παρά",
       week: 7,
       es: "menos (en la hora), a pesar de, más que",
       idea: "Algo que resta o que juega en contra.",
@@ -572,7 +572,7 @@
       ]
     },
     {
-      p: "αντί", vin: "p-en-vez",
+      p: "αντί",
       week: 36,
       es: "en vez de, en lugar de",
       idea: "Una cosa ocupa el lugar de otra.",
